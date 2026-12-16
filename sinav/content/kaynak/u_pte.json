@@ -1,0 +1,2060 @@
+{
+ "id": "u_pte",
+ "name": "PTE Academic Prep",
+ "color": "0xFF4A3B8F",
+ "topics": [
+  {
+   "id": "upte_speaking_writing",
+   "title": "PTE Speaking & Writing: all task types, scoring and strategies",
+   "minutes": 9,
+   "summary": [
+    [
+     "Section overview",
+     "Part 1 of PTE Academic combines speaking and writing tasks on a computer, with responses recorded through a headset microphone and typed on screen. It opens with an unscored Personal Introduction, then Read Aloud, Repeat Sentence, Describe Image, Re-tell Lecture, Answer Short Question and, since August 2025, Respond to a Situation and Summarize Group Discussion, followed by Summarize Written Text and Write Essay."
+    ],
+    [
+     "Integrated scoring",
+     "Most tasks feed more than one communicative skill. Read Aloud contributes to speaking and reading, Repeat Sentence to speaking and listening, Summarize Written Text to reading and writing. A weak task therefore costs points in two skill scores, which is why the speaking tasks at the start of the test matter so much."
+    ],
+    [
+     "Content, form and delivery",
+     "Speaking responses are judged on content (did you say the right things?), oral fluency (smooth rhythm without long hesitations or restarts) and pronunciation (intelligible sounds, stress and intonation). Fluency and pronunciation are machine-scored; content on longer tasks can also be checked by trained human raters."
+    ],
+    [
+     "The microphone rule",
+     "Recording starts automatically after a short tone or countdown. If you stay silent for about three seconds at the start or in the middle of a response, the microphone may close and your answer ends. Keep talking steadily, even if you must simplify what you say."
+    ],
+    [
+     "Short speaking tasks",
+     "Repeat Sentence and Answer Short Question test immediate processing. Repeat the sentence with its natural phrasing; give a one-word or short-phrase answer to the question. Long explanations add nothing and risk hesitation."
+    ],
+    [
+     "Long speaking tasks",
+     "Describe Image, Re-tell Lecture, Summarize Group Discussion and Respond to a Situation reward a clear structure: an opening that states the topic or purpose, two to four key points with details, and a closing that gives a conclusion, trend or implication, all delivered without long pauses."
+    ],
+    [
+     "Summarize Written Text",
+     "You write ONE sentence of 5 to 75 words that captures the main idea and key supporting points of a passage. Form is strict: more than one sentence or a word count outside the range can reduce the score to zero for that task. Use connectors such as 'while', 'because' and 'which' to join ideas grammatically."
+    ],
+    [
+     "Write Essay",
+     "You write 200 to 300 words in 20 minutes on an argumentative or discursive prompt. Scoring covers content, form (length), development and structure, grammar, linguistic range, vocabulary and spelling. A four- or five-paragraph plan with a clear position and examples is the safest approach."
+    ]
+   ],
+   "mustKnow": [
+    "Speaking & Writing is the first section; the Personal Introduction is unscored but sent to institutions.",
+    "Since 7 August 2025 two speaking tasks were added: Respond to a Situation and Summarize Group Discussion.",
+    "Silence of about three seconds can close the microphone; keep speaking steadily.",
+    "Fluency and pronunciation are scored by AI only; content on long tasks may also be human-rated.",
+    "Repeat Sentence: reproduce the sentence word for word with natural phrasing.",
+    "Answer Short Question: one word or a short phrase is enough.",
+    "Summarize Written Text: exactly one sentence, 5–75 words, ending with a full stop.",
+    "Write Essay: 200–300 words in 20 minutes; outside the range loses form marks.",
+    "Read Aloud also feeds the reading score; Repeat Sentence also feeds listening.",
+    "Long speaking tasks: topic sentence, key points with data, conclusion."
+   ],
+   "haps": [
+    {
+     "f": "What happens if you stay silent for about three seconds while speaking?",
+     "b": "The microphone can close automatically and the response ends; you lose the rest of the task.",
+     "hot": true
+    },
+    {
+     "f": "Summarize Written Text: format rules?",
+     "b": "One sentence only, 5–75 words, with correct grammar and a full stop at the end.",
+     "hot": true
+    },
+    {
+     "f": "Write Essay: length and time?",
+     "b": "200–300 words in 20 minutes; plan for about 3 minutes, write 14, check 3."
+    },
+    {
+     "f": "Two speaking tasks added in August 2025?",
+     "b": "Respond to a Situation (short extended answer to a described situation) and Summarize Group Discussion (summarise a three-person discussion)."
+    },
+    {
+     "f": "Best structure for Describe Image?",
+     "b": "Say what the image shows, give 2–3 key features with numbers, then a trend or conclusion, all without long pauses."
+    },
+    {
+     "f": "Answer Short Question: how long should the answer be?",
+     "b": "One word or a short phrase, e.g. 'a thermometer'; a full sentence is not needed."
+    }
+   ],
+   "questions": [
+    {
+     "q": "In which part of PTE Academic do Read Aloud and Write Essay appear?",
+     "o": [
+      "Reading",
+      "Listening",
+      "Speaking & Writing",
+      "A separate writing booklet",
+      "An optional interview"
+     ],
+     "a": 2,
+     "e": "Both tasks belong to Part 1, Speaking & Writing, which combines spoken and typed responses. Reading contains fill-in-the-blank, multiple-choice and re-order tasks; Listening contains audio-based tasks. PTE has no paper booklet and no face-to-face interview, so the remaining options do not exist in the test.",
+     "l": 1
+    },
+    {
+     "q": "Which statement about the Personal Introduction is correct?",
+     "o": [
+      "It counts for 10% of the speaking score",
+      "It is read aloud from a given text",
+      "It is the last task in the test",
+      "It is a written task",
+      "It is not scored but can be shared with institutions"
+     ],
+     "a": 4,
+     "e": "The Personal Introduction is an unscored, short spoken introduction at the start of the test, which institutions may receive with your scores. It does not count towards speaking, is not read from a text, is not written, and comes first, not last. Use it to settle your voice and check your microphone distance.",
+     "l": 1
+    },
+    {
+     "q": "A candidate pauses silently for several seconds in the middle of Describe Image. What is the most likely result?",
+     "o": [
+      "The microphone may close and the response is cut off",
+      "The system waits until the candidate starts again",
+      "The pause improves the fluency score",
+      "An examiner asks a follow-up question",
+      "The task is replaced with an easier image"
+     ],
+     "a": 0,
+     "e": "PTE recording stops automatically after a silence of about three seconds, so the rest of the answer is lost. The system does not wait indefinitely, long pauses lower fluency rather than improve it, there is no live examiner, and tasks are never swapped. Fillers are not ideal, but steady, simplified speech is far better than silence.",
+     "l": 1
+    },
+    {
+     "q": "Answer Short Question. Transcript: 'What do we call a person who designs buildings?' Which response is best?",
+     "o": [
+      "Someone who designs buildings is usually called a builder",
+      "Engineer",
+      "A building",
+      "An architect",
+      "Designer of houses and offices in cities"
+     ],
+     "a": 3,
+     "e": "The task wants a short, accurate word: 'an architect'. 'Builder' and 'engineer' are related jobs but not the one defined. 'A building' is the object, not the person. The last option is a description, not the name, and long answers gain nothing even when correct.",
+     "l": 1
+    },
+    {
+     "q": "How many sentences may a Summarize Written Text response contain?",
+     "o": [
+      "Two or three",
+      "Exactly one",
+      "As many as needed within 75 words",
+      "At least two",
+      "One paragraph of any length"
+     ],
+     "a": 1,
+     "e": "The response must be a single sentence of 5 to 75 words. Two sentences break the form requirement and can reduce the task score to zero. Word count alone is not enough; the response also has to be one grammatical sentence, so a 'paragraph' of several sentences fails.",
+     "l": 1
+    },
+    {
+     "q": "What is the required length of a PTE Write Essay response?",
+     "o": [
+      "100–150 words",
+      "150–200 words",
+      "200–300 words",
+      "300–400 words",
+      "At least 250 words, no upper limit"
+     ],
+     "a": 2,
+     "e": "Write Essay asks for 200 to 300 words in 20 minutes. Responses that are too short or too long lose form marks, and extreme cases can affect all other criteria. 'At least 250 words, no upper limit' describes a different exam's style of instruction; in PTE both a minimum and a maximum apply.",
+     "l": 1
+    },
+    {
+     "q": "Repeat Sentence. Transcript: 'The library will be closed for maintenance until the end of next week.' Which response would earn the highest content score?",
+     "o": [
+      "The library is closed next week for maintenance.",
+      "Library closed until next week.",
+      "The library will close for repairs at the end of the week.",
+      "The library will be closed until the end of the week.",
+      "The library will be closed for maintenance until the end of next week."
+     ],
+     "a": 4,
+     "e": "Content in Repeat Sentence is based on how many words you reproduce in the correct sequence. Only the last option repeats every word in order. The others drop words ('next', 'for maintenance') or change them ('repairs'), which loses content marks even if the meaning is similar. Paraphrase is not rewarded in this task.",
+     "l": 1
+    },
+    {
+     "q": "Which skill scores receive marks from Read Aloud?",
+     "o": [
+      "Writing only",
+      "Speaking and reading",
+      "Listening and writing",
+      "Reading only",
+      "Speaking only"
+     ],
+     "a": 1,
+     "e": "Read Aloud is an integrated task: you read a short text (reading) and say it aloud (speaking). This is why it is worth practising carefully. It has no writing or listening component, and it is not limited to one skill.",
+     "l": 1
+    },
+    {
+     "q": "Which description of Respond to a Situation is accurate?",
+     "o": [
+      "You read and hear a short situation and give a spoken response to it",
+      "You write an email of 150 words",
+      "You choose the best reply from five options",
+      "You repeat a dialogue word for word",
+      "You summarise a lecture in writing"
+     ],
+     "a": 0,
+     "e": "Respond to a Situation, added in August 2025, presents a short situation on screen and in audio; you then speak an appropriate extended response (for example, explaining a problem, apologising or making a request). It is not written, not multiple choice in the real test, and not a repetition or lecture summary.",
+     "l": 1
+    },
+    {
+     "q": "Which task requires you to summarise a conversation between three speakers in your own words?",
+     "o": [
+      "Re-tell Lecture",
+      "Summarize Spoken Text",
+      "Highlight Correct Summary",
+      "Summarize Group Discussion",
+      "Repeat Sentence"
+     ],
+     "a": 3,
+     "e": "Summarize Group Discussion, new from August 2025, plays a discussion among three people and asks for a spoken summary. Re-tell Lecture uses a single speaker. Summarize Spoken Text and Highlight Correct Summary are Listening tasks with written or selected responses. Repeat Sentence copies one sentence.",
+     "l": 1
+    },
+    {
+     "q": "Which closing sentence best finishes a Describe Image response about a line graph of rising online sales?",
+     "o": [
+      "I am not sure what the graph shows.",
+      "Sales.",
+      "Overall, the graph shows a steady increase in online sales over the period.",
+      "In my country people like shopping.",
+      "Thank you for listening to my answer today."
+     ],
+     "a": 2,
+     "e": "A strong closing gives an overall trend or conclusion based on the image. Admitting uncertainty adds no content, a single word gives no conclusion, personal opinions about your country are irrelevant, and polite formulas waste time without adding information.",
+     "l": 1
+    },
+    {
+     "q": "Summarize Written Text. Which response meets the form requirement?",
+     "o": [
+      "Cities are growing. This causes pollution and traffic.",
+      "Rapid urban growth increases pollution and traffic, so planners argue that investment in public transport and green space is essential for healthier cities.",
+      "Urban growth",
+      "Cities grow; Pollution rises. Planners want transport.",
+      "Urban growth. Pollution. Traffic. Transport. Green space."
+     ],
+     "a": 1,
+     "e": "Only the second option is one complete sentence within 5–75 words that links the main idea and supporting points. The first and fourth contain two sentences (a full stop or a capital after a semicolon signals a new sentence). 'Urban growth' is under five words, and the last is a list of fragments.",
+     "l": 2
+    },
+    {
+     "q": "In Read Aloud, the text contains the phrase 'the results, however, were inconclusive'. How should the commas affect your reading?",
+     "o": [
+      "Ignore them and read as fast as possible",
+      "Stop for three seconds at each comma",
+      "Read 'however' with rising intonation like a question",
+      "Skip 'however' because it adds no meaning",
+      "Make short natural pauses so 'however' is grouped as a separate unit"
+     ],
+     "a": 4,
+     "e": "Punctuation shows sense groups; short pauses at the commas make speech sound natural and intelligible, which supports fluency. A three-second pause risks closing the microphone. Skipping words loses content, rushing harms intelligibility, and question intonation is wrong for a statement.",
+     "l": 2
+    },
+    {
+     "q": "Re-tell Lecture. A lecture on coral reefs mentions warming seas, bleaching, and a new restoration method using fast-growing fragments. Which opening is most effective?",
+     "o": [
+      "The lecture discussed coral reefs, focusing on how warming seas cause bleaching and how a new restoration method may help.",
+      "The speaker was a professor and she spoke quite fast.",
+      "Coral is a kind of animal and I like the sea.",
+      "First, uh, the, the lecture, uh, it was about, about the sea.",
+      "I could not understand most of the lecture."
+     ],
+     "a": 0,
+     "e": "A good opening names the topic and previews the main points, using key words from the lecture. Comments on the speaker or your own feelings add no content. Repeated fillers and restarts damage fluency, and admitting you did not understand wastes speaking time.",
+     "l": 2
+    },
+    {
+     "q": "Write Essay prompt: 'Some argue that university education should be free for all students. Discuss.' Which thesis statement is strongest?",
+     "o": [
+      "Education is a very important topic in the modern world.",
+      "There are many opinions about this question and all of them are interesting.",
+      "I will write about universities.",
+      "Although free tuition widens access, I believe it should be targeted at low-income students so that public funds remain sustainable.",
+      "Free things are always good."
+     ],
+     "a": 3,
+     "e": "A strong thesis answers the prompt and states a clear, nuanced position that the body can develop. The first two options are generic and could fit any essay. 'I will write about universities' announces rather than argues. 'Free things are always good' is an overgeneralisation with no reasoning.",
+     "l": 2
+    },
+    {
+     "q": "Respond to a Situation. Situation: 'You borrowed a classmate's notes for a test, but you accidentally spilled coffee on them. You meet your classmate. What do you say?' Which response is most appropriate?",
+     "o": [
+      "Here are your notes.",
+      "Notes are not very important anyway.",
+      "I'm really sorry, I spilled coffee on your notes. I'll copy the damaged pages from mine or print them again for you today.",
+      "Coffee is very popular among students.",
+      "Why did you lend me your notes?"
+     ],
+     "a": 2,
+     "e": "The best response addresses the situation directly: it apologises, explains what happened and offers a concrete solution, in a suitable tone. Handing them back without comment ignores the problem; dismissing the notes or blaming the classmate is inappropriate; a comment on coffee is off topic.",
+     "l": 2
+    },
+    {
+     "q": "Which planning sequence suits a Describe Image task with a bar chart comparing five countries' energy use?",
+     "o": [
+      "Describe the colours of every bar one by one",
+      "Identify the topic, note the highest and lowest values and one comparison, then plan a conclusion",
+      "Memorise a long template and fill every gap regardless of the chart",
+      "Count all the bars and say only the number",
+      "Wait until the recording starts before looking at the chart"
+     ],
+     "a": 1,
+     "e": "In the preparation time you should find the title, extremes and a key comparison, and decide on a conclusion. Listing colours is not meaningful content. Rigid templates with irrelevant filler can be penalised for content. Counting bars gives no information, and ignoring the prep time wastes it.",
+     "l": 2
+    },
+    {
+     "q": "Repeat Sentence. You heard: 'Students must submit the final draft through the online portal by Friday.' You can only remember part of it. What should you do?",
+     "o": [
+      "Stay silent so you do not make a mistake",
+      "Say a completely different sentence fluently",
+      "Ask for the audio to be played again",
+      "Explain that the audio was unclear",
+      "Say the parts you remember with smooth, confident delivery"
+     ],
+     "a": 4,
+     "e": "Partial content still earns credit, and fluency and pronunciation are scored separately, so say what you remember (e.g. 'Students must submit the final draft ... by Friday') smoothly. Silence earns nothing and may close the microphone. A different sentence earns no content. Audio cannot be replayed, and complaints add no score.",
+     "l": 2
+    },
+    {
+     "q": "Which connector best joins these ideas into one Summarize Written Text sentence? Idea 1: remote work saves commuting time. Idea 2: it can increase isolation.",
+     "o": [
+      "Remote work saves commuting time, although it can increase isolation.",
+      "Remote work saves commuting time. Although it can increase isolation.",
+      "Remote work saves commuting time, it can increase isolation.",
+      "Remote work saves commuting time although, it can increase isolation",
+      "Remote work, saves commuting time, can increase isolation."
+     ],
+     "a": 0,
+     "e": "'Although' introduces a contrasting subordinate clause, and the first option is punctuated correctly as one sentence. The second creates a fragment after a full stop. The third is a comma splice. The fourth misplaces the comma and has no full stop, and the last has a broken structure with misplaced commas.",
+     "l": 2
+    },
+    {
+     "q": "An essay paragraph says: 'Technology is good. It helps people. Many people use it. It is useful.' Which criterion is it weakest on?",
+     "o": [
+      "Spelling",
+      "Form (length)",
+      "Answering the prompt at all",
+      "Linguistic range and development",
+      "Grammar"
+     ],
+     "a": 3,
+     "e": "The sentences are grammatical and correctly spelled, but they are short, repetitive and undeveloped: no reasons, examples or variety of structure. This lowers development, structure and coherence and linguistic range. Form concerns word count, which one paragraph alone cannot show.",
+     "l": 2
+    },
+    {
+     "q": "Summarize Group Discussion. Three students discuss whether lectures should be recorded: Ana supports it for revision, Ben worries attendance will fall, and Chen suggests releasing recordings only after a week. Which summary is best?",
+     "o": [
+      "The students talked about lectures and university.",
+      "Ben said attendance is important.",
+      "The group debated recording lectures: Ana valued them for revision, Ben feared lower attendance, and Chen proposed delaying their release by a week as a compromise.",
+      "Recording lectures is a good idea because it helps everyone.",
+      "Ana, Ben and Chen are students."
+     ],
+     "a": 2,
+     "e": "A good summary covers the topic, each speaker's position and the outcome or compromise. The first is too vague, the second covers one speaker only, the fourth gives your opinion instead of summarising, and the last states a trivial fact.",
+     "l": 2
+    },
+    {
+     "q": "Which statement about scoring in Speaking & Writing after August 2025 is accurate?",
+     "o": [
+      "All speaking tasks are scored entirely by human examiners",
+      "Content on some long tasks can be checked by human raters, while pronunciation and fluency remain machine-scored",
+      "Pronunciation is now scored only by humans",
+      "Written tasks are no longer scored",
+      "Only the Personal Introduction is human-scored"
+     ],
+     "a": 1,
+     "e": "Pearson added human double marking for content on several longer tasks (such as Describe Image, Re-tell Lecture, Summarize Written Text, Write Essay and the two new tasks) but kept pronunciation and oral fluency machine-scored. Speaking is not entirely human-scored, written tasks are scored, and the Personal Introduction is unscored.",
+     "l": 2
+    },
+    {
+     "q": "Summarize Written Text. Passage idea: microplastics are found in remote oceans; they enter food chains; their long-term health effects are uncertain; researchers call for production limits. Which response best balances content and form?",
+     "o": [
+      "Microplastics are bad.",
+      "Microplastics are found in remote oceans and enter food chains. Their health effects are uncertain.",
+      "Researchers call for production limits on plastics because plastics are everywhere and people use plastic bags every day in shops.",
+      "Remote oceans contain microplastics which researchers have found.",
+      "Because microplastics have reached even remote oceans and entered food chains, with uncertain long-term health effects, researchers urge limits on plastic production."
+     ],
+     "a": 4,
+     "e": "The last option is one grammatical sentence that captures the main idea and all key points (spread, food chains, uncertainty, call for limits). The first is too short and simplistic. The second uses two sentences. The third adds an irrelevant detail and omits key points. The fourth covers only one point.",
+     "l": 3
+    },
+    {
+     "q": "Describe Image shows a pie chart: transport 40%, housing 30%, food 20%, other 10% of household spending. Which sentence contains a factual error?",
+     "o": [
+      "Food accounts for twice the share of housing.",
+      "Transport is the largest category at 40 percent.",
+      "Housing and food together make up half of spending.",
+      "The 'other' category is the smallest at 10 percent.",
+      "Transport takes four times the share of 'other' spending."
+     ],
+     "a": 0,
+     "e": "Food is 20% and housing 30%, so food is not twice housing; in fact housing is larger. All the other statements are correct: transport is largest (40%), 30 + 20 = 50%, 'other' is smallest (10%), and 40 is four times 10. Accurate comparisons matter because content raters check what you say against the image.",
+     "l": 3
+    },
+    {
+     "q": "Write Essay prompt: 'Should governments tax sugary drinks to improve public health?' A candidate writes 260 words about the history of soft-drink companies. What is the main problem?",
+     "o": [
+      "The response is too long",
+      "Spelling will automatically be scored zero",
+      "Content does not address the prompt, which can reduce the whole task score",
+      "The essay has too few paragraphs to be counted",
+      "History essays are always scored higher"
+     ],
+     "a": 2,
+     "e": "Off-topic content is the most serious problem: if the response does not deal with the prompt, the content score is very low and other traits can also be affected. 260 words is within range. Spelling is scored separately but not automatically zero. Paragraph count is not a fixed rule, and topic choice is not rewarded for being historical.",
+     "l": 3
+    },
+    {
+     "q": "Re-tell Lecture. A lecturer says: 'Early studies linked screen time to poor sleep, but newer research suggests that the content viewed, not the duration, is the key factor.' Which retelling captures the argument most accurately?",
+     "o": [
+      "The lecturer said screens are always bad for sleep.",
+      "The lecturer said newer research proves screen time has no effects at all.",
+      "The lecturer talked about early studies on sleep.",
+      "The lecturer explained that while early studies blamed screen time for poor sleep, newer research points to the type of content rather than duration.",
+      "The lecturer recommended stopping all screen use before bed."
+     ],
+     "a": 3,
+     "e": "The key relationship is a contrast: early studies vs. newer research, duration vs. content. The fourth option captures it. The first ignores the update, the second overstates it ('no effects at all'), the third is incomplete, and the fifth invents a recommendation not made in the lecture.",
+     "l": 3
+    },
+    {
+     "q": "Which version of an essay body sentence shows the widest grammatical and lexical range while remaining accurate?",
+     "o": [
+      "Cars make pollution and pollution is bad for people.",
+      "Were cities to invest in reliable public transport, car dependency would decline, easing both congestion and emissions.",
+      "If cities will invest in transport, car will decline and pollution too.",
+      "Cities should invest. Public transport is good. Cars are bad.",
+      "Investment in transport by cities is very very important for pollution."
+     ],
+     "a": 1,
+     "e": "The second option uses an inverted conditional ('Were cities to invest'), precise collocations ('car dependency', 'ease congestion') and a participle clause, all correctly. The first and fourth are accurate but basic. The third has errors ('will invest' in an if-clause, 'car will decline'). The fifth is repetitive and vague.",
+     "l": 3
+    },
+    {
+     "q": "Read Aloud text: 'The committee's recommendations were adopted unanimously.' Which pronunciation choice is most likely to lower the pronunciation score?",
+     "o": [
+      "Stressing the second syllable of 'committee'",
+      "Pronouncing 'adopted' with a clear final /id/",
+      "Linking 'were adopted' smoothly",
+      "Placing stress on 'nan' in 'unanimously'",
+      "Stressing the first syllable of 'recommendations', as in 'REcommendations'"
+     ],
+     "a": 4,
+     "e": "In 'recommendations' the main stress falls on the fourth syllable (rec-om-men-DA-tions), so stressing the first syllable distorts the word. The other choices are correct: comMITtee, adopt-ED pronounced /id/ after /t/, natural linking, and u-NAN-i-mous-ly. Word stress errors are a frequent cause of lower pronunciation scores.",
+     "l": 3
+    },
+    {
+     "q": "In Summarize Written Text, a candidate writes a 78-word sentence covering every point. What is the likely result?",
+     "o": [
+      "Full marks, because all content is included",
+      "A bonus for detail",
+      "Form is broken because the response exceeds 75 words, which can reduce the task score severely",
+      "The system cuts the last three words automatically",
+      "Only the grammar score is affected"
+     ],
+     "a": 2,
+     "e": "The limit is 5–75 words; a longer response fails the form trait, and form problems can cause the other traits to be scored low or zero. There is no bonus for detail and no automatic trimming. Selecting key points and cutting minor examples is part of the skill.",
+     "l": 3
+    },
+    {
+     "q": "Respond to a Situation. Situation: 'Your study group has chosen a meeting time when you have a part-time job. You speak to the group leader.' Which response is most effective?",
+     "o": [
+      "I'm afraid I work every Tuesday afternoon, so I can't make that time. Could we meet on Tuesday evening or Wednesday morning instead? If not, I can send my part beforehand.",
+      "Tuesday is a bad day.",
+      "My job is in a café and the manager is very kind.",
+      "You always choose bad times for meetings!",
+      "Meetings are a waste of time for students."
+     ],
+     "a": 0,
+     "e": "The first response states the problem politely, explains it briefly, proposes alternatives and offers a fallback, which is exactly what the situation requires. The second is too short and unexplained. The third drifts off topic. The fourth is rude, and the fifth dismisses the task instead of solving the problem.",
+     "l": 3
+    },
+    {
+     "q": "Which essay conclusion is most effective for the prompt 'Do the advantages of tourism outweigh its disadvantages?'",
+     "o": [
+      "In conclusion, tourism is a topic which many people discuss.",
+      "In conclusion, I have written about tourism.",
+      "To conclude, there are advantages and disadvantages, and everyone has a different view.",
+      "In conclusion, although tourism can strain local resources, its economic and cultural benefits outweigh these costs, provided growth is managed sustainably.",
+      "Finally, I want to add a new argument about air travel prices."
+     ],
+     "a": 3,
+     "e": "A strong conclusion restates the position in fresh words and summarises the main reasoning, with a qualifier. The first two say nothing. The third avoids answering the 'outweigh' question. The fifth introduces a new argument, which belongs in the body, not the conclusion.",
+     "l": 3
+    },
+    {
+     "q": "Describe Image shows a process diagram for recycling paper (collection, sorting, pulping, cleaning, pressing into new rolls). Which response structure is best?",
+     "o": [
+      "Describe only the last stage in detail",
+      "State the purpose of the diagram, describe the stages in order with sequencing words, and finish with the overall cycle",
+      "List all stages in random order to save time",
+      "Explain why recycling is morally important",
+      "Read every label silently, then summarise in one word"
+     ],
+     "a": 1,
+     "e": "Process diagrams are best described in sequence ('first', 'next', 'after that', 'finally'), framed by an overview and a closing comment on the cycle. Describing one stage omits content. Random order damages coherence. Moral opinions are not requested, and a one-word answer gives almost no content.",
+     "l": 3
+    },
+    {
+     "q": "A Re-tell Lecture response contains many accurate key words but is delivered with frequent restarts such as 'the, the, um, the population'. Which score area is most affected?",
+     "o": [
+      "Content",
+      "Spelling",
+      "Reading",
+      "Writing",
+      "Oral fluency"
+     ],
+     "a": 4,
+     "e": "Restarts, repetitions and hesitations reduce oral fluency, which is scored separately from content. The key words support content. Spelling and writing do not apply to a spoken response, and reading is not involved in this listening-based task.",
+     "l": 3
+    },
+    {
+     "q": "Which time plan for Write Essay (20 minutes) is most realistic?",
+     "o": [
+      "0 minutes planning, 20 minutes writing, no checking",
+      "10 minutes planning, 8 minutes writing, 2 minutes checking",
+      "About 3 minutes planning, 14 minutes writing, 3 minutes checking word count and errors",
+      "Write 400 words, then delete 100",
+      "Write the conclusion first and leave the body for the end"
+     ],
+     "a": 2,
+     "e": "A short plan secures structure, most of the time goes on writing 200–300 words, and the final minutes catch spelling, agreement and word-count issues. Skipping planning causes disorganised essays; ten minutes of planning leaves too little writing time; writing 400 words wastes time; and leaving the body to the end risks an unfinished essay.",
+     "l": 3
+    },
+    {
+     "q": "Answer Short Question. Transcript: 'If a clock shows a quarter past three, how many minutes have passed since three o'clock?' Which answer is correct?",
+     "o": [
+      "Three",
+      "Forty-five",
+      "A quarter",
+      "Thirty",
+      "Fifteen"
+     ],
+     "a": 4,
+     "e": "'A quarter past three' is 3:15, so fifteen minutes have passed. 'Forty-five' confuses 'past' with 'to'. 'A quarter' repeats the wording instead of answering 'how many minutes'. 'Three' is the hour and 'thirty' would be half past. Short questions often test simple reasoning plus vocabulary.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "upte_reading",
+   "title": "PTE Reading: fill in the blanks, multiple choice and re-order paragraphs",
+   "minutes": 9,
+   "summary": [
+    [
+     "Section overview",
+     "The Reading part of PTE Academic contains five task types: Reading & Writing: Fill in the Blanks, Multiple Choice Multiple Answers, Re-order Paragraphs, Reading: Fill in the Blanks and Multiple Choice Single Answer. Reading is not timed task by task; one overall time covers the whole part, so time management is your responsibility."
+    ],
+    [
+     "Reading & Writing: Fill in the Blanks",
+     "A passage has several gaps, each with a drop-down list of options. It tests collocation, grammar and meaning together, and it contributes to both reading and writing scores. Each correctly filled gap earns credit, so do not get stuck on one blank."
+    ],
+    [
+     "Reading: Fill in the Blanks",
+     "Here you drag words from a single box below the passage into the gaps; the box contains more words than gaps. Grammar (part of speech, agreement) usually narrows the choice, and meaning or collocation decides it."
+    ],
+    [
+     "Multiple Choice, Multiple Answers",
+     "You choose all correct options for a question about a passage. Each correct choice earns a point and each incorrect choice loses one, with a minimum of zero. Select only options you can justify from the text."
+    ],
+    [
+     "Multiple Choice, Single Answer",
+     "One option is correct and there is no negative marking. Typical questions ask about the main idea, a detail, the writer's purpose or attitude, or an inference."
+    ],
+    [
+     "Re-order Paragraphs",
+     "Text boxes appear in random order and you put them in the original sequence. Scoring is based on correctly ordered adjacent pairs, so getting most links right still earns partial credit."
+    ],
+    [
+     "Core reading skills",
+     "Success depends on paraphrase recognition, understanding reference words (this, these, such, it), discourse markers (however, as a result, for instance) and academic collocations. Vocabulary knowledge drives much of the score in the fill-in-the-blank tasks."
+    ],
+    [
+     "Time management",
+     "A common approach is to move quickly through fill-in-the-blank items, spend steady time on re-order paragraphs, and avoid overthinking multiple-choice items, which carry relatively little weight per minute spent."
+    ]
+   ],
+   "mustKnow": [
+    "Reading has five task types and one overall time limit for the whole part.",
+    "Reading & Writing: Fill in the Blanks uses a drop-down list per gap and also feeds the writing score.",
+    "Reading: Fill in the Blanks uses drag-and-drop from one word bank with extra words.",
+    "Multiple Choice Multiple Answers: +1 for each correct choice, -1 for each wrong choice, minimum 0.",
+    "Multiple Choice Single Answer has no negative marking: never leave it blank.",
+    "Re-order Paragraphs is scored by correct adjacent pairs.",
+    "The first paragraph usually introduces a topic and contains no pronoun or connector pointing back.",
+    "Check part of speech first, then collocation, then meaning.",
+    "Paraphrase, not word matching, identifies the correct answer in multiple-choice items.",
+    "Wrong options often contain words from the passage but change the meaning."
+   ],
+   "haps": [
+    {
+     "f": "Scoring of Reading Multiple Choice, Multiple Answers?",
+     "b": "+1 per correct option, -1 per incorrect option, minimum 0 for the item. Choose only what you can prove.",
+     "hot": true
+    },
+    {
+     "f": "How is Re-order Paragraphs scored?",
+     "b": "By correct adjacent pairs; a partly correct order still earns points.",
+     "hot": true
+    },
+    {
+     "f": "Clue that a sentence is NOT the opening of a re-order set?",
+     "b": "It begins with a pronoun (it, they, this), a connector (however, therefore) or 'the' referring to something already mentioned."
+    },
+    {
+     "f": "Difference between the two fill-in-the-blank tasks?",
+     "b": "R&W FIB: drop-down per gap, scores reading + writing. Reading FIB: drag words from one shared bank with extra distractors."
+    },
+    {
+     "f": "Three-step check for any blank?",
+     "b": "1) Part of speech, 2) collocation/grammar pattern, 3) meaning in context."
+    },
+    {
+     "f": "Is there negative marking in Multiple Choice Single Answer?",
+     "b": "No. Always choose an option."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which task in PTE Reading uses a drop-down list for each gap?",
+     "o": [
+      "Re-order Paragraphs",
+      "Reading: Fill in the Blanks",
+      "Multiple Choice, Single Answer",
+      "Reading & Writing: Fill in the Blanks",
+      "Highlight Incorrect Words"
+     ],
+     "a": 3,
+     "e": "In Reading & Writing: Fill in the Blanks, each gap has its own drop-down menu. Reading: Fill in the Blanks uses a shared word bank with drag-and-drop. Re-order Paragraphs moves text boxes, multiple choice uses option buttons, and Highlight Incorrect Words is a Listening task.",
+     "l": 1
+    },
+    {
+     "q": "Which Reading task can reduce your marks if you choose an incorrect option?",
+     "o": [
+      "Multiple Choice, Multiple Answers",
+      "Multiple Choice, Single Answer",
+      "Reading: Fill in the Blanks",
+      "Re-order Paragraphs",
+      "Reading & Writing: Fill in the Blanks"
+     ],
+     "a": 0,
+     "e": "Multiple Choice, Multiple Answers uses +1 for each correct choice and -1 for each incorrect one (minimum zero). The other tasks have no negative marking: single-answer multiple choice is right or wrong, gaps are scored one by one, and re-order is scored by correct pairs.",
+     "l": 1
+    },
+    {
+     "q": "Fill the gap: 'The study ______ evidence that sleep affects memory.'",
+     "o": [
+      "provides of",
+      "providing",
+      "provides",
+      "provision",
+      "provided to"
+     ],
+     "a": 2,
+     "e": "The subject 'The study' needs a finite verb with a direct object, so 'provides' fits: 'provides evidence'. 'Providing' is not a finite verb here, 'provision' is a noun, and 'provides of' and 'provided to' add prepositions that break the pattern 'provide something'.",
+     "l": 1
+    },
+    {
+     "q": "Fill the gap with the best collocation: 'Researchers ______ an experiment to test the hypothesis.'",
+     "o": [
+      "made",
+      "did up",
+      "took",
+      "gave",
+      "conducted"
+     ],
+     "a": 4,
+     "e": "'Conduct an experiment' is the standard academic collocation ('carry out' and 'perform' are also possible). 'Made' and 'took' do not collocate with 'experiment' in this sense, 'gave' is wrong, and 'did up' means fasten or renovate.",
+     "l": 1
+    },
+    {
+     "q": "Which word in a re-order set most clearly shows that a sentence cannot come first?",
+     "o": [
+      "Researchers",
+      "However",
+      "Climate",
+      "In 2010",
+      "Many"
+     ],
+     "a": 1,
+     "e": "'However' signals contrast with something already said, so its sentence must follow another one. 'Researchers', 'Climate' and 'Many' can begin an opening sentence, and a time phrase such as 'In 2010' often introduces background at the start of a text.",
+     "l": 1
+    },
+    {
+     "q": "Is there negative marking in Reading Multiple Choice, Single Answer?",
+     "o": [
+      "Yes, -1 for each wrong answer",
+      "Yes, but only on long passages",
+      "Only if you change your answer",
+      "No, so you should always choose an option",
+      "Only after the first three questions"
+     ],
+     "a": 3,
+     "e": "Single-answer multiple choice is scored simply as correct or incorrect, without negative marking, so a blank is never better than a guess. Penalties for wrong choices apply in multiple-answer items. The other options describe rules that do not exist.",
+     "l": 1
+    },
+    {
+     "q": "Fill the gap: 'The new policy had a significant ______ on household spending.'",
+     "o": [
+      "affect",
+      "effective",
+      "effect",
+      "affection",
+      "effected"
+     ],
+     "a": 2,
+     "e": "After 'a significant' we need a noun; 'effect on' is the correct collocation. 'Affect' is normally a verb, 'effective' is an adjective, 'affection' means fondness, and 'effected' is a verb form meaning 'brought about'. Noun–verb confusion of affect/effect is a classic PTE trap.",
+     "l": 1
+    },
+    {
+     "q": "Passage: 'Bees pollinate around a third of the crops humans eat, so their decline threatens food supplies.' What is the main point?",
+     "o": [
+      "The fall in bee numbers is a risk to food production",
+      "Bees eat a third of all crops",
+      "Humans should stop eating crops",
+      "Food supplies are growing quickly",
+      "Bees prefer some crops to others"
+     ],
+     "a": 0,
+     "e": "The sentence links bees' role in pollination to a threat to food supply. 'Bees eat a third of crops' misreads 'pollinate'. Stopping eating crops is never suggested. Growing supplies contradicts 'threatens', and crop preference is not mentioned.",
+     "l": 1
+    },
+    {
+     "q": "Fill the gap: 'Despite ______ funding, the project was completed on time.'",
+     "o": [
+      "limit",
+      "limitation of",
+      "to limit",
+      "limits of",
+      "limited"
+     ],
+     "a": 4,
+     "e": "'Despite' is followed by a noun phrase, and 'limited funding' is an adjective + noun phrase. 'Limit funding' and 'to limit funding' are verb forms, which cannot follow 'despite' here. 'Limitation of funding' and 'limits of funding' are grammatical only in other structures and sound unnatural in this sentence.",
+     "l": 1
+    },
+    {
+     "q": "In Reading: Fill in the Blanks, the word bank contains seven words for four gaps. What does this mean?",
+     "o": [
+      "Every word must be used at least once",
+      "Some words are distractors and will not be used",
+      "You may type your own word if none fits",
+      "Each word can be used twice",
+      "The extra words show a mistake in the task"
+     ],
+     "a": 1,
+     "e": "The bank contains more words than gaps on purpose: some are distractors. You cannot type your own words and each word can be placed only once. It is not an error in the task.",
+     "l": 1
+    },
+    {
+     "q": "Fill the gap: 'The results were ______ with earlier findings, which strengthened the theory.'",
+     "o": [
+      "consisted",
+      "constant",
+      "consistence",
+      "consistent",
+      "consisting"
+     ],
+     "a": 3,
+     "e": "'Be consistent with' means to agree with or match, which fits the idea of strengthening the theory. 'Consisted' (consist of) and 'consisting' are verb forms with different meanings, 'constant' means unchanging, and 'consistence' is a rare noun that does not fit after 'were'.",
+     "l": 1
+    },
+    {
+     "q": "Re-order Paragraphs. (1) As a result, many farmers have switched to drought-resistant varieties. (2) Rainfall in the region has become increasingly unpredictable over the past decade. (3) These varieties, however, often produce lower yields in wet years. Which order is correct?",
+     "o": [
+      "1-2-3",
+      "2-1-3",
+      "3-2-1",
+      "2-3-1",
+      "1-3-2"
+     ],
+     "a": 1,
+     "e": "Sentence 2 introduces the situation without referring back. 'As a result' in sentence 1 shows a consequence of the rainfall problem. 'These varieties' in sentence 3 refers to the drought-resistant varieties of sentence 1. So the order is 2-1-3.",
+     "l": 2
+    },
+    {
+     "q": "Fill the gap: 'The government introduced the tax ______ reducing plastic waste.'",
+     "o": [
+      "in order to",
+      "so that",
+      "due to",
+      "because",
+      "with the aim of"
+     ],
+     "a": 4,
+     "e": "'With the aim of' is followed by an -ing form, matching 'reducing'. 'In order to' needs a base verb ('in order to reduce'). 'So that' and 'because' need a full clause. 'Due to' expresses cause, not purpose, and makes the sentence illogical.",
+     "l": 2
+    },
+    {
+     "q": "Passage: 'Although electric cars produce no exhaust emissions, the electricity that charges them may come from fossil fuels.' Which statement can be inferred?",
+     "o": [
+      "The environmental benefit of electric cars depends partly on how electricity is generated",
+      "Electric cars produce more emissions than petrol cars",
+      "Fossil fuels are no longer used to make electricity",
+      "Electric cars cannot be charged at home",
+      "Exhaust emissions are not harmful"
+     ],
+     "a": 0,
+     "e": "The concessive 'although' contrasts zero exhaust emissions with possible fossil-fuel electricity, implying that the benefit depends on the energy source. The passage does not say electric cars are worse, does not deny fossil fuel use, mentions nothing about charging at home, and does not judge exhaust emissions.",
+     "l": 2
+    },
+    {
+     "q": "Multiple Choice, Multiple Answers. Passage: 'Urban gardens provide fresh produce, encourage neighbours to interact and, according to one survey, lower residents' stress levels. Their impact on property prices remains unclear.' Which option lists only claims that the passage supports?",
+     "o": [
+      "Urban gardens raise property prices and provide fresh produce",
+      "Urban gardens eliminate stress for all residents",
+      "Urban gardens replace supermarkets",
+      "Urban gardens can help people meet their neighbours, and survey evidence links them with lower stress",
+      "Urban gardens reduce crime"
+     ],
+     "a": 3,
+     "e": "Only the fourth option contains nothing but supported claims: interaction with neighbours and survey evidence of lower stress. The first adds property prices, which the passage calls unclear. 'Eliminate stress for all residents' overstates a single survey's finding. Replacing supermarkets and reducing crime are not mentioned. In the real task, choosing an unsupported option costs a mark.",
+     "l": 2
+    },
+    {
+     "q": "Fill the gap: 'The findings ______ the need for further research into the long-term effects.'",
+     "o": [
+      "underlie to",
+      "underwent",
+      "underline",
+      "undermine of",
+      "underestimates"
+     ],
+     "a": 2,
+     "e": "'Underline the need for' means emphasise, a common academic collocation. 'Underwent' (undergo) means experienced, 'underestimates' does not agree with the plural subject and has the wrong meaning, and 'underlie to' and 'undermine of' add impossible prepositions.",
+     "l": 2
+    },
+    {
+     "q": "Which feature most reliably identifies the first sentence in a Re-order Paragraphs task?",
+     "o": [
+      "It is the longest sentence",
+      "It introduces the topic without referring back to anything earlier",
+      "It contains a number",
+      "It contains the word 'finally'",
+      "It begins with 'This'"
+     ],
+     "a": 1,
+     "e": "An opening sentence introduces the topic or a general claim and does not depend on earlier text. Length and numbers are unreliable clues. 'Finally' signals the end, and 'This' refers back to something already mentioned, so neither can start the text.",
+     "l": 2
+    },
+    {
+     "q": "Fill the gap: 'Only a small ______ of applicants were offered a place.'",
+     "o": [
+      "portion of the",
+      "amount",
+      "number in",
+      "deal",
+      "proportion"
+     ],
+     "a": 4,
+     "e": "'A small proportion of applicants' is correct for a countable group. 'Amount' is for uncountable nouns, 'deal' collocates with 'great' ('a great deal of' + uncountable), and the options 'number in' and 'portion of the' create ungrammatical sequences with the following 'of'.",
+     "l": 2
+    },
+    {
+     "q": "Passage: 'The museum's decision to remove entry fees was initially criticised, yet visitor numbers have since doubled, and donations have risen.' What is the writer's attitude to the decision?",
+     "o": [
+      "Implicitly positive, as later outcomes are presented as successes",
+      "Strongly critical",
+      "Completely neutral, with no evaluation",
+      "Confused and uncertain",
+      "Hostile towards museum visitors"
+     ],
+     "a": 0,
+     "e": "'Yet' contrasts early criticism with good outcomes (doubled visitors, more donations), which suggests a favourable view. The writer reports criticism but does not endorse it. Uncertainty and hostility are not expressed, and presenting results as successes is a form of evaluation, so the text is not fully neutral.",
+     "l": 2
+    },
+    {
+     "q": "Fill the gap: 'The two theories differ ______ their explanation of how language is acquired.'",
+     "o": [
+      "on",
+      "at",
+      "from",
+      "in",
+      "with"
+     ],
+     "a": 3,
+     "e": "'Differ in' introduces the aspect in which things are different: 'differ in their explanation'. 'Differ from' introduces the thing compared ('differ from each other'), 'differ with' means disagree with a person, and 'on' and 'at' are not standard here.",
+     "l": 2
+    },
+    {
+     "q": "Multiple Choice, Single Answer. Passage: 'Early maps were as much political statements as navigational tools, often placing the mapmaker's homeland at the centre.' What is the main purpose of the sentence?",
+     "o": [
+      "To explain how to read early maps",
+      "To criticise modern mapmakers",
+      "To show that early maps reflected political views as well as geography",
+      "To prove that early maps were inaccurate in every detail",
+      "To describe navigation methods at sea"
+     ],
+     "a": 2,
+     "e": "The sentence claims early maps had a political function, illustrated by centring the homeland. It gives no reading instructions, does not mention modern mapmakers, does not claim total inaccuracy, and does not describe navigation methods.",
+     "l": 2
+    },
+    {
+     "q": "Fill the gap: 'The report was ______ by a team of independent experts.'",
+     "o": [
+      "compiling",
+      "compile",
+      "compilation",
+      "compiler",
+      "compiled"
+     ],
+     "a": 4,
+     "e": "The passive needs 'was' + past participle: 'was compiled by'. 'Compiling' would make an active continuous form that does not fit 'by a team'. 'Compile' is the base form, and 'compilation' and 'compiler' are nouns.",
+     "l": 2
+    },
+    {
+     "q": "Re-order Paragraphs. (1) This approach, known as spaced repetition, is now built into many language apps. (2) Psychologists have long known that we forget new information rapidly. (3) Reviewing material at increasing intervals, however, slows this decline. (4) Its popularity has prompted debate about whether apps can replace classroom teaching. Which order is correct?",
+     "o": [
+      "2-1-3-4",
+      "2-3-1-4",
+      "3-2-1-4",
+      "2-3-4-1",
+      "1-2-3-4"
+     ],
+     "a": 1,
+     "e": "Sentence 2 opens with a general fact. Sentence 3 contrasts it ('however') and uses 'this decline' to refer to forgetting. Sentence 1's 'This approach' names the method just described. Sentence 4's 'Its popularity' refers to spaced repetition in the apps. So 2-3-1-4.",
+     "l": 3
+    },
+    {
+     "q": "Fill the gap: 'The scheme was abandoned, not because it was ineffective, ______ because it proved too costly to maintain.'",
+     "o": [
+      "and",
+      "or",
+      "though",
+      "but",
+      "yet also"
+     ],
+     "a": 3,
+     "e": "The pattern 'not because X but because Y' corrects a reason. 'And' and 'or' do not express correction, 'though' creates a concessive meaning that breaks the parallel structure, and 'yet also' is not a standard correlative here.",
+     "l": 3
+    },
+    {
+     "q": "Passage: 'While the drug reduced symptoms in most participants, the trial was too short to reveal rare side effects, and its participants were drawn from a single hospital.' Which conclusion is best supported?",
+     "o": [
+      "The trial's findings are promising but limited in duration and generalisability",
+      "The drug is unsafe and should be withdrawn",
+      "The drug failed to reduce symptoms",
+      "Rare side effects were found in most participants",
+      "The trial included patients from many countries"
+     ],
+     "a": 0,
+     "e": "The passage gives a positive result (reduced symptoms) and two limitations: short duration and a single-hospital sample. The best conclusion combines both. Nothing says the drug is unsafe, the result was positive rather than a failure, rare side effects could not be detected, and a single hospital contradicts 'many countries'.",
+     "l": 3
+    },
+    {
+     "q": "Fill the gap: 'Critics argue that the benefits of the policy have been ______, citing data that show only marginal gains.'",
+     "o": [
+      "underrated",
+      "understated",
+      "overlooked",
+      "neglected",
+      "overstated"
+     ],
+     "a": 4,
+     "e": "The evidence ('only marginal gains') suggests the benefits were claimed to be larger than they are, so 'overstated' fits. 'Underrated', 'understated', 'overlooked' and 'neglected' all mean the benefits were given too little attention, which contradicts the critics' evidence.",
+     "l": 3
+    },
+    {
+     "q": "Multiple Choice, Multiple Answers. Passage: 'Remote sensing allows scientists to monitor deforestation across vast areas. However, cloud cover can obscure images, and ground surveys are still needed to confirm what type of vegetation has been lost.' A candidate selects: (i) remote sensing covers large areas, (ii) cloud cover can limit images, (iii) ground surveys are no longer needed. What score does this selection receive if (i) and (ii) are the only correct answers?",
+     "o": [
+      "3 points",
+      "2 points",
+      "1 point",
+      "0 points",
+      "-1 point"
+     ],
+     "a": 2,
+     "e": "Two correct choices earn +2, and the incorrect choice (iii), which contradicts 'ground surveys are still needed', costs -1, giving 1 point. The minimum is zero, so negative totals are impossible. The example shows why adding an uncertain option can cost you a mark.",
+     "l": 3
+    },
+    {
+     "q": "Fill the gap: 'The committee's report, ______ recommendations were largely ignored, has been republished.'",
+     "o": [
+      "whose",
+      "which",
+      "that",
+      "who's",
+      "its"
+     ],
+     "a": 0,
+     "e": "The relative pronoun must show possession: 'the report, whose recommendations...'. 'Which' and 'that' would need a different structure ('the recommendations of which'), 'who's' means 'who is', and 'its' creates a comma splice inside the sentence.",
+     "l": 3
+    },
+    {
+     "q": "Passage: 'The author concedes that standardised tests offer a convenient comparison across schools, but contends that their narrow focus distorts what is taught.' Which word best describes the author's overall position on standardised tests?",
+     "o": [
+      "Enthusiastic",
+      "Indifferent",
+      "Uninformed",
+      "Critical, with a limited concession",
+      "Entirely neutral"
+     ],
+     "a": 3,
+     "e": "'Concedes' introduces a point granted to the other side (convenience), and 'contends ... distorts' gives the author's main, negative view. So the author is critical but acknowledges one benefit. 'Enthusiastic' ignores the criticism, 'indifferent' and 'entirely neutral' ignore the clear stance, and nothing suggests the author is uninformed.",
+     "l": 3
+    },
+    {
+     "q": "Fill the gap: 'Not until the 1990s ______ the importance of gut bacteria fully recognised.'",
+     "o": [
+      "the scientists",
+      "was",
+      "were",
+      "it was",
+      "had been"
+     ],
+     "a": 1,
+     "e": "After a negative adverbial like 'Not until...' at the start, subject–auxiliary inversion is required: 'was the importance ... recognised'. The subject 'the importance' is singular, so 'were' is wrong. 'It was' does not invert, 'had been' lacks the subject position, and 'the scientists' breaks the structure.",
+     "l": 3
+    },
+    {
+     "q": "Re-order Paragraphs. (1) Yet these savings are rarely passed on to consumers. (2) Automation has cut production costs in many factories. (3) Instead, they tend to increase company profits. (4) Economists therefore question whether automation benefits households directly. Which pair of adjacent sentences is correctly ordered?",
+     "o": [
+      "4 then 2",
+      "3 then 1",
+      "2 then 3",
+      "1 then 2",
+      "1 then 3"
+     ],
+     "a": 4,
+     "e": "The full order is 2-1-3-4: automation cuts costs; yet savings are not passed on; instead they raise profits; therefore economists question the benefit. '1 then 3' is a correct pair. '2 then 3' skips sentence 1, and 'they' in 3 would wrongly refer to factories. The other pairs reverse the logic.",
+     "l": 3
+    },
+    {
+     "q": "Fill the gap: 'The new evidence casts ______ on the earlier theory.'",
+     "o": [
+      "shade",
+      "a shadow",
+      "doubt",
+      "darkness",
+      "fear"
+     ],
+     "a": 2,
+     "e": "The fixed expression is 'cast doubt on', meaning make something seem less certain. 'Cast a shadow over' exists but takes 'over' and means spoil, 'shade' and 'darkness' are not used this way, and 'cast fear on' is not a standard collocation.",
+     "l": 3
+    },
+    {
+     "q": "Which strategy is best when you cannot decide between two options in a Reading & Writing: Fill in the Blanks gap?",
+     "o": [
+      "Leave the gap empty",
+      "Check the words around the gap for grammar and collocation, choose, and move on",
+      "Always choose the longest option",
+      "Restart the whole passage",
+      "Choose the option that appears in the passage's title"
+     ],
+     "a": 1,
+     "e": "Each gap is scored separately with no negative marking, so make an informed choice based on grammar and collocation and keep moving to protect time. Empty gaps earn nothing, length is not a reliable clue, restarting wastes time, and the title is not a selection rule.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "upte_listening",
+   "title": "PTE Listening: all eight task types with transcripts and strategies",
+   "minutes": 9,
+   "summary": [
+    [
+     "Section overview",
+     "Listening is the final part of PTE Academic. It includes Summarize Spoken Text, Multiple Choice Multiple Answers, Fill in the Blanks, Highlight Correct Summary, Multiple Choice Single Answer, Select Missing Word, Highlight Incorrect Words and Write from Dictation. Each recording is played once, and you can take notes on the erasable noteboard."
+    ],
+    [
+     "Summarize Spoken Text",
+     "After a short lecture you write a 50–70-word summary in a set time. It is scored for content, form, grammar, vocabulary and spelling, and it feeds listening and writing. Capture the topic, the main points and the conclusion, not every example."
+    ],
+    [
+     "Fill in the Blanks",
+     "A transcript appears with gaps; you type the missing words while listening. Spelling must be correct to earn the mark, so learn common academic words and listen for word endings such as plural -s and past -ed."
+    ],
+    [
+     "Highlight Incorrect Words",
+     "You read a transcript while listening and click words that differ from what the speaker says. Each correct click earns a point and each wrong click loses one, so follow with your eyes and click only clear mismatches."
+    ],
+    [
+     "Write from Dictation",
+     "You hear a short sentence once and type it. Each correctly spelled word in the sentence counts, so even a partial answer earns points. This task contributes strongly to listening and writing scores."
+    ],
+    [
+     "Selection tasks",
+     "Highlight Correct Summary asks you to choose the paragraph that best summarises a recording; Select Missing Word asks you to choose the words replaced by a beep at the end; the multiple-choice tasks test main idea, detail, purpose and attitude. Multiple Choice Multiple Answers has negative marking; single-answer items do not."
+    ],
+    [
+     "Note-taking",
+     "Use symbols and abbreviations (up arrow for increase, 'b/c' for because, 'e.g.' for examples) and note structure words such as 'first', 'however' and 'the main reason'. Notes should record relationships, not full sentences."
+    ],
+    [
+     "Paraphrase in listening",
+     "Options in selection tasks rarely repeat the speaker's exact words. Correct options rephrase the idea; distractors reuse words you heard in a wrong relationship. Listen for meaning, signposting and the speaker's conclusion."
+    ]
+   ],
+   "mustKnow": [
+    "Listening has eight task types and each recording is heard once.",
+    "Summarize Spoken Text: 50–70 words, scored for content, form, grammar, vocabulary, spelling.",
+    "Highlight Incorrect Words and Multiple Choice Multiple Answers: +1 correct, -1 wrong, minimum 0.",
+    "Write from Dictation: a point for each correct word; spelling must be accurate.",
+    "Listening Fill in the Blanks: type the exact word you hear; misspellings score zero for that gap.",
+    "Select Missing Word: a beep replaces the final word or phrase; predict it from the logic of the talk.",
+    "Highlight Correct Summary: the right paragraph covers the main idea and contains no false detail.",
+    "Write from Dictation and Fill in the Blanks feed both listening and writing.",
+    "Notes should capture topic, key points, relationships and conclusion.",
+    "Signpost words (first, however, as a result, to sum up) reveal structure."
+   ],
+   "haps": [
+    {
+     "f": "Scoring of Write from Dictation?",
+     "b": "Each correctly spelled word from the sentence earns credit; partial answers still score.",
+     "hot": true
+    },
+    {
+     "f": "Highlight Incorrect Words: why not click when unsure?",
+     "b": "Each wrong click loses a point (minimum 0), cancelling a correct click.",
+     "hot": true
+    },
+    {
+     "f": "Summarize Spoken Text: length?",
+     "b": "50–70 words; outside the range loses form marks."
+    },
+    {
+     "f": "What does the beep in Select Missing Word replace?",
+     "b": "The last word or group of words of the recording; use the speaker's logic to predict it."
+    },
+    {
+     "f": "Best way to choose in Highlight Correct Summary?",
+     "b": "Eliminate any paragraph with a wrong detail, a missing main point, or an exaggeration; choose the complete, accurate one."
+    },
+    {
+     "f": "Note-taking symbols for listening?",
+     "b": "↑ increase, ↓ decrease, → leads to, b/c because, e.g. example, vs contrast, ∴ therefore."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many times can you hear each recording in PTE Listening?",
+     "o": [
+      "Twice",
+      "As many times as you like",
+      "Once",
+      "Three times",
+      "Twice for long recordings only"
+     ],
+     "a": 2,
+     "e": "Every recording in PTE Academic Listening plays once, so active note-taking and prediction are essential. There is no replay button, and no task offers two or three hearings. Practising with a single hearing is the most realistic preparation.",
+     "l": 1
+    },
+    {
+     "q": "What is the required length of a Summarize Spoken Text response?",
+     "o": [
+      "50–70 words",
+      "5–75 words",
+      "200–300 words",
+      "One word",
+      "100–150 words"
+     ],
+     "a": 0,
+     "e": "Summarize Spoken Text asks for 50–70 words. 5–75 words is the limit for Summarize Written Text (one sentence), and 200–300 words is Write Essay. One word fits Answer Short Question, and 100–150 words is not a PTE requirement.",
+     "l": 1
+    },
+    {
+     "q": "Write from Dictation. Transcript: 'Assignments must be submitted before the deadline.' Which typed answer earns full credit?",
+     "o": [
+      "Assignments must submitted before the deadline.",
+      "Assignment must be submited before the deadline.",
+      "Assignments should be submitted before the deadline.",
+      "Assignments must be submitted by the deadline.",
+      "Assignments must be submitted before the deadline."
+     ],
+     "a": 4,
+     "e": "Only the last option reproduces every word with correct spelling. Others drop 'be', misspell 'submitted' and change 'Assignments' to singular, replace 'must' with 'should', or change 'before' to 'by'. Each wrong or missing word loses credit in this word-based task.",
+     "l": 1
+    },
+    {
+     "q": "Fill in the Blanks (listening). Transcript: '...the results were statistically significant...' Your text shows: 'the results were statistically ______'. Which answer earns the mark?",
+     "o": [
+      "signifacant",
+      "significant",
+      "signified",
+      "significance",
+      "important"
+     ],
+     "a": 1,
+     "e": "You must type the exact word heard, spelled correctly: 'significant'. 'Signifacant' is misspelled and scores nothing. 'Signified' and 'significance' are different forms, and 'important' is a synonym, not the word spoken.",
+     "l": 1
+    },
+    {
+     "q": "What happens in Highlight Incorrect Words?",
+     "o": [
+      "You type the words you hear",
+      "You choose a summary paragraph",
+      "You select a missing final word",
+      "You click words in a transcript that differ from what the speaker says",
+      "You answer a spoken question"
+     ],
+     "a": 3,
+     "e": "You read along with a transcript and click the words that do not match the audio. Typing words is Fill in the Blanks or Write from Dictation, choosing a paragraph is Highlight Correct Summary, the missing final word is Select Missing Word, and spoken answers belong to Part 1.",
+     "l": 1
+    },
+    {
+     "q": "Which Listening task has negative marking?",
+     "o": [
+      "Highlight Incorrect Words",
+      "Write from Dictation",
+      "Select Missing Word",
+      "Highlight Correct Summary",
+      "Multiple Choice, Single Answer"
+     ],
+     "a": 0,
+     "e": "Highlight Incorrect Words (like Multiple Choice, Multiple Answers) gives +1 for each correct click and -1 for each incorrect one, with a minimum of zero. The other listed tasks have no negative marking: single-answer tasks are right or wrong and dictation is scored word by word.",
+     "l": 1
+    },
+    {
+     "q": "Select Missing Word. Transcript: 'Because the bridge was closed for repairs, most commuters had to take a much longer ... [beep]'. Which option best completes it?",
+     "o": [
+      "bridge",
+      "repairs",
+      "route",
+      "commuter",
+      "closure"
+     ],
+     "a": 2,
+     "e": "The logic is that a closed bridge forces a longer way to travel, so 'route' fits after 'a much longer'. 'Bridge', 'repairs' and 'commuter' repeat words from the recording but do not make sense in the gap, and 'a much longer closure' changes the meaning.",
+     "l": 1
+    },
+    {
+     "q": "Which note-taking symbol is most useful for 'leads to' or 'causes'?",
+     "o": [
+      "?",
+      "=",
+      "%",
+      "#",
+      "→"
+     ],
+     "a": 4,
+     "e": "An arrow (→) is the common shorthand for causation or sequence: 'deforestation → soil erosion'. A question mark marks doubt, '=' means equals, '%' is percent and '#' is a number sign. Using consistent symbols lets you note relationships quickly.",
+     "l": 1
+    },
+    {
+     "q": "Write from Dictation. You hear the sentence but miss two words in the middle. What should you do?",
+     "o": [
+      "Leave the response blank",
+      "Type all the words you are sure of in the correct order",
+      "Type a different sentence with the same meaning",
+      "Type only the first word",
+      "Write a note saying the audio was too fast"
+     ],
+     "a": 1,
+     "e": "Scoring is word-based, so typing every word you caught, spelled correctly, still earns partial credit. A blank earns nothing, a paraphrase loses words, a single word wastes the points you could have earned, and comments are not scored.",
+     "l": 1
+    },
+    {
+     "q": "Multiple Choice, Single Answer. Transcript: 'Today I'll explain why honeybees perform a \"waggle dance\": it tells other bees the direction and distance of food.' What is the talk mainly about?",
+     "o": [
+      "The life cycle of honeybees",
+      "Why bees sting",
+      "How to keep bees at home",
+      "How honeybees communicate the location of food",
+      "Different kinds of dance music"
+     ],
+     "a": 3,
+     "e": "The speaker states the topic directly: the waggle dance tells other bees the direction and distance of food, which is communication about food location. Life cycles, stinging and beekeeping are not mentioned, and 'dance music' misreads the metaphor.",
+     "l": 1
+    },
+    {
+     "q": "Which signpost phrase usually introduces the speaker's conclusion?",
+     "o": [
+      "For example",
+      "Firstly",
+      "To sum up",
+      "On the other hand",
+      "In addition"
+     ],
+     "a": 2,
+     "e": "'To sum up' signals a conclusion or summary. 'For example' introduces an illustration, 'firstly' begins a list, 'on the other hand' introduces a contrast, and 'in addition' adds a point. Recognising signposts helps you place notes in the right part of your summary.",
+     "l": 1
+    },
+    {
+     "q": "Summarize Spoken Text. A lecture explains that cities are hotter than rural areas (urban heat island), names causes such as dark surfaces and lack of vegetation, and proposes green roofs and reflective paving. Which summary is best?",
+     "o": [
+      "The lecture explained the urban heat island effect, whereby cities are warmer than surrounding rural areas because dark surfaces absorb heat and vegetation is scarce. To reduce this effect, the speaker recommended solutions such as green roofs and reflective paving, which can lower temperatures and improve comfort for urban residents.",
+      "Cities are hot.",
+      "The lecture was about green roofs, which are roofs with plants on them that some people like.",
+      "The speaker talked about many interesting things about weather and climate in different countries around the world and their history.",
+      "Rural areas are colder because there are more animals and farms there than in cities."
+     ],
+     "a": 0,
+     "e": "The first option covers topic, causes and solutions in about 55 words with good grammar. 'Cities are hot' is far too short. The third covers only one solution. The fourth is vague and off-topic, and the fifth invents an incorrect cause.",
+     "l": 2
+    },
+    {
+     "q": "Highlight Correct Summary. A talk says that sleep deprivation reduces memory consolidation and that even short naps can partly restore learning. Which summary is most accurate?",
+     "o": [
+      "Sleep has no effect on memory.",
+      "Naps are more important than night-time sleep.",
+      "Lack of sleep improves learning over time.",
+      "Insufficient sleep harms memory consolidation, though short naps can help recover some learning.",
+      "Memory consolidation happens only during exercise."
+     ],
+     "a": 3,
+     "e": "The correct summary keeps both ideas: harm from sleep loss and partial recovery from naps. Option one contradicts the talk, option two exaggerates the role of naps, option three reverses the claim, and the last introduces an unrelated idea.",
+     "l": 2
+    },
+    {
+     "q": "Highlight Incorrect Words. Audio: 'The survey found that most students prefer printed textbooks.' Transcript: 'The survey found that many students prefer digital textbooks.' Which words should you click?",
+     "o": [
+      "survey, found",
+      "many, digital",
+      "students, textbooks",
+      "prefer, survey",
+      "found, many, students"
+     ],
+     "a": 1,
+     "e": "Compare word by word: 'most' became 'many' and 'printed' became 'digital'. Those two words should be clicked. The other words match the audio, so clicking them would cost a point each under negative marking.",
+     "l": 2
+    },
+    {
+     "q": "Fill in the Blanks (listening). The speaker says 'governments have introduced subsidies'. You type 'subsidy'. What is the result?",
+     "o": [
+      "Full credit because the meaning is similar",
+      "Half a point",
+      "Full credit because only the stem is checked",
+      "Credit only if the rest of the passage is perfect",
+      "No credit for that gap, because the word form differs"
+     ],
+     "a": 4,
+     "e": "Each gap needs the exact word spoken, so a missing plural -ies means the gap is wrong. There is no half credit for a near match, scoring is not based on word stems, and other gaps do not affect this one. Listen carefully for endings.",
+     "l": 2
+    },
+    {
+     "q": "Multiple Choice, Multiple Answers. Transcript: 'Microfinance can help small businesses grow and can empower women entrepreneurs. However, high interest rates sometimes trap borrowers in debt.' Which option lists only points made by the speaker?",
+     "o": [
+      "Microfinance always eliminates poverty; it empowers women",
+      "Microfinance is only for large companies; interest rates are low",
+      "Microfinance can help small businesses grow; high interest can trap borrowers in debt",
+      "Microfinance is banned in most countries; it empowers women",
+      "Interest rates are irrelevant; small businesses cannot borrow"
+     ],
+     "a": 2,
+     "e": "Only the third option contains two claims both made by the speaker. 'Always eliminates poverty' overstates, 'only for large companies' and 'interest rates are low' contradict the talk, 'banned in most countries' is invented, and 'small businesses cannot borrow' contradicts the topic.",
+     "l": 2
+    },
+    {
+     "q": "Select Missing Word. Transcript: 'Many early inventions were dismissed as toys, yet some, like the telephone, went on to transform ... [beep]'. Which option is best?",
+     "o": [
+      "the way people communicate",
+      "toys into games",
+      "early inventions",
+      "a small room",
+      "the price of telephones"
+     ],
+     "a": 0,
+     "e": "The speaker contrasts early dismissal with later impact; the telephone's transformation concerns communication. 'Toys into games' misreads the contrast, 'early inventions' repeats words without meaning, 'a small room' is irrelevant, and the price of telephones is not the point of the sentence.",
+     "l": 2
+    },
+    {
+     "q": "Which is the most efficient note for: 'Tourism has increased by about 30 percent, mainly because of cheaper flights'?",
+     "o": [
+      "Tourism has increased by about thirty percent mainly because",
+      "Tourism 30",
+      "Flights cheap tourism",
+      "Tourism ↑ ~30% b/c cheaper flights",
+      "30% flights"
+     ],
+     "a": 3,
+     "e": "The note keeps topic, direction, size and cause with symbols. The first is too slow to write. 'Tourism 30' loses direction and cause, 'Flights cheap tourism' loses the relationship and the number, and '30% flights' reverses what grew.",
+     "l": 2
+    },
+    {
+     "q": "Multiple Choice, Single Answer. Transcript: 'Some argue that remote work harms creativity, but our data show teams were just as innovative, provided they met in person once a month.' What is the speaker's view?",
+     "o": [
+      "Remote work always harms creativity",
+      "Remote work can support innovation if combined with occasional in-person meetings",
+      "Teams should never meet in person",
+      "Creativity cannot be measured",
+      "Remote work is only suitable for managers"
+     ],
+     "a": 1,
+     "e": "'But our data show' introduces the speaker's view, with the condition 'provided they met in person once a month'. The first option is the view the speaker rejects. 'Never meet' contradicts the condition, and measurement or managers are not discussed.",
+     "l": 2
+    },
+    {
+     "q": "Write from Dictation. Transcript: 'Research methods vary across different academic disciplines.' Which typed response loses the most points?",
+     "o": [
+      "Research methods vary across different academic disciplines.",
+      "Research methods vary across different academic disciplins.",
+      "Research method vary across different academic disciplines.",
+      "Research methods vary across academic disciplines.",
+      "Methods differ in many subjects."
+     ],
+     "a": 4,
+     "e": "The last option keeps almost none of the original words, so it earns the least. The others lose one word each: a misspelling ('disciplins'), a missing plural ('method'), or an omitted word ('different'), while the first is perfect. Never paraphrase in dictation.",
+     "l": 2
+    },
+    {
+     "q": "Summarize Spoken Text. Which feature most improves the content score?",
+     "o": [
+      "Copying the first sentence of the lecture exactly",
+      "Including every number mentioned",
+      "Covering the main topic, key points and the speaker's conclusion in your own words",
+      "Writing exactly 50 words regardless of content",
+      "Adding your own opinion on the topic"
+     ],
+     "a": 2,
+     "e": "Content is judged on how well the summary represents the lecture's main points. Copying one sentence misses the rest, listing every number crowds out key ideas, word count serves form not content, and personal opinions are not requested.",
+     "l": 2
+    },
+    {
+     "q": "Highlight Incorrect Words. While reading along you lose your place for a moment. What is the best action?",
+     "o": [
+      "Find your place again and continue, clicking only words you clearly heard differently",
+      "Click every word in the lost section",
+      "Click random words to improve your chances",
+      "Stop the task",
+      "Click all long words"
+     ],
+     "a": 0,
+     "e": "Because each wrong click costs a point, guessing or clicking many words is risky. Recover your place using the next clearly heard word and continue. You cannot stop the task, and word length has nothing to do with whether a word is incorrect.",
+     "l": 2
+    },
+    {
+     "q": "Highlight Correct Summary. A lecture argues that the printing press spread literacy, enabled the scientific revolution by allowing results to be shared, but also spread misinformation. Which summary is best?",
+     "o": [
+      "The printing press was invented to spread misinformation.",
+      "The printing press had no effect on science.",
+      "The printing press increased literacy and nothing else.",
+      "The printing press broadened literacy and accelerated science by circulating findings, although it also helped false information spread.",
+      "The printing press reduced literacy but helped science."
+     ],
+     "a": 3,
+     "e": "The correct summary includes all three points with the right balance. The first misstates the purpose, the second contradicts the science point, the third omits two points, and the fifth reverses the effect on literacy.",
+     "l": 3
+    },
+    {
+     "q": "Summarize Spoken Text. A candidate writes 82 words with excellent content. What is the likely effect?",
+     "o": [
+      "The form score is reduced because the response exceeds 70 words",
+      "A bonus for detail",
+      "No effect, because only content is scored",
+      "The response is converted to a Write Essay score",
+      "The last 12 words are deleted automatically"
+     ],
+     "a": 0,
+     "e": "The form trait requires 50–70 words; exceeding it lowers the form score. There is no bonus for length, other traits are also scored, responses are not transferred to other tasks, and the system does not trim answers. Practise cutting minor examples.",
+     "l": 3
+    },
+    {
+     "q": "Select Missing Word. Transcript: 'At first, the coastal town relied on fishing. As fish stocks declined, it turned to tourism, and today most local jobs depend on ... [beep]'. Which option is best?",
+     "o": [
+      "fishing boats",
+      "declining fish stocks",
+      "visitors",
+      "the coast guard",
+      "factory work"
+     ],
+     "a": 2,
+     "e": "The talk traces a shift from fishing to tourism, so today's jobs depend on visitors. 'Fishing boats' and 'declining fish stocks' belong to the past stage, while 'the coast guard' and 'factory work' are not mentioned. The final word typically completes the logic of the whole recording.",
+     "l": 3
+    },
+    {
+     "q": "Highlight Incorrect Words. You click four words; three are genuinely incorrect and one matches the audio. What is your score for the item?",
+     "o": [
+      "4",
+      "3",
+      "1",
+      "0",
+      "2"
+     ],
+     "a": 4,
+     "e": "Three correct clicks give +3 and the wrong click gives -1, so the item scores 2. The minimum is zero, but here the total is positive. This shows why uncertain clicks reduce scores.",
+     "l": 3
+    },
+    {
+     "q": "Multiple Choice, Single Answer. Transcript: 'It would be tempting to conclude that the policy caused the fall in crime. Yet crime fell just as sharply in neighbouring regions with no such policy.' What does the speaker imply?",
+     "o": [
+      "The policy definitely reduced crime",
+      "The fall in crime may not be due to the policy",
+      "Neighbouring regions had higher crime",
+      "Crime rose after the policy",
+      "The policy was copied by neighbouring regions"
+     ],
+     "a": 1,
+     "e": "'It would be tempting to conclude' introduces a conclusion the speaker doubts; the comparison with regions that had no policy suggests another cause. The first option is the tempting but rejected conclusion. The others contradict 'crime fell just as sharply' and 'no such policy'.",
+     "l": 3
+    },
+    {
+     "q": "Fill in the Blanks (listening). The speaker says: 'these phenomena are well documented'. Which typed sequence earns full credit for two gaps ('these ___ are well ___')?",
+     "o": [
+      "phenomenon / documented",
+      "phenomena / documentated",
+      "phenomenons / documented",
+      "phenomena / documented",
+      "phenomena / documents"
+     ],
+     "a": 3,
+     "e": "The plural of 'phenomenon' is 'phenomena', and the participle is 'documented'. 'Phenomenon' is singular and would also clash with 'are'; 'phenomenons' is non-standard; 'documentated' and 'documents' are wrong forms. Irregular academic plurals (criteria, data, analyses) are frequent traps.",
+     "l": 3
+    },
+    {
+     "q": "Summarize Spoken Text. Which sentence shows the best grammatical control for a summary of a lecture on glacier retreat?",
+     "o": [
+      "The speaker say glaciers is melting fast and it cause sea level rise.",
+      "Glaciers. Melting. Sea levels.",
+      "The speaker explained that glaciers are retreating rapidly, which contributes to rising sea levels and threatens water supplies downstream.",
+      "Glaciers melting because of temperature and it is problem.",
+      "The speaker explained that glaciers retreating rapidly which contribute to rising sea levels."
+     ],
+     "a": 2,
+     "e": "The third option is accurate and complex: a reporting verb, a 'that' clause and a non-defining relative clause. The first has agreement errors, the second is fragments, the fourth lacks verbs and articles, and the fifth is missing 'are' and has a broken relative clause.",
+     "l": 3
+    },
+    {
+     "q": "Multiple Choice, Multiple Answers. You are sure of one answer and only 50% sure of a second. Considering the scoring rule, what is the expected effect of adding the second answer?",
+     "o": [
+      "On average it neither gains nor loses, so choosing it adds risk without expected benefit",
+      "It always earns a bonus point",
+      "It doubles your score",
+      "It has no possible effect",
+      "It cancels your sure answer only if both are wrong"
+     ],
+     "a": 0,
+     "e": "With +1 for correct and -1 for incorrect, a 50% guess has an expected value of zero (0.5 × 1 + 0.5 × −1 = 0) and adds variance. There is no bonus or doubling, and a wrong choice definitely changes the score. Only add options when you have positive evidence.",
+     "l": 3
+    },
+    {
+     "q": "Highlight Correct Summary. Which feature most often makes a wrong summary look attractive?",
+     "o": [
+      "It is shorter than the others",
+      "It contains no key words from the talk",
+      "It is written in the passive voice",
+      "It mentions the speaker's name",
+      "It reuses many words from the recording but changes the relationship between ideas"
+     ],
+     "a": 4,
+     "e": "Wrong summaries typically echo vocabulary you heard but reverse a cause, exaggerate a claim or attach a detail to the wrong idea. Length and voice are not reliable clues, a summary with no key words is easy to reject, and the speaker's name is rarely given.",
+     "l": 3
+    },
+    {
+     "q": "Write from Dictation. Transcript: 'The library's opening hours will be extended during the examination period.' Which response contains exactly one word error?",
+     "o": [
+      "The library opening hours will be extend during the examination period.",
+      "The library's opening hours will be extended in the examination period.",
+      "The library's opening hours will extended during the exam period.",
+      "Library's opening hours extended during the examination period.",
+      "The library's opening hour will be extend during the examination period."
+     ],
+     "a": 1,
+     "e": "The second option changes only 'during' to 'in', so one word is lost. The first has two errors ('library' without 's and 'extend'). The third omits 'be' and shortens 'examination' to 'exam'. The fourth omits 'The', 'will' and 'be'. The fifth has 'hour' and 'extend'. Small grammatical endings count as word errors in dictation.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "upte_skills",
+   "title": "PTE enabling skills: academic vocabulary, collocations, grammar, spelling and scoring logic",
+   "minutes": 9,
+   "summary": [
+    [
+     "Score structure",
+     "PTE Academic reports an overall score and four communicative skill scores (Listening, Reading, Speaking, Writing) on a 10–90 scale. Separate enabling-skills scores such as grammar and spelling were removed from the score report in late 2021, but these skills are still assessed inside individual tasks and drive your results."
+    ],
+    [
+     "Integrated tasks",
+     "Because many tasks contribute to two skills, enabling skills have a multiplying effect. Spelling, for example, affects Write from Dictation, Fill in the Blanks, Summarize Spoken Text, Summarize Written Text and Write Essay, so one weakness can lower both listening and writing."
+    ],
+    [
+     "Partial credit and negative marking",
+     "Some tasks are scored right or wrong, others give partial credit (each correct word or each correct pair), and two give negative marks for wrong choices (Multiple Choice, Multiple Answers in Reading and Listening, and Highlight Incorrect Words). Knowing which is which shapes how you guess."
+    ],
+    [
+     "Academic vocabulary",
+     "PTE texts draw on general academic vocabulary such as analyse, significant, factor, approach, evidence and assume. Learn words with their family (analyse, analysis, analytical) and their grammar patterns (depend on, focus on, consist of)."
+    ],
+    [
+     "Collocations",
+     "Many gap items test which words naturally go together: conduct research, draw a conclusion, play a role, pose a risk, raise awareness, a sharp rise, heavy traffic, widespread support. Collocation knowledge often decides between two grammatically possible options."
+    ],
+    [
+     "Grammar for scores",
+     "Accuracy in agreement, tense, articles, relative clauses and sentence boundaries protects written scores; range (conditionals, passives, participle clauses, inversion) raises them. Comma splices and fragments are common reasons for lost marks in summaries."
+    ],
+    [
+     "Spelling",
+     "Use consistent standard spelling (British or American) and learn high-frequency problem words: accommodation, environment, government, necessary, separate, occurrence, receive, criteria, phenomena. Irregular plurals and doubled consonants are typical traps."
+    ],
+    [
+     "Discourse markers",
+     "Linking words such as however, therefore, whereas, moreover, for instance and consequently signal relationships. They help in Re-order Paragraphs, gap tasks and listening, and they make essays and summaries coherent."
+    ]
+   ],
+   "mustKnow": [
+    "PTE scores range from 10 to 90 overall and for each communicative skill.",
+    "Enabling-skills scores were removed from the report in November 2021, but the skills are still scored within tasks.",
+    "Negative marking: Multiple Choice, Multiple Answers (Reading and Listening) and Highlight Incorrect Words.",
+    "Partial credit: fill-in-the-blank gaps, Write from Dictation words, Re-order Paragraphs pairs.",
+    "Collocations: conduct research, draw a conclusion, pose a threat, play a role, raise awareness.",
+    "'Data', 'criteria' and 'phenomena' are plurals; 'evidence', 'research' and 'information' are uncountable.",
+    "A comma cannot join two independent clauses; use a connector or a semicolon.",
+    "Learn word families: analyse (v), analysis (n), analytical (adj), analytically (adv).",
+    "However, therefore and moreover are adverbs; although, whereas and because join clauses.",
+    "Be consistent with one spelling system (British or American)."
+   ],
+   "haps": [
+    {
+     "f": "Which PTE tasks have negative marking?",
+     "b": "Multiple Choice, Multiple Answers (Reading and Listening) and Highlight Incorrect Words: +1 correct, -1 wrong, minimum 0.",
+     "hot": true
+    },
+    {
+     "f": "Is 'researches' or 'evidences' correct in academic writing?",
+     "b": "Usually no: 'research', 'evidence' and 'information' are uncountable. Say 'studies' or 'pieces of evidence'.",
+     "hot": true
+    },
+    {
+     "f": "Comma splice example and fix?",
+     "b": "Wrong: 'Costs rose, sales fell.' Right: 'Costs rose, while sales fell.' or 'Costs rose; sales fell.'"
+    },
+    {
+     "f": "Five key academic collocations?",
+     "b": "conduct research, draw a conclusion, pose a threat, play a role, raise awareness."
+    },
+    {
+     "f": "Score scale of PTE Academic?",
+     "b": "10–90 for the overall score and for each of Listening, Reading, Speaking and Writing."
+    },
+    {
+     "f": "However vs although?",
+     "b": "'Although' joins two clauses in one sentence; 'however' links two sentences: 'It rained. However, we went.'"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the score range for the PTE Academic overall score?",
+     "o": [
+      "0–9",
+      "10–90",
+      "0–120",
+      "1–6",
+      "200–800"
+     ],
+     "a": 1,
+     "e": "PTE Academic reports the overall score and each skill score on a 10–90 scale. 0–9 resembles IELTS bands, 0–120 the older TOEFL iBT scale, 1–6 the newer TOEFL band scale, and 200–800 is used by other admissions tests.",
+     "l": 1
+    },
+    {
+     "q": "Which four communicative skills appear on the PTE Academic score report?",
+     "o": [
+      "Grammar, Vocabulary, Spelling, Fluency",
+      "Reading, Writing, Grammar, Pronunciation",
+      "Speaking, Listening, Spelling, Discourse",
+      "Listening, Reading, Speaking, Writing",
+      "Content, Form, Fluency, Pronunciation"
+     ],
+     "a": 3,
+     "e": "The report shows Listening, Reading, Speaking and Writing plus the overall score. Grammar, spelling, vocabulary, fluency and pronunciation are traits assessed inside tasks; separate enabling-skills scores are no longer reported. Content and form are scoring traits, not report categories.",
+     "l": 1
+    },
+    {
+     "q": "Choose the correct collocation: 'The researchers ______ a conclusion from the data.'",
+     "o": [
+      "drew",
+      "pulled",
+      "made up",
+      "took up",
+      "got"
+     ],
+     "a": 0,
+     "e": "'Draw a conclusion' is the fixed collocation. 'Pulled' and 'got' are not used with 'conclusion' in this sense, 'made up' means invented, and 'took up' means started or occupied. 'Reach a conclusion' and 'come to a conclusion' are also acceptable alternatives.",
+     "l": 1
+    },
+    {
+     "q": "Which word is spelled correctly?",
+     "o": [
+      "enviroment",
+      "goverment",
+      "neccessary",
+      "seperate",
+      "accommodation"
+     ],
+     "a": 4,
+     "e": "'Accommodation' (double c, double m) is correct. The others are classic misspellings: environment (n before m), government (n before m), necessary (one c, double s), separate (par in the middle). These words appear often in academic texts and dictation.",
+     "l": 1
+    },
+    {
+     "q": "Which sentence about evidence and data is grammatically correct?",
+     "o": [
+      "The data shows clear trends and are reliable.",
+      "The informations was useful.",
+      "The evidence suggests that the policy worked.",
+      "The researches was published last year.",
+      "The criterias is clear."
+     ],
+     "a": 2,
+     "e": "'Evidence' is uncountable and takes a singular verb: 'The evidence suggests'. The first sentence mixes singular and plural verbs. 'Informations' and 'researches' are wrong as plurals in academic English, and 'criterias' is a double plural; the singular is 'criterion', the plural 'criteria'.",
+     "l": 1
+    },
+    {
+     "q": "Which word best completes the sentence? 'Smoking ______ a serious risk to health.'",
+     "o": [
+      "makes",
+      "poses",
+      "does",
+      "puts",
+      "gives"
+     ],
+     "a": 1,
+     "e": "'Pose a risk' is the standard collocation. 'Make', 'do', 'put' and 'give' are frequent verbs and therefore typical distractors, but none is used with 'risk' in this meaning in academic English.",
+     "l": 1
+    },
+    {
+     "q": "Which linking word shows contrast?",
+     "o": [
+      "Therefore",
+      "Moreover",
+      "For instance",
+      "Nevertheless",
+      "Consequently"
+     ],
+     "a": 3,
+     "e": "'Nevertheless' signals contrast or concession: something is true despite what was said before. 'Therefore' and 'consequently' express result, 'moreover' adds a point, and 'for instance' introduces an example.",
+     "l": 1
+    },
+    {
+     "q": "Which is the noun form in this word family: analyse, analysis, analytical, analytically?",
+     "o": [
+      "analysis",
+      "analyse",
+      "analytical",
+      "analytically",
+      "analysed"
+     ],
+     "a": 0,
+     "e": "'Analysis' is the noun ('a detailed analysis'). 'Analyse' is the verb, 'analysed' its past form, 'analytical' the adjective and 'analytically' the adverb. Recognising word families helps you choose the right form in gap tasks.",
+     "l": 1
+    },
+    {
+     "q": "What is the plural of 'phenomenon'?",
+     "o": [
+      "phenomenons",
+      "phenomenas",
+      "phenomenes",
+      "phenomenon",
+      "phenomena"
+     ],
+     "a": 4,
+     "e": "'Phenomena' is the plural, from Greek. Similar irregular plurals include criterion/criteria and analysis/analyses. 'Phenomenons' is non-standard, and 'phenomenas' and 'phenomenes' are incorrect forms.",
+     "l": 1
+    },
+    {
+     "q": "Choose the correct preposition: 'The study focuses ______ teenagers' use of social media.'",
+     "o": [
+      "at",
+      "in",
+      "on",
+      "to",
+      "for"
+     ],
+     "a": 2,
+     "e": "The verb 'focus' takes 'on': 'focus on something'. 'At', 'in', 'to' and 'for' are not used after 'focus' with this meaning. Verb + preposition patterns are frequently tested in fill-in-the-blank tasks.",
+     "l": 1
+    },
+    {
+     "q": "Which sentence uses 'however' correctly?",
+     "o": [
+      "However the plan was cheap it failed.",
+      "The plan was cheap. However, it failed.",
+      "The plan was cheap however it failed.",
+      "The plan, however was, cheap it failed.",
+      "However, cheap the plan, failed."
+     ],
+     "a": 1,
+     "e": "'However' is a linking adverb that connects two sentences and is followed by a comma when it starts a sentence. The first and third use it like 'although' to join clauses without proper punctuation, and the last two have broken structures.",
+     "l": 1
+    },
+    {
+     "q": "Which of these sentences about prices and wages contains a comma splice?",
+     "o": [
+      "Prices rose sharply, while wages stayed flat.",
+      "Prices rose sharply; wages stayed flat.",
+      "Although prices rose sharply, wages stayed flat.",
+      "Prices rose sharply, wages stayed flat.",
+      "Prices rose sharply, but wages stayed flat."
+     ],
+     "a": 3,
+     "e": "A comma splice joins two independent clauses with only a comma, as in 'Prices rose sharply, wages stayed flat.' The other options fix it with a subordinator (while, although), a semicolon or a coordinator (but). Comma splices can affect grammar scores in summaries and essays.",
+     "l": 2
+    },
+    {
+     "q": "Choose the best word: 'There is ______ support among scientists for stricter emission limits.'",
+     "o": [
+      "widespread",
+      "wide-ranged",
+      "broadly",
+      "spread",
+      "largely"
+     ],
+     "a": 0,
+     "e": "'Widespread support' is a strong adjective + noun collocation. 'Wide-ranged' is not standard, 'broadly' and 'largely' are adverbs and cannot modify a noun, and 'spread' is a verb or noun.",
+     "l": 2
+    },
+    {
+     "q": "In Multiple Choice, Multiple Answers, a candidate selects three options: two correct and one incorrect. What is the score?",
+     "o": [
+      "3",
+      "2",
+      "0",
+      "-1",
+      "1"
+     ],
+     "a": 4,
+     "e": "Each correct option gives +1 (2 points) and the incorrect one gives -1, leaving 1 point. Scores cannot fall below zero, but here the total is positive. The same logic applies to Highlight Incorrect Words.",
+     "l": 2
+    },
+    {
+     "q": "A Re-order Paragraphs item has five boxes. The candidate gets three adjacent pairs right out of four possible pairs. How is this scored?",
+     "o": [
+      "Zero, because the order is not perfect",
+      "Full marks, because most is right",
+      "Three points for the three correct pairs",
+      "One point for the first sentence only",
+      "Minus one for the wrong pair"
+     ],
+     "a": 2,
+     "e": "Re-order Paragraphs is scored by correct adjacent pairs, so three correct pairs earn three points out of four. It is not all-or-nothing, it does not give full marks for a partly correct order, the first sentence alone is not the unit of scoring, and there is no negative marking.",
+     "l": 2
+    },
+    {
+     "q": "Choose the correct form: 'If governments ______ more in public transport, congestion would fall.'",
+     "o": [
+      "will invest",
+      "invested",
+      "invest will",
+      "would invest",
+      "have invested"
+     ],
+     "a": 1,
+     "e": "This is a second conditional (hypothetical present/future): if + past simple, would + base verb. 'Invested' is correct. 'Will invest' and 'would invest' do not belong in the if-clause here, 'invest will' is ungrammatical, and 'have invested' mixes conditional types.",
+     "l": 2
+    },
+    {
+     "q": "Which sentence shows the most appropriate academic register?",
+     "o": [
+      "Loads of people think the policy is rubbish.",
+      "The policy is kind of bad, to be honest.",
+      "Everyone hates the policy, obviously.",
+      "The policy has been widely criticised for its limited impact.",
+      "The policy sucks and people know it."
+     ],
+     "a": 3,
+     "e": "Academic writing uses precise, neutral language and avoids slang and exaggeration. The fourth sentence uses a passive, a hedged evaluation and accurate vocabulary. The others use informal words (loads, rubbish, kind of, sucks) and sweeping claims (everyone, obviously).",
+     "l": 2
+    },
+    {
+     "q": "Choose the correct word: 'The number of international students ______ grown steadily.'",
+     "o": [
+      "has",
+      "have",
+      "are",
+      "were",
+      "having"
+     ],
+     "a": 0,
+     "e": "The subject is 'The number', which is singular, so 'has grown'. Compare 'A number of students have arrived', where 'a number of' means 'several' and takes a plural verb. 'Are' and 'were' cannot form the present perfect, and 'having' is not finite.",
+     "l": 2
+    },
+    {
+     "q": "Which pair of words is commonly confused in PTE gap tasks because they sound the same but differ in spelling and meaning?",
+     "o": [
+      "research / study",
+      "rise / increase",
+      "show / indicate",
+      "economy / finance",
+      "principal / principle"
+     ],
+     "a": 4,
+     "e": "'Principal' (main; head of a school) and 'principle' (a basic rule or belief) sound the same but differ in meaning and use. The other pairs are near-synonyms rather than easily confused spellings. Similar pairs include affect/effect, complement/compliment and stationary/stationery.",
+     "l": 2
+    },
+    {
+     "q": "Which sentence uses the passive correctly?",
+     "o": [
+      "The results was analysed by two researchers.",
+      "The results analysed by two researchers.",
+      "The results were analysed by two researchers.",
+      "The results were analyse by two researchers.",
+      "The results have analysing by two researchers."
+     ],
+     "a": 2,
+     "e": "A passive needs a form of 'be' agreeing with the subject plus a past participle: 'were analysed'. 'Was' does not agree with the plural 'results', the second lacks 'be', the fourth uses the base verb, and the last uses an -ing form.",
+     "l": 2
+    },
+    {
+     "q": "Which word correctly fills the gap? 'The project was a success, ______ the budget was cut halfway through.'",
+     "o": [
+      "however",
+      "even though",
+      "despite",
+      "therefore",
+      "in spite"
+     ],
+     "a": 1,
+     "e": "'Even though' introduces a concessive clause with a subject and verb: 'even though the budget was cut'. 'Despite' and 'in spite of' need a noun phrase, and 'in spite' without 'of' is incomplete. 'However' cannot join two clauses with a comma, and 'therefore' expresses result.",
+     "l": 2
+    },
+    {
+     "q": "Which spelling is correct in both British and American usage?",
+     "o": [
+      "occured",
+      "recieve",
+      "definately",
+      "beginning",
+      "begining"
+     ],
+     "a": 3,
+     "e": "'Beginning' doubles the n because the stress falls on the final syllable of 'begin'. 'Occurred' needs a double r, 'receive' follows 'e before i after c', 'definitely' contains 'finite', and 'begining' lacks the doubled consonant.",
+     "l": 2
+    },
+    {
+     "q": "Which sentence demonstrates the widest grammatical range while remaining accurate?",
+     "o": [
+      "Having reviewed the evidence, the panel concluded that, had the warning signs been heeded, the crisis might have been averted.",
+      "The panel reviewed the evidence and they concluded the crisis was bad.",
+      "The panel reviewed evidence. The crisis could be averted.",
+      "Having reviewed the evidence, the crisis might have been averted.",
+      "If the warning signs were heeded, the crisis would have been averted."
+     ],
+     "a": 0,
+     "e": "The first sentence correctly combines a participle clause, a reported conclusion and an inverted third conditional. The second and third are accurate but basic. The fourth has a dangling participle (the crisis did not review the evidence), and the fifth mixes conditional forms ('were heeded' with 'would have been').",
+     "l": 3
+    },
+    {
+     "q": "Choose the option that best completes the sentence: 'The new treatment is ______ effective than the old one, but it is also considerably more expensive.'",
+     "o": [
+      "marginal more",
+      "marginally much",
+      "marginally more",
+      "more marginally",
+      "most marginally"
+     ],
+     "a": 2,
+     "e": "An adverb of degree modifies the comparative: 'marginally more effective'. 'Marginal' is an adjective and cannot modify 'more'. 'Marginally much' and 'more marginally' are ungrammatical in this position, and 'most' is superlative, which does not fit 'than'.",
+     "l": 3
+    },
+    {
+     "q": "Which word best fits the academic context? 'The findings ______ the hypothesis that diet influences sleep quality.'",
+     "o": [
+      "agree",
+      "approve",
+      "prove for",
+      "confirm to",
+      "corroborate"
+     ],
+     "a": 4,
+     "e": "'Corroborate' means to support or strengthen with evidence and takes a direct object, so it fits perfectly. 'Agree' needs 'with', 'approve' (of) means to accept officially or like, 'prove for' is ungrammatical, and 'confirm to' confuses 'confirm' with 'conform to'.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence correctly uses a non-defining relative clause?",
+     "o": [
+      "The study which was published in 2020 changed the field, it was cited widely.",
+      "The study, which was published in 2020, changed the field.",
+      "The study, that was published in 2020, changed the field.",
+      "The study, which published in 2020, changed the field.",
+      "The study which, was published in 2020 changed the field."
+     ],
+     "a": 1,
+     "e": "Non-defining relative clauses are enclosed by commas and use 'which' (not 'that') for things: the second option. The first has a comma splice, the third wrongly uses 'that' after a comma, the fourth lacks the passive 'was', and the fifth misplaces the commas.",
+     "l": 3
+    },
+    {
+     "q": "In Highlight Incorrect Words, a candidate makes five clicks: two correct and three wrong. What is the score?",
+     "o": [
+      "5",
+      "2",
+      "-1",
+      "0",
+      "1"
+     ],
+     "a": 3,
+     "e": "Two correct clicks give +2 and three wrong clicks give -3, a total of -1. Because the item cannot score below zero, the final score is 0. This shows how careless clicking can wipe out correct answers entirely.",
+     "l": 3
+    },
+    {
+     "q": "Which word completes the sentence with the correct meaning? 'The minister's statement was deliberately ______, allowing it to be interpreted in several ways.'",
+     "o": [
+      "ambiguous",
+      "ambitious",
+      "unanimous",
+      "anonymous",
+      "unambiguous"
+     ],
+     "a": 0,
+     "e": "'Ambiguous' means open to more than one interpretation, which matches 'interpreted in several ways'. 'Ambitious' means having strong goals, 'unanimous' means agreed by all, 'anonymous' means without a name, and 'unambiguous' is the opposite of the meaning needed.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence about scoring logic in PTE is correct?",
+     "o": [
+      "Every task is scored as simply correct or incorrect.",
+      "Negative marking applies to all multiple-choice tasks.",
+      "Some tasks give partial credit, so incomplete answers can still earn points.",
+      "Spelling has no effect on any score since 2021.",
+      "Speaking tasks are never linked to reading or listening scores."
+     ],
+     "a": 2,
+     "e": "Partial credit exists in many tasks, for example per word in dictation, per gap in fill-in-the-blank tasks and per pair in re-ordering. Not all tasks are right/wrong, single-answer multiple choice has no negative marking, spelling still affects writing-related tasks, and several speaking tasks also feed reading or listening.",
+     "l": 3
+    },
+    {
+     "q": "Which discourse marker best fills the gap? 'Wind power is renewable and increasingly cheap. ______, its output depends on weather conditions, which complicates grid management.'",
+     "o": [
+      "Therefore",
+      "Likewise",
+      "In addition",
+      "As a result",
+      "Nonetheless"
+     ],
+     "a": 4,
+     "e": "The second sentence introduces a limitation in contrast to the advantages, so a concessive marker is needed: 'Nonetheless'. 'Therefore' and 'As a result' would present the limitation as a consequence of cheapness, while 'Likewise' and 'In addition' add a similar or further point rather than a contrast.",
+     "l": 3
+    },
+    {
+     "q": "Choose the correct option: 'Scarcely ______ the experiment begun when the power failed.'",
+     "o": [
+      "the team had",
+      "had",
+      "has",
+      "did",
+      "was"
+     ],
+     "a": 1,
+     "e": "'Scarcely ... when' requires inversion with the past perfect: 'Scarcely had the experiment begun when ...'. 'The team had' adds a second subject and does not invert, 'has' is the wrong tense, 'did' would need a base verb ('did ... begin'), and 'was ... begun' would be passive and illogical.",
+     "l": 3
+    },
+    {
+     "q": "Which pair of sentences shows correct use of countable and uncountable nouns?",
+     "o": [
+      "Many researches were done. Much studies followed.",
+      "A lot of informations were available. Few evidence existed.",
+      "Several research was done. Little studies followed.",
+      "Much research was done. Several studies followed.",
+      "Many research was done. A few evidences existed."
+     ],
+     "a": 3,
+     "e": "'Research' is uncountable and takes 'much'; 'studies' is countable and takes 'several'. The other options mix quantifiers incorrectly or wrongly pluralise uncountable nouns (researches, informations, evidences).",
+     "l": 3
+    },
+    {
+     "q": "Which collocation is correct? 'The campaign aims to ______ awareness of mental health issues.'",
+     "o": [
+      "raise",
+      "rise",
+      "arise",
+      "lift up",
+      "grow up"
+     ],
+     "a": 0,
+     "e": "'Raise awareness' is fixed; 'raise' is transitive (takes an object). 'Rise' and 'arise' are intransitive and cannot take 'awareness' as an object, 'lift up' is physical, and 'grow up' means to become an adult. Raise/rise confusion is a frequent PTE gap trap.",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}

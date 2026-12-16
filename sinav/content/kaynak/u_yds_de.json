@@ -1,0 +1,2003 @@
+{
+ "id": "u_yds_de",
+ "name": "YDS/YÖKDİL Almanca II",
+ "color": "0xFF7A3E0B",
+ "topics": [
+  {
+   "id": "uyde_wortschatz",
+   "title": "Kelime bilgisi: Nomen-Verb-Verbindungen, Präpositionalverben, akademik kelimeler",
+   "minutes": 8,
+   "summary": [
+    [
+     "Sınavdaki yeri",
+     "YDS Almanca 80 soru ve 180 dakikadır; testin başındaki kelime soruları ile cloze, cümle tamamlama ve çeviri sorularının büyük kısmı doğrudan kelime bilgisini ölçer. YÖKDİL Almanca'da kelime soruları adayın alanına (fen, sağlık, sosyal) yakın akademik metinlerden gelir. Soru sayılarını her dönem güncel ÖSYM kılavuzundan kontrol edin."
+    ],
+    [
+     "Hedef düzey",
+     "Kelime soruları B2 düzeyinde temel akademik fiillerle başlar, C1 düzeyinde Nomen-Verb-Verbindung, Genitiv fiilleri ve deyimlerle biter. 60 ve üzeri puan hedefleyen aday için yaklaşık 4.000–5.000 kelimelik aktif-pasif bir akademik kelime hazinesi gerekir."
+    ],
+    [
+     "Nomen-Verb-Verbindungen",
+     "Almanca akademik dilde anlamı isim taşır, fiil yalnız işlev görür: eine Entscheidung treffen, Kritik üben, in Kraft treten, in Betracht ziehen, eine Einigung erzielen. Türkçeden çevirerek fiil seçmek (önlem almak → *nehmen) en sık hatadır; kalıplar bütün olarak öğrenilmelidir."
+    ],
+    [
+     "Präpositionalverben",
+     "Edatlı fiillerde edat anlamdan tahmin edilemez: abhängen von, sich interessieren für, zurückführen auf, warnen vor, sich beschäftigen mit. Fiil ile ondan türeyen ismin edatı farklı olabilir: sich interessieren für ama Interesse an. Akkusativ/Dativ ayrımı iki yönlü edatlarda önemlidir."
+    ],
+    [
+     "Önek ve sonekler",
+     "ver-, ent-, er-, zer-, be- önekleri fiilin anlamını değiştirir; -bar, -los, -sam, -lich, -ig sonekleri sıfat türetir. Seçenekler çoğu zaman aynı önekle (verwirklichen/verwechseln/verweigern) ya da aynı kökle kurulur; bu yüzden kök + ek çözümlemesi bilinmeyen kelimeyi tahmin ettirir."
+    ],
+    [
+     "Eş ve zıt anlam",
+     "Eş anlam sorularında altı çizili kelimenin bağlamdaki anlamı esastır (vorläufig = provisorisch). Zıt anlam çeldiricisi neredeyse her soruda bulunur (endgültig). Artış/azalış (Anstieg–Rückgang), olumlu/olumsuz (wirksam–wirkungslos) çiftleri sık sorulur."
+    ],
+    [
+     "Çözüm yöntemi",
+     "Önce boşluğun dil bilgisi işlevini (fiil, isim, sıfat), sonra boşluğun hemen yanındaki eşdizim ipucunu (isim, edat, ayrılabilen önek), en son cümlenin tutumunu (olumlu/olumsuz, neden, karşıtlık) kontrol edin. Seçenek okumaya dil bilgisiyle eleme yaparak başlayın."
+    ],
+    [
+     "Türk adaylara özgü hatalar",
+     "yapmak/etmek kalıplarını machen ile çevirmek (Kritik *machen), Türkçedeki hâl ekine göre edat seçmek (-e bağlı → *auf), sahte eşler (Akt = perde değil belge; Konkurrenz = yarışma değil rekabet) ve ayrılabilen öneki gözden kaçırmak."
+    ]
+   ],
+   "mustKnow": [
+    "Maßnahmen ergreifen/treffen; Kritik üben an; Wert legen auf; eine Einigung erzielen.",
+    "in Kraft treten, in Betracht ziehen, in Frage stellen, in Anspruch nehmen, zur Kenntnis nehmen.",
+    "abhängen von, zurückführen auf, sich aussprechen für/gegen, warnen vor, sich beschäftigen mit.",
+    "sich interessieren für ama Interesse an; sich freuen auf (gelecek) / über (geçmiş, şimdiki).",
+    "Daten erheben, Aufsehen erregen, Prioritäten setzen, eine Entscheidung treffen.",
+    "Genitiv fiilleri: entbehren, bedürfen, gedenken; Genitiv edatları: angesichts, aufgrund, hinsichtlich.",
+    "-los = yoksunluk (wirkungslos), -bar = olanak (spürbar), -sam = eğilim (sparsam).",
+    "Ayrılabilen önek cümle sonundadır (setzt ... voraus); fiili önekle birlikte tanıyın.",
+    "Zıt anlam tuzağı: hemen hemen her eş anlam sorusunda kelimenin zıddı bir seçenek olarak durur.",
+    "Çeviri sorularında özne, fiil, zaman, çatı, kip ve olumsuzluğu tek tek karşılaştırın."
+   ],
+   "haps": [
+    {
+     "f": "önlem almak",
+     "b": "Maßnahmen ergreifen / treffen (nehmen değil)",
+     "hot": true
+    },
+    {
+     "f": "eleştirmek (isimle)",
+     "b": "Kritik üben an + Dativ"
+    },
+    {
+     "f": "yürürlüğe girmek",
+     "b": "in Kraft treten (karşıtı: außer Kraft treten)"
+    },
+    {
+     "f": "bir şeyi bir şeye bağlamak (neden)",
+     "b": "etwas auf etwas (Akk.) zurückführen",
+     "hot": true
+    },
+    {
+     "f": "veri toplamak",
+     "b": "Daten erheben → die Datenerhebung"
+    },
+    {
+     "f": "auf Eis legen",
+     "b": "askıya almak, şimdilik dondurmak (≈ vorerst stoppen)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Die Regierung hat beschlossen, neue Maßnahmen gegen die Luftverschmutzung zu ----.",
+     "o": [
+      "legen",
+      "ergreifen",
+      "setzen",
+      "stellen",
+      "bringen"
+     ],
+     "a": 1,
+     "e": "„Maßnahmen ergreifen“ (önlem almak) kalıplaşmış bir Nomen-Verb-Verbindung'dur; „Maßnahmen treffen“ da doğrudur ama şıklarda yoktur. Türkçedeki „önlem almak“tan çevirerek „nehmen“ düşünen aday tuzağa düşer. „stellen“ (Antrag/Frage stellen), „bringen“ (zur Sprache bringen), „setzen“ (Prioritäten setzen) ve „legen“ (Wert legen) başka isimlerle eşdizim kurar. Ölçülen beceri: isim-fiil eşdizimi.",
+     "l": 1
+    },
+    {
+     "q": "Die Studie ---- einen deutlichen Zusammenhang zwischen Schlafmangel und Konzentrationsstörungen.",
+     "o": [
+      "verlangt",
+      "verhindert",
+      "belegt",
+      "verleiht",
+      "verschweigt"
+     ],
+     "a": 2,
+     "e": "Bilimsel bir çalışmanın bir ilişkiyi „belegen“ etmesi, onu kanıtlaması/belgelemesi demektir; akademik metinlerde nachweisen, zeigen, belegen eş anlamlı kullanılır. „verschweigen“ (gizlemek) çalışmaya yakışmaz, „verhindern“ (engellemek) bir ilişkiyi değil bir olayı engeller, „verlangen“ (talep etmek) ve „verleihen“ (ödünç vermek/ödül vermek) anlamca uymaz. Ölçülen beceri: akademik fiil seçimi.",
+     "l": 1
+    },
+    {
+     "q": "Viele Studierende haben Schwierigkeiten, Beruf und Studium miteinander zu ----.",
+     "o": [
+      "vereinbaren",
+      "vermeiden",
+      "vertreten",
+      "verabschieden",
+      "verraten"
+     ],
+     "a": 0,
+     "e": "„Beruf und Studium (miteinander) vereinbaren“ iş ile öğrenimi bağdaştırmak, birlikte yürütmek anlamındadır; „die Vereinbarkeit von Familie und Beruf“ YDS metinlerinde sık geçer. „verabschieden“ (uğurlamak; yasa kabul etmek), „vermeiden“ (kaçınmak), „vertreten“ (temsil etmek) ve „verraten“ (ele vermek) ver- önekli benzer görünümlü çeldiricilerdir. Ölçülen beceri: önekli fiilleri ayırt etme.",
+     "l": 1
+    },
+    {
+     "q": "Die Wirksamkeit des Medikaments hängt vor allem ---- der richtigen Dosierung ab.",
+     "o": [
+      "an",
+      "auf",
+      "von",
+      "mit",
+      "über"
+     ],
+     "a": 2,
+     "e": "„abhängen von + Dativ“ (-e bağlı olmak) sabit bir Präpositionalverb'dür; cümlenin sonundaki ayrılabilen „ab“ ön eki ipucudur. Türkçedeki „-e bağlı“ yönelme hâli yüzünden „auf“ ya da „an“ seçmek tipik Türk öğrenci hatasıdır. „mit“ ve „über“ bu fiille hiç kullanılmaz. Ölçülen beceri: fiil-edat eşleşmesi.",
+     "l": 1
+    },
+    {
+     "q": "Ich interessiere mich schon lange ---- Fragen der Umweltethik.",
+     "o": [
+      "an",
+      "für",
+      "über",
+      "nach",
+      "auf"
+     ],
+     "a": 1,
+     "e": "Fiil „sich interessieren für + Akkusativ“tir. İsim ise „das Interesse an + Dativ“ alır; „an“ çeldiricisi bu yüzden çok tehlikelidir. „auf“ (sich freuen auf), „über“ (sich freuen über) ve „nach“ (fragen nach) başka fiillerin edatlarıdır. Kural: fiil ile ondan türeyen ismin edatı her zaman aynı değildir; ikisini birlikte ezberleyin.",
+     "l": 1
+    },
+    {
+     "q": "„Die bisher veröffentlichten Ergebnisse sind **vorläufig**.“ Cümlesindeki altı çizili kelimeye anlamca en yakın seçenek hangisidir?",
+     "o": [
+      "erfreulich",
+      "eindeutig",
+      "zuverlässig",
+      "provisorisch",
+      "endgültig"
+     ],
+     "a": 3,
+     "e": "„vorläufig“ geçici, şimdilik geçerli demektir; eş anlamlısı „provisorisch“ (ayrıca „vorübergehend“). „endgültig“ (kesin, nihai) zıt anlamlıdır ve YDS'de en sık kurulan çeldirici türüdür. „zuverlässig“ (güvenilir), „eindeutig“ (açık, kesin) ve „erfreulich“ (sevindirici) sonuçları niteleyebilir ama anlamı karşılamaz. Ölçülen beceri: eş anlamlı kelime.",
+     "l": 1
+    },
+    {
+     "q": "„zunehmen“ fiilinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "abnehmen",
+      "sich erhöhen",
+      "zulegen",
+      "anwachsen",
+      "steigen"
+     ],
+     "a": 0,
+     "e": "„zunehmen“ artmak (ve kilo almak), zıddı „abnehmen“ (azalmak, kilo vermek). Diğer dört seçenek (anwachsen, steigen, sich erhöhen, zulegen) artış bildirir, yani eş anlamlıdır. Zıt anlam sorularında seçeneklerin çoğu eş anlamlıysa, ayrışan tek kelime genellikle cevaptır. Ölçülen beceri: zu-/ab- önek karşıtlığı.",
+     "l": 1
+    },
+    {
+     "q": "Nach langen Verhandlungen konnten die beiden Parteien endlich eine Einigung ----.",
+     "o": [
+      "geben",
+      "halten",
+      "machen",
+      "erzielen",
+      "legen"
+     ],
+     "a": 3,
+     "e": "„eine Einigung erzielen“ (uzlaşmaya varmak) sabit eşdizimdir; „ein Ergebnis / einen Erfolg / einen Kompromiss erzielen“ da aynı fiili alır. „machen“ Türkçedeki „anlaşma yapmak“tan aktarma hatasıdır. „geben“, „legen“, „halten“ bu isimle eşdizim kurmaz („eine Rede halten“ gibi başka kalıplarda geçer). Ölçülen beceri: Nomen-Verb-Verbindung.",
+     "l": 1
+    },
+    {
+     "q": "Wir müssen zur ---- nehmen, dass die Zahl der Teilnehmer deutlich gesunken ist.",
+     "o": [
+      "Abschied",
+      "Kenntnis",
+      "Rücksicht",
+      "Platz",
+      "Bezug"
+     ],
+     "a": 1,
+     "e": "„etwas zur Kenntnis nehmen“ bir şeyi dikkate almak, not etmek demektir; „zur“ edatı yalnız bu seçenekle kalıp oluşturur. „Rücksicht nehmen auf“ (birini gözetmek), „Bezug nehmen auf“ (atıfta bulunmak), „Abschied nehmen von“ (vedalaşmak) ve „Platz nehmen“ (oturmak) „zur“ ile kullanılmaz. Ölçülen beceri: edat + isim + fiil kalıbını bütün olarak tanıma.",
+     "l": 1
+    },
+    {
+     "q": "Die Bevölkerung der Stadt ist in den letzten zehn Jahren stark ----.",
+     "o": [
+      "verwachsen",
+      "gewonnen",
+      "gesteigert",
+      "gewachsen",
+      "geworden"
+     ],
+     "a": 3,
+     "e": "Nüfus „wachsen“ ile büyür ve fiil Perfekt'te „sein“ alır: „ist gewachsen“. „gesteigert“ geçişli „steigern“den gelir ve „haben“ ister („hat ... gesteigert“), ayrıca nesne gerekir. „geworden“ tek başına anlam taşımaz, „verwachsen“ (kaynaşmak, iyileşmek) ve „gewonnen“ (kazanmak) anlamca uymaz. Ölçülen beceri: anlam + yardımcı fiil uyumu.",
+     "l": 1
+    },
+    {
+     "q": "„Bu konuda karar vermek için henüz çok erken.“ cümlesinin en uygun Almanca karşılığı hangisidir?",
+     "o": [
+      "Man hätte in dieser Frage früher eine Entscheidung treffen sollen.",
+      "Es ist noch zu früh, in dieser Frage eine Entscheidung zu treffen.",
+      "Es war schon zu spät, in dieser Frage eine Entscheidung zu treffen.",
+      "In dieser Frage wurde bereits sehr früh eine Entscheidung getroffen.",
+      "Eine frühe Entscheidung in dieser Frage ist nicht möglich gewesen."
+     ],
+     "a": 1,
+     "e": "Doğru çeviri zamanı (şimdiki), „henüz“ (noch) ve „çok erken“ (zu früh) öğelerini korur; „karar vermek“ = „eine Entscheidung treffen“. İkinci seçenek „geç“ ve geçmiş zaman, üçüncüsü kararın alındığını, dördüncüsü pişmanlık (hätte ... sollen), beşincisi geçmişte olanaksızlık anlatır. Çeviri sorularında önce zaman ve olumlu/olumsuz yapıyı karşılaştırın.",
+     "l": 1
+    },
+    {
+     "q": "Die neuen Erkenntnisse ---- die bisherige Theorie grundsätzlich in Frage.",
+     "o": [
+      "setzen",
+      "ziehen",
+      "legen",
+      "stellen",
+      "bringen"
+     ],
+     "a": 3,
+     "e": "„etwas in Frage stellen“ (sorgulamak, kuşkuyla karşılamak) kalıbıdır. „in Betracht ziehen“ (göz önüne almak) ve „in Gang setzen/bringen“ (harekete geçirmek) gibi kalıplar çeldirici olarak kullanılmıştır; isim değişince fiil de değişir. „legen“ ise „Wert legen auf“ kalıbında geçer. Ölçülen beceri: edatlı Nomen-Verb-Verbindung.",
+     "l": 2
+    },
+    {
+     "q": "Der Bericht ---- scharfe Kritik an den Arbeitsbedingungen in der Textilindustrie.",
+     "o": [
+      "übt",
+      "gibt",
+      "nimmt",
+      "führt",
+      "macht"
+     ],
+     "a": 0,
+     "e": "Almancada eleştiri „geübt“ edilir: „Kritik üben an + Dativ“. Türkçedeki „eleştiri yapmak“ yüzünden „macht“ seçmek tipik bir aktarma hatasıdır. „gibt“, „nimmt“, „führt“ da bu isimle kullanılmaz („Krieg führen“, „Abschied nehmen“ başka eşdizimlerdir). Edat „an“ eleştirinin hedefini gösterir. Ölçülen beceri: eşdizim + edat.",
+     "l": 2
+    },
+    {
+     "q": "Das Projekt konnte nur mit Unterstützung einer privaten Stiftung ---- werden.",
+     "o": [
+      "verzögert",
+      "verwechselt",
+      "verschwendet",
+      "verwirklicht",
+      "verweigert"
+     ],
+     "a": 3,
+     "e": "„verwirklichen“ (gerçekleştirmek) projeyle anlamca uyumludur: destek sayesinde proje hayata geçirilebildi. „verzögert“ (geciktirilmek) dil bilgisi bakımından olur ama „nur mit Unterstützung“ ile mantık çelişir: destek bir projeyi geciktirmek için gerekmez. „verwechselt“ (karıştırılmak), „verweigert“ (reddedilmek) ve „verschwendet“ (israf edilmek) anlamca uymaz. Ölçülen beceri: bağlam mantığı.",
+     "l": 2
+    },
+    {
+     "q": "Die Forscher führen den Rückgang der Bienenpopulation vor allem ---- den Einsatz von Pestiziden zurück.",
+     "o": [
+      "mit",
+      "zu",
+      "in",
+      "an",
+      "auf"
+     ],
+     "a": 4,
+     "e": "„etwas auf etwas zurückführen“ (bir şeyi bir şeye bağlamak, nedenini ona dayandırmak) Akkusativ'li „auf“ ister. Sondaki „zurück“ ayrılabilen önektir ve fiili tanımanın anahtarıdır. „zu“, „an“, „in“, „mit“ bu fiille kullanılmaz. Aynı anlamın edilgen karşılığı: „... ist auf ... zurückzuführen“. Ölçülen beceri: ayrılabilen önekli Präpositionalverb.",
+     "l": 2
+    },
+    {
+     "q": "Die Kommission hat sich ---- den Vorschlag der Opposition ausgesprochen, weil er zu teuer sei.",
+     "o": [
+      "für",
+      "an",
+      "gegen",
+      "über",
+      "auf"
+     ],
+     "a": 2,
+     "e": "„sich für/gegen etwas aussprechen“ bir şeyin lehinde/aleyhinde görüş bildirmektir. „weil er zu teuer sei“ gerekçesi olumsuz bir tutum gösterir, bu yüzden „gegen“. „für“ dil bilgisi açısından doğru ama anlamca ters, yani anlam tuzağıdır. „an“, „auf“, „über“ bu fiille kullanılmaz. Ölçülen beceri: edat + bağlam mantığı.",
+     "l": 2
+    },
+    {
+     "q": "„Die Maßnahme hat sich als **wirkungslos** erwiesen.“ Cümlesindeki altı çizili kelimeye anlamca en yakın seçenek hangisidir?",
+     "o": [
+      "wirksam",
+      "unverzichtbar",
+      "nutzlos",
+      "umstritten",
+      "kostspielig"
+     ],
+     "a": 2,
+     "e": "„wirkungslos“ etkisiz demektir; -los soneki yoksunluk bildirir. En yakın anlam „nutzlos“ (yararsız). „wirksam“ zıt anlamlıdır, „kostspielig“ (pahalı) ve „umstritten“ (tartışmalı) olumsuz ama farklı anlamlar, „unverzichtbar“ (vazgeçilmez) zıt yöndedir. Kelime türetme bilgisi (-los, -sam, -bar, -lich) bilinmeyen kelimeyi çözmeye yardım eder.",
+     "l": 2
+    },
+    {
+     "q": "Die Firma ---- großen Wert auf die Zufriedenheit ihrer Kunden.",
+     "o": [
+      "gibt",
+      "stellt",
+      "macht",
+      "setzt",
+      "legt"
+     ],
+     "a": 4,
+     "e": "„Wert legen auf + Akkusativ“ bir şeye önem vermek demektir. Türkçedeki „önem vermek“ yüzünden „gibt“ seçmek tipik bir hatadır. „setzen“ „Prioritäten setzen“, „stellen“ „eine Bedingung stellen“ kalıplarında geçer. Sondaki „auf“ ile birlikte kalıbın tamamını tanımak çözümü hızlandırır. Ölçülen beceri: Nomen-Verb-Verbindung.",
+     "l": 2
+    },
+    {
+     "q": "Die Teilnahme an dem Kurs setzt gute Grundkenntnisse in Statistik ----.",
+     "o": [
+      "aus",
+      "voraus",
+      "vor",
+      "ein",
+      "fest"
+     ],
+     "a": 1,
+     "e": "„voraussetzen“ (ön koşul olarak gerektirmek) ayrılabilen önekli bir fiildir; ana cümlede önek sona gider. „vorsetzen“ (önüne koymak), „festsetzen“ (belirlemek), „aussetzen“ (ara vermek, maruz bırakmak) ve „einsetzen“ (kullanmak, görevlendirmek) farklı anlamlar verir. İsim karşılığı „die Voraussetzung“ (ön koşul) akademik metinlerde çok sık geçer.",
+     "l": 2
+    },
+    {
+     "q": "„der Zuwachs“ kelimesinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "die Steigerung",
+      "der Anstieg",
+      "der Rückgang",
+      "das Wachstum",
+      "die Zunahme"
+     ],
+     "a": 2,
+     "e": "„der Zuwachs“ artış demektir; zıddı „der Rückgang“ (düşüş, gerileme). Diğer seçeneklerin hepsi artış bildiren eş anlamlılardır: Anstieg, Zunahme, Wachstum, Steigerung. Grafik ve ekonomi metinlerinde Rückgang/Abnahme/Senkung ile Anstieg/Zunahme/Erhöhung çiftleri en sık sorulan kelime grubudur.",
+     "l": 2
+    },
+    {
+     "q": "Die Auswirkungen des Klimawandels sind in vielen Regionen bereits deutlich ----.",
+     "o": [
+      "spürbar",
+      "zulässig",
+      "sparsam",
+      "abhängig",
+      "verständig"
+     ],
+     "a": 0,
+     "e": "„spürbar“ hissedilebilir demektir; „deutlich spürbar“ sık kullanılan bir eşdizimdir. „sparsam“ (tutumlu), „verständig“ (anlayışlı) insanları niteler; „abhängig“ (bağımlı) bir tamamlayıcı ister (abhängig von); „zulässig“ (izin verilen) anlamca uymaz. -bar soneki „yapılabilir/hissedilebilir“ anlamı katar.",
+     "l": 2
+    },
+    {
+     "q": "Die Ergebnisse der beiden Studien ---- sich in wesentlichen Punkten voneinander.",
+     "o": [
+      "unterscheiden",
+      "verhalten",
+      "entscheiden",
+      "ergeben",
+      "beziehen"
+     ],
+     "a": 0,
+     "e": "„sich voneinander unterscheiden“ birbirinden ayrılmak, farklılık göstermek demektir; „voneinander“ ipucudur. „sich entscheiden“ (karar vermek) sonuçlar için kullanılmaz; „sich ergeben aus“ (bir şeyden doğmak), „sich verhalten“ (davranmak) ve „sich beziehen auf“ (atıfta bulunmak) edat ve anlam bakımından uymaz. Ölçülen beceri: dönüşlü fiil + edat.",
+     "l": 2
+    },
+    {
+     "q": "Bei der Planung muss man auch mögliche Risiken in ---- ziehen.",
+     "o": [
+      "Frage",
+      "Anspruch",
+      "Kraft",
+      "Rechnung",
+      "Betracht"
+     ],
+     "a": 4,
+     "e": "„in Betracht ziehen“ göz önünde bulundurmak demektir. „in Kraft treten“ (yürürlüğe girmek), „in Frage stellen“ (sorgulamak), „in Anspruch nehmen“ (yararlanmak) ve „in Rechnung stellen“ (hesaba katmak; fatura etmek) farklı fiillerle kurulur. Bu soru tipinde isim ile fiilin birlikte ezberlenmesi gerekir: „in ... ziehen“ yalnızca „Betracht“ ile kalıplaşmıştır.",
+     "l": 2
+    },
+    {
+     "q": "„Die Ergebnisse der Untersuchung lassen darauf schließen, dass die Methode verbessert werden muss.“ cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "İnceleme sonuçları, yöntemin iyileştirilmesi gerektiği sonucunu çıkarmaya olanak veriyor.",
+      "İnceleme sonuçlarına göre yöntem iyileştirilemez.",
+      "İncelemenin sonuçlandırılması için yöntemin iyileştirilmesi gerekiyor.",
+      "Yöntem iyileştirilseydi inceleme farklı sonuçlar verirdi.",
+      "İnceleme sonuçları, yöntemin zaten iyileştirilmiş olduğunu gösteriyor."
+     ],
+     "a": 0,
+     "e": "„darauf schließen lassen, dass ...“ „... sonucuna varmaya imkân vermek, ... olduğunu düşündürmek“ demektir; „verbessert werden muss“ edilgen + zorunluluk: „iyileştirilmesi gerekir“. İkinci seçenek zamanı/durumu, üçüncüsü özne ilişkisini, dördüncüsü kipi (kann nicht), beşincisi koşulu (Konjunktiv II) değiştirir. Çeviride kip fiili ve çatıyı birlikte kontrol edin.",
+     "l": 3
+    },
+    {
+     "q": "Die Ministerin konnte sich mit ihrem Vorschlag im Kabinett nicht ----.",
+     "o": [
+      "auseinandersetzen",
+      "aufsetzen",
+      "durchsetzen",
+      "einsetzen",
+      "zusammensetzen"
+     ],
+     "a": 2,
+     "e": "„sich (mit etwas) durchsetzen“ görüşünü kabul ettirmek, sözünü geçirmek demektir; bakanın kabinede önerisini kabul ettirememesi anlatılıyor. „sich auseinandersetzen mit“ (bir konuyu ele almak) ve „sich einsetzen für“ (bir şey için çaba göstermek) gerçek fiillerdir ama hem edat hem anlam bakımından uymaz. „sich zusammensetzen aus“ (oluşmak) ve „aufsetzen“ (taslak yazmak, takmak) da anlamsızdır.",
+     "l": 3
+    },
+    {
+     "q": "Die Debatte über die Rentenreform hat in der Öffentlichkeit großes Aufsehen ----.",
+     "o": [
+      "erhoben",
+      "getroffen",
+      "gebracht",
+      "erregt",
+      "gestellt"
+     ],
+     "a": 3,
+     "e": "„Aufsehen erregen“ (ses getirmek, dikkat çekmek) kalıplaşmış eşdizimdir; „Interesse/Besorgnis erregen“ da aynı fiili alır. „erheben“ „Einspruch/Vorwürfe/Daten erheben“, „stellen“ „Forderungen stellen“, „treffen“ „Entscheidungen treffen“ kalıplarında geçer. „bringen“ ise „zur Sprache bringen“ gibi edatlı kalıplar kurar. C1 düzeyinde YDS kelime sorularının çoğu bu tür eşdizimleri sınar.",
+     "l": 3
+    },
+    {
+     "q": "Im Rahmen der Studie wurden die Daten von 2.000 Patientinnen und Patienten ---- und statistisch ausgewertet.",
+     "o": [
+      "ergriffen",
+      "erregt",
+      "erhoben",
+      "erteilt",
+      "erworben"
+     ],
+     "a": 2,
+     "e": "Bilimsel dilde veri „erhoben“ edilir: „Daten erheben“ (veri toplamak); isim „die Datenerhebung“. „erregen“ (Aufsehen), „ergreifen“ (Maßnahmen), „erwerben“ (Kenntnisse, Eigentum) ve „erteilen“ (Auskunft, Genehmigung) başka isimlerle eşdizim kurar. Hepsinin er- önekli olması bilinçli bir tuzaktır; çözümün anahtarı „Daten“ ismiyle eşdizimdir.",
+     "l": 3
+    },
+    {
+     "q": "Das neue Datenschutzgesetz tritt erst im kommenden Jahr in ----.",
+     "o": [
+      "Betracht",
+      "Frage",
+      "Anspruch",
+      "Gang",
+      "Kraft"
+     ],
+     "a": 4,
+     "e": "Yasalar „in Kraft treten“ ile yürürlüğe girer; karşıtı „außer Kraft treten/setzen“. „in Gang“ „kommen/setzen“ ile, „in Betracht“ „ziehen/kommen“ ile, „in Frage“ „stellen/kommen“ ile, „in Anspruch“ „nehmen“ ile kullanılır. Fiil „treten“ olduğunda isim yalnız „Kraft“ olabilir. Hukuk ve sosyal bilimler metinlerinde sık geçen bir kalıptır.",
+     "l": 3
+    },
+    {
+     "q": "Diese weit verbreitete Annahme ---- jeglicher wissenschaftlichen Grundlage.",
+     "o": [
+      "entbehrt",
+      "verfügt",
+      "bedarf",
+      "enthält",
+      "gedenkt"
+     ],
+     "a": 0,
+     "e": "„etwas entbehrt jeglicher Grundlage“ (hiçbir dayanağı yoktur) Genitiv alan yazı dili kalıbıdır. „bedürfen + Genitiv“ (gerektirmek) de Genitiv alır ama „jeglicher“ ile olumsuz anlam kurmaz ve cümleyi anlamsızlaştırır. „verfügen“ „über + Akk.“ ister, „enthalten“ Akkusativ alır, „gedenken + Genitiv“ (anmak) anlamca uymaz. C1 düzeyi: Genitiv fiilleri.",
+     "l": 3
+    },
+    {
+     "q": "„Wegen der knappen Haushaltsmittel hat die Regierung die geplante Reform **auf Eis gelegt**.“ Altı çizili ifadeye anlamca en yakın seçenek hangisidir?",
+     "o": [
+      "endgültig abgeschafft",
+      "vorerst gestoppt",
+      "gründlich überarbeitet",
+      "deutlich beschleunigt",
+      "öffentlich vorgestellt"
+     ],
+     "a": 1,
+     "e": "„etwas auf Eis legen“ deyimi bir şeyi askıya almak, şimdilik dondurmak demektir; bu yüzden „vorerst gestoppt“ (şimdilik durduruldu). „endgültig abgeschafft“ en güçlü çeldiricidir ama deyim kesinlik değil geçicilik bildirir. „beschleunigt“ (hızlandırıldı) zıt anlamlıdır; „vorgestellt“ ve „überarbeitet“ bütçe gerekçesiyle uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "Angesichts knapper Mittel muss die Universität ihre Prioritäten neu ----.",
+     "o": [
+      "treffen",
+      "legen",
+      "nehmen",
+      "stellen",
+      "setzen"
+     ],
+     "a": 4,
+     "e": "„Prioritäten setzen“ öncelik belirlemek demektir. „treffen“ „Entscheidungen/Vorkehrungen treffen“, „stellen“ „Bedingungen/Anträge stellen“, „legen“ „Wert legen“, „nehmen“ „Rücksicht nehmen“ kalıplarında kullanılır. „Angesichts + Genitiv“ (… karşısında, … göz önüne alındığında) da YDS'de sık sorulan bir edattır.",
+     "l": 3
+    },
+    {
+     "q": "„Uzmanlar, bu gelişmenin uzun vadede ekonomiye zarar vereceği konusunda uyarıyor.“ cümlesinin en uygun Almanca karşılığı hangisidir?",
+     "o": [
+      "Nach Ansicht der Experten hat diese Entwicklung der Wirtschaft langfristig geschadet.",
+      "Experten warnen davor, dass diese Entwicklung der Wirtschaft langfristig schaden wird.",
+      "Experten bezweifeln, dass diese Entwicklung der Wirtschaft langfristig schaden wird.",
+      "Experten warnen davor, dass diese Entwicklung der Wirtschaft kurzfristig nützen könnte.",
+      "Experten wurden davor gewarnt, dass diese Entwicklung der Wirtschaft schaden wird."
+     ],
+     "a": 1,
+     "e": "„uyarmak“ = „warnen vor“ (cümleye bağlarken „davor, dass“), „zarar vermek“ = „schaden + Dativ“ (der Wirtschaft), „uzun vadede“ = „langfristig“. İkinci seçenek fiili (kuşku duymak), üçüncüsü vadeyi ve anlamı, dördüncüsü zamanı (geçmiş), beşincisi çatıyı (uzmanlar uyarılıyor) değiştirir. Çeviri sorusunda özne, fiil, zaman, çatı ve zarfları tek tek eşleştirin.",
+     "l": 3
+    },
+    {
+     "q": "Die Opposition wirft der Regierung vor, die Probleme im Gesundheitswesen jahrelang ---- zu haben.",
+     "o": [
+      "verabschiedet",
+      "verdeutlicht",
+      "verbessert",
+      "verwirklicht",
+      "verharmlost"
+     ],
+     "a": 4,
+     "e": "„jemandem vorwerfen“ (birini suçlamak) olumsuz bir eylem gerektirir: sorunları yıllarca „verharmlosen“ (önemsizmiş gibi göstermek, küçümsemek). „verbessert“ ve „verdeutlicht“ (açıklığa kavuşturmak) olumlu eylemlerdir, suçlamayla çelişir. „verwirklicht“ (gerçekleştirmek) ve „verabschiedet“ (yasa olarak kabul etmek) sorunlarla anlamlı bir eşdizim kurmaz. Ölçülen beceri: cümlenin tutumunu (vorwerfen) kelime seçimine yansıtma.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyde_satzbau",
+   "title": "İleri dil bilgisi: Passiv, Konjunktiv, Partizipialattribute, Infinitiv- ve Relativsätze",
+   "minutes": 9,
+   "summary": [
+    [
+     "Sınavdaki yeri",
+     "YDS ve YÖKDİL Almanca'da dil bilgisi hem doğrudan dil bilgisi sorularında hem de cloze, cümle tamamlama ve çeviri sorularında ölçülür. Temel düzey (hâller, zamanlar, bağlaçlar) Almanca dersinde ele alınır; bu konu akademik metinleri çözmeyi sağlayan B2–C1 yapılarına odaklanır."
+    ],
+    [
+     "Passiv",
+     "Vorgangspassiv werden + Partizip II ile eylemi (wird gebaut), Zustandspassiv sein + Partizip II ile sonucu (ist gebaut) bildirir. Perfekt Passiv'de „worden“ kullanılır (ist gebaut worden). Kip fiilli edilgen: muss gebaut werden; geçmişte: hätte gebaut werden müssen."
+    ],
+    [
+     "Passiversatz",
+     "Edilgen yerine geçen yapılar: sich lassen + Infinitiv (lässt sich lösen = çözülebilir), sein + zu + Infinitiv (ist zu lösen = çözülebilir/çözülmeli), -bar sıfatları (lösbar), Gerundiv (das zu lösende Problem), Anwendung finden gibi kalıplar."
+    ],
+    [
+     "Konjunktiv II",
+     "Gerçek dışı koşul, dilek, nezaket ve karşılaştırma bildirir: hätte, wäre, würde + Infinitiv; geçmişte hätte/wäre + Partizip II. als ob/als + Konjunktiv (-mış gibi). Umlaut yoksa (hatte, wurde) Indikativ'dir; bu fark çok sık sorulur."
+    ],
+    [
+     "Konjunktiv I",
+     "Haber ve bilim dilinde dolaylı anlatım bildirir: er habe, sie sei, es werde. Konjunktiv I Indikativ ile aynıysa (sie haben) Konjunktiv II'ye geçilir (sie hätten). Anlamı „söylediğine göre“dir; koşul bildirmez."
+    ],
+    [
+     "Partizipialattribute",
+     "Akademik Almancada uzun sıfat öbekleri isimden önce gelir: die in den letzten Jahren stark gestiegenen Preise. Partizip I eşzamanlı ve etken (steigende Preise), Partizip II tamamlanmış ve çoğunlukla edilgen (veröffentlichte Studie) anlam taşır. Çözerken öbeği ilgi cümlesine açın."
+    ],
+    [
+     "Infinitivkonstruktionen",
+     "um ... zu (amaç), ohne ... zu (-meden), statt ... zu (-ecek yerde); ayrılabilen fiillerde zu araya girer (anzufangen). Infinitiv Perfekt (gemacht zu haben) ve Passiv (gemacht worden zu sein) önceki eylemi bildirir."
+    ],
+    [
+     "Relativsätze",
+     "İlgi zamirinin cinsi/sayısı öncülden, hâli yan cümledeki görevinden gelir. dessen/deren iyelik bildirir; alles, etwas, nichts ve das Beste'den sonra was; edatlı yapılarda mit dem/in der ya da öncül zamirse wo(r)+edat."
+    ],
+    [
+     "Türk adaylara özgü hatalar",
+     "geworden/worden karışıklığı, Umlaut'u gözden kaçırma (wurde/würde), ilgi zamirinin hâlini öncülün ana cümledeki görevine göre seçme, Konjunktiv I'i koşul gibi çevirme ve yan cümlede çekimli fiili sona koymama."
+    ]
+   ],
+   "mustKnow": [
+    "Vorgangspassiv: wird gebaut; Zustandspassiv: ist gebaut; Perfekt Passiv: ist gebaut worden (geworden değil).",
+    "Kip fiilli edilgen: muss geprüft werden; geçmişte gerçekleşmemiş: hätte geprüft werden müssen.",
+    "sich lassen + Infinitiv = kann + Passiv; sein + zu + Infinitiv = kann/muss + Passiv.",
+    "Gerundiv: das zu lösende Problem = das Problem, das gelöst werden muss.",
+    "Konjunktiv II: hätte, wäre, würde; Umlaut'suz hatte/wurde Indikativ'dir.",
+    "Konjunktiv I dolaylı anlatımdır (er sei, sie habe); Indikativ'le aynıysa Konjunktiv II kullanılır.",
+    "Partizip I = etken, eşzamanlı (steigende Kosten); Partizip II = tamamlanmış/edilgen (gestiegene Kosten).",
+    "um/ohne/statt ... zu; ayrılabilen fiilde zu araya girer: vorzubereiten.",
+    "İlgi zamirinin hâli yan cümleye göre: der Mann, dem ich helfe; iyelik: dessen (eril/nötr), deren (dişil/çoğul).",
+    "alles/etwas/nichts/das Beste + was; öncül zamir ya da cümleyse wo(r) + edat (womit, worüber)."
+   ],
+   "haps": [
+    {
+     "f": "ist ... worden mi geworden mi?",
+     "b": "Edilgende worden (ist eröffnet worden); werden ana fiilse geworden (ist Arzt geworden)",
+     "hot": true
+    },
+    {
+     "f": "lässt sich lösen",
+     "b": "kann gelöst werden (çözülebilir)"
+    },
+    {
+     "f": "ist zu beachten",
+     "b": "muss beachtet werden (uyulmalıdır) ya da kann ... (bağlama göre)",
+     "hot": true
+    },
+    {
+     "f": "die noch zu lösenden Probleme",
+     "b": "die Probleme, die noch gelöst werden müssen (Gerundiv)"
+    },
+    {
+     "f": "Er sagte, er habe keine Zeit.",
+     "b": "Konjunktiv I: zamanı olmadığını söyledi (aktarım, koşul değil)"
+    },
+    {
+     "f": "die Länder, ---- Wirtschaft ...",
+     "b": "deren (öncül çoğul); das Land → dessen"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Die Ergebnisse der bundesweiten Umfrage ---- erst nächste Woche veröffentlicht.",
+     "o": [
+      "haben",
+      "werden",
+      "sind",
+      "wurden",
+      "worden"
+     ],
+     "a": 1,
+     "e": "„nächste Woche“ geleceği gösterir; Vorgangspassiv'in şimdiki/gelecek biçimi „werden + Partizip II“dir: werden veröffentlicht. „wurden“ geçmiş zaman olduğu için zaman zarfıyla çelişir. „sind veröffentlicht“ Zustandspassiv'dir (yayımlanmış durumda), gelecek bildiren zarfla uyumsuzdur. „haben“ edilgen kurmaz, „worden“ yalnız Perfekt Passiv'de (sind ... worden) kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Das Museum für Naturkunde ---- im Jahr 1889 gegründet.",
+     "o": [
+      "wird",
+      "hat",
+      "wurde",
+      "würde",
+      "worden"
+     ],
+     "a": 2,
+     "e": "Belirli bir geçmiş tarih (im Jahr 1889) Präteritum Passiv ister: „wurde gegründet“ (kuruldu). „wird“ şimdiki/gelecek zaman, „würde“ Konjunktiv II (kurulurdu) bildirir. „hat“ edilgen yardımcı fiili değildir; „worden“ tek başına çekimli fiil olamaz. Tarih ve kuruluş bildiren akademik cümlelerde Präteritum Passiv en sık kullanılan biçimdir.",
+     "l": 1
+    },
+    {
+     "q": "Wenn ich mehr Zeit ----, würde ich an dem Forschungsprojekt teilnehmen.",
+     "o": [
+      "hatte",
+      "hätten",
+      "habe",
+      "gehabt",
+      "hätte"
+     ],
+     "a": 4,
+     "e": "Ana cümlede „würde ... teilnehmen“ gerçek olmayan şimdiki koşulu (Konjunktiv II) gösterir; yan cümle de Konjunktiv II ister: „wenn ich mehr Zeit hätte“. „hatte“ Indikativ Präteritum'dur, Umlaut'un olmaması Türk öğrencilerin sık hatasıdır. „habe“ Konjunktiv I/Indikativ, „hätten“ çoğul, „gehabt“ ortaçtır. Kural: wenn-cümlesinde ve ana cümlede kip birbirine uyar.",
+     "l": 1
+    },
+    {
+     "q": "Der Wissenschaftler, ---- neues Buch im letzten Jahr erschienen ist, hält morgen einen Vortrag an unserer Universität.",
+     "o": [
+      "der",
+      "deren",
+      "dem",
+      "dessen",
+      "den"
+     ],
+     "a": 3,
+     "e": "İlgi zamiri iyelik bildiriyor (bilim insanının kitabı) ve öncül isim eril tekil (der Wissenschaftler); bu yüzden Genitiv „dessen“. „deren“ dişil ya da çoğul öncül için kullanılır. „dem“, „der“, „den“ iyelik bildirmez. Not: dessen/deren'den sonra gelen sıfat, belirtici yokmuş gibi güçlü çekim alır: „dessen neues Buch“.",
+     "l": 1
+    },
+    {
+     "q": "Die Kollegin, mit ---- ich das Referat vorbereitet habe, kommt aus Wien.",
+     "o": [
+      "der",
+      "deren",
+      "die",
+      "dem",
+      "den"
+     ],
+     "a": 0,
+     "e": "İlgi zamirinin cinsi ve sayısı öncül isimden (die Kollegin, dişil tekil), hâli ise yan cümledeki görevinden gelir: „mit“ Dativ ister → „der“. „dem“ eril/nötr Dativ'dir, „die“ ve „den“ Akkusativ, „deren“ Genitiv'dir. Türk öğrencilerin hatası, hâli öncülün ana cümledeki görevine göre seçmektir; hâl her zaman yan cümleye göre belirlenir.",
+     "l": 1
+    },
+    {
+     "q": "Viele junge Menschen ziehen in die Großstädte, ---- dort bessere Arbeitsmöglichkeiten zu finden.",
+     "o": [
+      "dass",
+      "um",
+      "damit",
+      "statt",
+      "ohne"
+     ],
+     "a": 1,
+     "e": "Amaç bildiren ve sonu „zu + Infinitiv“ ile biten yapı „um ... zu“dur (bulmak için). „damit“ da amaç bildirir ama arkasından özne ve çekimli fiil içeren bir yan cümle ister. „ohne ... zu“ (-meden) ve „statt ... zu“ (-ecek yerde) anlamca uymaz; „dass“ ise zu-Infinitiv ile kullanılmaz. Ölçülen beceri: Infinitivkonstruktion türleri.",
+     "l": 1
+    },
+    {
+     "q": "Er hat das Labor verlassen, ohne die Geräte ----.",
+     "o": [
+      "auszuschaltet",
+      "ausgeschaltet",
+      "ausschalten",
+      "auszuschalten",
+      "zu ausschalten"
+     ],
+     "a": 3,
+     "e": "„ohne ... zu + Infinitiv“ yapısında ayrılabilen önekli fiillerde „zu“ önek ile kök arasına girer: aus-zu-schalten. „zu ausschalten“ yaygın bir yazım hatasıdır; „ausschalten“ zu'suz, „ausgeschaltet“ ortaç, „auszuschaltet“ hiç var olmayan bir biçimdir. Aynı kural anzufangen, vorzubereiten, teilzunehmen için geçerlidir.",
+     "l": 1
+    },
+    {
+     "q": "Der Minister erklärte, die Regierung ---- die Steuern im kommenden Jahr nicht erhöhen.",
+     "o": [
+      "werde",
+      "würden",
+      "worden",
+      "werden",
+      "wäre"
+     ],
+     "a": 0,
+     "e": "Dolaylı anlatımda (indirekte Rede) yazı dili Konjunktiv I kullanır: „er/sie/es werde“. Özne „die Regierung“ tekil olduğu için „werden“ ve „würden“ (çoğul) uymaz. „worden“ ortaçtır, „wäre“ (sein) ise „erhöhen“ mastarıyla birleşemez. Haber dilinde Konjunktiv I, söylenenin aktarıldığını ve yazarın sorumluluk almadığını gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Die Bibliothek ist heute ----; niemand kann hinein.",
+     "o": [
+      "schloss",
+      "geschlossen",
+      "schließt",
+      "geschlossenen",
+      "schließen"
+     ],
+     "a": 1,
+     "e": "„sein + Partizip II“ bir eylemin sonucunda oluşan durumu bildirir (Zustandspassiv): kütüphane kapalı. „schließen“ mastar, „schließt“ ve „schloss“ çekimli fiil olduğu için „ist“ ile birleşemez. „geschlossenen“ sıfat çekimi almış biçimdir; yüklem olarak kullanılan sıfat ve ortaç çekim almaz. Vorgangspassiv ise „wird geschlossen“ (kapatılıyor) olurdu.",
+     "l": 1
+    },
+    {
+     "q": "Der Antrag muss bis Ende des Monats beim Prüfungsamt ---- werden.",
+     "o": [
+      "einreicht",
+      "eingereicht",
+      "einzureichen",
+      "einreichen",
+      "eingereichte"
+     ],
+     "a": 1,
+     "e": "Kip fiilli edilgen: Modalverb + Partizip II + werden (Infinitiv Passiv): „muss eingereicht werden“ (teslim edilmelidir). „einreichen“ etken mastardır ve „werden“ ile edilgen kurmaz, „einzureichen“ zu'lu yapıdır (sein + zu ile kullanılır), „eingereichte“ sıfat çekimlidir, „einreicht“ çekimli fiildir. Akademik yönetmelik dilinde bu yapı çok sık geçer.",
+     "l": 1
+    },
+    {
+     "q": "An deiner Stelle ---- ich das Stipendium auf keinen Fall ablehnen.",
+     "o": [
+      "wurde",
+      "werde",
+      "würde",
+      "hätte",
+      "wäre"
+     ],
+     "a": 2,
+     "e": "„An deiner Stelle“ (senin yerinde olsam) gerçek olmayan bir durumu, yani tavsiyeyi bildirir; Konjunktiv II'nin „würde + Infinitiv“ biçimi gerekir. „werde“ gelecek/Konjunktiv I, „wurde“ Präteritum'dur; Umlaut farkı anlamı tamamen değiştirir. „wäre“ ve „hätte“ yardımcı fiil olarak „ablehnen“ mastarıyla birleşmez.",
+     "l": 1
+    },
+    {
+     "q": "Alles, ---- in dem Abschlussbericht steht, wurde von zwei unabhängigen Gutachtern geprüft.",
+     "o": [
+      "der",
+      "was",
+      "welches",
+      "das",
+      "wo"
+     ],
+     "a": 1,
+     "e": "„alles, etwas, nichts, vieles, das Einzige“ gibi belirsiz zamirlerden ve üstünlük bildiren nötr sıfatlardan (das Beste) sonra ilgi zamiri „was“ olur. „das“ ve „welches“ belirli bir nötr isim için kullanılır, „der“ eril öncül ister, „wo“ yer bildirir. Türk öğrenciler „alles“ nötr olduğu için „das“ seçer; bu kuralı ayrıca ezberleyin.",
+     "l": 2
+    },
+    {
+     "q": "Diese komplexe Frage lässt sich nicht so einfach ----.",
+     "o": [
+      "beantworten",
+      "beantwortet werden",
+      "beantwortet",
+      "beantwortend",
+      "zu beantworten"
+     ],
+     "a": 0,
+     "e": "„sich lassen + Infinitiv“ edilgen yerine geçen (Passiversatz) bir yapıdır ve „können + Passiv“ anlamı taşır: „Die Frage lässt sich nicht beantworten“ = „Die Frage kann nicht beantwortet werden“. Bu yapıda yalın mastar gelir; „zu beantworten“ „sein + zu“ yapısına, „beantwortet werden“ kip fiilli edilgene aittir. Ortaçlar burada kullanılamaz.",
+     "l": 2
+    },
+    {
+     "q": "Die Sicherheitsvorschriften im Labor sind von allen Beschäftigten unbedingt ----.",
+     "o": [
+      "zu beachten",
+      "beachtet zu",
+      "beachtend",
+      "zu beachtend",
+      "beachten"
+     ],
+     "a": 0,
+     "e": "„sein + zu + Infinitiv“ edilgen anlam ve zorunluluk ya da olanak bildirir: „sind zu beachten“ = „müssen beachtet werden“ (uyulmalıdır). „unbedingt“ zarfı zorunluluk anlamını pekiştirir. „beachten“ zu'suzdur, „beachtet zu“ ve „zu beachtend“ (sıfat yapısının yarım hâli) yanlıştır, „beachtend“ etken ortaçtır. Yönetmelik dilinin en tipik Passiversatz yapısıdır.",
+     "l": 2
+    },
+    {
+     "q": "Wenn die Forscher die Daten früher ausgewertet ----, hätten sie den Fehler rechtzeitig bemerkt.",
+     "o": [
+      "haben",
+      "wären",
+      "hätten",
+      "hatten",
+      "würden"
+     ],
+     "a": 2,
+     "e": "Ana cümledeki „hätten ... bemerkt“ geçmişte gerçekleşmemiş koşulu bildirir (Konjunktiv II Vergangenheit); yan cümle de „hätte(n) + Partizip II“ ister. „auswerten“ geçişli olduğu için yardımcı fiil „haben“dır, bu yüzden „wären“ olmaz. „hatten“ Indikativ Plusquamperfekt, „haben“ Perfekt'tir; „würden ausgewertet“ ise edilgen bir anlam verir ve özneye uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Die ---- Maßnahmen haben bisher kaum Wirkung gezeigt.",
+     "o": [
+      "von der Regierung beschlossenen",
+      "von der Regierung beschlossen",
+      "die Regierung beschlossenen",
+      "von der Regierung beschließenden",
+      "von der Regierung zu beschlossenen"
+     ],
+     "a": 0,
+     "e": "Genişletilmiş ortaç sıfatı (Partizipialattribut): Önlemler hükümet tarafından alınmıştır, yani edilgen ve tamamlanmış → Partizip II „beschlossen“, ve sıfat olarak „die ... Maßnahmen“ yapısında -en ekini alır. „beschließenden“ (Partizip I) önlemlerin karar verdiğini söyler, anlamsızdır. Ekin düşmesi (beschlossen), „von“un düşmesi ve „zu + Partizip II“ dil bilgisi hatalarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Das ist das Labor, ---- die meisten Versuche unseres Instituts durchgeführt werden.",
+     "o": [
+      "wohin",
+      "in das",
+      "in dem",
+      "dessen",
+      "das"
+     ],
+     "a": 2,
+     "e": "Yer bildiren ilgi cümlesi: deneyler laboratuvarın içinde yapılıyor (durum, Wo?) → „in + Dativ“: „in dem“ (ya da „wo“). „in das“ ve „wohin“ yön bildirir (Wohin?), bu fiille uymaz. „dessen“ iyelik bildirir, „das“ ise yan cümlede özne ya da nesne olurdu; oysa cümlede özne „die Versuche“dir. Ölçülen beceri: edatlı ilgi zamiri ve iki yönlü edat.",
+     "l": 2
+    },
+    {
+     "q": "Er tut so, als ---- er von den finanziellen Problemen des Vereins nichts gewusst.",
+     "o": [
+      "hatte",
+      "hat",
+      "würde",
+      "hätte",
+      "wäre"
+     ],
+     "a": 3,
+     "e": "„als ob / als“ (-mış gibi) gerçek dışı karşılaştırma bildirir ve Konjunktiv ister; „als“ tek başına kullanıldığında çekimli fiil hemen arkasından gelir: „als hätte er ... gewusst“. „wissen“ Perfekt'te „haben“ alır, bu yüzden „wäre“ olmaz. „hat“ ve „hatte“ Indikativ'dir, gerçek dışılığı göstermez; „würde ... gewusst“ dil bilgisi bakımından eksiktir.",
+     "l": 2
+    },
+    {
+     "q": "Die Forscher erklärten, sie ---- noch keine endgültigen Ergebnisse.",
+     "o": [
+      "hatten",
+      "habe",
+      "hätte",
+      "gehabt",
+      "hätten"
+     ],
+     "a": 4,
+     "e": "Dolaylı anlatımda Konjunktiv I kullanılır; ancak çoğul „sie haben“ Konjunktiv I'de de „haben“dır ve Indikativ'den ayırt edilemez. Bu durumda Konjunktiv II'ye geçilir: „sie hätten“. „habe“ ve „hätte“ tekildir, özne çoğul. „hatten“ Indikativ Präteritum'dur ve aktarım anlamını göstermez; „gehabt“ çekimli fiil değildir.",
+     "l": 2
+    },
+    {
+     "q": "Das neue Universitätsklinikum ist im vergangenen Monat feierlich eröffnet ----.",
+     "o": [
+      "gewesen",
+      "wurde",
+      "geworden",
+      "worden",
+      "werden"
+     ],
+     "a": 3,
+     "e": "Perfekt Passiv: sein + Partizip II + „worden“ → „ist eröffnet worden“ (açılmıştır). Edilgende „werden“ yardımcı fiilinin ortacı „worden“dur; „geworden“ ise „werden“ ana fiil olarak (olmak) kullanıldığında gelir: „Er ist Arzt geworden.“ „wurde“, „werden“ ve „gewesen“ bu yapıyı tamamlamaz. YDS'de en sık sorulan edilgen sorusu budur.",
+     "l": 2
+    },
+    {
+     "q": "„Bu yöntem birçok alanda uygulanabilir.“ cümlesinin en uygun Almanca karşılığı hangisidir?",
+     "o": [
+      "Diese Methode muss in vielen Bereichen angewendet werden.",
+      "In vielen Bereichen wird diese Methode nicht angewendet.",
+      "Diese Methode hätte in vielen Bereichen angewendet werden können.",
+      "Diese Methode wurde bereits in vielen Bereichen angewendet.",
+      "Diese Methode lässt sich in vielen Bereichen anwenden."
+     ],
+     "a": 4,
+     "e": "„uygulanabilir“ edilgen + olanak bildirir; Almancada „sich anwenden lassen“ ya da „kann angewendet werden“, „ist anwendbar“ ile karşılanır. İkinci seçenek geçmiş zaman, üçüncüsü zorunluluk (muss), dördüncüsü olumsuzluk, beşincisi gerçekleşmemiş olanak (hätte ... können) bildirir. Ölçülen beceri: Passiversatz ve kip anlamını çeviride koruma.",
+     "l": 2
+    },
+    {
+     "q": "Statt die Ursachen des Problems gründlich ----, beschränkte sich die Regierung auf kurzfristige Maßnahmen.",
+     "o": [
+      "zu analysiert",
+      "analysieren",
+      "zu analysieren",
+      "um zu analysieren",
+      "analysierend"
+     ],
+     "a": 2,
+     "e": "„statt / anstatt ... zu + Infinitiv“ (-mek yerine) yapısında cümle sonunda „zu + Infinitiv“ gelir: „statt ... zu analysieren“. „analysieren“ zu'suz, „zu analysiert“ hatalı, „analysierend“ ortaçtır. „um zu analysieren“ amaç bildirir ve „statt“ ile birlikte iki bağlaç olur. Ölçülen beceri: Infinitivkonstruktionen (um/ohne/statt ... zu).",
+     "l": 2
+    },
+    {
+     "q": "Das ist genau das Thema, ---- ich mich seit Wochen intensiv beschäftige.",
+     "o": [
+      "mit dem",
+      "damit",
+      "worüber",
+      "womit",
+      "mit was"
+     ],
+     "a": 0,
+     "e": "Öncül belirli bir isim (das Thema) olduğu için edatlı ilgi zamiri „mit dem“ kullanılır; „sich beschäftigen mit“ edatı korunur. „womit“ öncül bir zamir (das, alles, etwas) ya da bütün cümle olduğunda tercih edilir; belirli isimden sonra yazı dilinde uygun değildir. „damit“ edat zarfı ya da bağlaçtır, „mit was“ konuşma dilidir, „worüber“ yanlış edat taşır.",
+     "l": 3
+    },
+    {
+     "q": "„Die in den letzten Jahren stark gestiegenen Mietpreise belasten vor allem Studierende.“ cümlesine anlamca en yakın seçenek hangisidir?",
+     "o": [
+      "Die Mietpreise, die die Studierenden in den letzten Jahren stark gesteigert haben, sind eine Belastung.",
+      "Weil vor allem Studierende belastet sind, sind die Mietpreise in den letzten Jahren gestiegen.",
+      "Die Mietpreise werden in den nächsten Jahren stark steigen und vor allem Studierende belasten.",
+      "Die Mietpreise, die in den letzten Jahren stark gestiegen sind, belasten vor allem Studierende.",
+      "Vor allem Studierende haben die Mietpreise in den letzten Jahren als belastend empfunden."
+     ],
+     "a": 3,
+     "e": "Genişletilmiş ortaç sıfatı bir ilgi cümlesine açılır: „die gestiegenen Mietpreise“ → „die Mietpreise, die gestiegen sind“. „steigen“ geçişsiz olduğu için yardımcı fiil „sein“dır. İkinci seçenek kiraları öğrencilerin artırdığını, üçüncüsü neden-sonucu tersine çevirir, dördüncüsü zamanı geleceğe taşır, beşincisi yükü öznel bir algıya dönüştürür. C1 okuma metinlerinin anahtar becerisidir.",
+     "l": 3
+    },
+    {
+     "q": "Die ---- Probleme erweisen sich als komplexer als ursprünglich angenommen.",
+     "o": [
+      "noch lösend zu",
+      "noch zu gelösten",
+      "noch zu lösende",
+      "noch zu lösenden",
+      "noch gelöst zu"
+     ],
+     "a": 3,
+     "e": "Gerundiv (zu + Partizip I) „çözülmesi gereken“ anlamında edilgen ve zorunluluk bildiren bir sıfattır: „die noch zu lösenden Probleme“. Belirli artikel „die“ (çoğul, Nominativ) zayıf çekim ister, ek -en olur; „zu lösende“ eki yanlıştır. „zu gelösten“ Partizip II ile kurulamaz; diğer iki seçenek yapıyı bozar. Bu yapı „Probleme, die noch gelöst werden müssen“ ile eş anlamlıdır.",
+     "l": 3
+    },
+    {
+     "q": "Der Unfall ---- verhindert werden können, wenn man die Warnungen ernst genommen hätte.",
+     "o": [
+      "hat",
+      "wäre",
+      "war",
+      "würde",
+      "hätte"
+     ],
+     "a": 4,
+     "e": "Geçmişte gerçekleşmemiş bir olanak, kip fiilli edilgenle kurulmuş: „hätte verhindert werden können“ (önlenebilirdi). Kip fiilleri Perfekt'te „haben“ alır ve çift mastar (Ersatzinfinitiv) oluşturur; bu yüzden „wäre“ yanlıştır. „würde ... können“ eksik bir yapı kurar, „hat“ ve „war“ Indikativ olduğu için yan cümledeki „hätte“ ile uyumsuzdur.",
+     "l": 3
+    },
+    {
+     "q": "Der ---- Bericht enthält nach Ansicht mehrerer Fachleute zahlreiche methodische Fehler.",
+     "o": [
+      "vom Institut veröffentlichende",
+      "vom Institut veröffentlichte",
+      "vom Institut veröffentlichten",
+      "das Institut veröffentlichte",
+      "vom Institut veröffentlicht"
+     ],
+     "a": 1,
+     "e": "Rapor enstitü tarafından yayımlanmıştır: edilgen ve tamamlanmış → Partizip II. „Der“ (eril, Nominativ) belirli artikelinden sonra zayıf sıfat çekimi -e: „der vom Institut veröffentlichte Bericht“. „veröffentlichten“ eki bu hâlde yanlıştır, „veröffentlichende“ raporun yayımladığını söyler, ek almayan „veröffentlicht“ ve „von“u düşen seçenek dil bilgisi hatasıdır.",
+     "l": 3
+    },
+    {
+     "q": "„Der Sprecher sagte, das Unternehmen habe von den Vorwürfen keine Kenntnis gehabt.“ cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sözcüye göre şirketin suçlamalardan haberdar olması gerekirdi.",
+      "Sözcü, şirketin suçlamalardan haberdar edileceğini söyledi.",
+      "Sözcü, şirketin suçlamalardan haberi olsaydı farklı davranacağını söyledi.",
+      "Sözcü, suçlamalardan haberi olmadığı için şirketi eleştirdi.",
+      "Sözcü, şirketin suçlamalardan haberi olmadığını söyledi."
+     ],
+     "a": 4,
+     "e": "„habe ... gehabt“ Konjunktiv I Vergangenheit'tir ve yalnızca aktarım bildirir, koşul ya da gereklilik bildirmez; „keine Kenntnis haben von“ = „-den haberi olmamak“. İkinci seçenek Konjunktiv II ile karıştırarak koşul ekler, üçüncüsü gereklilik, dördüncüsü edilgen gelecek, beşincisi eleştiri anlamı katar. Haber metinlerinde Konjunktiv I'i doğru okumak çeviri sorularının anahtarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Die Länder, ---- Wirtschaft stark vom Tourismus abhängt, wurden von der Krise besonders hart getroffen.",
+     "o": [
+      "die",
+      "welchen",
+      "denen",
+      "dessen",
+      "deren"
+     ],
+     "a": 4,
+     "e": "İyelik bildiren ilgi zamiri öncülün cinsine ve sayısına göre seçilir: öncül „die Länder“ çoğul → „deren“ (ekonomileri). „dessen“ eril/nötr tekil öncül içindir; „das Land“ deseydik doğru olurdu. „denen“ çoğul Dativ, „die“ Nominativ/Akkusativ, „welchen“ Dativ çoğul ya da Akkusativ erildir. Türk öğrencilerin hatası, zamiri arkasından gelen isme (die Wirtschaft) göre seçmektir.",
+     "l": 3
+    },
+    {
+     "q": "„Diese Behauptung ist mit den vorliegenden Daten nicht zu beweisen.“ cümlesine anlamca en yakın seçenek hangisidir?",
+     "o": [
+      "Diese Behauptung soll mit den vorliegenden Daten nicht bewiesen werden.",
+      "Diese Behauptung kann mit den vorliegenden Daten nicht bewiesen werden.",
+      "Diese Behauptung muss mit den vorliegenden Daten nicht bewiesen werden.",
+      "Diese Behauptung wurde mit den vorliegenden Daten nicht bewiesen.",
+      "Diese Behauptung darf mit den vorliegenden Daten nicht bewiesen werden."
+     ],
+     "a": 1,
+     "e": "„sein + zu + Infinitiv“ bağlama göre „können“ ya da „müssen + Passiv“ anlamı taşır. Eldeki verilerle bir iddianın kanıtlanması söz konusu olduğunda anlam olanaktır: „kann nicht bewiesen werden“. „muss nicht“ (gerekmez), „soll nicht“ (istenmez) ve „darf nicht“ (yasaktır) farklı kip anlamları verir; „wurde nicht bewiesen“ olanak değil, geçmişteki bir sonucu bildirir.",
+     "l": 3
+    },
+    {
+     "q": "Die Messdaten scheinen von dem Team falsch ---- zu sein.",
+     "o": [
+      "interpretiert worden",
+      "interpretiert werden",
+      "interpretiert geworden",
+      "interpretieren worden",
+      "interpretiert gewesen"
+     ],
+     "a": 0,
+     "e": "„scheinen + zu“ ile geçmişe ait edilgen bir eylem aktarılıyor: Infinitiv Perfekt Passiv = Partizip II + worden + zu sein → „interpretiert worden zu sein“ (yorumlanmış gibi görünüyor). „geworden“ yalnız „werden“ ana fiil olduğunda kullanılır; „interpretiert werden zu sein“ iki mastarı yanlış birleştirir; „interpretiert gewesen zu sein“ durum bildirir ve „von dem Team“ eylem yapanıyla uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki ilgi cümlelerinden hangisi kelime dizimi ve zamir seçimi bakımından doğrudur?",
+     "o": [
+      "Die Kommission, dessen Bericht morgen veröffentlicht werden soll, hat ihre Arbeit abgeschlossen.",
+      "Die Kommission, deren Bericht morgen veröffentlicht soll werden, hat ihre Arbeit abgeschlossen.",
+      "Die Kommission, deren Bericht morgen veröffentlicht werden soll, hat ihre Arbeit abgeschlossen.",
+      "Die Kommission, deren Bericht soll morgen veröffentlicht werden, hat ihre Arbeit abgeschlossen.",
+      "Die Kommission, deren Bericht morgen soll veröffentlicht werden, hat ihre Arbeit abgeschlossen."
+     ],
+     "a": 2,
+     "e": "İlgi cümlesi bir yan cümledir; çekimli fiil (soll) en sona gider ve fiil öbeği „veröffentlicht werden soll“ sırasını alır. İkinci, üçüncü ve dördüncü seçenekler çekimli fiili yanlış yere koyar. Beşincide ilgi zamiri yanlıştır: „die Kommission“ dişil olduğundan „deren“ gerekir. Uzun YDS cümlelerinde ana ve yan cümleyi ayırmak bu sıralama kuralını bilmeye dayanır.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyde_lueckentext",
+   "title": "Cloze test ve cümle tamamlama",
+   "minutes": 9,
+   "summary": [
+    [
+     "Sınavdaki yeri",
+     "YDS Almanca'da dil bilgisi ve kelime sorularından sonra iki özgün paragrafa dayanan cloze testi (paragrafta boşluk doldurma) ve ardından cümle tamamlama soruları gelir. YÖKDİL Almanca'da da her iki tip yer alır; metinler adayın alanına göre seçilir. Soru sayılarını güncel ÖSYM kılavuzundan kontrol edin."
+    ],
+    [
+     "Hedef düzey",
+     "Cloze parçaları B2 düzeyinde başlar; boşlukların bir kısmı C1 düzeyindedir (zumal, sich durchsetzen, Konjunktiv II). Cümle tamamlama soruları B2 yan cümle bilgisi ile C1 ikili bağlaçlar (zwar ... doch, nicht nur ... sondern auch, so ... auch) arasında değişir."
+    ],
+    [
+     "Cloze boşluk türleri",
+     "Bağlaç ve bağlaç zarfı (obwohl, allerdings, zumal), edat ve edatlı kalıp (aufgrund, ins Gespräch kommen), ilgi zamiri (der, deren, wo), fiil biçimi (geworden/worden, könnten/konnten) ve kelime (begrenzen, beitragen). Önce yapı boşluklarını, sonra ilişki ve kelime boşluklarını çözün."
+    ],
+    [
+     "Cümle tamamlama mantığı",
+     "Verilen yarım cümledeki bağlaç ikinci yarının hem anlamını hem dizimini belirler: yan cümle önde ise ana cümle çekimli fiille başlar (Obwohl ..., steigen die Preise). Önce dizimle, sonra mantıkla eleyin."
+    ],
+    [
+     "İlişki türleri",
+     "Neden (weil, da, aufgrund), sonuç (sodass, deshalb, folglich), karşıtlık (obwohl, während, allerdings, zwar ... doch), amaç (um ... zu, damit), koşul (wenn, falls, sofern), yöntem (indem, dadurch dass), oran (je ... desto)."
+    ],
+    [
+     "Dizim kuralları",
+     "Ana cümlede çekimli fiil ikinci sırada, yan cümlede sonda; „je ... desto“ bölümünde desto + karşılaştırma + çekimli fiil; wenn'siz koşulda fiil başta; sondern/aber/denn/und dizimi değiştirmez."
+    ],
+    [
+     "Tipik çeldiriciler",
+     "Dil bilgisi bakımından doğru ama mantıksız seçenek, doğru anlamlı ama dizimi bozuk seçenek, Umlaut farkı (konnten/könnten), çifte olumsuzluk (verhindern, dass ... nicht), aynı önekli kelimeler (beitragen/beibringen)."
+    ],
+    [
+     "Zaman yönetimi",
+     "Bir cloze parçası (5 boşluk) için yaklaşık 4–5 dakika, bir cümle tamamlama sorusu için yaklaşık 1 dakika ayırın. Parçayı önce bir kez akıcı okuyun, sonra boşlukları türüne göre çözün."
+    ]
+   ],
+   "mustKnow": [
+    "Yan cümle önde → ana cümle çekimli fiille başlar: Obwohl es regnet, gehen wir spazieren.",
+    "je + karşılaştırma (fiil sonda), desto/umso + karşılaştırma + çekimli fiil.",
+    "während = sırasında (zaman) ya da oysa (karşıtlık); bağlamdan çıkarın.",
+    "zumal = hele ki, özellikle ... olduğu için; zwar ... aber/doch = gerçi ... ama.",
+    "allerdings/jedoch karşıtlık; deshalb/folglich/somit sonuç bildirir.",
+    "so + sıfat, dass = o kadar ... ki; sodass = böylece, bu yüzden.",
+    "indem = -erek (yöntem); um ... zu öznesi ana cümlenin öznesidir.",
+    "verhindern/vermeiden, dass ... (nicht kullanılmaz; çifte olumsuzluk tuzağı).",
+    "Hätte ..., wäre ... : wenn'siz Konjunktiv II koşulu.",
+    "Cloze'da önce yapı (zamir, edat, fiil biçimi), sonra ilişki, en son kelime boşluklarını çözün."
+   ],
+   "haps": [
+    {
+     "f": "Obwohl ..., ---- (ana cümle dizimi)",
+     "b": "Çekimli fiil başta: Obwohl ..., steigen die Preise weiter.",
+     "hot": true
+    },
+    {
+     "f": "Je mehr ..., ----",
+     "b": "desto/umso + karşılaştırma + çekimli fiil (desto weniger Abgase belasten ...)"
+    },
+    {
+     "f": "zumal",
+     "b": "hele ki, özellikle ... olduğu için (ek ve güçlü gerekçe)"
+    },
+    {
+     "f": "verhindern, dass ... nicht?",
+     "b": "Hayır! „nicht“ anlamı tersine çevirir: verhindern, dass Daten weitergegeben werden",
+     "hot": true
+    },
+    {
+     "f": "zur Normalität ---- (Perfekt)",
+     "b": "ist ... geworden (werden ana fiil); worden yalnız edilgende"
+    },
+    {
+     "f": "So ... auch ... mögen, ----",
+     "b": "kabul + itiraz; ana cümle normal dizimle gelir"
+    }
+   ],
+   "questions": [
+    {
+     "q": "In vielen deutschen Großstädten entstehen seit einigen Jahren Gemeinschaftsgärten auf brachliegenden Flächen. [1] die Gärten zunächst vor allem als Freizeitangebot gedacht waren, erfüllen sie heute zahlreiche soziale Funktionen. Nachbarn, die sich vorher kaum kannten, kommen beim Gärtnern miteinander [2] Gespräch. Außerdem lernen Kinder, [3] Gemüse eigentlich wächst und wie viel Arbeit in einer einzigen Tomate steckt. Stadtplaner betonen, dass solche Projekte auch zur Verbesserung des Stadtklimas [4]. Allerdings sind viele Gärten nur befristet genehmigt; sobald ein Investor das Grundstück kauft, [5] die Beete oft wieder einer Baustelle weichen.\n\n(Gemeinschaftsgärten) [1] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "Obwohl",
+      "Indem",
+      "Sobald",
+      "Weil",
+      "Damit"
+     ],
+     "a": 0,
+     "e": "Yan cümle ile ana cümle arasında karşıtlık vardır: bahçeler başlangıçta yalnız boş zaman etkinliği olarak düşünülmüştü, bugün ise pek çok toplumsal işlev görüyor. „zunächst ... heute“ karşıtlığı „obwohl“ (-e rağmen) gerektirir. „weil“ neden, „damit“ amaç, „sobald“ zaman (-er -mez), „indem“ yöntem bildirir; hiçbiri bu ilişkiyi kurmaz. Ölçülen beceri: bağlaçla cümleler arası ilişki.",
+     "l": 1
+    },
+    {
+     "q": "In vielen deutschen Großstädten entstehen seit einigen Jahren Gemeinschaftsgärten auf brachliegenden Flächen. [1] die Gärten zunächst vor allem als Freizeitangebot gedacht waren, erfüllen sie heute zahlreiche soziale Funktionen. Nachbarn, die sich vorher kaum kannten, kommen beim Gärtnern miteinander [2] Gespräch. Außerdem lernen Kinder, [3] Gemüse eigentlich wächst und wie viel Arbeit in einer einzigen Tomate steckt. Stadtplaner betonen, dass solche Projekte auch zur Verbesserung des Stadtklimas [4]. Allerdings sind viele Gärten nur befristet genehmigt; sobald ein Investor das Grundstück kauft, [5] die Beete oft wieder einer Baustelle weichen.\n\n(Gemeinschaftsgärten) [2] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "ans",
+      "zum",
+      "ins",
+      "im",
+      "beim"
+     ],
+     "a": 2,
+     "e": "„miteinander ins Gespräch kommen“ (sohbete başlamak, tanışıp konuşmak) sabit bir Nomen-Verb-Verbindung'dur; „kommen“ hareket bildirdiği için „in + Akkusativ“ → „ins“. „im Gespräch sein“ (görüşülüyor olmak) durum bildirir ve „kommen“ ile kullanılmaz. „zum“, „beim“, „ans“ bu kalıpta yer almaz. Cloze testlerinde edat boşlukları çoğunlukla bu tür kalıplardan gelir.",
+     "l": 1
+    },
+    {
+     "q": "In vielen deutschen Großstädten entstehen seit einigen Jahren Gemeinschaftsgärten auf brachliegenden Flächen. [1] die Gärten zunächst vor allem als Freizeitangebot gedacht waren, erfüllen sie heute zahlreiche soziale Funktionen. Nachbarn, die sich vorher kaum kannten, kommen beim Gärtnern miteinander [2] Gespräch. Außerdem lernen Kinder, [3] Gemüse eigentlich wächst und wie viel Arbeit in einer einzigen Tomate steckt. Stadtplaner betonen, dass solche Projekte auch zur Verbesserung des Stadtklimas [4]. Allerdings sind viele Gärten nur befristet genehmigt; sobald ein Investor das Grundstück kauft, [5] die Beete oft wieder einer Baustelle weichen.\n\n(Gemeinschaftsgärten) [3] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "wessen",
+      "wie",
+      "dass",
+      "welches",
+      "ob"
+     ],
+     "a": 1,
+     "e": "Boşluk dolaylı soru cümlesi başlatır ve sonraki „und wie viel Arbeit ...“ ifadesiyle paralel kurulmuştur: çocuklar sebzenin nasıl yetiştiğini öğreniyor. „ob“ evet/hayır sorusu bildirir ve „sebze yetişiyor mu“ gibi anlamsız bir anlam verir; „dass“ yeni bir bilgi bildirir ama „eigentlich“ ile birlikte anlamsızdır; „welches“ ve „wessen“ cümlenin yapısına uymaz. İpucu: paralel yapıdaki ikinci soru sözcüğü.",
+     "l": 2
+    },
+    {
+     "q": "In vielen deutschen Großstädten entstehen seit einigen Jahren Gemeinschaftsgärten auf brachliegenden Flächen. [1] die Gärten zunächst vor allem als Freizeitangebot gedacht waren, erfüllen sie heute zahlreiche soziale Funktionen. Nachbarn, die sich vorher kaum kannten, kommen beim Gärtnern miteinander [2] Gespräch. Außerdem lernen Kinder, [3] Gemüse eigentlich wächst und wie viel Arbeit in einer einzigen Tomate steckt. Stadtplaner betonen, dass solche Projekte auch zur Verbesserung des Stadtklimas [4]. Allerdings sind viele Gärten nur befristet genehmigt; sobald ein Investor das Grundstück kauft, [5] die Beete oft wieder einer Baustelle weichen.\n\n(Gemeinschaftsgärten) [4] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "beimessen",
+      "beitreten",
+      "beilegen",
+      "beitragen",
+      "beibringen"
+     ],
+     "a": 3,
+     "e": "„zu etwas beitragen“ (bir şeye katkıda bulunmak) „zur Verbesserung“ öbeğindeki „zu“ edatıyla eşleşir. „beibringen“ (öğretmek) kişiyi Dativ'de ister, „beitreten“ (üye olmak) bir kuruluş gerektirir, „beilegen“ (iliştirmek; anlaşmazlığı çözmek) ve „beimessen“ (önem atfetmek) bu yapıya uymaz. Aynı bei- önekli fiiller bilinçli olarak yan yana konmuştur; çözüm fiil-edat eşleşmesindedir.",
+     "l": 2
+    },
+    {
+     "q": "In vielen deutschen Großstädten entstehen seit einigen Jahren Gemeinschaftsgärten auf brachliegenden Flächen. [1] die Gärten zunächst vor allem als Freizeitangebot gedacht waren, erfüllen sie heute zahlreiche soziale Funktionen. Nachbarn, die sich vorher kaum kannten, kommen beim Gärtnern miteinander [2] Gespräch. Außerdem lernen Kinder, [3] Gemüse eigentlich wächst und wie viel Arbeit in einer einzigen Tomate steckt. Stadtplaner betonen, dass solche Projekte auch zur Verbesserung des Stadtklimas [4]. Allerdings sind viele Gärten nur befristet genehmigt; sobald ein Investor das Grundstück kauft, [5] die Beete oft wieder einer Baustelle weichen.\n\n(Gemeinschaftsgärten) [5] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "müssen",
+      "dürfen",
+      "wollen",
+      "brauchen",
+      "mögen"
+     ],
+     "a": 0,
+     "e": "Bahçeler arsa satılınca istemeden inşaat alanına yer açmak zorunda kalır: zorunluluk bildiren „müssen“. „dürfen“ izin, „wollen“ istek bildirir ve bahçelerin kaderiyle çelişir; „mögen“ beğeni/olasılık bildirir, „brauchen“ ise olumsuz ya da „nur“ ile ve „zu“ ile kullanılır. Ayrıca „allerdings“ ve „nur befristet“ ifadeleri olumsuz bir sonucu haber verir.",
+     "l": 2
+    },
+    {
+     "q": "Antibiotika gehören zu den wichtigsten Errungenschaften der modernen Medizin. [1] ihres massenhaften und oft unsachgemäßen Einsatzes entwickeln jedoch immer mehr Bakterien Resistenzen. Besonders problematisch ist die Verwendung in der Tiermast, [2] die Medikamente häufig vorbeugend verabreicht werden. Fachleute fordern deshalb, den Einsatz streng zu [3]. Darüber hinaus müsse die Forschung an neuen Wirkstoffen intensiviert werden, [4] die pharmazeutische Industrie bislang wenig Interesse daran zeigt, da sich solche Präparate wirtschaftlich kaum lohnen. Ohne entschlossenes Handeln, so die Warnung der Fachleute, [5] einfache Infektionen schon in wenigen Jahrzehnten wieder lebensbedrohlich werden.\n\n(Antibiotika) [1] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "Zugunsten",
+      "Anstatt",
+      "Trotz",
+      "Aufgrund",
+      "Außerhalb"
+     ],
+     "a": 3,
+     "e": "Antibiyotiklerin aşırı ve yanlış kullanımı bakterilerde direnç gelişmesinin nedenidir: neden bildiren Genitiv edatı „aufgrund“. „trotz“ (-e rağmen) zıtlık bildirir ve „jedoch“ sözcüğünü yanlış yorumlayan adayı yakalar; „jedoch“ önceki cümleyle (önemli buluş) karşıtlık kurar, boşlukla değil. „anstatt“ (yerine), „außerhalb“ (dışında) ve „zugunsten“ (lehine) anlamca uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Antibiotika gehören zu den wichtigsten Errungenschaften der modernen Medizin. [1] ihres massenhaften und oft unsachgemäßen Einsatzes entwickeln jedoch immer mehr Bakterien Resistenzen. Besonders problematisch ist die Verwendung in der Tiermast, [2] die Medikamente häufig vorbeugend verabreicht werden. Fachleute fordern deshalb, den Einsatz streng zu [3]. Darüber hinaus müsse die Forschung an neuen Wirkstoffen intensiviert werden, [4] die pharmazeutische Industrie bislang wenig Interesse daran zeigt, da sich solche Präparate wirtschaftlich kaum lohnen. Ohne entschlossenes Handeln, so die Warnung der Fachleute, [5] einfache Infektionen schon in wenigen Jahrzehnten wieder lebensbedrohlich werden.\n\n(Antibiotika) [2] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "wohin",
+      "woher",
+      "dessen",
+      "deren",
+      "wo"
+     ],
+     "a": 4,
+     "e": "Boşluk „die Tiermast“ (hayvan besiciliği) ismini bir ortam/alan olarak niteleyen ilgi cümlesini başlatır: ilaçlar orada, yani bu alanda koruyucu olarak veriliyor. Yer/ortam bildiren „wo“ (= bei der) uygundur. „wohin“ ve „woher“ yön bildirir. „deren“ iyelik bildirir ve arkasından bir isim ister; „dessen“ ayrıca eril/nötr öncül ister. Ölçülen beceri: ilgi cümlesinde yer zarfı.",
+     "l": 3
+    },
+    {
+     "q": "Antibiotika gehören zu den wichtigsten Errungenschaften der modernen Medizin. [1] ihres massenhaften und oft unsachgemäßen Einsatzes entwickeln jedoch immer mehr Bakterien Resistenzen. Besonders problematisch ist die Verwendung in der Tiermast, [2] die Medikamente häufig vorbeugend verabreicht werden. Fachleute fordern deshalb, den Einsatz streng zu [3]. Darüber hinaus müsse die Forschung an neuen Wirkstoffen intensiviert werden, [4] die pharmazeutische Industrie bislang wenig Interesse daran zeigt, da sich solche Präparate wirtschaftlich kaum lohnen. Ohne entschlossenes Handeln, so die Warnung der Fachleute, [5] einfache Infektionen schon in wenigen Jahrzehnten wieder lebensbedrohlich werden.\n\n(Antibiotika) [3] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "fördern",
+      "vereinfachen",
+      "erweitern",
+      "verbreiten",
+      "begrenzen"
+     ],
+     "a": 4,
+     "e": "Paragrafın mantığı: aşırı kullanım dirence yol açıyor, bu yüzden („deshalb“) uzmanlar kullanımın sıkı biçimde sınırlandırılmasını istiyor: „begrenzen“. „erweitern“ (genişletmek), „fördern“ (teşvik etmek) ve „verbreiten“ (yaymak) sorunun tam tersini önerir; „vereinfachen“ (basitleştirmek) „streng“ zarfıyla uyuşmaz. Kelime boşluklarında paragrafın tutumunu ve bağlaç zarfını (deshalb) birlikte okuyun.",
+     "l": 1
+    },
+    {
+     "q": "Antibiotika gehören zu den wichtigsten Errungenschaften der modernen Medizin. [1] ihres massenhaften und oft unsachgemäßen Einsatzes entwickeln jedoch immer mehr Bakterien Resistenzen. Besonders problematisch ist die Verwendung in der Tiermast, [2] die Medikamente häufig vorbeugend verabreicht werden. Fachleute fordern deshalb, den Einsatz streng zu [3]. Darüber hinaus müsse die Forschung an neuen Wirkstoffen intensiviert werden, [4] die pharmazeutische Industrie bislang wenig Interesse daran zeigt, da sich solche Präparate wirtschaftlich kaum lohnen. Ohne entschlossenes Handeln, so die Warnung der Fachleute, [5] einfache Infektionen schon in wenigen Jahrzehnten wieder lebensbedrohlich werden.\n\n(Antibiotika) [4] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "falls",
+      "zumal",
+      "sobald",
+      "sodass",
+      "damit"
+     ],
+     "a": 1,
+     "e": "„zumal“ (özellikle ... olduğu için, hele ki) ana cümledeki talebi ek ve güçlü bir gerekçeyle destekler: araştırma yoğunlaştırılmalı, hele ki ilaç sanayisi bugüne kadar pek ilgi göstermiyor. „damit“ amaç, „sodass“ sonuç bildirir ve neden-sonuç yönünü bozar; „falls“ koşul, „sobald“ zaman bildirir ve „bislang“ (şimdiye kadar) ile uyuşmaz. C1 düzeyinde „zumal“ sık sorulan bir bağlaçtır.",
+     "l": 3
+    },
+    {
+     "q": "Antibiotika gehören zu den wichtigsten Errungenschaften der modernen Medizin. [1] ihres massenhaften und oft unsachgemäßen Einsatzes entwickeln jedoch immer mehr Bakterien Resistenzen. Besonders problematisch ist die Verwendung in der Tiermast, [2] die Medikamente häufig vorbeugend verabreicht werden. Fachleute fordern deshalb, den Einsatz streng zu [3]. Darüber hinaus müsse die Forschung an neuen Wirkstoffen intensiviert werden, [4] die pharmazeutische Industrie bislang wenig Interesse daran zeigt, da sich solche Präparate wirtschaftlich kaum lohnen. Ohne entschlossenes Handeln, so die Warnung der Fachleute, [5] einfache Infektionen schon in wenigen Jahrzehnten wieder lebensbedrohlich werden.\n\n(Antibiotika) [5] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "hätten",
+      "seien",
+      "wurden",
+      "könnten",
+      "konnten"
+     ],
+     "a": 3,
+     "e": "Uzmanların uyarısı varsayımsal bir gelecek olasılığı anlatıyor: „Ohne entschlossenes Handeln“ gerçek dışı bir koşul gibi çalışır ve Konjunktiv II „könnten ... werden“ (… hâle gelebilirdi/gelebilir) gerekir. „konnten“ Umlaut'suz Präteritum'dur, geçmişi anlatır. „hätten ... werden“ ve „seien ... werden“ mastar „werden“ ile dil bilgisi bakımından uyuşmaz; „wurden“ geçmiş edilgen yardımcısıdır.",
+     "l": 3
+    },
+    {
+     "q": "Die Corona-Pandemie hat die Arbeitswelt nachhaltig verändert. Was früher als Privileg weniger Beschäftigter galt, ist für Millionen Menschen zur Normalität [1]: das Arbeiten von zu Hause aus. Studien zeigen, dass viele Beschäftigte die gewonnene Flexibilität schätzen, [2] sie auf den täglichen Arbeitsweg verzichten können. [3] klagen manche über die Vermischung von Beruf und Privatleben. Arbeitspsychologen empfehlen daher, feste Arbeitszeiten einzuhalten und einen eigenen Arbeitsplatz einzurichten, [4] sich klar von der Freizeit abgrenzen lässt. Ob sich das Modell langfristig [5], hängt nicht zuletzt davon ab, wie Unternehmen Vertrauen und Kontrolle in Einklang bringen.\n\n(Homeoffice) [1] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "gekommen",
+      "geworden",
+      "geraten",
+      "gewesen",
+      "worden"
+     ],
+     "a": 1,
+     "e": "„zu etwas werden“ (bir şey hâline gelmek) Perfekt'te „ist ... geworden“ olur: evden çalışma normal hâle gelmiştir. „worden“ yalnız edilgende Partizip II'den sonra kullanılır; burada önünde ortaç değil, „zur Normalität“ öbeği var. „gewesen“ durum bildirir ve „zur“ edatıyla kullanılmaz; „gekommen“ ve „geraten“ (bir duruma düşmek) „zur Normalität“ ile eşdizim kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Die Corona-Pandemie hat die Arbeitswelt nachhaltig verändert. Was früher als Privileg weniger Beschäftigter galt, ist für Millionen Menschen zur Normalität [1]: das Arbeiten von zu Hause aus. Studien zeigen, dass viele Beschäftigte die gewonnene Flexibilität schätzen, [2] sie auf den täglichen Arbeitsweg verzichten können. [3] klagen manche über die Vermischung von Beruf und Privatleben. Arbeitspsychologen empfehlen daher, feste Arbeitszeiten einzuhalten und einen eigenen Arbeitsplatz einzurichten, [4] sich klar von der Freizeit abgrenzen lässt. Ob sich das Modell langfristig [5], hängt nicht zuletzt davon ab, wie Unternehmen Vertrauen und Kontrolle in Einklang bringen.\n\n(Homeoffice) [2] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "bevor",
+      "damit",
+      "da",
+      "sodass",
+      "obwohl"
+     ],
+     "a": 2,
+     "e": "Çalışanların esnekliği takdir etmesinin nedeni günlük işe gidip gelmekten kurtulmalarıdır: neden bildiren „da“. „obwohl“ karşıtlık, „sodass“ sonuç, „damit“ amaç, „bevor“ zaman bildirir. Bağlaç boşluklarında iki cümle arasındaki ilişkiyi Türkçe adlandırın (neden mi, sonuç mu, karşıtlık mı); bu adım çoğu soruyu saniyeler içinde çözer.",
+     "l": 1
+    },
+    {
+     "q": "Die Corona-Pandemie hat die Arbeitswelt nachhaltig verändert. Was früher als Privileg weniger Beschäftigter galt, ist für Millionen Menschen zur Normalität [1]: das Arbeiten von zu Hause aus. Studien zeigen, dass viele Beschäftigte die gewonnene Flexibilität schätzen, [2] sie auf den täglichen Arbeitsweg verzichten können. [3] klagen manche über die Vermischung von Beruf und Privatleben. Arbeitspsychologen empfehlen daher, feste Arbeitszeiten einzuhalten und einen eigenen Arbeitsplatz einzurichten, [4] sich klar von der Freizeit abgrenzen lässt. Ob sich das Modell langfristig [5], hängt nicht zuletzt davon ab, wie Unternehmen Vertrauen und Kontrolle in Einklang bringen.\n\n(Homeoffice) [3] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "Folglich",
+      "Somit",
+      "Allerdings",
+      "Deshalb",
+      "Demnach"
+     ],
+     "a": 2,
+     "e": "Önceki cümle olumlu (esneklik takdir ediliyor), boşluklu cümle olumsuz (iş ve özel hayatın karışması) bir durum anlatır: karşıtlık bildiren bağlaç zarfı „allerdings“ (ancak) gerekir. Diğer dört seçeneğin hepsi sonuç bildirir (bu yüzden, dolayısıyla, buna göre, böylece); dört eş anlamlı çeldiricinin arasında ayrışan tek seçenek cevaptır.",
+     "l": 1
+    },
+    {
+     "q": "Die Corona-Pandemie hat die Arbeitswelt nachhaltig verändert. Was früher als Privileg weniger Beschäftigter galt, ist für Millionen Menschen zur Normalität [1]: das Arbeiten von zu Hause aus. Studien zeigen, dass viele Beschäftigte die gewonnene Flexibilität schätzen, [2] sie auf den täglichen Arbeitsweg verzichten können. [3] klagen manche über die Vermischung von Beruf und Privatleben. Arbeitspsychologen empfehlen daher, feste Arbeitszeiten einzuhalten und einen eigenen Arbeitsplatz einzurichten, [4] sich klar von der Freizeit abgrenzen lässt. Ob sich das Modell langfristig [5], hängt nicht zuletzt davon ab, wie Unternehmen Vertrauen und Kontrolle in Einklang bringen.\n\n(Homeoffice) [4] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "den",
+      "dessen",
+      "dem",
+      "was",
+      "der"
+     ],
+     "a": 4,
+     "e": "İlgi zamirinin öncülü „einen eigenen Arbeitsplatz“ (eril tekil) ve yan cümlede „sich ... abgrenzen lässt“ yapısının öznesidir: Nominativ „der“. Öncül ana cümlede Akkusativ olduğu için „den“ seçmek tipik Türk öğrenci hatasıdır; hâl yan cümleye göre belirlenir. „dem“ Dativ, „dessen“ iyelik bildirir, „was“ yalnız belirsiz zamir ya da cümle öncülle kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Die Corona-Pandemie hat die Arbeitswelt nachhaltig verändert. Was früher als Privileg weniger Beschäftigter galt, ist für Millionen Menschen zur Normalität [1]: das Arbeiten von zu Hause aus. Studien zeigen, dass viele Beschäftigte die gewonnene Flexibilität schätzen, [2] sie auf den täglichen Arbeitsweg verzichten können. [3] klagen manche über die Vermischung von Beruf und Privatleben. Arbeitspsychologen empfehlen daher, feste Arbeitszeiten einzuhalten und einen eigenen Arbeitsplatz einzurichten, [4] sich klar von der Freizeit abgrenzen lässt. Ob sich das Modell langfristig [5], hängt nicht zuletzt davon ab, wie Unternehmen Vertrauen und Kontrolle in Einklang bringen.\n\n(Homeoffice) [5] numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "auseinandersetzt",
+      "einsetzt",
+      "durchsetzt",
+      "zusammensetzt",
+      "voraussetzt"
+     ],
+     "a": 2,
+     "e": "„sich durchsetzen“ (yerleşmek, kabul görmek) bir modelin uzun vadede kalıcı olmasıyla ilgili doğru fiildir. „sich auseinandersetzen mit“ (ele almak) ve „sich einsetzen für“ (çaba göstermek) edat ister ve özne olarak bir kişi bekler; „voraussetzen“ dönüşlü değildir; „sich zusammensetzen aus“ (oluşmak) ise anlamca uymaz. Aynı kökten farklı önekli fiiller C1 cloze sorularının tipik çeldiricisidir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\nObwohl die Bevölkerung in vielen Regionen Deutschlands schrumpft, ----.",
+     "o": [
+      "die Zahl der Geburten zurückgegangen ist",
+      "ist die Nachfrage nach Wohnungen überall gesunken",
+      "weil viele junge Menschen in die Städte ziehen",
+      "werden auf dem Land viele Schulen geschlossen",
+      "steigen die Immobilienpreise in den Großstädten weiter"
+     ],
+     "a": 4,
+     "e": "„obwohl“ beklentiye ters bir sonuç ister: nüfus azalıyor ama büyükşehirlerde konut fiyatları yükselmeye devam ediyor. Yan cümle önde olduğu için ana cümle çekimli fiille başlar (steigen). İkinci ve dördüncü seçenekler beklenen sonucu verir, karşıtlık yoktur; üçüncüsü ikinci bir bağlaç getirir; beşincisi yan cümle dizimindedir ve ana cümle kuramaz.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\n----, sollte man die Packungsbeilage sorgfältig lesen.",
+     "o": [
+      "Bevor man ein neues Medikament einnimmt",
+      "Damit man die Nebenwirkungen nicht kennt",
+      "Obwohl Medikamente Nebenwirkungen haben können",
+      "Weil die Packungsbeilage meistens sehr lang ist",
+      "Nachdem man das Medikament abgesetzt hätte"
+     ],
+     "a": 0,
+     "e": "Mantıklı sıra: yeni bir ilaca başlamadan önce prospektüs okunmalıdır, yani „bevor“. „Nachdem ... hätte“ gereksiz Konjunktiv kullanır ve ilacı bıraktıktan sonra okumayı önerir. Prospektüsün uzun olması okumanın nedeni olamaz; yan etkilerin olabilmesi karşıtlık değil gerekçedir, bu yüzden „obwohl“ mantıksızdır; „damit ... nicht kennt“ amaç olarak saçmadır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\nJe mehr Menschen im Alltag das Fahrrad statt des Autos nutzen, ----.",
+     "o": [
+      "desto weniger Abgase belasten die Luft in der Innenstadt",
+      "deshalb wird die Luft in der Innenstadt sauberer",
+      "umso mehr Staus entstehen auf den Straßen",
+      "desto weniger Abgase die Luft in der Innenstadt belasten",
+      "so weniger Abgase gibt es in der Innenstadt"
+     ],
+     "a": 0,
+     "e": "„je ... desto/umso“ yapısında ikinci bölüm „desto + karşılaştırma“ ile başlar ve çekimli fiil hemen arkasından gelir: „desto weniger Abgase belasten ...“. Üçüncü seçenek fiili sona atar (yan cümle dizimi). İkinci seçenek dil bilgisi bakımından doğru ama mantıksızdır (bisiklet artınca trafik sıkışıklığı artmaz). „deshalb“ ve „so“ bu yapının parçası değildir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\nDie Teilnehmerzahl war so gering, ----.",
+     "o": [
+      "weil das Seminar sehr beliebt war",
+      "dass das Seminar abgesagt werden musste",
+      "sodass viele Teilnehmer gekommen sind",
+      "damit das Seminar stattfinden konnte",
+      "obwohl das Seminar abgesagt wurde"
+     ],
+     "a": 1,
+     "e": "„so + sıfat ..., dass“ sonuç bildirir: katılımcı sayısı o kadar azdı ki seminer iptal edilmek zorunda kaldı. „damit“ amaç bildirir ve sonuçla çelişir; „obwohl“ ve „weil“ mantıksız ilişkiler kurar; „sodass“ da sonuç bildirir ama „so gering“ yapısında zaten „so“ kullanıldığı için „dass“ beklenir ve içerik (çok katılımcı) çelişkilidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\nHätte das Unternehmen rechtzeitig in neue Technologien investiert, ----.",
+     "o": [
+      "würde es damals Erfolg haben",
+      "ist es heute wettbewerbsfähiger",
+      "dass es heute wettbewerbsfähiger wäre",
+      "hatte es keine Probleme mit der Konkurrenz",
+      "wäre es heute wettbewerbsfähiger"
+     ],
+     "a": 4,
+     "e": "„wenn“siz koşul cümlesi (Hätte ... investiert) Konjunktiv II Vergangenheit'tir; ana cümle de Konjunktiv II ister ve çekimli fiille başlar: „wäre es heute ...“ (bugün daha rekabetçi olurdu). „ist“ ve „hatte“ Indikativ'dir; „würde ... damals“ zaman zarfıyla çelişir; „dass“ ile başlayan seçenek ana cümle kuramaz.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\nDie Forscher konnten in mehreren Versuchsreihen nachweisen, ----.",
+     "o": [
+      "dass bereits geringe Mengen des Stoffes können das Erbgut schädigen",
+      "bereits geringe Mengen des Stoffes das Erbgut schädigen zu können",
+      "ob bereits geringe Mengen des Stoffes das Erbgut schädigen konnten",
+      "geringe Mengen des Stoffes, die das Erbgut schädigen",
+      "dass bereits geringe Mengen des Stoffes das Erbgut schädigen können"
+     ],
+     "a": 4,
+     "e": "„nachweisen, dass ...“ kanıtlanan bilgiyi bildirir; yan cümlede çekimli fiil (können) en sona gider. İkinci seçenekte fiil yanlış yerdedir. Üçüncüde zu'lu mastarın öznesi araştırmacılar olur ve anlam bozulur. „ob“ belirsizlik bildirir ve „nachweisen konnten“ (kanıtlayabildiler) ile çelişir. Beşinci seçenek ise yalnız bir isim öbeğidir, yüklem içermez.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\nWährend die Industrieländer den Großteil der historischen Emissionen verursacht haben, ----.",
+     "o": [
+      "sind die Industrieländer allein daran schuld",
+      "leiden vor allem ärmere Länder unter den Folgen des Klimawandels",
+      "vor allem ärmere Länder unter den Folgen leiden",
+      "weil ärmere Länder deutlich weniger Emissionen haben",
+      "verursachen sie auch heute den Großteil der Emissionen"
+     ],
+     "a": 1,
+     "e": "Burada „während“ zaman değil karşıtlık (-e karşın, oysa) bildirir: emisyonları sanayi ülkeleri üretti, sonuçlarından ise özellikle yoksul ülkeler acı çekiyor. Ana cümle çekimli fiille başlar (leiden). İkinci ve üçüncü seçenekler karşıtlık kurmaz; dördüncüsü ikinci bir yan cümle; beşincisi yan cümle dizimindedir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\nDie Studie wurde zwar von einem Pharmaunternehmen finanziert, ----.",
+     "o": [
+      "denn das Unternehmen verdient mit dem Medikament viel Geld",
+      "sodass die Ergebnisse sofort veröffentlicht wurden",
+      "doch die Forscher betonen, dass sie völlig unabhängig gearbeitet haben",
+      "und deshalb sind die Ergebnisse besonders zuverlässig",
+      "weil die Forscher völlig unabhängig gearbeitet haben"
+     ],
+     "a": 2,
+     "e": "„zwar ... aber/doch“ ikili bağlacı bir kabulden sonra karşıt bir bilgi getirir: çalışmayı bir ilaç şirketi finanse etti, ama araştırmacılar bağımsız çalıştıklarını vurguluyor. „denn“ ve „weil“ neden, „deshalb“ ve „sodass“ sonuç bildirir; „zwar“ ile başlayan bir cümlede karşıtlık beklenir. Okuma bölümünde de „zwar“ görünce karşıt bilgiyi bekleyin.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\nUm die Qualität der Lehre nachhaltig zu verbessern, ----.",
+     "o": [
+      "die Universität hat zusätzliche Tutorien eingeführt",
+      "sinken die Studierendenzahlen seit Jahren",
+      "damit die Studierenden mehr Freizeit haben",
+      "hat die Universität zusätzliche Tutorien eingeführt",
+      "ohne dass die Universität etwas ändert"
+     ],
+     "a": 3,
+     "e": "„um ... zu“ yan cümlesi önde olduğu için ana cümle çekimli fiille başlar: „hat die Universität ...“. Ayrıca amaç yapısının örtük öznesi ana cümlenin öznesiyle aynı olmalıdır (üniversite iyileştirmek için kurs açtı). İkinci seçenek dizim hatalıdır; üçüncüsü özne ve anlam uyumsuz; dördüncü ve beşinci seçenekler ana cümle değil, yan cümledir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\nIndem die Stadt die Parkgebühren in der Innenstadt deutlich erhöht hat, ----.",
+     "o": [
+      "ist es ihr gelungen, den Autoverkehr spürbar zu verringern",
+      "hat der Autoverkehr in der Innenstadt spürbar zugenommen",
+      "ist die Stadt den Autoverkehr spürbar verringert",
+      "um den Autoverkehr spürbar zu verringern",
+      "obwohl der Autoverkehr spürbar gesunken ist"
+     ],
+     "a": 0,
+     "e": "„indem“ bir yöntemi bildirir (-erek): şehir park ücretlerini artırarak trafiği azaltmayı başardı. „ist es ihr gelungen“ yapısı dikkat ister: „gelingen“ Dativ ile kurulur. İkinci seçenek amaçla çelişen bir sonuç verir; üçüncü ve dördüncü seçenekler ana cümle değildir; beşincide „verringern“ geçişli olduğu için yardımcı fiil „haben“ olmalıydı.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\nViele Menschen unterschätzen nach wie vor die Gefahr, ----.",
+     "o": [
+      "deren unbehandelter Bluthochdruck ausgeht",
+      "von der ein unbehandelter Bluthochdruck ausgehen",
+      "dass von einem unbehandelten Bluthochdruck ausgeht",
+      "die von einem unbehandelten Bluthochdruck ausgeht",
+      "die ein unbehandelter Bluthochdruck behandelt wird"
+     ],
+     "a": 3,
+     "e": "„von etwas geht eine Gefahr aus“ (bir şeyden tehlike kaynaklanır) kalıbında „die Gefahr“ ilgi cümlesinin öznesidir: „die Gefahr, die von ... ausgeht“. „dass“ ile başlayan seçenekte özne eksiktir; üçüncü seçenekte ilgi zamiri ve fiil çekimi yanlıştır; „deren“ iyelik bildirir ve anlamsızdır; beşinci seçenek etken ve edilgeni karıştırır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\n----, desto schwieriger wird es, die ökologischen Folgen rückgängig zu machen.",
+     "o": [
+      "Obwohl die Politik schnell gehandelt hat",
+      "Je länger die Politik mit wirksamen Maßnahmen wartet",
+      "Je länger wartet die Politik mit wirksamen Maßnahmen",
+      "Je schneller die Politik wirksame Maßnahmen ergreift",
+      "Weil die Politik nicht länger warten will"
+     ],
+     "a": 1,
+     "e": "„je“ ile başlayan bölüm yan cümledir, çekimli fiil sona gider: „Je länger die Politik ... wartet“. İkinci seçenekte fiil yanlış yerdedir. Üçüncüsü dil bilgisi bakımından doğrudur ama mantıksızdır: politika ne kadar hızlı davranırsa sonuçları geri almak zorlaşmaz, kolaylaşır. „weil“ ve „obwohl“ „desto“ ile eşleşmez.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\nDie neue Datenschutzregelung soll vor allem verhindern, ----.",
+     "o": [
+      "ob Patientendaten ohne Zustimmung an Dritte weitergegeben werden",
+      "Patientendaten ohne Zustimmung an Dritte weitergegeben zu werden",
+      "dass Patientendaten ohne Zustimmung an Dritte weitergegeben werden",
+      "dass Ärztinnen und Ärzte ihre Patienten besser informieren",
+      "dass Patientendaten nicht ohne Zustimmung an Dritte weitergegeben werden"
+     ],
+     "a": 2,
+     "e": "„verhindern, dass ...“ engellenmek istenen olayı olumlu biçimde verir: verilerin izinsiz aktarılmasını engellemek. İkinci seçenekteki „nicht“ anlamı tersine çevirir (izinsiz aktarılmamasını engellemek); Türkçede „-mesinin önüne geçmek“ yapısından gelen bu çifte olumsuzluk tuzağı C1 düzeyinde çok sorulur. Üçüncüde mastarın öznesi yanlış, „ob“ belirsizlik bildirir, sonuncusu konuyla ilgisizdir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\nSo überzeugend die Argumente der Befürworter auch klingen mögen, ----.",
+     "o": [
+      "die langfristigen Kosten des Projekts werden dabei kaum berücksichtigt",
+      "weil sie wissenschaftlich sehr gut belegt sind",
+      "deshalb hat das Projekt breite Unterstützung gefunden",
+      "überzeugen sie auch die schärfsten Kritiker sofort",
+      "sie sind in jeder Hinsicht vollkommen überzeugend"
+     ],
+     "a": 0,
+     "e": "„so ... auch ... mögen“ (ne kadar ... olursa olsun) kabul edip ardından itiraz eden bir yapıdır; ikinci bölüm bir zayıflık ya da karşı görüş getirmelidir: projenin uzun vadeli maliyetleri pek dikkate alınmıyor. Ayrıca bu yapıdan sonra ana cümle normal dizimle (özne başta) gelir. İkinci, dördüncü ve beşinci seçenekler argümanları onaylar, karşıtlık yoktur; üçüncüsü yan cümledir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\nNicht nur die Lebenserwartung ist in den letzten Jahrzehnten gestiegen, ----.",
+     "o": [
+      "sondern auch die Zahl der Jahre, die Menschen bei guter Gesundheit verbringen",
+      "aber auch die Zahl der gesunden Lebensjahre ist dabei gesunken",
+      "sowie die Zahl der Jahre gesunken, die Menschen gesund verbringen",
+      "sondern auch ist die Zahl der gesunden Lebensjahre gestiegen",
+      "oder die Zahl der Jahre, die Menschen bei guter Gesundheit verbringen"
+     ],
+     "a": 0,
+     "e": "„nicht nur ... sondern auch“ ikili bağlacında ikinci bölüm ilk bölümle aynı yönde ek bilgi verir ve ortak yüklem (ist gestiegen) tekrarlanmayabilir: „sondern auch die Zahl der Jahre ...“. „aber“ bu yapıya ait değildir; üçüncü seçenekte „sondern auch“tan sonra dizim hatalıdır; „oder“ seçenek bildirir; sonuncusu yönü (gesunken) değiştirir ve yapısı eksiktir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümleyi anlamca ve dil bilgisi bakımından en uygun biçimde hangisi tamamlar?\n\nAnders als oft angenommen, ----.",
+     "o": [
+      "Jugendliche schlafen aus reiner Faulheit länger als Erwachsene",
+      "schlafen Jugendliche, wie allgemein bekannt, aus Faulheit länger",
+      "dass Jugendliche morgens länger schlafen als Erwachsene",
+      "schlafen Jugendliche nicht aus Faulheit länger, sondern aufgrund biologischer Veränderungen",
+      "weil Jugendliche aus Faulheit länger schlafen als Erwachsene"
+     ],
+     "a": 3,
+     "e": "„Anders als oft angenommen“ (sanılanın aksine) yaygın bir görüşü çürüten bir bilgi bekletir; yapı ön alan sayıldığı için çekimli fiil hemen arkasından gelir. Doğru seçenek hem dizim (schlafen Jugendliche) hem de içerik (tembellik değil biyolojik değişim) bakımından uygundur. İkinci ve üçüncü seçenekler yaygın görüşü onaylar; dördüncü ve beşinci yan cümledir. Okuma metinlerinde de bu ifade yazarın tezini haber verir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyde_lesen",
+   "title": "Paragraf (anlam bütünlüğü, paragraf tamamlama) ve okuma parçaları",
+   "minutes": 10,
+   "summary": [
+    [
+     "Sınavdaki yeri",
+     "YDS Almanca'nın ikinci yarısı okuma becerisine ayrılır: okuma parçaları, anlamca en yakın cümle, paragraf tamamlama, anlam bütünlüğünü bozan cümle ve (YDS'de) diyalog tamamlama. YÖKDİL Almanca'da okuma parçaları adayın alanından seçilir. Bölüm ve soru sayıları için güncel ÖSYM kılavuzunu kontrol edin."
+    ],
+    [
+     "Hedef düzey",
+     "Okuma parçaları B2 düzeyinde bilgilendirici metinlerle başlar; C1 düzeyinde tartışmacı, temkinli ve Konjunktiv I ile görüş aktaran akademik metinlere ulaşır. Sorular ana fikir, ayrıntı, çıkarım, kelime anlamı ve yazarın tutumu üzerinedir."
+    ],
+    [
+     "Okuma parçası yöntemi",
+     "Önce soruları hızla okuyun, sonra metni okuyun; her soru için ilgili cümleyi bulun ve seçenekleri anlamca karşılaştırın. Doğru cevap çoğu zaman metindeki cümlenin yeniden ifadesidir (paraphrase); metindeki kelimeleri aynen tekrarlayan seçenek çoğu zaman tuzaktır."
+    ],
+    [
+     "Tipik çeldiriciler",
+     "Aşırı genelleme (alle, immer, nur, eindeutig), kesinlik derecesini değiştirme (legen nahe → beweisen), neden-sonucu tersine çevirme, metindeki eski/çürütülen görüşü doğruymuş gibi sunma ve metinde olmayan bilgi."
+    ],
+    [
+     "Anlam bütünlüğünü bozan cümle",
+     "Beş cümleden biri aynı anahtar kelimeyi içerse de konunun odağını değiştirir. Önce ilk cümleden konu ve odağı belirleyin, sonra her cümlenin bu odağa hizmet edip etmediğini sorun; bağlaç ve gönderme sözcükleri (daher, solche, umso) zinciri gösterir."
+    ],
+    [
+     "Paragraf tamamlama",
+     "Boşluktan önceki ve sonraki cümlelere bakın: sonraki cümlenin bağlacı (außerdem, hinzu kommt, jedoch, so) ve gönderme sözcükleri (dies, diese, solche) boşluktaki cümlenin işlevini belirler. Başta konu cümlesi, sonda sonuç cümlesi aranır."
+    ],
+    [
+     "Anlamca en yakın cümle",
+     "Edat ↔ bağlaç dönüşümleri (trotz/obwohl, wegen/weil), je ... desto, olumsuz niceleyiciler (kaum ein, nicht jeder) ve kesinlik derecesi (nicht ausschließen = möglicherweise) çözümün anahtarıdır."
+    ],
+    [
+     "Diyalog tamamlama",
+     "Boşluktan sonraki replik cevabı belirler: „Schade“, „Das stimmt, aber“, „diese Ausnahmen“ gibi ifadeler boşluktaki repliğin içeriğini ve tonunu gösterir."
+    ],
+    [
+     "Zaman yönetimi",
+     "Bir okuma parçası (4 soru) için yaklaşık 6–7 dakika, paragraf tamamlama ve anlam bütünlüğü soruları için yaklaşık 1,5 dakika ayırın. Okuma bölümünü en sona bırakmayın; yorgunken en çok puan kaybedilen bölümdür."
+    ]
+   ],
+   "mustKnow": [
+    "Doğru cevap genellikle metnin yeniden ifadesidir; birebir kelime tekrarı tuzak olabilir.",
+    "Aşırı genelleme ve kesinlik abartısı (eindeutig, immer, nur) en sık çeldiricidir.",
+    "Konjunktiv I (sei, habe, lasse) başkasının görüşünü aktarır; yazarın görüşü olmayabilir.",
+    "legen nahe / deuten darauf hin = düşündürüyor (kanıtlamıyor).",
+    "Anlam bütünlüğünde aynı anahtar kelime ≠ aynı konu; odağı izleyin.",
+    "Paragraf tamamlamada boşluktan sonraki bağlaç (außerdem, hinzu kommt, jedoch) belirleyicidir.",
+    "Paragraf başı boşluğu konu cümlesi, sonu sonuç cümlesi ister.",
+    "trotz ↔ obwohl, wegen ↔ weil, bei ↔ wenn, durch ↔ indem dönüşümleri.",
+    "Kaum ein ... so ... wie = en ... lerden biri; nicht ausschließen = muhtemelen.",
+    "Diyalogda boşluktan sonraki replik („Schade“, „Das stimmt, aber“) cevabı belirler."
+   ],
+   "haps": [
+    {
+     "f": "legen nahe / deuten darauf hin",
+     "b": "düşündürüyor, işaret ediyor (kanıt değil!) → „beweisen eindeutig“ tuzaktır",
+     "hot": true
+    },
+    {
+     "f": "Anlam bütünlüğünü bozan cümle nasıl bulunur?",
+     "b": "Aynı kelime ama farklı odak: ilk cümlenin konusuna hizmet etmeyen cümle",
+     "hot": true
+    },
+    {
+     "f": "Boşluktan sonra „Hinzu kommt ...“",
+     "b": "Boşlukta birinci neden/avantaj vardır („Ein Grund dafür ist ...“)"
+    },
+    {
+     "f": "Kaum ein anderes Land ... so ... wie X",
+     "b": "X en çok ... olanlardan biridir (anlam olumlu!)"
+    },
+    {
+     "f": "Es lässt sich nicht ausschließen, dass ...",
+     "b": "Möglicherweise ... (olasılık, kesinlik değil)"
+    },
+    {
+     "f": "Diyalogda „Das stimmt, aber ...“",
+     "b": "Önceki replik kabul edilebilir bir iddia/argüman içermelidir"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Lange Zeit galt Mehrsprachigkeit bei Kindern als Risiko. Eltern wurde geraten, mit ihren Kindern ausschließlich die Landessprache zu sprechen, da man befürchtete, zwei Sprachen könnten die geistige Entwicklung verzögern. Heute zeichnen zahlreiche Studien ein anderes Bild. Mehrsprachig aufwachsende Kinder mischen zwar in einer frühen Phase gelegentlich Wörter aus beiden Sprachen, doch dies gilt inzwischen nicht mehr als Zeichen von Verwirrung, sondern als kreative Strategie. Einige Untersuchungen deuten sogar darauf hin, dass mehrsprachige Kinder besser darin sind, ihre Aufmerksamkeit gezielt zu steuern. Allerdings betonen Fachleute, dass diese Vorteile keineswegs automatisch entstehen: Entscheidend sei, dass beide Sprachen regelmäßig und in vielfältigen Situationen gebraucht würden. Wer eine Sprache nur selten höre, entwickle in ihr häufig nur passive Kenntnisse.\n\nWelche Aussage gibt den Hauptgedanken des Textes am besten wieder?",
+     "o": [
+      "Mehrsprachige Kinder entwickeln sich geistig langsamer als einsprachige.",
+      "Mehrsprachigkeit gilt heute nicht mehr als Gefahr, sondern unter bestimmten Bedingungen als Vorteil.",
+      "Eltern sollten mit ihren Kindern nur die Landessprache sprechen.",
+      "Passive Sprachkenntnisse reichen für eine gute Entwicklung völlig aus.",
+      "Das Mischen von Wörtern zeigt, dass Kinder mit zwei Sprachen überfordert sind."
+     ],
+     "a": 1,
+     "e": "Metin eski görüşü (risk) yeni bulgularla (avantaj) karşılaştırır ve son bölümde bu avantajın koşula bağlı olduğunu söyler; ana fikir bu iki bilgiyi birlikte veren seçenektir. İkinci ve üçüncü seçenekler metnin çürüttüğü eski görüştür; dördüncüsü kelime karıştırmanın yeni yorumuyla çelişir; beşincisi son cümlenin tersidir. Ana fikir sorusunda „Heute“, „doch“, „allerdings“ gibi dönüm sözcüklerine bakın.",
+     "l": 1
+    },
+    {
+     "q": "Lange Zeit galt Mehrsprachigkeit bei Kindern als Risiko. Eltern wurde geraten, mit ihren Kindern ausschließlich die Landessprache zu sprechen, da man befürchtete, zwei Sprachen könnten die geistige Entwicklung verzögern. Heute zeichnen zahlreiche Studien ein anderes Bild. Mehrsprachig aufwachsende Kinder mischen zwar in einer frühen Phase gelegentlich Wörter aus beiden Sprachen, doch dies gilt inzwischen nicht mehr als Zeichen von Verwirrung, sondern als kreative Strategie. Einige Untersuchungen deuten sogar darauf hin, dass mehrsprachige Kinder besser darin sind, ihre Aufmerksamkeit gezielt zu steuern. Allerdings betonen Fachleute, dass diese Vorteile keineswegs automatisch entstehen: Entscheidend sei, dass beide Sprachen regelmäßig und in vielfältigen Situationen gebraucht würden. Wer eine Sprache nur selten höre, entwickle in ihr häufig nur passive Kenntnisse.\n\nLaut Text wird das Mischen von Wörtern aus beiden Sprachen heute ----.",
+     "o": [
+      "durch strenge Regeln der Eltern verhindert",
+      "als Ursache von Entwicklungsverzögerungen nachgewiesen",
+      "als kreative Strategie gedeutet",
+      "nur bei älteren Kindern beobachtet",
+      "als Zeichen geistiger Verwirrung angesehen"
+     ],
+     "a": 2,
+     "e": "Metindeki „dies gilt inzwischen nicht mehr als Zeichen von Verwirrung, sondern als kreative Strategie“ cümlesi doğrudan cevabı verir; doğru seçenek aynı bilgiyi „gedeutet“ fiiliyle yeniden ifade eder (paraphrase). İkinci seçenek „nicht mehr ... sondern“ yapısındaki eski görüşü alır; tipik bir kelime eşleştirme tuzağıdır. Diğerleri metinde geçmez ya da metinle çelişir („in einer frühen Phase“).",
+     "l": 2
+    },
+    {
+     "q": "Lange Zeit galt Mehrsprachigkeit bei Kindern als Risiko. Eltern wurde geraten, mit ihren Kindern ausschließlich die Landessprache zu sprechen, da man befürchtete, zwei Sprachen könnten die geistige Entwicklung verzögern. Heute zeichnen zahlreiche Studien ein anderes Bild. Mehrsprachig aufwachsende Kinder mischen zwar in einer frühen Phase gelegentlich Wörter aus beiden Sprachen, doch dies gilt inzwischen nicht mehr als Zeichen von Verwirrung, sondern als kreative Strategie. Einige Untersuchungen deuten sogar darauf hin, dass mehrsprachige Kinder besser darin sind, ihre Aufmerksamkeit gezielt zu steuern. Allerdings betonen Fachleute, dass diese Vorteile keineswegs automatisch entstehen: Entscheidend sei, dass beide Sprachen regelmäßig und in vielfältigen Situationen gebraucht würden. Wer eine Sprache nur selten höre, entwickle in ihr häufig nur passive Kenntnisse.\n\nWelche Voraussetzung nennen die Fachleute für die beschriebenen Vorteile?",
+     "o": [
+      "Beide Sprachen müssen regelmäßig und in verschiedenen Situationen verwendet werden.",
+      "Eine der beiden Sprachen sollte nur passiv beherrscht werden.",
+      "Die Kinder dürfen Wörter aus beiden Sprachen niemals mischen.",
+      "Die Eltern dürfen zu Hause nur die Landessprache sprechen.",
+      "Die Kinder müssen möglichst früh lesen und schreiben lernen."
+     ],
+     "a": 0,
+     "e": "„Entscheidend sei, dass beide Sprachen regelmäßig und in vielfältigen Situationen gebraucht würden“ cümlesi koşulu verir; doğru seçenek „vielfältig“ yerine „verschieden“, „gebrauchen“ yerine „verwenden“ kullanarak aynı anlamı aktarır. Okuma-yazma metinde geçmez; üçüncü seçenek eski tavsiyedir; dördüncüsü kelime karıştırmanın olumsuz görülmediği bilgisiyle, beşincisi son cümleyle çelişir. Konjunktiv I (sei, würden) uzmanların görüşünü aktarır.",
+     "l": 1
+    },
+    {
+     "q": "Lange Zeit galt Mehrsprachigkeit bei Kindern als Risiko. Eltern wurde geraten, mit ihren Kindern ausschließlich die Landessprache zu sprechen, da man befürchtete, zwei Sprachen könnten die geistige Entwicklung verzögern. Heute zeichnen zahlreiche Studien ein anderes Bild. Mehrsprachig aufwachsende Kinder mischen zwar in einer frühen Phase gelegentlich Wörter aus beiden Sprachen, doch dies gilt inzwischen nicht mehr als Zeichen von Verwirrung, sondern als kreative Strategie. Einige Untersuchungen deuten sogar darauf hin, dass mehrsprachige Kinder besser darin sind, ihre Aufmerksamkeit gezielt zu steuern. Allerdings betonen Fachleute, dass diese Vorteile keineswegs automatisch entstehen: Entscheidend sei, dass beide Sprachen regelmäßig und in vielfältigen Situationen gebraucht würden. Wer eine Sprache nur selten höre, entwickle in ihr häufig nur passive Kenntnisse.\n\nAus dem letzten Satz des Textes lässt sich schließen, dass ----.",
+     "o": [
+      "Eltern ihre Kinder besser nicht mehrsprachig erziehen sollten",
+      "eine selten gehörte Sprache zwar verstanden, aber oft kaum aktiv gesprochen wird",
+      "passive Sprachkenntnisse wichtiger sind als aktive",
+      "Kinder seltene Sprachen schneller lernen als häufig gehörte",
+      "Kinder eine Sprache allein durch Zuhören vollständig erlernen"
+     ],
+     "a": 1,
+     "e": "„passive Kenntnisse“ bir dili anlayabilmek ama etkin olarak konuşamamak demektir; az duyulan dilde çoğu zaman yalnız pasif bilgi gelişir. Bu çıkarım soru tipi metinde açıkça yazmayanı ama metinden zorunlu olarak çıkanı ister. İkinci ve dördüncü seçenekler son cümlenin tersidir; üçüncüsü metinde olmayan bir karşılaştırma yapar; beşincisi metnin genel tezine aykırı bir genelleme yapar.",
+     "l": 3
+    },
+    {
+     "q": "Während die Belastung der Meere durch Mikroplastik seit Jahren große öffentliche Aufmerksamkeit erfährt, ist über die Verschmutzung landwirtschaftlicher Böden vergleichsweise wenig bekannt. Dabei gelangen Schätzungen zufolge an Land deutlich größere Mengen der winzigen Kunststoffpartikel in die Umwelt als in die Ozeane. Eine wesentliche Quelle ist Klärschlamm, der vielerorts als Dünger auf Felder ausgebracht wird und Fasern aus synthetischer Kleidung enthält. Hinzu kommen Folien, die in der Landwirtschaft eingesetzt werden und allmählich zerfallen. Welche Folgen die Partikel für Bodenorganismen und letztlich für die Nahrungskette haben, ist noch nicht abschließend geklärt. Erste Laborversuche legen nahe, dass Regenwürmer, die Mikroplastik aufnehmen, langsamer wachsen. Ob sich diese Ergebnisse auf natürliche Bedingungen übertragen lassen, müssen jedoch erst Langzeitstudien zeigen.\n\nLaut Text erhält die Verschmutzung landwirtschaftlicher Böden ----.",
+     "o": [
+      "seit Jahren die größte Aufmerksamkeit in der Forschung",
+      "weniger öffentliche Aufmerksamkeit als die der Meere, obwohl sie wohl umfangreicher ist",
+      "nur in Ländern ohne Kläranlagen Beachtung",
+      "keine Beachtung, weil sie als unbedeutend gilt",
+      "mehr öffentliche Aufmerksamkeit als die Verschmutzung der Meere"
+     ],
+     "a": 1,
+     "e": "İlk iki cümle iki bilgiyi birleştirir: denizlerdeki kirlilik çok ilgi görür, topraktaki kirlilik hakkında az şey bilinir; oysa („Dabei“) tahminlere göre karaya daha çok parçacık ulaşır. Doğru seçenek iki bilgiyi birlikte verir ve „Schätzungen zufolge“yi „wohl“ ile karşılar. İkinci ve beşinci seçenekler ilişkiyi tersine çevirir; üçüncüsü „unbedeutend“ diyerek metne ters düşer; dördüncüsü metinde yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Während die Belastung der Meere durch Mikroplastik seit Jahren große öffentliche Aufmerksamkeit erfährt, ist über die Verschmutzung landwirtschaftlicher Böden vergleichsweise wenig bekannt. Dabei gelangen Schätzungen zufolge an Land deutlich größere Mengen der winzigen Kunststoffpartikel in die Umwelt als in die Ozeane. Eine wesentliche Quelle ist Klärschlamm, der vielerorts als Dünger auf Felder ausgebracht wird und Fasern aus synthetischer Kleidung enthält. Hinzu kommen Folien, die in der Landwirtschaft eingesetzt werden und allmählich zerfallen. Welche Folgen die Partikel für Bodenorganismen und letztlich für die Nahrungskette haben, ist noch nicht abschließend geklärt. Erste Laborversuche legen nahe, dass Regenwürmer, die Mikroplastik aufnehmen, langsamer wachsen. Ob sich diese Ergebnisse auf natürliche Bedingungen übertragen lassen, müssen jedoch erst Langzeitstudien zeigen.\n\nLaut Text gelangen Fasern aus synthetischer Kleidung auf Felder, weil ----.",
+     "o": [
+      "Kläranlagen sie vollständig aus dem Abwasser herausfiltern",
+      "sie mit dem Regen aus der Luft auf die Felder fallen",
+      "sie im Klärschlamm enthalten sind, der als Dünger verwendet wird",
+      "Regenwürmer sie aus den Ozeanen an Land transportieren",
+      "Landwirte alte Kleidung als Folien auf den Feldern einsetzen"
+     ],
+     "a": 2,
+     "e": "Metindeki „Klärschlamm, der vielerorts als Dünger auf Felder ausgebracht wird und Fasern aus synthetischer Kleidung enthält“ ifadesi doğrudan cevaptır. Folyolar ayrı bir kaynak olarak anılır ve giysiyle ilgisi yoktur; solucanlar ve yağmur metinde bu bağlamda geçmez. Son seçenek ise lifler arıtma çamurunda kaldığı için mantıkça tersidir. Ayrıntı sorularında ilgili cümleyi bulup seçenekle kelime kelime değil, anlam anlam karşılaştırın.",
+     "l": 1
+    },
+    {
+     "q": "Während die Belastung der Meere durch Mikroplastik seit Jahren große öffentliche Aufmerksamkeit erfährt, ist über die Verschmutzung landwirtschaftlicher Böden vergleichsweise wenig bekannt. Dabei gelangen Schätzungen zufolge an Land deutlich größere Mengen der winzigen Kunststoffpartikel in die Umwelt als in die Ozeane. Eine wesentliche Quelle ist Klärschlamm, der vielerorts als Dünger auf Felder ausgebracht wird und Fasern aus synthetischer Kleidung enthält. Hinzu kommen Folien, die in der Landwirtschaft eingesetzt werden und allmählich zerfallen. Welche Folgen die Partikel für Bodenorganismen und letztlich für die Nahrungskette haben, ist noch nicht abschließend geklärt. Erste Laborversuche legen nahe, dass Regenwürmer, die Mikroplastik aufnehmen, langsamer wachsen. Ob sich diese Ergebnisse auf natürliche Bedingungen übertragen lassen, müssen jedoch erst Langzeitstudien zeigen.\n\nWas sagt der Text über die Laborversuche mit Regenwürmern aus?",
+     "o": [
+      "Sie widerlegen die Annahme, dass Mikroplastik schädlich sein könnte.",
+      "Sie deuten auf schädliche Wirkungen hin, sind aber noch nicht für natürliche Bedingungen bestätigt.",
+      "Sie wurden bereits durch zahlreiche Langzeitstudien bestätigt.",
+      "Sie beweisen eindeutig, dass Mikroplastik die gesamte Nahrungskette schädigt.",
+      "Sie zeigen, dass Regenwürmer Mikroplastik im Boden abbauen können."
+     ],
+     "a": 1,
+     "e": "„legen nahe“ (düşündürüyor) temkinli bir ifadedir; son cümle ise sonuçların doğal koşullara aktarılıp aktarılamayacağını uzun süreli çalışmaların göstermesi gerektiğini söyler. İkinci seçenek „beweisen eindeutig“ ile kesinliği abartır (YDS'nin en sık kullandığı tuzak); üçüncüsü metinde yok; dördüncüsü „müssen erst ... zeigen“ ile çelişir; beşincisi bulguların yönünü tersine çevirir.",
+     "l": 3
+    },
+    {
+     "q": "Während die Belastung der Meere durch Mikroplastik seit Jahren große öffentliche Aufmerksamkeit erfährt, ist über die Verschmutzung landwirtschaftlicher Böden vergleichsweise wenig bekannt. Dabei gelangen Schätzungen zufolge an Land deutlich größere Mengen der winzigen Kunststoffpartikel in die Umwelt als in die Ozeane. Eine wesentliche Quelle ist Klärschlamm, der vielerorts als Dünger auf Felder ausgebracht wird und Fasern aus synthetischer Kleidung enthält. Hinzu kommen Folien, die in der Landwirtschaft eingesetzt werden und allmählich zerfallen. Welche Folgen die Partikel für Bodenorganismen und letztlich für die Nahrungskette haben, ist noch nicht abschließend geklärt. Erste Laborversuche legen nahe, dass Regenwürmer, die Mikroplastik aufnehmen, langsamer wachsen. Ob sich diese Ergebnisse auf natürliche Bedingungen übertragen lassen, müssen jedoch erst Langzeitstudien zeigen.\n\nWie lässt sich die Haltung des Autors am besten beschreiben?",
+     "o": [
+      "völlig gleichgültig",
+      "alarmistisch und emotional",
+      "vorsichtig und differenziert",
+      "eindeutig verharmlosend",
+      "ironisch und spöttisch"
+     ],
+     "a": 2,
+     "e": "Yazar sorunu ciddiye alır (kirlilik denizlerden büyük olabilir) ama sonuçlar konusunda temkinlidir: „noch nicht abschließend geklärt“, „legen nahe“, „müssen jedoch erst Langzeitstudien zeigen“. Bu tutum „vorsichtig und differenziert“dir. Abartılı ya da duygusal bir dil (alarmistisch) kullanılmamıştır; konuyu önemsediği için kayıtsız ya da küçümseyici de değildir; ironik bir ifade bulunmaz. Tutum sorularında kip ve temkin sözcüklerine bakın.",
+     "l": 3
+    },
+    {
+     "q": "In mehreren europäischen Ländern haben Unternehmen in den vergangenen Jahren mit der Vier-Tage-Woche experimentiert, bei der die Beschäftigten bei vollem Lohn nur noch an vier Tagen arbeiten. Die Befürworter verweisen auf Pilotprojekte, in denen die Produktivität stabil blieb, während Krankmeldungen und Kündigungen zurückgingen. Kritiker halten dagegen, dass sich das Modell nicht auf alle Branchen übertragen lasse. In Krankenhäusern, Pflegeheimen oder im Einzelhandel etwa müsse eine durchgehende Anwesenheit gewährleistet sein; dort würde eine kürzere Arbeitswoche zusätzliches Personal erfordern, das angesichts des Fachkräftemangels kaum zu finden sei. Zudem nahmen an den meisten Pilotprojekten Unternehmen freiwillig teil, die von vornherein von dem Modell überzeugt waren. Die Ergebnisse seien daher nur bedingt aussagekräftig.\n\nWas versteht man im Text unter der Vier-Tage-Woche?",
+     "o": [
+      "Beschäftigte arbeiten bei unverändertem Lohn nur an vier Tagen pro Woche.",
+      "Beschäftigte erhalten jedes Jahr vier zusätzliche Urlaubstage.",
+      "Unternehmen sind nur an vier Tagen im Monat geöffnet.",
+      "Nur Teilzeitkräfte arbeiten an vier Tagen pro Woche.",
+      "Beschäftigte arbeiten an vier Tagen und erhalten entsprechend weniger Lohn."
+     ],
+     "a": 0,
+     "e": "İlk cümle tanımı verir: „bei vollem Lohn nur noch an vier Tagen arbeiten“. Doğru seçenek „bei vollem Lohn“u „bei unverändertem Lohn“ ile yeniden ifade eder. İkinci seçenek ücretle ilgili bilgiyi tersine çevirir; diğerleri metinde geçmeyen ya da tanımı çarpıtan bilgiler içerir. Tanım soruları genellikle metnin ilk bir iki cümlesinden cevaplanır.",
+     "l": 1
+    },
+    {
+     "q": "In mehreren europäischen Ländern haben Unternehmen in den vergangenen Jahren mit der Vier-Tage-Woche experimentiert, bei der die Beschäftigten bei vollem Lohn nur noch an vier Tagen arbeiten. Die Befürworter verweisen auf Pilotprojekte, in denen die Produktivität stabil blieb, während Krankmeldungen und Kündigungen zurückgingen. Kritiker halten dagegen, dass sich das Modell nicht auf alle Branchen übertragen lasse. In Krankenhäusern, Pflegeheimen oder im Einzelhandel etwa müsse eine durchgehende Anwesenheit gewährleistet sein; dort würde eine kürzere Arbeitswoche zusätzliches Personal erfordern, das angesichts des Fachkräftemangels kaum zu finden sei. Zudem nahmen an den meisten Pilotprojekten Unternehmen freiwillig teil, die von vornherein von dem Modell überzeugt waren. Die Ergebnisse seien daher nur bedingt aussagekräftig.\n\nWelches Argument führen die Kritiker gegen die Vier-Tage-Woche an?",
+     "o": [
+      "Krankenhäuser und Pflegeheime haben bereits zu viel Personal.",
+      "Die Zahl der Krankmeldungen steigt durch eine kürzere Arbeitswoche.",
+      "Die meisten Beschäftigten möchten gar nicht weniger arbeiten.",
+      "In allen Pilotprojekten ist die Produktivität deutlich gesunken.",
+      "In Branchen mit ständiger Präsenzpflicht wäre zusätzliches Personal nötig, das kaum zu finden ist."
+     ],
+     "a": 4,
+     "e": "Eleştirmenlerin görüşü Konjunktiv I ile aktarılmıştır (lasse, müsse, sei): sürekli varlık gerektiren sektörlerde ek personel gerekir ve vasıflı eleman açığı nedeniyle bulunamaz. İkinci ve üçüncü seçenekler destekçilerin verdiği bilgilerin tersidir (verimlilik sabit kaldı, hastalık bildirimleri azaldı). Dördüncü seçenek metinde yok; beşincisi „Fachkräftemangel“ ile çelişir.",
+     "l": 2
+    },
+    {
+     "q": "In mehreren europäischen Ländern haben Unternehmen in den vergangenen Jahren mit der Vier-Tage-Woche experimentiert, bei der die Beschäftigten bei vollem Lohn nur noch an vier Tagen arbeiten. Die Befürworter verweisen auf Pilotprojekte, in denen die Produktivität stabil blieb, während Krankmeldungen und Kündigungen zurückgingen. Kritiker halten dagegen, dass sich das Modell nicht auf alle Branchen übertragen lasse. In Krankenhäusern, Pflegeheimen oder im Einzelhandel etwa müsse eine durchgehende Anwesenheit gewährleistet sein; dort würde eine kürzere Arbeitswoche zusätzliches Personal erfordern, das angesichts des Fachkräftemangels kaum zu finden sei. Zudem nahmen an den meisten Pilotprojekten Unternehmen freiwillig teil, die von vornherein von dem Modell überzeugt waren. Die Ergebnisse seien daher nur bedingt aussagekräftig.\n\nWarum sind die Ergebnisse der Pilotprojekte laut Text nur bedingt aussagekräftig?",
+     "o": [
+      "Weil die Projekte ausschließlich in Krankenhäusern durchgeführt wurden.",
+      "Weil zu viele Beschäftigte während der Projekte gekündigt haben.",
+      "Weil die Unternehmen gegen ihren Willen zur Teilnahme verpflichtet wurden.",
+      "Weil überwiegend Unternehmen teilnahmen, die dem Modell schon vorher positiv gegenüberstanden.",
+      "Weil die Produktivität in den Projekten gar nicht gemessen wurde."
+     ],
+     "a": 3,
+     "e": "„Zudem nahmen ... Unternehmen freiwillig teil, die von vornherein von dem Modell überzeugt waren. Die Ergebnisse seien daher nur bedingt aussagekräftig.“ „daher“ neden-sonuç bağını kurar: örneklem önyargılıdır (seçim yanlılığı). Üçüncü seçenek „freiwillig“in tersidir; ikinci seçenek hastaneleri yanlış bağlama taşır; dördüncü ve beşinci seçenekler destekçilerin bulgularıyla çelişir. C1 düzeyi: argümanın mantığını anlama.",
+     "l": 3
+    },
+    {
+     "q": "In mehreren europäischen Ländern haben Unternehmen in den vergangenen Jahren mit der Vier-Tage-Woche experimentiert, bei der die Beschäftigten bei vollem Lohn nur noch an vier Tagen arbeiten. Die Befürworter verweisen auf Pilotprojekte, in denen die Produktivität stabil blieb, während Krankmeldungen und Kündigungen zurückgingen. Kritiker halten dagegen, dass sich das Modell nicht auf alle Branchen übertragen lasse. In Krankenhäusern, Pflegeheimen oder im Einzelhandel etwa müsse eine durchgehende Anwesenheit gewährleistet sein; dort würde eine kürzere Arbeitswoche zusätzliches Personal erfordern, das angesichts des Fachkräftemangels kaum zu finden sei. Zudem nahmen an den meisten Pilotprojekten Unternehmen freiwillig teil, die von vornherein von dem Modell überzeugt waren. Die Ergebnisse seien daher nur bedingt aussagekräftig.\n\nWelches Wort kommt der Bedeutung von „gewährleistet“ im Text am nächsten?",
+     "o": [
+      "sichergestellt",
+      "bezahlt",
+      "vermieden",
+      "verboten",
+      "verringert"
+     ],
+     "a": 0,
+     "e": "„gewährleisten“ güvence altına almak, sağlamak demektir: hastanelerde sürekli varlık sağlanmalıdır. En yakın anlam „sichergestellt“. „verboten“ (yasaklanmış), „verringert“ (azaltılmış) ve „vermieden“ (kaçınılmış) bağlamla çelişir; „bezahlt“ (ödenmiş) konuyla ilgisizdir. Bağlamdaki anlamı bulmak için kelimeyi çıkarıp cümleyi kendi kelimenizle tamamlayın.",
+     "l": 1
+    },
+    {
+     "q": "(I) Bienen spielen eine zentrale Rolle für die Bestäubung vieler Nutzpflanzen. (II) Ohne ihre Arbeit würden die Erträge bei Äpfeln, Kirschen oder Raps deutlich sinken. (III) Honig wird seit Jahrtausenden auch als Heilmittel bei Wunden eingesetzt. (IV) Umso besorgniserregender ist es, dass die Zahl der Bienenvölker in vielen Regionen zurückgeht. (V) Als Ursachen gelten unter anderem Pestizide, Parasiten und der Verlust blühender Flächen.\n\nIn welchem Satz wird der Gedankengang des Textes unterbrochen? (Anlam bütünlüğünü bozan cümle hangisidir?)",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Paragrafın konusu arıların tozlaşmadaki rolü ve sayılarının azalmasıdır. III. cümle arılarla ilgili olsa da balın tıbbi kullanımına geçer ve akışı keser; IV. cümledeki „Umso“ ise II. cümledeki önemle bağ kurar. III çıkarıldığında II ile IV arasındaki mantık zinciri (önem → bu yüzden azalma endişe verici) kusursuz hâle gelir. Tuzak: konu kelimesi (Bienen/Honig) aynı, ama odak farklı.",
+     "l": 1
+    },
+    {
+     "q": "(I) Ausreichender Schlaf ist für das Lernen unverzichtbar. (II) Während des Schlafs werden neue Informationen im Gehirn gefestigt und mit vorhandenem Wissen verknüpft. (III) Studien zeigen, dass Studierende, die vor einer Prüfung die Nacht durchlernen, oft schlechter abschneiden als ausgeschlafene Kommilitonen. (IV) Wer regelmäßig zu wenig schläft, hat zudem Schwierigkeiten, sich über längere Zeit zu konzentrieren. (V) Viele Universitätsbibliotheken haben ihre Öffnungszeiten in den letzten Jahren verlängert.\n\nIn welchem Satz wird der Gedankengang des Textes unterbrochen? (Anlam bütünlüğünü bozan cümle hangisidir?)",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Paragraf uyku ile öğrenme arasındaki ilişkiyi anlatır: I ana fikir, II mekanizma, III araştırma kanıtı, IV ek sonuç („zudem“). V. cümle öğrencilerle ve sınavlarla çağrışım yoluyla bağlantılı görünse de kütüphane çalışma saatleri konusuna geçer ve uyku–öğrenme ilişkisine hiçbir şey katmaz. Son cümlenin konu dışı olması da mümkündür; konuyu her cümlede yeniden kontrol edin.",
+     "l": 1
+    },
+    {
+     "q": "(I) Kopenhagen gilt als eine der fahrradfreundlichsten Städte der Welt. (II) Die dänische Hauptstadt ist außerdem für ihre historische Altstadt und ihren malerischen Hafen bekannt. (III) Seit Jahrzehnten investiert die Stadt gezielt in breite, vom Autoverkehr getrennte Radwege. (IV) Heute legen viele Einwohner ihren Weg zur Arbeit oder zur Ausbildung mit dem Fahrrad zurück. (V) Andere Städte versuchen daher, dieses Modell an ihre eigenen Bedingungen anzupassen.\n\nIn welchem Satz wird der Gedankengang des Textes unterbrochen? (Anlam bütünlüğünü bozan cümle hangisidir?)",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Paragrafın odağı Kopenhag'ın bisiklet dostu bir şehir olmasıdır: I iddia, III neden (yatırımlar), IV sonuç, V başka şehirlere etkisi. II. cümle aynı şehirden söz eder ama turistik özelliklere geçer; „außerdem“ bağlacı bağlantı varmış izlenimi yaratır. Bu, ÖSYM'nin sevdiği bir tuzaktır: yüzeysel bağlantı (aynı özne, bir bağlaç) anlam bütünlüğü anlamına gelmez.",
+     "l": 2
+    },
+    {
+     "q": "(I) Die Modeindustrie gehört zu den ressourcenintensivsten Branchen weltweit. (II) Für die Herstellung eines einzigen Baumwoll-T-Shirts werden große Mengen Wasser benötigt. (III) Hinzu kommt, dass viele Kleidungsstücke nur wenige Male getragen und dann weggeworfen werden. (IV) Baumwolle wurde bereits in der Antike in Indien angebaut und zu Stoffen verarbeitet. (V) Umweltorganisationen fordern deshalb langlebigere Produkte sowie bessere Möglichkeiten zur Reparatur und Wiederverwertung.\n\nIn welchem Satz wird der Gedankengang des Textes unterbrochen? (Anlam bütünlüğünü bozan cümle hangisidir?)",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragraf moda sektörünün çevresel yükünü anlatır: kaynak tüketimi (I, II), kısa kullanım (III) ve bunun sonucu olan talepler (V, „deshalb“). IV. cümle II'deki „Baumwolle“ kelimesiyle bağ kurar ama pamuğun tarihçesine geçer; ne çevre sorununa ne de V'deki taleplere katkı yapar. V'deki „deshalb“ın III'e bağlanması da IV'ün araya girdiğini gösterir.",
+     "l": 2
+    },
+    {
+     "q": "(I) Der Placeboeffekt beschreibt die Beobachtung, dass sich Beschwerden bessern können, obwohl ein Präparat keinen Wirkstoff enthält. (II) Entscheidend ist offenbar die Erwartung der Patientinnen und Patienten, dass ihnen die Behandlung hilft. (III) Für die Zulassung neuer Medikamente sind in der Regel Studien vorgeschrieben, in denen das Präparat mit einem Placebo verglichen wird. (IV) Bemerkenswert ist, dass der Effekt teilweise sogar dann auftritt, wenn die Betroffenen wissen, dass sie ein Scheinmedikament einnehmen. (V) Forschende untersuchen daher, wie sich solche Erwartungseffekte gezielt in der Therapie nutzen lassen.\n\nIn welchem Satz wird der Gedankengang des Textes unterbrochen? (Anlam bütünlüğünü bozan cümle hangisidir?)",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Paragraf plasebo etkisinin nasıl işlediğini (beklenti) ve tedavide nasıl kullanılabileceğini anlatır. III. cümle „Placebo“ kelimesini içerdiği için uyumlu görünür ama ilaç onay sürecine, yani bambaşka bir konuya geçer. II'deki beklenti fikri IV'te („Bemerkenswert ist ...“) ve V'te („Erwartungseffekte“) sürdürülür. C1 düzeyindeki bu sorularda anahtar kelimeye değil, cümlenin işlevine bakın.",
+     "l": 3
+    },
+    {
+     "q": "(I) Lernende Algorithmen können auf Röntgen- und MRT-Bildern Auffälligkeiten erkennen, die dem menschlichen Auge leicht entgehen. (II) Ähnliche Algorithmen haben in den letzten Jahren auch in der Finanzbranche große Fortschritte gemacht, etwa bei der Erkennung von Betrug. (III) In einigen Studien erreichten solche Systeme bei der Erkennung bestimmter Tumoren eine ähnliche Trefferquote wie erfahrene Fachärzte. (IV) Fachleute betonen jedoch, dass die Programme nur so gut sind wie die Daten, mit denen sie trainiert wurden. (V) Die endgültige Diagnose solle daher auch künftig in ärztlicher Verantwortung bleiben.\n\nIn welchem Satz wird der Gedankengang des Textes unterbrochen? (Anlam bütünlüğünü bozan cümle hangisidir?)",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Paragraf yapay zekânın tıbbi görüntülemedeki kullanımını ve sınırlarını anlatır. II. cümle aynı teknolojiden söz eder ama finans sektörüne geçer; III'teki „solche Systeme“ ise I'deki tıbbi sistemlere gönderme yapar. II çıkarıldığında I–III–IV–V tutarlı bir zincir oluşturur. Tuzak: aynı teknik terim (Algorithmen, Erkennung) yüzeyde bağ kurar, ama alan değişmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Welcher Satz passt am besten in die Lücke des Textes?\n\nImmer mehr Menschen kaufen Lebensmittel direkt beim Erzeuger, etwa auf Wochenmärkten oder über sogenannte Abokisten. ---- Außerdem wissen die Kundinnen und Kunden genau, woher ihre Produkte stammen und wie sie angebaut wurden.",
+     "o": [
+      "Für die Landwirte hat das den Vorteil, dass sie einen größeren Teil des Verkaufspreises behalten.",
+      "Supermärkte bieten dagegen eine größere Auswahl zu niedrigeren Preisen.",
+      "Wochenmärkte gibt es in vielen europäischen Städten seit dem Mittelalter.",
+      "Viele Menschen haben jedoch keine Zeit, regelmäßig auf den Markt zu gehen.",
+      "Abokisten werden in der Regel einmal pro Woche nach Hause geliefert."
+     ],
+     "a": 0,
+     "e": "Boşluktan sonraki cümle „Außerdem“ ile ikinci bir avantaj (müşteriler ürünün kaynağını bilir) ekler; demek ki boşlukta birinci bir avantaj olmalıdır: çiftçilerin satış fiyatından daha büyük pay alması. Süpermarket karşılaştırması ve zaman sorunu karşıt bilgiler getirir, „Außerdem“ ile uyuşmaz; tarihçe ve teslimat bilgisi avantaj değildir. Paragraf tamamlamada boşluktan sonraki bağlaç en güçlü ipucudur.",
+     "l": 1
+    },
+    {
+     "q": "Welcher Satz passt am besten in die Lücke des Textes?\n\nViele Städte setzen auf autonome Busse, um den öffentlichen Nahverkehr in dünn besiedelten Randgebieten zu verbessern. ---- Bis die Fahrzeuge ohne jede menschliche Aufsicht im normalen Straßenverkehr unterwegs sein dürfen, werden nach Einschätzung von Fachleuten jedoch noch Jahre vergehen.",
+     "o": [
+      "Viele Menschen in Randgebieten besitzen ein eigenes Auto.",
+      "Die ersten Omnibusse wurden noch von Pferden gezogen.",
+      "Busse gelten grundsätzlich als umweltfreundlicher als private Autos.",
+      "Autonome Busse sind deshalb bereits heute überall ohne Fahrer im Einsatz.",
+      "In ersten Testprojekten fahren solche Busse bereits auf festgelegten Strecken, allerdings noch mit Sicherheitspersonal an Bord."
+     ],
+     "a": 4,
+     "e": "Son cümle „jedoch“ ile, araçların insan gözetimi olmadan trafiğe çıkmasının yıllar alacağını söyler; demek ki önceki cümle mevcut, sınırlı kullanımı anlatmalıdır: test projelerinde güvenlik personeliyle sürüş. „Sicherheitspersonal“ ile „ohne jede menschliche Aufsicht“ arasındaki bağ çözümün anahtarıdır. İkinci seçenek son cümleyle çelişir; çevre, araba sahipliği ve tarihçe bilgileri akışı koparır.",
+     "l": 2
+    },
+    {
+     "q": "Welcher Satz passt am besten in die Lücke des Textes?\n\n---- So verbringen viele Jugendliche nach eigenen Angaben mehrere Stunden täglich in sozialen Netzwerken. Gleichzeitig berichten zahlreiche von ihnen, dass sie sich nach intensiver Nutzung häufiger gestresst oder unzufrieden fühlen. Psychologen raten daher, bewusst Pausen einzulegen.",
+     "o": [
+      "Soziale Medien sind aus dem Alltag junger Menschen kaum noch wegzudenken.",
+      "Psychologen lehnen soziale Medien grundsätzlich ab.",
+      "Auch ältere Menschen nutzen soziale Medien immer häufiger.",
+      "Deshalb verzichten immer mehr Jugendliche ganz auf ihr Smartphone.",
+      "Soziale Netzwerke wurden ursprünglich für Studierende entwickelt."
+     ],
+     "a": 0,
+     "e": "Boşluk paragrafın başındadır ve konu cümlesini ister; ikinci cümle „So“ (örneğin, nitekim) ile bir örnek/kanıt sunar, yani ilk cümle genel bir iddia olmalıdır: sosyal medya gençlerin hayatından neredeyse ayrılmaz. Tarihçe ve yaşlılar başka konulara geçer; „grundsätzlich ablehnen“ son cümledeki ılımlı tavsiyeyle çelişir; „Deshalb“ ile başlayan seçenek açılış cümlesi olamaz.",
+     "l": 2
+    },
+    {
+     "q": "Welcher Satz passt am besten in die Lücke des Textes?\n\nLange ging man davon aus, dass sich das menschliche Gehirn nach der Kindheit kaum noch verändert. Neuere Forschungen zeigen jedoch, dass sich neuronale Verbindungen ein Leben lang neu bilden und umbauen können. Diese Fähigkeit, die als Neuroplastizität bezeichnet wird, ermöglicht es etwa Schlaganfallpatienten, verloren gegangene Fähigkeiten teilweise wiederzuerlangen. ----",
+     "o": [
+      "Dies bestätigt die frühere Annahme, dass sich das Gehirn nicht mehr verändert.",
+      "Das Gehirn gilt als das komplexeste Organ des menschlichen Körpers.",
+      "Folglich ist es nach der Kindheit sinnlos, noch neue Fähigkeiten zu erlernen.",
+      "Schlaganfälle treten vor allem bei Kindern und Jugendlichen auf.",
+      "Für die Rehabilitation bedeutet das, dass gezieltes und frühzeitiges Training besonders wichtig ist."
+     ],
+     "a": 4,
+     "e": "Paragraf eski görüşten yeni bulguya ve oradan inme hastalarına yönelik bir uygulamaya ilerler; doğal sonuç cümlesi bu bulgunun rehabilitasyon için anlamıdır. Üçüncü ve beşinci seçenekler metnin çürüttüğü eski görüşe döner; dördüncüsü yanlış ve ilgisiz bir bilgi verir; ikincisi doğru olsa da genel bir bilgidir ve akışı ileri taşımaz. Son cümle boşluğunda paragrafın vardığı sonucu arayın.",
+     "l": 3
+    },
+    {
+     "q": "Welcher Satz passt am besten in die Lücke des Textes?\n\nDie Digitalisierung der Verwaltung soll Bürgerinnen und Bürgern viele Behördengänge ersparen. In der Praxis stoßen zahlreiche Online-Angebote jedoch auf geringe Nachfrage. ---- Hinzu kommt, dass ältere Menschen ohne Internetzugang von den neuen Angeboten weitgehend ausgeschlossen bleiben.",
+     "o": [
+      "Ein Grund dafür ist, dass viele Formulare zwar online ausgefüllt, aber weiterhin ausgedruckt und unterschrieben werden müssen.",
+      "Online-Angebote sind daher besonders beliebt und effizient.",
+      "Die ersten Verwaltungsbehörden entstanden bereits im Altertum.",
+      "Deshalb nutzen inzwischen fast alle Bürger ausschließlich die Online-Angebote.",
+      "Ältere Menschen besitzen grundsätzlich keinen Computer."
+     ],
+     "a": 0,
+     "e": "Boşluktan önce bir sorun (talep düşük), sonra „Hinzu kommt“ ile ikinci bir neden gelir; demek ki boşlukta birinci neden olmalıdır: formların hâlâ yazdırılıp imzalanması gerekmesi. „Ein Grund dafür“ ile „Hinzu kommt“ birbirini tamamlar. İkinci ve dördüncü seçenekler düşük talep bilgisiyle çelişir; tarihçe ilgisizdir; son seçenek aşırı genelleme yapar ve sonraki cümlenin bilgisini erken ve çarpıtarak verir.",
+     "l": 3
+    },
+    {
+     "q": "Welcher Satz passt am besten in die Lücke des Textes?\n\nWer eine Fremdsprache lernt, sollte möglichst früh mit dem Sprechen beginnen. ---- Fehler gehören dabei zum Lernprozess und sollten nicht als Misserfolg betrachtet werden.",
+     "o": [
+      "Viele Lernende zögern jedoch, weil sie Angst haben, Fehler zu machen.",
+      "Deutsch ist in mehreren europäischen Ländern Amtssprache.",
+      "Viele Lernende sprechen deshalb von Anfang an völlig fehlerfrei.",
+      "Grammatikregeln lassen sich am besten allein aus Büchern lernen.",
+      "Deshalb sollte man erst nach einigen Jahren mit dem Sprechen anfangen."
+     ],
+     "a": 0,
+     "e": "Son cümle hataların öğrenmenin parçası olduğunu söyleyerek bir korkuya yanıt verir; boşlukta bu korku dile getirilmelidir: öğrenenlerin hata yapma korkusuyla çekinmesi. „dabei“ ve „Fehler“ kelimeleri iki cümleyi bağlar. Dil bilgisini yalnız kitaptan öğrenme ve resmî dil bilgisi konuyu değiştirir; „erst nach einigen Jahren“ ilk cümleyle çelişir; „fehlerfrei“ son cümleyle anlam bağı kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "Welcher Satz kommt der Bedeutung des folgenden Satzes am nächsten?\n\n„Trotz der hohen Kosten entschied sich die Gemeinde für den Bau einer neuen Schule.“",
+     "o": [
+      "Wegen der niedrigen Kosten entschied sich die Gemeinde für eine neue Schule.",
+      "Die Gemeinde hätte eine neue Schule gebaut, wenn die Kosten niedriger gewesen wären.",
+      "Die Gemeinde baute eine neue Schule, damit die Kosten sinken.",
+      "Obwohl der Bau einer neuen Schule teuer war, beschloss die Gemeinde, sie zu bauen.",
+      "Weil der Bau sehr teuer war, verzichtete die Gemeinde auf eine neue Schule."
+     ],
+     "a": 3,
+     "e": "„trotz + Genitiv“ edatı yan cümleye „obwohl“ ile açılır: maliyet yüksekti ama belediye okul yapmaya karar verdi. İkinci seçenek kararı tersine, dördüncüsü maliyeti tersine çevirir; üçüncüsü amaç ilişkisi uydurur; beşincisi Konjunktiv II ile okulun yapılmadığını ima eder. Anlamca en yakın cümle sorularında edat ↔ bağlaç dönüşümlerini (trotz/obwohl, wegen/weil, bei/wenn) tanıyın.",
+     "l": 1
+    },
+    {
+     "q": "Welcher Satz kommt der Bedeutung des folgenden Satzes am nächsten?\n\n„Je früher eine Erkrankung erkannt wird, desto besser sind die Heilungschancen.“",
+     "o": [
+      "Die Heilungschancen hängen nicht vom Zeitpunkt der Diagnose ab.",
+      "Nur früh erkannte Erkrankungen lassen sich überhaupt heilen.",
+      "Eine Erkrankung wird umso später erkannt, je besser die Heilungschancen sind.",
+      "Eine frühzeitige Diagnose erhöht die Aussicht auf Heilung.",
+      "Eine späte Diagnose verbessert in der Regel die Heilungschancen."
+     ],
+     "a": 3,
+     "e": "„je ... desto“ orantı bildirir: erken teşhis iyileşme şansını artırır. Doğru seçenek aynı ilişkiyi isim öbeğiyle (Nominalstil) verir. İkinci seçenek neden-sonucu ters çevirir; üçüncüsü ilişkiyi reddeder; dördüncüsü „nur ... überhaupt“ ile aşırı genelleme yapar (orantı, mutlak bir koşul değildir); beşincisi yönü tersine çevirir. Aşırı genelleme YDS'nin en tipik çeldiricisidir.",
+     "l": 2
+    },
+    {
+     "q": "Welcher Satz kommt der Bedeutung des folgenden Satzes am nächsten?\n\n„Kaum ein anderes Land hat so stark von der Globalisierung profitiert wie Deutschland.“",
+     "o": [
+      "Deutschland hat durch die Globalisierung mehr verloren als andere Länder.",
+      "Deutschland gehört zu den Ländern, die am meisten von der Globalisierung profitiert haben.",
+      "Deutschland hat kaum von der Globalisierung profitiert.",
+      "Viele Länder haben stärker von der Globalisierung profitiert als Deutschland.",
+      "Kein Land hat von der Globalisierung profitiert, auch Deutschland nicht."
+     ],
+     "a": 1,
+     "e": "„Kaum ein anderes Land ... so ... wie“ yapısı „Almanya kadar yararlanan pek az ülke var“ demektir, yani Almanya en çok yararlananlar arasındadır. İkinci seçenek „kaum“ kelimesini yanlış yere bağlayarak anlamı tersine çevirir; bu, Türk adayların en sık düştüğü tuzaktır. Üçüncü, dördüncü ve beşinci seçenekler de karşılaştırmanın yönünü bozar. C1 düzeyi: olumsuz niceleyicilerle (kaum, selten, nicht jeder) kurulan karşılaştırmalar.",
+     "l": 3
+    },
+    {
+     "q": "Welcher Satz kommt der Bedeutung des folgenden Satzes am nächsten?\n\n„Es lässt sich nicht ausschließen, dass die Messwerte durch einen technischen Fehler verfälscht wurden.“",
+     "o": [
+      "Ein technischer Fehler kann die Messwerte unmöglich verfälscht haben.",
+      "Es steht fest, dass die Messwerte durch einen technischen Fehler verfälscht wurden.",
+      "Man hat inzwischen ausgeschlossen, dass die Messwerte fehlerhaft sind.",
+      "Die Messwerte wurden absichtlich verfälscht, um einen Fehler zu verbergen.",
+      "Möglicherweise wurden die Messwerte durch einen technischen Fehler verfälscht."
+     ],
+     "a": 4,
+     "e": "„nicht ausschließen lassen“ (göz ardı edilememek) bir olasılık bildirir: ölçümler teknik bir hata nedeniyle bozulmuş olabilir. „Es steht fest“ kesinlik bildirir ve temkin derecesini abartır; üçüncü ve beşinci seçenekler olasılığı tamamen reddeder; dördüncüsü kasıt ekler. Bu soru tipinde kesinlik derecesini (möglicherweise, wahrscheinlich, sicher) karşılaştırmak çözümün anahtarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Welche Äußerung ergänzt den Dialog am sinnvollsten?\n\nStudent: Entschuldigung, findet die Sprechstunde von Professor Weber heute statt?\nSekretärin: ----\nStudent: Schade, dann komme ich morgen wieder vorbei.",
+     "o": [
+      "Professor Weber unterrichtet seit vielen Jahren an unserer Fakultät.",
+      "Haben Sie schon Ihre Hausarbeit bei ihm abgegeben?",
+      "Ja, Sie können gleich hineingehen, er erwartet Sie bereits.",
+      "Nein, heute fällt sie leider aus. Morgen ist sie aber wie gewohnt ab zehn Uhr.",
+      "Die Sprechstunde dauert normalerweise etwa zwei Stunden."
+     ],
+     "a": 3,
+     "e": "Öğrencinin son cevabı („Schade, dann komme ich morgen wieder vorbei“) iki ipucu verir: bugün görüşme yoktur ve yarın mümkündür. Doğru seçenek her iki bilgiyi de içerir. „Ja, ... hineingehen“ „Schade“ ile çelişir; profesörün deneyimi ve görüşmenin süresi soruya cevap vermez; ödev sorusu ise öğrencinin cevabıyla bağ kurmaz. Diyalog sorularında boşluktan sonraki repliği mutlaka okuyun.",
+     "l": 1
+    },
+    {
+     "q": "Welche Äußerung ergänzt den Dialog am sinnvollsten?\n\nA: Hast du schon gehört, dass die Mensa ab dem nächsten Semester nur noch vegetarische Gerichte anbietet?\nB: ----\nA: Das stimmt schon, aber viele Studierende fühlen sich dadurch bevormundet.",
+     "o": [
+      "Wann beginnt eigentlich das nächste Semester?",
+      "Nein, die Mensa bleibt im nächsten Semester leider ganz geschlossen.",
+      "Ich esse sowieso meistens zu Hause, deshalb ist mir das egal.",
+      "Ja, und ich finde das eigentlich sinnvoll, schon allein wegen des Klimaschutzes.",
+      "Das kann nicht sein, die Mensa wurde doch gerade erst renoviert."
+     ],
+     "a": 3,
+     "e": "A'nın son repliği „Das stimmt schon, aber ...“ ile B'nin söylediği olumlu bir argümanı kabul edip itiraz eder; demek ki B uygulamayı desteklemiş olmalıdır: iklim koruma açısından mantıklı bulması. Kapanış ve tadilat bilgileri haberi reddeder ve „Das stimmt“ ile uyuşmaz; kayıtsızlık ve dönem sorusu itiraz edilecek bir argüman içermez. „Das stimmt, aber“ kalıbı daima önceki bir iddiayı gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "Welche Äußerung ergänzt den Dialog am sinnvollsten?\n\nJournalistin: Kritiker sagen, Ihr Gesetzentwurf belaste vor allem kleine Unternehmen.\nMinister: ----\nJournalistin: Aber reichen diese Ausnahmen wirklich aus, um kleine Betriebe zu entlasten?",
+     "o": [
+      "Der Entwurf wird nächste Woche im Parlament beraten.",
+      "Große Unternehmen zahlen bereits heute deutlich höhere Steuern.",
+      "Das sehen wir anders. Für Betriebe mit wenigen Beschäftigten sind ausdrücklich Ausnahmen vorgesehen.",
+      "Da haben die Kritiker recht, deshalb ziehen wir den Entwurf zurück.",
+      "Kleine Unternehmen sind das Rückgrat unserer Wirtschaft."
+     ],
+     "a": 2,
+     "e": "Gazetecinin son sorusu „diese Ausnahmen“ (bu istisnalar) diyerek bakanın istisnalardan söz ettiğini varsayar; bu gönderme yalnız doğru seçenekte vardır. Eleştiriyi kabul edip taslağı geri çekmek, istisnaları tartışmayı anlamsızlaştırır; küçük işletmelerin önemi, meclis takvimi ve büyük şirketlerin vergileri istisnalardan söz etmez. C1 diyaloglarında işaret sözcüklerini (diese, das, dafür) izleyin.",
+     "l": 3
+    },
+    {
+     "q": "Welche Äußerung ergänzt den Dialog am sinnvollsten?\n\nPatient: Muss ich die Tabletten wirklich bis zum Ende nehmen, obwohl es mir schon besser geht?\nÄrztin: ----\nPatient: Gut, dann halte ich mich an die verordnete Dauer.",
+     "o": [
+      "Wie lange haben Sie diese Beschwerden denn schon?",
+      "Nein, Sie können sofort aufhören, sobald Sie sich gut fühlen.",
+      "Die Tabletten sollten Sie kühl und trocken aufbewahren.",
+      "Die Apotheke hat heute bis zwanzig Uhr geöffnet.",
+      "Ja, unbedingt. Wenn Sie das Antibiotikum zu früh absetzen, können Bakterien überleben."
+     ],
+     "a": 4,
+     "e": "Hastanın son cümlesi („dann halte ich mich an die verordnete Dauer“) doktorun ilacı sonuna kadar kullanmasını söylediğini gösterir; doğru seçenek bunu bir gerekçeyle (bakteriler hayatta kalabilir) verir. „Nein, ... sofort aufhören“ sonuçla çelişir; saklama koşulları, şikâyetin süresi ve eczane saatleri hastanın sorusunu cevaplamaz. Diyalogda soru–cevap–tepki zincirinin üç halkası da uyumlu olmalıdır.",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}

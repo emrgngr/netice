@@ -1,0 +1,1040 @@
+{
+ "id": "u_yds_ka",
+ "name": "YDS Gürcüce II",
+ "color": "0xFF6B2142",
+ "topics": [
+  {
+   "id": "uyka2_gramatika",
+   "title": "İleri dil bilgisi ve akademik kelime (YDS Gürcüce)",
+   "minutes": 15,
+   "summary": [
+    [
+     "Bölümün yeri ve düzeyi",
+     "YDS'nin kelime ve dil bilgisi soruları tek cümlelik bağlamda hâl, fiil dizisi (screeve), ön ek, çatı, bağlaç ve akademik kelime bilgisini ölçer. Bu konu temel Gürcüce dersindeki alfabe, hâller ve temel fiil bilgisini varsayar ve B2–C1 yapılarına odaklanır; sınav dili ve soru dağılımı için güncel ÖSYM kılavuzunu kontrol edin."
+    ],
+    [
+     "Üç dizi ve özne hâli",
+     "Geçişli (1. sınıf) fiillerde öznenin hâli diziye göre değişir: I. dizide (şimdiki, gelecek) yalın – სტუდენტი წერილს წერს; II. dizide (aorist, istek) ergatif – სტუდენტმა წერილი დაწერა; III. dizide (perfekt) yönelme – სტუდენტს წერილი დაუწერია. Nesne de buna göre yönelme ya da yalın olur."
+    ],
+    [
+     "Fiil sınıfları",
+     "Geçişsiz-edilgen (2. sınıf: მოვიდა, დაიწერა) her dizide yalın özne alır; orta-etken (3. sınıf: მუშაობს, თამაშობს) II. dizide ergatif (იმუშავა), III. dizide yönelme özne alır; duygu-algı fiilleri (4. sınıf: მიყვარს, მინდა, აქვს, ახსოვს) her dizide yönelme hâlinde özne alır."
+    ],
+    [
+     "Ön ekler ve görünüş",
+     "Ön ek (preverb) hem yön hem tamamlanmışlık bildirir: მი- (oraya), მო- (buraya), შე- (içeri), გა- (dışarı), ა- (yukarı), ჩა- (aşağı), გადა- (karşıya), წა- (uzağa). Şimdiki zamandaki fiile ön ek eklenince gelecek olur: წერს → დაწერს, აკეთებს → გააკეთებს, აშენებს → ააშენებს."
+    ],
+    [
+     "Kipler ve bağlaçlar",
+     "İstek kipi (optatif: დავწერო, აითვისონ) რათა (amaç), უნდა (zorunluluk), შეიძლება (olasılık) ve rica/öneriden sonra gelir. Gerçek koşul: თუ + gelecek (თუ იწვიმებს, ... გადაიდება). Gerçek dışı koşul: რომ + istek-geçmiş/plusquamperfekt, ana cümlede şart kipi (-დი): მეტი დრო რომ მქონდეს, მონაწილეობას მივიღებდი."
+    ],
+    [
+     "Edilgen, masdar ve ortaçlar",
+     "Edilgen i- önekiyle (დაიწერა, გაიგზავნა) ya da -დ- ekiyle (შემცირდა, დასრულდა) kurulur; yapan '-ის მიერ' ile verilir. Masdar isim gibi çekilir ve son çekim edatı alır: დაბრუნების შემდეგ (-dikten sonra), გადასვლისას (-ırken). Ortaçlar: დაწერილი (yazılmış), დაარსებული (kurulmuş), მკვლევარი (araştırmacı), შესასწავლი (incelenecek)."
+    ],
+    [
+     "Son çekim edatları ve ilgi zamirleri",
+     "İlgi hâli ile: გამო (yüzünden), წყალობით (sayesinde), მიუხედავად (-e rağmen), შესახებ (hakkında), მიხედვით (-e göre), ნაცვლად (yerine), შემდეგ (sonra), დროს (sırasında), განმავლობაში (boyunca). İlgi zamirleri: რომელიც, რომელსაც, რომლის (iyelik), რომელშიც, სადაც (yer)."
+    ],
+    [
+     "Akademik kelime ve eşdizimler",
+     "გადაწყვეტილების მიღება (karar almak; 'karar vermek' çevirisiyle მიცემა yanlış), მონაწილეობის მიღება (katılmak), ექსპერიმენტის ჩატარება (deney yapmak), უარის თქმა + -ზე (vazgeçmek), ხელის შეწყობა + yönelme (katkıda bulunmak), გავლენის მოხდენა + -ზე (etkilemek)."
+    ]
+   ],
+   "mustKnow": [
+    "I. dizi: özne yalın, nesne yönelme (სტუდენტი წერილს წერს); II. dizi: özne ergatif, nesne yalın (სტუდენტმა წერილი დაწერა).",
+    "III. dizi (perfekt, 'თურმე' ile kanıtsallık): özne yönelme, nesne yalın (მეგობარს წიგნი წაუკითხავს).",
+    "4. sınıf fiiller her zaman yönelme hâlinde özne alır: ბებიას უყვარს, მე მინდა, უნივერსიტეტს აქვს.",
+    "აქვს cansız, ჰყავს canlı sahiplikte kullanılır.",
+    "Ön ek + şimdiki = gelecek: წერს → დაწერს; ön ekler yön de bildirir (შე- içeri, გა- dışarı, ა- yukarı, ჩა- aşağı).",
+    "რათა + istek kipi (აითვისონ); უნდა + istek kipi (უნდა დავწერო).",
+    "Gerçek dışı koşul: რომ + istek/plusquamperfekt → şart kipi (-დი): ... რომ მქონდეს, მივიღებდი.",
+    "ვერ = yapamamak (iktidarsızlık), არ = yapmamak, ნუ = yasak.",
+    "Edilgende yapan: -ის მიერ; masdar + შემდეგ / -ისას: დაბრუნების შემდეგ, გადასვლისას.",
+    "Eşdizim: გადაწყვეტილების მიღება, მონაწილეობის მიღება, ექსპერიმენტის ჩატარება."
+   ],
+   "haps": [
+    {
+     "f": "'Öğrenci mektubu yazdı' cümlesinde özne hangi hâldedir?",
+     "b": "Ergatif: სტუდენტმა წერილი დაწერა (II. dizi).",
+     "hot": true
+    },
+    {
+     "f": "'Anlaşılan arkadaşım bu kitabı okumuş' nasıl kurulur?",
+     "b": "III. dizi, özne yönelme: თურმე ჩემს მეგობარს ეს წიგნი წაუკითხავს.",
+     "hot": true
+    },
+    {
+     "f": "აქვს ile ჰყავს farkı?",
+     "b": "აქვს cansız (წიგნი აქვს), ჰყავს canlı (ძმა ჰყავს) sahiplik."
+    },
+    {
+     "f": "ვერ ile არ farkı?",
+     "b": "ვერ 'yapamadı' (iktidarsızlık), არ 'yapmadı' (olumsuzluk)."
+    },
+    {
+     "f": "'Karar almak' Gürcücede?",
+     "b": "გადაწყვეტილების მიღება (aorist: გადაწყვეტილება მიიღეს)."
+    },
+    {
+     "f": "Edilgende 'tarafından'?",
+     "b": "-ის მიერ: დირექტორის მიერ გაიგზავნა."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nმეცნიერებმა ბოლო ათი წლის განმავლობაში ---- ამ დაავადების მიზეზები, მაგრამ საბოლოო პასუხი ჯერ არ აქვთ.",
+     "o": [
+      "დაავიწყდათ",
+      "გაყიდეს",
+      "შეისწავლეს",
+      "ააშენეს",
+      "აპატიეს"
+     ],
+     "a": 2,
+     "e": "Özne ergatif hâldedir (მეცნიერებმა) ve nesne yalındır (მიზეზები); demek ki II. dizide (aorist) geçişli bir fiil gerekir. 'Hastalığın nedenlerini incelediler ama kesin cevapları yok' anlamını შეისწავლეს (incelediler) verir. დაავიწყდათ yönelme hâlinde özne ister ve anlamsızdır; გაყიდეს (sattılar), ააშენეს (inşa ettiler) ve აპატიეს (affettiler) nedenler nesnesiyle uyuşmaz.",
+     "l": 1
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nახალი კანონის მიზანია ავარიების რაოდენობის ----.",
+     "o": [
+      "შემცირება",
+      "შემცირდა",
+      "გაზრდა",
+      "დავიწყება",
+      "მიღება"
+     ],
+     "a": 0,
+     "e": "'Yeni yasanın amacı kazaların sayısının ---- ' cümlesinde boşluğa isim (masdar) gelmelidir, çünkü მიზანია (amacıdır) yüklemdir ve önceki isim ilgi hâlindedir (რაოდენობის). შემცირება 'azaltma' hem yapıya hem mantığa uyar. შემცირდა çekimli fiildir; გაზრდა (artırma) yasanın amacıyla çelişir; დავიწყება (unutma) ve მიღება (alma, kabul) anlamsızdır.",
+     "l": 1
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nკვლევის შედეგები ----, რომ ფიზიკური აქტივობა აუმჯობესებს მეხსიერებას.",
+     "o": [
+      "ავიწყდება",
+      "აშენებს",
+      "ყიდის",
+      "ადასტურებს",
+      "ჭამს"
+     ],
+     "a": 3,
+     "e": "'Araştırmanın sonuçları fiziksel aktivitenin belleği iyileştirdiğini doğruluyor': ადასტურებს. Gürcücede cansız çoğul özne (შედეგები) çoğu zaman tekil fiille kullanılır. ავიწყდება (unutur) yönelme özneli bir fiildir ve anlamsızdır; აშენებს (inşa eder), ყიდის (satar), ჭამს (yer) 'რომ' ile kurulan bir yan cümleyi yönetemez. Akademik metinde აჩვენებს, ადასტურებს, ამტკიცებს aynı işlevi görür.",
+     "l": 1
+    },
+    {
+     "q": "Altı çizili sözcüğe anlamca en yakın seçeneği bulunuz.\nქალაქის მოსახლეობა ბოლო ათწლეულში მნიშვნელოვნად გაიზარდა. (მნიშვნელოვნად)",
+     "o": [
+      "ოდნავ",
+      "საგრძნობლად",
+      "მოულოდნელად",
+      "შეუმჩნევლად",
+      "ნელ-ნელა"
+     ],
+     "a": 1,
+     "e": "მნიშვნელოვნად 'önemli ölçüde, kayda değer biçimde' demektir; en yakın karşılığı საგრძნობლად (hissedilir ölçüde). ოდნავ (biraz) ve შეუმჩნევლად (fark edilmeden) anlamca zıttır; მოულოდნელად (beklenmedik biçimde) ve ნელ-ნელა (yavaş yavaş) artışın miktarını değil biçimini ya da hızını anlatır. Derece zarfını hız zarfıyla karıştırmayın.",
+     "l": 2
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nეს წამალი შეიძლება ---- გვერდითი მოვლენები, ამიტომ ის ექიმის მეთვალყურეობით უნდა მიიღოთ.",
+     "o": [
+      "განკურნოს",
+      "გააქროს",
+      "დაძლიოს",
+      "შეამციროს",
+      "გამოიწვიოს"
+     ],
+     "a": 4,
+     "e": "Cümlenin ikinci yarısı 'bu yüzden doktor gözetiminde almalısınız' der; ilaç olumsuz bir şeye yol açabilir: გამოიწვიოს (neden olsun, yol açabilir). შეიძლება istek kipini ister ve bütün seçenekler bu kiptedir; fark anlamdadır. განკურნოს (iyileştirsin), გააქროს (yok etsin), დაძლიოს (üstesinden gelsin) ve შეამციროს (azaltsın) olumlu sonuç bildirir ve ამიტომ ile kurulan uyarıyı anlamsız kılar.",
+     "l": 2
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nმთავრობამ გადაწყვიტა, ძველ წესებზე უარი ---- და ახალი სისტემა შემოიღოს.",
+     "o": [
+      "მისცეს",
+      "თქვას",
+      "გააკეთოს",
+      "აიღოს",
+      "დაწეროს"
+     ],
+     "a": 1,
+     "e": "'Bir şeyden vazgeçmek' Gürcücede 'უარის თქმა + -ზე' eşdizimiyle kurulur: ძველ წესებზე უარი თქვას 'eski kurallardan vazgeçsin'. Fiil istek kipindedir çünkü ikinci fiille (შემოიღოს) koşuttur. მისცეს (versin), გააკეთოს (yapsın), აიღოს (alsın), დაწეროს (yazsın) 'უარი' ile bu anlamı kurmaz; 'უარი მისცეს' Türkçe 'ret vermek' çevirisinden doğan bir tuzaktır.",
+     "l": 3
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nგასული წლისგან განსხვავებით, წელს ექსპორტი არ გაიზარდა, არამედ ----.",
+     "o": [
+      "გაფართოვდა",
+      "მოიმატა",
+      "განვითარდა",
+      "შემცირდა",
+      "გაძლიერდა"
+     ],
+     "a": 3,
+     "e": "'არა ..., არამედ ...' (... değil, bilakis ...) karşıtlık kurar: ihracat artmadı, tersine azaldı → შემცირდა. მოიმატა (arttı), გაფართოვდა (genişledi), განვითარდა (gelişti) ve გაძლიერდა (güçlendi) 'გაიზარდა' ile aynı yöndedir ve yapıyı anlamsızlaştırır. '-გან განსხვავებით' (-den farklı olarak) de bir karşıtlık işaretidir.",
+     "l": 1
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nამ ---- შესამოწმებლად მეცნიერებმა რამდენიმე ექსპერიმენტი ჩაატარეს.",
+     "o": [
+      "ჰიპოთეზის",
+      "ამინდის",
+      "გზის",
+      "ჩვეულების",
+      "სიზმრის"
+     ],
+     "a": 0,
+     "e": "'Bu ---- sınamak için bilim insanları birkaç deney yaptı.' Deneyle sınanan şey bir varsayımdır: ჰიპოთეზის (hipotezin). Amaç ortacı (შესამოწმებლად) ilgi hâli ister ve bütün seçenekler bu hâldedir; fark anlamdadır: ამინდი (hava), გზა (yol), ჩვეულება (alışkanlık), სიზმარი (rüya). 'ექსპერიმენტის ჩატარება' (deney yapmak) eşdizimini öğrenin.",
+     "l": 2
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nგუშინ ---- საინტერესო ლექცია წაიკითხა.",
+     "o": [
+      "პროფესორი",
+      "პროფესორს",
+      "პროფესორის",
+      "პროფესორით",
+      "პროფესორმა"
+     ],
+     "a": 4,
+     "e": "Fiil (წაიკითხა 'okudu; ders verdi') geçişlidir ve aorist, yani II. dizidedir; nesne (ლექცია) yalındır. Bu dizide geçişli fiilin öznesi ergatif hâlde olur: პროფესორმა. Yalın özne I. dizide, yönelme hâlindeki özne III. dizide ve duygu fiillerinde kullanılır; ilgi ve araç hâlleri özne olamaz. 'გუშინ' (dün) zaman zarfı da aoristi doğrular.",
+     "l": 1
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nახლა ---- სადისერტაციო ნაშრომს წერს.",
+     "o": [
+      "სტუდენტმა",
+      "სტუდენტს",
+      "სტუდენტი",
+      "სტუდენტის",
+      "სტუდენტად"
+     ],
+     "a": 2,
+     "e": "Fiil (წერს 'yazıyor') şimdiki zaman, yani I. dizidedir; bu dizide geçişli fiilin öznesi yalın, nesnesi yönelme hâlindedir: სტუდენტი ... ნაშრომს წერს. Ergatif (სტუდენტმა) yalnızca II. dizide kullanılır; yönelme hâli (სტუდენტს) burada nesneyle karışır; ilgi ve zarf hâlleri (-ად 'olarak') özne olamaz.",
+     "l": 1
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nთურმე ---- ეს წიგნი ჯერ კიდევ სკოლაში წაუკითხავს.",
+     "o": [
+      "ჩემს მეგობარს",
+      "ჩემმა მეგობარმა",
+      "ჩემი მეგობარი",
+      "ჩემი მეგობრის",
+      "ჩემი მეგობრით"
+     ],
+     "a": 0,
+     "e": "'თურმე' (anlaşılan, meğer) ve fiil biçimi წაუკითხავს III. dizinin perfektidir ve kanıtsallık bildirir ('okumuş'). Bu dizide geçişli fiilin öznesi yönelme hâlinde, nesnesi yalındır: ჩემს მეგობარს ეს წიგნი წაუკითხავს. Ergatif (ჩემმა მეგობარმა) aoristle kullanılır (წაიკითხა); yalın biçim nesneyle çakışır; ilgi ve araç hâlleri özne olamaz.",
+     "l": 3
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\n---- ძალიან უყვარს ქართული ხალხური მუსიკა.",
+     "o": [
+      "ჩემმა ბებიამ",
+      "ჩემი ბებია",
+      "ჩემს ბებიას",
+      "ჩემი ბებიის",
+      "ჩემს ბებიაზე"
+     ],
+     "a": 2,
+     "e": "უყვარს (seviyor) duygu fiilidir (4. sınıf); bu fiillerde duyguyu yaşayan kişi her dizide yönelme hâlindedir, sevilen şey ise yalındır: ჩემს ბებიას ... მუსიკა უყვარს. Türkçedeki 'babaannem sever' yapısını taşıyan aday yalın biçimi seçer; ergatif yalnızca geçişli fiillerin II. dizisinde, '-ზე' ise 'üzerine, hakkında' anlamında kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nწერილი დირექტორის მიერ დროულად ----.",
+     "o": [
+      "გაგზავნა",
+      "აგზავნიდა",
+      "გაგზავნიდა",
+      "გასაგზავნი",
+      "გაიგზავნა"
+     ],
+     "a": 4,
+     "e": "Cümlede '-ის მიერ' (tarafından) vardır ve mektup (წერილი) eylemden etkilenendir; edilgen gerekir: გაიგზავნა 'gönderildi' (i- önekli edilgen). გაგზავნა etken aoristtir ve ergatif özne ister; აგზავნიდა ve გაგზავნიდა etkendir (hikâye ve şart); გასაგზავნი 'gönderilecek' ortacıdır, yüklem olamaz. Edilgen fiilin öznesi her dizide yalındır.",
+     "l": 3
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nპროექტი სპეციალისტების ჯგუფის ---- შემუშავდა.",
+     "o": [
+      "შესახებ",
+      "ნაცვლად",
+      "წინააღმდეგ",
+      "მიერ",
+      "გარდა"
+     ],
+     "a": 3,
+     "e": "Fiil edilgendir (შემუშავდა 'geliştirildi', -დ- ekli edilgen); eylemi yapan ilgi hâli + მიერ ile verilir: სპეციალისტების ჯგუფის მიერ 'bir uzman grubu tarafından'. შესახებ (hakkında), ნაცვლად (yerine), წინააღმდეგ (karşı) ve გარდა (hariç, dışında) de ilgi hâli ister ama edilgen cümlede yapanı göstermez.",
+     "l": 2
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nსტუდენტები ყოველდღე კითხულობენ ქართულ გაზეთებს, რათა თანამედროვე ლექსიკა უკეთ ----.",
+     "o": [
+      "ითვისებენ",
+      "აითვისონ",
+      "აითვისეს",
+      "აუთვისებიათ",
+      "ათვისება"
+     ],
+     "a": 1,
+     "e": "რათა (-sın diye, -mek için) amaç bildirir ve istek kipini ister: აითვისონ 'özümsesinler'. ითვისებენ şimdiki zaman, აითვისეს aorist, აუთვისებიათ III. dizi perfektidir; ათვისება masdardır ve yüklem olamaz. Türkçedeki '-mek için' ifadesini masdarla çevirmek bu sorunun tuzağıdır; რათა'dan sonra çekimli istek kipi gelir.",
+     "l": 3
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nმეტი დრო რომ მქონდეს, ამ პროექტში აუცილებლად მონაწილეობას ----.",
+     "o": [
+      "მივიღებ",
+      "მივიღე",
+      "ვიღებ",
+      "მივიღებდი",
+      "მიმიღია"
+     ],
+     "a": 3,
+     "e": "'რომ + მქონდეს' (olsaydı) şimdiki zamana ait gerçek dışı bir koşul kurar; ana cümle şart kipini (-დი) ister: მივიღებდი 'katılırdım'. მივიღებ gelecek (gerçek koşul), მივიღე aorist, ვიღებ şimdiki zaman, მიმიღია III. dizi perfektidir. Ayrıca 'მონაწილეობის მიღება' (katılmak) eşdizimine dikkat edin.",
+     "l": 3
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nთუ ხვალ ----, ექსკურსია გადაიდება.",
+     "o": [
+      "იწვიმა",
+      "იწვიმებს",
+      "წვიმდა",
+      "იწვიმოს",
+      "იწვიმებდა"
+     ],
+     "a": 1,
+     "e": "Ana cümle gelecek zamandadır (გადაიდება 'ertelenecek') ve 'ხვალ' (yarın) gerçekleşebilir bir koşul gösterir. Gerçek koşulda თუ gelecek zamanla kullanılır: თუ ხვალ იწვიმებს 'yarın yağmur yağarsa'. იწვიმა aorist, წვიმდა hikâye, იწვიმებდა şart kipidir; იწვიმოს istek kipidir ve თუ ile gerçek koşulda kullanılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nსახლში ---- შემდეგ მან მაშინვე დედას დაურეკა.",
+     "o": [
+      "დაბრუნების",
+      "დაბრუნება",
+      "დაბრუნდა",
+      "დაბრუნებით",
+      "დაბრუნებისას"
+     ],
+     "a": 0,
+     "e": "'-dikten sonra' anlamı masdarın ilgi hâli + შემდეგ ile verilir: დაბრუნების შემდეგ 'döndükten sonra'. Yalın masdar (დაბრუნება) ve çekimli fiil (დაბრუნდა) შემდეგ ile birleşmez; დაბრუნებით araç hâlidir; დაბრუნებისას zaten '-ırken' anlamını taşır ve შემდეგ ile çelişir. Not: დაურეკა (telefon etti) yönelme hâli ister: დედას.",
+     "l": 3
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nქუჩაზე ---- ყოველთვის ორივე მხარეს გაიხედეთ.",
+     "o": [
+      "გადასული",
+      "გადასვლა",
+      "გადასვლისას",
+      "გადავიდა",
+      "გადასასვლელი"
+     ],
+     "a": 2,
+     "e": "'Caddeyi geçerken her zaman iki tarafa bakın.' Eşzamanlılık masdarın ilgi hâline -ას eklenerek anlatılır: გადასვლისას '-ırken'. გადასული (geçmiş olan) ortaçtır; გადასვლა yalın masdardır, cümleye zarf olarak bağlanamaz; გადავიდა çekimli fiildir; გადასასვლელი 'geçit' anlamında bir isimdir.",
+     "l": 2
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nუცხო ენების ---- ავითარებს აზროვნებას.",
+     "o": [
+      "შეისწავლა",
+      "შემსწავლელი",
+      "შესწავლილი",
+      "შესასწავლი",
+      "შესწავლა"
+     ],
+     "a": 4,
+     "e": "Cümlenin öznesi bir eylemdir: 'Yabancı dillerin öğrenilmesi düşünceyi geliştirir.' Eylem adı olarak masdar kullanılır ve önündeki isim ilgi hâlindedir (ენების): შესწავლა. შეისწავლა çekimli fiildir ve ikinci yüklem yaratır; შემსწავლელი (öğrenen), შესწავლილი (öğrenilmiş) ve შესასწავლი (öğrenilecek) ortaçtır ve ardından isim bekler.",
+     "l": 3
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nსტუდენტებმა ძალიან სცადეს, მაგრამ დავალება დროზე ---- დაასრულეს.",
+     "o": [
+      "ნუ",
+      "უკვე",
+      "ისევ",
+      "სულ",
+      "ვერ"
+     ],
+     "a": 4,
+     "e": "'Çok uğraştılar ama ödevi zamanında ---- bitirdiler' cümlesinde 'მაგრამ' beklenene aykırı bir sonuç ister: bitiremediler. Gürcücede yapamama ვერ ile anlatılır: ვერ დაასრულეს. ნუ yasak bildirir ve aoristle kullanılmaz; უკვე (zaten) ve სულ (tamamen) olumlu sonuç verir ve 'მაგრამ' ile çelişir; ისევ (yine) anlamsızdır.",
+     "l": 1
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nმეცნიერი, ---- ნაშრომები მრავალ ენაზეა ნათარგმნი, ხვალ ჩვენს უნივერსიტეტში ლექციას წაიკითხავს.",
+     "o": [
+      "რომლის",
+      "რომელიც",
+      "რომელსაც",
+      "რომლისგან",
+      "რომლითაც"
+     ],
+     "a": 0,
+     "e": "Boşluktan sonra sahip olunan isim gelir (ნაშრომები 'eserleri'); iyelik ilişkisi ilgi hâlindeki ilgi zamiriyle kurulur: რომლის ნაშრომები 'ki onun eserleri'. რომელიც yalın, რომელსაც yönelme, რომლისგან '-den', რომლითაც araç hâlidir; hiçbiri 'eserleri' ile iyelik bağı kuramaz.",
+     "l": 2
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nეს ის სოფელია, ---- ცნობილი მხატვარი დაიბადა.",
+     "o": [
+      "რომელსაც",
+      "სადაც",
+      "როცა",
+      "ვინც",
+      "რითაც"
+     ],
+     "a": 1,
+     "e": "Öncül 'სოფელი' (köy) bir yer adıdır ve ilgi cümlesi ünlü ressamın orada doğduğunu söyler; yer bildiren ilgi zarfı gerekir: სადაც. რომელსაც yönelme hâlidir ve 'doğmak' fiiliyle anlam kurmaz; როცა zaman, ვინც kişi bildirir; რითაც 'ki onunla' araç ilişkisi kurar. Öncülün türü ilgi sözcüğünü belirler.",
+     "l": 1
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nძლიერი წვიმის ---- მდინარის დონე ორი მეტრით აიწია.",
+     "o": [
+      "ნაცვლად",
+      "შესახებ",
+      "წინააღმდეგ",
+      "გამო",
+      "გარდა"
+     ],
+     "a": 3,
+     "e": "Şiddetli yağmur nehir seviyesinin yükselmesinin nedenidir: ilgi hâli + გამო 'yüzünden, nedeniyle'. ნაცვლად (yerine), შესახებ (hakkında), წინააღმდეგ (karşı) ve გარდა (dışında) neden bildirmez. Ayrıca 'ორი მეტრით' yapısına dikkat: farkın miktarı araç hâliyle verilir.",
+     "l": 1
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nახალი ტექნოლოგიების ---- ფერმერებმა მოსავალი გააორმაგეს.",
+     "o": [
+      "ნაცვლად",
+      "მიმართ",
+      "წყალობით",
+      "წინააღმდეგ",
+      "შესახებ"
+     ],
+     "a": 2,
+     "e": "Yeni teknolojiler olumlu bir sonucun (ürünü iki katına çıkarmak) sağlayıcısıdır: ilgi hâli + წყალობით 'sayesinde'. ნაცვლად (yerine) anlamı tersine çevirir; მიმართ (-e karşı, -e yönelik) tutum bildirir; წინააღმდეგ (karşı) ve შესახებ (hakkında) neden bildirmez. Olumlu nedende წყალობით, olumsuz ya da nötr nedende გამო tercih edilir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki fiillerden hangisinde ön ek 'içeri' yön anlamı katar?",
+     "o": [
+      "გავიდა",
+      "შევიდა",
+      "ავიდა",
+      "ჩავიდა",
+      "გადავიდა"
+     ],
+     "a": 1,
+     "e": "Hareket fiillerinde ön ek yönü belirler: შე- içeri (შევიდა 'içeri girdi'), გა- dışarı (გავიდა 'çıktı'), ა- yukarı (ავიდა 'çıktı, yukarı gitti'), ჩა- aşağı (ჩავიდა 'indi'), გადა- karşıya, öte tarafa (გადავიდა 'geçti'). Aynı ön ekler soyut fiillerde de anlamı etkiler: შეისწავლა (inceledi), გადაწყვიტა (karar verdi).",
+     "l": 1
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nხვალ ამ სტატიას ბოლომდე ----.",
+     "o": [
+      "ვწერ",
+      "დავწერე",
+      "ვწერდი",
+      "დამიწერია",
+      "დავწერ"
+     ],
+     "a": 4,
+     "e": "'ხვალ' (yarın) ve 'ბოლომდე' (sonuna kadar) tamamlanacak bir gelecek eylem gösterir. Gürcücede şimdiki zamana ön ek eklenince gelecek olur: ვწერ → დავწერ. Nesnenin yönelme hâlinde olması (სტატიას) da I. diziyi doğrular. ვწერ şimdiki zaman, დავწერე aorist, ვწერდი hikâye, დამიწერია III. dizi perfektidir.",
+     "l": 1
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nჩვენს უნივერსიტეტს ძალიან კარგი ბიბლიოთეკა ----.",
+     "o": [
+      "ჰყავს",
+      "აქვთ",
+      "აქვს",
+      "ჰყავთ",
+      "არის"
+     ],
+     "a": 2,
+     "e": "Sahiplik fiilleri 4. sınıftır ve sahip yönelme hâlindedir (ჩვენს უნივერსიტეტს). Sahip olunan şey cansız olduğu için აქვს kullanılır; ჰყავს ve ჰყავთ canlılar (kardeş, öğrenci) için kullanılır; აქვთ çoğul sahip ister, oysa 'üniversite' tekildir. არის (dır) yönelme hâlindeki bir sahiple sahiplik bildirmez.",
+     "l": 2
+    },
+    {
+     "q": "Türkçe cümleye anlamca en yakın Gürcüce cümleyi bulunuz.\nUzmanlara göre düzenli egzersiz kalp hastalıkları riskini önemli ölçüde azaltır.",
+     "o": [
+      "სპეციალისტების აზრით, რეგულარული ვარჯიში მნიშვნელოვნად ამცირებს გულის დაავადებების რისკს.",
+      "სპეციალისტების აზრით, რეგულარული ვარჯიში მნიშვნელოვნად ზრდის გულის დაავადებების რისკს.",
+      "სპეციალისტები ამტკიცებენ, რომ გულის დაავადებები ხელს უშლის რეგულარულ ვარჯიშს.",
+      "სპეციალისტების აზრით, არარეგულარული ვარჯიში ოდნავ ამცირებს გულის დაავადებების რისკს.",
+      "სპეციალისტებმა ვერ დაადასტურეს, რომ ვარჯიში გულის დაავადებების რისკზე მოქმედებს."
+     ],
+     "a": 0,
+     "e": "Doğru çeviri dört öğeyi korur: kaynak (სპეციალისტების აზრით 'uzmanlara göre'), düzenlilik (რეგულარული), derece (მნიშვნელოვნად) ve yön (ამცირებს 'azaltır'). ზრდის anlamı tersine çevirir; bir seçenek neden-sonucu tersine çevirir; 'არარეგულარული' ve 'ოდნავ' iki öğeyi değiştirir; son seçenek yargıyı olumsuzlar.",
+     "l": 2
+    },
+    {
+     "q": "Gürcüce cümleye anlamca en yakın Türkçe cümleyi bulunuz.\nმიუხედავად იმისა, რომ პროექტს სახელმწიფო აფინანსებდა, ის დროულად ვერ დასრულდა.",
+     "o": [
+      "Proje devlet tarafından finanse edildiği için zamanında tamamlandı.",
+      "Proje devlet tarafından finanse edilmediği için zamanında bitirilemedi.",
+      "Devlet projeyi finanse etseydi proje zamanında tamamlanırdı.",
+      "Proje devlet tarafından finanse edilmesine rağmen zamanında tamamlanamadı.",
+      "Proje zamanında tamamlanmasına rağmen devlet tarafından finanse edilmedi."
+     ],
+     "a": 3,
+     "e": "მიუხედავად იმისა, რომ '-mesine rağmen' anlamındadır; აფინანსებდა 'finanse ediyordu'; ვერ დასრულდა 'tamamlanamadı' (ვერ = yapamama). 'için' içeren seçenekler ilişkiyi nedene çevirir, biri finansmanı da olumsuzlar; 'finanse etseydi' gerçek dışı koşul ekler; son seçenek iki bilginin yerini ve olumsuzluğunu değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "Türkçe cümleye anlamca en yakın Gürcüce cümleyi bulunuz.\nGeçen yıl kurulan laboratuvar, bölgedeki tek modern araştırma merkezidir.",
+     "o": [
+      "გასულ წელს დაარსებული ლაბორატორია რეგიონში ერთადერთი თანამედროვე კვლევითი ცენტრია.",
+      "ლაბორატორია, რომელიც მომავალ წელს დაარსდება, რეგიონში ერთადერთი თანამედროვე კვლევითი ცენტრია.",
+      "გასულ წელს დაარსებული ლაბორატორია რეგიონის ერთ-ერთი უძველესი კვლევითი ცენტრია.",
+      "გასულ წელს დაარსებული ლაბორატორია რეგიონში ერთადერთი კვლევითი ცენტრი არ არის.",
+      "რეგიონის ერთადერთი თანამედროვე ლაბორატორია გასულ წელს დაიხურა."
+     ],
+     "a": 0,
+     "e": "Türkçedeki '-an' sıfat-fiili (kurulan) Gürcücede geçmiş ortaçla verilir: დაარსებული ლაბორატორია. 'tek' = ერთადერთი, 'modern' = თანამედროვე; yüklem -ა ile kısalmış 'არის'tir (ცენტრია). Çeldiriciler zamanı geleceğe çevirir, 'en eski merkezlerden biri' der, yargıyı olumsuzlar ya da 'kapandı' (დაიხურა) diyerek olayı değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Gürcüce cümlelerden hangisinde öznenin hâli yanlıştır?",
+     "o": [
+      "მე მიყვარს ქართული ლიტერატურა.",
+      "სტუდენტებმა ყველა კითხვას უპასუხეს.",
+      "ბავშვი ეზოში თამაშობს.",
+      "გუშინ ჩვენ ახალი ფილმი ვნახეთ.",
+      "გუშინ მასწავლებელი ახალი თემა აგვიხსნა."
+     ],
+     "a": 4,
+     "e": "აგვიხსნა (bize açıkladı) geçişli bir fiilin aoristidir; II. dizide özne ergatif olmalıdır: მასწავლებელმა ახალი თემა აგვიხსნა. Diğer cümleler doğrudur: მიყვარს duygu fiilidir (yönelme özne), უპასუხეს yönelme hâlinde tümleç alır (კითხვას), თამაშობს I. dizide yalın özne alır, 'ჩვენ' zamiri ergatifte de aynı biçimdedir.",
+     "l": 3
+    },
+    {
+     "q": "Boşluğa uygun sözcüğü seçiniz.\nშეხვედრის მონაწილეებმა ერთობლივი განცხადების მიღების შესახებ გადაწყვეტილება ----.",
+     "o": [
+      "მისცეს",
+      "ჩაატარეს",
+      "დადეს",
+      "მიიღეს",
+      "შექმნეს"
+     ],
+     "a": 3,
+     "e": "'Karar almak' Gürcücede 'გადაწყვეტილების მიღება' eşdizimiyle kurulur; ergatif özne (მონაწილეებმა) ile aorist: გადაწყვეტილება მიიღეს. მისცეს (verdiler) Türkçe 'karar vermek' ifadesinin kelimesi kelimesine çevirisidir ve yanlış eşdizimdir; ჩაატარეს (gerçekleştirdiler: toplantı, deney), დადეს (koydular; 'ხელშეკრულება დადეს' anlaşma yaptılar) ve შექმნეს (yarattılar) bu isimle kullanılmaz.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyka2_kitkhva",
+   "title": "Cloze, cümle tamamlama, paragraf ve okuma (YDS Gürcüce)",
+   "minutes": 15,
+   "summary": [
+    [
+     "Okuma bölümlerinin ağırlığı",
+     "YDS'de cloze, cümle tamamlama, okuma parçaları, diyalog, anlamca en yakın cümle, paragraf tamamlama ve anlam bütünlüğünü bozan cümle soruları puanın yarıdan fazlasını oluşturur. Bu sorular metnin mantığını, bağlayıcıları ve gönderimleri izleme becerisini ölçer; düzey B2'den C1'e çıkar."
+    ],
+    [
+     "Cloze test",
+     "Gürcüce cloze boşlukları genellikle ilgi zamiri (რომელშიც, რომელთაგან), fiil dizisi ve özne uyumu (ergatif özne → aorist), bağlayıcı (თუმცა, სამწუხაროდ, ამიტომ), son çekim edatı (განმავლობაში, აზრით) ve -გან/-ზე yönetimli fiil (განსხვავდება) sorar. Önce paragrafı okuyun, sonra yapı, en son kelime boşluklarını çözün."
+    ],
+    [
+     "Cümle tamamlama",
+     "Verilen kısmın bağlacı tamamlayıcıyı sınırlar: მართალია ... მაგრამ (gerçi ... ama); რაც უფრო ..., მით უფრო ...; არა მხოლოდ ..., არამედ ...ც; რომ + plusquamperfekt → şart kipi (-დი); მხოლოდ იმ შემთხვევაში, თუ .... Önce dil bilgisi uyumuyla, sonra mantıkla eleyin."
+    ],
+    [
+     "Paragraf tamamlama",
+     "Boşluğun öncesindeki ve sonrasındaki gönderim sözcükleri (ეს, ამის გამო, მაგალითად, სწორედ ამიტომ, თუმცა) boşluğun içeriğini belirler. Doğru cümle iki yöne de bağlanır; konuyla ilgili olmak tek başına yetmez."
+    ],
+    [
+     "Anlam bütünlüğünü bozan cümle",
+     "Beş cümleden biri aynı alana ait olsa da ana fikri ilerletmez. İlk cümleden ana fikri çıkarın; son cümledeki ამიტომ'un hangi cümlelere dayandığını izleyin. Konuya yakın ama akışı koparan cümle cevaptır."
+    ],
+    [
+     "Anlamca en yakın cümle",
+     "Kesinlik derecesi (ნაკლებად სავარაუდოა = pek olası değil), olumsuzluk (ვერ/არ), neden-sonuç (იმდენად ..., რომ) ve gerçek dışı koşulun gerçek anlamı korunmalıdır: '... გარეშე შეუძლებელი იქნებოდა' = '... sayesinde mümkün oldu'."
+    ],
+    [
+     "Diyalog tamamlama",
+     "Boşluktan sonraki replik cevabın türünü belirler. Resmî hitap (ბატონო ..., თქვენ ve -თ ekli fiiller) ile samimi hitap (შენ) arasındaki tutarlılığa ve zaman uyumuna dikkat edin."
+    ],
+    [
+     "Okuma parçası",
+     "Soru türleri: ana fikir, ayrıntı (ტექსტის მიხედვით), çıkarım, sözcük anlamı ve yazar tutumu. Doğru seçenek metni eş anlamlı ifadelerle aktarır; ყოველთვის, ყველა, არასდროს, მხოლოდ gibi mutlak ifadeler çoğu zaman çeldiricidir."
+    ]
+   ],
+   "mustKnow": [
+    "Cloze sırası: paragrafı oku → yapı boşlukları (ilgi zamiri, özne hâli-dizi uyumu) → bağlayıcılar → kelime ve eşdizim.",
+    "Zıtlık: მაგრამ, თუმცა, ხოლო; ödünleme: მიუხედავად (იმისა, რომ), მართალია ..., მაგრამ; sonuç: ამიტომ, შესაბამისად, შედეგად; ekleme: გარდა ამისა, ამასთან, უფრო მეტიც.",
+    "Ergatif özne (იუნესკომ) aorist ister: აღიარა; şimdiki zaman (აღიარებს) yalın özne ister.",
+    "რომელშიც = 'ki onun içinde'; რომელთაგან = 'ki onlardan'; რომლის = 'ki onun'.",
+    "-გან განსხვავდება = -den farklıdır; ... -ის განმავლობაში = ... boyunca; ... -ის აზრით = ...e göre.",
+    "რაც უფრო ..., მით უფრო ... = -dıkça; არა მხოლოდ ..., არამედ ...ც = yalnızca ... değil, ... de.",
+    "Gerçek dışı geçmiş koşul: რომ + plusquamperfekt (გაეფრთხილებინათ) → şart kipi (იქნებოდა).",
+    "Paragraf tamamlamada 'მაგალითად' boşluktaki genel yargının örneğini, 'ამის გამო' ise nedenini bekler.",
+    "ნაკლებად სავარაუდოა = pek olası değil; არა ..., არამედ ... = ... değil, bilakis ...",
+    "Okumada mutlak ifadeler (ყოველთვის, ყველა, არასდროს) içeren seçeneklere şüpheyle yaklaşın."
+   ],
+   "haps": [
+    {
+     "f": "'ki onların her biri' anlamındaki ilgi yapısı?",
+     "b": "რომელთაგან თითოეულს / თითოეული ...",
+     "hot": true
+    },
+    {
+     "f": "Ergatif özneden sonra boşlukta hangi fiil biçimi beklenir?",
+     "b": "II. dizi (aorist ya da istek): იუნესკომ ... აღიარა.",
+     "hot": true
+    },
+    {
+     "f": "'-den farklı olmak' Gürcücede?",
+     "b": "-გან განსხვავება: ჩვეულებრივი ღვინისგან განსხვავდება."
+    },
+    {
+     "f": "რაც უფრო ile başlayan cümle nasıl tamamlanır?",
+     "b": "მით უფრო ile: რაც უფრო მეტს ვკითხულობთ, მით უფრო ..."
+    },
+    {
+     "f": "'ნაკლებად სავარაუდოა, რომ ...' anlamı?",
+     "b": "'...-mesi pek olası değil'; eşdeğeri: დიდი ალბათობით ... ვერ ..."
+    },
+    {
+     "f": "Anlam bütünlüğünde ilk adım?",
+     "b": "İlk cümleden ana fikri belirleyip son cümledeki ამიტომ'un dayandığı zinciri izlemek."
+    }
+   ],
+   "questions": [
+    {
+     "q": "ქართული ხალხური სიმღერა მრავალხმიანობით გამოირჩევა: სიმღერას ხშირად ერთდროულად სამი ხმა ასრულებს, [1] თითოეულს თავისი მელოდია აქვს. მკვლევრები ფიქრობენ, რომ ეს ტრადიცია ძალიან ძველია, [2] მისი ზუსტი წარმოშობა დღემდე უცნობია. იუნესკომ ქართული მრავალხმიანობა კაცობრიობის არამატერიალური კულტურული მემკვიდრეობის შედევრად [3]. [4], ბოლო ათწლეულებში სოფლებში ტრადიციული მომღერლების რიცხვი შემცირდა. ამიტომ ფოლკლორისტები ძველ სიმღერებს იწერენ, რათა ეს სიმღერები არ [5].\n\n[1] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "რომელიც",
+      "სადაც",
+      "რომელთაგან",
+      "როცა",
+      "რითაც"
+     ],
+     "a": 2,
+     "e": "Öncül 'სამი ხმა' (üç ses) çoğul bir topluluktur ve boşluktan sonra 'თითოეულს' (her birine) gelir; 'ki onlardan her biri' anlamı რომელთაგან ile kurulur. რომელიც yalın hâldir ve 'თითოეულს' ile bağ kuramaz; სადაც yer, როცა zaman bildirir; რითაც 'ki onunla' araç ilişkisi kurar. İlgi zamirinden sonra 'თითოეული, ზოგიერთი, ნაწილი' gibi bir sözcük varsa -თაგან biçimini arayın.",
+     "l": 3
+    },
+    {
+     "q": "ქართული ხალხური სიმღერა მრავალხმიანობით გამოირჩევა: სიმღერას ხშირად ერთდროულად სამი ხმა ასრულებს, [1] თითოეულს თავისი მელოდია აქვს. მკვლევრები ფიქრობენ, რომ ეს ტრადიცია ძალიან ძველია, [2] მისი ზუსტი წარმოშობა დღემდე უცნობია. იუნესკომ ქართული მრავალხმიანობა კაცობრიობის არამატერიალური კულტურული მემკვიდრეობის შედევრად [3]. [4], ბოლო ათწლეულებში სოფლებში ტრადიციული მომღერლების რიცხვი შემცირდა. ამიტომ ფოლკლორისტები ძველ სიმღერებს იწერენ, რათა ეს სიმღერები არ [5].\n\n[2] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "თუმცა",
+      "ამიტომ",
+      "რადგან",
+      "მაგალითად",
+      "ანუ"
+     ],
+     "a": 0,
+     "e": "Araştırmacılar geleneğin çok eski olduğunu düşünür, ama kesin kökeni hâlâ bilinmez; iki bilgi arasında sınırlama-zıtlık ilişkisi vardır: თუმცა (gerçi, ancak). ამიტომ sonuç, რადგან neden bildirir ve 'kökeni bilinmediği için eskidir' gibi mantıksız bir bağ kurar; მაგალითად örnek, ანუ açıklama bildirir.",
+     "l": 1
+    },
+    {
+     "q": "ქართული ხალხური სიმღერა მრავალხმიანობით გამოირჩევა: სიმღერას ხშირად ერთდროულად სამი ხმა ასრულებს, [1] თითოეულს თავისი მელოდია აქვს. მკვლევრები ფიქრობენ, რომ ეს ტრადიცია ძალიან ძველია, [2] მისი ზუსტი წარმოშობა დღემდე უცნობია. იუნესკომ ქართული მრავალხმიანობა კაცობრიობის არამატერიალური კულტურული მემკვიდრეობის შედევრად [3]. [4], ბოლო ათწლეულებში სოფლებში ტრადიციული მომღერლების რიცხვი შემცირდა. ამიტომ ფოლკლორისტები ძველ სიმღერებს იწერენ, რათა ეს სიმღერები არ [5].\n\n[3] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "აღიარებს",
+      "აღიარებული",
+      "აღიარება",
+      "აღიარა",
+      "აღიარებდა"
+     ],
+     "a": 3,
+     "e": "Özne ergatif hâldedir (იუნესკომ) ve nesne yalındır (მრავალხმიანობა); bu, II. dizideki bir geçişli fiile işaret eder: აღიარა 'tanıdı, kabul etti'. აღიარებს (şimdiki) ve აღიარებდა (hikâye) I. dizidedir ve yalın özne ister; აღიარებული ortaç, აღიარება masdardır, yüklem olamaz. Cloze'da ergatif özne gördüğünüzde aorist ya da istek kipini arayın.",
+     "l": 2
+    },
+    {
+     "q": "ქართული ხალხური სიმღერა მრავალხმიანობით გამოირჩევა: სიმღერას ხშირად ერთდროულად სამი ხმა ასრულებს, [1] თითოეულს თავისი მელოდია აქვს. მკვლევრები ფიქრობენ, რომ ეს ტრადიცია ძალიან ძველია, [2] მისი ზუსტი წარმოშობა დღემდე უცნობია. იუნესკომ ქართული მრავალხმიანობა კაცობრიობის არამატერიალური კულტურული მემკვიდრეობის შედევრად [3]. [4], ბოლო ათწლეულებში სოფლებში ტრადიციული მომღერლების რიცხვი შემცირდა. ამიტომ ფოლკლორისტები ძველ სიმღერებს იწერენ, რათა ეს სიმღერები არ [5].\n\n[4] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "საბედნიეროდ",
+      "სამწუხაროდ",
+      "მაგალითად",
+      "უფრო მეტიც",
+      "შესაბამისად"
+     ],
+     "a": 1,
+     "e": "Önceki cümle olumlu bir bilgi verir (UNESCO tanıması), boşluktan sonra ise olumsuz bir gelişme gelir (geleneksel şarkıcıların sayısı azaldı). Yazarın üzüntüsünü bildiren bağlayıcı uygundur: სამწუხაროდ (ne yazık ki). საბედნიეროდ (neyse ki) tonla çelişir; მაგალითად örnek, უფრო მეტიც (üstelik) aynı yönde ekleme, შესაბამისად (dolayısıyla) sonuç bildirir; tanıma şarkıcıların azalmasının nedeni değildir.",
+     "l": 2
+    },
+    {
+     "q": "ქართული ხალხური სიმღერა მრავალხმიანობით გამოირჩევა: სიმღერას ხშირად ერთდროულად სამი ხმა ასრულებს, [1] თითოეულს თავისი მელოდია აქვს. მკვლევრები ფიქრობენ, რომ ეს ტრადიცია ძალიან ძველია, [2] მისი ზუსტი წარმოშობა დღემდე უცნობია. იუნესკომ ქართული მრავალხმიანობა კაცობრიობის არამატერიალური კულტურული მემკვიდრეობის შედევრად [3]. [4], ბოლო ათწლეულებში სოფლებში ტრადიციული მომღერლების რიცხვი შემცირდა. ამიტომ ფოლკლორისტები ძველ სიმღერებს იწერენ, რათა ეს სიმღერები არ [5].\n\n[5] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "იკარგება",
+      "დაიკარგა",
+      "დაკარგული",
+      "დაკარგვა",
+      "დაიკარგოს"
+     ],
+     "a": 4,
+     "e": "რათა (-sın diye) amaç bildirir ve istek kipini ister: რათა ეს სიმღერები არ დაიკარგოს 'bu şarkılar kaybolmasın diye'. Cansız çoğul özne tekil fiille kullanılabilir. იკარგება şimdiki zaman, დაიკარგა aorist bildirme kipidir; დაკარგული ortaç, დაკარგვა masdardır ve yüklem olamaz.",
+     "l": 2
+    },
+    {
+     "q": "ქვევრი თიხის დიდი ჭურჭელია, [6] ღვინოს მიწაში ამზადებენ. ეს მეთოდი საქართველოში ათასწლეულების [7] გამოიყენება. ქვევრის ღვინო ჩვეულებრივი ღვინისგან ფერითა და გემოთი [8]. ბოლო წლებში ამ ღვინისადმი ინტერესი საზღვარგარეთაც [9] გაიზარდა. ექსპერტების [10], ეს ტრადიცია ქართული ღვინის საერთაშორისო იმიჯს მნიშვნელოვნად აძლიერებს.\n\n[6] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "რომელიც",
+      "რომელშიც",
+      "რომლის",
+      "ვისაც",
+      "როდესაც"
+     ],
+     "a": 1,
+     "e": "İlgi cümlesi 'şarabı onun içinde hazırlarlar' der; öncül ჭურჭელი (kap) içinde bir şey bulunan bir nesnedir: რომელშიც 'ki onun içinde'. რომელიც yalındır ve ilgi cümlesindeki 'ღვინოს' nesnesiyle çakışır; რომლის iyelik bildirir ve ardından isim gelmelidir; ვისაც insanlar için kullanılır; როდესაც zaman bildirir.",
+     "l": 2
+    },
+    {
+     "q": "ქვევრი თიხის დიდი ჭურჭელია, [6] ღვინოს მიწაში ამზადებენ. ეს მეთოდი საქართველოში ათასწლეულების [7] გამოიყენება. ქვევრის ღვინო ჩვეულებრივი ღვინისგან ფერითა და გემოთი [8]. ბოლო წლებში ამ ღვინისადმი ინტერესი საზღვარგარეთაც [9] გაიზარდა. ექსპერტების [10], ეს ტრადიცია ქართული ღვინის საერთაშორისო იმიჯს მნიშვნელოვნად აძლიერებს.\n\n[7] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "ნაცვლად",
+      "შესახებ",
+      "წინააღმდეგ",
+      "განმავლობაში",
+      "გარდა"
+     ],
+     "a": 3,
+     "e": "Yöntem binlerce yıldır kullanılmaktadır: ilgi hâli + განმავლობაში 'boyunca'. ათასწლეულების განმავლობაში 'binyıllar boyunca'. ნაცვლად (yerine), შესახებ (hakkında), წინააღმდეგ (karşı) ve გარდა (dışında) süre bildirmez. Şimdiki zamandaki edilgen fiil (გამოიყენება) süren bir durumu gösterir.",
+     "l": 1
+    },
+    {
+     "q": "ქვევრი თიხის დიდი ჭურჭელია, [6] ღვინოს მიწაში ამზადებენ. ეს მეთოდი საქართველოში ათასწლეულების [7] გამოიყენება. ქვევრის ღვინო ჩვეულებრივი ღვინისგან ფერითა და გემოთი [8]. ბოლო წლებში ამ ღვინისადმი ინტერესი საზღვარგარეთაც [9] გაიზარდა. ექსპერტების [10], ეს ტრადიცია ქართული ღვინის საერთაშორისო იმიჯს მნიშვნელოვნად აძლიერებს.\n\n[8] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "განსხვავდება",
+      "ემსგავსება",
+      "ეთანხმება",
+      "იქმნება",
+      "ზრდის"
+     ],
+     "a": 0,
+     "e": "Boşluktan önce '-გან' ekli bir isim var (ღვინისგან 'şaraptan') ve '-ით' ile ölçüt verilir (ფერითა და გემოთი 'renk ve tat bakımından'); bu yapı 'X'ten Y bakımından farklıdır' anlamı kurar: განსხვავდება. ემსგავსება (benzer) ve ეთანხმება (katılır) yönelme hâli ister, -გან ile kullanılmaz; იქმნება (oluşturulur) ve ზრდის (artırır) anlamsızdır.",
+     "l": 2
+    },
+    {
+     "q": "ქვევრი თიხის დიდი ჭურჭელია, [6] ღვინოს მიწაში ამზადებენ. ეს მეთოდი საქართველოში ათასწლეულების [7] გამოიყენება. ქვევრის ღვინო ჩვეულებრივი ღვინისგან ფერითა და გემოთი [8]. ბოლო წლებში ამ ღვინისადმი ინტერესი საზღვარგარეთაც [9] გაიზარდა. ექსპერტების [10], ეს ტრადიცია ქართული ღვინის საერთაშორისო იმიჯს მნიშვნელოვნად აძლიერებს.\n\n[9] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "უკან",
+      "ხვალ",
+      "არასდროს",
+      "წინასწარ",
+      "საგრძნობლად"
+     ],
+     "a": 4,
+     "e": "İlgi yurt dışında da 'kayda değer biçimde' artmıştır: საგრძნობლად. უკან (geri) anlamsızdır; ხვალ (yarın) geçmiş zamandaki გაიზარდა ile çelişir; არასდროს (asla) olumsuz fiil ister ve 'ბოლო წლებში' ile uyuşmaz; წინასწარ (önceden) artışın biçimini anlatmaz. Derece zarfları akademik metinlerde sık sorulur.",
+     "l": 2
+    },
+    {
+     "q": "ქვევრი თიხის დიდი ჭურჭელია, [6] ღვინოს მიწაში ამზადებენ. ეს მეთოდი საქართველოში ათასწლეულების [7] გამოიყენება. ქვევრის ღვინო ჩვეულებრივი ღვინისგან ფერითა და გემოთი [8]. ბოლო წლებში ამ ღვინისადმი ინტერესი საზღვარგარეთაც [9] გაიზარდა. ექსპერტების [10], ეს ტრადიცია ქართული ღვინის საერთაშორისო იმიჯს მნიშვნელოვნად აძლიერებს.\n\n[10] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "წინააღმდეგ",
+      "გარდა",
+      "აზრით",
+      "შესახებ",
+      "ნაცვლად"
+     ],
+     "a": 2,
+     "e": "Cümle bir değerlendirmeyi uzmanlara dayandırır: ექსპერტების აზრით 'uzmanlara göre'. წინააღმდეგ (karşı), გარდა (dışında), შესახებ (hakkında) ve ნაცვლად (yerine) görüş kaynağı bildirmez ve cümleyi anlamsızlaştırır. Görüş bildiren kalıplar: ... აზრით, ... მიხედვით, ... თანახმად.",
+     "l": 1
+    },
+    {
+     "q": "Cümleyi en uygun biçimde tamamlayan seçeneği bulunuz.\nმართალია, პროექტმა თავიდან დიდი ინტერესი გამოიწვია, ----.",
+     "o": [
+      "მაგრამ მისი დაფინანსების მსურველი ცოტა აღმოჩნდა",
+      "ამიტომ ყველამ ენთუზიაზმით დაუჭირა მხარი",
+      "რადგან ის ძალიან საინტერესო იყო",
+      "თუ ყველა დათანხმდებოდა",
+      "რათა უფრო მეტმა ადამიანმა გაიგოს მის შესახებ"
+     ],
+     "a": 0,
+     "e": "'მართალია ..., მაგრამ ...' (gerçi ..., ama ...) ödünleme yapısıdır ve beklenene aykırı bir sonuç ister: proje ilgi uyandırdı ama finanse etmek isteyen az çıktı. 'ამიტომ' beklenen sonucu verir; 'რადგან' neden bildirir; 'თუ' ve 'რათა' yeni yan cümle başlatır ve yapıyı yarım bırakır.",
+     "l": 1
+    },
+    {
+     "q": "Cümleyi en uygun biçimde tamamlayan seçeneği bulunuz.\nრაც უფრო მეტს ვკითხულობთ, ----.",
+     "o": [
+      "ამიტომ ბიბლიოთეკები იხურება",
+      "თუმცა წიგნები ძვირია",
+      "მით უფრო მდიდრდება ჩვენი ლექსიკა",
+      "რადგან დრო არ გვაქვს",
+      "თუ სურვილი იქნება"
+     ],
+     "a": 2,
+     "e": "'რაც უფრო ..., მით უფრო ...' ikili yapısı '-dıkça o kadar' anlamı verir ve ikinci parça მით უფრო ile başlar: ne kadar çok okursak kelime dağarcığımız o kadar zenginleşir. Diğer seçenekler sonuç, ödünleme, neden ve koşul bildirir; ikili yapıyı yarım bırakır.",
+     "l": 2
+    },
+    {
+     "q": "Cümleyi en uygun biçimde tamamlayan seçeneği bulunuz.\nმეცნიერებს მოსახლეობა დროულად რომ გაეფრთხილებინათ, ----.",
+     "o": [
+      "ნაკლები მსხვერპლი იყო",
+      "მსხვერპლის რაოდენობა შემცირდება",
+      "მსხვერპლი არ არის",
+      "შეიძლება მსხვერპლი იყოს",
+      "გაცილებით ნაკლები მსხვერპლი იქნებოდა"
+     ],
+     "a": 4,
+     "e": "'რომ + გაეფრთხილებინათ' (uyarmış olsalardı) geçmişe ait gerçek dışı koşuldur; ana cümle şart kipini ister: იქნებოდა 'olurdu'. Gerçekte bilim insanları uyarmadı. იყო geçmiş, შემცირდება gelecek, არ არის şimdiki zamandır; 'შეიძლება ... იყოს' olasılık bildirir ve gerçek dışı koşulla uyuşmaz. Plusquamperfektte öznenin yönelme hâlinde olduğuna da dikkat edin (მეცნიერებს).",
+     "l": 3
+    },
+    {
+     "q": "Cümleyi en uygun biçimde tamamlayan seçeneği bulunuz.\nარა მხოლოდ სტუდენტებმა, ----.",
+     "o": [
+      "რადგან ლექტორები არ იყვნენ",
+      "მაგრამ არავინ მიიღო მონაწილეობა",
+      "თუ ლექტორები დათანხმდებიან",
+      "არამედ ლექტორებმაც მიიღეს მონაწილეობა დისკუსიაში",
+      "რადგან დისკუსია გადაიდო"
+     ],
+     "a": 3,
+     "e": "'არა მხოლოდ ..., არამედ ...ც' (yalnızca ... değil, ... de) ikili yapıdır. İlk parçadaki ergatif (სტუდენტებმა) ikinci parçada da ergatif özneyle (ლექტორებმაც) ve aorist yüklemle (მიიღეს) sürer. 'მაგრამ არავინ' ilk parçayla çelişir; neden ve koşul bildiren seçenekler ergatif özneye yüklem sağlamaz ve yapıyı yarım bırakır.",
+     "l": 2
+    },
+    {
+     "q": "Cümleyi en uygun biçimde tamamlayan seçeneği bulunuz.\n----, საველე კვლევის გადადება გადავწყვიტეთ.",
+     "o": [
+      "რათა ამინდი გაუმჯობესდეს",
+      "რადგან ამინდი არახელსაყრელი იყო",
+      "თუ ხვალ მზე იქნება",
+      "კვლევის დასრულების შემდეგ",
+      "რაც არ უნდა კარგი ამინდი იყოს"
+     ],
+     "a": 1,
+     "e": "Ana cümle bir karar bildirir (saha araştırmasını ertelemeye karar verdik); en mantıklı tamamlayıcı nedeni verir: hava elverişsiz olduğu için. Amaç (hava düzelsin diye), gelecek koşul (yarın güneşli olursa), 'araştırma bittikten sonra ertelemek' ve ödünleme (hava ne kadar iyi olursa olsun) mantık ya da zaman bakımından uyuşmaz.",
+     "l": 1
+    },
+    {
+     "q": "Cümleyi en uygun biçimde tamamlayan seçeneği bulunuz.\nახალი წამალი ეფექტიანია მხოლოდ იმ შემთხვევაში, ----.",
+     "o": [
+      "რადგან ის ძალიან ძვირია",
+      "თუმცა ექიმები მას არ გვირჩევენ",
+      "ამიტომ მას არავინ ყიდულობს",
+      "თუ მას დაავადების ადრეულ სტადიაზე მიიღებენ",
+      "რომელიც გასულ წელს აღმოაჩინეს"
+     ],
+     "a": 3,
+     "e": "'მხოლოდ იმ შემთხვევაში' (yalnızca ... durumunda) koşul bildiren bir yan cümle bekler: yalnızca hastalığın erken evresinde alınırsa. Neden (რადგან), ödünleme (თუმცა), sonuç (ამიტომ) bildiren seçenekler bu kalıbı doldurmaz; 'რომელიც' ile başlayan ilgi cümlesi 'შემთხვევა' sözcüğünü değil ilacı niteler ve yapıyı bozar.",
+     "l": 2
+    },
+    {
+     "q": "Boş bırakılan yere getirilebilecek cümleyi bulunuz.\nბოლო წლებში ბავშვები ეკრანთან სულ უფრო მეტ დროს ატარებენ. ---- ამის გამო ბევრი სკოლა მოსწავლეებს გაკვეთილებზე ტელეფონების გამოყენებას უზღუდავს. ზოგიერთი მასწავლებელი კი, პირიქით, ტექნოლოგიას სწავლების პროცესში აქტიურად იყენებს.",
+     "o": [
+      "პირველი მობილური ტელეფონები ძალიან მძიმე იყო.",
+      "კვლევები აჩვენებს, რომ ეს მათი ყურადღების კონცენტრაციაზე უარყოფითად მოქმედებს.",
+      "ბავშვები ზაფხულში უფრო მეტს თამაშობენ ეზოში.",
+      "ეკრანთან გატარებული დრო ბავშვის ჯანმრთელობაზე არ მოქმედებს.",
+      "ბევრ ოჯახს ორი ან სამი კომპიუტერი აქვს."
+     ],
+     "a": 1,
+     "e": "Sonraki cümle 'ამის გამო' (bu yüzden) ile başlar ve okulların telefon kullanımını kısıtladığını söyler; boşlukta kısıtlamanın nedeni olmalıdır: ekran süresinin dikkati olumsuz etkilemesi. 'Sağlığı etkilemez' kısıtlamayla çelişir; ilk telefonların ağırlığı, yaz oyunları ve evdeki bilgisayar sayısı konuya yakın ama nedensellik kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Boş bırakılan yere getirilebilecek cümleyi bulunuz.\nსაქართველოს მთიან რეგიონებში ტურიზმი სწრაფად ვითარდება. ეს ადგილობრივ მოსახლეობას შემოსავლის ახალ წყაროს უქმნის. ---- მაგალითად, ზოგიერთ სოფელში ტრადიციული ხის სახლები თანამედროვე სასტუმროებით შეიცვალა.",
+     "o": [
+      "თუმცა ტურიზმის სწრაფი ზრდა ზოგჯერ ადგილობრივ ტრადიციებსაც საფრთხეს უქმნის.",
+      "ამიტომ მთიან რეგიონებში ტურისტები აღარ ჩადიან.",
+      "მთებში ზამთარი ხშირად ძალიან ცივია.",
+      "ტურისტების უმეტესობა დედაქალაქში რჩება.",
+      "ხის სახლები ყველაზე იაფი სამშენებლო მასალისგან შენდება."
+     ],
+     "a": 0,
+     "e": "Sonraki cümle 'მაგალითად' (örneğin) ile geleneksel ahşap evlerin otellerle değiştirildiğini anlatır; boşlukta bu örneğin genel yargısı olmalıdır: turizmin hızlı büyümesi gelenekleri tehdit eder. 'თუმცა' önceki olumlu bilgiyle zıtlık kurar. Turistlerin gelmediği ve başkentte kaldığı cümleleri ilk cümleyle çelişir; kış ve ahşap ev cümleleri örnekle genel yargı ilişkisi kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "Paragrafı en uygun biçimde tamamlayan cümleyi bulunuz.\nძველი ქართული ხელნაწერები ხშირად ეტრატზე იწერებოდა, რომელიც ცხოველის ტყავისგან მზადდებოდა. ეს მასალა ქაღალდზე გაცილებით გამძლეა. ----",
+     "o": [
+      "დღეს წიგნების უმეტესობა ელექტრონულად იკითხება.",
+      "ცხოველების დაცვა თანამედროვე საზოგადოების მნიშვნელოვანი ამოცანაა.",
+      "სწორედ ამიტომ ბევრმა ხელნაწერმა საუკუნეებს გაუძლო და ჩვენამდე მოაღწია.",
+      "ხელნაწერებს ხშირად ძვირფასი ყდები ჰქონდათ.",
+      "ქაღალდის წარმოება თანდათან გავრცელდა მთელ მსოფლიოში."
+     ],
+     "a": 2,
+     "e": "Son cümle parşömenin kâğıttan çok daha dayanıklı olduğunu söyler; paragrafı tamamlayan cümle bunun sonucunu vermelidir: 'Tam da bu yüzden birçok el yazması yüzyıllara dayandı ve bize ulaştı.' Elektronik okuma ve kâğıdın yayılması konuyu değiştirir; hayvanları koruma yalnızca 'hayvan derisi' sözcüğüne çağrışımdır; kıymetli kaplar ayrıntıdır ama dayanıklılığın sonucunu vermez.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir?\n(I) ენის შემსწავლელი მობილური აპლიკაციები სულ უფრო პოპულარული ხდება. (II) ისინი მომხმარებლებს საშუალებას აძლევენ, ყოველდღიურად მცირე დროით ივარჯიშონ. (III) თუმცა მკვლევრები აღნიშნავენ, რომ მხოლოდ აპლიკაციით სასაუბრო უნარის განვითარება რთულია. (IV) სმარტფონების ბატარეა ხშირად სწრაფად ჯდება. (V) ამიტომ აპლიკაციები ცოცხალ ურთიერთობასთან ერთად უნდა გამოვიყენოთ.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Ana fikir dil öğrenme uygulamalarının yararları ve sınırlılığıdır: (II) yarar, (III) 'თუმცა' ile sınırlılık, (V) 'ამიტომ' ile öneri. (IV) akıllı telefon bataryasının çabuk bitmesinden söz eder; telefonla çağrışım kurar ama dil öğrenme tartışmasına katkı yapmaz. (III) zıtlık bildirdiği için tuzak gibi görünse de akışın meşru parçasıdır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir?\n(I) ქართულ დამწერლობას სამი სახეობა აქვს: ასომთავრული, ნუსხური და მხედრული. (II) ასომთავრული ყველაზე ძველია და მას ძველ წარწერებში ვხვდებით. (III) მოგვიანებით გავრცელდა ნუსხური, რომელიც ძირითადად საეკლესიო წიგნებში გამოიყენებოდა. (IV) ქართულ ენაში ბევრი თანხმოვანთა ჯგუფია, რაც უცხოელებს გამოთქმას ურთულებს. (V) დღეს ყოველდღიურ ცხოვრებაში მხედრული გამოიყენება.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça Gürcü yazısının üç türünü kronolojik sırayla anlatır: asomtavruli (II), nuskhuri (III), mkhedruli (V). (IV) Gürcücedeki ünsüz kümelerinin yabancılar için telaffuzu zorlaştırdığını söyler; dil konusuna yakın olduğu için tuzaklıdır ama yazı türleri zincirini koparır. Konu yakınlığı değil akışın devamlılığı belirleyicidir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir?\n(I) ბევრ ევროპულ ქალაქში ველოსიპედი ყოველდღიური ტრანსპორტის მნიშვნელოვანი საშუალება გახდა. (II) ველოსიპედით გადაადგილება ჰაერის დაბინძურებას ამცირებს. (III) გარდა ამისა, ის ფიზიკური აქტივობის კარგი წყაროა. (IV) პირველი ველოსიპედები ძირითადად ხისგან მზადდებოდა. (V) ამიტომ ბევრი ქალაქის ხელისუფლება ახალ ველობილიკებს აშენებს.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça şehirlerde bisikletin bugünkü yararlarını (II, III) ve bunun sonucunda yapılan bisiklet yollarını (V) anlatır. (IV) ilk bisikletlerin malzemesinden söz eder; bisikletle ilgilidir ama tarihsel bir ayrıntıdır ve V'teki 'ამიტომ' sonucuna dayanak oluşturmaz. 'გარდა ამისა' (bunun yanı sıra) ile başlayan III akışın parçasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Verilen cümleye anlamca en yakın cümleyi bulunuz.\nის იმდენად დაღლილი იყო, რომ მოხსენება ვერ დაასრულა.",
+     "o": [
+      "დაღლილობის მიუხედავად მან მოხსენება დაასრულა.",
+      "დაღლილობის გამო მან მოხსენების დასრულება ვერ შეძლო.",
+      "მან მოხსენება დაასრულა, ამიტომ დაღლილი იყო.",
+      "დაღლილი რომ არ ყოფილიყო, მოხსენებას არ დაასრულებდა.",
+      "ის დაღლილი არ იყო, მაგრამ მოხსენება ვერ დაასრულა."
+     ],
+     "a": 1,
+     "e": "'იმდენად ..., რომ ...' (o kadar ... ki) neden-sonuç yapısıdır: yorgunluk, raporun bitirilememesinin nedenidir; aynı ilişkiyi 'დაღლილობის გამო ... ვერ შეძლო' kurar. 'მიუხედავად' sonucu tersine çevirir; 'ამიტომ' neden-sonucu ters yönde kurar; koşul seçeneği anlamı tersyüz eder; son seçenek yorgunluğu olumsuzlar.",
+     "l": 1
+    },
+    {
+     "q": "Verilen cümleye anlamca en yakın cümleyi bulunuz.\nეს აღმოჩენა საერთაშორისო თანამშრომლობის გარეშე შეუძლებელი იქნებოდა.",
+     "o": [
+      "საერთაშორისო თანამშრომლობამ ამ აღმოჩენას ხელი შეუშალა.",
+      "ეს აღმოჩენა ყოველგვარი თანამშრომლობის გარეშე გაკეთდა.",
+      "ამ აღმოჩენის შემდეგ დაიწყო საერთაშორისო თანამშრომლობა.",
+      "ეს აღმოჩენა მხოლოდ საერთაშორისო თანამშრომლობის წყალობით გახდა შესაძლებელი.",
+      "საერთაშორისო თანამშრომლობას ჯერ არცერთი აღმოჩენა არ მოჰყოლია."
+     ],
+     "a": 3,
+     "e": "'... გარეშე შეუძლებელი იქნებოდა' (... olmasaydı imkânsız olurdu) gerçek dışı bir yapıdır; gerçek anlamı 'işbirliği sayesinde mümkün oldu'dur. 'მხოლოდ ... წყალობით' bunu tam karşılar. Diğer seçenekler işbirliğini engel gösterir, onu yok sayar, zaman sırasını tersine çevirir ya da buluşu inkâr eder.",
+     "l": 2
+    },
+    {
+     "q": "Verilen cümleye anlamca en yakın cümleyi bulunuz.\nნაკლებად სავარაუდოა, რომ პროექტი წლის ბოლომდე დასრულდეს.",
+     "o": [
+      "პროექტი წლის ბოლომდე აუცილებლად დასრულდება.",
+      "პროექტი წლის ბოლომდე უკვე დასრულდა.",
+      "დიდი ალბათობით, პროექტი წლის ბოლომდე ვერ დასრულდება.",
+      "პროექტი წლის ბოლოს დაიწყება.",
+      "პროექტის დასრულება წლის ბოლოს არავის აინტერესებს."
+     ],
+     "a": 2,
+     "e": "'ნაკლებად სავარაუდოა, რომ ...' (pek olası değil) güçlü bir şüphe bildirir; eşdeğeri 'büyük olasılıkla ... bitemeyecek' (დიდი ალბათობით ... ვერ დასრულდება). 'აუცილებლად' kesinlikle tersini söyler; 'უკვე დასრულდა' olayı gerçekleşmiş gösterir; 'დაიწყება' bitişi başlangıca çevirir; son seçenek ilgisizlik bildirir. Kesinlik derecesini koruyan seçeneği arayın.",
+     "l": 3
+    },
+    {
+     "q": "Diyaloğu tamamlayan ifadeyi bulunuz.\nნინო — გაიგე, რომ ბიბლიოთეკა შაბათობითაც იმუშავებს?\nლევანი — ----\nნინო — ბიბლიოთეკის საიტზე წავიკითხე, გუშინ გამოაქვეყნეს.",
+     "o": [
+      "ბიბლიოთეკა ჩვენი სახლიდან შორსაა.",
+      "მართლა? საიდან გაიგე?",
+      "როდის გაიხსნება ახალი ბიბლიოთეკა?",
+      "გუშინ ბიბლიოთეკიდან წიგნი გამოვიტანე.",
+      "გმადლობ, ძალიან გემრიელი იყო."
+     ],
+     "a": 1,
+     "e": "Nino'nun son cevabı bilginin kaynağını verir (kütüphanenin sitesinde okudum); boşlukta 'Nereden öğrendin?' sorusu olmalıdır. 'Ne zaman açılacak?' sorusuna kaynakla cevap verilmez; uzaklık ve kitap ödünç alma cevapla bağ kurmaz; 'çok lezzetliydi' bağlam dışıdır. Diyalogda boşluktan sonraki replik en güçlü ipucudur.",
+     "l": 1
+    },
+    {
+     "q": "Diyaloğu tamamlayan ifadeyi bulunuz.\nთამარი — რატომ ხარ ასეთი შეწუხებული?\nგიორგი — ----\nთამარი — ნუ ღელავ, კარგად მოემზადე და ყველაფერი კარგად იქნება.",
+     "o": [
+      "გამოცდამ კარგად ჩაიარა, ძალიან კმაყოფილი ვარ.",
+      "გამოცდების არასდროს მეშინია.",
+      "მოდი, ერთად წავიდეთ კინოში.",
+      "ჩემი ძმა ექიმია.",
+      "ხვალ მნიშვნელოვანი გამოცდა მაქვს და მეშინია, რომ ყველა კითხვას ვერ ვუპასუხებ."
+     ],
+     "a": 4,
+     "e": "Tamar 'Neden bu kadar endişelisin?' diye sorar, sonra 'Merak etme, iyi hazırlandın' der; boşlukta yaklaşan bir sınavdan duyulan kaygı olmalıdır. 'Sınav iyi geçti' geçmişe aittir ve endişeyle çelişir; 'hiç korkmam' soruyu reddeder; sinema daveti ve kardeşin mesleği bağ kurmaz. Not: მეშინია korkma fiilidir ve yönelme özne alır.",
+     "l": 2
+    },
+    {
+     "q": "Diyaloğu tamamlayan ifadeyi bulunuz.\nსტუდენტი — ბატონო გიორგი, მოხსენების წარდგენა შემდეგ კვირას შემიძლია?\nლექტორი — ----\nსტუდენტი — გმადლობთ, ვეცდები, არ დავაგვიანო.",
+     "o": [
+      "არა, მოხსენება გასულ თვეში უნდა წარმოგედგინათ.",
+      "თქვენი მოხსენება ჯერ არ წამიკითხავს.",
+      "კარგი, ოღონდ არაუგვიანეს ოთხშაბათისა.",
+      "თქვენი მოხსენება ძალიან კარგი იყო.",
+      "შემდეგ კვირას შვებულებაში ვიქნები."
+     ],
+     "a": 2,
+     "e": "Öğrencinin teşekkür edip 'gecikmemeye çalışacağım' demesi, öğretim üyesinin izin verdiğini ama bir son tarih koyduğunu gösterir: 'Olur, ama çarşambadan geç olmasın.' Ret ve tatil haberi teşekkürle uyuşmaz; 'raporunuzu henüz okumadım' ve 'raporunuz çok iyiydi' rapor teslim edilmediği için mantıksızdır. Resmî hitapta 'თქვენ' ve -თ ekli biçimler (გმადლობთ) kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "პანდემიის შემდეგ ბევრმა კომპანიამ დისტანციური მუშაობის შენარჩუნება გადაწყვიტა. კვლევები აჩვენებს, რომ დისტანციურად მომუშავე თანამშრომლები ხშირად უფრო კმაყოფილები არიან, რადგან გზაში დროს აღარ კარგავენ. თუმცა, იგივე კვლევების თანახმად, ზოგიერთ მათგანს მარტოობის განცდა აწუხებს და კოლეგებთან ცოცხალი ურთიერთობა აკლია. გარდა ამისა, დამწყები თანამშრომლები, რომლებიც კარიერას ახლა იწყებენ, გამოცდილი კოლეგებისგან დაკვირვებით ნაკლებს სწავლობენ. ამიტომ ექსპერტები ჰიბრიდულ მოდელს გვთავაზობენ: თანამშრომლები კვირაში რამდენიმე დღე ოფისში მუშაობენ, დანარჩენ დღეებს კი სახლიდან.\n\nParçada asıl anlatılmak istenen aşağıdakilerden hangisidir?",
+     "o": [
+      "დისტანციურ მუშაობას როგორც უპირატესობები, ისე ნაკლოვანებები აქვს, ამიტომ კომბინირებული მოდელი შეიძლება საუკეთესო იყოს.",
+      "დისტანციური მუშაობა ყველა თანამშრომლისთვის იდეალურია.",
+      "პანდემიის შემდეგ ყველა კომპანია ოფისში დაბრუნდა.",
+      "გამოცდილი თანამშრომლები სახლიდან მუშაობას ვერ ახერხებენ.",
+      "დისტანციური მუშაობა თანამშრომლების კმაყოფილებაზე არ მოქმედებს."
+     ],
+     "a": 0,
+     "e": "Parça önce bir yararı (memnuniyet), sonra 'თუმცა' ve 'გარდა ამისა' ile sakıncaları (yalnızlık, yeni başlayanların daha az öğrenmesi) sıralar ve 'ამიტომ' ile hibrit modeli önerir. 'Herkes için idealdir' mutlak ve metne aykırıdır; 'bütün şirketler ofise döndü' ilk cümleyle çelişir; deneyimli çalışanlar hakkında böyle bir bilgi yoktur; memnuniyete etkisizlik iddiası metne aykırıdır.",
+     "l": 1
+    },
+    {
+     "q": "პანდემიის შემდეგ ბევრმა კომპანიამ დისტანციური მუშაობის შენარჩუნება გადაწყვიტა. კვლევები აჩვენებს, რომ დისტანციურად მომუშავე თანამშრომლები ხშირად უფრო კმაყოფილები არიან, რადგან გზაში დროს აღარ კარგავენ. თუმცა, იგივე კვლევების თანახმად, ზოგიერთ მათგანს მარტოობის განცდა აწუხებს და კოლეგებთან ცოცხალი ურთიერთობა აკლია. გარდა ამისა, დამწყები თანამშრომლები, რომლებიც კარიერას ახლა იწყებენ, გამოცდილი კოლეგებისგან დაკვირვებით ნაკლებს სწავლობენ. ამიტომ ექსპერტები ჰიბრიდულ მოდელს გვთავაზობენ: თანამშრომლები კვირაში რამდენიმე დღე ოფისში მუშაობენ, დანარჩენ დღეებს კი სახლიდან.\n\nParçaya göre uzaktan çalışanların daha memnun olmasının nedeni nedir?",
+     "o": [
+      "მეტ ხელფასს იღებენ.",
+      "კოლეგებთან მეტი ურთიერთობა აქვთ.",
+      "ნაკლებ საათს მუშაობენ.",
+      "გზაში დროს აღარ კარგავენ.",
+      "ახალ უნარებს უფრო სწრაფად სწავლობენ."
+     ],
+     "a": 3,
+     "e": "Metin memnuniyetin nedenini 'რადგან გზაში დროს აღარ კარგავენ' (çünkü artık yolda zaman kaybetmiyorlar) diye açıkça verir. Maaş ve çalışma saati metinde geçmez; 'iş arkadaşlarıyla daha çok ilişki' metne aykırıdır (ilişki eksikliği vardır); yeni becerileri daha hızlı öğrenme de metindeki 'daha az öğrenirler' bilgisiyle çelişir.",
+     "l": 2
+    },
+    {
+     "q": "პანდემიის შემდეგ ბევრმა კომპანიამ დისტანციური მუშაობის შენარჩუნება გადაწყვიტა. კვლევები აჩვენებს, რომ დისტანციურად მომუშავე თანამშრომლები ხშირად უფრო კმაყოფილები არიან, რადგან გზაში დროს აღარ კარგავენ. თუმცა, იგივე კვლევების თანახმად, ზოგიერთ მათგანს მარტოობის განცდა აწუხებს და კოლეგებთან ცოცხალი ურთიერთობა აკლია. გარდა ამისა, დამწყები თანამშრომლები, რომლებიც კარიერას ახლა იწყებენ, გამოცდილი კოლეგებისგან დაკვირვებით ნაკლებს სწავლობენ. ამიტომ ექსპერტები ჰიბრიდულ მოდელს გვთავაზობენ: თანამშრომლები კვირაში რამდენიმე დღე ოფისში მუშაობენ, დანარჩენ დღეებს კი სახლიდან.\n\nParçaya göre kariyerine yeni başlayanlar için uzaktan çalışmanın sakıncası nedir?",
+     "o": [
+      "ისინი გამოცდილი კოლეგებისგან დაკვირვებით ნაკლებს სწავლობენ.",
+      "მათ კომპანიები სამსახურში არ იღებენ.",
+      "მათ ოფისის თანამშრომლებზე მეტი სამუშაო აქვთ.",
+      "მათ ოფისში მუშაობის უფლება არ აქვთ.",
+      "ისინი ხშირად იცვლიან სამსახურს."
+     ],
+     "a": 0,
+     "e": "'გარდა ამისა' ile başlayan cümle yeni başlayanların deneyimli meslektaşlarını gözlemleyerek daha az öğrendiğini söyler; doğru seçenek bunu aynen aktarır. İşe alınmama, daha fazla iş yükü, ofiste çalışma yasağı ve sık iş değiştirme metinde yer almaz; bunlar 'dış bilgi' çeldiricileridir.",
+     "l": 3
+    },
+    {
+     "q": "პანდემიის შემდეგ ბევრმა კომპანიამ დისტანციური მუშაობის შენარჩუნება გადაწყვიტა. კვლევები აჩვენებს, რომ დისტანციურად მომუშავე თანამშრომლები ხშირად უფრო კმაყოფილები არიან, რადგან გზაში დროს აღარ კარგავენ. თუმცა, იგივე კვლევების თანახმად, ზოგიერთ მათგანს მარტოობის განცდა აწუხებს და კოლეგებთან ცოცხალი ურთიერთობა აკლია. გარდა ამისა, დამწყები თანამშრომლები, რომლებიც კარიერას ახლა იწყებენ, გამოცდილი კოლეგებისგან დაკვირვებით ნაკლებს სწავლობენ. ამიტომ ექსპერტები ჰიბრიდულ მოდელს გვთავაზობენ: თანამშრომლები კვირაში რამდენიმე დღე ოფისში მუშაობენ, დანარჩენ დღეებს კი სახლიდან.\n\nParçadaki 'აკლია' sözcüğü bağlamda en çok hangi anlama gelir?",
+     "o": [
+      "fazlasıyla sahiptir",
+      "nefret eder",
+      "unutur",
+      "kıskanır",
+      "eksikliğini hisseder"
+     ],
+     "a": 4,
+     "e": "აკლია yönelme özneli bir duygu-durum fiilidir (ზოგიერთ მათგანს ... აკლია): 'bir şeyi eksik hissetmek, ondan yoksun olmak'. Bağlamda bazı çalışanların yalnızlık çektiği ve iş arkadaşlarıyla yüz yüze ilişkiyi özlediği anlatılır. 'Fazlasıyla sahip olmak' tam tersidir; nefret, unutma ve kıskançlık bağlamla uyuşmaz. Sözcük sorularında cümlenin tonuna bakın: 'მარტოობის განცდა აწუხებს' ile aynı yöndedir.",
+     "l": 3
+    },
+    {
+     "q": "ბევრი მუზეუმი თავის კოლექციებს ციფრულ ფორმატში გადაჰყავს. ეს მკვლევრებს საშუალებას აძლევს, ექსპონატები შორიდან შეისწავლონ, ფართო საზოგადოებას კი — ისინი ონლაინ დაათვალიეროს. თუმცა ციფრიზაცია ძვირი და შრომატევადი პროცესია: თითოეული ნივთის გადაღება და აღწერა სპეციალისტებისგან დიდ დროს მოითხოვს. ამიტომ მცირე მუზეუმები ამ პროცესს ხშირად მხოლოდ საერთაშორისო გრანტების დახმარებით ახორციელებენ.\n\nParçaya göre dijitalleştirmenin araştırmacılara sağladığı yarar nedir?",
+     "o": [
+      "მუზეუმის უფასოდ მონახულება",
+      "ექსპონატების ყიდვა",
+      "მუზეუმში მუშაობის დაწყება",
+      "ექსპონატების შორიდან შესწავლის შესაძლებლობა",
+      "საერთაშორისო გრანტების მიღება"
+     ],
+     "a": 3,
+     "e": "Metin, dijitalleştirmenin araştırmacılara eserleri uzaktan inceleme imkânı verdiğini söyler (ექსპონატები შორიდან შეისწავლონ). Ücretsiz ziyaret, eser satın alma ve müzede işe başlama metinde yoktur; uluslararası hibeler araştırmacılara değil küçük müzelere ilişkin bir bilgidir ve yarar olarak değil finansman kaynağı olarak geçer.",
+     "l": 1
+    },
+    {
+     "q": "ბევრი მუზეუმი თავის კოლექციებს ციფრულ ფორმატში გადაჰყავს. ეს მკვლევრებს საშუალებას აძლევს, ექსპონატები შორიდან შეისწავლონ, ფართო საზოგადოებას კი — ისინი ონლაინ დაათვალიეროს. თუმცა ციფრიზაცია ძვირი და შრომატევადი პროცესია: თითოეული ნივთის გადაღება და აღწერა სპეციალისტებისგან დიდ დროს მოითხოვს. ამიტომ მცირე მუზეუმები ამ პროცესს ხშირად მხოლოდ საერთაშორისო გრანტების დახმარებით ახორციელებენ.\n\nKüçük müzeler hakkında parçadan hangisi çıkarılabilir?",
+     "o": [
+      "ციფრიზაციაზე საერთოდ უარს ამბობენ.",
+      "ციფრიზაციას ხშირად საერთაშორისო გრანტებით აფინანსებენ.",
+      "მათ ციფრიზაციისთვის სპეციალისტები არ სჭირდებათ.",
+      "ციფრიზაციას ყველაზე სწრაფად ახორციელებენ.",
+      "მათი კოლექციები ონლაინ არავის აინტერესებს."
+     ],
+     "a": 1,
+     "e": "Son cümle küçük müzelerin bu süreci çoğu zaman yalnızca uluslararası hibelerle yürüttüğünü söyler; doğru seçenek bunu eş anlamlı biçimde aktarır. 'Tamamen vazgeçerler' metindeki 'yürütürler' bilgisiyle çelişir; uzman gerekmediği iddiası metindeki 'uzmanların uzun zamanını gerektirir' bilgisine aykırıdır; hız ve ilgisizlik iddiaları metinde yoktur.",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1022 @@
+{
+ "id": "u_yds_uk",
+ "name": "YDS Ukraynaca II",
+ "color": "0xFF24508F",
+ "topics": [
+  {
+   "id": "uyuk_hramatyka",
+   "title": "YDS Ukraynaca: ileri dil bilgisi ve akademik kelime",
+   "minutes": 8,
+   "summary": [
+    [
+     "YDS'de dil bilgisi nasıl sorulur?",
+     "Ukrayca YDS'de dil bilgisi tek başına kural sorusu olarak değil; boşluk doldurma, cloze, cümle tamamlama ve çeviri sorularının içinde sınanır. Soru çoğu zaman bir edatın ya da fiilin istediği hâli, görünüş seçimini veya bağlacın yan cümlede gerektirdiği biçimi ölçer."
+    ],
+    [
+     "Hâl yönetimi",
+     "Fiil ve edatlar belirli hâlleri ister: працювати/бути/стати/вважати + instrumental, немає + genitif, сприяти/запобігати/завдяки + datif, залежно від/відповідно до/щодо + genitif, згідно з + instrumental, хворіти на + akuzatif. Boşluktan sonraki sözcüğün hâli çoğu zaman doğru şıkkı tek başına gösterir."
+    ],
+    [
+     "Sayı ve isim",
+     "2–4'ten sonra çoğul yalın (три студенти), 5 ve üzerinden sonra çoğul genitif (п’ять студентів) gelir; bileşik sayılarda son sözcük belirleyicidir. Rusçadaki 'два студента' kalıbı Ukraycada yanlıştır."
+    ],
+    [
+     "Görünüş (вид)",
+     "Bitmemiş görünüş süreç, tekrar ve süreyi; bitmiş görünüş sonuç ve tek seferlik tamamlanmayı bildirir. Olumsuz emirde bitmemiş görünüş kullanılır: не зачиняйте. весь день, часто, щодня bitmemiş; нарешті, вже, за годину bitmiş görünüşün ipuçlarıdır."
+    ],
+    [
+     "Sıfat-fiil ve zarf-fiil",
+     "Edilgen sıfat-fiil -ний/-тий ile kurulur (підписаний документ); -но/-то kişisiz biçimi tamamlanmış sonucu bildirir (Роботу виконано). Zarf-fiil -ючи/-ачи eşzamanlılık, -вши öncelik bildirir. -учий/-ючий etken sıfat-fiiller norm açısından önerilmez; yerine який-cümlesi kullanılır."
+    ],
+    [
+     "Şart ve istek",
+     "Gerçek dışı şart: якби + geçmiş, ana cümlede geçmiş + би. İstek ve amaç: щоб + geçmiş zaman biçimi (хочу, щоб ти прийшов). Gerçek şart якщо + şimdiki/gelecek zamanla kurulur."
+    ],
+    [
+     "Rusçadan farklar",
+     "Sınavda Rusça aktarımlar çeldirici olur: слідуючий → наступний, являтися → бути, приймати участь → брати участь, на протязі → протягом, по середам → щосереди (по середах), кращий чим → кращий за/ніж, прийняти заходи → вжити заходів."
+    ],
+    [
+     "Akademik kelime",
+     "Okuma ve cloze bölümleri akademik söz varlığına dayanır: дослідження, висновок, наслідок, чинник, вплив, припущення, сприяти, спричиняти, запобігати, суперечити, зумовлювати; bağlayıcılar: проте, натомість, отже, водночас, зокрема, тобто, крім того."
+    ],
+    [
+     "Çalışma yöntemi",
+     "Her yeni fiili yönettiği hâlle birlikte (сприяти чому?) ve görünüş çiftiyle (писати/написати) öğrenin; Rusça kaynaklı biçimler için ayrı bir 'tuzak listesi' tutun ve her hafta karma deneme çözün."
+    ]
+   ],
+   "mustKnow": [
+    "працювати, бути, стати, вважати, називати + instrumental: працює лікарем, вважають обґрунтованою.",
+    "немає + genitif: немає часу, немає можливості.",
+    "2–4 + çoğul yalın (три інженери); 5+ + çoğul genitif (п’ять років); bileşikte son sözcük belirler.",
+    "Karşılaştırma: кращий за + akuzatif / кращий, ніж + yalın; 'чим' Rusça aktarımdır.",
+    "Zarf-fiil: -ючи/-ачи = '-erken' (читаючи); -вши = '-dıktan sonra' (прочитавши).",
+    "Kişisiz edilgen -но/-то: Міст збудовано, Роботу виконано (nesne akuzatifte kalır).",
+    "Gerçek dışı şart: якби + geçmiş … geçmiş + би; istek: хочу, щоб + geçmiş zaman.",
+    "Olumsuz emir bitmemiş görünüşle: не зачиняйте, не забувайте.",
+    "Saat: о/об + lokatif (о дев’ятій); 'в дев’ять годин' Rusça aktarımdır.",
+    "Kalıplar: брати участь, вжити заходів, дійти висновку, звернути увагу на, хворіти на."
+   ],
+   "haps": [
+    {
+     "f": "'Önlem almak' Ukraycada?",
+     "b": "вжити заходів (прийняти заходи değil)",
+     "hot": true
+    },
+    {
+     "f": "три / п’ять + студент?",
+     "b": "три студенти (çoğul yalın), п’ять студентів (çoğul genitif)",
+     "hot": true
+    },
+    {
+     "f": "'Okuduktan sonra' (zarf-fiil)?",
+     "b": "прочитавши (-вши bitmiş görünüş); 'okurken' = читаючи"
+    },
+    {
+     "f": "'Bir sonraki toplantı' — слідуюче mi наступне mi?",
+     "b": "наступне засідання; слідуючий Rusça aktarımdır"
+    },
+    {
+     "f": "сприяти ve запобігати hangi hâli ister?",
+     "b": "datif: сприяти розвитку, запобігати забрудненню"
+    },
+    {
+     "f": "'Köprü inşa edildi' kişisiz edilgenle?",
+     "b": "Міст збудовано (-но/-то biçimi, nesne akuzatif)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Мій брат працює ---- у великій обласній лікарні.",
+     "o": [
+      "лікарем",
+      "лікар",
+      "лікаря",
+      "лікарю",
+      "лікарі"
+     ],
+     "a": 0,
+     "e": "Ukraycada 'bir meslekle/ unvanla çalışmak' anlamında працювати fiili ismi orudnyi (instrumental) hâlde ister: працювати лікарем, вчителем, інженером. Yalın hâl (лікар) yalnızca isim cümlesinde 'Мій брат — лікар' yapısında doğrudur. лікаря genitif/akuzatif, лікарю datif ya da seslenme, лікарі çoğul yalındır; hiçbiri працювати ile 'olarak' anlamı vermez. Ölçülen beceri: fiilin istediği hâl.",
+     "l": 1
+    },
+    {
+     "q": "Сьогодні в мене, на жаль, немає ---- на довгу зустріч.",
+     "o": [
+      "час",
+      "часом",
+      "часу",
+      "часі",
+      "часові"
+     ],
+     "a": 2,
+     "e": "немає (yok) olumsuz varlık bildirir ve varlığı olumsuzlanan isim genitif hâle girer: немає часу, немає грошей, немає води. час yalın/akuzatif, часом instrumental, часі lokatif, часові datif biçimidir. Türk öğrenciler 'zamanım yok' yapısını 'час немає' diye kurma eğilimindedir; YDS'de bu, en sık sorulan hâl tuzaklarından biridir.",
+     "l": 1
+    },
+    {
+     "q": "Шість ---- уже чекали біля входу до аудиторії.",
+     "o": [
+      "студенти",
+      "студента",
+      "студентами",
+      "студентові",
+      "студентів"
+     ],
+     "a": 4,
+     "e": "Ukraycada 5 ve üzeri sayılardan (п’ять, шість, сім…) sonra isim çoğul genitif olur: шість студентів, десять років. студенти çoğul yalın hâl 2–4 ile kullanılır; студента tekil genitif Rusçadaki 'два студента' kalıbının izidir; студентами instrumental, студентові datif biçimidir. Sınav sayı-isim uyumunu sık sorar.",
+     "l": 1
+    },
+    {
+     "q": "Три ---- працюють над цим проєктом уже кілька місяців.",
+     "o": [
+      "інженерів",
+      "інженери",
+      "інженера",
+      "інженерами",
+      "інженеру"
+     ],
+     "a": 1,
+     "e": "Ukraycada два/три/чотири sayılarından sonra isim çoğul yalın hâldedir: три інженери, два брати, чотири книжки. Rusçada bu yapı tekil genitif (три инженера) olduğu için Rusça bilen adaylar інженера şıkkına kayar; bu Ukraycada hatadır. інженерів 5 ve üzeri için, інженерами ve інженеру ise başka hâllerdir.",
+     "l": 1
+    },
+    {
+     "q": "Ця книжка, на мою думку, набагато цікавіша ---- фільм.",
+     "o": [
+      "чим",
+      "як",
+      "над",
+      "за",
+      "до"
+     ],
+     "a": 3,
+     "e": "Ukraycada karşılaştırma iki yolla kurulur: за + akuzatif (цікавіша за фільм) ya da ніж + yalın (цікавіша, ніж фільм); від + genitif de kullanılır. чим Rusçadaki 'интереснее, чем' kalıbının aktarımıdır ve Ukrayca normda yanlıştır. як benzerlik bildirir (такий, як), над ve до ise karşılaştırma edatı değildir.",
+     "l": 1
+    },
+    {
+     "q": "Мій друг захворів ---- грип і тому не прийшов на заняття.",
+     "o": [
+      "з",
+      "на",
+      "від",
+      "у",
+      "за"
+     ],
+     "a": 1,
+     "e": "Ukraycada hastalığa yakalanmak хворіти/захворіти на + akuzatif ile anlatılır: захворіти на грип, хворіти на ангіну. Rusçada aynı anlam instrumental ile verilir (заболеть гриппом); Ukraycaya geçirilen 'захворів грипом' ya da 'від грипу' biçimleri normdışıdır. з, у ve за bu fiille hastalık bildirmez.",
+     "l": 1
+    },
+    {
+     "q": "Учора я весь вечір ---- статтю, але так і не закінчив її.",
+     "o": [
+      "написав",
+      "напишу",
+      "писатиму",
+      "напишемо",
+      "писав"
+     ],
+     "a": 4,
+     "e": "Cümledeki весь вечір (bütün akşam) ve 'bitiremedim' bilgisi eylemin süreç olarak sürdüğünü, sonuca ulaşmadığını gösterir; bu, bitmemiş görünüşün (недоконаний вид) geçmiş zamanıdır: писав. написав bitmiş görünüştür ve 'yazıp bitirdim' anlamı verir, cümlenin ikinci yarısıyla çelişir. напишу, писатиму, напишемо gelecek zaman biçimleridir.",
+     "l": 1
+    },
+    {
+     "q": "Офіційна частина зустрічі почнеться ---- дев’ятій годині.",
+     "o": [
+      "о",
+      "в",
+      "на",
+      "за",
+      "до"
+     ],
+     "a": 0,
+     "e": "Saat bildirmede Ukrayca о/об + lokatif kullanır: о дев’ятій годині, об одинадцятій. Rusçadaki 'в девять часов' kalıbı Ukraycaya 'в дев’ять годин' olarak geçirildiğinde norm dışı sayılır. на ve за bu anlamda kullanılmaz; до 'saat dokuza kadar' anlamı verir ve lokatif değil genitif ister (до дев’ятої).",
+     "l": 1
+    },
+    {
+     "q": "Студенти нашого факультету щороку беруть активну ---- у міжнародній конференції.",
+     "o": [
+      "частину",
+      "долю",
+      "участі",
+      "участь",
+      "участю"
+     ],
+     "a": 3,
+     "e": "'Bir şeye katılmak' Ukraycada брати участь у чомусь kalıbıyla söylenir. Rusçadaki 'принимать участие' kalıbının aktarımı olan 'приймати участь' norm dışıdır; doğru fiil брати'dır. участі ve участю aynı ismin yanlış hâlleridir (fiil akuzatif ister), частину 'bir parça' ve долю 'kader, pay' anlamındadır ve kalıba uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Новий міст через річку ---- лише минулого року.",
+     "o": [
+      "збудовував",
+      "будуючи",
+      "збудовано",
+      "збудувавши",
+      "будується"
+     ],
+     "a": 2,
+     "e": "Ukraycanın en karakteristik edilgen yapısı -но/-то ile biten kişisiz biçimdir: Міст збудовано, Роботу виконано, Рішення ухвалено. Bu biçim geçmişteki tamamlanmış sonucu bildirir; nesne akuzatifte kalır. збудовував etken ve özneyle uyumsuz, будуючи ve збудувавши zarf-fiildir, будується şimdiki zamandır ve минулого року ile çelişir.",
+     "l": 2
+    },
+    {
+     "q": "---- лист від сина, мати одразу зателефонувала родичам.",
+     "o": [
+      "Читаючи",
+      "Прочитаний",
+      "Прочитавши",
+      "Читаний",
+      "Прочитала"
+     ],
+     "a": 2,
+     "e": "Önce mektup okunmuş, sonra telefon edilmiştir; ana eylemden önce tamamlanan eylem bitmiş görünüşlü zarf-fiille (-вши) verilir: прочитавши 'okuduktan sonra, okuyunca'. Читаючи eşzamanlılık bildirir ('okurken'), Прочитаний ve Читаний sıfat-fiildir (edilgen), Прочитала çekimli fiildir ve virgülle bağlanan bu yapıda ikinci bir yüklem oluşturamaz.",
+     "l": 2
+    },
+    {
+     "q": "---- ранкові новини, батько неквапливо пив каву.",
+     "o": [
+      "Слухаючи",
+      "Слуханий",
+      "Слухаючий",
+      "Слухав",
+      "Послуханий"
+     ],
+     "a": 0,
+     "e": "İki eylem aynı anda gerçekleşir: haberleri dinlerken kahve içiyordu. Eşzamanlılık bitmemiş görünüşlü zarf-fiille (-ючи/-учи/-ачи/-ячи) verilir: слухаючи. Слухаючий etken şimdiki zaman sıfat-fiilidir; Ukrayca norm bu tür -учий/-ючий biçimlerinden kaçınmayı önerir ve zaten burada zarf-fiil gerekir. Слуханий ve Послуханий edilgen sıfat-fiil, Слухав çekimli fiildir.",
+     "l": 2
+    },
+    {
+     "q": "Hangi cümle Ukrayca dil normuna uygun DEĞİLDİR?",
+     "o": [
+      "Наступного тижня відбудеться засідання ради.",
+      "Ми зустрічаємося щосереди о третій.",
+      "Протягом року ціни суттєво зросли.",
+      "Згідно з планом роботу вже завершено.",
+      "Слідуюче засідання ради відбудеться в понеділок."
+     ],
+     "a": 4,
+     "e": "'Bir sonraki' anlamı Ukraycada наступний ile verilir; слідуючий Rusçadaki 'следующий' sözcüğünün aktarımıdır ve norm dışıdır. Diğer cümleler doğrudur: наступного тижня (genitifle zaman), щосереди (her çarşamba; 'по средам' aktarımı yerine), протягом + genitif ('на протязі' yerine), згідно з + instrumental.",
+     "l": 2
+    },
+    {
+     "q": "---- правил кожен учасник має зареєструватися заздалегідь.",
+     "o": [
+      "Згідно з",
+      "Завдяки",
+      "Слідуючи",
+      "Відповідно до",
+      "У відповідності"
+     ],
+     "a": 3,
+     "e": "Boşluktan sonraki правил genitif hâldedir; genitif isteyen kalıp відповідно до'dur ('kurallar uyarınca'). Згідно з instrumental ister (згідно з правилами), Завдяки datif ister ve 'sayesinde' anlamı verir. Слідуючи ve 'у відповідності' Rusça kaynaklı, norm dışı kullanımlardır. Edat sorularında önce boşluktan sonraki ismin hâline bakın.",
+     "l": 2
+    },
+    {
+     "q": "Нові цифрові технології ---- скороченню витрат на виробництво.",
+     "o": [
+      "спричиняють",
+      "сприяють",
+      "запобігають",
+      "залежать",
+      "впливають"
+     ],
+     "a": 1,
+     "e": "скороченню datif hâldedir; datif isteyen ve 'katkıda bulunmak, kolaylaştırmak' anlamı veren fiil сприяти'dır. запобігати de datif ister ama 'önlemek' anlamıyla cümlenin mantığını tersine çevirir. спричиняти akuzatif ister (спричиняти скорочення), залежати від + genitif, впливати на + akuzatif kullanılır. Hem anlam hem hâl yönetimi birlikte sınanıyor.",
+     "l": 2
+    },
+    {
+     "q": "Після трьох років спостережень науковці дійшли ----, що клімат регіону змінюється швидше, ніж очікувалося.",
+     "o": [
+      "висновку",
+      "наслідку",
+      "чиннику",
+      "припущенню",
+      "дослідженню"
+     ],
+     "a": 0,
+     "e": "'Sonuca varmak' Ukraycada дійти висновку kalıbıdır (висновок = sonuç, yargı). наслідок 'sonuç, etki' anlamındadır ama 'bir kanıya varmak' kalıbına girmez; чинник 'etken', припущення 'varsayım', дослідження 'araştırma' demektir. Akademik metinlerde висновок / наслідок ayrımı YDS kelime sorularının klasiğidir.",
+     "l": 2
+    },
+    {
+     "q": "Якби в мене було більше вільного часу, я ---- іспанську мову.",
+     "o": [
+      "вивчу",
+      "вивчаю",
+      "вивчив би",
+      "вивчатиму",
+      "вивчав"
+     ],
+     "a": 2,
+     "e": "Gerçek dışı şart Ukraycada якби + geçmiş zaman, ana cümlede geçmiş zaman + би ile kurulur: Якби я мав час, я вивчив би мову. Ana cümlede би olmadan geçmiş (вивчав), gelecek (вивчу, вивчатиму) ya da şimdiki zaman (вивчаю) kullanılamaz; yan cümledeki якби ile uyum bozulur.",
+     "l": 2
+    },
+    {
+     "q": "Батьки дуже хочуть, ---- їхні діти отримали добру освіту.",
+     "o": [
+      "що",
+      "якщо",
+      "ніби",
+      "бо",
+      "щоб"
+     ],
+     "a": 4,
+     "e": "İstek, amaç ve gereklilik bildiren yan cümleler щоб + geçmiş zaman biçimiyle kurulur: хочуть, щоб діти отримали. що bildirme bağlacıdır ve istek fiilinden sonra kullanılmaz; якщо 'eğer', ніби 'sanki', бо 'çünkü' anlamındadır. Türkçedeki '-mesini istemek' yapısı Ukraycada щоб ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "'Bu araştırmanın sonuçları uzmanlar tarafından tartışılıyor.' cümlesinin Ukraycadaki en doğru karşılığı hangisidir?",
+     "o": [
+      "Результати цього дослідження обговорили фахівців.",
+      "Результати цього дослідження обговорюються фахівцями.",
+      "Фахівці обговорять результати цього дослідження.",
+      "Результати цього дослідження обговорюються фахівцям.",
+      "Результатів цього дослідження не обговорюють фахівці."
+     ],
+     "a": 1,
+     "e": "Türkçedeki şimdiki zamanlı edilgen yapı -ся'lı fiil (обговорюються) ile verilir; eylemi yapan instrumental hâlde gelir: фахівцями. Birinci çeldiricide hem zaman hem hâl yanlıştır, ikincisi gelecek zamandır, üçüncüsünde eyleyen yanlışlıkla datiftedir (фахівцям), dördüncüsü cümleyi olumsuz yapar. Çeviri sorularında zaman, çatı ve olumluluk üçlüsünü kontrol edin.",
+     "l": 2
+    },
+    {
+     "q": "'Попри всі труднощі, команді вдалося завершити проєкт вчасно.' cümlesinin Türkçedeki en doğru karşılığı hangisidir?",
+     "o": [
+      "Zorluklar yüzünden ekip projeyi zamanında tamamlayamadı.",
+      "Tüm zorluklara rağmen ekip projeye zamanında başladı.",
+      "Ekip, projeyi zamanında tamamlamak için tüm zorlukları ortadan kaldırdı.",
+      "Tüm zorluklara rağmen ekip projeyi zamanında tamamlamayı başardı.",
+      "Zorluklar azaldığında ekip projeyi erkenden tamamlayabildi."
+     ],
+     "a": 3,
+     "e": "попри + akuzatif 'rağmen', комусь вдалося + mastar 'başarmak' (datifli kişisiz yapı), завершити 'tamamlamak', вчасно 'zamanında' demektir. Birinci şık попри'yi 'yüzünden' sanıp anlamı tersine çevirir; ikincisi завершити'yi 'başlamak' diye çevirir; üçüncüsü ekleme yapar; dördüncüsü zaman bağlacı ve 'erkenden' ile bilgiyi değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "Залежно ---- результатів опитування уряд ухвалить остаточне рішення.",
+     "o": [
+      "з",
+      "від",
+      "до",
+      "на",
+      "за"
+     ],
+     "a": 1,
+     "e": "залежно від + genitif sabit bir kalıptır ('…e bağlı olarak'); aynı yönetim залежати від fiilinde de vardır. з, до, на, за bu kalıpla kullanılmaz; до genitif aldığı için biçimce uygun görünse de anlam vermez. Akademik metinlerde залежно від, відповідно до, на відміну від gibi edat grupları ezberlenmelidir.",
+     "l": 3
+    },
+    {
+     "q": "'Нові дані суперечать попереднім висновкам дослідників.' cümlesindeki 'суперечать' sözcüğüne anlamca en yakın ifade hangisidir?",
+     "o": [
+      "підтверджують",
+      "доповнюють",
+      "передують",
+      "наслідують",
+      "не узгоджуються з"
+     ],
+     "a": 4,
+     "e": "суперечити (+ datif) 'çelişmek, ters düşmek' demektir; en yakın karşılık не узгоджуватися з 'uyuşmamak'tır. підтверджувати 'doğrulamak' zıt anlamlıdır, доповнювати 'tamamlamak', передувати 'önce gelmek', наслідувати 'taklit etmek' anlamındadır. Eş anlam sorularında önce sözcüğün olumlu mu olumsuz mu yön verdiğini belirleyin.",
+     "l": 3
+    },
+    {
+     "q": "Будь ласка, не ---- вікно: у кімнаті дуже душно.",
+     "o": [
+      "зачиняйте",
+      "зачиніть",
+      "зачинить",
+      "зачинили",
+      "зачинятиме"
+     ],
+     "a": 0,
+     "e": "Olumsuz emirde (yasaklama, rica) Ukrayca kural olarak bitmemiş görünüşü kullanır: не зачиняйте, не відчиняйте, не запізнюйтеся. Bitmiş görünüşlü olumsuz emir (не зачиніть) ancak 'sakın yanlışlıkla yapmayın' türü uyarılarda ve sınırlı bağlamda görülür; burada doğal değildir. зачинить, зачинили, зачинятиме çekimli biçimlerdir, emir değildir.",
+     "l": 3
+    },
+    {
+     "q": "Документ, ---- директором учора ввечері, надіслали всім відділам.",
+     "o": [
+      "підписуючи",
+      "підписавши",
+      "підписуючий",
+      "підписаний",
+      "підписано"
+     ],
+     "a": 3,
+     "e": "Virgüller arasındaki grup документ ismini niteleyen bir sıfat-fiil grubudur ve eyleyen instrumental hâldedir (директором); bu nedenle edilgen geçmiş sıfat-fiil gerekir: підписаний. підписуючи ve підписавши zarf-fiildir, ismi nitelemez; підписуючий etken sıfat-fiildir ve norm dışı sayılır; підписано kişisiz yüklem biçimidir, sıfat görevi görmez.",
+     "l": 3
+    },
+    {
+     "q": "Hangi cümlede Rusça etkisiyle yapılmış bir hata vardır?",
+     "o": [
+      "Він є головою комісії вже третій рік.",
+      "Вона працює головою комісії вже третій рік.",
+      "Він являється головою комісії вже третій рік.",
+      "Його обрали головою комісії вже втретє.",
+      "Він став головою комісії минулого року."
+     ],
+     "a": 2,
+     "e": "Ukrayca normda 'olmak' bağlacı olarak являтися kullanılmaz; bu, Rusçadaki 'является' kalıbının aktarımıdır. Doğrusu є + instrumental (є головою) ya da yalnızca tire ile isim cümlesidir. Diğer cümlelerde працювати, обрати, стати fiilleri doğru biçimde instrumental hâlle kullanılmıştır.",
+     "l": 3
+    },
+    {
+     "q": "Більшість експертів вважає нову гіпотезу достатньо ----.",
+     "o": [
+      "обґрунтована",
+      "обґрунтованої",
+      "обґрунтованою",
+      "обґрунтованій",
+      "обґрунтованих"
+     ],
+     "a": 2,
+     "e": "вважати кого/що + yüklem ismi kalıbında ikinci öğe instrumental hâle girer: вважати гіпотезу обґрунтованою, вважати його фахівцем. Yalın (обґрунтована), genitif (обґрунтованої), lokatif/datif (обґрунтованій) ve çoğul genitif (обґрунтованих) biçimleri bu yönetime uymaz. Benzer fiiller: називати, визнавати, обирати + instrumental.",
+     "l": 3
+    },
+    {
+     "q": "Хоча уряд виділив значні кошти на реформу освіти, ----.",
+     "o": [
+      "її результати поки що залишаються скромними",
+      "тому вчителі отримали вищі зарплати",
+      "адже освіта є пріоритетом держави",
+      "і саме це забезпечило її успіх",
+      "оскільки бюджет на неї було збільшено"
+     ],
+     "a": 0,
+     "e": "хоча 'her ne kadar … -se de' bağlacı karşıtlık kurar: para ayrılmasına rağmen beklenen sonuç gelmemiştir. Bu nedenle 'sonuçları şimdilik mütevazı' devamı mantıklıdır. тому ve і саме це sebep-sonuç kurar, адже ve оскільки gerekçe bildirir; bunlar хоча ile başlayan cümleyi karşıtlık olmadan tamamlamaya çalışır ve mantığı bozar.",
+     "l": 3
+    },
+    {
+     "q": "Унаслідок тривалої посухи врожай зерна в регіоні ---- майже на третину.",
+     "o": [
+      "посилився",
+      "зосередився",
+      "поширився",
+      "здійснився",
+      "скоротився"
+     ],
+     "a": 4,
+     "e": "Унаслідок 'sonucunda' ve посуха 'kuraklık' bağlamı ürünün azaldığını gösterir; на третину 'üçte bir oranında' ölçü bildirir. скоротитися 'azalmak, kısalmak' doğru seçenektir. посилитися 'güçlenmek', зосередитися 'odaklanmak', поширитися 'yayılmak', здійснитися 'gerçekleşmek' anlamındadır ve hasat miktarıyla mantıklı bir bağ kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "Будь ласка, зверніть ---- на дані в цій таблиці.",
+     "o": [
+      "погляд",
+      "думку",
+      "участь",
+      "увагу",
+      "мету"
+     ],
+     "a": 3,
+     "e": "'Dikkat etmek, dikkati çekmek' Ukraycada звертати/звернути увагу на + akuzatif kalıbıyla söylenir. погляд 'bakış', думка 'düşünce', участь 'katılım', мета 'amaç' demektir; hiçbiri звернути ile bu kalıbı oluşturmaz. Kalıp fiil–isim birliktelikleri (колокації) YDS kelime sorularının çekirdeğidir.",
+     "l": 1
+    },
+    {
+     "q": "Наступного року ми ---- в новому офісі в центрі міста.",
+     "o": [
+      "працюватиму",
+      "працюватимемо",
+      "працювали",
+      "попрацювала",
+      "працюватиме"
+     ],
+     "a": 1,
+     "e": "Наступного року gelecek zaman ister ve özne ми'dir. Ukraycanın sentetik gelecek zamanı mastar + -му/-меш/-ме/-мемо/-мете/-муть ekleriyle kurulur: працюватимемо (= будемо працювати). працюватиму 'ben', працюватиме 'o' kişisine aittir; працювали ve попрацювала geçmiş zamandır.",
+     "l": 1
+    },
+    {
+     "q": "Надсилаємо вам відповідь ---- вашого запиту від п’ятого березня.",
+     "o": [
+      "щодо",
+      "завдяки",
+      "через",
+      "по",
+      "під час"
+     ],
+     "a": 0,
+     "e": "Resmî yazışmada 'ile ilgili olarak' anlamı щодо + genitif ile verilir: щодо вашого запиту. завдяки datif ister ve 'sayesinde', через akuzatif ile 'yüzünden' anlamı verir; 'по вашому запиту' Rusça kaynaklıdır (doğrusu на ваш запит); під час 'sırasında' demektir. Kurumsal metin sorularında щодо, стосовно, згідно з sık çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Уряд має терміново ---- заходів, щоб зменшити забруднення повітря.",
+     "o": [
+      "взяти",
+      "прийняти",
+      "вжити",
+      "зробити",
+      "поставити"
+     ],
+     "a": 2,
+     "e": "'Önlem almak' Ukraycada вжити/вживати заходів kalıbıyla söylenir (захід = önlem, etkinlik; nesne genitiftedir). 'прийняти заходи' Rusçadaki 'принять меры' kalıbının aktarımıdır ve norm dışıdır. взяти, зробити, поставити bu isimle kalıp oluşturmaz. Türkçedeki 'almak' fiilini birebir çevirmek de yanlış seçeneğe götürür.",
+     "l": 2
+    },
+    {
+     "q": "Hangi cümlede sayı ile isim arasındaki uyum doğrudur?",
+     "o": [
+      "У групі навчається двадцять два студентів.",
+      "У групі навчається п’ять студенти.",
+      "У групі навчається два студента.",
+      "У групі навчається двадцять п’ять студента.",
+      "У групі навчається двадцять два студенти."
+     ],
+     "a": 4,
+     "e": "Bileşik sayılarda isim biçimini SON sözcük belirler: двадцять два → два kuralı (çoğul yalın) → студенти; двадцять п’ять → п’ять kuralı (çoğul genitif) → студентів. п’ять студенти, два студента (Rusça kalıp) ve двадцять п’ять студента yanlıştır. Sayı-isim uyumu YDS dil bilgisi bölümünde yüksek getirili bir konudur.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyuk_chytannia",
+   "title": "YDS Ukraynaca: cloze, cümle tamamlama, paragraf ve okuma",
+   "minutes": 10,
+   "summary": [
+    [
+     "Okuma ağırlıklı sınav",
+     "YDS'nin büyük bölümü metin üzerinden sorulur: cloze testleri, cümle tamamlama, çeviri, okuma parçaları, diyalog, anlamca en yakın cümle, paragraf tamamlama ve anlamı bozan cümle. Puanı belirleyen, akademik Ukraycayı hızlı ve doğru okuyabilmektir."
+    ],
+    [
+     "Cloze testi",
+     "Kısa bir akademik metinde numaralı boşluklar bulunur; her boşluk kelime, bağlayıcı, edat-hâl veya fiil biçimi sınar. Önce metni boşlukları atlayarak okuyun, sonra her boşluğun sağına ve soluna bakarak hem anlamı hem dil bilgisini kontrol edin."
+    ],
+    [
+     "Bağlayıcılar",
+     "Karşıtlık: проте, однак, але, натомість, тоді як, хоча; sebep: тому що, оскільки, адже, бо; sonuç: тому, отже, відтак; ekleme: крім того, до того ж, ба більше; örnek: наприклад, зокрема; açıklama: тобто, а саме."
+    ],
+    [
+     "Cümle tamamlama",
+     "Bağlaç ana cümlenin mantığını belirler: якщо + gelecek → gelecek, якби → би, хоча → karşıtlık, оскільки → sonuç. Önce zaman ve kip uyumunu, sonra anlam ilişkisini, en son özne tutarlılığını kontrol edin."
+    ],
+    [
+     "Paragraf tamamlama ve anlamı bozan cümle",
+     "Boşluktan önceki ve sonraki cümleler; zamirler (це, такий, цей), bağlayıcılar ve anahtar sözcük tekrarları bağı gösterir. Anlamı bozan cümle çoğu zaman 'aynı genel konuda ama ana fikirden sapmış' cümledir."
+    ],
+    [
+     "Anlamca en yakın cümle",
+     "Kim, ne yaptı, hangi yönde, ne kadar kesin? sorularını iki cümlede karşılaştırın. навряд чи, не лише … а й, чим … тим gibi yapılar ve kesinlik dereceleri (обов’язково, можливо) en sık tuzaktır."
+    ],
+    [
+     "Okuma parçası",
+     "Ana fikir, ayrıntı, çıkarım, sözcük anlamı, yazarın amacı/tutumu ve başlık soruları gelir. Önce soruları okuyun, sonra metinde ilgili cümleyi bulun; doğru şık genellikle metindeki ifadenin eş anlamlı yeniden yazımıdır."
+    ],
+    [
+     "Diyalog",
+     "Boşluktan sonraki replik belirleyicidir: yanıt veriyorsa boşluk soru, öneriyi reddediyorsa boşluk gerekçe olmalıdır. Nezaket kalıpları (на жаль, будь ласка, звичайно) tona ipucu verir."
+    ],
+    [
+     "Zaman yönetimi",
+     "Kelime ve dil bilgisi sorularına hızlı geçip okuma parçalarına zaman ayırın; emin olmadığınız soruyu işaretleyip dönün. Yanlış cevaplar doğruyu götürmediği için boş bırakmamak avantajlıdır."
+    ]
+   ],
+   "mustKnow": [
+    "Cloze'da boşluğun sağındaki yapı (що, від, до, з + hâl) seçeneği çoğu zaman tek başına eler.",
+    "тоді як / натомість = karşılaştırmalı karşıtlık; хоча = 'her ne kadar … se de'.",
+    "оскільки, адже, бо = sebep; отже, тому, відтак = sonuç.",
+    "якщо + gelecek zaman → ana cümle gelecek; якби → ana cümlede би.",
+    "не лише …, а й = як …, так і (iki öğe aynı yönde).",
+    "чим …, тим = orantı; neden-sonuç yönünü tersine çeviren şıklara dikkat.",
+    "навряд чи = малоймовірно (kuşkulu olumsuz beklenti).",
+    "Okuma sorularında doğru şık metindeki bilginin eş anlamlı yeniden ifadesidir; birebir kelime tekrarı tuzak olabilir.",
+    "'Hepsi, asla, her zaman, tamamen' gibi aşırı genelleme içeren şıklar çoğunlukla yanlıştır.",
+    "Anlamı bozan cümle aynı genel konuda olabilir; ana fikre ve zamir bağına hizmet etmiyorsa dışarıdadır."
+   ],
+   "haps": [
+    {
+     "f": "тоді як ne anlam verir?",
+     "b": "'oysa, -ken' — iki durumu karşılaştıran karşıtlık bağlacı",
+     "hot": true
+    },
+    {
+     "f": "навряд чи + gelecek zaman?",
+     "b": "'pek olası değil': Навряд чи він прийде = Малоймовірно, що він прийде",
+     "hot": true
+    },
+    {
+     "f": "Cloze'da ilk adım?",
+     "b": "Metni boşlukları atlayarak oku, konu ve yönü belirle; sonra boşluğun sağ-sol yapısına bak"
+    },
+    {
+     "f": "не лише …, а й ile eş anlamlı yapı?",
+     "b": "як …, так і (ikisi de)"
+    },
+    {
+     "f": "Anlamı bozan cümleyi nasıl bulursun?",
+     "b": "Zamir ve bağlayıcı zincirini izle; ana fikre hizmet etmeyen, bağı koparan cümle dışarıda"
+    },
+    {
+     "f": "Okuma parçasında başlık sorusu?",
+     "b": "Hem konuyu hem parçanın vardığı yargıyı kapsayan, ayrıntıya sıkışmayan seçenek"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Міські парки давно перестали бути лише місцем відпочинку. Сучасні дослідження (1) ----, що зелені зони знижують температуру повітря влітку та зменшують рівень шуму. (2) ----, дерева поглинають частину шкідливих викидів від автомобілів. Проте не всі міста мають однакові можливості: у старих районах вільної землі (3) ---- дуже мало. Тому архітектори дедалі частіше (4) ---- зелені дахи та вертикальні сади. Такі рішення не (5) ---- великих площ, але суттєво покращують якість життя мешканців.\n\nParçadaki (1) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "свідчать",
+      "залежать",
+      "сприяють",
+      "вимагають",
+      "виникають"
+     ],
+     "a": 0,
+     "e": "Boşluktan sonra що ile başlayan bir bildirme cümlesi gelir; 'araştırmalar … olduğunu gösteriyor' anlamı свідчити, що kalıbıyla verilir. залежати від, сприяти + datif ister ve що-cümlesi almaz; вимагати 'talep etmek' anlamıyla bulguyu aktarmaz; виникати 'ortaya çıkmak' geçişsizdir. Cloze'da boşluğun sağındaki yapıya (що, від, до…) bakmak hızlı eleme sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Міські парки давно перестали бути лише місцем відпочинку. Сучасні дослідження (1) ----, що зелені зони знижують температуру повітря влітку та зменшують рівень шуму. (2) ----, дерева поглинають частину шкідливих викидів від автомобілів. Проте не всі міста мають однакові можливості: у старих районах вільної землі (3) ---- дуже мало. Тому архітектори дедалі частіше (4) ---- зелені дахи та вертикальні сади. Такі рішення не (5) ---- великих площ, але суттєво покращують якість життя мешканців.\n\nParçadaki (2) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Натомість",
+      "Отже",
+      "Крім того",
+      "Інакше",
+      "Попри це"
+     ],
+     "a": 2,
+     "e": "Önceki cümle yeşil alanların iki yararını sayar; bu cümle üçüncü bir yarar ekler. Ekleme bildiren bağlayıcı крім того'dur ('ayrıca'). натомість 'buna karşılık' karşıtlık, отже 'dolayısıyla' sonuç, інакше 'aksi takdirde' koşul, попри це 'buna rağmen' beklenmedik karşıtlık kurar; hiçbiri iki olumlu bilgi arasındaki ilişkiye uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Міські парки давно перестали бути лише місцем відпочинку. Сучасні дослідження (1) ----, що зелені зони знижують температуру повітря влітку та зменшують рівень шуму. (2) ----, дерева поглинають частину шкідливих викидів від автомобілів. Проте не всі міста мають однакові можливості: у старих районах вільної землі (3) ---- дуже мало. Тому архітектори дедалі частіше (4) ---- зелені дахи та вертикальні сади. Такі рішення не (5) ---- великих площ, але суттєво покращують якість життя мешканців.\n\nParçadaki (3) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "залишаючи",
+      "залишені",
+      "залишили",
+      "залишатимуть",
+      "залишається"
+     ],
+     "a": 4,
+     "e": "вільної землі genitif hâldedir ve мало ile birlikte kişisiz bir yapı kurar; yüklem tekil 3. kişi olmalıdır: вільної землі залишається мало ('az boş arazi kalıyor'). залишаючи zarf-fiil, залишені sıfat-fiil, залишили ve залишатимуть çoğul etken fiillerdir ve özne olmadığı için yapıya oturmaz. Miktar sözcükleri (мало, багато, кілька) tekil yüklemle kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Міські парки давно перестали бути лише місцем відпочинку. Сучасні дослідження (1) ----, що зелені зони знижують температуру повітря влітку та зменшують рівень шуму. (2) ----, дерева поглинають частину шкідливих викидів від автомобілів. Проте не всі міста мають однакові можливості: у старих районах вільної землі (3) ---- дуже мало. Тому архітектори дедалі частіше (4) ---- зелені дахи та вертикальні сади. Такі рішення не (5) ---- великих площ, але суттєво покращують якість життя мешканців.\n\nParçadaki (4) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "використано",
+      "використовують",
+      "використавши",
+      "використовуючий",
+      "використаний"
+     ],
+     "a": 1,
+     "e": "Özne архітектори (çoğul) ve zarf дедалі частіше ('giderek daha sık') tekrarlanan bir eylemi gösterir; bu nedenle çekimli, şimdiki zaman, çoğul bir yüklem gerekir: використовують. використано kişisiz edilgendir ve özneyle kullanılmaz; використавши zarf-fiil, використовуючий ve використаний sıfat-fiildir; hiçbiri yüklem olamaz.",
+     "l": 1
+    },
+    {
+     "q": "Міські парки давно перестали бути лише місцем відпочинку. Сучасні дослідження (1) ----, що зелені зони знижують температуру повітря влітку та зменшують рівень шуму. (2) ----, дерева поглинають частину шкідливих викидів від автомобілів. Проте не всі міста мають однакові можливості: у старих районах вільної землі (3) ---- дуже мало. Тому архітектори дедалі частіше (4) ---- зелені дахи та вертикальні сади. Такі рішення не (5) ---- великих площ, але суттєво покращують якість життя мешканців.\n\nParçadaki (5) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "займаються",
+      "відрізняються",
+      "потребуючи",
+      "потребують",
+      "потребує"
+     ],
+     "a": 3,
+     "e": "Öznenin такі рішення (çoğul) olduğu ve не + genitif (великих площ) yapısı birlikte düşünülür: потребувати 'gerektirmek' olumsuzda genitif nesne alabilir. потребує tekil olduğu için özneyle uyuşmaz, потребуючи zarf-fiildir. займатися ve відрізнятися instrumental/від ister ve 'büyük alan gerektirmez' anlamını vermez. Bu boşluk anlam, uyum ve hâl yönetimini birlikte sınar.",
+     "l": 3
+    },
+    {
+     "q": "Дистанційна робота, яка (1) ---- поширилася під час пандемії, сьогодні стала звичною для багатьох компаній. Працівники цінують гнучкий графік, (2) ---- керівники часто скаржаться на складність контролю. Деякі фірми обрали змішану модель, (3) ---- якою співробітники два-три дні на тиждень працюють в офісі. Експерти (4) ----, що саме такий формат найкраще поєднує переваги обох підходів.\n\nParçadaki (1) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "навряд чи",
+      "особливо",
+      "замість",
+      "поки що",
+      "ніколи"
+     ],
+     "a": 1,
+     "e": "Cümle uzaktan çalışmanın salgın döneminde 'özellikle' yaygınlaştığını söyler: особливо поширилася. навряд чи 'pek sanmam' kuşku bildirir ve olgusal bir geçmiş zamanla çelişir; замість bir edattır, zarf değildir; поки що 'şimdilik' geçmişteki bir olayla uyuşmaz; ніколи olumsuz anlam ister ve cümleyi bozar.",
+     "l": 2
+    },
+    {
+     "q": "Дистанційна робота, яка (1) ---- поширилася під час пандемії, сьогодні стала звичною для багатьох компаній. Працівники цінують гнучкий графік, (2) ---- керівники часто скаржаться на складність контролю. Деякі фірми обрали змішану модель, (3) ---- якою співробітники два-три дні на тиждень працюють в офісі. Експерти (4) ----, що саме такий формат найкраще поєднує переваги обох підходів.\n\nParçadaki (2) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "тому що",
+      "щоб",
+      "якщо",
+      "отже",
+      "тоді як"
+     ],
+     "a": 4,
+     "e": "Çalışanların esnek saatten memnun olması ile yöneticilerin denetim zorluğundan yakınması karşılaştırılır; iki tarafı karşılaştıran bağlaç тоді як 'oysa, -ken'dir. тому що sebep, щоб amaç, якщо koşul, отже sonuç bildirir. Karşıtlık bağlaçları (тоді як, натомість, проте, але) cloze sorularında en sık sınanan gruptur.",
+     "l": 1
+    },
+    {
+     "q": "Дистанційна робота, яка (1) ---- поширилася під час пандемії, сьогодні стала звичною для багатьох компаній. Працівники цінують гнучкий графік, (2) ---- керівники часто скаржаться на складність контролю. Деякі фірми обрали змішану модель, (3) ---- якою співробітники два-три дні на тиждень працюють в офісі. Експерти (4) ----, що саме такий формат найкраще поєднує переваги обох підходів.\n\nParçadaki (3) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "згідно з",
+      "завдяки",
+      "відповідно до",
+      "щодо",
+      "через"
+     ],
+     "a": 0,
+     "e": "Boşluktan sonra ilgi zamiri якою instrumental hâldedir; instrumental isteyen edat grubu згідно з'dur ('…e göre, uyarınca'). відповідно до anlamca uygun olsa da genitif ister (відповідно до якої); завдяки datif (завдяки якій), щодо genitif, через akuzatif ister. Burada anlam kadar zamirin hâli de belirleyicidir.",
+     "l": 3
+    },
+    {
+     "q": "Дистанційна робота, яка (1) ---- поширилася під час пандемії, сьогодні стала звичною для багатьох компаній. Працівники цінують гнучкий графік, (2) ---- керівники часто скаржаться на складність контролю. Деякі фірми обрали змішану модель, (3) ---- якою співробітники два-три дні на тиждень працюють в офісі. Експерти (4) ----, що саме такий формат найкраще поєднує переваги обох підходів.\n\nParçadaki (4) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "вважаючи",
+      "вважається",
+      "вважаний",
+      "вважають",
+      "вважатиметься"
+     ],
+     "a": 3,
+     "e": "Özne експерти çoğuldur ve ardından що ile görüş bildiren bir yan cümle gelir; gereken çekimli çoğul fiil вважають'tır. вважається ve вважатиметься tekil ve dönüşlü/edilgendir, özneyle uyuşmaz; вважаючи zarf-fiil, вважаний sıfat-fiildir. Yüklem eksik olan boşluklarda önce özne-yüklem uyumunu kontrol edin.",
+     "l": 2
+    },
+    {
+     "q": "Оскільки потяг запізнився майже на дві години, ----.",
+     "o": [
+      "ми прибули раніше, ніж планували",
+      "квитки на нього були дуже дешевими",
+      "ми не встигли на відкриття конференції",
+      "хоча ми встигли на конференцію",
+      "ми завжди подорожуємо літаком"
+     ],
+     "a": 2,
+     "e": "оскільки 'çünkü, -dığı için' sebep bildirir; trenin gecikmesinin mantıklı sonucu konferansın açılışına yetişememektir. Erken varmak sonuçla çelişir; biletlerin ucuzluğu ve uçakla seyahat alışkanlığı ilgisizdir; хоча ile başlayan şık ana cümle değil ikinci bir yan cümledir ve yapıyı tamamlamaz.",
+     "l": 1
+    },
+    {
+     "q": "Якщо країни не скоротять викиди вуглекислого газу, ----.",
+     "o": [
+      "клімат стабілізувався б ще минулого століття",
+      "температура на планеті вже знизилася",
+      "глобальне потепління лише прискориться",
+      "то викиди залишилися б низькими",
+      "екологи схвалили б таке рішення"
+     ],
+     "a": 2,
+     "e": "якщо + gelecek zaman (не скоротять) gerçek bir koşul kurar; ana cümle de gelecek zamanda ve anlamca koşulun sonucu olmalıdır: ısınma hızlanacaktır. би'li şıklar gerçek dışı şart içindir ve zaman uyumunu bozar; вже знизилася geçmişte tamamlanmış bir olgudur ve mantıkça çelişir. Cümle tamamlama sorularında bağlaç–zaman uyumu ilk elemedir.",
+     "l": 2
+    },
+    {
+     "q": "----, кількість читачів паперових газет постійно зменшується.",
+     "o": [
+      "Відтоді як з’явилися онлайн-видання",
+      "Завдяки тому що газети подешевшали",
+      "Хоча люди читають дедалі більше газет",
+      "Щоб газети стали популярнішими",
+      "Якби газети були безкоштовними"
+     ],
+     "a": 0,
+     "e": "Ana cümle sürekli bir azalmayı anlatır; bunu başlatan zaman noktası відтоді як 'ortaya çıktığından beri' ile verilir. Ucuzlama azalmayı açıklamaz; хоча'lı şık ana cümleyle çelişir (daha çok okuyorlarsa azalma olmaz); щоб amaç, якби gerçek dışı koşul bildirir ve olgusal şimdiki zamanla uyuşmaz.",
+     "l": 2
+    },
+    {
+     "q": "Дослідники наголошують, що висновки експерименту слід сприймати обережно, ----.",
+     "o": [
+      "оскільки результати повністю підтвердили гіпотезу",
+      "тому що їх уже визнали всі фахівці",
+      "бо жоден учасник не сумнівався в них",
+      "хоча експеримент тривав лише тиждень",
+      "адже вибірка учасників була надто малою"
+     ],
+     "a": 4,
+     "e": "Ana cümle 'sonuçlar ihtiyatla karşılanmalı' der; bunun gerekçesi bir zayıflık olmalıdır: örneklem çok küçüktü. Hipotezin tamamen doğrulanması ya da sonuçların genel kabul görmesi ihtiyatı değil güveni destekler; katılımcıların kuşku duymaması bilimsel ölçüt değildir; хоча karşıtlık kurar ama 'yalnızca bir hafta sürdü' zaten bir zayıflıktır, karşıtlık mantığı bozulur.",
+     "l": 3
+    },
+    {
+     "q": "На відміну від своїх попередників, ----.",
+     "o": [
+      "попередники завжди радилися з колективом",
+      "колектив підтримав старого директора",
+      "усі директори поводилися однаково",
+      "новий директор ухвалює рішення лише після консультацій із колективом",
+      "новий директор, як і раніше, діє одноосібно"
+     ],
+     "a": 3,
+     "e": "на відміну від 'farklı olarak' ile başlayan katmanın öznesi ana cümlenin öznesiyle aynı kişi olmalı ve ondan farklı bir davranış anlatmalıdır. Doğru şık yeni müdürü ve onun farklı davranışını verir. Öncülleri özne yapan şık mantıksal özneyi kaydırır; як і раніше ('eskisi gibi') karşıtlıkla çelişir; 'hepsi aynı davrandı' farkı ortadan kaldırır.",
+     "l": 3
+    },
+    {
+     "q": "Я вивчаю українську мову, ----.",
+     "o": [
+      "тому що вчора",
+      "щоб читати сучасну літературу в оригіналі",
+      "якби я мав більше часу",
+      "що вона дуже складна",
+      "незважаючи на"
+     ],
+     "a": 1,
+     "e": "Amaç bildiren щоб + mastar yapısı ('… okuyabilmek için') eksiksiz ve anlamlı bir tamamlama sağlar. тому що вчора ve незважаючи на yarım kalır; якби gerçek dışı koşuldur ve şimdiki zamanlı olgusal ana cümleyle uyumsuzdur; що-cümlesi вивчати fiiline bağlanamaz.",
+     "l": 1
+    },
+    {
+     "q": "'Навряд чи ця реформа дасть швидкі результати.' cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Малоймовірно, що реформа швидко принесе результати.",
+      "Реформа обов’язково дасть швидкі результати.",
+      "Реформа вже дала швидкі результати.",
+      "Без реформи результати будуть швидкими.",
+      "Результати реформи з’являться не раніше, ніж через рік."
+     ],
+     "a": 0,
+     "e": "навряд чи 'pek olası değil' kuşkulu bir olumsuz beklenti bildirir; en yakın karşılığı малоймовірно, що'dur. обов’язково kesinlik bildirerek anlamı tersine çevirir; вже дала tamamlanmış olgu yapar; 'reform olmadan' koşulu yeni bilgi ekler; 'bir yıldan önce değil' ise metinde olmayan bir süre ekler.",
+     "l": 2
+    },
+    {
+     "q": "'Не лише студенти, а й викладачі висловили незгоду з новими правилами.' cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Лише викладачі погодилися з новими правилами.",
+      "Студенти, на відміну від викладачів, підтримали правила.",
+      "Нові правила не сподобалися як студентам, так і викладачам.",
+      "Викладачі запровадили нові правила всупереч студентам.",
+      "Студенти висловили незгоду, а викладачі промовчали."
+     ],
+     "a": 2,
+     "e": "не лише …, а й 'yalnızca … değil, … de' iki grubu aynı tutumda birleştirir; як …, так і aynı ilişkiyi verir. Diğer şıklar gruplardan birini ayırır (лише, на відміну від, а … промовчали) ya da metinde olmayan bir eylem (запровадили) ekler. Anlam eşdeğerliği sorularında 'kim, ne yaptı, hangi yönde' üçlüsünü karşılaştırın.",
+     "l": 3
+    },
+    {
+     "q": "'Чим довше триває переговорний процес, тим менше в сторін довіри одна до одної.' cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Довіра сторін зростає з кожним раундом переговорів.",
+      "Переговори тривають довго через брак довіри.",
+      "Сторони довіряють одна одній, тому переговори короткі.",
+      "Переговори завершилися, щойно сторони почали довіряти одна одній.",
+      "Затягування переговорів послаблює взаємну довіру сторін."
+     ],
+     "a": 4,
+     "e": "чим …, тим 'ne kadar … o kadar' orantılı bir ilişki kurar: süre uzadıkça güven azalır. Doğru şık bunu isimleştirerek verir. Birinci şık yönü tersine çevirir; ikinci şık neden-sonucu ters kurar (güvensizlik yüzünden uzun sürüyor); son iki şık metinde olmayan olgular ekler. Neden-sonuç yönü bu tür soruların klasik tuzağıdır.",
+     "l": 3
+    },
+    {
+     "q": "Українська мова має сім відмінків, серед яких є кличний. ----. Наприклад, звертаючись до Олени, кажуть «Олено!», а до Петра — «Петре!».",
+     "o": [
+      "Кличний відмінок зник з української мови ще в середньовіччі",
+      "Його вживають, коли безпосередньо звертаються до особи",
+      "Цей відмінок уживають лише в наукових текстах",
+      "Іменники жіночого роду взагалі не змінюються за відмінками",
+      "Тому в листах звертання ніколи не використовують"
+     ],
+     "a": 1,
+     "e": "Boşluktan sonraki cümle наприклад ile seslenme örnekleri verir; demek ki boşlukta seslenme hâlinin işlevi tanımlanmalıdır. 'Ortadan kalktı' örneklerle çelişir; 'yalnızca bilimsel metinlerde' ve 'mektuplarda asla' yanlıştır; dişil isimlerin çekilmediği iddiası Олено örneğiyle çürür. Paragraf tamamlamada boşluktan sonraki cümle en güçlü ipucudur.",
+     "l": 1
+    },
+    {
+     "q": "Сон відіграє ключову роль у засвоєнні нової інформації. Під час глибокого сну мозок упорядковує враження, отримані протягом дня. ----. Саме тому студентам, які не досипають перед іспитом, часто важче відтворити вивчений матеріал.",
+     "o": [
+      "Однак тривалість сну не впливає на пам’ять",
+      "Більшість студентів віддає перевагу вечірнім заняттям",
+      "Тому краще вчитися вночі, ніж спати",
+      "Завдяки цьому важливі спогади закріплюються в довготривалій пам’яті",
+      "Деякі тварини сплять лише кілька годин на добу"
+     ],
+     "a": 3,
+     "e": "Boşluk, beynin bilgiyi düzenlemesi ile uykusuz öğrencilerin zorlanması arasında köprü kurmalıdır: düzenleme sayesinde anılar kalıcı belleğe yerleşir; саме тому da bu bilgiye dayanır. 'Uyku belleği etkilemez' akışla çelişir; akşam dersleri ve hayvanların uykusu konudan sapar; 'gece çalışmak daha iyi' paragrafın sonucuna terstir.",
+     "l": 3
+    },
+    {
+     "q": "(I) Бджоли відіграють надзвичайно важливу роль у запиленні рослин. (II) Без них значна частина сільськогосподарських культур давала б набагато менший урожай. (III) Останніми десятиліттями кількість бджолиних колоній у багатьох країнах зменшується. (IV) Мед здавна використовували в народній медицині як засіб від застуди. (V) Учені пов’язують це скорочення з пестицидами, хворобами та втратою природних середовищ.\n\nParçada anlam akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragrafın konusu arıların tozlaşmadaki rolü ve arı kolonilerindeki azalmadır. (IV) balın halk hekimliğinde kullanımına geçer ve konudan sapar; üstelik (V)'teki це скорочення ifadesi doğrudan (III)'teki azalmaya gönderme yapar, yani (IV) bu bağı keser. I–III ve V birbirine zamir ve anlamla bağlıdır.",
+     "l": 2
+    },
+    {
+     "q": "(I) Багато музеїв сьогодні оцифровують свої колекції. (II) Один із перших публічних музеїв Європи відкрився ще наприкінці XVII століття. (III) Оцифрування дає змогу людям з різних куточків світу переглядати експонати онлайн. (IV) Крім того, цифрові копії допомагають зберегти інформацію про крихкі предмети. (V) Водночас фахівці попереджають, що віртуальний огляд не може повністю замінити живого контакту з мистецтвом.\n\nParçada anlam akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Paragraf müze koleksiyonlarının dijitalleştirilmesini, yararlarını (III, IV) ve sınırını (V) anlatır. (II) müzecilik tarihine dair bir bilgi verir; konu müzeler olduğu için ilgili görünür ama dijitalleştirme akışını keser. Bu tür sorularda 'aynı genel konu' tuzağına düşmeyin: cümle paragrafın ana fikrine hizmet etmelidir.",
+     "l": 3
+    },
+    {
+     "q": "— Ти вже бачив новий розклад занять?\n— ----\n— Його повісили біля деканату ще зранку.",
+     "o": [
+      "Так, я вже закінчив університет.",
+      "Ні, а де його можна подивитися?",
+      "Дякую, я не голодний.",
+      "Звичайно, я завжди ходжу пішки.",
+      "Ні, я не люблю читати книжки."
+     ],
+     "a": 1,
+     "e": "Üçüncü replik programın nerede asılı olduğunu söyler; demek ki boşluktaki replik bir yer sorusu içermelidir: 'Hayır, nereden bakabilirim?'. Diğer şıklar soruya ilgisiz yanıtlar verir ve son repliği anlamsız bırakır. Diyalog tamamlamada boşluktan sonraki replik, boşluğun ne tür bir soru ya da tepki olduğunu gösterir.",
+     "l": 1
+    },
+    {
+     "q": "— Пропоную перенести нараду на четвер.\n— ----\n— Добре, тоді спробуємо в п’ятницю зранку.",
+     "o": [
+      "Чудово, четвер мені цілком підходить.",
+      "Нарада вже відбулася в понеділок.",
+      "Я ніколи не беру участі в нарадах.",
+      "Вашу пропозицію ми отримали в п’ятницю.",
+      "На жаль, у четвер я цілий день на виїзді."
+     ],
+     "a": 4,
+     "e": "Son replik başka bir gün önerir (тоді спробуємо в п’ятницю); bu, perşembenin uygun olmadığını gösterir. 'Perşembe çok uygun' son repliği gereksiz kılar; toplantının yapılmış olması ya da hiç katılmama yeni gün önerisiyle çelişir; önerinin cuma alındığı bilgisi ilgisizdir. Neden ve sonuç repliklerini birlikte okuyun.",
+     "l": 2
+    },
+    {
+     "q": "Тривалий час вважалося, що двомовне виховання може сповільнювати мовний розвиток дитини. Батькам радили обирати одну мову, щоб «не плутати» малюка. Однак дослідження останніх десятиліть змальовують складнішу картину. Двомовні діти справді іноді мають дещо менший словниковий запас у кожній окремій мові, проте загальна кількість відомих їм слів у двох мовах разом не поступається словнику одномовних однолітків. Ба більше, постійне перемикання між мовами, на думку багатьох науковців, тренує здатність зосереджуватися й ігнорувати зайву інформацію. Втім, деякі нещодавні роботи ставлять під сумнів масштаб цієї переваги, тож дискусія триває.\n\nParçanın ana fikri hangisidir?",
+     "o": [
+      "Уявлення про шкоду двомовності переглянуто, хоча частину питань ще обговорюють.",
+      "Двомовність завжди сповільнює розвиток дитини.",
+      "Батькам слід навчати дітей лише одній мові.",
+      "Науковці одностайно довели перевагу двомовних дітей в усьому.",
+      "Двомовні діти знають менше слів, ніж одномовні."
+     ],
+     "a": 0,
+     "e": "Parça eski görüşü (iki dillilik zararlıdır) aktarır, однак ile bu görüşün değiştiğini gösterir ve втім ile tartışmanın sürdüğünü ekler. Doğru şık bu üç aşamayı kapsar. 'Her zaman yavaşlatır' ve 'tek dil öğretilmeli' terk edilen görüştür; 'oybirliğiyle her konuda kanıtlandı' aşırı genellemedir; son şık toplam söz varlığı bilgisini yanlış aktarır.",
+     "l": 2
+    },
+    {
+     "q": "Тривалий час вважалося, що двомовне виховання може сповільнювати мовний розвиток дитини. Батькам радили обирати одну мову, щоб «не плутати» малюка. Однак дослідження останніх десятиліть змальовують складнішу картину. Двомовні діти справді іноді мають дещо менший словниковий запас у кожній окремій мові, проте загальна кількість відомих їм слів у двох мовах разом не поступається словнику одномовних однолітків. Ба більше, постійне перемикання між мовами, на думку багатьох науковців, тренує здатність зосереджуватися й ігнорувати зайву інформацію. Втім, деякі нещодавні роботи ставлять під сумнів масштаб цієї переваги, тож дискусія триває.\n\nParçaya göre iki dilli çocuklarla ilgili hangisi doğrudur?",
+     "o": [
+      "Вони взагалі не мають проблем зі словниковим запасом.",
+      "Вони гірше зосереджуються, ніж одномовні.",
+      "Вони плутають мови до шкільного віку.",
+      "Сумарний словник у двох мовах у них не менший, ніж в одномовних дітей.",
+      "Вони вивчають третю мову швидше за всіх."
+     ],
+     "a": 3,
+     "e": "Metin, her dilde ayrı ayrı söz varlığının biraz küçük olabildiğini ama iki dilde toplamın tek dillilerden geri kalmadığını söyler. 'Hiç sorun yok' ifadesi 'іноді … дещо менший' bilgisini görmezden gelir; dikkat konusunda metin tersini öne sürer; dilleri karıştırma ve üçüncü dil bilgisi metinde yoktur.",
+     "l": 1
+    },
+    {
+     "q": "Тривалий час вважалося, що двомовне виховання може сповільнювати мовний розвиток дитини. Батькам радили обирати одну мову, щоб «не плутати» малюка. Однак дослідження останніх десятиліть змальовують складнішу картину. Двомовні діти справді іноді мають дещо менший словниковий запас у кожній окремій мові, проте загальна кількість відомих їм слів у двох мовах разом не поступається словнику одномовних однолітків. Ба більше, постійне перемикання між мовами, на думку багатьох науковців, тренує здатність зосереджуватися й ігнорувати зайву інформацію. Втім, деякі нещодавні роботи ставлять під сумнів масштаб цієї переваги, тож дискусія триває.\n\n«Втім, деякі нещодавні роботи ставлять під сумнів масштаб цієї переваги» cümlesinden hangisi çıkarılabilir?",
+     "o": [
+      "Двомовність шкодить здатності зосереджуватися.",
+      "Нові роботи повністю підтвердили попередні висновки.",
+      "Когнітивна перевага двомовності не є остаточно доведеною в повному обсязі.",
+      "Нещодавні дослідження заборонили двомовне виховання.",
+      "Перевага двомовних дітей є значно більшою, ніж вважалося."
+     ],
+     "a": 2,
+     "e": "ставити під сумнів масштаб 'ölçeğini sorgulamak' üstünlüğün tamamen reddedildiği değil, boyutunun tartışmalı olduğu anlamına gelir. 'Zarar verir' aşırı çıkarımdır; 'tamamen doğruladı' ve 'sanılandan büyük' cümleye terstir; araştırmaların bir şeyi 'yasaklaması' metinle ilgisizdir. Çıkarım sorularında yazarın ihtiyat dilini (втім, деякі) koruyun.",
+     "l": 3
+    },
+    {
+     "q": "Тривалий час вважалося, що двомовне виховання може сповільнювати мовний розвиток дитини. Батькам радили обирати одну мову, щоб «не плутати» малюка. Однак дослідження останніх десятиліть змальовують складнішу картину. Двомовні діти справді іноді мають дещо менший словниковий запас у кожній окремій мові, проте загальна кількість відомих їм слів у двох мовах разом не поступається словнику одномовних однолітків. Ба більше, постійне перемикання між мовами, на думку багатьох науковців, тренує здатність зосереджуватися й ігнорувати зайву інформацію. Втім, деякі нещодавні роботи ставлять під сумнів масштаб цієї переваги, тож дискусія триває.\n\nParçadaki «не поступається» ifadesine anlamca en yakın seçenek hangisidir?",
+     "o": [
+      "не відповідає",
+      "не залежить від",
+      "не менший за",
+      "перевищує в рази",
+      "не стосується"
+     ],
+     "a": 2,
+     "e": "не поступатися чому 'bir şeyden geri kalmamak, aşağı olmamak' demektir; bağlamda 'tek dillilerin söz varlığından az değil' anlamı verir. не відповідає 'uymaz', не залежить від 'bağlı değil', не стосується 'ilgili değil' anlamındadır; перевищує в рази 'kat kat aşar' ise metinde olmayan bir abartıdır.",
+     "l": 2
+    },
+    {
+     "q": "Термін «надтуризм» з’явився для опису ситуації, коли кількість відвідувачів перевищує можливості міста чи природної території. Мешканці популярних курортів скаржаться на зростання цін на житло, перевантажений транспорт і зникнення звичних крамниць, які поступаються місцем сувенірним лавкам. Деякі міста запровадили туристичний податок або обмежили кількість круїзних суден. Критики вважають такі заходи напівмірами: на їхню думку, проблема полягає не лише в кількості туристів, а й у тому, що вони зосереджуються в кількох «відомих» місцях. Тому дедалі більше експертів закликають розподіляти потоки мандрівників у часі та просторі, популяризуючи менш відомі маршрути й міжсезоння.\n\nParçanın yazılış amacı nedir?",
+     "o": [
+      "Пояснити явище надтуризму й порівняти підходи до його подолання.",
+      "Розрекламувати круїзні подорожі.",
+      "Довести, що туризм не має жодних наслідків для мешканців.",
+      "Описати історію виникнення сувенірних лавок.",
+      "Закликати туристів зовсім відмовитися від подорожей."
+     ],
+     "a": 0,
+     "e": "Parça kavramı tanımlar, sonuçlarını sayar, alınan önlemleri ve eleştirileri karşılaştırır, sonunda uzmanların önerisini verir. Kruvaziyer reklamı ve hediyelik eşya tarihi ayrıntıyı amaç sanmaktır; 'hiç etkisi yok' metne terstir; 'seyahatten tamamen vazgeçin' uzmanların 'akışı dağıtın' önerisini çarpıtır.",
+     "l": 2
+    },
+    {
+     "q": "Термін «надтуризм» з’явився для опису ситуації, коли кількість відвідувачів перевищує можливості міста чи природної території. Мешканці популярних курортів скаржаться на зростання цін на житло, перевантажений транспорт і зникнення звичних крамниць, які поступаються місцем сувенірним лавкам. Деякі міста запровадили туристичний податок або обмежили кількість круїзних суден. Критики вважають такі заходи напівмірами: на їхню думку, проблема полягає не лише в кількості туристів, а й у тому, що вони зосереджуються в кількох «відомих» місцях. Тому дедалі більше експертів закликають розподіляти потоки мандрівників у часі та просторі, популяризуючи менш відомі маршрути й міжсезоння.\n\nParçaya göre yerel halkın yakındığı konulardan biri hangisidir?",
+     "o": [
+      "Брак сувенірних крамниць.",
+      "Зменшення кількості туристів.",
+      "Скасування туристичного податку.",
+      "Надто мала кількість круїзних суден.",
+      "Подорожчання житла."
+     ],
+     "a": 4,
+     "e": "Metin зростання цін на житло ifadesiyle konut fiyatlarının artışını açıkça sayar; doğru şık bunun eş anlamlı ifadesidir (подорожчання). Hediyelik eşya dükkânları çoğalmaktadır, azalmamaktadır; turist sayısı artmaktadır; vergi kaldırılmamış, getirilmiştir; gemi sayısı sınırlandırılmıştır. Ayrıntı sorularında eş anlamlı yeniden ifadeyi arayın.",
+     "l": 1
+    },
+    {
+     "q": "Термін «надтуризм» з’явився для опису ситуації, коли кількість відвідувачів перевищує можливості міста чи природної території. Мешканці популярних курортів скаржаться на зростання цін на житло, перевантажений транспорт і зникнення звичних крамниць, які поступаються місцем сувенірним лавкам. Деякі міста запровадили туристичний податок або обмежили кількість круїзних суден. Критики вважають такі заходи напівмірами: на їхню думку, проблема полягає не лише в кількості туристів, а й у тому, що вони зосереджуються в кількох «відомих» місцях. Тому дедалі більше експертів закликають розподіляти потоки мандрівників у часі та просторі, популяризуючи менш відомі маршрути й міжсезоння.\n\nEleştirmenlere göre sorunun özü nedir?",
+     "o": [
+      "Туристичний податок є надто високим.",
+      "Містам бракує готелів.",
+      "Круїзні судна забруднюють море.",
+      "Туристи скупчуються в обмеженій кількості популярних місць.",
+      "Мешканці не люблять іноземців."
+     ],
+     "a": 3,
+     "e": "Eleştirmenlerin görüşü не лише в кількості …, а й у тому, що вони зосереджуються в кількох «відомих» місцях cümlesindedir: sorun turistlerin birkaç yerde yoğunlaşmasıdır. Verginin yüksekliği, otel eksikliği ve deniz kirliliği metinde geçmez; yerel halkın yabancılara tutumu da söz konusu değildir.",
+     "l": 3
+    },
+    {
+     "q": "Термін «надтуризм» з’явився для опису ситуації, коли кількість відвідувачів перевищує можливості міста чи природної території. Мешканці популярних курортів скаржаться на зростання цін на житло, перевантажений транспорт і зникнення звичних крамниць, які поступаються місцем сувенірним лавкам. Деякі міста запровадили туристичний податок або обмежили кількість круїзних суден. Критики вважають такі заходи напівмірами: на їхню думку, проблема полягає не лише в кількості туристів, а й у тому, що вони зосереджуються в кількох «відомих» місцях. Тому дедалі більше експертів закликають розподіляти потоки мандрівників у часі та просторі, популяризуючи менш відомі маршрути й міжсезоння.\n\nParça için en uygun başlık hangisidir?",
+     "o": [
+      "Як дешево подорожувати в сезон",
+      "Надтуризм: чому обмежень недостатньо",
+      "Історія круїзного судноплавства",
+      "Сувенірна торгівля як основа економіки",
+      "Чому туристи уникають міжсезоння"
+     ],
+     "a": 1,
+     "e": "Başlık hem konuyu (aşırı turizm) hem de parçanın vardığı yargıyı (vergi ve sınırlamalar yarım önlemdir, akışı dağıtmak gerekir) yansıtmalıdır. Ucuz seyahat ve kruvaziyer tarihi konu dışıdır; hediyelik eşya ticareti yalnızca bir ayrıntıdır; son şık metinle çelişir, çünkü uzmanlar ara sezonu önermektedir.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1030 @@
+{
+ "id": "u_yds_da",
+ "name": "YDS Danimarkaca II",
+ "color": "0xFF4A3D7A",
+ "topics": [
+  {
+   "id": "uyda_grammatik",
+   "title": "YDS Danca: ileri dil bilgisi ve akademik kelime",
+   "minutes": 8,
+   "summary": [
+    [
+     "Bu konunun yeri",
+     "Temel isim, sıfat, fiil ve söz dizimi bilgisi ayrı konuda verildi. Bu konu YDS'nin kelime ve dil bilgisi bölümünde B2–C1 düzeyinde sınanan ileri yapıları toplar: V2 ve yan cümle söz dizimi, dolaylı soru, ilgi zamirleri, s-passiv ve blive-passiv, belirlilik, koşul kipleri, bağlaçlar ve akademik eşdizimler."
+    ],
+    [
+     "V2 kuralı",
+     "Ana cümlede çekimli fiil her zaman ikinci öğedir. Cümle zarf, nesne ya da yan cümleyle başlarsa özne fiilden sonraya geçer: I dag skal vi..., Da jeg kom hjem, sov børnene."
+    ],
+    [
+     "Yan cümle (bisætning)",
+     "Bağlaç – özne – cümle zarfı – çekimli fiil sırası: ..., fordi han ikke har tid; ..., som jeg aldrig har set; Jeg ved ikke, hvor han bor. Dolaylı soruda soru sırası kullanılmaz."
+    ],
+    [
+     "Belirlilik ve sıfat",
+     "Belirsiz: en stor bil, et stort hus, store huse. Belirli sıfatlı: den store bil, det store hus, de store huse (çift belirlilik, sonek tanımlık düşer). İyelik ve genitivden sonra sıfat -e alır: min nye bil, Danmarks største by."
+    ],
+    [
+     "Edilgen çatı",
+     "s-passiv genel, tekrarlanan ve kiplik fiilli durumlarda: Ansøgningen skal sendes, Der drikkes meget kaffe. blive-passiv belirli, tamamlanmış olaylarda: Broen blev bygget i 1998. Eylemi yapan af ile verilir."
+    ],
+    [
+     "İlgi zamirleri",
+     "der yalnız özne, som özne ve nesne (nesnede düşürülebilir), hvis iyelik (forfatteren, hvis roman), hvilket ya da hvad der önceki cümlenin tamamı. hvor yer ve zaman için de kullanılır."
+    ],
+    [
+     "Bağlaçlar ve koşul",
+     "da geçmişte tek olay, når gelecek ya da tekrar, hvis koşul, om 'olup olmadığı'. Gerçek dışı koşul: Hvis jeg havde tid, ville jeg...; Hvis vi havde vidst det, ville vi have... İkili bağlaçlar: både ... og, enten ... eller, hverken ... eller, jo ... desto."
+    ],
+    [
+     "Akademik kelime",
+     "undersøgelse, påvise, tyde på, bidrage til, afhænge af, bestå af, føre til, konsekvens, årsag, forudsætning, hypotese, stikprøve, bæredygtig, væsentlig gibi sözcükleri eşdizimleriyle öğrenin."
+    ]
+   ],
+   "mustKnow": [
+    "Ana cümlede fiil ikinci sırada: I morgen rejser jeg (V2).",
+    "Yan cümlede ikke/aldrig/altid çekimli fiilden önce: hvis det ikke regner; som jeg aldrig har set.",
+    "Dolaylı soru: Jeg ved ikke, hvor han bor (≠ hvor bor han).",
+    "Çift belirlilik: det store hus; iyelikten sonra sıfat -e: min nye bil.",
+    "Kiplik fiilden sonra at yok: Du skal udfylde; edilgen: skal sendes.",
+    "Belirli geçmiş olay → blev + ortaç; genel/tekrar → s-passiv; belirsiz özne → der + s-passiv.",
+    "der yalnız özne ilgi zamiri; nesnede som ya da zamirsiz; iyelik hvis; bütün cümle hvilket.",
+    "da = geçmişte bir kez; når = gelecek ya da her seferinde; hvis = koşul; om = olup olmadığı.",
+    "Gerçek dışı geçmiş: Hvis vi havde vidst det, ville vi have handlet anderledes.",
+    "Edatlı öbekler: interessere sig for, afhængig af, bidrage til, bestå af, føre til, tage hensyn til."
+   ],
+   "haps": [
+    {
+     "f": "Ana cümle mi yan cümle mi? ikke nereye gider?",
+     "b": "Ana: Han kommer ikke. Yan: ..., fordi han ikke kommer / hvis han ikke kommer.",
+     "hot": true
+    },
+    {
+     "f": "der mi som mu?",
+     "b": "Özne → der veya som (manden, der bor her). Nesne → som veya hiçbiri (bogen, som jeg læser / bogen, jeg læser).",
+     "hot": true
+    },
+    {
+     "f": "da / når / hvis",
+     "b": "Da jeg var barn (geçmişte bir kez) · Når jeg kommer hjem (gelecek, tekrar) · Hvis det regner (koşul)."
+    },
+    {
+     "f": "s-passiv mi blive-passiv mi?",
+     "b": "Genel kural, talimat, kiplik → -s (skal sendes). Belirli olay, kişiler → blev + ortaç (blev ansat i går)."
+    },
+    {
+     "f": "Sıfat ekleri tek satırda",
+     "b": "en stor · et stort · store (çoğul) · den/det/de store · min nye · Danmarks største."
+    },
+    {
+     "f": "Beş akademik eşdizim",
+     "b": "gennemføre en undersøgelse, påvise en sammenhæng, bidrage til, føre til konsekvenser, tage hensyn til."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Yarın Aarhus'a gideceğini söyleyen biri için aşağıdaki Danca cümlelerden hangisinin söz dizimi (V2) doğrudur?",
+     "o": [
+      "I morgen jeg rejser til Aarhus.",
+      "I morgen til Aarhus jeg rejser.",
+      "I morgen jeg til Aarhus rejser.",
+      "Rejser i morgen jeg til Aarhus.",
+      "I morgen rejser jeg til Aarhus."
+     ],
+     "a": 4,
+     "e": "Danca ana cümlede çekimli fiil her zaman ikinci sıradadır (V2 kuralı). Cümle bir zarfla (I morgen) başlarsa fiil hemen ardından gelir, özne fiilden sonraya kayar: I morgen rejser jeg. Türkçedeki 'Yarın ben gidiyorum' sırasını aktaran şıklar fiili üçüncü ya da son sıraya koyar; fiille başlayan şık soru cümlesi gibi okunur ve bu bağlamda yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "---- hus ved stranden er til salg.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "Det store",
+      "Det stort",
+      "Et store",
+      "Store huset",
+      "Den store"
+     ],
+     "a": 0,
+     "e": "Sıfatlı belirli isimde Danca çift belirlilik kullanır: önde ayrı tanımlık (den/det/de), sıfat -e ekli, isim eksiz: det store hus. hus 'et' cinsindendir, bu yüzden den yanlıştır; et belirsizdir ve -e ekli sıfatla birleşmez; stort belirsiz biçimdir; store huset sonek tanımlığı ve sıfatı yanlış birleştirir. Sıfat varsa sonek tanımlık (huset) düşer.",
+     "l": 1
+    },
+    {
+     "q": "De har købt et ---- hus på landet.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "store",
+      "stort",
+      "storet",
+      "største",
+      "stor"
+     ],
+     "a": 1,
+     "e": "Belirsiz 'et' cinsi isimle sıfat -t eki alır: et stort hus. store belirli ya da çoğul biçimdir (det store hus, store huse); stor 'en' cinsi belirsiz biçimdir (en stor bil); storet diye bir biçim yoktur; største üstünlük derecesidir ve belirsiz tanımlıkla kullanılmaz. Cins (en/et) + belirlilik + sayı, Danca sıfat ekini belirleyen üç sorudur.",
+     "l": 1
+    },
+    {
+     "q": "Jeg har lånt min ---- bil til min bror i weekenden.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "ny",
+      "den nye",
+      "nyen",
+      "nye",
+      "nyt"
+     ],
+     "a": 3,
+     "e": "İyelik zamirinden (min, din, hans, vores) sonra sıfat belirli biçimi, yani -e ekini alır: min nye bil. ny belirsiz 'en' biçimi, nyt 'et' biçimidir; iyelikten sonra ayrıca den tanımlığı kullanılmaz; nyen diye bir biçim yoktur. İyelik zamiri belirliliği zaten sağladığı için isim de eksiz kalır (*min bilen yanlıştır).",
+     "l": 1
+    },
+    {
+     "q": "Peter besøgte ---- mor i weekenden. (Peter kendi annesini ziyaret etti.)\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "sine",
+      "hans",
+      "sit",
+      "hendes",
+      "sin"
+     ],
+     "a": 4,
+     "e": "Üçüncü kişide öznenin kendisine ait olanı dönüşlü iyelik sin/sit/sine gösterir: Peter besøgte sin mor. hans dil bilgisi bakımından mümkündür ama 'başka bir erkeğin annesi' anlamına gelir; parantezdeki 'kendi' bunu dışlar. mor 'en' cinsidir, bu yüzden sit ('et') ve sine (çoğul) yanlıştır; hendes 'onun (kadın)' demektir.",
+     "l": 1
+    },
+    {
+     "q": "Du skal ---- formularen inden fredag.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "udfylder",
+      "udfyldt",
+      "at udfylde",
+      "udfyldte",
+      "udfylde"
+     ],
+     "a": 4,
+     "e": "Kiplik fiillerden (skal, kan, vil, må, bør) sonra mastar at olmadan gelir: Du skal udfylde. at udfylde ancak prøve, begynde, glemme gibi fiillerden sonra kullanılır; udfylder şimdiki zaman, udfyldte geçmiş zaman, udfyldt ortaçtır ve kiplik fiilden sonra yalnız har/være ile (skal have udfyldt) kullanılabilir. İngilizcedeki 'must fill' mantığıyla aynıdır.",
+     "l": 1
+    },
+    {
+     "q": "---- i klassen var meget dygtige til matematik.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "Eleverne",
+      "Eleven",
+      "Elever",
+      "Elevernes",
+      "Elevens"
+     ],
+     "a": 0,
+     "e": "Yüklem çoğul sıfat (dygtige) ve i klassen ile belirli bir grup bildirir; belirli çoğul -ne ekiyle kurulur: eleverne 'sınıftaki öğrenciler'. Elever belirsiz çoğuldur ve belirli bir grubu karşılamaz; Eleven tekildir ve dygtige çoğul sıfatıyla uyuşmaz; -s ekli biçimler iyelik bildirir ve özne olamaz.",
+     "l": 1
+    },
+    {
+     "q": "Undersøgelsen ----, at regelmæssig motion mindsker stress.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "vasker",
+      "viser",
+      "sælger",
+      "synger",
+      "maler"
+     ],
+     "a": 1,
+     "e": "Akademik metinlerde araştırmanın bulgusu vise 'göstermek' fiiliyle verilir: undersøgelsen viser, at... sælge 'satmak', vaske 'yıkamak', synge 'şarkı söylemek', male 'boyamak' at ile bulgu bildiren yan cümle almaz. Benzer akademik fiiller: påvise, tyde på, bekræfte, fastslå, konkludere.",
+     "l": 1
+    },
+    {
+     "q": "Hun interesserer sig meget ---- historie og arkæologi.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "af",
+      "på",
+      "med",
+      "om",
+      "for"
+     ],
+     "a": 4,
+     "e": "interessere sig for 'ile ilgilenmek' sabit bir edatlı fiildir. Türk öğrenciler Türkçedeki '-le' yüzünden med'i seçebilir; bu tipik aktarma hatasıdır. af, på ve om bu fiille kullanılmaz. Edatlı fiilleri öbek olarak öğrenin: interessere sig for, være afhængig af, bidrage til, bestå af, tage hensyn til.",
+     "l": 1
+    },
+    {
+     "q": "Hvor længe ---- du boet i Danmark?\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "skal være",
+      "får",
+      "har",
+      "bliver",
+      "er"
+     ],
+     "a": 2,
+     "e": "Geçmişte başlayıp hâlâ süren durum Dancada har + ortaçla (førnutid) anlatılır: Hvor længe har du boet...? bo 'yaşamak' bir hareket fiili değildir, bu yüzden være ile değil have ile çekimlenir. bliver edilgen ya da 'olmak' yardımcısıdır; skal være ve får dil bilgisi dışı bir yapı kurar. Türkçedeki 'ne zamandır yaşıyorsun' şimdiki zamanı Dancada førnutid ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "---- hovedstad er København.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "Danmark",
+      "Danmark's",
+      "Danmarks",
+      "Af Danmark",
+      "Danmarkens"
+     ],
+     "a": 2,
+     "e": "Dancada iyelik (genitiv) isme kesme işareti olmadan -s eklenerek yapılır: Danmarks hovedstad. Danmark's İngilizce yazım alışkanlığıdır ve Dancada yanlıştır (kesme işareti yalnız s, x, z ile biten isimlerde kullanılır). Danmarkens özel isme tanımlık ekler; Danmark iyelik bildirmez; Af Danmark yapısı bu konumda doğal değildir.",
+     "l": 1
+    },
+    {
+     "q": "Vi spiller fodbold i morgen, hvis det ----.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "regnede ikke",
+      "ikke regner",
+      "regner ikke",
+      "ikke regnet",
+      "ikke regne"
+     ],
+     "a": 1,
+     "e": "Yan cümlede (bisætning) cümle zarfları (ikke, aldrig, altid, også) çekimli fiilden ÖNCE gelir: hvis det ikke regner. regner ikke ana cümle sırasıdır ve hvis'li yan cümlede yanlıştır. ikke regne mastar, ikke regnet ortaç içerir ve çekimli yüklem yoktur; regnede ikke hem zaman (i morgen) hem söz dizimi bakımından uyumsuzdur.",
+     "l": 2
+    },
+    {
+     "q": "Kan du fortælle mig, ----?\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "hvornår toget afgår",
+      "at hvornår toget afgår",
+      "hvornår afgår toget",
+      "om afgår toget",
+      "hvornår toget ikke afgår ikke"
+     ],
+     "a": 0,
+     "e": "Dolaylı soru bir yan cümledir ve özne fiilden önce gelir: hvornår toget afgår. hvornår afgår toget doğrudan soru sırasıdır ve yan cümlede kullanılmaz; om 'olup olmadığı' bağlacıdan sonra da yan cümle sırası gerekir (om toget afgår); at ile soru sözcüğü birleşmez; çift ikke anlamsızdır.",
+     "l": 2
+    },
+    {
+     "q": "Den bog, ---- jeg læser nu, er meget spændende.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "hvis",
+      "der",
+      "som",
+      "hvad",
+      "hvem"
+     ],
+     "a": 2,
+     "e": "İlgi zamiri yan cümlede nesne konumundadır (ben onu okuyorum). der yalnız ÖZNE ilgi zamiridir; nesnede som kullanılır (ya da zamir düşürülür: Den bog, jeg læser nu). hvem soru zamiridir ve ilgi zamiri olarak kişi için edatla kullanılır; hvad 'ne' demektir; hvis iyelik bildirir. der/som ayrımı Danca YDS'nin klasik sorusudur.",
+     "l": 3
+    },
+    {
+     "q": "Forfatteren, ---- roman vandt prisen, holder foredrag på biblioteket i aften.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "hvem",
+      "hvilket",
+      "som",
+      "hvis",
+      "der"
+     ],
+     "a": 3,
+     "e": "'Romanı ödül kazanan yazar' yapısında iyelik bildiren ilgi zamiri hvis kullanılır: forfatteren, hvis roman... som ve der iyelik bildirmez ve ardından gelen isimle cümleyi bozar; hvem kişi soru zamiridir; hvilket önceki cümlenin tamamına gönderme yapar. hvis Dancada hem 'eğer' hem 'kimin' anlamına gelir; ardından isim geliyorsa iyelik zamiridir.",
+     "l": 3
+    },
+    {
+     "q": "Regeringen hævede afgiften på benzin, ---- skabte stor utilfredshed blandt bilisterne.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "hvilket",
+      "hvor",
+      "hvem",
+      "hvis",
+      "hvornår"
+     ],
+     "a": 0,
+     "e": "Hoşnutsuzluğu doğuran tek bir isim değil, önceki cümlenin tamamıdır (verginin artırılması). Bütün cümleye gönderme yapan ilgi zamiri hvilket'tir (konuşma dilinde hvad der de kullanılır). hvis iyelik, hvem kişi, hvor yer, hvornår zaman bildirir ve hiçbiri önceki olguyu karşılamaz. Bu yapı akademik yorum cümlelerinde çok sık geçer.",
+     "l": 3
+    },
+    {
+     "q": "Ansøgningen skal ---- inden den 1. marts.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "sender",
+      "sendes",
+      "sendende",
+      "sendte",
+      "sende"
+     ],
+     "a": 1,
+     "e": "Başvuru kendisi göndermez, gönderilir; kiplik fiilden sonra edilgen mastar s-passiv ile kurulur: skal sendes. sende etken mastardır ve 'başvuru bir şey gönderecek' anlamı verir; sendte ve sender çekimli biçimlerdir ve kiplik fiilden sonra gelmez; sendende sıfat-fiildir. Kural ve talimat dilinde (skal, kan, må + -s) bu yapı çok yaygındır.",
+     "l": 2
+    },
+    {
+     "q": "Broen over fjorden ---- bygget i 1998.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "blev",
+      "blive",
+      "blevet",
+      "bleve",
+      "bliver"
+     ],
+     "a": 0,
+     "e": "Geçmişte belirli bir zamanda gerçekleşmiş tek bir olay blive-passiv'in geçmiş zamanıyla anlatılır: broen blev bygget i 1998. blevet ortaçtır ve er/var olmadan kullanılmaz; blive mastardır; bliver şimdiki zamandır ve 1998 ile çelişir; bleve diye bir biçim yoktur. Belirli, tamamlanmış olay → blev + ortaç; genel, tekrarlanan → s-passiv.",
+     "l": 2
+    },
+    {
+     "q": "\"Kommunen renoverede skolen sidste år.\"\n\nBu cümlenin edilgen karşılığı hangisidir?",
+     "o": [
+      "Skolen renoveredes kommunen sidste år.",
+      "Kommunen blev renoveret af skolen sidste år.",
+      "Skolen har renoveret kommunen sidste år.",
+      "Skolen blev renoveret af kommunen sidste år.",
+      "Skolen bliver renoveret af kommunen næste år."
+     ],
+     "a": 3,
+     "e": "Etken cümlenin nesnesi (skolen) edilgende özne olur, eylemi yapan af ile verilir, belirli geçmiş olay için blev + ortaç kullanılır. İkinci şıkta af eksiktir; üçüncü ve dördüncü şıklar rolleri tersine çevirir; son şık zamanı geleceğe kaydırır. Edilgen dönüşümde zaman, rol ve af öbeği birlikte kontrol edilmelidir.",
+     "l": 3
+    },
+    {
+     "q": "---- bygges mange nye boliger i hovedstadsområdet.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "De",
+      "Det",
+      "Dem",
+      "Den",
+      "Der"
+     ],
+     "a": 4,
+     "e": "Belirsiz bir özneyle (mange nye boliger) kurulan kişisiz edilgende Danca yer tutucu özne der kullanır: Der bygges mange nye boliger. Det Türkçe 'o' gibi düşünülerek seçilir ama Dancada belirsiz öznenin varlığını bildiren yapı der'dir; den ve de belirli bir şeye gönderme yapar; dem nesne biçimidir ve özne olamaz.",
+     "l": 3
+    },
+    {
+     "q": "---- jeg var barn, boede vi på landet.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "Hvis",
+      "Da",
+      "Om",
+      "Når",
+      "Fordi"
+     ],
+     "a": 1,
+     "e": "Geçmişteki tek bir dönem ya da olay için zaman bağlacı da kullanılır: Da jeg var barn 'çocukken'. når şimdiki ve gelecek zamanda ya da geçmişte tekrarlanan olaylarda kullanılır (Når det regnede, ... 'her yağdığında'); hvis koşul, om 'olup olmadığı', fordi sebep bildirir. Ayrıca bağlaçla başlayan yan cümleden sonra ana cümlede fiil başa gelir: boede vi.",
+     "l": 2
+    },
+    {
+     "q": "---- du kommer hjem i aften, så ring til mig.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "Når",
+      "Hvilket",
+      "Om",
+      "Da",
+      "Selvom"
+     ],
+     "a": 0,
+     "e": "Gelecekteki bir zaman noktası için zaman bağlacı når'dır: Når du kommer hjem 'eve gelince'. da yalnız geçmişteki tek olay için kullanılır; om 'olup olmadığı' bildirir; selvom 'olsa da' karşıtlık kurar ve 'eve gelince ara' anlamıyla uyuşmaz; hvilket ilgi zamiridir. da/når/hvis üçlüsü Türk öğrencilerin en sık karıştırdığı bağlaçlardır.",
+     "l": 3
+    },
+    {
+     "q": "Resultatet er afhængigt ----, hvordan data indsamles.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "med",
+      "for",
+      "til",
+      "af",
+      "på"
+     ],
+     "a": 3,
+     "e": "være afhængig af 'e bağlı olmak' sabit bir öbektir; edat burada ardından gelen yan cümleye (hvordan data indsamles) bağlanır. Türkçedeki '-e bağlı' yapısı öğrenciyi til ya da på'ya yöneltir; bu tipik aktarma hatasıdır. for, med ve på bu sıfatla kullanılmaz. Benzer öbekler: afhænge af, bestå af, være præget af.",
+     "l": 2
+    },
+    {
+     "q": "Den nye teknologi kan ---- til at reducere luftforureningen.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "afhænge",
+      "foregå",
+      "gælde",
+      "bestå",
+      "bidrage"
+     ],
+     "a": 4,
+     "e": "'Katkıda bulunmak' bidrage til ile ifade edilir: kan bidrage til at reducere 'azaltmaya katkıda bulunabilir'. bestå af 'oluşmak', afhænge af 'bağlı olmak' farklı edat ister; foregå 'gerçekleşmek, olmak' ve gælde 'geçerli olmak' til at + mastarla anlam vermez. Akademik metinlerin en sık eşdizimlerinden biri bidrage til'dir; isim biçimi bidrag til.",
+     "l": 2
+    },
+    {
+     "q": "Hvis vi havde kendt problemet tidligere, ---- vi have handlet anderledes.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "skal",
+      "ville",
+      "vil",
+      "har",
+      "bliver"
+     ],
+     "a": 1,
+     "e": "Hvis + førdatid (havde kendt) geçmişe ait gerçek dışı koşul kurar; ana cümlede ville + have + ortaç kullanılır: ville vi have handlet 'farklı davranırdık'. vil ve skal gelecek bildirir ve gerçek dışılığı taşımaz; har gerçekleşmiş bir eylem bildirir; bliver edilgen yardımcıdır. Koşul yan cümlesi önde olduğu için ana cümlede fiil başa geçmiştir (V2).",
+     "l": 3
+    },
+    {
+     "q": "Jo mere man læser, ---- større bliver ens ordforråd.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "som",
+      "hvor",
+      "end",
+      "desto",
+      "så"
+     ],
+     "a": 3,
+     "e": "Oranlı karşılaştırma jo ... desto (ya da jo ... jo) kalıbıyla kurulur: Jo mere man læser, desto større bliver ordforrådet. så sonuç ya da 'o hâlde', end karşılaştırmada 'den', som 'gibi', hvor 'nerede/ne kadar' anlamındadır ve kalıbın ikinci parçası olamaz. İlk parçadaki jo, ikinci parçayı hemen belirler.",
+     "l": 3
+    },
+    {
+     "q": "Han havde ---- tid ---- lyst til at deltage, så han blev hjemme.\n\nBoşluklara sırasıyla hangisi getirilmelidir?",
+     "o": [
+      "ikke / men",
+      "både / og",
+      "enten / og",
+      "hverken / eller",
+      "enten / heller"
+     ],
+     "a": 3,
+     "e": "Evde kalma sonucu iki olumsuz durumu gerektirir: 'ne zamanı ne de isteği vardı' → hverken ... eller. både ... og 'hem ... hem' olumlu anlam verir ve sonuçla çelişir; enten ... og ve enten ... heller yanlış eşleşmelerdir (doğrusu enten ... eller); ikke ... men 'değil ... ama' kalıbı iki ismi olumsuzlamaz. İkili bağlaçlar parçalarıyla birlikte öğrenilmelidir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Danca cümlelerden hangisinde yan cümle söz dizimi ya da başka bir dil bilgisi hatası vardır?",
+     "o": [
+      "Det nye hus er meget dyrt.",
+      "Jeg ved ikke, hvor bor han.",
+      "I dag skal vi spise på restaurant.",
+      "Han sagde, at han aldrig havde været i Norge.",
+      "Hun spurgte, om jeg kunne hjælpe."
+     ],
+     "a": 1,
+     "e": "Dolaylı soru yan cümledir; özne çekimli fiilden önce gelmelidir: Jeg ved ikke, hvor han bor. Diğer cümleler doğrudur: yan cümlede aldrig fiilden önce, çift belirlilikte det nye hus (yüklemde sıfat -t: dyrt), ters çevrilmiş V2 sırası (I dag skal vi), om'lu dolaylı soruda yan cümle sırası. Hata bulma sorularında önce söz dizimini kontrol edin.",
+     "l": 3
+    },
+    {
+     "q": "Det er en film, som jeg ----.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "aldrig set har",
+      "set aldrig har",
+      "aldrig har set",
+      "har aldrig set",
+      "har set aldrig"
+     ],
+     "a": 2,
+     "e": "İlgi cümlesi bir yan cümledir; cümle zarfı aldrig çekimli fiil har'dan önce gelir: som jeg aldrig har set. har aldrig set ana cümle sırasıdır (Jeg har aldrig set den) ve ilgi cümlesinde yanlıştır. Diğer şıklarda ortaç ya da çekimli fiil yanlış konumdadır. Yan cümle formülü: bağlaç – özne – cümle zarfı – çekimli fiil – diğer fiiller – nesne.",
+     "l": 3
+    },
+    {
+     "q": "\"Forskerne har påvist en sammenhæng mellem søvn og hukommelse.\"\n\nCümledeki påvist sözcüğüne anlamca en yakın olan hangisidir?",
+     "o": [
+      "glemt",
+      "påstået",
+      "dokumenteret",
+      "forbudt",
+      "ignoreret"
+     ],
+     "a": 2,
+     "e": "påvise 'kanıtlamak, ortaya koymak' bilimsel bir bulgunun kanıtlandığını bildirir; en yakın anlam dokumentere'dir. påstå 'iddia etmek' görünüşte yakındır ama kanıt içermez; akademik okumada 'iddia' ile 'kanıt' farkı önemlidir. ignorere 'görmezden gelmek', forbyde 'yasaklamak', glemme 'unutmak' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Denne ---- skal testes på en større og mere varieret stikprøve.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "ferie",
+      "regning",
+      "hypotese",
+      "kage",
+      "billet"
+     ],
+     "a": 2,
+     "e": "'Daha büyük ve çeşitli bir örneklemde test edilmesi gereken' şey bilimsel bir varsayımdır: hypotese. regning 'fatura', kage 'pasta', billet 'bilet', ferie 'tatil' anlamındadır ve teste, stikprøve 'örneklem' bağlamına uymaz. Boşluğu çevreleyen akademik sözcükler (testes, stikprøve) doğru alanı gösterir.",
+     "l": 2
+    },
+    {
+     "q": "---- du hjælpe mig med oversættelsen af denne tekst?\n\nNazik bir rica için boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Blev",
+      "Villede",
+      "Vil haft",
+      "Har ville",
+      "Ville"
+     ],
+     "a": 4,
+     "e": "Nazik rica geçmiş zaman kipli ville (ya da kunne) ile kurulur: Ville du hjælpe mig? 'Bana yardım eder miydin?' villede diye bir biçim yoktur (ville düzensizdir); vil haft ve har ville dil bilgisi dışıdır; blev 'oldu' anlamındadır. Soru cümlesinde çekimli fiil başa geçer ve özne ardından gelir.",
+     "l": 2
+    },
+    {
+     "q": "I Danmark ---- der meget kaffe, især om morgenen.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "drukket",
+      "drikker",
+      "drikkes",
+      "drak",
+      "drikke"
+     ],
+     "a": 2,
+     "e": "der + s-passiv kalıbı genel, tekrarlanan bir durumu öznesiz anlatır: I Danmark drikkes der meget kaffe 'Danimarka'da çok kahve içilir'. Etken drikker ve drak bir özne ister (der burada özne değildir, yer tutucudur); drukket ortaç, drikke mastardır ve tek başına yüklem olamaz. Genel, alışkanlık bildiren edilgen → s-passiv.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "uyda_laesning",
+   "title": "YDS Danca: cloze, cümle tamamlama, paragraf ve okuma",
+   "minutes": 10,
+   "summary": [
+    [
+     "Okuma ağırlıklı sınav",
+     "YDS'nin büyük kısmı metne dayanır: cloze testi, cümle tamamlama, çeviri, okuma parçaları, diyalog, anlamca en yakın cümle, paragraf tamamlama ve anlam akışını bozan cümle. Puanı belirleyen, akademik ve gazete Dancasını hızlı ve doğru okuyabilmektir."
+    ],
+    [
+     "Cloze testi",
+     "Kısa bir metindeki beş boşluk sözcük anlamı, bağlayıcı, edatlı öbek, ilgi zamiri ve biçimi (zarf -t, sıfat -e) sınar. Önce metni boşlukları atlayarak okuyun; sonra boşluğun sağındaki yapıya (edat, nesne, yan cümle) bakarak biçim elemesi yapın."
+    ],
+    [
+     "Bağlayıcılar",
+     "Karşıtlık: men, dog, alligevel, imidlertid, til gengæld, hvorimod, selvom, trods; sebep: fordi, da, eftersom, nemlig; sonuç: derfor, således, dermed, så; ekleme: desuden, også, endvidere; koşul: hvis, medmindre; amaç: for at, så."
+    ],
+    [
+     "Cümle tamamlama",
+     "Anlam ilişkisinin yanında söz dizimini de kontrol edin: yan cümle önde ise ana cümlede fiil başa gelir (Selvom ..., giver resultaterne). Hvis + geçmiş → ville; jo ... desto; før/indtil zaman sınırı bildirir."
+    ],
+    [
+     "Paragraf ve anlamı bozan cümle",
+     "Gönderme sözcükleri (denne proces, modellen, udviklingen, derfor, nemlig) cümleleri birbirine bağlar. Anlamı bozan cümle çoğu zaman aynı genel alandadır ama ana fikre hizmet etmez."
+    ],
+    [
+     "Anlamca en yakın cümle",
+     "Kim, ne, hangi yön ve ne kesinlikte? ikke alle / nogle / ingen kapsamı, det kan ikke udelukkes / muligvis / helt sikkert kesinlik derecesi ve trods / på grund af ilişki türü en sık sınanan farklardır."
+    ],
+    [
+     "Okuma parçası",
+     "Ana fikir, ayrıntı, doğru bilgi, çıkarım, sözcük anlamı, amaç ve başlık soruları gelir. Doğru şık metnin eş anlamlı yeniden ifadesidir; aşırı genelleme (alle, altid, aldrig, kun) ve metinde olmayan bilgi en yaygın çeldiricilerdir."
+    ],
+    [
+     "Diyalog",
+     "Boşluktan sonraki replik belirleyicidir: Okay, så flytter vi det → ret ve gerekçe; Tak, her er kvitteringen → koşullu kabul. Nezaket kalıpları (desværre, selvfølgelig, undskyld, det er helt i orden) tonu gösterir."
+    ],
+    [
+     "Zaman yönetimi",
+     "Kelime ve dil bilgisi sorularını hızlı geçip okuma parçalarına daha çok süre ayırın; yanlışlar doğruları götürmediği için hiçbir soruyu boş bırakmayın."
+    ]
+   ],
+   "mustKnow": [
+    "Cloze'da boşluğun sağında edat yoksa edatlı fiiller (afhænge af, bestå af, bidrage til) elenir.",
+    "Alligevel / dog = beklenti kırılması; derfor / således = sonuç; fordi / eftersom / nemlig = sebep.",
+    "Cümle başındaki bağlayıcı ve önde gelen yan cümle V2'yi tetikler: Alligevel er der..., Selvom ..., giver resultaterne...",
+    "Hvis + havde + ortaç → ville + have + ortaç (gerçek dışı geçmiş).",
+    "Jo + karşılaştırma, desto + karşılaştırma: Jo ældre, desto dyrere.",
+    "Ikke alle = nogle ... ikke; det kan ikke udelukkes = muligt; ingen = hiç kimse.",
+    "Dolaylı soruda edat sona kalır: hvad børnene bruger den til.",
+    "Doğru şık metnin eş anlamlı yeniden ifadesidir (modvirke → mindske).",
+    "flere = birçok, alle = hepsi; typisk = genellikle: çıkarım sorularında bu farklar sık sınanır."
+   ],
+   "haps": [
+    {
+     "f": "Cloze'da 5 adım",
+     "b": "1) Boşlukları atlayarak oku 2) sözcük türünü belirle 3) sağdaki edat/nesneye bak 4) anlamca dene 5) V2 ve uyumla yeniden oku.",
+     "hot": true
+    },
+    {
+     "f": "Cümle tamamlamada gizli tuzak",
+     "b": "Anlam doğru, söz dizimi yanlış: Selvom ..., *resultaterne giver → doğrusu giver resultaterne.",
+     "hot": true
+    },
+    {
+     "f": "Anlamı bozan cümlenin imzası",
+     "b": "Aynı alan, farklı odak; gönderme zincirini (modellen, udviklingen) koparan cümle."
+    },
+    {
+     "f": "Kesinlik ölçeği",
+     "b": "helt sikkert > sandsynligvis > muligvis / det kan ikke udelukkes > næppe > umuligt."
+    },
+    {
+     "f": "Okumada aşırı genelleme sözcükleri",
+     "b": "alle, altid, aldrig, kun, helt, ingen — metin flere, ofte, typisk diyorsa bu şıkları eleyin."
+    },
+    {
+     "f": "Diyalogda ipucu nerede?",
+     "b": "Boşluktan SONRAKİ replikte: Tak, her er ... → kabul; Okay, så flytter vi ... → ret."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Danmark er kendt som et af de lande, der (1) ---- mest vindenergi i forhold til befolkningens størrelse. Udbygningen tog for alvor fart, (2) ---- en energikrise fik politikerne til at lede efter alternativer til olie. I dag dækker vindmøller en stor del af elforbruget. (3) ---- er der stadig udfordringer: Når det ikke blæser, må strømmen komme fra andre kilder. Forskere arbejder derfor på at udvikle bedre metoder til at (4) ---- energien. Mange mener, at løsningen på længere sigt (5) ---- et tæt samarbejde med nabolandene.\n\nParçadaki (1) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "bidrager",
+      "producerer",
+      "afhænger",
+      "interesserer",
+      "består"
+     ],
+     "a": 1,
+     "e": "Boşluktan sonra edatsız bir nesne gelir (mest vindenergi); 'üretmek' anlamındaki producerer hem yapıya hem anlama uyar. afhænge af, bestå af, bidrage til ve interessere sig for edatlı fiillerdir ve edat olmadan nesne alamaz. Cloze'da önce boşluğun sağındaki yapıyı kontrol edin: edat yoksa edatlı fiiller elenir.",
+     "l": 1
+    },
+    {
+     "q": "Danmark er kendt som et af de lande, der (1) ---- mest vindenergi i forhold til befolkningens størrelse. Udbygningen tog for alvor fart, (2) ---- en energikrise fik politikerne til at lede efter alternativer til olie. I dag dækker vindmøller en stor del af elforbruget. (3) ---- er der stadig udfordringer: Når det ikke blæser, må strømmen komme fra andre kilder. Forskere arbejder derfor på at udvikle bedre metoder til at (4) ---- energien. Mange mener, at løsningen på længere sigt (5) ---- et tæt samarbejde med nabolandene.\n\nParçadaki (2) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "om",
+      "hvis",
+      "da",
+      "når",
+      "selvom"
+     ],
+     "a": 2,
+     "e": "Geçmişte belirli bir dönemde bir kez yaşanmış olay (bir enerji krizi politikacıları alternatif aramaya yöneltti) da ile bağlanır; da burada hem 'olduğunda' hem 'çünkü' anlamını taşıyabilir. når gelecek ya da tekrarlanan olaylar içindir; hvis koşul, om 'olup olmadığı', selvom karşıtlık bildirir. da/når ayrımı Danca cloze'un klasik sorusudur.",
+     "l": 2
+    },
+    {
+     "q": "Danmark er kendt som et af de lande, der (1) ---- mest vindenergi i forhold til befolkningens størrelse. Udbygningen tog for alvor fart, (2) ---- en energikrise fik politikerne til at lede efter alternativer til olie. I dag dækker vindmøller en stor del af elforbruget. (3) ---- er der stadig udfordringer: Når det ikke blæser, må strømmen komme fra andre kilder. Forskere arbejder derfor på at udvikle bedre metoder til at (4) ---- energien. Mange mener, at løsningen på længere sigt (5) ---- et tæt samarbejde med nabolandene.\n\nParçadaki (3) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Alligevel",
+      "For eksempel",
+      "Desuden",
+      "Derfor",
+      "Således"
+     ],
+     "a": 0,
+     "e": "Önceki cümle başarıyı anlatır (rüzgâr elektrik tüketiminin büyük kısmını karşılar), bu cümle ise hâlâ sorunlar olduğunu söyler: beklenti kırılması → Alligevel 'yine de'. Derfor ve Således sonuç, Desuden ekleme, For eksempel örnek bildirir. Bağlayıcı cümle başında olduğu için V2 gereği fiil hemen ardından gelir: Alligevel er der...",
+     "l": 1
+    },
+    {
+     "q": "Danmark er kendt som et af de lande, der (1) ---- mest vindenergi i forhold til befolkningens størrelse. Udbygningen tog for alvor fart, (2) ---- en energikrise fik politikerne til at lede efter alternativer til olie. I dag dækker vindmøller en stor del af elforbruget. (3) ---- er der stadig udfordringer: Når det ikke blæser, må strømmen komme fra andre kilder. Forskere arbejder derfor på at udvikle bedre metoder til at (4) ---- energien. Mange mener, at løsningen på længere sigt (5) ---- et tæt samarbejde med nabolandene.\n\nParçadaki (4) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "skjule",
+      "spilde",
+      "forbyde",
+      "lagre",
+      "glemme"
+     ],
+     "a": 3,
+     "e": "Rüzgâr esmediğinde elektrik başka kaynaktan gelmek zorundadır; araştırmacıların çözümü enerjiyi 'depolamak'tır: lagre energien. spilde 'israf etmek' sorunu büyütür; forbyde 'yasaklamak', glemme 'unutmak', skjule 'gizlemek' bağlama uymaz. Cloze'da boşluk öncesindeki sorun cümlesi (Når det ikke blæser...) doğru kelimenin işlevini gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Danmark er kendt som et af de lande, der (1) ---- mest vindenergi i forhold til befolkningens størrelse. Udbygningen tog for alvor fart, (2) ---- en energikrise fik politikerne til at lede efter alternativer til olie. I dag dækker vindmøller en stor del af elforbruget. (3) ---- er der stadig udfordringer: Når det ikke blæser, må strømmen komme fra andre kilder. Forskere arbejder derfor på at udvikle bedre metoder til at (4) ---- energien. Mange mener, at løsningen på længere sigt (5) ---- et tæt samarbejde med nabolandene.\n\nParçadaki (5) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "kigger på",
+      "griner af",
+      "sover i",
+      "ringer til",
+      "ligger i"
+     ],
+     "a": 4,
+     "e": "'Çözüm ... -de yatar' anlamı Dancada løsningen ligger i ... kalıbıyla verilir: løsningen ligger i et tæt samarbejde. kigge på 'bakmak', ringe til 'aramak', grine af 'gülmek', sove i 'içinde uyumak' cansız bir özne olan løsningen ile anlamsızdır. Kalıplaşmış fiil + edat öbekleri cloze'da yüksek verimli bilgi türüdür.",
+     "l": 2
+    },
+    {
+     "q": "Mange forældre er bekymrede (1) ----, hvor meget tid deres børn bruger foran skærme. Nyere undersøgelser (2) ---- dog, at billedet er mere nuanceret. Det afgørende er ikke kun skærmtiden, men også (3) ---- børnene bruger den til. Børn, (4) ---- bruger skærmen til at skabe noget, for eksempel til at programmere eller lave film, udvikler ofte nye færdigheder. Eksperter anbefaler derfor, at forældre (5) ---- interesserer sig for børnenes digitale aktiviteter i stedet for blot at forbyde dem.\n\nParçadaki (1) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "over",
+      "med",
+      "af",
+      "i",
+      "til"
+     ],
+     "a": 0,
+     "e": "være bekymret over / for 'için endişelenmek' kalıptır; seçeneklerde yalnız over vardır. Edat burada ardından gelen yan cümleye (hvor meget tid...) bağlanır. af, til, med ve i bu sıfatla kullanılmaz. Türkçedeki '-den endişelenmek' yapısı af'ı çağrıştırabilir; bu bir aktarma tuzağıdır.",
+     "l": 2
+    },
+    {
+     "q": "Mange forældre er bekymrede (1) ----, hvor meget tid deres børn bruger foran skærme. Nyere undersøgelser (2) ---- dog, at billedet er mere nuanceret. Det afgørende er ikke kun skærmtiden, men også (3) ---- børnene bruger den til. Børn, (4) ---- bruger skærmen til at skabe noget, for eksempel til at programmere eller lave film, udvikler ofte nye færdigheder. Eksperter anbefaler derfor, at forældre (5) ---- interesserer sig for børnenes digitale aktiviteter i stedet for blot at forbyde dem.\n\nParçadaki (2) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "viser",
+      "skjuler",
+      "glemmer",
+      "låner",
+      "sælger"
+     ],
+     "a": 0,
+     "e": "Araştırmaların bulgusu vise, at... ile sunulur: Nyere undersøgelser viser dog, at billedet er mere nuanceret. dog 'ancak' ebeveyn endişesine karşı yeni bir bulgu getirir. sælge 'satmak', skjule 'gizlemek', glemme 'unutmak', låne 'ödünç almak' at ile bulgu bildiren yan cümle kurmaz. Akademik metinlerin temel fiillerini (vise, påvise, tyde på) tanımak cloze'u hızlandırır.",
+     "l": 1
+    },
+    {
+     "q": "Mange forældre er bekymrede (1) ----, hvor meget tid deres børn bruger foran skærme. Nyere undersøgelser (2) ---- dog, at billedet er mere nuanceret. Det afgørende er ikke kun skærmtiden, men også (3) ---- børnene bruger den til. Børn, (4) ---- bruger skærmen til at skabe noget, for eksempel til at programmere eller lave film, udvikler ofte nye færdigheder. Eksperter anbefaler derfor, at forældre (5) ---- interesserer sig for børnenes digitale aktiviteter i stedet for blot at forbyde dem.\n\nParçadaki (3) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "hvem",
+      "der",
+      "som",
+      "hvad",
+      "hvis"
+     ],
+     "a": 3,
+     "e": "Boşluk dolaylı soru başlatır: 'çocukların onu ne için kullandığı' → hvad børnene bruger den til. Edat (til) yan cümlenin sonunda kalır; bu Dancanın tipik özelliğidir. hvem kişi sorar ve anlamı bozar; hvis iyelik bildirir; som ve der ilgi zamiridir ve önlerinde gönderme yapacakları bir isim yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Mange forældre er bekymrede (1) ----, hvor meget tid deres børn bruger foran skærme. Nyere undersøgelser (2) ---- dog, at billedet er mere nuanceret. Det afgørende er ikke kun skærmtiden, men også (3) ---- børnene bruger den til. Børn, (4) ---- bruger skærmen til at skabe noget, for eksempel til at programmere eller lave film, udvikler ofte nye færdigheder. Eksperter anbefaler derfor, at forældre (5) ---- interesserer sig for børnenes digitale aktiviteter i stedet for blot at forbyde dem.\n\nParçadaki (4) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "der",
+      "hvad",
+      "hvem",
+      "hvis",
+      "hvor"
+     ],
+     "a": 0,
+     "e": "İlgi zamiri Børn ismine gönderme yapar ve yan cümlede öznedir (çocuklar ekranı kullanır); özne ilgi zamiri der (ya da som) olur. hvis iyelik bildirir ve ardından isim ister; hvem ilgi zamiri olarak özne konumunda kullanılmaz; hvad 'ne', hvor 'nerede' anlamındadır. der yalnız özne olabildiği için burada tam yerindedir.",
+     "l": 1
+    },
+    {
+     "q": "Mange forældre er bekymrede (1) ----, hvor meget tid deres børn bruger foran skærme. Nyere undersøgelser (2) ---- dog, at billedet er mere nuanceret. Det afgørende er ikke kun skærmtiden, men også (3) ---- børnene bruger den til. Børn, (4) ---- bruger skærmen til at skabe noget, for eksempel til at programmere eller lave film, udvikler ofte nye færdigheder. Eksperter anbefaler derfor, at forældre (5) ---- interesserer sig for børnenes digitale aktiviteter i stedet for blot at forbyde dem.\n\nParçadaki (5) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "aktivere",
+      "aktive",
+      "aktivt",
+      "aktiv",
+      "aktiviteten"
+     ],
+     "a": 2,
+     "e": "Boşluk fiili (interesserer sig) niteleyen bir zarftır; Dancada sıfattan zarf çoğunlukla -t ekiyle yapılır: aktivt. Yan cümlede (at forældre ...) zarf çekimli fiilden önce gelir. aktiv ve aktive sıfat biçimleridir ve fiili nitelemez; aktiviteten isim, aktivere mastardır. Zarf/sıfat ayrımı ve yan cümlede zarfın yeri aynı soruda birlikte sınanır.",
+     "l": 3
+    },
+    {
+     "q": "Selvom undersøgelsen kun omfattede 50 deltagere, ----.\n\nCümleyi anlamca ve dil bilgisi bakımından en uygun biçimde tamamlayan hangisidir?",
+     "o": [
+      "deltog der over tusind personer",
+      "resultaterne giver et interessant udgangspunkt for videre forskning",
+      "fordi stikprøven var lille",
+      "derfor var stikprøven lille",
+      "giver resultaterne et interessant udgangspunkt for videre forskning"
+     ],
+     "a": 4,
+     "e": "Selvom 'olsa da' karşıtlık kurar: örneklem küçük ama sonuçlar değerli. Ayrıca yan cümle önde olduğu için ana cümlede V2 gereği fiil başa gelir: giver resultaterne. İkinci şık anlamca doğru ama söz dizimi yanlıştır (özne fiilden önce); derfor ve fordi sebep-sonuç kurar; bin katılımcı bilgisi yan cümleyle çelişir. Anlam + söz dizimi birlikte kontrol edilmelidir.",
+     "l": 3
+    },
+    {
+     "q": "Hvis kommunen ikke investerer i bedre cykelstier, ----.\n\nCümleyi anlamca ve dil bilgisi bakımından en uygun biçimde tamamlayan hangisidir?",
+     "o": [
+      "cykelstier er gode for miljøet",
+      "vil flere borgere fortsat tage bilen på arbejde",
+      "ville flere have cyklet sidste år",
+      "vil alle borgere straks begynde at cykle",
+      "cyklede alle borgere til arbejde i går"
+     ],
+     "a": 1,
+     "e": "Hvis + şimdiki zaman gerçek bir gelecek koşulu kurar; ana cümle gelecek bildirmeli ve olumsuz bir sonuç vermelidir: daha çok vatandaş arabaya binmeye devam edecek. Gerçek dışı geçmiş ve dünkü olay zaman uyumunu bozar; genel bilgi bildiren şık V2'yi de ihlal eder ve koşulla ilişkisizdir; herkesin bisiklete başlayacağını söyleyen şık mantığı tersine çevirir.",
+     "l": 2
+    },
+    {
+     "q": "----, besluttede hun alligevel at søge stillingen.\n\nCümleyi anlamca ve dil bilgisi bakımından en uygun biçimde tamamlayan hangisidir?",
+     "o": [
+      "Da ansøgningsfristen allerede var udløbet",
+      "Fordi hun var sikker på at få den",
+      "Eftersom alle havde bedt hende om det",
+      "Hvis hun får tid i morgen",
+      "Selvom hun ikke troede, at hun havde en chance"
+     ],
+     "a": 4,
+     "e": "Ana cümledeki alligevel 'yine de' bir engel ya da karşıtlık ister: Selvom hun ikke troede, at hun havde en chance. Fordi ve Eftersom sebep bildirir ve alligevel ile çelişir; başvuru süresinin dolmuş olması başvuruyu imkânsız kılar; Hvis ... i morgen gelecek koşulu, geçmiş zamanlı ana cümleyle uyuşmaz.",
+     "l": 2
+    },
+    {
+     "q": "Jo ældre befolkningen bliver, ----.\n\nCümleyi anlamca ve dil bilgisi bakımından en uygun biçimde tamamlayan hangisidir?",
+     "o": [
+      "desto større bliver udgifterne til sundhed",
+      "hverken unge eller gamle betaler skat",
+      "for at sundhedsvæsenet bliver billigere",
+      "selvom antallet af pensionister falder",
+      "derfor er fødselsraten høj"
+     ],
+     "a": 0,
+     "e": "Jo + karşılaştırma bir oran kurar ve ikinci parçanın desto (ya da jo) + karşılaştırma ile başlamasını ister: desto større bliver udgifterne. Diğer şıklar desto içermez; ayrıca yüksek doğum oranı yaşlanmayla çelişir, emekli sayısının azalması mantığa aykırıdır, amaç bildiren for at ve hverken ... eller orantı kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Hvis forskerne havde haft adgang til alle data, ----.\n\nCümleyi anlamca ve dil bilgisi bakımından en uygun biçimde tamamlayan hangisidir?",
+     "o": [
+      "vil resultaterne blive mere pålidelige",
+      "når resultaterne bliver mere pålidelige",
+      "ville resultaterne have været mere pålidelige",
+      "blev resultaterne offentliggjort i går",
+      "resultaterne ville have været mere pålidelige"
+     ],
+     "a": 2,
+     "e": "Hvis + havde haft geçmişe ait gerçek dışı koşul kurar; ana cümlede ville + have + ortaç gerekir ve yan cümle önde olduğu için fiil başa gelir: ville resultaterne have været. İkinci şıkta kip doğru ama V2 bozuktur; gelecek zaman gerçek dışılığı taşımaz; dünkü olay koşulla ilgisizdir; når'lı şık ana cümle değil, yan cümledir.",
+     "l": 3
+    },
+    {
+     "q": "Det nye lægemiddel bliver ikke sat i salg, ----.\n\nCümleyi anlamca ve dil bilgisi bakımından en uygun biçimde tamamlayan hangisidir?",
+     "o": [
+      "mens det sælges i alle butikker",
+      "da det blev sat i salg",
+      "fordi det allerede kan købes på alle apoteker",
+      "før alle kliniske forsøg er afsluttet",
+      "selvom forsøgene blev afsluttet for fem år siden"
+     ],
+     "a": 3,
+     "e": "Ana cümle olumsuz bir gelecek bildirir; mantıklı tamamlayıcı bir zaman sınırıdır: før alle kliniske forsøg er afsluttet 'tüm klinik denemeler bitmeden'. Beş yıl önce bitmiş denemeler gerekçeyi boşa çıkarır; 'zaten satılıyor' ve 'mağazalarda satılırken' ana cümleyle çelişir; da'lı şık geçmiş bir satış olayından söz eder ve olumsuz gelecekle uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "\"Det kan ikke udelukkes, at priserne vil stige yderligere.\"\n\nBu cümleye anlamca en yakın olan hangisidir?",
+     "o": [
+      "Priserne er holdt op med at stige.",
+      "Det er umuligt at forudsige benzinpriserne.",
+      "Det er helt sikkert, at priserne vil falde.",
+      "Priserne vil med sikkerhed ikke stige.",
+      "Det er muligt, at priserne vil stige endnu mere."
+     ],
+     "a": 4,
+     "e": "Det kan ikke udelukkes 'dışlanamaz' çift olumsuzlukla bir olasılık bildirir: 'mümkündür'. Doğru şık hem dereceyi (muligt) hem yönü (artış sürer) korur. Kesinlik bildiren şıklar dereceyi, düşüş ve durma bildiren şıklar yönü değiştirir; benzin fiyatlarından söz eden şık konuyu daraltıp kaydırır.",
+     "l": 2
+    },
+    {
+     "q": "\"Projektet blev gennemført trods manglende midler.\"\n\nBu cümleye anlamca en yakın olan hangisidir?",
+     "o": [
+      "Pengene manglede først, efter at projektet var gennemført.",
+      "Takket være store bevillinger blev projektet hurtigt gennemført.",
+      "Selvom der ikke var penge nok, blev projektet gennemført.",
+      "Projektet blev ikke gennemført, fordi der manglede penge.",
+      "Projektet bliver gennemført, hvis der findes penge."
+     ],
+     "a": 2,
+     "e": "trods 'e rağmen' karşıtlık bildirir; Selvom yan cümlesi aynı ilişkiyi kurar. Projenin bitmediğini söyleyen şık sonucu tersine çevirir; büyük ödenek şıkkı eksiklik bilgisini siler; zaman sırasını değiştiren şık olayların akışını bozar; gelecek koşul bildiren şık projenin tamamlanmış olduğu bilgisiyle çelişir.",
+     "l": 1
+    },
+    {
+     "q": "\"Ikke alle eksperter er enige i denne konklusion.\"\n\nBu cümleye anlamca en yakın olan hangisidir?",
+     "o": [
+      "Nogle eksperter er uenige i denne konklusion.",
+      "Ingen eksperter er enige i denne konklusion.",
+      "Alle eksperter accepterer denne konklusion.",
+      "Eksperterne har endnu ikke hørt om konklusionen.",
+      "Konklusionen blev udarbejdet af alle eksperter i fællesskab."
+     ],
+     "a": 0,
+     "e": "Ikke alle 'hepsi değil' kısmi olumsuzluktur: uzmanların bir kısmı katılmaz. Nogle ... er uenige bu anlamı birebir verir. Ingen 'hiçbiri' tam olumsuzluktur ve kapsamı genişletir; Alle accepterer anlamı tersine çevirir; duymamış olma ve birlikte hazırlama bilgileri cümlede yoktur. Kapsam sözcükleri (alle, nogle, ingen) yeniden ifade sorularının klasik tuzağıdır.",
+     "l": 2
+    },
+    {
+     "q": "Mange danskere sorterer i dag deres affald i flere forskellige fraktioner. ---- Plastik, der havner det forkerte sted, kan nemlig ødelægge en hel portion genbrugsmateriale. Kommunerne har derfor lanceret kampagner, der forklarer reglerne mere tydeligt.\n\nParagrafta boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Derfor er det ligegyldigt, hvordan man sorterer.",
+      "Affald blev tidligere brændt i store ovne.",
+      "Men sorteringen er kun nyttig, hvis den foregår korrekt.",
+      "Danmark har mange smukke strande.",
+      "Mange danskere cykler på arbejde."
+     ],
+     "a": 2,
+     "e": "Boşluktan sonraki cümle nemlig 'çünkü, zira' ile bir gerekçe verir: yanlış yere atılan plastik geri dönüşümü bozar. Demek ki boşlukta bu gerekçeyi gerektiren bir iddia olmalıdır: ayrıştırma ancak doğru yapılırsa yararlıdır. Plajlar ve bisiklet konu dışıdır; atıkların eskiden yakılması aynı alandan ama farklı odaktır; 'nasıl ayrıştırdığın önemsiz' sonraki cümlelerle çelişir.",
+     "l": 3
+    },
+    {
+     "q": "Søvn spiller en vigtig rolle for indlæring. Om natten bearbejder hjernen de oplysninger, vi har fået i løbet af dagen. ---- Studerende, der læser hele natten før en eksamen, klarer sig derfor ofte dårligere end forventet.\n\nParagrafta boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Derfor er det bedst at læse hele natten.",
+      "Mange studerende drikker kaffe om morgenen.",
+      "Drømme har været et emne for kunstnere i århundreder.",
+      "Eksamener afholdes ofte i juni.",
+      "Hvis vi sover for lidt, bliver denne proces forstyrret, og vi husker mindre."
+     ],
+     "a": 4,
+     "e": "Paragraf uykunun öğrenmedeki rolünü anlatır ve son cümlede derfor ile bir sonuç çıkarır: sabaha kadar çalışan öğrenciler beklenenden kötü sonuç alır. Boşluk bu sonucun gerekçesini vermelidir: az uyunca süreç bozulur. denne proces ifadesi önceki cümleye gönderme yapar. Kahve ve sınav tarihi konu dışıdır; 'bütün gece çalışmak en iyisi' sonla çelişir; rüyalar farklı odaktır.",
+     "l": 2
+    },
+    {
+     "q": "(I) Flere og flere virksomheder tilbyder deres medarbejdere en firedages arbejdsuge. (II) Formålet er at øge trivslen og mindske stress. (III) I flere forsøg har medarbejderne været lige så produktive som før. (IV) Danmarks første grundlov blev underskrevet i 1849. (V) Kritikere påpeger dog, at modellen er svær at indføre i brancher som sundhed og transport.\n\nParçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parçanın konusu dört günlük çalışma haftası, amacı, sonuçları ve eleştirileridir. IV numaralı cümle Danimarka anayasasının tarihine geçer; çalışma hayatıyla ya da modelle hiçbir bağı yoktur. V'deki modellen ifadesi I–III'te anlatılan uygulamaya gönderme yapar; IV çıkarıldığında III ile V arasındaki dog karşıtlığı doğrudan kurulur.",
+     "l": 1
+    },
+    {
+     "q": "(I) Danske folkebiblioteker har ændret sig markant de seneste år. (II) Ud over bøger tilbyder de nu værksteder, foredrag og hjælp til digitale selvbetjeningsløsninger. (III) Mange steder har bibliotekerne også åbent om aftenen uden personale. (IV) Bogtrykkerkunsten gjorde det muligt at fremstille bøger meget hurtigere end tidligere. (V) Udviklingen har gjort biblioteket til et vigtigt mødested i lokalsamfundet.\n\nParçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça günümüz Danimarka halk kütüphanelerinin nasıl değiştiğini anlatır: yeni hizmetler, uzun açılış saatleri, buluşma yeri işlevi. IV numaralı cümle 'kitap' sözcüğü nedeniyle ilgili görünür ama matbaanın tarihine kayarak odağı bozar. V'deki Udviklingen 'bu gelişme' II–III'e gönderme yapar. Yüzeysel kelime benzerliği bu soru tipinin klasik tuzağıdır.",
+     "l": 3
+    },
+    {
+     "q": "Mette: Kan du komme til mødet på torsdag?\nJonas: ----\nMette: Okay, så flytter vi det til fredag.\n\nDiyalogda boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Ja, torsdag passer mig perfekt.",
+      "Desværre ikke, jeg er til en konference hele torsdagen.",
+      "Mødet var meget interessant i går.",
+      "Tak, jeg har det fint.",
+      "Jeg har aldrig været i Aarhus."
+     ],
+     "a": 1,
+     "e": "Mette toplantıyı cumaya taşıdığına göre Jonas perşembe gelemeyeceğini söylemiş olmalıdır: Desværre ikke 'maalesef hayır' ve bir gerekçe. Perşembeyi kabul eden şık sonraki replikle çelişir; dünkü toplantı, Aarhus ve hâl hatır cevapları soruyla ilişkisizdir. Diyalogda boşluktan sonraki replik belirleyicidir.",
+     "l": 1
+    },
+    {
+     "q": "Kunde: Undskyld, kan jeg bytte denne jakke til en større størrelse?\nEkspedient: ----\nKunde: Tak, her er kvitteringen.\n\nDiyalogda boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Vi åbner først klokken ti i morgen.",
+      "Selvfølgelig, hvis du har kvitteringen med.",
+      "Du har allerede købt en ny bil.",
+      "Nej, vi bytter aldrig varer.",
+      "Jakken koster 800 kroner."
+     ],
+     "a": 1,
+     "e": "Müşteri teşekkür edip fişi uzatıyor; demek ki satıcı değişimi kabul etmiş ve fişi şart koşmuştur. Ret bildiren şık teşekkürle çelişir; araba ve açılış saati konu dışıdır; fiyat bilgisi fiş uzatmayı açıklamaz. Selvfølgelig 'elbette' ve hvis'li koşul, sonraki replikle birebir örtüşür.",
+     "l": 1
+    },
+    {
+     "q": "I mange danske byer er der i de senere år opstået såkaldte fællesspisninger, hvor naboer mødes og spiser aftensmad sammen en gang om ugen. Initiativet kommer typisk fra borgerne selv, men nogle kommuner støtter det økonomisk, fordi det kan modvirke ensomhed, især blandt ældre. Deltagerne betaler et mindre beløb, og maden laves på skift af frivillige. Ifølge arrangørerne er det ikke maden, men samværet, der får folk til at komme igen. Alligevel peger nogle på, at det kan være svært at tiltrække yngre deltagere, som ofte har travlt med arbejde og børn.\n\nParçanın ana fikri hangisidir?",
+     "o": [
+      "Yngre mennesker er de mest aktive deltagere.",
+      "Maden ved fællesspisninger er gratis og laves af professionelle kokke.",
+      "Fællesspisninger skaber fællesskab, men har svært ved at nå alle aldersgrupper.",
+      "Kommunerne har indført fællesspisninger i alle danske byer.",
+      "Ensomhed blandt ældre er blevet helt løst."
+     ],
+     "a": 2,
+     "e": "Parça ortak akşam yemeklerinin yalnızlığı azalttığını ve insanları bir araya getirdiğini anlatır, sonra Alligevel ile gençlere ulaşmanın zorluğunu belirtir. Ana fikir bu iki parçayı birleştirir. Girişimin genellikle vatandaşlardan geldiği yazılıdır; yemek ücretlidir ve gönüllüler pişirir; 'tamamen çözüldü' aşırı genellemedir; gençler en zor ulaşılan gruptur.",
+     "l": 2
+    },
+    {
+     "q": "I mange danske byer er der i de senere år opstået såkaldte fællesspisninger, hvor naboer mødes og spiser aftensmad sammen en gang om ugen. Initiativet kommer typisk fra borgerne selv, men nogle kommuner støtter det økonomisk, fordi det kan modvirke ensomhed, især blandt ældre. Deltagerne betaler et mindre beløb, og maden laves på skift af frivillige. Ifølge arrangørerne er det ikke maden, men samværet, der får folk til at komme igen. Alligevel peger nogle på, at det kan være svært at tiltrække yngre deltagere, som ofte har travlt med arbejde og børn.\n\nParçaya göre bazı belediyeler bu yemekleri neden maddi olarak destekler?",
+     "o": [
+      "fordi maden er sundere end på restauranter",
+      "fordi de kan mindske ensomhed",
+      "fordi de skaber nye arbejdspladser for kokke",
+      "fordi yngre familier har krævet det",
+      "fordi deltagerne betaler høj skat"
+     ],
+     "a": 1,
+     "e": "Metinde açıkça yazar: nogle kommuner støtter det økonomisk, fordi det kan modvirke ensomhed. Doğru şık modvirke yerine eş anlamlı mindske kullanan yeniden ifadedir. Aşçılara iş, yüksek vergi ve sağlıklı yemek metinde geçmez; genç aileler talep eden değil, ulaşılması zor olan gruptur.",
+     "l": 1
+    },
+    {
+     "q": "I mange danske byer er der i de senere år opstået såkaldte fællesspisninger, hvor naboer mødes og spiser aftensmad sammen en gang om ugen. Initiativet kommer typisk fra borgerne selv, men nogle kommuner støtter det økonomisk, fordi det kan modvirke ensomhed, især blandt ældre. Deltagerne betaler et mindre beløb, og maden laves på skift af frivillige. Ifølge arrangørerne er det ikke maden, men samværet, der får folk til at komme igen. Alligevel peger nogle på, at det kan være svært at tiltrække yngre deltagere, som ofte har travlt med arbejde og børn.\n\nParçaya göre aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Ifølge arrangørerne er samværet vigtigere for deltagerne end selve maden.",
+      "Deltagerne behøver ikke at betale noget.",
+      "Alle fællesspisninger er startet af kommunen.",
+      "Yngre deltagere kommer oftere end ældre.",
+      "Maden laves altid af den samme frivillige."
+     ],
+     "a": 0,
+     "e": "Metindeki det er ikke maden, men samværet, der får folk til at komme igen cümlesinin yeniden ifadesidir. Katılımcılar küçük bir ücret öder; girişim tipik olarak vatandaşlardan gelir (typisk ≠ alle); gençlere ulaşmak zordur; yemek gönüllüler tarafından sırayla (på skift) pişirilir, hep aynı kişi tarafından değil.",
+     "l": 3
+    },
+    {
+     "q": "I mange danske byer er der i de senere år opstået såkaldte fællesspisninger, hvor naboer mødes og spiser aftensmad sammen en gang om ugen. Initiativet kommer typisk fra borgerne selv, men nogle kommuner støtter det økonomisk, fordi det kan modvirke ensomhed, især blandt ældre. Deltagerne betaler et mindre beløb, og maden laves på skift af frivillige. Ifølge arrangørerne er det ikke maden, men samværet, der får folk til at komme igen. Alligevel peger nogle på, at det kan være svært at tiltrække yngre deltagere, som ofte har travlt med arbejde og børn.\n\nParçadaki \"modvirke\" sözcüğüne anlamca en yakın olan hangisidir?",
+     "o": [
+      "fejre",
+      "beskrive",
+      "skjule",
+      "forstærke",
+      "mindske"
+     ],
+     "a": 4,
+     "e": "modvirke 'karşı koymak, önlemek, azaltmak' anlamındadır; bağlamda yalnızlığa karşı etki etmek kastedilir, en yakın anlam mindske 'azaltmak'tır. forstærke 'güçlendirmek' tam tersidir; skjule 'gizlemek', beskrive 'betimlemek', fejre 'kutlamak' cümlenin mantığına uymaz. Ön ek mod- 'karşı' anlamı verir: modstand, modsætning, modvirke.",
+     "l": 1
+    },
+    {
+     "q": "Flere danske gymnasier har i de senere år indført regler om, at elevernes mobiltelefoner skal ligge i et skab i undervisningstiden. Tilhængerne mener, at reglerne forbedrer koncentrationen og det sociale liv i frikvartererne. Ifølge en række lærere taler eleverne mere sammen, når telefonerne ikke er til stede. Kritikerne påpeger dog, at et forbud ikke lærer de unge at styre deres eget forbrug, og at de vil møde de samme fristelser, når de begynder at studere eller arbejde. De foreslår i stedet, at skolerne underviser i digital dannelse, så eleverne selv lærer at sætte grænser.\n\nYazarın temel amacı hangisidir?",
+     "o": [
+      "at fremlægge argumenter både for og imod mobilforbud i gymnasiet",
+      "at bevise, at mobilforbud er ulovligt",
+      "at reklamere for et bestemt skab",
+      "at kritisere lærerne for dårlig undervisning",
+      "at forklare, hvordan en smartphone fungerer"
+     ],
+     "a": 0,
+     "e": "Metin önce taraftarların görüşünü (konsantrasyon, sosyal yaşam), sonra dog ile eleştirmenlerin görüşünü (öz denetim öğretilmiyor, dijital eğitim önerisi) sunar; yani iki tarafı dengeli biçimde aktarır. Yasaklara hukuki itiraz, telefonun işleyişi, öğretmen eleştirisi ve dolap reklamı metinde yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Flere danske gymnasier har i de senere år indført regler om, at elevernes mobiltelefoner skal ligge i et skab i undervisningstiden. Tilhængerne mener, at reglerne forbedrer koncentrationen og det sociale liv i frikvartererne. Ifølge en række lærere taler eleverne mere sammen, når telefonerne ikke er til stede. Kritikerne påpeger dog, at et forbud ikke lærer de unge at styre deres eget forbrug, og at de vil møde de samme fristelser, når de begynder at studere eller arbejde. De foreslår i stedet, at skolerne underviser i digital dannelse, så eleverne selv lærer at sætte grænser.\n\nParçaya göre eleştirmenlerin temel itirazı nedir?",
+     "o": [
+      "Eleverne taler mindre sammen uden telefoner.",
+      "Et forbud lærer ikke eleverne selv at styre deres brug af telefonen.",
+      "Forbuddet er for dyrt for skolerne.",
+      "Telefonerne bliver ofte stjålet fra skabene.",
+      "Lærerne bruger selv for meget tid på telefonen."
+     ],
+     "a": 1,
+     "e": "Eleştirmenlerin görüşü metinde açıktır: forbud ikke lærer de unge at styre deres eget forbrug. Doğru şık bunun eş anlamlı yeniden ifadesidir. Hırsızlık ve maliyet metinde geçmez; öğrencilerin daha AZ konuştuğu iddiası öğretmenlerin gözlemiyle çelişir; öğretmenlerin telefon kullanımı konu edilmez.",
+     "l": 3
+    },
+    {
+     "q": "Flere danske gymnasier har i de senere år indført regler om, at elevernes mobiltelefoner skal ligge i et skab i undervisningstiden. Tilhængerne mener, at reglerne forbedrer koncentrationen og det sociale liv i frikvartererne. Ifølge en række lærere taler eleverne mere sammen, når telefonerne ikke er til stede. Kritikerne påpeger dog, at et forbud ikke lærer de unge at styre deres eget forbrug, og at de vil møde de samme fristelser, når de begynder at studere eller arbejde. De foreslår i stedet, at skolerne underviser i digital dannelse, så eleverne selv lærer at sætte grænser.\n\nParçadan aşağıdakilerden hangisi çıkarılabilir?",
+     "o": [
+      "Digital dannelse undervises allerede på alle skoler.",
+      "Alle danske gymnasier har forbudt mobiltelefoner.",
+      "Kritikerne ønsker at forbyde mobiltelefoner på arbejdspladser.",
+      "Kritikerne mener, at problemet med mobilforbrug ikke forsvinder, når eleverne forlader gymnasiet.",
+      "Tilhængerne mener, at forbuddet skader det sociale liv."
+     ],
+     "a": 3,
+     "e": "Eleştirmenler gençlerin üniversitede ve iş hayatında aynı ayartmalarla karşılaşacağını söyler; demek ki sorun liseden çıkınca kaybolmaz. Flere 'birçok' demektir, alle değil; taraftarlar sosyal yaşamın İYİLEŞTİĞİNİ savunur; eleştirmenler yasak değil eğitim önerir; dijital eğitim öneri olarak sunulur, hâlihazırda her okulda olduğu söylenmez.",
+     "l": 3
+    },
+    {
+     "q": "Flere danske gymnasier har i de senere år indført regler om, at elevernes mobiltelefoner skal ligge i et skab i undervisningstiden. Tilhængerne mener, at reglerne forbedrer koncentrationen og det sociale liv i frikvartererne. Ifølge en række lærere taler eleverne mere sammen, når telefonerne ikke er til stede. Kritikerne påpeger dog, at et forbud ikke lærer de unge at styre deres eget forbrug, og at de vil møde de samme fristelser, når de begynder at studere eller arbejde. De foreslår i stedet, at skolerne underviser i digital dannelse, så eleverne selv lærer at sætte grænser.\n\nParça için en uygun başlık hangisidir?",
+     "o": [
+      "Nye regler for universiteter i Europa",
+      "Sådan bliver du en bedre lærer",
+      "Derfor taler unge aldrig sammen",
+      "Mobilforbud i gymnasiet: kontrol eller læring?",
+      "Smartphonens historie"
+     ],
+     "a": 3,
+     "e": "Başlık hem konuyu (lisede telefon yasağı) hem de metindeki iki görüş arasındaki gerilimi (dışarıdan kontrol mü, öz denetimi öğrenmek mi) yansıtmalıdır. Akıllı telefon tarihi ve öğretmenlik ipuçları konu dışıdır; 'gençler asla konuşmaz' aşırı genellemedir ve metne aykırıdır; Avrupa üniversiteleri metnin kapsamı dışındadır.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

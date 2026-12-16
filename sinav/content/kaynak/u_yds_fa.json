@@ -1,0 +1,1044 @@
+{
+ "id": "u_yds_fa",
+ "name": "YDS Farsça II",
+ "color": "0xFF115E59",
+ "topics": [
+  {
+   "id": "uyfa_dastur",
+   "title": "İleri dil bilgisi ve kelime: dilek kipi (subjonctif), edilgen, ezâfe, bileşik fiiller, akademik kelimeler",
+   "minutes": 8,
+   "summary": [
+    [
+     "YDS'de dil bilgisi ve kelime",
+     "Farsça YDS (e-YDS olarak da uygulanır) tamamen okumaya dayalı, beş seçenekli bir sınavdır. Kelime ve dil bilgisi sorularında temel çekimlerden çok B2–C1 düzeyindeki yapılar ölçülür: dilek kipini (التزامی) gerektiren bağlaçlar, geçmiş dilek kipi, gerçek dışı şart, şodan'lı edilgen, ezâfe zinciri, hafif fiilli bileşik fiiller ve Arapça kökenli akademik kelimeler."
+    ],
+    [
+     "Dilek kipini (التزامی) zorunlu kılan sözcükler",
+     "باید، شاید، ممکن است، می‌خواهم، امیدوارم، تا (amaç), قبل از اینکه, بدون اینکه, مگر اینکه, کاش, لازم است, بهتر است ve خواستن که yapısından sonra şimdiki dilek kipi gelir: be- + şimdiki kök + şahıs eki (بروم، بخوانی، بشود). قبل از اینکه geçmiş anlatımda da dilek kipini korur; Türk öğrencinin en sık hatasıdır."
+    ],
+    [
+     "Geçmiş dilek kipi ve şart",
+     "Geçmiş dilek kipi geçmiş ortaç + باشم/باشی/باشد ile kurulur (رفته باشد): 'gitmiş olabilir' türü tahminlerde ve شاید/ممکن است + tamamlanmış olayda kullanılır. Gerçek şart: اگر + dilek kipi, sonuç geniş/gelecek. Gerçek dışı geçmiş şart: اگر + miş'li geçmiş (گفته بودی), sonuç sürekli geçmiş (می‌کردم). کاش + miş'li geçmiş geçmişe dönük pişmanlıktır."
+    ],
+    [
+     "Edilgen yapı",
+     "Edilgen geçmiş ortaç + شدن ile kurulur: نوشته شد, ساخته می‌شود. Bileşik fiillerde کردن yerine شدن gelir: حل کرد → حل شد, انجام داد → انجام شد. Eylemi yapan توسط ya da به وسیلهٔ ile verilir. Gazete dilinde مورد استفاده قرار گرفتن, مورد بررسی قرار گرفتن gibi kalıplar edilgen anlam taşır."
+    ],
+    [
+     "Ezâfe",
+     "Ezâfe (-e) tamlayanı ve sıfatı başa bağlar; sıra Türkçenin tersidir: خانهٔ بزرگ دوستم 'arkadaşımın büyük evi'. Sıfat isme doğrudan bağlanır, tamlayan en sona gelir. Ünlüyle biten kelimede ezâfe ـهٔ ya da ـیِ ile yazılır (خانهٔ، دانشجوی). Belirsizlik -i alan isimde ezâfe kalkar: کتابی جالب."
+    ],
+    [
+     "Bileşik fiiller ve eşdizimler",
+     "Farsçada fiillerin büyük kısmı isim/sıfat + hafif fiil ile kurulur: تصمیم گرفتن, انجام دادن, تأثیر گذاشتن, به وجود آمدن, از بین رفتن, قرار گرفتن, به اجرا گذاشتن, اجازه دادن. Hafif fiil anlamı değiştirir: کار کردن 'çalışmak', کار داشتن 'işi olmak'. YDS'de doğru hafif fiili seçmek sık sorulur."
+    ],
+    [
+     "Akademik kelimeler",
+     "Gazete ve bilim dilinde Arapça kökenli kelimeler baskındır: افزایش/کاهش, توسعه, پژوهش, بررسی, تحلیل, نتیجه, علت, پیامد, بحران, اقدام, سیاست, محیط زیست. Türkçeyle ortak kökler (tesir, netice, illet) avantajdır ama anlam kayması olabilir: Farsça علت 'sebep' demektir, 'hastalık' değil."
+    ],
+    [
+     "Bağlaçlar",
+     "Zıtlık: اما، ولی، با این حال، با وجود اینکه، هرچند. Sebep: زیرا، چون، از آنجا که، به دلیل. Sonuç: بنابراین، از این رو، به همین دلیل، در نتیجه. Ekleme: علاوه بر این، همچنین. Karşıtlık: در حالی که، از سوی دیگر. Koşul: اگر، مگر اینکه، به شرط اینکه."
+    ],
+    [
+     "Türk öğrencinin tipik hataları",
+     "قبل از اینکه sonrasında geçmiş zaman kullanmak (قبل از اینکه خوردیم ×), ezâfe sırasını Türkçe gibi kurmak (دوستم خانه ×), bileşik fiilin edilgeninde کردن'i korumak (حل کرده شد ×), olumsuz geleceği yanlış yerleştirmek (اجرا خواهد نشد × → اجرا نخواهد شد), Türkçedeki 'dedi ki gidecek'i geçmişe kaydırmak."
+    ]
+   ],
+   "mustKnow": [
+    "باید، شاید، ممکن است، تا (amaç), قبل از اینکه, بدون اینکه, مگر اینکه, کاش sonrasında dilek kipi gelir.",
+    "Dilek kipi: be- + şimdiki kök + şahıs eki (بروم، بخورد); بودن ve داشتن'de باشم، داشته باشم.",
+    "Geçmiş dilek kipi: geçmiş ortaç + باشد (دیده باشد) — 'görmüş olabilir/olsun'.",
+    "Gerçek dışı geçmiş şart: اگر + miş'li geçmiş → sürekli geçmiş (اگر می‌دانستم/دانسته بودم، می‌گفتم).",
+    "Edilgen: geçmiş ortaç + شدن; bileşik fiilde کردن/دادن → شدن (حل شد، انجام شد).",
+    "Eylemi yapan توسط / به وسیلهٔ ile verilir.",
+    "Ezâfe sırası: baş isim + sıfat + tamlayan (تصمیم جدید وزارت فرهنگ).",
+    "Olumsuz gelecek: ن- yardımcı fiile gelir: نخواهد رفت, bileşik fiilde اجرا نخواهد شد.",
+    "Dolaylı anlatımda Farsça zamanı korur: گفت که فردا می‌رود 'yarın gideceğini söyledi'.",
+    "هر چه ... تر، ... تر = 'ne kadar ... o kadar'."
+   ],
+   "haps": [
+    {
+     "f": "قبل از اینکه + ?",
+     "b": "Her zaman dilek kipi: قبل از اینکه برویم (geçmiş anlatımda bile). بعد از اینکه ise bildirme kipi alır: بعد از اینکه رفتیم.",
+     "hot": true
+    },
+    {
+     "f": "Gerçek dışı geçmiş şart kalıbı",
+     "b": "اگر + miş'li geçmiş, sonuç sürekli geçmiş: اگر گفته بودی، کمکت می‌کردم.",
+     "hot": true
+    },
+    {
+     "f": "Bileşik fiillerin edilgeni",
+     "b": "حل کردن → حل شدن · انجام دادن → انجام شدن · اجرا کردن → اجرا شدن"
+    },
+    {
+     "f": "Sık hafif fiil eşdizimleri",
+     "b": "تصمیم گرفتن · تأثیر گذاشتن · به وجود آمدن · از بین رفتن · مورد استفاده قرار گرفتن · به اجرا گذاشتن"
+    },
+    {
+     "f": "'Kültür Bakanlığının yeni kararı'",
+     "b": "تصمیمِ جدیدِ وزارتِ فرهنگ (baş + sıfat + tamlayan)"
+    },
+    {
+     "f": "کاش ile zaman",
+     "b": "کاش بیایی (gelecek dileği) · کاش آمده بودی (geçmiş pişmanlık)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "برای حفظ سلامتی باید هر روز کمی ورزش ___.",
+     "o": [
+      "کرده بودید",
+      "می‌کنید",
+      "کرده‌اید",
+      "کردید",
+      "کنید"
+     ],
+     "a": 4,
+     "e": "باید 'meli/malı' kipindeki her cümlede ardından gelen fiil dilek kipindedir (التزامی). ورزش کردن bileşik fiilinde dilek kipi ورزش کنید (ya da بکنید) biçimindedir. می‌کنید bildirme kipinde geniş zamandır; کردید, کرده‌اید ve کرده بودید geçmiş zamanlardır ve باید ile kalıp oluşturmaz. Türkçedeki '-meli' ekini gördüğünüzde Farsçada باید + dilek kipini düşünün.",
+     "l": 1
+    },
+    {
+     "q": "آسمان ابری است؛ شاید امروز عصر باران ___.",
+     "o": [
+      "باریده بود",
+      "بارید",
+      "ببارد",
+      "می‌بارید",
+      "باریده است"
+     ],
+     "a": 2,
+     "e": "شاید 'belki' olasılık bildirir ve gelecekteki bir olay için dilek kipi ister: ببارد. بارید ve باریده است olayın gerçekleştiğini, باریده بود geçmişte daha önce olduğunu, می‌بارید geçmişte süren bir olayı anlatır; 'bugün akşam' ifadesiyle çelişir. Olasılık bildiren شاید، ممکن است، احتمال دارد ifadeleri dilek kipini çağırır.",
+     "l": 1
+    },
+    {
+     "q": "این رمان سال گذشته به زبان ترکی ترجمه ___.",
+     "o": [
+      "کرد",
+      "داد",
+      "زد",
+      "گرفت",
+      "شد"
+     ],
+     "a": 4,
+     "e": "Özne roman (این رمان) olduğu için eylem edilgendir: romanı biri çevirmiş, roman çevrilmiştir. Bileşik fiil ترجمه کردن'in edilgeni hafif fiil کردن yerine شدن getirilerek kurulur: ترجمه شد. ترجمه کرد etken anlam taşır ve 'roman çevirdi' gibi anlamsız bir cümle doğurur; داد، گرفت، زد bu isimle eşdizim kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "من می‌خواهم زبان فارسی را بهتر ___.",
+     "o": [
+      "یاد می‌گیرم",
+      "یاد گرفتم",
+      "یاد گرفته‌ام",
+      "یاد بگیرم",
+      "یاد گرفته بودم"
+     ],
+     "a": 3,
+     "e": "خواستن fiili başka bir fiil aldığında ikinci fiil dilek kipine girer: می‌خواهم یاد بگیرم 'öğrenmek istiyorum'. Türkçede mastar kullanılır, Farsçada ise şahıs ekli dilek kipi gelir; bu, Türk öğrencinin en sık atladığı kuraldır. یاد گرفتم ve یاد گرفته‌ام geçmiş, یاد می‌گیرم geniş zaman, یاد گرفته بودم miş'li geçmiştir.",
+     "l": 1
+    },
+    {
+     "q": "دولت برای حل مشکل ترافیک تصمیم تازه‌ای ___.",
+     "o": [
+      "کرد",
+      "خورد",
+      "گرفت",
+      "زد",
+      "داد"
+     ],
+     "a": 2,
+     "e": "'Karar vermek' Farsçada تصمیم گرفتن bileşik fiiliyle kurulur; Türkçedeki 'vermek' fiiline bakıp داد seçmek tipik bir aktarım hatasıdır. کرد, زد ve خورد bu isimle eşdizim oluşturmaz. Bileşik fiillerde anlam hafif fiile göre değiştiğinden, kelimeyi mutlaka hafif fiiliyle birlikte ezberleyin: تصمیم گرفتن, اجازه دادن, تأثیر گذاشتن.",
+     "l": 1
+    },
+    {
+     "q": "اگر فردا وقت داشته باشم، حتماً به دیدن شما ___.",
+     "o": [
+      "می‌آیم",
+      "آمدم",
+      "می‌آمدم",
+      "آمده بودم",
+      "آمده باشم"
+     ],
+     "a": 0,
+     "e": "Gerçekleşmesi mümkün bir gelecek koşulu اگر + dilek kipi (داشته باشم) ile kurulur; sonuç cümlesi geniş zaman ya da gelecek zamanla gelir: می‌آیم. آمدم ve آمده بودم geçmiştir; می‌آمدم gerçek dışı şartın sonucudur ve 'gelirdim' anlamı verir; آمده باشم geçmiş dilek kipidir. Koşulun türü (gerçek / gerçek dışı) sonuç fiilinin biçimini belirler.",
+     "l": 1
+    },
+    {
+     "q": "«Arkadaşımın büyük evi» ifadesinin Farsça karşılığı hangisidir?",
+     "o": [
+      "دوست بزرگ خانه‌ام",
+      "خانهٔ دوستم بزرگ",
+      "دوستم خانهٔ بزرگ",
+      "خانهٔ بزرگ دوستم",
+      "بزرگ خانهٔ دوستم"
+     ],
+     "a": 3,
+     "e": "Farsça ezâfe zincirinde sıralama Türkçenin tersidir: baş isim (خانه) + sıfat (بزرگ) + tamlayan (دوستم). Türkçe gibi tamlayanı öne almak (دوستم خانه) yanlıştır. خانهٔ دوستم بزرگ ezâfesiz yüklem kurar ve 'arkadaşımın evi büyük(tür)' cümlesine dönüşür; دوست بزرگ خانه‌ام ise 'evimin büyük arkadaşı' gibi anlamsız bir tamlamadır.",
+     "l": 1
+    },
+    {
+     "q": "کدام کلمه متضاد «افزایش» است؟",
+     "o": [
+      "گسترش",
+      "کاهش",
+      "پیشرفت",
+      "رشد",
+      "توسعه"
+     ],
+     "a": 1,
+     "e": "افزایش 'artış' demektir; zıt anlamlısı کاهش 'azalış'tır. رشد 'büyüme', گسترش 'yayılma, genişleme', توسعه 'kalkınma' ve پیشرفت 'ilerleme' anlamca افزایش'e yakındır, zıt değildir. Ekonomi ve nüfus haberlerinde افزایش یافتن / کاهش یافتن çifti çok sık geçer; ikisinin de یافتن hafif fiiliyle kullanıldığına dikkat edin.",
+     "l": 1
+    },
+    {
+     "q": "او سرما خورده بود، ___ به سر کار رفت.",
+     "o": [
+      "اگر",
+      "بنابراین",
+      "با این حال",
+      "زیرا",
+      "به همین دلیل"
+     ],
+     "a": 2,
+     "e": "Hasta olmak işe gitmemeyi gerektirir; kişinin yine de işe gitmesi beklenenin tersidir. با این حال 'buna rağmen, yine de' bu zıtlığı kurar. به همین دلیل ve بنابراین 'bu yüzden' sonuç bildirir ve 'hasta olduğu için işe gitti' gibi mantıksız bir bağ kurar; زیرا sebep, اگر koşul bildirir. Bağlaç sorusunda iki cümlenin beklenen ve gerçek ilişkisini karşılaştırın.",
+     "l": 1
+    },
+    {
+     "q": "وقتی ما به ایستگاه رسیدیم، قطار ___ بود.",
+     "o": [
+      "خواهد رفت",
+      "رفته",
+      "می‌رود",
+      "برود",
+      "رفت"
+     ],
+     "a": 1,
+     "e": "Geçmişteki bir olaydan (istasyona varmamız) daha önce tamamlanmış başka bir olay miş'li geçmişle (ماضی بعید) anlatılır: رفته بود 'gitmişti'. Boşluktan sonraki بود bu yapının ikinci parçasıdır; yalnızca geçmiş ortaç رفته onunla birleşir. می‌رود, برود, رفت ve خواهد رفت biçimleri بود ile birleşemez.",
+     "l": 1
+    },
+    {
+     "q": "این پروژه باید تا پایان ماه انجام ___.",
+     "o": [
+      "بکند",
+      "بگیرد",
+      "بیاید",
+      "شود",
+      "بزند"
+     ],
+     "a": 3,
+     "e": "Özne proje (این پروژه) olduğuna göre edilgen gerekir: انجام دادن → انجام شدن. باید dilek kipi istediği için شود olur: 'ay sonuna kadar yapılmalıdır'. بکند etken anlam verir ve انجام ile eşdizim kurmaz; بگیرد, بزند, بیاید da bu isimle bileşik fiil oluşturmaz. Bileşik fiilin edilgeninde hafif fiil شدن'e dönüşür.",
+     "l": 1
+    },
+    {
+     "q": "قبل از اینکه هوا تاریک ___، به خانه برگشتیم.",
+     "o": [
+      "خواهد شد",
+      "شود",
+      "شد",
+      "شده بود",
+      "می‌شد"
+     ],
+     "a": 1,
+     "e": "قبل از اینکه 'meden önce' bağlacı, anlatı geçmişte olsa bile her zaman şimdiki dilek kipini ister: قبل از اینکه تاریک شود. Türkçede 'hava kararmadan önce döndük' geçmiş bağlamda kurulduğu için öğrenciler شد'u seçer; bu YDS'nin en sevdiği tuzaktır. Buna karşılık بعد از اینکه bildirme kipi alır: بعد از اینکه تاریک شد.",
+     "l": 2
+    },
+    {
+     "q": "معلم از دانش‌آموزان خواست که تکالیفشان را تا فردا ___.",
+     "o": [
+      "انجام دهند",
+      "انجام می‌دادند",
+      "انجام دادند",
+      "انجام خواهند داد",
+      "انجام داده بودند"
+     ],
+     "a": 0,
+     "e": "خواستن که 'istedi ki' yapısı bir istek ya da talimat bildirir ve yan cümle dilek kipine girer: انجام دهند. Ana fiil geçmişte (خواست) olsa da yan cümlenin dilek kipi değişmez. انجام دادند ve انجام داده بودند talimatın yerine getirildiğini, انجام می‌دادند alışkanlığı, انجام خواهند داد kesin geleceği bildirir; istek anlamını taşımaz.",
+     "l": 2
+    },
+    {
+     "q": "اگر دیروز به من گفته بودی، حتماً کمکت ___.",
+     "o": [
+      "می‌کردم",
+      "بکنم",
+      "خواهم کرد",
+      "کنم",
+      "کرده باشم"
+     ],
+     "a": 0,
+     "e": "Koşul cümlesindeki miş'li geçmiş (گفته بودی) geçmişte gerçekleşmemiş bir durumu, yani gerçek dışı şartı anlatır; sonuç cümlesi sürekli geçmişle kurulur: کمکت می‌کردم 'sana yardım ederdim'. کنم ve بکنم dilek kipidir, کرده باشم geçmiş dilek kipidir, خواهم کرد gerçek gelecektir; hiçbiri gerçek dışı sonuç bildirmez. Kalıbı bütün olarak ezberleyin.",
+     "l": 3
+    },
+    {
+     "q": "ممکن است او نامه را تا حالا ___.",
+     "o": [
+      "دریافت کرده بود",
+      "دریافت می‌کرد",
+      "دریافت کرده باشد",
+      "دریافت خواهد کرد",
+      "دریافت کرد"
+     ],
+     "a": 2,
+     "e": "ممکن است olasılık bildirir ve dilek kipi ister; تا حالا 'şimdiye kadar' ise eylemin tamamlanmış olmasını gerektirir. Bu iki koşulu birlikte karşılayan biçim geçmiş dilek kipidir: دریافت کرده باشد 'almış olabilir'. Şimdiki dilek kipi (دریافت کند) gelecek olasılık bildirir; bildirme kipindeki geçmiş ve gelecek biçimleri ممکن است ile kalıp kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "کتابی ___ دیروز از کتاب‌فروشی خریدم، بسیار خواندنی است.",
+     "o": [
+      "تا",
+      "چون",
+      "چه",
+      "که",
+      "اگر"
+     ],
+     "a": 3,
+     "e": "İlgi cümlesi Farsçada nitelenen isme eklenen belirleyici -ی ve ardından gelen که ile kurulur: کتابی که خریدم 'aldığım kitap'. Türkçede sıfat-fiil öne geldiği hâlde Farsçada ilgi cümlesi ismin arkasına gelir. چه soru/ünlem, تا amaç, اگر koşul, چون sebep bildirir; hiçbiri isim niteleyen yan cümle kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "علی گفت که فردا برای کار به تبریز ___.",
+     "o": [
+      "رفته بود",
+      "برو",
+      "رفت",
+      "رفته باشد",
+      "می‌رود"
+     ],
+     "a": 4,
+     "e": "Farsça dolaylı anlatımda, Türkçedeki gibi zaman çoğunlukla korunur; Ali'nin doğrudan sözü 'Yarın Tebriz'e gidiyorum' olduğundan aktarım 'گفت که فردا ... می‌رود' olur. رفته بود ve رفت geçmişe kaydırarak فردا ile çelişir; برو emir kipidir ve 'git' anlamı verir; رفته باشد geçmiş dilek kipidir. Zaman zarfını (فردا) fiil zamanıyla karşılaştırın.",
+     "l": 2
+    },
+    {
+     "q": "___ هوا بسیار سرد بود، مسابقه طبق برنامه برگزار شد.",
+     "o": [
+      "چون",
+      "بنابراین",
+      "با وجود اینکه",
+      "به همین دلیل",
+      "از آنجا که"
+     ],
+     "a": 2,
+     "e": "Soğuk hava yarışmanın ertelenmesini düşündürür; yarışmanın yine de planlandığı gibi yapılması beklenenin tersidir. با وجود اینکه 'rağmen' bu ilişkiyi kurar. چون ve از آنجا که sebep bildirir ve 'soğuk olduğu için programa göre yapıldı' gibi tuhaf bir anlam doğurur; به همین دلیل ve بنابراین cümle başında sonuç bildirir ve yan cümle kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "این روش اکنون در بسیاری از بیمارستان‌ها مورد استفاده ___.",
+     "o": [
+      "قرار می‌گیرد",
+      "می‌آید",
+      "می‌زند",
+      "می‌دهد",
+      "می‌کند"
+     ],
+     "a": 0,
+     "e": "مورد ... قرار گرفتن kalıbı resmî ve akademik Farsçada edilgen anlam verir: مورد استفاده قرار می‌گیرد 'kullanılır', مورد بررسی قرار گرفت 'incelendi'. Etken karşılığı مورد استفاده قرار دادن'dır. می‌کند, می‌دهد, می‌زند ve می‌آید bu kalıpla birleşmez. Akademik metinlerde bu yapı çok sık geçtiği için hem cloze hem çeviri sorularında tanınması gerekir.",
+     "l": 3
+    },
+    {
+     "q": "با گسترش اینترنت، فرصت‌های شغلی تازه‌ای به وجود ___.",
+     "o": [
+      "داده است",
+      "زده است",
+      "کرده است",
+      "گرفته است",
+      "آمده است"
+     ],
+     "a": 4,
+     "e": "به وجود آمدن 'ortaya çıkmak, doğmak' geçişsiz bir bileşik fiildir; etken karşılığı به وجود آوردن 'ortaya çıkarmak'tır. Özne 'yeni iş fırsatları' olduğundan geçişsiz biçim gerekir: به وجود آمده است. کرده, داده, گرفته ve زده bu kalıpla eşdizim oluşturmaz. Zıt anlamlısı از بین رفتن 'yok olmak' da aynı tipte bir geçişsiz bileşik fiildir.",
+     "l": 2
+    },
+    {
+     "q": "او زودتر از خانه بیرون رفت تا به قطار ساعت هفت ___.",
+     "o": [
+      "برسد",
+      "رسید",
+      "می‌رسید",
+      "رسیده بود",
+      "خواهد رسید"
+     ],
+     "a": 0,
+     "e": "تا bağlacı burada amaç bildirir ('yetişmek için, yetişsin diye') ve amaç cümlesi dilek kipiyle kurulur: برسد. Ana cümlenin geçmişte olması (رفت) amaç cümlesinin kipini değiştirmez. رسید ve رسیده بود eylemin gerçekleştiğini, می‌رسید süreği, خواهد رسید kesin geleceği bildirir. تا aynı zamanda 'kadar' anlamına da gelebildiğinden bağlamdaki amaç ilişkisini doğrulayın.",
+     "l": 2
+    },
+    {
+     "q": "کاش دیروز برای امتحان بیشتر ___!",
+     "o": [
+      "درس بخوانم",
+      "درس خواندم",
+      "درس خواهم خواند",
+      "درس می‌خوانم",
+      "درس خوانده بودم"
+     ],
+     "a": 4,
+     "e": "کاش 'keşke' ile geçmişe ait gerçekleşmemiş bir dilek, yani pişmanlık miş'li geçmişle (ya da sürekli geçmişle) anlatılır: کاش درس خوانده بودم 'keşke ders çalışsaydım'. درس بخوانم şimdiki dilek kipidir ve geleceğe dönük dilek bildirir (کاش فردا بیایی); bildirme kipindeki geniş, geçmiş ve gelecek zamanlar کاش ile kullanılmaz. دیروز zarfı geçmişe dönük biçimi zorunlu kılar.",
+     "l": 3
+    },
+    {
+     "q": "این مسجد در قرن هفدهم ___ معماران اصفهانی ساخته شد.",
+     "o": [
+      "مانند",
+      "توسط",
+      "دربارهٔ",
+      "بدون",
+      "برای"
+     ],
+     "a": 1,
+     "e": "Edilgen cümlede (ساخته شد) eylemi yapanı belirtmek için resmî dilde توسط ya da به وسیلهٔ kullanılır: 'İsfahanlı mimarlar tarafından yapıldı'. برای amaç ya da yarar ('için'), دربارهٔ konu ('hakkında'), بدون yokluk ('-sız'), مانند benzetme ('gibi') bildirir. Türkçedeki 'tarafından' kalıbını Farsçada توسط ile eşleyin.",
+     "l": 2
+    },
+    {
+     "q": "فردا به کوه می‌رویم، مگر اینکه باران ___.",
+     "o": [
+      "بارید",
+      "خواهد بارید",
+      "می‌بارد",
+      "ببارد",
+      "باریده بود"
+     ],
+     "a": 3,
+     "e": "مگر اینکه 'meğer ki, …mezse' anlamında bir istisna koşulu kurar ve her zaman dilek kipi ister: مگر اینکه باران ببارد 'yağmur yağmazsa (yağmadıkça)'. Bildirme kipindeki بارید, می‌بارد, باریده بود ve خواهد بارید bu bağlaçla kullanılmaz. Benzer biçimde به شرط اینکه 'şartıyla' ve بدون اینکه 'meden' de dilek kipiyle kurulur.",
+     "l": 2
+    },
+    {
+     "q": "کدام جمله از نظر دستوری نادرست است؟",
+     "o": [
+      "او بدون اینکه خداحافظی کند، رفت.",
+      "باید قبل از رفتن به من خبر بدهی.",
+      "قبل از اینکه غذا را خوردیم، دست‌هایمان را شستیم.",
+      "شاید او هنوز نامه را نخوانده باشد.",
+      "امیدوارم حال شما خوب باشد."
+     ],
+     "a": 2,
+     "e": "قبل از اینکه geçmiş anlatımda bile dilek kipi ister; doğrusu 'قبل از اینکه غذا را بخوریم، دست‌هایمان را شستیم' olmalıdır. Öteki cümlelerde بدون اینکه + dilek kipi (کند), باید + dilek kipi (بدهی), شاید + geçmiş dilek kipi (نخوانده باشد) ve امیدوارم + dilek kipi (باشد) doğru kullanılmıştır. Hatalı cümle sorusunda her seçenekte tetikleyici bağlacı bulun ve fiilin kipini denetleyin.",
+     "l": 3
+    },
+    {
+     "q": "«پژوهشگران این موضوع را به دقت بررسی کردند.» جمله‌ای که معنای آن نزدیک‌تر است کدام است؟",
+     "o": [
+      "پژوهشگران این موضوع را فراموش کردند.",
+      "پژوهشگران این موضوع را از دیگران پنهان کردند.",
+      "پژوهشگران این موضوع را رد کردند.",
+      "پژوهشگران این موضوع را نادیده گرفتند.",
+      "پژوهشگران این موضوع را با دقت مورد مطالعه قرار دادند."
+     ],
+     "a": 4,
+     "e": "بررسی کردن 'incelemek' demektir; مورد مطالعه قرار دادن 'üzerinde çalışmak, incelemeye almak' aynı anlamı akademik bir kalıpla verir ve به دقت / با دقت 'dikkatle' karşılığı da korunmuştur. نادیده گرفتن 'görmezden gelmek', رد کردن 'reddetmek', پنهان کردن 'gizlemek', فراموش کردن 'unutmak' anlamca karşıt ya da ilgisizdir. Yakın anlam sorularında doğru seçenek genellikle başka bir kalıpla yeniden ifade eder.",
+     "l": 2
+    },
+    {
+     "q": "«Bu sorun hükümet tarafından çözülmelidir.» cümlesinin Farsça karşılığı hangisidir?",
+     "o": [
+      "اگر دولت این مشکل را حل کند.",
+      "این مشکل باید توسط دولت حل شود.",
+      "این مشکل توسط دولت حل شده بود.",
+      "این مشکل باید دولت را حل کند.",
+      "دولت این مشکل را حل کرده است."
+     ],
+     "a": 1,
+     "e": "Türkçe cümlede üç öğe var: zorunluluk (-meli), edilgenlik (çözülmek) ve eylemi yapan (hükümet tarafından). Farsçada bunlar باید + edilgen dilek kipi (حل شود) + توسط دولت ile karşılanır. 'Sorun hükümeti çözmeli' anlamsızdır; حل کرده است ve حل شده بود zorunluluğu atıp geçmiş bildirir; son seçenek yalnızca bir koşul yan cümlesidir. Çeviri sorusunda kip, çatı ve zaman üçlüsünü tek tek eşleyin.",
+     "l": 3
+    },
+    {
+     "q": "«اگر زودتر حرکت کرده بودیم، به هواپیما می‌رسیدیم.» cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Erken yola çıktığımız için uçağa yetiştik.",
+      "Daha erken yola çıkarsak uçağa yetişiriz.",
+      "Daha erken yola çıksaydık uçağa yetişirdik.",
+      "Erken yola çıkıp uçağa yetişeceğiz.",
+      "Daha erken yola çıkmamıza rağmen uçağı kaçırdık."
+     ],
+     "a": 2,
+     "e": "اگر + miş'li geçmiş (حرکت کرده بودیم) ve sürekli geçmiş sonuç (می‌رسیدیم) gerçek dışı geçmiş şart kalıbıdır: olay gerçekleşmemiştir, yani uçak kaçırılmıştır. Türkçede bu '-saydık, -irdik' ile karşılanır. 'Çıkarsak yetişiriz' gerçek gelecek koşuldur; 'çıktığımız için yetiştik' olayın gerçekleştiğini söyler; 'rağmen kaçırdık' bağlacı değiştirir; son seçenek gelecek plan bildirir.",
+     "l": 3
+    },
+    {
+     "q": "دولت برای مقابله با بیکاری، طرح‌های تازه‌ای را به ___ گذاشت.",
+     "o": [
+      "خواب",
+      "راه",
+      "یاد",
+      "اجرا",
+      "کار"
+     ],
+     "a": 3,
+     "e": "به اجرا گذاشتن 'uygulamaya koymak' resmî dilin yerleşik bir bileşik fiilidir; به اجرا درآمدن 'uygulamaya girmek' de aynı ailedendir. به خواب, به یاد, به راه ve به کار öbekleri گذاشتن ile bu anlamı kurmaz (به راه انداختن ve به کار بردن farklı hafif fiillerle kullanılır). Akademik ve gazete metinlerinde bu tür edatlı bileşik fiiller kelime sorularının çekirdeğidir.",
+     "l": 3
+    },
+    {
+     "q": "«Kültür Bakanlığının yeni kararı» ifadesinin Farsça karşılığı hangisidir?",
+     "o": [
+      "جدید تصمیم وزارت فرهنگ",
+      "فرهنگ وزارت جدید تصمیم",
+      "تصمیم وزارت جدید فرهنگ",
+      "تصمیم جدید وزارت فرهنگ",
+      "وزارت فرهنگ تصمیم جدید"
+     ],
+     "a": 3,
+     "e": "Ezâfe zincirinde sıfat nitelediği isme hemen bağlanır, tamlayan en sona gelir: تصمیمِ جدیدِ وزارتِ فرهنگ. تصمیم وزارت جدید فرهنگ dil bilgisi bakımından mümkündür, ama 'yeni' sıfatını bakanlığa bağlar ve 'yeni kültür bakanlığının kararı' anlamı verir; tuzak budur. Türkçe sıralamayı izleyen diğer seçenekler Farsça yapıya aykırıdır.",
+     "l": 3
+    },
+    {
+     "q": "پرستار با دقت به بیمار دارو ___.",
+     "o": [
+      "خوراند",
+      "بخورد",
+      "خورانده شد",
+      "خورد",
+      "خوردند"
+     ],
+     "a": 0,
+     "e": "Hemşire ilacı kendisi içmiyor, hastaya içiriyor: ettirgen anlam. خوردن fiilinin ettirgeni -اندن ekiyle خوراندن olur (geçmiş: خوراند). خورد hemşirenin kendisinin içtiğini, خورانده شد edilgeni ('içirildi'), بخورد dilek kipini, خوردند çoğul özneyi bildirir. -اندن/-انیدن ettirgen eki (خوراندن, رساندن, ترساندن) Farsçada ettirgen kurmanın temel yoludur.",
+     "l": 3
+    },
+    {
+     "q": "تا حالا به شهر اصفهان ___؟",
+     "o": [
+      "بروید",
+      "خواهید رفت",
+      "رفته بودید",
+      "می‌روید",
+      "رفته‌اید"
+     ],
+     "a": 4,
+     "e": "تا حالا 'şimdiye kadar' ile yaşantı sorulur ve Farsçada bu anlam yakın geçmiş (ماضی نقلی) ile verilir: رفته‌اید 'gittiniz mi (hiç)'. می‌روید geniş zaman, بروید dilek kipi, رفته بودید geçmişteki bir noktadan önceki olayı, خواهید رفت geleceği bildirir. Türkçedeki 'hiç … gittiniz mi?' sorusunu Farsçada ماضی نقلی ile karşılayın.",
+     "l": 2
+    },
+    {
+     "q": "هر چه بیشتر تمرین کنی، ___.",
+     "o": [
+      "مهارتت بیشتر می‌شود",
+      "بیشتر تمرین کردی",
+      "تمرین نکن",
+      "مهارتت کمتر می‌شود",
+      "مهارت داشتی"
+     ],
+     "a": 0,
+     "e": "هر چه + karşılaştırma + ...، + karşılaştırma kalıbı 'ne kadar ... o kadar' anlamında orantı kurar; ikinci yarı da karşılaştırma sıfatı (بیشتر) ve bildirme kipiyle gelir. مهارتت کمتر می‌شود biçimce uygun ama mantıkça çelişkilidir; مهارت داشتی ve بیشتر تمرین کردی geçmiş zamanlıdır ve orantı kurmaz; تمرین نکن emir kipidir. Kalıbın iki yarısında da '-تر' arayın.",
+     "l": 2
+    },
+    {
+     "q": "«Bu yasa önümüzdeki yıl uygulanmayacak.» cümlesinin Farsça karşılığı hangisidir?",
+     "o": [
+      "این قانون سال آینده اجرا نشود.",
+      "این قانون سال آینده اجرا نخواهد شد.",
+      "این قانون سال آینده اجرا نشده بود.",
+      "این قانون سال آینده اجرا نمی‌شد.",
+      "این قانون سال آینده اجرا خواهد نشد."
+     ],
+     "a": 1,
+     "e": "Gelecek zaman خواستن yardımcı fiili + geçmiş kökle kurulur ve olumsuzluk eki ن- yardımcı fiile gelir: نخواهد شد. Bileşik fiilde isim öğesi (اجرا) önde kalır: اجرا نخواهد شد. خواهد نشد olumsuzluğu yanlış yere koyar; نشده بود miş'li geçmiş, نمی‌شد sürekli geçmiş, نشود dilek kipidir ve 'uygulanmayacak' kesinliğini vermez.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyfa_khandan",
+   "title": "Cloze, cümle tamamlama, paragraf ve okuma parçaları",
+   "minutes": 9,
+   "summary": [
+    [
+     "Okuma becerisinin ağırlığı",
+     "Farsça YDS ve e-YDS kitapçığının büyük bölümü okumaya dayanır: cloze, cümle tamamlama, yakın anlamlı cümle, diyalog tamamlama, paragraf tamamlama, anlam bütünlüğünü bozan cümle ve okuma parçası soruları. Metinler gazete, popüler bilim, toplum ve kültür alanlarından seçilir; hedef düzey B2–C1'dir."
+    ],
+    [
+     "Cloze testi",
+     "Kısa bir Farsça metinde 3–5 boşluk vardır: bağlaç (اما، به همین دلیل، با این حال), hafif fiil ya da bileşik fiil öğesi, edat (دربارهٔ، توسط، برخلاف) ve kip (dilek kipi). Önce metnin tamamı okunur, sonra her boşluğun iki yanındaki ilişki adlandırılır."
+    ],
+    [
+     "Cümle tamamlama",
+     "Verilen yarının bağlacı ve kipi tamamlayıcıyı belirler: با اینکه/هرچند → beklenenin tersi; اگر + dilek kipi → gelecek sonuç; اگر + miş'li geçmiş → sürekli geçmiş sonuç; هر چه ... تر → orantı. Anlam yönü (artış/azalış) ve zaman uyumu birlikte denetlenir."
+    ],
+    [
+     "Yakın anlam ve diyalog",
+     "Yakın anlam sorusunda derece ve aşama kayması aranır: به تعویق افتادن 'ertelenmek' ≠ لغو شدن 'iptal edilmek'; به ندرت 'nadiren' ≠ هرگز 'asla'. Diyalogda boşluktan sonraki replik en güçlü ipucudur; nezaket düzeyi (شما/تو) de uyumlu olmalıdır."
+    ],
+    [
+     "Paragraf tamamlama",
+     "Sondaki boşluk sonuç/öneri (بنابراین، از این رو، بهتر است) ister; ortadaki boşluk geçiş cümlesidir ve sonraki cümlenin gönderme sözcükleri (این، چنین، به همین دلیل) içeriğini ele verir."
+    ],
+    [
+     "Anlam bütünlüğünü bozan cümle",
+     "Beş cümleden biri konu birliğini bozar; çoğu zaman paragrafın anahtar kelimesini (زبان، فرش، ورزش) taşır ama alt konuyu (maliyet, mimari, popülerlik) değiştirir. Ana fikir ilk ve son cümleden çıkarılır."
+    ],
+    [
+     "Okuma parçaları",
+     "Soru kökleri: مطابق متن است / نیست، موضوع اصلی، بهترین عنوان، نگرش نویسنده، معنای واژه، نقش جمله. Her cevap için metinde kanıt cümlesi bulunur; همیشه، هرگز، همهٔ، کاملاً gibi mutlak ifadeler çoğunlukla çeldiricidir."
+    ],
+    [
+     "Sık hatalar",
+     "Türkçeyle ortak Arapça kökenli kelimelere Türkçe anlam yüklemek, -می‌گویند / به گفتهٔ ile aktarılan görüşü yazarın görüşü sanmak, هنوز ile همچنان'ı atlamak, uzun ezâfe zincirinde baş ismi kaçırmak."
+    ]
+   ],
+   "mustKnow": [
+    "Cloze boşluğu paragrafın yönüyle çözülür; dil bilgisi uyumu tek başına yetmez.",
+    "اما، ولی، با این حال zıtlık; به همین دلیل، بنابراین، از این رو sonuç; علاوه بر این ekleme; برای مثال örnek bildirir.",
+    "با اینکه / با وجود اینکه / هرچند ile kurulan cümlede sonuç beklenenin tersidir.",
+    "اگر + miş'li geçmiş → sonuç sürekli geçmiş (حالش بهتر بود / می‌رسیدیم).",
+    "به تعویق افتادن erteleme, لغو شدن iptal; تا اطلاع ثانوی 'yeni bir duyuruya kadar'.",
+    "به ندرت 'nadiren', تقریباً هیچ‌وقت 'neredeyse hiç' ile yeniden ifade edilir.",
+    "Diyalogda boşluktan sonraki replik cevabı belirler.",
+    "Aykırı cümle anahtar kelimeyi taşıyabilir; ana fikre katkısına bakılır.",
+    "از آنجا که 'çünkü, -dığından' sebep bildirir; به نظر می‌رسد ihtiyatlı yazar görüşüdür.",
+    "Okuma sorularında her cevabın metinde bir kanıt cümlesi olmalıdır."
+   ],
+   "haps": [
+    {
+     "f": "Cloze çözüm sırası",
+     "b": "1) Tüm metni oku 2) Boşlukta ilişkiyi adlandır 3) Bağlaç / hafif fiil / edat / kip ayır 4) Cevabı yerine koyup yeniden oku",
+     "hot": true
+    },
+    {
+     "f": "Paragraf bağlaçları (Farsça)",
+     "b": "zıtlık: اما، با این حال · sonuç: بنابراین، به همین دلیل · ekleme: علاوه بر این · karşıtlık: در حالی که، از سوی دیگر",
+     "hot": true
+    },
+    {
+     "f": "به تعویق افتادن vs لغو شدن",
+     "b": "ertelendi (sonra yapılacak) · iptal edildi (yapılmayacak)"
+    },
+    {
+     "f": "Yazarın sesi nerede?",
+     "b": "بهتر است، باید، به نظر می‌رسد، ضروری است → yazar; می‌گویند، به گفتهٔ، معتقدند → aktarılan görüş"
+    },
+    {
+     "f": "Mutlak ifadeler",
+     "b": "همیشه · هرگز · همهٔ · کاملاً · به‌تنهایی → metinde aynı kesinlik yoksa ele"
+    },
+    {
+     "f": "Paragraf sonu boşluğu",
+     "b": "Sonuç/öneri: بنابراین ... بهتر است / باید ..."
+    }
+   ],
+   "questions": [
+    {
+     "q": "ایران در منطقه‌ای خشک و نیمه‌خشک قرار دارد و در سال‌های اخیر با مشکل کم‌آبی (1)___ شده است. یکی از علت‌های اصلی این مشکل، مصرف بی‌رویهٔ آب در بخش کشاورزی است. (2)___ کارشناسان پیشنهاد می‌کنند که روش‌های آبیاری نوین جایگزین روش‌های سنتی (3)___. علاوه بر این، آگاه کردن مردم (4)___ اهمیت صرفه‌جویی در مصرف آب نیز ضروری است.\n\nکدام گزینه جای خالی (1) را به درستی کامل می‌کند؟",
+     "o": [
+      "بی‌نیاز",
+      "موفق",
+      "راضی",
+      "روبه‌رو",
+      "خوشحال"
+     ],
+     "a": 3,
+     "e": "با مشکلی روبه‌رو شدن 'bir sorunla karşı karşıya kalmak' Farsçanın yerleşik kalıbıdır ve kuru bir bölgede su kıtlığı sorununu anlatan bağlama tam uyar. خوشحال 'mutlu', راضی 'memnun' ve موفق 'başarılı' sorunla karşılaşma anlamını tersine çevirir; بی‌نیاز 'muhtaç olmayan' ise kıtlıkla çelişir. Cloze'da ilk boşluk çoğu zaman metnin konusunu kuran bir eşdizimi ölçer.",
+     "l": 1
+    },
+    {
+     "q": "ایران در منطقه‌ای خشک و نیمه‌خشک قرار دارد و در سال‌های اخیر با مشکل کم‌آبی (1)___ شده است. یکی از علت‌های اصلی این مشکل، مصرف بی‌رویهٔ آب در بخش کشاورزی است. (2)___ کارشناسان پیشنهاد می‌کنند که روش‌های آبیاری نوین جایگزین روش‌های سنتی (3)___. علاوه بر این، آگاه کردن مردم (4)___ اهمیت صرفه‌جویی در مصرف آب نیز ضروری است.\n\nکدام گزینه جای خالی (2) را به درستی کامل می‌کند؟",
+     "o": [
+      "برای مثال",
+      "به همین دلیل",
+      "هرچند",
+      "با این حال",
+      "در حالی که"
+     ],
+     "a": 1,
+     "e": "Önceki cümle sorunun nedenini (tarımda aşırı su tüketimi), boşluktan sonraki cümle bu nedene karşı önerilen çözümü (modern sulama) anlatır: neden → öneri. به همین دلیل 'bu nedenle' bu ilişkiyi kurar. با این حال ve هرچند zıtlık, برای مثال örnekleme, در حالی که karşıtlık bildirir. Uzman önerisini sorunun doğal sonucu olarak bağlayan bağlacı arayın.",
+     "l": 2
+    },
+    {
+     "q": "ایران در منطقه‌ای خشک و نیمه‌خشک قرار دارد و در سال‌های اخیر با مشکل کم‌آبی (1)___ شده است. یکی از علت‌های اصلی این مشکل، مصرف بی‌رویهٔ آب در بخش کشاورزی است. (2)___ کارشناسان پیشنهاد می‌کنند که روش‌های آبیاری نوین جایگزین روش‌های سنتی (3)___. علاوه بر این، آگاه کردن مردم (4)___ اهمیت صرفه‌جویی در مصرف آب نیز ضروری است.\n\nکدام گزینه جای خالی (3) را به درستی کامل می‌کند؟",
+     "o": [
+      "شوند",
+      "شده بودند",
+      "می‌شدند",
+      "شده‌اند",
+      "شدند"
+     ],
+     "a": 0,
+     "e": "پیشنهاد کردن که 'önermek' bir istek ve öneri bildirir; ardından gelen yan cümle dilek kipiyle kurulur: جایگزین روش‌های سنتی شوند 'geleneksel yöntemlerin yerini alsınlar'. شدند, شده بودند ve شده‌اند önerinin zaten gerçekleştiğini gösterir; می‌شدند sürekli geçmiştir. Öneri, istek ve gereklilik bildiren fiillerden sonra dilek kipi Farsça cloze'un klasik boşluğudur.",
+     "l": 2
+    },
+    {
+     "q": "ایران در منطقه‌ای خشک و نیمه‌خشک قرار دارد و در سال‌های اخیر با مشکل کم‌آبی (1)___ شده است. یکی از علت‌های اصلی این مشکل، مصرف بی‌رویهٔ آب در بخش کشاورزی است. (2)___ کارشناسان پیشنهاد می‌کنند که روش‌های آبیاری نوین جایگزین روش‌های سنتی (3)___. علاوه بر این، آگاه کردن مردم (4)___ اهمیت صرفه‌جویی در مصرف آب نیز ضروری است.\n\nکدام گزینه جای خالی (4) را به درستی کامل می‌کند؟",
+     "o": [
+      "بدون",
+      "مانند",
+      "برخلاف",
+      "توسط",
+      "دربارهٔ"
+     ],
+     "a": 4,
+     "e": "İnsanları bir konu 'hakkında' bilinçlendirmek آگاه کردن دربارهٔ ile kurulur; konu tasarruf yapmanın önemidir. بدون 'olmadan', مانند 'gibi', توسط 'tarafından' ve برخلاف 'aksine' bu fiille anlamlı bir bağ kurmaz. Edat boşluklarında fiilin hangi edatla eşdizim yaptığını bilmek gerekir: آگاه کردن از / دربارهٔ, علاقه داشتن به, وابسته بودن به.",
+     "l": 1
+    },
+    {
+     "q": "در سال‌های اخیر کتاب‌های صوتی (1)___ زیادی پیدا کرده‌اند. بسیاری از مردم در مسیر رفت‌وآمد یا هنگام ورزش به این کتاب‌ها گوش می‌دهند. (2)___ برخی از متخصصان معتقدند که گوش دادن به کتاب، تمرکزی را که خواندن متن چاپی ایجاد می‌کند، ندارد. با این همه، کتاب صوتی می‌تواند افرادی را که فرصت مطالعه ندارند با دنیای کتاب (3)___ کند.\n\nکدام گزینه جای خالی (1) را به درستی کامل می‌کند؟",
+     "o": [
+      "مخالفان",
+      "نویسندگان",
+      "مشکلات",
+      "فروشندگان",
+      "طرفداران"
+     ],
+     "a": 4,
+     "e": "İkinci cümle birçok insanın yolda ve spor yaparken sesli kitap dinlediğini söylüyor; demek ki sesli kitaplar 'çok taraftar kazanmıştır': طرفداران زیادی پیدا کرده‌اند. مخالفان 'karşıtlar' bu akışla çelişir; مشکلات 'sorunlar' ve نویسندگان 'yazarlar' kalıpla anlam kurmaz; فروشندگان 'satıcılar' ise konunun dinleyiciler olduğu metne uymaz. Sonraki cümle boşluğun yönünü doğrular.",
+     "l": 2
+    },
+    {
+     "q": "در سال‌های اخیر کتاب‌های صوتی (1)___ زیادی پیدا کرده‌اند. بسیاری از مردم در مسیر رفت‌وآمد یا هنگام ورزش به این کتاب‌ها گوش می‌دهند. (2)___ برخی از متخصصان معتقدند که گوش دادن به کتاب، تمرکزی را که خواندن متن چاپی ایجاد می‌کند، ندارد. با این همه، کتاب صوتی می‌تواند افرادی را که فرصت مطالعه ندارند با دنیای کتاب (3)___ کند.\n\nکدام گزینه جای خالی (2) را به درستی کامل می‌کند؟",
+     "o": [
+      "یعنی",
+      "برای نمونه",
+      "اما",
+      "به همین دلیل",
+      "بنابراین"
+     ],
+     "a": 2,
+     "e": "Önceki cümleler sesli kitabın yaygınlığını olumlu biçimde anlatıyor; boşluktan sonraki cümle ise uzmanların eleştirisini (yoğunlaşma eksikliği) aktarıyor. Olumlu → olumsuz geçişi اما 'ama' kurar. بنابراین ve به همین دلیل eleştiriyi yaygınlığın sonucu gibi gösterir; برای نمونه örnek, یعنی yeniden ifade bildirir. İki cümlenin değerlendirme yönü değişiyorsa zıtlık bağlacı arayın.",
+     "l": 1
+    },
+    {
+     "q": "در سال‌های اخیر کتاب‌های صوتی (1)___ زیادی پیدا کرده‌اند. بسیاری از مردم در مسیر رفت‌وآمد یا هنگام ورزش به این کتاب‌ها گوش می‌دهند. (2)___ برخی از متخصصان معتقدند که گوش دادن به کتاب، تمرکزی را که خواندن متن چاپی ایجاد می‌کند، ندارد. با این همه، کتاب صوتی می‌تواند افرادی را که فرصت مطالعه ندارند با دنیای کتاب (3)___ کند.\n\nکدام گزینه جای خالی (3) را به درستی کامل می‌کند؟",
+     "o": [
+      "خسته",
+      "ناامید",
+      "دور",
+      "جدا",
+      "آشنا"
+     ],
+     "a": 4,
+     "e": "با این همه 'yine de' ifadesi eleştiriden sonra sesli kitabın olumlu yanına döndüğünü gösterir: okumaya vakti olmayanları kitap dünyasıyla 'tanıştırabilir' (آشنا کردن). دور کردن 'uzaklaştırmak', جدا کردن 'ayırmak', ناامید کردن 'umutsuzlaştırmak' ve خسته کردن 'yormak' olumsuz anlam taşır ve با این همه'nin kurduğu olumlu dönüşle çelişir. Bu boşluk bağlaç ile kelimeyi birlikte okumayı ölçer.",
+     "l": 3
+    },
+    {
+     "q": "کارشناسان تغذیه می‌گویند که صبحانه مهم‌ترین وعدهٔ غذایی روز است، (1)___ بسیاری از دانش‌آموزان بدون خوردن صبحانه به مدرسه می‌روند. نتایج یک پژوهش نشان داده است دانش‌آموزانی که صبحانه نمی‌خورند، در کلاس کمتر (2)___. بنابراین والدین باید (3)___ فرزندانشان هر روز صبحانه بخورند.\n\nکدام گزینه جای خالی (1) را به درستی کامل می‌کند؟",
+     "o": [
+      "اما",
+      "اگر",
+      "زیرا",
+      "بنابراین",
+      "تا"
+     ],
+     "a": 0,
+     "e": "Uzmanlar kahvaltının en önemli öğün olduğunu söylüyor, buna karşın birçok öğrenci kahvaltı etmeden okula gidiyor: beklenti ile gerçek arasında zıtlık. اما bu zıtlığı kurar. زیرا sebep, بنابراین sonuç bildirir ve iki cümleyi mantıksız biçimde bağlar; تا amaç ya da süre, اگر koşul anlamı katar ve ardından dilek kipi isterdi. Zıtlık bağlacı cloze'un en sık sorulan boşluğudur.",
+     "l": 1
+    },
+    {
+     "q": "کارشناسان تغذیه می‌گویند که صبحانه مهم‌ترین وعدهٔ غذایی روز است، (1)___ بسیاری از دانش‌آموزان بدون خوردن صبحانه به مدرسه می‌روند. نتایج یک پژوهش نشان داده است دانش‌آموزانی که صبحانه نمی‌خورند، در کلاس کمتر (2)___. بنابراین والدین باید (3)___ فرزندانشان هر روز صبحانه بخورند.\n\nکدام گزینه جای خالی (2) را به درستی کامل می‌کند؟",
+     "o": [
+      "غیبت می‌کنند",
+      "ورزش می‌کنند",
+      "تمرکز دارند",
+      "گرسنه‌اند",
+      "غذا می‌خورند"
+     ],
+     "a": 2,
+     "e": "Araştırma sonucu kahvaltı yapmamanın okul performansına etkisini anlatıyor; mantıklı bulgu bu öğrencilerin derste 'daha az yoğunlaşabildiği'dir: کمتر تمرکز دارند. کمتر گرسنه‌اند tersi bir sonuç verir (kahvaltı etmeyen daha aç olur); کمتر غذا می‌خورند ve کمتر ورزش می‌کنند derste ölçülen bir şey değildir; کمتر غیبت می‌کنند 'daha az devamsızlık' olumlu bir sonuçtur ve son cümledeki uyarıyla çelişir.",
+     "l": 2
+    },
+    {
+     "q": "کارشناسان تغذیه می‌گویند که صبحانه مهم‌ترین وعدهٔ غذایی روز است، (1)___ بسیاری از دانش‌آموزان بدون خوردن صبحانه به مدرسه می‌روند. نتایج یک پژوهش نشان داده است دانش‌آموزانی که صبحانه نمی‌خورند، در کلاس کمتر (2)___. بنابراین والدین باید (3)___ فرزندانشان هر روز صبحانه بخورند.\n\nکدام گزینه جای خالی (3) را به درستی کامل می‌کند؟",
+     "o": [
+      "مطمئن شوند که",
+      "مخالفت کنند که",
+      "فراموش کنند که",
+      "اجازه ندهند که",
+      "شک کنند که"
+     ],
+     "a": 0,
+     "e": "بنابراین ile gelen sonuç cümlesi ebeveynlere bir sorumluluk yükler: çocuklarının her gün kahvaltı yaptığından 'emin olmalılar'. مطمئن شدن که bu anlamı verir ve ardından dilek kipi (بخورند) gelir. فراموش کردن 'unutmak', اجازه ندادن 'izin vermemek' ve مخالفت کردن 'karşı çıkmak' öneriyi tersine çevirir; شک کردن 'şüphe etmek' anlamsızdır. Son boşluk paragrafın ana mesajını doğrulamalıdır.",
+     "l": 3
+    },
+    {
+     "q": "کدام گزینه جمله را به درستی کامل می‌کند؟\n\nاین پژوهش بر پایهٔ داده‌های ده سال گذشته ___.",
+     "o": [
+      "پیدا نکرده است",
+      "انجام شده است",
+      "فراموش شده است",
+      "ممنوع شده است",
+      "حذف کرده است"
+     ],
+     "a": 1,
+     "e": "بر پایهٔ 'temel alınarak' ifadesi bir şeyin bir kaynağa dayanılarak yapıldığını gösterir; bir araştırma verilere dayanarak 'yapılmıştır': انجام شده است. فراموش شده است ve ممنوع شده است 'unutulmuş, yasaklanmış' bu temele dayanma ilişkisini kurmaz; حذف کرده است ve پیدا نکرده است etken çatıdadır ve özne araştırma olduğunda anlamsızdır. Çatı ve anlam uyumunu birlikte denetleyin.",
+     "l": 1
+    },
+    {
+     "q": "کدام گزینه جمله را به درستی کامل می‌کند؟\n\nبا اینکه قیمت بنزین چند برابر شده است، ___.",
+     "o": [
+      "هیچ‌کس دیگر بنزین نمی‌خرد",
+      "هنوز بسیاری از مردم با خودروی شخصی رفت‌وآمد می‌کنند",
+      "قیمت بنزین در این مدت کاهش یافته است",
+      "به همین دلیل خودروها ارزان‌تر شده‌اند",
+      "بسیاری از مردم استفاده از خودروی شخصی را کنار گذاشته‌اند"
+     ],
+     "a": 1,
+     "e": "با اینکه '-mesine rağmen' beklenenin tersini ister: benzin pahalandığında insanların özel arabadan vazgeçmesi beklenir; oysa birçoğu hâlâ özel arabayla gidip geliyor. هنوز 'hâlâ' bu karşıtlığı pekiştirir. 'Arabayı bıraktılar' beklenen sonuçtur ve rağmen ile çelişir; 'fiyat düştü' yarım cümleyle çelişir; به همین دلیل sonuç bağlacıdır; 'kimse benzin almıyor' aşırı genellemedir.",
+     "l": 2
+    },
+    {
+     "q": "کدام گزینه جمله را به درستی کامل می‌کند؟\n\nاگر دولت از تولیدکنندگان داخلی حمایت کند، ___.",
+     "o": [
+      "تولید داخلی به‌کلی متوقف شده بود",
+      "تولیدکنندگان همیشه با دولت مخالف بوده‌اند",
+      "وابستگی کشور به کالاهای وارداتی کاهش خواهد یافت",
+      "واردات کالا هیچ تغییری نکرده بود",
+      "کارخانه‌ها دیروز تعطیل شدند"
+     ],
+     "a": 2,
+     "e": "اگر + dilek kipi (حمایت کند) gerçekleşebilir bir gelecek koşulu kurar; sonuç cümlesi geleceği ya da geniş zamanı ister ve mantıkça koşuldan doğmalıdır: yerli üreticiye destek ithalata bağımlılığı azaltır. متوقف شده بود ve تغییری نکرده بود miş'li geçmiştir; 'dün kapandılar' ve 'hep karşıydılar' geçmişe dönük ve koşulla ilgisiz bilgiler verir. Koşul türü ile sonuç zamanı uyumlu olmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "کدام گزینه جمله را به درستی کامل می‌کند؟\n\nهر چه جمعیت شهرها بیشتر می‌شود، ___.",
+     "o": [
+      "مردم به مسکن کمتری نیاز دارند",
+      "هیچ تغییری در زندگی شهری رخ نمی‌دهد",
+      "ترافیک خیابان‌ها کمتر می‌شود",
+      "نیاز به حمل‌ونقل عمومی نیز افزایش می‌یابد",
+      "شهرها خلوت‌تر می‌شوند"
+     ],
+     "a": 3,
+     "e": "هر چه ... بیشتر، ... kalıbı orantılı bir değişim ister; nüfus arttıkça toplu taşımaya ihtiyacın da artması mantıklı ve yön bakımından uyumludur (نیز 'de' eki bu paralelliği pekiştirir). 'Trafik azalır', 'şehirler tenhalaşır' ve 'konut ihtiyacı azalır' biçimce karşılaştırmalı olsa da yönü tersine çevirir; 'hiçbir değişiklik olmaz' orantı kalıbını bozar. Orantı sorularında yönü eşleyin.",
+     "l": 3
+    },
+    {
+     "q": "کدام گزینه جمله را به درستی کامل می‌کند؟\n\n___، او موفق شد در آزمون دکتری پذیرفته شود.",
+     "o": [
+      "به دلیل اینکه در آزمون شرکت نکرده بود",
+      "چون اصلاً درس نخوانده بود",
+      "زیرا هیچ امیدی به قبولی نداشت",
+      "با وجود مشکلات مالی فراوان",
+      "اگرچه بسیار تلاش کرده بود"
+     ],
+     "a": 3,
+     "e": "موفق شد 'başarmayı bildi' ifadesi bir engeli aşmayı çağrıştırır; با وجود مشکلات مالی فراوان 'yoğun maddi sorunlara rağmen' bu engeli verir ve anlamlı bir karşıtlık kurar. 'Hiç çalışmadığı için' ve 'sınava girmediği için' başarıyı açıklayamaz; 'çok çalışmış olmasına rağmen başardı' mantıksız bir karşıtlık kurar (çaba başarının beklenen nedenidir); 'hiç umudu olmadığından' sebep olamaz.",
+     "l": 3
+    },
+    {
+     "q": "کدام گزینه از نظر معنا به جملهٔ زیر نزدیک‌تر است؟\n\nبرگزاری جشنواره به دلیل شرایط جوی تا اطلاع ثانوی به تعویق افتاد.",
+     "o": [
+      "زمان جدید جشنواره هفتهٔ آینده است.",
+      "جشنواره با وجود هوای بد طبق برنامه برگزار شد.",
+      "جشنواره به علت وضعیت هوا عقب افتاد و زمان جدید آن بعداً اعلام می‌شود.",
+      "جشنواره به دلیل هوای خوب زودتر از موعد برگزار شد.",
+      "جشنواره برای همیشه لغو شد و دیگر برگزار نخواهد شد."
+     ],
+     "a": 2,
+     "e": "به تعویق افتادن 'ertelenmek', تا اطلاع ثانوی 'yeni bir duyuruya kadar' demektir: festival iptal edilmemiş, ileri bir tarihe kaydırılmış ve tarih henüz belli değildir. Doğru seçenek عقب افتادن ve بعداً اعلام می‌شود ile bu iki öğeyi korur. 'Sonsuza dek iptal' erteleme ile iptali karıştırır; 'erken yapıldı' ve 'programa göre yapıldı' olguyu tersine çevirir; 'gelecek hafta' metinde olmayan bir kesinlik ekler.",
+     "l": 1
+    },
+    {
+     "q": "کدام گزینه از نظر معنا به جملهٔ زیر نزدیک‌تر است؟\n\nاو به ندرت از کارش شکایت می‌کند.",
+     "o": [
+      "او تقریباً هیچ‌وقت از کارش گله نمی‌کند.",
+      "او گاهی کارش را رها می‌کند.",
+      "او همیشه از کارش شکایت می‌کند.",
+      "او هرگز کار نمی‌کند.",
+      "او اغلب از کارش ناراضی است."
+     ],
+     "a": 0,
+     "e": "به ندرت 'nadiren' sıklık bildiren bir zarftır; تقریباً هیچ‌وقت 'neredeyse hiçbir zaman' aynı dereceyi verir, شکایت کردن da گله کردن ile yeniden ifade edilmiştir. همیشه 'her zaman' ve اغلب 'çoğu zaman' sıklığı tersine çevirir; 'hiç çalışmaz' konuyu değiştirir; 'bazen işini bırakır' şikâyet etme eylemini başka bir eylemle değiştirir. Sıklık zarflarının derecesini dikkatle eşleyin.",
+     "l": 2
+    },
+    {
+     "q": "کدام گزینه از نظر معنا به جملهٔ زیر نزدیک‌تر است؟\n\nممکن نیست او این خبر را نشنیده باشد.",
+     "o": [
+      "او خبر را شنیده اما باور نکرده است.",
+      "شاید او بعداً این خبر را بشنود.",
+      "او هیچ خبری را نمی‌شنود.",
+      "او قطعاً این خبر را شنیده است.",
+      "او احتمالاً این خبر را نشنیده است."
+     ],
+     "a": 3,
+     "e": "Cümlede çift olumsuzluk vardır: ممکن نیست 'mümkün değil' + نشنیده باشد 'duymamış olması'; ikisi birlikte kesin bir olumlu anlam verir: 'kesinlikle duymuştur'. احتمالاً نشنیده است olumsuzluklardan birini atar ve anlamı tersine çevirir; 'hiç haber duymaz' genellemedir; 'belki sonra duyar' zamanı değiştirir; 'duydu ama inanmadı' metinde olmayan bilgi ekler. Çift olumsuzluğu dikkatle çözün.",
+     "l": 3
+    },
+    {
+     "q": "کدام گزینه جای خالی گفت‌وگو را به درستی کامل می‌کند؟\n\nالف: ببخشید، این اتوبوس به دانشگاه می‌رود؟\nب: ___\nالف: پس باید کدام اتوبوس را سوار شوم؟",
+     "o": [
+      "نه، این اتوبوس به مرکز شهر می‌رود.",
+      "بلیت را باید از راننده بخرید.",
+      "بله، مستقیم به دانشگاه می‌رود.",
+      "من هر روز با این اتوبوس به سر کار می‌روم.",
+      "بله، ده دقیقهٔ دیگر به دانشگاه می‌رسیم."
+     ],
+     "a": 0,
+     "e": "A'nın son repliği 'O hâlde hangi otobüse binmeliyim?' B'nin olumsuz yanıt verdiğini, yani bu otobüsün üniversiteye gitmediğini gösterir. Doğru seçenek hem 'hayır' der hem otobüsün başka yere gittiğini açıklar. İki 'evet' seçeneği A'nın sorusunu gereksiz kılar; 'her gün bununla işe gidiyorum' ve 'bileti şoförden alın' soruyu yanıtlamaz. Diyalogda boşluktan sonraki replik en güçlü ipucudur.",
+     "l": 1
+    },
+    {
+     "q": "کدام گزینه جای خالی گفت‌وگو را به درستی کامل می‌کند؟\n\nالف: چرا دیروز در جلسه نبودی؟ همه منتظرت بودند.\nب: ___\nالف: امیدوارم حالا حالش بهتر شده باشد.",
+     "o": [
+      "جلسهٔ بعدی را هم شرکت نمی‌کنم.",
+      "یادم رفت و با دوستانم به سینما رفتم.",
+      "من دیروز زودتر از همه به جلسه رسیدم.",
+      "جلسه آن‌قدر جالب بود که تا آخر ماندم.",
+      "مادرم ناگهان بیمار شد و او را به بیمارستان بردم."
+     ],
+     "a": 4,
+     "e": "A'nın son repliğindeki حالش 'onun durumu' üçüncü bir kişiye gönderme yapar ve bir hastalık bildirildiğini varsayar. Doğru seçenek hem toplantıya gelmeme nedenini hem de durumu sorulan kişiyi (anne) verir. 'Unutup sinemaya gittim' bir neden olabilir ama حالش sorusunu açıklamaz; 'sonuna kadar kaldım' ve 'erken geldim' gelmemekle çelişir; son seçenek hem ilgisiz hem kabadır.",
+     "l": 2
+    },
+    {
+     "q": "کدام گزینه جای خالی متن را به درستی کامل می‌کند؟\n\nبسیاری از مردم تصور می‌کنند که برای یادگیری زبان خارجی باید ساعت‌های طولانی پشت میز بنشینند. اما پژوهش‌ها نشان می‌دهد که مطالعهٔ کوتاه و منظم از مطالعهٔ طولانی و نامنظم مؤثرتر است. مغز اطلاعاتی را که در فاصله‌های زمانی مختلف تکرار می‌شوند بهتر به خاطر می‌سپارد. ___",
+     "o": [
+      "برای مثال، بسیاری از مردم به موسیقی علاقه دارند.",
+      "بنابراین بهتر است هر روز زمان کوتاهی را به مرور واژه‌ها اختصاص دهیم.",
+      "علاوه بر این، قیمت کتاب‌های آموزشی افزایش یافته است.",
+      "بنابراین فقط هفته‌ای یک بار و به مدت ده ساعت باید درس خواند.",
+      "در نتیجه تکرار هیچ تأثیری بر حافظه ندارد."
+     ],
+     "a": 1,
+     "e": "Paragraf yaygın bir inancı اما ile çürütüyor ve kısa, düzenli, aralıklı tekrarın daha etkili olduğunu bilimsel gerekçeyle anlatıyor. Son cümle bu bulgudan çıkan pratik öneri olmalıdır: her gün kısa süre kelime tekrarı. 'Haftada bir, on saat' çürütülen görüşü savunur; 'tekrarın etkisi yok' önceki cümleyle çelişir; kitap fiyatı ve müzik ilgisi konu dışıdır. Son boşluk = sonuç/öneri.",
+     "l": 2
+    },
+    {
+     "q": "کدام گزینه جای خالی متن را به درستی کامل می‌کند؟\n\nگردشگری می‌تواند درآمد قابل توجهی برای شهرهای تاریخی به همراه داشته باشد. ___ به همین دلیل، برخی از این شهرها تعداد بازدیدکنندگان روزانه از بناهای تاریخی را محدود کرده‌اند.",
+     "o": [
+      "بسیاری از شهرهای تاریخی فرودگاه بین‌المللی ندارند.",
+      "گردشگران معمولاً غذاهای محلی را دوست دارند.",
+      "برای مثال، بلیت هواپیما در تابستان گران‌تر است.",
+      "بنابراین هر چه گردشگران بیشتر باشند، بناها سالم‌تر می‌مانند.",
+      "اما رفت‌وآمد بیش از حد گردشگران ممکن است به بناهای قدیمی آسیب برساند."
+     ],
+     "a": 4,
+     "e": "Boşluktan sonraki به همین دلیل 'bu nedenle' bir sorunun anlatıldığını ve ziyaretçi sınırlamasının bu soruna çözüm olduğunu gösterir. İlk cümle turizmin yararını anlatır; boşluk اما ile bir sakınca (aşırı ziyaretçinin tarihî yapılara zararı) getirmelidir. Yerel yemek, havalimanı ve bilet fiyatı konu dışıdır; 'ziyaretçi arttıkça yapılar daha sağlam kalır' sınırlama kararıyla çelişir. Gönderme sözcüğü boşluğun içeriğini belirler.",
+     "l": 3
+    },
+    {
+     "q": "کدام جمله در متن زیر با موضوع اصلی ارتباط ندارد؟\n\n(I) پیاده‌روی یکی از ساده‌ترین و کم‌هزینه‌ترین ورزش‌هاست. (II) برای پیاده‌روی به وسایل گران‌قیمت یا باشگاه نیازی نیست. (III) پژوهش‌ها نشان می‌دهد که روزی سی دقیقه پیاده‌روی خطر بیماری‌های قلبی را کاهش می‌دهد. (IV) فوتبال پرطرفدارترین ورزش در بسیاری از کشورهای جهان است. (V) بنابراین پیاده‌روی برای افراد همهٔ سنین توصیه می‌شود.",
+     "o": [
+      "(I)",
+      "(II)",
+      "(III)",
+      "(IV)",
+      "(V)"
+     ],
+     "a": 3,
+     "e": "Paragrafın ana fikri yürüyüşün basit, ucuz ve sağlıklı bir spor olduğu, bu yüzden her yaşa önerildiğidir. (II) maliyetsizliği, (III) sağlık yararını açıklar, (V) sonuç önerisidir. (IV) futbolun dünyadaki popülerliğinden söz eder; 'spor' kelimesini paylaşsa da yürüyüşün yararları konusuyla ilgisi yoktur ve (III) ile (V) arasındaki mantık zincirini koparır.",
+     "l": 1
+    },
+    {
+     "q": "کدام جمله در متن زیر با موضوع اصلی ارتباط ندارد؟\n\n(I) قالی‌بافی یکی از قدیمی‌ترین هنرهای ایران است. (II) فرش‌های دست‌باف ایرانی به دلیل طرح‌ها و رنگ‌های طبیعی‌شان شهرت جهانی دارند. (III) هر منطقه از ایران نقش‌ها و شیوه‌های بافت ویژهٔ خود را دارد. (IV) امروزه بیشتر خانه‌های شهری آپارتمانی هستند و اتاق‌های کوچکی دارند. (V) به همین دلیل، فرش ایرانی را می‌توان آینهٔ فرهنگ مناطق مختلف کشور دانست.",
+     "o": [
+      "(I)",
+      "(II)",
+      "(III)",
+      "(IV)",
+      "(V)"
+     ],
+     "a": 3,
+     "e": "Paragraf İran halıcılığını bir kültür sanatı olarak ele alıyor: köklü geçmiş (I), dünya çapındaki ün (II), bölgesel motifler (III) ve bunun sonucu olarak halının bölge kültürlerinin aynası olması (V). (V)'teki به همین دلیل doğrudan (III)'e bağlanır. (IV) şehirdeki apartman dairelerinin küçüklüğünden söz eder; konut mimarisi konusuna geçer ve (III) ile (V) arasındaki bağı keser.",
+     "l": 2
+    },
+    {
+     "q": "کدام جمله در متن زیر با موضوع اصلی ارتباط ندارد؟\n\n(I) یادگیری زبان دوم در کودکی مزایای شناختی فراوانی دارد. (II) کودکان دوزبانه معمولاً در جابه‌جایی میان وظایف مختلف تواناترند. (III) همچنین آنان نسبت به فرهنگ‌های دیگر نگرش بازتری پیدا می‌کنند. (IV) هزینهٔ کلاس‌های خصوصی زبان در سال‌های اخیر به‌شدت افزایش یافته است. (V) از این رو بسیاری از متخصصان، آموزش زبان دوم را از سال‌های نخست مدرسه پیشنهاد می‌کنند.",
+     "o": [
+      "(I)",
+      "(II)",
+      "(III)",
+      "(IV)",
+      "(V)"
+     ],
+     "a": 3,
+     "e": "Ana fikir çocuklukta ikinci dil öğrenmenin bilişsel ve kültürel yararlarıdır; (II) bilişsel yararı, (III) همچنین ile kültürel yararı ekler, (V) از این رو ile uzmanların önerisini sonuç olarak verir. (IV) 'dil' anahtar kelimesini taşır ama konuyu yararlardan özel ders maliyetine kaydırır; ayrıca maliyet artışı (V)'teki erken eğitim önerisinin gerekçesi olamaz. İleri düzeyde aykırı cümle anahtar kelimeyi paylaşır.",
+     "l": 3
+    },
+    {
+     "q": "موضوع اصلی متن زیر کدام است؟\n\nامروزه بسیاری از شرکت‌ها به جای استخدام کارمند تمام‌وقت، با نیروهای آزاد و پروژه‌ای همکاری می‌کنند. این شیوه برای شرکت‌ها هزینه‌ها را کاهش می‌دهد و برای کارکنان انعطاف زمانی بیشتری فراهم می‌کند. با این حال، نبود بیمه و درآمد ثابت، نگرانی اصلی این گروه از کارکنان است.",
+     "o": [
+      "کارکنان آزاد از بیمه و درآمد ثابت برخوردارند.",
+      "کار پروژه‌ای هیچ مزیتی برای شرکت‌ها ندارد.",
+      "کار پروژه‌ای در کنار مزایایش، برای کارکنان مشکلاتی مانند نبود امنیت شغلی دارد.",
+      "انعطاف زمانی مهم‌ترین مشکل کارکنان پروژه‌ای است.",
+      "شرکت‌ها دیگر هیچ کارمند تمام‌وقتی استخدام نمی‌کنند."
+     ],
+     "a": 2,
+     "e": "Metin proje bazlı çalışmanın iki yüzünü verir: şirketler için maliyet düşüşü ve çalışanlar için esneklik (yararlar), sigorta ve sabit gelir yokluğu (sorun). Doğru seçenek bu dengeyi kapsar. 'Hiç tam zamanlı eleman almıyorlar' aşırı genellemedir; 'şirketlere hiç yararı yok' metinle çelişir; 'sigortaları var' tersidir; esneklik bir yarardır, sorun değil. Ana fikir yararlar ve با این حال sonrasındaki sorunun birleşimidir.",
+     "l": 2
+    },
+    {
+     "q": "بهترین عنوان برای متن زیر کدام است؟\n\nدر دهه‌های گذشته بسیاری از روستاییان برای یافتن کار به شهرهای بزرگ مهاجرت کرده‌اند. در نتیجه، جمعیت روستاها کاهش یافته و زمین‌های کشاورزی زیادی بدون استفاده مانده است. از سوی دیگر، شهرها با مشکلاتی مانند کمبود مسکن و ترافیک روبه‌رو شده‌اند.",
+     "o": [
+      "کاهش ترافیک در شهرهای بزرگ",
+      "زیبایی‌های زندگی روستایی",
+      "مهاجرت از روستا به شهر و پیامدهای آن",
+      "تاریخچهٔ ساخت شهرهای بزرگ",
+      "روش‌های نوین کشاورزی"
+     ],
+     "a": 2,
+     "e": "Metin bir olguyu (köyden kente göç) ve bunun hem köyler (nüfus azalması, boş tarım arazileri) hem kentler (konut sıkıntısı, trafik) üzerindeki sonuçlarını anlatır; پیامد 'sonuç, etki' kelimesi her iki tarafı kapsar. Köy yaşamının güzellikleri ve modern tarım metinde yoktur; şehirlerin tarihi konu dışıdır; 'trafiğin azalması' metnin tersidir. Başlık metnin tamamını kapsamalı, bir ayrıntıyı değil.",
+     "l": 3
+    },
+    {
+     "q": "در برخی از استان‌های ایران، کتابخانه‌های سیار به روستاهای دورافتاده سفر می‌کنند. این کتابخانه‌ها معمولاً اتوبوس‌ها یا خودروهایی هستند که صدها جلد کتاب در خود جای داده‌اند و هر چند هفته یک بار به هر روستا سر می‌زنند. کودکان روستایی که به کتابخانهٔ ثابت دسترسی ندارند، از این راه می‌توانند کتاب امانت بگیرند. مسئولان این طرح می‌گویند که استقبال کودکان بیش از حد انتظار بوده است. با این حال، کمبود بودجه باعث شده است که تعداد این خودروها هنوز برای پوشش همهٔ روستاها کافی نباشد.\n\nکدام گزینه با متن مطابقت دارد؟",
+     "o": [
+      "کتابخانه‌های سیار به کودکانی که به کتابخانه دسترسی ندارند امکان امانت گرفتن کتاب می‌دهند.",
+      "کتابخانه‌های سیار هر روز به همهٔ روستاها می‌روند.",
+      "این طرح فقط در شهرهای بزرگ اجرا می‌شود.",
+      "استقبال کودکان کمتر از حد انتظار بوده است.",
+      "تعداد خودروها برای پوشش همهٔ روستاها کافی است."
+     ],
+     "a": 0,
+     "e": "Metnin üçüncü cümlesi sabit kütüphaneye erişimi olmayan köy çocuklarının bu yolla kitap ödünç alabildiğini söyler; doğru seçenek bunun yeniden ifadesidir. Araçlar 'her gün' değil 'birkaç haftada bir' uğrar; ilgi beklentinin 'üzerinde'dir; bütçe yetersizliği yüzünden araç sayısı 'yeterli değildir'; uygulama büyük şehirlerde değil uzak köylerdedir. Her çeldirici metindeki bir ifadeyi tersine çevirir ya da abartır.",
+     "l": 1
+    },
+    {
+     "q": "در برخی از استان‌های ایران، کتابخانه‌های سیار به روستاهای دورافتاده سفر می‌کنند. این کتابخانه‌ها معمولاً اتوبوس‌ها یا خودروهایی هستند که صدها جلد کتاب در خود جای داده‌اند و هر چند هفته یک بار به هر روستا سر می‌زنند. کودکان روستایی که به کتابخانهٔ ثابت دسترسی ندارند، از این راه می‌توانند کتاب امانت بگیرند. مسئولان این طرح می‌گویند که استقبال کودکان بیش از حد انتظار بوده است. با این حال، کمبود بودجه باعث شده است که تعداد این خودروها هنوز برای پوشش همهٔ روستاها کافی نباشد.\n\nبر اساس متن، مشکل اصلی این طرح چیست؟",
+     "o": [
+      "بی‌علاقگی کودکان روستایی به کتاب",
+      "کمبود بودجه که مانع پوشش همهٔ روستاها شده است.",
+      "کمبود کتاب‌های مناسب برای کودکان",
+      "مخالفت مسئولان با اجرای طرح",
+      "دوری کتابخانه‌های ثابت از شهرها"
+     ],
+     "a": 1,
+     "e": "Sorun با این حال ile başlayan son cümlede açıkça verilir: bütçe yetersizliği yüzünden araç sayısı tüm köyleri kapsamaya yetmiyor. Çocukların ilgisizliği metindeki 'beklentinin üzerinde ilgi' ifadesiyle çelişir; uygun kitap eksikliği metinde geçmez (araçlarda yüzlerce kitap var); sabit kütüphanelerin şehirlere uzaklığı söz konusu değildir; sorumlular projeyi desteklemektedir. Sorun soruları çoğu zaman zıtlık bağlacından sonra yanıtlanır.",
+     "l": 2
+    },
+    {
+     "q": "در برخی از استان‌های ایران، کتابخانه‌های سیار به روستاهای دورافتاده سفر می‌کنند. این کتابخانه‌ها معمولاً اتوبوس‌ها یا خودروهایی هستند که صدها جلد کتاب در خود جای داده‌اند و هر چند هفته یک بار به هر روستا سر می‌زنند. کودکان روستایی که به کتابخانهٔ ثابت دسترسی ندارند، از این راه می‌توانند کتاب امانت بگیرند. مسئولان این طرح می‌گویند که استقبال کودکان بیش از حد انتظار بوده است. با این حال، کمبود بودجه باعث شده است که تعداد این خودروها هنوز برای پوشش همهٔ روستاها کافی نباشد.\n\nعبارت «سر می‌زنند» در متن به کدام معنا نزدیک‌تر است؟",
+     "o": [
+      "بازدید می‌کنند",
+      "ترک می‌کنند",
+      "فراموش می‌کنند",
+      "تعطیل می‌کنند",
+      "خرید می‌کنند"
+     ],
+     "a": 0,
+     "e": "به جایی سر زدن 'bir yere uğramak, ziyaret etmek' anlamında bir deyimsel bileşik fiildir; metinde gezici kütüphanelerin birkaç haftada bir her köye uğradığı anlatılır. بازدید کردن 'ziyaret etmek' en yakın anlamdır. ترک کردن 'terk etmek' tersidir; تعطیل کردن 'kapatmak', خرید کردن 'alışveriş yapmak', فراموش کردن 'unutmak' bağlama uymaz. سر kelimesinin 'baş' anlamına takılmamak gerekir.",
+     "l": 3
+    },
+    {
+     "q": "قنات یکی از روش‌های سنتی انتقال آب زیرزمینی در ایران است. در این روش، آب از دل زمین و از طریق کانال‌های زیرزمینی به سطح زمین در مناطق پایین‌دست هدایت می‌شود. از آنجا که آب در زیر زمین جریان دارد، کمتر تبخیر می‌شود؛ این ویژگی در مناطق گرم و خشک اهمیت زیادی دارد. امروزه بسیاری از قنات‌ها به دلیل حفر چاه‌های عمیق و پایین رفتن سطح آب‌های زیرزمینی خشک شده‌اند. به نظر می‌رسد احیای قنات‌ها می‌تواند بخشی از راه‌حل بحران آب باشد.\n\nکدام گزینه با متن مطابقت ندارد؟",
+     "o": [
+      "قنات روشی سنتی برای انتقال آب زیرزمینی است.",
+      "کم بودن تبخیر در مناطق گرم و خشک اهمیت دارد.",
+      "آب قنات به دلیل جریان در سطح زمین، تبخیر زیادی دارد.",
+      "حفر چاه‌های عمیق یکی از دلایل خشک شدن قنات‌هاست.",
+      "آب در قنات از راه کانال‌های زیرزمینی هدایت می‌شود."
+     ],
+     "a": 2,
+     "e": "Metin suyun yer altında aktığı için 'daha az' buharlaştığını söyler; 'yüzeyde aktığı için çok buharlaşır' seçeneği hem akış yerini hem buharlaşma miktarını tersine çevirir. Diğer seçenekler sırasıyla birinci, dördüncü, üçüncü ve ikinci cümlelerin doğru yeniden ifadeleridir. 'Uyuşmayan' sorularında dört doğru bilgiyi metinde tek tek bulup eleyin; kalan seçenek cevaptır.",
+     "l": 1
+    },
+    {
+     "q": "قنات یکی از روش‌های سنتی انتقال آب زیرزمینی در ایران است. در این روش، آب از دل زمین و از طریق کانال‌های زیرزمینی به سطح زمین در مناطق پایین‌دست هدایت می‌شود. از آنجا که آب در زیر زمین جریان دارد، کمتر تبخیر می‌شود؛ این ویژگی در مناطق گرم و خشک اهمیت زیادی دارد. امروزه بسیاری از قنات‌ها به دلیل حفر چاه‌های عمیق و پایین رفتن سطح آب‌های زیرزمینی خشک شده‌اند. به نظر می‌رسد احیای قنات‌ها می‌تواند بخشی از راه‌حل بحران آب باشد.\n\nعبارت «از آنجا که» در جملهٔ سوم چه نقشی دارد؟",
+     "o": [
+      "بیان شرط",
+      "بیان علت",
+      "بیان تضاد",
+      "ارائهٔ مثال",
+      "بیان زمان"
+     ],
+     "a": 1,
+     "e": "از آنجا که 'mademki, -dığından' anlamıyla sebep bildiren resmî bir bağlaçtır: su yer altında aktığı için daha az buharlaşır. Zıtlık با اینکه / اما, örnek برای مثال, zaman وقتی که / هنگامی که, koşul اگر / به شرط اینکه ile verilir. Türkçedeki 'oradan ki' gibi bir yer anlamına takılmamak gerekir; bu bağlaç akademik Farsçada en sık kullanılan sebep bağlaçlarından biridir.",
+     "l": 2
+    },
+    {
+     "q": "قنات یکی از روش‌های سنتی انتقال آب زیرزمینی در ایران است. در این روش، آب از دل زمین و از طریق کانال‌های زیرزمینی به سطح زمین در مناطق پایین‌دست هدایت می‌شود. از آنجا که آب در زیر زمین جریان دارد، کمتر تبخیر می‌شود؛ این ویژگی در مناطق گرم و خشک اهمیت زیادی دارد. امروزه بسیاری از قنات‌ها به دلیل حفر چاه‌های عمیق و پایین رفتن سطح آب‌های زیرزمینی خشک شده‌اند. به نظر می‌رسد احیای قنات‌ها می‌تواند بخشی از راه‌حل بحران آب باشد.\n\nنگرش نویسنده نسبت به قنات‌ها کدام است؟",
+     "o": [
+      "خواستار حفر چاه‌های عمیق‌تر برای جبران کم‌آبی است.",
+      "احیای قنات‌ها را با احتیاط به‌عنوان بخشی از راه‌حل بحران آب پیشنهاد می‌کند.",
+      "هیچ نظری دربارهٔ قنات‌ها بیان نمی‌کند.",
+      "قنات‌ها را روشی منسوخ و بی‌فایده می‌داند.",
+      "معتقد است قنات‌ها به‌تنهایی بحران آب را کاملاً حل می‌کنند."
+     ],
+     "a": 1,
+     "e": "Yazar son cümlede به نظر می‌رسد 'görünüyor ki' ve بخشی از راه‌حل 'çözümün bir parçası' ifadeleriyle ölçülü ve ihtiyatlı bir öneri sunar. 'Eskimiş ve yararsız' metnin vurguladığı avantajlarla çelişir; 'tek başına tamamen çözer' به‌تنهایی ve کاملاً ile abartılıdır; 'daha derin kuyu' metnin kehrizleri (kanatları) kurutan neden olarak gösterdiği şeydir; 'hiç görüş yok' son cümleyle çelişir.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

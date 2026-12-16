@@ -1,0 +1,1515 @@
+{
+ "id": "u_yds_tipler2",
+ "name": "YDS/YÖKDİL Okuma ve Paragraf",
+ "color": "0xFF34508C",
+ "topics": [
+  {
+   "id": "uyt2_irrelevant",
+   "title": "Anlam bütünlüğünü bozan cümle (irrelevant sentence)",
+   "minutes": 8,
+   "summary": [
+    [
+     "Soru tipi ve düzey",
+     "YDS, e-YDS ve YÖKDİL'de (I)–(V) numaralı beş cümlelik akademik bir paragrafta akışı bozan tek cümle aranır. YDS'de genellikle kitapçığın son soruları bu tiptedir. Sorular çoğunlukla B2–C1 düzeyindedir; zorluk, tuzağın inceliğinden gelir."
+    ],
+    [
+     "Konu değil odak",
+     "I ve II'den paragrafın konusunu değil odağını çıkarın: 'uyku' değil, 'uykunun belleği güçlendirmesi'. En sık tuzak, aynı konuda kalıp odağı değiştiren cümledir."
+    ],
+    [
+     "Üç katmanlı denetim",
+     "Bütünlük konu-odak, mantıksal akış (neden-sonuç, karşıtlık, kronoloji) ve dil bilgisel bağlar (zamir, this/such, bağlaç) ile kurulur. Bozan cümle en az birinde kopukluk yaratır."
+    ],
+    [
+     "Çıkar ve oku testi",
+     "Şüpheli cümleyi çıkarın ve kalan dört cümleyi okuyun. Göndermeler doğru yere düşüyor, bağlaçlar mantıklı bir öncül buluyorsa cevap odur."
+    ],
+    [
+     "Sekiz tuzak",
+     "Anahtar sözcük tuzağı, aynı konu-farklı odak, tarihçe, zaman sıçraması, bakış açısı değişimi, çelişki (sahte 'Consequently'), mecazdan gerçeğe kayma ve örneği konu sanma."
+    ],
+    [
+     "Gönderme testi",
+     "Bir cümle 'This advantage', 'these practices', 'His findings' ile başlıyorsa karşılığı hemen önceki cümlede olmalıdır. Arada kalan ve göndermeyi boşa düşüren cümle bozan cümledir."
+    ],
+    [
+     "Karşıt görüş bozmaz",
+     "However, Nevertheless, Critics argue ile gelen cümle akademik tartışmanın parçasıdır. Yön değiştiren her cümleyi bozan cümle saymayın; konunun içinde kalıp kalmadığına bakın."
+    ],
+    [
+     "Konum",
+     "Bozan cümle çoğunlukla II–V arasındadır; son cümle de olabilir. I nadiren cevaptır, ama konu II'den itibaren kuruluyor ve hiçbir cümle I'e gönderme yapmıyorsa I'i elemeyin."
+    ],
+    [
+     "Süre",
+     "Soru başına 60–75 saniye hedefleyin. Yanlışlar doğruyu götürmediği için her soruyu işaretleyin; 90 saniyeyi aşan soruyu sona bırakın."
+    ]
+   ],
+   "mustKnow": [
+    "Bozan cümle genellikle doğru bir bilgidir; ölçüt doğruluk değil, paragrafın odağına hizmettir.",
+    "Önce I–II'den odağı tek Türkçe cümleyle söyleyin, sonra şıklara geçin.",
+    "En sık tuzak: aynı konu, farklı odak (ör. mikrobiyota paragrafında mide asidi).",
+    "Anahtar sözcük zinciri: bir önceki cümlenin son sözcüğünü alıp yeni konu açan cümleye dikkat.",
+    "this/these/such/his/their göndermesinin karşılığı boşa düşüyorsa aradaki cümle şüphelidir.",
+    "'also' ya da 'Consequently' gibi bağlaçlar tek başına bütünlük kanıtı değildir; sahte bağlaç tuzağı vardır.",
+    "Nesnel akademik metinde 'In my opinion', 'I always' gibi kişisel ifade üslup kırılmasıdır.",
+    "Kronolojik parçada 'Today' ile günümüze sıçrayan cümle çoğunlukla bozan cümledir.",
+    "However/Critics ile gelen karşı görüş bütünlüğü bozmaz.",
+    "YDS'de I. cümle nadiren cevaptır; son cümle ise sık cevaptır."
+   ],
+   "haps": [
+    {
+     "f": "Bozan cümleyi bulmanın son adımı nedir?",
+     "b": "Çıkar ve oku: şüpheli cümleyi çıkarıp kalan dördünü okuyun; göndermeler ve bağlaçlar kusursuz işliyorsa doğru cevaptır.",
+     "hot": true
+    },
+    {
+     "f": "En sık görülen tuzak türü hangisidir?",
+     "b": "Aynı konu, farklı odak: cümle konudan sapmaz ama paragrafın tartıştığı yönü değiştirir.",
+     "hot": true
+    },
+    {
+     "f": "'This advantage' ile başlayan cümle ne ister?",
+     "b": "Hemen önceki cümlede bir avantajın anılmasını. Arada başka cümle varsa o cümle bozan cümledir."
+    },
+    {
+     "f": "'However' ile başlayan cümle bozan cümle midir?",
+     "b": "Genellikle hayır. Karşı görüş akademik tartışmanın parçasıdır; konuda kalıyorsa bütünlüğü bozmaz."
+    },
+    {
+     "f": "Mecazdan gerçeğe kayma tuzağı nedir?",
+     "b": "Benzetmede geçen kavramın (ör. 'body's army' → ordu) gerçek anlamıyla ele alındığı cümle."
+    },
+    {
+     "f": "Çelişki tuzağını nasıl tanırsınız?",
+     "b": "Cümle aynı terimleri kullanır ama 'Consequently/Therefore' ile önceki yargının tersini sonuç gibi sunar."
+    }
+   ],
+   "questions": [
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Coral reefs occupy only a tiny fraction of the ocean floor, yet they support a remarkably large share of marine species. (II) Their complex three-dimensional structure offers shelter, feeding grounds and nurseries for thousands of organisms. (III) Pearls, which form inside certain molluscs, have been used as jewellery for thousands of years. (IV) When reefs are damaged by warming waters, many of these organisms lose their habitat. (V) For this reason, reef decline is regarded as one of the most serious threats to marine biodiversity.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Parçanın konusu mercan resiflerinin biyolojik çeşitlilikteki rolüdür: I konuyu açar, II nedenini verir, IV 'these organisms' ile II'ye bağlanır, V 'For this reason' ile sonucu bağlar. III yalnızca 'deniz' çağrışımıyla incilerden ve takıdan söz eder; anahtar kavram tuzağıdır. Resif, tür, yaşam alanı zincirinde yeri yoktur.",
+     "l": 1
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Sleep is not merely a period of rest for the brain. (II) During deep sleep, the brain replays and strengthens information acquired during the day. (III) Students who are deprived of sleep therefore tend to perform worse on tests of recall. (IV) Some animals, such as dolphins, can sleep with only one half of their brain at a time. (V) This explains why educators increasingly warn against all-night study sessions before exams.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Konu uykunun belleği güçlendirmesi ve bunun öğrenciler için sonucudur. V'teki 'This explains' ifadesi III'teki öğrenci bulgusuna gönderme yapar; IV araya girince bu bağ kopar. IV aynı konuya (uyku) değinir ama odağı yunusların uyku biçimine kaydırır: 'aynı konu, farklı odak' tuzağı. I, II, III ve V neden-sonuç zinciri kurar.",
+     "l": 1
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Cities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island effect. (II) Asphalt and concrete absorb solar energy during the day and release it slowly at night. (III) In addition, the lack of vegetation reduces the cooling effect of evaporation. (IV) Waste heat from cars, factories and air conditioners further raises urban temperatures. (V) Many people move to cities in search of better job opportunities and education.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "I kentsel ısı adası kavramını tanımlar; II, III ('In addition') ve IV ('further') bu ısınmanın nedenlerini sıralar. V ise insanların kente göç etme nedenlerine geçer; 'cities' sözcüğü ortak olduğu için tuzak kurar ama sıcaklıkla ilgisi yoktur. Son cümle de bozan cümle olabilir; sırf sonda diye sonuç cümlesi sanmayın.",
+     "l": 1
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) The Silk Road was not a single route but a vast network of trade paths linking East Asia with the Mediterranean. (II) Silk is produced by the larvae of a moth that feed almost exclusively on mulberry leaves. (III) Along these routes, merchants exchanged not only silk but also spices, metals and glassware. (IV) Equally important was the movement of ideas, religions and technologies between distant cultures. (V) Paper-making techniques, for example, spread westward partly through such contacts.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Parça İpek Yolu'nun bir ticaret ve kültür ağı olarak işlevini anlatır. III'teki 'these routes' I'deki yollara gönderme yapar; II araya girince gönderme boşa düşer. II ipeğin biyolojik üretimini anlatır, yani yalnızca 'silk' sözcüğünü paylaşır. IV ve V ('for example') fikir alışverişini örnekler; hepsi ana çizgidedir.",
+     "l": 1
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Antibiotic resistance occurs when bacteria change in ways that make drugs less effective against them. (II) One major cause is the use of antibiotics for viral infections such as the common cold, against which they are useless. (III) Incomplete treatment courses also allow the hardiest bacteria to survive and multiply. (IV) Penicillin was discovered by Alexander Fleming in 1928, an event often described as a fortunate accident. (V) Unless these practices change, routine infections may once again become life-threatening.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Konu antibiyotik direncinin nedenleri ve sonucudur: II 'One major cause', III 'also' ile ikinci nedeni verir, V 'these practices' ile II ve III'teki uygulamalara döner. IV penisilinin keşfi tarihine atlar; doğru bir bilgi olsa da parçanın neden-sonuç akışına katkısı yoktur ve 'these practices' göndermesini bozar.",
+     "l": 1
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Research suggests that growing up with two languages may bring certain cognitive benefits. (II) Bilingual children often perform well on tasks that require switching attention between different rules. (III) English is currently one of the most widely studied foreign languages in the world. (IV) This advantage is thought to result from constantly selecting one language while suppressing the other. (V) Some studies even link lifelong bilingualism with a later onset of dementia symptoms.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Konu iki dilliliğin bilişsel yararlarıdır. IV'teki 'This advantage' II'deki dikkat değiştirme becerisine gönderme yapar; III araya girdiğinde 'advantage' sözcüğünün karşılığı kalmaz. III dil öğrenimiyle ilgili genel bir bilgi verir ama bilişsel yarar tartışmasına bir şey katmaz. V 'even' ile yararları uç bir örnekle sürdürür.",
+     "l": 1
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Before the fifteenth century, books in Europe were copied by hand, which made them rare and expensive. (II) The introduction of movable metal type in the mid-fifteenth century dramatically reduced the cost of producing texts. (III) Within a few decades, printing workshops had appeared in many European cities. (IV) Today, e-readers allow users to carry thousands of books in a single lightweight device. (V) The wider availability of printed material, in turn, contributed to rising literacy and the rapid spread of new ideas.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça kronolojik ilerler: el yazması dönemi, matbaa, yayılma ve sonuç. V'teki 'in turn' III'teki yayılmanın sonucunu verir. IV 'Today' ile günümüze sıçrar ve e-okuyuculara geçer: zaman çizgisini kıran cümle tuzağı. Konu 'kitap' olduğu için akla yatkın görünür ama matbaanın etkisi tartışmasına katkısı yoktur.",
+     "l": 1
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Only a small fraction of the plastic ever produced has been recycled. (II) The Pacific is the largest and deepest of the world's oceans. (III) One reason is that many products combine different types of plastic that are difficult to separate. (IV) Contamination with food waste further lowers the value of collected material. (V) As a result, a great deal of plastic ends up in landfills, incinerators or the natural environment.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "I sorunu koyar (geri dönüşüm oranı düşük), III 'One reason' ve IV 'further' nedenleri verir, V 'As a result' ile sonuca bağlar. II Pasifik Okyanusu hakkında bir coğrafya bilgisidir; okyanus kirliliği çağrışımı yüzünden ilgili sanılabilir ama hiçbir cümle ona gönderme yapmaz. 'One reason' doğrudan I'e bağlanmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Football is the most popular sport in a great many countries. (II) Regular physical activity strengthens the heart and improves circulation. (III) It also helps control body weight by increasing the number of calories burned. (IV) In addition, exercise triggers the release of chemicals in the brain that can lift mood. (V) Health authorities therefore recommend that adults remain active for a minimum amount of time each week.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 0,
+     "e": "II–V düzenli egzersizin sağlık yararlarını sıralar ('also', 'In addition') ve 'therefore' ile öneriye bağlanır. I ise futbolun popülerliğinden söz eder; spor çağrışımı taşır ama yarar zincirine katılmaz. YDS'de I. cümle çoğunlukla konu cümlesidir, yine de konu II'den itibaren kuruluyorsa I de bozan cümle olabilir.",
+     "l": 1
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Glaciers in the Alps attract millions of skiers and hikers every year. (II) Ice cores drilled from the Antarctic ice sheet preserve tiny bubbles of ancient air. (III) By analysing these bubbles, scientists can measure carbon dioxide levels from hundreds of thousands of years ago. (IV) In general, the deeper the core, the older the air trapped within it. (V) Such records allow researchers to compare current greenhouse gas concentrations with natural fluctuations of the past.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 0,
+     "e": "Parçanın asıl konusu buz karotlarıyla geçmiş iklimin incelenmesidir: II yöntemi, III 'these bubbles' ile ölçümü, IV derinlik-yaş ilişkisini, V 'Such records' ile kullanımı anlatır. I buzulları turizm açısından ele alır. 'Buz' ortak sözcüğü tuzaktır; ilk cümle olsa da konu cümlesi değildir.",
+     "l": 2
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) A placebo is an inactive substance, such as a sugar pill, given in place of a real drug. (II) Pharmaceutical companies spend enormous sums promoting their products to doctors. (III) Surprisingly, patients receiving placebos often report genuine improvements in symptoms such as pain. (IV) Researchers attribute this partly to expectation: believing that a treatment works can alter how the brain processes pain signals. (V) For this reason, new drugs are tested against placebos rather than against no treatment at all.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Konu plasebo etkisi ve ilaç denemelerindeki yeridir. I tanım verir, III 'Surprisingly' ile etkiyi, IV 'this' ile açıklamayı, V 'For this reason' ile sonucu sunar. II ilaç şirketlerinin reklam harcamalarına geçer: aynı alan (ilaç), farklı odak. Bu cümle çıkarılınca tanım ile etki arasındaki geçiş kusursuz olur.",
+     "l": 2
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Microfinance institutions provide small loans to people who lack access to conventional banking. (II) The idea is that even modest capital can allow entrepreneurs to start or expand a small business. (III) Early advocates claimed that such loans would lift millions of families out of poverty. (IV) However, later randomised studies found that the average effects on household income were modest. (V) Banks in many developed countries have recently closed branches as customers move to online services.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça mikrokredinin amacını, beklentileri (III) ve 'However' ile gelen daha sınırlı bulguları (IV) tartışır. V gelişmiş ülkelerde banka şubelerinin kapanmasına geçer; 'bank' sözcüğü ortaktır ama yoksulluk ve mikrokredi tartışmasıyla bağı yoktur. Tartışmalı parçalarda karşıt görüş (IV) bozan cümle değildir, tartışmanın parçasıdır.",
+     "l": 2
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Desert ants navigate remarkably well across featureless landscapes. (II) Studies show that they track the position of the sun to determine their direction of travel. (III) They also appear to count their steps in order to estimate the distance covered. (IV) In one experiment, ants whose legs had been lengthened with tiny stilts walked past their nest. (V) Ants are among the most numerous insects on Earth, and some colonies contain millions of individuals.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Konu çöl karıncalarının yön bulma yöntemleridir: güneş (II), adım sayma (III) ve bunu kanıtlayan deney (IV). V karıncaların sayısı ve koloni büyüklüğü hakkında genel bir bilgidir; konu (karınca) aynı, odak (yön bulma) farklıdır. IV ilk bakışta tuhaf görünebilir ama III'teki adım sayma iddiasının kanıtıdır.",
+     "l": 2
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Inflation erodes the purchasing power of money over time. (II) When prices rise faster than wages, households can buy fewer goods with the same income. (III) Cryptocurrencies are not issued by any central authority and are often promoted as an alternative form of payment. (IV) To combat this, central banks typically raise interest rates in order to cool demand. (V) Higher borrowing costs discourage spending and investment, which eventually slows the rise in prices.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Parça enflasyonu ve merkez bankalarının faiz yoluyla tepkisini anlatır. IV'teki 'To combat this' II'deki satın alma gücü kaybına gönderme yapar; III araya girince 'this' yanlışlıkla kripto paralara bağlanır. III para konusunda olduğu için cazip bir çeldiricidir ama enflasyonla mücadele zincirinde yeri yoktur.",
+     "l": 2
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Octopuses display problem-solving abilities that rival those of many vertebrates. (II) Like squid and cuttlefish, they belong to the cephalopods, a class of molluscs with a long fossil record. (III) In laboratory settings, they have learned to unscrew jar lids to reach food inside. (IV) Some individuals have even been observed leaving their tanks at night and returning before morning. (V) Remarkably, much of this behaviour seems to be coordinated by neurons in their arms rather than in the central brain.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Konu ahtapotların zekâsı ve problem çözme becerisidir; III ve IV örnek verir, V 'this behaviour' ile bu örneklere döner. II ahtapotların sınıflandırmasını ve fosil kaydını anlatır: hayvan aynı, odak farklı. Ahtapot hakkında doğru bir bilgi olması onu ilgili yapmaz; ölçüt paragrafın ana düşüncesine hizmet etmektir.",
+     "l": 2
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) The term 'digital divide' was originally used to describe the gap between those who had internet access and those who did not. (II) The first message sent over ARPANET, a forerunner of the internet, was transmitted in 1969. (III) As connectivity spread, however, scholars began to argue that access alone was an inadequate measure of inequality. (IV) What increasingly matters is whether people possess the skills to use digital tools for education, employment and civic life. (V) This 'second-level divide' may persist, or even widen, long after the physical gap has closed.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Parça 'dijital uçurum' kavramının erişimden beceriye doğru değişen anlamını izler. III'teki 'however' I'deki ilk tanıma karşıtlık kurar; II araya girince bu karşıtlık kopar. II internetin tarihine dair doğru bir bilgidir ama eşitsizlik tartışmasına katkısı yoktur: tarihçe/arka plan tuzağı.",
+     "l": 2
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Many people find hospital waiting rooms stressful and uncomfortable. (II) Before a new drug reaches the market, it must pass through several phases of clinical trials. (III) Early phases test safety in small groups, whereas later phases compare effectiveness in much larger populations. (IV) Randomisation ensures that differences between groups arise from the treatment rather than from pre-existing characteristics. (V) Double-blinding, in which neither patients nor researchers know who receives the drug, further reduces bias.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 0,
+     "e": "II–V klinik deneylerin aşamalarını ve yanlılığı azaltan yöntemleri (randomizasyon, çift körleme) anlatır; 'further' IV ile V'i bağlar. I hastane bekleme salonlarının stresinden söz eder; sağlık çağrışımı vardır ama deney tasarımıyla ilgisi yoktur. Konu cümlesi II'dir; I'in yeri boşa çıkar.",
+     "l": 2
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Mangrove forests grow along tropical coastlines where land meets sea. (II) Their dense root systems trap sediment and reduce the force of incoming waves. (III) As a result, they protect coastal communities from storms and erosion. (IV) Tropical storms draw their energy from warm ocean water and weaken rapidly over land. (V) Mangroves also store large amounts of carbon in their waterlogged soils, which makes their conservation important for climate policy.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Konu mangrov ormanlarının işlevleridir: kıyı koruma (II–III) ve karbon depolama (V, 'also'). IV, III'teki 'storms' sözcüğünü yakalayıp fırtınaların nasıl oluştuğuna geçer: anahtar sözcük zinciri tuzağı. Bir cümlenin son kelimesini alıp yeni konu açan cümleye dikkat edin; V yeniden mangrovlara döner.",
+     "l": 2
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Lichens are composite organisms formed by a fungus living in partnership with an alga or a cyanobacterium. (II) The fungus provides structure and protection, while its partner produces food through photosynthesis. (III) This cooperation allows lichens to colonise bare rock, tree bark and even polar deserts. (IV) Because they absorb water and nutrients directly from the air, many lichens are sensitive indicators of air pollution. (V) Wild mushrooms, the fruiting bodies of some fungi, are collected and eaten in many parts of the world.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça likenlerin ortaklık yapısını ve sonuçlarını (yayılma, kirlilik göstergesi olma) anlatır. V mantarların besin olarak toplanmasına geçer; 'fungus/fungi' ortak sözcüğü tuzaktır. I–IV arasındaki 'This cooperation', 'they' gibi göndermeler sağlamdır; V hiçbir önceki cümleye bağlanmaz.",
+     "l": 2
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Bamboo is a popular material for furniture and flooring in many Asian countries. (II) Giant pandas are among the most specialised feeders in the bear family. (III) Although they are classified as carnivores, their diet consists almost entirely of bamboo. (IV) Because bamboo is low in nutrients, pandas must eat large quantities and spend much of the day feeding. (V) They also conserve energy by moving relatively little and maintaining a low metabolic rate.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 0,
+     "e": "Konu dev pandaların beslenme uzmanlığı ve buna uyumudur (II–V). I bambuyu mobilya malzemesi olarak ele alır; 'bamboo' sözcüğü sonraki cümlelerde geçtiği için tuzak kurar. Bir sözcüğün tekrar etmesi bütünlük kanıtı değildir; sözcüğün hangi bağlamda (besin mi, malzeme mi) kullanıldığına bakın.",
+     "l": 2
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Airborne laser scanning, known as LiDAR, has transformed archaeological survey in densely forested regions. (II) By emitting millions of laser pulses and recording those that reach the ground, it can produce detailed maps of terrain hidden beneath vegetation. (III) In Central America, such surveys have revealed roads, terraces and settlements that had escaped detection for centuries. (IV) Nevertheless, excavation remains indispensable, since only digging can establish the date and function of the features identified from the air. (V) Consequently, archaeologists now regard fieldwork on the ground as largely unnecessary.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "IV kazının vazgeçilmez olduğunu söyler; V ise 'Consequently' ile tam tersini, saha çalışmasının gereksizliğini sonuç gibi sunar. Bağlaç sahte bir mantık bağı kurar; cümle önceki yargıyla çelişir. Çelişki tuzağında konu ve sözcükler aynıdır, yalnızca yön terstir. IV ise 'Nevertheless' ile meşru bir karşı görüştür.",
+     "l": 3
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Linguists often distinguish between language acquisition and language learning. (II) Acquisition refers to the largely subconscious process by which children pick up their first language through meaningful interaction. (III) Most children produce their first recognisable words around their first birthday, although the timing varies considerably. (IV) Learning, by contrast, involves conscious attention to rules, as in a typical grammar lesson. (V) Some theorists argue that only acquired knowledge can be used spontaneously in conversation, while learned rules serve mainly to monitor output.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Parça edinim ve öğrenme ayrımını kurar: II edinimi, IV 'by contrast' ile öğrenmeyi tanımlar, V iki kavramın işlevini karşılaştırır. III çocukların ilk sözcükleri söyleme yaşına geçer; konu (çocuk dili) yakın olduğu için zordur. Ama 'by contrast' II'ye bağlanmalıdır, III araya girince karşıtlık yanlış yere düşer.",
+     "l": 3
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) The human gut hosts trillions of microorganisms, collectively known as the gut microbiota. (II) Far from being passive passengers, these microbes help digest fibre, synthesise certain vitamins and train the immune system. (III) Disruptions to this community, for instance after a course of broad-spectrum antibiotics, have been associated with a range of disorders. (IV) The stomach's highly acidic environment helps to break down proteins and destroy many ingested pathogens. (V) Consequently, researchers are exploring whether restoring microbial balance could help treat conditions ranging from intestinal inflammation to metabolic disease.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Konu bağırsak mikrobiyotası ve bozulmasının sonuçlarıdır. V'teki 'Consequently' III'teki bozulma-hastalık ilişkisinden çıkar. IV midenin asidik ortamını anlatır: aynı sistem (sindirim), farklı odak. Bu tip, yüksek düzey sorularda en sık görülen tuzaktır; cümle doğru ve bilimseldir ama ana düşünceye (mikrobiyota) hizmet etmez.",
+     "l": 3
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) The 'spacing effect' refers to the finding that information is remembered better when study sessions are spread out over time. (II) Cramming the same amount of material into a single session can produce strong short-term performance but rapid forgetting. (III) Spaced practice, by contrast, forces the learner to retrieve information that has begun to fade, which strengthens memory. (IV) Many students prefer to study with background music, although its effect on concentration appears to vary from person to person. (V) Educational researchers therefore recommend distributing revision over several weeks rather than concentrating it in the days before an exam.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Konu aralıklı tekrar etkisidir: tanım (I), toplu çalışmanın kısa ömrü (II), aralıklı tekrarın işleyişi (III) ve 'therefore' ile öneri (V). IV öğrenme ortamında müziğe geçer; alan aynı (ders çalışma) ama odak farklıdır. V'teki 'therefore' III'e dayanır; IV arada kalınca öneri havada kalır.",
+     "l": 3
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Planting the same crop in the same field year after year tends to deplete the soil of particular nutrients. (II) It also allows pests and diseases that specialise in that crop to build up in the soil. (III) Crop rotation addresses both problems by alternating plants with different requirements and vulnerabilities. (IV) Legumes such as beans and peas are especially valuable in rotations, as bacteria in their roots fix atmospheric nitrogen. (V) Beans and peas are also an affordable source of protein and feature prominently in many traditional cuisines.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça ekim nöbetinin toprak ve zararlı sorunlarını nasıl çözdüğünü anlatır; IV baklagillerin azot bağlama katkısıyla konuya bağlıdır. V, IV'teki 'beans and peas' sözcüklerini alıp beslenme ve mutfağa geçer: zincirleme anahtar sözcük tuzağı. 'also' bağlacı da yanıltıcıdır; bağlaç cümleyi konuya bağlamaya yetmez.",
+     "l": 3
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) The 'tragedy of the commons' describes a situation in which individuals, acting in their own interest, overuse a shared resource. (II) A frequently cited example is overfishing: each boat gains by catching more, but collectively the fleet depletes the stock. (III) The political economist Elinor Ostrom, however, documented many communities that had managed common resources sustainably for generations. (IV) She showed that clear boundaries, local monitoring and graduated sanctions often worked better than either privatisation or state control. (V) Fish stocks are also threatened by pollution and rising sea temperatures.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça ortak kaynak sorununu ve Ostrom'un buna yönelik bulgularını tartışır; III 'however' ile karşı kanıt sunar, IV 'She' ile sürdürür. V balık stoklarına yönelik başka tehditlere geçer: II'deki örneği (balıkçılık) ana konu sanmanın tuzağıdır. Örnek, konunun kendisi değildir; parça kurumlar ve yönetişim hakkındadır.",
+     "l": 3
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) The '15-minute city' is an urban planning concept in which residents can reach most daily needs within a short walk or bicycle ride. (II) Supporters argue that it reduces car dependency, emissions and time lost in commuting. (III) Critics, however, warn that without careful policy it could raise property prices in well-served neighbourhoods and displace poorer residents. (IV) Cycling also offers considerable health benefits, including improved cardiovascular fitness. (V) The debate therefore centres less on the goal itself than on who benefits from its implementation.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça bir kavramı, destekçilerini ve eleştirmenlerini sunup V'te tartışmanın özünü özetler. IV bisikletin sağlık yararlarına geçer; I'de geçen 'bicycle' sözcüğüne ve II'deki yararlar listesine yaslanarak tuzak kurar. Ancak V'teki 'therefore' III'teki eşitsizlik kaygısına bağlanmalıdır; IV bu bağı koparır.",
+     "l": 3
+    },
+    {
+     "q": "When the sentences are read in order, which one is irrelevant to the overall meaning of the passage?\n\n(I) Wind turbines are often criticised for spoiling the appearance of rural landscapes. (II) A less visible but arguably more serious challenge of wind power is intermittency. (III) Because the wind does not blow constantly, electricity output can fluctuate considerably from hour to hour. (IV) Grid operators therefore need storage systems or backup generation to match supply with demand. (V) Wind energy was used for centuries to grind grain and pump water long before electricity existed.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "I ilk bakışta ilgisiz görünebilir, ama II 'A less visible ... challenge' diyerek I'deki görsel eleştiriye açıkça gönderme yapar; yani I gereklidir. Konu rüzgâr enerjisinin sorunlarıdır (III neden, IV 'therefore' çözüm). V rüzgârın tarihsel kullanımına geçer; tarihçe tuzağıdır. Göndermeleri kontrol etmeden I'i işaretlemeyin.",
+     "l": 3
+    },
+    {
+     "q": "In the passage below, sentence (III) disrupts the unity of the text. Which statement best explains why?\n\n(I) Dyslexia is a specific learning difficulty that mainly affects the accurate and fluent reading of words. (II) It is not related to general intelligence, and many people with dyslexia excel in other areas. (III) Reading for pleasure has declined among teenagers in several countries over the past two decades. (IV) Early identification is important because structured, phonics-based instruction can significantly improve reading skills. (V) With appropriate support and adjustments, such as extra time in examinations, learners with dyslexia can reach their academic potential.",
+     "o": [
+      "It contradicts the claim that dyslexia is unrelated to intelligence.",
+      "It shifts from the nature and support of dyslexia to a general trend in reading habits, sharing only the theme of reading.",
+      "It breaks the chronological order established by sentences (I) and (II).",
+      "It contains a pronoun that has no clear reference in the passage.",
+      "It merely repeats the definition given in sentence (I)."
+     ],
+     "a": 1,
+     "l": 2,
+     "e": "Parça disleksinin tanımını, zekâyla ilişkisizliğini, erken tanının önemini ve destek yollarını anlatır. III gençlerin keyif için okuma alışkanlığındaki düşüşten söz eder; yalnızca 'okuma' temasını paylaşır, yani doğru açıklama B'dir. Çelişki (A), kronoloji (C), zamir (D) ya da tekrar (E) söz konusu değildir; cümle sadece başka bir konuya kayar."
+    },
+    {
+     "q": "In the passage below, sentence (IV) is irrelevant. Which of the following could replace it so that the passage becomes coherent?\n\n(I) Chronic exposure to traffic noise is increasingly recognised as a public health problem. (II) Noise at night fragments sleep even when people do not fully wake up. (III) Over time, the resulting stress responses, such as raised blood pressure, may increase cardiovascular risk. (IV) Electric vehicles are expensive to purchase but generally cheaper to maintain than petrol cars. (V) Measures such as quieter road surfaces and noise barriers can therefore yield measurable health gains.",
+     "o": [
+      "Indeed, large epidemiological studies have linked long-term exposure to road noise with higher rates of hypertension and heart disease.",
+      "Electric cars are quieter at low speeds, although tyre noise dominates once they travel faster.",
+      "Many young people listen to loud music through headphones for several hours a day.",
+      "Traffic congestion costs national economies millions of working hours every year.",
+      "Sleep requirements differ considerably between children, adults and the elderly."
+     ],
+     "a": 0,
+     "l": 3,
+     "e": "Boşluk III ile V arasında. V 'therefore' ile önlemlerin sağlık kazancı sağlayacağı sonucuna varır; bunun için gürültü-hastalık ilişkisini kanıtlayan bir cümle gerekir. A 'Indeed' ile III'teki kalp-damar riskini kanıtla destekler. B elektrikli araçların gürültüsüne geçer ve önlem/sağlık bağını kurmaz; C kulaklık, D ekonomi, E uyku süresi farklı odaklardır."
+    },
+    {
+     "q": "Which of the following sentences, if added to the passage, would DISRUPT its unity?\n\nWetlands act as natural sponges in the landscape. They absorb excess rainwater during storms and release it slowly during dry periods. They also filter pollutants from the water flowing through them, and they provide habitat for a wide range of species.",
+     "o": [
+      "Sponges are simple marine animals that filter water through their porous bodies.",
+      "Plants and microbes in wetlands break down nitrogen and phosphorus from agricultural runoff.",
+      "By storing floodwater, wetlands can lower peak river levels further downstream.",
+      "Many migratory birds depend on wetlands as resting and feeding sites along their routes.",
+      "Despite these services, large areas of wetland have been drained for agriculture and construction."
+     ],
+     "a": 0,
+     "l": 2,
+     "e": "Parça sulak alanların işlevlerini (taşkın kontrolü, filtreleme, yaşam alanı) anlatır. A, 'sponges' benzetmesini gerçek anlamda alıp deniz süngerlerine geçer: mecazdan gerçeğe kayma tuzağı. B filtrelemeyi, C taşkın kontrolünü, D yaşam alanını ayrıntılandırır; E 'Despite these services' ile işlevlere gönderme yaparak tehdide geçer ve bütünlüğü korur."
+    },
+    {
+     "q": "In the passage below, sentence (IV) is irrelevant. Which statement best describes the problem?\n\n(I) The Antikythera mechanism is an ancient Greek device recovered from a shipwreck in the early twentieth century. (II) Using a system of bronze gears, it modelled the movements of the sun and moon and predicted eclipses. (III) Its complexity was not matched by any known mechanical device for many centuries. (IV) In my opinion, ancient Greek theatre is far more impressive than any machine. (V) Modern imaging techniques have allowed researchers to read inscriptions hidden inside its corroded fragments.",
+     "o": [
+      "It introduces a technical detail that is too advanced for the rest of the passage.",
+      "It contradicts the information about eclipses given in sentence (II).",
+      "It replaces the objective description of the device with a personal opinion about a different subject.",
+      "It refers to a later historical period than the rest of the passage.",
+      "It repeats the idea expressed in sentence (III) in different words."
+     ],
+     "a": 2,
+     "l": 1,
+     "e": "Parça Antikythera düzeneğini nesnel, akademik bir dille anlatır. IV hem bakış açısını değiştirir ('In my opinion') hem de konuyu tiyatroya kaydırır; doğru açıklama C'dir. YDS parçaları akademik metinlerden alındığı için birinci tekil kişisel yorum genellikle uyarı işaretidir. A, B, D ve E'deki sorunlar cümlede bulunmaz."
+    },
+    {
+     "q": "In the passage below, sentence (III) is irrelevant. Which of the following could replace it to restore the flow of ideas?\n\n(I) Gene-editing tools such as CRISPR allow scientists to alter DNA with unprecedented precision. (II) In agriculture, they have been used to develop crops that resist disease or tolerate drought. (III) Many consumers prefer to buy fruit and vegetables directly from local markets. (IV) Applications in medicine are even more ambitious, ranging from correcting faulty genes in blood disorders to modifying immune cells to fight cancer. (V) Such power, however, raises ethical questions, especially when changes could be inherited by future generations.",
+     "o": [
+      "Ethics committees became a common feature of hospitals during the twentieth century.",
+      "Cancer remains one of the leading causes of death worldwide.",
+      "Other edited crops are designed to stay fresh for longer after harvest, which could reduce food waste.",
+      "Consequently, gene editing has been banned in all areas of medical research.",
+      "However, the technique has never been successfully applied to plants."
+     ],
+     "a": 2,
+     "l": 3,
+     "e": "III'ün yeri tarım (II) ile tıp (IV) arasındadır; IV'teki 'even more ambitious' önceki cümlenin de bir uygulama olmasını ister. C tarım uygulamalarını sürdürerek bu köprüyü kurar. A etik kurulların tarihine, B kanser istatistiğine kayar; D yanlış ve aşırı genellemedir, E II ile çelişir. Yerine konacak cümle hem öncesine hem sonrasına bağlanmalıdır."
+    }
+   ]
+  },
+  {
+   "id": "uyt2_paragraph_completion",
+   "title": "Paragrafı tamamlama (başta, ortada, sonda boşluk)",
+   "minutes": 8,
+   "summary": [
+    [
+     "Soru tipi ve düzey",
+     "4–6 cümlelik akademik paragrafta '----' ile gösterilen boşluğa beş İngilizce cümleden en uygunu seçilir. YDS'de okuma bölümünün sonlarında, YÖKDİL'de alan metinleriyle sorulur; düzey B2–C1'dir."
+    ],
+    [
+     "Boşluk iki yöne bakar",
+     "Doğru cümle hem önceki hem sonraki cümleyle uyumlu olmalıdır. Sonraki cümlenin ilk sözcükleri (For example, However, In addition, This, Instead) çoğu zaman cevabı tek başına belirler."
+    ],
+    [
+     "Başta boşluk",
+     "Genel konu cümlesi aranır. this/these/such, the former/the latter ya da However, Therefore, by contrast ile başlayan şıklar paragraf açamaz; hemen elenir."
+    ],
+    [
+     "Ortada boşluk",
+     "Köprü cümlesi aranır: önceki cümlenin bıraktığı yerden alır, sonraki cümlenin varsaydığını sağlar. 'In addition' sonrası ilk öğeyi, 'For example' sonrası genel iddiayı ister."
+    ],
+    [
+     "Sonda boşluk",
+     "Sonuç, değerlendirme, öneri ya da karşı görüşle denge aranır. Son cümle yeni konu açmaz, önceki cümlelerle çelişmez ve çoğu zaman ilk cümledeki kavrama döner."
+    ],
+    [
+     "Yedi çeldirici",
+     "Öncülsüz gönderme, yanlış yönlü bağlaç, çelişki, konu dışı anahtar sözcük, aşırı genelleme (all, never, completely), yanlış yerde doğru cümle (sonda tanım) ve tekrar."
+    ],
+    [
+     "Bilgi akışı",
+     "Akademik İngilizce bilinen bilgiden yeni bilgiye ilerler: bir cümlenin sonundaki yeni kavram sonraki cümlede 'This process', 'Such trials' olarak geri gelir."
+    ],
+    [
+     "Temkinli dil",
+     "Birkaç çalışmaya dayanan paragrafta 'may, suggests, tends to' içeren şık, 'proves, always' içeren şıktan genellikle daha doğrudur."
+    ]
+   ],
+   "mustKnow": [
+    "Her soruda boşluktan SONRAKİ cümleyi de okuyun; yanlışların çoğu yalnız önceki cümleye bakmaktan gelir.",
+    "Başta boşluk: gönderme ya da bağlaçla başlayan şık paragrafın ilk cümlesi olamaz.",
+    "'The first ... The second' iki öğeli bir sınıflandırma ister.",
+    "'For example/For instance' öncesinde genel bir iddia bulunmalıdır.",
+    "'In addition/Moreover' öncesinde aynı türden ilk öğe (ilk yarar, ilk sakınca) bulunmalıdır.",
+    "'Instead/Rather' boşa çıkan bir beklenti ya da reddedilen bir seçenek ister.",
+    "'Yet/However' ile başlayan sonraki cümle, boşlukta ters bir yargı (çoğu zaman geleneksel görüş) olmasını gerektirir.",
+    "Son cümle 'For these reasons, therefore, this suggests' ile önceki cümlelerin ortak noktasını toplar.",
+    "Aşırı genelleme (all, never, no longer, completely) içeren şıklar akademik paragraflarda nadiren doğrudur.",
+    "Şıkkın uzunluğu ya da 'akademik görünüşü' ölçüt değildir; bağlantı ölçüttür."
+   ],
+   "haps": [
+    {
+     "f": "Boşluktan sonra 'For example' geliyorsa boşlukta ne olmalı?",
+     "b": "Örneklenecek genel bir iddia.",
+     "hot": true
+    },
+    {
+     "f": "Paragraf başındaki boşluğa hangi şıklar gelemez?",
+     "b": "this/these/such, they, the latter gibi göndermelerle ya da However, Therefore, by contrast gibi bağlaçlarla başlayanlar.",
+     "hot": true
+    },
+    {
+     "f": "Boşluktan sonra 'In addition' geliyorsa?",
+     "b": "Boşlukta aynı türden ilk öğe gerekir: ikinci sakınca geliyorsa ilk sakınca, ikinci yarar geliyorsa ilk yarar."
+    },
+    {
+     "f": "'Instead' ile başlayan sonraki cümle ne ister?",
+     "b": "Gerçekleşmeyen bir beklenti ya da tahmin: 'This prediction has largely failed to come true.'"
+    },
+    {
+     "f": "Paragraf sonu boşlukta en sık doğru cevap kalıbı?",
+     "b": "Sonuç/çıkarım (therefore, this suggests) ya da dengeleyici karşı görüş (Critics, however, ...)."
+    },
+    {
+     "f": "Tekrar tuzağı nedir?",
+     "b": "Önceki cümleyi başka sözcüklerle yineleyen şık; yeni bilgi eklemediği için akışı ilerletmez."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which of the following best completes the passage?\n\n----. Some, such as the Arctic tern, travel from the Arctic to the Antarctic and back each year. Others, like many songbirds, cross deserts and seas in a single non-stop flight. To find their way, they rely on cues including the sun, the stars and the Earth's magnetic field.",
+     "o": [
+      "However, few birds are able to fly long distances without resting.",
+      "Birds evolved from small feathered dinosaurs millions of years ago.",
+      "Many bird species undertake remarkably long seasonal migrations.",
+      "Their nests are often built from twigs, grass and mud.",
+      "This journey usually begins in early spring, when days become longer."
+     ],
+     "a": 2,
+     "e": "Boşluk paragrafın başında olduğu için konu cümlesi gerekir; sonraki 'Some ... Others' yapısı çoğul ve genel bir grup ister: 'many bird species'. 'This journey' ve 'Their nests' gönderme yapacak bir öncül bulamaz. 'However' ile paragraf başlamaz ve uzun uçuş örnekleriyle çelişir. Dinozor cümlesi evrime geçer; göç odağını kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\n----. It is caused by a virus that spreads through the bites of infected mosquitoes. Symptoms include high fever, severe headache and pain behind the eyes. Because there is no specific antiviral treatment, prevention focuses largely on controlling mosquito populations.",
+     "o": [
+      "Dengue fever is a growing public health concern in many tropical and subtropical regions.",
+      "Vaccination has already eliminated the disease in every country.",
+      "These symptoms usually disappear completely within a few hours.",
+      "Mosquitoes are most active in the early morning and late afternoon.",
+      "Malaria, by contrast, is caused by a parasite rather than a virus."
+     ],
+     "a": 0,
+     "e": "İkinci cümlenin öznesi 'It' bir hastalığa gönderme yapmalıdır; doğru şık hastalığı adlandırarak konuyu açar. Sivrisinek cümlesi seçilirse 'It is caused by a virus' sivrisineğe bağlanır, anlamsız olur. 'by contrast' karşılaştırılacak bir öncül ister. 'These symptoms' belirtilerden önce gelemez. Aşı cümlesi, önlemenin sivrisinek kontrolüne dayandığı bilgisiyle çelişir.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\n----. Instead, they found that participants who had been told a wine was expensive rated it as tastier, and brain scans showed increased activity in regions associated with pleasure. In other words, price expectations appear to shape the experience itself, not merely how people describe it.",
+     "o": [
+      "Expensive wines are generally made from higher-quality grapes and aged for longer.",
+      "Consumers usually buy wine for special occasions rather than for everyday meals.",
+      "As a result, participants refused to drink the cheaper wines.",
+      "Researchers had expected the stated price to make no real difference to how much people enjoyed a wine.",
+      "Wine has been produced around the Mediterranean for thousands of years."
+     ],
+     "a": 3,
+     "e": "'Instead' bir beklentinin boşa çıktığını gösterir; boşlukta araştırmacıların fiyatın etkisiz olacağını beklediğini söyleyen cümle gerekir ve 'they' öznesi de 'Researchers' ile karşılanır. Kaliteli üzüm cümlesi etkiyi fiyata değil şarabın kendisine bağlar, sonuçla çelişir. 'As a result' paragraf başında olamaz. Tarih ve tüketim alışkanlığı cümleleri deney zincirini kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\n----. The first, known as mitigation, aims to reduce greenhouse gas emissions, for example by expanding renewable energy. The second, adaptation, involves adjusting to changes that can no longer be avoided, such as by building higher sea walls. Most experts agree that both approaches are necessary.",
+     "o": [
+      "Sea levels have risen noticeably over the past century.",
+      "Policies addressing climate change generally fall into two broad categories.",
+      "The latter is often considered more urgent than the former.",
+      "Renewable energy has become cheaper than coal in many markets.",
+      "Climate change tends to affect poorer countries more severely than richer ones."
+     ],
+     "a": 1,
+     "e": "'The first ... The second' yapısı, önceden iki öğeli bir sınıflandırma yapılmasını gerektirir; doğru şık 'two broad categories' ile bunu sağlar. 'The latter/the former' da iki öğe ister ama paragraf başında öncülü yoktur. Yenilenebilir enerji ve deniz seviyesi cümleleri sınıflandırmanın örnekleridir, giriş olamaz. Eşitsizlik cümlesi farklı bir odak açar.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\n----. Rather than memorising lists of rules, learners in these programmes study subjects such as science or history through the target language. Proponents claim that this approach develops content knowledge and language proficiency at the same time, although critics worry that weaker students may struggle with demanding material.",
+     "o": [
+      "These students usually achieve higher scores in mathematics than their peers.",
+      "Many adults learn foreign languages mainly for travel and leisure.",
+      "However, few schools have so far adopted this method.",
+      "Grammar remains by far the most important element of language teaching.",
+      "Content and language integrated learning, often abbreviated as CLIL, has spread rapidly in European schools."
+     ],
+     "a": 4,
+     "e": "İkinci cümledeki 'these programmes' bir program türünün önceden adlandırılmasını ister; doğru şık CLIL'i tanıtır. Dil bilgisinin en önemli öğe olduğu yargısı 'Rather than memorising lists of rules' ile çelişir. 'These students' ve 'this method' öncülsüz kalır; 'However' paragraf açamaz. Yetişkinlerin dil öğrenme amacı okul programı odağını kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\n----. Yet a growing body of research suggests that boredom may serve a useful function. By signalling that a current activity is no longer rewarding, it can prompt people to seek new goals and experiences. Some psychologists even argue that periods of boredom foster creativity, as the mind wanders in search of stimulation.",
+     "o": [
+      "Creative people rarely, if ever, experience boredom.",
+      "Boredom has traditionally been regarded as an unpleasant state with no redeeming value.",
+      "Many employees complain that their daily tasks are repetitive.",
+      "Psychologists have long recognised the value of boredom for creative thinking.",
+      "Boredom is particularly common among teenagers and young adults."
+     ],
+     "a": 1,
+     "e": "'Yet a growing body of research' yeni bulguların eski bir görüşe karşı çıktığını gösterir; boşlukta can sıkıntısının geleneksel olarak yararsız sayıldığını söyleyen cümle gerekir. 'long recognised' şıkkı 'Yet' ile kurulan karşıtlığı ortadan kaldırır. Yaş grubu ve iş yeri cümleleri karşıtlık kurmaz. Yaratıcı insanların sıkılmadığı iddiası son cümleyle çelişir.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\n----. In the case of honeybees, a worker returning from a rich food source performs a 'waggle dance' on the comb. The angle of the dance indicates the direction of the food relative to the sun, while its duration conveys the distance. Other workers follow the dancer and then fly out to the location she has described.",
+     "o": [
+      "Bees are increasingly threatened by pesticides and the loss of their habitats.",
+      "This dance was first described in detail by researchers in the twentieth century.",
+      "Honeybees produce honey from the nectar they collect from flowers.",
+      "Many social insects have evolved sophisticated ways of sharing information about food sources.",
+      "Ants, on the other hand, communicate mainly by leaving chemical trails."
+     ],
+     "a": 3,
+     "e": "'In the case of honeybees' ifadesi, önce genel bir sınıftan söz edildiğini ve arıların bunun bir örneği olduğunu gösterir; doğru şık 'many social insects' ile genel çerçeveyi kurar. Bal üretimi odağı bilgi paylaşımı değildir. 'This dance' dansı önceden anar. Tehdit cümlesi farklı konu açar. 'on the other hand' paragraf başında karşıtlık öncülü bulamaz.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\n----. Although each of these changes looked minor on its own, together they transformed the way people shop. Consumers now expect to compare prices instantly, read reviews written by strangers and receive goods within days. Traditional retailers that failed to adapt to these expectations have struggled to survive.",
+     "o": [
+      "Over the past two decades, online retail has introduced a series of small innovations, from one-click payment to customer ratings and free returns.",
+      "Traditional shops remain the preferred choice of most consumers today.",
+      "The first credit card was introduced in the middle of the twentieth century.",
+      "Online shopping has made consumers less interested in comparing prices.",
+      "Shopping is one of the most popular leisure activities in many countries."
+     ],
+     "a": 0,
+     "e": "'each of these changes' çoğul ve küçük değişiklikler ister; doğru şık bunları sayar (tek tıkla ödeme, puanlama, ücretsiz iade). Fiyat karşılaştırmayı azalttığı iddiası üçüncü cümleyle çelişir. Geleneksel mağazaların tercih edildiği yargısı son cümlenin tersidir. Boş zaman ve kredi kartı cümleleri 'these changes' göndermesini karşılamaz.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nReading aloud to young children has many benefits. It expands their vocabulary and introduces them to sentence structures they rarely hear in everyday speech. ----. Children who are read to regularly are therefore often better prepared when they begin formal schooling.",
+     "o": [
+      "Many parents like to give books as birthday presents.",
+      "Television programmes for children are often colourful and entertaining.",
+      "It also helps them develop a longer attention span and an understanding of how stories are organised.",
+      "However, reading aloud has little effect on a child's language development.",
+      "Primary school teachers are usually well trained in classroom management."
+     ],
+     "a": 2,
+     "e": "Paragraf sesli okumanın yararlarını sıralar; boşluk 'also' ile yeni bir yarar ekleyen cümleyi ister ve 'therefore' ile gelen sonuç bu yararlar listesine dayanır. Yararları reddeden cümle hem önceki cümleyle hem sonuçla çelişir. Hediye, televizyon ve öğretmen cümleleri konu çağrışımı taşır ama yarar zincirini sürdürmez.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nVitamin D is unusual among vitamins because the body can produce it itself. When skin is exposed to sunlight, a chemical reaction creates a form of the vitamin that is later activated in the liver and kidneys. ----. For this reason, doctors may recommend supplements to people who live far from the equator or spend most of their time indoors.",
+     "o": [
+      "Therefore, supplements are unnecessary for almost everyone.",
+      "Most everyday foods naturally contain large amounts of vitamin D.",
+      "Vitamin C, by contrast, is obtained mainly from fresh fruit and vegetables.",
+      "The liver also stores glucose in the form of glycogen.",
+      "However, people who receive little sunlight may not produce enough of it, particularly in winter."
+     ],
+     "a": 4,
+     "e": "Son cümledeki 'For this reason' takviye önerisinin nedenini ister: güneş az alındığında yetersiz üretim. Doğru şık 'However' ile kendi kendine üretim bilgisini sınırlar. Takviyenin gereksiz olduğu ve besinlerde bol bulunduğu cümleleri son cümleyle çelişir. C vitamini ve glikojen cümleleri anahtar sözcük tuzağıdır (vitamin, liver).",
+     "l": 1
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nEsperanto was created in the late nineteenth century as an easy-to-learn international language. Its inventor hoped that a shared second language would promote understanding between nations. ----. Today, estimates of the number of speakers vary widely, but the language is still used by enthusiasts around the world.",
+     "o": [
+      "Although it attracted many supporters, it never achieved the widespread adoption he had hoped for.",
+      "Its grammar contains many irregular forms that learners find difficult.",
+      "He was also trained as a medical doctor.",
+      "As a result, all European schools now teach Esperanto as a compulsory subject.",
+      "English became the dominant international language in the second half of the twentieth century."
+     ],
+     "a": 0,
+     "e": "Paragraf umut (II) ile bugünkü sınırlı kullanım (IV) arasında köprü ister; doğru şık beklentinin gerçekleşmediğini söyler ve 'he' ile mucide döner. Düzensiz dil bilgisi iddiası 'easy-to-learn' ile çelişir. Zorunlu ders cümlesi 'still used by enthusiasts' ile çelişir. Mucidin mesleği ve İngilizcenin yükselişi odaktan sapar.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nMany cities have introduced congestion charges, which require drivers to pay a fee to enter central areas at busy times. Supporters argue that the charge reduces traffic and raises money for public transport. ----. Critics respond, however, that such fees fall most heavily on low-income workers who have no practical alternative to driving.",
+     "o": [
+      "Low-income workers rarely live far from their workplaces.",
+      "Consequently, the charge has now been abolished in every city that tried it.",
+      "Public transport systems first appeared in large cities in the nineteenth century.",
+      "In several cities where it has been applied, journeys have become faster and air quality has improved.",
+      "Critics, however, have welcomed the scheme with great enthusiasm."
+     ],
+     "a": 3,
+     "e": "Boşluk destekçilerin görüşünü kanıtla güçlendirmeli; ardından 'Critics respond, however' karşı görüşe geçer. Doğru şık hızlanan yolculuk ve hava kalitesiyle bunu yapar. Eleştirmenlerin coşkusu sonraki cümleyle çelişir; kaldırılma iddiası 'Many cities have introduced' ile uyuşmaz. Düşük gelirli işçilerin yakında oturduğu iddiası eleştirinin mantığını çürütür.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nSea otters play a key role in kelp forest ecosystems along the North Pacific coast. They feed heavily on sea urchins, which graze on kelp. ----. Where otters were hunted almost to extinction, kelp forests collapsed into barren areas dominated by urchins, and their return in some regions has allowed the kelp to recover.",
+     "o": [
+      "As a result, otters tend to avoid areas where kelp is abundant.",
+      "By keeping urchin numbers in check, otters prevent the kelp from being overgrazed.",
+      "Kelp can grow remarkably fast under favourable conditions.",
+      "Sea otters have extremely dense fur, which keeps them warm in cold water.",
+      "Urchins, however, cannot survive in the cold waters where kelp grows."
+     ],
+     "a": 1,
+     "e": "Zincir şudur: su samuru, deniz kestanesini yer; deniz kestanesi kelpi yer. Boşluk bu zincirin sonucunu, yani samurların kelpi dolaylı olarak koruduğunu söylemelidir; sonraki cümle bunu tersinden kanıtlar. Kürk ve kelp büyüme hızı odak dışıdır. Kestanelerin soğukta yaşayamadığı iddiası sonraki cümleyle çelişir. Samurların kelpten kaçtığı iddiası mantıksızdır.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nFast fashion brands release new collections at very low prices and at great speed. This business model has made clothing more affordable than ever before. ----. Textile production consumes large amounts of water, and many garments are discarded after only a few uses, ending up in landfill.",
+     "o": [
+      "Cotton is grown in many countries with warm climates.",
+      "These brands also employ thousands of designers around the world.",
+      "Its environmental costs, however, are considerable.",
+      "Fashion weeks are held in several major cities each year.",
+      "Consequently, consumers now keep their clothes for many years."
+     ],
+     "a": 2,
+     "e": "Boşluktan sonraki cümle çevresel zararları örnekler; bu yüzden boşlukta 'however' ile olumludan olumsuza geçen genel bir yargı gerekir. Kıyafetlerin yıllarca saklandığı iddiası 'discarded after only a few uses' ile çelişir. Moda haftası, pamuk ve tasarımcı cümleleri sonraki örneklerin genel çerçevesini kurmaz. Kısa şık da doğru olabilir; uzunluk ölçüt değildir.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nPeer review is the process by which experts evaluate a manuscript before it is published in a scientific journal. ----. Reviewers may recommend acceptance, revision or rejection, and editors use these recommendations to reach a final decision. Although imperfect, the system is widely regarded as an important safeguard of research quality.",
+     "o": [
+      "The first scientific journals appeared in the seventeenth century.",
+      "However, peer review is rarely used in the natural sciences.",
+      "As a result, every published study is completely free of errors.",
+      "Many researchers publish their findings in more than one language.",
+      "They assess whether the methods are sound, whether the conclusions follow from the data and whether the work is original."
+     ],
+     "a": 4,
+     "e": "Tanımdan sonra hakemlerin ne yaptığını açıklayan cümle gelmeli; 'They' I'deki 'experts' sözcüğüne döner, ardından gelen öneri aşamasına doğal geçiş sağlar. Hatasızlık iddiası 'Although imperfect' ile çelişir. Doğa bilimlerinde nadir kullanıldığı iddiası yanlıştır. Tarih ve yayın dili cümleleri süreci açıklamaz.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nEconomists long assumed that people make decisions by weighing costs and benefits rationally. Behavioural economics challenges this assumption. ----. For example, many people value avoiding a loss of a certain amount more highly than gaining the same amount, a tendency known as loss aversion. Such findings have influenced the design of pension schemes and public health campaigns.",
+     "o": [
+      "People, for instance, generally prefer gains to losses of equal size.",
+      "Rational choice theory has therefore been confirmed by most experiments.",
+      "Pension schemes vary considerably from one country to another.",
+      "Drawing on psychology, it has documented systematic ways in which real decisions depart from the rational model.",
+      "Economics became a separate academic discipline in the nineteenth century."
+     ],
+     "a": 3,
+     "e": "'For example' ile gelen kayıptan kaçınma, genel bir iddianın örneğidir; boşlukta kararların rasyonel modelden sistematik olarak saptığını söyleyen genel yargı gerekir. Rasyonel modelin doğrulandığı iddiası 'challenges' ile çelişir. 'for instance' şıkkı hem iki örnek bağlacını arka arkaya koyar hem de kayıptan kaçınmayı tersine çevirir. Tarih ve emeklilik cümleleri odak dışıdır.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nIn the early twentieth century, some linguists proposed that the language we speak determines the way we think. In its strong form, this view held that speakers of different languages inhabit fundamentally different mental worlds. ----. Nevertheless, more recent experiments suggest that a weaker version may hold: language can subtly influence perception and memory, for instance in how speakers categorise colours.",
+     "o": [
+      "This strong version was later largely abandoned, as researchers found that people can grasp concepts for which their language has no word.",
+      "Colour terms differ considerably from one language to another.",
+      "These mental worlds are described in detail in ancient philosophical texts.",
+      "Many people speak more than one language fluently.",
+      "Consequently, the strong version is now accepted by almost all linguists."
+     ],
+     "a": 0,
+     "e": "'Nevertheless ... a weaker version may hold' güçlü versiyonun reddedildiğini varsayar; boşlukta bu reddi söyleyen cümle gerekir. Güçlü versiyonun kabul gördüğü şık 'Nevertheless' ile kurulan karşıtlığı anlamsız kılar. Renk terimleri cümlesi örneği erken verir ve karşıtlık kurmaz. Çok dillilik ve antik metin cümleleri tartışmanın mantığına katılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nDesalination, the removal of salt from seawater, offers a seemingly unlimited supply of fresh water. In dry coastal countries it already provides a significant share of drinking water. ----. In addition, the highly concentrated brine left over from the process can harm marine life if it is discharged carelessly. Engineers are therefore working on more efficient membranes and safer ways of disposing of brine.",
+     "o": [
+      "Seawater covers the majority of the Earth's surface.",
+      "As a result, many landlocked countries rely entirely on desalination.",
+      "However, the process requires large amounts of energy, which makes the water expensive and may increase carbon emissions.",
+      "In addition, desalinated water is cheaper than water from any other source.",
+      "Marine life is particularly diverse in shallow coastal waters."
+     ],
+     "a": 2,
+     "e": "Sonraki 'In addition' ikinci bir sakıncayı ekler; demek ki boşlukta ilk sakınca olmalı ve olumlu girişten 'However' ile dönülmeli. Doğru şık enerji maliyetini verir; son cümledeki 'more efficient membranes' da buna yanıt olur. Ucuzluk iddiası hem çelişir hem 'In addition'ı tekrarlar. Denize kıyısı olmayan ülkeler iddiası mantıksızdır; diğer iki cümle odak dışıdır.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nThe Industrial Revolution began in Britain in the eighteenth century. ----. Coal-powered steam engines drove machinery in the new factories, while canals and later railways moved raw materials and finished goods across the country.",
+     "o": [
+      "Factory workers often lived in crowded and unhealthy housing.",
+      "Several factors favoured an early start there, including abundant coal deposits and an expanding transport network.",
+      "Steam engines are no longer used in modern factories.",
+      "France, by contrast, had a larger population than Britain at the time.",
+      "It came to a sudden end at the beginning of the nineteenth century."
+     ],
+     "a": 1,
+     "e": "Son cümle kömür ve ulaşımı ayrıntılandırır; boşlukta bu iki etkene genel çerçeve çizen cümle gerekir. Doğru şık 'coal deposits' ve 'transport network' ile sonraki ayrıntıyı önceden haber verir. Ani bitiş iddiası yanlıştır. Fransa karşılaştırması ve günümüz fabrikaları odak dışıdır. İşçi konutu cümlesi ilgili ama kömür-ulaşım açıklamasına bağlanmaz.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nLearning a musical instrument requires regular practice. ----. Short daily sessions, for example, are usually more effective than one long session a week. Teachers also recommend focusing on difficult passages rather than repeatedly playing the parts one already knows well.",
+     "o": [
+      "Music lessons are rather expensive in many countries.",
+      "The piano is one of the most popular instruments among children.",
+      "Therefore, students should practise only once a week.",
+      "Many famous composers began playing at a very young age.",
+      "However, the way students practise matters as much as the amount of time they spend on it."
+     ],
+     "a": 4,
+     "e": "Sonraki iki cümle nasıl çalışılması gerektiğine dair örnekler verir ('for example', 'also'); boşlukta 'çalışmanın biçimi de önemlidir' diyen genel yargı gerekir. Haftada bir çalışma önerisi sonraki cümleyle doğrudan çelişir. Ders ücreti, piyano ve besteciler konu çağrışımı taşır ama örneklerin bağlanacağı genel fikri vermez.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nSelf-driving cars rely on a combination of cameras, radar and laser sensors to perceive their surroundings. Software then interprets these data to identify pedestrians, vehicles and road signs. ----. A plastic bag blowing across the road, for instance, may be mistaken for a solid obstacle, causing the car to brake unnecessarily, while an unusual object may not be recognised at all.",
+     "o": [
+      "These sensors are now cheap enough to be fitted to every new car.",
+      "Pedestrians often cross the road without looking carefully.",
+      "Yet the software can struggle with rare or unexpected situations that were poorly represented in its training data.",
+      "Road signs differ from one country to another, which can confuse tourists.",
+      "Consequently, self-driving cars never make mistakes in traffic."
+     ],
+     "a": 2,
+     "e": "Son cümle yazılımın hata yaptığı örnekleri 'for instance' ile verir; boşlukta bu örneklerin genel iddiası gerekir: beklenmedik durumlarda zorlanma. 'never make mistakes' örneklerle çelişir. Sensör maliyeti odak dışıdır. Yaya davranışı yazılımın sorununu açıklamaz. Trafik işaretleri ilgili görünür ama plastik poşet örneğiyle eşleşmez ve turistlere kayar.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nVolunteering is often seen as a purely altruistic activity. ----. Surveys show that volunteers frequently report greater life satisfaction and a stronger sense of purpose, and some long-term studies link regular volunteering with better health in later life.",
+     "o": [
+      "Research suggests, however, that those who give their time also benefit considerably themselves.",
+      "Therefore, few people are willing to work without being paid.",
+      "Altruistic behaviour has also been observed in several animal species.",
+      "Volunteers, for example, rarely feel satisfied with their work.",
+      "Charities depend heavily on donations from the public."
+     ],
+     "a": 0,
+     "e": "İlk cümle yaygın görüşü (tamamen özgecil) verir; sonraki cümle gönüllülerin kendisinin kazançlarını kanıtlar. Boşlukta bu iki fikri bağlayan 'however' cümlesi gerekir. Memnuniyetsizlik iddiası anketlerle çelişir. 'Therefore, few people' mantıksızdır. Bağış ve hayvanlarda özgecilik cümleleri kanıtların bağlanacağı iddiayı vermez.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nMany people believe that goldfish have a memory span of only a few seconds. However, experiments have shown that goldfish can be trained to respond to sounds and colours, and even to push levers to obtain food. Some have remembered such tasks for months. ----.",
+     "o": [
+      "Consequently, goldfish cannot learn anything new.",
+      "Training dogs, by contrast, requires a great deal of patience.",
+      "Many people keep goldfish because they are easy to care for.",
+      "Goldfish were first kept as ornamental fish in China.",
+      "The popular belief about their poor memory is therefore clearly mistaken."
+     ],
+     "a": 4,
+     "e": "Paragraf bir yanlış inancı deneylerle çürütür; son cümle bu çürütmeyi sonuca bağlamalıdır. Doğru şık 'therefore' ile ilk cümledeki inanca döner. 'cannot learn anything new' deneylerle çelişir. Çin'deki tarih ve evcil hayvan tercihi odak dışıdır. Köpek eğitimi son cümlede yeni bir konu açar; son cümle yeni konu açmaz, paragrafı kapatır.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nWalking is one of the simplest forms of exercise. It requires no special equipment and can be done almost anywhere. Moreover, it places less strain on the joints than running does. ----.",
+     "o": [
+      "Swimming is another activity that benefits the heart.",
+      "Many cities have built wider roads to accommodate more cars.",
+      "Running shoes have become increasingly expensive in recent years.",
+      "For these reasons, it is often recommended for people who are returning to exercise after a long break.",
+      "However, walking is difficult and requires costly equipment."
+     ],
+     "a": 3,
+     "e": "Paragraf yürüyüşün avantajlarını sıralar ('Moreover'); son cümle 'For these reasons' ile bu avantajlardan bir sonuç çıkarır. Yürüyüşün zor ve pahalı olduğu iddiası ikinci cümleyle çelişir. Yüzme son cümlede yeni bir konu açar. Koşu ayakkabısı ve yollar anahtar sözcük çağrışımıdır. Sonuç cümlesi, önceki cümlelerin ortak noktasını toplamalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nTraditional lectures place the teacher at the centre of the classroom. In a 'flipped' classroom, by contrast, students watch recorded explanations at home and use class time for discussion and problem-solving. Advocates argue that this allows teachers to offer individual support precisely when students are struggling. ----.",
+     "o": [
+      "Recorded videos are usually shorter than ten minutes.",
+      "Critics point out, however, that the model depends on students actually preparing at home, which not all of them do.",
+      "Lectures were already common in medieval universities.",
+      "Therefore, teachers no longer need to prepare their lessons.",
+      "Students in traditional classrooms never ask any questions."
+     ],
+     "a": 1,
+     "e": "Akademik paragraflar çoğunlukla 'savunucular ... eleştirmenler' yapısıyla biter; 'Advocates argue' cümlesinden sonra dengeli bir karşı görüş beklenir. Doğru şık modelin zayıf noktasını gösterir. Öğretmenlerin hazırlık yapmasına gerek kalmadığı aşırı ve yanlış bir sonuçtur. 'never ask' aşırı genellemedir. Orta Çağ ve video süresi ayrıntıları paragrafı kapatmaz.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nUrban trees provide shade, absorb rainwater and filter some pollutants from the air. They also appear to benefit mental health: residents of greener neighbourhoods tend to report lower levels of stress. Yet tree cover is often unevenly distributed, with wealthier districts enjoying far more greenery than poorer ones. ----.",
+     "o": [
+      "Planting programmes that prioritise under-served neighbourhoods could thus help to reduce health inequalities.",
+      "Wealthy districts usually pay higher property taxes.",
+      "Some tree species can live for thousands of years.",
+      "Trees also produce fruit that can be sold at local markets.",
+      "Consequently, poorer neighbourhoods tend to have the most trees."
+     ],
+     "a": 0,
+     "e": "Paragraf yararları sayar, 'Yet' ile eşitsiz dağılım sorununu ortaya koyar; son cümle sorun ile yararları birleştiren bir çözüm ya da sonuç sunmalıdır. Doğru şık yoksul semtlere öncelik vermeyi önerir. Yoksul semtlerde en çok ağaç olduğu iddiası çelişir. Meyve, vergi ve ağaç ömrü cümleleri paragrafın çizgisini sürdürmez.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nMany endangered languages have no written form and are spoken only by elderly members of a community. When these speakers die, the knowledge encoded in the language, such as names for local plants and descriptions of traditional practices, may disappear with them. ----.",
+     "o": [
+      "Plants are also the source of many modern medicines.",
+      "However, these languages are spoken by millions of young people.",
+      "This is why linguists are working with communities to record and document such languages before it is too late.",
+      "Elderly people often enjoy telling stories to their grandchildren.",
+      "English has borrowed a great many words from other languages."
+     ],
+     "a": 2,
+     "e": "Paragraf bir tehlikeyi tanımlar (yazısız dil, yaşlı konuşucular, bilgi kaybı); son cümle bu tehlikeye verilen yanıtı 'This is why' ile sunar. Milyonlarca genç konuşucu iddiası ilk cümleyle çelişir. 'plants' ve 'elderly' sözcüklerini yakalayan şıklar anahtar sözcük tuzağıdır. İngilizcenin ödünçlemeleri konu dışıdır.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nFor decades, official dietary advice focused on reducing fat. Food manufacturers responded with a wave of low-fat products, many of which contained added sugar to improve their taste. Meanwhile, obesity rates continued to rise in many countries. ----.",
+     "o": [
+      "Sugar is produced mainly from sugar cane and sugar beet.",
+      "Obesity rates are considerably higher in some countries than in others.",
+      "Low-fat products therefore proved to be the solution to the obesity problem.",
+      "Fat is an essential source of energy for the human body.",
+      "This suggests that concentrating on a single nutrient may have diverted attention from the overall quality of people's diets."
+     ],
+     "a": 4,
+     "e": "Paragraf dolaylı bir eleştiri kurar: yağa odaklanıldı, şeker arttı, obezite yükseldi. Son cümle bu örüntüden ders çıkarmalıdır; doğru şık tek besine odaklanmanın sakıncasını söyler. 'solution' şıkkı 'continued to rise' ile çelişir. Yağın enerji kaynağı olması doğrudur ama çıkarım değildir. Şeker kaynağı ve ülke farkları odak dışıdır.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nCitizen science projects invite members of the public to contribute to research, for example by counting birds or classifying galaxies in online images. Such projects can gather far more data than professional scientists could collect on their own. Concerns about data quality have been addressed by having several volunteers classify each item and by comparing their judgements. ----.",
+     "o": [
+      "Consequently, professional scientists are no longer needed in research.",
+      "As a result, data produced by volunteers have been used in a growing number of peer-reviewed studies.",
+      "However, members of the public are not allowed to take part in scientific research.",
+      "Galaxies are vast systems containing billions of stars.",
+      "Professional scientists, by contrast, rarely count birds."
+     ],
+     "a": 1,
+     "e": "Son iki cümle veri miktarını ve kalite sorununun çözümünü anlatır; sonuç cümlesi bu güvenilirliğin bir kanıtını sunmalıdır. Doğru şık hakemli yayınlarda kullanılmayı söyler. 'not allowed' ilk cümleyle çelişir. Bilim insanına gerek kalmadığı iddiası aşırı genellemedir. Galaksi tanımı ve kuş sayımı karşılaştırması odak dışıdır.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nMachine translation systems have improved dramatically thanks to neural networks trained on vast collections of texts. For widely used language pairs, their output is often fluent enough for everyday purposes. Their performance drops, however, for languages with little digital text available and in specialised fields such as law or medicine, where a single error can have serious consequences. ----.",
+     "o": [
+      "Neural networks are also used to recognise faces in photographs.",
+      "Consequently, international organisations no longer employ human translators.",
+      "Law and medicine are among the most prestigious professions.",
+      "Human translators therefore remain essential wherever accuracy is critical or training data are scarce.",
+      "The earliest dictionaries were compiled thousands of years ago."
+     ],
+     "a": 3,
+     "e": "Paragraf başarıyı ve iki sınırlılığı (az veri, uzmanlık alanı) verir; son cümle bu sınırlılıklardan pratik bir sonuç çıkarmalıdır. Doğru şık iki sınırlılığa da gönderme yapar ('accuracy is critical', 'training data are scarce'). Çevirmen istihdam edilmediği iddiası sınırlılıklarla çelişir. Yüz tanıma, meslek prestiji ve sözlük tarihi anahtar sözcük tuzaklarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nRecycling glass saves energy because melting used glass requires less heat than making new glass from raw materials. It also reduces the amount of waste sent to landfill. Unlike many plastics, glass can be recycled repeatedly without losing quality. ----.",
+     "o": [
+      "Glass is therefore one of the most sustainable packaging materials, provided it is collected and recycled properly.",
+      "Landfill sites are often located far from city centres.",
+      "Plastic bottles are much lighter than glass bottles.",
+      "Glass beads were already produced in the ancient world.",
+      "However, glass cannot be recycled at all."
+     ],
+     "a": 0,
+     "e": "Paragraf camın geri dönüşümünün üç avantajını sayar; son cümle 'therefore' ile camın sürdürülebilir bir malzeme olduğu sonucuna varır. Geri dönüştürülemediği iddiası tüm paragrafla çelişir. Plastiğin hafifliği karşı bir avantaj açar ama paragrafı kapatmaz. Çöp sahası konumu ve antik cam boncuklar odak dışıdır.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following best completes the passage?\n\nDuring periods of economic recession, governments often face a dilemma. Cutting public spending can reduce budget deficits, but it may also weaken demand and deepen the downturn. Increasing spending, on the other hand, can support jobs and incomes, but it adds to public debt. ----.",
+     "o": [
+      "A recession is usually defined as a period in which economic output declines.",
+      "Jobs in manufacturing are generally more stable than jobs in services.",
+      "Public debt was unknown before the twentieth century.",
+      "Consequently, all governments increase spending during recessions.",
+      "Deciding which risk is greater depends largely on how much debt a country already carries and how easily it can borrow."
+     ],
+     "a": 4,
+     "e": "Paragraf iki seçeneği ve her birinin riskini dengeli biçimde sunar ('dilemma'); son cümle iki riski tartmanın ölçütünü vermelidir. Tüm hükümetlerin harcamayı artırdığı iddiası ikilemi ortadan kaldırır, aşırı genellemedir. Durgunluk tanımı paragraf sonunda gereksizdir; tanım başta olurdu. Borcun yeni olduğu iddiası yanlıştır, imalat cümlesi odak dışıdır.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyt2_reading_passages",
+   "title": "Okuma parçaları: ana fikir, ayrıntı, çıkarım, tutum, gönderme, sözcük",
+   "minutes": 12,
+   "summary": [
+    [
+     "Bölümün yeri",
+     "YDS'de okuma bölümü genellikle her biri dört sorulu beş parçadan oluşur ve sınavın en büyük bloğudur. YÖKDİL'de parçalar adayın alanından (Fen, Sağlık, Sosyal) seçilir. Metinler 180–250 sözcüklük B2–C1 akademik metinlerdir."
+    ],
+    [
+     "Önce soru kökleri",
+     "Parçayı okumadan önce dört soru kökünü tarayın: hangi soru ana fikir, hangisi ayrıntı, hangisi gönderme? Böylece parçayı amaçlı okursunuz. Bir parçaya en çok 7–8 dakika ayırın."
+    ],
+    [
+     "Ana fikir ve amaç",
+     "'mainly concerned with', 'main purpose', 'best title' soruları bütünü ister. Ana fikir genellikle ilk iki cümlede ya da sondaki 'therefore/the lesson is' cümlesindedir. Yalnızca bir örneği ya da bir paragrafı kapsayan şık dar, parçanın ötesine giden şık geniştir."
+    ],
+    [
+     "Ayrıntı soruları",
+     "'According to the passage', 'It is stated that' sorularında cevap parçada yeniden ifade edilmiş (paraphrase) biçimde bulunur. Parçadaki sözcüğü aynen tekrarlayan şık çoğu zaman tuzaktır."
+    ],
+    [
+     "Çıkarım soruları",
+     "'It can be inferred', 'most likely agree' sorularında cevap açıkça yazmaz ama parçadaki bilgilerden zorunlu olarak çıkar. Aşırı genelleme, kesin dil (certainly, always) ve niceleyici değişikliği (many → all) en sık tuzaklardır."
+    ],
+    [
+     "Tutum ve ton",
+     "Yazarın tutumu sıfatlar, temkinli ifadeler ve 'Yet/However' ile gelen sınırlamalardan çıkarılır. YDS metinlerinde tutum çoğunlukla 'cautious, balanced, critical but appreciative' gibi ılımlıdır; uç tutumlar nadiren doğrudur."
+    ],
+    [
+     "Gönderme ve sözcük",
+     "Zamir sorularında önce cümlenin öznesine, sonra önceki cümleye bakın. Sözcük sorularında sözcüğün bağlamdaki işlevini bulun; çok anlamlı sözcüklerde (coin, address, issue) ilk anlam tuzaktır."
+    ],
+    [
+     "Yer değiştirme ve NOT soruları",
+     "İki kavramı tanımları ters çevrilmiş halde sunan şıklar ve neden ile sonucu yer değiştiren şıklar sık görülür. 'NOT mentioned' sorusunda her şıkkı parçada tek tek işaretleyin."
+    ]
+   ],
+   "mustKnow": [
+    "Okuma parçası sorularında cevap parçadadır; genel kültürünüzle değil, metindeki kanıtla seçin.",
+    "Soru köklerini parçadan önce okuyun; anahtar sözcükleri parçada bulup çevresini dikkatle okuyun.",
+    "Ana fikir şıkkı parçanın tamamını kapsar: ne çok dar (tek örnek) ne çok geniş (parçanın ötesi) olmalı.",
+    "Doğru cevap çoğunlukla parçadakinin eş anlamlı yeniden ifadesidir (postpone → put off).",
+    "Niceleyici tuzağı: parça 'many/some/sometimes' diyorsa 'all/always' içeren şık yanlıştır.",
+    "Temkinli dil (may, appears, suggests) kesin hüküm (proves, certainly) değildir.",
+    "Tutum sorularında 'Yet/However' sonrasındaki sınırlamayı da hesaba katın; çoğu tutum dengelidir.",
+    "Örnek ya da ayrıntının amacı sorulduğunda bir önceki genel cümleye bakın: örnek onu kanıtlamak içindir.",
+    "Sözcük sorusunda sözcüğün ilk ve en bilinen anlamı genellikle tuzaktır (coin = para değil, türetmek).",
+    "Bir parçaya 7–8 dakikadan fazla harcamayın; okuma bölümü sınavın en büyük bloğudur."
+   ],
+   "haps": [
+    {
+     "f": "Ayrıntı sorusunda parçadaki sözcüğü aynen içeren şık neden şüphelidir?",
+     "b": "ÖSYM doğru cevabı çoğunlukla eş anlamlılarla yeniden ifade eder; aynen tekrar eden sözcük çeldiricide yem olarak kullanılır.",
+     "hot": true
+    },
+    {
+     "f": "'It can be inferred' sorusunda en sık tuzaklar?",
+     "b": "Aşırı genelleme, kesin dil (certainly, always) ve niceleyici değişikliği (many → all).",
+     "hot": true
+    },
+    {
+     "f": "Tutum sorusunda en sık doğru cevap kalıbı?",
+     "b": "Dengeli tutumlar: cautious, generally sympathetic but aware of limitations, critical but appreciative."
+    },
+    {
+     "f": "Zamir sorusunda ilk nereye bakılır?",
+     "b": "Zamirin bulunduğu cümlenin öznesine, sonra hemen önceki cümlenin öznesine."
+    },
+    {
+     "f": "'NOT mentioned' sorusunu nasıl çözersiniz?",
+     "b": "Her şıkkı parçada eş anlamlı ifadesiyle birlikte arayın; bulunamayan tek şık cevaptır."
+    },
+    {
+     "f": "Örneğin amacı sorulursa?",
+     "b": "Örnekten önceki genel cümleyi bulun; örnek o iddiayı somutlaştırmak ya da kanıtlamak içindir."
+    }
+   ],
+   "questions": [
+    {
+     "q": "In 1569, the Flemish cartographer Gerardus Mercator published a world map designed for navigators. Its great advantage was that a line of constant compass bearing appeared as a straight line, which allowed sailors to plot a course with a ruler. To achieve this, however, Mercator had to stretch the map increasingly towards the poles. As a result, regions at high latitudes appear far larger than they really are. Greenland, for example, looks roughly the same size as Africa, although Africa is in fact about fourteen times larger. For navigation, this distortion was a price worth paying. The problem arose when the projection came to be used for purposes it was never intended for, such as wall maps in classrooms. Some educators argue that generations of pupils have consequently formed an inaccurate picture of the world, underestimating the size of equatorial regions. Alternative projections that preserve relative area have been developed, but each of them distorts something else, such as shape or direction. In fact, it is mathematically impossible to represent the curved surface of a sphere on a flat sheet without some kind of distortion. The choice of projection, therefore, always depends on the purpose of the map.\n\nThe passage is mainly concerned with ----.",
+     "o": [
+      "the mathematical methods used to calculate distances at sea",
+      "the history of navigational instruments in the sixteenth century",
+      "the life and career of Gerardus Mercator",
+      "the trade-offs involved in a well-known map projection and the uses to which it has been put",
+      "the reasons why Greenland is larger than Africa"
+     ],
+     "a": 3,
+     "e": "Ana fikir sorusu. Parça Mercator projeksiyonunun avantajını (seyirde düz rota), bedelini (kutuplarda büyüme) ve sınıf haritası gibi amacı dışında kullanımını tartışır; sonunda her projeksiyonun bir şeyi bozduğunu söyler. Mercator'un hayatı ve seyir aletleri hiç anlatılmaz. Grönland yalnızca örnektir, üstelik Afrika daha büyüktür. Mesafe hesabı yöntemleri parçada yoktur.",
+     "l": 1
+    },
+    {
+     "q": "In 1569, the Flemish cartographer Gerardus Mercator published a world map designed for navigators. Its great advantage was that a line of constant compass bearing appeared as a straight line, which allowed sailors to plot a course with a ruler. To achieve this, however, Mercator had to stretch the map increasingly towards the poles. As a result, regions at high latitudes appear far larger than they really are. Greenland, for example, looks roughly the same size as Africa, although Africa is in fact about fourteen times larger. For navigation, this distortion was a price worth paying. The problem arose when the projection came to be used for purposes it was never intended for, such as wall maps in classrooms. Some educators argue that generations of pupils have consequently formed an inaccurate picture of the world, underestimating the size of equatorial regions. Alternative projections that preserve relative area have been developed, but each of them distorts something else, such as shape or direction. In fact, it is mathematically impossible to represent the curved surface of a sphere on a flat sheet without some kind of distortion. The choice of projection, therefore, always depends on the purpose of the map.\n\nAccording to the passage, the main advantage of the Mercator projection for sailors was that ----.",
+     "o": [
+      "a course with a constant compass bearing could be drawn as a straight line",
+      "it was the first map ever to include Greenland",
+      "it preserved both shape and area without any distortion",
+      "it could be used in classrooms as well as at sea",
+      "it showed the true size of every continent"
+     ],
+     "a": 0,
+     "e": "Ayrıntı sorusu; cevap ikinci cümlede: sabit pusula yönü düz çizgi olarak görünür, rota cetvelle çizilebilir. Gerçek büyüklüğü gösterdiği şıkkı parçanın tam tersidir. 'Hiç bozulma olmadan' şıkkı da yanlış; parça her düz haritanın bir şeyi bozduğunu söyler. Sınıf kullanımı avantaj değil, sorun olarak anılır; Grönland'ı ilk gösteren harita bilgisi yoktur.",
+     "l": 1
+    },
+    {
+     "q": "In 1569, the Flemish cartographer Gerardus Mercator published a world map designed for navigators. Its great advantage was that a line of constant compass bearing appeared as a straight line, which allowed sailors to plot a course with a ruler. To achieve this, however, Mercator had to stretch the map increasingly towards the poles. As a result, regions at high latitudes appear far larger than they really are. Greenland, for example, looks roughly the same size as Africa, although Africa is in fact about fourteen times larger. For navigation, this distortion was a price worth paying. The problem arose when the projection came to be used for purposes it was never intended for, such as wall maps in classrooms. Some educators argue that generations of pupils have consequently formed an inaccurate picture of the world, underestimating the size of equatorial regions. Alternative projections that preserve relative area have been developed, but each of them distorts something else, such as shape or direction. In fact, it is mathematically impossible to represent the curved surface of a sphere on a flat sheet without some kind of distortion. The choice of projection, therefore, always depends on the purpose of the map.\n\nThe phrase 'a price worth paying' suggests that, for navigators, the distortion ----.",
+     "o": [
+      "went completely unnoticed at the time",
+      "made the map too expensive for most sailors to buy",
+      "was an acceptable disadvantage given the benefit the map provided",
+      "caused many ships to be lost at sea",
+      "was later corrected by Mercator himself"
+     ],
+     "a": 2,
+     "e": "Bağlamda anlam sorusu. 'A price worth paying' mecazdır: elde edilen yarar (kolay rota çizimi) karşısında katlanmaya değer bir dezavantaj. 'price' sözcüğünü gerçek anlamıyla alan 'too expensive' şıkkı tipik tuzaktır. Fark edilmediği, Mercator'un düzelttiği ya da gemilerin battığı bilgisi parçada yoktur. Deyimleri her zaman bağlamdaki işleviyle yorumlayın.",
+     "l": 2
+    },
+    {
+     "q": "In 1569, the Flemish cartographer Gerardus Mercator published a world map designed for navigators. Its great advantage was that a line of constant compass bearing appeared as a straight line, which allowed sailors to plot a course with a ruler. To achieve this, however, Mercator had to stretch the map increasingly towards the poles. As a result, regions at high latitudes appear far larger than they really are. Greenland, for example, looks roughly the same size as Africa, although Africa is in fact about fourteen times larger. For navigation, this distortion was a price worth paying. The problem arose when the projection came to be used for purposes it was never intended for, such as wall maps in classrooms. Some educators argue that generations of pupils have consequently formed an inaccurate picture of the world, underestimating the size of equatorial regions. Alternative projections that preserve relative area have been developed, but each of them distorts something else, such as shape or direction. In fact, it is mathematically impossible to represent the curved surface of a sphere on a flat sheet without some kind of distortion. The choice of projection, therefore, always depends on the purpose of the map.\n\nIt can be inferred from the passage that ----.",
+     "o": [
+      "sixteenth-century sailors preferred maps that preserved area",
+      "Africa appears larger than its true size on Mercator's map",
+      "the Mercator projection should be banned from all schools",
+      "area-preserving projections are free of any distortion",
+      "no single map projection is ideal for every purpose"
+     ],
+     "a": 4,
+     "e": "Çıkarım sorusu. Son iki cümle düz haritada bozulmanın kaçınılmaz olduğunu ve seçimin amaca bağlı olduğunu söyler; buradan 'her amaca uygun tek projeksiyon yoktur' çıkar. Alan koruyan projeksiyonların da şekil ya da yön bozduğu açıkça belirtilmiştir. Yasaklama önerisi aşırıdır. Afrika aslında küçük görünür (ekvator bölgesi). Denizciler alanı değil yönü önemserdi.",
+     "l": 3
+    },
+    {
+     "q": "Loneliness is usually discussed as a social or emotional problem, but a growing body of research treats it as a public health issue. It is important, first, to distinguish loneliness from social isolation. Isolation is an objective condition, defined by the number and frequency of social contacts, whereas loneliness is the subjective feeling that one's relationships are inadequate. A person may live alone and see few people without feeling lonely, while another may feel deeply lonely in a crowded office or even within a marriage. Both conditions, however, have been associated with poorer health. Large studies that followed participants over many years have linked persistent loneliness with higher risks of heart disease, depression and cognitive decline. Researchers propose several mechanisms. Lonely individuals may be less likely to exercise, eat well or seek medical help; in addition, chronic loneliness appears to keep the body's stress response activated, which over time may damage the cardiovascular and immune systems. Not surprisingly, effective interventions have proved difficult to design. Simply increasing contact, for instance through group activities, does not necessarily reduce loneliness, since the problem lies in how people perceive their relationships. Some of the more promising approaches therefore target the negative thinking patterns that lead lonely people to expect rejection.\n\nAccording to the passage, the difference between loneliness and social isolation is that ----.",
+     "o": [
+      "isolation is a feeling, whereas loneliness is a measurable condition",
+      "loneliness depends on how people feel about their relationships, whereas isolation can be measured objectively",
+      "isolation is harmful to health, whereas loneliness is not",
+      "loneliness affects only people who live alone",
+      "loneliness is more common among married people than among single people"
+     ],
+     "a": 1,
+     "e": "Ayrıntı ve tanım sorusu. Parça izolasyonu nesnel (temas sayısı ve sıklığı), yalnızlığı öznel (ilişkilerin yetersiz algılanması) olarak tanımlar. Tanımları ters çeviren şık klasik yer değiştirme tuzağıdır. Yalnızlığın sağlığa zararsız olduğu iddiası parçayla çelişir. Yalnız yaşayanlar ve evliler örnekleri tam tersini göstermek için verilmiştir; karşılaştırma yapılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Loneliness is usually discussed as a social or emotional problem, but a growing body of research treats it as a public health issue. It is important, first, to distinguish loneliness from social isolation. Isolation is an objective condition, defined by the number and frequency of social contacts, whereas loneliness is the subjective feeling that one's relationships are inadequate. A person may live alone and see few people without feeling lonely, while another may feel deeply lonely in a crowded office or even within a marriage. Both conditions, however, have been associated with poorer health. Large studies that followed participants over many years have linked persistent loneliness with higher risks of heart disease, depression and cognitive decline. Researchers propose several mechanisms. Lonely individuals may be less likely to exercise, eat well or seek medical help; in addition, chronic loneliness appears to keep the body's stress response activated, which over time may damage the cardiovascular and immune systems. Not surprisingly, effective interventions have proved difficult to design. Simply increasing contact, for instance through group activities, does not necessarily reduce loneliness, since the problem lies in how people perceive their relationships. Some of the more promising approaches therefore target the negative thinking patterns that lead lonely people to expect rejection.\n\nIn the sentence 'since the problem lies in how people perceive their relationships', 'the problem' refers to ----.",
+     "o": [
+      "heart disease",
+      "the body's stress response",
+      "social isolation",
+      "loneliness",
+      "group activities"
+     ],
+     "a": 3,
+     "e": "Gönderme sorusu. Cümle, temas artırmanın neden işe yaramadığını açıklar: sorun algıdadır, yani öznel bir duygu olan yalnızlıktadır. Sosyal izolasyon nesnel bir durumdur ve temas artırılarak giderilebilir, bu yüzden algıyla tanımlanamaz. Grup etkinlikleri çözüm denemesidir, sorun değil. Kalp hastalığı ve stres tepkisi sonuçlar ve mekanizmalardır.",
+     "l": 2
+    },
+    {
+     "q": "Loneliness is usually discussed as a social or emotional problem, but a growing body of research treats it as a public health issue. It is important, first, to distinguish loneliness from social isolation. Isolation is an objective condition, defined by the number and frequency of social contacts, whereas loneliness is the subjective feeling that one's relationships are inadequate. A person may live alone and see few people without feeling lonely, while another may feel deeply lonely in a crowded office or even within a marriage. Both conditions, however, have been associated with poorer health. Large studies that followed participants over many years have linked persistent loneliness with higher risks of heart disease, depression and cognitive decline. Researchers propose several mechanisms. Lonely individuals may be less likely to exercise, eat well or seek medical help; in addition, chronic loneliness appears to keep the body's stress response activated, which over time may damage the cardiovascular and immune systems. Not surprisingly, effective interventions have proved difficult to design. Simply increasing contact, for instance through group activities, does not necessarily reduce loneliness, since the problem lies in how people perceive their relationships. Some of the more promising approaches therefore target the negative thinking patterns that lead lonely people to expect rejection.\n\nIt can be inferred from the passage that a programme which only organises social events for lonely people ----.",
+     "o": [
+      "might fail to help those whose loneliness stems from expecting rejection",
+      "is the most promising approach researchers have found",
+      "would be more effective than any psychological intervention",
+      "would be unnecessary because loneliness is not a health issue",
+      "would certainly cure their cardiovascular problems"
+     ],
+     "a": 0,
+     "e": "Çıkarım sorusu. Parça temas artırmanın yalnızlığı mutlaka azaltmadığını, daha umut verici yaklaşımların reddedilme beklentisine yönelik düşünce kalıplarını hedeflediğini söyler. Dolayısıyla yalnız etkinlik düzenleyen program bu kişilere yetmeyebilir. 'Certainly cure' kesin dildir. En umut verici olan psikolojik yaklaşımdır. Sağlık sorunu olmadığı iddiası ana fikre aykırıdır.",
+     "l": 3
+    },
+    {
+     "q": "Loneliness is usually discussed as a social or emotional problem, but a growing body of research treats it as a public health issue. It is important, first, to distinguish loneliness from social isolation. Isolation is an objective condition, defined by the number and frequency of social contacts, whereas loneliness is the subjective feeling that one's relationships are inadequate. A person may live alone and see few people without feeling lonely, while another may feel deeply lonely in a crowded office or even within a marriage. Both conditions, however, have been associated with poorer health. Large studies that followed participants over many years have linked persistent loneliness with higher risks of heart disease, depression and cognitive decline. Researchers propose several mechanisms. Lonely individuals may be less likely to exercise, eat well or seek medical help; in addition, chronic loneliness appears to keep the body's stress response activated, which over time may damage the cardiovascular and immune systems. Not surprisingly, effective interventions have proved difficult to design. Simply increasing contact, for instance through group activities, does not necessarily reduce loneliness, since the problem lies in how people perceive their relationships. Some of the more promising approaches therefore target the negative thinking patterns that lead lonely people to expect rejection.\n\nThe author mentions someone who feels lonely 'in a crowded office or even within a marriage' in order to ----.",
+     "o": [
+      "criticise employers for ignoring their employees' feelings",
+      "argue that office work is harmful to mental health",
+      "illustrate that loneliness can exist even when social contact is frequent",
+      "suggest that social isolation is more dangerous than loneliness",
+      "show that married people are lonelier than single people"
+     ],
+     "a": 2,
+     "e": "Yazarın amacı sorusu. Örnek, yalnızlığın öznel olduğunu ve yoğun sosyal temasla bir arada bulunabileceğini göstermek için verilmiştir; hemen önceki tanımı somutlaştırır. Ofis çalışmasının zararı, evlilerin daha yalnız olduğu ya da işverenlerin eleştirilmesi parçada savunulmaz; bunlar örneği genelleştiren tuzaklardır. İki durumun tehlikesi karşılaştırılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Economists traditionally assumed that the way a choice is presented should make little difference to what people decide. Research in behavioural science has repeatedly challenged this view. One of the most striking illustrations concerns default options, that is, what happens if a person takes no action at all. In some countries, citizens are organ donors only if they actively register; in others, everyone is presumed to consent unless they opt out. Comparisons have shown that registered consent rates tend to be far higher under opt-out systems, even among countries with similar cultures. Several explanations have been offered. Making a decision requires effort, and many people simply postpone it indefinitely. A default may also be interpreted as an implicit recommendation from policymakers. Furthermore, giving up something that is already 'ours' tends to feel like a loss. It would be a mistake, however, to conclude that changing the default is a simple solution. Actual donation rates depend heavily on hospital infrastructure, trained staff and the attitudes of families, who in many systems are still consulted at the moment of death. Moreover, critics question whether presumed consent can be called genuine consent at all. The lesson, then, is not that defaults work like magic, but that no way of presenting a choice is truly neutral.\n\nWhich of the following best expresses the main idea of the passage?",
+     "o": [
+      "People always make rational decisions when they are given enough information.",
+      "Families should never be consulted about organ donation.",
+      "Opt-out systems have solved the shortage of organs in every country that has adopted them.",
+      "Cultural differences fully explain variations in organ donation rates.",
+      "The way choices are framed influences decisions, although changing a default alone does not guarantee better outcomes."
+     ],
+     "a": 4,
+     "e": "Ana fikir iki parçalıdır: sunuluş biçimi kararları etkiler, ama varsayılanı değiştirmek tek başına çözüm değildir; son cümle bunu özetler. 'Her ülkede çözdü' şıkkı 'It would be a mistake' cümlesiyle çelişir. Her zaman rasyonel karar iddiası parçanın çürüttüğü eski görüştür. Kültür farkı açıklaması reddedilir ('similar cultures'). Aileler hakkında bir öneri yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Economists traditionally assumed that the way a choice is presented should make little difference to what people decide. Research in behavioural science has repeatedly challenged this view. One of the most striking illustrations concerns default options, that is, what happens if a person takes no action at all. In some countries, citizens are organ donors only if they actively register; in others, everyone is presumed to consent unless they opt out. Comparisons have shown that registered consent rates tend to be far higher under opt-out systems, even among countries with similar cultures. Several explanations have been offered. Making a decision requires effort, and many people simply postpone it indefinitely. A default may also be interpreted as an implicit recommendation from policymakers. Furthermore, giving up something that is already 'ours' tends to feel like a loss. It would be a mistake, however, to conclude that changing the default is a simple solution. Actual donation rates depend heavily on hospital infrastructure, trained staff and the attitudes of families, who in many systems are still consulted at the moment of death. Moreover, critics question whether presumed consent can be called genuine consent at all. The lesson, then, is not that defaults work like magic, but that no way of presenting a choice is truly neutral.\n\nWhich of the following is NOT mentioned in the passage as a possible reason why defaults influence behaviour?",
+     "o": [
+      "A default may be seen as a form of advice from policymakers.",
+      "People fear legal punishment if they change the default option.",
+      "Many people keep putting off the decision.",
+      "Giving up something one already has can feel like a loss.",
+      "Making a decision requires effort that many people avoid."
+     ],
+     "a": 1,
+     "e": "Olumsuz soru (NOT mentioned): dört şık parçada geçer, biri geçmez. Parça çaba (ve kararı ertelemek), örtük öneri ve kayıp hissini sayar. Yasal ceza korkusu hiç anılmaz. Bu soru tipinde her şıkkı parçada tek tek işaretleyin; 'putting off' ile 'postpone' gibi eş anlamlı yeniden ifadelere dikkat edin, bunlar parçada geçmiş sayılır.",
+     "l": 2
+    },
+    {
+     "q": "Economists traditionally assumed that the way a choice is presented should make little difference to what people decide. Research in behavioural science has repeatedly challenged this view. One of the most striking illustrations concerns default options, that is, what happens if a person takes no action at all. In some countries, citizens are organ donors only if they actively register; in others, everyone is presumed to consent unless they opt out. Comparisons have shown that registered consent rates tend to be far higher under opt-out systems, even among countries with similar cultures. Several explanations have been offered. Making a decision requires effort, and many people simply postpone it indefinitely. A default may also be interpreted as an implicit recommendation from policymakers. Furthermore, giving up something that is already 'ours' tends to feel like a loss. It would be a mistake, however, to conclude that changing the default is a simple solution. Actual donation rates depend heavily on hospital infrastructure, trained staff and the attitudes of families, who in many systems are still consulted at the moment of death. Moreover, critics question whether presumed consent can be called genuine consent at all. The lesson, then, is not that defaults work like magic, but that no way of presenting a choice is truly neutral.\n\nThe author's attitude towards opt-out systems can best be described as ----.",
+     "o": [
+      "nostalgic about the traditional economic view",
+      "enthusiastic and entirely uncritical",
+      "cautious, recognising their influence while warning against overestimating it",
+      "completely hostile",
+      "indifferent, since no view is expressed"
+     ],
+     "a": 2,
+     "e": "Tutum sorusu. Yazar varsayılanların güçlü etkisini kabul eder, sonra 'It would be a mistake', 'Moreover, critics question' ve 'not ... magic' ifadeleriyle sınırlarını vurgular: temkinli ve dengeli. Coşkulu ve eleştirisiz şıkkı ikinci yarıyı, düşmanca şıkkı ilk yarıyı yok sayar. Yazar görüş bildirdiği için kayıtsız değildir; eski iktisadi görüşe özlem yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Economists traditionally assumed that the way a choice is presented should make little difference to what people decide. Research in behavioural science has repeatedly challenged this view. One of the most striking illustrations concerns default options, that is, what happens if a person takes no action at all. In some countries, citizens are organ donors only if they actively register; in others, everyone is presumed to consent unless they opt out. Comparisons have shown that registered consent rates tend to be far higher under opt-out systems, even among countries with similar cultures. Several explanations have been offered. Making a decision requires effort, and many people simply postpone it indefinitely. A default may also be interpreted as an implicit recommendation from policymakers. Furthermore, giving up something that is already 'ours' tends to feel like a loss. It would be a mistake, however, to conclude that changing the default is a simple solution. Actual donation rates depend heavily on hospital infrastructure, trained staff and the attitudes of families, who in many systems are still consulted at the moment of death. Moreover, critics question whether presumed consent can be called genuine consent at all. The lesson, then, is not that defaults work like magic, but that no way of presenting a choice is truly neutral.\n\nThe word 'implicit' in the passage is closest in meaning to ----.",
+     "o": [
+      "unstated",
+      "detailed",
+      "compulsory",
+      "temporary",
+      "official"
+     ],
+     "a": 0,
+     "e": "Sözcük sorusu. 'implicit recommendation' açıkça söylenmeyen, ima edilen öneri demektir; eş anlamlısı 'unstated' (dile getirilmemiş). Zıt anlamlısı 'explicit'tir. 'official' ve 'compulsory' politika yapıcı bağlamıyla akla gelen tuzaklardır; varsayılan seçenek zorunlu değildir, çünkü kişi vazgeçebilir. 'temporary' ve 'detailed' bağlamla ilgisizdir.",
+     "l": 1
+    },
+    {
+     "q": "Tardigrades, also known as water bears, are microscopic animals that are rarely longer than a millimetre. They live in a wide range of habitats, from ocean sediments to the thin film of water that covers mosses and lichens. What has made them famous, however, is their extraordinary resistance to harsh conditions. When their surroundings dry out, many species can enter a state called anhydrobiosis: they lose almost all the water in their bodies, retract their legs and curl into a compact form known as a 'tun'. In this state their metabolism falls to an almost undetectable level, and they can survive for long periods until water returns. Tuns have withstood extreme temperatures, high doses of radiation and even exposure to the vacuum of space in experiments carried out in orbit. Scientists are still investigating how this is possible. One factor appears to be special proteins that form a glass-like matrix inside cells, protecting delicate structures as water is lost. Another is a protein that seems to shield DNA from radiation damage. Such findings have attracted interest beyond biology. Researchers hope that understanding these mechanisms might one day help to preserve vaccines and other medicines without refrigeration, which would be especially valuable in regions with unreliable electricity.\n\nAccording to the passage, when tardigrades enter anhydrobiosis, they ----.",
+     "o": [
+      "become immune to every kind of disease",
+      "produce large amounts of new DNA",
+      "grow larger in order to store more water",
+      "lose most of their body water and greatly reduce their metabolism",
+      "migrate to ocean sediments"
+     ],
+     "a": 3,
+     "e": "Ayrıntı sorusu; cevap dördüncü ve beşinci cümlelerde: vücut suyunun neredeyse tamamını kaybederler, bacaklarını çeker, 'tun' biçimine girer ve metabolizmaları neredeyse ölçülemez düzeye iner. Büyüme şıkkı tersidir. Okyanus tortusu yaşam alanı olarak anılır, göç olarak değil. DNA koruma bilgisi DNA üretimine çevrilmiştir. Hastalık bağışıklığı parçada yoktur.",
+     "l": 1
+    },
+    {
+     "q": "Tardigrades, also known as water bears, are microscopic animals that are rarely longer than a millimetre. They live in a wide range of habitats, from ocean sediments to the thin film of water that covers mosses and lichens. What has made them famous, however, is their extraordinary resistance to harsh conditions. When their surroundings dry out, many species can enter a state called anhydrobiosis: they lose almost all the water in their bodies, retract their legs and curl into a compact form known as a 'tun'. In this state their metabolism falls to an almost undetectable level, and they can survive for long periods until water returns. Tuns have withstood extreme temperatures, high doses of radiation and even exposure to the vacuum of space in experiments carried out in orbit. Scientists are still investigating how this is possible. One factor appears to be special proteins that form a glass-like matrix inside cells, protecting delicate structures as water is lost. Another is a protein that seems to shield DNA from radiation damage. Such findings have attracted interest beyond biology. Researchers hope that understanding these mechanisms might one day help to preserve vaccines and other medicines without refrigeration, which would be especially valuable in regions with unreliable electricity.\n\nIn the sentence 'they can survive for long periods until water returns', 'they' refers to ----.",
+     "o": [
+      "their legs",
+      "ocean sediments",
+      "mosses and lichens",
+      "special proteins",
+      "tardigrades in the tun state"
+     ],
+     "a": 4,
+     "e": "Gönderme sorusu. Cümlenin başı 'In this state their metabolism falls' der; 'their' ve 'they' tun durumundaki tardigradlara döner. Yosun ve liken yaşam alanıdır, bacaklar hayatta kalamaz, proteinler sonraki cümlelerde açıklanır. Zamir sorularında önce cümlenin öznesini, sonra hemen önceki cümlenin öznesini kontrol edin; çoğu zaman aynı varlıktır.",
+     "l": 1
+    },
+    {
+     "q": "Tardigrades, also known as water bears, are microscopic animals that are rarely longer than a millimetre. They live in a wide range of habitats, from ocean sediments to the thin film of water that covers mosses and lichens. What has made them famous, however, is their extraordinary resistance to harsh conditions. When their surroundings dry out, many species can enter a state called anhydrobiosis: they lose almost all the water in their bodies, retract their legs and curl into a compact form known as a 'tun'. In this state their metabolism falls to an almost undetectable level, and they can survive for long periods until water returns. Tuns have withstood extreme temperatures, high doses of radiation and even exposure to the vacuum of space in experiments carried out in orbit. Scientists are still investigating how this is possible. One factor appears to be special proteins that form a glass-like matrix inside cells, protecting delicate structures as water is lost. Another is a protein that seems to shield DNA from radiation damage. Such findings have attracted interest beyond biology. Researchers hope that understanding these mechanisms might one day help to preserve vaccines and other medicines without refrigeration, which would be especially valuable in regions with unreliable electricity.\n\nWhy does the author mention vaccines and other medicines?",
+     "o": [
+      "To explain how tardigrades were first discovered",
+      "To point out a possible practical application of research on tardigrade survival",
+      "To show that the mechanisms are already fully understood",
+      "To suggest that refrigeration damages tardigrade proteins",
+      "To argue that tardigrades carry dangerous diseases"
+     ],
+     "a": 1,
+     "e": "Amaç sorusu. 'Such findings have attracted interest beyond biology' cümlesi biyoloji dışı bir kullanım alanına geçişi haber verir; aşıların buzdolabı olmadan saklanması bu olası uygulamadır ('might one day'). Mekanizmaların tamamen anlaşıldığı şıkkı 'still investigating' ile çelişir. Hastalık taşıma, keşif tarihi ve buzdolabının proteinlere zararı parçada yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Tardigrades, also known as water bears, are microscopic animals that are rarely longer than a millimetre. They live in a wide range of habitats, from ocean sediments to the thin film of water that covers mosses and lichens. What has made them famous, however, is their extraordinary resistance to harsh conditions. When their surroundings dry out, many species can enter a state called anhydrobiosis: they lose almost all the water in their bodies, retract their legs and curl into a compact form known as a 'tun'. In this state their metabolism falls to an almost undetectable level, and they can survive for long periods until water returns. Tuns have withstood extreme temperatures, high doses of radiation and even exposure to the vacuum of space in experiments carried out in orbit. Scientists are still investigating how this is possible. One factor appears to be special proteins that form a glass-like matrix inside cells, protecting delicate structures as water is lost. Another is a protein that seems to shield DNA from radiation damage. Such findings have attracted interest beyond biology. Researchers hope that understanding these mechanisms might one day help to preserve vaccines and other medicines without refrigeration, which would be especially valuable in regions with unreliable electricity.\n\nIt can be inferred from the passage that ----.",
+     "o": [
+      "the exact mechanisms behind tardigrades' resilience have not yet been fully explained",
+      "tardigrades can survive indefinitely in any environment without water",
+      "all tardigrade species are able to enter anhydrobiosis",
+      "tardigrades have been found living naturally in outer space",
+      "the glass-like proteins are located only in DNA"
+     ],
+     "a": 0,
+     "e": "Çıkarım sorusu. 'Scientists are still investigating', 'appears to be', 'seems to' ifadeleri mekanizmaların henüz kesinleşmediğini gösterir. 'indefinitely in any environment' aşırı genellemedir. Parça 'many species' der, 'all' değil: niceleyici tuzağı. Uzay deneyleri yörüngede yapılan deneylerdir, doğal yaşam değil. Proteinler hücre içinde matris oluşturur.",
+     "l": 3
+    },
+    {
+     "q": "Between the eighth and tenth centuries, Baghdad, the capital of the Abbasid Caliphate, became the centre of one of the most ambitious translation efforts in history. Scholars rendered a large body of Greek philosophical, medical and mathematical works into Arabic, often via earlier Syriac translations. The movement was supported by caliphs, courtiers and wealthy families, who paid generous fees to translators. Its motives were not purely intellectual. Practical knowledge in fields such as astronomy, medicine and engineering had obvious uses for administration, agriculture and the calendar, and the patronage of learning also enhanced the prestige of the ruling elite. Translation, moreover, was rarely a passive act of copying. Translators had to coin new technical vocabulary, compare manuscripts of uneven quality and often add commentaries that corrected or extended the original arguments. Thinkers writing in Arabic thus did more than preserve ancient knowledge; they integrated it with ideas from Persian and Indian sources and produced original contributions, notably in algebra and optics. Several centuries later, many of these Arabic texts were in turn translated into Latin, where they shaped the development of learning in medieval Europe. To describe this period merely as a bridge between antiquity and the European Renaissance, therefore, is to underestimate its creativity.\n\nThe author's main purpose in the passage is to ----.",
+     "o": [
+      "describe the political history of the Abbasid Caliphate",
+      "criticise the caliphs for paying translators too much",
+      "argue that the translation movement in Baghdad was a creative achievement rather than mere preservation",
+      "compare Greek and Persian approaches to medicine",
+      "explain why Latin replaced Arabic as a language of science"
+     ],
+     "a": 2,
+     "e": "Yazarın amacı sorusu. Son cümle ('To describe this period merely as a bridge ... is to underestimate its creativity') tezi açıkça verir; tüm parça çevirinin pasif bir kopyalama olmadığını kanıtlamaya yöneliktir. Siyasi tarih yalnızca arka plandır. Yunan ve Fars tıbbı karşılaştırılmaz. Latincenin Arapçanın yerini alması tartışılmaz. Ücretler eleştirilmez, cömert diye anılır.",
+     "l": 2
+    },
+    {
+     "q": "Between the eighth and tenth centuries, Baghdad, the capital of the Abbasid Caliphate, became the centre of one of the most ambitious translation efforts in history. Scholars rendered a large body of Greek philosophical, medical and mathematical works into Arabic, often via earlier Syriac translations. The movement was supported by caliphs, courtiers and wealthy families, who paid generous fees to translators. Its motives were not purely intellectual. Practical knowledge in fields such as astronomy, medicine and engineering had obvious uses for administration, agriculture and the calendar, and the patronage of learning also enhanced the prestige of the ruling elite. Translation, moreover, was rarely a passive act of copying. Translators had to coin new technical vocabulary, compare manuscripts of uneven quality and often add commentaries that corrected or extended the original arguments. Thinkers writing in Arabic thus did more than preserve ancient knowledge; they integrated it with ideas from Persian and Indian sources and produced original contributions, notably in algebra and optics. Several centuries later, many of these Arabic texts were in turn translated into Latin, where they shaped the development of learning in medieval Europe. To describe this period merely as a bridge between antiquity and the European Renaissance, therefore, is to underestimate its creativity.\n\nAccording to the passage, one of the practical reasons for supporting translation was that ----.",
+     "o": [
+      "European rulers had requested copies of the translations",
+      "translators were required to work without payment",
+      "Greek works were easier to read than Arabic ones",
+      "the caliphs wished to replace Arabic with Greek",
+      "knowledge of astronomy and engineering was useful for administration and agriculture"
+     ],
+     "a": 4,
+     "e": "Ayrıntı sorusu. 'Its motives were not purely intellectual' cümlesinden sonra pratik nedenler sayılır: astronomi, tıp ve mühendisliğin yönetim, tarım ve takvim için yararı; ayrıca saygınlık. Çevirmenler cömertçe ücret aldığı için ücretsiz çalışma şıkkı tersidir. Yunancanın kolaylığı, dil değiştirme isteği ve Avrupa'dan talep parçada yer almaz.",
+     "l": 1
+    },
+    {
+     "q": "Between the eighth and tenth centuries, Baghdad, the capital of the Abbasid Caliphate, became the centre of one of the most ambitious translation efforts in history. Scholars rendered a large body of Greek philosophical, medical and mathematical works into Arabic, often via earlier Syriac translations. The movement was supported by caliphs, courtiers and wealthy families, who paid generous fees to translators. Its motives were not purely intellectual. Practical knowledge in fields such as astronomy, medicine and engineering had obvious uses for administration, agriculture and the calendar, and the patronage of learning also enhanced the prestige of the ruling elite. Translation, moreover, was rarely a passive act of copying. Translators had to coin new technical vocabulary, compare manuscripts of uneven quality and often add commentaries that corrected or extended the original arguments. Thinkers writing in Arabic thus did more than preserve ancient knowledge; they integrated it with ideas from Persian and Indian sources and produced original contributions, notably in algebra and optics. Several centuries later, many of these Arabic texts were in turn translated into Latin, where they shaped the development of learning in medieval Europe. To describe this period merely as a bridge between antiquity and the European Renaissance, therefore, is to underestimate its creativity.\n\nThe word 'coin' in 'Translators had to coin new technical vocabulary' is closest in meaning to ----.",
+     "o": [
+      "translate literally",
+      "borrow money for",
+      "simplify",
+      "invent",
+      "memorise"
+     ],
+     "a": 3,
+     "e": "Bağlamda sözcük anlamı, çok anlamlılık tuzağı. 'coin' isim olarak madeni para demektir; fiil olarak 'coin a word/term' yeni bir sözcük ya da terim türetmek anlamına gelir. Bağlam teknik terim eksikliğidir, yani 'invent' doğrudur. 'borrow money' ilk anlamdan gelen tuzaktır. Ezberlemek, basitleştirmek ya da kelimesi kelimesine çevirmek yeni terim üretmek değildir.",
+     "l": 3
+    },
+    {
+     "q": "Between the eighth and tenth centuries, Baghdad, the capital of the Abbasid Caliphate, became the centre of one of the most ambitious translation efforts in history. Scholars rendered a large body of Greek philosophical, medical and mathematical works into Arabic, often via earlier Syriac translations. The movement was supported by caliphs, courtiers and wealthy families, who paid generous fees to translators. Its motives were not purely intellectual. Practical knowledge in fields such as astronomy, medicine and engineering had obvious uses for administration, agriculture and the calendar, and the patronage of learning also enhanced the prestige of the ruling elite. Translation, moreover, was rarely a passive act of copying. Translators had to coin new technical vocabulary, compare manuscripts of uneven quality and often add commentaries that corrected or extended the original arguments. Thinkers writing in Arabic thus did more than preserve ancient knowledge; they integrated it with ideas from Persian and Indian sources and produced original contributions, notably in algebra and optics. Several centuries later, many of these Arabic texts were in turn translated into Latin, where they shaped the development of learning in medieval Europe. To describe this period merely as a bridge between antiquity and the European Renaissance, therefore, is to underestimate its creativity.\n\nWhich of the following statements would the author most likely agree with?",
+     "o": [
+      "Syriac translations were more accurate than the original Greek texts.",
+      "Calling the period simply a bridge between two other eras ignores its original contributions.",
+      "The translation movement was motivated solely by intellectual curiosity.",
+      "Latin translations had no influence on learning in medieval Europe.",
+      "Scholars writing in Arabic added little to the Greek works they translated."
+     ],
+     "a": 1,
+     "e": "Yazarın katılacağı görüş sorusu, aslında tezin yeniden ifadesidir. Doğru şık son cümleyi başka sözcüklerle söyler. Az katkı yaptıkları iddiası cebir ve optik örnekleriyle çelişir. 'solely by intellectual curiosity' 'not purely intellectual' ile çelişir. Latince çevirilerin etkisiz olduğu iddiası parçanın tam tersidir. Süryanice çevirilerin doğruluğu karşılaştırılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Almost every cell in the human body follows a roughly 24-hour cycle known as a circadian rhythm. These rhythms are coordinated by a 'master clock' in a small region of the brain, which is reset each day mainly by light entering the eyes. Under normal conditions, the master clock keeps processes such as hormone release, body temperature and digestion in step with the cycle of day and night. Night-shift workers, however, regularly ask their bodies to be active when the internal clock signals rest. Their exposure to artificial light at night and their attempts to sleep during the day send conflicting signals to the body's clocks. Epidemiological studies have found that long-term night-shift work is associated with higher rates of metabolic disorders, such as type 2 diabetes, as well as with sleep problems and accidents. Interpreting these associations is not straightforward, because shift workers may differ from day workers in other ways, for example in income or diet. Nevertheless, laboratory experiments in which volunteers' sleep schedules were deliberately shifted have reproduced some of the metabolic changes, which strengthens the case for a causal link. Since many essential services cannot stop at night, researchers increasingly focus on reducing the harm, for example by designing rotating schedules that move forward rather than backward and by timing meals and light exposure more carefully.\n\nAccording to the passage, the master clock is reset each day mainly by ----.",
+     "o": [
+      "light entering the eyes",
+      "the timing of meals",
+      "hormones released during sleep",
+      "changes in body temperature",
+      "physical activity at night"
+     ],
+     "a": 0,
+     "e": "Ayrıntı sorusu; cevap ikinci cümlede: 'reset each day mainly by light entering the eyes'. Öğün zamanlaması son cümlede zararı azaltma yolu olarak anılır, ana saati kuran etken olarak değil. Vücut sıcaklığı ve hormonlar saatin düzenlediği süreçlerdir, onu kuran etkenler değil: neden ile sonucu yer değiştiren tuzak. Gece fiziksel etkinlik geçmez.",
+     "l": 1
+    },
+    {
+     "q": "Almost every cell in the human body follows a roughly 24-hour cycle known as a circadian rhythm. These rhythms are coordinated by a 'master clock' in a small region of the brain, which is reset each day mainly by light entering the eyes. Under normal conditions, the master clock keeps processes such as hormone release, body temperature and digestion in step with the cycle of day and night. Night-shift workers, however, regularly ask their bodies to be active when the internal clock signals rest. Their exposure to artificial light at night and their attempts to sleep during the day send conflicting signals to the body's clocks. Epidemiological studies have found that long-term night-shift work is associated with higher rates of metabolic disorders, such as type 2 diabetes, as well as with sleep problems and accidents. Interpreting these associations is not straightforward, because shift workers may differ from day workers in other ways, for example in income or diet. Nevertheless, laboratory experiments in which volunteers' sleep schedules were deliberately shifted have reproduced some of the metabolic changes, which strengthens the case for a causal link. Since many essential services cannot stop at night, researchers increasingly focus on reducing the harm, for example by designing rotating schedules that move forward rather than backward and by timing meals and light exposure more carefully.\n\nThe author mentions differences in 'income or diet' in order to ----.",
+     "o": [
+      "argue that diet is the only cause of diabetes",
+      "show that shift workers earn more than day workers",
+      "prove that night work causes metabolic disorders",
+      "point out that factors other than night work might explain the observed health problems",
+      "recommend that shift workers change their eating habits"
+     ],
+     "a": 3,
+     "e": "Amaç sorusu ve araştırma mantığı. 'Interpreting these associations is not straightforward' cümlesi, ilişkinin nedensellik anlamına gelmeyebileceğini söyler; gelir ve beslenme karıştırıcı etkenlere örnektir. Gece çalışmasının hastalığa yol açtığını kanıtlamak tam tersi amaçtır. Gelir yönü belirtilmez, diyetin tek neden olduğu söylenmez, beslenme önerisi bu cümlede yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Almost every cell in the human body follows a roughly 24-hour cycle known as a circadian rhythm. These rhythms are coordinated by a 'master clock' in a small region of the brain, which is reset each day mainly by light entering the eyes. Under normal conditions, the master clock keeps processes such as hormone release, body temperature and digestion in step with the cycle of day and night. Night-shift workers, however, regularly ask their bodies to be active when the internal clock signals rest. Their exposure to artificial light at night and their attempts to sleep during the day send conflicting signals to the body's clocks. Epidemiological studies have found that long-term night-shift work is associated with higher rates of metabolic disorders, such as type 2 diabetes, as well as with sleep problems and accidents. Interpreting these associations is not straightforward, because shift workers may differ from day workers in other ways, for example in income or diet. Nevertheless, laboratory experiments in which volunteers' sleep schedules were deliberately shifted have reproduced some of the metabolic changes, which strengthens the case for a causal link. Since many essential services cannot stop at night, researchers increasingly focus on reducing the harm, for example by designing rotating schedules that move forward rather than backward and by timing meals and light exposure more carefully.\n\nIt can be inferred that the laboratory experiments mentioned in the passage are important because they ----.",
+     "o": [
+      "reveal that shift workers have healthier diets",
+      "demonstrate that artificial light has no effect on the body",
+      "provide evidence that disrupting sleep schedules can itself cause metabolic changes",
+      "prove that rotating schedules eliminate all health risks",
+      "show that night-shift workers sleep longer than day workers"
+     ],
+     "a": 2,
+     "e": "Çıkarım sorusu. Gözlemsel çalışmalarda karıştırıcı etkenler sorun yaratır; uyku düzeninin bilerek kaydırıldığı deneyler aynı metabolik değişiklikleri üretince nedensel ilişki güçlenir ('strengthens the case for a causal link'). Yapay ışığın etkisiz olduğu iddiası parçayla çelişir. Rotasyonun tüm riskleri yok ettiği aşırıdır. Uyku süresi ve diyet karşılaştırması yapılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Almost every cell in the human body follows a roughly 24-hour cycle known as a circadian rhythm. These rhythms are coordinated by a 'master clock' in a small region of the brain, which is reset each day mainly by light entering the eyes. Under normal conditions, the master clock keeps processes such as hormone release, body temperature and digestion in step with the cycle of day and night. Night-shift workers, however, regularly ask their bodies to be active when the internal clock signals rest. Their exposure to artificial light at night and their attempts to sleep during the day send conflicting signals to the body's clocks. Epidemiological studies have found that long-term night-shift work is associated with higher rates of metabolic disorders, such as type 2 diabetes, as well as with sleep problems and accidents. Interpreting these associations is not straightforward, because shift workers may differ from day workers in other ways, for example in income or diet. Nevertheless, laboratory experiments in which volunteers' sleep schedules were deliberately shifted have reproduced some of the metabolic changes, which strengthens the case for a causal link. Since many essential services cannot stop at night, researchers increasingly focus on reducing the harm, for example by designing rotating schedules that move forward rather than backward and by timing meals and light exposure more carefully.\n\nWhich of the following is suggested in the passage as a way of reducing the harm of shift work?",
+     "o": [
+      "Asking workers to skip meals during the night",
+      "Abolishing all night work in essential services",
+      "Rotating schedules backward rather than forward",
+      "Exposing workers to as much artificial light at night as possible",
+      "Arranging rotating shifts so that they move forward in time"
+     ],
+     "a": 4,
+     "e": "Ayrıntı sorusu; son cümle iki öneri verir: ileri doğru dönen vardiyalar ve öğün ile ışık zamanlamasının dikkatle ayarlanması. Geriye dönen vardiyalar şıkkı tam tersidir. Gece çalışmasını kaldırmak 'cannot stop at night' ile çelişir. 'timing light exposure' ışığı en üst düzeye çıkarmak demek değildir; öğünleri zamanlamak da öğün atlamak değildir.",
+     "l": 2
+    },
+    {
+     "q": "Rewilding is an approach to conservation that seeks to restore natural processes rather than to manage landscapes in fine detail. Instead of maintaining habitats through constant human intervention, such as mowing meadows or controlling water levels, rewilding projects aim to let ecosystems regulate themselves, sometimes by reintroducing species that have disappeared, including large herbivores or predators. The reintroduction of wolves to Yellowstone National Park in the 1990s is often cited as an example of how a single species can trigger wide-ranging ecological changes. The appeal of the idea is easy to understand. It promises richer biodiversity at relatively low long-term cost and offers an inspiring vision of wild nature. Yet enthusiasm should not obscure genuine difficulties. Some of the dramatic effects attributed to the Yellowstone wolves are still debated by ecologists, who point out that other factors, such as changes in hunting and climate, also played a role. Moreover, in densely populated regions, the return of large predators can bring them into conflict with farmers, whose livelihoods may be threatened. Rewilding is therefore best understood not as a universal formula but as a set of tools whose suitability depends on local ecological and social conditions. Projects that involve local communities from the outset appear to stand the best chance of success.\n\nThe author's attitude towards rewilding can best be described as ----.",
+     "o": [
+      "indifferent and detached",
+      "generally sympathetic but aware of its limitations",
+      "entirely dismissive",
+      "uncritically enthusiastic",
+      "openly hostile to conservation in general"
+     ],
+     "a": 1,
+     "e": "Tutum sorusu. Yazar fikrin çekiciliğini kabul eder ('easy to understand', 'inspiring'), sonra 'Yet enthusiasm should not obscure genuine difficulties' diyerek sınırlara geçer ve yerel koşullara uyarlanmış bir araç seti olarak anlaşılmasını önerir. Bu, olumlu ama eleştirel bir tutumdur. Tamamen reddeden ya da eleştirisiz şıklar parçanın bir yarısını yok sayar; kayıtsızlık ve korumaya düşmanlık yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Rewilding is an approach to conservation that seeks to restore natural processes rather than to manage landscapes in fine detail. Instead of maintaining habitats through constant human intervention, such as mowing meadows or controlling water levels, rewilding projects aim to let ecosystems regulate themselves, sometimes by reintroducing species that have disappeared, including large herbivores or predators. The reintroduction of wolves to Yellowstone National Park in the 1990s is often cited as an example of how a single species can trigger wide-ranging ecological changes. The appeal of the idea is easy to understand. It promises richer biodiversity at relatively low long-term cost and offers an inspiring vision of wild nature. Yet enthusiasm should not obscure genuine difficulties. Some of the dramatic effects attributed to the Yellowstone wolves are still debated by ecologists, who point out that other factors, such as changes in hunting and climate, also played a role. Moreover, in densely populated regions, the return of large predators can bring them into conflict with farmers, whose livelihoods may be threatened. Rewilding is therefore best understood not as a universal formula but as a set of tools whose suitability depends on local ecological and social conditions. Projects that involve local communities from the outset appear to stand the best chance of success.\n\nAccording to the passage, rewilding differs from traditional conservation in that it ----.",
+     "o": [
+      "excludes local communities from decision-making",
+      "requires regular mowing of meadows and control of water levels",
+      "is more expensive in the long term",
+      "always involves the reintroduction of predators",
+      "relies on natural processes rather than continuous human management"
+     ],
+     "a": 4,
+     "e": "Ayrıntı sorusu; ilk iki cümle farkı verir: ayrıntılı yönetim yerine doğal süreçlerin kendi kendini düzenlemesi. 'always' şıkkı parçadaki 'sometimes' ile çelişir: niceleyici tuzağı. Çayır biçme ve su düzeyi kontrolü geleneksel yöntemin örnekleridir. Parça uzun vadede düşük maliyet vaat ettiğini söyler. Yerel toplulukların katılımı başarı koşulu olarak önerilir.",
+     "l": 1
+    },
+    {
+     "q": "Rewilding is an approach to conservation that seeks to restore natural processes rather than to manage landscapes in fine detail. Instead of maintaining habitats through constant human intervention, such as mowing meadows or controlling water levels, rewilding projects aim to let ecosystems regulate themselves, sometimes by reintroducing species that have disappeared, including large herbivores or predators. The reintroduction of wolves to Yellowstone National Park in the 1990s is often cited as an example of how a single species can trigger wide-ranging ecological changes. The appeal of the idea is easy to understand. It promises richer biodiversity at relatively low long-term cost and offers an inspiring vision of wild nature. Yet enthusiasm should not obscure genuine difficulties. Some of the dramatic effects attributed to the Yellowstone wolves are still debated by ecologists, who point out that other factors, such as changes in hunting and climate, also played a role. Moreover, in densely populated regions, the return of large predators can bring them into conflict with farmers, whose livelihoods may be threatened. Rewilding is therefore best understood not as a universal formula but as a set of tools whose suitability depends on local ecological and social conditions. Projects that involve local communities from the outset appear to stand the best chance of success.\n\nWhy does the author mention that some effects attributed to the Yellowstone wolves 'are still debated'?",
+     "o": [
+      "To show that the evidence for rewilding's benefits is less clear-cut than often assumed",
+      "To argue that wolves should be removed from Yellowstone",
+      "To prove that climate change caused all the ecological changes in the park",
+      "To explain how the wolves were transported to the park",
+      "To show that ecologists oppose every reintroduction"
+     ],
+     "a": 0,
+     "e": "Amaç sorusu. Bu bilgi 'genuine difficulties' başlığı altındaki ilk sorundur: sık anılan başarı örneğinin etkileri bile tartışmalıdır, yani kanıtlar sanıldığı kadar kesin değildir. Kurtların çıkarılması önerilmez. İklimin tüm değişiklikleri açıkladığı aşırıdır; parça 'also played a role' der. Ekolojistlerin her yeniden yerleştirmeye karşı olduğu ve taşıma ayrıntısı parçada yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Rewilding is an approach to conservation that seeks to restore natural processes rather than to manage landscapes in fine detail. Instead of maintaining habitats through constant human intervention, such as mowing meadows or controlling water levels, rewilding projects aim to let ecosystems regulate themselves, sometimes by reintroducing species that have disappeared, including large herbivores or predators. The reintroduction of wolves to Yellowstone National Park in the 1990s is often cited as an example of how a single species can trigger wide-ranging ecological changes. The appeal of the idea is easy to understand. It promises richer biodiversity at relatively low long-term cost and offers an inspiring vision of wild nature. Yet enthusiasm should not obscure genuine difficulties. Some of the dramatic effects attributed to the Yellowstone wolves are still debated by ecologists, who point out that other factors, such as changes in hunting and climate, also played a role. Moreover, in densely populated regions, the return of large predators can bring them into conflict with farmers, whose livelihoods may be threatened. Rewilding is therefore best understood not as a universal formula but as a set of tools whose suitability depends on local ecological and social conditions. Projects that involve local communities from the outset appear to stand the best chance of success.\n\nIt can be inferred from the passage that a rewilding project in a densely populated farming region ----.",
+     "o": [
+      "would certainly fail because predators cannot live near people",
+      "should reintroduce as many large predators as possible",
+      "would be more likely to succeed if farmers were consulted from the beginning",
+      "would face no social obstacles",
+      "would be cheaper than a similar project in a national park"
+     ],
+     "a": 2,
+     "e": "Çıkarım sorusu; iki bilgiyi birleştirmeniz gerekir: yoğun nüfuslu bölgelerde yırtıcılar çiftçilerle çatışabilir ve yerel toplulukları baştan katan projeler daha başarılıdır. Sonuç: çiftçilere baştan danışmak başarı şansını artırır. 'certainly fail' kesin ve aşırıdır. Sosyal engel olmadığı iddiası parçayla çelişir. Maliyet karşılaştırması yapılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Code-switching, the alternation between two or more languages within a single conversation, was long regarded as a sign of linguistic deficiency. Teachers and parents frequently assumed that bilingual speakers who mixed languages did so because they had not fully mastered either one. Research since the 1970s has largely overturned this view. Studies of bilingual communities have shown that code-switching typically follows systematic grammatical constraints: speakers do not switch at random points in a sentence, but at places where the structures of the two languages are compatible. Moreover, the most fluent bilinguals are often the most skilful switchers. Switching also serves social and communicative functions. A speaker may change language to quote someone, to express solidarity with a listener, to mark a shift in topic or to convey an emotion for which one language seems more fitting. In this sense, code-switching resembles the way monolingual speakers move between formal and informal styles. This does not mean that every instance of language mixing reflects advanced competence; learners in the early stages may borrow words from their first language simply to fill gaps. The point is that mixing languages cannot, in itself, be taken as evidence of a deficit. Educators who understand this distinction are better placed to support bilingual pupils rather than penalise them.\n\nThe passage mainly argues that ----.",
+     "o": [
+      "monolingual speakers never change their speaking style",
+      "code-switching occurs at random points in conversation",
+      "learners in the early stages are the most skilful code-switchers",
+      "code-switching is often a rule-governed and purposeful behaviour rather than a sign of deficiency",
+      "bilingual children should be taught in only one language"
+     ],
+     "a": 3,
+     "e": "Ana fikir sorusu. Parça eski görüşü (eksiklik belirtisi) verir, 'overturned' ile çürütür, dil bilgisel kuralları ve sosyal işlevleri kanıt olarak sunar. Rastgele geçiş iddiası 'do not switch at random points' ile çelişir. Tek dilliler de üslup değiştirir. En becerikli olanlar akıcı iki dillilerdir, başlangıç düzeyindekiler değil. Tek dilli eğitim önerilmez.",
+     "l": 2
+    },
+    {
+     "q": "Code-switching, the alternation between two or more languages within a single conversation, was long regarded as a sign of linguistic deficiency. Teachers and parents frequently assumed that bilingual speakers who mixed languages did so because they had not fully mastered either one. Research since the 1970s has largely overturned this view. Studies of bilingual communities have shown that code-switching typically follows systematic grammatical constraints: speakers do not switch at random points in a sentence, but at places where the structures of the two languages are compatible. Moreover, the most fluent bilinguals are often the most skilful switchers. Switching also serves social and communicative functions. A speaker may change language to quote someone, to express solidarity with a listener, to mark a shift in topic or to convey an emotion for which one language seems more fitting. In this sense, code-switching resembles the way monolingual speakers move between formal and informal styles. This does not mean that every instance of language mixing reflects advanced competence; learners in the early stages may borrow words from their first language simply to fill gaps. The point is that mixing languages cannot, in itself, be taken as evidence of a deficit. Educators who understand this distinction are better placed to support bilingual pupils rather than penalise them.\n\nAccording to the passage, which of the following is one of the functions of code-switching?",
+     "o": [
+      "Avoiding conversation with monolingual speakers",
+      "Showing solidarity with a listener",
+      "Hiding a lack of grammatical knowledge from teachers",
+      "Making sentences grammatically incorrect",
+      "Replacing formal styles of speech entirely"
+     ],
+     "a": 1,
+     "e": "Ayrıntı sorusu. Parça dört işlev sayar: alıntı yapmak, dinleyiciyle dayanışma göstermek, konu değişimini işaretlemek, bir duyguyu daha uygun dilde ifade etmek. Dil bilgisi eksikliğini gizlemek parçanın çürüttüğü eski görüşe dayanır. Geçişlerin kurallı olduğu söylendiği için dil bilgisi hatası üretme şıkkı çelişir. Diğer iki şık parçada yoktur.",
+     "l": 1
+    },
+    {
+     "q": "Code-switching, the alternation between two or more languages within a single conversation, was long regarded as a sign of linguistic deficiency. Teachers and parents frequently assumed that bilingual speakers who mixed languages did so because they had not fully mastered either one. Research since the 1970s has largely overturned this view. Studies of bilingual communities have shown that code-switching typically follows systematic grammatical constraints: speakers do not switch at random points in a sentence, but at places where the structures of the two languages are compatible. Moreover, the most fluent bilinguals are often the most skilful switchers. Switching also serves social and communicative functions. A speaker may change language to quote someone, to express solidarity with a listener, to mark a shift in topic or to convey an emotion for which one language seems more fitting. In this sense, code-switching resembles the way monolingual speakers move between formal and informal styles. This does not mean that every instance of language mixing reflects advanced competence; learners in the early stages may borrow words from their first language simply to fill gaps. The point is that mixing languages cannot, in itself, be taken as evidence of a deficit. Educators who understand this distinction are better placed to support bilingual pupils rather than penalise them.\n\nThe word 'overturned' in the passage is closest in meaning to ----.",
+     "o": [
+      "reversed",
+      "published",
+      "ignored",
+      "postponed",
+      "confirmed"
+     ],
+     "a": 0,
+     "e": "Sözcük sorusu. 'Research ... has largely overturned this view' cümlesinde araştırmalar eski görüşü geçersiz kılmıştır; eş anlamlısı 'reversed' (tersine çevirmek, bozmak). Sonraki cümleler eski görüşün yanlış olduğunu kanıtladığı için 'confirmed' tam zıttıdır. 'ignored' görmezden gelmektir, çürütmek değil. 'postponed' ve 'published' bağlama uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Code-switching, the alternation between two or more languages within a single conversation, was long regarded as a sign of linguistic deficiency. Teachers and parents frequently assumed that bilingual speakers who mixed languages did so because they had not fully mastered either one. Research since the 1970s has largely overturned this view. Studies of bilingual communities have shown that code-switching typically follows systematic grammatical constraints: speakers do not switch at random points in a sentence, but at places where the structures of the two languages are compatible. Moreover, the most fluent bilinguals are often the most skilful switchers. Switching also serves social and communicative functions. A speaker may change language to quote someone, to express solidarity with a listener, to mark a shift in topic or to convey an emotion for which one language seems more fitting. In this sense, code-switching resembles the way monolingual speakers move between formal and informal styles. This does not mean that every instance of language mixing reflects advanced competence; learners in the early stages may borrow words from their first language simply to fill gaps. The point is that mixing languages cannot, in itself, be taken as evidence of a deficit. Educators who understand this distinction are better placed to support bilingual pupils rather than penalise them.\n\nWhich of the following statements is consistent with the information in the passage?",
+     "o": [
+      "All language mixing is evidence of advanced bilingual competence.",
+      "Fluent bilinguals rarely switch between languages.",
+      "Code-switching was generally viewed positively by teachers before the 1970s.",
+      "Grammatical constraints on switching apply only to monolingual speakers.",
+      "Some language mixing by beginners may reflect gaps in vocabulary rather than advanced skill."
+     ],
+     "a": 4,
+     "e": "Tutarlılık sorusu, yazarın sınırlama cümlesini sınar: 'This does not mean that every instance ... reflects advanced competence; learners ... fill gaps'. Doğru şık bunu yeniden ifade eder. 'All language mixing' şıkkı tam da bu sınırlamanın reddettiği aşırı genellemedir. Öğretmenler eskiden olumsuz bakıyordu. Akıcı iki diller en becerikli geçiş yapanlardır. Kurallar iki dilli konuşmaya aittir.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

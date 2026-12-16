@@ -1,0 +1,2060 @@
+{
+ "id": "u_it_dil",
+ "name": "CILS, CELI e PLIDA",
+ "color": "0xFF2F6B4F",
+ "topics": [
+  {
+   "id": "uitd_lettura",
+   "title": "Comprensione della lettura: testi autentici, compiti e strategie",
+   "minutes": 8,
+   "summary": [
+    [
+     "La prova nei tre esami",
+     "CILS (Università per Stranieri di Siena), CELI (Università per Stranieri di Perugia) e PLIDA (Società Dante Alighieri) verificano la lettura con testi autentici o verosimili: avvisi, annunci, e-mail, articoli, saggi brevi. Il numero dei testi, la loro lunghezza e il tempo crescono con il livello, dall'A1 al C2."
+    ],
+    [
+     "Tipi di compito",
+     "I compiti più frequenti sono la scelta multipla, il vero/falso, l'individuazione delle informazioni presenti nel testo, l'abbinamento fra testi e titoli o persone, il riordino di parti di un testo e, ai livelli alti, le domande aperte e il confronto fra due testi. Nell'app tutti i compiti sono resi a cinque opzioni."
+    ],
+    [
+     "Livelli A1–A2",
+     "Testi brevi e concreti: cartelli, orari, messaggi, menu, annunci di case e di lavoro. Si cercano informazioni precise (ora, prezzo, luogo, condizione). La difficoltà sta nei dettagli: un «solo», un «tranne», un «fino a» cambiano la risposta."
+    ],
+    [
+     "Livelli B1–B2",
+     "Articoli di cronaca e di costume, lettere formali, recensioni, interviste. Si chiede di cogliere l'idea principale, l'opinione dell'autore, le relazioni di causa e di contrasto, il significato di parole ed espressioni nel contesto e i riferimenti dei pronomi."
+    ],
+    [
+     "Livelli C1–C2",
+     "Testi saggistici, giornalistici di opinione, letterari e amministrativi. Contano le inferenze, il tono (ironia, polemica, cautela), la struttura argomentativa (tesi, concessione, obiezione), il lessico astratto e i connettivi di registro alto come nondimeno, laddove, ciò non toglie che."
+    ],
+    [
+     "Parafrasi e sinonimi",
+     "Le risposte corrette quasi mai ripetono le parole del testo: le riformulano. Le opzioni che copiano parole del testo sono spesso trappole che cambiano un dettaglio. Allenati a riconoscere la stessa idea detta con parole diverse."
+    ],
+    [
+     "Gestione del tempo",
+     "Leggi prima le domande, poi il testo, sottolineando le parole chiave; per i testi lunghi fai uno sguardo globale (titolo, inizio dei paragrafi, conclusione) e poi una lettura mirata. Non lasciare risposte vuote: nella scelta multipla l'errore non toglie punti."
+    ],
+    [
+     "Valutazione",
+     "Nei tre esami la lettura è una sezione distinta che va superata. Nel PLIDA ogni abilità vale 30 punti con soglia di 18; nel CILS le sezioni superate restano valide per 18 mesi (capitalizzazione). Per i punteggi esatti di ogni livello controlla sempre la guida ufficiale aggiornata."
+    ]
+   ],
+   "mustKnow": [
+    "CILS: Siena; CELI: Perugia; PLIDA: Società Dante Alighieri; tutti e tre allineati al QCER (A1–C2).",
+    "La risposta giusta riformula il testo; l'opzione che ripete le stesse parole spesso altera un dettaglio.",
+    "Leggi le domande prima del testo e individua parole chiave come solo, tranne, entro, fino a.",
+    "Nel compito «informazioni presenti» scarta tutto ciò che il testo non dice, anche se è plausibile.",
+    "Nel riordino cerca gli agganci: connettivi, pronomi, articoli determinativi che riprendono qualcosa di già nominato.",
+    "Il titolo migliore copre l'idea centrale di tutto il testo, non un solo dettaglio.",
+    "Ai livelli alti distingui tesi, concessione (è vero che…) e obiezione (tuttavia, ciò non toglie che).",
+    "L'ironia si riconosce dal contrasto fra le parole positive e la situazione negativa descritta.",
+    "Nondimeno, tuttavia, eppure = contrasto; pertanto, dunque = conseguenza; ossia, vale a dire = spiegazione.",
+    "Non lasciare risposte vuote: nella scelta multipla l'errore non comporta penalità."
+   ],
+   "haps": [
+    {
+     "f": "Prima il testo o prima le domande?",
+     "b": "Prima le domande: sai che cosa cercare e leggi in modo mirato.",
+     "hot": true
+    },
+    {
+     "f": "Che cosa significa «salvo imprevisti» / «fatta eccezione per»?",
+     "b": "Introducono un'eccezione: la regola vale in tutti gli altri casi."
+    },
+    {
+     "f": "Indizi per il riordino di un testo",
+     "b": "Connettivi (poi, infine, per questo), pronomi e articoli determinativi che riprendono elementi già citati, formule di apertura e chiusura.",
+     "hot": true
+    },
+    {
+     "f": "Come si riconosce l'ironia?",
+     "b": "Parole elogiative applicate a una situazione evidentemente negativa (es. «Una scelta di tempo impeccabile!» per un errore)."
+    },
+    {
+     "f": "«Ciò non toglie che…»",
+     "b": "Introduce un'obiezione dopo una concessione: «è vero X, ma resta valido Y»."
+    },
+    {
+     "f": "Vero/falso: quando una frase è «non detta»?",
+     "b": "Quando il testo non contiene l'informazione, anche se ti sembra probabile: non aggiungere conoscenze tue."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Leggi l'avviso: «Biblioteca comunale. Dal 1° luglio al 31 agosto la biblioteca è aperta solo la mattina, dalle 9 alle 13. Il prestito continua regolarmente; la sala studio riapre il pomeriggio da settembre.» Un utente arriva un giorno di agosto alle 16. Che cosa può fare?",
+     "o": [
+      "Nulla, perché in quel periodo la biblioteca il pomeriggio è chiusa",
+      "Prendere in prestito un libro",
+      "Studiare nella sala studio",
+      "Restituire i libri allo sportello",
+      "Iscriversi a un corso serale"
+     ],
+     "a": 0,
+     "e": "In luglio e agosto la biblioteca apre «solo la mattina», dalle 9 alle 13: alle 16 è chiusa, quindi non si può fare nulla. Il prestito continua, ma solo negli orari di apertura; la sala studio riapre il pomeriggio soltanto da settembre. I corsi serali non sono nominati. La parola chiave è «solo»: limita tutte le attività alla mattina.",
+     "l": 1
+    },
+    {
+     "q": "Leggi il messaggio: «Ciao Marta, il treno ha 40 minuti di ritardo. Non aspettarmi alla stazione: prendo un taxi e ci vediamo direttamente al ristorante. Prenota pure per le nove! Luca». Che cosa chiede Luca a Marta?",
+     "o": [
+      "Di andarlo a prendere alla stazione",
+      "Di chiamare un taxi per lui",
+      "Di prenotare il tavolo per le nove",
+      "Di annullare la cena",
+      "Di aspettarlo quaranta minuti al binario"
+     ],
+     "a": 2,
+     "e": "L'unica richiesta è «Prenota pure per le nove»: Marta deve prenotare il tavolo. Luca dice esplicitamente «Non aspettarmi alla stazione», quindi le opzioni sulla stazione e sul binario sono il contrario del testo. Il taxi lo prende lui, non chiede a Marta di chiamarlo, e la cena non viene annullata ma confermata.",
+     "l": 1
+    },
+    {
+     "q": "Leggi l'annuncio: «Affittasi monolocale arredato in centro, quarto piano senza ascensore, vicino alla fermata del tram. Ideale per studenti. Niente animali. 550 euro al mese, spese incluse.» Per chi è POCO adatto questo appartamento?",
+     "o": [
+      "Per una persona che fa fatica a salire le scale",
+      "Per uno studente universitario",
+      "Per chi non ha la macchina",
+      "Per chi vuole pagare una cifra fissa ogni mese",
+      "Per chi cerca una casa già arredata"
+     ],
+     "a": 0,
+     "e": "L'appartamento è al «quarto piano senza ascensore»: per chi ha difficoltà con le scale è poco adatto. Tutte le altre persone trovano invece ciò che cercano: è «ideale per studenti», è vicino al tram (utile senza macchina), le spese sono incluse (cifra fissa) ed è arredato. Attenzione alla negazione «POCO adatto» nella domanda.",
+     "l": 1
+    },
+    {
+     "q": "Leggi: «Museo civico. Orario: martedì–domenica 10–18; lunedì chiuso. Ingresso: intero 8 euro; ridotto 5 euro (studenti fino a 25 anni); gratuito per i minori di 12 anni. La prima domenica del mese l'ingresso è gratuito per tutti.» Quanto paga una studentessa di 22 anni che visita il museo di mercoledì?",
+     "o": [
+      "8 euro",
+      "Niente",
+      "3 euro",
+      "13 euro",
+      "5 euro"
+     ],
+     "a": 4,
+     "e": "La studentessa ha 22 anni, quindi rientra nel ridotto per studenti «fino a 25 anni»: paga 5 euro. Gli 8 euro sono il biglietto intero; l'ingresso gratuito vale per i minori di 12 anni o per la prima domenica del mese, ma lei va di mercoledì. 3 e 13 euro sono differenza e somma dei due prezzi, trappole di calcolo.",
+     "l": 1
+    },
+    {
+     "q": "Leggi l'e-mail: «Cara Giulia, finalmente ho trovato lavoro! Comincio lunedì in una libreria vicino a casa. L'orario non è facile, perché lavoro anche il sabato, ma i colleghi sono simpatici e posso andare al lavoro a piedi.» Che cosa NON piace a chi scrive?",
+     "o": [
+      "L'orario, che comprende anche il sabato",
+      "I colleghi",
+      "La distanza da casa",
+      "Il tipo di negozio",
+      "Lo stipendio troppo basso"
+     ],
+     "a": 0,
+     "e": "L'unico aspetto negativo è introdotto da «non è facile»: l'orario, perché si lavora anche il sabato. I colleghi sono «simpatici» e la libreria è «vicino a casa», raggiungibile a piedi: sono aspetti positivi. Lo stipendio non è nominato, quindi non si può scegliere: nella lettura non bisogna aggiungere informazioni che il testo non dà.",
+     "l": 1
+    },
+    {
+     "q": "Leggi: «Il corso di cucina si tiene ogni giovedì sera, dalle 19 alle 21, per sei settimane. Gli ingredienti sono compresi nel prezzo: bisogna portare solo un grembiule.» Quale informazione è presente nel testo?",
+     "o": [
+      "Il corso dura due mesi",
+      "Le lezioni si tengono il giovedì mattina",
+      "Gli ingredienti si pagano a parte",
+      "Il corso è riservato ai principianti",
+      "I partecipanti devono portare un grembiule"
+     ],
+     "a": 4,
+     "e": "Il testo dice «bisogna portare solo un grembiule». Le altre opzioni sono false o assenti: il corso dura sei settimane (non due mesi), le lezioni sono la sera, gli ingredienti sono «compresi nel prezzo» e il livello dei partecipanti non è indicato. È il tipico compito «informazioni presenti» del CILS: vale solo ciò che è scritto.",
+     "l": 1
+    },
+    {
+     "q": "Su un cartello leggi: «Il negozio rimarrà chiuso per ferie fino al 20 agosto.» Che cosa significa «per ferie»?",
+     "o": [
+      "Per lavori di ristrutturazione",
+      "A causa delle vacanze",
+      "Per festeggiare un compleanno",
+      "Per una malattia del proprietario",
+      "Per mancanza di clienti"
+     ],
+     "a": 1,
+     "e": "«Ferie» indica il periodo di riposo dal lavoro, cioè le vacanze; «per» qui introduce la causa. I lavori si annunciano con «chiuso per lavori», la malattia con «per motivi di salute»; feste e mancanza di clienti non hanno rapporto con la parola. È lessico molto frequente nei cartelli dei livelli A1–A2.",
+     "l": 1
+    },
+    {
+     "q": "Paolo ama la natura e vuole fare movimento nel fine settimana. Quale annuncio fa per lui?",
+     "o": [
+      "«Corso serale di fotografia digitale, martedì e giovedì»",
+      "«Escursioni guidate in montagna ogni sabato e domenica»",
+      "«Visite guidate ai musei del centro storico, il sabato»",
+      "«Gruppo di lettura in biblioteca, domenica pomeriggio»",
+      "«Lezioni di nuoto in piscina coperta, lunedì e mercoledì»"
+     ],
+     "a": 1,
+     "e": "Nell'abbinamento persone-annunci tutte le condizioni devono essere soddisfatte: natura, movimento, fine settimana. Solo le escursioni in montagna nel weekend le soddisfano tutte e tre. Il nuoto è movimento ma in piscina e nei giorni feriali; musei e lettura sono nel weekend ma non in natura; la fotografia è di sera in settimana.",
+     "l": 1
+    },
+    {
+     "q": "Leggi: «Gentili clienti, a causa di lavori sulla linea, domenica 12 i treni regionali tra Arezzo e Firenze saranno sostituiti da autobus. Ci scusiamo per il disagio.» Qual è lo scopo dell'avviso?",
+     "o": [
+      "Pubblicizzare nuove linee di autobus",
+      "Chiedere ai clienti di non viaggiare la domenica",
+      "Informare di un cambiamento nel servizio",
+      "Annunciare un aumento dei prezzi",
+      "Invitare a un evento a Firenze"
+     ],
+     "a": 2,
+     "e": "L'avviso comunica che un giorno preciso i treni saranno sostituiti da autobus: informa di una modifica temporanea del servizio. Non si tratta di nuove linee permanenti né di pubblicità; non si chiede di rinunciare al viaggio, non si parla di prezzi né di eventi. Le domande sullo scopo si risolvono chiedendosi: che cosa vuole ottenere chi scrive?",
+     "l": 1
+    },
+    {
+     "q": "Leggi la ricetta: «Prima lavate le verdure, poi tagliatele a pezzi piccoli. Mettetele in una pentola con l'olio e cuocete per dieci minuti. Alla fine aggiungete il sale.» Che cosa si fa subito dopo aver tagliato le verdure?",
+     "o": [
+      "Si lavano",
+      "Si aggiunge il sale",
+      "Si servono in tavola",
+      "Si mettono in pentola con l'olio",
+      "Si lasciano raffreddare"
+     ],
+     "a": 3,
+     "e": "La sequenza è: lavare, tagliare, mettere in pentola con l'olio e cuocere, aggiungere il sale «alla fine». Subito dopo il taglio vengono quindi la pentola e l'olio. Lavare è il passo precedente, il sale è l'ultimo; servire e raffreddare non sono nominati. Gli indicatori «prima», «poi», «alla fine» guidano la ricostruzione dell'ordine.",
+     "l": 1
+    },
+    {
+     "q": "Su una porta c'è scritto: «Vietato l'accesso ai non addetti ai lavori». Che cosa significa?",
+     "o": [
+      "L'ingresso è libero per tutti",
+      "È vietato fumare",
+      "Si entra solo con il biglietto",
+      "Possono entrare solo le persone che lavorano lì",
+      "L'uscita è chiusa per lavori"
+     ],
+     "a": 3,
+     "e": "«Addetti ai lavori» sono le persone incaricate di quel lavoro; «non addetti» sono tutti gli altri. Il divieto riguarda quindi chi non lavora lì: possono entrare solo gli addetti. Non si parla di fumo né di biglietti, e il cartello riguarda l'accesso, non l'uscita. Attenzione: «lavori» qui non indica un cantiere aperto.",
+     "l": 1
+    },
+    {
+     "q": "Leggi: «Negli ultimi anni molti giovani professionisti hanno lasciato le grandi città per trasferirsi nei borghi dell'Appennino. Grazie al lavoro da remoto mantengono il loro impiego pagando un affitto molto più basso. Tuttavia la connessione internet non è sempre affidabile e servizi come scuole e ospedali restano lontani.» Qual è, secondo il testo, lo svantaggio di questa scelta?",
+     "o": [
+      "La distanza dai servizi e una rete internet non sempre stabile",
+      "Gli affitti più alti che in città",
+      "La perdita del posto di lavoro",
+      "La mancanza di altri giovani nei borghi",
+      "Il clima rigido della montagna"
+     ],
+     "a": 0,
+     "e": "Il connettivo «Tuttavia» introduce gli svantaggi: connessione non sempre affidabile e servizi lontani. Gli affitti sono «molto più bassi», non più alti; il lavoro si mantiene grazie al lavoro da remoto. Mancanza di giovani e clima non sono nominati. La risposta corretta riformula «non sempre affidabile» con «non sempre stabile».",
+     "l": 2
+    },
+    {
+     "q": "Metti in ordine le parti di una lettera di reclamo: (a) Per questo vi chiedo il rimborso dell'intero importo. (b) Il 3 marzo ho acquistato sul vostro sito un frullatore. (c) In attesa di una vostra risposta, porgo distinti saluti. (d) Purtroppo, al primo utilizzo, l'apparecchio ha smesso di funzionare.",
+     "o": [
+      "d – b – a – c",
+      "b – d – a – c",
+      "b – a – d – c",
+      "a – b – d – c",
+      "b – d – c – a"
+     ],
+     "a": 1,
+     "e": "La lettera di reclamo segue uno schema fisso: fatto (b, l'acquisto), problema (d, «Purtroppo» segnala l'imprevisto), richiesta (a, «Per questo» riprende il problema come causa), formula di chiusura (c). Mettere a prima di d rompe il legame causale di «Per questo»; c deve stare in fondo perché è un congedo.",
+     "l": 2
+    },
+    {
+     "q": "Leggi: «In diversi quartieri di Milano alcuni terreni abbandonati sono diventati orti curati dagli abitanti. Chi partecipa coltiva verdure, ma soprattutto conosce i vicini: anziani e bambini lavorano fianco a fianco e il quartiere diventa più vivo.» Quale titolo è più adatto?",
+     "o": [
+      "Milano vieta i giardini privati",
+      "Come guadagnare vendendo verdure",
+      "Anziani e bambini: una convivenza difficile",
+      "Orti di quartiere: coltivare verdure e relazioni",
+      "Il ritorno dell'agricoltura industriale in città"
+     ],
+     "a": 3,
+     "e": "Il testo ha due idee: si coltivano verdure e, «soprattutto», nascono relazioni fra vicini. Il titolo giusto le tiene insieme. Il divieto e il guadagno non compaiono; la convivenza fra anziani e bambini è descritta come positiva, non difficile; gli orti di quartiere sono l'opposto dell'agricoltura industriale.",
+     "l": 2
+    },
+    {
+     "q": "Leggi: «La nuova pista ciclabile collegherà la stazione all'università in quindici minuti. I lavori, finanziati in parte dalla Regione, termineranno in primavera. Lungo il percorso saranno installate rastrelliere e due fontanelle.» Quale informazione si trova nel testo?",
+     "o": [
+      "I lavori sono pagati soltanto dal Comune",
+      "Lungo il percorso ci saranno posti per parcheggiare le biciclette",
+      "La pista sarà illuminata di notte",
+      "Si potranno noleggiare biciclette elettriche",
+      "I lavori sono già finiti"
+     ],
+     "a": 1,
+     "e": "Le «rastrelliere» sono i supporti per parcheggiare le biciclette: l'opzione corretta riformula questa parola. I lavori sono finanziati «in parte dalla Regione», quindi non solo dal Comune; illuminazione e noleggio non sono nominati; i lavori «termineranno» in primavera, quindi non sono finiti.",
+     "l": 2
+    },
+    {
+     "q": "Leggi la recensione: «Il ristorante ha un panorama splendido e il servizio è stato cortese. Peccato che i piatti, pur presentati con cura, fossero quasi freddi e che il conto ci sia sembrato decisamente esagerato.» Qual è il giudizio complessivo dell'autore?",
+     "o": [
+      "Critico, nonostante alcuni aspetti positivi",
+      "Entusiasta e senza riserve",
+      "Indifferente",
+      "Negativo soprattutto sul servizio",
+      "Positivo soprattutto sul prezzo"
+     ],
+     "a": 0,
+     "e": "L'autore riconosce due pregi (panorama, servizio cortese), ma con «Peccato che» passa ai difetti che riguardano l'essenziale: cibo quasi freddo e conto «decisamente esagerato». Il giudizio finale è critico. Il servizio è lodato, non criticato; il prezzo è un difetto. Il peso della frase è dopo «peccato che».",
+     "l": 2
+    },
+    {
+     "q": "Leggi: «Dopo mesi di trattative, l'accordo è saltato all'ultimo momento: insomma, un buco nell'acqua.» Che cosa significa «un buco nell'acqua»?",
+     "o": [
+      "Un grande successo",
+      "Un guasto all'impianto idraulico",
+      "Un tentativo che non ha dato risultati",
+      "Un'occasione soltanto rimandata",
+      "Un accordo tenuto segreto"
+     ],
+     "a": 2,
+     "e": "«Fare un buco nell'acqua» significa fallire, non ottenere nulla. Il contesto lo conferma: l'accordo «è saltato», cioè non si è concluso, e «insomma» introduce il riassunto negativo. Il senso letterale (idraulica) è una trappola; «rimandata» non va bene perché l'accordo è fallito, non rinviato.",
+     "l": 2
+    },
+    {
+     "q": "Leggi: «Quando Elena ha conosciuto la nuova vicina, le ha subito offerto di aiutarla con il trasloco, ma lei ha rifiutato con gentilezza.» Chi ha rifiutato l'aiuto?",
+     "o": [
+      "Elena",
+      "Entrambe le donne",
+      "Il testo non permette di capirlo",
+      "La nuova vicina",
+      "Un'altra persona non nominata"
+     ],
+     "a": 3,
+     "e": "Elena offre l'aiuto («le ha offerto»: le = alla vicina), quindi chi rifiuta è la persona che lo riceve, la vicina. «Lei» riprende il personaggio più coerente con la logica dell'azione: non si rifiuta un aiuto offerto da sé stessi. Nei compiti B1–B2 il riferimento dei pronomi si ricostruisce seguendo chi fa che cosa.",
+     "l": 2
+    },
+    {
+     "q": "Leggi: «Secondo una ricerca condotta su duemila lavoratori, la settimana corta di quattro giorni non ha ridotto la produttività; al contrario, le assenze per malattia sono diminuite. I ricercatori avvertono però che i risultati riguardano soprattutto il settore dei servizi e non possono essere estesi automaticamente all'industria.» Quale affermazione è corretta?",
+     "o": [
+      "La produttività è diminuita",
+      "Le assenze per malattia sono aumentate",
+      "I risultati potrebbero non valere per il settore industriale",
+      "La ricerca ha considerato allo stesso modo tutti i settori",
+      "I ricercatori consigliano di adottarla subito ovunque"
+     ],
+     "a": 2,
+     "e": "L'avvertenza finale dice che i risultati «non possono essere estesi automaticamente all'industria»: potrebbero quindi non valere per quel settore. La produttività non è calata e le assenze sono diminuite; la ricerca riguarda «soprattutto» i servizi, non tutti i settori allo stesso modo; la cautela dei ricercatori esclude una raccomandazione generale.",
+     "l": 2
+    },
+    {
+     "q": "Testo 1: «Marco sostiene che il turismo di massa porta ricchezza ai piccoli centri.» Testo 2: «Chiara ritiene che lo stesso turismo faccia aumentare gli affitti e spinga i residenti ad andarsene.» Quale affermazione si riferisce SOLO al testo 2?",
+     "o": [
+      "Il turismo crea benefici economici",
+      "Il tema è il turismo nei piccoli centri",
+      "Il turismo può rendere difficile la vita degli abitanti",
+      "Il turismo dovrebbe essere vietato",
+      "Nei piccoli centri non arrivano turisti"
+     ],
+     "a": 2,
+     "e": "Nel confronto fra due testi (come in alcuni compiti CELI di livello alto) bisogna attribuire ogni idea alla fonte giusta. Affitti alti e residenti costretti ad andarsene sono solo nel testo 2. I benefici economici sono del testo 1; il tema comune vale per entrambi; divieto e assenza di turisti non sono in nessuno dei due.",
+     "l": 2
+    },
+    {
+     "q": "Leggi: «Molti pensano che leggere sullo schermo sia uguale a leggere su carta. Diversi studi, invece, indicano che sulla carta ricordiamo meglio la sequenza degli eventi.» Che funzione ha la prima frase?",
+     "o": [
+      "Riassume i risultati degli studi",
+      "Fornisce un esempio concreto",
+      "Presenta un'opinione diffusa che poi viene messa in discussione",
+      "Conclude il ragionamento",
+      "Esprime la tesi dell'autore"
+     ],
+     "a": 2,
+     "e": "«Molti pensano che» introduce un'opinione comune; «invece» nella seconda frase la smentisce con i dati degli studi. La prima frase è quindi l'opinione da contestare, non la tesi dell'autore (che è nella seconda), né una conclusione o un esempio. Lo schema opinione comune–smentita è frequentissimo negli articoli B2.",
+     "l": 2
+    },
+    {
+     "q": "Leggi: «Le ricordiamo che il pagamento della seconda rata doveva essere effettuato entro il 15 ottobre. Qualora avesse già provveduto, La preghiamo di non tenere conto di questo messaggio.» Che cosa si può dedurre?",
+     "o": [
+      "Il destinatario ha sicuramente già pagato",
+      "La scadenza è stata rinviata",
+      "Il pagamento è stato annullato",
+      "L'ufficio non ha ancora registrato il pagamento",
+      "L'ufficio rimborserà la rata"
+     ],
+     "a": 3,
+     "e": "Un sollecito si invia quando il pagamento non risulta: l'ufficio non l'ha registrato. La frase «Qualora avesse già provveduto» ammette solo la possibilità che il pagamento sia in arrivo, quindi non è sicuro. Non si parla di rinvii, annullamenti o rimborsi. «Qualora» + congiuntivo esprime un'ipotesi.",
+     "l": 2
+    },
+    {
+     "q": "Leggi: «L'italiano si è affermato per secoli soprattutto come lingua scritta e letteraria, mentre la conversazione quotidiana avveniva nei dialetti. Solo nella seconda metà del Novecento, con la scolarizzazione di massa, le migrazioni interne e la televisione, è diventato la lingua parlata dalla maggioranza.» Quale tesi sostiene il testo?",
+     "o": [
+      "I dialetti sono scomparsi già nell'Ottocento",
+      "La televisione è stata l'unica causa della diffusione dell'italiano",
+      "L'italiano è stato più parlato che scritto per secoli",
+      "Le altre lingue europee si sono diffuse soltanto per iscritto",
+      "L'italiano è diventato lingua d'uso comune relativamente tardi, grazie a fattori sociali del Novecento"
+     ],
+     "a": 4,
+     "e": "Il testo contrappone il lungo uso scritto dell'italiano alla sua diffusione orale «solo» nel secondo Novecento, attribuita a tre fattori. La TV è uno dei tre, non l'unico; i dialetti erano la lingua parlata, quindi non erano scomparsi; l'italiano era più scritto che parlato. Le altre lingue non sono descritte.",
+     "l": 3
+    },
+    {
+     "q": "Leggi: «Splendido: il Comune ha inaugurato il nuovo parcheggio multipiano proprio nella settimana in cui il centro è stato chiuso al traffico. Una scelta di tempo davvero impeccabile.» Qual è l'atteggiamento dell'autore?",
+     "o": [
+      "Ironico: critica la cattiva programmazione",
+      "Di sincera ammirazione per il Comune",
+      "Neutrale, da semplice cronaca",
+      "Entusiasta per la nuova zona pedonale",
+      "Preoccupato per l'inquinamento"
+     ],
+     "a": 0,
+     "e": "Le parole sono elogiative («Splendido», «impeccabile») ma il fatto è assurdo: un parcheggio aperto quando le auto non possono entrare. Il contrasto fra lessico positivo e situazione negativa segnala l'ironia, cioè una critica. Non è cronaca neutrale (ci sono giudizi), la zona pedonale non è il tema e l'inquinamento non è nominato.",
+     "l": 3
+    },
+    {
+     "q": "Leggi: «Le dichiarazioni del ministro, pur suscitando clamore, non hanno sortito alcun effetto concreto.» Che cosa significa qui «sortito»?",
+     "o": [
+      "Evitato",
+      "Prodotto, ottenuto",
+      "Sorteggiato",
+      "Annullato",
+      "Rinviato"
+     ],
+     "a": 1,
+     "e": "«Sortire un effetto» è un'espressione di registro alto che significa produrre, ottenere un risultato. La trappola è «sorteggiato», che richiama «sorte» ma ha altro significato. Anche il contrasto con «pur suscitando clamore» aiuta: molto rumore, ma nessun risultato concreto prodotto.",
+     "l": 3
+    },
+    {
+     "q": "Leggi: «È innegabile che i social network abbiano reso più rapida la circolazione delle notizie; ciò non toglie che la velocità vada spesso a scapito della verifica delle fonti.» Che rapporto c'è fra le due parti della frase?",
+     "o": [
+      "Una causa seguita dal suo effetto",
+      "Un esempio seguito da una generalizzazione",
+      "Due tesi equivalenti",
+      "Una definizione seguita da una conseguenza",
+      "Una concessione seguita da un'obiezione"
+     ],
+     "a": 4,
+     "e": "«È innegabile che» concede un punto (i social rendono veloce l'informazione); «ciò non toglie che» introduce l'obiezione (la velocità danneggia la verifica). È lo schema concessivo tipico dei testi argomentativi C1. Non c'è rapporto causa-effetto né di esempio; le due parti non si equivalgono perché la seconda limita la prima.",
+     "l": 3
+    },
+    {
+     "q": "Leggi: «Il restauro, presentato come un ritorno ai colori originali, ha diviso gli studiosi: c'è chi vi vede una restituzione fedele, chi invece lamenta che si sia cancellata la patina che il tempo aveva sedimentato e che, a suo dire, faceva ormai parte dell'opera.» Che cosa pensano i critici del restauro?",
+     "o": [
+      "Che i colori originali non siano stati recuperati",
+      "Che anche i segni del tempo avessero valore e andassero conservati",
+      "Che il restauro sia costato troppo",
+      "Che nessuno studioso sia contrario al restauro",
+      "Che l'opera sia un falso"
+     ],
+     "a": 1,
+     "e": "I critici «lamentano» che sia stata cancellata la patina che «faceva ormai parte dell'opera»: per loro i segni del tempo erano un valore. Non contestano che i colori originali siano tornati, non parlano di costi né di falsi; l'opzione sull'assenza di critici contraddice «ha diviso gli studiosi». «A suo dire» segnala un'opinione riferita.",
+     "l": 3
+    },
+    {
+     "q": "Individua la frase che NON appartiene al testo: (1) Il lago si è formato circa diecimila anni fa, con il ritiro dei ghiacciai. (2) Le sue acque, profonde e fredde, ospitano specie di pesci rare. (3) Il formaggio della zona si ottiene dal latte di capra. (4) Negli ultimi decenni, però, l'inquinamento ne ha minacciato l'equilibrio. (5) Per questo è nato un piano di tutela.",
+     "o": [
+      "La frase 3",
+      "La frase 1",
+      "La frase 2",
+      "La frase 4",
+      "La frase 5"
+     ],
+     "a": 0,
+     "e": "Il testo segue un filo coerente: origine del lago, ecosistema, minaccia, soluzione. La frase 3 sul formaggio introduce un tema estraneo. Le altre sono legate da elementi di coesione: «Le sue acque» riprende il lago, «ne» in (4) rimanda alle acque, «Per questo» in (5) collega la tutela all'inquinamento.",
+     "l": 3
+    },
+    {
+     "q": "Leggi: «Non è che il progetto manchi di ambizione: è che l'ambizione, da sola, non basta a compensare l'assenza di fondi.» Quale parafrasi è corretta?",
+     "o": [
+      "Il progetto manca sia di ambizione sia di fondi",
+      "Il progetto ha molti fondi ma poca ambizione",
+      "L'ambizione basta a compensare la mancanza di fondi",
+      "Il progetto è ambizioso, ma senza fondi non può realizzarsi",
+      "L'autore approva il progetto senza riserve"
+     ],
+     "a": 3,
+     "e": "La struttura «Non è che… è che…» nega una causa per indicarne un'altra: il problema non è l'ambizione (che c'è), ma la mancanza di fondi, che l'ambizione «da sola» non compensa. Le opzioni che negano l'ambizione o affermano che i fondi ci sono rovesciano il senso; l'autore esprime un limite, non un'approvazione piena.",
+     "l": 3
+    },
+    {
+     "q": "Leggi: «Si comunica che, ai sensi del regolamento vigente, le domande pervenute oltre il termine non saranno prese in considerazione.» A quale genere testuale appartiene la frase?",
+     "o": [
+      "Articolo di cronaca",
+      "Comunicazione amministrativa formale",
+      "Testo pubblicitario",
+      "Lettera personale",
+      "Racconto letterario"
+     ],
+     "a": 1,
+     "e": "Il «si» impersonale («Si comunica»), il riferimento normativo («ai sensi del regolamento vigente») e il lessico burocratico («pervenute», «prese in considerazione») sono tipici del linguaggio amministrativo. Non c'è narrazione di fatti né persuasione commerciale, e manca qualsiasi tratto affettivo o personale.",
+     "l": 3
+    },
+    {
+     "q": "Leggi: «Benché la nuova legge sia entrata in vigore da sei mesi, i decreti attuativi non sono ancora stati emanati.» Che cosa si può dedurre?",
+     "o": [
+      "La legge è stata abrogata",
+      "I decreti sono stati pubblicati sei mesi fa",
+      "La legge entrerà in vigore fra sei mesi",
+      "I decreti sono stati respinti dal Parlamento",
+      "La legge, di fatto, non è ancora pienamente applicabile"
+     ],
+     "a": 4,
+     "e": "I decreti attuativi stabiliscono come applicare una legge: se mancano, la legge esiste formalmente ma non funziona del tutto. «Benché» sottolinea proprio questo contrasto. La legge è in vigore (non abrogata, non futura); i decreti «non sono ancora stati emanati», quindi non sono stati né pubblicati né respinti.",
+     "l": 3
+    },
+    {
+     "q": "Leggi: «I dati sono incompleti; nondimeno, consentono di individuare una tendenza chiara.» Con quale connettivo si può sostituire «nondimeno» senza cambiare il senso?",
+     "o": [
+      "Perciò",
+      "Inoltre",
+      "Cioè",
+      "Infatti",
+      "Tuttavia"
+     ],
+     "a": 4,
+     "e": "«Nondimeno» è un connettivo avversativo di registro alto: introduce qualcosa che vale nonostante quanto detto prima. Equivale a «tuttavia», «ciononostante». «Perciò» indica conseguenza, «inoltre» aggiunta, «cioè» spiegazione, «infatti» conferma: tutti cambierebbero il rapporto logico fra dati incompleti e tendenza chiara.",
+     "l": 3
+    },
+    {
+     "q": "Leggi: «L'abitudine di consumare il pasto principale a mezzogiorno, un tempo radicata soprattutto nelle campagne, si è indebolita nelle città, dove orari di lavoro continuati e distanze tra casa e ufficio hanno spostato il momento conviviale alla sera. Resiste, tuttavia, il pranzo domenicale, che conserva una funzione quasi rituale.» Quale affermazione NON è coerente con il testo?",
+     "o": [
+      "Gli orari di lavoro hanno influito sulle abitudini a tavola",
+      "In passato, nelle campagne, il pasto principale era a mezzogiorno",
+      "Nelle città il pranzo della domenica è scomparso",
+      "In città la cena è diventata il momento conviviale",
+      "Il pranzo domenicale ha un valore quasi simbolico"
+     ],
+     "a": 2,
+     "e": "Il testo dice che il pranzo domenicale «resiste»: affermare che è scomparso lo contraddice. Le altre affermazioni sono parafrasi corrette: gli orari continuati hanno cambiato le abitudini, il pranzo era il pasto principale nelle campagne, la sera è diventata il momento conviviale, la «funzione quasi rituale» equivale a un valore simbolico.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uitd_ascolto",
+   "title": "Comprensione dell'ascolto: annunci, dialoghi, interviste (con trascrizioni)",
+   "minutes": 8,
+   "summary": [
+    [
+     "La prova nei tre esami",
+     "Nel CILS la sezione si chiama «Ascolto», nel CELI «Comprensione dell'ascolto», nel PLIDA «Ascoltare». Si ascoltano registrazioni (di norma due volte) di annunci, telefonate, dialoghi, interviste radiofoniche, notiziari e, ai livelli alti, conferenze e dibattiti. L'app non riproduce audio: ogni domanda riporta la trascrizione."
+    ],
+    [
+     "Tipi di compito",
+     "Scelta multipla, vero/falso, individuazione delle informazioni presenti, completamento di frasi, di moduli o di tabelle (CELI), abbinamento fra testi e situazioni. Nell'app i compiti aperti sono trasformati in scelte a cinque opzioni."
+    ],
+    [
+     "A1–A2: informazioni pratiche",
+     "Numeri, orari, binari, prezzi, giorni, luoghi. Le trappole tipiche sono le correzioni («anziché», «invece di», «non alle otto ma alle nove») e i numeri simili (sedici/sessanta)."
+    ],
+    [
+     "B1–B2: idea principale e opinioni",
+     "Si deve capire perché qualcuno parla, che cosa propone, chi è favorevole e chi contrario, quali sono causa e conseguenza. Contano i segnali discorsivi (allora, insomma, comunque, cioè, magari) e la ripresa delle idee con parole diverse."
+    ],
+    [
+     "C1–C2: impliciti e argomentazione",
+     "Conferenze, dibattiti e interviste dense. Si chiedono la tesi del relatore, le posizioni sfumate, l'ironia, il significato di espressioni colloquiali o idiomatiche e la struttura del discorso (introduzione, digressione, conclusione)."
+    ],
+    [
+     "Lingua parlata",
+     "Il parlato ha frasi spezzate, ripetizioni, autocorrezioni e tratti colloquiali: «mica», «manco», «tipo», dislocazioni («il libro, l'ho letto») e il «che» polivalente. Conoscerli evita di perdere il filo."
+    ],
+    [
+     "Strategie",
+     "Prima dell'ascolto leggi le domande e prevedi il tipo di risposta (numero, luogo, opinione). Durante il primo ascolto cogli il senso generale, nel secondo verifica i dettagli. Non fermarti su una parola sconosciuta."
+    ],
+    [
+     "Valutazione",
+     "La sezione di ascolto è autonoma e va superata come le altre. Nel PLIDA vale 30 punti con soglia 18; nel CILS e nel CELI i punteggi variano per livello: verifica sempre le indicazioni ufficiali in vigore."
+    ]
+   ],
+   "mustKnow": [
+    "Le registrazioni si ascoltano di solito due volte: il primo ascolto per il senso globale, il secondo per i dettagli.",
+    "Leggi le domande prima dell'ascolto e prevedi che cosa cercare: numero, luogo, motivo, opinione.",
+    "Attenzione alle correzioni: «anziché», «invece di», «anzi», «cioè, no…» cambiano l'informazione.",
+    "La risposta giusta spesso usa sinonimi di ciò che si sente, non le stesse parole.",
+    "Insomma / mah / beh possono introdurre un giudizio tiepido o negativo.",
+    "«Mica» rafforza la negazione o, in domanda, significa «per caso».",
+    "«Manco io» = neanche io (colloquiale).",
+    "In un dibattito distingui posizione netta, posizione sfumata e cambio di opinione.",
+    "Formule come «prima… poi… infine» annunciano la struttura di una conferenza.",
+    "Il CELI usa anche completamenti di frasi e tabelle: prevedi la categoria grammaticale della parola mancante."
+   ],
+   "haps": [
+    {
+     "f": "Primo ascolto o secondo: quando si controllano i numeri?",
+     "b": "Nel secondo: nel primo si capisce la situazione e chi parla.",
+     "hot": true
+    },
+    {
+     "f": "«Il treno partirà dal binario 7 anziché dal 3»: da dove parte?",
+     "b": "Dal 7. «Anziché» introduce l'informazione superata.",
+     "hot": true
+    },
+    {
+     "f": "«Mah… insomma» prima di un giudizio",
+     "b": "Segnala incertezza o giudizio poco positivo."
+    },
+    {
+     "f": "«Mica hai visto le chiavi?»",
+     "b": "Domanda attenuata: «Per caso hai visto le chiavi?»"
+    },
+    {
+     "f": "«Non ci metterei la mano sul fuoco»",
+     "b": "Non ne sono sicuro: esprime dubbio."
+    },
+    {
+     "f": "«Salvo imprevisti» in una notizia",
+     "b": "Lascia aperta la possibilità di ritardi o cambiamenti."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Trascrizione: «Attenzione. Il treno regionale delle 10:15 per Pisa partirà dal binario 7 anziché dal binario 3. Ripetiamo: binario 7.» Da quale binario parte il treno?",
+     "o": [
+      "Dal binario 3",
+      "Dal binario 10",
+      "Dal binario 15",
+      "Dal binario 4",
+      "Dal binario 7"
+     ],
+     "a": 4,
+     "e": "«Anziché» significa «invece di»: il binario 3 è l'informazione vecchia, il 7 quella valida, ripetuta alla fine. 10 e 15 vengono dall'orario (10:15), il 4 non compare. Negli annunci di stazione la ripetizione finale è un aiuto prezioso: conferma il dato che conta.",
+     "l": 1
+    },
+    {
+     "q": "Trascrizione (segreteria telefonica): «Buongiorno, sono Anna dello studio dentistico Rossi. Le ricordo l'appuntamento di domani alle 17. Se non può venire, ci chiami entro stasera. Grazie.» Perché telefona Anna?",
+     "o": [
+      "Per ricordare un appuntamento",
+      "Per fissare un nuovo appuntamento",
+      "Per annullare l'appuntamento",
+      "Per chiedere un pagamento",
+      "Per invitare a cena"
+     ],
+     "a": 0,
+     "e": "Il verbo chiave è «Le ricordo»: lo scopo è ricordare un appuntamento già fissato. Anna chiede di richiamare solo se il paziente non può venire: non annulla e non fissa nulla di nuovo. Pagamenti e inviti non sono menzionati. Per lo scopo di una telefonata conta il primo verbo dopo la presentazione.",
+     "l": 1
+    },
+    {
+     "q": "Trascrizione: «— Buongiorno, vorrei provare questi pantaloni nella taglia 44. — Mi dispiace, la 44 è finita: ho la 42 o la 46. — Allora provo la 46, grazie.» Quale taglia prova il cliente?",
+     "o": [
+      "La 44",
+      "La 42",
+      "La 46",
+      "La 40",
+      "La 48"
+     ],
+     "a": 2,
+     "e": "Il cliente chiede la 44, ma non c'è; la commessa propone 42 o 46 e il cliente sceglie «la 46». La 44 è la richiesta iniziale (trappola), la 42 l'alternativa scartata, 40 e 48 non compaiono. Nei dialoghi la risposta è spesso nell'ultima battuta, dopo un cambio di programma.",
+     "l": 1
+    },
+    {
+     "q": "Trascrizione (radio): «Domani al Nord cielo nuvoloso con piogge al mattino, ma dal pomeriggio tornerà il sole. Al Sud tempo sereno e temperature in aumento.» Che tempo farà al Nord nel pomeriggio?",
+     "o": [
+      "Pioverà tutto il giorno",
+      "Nevicherà",
+      "Ci sarà nebbia",
+      "Ci sarà vento forte",
+      "Ci sarà il sole"
+     ],
+     "a": 4,
+     "e": "Per il Nord: piogge «al mattino», «ma dal pomeriggio tornerà il sole». «Ma» segnala il cambiamento. Pioggia tutto il giorno ignora questo cambiamento; neve, nebbia e vento non sono nominati. Attenzione anche a non confondere il Nord con il Sud, dove il tempo è sereno tutto il giorno.",
+     "l": 1
+    },
+    {
+     "q": "Trascrizione: «— Sabato vieni al cinema con noi? — Mi piacerebbe, ma devo aiutare mio fratello a traslocare. Magari domenica?» Che cosa fa la persona che risponde?",
+     "o": [
+      "Accetta l'invito per sabato",
+      "Propone un altro giorno",
+      "Rifiuta per sempre di andare al cinema",
+      "Dice di aver già visto il film",
+      "Dice di non avere fratelli"
+     ],
+     "a": 1,
+     "e": "«Mi piacerebbe, ma…» introduce un rifiuto cortese per sabato, motivato dal trasloco del fratello; «Magari domenica?» è una controproposta. Non accetta per sabato e non rifiuta in assoluto. Il film non è nominato e il fratello esiste. «Magari» + proposta in forma di domanda è un modo tipico di suggerire un'alternativa.",
+     "l": 1
+    },
+    {
+     "q": "Trascrizione (supermercato): «Gentili clienti, oggi nel reparto frutta tutte le arance sono in offerta: due chili al prezzo di uno. L'offerta è valida fino alla chiusura.» Quando termina l'offerta?",
+     "o": [
+      "Oggi, alla chiusura del negozio",
+      "Domani mattina",
+      "Alla fine della settimana",
+      "Quando finiscono le arance",
+      "Fra due giorni"
+     ],
+     "a": 0,
+     "e": "L'annuncio dice «oggi» e «fino alla chiusura»: l'offerta termina quando il negozio chiude, lo stesso giorno. Le altre scadenze non compaiono. «Fino all'esaurimento delle scorte» sarebbe l'espressione per «quando finiscono le arance», ma qui non viene detta. Il numero «due» si riferisce ai chili, non ai giorni.",
+     "l": 1
+    },
+    {
+     "q": "Trascrizione: «— Prenda questa medicina due volte al giorno, dopo i pasti, per una settimana. — Anche se mi sento meglio prima? — Sì, la finisca comunque.» Che cosa deve fare il paziente?",
+     "o": [
+      "Prendere la medicina prima dei pasti",
+      "Prenderla una volta al giorno",
+      "Smettere quando si sente meglio",
+      "Continuare la cura per tutta la settimana",
+      "Tornare dal medico il giorno dopo"
+     ],
+     "a": 3,
+     "e": "La domanda del paziente («Anche se mi sento meglio prima?») e la risposta del medico («la finisca comunque») chiariscono che la cura va completata per una settimana. La medicina si prende «dopo i pasti» e «due volte al giorno». Il ritorno dal medico non è nominato. «Comunque» qui significa «in ogni caso».",
+     "l": 1
+    },
+    {
+     "q": "Trascrizione: «— Allora, com'è andato l'esame? — Mah… insomma, poteva andare meglio.» Che cosa intende la persona?",
+     "o": [
+      "Che l'esame non è andato molto bene",
+      "Che l'esame è andato benissimo",
+      "Che non ha sostenuto l'esame",
+      "Che non conosce ancora il risultato",
+      "Che l'esame è stato rinviato"
+     ],
+     "a": 0,
+     "e": "«Mah» e «insomma» esprimono esitazione e un giudizio tiepido; «poteva andare meglio» dice in modo attenuato che il risultato non è soddisfacente. L'esame quindi c'è stato e la persona ha un'idea dell'esito, non positiva. Nel parlato italiano questi segnali discorsivi sono indizi importanti dell'atteggiamento.",
+     "l": 1
+    },
+    {
+     "q": "Trascrizione: «— Scusi, per la farmacia? — Vada dritto fino al semaforo, poi giri a sinistra: è la seconda porta dopo il bar.» Dove si trova la farmacia?",
+     "o": [
+      "Prima del semaforo, a destra",
+      "Proprio di fronte al bar",
+      "Dopo il semaforo, a sinistra, poco dopo il bar",
+      "In fondo alla strada, a destra",
+      "Dietro la stazione"
+     ],
+     "a": 2,
+     "e": "Le indicazioni sono in sequenza: dritto fino al semaforo, poi a sinistra, seconda porta «dopo il bar». Solo la prima opzione rispetta tutti e tre gli elementi. «Di fronte al bar» confonde «dopo» con «davanti»; la destra è il contrario della sinistra; la stazione non è nominata. Ai livelli A1–A2 i percorsi sono un classico.",
+     "l": 1
+    },
+    {
+     "q": "Trascrizione (aeroporto): «I passeggeri del volo AZ 214 per Palermo sono pregati di recarsi all'uscita B12. L'imbarco inizierà tra venti minuti.» Che cosa devono fare ora i passeggeri?",
+     "o": [
+      "Salire subito sull'aereo",
+      "Ritirare i bagagli",
+      "Tornare al banco del check-in",
+      "Andare all'uscita B12",
+      "Attendere un annuncio di cancellazione"
+     ],
+     "a": 3,
+     "e": "«Sono pregati di recarsi all'uscita B12» è l'istruzione: andare all'uscita. L'imbarco comincia «tra venti minuti», quindi non subito. Bagagli e check-in non sono menzionati e non c'è alcuna cancellazione. «Recarsi» (andare) è un verbo formale tipico degli annunci pubblici.",
+     "l": 1
+    },
+    {
+     "q": "Trascrizione: «— Vorrei prenotare un tavolo per quattro per venerdì sera. — Alle otto siamo al completo; va bene alle nove e mezza? — Perfetto.» A che ora è la prenotazione?",
+     "o": [
+      "Alle 20:00",
+      "Alle 21:00",
+      "Alle 22:30",
+      "Alle 21:30",
+      "Alle 19:30"
+     ],
+     "a": 3,
+     "e": "Alle otto il ristorante è «al completo» (pieno), propone «le nove e mezza» e il cliente accetta con «Perfetto»: 21:30. Le 20 sono l'ora non disponibile; le altre ore non sono nominate. Ricorda: «e mezza» = trenta minuti; «al completo» = non ci sono più posti.",
+     "l": 1
+    },
+    {
+     "q": "Trascrizione (intervista radio): «— Lei ha aperto una libreria in un paese di mille abitanti: non è stata una follia? — All'inizio lo pensavano tutti. Ma ho puntato sugli eventi: presentazioni, letture per bambini, un caffè letterario. Oggi la gente viene anche dai paesi vicini.» Secondo la libraia, che cosa ha reso possibile il successo?",
+     "o": [
+      "I prezzi più bassi della zona",
+      "L'organizzazione di attività culturali",
+      "La vendita su internet",
+      "I contributi del Comune",
+      "La mancanza di altri negozi"
+     ],
+     "a": 1,
+     "e": "«Ho puntato sugli eventi» seguito da tre esempi indica la scelta vincente: le attività culturali. Prezzi, vendita online, contributi pubblici e concorrenza non sono menzionati. La formula «puntare su qualcosa» significa scegliere una strategia; nelle interviste B1–B2 spesso la risposta segue un «ma» che contrasta il dubbio iniziale.",
+     "l": 2
+    },
+    {
+     "q": "Trascrizione (notiziario): «Da lunedì nel centro storico il limite di velocità scenderà a trenta chilometri orari. L'amministrazione spiega che il provvedimento serve a ridurre incidenti e rumore; i commercianti, invece, temono un calo dei clienti.» Che cosa temono i commercianti?",
+     "o": [
+      "Di avere meno clienti",
+      "Un aumento degli incidenti",
+      "Più rumore nel centro",
+      "La chiusura totale al traffico",
+      "Multe per i loro furgoni"
+     ],
+     "a": 0,
+     "e": "«I commercianti, invece, temono un calo dei clienti»: hanno paura di perdere clienti. «Invece» contrappone la loro posizione a quella dell'amministrazione, che parla di meno incidenti e meno rumore (vantaggi, non timori). La chiusura totale e le multe non sono nominate: il limite di trenta non è una chiusura.",
+     "l": 2
+    },
+    {
+     "q": "Trascrizione: «— Il rapporto è pronto? — Quasi, mi mancano solo i dati di marzo. — Va bene, ma me lo mandi entro domattina, che alle undici c'è la riunione.» Quale affermazione è corretta?",
+     "o": [
+      "Il rapporto è già completo",
+      "I dati di marzo sono già stati inseriti",
+      "La riunione è stasera",
+      "Il rapporto non serve per la riunione",
+      "Il rapporto deve arrivare prima della riunione di domani"
+     ],
+     "a": 4,
+     "e": "Il rapporto è «quasi» pronto perché mancano i dati di marzo; va mandato «entro domattina» perché alle undici c'è la riunione: deve quindi arrivare prima. Il «che» in «che alle undici c'è la riunione» è un «che» causale tipico del parlato (= perché), e collega il rapporto alla riunione.",
+     "l": 2
+    },
+    {
+     "q": "Trascrizione: «Per iscriversi al corso di yoga occorre presentare un certificato medico e versare una quota di 60 euro, che comprende anche l'assicurazione.» Completa: «La quota di iscrizione comprende ___.»",
+     "o": [
+      "il certificato medico",
+      "il tappetino",
+      "dieci lezioni private",
+      "l'assicurazione",
+      "l'abbonamento alla piscina"
+     ],
+     "a": 3,
+     "e": "Nei completamenti (come in alcuni compiti CELI) si cerca l'informazione che corrisponde esattamente alla frase. Il relativo «che comprende anche l'assicurazione» si riferisce alla quota. Il certificato medico è un documento da presentare, non è incluso nella quota; tappetino, lezioni private e piscina non sono nominati.",
+     "l": 2
+    },
+    {
+     "q": "Trascrizione: «Ho studiato architettura a Venezia, poi ho lavorato tre anni a Lisbona. Tornata in Italia, ho aperto uno studio con due colleghe. Ci occupiamo soprattutto di ristrutturazioni sostenibili.» Quale informazione NON è presente?",
+     "o": [
+      "La donna insegna all'università",
+      "La donna ha studiato a Venezia",
+      "La donna ha lavorato all'estero",
+      "La donna lavora con due colleghe",
+      "Lo studio si occupa di ristrutturazioni sostenibili"
+     ],
+     "a": 0,
+     "e": "Il compito «informazioni presenti/non presenti» richiede di verificare ogni affermazione. Lo studio a Venezia, il lavoro a Lisbona (estero), lo studio con due colleghe e le ristrutturazioni sostenibili sono detti. L'insegnamento universitario non è mai menzionato: è un'informazione plausibile ma assente.",
+     "l": 2
+    },
+    {
+     "q": "Trascrizione: «Il museo è aperto da martedì a sabato dalle nove alle diciannove; la domenica solo la mattina, fino all'una. Il lunedì è chiuso.» Nella tabella degli orari, che cosa va scritto per la domenica?",
+     "o": [
+      "9–19",
+      "Chiuso",
+      "9–13",
+      "13–19",
+      "10–18"
+     ],
+     "a": 2,
+     "e": "La domenica il museo apre «solo la mattina, fino all'una», cioè fino alle 13; l'apertura è alle nove come negli altri giorni. 9–19 è l'orario dal martedì al sabato; «chiuso» vale per il lunedì. Nell'italiano parlato «l'una» indica le 13 se si parla del pomeriggio o della fine della mattina.",
+     "l": 2
+    },
+    {
+     "q": "Trascrizione: «— Ti è piaciuta la cena da Paolo? — Beh, la compagnia era ottima…» Che cosa lascia capire chi risponde?",
+     "o": [
+      "Che la cena era ottima sotto ogni aspetto",
+      "Che non è andato alla cena",
+      "Che Paolo non era presente",
+      "Che la compagnia era noiosa",
+      "Che la cena, come cibo, non gli è piaciuta molto"
+     ],
+     "a": 4,
+     "e": "Lodare solo un aspetto secondario («la compagnia era ottima»), con «Beh» e una frase lasciata in sospeso, è un modo implicito e cortese di dire che il resto, cioè il cibo, non era all'altezza. La compagnia è lodata, non criticata; la persona era presente. Nell'ascolto B2 si deve cogliere ciò che si dice tra le righe.",
+     "l": 2
+    },
+    {
+     "q": "Trascrizione: «Vorrei segnalare che il riscaldamento nell'aula 3 non funziona da una settimana. Abbiamo già scritto due volte alla segreteria, senza risposta. Chiediamo un intervento urgente.» Qual è lo scopo di chi parla?",
+     "o": [
+      "Protestare e chiedere una riparazione rapida",
+      "Ringraziare la segreteria per la risposta",
+      "Annunciare l'apertura di una nuova aula",
+      "Chiedere di spostare la lezione in un'altra aula",
+      "Scusarsi per un ritardo"
+     ],
+     "a": 0,
+     "e": "«Vorrei segnalare», «senza risposta» e «Chiediamo un intervento urgente» sono formule tipiche del reclamo: chi parla protesta e chiede la riparazione. Non c'è ringraziamento (la segreteria non ha risposto), non si annuncia nulla e non si chiede un cambio d'aula. Lo scopo emerge soprattutto dall'ultima frase.",
+     "l": 2
+    },
+    {
+     "q": "Trascrizione: «Il volo è stato anticipato: invece che alle 14:40 partirà alle 13:55. Si raccomanda di presentarsi ai controlli di sicurezza almeno un'ora prima della partenza.» Entro che ora bisogna presentarsi ai controlli?",
+     "o": [
+      "13:40",
+      "12:55",
+      "13:55",
+      "12:40",
+      "14:40"
+     ],
+     "a": 1,
+     "e": "Il nuovo orario è 13:55 («invece che» elimina le 14:40); un'ora prima significa 12:55. 13:40 e 12:40 nascono dal calcolo con l'orario vecchio; 13:55 è la partenza, non l'ora dei controlli. Nei compiti con numeri spesso si deve fare un piccolo calcolo dopo aver individuato il dato aggiornato.",
+     "l": 2
+    },
+    {
+     "q": "Trascrizione: «— Senti, mi presti la macchina stasera? — Te la presto, ma me la riporti col pieno, eh!» A quale condizione viene prestata la macchina?",
+     "o": [
+      "Che venga restituita entro le dieci",
+      "Che venga riportata lavata",
+      "Che venga restituita con il serbatoio pieno",
+      "Che non si usi in autostrada",
+      "Che si paghi l'assicurazione"
+     ],
+     "a": 2,
+     "e": "«Col pieno» significa con il serbatoio di carburante pieno: è la condizione introdotta da «ma». Orari, lavaggio, autostrada e assicurazione non sono nominati. Nota i pronomi combinati del parlato: «te la presto» (la macchina a te), «me la riporti» (la macchina a me).",
+     "l": 2
+    },
+    {
+     "q": "Trascrizione: «Secondo l'esperta, il problema non è tanto quanto tempo i ragazzi passano davanti agli schermi, ma che cosa fanno: guardare video per ore in modo passivo non equivale a programmare un gioco o a fare una videochiamata con i nonni.» Qual è la tesi dell'esperta?",
+     "o": [
+      "I ragazzi dovrebbero smettere di usare gli schermi",
+      "Il tempo davanti agli schermi è l'unico problema",
+      "Conta più il tipo di attività svolta sullo schermo che la quantità di tempo",
+      "Le videochiamate sono dannose quanto i video",
+      "Programmare giochi è inutile"
+     ],
+     "a": 2,
+     "e": "La struttura «il problema non è tanto X, ma Y» sposta l'attenzione dalla quantità (X) alla qualità dell'uso (Y). Gli esempi contrappongono un uso passivo a usi attivi o relazionali. L'esperta non propone di eliminare gli schermi e non mette sullo stesso piano video passivi e videochiamate.",
+     "l": 2
+    },
+    {
+     "q": "Trascrizione (conferenza): «Il calo delle nascite, che molti considerano un fenomeno recente, ha radici lontane: già negli anni Ottanta il numero medio di figli per donna era sceso sotto la soglia di sostituzione. Ciò che è cambiato oggi è la visibilità del fenomeno, con scuole che chiudono nei piccoli comuni.» Che cosa sostiene il relatore?",
+     "o": [
+      "Il calo delle nascite è cominciato negli ultimi anni",
+      "Le scuole chiudono per motivi economici, non demografici",
+      "Negli anni Ottanta le nascite erano in aumento",
+      "Il fenomeno riguarda solo le grandi città",
+      "Il fenomeno è iniziato decenni fa, ma solo ora è diventato evidente"
+     ],
+     "a": 4,
+     "e": "Il relatore corregge un'opinione diffusa («che molti considerano un fenomeno recente»): il calo risale agli anni Ottanta; oggi è cambiata la «visibilità», per esempio con la chiusura di scuole. Dire che il fenomeno è recente è proprio l'opinione contestata; le altre opzioni contraddicono il testo o aggiungono cause non dette.",
+     "l": 3
+    },
+    {
+     "q": "Trascrizione: «— Ho aspettato l'autobus quaranta minuti. — Ah, puntuale come sempre, insomma!» Qual è il tono della seconda battuta?",
+     "o": [
+      "Di sincera ammirazione",
+      "Ironico",
+      "Neutro e informativo",
+      "Preoccupato",
+      "Di scuse"
+     ],
+     "a": 1,
+     "e": "Definire «puntuale» un autobus in ritardo di quaranta minuti è un'antifrasi: si dice il contrario di ciò che si pensa. «Come sempre» aggiunge che il ritardo è abituale. Nell'ascolto l'ironia si riconosce dal contrasto fra la situazione e le parole, oltre che dall'intonazione, che nella trascrizione manca.",
+     "l": 3
+    },
+    {
+     "q": "Trascrizione (dibattito): «A: Il lavoro da remoto aumenta la produttività. B: Su questo non ci metterei la mano sul fuoco: dipende molto dal tipo di attività e da come viene organizzato.» Qual è la posizione di B?",
+     "o": [
+      "È completamente d'accordo con A",
+      "Esprime un dubbio e propone una posizione sfumata",
+      "È totalmente contrario al lavoro da remoto",
+      "Non ha un'opinione",
+      "Cambia idea alla fine della battuta"
+     ],
+     "a": 1,
+     "e": "«Non metterei la mano sul fuoco» significa «non ne sono sicuro»; «dipende da…» introduce condizioni. B quindi non nega né approva in assoluto: sfuma. L'accordo pieno e il rifiuto totale sono posizioni estreme che B evita; ha un'opinione ben precisa e non cambia idea. Nei dibattiti C1 distinguere le sfumature è decisivo.",
+     "l": 3
+    },
+    {
+     "q": "Trascrizione: «— Mica hai visto le mie chiavi? — Sono sul tavolo in cucina.» Che cosa fa chi pone la domanda?",
+     "o": [
+      "Accusa l'altro di aver preso le chiavi",
+      "Afferma di sapere dove sono le chiavi",
+      "Chiede, con tono attenuato, se per caso l'altro ha visto le chiavi",
+      "Rimprovera l'altro per il disordine",
+      "Offre le chiavi all'altro"
+     ],
+     "a": 2,
+     "e": "In una domanda, «mica» attenua la richiesta e vale «per caso»: «Mica hai visto…?» = «Per caso hai visto…?». Non c'è accusa né rimprovero, e chi chiede non sa dove sono le chiavi. Nelle frasi affermative negative «mica» rafforza invece la negazione: «Non è mica facile» = non è affatto facile.",
+     "l": 3
+    },
+    {
+     "q": "Trascrizione (lezione): «I dialetti, lungi dall'essere storpiature dell'italiano, sono sistemi linguistici autonomi, derivati dal latino come l'italiano stesso, con una propria grammatica e un proprio lessico.» Quale tesi esprime il relatore?",
+     "o": [
+      "I dialetti sono versioni scorrette dell'italiano",
+      "I dialetti sono lingue derivate dal latino, non deformazioni dell'italiano",
+      "I dialetti derivano dall'italiano moderno",
+      "I dialetti non hanno una grammatica propria",
+      "L'italiano non deriva dal latino"
+     ],
+     "a": 1,
+     "e": "«Lungi dall'essere» nega con forza un'idea: i dialetti NON sono storpiature. Il relatore afferma che sono sistemi autonomi derivati dal latino, paralleli all'italiano. Le opzioni che li definiscono scorretti o privi di grammatica sono proprio l'idea respinta; derivare dall'italiano moderno o negare l'origine latina contraddice il testo.",
+     "l": 3
+    },
+    {
+     "q": "Trascrizione (intervista): «— Quindi lei è contraria ai finanziamenti pubblici alla cultura? — Al contrario: sono contraria al fatto che vengano distribuiti a pioggia, senza valutare i risultati.» Qual è la posizione dell'intervistata?",
+     "o": [
+      "È contraria a ogni finanziamento pubblico",
+      "Vuole aumentare i fondi senza condizioni",
+      "Ritiene inutile valutare i risultati",
+      "È favorevole ai finanziamenti, ma chiede che siano assegnati con criteri e controlli",
+      "Non risponde alla domanda"
+     ],
+     "a": 3,
+     "e": "«Al contrario» respinge l'interpretazione del giornalista: non è contraria ai finanziamenti. Critica la distribuzione «a pioggia», cioè indiscriminata, senza valutazione. Dunque è favorevole, ma con criteri. Le opzioni che la dicono contraria o indifferente alla valutazione ripetono il fraintendimento che lei stessa corregge.",
+     "l": 3
+    },
+    {
+     "q": "Trascrizione: «La traduzione, diceva un noto studioso, è sempre una negoziazione: si rinuncia a qualcosa per salvare l'essenziale. Ma che cosa sia l'essenziale, ecco, è proprio qui che le scuole di pensiero divergono.» Quale appunto riassume meglio il passaggio?",
+     "o": [
+      "Tradurre = conservare tutto il testo originale",
+      "Tradurre = negoziare; disaccordo su che cosa sia l'essenziale",
+      "Le scuole di pensiero concordano sull'essenziale",
+      "La traduzione è impossibile",
+      "Lo studioso rifiuta l'idea di negoziazione"
+     ],
+     "a": 1,
+     "e": "Il passaggio contiene due idee: la traduzione come negoziazione (rinunciare a qualcosa) e il disaccordo fra scuole sul concetto di essenziale («divergono»). L'appunto corretto le conserva entrambe in forma sintetica. «Conservare tutto» contraddice la rinuncia; l'accordo contraddice «divergono»; l'impossibilità non è affermata.",
+     "l": 3
+    },
+    {
+     "q": "Trascrizione (notiziario): «Il sindaco ha annunciato che il nuovo ponte sarà pronto entro l'estate, “salvo imprevisti”. Fonti dell'ufficio tecnico, interpellate, si sono limitate a dire che il cronoprogramma “è in fase di aggiornamento”.» Che cosa si può dedurre?",
+     "o": [
+      "Il ponte è già stato completato",
+      "L'ufficio tecnico conferma la data d'estate",
+      "Ci sono dubbi che la scadenza venga rispettata",
+      "I lavori sono stati annullati",
+      "Il sindaco ha anticipato la scadenza"
+     ],
+     "a": 2,
+     "e": "«Salvo imprevisti» e un cronoprogramma «in fase di aggiornamento», detto da fonti che «si sono limitate» a questo, suggeriscono che la data potrebbe slittare. L'ufficio tecnico non conferma la data; nessuno parla di annullamento o anticipo. Il giornalista non lo dice in modo esplicito: è un'inferenza tipica dei livelli C1–C2.",
+     "l": 3
+    },
+    {
+     "q": "Trascrizione: «— 'Sto film non l'ho mica capito, eh. — Manco io, guarda.» Che cosa significa «Manco io»?",
+     "o": [
+      "Anch'io",
+      "Io invece sì",
+      "Forse io",
+      "Neanche io",
+      "Io meno di te"
+     ],
+     "a": 3,
+     "e": "«Manco» è un equivalente colloquiale di «neanche, nemmeno»: risponde a una frase negativa («non l'ho capito») dicendo che vale lo stesso per chi parla. «Anch'io» si usa dopo una frase affermativa. Nella battuta si notano altri tratti del parlato: «'sto» (questo), la dislocazione «il film non l'ho capito» e «mica» che rafforza la negazione.",
+     "l": 3
+    },
+    {
+     "q": "Trascrizione: «Prima vi racconterò come è nato il progetto, poi vi mostrerò i risultati del primo anno e, infine, lascerò spazio alle vostre domande.» Che funzione ha questa frase?",
+     "o": [
+      "Anticipa la struttura dell'intervento",
+      "Conclude l'intervento",
+      "Presenta i risultati del progetto",
+      "Risponde a una domanda del pubblico",
+      "Critica il progetto"
+     ],
+     "a": 0,
+     "e": "«Prima… poi… infine» con verbi al futuro annuncia la scaletta: è la frase introduttiva che anticipa la struttura. Non conclude e non presenta ancora i risultati, che arriveranno dopo. Riconoscere queste frasi-guida nelle conferenze aiuta a prevedere dove si troveranno le informazioni richieste dalle domande.",
+     "l": 3
+    },
+    {
+     "q": "Trascrizione: «Non si tratta di demonizzare il turismo, sia chiaro: si tratta di governarlo. Numero chiuso in alcuni periodi, tassa di soggiorno modulata, incentivi agli affitti lunghi per i residenti: sono misure che, prese singolarmente, servono a poco, ma che insieme possono fare la differenza.» Quale affermazione rispecchia il pensiero di chi parla?",
+     "o": [
+      "Il turismo va ridotto il più possibile",
+      "Basta una sola misura per risolvere il problema",
+      "Gli affitti brevi vanno incentivati",
+      "La tassa di soggiorno andrebbe abolita",
+      "Le misure sono efficaci soprattutto se applicate insieme"
+     ],
+     "a": 4,
+     "e": "La chiave è la frase finale: le misure «prese singolarmente servono a poco» ma «insieme possono fare la differenza». Chi parla rifiuta di «demonizzare» il turismo, quindi non vuole ridurlo al massimo; propone incentivi agli affitti lunghi, non brevi; parla di tassa «modulata», non abolita.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uitd_strutture",
+   "title": "Analisi delle strutture di comunicazione: grammatica per livelli",
+   "minutes": 9,
+   "summary": [
+    [
+     "Una sezione specifica",
+     "Il CILS ha una sezione autonoma, «Analisi delle strutture di comunicazione»; il CELI ha la parte di «competenza linguistica» (testi a buchi, scelta di parole, correzione di errori, costruzione di un testo da appunti). Il PLIDA non ha una prova di grammatica separata: la correttezza si valuta dentro «Scrivere» e «Parlare»."
+    ],
+    [
+     "Compiti tipici",
+     "Completare un testo con articoli, preposizioni o forme verbali; scegliere fra più forme; individuare e correggere un errore; trasformare una frase (attiva/passiva, esplicita/implicita); formare parole derivate; riordinare elementi. Nell'app sono tutti a cinque opzioni."
+    ],
+    [
+     "A1–A2: le basi",
+     "Articoli determinativi e indeterminativi (il, lo, l', la, i, gli, le; un, uno, una, un'), preposizioni semplici e articolate, possessivi (senza articolo con i nomi di parentela al singolare), presente, passato prossimo con essere o avere, riflessivi, c'è/ci sono."
+    ],
+    [
+     "B1: pronomi e congiuntivo",
+     "Pronomi diretti, indiretti e combinati (me lo, te la, glielo, gliene), ne e ci, accordo del participio con i pronomi diretti, imperfetto e passato prossimo, futuro, condizionale presente, congiuntivo presente dopo verbi di opinione e di volontà."
+    ],
+    [
+     "B2: periodo ipotetico e concordanze",
+     "I tre tipi di periodo ipotetico (realtà, possibilità, irrealtà), il congiuntivo imperfetto e trapassato, la concordanza dei tempi, il si impersonale e passivante, il passivo con essere e venire, le congiunzioni che reggono il congiuntivo (benché, affinché, purché, a meno che)."
+    ],
+    [
+     "C1–C2: precisione e stile",
+     "Periodo ipotetico misto, futuro nel passato (condizionale composto), forme implicite (gerundio, participio, infinito), connettivi di registro alto (seppure, laddove, qualora), formazione delle parole, riconoscimento di errori sottili."
+    ],
+    [
+     "Errori da evitare",
+     "«Se sarei» al posto di «se fossi»; «il mio fratello»; «gli» per «le» (a lei); il participio non accordato con lo, la, li, le; «nonostante» con l'indicativo; «da» e «per» confusi nelle espressioni di durata."
+    ],
+    [
+     "Strategia",
+     "Leggi tutta la frase prima di scegliere: il tempo della principale, la congiunzione e il soggetto decidono la forma. Controlla genere e numero, poi il modo verbale. Nei testi a buchi rileggi il periodo completo a voce bassa."
+    ]
+   ],
+   "mustKnow": [
+    "Lo/uno davanti a s + consonante, z, gn, ps, x, y: lo zaino, uno studente, gli psicologi.",
+    "Preposizioni articolate: di/a/da/in/su + articolo (del, al, dal, nel, sul, dello, allo…).",
+    "Niente articolo con i nomi di parentela al singolare non alterati: mio fratello, sua madre (ma: i miei fratelli, la mia sorellina).",
+    "Pronomi combinati: me lo, te la, ce li, ve ne, glielo/gliela/glieli/gliele/gliene (a lui, a lei, a loro).",
+    "Con lo, la, li, le il participio passato si accorda: «Le chiavi? Le ho lasciate».",
+    "Periodo ipotetico: se + presente → presente/futuro; se + congiuntivo imperfetto → condizionale presente; se + congiuntivo trapassato → condizionale passato.",
+    "Mai il condizionale dopo «se» ipotetico: se fossi (non «se sarei»).",
+    "Benché, sebbene, nonostante, affinché, purché, a meno che, prima che reggono il congiuntivo.",
+    "Futuro nel passato: «Disse che sarebbe arrivato» (condizionale composto).",
+    "Concordanza: principale al passato → congiuntivo imperfetto o trapassato nella dipendente."
+   ],
+   "haps": [
+    {
+     "f": "«Hai dato il libro a Sara?» — «Sì, ___ ho dato»",
+     "b": "gliel'ho dato (glie + lo, eliso davanti ad «ho»).",
+     "hot": true
+    },
+    {
+     "f": "Se + congiuntivo imperfetto →",
+     "b": "condizionale presente: «Se avessi tempo, viaggerei».",
+     "hot": true
+    },
+    {
+     "f": "Se + congiuntivo trapassato → ? (passato)",
+     "b": "condizionale passato: «Se fossi partito prima, sarei arrivato in tempo»."
+    },
+    {
+     "f": "Nonostante / benché + ?",
+     "b": "congiuntivo: «Benché fosse tardi, uscì»."
+    },
+    {
+     "f": "Il futuro nel passato",
+     "b": "condizionale composto: «Mi disse che sarebbe venuto»."
+    },
+    {
+     "f": "«Quante mele hai comprato?» — «___ ho comprate cinque»",
+     "b": "Ne: ne partitivo con il participio accordato (comprate)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Completa: «Ho comprato ___ zaino nuovo per il viaggio.»",
+     "o": [
+      "un",
+      "un'",
+      "una",
+      "gli",
+      "uno"
+     ],
+     "a": 4,
+     "e": "«Zaino» è maschile singolare e comincia con z: richiede l'articolo indeterminativo «uno» (come uno studente, uno psicologo). «Un» si usa davanti agli altri maschili (un libro), «un'» e «una» davanti ai femminili, «gli» è determinativo plurale. Le stesse regole valgono per il determinativo: lo zaino.",
+     "l": 1
+    },
+    {
+     "q": "Completa: «___ studenti sono già in aula.»",
+     "o": [
+      "Gli",
+      "I",
+      "Li",
+      "Le",
+      "Lo"
+     ],
+     "a": 0,
+     "e": "Il singolare è «lo studente» (s + consonante); al plurale lo diventa «gli»: gli studenti. «I» è il plurale di «il» (i libri); «li» non è un articolo ma un pronome; «le» è femminile; «lo» è singolare. Ricorda la coppia lo/gli, che vale anche per gli zii, gli gnocchi, gli amici (l' maschile → gli).",
+     "l": 1
+    },
+    {
+     "q": "Completa: «Il libro è ___ tavolo della cucina.»",
+     "o": [
+      "su il",
+      "sul",
+      "sulla",
+      "sugli",
+      "sopra di"
+     ],
+     "a": 1,
+     "e": "La preposizione «su» si unisce all'articolo «il» e forma «sul». «Su il» separato non si usa nell'italiano moderno; «sulla» è femminile e «sugli» plurale, mentre «tavolo» è maschile singolare; «sopra di» richiederebbe un pronome («sopra di me»), non un nome con articolo.",
+     "l": 1
+    },
+    {
+     "q": "Completa: «Domani vado a pranzo ___ mia nonna.»",
+     "o": [
+      "dalla",
+      "alla",
+      "a",
+      "della",
+      "da"
+     ],
+     "a": 4,
+     "e": "Per indicare «a casa di una persona» si usa «da». Con i nomi di parentela al singolare preceduti dal possessivo non si mette l'articolo: «mia nonna», quindi «da mia nonna», non «dalla». «Alla mia nonna» sarebbe sbagliato due volte (preposizione e articolo); «della» indica possesso.",
+     "l": 1
+    },
+    {
+     "q": "Completa: «Ieri Maria ___ al mare con le amiche.»",
+     "o": [
+      "ha andato",
+      "è andato",
+      "è andata",
+      "ha andata",
+      "sono andata"
+     ],
+     "a": 2,
+     "e": "«Andare» è un verbo di movimento intransitivo e vuole l'ausiliare «essere»; con essere il participio si accorda con il soggetto: Maria → andata. «Ha andato/andata» usano l'ausiliare sbagliato, «è andato» non concorda con il femminile, «sono andata» è la prima persona, non la terza.",
+     "l": 1
+    },
+    {
+     "q": "Completa: «___ fratello abita a Roma da tre anni.»",
+     "o": [
+      "Il mio",
+      "Mia",
+      "Miei",
+      "La mia",
+      "Mio"
+     ],
+     "a": 4,
+     "e": "Con i nomi di parentela al singolare, non modificati da aggettivi o suffissi, il possessivo non prende l'articolo: mio fratello, tua madre, sua zia. «Il mio fratello» è un errore frequente degli stranieri. «Mia» e «la mia» sono femminili, «miei» è plurale. Con il plurale invece l'articolo torna: i miei fratelli.",
+     "l": 1
+    },
+    {
+     "q": "Completa: «Hai visto Luca? — Sì, ___ ho visto ieri al bar.»",
+     "o": [
+      "gli",
+      "le",
+      "ne",
+      "l'",
+      "ci"
+     ],
+     "a": 3,
+     "e": "«Vedere qualcuno» è transitivo: serve il pronome diretto maschile «lo», che davanti a «ho» si elide in «l'». «Gli» è indiretto (a lui), «le» è femminile o indiretto femminile, «ne» è partitivo, «ci» indica un luogo o «noi». Con «lo» il participio resta visto; con «la» sarebbe vista.",
+     "l": 1
+    },
+    {
+     "q": "Completa: «In questa via ___ due farmacie e un supermercato.»",
+     "o": [
+      "ci sono",
+      "c'è",
+      "ci è",
+      "sono",
+      "ha"
+     ],
+     "a": 0,
+     "e": "Il soggetto è plurale («due farmacie e un supermercato»), quindi si usa «ci sono». «C'è» si usa con un soggetto singolare (c'è una farmacia). «Ci è» non si usa in questa costruzione; «sono» senza «ci» non esprime esistenza in un luogo; «ha» è un calco di lingue come lo spagnolo («hay») o il francese («il y a»).",
+     "l": 1
+    },
+    {
+     "q": "Completa: «La mattina io ___ alle sette.»",
+     "o": [
+      "alzo",
+      "si alza",
+      "mi alzo",
+      "mi alza",
+      "ti alzo"
+     ],
+     "a": 2,
+     "e": "«Alzarsi» è riflessivo: il pronome deve corrispondere al soggetto (io → mi) e il verbo deve essere alla prima persona (alzo): «mi alzo». «Alzo» senza pronome significa sollevare qualcosa; «si alza» e «mi alza» hanno la terza persona; «ti alzo» significa «sollevo te».",
+     "l": 1
+    },
+    {
+     "q": "Completa: «Lavoro in questa azienda ___ tre anni e mi trovo bene.»",
+     "o": [
+      "da",
+      "per",
+      "fra",
+      "a",
+      "di"
+     ],
+     "a": 0,
+     "e": "Per un'azione cominciata nel passato e ancora in corso l'italiano usa il presente + «da»: «Lavoro qui da tre anni». «Per tre anni» indica una durata conclusa o prevista (ho lavorato lì per tre anni); «fra tre anni» indica un momento futuro; «a» e «di» non esprimono durata. È un errore tipico di chi traduce dall'inglese «for».",
+     "l": 1
+    },
+    {
+     "q": "Completa: «Roma è ___ grande di Firenze.»",
+     "o": [
+      "più che",
+      "tanto",
+      "molto",
+      "la più",
+      "più"
+     ],
+     "a": 4,
+     "e": "Il comparativo di maggioranza si forma con «più + aggettivo + di» quando si confrontano due nomi: «più grande di Firenze». «Più che» si usa quando si confrontano due aggettivi, verbi o preposizioni («più bella che utile»); «tanto» richiede «quanto»; «molto» non regge «di»; «la più» è superlativo relativo.",
+     "l": 1
+    },
+    {
+     "q": "Completa: «Hai dato il libro a Sara? — Sì, ___ ho dato ieri.»",
+     "o": [
+      "le l'",
+      "glielo",
+      "gliel'",
+      "la gli",
+      "se l'"
+     ],
+     "a": 2,
+     "e": "Il pronome indiretto «le» (a Sara) e il diretto «lo» (il libro) si combinano in «glielo»; davanti ad «ho» lo si elide: «gliel'ho dato». «Glielo ho» senza elisione non si scrive; «le l'» e «la gli» non esistono; «se l'» è il pronome riflessivo combinato (se l'è preso). Ricorda: glie- vale per lui, lei, loro.",
+     "l": 2
+    },
+    {
+     "q": "Quella foto è bellissima: chiedi all'amico di mandarla a te. Che cosa dici?",
+     "o": [
+      "Mandami la!",
+      "Mi mandala!",
+      "Mandamelo!",
+      "Mandamela!",
+      "Me la manda!"
+     ],
+     "a": 3,
+     "e": "Con l'imperativo di «tu» i pronomi si attaccano al verbo e si combinano: mi + la = me la → «mandamela». «Mandami la» li separa, «mi mandala» li mette nell'ordine sbagliato, «mandamelo» usa il maschile (la foto è femminile), «me la manda» è la forma di cortesia o la terza persona dell'indicativo, non l'imperativo con «tu».",
+     "l": 2
+    },
+    {
+     "q": "Completa: «Quante mele hai comprato? — ___ ho comprate cinque.»",
+     "o": [
+      "Le",
+      "Ne",
+      "Ce",
+      "Ci",
+      "Li"
+     ],
+     "a": 1,
+     "e": "Quando si indica una quantità di qualcosa già nominato si usa il partitivo «ne»: «Ne ho comprate cinque». Il participio si accorda con il nome a cui ne si riferisce (mele → comprate). «Le ho comprate» indicherebbe tutte le mele e non regge un numero; «ce», «ci», «li» non hanno qui valore partitivo e «li» è maschile.",
+     "l": 2
+    },
+    {
+     "q": "Completa: «Penso che oggi Marco ___ a casa: la sua macchina è parcheggiata qui davanti.»",
+     "o": [
+      "fosse",
+      "sia",
+      "essere",
+      "sii",
+      "siate"
+     ],
+     "a": 1,
+     "e": "I verbi di opinione (pensare, credere, ritenere) reggono il congiuntivo; la principale è al presente e l'azione è contemporanea («oggi»), quindi congiuntivo presente: «sia». «Fosse» sarebbe richiesto da una principale al passato; «essere» è l'infinito; «sii» è imperativo; «siate» è la seconda persona plurale.",
+     "l": 2
+    },
+    {
+     "q": "Completa: «Benché ___ stanco, è uscito con gli amici.»",
+     "o": [
+      "era",
+      "sarebbe",
+      "sarà",
+      "fosse",
+      "essere"
+     ],
+     "a": 3,
+     "e": "«Benché» è una congiunzione concessiva che regge sempre il congiuntivo. La stanchezza è contemporanea a un fatto passato («è uscito»), quindi si usa il congiuntivo imperfetto «fosse». «Era» è indicativo (errore frequente), «sarebbe» condizionale, «sarà» futuro, «essere» infinito.",
+     "l": 2
+    },
+    {
+     "q": "Qual è la forma più cortese per ordinare al bar?",
+     "o": [
+      "Voglio un caffè, per favore.",
+      "Vorrei un caffè, per favore.",
+      "Vorrò un caffè, per favore.",
+      "Volli un caffè, per favore.",
+      "Vorresti un caffè, per favore."
+     ],
+     "a": 1,
+     "e": "Il condizionale presente «vorrei» attenua la richiesta ed è la forma di cortesia per eccellenza. «Voglio» è grammaticalmente corretto ma suona brusco; «vorrò» è futuro; «volli» è passato remoto, inadatto; «vorresti» è la seconda persona e diventa un'offerta all'interlocutore, non una richiesta.",
+     "l": 2
+    },
+    {
+     "q": "Completa: «Se domani piove, ___ a casa a leggere.»",
+     "o": [
+      "resto",
+      "restassi",
+      "resterei",
+      "sarei restato",
+      "restando"
+     ],
+     "a": 0,
+     "e": "È un periodo ipotetico della realtà: la condizione è possibile e concreta, espressa con «se + presente»; la conseguenza va all'indicativo presente o futuro: «resto» (o «resterò»). «Restassi» è congiuntivo imperfetto, «resterei» e «sarei restato» sono condizionali di altri tipi di periodo ipotetico, «restando» è un gerundio, che non può reggere da solo la principale.",
+     "l": 2
+    },
+    {
+     "q": "Completa: «Se ___ più tempo libero, studierei il cinese.»",
+     "o": [
+      "avrei",
+      "ho avuto",
+      "avessi",
+      "avevo",
+      "abbia"
+     ],
+     "a": 2,
+     "e": "La principale al condizionale presente («studierei») indica un periodo ipotetico della possibilità: nella protasi serve «se + congiuntivo imperfetto», cioè «avessi». «Se avrei» è l'errore più noto della grammatica italiana; «ho avuto» e «avevo» sono indicativi (l'imperfetto si sente nel parlato ma non con un condizionale presente); «abbia» è congiuntivo presente.",
+     "l": 2
+    },
+    {
+     "q": "Completa: «Le chiavi? Le ho ___ sul tavolo.»",
+     "o": [
+      "lasciate",
+      "lasciato",
+      "lasciata",
+      "lasciati",
+      "lasciare"
+     ],
+     "a": 0,
+     "e": "Quando un passato prossimo con «avere» è preceduto dai pronomi diretti lo, la, li, le, il participio si accorda con il pronome. «Le» si riferisce a «chiavi», femminile plurale: «le ho lasciate». «Lasciato» è la forma non accordata, «lasciata» è singolare, «lasciati» è maschile, «lasciare» è l'infinito.",
+     "l": 2
+    },
+    {
+     "q": "Completa: «In questo negozio ___ prodotti biologici e del territorio.»",
+     "o": [
+      "si vende",
+      "si vendono",
+      "si vendano",
+      "sono venduto",
+      "vendesi"
+     ],
+     "a": 1,
+     "e": "Con il «si» passivante il verbo concorda con il nome, che ne è il soggetto grammaticale: prodotti (plurale) → «si vendono». «Si vende» con un plurale è un errore frequente; «si vendano» è congiuntivo; «sono venduto» non concorda; «vendesi» è una formula fissa dei cartelli, non adatta a una frase completa.",
+     "l": 2
+    },
+    {
+     "q": "Quale frase contiene un errore?",
+     "o": [
+      "Mi piacerebbe che tu venissi alla festa.",
+      "Glielo dirò domani mattina.",
+      "Se sarei ricco, comprerei una villa al mare.",
+      "Ne ho parlato con il direttore.",
+      "Sono andata dal medico ieri pomeriggio."
+     ],
+     "a": 2,
+     "e": "Dopo il «se» ipotetico non si usa mai il condizionale: la forma corretta è «Se fossi ricco, comprerei…». Le altre frasi sono corrette: il condizionale «piacerebbe» regge il congiuntivo imperfetto «venissi»; «glielo» è il combinato corretto; «ne» sostituisce «di questo»; «sono andata» ha ausiliare e accordo giusti.",
+     "l": 2
+    },
+    {
+     "q": "Quale nome deriva correttamente dal verbo «ridurre»?",
+     "o": [
+      "riducimento",
+      "riduttura",
+      "riducenza",
+      "riduzione",
+      "ridurrezza"
+     ],
+     "a": 3,
+     "e": "I verbi in -durre (ridurre, produrre, tradurre, introdurre) formano il nome d'azione in -zione sulla base del participio: ridotto → riduzione, prodotto → produzione, tradotto → traduzione. Gli altri suffissi esistono (-mento, -tura, -enza, -ezza) ma non con questo verbo. La formazione delle parole compare nelle prove di strutture dei livelli alti.",
+     "l": 2
+    },
+    {
+     "q": "Completa: «Se mi ___ prima, ti avrei aiutato volentieri.»",
+     "o": [
+      "avessi avvisato",
+      "avresti avvisato",
+      "avrai avvisato",
+      "abbia avvisato",
+      "fossi avvisato"
+     ],
+     "a": 0,
+     "e": "La principale al condizionale passato («ti avrei aiutato») indica un periodo ipotetico dell'irrealtà nel passato: la protasi vuole il congiuntivo trapassato, «avessi avvisato». «Avresti avvisato» è condizionale; «avrai avvisato» futuro anteriore; «abbia avvisato» congiuntivo passato; «fossi avvisato» usa l'ausiliare sbagliato per un verbo transitivo attivo.",
+     "l": 3
+    },
+    {
+     "q": "Completa: «Se avessi studiato medicina, ora ___ medico in un ospedale.»",
+     "o": [
+      "sarei stato",
+      "sarei",
+      "fossi",
+      "sarò",
+      "ero"
+     ],
+     "a": 1,
+     "e": "È un periodo ipotetico misto: la condizione riguarda il passato (congiuntivo trapassato «avessi studiato»), ma la conseguenza riguarda il presente, come indica «ora». Si usa quindi il condizionale presente: «sarei». «Sarei stato» riporterebbe la conseguenza al passato, contraddicendo «ora»; le altre forme sono sbagliate per modo o tempo.",
+     "l": 3
+    },
+    {
+     "q": "Completa: «Pensavo che tu ___ già partito ieri sera.»",
+     "o": [
+      "sia",
+      "fossi",
+      "sei",
+      "saresti",
+      "sarai"
+     ],
+     "a": 1,
+     "e": "La principale è al passato («pensavo») e l'azione della dipendente è anteriore: la concordanza dei tempi richiede il congiuntivo trapassato, «fossi partito». «Sia» (congiuntivo presente → sia partito) dipende da una principale al presente; «sei» è indicativo; «saresti» e «sarai» sono condizionale e futuro, non adatti dopo un verbo di opinione.",
+     "l": 3
+    },
+    {
+     "q": "Completa: «Mi disse che ___ il giorno dopo con il primo treno.»",
+     "o": [
+      "arriverebbe",
+      "arriverà",
+      "sarà arrivato",
+      "arrivasse",
+      "sarebbe arrivato"
+     ],
+     "a": 4,
+     "e": "Per esprimere un'azione futura rispetto a un momento passato (il «futuro nel passato») l'italiano usa il condizionale composto: «Mi disse che sarebbe arrivato». «Arriverebbe» (condizionale semplice) è un errore tipico di chi traduce dall'inglese o dallo spagnolo; futuro e futuro anteriore non concordano con «disse»; «arrivasse» indicherebbe contemporaneità o desiderio.",
+     "l": 3
+    },
+    {
+     "q": "Completa: «È il film più bello che io ___ mai.»",
+     "o": [
+      "avrei visto",
+      "vedrò",
+      "vedessi",
+      "abbia visto",
+      "avessi visto"
+     ],
+     "a": 3,
+     "e": "Dopo un superlativo relativo la frase relativa va di norma al congiuntivo; la principale è al presente («È») e l'azione è anteriore, quindi congiuntivo passato: «abbia visto». «Avessi visto» richiederebbe una principale al passato («Era il film più bello che avessi mai visto»); condizionale, futuro e congiuntivo imperfetto non sono adatti.",
+     "l": 3
+    },
+    {
+     "q": "Completa: «Marta si è lavata le mani? — Sì, ___ è lavate.»",
+     "o": [
+      "le se",
+      "si le",
+      "gliele",
+      "se li",
+      "se le"
+     ],
+     "a": 4,
+     "e": "Il riflessivo «si» davanti a un altro pronome diventa «se» e si mette per primo: si + le → «se le». «Le» si riferisce a «mani» (femminile plurale), per questo il participio è «lavate». «Le se» e «si le» non esistono; «gliele» indica «a lui/lei» non riflessivo; «se li» è maschile.",
+     "l": 3
+    },
+    {
+     "q": "Completa: «Mi hai parlato del nuovo progetto? — Sì, ___ ho parlato ieri.»",
+     "o": [
+      "ti ne",
+      "ne te",
+      "te lo",
+      "te ne",
+      "gliene"
+     ],
+     "a": 3,
+     "e": "«Parlare a te di qualcosa»: il pronome indiretto «ti» e «ne» (= del progetto) si combinano in «te ne». «Ti ne» e «ne te» non esistono; «te lo» sostituirebbe un complemento oggetto, ma «parlare di» regge «ne»; «gliene» significa «a lui/lei/loro di questo», mentre qui ci si rivolge a «te».",
+     "l": 3
+    },
+    {
+     "q": "Quale frase equivale a «Dopo che ebbe finito il lavoro, uscì»?",
+     "o": [
+      "Finendo il lavoro, uscì.",
+      "Per finire il lavoro, uscì.",
+      "Avendo finire il lavoro, uscì.",
+      "Finito il lavoro, uscì.",
+      "Finì il lavoro uscendo."
+     ],
+     "a": 3,
+     "e": "Il participio passato assoluto («Finito il lavoro») esprime un'azione anteriore, come «dopo che ebbe finito». Il gerundio presente «finendo» indica contemporaneità o modo; «per finire» indica uno scopo; «avendo finire» è sbagliato (sarebbe «avendo finito»); «finì il lavoro uscendo» cambia il rapporto fra le azioni.",
+     "l": 3
+    },
+    {
+     "q": "Completa: «Il progetto è stato approvato, ___ con alcune modifiche.»",
+     "o": [
+      "affinché",
+      "poiché",
+      "seppure",
+      "cosicché",
+      "finché"
+     ],
+     "a": 2,
+     "e": "Serve un connettivo concessivo che limiti l'approvazione: «seppure» (= anche se, sia pure) si può usare davanti a un complemento senza verbo. «Affinché» indica scopo, «poiché» causa, «cosicché» conseguenza, «finché» tempo: nessuno di questi esprime la restrizione «approvato, ma con modifiche».",
+     "l": 3
+    },
+    {
+     "q": "Completa: «Ti presto la macchina, purché me la ___ entro stasera.»",
+     "o": [
+      "riporti",
+      "riporterai",
+      "riporteresti",
+      "riportassi",
+      "riportavi"
+     ],
+     "a": 0,
+     "e": "«Purché» (= a condizione che) regge il congiuntivo; la principale è al presente, quindi si usa il congiuntivo presente «riporti». «Riporterai» e «riportavi» sono indicativi, «riporteresti» è condizionale, «riportassi» (congiuntivo imperfetto) richiederebbe una principale al passato o al condizionale.",
+     "l": 3
+    },
+    {
+     "q": "Livello avanzato: quale di queste frasi contiene un errore nell'uso del modo verbale?",
+     "o": [
+      "Qualora tu cambiassi idea, fammelo sapere.",
+      "Non appena avrà ricevuto i documenti, ce li invierà.",
+      "Nonostante ha piovuto tutto il giorno, la partita si è giocata.",
+      "Sebbene fosse tardi, nessuno se ne andò.",
+      "Chiunque abbia visto qualcosa è pregato di dircelo."
+     ],
+     "a": 2,
+     "e": "«Nonostante» come congiunzione regge il congiuntivo: la forma corretta è «Nonostante abbia piovuto…». Le altre frasi sono corrette: «qualora» + congiuntivo imperfetto; futuro anteriore per l'azione anteriore a un futuro; «sebbene» + congiuntivo; «chiunque» + congiuntivo. L'indicativo dopo «nonostante» è diffuso nel parlato ma è sanzionato all'esame.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uitd_produzione",
+   "title": "Produzione scritta e orale: compiti, registro e criteri",
+   "minutes": 8,
+   "summary": [
+    [
+     "Che cosa si valuta",
+     "Nella produzione scritta e orale gli esaminatori valutano l'adeguatezza al compito (si è fatto quello che chiede la traccia?), la coerenza e la coesione del testo, la ricchezza e la precisione del lessico, la correttezza grammaticale e, nell'orale, la fluidità, la pronuncia e la capacità di interagire. I descrittori ufficiali vanno letti nelle guide degli enti."
+    ],
+    [
+     "Lo scritto nei tre esami",
+     "CILS: due compiti di produzione scritta, uno più personale (lettera, messaggio, racconto) e uno più descrittivo o argomentativo. CELI: ai livelli alti si chiedono per esempio un riassunto o un testo guidato e una composizione a scelta (lettera formale, relazione, testo narrativo). PLIDA «Scrivere»: in genere due testi di tipo diverso. Lunghezze e tipologie cambiano con il livello."
+    ],
+    [
+     "L'orale nei tre esami",
+     "CILS: un dialogo con l'esaminatore e un monologo su un tema o su un'immagine. CELI: colloquio con presentazione, descrizione e confronto di immagini, ai livelli alti anche riassunto di un testo e commento di grafici o tabelle. PLIDA «Parlare»: presentazione personale, interazione con l'esaminatore e monologo su uno stimolo."
+    ],
+    [
+     "Registro",
+     "Tu e Lei non si mescolano. Con persone sconosciute, uffici e aziende si usa il Lei (con la L maiuscola nelle lettere formali) e formule come «Gentile Signora», «Egregio Direttore», «Distinti saluti». Con amici: «Caro/Cara», «Un abbraccio», «A presto»."
+    ],
+    [
+     "Struttura dei testi",
+     "Lettera: apertura, motivo, sviluppo, richiesta, chiusura. Testo argomentativo: tesi, argomenti con esempi, eventuale obiezione con risposta, conclusione. Descrizione: dal generale al particolare, con connettivi spaziali (in primo piano, sullo sfondo, a destra)."
+    ],
+    [
+     "Connettivi",
+     "Per aggiungere: inoltre, per di più. Per opporre: tuttavia, d'altra parte, invece. Per concludere: quindi, pertanto, in conclusione. Per spiegare: cioè, vale a dire, ossia. Un connettivo sbagliato rende incoerente anche una frase corretta."
+    ],
+    [
+     "Strategie per l'orale",
+     "Rispondi in modo completo, motiva le opinioni («secondo me… perché…»), fai esempi, usa formule per guadagnare tempo («È una bella domanda…», «Vediamo…») e, se non capisci, chiedi di ripetere: è un'abilità comunicativa, non un errore."
+    ],
+    [
+     "Gestione della prova",
+     "Leggi la traccia due volte e sottolinea ogni punto da trattare; fai una scaletta; rispetta il numero di parole indicato; lascia qualche minuto per rileggere accordi, ausiliari, doppie e accenti. Un testo breve ma completo vale più di uno lungo che ignora la traccia."
+    ]
+   ],
+   "mustKnow": [
+    "Il primo criterio è l'adeguatezza al compito: tratta tutti i punti della traccia.",
+    "Lettera formale: Gentile/Egregio… – Le scrivo per… – Distinti saluti / Cordiali saluti.",
+    "Lettera informale: Caro/Cara… – Come stai? – Un abbraccio / A presto.",
+    "Non mescolare tu e Lei nello stesso testo.",
+    "Struttura argomentativa: tesi → argomenti con esempi → obiezione e risposta → conclusione.",
+    "Opinione: secondo me, a mio parere, ritengo che + congiuntivo.",
+    "Connettivi di contrasto: tuttavia, d'altra parte, eppure; di conclusione: quindi, pertanto, in conclusione.",
+    "All'orale chiedere «Può ripetere, per favore?» è una strategia accettata.",
+    "Nel riassunto si riformula con parole proprie e si eliminano esempi e dettagli secondari.",
+    "Rispetta i limiti di parole e lascia tempo per la revisione finale."
+   ],
+   "haps": [
+    {
+     "f": "Apertura di una lettera di reclamo",
+     "b": "«Le scrivo per segnalare…» / «Vi scrivo in merito a…»",
+     "hot": true
+    },
+    {
+     "f": "Chiusura formale",
+     "b": "«Distinti saluti», «Cordiali saluti», «In attesa di un Suo cortese riscontro»."
+    },
+    {
+     "f": "Come si esprime un'opinione motivata?",
+     "b": "«Secondo me… perché…», «Ritengo che + congiuntivo», più un esempio concreto.",
+     "hot": true
+    },
+    {
+     "f": "Come si confrontano due foto?",
+     "b": "«Mentre nella prima…, nella seconda…», «A differenza di…», «In entrambe…»."
+    },
+    {
+     "f": "Tre regole del riassunto",
+     "b": "Parole proprie, solo informazioni essenziali, nessun commento personale."
+    },
+    {
+     "f": "Disaccordo cortese",
+     "b": "«Capisco il Suo punto di vista, ma…», «Mi permetta di dissentire su…»."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Scrivi un'e-mail a un'amica, Laura. Qual è l'apertura più adatta?",
+     "o": [
+      "Egregia Signora Laura,",
+      "Spettabile Laura,",
+      "Gentile Direttrice,",
+      "Ciao Laura, come stai?",
+      "A chi di competenza,"
+     ],
+     "a": 3,
+     "e": "Con un'amica si usa il registro informale: «Ciao» o «Cara» con il nome, seguito spesso da una domanda di cortesia. «Egregia» e «Gentile Direttrice» sono formali; «Spettabile» si usa per aziende e enti; «A chi di competenza» è una formula burocratica per destinatari sconosciuti. Il registro è il primo criterio di adeguatezza.",
+     "l": 1
+    },
+    {
+     "q": "Devi chiudere una lettera formale indirizzata a un ufficio. Quale formula scegli?",
+     "o": [
+      "Un bacione",
+      "Ci sentiamo!",
+      "Distinti saluti",
+      "Baci e abbracci",
+      "A presto, ciao!"
+     ],
+     "a": 2,
+     "e": "«Distinti saluti» (o «Cordiali saluti») è la chiusura standard di una lettera formale. Tutte le altre formule sono affettuose o colloquiali e vanno bene solo con amici e familiari. Usare una chiusura informale in un testo formale abbassa il punteggio dell'adeguatezza sociolinguistica.",
+     "l": 1
+    },
+    {
+     "q": "La traccia chiede: «Scrivi a un amico: dove sei in vacanza e che cosa fai ogni giorno.» Quale frase risponde a entrambe le richieste?",
+     "o": [
+      "Napoli è una città molto grande.",
+      "Sono a Napoli e ogni giorno visito un museo diverso.",
+      "Ieri ho mangiato una pizza buonissima.",
+      "Mi piace molto viaggiare.",
+      "Ti scrivo di nuovo presto."
+     ],
+     "a": 1,
+     "e": "La traccia ha due punti: il luogo e le attività quotidiane. Solo la prima frase li contiene entrambi («Sono a Napoli» + «ogni giorno visito»). La seconda descrive la città ma non dice che cosa fa chi scrive; la terza parla di un solo giorno passato; le ultime due sono generiche. L'adeguatezza al compito è il primo criterio.",
+     "l": 1
+    },
+    {
+     "q": "All'orale l'esaminatore chiede: «Che lavoro fa?» Qual è la risposta più adatta?",
+     "o": [
+      "Faccio l'infermiera in un ospedale di Torino.",
+      "Ho trent'anni.",
+      "Abito a Torino.",
+      "Mi chiamo Ana.",
+      "Lavoro? Sì."
+     ],
+     "a": 0,
+     "e": "La risposta adatta dà l'informazione richiesta (la professione) in una frase completa e aggiunge un dettaglio (dove). «Fare + articolo + professione» è una costruzione naturale. Età, città e nome rispondono ad altre domande; «Lavoro? Sì.» è incompleta. Nella prova orale si valuta anche la capacità di sviluppare la risposta.",
+     "l": 1
+    },
+    {
+     "q": "Devi chiedere un'informazione a un impiegato che non conosci. Quale domanda è adatta?",
+     "o": [
+      "Ehi, a che ora apri?",
+      "Scusi, mi può dire a che ora apre l'ufficio?",
+      "Dimmi quando apri.",
+      "Scusa, sai quando apre?",
+      "Mi dici l'orario, bello?"
+     ],
+     "a": 1,
+     "e": "Con uno sconosciuto in un contesto di servizio si usa il Lei: «Scusi», «mi può dire». Le altre domande usano il tu («apri», «dimmi», «scusa», «sai», «dici») e alcune sono anche poco educate. Mescolare «Scusa» con «apre» è un errore di coerenza del registro. Il Lei si usa anche all'orale con l'esaminatore.",
+     "l": 1
+    },
+    {
+     "q": "Completa il messaggio: «Volevo venire alla tua festa, ___ ero malato. Mi dispiace!»",
+     "o": [
+      "quindi",
+      "e",
+      "perché",
+      "ma",
+      "se"
+     ],
+     "a": 3,
+     "e": "Fra «volevo venire» e «ero malato» c'è un contrasto fra desiderio e realtà: serve «ma». «Quindi» indica conseguenza, «e» semplice aggiunta, «perché» una causa (volevo venire perché ero malato non ha senso), «se» una condizione. Anche ai livelli bassi la scelta del connettivo fa parte della coerenza del testo.",
+     "l": 1
+    },
+    {
+     "q": "Descrivi la foto: in un parco un bambino gioca a pallone con il padre. Quale descrizione è più completa e corretta?",
+     "o": [
+      "Il bambino è.",
+      "Vedo parco.",
+      "Nella foto vedo un bambino e suo padre che giocano a pallone in un parco.",
+      "Nella foto ci sono una bambina che legge un libro.",
+      "Il padre giocano con il bambino a pallone."
+     ],
+     "a": 2,
+     "e": "La prima frase indica persone, azione e luogo con una grammatica corretta (che giocano, plurale; suo padre senza articolo). «Il bambino è» e «Vedo parco» sono incompleti; la quarta descrive un'altra immagine e sbaglia l'accordo (ci sono + singolare); la quinta sbaglia il verbo (il padre giocano). Descrivere = chi, che cosa fa, dove.",
+     "l": 1
+    },
+    {
+     "q": "Devi scrivere a un amico per rimandare un appuntamento, spiegando il motivo e proponendo un'alternativa. Quale messaggio fa tutto?",
+     "o": [
+      "Oggi non vengo.",
+      "Devo lavorare fino a tardi.",
+      "Possiamo vederci domani?",
+      "Scusa, oggi non posso venire perché devo lavorare fino a tardi. Possiamo vederci domani?",
+      "Scusa, non so se posso venire. Ciao!"
+     ],
+     "a": 3,
+     "e": "Il compito ha tre elementi: rinviare, spiegare il motivo, proporre un'alternativa. Solo il primo messaggio li contiene tutti (non posso venire + perché devo lavorare + domani?). Le altre risposte ne contengono uno solo o sono vaghe. Contare i punti della traccia è il modo più sicuro per non perdere punti di adeguatezza.",
+     "l": 1
+    },
+    {
+     "q": "All'orale non hai capito la domanda dell'esaminatore. Che cosa dici?",
+     "o": [
+      "Non mi interessa.",
+      "Scusi, può ripetere, per favore?",
+      "Va bene, grazie.",
+      "Ripeti!",
+      "Arrivederci."
+     ],
+     "a": 1,
+     "e": "Chiedere di ripetere in modo cortese, con il Lei, è una strategia comunicativa accettata e valutata positivamente: mostra capacità di gestire l'interazione. «Non mi interessa» è scortese, «Va bene, grazie» finge di aver capito, «Ripeti!» usa il tu e un imperativo brusco, «Arrivederci» chiude la conversazione.",
+     "l": 1
+    },
+    {
+     "q": "Metti in ordine l'e-mail: (a) Ti scrivo per invitarti alla mia festa di compleanno. (b) Ciao Paolo, (c) Fammi sapere se vieni! Un abbraccio, Sara (d) È sabato alle otto, a casa mia.",
+     "o": [
+      "b – a – d – c",
+      "a – b – d – c",
+      "b – d – a – c",
+      "b – a – c – d",
+      "d – b – a – c"
+     ],
+     "a": 0,
+     "e": "Un'e-mail informale ha questa struttura: saluto (b), motivo (a, l'invito), dettagli (d, quando e dove), richiesta finale e firma (c). I dettagli devono seguire l'invito, altrimenti «È sabato» non ha riferimento; la firma va in fondo. Questo schema è utile per tutte le lettere dei livelli A2–B1.",
+     "l": 1
+    },
+    {
+     "q": "Un amico ti invita a cena sabato, ma tu non puoi. Quale risposta rifiuta in modo cortese?",
+     "o": [
+      "No.",
+      "Non vengo perché non mi va.",
+      "Grazie mille per l'invito! Purtroppo sabato sono fuori città, ma spero di vederti presto.",
+      "Sabato? Mah, vediamo, non so…",
+      "Grazie, vengo sicuramente!"
+     ],
+     "a": 2,
+     "e": "Un rifiuto cortese contiene ringraziamento, rifiuto attenuato con il motivo («Purtroppo… sono fuori città») e un'apertura per il futuro. «No» e «non mi va» sono bruschi; la risposta incerta non rifiuta davvero; l'ultima accetta. Nelle prove di produzione si valuta anche la gestione delle funzioni comunicative: invitare, accettare, rifiutare.",
+     "l": 1
+    },
+    {
+     "q": "Scrivi una lettera di reclamo a un negozio online. Quale frase iniziale è più adatta?",
+     "o": [
+      "Ciao, ho un problema con voi!",
+      "Scrivo perché sono arrabbiatissimo con voi.",
+      "Vorrei sapere come stai.",
+      "Mi chiamo Pedro e mi piace molto l'Italia.",
+      "Le scrivo per segnalare un problema relativo all'ordine n. 4521, ricevuto il 3 maggio."
+     ],
+     "a": 4,
+     "e": "Un reclamo formale si apre dichiarando lo scopo con riferimenti precisi (numero d'ordine, data): «Le scrivo per segnalare…». «Ciao» e l'espressione emotiva sono fuori registro; «come stai» è informale e fuori tema; la presentazione personale non serve allo scopo. Precisione e tono controllato rendono il reclamo efficace.",
+     "l": 2
+    },
+    {
+     "q": "Stai scrivendo un paragrafo sui vantaggi dei mezzi pubblici. Quale frase è la migliore apertura del paragrafo?",
+     "o": [
+      "Ieri l'autobus era in ritardo.",
+      "Usare i mezzi pubblici presenta vantaggi sia economici sia ambientali.",
+      "Io ho una bicicletta rossa.",
+      "I mezzi pubblici esistono in tutte le città.",
+      "Non so se i mezzi pubblici sono utili."
+     ],
+     "a": 1,
+     "e": "La frase d'apertura (frase tematica) annuncia l'idea che il paragrafo svilupperà: qui i vantaggi, divisi in economici e ambientali, cioè una traccia per due argomenti. Un episodio personale o un'informazione ovvia non orientano il lettore; la frase dubbiosa contraddice lo scopo del paragrafo.",
+     "l": 2
+    },
+    {
+     "q": "Completa: «Il telelavoro riduce i tempi di spostamento; ___, può aumentare il senso di isolamento.»",
+     "o": [
+      "inoltre",
+      "quindi",
+      "per esempio",
+      "cioè",
+      "d'altra parte"
+     ],
+     "a": 4,
+     "e": "La seconda frase presenta uno svantaggio che si oppone al vantaggio della prima: serve un connettivo di contrasto, «d'altra parte» (o «tuttavia»). «Inoltre» aggiungerebbe un altro vantaggio, «quindi» una conseguenza, «per esempio» un caso concreto, «cioè» una spiegazione: tutti renderebbero il ragionamento incoerente.",
+     "l": 2
+    },
+    {
+     "q": "Traccia (B1): «Scrivi a un amico per raccontare un viaggio: dove sei andato, con chi e che cosa ti è piaciuto di più.» Quale scaletta copre tutti i punti?",
+     "o": [
+      "Destinazione (Sicilia) → clima → cibo → saluti",
+      "Compagni di viaggio → prezzo del biglietto → saluti",
+      "Momento preferito → progetti per l'anno prossimo → saluti",
+      "Destinazione (Sicilia) → compagni di viaggio (mia sorella) → momento preferito (l'Etna) → saluti",
+      "Descrizione della mia città → saluti"
+     ],
+     "a": 3,
+     "e": "La traccia ha tre punti obbligatori: dove, con chi, che cosa è piaciuto di più. Solo la prima scaletta li contiene tutti, nell'ordine e con i saluti finali. Le altre ne dimenticano almeno uno o aggiungono temi non richiesti. Prima di scrivere, conviene numerare i punti della traccia e controllarli alla fine.",
+     "l": 2
+    },
+    {
+     "q": "All'orale l'esaminatore chiede: «Secondo Lei, è meglio vivere in città o in campagna?» Quale risposta è più adeguata?",
+     "o": [
+      "Città.",
+      "Non lo so, non ci ho mai pensato.",
+      "Secondo me dipende dall'età: per uno studente la città offre più opportunità, mentre per una famiglia con bambini la campagna può essere più tranquilla.",
+      "Vivo in città e basta.",
+      "La campagna è bella perché sì."
+     ],
+     "a": 2,
+     "e": "La risposta migliore esprime un'opinione («Secondo me»), la motiva e la articola con un confronto («mentre»). Le risposte di una parola, il rifiuto di rispondere e la motivazione vuota («perché sì») non mostrano competenza argomentativa. All'orale B1–B2 si valuta la capacità di sviluppare il discorso, non solo la correttezza.",
+     "l": 2
+    },
+    {
+     "q": "Quale frase NON è adatta a un'e-mail indirizzata a un professore universitario?",
+     "o": [
+      "Gentile Professoressa Bianchi,",
+      "Ciao prof, mi mandi gli appunti?",
+      "Le scrivo per chiederLe un chiarimento sulla lezione di martedì.",
+      "La ringrazio per la disponibilità.",
+      "Cordiali saluti, Ana López"
+     ],
+     "a": 1,
+     "e": "«Ciao prof» e il tu («mi mandi») sono troppo confidenziali per un docente. Le altre formule sono corrette nel registro formale: apertura con «Gentile» e titolo, scopo introdotto da «Le scrivo per», ringraziamento con il Lei, chiusura «Cordiali saluti». Il pronome Lei può essere scritto con la maiuscola come segno di rispetto.",
+     "l": 2
+    },
+    {
+     "q": "Leggi: «Il mercato coperto del quartiere, chiuso da dieci anni, riaprirà a settembre dopo un restauro durato due anni. Al piano terra torneranno i banchi di frutta, pesce e formaggi; al primo piano ci saranno una scuola di cucina e uno spazio per eventi.» Qual è il riassunto migliore?",
+     "o": [
+      "Il mercato chiuderà a settembre per un restauro di due anni.",
+      "Al primo piano del mercato ci saranno banchi di pesce e formaggi.",
+      "Dopo un lungo restauro, a settembre riapre il mercato del quartiere, con banchi alimentari e nuovi spazi per corsi ed eventi.",
+      "Il quartiere avrà una nuova scuola di cucina.",
+      "Secondo me è bello che il mercato riapra, perché amo cucinare."
+     ],
+     "a": 2,
+     "e": "Un buon riassunto conserva le informazioni essenziali (riapertura, restauro, nuove funzioni) con parole proprie. La seconda opzione rovescia i fatti; la terza sposta i banchi al piano sbagliato; la quarta riprende un solo dettaglio; la quinta aggiunge un commento personale, che nel riassunto non va inserito.",
+     "l": 2
+    },
+    {
+     "q": "Devi confrontare due foto: in una la famiglia cena guardando la televisione, nell'altra la famiglia cena conversando. Quale frase introduce meglio il confronto?",
+     "o": [
+      "Mentre nella prima foto tutti guardano la televisione, nella seconda i familiari parlano tra loro.",
+      "Nella prima foto c'è una televisione.",
+      "Le due foto sono uguali.",
+      "Io a cena non guardo mai la televisione.",
+      "Nella seconda foto ci sono delle persone."
+     ],
+     "a": 0,
+     "e": "«Mentre… nella seconda…» mette in relazione le due immagini sull'aspetto che le distingue, come chiede un compito di confronto. Le frasi che descrivono una sola foto o un dettaglio generico non confrontano; «sono uguali» è falso; l'esperienza personale può arrivare dopo, ma non sostituisce il confronto.",
+     "l": 2
+    },
+    {
+     "q": "Un grafico mostra che i lettori di libri digitali sono passati dal 10% nel 2015 al 25% nel 2025. Quale frase lo descrive correttamente?",
+     "o": [
+      "In dieci anni la quota è triplicata.",
+      "In dieci anni la quota è diminuita del 15%.",
+      "In dieci anni la quota si è dimezzata.",
+      "In dieci anni la quota è rimasta stabile.",
+      "In dieci anni la quota di lettori di libri digitali è più che raddoppiata, passando dal 10% al 25%."
+     ],
+     "a": 4,
+     "e": "Da 10 a 25 la quota cresce di 2,5 volte: «più che raddoppiata» è corretto (il doppio sarebbe 20, il triplo 30). Triplicata esagera; diminuita, dimezzata e stabile contraddicono la crescita. Descrivere grafici (verbi come aumentare, raddoppiare, calare, rimanere stabile) è un compito dell'orale CELI ai livelli alti.",
+     "l": 2
+    },
+    {
+     "q": "Quale versione della frase è corretta?",
+     "o": [
+      "Ti ringrazio per mi avere ospitato.",
+      "Ti ringrazio di ospitarmi ieri.",
+      "Ti ringrazio per ospitato me.",
+      "Ti ringrazio che mi hai ospitare.",
+      "Ti ringrazio per avermi ospitato."
+     ],
+     "a": 4,
+     "e": "Dopo «ringraziare per» si usa l'infinito passato per un'azione già avvenuta, con il pronome attaccato all'ausiliare: «per avermi ospitato». Gli errori delle altre versioni: pronome prima dell'infinito, infinito presente con «ieri», participio senza ausiliare, «che» + infinito. È una formula utilissima per lettere di ringraziamento.",
+     "l": 2
+    },
+    {
+     "q": "Simulazione orale: sei un cliente in albergo e la tua camera è rumorosa. Che cosa dici alla reception?",
+     "o": [
+      "Questa camera fa schifo!",
+      "Voglio un'altra camera subito.",
+      "Mi scusi, la mia camera dà sulla strada ed è molto rumorosa: sarebbe possibile cambiarla con una più tranquilla?",
+      "Buonasera, che bel tempo oggi!",
+      "La camera è rumorosa. Arrivederci."
+     ],
+     "a": 2,
+     "e": "Nell'interazione si valuta l'efficacia comunicativa: spiegare il problema e fare una richiesta chiara con tono cortese («Mi scusi», condizionale «sarebbe possibile»). Le risposte aggressive o imperative sono inadatte; il commento sul tempo è fuori tema; la quarta segnala il problema ma non chiede nulla.",
+     "l": 2
+    },
+    {
+     "q": "Traccia (C1): «Scrivi una lettera al direttore di un giornale sulla chiusura delle biblioteche di quartiere.» Quale frase esprime meglio la tesi?",
+     "o": [
+      "Le biblioteche sono posti dove ci sono libri.",
+      "Ciao direttore, ti scrivo per le biblioteche.",
+      "Non ho un'opinione precisa sulle biblioteche.",
+      "Anche i musei a volte chiudono il lunedì.",
+      "Ritengo che la chiusura delle biblioteche di quartiere sia una scelta miope, perché priva i cittadini, specie i giovani e gli anziani, di un presidio culturale e sociale insostituibile."
+     ],
+     "a": 4,
+     "e": "Una buona tesi prende posizione («Ritengo che» + congiuntivo), la motiva e anticipa gli argomenti (pubblico coinvolto, funzione culturale e sociale). Le altre opzioni sono ovvie, fuori registro (tu al direttore), prive di posizione o fuori tema. Il lessico preciso («miope», «presidio») è un punto di forza ai livelli C1–C2.",
+     "l": 3
+    },
+    {
+     "q": "Per organizzare un testo argomentativo in quattro paragrafi, quale sequenza di connettivi è più coerente?",
+     "o": [
+      "In primo luogo… In secondo luogo… D'altra parte… In conclusione…",
+      "In conclusione… In primo luogo… Inoltre… Infine…",
+      "Infine… In secondo luogo… In primo luogo… Quindi…",
+      "Per esempio… Per esempio… Per esempio… Ciao…",
+      "Inoltre… In conclusione… In primo luogo… D'altra parte…"
+     ],
+     "a": 0,
+     "e": "La sequenza corretta presenta due argomenti in ordine («In primo luogo», «In secondo luogo»), introduce un'obiezione o un punto di vista diverso («D'altra parte») e chiude con «In conclusione». Le altre mettono la conclusione all'inizio, invertono l'ordine o ripetono lo stesso connettivo. Gli organizzatori testuali guidano il lettore.",
+     "l": 3
+    },
+    {
+     "q": "Quale formulazione rende in registro formale la richiesta «Fatemi sapere al più presto»?",
+     "o": [
+      "Ditemelo subito, eh!",
+      "Fatemi sapere quando vi pare.",
+      "Rispondete, che è urgente!",
+      "Vi saremmo grati se voleste darci riscontro con cortese sollecitudine.",
+      "Se avete tempo, magari scrivete."
+     ],
+     "a": 3,
+     "e": "La versione formale usa il condizionale di cortesia («saremmo grati»), il congiuntivo («se voleste») e il lessico burocratico («dare riscontro», «con cortese sollecitudine»), mantenendo l'idea di urgenza. Le altre sono colloquiali o cambiano il senso: «quando vi pare» e «se avete tempo» eliminano l'urgenza.",
+     "l": 3
+    },
+    {
+     "q": "Trasforma in stile nominale: «Poiché i prezzi sono aumentati, le vendite sono calate.»",
+     "o": [
+      "I prezzi aumentano e le vendite calano.",
+      "Le vendite, poiché calano, aumentano i prezzi.",
+      "Aumentando le vendite, calano i prezzi.",
+      "Il calo dei prezzi ha provocato l'aumento delle vendite.",
+      "L'aumento dei prezzi ha provocato un calo delle vendite."
+     ],
+     "a": 4,
+     "e": "Lo stile nominale trasforma i verbi in nomi (aumentare → aumento, calare → calo) e lega i concetti con un verbo causale («ha provocato»). È tipico dei testi saggistici e giornalistici di livello C1. Le altre versioni restano verbali, invertono il rapporto causale o rovesciano i fatti (calo dei prezzi, aumento delle vendite).",
+     "l": 3
+    },
+    {
+     "q": "Nel riassunto di un testo (compito presente ai livelli alti del CELI), qual è la procedura corretta?",
+     "o": [
+      "Copiare le frasi più importanti del testo originale",
+      "Riformulare con parole proprie, mantenere le informazioni essenziali e omettere esempi e dettagli secondari",
+      "Aggiungere la propria opinione sull'argomento",
+      "Riportare tutti gli esempi per non perdere informazioni",
+      "Raccontare il testo in prima persona come se fosse proprio"
+     ],
+     "a": 1,
+     "e": "Il riassunto valuta la capacità di selezionare e riformulare: idee principali, parole proprie, niente esempi accessori né giudizi personali, rispetto del limite di parole. Copiare frasi intere riduce il punteggio; l'opinione personale non è richiesta; riportare tutti gli esempi allunga il testo senza sintetizzare; la prima persona falsa il punto di vista.",
+     "l": 3
+    },
+    {
+     "q": "L'esaminatore dice: «Alcuni sostengono che l'intelligenza artificiale renderà inutile studiare le lingue. Lei che ne pensa?» Quale risposta è più efficace a livello C1?",
+     "o": [
+      "Sì, è vero.",
+      "No, non sono d'accordo.",
+      "Capisco l'argomento: i traduttori automatici sono sempre più precisi. Tuttavia imparare una lingua significa anche capire una cultura e costruire relazioni, cosa che nessuno strumento può fare al posto nostro.",
+      "L'intelligenza artificiale è un tema interessante.",
+      "Io studio l'italiano da due anni."
+     ],
+     "a": 2,
+     "e": "La risposta efficace riconosce la posizione opposta (concessione), la supera con un'obiezione introdotta da «Tuttavia» e motiva con argomenti precisi. Le risposte di una frase non argomentano; la frase generica non prende posizione; il dato personale non risponde. Al C1 si valuta proprio la capacità di argomentare in modo articolato.",
+     "l": 3
+    },
+    {
+     "q": "Paragrafo: «Il sonno è fondamentale per la memoria. Durante la notte il cervello consolida le informazioni apprese nel giorno. ___ Per questo, chi studia fino all'alba prima di un esame rischia di ricordare meno.» Quale frase, inserita nello spazio, rovinerebbe la coerenza?",
+     "o": [
+      "Diversi esperimenti lo confermano: chi dorme dopo aver studiato ricorda di più.",
+      "Il caffè italiano è famoso in tutto il mondo.",
+      "Una notte insonne, invece, ostacola questo processo.",
+      "Questo processo avviene soprattutto nelle fasi di sonno profondo.",
+      "In altre parole, dormire è parte integrante dello studio."
+     ],
+     "a": 1,
+     "e": "Il paragrafo parla del legame fra sonno e memoria; la frase sul caffè introduce un tema estraneo e spezza il ragionamento che porta a «Per questo». Le altre frasi sono coerenti: portano prove, aggiungono un contrasto pertinente, precisano il processo o riformulano. In revisione chiediti se ogni frase serve alla tesi del paragrafo.",
+     "l": 3
+    },
+    {
+     "q": "In una riunione vuoi esprimere disaccordo in modo diplomatico. Quale formulazione scegli?",
+     "o": [
+      "Capisco la Sua posizione, ma mi permetta di avanzare qualche dubbio sulla sostenibilità dei costi.",
+      "Lei sbaglia completamente.",
+      "Questa proposta è ridicola.",
+      "Non mi interessa quello che dice.",
+      "Va bene, fate come volete."
+     ],
+     "a": 0,
+     "e": "La formulazione diplomatica riconosce l'altro («Capisco la Sua posizione»), attenua il disaccordo («mi permetta», «qualche dubbio») e indica il punto preciso (i costi). Le altre sono aggressive o rinunciano a discutere. Ai livelli C1–C2 si valuta la capacità di modulare il registro e le strategie di cortesia.",
+     "l": 3
+    },
+    {
+     "q": "Quale revisione migliora lo stile della frase «Il Comune ha fatto un progetto per fare più verde in città»?",
+     "o": [
+      "Il Comune ha fatto un progetto per fare il verde più verde.",
+      "Il Comune fa progetti e fa verde.",
+      "Il Comune ha fatto fare un progetto da fare.",
+      "Il Comune ha elaborato un progetto per incrementare le aree verdi in città.",
+      "Il Comune ha un progetto di fare verde."
+     ],
+     "a": 3,
+     "e": "La versione migliore sostituisce il verbo generico «fare» con verbi precisi («elaborare» un progetto, «incrementare» le aree verdi) e trasforma «più verde» in un sintagma nominale chiaro. Le altre ripetono «fare» o creano frasi poco chiare. La varietà e la precisione lessicale sono criteri centrali della produzione scritta.",
+     "l": 3
+    },
+    {
+     "q": "In quale frase il connettivo è usato correttamente?",
+     "o": [
+      "La città soffre di gentrificazione, vale a dire della sostituzione progressiva dei residenti con abitanti a reddito più alto.",
+      "Piove forte, pertanto esco senza ombrello.",
+      "Benché sia stanco, quindi vado a dormire.",
+      "Studia molto, invece supera l'esame.",
+      "Non solo è caro, ma tuttavia è anche brutto."
+     ],
+     "a": 0,
+     "e": "«Vale a dire» introduce una spiegazione del termine precedente: uso corretto. Negli altri casi il connettivo contraddice la logica: «pertanto» lega pioggia e uscire senza ombrello; «benché» e «quindi» si escludono; «invece» oppone due fatti coerenti; «non solo… ma anche» non tollera «tuttavia». La coesione dipende dalla scelta precisa dei connettivi.",
+     "l": 3
+    },
+    {
+     "q": "Traccia: «Scrivi al proprietario di casa: la caldaia è guasta; chiedi un intervento e proponi degli orari in cui sei disponibile.» Quale testo risponde meglio al compito?",
+     "o": [
+      "Gentile signor Ferri, Le scrivo per informarLa che da lunedì la caldaia non funziona. Le chiedo di far intervenire un tecnico al più presto; sono a casa ogni giorno dalle 15 alle 19. Cordiali saluti.",
+      "Ciao! La caldaia è rotta. Ciao.",
+      "Gentile signor Ferri, La ringrazio per l'appartamento, che è molto luminoso. Cordiali saluti.",
+      "Gentile signor Ferri, la caldaia è guasta. Cordiali saluti.",
+      "Gentile signor Ferri, sono a casa dalle 15 alle 19. Cordiali saluti."
+     ],
+     "a": 0,
+     "e": "Il primo testo svolge tutti e tre i punti (problema, richiesta d'intervento, disponibilità oraria) con registro formale coerente. Gli altri mancano di uno o più punti o sono fuori registro: il secondo è informale e non chiede nulla, il terzo è fuori tema, il quarto e il quinto sono incompleti. L'adeguatezza al compito viene prima di tutto.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}
