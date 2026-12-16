@@ -99,7 +99,7 @@ class KollukSplashScene extends StatelessWidget {
       });
 }
 
-/// Bütün sahne: zemin, belge çerçevesi, gülbezek, simge (çizim → varak → kabartma).
+/// Bütün sahne: zemin, belge çerçevesi, Selçuklu yıldız deseni, simge (çizim → varak → kabartma).
 class _Sahne extends CustomPainter {
   final double t;
   final bool night;
@@ -118,6 +118,26 @@ class _Sahne extends CustomPainter {
       out.addPath(m.extractPath(0, m.length * oran.clamp(0.0, 1.0)), Offset.zero);
     }
     return out;
+  }
+
+  /// Sekiz (ya da [uc]) köşeli Selçuklu yıldızı: dış yarıçap [R], iç oran [ic].
+  static Path _yildiz(Offset c, double R, double ic, double don, {int uc = 8, bool kare = false}) {
+    final p = Path();
+    if (kare) {
+      for (var i = 0; i < uc; i++) {
+        final aci = -math.pi / 2 + don + i * 2 * math.pi / uc;
+        final pt = c + Offset(math.cos(aci), math.sin(aci)) * R;
+        i == 0 ? p.moveTo(pt.dx, pt.dy) : p.lineTo(pt.dx, pt.dy);
+      }
+      return p..close();
+    }
+    for (var i = 0; i < uc * 2; i++) {
+      final r = i.isEven ? R : R * ic;
+      final aci = -math.pi / 2 + don + i * math.pi / uc;
+      final pt = c + Offset(math.cos(aci), math.sin(aci)) * r;
+      i == 0 ? p.moveTo(pt.dx, pt.dy) : p.lineTo(pt.dx, pt.dy);
+    }
+    return p..close();
   }
 
   @override
@@ -180,29 +200,76 @@ class _Sahne extends CustomPainter {
       }
     }
 
-    // 3) Gülbezek (guilloche): dönerek çizilir, vuruşta aydınlanır.
-    final gul = _seg(0.02, _n(3) + .02, Curves.easeInOutSine);
+    // 3) Selçuklu motifi (milli tasarım; resmî amblem kullanılmaz).
+    // 3a) Zemin deseni: sekiz köşeli Selçuklu yıldızları ve aralarındaki
+    // geçmeler, merkezden dışa doğru dalga gibi belirir.
+    final yayil = _seg(0.0, _n(3) + .05, Curves.easeOutCubic);
     final parla = t < hit ? 0.0 : (1 - _seg(hit, hit + .22, Curves.easeOut));
-    final don = t * .9;
-    for (var j = 0; j < 4; j++) {
-      final R = ikon * (1.02 + j * .17);
-      final k = 18 + j * 6;
-      final a = .045 + j * .01;
-      final yol = Path();
-      const adim = 720;
-      for (var i = 0; i <= adim; i++) {
-        final th = i / adim * 2 * math.pi;
-        final rr = R * (1 + a * math.sin(k * th + don * (j.isEven ? 1 : -1)) + .02 * math.sin(3 * th - don));
-        final pt = merkez + Offset(math.cos(th - math.pi / 2), math.sin(th - math.pi / 2)) * rr;
-        i == 0 ? yol.moveTo(pt.dx, pt.dy) : yol.lineTo(pt.dx, pt.dy);
+    final hucre = size.shortestSide / (size.width > size.height ? 6.5 : 4.2);
+    final enUzak = (size.width + size.height) * .62;
+    final desen = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = .8;
+    final sutun = (size.width / hucre).ceil() + 1, satir = (size.height / hucre).ceil() + 1;
+    final ox = merkez.dx - (merkez.dx / hucre).ceil() * hucre, oy = merkez.dy - (merkez.dy / hucre).ceil() * hucre;
+    for (var a = 0; a <= sutun; a++) {
+      for (var b = 0; b <= satir; b++) {
+        final c0 = Offset(ox + a * hucre, oy + b * hucre);
+        final d = (c0 - merkez).distance;
+        // Dalga: önde parlak bir halka, arkasında kalıcı soluk desen.
+        final on = yayil * enUzak;
+        final k = ((on - d) / (hucre * 1.4)).clamp(0.0, 1.0);
+        if (k <= 0) continue;
+        final dalga = math.exp(-math.pow((on - d) / (hucre * .9), 2).toDouble()) * (1 - yayil * .6);
+        final al = ((night ? .15 : .17) * k + (night ? .22 : .2) * dalga) * (1 + 1.4 * parla) * (d < ikon * 1.5 ? .3 : 1);
+        desen.color = cizgi.withValues(alpha: al.clamp(0.0, 1.0));
+        canvas.drawPath(_yildiz(c0, hucre * .34, .62, 0), desen);
+        // Geçmeler: yıldız uçlarını komşu yıldızlara bağlar (haç ve çapraz bağ).
+        final R = hucre * .34;
+        for (final aci in [0.0, math.pi / 2, math.pi / 4, 3 * math.pi / 4]) {
+          final dik = aci == 0.0 || aci == math.pi / 2;
+          final uzak = dik ? hucre : hucre * math.sqrt2;
+          final u = Offset(math.cos(aci), math.sin(aci));
+          canvas.drawLine(c0 + u * R, c0 + u * (uzak - R), desen);
+        }
       }
+    }
+
+    // 3b) Simgenin çevresinde büyük Selçuklu yıldızı: iç içe iki sekiz köşeli
+    // yıldız ve on altı köşeli dış yıldız, altın kalemle çizilir.
+    final gul = _seg(0.02, _n(3) + .02, Curves.easeInOutSine);
+    final don = (1 - _seg(0, hit, Curves.easeOutCubic)) * math.pi / 8;
+    final rozet = [
+      // İç içe geçmiş iki kare (Selçuklu sekiz köşeli yıldızı) ve çevresi.
+      (_yildiz(merkez, ikon * 1.04, 0, don, uc: 4, kare: true), .9),
+      (_yildiz(merkez, ikon * 1.04, 0, don + math.pi / 4, uc: 4, kare: true), .9),
+      (_yildiz(merkez, ikon * 1.12, .765, don), .45),
+      (_yildiz(merkez, ikon * 1.32, .80, -don + math.pi / 8, uc: 16), .55),
+      (Path()..addOval(Rect.fromCircle(center: merkez, radius: ikon * 1.38)), .3),
+      (Path()..addOval(Rect.fromCircle(center: merkez, radius: ikon * 1.43)), .2),
+    ];
+    for (final (yol, a) in rozet) {
       canvas.drawPath(
         _kes(yol, gul),
         Paint()
           ..style = PaintingStyle.stroke
-          ..strokeWidth = .8
-          ..color = cizgi.withValues(alpha: ((night ? .26 : .34) - j * .04) * (1 + 1.6 * parla)),
+          ..strokeWidth = 1.1
+          ..color = cizgi.withValues(alpha: ((night ? .38 : .46) * a * (1 + 1.5 * parla)).clamp(0.0, 1.0)),
       );
+    }
+    // Köşelerde küçük Selçuklu yıldızları (belge çerçevesiyle birlikte).
+    final kose = _seg(_n(1), _n(2) + .05);
+    if (kose > 0) {
+      final pay = size.shortestSide * .045 + size.shortestSide * .045;
+      for (final c0 in [Offset(pay, pay), Offset(size.width - pay, pay), Offset(pay, size.height - pay), Offset(size.width - pay, size.height - pay)]) {
+        canvas.drawPath(
+          _kes(_yildiz(c0, size.shortestSide * .028, .62, 0), kose),
+          Paint()
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = 1
+            ..color = cizgi.withValues(alpha: night ? .55 : .6),
+        );
+      }
     }
 
     // 4) Simge.
