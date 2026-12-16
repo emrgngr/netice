@@ -46,6 +46,7 @@ import 'quiz_screen.dart';
 import 'report.dart';
 import 'scope.dart';
 import 'score_screen.dart';
+import 'kolluk_duyuru_screen.dart';
 import 'kolluk_rehber_screen.dart';
 import 'kolluk_logo.dart';
 import 'netice_kolluk_screen.dart';
@@ -129,6 +130,10 @@ List<MenuGroup> appMenu(BuildContext context) {
           (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.soru), keywords: 'soru test deneme prova'),
       MenuEntry(Icons.translate_rounded, tr('Kolluk sözlüğü'), tr('Kavramlar, tanım ve dayanak maddesi'),
           (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.sozluk), keywords: 'terim kavram tanım suçüstü şüpheli'),
+      MenuEntry(Icons.campaign_outlined, tr('Resmî duyurular ve ilanlar'), tr('EGM, Polis Akademisi, Jandarma, JSGA, Sahil Güvenlik, MSB, ÖSYM'),
+          (c) => KollukDuyuruScreen.open(c), keywords: 'duyuru haber ilan alım temin başvuru sonuç egm polis akademisi jandarma jsga msb msü ösym sahil güvenlik'),
+      MenuEntry(Icons.rule_rounded, tr('Kolluk sınav şartları'), tr('Yaş, öğrenim, sağlık; resmî metinden, madde dayanaklı'),
+          (c) => KollukDuyuruScreen.open(c, sekme: 1), keywords: 'şart başvuru şartı yaş sınırı öğrenim kpss harp okulu bekçi polis amirleri'),
       MenuEntry(Icons.local_police_outlined, tr('Kolluk rehberi'), tr('Görevine göre mevzuat, saha kartları, süreler, resmî metin'), _to(const KollukRehberiScreen()),
           keywords: 'kolluk polis jandarma bekçi sahil güvenlik özel güvenlik gümrük infaz mevzuat kanun yönetmelik gözaltı arama ifade saha rehber'),
       MenuEntry(Icons.shield_outlined, tr('Güvenlik merkezi'), tr('Polis, jandarma, sahil güvenlik ve TSK sınavları'), _to(const SecurityScreen()),
