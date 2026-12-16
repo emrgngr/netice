@@ -288,7 +288,15 @@ class InterviewQuestion {
   const InterviewQuestion(this.id, this.group, this.text);
 }
 
-const interviewGroups = ['kendini', 'motivasyon', 'etik', 'ekip', 'stres'];
+const interviewGroups = [
+  'kendini',
+  'motivasyon',
+  'etik',
+  'ekip',
+  'stres',
+  'kurum',
+  'olay',
+];
 
 const interviewQuestions = [
   // Kendini tanıtma
@@ -336,6 +344,28 @@ const interviewQuestions = [
   InterviewQuestion('s6', 'stres', 'Ailenizden uzakta, zor koşullarda görev yapmaya nasıl hazırlanırsınız?'),
   InterviewQuestion('s7', 'stres', 'Başarısız olduğunuz bir durumdan ne öğrendiniz?'),
   InterviewQuestion('s8', 'stres', 'Şu an bu mülakatta heyecanınızı nasıl yönetiyorsunuz?'),
+  // Kurum ve mevzuat bilgisi (kolluk)
+  InterviewQuestion('u1', 'kurum', 'Başvurduğunuz kurumun görev ve yetki alanını kısaca anlatır mısınız?'),
+  InterviewQuestion('u2', 'kurum', 'Polis ile jandarmanın görev bölgesi nasıl ayrılır?'),
+  InterviewQuestion('u3', 'kurum', 'Önleme araması ile adli arama arasındaki farkı nasıl açıklarsınız?'),
+  InterviewQuestion('u4', 'kurum', 'Yakalanan bir kişiye hangi hakları hatırlatılmalıdır?'),
+  InterviewQuestion('u5', 'kurum', 'Zor kullanma yetkisinin sınırlarını belirleyen ilkeler nelerdir?'),
+  InterviewQuestion('u6', 'kurum', 'Kolluk personeli için hangi davranışlar disiplin suçu oluşturabilir? Örnek verin.'),
+  InterviewQuestion('u7', 'kurum', 'Kolluk görevlisinin sosyal medya kullanırken nelere dikkat etmesi gerekir?'),
+  InterviewQuestion('u8', 'kurum', 'Kişisel verilerin korunması kolluk işlerinde neden önemlidir?'),
+  InterviewQuestion('u9', 'kurum', 'Kurumunuzun son yıllarda öne çıkan bir çalışmasını anlatır mısınız?'),
+  InterviewQuestion('u10', 'kurum', 'Hiyerarşi ve emir-komuta zinciri sizin için ne anlam ifade ediyor?'),
+  // Olay ve durum soruları (kolluk)
+  InterviewQuestion('o1', 'olay', 'Devriyede yakın bir akrabanızı trafik kuralını ihlal ederken görseniz ne yaparsınız?'),
+  InterviewQuestion('o2', 'olay', 'Amirinizin hukuka açıkça aykırı bir emir verdiğini düşünürseniz nasıl davranırsınız?'),
+  InterviewQuestion('o3', 'olay', 'Bir vatandaş size hediye ya da para teklif ederse ne yaparsınız?'),
+  InterviewQuestion('o4', 'olay', 'Bir ekip arkadaşınızın görevi kötüye kullandığını fark etseniz ne yaparsınız?'),
+  InterviewQuestion('o5', 'olay', 'Kalabalık bir kavgaya tek başınıza ilk ulaşan siz olsanız ilk adımlarınız neler olur?'),
+  InterviewQuestion('o6', 'olay', 'Aile içi şiddet ihbarına gittiğinizde mağdur şikâyetçi olmadığını söylerse ne yaparsınız?'),
+  InterviewQuestion('o7', 'olay', 'Kayıp bir çocuk ihbarı aldığınızda ilk dakikalarda neler yaparsınız?'),
+  InterviewQuestion('o8', 'olay', 'Size hakaret eden ve kameraya kayıt alan bir kişiye nasıl yaklaşırsınız?'),
+  InterviewQuestion('o9', 'olay', 'Trafik kazasında yaralı varsa olay yerinde öncelik sıranız nedir?'),
+  InterviewQuestion('o10', 'olay', 'Dil bilmeyen yabancı bir kişi yardım istediğinde nasıl iletişim kurarsınız?'),
 ];
 
 InterviewQuestion? interviewQuestion(String id) {
