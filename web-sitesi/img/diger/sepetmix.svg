@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="SepetMix">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF9A3C"/><stop offset="1" stop-color="#E5482B"/></linearGradient></defs>
+  <rect width="96" height="96" rx="24" fill="url(#g)"/>
+  <!-- sepet -->
+  <path d="M34 42l10-16M62 42L52 26" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M18 42h60l-6.5 28a5 5 0 0 1-4.9 4H29.4a5 5 0 0 1-4.9-4z" fill="#fff"/>
+  <path d="M36 50v16M48 50v16M60 50v16" stroke="#E5482B" stroke-width="3.6" stroke-linecap="round"/>
+</svg>
