@@ -376,7 +376,7 @@ class KollukDuyurular extends ChangeNotifier {
     notifyListeners();
   }
 
-  @visibleForTesting
+  /// Kaynak yapılandırmasını ayrıştırır (uygulama, uzak liste ve önizleme kullanır).
   static ({List<DuyuruKaynak> kaynaklar, Map<String, Kurum> kurumlar, int surum}) yapilandirmaOku(Map j) {
     final k = [for (final x in (j['kaynaklar'] as List? ?? const [])) if (x is Map) DuyuruKaynak(Map<String, dynamic>.from(x))];
     final ku = <String, Kurum>{};

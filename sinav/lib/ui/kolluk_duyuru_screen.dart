@@ -310,7 +310,6 @@ class KollukDuyuruScreen extends StatelessWidget {
       Navigator.of(context).push(MaterialPageRoute(builder: (_) => KollukDuyuruScreen(sekme: sekme)));
 
   /// Önizleme ve testler için "Uygun muyum?" girişlerini doldurur.
-  @visibleForTesting
   static void debugUygunluk({required DateTime dogum, Ogrenim ogrenim = Ogrenim.lise, bool bekar = true, bool? askerlik, int? yil}) {
     _UygunlukState._dogum = dogum;
     _UygunlukState._ogrenim = ogrenim;
