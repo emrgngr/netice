@@ -77,7 +77,7 @@ class Content {
     Exam(id: 'tus', name: 'TUS', group: 'Sağlık', detail: 'Temel + Klinik Tıp Bilimleri', questionCount: 200, minutes: 300, usualMonth: 3, subjectIds: ['tip_temel', 'biyoloji']),
     Exam(id: 'dus', name: 'DUS', group: 'Sağlık', detail: 'Diş hekimliği uzmanlık', questionCount: 120, minutes: 150, usualMonth: 4, subjectIds: ['tip_temel', 'biyoloji']),
     Exam(id: 'kpss_oabt', name: 'MEB-AGS (Akademi Giriş Sınavı)', group: 'Öğretmenlik', detail: 'Eğitim bilimleri, mevzuat, sözel-sayısal, tarih-coğrafya', questionCount: 80, minutes: 150, usualMonth: 5, subjectIds: ['egitim_bilimleri', 'meb_mevzuat', 'turkce', 'matematik', 'tarih', 'cografya']),
-    Exam(id: 'kpss_a', name: 'KPSS A Grubu', group: 'Kamu', detail: 'Hukuk, iktisat, işletme...', questionCount: 80, minutes: 120, usualMonth: 7, subjectIds: ['hukuk', 'vatandaslik', 'turkce', 'matematik', 'tarih', 'cografya']),
+    Exam(id: 'kpss_a', name: 'KPSS A Grubu', group: 'Kamu', detail: 'Hukuk, iktisat, işletme...', questionCount: 80, minutes: 120, usualMonth: 7, subjectIds: ['hukuk', 'iktisat', 'vatandaslik', 'turkce', 'matematik', 'tarih', 'cografya']),
     Exam(id: 'hmgs', name: 'HMGS', group: 'Kamu', detail: 'Hâkimlik ve savcılık ön sınavı', questionCount: 120, minutes: 150, usualMonth: 4, subjectIds: ['hukuk', 'vatandaslik', 'turkce', 'matematik', 'tarih', 'cografya']),
     Exam(id: 'ekpss', name: 'EKPSS', group: 'Kamu', detail: 'Engelli kamu personeli seçme', questionCount: 120, minutes: 130, usualMonth: 4, subjectIds: _kpss),
 
@@ -228,6 +228,7 @@ class Content {
     // Bursluluk (İOKBS): öğrencinin okuduğu sınıfın programından 80 soru (Türkçe, Matematik, Fen, Sosyal 20'şer), 100 dk.
     Exam(id: 'iokbs_5', name: 'Bursluluk (İOKBS) 5. sınıf', group: 'Lise', detail: 'Türkçe, Matematik, Fen Bilimleri, Sosyal Bilgiler', questionCount: 80, minutes: 100, usualMonth: 4, subjectIds: ['turkce_5', 'matematik_5', 'fen_5', 'sosyal_5']),
     Exam(id: 'iokbs_6', name: 'Bursluluk (İOKBS) 6. sınıf', group: 'Lise', detail: 'Türkçe, Matematik, Fen Bilimleri, Sosyal Bilgiler', questionCount: 80, minutes: 100, usualMonth: 4, subjectIds: ['turkce_6', 'matematik_6', 'fen_6', 'sosyal_6']),
+    Exam(id: 'iokbs_7', name: 'Bursluluk (İOKBS) 7. sınıf', group: 'Lise', detail: 'Türkçe, Matematik, Fen Bilimleri, Sosyal Bilgiler', questionCount: 80, minutes: 100, usualMonth: 4, subjectIds: ['turkce_7', 'matematik_7', 'fen_7', 'sosyal_7']),
     Exam(id: 'iokbs_8', name: 'Bursluluk (İOKBS) 8. sınıf', group: 'Lise', detail: 'Türkçe, Matematik, Fen, İnkılap Tarihi', questionCount: 80, minutes: 100, usualMonth: 4, subjectIds: ['lgs_turkce', 'lgs_matematik', 'fen', 'inkilap']),
   ];
 
