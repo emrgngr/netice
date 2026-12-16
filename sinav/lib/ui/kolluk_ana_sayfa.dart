@@ -71,6 +71,9 @@ class KollukAnaSayfa extends StatelessWidget {
       body: PageBody(max: 1100, children: [
         _Gorevim(rolId: rol.id, ad: p.nickname),
         const SizedBox(height: 14),
+        // Haber sitelerindeki manşet kaydırıcısı gibi: resmî duyurular ve sınav haberleri en üstte.
+        const KollukDuyuruSlider(),
+        const SizedBox(height: 14),
         const _HizliCevap(),
         SectionTitle(tr('Suç ve vaka rehberi')),
         TileGrid(phone: 2, wide: 4, minTile: 150, children: [
@@ -121,8 +124,6 @@ class KollukAnaSayfa extends StatelessWidget {
           SectionTitle(tr('Bugünün maddesi')),
           _MaddeKarti(hap: madde, konu: maddeKonu),
         ],
-        const SizedBox(height: 18),
-        const KollukDuyuruSlider(),
         SectionTitle(tr('Görevine göre çalışma yolu')),
         KollukRolKarti(rol: rol),
         SectionTitle(tr('Araçlar')),
