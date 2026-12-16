@@ -1,0 +1,2073 @@
+{
+ "id": "u_in_physics",
+ "name": "Physics (JEE / NEET)",
+ "color": "0xFF0B5563",
+ "topics": [
+  {
+   "id": "uin_phy_mechanics",
+   "title": "Mechanics: kinematics, laws of motion, work–energy, rotation and gravitation",
+   "minutes": 9,
+   "summary": [
+    [
+     "Kinematics",
+     "For uniform acceleration use v = u + at, s = ut + ½at², v² = u² + 2as. Slope of x–t is velocity, slope of v–t is acceleration, and area under v–t is displacement. For non-uniform motion differentiate x(t) or integrate a(t)."
+    ],
+    [
+     "Projectile and relative motion",
+     "Horizontal and vertical motions are independent. T = 2u sinθ/g, H = u² sin²θ/2g, R = u² sin2θ/g; range is maximum at 45° and equal for θ and 90° − θ. Relative velocity v_AB = v_A − v_B."
+    ],
+    [
+     "Laws of motion",
+     "Inertia (first law), F = dp/dt (second law) and action–reaction pairs on different bodies (third law). Draw a free-body diagram for each body; connected bodies share an acceleration. Apparent weight in a lift is m(g ± a)."
+    ],
+    [
+     "Friction and circular motion",
+     "Static friction adjusts up to μ_sN; kinetic friction is μ_kN. Centripetal force mv²/r is supplied by tension, friction, normal force or gravity. Banking without friction: tanθ = v²/rg."
+    ],
+    [
+     "Work, energy and power",
+     "W = F·s, or ∫F dx for a variable force. Work–energy theorem: W_net = ΔK. Spring energy ½kx². Power P = dW/dt = F·v. Elastic collisions conserve KE; perfectly inelastic collisions conserve only momentum."
+    ],
+    [
+     "Centre of mass and collisions",
+     "r_cm = Σm r/Σm. With no external force the centre of mass moves with constant velocity. Coefficient of restitution e = separation speed/approach speed; rebound height after a bounce = e²h."
+    ],
+    [
+     "Rotational motion",
+     "τ = r × F = Iα, L = Iω, rotational KE ½Iω². Parallel and perpendicular axis theorems. Rolling: v = ωR, a = g sinθ/(1 + k²/R²). L is conserved when net external torque is zero."
+    ],
+    [
+     "Gravitation",
+     "F = Gm₁m₂/r², g = GM/R². g at height h: GM/(R + h)²; at depth d: g(1 − d/R). Escape speed √(2GM/R) ≈ 11.2 km/s; orbital speed √(GM/r); Kepler: T² ∝ r³; satellite energy E = −GMm/2r."
+    ]
+   ],
+   "mustKnow": [
+    "Equations of motion v = u + at, s = ut + ½at², v² = u² + 2as hold only for constant acceleration.",
+    "Projectile: R = u² sin2θ/g, H = u² sin²θ/2g, T = 2u sinθ/g; R is maximum at 45°.",
+    "Static friction is self-adjusting; μ_sN is only its maximum value.",
+    "Apparent weight in a lift: m(g + a) going up with acceleration, m(g − a) accelerating down.",
+    "Work done by a centripetal force in uniform circular motion is zero.",
+    "Elastic 1-D collision with target at rest: v₂ = 2m₁u/(m₁ + m₂); equal masses exchange velocities.",
+    "Rolling: a = g sinθ/(1 + k²/R²); k²/R² = 1 (ring), 1/2 (disc), 2/5 (solid sphere), 2/3 (hollow sphere).",
+    "No external torque ⇒ L = Iω constant; KE = L²/2I changes when I changes.",
+    "g at height h = GM/(R + h)²; g at depth d = g(1 − d/R); g = 0 at the centre.",
+    "Escape speed = √2 × orbital speed near the surface (11.2 km/s vs 7.9 km/s); T² ∝ r³."
+   ],
+   "haps": [
+    {
+     "f": "Minimum speed at the lowest point of a vertical circle (string)?",
+     "b": "√(5gl); at the top the minimum is √(gl). For a rigid rod the bottom value is √(4gl).",
+     "hot": true
+    },
+    {
+     "f": "Rolling down an incline: who wins the race?",
+     "b": "Smallest k²/R² wins: solid sphere (2/5) > disc (1/2) > hollow sphere (2/3) > ring (1). Mass and radius do not matter.",
+     "hot": true
+    },
+    {
+     "f": "Projectile angle where range equals maximum height?",
+     "b": "tanθ = 4 (θ ≈ 76°), from R = 4H cotθ."
+    },
+    {
+     "f": "Kinetic energy lost in a perfectly inelastic collision with a body at rest?",
+     "b": "½ m₁m₂u²/(m₁ + m₂)."
+    },
+    {
+     "f": "Satellite energies in a circular orbit?",
+     "b": "K = GMm/2r, U = −GMm/r, E = −GMm/2r; so K = −E and U = 2E."
+    },
+    {
+     "f": "Banked road without friction: condition?",
+     "b": "tanθ = v²/(rg); with friction v_max² = rg(μ + tanθ)/(1 − μ tanθ)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "A car starts from rest and accelerates uniformly to 20 m/s in 5 s. How far does it travel in this time?",
+     "o": [
+      "100 m",
+      "25 m",
+      "50 m",
+      "40 m",
+      "80 m"
+     ],
+     "a": 2,
+     "e": "Acceleration a = (20 − 0)/5 = 4 m/s². Distance s = ut + ½at² = 0 + ½ × 4 × 25 = 50 m. A quicker check: s = average velocity × time = (0 + 20)/2 × 5 = 50 m. 100 m comes from using the final speed as if it were constant; 25 m and 40 m come from halving or mixing up the formula.",
+     "l": 1
+    },
+    {
+     "q": "What is the dimensional formula of the universal gravitational constant G?",
+     "o": [
+      "[M L³ T⁻²]",
+      "[M⁻¹ L³ T⁻²]",
+      "[M⁻¹ L² T⁻²]",
+      "[M⁻² L³ T⁻²]",
+      "[M⁻¹ L³ T⁻¹]"
+     ],
+     "a": 1,
+     "e": "From F = Gm₁m₂/r², G = Fr²/(m₁m₂). Force is [M L T⁻²], so G = [M L T⁻²][L²]/[M²] = [M⁻¹ L³ T⁻²]. The other options either forget to divide by two masses, drop one power of length, or keep only one power of time. Dimensional analysis questions of this kind are routine in JEE Main.",
+     "l": 1
+    },
+    {
+     "q": "A ball is projected with speed 20 m/s at 30° above the horizontal (g = 10 m/s²). What is the maximum height reached?",
+     "o": [
+      "10 m",
+      "15 m",
+      "2.5 m",
+      "20 m",
+      "5 m"
+     ],
+     "a": 4,
+     "e": "H = u² sin²θ / 2g = (400 × 0.25)/20 = 5 m. Only the vertical component u sinθ = 10 m/s matters for height: H = 10²/(2 × 10) = 5 m. 20 m would be the height for a vertical throw at 20 m/s; 10 m forgets the square on sinθ; 15 m uses cos²θ instead of sin²θ.",
+     "l": 1
+    },
+    {
+     "q": "For a projectile launched from level ground, at what angle of projection is the horizontal range equal to the maximum height?",
+     "o": [
+      "tan⁻¹(2)",
+      "45°",
+      "tan⁻¹(1/4)",
+      "tan⁻¹(4)",
+      "60°"
+     ],
+     "a": 3,
+     "e": "R = 2u² sinθ cosθ / g and H = u² sin²θ / 2g. Setting R = H: 2 sinθ cosθ = sin²θ / 2, so tanθ = 4, i.e. θ = tan⁻¹(4) ≈ 76°. In general R = 4H cotθ. At 45° the range is maximum and equals 4H, so 45° is a trap; tan⁻¹(1/4) is the inverted ratio.",
+     "l": 2
+    },
+    {
+     "q": "A passenger standing in a bus falls backward when the bus suddenly starts moving. This is best explained by",
+     "o": [
+      "inertia of motion",
+      "Newton's third law of motion",
+      "the law of conservation of energy",
+      "the centrifugal force acting on the passenger",
+      "inertia of rest"
+     ],
+     "a": 4,
+     "e": "The feet move forward with the bus because of friction, but the upper body tends to stay at rest due to inertia of rest, so the passenger falls backward. Inertia of motion explains falling forward when a moving bus stops suddenly. No action–reaction pair or energy argument is needed here, and centrifugal force appears only in rotating frames.",
+     "l": 1
+    },
+    {
+     "q": "Two blocks of masses 2 kg and 3 kg are kept in contact on a smooth horizontal floor. A horizontal force of 10 N is applied on the 2 kg block, pushing both. What is the contact force between the blocks?",
+     "o": [
+      "4 N",
+      "10 N",
+      "6 N",
+      "5 N",
+      "2 N"
+     ],
+     "a": 2,
+     "e": "Common acceleration a = F/(m₁ + m₂) = 10/5 = 2 m/s². The contact force is the only horizontal force on the 3 kg block, so N = 3 × 2 = 6 N. Check with the 2 kg block: 10 − N = 2 × 2 gives N = 6 N. 4 N is the net force on the 2 kg block; 10 N ignores the acceleration of the system.",
+     "l": 2
+    },
+    {
+     "q": "In an Atwood machine, masses of 3 kg and 5 kg hang over a light frictionless pulley (g = 10 m/s²). What is the tension in the string?",
+     "o": [
+      "30 N",
+      "50 N",
+      "40 N",
+      "25 N",
+      "37.5 N"
+     ],
+     "a": 4,
+     "e": "a = (m₂ − m₁)g/(m₁ + m₂) = 2 × 10/8 = 2.5 m/s². For the 3 kg mass: T − 30 = 3 × 2.5, so T = 37.5 N. The standard result T = 2m₁m₂g/(m₁ + m₂) = 2 × 15 × 10/8 = 37.5 N agrees. The tension must lie between the two weights (30 N and 50 N), which rules out 25 N at once.",
+     "l": 2
+    },
+    {
+     "q": "A 2 kg block rests on a rough incline of angle 30°. The coefficient of static friction is 0.7 (g = 10 m/s²). What is the frictional force acting on the block?",
+     "o": [
+      "10 N",
+      "12.1 N",
+      "20 N",
+      "17.3 N",
+      "zero"
+     ],
+     "a": 0,
+     "e": "First check whether the block slips: limiting friction μmg cos30° = 0.7 × 20 × 0.866 ≈ 12.1 N, while the component of gravity along the slope is mg sin30° = 10 N. Since 10 N < 12.1 N the block stays at rest, and static friction adjusts to exactly 10 N. Writing μN (12.1 N) is the classic NEET trap: μN is only the maximum value.",
+     "l": 3
+    },
+    {
+     "q": "A person of mass 60 kg stands on a weighing machine in a lift that accelerates upward at 2 m/s² (g = 10 m/s²). What does the machine read?",
+     "o": [
+      "600 N",
+      "480 N",
+      "120 N",
+      "840 N",
+      "720 N"
+     ],
+     "a": 4,
+     "e": "In the lift frame, N − mg = ma, so N = m(g + a) = 60 × 12 = 720 N. The machine reads the normal force, so the apparent weight increases when the lift accelerates upward (or decelerates while moving down). 480 N would be the reading for downward acceleration of 2 m/s²; 600 N is the true weight.",
+     "l": 1
+    },
+    {
+     "q": "A road of radius 100 m is to be banked so that vehicles at 20 m/s need no friction (g = 10 m/s²). What should tan θ be?",
+     "o": [
+      "0.4",
+      "0.2",
+      "0.8",
+      "2.5",
+      "0.04"
+     ],
+     "a": 0,
+     "e": "For a frictionless banked curve the horizontal component of the normal force supplies the centripetal force: tanθ = v²/(rg) = 400/(100 × 10) = 0.4. 2.5 is the reciprocal; 0.2 and 0.8 come from halving or doubling v² or from using v instead of v².",
+     "l": 2
+    },
+    {
+     "q": "A stone tied to a string moves in a horizontal circle with constant speed. The work done by the tension in one complete revolution is",
+     "o": [
+      "positive, because the tension does work to keep the stone moving",
+      "negative, because the tension points inward",
+      "zero, because the tension is always perpendicular to the velocity",
+      "equal to the kinetic energy of the stone",
+      "equal to 2πr times the tension"
+     ],
+     "a": 2,
+     "e": "Work W = F·s = Fs cosθ. In uniform circular motion the tension (centripetal force) is always perpendicular to the instantaneous displacement, so cosθ = 0 and the work is zero at every instant. That is also why the speed (and kinetic energy) remains constant. Multiplying force by the circumference ignores the angle between force and displacement.",
+     "l": 1
+    },
+    {
+     "q": "A spring of force constant 200 N/m is compressed by 0.1 m and then releases a 0.5 kg block on a smooth horizontal surface. With what speed does the block leave the spring?",
+     "o": [
+      "4 m/s",
+      "2 m/s",
+      "1 m/s",
+      "√2 m/s",
+      "20 m/s"
+     ],
+     "a": 1,
+     "e": "Elastic potential energy ½kx² = ½ × 200 × 0.01 = 1 J is fully converted into kinetic energy: ½ × 0.5 × v² = 1, so v² = 4 and v = 2 m/s. 4 m/s is v², not v; √2 m/s comes from forgetting the ½ on one side only; 20 m/s results from using kx (a force) instead of energy.",
+     "l": 2
+    },
+    {
+     "q": "A motor lifts a 50 kg load through a height of 10 m in 20 s at constant speed (g = 10 m/s²). What is the power delivered?",
+     "o": [
+      "500 W",
+      "2500 W",
+      "25 W",
+      "125 W",
+      "250 W"
+     ],
+     "a": 4,
+     "e": "Work done against gravity W = mgh = 50 × 10 × 10 = 5000 J. Power P = W/t = 5000/20 = 250 W. Since the speed is constant there is no change in kinetic energy. 2500 W uses 2 s instead of 20 s; 500 W forgets to divide by the time correctly; 125 W halves the result without reason.",
+     "l": 1
+    },
+    {
+     "q": "A 1 kg ball moving at 6 m/s collides head-on and elastically with a stationary 2 kg ball. What is the velocity of the 2 kg ball after the collision?",
+     "o": [
+      "2 m/s in the original direction",
+      "3 m/s in the original direction",
+      "6 m/s in the original direction",
+      "2 m/s opposite to the original direction",
+      "4 m/s in the original direction"
+     ],
+     "a": 4,
+     "e": "For a 1-D elastic collision with m₂ at rest: v₂ = 2m₁u/(m₁ + m₂) = 2 × 1 × 6/3 = 4 m/s and v₁ = (m₁ − m₂)u/(m₁ + m₂) = −2 m/s, so the lighter ball rebounds at 2 m/s. Check: momentum 6 = 1(−2) + 2(4) ✓; KE 18 J = 2 J + 16 J ✓. 6 m/s would need equal masses.",
+     "l": 3
+    },
+    {
+     "q": "A 2 kg block moving at 3 m/s strikes and sticks to a 1 kg block at rest. How much kinetic energy is lost in the collision?",
+     "o": [
+      "3 J",
+      "6 J",
+      "9 J",
+      "1.5 J",
+      "4.5 J"
+     ],
+     "a": 0,
+     "e": "Momentum conservation: 2 × 3 = 3v, so v = 2 m/s. Initial KE = ½ × 2 × 9 = 9 J; final KE = ½ × 3 × 4 = 6 J; loss = 3 J. The general result is loss = ½ m₁m₂u²/(m₁ + m₂) = ½ × (2/3) × 9 = 3 J. 6 J is the final KE, not the loss; 9 J would mean everything stops, which violates momentum conservation.",
+     "l": 3
+    },
+    {
+     "q": "A ball dropped from a height of 5 m rebounds from the floor. If the coefficient of restitution is 0.6, to what height does it rise after the first bounce?",
+     "o": [
+      "3.0 m",
+      "1.8 m",
+      "0.6 m",
+      "2.4 m",
+      "1.2 m"
+     ],
+     "a": 1,
+     "e": "Speed just before impact is √(2gh); just after, it is e times that. Height is proportional to speed squared, so h₁ = e²h = 0.36 × 5 = 1.8 m. 3.0 m uses e instead of e²; 0.6 m treats e itself as a height. After n bounces the height would be e²ⁿh.",
+     "l": 3
+    },
+    {
+     "q": "What is the moment of inertia of a thin uniform ring of mass M and radius R about any of its diameters?",
+     "o": [
+      "MR²",
+      "(3/2)MR²",
+      "¼MR²",
+      "½MR²",
+      "(2/5)MR²"
+     ],
+     "a": 3,
+     "e": "About the axis through the centre perpendicular to its plane, I = MR². By the perpendicular axis theorem, the two equal diameters satisfy I_x + I_y = I_z, so each diameter has I = ½MR². (3/2)MR² is about a tangent lying in the plane of the ring; ¼MR² is a disc about a diameter, and (2/5)MR² is a solid sphere.",
+     "l": 1
+    },
+    {
+     "q": "A ring, a disc, a solid sphere and a hollow sphere of the same mass and radius are released together from the top of the same rough incline and roll without slipping. Which reaches the bottom first?",
+     "o": [
+      "The solid sphere",
+      "The ring",
+      "The disc",
+      "The hollow sphere",
+      "All reach together"
+     ],
+     "a": 0,
+     "e": "For rolling, a = g sinθ/(1 + k²/R²). The smaller k²/R², the larger the acceleration: solid sphere 2/5, disc 1/2, hollow sphere 2/3, ring 1. So the solid sphere arrives first and the ring last. The result is independent of mass and radius; only the shape (mass distribution) matters. 'All together' is true only for sliding on a frictionless incline.",
+     "l": 2
+    },
+    {
+     "q": "A uniform disc rolls without slipping on a horizontal surface. What fraction of its total kinetic energy is rotational?",
+     "o": [
+      "1/2",
+      "1/3",
+      "2/3",
+      "1/4",
+      "2/5"
+     ],
+     "a": 1,
+     "e": "Total KE = ½mv²(1 + k²/R²). For a disc k²/R² = ½, so total = ¾mv² while rotational KE = ½Iω² = ¼mv². Fraction = (1/4)/(3/4) = 1/3. In general the rotational fraction is (k²/R²)/(1 + k²/R²). 1/2 is correct for a ring, and 2/7 (not listed) for a solid sphere; 2/3 is the translational fraction of the disc.",
+     "l": 3
+    },
+    {
+     "q": "An ice skater spinning with arms outstretched pulls them in, reducing her moment of inertia to half. Neglecting friction, her rotational kinetic energy",
+     "o": [
+      "doubles",
+      "remains the same",
+      "becomes half",
+      "becomes four times",
+      "increases by a factor of √2"
+     ],
+     "a": 0,
+     "e": "No external torque acts, so angular momentum L = Iω is conserved: halving I doubles ω. Rotational KE = L²/(2I); with L constant and I halved, KE doubles. The extra energy comes from the work done by her muscles in pulling the arms inward. 'Remains the same' confuses conservation of angular momentum with conservation of kinetic energy.",
+     "l": 2
+    },
+    {
+     "q": "A force F = (2î + 3ĵ) N acts at a point whose position vector is r = (î + ĵ) m. What is the torque about the origin?",
+     "o": [
+      "5 N m along +z",
+      "1 N m along −z",
+      "1 N m along +z",
+      "5 N m along −z",
+      "zero"
+     ],
+     "a": 2,
+     "e": "τ = r × F. For vectors in the xy-plane, τ_z = xF_y − yF_x = (1)(3) − (1)(2) = 1 N m, and the positive sign means the torque points along +z (k̂). 5 N m results from adding the products instead of subtracting; −z comes from computing F × r. The torque is not zero because r and F are not parallel.",
+     "l": 3
+    },
+    {
+     "q": "At a height equal to the radius of the Earth above its surface, the acceleration due to gravity is (g is its value at the surface)",
+     "o": [
+      "g/2",
+      "g/8",
+      "g/4",
+      "g/√2",
+      "2g/3"
+     ],
+     "a": 2,
+     "e": "g_h = GM/(R + h)². With h = R, the distance from the centre doubles, so g_h = GM/(4R²) = g/4. The approximation g(1 − 2h/R) is valid only for h ≪ R; using it here would wrongly give −g. g/2 would be the value at depth R/2, not at height R.",
+     "l": 1
+    },
+    {
+     "q": "What is the value of the acceleration due to gravity at a depth equal to half the radius of the Earth (assume uniform density)?",
+     "o": [
+      "g/4",
+      "3g/4",
+      "g/2",
+      "2g",
+      "g/8"
+     ],
+     "a": 2,
+     "e": "Inside a uniform Earth, g_d = g(1 − d/R). With d = R/2, g_d = g/2. Inside the Earth g decreases linearly with depth and becomes zero at the centre, whereas above the surface it falls off as 1/r². g/4 is the value at height R, so the two formulas must not be mixed up.",
+     "l": 2
+    },
+    {
+     "q": "A planet has twice the mass and twice the radius of the Earth. If the escape speed from the Earth is 11.2 km/s, the escape speed from this planet is",
+     "o": [
+      "22.4 km/s",
+      "5.6 km/s",
+      "15.8 km/s",
+      "11.2 km/s",
+      "7.9 km/s"
+     ],
+     "a": 3,
+     "e": "v_e = √(2GM/R). Doubling both M and R leaves M/R unchanged, so v_e stays 11.2 km/s. 15.8 km/s (≈ 11.2√2) would follow if only the mass were doubled; 7.9 km/s if only the radius were doubled. Escape speed does not depend on the mass of the escaping body or the direction of launch.",
+     "l": 2
+    },
+    {
+     "q": "A satellite revolves in a circular orbit at a height equal to the Earth's radius above the surface. If the orbital speed close to the surface is 7.9 km/s, its orbital speed is about",
+     "o": [
+      "5.6 km/s",
+      "7.9 km/s",
+      "3.95 km/s",
+      "11.2 km/s",
+      "2.8 km/s"
+     ],
+     "a": 0,
+     "e": "Orbital speed v = √(GM/r). Here r = 2R, so v = √(GM/R)/√2 = 7.9/1.414 ≈ 5.6 km/s. Halving the speed (3.95 km/s) wrongly assumes v ∝ 1/r; 11.2 km/s is the escape speed from the surface. Higher orbits always have smaller speeds but longer periods.",
+     "l": 3
+    },
+    {
+     "q": "A satellite in a circular orbit of radius r has a period of 3 hours. What would be the period of a satellite in a circular orbit of radius 4r around the same planet?",
+     "o": [
+      "12 hours",
+      "24 hours",
+      "48 hours",
+      "6 hours",
+      "96 hours"
+     ],
+     "a": 1,
+     "e": "Kepler's third law: T² ∝ r³, so T₂/T₁ = (4)^(3/2) = 8. T₂ = 8 × 3 = 24 h. 12 h assumes T ∝ r; 48 h assumes T ∝ r²; 96 h comes from (4)^(5/2). The law holds for any satellites orbiting the same central mass, regardless of the satellites' own masses.",
+     "l": 3
+    },
+    {
+     "q": "For a satellite in a circular orbit, consider: I. Kinetic energy equals the magnitude of the total energy. II. Potential energy equals twice the total energy. III. The total energy is positive. Which statements are correct?",
+     "o": [
+      "I only",
+      "II and III only",
+      "I, II and III",
+      "I and II only",
+      "III only"
+     ],
+     "a": 3,
+     "e": "For a circular orbit: U = −GMm/r, K = GMm/2r, E = K + U = −GMm/2r. Hence K = |E| = −E (I correct) and U = 2E (II correct). The total energy is negative because the satellite is bound; a positive total energy would mean the body escapes. So III is false and the answer is I and II only.",
+     "l": 2
+    },
+    {
+     "q": "Two trains move on parallel tracks in opposite directions at 54 km/h and 36 km/h. What is the speed of one train relative to the other?",
+     "o": [
+      "5 m/s",
+      "90 m/s",
+      "15 m/s",
+      "25 m/s",
+      "10 m/s"
+     ],
+     "a": 3,
+     "e": "Convert to SI: 54 km/h = 15 m/s and 36 km/h = 10 m/s (multiply by 5/18). For opposite directions the relative speed is the sum: 15 + 10 = 25 m/s (which is 90 km/h). 5 m/s is the relative speed if they moved in the same direction; 90 m/s forgets the unit conversion.",
+     "l": 1
+    },
+    {
+     "q": "Which statement about motion graphs is NOT correct?",
+     "o": [
+      "The slope of a position–time graph gives the velocity.",
+      "The area under a velocity–time graph gives the displacement.",
+      "The slope of a velocity–time graph gives the acceleration.",
+      "The area under an acceleration–time graph gives the displacement.",
+      "The area under an acceleration–time graph gives the change in velocity."
+     ],
+     "a": 3,
+     "e": "Since a = dv/dt, integrating acceleration over time gives Δv, so the area under an a–t graph is the change in velocity, not displacement. The other statements are standard: v = dx/dt (slope of x–t), x = ∫v dt (area under v–t), a = dv/dt (slope of v–t). Questions asking for the incorrect statement test exactly these slope-area pairs.",
+     "l": 1
+    },
+    {
+     "q": "The position of a particle is x = t³ − 6t² + 9t (x in metres, t in seconds). When is its velocity zero for the first time, and what is its acceleration at that instant?",
+     "o": [
+      "t = 3 s, a = +6 m/s²",
+      "t = 1 s, a = −6 m/s²",
+      "t = 2 s, a = 0",
+      "t = 1 s, a = +6 m/s²",
+      "t = 3 s, a = −6 m/s²"
+     ],
+     "a": 1,
+     "e": "v = dx/dt = 3t² − 12t + 9 = 3(t − 1)(t − 3), so v = 0 at t = 1 s and t = 3 s; the first is t = 1 s. a = dv/dt = 6t − 12, giving a = −6 m/s² at t = 1 s (and +6 m/s² at t = 3 s). At t = 2 s the acceleration is zero but the velocity is −3 m/s, not zero.",
+     "l": 3
+    },
+    {
+     "q": "Point masses of 1 kg, 2 kg and 3 kg are placed at (0, 0), (3, 0) and (0, 6) respectively (coordinates in metres). Where is their centre of mass?",
+     "o": [
+      "(3, 1)",
+      "(1, 3)",
+      "(1.5, 3)",
+      "(1, 2)",
+      "(2, 3)"
+     ],
+     "a": 1,
+     "e": "x_cm = Σmx/Σm = (1×0 + 2×3 + 3×0)/6 = 1 m; y_cm = (1×0 + 2×0 + 3×6)/6 = 3 m. So the centre of mass is at (1, 3). (3, 1) swaps the coordinates; (1.5, 3) divides x by 4 instead of the total mass 6. The centre of mass always lies closer to the heavier masses.",
+     "l": 1
+    },
+    {
+     "q": "A variable force F = 3x² N acts along the x-axis on a particle. How much work does it do as the particle moves from x = 0 to x = 2 m?",
+     "o": [
+      "12 J",
+      "24 J",
+      "8 J",
+      "6 J",
+      "4 J"
+     ],
+     "a": 2,
+     "e": "For a variable force, W = ∫F dx = ∫₀² 3x² dx = [x³]₀² = 8 J. 12 J is F at x = 2 m (a force value, not work); 24 J multiplies the final force by the distance as if the force were constant at its maximum; 4 J results from integrating incorrectly. The area under the F–x graph always gives the work.",
+     "l": 3
+    },
+    {
+     "q": "A small bob tied to a light string of length 0.4 m is whirled in a vertical circle (g = 10 m/s²). What is the minimum speed at the lowest point for it to just complete the circle?",
+     "o": [
+      "2 m/s",
+      "4 m/s",
+      "2√10 m/s",
+      "√10 m/s",
+      "2√5 m/s (about 4.5 m/s)"
+     ],
+     "a": 4,
+     "e": "At the top the string can just go slack: mg = mv_top²/l, so v_top = √(gl) = 2 m/s. Energy conservation between top and bottom: v_bottom² = v_top² + 4gl = 5gl = 20, so v_bottom = √20 = 2√5 ≈ 4.47 m/s. 2 m/s is the minimum speed at the top, not at the bottom; √(4gl) = 4 m/s works only for a rigid rod.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uin_phy_electro",
+   "title": "Electrostatics, current electricity, magnetism, EMI and AC",
+   "minutes": 9,
+   "summary": [
+    [
+     "Electric charges and fields",
+     "Charge is quantised (q = ne) and conserved. Coulomb's law F = q₁q₂/(4πε₀r²). Field lines start on positive and end on negative charges. A dipole p = q·2a experiences torque p × E in a uniform field and no net force."
+    ],
+    [
+     "Gauss's law",
+     "Total flux through a closed surface = q_enclosed/ε₀. Fields: point charge 1/r², infinite line λ/(2πε₀r), infinite sheet σ/(2ε₀), outside a shell like a point charge, inside a shell zero."
+    ],
+    [
+     "Potential and capacitance",
+     "V = kq/r, E = −dV/dr, no work along an equipotential. C = ε₀A/d, with a dielectric KC. Series: 1/C = Σ1/C; parallel: C = ΣC. Energy ½CV² = Q²/2C. Keep track of whether Q or V is held constant."
+    ],
+    [
+     "Current electricity",
+     "I = neAv_d, R = ρl/A, Ohm's law V = IR. Terminal voltage V = E − Ir. Kirchhoff's laws (charge and energy). Wheatstone balance P/Q = R/S; metre bridge and potentiometer measure without drawing current at balance."
+    ],
+    [
+     "Magnetic effects of current",
+     "Biot–Savart law; B at centre of loop μ₀I/2R, long wire μ₀I/2πr, solenoid μ₀nI. Ampère's law. Lorentz force q(v × B); radius mv/qB and period 2πm/qB. Parallel currents attract."
+    ],
+    [
+     "Galvanometer and magnetism",
+     "Ammeter: small shunt S = I_g G/(I − I_g) in parallel. Voltmeter: large series resistance R = V/I_g − G. Diamagnetic (χ < 0), paramagnetic (small χ > 0), ferromagnetic (large χ); Curie law χ ∝ 1/T."
+    ],
+    [
+     "Electromagnetic induction",
+     "Faraday: ε = −dΦ/dt; Lenz's law follows from conservation of energy. Motional emf Blv. Self-inductance energy ½LI²; mutual inductance. Eddy currents are used in braking and induction furnaces."
+    ],
+    [
+     "Alternating current",
+     "V_rms = V₀/√2. Reactances X_L = ωL, X_C = 1/ωC. Z = √(R² + (X_L − X_C)²); power = V_rms I_rms cosφ. Resonance at ω = 1/√(LC). Ideal transformer: V_s/V_p = N_s/N_p = I_p/I_s."
+    ]
+   ],
+   "mustKnow": [
+    "Flux through a closed surface depends only on the enclosed charge: Φ = q/ε₀.",
+    "Inside a conductor in equilibrium E = 0 and V is constant; excess charge lies on the surface.",
+    "Battery disconnected: Q constant, U becomes U/K with dielectric; battery connected: V constant, U becomes KU.",
+    "Stretching a wire n times gives resistance n²R.",
+    "Maximum power transfer when R = r; P_max = E²/4r.",
+    "B at centre of a loop = μ₀I/2R; long straight wire = μ₀I/2πr; long solenoid = μ₀nI.",
+    "Radius in a magnetic field r = mv/qB = √(2mK)/qB; period 2πm/qB is independent of speed.",
+    "Ammeter: low shunt in parallel; voltmeter: high resistance in series.",
+    "Lenz's law expresses conservation of energy; ε = −dΦ/dt.",
+    "At resonance Z = R, current maximum, power factor 1; pure L or C: power factor 0 (wattless current)."
+   ],
+   "haps": [
+    {
+     "f": "Flux through one face of a cube with charge q at the centre? At a corner?",
+     "b": "Centre: q/6ε₀ per face. Corner: total through the cube q/8ε₀.",
+     "hot": true
+    },
+    {
+     "f": "Dielectric inserted with battery disconnected vs connected?",
+     "b": "Disconnected: Q same, C×K, V/K, U/K. Connected: V same, C×K, Q×K, U×K.",
+     "hot": true
+    },
+    {
+     "f": "Proton and alpha particle with equal KE in a B field: radius ratio?",
+     "b": "1 : 1, because r = √(2mK)/qB and m/q² is the same."
+    },
+    {
+     "f": "Shunt for converting a galvanometer into an ammeter?",
+     "b": "S = I_g G/(I − I_g), connected in parallel."
+    },
+    {
+     "f": "Average power in a series LCR circuit?",
+     "b": "P = V_rms I_rms cosφ = I_rms² R, with cosφ = R/Z."
+    },
+    {
+     "f": "Work to rotate a dipole from 0° to 180° in field E?",
+     "b": "2pE (from −pE to +pE potential energy)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Two point charges repel each other with a force F. If each charge is doubled and the distance between them is halved, the new force is",
+     "o": [
+      "4F",
+      "8F",
+      "16F",
+      "F",
+      "F/4"
+     ],
+     "a": 2,
+     "e": "Coulomb's law: F = kq₁q₂/r². Doubling both charges multiplies the numerator by 4, and halving r multiplies 1/r² by 4, so F' = 4 × 4 × F = 16F. 4F accounts for only one of the two changes; 8F treats the distance effect as linear. The direction (repulsion) is unchanged because the signs stay the same.",
+     "l": 1
+    },
+    {
+     "q": "What is the SI unit of electric flux?",
+     "o": [
+      "N C⁻¹",
+      "N m C⁻¹",
+      "C m⁻²",
+      "V m⁻¹",
+      "N m² C⁻¹"
+     ],
+     "a": 4,
+     "e": "Electric flux Φ = E·A, so its unit is (N/C)(m²) = N m² C⁻¹, which is equivalent to V m. N C⁻¹ and V m⁻¹ are units of electric field itself; C m⁻² is the unit of surface charge density. N m C⁻¹ has one power of length too few. Units of flux and field are frequently swapped in NEET options.",
+     "l": 1
+    },
+    {
+     "q": "A point charge q is placed at the centre of a cube. What is the electric flux through one face of the cube?",
+     "o": [
+      "q/ε₀",
+      "q/(4ε₀)",
+      "q/(6ε₀)",
+      "6q/ε₀",
+      "q/(8ε₀)"
+     ],
+     "a": 2,
+     "e": "By Gauss's law the total flux through the closed cube is q/ε₀. With the charge at the centre, symmetry makes all six faces identical, so each face carries q/(6ε₀). q/(8ε₀) is the total flux through a cube when the charge sits at one of its corners (one-eighth of the charge is enclosed); q/ε₀ is the total for all faces.",
+     "l": 2
+    },
+    {
+     "q": "How does the electric field due to a very long, uniformly charged straight wire vary with the perpendicular distance r from the wire?",
+     "o": [
+      "E ∝ 1/r²",
+      "E ∝ 1/r",
+      "E is independent of r",
+      "E ∝ 1/r³",
+      "E ∝ r"
+     ],
+     "a": 1,
+     "e": "Using a cylindrical Gaussian surface of radius r and length l: E(2πrl) = λl/ε₀, giving E = λ/(2πε₀r), so E ∝ 1/r. A point charge gives 1/r², an infinite plane sheet gives a field independent of distance, and a dipole on its axis gives 1/r³. E ∝ r applies inside a uniformly charged solid sphere.",
+     "l": 2
+    },
+    {
+     "q": "How much work is done in moving a charge of 5 μC between two points on the same equipotential surface?",
+     "o": [
+      "5 μJ",
+      "depends on the path taken",
+      "depends on the distance between the points",
+      "zero",
+      "infinite"
+     ],
+     "a": 3,
+     "e": "W = q(V_B − V_A). On an equipotential surface V_A = V_B, so W = 0 for any path, because the electrostatic force is conservative. This is also why the electric field is always perpendicular to an equipotential surface: a field component along the surface would do work on the moving charge.",
+     "l": 1
+    },
+    {
+     "q": "Consider a charged conductor in electrostatic equilibrium. I. The electric field inside the conductor is zero. II. The potential is constant throughout the conductor. III. All excess charge resides on the outer surface. Which statements are correct?",
+     "o": [
+      "I only",
+      "I and II only",
+      "II and III only",
+      "I and III only",
+      "I, II and III"
+     ],
+     "a": 4,
+     "e": "In equilibrium free charges stop moving, so E inside must be zero (I). Since E = −dV/dr, zero field means V is the same at every point (II). A Gaussian surface just inside the surface encloses no net charge, so excess charge resides on the surface (III). This is the basis of electrostatic shielding.",
+     "l": 2
+    },
+    {
+     "q": "A parallel-plate capacitor of capacitance C₀ (air between plates, separation d) has a dielectric slab of constant K = 4 and thickness d/2 inserted parallel to the plates. The new capacitance is",
+     "o": [
+      "2.5C₀",
+      "4C₀",
+      "2C₀",
+      "1.6C₀",
+      "0.8C₀"
+     ],
+     "a": 3,
+     "e": "With a slab of thickness t: C = ε₀A/(d − t + t/K) = ε₀A/(d/2 + d/8) = ε₀A/(5d/8) = 1.6C₀. 4C₀ would require the dielectric to fill the whole gap; 2.5C₀ comes from adding instead of using series combination. The slab behaves like two capacitors in series (air and dielectric).",
+     "l": 3
+    },
+    {
+     "q": "Capacitors of 2 μF and 3 μF are connected in series across a 10 V battery. What is the potential difference across the 2 μF capacitor?",
+     "o": [
+      "4 V",
+      "5 V",
+      "6 V",
+      "10 V",
+      "2 V"
+     ],
+     "a": 2,
+     "e": "Series: C_eq = (2 × 3)/(2 + 3) = 1.2 μF, Q = C_eq V = 12 μC on each capacitor. V₂ = Q/C = 12/2 = 6 V and V₃ = 12/3 = 4 V, total 10 V ✓. In series, the smaller capacitor takes the larger share of voltage. 4 V belongs to the 3 μF capacitor.",
+     "l": 2
+    },
+    {
+     "q": "A parallel-plate capacitor is charged by a battery, which is then disconnected. A dielectric slab of constant K is now inserted to fill the space between the plates completely. The stored energy",
+     "o": [
+      "becomes KU",
+      "remains U",
+      "becomes K²U",
+      "becomes U/K",
+      "becomes U/K²"
+     ],
+     "a": 3,
+     "e": "After disconnection the charge Q is fixed. Capacitance becomes KC, so U' = Q²/(2KC) = U/K. The energy decreases because the field pulls the slab in and does work. If the battery stayed connected, V would be fixed and U' = ½KCV² = KU. Distinguishing 'Q constant' from 'V constant' is the key.",
+     "l": 3
+    },
+    {
+     "q": "A metal wire of resistance R is stretched uniformly to twice its original length. Its new resistance is",
+     "o": [
+      "2R",
+      "R/2",
+      "R",
+      "4R",
+      "8R"
+     ],
+     "a": 3,
+     "e": "Volume stays constant, so doubling the length halves the cross-sectional area. R = ρl/A, so R' = ρ(2l)/(A/2) = 4R. In general, stretching to n times the length gives n²R. 2R forgets the change in area; resistivity ρ does not change because the material and temperature are the same.",
+     "l": 1
+    },
+    {
+     "q": "A copper wire of cross-sectional area 1.0 × 10⁻⁶ m² carries a current of 1.36 A. The free-electron density is 8.5 × 10²⁸ m⁻³ and e = 1.6 × 10⁻¹⁹ C. What is the drift speed?",
+     "o": [
+      "1.0 × 10⁻³ m/s",
+      "1.0 × 10⁻² m/s",
+      "1.0 × 10⁻⁵ m/s",
+      "1.0 × 10⁻⁶ m/s",
+      "1.0 × 10⁻⁴ m/s"
+     ],
+     "a": 4,
+     "e": "I = neAv_d, so v_d = I/(neA) = 1.36/(8.5 × 10²⁸ × 1.6 × 10⁻¹⁹ × 1.0 × 10⁻⁶) = 1.36/13.6 = 0.1 mm/s = 1.0 × 10⁻⁴ m/s. Drift speeds are tiny (fractions of a mm/s); a bulb glows instantly because the electric field is established throughout the circuit almost at the speed of light.",
+     "l": 2
+    },
+    {
+     "q": "A cell of emf 12 V and internal resistance 1 Ω is connected to an external resistor of 5 Ω. What is the terminal voltage of the cell?",
+     "o": [
+      "12 V",
+      "2 V",
+      "10 V",
+      "8 V",
+      "11 V"
+     ],
+     "a": 2,
+     "e": "Current I = E/(R + r) = 12/6 = 2 A. Terminal voltage V = E − Ir = 12 − 2 × 1 = 10 V, which also equals IR = 2 × 5 = 10 V. 12 V is the emf (terminal voltage only when no current flows); 2 V is the drop inside the cell. During charging, V would exceed E.",
+     "l": 2
+    },
+    {
+     "q": "A battery of emf 12 V and internal resistance 1 Ω is connected to a variable external resistor. What is the maximum power that can be delivered to the external resistor?",
+     "o": [
+      "72 W",
+      "144 W",
+      "18 W",
+      "12 W",
+      "36 W"
+     ],
+     "a": 4,
+     "e": "By the maximum power transfer theorem, power in R is greatest when R = r = 1 Ω. Then I = 12/2 = 6 A and P = I²R = 36 W, i.e. P_max = E²/(4r). 144 W is E²/r (short-circuit power, all of it in the cell); 72 W is E²/(2r). At maximum power transfer the efficiency is only 50%.",
+     "l": 3
+    },
+    {
+     "q": "In a balanced Wheatstone bridge the four arms are P = 2 Ω, Q = 4 Ω, R = 6 Ω and S. What is S?",
+     "o": [
+      "3 Ω",
+      "8 Ω",
+      "6 Ω",
+      "24 Ω",
+      "12 Ω"
+     ],
+     "a": 4,
+     "e": "At balance no current flows through the galvanometer and P/Q = R/S. So S = RQ/P = 6 × 4/2 = 12 Ω. 3 Ω comes from inverting the ratio. The balance condition does not depend on the emf of the cell or the galvanometer resistance; the metre bridge is a practical form of this arrangement.",
+     "l": 2
+    },
+    {
+     "q": "Resistors of 3 Ω and 6 Ω are connected in parallel, and this combination is in series with a 2 Ω resistor across an ideal 12 V battery. What current flows through the 6 Ω resistor?",
+     "o": [
+      "2 A",
+      "1 A",
+      "3 A",
+      "1.5 A",
+      "0.5 A"
+     ],
+     "a": 1,
+     "e": "Parallel part: 3 × 6/(3 + 6) = 2 Ω. Total 4 Ω, so the main current is 12/4 = 3 A. Voltage across the parallel part = 3 × 2 = 6 V; current in 6 Ω = 6/6 = 1 A and in 3 Ω = 2 A. Current divides in inverse ratio of resistance, so the larger resistor carries the smaller current.",
+     "l": 2
+    },
+    {
+     "q": "Why is a potentiometer preferred over a voltmeter for measuring the emf of a cell?",
+     "o": [
+      "At the balance point it draws no current from the cell.",
+      "It has a very low resistance.",
+      "It measures the terminal voltage while current flows.",
+      "It does not need a driver cell.",
+      "Its wire has zero resistance."
+     ],
+     "a": 0,
+     "e": "At the null point no current flows through the cell being tested, so there is no drop across its internal resistance and the true emf is measured. A voltmeter always draws some current and therefore reads the terminal voltage, which is less than the emf. A potentiometer does need an auxiliary (driver) cell, and its wire has a uniform, non-zero resistance.",
+     "l": 1
+    },
+    {
+     "q": "A circular loop of radius 0.1 m carries a current of 10 A. What is the magnetic field at its centre? (μ₀ = 4π × 10⁻⁷ T m A⁻¹)",
+     "o": [
+      "2π × 10⁻⁵ T",
+      "4π × 10⁻⁵ T",
+      "π × 10⁻⁵ T",
+      "2 × 10⁻⁵ T",
+      "2π × 10⁻⁶ T"
+     ],
+     "a": 0,
+     "e": "B = μ₀I/(2R) = (4π × 10⁻⁷ × 10)/(2 × 0.1) = 2π × 10⁻⁵ T ≈ 6.3 × 10⁻⁵ T. 2 × 10⁻⁵ T is the field of a long straight wire at 0.1 m, μ₀I/(2πR); 4π × 10⁻⁵ T forgets the factor 2 in the denominator. For N turns, multiply by N.",
+     "l": 2
+    },
+    {
+     "q": "Two long parallel wires carry currents in the same direction. The force between them is",
+     "o": [
+      "repulsive",
+      "zero",
+      "attractive",
+      "along the length of the wires",
+      "attractive only if the currents are equal"
+     ],
+     "a": 2,
+     "e": "Each wire lies in the magnetic field of the other; applying F = IL × B shows that parallel currents attract and antiparallel currents repel. The force per unit length is μ₀I₁I₂/(2πd), whatever the values of the currents. This is the opposite of the rule for like charges, which repel; it is a common NEET trap.",
+     "l": 1
+    },
+    {
+     "q": "A proton and an alpha particle move with the same kinetic energy perpendicular to a uniform magnetic field. What is the ratio of the radii of their circular paths (r_p : r_α)?",
+     "o": [
+      "1 : 2",
+      "1 : 1",
+      "2 : 1",
+      "1 : √2",
+      "√2 : 1"
+     ],
+     "a": 1,
+     "e": "r = mv/(qB) = √(2mK)/(qB). For the alpha particle m = 4m_p and q = 2e, so r_α = √(2 × 4m_p K)/(2eB) = √(2m_p K)/(eB) = r_p. Ratio 1 : 1. With equal speeds the ratio would be 1 : 2; with equal momenta 2 : 1. Always rewrite r in terms of the quantity that is held equal.",
+     "l": 3
+    },
+    {
+     "q": "For a charged particle moving in a circle in a uniform magnetic field, which quantity is independent of its speed?",
+     "o": [
+      "The radius of its path",
+      "Its time period of revolution",
+      "Its kinetic energy",
+      "Its linear momentum",
+      "Its angular momentum"
+     ],
+     "a": 1,
+     "e": "r = mv/qB grows with speed, but T = 2πr/v = 2πm/(qB) does not contain v. This speed-independent period is the principle of the cyclotron, in which the oscillator frequency equals qB/(2πm). The magnetic force does no work, so KE is constant for a given particle, but it obviously depends on the speed chosen.",
+     "l": 2
+    },
+    {
+     "q": "A galvanometer of resistance 99 Ω gives full-scale deflection at 1 mA. What shunt converts it into an ammeter of range 100 mA?",
+     "o": [
+      "0.99 Ω",
+      "1 Ω",
+      "9.9 Ω",
+      "0.1 Ω",
+      "99 Ω"
+     ],
+     "a": 1,
+     "e": "The shunt carries I − I_g = 99 mA while the galvanometer carries 1 mA at the same voltage: I_g G = (I − I_g)S, so S = (1 × 99)/99 = 1 Ω. A small resistance in parallel is the hallmark of an ammeter. 99 Ω would split the current equally; 0.99 Ω uses I instead of I − I_g.",
+     "l": 3
+    },
+    {
+     "q": "A galvanometer of resistance 50 Ω gives full-scale deflection at 2 mA. What resistance must be connected in series to convert it into a voltmeter of range 10 V?",
+     "o": [
+      "4950 Ω",
+      "5000 Ω",
+      "5050 Ω",
+      "4500 Ω",
+      "495 Ω"
+     ],
+     "a": 0,
+     "e": "Total resistance needed = V/I_g = 10/0.002 = 5000 Ω. The galvanometer already provides 50 Ω, so R = 5000 − 50 = 4950 Ω in series. 5000 Ω ignores the galvanometer's own resistance; 5050 Ω adds it instead of subtracting. A voltmeter has high resistance so that it draws little current.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following materials is diamagnetic?",
+     "o": [
+      "Iron",
+      "Bismuth",
+      "Aluminium",
+      "Nickel",
+      "Cobalt"
+     ],
+     "a": 1,
+     "e": "Diamagnetic substances such as bismuth, copper, water and superconductors have a small negative susceptibility and are weakly repelled by a magnet. Aluminium is paramagnetic (small positive susceptibility), while iron, nickel and cobalt are ferromagnetic (large positive susceptibility). A superconductor is a perfect diamagnet (Meissner effect).",
+     "l": 1
+    },
+    {
+     "q": "Lenz's law, which gives the direction of the induced current, is a consequence of the law of conservation of",
+     "o": [
+      "charge",
+      "linear momentum",
+      "mass",
+      "energy",
+      "angular momentum"
+     ],
+     "a": 3,
+     "e": "The induced current opposes the change in flux that causes it. If it aided the change, the current would grow without any external work, creating energy from nothing. The mechanical work done against the opposing force is converted into electrical energy. Kirchhoff's junction rule, not Lenz's law, follows from conservation of charge.",
+     "l": 1
+    },
+    {
+     "q": "A metal rod of length 0.5 m moves at 4 m/s perpendicular to a uniform magnetic field of 0.2 T, the rod also being perpendicular to the field. What emf is induced across its ends?",
+     "o": [
+      "0.04 V",
+      "4 V",
+      "0.1 V",
+      "1.6 V",
+      "0.4 V"
+     ],
+     "a": 4,
+     "e": "Motional emf ε = Blv = 0.2 × 0.5 × 4 = 0.4 V. The formula applies when B, l and v are mutually perpendicular; otherwise only the perpendicular components count. 1.6 V ignores the length; 0.1 V ignores the speed. If the rod moved parallel to B, the induced emf would be zero.",
+     "l": 2
+    },
+    {
+     "q": "The magnetic flux through a coil varies with time as Φ = 5t² − 4t + 1 (Φ in webers, t in seconds). What is the magnitude of the induced emf at t = 2 s?",
+     "o": [
+      "13 V",
+      "20 V",
+      "16 V",
+      "12 V",
+      "6 V"
+     ],
+     "a": 2,
+     "e": "By Faraday's law, |ε| = dΦ/dt = 10t − 4. At t = 2 s, |ε| = 20 − 4 = 16 V. 13 V is the value of the flux itself at t = 2 s (20 − 8 + 1), a typical slip; 20 V forgets the −4 term. The emf depends on the rate of change of flux, not on the flux.",
+     "l": 3
+    },
+    {
+     "q": "An inductor of self-inductance 2 H carries a steady current of 3 A. How much energy is stored in its magnetic field?",
+     "o": [
+      "18 J",
+      "6 J",
+      "3 J",
+      "9 J",
+      "36 J"
+     ],
+     "a": 3,
+     "e": "U = ½LI² = ½ × 2 × 9 = 9 J. 18 J forgets the factor ½; 6 J uses LI (which is the flux linkage, 6 Wb). The energy density of a magnetic field is B²/(2μ₀). This energy is released when the current is switched off, which is why switches in inductive circuits can spark.",
+     "l": 1
+    },
+    {
+     "q": "An alternating voltage is given by V = 311 sin(100πt) volt. What are its rms value and frequency?",
+     "o": [
+      "311 V, 50 Hz",
+      "220 V, 50 Hz",
+      "220 V, 100 Hz",
+      "311 V, 100 Hz",
+      "155 V, 50 Hz"
+     ],
+     "a": 1,
+     "e": "V_rms = V₀/√2 = 311/1.414 ≈ 220 V. Comparing with V₀ sin(ωt): ω = 100π rad/s, so f = ω/2π = 50 Hz. 311 V is the peak value; 100 Hz confuses ω/π with ω/2π; 155 V is V₀/2. This is the Indian domestic supply.",
+     "l": 1
+    },
+    {
+     "q": "A series LCR circuit has R = 30 Ω, X_L = 80 Ω and X_C = 40 Ω, and is connected to a 100 V (rms) AC source. What is the average power dissipated?",
+     "o": [
+      "120 W",
+      "200 W",
+      "160 W",
+      "100 W",
+      "80 W"
+     ],
+     "a": 0,
+     "e": "Z = √(R² + (X_L − X_C)²) = √(900 + 1600) = 50 Ω. I_rms = 100/50 = 2 A. Power factor cosφ = R/Z = 0.6. Average power = V_rms I_rms cosφ = 100 × 2 × 0.6 = 120 W, which equals I²R = 4 × 30 ✓. 200 W ignores the power factor (it is the apparent power).",
+     "l": 3
+    },
+    {
+     "q": "Which statement about a series LCR circuit at resonance is NOT correct?",
+     "o": [
+      "The power factor is zero.",
+      "The impedance equals R.",
+      "The current is maximum.",
+      "The voltage and current are in phase.",
+      "The inductive and capacitive reactances are equal."
+     ],
+     "a": 0,
+     "e": "At resonance X_L = X_C, so Z = R (minimum) and the current is maximum. The phase angle is zero, so voltage and current are in phase and the power factor cosφ = 1, not zero. A power factor of zero occurs in a purely inductive or purely capacitive circuit, where the current is wattless.",
+     "l": 2
+    },
+    {
+     "q": "An ideal transformer has 500 turns in the primary and 50 turns in the secondary. The primary is connected to 220 V AC and the secondary delivers 2 A to a load. What is the primary current?",
+     "o": [
+      "0.2 A",
+      "20 A",
+      "2 A",
+      "0.02 A",
+      "0.5 A"
+     ],
+     "a": 0,
+     "e": "V_s = V_p(N_s/N_p) = 220 × 50/500 = 22 V (step-down). For an ideal transformer, power in = power out: 220 × I_p = 22 × 2 = 44 W, so I_p = 0.2 A. The current ratio is the inverse of the voltage ratio. 20 A multiplies instead of dividing by the turns ratio.",
+     "l": 3
+    },
+    {
+     "q": "When an ideal inductor is connected to an AC source, the average power consumed over a cycle is zero because",
+     "o": [
+      "current leads voltage by 90°",
+      "current and voltage are in phase",
+      "the inductor has infinite reactance",
+      "current lags voltage by 90°",
+      "the rms current is zero"
+     ],
+     "a": 3,
+     "e": "In a pure inductor the current lags the voltage by π/2. Average power = V_rms I_rms cosφ with φ = 90°, so P = 0. Energy is stored in the magnetic field during one quarter-cycle and returned in the next; such current is called wattless. Current leads voltage by 90° in a pure capacitor, which also consumes no average power.",
+     "l": 1
+    },
+    {
+     "q": "An electric dipole of moment 2 × 10⁻⁸ C m is aligned with a uniform electric field of 5 × 10⁴ N/C. How much work is required to rotate it through 180°?",
+     "o": [
+      "2 × 10⁻³ J",
+      "1 × 10⁻³ J",
+      "zero",
+      "4 × 10⁻³ J",
+      "5 × 10⁻⁴ J"
+     ],
+     "a": 0,
+     "e": "W = pE(cosθ₁ − cosθ₂) = pE(cos0° − cos180°) = 2pE = 2 × 2 × 10⁻⁸ × 5 × 10⁴ = 2 × 10⁻³ J. 1 × 10⁻³ J is pE, the work for a 90° rotation. 'Zero' is wrong: the dipole moves from stable to unstable equilibrium, and its potential energy rises from −pE to +pE.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uin_phy_optics_modern",
+   "title": "Optics, EM waves, dual nature, atoms and nuclei, semiconductors",
+   "minutes": 9,
+   "summary": [
+    [
+     "Reflection and mirrors",
+     "Mirror formula 1/v + 1/u = 1/f with the New Cartesian sign convention; f = R/2; m = −v/u. A concave mirror forms a virtual erect image only when the object lies between F and P; a convex mirror always gives a virtual, erect, diminished image."
+    ],
+    [
+     "Refraction and lenses",
+     "Snell's law μ₁ sin i = μ₂ sin r. Apparent depth = real depth/μ. Critical angle sin C = 1/μ. Lens formula 1/v − 1/u = 1/f, m = v/u, P = 1/f (dioptre); powers of thin lenses in contact add. Lens-maker's formula depends on the relative refractive index."
+    ],
+    [
+     "Prism and optical instruments",
+     "Prism: μ = sin[(A + δ_m)/2]/sin(A/2); violet deviates most. Simple microscope M = 1 + D/f; compound microscope M ≈ (L/f_o)(D/f_e); telescope M = f_o/f_e with length f_o + f_e in normal adjustment."
+    ],
+    [
+     "Wave optics",
+     "Huygens' principle. YDSE fringe width β = λD/d; I_max/I_min = (a₁ + a₂)²/(a₁ − a₂)². Single slit: minima at a sinθ = nλ, central maximum width 2λD/a. Brewster's law tan i_B = μ; Malus's law I = I₀cos²θ."
+    ],
+    [
+     "Electromagnetic waves",
+     "Displacement current completes Ampère's law. EM waves are transverse, travel at c = 1/√(μ₀ε₀) in vacuum, and E₀ = cB₀. Spectrum from short to long wavelength: γ, X, UV, visible, IR, microwave, radio."
+    ],
+    [
+     "Dual nature of radiation and matter",
+     "Photoelectric effect: K_max = hν − φ = eV₀; intensity changes current, frequency changes K_max. de Broglie λ = h/p = h/√(2mK); for electrons λ ≈ 1.227/√V nm. hc ≈ 1240 eV nm."
+    ],
+    [
+     "Atoms and nuclei",
+     "Bohr model: E_n = −13.6Z²/n² eV, r_n = 0.529n²/Z Å. Lyman (to n = 1, UV), Balmer (to n = 2, visible). R = R₀A^(1/3); binding energy from mass defect (1 u = 931.5 MeV); BE/A peaks near Fe-56. N = N₀(1/2)^(t/T½)."
+    ],
+    [
+     "Semiconductor electronics",
+     "Intrinsic vs extrinsic; pentavalent donors give n-type, trivalent acceptors give p-type. p-n junction: depletion layer, forward and reverse bias. Rectifiers (full-wave ripple at 2f), Zener regulator, logic gates; NAND and NOR are universal."
+    ]
+   ],
+   "mustKnow": [
+    "Use the New Cartesian sign convention: distances measured against the incident light are negative.",
+    "Thin lenses in contact: P = P₁ + P₂; P in dioptres = 1/f in metres.",
+    "Critical angle sin C = 1/μ; TIR only from denser to rarer medium.",
+    "Prism at minimum deviation: μ = sin[(A + δ_m)/2]/sin(A/2).",
+    "YDSE: β = λD/d; amplitude ratio from √(intensity ratio).",
+    "Photoelectric: K_max = hν − φ; intensity affects only the number of photoelectrons.",
+    "de Broglie: λ = h/√(2mK); electron through V volts: λ ≈ 1.227/√V nm.",
+    "Hydrogen energies: −13.6, −3.4, −1.51, −0.85 eV for n = 1, 2, 3, 4.",
+    "Number of α from ΔA/4; then β⁻ from the charge balance.",
+    "Full-wave rectifier ripple frequency = 2 × input frequency; NAND and NOR are universal gates."
+   ],
+   "haps": [
+    {
+     "f": "Intensity ratio 9 : 1 from two slits, I_max : I_min?",
+     "b": "Amplitudes 3 : 1, so (3 + 1)² : (3 − 1)² = 16 : 4 = 4 : 1.",
+     "hot": true
+    },
+    {
+     "f": "Photon energy shortcut?",
+     "b": "E (eV) = 1240/λ (nm). Example: 620 nm → 2.0 eV.",
+     "hot": true
+    },
+    {
+     "f": "Lens in a liquid: what happens to f?",
+     "b": "Use μ_rel = μ_lens/μ_liquid in the lens-maker's formula; glass lens in water (1.5 → 1.125) has f four times larger."
+    },
+    {
+     "f": "Unpolarised light through two polarisers at θ?",
+     "b": "I = (I₀/2)cos²θ."
+    },
+    {
+     "f": "Bohr radius and energy scaling?",
+     "b": "r ∝ n²/Z, E ∝ −Z²/n², v ∝ Z/n."
+    },
+    {
+     "f": "Zener regulator current?",
+     "b": "I_Z = (V_s − V_Z)/R_s − V_Z/R_L."
+    }
+   ],
+   "questions": [
+    {
+     "q": "An object is placed 30 cm in front of a concave mirror of focal length 15 cm. Where is the image formed and what is its nature?",
+     "o": [
+      "At 15 cm in front of the mirror; real, inverted and diminished",
+      "At infinity; highly magnified",
+      "At 30 cm in front of the mirror; real, inverted and of the same size",
+      "At 30 cm behind the mirror; virtual and erect",
+      "At 10 cm in front of the mirror; real and diminished"
+     ],
+     "a": 2,
+     "e": "The object is at the centre of curvature (R = 2f = 30 cm). Mirror formula with signs: 1/v = 1/f − 1/u = −1/15 + 1/30 = −1/30, so v = −30 cm (in front, real). m = −v/u = −1: inverted and same size. An object at F gives an image at infinity; a concave mirror forms a virtual image only when the object is between F and the pole.",
+     "l": 1
+    },
+    {
+     "q": "An object is placed 10 cm in front of a concave mirror of focal length 15 cm. Which describes the image?",
+     "o": [
+      "Real, inverted, 3 times magnified, 30 cm in front of the mirror",
+      "Virtual, erect, 1.5 times magnified, 6 cm behind the mirror",
+      "Real, inverted, same size, 30 cm in front of the mirror",
+      "Virtual, erect, 3 times magnified, 30 cm behind the mirror",
+      "Virtual, erect, 2 times magnified, 20 cm behind the mirror"
+     ],
+     "a": 3,
+     "e": "With u = −10 cm and f = −15 cm: 1/v = 1/f − 1/u = −1/15 + 1/10 = 1/30, so v = +30 cm, i.e. behind the mirror, hence virtual. m = −v/u = −30/(−10) = +3: erect and magnified three times. This is how a shaving or make-up mirror works: the face lies within the focal length.",
+     "l": 2
+    },
+    {
+     "q": "An object is placed 30 cm in front of a convex lens of focal length 20 cm. Where is the image formed?",
+     "o": [
+      "12 cm on the same side; virtual, erect",
+      "60 cm on the other side of the lens; real, inverted, magnified 2 times",
+      "60 cm on the same side; virtual, erect",
+      "20 cm on the other side; real, same size",
+      "40 cm on the other side; real, magnified 1.33 times"
+     ],
+     "a": 1,
+     "e": "Lens formula: 1/v − 1/u = 1/f with u = −30 cm and f = +20 cm gives 1/v = 1/20 − 1/30 = 1/60, so v = +60 cm (real, on the far side). m = v/u = 60/(−30) = −2: inverted and twice the size. The object lies between f and 2f, which always gives a real magnified image beyond 2f.",
+     "l": 2
+    },
+    {
+     "q": "What is the power of a concave lens of focal length 25 cm?",
+     "o": [
+      "+4 D",
+      "−4 D",
+      "−0.25 D",
+      "+0.25 D",
+      "−25 D"
+     ],
+     "a": 1,
+     "e": "Power P = 1/f with f in metres. For a concave (diverging) lens f is negative: f = −0.25 m, so P = −1/0.25 = −4 dioptre. −0.25 D forgets to take the reciprocal; −25 D uses the focal length in centimetres. Spectacles for myopia use such negative-power lenses.",
+     "l": 1
+    },
+    {
+     "q": "Two thin lenses of power +10 D and −6 D are placed in contact. The combination behaves as",
+     "o": [
+      "a diverging lens of focal length 25 cm",
+      "a converging lens of focal length 6.25 cm",
+      "a converging lens of focal length 16 cm",
+      "a diverging lens of focal length 4 cm",
+      "a converging lens of focal length 25 cm"
+     ],
+     "a": 4,
+     "e": "Powers of thin lenses in contact add: P = +10 − 6 = +4 D. Positive power means converging, and f = 1/P = 0.25 m = 25 cm. 6.25 cm corresponds to +16 D (adding magnitudes), and 'diverging' would need a negative total. Adding focal lengths directly is a common error; add powers instead.",
+     "l": 2
+    },
+    {
+     "q": "What is the critical angle for light going from glass of refractive index √2 into air?",
+     "o": [
+      "30°",
+      "60°",
+      "45°",
+      "90°",
+      "41.8°"
+     ],
+     "a": 2,
+     "e": "sin C = 1/μ = 1/√2, so C = 45°. Total internal reflection occurs when light travels from the denser to the rarer medium and the angle of incidence exceeds C. 41.8° is the critical angle for μ = 1.5, a frequent textbook value; 30° would need μ = 2. Optical fibres and the sparkle of diamond rely on total internal reflection.",
+     "l": 1
+    },
+    {
+     "q": "A coin lies at the bottom of a beaker filled with water (μ = 4/3) to a depth of 20 cm. When viewed from directly above, by how much does the coin appear to be raised?",
+     "o": [
+      "15 cm",
+      "20 cm",
+      "5 cm",
+      "26.7 cm",
+      "3.75 cm"
+     ],
+     "a": 2,
+     "e": "For near-normal viewing, apparent depth = real depth/μ = 20/(4/3) = 15 cm. The apparent shift = real − apparent = 20 − 15 = 5 cm, i.e. t(1 − 1/μ). 15 cm is the apparent depth, not the shift; 26.7 cm multiplies by μ instead of dividing. The object appears closer because rays bend away from the normal as they leave water.",
+     "l": 1
+    },
+    {
+     "q": "The angle of a prism is 60° and its angle of minimum deviation is 30°. What is the refractive index of the prism material?",
+     "o": [
+      "√3",
+      "1.5",
+      "2",
+      "√2",
+      "1/√2"
+     ],
+     "a": 3,
+     "e": "μ = sin[(A + δ_m)/2]/sin(A/2) = sin45°/sin30° = (1/√2)/(1/2) = √2 ≈ 1.414. At minimum deviation the ray passes symmetrically through the prism, so r₁ = r₂ = A/2 = 30° and i = e = 45°. √3 would correspond to δ_m = 60°; 1/√2 is less than 1, which is impossible for glass.",
+     "l": 3
+    },
+    {
+     "q": "When white light passes through a glass prism, which colour is deviated the most?",
+     "o": [
+      "Red",
+      "Yellow",
+      "Green",
+      "All colours equally",
+      "Violet"
+     ],
+     "a": 4,
+     "e": "The refractive index of glass is greatest for violet (shortest wavelength) and least for red, so violet is deviated most and red least. This variation of μ with wavelength is dispersion; by Cauchy's relation μ = A + B/λ². In vacuum all colours travel at the same speed, but in glass violet travels slowest.",
+     "l": 1
+    },
+    {
+     "q": "An equiconvex glass lens (μ = 1.5) has radii of curvature 20 cm each and focal length 20 cm in air. What is its focal length when immersed in water (μ = 4/3)?",
+     "o": [
+      "20 cm",
+      "40 cm",
+      "80 cm",
+      "60 cm",
+      "26.7 cm"
+     ],
+     "a": 2,
+     "e": "Lens-maker's formula: 1/f = (μ_rel − 1)(1/R₁ − 1/R₂). In air: (0.5)(2/20) = 1/20, f = 20 cm. In water μ_rel = 1.5/(4/3) = 1.125, so 1/f = 0.125 × 0.1 = 1/80 and f = 80 cm, i.e. four times larger. The lens remains converging because glass is still denser than water.",
+     "l": 3
+    },
+    {
+     "q": "An astronomical telescope has an objective of focal length 100 cm and an eyepiece of focal length 5 cm. In normal adjustment, what are its magnifying power and tube length?",
+     "o": [
+      "20 and 105 cm",
+      "20 and 95 cm",
+      "500 and 105 cm",
+      "0.05 and 105 cm",
+      "25 and 100 cm"
+     ],
+     "a": 0,
+     "e": "In normal adjustment the final image is at infinity: M = f_o/f_e = 100/5 = 20 and the distance between the lenses is f_o + f_e = 105 cm. 500 multiplies the focal lengths, and 0.05 inverts the ratio. A telescope needs a long-focus objective and a short-focus eyepiece, while a compound microscope uses short focal lengths for both.",
+     "l": 2
+    },
+    {
+     "q": "In Young's double-slit experiment, light of wavelength 600 nm is used, the slit separation is 0.3 mm and the screen is 1.2 m away. What is the fringe width?",
+     "o": [
+      "0.24 mm",
+      "24 mm",
+      "2.4 mm",
+      "1.2 mm",
+      "4.8 mm"
+     ],
+     "a": 2,
+     "e": "β = λD/d = (600 × 10⁻⁹ × 1.2)/(0.3 × 10⁻³) = 2.4 × 10⁻³ m = 2.4 mm. Watch the powers of ten: nm is 10⁻⁹ m and mm is 10⁻³ m. 1.2 mm and 4.8 mm are off by a factor of two. If the apparatus were immersed in water the wavelength and hence β would decrease by the factor μ.",
+     "l": 2
+    },
+    {
+     "q": "In a Young's double-slit experiment, the intensities of light from the two slits are in the ratio 9 : 1. What is the ratio of maximum to minimum intensity in the interference pattern?",
+     "o": [
+      "9 : 1",
+      "3 : 1",
+      "4 : 1",
+      "16 : 1",
+      "2 : 1"
+     ],
+     "a": 2,
+     "e": "Intensity ∝ amplitude², so the amplitudes are in the ratio 3 : 1. I_max ∝ (a₁ + a₂)² = 16 and I_min ∝ (a₁ − a₂)² = 4, giving 16 : 4 = 4 : 1. Using the intensity ratio directly (9 : 1) or the amplitude ratio (3 : 1) are typical errors. Equal intensities would give perfectly dark minima.",
+     "l": 3
+    },
+    {
+     "q": "Light of wavelength 500 nm falls normally on a single slit of width 0.2 mm. What is the width of the central maximum on a screen 1 m away?",
+     "o": [
+      "2.5 mm",
+      "10 mm",
+      "0.5 mm",
+      "1.25 mm",
+      "5 mm"
+     ],
+     "a": 4,
+     "e": "The first minima are at sinθ ≈ θ = λ/a on either side, so the central maximum width = 2λD/a = 2 × 500 × 10⁻⁹ × 1/(0.2 × 10⁻³) = 5 × 10⁻³ m = 5 mm. 2.5 mm is the half-width (centre to first minimum). The central maximum is twice as wide as the secondary maxima, and narrowing the slit widens it.",
+     "l": 2
+    },
+    {
+     "q": "At what angle of incidence will light reflected from a glass surface of refractive index √3 be completely plane-polarised?",
+     "o": [
+      "30°",
+      "45°",
+      "53°",
+      "90°",
+      "60°"
+     ],
+     "a": 4,
+     "e": "Brewster's law: tan i_B = μ = √3, so i_B = 60°. At this angle the reflected and refracted rays are perpendicular, and the refracted angle is 30°. 30° is the angle of refraction, not incidence; 53° corresponds to μ ≈ 4/3 (water). The reflected light is polarised perpendicular to the plane of incidence.",
+     "l": 2
+    },
+    {
+     "q": "Unpolarised light of intensity I₀ passes through two polarisers whose transmission axes are at 60° to each other. What is the intensity of the emerging light?",
+     "o": [
+      "I₀/4",
+      "I₀/2",
+      "3I₀/8",
+      "I₀/8",
+      "I₀/16"
+     ],
+     "a": 3,
+     "e": "The first polariser transmits half the unpolarised intensity: I₀/2. By Malus's law the second transmits (I₀/2)cos²60° = (I₀/2)(1/4) = I₀/8. I₀/4 forgets the first halving; 3I₀/8 uses sin²60° instead of cos²60°. With crossed polarisers (90°) no light would emerge.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following electromagnetic radiations has the longest wavelength?",
+     "o": [
+      "Microwaves",
+      "Radio waves",
+      "Infrared rays",
+      "X-rays",
+      "Ultraviolet rays"
+     ],
+     "a": 1,
+     "e": "In order of increasing wavelength: gamma rays, X-rays, ultraviolet, visible, infrared, microwaves, radio waves. Radio waves therefore have the longest wavelength and the lowest frequency and photon energy. All electromagnetic waves travel at c in vacuum, and they are transverse, with E and B perpendicular to each other and to the direction of propagation.",
+     "l": 1
+    },
+    {
+     "q": "In a plane electromagnetic wave in vacuum, the amplitude of the electric field is 60 V/m. What is the amplitude of the magnetic field? (c = 3 × 10⁸ m/s)",
+     "o": [
+      "6 × 10⁻⁷ T",
+      "1.8 × 10¹⁰ T",
+      "2 × 10⁻⁸ T",
+      "5 × 10⁻⁶ T",
+      "2 × 10⁻⁷ T"
+     ],
+     "a": 4,
+     "e": "In an electromagnetic wave E₀ = cB₀, so B₀ = 60/(3 × 10⁸) = 2 × 10⁻⁷ T. 1.8 × 10¹⁰ T results from multiplying by c instead of dividing. The energy is shared equally between the electric and magnetic fields even though B₀ is numerically tiny, because the energy densities are ε₀E²/2 and B²/2μ₀.",
+     "l": 3
+    },
+    {
+     "q": "In the photoelectric effect, increasing the intensity of incident light of fixed frequency (above threshold)",
+     "o": [
+      "increases the maximum kinetic energy of photoelectrons",
+      "increases the stopping potential",
+      "decreases the work function of the metal",
+      "increases the photocurrent but not the maximum kinetic energy of photoelectrons",
+      "makes emission possible even below the threshold frequency"
+     ],
+     "a": 3,
+     "e": "Higher intensity means more photons per second, so more electrons are emitted and the saturation current increases. Each electron still absorbs one photon of energy hν, so K_max = hν − φ and the stopping potential are unchanged. The work function is a property of the metal, and no emission occurs below the threshold frequency however intense the light.",
+     "l": 1
+    },
+    {
+     "q": "Light of wavelength 310 nm falls on a metal surface whose work function is 2.3 eV. What is the stopping potential? (hc = 1240 eV nm)",
+     "o": [
+      "1.7 V",
+      "4.0 V",
+      "2.3 V",
+      "6.3 V",
+      "0.7 V"
+     ],
+     "a": 0,
+     "e": "Photon energy E = 1240/310 = 4.0 eV. Einstein's equation: K_max = E − φ = 4.0 − 2.3 = 1.7 eV, so the stopping potential V₀ = K_max/e = 1.7 V. 4.0 V is the photon energy itself; 6.3 V adds φ instead of subtracting it. The stopping potential is independent of the light's intensity.",
+     "l": 3
+    },
+    {
+     "q": "The work function of a metal is 2.48 eV. What is its threshold wavelength? (hc = 1240 eV nm)",
+     "o": [
+      "248 nm",
+      "400 nm",
+      "620 nm",
+      "500 nm",
+      "310 nm"
+     ],
+     "a": 3,
+     "e": "Threshold: hc/λ₀ = φ, so λ₀ = 1240/2.48 = 500 nm. Light of wavelength longer than 500 nm (lower photon energy) cannot eject electrons, however intense. 248 nm is obtained by dividing 1240 by 5 rather than by 2.48. Remember the handy constant hc ≈ 1240 eV nm, which avoids SI conversions.",
+     "l": 2
+    },
+    {
+     "q": "An electron is accelerated from rest through a potential difference of 100 V. What is its de Broglie wavelength approximately?",
+     "o": [
+      "1.23 nm",
+      "0.123 nm",
+      "12.3 nm",
+      "0.0123 nm",
+      "0.39 nm"
+     ],
+     "a": 1,
+     "e": "For an electron λ = h/√(2meV) ≈ 1.227/√V nm. With V = 100 V, λ ≈ 1.227/10 = 0.1227 nm ≈ 0.123 nm, comparable to atomic spacings, which is why electron diffraction (Davisson–Germer experiment) works with crystals. 1.23 nm forgets the square root; 12.3 nm multiplies by √V.",
+     "l": 2
+    },
+    {
+     "q": "A proton and an alpha particle have the same kinetic energy. What is the ratio of their de Broglie wavelengths (λ_p : λ_α)?",
+     "o": [
+      "1 : 2",
+      "1 : 1",
+      "4 : 1",
+      "√2 : 1",
+      "2 : 1"
+     ],
+     "a": 4,
+     "e": "λ = h/p = h/√(2mK). With equal K, λ ∝ 1/√m. Since m_α = 4m_p, λ_p/λ_α = √(m_α/m_p) = √4 = 2. So λ_p : λ_α = 2 : 1. If instead both were accelerated through the same potential difference, K = qV would differ and the ratio would be 2√2 : 1. Always identify what is equal before using a formula.",
+     "l": 3
+    },
+    {
+     "q": "In Bohr's model, what is the energy of the electron in the n = 2 state of a hydrogen atom?",
+     "o": [
+      "−13.6 eV",
+      "−3.4 eV",
+      "−1.51 eV",
+      "−6.8 eV",
+      "−0.85 eV"
+     ],
+     "a": 1,
+     "e": "E_n = −13.6/n² eV for hydrogen. For n = 2: −13.6/4 = −3.4 eV. −13.6 eV is the ground state, −1.51 eV is n = 3 and −0.85 eV is n = 4. −6.8 eV divides by n rather than n². The negative sign shows that the electron is bound; 3.4 eV is needed to ionise hydrogen from n = 2.",
+     "l": 1
+    },
+    {
+     "q": "What is the energy of the photon emitted when an electron in a hydrogen atom jumps from n = 4 to n = 2?",
+     "o": [
+      "2.55 eV",
+      "12.75 eV",
+      "0.66 eV",
+      "1.89 eV",
+      "3.40 eV"
+     ],
+     "a": 0,
+     "e": "E₄ = −0.85 eV and E₂ = −3.40 eV, so the photon energy is −0.85 − (−3.40) = 2.55 eV (about 486 nm, a blue-green Balmer line). 12.75 eV is the 4 → 1 transition, 1.89 eV is 3 → 2 (red Hα) and 0.66 eV is 4 → 3. All transitions ending at n = 2 form the Balmer series, partly in the visible region.",
+     "l": 2
+    },
+    {
+     "q": "In Bohr's model, what is the ratio of the radius of the n = 2 orbit of He⁺ to the radius of the first orbit of hydrogen?",
+     "o": [
+      "4",
+      "1",
+      "2",
+      "1/2",
+      "8"
+     ],
+     "a": 2,
+     "e": "Bohr radius r_n = 0.529 n²/Z Å. For He⁺ (Z = 2) in n = 2: r = 0.529 × 4/2 = 2 × 0.529 Å. For hydrogen n = 1: 0.529 Å. Ratio = 2. 4 ignores Z, and 1/2 inverts the dependence. Energy scales as Z²/n², so E for He⁺ in n = 2 equals the hydrogen ground-state energy, −13.6 eV.",
+     "l": 3
+    },
+    {
+     "q": "A radioactive sample has a half-life of 5 days. What fraction of the original nuclei has decayed after 20 days?",
+     "o": [
+      "1/16",
+      "3/4",
+      "7/8",
+      "15/16",
+      "1/4"
+     ],
+     "a": 3,
+     "e": "20 days is four half-lives, so the fraction remaining is (1/2)⁴ = 1/16, and the fraction decayed is 1 − 1/16 = 15/16. 1/16 is the remaining fraction (the classic trap when the question asks 'decayed'); 7/8 corresponds to three half-lives. Radioactive decay is exponential: N = N₀e^(−λt), with T½ = 0.693/λ.",
+     "l": 2
+    },
+    {
+     "q": "²³⁸U (Z = 92) decays through a series of α and β⁻ emissions to ²⁰⁶Pb (Z = 82). How many α and β⁻ particles are emitted?",
+     "o": [
+      "8 α and 6 β⁻",
+      "6 α and 8 β⁻",
+      "8 α and 8 β⁻",
+      "10 α and 6 β⁻",
+      "8 α and 4 β⁻"
+     ],
+     "a": 0,
+     "e": "Only α decay changes A (by 4): (238 − 206)/4 = 8 α. Eight α decays alone would lower Z by 16 to 76. Each β⁻ raises Z by 1, so 82 − 76 = 6 β⁻ are needed. Check: Z = 92 − 16 + 6 = 82 ✓. Always find the number of α particles from the mass numbers first.",
+     "l": 3
+    },
+    {
+     "q": "Around which nucleus is the binding energy per nucleon the greatest?",
+     "o": [
+      "²³⁵U",
+      "⁴He",
+      "²H",
+      "⁵⁶Fe",
+      "²⁰⁸Pb"
+     ],
+     "a": 3,
+     "e": "The binding energy per nucleon curve peaks at about 8.8 MeV near A ≈ 56 (iron and nickel), so these nuclei are the most stable. Heavy nuclei such as ²³⁵U (about 7.6 MeV) release energy by fission, and light nuclei such as ²H release energy by fusion, both moving towards the peak. ⁴He is unusually stable for a light nucleus but lies below iron.",
+     "l": 1
+    },
+    {
+     "q": "What is the ratio of the nuclear radii of ²⁷Al and ¹²⁵Te?",
+     "o": [
+      "27 : 125",
+      "3 : 5",
+      "9 : 25",
+      "5 : 3",
+      "1 : 1"
+     ],
+     "a": 1,
+     "e": "Nuclear radius R = R₀A^(1/3). (27)^(1/3) = 3 and (125)^(1/3) = 5, so R_Al : R_Te = 3 : 5. 27 : 125 is the ratio of volumes (∝ A), and 9 : 25 the ratio of surface areas. Because volume ∝ A, nuclear density is the same for all nuclei, about 2.3 × 10¹⁷ kg/m³.",
+     "l": 2
+    },
+    {
+     "q": "Pure silicon is doped with a small amount of phosphorus. The resulting semiconductor is",
+     "o": [
+      "p-type, with holes as majority carriers",
+      "intrinsic",
+      "n-type, with electrons as majority carriers",
+      "n-type, with holes as majority carriers",
+      "an insulator"
+     ],
+     "a": 2,
+     "e": "Phosphorus is pentavalent: four of its valence electrons form covalent bonds with silicon and the fifth becomes nearly free, so phosphorus is a donor and the material is n-type with electrons as majority carriers. Trivalent dopants (boron, aluminium, gallium, indium) create holes and give p-type material. The doped crystal is still electrically neutral overall.",
+     "l": 1
+    },
+    {
+     "q": "The output of a NAND gate is fed into a NOT gate. The combination is equivalent to",
+     "o": [
+      "an AND gate",
+      "an OR gate",
+      "a NOR gate",
+      "an XOR gate",
+      "a NAND gate"
+     ],
+     "a": 0,
+     "e": "NAND = NOT(A·B). Inverting it again gives A·B, which is the AND function. Similarly, NOR followed by NOT gives OR. NAND and NOR are called universal gates because any other gate can be built from them alone; a NOT gate is a NAND with its inputs joined together.",
+     "l": 1
+    },
+    {
+     "q": "A full-wave rectifier is supplied with 50 Hz AC mains. What is the fundamental frequency of the ripple in its output?",
+     "o": [
+      "100 Hz",
+      "50 Hz",
+      "25 Hz",
+      "200 Hz",
+      "zero"
+     ],
+     "a": 0,
+     "e": "A full-wave rectifier conducts during both half-cycles, giving two output pulses per input cycle, so the ripple frequency is 2 × 50 = 100 Hz. A half-wave rectifier gives one pulse per cycle, so its ripple frequency is 50 Hz. The output is unidirectional but pulsating; a capacitor filter smooths it.",
+     "l": 2
+    },
+    {
+     "q": "A Zener diode with V_Z = 6 V is used as a voltage regulator. The supply is 10 V, the series resistor is 200 Ω and the load resistance is 1 kΩ. What current flows through the Zener diode?",
+     "o": [
+      "20 mA",
+      "14 mA",
+      "6 mA",
+      "26 mA",
+      "10 mA"
+     ],
+     "a": 1,
+     "e": "The Zener holds the load voltage at 6 V. The series resistor drops 10 − 6 = 4 V, so the total current is 4/200 = 20 mA. The load current is 6/1000 = 6 mA. The Zener carries the difference: 20 − 6 = 14 mA. The Zener operates in reverse breakdown; if the load current rose, the Zener current would fall to keep V constant.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uin_phy_thermo_waves",
+   "title": "Properties of matter, thermodynamics, kinetic theory, oscillations and waves",
+   "minutes": 9,
+   "summary": [
+    [
+     "Elasticity",
+     "Stress = F/A, strain = ΔL/L; Hooke's law within the elastic limit. Young's modulus Y = FL/(AΔL), bulk modulus B = −ΔP/(ΔV/V), shear modulus. A larger modulus means a more elastic material (steel more elastic than rubber)."
+    ],
+    [
+     "Fluid statics",
+     "Pressure P = P₀ + ρgh. Pascal's law (hydraulic lift F₁/A₁ = F₂/A₂). Archimedes' principle: buoyant force = weight of displaced fluid. Surface tension: excess pressure 2T/r for a drop, 4T/r for a soap bubble; capillary rise h = 2T cosθ/(rρg)."
+    ],
+    [
+     "Fluid dynamics",
+     "Continuity A₁v₁ = A₂v₂. Bernoulli: P + ½ρv² + ρgh = constant along a streamline; Torricelli v = √(2gh). Viscosity: Stokes' force 6πηrv; terminal velocity ∝ r². Reynolds number decides streamline vs turbulent flow."
+    ],
+    [
+     "Thermal properties",
+     "Expansion α : β : γ = 1 : 2 : 3. Calorimetry Q = mcΔT and Q = mL. Conduction H = kAΔT/L; resistances add in series. Stefan–Boltzmann P = σeAT⁴; Wien λ_m T = constant; Newton's law of cooling."
+    ],
+    [
+     "Thermodynamics",
+     "Zeroth law defines temperature; first law Q = ΔU + W. Isothermal (ΔU = 0), adiabatic (Q = 0, PV^γ constant), isobaric (W = PΔV), isochoric (W = 0). Second law; Carnot efficiency 1 − T₂/T₁; refrigerator COP T₂/(T₁ − T₂)."
+    ],
+    [
+     "Kinetic theory",
+     "P = (1/3)ρv_rms²; v_rms = √(3RT/M). Average KE per molecule (3/2)kT. Equipartition: ½kT per degree of freedom; C_v = (f/2)R, γ = 1 + 2/f. Mean free path 1/(√2πd²n)."
+    ],
+    [
+     "Oscillations",
+     "SHM: a = −ω²x, x = A sin(ωt + φ), v = ω√(A² − x²). Spring T = 2π√(m/k); pendulum T = 2π√(l/g). Springs: parallel k₁ + k₂, series k₁k₂/(k₁ + k₂); cutting a spring increases k. Energy ½kA² is constant."
+    ],
+    [
+     "Waves",
+     "v = fλ; on a string v = √(T/μ); sound in gas √(γP/ρ). Standing waves: string f_n = nv/2L; open pipe nv/2L; closed pipe (2n − 1)v/4L, odd harmonics only. Beats f₁ − f₂. Doppler f' = f(v ± v_o)/(v ∓ v_s)."
+    ]
+   ],
+   "mustKnow": [
+    "Extension ΔL = FL/(AY); 1 mm² = 10⁻⁶ m².",
+    "Soap bubble excess pressure 4T/r (two surfaces); drop 2T/r.",
+    "Terminal velocity ∝ r²; n drops merging: R = n^(1/3) r.",
+    "In mixing problems with ice, first check whether all the ice melts.",
+    "First law: Q = ΔU + W with W done by the gas; ΔU = nC_vΔT for any process.",
+    "Adiabatic: PV^γ, TV^(γ−1) constant; monatomic γ = 5/3, rigid diatomic γ = 7/5.",
+    "Carnot efficiency 1 − T₂/T₁; refrigerator COP T₂/(T₁ − T₂); temperatures in kelvin.",
+    "v_rms ∝ √(T/M); use kelvin, never Celsius.",
+    "Spring–mass T independent of g; pendulum T ∝ 1/√g.",
+    "Closed pipe: only odd harmonics; first overtone = 3 × fundamental."
+   ],
+   "haps": [
+    {
+     "f": "γ of a mixture of n₁ mol monatomic and n₂ mol diatomic gas?",
+     "b": "Average C_v by moles: C_v = (n₁·3R/2 + n₂·5R/2)/(n₁ + n₂); then γ = (C_v + R)/C_v. 1 : 1 mixture gives 1.5.",
+     "hot": true
+    },
+    {
+     "f": "Beats increase after waxing the unknown fork: what does it mean?",
+     "b": "Wax lowers frequency; more beats means the unknown was below the standard fork.",
+     "hot": true
+    },
+    {
+     "f": "Ice at 0 °C added to warm water: first step?",
+     "b": "Compare heat to melt all the ice (mL) with heat the water can give up to 0 °C."
+    },
+    {
+     "f": "Spring cut into n equal parts: constant of each part?",
+     "b": "nk (k ∝ 1/length)."
+    },
+    {
+     "f": "Doppler: source vs observer moving at the same speed towards each other?",
+     "b": "Moving source gives a higher frequency f·v/(v − u) than moving observer f(v + u)/v."
+    },
+    {
+     "f": "Thermal conductivity of equal rods in series?",
+     "b": "k_eq = 2k₁k₂/(k₁ + k₂) (same length, same area)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "A steel wire of length 2 m and cross-sectional area 1 mm² is stretched by a force of 100 N. If Young's modulus of steel is 2 × 10¹¹ N/m², what is the extension?",
+     "o": [
+      "0.1 mm",
+      "10 mm",
+      "2 mm",
+      "0.5 mm",
+      "1 mm"
+     ],
+     "a": 4,
+     "e": "Y = (F/A)/(ΔL/L), so ΔL = FL/(AY) = (100 × 2)/(1 × 10⁻⁶ × 2 × 10¹¹) = 200/(2 × 10⁵) = 1 × 10⁻³ m = 1 mm. The main pitfall is converting 1 mm² correctly: 1 mm² = 10⁻⁶ m², not 10⁻³ m². Using 10⁻⁵ or 10⁻⁷ would give 0.1 mm or 10 mm. Extension is proportional to length and inversely proportional to area.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following is more elastic in the physicist's sense?",
+     "o": [
+      "Rubber, because it stretches more easily",
+      "Steel, because it has a larger Young's modulus than rubber",
+      "Rubber, because it has a larger Young's modulus",
+      "Both are equally elastic",
+      "Neither, since both obey Hooke's law"
+     ],
+     "a": 1,
+     "e": "Elasticity is measured by the modulus: the stress needed for a given strain. Steel needs a much larger stress than rubber for the same strain, so its Young's modulus is larger and it is more elastic. Rubber stretches more easily precisely because its modulus is small. This NCERT-based conceptual point appears in NEET statement questions.",
+     "l": 1
+    },
+    {
+     "q": "In a hydraulic lift, the small piston has an area of 10 cm² and the large piston 500 cm². What force on the small piston can support a load of weight 10 000 N on the large piston?",
+     "o": [
+      "20 N",
+      "2000 N",
+      "200 N",
+      "50 N",
+      "500 000 N"
+     ],
+     "a": 2,
+     "e": "By Pascal's law, the pressure is transmitted undiminished: F₁/A₁ = F₂/A₂. F₁ = 10 000 × 10/500 = 200 N. The force multiplication equals the area ratio, here 50. The work done on both sides is the same, however, because the small piston moves 50 times farther. 500 000 N multiplies instead of dividing by the area ratio.",
+     "l": 2
+    },
+    {
+     "q": "Water flows out of a small hole in the side of a large open tank, 5 m below the free surface (g = 10 m/s²). What is the speed of efflux?",
+     "o": [
+      "5 m/s",
+      "50 m/s",
+      "7.07 m/s",
+      "10 m/s",
+      "100 m/s"
+     ],
+     "a": 3,
+     "e": "Torricelli's law, from Bernoulli's equation: v = √(2gh) = √(2 × 10 × 5) = √100 = 10 m/s. This is the same speed a body gains in falling freely through 5 m. 100 m/s is v² rather than v; 7.07 m/s forgets the factor 2. The speed does not depend on the density of the liquid.",
+     "l": 1
+    },
+    {
+     "q": "Water flows through a horizontal pipe whose cross-section narrows from 4 cm² to 1 cm². If the speed in the wider part is 2 m/s, what is the speed in the narrow part?",
+     "o": [
+      "8 m/s",
+      "0.5 m/s",
+      "4 m/s",
+      "2 m/s",
+      "16 m/s"
+     ],
+     "a": 0,
+     "e": "The equation of continuity for an incompressible fluid: A₁v₁ = A₂v₂. v₂ = 4 × 2/1 = 8 m/s. 16 m/s would follow from using the square of the area ratio, which applies to diameters rather than areas. By Bernoulli's principle, the pressure is lower in the narrow, faster section (the principle of the venturimeter).",
+     "l": 1
+    },
+    {
+     "q": "Eight identical small raindrops, each falling with terminal velocity v, coalesce to form one larger drop. What is the terminal velocity of the larger drop?",
+     "o": [
+      "2v",
+      "4v",
+      "8v",
+      "v",
+      "16v"
+     ],
+     "a": 1,
+     "e": "Volume is conserved: 8 × (4/3)πr³ = (4/3)πR³, so R = 2r. By Stokes' law, the terminal velocity v_t = 2r²(ρ − σ)g/(9η) is proportional to r², so it becomes 2² = 4 times larger: 4v. 2v assumes v ∝ r; 8v assumes v ∝ volume. Larger raindrops fall faster, which is why big drops arrive first in a shower.",
+     "l": 3
+    },
+    {
+     "q": "What is the excess pressure inside a soap bubble of radius 1 cm if the surface tension of the soap solution is 0.03 N/m?",
+     "o": [
+      "6 Pa",
+      "3 Pa",
+      "24 Pa",
+      "12 Pa",
+      "1.2 Pa"
+     ],
+     "a": 3,
+     "e": "A soap bubble has two surfaces (inner and outer), so ΔP = 4T/r = 4 × 0.03/0.01 = 12 Pa. 6 Pa is the value 2T/r for a liquid drop or an air bubble inside a liquid, which has only one surface. Smaller bubbles have higher internal pressure, so if two bubbles are connected, the smaller one shrinks into the larger.",
+     "l": 2
+    },
+    {
+     "q": "If the radius of a capillary tube is halved, the height to which water rises in it",
+     "o": [
+      "is halved",
+      "doubles",
+      "becomes four times",
+      "remains the same",
+      "becomes one-fourth"
+     ],
+     "a": 1,
+     "e": "Jurin's law: h = 2T cosθ/(rρg), so h ∝ 1/r. Halving the radius doubles the rise. For mercury the contact angle is obtuse (cosθ < 0), so it is depressed instead of rising. In a tube of insufficient length the liquid does not overflow; it rises to the top and adjusts its meniscus radius.",
+     "l": 1
+    },
+    {
+     "q": "100 g of water at 80 °C is mixed with 300 g of water at 20 °C. Neglecting heat losses, what is the final temperature?",
+     "o": [
+      "35 °C",
+      "50 °C",
+      "40 °C",
+      "30 °C",
+      "65 °C"
+     ],
+     "a": 0,
+     "e": "Heat lost = heat gained: 100 × (80 − T) = 300 × (T − 20). 8000 − 100T = 300T − 6000, so 400T = 14 000 and T = 35 °C. 50 °C is the simple average, valid only for equal masses. The result is a weighted average, so it lies nearer the temperature of the larger mass.",
+     "l": 1
+    },
+    {
+     "q": "100 g of ice at 0 °C is added to 400 g of water at 30 °C. What is the final temperature? (Latent heat of fusion = 80 cal/g, specific heat of water = 1 cal/g °C, no losses)",
+     "o": [
+      "0 °C",
+      "8 °C",
+      "12 °C",
+      "24 °C",
+      "6 °C"
+     ],
+     "a": 1,
+     "e": "Heat available from water cooling to 0 °C: 400 × 30 = 12 000 cal. Heat needed to melt all the ice: 100 × 80 = 8000 cal, so all the ice melts and 4000 cal remain. This heats 500 g of water: ΔT = 4000/500 = 8 °C. 0 °C would be correct only if the heat available were less than 8000 cal; always check this first.",
+     "l": 3
+    },
+    {
+     "q": "For an isotropic solid, the coefficients of linear (α), areal (β) and volume (γ) expansion are related as",
+     "o": [
+      "α : β : γ = 1 : 2 : 3",
+      "α : β : γ = 3 : 2 : 1",
+      "α : β : γ = 1 : 1 : 1",
+      "α : β : γ = 1 : 4 : 9",
+      "α : β : γ = 1 : 3 : 2"
+     ],
+     "a": 0,
+     "e": "For small expansions, an area A = L² grows by a factor (1 + αΔT)² ≈ 1 + 2αΔT, so β = 2α; a volume grows by (1 + αΔT)³ ≈ 1 + 3αΔT, so γ = 3α. Hence α : β : γ = 1 : 2 : 3. The 1 : 4 : 9 option wrongly squares the exponents. Water is an anomaly: it contracts when heated from 0 °C to 4 °C.",
+     "l": 1
+    },
+    {
+     "q": "Two rods of the same length and cross-section, with thermal conductivities k and 2k, are joined end to end (in series). What is the effective thermal conductivity of the combination?",
+     "o": [
+      "4k/3",
+      "3k/2",
+      "3k",
+      "2k/3",
+      "k/2"
+     ],
+     "a": 0,
+     "e": "Thermal resistances add in series: R = L/(kA). Total: L/(kA) + L/(2kA) = 3L/(2kA). The combination has length 2L, so 2L/(k_eq A) = 3L/(2kA), giving k_eq = 4k/3. For equal lengths, k_eq = 2k₁k₂/(k₁ + k₂). 3k/2 is the answer for rods in parallel (equal areas), where conductivities simply average.",
+     "l": 2
+    },
+    {
+     "q": "The wavelength at which a black body emits most strongly is 1.5 μm at 2000 K. What will it be at 3000 K?",
+     "o": [
+      "2.25 μm",
+      "1.5 μm",
+      "1.0 μm",
+      "0.67 μm",
+      "0.5 μm"
+     ],
+     "a": 2,
+     "e": "Wien's displacement law: λ_m T = constant. λ₂ = 1.5 × 2000/3000 = 1.0 μm. 2.25 μm uses direct instead of inverse proportionality. Hotter bodies peak at shorter wavelengths, which is why a heated iron glows red, then orange, then nearly white. The total power would rise as T⁴ (Stefan–Boltzmann law).",
+     "l": 2
+    },
+    {
+     "q": "A gas absorbs 500 J of heat and does 200 J of work on its surroundings. What is the change in its internal energy?",
+     "o": [
+      "+700 J",
+      "+300 J",
+      "+500 J",
+      "+200 J",
+      "−300 J"
+     ],
+     "a": 1,
+     "e": "First law of thermodynamics: Q = ΔU + W, with Q = +500 J (absorbed) and W = +200 J (done by the gas). ΔU = 500 − 200 = +300 J. 700 J adds the work instead of subtracting it; that sign error arises when work done on the gas is confused with work done by the gas. The first law is a statement of energy conservation.",
+     "l": 1
+    },
+    {
+     "q": "For an ideal gas undergoing an isothermal process, consider: I. The change in internal energy is zero. II. The heat absorbed equals the work done by the gas. III. PV remains constant. Which statements are correct?",
+     "o": [
+      "I only",
+      "I and II only",
+      "I, II and III",
+      "II and III only",
+      "III only"
+     ],
+     "a": 2,
+     "e": "The internal energy of an ideal gas depends only on temperature, so ΔU = 0 at constant T (I). By the first law, Q = W (II). Boyle's law gives PV = nRT = constant (III). Work done in an isothermal expansion is W = nRT ln(V₂/V₁). In contrast, in an adiabatic process Q = 0 and PV^γ is constant.",
+     "l": 2
+    },
+    {
+     "q": "An ideal monatomic gas is compressed adiabatically to one-eighth of its initial volume. If its initial temperature is T, what is its final temperature?",
+     "o": [
+      "8T",
+      "2T",
+      "4T",
+      "16T",
+      "32T"
+     ],
+     "a": 2,
+     "e": "For an adiabatic process TV^(γ−1) = constant. For a monatomic gas γ = 5/3, so γ − 1 = 2/3. T₂ = T(V₁/V₂)^(2/3) = T × 8^(2/3) = 4T. 32T is the pressure ratio, since P ∝ V^(−γ) gives 8^(5/3) = 32. 8T would be the result of Charles's or Boyle's reasoning, which does not apply to an adiabatic process.",
+     "l": 3
+    },
+    {
+     "q": "A Carnot engine works between a source at 500 K and a sink at 300 K. What is its efficiency?",
+     "o": [
+      "60%",
+      "50%",
+      "25%",
+      "66.7%",
+      "40%"
+     ],
+     "a": 4,
+     "e": "η = 1 − T₂/T₁ = 1 − 300/500 = 0.4 = 40%. Temperatures must be absolute (kelvin). 60% is T₂/T₁ itself; 66.7% is (T₁ − T₂)/T₂. No real engine operating between these temperatures can exceed 40% (Carnot's theorem), and efficiency approaches 100% only if the sink is at absolute zero.",
+     "l": 2
+    },
+    {
+     "q": "A Carnot refrigerator keeps its interior at 270 K while the room is at 300 K. What is its coefficient of performance?",
+     "o": [
+      "10",
+      "0.1",
+      "9",
+      "0.9",
+      "11"
+     ],
+     "a": 2,
+     "e": "For a refrigerator, COP β = Q₂/W = T₂/(T₁ − T₂) = 270/30 = 9. 10 is T₁/(T₁ − T₂), the coefficient of performance of a heat pump used for heating; 0.1 is the efficiency of a Carnot engine between these temperatures. COP can exceed 1, because the refrigerator moves heat rather than creating it.",
+     "l": 3
+    },
+    {
+     "q": "A gas expands at a constant pressure of 1 × 10⁵ Pa from 1 L to 3 L. How much work does it do?",
+     "o": [
+      "2 × 10⁵ J",
+      "300 J",
+      "100 J",
+      "200 J",
+      "20 J"
+     ],
+     "a": 3,
+     "e": "For an isobaric process W = PΔV = 1 × 10⁵ × (3 − 1) × 10⁻³ m³ = 200 J. 1 L = 10⁻³ m³; forgetting this conversion gives 2 × 10⁵ J. 300 J uses the final volume instead of the change. On a P–V diagram the work is the area of the rectangle under the horizontal line.",
+     "l": 1
+    },
+    {
+     "q": "The temperature of a gas is raised from 27 °C to 927 °C. By what factor does the rms speed of its molecules increase?",
+     "o": [
+      "4",
+      "√2",
+      "34.3",
+      "2",
+      "1/2"
+     ],
+     "a": 3,
+     "e": "v_rms = √(3RT/M) ∝ √T, with T in kelvin. 27 °C = 300 K and 927 °C = 1200 K, a factor of 4, so v_rms doubles. 34.3 comes from using Celsius temperatures (927/27); 4 forgets the square root. The average kinetic energy per molecule, (3/2)kT, increases by the factor 4.",
+     "l": 2
+    },
+    {
+     "q": "What is the ratio of specific heats γ = C_p/C_v for a diatomic ideal gas at room temperature (rigid molecules)?",
+     "o": [
+      "5/3",
+      "4/3",
+      "7/5",
+      "9/7",
+      "3/2"
+     ],
+     "a": 2,
+     "e": "A rigid diatomic molecule has 5 degrees of freedom (3 translational, 2 rotational). By equipartition, C_v = (5/2)R and C_p = C_v + R = (7/2)R, so γ = 7/5 = 1.4. 5/3 is for a monatomic gas (3 degrees of freedom); 4/3 is for a non-linear polyatomic gas (6). If vibrations were active, γ would be lower (9/7).",
+     "l": 1
+    },
+    {
+     "q": "One mole of a monatomic ideal gas is mixed with one mole of a rigid diatomic ideal gas. What is γ for the mixture?",
+     "o": [
+      "1.4",
+      "1.67",
+      "1.53",
+      "1.33",
+      "1.5"
+     ],
+     "a": 4,
+     "e": "Average C_v = [1 × (3/2)R + 1 × (5/2)R]/2 = 2R. C_p = C_v + R = 3R. γ = C_p/C_v = 3R/2R = 1.5. Averaging the individual γ values (1.67 and 1.4) gives about 1.53, which is wrong because γ is a ratio, not an additive quantity; always average C_v weighted by moles.",
+     "l": 3
+    },
+    {
+     "q": "At constant temperature, the pressure of a gas is doubled. What happens to the mean free path of its molecules?",
+     "o": [
+      "It doubles.",
+      "It remains the same.",
+      "It becomes half.",
+      "It becomes four times.",
+      "It becomes one-fourth."
+     ],
+     "a": 2,
+     "e": "Mean free path λ = 1/(√2 πd²n) = kT/(√2 πd²P). At constant T, doubling P doubles the number density n, so λ halves. The molecules are packed more closely and collide more often. The mean free path does not depend on the molecular speed directly but on how many molecules there are per unit volume.",
+     "l": 2
+    },
+    {
+     "q": "A particle executes SHM according to x = 5 sin(4πt + π/6), where x is in cm and t in s. What are its amplitude and period?",
+     "o": [
+      "5 cm and 2 s",
+      "4π cm and 0.5 s",
+      "5 cm and 4 s",
+      "5 cm and 0.5 s",
+      "10 cm and 0.25 s"
+     ],
+     "a": 3,
+     "e": "Compare with x = A sin(ωt + φ): A = 5 cm and ω = 4π rad/s. Period T = 2π/ω = 2π/4π = 0.5 s, and frequency 2 Hz. 2 s would need ω = π rad/s; 10 cm is the total path between extreme positions (2A). The phase constant π/6 only fixes where the particle starts.",
+     "l": 1
+    },
+    {
+     "q": "A particle performs SHM with amplitude 0.1 m and angular frequency 10 rad/s. What is its speed when it is at x = 0.05 m from the mean position?",
+     "o": [
+      "1 m/s",
+      "about 0.87 m/s (√3/2 m/s)",
+      "0.5 m/s",
+      "0.75 m/s",
+      "0.25 m/s"
+     ],
+     "a": 1,
+     "e": "v = ω√(A² − x²) = 10 × √(0.01 − 0.0025) = 10 × √0.0075 = 10 × 0.0866 ≈ 0.87 m/s. Equivalently, at x = A/2, v = (√3/2)v_max, with v_max = ωA = 1 m/s. 0.5 m/s wrongly assumes the speed falls linearly with displacement. At x = A/2 the kinetic energy is 3/4 of the total energy.",
+     "l": 3
+    },
+    {
+     "q": "A 1 kg mass is attached to a spring of force constant 100π² N/m and set into oscillation on a smooth horizontal surface. What is the period of oscillation?",
+     "o": [
+      "2 s",
+      "0.02 s",
+      "0.1 s",
+      "0.4 s",
+      "0.2 s"
+     ],
+     "a": 4,
+     "e": "T = 2π√(m/k) = 2π√(1/(100π²)) = 2π/(10π) = 0.2 s. 0.1 s forgets the 2π; 2 s inverts the ratio m/k. The period of a spring–mass system is independent of the amplitude and of g; it would be the same if the spring hung vertically or the system were taken to the Moon.",
+     "l": 2
+    },
+    {
+     "q": "A mass attached to a spring oscillates with period T. The spring is cut into two equal halves, and the same mass is attached to both halves connected in parallel. What is the new period?",
+     "o": [
+      "T/4",
+      "2T",
+      "T",
+      "T/√2",
+      "T/2"
+     ],
+     "a": 4,
+     "e": "Spring constant is inversely proportional to length, so each half has constant 2k. Two springs in parallel give 2k + 2k = 4k. Since T ∝ 1/√k, the new period is T/√4 = T/2. T/√2 would result from using a single half-spring, and T/4 from forgetting the square root.",
+     "l": 3
+    },
+    {
+     "q": "A simple pendulum has a period of 2 s on the Earth. What would its period be on the Moon, where g is one-sixth of its value on the Earth?",
+     "o": [
+      "12 s",
+      "2/√6 s",
+      "2 s",
+      "2√6 s (about 4.9 s)",
+      "1/3 s"
+     ],
+     "a": 3,
+     "e": "T = 2π√(l/g), so T ∝ 1/√g. Reducing g to g/6 multiplies T by √6: T = 2√6 ≈ 4.9 s. 12 s assumes T ∝ 1/g; 2 s would be correct for a spring–mass system, whose period does not depend on g. A pendulum clock therefore runs slow on the Moon.",
+     "l": 2
+    },
+    {
+     "q": "Newton's formula for the speed of sound in a gas gave a value lower than the observed one. Laplace corrected it by assuming that the propagation of sound is",
+     "o": [
+      "isothermal",
+      "isobaric",
+      "isochoric",
+      "cyclic",
+      "adiabatic"
+     ],
+     "a": 4,
+     "e": "Newton assumed isothermal compressions, v = √(P/ρ), which gives about 280 m/s in air. Laplace argued that compressions and rarefactions are too rapid for heat exchange, so the process is adiabatic: v = √(γP/ρ) ≈ 331 m/s at 0 °C, matching experiment. Speed of sound in a gas is independent of pressure at constant temperature and proportional to √T.",
+     "l": 1
+    },
+    {
+     "q": "A wave is described by y = 0.02 sin 2π(50t − 0.5x), with x and y in metres and t in seconds. What is the speed of the wave?",
+     "o": [
+      "25 m/s",
+      "50 m/s",
+      "0.01 m/s",
+      "100 m/s",
+      "200 m/s"
+     ],
+     "a": 3,
+     "e": "Compare with y = A sin 2π(t/T − x/λ): frequency f = 50 Hz and 1/λ = 0.5 m⁻¹, so λ = 2 m. Speed v = fλ = 50 × 2 = 100 m/s (also ω/k = 100π/π). 25 m/s multiplies f by 0.5 instead of dividing; 0.02 m is the amplitude, which has no effect on speed. The wave travels in the +x direction.",
+     "l": 2
+    },
+    {
+     "q": "A string fixed at both ends is 0.5 m long, and waves travel on it at 200 m/s. What is the frequency of its third harmonic?",
+     "o": [
+      "200 Hz",
+      "400 Hz",
+      "300 Hz",
+      "1200 Hz",
+      "600 Hz"
+     ],
+     "a": 4,
+     "e": "For a string fixed at both ends, f_n = nv/(2L). The fundamental is f₁ = 200/(2 × 0.5) = 200 Hz, so the third harmonic is 3 × 200 = 600 Hz. 400 Hz is the second harmonic (first overtone). All integer harmonics are present on a string, unlike in a pipe closed at one end, where only odd harmonics exist.",
+     "l": 2
+    },
+    {
+     "q": "A pipe 17 cm long is closed at one end. If the speed of sound is 340 m/s, what is the frequency of its first overtone?",
+     "o": [
+      "1500 Hz",
+      "1000 Hz",
+      "500 Hz",
+      "2000 Hz",
+      "750 Hz"
+     ],
+     "a": 0,
+     "e": "For a pipe closed at one end, f₁ = v/(4L) = 340/(4 × 0.17) = 500 Hz, and only odd harmonics are present. The first overtone is therefore the third harmonic: 3 × 500 = 1500 Hz. 1000 Hz assumes even harmonics exist (true for an open pipe, whose fundamental would be 1000 Hz). Overtone number and harmonic number differ.",
+     "l": 3
+    },
+    {
+     "q": "A tuning fork of 256 Hz produces 4 beats per second with another fork. When the second fork is loaded with a little wax, the beats increase to 6 per second. What was the original frequency of the second fork?",
+     "o": [
+      "252 Hz",
+      "260 Hz",
+      "256 Hz",
+      "250 Hz",
+      "262 Hz"
+     ],
+     "a": 0,
+     "e": "Four beats means the unknown is 256 ± 4, i.e. 252 or 260 Hz. Loading with wax lowers its frequency. If it were 260 Hz, lowering it would bring it closer to 256 Hz and reduce the beats; if it is 252 Hz, lowering it moves it away and increases the beats, as observed. So the frequency is 252 Hz. Filing a prong would raise the frequency instead.",
+     "l": 3
+    },
+    {
+     "q": "A source emitting sound of 500 Hz moves towards a stationary observer at 34 m/s. If the speed of sound is 340 m/s, what frequency does the observer hear?",
+     "o": [
+      "550 Hz",
+      "about 556 Hz",
+      "450 Hz",
+      "455 Hz",
+      "500 Hz"
+     ],
+     "a": 1,
+     "e": "Doppler effect with a moving source: f' = f × v/(v − v_s) = 500 × 340/306 ≈ 555.6 Hz. 550 Hz is the result when the observer moves towards a stationary source at the same speed: f(v + v_o)/v = 500 × 374/340. The two cases are not symmetric. 450 Hz and 455 Hz are for motion away.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

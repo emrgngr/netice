@@ -1,0 +1,1588 @@
+{
+ "id": "u_id_utbk",
+ "name": "Persiapan UTBK-SNBT",
+ "color": "0xFF9E2236",
+ "topics": [
+  {
+   "id": "uid_utbk_penalaran",
+   "title": "Penalaran Umum (induktif, deduktif, kuantitatif) dan Pengetahuan dan Pemahaman Umum",
+   "minutes": 9,
+   "summary": [
+    [
+     "Posisi subtes dalam UTBK",
+     "Penalaran Umum dan Pengetahuan dan Pemahaman Umum termasuk Tes Potensi Skolastik (TPS). Menurut informasi SNPMB untuk UTBK-SNBT 2026, Penalaran Umum berisi 30 soal yang terbagi rata atas penalaran induktif, deduktif, dan kuantitatif, sedangkan Pengetahuan dan Pemahaman Umum berisi 20 soal. Soal tidak menguji hafalan pelajaran, tetapi kemampuan berpikir logis dan memahami bahasa."
+    ],
+    [
+     "Penalaran deduktif",
+     "Deduksi menarik simpulan yang pasti dari premis. Pola utama: modus ponens (p → q, p, maka q), modus tollens (p → q, bukan q, maka bukan p), dan silogisme (p → q, q → r, maka p → r). Simpulan deduktif tidak boleh melampaui isi premis; jika premis hanya menyebut 'sebagian', simpulan juga hanya 'sebagian'."
+    ],
+    [
+     "Ingkaran dan kesetaraan",
+     "Ingkaran 'semua A adalah B' adalah 'ada A yang bukan B'. Ingkaran 'jika p maka q' adalah 'p dan bukan q'. Implikasi setara dengan kontraposisinya (jika bukan q maka bukan p), tetapi tidak setara dengan konvers (q → p) atau invers (bukan p → bukan q)."
+    ],
+    [
+     "Penalaran analitis",
+     "Soal penataan posisi, jadwal, dan urutan diselesaikan dengan tabel atau diagram. Tulis syarat yang paling mengikat lebih dulu, uji semua kemungkinan, lalu bedakan pernyataan yang 'pasti benar', 'mungkin benar', dan 'pasti salah'."
+    ],
+    [
+     "Penalaran induktif",
+     "Induksi menarik generalisasi atau pola dari kasus khusus. Bentuknya antara lain deret angka dan huruf, analogi, generalisasi dari data, serta hubungan sebab-akibat. Simpulan induktif bersifat mungkin; pilihan terbaik adalah yang paling didukung data tanpa melebih-lebihkan."
+    ],
+    [
+     "Memperkuat dan memperlemah argumen",
+     "Untuk memperkuat, cari informasi yang menutup penjelasan alternatif atau menambah bukti hubungan sebab-akibat. Untuk memperlemah, cari faktor ketiga, data pembanding yang berlawanan, atau bukti bahwa sebab tidak mendahului akibat. Korelasi belum tentu kausalitas."
+    ],
+    [
+     "Penalaran kuantitatif",
+     "Soal kuantitatif dalam Penalaran Umum memakai hitungan sederhana: persentase, rata-rata, perbandingan, kecepatan, kerja bersama, dan himpunan. Tantangannya ada pada membaca informasi dengan teliti dan menyusun model, bukan pada rumus yang rumit."
+    ],
+    [
+     "Pengetahuan dan Pemahaman Umum",
+     "Subtes ini mengukur penguasaan kosakata dan pemahaman bacaan umum: makna kata dalam konteks, sinonim, antonim, relasi makna (hiponim, meronim), makna imbuhan, ungkapan, ide pokok, dan rujukan kata. Makna kata selalu ditentukan oleh konteks kalimat."
+    ],
+    [
+     "Strategi waktu",
+     "Waktu per soal sempit, jadi kerjakan dulu soal yang cepat (deret, silogisme pendek, sinonim), tandai soal penataan yang panjang, lalu kembali. Penilaian UTBK memakai teori respons butir dan tidak ada pengurangan nilai untuk jawaban salah, sehingga jangan ada soal yang dibiarkan kosong."
+    ]
+   ],
+   "mustKnow": [
+    "Modus ponens: p → q dan p, maka q; modus tollens: p → q dan bukan q, maka bukan p.",
+    "Silogisme: p → q dan q → r, maka p → r.",
+    "Ingkaran 'semua A adalah B' adalah 'ada (sebagian) A yang bukan B'.",
+    "Ingkaran 'jika p maka q' adalah 'p dan bukan q'.",
+    "p → q setara dengan kontraposisi bukan q → bukan p, dan juga setara dengan 'bukan p atau q'.",
+    "Simpulan deduktif tidak boleh lebih luas daripada premisnya ('sebagian' tidak menjadi 'semua').",
+    "Dalam soal penataan, bedakan 'pasti benar', 'mungkin benar', dan 'pasti salah'.",
+    "Deret: periksa selisih, selisih tingkat dua, rasio, dan pola berselang-seling.",
+    "Korelasi belum tentu sebab-akibat; cari faktor ketiga.",
+    "Makna kata ditentukan konteks: ganti kata dengan pilihan jawaban lalu baca ulang kalimatnya."
+   ],
+   "haps": [
+    {
+     "f": "Jika p maka q. Bukan q. Simpulannya?",
+     "b": "Bukan p (modus tollens).",
+     "hot": true
+    },
+    {
+     "f": "Ingkaran 'Semua siswa membawa bekal'?",
+     "b": "Ada siswa yang tidak membawa bekal.",
+     "hot": true
+    },
+    {
+     "f": "Ingkaran 'Jika hujan, jalan licin'?",
+     "b": "Hujan dan jalan tidak licin."
+    },
+    {
+     "f": "Deret 2, 5, 11, 23, ... polanya?",
+     "b": "Dikali 2 lalu ditambah 1; suku berikutnya 47."
+    },
+    {
+     "f": "Hiponim, meronim, sinonim: 'mawar–bunga', 'roda–sepeda'?",
+     "b": "Mawar–bunga hiponim (jenis–golongan); roda–sepeda meronim (bagian–keseluruhan)."
+    },
+    {
+     "f": "Cara cepat memperlemah klaim sebab-akibat?",
+     "b": "Tunjukkan faktor ketiga yang menyebabkan keduanya, atau kasus sebab tanpa akibat."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Semua siswa yang masuk ruang laboratorium kimia memakai jas laboratorium. Dodi tidak memakai jas laboratorium. Simpulan yang paling tepat adalah ...",
+     "o": [
+      "Dodi tidak masuk ruang laboratorium kimia.",
+      "Dodi masuk ruang laboratorium kimia tanpa izin.",
+      "Semua siswa yang memakai jas laboratorium masuk ruang laboratorium kimia.",
+      "Dodi mungkin masuk ruang laboratorium kimia.",
+      "Sebagian siswa di laboratorium kimia tidak memakai jas."
+     ],
+     "a": 0,
+     "e": "Premis berbentuk 'jika masuk laboratorium, memakai jas' (p → q). Dodi tidak memakai jas (bukan q), sehingga dengan modus tollens disimpulkan Dodi tidak masuk laboratorium. Pilihan tentang 'tanpa izin' dan 'sebagian siswa tidak memakai jas' bertentangan dengan premis; 'mungkin masuk' mengabaikan kepastian modus tollens; pembalikan 'semua yang memakai jas masuk laboratorium' adalah konvers yang tidak sah.",
+     "l": 1
+    },
+    {
+     "q": "Jika hujan turun deras, jalan di depan sekolah tergenang. Jika jalan di depan sekolah tergenang, bus sekolah terlambat. Hari ini bus sekolah tidak terlambat. Simpulan yang sah adalah ...",
+     "o": [
+      "Bus sekolah tidak pernah terlambat.",
+      "Hari ini hujan turun deras.",
+      "Hari ini jalan tergenang tetapi bus tidak terlambat.",
+      "Hari ini hujan tidak turun deras.",
+      "Hari ini hujan turun, tetapi tidak deras sehingga jalan tergenang."
+     ],
+     "a": 3,
+     "e": "Dari silogisme diperoleh 'jika hujan deras, bus terlambat'. Fakta bahwa bus tidak terlambat (bukan akibat) memberi simpulan dengan modus tollens: hujan tidak turun deras. Pilihan 'jalan tergenang tetapi bus tidak terlambat' melanggar premis kedua; 'tidak pernah terlambat' adalah generalisasi berlebihan; pilihan terakhir justru menyatakan jalan tergenang, yang mengharuskan bus terlambat.",
+     "l": 2
+    },
+    {
+     "q": "Semua anggota klub fotografi memiliki kamera. Sebagian anggota klub fotografi adalah siswa kelas XII. Simpulan yang paling tepat adalah ...",
+     "o": [
+      "Sebagian siswa kelas XII memiliki kamera.",
+      "Semua pemilik kamera adalah anggota klub fotografi.",
+      "Semua siswa kelas XII memiliki kamera.",
+      "Sebagian siswa kelas XII tidak memiliki kamera.",
+      "Tidak ada siswa kelas XII yang memiliki kamera."
+     ],
+     "a": 0,
+     "e": "Siswa kelas XII yang menjadi anggota klub pasti memiliki kamera, karena semua anggota memiliki kamera. Jadi, sebagian siswa kelas XII memiliki kamera. 'Semua siswa kelas XII' terlalu luas; 'semua pemilik kamera adalah anggota' adalah konvers; 'sebagian siswa kelas XII tidak memiliki kamera' mungkin saja benar tetapi tidak dapat dipastikan dari premis; pilihan terakhir bertentangan dengan premis.",
+     "l": 2
+    },
+    {
+     "q": "Ingkaran dari pernyataan 'Semua kota di provinsi itu memiliki bandara' adalah ...",
+     "o": [
+      "Semua bandara berada di kota provinsi itu.",
+      "Semua kota di provinsi itu tidak memiliki bandara.",
+      "Tidak ada kota di provinsi itu yang memiliki bandara.",
+      "Ada kota di provinsi itu yang tidak memiliki bandara.",
+      "Sebagian kota di provinsi itu memiliki bandara."
+     ],
+     "a": 3,
+     "e": "Pernyataan 'semua A adalah B' cukup dibantah oleh satu contoh A yang bukan B. Karena itu ingkarannya adalah 'ada kota yang tidak memiliki bandara'. 'Semua kota tidak memiliki bandara' dan 'tidak ada kota yang memiliki bandara' terlalu kuat (keduanya sama maknanya); 'sebagian kota memiliki bandara' tidak membantah pernyataan awal; pilihan terakhir mengubah subjek pernyataan.",
+     "l": 1
+    },
+    {
+     "q": "Ingkaran dari pernyataan 'Jika harga cabai naik, pedagang mengurangi stok' adalah ...",
+     "o": [
+      "Harga cabai tidak naik dan pedagang mengurangi stok.",
+      "Jika harga cabai tidak naik, pedagang tidak mengurangi stok.",
+      "Harga cabai tidak naik atau pedagang mengurangi stok.",
+      "Jika pedagang mengurangi stok, harga cabai naik.",
+      "Harga cabai naik dan pedagang tidak mengurangi stok."
+     ],
+     "a": 4,
+     "e": "Implikasi p → q hanya salah ketika p benar dan q salah. Karena itu ingkarannya adalah 'p dan bukan q': harga cabai naik dan pedagang tidak mengurangi stok. 'Jika tidak naik, tidak mengurangi' adalah invers; 'tidak naik atau mengurangi stok' justru setara dengan pernyataan awal; 'jika mengurangi stok, harga naik' adalah konvers; pilihan terakhir bukan bentuk ingkaran.",
+     "l": 2
+    },
+    {
+     "q": "Pernyataan yang setara dengan 'Jika sebuah bilangan habis dibagi 6, bilangan itu genap' adalah ...",
+     "o": [
+      "Jika sebuah bilangan tidak genap, bilangan itu tidak habis dibagi 6.",
+      "Sebuah bilangan genap jika dan hanya jika habis dibagi 6.",
+      "Jika sebuah bilangan genap, bilangan itu habis dibagi 6.",
+      "Sebuah bilangan habis dibagi 6 dan tidak genap.",
+      "Jika sebuah bilangan tidak habis dibagi 6, bilangan itu tidak genap."
+     ],
+     "a": 0,
+     "e": "Implikasi setara dengan kontraposisinya: 'jika bukan q maka bukan p', yaitu jika bilangan tidak genap, bilangan itu tidak habis dibagi 6. Konvers (genap → habis dibagi 6) salah, misalnya 4 genap tetapi tidak habis dibagi 6. Invers juga salah (8 tidak habis dibagi 6 tetapi genap). Pilihan 'habis dibagi 6 dan tidak genap' adalah ingkaran, sedangkan biimplikasi terlalu kuat.",
+     "l": 3
+    },
+    {
+     "q": "Ayu, Bima, Citra, Dewi, dan Eka duduk berjajar dari kiri ke kanan. Bima duduk tepat di sebelah kanan Ayu. Citra duduk paling kanan. Eka duduk tepat di sebelah kiri Dewi. Dewi dan Ayu tidak duduk di ujung. Siapa yang duduk di kursi tengah?",
+     "o": [
+      "Eka",
+      "Bima",
+      "Dewi",
+      "Citra",
+      "Ayu"
+     ],
+     "a": 4,
+     "e": "Citra di kursi 5, sehingga kursi 1–4 diisi pasangan Ayu–Bima dan pasangan Eka–Dewi. Ada dua susunan: Ayu, Bima, Eka, Dewi atau Eka, Dewi, Ayu, Bima. Susunan pertama menempatkan Ayu di ujung kiri, padahal Ayu tidak di ujung. Jadi urutannya Eka, Dewi, Ayu, Bima, Citra, dan kursi tengah (ke-3) ditempati Ayu.",
+     "l": 3
+    },
+    {
+     "q": "Fajar lebih tinggi daripada Gita. Hana lebih pendek daripada Gita, tetapi lebih tinggi daripada Indra. Joko lebih tinggi daripada Fajar. Siapakah yang tertinggi kedua?",
+     "o": [
+      "Fajar",
+      "Indra",
+      "Gita",
+      "Joko",
+      "Hana"
+     ],
+     "a": 0,
+     "e": "Susun dari yang tertinggi: Joko lebih tinggi daripada Fajar, Fajar lebih tinggi daripada Gita, Gita lebih tinggi daripada Hana, dan Hana lebih tinggi daripada Indra. Urutannya Joko, Fajar, Gita, Hana, Indra, sehingga tertinggi kedua adalah Fajar. Joko tertinggi, Gita ketiga, Hana keempat, dan Indra terpendek.",
+     "l": 2
+    },
+    {
+     "q": "Tidak ada reptil yang berdarah panas. Semua kadal adalah reptil. Simpulan yang tepat adalah ...",
+     "o": [
+      "Semua hewan berdarah dingin adalah kadal.",
+      "Sebagian reptil bukan kadal dan berdarah panas.",
+      "Tidak ada kadal yang berdarah panas.",
+      "Semua reptil adalah kadal.",
+      "Sebagian kadal berdarah panas."
+     ],
+     "a": 2,
+     "e": "Kadal termasuk himpunan reptil, dan himpunan reptil sama sekali terpisah dari himpunan hewan berdarah panas. Akibatnya tidak ada kadal yang berdarah panas. 'Sebagian kadal berdarah panas' dan 'sebagian reptil berdarah panas' melanggar premis pertama; 'semua hewan berdarah dingin adalah kadal' dan 'semua reptil adalah kadal' membalik hubungan himpunan.",
+     "l": 1
+    },
+    {
+     "q": "Sebuah lembaga kursus mengadakan satu kelas setiap hari Senin sampai Jumat: Matematika, Fisika, Kimia, Biologi, dan Bahasa. Kimia diadakan sehari setelah Fisika. Biologi diadakan hari Jumat. Matematika tidak diadakan hari Senin. Bahasa diadakan sebelum Fisika. Pernyataan yang pasti benar adalah ...",
+     "o": [
+      "Kelas Bahasa diadakan hari Senin.",
+      "Kelas Fisika diadakan hari Selasa.",
+      "Kelas Kimia diadakan hari Rabu.",
+      "Kelas Matematika diadakan hari Kamis.",
+      "Kelas Matematika diadakan hari Rabu."
+     ],
+     "a": 0,
+     "e": "Jumat untuk Biologi. Senin tidak mungkin Matematika, tidak mungkin Fisika (Bahasa harus sebelumnya), dan tidak mungkin Kimia (harus setelah Fisika), jadi Senin pasti Bahasa. Selasa–Kamis dapat berupa Fisika–Kimia–Matematika atau Matematika–Fisika–Kimia. Karena ada dua susunan, Matematika Kamis, Fisika Selasa, dan Kimia Rabu hanya mungkin benar, sedangkan Matematika Rabu pasti salah.",
+     "l": 3
+    },
+    {
+     "q": "Suku berikutnya dari deret 2, 5, 11, 23, 47, ... adalah ...",
+     "o": [
+      "93",
+      "95",
+      "94",
+      "71",
+      "96"
+     ],
+     "a": 1,
+     "e": "Setiap suku diperoleh dengan mengalikan suku sebelumnya dengan 2 lalu menambah 1: 2·2 + 1 = 5, 5·2 + 1 = 11, 11·2 + 1 = 23, 23·2 + 1 = 47. Suku berikutnya 47·2 + 1 = 95. Angka 94 lupa menambah 1, 93 mengurangi 1, 96 menambah 2, dan 71 menganggap selisihnya tetap 24, padahal selisihnya juga berlipat dua (3, 6, 12, 24, 48).",
+     "l": 1
+    },
+    {
+     "q": "Suku berikutnya dari deret 3, 4, 7, 11, 18, 29, ... adalah ...",
+     "o": [
+      "47",
+      "40",
+      "43",
+      "58",
+      "45"
+     ],
+     "a": 0,
+     "e": "Setiap suku merupakan jumlah dua suku sebelumnya: 3 + 4 = 7, 4 + 7 = 11, 7 + 11 = 18, 11 + 18 = 29. Maka suku berikutnya 18 + 29 = 47. Angka 40 berasal dari menambah 11 (selisih sebelumnya), 58 dari menggandakan 29, sedangkan 43 dan 45 tidak mengikuti pola apa pun dalam deret ini.",
+     "l": 1
+    },
+    {
+     "q": "Suku berikutnya dari deret 4, 9, 8, 14, 16, 19, 32, ... adalah ...",
+     "o": [
+      "38",
+      "23",
+      "24",
+      "64",
+      "21"
+     ],
+     "a": 2,
+     "e": "Deret ini berselang-seling. Suku ganjil (ke-1, 3, 5, 7): 4, 8, 16, 32, masing-masing dikali 2. Suku genap (ke-2, 4, 6): 9, 14, 19, masing-masing ditambah 5. Suku berikutnya adalah suku ke-8, yaitu suku genap: 19 + 5 = 24. Angka 64 melanjutkan pola suku ganjil, padahal giliran berikutnya adalah pola suku genap.",
+     "l": 3
+    },
+    {
+     "q": "Huruf berikutnya dari pola A, C, F, J, O, ... adalah ...",
+     "o": [
+      "T",
+      "U",
+      "W",
+      "V",
+      "S"
+     ],
+     "a": 1,
+     "e": "Ubah huruf menjadi urutan alfabet: A = 1, C = 3, F = 6, J = 10, O = 15. Selisihnya 2, 3, 4, 5, sehingga selisih berikutnya 6: 15 + 6 = 21, yaitu huruf U. Huruf T (20) muncul bila selisih tetap 5, V (22) bila selisih 7, S dan W tidak sesuai dengan pola penambahan bertingkat.",
+     "l": 2
+    },
+    {
+     "q": "Suku berikutnya dari deret 1, 2, 6, 24, 120, ... adalah ...",
+     "o": [
+      "360",
+      "600",
+      "240",
+      "144",
+      "720"
+     ],
+     "a": 4,
+     "e": "Pengalinya bertambah satu setiap langkah: 1·2 = 2, 2·3 = 6, 6·4 = 24, 24·5 = 120, sehingga suku berikutnya 120·6 = 720 (bilangan faktorial). Angka 240 menganggap pengali tetap 2, 600 memakai pengali 5 lagi, 360 memakai pengali 3, sedangkan 144 tidak mengikuti pola perkalian dalam deret.",
+     "l": 2
+    },
+    {
+     "q": "Suku berikutnya dari deret 100, 95, 85, 70, 50, ... adalah ...",
+     "o": [
+      "20",
+      "45",
+      "25",
+      "30",
+      "35"
+     ],
+     "a": 2,
+     "e": "Selisih antarsuku: −5, −10, −15, −20. Selisih itu bertambah 5 setiap langkah, sehingga selisih berikutnya −25. Suku berikutnya 50 − 25 = 25. Angka 30 berasal dari mengulang selisih −20, 20 dari selisih −30, 35 dari selisih −15, dan 45 dari selisih −5.",
+     "l": 1
+    },
+    {
+     "q": "Lima desa yang memasang irigasi tetes pada lahan cabai mencatat kenaikan panen 15–25% dalam satu musim. Dua desa lain yang berdekatan, dengan jenis tanah dan cuaca serupa tetapi tanpa irigasi tetes, mencatat panen yang hampir sama dengan musim sebelumnya. Simpulan yang paling didukung data adalah ...",
+     "o": [
+      "Irigasi tetes kemungkinan berkontribusi pada kenaikan panen cabai di desa-desa itu.",
+      "Semua desa di Indonesia akan menaikkan panen 25% bila memakai irigasi tetes.",
+      "Irigasi tetes pasti menaikkan panen semua jenis tanaman.",
+      "Kenaikan panen hanya disebabkan oleh cuaca yang baik.",
+      "Tanpa irigasi tetes, panen cabai pasti menurun."
+     ],
+     "a": 0,
+     "e": "Data membandingkan desa dengan dan tanpa irigasi tetes pada kondisi tanah dan cuaca yang serupa, sehingga simpulan paling kuat adalah irigasi tetes kemungkinan berperan. Kata 'kemungkinan' sesuai sifat simpulan induktif. Pilihan 'semua jenis tanaman' dan 'semua desa di Indonesia' menggeneralisasi berlebihan; 'pasti menurun' bertentangan dengan data; 'hanya cuaca' diabaikan karena cuacanya serupa.",
+     "l": 2
+    },
+    {
+     "q": "TERMOMETER : SUHU = ...",
+     "o": [
+      "stetoskop : dokter",
+      "barometer : tekanan udara",
+      "teropong : bintang",
+      "penggaris : kayu",
+      "kalkulator : sekolah"
+     ],
+     "a": 1,
+     "e": "Termometer adalah alat untuk mengukur suhu, jadi hubungannya alat ukur dan besaran yang diukur. Pasangan yang sama adalah barometer dan tekanan udara. Penggaris dan kayu adalah alat dan benda yang diukur, bukan besaran; stetoskop dan dokter adalah alat dan penggunanya; teropong dan bintang adalah alat dan objek yang diamati; kalkulator dan sekolah tidak memiliki hubungan alat ukur.",
+     "l": 1
+    },
+    {
+     "q": "Seorang penulis berpendapat: 'Penjualan es krim dan jumlah kasus tenggelam di sebuah kota sama-sama naik pada bulan yang sama. Jadi, makan es krim menyebabkan orang tenggelam.' Pernyataan yang paling memperlemah argumen tersebut adalah ...",
+     "o": [
+      "Es krim lebih banyak dibeli anak-anak daripada orang dewasa.",
+      "Kedua angka itu naik pada musim kemarau yang panas, ketika lebih banyak orang pergi berenang.",
+      "Penjualan es krim di kota lain juga naik pada bulan itu.",
+      "Harga es krim di kota itu naik sedikit pada bulan tersebut.",
+      "Sebagian korban tenggelam adalah perenang berpengalaman."
+     ],
+     "a": 1,
+     "e": "Argumen menyimpulkan sebab-akibat dari dua hal yang naik bersamaan. Cara terkuat melemahkannya adalah menunjukkan faktor ketiga, yaitu cuaca panas yang membuat orang membeli es krim sekaligus berenang. Pilihan tentang pembeli anak-anak, harga, dan penjualan di kota lain tidak menyentuh hubungan sebab-akibat; perenang berpengalaman juga tidak menjelaskan mengapa kedua angka naik bersama.",
+     "l": 3
+    },
+    {
+     "q": "Sebuah sekolah menyimpulkan bahwa program membaca 15 menit sebelum pelajaran meningkatkan nilai literasi siswa, karena nilai rata-rata literasi kelas peserta program naik setelah satu semester. Pernyataan yang paling memperkuat simpulan itu adalah ...",
+     "o": [
+      "Nilai matematika siswa juga naik pada semester itu karena guru baru.",
+      "Siswa peserta program menyukai buku cerita bergambar.",
+      "Program serupa pernah dicoba di sekolah lain.",
+      "Kelas lain yang setara tetapi tidak mengikuti program tidak mengalami kenaikan nilai pada semester yang sama.",
+      "Durasi membaca akan ditambah menjadi 30 menit tahun depan."
+     ],
+     "a": 3,
+     "e": "Simpulan sebab-akibat menjadi kuat bila ada kelompok pembanding: kelas setara tanpa program tidak naik nilainya, sehingga kenaikan lebih mungkin karena program, bukan faktor umum. Kesukaan siswa dan rencana tahun depan tidak menjadi bukti; 'pernah dicoba di sekolah lain' tidak menyebut hasilnya; kenaikan nilai matematika karena guru baru justru membuka penjelasan alternatif.",
+     "l": 3
+    },
+    {
+     "q": "Sebuah perpustakaan kota mencatat 12.000 anggota pada 2025, dan 60% di antaranya pelajar. Pada 2026 jumlah anggota menjadi 15.000 orang, dengan 8.400 anggota pelajar. Berdasarkan data tersebut, pernyataan 'Persentase anggota pelajar pada 2026 lebih rendah daripada pada 2025' adalah ...",
+     "o": [
+      "mungkin benar, tetapi data tidak cukup",
+      "pasti salah",
+      "benar hanya jika anggota bukan pelajar berkurang",
+      "tidak dapat dinilai karena tahunnya berbeda",
+      "pasti benar"
+     ],
+     "a": 4,
+     "e": "Persentase pelajar 2025 adalah 60%. Pada 2026: 8.400 : 15.000 = 0,56 atau 56%. Karena 56% < 60%, pernyataan itu pasti benar, walaupun jumlah pelajar naik dari 7.200 menjadi 8.400. Data cukup untuk menghitung, sehingga pilihan 'mungkin benar' dan 'tidak dapat dinilai' keliru; anggota bukan pelajar justru naik dari 4.800 menjadi 6.600.",
+     "l": 3
+    },
+    {
+     "q": "Di kelas XII-A terdapat 40 siswa. Sebanyak 25 siswa menyukai voli, 18 siswa menyukai basket, dan 7 siswa tidak menyukai keduanya. Banyak siswa yang menyukai voli dan basket sekaligus adalah ...",
+     "o": [
+      "15",
+      "8",
+      "10",
+      "7",
+      "3"
+     ],
+     "a": 2,
+     "e": "Siswa yang menyukai sedikitnya satu olahraga: 40 − 7 = 33. Dengan prinsip inklusi-eksklusi: n(V ∪ B) = n(V) + n(B) − n(V ∩ B), sehingga 33 = 25 + 18 − x dan x = 10. Angka 3 berasal dari 43 − 40 tanpa memperhitungkan 7 siswa; 15 dari 25 − 10 (hanya voli), 8 dari 18 − 10 (hanya basket), dan 7 adalah siswa yang tidak menyukai keduanya.",
+     "l": 3
+    },
+    {
+     "q": "Harga 3 buku tulis dan 2 pensil Rp21.000, sedangkan harga 1 buku tulis dan 2 pensil Rp11.000. Harga sebuah pensil adalah ...",
+     "o": [
+      "Rp3.500",
+      "Rp5.000",
+      "Rp2.500",
+      "Rp4.000",
+      "Rp3.000"
+     ],
+     "a": 4,
+     "e": "Kurangkan kedua persamaan: (3b + 2p) − (b + 2p) = 21.000 − 11.000, sehingga 2b = 10.000 dan b = 5.000. Substitusi: 5.000 + 2p = 11.000, jadi 2p = 6.000 dan p = 3.000. Rp5.000 adalah harga buku tulis, bukan pensil; Rp2.500, Rp3.500, dan Rp4.000 tidak memenuhi kedua persamaan sekaligus.",
+     "l": 2
+    },
+    {
+     "q": "Diketahui P = 25% dari 480 dan Q = 40% dari 300. Hubungan yang benar antara P dan Q adalah ...",
+     "o": [
+      "P > Q",
+      "P = 2Q",
+      "P = Q",
+      "Hubungan P dan Q tidak dapat ditentukan",
+      "P < Q"
+     ],
+     "a": 2,
+     "e": "P = 0,25 · 480 = 120 dan Q = 0,40 · 300 = 120, sehingga P = Q. Kesalahan umum adalah menganggap persentase yang lebih besar selalu menghasilkan nilai yang lebih besar, padahal bilangan dasarnya berbeda. Karena kedua nilai dapat dihitung pasti, pilihan 'tidak dapat ditentukan' salah, dan P = 2Q jelas tidak sesuai.",
+     "l": 1
+    },
+    {
+     "q": "Rata-rata nilai 8 siswa adalah 75. Setelah seorang siswa baru bergabung, rata-rata nilai kesembilan siswa menjadi 76. Nilai siswa baru itu adalah ...",
+     "o": [
+      "76",
+      "85",
+      "77",
+      "84",
+      "83"
+     ],
+     "a": 3,
+     "e": "Jumlah nilai 8 siswa: 8 · 75 = 600. Jumlah nilai 9 siswa: 9 · 76 = 684. Nilai siswa baru 684 − 600 = 84. Cara cepat: siswa baru harus menyumbang 1 poin kepada masing-masing 8 siswa lama di atas rata-rata baru, sehingga nilainya 76 + 8 = 84. Angka 76 dan 77 terlalu kecil untuk menaikkan rata-rata satu poin; 83 dan 85 adalah hasil hitung yang meleset satu.",
+     "l": 2
+    },
+    {
+     "q": "Sebuah kereta menempuh 150 km dalam 2 jam 30 menit. Jika kecepatannya tetap, waktu yang diperlukan untuk menempuh 240 km adalah ...",
+     "o": [
+      "4 jam 30 menit",
+      "4 jam",
+      "3 jam 36 menit",
+      "5 jam",
+      "3 jam 30 menit"
+     ],
+     "a": 1,
+     "e": "Kecepatan kereta 150 km : 2,5 jam = 60 km/jam. Waktu untuk 240 km adalah 240 : 60 = 4 jam. Kesalahan umum adalah membaca 2 jam 30 menit sebagai 2,3 jam. Pilihan 3 jam 30 menit, 3 jam 36 menit, 4 jam 30 menit, dan 5 jam tidak sesuai dengan kecepatan 60 km/jam (masing-masing setara 210 km, 216 km, 270 km, dan 300 km).",
+     "l": 2
+    },
+    {
+     "q": "Enam pekerja dapat menyelesaikan pengecatan gedung dalam 10 hari. Setelah bekerja 4 hari, 2 pekerja berhenti. Sisa pekerjaan diselesaikan oleh pekerja yang tersisa dalam waktu ...",
+     "o": [
+      "6 hari",
+      "12 hari",
+      "8 hari",
+      "9 hari",
+      "10 hari"
+     ],
+     "a": 3,
+     "e": "Total pekerjaan 6 · 10 = 60 hari-orang. Dalam 4 hari selesai 6 · 4 = 24 hari-orang, sehingga sisa 36 hari-orang. Empat pekerja menyelesaikannya dalam 36 : 4 = 9 hari. Pilihan 6 hari mengabaikan berkurangnya pekerja; 12 hari membagi 36 dengan 3; 10 dan 8 hari tidak berasal dari perhitungan hari-orang yang benar.",
+     "l": 3
+    },
+    {
+     "q": "Pemerintah daerah berupaya mengakomodasi aspirasi warga dalam rencana pembangunan taman kota. Makna kata mengakomodasi dalam kalimat tersebut adalah ...",
+     "o": [
+      "menolak secara halus",
+      "menampung dan menyesuaikan",
+      "menunda pembahasan",
+      "membiayai seluruhnya",
+      "mengumumkan kepada umum"
+     ],
+     "a": 1,
+     "e": "Mengakomodasi berarti menampung atau menyediakan tempat bagi sesuatu dan menyesuaikannya. Dalam kalimat, aspirasi warga ditampung dan dimasukkan ke dalam rencana. 'Menolak secara halus' berlawanan makna; 'mengumumkan', 'menunda', dan 'membiayai' tidak sesuai karena aspirasi bukan sesuatu yang diumumkan, ditunda, atau dibiayai dalam konteks ini.",
+     "l": 1
+    },
+    {
+     "q": "Kebijakan penutupan jalan di pusat kota itu bersifat temporer. Antonim kata temporer adalah ...",
+     "o": [
+      "sementara",
+      "darurat",
+      "fleksibel",
+      "permanen",
+      "parsial"
+     ],
+     "a": 3,
+     "e": "Temporer berarti sementara atau hanya untuk waktu tertentu, sehingga lawan katanya permanen (tetap, berlaku terus). 'Sementara' adalah sinonim, bukan antonim. 'Darurat' menyatakan keadaan mendesak, 'fleksibel' berarti lentur, dan 'parsial' berarti sebagian; ketiganya tidak berlawanan dengan makna waktu dalam kata temporer.",
+     "l": 1
+    },
+    {
+     "q": "Kata kepala yang bermakna 'pemimpin atau ketua' terdapat dalam kalimat ...",
+     "o": [
+      "Kepala jarum itu berwarna merah.",
+      "Ia menggeleng-gelengkan kepala tanda tidak setuju.",
+      "Kepala desa membuka acara musyawarah warga.",
+      "Nama lembaga dicetak pada kepala surat.",
+      "Kepala adik terbentur pintu lemari."
+     ],
+     "a": 2,
+     "e": "Kata kepala bersifat polisemi. Dalam 'kepala desa', kata itu berarti pemimpin atau ketua desa. Dalam 'kepala adik terbentur' dan 'menggeleng-gelengkan kepala', maknanya bagian tubuh. Dalam 'kepala surat', maknanya bagian atas surat, sedangkan 'kepala jarum' berarti bagian ujung jarum yang membulat. Hanya kalimat pertama yang bermakna pemimpin.",
+     "l": 1
+    },
+    {
+     "q": "Hubungan makna antara kata mawar dan bunga sama dengan hubungan makna antara kata ...",
+     "o": [
+      "kapal dan nakhoda",
+      "air dan es",
+      "hiu dan ikan",
+      "ikan dan sirip",
+      "padi dan sawah"
+     ],
+     "a": 2,
+     "e": "Mawar adalah salah satu jenis bunga, sehingga hubungannya hiponim (anggota dan golongannya). Hiu adalah salah satu jenis ikan, jadi hubungannya sama. 'Ikan dan sirip' adalah hubungan keseluruhan dan bagian (meronim); 'padi dan sawah' adalah benda dan tempat tumbuhnya; 'air dan es' adalah perubahan wujud; 'kapal dan nakhoda' adalah benda dan pengemudinya.",
+     "l": 2
+    },
+    {
+     "q": "Imbuhan pe- pada kata pelari bermakna 'orang yang melakukan pekerjaan'. Kata berimbuhan yang memiliki makna sama terdapat pada kata ...",
+     "o": [
+      "pemanas",
+      "penulis",
+      "pendingin",
+      "penghapus",
+      "pengering"
+     ],
+     "a": 1,
+     "e": "Penulis berarti orang yang menulis, sama dengan pelari yang berarti orang yang berlari. Pengering, penghapus, pemanas, dan pendingin juga dibentuk dengan imbuhan pe-, tetapi maknanya 'alat untuk melakukan sesuatu': alat untuk mengeringkan, menghapus, memanaskan, dan mendinginkan. Makna imbuhan ditentukan oleh kata dasar dan konteks pemakaiannya.",
+     "l": 2
+    },
+    {
+     "q": "Bacalah teks berikut. 'Terumbu karang hanya menutupi sebagian kecil dasar laut, tetapi menjadi rumah bagi sekitar seperempat spesies laut. Karang menyediakan tempat berlindung, berkembang biak, dan mencari makan bagi ikan. Ketika suhu laut naik, karang dapat kehilangan alga yang hidup di dalamnya dan menjadi pucat. Jika keadaan itu berlangsung lama, karang dapat mati dan ikan-ikan pun meninggalkannya.' Ide pokok teks tersebut adalah ...",
+     "o": [
+      "luas dasar laut yang tertutup terumbu karang",
+      "cara ikan berkembang biak di terumbu karang",
+      "penyebab suhu laut naik setiap tahun",
+      "peran penting terumbu karang bagi kehidupan laut dan ancaman terhadapnya",
+      "jenis alga yang hidup di dalam karang"
+     ],
+     "a": 3,
+     "e": "Teks dibuka dengan pentingnya terumbu karang sebagai rumah banyak spesies, menjelaskan fungsinya bagi ikan, lalu ancaman kenaikan suhu yang dapat mematikan karang. Gagasan yang mencakup seluruh teks adalah peran terumbu karang dan ancamannya. Pilihan lain hanya merupakan rincian (cara ikan berkembang biak, alga, luas) atau tidak dibahas sama sekali (penyebab suhu laut naik).",
+     "l": 3
+    },
+    {
+     "q": "Ungkapan naik daun dalam kalimat 'Setelah lagunya viral, penyanyi muda itu sedang naik daun' bermakna ...",
+     "o": [
+      "sedang marah",
+      "sedang jatuh sakit",
+      "sedang memanjat pohon",
+      "sedang kehilangan pekerjaan",
+      "sedang terkenal atau beruntung"
+     ],
+     "a": 4,
+     "e": "Naik daun adalah ungkapan yang berarti sedang mendapat keberuntungan atau menjadi terkenal. Konteks 'setelah lagunya viral' mendukung makna itu. 'Memanjat pohon' adalah makna harfiah yang tidak sesuai; 'marah', 'jatuh sakit', dan 'kehilangan pekerjaan' justru tidak sejalan dengan kabar baik tentang lagu yang viral.",
+     "l": 1
+    },
+    {
+     "q": "Bacalah teks berikut. 'Banyak kota mulai menyediakan jalur sepeda yang terpisah dari jalan raya. Hal tersebut membuat pesepeda merasa lebih aman sehingga jumlah warga yang bersepeda ke kantor meningkat.' Frasa hal tersebut merujuk pada ...",
+     "o": [
+      "kebiasaan warga pergi ke kantor",
+      "meningkatnya jumlah warga yang bersepeda",
+      "rasa aman para pesepeda",
+      "banyaknya kota di Indonesia",
+      "penyediaan jalur sepeda yang terpisah dari jalan raya"
+     ],
+     "a": 4,
+     "e": "Frasa penunjuk 'hal tersebut' merujuk pada gagasan dalam kalimat sebelumnya, yaitu penyediaan jalur sepeda yang terpisah dari jalan raya. Rasa aman dan meningkatnya pesepeda adalah akibat yang disebut setelah frasa itu, jadi bukan rujukannya. 'Banyaknya kota' hanya bagian dari subjek, sedangkan kebiasaan ke kantor tidak dibicarakan dalam kalimat pertama.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uid_utbk_kuantitatif",
+   "title": "Pengetahuan Kuantitatif dan Penalaran Matematika",
+   "minutes": 10,
+   "summary": [
+    [
+     "Dua subtes, dua gaya",
+     "Pengetahuan Kuantitatif (PK) termasuk Tes Potensi Skolastik dan menguji konsep matematika dasar secara langsung: bilangan, aljabar, fungsi, geometri, statistika, dan peluang. Penalaran Matematika (PM) termasuk Tes Literasi dan menguji penerapan matematika pada situasi nyata yang disajikan dalam teks, tabel, atau grafik. Menurut informasi SNPMB untuk UTBK-SNBT 2026, masing-masing berisi 20 soal."
+    ],
+    [
+     "Bilangan, pecahan, dan eksponen",
+     "Samakan penyebut sebelum menjumlahkan pecahan. Sifat eksponen: a^m · a^n = a^(m+n), a^m : a^n = a^(m−n), (a^m)^n = a^(mn), a^(−n) = 1/a^n, a^0 = 1. Untuk sisa pembagian bilangan berpangkat, cari siklus angka satuan atau siklus sisa."
+    ],
+    [
+     "Persamaan, pertidaksamaan, dan sistem",
+     "Persamaan linear diselesaikan dengan memindahkan suku sejenis. Sistem persamaan linear dua variabel diselesaikan dengan eliminasi atau substitusi. Pertidaksamaan kuadrat diselesaikan dengan menentukan akar, lalu menguji tanda pada garis bilangan; tanda pertidaksamaan berbalik bila kedua ruas dikali bilangan negatif."
+    ],
+    [
+     "Persamaan kuadrat dan fungsi",
+     "Untuk ax^2 + bx + c = 0: jumlah akar −b/a dan hasil kali akar c/a, sehingga p^2 + q^2 = (p + q)^2 − 2pq. Fungsi komposisi (f∘g)(x) = f(g(x)) dihitung dari dalam ke luar. Invers dicari dengan menukar peran x dan y."
+    ],
+    [
+     "Barisan dan deret",
+     "Aritmetika: Un = a + (n − 1)b dan Sn = n/2 · (2a + (n − 1)b). Geometri: Un = a · r^(n−1) dan Sn = a(r^n − 1)/(r − 1). Pola susunan benda (meja, ubin, batang korek) sering berupa barisan aritmetika."
+    ],
+    [
+     "Geometri dan pengukuran",
+     "Teorema Pythagoras a^2 + b^2 = c^2, tripel 3-4-5, 5-12-13, 8-15-17. Lingkaran: keliling 2πr, luas πr^2. Volume balok p · l · t; 1 liter = 1 dm³ = 1.000 cm³. Skala peta 1 : n berarti 1 cm di peta mewakili n cm di lapangan."
+    ],
+    [
+     "Statistika dan peluang",
+     "Rata-rata = jumlah data : banyak data; median = data tengah setelah diurutkan; modus = data terbanyak. Kombinasi C(n, r) dipakai bila urutan tidak penting, permutasi P(n, r) bila urutan penting. Peluang = banyak kejadian : banyak ruang sampel."
+    ],
+    [
+     "Kecukupan data dan perbandingan",
+     "Soal kecukupan data menanyakan apakah informasi cukup, bukan nilai jawabannya. Uji pernyataan (1) saja, (2) saja, lalu keduanya bersama. Soal perbandingan P dan Q dijawab dengan menghitung atau membuktikan tanda P − Q untuk semua nilai yang mungkin."
+    ],
+    [
+     "Penalaran Matematika dalam konteks",
+     "Soal PM berbentuk cerita: tarif, tabungan, skala, konsumsi listrik, volume bak air, keuntungan, dan pertumbuhan. Langkahnya: pahami situasi, ubah ke model matematika, hitung, lalu periksa apakah jawabannya masuk akal dalam konteks (satuan, pembulatan, batas)."
+    ]
+   ],
+   "mustKnow": [
+    "a^m · a^n = a^(m+n); a^(−n) = 1/a^n; (a^m)^n = a^(mn).",
+    "ax^2 + bx + c = 0: p + q = −b/a, pq = c/a, p^2 + q^2 = (p + q)^2 − 2pq.",
+    "Barisan aritmetika Un = a + (n − 1)b; geometri Un = a · r^(n−1).",
+    "Deret geometri Sn = a(r^n − 1)/(r − 1) untuk r ≠ 1.",
+    "C(n, r) = n! / (r!(n − r)!); P(n, r) = n! / (n − r)!.",
+    "Naik a% lalu turun b%: kalikan (1 + a/100)(1 − b/100), jangan dijumlahkan.",
+    "Kecepatan rata-rata pergi-pulang dengan jarak sama: 2v1v2 / (v1 + v2).",
+    "Bunga tunggal: bunga = modal · persen · waktu (tahun).",
+    "1 liter = 1 dm³ = 1.000 cm³; skala 1 : 250.000 berarti 1 cm = 2,5 km.",
+    "Kecukupan data: uji (1) saja, (2) saja, lalu keduanya; jangan menghitung lebih dari perlu."
+   ],
+   "haps": [
+    {
+     "f": "p, q akar x^2 − 7x + 10 = 0. p^2 + q^2 = ?",
+     "b": "(p + q)^2 − 2pq = 49 − 20 = 29.",
+     "hot": true
+    },
+    {
+     "f": "Harga naik 10% lalu turun 10%. Hasil akhirnya?",
+     "b": "1,1 · 0,9 = 0,99: turun 1%, bukan kembali ke harga awal.",
+     "hot": true
+    },
+    {
+     "f": "Pergi 60 km/jam, pulang 40 km/jam (jarak sama). Kecepatan rata-rata?",
+     "b": "2 · 60 · 40 / 100 = 48 km/jam, bukan 50."
+    },
+    {
+     "f": "Memilih 3 dari 8 orang sebagai panitia (tanpa jabatan)?",
+     "b": "Kombinasi C(8, 3) = 56."
+    },
+    {
+     "f": "Skala 1 : 200.000, jarak di peta 4 cm. Jarak sebenarnya?",
+     "b": "800.000 cm = 8 km."
+    },
+    {
+     "f": "Pertidaksamaan (x − 4)(x + 3) < 0?",
+     "b": "−3 < x < 4 (di antara kedua akar karena tanda '<' dan a > 0)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Nilai dari 2/3 + 3/4 − 5/6 adalah ...",
+     "o": [
+      "7/12",
+      "11/12",
+      "1/2",
+      "0",
+      "5/12"
+     ],
+     "a": 0,
+     "e": "Samakan penyebut dengan KPK 3, 4, dan 6, yaitu 12: 2/3 = 8/12, 3/4 = 9/12, dan 5/6 = 10/12. Hasilnya (8 + 9 − 10)/12 = 7/12. Jawaban 0 muncul jika pembilang dan penyebut dijumlahkan langsung (2 + 3 − 5 = 0); 11/12 dan 5/12 berasal dari kesalahan mengubah salah satu pecahan; 1/2 = 6/12 juga bukan hasilnya.",
+     "l": 1
+    },
+    {
+     "q": "Jika 2^(x + 1) = 32, nilai x adalah ...",
+     "o": [
+      "4",
+      "16",
+      "6",
+      "3",
+      "5"
+     ],
+     "a": 0,
+     "e": "Tuliskan 32 sebagai bilangan berpangkat dua: 32 = 2^5. Karena basisnya sama, eksponennya sama: x + 1 = 5, sehingga x = 4. Jawaban 5 lupa mengurangi 1; 16 muncul jika 32 dibagi 2 secara langsung; 3 dan 6 meleset satu dari langkah penyamaan eksponen.",
+     "l": 1
+    },
+    {
+     "q": "Nilai dari (3^4 · 3^(−2)) / 3^3 adalah ...",
+     "o": [
+      "3",
+      "9",
+      "1/27",
+      "1/9",
+      "1/3"
+     ],
+     "a": 4,
+     "e": "Gunakan sifat eksponen: 3^4 · 3^(−2) = 3^(4 − 2) = 3^2. Lalu 3^2 / 3^3 = 3^(2 − 3) = 3^(−1) = 1/3. Jawaban 3 lupa tanda negatif pada pangkat; 9 dan 1/9 berasal dari salah menjumlahkan pangkat; 1/27 muncul jika pangkat −2 diabaikan sehingga 3^4 / 3^3 dianggap 3^(−3).",
+     "l": 1
+    },
+    {
+     "q": "Nilai x yang memenuhi 3(x − 2) = 2x + 5 adalah ...",
+     "o": [
+      "3",
+      "11",
+      "7",
+      "1",
+      "−1"
+     ],
+     "a": 1,
+     "e": "Uraikan ruas kiri: 3x − 6 = 2x + 5. Pindahkan suku sejenis: 3x − 2x = 5 + 6, sehingga x = 11. Pemeriksaan: 3(11 − 2) = 27 dan 2 · 11 + 5 = 27. Jawaban 7 muncul jika 3(x − 2) diuraikan menjadi 3x − 2; jawaban −1 muncul jika tanda −6 dipindahkan tanpa diubah.",
+     "l": 1
+    },
+    {
+     "q": "Diketahui x + y = 12 dan 2x − y = 9. Nilai x · y adalah ...",
+     "o": [
+      "40",
+      "32",
+      "35",
+      "27",
+      "36"
+     ],
+     "a": 2,
+     "e": "Jumlahkan kedua persamaan: 3x = 21, sehingga x = 7. Substitusikan: 7 + y = 12, jadi y = 5. Hasil kali x · y = 35. Jawaban 36 adalah nilai maksimum x · y bila x + y = 12 (6 · 6), bukan solusi sistem ini; 32, 27, dan 40 berasal dari salah eliminasi.",
+     "l": 1
+    },
+    {
+     "q": "Akar-akar persamaan x^2 − 5x + 6 = 0 adalah p dan q. Nilai p^2 + q^2 adalah ...",
+     "o": [
+      "13",
+      "19",
+      "37",
+      "25",
+      "1"
+     ],
+     "a": 0,
+     "e": "Jumlah akar p + q = 5 dan hasil kali pq = 6. Maka p^2 + q^2 = (p + q)^2 − 2pq = 25 − 12 = 13. Pemeriksaan langsung: akarnya 2 dan 3, sehingga 4 + 9 = 13. Jawaban 25 lupa mengurangi 2pq; 37 menambahkan 2pq; 19 hanya mengurangi pq satu kali.",
+     "l": 2
+    },
+    {
+     "q": "Banyak bilangan bulat x yang memenuhi x^2 − x − 12 < 0 adalah ...",
+     "o": [
+      "4",
+      "8",
+      "6",
+      "7",
+      "5"
+     ],
+     "a": 2,
+     "e": "Faktorkan: (x − 4)(x + 3) < 0. Akarnya −3 dan 4; karena tanda '<' dan koefisien x^2 positif, penyelesaiannya di antara akar: −3 < x < 4. Bilangan bulatnya −2, −1, 0, 1, 2, 3, yaitu 6 buah. Jawaban 8 memasukkan −3 dan 4 (padahal tidak memenuhi karena hasilnya 0), sedangkan 7 hanya memasukkan salah satunya.",
+     "l": 3
+    },
+    {
+     "q": "Diketahui f(x) = 2x + 3 dan g(x) = x^2 − 1. Nilai (f∘g)(2) adalah ...",
+     "o": [
+      "9",
+      "24",
+      "48",
+      "11",
+      "7"
+     ],
+     "a": 0,
+     "e": "Komposisi dihitung dari dalam: g(2) = 2^2 − 1 = 3, lalu f(3) = 2 · 3 + 3 = 9. Jawaban 48 adalah (g∘f)(2) = g(7) = 49 − 1, yaitu urutan yang terbalik; 7 adalah f(2); 11 dan 24 berasal dari salah substitusi atau menjumlahkan f(2) dan g(2) dengan cara keliru.",
+     "l": 2
+    },
+    {
+     "q": "Diketahui f(x) = (3x − 1)/2. Nilai f^(−1)(4) adalah ...",
+     "o": [
+      "5/3",
+      "3",
+      "7",
+      "11/2",
+      "1"
+     ],
+     "a": 1,
+     "e": "f^(−1)(4) adalah nilai x yang membuat f(x) = 4. Selesaikan (3x − 1)/2 = 4, sehingga 3x − 1 = 8, 3x = 9, dan x = 3. Jawaban 11/2 adalah f(4) = (12 − 1)/2, bukan nilai invers; 5/3 muncul jika 4 tidak dikali 2; 7 dan 1 tidak memenuhi f(x) = 4.",
+     "l": 2
+    },
+    {
+     "q": "Suku ketiga suatu barisan aritmetika adalah 11 dan suku ketujuh adalah 23. Suku ke-20 barisan itu adalah ...",
+     "o": [
+      "59",
+      "60",
+      "68",
+      "65",
+      "62"
+     ],
+     "a": 4,
+     "e": "U7 − U3 = 4b = 23 − 11 = 12, sehingga b = 3. Dari U3 = a + 2b = 11 diperoleh a = 5. Maka U20 = a + 19b = 5 + 57 = 62. Jawaban 65 memakai a + 20b; 59 memakai a + 18b; 60 dan 68 berasal dari salah menentukan suku pertama.",
+     "l": 2
+    },
+    {
+     "q": "Suatu deret geometri memiliki suku pertama 3 dan rasio 2. Jumlah enam suku pertamanya adalah ...",
+     "o": [
+      "96",
+      "381",
+      "189",
+      "192",
+      "186"
+     ],
+     "a": 2,
+     "e": "S6 = a(r^6 − 1)/(r − 1) = 3(64 − 1)/1 = 189. Pemeriksaan: 3 + 6 + 12 + 24 + 48 + 96 = 189. Jawaban 96 adalah suku keenam saja; 192 memakai 3 · 64 tanpa dikurangi 3; 381 adalah jumlah tujuh suku; 186 berasal dari salah perhitungan 3 · 62.",
+     "l": 2
+    },
+    {
+     "q": "Diketahui data 4, 7, 7, 8, 9, 10, 11. Selisih antara rata-rata dan modus data tersebut adalah ...",
+     "o": [
+      "0",
+      "3",
+      "2",
+      "1",
+      "0,5"
+     ],
+     "a": 3,
+     "e": "Jumlah data 4 + 7 + 7 + 8 + 9 + 10 + 11 = 56, sehingga rata-ratanya 56 : 7 = 8. Modus adalah data yang paling sering muncul, yaitu 7. Selisihnya 8 − 7 = 1. Jawaban 0 tertukar dengan selisih rata-rata dan median (keduanya 8); jawaban 3 menghitung selisih data terbesar dan rata-rata.",
+     "l": 1
+    },
+    {
+     "q": "Dua dadu bersisi enam dilempar bersamaan. Peluang jumlah mata dadu yang muncul sama dengan 8 adalah ...",
+     "o": [
+      "1/9",
+      "7/36",
+      "1/8",
+      "1/6",
+      "5/36"
+     ],
+     "a": 4,
+     "e": "Ruang sampel 6 · 6 = 36. Pasangan berjumlah 8: (2, 6), (3, 5), (4, 4), (5, 3), (6, 2), yaitu 5 pasangan. Peluangnya 5/36. Jawaban 1/9 = 4/36 lupa salah satu pasangan; 7/36 terlalu banyak satu pasangan; 1/6 = 6/36 adalah peluang jumlah 7; 1/8 menganggap jumlah 2 sampai 12 sama mungkin.",
+     "l": 2
+    },
+    {
+     "q": "Dari 8 siswa akan dipilih 3 siswa untuk menjadi panitia lomba tanpa pembagian jabatan. Banyak cara memilih adalah ...",
+     "o": [
+      "336",
+      "512",
+      "56",
+      "24",
+      "40"
+     ],
+     "a": 2,
+     "e": "Karena tidak ada jabatan, urutan tidak penting, sehingga dipakai kombinasi: C(8, 3) = 8 · 7 · 6 / (3 · 2 · 1) = 56. Jawaban 336 adalah permutasi P(8, 3) yang memperhitungkan urutan; 512 = 8^3 membolehkan siswa yang sama dipilih berulang; 24 = 8 · 3 dan 40 tidak berasal dari rumus pemilihan yang benar.",
+     "l": 1
+    },
+    {
+     "q": "Dari 6 calon pengurus akan dipilih ketua, sekretaris, dan bendahara. Setiap orang hanya boleh memegang satu jabatan. Banyak susunan pengurus yang mungkin adalah ...",
+     "o": [
+      "60",
+      "720",
+      "20",
+      "120",
+      "216"
+     ],
+     "a": 3,
+     "e": "Jabatan berbeda membuat urutan penting, jadi digunakan permutasi: P(6, 3) = 6 · 5 · 4 = 120. Jawaban 20 adalah kombinasi C(6, 3) yang mengabaikan jabatan; 216 = 6^3 membolehkan satu orang memegang beberapa jabatan; 720 = 6! menyusun keenam orang; 60 tidak sesuai dengan kaidah pencacahan ini.",
+     "l": 2
+    },
+    {
+     "q": "Sebuah segitiga siku-siku memiliki sisi siku-siku 9 cm dan 12 cm. Keliling segitiga itu adalah ...",
+     "o": [
+      "21 cm",
+      "54 cm",
+      "33 cm",
+      "36 cm",
+      "42 cm"
+     ],
+     "a": 3,
+     "e": "Sisi miring = √(9^2 + 12^2) = √(81 + 144) = √225 = 15 cm (kelipatan tripel 3-4-5). Keliling = 9 + 12 + 15 = 36 cm. Jawaban 21 cm hanya menjumlahkan dua sisi siku-siku; 54 cm adalah luas segitiga (9 · 12 / 2) dalam cm², bukan keliling; 33 dan 42 cm memakai sisi miring yang salah.",
+     "l": 1
+    },
+    {
+     "q": "Keliling sebuah lingkaran 44 cm. Dengan π = 22/7, luas lingkaran tersebut adalah ...",
+     "o": [
+      "616 cm²",
+      "77 cm²",
+      "44 cm²",
+      "308 cm²",
+      "154 cm²"
+     ],
+     "a": 4,
+     "e": "Dari keliling 2πr = 44 diperoleh r = 44 : (2 · 22/7) = 44 · 7/44 = 7 cm. Luas = πr^2 = 22/7 · 49 = 154 cm². Jawaban 616 cm² memakai diameter 14 sebagai jari-jari; 308 cm² memakai 2πr^2; 77 cm² membagi luas dengan dua; 44 hanyalah nilai keliling.",
+     "l": 2
+    },
+    {
+     "q": "Diketahui x > 0, P = (x + 1)^2, dan Q = x^2 + 1. Hubungan yang benar antara P dan Q adalah ...",
+     "o": [
+      "P < Q",
+      "Hubungan P dan Q tidak dapat ditentukan",
+      "P > Q",
+      "P = Q",
+      "P = 2Q"
+     ],
+     "a": 2,
+     "e": "Uraikan P = x^2 + 2x + 1, sehingga P − Q = 2x. Karena x > 0, maka 2x > 0 dan P > Q untuk semua nilai x yang mungkin. Jawaban P = Q berasal dari kesalahan umum (x + 1)^2 = x^2 + 1. 'Tidak dapat ditentukan' baru benar jika x boleh negatif atau nol; P = 2Q hanya berlaku pada x = 1.",
+     "l": 3
+    },
+    {
+     "q": "Berapakah nilai bilangan bulat positif n? (1) n^2 = 49. (2) n < 10. Manakah pernyataan yang tepat?",
+     "o": [
+      "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
+      "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
+      "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup.",
+      "Dua pernyataan bersama-sama cukup, tetapi satu pernyataan saja tidak cukup.",
+      "Pernyataan (1) dan (2) tidak cukup."
+     ],
+     "a": 1,
+     "e": "Dari (1), n^2 = 49 berarti n = 7 atau n = −7. Karena n bilangan bulat positif, n = 7, sehingga (1) saja cukup. Dari (2), n < 10 masih memberi banyak kemungkinan (1 sampai 9), jadi (2) saja tidak cukup. Kesalahan umum adalah lupa bahwa syarat 'positif' di soal sudah menyingkirkan −7, lalu memilih 'bersama-sama cukup'.",
+     "l": 3
+    },
+    {
+     "q": "Apakah x lebih besar daripada y? (1) x + y = 10. (2) x − 2y = 1. Manakah pernyataan yang tepat?",
+     "o": [
+      "Dua pernyataan bersama-sama cukup, tetapi satu pernyataan saja tidak cukup.",
+      "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup.",
+      "Pernyataan (1) dan (2) tidak cukup.",
+      "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
+      "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup."
+     ],
+     "a": 0,
+     "e": "(1) saja: x = 6, y = 4 memberi ya, tetapi x = 4, y = 6 memberi tidak; tidak cukup. (2) saja: x = 1 + 2y; untuk y = 1, x = 3 (ya), untuk y = −2, x = −3 (tidak); tidak cukup. Bersama-sama: kurangkan (2) dari (1), 3y = 9, y = 3 dan x = 7, sehingga x > y dapat dipastikan. Jadi keduanya bersama cukup.",
+     "l": 3
+    },
+    {
+     "q": "Sisa pembagian 7^2026 oleh 5 adalah ...",
+     "o": [
+      "4",
+      "2",
+      "1",
+      "0",
+      "3"
+     ],
+     "a": 0,
+     "e": "7 bersisa 2 bila dibagi 5, jadi cukup melihat sisa 2^n: 2, 4, 3, 1, lalu berulang dengan siklus 4. Karena 2026 = 4 · 506 + 2, sisanya sama dengan sisa 2^2, yaitu 4. Jawaban 1 muncul jika pangkat dianggap kelipatan 4; jawaban 2 dan 3 memakai posisi siklus yang salah; 0 tidak mungkin karena 7^2026 tidak habis dibagi 5.",
+     "l": 3
+    },
+    {
+     "q": "Harga sebuah jaket dinaikkan 20%, kemudian diturunkan 25% dari harga setelah kenaikan. Dibandingkan harga awal, harga akhirnya ...",
+     "o": [
+      "naik 5%",
+      "turun 45%",
+      "turun 5%",
+      "tetap",
+      "turun 10%"
+     ],
+     "a": 4,
+     "e": "Gunakan faktor pengali: 1,20 · 0,75 = 0,90, sehingga harga akhir 90% dari harga awal, artinya turun 10%. Contoh: Rp100.000 naik menjadi Rp120.000, lalu turun 25% (Rp30.000) menjadi Rp90.000. Jawaban 'turun 5%' berasal dari menjumlahkan +20% dan −25%; 'turun 45%' menjumlahkan besar keduanya; 'tetap' dan 'naik 5%' tidak sesuai perhitungan.",
+     "l": 3
+    },
+    {
+     "q": "Nilai dari ²log 8 + ³log 9 − ⁵log 25 adalah ...",
+     "o": [
+      "2",
+      "1",
+      "5",
+      "3",
+      "7"
+     ],
+     "a": 3,
+     "e": "²log 8 = 3 karena 2^3 = 8; ³log 9 = 2 karena 3^2 = 9; ⁵log 25 = 2 karena 5^2 = 25. Hasilnya 3 + 2 − 2 = 3. Jawaban 7 menjumlahkan ketiganya tanpa memperhatikan tanda kurang; 5 hanya menjumlahkan dua suku pertama; 1 dan 2 berasal dari salah menghitung salah satu logaritma.",
+     "l": 3
+    },
+    {
+     "q": "Sebuah toko daring menetapkan ongkos kirim Rp10.000 untuk 1 kg pertama dan Rp6.000 untuk setiap kilogram berikutnya. Berat paket selalu dibulatkan ke atas ke kilogram terdekat. Ongkos kirim paket seberat 3,4 kg adalah ...",
+     "o": [
+      "Rp34.000",
+      "Rp22.000",
+      "Rp24.400",
+      "Rp30.400",
+      "Rp28.000"
+     ],
+     "a": 4,
+     "e": "Berat 3,4 kg dibulatkan ke atas menjadi 4 kg. Satu kilogram pertama Rp10.000, sisanya 3 kg · Rp6.000 = Rp18.000. Totalnya Rp28.000. Jawaban Rp22.000 tidak membulatkan ke atas (hanya 3 kg); Rp24.400 memakai 2,4 kg tanpa pembulatan; Rp30.400 dan Rp34.000 menghitung semua kilogram dengan tarif yang keliru.",
+     "l": 2
+    },
+    {
+     "q": "Rina menabung Rp2.000.000 di koperasi dengan bunga tunggal 6% per tahun. Jumlah tabungan Rina setelah 18 bulan adalah ...",
+     "o": [
+      "Rp3.080.000",
+      "Rp2.060.000",
+      "Rp2.180.000",
+      "Rp2.120.000",
+      "Rp2.216.000"
+     ],
+     "a": 2,
+     "e": "Bunga tunggal = modal · persen · waktu = 2.000.000 · 0,06 · 1,5 = 180.000 (18 bulan = 1,5 tahun). Tabungan menjadi Rp2.180.000. Jawaban Rp2.120.000 hanya menghitung bunga satu tahun; Rp3.080.000 menganggap waktunya 18 tahun; Rp2.216.000 memakai cara majemuk yang keliru; Rp2.060.000 memakai bunga setengah tahun.",
+     "l": 3
+    },
+    {
+     "q": "Pada peta berskala 1 : 250.000, jarak antara dua kota adalah 6 cm. Jarak sebenarnya kedua kota itu adalah ...",
+     "o": [
+      "150 km",
+      "15 km",
+      "25 km",
+      "41,7 km",
+      "1,5 km"
+     ],
+     "a": 1,
+     "e": "Jarak sebenarnya = 6 cm · 250.000 = 1.500.000 cm. Karena 1 km = 100.000 cm, jaraknya 15 km. Jawaban 1,5 km dan 150 km berasal dari salah memindahkan koma saat mengubah satuan; 41,7 km muncul jika 250.000 dibagi 6; 25 km tidak memakai jarak di peta.",
+     "l": 1
+    },
+    {
+     "q": "Konsumsi listrik sebuah keluarga pada Januari, Februari, Maret, dan April berturut-turut 210 kWh, 190 kWh, 230 kWh, dan 250 kWh. Tarif listriknya Rp1.450 per kWh. Rata-rata biaya listrik per bulan selama empat bulan itu adalah ...",
+     "o": [
+      "Rp1.276.000",
+      "Rp333.500",
+      "Rp304.500",
+      "Rp319.000",
+      "Rp362.500"
+     ],
+     "a": 3,
+     "e": "Total konsumsi 210 + 190 + 230 + 250 = 880 kWh, sehingga rata-rata 880 : 4 = 220 kWh per bulan. Biaya rata-rata 220 · Rp1.450 = Rp319.000. Jawaban Rp1.276.000 adalah biaya total empat bulan; Rp304.500 adalah biaya Januari; Rp333.500 adalah biaya Maret; Rp362.500 adalah biaya April.",
+     "l": 2
+    },
+    {
+     "q": "Sebuah keluarga mencatat konsumsi listrik: Januari 210 kWh, Februari 190 kWh, Maret 230 kWh, April 250 kWh. Bulan dengan kenaikan konsumsi terbesar dibandingkan bulan sebelumnya adalah ...",
+     "o": [
+      "Februari",
+      "Maret",
+      "Januari",
+      "Kenaikan Maret dan April sama besar",
+      "April"
+     ],
+     "a": 1,
+     "e": "Perubahan dari bulan sebelumnya: Februari −20 kWh (turun), Maret +40 kWh, April +20 kWh. Kenaikan terbesar terjadi pada Maret. April memiliki konsumsi tertinggi, tetapi kenaikannya hanya 20 kWh; pertanyaan menanyakan kenaikan, bukan nilai tertinggi. Januari tidak dapat dibandingkan karena data Desember tidak ada.",
+     "l": 1
+    },
+    {
+     "q": "Sebuah bak air berbentuk balok berukuran 120 cm × 80 cm × 50 cm diisi dari keadaan kosong menggunakan keran yang mengalirkan 8 liter air per menit. Waktu yang diperlukan sampai bak penuh adalah ...",
+     "o": [
+      "48 menit",
+      "60 menit",
+      "75 menit",
+      "600 menit",
+      "6 menit"
+     ],
+     "a": 1,
+     "e": "Volume bak = 120 · 80 · 50 = 480.000 cm³ = 480 liter (1 liter = 1.000 cm³). Waktu = 480 : 8 = 60 menit. Jawaban 6 menit dan 600 menit berasal dari salah konversi satuan (480.000 cm³ dianggap 48 atau 4.800 liter); 48 menit memakai debit 10 liter per menit; 75 menit tidak sesuai dengan volume bak.",
+     "l": 2
+    },
+    {
+     "q": "Seorang perajin membuat tas tipe A dengan keuntungan Rp40.000 per buah dan waktu pengerjaan 2 jam, serta tas tipe B dengan keuntungan Rp30.000 per buah dan waktu pengerjaan 1 jam. Dalam seminggu ia memiliki 40 jam kerja dan bahan untuk paling banyak 30 tas. Keuntungan maksimum per minggu adalah ...",
+     "o": [
+      "Rp1.000.000",
+      "Rp1.100.000",
+      "Rp800.000",
+      "Rp900.000",
+      "Rp1.200.000"
+     ],
+     "a": 0,
+     "e": "Model: 2a + b ≤ 40 dan a + b ≤ 30, dengan a, b ≥ 0. Titik sudut: (0, 30) memberi Rp900.000; (20, 0) memberi Rp800.000; perpotongan kedua garis: kurangkan persamaannya, a = 10 dan b = 20, memberi 400.000 + 600.000 = Rp1.000.000. Maksimum Rp1.000.000. Rp1.200.000 (30 tas A) melanggar batas waktu; Rp1.100.000 tidak dapat dicapai.",
+     "l": 3
+    },
+    {
+     "q": "Populasi bakteri dalam sebuah percobaan menjadi dua kali lipat setiap 3 jam. Jika populasi awal 500 bakteri, populasi setelah 12 jam adalah ...",
+     "o": [
+      "16.000",
+      "4.000",
+      "6.000",
+      "8.000",
+      "2.000"
+     ],
+     "a": 3,
+     "e": "Dalam 12 jam terjadi 12 : 3 = 4 kali penggandaan, sehingga populasinya 500 · 2^4 = 500 · 16 = 8.000. Jawaban 2.000 = 500 · 4 mengalikan dengan banyak periode, bukan dengan 2^4; 4.000 hanya tiga kali penggandaan; 16.000 lima kali; 6.000 menambahkan 1.500 setiap periode.",
+     "l": 1
+    },
+    {
+     "q": "Sebuah kotak berisi 4 bola merah dan 6 bola biru. Dua bola diambil sekaligus secara acak. Peluang terambil dua bola merah adalah ...",
+     "o": [
+      "4/15",
+      "2/5",
+      "2/15",
+      "4/25",
+      "1/5"
+     ],
+     "a": 2,
+     "e": "Banyak cara mengambil 2 dari 10 bola: C(10, 2) = 45. Banyak cara mengambil 2 bola merah: C(4, 2) = 6. Peluangnya 6/45 = 2/15. Jawaban 4/25 = (4/10)^2 menganggap bola dikembalikan; 2/5 adalah peluang satu bola merah; 1/5 dan 4/15 (dua kali hasil yang benar) berasal dari salah menghitung ruang sampel.",
+     "l": 3
+    },
+    {
+     "q": "Seorang pengendara pergi ke kota B dengan kecepatan rata-rata 60 km/jam dan kembali melalui jalan yang sama dengan kecepatan rata-rata 40 km/jam. Kecepatan rata-rata untuk seluruh perjalanan pergi-pulang adalah ...",
+     "o": [
+      "52 km/jam",
+      "48 km/jam",
+      "100 km/jam",
+      "45 km/jam",
+      "50 km/jam"
+     ],
+     "a": 1,
+     "e": "Misalkan jaraknya 120 km. Waktu pergi 120 : 60 = 2 jam, waktu pulang 120 : 40 = 3 jam. Total jarak 240 km dalam 5 jam, sehingga kecepatan rata-rata 48 km/jam (sesuai rumus 2v1v2/(v1 + v2) = 4.800/100). Jawaban 50 km/jam adalah rata-rata aritmetika yang keliru karena waktu tempuh kedua arah tidak sama; 100 km/jam menjumlahkan kecepatan.",
+     "l": 3
+    },
+    {
+     "q": "Meja persegi di sebuah kafe disusun memanjang. Satu meja dikelilingi 4 kursi, dua meja yang digabung 6 kursi, tiga meja 8 kursi, dan seterusnya. Banyak meja yang diperlukan agar tersedia tepat 30 kursi adalah ...",
+     "o": [
+      "7",
+      "13",
+      "15",
+      "14",
+      "28"
+     ],
+     "a": 3,
+     "e": "Polanya barisan aritmetika dengan suku pertama 4 dan beda 2, sehingga n meja memuat 2n + 2 kursi. Dari 2n + 2 = 30 diperoleh n = 14. Jawaban 15 muncul jika rumus dianggap 2n; 13 memakai 2n + 4; 7 membagi 28 dengan 4 (setiap meja dianggap 4 kursi); 28 adalah 30 − 2 tanpa dibagi 2.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "uid_utbk_literasi",
+   "title": "Literasi dalam Bahasa Indonesia dan Pemahaman Bacaan dan Menulis",
+   "minutes": 10,
+   "summary": [
+    [
+     "Dua subtes kebahasaan",
+     "Pemahaman Bacaan dan Menulis (PBM) termasuk Tes Potensi Skolastik dan menguji kemampuan menyunting tulisan: ejaan, kata baku, kalimat efektif, dan kepaduan paragraf. Literasi dalam Bahasa Indonesia termasuk Tes Literasi dan menguji kemampuan memahami, menggunakan, mengevaluasi, dan merefleksikan berbagai teks. Menurut informasi SNPMB untuk UTBK-SNBT 2026, PBM berisi 20 soal dan Literasi dalam Bahasa Indonesia 30 soal."
+    ],
+    [
+     "Pedoman ejaan",
+     "Acuan ejaan yang berlaku adalah Ejaan Bahasa Indonesia yang Disempurnakan Edisi Kelima (EYD V) dari Badan Pengembangan dan Pembinaan Bahasa, yang menggantikan PUEBI. Kaidah pokoknya tetap: pemakaian huruf kapital, penulisan kata (kata depan, imbuhan, gabungan kata, partikel), penulisan angka, serta pemakaian tanda baca."
+    ],
+    [
+     "Penulisan kata",
+     "Kata depan di, ke, dari ditulis terpisah (di sekolah), sedangkan imbuhan di- ditulis serangkai (ditulis). Unsur terikat seperti antar-, pasca-, non-, sub- ditulis serangkai (antarsekolah, pascapanen, nonformal, subbagian). Gabungan kata ditulis terpisah (kerja sama, tanggung jawab), tetapi serangkai bila mendapat awalan dan akhiran sekaligus (pertanggungjawaban)."
+    ],
+    [
+     "Kata baku dan imbuhan",
+     "Bentuk baku antara lain analisis, kualitas, praktik, sistem, risiko, jadwal, izin, nasihat, silakan. Fonem k, p, t, s di awal kata dasar luluh bila mendapat meN- (menerjemahkan, menyukseskan, menertibkan); kata dasar ubah menghasilkan mengubah, bukan merubah."
+    ],
+    [
+     "Kalimat efektif",
+     "Kalimat efektif memiliki subjek dan predikat yang jelas, hemat kata, logis, dan sejajar bentuknya. Hindari kata depan di depan subjek (Dalam rapat itu membahas ...), pleonasme (naik ke atas, sejak dari, para hadirin), dan bentuk jamak ganda (para siswa-siswa)."
+    ],
+    [
+     "Paragraf padu",
+     "Paragraf yang baik memiliki satu gagasan utama (kesatuan) dan hubungan antarkalimat yang runtut (kepaduan). Kalimat sumbang adalah kalimat yang tidak mendukung gagasan utama. Urutan kalimat ditentukan oleh penanda seperti konjungsi antarkalimat (namun, oleh karena itu, akibatnya) dan kata rujukan."
+    ],
+    [
+     "Memahami teks",
+     "Soal literasi meminta ide pokok, informasi tersurat, informasi tersirat (inferensi), makna kata dalam konteks, simpulan, dan judul. Jawaban yang benar selalu dapat dibuktikan dengan bagian teks; pilihan yang terlalu luas, terlalu sempit, atau di luar teks adalah pengecoh."
+    ],
+    [
+     "Mengevaluasi dan merefleksi",
+     "Tingkat yang lebih tinggi menuntut penilaian terhadap teks: tujuan dan sikap penulis, membedakan fakta dan opini, menilai kekuatan argumen, serta memahami teks sastra (watak tokoh, latar, suasana, amanat). Bacalah teks argumentasi dengan mencari tesis, alasan, dan bukti."
+    ],
+    [
+     "Teks dengan data",
+     "Teks dapat memuat angka atau persentase. Hitung nilai sebenarnya bila perlu (persentase dari jumlah keseluruhan) dan jangan menyimpulkan hal yang tidak dibedakan oleh data. Pernyataan yang benar harus sesuai seluruh informasi, bukan sebagian."
+    ]
+   ],
+   "mustKnow": [
+    "Kata depan di/ke/dari ditulis terpisah; imbuhan di- ditulis serangkai dengan kata dasarnya.",
+    "Unsur terikat antar-, pasca-, non-, sub-, swa- ditulis serangkai: antarkota, pascasarjana, nonformal.",
+    "Gabungan kata ditulis terpisah (tanda tangan), serangkai jika diapit imbuhan (ditandatangani).",
+    "Partikel pun ditulis terpisah (siapa pun), kecuali dalam adapun, meskipun, walaupun, kalaupun, sekalipun, bagaimanapun.",
+    "Bilangan di awal kalimat ditulis dengan huruf; Rp ditulis rapat dengan angka (Rp25.000,00); abad ke-21; tahun 1990-an.",
+    "Koma dipakai bila anak kalimat mendahului induk kalimat, dan sebelum 'dan' dalam rincian tiga unsur atau lebih.",
+    "Kata baku: analisis, kualitas, praktik, sistem, risiko, jadwal, izin, nasihat, silakan, mengubah.",
+    "Kalimat efektif: subjek jelas, hemat, logis; hindari pleonasme dan jamak ganda.",
+    "Ide pokok mencakup seluruh paragraf; simpulan tidak boleh melampaui isi teks.",
+    "Opini mengandung penilaian atau saran (sebaiknya, perlu, menurut saya); fakta dapat diuji kebenarannya."
+   ],
+   "haps": [
+    {
+     "f": "di kirim atau dikirim? di kantin atau dikantin?",
+     "b": "dikirim (imbuhan, serangkai); di kantin (kata depan, terpisah).",
+     "hot": true
+    },
+    {
+     "f": "antar kota, pasca panen, non formal: benar?",
+     "b": "Salah. Yang benar antarkota, pascapanen, nonformal.",
+     "hot": true
+    },
+    {
+     "f": "Ditanda tangani atau ditandatangani?",
+     "b": "Ditandatangani: gabungan kata yang diapit imbuhan ditulis serangkai."
+    },
+    {
+     "f": "Merubah, mensukseskan, menterjemahkan: bentuk bakunya?",
+     "b": "Mengubah, menyukseskan, menerjemahkan."
+    },
+    {
+     "f": "Mengapa 'Dalam rapat itu membahas anggaran' tidak efektif?",
+     "b": "Kalimat tidak bersubjek karena didahului kata depan; perbaiki menjadi 'Rapat itu membahas anggaran'."
+    },
+    {
+     "f": "Cara cepat menentukan ide pokok?",
+     "b": "Cari kalimat yang dijelaskan oleh kalimat-kalimat lain; biasanya di awal (deduktif) atau di akhir (induktif)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Kalimat yang penulisan kata di-nya sesuai dengan kaidah ejaan adalah ...",
+     "o": [
+      "Surat itu di kirim kemarin sore.",
+      "Ia menunggu di depan gerbang sejak pagi.",
+      "Rumahnya terletak dipinggir sungai.",
+      "Kami bertemu dikantin setelah ujian.",
+      "Dokumen itu di simpan dengan rapi."
+     ],
+     "a": 1,
+     "e": "Di sebagai kata depan yang menunjukkan tempat ditulis terpisah: di depan, di kantin, di pinggir. Di- sebagai imbuhan pembentuk kata kerja pasif ditulis serangkai: dikirim, disimpan. Kalimat pertama benar. 'Di kirim' dan 'di simpan' seharusnya serangkai, sedangkan 'dikantin' dan 'dipinggir' seharusnya terpisah. Uji cepat: jika dapat diganti 'ke' atau 'dari', di adalah kata depan.",
+     "l": 1
+    },
+    {
+     "q": "Kelompok kata berikut yang seluruhnya baku adalah ...",
+     "o": [
+      "analisa, kualitas, praktik, sistem",
+      "analisis, kwalitas, praktik, sistem",
+      "analisis, kualitas, praktik, sistim",
+      "analisis, kualitas, praktek, sistem",
+      "analisis, kualitas, praktik, sistem"
+     ],
+     "a": 4,
+     "e": "Menurut KBBI, bentuk bakunya adalah analisis, kualitas, praktik, dan sistem. Setiap pilihan lain mengandung satu bentuk tidak baku: analisa, kwalitas, praktek, atau sistim. Soal jenis ini menuntut ketelitian membaca setiap kata, karena pengecoh hanya berbeda satu huruf dari pilihan yang benar.",
+     "l": 2
+    },
+    {
+     "q": "Kalimat yang pemakaian huruf kapitalnya tepat adalah ...",
+     "o": [
+      "Ayah bekerja di sebuah Bank swasta.",
+      "Upacara bendera dilaksanakan setiap hari senin.",
+      "Nenek membeli Gula Jawa di pasar.",
+      "Kami berangkat ke bali pada bulan Juni.",
+      "Pada hari Senin, kami mengunjungi Museum Nasional di Jakarta."
+     ],
+     "a": 4,
+     "e": "Nama hari, nama gedung atau lembaga tertentu, dan nama kota diawali huruf kapital, sehingga kalimat pertama tepat. 'Bali' sebagai nama pulau harus kapital; 'bank' sebagai nama jenis (bukan nama diri) ditulis kecil; 'gula jawa' ditulis kecil karena nama geografi di sini menjadi penjelas jenis; 'Senin' sebagai nama hari harus kapital.",
+     "l": 1
+    },
+    {
+     "q": "Kalimat yang pemakaian tanda komanya tepat adalah ...",
+     "o": [
+      "Pertandingan final ditunda, karena hujan deras.",
+      "Panitia menyiapkan meja, kursi dan pengeras suara.",
+      "Para pemain, sedang berlatih di lapangan.",
+      "Karena hujan deras, pertandingan final ditunda.",
+      "Pelatih mengatakan bahwa, tim sudah siap."
+     ],
+     "a": 3,
+     "e": "Koma dipakai di antara anak kalimat dan induk kalimat bila anak kalimat mendahului induk kalimat, seperti pada kalimat pertama. Bila induk kalimat di depan, koma tidak dipakai. Dalam rincian tiga unsur, koma juga ditulis sebelum 'dan' (meja, kursi, dan pengeras suara). Koma tidak dipakai setelah 'bahwa' dan tidak memisahkan subjek dari predikat.",
+     "l": 3
+    },
+    {
+     "q": "Kalimat yang penulisan gabungan katanya tepat adalah ...",
+     "o": [
+      "Surat itu sudah ditanda tangani kepala sekolah.",
+      "Mereka harus mempertanggungjawabkan penggunaan dana itu.",
+      "Bus antar kota itu berangkat pukul 06.00.",
+      "Kedua sekolah menjalin kerjasama dalam bidang riset.",
+      "Setiap siswa harus bertanggungjawab atas tugasnya."
+     ],
+     "a": 1,
+     "e": "Gabungan kata yang mendapat awalan dan akhiran sekaligus ditulis serangkai: mempertanggungjawabkan, ditandatangani. Gabungan kata yang hanya mendapat awalan atau tanpa imbuhan tetap terpisah: kerja sama, bertanggung jawab. Antar- adalah unsur terikat sehingga ditulis antarkota. Karena itu hanya kalimat pertama yang benar.",
+     "l": 3
+    },
+    {
+     "q": "Kalimat yang penulisan unsur terikatnya sesuai dengan kaidah adalah ...",
+     "o": [
+      "Program pascapanen itu melibatkan petani antardesa.",
+      "Pertemuan antar sekolah itu berlangsung meriah.",
+      "Ia mengikuti pendidikan non formal di desanya.",
+      "Kegiatan pasca panen dimulai bulan depan.",
+      "Ia menjabat sebagai kepala sub bagian keuangan."
+     ],
+     "a": 0,
+     "e": "Unsur terikat seperti pasca-, antar-, non-, dan sub- ditulis serangkai dengan kata yang mengikutinya: pascapanen, antardesa, antarsekolah, nonformal, subbagian. Tanda hubung baru dipakai bila unsur terikat diikuti kata berhuruf awal kapital, misalnya non-Indonesia. Hanya kalimat pertama yang menuliskan keduanya dengan benar.",
+     "l": 2
+    },
+    {
+     "q": "Kalimat berikut yang paling efektif adalah ...",
+     "o": [
+      "Penyanyi itu naik ke atas panggung.",
+      "Peserta diminta mengumpulkan tugas sebelum pukul 10.00.",
+      "Sejak dari pagi ia menunggu hasil seleksi.",
+      "Para hadirin dimohon berdiri.",
+      "Warga saling tolong-menolong membersihkan selokan."
+     ],
+     "a": 1,
+     "e": "Kalimat pertama lengkap, hemat, dan logis. Kalimat lain mengandung pemborosan: 'hadirin' sudah bermakna jamak sehingga 'para' berlebihan; 'saling' dan bentuk ulang 'tolong-menolong' sama-sama bermakna timbal balik; 'naik' sudah berarti ke atas; 'sejak' dan 'dari' bermakna sama. Bentuk efektifnya: hadirin dimohon berdiri, saling menolong, naik ke panggung, sejak pagi.",
+     "l": 2
+    },
+    {
+     "q": "Kalimat 'Dalam rapat itu membahas anggaran kegiatan sekolah.' tidak efektif. Perbaikan yang tepat adalah ...",
+     "o": [
+      "Rapat itu membahas anggaran kegiatan sekolah.",
+      "Dalam rapat itu, membahas anggaran kegiatan sekolah.",
+      "Rapat itu membahas tentang mengenai anggaran kegiatan sekolah.",
+      "Dalam rapat itu membahaskan anggaran kegiatan sekolah.",
+      "Di dalam rapat itu membahas tentang anggaran kegiatan sekolah."
+     ],
+     "a": 0,
+     "e": "Kalimat awal tidak bersubjek karena frasa 'dalam rapat itu' diawali kata depan, sehingga menjadi keterangan. Dengan menghapus 'dalam', 'rapat itu' menjadi subjek dan kalimat menjadi efektif. Menambah koma tidak memunculkan subjek; 'membahaskan' tidak baku; 'membahas tentang' dan 'tentang mengenai' adalah pemborosan karena membahas tidak memerlukan kata depan.",
+     "l": 2
+    },
+    {
+     "q": "Penjualan buku cetak di toko itu menurun dalam dua tahun terakhir. ..., penjualan buku elektronik justru meningkat. Konjungsi yang tepat untuk melengkapi bagian rumpang adalah ...",
+     "o": [
+      "Selain itu",
+      "Oleh karena itu",
+      "Dengan demikian",
+      "Sebaliknya",
+      "Akibatnya"
+     ],
+     "a": 3,
+     "e": "Kedua kalimat menyatakan keadaan yang berlawanan (menurun dan meningkat), dan kata 'justru' menegaskan pertentangan itu. Konjungsi antarkalimat yang menyatakan pertentangan adalah 'sebaliknya'. 'Oleh karena itu', 'akibatnya', dan 'dengan demikian' menyatakan sebab-akibat atau simpulan, sedangkan 'selain itu' menyatakan penambahan.",
+     "l": 1
+    },
+    {
+     "q": "Kenaikan harga beras yang terus-menerus dapat ... daya beli masyarakat berpenghasilan rendah. Kata yang paling tepat untuk melengkapi kalimat tersebut adalah ...",
+     "o": [
+      "memperkuat",
+      "melestarikan",
+      "menurunkan",
+      "meningkatkan",
+      "menyuburkan"
+     ],
+     "a": 2,
+     "e": "Kenaikan harga yang terus-menerus membuat uang yang sama hanya dapat membeli lebih sedikit barang, sehingga daya beli turun. Kata yang tepat adalah 'menurunkan'. 'Meningkatkan' dan 'memperkuat' berlawanan dengan logika kalimat; 'menyuburkan' dan 'melestarikan' tidak lazim berkolokasi dengan daya beli dan bermakna positif.",
+     "l": 1
+    },
+    {
+     "q": "(1) Bank sampah membantu warga mengelola sampah rumah tangga. (2) Warga menyetorkan sampah yang sudah dipilah, lalu sampah itu ditimbang dan dicatat. (3) Nilai sampah dimasukkan ke dalam tabungan yang dapat dicairkan. (4) Harga emas dunia naik tajam pada awal tahun. (5) Dengan cara ini, sampah berubah dari masalah menjadi sumber penghasilan. Kalimat yang tidak padu dalam paragraf tersebut adalah ...",
+     "o": [
+      "kalimat (5)",
+      "kalimat (2)",
+      "kalimat (3)",
+      "kalimat (4)",
+      "kalimat (1)"
+     ],
+     "a": 3,
+     "e": "Gagasan utama paragraf adalah cara kerja dan manfaat bank sampah. Kalimat (1) memperkenalkan bank sampah, (2) dan (3) menjelaskan prosesnya, dan (5) menyimpulkan manfaatnya. Kalimat (4) tentang harga emas dunia tidak berhubungan dengan gagasan itu, sehingga merupakan kalimat sumbang yang merusak kesatuan paragraf.",
+     "l": 1
+    },
+    {
+     "q": "(1) Akibatnya, banyak siswa datang ke sekolah dalam keadaan lapar dan sulit berkonsentrasi. (2) Sarapan menyediakan energi bagi otak setelah berjam-jam tidak makan. (3) Namun, survei di sebuah sekolah menunjukkan bahwa sepertiga siswanya jarang sarapan. (4) Oleh karena itu, sekolah itu kemudian membuka kantin pagi dengan menu sehat yang murah. Urutan kalimat yang membentuk paragraf padu adalah ...",
+     "o": [
+      "(2)-(4)-(3)-(1)",
+      "(1)-(3)-(2)-(4)",
+      "(2)-(1)-(3)-(4)",
+      "(2)-(3)-(1)-(4)",
+      "(3)-(1)-(2)-(4)"
+     ],
+     "a": 3,
+     "e": "Kalimat (2) tidak diawali penghubung dan berisi gagasan umum, sehingga cocok di awal. 'Namun' pada (3) mempertentangkan pentingnya sarapan dengan kenyataan bahwa banyak siswa jarang sarapan. 'Akibatnya' pada (1) menjelaskan dampak dari (3). 'Oleh karena itu' pada (4) memberikan solusi sebagai penutup. Urutannya (2)-(3)-(1)-(4).",
+     "l": 3
+    },
+    {
+     "q": "Kalimat yang penulisan angka atau bilangannya sesuai dengan kaidah adalah ...",
+     "o": [
+      "Harga tiket masuknya Rp 25.000,00.",
+      "Dua puluh lima siswa mengikuti lomba debat itu.",
+      "Teknologi itu berkembang pesat pada abad ke 21.",
+      "25 siswa mengikuti lomba debat itu.",
+      "Lagu itu populer pada tahun 1990an."
+     ],
+     "a": 1,
+     "e": "Bilangan di awal kalimat ditulis dengan huruf, sehingga kalimat pertama benar dan kalimat kedua salah. Lambang Rp ditulis rapat dengan angka (Rp25.000,00). Penulisan bilangan tingkat memakai tanda hubung: abad ke-21. Imbuhan -an pada angka tahun juga memakai tanda hubung: tahun 1990-an.",
+     "l": 2
+    },
+    {
+     "q": "Kalimat yang seluruh katanya baku adalah ...",
+     "o": [
+      "Silakan duduk di kursi yang telah disediakan.",
+      "Ia meminta ijin pulang lebih awal.",
+      "Ia takut menghadapi resiko kegagalan.",
+      "Jadual ujian susulan sudah diumumkan.",
+      "Nasehat guru itu selalu ia ingat."
+     ],
+     "a": 0,
+     "e": "Bentuk baku menurut KBBI adalah silakan, risiko, jadwal, izin, dan nasihat. Kalimat pertama memakai 'silakan' (bukan 'silahkan') dan seluruh katanya baku. Kalimat lain memuat bentuk tidak baku: resiko, jadual, ijin, dan nasehat. Kata-kata ini sering keliru karena mengikuti cara pengucapan sehari-hari.",
+     "l": 1
+    },
+    {
+     "q": "Kalimat yang penulisan partikel pun-nya tepat adalah ...",
+     "o": [
+      "Kalau pun hujan, acara tetap berlangsung.",
+      "Ada pun tujuan kegiatan ini adalah melatih kepemimpinan.",
+      "Iapun segera berlari menuju halte.",
+      "Walau pun lelah, ia tetap menyelesaikan tugasnya.",
+      "Siapa pun boleh mendaftar meskipun belum pernah ikut lomba."
+     ],
+     "a": 4,
+     "e": "Partikel pun ditulis terpisah dari kata yang mendahuluinya (siapa pun, ia pun), kecuali pada kata penghubung yang sudah padu: adapun, meskipun, walaupun, kalaupun, sekalipun, biarpun. Kalimat pertama benar karena 'siapa pun' terpisah dan 'meskipun' serangkai. 'Ada pun', 'walau pun', dan 'kalau pun' seharusnya serangkai, sedangkan 'iapun' seharusnya 'ia pun'.",
+     "l": 3
+    },
+    {
+     "q": "Bacalah teks berikut. 'Di banyak kota, lahan kosong semakin sulit ditemukan. Meskipun demikian, sejumlah sekolah memanfaatkan atap gedung dan dinding pagar untuk menanam sayuran dengan sistem hidroponik. Sistem ini tidak memakai tanah; akar tanaman menyerap nutrisi dari air yang terus dialirkan. Siswa bertugas mengukur kadar nutrisi, mencatat pertumbuhan tanaman, dan memanen sayur setiap tiga minggu. Hasil panen dijual kepada guru dan orang tua, dan keuntungannya dipakai untuk membeli bibit baru. Menurut para guru, kegiatan itu membuat pelajaran biologi dan matematika terasa lebih nyata karena siswa melihat sendiri penerapan konsep yang mereka pelajari.' Ide pokok teks tersebut adalah ...",
+     "o": [
+      "sulitnya menemukan lahan kosong di kota besar",
+      "penjualan sayur hasil panen kepada guru dan orang tua",
+      "pemanfaatan lahan sempit di sekolah untuk kebun hidroponik yang juga menjadi sarana belajar",
+      "cara mengukur kadar nutrisi tanaman hidroponik",
+      "perbedaan pelajaran biologi dan matematika"
+     ],
+     "a": 2,
+     "e": "Seluruh teks membahas sekolah yang memanfaatkan atap dan pagar untuk hidroponik, peran siswa, penggunaan keuntungan, dan manfaatnya bagi pembelajaran. Ide pokok harus mencakup semua bagian itu. Lahan yang sempit hanyalah latar pembuka; pengukuran nutrisi dan penjualan sayur adalah rincian; perbedaan biologi dan matematika tidak dibahas.",
+     "l": 2
+    },
+    {
+     "q": "Bacalah teks berikut. 'Di banyak kota, lahan kosong semakin sulit ditemukan. Meskipun demikian, sejumlah sekolah memanfaatkan atap gedung dan dinding pagar untuk menanam sayuran dengan sistem hidroponik. Sistem ini tidak memakai tanah; akar tanaman menyerap nutrisi dari air yang terus dialirkan. Siswa bertugas mengukur kadar nutrisi, mencatat pertumbuhan tanaman, dan memanen sayur setiap tiga minggu. Hasil panen dijual kepada guru dan orang tua, dan keuntungannya dipakai untuk membeli bibit baru. Menurut para guru, kegiatan itu membuat pelajaran biologi dan matematika terasa lebih nyata karena siswa melihat sendiri penerapan konsep yang mereka pelajari.' Kata nutrisi dalam teks tersebut bermakna ...",
+     "o": [
+      "tanah subur pengganti media tanam",
+      "air hujan yang ditampung",
+      "pupuk kimia yang berbahaya",
+      "obat pembasmi hama",
+      "zat makanan yang dibutuhkan tanaman"
+     ],
+     "a": 4,
+     "e": "Nutrisi berarti zat makanan yang diperlukan makhluk hidup untuk tumbuh. Konteks 'akar tanaman menyerap nutrisi dari air' menegaskan bahwa yang diserap adalah zat makanan yang terlarut. 'Tanah subur' bertentangan dengan pernyataan bahwa hidroponik tidak memakai tanah; 'pupuk berbahaya', 'pembasmi hama', dan 'air hujan' tidak didukung teks.",
+     "l": 1
+    },
+    {
+     "q": "Bacalah teks berikut. 'Di banyak kota, lahan kosong semakin sulit ditemukan. Meskipun demikian, sejumlah sekolah memanfaatkan atap gedung dan dinding pagar untuk menanam sayuran dengan sistem hidroponik. Sistem ini tidak memakai tanah; akar tanaman menyerap nutrisi dari air yang terus dialirkan. Siswa bertugas mengukur kadar nutrisi, mencatat pertumbuhan tanaman, dan memanen sayur setiap tiga minggu. Hasil panen dijual kepada guru dan orang tua, dan keuntungannya dipakai untuk membeli bibit baru. Menurut para guru, kegiatan itu membuat pelajaran biologi dan matematika terasa lebih nyata karena siswa melihat sendiri penerapan konsep yang mereka pelajari.' Pernyataan yang sesuai dengan isi teks adalah ...",
+     "o": [
+      "Sistem hidroponik memerlukan tanah yang subur.",
+      "Sayuran hasil panen dijual ke pasar tradisional.",
+      "Keuntungan dari penjualan sayur digunakan untuk membeli bibit baru.",
+      "Siswa memanen sayur setiap minggu.",
+      "Kegiatan itu hanya bermanfaat bagi pelajaran biologi."
+     ],
+     "a": 2,
+     "e": "Teks menyatakan secara tersurat bahwa keuntungan penjualan dipakai untuk membeli bibit baru. Hidroponik justru tidak memakai tanah; panen dilakukan setiap tiga minggu, bukan setiap minggu; sayur dijual kepada guru dan orang tua, bukan ke pasar; manfaatnya disebut untuk biologi dan matematika, sehingga kata 'hanya' bertentangan dengan teks.",
+     "l": 1
+    },
+    {
+     "q": "Bacalah teks berikut. 'Di banyak kota, lahan kosong semakin sulit ditemukan. Meskipun demikian, sejumlah sekolah memanfaatkan atap gedung dan dinding pagar untuk menanam sayuran dengan sistem hidroponik. Sistem ini tidak memakai tanah; akar tanaman menyerap nutrisi dari air yang terus dialirkan. Siswa bertugas mengukur kadar nutrisi, mencatat pertumbuhan tanaman, dan memanen sayur setiap tiga minggu. Hasil panen dijual kepada guru dan orang tua, dan keuntungannya dipakai untuk membeli bibit baru. Menurut para guru, kegiatan itu membuat pelajaran biologi dan matematika terasa lebih nyata karena siswa melihat sendiri penerapan konsep yang mereka pelajari.' Simpulan yang paling tepat berdasarkan teks tersebut adalah ...",
+     "o": [
+      "Semua sekolah di Indonesia wajib membuat kebun hidroponik.",
+      "Nilai biologi siswa pasti naik setelah berkebun.",
+      "Kebun hidroponik sekolah memberi manfaat ekonomi sekaligus manfaat pendidikan.",
+      "Guru dan orang tua lebih menyukai sayur hidroponik daripada sayur biasa.",
+      "Hidroponik adalah satu-satunya cara bertani di kota."
+     ],
+     "a": 2,
+     "e": "Teks menunjukkan dua manfaat: hasil panen dijual dan keuntungannya membiayai bibit (ekonomi), serta pelajaran terasa lebih nyata (pendidikan). Simpulan pertama merangkum keduanya. 'Wajib', 'satu-satunya', dan 'pasti naik' melampaui isi teks; preferensi guru dan orang tua terhadap jenis sayur tidak dibicarakan.",
+     "l": 2
+    },
+    {
+     "q": "Bacalah teks berikut. 'Banyak remaja menganggap memeriksa ponsel sebelum tidur sebagai kebiasaan yang tidak berbahaya. Padahal, cahaya layar dan isi media sosial yang memancing emosi dapat membuat otak tetap waspada. Akibatnya, waktu tidur bergeser semakin larut, sementara jam masuk sekolah tetap pagi. Kurang tidur yang berlangsung berminggu-minggu berkaitan dengan menurunnya konsentrasi dan suasana hati yang mudah berubah. Saya berpendapat sekolah dan keluarga perlu bekerja sama: sekolah memberikan edukasi tentang pentingnya tidur, sedangkan keluarga menyepakati jam ketika ponsel diletakkan di luar kamar.' Sikap penulis terhadap kebiasaan memeriksa ponsel sebelum tidur adalah ...",
+     "o": [
+      "mendukung karena ponsel membantu remaja bersantai",
+      "acuh tak acuh terhadap kesehatan remaja",
+      "menolak seluruh penggunaan teknologi oleh remaja",
+      "khawatir dan mendorong kerja sama sekolah dengan keluarga untuk mengaturnya",
+      "netral karena hanya menyajikan data"
+     ],
+     "a": 3,
+     "e": "Penulis menguraikan dampak buruk kebiasaan itu (tidur bergeser, konsentrasi menurun) dan menutup dengan pendapat 'Saya berpendapat sekolah dan keluarga perlu bekerja sama'. Sikapnya khawatir sekaligus memberi solusi. Penulis tidak mendukung kebiasaan itu, tidak netral karena menyatakan pendapat, dan tidak menolak semua teknologi karena yang dibahas hanya penggunaan sebelum tidur.",
+     "l": 3
+    },
+    {
+     "q": "Bacalah teks berikut. 'Banyak remaja menganggap memeriksa ponsel sebelum tidur sebagai kebiasaan yang tidak berbahaya. Padahal, cahaya layar dan isi media sosial yang memancing emosi dapat membuat otak tetap waspada. Akibatnya, waktu tidur bergeser semakin larut, sementara jam masuk sekolah tetap pagi. Kurang tidur yang berlangsung berminggu-minggu berkaitan dengan menurunnya konsentrasi dan suasana hati yang mudah berubah. Saya berpendapat sekolah dan keluarga perlu bekerja sama: sekolah memberikan edukasi tentang pentingnya tidur, sedangkan keluarga menyepakati jam ketika ponsel diletakkan di luar kamar.' Pernyataan yang paling memperlemah argumen penulis adalah ...",
+     "o": [
+      "Banyak remaja memakai ponsel untuk belajar pada siang hari.",
+      "Penelitian menemukan bahwa remaja yang meletakkan ponsel di luar kamar tidur sama lamanya dengan remaja lain.",
+      "Harga ponsel pintar semakin terjangkau.",
+      "Sebagian sekolah sudah memiliki program edukasi kesehatan.",
+      "Remaja membutuhkan waktu tidur lebih lama daripada orang dewasa."
+     ],
+     "a": 1,
+     "e": "Argumen penulis bertumpu pada anggapan bahwa ponsel sebelum tidur menggeser waktu tidur, sehingga menjauhkan ponsel dari kamar akan membantu. Jika remaja tanpa ponsel di kamar ternyata tidak tidur lebih lama, dasar solusi itu runtuh. Penggunaan siang hari, program sekolah, dan harga ponsel tidak relevan; kebutuhan tidur yang lebih lama justru memperkuat argumen.",
+     "l": 3
+    },
+    {
+     "q": "Bacalah teks berikut. 'Banyak remaja menganggap memeriksa ponsel sebelum tidur sebagai kebiasaan yang tidak berbahaya. Padahal, cahaya layar dan isi media sosial yang memancing emosi dapat membuat otak tetap waspada. Akibatnya, waktu tidur bergeser semakin larut, sementara jam masuk sekolah tetap pagi. Kurang tidur yang berlangsung berminggu-minggu berkaitan dengan menurunnya konsentrasi dan suasana hati yang mudah berubah. Saya berpendapat sekolah dan keluarga perlu bekerja sama: sekolah memberikan edukasi tentang pentingnya tidur, sedangkan keluarga menyepakati jam ketika ponsel diletakkan di luar kamar.' Kalimat yang merupakan opini dalam teks tersebut adalah ...",
+     "o": [
+      "Sekolah dan keluarga perlu bekerja sama mengatur penggunaan ponsel sebelum tidur.",
+      "Kurang tidur berkaitan dengan menurunnya konsentrasi.",
+      "Jam masuk sekolah tetap pagi.",
+      "Cahaya layar dapat membuat otak tetap waspada.",
+      "Banyak remaja memeriksa ponsel sebelum tidur."
+     ],
+     "a": 0,
+     "e": "Opini adalah pendapat atau saran yang memuat penilaian penulis; penanda di teks adalah 'Saya berpendapat' dan kata 'perlu'. Kalimat tentang jam masuk sekolah, pengaruh cahaya layar, kaitan kurang tidur dengan konsentrasi, dan kebiasaan remaja adalah pernyataan yang dapat diuji dengan pengamatan atau penelitian, sehingga tergolong fakta (informasi faktual).",
+     "l": 2
+    },
+    {
+     "q": "Bacalah teks berikut. 'Banyak remaja menganggap memeriksa ponsel sebelum tidur sebagai kebiasaan yang tidak berbahaya. Padahal, cahaya layar dan isi media sosial yang memancing emosi dapat membuat otak tetap waspada. Akibatnya, waktu tidur bergeser semakin larut, sementara jam masuk sekolah tetap pagi. Kurang tidur yang berlangsung berminggu-minggu berkaitan dengan menurunnya konsentrasi dan suasana hati yang mudah berubah. Saya berpendapat sekolah dan keluarga perlu bekerja sama: sekolah memberikan edukasi tentang pentingnya tidur, sedangkan keluarga menyepakati jam ketika ponsel diletakkan di luar kamar.' Tujuan penulis menulis teks tersebut adalah ...",
+     "o": [
+      "membandingkan harga berbagai merek ponsel",
+      "menjelaskan cara kerja layar ponsel",
+      "melaporkan hasil penelitian tentang media sosial",
+      "menghibur pembaca dengan kisah remaja",
+      "meyakinkan pembaca agar sekolah dan keluarga bersama-sama membatasi penggunaan ponsel sebelum tidur"
+     ],
+     "a": 4,
+     "e": "Teks ini argumentatif: penulis memaparkan masalah, dampaknya, lalu mengajukan pendapat dan usulan tindakan. Tujuannya meyakinkan atau membujuk pembaca agar sekolah dan keluarga bekerja sama. Teks tidak menjelaskan cara kerja layar secara teknis, tidak bercerita, tidak melaporkan penelitian tertentu, dan tidak membahas harga ponsel.",
+     "l": 3
+    },
+    {
+     "q": "Bacalah kutipan cerpen berikut. 'Bu Rahmi menatap kardus di sudut warungnya. Isinya buku tulis yang tidak laku sejak sekolah di desa itu beralih ke tablet. Ia hampir membuangnya ketika Sekar, anak tetangga, masuk sambil menunduk. \"Bu, boleh saya pinjam buku tulis? Tablet di rumah dipakai bergantian dengan kakak.\" Bu Rahmi tersenyum, lalu mengangkat kardus itu ke atas meja. \"Ambil saja, Nak. Bagikan juga kepada temanmu yang perlu. Buku ini lebih berguna di tanganmu daripada di sudut warung.\" Sore itu, untuk pertama kalinya dalam berbulan-bulan, warung kecil itu riuh oleh suara anak-anak.' Watak Bu Rahmi yang tergambar dalam kutipan tersebut adalah ...",
+     "o": [
+      "pemarah dan tidak sabar",
+      "pemalu dan pendiam",
+      "dermawan dan peduli kepada anak-anak",
+      "kikir dan mudah curiga",
+      "sombong karena memiliki warung"
+     ],
+     "a": 2,
+     "e": "Watak Bu Rahmi ditunjukkan melalui tindakan dan ucapannya: ia memberikan seluruh buku tulis secara cuma-cuma dan meminta Sekar membagikannya kepada teman yang membutuhkan. Ini menunjukkan sifat dermawan dan peduli. Tidak ada bukti kikir, pemarah, atau sombong; ia juga tidak pemalu karena menanggapi Sekar dengan hangat.",
+     "l": 1
+    },
+    {
+     "q": "Bacalah kutipan cerpen berikut. 'Bu Rahmi menatap kardus di sudut warungnya. Isinya buku tulis yang tidak laku sejak sekolah di desa itu beralih ke tablet. Ia hampir membuangnya ketika Sekar, anak tetangga, masuk sambil menunduk. \"Bu, boleh saya pinjam buku tulis? Tablet di rumah dipakai bergantian dengan kakak.\" Bu Rahmi tersenyum, lalu mengangkat kardus itu ke atas meja. \"Ambil saja, Nak. Bagikan juga kepada temanmu yang perlu. Buku ini lebih berguna di tanganmu daripada di sudut warung.\" Sore itu, untuk pertama kalinya dalam berbulan-bulan, warung kecil itu riuh oleh suara anak-anak.' Amanat yang dapat diambil dari kutipan tersebut adalah ...",
+     "o": [
+      "Tablet lebih baik daripada buku tulis.",
+      "Anak-anak tidak boleh meminjam barang orang lain.",
+      "Warung kecil harus selalu ramai pengunjung.",
+      "Pedagang sebaiknya tidak menjual buku tulis lagi.",
+      "Barang yang tampak tidak berguna dapat bermanfaat bila diberikan kepada orang yang membutuhkan."
+     ],
+     "a": 4,
+     "e": "Buku tulis yang hampir dibuang menjadi berharga setelah diberikan kepada Sekar dan temannya, sehingga warung pun ramai oleh anak-anak. Pesan moralnya: barang yang tampak tidak berguna dapat bermanfaat bagi orang yang membutuhkan. Pilihan lain merupakan penilaian yang tidak didukung cerita atau justru bertentangan dengannya.",
+     "l": 2
+    },
+    {
+     "q": "Bacalah kutipan cerpen berikut. 'Bu Rahmi menatap kardus di sudut warungnya. Isinya buku tulis yang tidak laku sejak sekolah di desa itu beralih ke tablet. Ia hampir membuangnya ketika Sekar, anak tetangga, masuk sambil menunduk. \"Bu, boleh saya pinjam buku tulis? Tablet di rumah dipakai bergantian dengan kakak.\" Bu Rahmi tersenyum, lalu mengangkat kardus itu ke atas meja. \"Ambil saja, Nak. Bagikan juga kepada temanmu yang perlu. Buku ini lebih berguna di tanganmu daripada di sudut warung.\" Sore itu, untuk pertama kalinya dalam berbulan-bulan, warung kecil itu riuh oleh suara anak-anak.' Perubahan suasana dalam kutipan tersebut adalah ...",
+     "o": [
+      "dari tegang menjadi menakutkan",
+      "dari marah menjadi kecewa",
+      "dari gembira menjadi sedih",
+      "dari sepi dan muram menjadi ramai dan hangat",
+      "dari ramai menjadi sepi"
+     ],
+     "a": 3,
+     "e": "Di awal, Bu Rahmi menatap kardus yang tidak laku dan hampir membuangnya; suasananya sepi dan agak muram. Di akhir, warung 'riuh oleh suara anak-anak untuk pertama kalinya dalam berbulan-bulan', menandakan suasana ramai dan hangat. Pilihan lain membalik urutan atau menyebut emosi (takut, marah, kecewa) yang tidak tergambar.",
+     "l": 2
+    },
+    {
+     "q": "Bacalah kutipan cerpen berikut. 'Bu Rahmi menatap kardus di sudut warungnya. Isinya buku tulis yang tidak laku sejak sekolah di desa itu beralih ke tablet. Ia hampir membuangnya ketika Sekar, anak tetangga, masuk sambil menunduk. \"Bu, boleh saya pinjam buku tulis? Tablet di rumah dipakai bergantian dengan kakak.\" Bu Rahmi tersenyum, lalu mengangkat kardus itu ke atas meja. \"Ambil saja, Nak. Bagikan juga kepada temanmu yang perlu. Buku ini lebih berguna di tanganmu daripada di sudut warung.\" Sore itu, untuk pertama kalinya dalam berbulan-bulan, warung kecil itu riuh oleh suara anak-anak.' Masalah yang dihadapi tokoh Sekar adalah ...",
+     "o": [
+      "Ia bertengkar dengan Bu Rahmi.",
+      "Ia tidak dapat memakai tablet setiap saat karena dipakai bergantian dengan kakaknya.",
+      "Ia tidak diterima di sekolah desa.",
+      "Ia kehilangan buku tulis di sekolah.",
+      "Ia tidak memiliki uang untuk membeli tablet baru."
+     ],
+     "a": 1,
+     "e": "Ucapan Sekar 'Tablet di rumah dipakai bergantian dengan kakak' menunjukkan masalahnya: ia tidak selalu dapat memakai tablet untuk belajar, sehingga membutuhkan buku tulis. Teks tidak menyebut ia kehilangan buku, kekurangan uang untuk tablet baru, bertengkar, atau tidak diterima di sekolah. Jawaban harus berdasarkan bukti dalam teks.",
+     "l": 1
+    },
+    {
+     "q": "Bacalah teks berikut. 'Sebuah survei terhadap 400 pelajar SMA di sebuah kota menanyakan cara mereka berangkat ke sekolah. Hasilnya: 45% naik sepeda motor (dibonceng atau mengendarai sendiri), 25% naik angkutan umum, 18% berjalan kaki atau bersepeda, dan 12% diantar dengan mobil pribadi. Di antara pengguna angkutan umum, 60% menyatakan bahwa ongkos yang murah menjadi alasan utama.' Banyak pelajar yang memilih angkutan umum terutama karena ongkosnya murah adalah ...",
+     "o": [
+      "60 orang",
+      "25 orang",
+      "100 orang",
+      "160 orang",
+      "240 orang"
+     ],
+     "a": 0,
+     "e": "Pengguna angkutan umum 25% dari 400 pelajar, yaitu 100 orang. Dari jumlah itu, 60% memilih karena ongkos murah: 60% · 100 = 60 orang. Jawaban 100 adalah seluruh pengguna angkutan umum; 240 adalah 60% dari 400 (bilangan dasar salah); 25 hanyalah persentase; 160 berasal dari 400 − 240.",
+     "l": 3
+    },
+    {
+     "q": "Bacalah teks berikut. 'Sebuah survei terhadap 400 pelajar SMA di sebuah kota menanyakan cara mereka berangkat ke sekolah. Hasilnya: 45% naik sepeda motor (dibonceng atau mengendarai sendiri), 25% naik angkutan umum, 18% berjalan kaki atau bersepeda, dan 12% diantar dengan mobil pribadi. Di antara pengguna angkutan umum, 60% menyatakan bahwa ongkos yang murah menjadi alasan utama.' Simpulan yang sesuai dengan data tersebut adalah ...",
+     "o": [
+      "Pelajar yang berjalan kaki atau bersepeda lebih banyak daripada pelajar yang diantar mobil pribadi.",
+      "Mayoritas pelajar berangkat dengan angkutan umum.",
+      "Jumlah pengguna mobil pribadi tepat setengah dari pengguna angkutan umum.",
+      "Sebagian besar pelajar mengendarai sepeda motor sendiri.",
+      "Angkutan umum kurang diminati karena ongkosnya mahal."
+     ],
+     "a": 0,
+     "e": "Pejalan kaki dan pesepeda 18% (72 orang), sedangkan pengguna mobil 12% (48 orang), jadi simpulan pertama benar. Mayoritas justru sepeda motor (45%), bukan angkutan umum. Data sepeda motor tidak membedakan dibonceng dan mengendarai sendiri. Teks menyebut ongkos murah sebagai alasan memilih angkutan umum. Mobil 48 orang, bukan setengah dari 100.",
+     "l": 3
+    },
+    {
+     "q": "Bacalah teks berikut. 'Membacakan buku dengan suara nyaring kepada anak usia dini bukan sekadar hiburan sebelum tidur. Saat mendengarkan cerita, anak mengenal kosakata yang jarang muncul dalam percakapan sehari-hari. Anak juga belajar memahami urutan peristiwa serta hubungan sebab-akibat dalam cerita. Selain itu, waktu membaca bersama mempererat hubungan emosional antara anak dan orang tua.' Judul yang paling tepat untuk teks tersebut adalah ...",
+     "o": [
+      "Kosakata Sehari-hari Orang Tua",
+      "Manfaat Membaca Nyaring bagi Anak Usia Dini",
+      "Sejarah Buku Cerita Anak",
+      "Hiburan sebelum Tidur",
+      "Cara Memilih Buku Cerita yang Murah"
+     ],
+     "a": 1,
+     "e": "Judul harus mencerminkan gagasan utama seluruh teks. Teks menjelaskan manfaat membacakan buku dengan suara nyaring: kosakata, pemahaman urutan dan sebab-akibat, serta kedekatan emosional. 'Hiburan sebelum tidur' justru disebut bukan inti pembahasan; pemilihan buku, sejarah buku, dan kosakata orang tua tidak dibahas.",
+     "l": 2
+    },
+    {
+     "q": "Bacalah teks berikut. 'Membacakan buku dengan suara nyaring kepada anak usia dini bukan sekadar hiburan sebelum tidur. Saat mendengarkan cerita, anak mengenal kosakata yang jarang muncul dalam percakapan sehari-hari. Anak juga belajar memahami urutan peristiwa serta hubungan sebab-akibat dalam cerita. Selain itu, waktu membaca bersama mempererat hubungan emosional antara anak dan orang tua.' Berdasarkan letak kalimat utamanya, paragraf tersebut termasuk paragraf ...",
+     "o": [
+      "deduktif, karena kalimat utama terletak di awal paragraf",
+      "campuran, karena kalimat utama terletak di awal dan akhir paragraf",
+      "induktif, karena diawali contoh-contoh khusus",
+      "deskriptif, karena tidak memiliki kalimat utama",
+      "induktif, karena kalimat utama terletak di akhir paragraf"
+     ],
+     "a": 0,
+     "e": "Kalimat pertama ('Membacakan buku ... bukan sekadar hiburan') memuat gagasan umum, lalu kalimat-kalimat berikutnya merinci manfaatnya. Paragraf yang kalimat utamanya di awal disebut deduktif. Kalimat terakhir hanya menambahkan satu manfaat dengan penanda 'selain itu', bukan menegaskan ulang gagasan utama, sehingga paragraf ini tidak tergolong campuran atau induktif.",
+     "l": 3
+    },
+    {
+     "q": "Hasil penelitian itu ... bahwa kebiasaan membaca nyaring dapat menambah kosakata anak. Kata yang tepat untuk melengkapi kalimat tersebut adalah ...",
+     "o": [
+      "mempertunjukkan",
+      "ditunjukkan",
+      "menunjukkan",
+      "menunjuk",
+      "menunjukan"
+     ],
+     "a": 2,
+     "e": "Kata dasar 'tunjuk' mendapat imbuhan meN-...-kan sehingga menjadi 'menunjukkan' dengan dua huruf k (k dari kata dasar dan k dari akhiran -kan). 'Menunjukan' adalah salah tulis yang sering terjadi. 'Mempertunjukkan' berarti memamerkan atau mementaskan, 'menunjuk' tidak cocok dengan 'bahwa', dan bentuk pasif 'ditunjukkan' tidak sesuai karena subjeknya pelaku.",
+     "l": 2
+    },
+    {
+     "q": "Kalimat yang menggunakan kata berimbuhan secara baku adalah ...",
+     "o": [
+      "Ia menterjemahkan novel itu ke dalam bahasa Jawa.",
+      "Petugas mentertibkan pedagang di trotoar.",
+      "Pemerintah mengubah jadwal pendaftaran sekolah.",
+      "Seluruh warga mensukseskan kegiatan kerja bakti.",
+      "Panitia merubah susunan acara pentas seni."
+     ],
+     "a": 2,
+     "e": "Kata dasar 'ubah' mendapat meN- menjadi 'mengubah', bukan 'merubah'. Fonem awal k, p, t, s pada kata dasar luluh bila mendapat meN-: sukses menjadi menyukseskan, tertib menjadi menertibkan, terjemah menjadi menerjemahkan. Bentuk 'mensukseskan', 'mentertibkan', dan 'menterjemahkan' tidak baku karena fonem awalnya tidak diluluhkan.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

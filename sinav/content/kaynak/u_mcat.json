@@ -1,0 +1,2124 @@
+{
+ "id": "u_mcat",
+ "name": "MCAT Prep",
+ "color": "0xFF2B5D6E",
+ "topics": [
+  {
+   "id": "umcat_biobiochem",
+   "title": "Biological and Biochemical Foundations of Living Systems",
+   "minutes": 9,
+   "summary": [
+    [
+     "Section at a glance",
+     "The Bio/Biochem section of the MCAT is passage-based science reasoning, mostly introductory biology with a large share of first-semester biochemistry and a little general and organic chemistry. Most questions sit inside experimental passages, so you must combine content recall with reading graphs, tables and study designs."
+    ],
+    [
+     "Amino acids and proteins",
+     "Know the 20 amino acids by side-chain class, approximate pKa values and the one-letter codes. Isoelectric point, titration curves and electrophoresis direction are frequent. Protein structure runs from primary (peptide bonds) to quaternary; denaturation disrupts the higher levels but not peptide bonds."
+    ],
+    [
+     "Enzymes and kinetics",
+     "Enzymes lower activation energy without changing ΔG or Keq. Michaelis-Menten (v = Vmax[S]/(Km + [S])) and Lineweaver-Burk plots reveal inhibition type: competitive raises Km, noncompetitive lowers Vmax, uncompetitive lowers both. Allosteric enzymes give sigmoidal curves."
+    ],
+    [
+     "Metabolism",
+     "Glycolysis, gluconeogenesis, glycogen metabolism, the pentose phosphate pathway, the citric acid cycle, oxidative phosphorylation and fatty acid metabolism are tested through regulation: rate-limiting enzymes, hormonal control by insulin and glucagon, and the effect of inhibitors and uncouplers."
+    ],
+    [
+     "Molecular biology",
+     "DNA replication is semiconservative and needs helicase, primase, polymerases and ligase. Transcription and translation follow the central dogma; know codon logic, mutation types, eukaryotic RNA processing and operons. Biotechnology methods (PCR, blots, cloning, CRISPR) appear in experimental passages."
+    ],
+    [
+     "Genetics and evolution",
+     "Mendelian ratios, linkage, pedigrees, X-linked inheritance and Hardy-Weinberg calculations (p + q = 1, p^2 + 2pq + q^2 = 1) are standard. Evolution covers natural selection, genetic drift, gene flow and speciation."
+    ],
+    [
+     "Cell biology",
+     "Membrane structure and transport, organelle functions, the secretory pathway, the cytoskeleton, cell cycle checkpoints, mitosis versus meiosis, apoptosis and cancer biology. Prokaryotes and viruses (lytic and lysogenic cycles) are also included."
+    ],
+    [
+     "Organ systems",
+     "Nervous and endocrine signaling, circulation, respiration, the kidney, digestion, immunity, muscle and reproduction are tested mechanistically: predict what happens when a hormone, channel or receptor is blocked or overactive."
+    ],
+    [
+     "How to approach the section",
+     "Read the passage for the variable being manipulated and the outcome measured. Many questions can be answered from first principles plus the figure, without memorizing obscure detail. Check the current AAMC outline for the official list of content categories."
+    ]
+   ],
+   "mustKnow": [
+    "Competitive inhibition: Km up, Vmax same; noncompetitive: Vmax down, Km same; uncompetitive: both down.",
+    "v = Vmax[S]/(Km + [S]); at [S] = Km, v = Vmax/2.",
+    "pI of a neutral amino acid = average of the two pKa values; below pI the molecule is positive.",
+    "Glycolysis net: 2 ATP, 2 NADH, 2 pyruvate; PFK-1 is its main control point.",
+    "Uncouplers raise O2 consumption but lower ATP synthesis and release heat.",
+    "Hardy-Weinberg: p + q = 1 and p^2 + 2pq + q^2 = 1.",
+    "Na+/K+-ATPase: 3 Na+ out, 2 K+ in per ATP; electrogenic.",
+    "Steroid and thyroid hormones use intracellular receptors; peptide hormones use membrane receptors.",
+    "Right shift of the O2 curve: high CO2, H+, temperature and 2,3-BPG.",
+    "MHC I presents to CD8+ T cells; MHC II presents to CD4+ T cells."
+   ],
+   "haps": [
+    {
+     "f": "Lineweaver-Burk: what do the intercepts mean?",
+     "b": "x-intercept = -1/Km; y-intercept = 1/Vmax; slope = Km/Vmax.",
+     "hot": true
+    },
+    {
+     "f": "Three irreversible glycolytic enzymes",
+     "b": "Hexokinase/glucokinase, phosphofructokinase-1, pyruvate kinase."
+    },
+    {
+     "f": "Where does each pathway happen?",
+     "b": "Glycolysis, PPP, fatty acid synthesis: cytosol. TCA, beta-oxidation, PDH: mitochondrial matrix. ETC: inner membrane."
+    },
+    {
+     "f": "Nondisjunction in meiosis I vs II",
+     "b": "Meiosis I: all 4 gametes aneuploid. Meiosis II: 2 normal, 1 n+1, 1 n-1.",
+     "hot": true
+    },
+    {
+     "f": "Effect of ADH vs aldosterone",
+     "b": "ADH: aquaporin-2, water reabsorption only. Aldosterone: Na+ reabsorption, K+ and H+ secretion, water follows."
+    },
+    {
+     "f": "Stop codons",
+     "b": "UAA, UAG, UGA. Start codon: AUG (methionine)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which of the standard 20 amino acids is achiral because its alpha carbon carries two identical substituents?",
+     "o": [
+      "Glycine",
+      "Alanine",
+      "Proline",
+      "Serine",
+      "Threonine"
+     ],
+     "a": 0,
+     "e": "Glycine's side chain is a single hydrogen atom, so its alpha carbon has two H substituents and is not a stereocenter. Alanine, serine and proline all have one chiral alpha carbon; threonine actually has two chiral centers (alpha and beta carbons). All chiral proteinogenic amino acids are L, which corresponds to S except for cysteine (R).",
+     "l": 1
+    },
+    {
+     "q": "At physiological pH (about 7.4), which amino acid side chain carries a net positive charge in most proteins?",
+     "o": [
+      "Histidine",
+      "Glutamate",
+      "Lysine",
+      "Tyrosine",
+      "Cysteine"
+     ],
+     "a": 2,
+     "e": "The lysine side-chain amine has a pKa near 10.5, far above 7.4, so it is almost fully protonated and positive. Histidine's imidazole pKa is about 6, so at 7.4 it is mostly neutral. Glutamate is negative (pKa about 4). Tyrosine (about 10) and cysteine (about 8.3) remain mostly protonated and neutral.",
+     "l": 1
+    },
+    {
+     "q": "An amino acid with no ionizable side chain has pKa values of 2.3 (carboxyl) and 9.7 (amino). What is its isoelectric point, and what is its net charge at pH 4?",
+     "o": [
+      "pI 6.0; net charge 0 at pH 4",
+      "pI 12.0; net charge -1 at pH 4",
+      "pI 6.0; net charge slightly positive at pH 4",
+      "pI 7.4; net charge -1 at pH 4",
+      "pI 3.7; net charge slightly negative at pH 4"
+     ],
+     "a": 2,
+     "e": "For a neutral amino acid, pI = (2.3 + 9.7)/2 = 6.0. At pH 4 (below the pI) the amino group is fully protonated (+1) while the carboxyl is mostly deprotonated but not completely, so the molecule is on average slightly positive and would migrate toward the cathode in electrophoresis. Choices giving 0 or a negative charge ignore that pH is below pI.",
+     "l": 2
+    },
+    {
+     "q": "A drug binds reversibly to the active site of an enzyme and competes with the substrate. How do the apparent kinetic parameters change?",
+     "o": [
+      "Vmax decreases; Km unchanged",
+      "Vmax and Km both decrease",
+      "Vmax unchanged; Km increases",
+      "Vmax unchanged; Km decreases",
+      "Vmax increases; Km increases"
+     ],
+     "a": 2,
+     "e": "A competitive inhibitor can be outcompeted by enough substrate, so Vmax is unchanged. More substrate is needed to reach half-maximal velocity, so apparent Km rises. On a Lineweaver-Burk plot the lines meet on the y-axis. Vmax falls with noncompetitive inhibition; both fall with uncompetitive inhibition; Km never decreases with a competitive inhibitor.",
+     "l": 1
+    },
+    {
+     "q": "A Lineweaver-Burk plot for an inhibited enzyme intersects the uninhibited line on the x-axis, while the y-intercept increases. Which type of inhibition is this?",
+     "o": [
+      "Competitive",
+      "Uncompetitive",
+      "Irreversible covalent activation",
+      "Positive allosteric modulation",
+      "Pure noncompetitive"
+     ],
+     "a": 4,
+     "e": "Lines sharing the x-intercept (-1/Km) have the same Km; a higher y-intercept (1/Vmax) means a lower Vmax. That is the signature of pure noncompetitive inhibition, where the inhibitor binds enzyme and enzyme-substrate complex equally well. Competitive lines meet on the y-axis; uncompetitive lines are parallel. Activators would lower, not raise, 1/Vmax.",
+     "l": 3
+    },
+    {
+     "q": "On a double-reciprocal plot of an enzyme, the x-intercept is -0.25 per micromolar and the y-intercept is 0.02 min per micromolar. What are Km and Vmax?",
+     "o": [
+      "Km 0.25 µM; Vmax 0.02 µM/min",
+      "Km 4 µM; Vmax 0.02 µM/min",
+      "Km 50 µM; Vmax 4 µM/min",
+      "Km 4 µM; Vmax 50 µM/min",
+      "Km 0.25 µM; Vmax 50 µM/min"
+     ],
+     "a": 3,
+     "e": "The x-intercept equals -1/Km, so Km = 1/0.25 = 4 µM. The y-intercept equals 1/Vmax, so Vmax = 1/0.02 = 50 µM/min. Choices that report 0.25 or 0.02 directly forget to take the reciprocal, a very common trap with Lineweaver-Burk graphs on the MCAT.",
+     "l": 2
+    },
+    {
+     "q": "An enzyme following Michaelis-Menten kinetics has Km = 2 mM. At a substrate concentration of 6 mM, the reaction velocity is what fraction of Vmax?",
+     "o": [
+      "1/3",
+      "1/2",
+      "2/3",
+      "3/4",
+      "9/10"
+     ],
+     "a": 3,
+     "e": "v = Vmax[S]/(Km + [S]) = Vmax(6)/(2 + 6) = 0.75 Vmax, so the answer is 3/4. At [S] = Km the velocity would be exactly 1/2 Vmax. The value 1/3 comes from inverting the ratio Km/[S]; 9/10 would need [S] = 9 Km = 18 mM.",
+     "l": 2
+    },
+    {
+     "q": "Which molecule is the most potent allosteric activator of phosphofructokinase-1 in liver cells, signaling that glycolysis should proceed?",
+     "o": [
+      "Citrate",
+      "ATP",
+      "Fructose-2,6-bisphosphate",
+      "Glucagon",
+      "Acetyl-CoA"
+     ],
+     "a": 2,
+     "e": "Fructose-2,6-bisphosphate, made by PFK-2 when insulin is high, strongly activates PFK-1 and inhibits fructose-1,6-bisphosphatase. ATP and citrate are allosteric inhibitors of PFK-1 (high energy charge). Glucagon lowers fructose-2,6-bisphosphate through PKA. Acetyl-CoA activates pyruvate carboxylase, not PFK-1.",
+     "l": 2
+    },
+    {
+     "q": "What is the net yield of glycolysis for one molecule of glucose under aerobic conditions in the cytosol?",
+     "o": [
+      "2 pyruvate, 4 ATP and 2 NADH",
+      "2 lactate, 2 ATP and 0 NADH",
+      "2 acetyl-CoA, 2 ATP and 2 FADH2",
+      "1 pyruvate, 2 ATP and 1 NADH",
+      "2 pyruvate, 2 ATP and 2 NADH"
+     ],
+     "a": 4,
+     "e": "Glycolysis invests 2 ATP (hexokinase and PFK-1) and produces 4 ATP by substrate-level phosphorylation, for a net 2 ATP, plus 2 NADH from glyceraldehyde-3-phosphate dehydrogenase and 2 pyruvate. 4 ATP is the gross yield. Lactate forms only in anaerobic fermentation, which reoxidizes the NADH. Acetyl-CoA is made later by pyruvate dehydrogenase in the mitochondrion.",
+     "l": 1
+    },
+    {
+     "q": "Which enzyme is generally considered the rate-limiting step of the citric acid cycle and is activated by ADP and calcium?",
+     "o": [
+      "Citrate synthase",
+      "Isocitrate dehydrogenase",
+      "Succinate dehydrogenase",
+      "Fumarase",
+      "Malate dehydrogenase"
+     ],
+     "a": 1,
+     "e": "Isocitrate dehydrogenase converts isocitrate to alpha-ketoglutarate, releasing CO2 and NADH; it is inhibited by ATP and NADH and activated by ADP and Ca2+. Citrate synthase is regulated but not the main control point. Succinate dehydrogenase is also complex II of the electron transport chain. Fumarase and malate dehydrogenase are near-equilibrium steps.",
+     "l": 2
+    },
+    {
+     "q": "In which cellular compartment does beta-oxidation of a 16-carbon fatty acid occur after it is transported by the carnitine shuttle?",
+     "o": [
+      "Cytosol",
+      "Smooth endoplasmic reticulum",
+      "Intermembrane space",
+      "Golgi lumen",
+      "Mitochondrial matrix"
+     ],
+     "a": 4,
+     "e": "Long-chain fatty acyl groups are carried into the mitochondrial matrix as acylcarnitine by CPT-I and CPT-II, and beta-oxidation then proceeds in the matrix, generating acetyl-CoA, NADH and FADH2. Fatty acid synthesis occurs in the cytosol. The smooth ER handles elongation and desaturation, not beta-oxidation. Very long chains start in peroxisomes, which is not an option here.",
+     "l": 1
+    },
+    {
+     "q": "Which enzyme catalyzes an irreversible step that is found in gluconeogenesis but not in glycolysis?",
+     "o": [
+      "Fructose-1,6-bisphosphatase",
+      "Hexokinase",
+      "Phosphofructokinase-1",
+      "Pyruvate kinase",
+      "Aldolase"
+     ],
+     "a": 0,
+     "e": "Gluconeogenesis bypasses the three irreversible glycolytic steps using pyruvate carboxylase plus PEP carboxykinase, fructose-1,6-bisphosphatase and glucose-6-phosphatase. Hexokinase, PFK-1 and pyruvate kinase are the irreversible glycolytic enzymes being bypassed. Aldolase is reversible and shared by both pathways.",
+     "l": 1
+    },
+    {
+     "q": "A lipid-soluble weak acid carries protons across the inner mitochondrial membrane, dissipating the proton gradient. Compared with untreated cells, treated cells show:",
+     "o": [
+      "lower O2 consumption and lower ATP synthesis",
+      "higher O2 consumption and higher ATP synthesis",
+      "no change in O2 consumption but more ATP synthesis",
+      "lower O2 consumption and higher heat production",
+      "higher O2 consumption, lower ATP synthesis and more heat"
+     ],
+     "a": 4,
+     "e": "This describes an uncoupler such as 2,4-dinitrophenol. Electron transport continues and even speeds up because there is no back-pressure from the gradient, so O2 consumption rises. Protons bypass ATP synthase, so ATP output falls and the energy is released as heat (as in brown fat with thermogenin). Lower O2 consumption would point to an electron transport inhibitor instead.",
+     "l": 3
+    },
+    {
+     "q": "Cyanide poisoning stops cellular respiration because it binds to which component?",
+     "o": [
+      "Complex I (NADH dehydrogenase)",
+      "Complex II (succinate dehydrogenase)",
+      "Coenzyme Q",
+      "Complex IV (cytochrome c oxidase)",
+      "ATP synthase F0 subunit"
+     ],
+     "a": 3,
+     "e": "Cyanide (like carbon monoxide and azide) binds the heme a3-CuB center of complex IV, preventing transfer of electrons to O2. Electrons back up through the chain, so all carriers upstream become reduced. Rotenone blocks complex I, malonate inhibits complex II, and oligomycin blocks the F0 proton channel of ATP synthase.",
+     "l": 2
+    },
+    {
+     "q": "During DNA replication, which enzyme joins Okazaki fragments on the lagging strand by forming a phosphodiester bond?",
+     "o": [
+      "Primase",
+      "Helicase",
+      "Topoisomerase II",
+      "DNA ligase",
+      "DNA polymerase III"
+     ],
+     "a": 3,
+     "e": "After RNA primers are removed and gaps filled (by DNA polymerase I in prokaryotes), DNA ligase seals the remaining nick by forming the final phosphodiester bond. Primase lays down RNA primers, helicase unwinds the helix, topoisomerases relieve supercoiling, and polymerase III extends DNA but cannot join two fragments.",
+     "l": 1
+    },
+    {
+     "q": "The coding (sense) strand of a gene segment reads 5'-ATGGCATTC-3'. What is the sequence of the mRNA transcribed from this segment?",
+     "o": [
+      "5'-UACCGUAAG-3'",
+      "5'-GAAUGCCAU-3'",
+      "5'-AUGGCAUUC-3'",
+      "3'-AUGGCAUUC-5'",
+      "5'-CTTACGGTA-3'"
+     ],
+     "a": 2,
+     "e": "mRNA has the same sequence and orientation as the coding strand, with U replacing T: 5'-AUGGCAUUC-3'. RNA polymerase reads the template strand (3'-TACCGTAAG-5') and builds RNA 5' to 3'. UACCGUAAG is the complement, which would match the template, and reversing the direction labels gives the wrong orientation.",
+     "l": 2
+    },
+    {
+     "q": "In E. coli growing in medium with abundant lactose and no glucose, what is the state of the lac operon?",
+     "o": [
+      "Repressor bound to operator; CAP bound; low transcription",
+      "Repressor released; cAMP-CAP bound; high transcription",
+      "Repressor bound to operator; CAP not bound; no transcription",
+      "Repressor released; CAP not bound; low transcription",
+      "Repressor released; cAMP levels low; high transcription"
+     ],
+     "a": 1,
+     "e": "Allolactose binds the lac repressor and removes it from the operator. With no glucose, cAMP levels are high, cAMP binds CAP, and CAP-cAMP binds near the promoter to recruit RNA polymerase, giving maximal transcription. If glucose were present, cAMP would be low and transcription would be low even with the repressor off.",
+     "l": 3
+    },
+    {
+     "q": "A single base substitution converts the codon UGG (tryptophan) to UGA. What kind of mutation is this, and what is its most likely consequence?",
+     "o": [
+      "Silent; no change in the protein",
+      "Missense; one amino acid replaced",
+      "Frameshift; all downstream codons altered",
+      "Nonsense; premature stop and a truncated protein",
+      "Insertion; an extra amino acid added"
+     ],
+     "a": 3,
+     "e": "UGA is one of the three stop codons (UAA, UAG, UGA). A substitution creating a stop codon is a nonsense mutation and usually produces a truncated, often nonfunctional protein (and may trigger nonsense-mediated decay). Frameshifts need insertions or deletions not divisible by three; a silent mutation would keep tryptophan, but tryptophan has only one codon.",
+     "l": 1
+    },
+    {
+     "q": "In a population in Hardy-Weinberg equilibrium, 9% of individuals show an autosomal recessive phenotype. What percentage are heterozygous carriers?",
+     "o": [
+      "21%",
+      "42%",
+      "49%",
+      "30%",
+      "91%"
+     ],
+     "a": 1,
+     "e": "q^2 = 0.09, so q = 0.3 and p = 0.7. Carriers = 2pq = 2(0.7)(0.3) = 0.42, or 42%. 49% is p^2 (homozygous dominant), 30% is q alone, 21% forgets the factor of 2, and 91% is everyone without the recessive phenotype.",
+     "l": 3
+    },
+    {
+     "q": "A woman who is a carrier of an X-linked recessive disorder has children with an unaffected man. What is the probability that a son will be affected?",
+     "o": [
+      "0",
+      "1/4",
+      "1/2",
+      "3/4",
+      "1"
+     ],
+     "a": 2,
+     "e": "Sons receive their X chromosome from the mother and the Y from the father. A carrier mother passes the mutant X half the time, so each son has a 1/2 chance of being affected. 1/4 is the probability that any child (sex unknown) is an affected son. Daughters would be carriers with probability 1/2 and affected with probability 0.",
+     "l": 2
+    },
+    {
+     "q": "The Na+/K+-ATPase hydrolyzes one ATP per cycle. Which statement describes its transport?",
+     "o": [
+      "3 Na+ out and 2 K+ in, making the cell interior more negative",
+      "2 Na+ out and 3 K+ in, electrically neutral",
+      "3 Na+ in and 2 K+ out, by facilitated diffusion",
+      "1 Na+ out and 1 K+ in, by secondary active transport",
+      "3 Na+ out and 2 K+ in, without any conformational change"
+     ],
+     "a": 0,
+     "e": "The pump is a P-type primary active transporter that moves 3 Na+ out and 2 K+ in per ATP. Because more positive charge leaves than enters, it is electrogenic and contributes slightly to the negative resting potential. It cycles between E1 and E2 conformations after phosphorylation. Secondary active transport uses gradients the pump creates (e.g., SGLT1).",
+     "l": 1
+    },
+    {
+     "q": "A protein destined for secretion from a pancreatic acinar cell follows which route after translation begins on a free ribosome?",
+     "o": [
+      "Cytosol, nucleus, Golgi, plasma membrane",
+      "Rough ER, Golgi apparatus, secretory vesicle, plasma membrane",
+      "Smooth ER, lysosome, Golgi, plasma membrane",
+      "Golgi apparatus, rough ER, mitochondrion, plasma membrane",
+      "Rough ER, peroxisome, endosome, plasma membrane"
+     ],
+     "a": 1,
+     "e": "An N-terminal signal sequence is recognized by the signal recognition particle, which docks the ribosome on the rough ER. The protein is cotranslationally inserted into the ER lumen, modified, then sent to the cis Golgi, processed through to the trans Golgi network, packaged into secretory vesicles and released by exocytosis. Lysosomal and peroxisomal routes serve other destinations.",
+     "l": 1
+    },
+    {
+     "q": "Cultured cells are treated with a drug that prevents microtubule polymerization. In which phase of the cell cycle will most dividing cells become arrested?",
+     "o": [
+      "G1",
+      "Metaphase of mitosis",
+      "S",
+      "G2",
+      "Cytokinesis after telophase"
+     ],
+     "a": 1,
+     "e": "Without microtubules no mitotic spindle forms, so chromosomes cannot attach to kinetochore fibers. The spindle assembly checkpoint keeps the cell in metaphase (prometaphase/metaphase) until all kinetochores are attached. Colchicine and vinca alkaloids work this way. DNA synthesis in S and G1/G2 events do not require the spindle.",
+     "l": 2
+    },
+    {
+     "q": "Nondisjunction of one homologous pair occurs in meiosis I, and meiosis II proceeds normally. What fraction of the four resulting gametes is aneuploid?",
+     "o": [
+      "0",
+      "1/4",
+      "1/2",
+      "3/4",
+      "All four"
+     ],
+     "a": 4,
+     "e": "If homologs fail to separate in meiosis I, one secondary cell gets both homologs and the other gets none. Meiosis II then makes two n+1 and two n-1 gametes, so all four are aneuploid. Nondisjunction in meiosis II affects only one secondary cell, giving two normal gametes, one n+1 and one n-1 (1/2 aneuploid).",
+     "l": 3
+    },
+    {
+     "q": "Which event is primarily responsible for the absolute refractory period of a neuron?",
+     "o": [
+      "Inactivation of voltage-gated Na+ channels",
+      "Opening of ligand-gated Cl- channels",
+      "Activity of the Na+/K+-ATPase",
+      "Closure of voltage-gated K+ channels",
+      "Release of Ca2+ from the endoplasmic reticulum"
+     ],
+     "a": 0,
+     "e": "After opening, voltage-gated Na+ channels enter an inactivated state (inactivation gate closed) and cannot reopen until the membrane repolarizes. During this time no stimulus, however strong, can trigger another action potential. The relative refractory period depends partly on lingering K+ conductance causing hyperpolarization. The pump restores gradients slowly and does not set refractoriness.",
+     "l": 3
+    },
+    {
+     "q": "Which hormone exerts its main effects by diffusing through the plasma membrane and binding an intracellular receptor that acts as a transcription factor?",
+     "o": [
+      "Glucagon",
+      "Epinephrine",
+      "Insulin",
+      "Cortisol",
+      "Antidiuretic hormone"
+     ],
+     "a": 3,
+     "e": "Cortisol is a steroid derived from cholesterol; it is lipophilic, crosses membranes and binds the cytosolic glucocorticoid receptor, which moves to the nucleus to regulate gene transcription. Glucagon, epinephrine and ADH act on G protein-coupled receptors with second messengers, and insulin uses a receptor tyrosine kinase.",
+     "l": 1
+    },
+    {
+     "q": "A patient's posterior pituitary stops releasing antidiuretic hormone (ADH). Which change in kidney function is expected?",
+     "o": [
+      "Increased insertion of aquaporin-2 and concentrated urine",
+      "Increased Na+ reabsorption in the distal tubule and hypertension",
+      "Decreased glomerular filtration rate and anuria",
+      "Decreased water reabsorption in the collecting duct and large volumes of dilute urine",
+      "Increased H+ secretion and acidic urine"
+     ],
+     "a": 3,
+     "e": "ADH acts on V2 receptors of collecting-duct principal cells to insert aquaporin-2 channels, allowing water reabsorption. Without ADH (central diabetes insipidus), the collecting duct is water-impermeable, so large volumes of dilute urine are produced. Aldosterone, not ADH, mainly drives distal Na+ reabsorption and H+ secretion.",
+     "l": 2
+    },
+    {
+     "q": "Which condition shifts the hemoglobin-oxygen dissociation curve to the LEFT, increasing hemoglobin's affinity for oxygen?",
+     "o": [
+      "Increased 2,3-bisphosphoglycerate",
+      "Exercise-induced rise in temperature",
+      "Increased partial pressure of CO2",
+      "Decreased blood pH",
+      "Presence of fetal hemoglobin"
+     ],
+     "a": 4,
+     "e": "Fetal hemoglobin (alpha2 gamma2) binds 2,3-BPG weakly, so it has higher O2 affinity and a left-shifted curve, allowing O2 transfer from maternal blood. High 2,3-BPG, high temperature, high CO2 and low pH (Bohr effect) all shift the curve to the right, promoting O2 unloading in active tissues.",
+     "l": 3
+    },
+    {
+     "q": "Oxygenated blood returning from the lungs passes through which valve as it moves from the left atrium into the left ventricle?",
+     "o": [
+      "Mitral (bicuspid) valve",
+      "Tricuspid valve",
+      "Pulmonary semilunar valve",
+      "Aortic semilunar valve",
+      "Eustachian valve"
+     ],
+     "a": 0,
+     "e": "Blood path: pulmonary veins, left atrium, mitral valve, left ventricle, aortic valve, aorta. The tricuspid valve separates the right atrium and ventricle; the pulmonary and aortic valves guard the ventricular outflow tracts. The Eustachian valve is a fetal remnant in the right atrium, not on the left side.",
+     "l": 1
+    },
+    {
+     "q": "A virus-infected epithelial cell displays viral peptides on MHC class I molecules. Which cell recognizes this complex and kills the infected cell?",
+     "o": [
+      "CD4+ helper T cell",
+      "CD8+ cytotoxic T cell",
+      "B lymphocyte",
+      "Neutrophil",
+      "Mast cell"
+     ],
+     "a": 1,
+     "e": "All nucleated cells present endogenous (cytosolic) peptides on MHC class I, which is recognized by the T-cell receptor plus the CD8 coreceptor of cytotoxic T cells; these release perforin and granzymes. CD4+ helper T cells recognize MHC class II on antigen-presenting cells. B cells bind free antigen with antibodies, and neutrophils and mast cells are innate cells.",
+     "l": 2
+    },
+    {
+     "q": "A mutation deletes the hydrophobic N-terminal signal sequence of a normally secreted hormone. Where will the newly made protein most likely accumulate?",
+     "o": [
+      "In the cytosol",
+      "In the lumen of the rough ER",
+      "In secretory granules",
+      "In the extracellular fluid",
+      "In the inner mitochondrial membrane"
+     ],
+     "a": 0,
+     "e": "Without a signal sequence, SRP cannot target the ribosome to the ER, so translation finishes on free ribosomes and the protein stays in the cytosol (where it may be degraded). It cannot enter the ER, Golgi or secretory granules and cannot be secreted. Mitochondrial import requires a distinct amphipathic presequence, which was not added.",
+     "l": 3
+    },
+    {
+     "q": "Which statement about how an enzyme affects a reaction is correct?",
+     "o": [
+      "It lowers the activation energy and speeds both the forward and reverse reactions",
+      "It makes the reaction's ΔG more negative",
+      "It shifts the equilibrium toward products",
+      "It is consumed during the reaction",
+      "It increases Keq by stabilizing the products"
+     ],
+     "a": 0,
+     "e": "Enzymes are catalysts: they stabilize the transition state, lowering activation energy and increasing the rate in both directions equally. ΔG, Keq and the equilibrium position are state functions of reactants and products and are not altered. An enzyme is regenerated at the end of each catalytic cycle.",
+     "l": 1
+    },
+    {
+     "q": "After treatment with a compound, a cell's mRNA level for protein Z is unchanged (by RT-qPCR), but the amount of protein Z falls sharply (by Western blot). The compound most likely acts on:",
+     "o": [
+      "the promoter of the gene for Z",
+      "translation of the mRNA or degradation of protein Z",
+      "RNA polymerase II activity",
+      "DNA methylation of the gene for Z",
+      "splicing of the pre-mRNA for Z"
+     ],
+     "a": 1,
+     "e": "Unchanged mRNA rules out transcriptional control (promoter, RNA polymerase, methylation) and argues against a splicing defect that would change mature mRNA levels. A drop in protein with stable mRNA points to post-transcriptional control: reduced translation (e.g., microRNA, initiation factor block) or faster proteasomal or lysosomal degradation of protein Z.",
+     "l": 3
+    },
+    {
+     "q": "Red blood cells of a patient with glucose-6-phosphate dehydrogenase deficiency lyse after exposure to oxidant drugs. Which product is insufficient?",
+     "o": [
+      "ATP from glycolysis",
+      "NADH from glyceraldehyde-3-phosphate dehydrogenase",
+      "NADPH from the pentose phosphate pathway",
+      "FADH2 from beta-oxidation",
+      "Lactate from lactate dehydrogenase"
+     ],
+     "a": 2,
+     "e": "G6PD catalyzes the first, rate-limiting step of the oxidative pentose phosphate pathway, producing NADPH. RBCs depend on NADPH to keep glutathione reduced, which detoxifies peroxides. Without it, oxidant stress damages hemoglobin (Heinz bodies) and membranes, causing hemolysis. RBCs lack mitochondria, so beta-oxidation is irrelevant.",
+     "l": 3
+    },
+    {
+     "q": "Proline is often found at the ends of alpha-helices or in turns. Which feature best explains this?",
+     "o": [
+      "Its side chain is charged at physiological pH",
+      "It forms disulfide bridges with cysteine",
+      "It is the smallest amino acid and very flexible",
+      "It is aromatic and absorbs light at 280 nm",
+      "Its cyclic side chain bonds to the backbone nitrogen, which lacks an N-H donor and restricts rotation"
+     ],
+     "a": 4,
+     "e": "Proline's side chain loops back to bond its own alpha-amino nitrogen, forming a rigid ring. This removes the N-H hydrogen-bond donor and restricts the phi angle, so proline disrupts alpha-helices (a helix breaker) and favors turns. Glycine, not proline, is the smallest and most flexible; proline is neither charged nor aromatic.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "umcat_chemphys",
+   "title": "Chemical and Physical Foundations of Biological Systems",
+   "minutes": 9,
+   "summary": [
+    [
+     "Section at a glance",
+     "The Chem/Phys section tests general chemistry, physics, organic chemistry and biochemistry in biological contexts. Passages often describe a physiological or laboratory setting (blood flow, nerve signals, a buffer, a spectroscopy experiment) and ask you to apply principles and do quick calculations without a calculator."
+    ],
+    [
+     "Kinematics, forces and energy",
+     "Use the kinematic equations for constant acceleration, Newton's laws, work W = Fd cos θ, kinetic energy ½mv^2, potential energy mgh and power P = W/t. Conservation of energy solves most motion problems faster than force analysis."
+    ],
+    [
+     "Fluids",
+     "Density, pressure P = ρgh, Archimedes' principle (buoyant force = weight of displaced fluid), continuity (A1v1 = A2v2), Bernoulli's equation and Poiseuille's law (flow ∝ r^4) are applied to blood circulation and breathing."
+    ],
+    [
+     "Electricity and magnetism",
+     "Coulomb's law, electric fields and potential, circuits with Ohm's law (V = IR), series and parallel resistors and capacitors, power P = IV, and the behavior of capacitors with dielectrics. Membranes are often modeled as capacitors."
+    ],
+    [
+     "Waves, sound and optics",
+     "Sound intensity in decibels, the Doppler effect, standing waves, refraction (Snell's law), total internal reflection, thin lenses and mirrors (1/f = 1/o + 1/i), lens power in diopters, and the correction of myopia and hyperopia."
+    ],
+    [
+     "General chemistry",
+     "Atomic structure, periodic trends, bonding, stoichiometry, gas laws, thermochemistry (ΔG = ΔH - TΔS), kinetics, equilibrium and Le Chatelier's principle, acids and bases, buffers, solubility and Ksp, and electrochemistry (ΔG = -nFE)."
+    ],
+    [
+     "Organic chemistry",
+     "Stereochemistry, nucleophilic substitution and elimination, carbonyl chemistry, carboxylic acid derivatives, separation and purification (extraction, distillation, chromatography) and spectroscopy (IR, NMR, UV-Vis, mass spectrometry)."
+    ],
+    [
+     "Biochemistry in context",
+     "Amino acid acid-base chemistry, enzyme kinetics, thermodynamics of metabolism and the chemistry of biological molecules reappear here with a physical or chemical emphasis."
+    ],
+    [
+     "Calculation strategy",
+     "There is no calculator. Use scientific notation, round numbers aggressively, and check answers with units and orders of magnitude. Check the current AAMC outline for the official content categories."
+    ]
+   ],
+   "mustKnow": [
+    "Continuity A1v1 = A2v2; Poiseuille: flow ∝ r^4.",
+    "Buoyant force = ρfluid · Vdisplaced · g; floating fraction = ρobject/ρfluid.",
+    "Series resistors add; parallel: 1/R = 1/R1 + 1/R2; P = IV = I^2R.",
+    "Thin lens/mirror: 1/f = 1/o + 1/i; m = -i/o; power in diopters = 1/f (m).",
+    "Decibels: ×10 intensity = +10 dB.",
+    "ΔG = ΔH - TΔS; ΔG° = -RT ln K = -nFE°.",
+    "Henderson-Hasselbalch: pH = pKa + log([A-]/[HA]).",
+    "Oxidation at the anode, reduction at the cathode, in every electrochemical cell.",
+    "SN2: primary carbon, strong nucleophile, polar aprotic solvent, inversion.",
+    "Acyl chloride > anhydride > ester > amide in reactivity."
+   ],
+   "haps": [
+    {
+     "f": "Capacitor with dielectric: battery connected vs disconnected",
+     "b": "Connected: V constant, Q and U rise by κ. Disconnected: Q constant, V and U fall by κ.",
+     "hot": true
+    },
+    {
+     "f": "Real vs virtual images",
+     "b": "Real: inverted, i > 0, light actually converges. Virtual: upright, i < 0. Diverging lenses and convex mirrors give only virtual images."
+    },
+    {
+     "f": "IR peaks to recognize",
+     "b": "Broad 3300: O-H (alcohol). Very broad 2500-3300 + 1710: carboxylic acid. Sharp 1700-1750: C=O. 2100-2260: triple bond."
+    },
+    {
+     "f": "First law sign convention (MCAT)",
+     "b": "ΔU = Q - W, where W is work done BY the system. Isothermal ideal gas: ΔU = 0.",
+     "hot": true
+    },
+    {
+     "f": "Half-life shortcut",
+     "b": "After n half-lives, (1/2)^n remains: 50%, 25%, 12.5%, 6.25%."
+    },
+    {
+     "f": "Le Chatelier and K",
+     "b": "Only temperature changes the value of K; concentration and pressure changes shift the position."
+    }
+   ],
+   "questions": [
+    {
+     "q": "An incompressible fluid flows through a horizontal pipe whose cross-sectional area decreases to half its original value. How does the flow speed in the narrow section compare with the wide section?",
+     "o": [
+      "It is half as large",
+      "It is the same",
+      "It is four times as large",
+      "It is √2 times as large",
+      "It is twice as large"
+     ],
+     "a": 4,
+     "e": "The continuity equation A1v1 = A2v2 holds for incompressible flow. If A2 = A1/2, then v2 = 2v1. Bernoulli's equation then says the pressure in the narrow section is lower, because kinetic energy per volume increased. Four times would apply if the radius, not the area, were halved.",
+     "l": 1
+    },
+    {
+     "q": "A solid block with density 800 kg/m^3 floats in fresh water (density 1000 kg/m^3). What fraction of the block's volume is submerged?",
+     "o": [
+      "20%",
+      "50%",
+      "80%",
+      "100%",
+      "125%"
+     ],
+     "a": 2,
+     "e": "For a floating object, buoyant force equals weight: ρwater·Vsub·g = ρobject·V·g, so Vsub/V = ρobject/ρwater = 800/1000 = 0.80. 20% is the fraction above the surface. A fraction above 100% is impossible; an object denser than water would sink completely.",
+     "l": 1
+    },
+    {
+     "q": "What is the gauge pressure at a depth of 5.0 m in a freshwater lake? Use ρ = 1000 kg/m^3 and g = 10 m/s^2.",
+     "o": [
+      "5.0 × 10^2 Pa",
+      "5.0 × 10^3 Pa",
+      "5.0 × 10^4 Pa",
+      "1.5 × 10^5 Pa",
+      "5.0 × 10^5 Pa"
+     ],
+     "a": 2,
+     "e": "Gauge pressure is ρgh = 1000 × 10 × 5.0 = 5.0 × 10^4 Pa. The absolute pressure would add atmospheric pressure (about 1.0 × 10^5 Pa), giving about 1.5 × 10^5 Pa, which is a distractor for students who forget the word gauge. The other choices are powers-of-ten errors.",
+     "l": 1
+    },
+    {
+     "q": "According to Poiseuille's law, if the radius of an arteriole is reduced to half while the pressure difference, length and viscosity stay constant, the volumetric flow rate becomes:",
+     "o": [
+      "1/2 of the original",
+      "1/4 of the original",
+      "1/8 of the original",
+      "1/16 of the original",
+      "2 times the original"
+     ],
+     "a": 3,
+     "e": "Poiseuille's law: Q = πr^4ΔP/(8ηL). Flow depends on the fourth power of the radius, so halving r multiplies Q by (1/2)^4 = 1/16. This steep dependence explains why small changes in vessel diameter (vasoconstriction) strongly regulate blood flow and resistance. 1/4 would come from using r^2.",
+     "l": 3
+    },
+    {
+     "q": "A 12 V battery is connected to a 3 Ω resistor in series with two 6 Ω resistors that are in parallel with each other. What current flows through one of the 6 Ω resistors?",
+     "o": [
+      "0.5 A",
+      "1 A",
+      "2 A",
+      "4 A",
+      "1.33 A"
+     ],
+     "a": 1,
+     "e": "Two 6 Ω resistors in parallel give 3 Ω; adding the series 3 Ω gives 6 Ω total, so the battery current is 12/6 = 2 A. The parallel pair has 2 A × 3 Ω = 6 V across it, so each 6 Ω resistor carries 6/6 = 1 A (the 2 A splits equally). 2 A is the total current; 1.33 A would come from 12/9.",
+     "l": 2
+    },
+    {
+     "q": "A parallel-plate capacitor remains connected to a battery while a dielectric with κ = 3 is inserted between its plates. What happens to the energy stored?",
+     "o": [
+      "It decreases to one third",
+      "It stays the same",
+      "It increases by a factor of 9",
+      "It decreases to one ninth",
+      "It increases by a factor of 3"
+     ],
+     "a": 4,
+     "e": "C = κε0A/d, so capacitance triples. Because the battery keeps V constant, Q = CV triples and U = ½CV^2 also triples. If the capacitor were disconnected first, Q would stay constant and U = Q^2/2C would fall to one third, which is the main trap. A factor of 9 would require V to change as well.",
+     "l": 3
+    },
+    {
+     "q": "A device operating at 120 V draws a current of 0.50 A. How much electrical energy does it use in 10 minutes?",
+     "o": [
+      "60 J",
+      "600 J",
+      "3,600 J",
+      "36,000 J",
+      "72,000 J"
+     ],
+     "a": 3,
+     "e": "Power P = IV = 0.50 × 120 = 60 W. Energy = P × t = 60 W × 600 s = 36,000 J. 60 J and 600 J forget to convert minutes into seconds or use the wrong time; 3,600 J uses one minute; 72,000 J doubles the power. Always convert time to seconds when working in joules.",
+     "l": 2
+    },
+    {
+     "q": "An object is placed 15 cm in front of a converging lens with a focal length of 10 cm. Which describes the image?",
+     "o": [
+      "Virtual, upright, 6 cm from the lens",
+      "Real, upright, 30 cm from the lens",
+      "Virtual, inverted, 30 cm from the lens",
+      "Real, inverted, 6 cm from the lens, reduced",
+      "Real, inverted, 30 cm from the lens, magnified 2 times"
+     ],
+     "a": 4,
+     "e": "Thin lens equation: 1/f = 1/o + 1/i, so 1/i = 1/10 - 1/15 = 1/30 and i = +30 cm. A positive image distance for a lens means a real image on the opposite side. Magnification m = -i/o = -30/15 = -2: inverted and twice as large. An object between f and 2f always gives a real, inverted, enlarged image.",
+     "l": 3
+    },
+    {
+     "q": "Which statement is always true of the image formed by a single diverging lens of a real object?",
+     "o": [
+      "It is real and inverted",
+      "It is virtual, inverted and larger",
+      "It is real and the same size",
+      "Its position depends on whether the object is inside the focal length",
+      "It is virtual, upright and smaller than the object"
+     ],
+     "a": 4,
+     "e": "A diverging lens has a negative focal length. For any real object, the thin lens equation gives a negative image distance, so the image is virtual, upright and reduced (0 < m < 1). This is identical to the behavior of a convex mirror. Only converging lenses and concave mirrors change image type depending on object position.",
+     "l": 1
+    },
+    {
+     "q": "Light travels from glass (n = 1.50) toward air (n = 1.00). Approximately what is the critical angle for total internal reflection?",
+     "o": [
+      "30°",
+      "48°",
+      "42°",
+      "56°",
+      "No critical angle exists in this direction"
+     ],
+     "a": 2,
+     "e": "At the critical angle the refracted ray grazes the surface: n1 sin θc = n2 sin 90°, so sin θc = 1.00/1.50 = 0.667, giving θc ≈ 42°. Total internal reflection is possible only when light goes from a higher to a lower index, as here. 48° is the value for water (n ≈ 1.33).",
+     "l": 3
+    },
+    {
+     "q": "A nearsighted person cannot see clearly beyond 50 cm. What is the power of the corrective lens that forms images of distant objects at this far point?",
+     "o": [
+      "+0.5 diopters",
+      "+2 diopters",
+      "-0.5 diopters",
+      "-2 diopters",
+      "-50 diopters"
+     ],
+     "a": 3,
+     "e": "Myopia is corrected with a diverging lens that makes distant objects (o = infinity) appear at the far point, i = -50 cm. Then 1/f = 1/i = -1/0.50 m, so f = -0.50 m and power P = 1/f = -2 D. Diopters require the focal length in meters, so -50 D results from using centimeters. Positive lenses correct hyperopia.",
+     "l": 2
+    },
+    {
+     "q": "A sound has an intensity level of 60 dB. If its intensity increases by a factor of 100, what is the new intensity level?",
+     "o": [
+      "62 dB",
+      "80 dB",
+      "120 dB",
+      "160 dB",
+      "6,000 dB"
+     ],
+     "a": 1,
+     "e": "β = 10 log(I/I0). Multiplying intensity by 100 adds 10 log 100 = 10 × 2 = 20 dB, so 60 + 20 = 80 dB. Each factor of 10 in intensity adds 10 dB. 120 dB wrongly doubles the decibel value, and 6,000 dB multiplies the level by 100 instead of adding a logarithm.",
+     "l": 3
+    },
+    {
+     "q": "An ambulance with its siren on moves toward a stationary listener. Compared with the frequency emitted, the frequency the listener hears is:",
+     "o": [
+      "higher, because the wavefronts are compressed in front of the source",
+      "lower, and the wave speed increases",
+      "higher, because the wave speed in air increases",
+      "the same, because the listener is stationary",
+      "lower, because the wavelength is compressed"
+     ],
+     "a": 0,
+     "e": "When the source approaches, successive wavefronts are emitted closer together, shortening the wavelength in front of the source; since the speed of sound in air depends on the medium and not the source, the observed frequency rises. The wave speed does not change. A compressed wavelength means higher, not lower, frequency.",
+     "l": 1
+    },
+    {
+     "q": "A stone is dropped from rest from a height of 20 m. Ignoring air resistance and using g = 10 m/s^2, how long does it take to reach the ground?",
+     "o": [
+      "1 s",
+      "2 s",
+      "4 s",
+      "√2 s",
+      "20 s"
+     ],
+     "a": 1,
+     "e": "From h = ½gt^2, t = √(2h/g) = √(2 × 20/10) = √4 = 2 s. The impact speed would be gt = 20 m/s. 4 s forgets the square root, and 1 s halves the correct value. Mass does not matter in free fall without air resistance.",
+     "l": 1
+    },
+    {
+     "q": "How much work is done against gravity in lifting a 2.0 kg box vertically by 3.0 m at constant speed? (g = 10 m/s^2)",
+     "o": [
+      "6 J",
+      "20 J",
+      "30 J",
+      "60 J",
+      "600 J"
+     ],
+     "a": 3,
+     "e": "At constant speed the applied force equals the weight, mg = 2.0 × 10 = 20 N. Work = force × displacement = 20 N × 3.0 m = 60 J, which equals the increase in gravitational potential energy mgh. 20 N is the force, not the work; 6 J omits g.",
+     "l": 1
+    },
+    {
+     "q": "An ideal gas is compressed slowly at constant temperature. Which statement about this process is correct?",
+     "o": [
+      "ΔU = 0, work is done on the gas and heat flows out of the gas",
+      "ΔU is positive and no heat is exchanged",
+      "ΔU = 0 and heat flows into the gas",
+      "ΔU is negative because the volume falls",
+      "ΔU equals the work done on the gas"
+     ],
+     "a": 0,
+     "e": "The internal energy of an ideal gas depends only on temperature, so ΔU = 0 in an isothermal process. By the first law, ΔU = Q - W (W = work by the gas); compression means W < 0, so Q = W < 0: heat leaves the gas, equal to the work done on it. No heat exchange describes an adiabatic process, where the gas would warm.",
+     "l": 3
+    },
+    {
+     "q": "What volume do 2.0 mol of an ideal gas occupy at 273 K and 2.0 atm? (At STP, 1 mol occupies 22.4 L.)",
+     "o": [
+      "11.2 L",
+      "22.4 L",
+      "44.8 L",
+      "89.6 L",
+      "5.6 L"
+     ],
+     "a": 1,
+     "e": "V = nRT/P. Doubling moles doubles the volume (to 44.8 L at 1 atm), and doubling pressure at the same temperature halves it, so V = 22.4 L. Directly: V = 2.0 × 0.0821 × 273/2.0 ≈ 22.4 L. 44.8 L ignores the pressure, and 11.2 L ignores the extra moles.",
+     "l": 2
+    },
+    {
+     "q": "Under identical conditions, how many times faster does hydrogen gas (H2, molar mass 2 g/mol) effuse than oxygen gas (O2, 32 g/mol)?",
+     "o": [
+      "2 times",
+      "4 times",
+      "8 times",
+      "16 times",
+      "1/4 times"
+     ],
+     "a": 1,
+     "e": "Graham's law: rate1/rate2 = √(M2/M1) = √(32/2) = √16 = 4. Lighter molecules have higher average speeds at the same temperature, because average kinetic energy depends only on temperature. 16 forgets the square root; 1/4 inverts the ratio.",
+     "l": 2
+    },
+    {
+     "q": "What is the pH of a 0.010 M aqueous solution of hydrochloric acid at 25 °C?",
+     "o": [
+      "1",
+      "2",
+      "7",
+      "10",
+      "12"
+     ],
+     "a": 1,
+     "e": "HCl is a strong acid and dissociates completely, so [H+] = 0.010 M = 10^-2 M and pH = -log(10^-2) = 2. A pH of 12 is the pOH-related value of 0.010 M NaOH. pH 1 would correspond to 0.10 M HCl, and pH 7 is neutral water. Each tenfold dilution of a strong acid raises the pH by one unit.",
+     "l": 1
+    },
+    {
+     "q": "A buffer contains acetic acid (pKa = 4.76) and sodium acetate, with [acetate]/[acetic acid] = 10. What is its pH?",
+     "o": [
+      "3.76",
+      "4.76",
+      "5.26",
+      "5.76",
+      "6.76"
+     ],
+     "a": 3,
+     "e": "Henderson-Hasselbalch: pH = pKa + log([A-]/[HA]) = 4.76 + log 10 = 4.76 + 1 = 5.76. If the ratio were 1, pH would equal pKa (4.76); a ratio of 0.1 would give 3.76. A buffer works best within about one unit of its pKa.",
+     "l": 2
+    },
+    {
+     "q": "What volume of 0.050 M NaOH is needed to neutralize 25.0 mL of 0.100 M HCl?",
+     "o": [
+      "12.5 mL",
+      "25.0 mL",
+      "50.0 mL",
+      "100 mL",
+      "5.0 mL"
+     ],
+     "a": 2,
+     "e": "Moles of HCl = 0.0250 L × 0.100 M = 2.50 × 10^-3 mol. NaOH reacts 1:1, so V = 2.50 × 10^-3 mol/0.050 M = 0.050 L = 50.0 mL. Because the base is half as concentrated, twice the volume is required. 12.5 mL inverts the concentration ratio.",
+     "l": 2
+    },
+    {
+     "q": "For the cell Zn | Zn2+ || Cu2+ | Cu, E°(Cu2+/Cu) = +0.34 V and E°(Zn2+/Zn) = -0.76 V. What are E°cell and ΔG° (F ≈ 96,500 C/mol)?",
+     "o": [
+      "+0.42 V; -81 kJ",
+      "+1.10 V; +212 kJ",
+      "+1.10 V; -212 kJ",
+      "-1.10 V; +212 kJ",
+      "+1.10 V; -106 kJ"
+     ],
+     "a": 2,
+     "e": "E°cell = E°cathode - E°anode = 0.34 - (-0.76) = +1.10 V. Two electrons transfer, so ΔG° = -nFE° = -(2)(96,500)(1.10) ≈ -212,000 J = -212 kJ. A positive E°cell means a spontaneous (galvanic) cell and negative ΔG°. -106 kJ forgets that n = 2; +0.42 V adds the potentials incorrectly.",
+     "l": 3
+    },
+    {
+     "q": "Which statement is true of BOTH galvanic and electrolytic cells?",
+     "o": [
+      "The anode is positive",
+      "Electrons flow from cathode to anode in the external circuit",
+      "ΔG for the cell reaction is negative",
+      "The cell reaction is nonspontaneous",
+      "Oxidation occurs at the anode and reduction at the cathode"
+     ],
+     "a": 4,
+     "e": "In every electrochemical cell, oxidation happens at the anode and reduction at the cathode ('an ox, red cat'), and electrons travel from anode to cathode. The sign of the anode differs: negative in galvanic, positive in electrolytic cells. ΔG is negative only for galvanic cells; electrolytic cells need an external power source.",
+     "l": 1
+    },
+    {
+     "q": "A reaction has ΔH = +40 kJ/mol and ΔS = +100 J/(mol·K). Above what temperature does it become spontaneous under standard conditions?",
+     "o": [
+      "40 K",
+      "100 K",
+      "250 K",
+      "400 K",
+      "It is never spontaneous"
+     ],
+     "a": 3,
+     "e": "Spontaneity requires ΔG = ΔH - TΔS < 0, so T > ΔH/ΔS = 40,000 J/mol ÷ 100 J/(mol·K) = 400 K. Converting kJ to J is the critical step: forgetting it gives 0.4 K. Reactions with positive ΔH and positive ΔS are favored at high temperature.",
+     "l": 2
+    },
+    {
+     "q": "For an exothermic reaction at equilibrium, what is the effect of raising the temperature?",
+     "o": [
+      "Equilibrium shifts toward reactants and K decreases",
+      "Equilibrium shifts toward products and K increases",
+      "Equilibrium does not shift, but the rate decreases",
+      "K stays the same and only the rate increases",
+      "Equilibrium shifts toward products and K decreases"
+     ],
+     "a": 0,
+     "e": "For an exothermic reaction, heat acts as a product. Adding heat shifts the equilibrium toward reactants (Le Chatelier). Unlike pressure or concentration changes, a temperature change alters the value of K itself; here K decreases. Both forward and reverse rates increase with temperature, but the reverse is favored more.",
+     "l": 2
+    },
+    {
+     "q": "Initial-rate data for A + B → C: with [A] = 0.10 M and [B] = 0.10 M, rate = 2.0 × 10^-3 M/s; with [A] = 0.20 M and [B] = 0.10 M, rate = 8.0 × 10^-3 M/s; with [A] = 0.10 M and [B] = 0.20 M, rate = 2.0 × 10^-3 M/s. What is the rate law?",
+     "o": [
+      "rate = k[A][B]",
+      "rate = k[A]^2",
+      "rate = k[A]^2[B]",
+      "rate = k[B]",
+      "rate = k[A]"
+     ],
+     "a": 1,
+     "e": "Doubling [A] with [B] fixed quadruples the rate, so the order in A is 2. Doubling [B] with [A] fixed leaves the rate unchanged, so the order in B is 0. Rate = k[A]^2, second order overall, with k = 2.0 × 10^-3/(0.10)^2 = 0.20 M^-1 s^-1. Orders come from experimental data, not from stoichiometric coefficients.",
+     "l": 3
+    },
+    {
+     "q": "The Ksp of AgCl is 1.8 × 10^-10. What is the molar solubility of AgCl in a 0.10 M NaCl solution?",
+     "o": [
+      "1.3 × 10^-5 M",
+      "1.8 × 10^-10 M",
+      "1.8 × 10^-11 M",
+      "0.10 M",
+      "1.8 × 10^-9 M"
+     ],
+     "a": 4,
+     "e": "With a common ion, [Cl-] ≈ 0.10 M, so s = Ksp/[Cl-] = 1.8 × 10^-10/0.10 = 1.8 × 10^-9 M. In pure water s = √(1.8 × 10^-10) ≈ 1.3 × 10^-5 M; the common ion effect reduces solubility by a factor of roughly 7,000. 1.8 × 10^-11 multiplies instead of dividing.",
+     "l": 3
+    },
+    {
+     "q": "Which combination of conditions most strongly favors an SN2 reaction?",
+     "o": [
+      "Primary alkyl halide, strong nucleophile, polar aprotic solvent",
+      "Tertiary alkyl halide, weak nucleophile, polar protic solvent",
+      "Secondary alkyl halide, weak nucleophile, water as solvent",
+      "Tertiary alkyl halide, strong bulky base, high temperature",
+      "Aryl halide, weak nucleophile, nonpolar solvent"
+     ],
+     "a": 0,
+     "e": "SN2 is a one-step backside attack, so it needs an unhindered (methyl or primary) carbon, a strong nucleophile, and a polar aprotic solvent (DMSO, acetone) that does not cage the nucleophile. It gives inversion of configuration. Tertiary substrates with weak nucleophiles in protic solvents favor SN1; strong bulky bases favor E2.",
+     "l": 2
+    },
+    {
+     "q": "A molecule has three stereocenters and no internal plane of symmetry. What is the maximum number of stereoisomers?",
+     "o": [
+      "3",
+      "4",
+      "6",
+      "8",
+      "9"
+     ],
+     "a": 3,
+     "e": "The maximum number of stereoisomers is 2^n, where n is the number of stereocenters: 2^3 = 8 (four pairs of enantiomers). If a meso compound were possible because of internal symmetry, the total would be lower. 6 and 9 come from multiplying or squaring 3 instead of using powers of 2.",
+     "l": 1
+    },
+    {
+     "q": "Which carboxylic acid derivative is the most reactive toward nucleophilic acyl substitution?",
+     "o": [
+      "Acyl chloride",
+      "Amide",
+      "Ester",
+      "Carboxylate anion",
+      "Acid anhydride"
+     ],
+     "a": 0,
+     "e": "Reactivity follows leaving-group ability and the weakness of resonance donation: acyl chloride > anhydride > ester (about equal to carboxylic acid) > amide > carboxylate. Chloride is an excellent leaving group and donates little electron density to the carbonyl. Amides are very stable because nitrogen donates strongly by resonance, which is why peptide bonds resist hydrolysis.",
+     "l": 2
+    },
+    {
+     "q": "An unknown compound shows a very broad IR absorption from about 2500 to 3300 cm^-1 and a strong sharp peak near 1710 cm^-1. Which functional group is most likely present?",
+     "o": [
+      "Alcohol",
+      "Ketone",
+      "Primary amine",
+      "Alkyne",
+      "Carboxylic acid"
+     ],
+     "a": 4,
+     "e": "The strong peak near 1700 cm^-1 indicates a C=O, and the extremely broad O-H stretch spreading down to about 2500 cm^-1 is typical of hydrogen-bonded carboxylic acid dimers. An alcohol O-H is broad but centered around 3300 cm^-1 and lacks C=O. A ketone has C=O without O-H; amines show N-H peaks; alkynes show C≡C near 2100-2260 cm^-1.",
+     "l": 2
+    },
+    {
+     "q": "A mixture of benzoic acid and naphthalene is dissolved in diethyl ether and shaken with aqueous sodium bicarbonate. Where does each compound end up?",
+     "o": [
+      "Benzoic acid moves to the aqueous layer as sodium benzoate; naphthalene stays in ether",
+      "Both stay in the ether layer",
+      "Naphthalene moves to the aqueous layer; benzoic acid stays in ether",
+      "Both move to the aqueous layer",
+      "Benzoic acid precipitates at the interface; naphthalene evaporates"
+     ],
+     "a": 0,
+     "e": "Bicarbonate is a weak base strong enough to deprotonate a carboxylic acid (pKa about 4.2), forming the ionic sodium benzoate, which is water-soluble. Neutral nonpolar naphthalene remains in the organic layer. Acidifying the aqueous layer afterward regenerates benzoic acid. This acid-base extraction logic appears in many separation questions.",
+     "l": 3
+    },
+    {
+     "q": "A histidine side chain in an enzyme active site has a pKa of 6.0. At pH 7.0, approximately what fraction of these side chains is protonated?",
+     "o": [
+      "About 1%",
+      "About 9%",
+      "About 50%",
+      "About 91%",
+      "About 99%"
+     ],
+     "a": 1,
+     "e": "Henderson-Hasselbalch: pH - pKa = log([base]/[acid]) = 1, so [base]/[acid] = 10. Protonated fraction = 1/(1 + 10) = 1/11 ≈ 9%. 91% is the deprotonated fraction. Because its pKa is close to physiological pH, histidine is an excellent general acid-base catalyst in active sites.",
+     "l": 3
+    },
+    {
+     "q": "A radioactive tracer has a half-life of 6 hours. How long does it take for the activity to fall to 12.5% of its initial value?",
+     "o": [
+      "6 hours",
+      "12 hours",
+      "18 hours",
+      "24 hours",
+      "48 hours"
+     ],
+     "a": 2,
+     "e": "12.5% = 1/8 = (1/2)^3, so three half-lives must pass: 3 × 6 h = 18 h. After 12 hours, 25% remains; after 24 hours, 6.25% remains. Radioactive decay is a first-order process, so the half-life is constant regardless of the starting amount.",
+     "l": 1
+    },
+    {
+     "q": "Two point charges exert an electrostatic force F on each other. If the distance between them is doubled, what is the new force?",
+     "o": [
+      "F/4",
+      "F/2",
+      "F",
+      "2F",
+      "4F"
+     ],
+     "a": 0,
+     "e": "Coulomb's law: F = kq1q2/r^2. Doubling r multiplies the denominator by 4, so the force becomes F/4. The same inverse-square relationship governs gravity. The electric potential energy, which depends on 1/r, would only halve; F/2 is the trap for confusing force with potential energy.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "umcat_psychsoc",
+   "title": "Psychological, Social, and Biological Foundations of Behavior",
+   "minutes": 8,
+   "summary": [
+    [
+     "Section at a glance",
+     "The Psych/Soc section draws mostly on introductory psychology, with a substantial share of introductory sociology and some biology. Passages describe studies on perception, learning, social behavior, health and inequality, so research design and data interpretation are tested alongside definitions."
+    ],
+    [
+     "Sensation and perception",
+     "Thresholds (absolute, difference, Weber's law), signal detection theory, the visual and auditory systems, bottom-up and top-down processing and Gestalt principles explain how stimuli become perceptions."
+    ],
+    [
+     "Cognition, consciousness and language",
+     "Memory (encoding, storage, retrieval, serial position effects), problem solving and heuristics, Piaget's stages, states of consciousness and sleep stages, drugs and the brain, and theories of language development."
+    ],
+    [
+     "Learning and behavior",
+     "Classical conditioning (UCS, UCR, CS, CR), operant conditioning (reinforcement and punishment, schedules), observational learning, and the biological bases of behavior such as neurotransmitters, brain regions and heritability."
+    ],
+    [
+     "Emotion, stress and motivation",
+     "Theories of emotion (James-Lange, Cannon-Bard, Schachter-Singer), stress and coping, the general adaptation syndrome, motivation theories (drive reduction, arousal, Maslow) and the Yerkes-Dodson law."
+    ],
+    [
+     "Identity, personality and disorders",
+     "Theories of personality (psychoanalytic, humanistic, trait, social cognitive), identity development (Erikson, Kohlberg), and psychological disorders with their biological bases."
+    ],
+    [
+     "Social psychology",
+     "Attribution and its biases, attitudes and cognitive dissonance, conformity and obedience, group processes (social facilitation, loafing, polarization, groupthink), prejudice and discrimination."
+    ],
+    [
+     "Society and inequality",
+     "Sociological theories, social institutions, culture, demographics, social stratification, mobility, forms of capital, and health disparities. Know the classic theorists and apply them to new scenarios."
+    ],
+    [
+     "Research methods",
+     "Experimental versus observational designs, confounding, reliability and validity, sampling, ethics in human research and basic statistics. Check the current AAMC outline for the official content categories."
+    ]
+   ],
+   "mustKnow": [
+    "Weber's law: the JND is a constant fraction of stimulus intensity.",
+    "Reinforcement increases behavior; punishment decreases it; negative = remove a stimulus.",
+    "Variable-ratio schedules are the most resistant to extinction.",
+    "Primacy reflects long-term memory; recency reflects working memory.",
+    "Piaget: sensorimotor, preoperational, concrete operational (conservation), formal operational.",
+    "Fundamental attribution error: overestimating dispositional causes in others.",
+    "Social facilitation: audience helps simple tasks and hurts complex ones.",
+    "Schachter-Singer: emotion = arousal + cognitive label.",
+    "Stereotype (thought), prejudice (feeling), discrimination (action).",
+    "Conflict theory stresses inequality; functionalism stresses stability; symbolic interactionism stresses meaning."
+   ],
+   "haps": [
+    {
+     "f": "Four outcomes of signal detection",
+     "b": "Hit, miss, false alarm, correct rejection.",
+     "hot": true
+    },
+    {
+     "f": "Positive vs negative symptoms of schizophrenia",
+     "b": "Positive: hallucinations, delusions, disorganization. Negative: flat affect, avolition, alogia, anhedonia."
+    },
+    {
+     "f": "Groupthink vs group polarization",
+     "b": "Groupthink: harmony over critical thinking. Polarization: discussion makes initial leanings more extreme.",
+     "hot": true
+    },
+    {
+     "f": "Selye's general adaptation syndrome",
+     "b": "Alarm, resistance, exhaustion."
+    },
+    {
+     "f": "Broca vs Wernicke",
+     "b": "Broca (frontal): nonfluent speech, comprehension intact. Wernicke (temporal): fluent nonsense, poor comprehension."
+    },
+    {
+     "f": "Bourdieu's forms of capital",
+     "b": "Economic (money), cultural (knowledge, tastes, credentials), social (networks)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "A participant can just detect the difference between a 100 g weight and a 102 g weight. If Weber's law holds, what is the smallest detectable increase when the standard weight is 500 g?",
+     "o": [
+      "2 g",
+      "5 g",
+      "10 g",
+      "20 g",
+      "50 g"
+     ],
+     "a": 2,
+     "e": "Weber's law states that the just-noticeable difference is a constant proportion of the stimulus intensity. Here the Weber fraction is 2/100 = 0.02, so for 500 g the JND is 0.02 × 500 = 10 g. Answering 2 g assumes an absolute threshold that does not change. The law describes difference thresholds, not the absolute threshold for detecting a stimulus at all.",
+     "l": 3
+    },
+    {
+     "q": "In a signal detection experiment, a radiologist reports a tumor on a scan that actually shows no tumor. This response is classified as a:",
+     "o": [
+      "false alarm",
+      "hit",
+      "miss",
+      "correct rejection",
+      "sensory adaptation"
+     ],
+     "a": 0,
+     "e": "Signal detection theory crosses the true state (signal present or absent) with the response (yes or no). Saying yes when no signal exists is a false alarm. A hit is yes when the signal is present; a miss is no when it is present; a correct rejection is no when it is absent. A liberal response criterion increases both hits and false alarms.",
+     "l": 2
+    },
+    {
+     "q": "A reader quickly recognizes a smudged word because it fits the sentence's meaning. Which process best explains this?",
+     "o": [
+      "Top-down processing",
+      "Bottom-up processing",
+      "Sensory adaptation",
+      "Parallel processing of color",
+      "Feature detection by retinal ganglion cells"
+     ],
+     "a": 0,
+     "e": "Top-down processing uses expectations, knowledge and context to interpret incomplete sensory input, so context fills in the smudged letters. Bottom-up processing builds perception from raw features without prior knowledge. Sensory adaptation is reduced responsiveness to constant stimulation, and feature detection is a bottom-up mechanism.",
+     "l": 1
+    },
+    {
+     "q": "When viewing a circle drawn with small gaps, people still perceive a complete circle. Which Gestalt principle is illustrated?",
+     "o": [
+      "Closure",
+      "Proximity",
+      "Similarity",
+      "Continuity",
+      "Figure-ground"
+     ],
+     "a": 0,
+     "e": "Closure is the tendency to fill in missing parts and perceive whole, complete forms. Proximity groups elements that are close together; similarity groups elements that look alike; continuity favors smooth continuous lines; figure-ground separates an object from its background. Gestalt principles are examples of top-down organization of perception.",
+     "l": 1
+    },
+    {
+     "q": "Which photoreceptors are primarily responsible for vision in dim light and are most concentrated in the peripheral retina?",
+     "o": [
+      "Cones",
+      "Bipolar cells",
+      "Ganglion cells",
+      "Amacrine cells",
+      "Rods"
+     ],
+     "a": 4,
+     "e": "Rods contain rhodopsin, are highly sensitive to low light, do not detect color and are densest in the periphery. Cones mediate color and high-acuity vision and are concentrated in the fovea. Bipolar, ganglion and amacrine cells are not photoreceptors; ganglion cell axons form the optic nerve.",
+     "l": 1
+    },
+    {
+     "q": "An EEG of a sleeping adult shows high-amplitude, low-frequency delta waves, and the person is very hard to wake. Which sleep stage is this?",
+     "o": [
+      "Stage N3 (slow-wave sleep)",
+      "Stage N1",
+      "Stage N2",
+      "REM sleep",
+      "Relaxed wakefulness"
+     ],
+     "a": 0,
+     "e": "Stage N3 is deep slow-wave sleep dominated by delta waves; arousal threshold is highest, and sleepwalking and night terrors occur here. N1 shows theta waves; N2 shows sleep spindles and K-complexes. REM shows a fast, wake-like EEG with muscle atonia and vivid dreaming. Relaxed wakefulness is characterized by alpha waves.",
+     "l": 1
+    },
+    {
+     "q": "A child is stung by a bee while wearing a yellow raincoat. Later, the child becomes anxious whenever someone wears a yellow raincoat. In this example, the yellow raincoat is the:",
+     "o": [
+      "unconditioned stimulus",
+      "unconditioned response",
+      "conditioned response",
+      "negative reinforcer",
+      "conditioned stimulus"
+     ],
+     "a": 4,
+     "e": "The bee sting is the unconditioned stimulus that naturally produces pain and fear (the unconditioned response). Through pairing, the formerly neutral raincoat becomes a conditioned stimulus that elicits anxiety, the conditioned response. This is classical (respondent) conditioning; reinforcers belong to operant conditioning.",
+     "l": 2
+    },
+    {
+     "q": "A student who has a headache takes an analgesic, the headache disappears, and the student becomes more likely to take the analgesic in the future. This illustrates:",
+     "o": [
+      "positive reinforcement",
+      "negative reinforcement",
+      "positive punishment",
+      "negative punishment",
+      "extinction"
+     ],
+     "a": 1,
+     "e": "Reinforcement increases a behavior; punishment decreases it. Negative means something is removed. Removing an aversive stimulus (the headache) increases pill-taking, so this is negative reinforcement. Positive reinforcement adds a pleasant stimulus. Negative reinforcement is often confused with punishment, but punishment always lowers behavior frequency.",
+     "l": 2
+    },
+    {
+     "q": "Which reinforcement schedule typically produces a high, steady response rate that is most resistant to extinction?",
+     "o": [
+      "Fixed-interval",
+      "Fixed-ratio",
+      "Variable-interval",
+      "Continuous reinforcement",
+      "Variable-ratio"
+     ],
+     "a": 4,
+     "e": "Variable-ratio schedules reward after an unpredictable number of responses, as in slot machines. Because any response might be rewarded, responding is rapid and persists long after reinforcement stops. Continuous reinforcement produces fast learning but quick extinction. Fixed-interval schedules produce a scalloped pattern with pauses after each reward.",
+     "l": 2
+    },
+    {
+     "q": "Participants hear a list of 20 words and recall them immediately. They recall the first few words well. After a 30-second distraction task, which change is expected?",
+     "o": [
+      "The primacy effect remains, but the recency effect is reduced",
+      "Both primacy and recency effects disappear",
+      "The recency effect remains, but the primacy effect disappears",
+      "Recall of middle items improves most",
+      "All items are recalled equally well"
+     ],
+     "a": 0,
+     "e": "Early items are rehearsed more and transferred to long-term memory, producing the primacy effect. Recent items are still in short-term (working) memory, producing the recency effect. A distraction delay clears working memory, so recency fades while primacy, based on long-term storage, persists. Middle items remain the weakest.",
+     "l": 3
+    },
+    {
+     "q": "A child understands that pouring water from a short, wide glass into a tall, thin glass does not change the amount of water. According to Piaget, this child has most likely reached which stage?",
+     "o": [
+      "Sensorimotor",
+      "Preoperational",
+      "Formal operational",
+      "Concrete operational",
+      "Postconventional"
+     ],
+     "a": 3,
+     "e": "Conservation, the understanding that quantity stays the same despite changes in appearance, is the hallmark of the concrete operational stage (roughly ages 7 to 11). Preoperational children are fooled by appearance and show egocentrism. Object permanence develops in the sensorimotor stage, and abstract hypothetical reasoning in the formal operational stage. Postconventional is a Kohlberg moral stage.",
+     "l": 1
+    },
+    {
+     "q": "According to Erikson, which psychosocial conflict is most central during adolescence?",
+     "o": [
+      "Trust versus mistrust",
+      "Industry versus inferiority",
+      "Intimacy versus isolation",
+      "Identity versus role confusion",
+      "Generativity versus stagnation"
+     ],
+     "a": 3,
+     "e": "Erikson proposed eight stages, each defined by a conflict. In adolescence the task is forming a coherent identity; failure leads to role confusion. Trust versus mistrust belongs to infancy; industry versus inferiority to the school-age years; intimacy versus isolation to young adulthood; generativity versus stagnation to middle adulthood.",
+     "l": 1
+    },
+    {
+     "q": "When a coworker arrives late, Maria assumes he is lazy, ignoring the fact that there was a major traffic accident. Which bias does this illustrate?",
+     "o": [
+      "Self-serving bias",
+      "Fundamental attribution error",
+      "Actor-observer bias in her own favor",
+      "Just-world hypothesis",
+      "Confirmation bias"
+     ],
+     "a": 1,
+     "e": "The fundamental attribution error is the tendency to overemphasize dispositional (internal) causes and underestimate situational (external) causes when explaining others' behavior. Self-serving bias concerns explanations of one's own successes and failures. The just-world hypothesis assumes people get what they deserve; confirmation bias is seeking supportive evidence.",
+     "l": 2
+    },
+    {
+     "q": "A smoker who knows smoking is harmful begins telling herself that the health risks are exaggerated. Which theory best explains this change in belief?",
+     "o": [
+      "Social facilitation",
+      "Elaboration likelihood model",
+      "Cognitive dissonance theory",
+      "Drive-reduction theory",
+      "Opponent-process theory"
+     ],
+     "a": 2,
+     "e": "Cognitive dissonance theory (Festinger) holds that holding inconsistent cognitions, or acting against one's beliefs, creates discomfort that people reduce by changing a belief, changing the behavior or adding justifying thoughts. Downplaying the risks reduces dissonance without quitting. The elaboration likelihood model concerns persuasion routes, not internal inconsistency.",
+     "l": 3
+    },
+    {
+     "q": "In a study, participants judged line lengths aloud after several confederates gave obviously wrong answers, and many participants agreed with the incorrect majority. This demonstrates:",
+     "o": [
+      "obedience to authority",
+      "social loafing",
+      "deindividuation",
+      "conformity",
+      "group polarization"
+     ],
+     "a": 3,
+     "e": "Changing a judgment to match a group is conformity, studied in classic line-judgment experiments. Obedience involves following direct orders from an authority figure. Social loafing is reduced effort in groups; deindividuation is loss of self-awareness in crowds; group polarization is a shift toward more extreme group decisions.",
+     "l": 1
+    },
+    {
+     "q": "A person collapses on a crowded sidewalk, and no one helps for several minutes. Which explanation best fits the bystander effect?",
+     "o": [
+      "Crowds always contain fewer altruistic people",
+      "Each observer feels less personal responsibility because many others are present",
+      "People in crowds are more aroused and therefore act faster",
+      "Observers have stronger empathy when others are present",
+      "The presence of others increases the perceived severity of the emergency"
+     ],
+     "a": 1,
+     "e": "The bystander effect is the decreased likelihood of helping when more people are present, explained largely by diffusion of responsibility and by pluralistic ignorance (using others' inaction to interpret the situation as non-urgent). It is not about fewer altruistic people. The presence of others tends to reduce, not increase, perceived urgency.",
+     "l": 2
+    },
+    {
+     "q": "An expert pianist plays better in front of an audience, while a beginner makes more errors when watched. Which concept explains both observations?",
+     "o": [
+      "Social loafing",
+      "Groupthink",
+      "Deindividuation",
+      "Self-fulfilling prophecy",
+      "Social facilitation"
+     ],
+     "a": 4,
+     "e": "Social facilitation theory states that the presence of others increases arousal, which enhances performance on simple or well-practiced tasks (the dominant response is correct) and impairs performance on complex or new tasks (the dominant response is often wrong). Social loafing describes reduced individual effort when contributions are pooled.",
+     "l": 3
+    },
+    {
+     "q": "A committee whose members all lean slightly toward a risky investment discusses the issue and ends up endorsing a much riskier plan than any member preferred initially. This is best described as:",
+     "o": [
+      "group polarization",
+      "groupthink",
+      "social loafing",
+      "the mere exposure effect",
+      "the foot-in-the-door technique"
+     ],
+     "a": 0,
+     "e": "Group polarization is the tendency for group discussion to strengthen the members' initial leanings, moving the group toward a more extreme position. Groupthink is related but emphasizes the suppression of dissent to maintain harmony, often with poor decisions and illusions of unanimity. The question stresses an extreme shift from initial preferences, which defines polarization.",
+     "l": 3
+    },
+    {
+     "q": "Participants injected with epinephrine felt angry when placed with an irritable confederate and happy with a cheerful one. Which theory of emotion does this support?",
+     "o": [
+      "James-Lange theory",
+      "Cannon-Bard theory",
+      "Schachter-Singer two-factor theory",
+      "Opponent-process theory",
+      "Yerkes-Dodson law"
+     ],
+     "a": 2,
+     "e": "Schachter-Singer theory says emotion results from physiological arousal plus a cognitive label based on context. The same arousal produced different emotions depending on the social situation. James-Lange claims the specific bodily response is the emotion; Cannon-Bard claims arousal and emotion occur simultaneously and independently. The Yerkes-Dodson law relates arousal to performance.",
+     "l": 3
+    },
+    {
+     "q": "According to Selye's general adaptation syndrome, which stage follows prolonged exposure to a stressor and is marked by depleted resources and higher vulnerability to illness?",
+     "o": [
+      "Alarm",
+      "Exhaustion",
+      "Resistance",
+      "Appraisal",
+      "Habituation"
+     ],
+     "a": 1,
+     "e": "Selye described three stages: alarm (sympathetic activation and cortisol release), resistance (the body sustains elevated arousal to cope), and exhaustion (resources are depleted, increasing the risk of disease). Appraisal belongs to cognitive models of stress such as Lazarus's, and habituation is a form of non-associative learning.",
+     "l": 2
+    },
+    {
+     "q": "Which symptom is classified as a POSITIVE symptom of schizophrenia?",
+     "o": [
+      "Flat affect",
+      "Avolition",
+      "Alogia (poverty of speech)",
+      "Auditory hallucinations",
+      "Social withdrawal"
+     ],
+     "a": 3,
+     "e": "Positive symptoms are additions to normal experience: hallucinations, delusions and disorganized speech or behavior. Negative symptoms are reductions in normal functioning: flat affect, avolition, alogia, anhedonia and social withdrawal. The dopamine hypothesis links positive symptoms to excess dopamine activity in mesolimbic pathways.",
+     "l": 2
+    },
+    {
+     "q": "According to current DSM criteria, a diagnosis of major depressive disorder requires that symptoms persist for at least how long?",
+     "o": [
+      "Two days",
+      "One week",
+      "Two weeks",
+      "Six months",
+      "Two years"
+     ],
+     "a": 2,
+     "e": "Major depressive disorder requires at least five symptoms, including depressed mood or loss of interest or pleasure, present during the same two-week period and causing significant distress or impairment. Two years of chronic depressed mood defines persistent depressive disorder (dysthymia). Six months is a duration criterion for generalized anxiety disorder.",
+     "l": 2
+    },
+    {
+     "q": "Degeneration of dopamine-producing neurons in the substantia nigra is the main pathological feature of which disorder?",
+     "o": [
+      "Alzheimer's disease",
+      "Huntington's disease",
+      "Parkinson's disease",
+      "Multiple sclerosis",
+      "Major depressive disorder"
+     ],
+     "a": 2,
+     "e": "Parkinson's disease results from loss of dopaminergic neurons in the substantia nigra pars compacta, which project to the striatum; symptoms include resting tremor, rigidity and bradykinesia. Alzheimer's involves amyloid plaques, neurofibrillary tangles and acetylcholine loss. Huntington's affects the striatum through a CAG repeat expansion; multiple sclerosis is demyelination.",
+     "l": 1
+    },
+    {
+     "q": "After a stroke, a patient understands speech but produces slow, effortful, broken sentences. Which brain region is most likely damaged?",
+     "o": [
+      "Wernicke's area in the temporal lobe",
+      "Primary visual cortex in the occipital lobe",
+      "Hippocampus",
+      "Broca's area in the frontal lobe",
+      "Cerebellum"
+     ],
+     "a": 3,
+     "e": "Broca's area (usually in the left inferior frontal gyrus) supports speech production; damage causes expressive (nonfluent) aphasia with preserved comprehension. Wernicke's area damage causes fluent but meaningless speech with poor comprehension. The hippocampus supports forming new memories and the cerebellum coordinates movement.",
+     "l": 1
+    },
+    {
+     "q": "According to the Yerkes-Dodson law, performance on a difficult, unfamiliar task is best at which level of arousal?",
+     "o": [
+      "Very low arousal",
+      "Relatively low to moderate arousal",
+      "Very high arousal",
+      "Arousal has no effect on difficult tasks",
+      "The highest arousal the person can tolerate"
+     ],
+     "a": 1,
+     "e": "The Yerkes-Dodson law describes an inverted-U relationship between arousal and performance. The optimal level is moderate in general, and lower for complex or unfamiliar tasks, while simple tasks tolerate higher arousal. Very low arousal leads to inattention, and very high arousal causes anxiety and errors.",
+     "l": 3
+    },
+    {
+     "q": "A student believes she can master organic chemistry if she studies effectively, and therefore persists after a poor exam. Which concept describes this belief?",
+     "o": [
+      "Self-esteem",
+      "Self-efficacy",
+      "External locus of control",
+      "Learned helplessness",
+      "Self-handicapping"
+     ],
+     "a": 1,
+     "e": "Self-efficacy (Bandura) is a person's belief in their ability to succeed at a specific task, and it predicts persistence. Self-esteem is a global evaluation of one's worth. An internal, not external, locus of control would fit her view of effort. Learned helplessness is the opposite pattern of giving up after uncontrollable failure.",
+     "l": 2
+    },
+    {
+     "q": "A sociologist argues that standardized testing preserves the advantages of wealthy families, who can afford extensive test preparation. Which theoretical perspective is this?",
+     "o": [
+      "Functionalism",
+      "Symbolic interactionism",
+      "Social exchange theory",
+      "Conflict theory",
+      "Rational choice theory focused on individual utility"
+     ],
+     "a": 3,
+     "e": "Conflict theory, rooted in Marx and later Weber, views society as an arena of inequality where dominant groups maintain power and resources through institutions such as education. Functionalism emphasizes how institutions contribute to stability. Symbolic interactionism focuses on meanings created in everyday interactions. Exchange and rational choice theories analyze individual cost-benefit decisions.",
+     "l": 2
+    },
+    {
+     "q": "The daughter of a factory worker becomes a surgeon. This is an example of:",
+     "o": [
+      "intragenerational horizontal mobility",
+      "intergenerational upward mobility",
+      "intragenerational downward mobility",
+      "structural horizontal mobility",
+      "caste mobility"
+     ],
+     "a": 1,
+     "e": "Intergenerational mobility compares a person's social position with that of their parents; moving to a higher-status occupation is upward mobility. Intragenerational mobility refers to changes within one person's lifetime. Horizontal mobility is a change in occupation without a change in status. Caste systems, being closed, allow little mobility.",
+     "l": 2
+    },
+    {
+     "q": "According to the demographic transition model, a country with low birth rates, low death rates and a slowly growing or stable population is in which stage?",
+     "o": [
+      "Stage 4: low birth and death rates",
+      "Stage 1: high birth and death rates",
+      "Stage 2: death rates fall while birth rates stay high",
+      "Stage 3: birth rates begin to fall",
+      "Pre-industrial stage with rapid growth"
+     ],
+     "a": 0,
+     "e": "In the classic model, stage 1 has high birth and death rates and little growth; stage 2 sees falling death rates (better sanitation, medicine) and rapid growth; stage 3 sees falling birth rates; stage 4 has low birth and death rates with stable population. Some versions add a stage 5 with birth rates below replacement.",
+     "l": 3
+    },
+    {
+     "q": "Parents who regularly take their children to museums and concerts help them feel comfortable in elite educational settings. Bourdieu would describe this advantage as:",
+     "o": [
+      "economic capital",
+      "social capital",
+      "cultural capital",
+      "human capital accumulated through wages",
+      "symbolic interaction"
+     ],
+     "a": 2,
+     "e": "Bourdieu defined cultural capital as non-financial assets such as knowledge, tastes, skills and credentials that confer advantage, often transmitted within families. Social capital refers to resources available through social networks and relationships. Economic capital is money and property. Cultural capital helps explain how inequality reproduces itself through education.",
+     "l": 3
+    },
+    {
+     "q": "A study finds that coffee drinkers have higher rates of lung cancer than non-drinkers. Further analysis shows coffee drinkers in the sample smoke more. Smoking in this study is best described as a:",
+     "o": [
+      "dependent variable",
+      "mediating variable caused by lung cancer",
+      "control group",
+      "confounding variable",
+      "random sampling error"
+     ],
+     "a": 3,
+     "e": "A confounding variable is associated with both the exposure (coffee drinking) and the outcome (lung cancer) and can create a spurious association. Smoking fits this pattern. Researchers address confounders by randomization, matching, stratification or statistical adjustment. Observational studies like this cannot establish causation on their own.",
+     "l": 3
+    },
+    {
+     "q": "A manager believes that members of a certain ethnic group are poor leaders and refuses to promote them. The refusal to promote is best described as:",
+     "o": [
+      "a stereotype",
+      "prejudice",
+      "ethnocentrism",
+      "stereotype threat",
+      "discrimination"
+     ],
+     "a": 4,
+     "e": "A stereotype is a cognitive generalization about a group; prejudice is an affective attitude (often negative feelings) toward a group; discrimination is behavior that treats people unequally because of group membership. The manager's belief is a stereotype, but refusing to promote is an action, which makes it discrimination.",
+     "l": 1
+    },
+    {
+     "q": "The idea that the structure of a language shapes how its speakers perceive and think about the world is known as:",
+     "o": [
+      "the nativist theory of language",
+      "the learning (behaviorist) theory of language",
+      "the interactionist theory of language",
+      "the critical period hypothesis",
+      "linguistic relativity (Whorfian hypothesis)"
+     ],
+     "a": 4,
+     "e": "Linguistic relativity, associated with Sapir and Whorf, proposes that language influences thought and perception; the strong version (linguistic determinism) is not well supported. Nativist theory (Chomsky) posits an innate language acquisition device. Behaviorist theory (Skinner) emphasizes reinforcement, and interactionist theory stresses social interaction plus biology.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following is NOT one of the Big Five personality traits?",
+     "o": [
+      "Openness to experience",
+      "Conscientiousness",
+      "Dominance",
+      "Extraversion",
+      "Neuroticism"
+     ],
+     "a": 2,
+     "e": "The Big Five (five-factor model) includes openness to experience, conscientiousness, extraversion, agreeableness and neuroticism (often remembered as OCEAN). Dominance is a characteristic used in some other personality inventories but is not one of the five broad factors. Trait theories describe stable dispositions rather than developmental stages.",
+     "l": 1
+    },
+    {
+     "q": "A trait shows a concordance rate of 60% in monozygotic twins and 15% in dizygotic twins. What is the most reasonable conclusion?",
+     "o": [
+      "The trait is entirely environmental",
+      "The trait is caused by a single dominant gene",
+      "Shared family environment explains all the difference",
+      "Heritability is exactly 60%",
+      "The trait has a substantial genetic component, but environment also matters"
+     ],
+     "a": 4,
+     "e": "Monozygotic twins share essentially all their genes and dizygotic twins about half, so a much higher MZ concordance points to genetic influence. Because MZ concordance is well below 100%, nonshared environmental factors must also contribute. A single dominant gene would predict near-complete MZ concordance, and concordance rates are not the same as heritability estimates.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "umcat_cars",
+   "title": "Critical Analysis and Reasoning Skills (CARS)",
+   "minutes": 10,
+   "summary": [
+    [
+     "Section at a glance",
+     "CARS has 53 questions in 90 minutes, organized into passage sets from the humanities and the social sciences. No outside content knowledge is required: every answer must be supported by the passage. The AAMC describes three skill areas: foundations of comprehension, reasoning within the text, and reasoning beyond the text."
+    ],
+    [
+     "Foundations of comprehension",
+     "These questions ask for the main idea, the meaning of a word or phrase in context, a specific detail, or the author's tone. Answer them by returning to the relevant lines and paraphrasing them in your own words before reading the options."
+    ],
+    [
+     "Reasoning within the text",
+     "These questions ask how parts of the argument fit together: the function of an example, the assumption behind a claim, how strongly evidence supports a conclusion, and how the author evaluates competing views."
+    ],
+    [
+     "Reasoning beyond the text",
+     "These questions apply the passage's ideas to a new situation, or ask how new information would strengthen or weaken the author's claims. Identify the principle first, then match it to the new case."
+    ],
+    [
+     "Reading strategy",
+     "Read actively: track the author's thesis, the opposing views, and the turning points signaled by words such as but, yet, however and indeed. Note qualifiers like some, often and alone, which limit claims and decide many questions."
+    ],
+    [
+     "Tone and attitude",
+     "Authors in CARS often hold moderate positions. Extreme answer choices (contempt, total agreement) are usually wrong. Words such as qualified, skeptical, cautious and ambivalent often describe the author well."
+    ],
+    [
+     "Answer elimination",
+     "Wrong answers are typically too extreme, out of scope, opposite to the passage, true but irrelevant, or a distortion of a detail. The correct answer is usually a close paraphrase of the passage or a modest inference from it."
+    ],
+    [
+     "Timing",
+     "With about 10 minutes per passage set, spend roughly 3 to 4 minutes reading and the rest on questions. Do not get stuck on one question; mark it and return. Check the current AAMC guide for the official format."
+    ]
+   ],
+   "mustKnow": [
+    "CARS needs no outside knowledge; support every answer from the passage.",
+    "Three skill areas: comprehension, reasoning within the text, reasoning beyond the text.",
+    "Main idea answers must cover the whole passage, not just one paragraph.",
+    "Function questions ask why the author included a detail: find the claim it supports.",
+    "Strengthen/weaken: target the premise or link the conclusion depends on.",
+    "Application questions: extract the principle, then find the option that shares its features.",
+    "Contrast words (but, yet, however) mark the author's real position.",
+    "Qualifiers (some, often, alone, partly) often decide the correct answer.",
+    "Extreme, out-of-scope and reversed options are the most common distractors.",
+    "Moderate tone words are usually safer than extreme ones."
+   ],
+   "haps": [
+    {
+     "f": "Five typical wrong-answer traps in CARS",
+     "b": "Too extreme, out of scope, opposite, true but irrelevant, distorted detail.",
+     "hot": true
+    },
+    {
+     "f": "How to answer a 'function' question",
+     "b": "Find the sentence before and after the detail; name the claim the detail supports.",
+     "hot": true
+    },
+    {
+     "f": "What weakens an argument most?",
+     "b": "Evidence that attacks its key premise or shows the predicted effect did not occur."
+    },
+    {
+     "f": "Reasoning beyond the text",
+     "b": "Apply the passage's principle to a new case, or judge the effect of new information."
+    },
+    {
+     "f": "Signals of the author's own view",
+     "b": "I argue, I wish to, yet, but, in fact, rather; concessions followed by a turn."
+    },
+    {
+     "f": "Tone vocabulary",
+     "b": "Qualified, skeptical, cautious, ambivalent, appreciative, critical; avoid extremes."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Passage (humanities):\n\nEvery generation of restorers has believed that it, at last, was revealing the painting as the artist intended. The nineteenth century varnished canvases into a uniform golden glow; the twentieth stripped that varnish away and declared the bright result authentic. Yet both confidences rest on the same fiction: that an original state exists, intact, beneath the accumulations of time. Pigments themselves change. Certain blues darken, certain reds fade, and the binding oils yellow no matter how carefully a surface is cleaned. To remove later layers is therefore not to recover the past but to manufacture a new present that resembles our idea of the past. I do not argue that restorers should do nothing; a flaking surface must be stabilized. I argue only that every intervention is an interpretation, and that its authors should label it as such rather than presenting it as a window onto the studio.\n\nQuestion: The central thesis of the passage is that:",
+     "o": [
+      "restorers should stop cleaning old paintings entirely",
+      "modern restoration finally reveals paintings as artists intended",
+      "every restoration is an interpretation and should be presented as one",
+      "nineteenth-century varnishing was more faithful than twentieth-century cleaning",
+      "pigment chemistry makes all restoration impossible"
+     ],
+     "a": 2,
+     "e": "The final sentences state the claim directly: every intervention is an interpretation, and its authors should label it as such. The author explicitly rejects doing nothing (stabilizing flaking surfaces is necessary), does not rank one century above another (both rest on the same fiction), and never says restoration is impossible, only that it cannot recover an intact original.",
+     "l": 1
+    },
+    {
+     "q": "Passage (humanities):\n\nEvery generation of restorers has believed that it, at last, was revealing the painting as the artist intended. The nineteenth century varnished canvases into a uniform golden glow; the twentieth stripped that varnish away and declared the bright result authentic. Yet both confidences rest on the same fiction: that an original state exists, intact, beneath the accumulations of time. Pigments themselves change. Certain blues darken, certain reds fade, and the binding oils yellow no matter how carefully a surface is cleaned. To remove later layers is therefore not to recover the past but to manufacture a new present that resembles our idea of the past. I do not argue that restorers should do nothing; a flaking surface must be stabilized. I argue only that every intervention is an interpretation, and that its authors should label it as such rather than presenting it as a window onto the studio.\n\nQuestion: The author mentions that certain blues darken and certain reds fade primarily in order to:",
+     "o": [
+      "demonstrate that cheap pigments were used in the past",
+      "support the claim that no intact original state lies beneath later layers",
+      "criticize twentieth-century restorers for using harsh solvents",
+      "explain why varnish was applied in the nineteenth century",
+      "suggest that modern viewers cannot perceive color accurately"
+     ],
+     "a": 1,
+     "e": "The color changes come right after the author calls the idea of an intact original a fiction. Because the pigments themselves have changed, removing later layers cannot reveal what the artist saw. Nothing in the passage concerns pigment quality, solvents or viewers' perception, and the reason for nineteenth-century varnishing is not discussed. This is a function question: ask what claim the detail supports.",
+     "l": 2
+    },
+    {
+     "q": "Passage (humanities):\n\nEvery generation of restorers has believed that it, at last, was revealing the painting as the artist intended. The nineteenth century varnished canvases into a uniform golden glow; the twentieth stripped that varnish away and declared the bright result authentic. Yet both confidences rest on the same fiction: that an original state exists, intact, beneath the accumulations of time. Pigments themselves change. Certain blues darken, certain reds fade, and the binding oils yellow no matter how carefully a surface is cleaned. To remove later layers is therefore not to recover the past but to manufacture a new present that resembles our idea of the past. I do not argue that restorers should do nothing; a flaking surface must be stabilized. I argue only that every intervention is an interpretation, and that its authors should label it as such rather than presenting it as a window onto the studio.\n\nQuestion: Which situation would the author most likely consider consistent with the argument of the passage?",
+     "o": [
+      "A museum cleans a painting and advertises it as 'exactly as the artist saw it'",
+      "A museum refuses to repair a canvas that is actively flaking",
+      "A museum repaints faded areas without telling visitors",
+      "A museum adds a new golden varnish to unify the surface",
+      "A museum stabilizes a painting and labels the cleaning as a modern reading of the work"
+     ],
+     "a": 4,
+     "e": "The author approves of necessary stabilization and asks that interventions be labeled as interpretations. A museum that both stabilizes and openly calls its cleaning a modern reading does exactly this. Advertising authenticity or hiding repainting presents an interpretation as a window onto the studio, which the author criticizes; refusing to treat flaking contradicts the author's concession.",
+     "l": 2
+    },
+    {
+     "q": "Passage (humanities):\n\nEvery generation of restorers has believed that it, at last, was revealing the painting as the artist intended. The nineteenth century varnished canvases into a uniform golden glow; the twentieth stripped that varnish away and declared the bright result authentic. Yet both confidences rest on the same fiction: that an original state exists, intact, beneath the accumulations of time. Pigments themselves change. Certain blues darken, certain reds fade, and the binding oils yellow no matter how carefully a surface is cleaned. To remove later layers is therefore not to recover the past but to manufacture a new present that resembles our idea of the past. I do not argue that restorers should do nothing; a flaking surface must be stabilized. I argue only that every intervention is an interpretation, and that its authors should label it as such rather than presenting it as a window onto the studio.\n\nQuestion: Which finding, if true, would most WEAKEN the author's argument?",
+     "o": [
+      "Chemical analysis can reconstruct with certainty the original color of every pigment in a painting",
+      "Restorers in different decades disagree about how bright a painting should look",
+      "Some varnishes yellow within a few decades",
+      "Museum visitors prefer brightly cleaned paintings",
+      "Stabilization treatments sometimes require removing small amounts of paint"
+     ],
+     "a": 0,
+     "e": "The argument rests on the claim that an original state cannot be recovered because pigments change unpredictably. If analysis could reconstruct every original color with certainty, restoration could in principle recover the artist's intended appearance, undermining the premise. Disagreement among restorers and yellowing varnish actually support the author; visitor preference is irrelevant to the claim about authenticity.",
+     "l": 3
+    },
+    {
+     "q": "Passage (social sciences):\n\nEconomists who study public libraries usually measure them by circulation: how many books leave the building and how often. By this standard many urban branches appear to be in decline. But circulation captures only one function, and perhaps not the most important one. A library is among the last indoor places where a person may remain for hours without being expected to buy anything. For the job seeker without a home computer, the parent seeking a warm room for a toddler in winter, or the retiree whose social world has narrowed, the branch offers something no budget line records: unconditional permission to be present. When a city closes a branch because loans have fallen, it may be cutting the service that counts least while discarding the service that counts most. The difficulty is that permission to be present leaves no receipt.\n\nQuestion: The author's main purpose in the passage is to:",
+     "o": [
+      "argue that circulation data are falsified by libraries",
+      "show that libraries should charge for their services",
+      "demonstrate that libraries are no longer needed in cities",
+      "contend that circulation figures miss an important function of libraries",
+      "compare urban and rural library budgets"
+     ],
+     "a": 3,
+     "e": "The author concedes that branches look like they are in decline by the circulation measure and then argues that circulation captures only one function, while the more important one (a free place to be present) is invisible in budgets. Nothing suggests data are falsified, libraries should charge, or cities do not need them; budgets are not compared across regions.",
+     "l": 1
+    },
+    {
+     "q": "Passage (social sciences):\n\nEconomists who study public libraries usually measure them by circulation: how many books leave the building and how often. By this standard many urban branches appear to be in decline. But circulation captures only one function, and perhaps not the most important one. A library is among the last indoor places where a person may remain for hours without being expected to buy anything. For the job seeker without a home computer, the parent seeking a warm room for a toddler in winter, or the retiree whose social world has narrowed, the branch offers something no budget line records: unconditional permission to be present. When a city closes a branch because loans have fallen, it may be cutting the service that counts least while discarding the service that counts most. The difficulty is that permission to be present leaves no receipt.\n\nQuestion: In the final sentence, the phrase 'permission to be present leaves no receipt' most nearly suggests that:",
+     "o": [
+      "the value of simply being allowed to stay is hard to document or measure",
+      "libraries fail to keep adequate financial records",
+      "patrons are dishonest about why they visit",
+      "libraries should issue receipts to visitors",
+      "circulation data are the only reliable measure"
+     ],
+     "a": 0,
+     "e": "A receipt is a record of a transaction. The author's point is that the most important service, the freedom to stay without buying anything, produces no record, so it is invisible to measurement-based decisions. The phrase is figurative, not a literal complaint about bookkeeping or a proposal to issue receipts, and the author explicitly doubts that circulation is the best measure.",
+     "l": 2
+    },
+    {
+     "q": "Passage (social sciences):\n\nEconomists who study public libraries usually measure them by circulation: how many books leave the building and how often. By this standard many urban branches appear to be in decline. But circulation captures only one function, and perhaps not the most important one. A library is among the last indoor places where a person may remain for hours without being expected to buy anything. For the job seeker without a home computer, the parent seeking a warm room for a toddler in winter, or the retiree whose social world has narrowed, the branch offers something no budget line records: unconditional permission to be present. When a city closes a branch because loans have fallen, it may be cutting the service that counts least while discarding the service that counts most. The difficulty is that permission to be present leaves no receipt.\n\nQuestion: Based on the passage, the author would most likely support which policy?",
+     "o": [
+      "Closing every branch whose loans fall below the city average",
+      "Replacing branch libraries with online e-book services",
+      "Charging admission fees to fund new book purchases",
+      "Shortening winter opening hours to reduce heating costs",
+      "Counting visitors and time spent on site when evaluating branches"
+     ],
+     "a": 4,
+     "e": "The author worries that cities judge libraries only by loans and so overlook the value of people being present. Measuring visits and time spent would capture that neglected function. Closing low-circulation branches is the outcome the author warns against. Online services and admission fees undermine the free, physical refuge described, and shorter winter hours would hurt the parent seeking a warm room.",
+     "l": 3
+    },
+    {
+     "q": "Passage (social sciences):\n\nEconomists who study public libraries usually measure them by circulation: how many books leave the building and how often. By this standard many urban branches appear to be in decline. But circulation captures only one function, and perhaps not the most important one. A library is among the last indoor places where a person may remain for hours without being expected to buy anything. For the job seeker without a home computer, the parent seeking a warm room for a toddler in winter, or the retiree whose social world has narrowed, the branch offers something no budget line records: unconditional permission to be present. When a city closes a branch because loans have fallen, it may be cutting the service that counts least while discarding the service that counts most. The difficulty is that permission to be present leaves no receipt.\n\nQuestion: The examples of the job seeker, the parent and the retiree serve mainly to:",
+     "o": [
+      "prove that these groups borrow more books than others",
+      "show that libraries mainly serve the elderly",
+      "suggest that libraries should restrict access to these groups",
+      "illustrate kinds of people who benefit from the library's non-lending role",
+      "explain why circulation has declined"
+     ],
+     "a": 3,
+     "e": "Each example names someone who uses the branch for something other than borrowing: computer access, warmth, company. They illustrate the 'unconditional permission to be present' that the author values. The passage says nothing about these groups borrowing more books or being the main users, and it does not explain the decline in loans.",
+     "l": 1
+    },
+    {
+     "q": "Passage (humanities):\n\nWe tend to treat forgetting as a failure, a leak in an otherwise sound vessel. Moral philosophers have mostly agreed, praising the duty to remember wrongs so that they are not repeated. Yet a community that remembered everything with equal vividness might be unable to live together at all. Old quarrels would remain as raw as the day they began, and every reconciliation would be provisional. Some ancient cities, after civil conflicts, formally prohibited citizens from reviving certain grievances in court; they understood that peace sometimes requires a deliberate dimming of memory. This is not to say that victims should be told to forget. The distinction I wish to draw is between erasure, which denies that a wrong occurred, and release, which acknowledges the wrong but declines to let it govern the future. The first is a lie; the second may be a kind of wisdom.\n\nQuestion: Which statement best captures the distinction the author draws between 'erasure' and 'release'?",
+     "o": [
+      "Erasure is legal; release is moral",
+      "Erasure applies to victims; release applies to wrongdoers",
+      "Erasure is a modern practice; release is an ancient practice",
+      "Erasure is forgetting gradually; release is forgetting suddenly",
+      "Erasure denies that the wrong happened; release admits it but limits its power over the future"
+     ],
+     "a": 4,
+     "e": "The author defines erasure as denying that a wrong occurred and release as acknowledging the wrong while declining to let it govern the future. The other options introduce contrasts (legal versus moral, victims versus wrongdoers, ancient versus modern, gradual versus sudden) that do not appear in the passage. Definition questions in CARS reward precise paraphrase of the author's own wording.",
+     "l": 1
+    },
+    {
+     "q": "Passage (humanities):\n\nWe tend to treat forgetting as a failure, a leak in an otherwise sound vessel. Moral philosophers have mostly agreed, praising the duty to remember wrongs so that they are not repeated. Yet a community that remembered everything with equal vividness might be unable to live together at all. Old quarrels would remain as raw as the day they began, and every reconciliation would be provisional. Some ancient cities, after civil conflicts, formally prohibited citizens from reviving certain grievances in court; they understood that peace sometimes requires a deliberate dimming of memory. This is not to say that victims should be told to forget. The distinction I wish to draw is between erasure, which denies that a wrong occurred, and release, which acknowledges the wrong but declines to let it govern the future. The first is a lie; the second may be a kind of wisdom.\n\nQuestion: The reference to ancient cities that limited the revival of grievances in court is used to:",
+     "o": [
+      "show that ancient legal systems were more just than modern ones",
+      "provide a historical example of communities deliberately dimming memory to preserve peace",
+      "prove that victims in ancient cities were forced to forget wrongs",
+      "argue that courts should never hear old cases",
+      "suggest that civil conflicts were rare in antiquity"
+     ],
+     "a": 1,
+     "e": "The example comes right after the claim that remembering everything could make living together impossible, and the author explains that these cities understood peace may require a deliberate dimming of memory. It supports the author's point with history. The author does not compare justice across eras, claims no victims were forced, and does not demand that courts refuse all old cases.",
+     "l": 2
+    },
+    {
+     "q": "Passage (humanities):\n\nWe tend to treat forgetting as a failure, a leak in an otherwise sound vessel. Moral philosophers have mostly agreed, praising the duty to remember wrongs so that they are not repeated. Yet a community that remembered everything with equal vividness might be unable to live together at all. Old quarrels would remain as raw as the day they began, and every reconciliation would be provisional. Some ancient cities, after civil conflicts, formally prohibited citizens from reviving certain grievances in court; they understood that peace sometimes requires a deliberate dimming of memory. This is not to say that victims should be told to forget. The distinction I wish to draw is between erasure, which denies that a wrong occurred, and release, which acknowledges the wrong but declines to let it govern the future. The first is a lie; the second may be a kind of wisdom.\n\nQuestion: The author's attitude toward the traditional view that forgetting is a failure can best be described as:",
+     "o": [
+      "complete agreement",
+      "indifference",
+      "qualified disagreement",
+      "enthusiastic praise",
+      "outright contempt"
+     ],
+     "a": 2,
+     "e": "The author challenges the view that forgetting is merely a failure and argues that some forms of it (release) may be wise, but also insists that victims should not be told to forget and that erasure is a lie. That mix of challenge and limitation is qualified disagreement. There is no sign of contempt, indifference or praise for the traditional view.",
+     "l": 2
+    },
+    {
+     "q": "Passage (humanities):\n\nWe tend to treat forgetting as a failure, a leak in an otherwise sound vessel. Moral philosophers have mostly agreed, praising the duty to remember wrongs so that they are not repeated. Yet a community that remembered everything with equal vividness might be unable to live together at all. Old quarrels would remain as raw as the day they began, and every reconciliation would be provisional. Some ancient cities, after civil conflicts, formally prohibited citizens from reviving certain grievances in court; they understood that peace sometimes requires a deliberate dimming of memory. This is not to say that victims should be told to forget. The distinction I wish to draw is between erasure, which denies that a wrong occurred, and release, which acknowledges the wrong but declines to let it govern the future. The first is a lie; the second may be a kind of wisdom.\n\nQuestion: Which of the following assumptions underlies the author's claim that a community remembering everything vividly 'might be unable to live together at all'?",
+     "o": [
+      "Memories never fade naturally",
+      "Vivid memories of past wrongs keep conflicts emotionally active",
+      "Communities have no legal institutions",
+      "Most wrongs are imagined rather than real",
+      "Forgetting always benefits the wrongdoer"
+     ],
+     "a": 1,
+     "e": "The author reasons that old quarrels would remain as raw as on the first day, making reconciliation provisional. This depends on the unstated premise that vivid memory keeps conflict emotionally alive. The argument does not assume memories never fade (it is a hypothetical), deny legal institutions, claim wrongs are imagined, or assert that forgetting always helps wrongdoers.",
+     "l": 3
+    },
+    {
+     "q": "Passage (humanities):\n\nConcert audiences today expect a performer to play exactly the notes on the page, and they regard departures as errors. This expectation would have puzzled many eighteenth-century listeners. Soloists of that era routinely added ornaments to repeated passages and invented cadenzas on the spot; a performer who merely reproduced the written line might have been thought unimaginative. The score, in other words, functioned less like a script than like a sketch to be completed. Why the change? One explanation points to the growing prestige of the composer as a solitary genius whose every mark was sacred. Another points to recording technology, which fixed particular performances and made deviations audible as deviations. Both explanations have merit, but neither alone accounts for how quickly improvisation vanished from conservatory training, where it had once been considered a basic skill.\n\nQuestion: According to the passage, an eighteenth-century listener would most likely have regarded a soloist who played only the written notes as:",
+     "o": [
+      "lacking in imagination",
+      "admirably faithful to the composer",
+      "technically incompetent",
+      "disrespectful to the audience",
+      "unusually modern"
+     ],
+     "a": 0,
+     "e": "The passage states that a performer who merely reproduced the written line might have been thought unimaginative. Faithfulness to the composer is the modern expectation the author contrasts with the earlier view. Nothing suggests such a performer would seem incompetent, disrespectful or modern. Detail questions are answered from the specific sentence, not from general impressions.",
+     "l": 1
+    },
+    {
+     "q": "Passage (humanities):\n\nConcert audiences today expect a performer to play exactly the notes on the page, and they regard departures as errors. This expectation would have puzzled many eighteenth-century listeners. Soloists of that era routinely added ornaments to repeated passages and invented cadenzas on the spot; a performer who merely reproduced the written line might have been thought unimaginative. The score, in other words, functioned less like a script than like a sketch to be completed. Why the change? One explanation points to the growing prestige of the composer as a solitary genius whose every mark was sacred. Another points to recording technology, which fixed particular performances and made deviations audible as deviations. Both explanations have merit, but neither alone accounts for how quickly improvisation vanished from conservatory training, where it had once been considered a basic skill.\n\nQuestion: The comparison of a score to 'a sketch to be completed' rather than 'a script' implies that eighteenth-century performers:",
+     "o": [
+      "ignored the composer's notes entirely",
+      "were expected to contribute creatively to the final performance",
+      "were less skilled than modern performers",
+      "performed only their own compositions",
+      "used scores mainly for teaching students"
+     ],
+     "a": 1,
+     "e": "A sketch is an outline that someone else fills in, so performers were expected to add ornaments and cadenzas, completing the work creatively. They did not ignore the notes, since the sketch still guides the result. The passage makes no claim about skill levels, about performing only their own works, or about scores being teaching tools.",
+     "l": 2
+    },
+    {
+     "q": "Passage (humanities):\n\nConcert audiences today expect a performer to play exactly the notes on the page, and they regard departures as errors. This expectation would have puzzled many eighteenth-century listeners. Soloists of that era routinely added ornaments to repeated passages and invented cadenzas on the spot; a performer who merely reproduced the written line might have been thought unimaginative. The score, in other words, functioned less like a script than like a sketch to be completed. Why the change? One explanation points to the growing prestige of the composer as a solitary genius whose every mark was sacred. Another points to recording technology, which fixed particular performances and made deviations audible as deviations. Both explanations have merit, but neither alone accounts for how quickly improvisation vanished from conservatory training, where it had once been considered a basic skill.\n\nQuestion: The author's evaluation of the two explanations for the disappearance of improvisation is that:",
+     "o": [
+      "the composer-as-genius explanation is correct and the recording explanation is wrong",
+      "the recording explanation is correct and the composer explanation is wrong",
+      "both are plausible but insufficient to explain the speed of the change in training",
+      "both are irrelevant because improvisation never disappeared",
+      "neither has any merit"
+     ],
+     "a": 2,
+     "e": "The author says both explanations have merit, but neither alone accounts for how quickly improvisation vanished from conservatory training. That is a judgment of partial adequacy. The author does not choose one over the other, does not deny that improvisation disappeared, and does not reject both outright. Look for qualifiers like 'neither alone' to answer tone and evaluation questions.",
+     "l": 2
+    },
+    {
+     "q": "Passage (humanities):\n\nConcert audiences today expect a performer to play exactly the notes on the page, and they regard departures as errors. This expectation would have puzzled many eighteenth-century listeners. Soloists of that era routinely added ornaments to repeated passages and invented cadenzas on the spot; a performer who merely reproduced the written line might have been thought unimaginative. The score, in other words, functioned less like a script than like a sketch to be completed. Why the change? One explanation points to the growing prestige of the composer as a solitary genius whose every mark was sacred. Another points to recording technology, which fixed particular performances and made deviations audible as deviations. Both explanations have merit, but neither alone accounts for how quickly improvisation vanished from conservatory training, where it had once been considered a basic skill.\n\nQuestion: Which new finding would best help explain the puzzle the author raises in the final sentence?",
+     "o": [
+      "Recordings became widespread several decades after improvisation was dropped from training",
+      "Eighteenth-century audiences sometimes disliked long cadenzas",
+      "Some modern jazz musicians improvise extensively",
+      "Composers in the eighteenth century also performed their own works",
+      "Conservatories adopted standardized examinations that graded students only on accurate reproduction of the score"
+     ],
+     "a": 4,
+     "e": "The puzzle is why improvisation left conservatory training so quickly. If exams graded only accurate reproduction of the score, students and teachers would have a direct incentive to drop improvisation, which explains the speed. The timing of recordings would deepen rather than solve the puzzle. Audience tastes, jazz practice and composer-performers do not address conservatory training.",
+     "l": 3
+    },
+    {
+     "q": "Passage (social sciences):\n\nIn the coastal village described in this ethnography, a fisher who lands an unusually large catch does not sell the surplus. Instead, he distributes it to neighbors, who accept without payment and without any formal promise to repay. An outside observer might call this generosity, but villagers reject the word. To them, the gift creates an obligation that will be honored later, perhaps years later, perhaps in labor rather than fish. Refusing a gift is a serious insult, because it signals unwillingness to enter the web of mutual debt. Indeed, a household that never receives gifts is understood to be isolated, not self-sufficient. The anthropologist concludes that the exchange of fish is less an economic transaction than a way of continuously renewing social ties, and that measuring it in market prices would miss its purpose entirely.\n\nQuestion: Why do the villagers reject the word 'generosity' to describe the distribution of fish?",
+     "o": [
+      "Because the fish are of poor quality",
+      "Because the gift creates an expectation of future return within a network of obligations",
+      "Because the fishers are legally required to share",
+      "Because outsiders pay for the fish later",
+      "Because they consider sharing a form of tax"
+     ],
+     "a": 1,
+     "e": "The passage explains that, to the villagers, the gift creates an obligation honored later, perhaps in labor. Generosity implies giving with no expectation of return, which misdescribes the practice. Nothing indicates poor-quality fish, a legal requirement, outsider payment or a tax. Answer 'why' questions by locating the sentence that follows the claim.",
+     "l": 1
+    },
+    {
+     "q": "Passage (social sciences):\n\nIn the coastal village described in this ethnography, a fisher who lands an unusually large catch does not sell the surplus. Instead, he distributes it to neighbors, who accept without payment and without any formal promise to repay. An outside observer might call this generosity, but villagers reject the word. To them, the gift creates an obligation that will be honored later, perhaps years later, perhaps in labor rather than fish. Refusing a gift is a serious insult, because it signals unwillingness to enter the web of mutual debt. Indeed, a household that never receives gifts is understood to be isolated, not self-sufficient. The anthropologist concludes that the exchange of fish is less an economic transaction than a way of continuously renewing social ties, and that measuring it in market prices would miss its purpose entirely.\n\nQuestion: According to the passage, a household that never receives gifts would be viewed by villagers as:",
+     "o": [
+      "admirably independent",
+      "socially isolated",
+      "wealthy",
+      "dishonest",
+      "newly arrived"
+     ],
+     "a": 1,
+     "e": "The passage states that such a household is understood to be isolated, not self-sufficient. The wording explicitly rejects the interpretation of independence. Wealth, dishonesty and recent arrival are not mentioned. This contrast ('isolated, not self-sufficient') shows that in this village, receiving is as important as giving for social belonging.",
+     "l": 1
+    },
+    {
+     "q": "Passage (social sciences):\n\nIn the coastal village described in this ethnography, a fisher who lands an unusually large catch does not sell the surplus. Instead, he distributes it to neighbors, who accept without payment and without any formal promise to repay. An outside observer might call this generosity, but villagers reject the word. To them, the gift creates an obligation that will be honored later, perhaps years later, perhaps in labor rather than fish. Refusing a gift is a serious insult, because it signals unwillingness to enter the web of mutual debt. Indeed, a household that never receives gifts is understood to be isolated, not self-sufficient. The anthropologist concludes that the exchange of fish is less an economic transaction than a way of continuously renewing social ties, and that measuring it in market prices would miss its purpose entirely.\n\nQuestion: Which practice in another society would be most analogous to the gift exchange described in the passage?",
+     "o": [
+      "A supermarket offering discounts to loyal customers",
+      "A bank lending money at a fixed interest rate",
+      "Neighbors who help each other harvest crops, each expecting help in their own turn without written agreements",
+      "A charity distributing food to strangers anonymously",
+      "A government collecting taxes to fund public roads"
+     ],
+     "a": 2,
+     "e": "The village practice involves informal, reciprocal obligations among people with ongoing relationships, with repayment possibly in a different form and at an unspecified time. Mutual harvest help fits these features. Discounts and bank loans are market transactions with explicit terms; anonymous charity creates no relationship; taxation is compulsory and impersonal.",
+     "l": 3
+    },
+    {
+     "q": "Passage (social sciences):\n\nIn the coastal village described in this ethnography, a fisher who lands an unusually large catch does not sell the surplus. Instead, he distributes it to neighbors, who accept without payment and without any formal promise to repay. An outside observer might call this generosity, but villagers reject the word. To them, the gift creates an obligation that will be honored later, perhaps years later, perhaps in labor rather than fish. Refusing a gift is a serious insult, because it signals unwillingness to enter the web of mutual debt. Indeed, a household that never receives gifts is understood to be isolated, not self-sufficient. The anthropologist concludes that the exchange of fish is less an economic transaction than a way of continuously renewing social ties, and that measuring it in market prices would miss its purpose entirely.\n\nQuestion: The anthropologist's conclusion assumes that:",
+     "o": [
+      "market prices are always unfair",
+      "fishers have no access to markets",
+      "villagers do not understand economics",
+      "fish cannot be sold in the region",
+      "the main function of a practice can differ from its apparent economic content"
+     ],
+     "a": 4,
+     "e": "The conclusion holds that exchanging fish is less an economic transaction than a way of renewing ties and that market prices would miss its purpose. This assumes a practice's real function can differ from its surface economic form. The passage does not claim prices are unfair, that markets are unavailable or that villagers misunderstand economics.",
+     "l": 3
+    },
+    {
+     "q": "Passage (humanities):\n\nFew architectural styles have been as widely disliked as brutalism, with its massive forms of raw concrete. Critics in the late twentieth century called such buildings cold, oppressive and inhuman, and many were demolished. Yet the style has lately found a new audience among younger viewers, who photograph its stark geometry with evident admiration. It would be easy to dismiss this revival as fashion, the same nostalgia that rescues any discarded object once it becomes rare. But the original architects were not indifferent to people. Many brutalist housing estates and libraries were built as public projects meant to give ordinary citizens generous, durable spaces. Their failures were often failures of maintenance and funding rather than of design. The concrete stained because no one cleaned it; the walkways felt dangerous because the lighting was never repaired.\n\nQuestion: The author's main point about brutalist buildings is that:",
+     "o": [
+      "they were designed without concern for the people who would use them",
+      "their poor reputation stems partly from neglect rather than from the design itself",
+      "they should all be demolished",
+      "young people admire them only out of nostalgia",
+      "concrete is an unsuitable building material"
+     ],
+     "a": 1,
+     "e": "The passage concludes that their failures were often failures of maintenance and funding rather than design, giving the examples of uncleaned concrete and unrepaired lighting. The author explicitly says the architects were not indifferent to people and resists dismissing the revival as mere nostalgia. Nothing advocates demolition or condemns concrete.",
+     "l": 1
+    },
+    {
+     "q": "Passage (humanities):\n\nFew architectural styles have been as widely disliked as brutalism, with its massive forms of raw concrete. Critics in the late twentieth century called such buildings cold, oppressive and inhuman, and many were demolished. Yet the style has lately found a new audience among younger viewers, who photograph its stark geometry with evident admiration. It would be easy to dismiss this revival as fashion, the same nostalgia that rescues any discarded object once it becomes rare. But the original architects were not indifferent to people. Many brutalist housing estates and libraries were built as public projects meant to give ordinary citizens generous, durable spaces. Their failures were often failures of maintenance and funding rather than of design. The concrete stained because no one cleaned it; the walkways felt dangerous because the lighting was never repaired.\n\nQuestion: The author's attitude toward the view that the brutalist revival is mere fashion is best described as:",
+     "o": [
+      "skeptical",
+      "full endorsement",
+      "neutral and uninterested",
+      "hostile toward young viewers",
+      "confused"
+     ],
+     "a": 0,
+     "e": "The author writes that it would be easy to dismiss the revival as fashion but then offers reasons to take the style more seriously. That signals skepticism toward the dismissive view. The author is not hostile to young viewers, whose admiration is reported respectfully, and the tone is engaged, not neutral or confused.",
+     "l": 2
+    },
+    {
+     "q": "Passage (humanities):\n\nFew architectural styles have been as widely disliked as brutalism, with its massive forms of raw concrete. Critics in the late twentieth century called such buildings cold, oppressive and inhuman, and many were demolished. Yet the style has lately found a new audience among younger viewers, who photograph its stark geometry with evident admiration. It would be easy to dismiss this revival as fashion, the same nostalgia that rescues any discarded object once it becomes rare. But the original architects were not indifferent to people. Many brutalist housing estates and libraries were built as public projects meant to give ordinary citizens generous, durable spaces. Their failures were often failures of maintenance and funding rather than of design. The concrete stained because no one cleaned it; the walkways felt dangerous because the lighting was never repaired.\n\nQuestion: Which piece of evidence would most STRENGTHEN the author's claim about the causes of brutalism's failures?",
+     "o": [
+      "Surveys showing that residents disliked brutalist estates from the first day",
+      "Photographs of brutalist buildings on social media",
+      "A study showing that concrete is cheaper than brick",
+      "Records showing that well-funded, well-maintained brutalist buildings remained popular with residents",
+      "Reports that some brutalist buildings were demolished for new roads"
+     ],
+     "a": 3,
+     "e": "The author claims failures came from poor maintenance and funding, not design. If well-maintained examples stayed popular, that would isolate maintenance as the key variable. Immediate dislike from residents would weaken the claim by pointing to design. Social media popularity, material cost and demolitions for roads do not bear on why the buildings failed.",
+     "l": 3
+    },
+    {
+     "q": "Passage (humanities):\n\nFew architectural styles have been as widely disliked as brutalism, with its massive forms of raw concrete. Critics in the late twentieth century called such buildings cold, oppressive and inhuman, and many were demolished. Yet the style has lately found a new audience among younger viewers, who photograph its stark geometry with evident admiration. It would be easy to dismiss this revival as fashion, the same nostalgia that rescues any discarded object once it becomes rare. But the original architects were not indifferent to people. Many brutalist housing estates and libraries were built as public projects meant to give ordinary citizens generous, durable spaces. Their failures were often failures of maintenance and funding rather than of design. The concrete stained because no one cleaned it; the walkways felt dangerous because the lighting was never repaired.\n\nQuestion: The reference to housing estates and libraries built as public projects primarily serves to:",
+     "o": [
+      "show that brutalism was a style of private luxury homes",
+      "explain why concrete stains easily",
+      "support the claim that the original architects cared about ordinary citizens",
+      "prove that public projects are always poorly maintained",
+      "describe the photographs taken by younger viewers"
+     ],
+     "a": 2,
+     "e": "Immediately before the examples, the author asserts that the architects were not indifferent to people. Housing estates and libraries meant to give ordinary citizens generous, durable spaces illustrate that concern. The passage does not describe luxury homes, explain staining chemistry, or claim public projects are always neglected.",
+     "l": 2
+    },
+    {
+     "q": "Passage (social sciences):\n\nLinguists once predicted that radio and television would erase regional dialects, as millions of listeners absorbed a single broadcast standard. The prediction has proved only partly correct. Some distinctive local words have indeed disappeared, and younger speakers in many regions sound more alike than their grandparents did. But pronunciation has been surprisingly resistant. Research suggests that people acquire their accents mainly from peers they interact with face to face, not from voices they hear passively. A teenager may watch hours of programming from a distant capital and still speak exactly like her classmates. Where dialect leveling occurs, it is usually driven by migration and mixing of populations in growing cities, where speakers adjust toward one another in daily conversation. The broadcast voice, it seems, is heard but not imitated.\n\nQuestion: According to the passage, which aspect of dialect has proved most resistant to the influence of broadcasting?",
+     "o": [
+      "Pronunciation",
+      "Vocabulary",
+      "Spelling",
+      "Grammar of written texts",
+      "Use of formal titles"
+     ],
+     "a": 0,
+     "e": "The author states that some local words have disappeared but pronunciation has been surprisingly resistant. Spelling, written grammar and titles are not discussed. The detail is the hinge of the passage, which then explains why accents persist: people acquire them from face-to-face peers rather than broadcast voices.",
+     "l": 1
+    },
+    {
+     "q": "Passage (social sciences):\n\nLinguists once predicted that radio and television would erase regional dialects, as millions of listeners absorbed a single broadcast standard. The prediction has proved only partly correct. Some distinctive local words have indeed disappeared, and younger speakers in many regions sound more alike than their grandparents did. But pronunciation has been surprisingly resistant. Research suggests that people acquire their accents mainly from peers they interact with face to face, not from voices they hear passively. A teenager may watch hours of programming from a distant capital and still speak exactly like her classmates. Where dialect leveling occurs, it is usually driven by migration and mixing of populations in growing cities, where speakers adjust toward one another in daily conversation. The broadcast voice, it seems, is heard but not imitated.\n\nQuestion: The example of the teenager who watches programming from a distant capital but speaks like her classmates is used to:",
+     "o": [
+      "illustrate that accents are learned mainly from peers in face-to-face interaction",
+      "prove that television has no effect on language",
+      "show that teenagers watch too much television",
+      "suggest that the capital's accent is unattractive",
+      "argue that schools teach pronunciation formally"
+     ],
+     "a": 0,
+     "e": "The example follows the claim that accents come mainly from peers people interact with, not voices heard passively. It concretely illustrates that claim. The author does not say television has no effect at all (some vocabulary has disappeared), comment on viewing habits, judge the capital's accent, or mention formal pronunciation teaching.",
+     "l": 2
+    },
+    {
+     "q": "Passage (social sciences):\n\nLinguists once predicted that radio and television would erase regional dialects, as millions of listeners absorbed a single broadcast standard. The prediction has proved only partly correct. Some distinctive local words have indeed disappeared, and younger speakers in many regions sound more alike than their grandparents did. But pronunciation has been surprisingly resistant. Research suggests that people acquire their accents mainly from peers they interact with face to face, not from voices they hear passively. A teenager may watch hours of programming from a distant capital and still speak exactly like her classmates. Where dialect leveling occurs, it is usually driven by migration and mixing of populations in growing cities, where speakers adjust toward one another in daily conversation. The broadcast voice, it seems, is heard but not imitated.\n\nQuestion: Based on the passage, in which setting would dialect leveling be most likely to occur?",
+     "o": [
+      "A remote village where residents watch national television daily",
+      "A region where people listen to many radio stations from abroad",
+      "An isolated island with a stable population",
+      "A town where children study recordings of standard speech",
+      "A rapidly growing city attracting migrants from many regions who work and live together"
+     ],
+     "a": 4,
+     "e": "The passage says leveling is usually driven by migration and mixing of populations in growing cities, where speakers adjust to one another in daily conversation. A city of migrants who work and live together fits this precisely. Passive exposure through television, radio or recordings is described as heard but not imitated, and an isolated stable population lacks mixing.",
+     "l": 2
+    },
+    {
+     "q": "Passage (social sciences):\n\nLinguists once predicted that radio and television would erase regional dialects, as millions of listeners absorbed a single broadcast standard. The prediction has proved only partly correct. Some distinctive local words have indeed disappeared, and younger speakers in many regions sound more alike than their grandparents did. But pronunciation has been surprisingly resistant. Research suggests that people acquire their accents mainly from peers they interact with face to face, not from voices they hear passively. A teenager may watch hours of programming from a distant capital and still speak exactly like her classmates. Where dialect leveling occurs, it is usually driven by migration and mixing of populations in growing cities, where speakers adjust toward one another in daily conversation. The broadcast voice, it seems, is heard but not imitated.\n\nQuestion: Which claim would the author most likely accept?",
+     "o": [
+      "Social interaction is more influential than media exposure in shaping pronunciation",
+      "Exposure to a voice is sufficient to change a listener's accent",
+      "Regional vocabulary is more stable than pronunciation",
+      "Broadcasting has completely failed to influence language",
+      "Dialect differences will disappear within a generation"
+     ],
+     "a": 0,
+     "e": "The passage's conclusion, 'heard but not imitated,' together with evidence that accents come from face-to-face peers, supports the claim that interaction matters more than media. The author says passive exposure is not sufficient, that vocabulary changed more than pronunciation, and that the original prediction was partly correct, so broadcasting did have some effect. No timeline for disappearance is offered.",
+     "l": 3
+    },
+    {
+     "q": "Passage (humanities):\n\nA map presents itself as a neutral picture of the world, but every map is the product of choices: what to include, what to omit, which names to use, and where to place the center. Early modern maps drawn for expanding empires frequently left the interiors of distant continents blank, not because nothing was there but because their makers had not surveyed it. The blankness then served a purpose of its own, suggesting territory empty and available for claim. Inhabitants who knew those lands intimately appeared nowhere on the page. One need not believe that every mapmaker acted from political motives to see the effect. Maps were used as evidence in negotiations, and what they left out could be treated as absent. A careful reader of old maps must therefore ask not only what is shown but whose knowledge was counted as knowledge.\n\nQuestion: The main idea of the passage is that:",
+     "o": [
+      "early mapmakers were deliberately dishonest",
+      "maps from the early modern period were technically inaccurate",
+      "blank spaces on maps showed lands that were truly empty",
+      "maps reflect choices that can carry political consequences, whatever the mapmaker's intent",
+      "modern maps are free of the problems of older maps"
+     ],
+     "a": 3,
+     "e": "The author argues that every map is a product of choices and that omissions, such as blank interiors, could be treated as absence in negotiations, regardless of motives ('one need not believe that every mapmaker acted from political motives'). The passage rejects the idea that blankness meant emptiness and never claims modern maps are free of choices.",
+     "l": 1
+    },
+    {
+     "q": "Passage (humanities):\n\nA map presents itself as a neutral picture of the world, but every map is the product of choices: what to include, what to omit, which names to use, and where to place the center. Early modern maps drawn for expanding empires frequently left the interiors of distant continents blank, not because nothing was there but because their makers had not surveyed it. The blankness then served a purpose of its own, suggesting territory empty and available for claim. Inhabitants who knew those lands intimately appeared nowhere on the page. One need not believe that every mapmaker acted from political motives to see the effect. Maps were used as evidence in negotiations, and what they left out could be treated as absent. A careful reader of old maps must therefore ask not only what is shown but whose knowledge was counted as knowledge.\n\nQuestion: The author's statement that 'one need not believe that every mapmaker acted from political motives' serves to:",
+     "o": [
+      "concede that most mapmakers were politically neutral and drop the argument",
+      "accuse all mapmakers of conspiracy",
+      "praise mapmakers for their neutrality",
+      "anticipate an objection and clarify that the argument depends on effects, not intentions",
+      "introduce a new topic about modern navigation"
+     ],
+     "a": 3,
+     "e": "The sentence heads off a likely objection (that mapmakers were not plotting) by shifting the focus to the effect: maps were used as evidence, and omissions could be treated as absence. The argument continues after the concession, so it is not abandoned. It is neither an accusation nor praise, and no new topic is introduced.",
+     "l": 3
+    },
+    {
+     "q": "Passage (humanities):\n\nA map presents itself as a neutral picture of the world, but every map is the product of choices: what to include, what to omit, which names to use, and where to place the center. Early modern maps drawn for expanding empires frequently left the interiors of distant continents blank, not because nothing was there but because their makers had not surveyed it. The blankness then served a purpose of its own, suggesting territory empty and available for claim. Inhabitants who knew those lands intimately appeared nowhere on the page. One need not believe that every mapmaker acted from political motives to see the effect. Maps were used as evidence in negotiations, and what they left out could be treated as absent. A careful reader of old maps must therefore ask not only what is shown but whose knowledge was counted as knowledge.\n\nQuestion: The question 'whose knowledge was counted as knowledge' suggests that the author believes:",
+     "o": [
+      "all knowledge is equally reliable",
+      "mapmakers had no access to written sources",
+      "old maps should be destroyed",
+      "indigenous knowledge of the land was excluded from what mapmakers recorded",
+      "modern readers cannot interpret historical maps"
+     ],
+     "a": 3,
+     "e": "The author has just noted that inhabitants who knew the lands intimately appeared nowhere on the page. The closing question invites readers to notice that local knowledge was not treated as valid input for the map. The passage makes no claim that all knowledge is equally reliable, that maps should be destroyed, or that they cannot be interpreted.",
+     "l": 2
+    },
+    {
+     "q": "Passage (humanities):\n\nA map presents itself as a neutral picture of the world, but every map is the product of choices: what to include, what to omit, which names to use, and where to place the center. Early modern maps drawn for expanding empires frequently left the interiors of distant continents blank, not because nothing was there but because their makers had not surveyed it. The blankness then served a purpose of its own, suggesting territory empty and available for claim. Inhabitants who knew those lands intimately appeared nowhere on the page. One need not believe that every mapmaker acted from political motives to see the effect. Maps were used as evidence in negotiations, and what they left out could be treated as absent. A careful reader of old maps must therefore ask not only what is shown but whose knowledge was counted as knowledge.\n\nQuestion: Which of the following, if true, would most CHALLENGE the author's claim about blank spaces on early modern maps?",
+     "o": [
+      "Some blank areas were later filled in by surveyors",
+      "Mapmakers often copied each other's maps",
+      "Negotiators routinely treated blank areas as unknown rather than unclaimed, and recognized local inhabitants' rights there",
+      "Many maps were decorated with images of animals",
+      "Some empires produced more maps than others"
+     ],
+     "a": 2,
+     "e": "The author argues that blankness suggested territory empty and available, and that omissions could be treated as absent in negotiations. If negotiators routinely treated blanks as merely unknown and recognized inhabitants' rights, the claimed effect would not have occurred. Later surveys, copying, decoration and differences in output do not address how blanks functioned.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

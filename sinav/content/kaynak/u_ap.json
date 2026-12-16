@@ -1,0 +1,2112 @@
+{
+ "id": "u_ap",
+ "name": "AP Exam Prep",
+ "color": "0xFF2A4D8F",
+ "topics": [
+  {
+   "id": "uap_calculus",
+   "title": "AP Calculus AB",
+   "minutes": 8,
+   "summary": [
+    [
+     "Course and exam",
+     "AP Calculus AB covers eight units: limits and continuity, differentiation basics, composite/implicit/inverse differentiation, contextual applications, analytical applications, integration and accumulation, differential equations, and applications of integration. The exam has a multiple-choice section with a no-calculator part and a graphing-calculator part, followed by free-response questions; check the current College Board course page for exact counts and timing, which are being updated for May 2027."
+    ],
+    [
+     "Limits and continuity",
+     "Evaluate limits by substitution, factoring, rationalizing, standard trigonometric limits or end behavior. f is continuous at a when f(a) exists, the limit exists, and the two are equal. The Intermediate Value Theorem needs only continuity on a closed interval."
+    ],
+    [
+     "Derivative rules",
+     "The derivative is the limit of the difference quotient. Master the power, product, quotient and chain rules and the derivatives of sin, cos, tan, e^x, ln x and inverse trig functions. Implicit differentiation treats y as a function of x; inverse functions have reciprocal slopes at matching points."
+    ],
+    [
+     "Derivatives in context",
+     "The derivative is a rate of change with units. Use it for straight-line motion (v = s′, a = v′), related rates, tangent-line approximation and L'Hospital's Rule for 0/0 or ∞/∞ forms."
+    ],
+    [
+     "Analyzing functions",
+     "MVT links average and instantaneous rates. Critical points come from f′ = 0 or undefined; the first and second derivative tests classify extrema; f″ sign changes give inflection points. On a closed interval, compare critical values with endpoint values."
+    ],
+    [
+     "Integration",
+     "Definite integrals are limits of Riemann sums and represent accumulated change. FTC: ∫ from a to b of f′ = f(b) − f(a), and d/dx ∫ from a to g(x) of f(t) dt = f(g(x))·g′(x). Know left, right, midpoint and trapezoidal sums and u-substitution."
+    ],
+    [
+     "Differential equations",
+     "Slope fields show solution behavior; separable equations are solved by separating, integrating and applying the initial condition. dy/dt = ky gives exponential growth or decay y = y0·e^(kt)."
+    ],
+    [
+     "Applications of integration",
+     "Average value, displacement versus total distance, accumulation from a rate, area between curves (top minus bottom), and volumes by discs, washers and known cross-sections."
+    ]
+   ],
+   "mustKnow": [
+    "Continuity at a: f(a) defined, limit exists, and limit = f(a).",
+    "Differentiability implies continuity, but not conversely (corners, cusps, vertical tangents).",
+    "Chain rule: d/dx f(g(x)) = f′(g(x))·g′(x).",
+    "Inverse slope: if g = f^(−1) and f(a) = b, then g′(b) = 1/f′(a).",
+    "Speeding up when v and a have the same sign; slowing down when signs differ.",
+    "Relative extremum needs a sign change of f′; inflection point needs a sign change of f″.",
+    "Absolute extrema on [a, b]: compare f at critical points and endpoints.",
+    "FTC: d/dx ∫ from a to g(x) of f(t) dt = f(g(x))·g′(x).",
+    "Displacement = ∫ v dt; total distance = ∫ |v| dt.",
+    "Disc volume: V = π ∫ R^2 dx; washer: V = π ∫ (R^2 − r^2) dx."
+   ],
+   "haps": [
+    {
+     "f": "lim (x→0) sin(kx)/x = ?",
+     "b": "k",
+     "hot": true
+    },
+    {
+     "f": "Derivative of the inverse function at b = f(a)?",
+     "b": "g′(b) = 1/f′(a)"
+    },
+    {
+     "f": "When is a particle speeding up?",
+     "b": "When velocity and acceleration have the same sign.",
+     "hot": true
+    },
+    {
+     "f": "Average value of f on [a, b]",
+     "b": "(1/(b − a)) · ∫ from a to b of f(x) dx"
+    },
+    {
+     "f": "Solution of dy/dt = ky",
+     "b": "y = y0 · e^(kt)"
+    },
+    {
+     "f": "Trapezoidal sum vs. left and right sums",
+     "b": "The trapezoidal sum is the average of the left and right Riemann sums."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Evaluate lim (x→3) of (x^2 − 9)/(x − 3).",
+     "o": [
+      "6",
+      "0",
+      "3",
+      "9",
+      "The limit does not exist"
+     ],
+     "a": 0,
+     "e": "Direct substitution gives 0/0, an indeterminate form, so simplify first: (x^2 − 9)/(x − 3) = (x − 3)(x + 3)/(x − 3) = x + 3 for x ≠ 3. As x→3 this approaches 6. The answer 0 comes from substituting only into the numerator, and 'does not exist' confuses an undefined function value at x = 3 with a missing limit.",
+     "l": 1
+    },
+    {
+     "q": "What is lim (x→∞) of (4x^2 − x)/(2x^2 + 5)?",
+     "o": [
+      "4",
+      "2",
+      "0",
+      "1/2",
+      "The limit is infinite"
+     ],
+     "a": 1,
+     "e": "Numerator and denominator have the same degree (2), so the limit at infinity is the ratio of the leading coefficients: 4/2 = 2. Dividing every term by x^2 shows this: (4 − 1/x)/(2 + 5/x^2) → 4/2. An infinite limit would require a higher degree on top, and 0 would require a higher degree on the bottom.",
+     "l": 1
+    },
+    {
+     "q": "Evaluate lim (x→0) of sin(5x)/x.",
+     "o": [
+      "1",
+      "0",
+      "1/5",
+      "The limit does not exist",
+      "5"
+     ],
+     "a": 4,
+     "e": "Use the standard limit lim (u→0) sin(u)/u = 1. Write sin(5x)/x = 5 · sin(5x)/(5x). As x→0, 5x→0, so the fraction tends to 1 and the limit is 5 · 1 = 5. The answer 1 ignores the factor 5; 1/5 inverts it. The limit exists because both one-sided limits equal 5.",
+     "l": 1
+    },
+    {
+     "q": "Let f(x) = x^2 + k for x < 2 and f(x) = 3x − 1 for x ≥ 2. For what value of k is f continuous at x = 2?",
+     "o": [
+      "5",
+      "−1",
+      "1",
+      "3",
+      "0"
+     ],
+     "a": 2,
+     "e": "Continuity at x = 2 requires the left-hand limit, the right-hand limit and f(2) to be equal. From the right, f(2) = 3(2) − 1 = 5. From the left, the limit is 2^2 + k = 4 + k. Setting 4 + k = 5 gives k = 1. The choice 5 is the common value of the function, not k; −1 comes from a sign error.",
+     "l": 2
+    },
+    {
+     "q": "A function f is continuous on [1, 4] with f(1) = −2 and f(4) = 5. Which statement must be true?",
+     "o": [
+      "f′(c) = 7/3 for at least one c in (1, 4)",
+      "f is increasing on [1, 4]",
+      "f(c) = 0 for at least one c in (1, 4)",
+      "The maximum value of f on [1, 4] is 5",
+      "f(c) = 6 for at least one c in (1, 4)"
+     ],
+     "a": 2,
+     "e": "The Intermediate Value Theorem needs only continuity on a closed interval: every value between f(1) = −2 and f(4) = 5, including 0, is attained somewhere in (1, 4). The Mean Value Theorem conclusion f′(c) = 7/3 would also require differentiability, which is not given. Nothing forces f to be increasing, the maximum could exceed 5, and 6 lies outside [−2, 5].",
+     "l": 2
+    },
+    {
+     "q": "If f(x) = x^3 · e^x, then f′(x) =",
+     "o": [
+      "3x^2 e^x",
+      "x^3 e^x",
+      "3x^2 + e^x",
+      "3x^2 e^(x−1)",
+      "3x^2 e^x + x^3 e^x"
+     ],
+     "a": 4,
+     "e": "Use the product rule (uv)′ = u′v + uv′ with u = x^3 and v = e^x: u′ = 3x^2 and v′ = e^x. Therefore f′(x) = 3x^2 e^x + x^3 e^x = x^2 e^x (3 + x). The distractor 3x^2 e^x multiplies the derivatives only, the most common product-rule error; e^x is its own derivative, so no power rule applies to it.",
+     "l": 1
+    },
+    {
+     "q": "What is the derivative of y = sin(x^2)?",
+     "o": [
+      "cos(x^2)",
+      "cos(2x)",
+      "2x cos(x^2)",
+      "2x cos(2x)",
+      "−2x cos(x^2)"
+     ],
+     "a": 2,
+     "e": "This is a composite function, so apply the chain rule: the outer function sin(u) has derivative cos(u), evaluated at u = x^2, and the inner function x^2 has derivative 2x. Thus dy/dx = cos(x^2) · 2x. Forgetting the inner derivative gives cos(x^2); differentiating the inside but not keeping it inside cosine gives cos(2x); the derivative of sine is positive cosine.",
+     "l": 1
+    },
+    {
+     "q": "If g(x) = ln(3x^2 + 1), what is g′(1)?",
+     "o": [
+      "1/4",
+      "6",
+      "3/4",
+      "ln 4",
+      "3/2"
+     ],
+     "a": 4,
+     "e": "For ln(u), the derivative is u′/u. Here u = 3x^2 + 1 and u′ = 6x, so g′(x) = 6x/(3x^2 + 1). At x = 1: 6/(3 + 1) = 6/4 = 3/2. The value 1/4 is just 1/u without the chain rule factor, 6 is u′ alone, and ln 4 is g(1), the function value rather than the derivative.",
+     "l": 1
+    },
+    {
+     "q": "For the curve x^2 + y^2 = 25, what is dy/dx at the point (3, 4)?",
+     "o": [
+      "3/4",
+      "−3/4",
+      "−4/3",
+      "4/3",
+      "−6/8 + 1"
+     ],
+     "a": 1,
+     "e": "Differentiate implicitly with respect to x: 2x + 2y · dy/dx = 0, so dy/dx = −x/y. At (3, 4) this gives −3/4. Geometrically the radius to (3, 4) has slope 4/3, and the tangent is perpendicular to it, so its slope is the negative reciprocal −3/4. The choice −4/3 swaps x and y; the positive values lose the sign from moving 2x across.",
+     "l": 2
+    },
+    {
+     "q": "A differentiable function f has an inverse g. If f(2) = 5 and f′(2) = 4, what is g′(5)?",
+     "o": [
+      "4",
+      "1/4",
+      "1/5",
+      "5",
+      "−1/4"
+     ],
+     "a": 1,
+     "e": "For inverse functions, g′(b) = 1/f′(a) where f(a) = b. Since f(2) = 5, the point (2, 5) on f corresponds to (5, 2) on g, so g′(5) = 1/f′(2) = 1/4. A common trap is to compute 1/f′(5) or 1/5: the derivative of f must be evaluated at the input 2, not at 5. The slopes of f and its inverse at matching points are reciprocals.",
+     "l": 3
+    },
+    {
+     "q": "What is the value of lim (h→0) of [(2 + h)^3 − 8]/h?",
+     "o": [
+      "8",
+      "6",
+      "0",
+      "12",
+      "The limit does not exist"
+     ],
+     "a": 3,
+     "e": "This expression is the limit definition of the derivative of f(x) = x^3 at x = 2, because f(2) = 8. Since f′(x) = 3x^2, the limit equals 3(2)^2 = 12. You can confirm by expansion: (2 + h)^3 − 8 = 12h + 6h^2 + h^3, and dividing by h gives 12 + 6h + h^2 → 12. The value 8 is f(2), not f′(2).",
+     "l": 2
+    },
+    {
+     "q": "The radius of a circle increases at 2 cm per second. How fast is the area increasing when the radius is 5 cm?",
+     "o": [
+      "10π cm^2/s",
+      "25π cm^2/s",
+      "4π cm^2/s",
+      "50π cm^2/s",
+      "20π cm^2/s"
+     ],
+     "a": 4,
+     "e": "Start from A = πr^2 and differentiate with respect to time: dA/dt = 2πr · dr/dt. Substitute r = 5 and dr/dt = 2 only after differentiating: dA/dt = 2π(5)(2) = 20π cm^2/s. The value 25π is the area itself, and 10π forgets the rate dr/dt. Substituting r = 5 before differentiating would wrongly give a constant area with zero rate.",
+     "l": 2
+    },
+    {
+     "q": "Use the tangent line to y = √x at x = 4 to approximate √4.2.",
+     "o": [
+      "2.05",
+      "2.10",
+      "2.02",
+      "2.20",
+      "2.5"
+     ],
+     "a": 0,
+     "e": "At x = 4, y = 2 and dy/dx = 1/(2√x) = 1/4. The tangent line is y = 2 + (1/4)(x − 4). At x = 4.2: y = 2 + (1/4)(0.2) = 2.05. Because √x is concave down, the tangent lies above the curve, so 2.05 is a slight overestimate (the true value is about 2.0494). The choice 2.10 uses slope 1/2, forgetting the factor 2 in the denominator.",
+     "l": 2
+    },
+    {
+     "q": "A particle moves along a line with position s(t) = t^3 − 6t^2 + 9t for t ≥ 0. At what times is the particle at rest?",
+     "o": [
+      "t = 0 and t = 3",
+      "t = 2 only",
+      "t = 3 only",
+      "t = 1 and t = 3",
+      "t = 0, t = 1 and t = 3"
+     ],
+     "a": 3,
+     "e": "The particle is at rest when velocity is zero. v(t) = s′(t) = 3t^2 − 12t + 9 = 3(t^2 − 4t + 3) = 3(t − 1)(t − 3), which is zero at t = 1 and t = 3. The times t = 0 and t = 3 are where the position s(t) = t(t − 3)^2 is zero, not the velocity. At t = 2 the acceleration a(t) = 6t − 12 is zero.",
+     "l": 1
+    },
+    {
+     "q": "For the particle with position s(t) = t^3 − 6t^2 + 9t, t ≥ 0, on which interval(s) is the particle speeding up?",
+     "o": [
+      "1 < t < 2 and t > 3",
+      "0 < t < 1 and t > 3",
+      "1 < t < 3 only",
+      "t > 2 only",
+      "0 < t < 2"
+     ],
+     "a": 0,
+     "e": "Speed increases when velocity and acceleration have the same sign. v(t) = 3(t − 1)(t − 3) is positive on (0, 1), negative on (1, 3) and positive for t > 3. a(t) = 6t − 12 is negative for t < 2 and positive for t > 2. Both negative on (1, 2) and both positive for t > 3, so the particle speeds up there. On (0, 1) and (2, 3) the signs differ, so it slows down.",
+     "l": 3
+    },
+    {
+     "q": "Evaluate lim (x→0) of (e^x − 1 − x)/x^2.",
+     "o": [
+      "1",
+      "1/2",
+      "0",
+      "2",
+      "The limit is infinite"
+     ],
+     "a": 1,
+     "e": "Substitution gives 0/0, so apply L'Hospital's Rule: the limit becomes (e^x − 1)/(2x), which is still 0/0. Apply it again: e^x/2 → 1/2 as x→0. Each application must be justified by checking the indeterminate form. Stopping after one step and substituting would give 0/0 again, not 0; differentiating the quotient with the quotient rule is a different and incorrect procedure.",
+     "l": 3
+    },
+    {
+     "q": "For f(x) = x^2 on [1, 3], what value of c satisfies the conclusion of the Mean Value Theorem?",
+     "o": [
+      "1.5",
+      "2",
+      "√5",
+      "4",
+      "2.5"
+     ],
+     "a": 1,
+     "e": "The average rate of change is [f(3) − f(1)]/(3 − 1) = (9 − 1)/2 = 4. The MVT promises a c in (1, 3) with f′(c) = 4. Since f′(x) = 2x, solve 2c = 4 to get c = 2. The answer 4 is the slope, not the location. √5 would make f(c) equal the average of the endpoint values, which is not what the theorem asks.",
+     "l": 1
+    },
+    {
+     "q": "Where does f(x) = x^3 − 3x^2 have a relative minimum?",
+     "o": [
+      "x = 0",
+      "x = 1",
+      "x = 3",
+      "x = −2",
+      "x = 2"
+     ],
+     "a": 4,
+     "e": "f′(x) = 3x^2 − 6x = 3x(x − 2), so the critical numbers are x = 0 and x = 2. By the First Derivative Test, f′ is positive for x < 0, negative on (0, 2) and positive for x > 2. The sign change from negative to positive at x = 2 marks a relative minimum; the change from positive to negative at x = 0 marks a relative maximum. x = 1 is the inflection point.",
+     "l": 1
+    },
+    {
+     "q": "At which x-values does f(x) = x^4 − 6x^2 have points of inflection?",
+     "o": [
+      "x = −1 and x = 1",
+      "x = 0 only",
+      "x = −√3, 0 and √3",
+      "x = −√3 and x = √3",
+      "x = 1 only"
+     ],
+     "a": 0,
+     "e": "Inflection points occur where f″ changes sign. f′(x) = 4x^3 − 12x and f″(x) = 12x^2 − 12 = 12(x − 1)(x + 1). f″ is positive for |x| > 1 and negative for |x| < 1, so concavity changes at both x = −1 and x = 1. The values 0 and ±√3 are critical points of f (zeros of f′), which locate possible extrema, not inflection points.",
+     "l": 2
+    },
+    {
+     "q": "The derivative of a function f is f′(x) = (x − 1)^2 (x + 2). Which statement about f is true?",
+     "o": [
+      "f has a relative maximum at x = −2 and a relative minimum at x = 1",
+      "f has relative minima at both x = −2 and x = 1",
+      "f has a relative minimum at x = −2 and no relative extremum at x = 1",
+      "f has a relative maximum at x = 1 only",
+      "f has no relative extrema"
+     ],
+     "a": 2,
+     "e": "The factor (x − 1)^2 is never negative, so the sign of f′ is the sign of (x + 2). f′ < 0 for x < −2 and f′ > 0 for x > −2 except at x = 1, where it touches zero without changing sign. Therefore f changes from decreasing to increasing at x = −2 (relative minimum), while x = 1 is a critical point with no extremum. A zero of f′ is not automatically an extremum.",
+     "l": 3
+    },
+    {
+     "q": "What is the absolute maximum value of f(x) = x^3 − 3x on the closed interval [0, 3]?",
+     "o": [
+      "2",
+      "0",
+      "−2",
+      "18",
+      "3"
+     ],
+     "a": 3,
+     "e": "Use the Candidates Test (Extreme Value Theorem): evaluate f at the critical points in the interval and at the endpoints. f′(x) = 3x^2 − 3 = 0 gives x = 1 (x = −1 is outside the interval). f(0) = 0, f(1) = −2 and f(3) = 27 − 9 = 18. The largest value is 18, at the endpoint x = 3; −2 is the absolute minimum. Ignoring endpoints is the classic mistake.",
+     "l": 2
+    },
+    {
+     "q": "A rectangle has a perimeter of 40 m. What is the greatest possible area?",
+     "o": [
+      "96 m^2",
+      "100 m^2",
+      "400 m^2",
+      "80 m^2",
+      "200 m^2"
+     ],
+     "a": 1,
+     "e": "Let the sides be x and 20 − x (since 2x + 2y = 40). The area is A(x) = x(20 − x) = 20x − x^2, so A′(x) = 20 − 2x = 0 gives x = 10. A″ = −2 < 0 confirms a maximum. The rectangle is a 10 by 10 square with area 100 m^2. A 12 by 8 rectangle gives only 96 m^2, and 400 assumes a side of 20, which leaves zero width.",
+     "l": 2
+    },
+    {
+     "q": "Evaluate the definite integral of (3x^2 + 1) dx from x = 0 to x = 2.",
+     "o": [
+      "8",
+      "10",
+      "14",
+      "12",
+      "6"
+     ],
+     "a": 1,
+     "e": "An antiderivative of 3x^2 + 1 is x^3 + x. By the Fundamental Theorem of Calculus, the integral equals F(2) − F(0) = (8 + 2) − 0 = 10. The value 8 forgets the antiderivative of the constant term, and 14 comes from evaluating the integrand 3x^2 + 1 at x = 2 and adding 1 instead of integrating.",
+     "l": 1
+    },
+    {
+     "q": "Find the indefinite integral of x · cos(x^2) dx.",
+     "o": [
+      "sin(x^2) + C",
+      "2 sin(x^2) + C",
+      "(1/2) sin(x^2) + C",
+      "(1/2) cos(x^2) + C",
+      "(x^2/2) sin(x^2) + C"
+     ],
+     "a": 2,
+     "e": "Use u-substitution with u = x^2, so du = 2x dx and x dx = du/2. The integral becomes (1/2) ∫ cos u du = (1/2) sin u + C = (1/2) sin(x^2) + C. Check by differentiating: (1/2) cos(x^2) · 2x = x cos(x^2). The answer sin(x^2) + C differentiates to 2x cos(x^2), twice the integrand; cosine integrates to sine, not cosine.",
+     "l": 2
+    },
+    {
+     "q": "If F(x) = ∫ from 2 to x^3 of ln(t) dt, then F′(x) =",
+     "o": [
+      "ln(x^3)",
+      "3x^2 · ln(x)",
+      "1/x^3",
+      "3x^2 · ln(x^3)",
+      "ln(x^3) − ln 2"
+     ],
+     "a": 3,
+     "e": "By the Fundamental Theorem of Calculus (Part 1) with the chain rule, d/dx ∫ from a to g(x) of f(t) dt = f(g(x)) · g′(x). Here f(t) = ln t and g(x) = x^3, so F′(x) = ln(x^3) · 3x^2, which also equals 9x^2 ln x. Omitting g′(x) gives ln(x^3). The lower limit 2 is a constant and contributes nothing to the derivative.",
+     "l": 3
+    },
+    {
+     "q": "Water flows into a tank at r(t) = 3t^2 + 2 liters per minute. The tank holds 50 liters at t = 0. How many liters are in the tank at t = 2 minutes?",
+     "o": [
+      "12",
+      "64",
+      "62",
+      "56",
+      "14"
+     ],
+     "a": 2,
+     "e": "The amount added is the integral of the rate: ∫ from 0 to 2 of (3t^2 + 2) dt = [t^3 + 2t] from 0 to 2 = 8 + 4 = 12 liters. Add the initial amount: 50 + 12 = 62 liters. The answer 12 forgets the initial condition, and 64 uses the rate at t = 2 (14 L/min) as if it were the amount; accumulation = initial value + integral of rate.",
+     "l": 2
+    },
+    {
+     "q": "A continuous function has f(0) = 1, f(2) = 3, f(4) = 4 and f(6) = 8. Using a trapezoidal sum with the three subintervals given by these points, approximate the integral of f from 0 to 6.",
+     "o": [
+      "16",
+      "30",
+      "24",
+      "46",
+      "23"
+     ],
+     "a": 4,
+     "e": "Each trapezoid has width 2, and its area is width × average of the two heights: 2(1 + 3)/2 = 4, 2(3 + 4)/2 = 7 and 2(4 + 8)/2 = 12. The total is 4 + 7 + 12 = 23. A left Riemann sum would give 2(1 + 3 + 4) = 16 and a right Riemann sum 2(3 + 4 + 8) = 30; the trapezoidal sum is their average, 23. The value 46 forgets the factor 1/2.",
+     "l": 2
+    },
+    {
+     "q": "What is the average value of f(x) = x^2 on the interval [0, 3]?",
+     "o": [
+      "9",
+      "4.5",
+      "1",
+      "3",
+      "27"
+     ],
+     "a": 3,
+     "e": "The average value of f on [a, b] is (1/(b − a)) ∫ from a to b of f(x) dx. Here ∫ from 0 to 3 of x^2 dx = 27/3 = 9, and dividing by the length 3 gives 3. The answer 9 forgets to divide by the interval length, and 4.5 averages the endpoint values f(0) = 0 and f(3) = 9, which is not the average value of a nonlinear function.",
+     "l": 1
+    },
+    {
+     "q": "Which function is the solution to dy/dx = xy with initial condition y(0) = 2?",
+     "o": [
+      "y = e^(x^2/2) + 1",
+      "y = 2e^(x^2)",
+      "y = x^2/2 + 2",
+      "y = 2e^(x^2/2)",
+      "y = 2e^x"
+     ],
+     "a": 3,
+     "e": "Separate the variables: dy/y = x dx. Integrate: ln|y| = x^2/2 + C, so y = Ae^(x^2/2). The condition y(0) = 2 gives A = 2, so y = 2e^(x^2/2). The form e^(x^2/2) + 1 also passes through (0, 2) but does not satisfy the equation; always check the particular solution by substitution. Adding C after exponentiating instead of before is the frequent error.",
+     "l": 3
+    },
+    {
+     "q": "For the differential equation dy/dx = y − x, what is the value of d^2y/dx^2 at the point (2, 1)?",
+     "o": [
+      "−2",
+      "−1",
+      "0",
+      "1",
+      "2"
+     ],
+     "a": 0,
+     "e": "Differentiate the equation implicitly: d^2y/dx^2 = dy/dx − 1. At (2, 1), dy/dx = 1 − 2 = −1, so d^2y/dx^2 = −1 − 1 = −2. The solution curve through (2, 1) is therefore decreasing and concave down there. The value −1 is the slope (first derivative) only; forgetting that y depends on x when differentiating would give 0 instead of dy/dx.",
+     "l": 3
+    },
+    {
+     "q": "A population grows according to dP/dt = kP and doubles every 5 years. If P(0) = 300, what is P(15)?",
+     "o": [
+      "900",
+      "1800",
+      "2400",
+      "1200",
+      "4800"
+     ],
+     "a": 2,
+     "e": "The solution of dP/dt = kP is exponential, P(t) = 300e^(kt). Doubling every 5 years means 15 years contains three doubling periods, so P(15) = 300 · 2^3 = 2400. The value 900 treats the growth as linear (adding 300 each period), 1200 counts only two doublings, and 4800 counts four. Equivalently k = (ln 2)/5 and e^(15k) = 8.",
+     "l": 2
+    },
+    {
+     "q": "What is the area of the region enclosed by y = x and y = x^2?",
+     "o": [
+      "1/2",
+      "1/3",
+      "5/6",
+      "1/6",
+      "1"
+     ],
+     "a": 3,
+     "e": "The curves meet where x = x^2, at x = 0 and x = 1. On [0, 1] the line y = x lies above the parabola, so the area is ∫ from 0 to 1 of (x − x^2) dx = 1/2 − 1/3 = 1/6. The value 1/2 is the area under the line alone, 1/3 is the area under the parabola alone, and 5/6 adds them instead of subtracting top minus bottom.",
+     "l": 2
+    },
+    {
+     "q": "The region under y = √x from x = 0 to x = 4 is revolved about the x-axis. What is the volume of the solid?",
+     "o": [
+      "16π",
+      "4π",
+      "(16/3)π",
+      "2π",
+      "8π"
+     ],
+     "a": 4,
+     "e": "Use the disc method: V = π ∫ from 0 to 4 of [R(x)]^2 dx with R(x) = √x. Then V = π ∫ from 0 to 4 of x dx = π · (16/2) = 8π. The choice (16/3)π comes from integrating √x without squaring it, and 16π forgets the 1/2 from the power rule. Always square the radius before integrating.",
+     "l": 3
+    },
+    {
+     "q": "A solid has as its base the region between y = x and the x-axis for 0 ≤ x ≤ 3. Cross-sections perpendicular to the x-axis are squares. What is the volume?",
+     "o": [
+      "9",
+      "4.5",
+      "27",
+      "9π",
+      "18"
+     ],
+     "a": 0,
+     "e": "Each square has side length equal to the height of the base region, s = x, so its area is x^2. The volume is ∫ from 0 to 3 of x^2 dx = 27/3 = 9. No factor π appears because the cross-sections are squares, not discs. The value 4.5 is the area of the triangular base itself, and 27 forgets to divide by 3 in the antiderivative.",
+     "l": 3
+    },
+    {
+     "q": "A particle moves with velocity v(t) = t^2 − 4 for 0 ≤ t ≤ 3. What is the total distance traveled?",
+     "o": [
+      "23/3",
+      "−3",
+      "3",
+      "9",
+      "16/3"
+     ],
+     "a": 0,
+     "e": "Total distance is the integral of speed |v(t)|. The velocity changes sign at t = 2. From 0 to 2: ∫(4 − t^2) dt = 8 − 8/3 = 16/3. From 2 to 3: ∫(t^2 − 4) dt = (9 − 12) − (8/3 − 8) = 7/3. Total distance = 16/3 + 7/3 = 23/3. The integral of v itself is −3, which is the displacement, not the distance; 16/3 covers only the first part.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uap_biology",
+   "title": "AP Biology",
+   "minutes": 8,
+   "summary": [
+    [
+     "Course and exam",
+     "AP Biology has eight units: chemistry of life; cell structure and function; cellular energetics; cell communication and cell cycle; heredity; gene expression and regulation; natural selection; ecology. The exam combines multiple-choice questions (discrete items and sets built on a shared stimulus) with free-response questions that stress experimental design and data analysis; calculators are permitted."
+    ],
+    [
+     "Chemistry of life",
+     "Water's polarity and hydrogen bonding explain cohesion, high specific heat and its role as a solvent. Monomers join by dehydration synthesis and split by hydrolysis. Protein structure has four levels, and nucleic acids are antiparallel polymers of nucleotides."
+    ],
+    [
+     "Cells",
+     "Prokaryotes lack membrane-bound organelles, but all cells have ribosomes. Surface-area-to-volume ratio limits cell size. Membranes are selectively permeable; transport is passive (diffusion, facilitated diffusion, osmosis) or active (pumps, cotransport, endocytosis/exocytosis). Water moves toward lower water potential."
+    ],
+    [
+     "Cellular energetics",
+     "Enzymes lower activation energy; activity depends on temperature, pH and inhibitors. Photosynthesis: light reactions in thylakoids make ATP and NADPH; the Calvin cycle in the stroma fixes CO2. Respiration: glycolysis, pyruvate oxidation, Krebs cycle, and oxidative phosphorylation by chemiosmosis; fermentation regenerates NAD+."
+    ],
+    [
+     "Communication and cell cycle",
+     "Signals pass through reception, transduction (often with second messengers and phosphorylation cascades) and response. Feedback is negative (homeostasis) or positive (amplification). The cell cycle is controlled by cyclins, CDKs and checkpoints; loss of control leads to cancer."
+    ],
+    [
+     "Heredity",
+     "Meiosis and fertilization create variation through crossing over, independent assortment and random fertilization. Apply Mendel's laws, probability rules and chi-square tests; know sex linkage, linkage and map units, and non-Mendelian patterns."
+    ],
+    [
+     "Gene expression",
+     "DNA replication is semiconservative. Transcription makes mRNA; eukaryotic RNA is capped, tailed and spliced. Translation uses codons and tRNA. Gene regulation includes operons, transcription factors and epigenetics; mutations and biotechnology (PCR, gel electrophoresis, CRISPR) are tested."
+    ],
+    [
+     "Natural selection and ecology",
+     "Evolution requires heritable variation and differential reproduction; drift, gene flow and selection change allele frequencies; Hardy–Weinberg gives a null model. Ecology covers energy flow (about 10% transfer), nutrient cycles, population growth models and community interactions."
+    ]
+   ],
+   "mustKnow": [
+    "Hydrogen bonds between polar water molecules explain cohesion, adhesion and high specific heat.",
+    "SA:V of a cube = 6/s; larger cells have smaller ratios.",
+    "Water moves from higher to lower water potential (Ψ = Ψs + Ψp).",
+    "Competitive inhibition can be overcome by more substrate; noncompetitive cannot.",
+    "ATP synthase is powered by an H+ gradient (chemiosmosis) in both chloroplasts and mitochondria.",
+    "Homologs separate in anaphase I; sister chromatids separate in anaphase II and mitosis.",
+    "Recombination frequency (%) ≈ map distance in map units.",
+    "mRNA is built 5′→3′, complementary and antiparallel to the template, with U instead of T.",
+    "Hardy–Weinberg: p + q = 1 and p^2 + 2pq + q^2 = 1.",
+    "About 10% of energy passes from one trophic level to the next."
+   ],
+   "haps": [
+    {
+     "f": "Water potential formula",
+     "b": "Ψ = Ψs + Ψp; solute potential Ψs = −iCRT",
+     "hot": true
+    },
+    {
+     "f": "What does a second messenger do?",
+     "b": "Relays and amplifies the signal inside the cell (for example cAMP, Ca2+, IP3)."
+    },
+    {
+     "f": "Hardy–Weinberg: q^2 = 0.09. Heterozygotes?",
+     "b": "q = 0.3, p = 0.7, 2pq = 0.42",
+     "hot": true
+    },
+    {
+     "f": "Chi-square formula",
+     "b": "χ^2 = Σ (observed − expected)^2 / expected; df = number of categories − 1"
+    },
+    {
+     "f": "Lac operon with lactose, no glucose",
+     "b": "Repressor inactivated by allolactose, cAMP–CAP high: transcription strongly on."
+    },
+    {
+     "f": "Gross vs. net primary productivity",
+     "b": "GPP = NPP + respiration"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Water has a high specific heat and strong cohesion. Which molecular feature is most directly responsible for both properties?",
+     "o": [
+      "Hydrogen bonds between polar water molecules",
+      "Covalent bonds between the hydrogen atoms of neighboring molecules",
+      "Ionic bonds between oxygen and hydrogen",
+      "Hydrophobic interactions among water molecules",
+      "The nonpolar nature of the O–H bond"
+     ],
+     "a": 0,
+     "e": "Oxygen is more electronegative than hydrogen, so each water molecule is polar, and the partial charges let neighboring molecules form hydrogen bonds. Breaking these many bonds absorbs heat (high specific heat) and holding them keeps molecules together (cohesion, surface tension). Covalent bonds exist only within a molecule, the O–H bond is polar, not nonpolar, and water has no ionic bonds.",
+     "l": 1
+    },
+    {
+     "q": "A biologist adds radioactive nitrogen (15N) to a culture of cells. Which macromolecules will incorporate the label?",
+     "o": [
+      "Carbohydrates and lipids",
+      "Only carbohydrates",
+      "Proteins and nucleic acids",
+      "Only phospholipids",
+      "Only polysaccharides"
+     ],
+     "a": 2,
+     "e": "Nitrogen is found in the amino group of every amino acid and in the nitrogenous bases of nucleotides, so proteins and nucleic acids become labeled. Carbohydrates contain only C, H and O. Typical fats are also C, H and O; phospholipids may contain nitrogen in some head groups, but the question asks for the macromolecule classes that always incorporate N — proteins and DNA/RNA.",
+     "l": 1
+    },
+    {
+     "q": "A mutation changes a hydrophobic amino acid in the interior of a globular enzyme to a charged amino acid. Which outcome is most likely?",
+     "o": [
+      "The primary structure stays the same, so the enzyme is unaffected",
+      "The tertiary structure changes, which may alter the active site and reduce activity",
+      "The enzyme becomes a nucleic acid",
+      "Only the quaternary structure changes, but the active site cannot be affected",
+      "The peptide bonds of the enzyme are hydrolyzed immediately"
+     ],
+     "a": 1,
+     "e": "Primary structure (the amino acid sequence) determines folding. Hydrophobic R groups normally cluster away from water inside the protein; a charged R group there disrupts these interactions and changes the tertiary structure. Because the active site depends on the three-dimensional shape, activity may fall. The primary structure has, by definition, changed, and the change does not convert the protein into another class of molecule.",
+     "l": 2
+    },
+    {
+     "q": "Which statement correctly describes the antiparallel structure of DNA?",
+     "o": [
+      "Both strands run 5′ to 3′ in the same direction",
+      "Purines pair with purines to keep the helix width constant",
+      "The sugar-phosphate backbones face the interior of the helix",
+      "Adenine forms three hydrogen bonds with thymine",
+      "One strand runs 5′ to 3′ while its complementary strand runs 3′ to 5′"
+     ],
+     "a": 4,
+     "e": "The two DNA strands are oriented in opposite directions: the 5′ phosphate end of one strand lies opposite the 3′ hydroxyl end of the other. Purines pair with pyrimidines (A–T, G–C), which keeps the width constant. The backbones are on the outside and the bases point inward. A–T pairs form two hydrogen bonds and G–C pairs form three, which is why GC-rich DNA is more heat-stable.",
+     "l": 2
+    },
+    {
+     "q": "Which structure is found in both prokaryotic and eukaryotic cells?",
+     "o": [
+      "Nucleus",
+      "Mitochondria",
+      "Endoplasmic reticulum",
+      "Golgi complex",
+      "Ribosomes"
+     ],
+     "a": 4,
+     "e": "All cells have a plasma membrane, cytoplasm, genetic material (DNA) and ribosomes for protein synthesis. Prokaryotes lack membrane-bound organelles such as a nucleus, mitochondria, ER and Golgi. Prokaryotic ribosomes (70S) differ in size from eukaryotic cytoplasmic ribosomes (80S), a difference that some antibiotics exploit, but both perform translation.",
+     "l": 1
+    },
+    {
+     "q": "A cell biologist compares cubes of 1 cm, 2 cm and 4 cm. What happens to the surface-area-to-volume ratio as the cube becomes larger?",
+     "o": [
+      "It increases, from 1.5 to 3 to 6",
+      "It decreases, from 6 to 3 to 1.5",
+      "It stays constant at 6",
+      "It decreases, from 6 to 4 to 2",
+      "It increases in proportion to volume"
+     ],
+     "a": 1,
+     "e": "For a cube of side s, SA = 6s^2 and V = s^3, so SA:V = 6/s. For s = 1, 2 and 4 the ratios are 6, 3 and 1.5. As cells grow, volume (demand for exchange) increases faster than surface area (capacity for exchange). This explains why cells stay small, and why structures such as microvilli and root hairs increase surface area.",
+     "l": 1
+    },
+    {
+     "q": "A plant cell is placed in a solution whose water potential is −0.8 MPa. The cell's water potential is −0.4 MPa. What happens?",
+     "o": [
+      "Water moves into the cell until it bursts",
+      "No net movement of water occurs",
+      "Water moves out of the cell and it may plasmolyze",
+      "Solute moves into the cell by osmosis",
+      "Water moves into the cell because the cell is hypertonic"
+     ],
+     "a": 2,
+     "e": "Water moves from higher (less negative) to lower (more negative) water potential. −0.4 MPa is higher than −0.8 MPa, so water leaves the cell, and the protoplast may pull away from the wall (plasmolysis). Plant cells do not burst because of the cell wall. Osmosis is the movement of water, not solutes. The cell is hypotonic relative to the solution, not hypertonic.",
+     "l": 2
+    },
+    {
+     "q": "Glucose enters intestinal cells together with Na+ through a symport protein, against the glucose concentration gradient. What directly powers this glucose movement?",
+     "o": [
+      "Direct hydrolysis of ATP by the symport protein",
+      "Simple diffusion of glucose through the phospholipid bilayer",
+      "Osmosis of water into the cell",
+      "Facilitated diffusion down the glucose gradient",
+      "The Na+ concentration gradient maintained by the Na+/K+ ATPase"
+     ],
+     "a": 4,
+     "e": "This is secondary active transport (cotransport). The Na+/K+ pump uses ATP to keep Na+ concentration low inside the cell. Na+ then flows down its gradient through the symporter, and the energy of that flow drags glucose uphill. The symporter itself does not hydrolyze ATP. Glucose is too large and polar to diffuse through the bilayer, and moving against its gradient rules out facilitated diffusion.",
+     "l": 3
+    },
+    {
+     "q": "An enzyme's reaction rate is measured with increasing substrate. Adding a competitive inhibitor lowers the rate at low substrate concentration. What happens at very high substrate concentration?",
+     "o": [
+      "The maximum rate is restored because substrate outcompetes the inhibitor",
+      "The rate drops to zero",
+      "The enzyme is permanently denatured",
+      "The maximum rate is permanently halved",
+      "The inhibitor binds to an allosteric site and blocks catalysis"
+     ],
+     "a": 0,
+     "e": "A competitive inhibitor resembles the substrate and binds the active site reversibly. Raising the substrate concentration makes substrate binding more likely, so the same maximum rate can eventually be reached (the apparent affinity is lower). A noncompetitive inhibitor binds an allosteric site and lowers the maximum rate no matter how much substrate is added. Inhibitors do not denature the enzyme.",
+     "l": 2
+    },
+    {
+     "q": "Where do the light-dependent reactions of photosynthesis occur, and what do they produce for the Calvin cycle?",
+     "o": [
+      "Stroma; glucose and O2",
+      "Thylakoid membranes; ATP and NADPH",
+      "Thylakoid membranes; CO2 and water",
+      "Mitochondrial matrix; ATP and NADH",
+      "Stroma; ATP and NADPH"
+     ],
+     "a": 1,
+     "e": "The light reactions use the photosystems and electron transport chain embedded in the thylakoid membranes. Water is split (releasing O2), and the energy of light is stored as ATP (through chemiosmosis with ATP synthase) and NADPH. The Calvin cycle in the stroma uses that ATP and NADPH to fix CO2 into sugar. NADH and the mitochondrial matrix belong to cellular respiration.",
+     "l": 1
+    },
+    {
+     "q": "In the electron transport chain of mitochondria, what is the direct source of energy used by ATP synthase to make ATP?",
+     "o": [
+      "The direct transfer of phosphate from glucose",
+      "The flow of H+ ions down their gradient from the intermembrane space to the matrix",
+      "The splitting of water molecules",
+      "The reduction of NAD+ in the matrix",
+      "Electrons flowing through ATP synthase"
+     ],
+     "a": 1,
+     "e": "Electrons from NADH and FADH2 move through the chain to O2, and the energy released pumps H+ into the intermembrane space. This proton-motive force drives H+ back into the matrix through ATP synthase, which phosphorylates ADP: oxidative phosphorylation by chemiosmosis. Electrons do not pass through ATP synthase, and substrate-level phosphorylation (direct phosphate transfer) occurs in glycolysis and the Krebs cycle.",
+     "l": 2
+    },
+    {
+     "q": "Yeast cells are moved from an aerobic to an anaerobic environment. Which change is expected?",
+     "o": [
+      "Glucose consumption rises because fermentation yields far less ATP per glucose",
+      "Glucose consumption falls because no ATP can be made",
+      "Oxygen becomes the final electron acceptor in the cytosol",
+      "The Krebs cycle speeds up to compensate",
+      "Ethanol production stops"
+     ],
+     "a": 0,
+     "e": "Without O2, the electron transport chain stops, and NADH can no longer be oxidized there. Yeast regenerate NAD+ through alcoholic fermentation, which keeps glycolysis running but yields only 2 ATP per glucose instead of roughly 30. To meet energy demand, cells consume glucose much faster and produce ethanol and CO2. The Krebs cycle slows because it depends on NAD+ regenerated by the chain.",
+     "l": 3
+    },
+    {
+     "q": "In a signal transduction pathway, a hormone binds a G protein-coupled receptor and activates adenylyl cyclase. What is the role of cyclic AMP in this pathway?",
+     "o": [
+      "It is the extracellular ligand that binds the receptor",
+      "It is the receptor in the plasma membrane",
+      "It directly enters the nucleus as a transcription factor in all cases",
+      "It is the enzyme that phosphorylates the receptor",
+      "It acts as a second messenger that relays and amplifies the signal inside the cell"
+     ],
+     "a": 4,
+     "e": "In GPCR pathways the first messenger (the ligand) stays outside the cell. Adenylyl cyclase converts ATP into cAMP, a small second messenger that diffuses through the cytoplasm and activates protein kinase A, which starts a phosphorylation cascade. Because each enzyme acts on many molecules, the signal is amplified. cAMP is neither the ligand nor the receptor nor a kinase.",
+     "l": 1
+    },
+    {
+     "q": "Body temperature rises, and sweating returns it toward normal. Which description fits this response?",
+     "o": [
+      "Positive feedback, because the response amplifies the stimulus",
+      "Positive feedback, because sweating increases over time",
+      "Signal amplification by a second messenger",
+      "Apoptosis triggered by heat",
+      "Negative feedback, because the response counteracts the change from the set point"
+     ],
+     "a": 4,
+     "e": "Negative feedback loops maintain homeostasis: a deviation is detected, and the response opposes it, bringing the variable back toward the set point. Thermoregulation, blood glucose control by insulin and glucagon, and blood pressure regulation are classic examples. Positive feedback amplifies a change and drives a process to completion, as in oxytocin during childbirth or fruit ripening by ethylene.",
+     "l": 2
+    },
+    {
+     "q": "A cell contains 20 picograms of DNA in G1. How much DNA does it contain at the end of the S phase and in each daughter cell after mitosis?",
+     "o": [
+      "20 pg after S; 10 pg in each daughter cell",
+      "40 pg after S; 40 pg in each daughter cell",
+      "40 pg after S; 20 pg in each daughter cell",
+      "40 pg after S; 10 pg in each daughter cell",
+      "80 pg after S; 20 pg in each daughter cell"
+     ],
+     "a": 2,
+     "e": "DNA replication in S phase doubles the amount, from 20 to 40 pg; chromosomes now consist of two sister chromatids. Mitosis separates the sister chromatids equally, so each daughter cell returns to 20 pg, identical to the parent cell in G1. Halving to 10 pg would happen only after meiosis II. Keeping 40 pg would mean the chromatids never separated.",
+     "l": 2
+    },
+    {
+     "q": "A mutation inactivates a tumor-suppressor protein that normally halts the cell cycle at the G1 checkpoint when DNA is damaged. What is the most likely consequence?",
+     "o": [
+      "Cells immediately stop dividing permanently",
+      "Cells with damaged DNA continue dividing, increasing the risk of cancer",
+      "Cells skip the S phase and divide without replicating DNA",
+      "Cyclin levels drop to zero, blocking mitosis",
+      "Apoptosis becomes more frequent in all cells"
+     ],
+     "a": 1,
+     "e": "Checkpoint proteins such as p53 detect DNA damage and either pause the cycle for repair or trigger apoptosis. Without them, cells with damaged DNA pass the G1 checkpoint and divide, so mutations accumulate, a step toward cancer. Tumor suppressors act like brakes; losing them removes control rather than stopping division. Cyclins and CDKs still drive the cycle, so mitosis is not blocked.",
+     "l": 3
+    },
+    {
+     "q": "In which phase of meiosis do homologous chromosomes separate?",
+     "o": [
+      "Anaphase II",
+      "Prophase I",
+      "Anaphase I",
+      "Metaphase II",
+      "Telophase II"
+     ],
+     "a": 2,
+     "e": "In meiosis I, homologous chromosomes pair (synapsis) and may cross over during prophase I, line up as pairs in metaphase I, and separate in anaphase I, reducing the chromosome number from diploid to haploid. In anaphase II, sister chromatids separate, as in mitosis. Mixing up these two anaphases is the most common meiosis error on exams.",
+     "l": 1
+    },
+    {
+     "q": "In a cross between two heterozygous pea plants (Tt × Tt), where T (tall) is completely dominant, what fraction of the tall offspring is expected to be heterozygous?",
+     "o": [
+      "1/2",
+      "3/4",
+      "1/4",
+      "2/3",
+      "1/3"
+     ],
+     "a": 3,
+     "e": "The Punnett square gives TT : Tt : tt in the ratio 1 : 2 : 1. Tall offspring are TT and Tt, three of four parts. Among those three parts, two are Tt, so the fraction is 2/3. The answer 1/2 is the fraction of heterozygotes among all offspring, and 3/4 is the fraction of tall plants. Conditional questions restrict the denominator to the stated group.",
+     "l": 2
+    },
+    {
+     "q": "A woman whose father had red-green color blindness (X-linked recessive) has normal vision. She has a son with a man with normal vision. What is the probability that their son is color-blind?",
+     "o": [
+      "1/2",
+      "1/4",
+      "0",
+      "1",
+      "3/4"
+     ],
+     "a": 0,
+     "e": "The woman received her father's only X, which carries the allele, so she is a carrier (X^B X^b) with normal vision. A son receives his X from his mother and his Y from his father. Each son therefore has a 1/2 chance of receiving X^b and being color-blind. The father's genotype does not matter for sons. The value 1/4 is the probability for any child (son or daughter) being a color-blind son.",
+     "l": 3
+    },
+    {
+     "q": "Two genes are on the same chromosome. In a testcross, 85% of offspring show parental phenotypes and 15% show recombinant phenotypes. What is the best conclusion?",
+     "o": [
+      "The genes assort independently",
+      "The genes are 85 map units apart",
+      "The genes are linked and about 15 map units apart",
+      "The genes are on different chromosomes",
+      "Crossing over never occurs between them"
+     ],
+     "a": 2,
+     "e": "Independent assortment in a testcross would give about 50% recombinants. A recombination frequency of 15% shows the genes are linked; the frequency corresponds to about 15 map units (centimorgans). Crossing over does occur between them, producing the recombinants. The parental percentage, 85%, is not the map distance. Higher frequencies mean genes are farther apart.",
+     "l": 3
+    },
+    {
+     "q": "A segment of the template DNA strand reads 3′–TAC GGA–5′. What is the mRNA sequence transcribed from it?",
+     "o": [
+      "5′–ATG CCT–3′",
+      "5′–UAC GGA–3′",
+      "3′–AUG CCU–5′",
+      "5′–AUG CCU–3′",
+      "5′–TAC GGA–3′"
+     ],
+     "a": 3,
+     "e": "RNA polymerase reads the template strand 3′ to 5′ and builds mRNA 5′ to 3′ using complementary bases, with uracil instead of thymine. T pairs with A, A with U, C with G and G with C, giving 5′–AUG CCU–3′; AUG is the start codon. The option with T is DNA, not RNA. The option 3′–AUG CCU–5′ has the correct bases but the wrong orientation.",
+     "l": 1
+    },
+    {
+     "q": "In eukaryotic cells, which modification of pre-mRNA allows one gene to code for several different proteins?",
+     "o": [
+      "Addition of the 5′ cap",
+      "Alternative splicing of exons",
+      "Addition of the poly-A tail",
+      "DNA methylation in the promoter",
+      "Translation on free ribosomes"
+     ],
+     "a": 1,
+     "e": "During RNA processing, introns are removed and exons are joined. Alternative splicing includes or skips different exons, so one primary transcript can produce several mRNAs and therefore several polypeptides. The 5′ cap and poly-A tail protect the mRNA and help export and translation but do not change the coding sequence. DNA methylation affects whether a gene is transcribed.",
+     "l": 2
+    },
+    {
+     "q": "In the lac operon of E. coli, what happens when lactose is present and glucose is absent?",
+     "o": [
+      "Allolactose binds the repressor, the repressor releases the operator, and transcription is high",
+      "The repressor binds the operator more tightly and transcription stops",
+      "Lactose binds RNA polymerase directly to block it",
+      "The operon is transcribed only when tryptophan is present",
+      "The lacI gene is turned off permanently"
+     ],
+     "a": 0,
+     "e": "The lac operon is inducible. Allolactose (a lactose isomer) binds the repressor and changes its shape so that it cannot bind the operator, allowing RNA polymerase to transcribe the genes. With glucose absent, cAMP levels rise and the cAMP–CAP complex further increases transcription. Tryptophan regulates the repressible trp operon. The lacI gene is constitutively expressed.",
+     "l": 3
+    },
+    {
+     "q": "A point mutation changes a codon from UAC (tyrosine) to UAA. What type of mutation is this and what is its likely effect?",
+     "o": [
+      "A silent mutation with no change in the protein",
+      "A missense mutation that changes one amino acid",
+      "A frameshift mutation that changes every later codon",
+      "A nonsense mutation that produces a truncated, likely nonfunctional protein",
+      "An insertion that adds one amino acid"
+     ],
+     "a": 3,
+     "e": "UAA is a stop codon. Changing a sense codon to a stop codon is a nonsense mutation: translation ends early and the protein is shortened, usually losing function. It is a substitution, so the reading frame is not shifted, and no base is inserted. A silent mutation would produce a codon for the same amino acid, and a missense mutation would substitute a different amino acid.",
+     "l": 3
+    },
+    {
+     "q": "Which condition is necessary for natural selection to change a population?",
+     "o": [
+      "Organisms that try to change in response to need",
+      "Heritable variation that affects survival and reproduction",
+      "Identical genotypes in all individuals",
+      "A population that is in Hardy–Weinberg equilibrium",
+      "Acquired traits being passed to offspring"
+     ],
+     "a": 1,
+     "e": "Natural selection requires variation among individuals, that this variation is heritable, and that it causes differential reproductive success. Individuals do not change because they need to, and traits acquired during life are not inherited (that is Lamarck's discredited idea). A population with identical genotypes or one in Hardy–Weinberg equilibrium is not evolving.",
+     "l": 1
+    },
+    {
+     "q": "In a population in Hardy–Weinberg equilibrium, 16% of individuals show a recessive phenotype. What percentage of the population is heterozygous?",
+     "o": [
+      "36%",
+      "40%",
+      "48%",
+      "24%",
+      "84%"
+     ],
+     "a": 2,
+     "e": "The recessive phenotype frequency is q^2 = 0.16, so q = 0.4 and p = 1 − 0.4 = 0.6. The heterozygote frequency is 2pq = 2(0.6)(0.4) = 0.48, or 48%. The value 36% is p^2 (homozygous dominant), 40% is q itself, and 84% is the dominant phenotype (p^2 + 2pq). Always start from q^2 when the recessive phenotype is given.",
+     "l": 3
+    },
+    {
+     "q": "A small group of birds colonizes an island, and by chance carries only a few of the alleles found in the mainland population. Which mechanism does this describe?",
+     "o": [
+      "Gene flow",
+      "Directional selection",
+      "Sexual selection",
+      "Founder effect, a type of genetic drift",
+      "Convergent evolution"
+     ],
+     "a": 3,
+     "e": "Genetic drift is a random change in allele frequencies, strongest in small populations. When a few individuals start a new population, their allele frequencies may differ by chance from the source population: the founder effect. A bottleneck is the related case where a population is drastically reduced. Gene flow is the movement of alleles between populations, and selection is not random.",
+     "l": 2
+    },
+    {
+     "q": "Which observation provides molecular evidence for common ancestry among organisms?",
+     "o": [
+      "All known organisms use nearly the same genetic code",
+      "Bats and birds both have wings",
+      "Dolphins and sharks have streamlined bodies",
+      "Cacti and some spurges both store water in thick stems",
+      "Fossils are found in older and younger rock layers"
+     ],
+     "a": 0,
+     "e": "A nearly universal genetic code and shared biochemical features (DNA, ribosomes, ATP) are best explained by descent from a common ancestor. Bird and bat wings as wings, streamlined bodies in dolphins and sharks, and succulent stems in cacti and spurges are analogous traits produced by convergent evolution under similar selective pressures. The fossil record is evidence, but not molecular evidence.",
+     "l": 2
+    },
+    {
+     "q": "In a food chain, producers store 10,000 kcal of energy. Approximately how much energy is available to secondary consumers?",
+     "o": [
+      "1,000 kcal",
+      "10 kcal",
+      "5,000 kcal",
+      "10,000 kcal",
+      "100 kcal"
+     ],
+     "a": 4,
+     "e": "Roughly 10% of the energy at one trophic level is transferred to the next; the rest is lost mostly as heat from metabolism or not consumed. Primary consumers receive about 1,000 kcal, and secondary consumers about 10% of that, 100 kcal. The value 10 kcal would correspond to tertiary consumers. Energy flows through ecosystems; it is not recycled like matter.",
+     "l": 1
+    },
+    {
+     "q": "A population grows logistically with carrying capacity K = 1,000. At which population size is the growth rate (individuals added per unit time) greatest?",
+     "o": [
+      "1,000",
+      "100",
+      "0",
+      "500",
+      "900"
+     ],
+     "a": 3,
+     "e": "In the logistic model dN/dt = rN(K − N)/K. The product N(K − N) is largest when N = K/2, so the growth rate is maximal at 500 individuals. Near zero there are few individuals to reproduce, and near K = 1,000 resources limit growth, so dN/dt approaches zero in both cases. The per capita rate is highest at small N, which is a different quantity.",
+     "l": 2
+    },
+    {
+     "q": "When a keystone predator is removed from a rocky intertidal community, one mussel species comes to dominate and species diversity drops. What does this show?",
+     "o": [
+      "The predator was the most abundant species in the community",
+      "The mussels were the keystone species",
+      "Removing any species always lowers diversity by the same amount",
+      "The predator maintained diversity by limiting a competitively dominant prey species",
+      "Primary productivity is unaffected by species interactions"
+     ],
+     "a": 3,
+     "e": "A keystone species has an effect on community structure much larger than its abundance would suggest. By eating the dominant competitor, the predator frees space and resources for other species; without it, competitive exclusion reduces diversity. Keystone species are often not abundant. The mussels are the dominant competitor, not the keystone, and effects of removal differ greatly between species.",
+     "l": 3
+    },
+    {
+     "q": "Nitrogen-fixing bacteria in root nodules of legumes perform which conversion?",
+     "o": [
+      "Ammonium into nitrate",
+      "Nitrate into N2 gas",
+      "Atmospheric N2 into ammonia (NH3/NH4+)",
+      "Proteins into ammonium",
+      "CO2 into glucose"
+     ],
+     "a": 2,
+     "e": "Nitrogen fixation converts unusable atmospheric N2 into ammonia, which plants can assimilate. The bacteria (for example Rhizobium) receive sugars from the plant in a mutualism. Nitrification converts ammonium into nitrite and nitrate, denitrification returns nitrate to N2 gas, and ammonification (decomposition) releases ammonium from organic matter. CO2 fixation is photosynthesis.",
+     "l": 2
+    },
+    {
+     "q": "A researcher measures dissolved oxygen in two sealed pond-water bottles, one in light and one in darkness, for 24 hours. Oxygen rose by 3 mg/L in light and fell by 1 mg/L in darkness. What is the gross primary productivity in oxygen terms?",
+     "o": [
+      "4 mg/L per day",
+      "3 mg/L per day",
+      "2 mg/L per day",
+      "1 mg/L per day",
+      "−1 mg/L per day"
+     ],
+     "a": 0,
+     "e": "The light bottle measures net primary productivity (photosynthesis minus respiration): +3 mg/L. The dark bottle measures respiration alone: −1 mg/L, that is 1 mg/L consumed. Gross productivity is net productivity plus respiration: 3 + 1 = 4 mg/L per day. The value 3 is the net value only, and 2 wrongly subtracts respiration a second time.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uap_ushistory",
+   "title": "AP U.S. History",
+   "minutes": 8,
+   "summary": [
+    [
+     "Course and exam",
+     "APUSH covers nine periods from 1491 to the present and is organized around themes such as American and national identity; work, exchange and technology; geography and environment; migration and settlement; politics and power; America in the world; and American and regional culture. The digital exam has stimulus-based multiple-choice sets, short-answer questions, a document-based question and a long essay; the short-answer and long-essay questions are being revised for May 2027, so check the official exam page."
+    ],
+    [
+     "Periods 1–2 (1491–1754)",
+     "Diverse Native societies adapted to their environments. The Columbian Exchange and Spanish encomienda transformed the Americas. English colonies differed by region: Puritan New England, tobacco Chesapeake with a shift to enslaved labor after Bacon's Rebellion, diverse middle colonies, and plantation societies further south. Mercantilism and the Great Awakening shaped colonial life."
+    ],
+    [
+     "Period 3 (1754–1800)",
+     "The Seven Years' War left Britain in debt; new taxes provoked resistance based on rights and Enlightenment ideas. The Declaration of Independence, the Revolution, the weak Articles of Confederation, Shays' Rebellion, the Constitution and the first party system followed. Washington warned against permanent alliances and factions."
+    ],
+    [
+     "Period 4 (1800–1848)",
+     "The market revolution, the Second Great Awakening and reform movements (abolition, women's rights, temperance) transformed society. Jacksonian democracy expanded white male suffrage and fought the Second Bank. The Monroe Doctrine defined foreign policy; Indian removal and sectional tensions grew."
+    ],
+    [
+     "Period 5 (1844–1877)",
+     "Manifest Destiny led to Texas annexation and the Mexican-American War. Disputes over slavery in the territories produced the Compromise of 1850, the Kansas-Nebraska Act, Dred Scott and the Civil War. Reconstruction brought the 13th, 14th and 15th Amendments but ended in 1877 with many gains reversed."
+    ],
+    [
+     "Period 6 (1865–1898)",
+     "Industrialization, big business and the Gospel of Wealth; labor unions and strikes; New Immigration and nativism; western settlement, wars against Plains nations and the Dawes Act; the Populist movement; Jim Crow and Plessy v. Ferguson."
+    ],
+    [
+     "Period 7 (1890–1945)",
+     "Imperialism after 1898; Progressive reforms; the First World War; the 1920s culture conflicts; the Great Depression and the New Deal; the Second World War, the home front and Japanese American internment."
+    ],
+    [
+     "Periods 8–9 (1945–present)",
+     "Containment and the Cold War; the civil rights movement and Brown v. Board; the Great Society; Vietnam and limits on presidential war powers; the conservative resurgence under Reagan; the end of the Cold War; globalization and NAFTA; the response to September 11."
+    ]
+   ],
+   "mustKnow": [
+    "Nine periods: 1491–1607, 1607–1754, 1754–1800, 1800–1848, 1844–1877, 1865–1898, 1890–1945, 1945–1980, 1980–present.",
+    "Multiple-choice sets are built on primary or secondary sources: identify author, date, audience and purpose (sourcing).",
+    "Bacon's Rebellion (1676) accelerated the Chesapeake shift to enslaved African labor.",
+    "Shays' Rebellion exposed weaknesses of the Articles of Confederation.",
+    "Monroe Doctrine (1823): no new European colonization in the Americas.",
+    "Kansas-Nebraska Act (1854) and Dred Scott (1857) inflamed the slavery question.",
+    "Plessy v. Ferguson (1896) upheld 'separate but equal'; Brown v. Board (1954) overturned it for public schools.",
+    "Truman Doctrine (1947) began containment with aid to Greece and Turkey.",
+    "War Powers Resolution (1973) tried to limit presidential war-making after Vietnam.",
+    "Contextualization means connecting a source to broader developments before, during and after it."
+   ],
+   "haps": [
+    {
+     "f": "Period 5 dates and core theme",
+     "b": "1844–1877: expansion, sectional crisis over slavery, Civil War and Reconstruction",
+     "hot": true
+    },
+    {
+     "f": "Gospel of Wealth",
+     "b": "Carnegie (1889): the rich should use their fortunes for the public good."
+    },
+    {
+     "f": "Populist (Omaha) Platform demands",
+     "b": "Free silver, graduated income tax, government ownership of railroads, direct election of senators",
+     "hot": true
+    },
+    {
+     "f": "Turner thesis (1893)",
+     "b": "The frontier shaped American democracy and character; the frontier was declared closed in 1890."
+    },
+    {
+     "f": "Korematsu v. United States (1944)",
+     "b": "Upheld Japanese American removal; example of wartime limits on civil liberties."
+    },
+    {
+     "f": "HIPP sourcing",
+     "b": "Historical situation, Intended audience, Purpose, Point of view"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Read the passage (original summary written for practice): \"Before 1492, North American peoples adapted to very different environments. In the Southwest, maize cultivation and irrigation supported permanent towns. In the Great Basin and on the western plains, mobile groups relied mainly on hunting and foraging. In the Northeast, many nations combined farming with hunting and lived in semi-permanent villages.\" Which conclusion is best supported by the passage?",
+     "o": [
+      "All North American peoples practiced the same form of intensive agriculture",
+      "Native societies remained static and unchanged before European contact",
+      "Maize cultivation spread to North America only after Spanish arrival",
+      "Native societies developed economic and social structures shaped largely by their natural environments",
+      "Native peoples of the Northeast relied entirely on long-distance trade"
+     ],
+     "a": 3,
+     "e": "The passage contrasts farming towns in the Southwest, mobile hunting societies in the Great Basin and plains, and mixed economies in the Northeast, so the best inference is that environment shaped economic and social organization (Period 1). It explicitly denies uniformity, and maize spread northward from Mesoamerica long before 1492. Nothing in the passage supports the claim that these societies were static.",
+     "l": 1
+    },
+    {
+     "q": "Which development was the most direct demographic consequence of the Columbian Exchange in the Americas during the 1500s?",
+     "o": [
+      "A catastrophic decline of Native populations caused largely by Old World diseases such as smallpox",
+      "A rapid increase in Native populations due to new European crops",
+      "The immediate end of all trade between Native nations",
+      "Mass migration of Native peoples to Europe",
+      "The replacement of maize by wheat as the main crop in Mesoamerica"
+     ],
+     "a": 0,
+     "e": "The Columbian Exchange moved plants, animals, people and microbes across the Atlantic. Native Americans lacked immunity to smallpox, measles and influenza, and epidemics killed a very large share of the population, which also encouraged Europeans to import enslaved Africans for labor. Maize and potatoes traveled to Europe and boosted population there, not in the Americas; maize remained central in Mesoamerica.",
+     "l": 1
+    },
+    {
+     "q": "Read the passage (original summary written for practice): \"In the 1540s a Spanish friar who had once held Native laborers himself denounced colonists who forced Native people to work in mines and fields, arguing that conquest had to be justified by religious instruction, not by profit.\" The friar's criticism was directed most directly at which system?",
+     "o": [
+      "The headright system, which granted land to settlers who paid for servants' passage",
+      "The Navigation Acts, which controlled colonial trade",
+      "The Iroquois Confederacy's system of tribute",
+      "The encomienda system, which granted colonists Native labor in return for supposed protection and Christian instruction",
+      "The Mayflower Compact's system of self-government"
+     ],
+     "a": 3,
+     "e": "The description matches the critique by Bartolomé de las Casas of the Spanish encomienda, in which colonists received the labor and tribute of Native people in exchange for nominal protection and Christian instruction. It led to debates over the treatment of Native peoples and to Spanish reforms in the 1540s. The headright system belonged to English Chesapeake colonies; the Navigation Acts were English trade laws.",
+     "l": 3
+    },
+    {
+     "q": "Read the excerpt from John Winthrop, sermon aboard the Arbella, 1630 (spelling modernized): \"For we must consider that we shall be as a city upon a hill. The eyes of all people are upon us.\" Winthrop's statement best reflects which goal of the Massachusetts Bay colonists?",
+     "o": [
+      "To establish a colony based on religious toleration for all faiths",
+      "To make the colony primarily a center for tobacco production",
+      "To create a model Christian community that would set an example for others",
+      "To seek immediate independence from England",
+      "To convert the colony into a royal military outpost"
+     ],
+     "a": 2,
+     "e": "Puritans hoped to build a godly commonwealth whose success would demonstrate their reformed faith to England and the world; the 'city upon a hill' image expresses this sense of mission and public scrutiny. Massachusetts Bay did not practice broad toleration (dissenters like Roger Williams and Anne Hutchinson were banished). Tobacco was the Chesapeake staple, and independence was not a seventeenth-century goal.",
+     "l": 1
+    },
+    {
+     "q": "Read the passage (original summary written for practice): \"In Virginia after 1650, many former indentured servants could not obtain good land. Their discontent erupted in 1676, when frontier settlers attacked Native villages and later burned Jamestown.\" Which development in the following decades was most closely connected to the events described?",
+     "o": [
+      "Virginia abolished slavery and relied on wage labor",
+      "The English Crown granted Virginia independence",
+      "Puritans took control of the Virginia legislature",
+      "Tobacco cultivation ended in the Chesapeake",
+      "Chesapeake planters increasingly turned from indentured servants to enslaved Africans as their main labor force"
+     ],
+     "a": 4,
+     "e": "The passage describes Bacon's Rebellion (1676). Afterward, Chesapeake elites increasingly relied on enslaved Africans, whose status was hereditary and lifelong, partly to avoid a large class of discontented freed servants; falling servant supply and the growth of the Atlantic slave trade contributed. Slave codes hardened racial lines. Tobacco remained the main crop, and Virginia stayed an English colony.",
+     "l": 2
+    },
+    {
+     "q": "The Navigation Acts passed by the English Parliament in the mid-1600s were intended primarily to",
+     "o": [
+      "encourage colonists to trade freely with France and Spain",
+      "enforce mercantilist policies by directing colonial trade to benefit England",
+      "abolish the Atlantic slave trade",
+      "create a colonial parliament with power to tax England",
+      "guarantee religious freedom in the colonies"
+     ],
+     "a": 1,
+     "e": "Mercantilism held that colonies should supply raw materials and buy manufactured goods to enrich the mother country. The Navigation Acts required certain goods (such as tobacco) to be shipped only to England and on English or colonial ships. Lax enforcement, later called salutary neglect, allowed colonial smuggling, which made the stricter enforcement after 1763 more provocative.",
+     "l": 2
+    },
+    {
+     "q": "Which was a major effect of the First Great Awakening in the 1730s and 1740s?",
+     "o": [
+      "It strengthened the authority of the Church of England in all colonies",
+      "It ended religious diversity in the colonies",
+      "It led directly to the ratification of the Constitution",
+      "It caused the colonies to adopt Catholicism as an official religion",
+      "It challenged established religious authority and emphasized personal, emotional religious experience"
+     ],
+     "a": 4,
+     "e": "Itinerant preachers such as George Whitefield and Jonathan Edwards stressed individual conversion and emotional piety, splitting congregations into 'New Lights' and 'Old Lights' and encouraging people to question established clergy. Denominations multiplied and new colleges were founded. Historians often link this questioning of authority with later revolutionary thought, but it did not unify religion or strengthen the Anglican church.",
+     "l": 2
+    },
+    {
+     "q": "Read the excerpt from Thomas Paine, Common Sense, 1776: \"There is something very absurd, in supposing a continent to be perpetually governed by an island.\" Paine's argument in this excerpt is based mainly on",
+     "o": [
+      "the claim that Parliament had the right to tax the colonies",
+      "the belief that the colonies should seek an alliance with Britain against France",
+      "the argument that monarchy was the best form of government",
+      "a legal defense of the Stamp Act",
+      "the claim that it was unnatural and impractical for a small, distant island to rule a large continent"
+     ],
+     "a": 4,
+     "e": "Common Sense used plain language and appeals to reason and geography: a continent across an ocean should not be governed by an island. Paine also attacked monarchy and hereditary rule and urged immediate independence, so the options defending Parliament, monarchy or the Stamp Act reverse his position. The pamphlet sold widely and helped shift public opinion toward independence in early 1776.",
+     "l": 1
+    },
+    {
+     "q": "Read the excerpt from the Declaration of Independence, 1776: \"We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness.\" The ideas in this excerpt were most directly influenced by",
+     "o": [
+      "the divine right of kings",
+      "mercantilist economic theory",
+      "the Puritan covenant of grace alone",
+      "Enlightenment theories of natural rights, such as those of John Locke",
+      "the Articles of Confederation"
+     ],
+     "a": 3,
+     "e": "The Declaration draws on Enlightenment political philosophy, especially Locke's theory that people have natural rights and that governments derive legitimacy from the consent of the governed and may be altered when they violate those rights. Divine right is the opposite theory. Mercantilism is economic, and the Articles of Confederation were drafted after the Declaration, so they could not have influenced it.",
+     "l": 1
+    },
+    {
+     "q": "Read the excerpt from George Washington, Farewell Address, 1796: \"It is our true policy to steer clear of permanent alliances with any portion of the foreign world.\" Washington's advice was most consistent with which later U.S. policy?",
+     "o": [
+      "Joining the League of Nations in 1920",
+      "Creating NATO in 1949",
+      "Annexing Hawaii in 1898",
+      "Avoiding binding military alliances with European powers through most of the 1800s",
+      "Signing the Treaty of Alliance with France in 1778"
+     ],
+     "a": 3,
+     "e": "Washington warned against permanent entanglements, and the U.S. avoided formal alliances with European powers for most of the nineteenth century; the Senate also rejected the League of Nations, a later expression of the same tradition. Joining NATO in 1949 marked a clear break with it. The 1778 alliance with France came before the address and was precisely the kind of commitment he warned about.",
+     "l": 2
+    },
+    {
+     "q": "Read the passage (original summary written for practice): \"In 1786 and 1787, indebted farmers in western Massachusetts closed courts to stop foreclosures. The state raised a private militia to suppress them because the national government could not raise an army.\" The events described most directly contributed to",
+     "o": [
+      "calls for a stronger central government and the Constitutional Convention of 1787",
+      "the ratification of the Articles of Confederation",
+      "the creation of the Bank of the United States in 1791",
+      "the Whiskey Rebellion",
+      "the adoption of the Monroe Doctrine"
+     ],
+     "a": 0,
+     "e": "The passage describes Shays' Rebellion. Because the Confederation Congress lacked power to tax and raise forces, many leaders concluded that the Articles were too weak, which strengthened support for the Philadelphia convention that wrote the Constitution. The Articles had already been ratified in 1781. The Whiskey Rebellion (1794) was suppressed by the new federal government, demonstrating its greater power.",
+     "l": 3
+    },
+    {
+     "q": "Read the excerpt from President James Monroe's message to Congress, 1823: \"The American continents, by the free and independent condition which they have assumed and maintain, are henceforth not to be considered as subjects for future colonization by any European powers.\" The primary purpose of this statement was to",
+     "o": [
+      "warn European powers against new colonization or intervention in the Western Hemisphere",
+      "announce a U.S. plan to colonize South America",
+      "form a military alliance with Britain",
+      "declare war on Spain",
+      "end U.S. trade with Latin America"
+     ],
+     "a": 0,
+     "e": "The Monroe Doctrine declared the Americas closed to further European colonization and warned against interference with newly independent Latin American states, while promising U.S. non-interference in European affairs. The U.S. lacked the naval power to enforce it at the time, but it became a lasting principle and was later expanded by the Roosevelt Corollary of 1904.",
+     "l": 1
+    },
+    {
+     "q": "Read the excerpt from Andrew Jackson's message vetoing the recharter of the Second Bank of the United States, 1832: \"It is to be regretted that the rich and powerful too often bend the acts of government to their selfish purposes.\" Jackson's veto message most directly reflected",
+     "o": [
+      "support for a national bank to promote industrial growth",
+      "suspicion of concentrated economic power and a claim to defend ordinary citizens against elites",
+      "the Whig Party's American System",
+      "a commitment to raise protective tariffs",
+      "the belief that the Supreme Court should decide all economic policy"
+     ],
+     "a": 1,
+     "e": "Jackson portrayed the Second Bank as a privileged monopoly serving the wealthy and foreign investors, and presented himself as the defender of farmers and workers — central themes of Jacksonian democracy. Henry Clay and the Whigs supported the Bank as part of the American System. Jackson also rejected the argument that the Supreme Court's McCulloch decision settled the Bank's constitutionality for the president.",
+     "l": 3
+    },
+    {
+     "q": "Read the excerpt from the Declaration of Sentiments, Seneca Falls Convention, 1848: \"We hold these truths to be self-evident: that all men and women are created equal.\" The authors of the Declaration of Sentiments most likely modeled their document on the Declaration of Independence in order to",
+     "o": [
+      "claim that the nation's founding principles of equality should extend to women",
+      "argue that women should not participate in reform movements",
+      "reject the principles of the American Revolution",
+      "support the immediate annexation of Texas",
+      "defend the system of slavery"
+     ],
+     "a": 0,
+     "e": "Elizabeth Cady Stanton and other organizers deliberately echoed the 1776 Declaration, adding 'and women', to show that excluding women from rights contradicted the nation's own ideals. They listed grievances, including lack of suffrage. Many participants were active in abolitionism and reform movements energized by the Second Great Awakening, so the document did not reject reform or defend slavery.",
+     "l": 2
+    },
+    {
+     "q": "The Erie Canal, completed in 1825, contributed most directly to which development?",
+     "o": [
+      "The spread of cotton cultivation into the Southwest",
+      "The end of the market revolution",
+      "A decline in trade on the Great Lakes",
+      "The decline of the port of New York",
+      "Stronger economic links between the Northeast and the Midwest and the growth of New York City"
+     ],
+     "a": 4,
+     "e": "The canal connected the Hudson River with Lake Erie, sharply reducing transport costs between the Great Lakes region and the Atlantic coast. Midwestern farm goods flowed east and manufactured goods west, making New York City the leading port. Along with railroads and the telegraph, it was a key element of the market revolution and tied the Northwest economically to the Northeast rather than to the South.",
+     "l": 2
+    },
+    {
+     "q": "Read the excerpt from journalist John L. O'Sullivan, 1845: \"...our manifest destiny to overspread the continent allotted by Providence for the free development of our yearly multiplying millions.\" The idea expressed in this excerpt was used most directly to justify",
+     "o": [
+      "the end of slavery in the territories",
+      "American isolation from all foreign affairs",
+      "the annexation of Texas and expansion to the Pacific, including the Mexican-American War",
+      "the Indian Reorganization Act",
+      "restrictions on immigration from Europe"
+     ],
+     "a": 2,
+     "e": "Manifest Destiny was the belief that the United States was divinely intended to expand across the continent. It supported the annexation of Texas (1845), the Oregon settlement (1846) and the Mexican-American War (1846–1848), which added the Mexican Cession. Expansion intensified, rather than ended, conflict over slavery in the territories, as the Wilmot Proviso debate showed.",
+     "l": 1
+    },
+    {
+     "q": "Read the excerpt from Abraham Lincoln, speech in Springfield, Illinois, 1858: \"A house divided against itself cannot stand. I believe this government cannot endure, permanently half slave and half free.\" Which development of the 1850s provides the most direct context for Lincoln's statement?",
+     "o": [
+      "The Missouri Compromise, which settled the slavery question permanently",
+      "The ratification of the Thirteenth Amendment",
+      "The Compromise of 1877",
+      "The Kansas-Nebraska Act and the Dred Scott decision, which opened the territories to slavery",
+      "The passage of the Homestead Act"
+     ],
+     "a": 3,
+     "e": "The Kansas-Nebraska Act (1854) replaced the Missouri Compromise line with popular sovereignty, and the Dred Scott decision (1857) held that Congress could not ban slavery in the territories. Lincoln argued that these steps pointed toward nationalizing slavery, so the Union would eventually become all one thing or all the other. The Thirteenth Amendment (1865) and the Compromise of 1877 came later.",
+     "l": 3
+    },
+    {
+     "q": "Read the excerpt from Frederick Douglass, speech in Rochester, New York, 1852: \"What, to the American slave, is your 4th of July? I answer: a day that reveals to him, more than all other days in the year, the gross injustice and cruelty to which he is the constant victim.\" Douglass's main argument in this excerpt is that",
+     "o": [
+      "enslaved people shared fully in the nation's independence",
+      "the Fourth of July should be abolished as a holiday",
+      "celebrating liberty while slavery persisted exposed the nation's hypocrisy",
+      "enslaved people should emigrate to Africa",
+      "the Constitution explicitly protected the rights of free Black Americans"
+     ],
+     "a": 2,
+     "e": "Speaking at an Independence Day event, Douglass contrasted the nation's celebration of freedom with the reality of millions in bondage, arguing that the holiday revealed injustice to the enslaved. He did not propose abolishing the holiday or support colonization; Douglass opposed emigration schemes. The excerpt itself makes no constitutional claim, and Black Americans' rights were not protected in practice in 1852.",
+     "l": 2
+    },
+    {
+     "q": "The Fourteenth Amendment (1868) promised citizenship and equal protection of the laws. Which development most limited its effect in the late 1800s?",
+     "o": [
+      "The passage of the Fifteenth Amendment",
+      "Supreme Court rulings such as Plessy v. Ferguson and the spread of Jim Crow laws after Reconstruction ended",
+      "The creation of the Freedmen's Bureau",
+      "The Civil Rights Act of 1964",
+      "The election of Black officials during Reconstruction"
+     ],
+     "a": 1,
+     "e": "After federal troops withdrew from the South following the Compromise of 1877, Southern states passed segregation laws and disfranchised Black voters with poll taxes and literacy tests. The Supreme Court narrowed the amendment, and Plessy v. Ferguson (1896) upheld 'separate but equal'. The Freedmen's Bureau and Black officeholders belonged to Reconstruction itself, and the Civil Rights Act came almost a century later.",
+     "l": 3
+    },
+    {
+     "q": "Read the excerpt from Andrew Carnegie, essay on wealth, 1889: \"The man who dies thus rich dies disgraced.\" Carnegie's statement best expresses the idea that",
+     "o": [
+      "the government should seize large fortunes through taxation",
+      "the wealthy have a moral duty to use their fortunes for the public good during their lifetimes",
+      "workers should own the factories they work in",
+      "wealth should always be passed intact to one's heirs",
+      "laissez-faire capitalism should be abolished"
+     ],
+     "a": 1,
+     "e": "In his 'Gospel of Wealth' Carnegie defended industrial capitalism and large fortunes but argued that the rich should act as trustees, spending their wealth on libraries, universities and other public benefits instead of leaving it to heirs. He did not call for government seizure of wealth or workers' ownership, and he supported, rather than opposed, the capitalist system that created his fortune.",
+     "l": 2
+    },
+    {
+     "q": "Read the excerpt from the Omaha Platform of the People's Party, 1892: \"We meet in the midst of a nation brought to the verge of moral, political, and material ruin.\" Which policy did the People's Party support in response to the conditions it described?",
+     "o": [
+      "Strict adherence to the gold standard",
+      "Higher tariffs to protect manufacturers",
+      "Free coinage of silver, a graduated income tax and government ownership of railroads",
+      "Lower taxes on corporations and banks",
+      "Repeal of the Interstate Commerce Act"
+     ],
+     "a": 2,
+     "e": "The Populists, largely farmers suffering from debt, falling crop prices and high railroad rates, wanted inflation through silver coinage, a graduated income tax, direct election of senators and government ownership of railroads and telegraphs. The gold standard and protective tariffs were favored by eastern business interests. Several Populist goals were later achieved through Progressive Era reforms.",
+     "l": 2
+    },
+    {
+     "q": "Read the excerpt from historian Frederick Jackson Turner, 1893: \"The existence of an area of free land, its continuous recession, and the advance of American settlement westward, explain American development.\" Turner's thesis is best understood as an argument that",
+     "o": [
+      "European traditions were the main source of American institutions",
+      "the frontier had little influence on American history",
+      "the experience of westward settlement shaped American democracy and national character",
+      "urban industrial workers were the main drivers of American development",
+      "Native American nations had no role in the history of the West"
+     ],
+     "a": 2,
+     "e": "Turner argued that the frontier, with its available land, encouraged individualism, democracy and a distinct American identity, and he noted that the 1890 census had declared the frontier closed. His thesis downplayed European roots. Later historians criticized it for ignoring Native peoples, women and the role of the federal government, but the excerpt itself argues for the frontier's central role.",
+     "l": 3
+    },
+    {
+     "q": "Which law was a response to nativist opposition to immigration in the late nineteenth century?",
+     "o": [
+      "The Chinese Exclusion Act of 1882",
+      "The Homestead Act of 1862",
+      "The Dawes Act of 1887",
+      "The Sherman Antitrust Act of 1890",
+      "The Pendleton Act of 1883"
+     ],
+     "a": 0,
+     "e": "Hostility toward Chinese laborers on the West Coast, who were accused of lowering wages, led Congress to bar Chinese immigration in 1882 — the first major federal law to restrict immigration by nationality. The Homestead Act distributed western land, the Dawes Act divided reservation land, the Sherman Act targeted monopolies, and the Pendleton Act created a merit-based civil service.",
+     "l": 2
+    },
+    {
+     "q": "Read the excerpt from Woodrow Wilson's address asking Congress to declare war, April 1917: \"The world must be made safe for democracy.\" Wilson's statement best illustrates",
+     "o": [
+      "a policy of strict neutrality in European affairs",
+      "support for the Roosevelt Corollary in Latin America",
+      "the dollar diplomacy of the Taft administration",
+      "an idealistic justification for U.S. entry into the First World War",
+      "opposition to self-determination for European nations"
+     ],
+     "a": 3,
+     "e": "Wilson framed entry into the war in 1917 as a crusade for democracy and later proposed the Fourteen Points, including self-determination and a League of Nations. Immediate causes included unrestricted submarine warfare and the Zimmermann Telegram. Wilson had earlier pursued neutrality, but this statement comes from his war message, so it marks the end of that policy rather than its continuation.",
+     "l": 1
+    },
+    {
+     "q": "Read the excerpt from Franklin D. Roosevelt's first inaugural address, March 1933: \"So, first of all, let me assert my firm belief that the only thing we have to fear is fear itself.\" Roosevelt's speech was delivered in the context of",
+     "o": [
+      "the U.S. entry into the Second World War",
+      "the stock market boom of the 1920s",
+      "the beginning of the Cold War",
+      "the passage of the Social Security Act",
+      "the Great Depression and a severe banking crisis"
+     ],
+     "a": 4,
+     "e": "In March 1933, unemployment was very high and banks across the country had failed or closed. Roosevelt sought to restore confidence; within days he declared a bank holiday and Congress passed the Emergency Banking Act, beginning the First Hundred Days of the New Deal. The Social Security Act came in 1935, and the U.S. entered the war in December 1941 after Pearl Harbor.",
+     "l": 1
+    },
+    {
+     "q": "Upton Sinclair's novel The Jungle (1906), which described conditions in Chicago meatpacking plants, contributed most directly to",
+     "o": [
+      "the creation of the Federal Reserve",
+      "the Nineteenth Amendment",
+      "the Meat Inspection Act and the Pure Food and Drug Act",
+      "the Volstead Act",
+      "the Wagner Act"
+     ],
+     "a": 2,
+     "e": "Sinclair was a muckraker who hoped to expose the exploitation of immigrant workers, but readers reacted most strongly to descriptions of unsanitary food. Public outrage and President Theodore Roosevelt's support led Congress to pass both laws in 1906, a classic Progressive Era expansion of federal regulation. The Federal Reserve (1913), women's suffrage (1920) and the Wagner Act (1935) arose from different movements.",
+     "l": 2
+    },
+    {
+     "q": "Executive Order 9066 (1942) and the Supreme Court decision in Korematsu v. United States (1944) are best seen as examples of",
+     "o": [
+      "the expansion of civil rights for Asian Americans",
+      "the tension between national security and civil liberties during wartime",
+      "the U.S. policy of neutrality before Pearl Harbor",
+      "the Supreme Court limiting presidential war powers",
+      "the end of racial discrimination in the armed forces"
+     ],
+     "a": 1,
+     "e": "After Pearl Harbor, the order authorized the removal of about 120,000 people of Japanese ancestry, most of them U.S. citizens, from the West Coast to internment camps. The Court upheld the removal in Korematsu, citing military necessity. The episode is a key example of wartime restrictions on civil liberties; in 1988 the federal government formally apologized and paid reparations to survivors.",
+     "l": 3
+    },
+    {
+     "q": "Read the excerpt from Harry S. Truman's address to Congress, March 1947: \"I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.\" Truman's statement is most closely associated with which policy?",
+     "o": [
+      "Isolationism in foreign affairs",
+      "Containment of communism, beginning with aid to Greece and Turkey",
+      "Détente with the Soviet Union",
+      "The Good Neighbor Policy toward Latin America",
+      "Massive retaliation as the only defense strategy"
+     ],
+     "a": 1,
+     "e": "The Truman Doctrine asked Congress for aid to Greece and Turkey, which were threatened by communist insurgency and Soviet pressure, and committed the U.S. to containing the spread of communism. It was followed by the Marshall Plan and NATO. Détente came in the 1970s, massive retaliation was an Eisenhower-era doctrine, and the Good Neighbor Policy dated from the 1930s.",
+     "l": 1
+    },
+    {
+     "q": "Read the excerpt from the Supreme Court's decision in Brown v. Board of Education, 1954: \"We conclude that in the field of public education the doctrine of 'separate but equal' has no place. Separate educational facilities are inherently unequal.\" The decision quoted above directly overturned the principle established in",
+     "o": [
+      "Marbury v. Madison (1803)",
+      "Dred Scott v. Sandford (1857)",
+      "Plessy v. Ferguson (1896)",
+      "Roe v. Wade (1973)",
+      "Miranda v. Arizona (1966)"
+     ],
+     "a": 2,
+     "e": "Plessy v. Ferguson had upheld state-mandated segregation under the doctrine of 'separate but equal'. In Brown, the Warren Court unanimously held that segregated public schools violated the Equal Protection Clause of the Fourteenth Amendment. Implementation met massive resistance in the South, as at Little Rock in 1957. Marbury established judicial review; Roe and Miranda came later.",
+     "l": 2
+    },
+    {
+     "q": "Read the excerpt from Dwight D. Eisenhower's farewell address, 1961: \"In the councils of government, we must guard against the acquisition of unwarranted influence, whether sought or unsought, by the military-industrial complex.\" Eisenhower's warning reflected concern about",
+     "o": [
+      "the spread of communism in Latin America",
+      "the decline of American manufacturing after 1945",
+      "the growth of the civil rights movement",
+      "the lasting influence of a large permanent defense establishment and arms industry on government",
+      "the costs of the New Deal's social programs"
+     ],
+     "a": 3,
+     "e": "During the Cold War, the U.S. maintained large standing forces and a permanent armaments industry for the first time in peacetime. Eisenhower, a former general, warned that the combination of military and industrial interests could gain undue influence over policy and spending. The quotation concerns domestic institutions, not communism abroad, and it was made at a time of economic growth.",
+     "l": 3
+    },
+    {
+     "q": "The Gulf of Tonkin Resolution (1964) and the War Powers Resolution (1973) are best understood together as evidence of",
+     "o": [
+      "growing support for the Vietnam War among the public in the 1970s",
+      "a shift from broad congressional deference to the president on Vietnam toward an effort to limit presidential war-making",
+      "the Supreme Court's expansion of executive power",
+      "the end of the draft in 1964",
+      "a policy of containment toward Cuba"
+     ],
+     "a": 1,
+     "e": "The 1964 resolution gave President Johnson broad authority to use force in Southeast Asia without a formal declaration of war. As the war became unpopular and after revelations such as the Pentagon Papers, Congress passed the War Powers Resolution over Nixon's veto, requiring notification and limiting deployments without congressional approval. Both were acts of Congress, not court rulings.",
+     "l": 3
+    },
+    {
+     "q": "Read the excerpt from Ronald Reagan's first inaugural address, 1981: \"In this present crisis, government is not the solution to our problem; government is the problem.\" Reagan's statement most directly reflected",
+     "o": [
+      "a conservative movement that favored tax cuts, deregulation and a smaller federal role",
+      "support for expanding Great Society programs",
+      "the economic philosophy of the New Deal",
+      "a call for higher income taxes on the wealthy",
+      "opposition to increased defense spending"
+     ],
+     "a": 0,
+     "e": "Reagan drew on a growing conservative coalition that blamed high taxes and regulation for the stagflation of the 1970s. His administration cut income tax rates, reduced some domestic programs and pursued deregulation, while increasing military spending. The statement rejects the activist government of the New Deal and Great Society, so the remaining options contradict it.",
+     "l": 2
+    },
+    {
+     "q": "Read the passage (original summary written for practice): \"After 1980, many manufacturing jobs moved from older industrial cities to the Sun Belt and overseas, while service and technology jobs grew. Trade agreements lowered barriers among the United States, Canada and Mexico.\" Which development is most consistent with the passage?",
+     "o": [
+      "A return to the high protective tariffs of the late 1800s",
+      "Rapid growth of union membership in the private sector",
+      "The expansion of heavy industry in the Rust Belt",
+      "The end of immigration to the United States",
+      "The ratification of the North American Free Trade Agreement (NAFTA) and the growth of a global economy"
+     ],
+     "a": 4,
+     "e": "The passage describes deindustrialization, the rise of the Sun Belt, and globalization. NAFTA took effect in 1994 and removed many trade barriers in North America. Private-sector union membership declined in this period, and older industrial regions of the Midwest and Northeast became known as the Rust Belt. Immigration, especially from Latin America and Asia, increased rather than ended.",
+     "l": 3
+    },
+    {
+     "q": "Which was a direct response of the U.S. government to the attacks of September 11, 2001?",
+     "o": [
+      "The USA PATRIOT Act and military action in Afghanistan",
+      "The creation of NATO",
+      "The Marshall Plan",
+      "The Gulf of Tonkin Resolution",
+      "The Strategic Defense Initiative"
+     ],
+     "a": 0,
+     "e": "After the attacks, Congress passed the USA PATRIOT Act, expanding surveillance powers, and the U.S. led an invasion of Afghanistan to remove the Taliban government sheltering al-Qaeda; the Department of Homeland Security was also created. These measures renewed debates about security and civil liberties. NATO and the Marshall Plan date from the late 1940s, and the Strategic Defense Initiative from the 1980s.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "uap_statistics",
+   "title": "AP Statistics",
+   "minutes": 8,
+   "summary": [
+    [
+     "Course and exam",
+     "AP Statistics was revised for 2026–27: the earlier eight units (plus regression inference) were consolidated into five units — exploring one-variable data and collecting data; probability, random variables and probability distributions; inference for categorical data (proportions); inference for quantitative data (means); and regression analysis. Geometric distributions, combining random variables, chi-square goodness-of-fit and inference for slopes were removed. The digital exam has multiple-choice and free-response sections, and calculators are permitted."
+    ],
+    [
+     "Exploring data",
+     "Classify variables as categorical or quantitative. Describe distributions by shape, center, spread and unusual features (SOCS). Use median and IQR for skewed data, mean and SD for roughly symmetric data. Outliers: beyond 1.5 × IQR from the quartiles. Linear transformations shift and scale center and spread."
+    ],
+    [
+     "Normal distributions and z-scores",
+     "z = (x − mean)/SD. The empirical rule gives about 68%, 95% and 99.7% within 1, 2 and 3 standard deviations. Use the calculator or table for exact normal areas."
+    ],
+    [
+     "Collecting data",
+     "Random sampling (SRS, stratified, cluster, systematic) allows generalization to the population; random assignment in experiments allows cause-and-effect conclusions. Bias sources: undercoverage, nonresponse, response bias, voluntary response. Experiments use comparison, random assignment, replication and control; blocking and matched pairs reduce variability."
+    ],
+    [
+     "Probability and random variables",
+     "Addition and multiplication rules, conditional probability from two-way tables and trees, independence. Discrete random variables have expected value Σx·p and standard deviation √Σ(x − μ)^2·p. Binomial: μ = np, σ = √(np(1 − p))."
+    ],
+    [
+     "Inference for proportions",
+     "Sampling distribution of p̂: mean p, SD √(p(1 − p)/n), approximately normal when large counts hold. One- and two-sample z intervals and tests; interpret confidence levels, p-values, Type I and II errors and power. Chi-square tests of homogeneity and independence for two-way tables."
+    ],
+    [
+     "Inference for means",
+     "Use t procedures when σ is unknown. Check randomness, independence (10%) and normality or large samples. Distinguish paired data (analyze differences) from two independent samples."
+    ],
+    [
+     "Regression",
+     "Describe scatterplots by direction, form, strength and unusual features. Least-squares line ŷ = a + bx, residual = y − ŷ, r^2 as the proportion of variation explained, residual plots to check linearity, and caution about extrapolation and influential points."
+    ]
+   ],
+   "mustKnow": [
+    "Random sampling → generalize to the population; random assignment → conclude causation.",
+    "Skewed right: mean > median; use median and IQR for skewed data.",
+    "Outlier fences: Q1 − 1.5·IQR and Q3 + 1.5·IQR.",
+    "P(A or B) = P(A) + P(B) − P(A and B); independent if P(A and B) = P(A)·P(B).",
+    "Binomial mean np, SD √(np(1 − p)).",
+    "SD of p̂ = √(p(1 − p)/n); large counts: np ≥ 10 and n(1 − p) ≥ 10.",
+    "Halving the margin of error requires four times the sample size.",
+    "p-value: probability of a result at least as extreme, assuming H0 is true.",
+    "Raising α increases power and the chance of a Type I error.",
+    "r^2 = proportion of variation in y explained by the linear model; residual = observed − predicted."
+   ],
+   "haps": [
+    {
+     "f": "Interpreting a 95% confidence interval",
+     "b": "We are 95% confident the interval captures the true parameter (in context).",
+     "hot": true
+    },
+    {
+     "f": "Type I vs Type II error",
+     "b": "Type I: reject a true H0 (probability α). Type II: fail to reject a false H0 (probability β).",
+     "hot": true
+    },
+    {
+     "f": "Chi-square expected count (two-way table)",
+     "b": "(row total × column total) / grand total; df = (r − 1)(c − 1)"
+    },
+    {
+     "f": "When to use t instead of z",
+     "b": "For means when the population SD is unknown; df = n − 1 for one sample or paired data."
+    },
+    {
+     "f": "Effect of y = a + bx on mean and SD",
+     "b": "Mean → a + b·mean; SD → |b|·SD"
+    },
+    {
+     "f": "Slope interpretation",
+     "b": "For each 1-unit increase in x, the predicted y changes by b units."
+    }
+   ],
+   "questions": [
+    {
+     "q": "A survey records each respondent's ZIP code, age in years, number of siblings, and favorite sport. Which of these variables is categorical even though it is written with numbers?",
+     "o": [
+      "Age in years",
+      "Number of siblings",
+      "All four variables are quantitative",
+      "ZIP code",
+      "Favorite sport is quantitative"
+     ],
+     "a": 3,
+     "e": "A variable is categorical when its values are labels that place individuals in groups. ZIP codes are numbers, but averaging them is meaningless; they identify locations. Age and number of siblings are quantitative because arithmetic on them makes sense. Favorite sport is categorical, so the option calling it quantitative is wrong, and not all variables are quantitative.",
+     "l": 1
+    },
+    {
+     "q": "The distribution of household incomes in a town is strongly skewed to the right. Which relationship between the mean and the median is most likely?",
+     "o": [
+      "The mean is greater than the median",
+      "The mean is less than the median",
+      "The mean equals the median",
+      "The median is greater than the maximum",
+      "The mean and median cannot be compared without the standard deviation"
+     ],
+     "a": 0,
+     "e": "In a right-skewed distribution a few very large values pull the mean toward the long right tail, while the median, based only on position, is resistant. So the mean is typically greater than the median. For left-skewed data the mean is usually smaller, and in a symmetric distribution the two are about equal. This is why medians are reported for incomes and home prices.",
+     "l": 1
+    },
+    {
+     "q": "A data set has first quartile Q1 = 20 and third quartile Q3 = 32. Using the 1.5 × IQR rule, which value would be identified as a high outlier?",
+     "o": [
+      "52",
+      "48",
+      "45",
+      "40",
+      "50"
+     ],
+     "a": 0,
+     "e": "IQR = Q3 − Q1 = 32 − 20 = 12. The upper fence is Q3 + 1.5 × IQR = 32 + 18 = 50, and a value is an outlier only if it is greater than 50. Among the options, only 52 exceeds the fence. A value of exactly 50 is on the fence, not beyond it. The lower fence would be 20 − 18 = 2.",
+     "l": 2
+    },
+    {
+     "q": "A teacher adds 5 points to every student's test score. How do the mean and the standard deviation of the scores change?",
+     "o": [
+      "Both increase by 5",
+      "The mean is unchanged and the standard deviation increases by 5",
+      "The mean increases by 5 and the standard deviation is unchanged",
+      "Both are unchanged",
+      "The mean increases by 5 and the standard deviation is multiplied by 5"
+     ],
+     "a": 2,
+     "e": "Adding a constant shifts every value and therefore every measure of center and location (mean, median, quartiles) by that constant. Measures of spread — range, IQR and standard deviation — depend on distances between values, which do not change. Multiplying by a constant would scale both center and spread, so the last option confuses adding with multiplying.",
+     "l": 1
+    },
+    {
+     "q": "A set of temperatures has mean 10 and standard deviation 4. Each value x is transformed to y = 2x + 3. What are the mean and standard deviation of y?",
+     "o": [
+      "Mean 23, standard deviation 11",
+      "Mean 20, standard deviation 8",
+      "Mean 23, standard deviation 8",
+      "Mean 13, standard deviation 4",
+      "Mean 23, standard deviation 4"
+     ],
+     "a": 2,
+     "e": "For a linear transformation y = a + bx, the mean becomes a + b × (mean of x) = 3 + 2(10) = 23, and the standard deviation becomes |b| × (SD of x) = 2 × 4 = 8. The added constant 3 affects only center. Adding 3 to the SD (giving 11) or keeping it at 4 ignores this rule; mean 20 forgets the +3.",
+     "l": 3
+    },
+    {
+     "q": "Test scores have mean 70 and standard deviation 8. What is the z-score of a student who scored 82?",
+     "o": [
+      "12",
+      "1.5",
+      "0.67",
+      "−1.5",
+      "1.2"
+     ],
+     "a": 1,
+     "e": "A z-score measures how many standard deviations a value is from the mean: z = (x − mean)/SD = (82 − 70)/8 = 12/8 = 1.5. The score is 1.5 standard deviations above the mean, so the sign is positive. The value 12 is the raw difference, and 0.67 inverts the fraction (8/12). z-scores let you compare values from different distributions.",
+     "l": 1
+    },
+    {
+     "q": "Scores on a test are approximately normal with mean 500 and standard deviation 100. About what proportion of scores are above 650?",
+     "o": [
+      "0.9332",
+      "0.1587",
+      "0.0228",
+      "0.0668",
+      "0.6500"
+     ],
+     "a": 3,
+     "e": "Standardize: z = (650 − 500)/100 = 1.5. From the standard normal table or calculator, the area to the left of z = 1.5 is about 0.9332, so the area to the right is 1 − 0.9332 = 0.0668. Choosing 0.9332 reports the wrong tail. The values 0.1587 and 0.0228 correspond to z = 1 and z = 2 (from the empirical rule), not 1.5.",
+     "l": 2
+    },
+    {
+     "q": "A school divides its students by grade level and then takes a simple random sample from each grade. What type of sample is this?",
+     "o": [
+      "Stratified random sample",
+      "Cluster sample",
+      "Systematic random sample",
+      "Convenience sample",
+      "Simple random sample of the whole school"
+     ],
+     "a": 0,
+     "e": "In a stratified random sample the population is divided into groups of similar individuals (strata), here grades, and a random sample is chosen from every stratum, which can reduce variability of estimates. A cluster sample selects whole groups at random and samples everyone in them. Systematic sampling picks every kth individual from a list, and a convenience sample is not random.",
+     "l": 1
+    },
+    {
+     "q": "A radio host asks listeners to call in and say whether they support a new stadium. Of the callers, 80% oppose it. What is the main problem with using this result to estimate public opinion?",
+     "o": [
+      "The sample size is too large",
+      "Random sampling error is too small to measure",
+      "Voluntary response bias: people with strong opinions are more likely to call",
+      "The question is a census of the population",
+      "Callers were assigned to treatments at random"
+     ],
+     "a": 2,
+     "e": "Voluntary response samples consist of people who choose themselves, and those with strong (often negative) feelings are overrepresented, so the estimate is biased. Bias is a systematic error that a larger sample does not fix. This is not a census, since only some people respond, and there are no treatments, so this is a survey, not an experiment.",
+     "l": 1
+    },
+    {
+     "q": "A polling company selects a random sample of phone numbers only from a directory of landline numbers. Which type of bias is most likely?",
+     "o": [
+      "Nonresponse bias, because some selected people refuse to answer",
+      "Response bias, because the question is worded poorly",
+      "Voluntary response bias",
+      "No bias, because the sample is random",
+      "Undercoverage, because people without listed landlines cannot be selected"
+     ],
+     "a": 4,
+     "e": "Undercoverage occurs when some members of the population have a smaller (here zero) chance of being chosen because they are not on the sampling frame; many younger adults have no landline. Random selection from a flawed frame is still biased. Nonresponse concerns selected people who do not answer, and response bias concerns wording or interviewer effects, neither of which is described.",
+     "l": 2
+    },
+    {
+     "q": "An observational study finds that people who regularly use a fitness tracker have lower average blood pressure than people who do not. Which conclusion is appropriate?",
+     "o": [
+      "Using a fitness tracker causes lower blood pressure",
+      "There is an association, but causation cannot be concluded because of possible confounding variables",
+      "Lower blood pressure causes people to buy fitness trackers",
+      "The study proves there is no relationship",
+      "The result applies only to people who were randomly assigned to use trackers"
+     ],
+     "a": 1,
+     "e": "In an observational study, the researchers do not assign treatments, so other variables, such as exercise habits, diet or income, may differ between groups and explain the difference. Only a randomized experiment can support a cause-and-effect conclusion. No one was randomly assigned here, so the last option misdescribes the design, and an observed difference does not prove there is no relationship.",
+     "l": 2
+    },
+    {
+     "q": "In an experiment comparing two fertilizers, plots are first grouped by soil type, and treatments are then randomly assigned within each group. What is the main purpose of this blocking?",
+     "o": [
+      "To reduce variability in the response caused by differences in soil type",
+      "To eliminate the need for random assignment",
+      "To make the experiment double-blind",
+      "To increase the number of treatments",
+      "To ensure the results apply to all crops"
+     ],
+     "a": 0,
+     "e": "Blocking groups experimental units that are similar with respect to a variable expected to affect the response, then randomizes within blocks. Comparing treatments within blocks removes the variability due to soil type, making treatment differences easier to detect. Randomization is still required within blocks. Blinding concerns knowledge of treatments, and generalization depends on how units were selected.",
+     "l": 2
+    },
+    {
+     "q": "To compare two keyboard layouts, each of 20 volunteers types the same passage on both layouts, with the order of layouts randomized for each person. Which analysis is most appropriate for the typing speeds?",
+     "o": [
+      "A two-sample t test treating the layouts as independent groups",
+      "A two-sample z test for proportions",
+      "A chi-square test of independence",
+      "A one-sample z test for a proportion",
+      "A one-sample t procedure on the 20 differences in speed (a paired t test)"
+     ],
+     "a": 4,
+     "e": "Because each person typed on both layouts, the data are paired, a matched pairs design. Analyze the differences within each person (layout A − layout B) with a one-sample t procedure on the mean difference, which removes person-to-person variability. A two-sample t test wrongly assumes independent groups. The response is quantitative, so proportion procedures and chi-square tests do not apply.",
+     "l": 3
+    },
+    {
+     "q": "Of 200 students, 80 play a school sport; 50 of those 80 are seniors. Of the 120 who do not play a sport, 30 are seniors. If a randomly chosen student is a senior, what is the probability that the student plays a sport?",
+     "o": [
+      "0.25",
+      "0.625",
+      "0.40",
+      "0.50",
+      "0.375"
+     ],
+     "a": 1,
+     "e": "Condition on the given information: there are 50 + 30 = 80 seniors in total. Among them, 50 play a sport, so P(sport | senior) = 50/80 = 0.625. The value 0.25 is P(sport and senior) = 50/200, 0.40 is P(sport) = 80/200, and 0.375 is 30/80, the probability of not playing a sport given senior. Read the denominator from the condition.",
+     "l": 3
+    },
+    {
+     "q": "Events A and B have P(A) = 0.4, P(B) = 0.5 and P(A and B) = 0.2. Which statement is true?",
+     "o": [
+      "A and B are independent but not mutually exclusive",
+      "A and B are mutually exclusive",
+      "A and B are independent and mutually exclusive",
+      "A and B are neither independent nor can P(A | B) be found",
+      "P(A | B) = 0.8"
+     ],
+     "a": 0,
+     "e": "Independence requires P(A and B) = P(A) × P(B). Here 0.4 × 0.5 = 0.2, which matches, so A and B are independent. Mutually exclusive events have P(A and B) = 0, which is not the case. Two events with positive probabilities cannot be both independent and mutually exclusive. P(A | B) = 0.2/0.5 = 0.4, equal to P(A), as independence predicts.",
+     "l": 2
+    },
+    {
+     "q": "For events with P(A) = 0.4, P(B) = 0.5 and P(A and B) = 0.2, what is P(A or B)?",
+     "o": [
+      "0.9",
+      "0.2",
+      "0.5",
+      "0.7",
+      "1.1"
+     ],
+     "a": 3,
+     "e": "Use the general addition rule: P(A or B) = P(A) + P(B) − P(A and B) = 0.4 + 0.5 − 0.2 = 0.7. Subtracting the overlap prevents counting outcomes in both events twice. Adding without subtracting gives 0.9; a probability can never be 1.1. Only for mutually exclusive events does P(A or B) simply equal P(A) + P(B).",
+     "l": 1
+    },
+    {
+     "q": "A discrete random variable X takes the values 0, 1, 2 and 3 with probabilities 0.1, 0.3, 0.4 and 0.2. What is the expected value of X?",
+     "o": [
+      "1.5",
+      "2.0",
+      "1.7",
+      "0.25",
+      "6.0"
+     ],
+     "a": 2,
+     "e": "The expected value is the probability-weighted average: E(X) = 0(0.1) + 1(0.3) + 2(0.4) + 3(0.2) = 0 + 0.3 + 0.8 + 0.6 = 1.7. The value 1.5 is the plain average of the four values, which ignores the probabilities, and 6.0 is their sum. The expected value need not be a possible value of X; it is a long-run average.",
+     "l": 1
+    },
+    {
+     "q": "For the random variable X with values 0, 1, 2, 3 and probabilities 0.1, 0.3, 0.4, 0.2 (mean 1.7), what is the standard deviation of X?",
+     "o": [
+      "0.9",
+      "0.81",
+      "1.7",
+      "3.7",
+      "0.3"
+     ],
+     "a": 0,
+     "e": "Variance = Σ (x − μ)^2 · p = (2.89)(0.1) + (0.49)(0.3) + (0.09)(0.4) + (1.69)(0.2) = 0.289 + 0.147 + 0.036 + 0.338 = 0.81. Equivalently E(X^2) − μ^2 = 3.7 − 2.89 = 0.81. The standard deviation is √0.81 = 0.9. The value 0.81 is the variance, not the SD, and 3.7 is E(X^2).",
+     "l": 3
+    },
+    {
+     "q": "Each customer independently has probability 0.3 of buying a warranty. For 5 customers, what is the probability that exactly 2 buy one?",
+     "o": [
+      "0.09",
+      "0.0309",
+      "0.6",
+      "0.4",
+      "0.3087"
+     ],
+     "a": 4,
+     "e": "This is a binomial setting: fixed n = 5, two outcomes, independent trials, constant p = 0.3. P(X = 2) = C(5, 2)(0.3)^2(0.7)^3 = 10 × 0.09 × 0.343 = 0.3087. The value 0.09 is (0.3)^2 alone, and 0.0309 omits the binomial coefficient. The coefficient C(5, 2) = 10 counts the different orders in which 2 successes can occur among 5 trials, so always include it.",
+     "l": 2
+    },
+    {
+     "q": "A binomial random variable has n = 100 trials and success probability p = 0.2. What are its mean and standard deviation?",
+     "o": [
+      "Mean 20, standard deviation 16",
+      "Mean 0.2, standard deviation 0.04",
+      "Mean 80, standard deviation 4",
+      "Mean 20, standard deviation 4",
+      "Mean 20, standard deviation 2"
+     ],
+     "a": 3,
+     "e": "For a binomial distribution, μ = np = 100 × 0.2 = 20 and σ = √(np(1 − p)) = √(100 × 0.2 × 0.8) = √16 = 4. The value 16 is the variance, not the standard deviation. The values 0.2 and 0.04 describe the sample proportion rather than the count, and 80 is the expected number of failures.",
+     "l": 2
+    },
+    {
+     "q": "A disease affects 2% of a population. A test detects it in 90% of people who have it and gives a false positive for 5% of people who do not. If a person tests positive, about what is the probability that the person has the disease?",
+     "o": [
+      "0.90",
+      "0.02",
+      "0.95",
+      "0.27",
+      "0.067"
+     ],
+     "a": 3,
+     "e": "Use a tree diagram. P(disease and positive) = 0.02 × 0.90 = 0.018. P(no disease and positive) = 0.98 × 0.05 = 0.049. P(positive) = 0.018 + 0.049 = 0.067. Then P(disease | positive) = 0.018/0.067 ≈ 0.27. The test's sensitivity, 0.90, answers a different conditional probability, and 0.067 is the overall probability of testing positive. Low base rates make most positives false.",
+     "l": 3
+    },
+    {
+     "q": "In a large population, 40% of adults support a proposal. For random samples of 150 adults, what is the standard deviation of the sampling distribution of the sample proportion?",
+     "o": [
+      "0.0016",
+      "0.04",
+      "0.24",
+      "0.4",
+      "0.16"
+     ],
+     "a": 1,
+     "e": "The standard deviation of p̂ is √(p(1 − p)/n) = √(0.4 × 0.6/150) = √(0.24/150) = √0.0016 = 0.04. The value 0.0016 is the variance, 0.24 is p(1 − p) before dividing by n, and 0.4 is the mean of the sampling distribution (p̂ is an unbiased estimator of p). The formula is valid when the sample is less than 10% of the population.",
+     "l": 3
+    },
+    {
+     "q": "Which condition is checked to justify using a normal model for the sampling distribution of a sample proportion?",
+     "o": [
+      "The population itself is normally distributed",
+      "The sample size is greater than 30",
+      "The expected numbers of successes and failures are both at least 10",
+      "The sample standard deviation is known",
+      "The sample is less than 10 observations"
+     ],
+     "a": 2,
+     "e": "The large counts condition, np ≥ 10 and n(1 − p) ≥ 10 (using p̂ for intervals or p0 for tests), ensures the sampling distribution of p̂ is approximately normal. The population of categorical outcomes cannot itself be normal. The n ≥ 30 guideline comes from the Central Limit Theorem for means. The separate 10% condition (n ≤ 10% of the population) justifies independence.",
+     "l": 1
+    },
+    {
+     "q": "A 95% confidence interval for the proportion of voters who favor a measure is (0.52, 0.60). Which is a correct interpretation?",
+     "o": [
+      "There is a 95% probability that the sample proportion is between 0.52 and 0.60",
+      "We are 95% confident that the interval from 0.52 to 0.60 captures the true proportion of all voters who favor the measure",
+      "95% of voters favor the measure at a rate between 52% and 60%",
+      "95% of all samples will have a sample proportion between 0.52 and 0.60",
+      "The true proportion is 0.56 with 95% certainty"
+     ],
+     "a": 1,
+     "e": "A confidence interval estimates a population parameter. The correct interpretation states the confidence level, the interval and the parameter in context. The sample proportion (0.56) is known exactly and lies in the interval by construction. The 95% refers to the capture rate of the method over many samples, not to the proportion of voters or of sample proportions in this particular interval.",
+     "l": 2
+    },
+    {
+     "q": "In a random sample of 400 adults, 60% report reading news online daily. What is the margin of error of a 95% confidence interval for the population proportion?",
+     "o": [
+      "About 0.024",
+      "About 0.0006",
+      "About 0.096",
+      "About 0.060",
+      "About 0.048"
+     ],
+     "a": 4,
+     "e": "The margin of error is z* × √(p̂(1 − p̂)/n) = 1.96 × √(0.6 × 0.4/400) = 1.96 × √0.0006 ≈ 1.96 × 0.0245 ≈ 0.048. The value 0.024 is the standard error only, without the critical value. The value 0.0006 is the variance of p̂, and 0.096 is the full width of the interval (twice the margin of error).",
+     "l": 2
+    },
+    {
+     "q": "A researcher wants to cut the margin of error of a confidence interval for a proportion in half, keeping the confidence level the same. By what factor must the sample size be multiplied?",
+     "o": [
+      "2",
+      "√2",
+      "1/2",
+      "8",
+      "4"
+     ],
+     "a": 4,
+     "e": "The margin of error is proportional to 1/√n. To halve it, √n must double, which means n must be multiplied by 2^2 = 4. Doubling n reduces the margin of error only by a factor of √2 (about 29%). Lowering the confidence level would also shrink the interval, but the question keeps it fixed.",
+     "l": 1
+    },
+    {
+     "q": "A test of H0: p = 0.5 versus Ha: p > 0.5 gives a p-value of 0.03. Which statement correctly interprets the p-value?",
+     "o": [
+      "If the true proportion were 0.5, there would be about a 3% chance of getting a sample proportion at least as large as the one observed",
+      "There is a 3% chance that the null hypothesis is true",
+      "There is a 97% chance that the alternative hypothesis is true",
+      "3% of the population has the characteristic",
+      "The probability of a Type II error is 0.03"
+     ],
+     "a": 0,
+     "e": "A p-value is computed assuming the null hypothesis is true: it is the probability of obtaining a result at least as extreme as the observed one in the direction of Ha. It is not the probability that H0 or Ha is true, because hypotheses are fixed statements, not random events. With α = 0.05, 0.03 < 0.05, so we would reject H0. The Type II error probability is a separate quantity.",
+     "l": 3
+    },
+    {
+     "q": "A researcher changes the significance level of a test from 0.01 to 0.05, with the same sample size. What is the effect?",
+     "o": [
+      "The probability of a Type I error decreases and the power increases",
+      "The probability of a Type I error increases and the power of the test increases",
+      "Both the probability of a Type II error and the power increase",
+      "The power decreases because it is harder to reject H0",
+      "Nothing changes, because α does not affect the test"
+     ],
+     "a": 1,
+     "e": "α is the probability of a Type I error (rejecting a true H0). Raising α from 0.01 to 0.05 makes rejecting H0 easier, so Type I errors become more likely. Rejecting more easily also increases power, the probability of correctly rejecting a false H0, and therefore decreases the probability of a Type II error (β = 1 − power). Larger samples can increase power without raising α.",
+     "l": 3
+    },
+    {
+     "q": "In a test of H0: p = 0.5 with a random sample of n = 100, the sample proportion is 0.58. What is the value of the z test statistic?",
+     "o": [
+      "0.08",
+      "0.8",
+      "1.96",
+      "1.6",
+      "3.2"
+     ],
+     "a": 3,
+     "e": "For a one-proportion z test, the standard deviation uses the null value: √(p0(1 − p0)/n) = √(0.25/100) = 0.05. Then z = (p̂ − p0)/SD = (0.58 − 0.5)/0.05 = 1.6. The value 0.08 is just the difference p̂ − p0, and 1.96 is a critical value for 95% confidence, not the statistic. Using the wrong SD of 0.1 would give 0.8.",
+     "l": 2
+    },
+    {
+     "q": "In a chi-square test of independence for a table with 3 rows and 4 columns and 200 observations, one row total is 60 and one column total is 50. What is the expected count for the cell in that row and column, and how many degrees of freedom does the test have?",
+     "o": [
+      "Expected count 15; df = 11",
+      "Expected count 30; df = 6",
+      "Expected count 12.5; df = 12",
+      "Expected count 16.7; df = 7",
+      "Expected count 15; df = 6"
+     ],
+     "a": 4,
+     "e": "Expected count = (row total × column total)/grand total = 60 × 50/200 = 15. Degrees of freedom for a two-way table = (rows − 1)(columns − 1) = 2 × 3 = 6. The value 11 uses cells − 1, which is the formula for a one-variable goodness-of-fit setting, not a two-way table. All expected counts should be at least 5 for the chi-square approximation.",
+     "l": 3
+    },
+    {
+     "q": "A random sample of 16 bags has mean weight 50 g and sample standard deviation 8 g. The distribution of weights is approximately normal. Which is the 95% confidence interval for the mean weight? (t* = 2.131 for df = 15)",
+     "o": [
+      "50 ± 3.92 g",
+      "50 ± 17.05 g",
+      "50 ± 1.06 g",
+      "50 ± 2.00 g",
+      "50 ± 4.26 g"
+     ],
+     "a": 4,
+     "e": "Because the population standard deviation is unknown, use a one-sample t interval with df = n − 1 = 15. The standard error is s/√n = 8/√16 = 2. The margin of error is t* × SE = 2.131 × 2 ≈ 4.26, so the interval is 50 ± 4.26 g, about 45.74 to 54.26 g. Using z* = 1.96 gives 3.92; forgetting to divide by √n gives 17.05; 2.00 is only the standard error.",
+     "l": 3
+    },
+    {
+     "q": "Which situation calls for a two-sample t procedure rather than a paired t procedure?",
+     "o": [
+      "Comparing each patient's blood pressure before and after a treatment",
+      "Comparing the left-hand and right-hand grip strength of each student",
+      "Comparing mean commute times of randomly selected workers in two different cities",
+      "Comparing twins, one of whom receives each diet",
+      "Comparing each runner's times on two different courses"
+     ],
+     "a": 2,
+     "e": "Two-sample procedures are for two independent groups, such as separate random samples from two cities. In all the other options, each value in one group is naturally linked to a value in the other — the same patient, the same student, a twin pair, the same runner — so the data are paired and should be analyzed through the differences. Recognizing pairing is a frequent exam task.",
+     "l": 2
+    },
+    {
+     "q": "The least-squares regression line for predicting exam score (y) from hours studied (x) is ŷ = 12 + 3.5x. A student who studied 10 hours scored 50. What is the student's residual?",
+     "o": [
+      "−3",
+      "3",
+      "47",
+      "50",
+      "15.5"
+     ],
+     "a": 1,
+     "e": "First predict: ŷ = 12 + 3.5(10) = 47. The residual is observed − predicted = 50 − 47 = 3. A positive residual means the actual score was 3 points above what the line predicts. Computing predicted − observed gives −3, the wrong sign; 47 is the prediction itself. The slope 3.5 means each additional hour of study is associated with a predicted increase of 3.5 points.",
+     "l": 2
+    },
+    {
+     "q": "For a set of data on car age (x) and resale value (y), the correlation is r = −0.8. Which statement is correct?",
+     "o": [
+      "About 80% of the variation in resale value is explained by car age",
+      "The slope of the regression line must be −0.8",
+      "About 64% of the variation in resale value is accounted for by the linear relationship with car age",
+      "Older cars cause lower resale value, by the value of r",
+      "Because r is negative, the linear relationship is weak"
+     ],
+     "a": 2,
+     "e": "The coefficient of determination is r^2 = (−0.8)^2 = 0.64, so about 64% of the variability in resale value is accounted for by the linear model with age. The slope equals r × (s_y/s_x), which is −0.8 only if the standard deviations are equal. The sign of r shows direction, not strength (|r| = 0.8 is strong), and correlation alone does not establish causation.",
+     "l": 3
+    },
+    {
+     "q": "A residual plot for a linear regression shows a clear curved (U-shaped) pattern. What does this indicate?",
+     "o": [
+      "The linear model is an excellent fit",
+      "The correlation must be exactly 0",
+      "There are no outliers in the data",
+      "A linear model is not appropriate for the data",
+      "The response variable is categorical"
+     ],
+     "a": 3,
+     "e": "A good linear model leaves residuals that are scattered randomly around zero with no pattern. A curved pattern means the model systematically over- and under-predicts in different ranges of x, so the relationship is nonlinear and another model should be considered. Correlation measures linear association only and need not be 0 for curved data. The pattern says nothing about the variable being categorical.",
+     "l": 1
+    }
+   ]
+  }
+ ]
+}
