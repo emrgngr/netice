@@ -69,6 +69,9 @@ def simgeler():
 
 
 def main():
+    # Windows konsolu (cp1252) Türkçe harfleri basamıyor.
+    if hasattr(sys.stdout, 'reconfigure'):
+        sys.stdout.reconfigure(encoding='utf-8')
     if not os.path.exists('pubspec.yaml') or 'netice_sinav' not in open('pubspec.yaml', encoding='utf-8').read():
         sys.exit('sinav/ klasöründe çalıştırın')
     # Android
