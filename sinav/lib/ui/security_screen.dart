@@ -533,6 +533,8 @@ class _InterviewScreenState extends State<InterviewScreen> {
         'etik' => tr('Etik ve durum'),
         'ekip' => tr('Ekip çalışması'),
         'stres' => tr('Stres yönetimi'),
+        'kurum' => tr('Kurum ve mevzuat bilgisi'),
+        'olay' => tr('Olay ve durum soruları'),
         _ => tr('Tümü'),
       };
 
