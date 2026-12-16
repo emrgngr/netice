@@ -610,9 +610,48 @@ def orkestral(path):
     m.yaz(path)
 
 
+def tin(f, dur=1.4, amp=0.3):
+    """Cam tınısı: inci konuşu."""
+    n = int(dur * SR); t = np.arange(n) / SR
+    out = sum(g * np.sin(2 * np.pi * f * r * t) * np.exp(-t / d) for r, g, d in [(1, 1, .5), (2.76, .35, .18), (5.4, .15, .07), (2.0, .2, .3)])
+    return amp * out * np.minimum(1, t / 0.0015)
+
+
+def isik(path):
+    """"Işık" açılışı: inciler cam tınısıyla (re majör pentatonik, yükselen)
+    konar, hava ve parıltı kabarır, vuruşta derin sinema darbesi + metal +
+    parlak cam akoru. Zamanlar kolluk_splash.dart _Sinema ile aynı."""
+    m = Mix()
+    S = 3.2
+    # Hava: yavaş kabaran yumuşak gürültü ve ince parıltı tabakası.
+    m.add(0.25, riser(1.9, 0.10), 0)
+    for nn, pan in [(86, -0.5), (93, 0.5), (98, 0)]:
+        m.add(0.4, pad(hz(nn), 1.95, a=1.5, amp=0.035), pan)
+    # İnciler konar.
+    notlar = [74, 76, 78, 81, 83, 86, 88, 90, 93]
+    for i, nn in enumerate(notlar):
+        z = (0.10 + 0.03 * i + 0.30) * S
+        m.add(z, tin(hz(nn), 1.3, 0.22), (-0.6 + 1.2 * i / 8))
+    # Gerilim: vuruşa 0,9 sn kala emme + yükselen gürültü.
+    m.add(HIT - 0.9, emme(0.9, 0.28), 0)
+    m.add(HIT - 0.8, riser(0.8, 0.22), 0)
+    # Vuruş.
+    m.add(HIT, boom(2.4, 1.0, 62, 27), 0)
+    m.add(HIT, bas_dusus(2.4, 0.55, 75, 28), 0)
+    m.add(HIT, can(hz(38), 2.6, 0.22), 0)
+    m.add(HIT, crash(2.0, 0.16), 0)
+    for nn, pan in [(74, -0.3), (78, 0.3), (81, -0.15), (86, 0.15), (90, 0)]:
+        m.add(HIT + 0.01, tin(hz(nn), 2.6, 0.17), pan)
+    for nn, pan in [(50, -0.2), (57, 0.2), (62, 0)]:
+        m.add(HIT, pad(hz(nn), 2.2, a=0.05, amp=0.09), pan)
+    m.reverb(0.45, 3.4)
+    m.yaz(path)
+
+
 if __name__ == '__main__':
     out = Path(sys.argv[1] if len(sys.argv) > 1 else '.')
     out.mkdir(parents=True, exist_ok=True)
+    isik(out / 'kolluk_isik.wav')
     orkestral(out / 'kolluk_orkestral.wav')
     sinema(out / 'kolluk_sinema.wav')
     muhur(out / 'kolluk_muhur.wav')
