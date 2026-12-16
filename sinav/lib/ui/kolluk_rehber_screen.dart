@@ -145,7 +145,9 @@ String _yuzde(double v) => '%${(v * 100).round()}';
 /// Kolluk rehberi: görevine göre çalışma yolu, saha kartları, mevzuat bölümleri,
 /// süreler, testler ve resmî metin güncelliği tek sayfada.
 class KollukRehberiScreen extends StatefulWidget {
-  const KollukRehberiScreen({super.key});
+  /// Açılışta aranacak ifade (ana sayfadaki hızlı cevap kutusundan).
+  final String sorgu;
+  const KollukRehberiScreen({super.key, this.sorgu = ''});
 
   static void open(BuildContext context) => _push(context, const KollukRehberiScreen());
 
@@ -154,7 +156,7 @@ class KollukRehberiScreen extends StatefulWidget {
 }
 
 class _KollukRehberiScreenState extends State<KollukRehberiScreen> {
-  final _q = TextEditingController();
+  late final _q = TextEditingController(text: widget.sorgu);
   late final List<SearchEntry> _index = [
     for (final t in kollukKonulari)
       SearchEntry(SearchKind.topic, t.title,

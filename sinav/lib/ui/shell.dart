@@ -5,6 +5,7 @@ import 'app_menu.dart';
 import 'back_nav.dart';
 import 'badge_toast.dart';
 import 'home_screen.dart';
+import 'kolluk_ana_sayfa.dart';
 import 'netice_kolluk_screen.dart';
 import '../core/flavor.dart';
 import 'notebook_screen.dart';
@@ -68,24 +69,52 @@ class _ShellState extends State<Shell> {
     });
   }
 
-  static List<(IconData, IconData, String)> get _items => [
-    (Icons.home_outlined, Icons.home_rounded, tr('Ana sayfa')),
-    // Netice Kolluk'ta ikinci sekme Kolluk Akademi (mevzuat, anlatım, hap, soru, sözlük).
-    AppFlavor.kolluk
-        ? (Icons.local_police_outlined, Icons.local_police_rounded, tr('Akademi'))
-        : (Icons.layers_outlined, Icons.layers_rounded, tr('Çalış')),
-    (Icons.timer_outlined, Icons.timer_rounded, tr('Deneme')),
-    (Icons.sticky_note_2_outlined, Icons.sticky_note_2_rounded, tr('Defter')),
-    (Icons.person_outline_rounded, Icons.person_rounded, tr('Profil')),
-  ];
+  // Netice Kolluk ayrı, niş bir uygulamadır: alt menü görev merkezlidir
+  // (Ana sayfa, Mevzuat, Saha, Sınav, Profil); Netice Sınav'ın Çalış / Deneme /
+  // Defter düzeni kullanılmaz.
+  static List<(IconData, IconData, String)> get _items => AppFlavor.kolluk
+      ? [
+          (Icons.home_outlined, Icons.home_rounded, tr('Ana sayfa')),
+          (Icons.gavel_outlined, Icons.gavel_rounded, tr('Mevzuat')),
+          (Icons.local_police_outlined, Icons.local_police_rounded, tr('Saha')),
+          (Icons.military_tech_outlined, Icons.military_tech_rounded, tr('Sınav')),
+          (Icons.person_outline_rounded, Icons.person_rounded, tr('Profil')),
+        ]
+      : [
+          (Icons.home_outlined, Icons.home_rounded, tr('Ana sayfa')),
+          (Icons.layers_outlined, Icons.layers_rounded, tr('Çalış')),
+          (Icons.timer_outlined, Icons.timer_rounded, tr('Deneme')),
+          (Icons.sticky_note_2_outlined, Icons.sticky_note_2_rounded, tr('Defter')),
+          (Icons.person_outline_rounded, Icons.person_rounded, tr('Profil')),
+        ];
 
-  Widget _page() => switch (tab) {
-        0 => const HomeScreen(),
-        1 => AppFlavor.kolluk ? const NeticeKollukScreen() : const StudyScreen(),
-        2 => const TestsScreen(),
-        3 => const NotebookScreen(),
-        _ => const ProfileScreen(),
-      };
+  Widget _page() => AppFlavor.kolluk
+      ? switch (tab) {
+          0 => const KollukAnaSayfa(),
+          1 => NeticeKollukScreen(
+              baslik: tr('Mevzuat'),
+              sekme: KollukSekme.mevzuat,
+              sekmeler: const [KollukSekme.mevzuat, KollukSekme.kutuphane, KollukSekme.anlatim, KollukSekme.sozluk]),
+          2 => NeticeKollukScreen(
+              baslik: tr('Saha'),
+              sekme: KollukSekme.hatalar,
+              sekmeler: const [KollukSekme.hatalar, KollukSekme.hap, KollukSekme.teskilat]),
+          3 => NeticeKollukScreen(
+              baslik: tr('Sınav ve kariyer'),
+              sekme: KollukSekme.soru,
+              sekmeler: const [KollukSekme.soru, KollukSekme.basla, KollukSekme.kariyer]),
+          _ => const ProfileScreen(),
+        }
+      : switch (tab) {
+          0 => const HomeScreen(),
+          1 => const StudyScreen(),
+          2 => const TestsScreen(),
+          3 => const NotebookScreen(),
+          _ => const ProfileScreen(),
+        };
+
+  /// Yanlış defteri rozeti hangi sekmede (Netice Kolluk'ta yok).
+  static int get _defterSekmesi => AppFlavor.kolluk ? -1 : 3;
 
   @override
   Widget build(BuildContext context) {
@@ -113,7 +142,7 @@ class _ShellState extends State<Shell> {
                     icon: tab == i ? _items[i].$2 : _items[i].$1,
                     label: _items[i].$3,
                     selected: tab == i,
-                    badge: i == 3 && wrong > 0 ? '$wrong' : null,
+                    badge: i == _defterSekmesi && wrong > 0 ? '$wrong' : null,
                     onTap: () => go(i),
                   ),
                 const SizedBox(height: 8),
@@ -163,7 +192,7 @@ class _ShellState extends State<Shell> {
                           decoration: BoxDecoration(color: tab == i ? c.accSoft : Colors.transparent, borderRadius: BorderRadius.circular(16)),
                           child: Icon(tab == i ? _items[i].$2 : _items[i].$1, color: tab == i ? c.accInk : c.mute, size: 24),
                         ),
-                        if (i == 3 && wrong > 0)
+                        if (i == _defterSekmesi && wrong > 0)
                           Positioned(
                             right: 6,
                             top: -2,
