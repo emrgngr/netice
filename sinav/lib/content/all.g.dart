@@ -20,6 +20,9 @@ import 'matematik_7.g.dart';
 import 'fen_7.g.dart';
 import 'sosyal_7.g.dart';
 import 'iktisat.g.dart';
+import 'maliye.g.dart';
+import 'isletme.g.dart';
+import 'muhasebe.g.dart';
 import 'matematik_ayt.g.dart';
 import 'edebiyat.g.dart';
 import 'fizik.g.dart';
@@ -234,6 +237,9 @@ const allSubjects = <Subject>[
   subject_fen_7,
   subject_sosyal_7,
   subject_iktisat,
+  subject_maliye,
+  subject_isletme,
+  subject_muhasebe,
   subject_matematik_ayt,
   subject_edebiyat,
   subject_fizik,
