@@ -144,3 +144,7 @@ body.nr-yapiskan-var .nr-kose { bottom: 160px; }
   .nr-reklam, .nr-slider .nr-slayt, .nr-yapiskan, .nr-kose { transition: none; }
 }
 @media print { .nr-bant, .nr-yapiskan, .nr-kose { display: none !important; } }
+
+/* Ev reklamları (diğer sitelerimiz): yazılı logo, geniş beyaz kutu */
+.nr-ev .nr-logo { width: auto; max-width: clamp(130px, 20vw, 220px); height: clamp(56px, 7vw, 76px); padding: 10px 14px; box-shadow: 0 6px 18px -10px rgba(6, 44, 34, .35); }
+.nr-ev.nr-tema-acik .nr-logo { border: 1px solid var(--line, #E9E3D4); }

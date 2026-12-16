@@ -19,6 +19,7 @@ import 'bulk_delete.dart';
 import 'select_delete.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'brand_mark.dart';
 
 /// Masaüstü yan menüsündeki bir satır.
 class DesktopNavItem {
@@ -165,7 +166,7 @@ class DesktopSidebar extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
+                BrandText(
                   tr('Netice'),
                   style: TextStyle(
                     color: _title(context),

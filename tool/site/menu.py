@@ -2,6 +2,8 @@
 Kullanım: python3 tool/site/menu.py web-sitesi
 Yeni sayfa eklenince ya da menü değişince çalıştırın; aria-current sayfaya göre konur."""
 import re, sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+import marka
 KOK = pathlib.Path(sys.argv[1])
 CHEV = '<svg class="m-ok" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 def ik(d):
@@ -57,7 +59,8 @@ def header(sayfa, indir_href):
     <a class="brand" href="index.html" aria-label="Netice ana sayfa"><picture><source srcset="img/logo_beyaz.png" media="(prefers-color-scheme: dark)"><img class="logo" src="img/logo.png" alt="Netice"></picture></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menü"><span class="m-btn-yazi">Menü</span></button>
     <nav class="menu" id="menu" aria-label="Ana menü">
-      {grup('uygulamalar', 'Uygulamalar', u, 'm-mega', akt(uyg) or sayfa == 'ozellikler.html')}
+      <a class="m-duz m-ana" href="index.html"{cur('index.html')}>Ana Sayfa</a>
+      {grup('uygulamalar', 'Uygulamalar', u, 'm-mega', sayfa in ('sinav.html', 'netice-kolluk.html', 'ozellikler.html'))}
       {grup('ogren', 'Öğren', o, 'm-liste', akt(ogr))}
       <a class="m-duz" href="ozellikler.html#fiyatlar"{cur('ozellikler.html')}>Fiyatlar</a>
       <a class="m-duz" href="neden-netice.html"{cur('neden-netice.html')}>Neden Netice?</a>
@@ -75,4 +78,5 @@ for p in sorted(KOK.glob('*.html')):
     s = s[:m.start()] + header(p.name, cta.group(1) if cta else 'indir.html') + s[m.end():]
     if 'nav-cekmece' not in s.split('</head>')[0]:
         s = s.replace('</head>', ERKEN + '\n</head>', 1)
+    s = marka.uygula(s)  # NETİCE marka işareti (™/®), bkz. marka.py
     p.write_text(s, encoding='utf-8'); print('ok', p.name)

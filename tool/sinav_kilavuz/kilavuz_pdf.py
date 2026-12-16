@@ -109,6 +109,9 @@ for ad, dosya in [('R', '500Medium'), ('B', '700Bold'), ('X', '800ExtraBold')]:
     else:
         yol = os.path.join(KOK, 'sinav', 'assets', 'fonts', f'PlusJakartaSans_{dosya}.ttf')
     pdfmetrics.registerFont(TTFont(ad, yol))
+# NETİCE marka işareti (başvuru sürdüğü için ™; tescil gelince '®'). Her dilde çizilebilsin diye Latin yazı tipi.
+MARKA = '™'
+pdfmetrics.registerFont(TTFont('MK', os.path.join(KOK, 'sinav', 'assets', 'fonts', 'PlusJakartaSans_800ExtraBold.ttf')))
 pdfmetrics.registerFontFamily('R', normal='R', bold='B', italic='R', boldItalic='B')
 
 W, H = A4
@@ -308,7 +311,13 @@ def kapak(c):
         for xx in range(30, int(W), 34):
             c.circle(xx, yy, 1.6, stroke=0, fill=1)
     logo(c, W / 2 - 80, H - 330, 160)
-    tek(c, W / 2, H - 395, AD, 'X', 40, white, 'c')
+    # "Netice" kelimesinin sağ üstüne küçük marka işareti (işarete yer açmak için ek boşluk).
+    _ad = AD.replace('Netice ', 'Netice    ', 1)
+    tek(c, W / 2, H - 395, _ad, 'X', 40, white, 'c')
+    _x0 = W / 2 - pdfmetrics.stringWidth(_ad, 'X', 40) / 2
+    c.setFillColor(white)
+    c.setFont('MK', 13)
+    c.drawString(_x0 + pdfmetrics.stringWidth('Netice', 'X', 40) + 1, H - 395 + 18, MARKA)
     tek(c, W / 2, H - 432, T('Kullanım kılavuzu'), 'B', 20, TEAL, 'c')
     st = stil('kg', size=12, leading=18, renk=HexColor('#C9D2EA'), hiza=1)
     para(c, T('İlk açılıştan sınav gününe, adım adım. Her bölümün sesli videosu var.'), st, W / 2 - 200, H - 456, 400)

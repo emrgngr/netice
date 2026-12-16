@@ -1,0 +1,2055 @@
+{
+ "id": "u_yds_ru",
+ "name": "YDS/YÖKDİL Rusça II",
+ "color": "0xFF7B2D43",
+ "topics": [
+  {
+   "id": "uyru_leksika",
+   "title": "Kelime bilgisi: akademik kelimeler, fiil yönetimi, ön ekli hareket fiilleri, paronimler",
+   "minutes": 9,
+   "summary": [
+    [
+     "YDS'de kelime sorusu",
+     "YDS Rusça'da kelime soruları çoğunlukla tek cümlelik boşluk doldurma biçimindedir: dört çeldirici aynı kökten ya da aynı anlam alanından gelir. Doğru cevap yalnızca anlamla değil, cümledeki edat ve hâl ile de uyumlu olmalıdır. Bu nedenle kelimeyi tek başına değil, 'fiil + edat + hâl' kalıbıyla ezberlemek gerekir (B2–C1 düzeyi)."
+    ],
+    [
+     "Akademik fiil–isim kalıpları",
+     "Bilimsel metinlerde sabit eşdizimler sık geçer: разработать метод, подтвердить гипотезу, принять меры, выдвинуть теорию, провести исследование, уделить внимание (чему), вызвать сомнения, привести к (чему). Türkçede 'almak, yapmak, vermek' gibi genel fiillerle karşılanan yapılar Rusçada farklı fiillerle kurulur; birebir çeviri en sık hata kaynağıdır."
+    ],
+    [
+     "Fiil yönetimi (управление)",
+     "Her fiilin istediği edat ve hâl sabittir: зависеть от + Р.п., сомневаться в + П.п., указывать на + В.п., отказаться от + Р.п., требовать + Р.п., нуждаться в + П.п., уделять + Д.п. Türkçedeki '-den, -e' ekleri Rusça edata birebir karşılık gelmez: 'bir şeyden şüphe etmek' Rusçada сомневаться в чём olur."
+    ],
+    [
+     "Ön ekli hareket fiilleri",
+     "Ön ek yönü belirtir: в-/вы- (içeri/dışarı), при-/у- (gelmek/ayrılmak), под-/от- (yaklaşmak/uzaklaşmak), за- (uğramak), пере- (karşıya geçmek), об- (etrafından dolaşmak, hepsini gezmek), про- (yanından geçmek, belli bir mesafe), до- (bir yere kadar varmak). Ön ek almış belirli fiil (войти) mükemmel, belirsiz fiil (входить) mükemmel olmayan görünüştür."
+    ],
+    [
+     "Eş anlam ve zıt anlam",
+     "YDS eş anlamlı sorularında bağlamdaki anlam esastır: значительный ≈ существенный, своевременно ≈ вовремя (заранее değil), намерен ≈ собирается. Zıt anlamlılarda yön karşıtlığına bakın: увеличение ↔ сокращение, рост ↔ спад, расширение ↔ сужение."
+    ],
+    [
+     "Paronimler",
+     "Sesçe benzeyen ama anlamı farklı kelimeler: представить (sunmak, tanıtmak) / предоставить (sağlamak, vermek); эффективный (etkili) / эффектный (gösterişli); демократический (demokratik düzenle ilgili) / демократичный (mütevazı, halktan); надеть (bir şeyi giymek) / одеть (birini giydirmek). ÖSYM tarzı sorularda bu çiftler tipik çeldiricidir."
+    ],
+    [
+     "Bağlaç işlevli edatlar",
+     "благодаря + Д.п. (olumlu sebep), из-за + Р.п. (olumsuz sebep), вопреки + Д.п. (-e rağmen, beklentiye karşı), согласно + Д.п. (-e göre, resmî), вследствие + Р.п. (sonucunda). Boşluktaki kelimenin hâli edatı ele verir: hâl uyuşmuyorsa anlam ne kadar uygun görünse de şık yanlıştır."
+    ],
+    [
+     "Çözüm yöntemi",
+     "1) Boşluğun çevresindeki edat ve hâli işaretleyin. 2) Özne–nesne ilişkisini belirleyin (geçişli mi, -ся mı?). 3) Cümlenin anlam yönünü (olumlu/olumsuz, sebep/sonuç) bulun. 4) Paronim ve aynı kökten türemiş çeldiricileri eleyin. Bir kelime sorusuna 45–60 saniyeden fazla ayırmayın."
+    ]
+   ],
+   "mustKnow": [
+    "зависеть от + Р.п.; сомневаться в + П.п.; указывать на + В.п.; отказаться от + Р.п.",
+    "уделить внимание + Д.п. ama обратить внимание на + В.п.",
+    "требовать + Р.п. (требует обсуждения); нуждаться в + П.п. (нуждается в обсуждении)",
+    "принять меры, провести исследование, выдвинуть гипотезу, вызвать сомнения, привести к (чему) — sabit eşdizimler",
+    "Ön ekler: вы- dışarı, за- uğramak, пере- karşıya, об- etrafını dolaşmak/hepsini gezmek, под- yaklaşmak",
+    "представить (sunmak) ≠ предоставить (sağlamak); эффективный (etkili) ≠ эффектный (gösterişli)",
+    "надеть что (giymek) ≠ одеть кого (giydirmek)",
+    "из-за + Р.п. olumsuz sebep; благодаря + Д.п. olumlu sebep; вопреки + Д.п. beklentiye rağmen",
+    "своевременно = вовремя (zamanında); заранее = önceden",
+    "перенести (заседание) = ertelemek; отменить = iptal etmek"
+   ],
+   "haps": [
+    {
+     "f": "'Bir şeye dikkat ayırmak' ve 'bir şeye dikkat etmek' Rusçada nasıl kurulur?",
+     "b": "уделить внимание чему (Д.п.) — обратить внимание на что (В.п.). Edatsız dative ile на + accusative karıştırılmamalı.",
+     "hot": true
+    },
+    {
+     "f": "представить / предоставить farkı?",
+     "b": "представить = sunmak, tanıtmak (доклад, проект); предоставить = sağlamak, tahsis etmek (общежитие, кредит, слово)."
+    },
+    {
+     "f": "сомневаться hangi edatı alır?",
+     "b": "сомневаться в + П.п.: сомневаюсь в его честности. Türkçedeki '-den' eki yanıltır; от kullanılmaz.",
+     "hot": true
+    },
+    {
+     "f": "обойти / перейти / зайти farkı?",
+     "b": "обойти — etrafından dolaşmak, hepsini gezmek; перейти — karşıya geçmek; зайти — kısa süreliğine uğramak."
+    },
+    {
+     "f": "эффективный mı эффектный mı?",
+     "b": "эффективный — sonuç veren, etkili (препарат, метод); эффектный — göz alıcı, gösterişli (платье, выступление)."
+    },
+    {
+     "f": "'Ertelemek' Rusçada?",
+     "b": "перенести (на завтра, на другой срок); отложить de olur. отменить ise 'iptal etmek'."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Учёные ---- новый метод лечения редких заболеваний.",
+     "o": [
+      "развлекли",
+      "разработали",
+      "разбудили",
+      "рассыпали",
+      "разделили"
+     ],
+     "a": 1,
+     "e": "Akademik eşdizim: разработать метод/технологию/программу 'geliştirmek'. развлечь 'eğlendirmek', разбудить 'uyandırmak', разделить 'bölmek', рассыпать 'saçmak' anlamındadır; hepsi раз- ön ekli olduğu için biçim benzerliği çeldirici olarak kullanılmıştır. Sınav ipucu: aynı ön ekli şıklarda kökün anlamına bakın.",
+     "l": 1
+    },
+    {
+     "q": "Результаты эксперимента полностью ---- гипотезу автора.",
+     "o": [
+      "подтянули",
+      "подтвердили",
+      "подходили",
+      "подписали",
+      "подготовили"
+     ],
+     "a": 1,
+     "e": "подтвердить гипотезу 'hipotezi doğrulamak' bilimsel metinlerin temel kalıbıdır. подтянуть 'sıkılaştırmak, yukarı çekmek', подписать 'imzalamak', подготовить 'hazırlamak' anlamca uymaz; подходить ise geçişsizdir ve 'yaklaşmak, uymak' demektir (к + Д.п. ister), doğrudan nesne alamaz.",
+     "l": 1
+    },
+    {
+     "q": "Правительство ---- ряд мер по снижению инфляции.",
+     "o": [
+      "поняло",
+      "сняло",
+      "заняло",
+      "взяло",
+      "приняло"
+     ],
+     "a": 4,
+     "e": "Türkçedeki 'önlem almak' kalıbı Rusçada взять ile değil принять меры ile kurulur; bu, Türk öğrencilerin en sık yaptığı birebir çeviri hatasıdır. сняло 'çıkardı', поняло 'anladı', заняло 'işgal etti, tuttu' anlamındadır. Özne правительство tekil-nötr olduğu için fiil -о ile biter.",
+     "l": 1
+    },
+    {
+     "q": "Многие специалисты сомневаются ---- эффективности этого лекарства.",
+     "o": [
+      "за",
+      "в",
+      "о",
+      "на",
+      "от"
+     ],
+     "a": 1,
+     "e": "Fiil yönetimi: сомневаться в чём (П.п.). Türkçede 'bir şeyden şüphe etmek' dendiği için öğrenciler от ya da о seçer; ama 'şüphe' Rusçada в ile bağlanır (сомнение в чём). на, за anlamca ilgisizdir. Sınavda yönetim sorularında fiili edatıyla birlikte ezberlemek tek güvenli yoldur.",
+     "l": 2
+    },
+    {
+     "q": "Успех проекта во многом зависит ---- финансирования.",
+     "o": [
+      "из",
+      "с",
+      "по",
+      "от",
+      "у"
+     ],
+     "a": 3,
+     "e": "зависеть от + Р.п. 'bir şeye bağlı olmak'. Türkçede yönelme eki (-e bağlı) kullanıldığı için к ya da на beklenebilir, ama Rusça kalıp 'от'tur. из, с, у da genitif alır; bu yüzden yalnız hâle bakarak değil, fiilin sabit edatına bakarak çözmek gerekir.",
+     "l": 1
+    },
+    {
+     "q": "В своей статье автор указывает ---- серьёзные недостатки закона.",
+     "o": [
+      "о",
+      "за",
+      "на",
+      "в",
+      "к"
+     ],
+     "a": 2,
+     "e": "указывать на что (В.п.) 'bir şeye işaret etmek'. Cümlede серьёзные недостатки accusative çoğuldur (cansız, yalın hâlle aynı). о + П.п. 'hakkında' anlamı verir ama hâl uyuşmaz (о серьёзных недостатках olurdu). в, к, за bu fiille kalıp oluşturmaz.",
+     "l": 2
+    },
+    {
+     "q": "Министр отказался ---- комментариев журналистам.",
+     "o": [
+      "без",
+      "при",
+      "из",
+      "от",
+      "для"
+     ],
+     "a": 3,
+     "e": "отказаться от чего (Р.п.) 'bir şeyi reddetmek, -den vazgeçmek'. Diğer şıklar da genitif alan edatlardır; hâl bu soruda ayırt edici değildir, bu yüzden fiil yönetimini bilmek gerekir. без 'olmadan', для 'için', при 'yanında, sırasında' anlamı verir ve cümleyi bozar.",
+     "l": 2
+    },
+    {
+     "q": "Самолёт ---- из аэропорта точно по расписанию.",
+     "o": [
+      "перелетел",
+      "прилетел",
+      "облетел",
+      "залетел",
+      "вылетел"
+     ],
+     "a": 4,
+     "e": "из + Р.п. 'içinden dışarı' yönünü verir; buna uyan ön ek вы- (dışarı)dır: вылететь из аэропорта 'havalimanından kalkmak'. прилетел 'geldi' в/на ile kullanılır, перелетел 'üzerinden uçup geçti', залетел 'içeri uçup girdi/uğradı', облетел 'etrafında uçtu' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "По дороге домой я ---- в аптеку за лекарством.",
+     "o": [
+      "зашёл",
+      "отошёл",
+      "подошёл",
+      "перешёл",
+      "вышел"
+     ],
+     "a": 0,
+     "e": "за- ön eki 'yol üzerinde kısa süreliğine uğramak' anlamını verir: зайти в аптеку за лекарством 'ilaç almak için eczaneye uğramak'. вышел 'çıktı' (из ister), отошёл 'uzaklaştı' (от ister), перешёл 'karşıya geçti', подошёл 'yaklaştı' (к ister). Edat в + В.п. ve 'по дороге' ifadesi за-'yı gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Чтобы ---- реку, нам пришлось искать мост.",
+     "o": [
+      "зайти",
+      "пройти",
+      "перейти",
+      "обойти",
+      "выйти"
+     ],
+     "a": 2,
+     "e": "пере- ön eki bir engelin bir yanından öbür yanına geçmeyi anlatır ve doğrudan nesne alır: перейти реку/улицу. пройти 'belli bir mesafe yürümek, yanından geçmek', зайти 'uğramak', выйти 'çıkmak' anlamındadır. обойти 'etrafından dolaşmak' köprü arama bağlamıyla çelişir; köprü karşıya geçmek için aranır.",
+     "l": 2
+    },
+    {
+     "q": "Машина медленно ---- к зданию, и из неё вышел директор.",
+     "o": [
+      "уехала",
+      "подъехала",
+      "объехала",
+      "выехала",
+      "переехала"
+     ],
+     "a": 1,
+     "e": "к + Д.п. 'yanına doğru' yönü под- ön ekini gerektirir: подъехать к зданию 'binaya yanaşmak'. уехала 'gitti, ayrıldı', выехала 'dışarı çıktı', переехала 'taşındı / üzerinden geçti', объехала 'etrafından dolaştı' anlamındadır. Ayrıca 'из неё вышел директор' arabanın binanın önünde durduğunu gösterir.",
+     "l": 2
+    },
+    {
+     "q": "За два часа мы ---- весь старый город и увидели все главные памятники.",
+     "o": [
+      "обошли",
+      "пришли",
+      "сошли",
+      "ушли",
+      "вошли"
+     ],
+     "a": 0,
+     "e": "об(о)- ön eki 'bir alanın her yerini gezmek' anlamını da taşır ve doğrudan nesne alır: обойти весь город. вошли 'içeri girdi' в + В.п. ister, пришли 'geldi', ушли 'ayrıldı', сошли 'aşağı indi' anlamındadır; hiçbiri edatsız 'весь город' nesnesini almaz. 'За два часа' da tamamlanmış bir gezintiyi vurgular.",
+     "l": 3
+    },
+    {
+     "q": "«Произошли значительные изменения». Какое слово ближе всего по значению к слову «значительные»?",
+     "o": [
+      "временные",
+      "случайные",
+      "незаметные",
+      "обычные",
+      "существенные"
+     ],
+     "a": 4,
+     "e": "значительный 'önemli, kayda değer, büyük ölçüde' demektir; en yakın eş anlamlısı существенный'dır. незаметный 'fark edilmeyen' anlamca neredeyse zıttır; временный 'geçici', случайный 'tesadüfi', обычный 'sıradan' anlamındadır. Eş anlam sorularında önce kelimenin olumlu/olumsuz ve büyük/küçük yönünü belirleyin.",
+     "l": 1
+    },
+    {
+     "q": "Какое слово является антонимом к слову «увеличение»?",
+     "o": [
+      "повышение",
+      "прирост",
+      "сокращение",
+      "рост",
+      "расширение"
+     ],
+     "a": 2,
+     "e": "увеличение 'artış, büyüme'; zıttı сокращение 'azalma, kısalma'dır. рост, повышение, прирост eş anlamlıdır (artış), расширение 'genişleme' de aynı yöndedir. Zıt anlam sorularında ÖSYM dört eş anlamlıyı çeldirici yapabilir; yönü ters olan tek şıkkı arayın.",
+     "l": 1
+    },
+    {
+     "q": "«Документы нужно сдать своевременно». Какое слово ближе всего по значению к слову «своевременно»?",
+     "o": [
+      "внезапно",
+      "напрасно",
+      "вовремя",
+      "постепенно",
+      "заранее"
+     ],
+     "a": 2,
+     "e": "своевременно 'zamanında, vaktinde' demektir; eş anlamlısı вовремя'dır. заранее 'önceden, vaktinden önce' en güçlü çeldiricidir: zamanında teslim etmek ile önceden teslim etmek aynı şey değildir. постепенно 'yavaş yavaş', внезапно 'aniden', напрасно 'boşuna' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Университет ---- иностранным студентам общежитие на время учёбы.",
+     "o": [
+      "поставляет",
+      "предоставляет",
+      "представляет",
+      "заставляет",
+      "отставляет"
+     ],
+     "a": 1,
+     "e": "Paronim sorusu: предоставлять кому что 'birine bir şey sağlamak, tahsis etmek'. представлять 'sunmak, tanıtmak, temsil etmek' (представлять проект, представлять страну) anlamındadır. поставлять 'tedarik etmek' ticari mal için, заставлять 'zorlamak', отставлять 'kenara koymak' demektir. Yurt 'sağlanır', tanıtılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Новый препарат оказался очень ----: больные выздоравливали значительно быстрее.",
+     "o": [
+      "экспрессивным",
+      "эффективностью",
+      "эффективным",
+      "эффектным",
+      "дефектным"
+     ],
+     "a": 2,
+     "e": "эффективный 'etkili, sonuç veren'; ikinci cümle bunu açıklar (hastalar daha hızlı iyileşti). эффектный 'göz alıcı, gösterişli' bir paronimdir ve ilaç için kullanılmaz. экспрессивный 'anlatımcı', дефектный 'kusurlu' anlamındadır. эффективностью isimdir; оказаться + sıfatın araç hâli kalıbına uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Мы живём в ---- обществе, где каждый может свободно выражать своё мнение.",
+     "o": [
+      "дипломатичном",
+      "диктаторском",
+      "демократичном",
+      "демонстративном",
+      "демократическом"
+     ],
+     "a": 4,
+     "e": "демократический 'demokratik' (siyasi düzen: демократическое общество, государство). демократичный ise bir kişinin 'mütevazı, halktan, teklifsiz' olduğunu anlatır (демократичный руководитель). дипломатичный 'diplomatik, nazik', диктаторский anlamca çelişir, демонстративный 'gösterişli, kasıtlı' demektir. İleri düzey paronim sorusudur.",
+     "l": 3
+    },
+    {
+     "q": "На улице холодно, ---- шапку!",
+     "o": [
+      "раздень",
+      "надень",
+      "наденься",
+      "одень",
+      "оденься"
+     ],
+     "a": 1,
+     "e": "надеть что 'bir şeyi giymek' (надеть шапку, пальто); одеть кого 'birini giydirmek' (одеть ребёнка). оденься 'giyin' dönüşlüdür ve nesne almaz. наденься diye bir biçim yoktur, раздень 'soy' anlamındadır. Ana dili Rusça olanların bile karıştırdığı bu çift sınavda sık çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Этот сложный вопрос ---- серьёзного обсуждения на следующем заседании.",
+     "o": [
+      "требует",
+      "нуждается",
+      "желает",
+      "ищет",
+      "просит"
+     ],
+     "a": 0,
+     "e": "требовать + Р.п. 'gerektirmek': вопрос требует обсуждения. нуждается anlamca yakın ama в + П.п. ister (нуждается в серьёзном обсуждении); cümlede edat yok, bu yüzden yanlıştır. просит 'rica eder', желает 'diler', ищет 'arar' cansız özneyle bu anlamı vermez.",
+     "l": 3
+    },
+    {
+     "q": "Это исследование ---- на анализе статистических данных за последние десять лет.",
+     "o": [
+      "основатель",
+      "основательно",
+      "основой",
+      "основное",
+      "основано"
+     ],
+     "a": 4,
+     "e": "основан на + П.п. 'dayanmak, temellenmek' kısa edilgen sıfat-fiil olarak kullanılır: исследование основано на анализе. основное 'temel' sıfattır, yüklem kuramaz; основательно 'esaslı biçimde' zarftır; основатель 'kurucu' kişi bildirir; основой araç hâlinde isimdir ve на ile anlam vermez.",
+     "l": 2
+    },
+    {
+     "q": "Повышение температуры океана ---- к таянию ледников.",
+     "o": [
+      "заводит",
+      "проводит",
+      "переводит",
+      "приводит",
+      "приходит"
+     ],
+     "a": 3,
+     "e": "приводить к + Д.п. 'bir sonuca yol açmak' sebep–sonuç metinlerinin anahtar fiilidir. приходит 'gelir' canlı özne ister, проводит 'yürütür, geçirir', переводит 'çevirir, aktarır', заводит 'çalıştırır, başlatır' anlamındadır. Hepsi -водить/-ходить köklü olduğundan biçim çeldiricisidir.",
+     "l": 1
+    },
+    {
+     "q": "Новые технологии позволили ---- расходы на производство почти в два раза.",
+     "o": [
+      "убавиться",
+      "укоротить",
+      "сжать",
+      "сократить",
+      "сокращаться"
+     ],
+     "a": 3,
+     "e": "сократить расходы 'masrafları azaltmak' sabit eşdizimdir. сокращаться dönüşlüdür, nesne (расходы) alamaz; убавиться de dönüşlüdür. укоротить fiziksel uzunluğu kısaltmak için (укоротить брюки), сжать 'sıkıştırmak' için kullanılır. позволить + mastar yapısı da geçişli bir mastar ister.",
+     "l": 3
+    },
+    {
+     "q": "В своей работе исследователи ---- особое внимание влиянию стресса на память.",
+     "o": [
+      "уделили",
+      "обратили",
+      "поставили",
+      "привлекли",
+      "дали"
+     ],
+     "a": 0,
+     "e": "Boşluktan sonraki 'влиянию' yönelme hâlindedir: уделить внимание чему (Д.п.) 'bir şeye dikkat ayırmak'. обратить внимание anlamca uygundur ama на + В.п. ister (обратили внимание на влияние). привлечь внимание 'dikkat çekmek', поставить ve дать bu eşdizimi kurmaz. Yönetim tuzağına dikkat.",
+     "l": 3
+    },
+    {
+     "q": "Подлинность рукописи сегодня не ---- сомнений: сохранились все необходимые документы.",
+     "o": [
+      "вызывает",
+      "ставит",
+      "делает",
+      "берёт",
+      "ведёт"
+     ],
+     "a": 0,
+     "e": "вызывать сомнения 'şüphe uyandırmak'; olumsuz biçimi не вызывает сомнений 'şüphe götürmez'. Türkçedeki 'şüphe yapmak/koymak' gibi düşünülse de делать, ставить sabit kalıp değildir (ставить под сомнение ayrı bir kalıptır ve под ister). берёт, ведёт anlamsızdır.",
+     "l": 3
+    },
+    {
+     "q": "Научная экспедиция ---- в Арктику в начале марта.",
+     "o": [
+      "заправилась",
+      "отправила",
+      "отправилась",
+      "направила",
+      "поправилась"
+     ],
+     "a": 2,
+     "e": "Hareket anlatan dönüşlü fiil: отправиться куда 'yola çıkmak'. отправила geçişlidir, bir nesne ister (отправила письмо); направила da 'yöneltti' anlamında nesne ister. поправилась 'iyileşti, kilo aldı', заправилась 'yakıt aldı' anlamındadır. Türk öğrenciler -ся ekini sık atlar; geçişlilik kontrolü şarttır.",
+     "l": 2
+    },
+    {
+     "q": "Население города ---- за десять лет почти вдвое.",
+     "o": [
+      "растило",
+      "выросло",
+      "вырастило",
+      "вырастая",
+      "выросли"
+     ],
+     "a": 1,
+     "e": "вырасти 'büyümek, artmak' geçişsizdir ve özne население tekil-nötr olduğu için выросло olur. вырастило / растило geçişli 'yetiştirmek' anlamındadır. выросли çoğul uyumla yanlıştır; вырастая zarf-fiildir ve yüklem olamaz. Hem anlam hem uyum aynı anda denetlenmelidir.",
+     "l": 1
+    },
+    {
+     "q": "«Компания намерена расширить своё присутствие на рынке». Какое слово ближе всего по значению к слову «намерена»?",
+     "o": [
+      "обязана",
+      "вынуждена",
+      "боится",
+      "собирается",
+      "отказывается"
+     ],
+     "a": 3,
+     "e": "намерен (намерена) 'niyetli' demektir; en yakın karşılığı собираться 'niyet etmek, planlamak'tır. обязана 'zorunlu', вынуждена 'mecbur kalmış' dış zorunluluk bildirir, niyet değil. боится ve отказывается anlamı tersine çevirir. Kiplik ifadelerde 'isteğe bağlı mı, zorunlu mu' sorusunu sorun.",
+     "l": 1
+    },
+    {
+     "q": "Эти два понятия нельзя ----: между ними есть принципиальная разница.",
+     "o": [
+      "различать",
+      "отделять",
+      "отождествлять",
+      "разграничивать",
+      "отличать"
+     ],
+     "a": 2,
+     "e": "Cümlenin ikinci yarısı iki kavram arasında temel bir fark olduğunu söyler; o hâlde 'onları özdeşleştirmek' yasaktır: отождествлять 'aynı saymak'. отличать, различать, отделять, разграничивать 'ayırt etmek, ayırmak' anlamındadır; 'ayırt edilemez, çünkü fark var' mantık çelişkisi yaratır. İki nokta üst üste açıklama bildirir.",
+     "l": 3
+    },
+    {
+     "q": "Вопреки ---- , эксперимент дал положительный результат.",
+     "o": [
+      "ожиданиях",
+      "ожиданиями",
+      "ожидания",
+      "ожиданий",
+      "ожиданиям"
+     ],
+     "a": 4,
+     "e": "вопреки 'rağmen, aksine' yönelme hâli (Д.п.) ister: вопреки ожиданиям 'beklentilerin aksine'. Türkçede '-e rağmen' dendiği için mantıklı görünür, ancak Türk öğrenciler несмотря на ile karıştırıp accusative (ожидания) ya da genitif (ожиданий) seçer. -ами araç, -ах bulunma hâlidir.",
+     "l": 3
+    },
+    {
+     "q": "---- сильного снегопада все рейсы были отменены.",
+     "o": [
+      "Из-за",
+      "Навстречу",
+      "Согласно",
+      "Вопреки",
+      "Благодаря"
+     ],
+     "a": 0,
+     "e": "Olumsuz sonuç (uçuşlar iptal) ve genitif hâl (сильного снегопада) из-за'yı gösterir. благодаря olumlu sebep bildirir ve dative ister; вопреки, согласно, навстречу da dative ister ve anlamca uymaz. Sebep edatlarında hem hâl hem olumlu/olumsuz anlam yönü denetlenir.",
+     "l": 2
+    },
+    {
+     "q": "В своей статье учёный ---- смелую гипотезу о происхождении языка.",
+     "o": [
+      "выдвинул",
+      "сдвинул",
+      "подвинул",
+      "придвинул",
+      "задвинул"
+     ],
+     "a": 0,
+     "e": "выдвинуть гипотезу/теорию/предложение 'hipotez ortaya atmak' sabit akademik kalıptır. Diğer şıklar aynı kökün fiziksel anlamlarıdır: задвинуть 'içeri itmek', подвинуть 'kaydırmak', сдвинуть 'yerinden oynatmak', придвинуть 'yaklaştırmak'. Akademik metin okurken bu tür 'fiil + bilim terimi' çiftlerini liste hâlinde çalışın.",
+     "l": 3
+    },
+    {
+     "q": "Из-за плохой погоды соревнования ---- на следующую неделю.",
+     "o": [
+      "занесли",
+      "отнесли",
+      "принесли",
+      "перенесли",
+      "вынесли"
+     ],
+     "a": 3,
+     "e": "перенести на + В.п. (zaman) 'ertelemek, başka tarihe almak'. Diğer -нести fiilleri fiziksel taşıma bildirir: отнести 'götürmek', вынести 'dışarı çıkarmak' (вынести решение ayrı kalıp), занести 'uğrayıp bırakmak', принести 'getirmek'. 'на следующую неделю' zaman ifadesi перенести'yi kesinleştirir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyru_grammatika",
+   "title": "İleri dil bilgisi: sıfat-fiil, zarf-fiil, edilgen yapı, бы kipi, dolaylı anlatım, sayılar",
+   "minutes": 9,
+   "summary": [
+    [
+     "YDS'de ileri dil bilgisi",
+     "Temel hâl ve görünüş bilgisinin üstüne YDS, akademik metinlerin dil bilgisini sorar: sıfat-fiiller (причастия), zarf-fiiller (деепричастия), edilgen yapılar, бы ile kurulan şart ve istek kipi, dolaylı anlatım ve sayıların çekimi. Bu yapılar B2–C1 düzeyindedir ve hem dil bilgisi hem cloze hem çeviri sorularında karşınıza çıkar."
+    ],
+    [
+     "Etken sıfat-fiil",
+     "Şimdiki zaman -ущ-/-ющ-, -ащ-/-ящ- (читающий), geçmiş zaman -вш-/-ш- (прочитавший). Sıfat gibi çekimlenir ve nitelediği isimle cinsiyet, sayı ve hâl bakımından uyuşur: студентам, сдавшим экзамен. который ile kurulan yan cümleye dönüştürülebilir: студент, который сдал экзамен."
+    ],
+    [
+     "Edilgen sıfat-fiil",
+     "Şimdiki zaman -ем-/-им- (изучаемый), geçmiş zaman -нн-/-енн-/-т- (написанный, открытый). Kısa biçimleri yüklem olur: мост был построен, книга написана, окно открыто. Eylemi yapan araç hâliyle verilir: закон принят парламентом."
+    ],
+    [
+     "Zarf-fiil",
+     "Mükemmel olmayan zarf-fiil -а/-я ile eşzamanlı eylemi (читая 'okurken'), mükemmel zarf-fiil -в/-вши ile önceki eylemi (прочитав 'okuyup, okuduktan sonra') anlatır. Zarf-fiilin öznesi ana cümlenin öznesiyle aynı olmalıdır; 'Читая книгу, мне стало скучно' yanlıştır."
+    ],
+    [
+     "Edilgen yapı türleri",
+     "Rusçada üç edilgen yol vardır: mükemmel olmayan fiil + -ся (вопрос обсуждается специалистами), kısa edilgen sıfat-fiil (вопрос обсуждён), öznesiz üçüncü çoğul (вопрос обсудили). Akademik metinde ilk ikisi baskındır; 'сказано, доказано, установлено' gibi öznesiz -но biçimleri de sık geçer."
+    ],
+    [
+     "бы kipi",
+     "Gerçek dışı şart: если бы + geçmiş, ... бы + geçmiş (Если бы я знал, я бы пришёл). Zaman ayrımı yoktur; bağlam belirler. чтобы + geçmiş zaman, yan cümlenin öznesi farklıysa istek/amaç bildirir: Я хочу, чтобы ты пришёл. Aynı özne varsa mastar kullanılır: Я пришёл, чтобы помочь."
+    ],
+    [
+     "Dolaylı anlatım",
+     "Rusçada zaman kaydırması yoktur: «Я приду» → Он сказал, что придёт. Evet/hayır sorusu ли ile (спросил, читали ли мы), emir чтобы + geçmiş zamanla aktarılır (сказала, чтобы мы закрыли окно). Zamirler konuşana göre değişir."
+    ],
+    [
+     "Sayıların çekimi",
+     "2, 3, 4 + tekil genitif (два студента), 5 ve üstü + çoğul genitif (пять студентов); sayı çekimlenince isim de aynı hâle girer (о трёх проектах, двумстам студентам). Toplu sayılar (двое, трое) çocuk, kişi ve çoğul isimlerle kullanılır; оба/обе cinsiyete göre değişir; полтора/полторы + tekil genitif."
+    ],
+    [
+     "Çözüm yöntemi",
+     "1) Boşluğun nitelediği isme bakıp cinsiyet, sayı, hâl uyumunu belirleyin. 2) Etken mi edilgen mi: isim eylemi yapıyor mu, eyleme mi uğruyor? 3) Zaman ilişkisi: eşzamanlı mı, önce mi? 4) Şart cümlesinde gerçek mi gerçek dışı mı? Bu dört soru dil bilgisi şıklarının çoğunu eler."
+    ]
+   ],
+   "mustKnow": [
+    "Etken sıfat-fiil: читающий (şimdiki), читавший / прочитавший (geçmiş); isimle hâl uyumu zorunlu",
+    "Edilgen sıfat-fiil: изучаемый (şimdiki), изученный / открытый (geçmiş); kısa biçim yüklem: изучен, открыта",
+    "Zarf-fiil: читая (eşzamanlı), прочитав (önce); öznesi ana cümleninkiyle aynı olmalı",
+    "Edilgende eylemi yapan araç hâlindedir: роман написан Толстым",
+    "Если бы + geçmiş, ... бы + geçmiş: gerçek dışı şart, zaman ayrımı yok",
+    "чтобы + geçmiş zaman: farklı özne; чтобы + mastar: aynı özne",
+    "Dolaylı anlatımda zaman kaydırması yok; soru ли ile, emir чтобы ile aktarılır",
+    "2–4 + tekil genitif, 5+ + çoğul genitif; çekimli sayıda isim sayının hâlini alır",
+    "пятьсот → пятисот (Р.п.), двести → двухстах (П.п.); полтора часа, полторы недели",
+    "Toplu sayı: трое детей, двое суток; оба брата, обе сестры"
+   ],
+   "haps": [
+    {
+     "f": "'Читая книгу, мне стало скучно' neden yanlış?",
+     "b": "Zarf-fiilin öznesi ana cümlenin öznesi olmalı. Doğrusu: Читая книгу, я заскучал / Когда я читал книгу, мне стало скучно.",
+     "hot": true
+    },
+    {
+     "f": "чтобы sonrası fiil hangi biçimde olur?",
+     "b": "Özne farklıysa geçmiş zaman (Я хочу, чтобы ты пришёл), özne aynıysa mastar (Я пришёл, чтобы помочь).",
+     "hot": true
+    },
+    {
+     "f": "Dolaylı soruda 'mi' nasıl aktarılır?",
+     "b": "Vurgulanan kelime başa alınır, ardından ли: Он спросил, читал ли я книгу. если kullanılmaz."
+    },
+    {
+     "f": "Edilgen yapıda 'tarafından' nasıl verilir?",
+     "b": "Araç hâli, edatsız: Мост построен инженерами. от ya da через kullanılmaz."
+    },
+    {
+     "f": "пятьсот, двести genitifi?",
+     "b": "пятисот, двухсот: нет пятисот рублей, около двухсот человек."
+    },
+    {
+     "f": "Toplu sayılar ne zaman zorunlu?",
+     "b": "Yalnız çoğul isimlerle (двое суток, трое ножниц) ve 'дети, люди' ile yaygın: трое детей. Kişi bildiren erkek isimlerde de: двое друзей."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Студенты, ---- в олимпиаде по физике, получили дипломы.",
+     "o": [
+      "участвовавшие",
+      "участвовав",
+      "участвовавшими",
+      "участвовавших",
+      "участвующим"
+     ],
+     "a": 0,
+     "e": "Sıfat-fiil nitelediği isimle hâl, sayı ve cinsiyet bakımından uyuşur. Студенты yalın hâl çoğuldur, olay geçmişte olduğundan geçmiş etken sıfat-fiil участвовавшие gerekir. участвовавших genitif/akuzatif, участвующим dative, участвовавшими araç hâlidir. участвовав zarf-fiildir ve isim niteleyemez.",
+     "l": 1
+    },
+    {
+     "q": "Книга, ---- известным профессором, быстро стала бестселлером.",
+     "o": [
+      "пишущая",
+      "написавшая",
+      "написанная",
+      "написав",
+      "написанную"
+     ],
+     "a": 2,
+     "e": "Kitap yazılan şeydir, eylemi yapan değil; ayrıca 'известным профессором' araç hâlinde eylemi yapanı gösterir. Bu yüzden edilgen geçmiş sıfat-fiil написанная (dişil, yalın) gerekir. написавшая ve пишущая etkendir ('yazan kitap' anlamsız). написанную akuzatiftir, написав zarf-fiildir.",
+     "l": 2
+    },
+    {
+     "q": "---- текст, студент ответил на все вопросы преподавателя.",
+     "o": [
+      "Прочитав",
+      "Прочитанный",
+      "Прочитавший",
+      "Прочитать",
+      "Читающий"
+     ],
+     "a": 0,
+     "e": "Ana cümleden önce gerçekleşen eylem mükemmel zarf-fiille verilir: прочитав 'okuduktan sonra'. Прочитанный edilgen sıfat-fiildir ve 'okunmuş' anlamında bir isim niteler; Читающий ve Прочитавший etken sıfat-fiildir, virgülle ayrılmış bu konumda bir ismi nitelemez. Прочитать mastardır ve bu yapıda kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "---- по набережной, я случайно встретил старого друга.",
+     "o": [
+      "Гулять",
+      "Гулявший",
+      "Гуляющий",
+      "Гуляем",
+      "Гуляя"
+     ],
+     "a": 4,
+     "e": "Eşzamanlı eylem ('yürürken') mükemmel olmayan zarf-fiille anlatılır: гуляя. Гуляющий ve Гулявший sıfat-fiildir ve 'я' zamirini bu konumda nitelemez. Гулять mastar, Гуляем birinci çoğul şimdiki zamandır; ana cümle tekildir. Zarf-fiilin öznesi (я) ana cümleninkiyle aynıdır.",
+     "l": 1
+    },
+    {
+     "q": "Этот мост был ---- в прошлом году по проекту молодого архитектора.",
+     "o": [
+      "построен",
+      "построена",
+      "строящий",
+      "построенный",
+      "построено"
+     ],
+     "a": 0,
+     "e": "был + kısa edilgen sıfat-fiil edilgen yüklem kurar: мост (eril) был построен. построенный uzun biçimdir; yüklem olarak был ile birlikte resmî metinde kullanılmaz. построена dişil, построено nötr biçimdir; мост eril olduğundan uyum bozulur. строящий etken sıfat-fiildir.",
+     "l": 1
+    },
+    {
+     "q": "Проблемы, ---- на прошлой конференции, касались в основном экологии.",
+     "o": [
+      "обсудившие",
+      "обсуждая",
+      "обсуждены",
+      "обсуждающие",
+      "обсуждавшиеся"
+     ],
+     "a": 4,
+     "e": "Sorunlar tartışan değil tartışılan şeylerdir; -ся'lı geçmiş sıfat-fiil обсуждавшиеся edilgen anlam taşır ('tartışılmış olan'). обсуждающие ve обсудившие etkendir ('tartışan sorunlar' mantıksız). обсуждая zarf-fiil, обсуждены kısa yüklem biçimidir ve virgüllü sıfat-fiil öbeğinde kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Этот вопрос сейчас активно ---- специалистами.",
+     "o": [
+      "обсуждает",
+      "обсуждается",
+      "обсуждён",
+      "обсуждаем",
+      "обсудится"
+     ],
+     "a": 1,
+     "e": "сейчас ve активно süregiden bir eylem bildirir; mükemmel olmayan fiil + -ся edilgen yapıdır: обсуждается специалистами. обсуждает etkendir ve bir nesne ister; обсуждён tamamlanmış sonucu verir ve сейчас активно ile çelişir. обсудится mükemmel gelecek zamandır; обсуждаем birinci çoğul ya da şimdiki edilgen sıfat-fiildir.",
+     "l": 1
+    },
+    {
+     "q": "Новый закон об образовании был принят ---- в первом чтении.",
+     "o": [
+      "о парламенте",
+      "парламентом",
+      "парламенту",
+      "парламент",
+      "парламента"
+     ],
+     "a": 1,
+     "e": "Edilgen yapıda eylemi yapan edatsız araç hâliyle verilir: принят парламентом 'meclis tarafından kabul edildi'. Türkçedeki 'tarafından' kelimesini от ya da genitifle karşılamak yaygın bir hatadır. парламента genitif, парламенту dative, парламент yalın hâldir; о парламенте 'meclis hakkında' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Если бы у меня было больше свободного времени, я ---- эту книгу до конца.",
+     "o": [
+      "дочитаю бы",
+      "дочитаю",
+      "дочитал бы",
+      "буду дочитывать",
+      "дочитал"
+     ],
+     "a": 2,
+     "e": "Gerçek dışı şart cümlesinde iki tarafta da бы + geçmiş zaman kullanılır: если бы ... было, я дочитал бы. дочитаю ve буду дочитывать gerçek şart (если + gelecek) yapısına aittir; дочитал бы olmadan sonucun hayalî olduğunu bildirmez. 'дочитаю бы' biçimi yoktur: бы yalnız geçmiş zaman ya da mastarla kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Преподаватель попросил, чтобы студенты ---- работу до пятницы.",
+     "o": [
+      "сдадут",
+      "сдали бы",
+      "сдают",
+      "сдали",
+      "сдать"
+     ],
+     "a": 3,
+     "e": "Ana cümlenin öznesi (преподаватель) ile yan cümlenin öznesi (студенты) farklı olduğundan чтобы + geçmiş zaman gerekir: чтобы студенты сдали. сдадут ve сдают çekimli şimdiki/gelecek biçimlerdir ve чтобы ile kullanılmaz; сдать mastarı ancak özne aynıysa gelir. чтобы zaten бы içerir, 'сдали бы' ikinci kez бы eklemek yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "Необходимо, ---- все документы были подписаны до начала проверки.",
+     "o": [
+      "хотя",
+      "пока",
+      "что",
+      "чтобы",
+      "если"
+     ],
+     "a": 3,
+     "e": "необходимо, нужно, важно, следует gibi gereklilik bildiren ifadelerden sonra yan cümle чтобы + geçmiş zaman ile kurulur: необходимо, чтобы документы были подписаны. что bir olguyu bildirir, gereklilik değil; если 'eğer', пока 'iken/-e kadar', хотя 'rağmen' anlamındadır ve cümle yapısına uymaz.",
+     "l": 2
+    },
+    {
+     "q": "«Я обязательно приду завтра», — сказал Иван. → Иван сказал, что он обязательно ---- завтра.",
+     "o": [
+      "придёт",
+      "пришёл",
+      "пришёл бы",
+      "приходил бы",
+      "придёт ли"
+     ],
+     "a": 0,
+     "e": "Rusçada dolaylı anlatımda zaman kaydırması yoktur: doğrudan sözdeki gelecek zaman aynen korunur, yalnız kişi değişir (приду → придёт). İngilizce bilen öğrencilerin seçtiği пришёл (geçmiş) yanlıştır. приходил бы / пришёл бы gerçek dışılık katar; придёт ли soru dolaylı anlatımıdır, bu cümlede soru yok.",
+     "l": 1
+    },
+    {
+     "q": "«Вы уже читали эту статью?» — спросил профессор. → Профессор спросил, ----.",
+     "o": [
+      "читали мы ли уже эту статью",
+      "читали ли мы уже эту статью",
+      "если мы уже читали эту статью",
+      "чтобы мы уже читали эту статью",
+      "что мы уже читали эту статью"
+     ],
+     "a": 1,
+     "e": "Evet/hayır sorusu dolaylı anlatımda ли ile aktarılır; soru odağındaki kelime (fiil) başa gelir ve ли hemen ondan sonra yer alır: читали ли мы. если İngilizcedeki 'if' etkisiyle seçilir ama bu işlevde kullanılmaz. что soruyu bildirime dönüştürür; чтобы emir aktarır; ли'nin yeri 'мы ли' biçiminde yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "«Закройте, пожалуйста, окно», — сказала мама детям. → Мама сказала детям, ----.",
+     "o": [
+      "закрыть ли окно",
+      "если они закрыли окно",
+      "что они закроют окно",
+      "чтобы они закрыли окно",
+      "чтобы они закроют окно"
+     ],
+     "a": 3,
+     "e": "Emir kipindeki söz dolaylı anlatımda чтобы + geçmiş zaman ile aktarılır: сказала, чтобы они закрыли. что они закроют bir bilgi/tahmin aktarır, emir değil. закрыть ли bir soru yapısıdır, если 'eğer' anlamındadır. чтобы'den sonra gelecek zaman (закроют) gelemez; fiil her zaman geçmiş biçimdedir.",
+     "l": 2
+    },
+    {
+     "q": "В международной конференции приняли участие ---- из разных стран.",
+     "o": [
+      "двадцать два студентов",
+      "двадцать два студента",
+      "двадцать две студента",
+      "двадцати двух студента",
+      "двадцать два студенты"
+     ],
+     "a": 1,
+     "e": "Bileşik sayıda isim son sayıya göre hâl alır: два → tekil genitif (студента). студент eril olduğu için два (две değil) kullanılır. 'двадцать два студентов' 5 ve üstü kuralıyla karıştırılmıştır; студенты yalın çoğuldur. двадцати двух çekimli bir biçimdir, isim de çoğul genitif olmalıydı.",
+     "l": 1
+    },
+    {
+     "q": "К сожалению, у меня сейчас нет даже ---- рублей.",
+     "o": [
+      "пятисот",
+      "пятисотен",
+      "пятьюстами",
+      "пятиста",
+      "пятьсот"
+     ],
+     "a": 0,
+     "e": "нет + genitif gerektirir. пятьсот sayısının genitifi пятисот'tur (iki parça da çekimlenir: пяти + сот). пятьсот yalın/akuzatif, пятьюстами araç hâlidir. пятиста ve пятисотен norm dışı biçimlerdir; özellikle 'пятиста' konuşmada duyulsa da yanlıştır. İleri düzey sayı çekimi bilgisi gerektirir.",
+     "l": 3
+    },
+    {
+     "q": "На совещании мы говорили о ---- новых проектах.",
+     "o": [
+      "трём",
+      "три",
+      "трёх",
+      "трёма",
+      "тремя"
+     ],
+     "a": 2,
+     "e": "о + bulunma hâli (П.п.) gerektirir; три sayısının bulunma hâli трёх'tür: о трёх проектах. Sayı çekimlendiğinde isim ve sıfat da aynı hâle girer (новых проектах). тремя araç, трём yönelme hâlidir; три yalın hâl, трёма ise var olmayan bir biçimdir.",
+     "l": 2
+    },
+    {
+     "q": "Город расположен в ---- километрах от столицы.",
+     "o": [
+      "двухсот",
+      "двумстам",
+      "двести",
+      "двухстах",
+      "двумястами"
+     ],
+     "a": 3,
+     "e": "в + bulunma hâli: двести → в двухстах километрах. Yüzlü sayılarda iki parça birlikte çekimlenir: двух + стах. двумстам yönelme, двухсот genitif, двумястами araç hâlidir; двести yalın hâldir. 'километрах' çoğul bulunma hâlinde olduğundan sayı da aynı hâlde olmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Эта книга впервые вышла в ---- году.",
+     "o": [
+      "двухтысячном двадцатом",
+      "две тысячи двадцати",
+      "две тысячи двадцатом",
+      "две тысячи двадцатый",
+      "двух тысяч двадцатом"
+     ],
+     "a": 2,
+     "e": "Yıl ifadelerinde yalnız son sayı (sıra sayısı) çekimlenir, öncekiler yalın kalır: в две тысячи двадцатом году. двадцатый yalın hâldir; в + П.п. ile uyuşmaz. 'двух тысяч' öndeki sayıyı da çekimlemek, Türk öğrencilerin sık yaptığı aşırı genelleme hatasıdır. двадцати asıl sayıdır, sıra sayısı değil.",
+     "l": 2
+    },
+    {
+     "q": "У моей старшей сестры ---- детей.",
+     "o": [
+      "тройка",
+      "трёх",
+      "трое",
+      "три",
+      "третьих"
+     ],
+     "a": 2,
+     "e": "дети kelimesi asıl sayıyla değil toplu sayıyla sayılır: трое детей (ya da три ребёнка). 'три детей' yanlıştır, çünkü три tekil genitif ister. третьих sıra sayısı, трёх çekimli biçim, тройка ise isim ('üçlü, üç notu')dur. Toplu sayılar двое, трое, четверо en çok дети, люди, друзья ile kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "---- сестры учатся в Московском университете.",
+     "o": [
+      "Оба",
+      "Обеих",
+      "Обе",
+      "Обоих",
+      "Обоим"
+     ],
+     "a": 2,
+     "e": "оба eril ve nötr, обе dişil isimlerle kullanılır: обе сестры, оба брата. Yalın hâlde özne olduğundan Обе gerekir. Обеих dişil genitif/akuzatif, Обоих eril genitif/akuzatif, Обоим eril/nötr dative biçimidir. Sonraki isim tekil genitif (сестры) olsa da bu, sayı kuralından gelir, hâl değildir.",
+     "l": 1
+    },
+    {
+     "q": "Перевод этой статьи занял у меня ---- часа.",
+     "o": [
+      "полуторы",
+      "полтораста",
+      "полутора",
+      "полтора",
+      "полторы"
+     ],
+     "a": 3,
+     "e": "полтора eril ve nötr, полторы dişil isimlerle kullanılır; ardından tekil genitif gelir: полтора часа (час eril), полторы недели. полутора çekimli biçimdir (более полутора часов). полуторы norm dışıdır; полтораста '150' anlamındadır. занял + akuzatif, yalın biçimle aynıdır.",
+     "l": 3
+    },
+    {
+     "q": "Какое предложение равнозначно предложению «Студент, сдавший экзамен первым, ушёл домой»?",
+     "o": [
+      "Студент, который сдавал бы экзамен первым, ушёл домой.",
+      "Студент, который сдаёт экзамен первым, ушёл домой.",
+      "Студент, которого сдали экзамен первым, ушёл домой.",
+      "Студент, который будет сдавать экзамен первым, ушёл домой.",
+      "Студент, который сдал экзамен первым, ушёл домой."
+     ],
+     "a": 4,
+     "e": "сдавший mükemmel görünüşten geçmiş etken sıfat-fiildir; который + mükemmel geçmiş zaman ile karşılanır: который сдал. сдаёт şimdiki, будет сдавать gelecek zamandır; zaman ilişkisini bozar. 'которого сдали' edilgen anlam verir ve gramer dışıdır. сдавал бы gerçek dışılık katar. Sıfat-fiil dönüştürme soruları çeviri bölümünde de çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Он вышел из кабинета, не ---- ни слова.",
+     "o": [
+      "сказав",
+      "сказал",
+      "сказать",
+      "сказанный",
+      "сказавший"
+     ],
+     "a": 0,
+     "e": "не + mükemmel zarf-fiil 'yapmadan' anlamını verir: не сказав ни слова 'tek kelime söylemeden'. Türkçedeki '-meden' eki bu yapının karşılığıdır. сказать mastardır ve bu konumda kullanılmaz; сказанный ve сказавший sıfat-fiildir; сказал çekimli fiildir ve virgülle ayrılmış bağımlı öbek kuramaz.",
+     "l": 3
+    },
+    {
+     "q": "Какое предложение построено грамматически правильно?",
+     "o": [
+      "Читая этот роман, мне стало скучно.",
+      "Подъезжая к станции, мы увидели старый вокзал.",
+      "Войдя в комнату, свет внезапно погас.",
+      "Прочитав статью, вопросы стали понятны.",
+      "Закончив работу, нам дали отдых."
+     ],
+     "a": 1,
+     "e": "Zarf-fiilin öznesi ana cümlenin öznesiyle aynı olmalıdır. İlk cümlede yaklaşan da gören de 'мы'dır. Diğerlerinde zarf-fiilin eylemini yapan kişi ana cümlede özne değildir: 'мне стало скучно' öznesiz, 'нам дали' öznesi belirsiz, 'свет погас' ışık odaya girmemiştir, 'вопросы стали понятны' sorular makaleyi okumamıştır. C1 düzeyinde sık sorulan bir kuraldır.",
+     "l": 3
+    },
+    {
+     "q": "К сожалению, все билеты на концерт уже ----.",
+     "o": [
+      "продан",
+      "продали ли",
+      "продано",
+      "проданные",
+      "проданы"
+     ],
+     "a": 4,
+     "e": "Kısa edilgen sıfat-fiil özneyle sayı ve cinsiyet bakımından uyuşur: билеты (çoğul) → проданы. продан eril tekil, продано nötr tekil biçimdir. проданные uzun biçimdir ve yüklem konumunda bu cümlede doğal değildir. 'продали ли' soru eki içerir ve olumlu bildirme cümlesine uymaz.",
+     "l": 1
+    },
+    {
+     "q": "В отчёте ясно ----, что расходы превысили запланированный бюджет.",
+     "o": [
+      "сказана",
+      "сказано",
+      "сказав",
+      "сказаны",
+      "сказан"
+     ],
+     "a": 1,
+     "e": "Öznesi bir yan cümle (что ...) olan edilgen yapılar nötr kısa biçimle kurulur: сказано, указано, доказано, установлено. Bu, akademik ve resmî metinlerin tipik kalıbıdır ('raporda ... belirtilmiştir'). сказан, сказана, сказаны belirli bir özneyle uyum gerektirir; сказав zarf-fiildir ve yüklem olamaz.",
+     "l": 2
+    },
+    {
+     "q": "---- ты знал, как я рад тебя видеть!",
+     "o": [
+      "Если бы",
+      "Хоть",
+      "Пусть",
+      "Ли",
+      "Чтобы"
+     ],
+     "a": 0,
+     "e": "Если бы + geçmiş zaman, tek başına kullanıldığında ünlem niteliğinde bir dilek ya da duygu bildirir: 'Bir bilsen ne kadar sevindim!' Чтобы tek başına emir/dilek kurar ama anlam 'bilmen için' olur; Хоть yalnız 'хоть бы' biçiminde dilek bildirir; Пусть + şimdiki/gelecek zaman ister; Ли soru edatıdır, cümle başında olmaz.",
+     "l": 2
+    },
+    {
+     "q": "Как бы трудно ни было, мы обязательно ---- эту работу в срок.",
+     "o": [
+      "закончили ли",
+      "закончить",
+      "заканчиваем ли",
+      "закончим",
+      "закончим бы"
+     ],
+     "a": 3,
+     "e": "как бы ... ни 'ne kadar ... olursa olsun' taviz yapısıdır; бы yalnız yan cümlede yer alır, ana cümle normal bildirme kipindedir: мы обязательно закончим. 'закончим бы' gramer dışıdır (бы çekimli gelecekle kullanılmaz). закончить mastardır, закончили ли / заканчиваем ли soru yapısıdır ve обязательно ile çelişir.",
+     "l": 3
+    },
+    {
+     "q": "Куда бы он ---- поехал, везде находил новых друзей.",
+     "o": [
+      "ли",
+      "ни",
+      "же",
+      "бы",
+      "не"
+     ],
+     "a": 1,
+     "e": "Genelleştirici taviz yapısı soru kelimesi + бы + ни ile kurulur: куда бы он ни поехал 'nereye giderse gitsin'. не olumsuzluk bildirir ve anlamı tersine çevirir; bu, ana dili Rusça olanların bile yaptığı ni/ne karışıklığıdır. бы zaten cümlede vardır; ли ve же bu kalıba girmez.",
+     "l": 3
+    },
+    {
+     "q": "«Мне очень нужна твоя помощь», — сказала Анна брату. → Анна сказала брату, что ----.",
+     "o": [
+      "ей очень нужна твоя помощь",
+      "мне очень нужна твоя помощь",
+      "ему очень нужна её помощь",
+      "ей очень нужна своя помощь",
+      "ей очень нужна его помощь"
+     ],
+     "a": 4,
+     "e": "Dolaylı anlatımda zamirler anlatıcının bakış açısına göre değişir: мне (Anna) → ей, твоя (kardeşin) → его. мне/твоя doğrudan sözü değiştirmeden bırakır; ей + твоя karışık bir yapıdır. ему + её rolleri tersine çevirir. своя ise öznenin kendisine döner ve 'kendi yardımı' gibi mantıksız bir anlam verir.",
+     "l": 3
+    },
+    {
+     "q": "Новый мост ---- почти три года и был открыт только в мае.",
+     "o": [
+      "был строен",
+      "построился",
+      "строен",
+      "строил",
+      "строился"
+     ],
+     "a": 4,
+     "e": "Süre bildiren 'почти три года' süreç anlatır ve mükemmel olmayan görünüş + -ся edilgen yapısını gerektirir: мост строился. построился mükemmel görünüştür ve süreyle kullanılmaz. строил etkendir, nesne ister; был строен ve строен mükemmel olmayan fiilden kısa edilgen biçimdir ve bu anlamda kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Всех студентов, ---- экзамен на «отлично», пригласили на собеседование.",
+     "o": [
+      "сдавшие",
+      "сдавшими",
+      "сдавших",
+      "сдав",
+      "сдавшим"
+     ],
+     "a": 2,
+     "e": "студентов canlı çoğul akuzatiftir (genitifle aynı biçim); sıfat-fiil de aynı hâli alır: студентов, сдавших. сдавшие yalın hâl, сдавшим yönelme, сдавшими araç hâlidir. сдав zarf-fiildir ve isim niteleyemez. Sıfat-fiilin hâlini belirlemek için önce nitelediği ismin cümledeki görevini bulun.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyru_propuski",
+   "title": "Cloze test ve cümle tamamlama",
+   "minutes": 10,
+   "summary": [
+    [
+     "Bölümün yapısı",
+     "YDS'de cloze test, içinde beş boşluk bulunan kısa bir akademik paragraftır; her boşluk ayrı bir soru olarak sorulur. Ardından cümle tamamlama soruları gelir: yarım bırakılmış bir cümlenin anlamca ve dil bilgisi bakımından doğru devamını bulursunuz. Her iki tip de B2 düzeyinde metin anlama ile dil bilgisini birlikte ölçer."
+    ],
+    [
+     "Cloze'da boşluk türleri",
+     "Cloze boşlukları genellikle dört gruptan gelir: bağlaç ve bağlayıcı (однако, поэтому, тогда как), fiil biçimi (görünüş, -ся, sıfat-fiil/zarf-fiil), hâl ve edat (благодаря + Д.п.) ve sözcük (eşdizim: носить имя). Önce boşluğun hangi gruptan olduğunu belirlemek çözüm süresini yarıya indirir."
+    ],
+    [
+     "Cloze'da okuma sırası",
+     "Önce paragrafın tamamını boşlukları atlayarak 30–40 saniyede okuyun ve konuyu belirleyin. Sonra her boşlukta bir önceki ve bir sonraki cümleye bakın: bağlaç sorularının cevabı çoğunlukla iki cümle arasındaki ilişkidedir (zıtlık, sebep, sonuç, ekleme)."
+    ],
+    [
+     "Bağlayıcıların işlevi",
+     "Zıtlık: однако, но, тем не менее, тогда как, в то время как. Sebep: так как, поскольку, потому что, благодаря тому что. Sonuç: поэтому, следовательно, таким образом, в результате. Ekleme: кроме того, более того. Örnek: например, в частности. Taviz: хотя, несмотря на то что."
+    ],
+    [
+     "Cümle tamamlamada mantık",
+     "Yarım cümledeki bağlaç ya da yapı, devamın türünü belirler: хотя → beklenmedik sonuç; если бы → бы'lı sonuç; чем … → тем …; не успел … как …; вместо того чтобы → aynı özneli ana cümle; сколько бы ни → her durumda geçerli sonuç. Önce bu 'kilit' yapıyı bulun."
+    ],
+    [
+     "Zaman ve kip uyumu",
+     "Doğru devam, yarım cümlenin zaman ve kipine uymalıdır: gerçek şart (если + gelecek) gelecek zamanlı bir sonuç, gerçek dışı şart (если бы) бы'lı bir sonuç ister. Geçmişte tamamlanmış bir olayın devamı da çoğunlukla geçmiş zamandadır."
+    ],
+    [
+     "Çeldirici türleri",
+     "Cümle tamamlama çeldiricileri: 1) mantıkça ters bağlaç (хотя yerine потому что), 2) yanlış kip (бы eksik ya da fazla), 3) konuyla ilgili ama anlamca kopuk cümle, 4) özne uyuşmazlığı (вместо того чтобы … sonrasında başka özne), 5) dil bilgisi hatası (чтобы + gelecek zaman)."
+    ],
+    [
+     "Zaman yönetimi",
+     "Bir cloze paragrafı için 4–5 dakika, bir cümle tamamlama sorusu için yaklaşık 1 dakika ayırın. Emin olamadığınız boşlukta ilk eleme yaptıktan sonra işaretleyip ilerleyin; paragrafın sonu çoğu zaman önceki boşluğun cevabını da açıklar."
+    ]
+   ],
+   "mustKnow": [
+    "Cloze: önce paragrafı boşlukları atlayarak oku, sonra boşluk türünü (bağlaç / fiil / hâl / kelime) belirle",
+    "Zıtlık: однако, тем не менее, тогда как; sonuç: поэтому, следовательно, таким образом",
+    "не столько …, сколько … 'o kadar … değil, daha çok …' kalıbı",
+    "благодаря + Д.п. olumlu sebep; из-за + Р.п. olumsuz sebep",
+    "хотя / несмотря на то что → beklenenin tersi bir sonuç",
+    "если + gelecek → gelecek; если бы + geçmiş → бы + geçmiş",
+    "чем …, тем …; не успел …, как …; по мере того как … kalıpları",
+    "вместо того чтобы + mastar → ana cümlenin öznesi mastarın öznesiyle aynı",
+    "сколько бы ни / что бы ни → her durumda geçerli sonuç",
+    "чтобы + geçmiş zaman ya da mastar; asla gelecek zaman"
+   ],
+   "haps": [
+    {
+     "f": "Cloze'da ilk adım nedir?",
+     "b": "Paragrafı boşlukları atlayarak 30–40 saniyede okuyup konu ve yönü (olumlu/olumsuz, sebep/sonuç) belirlemek.",
+     "hot": true
+    },
+    {
+     "f": "'не столько …, сколько …' ne anlama gelir?",
+     "b": "'… o kadar değil, daha çok …': Причина не столько в деньгах, сколько во времени."
+    },
+    {
+     "f": "тогда как ile поэтому farkı?",
+     "b": "тогда как iki durumu karşılaştırır (zıtlık: 'oysa'); поэтому sonuç bildirir ('bu yüzden')."
+    },
+    {
+     "f": "'Не успел …, как …' devamı nasıl olur?",
+     "b": "Hemen ardından gelen beklenmedik olayı anlatan mükemmel geçmiş: Не успел он войти, как зазвонил телефон.",
+     "hot": true
+    },
+    {
+     "f": "'Вместо того чтобы …' cümlesinde özne kuralı?",
+     "b": "Mastarın gizli öznesi ana cümlenin öznesidir: Вместо того чтобы учиться, он играл. Edilgen ya da başka özneli devam yanlıştır."
+    },
+    {
+     "f": "Gerçek şartta sonuç hangi zamanda?",
+     "b": "Если завтра будет дождь, мы останемся дома — gelecek zaman; бы eklenmez."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (1).\n\nДистанционное обучение за последние годы (1) ---- из временной меры в полноценную часть системы образования. Многие университеты, (2) ---- раньше относились к нему скептически, теперь сами предлагают онлайн-курсы. (3) ---- у такого формата есть и слабые стороны: студентам не хватает живого общения, (4) ---- самостоятельная работа требует высокой мотивации. Поэтому эксперты считают, что будущее принадлежит (5) ---- модели, сочетающей онлайн- и аудиторные занятия.",
+     "o": [
+      "превратило",
+      "превращено",
+      "превратиться",
+      "превращая",
+      "превратилось"
+     ],
+     "a": 4,
+     "e": "из чего в что 'bir şeyden bir şeye dönüşmek' anlamı geçişsiz dönüşlü fiil превратиться ile verilir; özne дистанционное обучение nötr tekil, 'за последние годы' tamamlanmış süreç bildirdiği için превратилось. превратило geçişlidir ve nesne ister; превращая zarf-fiil, превращено edilgen, превратиться mastardır; hiçbiri yüklem kuramaz.",
+     "l": 1
+    },
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (2).\n\nДистанционное обучение за последние годы (1) ---- из временной меры в полноценную часть системы образования. Многие университеты, (2) ---- раньше относились к нему скептически, теперь сами предлагают онлайн-курсы. (3) ---- у такого формата есть и слабые стороны: студентам не хватает живого общения, (4) ---- самостоятельная работа требует высокой мотивации. Поэтому эксперты считают, что будущее принадлежит (5) ---- модели, сочетающей онлайн- и аудиторные занятия.",
+     "o": [
+      "которые",
+      "которых",
+      "которым",
+      "которыми",
+      "которой"
+     ],
+     "a": 0,
+     "e": "который'nin hâli yan cümledeki görevine göre belirlenir: 'университеты раньше относились' — yan cümlede öznedir, yalın çoğul которые. Sayı, nitelediği isimle (университеты, çoğul) uyuşur. которым, которых, которыми başka hâllerdir; которой tekil dişildir. Türk öğrenciler hâli ana cümleye göre seçme hatası yapar.",
+     "l": 1
+    },
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (3).\n\nДистанционное обучение за последние годы (1) ---- из временной меры в полноценную часть системы образования. Многие университеты, (2) ---- раньше относились к нему скептически, теперь сами предлагают онлайн-курсы. (3) ---- у такого формата есть и слабые стороны: студентам не хватает живого общения, (4) ---- самостоятельная работа требует высокой мотивации. Поэтому эксперты считают, что будущее принадлежит (5) ---- модели, сочетающей онлайн- и аудиторные занятия.",
+     "o": [
+      "Следовательно",
+      "Поэтому",
+      "Таким образом",
+      "Однако",
+      "Например"
+     ],
+     "a": 3,
+     "e": "Önceki cümleler uzaktan eğitimin olumlu yönünü, bu cümle ise 'zayıf yanlarını' anlatır; ilişki zıtlıktır: Однако. Поэтому, Следовательно ve Таким образом sonuç bildirir; olumlu bir gelişmenin sonucu 'zayıf yanlar' olamaz. Например örnek verir; ama zayıf yanlar önceki olumlu bilginin örneği değildir.",
+     "l": 1
+    },
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (4).\n\nДистанционное обучение за последние годы (1) ---- из временной меры в полноценную часть системы образования. Многие университеты, (2) ---- раньше относились к нему скептически, теперь сами предлагают онлайн-курсы. (3) ---- у такого формата есть и слабые стороны: студентам не хватает живого общения, (4) ---- самостоятельная работа требует высокой мотивации. Поэтому эксперты считают, что будущее принадлежит (5) ---- модели, сочетающей онлайн- и аудиторные занятия.",
+     "o": [
+      "а",
+      "ни",
+      "или",
+      "чтобы",
+      "ли"
+     ],
+     "a": 0,
+     "e": "İki zayıf yan art arda sıralanıyor: 'canlı iletişim eksik, bağımsız çalışma ise yüksek motivasyon gerektiriyor'. а iki farklı özneli bilgiyi karşılaştırmalı biçimde bağlar. или seçenek bildirir ve anlamı bozar; чтобы amaç bildirir ve geçmiş/mastar ister; ли soru edatı, ни olumsuzluk pekiştiricidir.",
+     "l": 2
+    },
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (5).\n\nДистанционное обучение за последние годы (1) ---- из временной меры в полноценную часть системы образования. Многие университеты, (2) ---- раньше относились к нему скептически, теперь сами предлагают онлайн-курсы. (3) ---- у такого формата есть и слабые стороны: студентам не хватает живого общения, (4) ---- самостоятельная работа требует высокой мотивации. Поэтому эксперты считают, что будущее принадлежит (5) ---- модели, сочетающей онлайн- и аудиторные занятия.",
+     "o": [
+      "смешанная",
+      "смешанную",
+      "смешанными",
+      "смешанном",
+      "смешанной"
+     ],
+     "a": 4,
+     "e": "принадлежать кому/чему yönelme hâli (Д.п.) ister: будущее принадлежит смешанной модели. Sıfat, nitelediği isimle (модели, dişil Д.п.) uyuşur. смешанная yalın, смешанную akuzatif, смешанными araç çoğul, смешанном bulunma hâli eril/nötrdür. Cloze'da hâl soruları fiil yönetimini bilmeyi gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (1).\n\nПресная вода (1) ---- одним из самых ценных ресурсов планеты. По оценкам специалистов, её запасы распределены крайне неравномерно: в одних регионах воды достаточно, (2) ---- в других её постоянно не хватает. Главной причиной дефицита учёные считают не (3) ---- климата, сколько нерациональное использование воды в сельском хозяйстве. (4) ---- ситуацию, необходимо внедрять современные системы орошения. В противном случае к середине века миллионы людей (5) ---- с серьёзной нехваткой воды.",
+     "o": [
+      "является",
+      "являясь",
+      "являлась бы",
+      "являются",
+      "явилась ли"
+     ],
+     "a": 0,
+     "e": "являться + araç hâli (одним из …) akademik dilde 'olmak' fiilidir. Özne пресная вода tekildir ve genel bir doğruyu anlatır: şimdiki zaman является. являются çoğuldur; являясь zarf-fiildir ve yüklem olamaz; являлась бы gerçek dışılık katar; явилась ли soru yapısıdır. Bilimsel metinde genel gerçekler şimdiki zamanla verilir.",
+     "l": 1
+    },
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (2).\n\nПресная вода (1) ---- одним из самых ценных ресурсов планеты. По оценкам специалистов, её запасы распределены крайне неравномерно: в одних регионах воды достаточно, (2) ---- в других её постоянно не хватает. Главной причиной дефицита учёные считают не (3) ---- климата, сколько нерациональное использование воды в сельском хозяйстве. (4) ---- ситуацию, необходимо внедрять современные системы орошения. В противном случае к середине века миллионы людей (5) ---- с серьёзной нехваткой воды.",
+     "o": [
+      "чтобы",
+      "так как",
+      "тогда как",
+      "потому что",
+      "если"
+     ],
+     "a": 2,
+     "e": "Cümle iki bölgeyi karşılaştırır: 'bazı bölgelerde su yeterli, oysa diğerlerinde sürekli eksik'. Karşılaştırmalı zıtlık тогда как ile verilir. потому что ve так как sebep bildirir; yeterlilik eksikliğin sebebi değildir. чтобы amaç, если şart bildirir. Anahtar ipucu 'в одних … в других' karşıtlık yapısıdır.",
+     "l": 2
+    },
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (3).\n\nПресная вода (1) ---- одним из самых ценных ресурсов планеты. По оценкам специалистов, её запасы распределены крайне неравномерно: в одних регионах воды достаточно, (2) ---- в других её постоянно не хватает. Главной причиной дефицита учёные считают не (3) ---- климата, сколько нерациональное использование воды в сельском хозяйстве. (4) ---- ситуацию, необходимо внедрять современные системы орошения. В противном случае к середине века миллионы людей (5) ---- с серьёзной нехваткой воды.",
+     "o": [
+      "только изменение",
+      "ни изменение",
+      "сколько изменение",
+      "столько изменение",
+      "так изменение"
+     ],
+     "a": 3,
+     "e": "Cümledeki 'сколько нерациональное использование' parçası не столько …, сколько … ('… o kadar değil, daha çok …') kalıbının ikinci yarısıdır. Bu nedenle boşluğa столько gelir. только 'sadece' anlamındadır ve kalıbı bozar; так, ни ve сколько kalıbın ilk yarısında yer almaz. Uzun kalıpların ikinci yarısı ilkini ele verir.",
+     "l": 3
+    },
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (4).\n\nПресная вода (1) ---- одним из самых ценных ресурсов планеты. По оценкам специалистов, её запасы распределены крайне неравномерно: в одних регионах воды достаточно, (2) ---- в других её постоянно не хватает. Главной причиной дефицита учёные считают не (3) ---- климата, сколько нерациональное использование воды в сельском хозяйстве. (4) ---- ситуацию, необходимо внедрять современные системы орошения. В противном случае к середине века миллионы людей (5) ---- с серьёзной нехваткой воды.",
+     "o": [
+      "Улучшенную",
+      "Если бы улучшить",
+      "Чтобы улучшить",
+      "Улучшая",
+      "Хотя улучшили"
+     ],
+     "a": 2,
+     "e": "Ana cümle öznesizdir (необходимо внедрять); amaç bildiren чтобы + mastar bu yapıyla kullanılabilir: 'Durumu iyileştirmek için … gerekir.' Улучшая zarf-fiildir ve öznesiz ana cümleyle kullanılamaz. Улучшенную sıfat-fiildir ve hiçbir isimle uyuşmaz. Хотя улучшили mantıkça çelişir; 'если бы улучшить' kalıbı da bu anlamı vermez.",
+     "l": 3
+    },
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (5).\n\nПресная вода (1) ---- одним из самых ценных ресурсов планеты. По оценкам специалистов, её запасы распределены крайне неравномерно: в одних регионах воды достаточно, (2) ---- в других её постоянно не хватает. Главной причиной дефицита учёные считают не (3) ---- климата, сколько нерациональное использование воды в сельском хозяйстве. (4) ---- ситуацию, необходимо внедрять современные системы орошения. В противном случае к середине века миллионы людей (5) ---- с серьёзной нехваткой воды.",
+     "o": [
+      "сталкивались",
+      "столкнутые",
+      "столкнулись бы ли",
+      "столкнутся",
+      "столкнуться"
+     ],
+     "a": 3,
+     "e": "'к середине века' gelecekteki bir noktayı gösterir; 'В противном случае' gerçek bir uyarıdır, bu yüzden mükemmel gelecek zaman: столкнутся. сталкивались geçmiş zamandır; столкнуться mastar, столкнутые sıfat-fiildir ve yüklem kuramaz. столкнулись бы ли soru ve gerçek dışılık içerir; uyarı cümlesine uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (1).\n\nМихаил Ломоносов, (1) ---- в небольшой деревне на севере России, стал одним из крупнейших учёных своего времени. В девятнадцать лет он почти без денег (2) ---- в Москву, чтобы учиться. Его научные интересы были (3) ---- широки: он занимался химией, физикой, астрономией и даже писал стихи. (4) ---- его усилиям в 1755 году был основан Московский университет. Сегодня этот университет (5) ---- его имя.",
+     "o": [
+      "родившегося",
+      "родившись",
+      "родился",
+      "родившийся",
+      "родиться"
+     ],
+     "a": 3,
+     "e": "Virgüllerle ayrılmış öbek Ломоносов'u nitelemektedir; özneyle uyumlu yalın hâlde geçmiş etken sıfat-fiil gerekir: родившийся. родившись zarf-fiildir; ana eylem 'стал' ile doğum arasında doğrudan zaman ilişkisi kurmaz ve bu konumda üslupça uygun değildir. родившегося genitiftir, родился çekimli fiildir (который olmadan yan cümle kuramaz), родиться mastardır.",
+     "l": 2
+    },
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (2).\n\nМихаил Ломоносов, (1) ---- в небольшой деревне на севере России, стал одним из крупнейших учёных своего времени. В девятнадцать лет он почти без денег (2) ---- в Москву, чтобы учиться. Его научные интересы были (3) ---- широки: он занимался химией, физикой, астрономией и даже писал стихи. (4) ---- его усилиям в 1755 году был основан Московский университет. Сегодня этот университет (5) ---- его имя.",
+     "o": [
+      "отправлялся бы",
+      "отправиться",
+      "отправился",
+      "отправил",
+      "отправляясь"
+     ],
+     "a": 2,
+     "e": "Tek seferlik, tamamlanmış bir yolculuk mükemmel görünüş ister; hareket anlamı için dönüşlü fiil kullanılır: отправился в Москву 'Moskova'ya yola çıktı'. отправил geçişlidir, nesne ister (отправил письмо). отправлялся бы gerçek dışılık katar; отправиться mastar, отправляясь zarf-fiildir ve yüklem olamaz.",
+     "l": 1
+    },
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (3).\n\nМихаил Ломоносов, (1) ---- в небольшой деревне на севере России, стал одним из крупнейших учёных своего времени. В девятнадцать лет он почти без денег (2) ---- в Москву, чтобы учиться. Его научные интересы были (3) ---- широки: он занимался химией, физикой, астрономией и даже писал стихи. (4) ---- его усилиям в 1755 году был основан Московский университет. Сегодня этот университет (5) ---- его имя.",
+     "o": [
+      "необычайный",
+      "необычайно",
+      "необычайной",
+      "необычайностью",
+      "необычайные"
+     ],
+     "a": 1,
+     "e": "Boşluk, kısa sıfat широки'yi niteler; sıfatı niteleyen kelime zarftır: необычайно широки 'olağanüstü geniş'. необычайный ve необычайные sıfattır, başka bir sıfatı nitelemez; необычайностью isim, необычайной dişil sıfat biçimidir. Kelime türü soruları cloze'da en hızlı çözülen boşluklardır.",
+     "l": 1
+    },
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (4).\n\nМихаил Ломоносов, (1) ---- в небольшой деревне на севере России, стал одним из крупнейших учёных своего времени. В девятнадцать лет он почти без денег (2) ---- в Москву, чтобы учиться. Его научные интересы были (3) ---- широки: он занимался химией, физикой, астрономией и даже писал стихи. (4) ---- его усилиям в 1755 году был основан Московский университет. Сегодня этот университет (5) ---- его имя.",
+     "o": [
+      "Вместо",
+      "Ради",
+      "Несмотря на",
+      "Из-за",
+      "Благодаря"
+     ],
+     "a": 4,
+     "e": "Boşluktan sonraki 'его усилиям' yönelme hâlindedir ve olay (üniversitenin kurulması) olumludur: Благодаря + Д.п. 'çabaları sayesinde'. Из-за olumsuz sebep bildirir ve genitif ister; Несмотря на akuzatif ister ve anlamı tersine çevirir; Вместо ve Ради genitif ister. Hem hâl hem anlam yönü aynı cevabı gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Прочитайте текст и выберите вариант, который подходит для пропуска (5).\n\nМихаил Ломоносов, (1) ---- в небольшой деревне на севере России, стал одним из крупнейших учёных своего времени. В девятнадцать лет он почти без денег (2) ---- в Москву, чтобы учиться. Его научные интересы были (3) ---- широки: он занимался химией, физикой, астрономией и даже писал стихи. (4) ---- его усилиям в 1755 году был основан Московский университет. Сегодня этот университет (5) ---- его имя.",
+     "o": [
+      "нося",
+      "носит",
+      "носится",
+      "несёт",
+      "везёт"
+     ],
+     "a": 1,
+     "e": "носить имя 'adını taşımak' sabit bir kalıptır ve sürekli bir durum bildirdiği için belirsiz hareket fiili носить kullanılır. несёт belirli bir yöne fiziksel taşımayı anlatır (несёт сумку). носится 'koşturur' anlamındadır; нося zarf-fiildir; везёт 'araçla taşır' demektir. Cloze'un son boşluğu sıklıkla bir eşdizim sorar.",
+     "l": 3
+    },
+    {
+     "q": "Хотя исследование проводилось на небольшой выборке, ----.",
+     "o": [
+      "его результаты привлекли внимание многих специалистов",
+      "потому что учёные не успели его закончить",
+      "так как выборка была небольшой",
+      "его результаты оказались бы иными",
+      "поэтому его результаты признаны окончательными"
+     ],
+     "a": 0,
+     "e": "хотя 'rağmen' beklenenin tersine bir sonuç ister: küçük örnekleme rağmen sonuçlar dikkat çekti. 'поэтому … окончательными' хотя ile birlikte iki bağlaç kullanır ve mantıkça çelişir. 'так как выборка …' aynı bilgiyi tekrar eder; 'оказались бы' gerçek dışı kip olup şartsız kullanılmıştır; 'потому что …' sebep bildirir ve хотя ile uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "----, если бы правительство вовремя приняло необходимые меры.",
+     "o": [
+      "Кризис можно преодолеть",
+      "Кризис будет преодолён",
+      "Кризиса удалось избежать",
+      "Кризис начался в прошлом году",
+      "Кризиса можно было бы избежать"
+     ],
+     "a": 4,
+     "e": "Yan cümle если бы ile gerçek dışı şart kurar; ana cümlede de бы bulunmalıdır: можно было бы избежать 'önlenebilirdi'. 'будет преодолён' gerçek şartın gelecek zamanlı sonucudur. 'удалось избежать' gerçekleşmiş bir olgudur ve şartla çelişir. Diğer iki şıkta бы yoktur ve anlam bağı kopuktur.",
+     "l": 2
+    },
+    {
+     "q": "Чем больше человек читает, ----.",
+     "o": [
+      "так он устаёт меньше",
+      "тем богаче становится его словарный запас",
+      "тем не менее он пишет хуже",
+      "потому что книги полезны",
+      "поэтому он становится умнее"
+     ],
+     "a": 1,
+     "e": "чем …, тем … 'ne kadar …, o kadar …' karşılaştırmalı orantı kalıbıdır ve ikinci yarı mutlaka тем + karşılaştırma derecesiyle başlar: тем богаче. 'тем не менее' biçimce benzer ama 'buna rağmen' anlamındadır ve kalıbı bozar. так, поэтому ve потому что чем ile kalıp kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "Компания была вынуждена сократить штат, ----.",
+     "o": [
+      "поскольку спрос на её продукцию постоянно рос",
+      "так как её доходы резко упали",
+      "чтобы её доходы резко упали",
+      "в то время как она нанимала новых сотрудников",
+      "если бы её доходы выросли"
+     ],
+     "a": 1,
+     "e": "был вынужден 'mecbur kaldı' bir zorunluluğun sebebini arar: gelirlerin sert düşmesi. 'чтобы … упали' amaç olarak mantıksızdır. 'если бы … выросли' ana cümlede бы olmadığı için yapıyı bozar. 'нанимала новых сотрудников' ve 'спрос … рос' ana cümleyle çelişir: büyüyen bir şirket personel azaltmaya zorlanmaz.",
+     "l": 1
+    },
+    {
+     "q": "Не успел докладчик закончить выступление, ----.",
+     "o": [
+      "как из зала посыпались вопросы",
+      "что зал был уже пуст",
+      "если бы были вопросы",
+      "чтобы ответить на вопросы",
+      "поэтому вопросов не было"
+     ],
+     "a": 0,
+     "e": "Не успел …, как … 'daha … bitirmeden …' kalıbı, hemen ardından gelen ani bir olayı anlatır ve ikinci yarı как ile başlar. что, поэтому, чтобы, если бы bu kalıbın ikinci yarısını kuramaz. Ayrıca 'зал был пуст' ve 'вопросов не было' anlamca 'ani olay' bildirmez. C1 düzeyinde sık sorulan bir deyimsel yapıdır.",
+     "l": 3
+    },
+    {
+     "q": "Учёные до сих пор не пришли к единому мнению о том, ----.",
+     "o": [
+      "чтобы динозавры исчезли",
+      "хотя динозавры исчезли бы",
+      "поэтому динозавры исчезли",
+      "что именно вызвало исчезновение динозавров",
+      "так как динозавры исчезли"
+     ],
+     "a": 3,
+     "e": "о том, … yapısı bir isim cümlesi bekler: 'neyin … neden olduğu hakkında'. Dolaylı soru что именно ile kurulur. поэтому ve так как sebep-sonuç bağlar, о том'u tamamlamaz. 'чтобы динозавры исчезли' bilim insanlarının amacı gibi saçma bir anlam verir; 'исчезли бы' ise gerçek dışılık katar.",
+     "l": 3
+    },
+    {
+     "q": "----, тем не менее город по-прежнему популярен среди туристов.",
+     "o": [
+      "Благодаря низким ценам",
+      "Если цены снизятся",
+      "Поскольку цены здесь низкие",
+      "Цены на жильё здесь очень высоки",
+      "Чтобы цены были ниже"
+     ],
+     "a": 3,
+     "e": "тем не менее 'buna rağmen' önceki cümlede olumsuz bir bilgi bekler: konut fiyatları çok yüksek, buna rağmen şehir popüler. 'Поскольку … низкие' ve 'Благодаря низким ценам' olumlu sebeptir; ardından 'buna rağmen' gelemez. 'Чтобы …' ve 'Если …' bağımlı yan cümledir ve тем не менее ile kurulan bağımsız ikinci cümleye bağlanamaz.",
+     "l": 2
+    },
+    {
+     "q": "Если в ближайшие годы выбросы углекислого газа не сократятся, ----.",
+     "o": [
+      "температура на планете бы снизилась",
+      "температура на планете продолжит расти",
+      "ледники начнут быстро восстанавливаться",
+      "климат стал бы гораздо стабильнее",
+      "температура перестала расти ещё в прошлом веке"
+     ],
+     "a": 1,
+     "e": "Gerçek şart (если + gelecek: не сократятся) gelecek zamanlı bir sonuç ister: продолжит расти. 'снизилась бы' ve 'стал бы' gerçek dışı kiptir ve если'li gerçek şarta uymaz. 'перестала расти ещё в прошлом веке' geçmiş zamandır. 'ледники начнут восстанавливаться' dil bilgisi bakımından doğru ama mantıkça terstir.",
+     "l": 1
+    },
+    {
+     "q": "Многие родители стараются ограничить время, ----.",
+     "o": [
+      "чтобы их дети проводят у экрана",
+      "о котором их дети проводят у экрана",
+      "которое их дети проводят у экрана",
+      "которым их дети проводят у экрана",
+      "которого их дети проводят у экрана"
+     ],
+     "a": 2,
+     "e": "проводить время 'zaman geçirmek' akuzatif ister; время nötr olduğundan akuzatif biçimi которое'dir (yalınla aynı). которым araç, которого genitif hâldir; о котором 'hakkında' anlamı verir ve fiil yönetimine uymaz. чтобы'dan sonra şimdiki zaman (проводят) gelemez. который'nin hâli yan cümledeki fiile göre seçilir.",
+     "l": 3
+    },
+    {
+     "q": "Лишь после того как были получены результаты анализов, ----.",
+     "o": [
+      "врач поставил бы диагноз раньше",
+      "чтобы врач поставил диагноз",
+      "врач смог поставить точный диагноз",
+      "врач уже давно знал диагноз",
+      "пока врач ставил диагноз"
+     ],
+     "a": 2,
+     "e": "Лишь после того как 'ancak … sonra' sıralı ve tamamlanmış bir eylem bekler: врач смог поставить. 'уже давно знал' sıralamayla çelişir (tahlilden önce biliyordu). 'пока …' ikinci bir yan cümle açar, ana cümle kurmaz. 'поставил бы' gerçek dışıdır, 'чтобы' amaç yan cümlesidir ve ana cümle yerine geçemez.",
+     "l": 2
+    },
+    {
+     "q": "Он говорил так тихо, ----.",
+     "o": [
+      "что его почти никто не услышал",
+      "чтобы его все услышали",
+      "хотя все его хорошо слышали",
+      "как его никто не услышал",
+      "поэтому его хорошо услышали"
+     ],
+     "a": 0,
+     "e": "так …, что … 'o kadar … ki …' sonuç kalıbıdır: o kadar alçak sesle konuştu ki neredeyse kimse duymadı. 'чтобы его все услышали' amaç bildirir ve alçak sesle çelişir. как bu kalıpta что'nun yerine geçmez. 'поэтому … хорошо услышали' ve 'хотя … слышали' mantıkça terstir.",
+     "l": 1
+    },
+    {
+     "q": "Вместо того чтобы признать свою ошибку, ----.",
+     "o": [
+      "журналисты признали ошибку министра",
+      "министр признал свою ошибку",
+      "ошибка была быстро исправлена",
+      "министру пришлось бы извиниться",
+      "министр обвинил во всём журналистов"
+     ],
+     "a": 4,
+     "e": "Вместо того чтобы + mastar yapısında mastarın gizli öznesi ana cümlenin öznesidir: hatayı kabul etmesi beklenen kişi bakandır. 'ошибка была исправлена' edilgen ve başka özneli, 'журналисты признали' başka özneli devamdır. 'министр признал свою ошибку' kalıbın anlamıyla çelişir. 'пришлось бы' kip uyumsuzluğu taşır.",
+     "l": 3
+    },
+    {
+     "q": "Чтобы получить государственную стипендию, ----.",
+     "o": [
+      "стипендия бы увеличилась",
+      "студент должен сдать все экзамены на «отлично»",
+      "студенту не дали стипендию",
+      "стипендия выплачивается раз в месяц",
+      "университет закрылся на каникулы"
+     ],
+     "a": 1,
+     "e": "Amaç bildiren чтобы + mastar yan cümlesinin gizli öznesi ana cümlenin öznesiyle aynı olmalıdır: burs almak isteyen öğrencidir. 'стипендия выплачивается' ve 'стипендия бы увеличилась' özne uyumsuzdur (burs, burs almak istemez). 'студенту не дали' anlamca çelişir; 'университет закрылся' ilgisizdir.",
+     "l": 2
+    },
+    {
+     "q": "Сколько бы раз я ни перечитывал этот роман, ----.",
+     "o": [
+      "я бы его прочитал",
+      "я каждый раз нахожу в нём что-то новое",
+      "если бы он мне понравился",
+      "я никогда его не читал",
+      "поэтому я его перечитал"
+     ],
+     "a": 1,
+     "e": "сколько бы … ни 'kaç kez … olursa olsun' her durumda geçerli bir sonuç ister: her seferinde yeni bir şey buluyorum. 'никогда его не читал' 'перечитывал' fiiliyle çelişir. 'поэтому' bağlacı taviz yapısıyla uyuşmaz. 'прочитал бы' ana cümlede бы kullanır; taviz yapısında ana cümle bildirme kipindedir. 'если бы …' ikinci bir yan cümledir.",
+     "l": 3
+    },
+    {
+     "q": "Музей был закрыт на реконструкцию, ----.",
+     "o": [
+      "если бы экскурсия была вчера",
+      "благодаря чему туристы смогли его посетить",
+      "поэтому экскурсию пришлось перенести",
+      "так что экскурсия прошла по плану",
+      "чтобы экскурсия состоялась"
+     ],
+     "a": 2,
+     "e": "Müzenin kapalı olması doğal olarak gezinin ertelenmesi sonucunu doğurur: поэтому … пришлось перенести. 'благодаря чему … смогли посетить' ve 'так что … прошла по плану' sonucu tersine çevirir. 'чтобы экскурсия состоялась' amaç olarak mantıksızdır. 'если бы …' tek başına ana cümleye bağlanmayan eksik bir şart cümlesidir.",
+     "l": 1
+    },
+    {
+     "q": "Как только стало известно о результатах выборов, ----.",
+     "o": [
+      "на площади начали собираться люди",
+      "если бы люди собрались на площади",
+      "люди уже давно разошлись по домам",
+      "чтобы люди собрались на площади",
+      "до того как люди узнали о них"
+     ],
+     "a": 0,
+     "e": "как только '… olur olmaz' hemen ardından başlayan bir eylem ister: insanlar meydanda toplanmaya başladı. 'уже давно разошлись' anlık ardışıklıkla çelişir. 'до того как …' ikinci bir yan cümle açar ve 'önce' anlamıyla çelişir. 'если бы …' ve 'чтобы …' ana cümle kuramaz.",
+     "l": 2
+    },
+    {
+     "q": "По мере того как росло население города, ----.",
+     "o": [
+      "город постепенно пустел",
+      "хотя население продолжало расти",
+      "увеличивалась и нагрузка на транспортную систему",
+      "чтобы нагрузка на транспорт выросла",
+      "транспорт бы значительно улучшился"
+     ],
+     "a": 2,
+     "e": "по мере того как '… oldukça, … arttıkça' paralel ilerleyen iki süreci bağlar; ana cümle de mükemmel olmayan geçmiş zamanla bir süreç anlatmalıdır: увеличивалась нагрузка. 'город пустел' nüfus artışıyla çelişir. 'улучшился бы' kip uyumsuzdur; 'чтобы …' amaç bildirir; 'хотя …' aynı bilgiyi tekrar eden ikinci bir yan cümledir.",
+     "l": 3
+    },
+    {
+     "q": "Новый закон вступит в силу лишь тогда, ----.",
+     "o": [
+      "пока президент не подписал бы его",
+      "потому что президент его подписал",
+      "если бы его подписал президент",
+      "что президент его подписал",
+      "когда его подпишет президент"
+     ],
+     "a": 4,
+     "e": "лишь тогда, когда … 'ancak … olduğu zaman' kalıbıdır; тогда bir когда yan cümlesi bekler ve gelecek zaman ana cümleyle uyumludur: когда подпишет. 'если бы' gerçek dışıdır ve gelecekteki yürürlükle uyuşmaz. 'пока … не подписал бы' gramer dışıdır. 'потому что' ve 'что' тогда ile korelatif yapı kurmaz.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyru_chtenie",
+   "title": "Paragraf, anlam bütünlüğü, paragraf tamamlama, çeviri ve okuma parçaları",
+   "minutes": 12,
+   "summary": [
+    [
+     "Bölümün ağırlığı",
+     "YDS'nin ikinci yarısı metin becerilerine ayrılır: Rusça–Türkçe ve Türkçe–Rusça çeviri, okuma parçaları, paragraf tamamlama, anlamca en yakın cümle ve anlam bütünlüğünü bozan cümle soruları. Bu sorular sınavın en büyük bölümünü oluşturur ve en çok zaman isteyen kısımdır; metinler B2–C1 düzeyinde, bilim, sağlık, çevre, ekonomi ve tarih konuludur."
+    ],
+    [
+     "Çeviri sorularının mantığı",
+     "Çeviri sorularında doğru şık, kaynak cümledeki bütün öğeleri (zaman, kip, olumsuzluk, niceleyici, bağlaç ve sebep–sonuç yönü) korur. Çeldiriciler genellikle tek bir öğeyi değiştirir: 'hepsi değil' → 'hiçbiri', 'artış' → 'azalış', 'sebep' → 'sonuç', 'olsaydı' → 'olduğu için'. Önce cümlenin iskeletini (özne–yüklem–bağlaç) çıkarın."
+    ],
+    [
+     "Rusça yapıların Türkçe karşılığı",
+     "Чем …, тем … = ne kadar …, o kadar …; несмотря на то что = -mesine rağmen; если бы = -seydi; отнюдь не все = hiç de hepsi değil; вряд ли = pek sanmam, büyük olasılıkla değil; не прошло и … как = … geçmeden; ничего не оставалось, кроме как = … dışında yapacak bir şey yoktu. Bu kalıplar çeviri şıklarını ayırmada belirleyicidir."
+    ],
+    [
+     "Anlam bütünlüğünü bozan cümle",
+     "Beş cümlelik bir parçada konuya ait olmayan cümle aranır. Tuzak, aynı anahtar kelimeyi içeren ama konunun yönünü değiştiren cümledir (arılar → bal; uyku → kahve). Çözüm: konuyu tek cümleyle özetleyin, göndermeleri (этот, такой, поэтому) izleyin, şüpheli cümleyi çıkarıp kalanların akıp akmadığını kontrol edin."
+    ],
+    [
+     "Paragraf tamamlama",
+     "Boşluk başta, ortada ya da sondadır. Baştaki boşluk konu cümlesi, ortadaki boşluk iki cümle arasında köprü, sondaki boşluk sonuç ister. Boşluktan sonraki cümlenin bağlacı (тем не менее, более того, другие же) ve zamiri (это, они, такие) boşluğun içeriğini ele verir."
+    ],
+    [
+     "Anlamca en yakın cümle",
+     "Aynı anlamı farklı yapılarla anlatan cümle aranır: вряд ли → скорее всего не; не прошло и года, как → меньше чем за год. Çeldiriciler anlamın kesinlik derecesini (belki / kesinlikle), yönünü (olumlu / olumsuz) ya da zamanını değiştirir."
+    ],
+    [
+     "Okuma parçaları",
+     "Önce soruları okuyun, sonra metni. Soru tipleri: ana fikir, ayrıntı, 'hangisi metinde yoktur / söylenmemiştir', kelime anlamı, yazarın tutumu ve çıkarım. Cevap metinde neredeyse her zaman başka kelimelerle (eş anlamlı ifade) yer alır; metindeki kelimeyi birebir tekrar eden şık çoğu zaman tuzaktır."
+    ],
+    [
+     "Yazarın tutumu",
+     "Tutum soruları için değerlendirme kelimelerine bakın: вероятно, истина лежит посередине (dengeli), к сожалению (eleştirel), удивительно (şaşkınlık), безусловно (kesin destek). 'Hem … hem …' yapısında iki tarafı tartan yazarın tutumu 'взвешенное' (dengeli) olarak nitelenir."
+    ],
+    [
+     "Zaman ve plan",
+     "180 dakikalık sınavda kelime–dil bilgisi–cloze bölümünü 45–50 dakikada bitirip kalan süreyi metin sorularına ayırın. Okuma parçası başına 6–8 dakika, çeviri sorusu başına yaklaşık 1,5 dakika hedefleyin. Dört haftalık planda her gün bir okuma parçası ve on çeviri sorusu çözün."
+    ]
+   ],
+   "mustKnow": [
+    "Çeviride iskelet: özne, yüklem, zaman/kip, olumsuzluk, bağlaç; tek bir öğesi değişen şık yanlıştır",
+    "отнюдь не все = hiç de hepsi değil (hiçbiri değil!)",
+    "вряд ли = büyük olasılıkla değil; скорее всего = büyük olasılıkla",
+    "если бы + geçmiş = -seydi / -saydı; sonuç: -ecekti, -ırdı",
+    "Чем …, тем … = ne kadar …, o kadar …",
+    "Bozan cümle: aynı anahtar kelimeyi taşıyan ama konunun yönünü değiştiren cümle",
+    "Paragraf tamamlama: boşluktan sonraki bağlaç ve zamir boşluğun içeriğini belirler",
+    "Okuma: önce sorular, sonra metin; cevap metinde eş anlamlı ifadeyle bulunur",
+    "Tutum: вероятно, истина лежит посередине → взвешенное (dengeli)",
+    "впрочем = bununla birlikte, gerçi (önceki söylenene sınırlama getirir)"
+   ],
+   "haps": [
+    {
+     "f": "Çeviri sorusunda en hızlı eleme yolu?",
+     "b": "Olumsuzluk, niceleyici (все / не все / никто), zaman ve sebep–sonuç yönünü kontrol etmek. Bunlardan biri değişmişse şık yanlıştır.",
+     "hot": true
+    },
+    {
+     "f": "'Отнюдь не все специалисты…' Türkçesi?",
+     "b": "'Uzmanların hiç de hepsi … değil' — bazıları evet, bazıları hayır. 'Hiçbiri' çevirisi yanlıştır."
+    },
+    {
+     "f": "Anlam bütünlüğünü bozan cümle nasıl bulunur?",
+     "b": "Konuyu tek cümleyle özetle; göndermeleri izle; şüpheli cümleyi çıkarıp kalan dördünün akışını kontrol et.",
+     "hot": true
+    },
+    {
+     "f": "Paragrafın başındaki boşluğa ne gelir?",
+     "b": "Konu cümlesi: sonraki cümlelerin 'одни … другие …' gibi tartıştığı soruyu ya da genel durumu tanıtan cümle."
+    },
+    {
+     "f": "впрочем ne işlev görür?",
+     "b": "Önceki söyleneni sınırlayan bir çekince getirir: 'bununla birlikte, gerçi'."
+    },
+    {
+     "f": "'Не прошло и года, как…' ne demek?",
+     "b": "'Bir yıl bile geçmeden …': olay bir yıldan kısa sürede gerçekleşti."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Выберите наиболее точный перевод предложения на турецкий язык:\n\n«Несмотря на то что исследование было завершено ещё в прошлом году, его результаты до сих пор не опубликованы».",
+     "o": [
+      "Araştırma geçen yıl tamamlanmamış olmasına rağmen sonuçları yayımlandı.",
+      "Araştırma daha geçen yıl tamamlanmış olmasına rağmen sonuçları hâlâ yayımlanmadı.",
+      "Araştırmanın sonuçları, tamamlanmasından bir yıl sonra yayımlanacak.",
+      "Araştırmanın sonuçları geçen yıl yayımlanmış olsa da araştırma hâlâ tamamlanmadı.",
+      "Araştırma geçen yıl tamamlandığı için sonuçları henüz yayımlanmadı."
+     ],
+     "a": 1,
+     "e": "Несмотря на то что '-mesine rağmen' taviz bildirir; ещё в прошлом году 'daha geçen yıl', до сих пор не 'hâlâ … değil'. İkinci şık tavizi sebebe çevirir ('tamamlandığı için'). Üçüncü ve dördüncü şık olayları ya da olumsuzluğu yer değiştirir. Son şık gelecek zamanlı bir tahmin ekler; kaynakta yoktur.",
+     "l": 1
+    },
+    {
+     "q": "Выберите наиболее точный перевод предложения на турецкий язык:\n\n«Чем раньше болезнь будет обнаружена, тем выше шансы на полное выздоровление».",
+     "o": [
+      "Hastalık ne kadar erken tespit edilirse tam iyileşme şansı o kadar yüksek olur.",
+      "Hastalık erken tespit edildiği için tam iyileşme şansı yüksektir.",
+      "Tam iyileşme şansının yüksek olması için hastalığın erken tespit edilmesi gerekmez.",
+      "Hastalık geç tespit edilse bile tam iyileşme şansı yüksektir.",
+      "Hastalığın erken tespiti tam iyileşmeyi her zaman garanti eder."
+     ],
+     "a": 0,
+     "e": "Чем …, тем … 'ne kadar …, o kadar …' orantı bildirir. İkinci şık orantıyı sebep ilişkisine çevirir; üçüncü şık 'her zaman garanti' diyerek kesinlik derecesini abartır. Dördüncü ve beşinci şık ilişkinin yönünü tersine çevirir. Orantı yapısını koruyan tek şık doğru cevaptır.",
+     "l": 1
+    },
+    {
+     "q": "Выберите наиболее точный перевод предложения на турецкий язык:\n\n«Экономисты предупреждают, что рост цен на энергоносители может замедлить восстановление экономики».",
+     "o": [
+      "Ekonomistler, ekonominin toparlanmasının enerji fiyatlarını düşüreceğini öngörüyor.",
+      "Ekonomistlere göre enerji fiyatlarındaki düşüş ekonominin toparlanmasını hızlandırdı.",
+      "Ekonomistler, enerji kaynaklarının fiyatlarındaki artışın ekonominin toparlanmasını yavaşlatabileceği konusunda uyarıyor.",
+      "Ekonomistler, ekonomik toparlanmanın enerji fiyatlarındaki artışı yavaşlatabileceğini belirtiyor.",
+      "Ekonomistler, enerji fiyatlarının artmasının ekonomiyi kesinlikle durduracağını söylüyor."
+     ],
+     "a": 2,
+     "e": "Kaynakta sebep fiyat artışı, sonuç toparlanmanın yavaşlaması; kip ihtimal (может '-abilir'). Beşinci şık sebep ile sonucu yer değiştirir; en güçlü çeldiricidir. Dördüncü şık 'kesinlikle durduracak' diyerek ihtimali kesinliğe çevirir. İkinci ve üçüncü şık yönü tersine çevirir (düşüş, hızlanma).",
+     "l": 3
+    },
+    {
+     "q": "Выберите наиболее точный перевод предложения на турецкий язык:\n\n«Если бы учёные не обратили внимания на эту случайную ошибку, открытие так и не было бы сделано».",
+     "o": [
+      "Bilim insanları bu hatayı fark ettikleri hâlde keşfi yapamadılar.",
+      "Bilim insanları bu tesadüfi hataya dikkat etmeseydi keşif hiçbir zaman yapılmamış olacaktı.",
+      "Bilim insanları bu hatayı fark etmeseydi keşfi daha erken yapabilirlerdi.",
+      "Keşif, bilim insanlarının yaptığı tesadüfi bir hata yüzünden gecikti.",
+      "Bilim insanları bu tesadüfi hataya dikkat etmeseler bile keşif yapılacaktı."
+     ],
+     "a": 1,
+     "e": "если бы + olumsuz geçmiş 'dikkat etmeseydi', так и не было бы сделано 'hiçbir zaman yapılmamış olacaktı' gerçek dışı şarttır. Gerçekte bilim insanları hatayı fark etmiş ve keşif yapılmıştır. Üçüncü şık 'bile' ile şart ilişkisini ortadan kaldırır; beşinci şık sonucu tersine çevirir. İkinci ve dördüncü şık olguyu değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "Выберите наиболее точный перевод предложения на турецкий язык:\n\n«Отнюдь не все специалисты разделяют мнение о том, что искусственный интеллект заменит человека в творческих профессиях».",
+     "o": [
+      "Uzmanların hiçbiri yapay zekânın yaratıcı mesleklerde insanın yerini alacağını düşünmüyor.",
+      "Yapay zekânın yaratıcı mesleklerde insanın yerini alacağı görüşünü uzmanların hiç de hepsi paylaşmıyor.",
+      "Uzmanlar, yaratıcı mesleklerin yapay zekânın gelişimini yavaşlatacağı görüşünü paylaşmıyor.",
+      "Bazı uzmanlar yapay zekânın yaratıcı olmayan mesleklerde insanın yerini alacağını düşünüyor.",
+      "Uzmanların tamamı, yapay zekânın yaratıcı mesleklerde insanın yerini alacağı görüşünde birleşiyor."
+     ],
+     "a": 1,
+     "e": "отнюдь не все 'hiç de hepsi değil' kısmi olumsuzluktur: bazı uzmanlar bu görüşü paylaşıyor, bazıları paylaşmıyor. 'Hiçbiri' tam olumsuzluk verir ve en sık yapılan çeviri hatasıdır. 'Tamamı' anlamı tersine çevirir. Dördüncü şık 'yaratıcı olmayan' diyerek alanı değiştirir; beşinci şık görüşün içeriğini değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "Выберите наиболее точный перевод турецкого предложения на русский язык:\n\n«Bu kitap, yazıldığı dönemin toplumsal sorunlarını açıkça yansıtıyor.»",
+     "o": [
+      "Эта книга ясно отражает социальные проблемы эпохи, в которую она была написана.",
+      "Эта книга ясно отражает проблемы эпохи, в которую она будет написана.",
+      "Автор этой книги ясно описал социальные проблемы нашего времени.",
+      "Социальные проблемы эпохи не нашли отражения в этой книге.",
+      "Эта книга была написана, чтобы решить социальные проблемы своей эпохи."
+     ],
+     "a": 0,
+     "e": "'yazıldığı dönem' Rusçada который ile kurulan edilgen yan cümleyle verilir: эпохи, в которую она была написана. İkinci şık amaç ekler ('çözmek için'), üçüncü şık olumsuzlaştırır. Dördüncü şık zamanı geleceğe kaydırır; beşinci şık özneyi (yazar) ve dönemi (bizim zamanımız) değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "Выберите наиболее точный перевод турецкого предложения на русский язык:\n\n«Toplantıya katılan uzmanların çoğu, önerilen planın uygulanabilir olmadığını düşünüyor.»",
+     "o": [
+      "Все специалисты, участвовавшие в совещании, считают предложенный план осуществимым.",
+      "Некоторые специалисты не участвовали в совещании, потому что план неосуществим.",
+      "Большинство специалистов, участвовавших в совещании, считают, что план нужно осуществить немедленно.",
+      "Большинство специалистов предложили на совещании новый, более осуществимый план.",
+      "Большинство специалистов, участвовавших в совещании, считают, что предложенный план неосуществим."
+     ],
+     "a": 4,
+     "e": "'katılan uzmanlar' geçmiş etken sıfat-fiille (участвовавших), 'önerilen plan' edilgen sıfat-fiille (предложенный), 'uygulanabilir değil' неосуществим ile verilir. İkinci şık niceleyiciyi (çoğu → hepsi) ve yargıyı değiştirir. Üçüncü şık yeni bir plan önerir. Dördüncü şık sebep ilişkisi uydurur; beşinci şık yargıyı tersine çevirir.",
+     "l": 2
+    },
+    {
+     "q": "Выберите наиболее точный перевод турецкого предложения на русский язык:\n\n«Şehrin nüfusu son on yılda iki katına çıkmasına rağmen ulaşım altyapısı neredeyse hiç değişmedi.»",
+     "o": [
+      "Транспортная инфраструктура города изменилась вдвое быстрее, чем его население.",
+      "Хотя население города сократилось вдвое, транспортная инфраструктура почти не изменилась.",
+      "Хотя за последние десять лет население города увеличилось вдвое, транспортная инфраструктура почти не изменилась.",
+      "За последние десять лет население города почти не изменилось, а транспорт стал вдвое лучше.",
+      "Поскольку население города выросло вдвое, транспортная инфраструктура была полностью изменена."
+     ],
+     "a": 2,
+     "e": "'-masına rağmen' хотя ile, 'iki katına çıkmak' увеличиться вдвое ile, 'neredeyse hiç değişmedi' почти не изменилась ile karşılanır. İkinci şık tavizi sebebe çevirip sonucu tersine döndürür. Dördüncü şık 'artış'ı 'azalış' (сократилось) yapar; tek kelimelik bu fark sınavın tipik tuzağıdır. Üçüncü ve beşinci şık bilgileri karıştırır.",
+     "l": 2
+    },
+    {
+     "q": "Выберите наиболее точный перевод турецкого предложения на русский язык:\n\n«Araştırmacılar, uykusuzluğun hafızayı olumsuz etkilediğini uzun zamandır biliyor.»",
+     "o": [
+      "Исследователи давно знают, что память отрицательно влияет на сон.",
+      "Исследователям давно известно, что недостаток сна не влияет на память.",
+      "Исследователи давно спорят о том, влияет ли бессонница на память.",
+      "Исследователям давно известно, что недостаток сна отрицательно влияет на память.",
+      "Исследователи недавно узнали, что сон положительно влияет на память."
+     ],
+     "a": 3,
+     "e": "Исследователям давно известно 'araştırmacılar uzun zamandır biliyor' kişisiz bir yapıyla doğal çeviridir; влиять на + В.п. 'etkilemek'. İkinci şık zamanı (недавно) ve yönü (положительно) değiştirir. Üçüncü şık özne ile nesneyi yer değiştirir. Dördüncü şık bilgiyi tartışmaya, beşinci şık olumsuz yargıya dönüştürür.",
+     "l": 1
+    },
+    {
+     "q": "Выберите наиболее точный перевод турецкого предложения на русский язык:\n\n«Hükûmet zamanında önlem alsaydı kriz bu kadar derinleşmezdi.»",
+     "o": [
+      "Правительство не приняло мер, так как кризис не был глубоким.",
+      "Правительство своевременно приняло меры, поэтому кризис не углубился.",
+      "Если правительство примет меры, кризис не углубится.",
+      "Хотя правительство своевременно приняло меры, кризис сильно углубился.",
+      "Если бы правительство своевременно приняло меры, кризис не углубился бы так сильно."
+     ],
+     "a": 4,
+     "e": "'alsaydı … derinleşmezdi' gerçek dışı şarttır ve Rusçada iki tarafta бы ile verilir; 'önlem almak' принять меры kalıbıdır. İkinci şık olguyu gerçekleşmiş gibi sunar; üçüncü şık gerçek (gelecek zamanlı) şarttır. Dördüncü şık tavize, beşinci şık ters bir sebep ilişkisine dönüşür.",
+     "l": 3
+    },
+    {
+     "q": "Прочитайте текст. Какое предложение нарушает смысловое единство текста?\n\n(I) Сон играет ключевую роль в работе мозга. (II) Кофе — один из самых популярных напитков в мире. (III) Во время сна мозг обрабатывает информацию, полученную за день, и закрепляет воспоминания. (IV) Именно поэтому студенты, которые высыпаются перед экзаменом, часто лучше запоминают материал. (V) Хронический недостаток сна, напротив, ухудшает внимание и способность к обучению.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Parçanın konusu uykunun beyin ve öğrenme üzerindeki rolüdür: I konuyu açar, III mekanizmayı verir, IV 'Именно поэтому' ile III'e bağlanır, V 'напротив' ile uykusuzluğun zararını karşıtlık olarak ekler. II yalnızca 'uyku–kahve' çağrışımıyla parçaya girer; içeceklerin popülerliği konuyla ilgisizdir.",
+     "l": 1
+    },
+    {
+     "q": "Прочитайте текст. Какое предложение нарушает смысловое единство текста?\n\n(I) Пчёлы опыляют значительную часть сельскохозяйственных культур. (II) Без них урожайность многих фруктов и овощей резко снизилась бы. (III) Мёд с древних времён использовался в народной медицине. (IV) В последние десятилетия численность пчёл во многих странах сокращается. (V) Учёные связывают это прежде всего с применением пестицидов и изменением климата.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Konu arıların tarımdaki tozlaşma rolü ve sayılarının azalmasıdır. I–II rolü, IV–V azalmayı ve sebeplerini anlatır; V'teki 'это' IV'teki azalmaya gönderme yapar. III 'arı' çağrışımıyla bala ve halk hekimliğine geçer; anahtar kavram tuzağıdır. III çıkarıldığında II'den IV'e geçiş kesintisiz akar.",
+     "l": 2
+    },
+    {
+     "q": "Прочитайте текст. Какое предложение нарушает смысловое единство текста?\n\n(I) Сегодня более половины населения Земли живёт в городах. (II) Первые города появились в Месопотамии несколько тысячелетий назад. (III) Быстрая урбанизация создаёт серьёзную нагрузку на жильё и транспорт. (IV) Многие города не успевают строить дороги, школы и больницы для новых жителей. (V) Поэтому грамотное планирование городской среды становится одной из главных задач местных властей.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Parça günümüz kentleşmesinin yarattığı baskıyı ve planlama ihtiyacını anlatır. V'teki 'Поэтому', IV'teki altyapı yetersizliğine bağlanır. II tarihî bir bilgi verir; şehir kavramını taşısa da zaman eksenini değiştirir ve sebep–sonuç zincirini kırar. II çıkarıldığında I'deki 'kentlerde yaşayan nüfus' bilgisinden III'teki 'hızlı kentleşme'ye geçiş doğrudan kurulur.",
+     "l": 2
+    },
+    {
+     "q": "Прочитайте текст. Какое предложение нарушает смысловое единство текста?\n\n(I) По оценкам лингвистов, многие языки мира находятся под угрозой исчезновения. (II) Чаще всего это языки небольших народов, на которых дети перестают говорить дома. (III) Когда умирает последний носитель, вместе с языком исчезают уникальные знания о природе и культуре. (IV) Поэтому во многих странах создаются программы по документированию и возрождению таких языков. (V) Изучение иностранных языков улучшает память и развивает мышление.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Konu nesli tükenmekte olan dillerdir. II 'это' ile I'e, IV 'таких языков' ile II–III'e bağlanır. V de 'dil' kelimesini içerir, ama yabancı dil öğrenmenin bireysel faydasından söz eder; konunun yönü (dillerin yok olması) değişir. Bu, aynı anahtar kelimeyi taşıyan 'konu kayması' tuzağıdır; bozan cümlenin sonda olabileceğini de unutmayın.",
+     "l": 3
+    },
+    {
+     "q": "Прочитайте текст. Какое предложение нарушает смысловое единство текста?\n\n(I) Ежегодно в Мировой океан попадают миллионы тонн пластика. (II) Под действием солнца и волн он постепенно распадается на крошечные частицы — микропластик. (III) Эти частицы поглощают рыбы и моллюски, и таким образом они попадают в пищевую цепь человека. (IV) Пластик был изобретён как дешёвая и удобная замена природным материалам. (V) Влияние микропластика на здоровье человека пока изучено недостаточно, однако многие учёные уже выражают обеспокоенность.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parçanın zinciri okyanustaki plastik → mikroplastik → besin zinciri → insan sağlığıdır. IV plastiğin icat amacından söz eder; plastik kelimesini taşıdığı için ilgili görünür ama zinciri bozar ve tarihî bir ayrıntıdır. Zorluk, IV'ün dil bilgisi bakımından kusursuz olması ve ilk cümleyle aynı konuyu (plastik) adlandırmasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Выберите предложение, которое наиболее логично заполняет пропуск в тексте.\n\nМногие считают, что многозадачность повышает продуктивность. ---- . Мозг на самом деле не выполняет несколько задач одновременно, а быстро переключается между ними, теряя при этом время и концентрацию.",
+     "o": [
+      "Однако исследования показывают обратное",
+      "Поэтому все успешные люди выполняют несколько задач сразу",
+      "Продуктивность зависит от количества выпитого кофе",
+      "Мозг человека весит около полутора килограммов",
+      "Кроме того, многозадачность действительно экономит время"
+     ],
+     "a": 0,
+     "e": "Boşluktan önce yaygın bir görüş, sonra bu görüşü çürüten bir açıklama ('на самом деле') vardır; köprü cümlesi zıtlık bildirmelidir: Однако исследования показывают обратное. 'Поэтому …' ve 'Кроме того …' yaygın görüşü destekler, ardından gelen açıklamayla çelişir. Kahve ve beyin ağırlığı cümleleri konu dışıdır.",
+     "l": 1
+    },
+    {
+     "q": "Выберите предложение, которое наиболее логично заполняет пропуск в тексте.\n\nСолнечная энергетика быстро развивается. Стоимость солнечных панелей за последнее десятилетие значительно снизилась. ---- . Тем не менее у этого источника энергии есть важный недостаток: панели вырабатывают электричество только при наличии солнечного света.",
+     "o": [
+      "Поэтому панели работают и ночью",
+      "Однако цены на панели постоянно растут",
+      "Благодаря этому всё больше домохозяйств устанавливают их на крышах своих домов",
+      "Ветряные электростанции появились раньше солнечных",
+      "Из-за этого солнечная энергетика стала никому не нужна"
+     ],
+     "a": 2,
+     "e": "Boşluk fiyat düşüşünün olumlu sonucunu vermeli, çünkü ardından 'Тем не менее … недостаток' gelir. 'Благодаря этому …' ucuzlamanın doğal sonucudur. 'Из-за этого … не нужна' yönü tersine çevirir. 'работают и ночью' sonraki cümleyle çelişir; 'цены растут' önceki cümleyle çelişir; rüzgâr santralleri konu dışıdır.",
+     "l": 2
+    },
+    {
+     "q": "Выберите предложение, которое наиболее логично заполняет пропуск в тексте.\n\n---- . Одни исследователи считают, что ранняя специализация помогает ребёнку быстрее добиться высоких результатов. Другие, напротив, предупреждают, что она повышает риск травм и эмоционального выгорания.",
+     "o": [
+      "Ранняя специализация, как известно, не имеет недостатков",
+      "Все специалисты согласны, что детям нельзя заниматься спортом",
+      "Футбол — самый популярный вид спорта в мире",
+      "Эмоциональное выгорание чаще встречается у взрослых",
+      "Вопрос о том, в каком возрасте детям стоит начинать профессионально заниматься спортом, остаётся спорным"
+     ],
+     "a": 4,
+     "e": "Baştaki boşluk konu cümlesi ister. Sonraki cümleler 'Одни … Другие, напротив …' yapısıyla iki karşıt görüş sunar; bu nedenle giriş, tartışmalı bir soruyu tanıtmalıdır. 'Все специалисты согласны' ve 'не имеет недостатков' tartışmayla çelişir. Tükenmişlik ve futbol cümleleri konuyu daraltır ya da değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "Выберите предложение, которое наиболее логично заполняет пропуск в тексте.\n\nВ XIX веке большинство людей проводили почти всю жизнь в одном месте. Путешествия были долгими, дорогими и опасными. ---- . Сегодня же за несколько часов можно оказаться на другом конце света.",
+     "o": [
+      "Опасные путешествия описаны во многих романах",
+      "Поэтому люди путешествовали гораздо чаще, чем сейчас",
+      "Ситуация коренным образом изменилась с развитием железных дорог, а затем и авиации",
+      "Однако и сегодня путешествия остаются такими же опасными",
+      "Именно в XIX веке был изобретён интернет"
+     ],
+     "a": 2,
+     "e": "Boşluk, XIX. yüzyıldaki durumla bugünkü durum arasında bir geçiş (değişimin nedeni) kurmalıdır: demiryolu ve havacılığın gelişmesi. 'Поэтому … чаще' mantıkça terstir. İnternetin XIX. yüzyılda icadı yanlış bir bilgidir. Romanlar cümlesi konu dışıdır. 'и сегодня … опасными' sonraki cümleyle çelişir.",
+     "l": 1
+    },
+    {
+     "q": "Выберите предложение, которое наиболее логично заполняет пропуск в тексте.\n\nДолгое время считалось, что мозг взрослого человека не способен образовывать новые нейроны. ---- . Более того, оказалось, что физическая активность и обучение могут стимулировать этот процесс.",
+     "o": [
+      "Однако со временем учёные получили данные о том, что в некоторых отделах мозга новые нейроны появляются и у взрослых",
+      "Физическая активность, напротив, разрушает нейроны",
+      "Поэтому взрослым людям бесполезно учиться",
+      "Нейроны передают сигналы с помощью электрических импульсов",
+      "Это мнение подтверждается всеми современными исследованиями"
+     ],
+     "a": 0,
+     "e": "'Долгое время считалось …' eski bir görüşü tanıtır; boşluk bunu çürüten bulguyu vermelidir. Sonraki 'Более того' bu yeni bulguya ekleme yapar ve 'этот процесс' (yeni nöron oluşumu) boşlukta adı geçen süreci gösterir. Eski görüşü destekleyen şıklar 'Более того' ile çelişir; elektrik sinyalleri cümlesi 'этот процесс' göndermesini karşılamaz.",
+     "l": 3
+    },
+    {
+     "q": "Выберите предложение, наиболее близкое по смыслу к данному:\n\n«Вряд ли проект будет завершён в срок».",
+     "o": [
+      "Проект завершат раньше намеченного срока.",
+      "Скорее всего, проект не удастся завершить вовремя.",
+      "Неизвестно, начнётся ли проект вообще.",
+      "Проект уже завершён досрочно.",
+      "Проект обязательно будет завершён вовремя."
+     ],
+     "a": 1,
+     "e": "вряд ли 'pek sanmam, büyük olasılıkla değil' olumsuz bir tahmin bildirir; eşdeğeri скорее всего … не. İkinci şık kesin olumlu yargıdır. Üçüncü ve beşinci şık projenin erken bittiğini söyleyerek yönü tersine çevirir. Dördüncü şık konuyu projenin başlayıp başlamayacağına kaydırır.",
+     "l": 2
+    },
+    {
+     "q": "Выберите предложение, наиболее близкое по смыслу к данному:\n\n«Не прошло и года, как компания вернула все долги».",
+     "o": [
+      "Через год компания взяла новые долги.",
+      "Компания вернула все долги меньше чем за год.",
+      "Прошёл год, но долги так и не были возвращены.",
+      "Компания возвращала долги больше года.",
+      "Компания так и не смогла вернуть долги."
+     ],
+     "a": 1,
+     "e": "Не прошло и года, как … 'bir yıl bile geçmeden …' deyimsel yapısı olayın bir yıldan kısa sürede gerçekleştiğini anlatır. İkinci şık süreyi uzatır; dördüncü ve beşinci şık olumsuzluk yapısındaki 'не' kelimesine aldanıp borcun ödenmediğini söyler. Üçüncü şık yeni bir olay ekler. C1 düzeyinde deyim bilgisi gerektirir.",
+     "l": 3
+    },
+    {
+     "q": "Выберите предложение, наиболее близкое по смыслу к данному:\n\n«Ему ничего не оставалось, кроме как согласиться».",
+     "o": [
+      "У него не было другого выбора, и он согласился.",
+      "Он согласился, хотя мог выбрать что-то лучшее.",
+      "Ему не хотелось соглашаться, и он ушёл.",
+      "Он согласился только частично.",
+      "Он отказался, потому что у него было много вариантов."
+     ],
+     "a": 0,
+     "e": "ничего не оставалось, кроме как … 'kabul etmekten başka çaresi yoktu' kalıbı başka seçenek olmadığını ve sonunda kabul edildiğini anlatır. İkinci ve dördüncü şık reddi anlatır. Üçüncü şık kısmi kabul ekler. Beşinci şık 'daha iyisini seçebilirdi' diyerek 'başka seçenek yoktu' bilgisiyle çelişir.",
+     "l": 1
+    },
+    {
+     "q": "Прочитайте текст и ответьте на вопрос.\n\nВ последние годы во многих крупных городах появляются так называемые вертикальные сады — стены зданий, покрытые живыми растениями. Сторонники этой идеи утверждают, что такие сады очищают воздух, снижают температуру летом и уменьшают уровень шума. Кроме того, по их мнению, зелень благотворно влияет на психологическое состояние горожан. Однако у вертикального озеленения есть и критики. Они указывают на высокую стоимость установки и обслуживания: растениям нужен постоянный полив и уход, а в холодном климате многие из них зимой погибают. Критики не отрицают пользы зелени, но считают, что те же средства эффективнее потратить на создание обычных парков. Вероятно, истина лежит посередине: вертикальные сады вряд ли заменят парки, но в плотной застройке, где для парка просто нет места, они могут стать разумным решением.\n\nСогласно тексту, сторонники вертикальных садов НЕ упоминают, что такие сады ----.",
+     "o": [
+      "благотворно влияют на психологическое состояние горожан",
+      "очищают воздух",
+      "уменьшают уровень шума",
+      "снижают температуру летом",
+      "обходятся дешевле обычных парков"
+     ],
+     "a": 4,
+     "e": "Metnin ikinci ve üçüncü cümlesi destekçilerin dört argümanını sıralar: havayı temizleme, yazın sıcaklığı düşürme, gürültüyü azaltma ve psikolojiye olumlu etki. Ucuzluk bir argüman olarak geçmez; tersine, eleştirmenler yüksek maliyetten söz eder. 'Hangisi söylenmemiştir' sorularında şıkları metindeki listeyle tek tek eşleştirin.",
+     "l": 1
+    },
+    {
+     "q": "Прочитайте текст и ответьте на вопрос.\n\nВ последние годы во многих крупных городах появляются так называемые вертикальные сады — стены зданий, покрытые живыми растениями. Сторонники этой идеи утверждают, что такие сады очищают воздух, снижают температуру летом и уменьшают уровень шума. Кроме того, по их мнению, зелень благотворно влияет на психологическое состояние горожан. Однако у вертикального озеленения есть и критики. Они указывают на высокую стоимость установки и обслуживания: растениям нужен постоянный полив и уход, а в холодном климате многие из них зимой погибают. Критики не отрицают пользы зелени, но считают, что те же средства эффективнее потратить на создание обычных парков. Вероятно, истина лежит посередине: вертикальные сады вряд ли заменят парки, но в плотной застройке, где для парка просто нет места, они могут стать разумным решением.\n\nЧто, по мнению критиков, является главной проблемой вертикальных садов?",
+     "o": [
+      "Они считают, что зелень вредна для здоровья горожан",
+      "Они утверждают, что растения на стенах не нуждаются в уходе",
+      "Они признают пользу зелени, но сомневаются, что такие сады оправдывают свою стоимость",
+      "Они требуют закрыть все городские парки",
+      "Они предлагают выращивать растения на стенах только зимой"
+     ],
+     "a": 2,
+     "e": "Metne göre eleştirmenler 'yeşilin faydasını inkâr etmiyor' (не отрицают пользы зелени), ama kurulum ve bakım maliyetini yüksek buluyor ve aynı paranın park yapımına harcanmasını öneriyor. Yeşilin zararlı olduğu, parkların kapatılması ya da bakım gerekmediği söylenmez. Kışın bitkilerin öldüğü bilgisi beşinci şıkla çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Прочитайте текст и ответьте на вопрос.\n\nВ последние годы во многих крупных городах появляются так называемые вертикальные сады — стены зданий, покрытые живыми растениями. Сторонники этой идеи утверждают, что такие сады очищают воздух, снижают температуру летом и уменьшают уровень шума. Кроме того, по их мнению, зелень благотворно влияет на психологическое состояние горожан. Однако у вертикального озеленения есть и критики. Они указывают на высокую стоимость установки и обслуживания: растениям нужен постоянный полив и уход, а в холодном климате многие из них зимой погибают. Критики не отрицают пользы зелени, но считают, что те же средства эффективнее потратить на создание обычных парков. Вероятно, истина лежит посередине: вертикальные сады вряд ли заменят парки, но в плотной застройке, где для парка просто нет места, они могут стать разумным решением.\n\nСлово «благотворно» в тексте ближе всего по значению к слову ----.",
+     "o": [
+      "положительно",
+      "временно",
+      "случайно",
+      "незаметно",
+      "вредно"
+     ],
+     "a": 0,
+     "e": "благотворно (благо 'iyilik' + творить 'yapmak') 'olumlu, yararlı biçimde' anlamındadır; bağlamda yeşilin şehir insanının psikolojisine iyi geldiği anlatılır. вредно zıt anlamlıdır. незаметно 'fark edilmeden', временно 'geçici olarak', случайно 'tesadüfen' anlamındadır. Bilinmeyen kelimede kök çözümlemesi ve bağlam birlikte kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Прочитайте текст и ответьте на вопрос.\n\nВ последние годы во многих крупных городах появляются так называемые вертикальные сады — стены зданий, покрытые живыми растениями. Сторонники этой идеи утверждают, что такие сады очищают воздух, снижают температуру летом и уменьшают уровень шума. Кроме того, по их мнению, зелень благотворно влияет на психологическое состояние горожан. Однако у вертикального озеленения есть и критики. Они указывают на высокую стоимость установки и обслуживания: растениям нужен постоянный полив и уход, а в холодном климате многие из них зимой погибают. Критики не отрицают пользы зелени, но считают, что те же средства эффективнее потратить на создание обычных парков. Вероятно, истина лежит посередине: вертикальные сады вряд ли заменят парки, но в плотной застройке, где для парка просто нет места, они могут стать разумным решением.\n\nКакой вывод делает автор текста?",
+     "o": [
+      "Вертикальные сады бесполезны в любом климате",
+      "Вертикальные сады должны полностью заменить городские парки",
+      "Вертикальные сады вредны для психического здоровья горожан",
+      "Вертикальные сады полезны прежде всего там, где нет места для обычного парка",
+      "Вертикальные сады обходятся дешевле парков"
+     ],
+     "a": 3,
+     "e": "Son cümle yazarın sonucudur: dikey bahçeler parkların yerini almaz, ama park için yer olmayan sıkışık yapılaşmada makul bir çözüm olabilir. İkinci şık 'вряд ли заменят парки' ifadesiyle çelişir. 'Her iklimde yararsız' aşırı genellemedir. Ucuzluk ve psikolojiye zarar metinle çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Прочитайте текст и ответьте на вопрос.\n\nВ последние годы во многих крупных городах появляются так называемые вертикальные сады — стены зданий, покрытые живыми растениями. Сторонники этой идеи утверждают, что такие сады очищают воздух, снижают температуру летом и уменьшают уровень шума. Кроме того, по их мнению, зелень благотворно влияет на психологическое состояние горожан. Однако у вертикального озеленения есть и критики. Они указывают на высокую стоимость установки и обслуживания: растениям нужен постоянный полив и уход, а в холодном климате многие из них зимой погибают. Критики не отрицают пользы зелени, но считают, что те же средства эффективнее потратить на создание обычных парков. Вероятно, истина лежит посередине: вертикальные сады вряд ли заменят парки, но в плотной застройке, где для парка просто нет места, они могут стать разумным решением.\n\nОтношение автора к спору о вертикальных садах можно охарактеризовать как ----.",
+     "o": [
+      "безразличное",
+      "восторженное",
+      "резко отрицательное",
+      "взвешенное",
+      "ироничное"
+     ],
+     "a": 3,
+     "e": "Yazar her iki tarafın görüşünü aktarır ve 'Вероятно, истина лежит посередине' ('Muhtemelen gerçek ortadadır') diyerek dengeli bir sonuç çıkarır; bu tutum взвешенное (dengeli, tartılmış) olarak nitelenir. Coşkulu ya da sert olumsuz bir dil yoktur. Kayıtsız değildir, çünkü bir sonuç önerir; ironiye işaret eden bir ifade de bulunmaz.",
+     "l": 3
+    },
+    {
+     "q": "Прочитайте текст и ответьте на вопрос.\n\nЭффект плацебо — улучшение самочувствия пациента после приёма вещества, не обладающего лечебным действием, — известен медицине давно. Долгое время его считали лишь помехой, которую необходимо исключать при испытании новых лекарств. Именно поэтому в клинических исследованиях одна группа пациентов получает настоящий препарат, а другая — «пустышку», причём ни врачи, ни пациенты не знают, кто что принимает. Однако в последние десятилетия отношение к плацебо изменилось. Исследования показали, что ожидание улучшения способно запускать в организме реальные физиологические процессы, например выработку веществ, уменьшающих боль. Удивительно, но в ряде экспериментов эффект наблюдался даже тогда, когда пациентам честно сообщали, что они получают плацебо. Это, впрочем, не означает, что плацебо может заменить лечение: его действие ограничено прежде всего субъективными симптомами, такими как боль или усталость.\n\nПочему в клинических исследованиях ни врачи, ни пациенты не знают, кто получает настоящий препарат?",
+     "o": [
+      "Чтобы сэкономить средства на исследование",
+      "Потому что настоящий препарат ещё не изобретён",
+      "Чтобы пациенты не отказались от лечения",
+      "Потому что плацебо опаснее настоящего препарата",
+      "Чтобы ожидания участников не исказили результаты испытания"
+     ],
+     "a": 4,
+     "e": "Metne göre plasebo uzun süre ilaç denemelerinde dışlanması gereken bir 'engel' (помеха) olarak görülmüş ve 'Именно поэтому' kör deneme yöntemi uygulanmıştır. Yani amaç, beklentinin sonuçları çarpıtmasını önlemektir. Bu bir çıkarım sorusudur: cevap metinde birebir yazmaz. Diğer şıklar metinde dayanağı olmayan nedenlerdir.",
+     "l": 2
+    },
+    {
+     "q": "Прочитайте текст и ответьте на вопрос.\n\nЭффект плацебо — улучшение самочувствия пациента после приёма вещества, не обладающего лечебным действием, — известен медицине давно. Долгое время его считали лишь помехой, которую необходимо исключать при испытании новых лекарств. Именно поэтому в клинических исследованиях одна группа пациентов получает настоящий препарат, а другая — «пустышку», причём ни врачи, ни пациенты не знают, кто что принимает. Однако в последние десятилетия отношение к плацебо изменилось. Исследования показали, что ожидание улучшения способно запускать в организме реальные физиологические процессы, например выработку веществ, уменьшающих боль. Удивительно, но в ряде экспериментов эффект наблюдался даже тогда, когда пациентам честно сообщали, что они получают плацебо. Это, впрочем, не означает, что плацебо может заменить лечение: его действие ограничено прежде всего субъективными симптомами, такими как боль или усталость.\n\nСогласно тексту, раньше эффект плацебо рассматривали как ----.",
+     "o": [
+      "результат ошибок врачей",
+      "доказательство силы новых лекарств",
+      "помеху при испытании новых лекарств",
+      "опасное побочное действие препаратов",
+      "главный метод лечения боли"
+     ],
+     "a": 2,
+     "e": "İkinci cümle bunu açıkça söyler: 'Долгое время его считали лишь помехой, которую необходимо исключать при испытании новых лекарств.' Doğru şık metindeki ifadeyi kısaltarak verir. Diğer şıklar plasebonun tedavi, kanıt, yan etki ya da hekim hatası olarak görüldüğünü ileri sürer; metinde bunlara dayanak yoktur.",
+     "l": 1
+    },
+    {
+     "q": "Прочитайте текст и ответьте на вопрос.\n\nЭффект плацебо — улучшение самочувствия пациента после приёма вещества, не обладающего лечебным действием, — известен медицине давно. Долгое время его считали лишь помехой, которую необходимо исключать при испытании новых лекарств. Именно поэтому в клинических исследованиях одна группа пациентов получает настоящий препарат, а другая — «пустышку», причём ни врачи, ни пациенты не знают, кто что принимает. Однако в последние десятилетия отношение к плацебо изменилось. Исследования показали, что ожидание улучшения способно запускать в организме реальные физиологические процессы, например выработку веществ, уменьшающих боль. Удивительно, но в ряде экспериментов эффект наблюдался даже тогда, когда пациентам честно сообщали, что они получают плацебо. Это, впрочем, не означает, что плацебо может заменить лечение: его действие ограничено прежде всего субъективными симптомами, такими как боль или усталость.\n\nЧто автор считает удивительным?",
+     "o": [
+      "Плацебо полностью заменяет настоящие лекарства",
+      "Пациенты часто отказываются принимать плацебо",
+      "Эффект может проявляться даже тогда, когда пациент знает, что получает плацебо",
+      "Плацебо действует только на здоровых людей",
+      "Врачи всегда знают, кто из пациентов получает плацебо"
+     ],
+     "a": 2,
+     "e": "'Удивительно, но …' ile başlayan cümle, plaseboya dair dürüstçe bilgi verilen hastalarda bile etkinin gözlendiğini söyler. İkinci şık son cümleyle çelişir. Üçüncü şık kör deneme bilgisiyle çelişir. Dördüncü ve beşinci şıkların metinde dayanağı yoktur. Duygu bildiren kelimeler (удивительно) cevabın yerini gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Прочитайте текст и ответьте на вопрос.\n\nЭффект плацебо — улучшение самочувствия пациента после приёма вещества, не обладающего лечебным действием, — известен медицине давно. Долгое время его считали лишь помехой, которую необходимо исключать при испытании новых лекарств. Именно поэтому в клинических исследованиях одна группа пациентов получает настоящий препарат, а другая — «пустышку», причём ни врачи, ни пациенты не знают, кто что принимает. Однако в последние десятилетия отношение к плацебо изменилось. Исследования показали, что ожидание улучшения способно запускать в организме реальные физиологические процессы, например выработку веществ, уменьшающих боль. Удивительно, но в ряде экспериментов эффект наблюдался даже тогда, когда пациентам честно сообщали, что они получают плацебо. Это, впрочем, не означает, что плацебо может заменить лечение: его действие ограничено прежде всего субъективными симптомами, такими как боль или усталость.\n\nКакое утверждение НЕ соответствует содержанию текста?",
+     "o": [
+      "Ожидание улучшения может вызывать реальные изменения в организме",
+      "В клинических исследованиях одна из групп получает «пустышку»",
+      "Отношение учёных к эффекту плацебо со временем изменилось",
+      "Плацебо одинаково эффективно при любых заболеваниях",
+      "Действие плацебо ограничено прежде всего субъективными симптомами"
+     ],
+     "a": 3,
+     "e": "Son cümleye göre plasebonun etkisi 'прежде всего субъективными симптомами' ile, yani ağrı ve yorgunluk gibi öznel belirtilerle sınırlıdır; dolayısıyla 'her hastalıkta eşit etkili' ifadesi metinle çelişir. Diğer dört ifade metindeki bilgileri eş anlamlı biçimde yeniden söyler. 'НЕ соответствует' sorularında mutlak ifadelere (любых, всегда) şüpheyle bakın.",
+     "l": 3
+    },
+    {
+     "q": "Прочитайте текст и ответьте на вопрос.\n\nЭффект плацебо — улучшение самочувствия пациента после приёма вещества, не обладающего лечебным действием, — известен медицине давно. Долгое время его считали лишь помехой, которую необходимо исключать при испытании новых лекарств. Именно поэтому в клинических исследованиях одна группа пациентов получает настоящий препарат, а другая — «пустышку», причём ни врачи, ни пациенты не знают, кто что принимает. Однако в последние десятилетия отношение к плацебо изменилось. Исследования показали, что ожидание улучшения способно запускать в организме реальные физиологические процессы, например выработку веществ, уменьшающих боль. Удивительно, но в ряде экспериментов эффект наблюдался даже тогда, когда пациентам честно сообщали, что они получают плацебо. Это, впрочем, не означает, что плацебо может заменить лечение: его действие ограничено прежде всего субъективными симптомами, такими как боль или усталость.\n\nКакую функцию выполняет слово «впрочем» в последнем предложении текста?",
+     "o": [
+      "Вводит пример, подтверждающий предыдущую мысль",
+      "Выражает полное согласие с предыдущим утверждением",
+      "Указывает на причину описанного явления",
+      "Обозначает хронологическую последовательность событий",
+      "Вводит оговорку, ограничивающую сделанный ранее вывод"
+     ],
+     "a": 4,
+     "e": "впрочем 'bununla birlikte, gerçi' anlamında bir çekince bağlayıcısıdır: önceki cümlelerdeki şaşırtıcı bulgulardan sonra yazar, plasebonun tedavinin yerini alamayacağını söyleyerek sonucu sınırlar. Örnek (например), sebep (так как), onay (действительно) ve sıralama (затем) işlevleri farklı bağlayıcılarla verilir. Söylem işlevi soruları C1 düzeyindedir.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

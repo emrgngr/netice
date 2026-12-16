@@ -48,7 +48,7 @@ def s(x):
 
 EN_SUBJ = {'sat_math', 'sat_rw', 'gre_verbal', 'gmat', 'quant', 'ielts', 'toefl', 'gsm8k', 'us_civics', 'act', 'us_ged'}
 # Ülke sınavı dersleri: ondalık nokta kullanan diller (İngilizce, Çince, Japonca, Korece).
-EN_PREFIX = ('u_in_', 'u_lsat', 'u_mcat', 'u_ap', 'u_zh', 'u_ja', 'u_ko')
+EN_PREFIX = ('u_pte', 'u_det', 'u_cambridge', 'u_toeic', 'u_in_', 'u_lsat', 'u_mcat', 'u_ap', 'u_zh', 'u_ja', 'u_ko')
 
 
 def _num(x, en=False):

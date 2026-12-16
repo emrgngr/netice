@@ -20,6 +20,7 @@ import 'service_cards.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
+import 'brand_mark.dart';
 
 /// Pro özelliği gerekiyorsa tanıtım ekranını açar. Kullanıcı Pro ise ya da
 /// satın alırsa true döner.
@@ -196,7 +197,7 @@ class _ProScreenState extends State<ProScreen> {
             const Center(child: AppLogo(size: 64)),
             const SizedBox(height: 16),
             Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-              Text(tr('Netice'),
+              BrandText(tr('Netice'),
                   style: TextStyle(color: Colors.white, fontSize: 30, fontWeight: FontWeight.w800, letterSpacing: -0.6)),
               SizedBox(width: 10),
               _GoldPro(),

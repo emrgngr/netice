@@ -6,6 +6,7 @@ import 'school_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
+import 'brand_mark.dart';
 
 /// İlk açılış rehberi: Netice'yi dört adımda tanıtır.
 class OnboardingScreen extends StatefulWidget {
@@ -162,7 +163,7 @@ class _StepView extends StatelessWidget {
             Row(children: [
               AppLogo(size: 40),
               SizedBox(width: 10),
-              Text(tr('Netice'), style: TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800)),
+              BrandText(tr('Netice'), style: TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800)),
             ]),
             const SizedBox(height: 8),
           ],

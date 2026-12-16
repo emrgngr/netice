@@ -1,0 +1,1047 @@
+{
+ "id": "u_yds_sr",
+ "name": "YDS Sırpça II",
+ "color": "0xFF6E2C3A",
+ "topics": [
+  {
+   "id": "uysr_gramatika",
+   "title": "YDS Sırpça: ileri dil bilgisi ve akademik kelime",
+   "minutes": 8,
+   "summary": [
+    [
+     "Bu konunun yeri",
+     "Temel hâl, zamir ve fiil bilgisi ayrı konularda verildi. Bu konu YDS'nin kelime ve dil bilgisi bölümünde B2–C1 düzeyinde sınanan ileri yapıları toplar: edatlı hâl yönetimi, sayı-isim uyumu, fiil görünüşü, futur II, koşul kipleri, edilgen çatı, ilgi zamirleri ve akademik eşdizimler."
+    ],
+    [
+     "Hâl yönetimi",
+     "Birçok fiil sabit bir hâl ya da edat-hâl öbeği ister: бавити се + araç, захвалити + yönelme, зависити од + ilgi, утицати на + belirtme, заснивати се на + bulunma. Türkçedeki ek bu seçimi her zaman göstermez; öbekleri kalıp olarak öğrenin."
+    ],
+    [
+     "Sayı ve miktar",
+     "1 → tekil yalın; 2, 3, 4 → eril/orta -а, dişil -е (два студента, три књиге); 5 ve üzeri ile много, мало, неколико → çoğul ilgi (пет студената, много људи). Olumsuz нема/немам da ilgi hâli ister: нема времена."
+    ],
+    [
+     "Fiil görünüşü",
+     "Süreklilik (несвршени) süreç ve tekrar, bitmişlik (свршени) sonuç bildirir. Bitmişlik fiilin şimdiki zaman biçimi tek başına şimdiyi anlatmaz; ако, када, да, чим yan cümlelerinde gelecek anlamı taşır: Ако дођеш, видећеш."
+    ],
+    [
+     "Futur II ve koşul kipleri",
+     "Gelecek zaman bildiren yan cümlelerde süreklilik fiiliyle будем + ortaç: Када будем имао времена. Olası koşul: ако + şimdiki/futur II; gerçek dışı şimdi: да + şimdiki → бих; gerçek dışı geçmiş: да сам + ortaç → бих/био бих."
+    ],
+    [
+     "Edilgen çatı",
+     "İki yol vardır: бити + edilgen sıfat-fiil (закон је усвојен) ve kişisiz се-пасив (овде се говори српски). Edilgen sıfat-fiil özneyle cinsiyet ve sayıca uyuşur; miktar öbekli öznede yüklem tekil kalır."
+    ],
+    [
+     "İlgi zamirleri",
+     "који cinsiyet/sayıyı gönderme yapılan isimden, hâli yan cümledeki görevinden alır (у којем, коју, коме). чији sahip olunan isme uyar (писац чији роман). Bütün bir cümleye gönderme yapan ilgi zamiri што'dur."
+    ],
+    [
+     "Zarf-fiiller ve bağlaçlar",
+     "-ући/-ећи eş zamanlılık, -вши öncelik bildirir; özne ana cümleyle aynı olmalıdır. İkili bağlaçlar: не само ... већ/него и, било ... било, ни ... ни, како ... тако и, што ... то."
+    ],
+    [
+     "Akademik kelime",
+     "показати, указати на, утврдити, спровести истраживање, претпоставка, узорак, подаци, допринос, последица, утицај, одржив, значајан gibi sözcükler okuma ve cloze bölümünde de puan getirir; her birini eşdizimiyle öğrenin."
+    ]
+   ],
+   "mustKnow": [
+    "бавити се, управљати, располагати, служити се → edatsız araç hâli (бавити се науком).",
+    "зависити од, састојати се од, разликовати се од → ilgi hâli; утицати на, односити се на → belirtme hâli.",
+    "2–4 sonrası: два студента, три књиге; 5+ ve много/мало sonrası: пет студената, много људи.",
+    "Олумсуз нема/немам + ilgi hâli: нема воде, немам времена.",
+    "Ако/када + bitmişlik şimdiki zaman = gelecek: Ако пожуримо, стићи ћемо; ако'dan sonra gelecek zaman kullanılmaz.",
+    "Futur II yalnız yan cümlede: Када будем имао времена, писаћу.",
+    "Gerçek dışı geçmiş: Да сам знао, дошао бих; nazik rica: Да ли бисте...? (бисте bitişik).",
+    "Edilgen: бити + -н/-т sıfat-fiil (усвојен, објављени) ya da се-пасив (овде се пије кафа).",
+    "чији sahip olunan isme uyar; bütün cümleye gönderme yapan ilgi zamiri што'dur.",
+    "свој öznenin kendisine aittir: Марија воли своју мајку (≠ њену = başkasının)."
+   ],
+   "haps": [
+    {
+     "f": "Sayıdan sonra isim: 2–4 ve 5+",
+     "b": "два/три/четири студента, три књиге; пет/десет студената, пет књига; много/мало + çoğul ilgi.",
+     "hot": true
+    },
+    {
+     "f": "Ако + gelecek zaman olur mu?",
+     "b": "Standart dilde hayır: Ако дођеш (bitmişlik şimdiki) / Ако будеш долазио (futur II), ana cümlede gelecek.",
+     "hot": true
+    },
+    {
+     "f": "чији neye uyar?",
+     "b": "Sahip olunan isme: писац чији роман, ауторка чија књига, научници чији радови."
+    },
+    {
+     "f": "што mü који mi?",
+     "b": "Belirli bir isme gönderme → који/која/које; önceki cümlenin tamamına → што (што је изазвало...)."
+    },
+    {
+     "f": "-ући ile -вши farkı",
+     "b": "Читајући = okurken (eş zamanlı); прочитавши = okuduktan sonra (önce tamamlanmış). Özne ana cümleyle aynı olmalı."
+    },
+    {
+     "f": "Beş akademik eşdizim",
+     "b": "спровести истраживање, указати на проблем, утврдити везу, донети закључак, дати допринос нечему."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Мој брат се већ десет година бави ----.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "наука",
+      "науку",
+      "науци",
+      "науке",
+      "науком"
+     ],
+     "a": 4,
+     "e": "бавити се 'bir işle uğraşmak' fiili edatsız araç hâli (инструментал) ister: бавити се науком, спортом, политиком. наука yalın, науке ilgi, науци yönelme-bulunma, науку belirtme hâlidir. Türkçedeki '-ile uğraşmak' kalıbı Türk öğrenciyi doğru yöne götürür; ancak Sırpçada ayrıca с(а) edatı kullanılmaz: *бавити се са науком hatalıdır.",
+     "l": 1
+    },
+    {
+     "q": "На јучерашњем предавању било је пет ----.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "студента",
+      "студентом",
+      "студентима",
+      "студената",
+      "студенти"
+     ],
+     "a": 3,
+     "e": "Beş ve üzeri sayılardan sonra isim çoğul ilgi hâline (генитив множине) girer: пет студената, десет књига. студента 2–4 sayılarından sonra kullanılan biçimdir (два студента); студенти yalın çoğul, студентима yönelme-araç-bulunma çoğul, студентом araç tekildir. Sayı + isim uyumu YDS'nin en sık sınanan biçim bilgilerindendir.",
+     "l": 1
+    },
+    {
+     "q": "У нашој истраживачкој групи раде три ----.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "студенткиња",
+      "студенткињом",
+      "студенткињи",
+      "студенткињу",
+      "студенткиње"
+     ],
+     "a": 4,
+     "e": "2, 3, 4 sayılarından sonra dişil isimler -е ekli biçimi alır: три студенткиње, две књиге. студенткиња yalın tekil ve aynı zamanda çoğul ilgi biçimidir (пет студенткиња); студенткињу belirtme, студенткињом araç, студенткињи yönelme-bulunma hâlidir. Sayı türüne göre isim biçimini tablo hâlinde ezberlemek bu soruları saniyeler içinde çözer.",
+     "l": 1
+    },
+    {
+     "q": "Сутра увече идемо ----, јер смо добили бесплатне карте.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "о позоришту",
+      "у позориште",
+      "у позоришту",
+      "позоришта",
+      "позориштем"
+     ],
+     "a": 1,
+     "e": "Hareket ve yön bildiren fiillerle (ићи, путовати, ући) у/на edatı belirtme hâli (акузатив) ister: идемо у позориште. у позоришту bulunma bildirir ('tiyatroda') ve hareket fiiline uymaz; позоришта ilgi, позориштем araç hâlidir; о позоришту 'tiyatro hakkında' demektir. Kural: Где? → локатив, Куда? → акузатив.",
+     "l": 1
+    },
+    {
+     "q": "Захвалио сам се ---- на корисним саветима.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "о професору",
+      "професор",
+      "професору",
+      "професора",
+      "професором"
+     ],
+     "a": 2,
+     "e": "захвалити (се) 'teşekkür etmek' fiili kişiyi yönelme hâlinde (датив) ister, teşekkürün sebebi ise на + bulunma hâliyle verilir: захвалити некоме на нечему. професора ilgi/belirtme, професором araç, професор yalın hâldir; о професору 'profesör hakkında' anlamına gelir. Türkçedeki '-e teşekkür etmek' yapısı burada doğru yöne işaret eder.",
+     "l": 1
+    },
+    {
+     "q": "Јуче сам ---- целу књигу и одмах је вратио у библиотеку.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "читајући",
+      "прочитаћу",
+      "читам",
+      "прочитао",
+      "прочитати"
+     ],
+     "a": 3,
+     "e": "Geçmişte tamamlanmış ve sonucu olan bir eylem (целу књигу 'kitabın tamamını', ardından iade) bitmişlik görünüşlü fiille anlatılır: прочитао сам. читам şimdiki zaman, прочитаћу gelecek zamandır ve јуче ile çelişir; прочитати mastardır, читајући zarf-fiildir ve сам yardımcısıyla birleşemez. Görünüş (вид) Sırpçada zamanla birlikte düşünülmelidir.",
+     "l": 1
+    },
+    {
+     "q": "Нови закон о високом образовању ---- је прошле године.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "усвојио",
+      "усвајајући",
+      "усвојен",
+      "усвојити",
+      "усваја"
+     ],
+     "a": 2,
+     "e": "Edilgen yapı бити + edilgen sıfat-fiil (трпни придев) ile kurulur: закон је усвојен 'kanun kabul edildi'. усвојио etken geçmiş zaman sıfat-fiilidir ve öznenin eylemi yaptığını söyler (kanun bir şeyi kabul etmez); усваја şimdiki zaman, усвојити mastar, усвајајући zarf-fiildir. Akademik ve resmî metinlerde bu edilgen biçim çok sık geçer.",
+     "l": 1
+    },
+    {
+     "q": "Књига коју тренутно ---- веома је занимљива.\n\nCümlede ilgi zamiri doğru kullanılmıştır. Hangisi ilgi zamirinin hâlini açıklar?",
+     "o": [
+      "Књига eril olduğu için eril biçimdedir.",
+      "Çoğul olduğu için ilgi hâlindedir.",
+      "Özne olduğu için yalın hâldedir.",
+      "Читам fiilinin nesnesi olduğu için belirtme hâlindedir.",
+      "Edat aldığı için bulunma hâlindedir."
+     ],
+     "a": 3,
+     "e": "Sırpçada ilgi zamiri који cinsiyet ve sayısını gönderme yaptığı isimden (књига, dişil, tekil), hâlini ise yan cümledeki görevinden alır. Yan cümlede 'okuduğum (şey)' nesnedir, bu yüzden dişil belirtme biçimi коју kullanılır. Özne olsaydı која olurdu; edat yoktur; књига dişildir ve tekildir. İlgi zamiri sorularında bu iki aşamalı kontrol hatayı önler.",
+     "l": 1
+    },
+    {
+     "q": "Нажалост, ове недеље немам ---- за дуже састанке.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "времену",
+      "у времену",
+      "време",
+      "времена",
+      "временом"
+     ],
+     "a": 3,
+     "e": "Olumsuz varlık bildiren немати / нема yapılarında yokluğu söylenen şey ilgi hâline (генитив) girer: немам времена, нема воде. време yalın/belirtme, времену yönelme-bulunma, временом araç hâlidir; у времену 'zamanın içinde' demektir ve anlam vermez. Bu 'olumsuzluk genitifi' Türk öğrencilerin en sık atladığı yapılardandır.",
+     "l": 1
+    },
+    {
+     "q": "Истраживање је ---- да редовна физичка активност смањује ниво стреса.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "позвало",
+      "поклонило",
+      "поделило",
+      "пожелело",
+      "показало"
+     ],
+     "a": 4,
+     "e": "Akademik metinlerde araştırmanın bulgusu показати да 'göstermek' fiiliyle sunulur: истраживање је показало да... позвати 'çağırmak', поклонити 'hediye etmek', пожелети 'dilemek', поделити 'bölmek, paylaşmak' anlamındadır ve да ile bulgu bildiren bir yan cümle almaz. Benzer akademik fiiller: указати на, утврдити, потврдити, доказати.",
+     "l": 1
+    },
+    {
+     "q": "Марија је позвала ---- родитеље на недељни ручак. (Maria kendi anne babasını çağırdı.)\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "његове",
+      "њихове",
+      "њене",
+      "своје",
+      "моје"
+     ],
+     "a": 3,
+     "e": "Öznenin kendisine ait olanı bildiren dönüşlü iyelik zamiri свој (своја, своје) her kişide kullanılır. њене de dil bilgisi bakımından mümkündür, ama 'başka bir kadının' anne babası anlamına gelir; parantezdeki 'kendi' bu yorumu dışlar. њихове 'onların', његове 'onun (erkek)', моје 'benim' demektir. Türkçedeki 'kendi' karşılığı çoğunlukla свој'dur.",
+     "l": 1
+    },
+    {
+     "q": "На скупу о климатским променама било је много ----.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "људи",
+      "људима",
+      "човеку",
+      "људе",
+      "човеком"
+     ],
+     "a": 0,
+     "e": "много, мало, доста, неколико gibi miktar sözcüklerinden sonra sayılabilen isim çoğul ilgi hâline girer: много људи. човек kelimesinin çoğulu düzensizdir (људи) ve çoğul ilgi biçimi de људи'dir. људима yönelme-araç, људе belirtme, човеку ve човеком tekil biçimlerdir. Miktar sözcüğü + ilgi hâli kuralı sayı kuralıyla birlikte öğrenilmelidir.",
+     "l": 1
+    },
+    {
+     "q": "Ако ---- , стићи ћемо на последњи воз.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "пожуримо",
+      "пожурили бисмо",
+      "пожуривши",
+      "пожурићемо",
+      "пожурити"
+     ],
+     "a": 0,
+     "e": "Gerçek (olası) koşul cümlesinde ако'dan sonra gelecek anlamı bitmişlik görünüşlü fiilin şimdiki zaman biçimiyle verilir: Ако пожуримо, стићи ћемо. Standart dilde ако'dan sonra gelecek zaman (пожурићемо) kullanılmaz; пожурили бисмо gerçek dışı koşul kipidir ve стићи ћемо ile uyuşmaz; zarf-fiil ve mastar çekimli yüklem yerine geçmez.",
+     "l": 2
+    },
+    {
+     "q": "Када ---- више слободног времена, посветићу се писању романа.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "имајући",
+      "имао сам",
+      "будем имао",
+      "бих имао",
+      "имаћу"
+     ],
+     "a": 2,
+     "e": "Gelecekte gerçekleşecek bir zaman ya da koşulu bildiren када/ако yan cümlelerinde süreklilik görünüşlü fiillerle ikinci gelecek zaman (футур II: будем + -о/-ла) kullanılır: Када будем имао времена... имаћу ana cümlede doğrudur ama yan cümlede standart değildir; бих имао koşul kipi, имао сам geçmiş zamandır; имајући zarf-fiildir. Futur II yalnız yan cümlede yaşayan, YDS'nin sevdiği bir biçimdir.",
+     "l": 3
+    },
+    {
+     "q": "Да сам на време сазнао за конкурс, ---- другачије.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "поступио бих",
+      "поступам",
+      "поступићу",
+      "будем поступио",
+      "поступио сам"
+     ],
+     "a": 0,
+     "e": "Да + geçmiş zaman (да сам сазнао) geçmişe ait gerçek dışı koşul kurar ('zamanında öğrenseydim'); ana cümlede koşul kipi (потенцијал) gerekir: поступио бих (daha resmî: био бих поступио). Gelecek zaman, şimdiki zaman ve gerçek geçmiş zaman (поступио сам) gerçekleşmemiş bir durumu anlatamaz; будем поступио ise yalnız yan cümlede kullanılan futur II'dir.",
+     "l": 3
+    },
+    {
+     "q": "У овој земљи ---- много кафе, нарочито ујутру.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "се пије",
+      "је пила",
+      "пијемо се",
+      "се пију",
+      "пијући"
+     ],
+     "a": 0,
+     "e": "Kişisiz edilgen (се-пасив) dönüşlü се ile kurulur. много кафе 'çok kahve' miktar sözcüğü + ilgi hâli öbeğidir ve yüklemi tekil (orta) yapar: пије се много кафе. се пију çoğul uyum gösterir ve yanlıştır; пијемо се anlamsız dönüşlülük yaratır; је пила geçmiş zaman etken biçimdir ve öznesi yoktur; пијући zarf-fiildir.",
+     "l": 2
+    },
+    {
+     "q": "Град ---- сам рођен налази се на обали Дунава.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "у којем",
+      "који",
+      "у који",
+      "којим",
+      "којег"
+     ],
+     "a": 0,
+     "e": "Yan cümlede yer bildirildiği için (o şehirde doğdum) ilgi zamiri у + bulunma hâli (локатив) alır: у којем (ya da у ком). који yalın, којег ilgi/belirtme hâlidir ve edatsız yer bildiremez; у који yön bildirir (hareket fiiliyle kullanılır); којим araç hâlidir. 'Neresi? Nerede?' sorusu edat ve hâli belirler.",
+     "l": 2
+    },
+    {
+     "q": "Писац ---- је роман ове године награђен гостоваће вечерас у градској библиотеци.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "који",
+      "чије",
+      "чија",
+      "кога",
+      "чији"
+     ],
+     "a": 4,
+     "e": "'Romanı ödül alan yazar' yapısında iyelik bildiren ilgi zamiri чији kullanılır. чији cinsiyet, sayı ve hâlini sahibinden (писац) değil, sahip olunan isimden (роман, eril, yalın) alır: чији роман. чија dişil, чије orta/çoğul biçimdir; који ve кога iyelik bildirmez ve cümleyi bozar. Türk öğrenciler sıklıkla sahibine uyum yaptırır; bu tipik bir tuzaktır.",
+     "l": 3
+    },
+    {
+     "q": "---- јутарње новине, приметио је занимљив чланак о вештачкој интелигенцији.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "Читаће",
+      "Читања",
+      "Читан",
+      "Читао",
+      "Читајући"
+     ],
+     "a": 4,
+     "e": "Ana cümleyle eş zamanlı eylem şimdiki zaman zarf-fiili (глаголски прилог садашњи, -ући/-ећи) ile verilir: Читајући новине, приметио је... 'Gazeteyi okurken fark etti.' Читан edilgen sıfat-fiil, Читаће gelecek zaman, Читао geçmiş zaman ortacıdır ve virgülle ayrılan bu yapıda çekimli yüklem olamaz; Читања isimdir. Zarf-fiilin öznesi ana cümlenin öznesiyle aynı olmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "---- последњи испит, студенти су отпутовали на море.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "Положивши",
+      "Положен",
+      "Положити",
+      "Полагање",
+      "Полажући"
+     ],
+     "a": 0,
+     "e": "Ana eylemden önce tamamlanan eylem geçmiş zaman zarf-fiili (глаголски прилог прошли, -вши) ile anlatılır: Положивши испит... 'Sınavı geçtikten sonra'. Полажући eş zamanlılık bildirir ve 'sınava girerken denize gittiler' gibi mantıksız bir anlam verir; Положити mastar, Положен edilgen sıfat-fiil, Полагање isimdir. Bu yapı resmî ve akademik üsluba aittir.",
+     "l": 3
+    },
+    {
+     "q": "Закључци ове студије заснивају се ---- подацима прикупљеним током пет година.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "од",
+      "у",
+      "о",
+      "за",
+      "на"
+     ],
+     "a": 4,
+     "e": "заснивати се 'dayanmak' fiili на + bulunma hâli ister: заснивати се на подацима. Akademik dilde aynı mantık темељити се на, почивати на fiillerinde de vardır. о + bulunma 'hakkında', у + bulunma 'içinde' demektir; од ilgi hâli, за belirtme hâli ister ve подацима biçimiyle uyuşmaz. Edatlı fiilleri öbek hâlinde öğrenmek gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Успех целог пројекта у великој мери зависи ---- редовног финансирања.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "за",
+      "од",
+      "са",
+      "на",
+      "о"
+     ],
+     "a": 1,
+     "e": "зависити 'bağlı olmak' fiili од + ilgi hâli ister: зависи од финансирања. Türkçedeki '-e bağlı' yapısı öğrenciyi на ya da за edatına yöneltebilir; bu tipik bir aktarma hatasıdır. финансирања biçimi de ilgi hâlindedir ve yalnız од ile uyuşur. Benzer yapılar: састојати се од, разликовати се од, одустати од.",
+     "l": 2
+    },
+    {
+     "q": "Климатске промене све снажније утичу ---- пољопривредну производњу.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "у",
+      "на",
+      "од",
+      "према",
+      "о"
+     ],
+     "a": 1,
+     "e": "утицати 'etkilemek' fiili на + belirtme hâli ister: утицати на производњу; isim biçimi утицај на. Türkçede 'etkilemek' geçişli olduğu için öğrenciler edatı atlar ya da yanlış edat seçer. о + bulunma 'hakkında', од ilgi hâli, у + belirtme 'içine', према 'doğru, -e karşı' anlamındadır; hiçbiri bu fiille kullanılmaz.",
+     "l": 2
+    },
+    {
+     "q": "---- више читате, то ће вам речник бити богатији.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "Пошто",
+      "Уколико",
+      "Што",
+      "Иако",
+      "Чим"
+     ],
+     "a": 2,
+     "e": "Oranlı karşılaştırma ('ne kadar çok ..., o kadar ...') што ... то kalıbıyla kurulur: Што више читате, то ће речник бити богатији. Иако karşıtlık, Пошто sebep ya da 'sonra', Чим 'yapar yapmaz' bildirir; Уколико 'eğer' demektir ve утолико ile eşleşmeden то ile bu oran anlamını vermez. Cümlenin ikinci yarısındaki то ilk kelimeyi belirler.",
+     "l": 3
+    },
+    {
+     "q": "Нова мера ће помоћи не само малим предузећима ---- и грађанима са нижим примањима.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "а не",
+      "или",
+      "ни",
+      "па ни",
+      "већ"
+     ],
+     "a": 4,
+     "e": "не само ... већ и (не само ... него и) 'yalnızca ... değil, ... de' anlamındadır ve ekleme yapar. или seçenek bildirir; ни ve па ни olumsuz ekleme yapar ve olumlu yüklemle çelişir; а не 'değil' diyerek ikinci öğeyi dışlar, oysa cümle ikisini de kapsar. Kalıbın ikinci parçasındaki и kelimesi doğru bağlacı ele veren ipucudur.",
+     "l": 3
+    },
+    {
+     "q": "Сви кандидати, ---- из земље ---- из иностранства, морају поднети пријаву до краја месеца.\n\nBoşluklara sırasıyla hangisi getirilmelidir?",
+     "o": [
+      "ни / ни",
+      "било / било",
+      "или / ни",
+      "како / ни",
+      "не само / него"
+     ],
+     "a": 1,
+     "e": "'İster yurt içinden ister yurt dışından' anlamı било ... било kalıbıyla verilir; iki seçeneğin de kurala tabi olduğunu söyler. ни ... ни 'ne ... ne' olumsuzdur ve сви кандидати ile çelişir; или ... ни ve како ... ни karışık, dil bilgisi dışı eşleşmelerdir; не само ... него ise и ile tamamlanmadan eksik kalır. İkili bağlaçlar YDS'de parçalarıyla birlikte sınanır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisinde dil bilgisi hatası vardır?",
+     "o": [
+      "Разговарали смо о новим пројекат.",
+      "Бавим се фотографијом већ годинама.",
+      "На састанку је било пет стручњака.",
+      "Видео сам два студента у холу.",
+      "Он се интересује за модерну историју."
+     ],
+     "a": 0,
+     "e": "о edatı bulunma hâli (локатив) ister ve sıfatla isim hâlde uyumlu olmalıdır: о новим пројектима. новим doğru biçimdir, fakat пројекат yalın hâlde bırakılmıştır. Diğer cümleler doğrudur: два студента (2–4 sonrası), пет стручњака (5+ çoğul ilgi), интересовати се за + belirtme, бавити се + araç hâli. Hata bulma sorularında edat-hâl uyumunu ilk kontrol edin.",
+     "l": 3
+    },
+    {
+     "q": "Молим вас, не ---- врата, још нису сви ушли у салу.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "затворивши",
+      "затворите",
+      "затварао",
+      "затварајте",
+      "затворити"
+     ],
+     "a": 3,
+     "e": "Olumsuz emir kipinde Sırpçada genellikle süreklilik görünüşlü fiil kullanılır: Не затварајте врата! Bitmişlik görünüşlü затворите olumlu emirde doğrudur (Затворите врата!), olumsuzda ise ya uyarı tonunda sınırlı kullanılır ya da standart dışı sayılır. затворити mastar, затворивши zarf-fiil, затварао ortaçtır ve emir yerine geçmez. Görünüş ile kip etkileşimi ileri düzey sorudur.",
+     "l": 3
+    },
+    {
+     "q": "\"Министарство је јуче објавило нове податке о незапослености.\"\n\nBu cümlenin edilgen (pasif) karşılığı hangisidir?",
+     "o": [
+      "Нове податке о незапослености је објављено јуче.",
+      "Министарство је објављено новим подацима.",
+      "Нови подаци су јуче објавили министарство.",
+      "Нови подаци објављујући министарство јуче.",
+      "Нови подаци о незапослености објављени су јуче."
+     ],
+     "a": 4,
+     "e": "Edilgen dönüşümde etken cümlenin nesnesi (нове податке) özne olur ve yalın hâle geçer (нови подаци); yüklem бити + edilgen sıfat-fiil olur ve özneyle uyum yapar: објављени су. İkinci şık eylemi tersine çevirir; üçüncü şıkta özne belirtme hâlinde kalmış ve uyum bozulmuştur; zarf-fiilli şıkta yüklem yoktur; son şık anlamsızdır.",
+     "l": 2
+    },
+    {
+     "q": "Влада је повећала порезе на гориво, ---- је изазвало незадовољство грађана.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "кога",
+      "чије",
+      "што",
+      "који",
+      "која"
+     ],
+     "a": 2,
+     "e": "İlgi zamiri tek bir isme değil, önceki cümlenin bütününe (vergilerin artırılması olgusuna) gönderme yaptığında што kullanılır ve yüklem orta cinste tekil olur: што је изазвало. који, која eril ya da dişil bir isme uyum ister (влада dişildir ama hoşnutsuzluğu doğuran hükümetin kendisi değil, kararıdır); чије iyelik, кога kişi bildirir. Bu yapı akademik yorum cümlelerinde sık geçer.",
+     "l": 3
+    },
+    {
+     "q": "\"Аутори су утврдили да постоји веза између квалитета сна и памћења.\"\n\nAltı çizili kelimeye (утврдили) anlamca en yakın olan hangisidir?",
+     "o": [
+      "утрошили",
+      "уклонили",
+      "удаљили",
+      "установили",
+      "упозорили"
+     ],
+     "a": 3,
+     "e": "утврдити akademik dilde 'tespit etmek, saptamak' anlamındadır; en yakın eş anlamlısı установити'dir. уклонити 'kaldırmak', утрошити 'harcamak', удаљити 'uzaklaştırmak', упозорити 'uyarmak' demektir. Çeldiriciler aynı у- ön ekiyle başlayan, görsel olarak benzer fiillerdir; eş anlam sorularında kökü ve bağlamı birlikte değerlendirin.",
+     "l": 2
+    },
+    {
+     "q": "Ова ---- захтева додатну проверу на већем и разноврснијем узорку.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "наплата",
+      "посластица",
+      "претпоставка",
+      "пријава",
+      "путарина"
+     ],
+     "a": 2,
+     "e": "'Daha büyük ve çeşitli bir örneklemde ek doğrulama gerektiren' şey bilimsel bir varsayımdır: претпоставка (hipotez, varsayım). наплата 'tahsilat', путарина 'otoyol ücreti', посластица 'tatlı', пријава 'başvuru, bildirim' demektir. Boşluğu çevreleyen akademik sözcükler (провера, узорак) doğru alanı gösterir: araştırma yöntemi sözcükleri birlikte öğrenilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Истраживачи су ---- анкету међу петсто испитаника из различитих градова.\n\nBoşluğa hangisi getirilmelidir?",
+     "o": [
+      "сашили",
+      "спровели",
+      "пресекли",
+      "посадили",
+      "просули"
+     ],
+     "a": 1,
+     "e": "Araştırma bağlamında 'anket uygulamak, yürütmek' спровести анкету / истраживање eşdizimiyle verilir. пресећи 'kesmek', посадити 'dikmek, oturtmak', просути 'dökmek', сашити 'dikmek (dikiş)' demektir ve анкета ile eşdizim oluşturmaz. YDS kelime sorularında doğru cevap çoğunlukla isimle kalıplaşmış fiildir; eşdizim listeleri bu yüzden yüksek verimlidir.",
+     "l": 2
+    },
+    {
+     "q": "---- ми помогли око превода овог текста?\n\nNazik bir rica için boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Да ли ћете бити",
+      "Да ли бисте",
+      "Да ли би сте",
+      "Да ли сте бисте",
+      "Да ли будете"
+     ],
+     "a": 1,
+     "e": "Nazik rica koşul kipiyle (потенцијал) kurulur: Да ли бисте ми помогли? 'Bana yardım eder miydiniz?' Yardımcı fiil бих, би, бисмо, бисте biçimindedir ve бисте bitişik yazılır; би сте yazım hatasıdır. Да ли ћете бити помогли dil bilgisi dışıdır; сте бисте iki yardımcıyı üst üste koyar; будете tek başına bu anlamı vermez.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uysr_citanje",
+   "title": "YDS Sırpça: cloze, cümle tamamlama, paragraf ve okuma",
+   "minutes": 10,
+   "summary": [
+    [
+     "Okuma ağırlıklı sınav",
+     "YDS'nin büyük kısmı metne dayanır: cloze testi, cümle tamamlama, çeviri, okuma parçaları, diyalog, anlamca en yakın cümle, paragraf tamamlama ve anlam akışını bozan cümle. Sırpça metinler Kiril ya da Latin alfabesiyle gelebilir; iki alfabede de hızlı okumak gerekir."
+    ],
+    [
+     "Cloze testi",
+     "Kısa bir metinde beş boşluk sözcük anlamı, bağlayıcı, edat-hâl yönetimi, fiil biçimi ve ilgi zamirini sınar. Önce metni boşlukları atlayarak okuyun; sonra boşluğun sağındaki edata (од, на, о), sayıya ve özneye bakarak biçim elemesi yapın."
+    ],
+    [
+     "Bağlayıcılar",
+     "Karşıtlık: али, међутим, ипак, иако, мада, упркос; sebep: јер, зато што, пошто, будући да; sonuç: зато, стога, због тога, дакле; ekleme: осим тога, такође, штавише; koşul: ако, уколико, у случају да; açıklama: односно, то јест."
+    ],
+    [
+     "Cümle tamamlama",
+     "Yan cümle bağlacı ana cümlenin mantığını ve zamanını belirler: ако + şimdiki → gelecek; да + geçmiş → бих; иако → ипак ile karşıtlık; што ... то → orantı; док не → 'e kadar'. Önce zaman-kip uyumunu, sonra anlam ilişkisini kontrol edin."
+    ],
+    [
+     "Paragraf ve anlamı bozan cümle",
+     "Gönderme sözcükleri (тај, овај, ти ефекти, због тога) ve anahtar sözcük tekrarları cümleleri birbirine bağlar. Anlamı bozan cümle çoğu zaman aynı genel alandadır ama ana fikre hizmet etmez; yüzeysel kelime benzerliğine aldanmayın."
+    ],
+    [
+     "Anlamca en yakın cümle",
+     "Kim, ne, hangi yön ve ne kesinlikte? Не сви / неки / ниједан kapsamı, није искључено / могуће / сигурно kesinlik derecesi ve упркос / због ilişki türü en sık sınanan farklardır."
+    ],
+    [
+     "Okuma parçası",
+     "Ana fikir, ayrıntı, doğru/yanlış bilgi, çıkarım, sözcük anlamı, amaç ve başlık soruları gelir. Doğru şık metnin eş anlamlı yeniden ifadesidir; aşırı genelleme (сви, увек, никада, искључиво) ve metinde olmayan bilgi en yaygın çeldiricilerdir."
+    ],
+    [
+     "Diyalog",
+     "Boşluktan sonraki replik belirleyicidir: teşekkür varsa izin ya da yardım, 'sorun değil' varsa özür ya da erteleme gerekir. Nazik kalıplar (извините, да ли бисте, нема проблема, наравно) tonu gösterir."
+    ],
+    [
+     "Zaman yönetimi",
+     "Kelime ve dil bilgisi sorularını hızlı geçip okuma parçalarına daha çok süre ayırın; yanlışlar doğruları götürmediği için hiçbir soruyu boş bırakmayın."
+    ]
+   ],
+   "mustKnow": [
+    "Cloze'da boşluğun sağındaki edat ve hâl (од + ilgi, на + belirtme/bulunma) şıkların yarısını eler.",
+    "Ипак / међутим = beklenti kırılması; зато / стога = sonuç; јер / зато што = sebep.",
+    "Иако'lu yan cümle ana cümlede ипак ile karşılanabilir; пошто / зато што ile kurulan şık ипак ile çelişir.",
+    "Ако + bitmişlik şimdiki zaman → ana cümlede gelecek; да + geçmiş → ana cümlede бих.",
+    "Што + karşılaştırma, то + karşılaştırma: Што више читаш, то боље пишеш.",
+    "Нису сви = неки не; није искључено = могуће; ниједан = hiç kimse.",
+    "Bütün cümleye gönderme yapan ilgi zamiri што'dur (што утиче на...).",
+    "Doğru şık metnin eş anlamlı yeniden ifadesidir; birebir kelime tekrarı tuzak olabilir.",
+    "нарочито = özellikle, искључиво = yalnızca: bu fark çıkarım sorularında sık sınanır."
+   ],
+   "haps": [
+    {
+     "f": "Cloze'da 5 adım",
+     "b": "1) Boşlukları atlayarak oku 2) sözcük türünü belirle 3) sağdaki edat/hâle bak 4) anlamca dene 5) cümleyi yeniden oku.",
+     "hot": true
+    },
+    {
+     "f": "Anlamı bozan cümlenin imzası",
+     "b": "Aynı alan, farklı odak; gönderme zincirini (ове баште, ти ефекти) koparan cümle.",
+     "hot": true
+    },
+    {
+     "f": "Ипак ile ne gelir?",
+     "b": "Karşıtlık: Иако + engel, ипак + sonuç. Пошто/зато што ile kurulan sebep şıkkı elenir."
+    },
+    {
+     "f": "Kesinlik ölçeği",
+     "b": "сигурно > вероватно > могуће / није искључено > мало вероватно > немогуће."
+    },
+    {
+     "f": "Okumada aşırı genelleme sözcükleri",
+     "b": "сви, увек, никада, искључиво, потпуно, ниједан — metin ölçülü konuşuyorsa bu şıkları eleyin."
+    },
+    {
+     "f": "Diyalogda ipucu nerede?",
+     "b": "Boşluktan SONRAKİ replikte: Хвала → izin/yardım; Нема проблема → özür/erteleme."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Све већи број градова у Европи (1) ---- бицикл као важан део јавног превоза. Градске власти граде нове бициклистичке стазе и (2) ---- системе за изнајмљивање бицикала. (3) ----, многи грађани и даље оклевају, јер се у саобраћају не осећају безбедно. Стручњаци сматрају да ће број бициклиста значајно порасти тек када стазе буду физички (4) ---- од аутомобила. Искуства неколико северноевропских градова показују да улагање у такву инфраструктуру (5) ---- резултате већ после неколико година.\n\nParçadaki (1) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "састоји се",
+      "зависи",
+      "односи се",
+      "одбија",
+      "прихвата"
+     ],
+     "a": 4,
+     "e": "Boşluktan sonra edatsız bir nesne (бицикл, belirtme hâli) gelir ve devamında yetkililerin yeni yollar yaptığı anlatılır; 'kabul ediyor, benimsiyor' anlamındaki прихвата hem yapıya hem anlama uyar. одбија 'reddediyor' bağlamla çelişir; зависи од, састоји се од, односи се на edatsız kullanılamaz. Cloze'da önce yapı, sonra anlam elemesi yapılır.",
+     "l": 1
+    },
+    {
+     "q": "Све већи број градова у Европи (1) ---- бицикл као важан део јавног превоза. Градске власти граде нове бициклистичке стазе и (2) ---- системе за изнајмљивање бицикала. (3) ----, многи грађани и даље оклевају, јер се у саобраћају не осећају безбедно. Стручњаци сматрају да ће број бициклиста значајно порасти тек када стазе буду физички (4) ---- од аутомобила. Искуства неколико северноевропских градова показују да улагање у такву инфраструктуру (5) ---- резултате већ после неколико година.\n\nParçadaki (2) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "укидају",
+      "уводе",
+      "уводећи",
+      "увођење",
+      "уведени"
+     ],
+     "a": 1,
+     "e": "и bağlacı iki çekimli yüklemi bağlar: власти граде ... и уводе системе. Yüklem çoğul özneye (власти) uymalıdır. укидају 'kaldırıyorlar' anlamca bağlamla çelişir; уводећи zarf-fiil, уведени edilgen sıfat-fiil, увођење isimdir ve и ile bağlanan ikinci yüklem olamaz. Eş görevli öğeler aynı biçimde olmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Све већи број градова у Европи (1) ---- бицикл као важан део јавног превоза. Градске власти граде нове бициклистичке стазе и (2) ---- системе за изнајмљивање бицикала. (3) ----, многи грађани и даље оклевају, јер се у саобраћају не осећају безбедно. Стручњаци сматрају да ће број бициклиста значајно порасти тек када стазе буду физички (4) ---- од аутомобила. Искуства неколико северноевропских градова показују да улагање у такву инфраструктуру (5) ---- резултате већ после неколико година.\n\nParçadaki (3) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Осим тога",
+      "Зато",
+      "Ипак",
+      "Стога",
+      "На пример"
+     ],
+     "a": 2,
+     "e": "Önceki cümle olumlu gelişmeleri (yeni yollar, kiralama sistemleri) anlatır; bu cümle ise vatandaşların hâlâ çekindiğini söyler. Bu bir beklenti kırılmasıdır: Ипак 'yine de'. Зато ve Стога sonuç, Осим тога ekleme, На пример örnek bildirir ve iki cümle arasındaki karşıtlığı veremez. Bağlayıcı sorularında iki cümlenin yönünü karşılaştırın.",
+     "l": 1
+    },
+    {
+     "q": "Све већи број градова у Европи (1) ---- бицикл као важан део јавног превоза. Градске власти граде нове бициклистичке стазе и (2) ---- системе за изнајмљивање бицикала. (3) ----, многи грађани и даље оклевају, јер се у саобраћају не осећају безбедно. Стручњаци сматрају да ће број бициклиста значајно порасти тек када стазе буду физички (4) ---- од аутомобила. Искуства неколико северноевропских градова показују да улагање у такву инфраструктуру (5) ---- резултате већ после неколико година.\n\nParçadaki (4) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "одвајајући",
+      "одвојене",
+      "одвојена",
+      "одвојени",
+      "одвојила"
+     ],
+     "a": 1,
+     "e": "Yüklem öbeği буду + sıfat-fiil, özne стазе (dişil çoğul) olduğundan sıfat-fiil dişil çoğul olmalıdır: стазе буду одвојене од аутомобила. одвојени eril çoğul, одвојена dişil tekil/orta çoğul biçimidir; одвојила etken ortaçtır ve 'ayırdı' anlamı verir; одвајајући zarf-fiildir. Cloze'da biçim boşluklarında özneyi bulup uyumu kontrol edin.",
+     "l": 2
+    },
+    {
+     "q": "Све већи број градова у Европи (1) ---- бицикл као важан део јавног превоза. Градске власти граде нове бициклистичке стазе и (2) ---- системе за изнајмљивање бицикала. (3) ----, многи грађани и даље оклевају, јер се у саобраћају не осећају безбедно. Стручњаци сматрају да ће број бициклиста значајно порасти тек када стазе буду физички (4) ---- од аутомобила. Искуства неколико северноевропских градова показују да улагање у такву инфраструктуру (5) ---- резултате већ после неколико година.\n\nParçadaki (5) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "одбија",
+      "доноси",
+      "губи",
+      "сакрива",
+      "брише"
+     ],
+     "a": 1,
+     "e": "'Sonuç vermek' Sırpçada донети / доносити резултате eşdizimiyle anlatılır: улагање доноси резултате. Cümle olumlu deneyimleri aktardığı için olumsuz anlamlı губи 'kaybeder', брише 'siler', сакрива 'saklar', одбија 'reddeder' bağlama uymaz. Eşdizim bilgisi (резултат → донети, допринос → дати) cloze'da en hızlı ipucudur.",
+     "l": 2
+    },
+    {
+     "q": "Рад од куће постао је уобичајен (1) ---- пандемије. Многе компаније су схватиле да запослени могу бити подједнако продуктивни, (2) ---- имају одговарајуће услове. С друге стране, психолози упозоравају на ризик од друштвене (3) ----. Људи који дуго раде сами могу да се осећају одвојено од колектива, (4) ---- негативно утиче на њихово задовољство послом. Због тога се све више фирми одлучује за хибридни модел (5) ---- комбинује рад у канцеларији и рад од куће.\n\nParçadaki (1) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "осим",
+      "уместо",
+      "током",
+      "против",
+      "без"
+     ],
+     "a": 2,
+     "e": "Evden çalışmanın 'pandemi sırasında' yaygınlaştığı söylenir: током + ilgi hâli 'süresince'. уместо 'yerine', осим 'dışında', против 'karşı', без 'olmadan' anlamındadır; hepsi ilgi hâli istediği için biçim bakımından mümkündür, ama anlamca cümleyi bozar. Edat sorularında biçim eşitse karar anlamdan verilir.",
+     "l": 1
+    },
+    {
+     "q": "Рад од куће постао је уобичајен (1) ---- пандемије. Многе компаније су схватиле да запослени могу бити подједнако продуктивни, (2) ---- имају одговарајуће услове. С друге стране, психолози упозоравају на ризик од друштвене (3) ----. Људи који дуго раде сами могу да се осећају одвојено од колектива, (4) ---- негативно утиче на њихово задовољство послом. Због тога се све више фирми одлучује за хибридни модел (5) ---- комбинује рад у канцеларији и рад од куће.\n\nParçadaki (2) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "иако",
+      "премда",
+      "ни",
+      "било",
+      "уколико"
+     ],
+     "a": 4,
+     "e": "Çalışanların verimli olabilmesi bir koşula bağlanır: 'uygun koşullara sahiplerse'. Koşul bağlacı уколико 'eğer, -dığı takdirde'dir. иако ve премда 'her ne kadar' anlamında karşıtlık kurar ve mantığı bozar; било ve ни ikili bağlaçların parçasıdır ve tek başına yan cümle başlatmaz. Cümle tamamlamada bağlacın mantık türü (koşul, karşıtlık, sebep) önce belirlenmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Рад од куће постао је уобичајен (1) ---- пандемије. Многе компаније су схватиле да запослени могу бити подједнако продуктивни, (2) ---- имају одговарајуће услове. С друге стране, психолози упозоравају на ризик од друштвене (3) ----. Људи који дуго раде сами могу да се осећају одвојено од колектива, (4) ---- негативно утиче на њихово задовољство послом. Због тога се све више фирми одлучује за хибридни модел (5) ---- комбинује рад у канцеларији и рад од куће.\n\nParçadaki (3) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "изолацију",
+      "изолацији",
+      "изолације",
+      "изолација",
+      "изолацијом"
+     ],
+     "a": 2,
+     "e": "ризик од + ilgi hâli: ризик од изолације 'yalnızlaşma riski'. Ayrıca sıfat друштвене de dişil tekil ilgi hâlindedir ve isimle uyuşmalıdır. изолација yalın, изолацији yönelme-bulunma, изолацију belirtme, изолацијом araç hâlidir. од edatı her zaman ilgi hâli ister; bu kural cloze'da birçok boşluğu tek başına çözer.",
+     "l": 1
+    },
+    {
+     "q": "Рад од куће постао је уобичајен (1) ---- пандемије. Многе компаније су схватиле да запослени могу бити подједнако продуктивни, (2) ---- имају одговарајуће услове. С друге стране, психолози упозоравају на ризик од друштвене (3) ----. Људи који дуго раде сами могу да се осећају одвојено од колектива, (4) ---- негативно утиче на њихово задовољство послом. Због тога се све више фирми одлучује за хибридни модел (5) ---- комбинује рад у канцеларији и рад од куће.\n\nParçadaki (4) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "што",
+      "чији",
+      "која",
+      "који",
+      "кога"
+     ],
+     "a": 0,
+     "e": "Olumsuz etki yapan şey belirli bir isim değil, önceki durumun tamamıdır (insanların kendilerini kopuk hissetmesi). Bütün bir cümleye gönderme yapan ilgi zamiri што'dur ve yüklem tekil kalır: што утиче. који ve која bir isme uyum ister; чији iyelik, кога kişi (belirtme) bildirir. Bu yapı akademik yorum cümlelerinde çok sık geçer.",
+     "l": 3
+    },
+    {
+     "q": "Рад од куће постао је уобичајен (1) ---- пандемије. Многе компаније су схватиле да запослени могу бити подједнако продуктивни, (2) ---- имају одговарајуће услове. С друге стране, психолози упозоравају на ризик од друштвене (3) ----. Људи који дуго раде сами могу да се осећају одвојено од колектива, (4) ---- негативно утиче на њихово задовољство послом. Због тога се све више фирми одлучује за хибридни модел (5) ---- комбинује рад у канцеларији и рад од куће.\n\nParçadaki (5) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "која",
+      "чији",
+      "којим",
+      "који",
+      "кога"
+     ],
+     "a": 3,
+     "e": "İlgi zamiri модел ismine gönderme yapar (eril, tekil) ve yan cümlede öznedir: модел који комбинује. која dişildir; чији iyelik bildirir ve ardından bir isim gerektirir; кога canlı nesne biçimidir; којим araç hâlidir ve özne olamaz. İlgi zamirinde önce gönderme yapılan isim, sonra yan cümledeki görev kontrol edilir.",
+     "l": 2
+    },
+    {
+     "q": "Иако је истраживање спроведено на малом узорку, ----.\n\nCümleyi anlamca ve dil bilgisi bakımından en uygun biçimde tamamlayan hangisidir?",
+     "o": [
+      "због тога је узорак био мали",
+      "аутори су одлучили да га уопште не спроведу",
+      "зато што је узорак био мали",
+      "његови резултати отварају важна питања за даља проучавања",
+      "узорак је био изузетно велики"
+     ],
+     "a": 3,
+     "e": "Иако 'her ne kadar' karşıtlık kurar: küçük örneklem bir zayıflıktır, ana cümle ise buna rağmen bir değer bildirmelidir. Sonuçların önemli sorular açtığını söyleyen şık bu mantığa uyar. 'Bu yüzden örneklem küçüktü' ve 'çünkü örneklem küçüktü' sebep-sonuç kurar; 'örneklem çok büyüktü' yan cümleyle çelişir; araştırmayı yapmamaya karar vermek, yapılmış araştırmayla çelişir.",
+     "l": 1
+    },
+    {
+     "q": "Ако влада не уложи више новца у обновљиве изворе енергије, ----.\n\nCümleyi anlamca ve dil bilgisi bakımından en uygun biçimde tamamlayan hangisidir?",
+     "o": [
+      "обновљиви извори су најјефтинији на свету",
+      "емисије су биле смањене прошле године",
+      "земља би била независна да је уложила",
+      "земља ће до краја године постати енергетски независна",
+      "земља ће и даље зависити од увоза гаса"
+     ],
+     "a": 4,
+     "e": "Ако + bitmişlik şimdiki zaman (не уложи) gerçek bir gelecek koşulu kurar; ana cümlede gelecek zaman beklenir ve anlam olumsuz bir sonuç olmalıdır: ithal gaza bağımlılık sürecek. Gerçek dışı koşul kipli şık zaman uyumunu bozar; geçmiş zamanlı şık koşula bağlanmaz; genel bilgi bildiren şık koşulla ilişkisizdir; bağımsızlığı müjdeleyen şık mantığı tersine çevirir.",
+     "l": 2
+    },
+    {
+     "q": "----, ипак је одлучио да конкурише за стипендију.\n\nCümleyi anlamca ve dil bilgisi bakımından en uygun biçimde tamamlayan hangisidir?",
+     "o": [
+      "Иако није веровао да има велике шансе",
+      "Зато што су сви тражили да конкурише",
+      "Чим је рок за пријаве истекао",
+      "Пошто је био сигуран да ће је добити",
+      "Ако буде имао довољно времена"
+     ],
+     "a": 0,
+     "e": "Ana cümledeki ипак 'yine de' bir karşıtlık ister; yan cümle başvuruyu engelleyebilecek bir durum anlatmalıdır: Иако није веровао да има шансе. Пошто ve Зато што sebep bildirir ve ипак ile çelişir; Чим је рок истекао 'süre biter bitmez' başvurunun mümkün olmadığı bir zaman verir; Ако буде имао gelecek koşulu, geçmiş zamanlı ana cümleyle uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "Што је становништво старије, ----.\n\nCümleyi anlamca ve dil bilgisi bakımından en uygun biçimde tamamlayan hangisidir?",
+     "o": [
+      "да би здравствени систем био јефтинији",
+      "због тога је стопа наталитета висока",
+      "иако се број пензионера смањује",
+      "ни млади ни стари не плаћају порез",
+      "то су већи издаци државе за здравствену заштиту"
+     ],
+     "a": 4,
+     "e": "Што + karşılaştırma derecesi bir oran kurar ve ana cümlenin то + karşılaştırma ile başlamasını ister: Што је старије, то су већи издаци. Diğer şıklar то içermez; ayrıca yüksek doğum oranı yaşlanmayla çelişir, emekli sayısının azalması mantığa aykırıdır, amaç bildiren да би ve ни ... ни yapıları orantı kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Да су научници раније упозорени на проблем, ----.\n\nCümleyi anlamca ve dil bilgisi bakımından en uygun biçimde tamamlayan hangisidir?",
+     "o": [
+      "када буду предложили решење",
+      "вероватно би на време предложили решење",
+      "предложили су решење на време",
+      "предложиће решење следеће године",
+      "предлажу решење сваког дана"
+     ],
+     "a": 1,
+     "e": "Да су упозорени (да + geçmiş) geçmişte gerçekleşmemiş bir koşul kurar; ana cümle koşul kipinde olmalıdır: би предложили 'önerirlerdi'. Gelecek ve şimdiki zaman gerçek dışılığı taşımaz; предложили су gerçekleşmiş bir olay bildirir ve koşulla çelişir; када буду предложили bir yan cümledir ve ana cümle olamaz.",
+     "l": 3
+    },
+    {
+     "q": "Нови лек неће бити пуштен у продају ----.\n\nCümleyi anlamca ve dil bilgisi bakımından en uygun biçimde tamamlayan hangisidir?",
+     "o": [
+      "зато што је његова производња завршена",
+      "јер је већ доступан у свим апотекама",
+      "чим је пуштен у продају",
+      "све док се не заврше сва клиничка испитивања",
+      "иако су испитивања завршена пре пет година"
+     ],
+     "a": 3,
+     "e": "Ana cümle olumsuz bir gelecek bildirir; mantıklı tamamlayıcı bir zaman sınırıdır: све док се не заврше испитивања 'denemeler bitene kadar'. Sırpçada док не yapısındaki не olumsuzluk değil, sınır anlamı verir; Türk öğrencilerin sık karıştırdığı bir noktadır. Diğer şıklar ya ana cümleyle çelişir (zaten satışta) ya da mantıksız bir zaman ilişkisi kurar.",
+     "l": 3
+    },
+    {
+     "q": "\"Није искључено да ће цене хране наставити да расту.\"\n\nBu cümleye anlamca en yakın olan hangisidir?",
+     "o": [
+      "Сигурно је да ће цене хране пасти.",
+      "Цене хране сигурно неће расти.",
+      "Цене хране су престале да расту.",
+      "Немогуће је предвидети цене горива.",
+      "Могуће је да ће цене хране и даље расти."
+     ],
+     "a": 4,
+     "e": "Није искључено 'dışlanmış değil' çift olumsuzlukla bir olasılık bildirir: 'mümkündür'. Doğru şık hem olasılık derecesini (могуће) hem yönü (artış sürer) korur. Kesinlik bildiren şıklar dereceyi, düşüş ve durma bildiren şıklar yönü değiştirir; yakıt fiyatlarından söz eden şık konuyu kaydırır. Anlamca yakın cümlede kesinlik derecesi en sık tuzaktır.",
+     "l": 2
+    },
+    {
+     "q": "\"Пројекат је завршен упркос недостатку новца.\"\n\nBu cümleye anlamca en yakın olan hangisidir?",
+     "o": [
+      "Захваљујући великим средствима пројекат је брзо завршен.",
+      "Пројекат ће бити завршен ако се нађе новац.",
+      "Иако није било довољно новца, пројекат је завршен.",
+      "Пројекат није завршен јер није било новца.",
+      "Новац је почео да недостаје тек после завршетка пројекта."
+     ],
+     "a": 2,
+     "e": "упркос + yönelme hâli 'e rağmen' karşıtlık bildirir; Иако yan cümlesi aynı ilişkiyi kurar. Projenin bitmediğini söyleyen şık sonucu tersine çevirir; bol para olduğunu söyleyen şık eksiklik bilgisini siler; zaman sırasını değiştiren şık olayların akışını bozar; gelecek koşul bildiren şık projenin bitmiş olduğu bilgisiyle çelişir.",
+     "l": 1
+    },
+    {
+     "q": "\"Нису сви стручњаци сагласни са овим закључком.\"\n\nBu cümleye anlamca en yakın olan hangisidir?",
+     "o": [
+      "Ниједан стручњак се не слаже са овим закључком.",
+      "Закључак су заједнички донели сви стручњаци.",
+      "Неки стручњаци се не слажу са овим закључком.",
+      "Стручњаци још нису чули за овај закључак.",
+      "Сви стручњаци прихватају овај закључак."
+     ],
+     "a": 2,
+     "e": "Нису сви 'hepsi değil' kısmi olumsuzluktur: uzmanların bir kısmı katılmaz. Неки ... се не слажу bu anlamı birebir verir. Ниједан 'hiçbiri' tam olumsuzluktur ve kapsamı genişletir; Сви прихватају anlamı tersine çevirir; duymamış olma ve birlikte karar alma bilgileri cümlede yoktur. Kapsam (сви, неки, ниједан) yeniden ifade sorularının klasik tuzağıdır.",
+     "l": 2
+    },
+    {
+     "q": "Пчеле опрашују велики део биљака које користимо у исхрани. ---- Научници као могуће узроке наводе пестициде, болести и губитак станишта. Без хитних мера последице по пољопривреду могле би бити озбиљне.\n\nParagrafta boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Међутим, њихов број се последњих деценија значајно смањује.",
+      "Мед је познат као природни заслађивач још од античког доба.",
+      "Пчеле живе у заједницама које предводи матица.",
+      "Многи људи су алергични на убод пчеле.",
+      "Због тога је пољопривреда данас потпуно независна од пчела."
+     ],
+     "a": 0,
+     "e": "Boşluktan sonraki cümle 'olası nedenler' sayar; demek ki boşlukta açıklanması gereken bir sorun olmalıdır: arı sayısının azalması. Међутим bağlayıcısı ilk cümledeki önemle bu sorun arasındaki karşıtlığı kurar. Bal, kraliçe arı ve alerji aynı alandan ama farklı odaktadır; tarımın arılardan bağımsız olduğu iddiası paragrafın sonuyla çelişir.",
+     "l": 3
+    },
+    {
+     "q": "Многи студенти уче тако што више пута читају исти текст. Истраживања, међутим, показују да је та метода мање делотворна него што се мисли. ---- Студенти који сами себе испитују памте градиво дуже и боље га примењују.\n\nParagrafta boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Многи студенти током студија раде хонорарно.",
+      "Библиотеке су ујутру обично празне.",
+      "Знатно бољи резултати постижу се активним присећањем, на пример решавањем питања без гледања у књигу.",
+      "Читање на екрану замара очи више него читање на папиру.",
+      "Зато је поновно читање најбољи начин учења."
+     ],
+     "a": 2,
+     "e": "Paragraf, tekrar okumanın sanıldığı kadar etkili olmadığını söyler; son cümle ise kendini sınayan öğrencilerin başarısını anlatır. Boşluk bu iki cümle arasında köprü kurmalı ve alternatif yöntemi (aktif hatırlama) tanıtmalıdır. Tekrar okumayı en iyi yöntem sayan şık önceki cümleyle çelişir; kütüphane, yarı zamanlı iş ve ekran yorgunluğu konunun dışındadır.",
+     "l": 3
+    },
+    {
+     "q": "(I) Урбане баште постају све популарније у великим градовима. (II) Становници на крововима и у двориштима узгајају поврће и зачинско биље. (III) Осим свеже хране, ове баште доприносе и бољем квалитету ваздуха. (IV) Цене станова у центру града последњих година брзо расту. (V) Многи учесници кажу да им заједнички рад у башти помаже да упознају комшије.\n\nParçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parçanın konusu kentsel bahçelerin yaygınlaşması ve faydalarıdır: taze gıda, hava kalitesi, komşuluk ilişkileri. IV numaralı cümle de kentle ilgilidir ama konut fiyatlarına geçerek odağı değiştirir; ne bahçelerle ne de faydalarıyla bağlantılıdır. Diğer cümleler gönderme zinciriyle (баште, ове баште, у башти) birbirine bağlıdır.",
+     "l": 1
+    },
+    {
+     "q": "(I) Двојезична деца често брже уче трећи језик. (II) Разлог је то што су већ навикла да пребацују пажњу између два језичка система. (III) Неки истраживачи сматрају да двојезичност позитивно утиче и на концентрацију. (IV) Српски језик користи два писма, ћирилицу и латиницу. (V) Ипак, ти ефекти зависе од тога колико се оба језика активно користе у свакодневном животу.\n\nParçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça iki dilli çocukların bilişsel avantajlarını ve bunların koşullarını anlatır. IV numaralı cümle 'iki' kavramı ve dil konusu nedeniyle ilgili görünür, ama iki alfabe bir yazı sistemi özelliğidir, iki dillilik değildir. V numaralı cümledeki ти ефекти ifadesi III'e gönderme yapar; IV çıkarıldığında akış kesintisiz olur. Yüzeysel kelime benzerliği tipik tuzaktır.",
+     "l": 3
+    },
+    {
+     "q": "Ана: Да ли си прочитао чланак који сам ти послала?\nМарко: ----\nАна: Нема проблема, пошаљи ми мејл кад га прочиташ.\n\nDiyalogda boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Хвала, и ја сам твој прочитао јуче.",
+      "Нисам још, имао сам много обавеза ове недеље.",
+      "Да, објавићу га сутра у часопису.",
+      "Нисам ти послао ниједан чланак.",
+      "Јесам, и већ сам ти послао своје коментаре."
+     ],
+     "a": 1,
+     "e": "Ana'nın cevabı (sorun değil, okuyunca e-posta at) Marko'nun makaleyi henüz okumadığını gösterir; doğru replik bir özür ve gerekçe içerir. Okuduğunu söyleyen şık sonraki replikle çelişir; 'sana makale göndermedim' rolleri karıştırır; teşekkür ve yayımlama replikleri soruya cevap vermez. Diyalogda boşluktan sonraki replik belirleyicidir.",
+     "l": 1
+    },
+    {
+     "q": "Студент: Извините, да ли бих могао да предам рад после рока?\nПрофесорка: ----\nСтудент: Хвала вам, сигурно ћу га предати до петка.\n\nDiyalogda boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Можете, али најкасније до краја ове недеље.",
+      "Ја не предајем тај предмет.",
+      "Рад сте већ предали прошлог месеца.",
+      "Наравно, рок је померен за следећу годину.",
+      "Не, рок је коначан и нема изузетака."
+     ],
+     "a": 0,
+     "e": "Öğrenci teşekkür edip ödevi cumaya kadar teslim edeceğini söylüyor; demek ki hoca izin vermiş ve kısa bir süre belirlemiştir. Ret bildiren şık teşekkürle çelişir; 'zaten teslim ettiniz' ve 'o dersi vermiyorum' soruyla ilişkisizdir; süreyi gelecek yıla uzatan şık cuma vurgusuyla uyuşmaz. Nazik kalıp да ли бих могао koşul kipiyle kurulan bir ricadır.",
+     "l": 1
+    },
+    {
+     "q": "Последњих година све више људи у Србији одлучује да се из великих градова пресели на село. Овај тренд, који је пре десетак година био ретко виђен, делом је подстакнут могућношћу рада на даљину. Нови становници обнављају напуштене куће, покрећу мале породичне фарме и сеоски туризам. Ипак, њихов број је и даље сувише мали да би зауставио дугорочно опадање сеоског становништва. Стручњаци истичу да је за трајни опоравак села потребно пре свега побољшати путеве, интернет везу и доступност здравствене заштите. Без тога, кажу они, нови таласи досељеника могли би бити само пролазна појава.\n\nParçanın ana fikri hangisidir?",
+     "o": [
+      "Повратак на село је позитиван тренд, али без бољих услова живота неће бити трајан.",
+      "Сеоско становништво у Србији последњих година брзо расте.",
+      "Сви нови досељеници отварају туристичке објекте.",
+      "Села у Србији немају никакву перспективу.",
+      "Рад на даљину је штетан за велике градове."
+     ],
+     "a": 0,
+     "e": "Parça önce olumlu bir eğilimi (köye dönüş) anlatır, sonra Ипак ile sınırını koyar ve uzmanların koşullarını sıralar. Ana fikir bu iki parçayı birleştirir. Kırsal nüfusun hızla arttığı iddiası metindeki 'düşüşü durdurmaya yetmiyor' bilgisiyle çelişir; uzaktan çalışmanın zararı metinde yoktur; Сви aşırı genellemedir; 'hiçbir geleceği yok' metnin ölçülü tonunu aşar.",
+     "l": 3
+    },
+    {
+     "q": "Последњих година све више људи у Србији одлучује да се из великих градова пресели на село. Овај тренд, који је пре десетак година био ретко виђен, делом је подстакнут могућношћу рада на даљину. Нови становници обнављају напуштене куће, покрећу мале породичне фарме и сеоски туризам. Ипак, њихов број је и даље сувише мали да би зауставио дугорочно опадање сеоског становништва. Стручњаци истичу да је за трајни опоравак села потребно пре свега побољшати путеве, интернет везу и доступност здравствене заштите. Без тога, кажу они, нови таласи досељеника могли би бити само пролазна појава.\n\nParçaya göre köye taşınma eğilimini kısmen ne desteklemiştir?",
+     "o": [
+      "нижи порези на селу",
+      "затварање фабрика у градовима",
+      "државне субвенције за куповину кућа",
+      "могућност рада на даљину",
+      "бољи путеви и интернет веза"
+     ],
+     "a": 3,
+     "e": "Metinde eğilimin 'kısmen uzaktan çalışma olanağıyla teşvik edildiği' açıkça yazar (подстакнут могућношћу рада на даљину). Vergiler, sübvansiyonlar ve fabrikaların kapanması metinde geçmez. Daha iyi yollar ve internet ise eğilimin sebebi değil, uzmanlara göre kalıcı olması için gelecekte gereken koşuldur; metindeki bir kelimeyi yanlış işlevle sunan tipik bir çeldiricidir.",
+     "l": 2
+    },
+    {
+     "q": "Последњих година све више људи у Србији одлучује да се из великих градова пресели на село. Овај тренд, који је пре десетак година био ретко виђен, делом је подстакнут могућношћу рада на даљину. Нови становници обнављају напуштене куће, покрећу мале породичне фарме и сеоски туризам. Ипак, њихов број је и даље сувише мали да би зауставио дугорочно опадање сеоског становништва. Стручњаци истичу да је за трајни опоравак села потребно пре свега побољшати путеве, интернет везу и доступност здравствене заштите. Без тога, кажу они, нови таласи досељеника могли би бити само пролазна појава.\n\nParçaya göre aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Досељеника још увек нема довољно да би се зауставио пад броја становника на селу.",
+      "Здравствена заштита на селу већ је одлично организована.",
+      "Нови становници избегавају бављење пољопривредом.",
+      "Тренд пресељења на село постојао је у истом обиму и пре десет година.",
+      "Стручњаци тврде да ће се сви досељеници сигурно вратити у градове."
+     ],
+     "a": 0,
+     "e": "Doğru şık metindeki сувише мали да би зауставио опадање ifadesinin yeniden yazımıdır. On yıl önce eğilimin 'nadir görüldüğü' yazdığı için 'aynı ölçüde vardı' yanlıştır; yeni gelenler aile çiftlikleri kurar, yani tarımdan kaçmaz; sağlık hizmetine erişimin iyileştirilmesi gerektiği söylenir; uzmanlar yalnız bir olasılıktan (могли би) söz eder, kesinlik bildirmez.",
+     "l": 3
+    },
+    {
+     "q": "Последњих година све више људи у Србији одлучује да се из великих градова пресели на село. Овај тренд, који је пре десетак година био ретко виђен, делом је подстакнут могућношћу рада на даљину. Нови становници обнављају напуштене куће, покрећу мале породичне фарме и сеоски туризам. Ипак, њихов број је и даље сувише мали да би зауставио дугорочно опадање сеоског становништва. Стручњаци истичу да је за трајни опоравак села потребно пре свега побољшати путеве, интернет везу и доступност здравствене заштите. Без тога, кажу они, нови таласи досељеника могли би бити само пролазна појава.\n\nParçadaki \"пролазна појава\" ifadesine anlamca en yakın olan hangisidir?",
+     "o": [
+      "трајна појава",
+      "привремена појава",
+      "непозната појава",
+      "опасна појава",
+      "законска појава"
+     ],
+     "a": 1,
+     "e": "пролазан 'geçici, gelip geçen' anlamındadır; eş anlamlısı привремен'dir. Bağlam da bunu destekler: koşullar düzelmezse göç dalgası kalıcı olmayacaktır. трајан tam tersidir; опасан 'tehlikeli', законски 'yasal', непознат 'bilinmeyen' demektir ve cümlenin mantığına uymaz. Sözcük anlamı sorularında kelimeyi bağlamdaki karşıtlıkla (трајни опоравак ↔ пролазна појава) birlikte okuyun.",
+     "l": 1
+    },
+    {
+     "q": "Вештачка интелигенција све чешће се користи у медицини, нарочито у анализи снимака као што су рендгенски снимци и магнетна резонанца. Програми обучени на хиљадама примера могу да уоче промене које људско око понекад пропусти. Ипак, лекари упозоравају да такви системи нису непогрешиви: ако су подаци на којима су учили непотпуни или пристрасни, и њихове процене могу бити погрешне. Зато већина стручњака сматра да вештачка интелигенција треба да буде помоћно средство, а не замена за лекара. Коначну одлуку о дијагнози и лечењу и даље мора да донесе човек, који за њу сноси и одговорност.\n\nYazarın temel amacı hangisidir?",
+     "o": [
+      "да објасни како технички ради магнетна резонанца",
+      "да критикује лекаре због честих грешака",
+      "да докаже да ће вештачка интелигенција ускоро заменити лекаре",
+      "да представи предности вештачке интелигенције у медицини, али и њене границе",
+      "да рекламира одређени рачунарски програм"
+     ],
+     "a": 3,
+     "e": "Metin önce yapay zekânın avantajını (insan gözünün kaçırdığı değişiklikleri görebilmesi), sonra Ипак ile sınırlarını (eksik ya da taraflı veriler, son kararın insanda olması) anlatır. Hekimin yerini alacağını söyleyen şık metnin tam tersidir; MR'ın tekniği anlatılmaz; hekimler eleştirilmez; belirli bir ürün reklamı yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Вештачка интелигенција све чешће се користи у медицини, нарочито у анализи снимака као што су рендгенски снимци и магнетна резонанца. Програми обучени на хиљадама примера могу да уоче промене које људско око понекад пропусти. Ипак, лекари упозоравају да такви системи нису непогрешиви: ако су подаци на којима су учили непотпуни или пристрасни, и њихове процене могу бити погрешне. Зато већина стручњака сматра да вештачка интелигенција треба да буде помоћно средство, а не замена за лекара. Коначну одлуку о дијагнози и лечењу и даље мора да донесе човек, који за њу сноси и одговорност.\n\nParçaya göre yapay zekâ sistemlerinin değerlendirmeleri neden yanlış olabilir?",
+     "o": [
+      "Зато што су сувише скупи за болнице.",
+      "Зато што лекари не желе да их користе.",
+      "Зато што уопште не могу да анализирају рендгенске снимке.",
+      "Зато што дневно анализирају премало снимака.",
+      "Зато што могу бити обучени на непотпуним или пристрасним подацима."
+     ],
+     "a": 4,
+     "e": "Metindeki koşul cümlesi bunu açıkça söyler: ако су подаци ... непотпуни или пристрасни, и њихове процене могу бити погрешне. Doğru şık bu cümlenin yeniden ifadesidir. Analiz sayısı, hekimlerin isteksizliği ve maliyet metinde geçmez; röntgen analiz edemedikleri iddiası metnin ilk cümlesiyle çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Вештачка интелигенција све чешће се користи у медицини, нарочито у анализи снимака као што су рендгенски снимци и магнетна резонанца. Програми обучени на хиљадама примера могу да уоче промене које људско око понекад пропусти. Ипак, лекари упозоравају да такви системи нису непогрешиви: ако су подаци на којима су учили непотпуни или пристрасни, и њихове процене могу бити погрешне. Зато већина стручњака сматра да вештачка интелигенција треба да буде помоћно средство, а не замена за лекара. Коначну одлуку о дијагнози и лечењу и даље мора да донесе човек, који за њу сноси и одговорност.\n\nParçadan aşağıdakilerden hangisi çıkarılabilir?",
+     "o": [
+      "Вештачка интелигенција се у медицини користи искључиво за снимке.",
+      "Стручњаци су једногласно против примене вештачке интелигенције.",
+      "Одговорност за погрешну дијагнозу остаје на лекару, а не на програму.",
+      "Људско око је увек прецизније од програма.",
+      "Програми никада не пропуштају промене на снимцима."
+     ],
+     "a": 2,
+     "e": "Son cümle kararı insanın verdiğini ve sorumluluğu onun taşıdığını söyler; bu, hatalı teşhisin sorumluluğunun hekimde kaldığı çıkarımını destekler. 'Asla kaçırmaz' sistemlerin yanılmaz olmadığı uyarısıyla çelişir; 'insan gözü her zaman' metnin tersidir; нарочито 'özellikle' demektir, 'yalnızca' değil; uzmanların çoğu yapay zekâyı yardımcı araç olarak destekler.",
+     "l": 3
+    },
+    {
+     "q": "Вештачка интелигенција све чешће се користи у медицини, нарочито у анализи снимака као што су рендгенски снимци и магнетна резонанца. Програми обучени на хиљадама примера могу да уоче промене које људско око понекад пропусти. Ипак, лекари упозоравају да такви системи нису непогрешиви: ако су подаци на којима су учили непотпуни или пристрасни, и њихове процене могу бити погрешне. Зато већина стручњака сматра да вештачка интелигенција треба да буде помоћно средство, а не замена за лекара. Коначну одлуку о дијагнози и лечењу и даље мора да донесе човек, који за њу сноси и одговорност.\n\nParça için en uygun başlık hangisidir?",
+     "o": [
+      "Зашто људско око увек греши",
+      "Како направити сопствени медицински програм",
+      "Вештачка интелигенција у медицини: помоћник, а не замена",
+      "Историја рендгенског снимања",
+      "Крај лекарске професије"
+     ],
+     "a": 2,
+     "e": "Başlık hem konuyu (tıpta yapay zekâ) hem de metnin vardığı yargıyı (yardımcı araç, hekimin yerine geçmez) yansıtmalıdır. 'Hekimliğin sonu' yargıyı tersine çevirir; röntgen tarihi ve program yapımı metnin konusu değildir; insan gözünün 'her zaman' yanıldığı iddiası metindeki ölçülü ifadeyi (понекад) aşırı genelleştirir.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

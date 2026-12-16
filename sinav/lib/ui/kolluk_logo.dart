@@ -11,6 +11,7 @@ import 'dart:math' as math;
 import 'package:material_ui/material_ui.dart';
 
 import '../core/flavor.dart';
+import 'brand_mark.dart';
 
 enum KollukLogoStil {
   /// A: Lacivert kalkan içinde Netice ızgarası, sağ üstte zümrüt onay.
@@ -103,7 +104,7 @@ class KollukLockup extends StatelessWidget {
         SizedBox(width: height * .26),
       ],
       Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Text('Netice', style: ust, maxLines: 1, softWrap: false),
+        BrandText('Netice', style: ust, maxLines: 1, softWrap: false),
         SizedBox(height: height * .08),
         // Altın varak KOLLUK (üstten açık, alttan koyu).
         ShaderMask(

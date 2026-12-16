@@ -33,6 +33,7 @@ import 'brand_footer.dart';
 import 'kid_pdf.dart';
 import 'kid_reports_pdf.dart';
 import '../core/official_exams.dart';
+import '../ui/brand_mark.dart';
 
 part 'teaching_pdf.dart';
 part 'student_pages_pdf.dart';
@@ -592,7 +593,7 @@ void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Stud
   g.setFillColor(_ink);
   g.drawEllipse(x(29.4), y(13.6), 1.0 * mm, 1.0 * mm);
   g.fillPath();
-  text(tr('Netice'), 32, 15.4, 12, bold: true);
+  text('${tr('Netice')}$kBrandMark', 32, 15.4, 12, bold: true);
   text(tr('Kâğıttan sonuca, saniyeler içinde.'), 24.3, 19.6, 7, color: _label);
   // Kurum logosu (resim sayfada çizilir) ve yanında kurum adı.
   if (logo && school.name.trim().isNotEmpty) {

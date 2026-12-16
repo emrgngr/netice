@@ -1,0 +1,1022 @@
+{
+ "id": "u_yds_pl",
+ "name": "YDS Lehçe II",
+ "color": "0xFFA8204E",
+ "topics": [
+  {
+   "id": "uypl_gramatyka",
+   "title": "YDS Lehçe: ileri dil bilgisi ve akademik kelime",
+   "minutes": 8,
+   "summary": [
+    [
+     "YDS'de dil bilgisi nasıl sorulur?",
+     "Lehçe YDS'de dil bilgisi; kelime ve dil bilgisi boşlukları, cloze, cümle tamamlama ve çeviri sorularının içinde sınanır. Soru genellikle bir fiilin ya da edatın istediği hâli, görünüşü, hareket fiilini, edilgen yapıyı veya bağlacın gerektirdiği kipi ölçer."
+    ],
+    [
+     "Hâl yönetimi",
+     "być + narzędnik (jest inżynierem); olumsuzlukta biernik → dopełniacz (nie mam czasu); szukać, potrzebować, słuchać, uczyć się, bać się + dopełniacz; pomagać, dziękować, przeczyć + celownik; interesować się, zajmować się + narzędnik; wbrew, dzięki + celownik."
+    ],
+    [
+     "Sayı ve isim",
+     "2–4 + çoğul yalın (dwie studentki); 5+ + çoğul dopełniacz ve nötr tekil yüklem (pięć studentek czekało). Erkek-şahıs isimlerde pięciu studentów przyszło, dwóch studentów / dwaj studenci biçimleri kullanılır."
+    ],
+    [
+     "Görünüş",
+     "Niedokonany süreç, tekrar ve süreyi; dokonany sonuç ve tamamlanmayı bildirir. Olumsuz rica ve yasakta niedokonany mastar: proszę nie zamykać. cały dzień, często, codziennie niedokonany; w końcu, już, w godzinę dokonany ipuçlarıdır."
+    ],
+    [
+     "Hareket fiilleri",
+     "Tek yön–şu an: iść, jechać, lecieć, płynąć, nieść, wieźć; çok yön–alışkanlık: chodzić, jeździć, latać, pływać, nosić, wozić. Önekler yön verir: przy- varmak, wy- çıkmak, w(e)- girmek, prze- geçmek, do- ulaşmak, od- uzaklaşmak, z(e)- inmek, za- uğramak."
+    ],
+    [
+     "Edilgen ve sıfat-fiiller",
+     "zostać + dokonany sıfat-fiil tamamlanmış eylem (most został zbudowany), być + niedokonany süreç (dom jest budowany); eyleyen przez + biernik. Kişisiz -no/-to: otwarto linię. Zarf-fiiller: -ąc eşzamanlı (czytając), -wszy/-łszy önce (przeczytawszy)."
+    ],
+    [
+     "Koşul ve istek",
+     "Gerçek dışı koşul: gdyby + geçmiş, ana cümlede geçmiş + by (gdybym miał, kupiłbym). İstek ve amaç: żeby/aby + geçmiş biçim (chcę, żebyś przyszedł). Gerçek koşul: jeśli/jeżeli + şimdiki/gelecek."
+    ],
+    [
+     "Akademik kelime",
+     "badanie, wniosek, skutek, przyczyna, czynnik, zjawisko, założenie; przyczyniać się do, wpływać na, zależeć od, polegać na, wynikać z, dotyczyć + dopełniacz, przeczyć + celownik. Bağlayıcılar: jednak, natomiast, zatem, ponadto, mianowicie, z kolei."
+    ],
+    [
+     "Çalışma yöntemi",
+     "Her fiili yönettiği hâlle (pomagać komu?), görünüş çiftiyle (pisać/napisać) ve hareket fiillerini önekleriyle birlikte öğrenin; Türkçe sezgiyle yanılınan fiiller için ayrı bir liste tutun."
+    ]
+   ],
+   "mustKnow": [
+    "być + isim → narzędnik: jest lekarzem; 'To jest lekarz' yapısında yalın.",
+    "Olumsuzlukta biernik → dopełniacz: mam samochód → nie mam samochodu.",
+    "szukać, potrzebować, słuchać, uczyć się, bać się, dotyczyć + dopełniacz.",
+    "pomagać, dziękować, przeczyć, sprzyjać, zapobiegać + celownik; wbrew, dzięki + celownik.",
+    "interesować się, zajmować się, kierować + narzędnik; zgodnie z + narzędnik.",
+    "5+ sayı + çoğul dopełniacz + nötr tekil yüklem; erkek-şahıs: pięciu studentów przyszło.",
+    "iść/jechać = şu an, tek yön; chodzić/jeździć = alışkanlık, gidip gelme.",
+    "zostać + dokonany sıfat-fiil = tamamlanmış edilgen; eyleyen przez + biernik.",
+    "Zarf-fiil: -ąc eşzamanlı (czytając), -wszy önce (przeczytawszy, konuşmada po przeczytaniu).",
+    "Gerçek dışı koşul: gdyby … -by; istek: chcę, żeby + geçmiş biçim."
+   ],
+   "haps": [
+    {
+     "f": "'İş arıyorum' — szukam pracę mı pracy mi?",
+     "b": "szukam pracy (szukać + dopełniacz)",
+     "hot": true
+    },
+    {
+     "f": "'Beş öğrenci geldi' (erkek-şahıs)?",
+     "b": "Pięciu studentów przyszło (dopełniacz + nötr tekil yüklem)",
+     "hot": true
+    },
+    {
+     "f": "iść ile chodzić farkı?",
+     "b": "iść: şu an, tek yön (idę do szkoły); chodzić: alışkanlık (chodzę do szkoły codziennie)"
+    },
+    {
+     "f": "'Köprü inşa edildi' (tamamlanmış edilgen)?",
+     "b": "Most został zbudowany / Zbudowano most"
+    },
+    {
+     "f": "dywan ne demektir?",
+     "b": "halı (Türkçedeki 'divan' değil; kanepe = kanapa)"
+    },
+    {
+     "f": "przyczyniać się hangi edatla?",
+     "b": "do + dopełniacz: przyczyniać się do rozwoju"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Mój ojciec jest ---- w dużej firmie budowlanej.",
+     "o": [
+      "inżynierem",
+      "inżynier",
+      "inżyniera",
+      "inżynierowi",
+      "inżynierze"
+     ],
+     "a": 0,
+     "e": "Lehçede być fiili bir isimle yüklem kurduğunda isim narzędnik (instrumental) hâline girer: jest inżynierem, była nauczycielką. Yalın hâl yalnızca 'To jest inżynier' gibi to'lu tanıtma cümlesinde kullanılır. inżyniera dopełniacz/biernik, inżynierowi celownik, inżynierze miejscownik/wołacz biçimidir. Ölçülen beceri: yüklem isminin hâli.",
+     "l": 1
+    },
+    {
+     "q": "Niestety, nie mam dziś ---- na dłuższe spotkanie.",
+     "o": [
+      "czas",
+      "czasem",
+      "czasu",
+      "czasie",
+      "czasowi"
+     ],
+     "a": 2,
+     "e": "Lehçede olumsuz fiilden sonra, olumluda biernik alan nesne dopełniacz (genitif) hâline girer: mam czas → nie mam czasu. czas yalın/biernik, czasem narzędnik, czasie miejscownik, czasowi celownik biçimidir. Olumsuzlukta genitif kuralı Lehçe YDS'nin en sık sınanan yapılarından biridir.",
+     "l": 1
+    },
+    {
+     "q": "Od kilku tygodni szukam ---- w centrum miasta.",
+     "o": [
+      "mieszkanie",
+      "mieszkaniem",
+      "mieszkaniu",
+      "mieszkaniach",
+      "mieszkania"
+     ],
+     "a": 4,
+     "e": "szukać fiili nesnesini her zaman dopełniacz hâlinde ister: szukać pracy, szukać mieszkania. Türkçedeki '-i aramak' belirtme ekine bakarak biernik (mieszkanie) seçmek tipik bir hatadır. mieszkaniem narzędnik, mieszkaniu celownik/miejscownik, mieszkaniach çoğul miejscowniktir. Aynı grupta potrzebować, słuchać, uczyć się, bać się da genitif ister.",
+     "l": 1
+    },
+    {
+     "q": "Pięć ---- czekało przed salą wykładową.",
+     "o": [
+      "studentki",
+      "studentek",
+      "studentkami",
+      "studentce",
+      "studentką"
+     ],
+     "a": 1,
+     "e": "Pięć ve üzeri sayılardan sonra isim çoğul dopełniacz hâline girer ve yüklem nötr tekil olur: pięć studentek czekało. studentki çoğul yalın (2–4 ile: dwie studentki), studentkami çoğul narzędnik, studentce ve studentką tekil biçimlerdir. Yüklemdeki czekało de doğru biçimin ipucudur.",
+     "l": 1
+    },
+    {
+     "q": "Codziennie ---- do pracy autobusem, ale dziś wyjątkowo idę pieszo.",
+     "o": [
+      "jadę",
+      "chodzę",
+      "idę",
+      "jeżdżę",
+      "pojadę"
+     ],
+     "a": 3,
+     "e": "Codziennie alışkanlık bildirir ve autobusem bir taşıtla gidildiğini gösterir; bu, çok yönlü (wielokierunkowy) taşıt fiili jeździć'in şimdiki zamanını gerektirir: jeżdżę. jadę tek yönlü ve 'şu anda gidiyorum' anlamındadır; chodzę ve idę yaya hareket bildirir ve autobusem ile çelişir; pojadę gelecek zamandır.",
+     "l": 1
+    },
+    {
+     "q": "Teraz ---- do biblioteki, wrócę za godzinę.",
+     "o": [
+      "chodzę",
+      "idę",
+      "chodziłem",
+      "pójść",
+      "szedłem"
+     ],
+     "a": 1,
+     "e": "Teraz şu anda gerçekleşen, tek yönlü bir hareketi gösterir; yaya hareket için tek yönlü fiil iść'in şimdiki zamanı gerekir: idę. chodzę alışkanlık ya da gidip gelme bildirir; chodziłem ve szedłem geçmiş zamandır; pójść mastardır ve yüklem olamaz. Hareket fiillerinde 'şu anda, tek yön' ile 'genellikle, gidip gelme' ayrımı temeldir.",
+     "l": 1
+    },
+    {
+     "q": "Wczoraj ---- cały wieczór list do promotora, ale go nie skończyłem.",
+     "o": [
+      "napisałem",
+      "napiszę",
+      "będę pisał",
+      "piszę",
+      "pisałem"
+     ],
+     "a": 4,
+     "e": "cały wieczór süre bildirir ve 'bitiremedim' bilgisi eylemin sonuca ulaşmadığını gösterir; bu, niedokonany (bitmemiş) görünüşün geçmiş zamanıdır: pisałem. napisałem dokonany görünüştür ve 'yazıp bitirdim' anlamıyla cümlenin ikinci yarısıyla çelişir. napiszę ve będę pisał gelecek, piszę şimdiki zamandır.",
+     "l": 2
+    },
+    {
+     "q": "Nowy most na Wiśle ---- w ubiegłym roku.",
+     "o": [
+      "został zbudowany",
+      "został zbudowała",
+      "zbudował się",
+      "jest budując",
+      "zbudowany zostaje by"
+     ],
+     "a": 0,
+     "e": "Lehçede tamamlanmış eylemin edilgeni zostać + dokonany görünüşlü edilgen sıfat-fiil ile kurulur: most został zbudowany. Sıfat-fiil özneyle cinsiyet ve sayıca uyar (most eril → zbudowany). został zbudowała uyumu bozar; zbudował się dönüşlü yapı anlamsızdır; jest budując zarf-fiille kurulamaz; son şık kip ve dizim açısından bozuktur.",
+     "l": 2
+    },
+    {
+     "q": "W zeszłym miesiącu ---- w mieście nową linię tramwajową.",
+     "o": [
+      "otwarta",
+      "otwarty",
+      "otworzono",
+      "otwarto",
+      "otwierając"
+     ],
+     "a": 3,
+     "e": "Lehçenin kişisiz edilgen biçimi -no/-to ekiyle kurulur ve geçmişte yapılan eylemi eyleyen belirtmeden bildirir: otwarto nową linię. Nesne biernikte kalır (nową linię). otwarta ve otwarty sıfat-fiildir ve yüklem için yardımcı fiil ister; otworzono var olmayan bir biçimdir (doğrusu otwarto); otwierając zarf-fiildir.",
+     "l": 2
+    },
+    {
+     "q": "---- list od syna, matka natychmiast zadzwoniła do rodziny.",
+     "o": [
+      "Czytający",
+      "Przeczytany",
+      "Przeczytawszy",
+      "Czytana",
+      "Przeczytała"
+     ],
+     "a": 2,
+     "e": "Mektup okunduktan SONRA telefon edilmiştir; ana eylemden önce tamamlanan eylem imiesłów przysłówkowy uprzedni (-wszy/-łszy) ile verilir: przeczytawszy. Bu biçim yazı dilinde ve resmî metinlerde yaşar; konuşmada çoğu zaman 'Po przeczytaniu listu' denir. Czytający ve Przeczytany/Czytana sıfat-fiildir; Przeczytała çekimli fiildir ve virgülle bağlanan bu yapıda ikinci yüklem olamaz.",
+     "l": 2
+    },
+    {
+     "q": "---- poranne wiadomości, ojciec powoli pił kawę.",
+     "o": [
+      "Słuchający",
+      "Słuchany",
+      "Słuchając",
+      "Słuchał",
+      "Słuchanie"
+     ],
+     "a": 2,
+     "e": "Haberleri dinlemek ve kahve içmek aynı anda gerçekleşir; eşzamanlılık imiesłów przysłówkowy współczesny (-ąc) ile verilir: słuchając. Słuchający etken sıfat-fiildir, bir ismi niteler; Słuchany edilgen sıfat-fiildir; Słuchał çekimli fiildir; Słuchanie fiilden türemiş isimdir. Zarf-fiilin öznesi ana cümlenin öznesiyle (ojciec) aynıdır.",
+     "l": 2
+    },
+    {
+     "q": "Nowe technologie cyfrowe przyczyniają się ---- obniżenia kosztów produkcji.",
+     "o": [
+      "do",
+      "na",
+      "z",
+      "od",
+      "dla"
+     ],
+     "a": 0,
+     "e": "przyczyniać się 'katkıda bulunmak' fiili do + dopełniacz ile kullanılır: przyczyniać się do rozwoju, do obniżenia kosztów. na, z, od, dla bu fiille kalıp oluşturmaz; dla anlamca 'için' gibi görünse de Türkçe düşünmenin ürünüdür. Edatlı fiilleri (przyczyniać się do, wpływać na, zależeć od, polegać na) kalıp olarak ezberleyin.",
+     "l": 2
+    },
+    {
+     "q": "Po trzech latach obserwacji naukowcy doszli do ----, że klimat regionu zmienia się szybciej, niż przewidywano.",
+     "o": [
+      "skutku",
+      "czynnika",
+      "założenia",
+      "badania",
+      "wniosku"
+     ],
+     "a": 4,
+     "e": "'Sonuca varmak, kanıya varmak' Lehçede dojść do wniosku kalıbıdır (wniosek = sonuç, yargı). dojść do skutku da bir kalıptır ama 'gerçekleşmek' anlamındadır ve że-cümlesi almaz. czynnik 'etken', założenie 'varsayım', badanie 'araştırma' demektir. wniosek / skutek ayrımı akademik kelime sorularının klasiğidir.",
+     "l": 2
+    },
+    {
+     "q": "Gdybym miał więcej wolnego czasu, ---- się hiszpańskiego.",
+     "o": [
+      "nauczę",
+      "uczę",
+      "będę uczył",
+      "nauczyłbym",
+      "nauczyłem"
+     ],
+     "a": 3,
+     "e": "Gerçek dışı koşul Lehçede gdyby + kişi eki + geçmiş zaman, ana cümlede geçmiş zaman + by (tryb przypuszczający) ile kurulur: Gdybym miał czas, nauczyłbym się. nauczę ve będę uczył gelecek, uczę şimdiki, nauczyłem geçmiş zamandır; by olmadan gdyby ile uyum sağlanmaz.",
+     "l": 2
+    },
+    {
+     "q": "Rodzice bardzo chcą, ---- ich dzieci zdobyły dobre wykształcenie.",
+     "o": [
+      "że",
+      "żeby",
+      "jeśli",
+      "bo",
+      "chociaż"
+     ],
+     "a": 1,
+     "e": "İstek, amaç ve gereklilik bildiren yan cümleler żeby/aby + geçmiş zaman biçimiyle kurulur: chcą, żeby dzieci zdobyły. że bildirme bağlacıdır ve chcieć fiilinden sonra kullanılmaz; jeśli 'eğer', bo 'çünkü', chociaż 'her ne kadar' anlamındadır. Türkçedeki '-mesini istemek' yapısı Lehçede żeby ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "Nowy dyrektor zajmuje się przede wszystkim ---- strategicznego projektu.",
+     "o": [
+      "realizacją",
+      "realizację",
+      "realizacji",
+      "realizacja",
+      "realizacjom"
+     ],
+     "a": 0,
+     "e": "zajmować się 'ilgilenmek, uğraşmak' fiili narzędnik ister: zajmować się realizacją, badaniami, handlem. realizację biernik, realizacji dopełniacz/celownik/miejscownik, realizacja yalın, realizacjom çoğul celownik biçimidir. Aynı grupta interesować się, kierować, zarządzać de narzędnik ister.",
+     "l": 2
+    },
+    {
+     "q": "Pociąg z Gdańska ---- na stację punktualnie o ósmej piętnaście.",
+     "o": [
+      "dojechałby",
+      "przyjeżdżając",
+      "przyjechał",
+      "przyjechała",
+      "przyjeżdżać"
+     ],
+     "a": 2,
+     "e": "Trenin istasyona varışı tamamlanmış, tek seferlik bir harekettir: przy- öneki 'varmak' anlamı verir ve dokonany görünüş oluşturur: przyjechał. przyjechała dişil biçimdir ve pociąg (eril) ile uyuşmaz; dojechałby koşul kipidir; przyjeżdżając zarf-fiil, przyjeżdżać mastardır. Hareket fiillerinde önek + taşıt/yaya ayrımı birlikte sınanır.",
+     "l": 2
+    },
+    {
+     "q": "Wychodząc z domu, zawsze ---- drzwi na klucz.",
+     "o": [
+      "zamknąłem by",
+      "zamykający",
+      "zamknięty",
+      "zamykać",
+      "zamykam"
+     ],
+     "a": 4,
+     "e": "zawsze alışkanlık bildirir ve niedokonany görünüşün şimdiki zamanını ister: zamykam. Zarf-fiilin (wychodząc) öznesi ana cümlenin öznesiyle aynıdır (ja). zamykający ve zamknięty sıfat-fiil, zamykać mastardır ve yüklem olamaz; zamknąłem by koşul kipidir ve alışkanlık bildirmez.",
+     "l": 1
+    },
+    {
+     "q": "Wbrew ---- prognozom inflacja w tym roku wyraźnie spadła.",
+     "o": [
+      "wcześniejszych",
+      "wcześniejszym",
+      "wcześniejsze",
+      "wcześniejszymi",
+      "wcześniejszego"
+     ],
+     "a": 1,
+     "e": "wbrew 'aksine, -e rağmen' edatı celownik (datif) ister: wbrew prognozom, wbrew oczekiwaniom. Sıfat da ismin hâline uyar: wcześniejszym prognozom (çoğul celownik). wcześniejszych dopełniacz/miejscownik, wcześniejsze yalın/biernik, wcześniejszymi narzędnik, wcześniejszego tekil biçimdir. Datif isteyen edatlar: dzięki, wbrew, przeciw(ko), ku.",
+     "l": 3
+    },
+    {
+     "q": "Hangi cümle dil bilgisi bakımından doğrudur?",
+     "o": [
+      "Pięciu studenci przyszli na egzamin.",
+      "Pięć studentów przyszło na egzamin.",
+      "Pięciu studentów przyszli na egzamin.",
+      "Pięciu studentów przyszło na egzamin.",
+      "Pięć studenci przyszło na egzamin."
+     ],
+     "a": 3,
+     "e": "Erkek-şahıs (męskoosobowy) isimlerle 5 ve üzeri sayılar dopełniacz biçiminde kullanılır (pięciu), isim çoğul dopełniacza girer (studentów) ve yüklem nötr tekil olur (przyszło). Pięć studentów sayıyı yanlış biçimde bırakır; studenci yalın hâlde kalamaz; przyszli çoğul yüklem bu yapıda yanlıştır. Bu kural C1 düzeyinin tipik ayırt edici sorusudur.",
+     "l": 3
+    },
+    {
+     "q": "Projekt, ---- przez zespół z Krakowa, zdobył pierwszą nagrodę w konkursie.",
+     "o": [
+      "przygotowując",
+      "przygotowany",
+      "przygotowawszy",
+      "przygotowujący",
+      "przygotowano"
+     ],
+     "a": 1,
+     "e": "Virgüller arasındaki grup projekt ismini niteler ve eyleyen przez + biernik ile verilmiştir; bu nedenle edilgen sıfat-fiil gerekir: przygotowany (eril, tekil, yalın). przygotowując ve przygotowawszy zarf-fiildir, ismi nitelemez; przygotowujący etken sıfat-fiildir ve anlamı tersine çevirir (projeyi hazırlayan); przygotowano kişisiz yüklemdir, sıfat görevi görmez.",
+     "l": 3
+    },
+    {
+     "q": "'Nowe dane przeczą wcześniejszym ustaleniom badaczy.' cümlesindeki 'przeczą' sözcüğüne anlamca en yakın ifade hangisidir?",
+     "o": [
+      "potwierdzają",
+      "uzupełniają",
+      "poprzedzają",
+      "naśladują",
+      "są sprzeczne z"
+     ],
+     "a": 4,
+     "e": "przeczyć (+ celownik) 'çelişmek, yalanlamak' demektir; en yakın karşılığı być sprzecznym z 'ile çelişkili olmak'tır. potwierdzać 'doğrulamak' zıt anlamlıdır; uzupełniać 'tamamlamak', poprzedzać 'önce gelmek', naśladować 'taklit etmek' anlamındadır. Eş anlam sorularında önce sözcüğün yönünü (onay mı, ret mi) belirleyin.",
+     "l": 3
+    },
+    {
+     "q": "Proszę nie ---- okien, w sali jest bardzo duszno.",
+     "o": [
+      "zamykać",
+      "zamknąć",
+      "zamknięty",
+      "zamknąwszy",
+      "zamykając"
+     ],
+     "a": 0,
+     "e": "Olumsuz rica ve yasaklarda Lehçe kural olarak niedokonany görünüşlü mastar kullanır: proszę nie zamykać, proszę nie palić. Proszę nie zamknąć dil bilgisi açısından kabul görmez. Ayrıca olumsuzluk nesneyi dopełniacza çevirir: okien (çoğul genitif). zamknięty sıfat-fiil, zamknąwszy ve zamykając zarf-fiildir.",
+     "l": 3
+    },
+    {
+     "q": "'Yeni yasa geçen hafta parlamento tarafından kabul edildi.' cümlesinin Lehçedeki en doğru karşılığı hangisidir?",
+     "o": [
+      "Nowa ustawa przyjęła parlament w zeszłym tygodniu.",
+      "Parlament przyjmie nową ustawę w przyszłym tygodniu.",
+      "Nowa ustawa jest przyjmowana przez parlamentem.",
+      "Nowa ustawa została przyjęta przez parlament w zeszłym tygodniu.",
+      "Nowej ustawy nie przyjęto w zeszłym tygodniu."
+     ],
+     "a": 3,
+     "e": "Tamamlanmış edilgen zostać + dokonany sıfat-fiil ile verilir: została przyjęta (ustawa dişil). Eyleyen przez + biernik ile gelir: przez parlament. Birinci şık özne ve nesneyi karıştırır; ikincisi gelecek zamandır ve tarihi değiştirir; üçüncüsü süreç bildirir ve przez'den sonra yanlış hâl (narzędnik) kullanır; dördüncüsü olumsuzdur.",
+     "l": 3
+    },
+    {
+     "q": "'W związku z rosnącymi kosztami energii wiele firm ogranicza produkcję.' cümlesinin Türkçedeki en doğru karşılığı hangisidir?",
+     "o": [
+      "Enerji maliyetleri düştüğü için pek çok şirket üretimini artırıyor.",
+      "Pek çok şirket enerji maliyetlerini düşürmek için yeni üretim yöntemleri geliştiriyor.",
+      "Artan enerji maliyetleri nedeniyle pek çok şirket üretimini kısıyor.",
+      "Artan üretim nedeniyle enerji maliyetleri pek çok şirkette yükseliyor.",
+      "Enerji maliyetleri artsa da şirketlerin çoğu üretimi sürdürüyor."
+     ],
+     "a": 2,
+     "e": "w związku z 'nedeniyle, … bağlamında', rosnący 'artan', ograniczać 'sınırlamak, kısmak', wiele firm 'pek çok şirket' demektir. İkinci şık hem yönü hem eylemi tersine çevirir; üçüncüsü amaç ekler; dördüncüsü neden-sonucu ters kurar; beşincisi neden ilişkisini karşıtlığa çevirir. Çeviride neden-sonuç yönü ve fiilin anlamı birlikte kontrol edilir.",
+     "l": 3
+    },
+    {
+     "q": "Chociaż rząd przeznaczył znaczne środki na reformę szkolnictwa, ----.",
+     "o": [
+      "dlatego nauczyciele dostali podwyżki",
+      "ponieważ edukacja jest priorytetem państwa",
+      "jej efekty są na razie skromne",
+      "i właśnie to zapewniło jej sukces",
+      "więc budżet na nią został zwiększony"
+     ],
+     "a": 2,
+     "e": "chociaż 'her ne kadar … -se de' karşıtlık kurar: büyük kaynak ayrılmasına rağmen sonuçlar şimdilik mütevazıdır. dlatego, więc ve i właśnie to sebep-sonuç kurar; ponieważ gerekçe bildirir. Bunlar karşıtlık beklentisini karşılamaz ve chociaż ile başlayan cümleyi mantıksız kılar.",
+     "l": 3
+    },
+    {
+     "q": "Codziennie po szkole pomagam ---- w nauce matematyki.",
+     "o": [
+      "bratu",
+      "brata",
+      "bratem",
+      "brat",
+      "bracie"
+     ],
+     "a": 0,
+     "e": "pomagać 'yardım etmek' fiili celownik (datif) ister: pomagać bratu, pomagać koleżance. Türkçedeki 'kardeşime yardım ediyorum' yapısı burada doğru sezgi verir. brata dopełniacz/biernik, bratem narzędnik, brat yalın, bracie miejscownik/wołacz biçimidir. Datif isteyen diğer fiiller: dziękować, ufać, przeszkadzać, wierzyć.",
+     "l": 1
+    },
+    {
+     "q": "Od dziecka interesuję się ---- sztuki.",
+     "o": [
+      "historię",
+      "historii",
+      "historia",
+      "historio",
+      "historią"
+     ],
+     "a": 4,
+     "e": "interesować się 'ilgilenmek' fiili narzędnik ister: interesować się historią, muzyką. Türkçedeki 'tarihe ilgi duymak' yapısından gelen datif sezgisi burada yanıltıcıdır. historię biernik, historii dopełniacz/celownik/miejscownik, historia yalın, historio wołacz biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "Rząd musi pilnie ---- zdecydowane kroki, aby ograniczyć zanieczyszczenie powietrza.",
+     "o": [
+      "wziąć",
+      "zrobić",
+      "postawić",
+      "podjąć",
+      "dojść"
+     ],
+     "a": 3,
+     "e": "'Adım atmak, önlem almak' resmî Lehçede podjąć kroki / podjąć działania kalıbıyla söylenir (podjąć decyzję 'karar almak' da aynı fiille kurulur). wziąć, zrobić, postawić bu isimle kalıp oluşturmaz; dojść geçişsizdir ve do ister. Türkçedeki 'almak' fiilini birebir çevirmek wziąć şıkkına götürür.",
+     "l": 2
+    },
+    {
+     "q": "Proszę zwrócić ---- na dane w tej tabeli.",
+     "o": [
+      "spojrzenie",
+      "uwagę",
+      "myśl",
+      "udział",
+      "cel"
+     ],
+     "a": 1,
+     "e": "'Dikkat etmek, dikkati çekmek' Lehçede zwrócić uwagę na + biernik kalıbıyla söylenir. spojrzenie 'bakış', myśl 'düşünce', udział 'katılım', cel 'amaç' demektir; hiçbiri zwrócić ile bu anlamı vermez. Kalıp fiil–isim birliktelikleri YDS kelime sorularının çekirdeğidir.",
+     "l": 1
+    },
+    {
+     "q": "---- z regulaminem każdy uczestnik musi się zarejestrować z wyprzedzeniem.",
+     "o": [
+      "Zgodnie",
+      "Według",
+      "Dzięki",
+      "Wbrew",
+      "Odnośnie"
+     ],
+     "a": 0,
+     "e": "Boşluktan sonra z + narzędnik (z regulaminem) gelir; bu yapıyla kalıp oluşturan zarf zgodnie'dir: zgodnie z regulaminem 'yönetmelik uyarınca'. według anlamca yakın olsa da doğrudan dopełniacz ister (według regulaminu), z almaz; dzięki ve wbrew celownik ister; odnośnie do + dopełniacz ile kullanılır. Edat sorularında önce boşluktan sonraki yapıya bakın.",
+     "l": 2
+    },
+    {
+     "q": "Jeśli chodzi o skutki reformy, opinie ekspertów są wyraźnie ----.",
+     "o": [
+      "podzielony",
+      "podzieleni",
+      "podzielone",
+      "podzielona",
+      "podzielonymi"
+     ],
+     "a": 2,
+     "e": "Yüklem sıfatı öznenin cinsiyetine ve sayısına uyar. Özne opinie (çoğul, erkek-şahıs olmayan) olduğu için -e eki gerekir: podzielone 'bölünmüş, farklı'. podzieleni erkek-şahıs çoğulu içindir (eksperci są podzieleni); podzielony eril tekil, podzielona dişil tekil, podzielonymi narzędnik biçimidir. Uyumun özneye göre kurulduğuna dikkat edin, yakındaki ekspertów'e göre değil.",
+     "l": 3
+    },
+    {
+     "q": "Do salonu kupiliśmy nowy, miękki ----, który leży na podłodze przed kanapą.",
+     "o": [
+      "kanapę",
+      "obraz",
+      "sufit",
+      "fotel",
+      "dywan"
+     ],
+     "a": 4,
+     "e": "Lehçede dywan 'halı' demektir; Türkçedeki 'divan' (kanepe) ile karıştırılması tipik bir aldatıcı benzerlik hatasıdır. Cümledeki leży na podłodze 'yerde duruyor' ve przed kanapą 'kanepenin önünde' halıyı işaret eder. kanapa kanepedir ve cümlede zaten geçer; obraz 'tablo' duvarda, sufit 'tavan' yukarıdadır; fotel 'koltuk' yere serilmez. Ayrıca nowy, miękki eril sıfatlardır, kanapę ise dişildir.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "uypl_czytanie",
+   "title": "YDS Lehçe: cloze, cümle tamamlama, paragraf ve okuma",
+   "minutes": 10,
+   "summary": [
+    [
+     "Okuma ağırlıklı sınav",
+     "Lehçe YDS'nin büyük bölümü metin üzerinden sorulur: cloze testleri, cümle tamamlama, çeviri, okuma parçaları, diyalog, anlamca en yakın cümle, paragraf tamamlama ve anlam akışını bozan cümle. Puanı belirleyen, akademik Lehçeyi hızlı ve doğru okuyabilmektir."
+    ],
+    [
+     "Cloze testi",
+     "Kısa akademik metinde numaralı boşluklar bulunur; her biri sözcük anlamı, bağlayıcı, edat-hâl yönetimi, fiil biçimi ya da ilgi zamirinin hâlini sınar. Önce metni boşlukları atlayarak okuyun, sonra boşluğun sağındaki yapıya (do, na, z, od + hâl) bakın."
+    ],
+    [
+     "Bağlayıcılar",
+     "Karşıtlık: ale, jednak, natomiast, z kolei, tymczasem, chociaż, mimo że, mimo + dopełniacz; sebep: bo, ponieważ, gdyż, ze względu na; sonuç: dlatego, więc, zatem, w związku z tym; ekleme: ponadto, poza tym, co więcej; açıklama: czyli, mianowicie, to znaczy."
+    ],
+    [
+     "Cümle tamamlama",
+     "Bağlaç ana cümlenin mantığını belirler: jeśli/jeżeli + gelecek → gelecek, gdyby → -by, chociaż → karşıtlık, ponieważ → sonuç, odkąd → süreklilik. Önce kip ve zaman uyumunu, sonra anlam ilişkisini, en son özne tutarlılığını kontrol edin."
+    ],
+    [
+     "Paragraf ve anlamı bozan cümle",
+     "Gönderme sözcükleri (to, ten, taki, dzięki temu, właśnie dlatego) ve anahtar sözcük tekrarları cümleler arasındaki bağı gösterir. Anlamı bozan cümle aynı genel konuda olabilir ama ana fikre hizmet etmez."
+    ],
+    [
+     "Anlamca en yakın cümle",
+     "Kim, ne yaptı, hangi yönde, ne kadar kesin? sorularını iki cümlede karşılaştırın. wątpliwe, aby; zarówno … jak i; im … tym; nie tylko … ale też gibi yapılar en sık sınananlardır."
+    ],
+    [
+     "Okuma parçası",
+     "Ana fikir, ayrıntı, olumsuz ayrıntı, çıkarım, sözcük anlamı, amaç ve başlık soruları gelir. Önce soruları okuyun, metinde ilgili cümleyi bulun; doğru şık genellikle eş anlamlı yeniden ifadedir."
+    ],
+    [
+     "Diyalog",
+     "Boşluktan sonraki replik belirleyicidir: teşekkür varsa boşlukta yardım, başka seçenek öneriliyorsa ret ve gerekçe olmalıdır. Nezaket kalıpları (niestety, przepraszam, oczywiście, w porządku) tona ipucu verir."
+    ],
+    [
+     "Zaman yönetimi",
+     "Kelime ve dil bilgisi sorularını hızlı geçip okuma parçalarına zaman ayırın; yanlışlar doğruyu götürmediği için hiçbir soruyu boş bırakmayın."
+    ]
+   ],
+   "mustKnow": [
+    "Cloze'da boşluğun sağındaki edat ve hâl (do + dopełniacz, na + biernik) seçeneği çoğu zaman tek başına eler.",
+    "natomiast / z kolei = karşılaştırmalı karşıtlık; jednak = beklenti kırılması; chociaż = her ne kadar.",
+    "ponieważ, gdyż, bo = sebep; dlatego, więc, zatem = sonuç.",
+    "jeżeli + gelecek → ana cümle gelecek; gdyby → ana cümlede -by.",
+    "zarówno … jak i = i … i (ikisi de); nie tylko … ale też = yalnızca değil, … de.",
+    "im …, tym = orantı; neden-sonucu ters kuran şıklara dikkat.",
+    "wątpliwe, aby = mało prawdopodobne, że.",
+    "Doğru şık metindeki bilginin eş anlamlı yeniden ifadesidir; birebir sözcük tekrarı tuzak olabilir.",
+    "wszyscy, zawsze, nigdy, całkowicie gibi aşırı genellemeler çoğunlukla yanlıştır.",
+    "Anlamı bozan cümle konu dışı değil, odak dışıdır; son sırada da olabilir."
+   ],
+   "haps": [
+    {
+     "f": "natomiast ne anlam verir?",
+     "b": "'buna karşılık, ise' — iki durumu karşılaştıran karşıtlık bağlayıcısı",
+     "hot": true
+    },
+    {
+     "f": "wątpliwe, aby … ile eş anlamlı yapı?",
+     "b": "mało prawdopodobne, że … (pek olası değil)",
+     "hot": true
+    },
+    {
+     "f": "Cloze'da ilk adım?",
+     "b": "Metni boşlukları atlayarak oku; sonra boşluğun sağındaki edat-hâl yapısına bak"
+    },
+    {
+     "f": "zarówno … jak i eş anlamlısı?",
+     "b": "i …, i … (hem … hem …)"
+    },
+    {
+     "f": "Anlamı bozan cümleyi nasıl bulursun?",
+     "b": "Gönderme sözcüklerini (to, taki, dzięki temu) izle; ana fikre hizmet etmeyen, zinciri koparan cümle dışarıda"
+    },
+    {
+     "f": "Okuma parçasında başlık sorusu?",
+     "b": "Hem konuyu hem parçanın vardığı yargıyı kapsayan, ayrıntıya sıkışmayan seçenek"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Marnowanie żywności to problem, który (1) ---- zarówno gospodarstw domowych, jak i sklepów. Według szacunków organizacji międzynarodowych znaczna część wyprodukowanej żywności nigdy nie trafia na talerz. (2) ----, jej produkcja pochłania wodę, energię i ziemię. Wiele osób wyrzuca produkty tylko dlatego, że (3) ---- termin podany na opakowaniu. Tymczasem napis „najlepiej spożyć przed” nie oznacza, że po tej dacie produkt jest (4) ---- niebezpieczny. Edukacja konsumentów mogłaby więc znacząco (5) ---- do ograniczenia tego zjawiska.\n\nParçadaki (1) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "dotyczy",
+      "zależy",
+      "wynika",
+      "przyczynia",
+      "polega"
+     ],
+     "a": 0,
+     "e": "Boşluktan sonra dopełniacz hâlinde isimler gelir (gospodarstw domowych, sklepów); dopełniacz isteyen ve 'ilgilendirir, kapsar' anlamı veren fiil dotyczyć'tir. zależeć od, wynikać z, polegać na edatlı fiillerdir ve edat olmadan kullanılamaz; przyczyniać ise się ve do olmadan eksiktir. Cloze'da boşluktan sonraki ismin hâli ilk elemeyi yapar.",
+     "l": 1
+    },
+    {
+     "q": "Marnowanie żywności to problem, który (1) ---- zarówno gospodarstw domowych, jak i sklepów. Według szacunków organizacji międzynarodowych znaczna część wyprodukowanej żywności nigdy nie trafia na talerz. (2) ----, jej produkcja pochłania wodę, energię i ziemię. Wiele osób wyrzuca produkty tylko dlatego, że (3) ---- termin podany na opakowaniu. Tymczasem napis „najlepiej spożyć przed” nie oznacza, że po tej dacie produkt jest (4) ---- niebezpieczny. Edukacja konsumentów mogłaby więc znacząco (5) ---- do ograniczenia tego zjawiska.\n\nParçadaki (2) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Zatem",
+      "Mimo to",
+      "Co więcej",
+      "W przeciwieństwie do tego",
+      "Dlatego"
+     ],
+     "a": 2,
+     "e": "Önceki cümle gıdanın büyük kısmının tabağa ulaşmadığını söyler; bu cümle buna ek bir olumsuzluk ekler (üretimi su, enerji ve toprak tüketir). Ekleme ve güçlendirme bildiren bağlayıcı co więcej 'üstelik'tir. zatem ve dlatego sonuç kurar ve mantığı bozar; mimo to ve w przeciwieństwie do tego karşıtlık bildirir, oysa iki cümle aynı yöndedir.",
+     "l": 2
+    },
+    {
+     "q": "Marnowanie żywności to problem, który (1) ---- zarówno gospodarstw domowych, jak i sklepów. Według szacunków organizacji międzynarodowych znaczna część wyprodukowanej żywności nigdy nie trafia na talerz. (2) ----, jej produkcja pochłania wodę, energię i ziemię. Wiele osób wyrzuca produkty tylko dlatego, że (3) ---- termin podany na opakowaniu. Tymczasem napis „najlepiej spożyć przed” nie oznacza, że po tej dacie produkt jest (4) ---- niebezpieczny. Edukacja konsumentów mogłaby więc znacząco (5) ---- do ograniczenia tego zjawiska.\n\nParçadaki (3) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "upływający",
+      "upłynąwszy",
+      "upłynąłby",
+      "upłynąć",
+      "upłynął"
+     ],
+     "a": 4,
+     "e": "że'den sonra çekimli bir yüklem gerekir ve özne termin'dir (eril, tekil): upłynął termin 'süre doldu'. upływający sıfat-fiil, upłynąwszy zarf-fiil, upłynąć mastardır; upłynąłby koşul kipidir ve olgu bildiren bu cümleye uymaz. Yüklemi eksik boşluklarda özne-yüklem uyumunu kontrol edin.",
+     "l": 2
+    },
+    {
+     "q": "Marnowanie żywności to problem, który (1) ---- zarówno gospodarstw domowych, jak i sklepów. Według szacunków organizacji międzynarodowych znaczna część wyprodukowanej żywności nigdy nie trafia na talerz. (2) ----, jej produkcja pochłania wodę, energię i ziemię. Wiele osób wyrzuca produkty tylko dlatego, że (3) ---- termin podany na opakowaniu. Tymczasem napis „najlepiej spożyć przed” nie oznacza, że po tej dacie produkt jest (4) ---- niebezpieczny. Edukacja konsumentów mogłaby więc znacząco (5) ---- do ograniczenia tego zjawiska.\n\nParçadaki (4) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "dopiero",
+      "od razu",
+      "bynajmniej",
+      "nigdy",
+      "oby"
+     ],
+     "a": 1,
+     "e": "Cümle tarihin geçmesinin ürünü 'hemen, otomatik olarak' tehlikeli yapmadığını söyler: nie oznacza, że produkt jest od razu niebezpieczny. dopiero 'ancak, ancak o zaman' anlamıyla mantığı bozar; bynajmniej 'hiç de değil' olumsuzluğu ikiye katlar; nigdy anlamı tersine çevirir; oby bir dilek parçacığıdır ve yan cümleye uymaz.",
+     "l": 1
+    },
+    {
+     "q": "Marnowanie żywności to problem, który (1) ---- zarówno gospodarstw domowych, jak i sklepów. Według szacunków organizacji międzynarodowych znaczna część wyprodukowanej żywności nigdy nie trafia na talerz. (2) ----, jej produkcja pochłania wodę, energię i ziemię. Wiele osób wyrzuca produkty tylko dlatego, że (3) ---- termin podany na opakowaniu. Tymczasem napis „najlepiej spożyć przed” nie oznacza, że po tej dacie produkt jest (4) ---- niebezpieczny. Edukacja konsumentów mogłaby więc znacząco (5) ---- do ograniczenia tego zjawiska.\n\nParçadaki (5) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "przyczynić",
+      "zapobiec",
+      "wpłynąć",
+      "przyczynić się",
+      "zależeć"
+     ],
+     "a": 3,
+     "e": "Boşluktan sonraki do ograniczenia yapısı przyczynić się do + dopełniacz kalıbını gösterir; się olmadan (przyczynić) fiil eksiktir. zapobiec celownik ister ve do almaz (zapobiec zjawisku); wpłynąć na + biernik ile kullanılır; zależeć od ister ve 'bağlı olmak' anlamı verir. Anlam ve edat yönetimi birlikte sınanıyor.",
+     "l": 3
+    },
+    {
+     "q": "Biblioteki publiczne, (1) ---- jeszcze niedawno kojarzono głównie z wypożyczaniem książek, zmieniają swój charakter. Dziś organizują warsztaty, spotkania autorskie i kursy komputerowe dla seniorów. (2) ---- liczba wypożyczeń w niektórych miastach spada, liczba odwiedzających rośnie. Bibliotekarze podkreślają, że chodzi nie (3) ---- o dostęp do książek, ale o tworzenie miejsca spotkań. Taka zmiana wymaga jednak (4) ---- finansowania i przeszkolenia personelu.\n\nParçadaki (1) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "którymi",
+      "które",
+      "którym",
+      "która",
+      "których"
+     ],
+     "a": 1,
+     "e": "İlgi zamiri biblioteki (çoğul, erkek-şahıs olmayan) ismine gönderme yapar ve yan cümlede kojarzono fiilinin biernik nesnesidir: które kojarzono. którymi narzędnik, którym celownik, których dopełniacz/miejscownik biçimidir; która tekil dişildir. İlgi zamirinde sayı-cinsiyet gönderilen isimden, hâl yan cümledeki görevden gelir.",
+     "l": 2
+    },
+    {
+     "q": "Biblioteki publiczne, (1) ---- jeszcze niedawno kojarzono głównie z wypożyczaniem książek, zmieniają swój charakter. Dziś organizują warsztaty, spotkania autorskie i kursy komputerowe dla seniorów. (2) ---- liczba wypożyczeń w niektórych miastach spada, liczba odwiedzających rośnie. Bibliotekarze podkreślają, że chodzi nie (3) ---- o dostęp do książek, ale o tworzenie miejsca spotkań. Taka zmiana wymaga jednak (4) ---- finansowania i przeszkolenia personelu.\n\nParçadaki (2) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Ponieważ",
+      "Dlatego",
+      "Żeby",
+      "Zatem",
+      "Chociaż"
+     ],
+     "a": 4,
+     "e": "Ödünç alma sayısının düşmesi ile ziyaretçi sayısının artması zıt yöndeki iki olgudur; bunları bağlayan bağlaç chociaż 'her ne kadar … -se de'dir. ponieważ sebep, dlatego ve zatem sonuç, żeby amaç bildirir; hiçbiri zıt yönlü iki olguyu mantıklı bağlamaz.",
+     "l": 1
+    },
+    {
+     "q": "Biblioteki publiczne, (1) ---- jeszcze niedawno kojarzono głównie z wypożyczaniem książek, zmieniają swój charakter. Dziś organizują warsztaty, spotkania autorskie i kursy komputerowe dla seniorów. (2) ---- liczba wypożyczeń w niektórych miastach spada, liczba odwiedzających rośnie. Bibliotekarze podkreślają, że chodzi nie (3) ---- o dostęp do książek, ale o tworzenie miejsca spotkań. Taka zmiana wymaga jednak (4) ---- finansowania i przeszkolenia personelu.\n\nParçadaki (3) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "tylko",
+      "dopiero",
+      "jeszcze",
+      "już",
+      "zaledwie"
+     ],
+     "a": 0,
+     "e": "Cümlede nie tylko …, ale (także) 'yalnızca … değil, … de' kalıbı kurulmaktadır: chodzi nie tylko o dostęp do książek, ale o tworzenie miejsca spotkań. dopiero, jeszcze, już ve zaledwie bu kalıbın parçası değildir ve ale ile kurulan ikinci öğeyi anlamsız bırakır. Çift bağlaçları (nie tylko … ale też, zarówno … jak i, ani … ani) parça olarak tanıyın.",
+     "l": 3
+    },
+    {
+     "q": "Biblioteki publiczne, (1) ---- jeszcze niedawno kojarzono głównie z wypożyczaniem książek, zmieniają swój charakter. Dziś organizują warsztaty, spotkania autorskie i kursy komputerowe dla seniorów. (2) ---- liczba wypożyczeń w niektórych miastach spada, liczba odwiedzających rośnie. Bibliotekarze podkreślają, że chodzi nie (3) ---- o dostęp do książek, ale o tworzenie miejsca spotkań. Taka zmiana wymaga jednak (4) ---- finansowania i przeszkolenia personelu.\n\nParçadaki (4) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "dodatkowe",
+      "dodatkowym",
+      "dodatkowemu",
+      "dodatkowego",
+      "dodatkowa"
+     ],
+     "a": 3,
+     "e": "wymagać 'gerektirmek' fiili dopełniacz ister: wymagać finansowania. Sıfat ismin hâline uyar: dodatkowego finansowania (nötr, tekil, dopełniacz). dodatkowe yalın/biernik, dodatkowym narzędnik/miejscownik, dodatkowemu celownik, dodatkowa dişil yalın biçimidir. Bu boşluk hâl yönetimi ile sıfat uyumunu birlikte sınar.",
+     "l": 2
+    },
+    {
+     "q": "Ponieważ autobus spóźnił się prawie o pół godziny, ----.",
+     "o": [
+      "przyjechałem wcześniej niż zwykle",
+      "bilety były bardzo tanie",
+      "nie zdążyłem na początek wykładu",
+      "chociaż zdążyłem na wykład",
+      "zawsze jeżdżę tramwajem"
+     ],
+     "a": 2,
+     "e": "ponieważ sebep bildirir; otobüsün gecikmesinin mantıklı sonucu dersin başına yetişememektir. Erken varmak sonuçla çelişir; biletlerin ucuzluğu ve tramvay alışkanlığı ilgisizdir; chociaż ile başlayan parça ana cümle değil ikinci bir yan cümledir ve yapıyı tamamlamaz.",
+     "l": 1
+    },
+    {
+     "q": "Jeżeli miasto nie rozbuduje sieci ścieżek rowerowych, ----.",
+     "o": [
+      "rowerzyści już wcześniej z nich zrezygnowali",
+      "ruch samochodowy zmalał w zeszłym roku",
+      "korki w centrum będą się nasilać",
+      "to ścieżki byłyby zbyt szerokie",
+      "mieszkańcy chętniej jeździliby rowerem"
+     ],
+     "a": 2,
+     "e": "jeżeli + gelecek zaman (nie rozbuduje) gerçek bir koşul kurar; ana cümle de gelecek zamanda ve koşulun mantıklı sonucu olmalıdır: trafik sıkışıklığı artacaktır. Geçmiş zamanlı şıklar zaman uyumunu bozar; by'li şıklar gerçek dışı koşula aittir; 'daha çok bisiklete binerlerdi' ayrıca mantığı tersine çevirir.",
+     "l": 2
+    },
+    {
+     "q": "----, coraz mniej osób kupuje płyty CD.",
+     "o": [
+      "Odkąd pojawiły się serwisy streamingowe",
+      "Dzięki temu że płyty potaniały",
+      "Chociaż sprzedaż płyt stale rośnie",
+      "Żeby płyty stały się popularniejsze",
+      "Gdyby płyty były darmowe"
+     ],
+     "a": 0,
+     "e": "Ana cümle süregelen bir azalmayı anlatır; bunu başlatan zaman noktası odkąd 'den beri' ile verilir. Ucuzlama düşüşü açıklamaz; chociaż'lı şık ana cümleyle çelişir; żeby amaç bildirir ve olguyla bağ kurmaz; gdyby gerçek dışı koşuldur ve şimdiki zamanlı olgusal cümleye uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Autorzy raportu zastrzegają, że ich wnioski mają charakter wstępny, ----.",
+     "o": [
+      "ponieważ wyniki w pełni potwierdziły hipotezę",
+      "bo zostały już powszechnie zaakceptowane",
+      "gdyż nikt nie kwestionował metody",
+      "mimo że badanie trwało zaledwie tydzień",
+      "gdyż badanie objęło jedynie dwa województwa"
+     ],
+     "a": 4,
+     "e": "Sonuçların 'ön nitelikte' olduğu çekincesi bir sınırlılıkla gerekçelendirilmelidir: araştırma yalnızca iki ili kapsamıştır. Hipotezin tamamen doğrulanması ve genel kabul görme çekinceyi değil güveni destekler; yöntemin sorgulanmaması bir sınırlılık değildir; mimo że karşıtlık kurar ama 'yalnızca bir hafta sürdü' zaten bir sınırlılıktır, mantık bozulur.",
+     "l": 3
+    },
+    {
+     "q": "W przeciwieństwie do większości swoich rówieśników, ----.",
+     "o": [
+      "rówieśnicy Marty spędzają dużo czasu w internecie",
+      "Marta, podobnie jak oni, codziennie publikuje zdjęcia",
+      "wszyscy nastolatkowie zachowują się tak samo",
+      "Marta w ogóle nie korzysta z mediów społecznościowych",
+      "jej koledzy nie korzystają z mediów społecznościowych"
+     ],
+     "a": 3,
+     "e": "w przeciwieństwie do swoich rówieśników grubunun öznesi ana cümlenin öznesiyle aynı kişi olmalı (swoich dönüşlü iyelik zamiri bunu gösterir) ve ondan farklı bir davranış anlatmalıdır. Akranları özne yapan şıklar mantıksal özneyi kaydırır; podobnie jak oni karşıtlıkla çelişir; 'hepsi aynı davranır' farkı ortadan kaldırır.",
+     "l": 3
+    },
+    {
+     "q": "Uczę się języka polskiego, ----.",
+     "o": [
+      "ponieważ wczoraj",
+      "żeby studiować w Warszawie",
+      "gdybym miał więcej czasu",
+      "że jest bardzo trudny",
+      "mimo"
+     ],
+     "a": 1,
+     "e": "Amaç bildiren żeby + mastar yapısı ('Varşova'da okumak için') eksiksiz ve anlamlı bir tamamlama sağlar. ponieważ wczoraj ve mimo yarım kalır; gdybym gerçek dışı koşuldur ve olgusal ana cümleyle uyumsuzdur; że-cümlesi uczyć się fiiline bağlanamaz.",
+     "l": 1
+    },
+    {
+     "q": "'Wątpliwe, aby ta reforma przyniosła szybkie efekty.' cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Mało prawdopodobne, że reforma szybko przyniesie rezultaty.",
+      "Reforma na pewno przyniesie szybkie efekty.",
+      "Reforma już przyniosła szybkie efekty.",
+      "Bez reformy efekty będą szybkie.",
+      "Efekty reformy pojawią się najwcześniej za rok."
+     ],
+     "a": 0,
+     "e": "wątpliwe, aby 'pek olası değil' kuşkulu bir olumsuz beklenti bildirir; en yakın karşılığı mało prawdopodobne, że'dir. na pewno kesinlik bildirerek anlamı tersine çevirir; już przyniosła tamamlanmış olgu yapar; 'reform olmadan' koşulu yeni bilgi ekler; 'en erken bir yıl sonra' metinde olmayan bir süre ekler.",
+     "l": 2
+    },
+    {
+     "q": "'Zarówno mieszkańcy, jak i radni sprzeciwili się budowie parkingu.' cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Tylko radni poparli budowę parkingu.",
+      "Mieszkańcy, w przeciwieństwie do radnych, poparli parking.",
+      "Budowa parkingu spotkała się z oporem i mieszkańców, i radnych.",
+      "Radni zbudowali parking wbrew mieszkańcom.",
+      "Mieszkańcy protestowali, a radni milczeli."
+     ],
+     "a": 2,
+     "e": "zarówno …, jak i 'hem … hem' iki grubu aynı tutumda birleştirir; i …, i yapısı aynı ilişkiyi verir. Diğer şıklar gruplardan birini ayırır (tylko, w przeciwieństwie do, a … milczeli) ya da metinde olmayan bir eylem ekler (zbudowali). Anlam eşdeğerliğinde kim, ne, hangi yön üçlüsünü karşılaştırın.",
+     "l": 3
+    },
+    {
+     "q": "'Im dłużej zwlekamy z decyzją, tym wyższe będą jej koszty.' cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Koszty maleją wraz z upływem czasu.",
+      "Decyzja jest odkładana z powodu wysokich kosztów.",
+      "Niskie koszty pozwalają szybko podjąć decyzję.",
+      "Koszty wzrosły, gdy tylko podjęto decyzję.",
+      "Odkładanie decyzji podniesie jej koszty."
+     ],
+     "a": 4,
+     "e": "im …, tym 'ne kadar … o kadar' orantı kurar: erteleme uzadıkça maliyet artar. Doğru şık bunu isimleştirerek verir. Birinci şık yönü tersine çevirir; ikinci şık neden-sonucu ters kurar (yüksek maliyet yüzünden erteleniyor); son iki şık metinde olmayan olgular ekler.",
+     "l": 3
+    },
+    {
+     "q": "Polski alfabet zawiera kilka liter, których nie ma w podstawowym alfabecie łacińskim, na przykład ą, ę, ł czy ż. ----. Dzięki temu można odróżnić na przykład słowa „laska” i „łaska”.",
+     "o": [
+      "Litery te zostały usunięte z pisowni w XX wieku",
+      "Znaki diakrytyczne zmieniają wymowę i znaczenie wyrazów",
+      "W tekstach naukowych używa się wyłącznie liter łacińskich",
+      "Wszystkie te litery wymawia się tak samo jak ich odpowiedniki bez znaków",
+      "Dlatego Polacy rzadko piszą odręcznie"
+     ],
+     "a": 1,
+     "e": "Boşluktan sonraki dzięki temu 'bu sayede' cümlesi, iki sözcüğün (laska 'baston', łaska 'lütuf') ayırt edilebildiğini söyler; demek ki boşlukta bu ayrımı sağlayan işlev, yani işaretli harflerin telaffuzu ve anlamı değiştirmesi anlatılmalıdır. Harflerin kaldırıldığı ya da aynı okunduğu iddiaları örnekle çelişir; bilimsel metin ve el yazısı konudan sapar.",
+     "l": 1
+    },
+    {
+     "q": "Regularna aktywność fizyczna wpływa nie tylko na kondycję, lecz także na pracę mózgu. Podczas wysiłku zwiększa się przepływ krwi, a wraz z nim dopływ tlenu do komórek nerwowych. ----. Właśnie dlatego niektóre szkoły wprowadzają krótkie przerwy ruchowe między lekcjami.",
+     "o": [
+      "Jednak ruch nie ma żadnego wpływu na koncentrację",
+      "Większość uczniów woli lekcje popołudniowe",
+      "Dlatego lepiej uczyć się w nocy niż ćwiczyć",
+      "W efekcie uczniowie łatwiej skupiają uwagę i lepiej zapamiętują materiał",
+      "Sportowcy zawodowi trenują zwykle dwa razy dziennie"
+     ],
+     "a": 3,
+     "e": "Boşluk, beyne giden oksijenin artması ile okulların hareket molası vermesi arasında köprü kurmalıdır: bunun sonucunda öğrenciler daha kolay odaklanır ve daha iyi hatırlar; właśnie dlatego bu sonuca dayanır. 'Hiç etkisi yok' akışla çelişir; öğleden sonra dersleri ve profesyonel sporcular konudan sapar; 'gece çalışmak' paragrafın sonucuna terstir.",
+     "l": 3
+    },
+    {
+     "q": "(I) Lasy odgrywają kluczową rolę w regulowaniu klimatu. (II) Drzewa pochłaniają dwutlenek węgla i magazynują go w drewnie oraz w glebie. (III) Grzybobranie jest w Polsce popularną jesienną rozrywką. (IV) Wycinka lasów sprawia, że zgromadzony węgiel wraca do atmosfery. (V) Dlatego ochrona istniejących drzewostanów jest równie ważna jak sadzenie nowych.\n\nParçada anlam akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Paragraf ormanların iklimi düzenlemedeki rolünü, karbon depolamayı ve ağaç kesiminin sonucunu anlatır; (V) bundan bir sonuç çıkarır. (III) mantar toplamanın popüler bir sonbahar etkinliği olduğunu söyler; ormanla ilgilidir ama iklim ve karbon odağına hizmet etmez ve (II) ile (IV) arasındaki neden-sonuç zincirini keser.",
+     "l": 2
+    },
+    {
+     "q": "(I) W kilku krajach testowano czterodniowy tydzień pracy. (II) Uczestnicy eksperymentów często deklarowali mniejsze zmęczenie i lepszą równowagę między pracą a życiem prywatnym. (III) Firmy obawiały się jednak spadku wydajności. (IV) W wielu przypadkach wydajność utrzymała się na podobnym poziomie. (V) Pierwsze związki zawodowe zaczęły powstawać w okresie rewolucji przemysłowej.\n\nParçada anlam akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Paragraf dört günlük çalışma haftası denemelerini, katılımcıların deneyimini, firmaların kaygısını ve verimliliğin korunduğunu anlatır. (V) sendikaların tarihine geçer; çalışma hayatıyla ilgili olduğu için uyumlu görünür ama paragrafın odağına hizmet etmez. Anlamı bozan cümle son sırada da olabilir; her cümleyi ana fikre göre sınayın.",
+     "l": 3
+    },
+    {
+     "q": "— Przepraszam, czy wie pani, gdzie jest sala numer 205?\n— ----\n— Dziękuję bardzo, już tam idę.",
+     "o": [
+      "Nie, nigdy nie byłam w Krakowie.",
+      "Tak, na drugim piętrze, zaraz obok windy.",
+      "Dziękuję, nie jestem głodna.",
+      "Oczywiście, zawsze jeżdżę rowerem.",
+      "Nie, nie lubię czytać książek."
+     ],
+     "a": 1,
+     "e": "Son replik teşekkür eder ve oraya gittiğini söyler; demek ki boşlukta salonun yeri tarif edilmelidir. Diğer şıklar soruya ilgisiz yanıtlar verir ve son repliği anlamsız bırakır. Diyalog tamamlamada boşluktan sonraki replik boşluğun işlevini (yanıt, ret, özür) gösterir.",
+     "l": 1
+    },
+    {
+     "q": "— Może przełożymy zebranie na czwartek?\n— ----\n— W porządku, w takim razie spróbujmy w piątek rano.",
+     "o": [
+      "Świetnie, czwartek bardzo mi odpowiada.",
+      "Zebranie odbyło się już w poniedziałek.",
+      "Nigdy nie chodzę na zebrania.",
+      "Pana propozycja dotarła do nas w piątek.",
+      "Niestety, w czwartek przez cały dzień jestem w delegacji."
+     ],
+     "a": 4,
+     "e": "Son replik başka bir gün önerir (w takim razie spróbujmy w piątek); bu, perşembenin uygun olmadığını gösterir. 'Perşembe çok uygun' yeni öneriyi gereksiz kılar; toplantının yapılmış olması ya da hiç katılmama yeni gün önerisiyle çelişir; önerinin cuma ulaştığı bilgisi ilgisizdir.",
+     "l": 2
+    },
+    {
+     "q": "Ogrody społeczne, czyli wspólnie uprawiane działki w środku miast, jeszcze kilkanaście lat temu były w Polsce rzadkością. Dziś powstają w wielu dużych miastach, często na nieużytkach między blokami. Ich zwolennicy podkreślają, że korzyści wykraczają daleko poza świeże warzywa: ogrody integrują sąsiadów, uczą dzieci, skąd bierze się jedzenie, i poprawiają mikroklimat osiedli. Sceptycy zwracają uwagę, że wiele inicjatyw upada po jednym lub dwóch sezonach, gdy entuzjazm założycieli słabnie. Doświadczenia udanych projektów pokazują, że kluczowe są jasne zasady współpracy oraz wsparcie samorządu, na przykład w postaci dostępu do wody.\n\nParçanın ana fikri hangisidir?",
+     "o": [
+      "Ogrody społeczne przynoszą wiele korzyści, ale ich trwałość zależy od organizacji i wsparcia.",
+      "Ogrody społeczne służą wyłącznie produkcji warzyw.",
+      "Ogrody społeczne istnieją w Polsce od kilkuset lat.",
+      "Samorządy zakazują tworzenia ogrodów między blokami.",
+      "Wszystkie ogrody społeczne upadają po jednym sezonie."
+     ],
+     "a": 0,
+     "e": "Parça bahçelerin yaygınlaştığını, yararlarını, şüphecilerin eleştirisini ve başarılı projelerin koşullarını anlatır; doğru şık bu dengeyi kapsar. 'Yalnızca sebze' metindeki 'çok ötesine geçer' ifadesiyle çelişir; 'yüzyıllardır var' 'birkaç yıl önce nadirdi' bilgisine terstir; yasak bilgisi metinde yoktur; 'hepsi' aşırı genellemedir (metin wiele inicjatyw der).",
+     "l": 2
+    },
+    {
+     "q": "Ogrody społeczne, czyli wspólnie uprawiane działki w środku miast, jeszcze kilkanaście lat temu były w Polsce rzadkością. Dziś powstają w wielu dużych miastach, często na nieużytkach między blokami. Ich zwolennicy podkreślają, że korzyści wykraczają daleko poza świeże warzywa: ogrody integrują sąsiadów, uczą dzieci, skąd bierze się jedzenie, i poprawiają mikroklimat osiedli. Sceptycy zwracają uwagę, że wiele inicjatyw upada po jednym lub dwóch sezonach, gdy entuzjazm założycieli słabnie. Doświadczenia udanych projektów pokazują, że kluczowe są jasne zasady współpracy oraz wsparcie samorządu, na przykład w postaci dostępu do wody.\n\nHangisi parçada ogrody społeczne'nin yararları arasında anılmamıştır?",
+     "o": [
+      "Integracja sąsiadów.",
+      "Edukacja dzieci.",
+      "Poprawa mikroklimatu.",
+      "Obniżenie czynszów w okolicznych mieszkaniach.",
+      "Dostęp do świeżych warzyw."
+     ],
+     "a": 3,
+     "e": "Metin taze sebzeyi, komşuları kaynaştırmayı, çocuklara gıdanın kaynağını öğretmeyi ve mikroklimayı iyileştirmeyi sayar. Kiraların düşmesi hiçbir yerde geçmez. Olumsuz ayrıntı sorularında her şıkkı metinde tek tek doğrulayın; metinde olan dört şıkkı eleyince kalan cevaptır.",
+     "l": 2
+    },
+    {
+     "q": "Ogrody społeczne, czyli wspólnie uprawiane działki w środku miast, jeszcze kilkanaście lat temu były w Polsce rzadkością. Dziś powstają w wielu dużych miastach, często na nieużytkach między blokami. Ich zwolennicy podkreślają, że korzyści wykraczają daleko poza świeże warzywa: ogrody integrują sąsiadów, uczą dzieci, skąd bierze się jedzenie, i poprawiają mikroklimat osiedli. Sceptycy zwracają uwagę, że wiele inicjatyw upada po jednym lub dwóch sezonach, gdy entuzjazm założycieli słabnie. Doświadczenia udanych projektów pokazują, że kluczowe są jasne zasady współpracy oraz wsparcie samorządu, na przykład w postaci dostępu do wody.\n\nParçadan hangisi çıkarılabilir?",
+     "o": [
+      "Wsparcie samorządu szkodzi ogrodom społecznym.",
+      "Sceptycy całkowicie sprzeciwiają się ogrodom społecznym.",
+      "Sam entuzjazm założycieli nie wystarcza, by ogród przetrwał wiele lat.",
+      "Ogrody społeczne powstają wyłącznie na wsiach.",
+      "Ogrody bez dostępu do wody działają najlepiej."
+     ],
+     "a": 2,
+     "e": "Metin, girişimlerin kurucuların hevesi azalınca çöktüğünü ve başarı için kurallar ile belediye desteğinin gerektiğini söyler; bundan hevesin tek başına yetmediği çıkar. Belediye desteğinin zararı ve susuzluğun yararı metne terstir; şüphecilerin 'tamamen karşı' olduğu aşırı çıkarımdır; bahçeler şehirlerde kurulur.",
+     "l": 3
+    },
+    {
+     "q": "Ogrody społeczne, czyli wspólnie uprawiane działki w środku miast, jeszcze kilkanaście lat temu były w Polsce rzadkością. Dziś powstają w wielu dużych miastach, często na nieużytkach między blokami. Ich zwolennicy podkreślają, że korzyści wykraczają daleko poza świeże warzywa: ogrody integrują sąsiadów, uczą dzieci, skąd bierze się jedzenie, i poprawiają mikroklimat osiedli. Sceptycy zwracają uwagę, że wiele inicjatyw upada po jednym lub dwóch sezonach, gdy entuzjazm założycieli słabnie. Doświadczenia udanych projektów pokazują, że kluczowe są jasne zasady współpracy oraz wsparcie samorządu, na przykład w postaci dostępu do wody.\n\nParçadaki «wykraczają daleko poza» ifadesine anlamca en yakın seçenek hangisidir?",
+     "o": [
+      "są ograniczone do",
+      "zależą wyłącznie od",
+      "są znacznie szersze niż",
+      "są sprzeczne z",
+      "pochodzą z"
+     ],
+     "a": 2,
+     "e": "wykraczać poza coś 'bir şeyin sınırını aşmak' demektir; daleko ile 'çok ötesine geçer' anlamı kazanır: yararlar taze sebzeden çok daha geniştir. są ograniczone do anlamı tersine çevirir; zależą wyłącznie od, są sprzeczne z ve pochodzą z farklı ilişkiler kurar.",
+     "l": 1
+    },
+    {
+     "q": "Fałszywe informacje rozprzestrzeniają się w sieci szybciej niż sprostowania. Badacze tłumaczą to tym, że nieprawdziwe wiadomości są często bardziej zaskakujące i silniej poruszają emocje, a więc chętniej je udostępniamy. Platformy internetowe próbują reagować, oznaczając podejrzane treści lub ograniczając ich zasięg. Krytycy zauważają jednak, że takie działania przychodzą zwykle za późno, gdy nieprawdziwa informacja zdążyła już dotrzeć do milionów odbiorców. Dlatego coraz więcej specjalistów stawia na tak zwaną profilaktykę: uczenie użytkowników, jak rozpoznawać typowe techniki manipulacji, zanim się z nimi zetkną.\n\nParçanın yazılış amacı nedir?",
+     "o": [
+      "Wyjaśnić, dlaczego dezinformacja się szerzy, i przedstawić sposoby przeciwdziałania jej.",
+      "Zachęcić czytelników do częstszego udostępniania wiadomości.",
+      "Udowodnić, że platformy internetowe skutecznie rozwiązały problem.",
+      "Opisać historię powstania internetu.",
+      "Skrytykować badaczy za brak zainteresowania tematem."
+     ],
+     "a": 0,
+     "e": "Parça yanlış bilginin neden hızlı yayıldığını açıklar, platformların önlemlerini ve eleştirileri verir, sonunda önleyici eğitimi önerir. Paylaşımı teşvik etmek metne terstir; platformların sorunu çözdüğü eleştirmenlerin görüşüyle çelişir; internet tarihi konu dışıdır; araştırmacılar eleştirilmez, tersine açıklamaları aktarılır.",
+     "l": 2
+    },
+    {
+     "q": "Fałszywe informacje rozprzestrzeniają się w sieci szybciej niż sprostowania. Badacze tłumaczą to tym, że nieprawdziwe wiadomości są często bardziej zaskakujące i silniej poruszają emocje, a więc chętniej je udostępniamy. Platformy internetowe próbują reagować, oznaczając podejrzane treści lub ograniczając ich zasięg. Krytycy zauważają jednak, że takie działania przychodzą zwykle za późno, gdy nieprawdziwa informacja zdążyła już dotrzeć do milionów odbiorców. Dlatego coraz więcej specjalistów stawia na tak zwaną profilaktykę: uczenie użytkowników, jak rozpoznawać typowe techniki manipulacji, zanim się z nimi zetkną.\n\nParçaya göre yanlış haberler neden daha sık paylaşılır?",
+     "o": [
+      "Bo są krótsze od sprostowań.",
+      "Bo platformy je promują.",
+      "Bo pochodzą od ekspertów.",
+      "Bo są publikowane wieczorem.",
+      "Bo są bardziej zaskakujące i silniej wywołują emocje."
+     ],
+     "a": 4,
+     "e": "Metin araştırmacıların açıklamasını açıkça verir: yanlış haberler daha şaşırtıcıdır ve duyguları daha güçlü harekete geçirir. Doğru şık bunun eş anlamlı yeniden ifadesidir (poruszają emocje → wywołują emocje). Uzunluk, platform desteği, uzman kaynağı ve yayın saati metinde geçmez; platformlar tersine bu içerikleri sınırlamaya çalışır.",
+     "l": 1
+    },
+    {
+     "q": "Fałszywe informacje rozprzestrzeniają się w sieci szybciej niż sprostowania. Badacze tłumaczą to tym, że nieprawdziwe wiadomości są często bardziej zaskakujące i silniej poruszają emocje, a więc chętniej je udostępniamy. Platformy internetowe próbują reagować, oznaczając podejrzane treści lub ograniczając ich zasięg. Krytycy zauważają jednak, że takie działania przychodzą zwykle za późno, gdy nieprawdziwa informacja zdążyła już dotrzeć do milionów odbiorców. Dlatego coraz więcej specjalistów stawia na tak zwaną profilaktykę: uczenie użytkowników, jak rozpoznawać typowe techniki manipulacji, zanim się z nimi zetkną.\n\nEleştirmenlere göre platformların önlemlerinin temel sorunu nedir?",
+     "o": [
+      "Są zbyt kosztowne dla użytkowników.",
+      "Usuwają prawdziwe informacje.",
+      "Dotyczą tylko jednego kraju.",
+      "Są wprowadzane zbyt późno, gdy fałszywa treść już się rozeszła.",
+      "Są całkowicie nieskuteczne w każdej sytuacji."
+     ],
+     "a": 3,
+     "e": "Eleştirmenlerin görüşü takie działania przychodzą zwykle za późno cümlesindedir: önlemler, yanlış bilgi milyonlara ulaştıktan sonra gelir. Maliyet, doğru bilgilerin silinmesi ve tek ülke sınırı metinde yoktur; 'her durumda tamamen etkisiz' metnin ölçülü ifadesini (zwykle) aşırı genelleştirir.",
+     "l": 3
+    },
+    {
+     "q": "Fałszywe informacje rozprzestrzeniają się w sieci szybciej niż sprostowania. Badacze tłumaczą to tym, że nieprawdziwe wiadomości są często bardziej zaskakujące i silniej poruszają emocje, a więc chętniej je udostępniamy. Platformy internetowe próbują reagować, oznaczając podejrzane treści lub ograniczając ich zasięg. Krytycy zauważają jednak, że takie działania przychodzą zwykle za późno, gdy nieprawdziwa informacja zdążyła już dotrzeć do milionów odbiorców. Dlatego coraz więcej specjalistów stawia na tak zwaną profilaktykę: uczenie użytkowników, jak rozpoznawać typowe techniki manipulacji, zanim się z nimi zetkną.\n\nParça için en uygun başlık hangisidir?",
+     "o": [
+      "Jak szybko zdobyć popularność w sieci",
+      "Dezinformacja: dlaczego lepiej zapobiegać, niż prostować",
+      "Historia prasy drukowanej",
+      "Platformy internetowe bez wad",
+      "Dlaczego emocje są zawsze szkodliwe"
+     ],
+     "a": 1,
+     "e": "Başlık hem konuyu (dezenformasyon) hem de parçanın vardığı yargıyı (sonradan düzeltmek yerine önleyici eğitim) yansıtmalıdır. Popülerlik ve basılı basın tarihi konu dışıdır; 'kusursuz platformlar' eleştirilerle çelişir; duyguların 'her zaman zararlı' olduğu aşırı genellemedir ve metnin konusu değildir.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}
