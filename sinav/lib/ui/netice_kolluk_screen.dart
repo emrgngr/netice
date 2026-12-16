@@ -13,6 +13,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../core/content.dart';
+import '../core/flavor.dart';
 import '../core/kolluk_basucu.dart';
 import '../core/kolluk_kutuphane.dart';
 import '../core/kolluk_rehber.dart';
@@ -45,7 +46,7 @@ void _push(BuildContext context, Widget w) => Navigator.of(context).push(Materia
 enum KollukSekme { basla, teskilat, hatalar, mevzuat, kutuphane, anlatim, hap, soru, sozluk, kariyer }
 
 String _sekmeAdi(KollukSekme s) => switch (s) {
-      KollukSekme.basla => tr('Başla'),
+      KollukSekme.basla => AppFlavor.kolluk ? tr('Görev yolu') : tr('Başla'),
       KollukSekme.teskilat => tr('Teşkilatlar'),
       KollukSekme.hatalar => tr('Hatalar ve yanlışlar'),
       KollukSekme.mevzuat => tr('Mevzuat'),
@@ -75,21 +76,47 @@ List<Exam> get kollukSinavlari => [for (final e in Content.exams) if (e.group ==
 
 class NeticeKollukScreen extends StatelessWidget {
   final KollukSekme sekme;
-  const NeticeKollukScreen({super.key, this.sekme = KollukSekme.basla});
+
+  /// Gösterilecek sekmeler (boşsa hepsi). Netice Kolluk uygulamasında alt
+  /// menünün Mevzuat, Saha ve Sınav sayfaları bu ekranın bir bölümünü gösterir.
+  final List<KollukSekme> sekmeler;
+
+  /// Alt menüdeki sayfa (geri oku yok, başlık yazı).
+  final String? baslik;
+
+  const NeticeKollukScreen({super.key, this.sekme = KollukSekme.basla, this.sekmeler = const [], this.baslik});
 
   static void open(BuildContext context, {KollukSekme sekme = KollukSekme.basla}) => _push(context, NeticeKollukScreen(sekme: sekme));
+
+  static Widget _govde(KollukSekme s) => switch (s) {
+        KollukSekme.basla => const _Basla(),
+        KollukSekme.teskilat => const KollukTeskilatlarSekmesi(),
+        KollukSekme.hatalar => const KollukHatalarSekmesi(),
+        KollukSekme.mevzuat => const _Mevzuat(),
+        KollukSekme.kutuphane => const KollukKutuphaneSekmesi(),
+        KollukSekme.anlatim => const _Anlatim(),
+        KollukSekme.hap => const _Hap(),
+        KollukSekme.soru => const _Soru(),
+        KollukSekme.sozluk => const _Sozluk(),
+        KollukSekme.kariyer => const _Kariyer(),
+      };
 
   @override
   Widget build(BuildContext context) {
     final c = context.c;
+    final liste = sekmeler.isEmpty ? KollukSekme.values : sekmeler;
+    final ilk = liste.indexOf(sekme);
     // Kütüphane arka planda hazırlanmaya başlasın; sekmeye gelince arama anında çalışır.
     KollukKutuphane.instance.hazirla();
     return DefaultTabController(
-      length: KollukSekme.values.length,
-      initialIndex: sekme.index,
+      length: liste.length,
+      initialIndex: ilk < 0 ? 0 : ilk,
       child: Scaffold(
         appBar: AppBar(
-          title: Semantics(label: tr('Netice Kolluk'), child: const KollukLockup(height: 38)),
+          automaticallyImplyLeading: baslik == null,
+          title: baslik == null
+              ? Semantics(label: tr('Netice Kolluk'), child: const KollukLockup(height: 38))
+              : Text(baslik!, style: const TextStyle(fontWeight: FontWeight.w900)),
           bottom: TabBar(
             isScrollable: true,
             tabAlignment: TabAlignment.start,
@@ -98,31 +125,40 @@ class NeticeKollukScreen extends StatelessWidget {
             indicatorColor: c.accInk,
             labelStyle: const TextStyle(fontWeight: FontWeight.w800),
             tabs: [
-              for (final s in KollukSekme.values) Tab(key: ValueKey('ksekme-${s.name}'), icon: Icon(_sekmeSimge(s), size: 20), text: _sekmeAdi(s), height: 60),
+              for (final s in liste) Tab(key: ValueKey('ksekme-${s.name}'), icon: Icon(_sekmeSimge(s), size: 20), text: _sekmeAdi(s), height: 60),
             ],
           ),
         ),
         body: ListenableBuilder(
           listenable: MevzuatIzleme.instance..load(),
-          builder: (context, _) => const TabBarView(children: [
-            _Basla(),
-            KollukTeskilatlarSekmesi(),
-            KollukHatalarSekmesi(),
-            _Mevzuat(),
-            KollukKutuphaneSekmesi(),
-            _Anlatim(),
-            _Hap(),
-            _Soru(),
-            _Sozluk(),
-            _Kariyer(),
-          ]),
+          builder: (context, _) => _SekmeListesi(
+            liste: liste,
+            child: TabBarView(children: [for (final s in liste) _govde(s)]),
+          ),
         ),
       ),
     );
   }
 }
 
-void _sekmeyeGit(BuildContext context, KollukSekme s) => DefaultTabController.of(context).animateTo(s.index);
+/// Ekrandaki sekme listesi: sekmeler arası bağlantılar doğru sıraya gider.
+class _SekmeListesi extends InheritedWidget {
+  final List<KollukSekme> liste;
+  const _SekmeListesi({required this.liste, required super.child});
+
+  @override
+  bool updateShouldNotify(_SekmeListesi old) => old.liste != liste;
+}
+
+void _sekmeyeGit(BuildContext context, KollukSekme s) {
+  final liste = context.dependOnInheritedWidgetOfExactType<_SekmeListesi>()?.liste ?? KollukSekme.values;
+  final i = liste.indexOf(s);
+  if (i >= 0) {
+    DefaultTabController.of(context).animateTo(i);
+  } else {
+    NeticeKollukScreen.open(context, sekme: s);
+  }
+}
 
 // ---------------------------------------------------------------------------
 // Başla

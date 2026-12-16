@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../core/content.dart';
+import '../core/kolluk_rehber.dart';
+import 'kolluk_rehber_screen.dart' show rolAdi, rolAciklama, rolSimge;
 import '../core/progress.dart';
 import 'profile_screen.dart';
 import 'exam_picker.dart';
@@ -28,6 +30,19 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   int goal = 40;
   final name = TextEditingController();
 
+  /// Netice Kolluk: seçilen görev (ilk açılışta sınav yerine görev sorulur).
+  String? rol;
+
+  void _rolSec(KollukRol r) => setState(() {
+        rol = r.id;
+        final ids = {for (final e in Content.exams) e.id};
+        final s = [for (final id in r.sinavlar) if (ids.contains(id)) id];
+        selected
+          ..clear()
+          ..addAll(s.isEmpty ? [AppFlavor.defaultExam] : s);
+        active = selected.first;
+      });
+
   @override
   void dispose() {
     name.dispose();
@@ -45,12 +60,15 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       goal: goal,
       name: name.text,
     );
+    if (rol != null) p.setKollukRol(rol!);
   }
 
   @override
   Widget build(BuildContext context) {
     final c = context.c;
-    final pages = [_welcome(c), _exams(c), _plan(c)];
+    // Netice Kolluk personel uygulamasıdır: sınav ve tarih yerine görev sorulur.
+    final pages = AppFlavor.kolluk ? [_welcome(c), _gorev(c)] : [_welcome(c), _exams(c), _plan(c)];
+    final son = pages.length - 1;
     return Scaffold(
       body: SafeArea(
         child: Center(
@@ -60,7 +78,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
                 child: Row(children: [
-                  for (var i = 0; i < 3; i++)
+                  for (var i = 0; i < pages.length; i++)
                     Expanded(
                       child: Container(
                         height: 5,
@@ -88,13 +106,13 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                       onPressed: step == 1 && selected.isEmpty
                           ? null
                           : () {
-                              if (step < 2) {
+                              if (step < son) {
                                 setState(() => step++);
                               } else {
                                 _finish();
                               }
                             },
-                      child: Text(step == 0 ? tr('Başlayalım') : step == 1 ? tr('Devam') : tr('Hazırım')),
+                      child: Text(step == 0 ? tr('Başlayalım') : step < son ? tr('Devam') : tr('Hazırım')),
                     ),
                   ),
                 ]),
@@ -112,11 +130,21 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         const SizedBox(height: 36),
         Text(AppFlavor.kolluk ? tr('Sahada doğru karar, sınavda net başarı.') : tr('Oku. Çöz. Neticeyi gör.'), textAlign: TextAlign.center, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: c.ink)),
         const SizedBox(height: 12),
-        Text(tr('Konu özetleri, hap bilgiler, denemeler ve yanlış defteri tek yerde. Hesap açman gerekmez; verilerin cihazında kalır.'),
+        Text(
+            AppFlavor.kolluk
+                ? tr('Polis, jandarma, sahil güvenlik, bekçi, özel güvenlik, gümrük muhafaza, infaz koruma ve askerî personel için: mevzuat, saha kartları, hızlı cevap ve terfi hazırlığı tek yerde. Hesap açman gerekmez; verilerin cihazında kalır.')
+                : tr('Konu özetleri, hap bilgiler, denemeler ve yanlış defteri tek yerde. Hesap açman gerekmez; verilerin cihazında kalır.'),
             textAlign: TextAlign.center, style: TextStyle(fontSize: 15.5, color: c.sub, height: 1.45)),
         const SizedBox(height: 28),
         TileGrid(phone: 2, wide: 4, minTile: 130, children: [
-          for (final (i, t, tint) in [
+          for (final (i, t, tint) in AppFlavor.kolluk
+              ? [
+                  (Icons.bolt_rounded, tr('Sahada hızlı cevap, dayanak maddesiyle'), c.acc),
+                  (Icons.gavel_rounded, tr('Kanun, yönetmelik ve genelgeler madde madde'), const Color(0xFF1E3A8A)),
+                  (Icons.rule_rounded, tr('Sık yapılan hatalar ve doğrusu'), const Color(0xFFB45309)),
+                  (Icons.military_tech_outlined, tr('Terfi ve görevde yükselme hazırlığı'), c.em),
+                ]
+              : [
             (Icons.menu_book_outlined, tr('3–5 dakikalık konu özetleri'), c.acc),
             (Icons.medication_outlined, tr('Sınavda çıkan hap bilgiler'), const Color(0xFF7C3AED)),
             (Icons.timer_outlined, tr('Gerçek süreli denemeler ve net hesabı'), c.em),
@@ -124,6 +152,38 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           ])
             FeatureTile(icon: i, title: t, tint: tint),
         ]),
+      ]);
+
+  Widget _gorev(SinavColors c) => ListView(padding: const EdgeInsets.all(20), children: [
+        Text(tr('Görevin ne?'), style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: c.ink)),
+        const SizedBox(height: 6),
+        Text(tr('Ana sayfa, saha kartları ve çalışma yolu görevine göre düzenlenir. Sonra Profil\'den değiştirebilirsin.'), style: TextStyle(color: c.sub)),
+        const SizedBox(height: 14),
+        for (final r in kollukRolleri)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: SCard(
+              key: ValueKey('ilk-gorev-${r.id}'),
+              padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+              onTap: () => _rolSec(r),
+              child: Row(children: [
+                Icon(rolSimge(r.id), color: rol == r.id ? c.accInk : c.sub),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(rolAdi(r.id), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                    Text(rolAciklama(r.id), maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5)),
+                  ]),
+                ),
+                Icon(rol == r.id ? Icons.check_circle_rounded : Icons.circle_outlined, color: rol == r.id ? c.accInk : c.line),
+              ]),
+            ),
+          ),
+        const SizedBox(height: 10),
+        TextField(
+          controller: name,
+          decoration: InputDecoration(labelText: tr('Takma adın (isteğe bağlı)'), prefixIcon: const Icon(Icons.person_outline_rounded)),
+        ),
       ]);
 
   Widget _exams(SinavColors c) {
