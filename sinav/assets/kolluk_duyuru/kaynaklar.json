@@ -1,0 +1,33 @@
+{
+  "surum": 1,
+  "aciklama": "Netice Kolluk duyuru kaynakları. Uygulama bu listeyi cihazdan okur, ilk-surum dalındaki güncel kopyası daha yeni 'surum' taşıyorsa onu kullanır. Yalnız başlık, tarih ve kurumun kendi kısa özeti alınır; tam metin için resmî sayfa açılır. Tür: blok (HTML'de her duyurunun başladığı yer 'blok' düzenli ifadesiyle bulunur), json (adres doğrudan JSON verir), gomulu (sayfanın içindeki JSON 'json' düzenli ifadesinin ilk grubuyla alınır).",
+  "kaynaklar": [
+    {"id": "egm_duyuru", "kurum": "egm", "tur": "duyuru", "bicim": "blok", "url": "https://www.egm.gov.tr/duyurular", "blok": "class=\"ministry-announcements\"", "sayfa": "https://www.egm.gov.tr/duyurular"},
+    {"id": "egm_haber", "kurum": "egm", "tur": "haber", "bicim": "blok", "url": "https://www.egm.gov.tr/haberler", "blok": "class=\"card news-card", "sayfa": "https://www.egm.gov.tr/haberler"},
+    {"id": "pa_duyuru", "kurum": "pa", "tur": "duyuru", "bicim": "json", "url": "https://www.pa.edu.tr/Content/DuyuruListele?Adet=12&DilKodu=1", "liste": "data", "baslik": "HaberBaslik", "tarih": "HaberTarihi", "ozet": "HaberIcerik", "baglanti": "https://www.pa.edu.tr/duyuru/{HaberSeo}", "sayfa": "https://www.pa.edu.tr/duyurular"},
+    {"id": "pa_haber", "kurum": "pa", "tur": "haber", "bicim": "json", "url": "https://www.pa.edu.tr/Home/AnasayfaHaberler?Adet=8&DilKodu=1", "liste": "data", "baslik": "HaberBaslik", "tarih": "HaberTarihi", "ozet": "HaberIcerik", "baglanti": "https://www.pa.edu.tr/haber/{HaberSeo}", "sayfa": "https://www.pa.edu.tr/haberler"},
+    {"id": "jandarma_duyuru", "kurum": "jandarma", "tur": "duyuru", "bicim": "blok", "url": "https://www.jandarma.gov.tr/duyurular", "blok": "class=\"ministry-announcements\"", "sayfa": "https://www.jandarma.gov.tr/duyurular"},
+    {"id": "jandarma_haber", "kurum": "jandarma", "tur": "haber", "bicim": "blok", "url": "https://www.jandarma.gov.tr/haberler", "blok": "class=\"card news-card", "sayfa": "https://www.jandarma.gov.tr/haberler"},
+    {"id": "jsga_duyuru", "kurum": "jsga", "tur": "duyuru", "bicim": "blok", "url": "https://www.jsga.edu.tr/duyurular", "blok": "class=\"ministry-announcements\"", "sayfa": "https://www.jsga.edu.tr/duyurular"},
+    {"id": "jsga_haber", "kurum": "jsga", "tur": "haber", "bicim": "blok", "url": "https://www.jsga.edu.tr/haberler", "blok": "class=\"card news-card", "sayfa": "https://www.jsga.edu.tr/haberler"},
+    {"id": "sg_duyuru", "kurum": "sg", "tur": "duyuru", "bicim": "blok", "url": "https://www.sg.gov.tr/duyurular", "blok": "class=\"ministry-announcements\"", "sayfa": "https://www.sg.gov.tr/duyurular"},
+    {"id": "sg_haber", "kurum": "sg", "tur": "haber", "bicim": "blok", "url": "https://www.sg.gov.tr/haberler", "blok": "class=\"card news-card", "sayfa": "https://www.sg.gov.tr/haberler"},
+    {"id": "icisleri_duyuru", "kurum": "icisleri", "tur": "duyuru", "bicim": "blok", "url": "https://www.icisleri.gov.tr/duyurular", "blok": "class=\"ministry-announcements\"", "sayfa": "https://www.icisleri.gov.tr/duyurular"},
+    {"id": "msb_temin", "kurum": "msb", "tur": "duyuru", "bicim": "blok", "url": "https://personeltemin.msb.gov.tr/", "blok": "class=\"item cal\"", "sayfa": "https://personeltemin.msb.gov.tr/"},
+    {"id": "kkk_duyuru", "kurum": "kkk", "tur": "haber", "bicim": "blok", "url": "https://www.kkk.tsk.tr/default/basinduyuru.aspx", "blok": "class=\"tum-duyurular-item\"", "sayfa": "https://www.kkk.tsk.tr/default/basinduyuru.aspx"},
+    {"id": "osym", "kurum": "osym", "tur": "duyuru", "bicim": "gomulu", "url": "https://www.osym.gov.tr/", "json": "id=\"sliderSayfaData\">([\\s\\S]*?)</script>", "baslik": "baslik", "tarih": "tarih", "baglanti": "https://www.osym.gov.tr/{link}", "dahil": "MSÜ|KPSS|Polis|Jandarma|Sahil|Asker|Harp|Astsubay|Güvenlik|Bekçi|Gümrük|İnfaz|Komiser|Subay|Uzman", "sayfa": "https://www.osym.gov.tr/"},
+    {"id": "cte_duyuru", "kurum": "cte", "tur": "duyuru", "bicim": "blok", "url": "https://cte.adalet.gov.tr/Home/TumHaberler/1", "blok": "<tr>\\s*<td>\\s*<a href='/Home/SayfaDetay", "sayfa": "https://cte.adalet.gov.tr/Home/TumHaberler/1"}
+  ],
+  "kurumlar": {
+    "egm": {"ad": "Emniyet Genel Müdürlüğü", "kisa": "EGM", "renk": "#1F4E9C"},
+    "pa": {"ad": "Polis Akademisi", "kisa": "Polis Akademisi", "renk": "#22408A"},
+    "jandarma": {"ad": "Jandarma Genel Komutanlığı", "kisa": "Jandarma", "renk": "#2F6B3A"},
+    "jsga": {"ad": "Jandarma ve Sahil Güvenlik Akademisi", "kisa": "JSGA", "renk": "#35633F"},
+    "sg": {"ad": "Sahil Güvenlik Komutanlığı", "kisa": "Sahil Güvenlik", "renk": "#0E6A8C"},
+    "icisleri": {"ad": "İçişleri Bakanlığı", "kisa": "İçişleri", "renk": "#7A2E2E"},
+    "msb": {"ad": "MSB Personel Temin (Kara, Deniz, Hava Kuvvetleri)", "kisa": "MSB Personel Temin", "renk": "#5A4A1E"},
+    "kkk": {"ad": "Kara Kuvvetleri Komutanlığı", "kisa": "Kara Kuvvetleri", "renk": "#4E5B2A"},
+    "osym": {"ad": "ÖSYM", "kisa": "ÖSYM", "renk": "#0B5D57"},
+    "cte": {"ad": "Ceza ve Tevkifevleri Genel Müdürlüğü", "kisa": "CTE", "renk": "#4A3D6B"}
+  }
+}
