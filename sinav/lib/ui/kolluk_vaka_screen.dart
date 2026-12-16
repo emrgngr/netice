@@ -60,7 +60,6 @@ class _KollukVakaScreenState extends State<KollukVakaScreen> {
           SCard(
             key: const ValueKey('vaka-ust'),
             gradient: heroGradient(c),
-            art: 'kolluk',
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
@@ -220,14 +219,22 @@ class _KollukVakaDetayState extends State<KollukVakaDetay> {
                     runSpacing: 8,
                     children: [
                       for (final s in v.suclar)
-                        ActionChip(
+                        Material(
                           key: ValueKey('vaka-suc-${s.madde.maddeNo}'),
-                          avatar: const Icon(Icons.gavel_rounded, size: 16, color: Colors.white),
-                          label: Text('${s.ad} · ${vakaDayanakAdi(s.madde)}'),
-                          labelStyle: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700),
-                          backgroundColor: Colors.white.withValues(alpha: .14),
-                          side: BorderSide(color: Colors.white.withValues(alpha: .3)),
-                          onPressed: () => KollukMevzuatScreen.openId(context, s.madde.kanun, maddeNo: s.madde.maddeNo),
+                          color: Colors.white.withValues(alpha: .14),
+                          shape: StadiumBorder(side: BorderSide(color: Colors.white.withValues(alpha: .3))),
+                          child: InkWell(
+                            customBorder: const StadiumBorder(),
+                            onTap: () => KollukMevzuatScreen.openId(context, s.madde.kanun, maddeNo: s.madde.maddeNo),
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
+                              child: Row(mainAxisSize: MainAxisSize.min, children: [
+                                const Icon(Icons.gavel_rounded, size: 15, color: Colors.white),
+                                const SizedBox(width: 6),
+                                Flexible(child: Text('${s.ad} · ${vakaDayanakAdi(s.madde)}', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 13))),
+                              ]),
+                            ),
+                          ),
                         ),
                     ],
                   ),
