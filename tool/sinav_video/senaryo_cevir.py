@@ -62,7 +62,8 @@ def main(dil):
 
     # Çevrilecek parçalar: (anahtar, tür, Türkçe)
     istek = []
-    tum = tr['kisa'] + [s for b in tr['bolumler'] for s in b['sahneler']] + tr.get('kolluk_kisa', []) + tr.get('kolluk', [])
+    # Netice Kolluk tanıtımı yalnız Türkçe (kullanıcı kararı 2026-12-16): kolluk sahneleri çevrilmez.
+    tum = tr['kisa'] + [s for b in tr['bolumler'] for s in b['sahneler']]
     yeniden = {s['id'] for s in tum if eski_sahne.get(s['id'], {}).get('_kaynak') != sahne_ozet(s)}
     for s in tum:
         if s['id'] not in yeniden:
@@ -180,9 +181,6 @@ def main(dil):
         baslik = cevrilen[f'bolum|{b["id"]}'] if b['id'] in bolum_yeni else eski_bolum[b['id']]['baslik']
         out['bolumler'].append({'id': b['id'], 'baslik': baslik, '_kaynak': ozet(b['baslik']),
                                 'sahneler': [sahne(s) for s in b['sahneler']]})
-    for k in ('kolluk_kisa', 'kolluk'):   # Netice Kolluk tanıtım videoları
-        if k in tr:
-            out[k] = [sahne(s) for s in tr[k]]
     json.dump(out, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(p, sum(len(s['metin']) for s in out['kisa'] + [s for b in out['bolumler'] for s in b['sahneler']]), 'karakter anlatım')
 

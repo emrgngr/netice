@@ -53,7 +53,8 @@ class GuideVideo {
   static const base = 'https://github.com/emrgngr/netice/releases/download/sinav-rehber';
 
   /// Seslendirmesi olan diller (uygulamanın 15 dili).
-  static const languages = ['tr', 'en', 'de', 'fr', 'ru', 'az', 'es', 'it', 'ar', 'zh', 'ja', 'pt', 'hi', 'id', 'ko'];
+  /// Netice Kolluk'un kılavuzu ve videoları yalnız Türkçedir (kullanıcı kararı 2026-12-16).
+  static const languages = guideKolluk ? ['tr'] : ['tr', 'en', 'de', 'fr', 'ru', 'az', 'es', 'it', 'ar', 'zh', 'ja', 'pt', 'hi', 'id', 'ko'];
 
   /// Tüm uygulamayı baştan sona anlatan uzun video.
   static const full = 'rehber';
@@ -69,7 +70,7 @@ class GuideVideo {
   /// Bilgisayarda önce indirilip dosyadan oynatılır (Windows oynatıcısı yönlendirmeli adresleri her zaman açamıyor).
   static bool get playFromFile => Platform.isWindows || Platform.isMacOS;
 
-  static String defaultLang() => languages.contains(L10n.code) ? L10n.code : 'en';
+  static String defaultLang() => languages.contains(L10n.code) ? L10n.code : languages.length == 1 ? languages.first : 'en';
 
   /// [wide] verilmezse bilgisayarda yatay, telefonda dikey.
   /// Netice Kolluk'ta tanıtım ve baştan sona rehber Netice Kolluk'un kendi videolarıdır

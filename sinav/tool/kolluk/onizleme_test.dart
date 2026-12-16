@@ -1,14 +1,21 @@
 // Netice Kolluk (üçüncü uygulama) ekran önizlemeleri → build/kolluk_uygulama/*.png
 // flutter test tool/kolluk/onizleme_test.dart --dart-define=NETICE_APP=kolluk
+import 'dart:io';
+
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:netice_sinav/core/flavor.dart';
+import 'package:netice_sinav/core/kolluk_kutuphane.dart';
 import 'package:netice_sinav/core/progress.dart';
 import 'package:netice_sinav/l10n/l10n.dart';
 import 'package:netice_sinav/ui/app_menu.dart';
 import 'package:netice_sinav/ui/kolluk_duyuru_screen.dart';
 import 'package:netice_sinav/ui/kolluk_kutuphane_screen.dart';
 import 'package:netice_sinav/ui/kolluk_araclar.dart';
+import 'package:netice_sinav/ui/kolluk_senaryo_screen.dart';
+import 'package:netice_sinav/ui/kolluk_tercuman_screen.dart';
+import 'package:netice_sinav/ui/kolluk_vaka_screen.dart';
 import 'package:netice_sinav/ui/onboarding_screen.dart';
 import 'package:netice_sinav/ui/shell.dart';
 import 'package:netice_sinav/ui/splash_screen.dart';
@@ -28,10 +35,51 @@ Progress _p() {
 void main() {
   testWidgets('netice kolluk uygulaması', (tester) async {
     debugDisableShadows = false;
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      const MethodChannel('plugins.flutter.io/path_provider'),
+      (c) async => Directory.systemTemp.createTempSync('kol').path,
+    );
     await tester.runAsync(loadFonts);
     const tel = Size(390, 844);
     const pc = Size(1366, 820);
     const telUzun = Size(390, 2300);
+    final k = KollukKutuphane.instance..testIcinKur(File(kollukKutuphaneAsset).readAsBytesSync());
+    final cmk = k.bul('km_cmk')!;
+    final m91 = k.maddelerOf(cmk).indexWhere((x) => x.no == '91');
+    // Kılavuz (gündüz) ve tanıtım videosu (gece) için: suç ve vaka rehberi, kütüphane araması ve okuyucu,
+    // duyurular, senaryolar, tercüman, profil; telefon ve bilgisayar.
+    for (final night in [false, true]) {
+      final m = night ? 'gece' : 'gunduz';
+      // Bilgisayar ekranları yalnız masaüstü videosu (gece) için.
+      for (final (boy, on) in [(tel, 'tel'), if (night) (pc, 'pc')]) {
+        await shot(tester, app(_p(), night, const KollukVakaScreen()), boy, '../kolluk_uygulama/${on}_14_vaka_$m');
+        await shot(tester, app(_p(), night, const KollukVakaDetay(id: 'kasten_yaralama')), boy, '../kolluk_uygulama/${on}_15_vaka_detay_$m');
+        await shot(tester, app(_p(), night, const KollukVakaDetay(id: 'aile_ici_siddet')), boy, '../kolluk_uygulama/${on}_15b_vaka_adimlar_$m', then: () async {
+          await tester.drag(find.byType(Scrollable).first, const Offset(0, -620));
+          await tester.pump(const Duration(milliseconds: 400));
+        });
+        await shot(tester, app(_p(), night, const KollukKutuphaneScreen(sorgu: 'gözaltı süresi')), boy, '../kolluk_uygulama/${on}_08c_kutuphane_ara_$m');
+        await shot(tester, app(_p(), night, KollukMevzuatScreen(mevzuat: cmk, madde: m91, sorgu: 'gözaltı')), boy, '../kolluk_uygulama/${on}_08d_okuyucu_$m');
+        await shot(tester, app(_p(), night, const KollukDuyuruScreen()), boy, '../kolluk_uygulama/${on}_18_duyuru_$m');
+        await shot(tester, app(_p(), night, const KollukSenaryoScreen()), boy, '../kolluk_uygulama/${on}_16_senaryo_$m');
+        await shot(tester, app(_p(), night, const KollukTercumanScreen()), boy, '../kolluk_uygulama/${on}_17_tercuman_$m');
+        await shot(tester, app(_p(), night, const Shell(initialTab: 4)), boy, '../kolluk_uygulama/${on}_19_profil_$m');
+      }
+      if (!night) continue;
+      for (final (ad, w) in [
+        ('pc_06_sartlar', const KollukDuyuruScreen(sekme: 1)),
+        ('pc_07_uygun', const KollukDuyuruScreen(sekme: 2)),
+        ('pc_08_kutuphane', const KollukKutuphaneScreen()),
+        ('pc_04_saha', const Shell(initialTab: 2)),
+        ('pc_05_sinav', const Shell(initialTab: 3)),
+      ]) {
+        await shot(tester, app(_p(), night, w), pc, '../kolluk_uygulama/${ad}_$m');
+      }
+      await shot(tester, app(_p(), night, const KollukTutanakScreen()), pc, '../kolluk_uygulama/pc_12_tutanak_$m', then: () async {
+        await tester.tap(find.byKey(const ValueKey('tutanak-yakalama')));
+        await tester.pumpAndSettle();
+      });
+    }
     for (final night in [false, true]) {
       final m = night ? 'gece' : 'gunduz';
       await shot(tester, app(_p(), night, const KollukDuyuruScreen(sekme: 1)), tel, '../kolluk_uygulama/tel_06_sartlar_$m');
@@ -75,5 +123,5 @@ void main() {
       });
     }
     debugDisableShadows = true;
-  }, timeout: const Timeout(Duration(minutes: 40)));
+  }, timeout: Timeout.none);
 }

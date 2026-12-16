@@ -25,8 +25,16 @@ concurrency:
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
+    env:
+      MESAJ: ${{ github.event.head_commit.message }}
     steps:
+      - name: Kapsam
+        run: |
+          # Dal itmesinde commit mesajında "[kapsam: kolluk]" varsa yalnız Netice Kolluk videoları.
+          tur="${{ inputs.tur || 'hepsi' }}"
+          printf '%s' "$MESAJ" | grep -q '\[kapsam:\s*kolluk\]' && tur=kolluk
+          echo "TUR=$tur" >> "$GITHUB_ENV"
       - uses: actions/checkout@v5
       - uses: subosito/flutter-action@v2
         with:
@@ -43,30 +51,35 @@ jobs:
         working-directory: sinav
         run: |
           flutter pub get
-          flutter test tool/ekranlar_test.dart
-          ls build/ekranlar | grep -c gece
+          if [ "$TUR" != kolluk ]; then flutter test tool/ekranlar_test.dart; ls build/ekranlar | grep -c gece; fi
+          # Netice Kolluk videoları uygulamanın kendi ekranlarıyla (senaryoda 'kolluk:<ad>').
+          if [ "$TUR" = hepsi ] || [ "$TUR" = kolluk ]; then
+            flutter test tool/kolluk/onizleme_test.dart --dart-define=NETICE_APP=kolluk
+            ls build/kolluk_uygulama | grep -c gece
+          fi
       - name: Seslendirme
         env:
           GH_TOKEN: ${{ github.token }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+          KOLLUK_VOICE_ID: ${{ vars.KOLLUK_VOICE_ID }}
         run: |
           B=https://d8j0ntlcm91z4.cloudfront.net/user_3HBbhHFwxHnCS5yFDPNhwCMiEXw
           mkdir -p build/video
           curl -sSf --retry 3 -o build/video/muzik.mp3 "$B/$(python3 -c "import json;print(json.load(open('tool/video/muzik.json'))['muzik'])")" || echo "müzik indirilemedi, müziksiz"
           # Kredi bitince (çıkış 3) önbellekteki seslerle devam edilir; sesi olmayan sahneler altyazılı kalır.
           set +e
-          python3 tool/video/seslendir.py tr --sinav
+          if [ "$TUR" = kolluk ]; then python3 tool/video/seslendir.py tr --sinav --yalniz-kolluk; else python3 tool/video/seslendir.py tr --sinav; fi
           k=$?
           set -e
           if [ $k = 3 ]; then echo "::warning::ElevenLabs kredisi yetmedi; yeni sahneler anlatımsız (altyazılı)."; elif [ $k != 0 ]; then exit $k; fi
       - name: Videolar
         run: |
-          tur="${{ inputs.tur || 'hepsi' }}"
+          tur="$TUR"
           for c in mobil masaustu; do
-            if [ "$tur" != "detay" ]; then python3 tool/sinav_video/tanitim.py kisa --cihaz=$c; fi
-            if [ "$tur" != "kisa" ]; then python3 tool/sinav_video/tanitim.py detay --cihaz=$c; fi
+            if [ "$tur" = "hepsi" ] || [ "$tur" = "kisa" ]; then python3 tool/sinav_video/tanitim.py kisa --cihaz=$c; fi
+            if [ "$tur" = "hepsi" ] || [ "$tur" = "detay" ]; then python3 tool/sinav_video/tanitim.py detay --cihaz=$c; fi
             if [ "$tur" = "hepsi" ] || [ "$tur" = "kolluk" ]; then
               python3 tool/sinav_video/tanitim.py kolluk --cihaz=$c
               python3 tool/sinav_video/tanitim.py kolluk_kisa --cihaz=$c
