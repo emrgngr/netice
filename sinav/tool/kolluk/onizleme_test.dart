@@ -28,28 +28,31 @@ void main() {
     await tester.runAsync(loadFonts);
     const tel = Size(390, 844);
     const pc = Size(1366, 820);
+    const telUzun = Size(390, 2300);
     for (final night in [false, true]) {
       final m = night ? 'gece' : 'gunduz';
       await shot(tester, app(_p(), night, SplashScreen(night: night, freezeAt: .97)), tel, '../kolluk_uygulama/tel_00_acilis_$m');
-      await shot(tester, app(_p(), night, SplashScreen(night: night, freezeAt: .97)), pc, '../kolluk_uygulama/pc_00_acilis_$m');
       await shot(tester, app(demoProgress(fresh: true), night, const OnboardingScreen()), tel, '../kolluk_uygulama/tel_01_ilk_acilis_$m');
+      await shot(tester, app(demoProgress(fresh: true), night, const OnboardingScreen()), tel, '../kolluk_uygulama/tel_01b_gorev_secimi_$m', then: () async {
+        await tester.tap(find.text(tr('Başlayalım')));
+        await tester.pump(const Duration(seconds: 1));
+        await tester.tap(find.byKey(const ValueKey('ilk-gorev-polis')));
+      });
       await shot(tester, app(_p(), night, const Shell()), tel, '../kolluk_uygulama/tel_02_ana_$m');
-      await shot(tester, app(_p(), night, const Shell()), tel, '../kolluk_uygulama/tel_03_akademi_$m', then: () async {
-        await tester.tap(find.text(tr('Akademi')).last);
-      });
-      await shot(tester, app(_p(), night, const Shell()), tel, '../kolluk_uygulama/tel_04_deneme_$m', then: () async {
-        await tester.tap(find.text(tr('Deneme')).last);
-      });
+      await shot(tester, app(_p(), night, const Shell()), telUzun, '../kolluk_uygulama/tel_02b_ana_tam_$m');
+      for (final (i, ad) in [(1, 'mevzuat'), (2, 'saha'), (3, 'sinav')]) {
+        await shot(tester, app(_p(), night, Shell(initialTab: i)), tel, '../kolluk_uygulama/tel_0${i + 2}_${ad}_$m');
+      }
       await shot(tester, app(_p(), night, const Shell()), pc, '../kolluk_uygulama/pc_02_ana_$m');
-      await shot(tester, app(_p(), night, const Shell()), pc, '../kolluk_uygulama/pc_03_akademi_$m', then: () async {
-        await tester.tap(find.text(tr('Akademi')).last);
-      });
+      await shot(tester, app(_p(), night, const Shell(initialTab: 1)), pc, '../kolluk_uygulama/pc_03_mevzuat_$m');
     }
     // Menü açık kalır; bu yüzden en sonda.
-      await shot(tester, app(_p(), false, const Shell(initialTab: 0)), tel, '../kolluk_uygulama/tel_05_menu_gunduz', then: () async {
+    for (final night in [false, true]) {
+      await shot(tester, app(_p(), night, const Shell(initialTab: 0)), const Size(390, 1900), '../kolluk_uygulama/tel_09_menu_${night ? 'gece' : 'gunduz'}', then: () async {
         AppMenuDrawer.open(tester.element(find.byType(Shell)));
         await tester.pump(const Duration(seconds: 1));
       });
+    }
     debugDisableShadows = true;
-  });
+  }, timeout: const Timeout(Duration(minutes: 40)));
 }

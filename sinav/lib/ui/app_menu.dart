@@ -60,6 +60,9 @@ import 'tools_screen.dart';
 import 'topic_screen.dart';
 import 'widgets.dart';
 import 'word_games_screen.dart';
+import 'kolluk_ana_sayfa.dart';
+import 'notebook_screen.dart';
+import 'tests_screen.dart';
 import '../core/flavor.dart';
 
 /// Menüdeki tek satır.
@@ -90,6 +93,7 @@ void Function(BuildContext) _tab(int i) => (c) => Shell.go(c, i);
 
 /// Uygulamadaki her şey, gruplu.
 List<MenuGroup> appMenu(BuildContext context) {
+  if (AppFlavor.kolluk) return _kollukMenu(context);
   final p = ProgressScope.read(context);
   final examId = p.activeExam;
   final groups = <MenuGroup>[
@@ -241,6 +245,97 @@ List<MenuGroup> appMenu(BuildContext context) {
     ]),
   ];
   return groups;
+}
+
+/// Netice Kolluk uygulamasının menüsü: yalnız kolluk personeli için. Öğrenci
+/// sınavlarına özgü bölümler (ulusal/uluslararası sınavlar, lig, veli, tercih,
+/// kelime oyunları, ÖSYM çıkmış soruları…) burada yer almaz.
+List<MenuGroup> _kollukMenu(BuildContext context) {
+  void Function(BuildContext) sekme(KollukSekme s) => (c) => NeticeKollukScreen.open(c, sekme: s);
+  return <MenuGroup>[
+    MenuGroup(Icons.home_rounded, tr('Ana bölümler'), [
+      MenuEntry(Icons.home_outlined, tr('Ana sayfa'), tr('Görevim, hızlı cevap, saha kartları, duyurular'), _tab(0), keywords: 'anasayfa giriş görev'),
+      MenuEntry(Icons.gavel_outlined, tr('Mevzuat'), tr('Kanun, yönetmelik, ders anlatımı, sözlük'), _tab(1), keywords: 'kanun yönetmelik mevzuat'),
+      MenuEntry(Icons.local_police_outlined, tr('Saha'), tr('Sık hatalar, hap bilgiler, teşkilatlar'), _tab(2), keywords: 'saha görev hata'),
+      MenuEntry(Icons.military_tech_outlined, tr('Sınav ve kariyer'), tr('Soru bankası, provalar, görev yolu, terfi'), _tab(3), keywords: 'sınav terfi soru test'),
+      MenuEntry(Icons.person_outline_rounded, tr('Profil ve ayarlar'), tr('Görevim, dil, görünüm, yazı boyutu'), _tab(4),
+          keywords: 'ayar dil tema gece gündüz yazı boyutu takma ad'),
+    ]),
+    MenuGroup(Icons.local_police_rounded, tr('Sahada'), [
+      MenuEntry(Icons.bolt_rounded, tr('Hızlı cevap ve kolluk rehberi'), tr('Soru yaz, dayanak maddesiyle kısa cevap al; internetsiz'), _to(const KollukRehberiScreen()),
+          keywords: 'rehber hızlı cevap ara gözaltı arama ifade'),
+      MenuEntry(Icons.grid_view_rounded, tr('Saha kartları'), tr('Durdurma, yakalama, gözaltı, arama ve diğer durumlar'), _to(const KollukSahaKartlariScreen()),
+          keywords: 'saha kartı durdurma yakalama gözaltı arama'),
+      MenuEntry(Icons.hourglass_bottom_rounded, tr('Süreler ve sayılar'), tr('Gözaltı, itiraz, ruhsat, disiplin… bütün süreler'), _to(const KollukSureScreen()),
+          keywords: 'süre gün saat sayı'),
+      MenuEntry(Icons.rule_rounded, tr('Sık yapılan hatalar ve doğru bilinen yanlışlar'), tr('Sahada ve masada en çok yapılan hatalar, doğrusu ve dayanağı'),
+          sekme(KollukSekme.hatalar), keywords: 'hata yanlış saha masa fezleke tutanak'),
+      MenuEntry(Icons.medication_outlined, tr('Hap bilgiler'), tr('Madde kartları, sık çıkanlar'), sekme(KollukSekme.hap), keywords: 'hap kart madde'),
+      MenuEntry(Icons.account_tree_outlined, tr('Kolluk teşkilatları'), tr('Genel, yardımcı ve özel kolluk; görev alanı, yetkiler'), sekme(KollukSekme.teskilat),
+          keywords: 'teşkilat emniyet jandarma sahil güvenlik bekçi gümrük infaz'),
+      MenuEntry(Icons.schedule_rounded, tr('Nöbet modu'), tr('Vardiyana göre çalışma saati, 5 dk mini test'), _to(const ShiftScreen()), keywords: 'vardiya nöbet'),
+      MenuEntry(Icons.badge_outlined, tr('Görevimi değiştir'), tr('Polis, jandarma, bekçi, sahil güvenlik ve diğerleri'), gorevSec, keywords: 'görev rol birim'),
+    ]),
+    MenuGroup(Icons.gavel_rounded, tr('Mevzuat'), [
+      MenuEntry(Icons.gavel_rounded, tr('Kolluk mevzuatı'), tr('Teşkilat, ceza, kamu düzeni, yabancılar, trafik, personel, askerî'), sekme(KollukSekme.mevzuat),
+          keywords: 'kanun yönetmelik yönerge pvsk cmk tck 2559'),
+      MenuEntry(Icons.local_library_rounded, tr('Mevzuat kütüphanesi'), tr('Bütün resmî metinler madde madde; her kelimede anında arama'), sekme(KollukSekme.kutuphane),
+          keywords: 'kütüphane tam metin madde genelge resmî gazete'),
+      MenuEntry(Icons.menu_book_rounded, tr('Ders anlatımları'), tr('Konu konu, madde madde anlatım'), sekme(KollukSekme.anlatim), keywords: 'konu anlatım ders'),
+      MenuEntry(Icons.translate_rounded, tr('Kolluk sözlüğü'), tr('Kavramlar, tanım ve dayanak maddesi'), sekme(KollukSekme.sozluk), keywords: 'terim kavram tanım'),
+      MenuEntry(Icons.public_rounded, tr('Güncel resmî metin'), tr('Kanunların güncel hâli: mevzuat.gov.tr'), _to(const MevzuatScreen()), keywords: 'mevzuat.gov.tr güncel'),
+      MenuEntry(Icons.headphones_rounded, tr('Notlarım ve podcast'), tr('Kendi notların, özetler, dinlediğin konular'), _to(const LibraryScreen()),
+          keywords: 'podcast dinle ses not özet pdf'),
+      MenuEntry(Icons.picture_as_pdf_outlined, tr('PDF çıktısı al'), tr('Konu, test ve hap bilgileri PDF olarak yazdır ya da paylaş'),
+          (c) => PdfExport.exam(c, ProgressScope.read(c).activeExam), keywords: 'pdf yazdır çıktı paylaş'),
+    ]),
+    MenuGroup(Icons.military_tech_rounded, tr('Sınav, terfi ve kariyer'), [
+      MenuEntry(Icons.inventory_2_outlined, tr('Kolluk soru bankası'), tr('Karma test, 50 soruluk prova, kanun numarası testi'), sekme(KollukSekme.soru),
+          keywords: 'soru test prova'),
+      MenuEntry(Icons.manage_search_rounded, tr('Tüm sorular'), tr('Derse, konuya göre süzgeç ve arama'), _to(const QuestionBankScreen()), keywords: 'soru bankası süzgeç'),
+      MenuEntry(Icons.timer_outlined, tr('Denemeler'), tr('Süreli deneme, net ve puan'), _to(const TestsScreen()), keywords: 'deneme sınavı'),
+      MenuEntry(Icons.error_outline_rounded, tr('Yanlış defteri'), tr('Yanlışlarını tekrar çöz'), _to(const NotebookScreen()), keywords: 'yanlış hata defter'),
+      MenuEntry(Icons.person_search_outlined, tr('Benim sınavım'), tr('Yalnız yanlış yaptığın konulardan 20 soru'), openMyExam),
+      MenuEntry(Icons.bolt_outlined, tr('Günlük 5 dakika'), tr('3 soru, 3 hap bilgi, 1 tekrar'), _to(const DailyPackScreen()), keywords: 'günlük seri'),
+      MenuEntry(Icons.flag_rounded, tr('Görev yolu'), tr('Görevine göre sıralı konular ve ilerleme'), sekme(KollukSekme.basla), keywords: 'yol rol görev'),
+      MenuEntry(Icons.military_tech_outlined, tr('Terfi ve sınav takvimi'), tr('Terfi, kurs, başvuru tarihlerin ve hatırlatıcılar'), _to(const PersonalDatesScreen()),
+          keywords: 'terfi rütbe takvim'),
+      MenuEntry(Icons.work_outline_rounded, tr('Kariyer'), tr('Kolluk sınavları, şartlar, fiziki yeterlilik, mülakat'), sekme(KollukSekme.kariyer), keywords: 'kariyer'),
+      MenuEntry(Icons.rule_rounded, tr('Kolluk sınav şartları'), tr('Yaş, öğrenim, sağlık; resmî metinden'), (c) => KollukDuyuruScreen.open(c, sekme: 1),
+          keywords: 'şart yaş sınırı öğrenim'),
+      MenuEntry(Icons.how_to_reg_outlined, tr('Kolluk sınavlarına uygun muyum?'), tr('Doğum tarihi ve öğrenime göre'), (c) => KollukDuyuruScreen.open(c, sekme: 2),
+          keywords: 'uygun muyum yaş hesapla'),
+      MenuEntry(Icons.table_chart_outlined, tr('Kolluk sınavları karşılaştırma'), tr('Yaş, öğrenim, sınav ve süreç yan yana'), (c) => KollukKarsilastirScreen.open(c),
+          keywords: 'karşılaştır tablo'),
+      MenuEntry(Icons.directions_run_rounded, tr('Fiziki yeterlilik'), tr('Parkur kronometresi, haftalık plan, gelişim'), _to(const FitnessScreen()), keywords: 'parkur spor'),
+      MenuEntry(Icons.record_voice_over_outlined, tr('Mülakat provası'), tr('Sesli soru, düşünme ve cevap süresi'), _to(const InterviewScreen()), keywords: 'mülakat sözlü'),
+      MenuEntry(Icons.school_outlined, tr('Kolluk sınavlarım'), tr('Hazırlandığın sınavı seç'), ExamEditor.open, keywords: 'sınav seç'),
+      MenuEntry(Icons.route_rounded, tr('Çözüm defteri'), tr('Adım adım çözüm yolları, hata türlerin'), _to(const SolutionBookScreen()), keywords: 'çözüm yolu'),
+    ]),
+    MenuGroup(Icons.campaign_rounded, tr('Duyurular'), [
+      MenuEntry(Icons.campaign_outlined, tr('Resmî duyurular ve ilanlar'), tr('EGM, Polis Akademisi, Jandarma, JSGA, Sahil Güvenlik, MSB'), (c) => KollukDuyuruScreen.open(c),
+          keywords: 'duyuru haber ilan alım başvuru sonuç'),
+    ]),
+    MenuGroup(Icons.groups_rounded, tr('Meslektaşlarla'), [
+      MenuEntry(Icons.sports_esports_rounded, tr('Birim içi yarışma'), tr('Eğitimde, kursta aynı anda yarışın: karekodla katıl, sıralama'),
+          _to(const LiveRaceSetupScreen()), keywords: 'yarışma canlı eğitim kurs karekod'),
+      MenuEntry(Icons.sports_kabaddi_outlined, tr('Düello'), tr('Meslektaşınla aynı soruları çöz'), _to(const DuelScreen()), keywords: 'kod arkadaş'),
+      MenuEntry(Icons.local_fire_department_outlined, tr('Seri kartı'), tr('Serini paylaş'), (c) => ShareCardScreen.open(c, ShareKind.streak)),
+    ]),
+    MenuGroup(Icons.tune_rounded, tr('Ayarlar ve yardım'), [
+      MenuEntry(Icons.menu_book_outlined, tr('Kullanım kılavuzu'), tr('Bölüm bölüm anlatım, PDF ve sık sorulanlar'), (c) => HelpScreen.open(c), keywords: 'yardım kılavuz'),
+      MenuEntry(Icons.play_circle_outline_rounded, tr('Video rehber'), tr('Her bölüm için sesli video'), (c) => HelpScreen.open(c, tab: 1), keywords: 'video'),
+      MenuEntry(Icons.workspace_premium_outlined, tr('Netice Kolluk Pro'), tr('Reklamsız, daha çok yapay zekâ, stüdyo sesli podcast'), _to(const ProScreen()),
+          keywords: 'pro abonelik reklamsız'),
+      MenuEntry(Icons.text_fields_rounded, tr('Okuma ve ses'), tr('Yazı tipi, satır aralığı, okuma hızı'), _to(const ReadingSettingsScreen()), keywords: 'yazı tipi'),
+      MenuEntry(Icons.verified_outlined, tr('Sorularımız nasıl hazırlanır'), tr('Özgün soru, dayanak ve denetim'), _to(const QuestionMethodScreen()), keywords: 'dayanak'),
+      MenuEntry(Icons.flag_outlined, tr('Bildirdiklerim'), tr('Hata bildirdiğin sorular'), _to(const MyReportsScreen()), keywords: 'hata bildir'),
+      MenuEntry(Icons.mail_outline_rounded, tr('Bize yaz'), 'info@neticeoptik.com',
+          (_) => launchUrl(Uri.parse('mailto:info@neticeoptik.com?subject=Netice%20Kolluk')), keywords: 'destek iletişim e-posta'),
+      MenuEntry(Icons.language_rounded, tr('Web sitesi'), 'www.neticeoptik.com/netice-kolluk',
+          (_) => launchUrl(Uri.parse(AppFlavor.websiteUrl), mode: LaunchMode.externalApplication)),
+    ]),
+  ];
 }
 
 // ---------------------------------------------------------------------------

@@ -1,4 +1,8 @@
 import 'package:material_ui/material_ui.dart';
+import '../core/flavor.dart';
+import '../core/kolluk_rehber.dart' show varsayilanRol;
+import 'kolluk_ana_sayfa.dart' show gorevSec;
+import 'kolluk_rehber_screen.dart' show rolAdi;
 import '../ads/ad_slot.dart';
 import '../ads/ad_admin_screen.dart';
 import '../ads/ads.dart';
@@ -138,13 +142,21 @@ class ProfileScreen extends StatelessWidget {
         const AdSlot.card(AdPage.profile, padding: EdgeInsets.only(top: 14)),
         SectionTitle(tr('Ayarlar')),
         _Settings([
-        _Setting(icon: Icons.school_outlined, title: tr('Sınavlarım'), value: p.exams.map((e) => Content.exam(e).name).join(', '), onTap: () => ExamEditor.open(context)),
+        if (AppFlavor.kolluk)
+          _Setting(
+            icon: Icons.badge_outlined,
+            title: tr('Görevim'),
+            value: rolAdi(p.kollukRol.isEmpty ? varsayilanRol(p.activeExam) : p.kollukRol),
+            onTap: () => gorevSec(context),
+          ),
+        _Setting(icon: Icons.school_outlined, title: AppFlavor.kolluk ? tr('Kolluk sınavlarım') : tr('Sınavlarım'), value: p.exams.map((e) => Content.exam(e).name).join(', '), onTap: () => ExamEditor.open(context)),
         _Setting(
           icon: Icons.event_outlined,
           title: tr('Sınav tarihi'),
           value: '${fmtDate(p.examDate(p.activeExam))}${p.examDateEstimated(p.activeExam) ? ' (${tr('tahmini')})' : ''}',
           onTap: () => ExamPicker.pickDate(context, p.activeExam),
         ),
+        if (!AppFlavor.kolluk)
         _Setting(
           icon: Icons.flag_outlined,
           title: tr('Hedef başarı'),
@@ -170,12 +182,14 @@ class ProfileScreen extends StatelessWidget {
           value: TimeAlertScreen.summary(p),
           onTap: () => TimeAlertScreen.open(context),
         ),
+        if (!AppFlavor.kolluk)
         _Setting(
           icon: Icons.family_restroom_outlined,
           title: tr('Haftalık özet'),
           value: tr('Veline ya da öğretmenine gönder'),
           onTap: () => ShareCardScreen.open(context, ShareKind.weekly),
         ),
+        if (!AppFlavor.kolluk)
         _Setting(
           icon: Icons.apps_rounded,
           title: tr('Araçlar'),
@@ -268,6 +282,7 @@ class ProfileScreen extends StatelessWidget {
           value: tr('Özgün sorular, dayanaklar ve denetimler'),
           onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const QuestionMethodScreen())),
         ),
+        if (!AppFlavor.kolluk)
         _Setting(
           icon: Icons.history_edu_rounded,
           title: tr('Resmî çıkmış sorular'),
