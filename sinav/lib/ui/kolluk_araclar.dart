@@ -16,6 +16,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../l10n/l10n.dart';
+import 'kolluk_senaryo_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -546,6 +547,8 @@ class NedenNeticeKollukScreen extends StatelessWidget {
       (tr('Saha kartları ve adım adım kontrol listeleri'), ['✓', '–', '~', '–']),
       (tr('Süre hesaplayıcı (gözaltı, şikâyet, itiraz, indirim)'), ['✓', '–', '~', '–']),
       (tr('Tutanak taslakları'), ['✓', '–', '✓', '–']),
+      (tr('Saha senaryoları: olay yerinde adım adım karar'), ['✓', '–', '~', '–']),
+      (tr('Aday ön kontrolü (boy-kilo, renk görme), mülakat provası'), ['✓', '–', '–', '~']),
       (tr('Sahada ve masada sık yapılan hatalar, doğrusu'), ['✓', '–', '–', '–']),
       (tr('Madde dayanaklı ders anlatımı ve hap bilgi'), ['✓', '–', '–', '~']),
       (tr('Gerekçeli cevaplı soru bankası, terfi provası'), ['✓', '–', '–', '✓']),
@@ -603,6 +606,7 @@ class NedenNeticeKollukScreen extends StatelessWidget {
 
 /// Ana sayfa ve menüdeki "Saha araçları" kutusu için kısayol listesi.
 List<(IconData, String, String, void Function(BuildContext))> kollukSahaAraclari() => [
+      (Icons.local_police_outlined, tr('Saha senaryoları'), tr('Olay yerinde ne yapardın? Adım adım karar, maddeye bağlı'), KollukSenaryoScreen.open),
       (Icons.timer_outlined, tr('Süre hesaplayıcı'), tr('Gözaltı, şikâyet, itiraz, indirimli ödeme'), KollukSureHesapScreen.open),
       (Icons.checklist_rounded, tr('Adım adım kontrol listeleri'), tr('Yakalama, ifade, aile içi şiddet, önleme araması'), KollukKontrolScreen.open),
       (Icons.description_outlined, tr('Tutanak taslakları'), tr('Doldur, kopyala, paylaş'), KollukTutanakScreen.open),

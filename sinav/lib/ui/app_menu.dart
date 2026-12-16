@@ -62,6 +62,7 @@ import 'widgets.dart';
 import 'word_games_screen.dart';
 import 'kolluk_ana_sayfa.dart';
 import 'kolluk_araclar.dart';
+import 'kolluk_aday_kontrol_screen.dart';
 import 'notebook_screen.dart';
 import 'tests_screen.dart';
 import '../core/flavor.dart';
@@ -309,6 +310,8 @@ List<MenuGroup> _kollukMenu(BuildContext context) {
           keywords: 'uygun muyum yaş hesapla'),
       MenuEntry(Icons.table_chart_outlined, tr('Kolluk sınavları karşılaştırma'), tr('Yaş, öğrenim, sınav ve süreç yan yana'), (c) => KollukKarsilastirScreen.open(c),
           keywords: 'karşılaştır tablo'),
+      MenuEntry(Icons.monitor_weight_outlined, tr('Aday ön kontrolü'), tr('Boy-kilo hesabı ve renk görme ön testi'), (c) => KollukAdayKontrolScreen.open(c),
+          keywords: 'boy kilo vki renk körlüğü görme aday'),
       MenuEntry(Icons.directions_run_rounded, tr('Fiziki yeterlilik'), tr('Parkur kronometresi, haftalık plan, gelişim'), _to(const FitnessScreen()), keywords: 'parkur spor'),
       MenuEntry(Icons.record_voice_over_outlined, tr('Mülakat provası'), tr('Sesli soru, düşünme ve cevap süresi'), _to(const InterviewScreen()), keywords: 'mülakat sözlü'),
       MenuEntry(Icons.school_outlined, tr('Kolluk sınavlarım'), tr('Hazırlandığın sınavı seç'), ExamEditor.open, keywords: 'sınav seç'),
