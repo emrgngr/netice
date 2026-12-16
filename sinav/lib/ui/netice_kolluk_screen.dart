@@ -25,6 +25,7 @@ import '../core/search.dart';
 import '../l10n/l10n.dart';
 import 'hap_screen.dart';
 import 'kolluk_basucu_screen.dart';
+import 'kolluk_duyuru_screen.dart';
 import 'kolluk_kutuphane_screen.dart';
 import 'kolluk_logo.dart';
 import 'kolluk_rehber_screen.dart';
@@ -173,6 +174,7 @@ class _Basla extends StatelessWidget {
           ]),
         ]),
       ),
+      const KollukDuyuruSlider(),
       SectionTitle(tr('Görevine göre çalışma yolu')),
       KollukRolKarti(rol: rol),
       const SizedBox(height: 10),
@@ -209,6 +211,12 @@ class _Basla extends StatelessWidget {
             },
             onTap: () => _sekmeyeGit(context, s),
           ),
+        FeatureTile(
+          icon: Icons.campaign_outlined,
+          title: tr('Resmî duyurular ve şartlar'),
+          text: tr('EGM, Polis Akademisi, Jandarma, JSGA, MSB, ÖSYM ilanları; sınav sınav başvuru şartları'),
+          onTap: () => KollukDuyuruScreen.open(context),
+        ),
         FeatureTile(
           icon: Icons.local_police_outlined,
           title: tr('Kolluk rehberi'),
