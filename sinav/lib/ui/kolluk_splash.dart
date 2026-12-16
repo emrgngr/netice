@@ -28,7 +28,7 @@ class KollukSplashScene extends StatelessWidget {
           child: Column(mainAxisSize: MainAxisSize.min, children: [
             Opacity(
               opacity: logo.clamp(0.0, 1.0),
-              child: Transform.scale(scale: .6 + .4 * logo, child: KollukLogo(size: mark)),
+              child: Transform.scale(scale: .6 + .4 * logo, child: KollukLogo(size: mark, stil: KollukLogoStil.rutbeKare)),
             ),
             SizedBox(height: wide ? 26 : 20),
             Opacity(

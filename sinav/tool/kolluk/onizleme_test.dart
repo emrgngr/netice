@@ -50,5 +50,6 @@ void main() {
         AppMenuDrawer.open(tester.element(find.byType(Shell)));
         await tester.pump(const Duration(seconds: 1));
       });
+    debugDisableShadows = true;
   });
 }

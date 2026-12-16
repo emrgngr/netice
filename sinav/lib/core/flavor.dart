@@ -17,6 +17,9 @@ class AppFlavor {
   /// Uygulamanın görünen adı.
   static const String name = kolluk ? 'Netice Kolluk' : 'Netice Sınav';
 
+  /// Yatay logoda "Netice"nin altındaki altın yazı.
+  static const String altYazi = 'KOLLUK';
+
   /// İlk açılışta seçili sınav.
   static const String defaultExam = kolluk ? 'guv_polis_okullari' : 'kpss_lisans';
 
