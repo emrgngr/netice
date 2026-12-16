@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../core/flavor.dart';
+
 import '../core/content.dart';
 import '../core/mevzuat.dart';
 import '../core/models.dart';
@@ -213,6 +215,11 @@ class ReadingSettingsScreen extends StatelessWidget {
         if (p.splashSound)
           TileGrid(phone: 2, wide: 4, minTile: 150, children: [
             for (final (id, name, text) in [
+              if (AppFlavor.kolluk) ...[
+                ('toren', tr('Tören'), tr('Ağır ve resmî: koyu bakır üflemeliler, derin timpani ve gong')),
+                ('operasyon', tr('Operasyon'), tr('Hızlı nabız, gergin sekans, kahramanca çözülen final')),
+                ('gorev', tr('Görev'), tr('Marş ritmi, parlak bakır üflemeliler, timpani ve büyük vuruş')),
+              ],
               ('enerjik', tr('Enerjik'), tr('Modern synth notaları, davul ve el çırpma')),
               ('sinematik', tr('Sinematik'), tr('Tel tınısı, yükselen hava, sıcak akor ve derin vuruş')),
               ('piyano', tr('Piyano'), tr('Yumuşak piyano arpeji ve dolgun akor')),

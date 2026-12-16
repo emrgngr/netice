@@ -16,7 +16,9 @@ import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../l10n/l10n.dart';
+import 'kolluk_saha_screen.dart';
 import 'kolluk_senaryo_screen.dart';
+import 'kolluk_tercuman_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -519,7 +521,7 @@ class _TutanakDetayState extends State<_TutanakDetay> {
             ),
           ),
         SectionTitle(tr('Taslak')),
-        SCard(child: SelectableText(metin, style: TextStyle(color: c.ink, height: 1.5, fontFamily: 'monospace', fontSize: 13))),
+        SCard(child: SelectableText(metin, style: TextStyle(color: c.ink, height: 1.5, fontSize: 13.5))),
       ]),
     );
   }
@@ -548,6 +550,7 @@ class NedenNeticeKollukScreen extends StatelessWidget {
       (tr('Süre hesaplayıcı (gözaltı, şikâyet, itiraz, indirim)'), ['✓', '–', '~', '–']),
       (tr('Tutanak taslakları'), ['✓', '–', '✓', '–']),
       (tr('Saha senaryoları: olay yerinde adım adım karar'), ['✓', '–', '~', '–']),
+      (tr('9 dilde saha tercümanı, telsiz alfabesi, eşkal hafızası antrenmanı'), ['✓', '–', '–', '–']),
       (tr('Aday ön kontrolü (boy-kilo, renk görme), mülakat provası'), ['✓', '–', '–', '~']),
       (tr('Sahada ve masada sık yapılan hatalar, doğrusu'), ['✓', '–', '–', '–']),
       (tr('Madde dayanaklı ders anlatımı ve hap bilgi'), ['✓', '–', '–', '~']),
@@ -607,6 +610,8 @@ class NedenNeticeKollukScreen extends StatelessWidget {
 /// Ana sayfa ve menüdeki "Saha araçları" kutusu için kısayol listesi.
 List<(IconData, String, String, void Function(BuildContext))> kollukSahaAraclari() => [
       (Icons.local_police_outlined, tr('Saha senaryoları'), tr('Olay yerinde ne yapardın? Adım adım karar, maddeye bağlı'), KollukSenaryoScreen.open),
+      (Icons.translate_rounded, tr('Saha tercümanı'), tr('Yabancıyla konuş: hazır cümleler, 9 dil'), (c) => KollukTercumanScreen.open(c)),
+      (Icons.handyman_outlined, tr('Saha becerileri'), tr('Telsiz alfabesi, eşkal hafızası, toparlanma'), KollukSahaScreen.open),
       (Icons.timer_outlined, tr('Süre hesaplayıcı'), tr('Gözaltı, şikâyet, itiraz, indirimli ödeme'), KollukSureHesapScreen.open),
       (Icons.checklist_rounded, tr('Adım adım kontrol listeleri'), tr('Yakalama, ifade, aile içi şiddet, önleme araması'), KollukKontrolScreen.open),
       (Icons.description_outlined, tr('Tutanak taslakları'), tr('Doldur, kopyala, paylaş'), KollukTutanakScreen.open),

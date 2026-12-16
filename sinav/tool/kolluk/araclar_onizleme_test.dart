@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:netice_sinav/ui/kolluk_araclar.dart';
 import 'package:netice_sinav/ui/onboarding_screen.dart';
+import 'package:netice_sinav/ui/shell.dart';
 
 import '../../test/demo.dart';
 import '../ekranlar_test.dart' show app, loadFonts, shot;
@@ -31,6 +32,17 @@ void main() {
         await tester.pumpAndSettle();
       });
       await shot(tester, app(demoProgress(), night, const NedenNeticeKollukScreen()), const Size(390, 1250), '../kolluk_uygulama/tel_13_neden_$m');
+    }
+    debugDisableShadows = true;
+  });
+
+  testWidgets('kolluk ana sayfa', (tester) async {
+    debugDisableShadows = false;
+    await tester.runAsync(loadFonts);
+    for (final night in [false, true]) {
+      final m = night ? 'gece' : 'gunduz';
+      await shot(tester, app(demoProgress(), night, const Shell()), const Size(390, 2600), '../kolluk_uygulama/tel_02b_ana_tam_$m');
+      await shot(tester, app(demoProgress(), night, const Shell()), const Size(1366, 820), '../kolluk_uygulama/pc_02_ana_$m');
     }
     debugDisableShadows = true;
   });
