@@ -875,6 +875,500 @@
      "a": 0,
      "e": "Wechselpräpositionen yön (Wohin?) bildirince Akkusativ, durum (Wo?) bildirince Dativ alır; legen yön bildirir. auf her zaman Akkusativ istemez: 'auf dem Tisch liegen'.",
      "l": 2
+    },
+    {
+     "q": "Ich gratuliere ---- Schwester herzlich zum Geburtstag.",
+     "o": [
+      "meine",
+      "meinen",
+      "meiner",
+      "meines",
+      "mein"
+     ],
+     "a": 2,
+     "e": "gratulieren fiili Türkçedeki 'birini tebrik etmek' yapısına aldanmadan Dativ ister: jemandem gratulieren. Schwester dişil olduğundan iyelik sözcüğü Dativ'de -er alır: meiner Schwester. 'meine' Nominativ/Akkusativ dişil biçimidir; Türkçe düşünen öğrenci 'kardeşimi tebrik ederim' diye Akkusativ seçip bu tuzağa düşer. 'meinen' eril Akkusativ ya da çoğul Dativ, 'meines' Genitiv'dir.",
+     "l": 1
+    },
+    {
+     "q": "Am Wochenende gehen wir mit den Kindern ---- Theater.",
+     "o": [
+      "ins",
+      "im",
+      "in die",
+      "in der",
+      "beim"
+     ],
+     "a": 0,
+     "e": "gehen bir yön (Wohin?) bildirir; iki yönlü edat in bu durumda Akkusativ ister. Theater nötr olduğundan in + das = ins kaynaşmış biçimi kullanılır. 'im' (in dem) Wo? sorusunun cevabıdır: Wir sind im Theater. 'in die' dişil ya da çoğul isimlerle, 'in der' dişil Dativ ile kullanılır; 'beim' (bei dem) ise yön değil yer bildirir ve gehen ile anlam vermez.",
+     "l": 1
+    },
+    {
+     "q": "Er stellt die Milch wieder ---- Kühlschrank.",
+     "o": [
+      "im",
+      "in dem",
+      "ins",
+      "in die",
+      "in den"
+     ],
+     "a": 4,
+     "e": "stellen (koymak) hareket ve yön bildiren fiildir, soru Wohin? olur; bu yüzden in edatı Akkusativ ister. Kühlschrank eril bir isimdir (der Kühlschrank), Akkusativ'de den olur: in den Kühlschrank. 'im/in dem' Dativ'dir ve stehen (durmak) gibi durum fiilleriyle gelir. 'ins' yalnız nötr isimler (in das) içindir; 'in die' dişil ya da çoğul isim gerektirir.",
+     "l": 1
+    },
+    {
+     "q": "---- einer Woche war ich noch in Hamburg. (Bir hafta önce hâlâ Hamburg'daydım.)",
+     "o": [
+      "Seit",
+      "Vor",
+      "In",
+      "Nach",
+      "Um"
+     ],
+     "a": 1,
+     "e": "Türkçedeki 'önce' anlamı zaman bildiren vor + Dativ ile verilir: vor einer Woche (bir hafta önce). Fiil geçmiş zamandadır (war) ve olay bitmiştir. 'Seit einer Woche' süren bir durumu (bir haftadır) anlatır ve çoğunlukla şimdiki zamanla kullanılır. 'In einer Woche' gelecekteki bir zamanı (bir hafta sonra) bildirir. 'Um' saat için kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Der Sprachkurs dauert ---- Montag ---- Freitag.",
+     "o": [
+      "ab / an",
+      "seit / bis",
+      "zwischen / und",
+      "von / bis",
+      "aus / zu"
+     ],
+     "a": 3,
+     "e": "Bir sürenin başlangıcı ve bitişi von … bis kalıbıyla verilir: von Montag bis Freitag (pazartesiden cumaya). von Dativ ister, ancak gün adlarıyla artikel düşer. 'seit' geçmişten süregelen durumu anlatır, bitiş noktasıyla kalıp oluşturmaz. 'zwischen … und' iki nokta arasındaki bir anı ya da yeri bildirir, süreyi değil. 'ab' başlangıç bildirse de 'an' ile birleşmez.",
+     "l": 1
+    },
+    {
+     "q": "Herr Kaya joggt ---- Morgen eine halbe Stunde im Park.",
+     "o": [
+      "jedem",
+      "jeden",
+      "jeder",
+      "jedes",
+      "jede"
+     ],
+     "a": 1,
+     "e": "Edatsız zaman ifadeleri Almancada Akkusativ'dedir: jeden Morgen, letzten Sommer, nächsten Monat, den ganzen Tag. Morgen (sabah) eril olduğundan jeder → jeden olur. 'jedem' Dativ'dir ve ancak edatla gelir: an jedem Morgen. 'jeder' Nominativ eril, 'jedes' nötr, 'jede' dişil biçimdir. Edat yoksa Dativ ya da Nominativ seçmek sık yapılan hatadır.",
+     "l": 2
+    },
+    {
+     "q": "Der Angeklagte wurde ---- Diebstahls beschuldigt.",
+     "o": [
+      "dem",
+      "den",
+      "der",
+      "die",
+      "des"
+     ],
+     "a": 4,
+     "e": "beschuldigen (suçlamak) kişiyi Akkusativ'de, suçu Genitiv'de alan fiillerdendir: jemanden einer Sache beschuldigen. Edilgen cümlede kişi özne olmuştur (der Angeklagte), suç ise Genitiv'de kalır. Diebstahl eril olduğundan Genitiv'de des Diebstahls olur; isim de -s almıştır, bu ipucu Genitiv'i kesinleştirir. 'dem' ve 'den' Dativ/Akkusativ'dir; isimdeki -s ile uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "Ich kenne Thomas seit zwanzig Jahren. Ich vertraue ---- vollkommen.",
+     "o": [
+      "ihm",
+      "ihn",
+      "er",
+      "sein",
+      "seinem"
+     ],
+     "a": 0,
+     "e": "vertrauen (güvenmek) Dativ isteyen fiillerdendir: jemandem vertrauen. Thomas eril olduğundan şahıs zamiri Dativ'de ihm olur. Türkçede 'ona güveniyorum' yönelme hâli Dativ ile örtüşür ama öğrenciler ihn (Akkusativ) ile karıştırır. 'er' Nominativ'dir, 'sein/seinem' ise iyelik sözcüğüdür ve arkadan bir isim ister. Aynı grupta helfen, danken, folgen, glauben de vardır.",
+     "l": 1
+    },
+    {
+     "q": "Hast du deiner Mutter das Foto schon gezeigt? — Ja, ich habe ---- gestern gezeigt.",
+     "o": [
+      "ihr es",
+      "sie ihr",
+      "es sie",
+      "es ihr",
+      "ihm es"
+     ],
+     "a": 3,
+     "e": "Cümlede iki nesne de zamir olursa sıra Akkusativ + Dativ olur: Ich habe es ihr gezeigt. das Foto nötr, Akkusativ → es; deiner Mutter dişil Dativ → ihr. İsim nesnelerde sıra tersidir (Dativ önce: Ich zeige meiner Mutter das Foto), bu yüzden 'ihr es' tuzaktır. 'sie' Akkusativ dişil olup fotoğrafa uymaz; 'ihm' eril/nötr Dativ olup anneye uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Zum Frühstück trinke ich gern ---- Tee mit Zitrone.",
+     "o": [
+      "heißer",
+      "heißem",
+      "heißen",
+      "heiße",
+      "heißes"
+     ],
+     "a": 2,
+     "e": "Artikel yoksa sıfat güçlü çekim alır ve hâli kendisi gösterir. Tee eril bir isimdir ve trinken fiilinin Akkusativ nesnesidir; eril Akkusativ eki her durumda -en'dir: heißen Tee. 'heißer' Nominativ eril (Heißer Tee ist gesund), 'heißem' Dativ eril (mit heißem Tee), 'heißes' nötr, 'heiße' dişil ya da çoğul eki olup bu cümleye uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Mit freundlich---- Grüßen, Ihre Anna Berger (resmî mektup kapanışı)",
+     "o": [
+      "freundliche",
+      "freundlicher",
+      "freundlichem",
+      "freundlichen",
+      "freundliches"
+     ],
+     "a": 3,
+     "e": "mit Dativ ister; Grüße çoğuldur ve artikel yoktur. Artikelsiz çoğul Dativ'de sıfat güçlü çekimde -en alır, isim de Dativ çoğul -n ekini taşır: mit freundlichen Grüßen. 'freundliche' Nominativ/Akkusativ çoğul eki, 'freundlichem' eril/nötr tekil Dativ, 'freundlicher' ise dişil Dativ ya da eril Nominativ ekidir. Bu kalıp resmî yazışmalarda sabit olarak kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "In dieser Straße gibt es viele ---- Restaurants.",
+     "o": [
+      "guten",
+      "gute",
+      "guter",
+      "gutes",
+      "gutem"
+     ],
+     "a": 1,
+     "e": "viele, einige, mehrere, wenige gibi sayı bildiren sözcükler artikel gibi davranmaz; arkasındaki sıfat güçlü çekim alır. es gibt Akkusativ ister ve çoğul Akkusativ'de güçlü ek -e'dir: viele gute Restaurants. 'guten' belirli artikelden sonraki zayıf çekimdir (die guten Restaurants) ya da alle'den sonra gelir; 'guter' çoğul Genitiv, 'gutem' tekil Dativ ekidir.",
+     "l": 3
+    },
+    {
+     "q": "Alle ---- Teilnehmer bekommen am Ende ein Zertifikat.",
+     "o": [
+      "neuen",
+      "neue",
+      "neuer",
+      "neues",
+      "neuem"
+     ],
+     "a": 0,
+     "e": "alle, belirli artikel die gibi davranan bir der-sözcüğüdür; arkasındaki sıfat zayıf çekim alır ve çoğulda her hâlde -en olur: alle neuen Teilnehmer. viele/einige'den farklı olarak alle hâli zaten gösterdiği için sıfat -e almaz. 'neue' ancak artikelsiz ya da viele'den sonra (viele neue Teilnehmer) doğrudur. 'neuer', 'neues', 'neuem' tekil eklerdir.",
+     "l": 3
+    },
+    {
+     "q": "Nach dem Unfall untersuchte der Notarzt den ---- sofort.",
+     "o": [
+      "Verletzte",
+      "Verletzter",
+      "Verletzten",
+      "Verletztes",
+      "Verletztem"
+     ],
+     "a": 2,
+     "e": "İsimleşmiş sıfatlar (der Verletzte = yaralı) büyük harfle yazılır ama sıfat gibi çekilir. Burada untersuchen'in nesnesidir ve önünde eril Akkusativ artikeli den vardır; belirli artikelden sonra eril Akkusativ zayıf çekim -en'dir: den Verletzten. 'Verletzte' Nominativ'de (der Verletzte) doğrudur; 'Verletzter' belirsiz artikelle Nominativ'de (ein Verletzter) kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Die Zugspitze ist der ---- Berg Deutschlands.",
+     "o": [
+      "höchsten",
+      "höher",
+      "hohe",
+      "am höchsten",
+      "höchste"
+     ],
+     "a": 4,
+     "e": "En üstünlük (Superlativ) isimden önce sıfat olarak kullanılınca artikel alır ve normal sıfat gibi çekilir: der höchste Berg. Belirli artikelden sonra eril Nominativ zayıf eki -e'dir. 'höchsten' Akkusativ ya da Dativ eki olur; 'höher' Komparativ'dir; 'hohe' (hoch'un çekimli biçimi) üstünlük bildirmez. 'am höchsten' yalnız yüklem ya da zarf olarak kullanılır (Dieser Berg ist am höchsten).",
+     "l": 2
+    },
+    {
+     "q": "Die Krankenschwester hat dem ---- eine Tablette gegeben.",
+     "o": [
+      "Patient",
+      "Patients",
+      "Patienten",
+      "Patiente",
+      "Patientem"
+     ],
+     "a": 2,
+     "e": "Patient n-Deklination'a giren eril bir isimdir: Nominativ dışındaki bütün hâllerde -en alır (den/dem/des Patienten). Burada geben fiilinin Dativ nesnesidir (dem). '-ent, -ant, -ist, -oge' ile biten ve yabancı kökenli eril kişi adları (Student, Polizist, Biologe) bu gruptadır. 'Patients' Genitiv'deki güçlü -s ekiyle karıştırılır; 'Patientem' diye bir ek yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Ich habe gestern einen Brief an ---- Meyer geschrieben.",
+     "o": [
+      "Herrn",
+      "Herr",
+      "Herren",
+      "Herrem",
+      "Hern"
+     ],
+     "a": 0,
+     "e": "Herr kelimesi n-Deklination'a girer: tekilde Nominativ dışındaki hâllerde Herrn olur (den/dem/des Herrn). an burada yön bildirir ve Akkusativ ister (einen Brief an jemanden schreiben); unvan adla birlikte artikelsiz kullanılır: an Herrn Meyer. 'Herren' çoğul biçimdir (Sehr geehrte Damen und Herren). Mektup ve e-posta adreslerinde de 'Herrn Meyer' yazılır.",
+     "l": 2
+    },
+    {
+     "q": "Die Schreibweise des ---- war im Formular falsch.",
+     "o": [
+      "Namen",
+      "Namens",
+      "Name",
+      "Names",
+      "Namense"
+     ],
+     "a": 1,
+     "e": "Name, Gedanke, Glaube, Wille gibi birkaç eril isim karışık bir çekim gösterir: Akkusativ ve Dativ'de -n (den/dem Namen), Genitiv'de ise -ns alır (des Namens). Bu yüzden 'des Namen' sık yapılan bir hatadır. 'Names' normal güçlü Genitiv eki gibi görünür ama bu isim için yanlıştır. Diğer n-Deklination isimleri (Student, Kollege) Genitiv'de yalnız -n/-en alır.",
+     "l": 3
+    },
+    {
+     "q": "Am Sonntag spazieren wir gern ---- Fluss entlang.",
+     "o": [
+      "dem",
+      "des",
+      "der",
+      "die",
+      "den"
+     ],
+     "a": 4,
+     "e": "entlang ismin arkasına gelince (son edat) Akkusativ ister: den Fluss entlang, die Straße entlang. İsmin önüne gelirse çoğunlukla Genitiv (entlang des Flusses), bazen Dativ kullanılır; bu soruda edat sonda olduğu için Akkusativ seçilmelidir. Fluss eril olduğundan den doğrudur. 'dem' ve 'des' önde kullanılan biçimlere aittir; 'der' ve 'die' dişil artikeldir.",
+     "l": 3
+    },
+    {
+     "q": "Die Sparkasse liegt direkt dem Rathaus ----.",
+     "o": [
+      "entlang",
+      "gegen",
+      "zwischen",
+      "gegenüber",
+      "neben"
+     ],
+     "a": 3,
+     "e": "gegenüber (karşısında) Dativ isteyen ve isimden sonra da gelebilen bir edattır: dem Rathaus gegenüber (belediye binasının karşısında). Cümlede edat isimden sonra boş bırakıldığı ve dem (Dativ) kullanıldığı için tek uygun seçenek gegenüber'dir. 'entlang' sonda Akkusativ ister; 'gegen', 'zwischen', 'neben' ise isimden önce kullanılır ve bu yapıda anlamsız olur.",
+     "l": 1
+    },
+    {
+     "q": "Das neue Hotel liegt etwas ---- Stadt, direkt am Waldrand.",
+     "o": [
+      "außerhalb die",
+      "außerhalb den",
+      "außerhalb dem",
+      "außerhalb des",
+      "außerhalb der"
+     ],
+     "a": 4,
+     "e": "außerhalb (dışında) ve innerhalb (içinde) Genitiv isteyen yer/zaman edatlarıdır. Stadt dişil olduğundan Genitiv'de der olur: außerhalb der Stadt (şehrin dışında). Dişil isimler Genitiv'de ek almaz. 'außerhalb des' eril/nötr isimle (außerhalb des Dorfes) doğru olurdu. 'die', 'den', 'dem' Genitiv biçimi olmadığı için yanlıştır. Bu edatları 'außer + Dativ' (dışında, hariç) ile karıştırmayın.",
+     "l": 2
+    },
+    {
+     "q": "Viele kleine Kinder haben Angst vor ---- Dunkelheit.",
+     "o": [
+      "die",
+      "den",
+      "der",
+      "dem",
+      "des"
+     ],
+     "a": 2,
+     "e": "Angst haben vor kalıbında vor, mecazi anlamda kullanılan iki yönlü bir edattır ve sabit olarak Dativ ister. Dunkelheit -heit ekiyle bittiği için dişildir; dişil Dativ artikeli der olur: vor der Dunkelheit. Edatlı fiil ve isimlerde yön/yer mantığı işlemez, hâl ezberlenmelidir; 'Wohin?' diye düşünüp Akkusativ (die) seçmek tipik tuzaktır. 'dem' eril/nötr Dativ'dir.",
+     "l": 2
+    },
+    {
+     "q": "Erinnerst du dich noch an ---- ersten Schultag?",
+     "o": [
+      "deinem",
+      "deinen",
+      "deines",
+      "deiner",
+      "dein"
+     ],
+     "a": 1,
+     "e": "sich erinnern an (hatırlamak) kalıbında an Akkusativ ister. Schultag eril olduğundan iyelik sözcüğü Akkusativ'de deinen olur, sıfat da -en alır: an deinen ersten Schultag. Edatlı fiillerde an'ın hâli fiile göre değişir: denken an ve sich erinnern an Akkusativ, teilnehmen an ve zweifeln an Dativ ister. 'deinem' Dativ, 'deines' Genitiv biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "Frau Demir nimmt morgen an ---- wichtigen Sitzung teil.",
+     "o": [
+      "eine",
+      "einen",
+      "einem",
+      "einer",
+      "eines"
+     ],
+     "a": 3,
+     "e": "teilnehmen an (bir şeye katılmak) kalıbında an Dativ ister. Sitzung -ung ile bittiği için dişildir; dişil Dativ'de belirsiz artikel einer olur, sıfat da -en alır: an einer wichtigen Sitzung. Aynı edatla gelen sich erinnern an ve denken an'ın Akkusativ istediğini hatırlayıp 'eine' seçmek bu sorunun tuzağıdır. 'einem' eril/nötr Dativ'dir.",
+     "l": 2
+    },
+    {
+     "q": "Die Eltern sind sehr stolz auf ---- Sohn.",
+     "o": [
+      "ihren",
+      "ihrem",
+      "ihres",
+      "ihrer",
+      "ihr"
+     ],
+     "a": 0,
+     "e": "stolz sein auf (bir şeyle gurur duymak) kalıbında auf Akkusativ ister. Sahibi çoğul (die Eltern) olduğu için iyelik sözcüğü ihr- olur; Sohn eril olduğundan Akkusativ'de ihren Sohn. Aynı mantık böse sein auf, neugierig sein auf için de geçerlidir. 'ihrem' Dativ olup 'zufrieden mit' gibi Dativ isteyen kalıplarda kullanılır; 'ihr' ise eril Akkusativ eki taşımaz.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki isimlerden hangisinin artikeli yanlış verilmiştir?",
+     "o": [
+      "das Mädchen",
+      "die Freiheit",
+      "der Winter",
+      "der Zeitung",
+      "das Häuschen"
+     ],
+     "a": 3,
+     "e": "-ung, -heit, -keit, -schaft, -ion ile biten isimler dişildir; bu yüzden doğrusu die Zeitung'dur. Küçültme ekleri -chen ve -lein ismi her zaman nötr yapar: das Mädchen, das Häuschen; doğal cinsiyet kadın olsa da Mädchen nötrdür. -heit dişil olduğu için die Freiheit doğrudur. Mevsim, ay ve gün adları erildir: der Winter, der Mai, der Montag.",
+     "l": 1
+    },
+    {
+     "q": "Das ist ---- neue Haustür unserer Nachbarn.",
+     "o": [
+      "das",
+      "die",
+      "der",
+      "den",
+      "dem"
+     ],
+     "a": 1,
+     "e": "Birleşik isimlerde cinsiyeti son kelime belirler: das Haus + die Tür = die Haustür. Cümlede yüklem ismi olarak Nominativ'dedir, bu yüzden die neue Haustür doğrudur. İlk kelimeye (das Haus) bakıp 'das' seçmek en sık yapılan hatadır. 'der', 'den', 'dem' hem cinsiyet hem hâl bakımından uymaz. Aynı kural das Wörterbuch, der Bahnhof, die Handtasche için de geçerlidir.",
+     "l": 2
+    },
+    {
+     "q": "Das Auto kam von der Straße ab und fuhr ---- einen Baum.",
+     "o": [
+      "mit",
+      "bei",
+      "gegen",
+      "aus",
+      "seit"
+     ],
+     "a": 2,
+     "e": "gegen (-e karşı, -e doğru çarpma) hep Akkusativ isteyen edatlardandır (durch, für, gegen, ohne, um). Bir şeye çarpma gegen ile anlatılır: gegen einen Baum fahren. einen eril Akkusativ olduğu için Dativ edatları (mit, bei, aus, seit) dil bilgisi açısından da uymaz. 'mit einen' biçiminde hem hâl hatası hem de 'ağaçla birlikte gitmek' gibi anlam hatası vardır.",
+     "l": 1
+    },
+    {
+     "q": "Auf dem Weg nach Italien fahren wir ---- einen langen Tunnel.",
+     "o": [
+      "durch",
+      "aus",
+      "mit",
+      "bei",
+      "seit"
+     ],
+     "a": 0,
+     "e": "durch (içinden geçerek) hep Akkusativ ister: durch einen Tunnel, durch den Park, durch die Stadt. Cümlede einen (eril Akkusativ) bulunduğu için yalnız Akkusativ edatı uygundur. aus, mit, bei ve seit hep Dativ ister; 'aus einem Tunnel' (tünelden dışarı) ancak Dativ artikelle mümkün olurdu. Akkusativ edatlarını DOGFU (durch, ohne, gegen, für, um) ile hatırlayabilirsiniz.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisinde iki yönlü edattan sonraki hâl yanlıştır?",
+     "o": [
+      "Die Katze springt auf das Sofa.",
+      "Wir hängen die Lampe über den Tisch.",
+      "Das Kind sitzt zwischen den Eltern.",
+      "Der Teppich liegt vor der Tür.",
+      "Ich stelle die Vase auf dem Tisch."
+     ],
+     "a": 4,
+     "e": "stellen (koymak) bir hareket ve yön bildirir (Wohin?), bu yüzden auf Akkusativ istemelidir: Ich stelle die Vase auf den Tisch. Cümlede Dativ (dem) kullanıldığı için hatalıdır. springen auf das Sofa ve hängen über den Tisch yön bildirir, Akkusativ doğrudur. sitzen ve liegen ise durum bildirir (Wo?): zwischen den Eltern ve vor der Tür Dativ'dir.",
+     "l": 3
+    },
+    {
+     "q": "„Der Lehrer erklärt den Schülern die Regel.“ cümlesinde „den Schülern“ hangi hâldedir?",
+     "o": [
+      "Dativ, çoğul",
+      "Akkusativ, çoğul",
+      "Nominativ, çoğul",
+      "Genitiv, çoğul",
+      "Akkusativ, tekil"
+     ],
+     "a": 0,
+     "e": "erklären iki nesne alır: kişi Dativ, açıklanan şey Akkusativ (jemandem etwas erklären). den + isimde -n eki çoğul Dativ'in işaretidir: den Schülern. Akkusativ çoğul olsaydı die Schüler olurdu; tekil eril Akkusativ ise den Schüler (ek yok). die Regel cümlenin Akkusativ nesnesidir. Çoğul Dativ'de artikel den, isim -n kuralı bu ayrımı yapmanın en kısa yoludur.",
+     "l": 2
+    },
+    {
+     "q": "Innerhalb ---- Woche müssen Sie die Rechnung bezahlen.",
+     "o": [
+      "eine",
+      "einem",
+      "einen",
+      "einer",
+      "eines"
+     ],
+     "a": 3,
+     "e": "innerhalb (içinde, zarfında) Genitiv ister; zaman ifadelerinde sık kullanılır: innerhalb einer Woche (bir hafta içinde). Woche dişil olduğundan belirsiz artikel Genitiv'de einer olur. 'eines' eril/nötr Genitiv'dir (innerhalb eines Monats). 'einem' Dativ biçimidir; günlük dilde zaman zaman duyulsa da sınavda Genitiv beklenir. 'eine' ve 'einen' Nominativ/Akkusativ'dir.",
+     "l": 2
+    },
+    {
+     "q": "Herr Braun ist ---- sehr erfahrener Arzt.",
+     "o": [
+      "einen",
+      "einem",
+      "ein",
+      "eines",
+      "einer"
+     ],
+     "a": 2,
+     "e": "sein, werden, bleiben fiilleriyle gelen yüklem ismi (Prädikativ) öznesi gibi Nominativ'dedir: Er ist ein erfahrener Arzt. Eril Nominativ'de belirsiz artikel ein olur, sıfat cinsiyeti göstermek için -er alır. Türkçede 'deneyimli bir doktordur' nesne gibi algılanıp einen seçilir; oysa sein nesne almaz. 'einem' Dativ, 'eines' Genitiv, 'einer' dişil biçimdir.",
+     "l": 1
+    },
+    {
+     "q": "Mein neuer Nachbar kommt aus Hamburg, er ist ----.",
+     "o": [
+      "Deutsche",
+      "Deutschen",
+      "Deutsches",
+      "Deutschem",
+      "Deutscher"
+     ],
+     "a": 4,
+     "e": "Deutsch-, milliyet bildiren isimler arasında sıfat gibi çekilen tek isimdir. Artikel olmadan yüklem konumunda eril tekil Nominativ güçlü çekim -er alır: Er ist Deutscher (ein Deutscher). 'Deutsche' ancak belirli artikelle (der Deutsche) ya da dişil kişi için (Sie ist Deutsche) doğrudur. 'Deutschen' Akkusativ/Dativ ya da çoğul zayıf biçimdir; 'Deutsches' nötr, dil adı ise das Deutsch(e) olur.",
+     "l": 3
+    },
+    {
+     "q": "Entschuldigung, darf ich ---- etwas fragen?",
+     "o": [
+      "Ihnen",
+      "Sie",
+      "Ihr",
+      "Ihrer",
+      "Ihres"
+     ],
+     "a": 1,
+     "e": "fragen fiili Türkçedeki 'birine sormak' yapısına rağmen kişiyi Akkusativ'de alır: jemanden fragen. Resmî hitap zamiri Sie'nin Akkusativ'i yine Sie'dir: Darf ich Sie etwas fragen? Türkçe yönelme hâlinden etkilenip Ihnen (Dativ) seçmek Türk öğrencilerin en tipik hatasıdır. Ihnen, antworten ve helfen gibi Dativ fiillerinde kullanılır. 'Ihr' ve 'Ihres' iyelik sözcükleridir.",
+     "l": 2
+    },
+    {
+     "q": "Kein ---- Mensch würde bei diesem Wetter ohne Jacke hinausgehen.",
+     "o": [
+      "vernünftige",
+      "vernünftigen",
+      "vernünftiges",
+      "vernünftigem",
+      "vernünftiger"
+     ],
+     "a": 4,
+     "e": "kein, ein gibi çekilen bir sözcüktür (karışık çekim). Eril Nominativ'de kein ek almadığından cinsiyet ve hâl bilgisini sıfat taşır: kein vernünftiger Mensch. Mensch eril ve cümlenin öznesidir. 'vernünftige' belirli artikelden sonra (der vernünftige Mensch) gelir; 'vernünftigen' Akkusativ, Dativ ya da kein'in çoğul biçiminden sonra kullanılır. Ayrıca Mensch n-Deklination'a girer: den Menschen.",
+     "l": 3
+    },
+    {
+     "q": "Der Tourist fragt den Polizisten nach ---- Weg zum Bahnhof.",
+     "o": [
+      "den",
+      "der",
+      "dem",
+      "des",
+      "die"
+     ],
+     "a": 2,
+     "e": "jemanden nach etwas fragen (birine bir şeyi sormak) kalıbında nach Dativ ister; nach hep Dativ edatıdır. Weg eril olduğundan dem Weg olur. Kişi (den Polizisten) Akkusativ'de, sorulan şey nach + Dativ'dedir. 'den Weg' yön mantığıyla yapılan bir hatadır; nach iki yönlü edat değildir. Polizist n-Deklination'a girdiği için Akkusativ'de Polizisten biçimini alır.",
+     "l": 2
+    },
+    {
+     "q": "Nach dem Essen gehen wir noch ein bisschen ---- See spazieren.",
+     "o": [
+      "im",
+      "ans",
+      "in den",
+      "am",
+      "vom"
+     ],
+     "a": 3,
+     "e": "Göl kıyısında yürüyüş yapmak bir yer (Wo?) bildirir; su kenarı için an kullanılır: am See (an dem See). spazieren gehen bir hedefe gidişi değil, belli bir yerde dolaşmayı anlatır, bu yüzden Dativ seçilir. 'ans' (an das) Akkusativ ve nötrdür, See ise erildir. 'im See' gölün içinde (yüzme) demektir; 'in den See' suyun içine doğru hareket bildirir. 'vom' bir yerden ayrılışı anlatır.",
+     "l": 3
     }
    ]
   },
@@ -1750,6 +2244,487 @@
      "a": 2,
      "e": "Süren eylem Partizip I (mastar + d) ile sıfatlaşır; belirli artikelden sonra Nominativ'de -e → das weinende Kind. 'weinendes' artikelsiz kullanımda olur.",
      "l": 3
+    },
+    {
+     "q": "Mein Vater ---- jeden Morgen mit dem Bus zur Arbeit.",
+     "o": [
+      "fahrt",
+      "fahre",
+      "fährt",
+      "fahren",
+      "fuhrt"
+     ],
+     "a": 2,
+     "e": "fahren, Präsens'te kökte ünlü değişimi olan fiillerdendir: du fährst, er/sie/es fährt. Değişim yalnız du ve er/sie/es şahıslarında görülür; ihr fahrt'ta umlaut yoktur. Özne 'mein Vater' üçüncü tekil şahıs olduğu için fährt doğrudur. 'fahrt' ihr biçimidir, 'fahre' ich, 'fahren' wir/sie/Sie biçimidir. Aynı gruptan schlafen → schläft, tragen → trägt, laufen → läuft.",
+     "l": 1
+    },
+    {
+     "q": "---- du, wo hier die nächste Apotheke ist?",
+     "o": [
+      "Weißt",
+      "Kennst",
+      "Wisst",
+      "Weiß",
+      "Kennt"
+     ],
+     "a": 0,
+     "e": "wissen bir bilgiyi bilmek demektir ve çoğunlukla yan cümleyle (wo, dass, ob) kullanılır: Weißt du, wo …? kennen ise bir kişiyi, yeri ya da şeyi tanımak anlamındadır ve isim nesne alır (Kennst du die Apotheke?). wissen düzensizdir: ich weiß, du weißt, er weiß, ihr wisst. 'Wisst' ihr, 'Weiß' ich/er biçimidir; 'Kennst' yan cümleyle kullanılamaz.",
+     "l": 1
+    },
+    {
+     "q": "Was ---- du normalerweise zum Frühstück? — Ein Brötchen mit Käse.",
+     "o": [
+      "esst",
+      "essen",
+      "esse",
+      "aß",
+      "isst"
+     ],
+     "a": 4,
+     "e": "essen Präsens'te e → i değişimi gösterir: du isst, er isst. Kök -s ile bittiği için du şahsında ayrıca -s eklenmez (isst, ısst değil). 'esst' ihr şahsının biçimidir; 'esse' ich, 'essen' wir/sie biçimidir. 'aß' Präteritum'dur ve 'normalerweise' (genellikle) zarfıyla uyuşmaz; ayrıca du ile aßest olurdu. Aynı gruptan sprechen → sprichst, nehmen → nimmst, geben → gibst.",
+     "l": 1
+    },
+    {
+     "q": "„Der Schauspieler soll sehr reich sein.“ cümlesinde „soll“ hangi anlamı katar?",
+     "o": [
+      "Zorunluluk, mecburiyet",
+      "Söylentiye göre, duyduğuma göre",
+      "İzin, müsaade",
+      "Yetenek, beceri",
+      "Kesine yakın kişisel tahmin"
+     ],
+     "a": 1,
+     "e": "sollen, başkalarından duyulan ve doğruluğu garanti edilmeyen bir bilgiyi aktarırken öznel anlam kazanır: Er soll reich sein = Zengin olduğu söyleniyor. Benzer biçimde wollen, öznenin kendisi hakkındaki iddiasını aktarır (Er will alles gewusst haben). Kesine yakın tahmin müssen ile (Er muss reich sein), izin dürfen ile, yetenek können ile anlatılır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde kip fiili güçlü bir tahmin (kanıta dayalı çıkarım) bildirir?",
+     "o": [
+      "Er muss morgen früh aufstehen.",
+      "Er darf heute länger bleiben.",
+      "Er will später Arzt werden.",
+      "Er muss zu Hause sein, das Licht brennt.",
+      "Er soll pünktlich zur Arbeit kommen."
+     ],
+     "a": 3,
+     "e": "müssen öznel kullanımda konuşanın bir kanıta dayanarak vardığı güçlü tahmini bildirir: Işık yanıyor, o hâlde evde olmalı. İkinci cümledeki müssen nesnel zorunluluktur (erken kalkmak zorunda). dürfen izin, wollen istek ya da niyet, sollen başkasının isteği ya da görevdir. Tahmin derecesi: muss (kesine yakın) > dürfte (muhtemel) > kann/könnte (mümkün).",
+     "l": 3
+    },
+    {
+     "q": "Als wir am Bahnhof ankamen, ---- der Zug gerade ab.",
+     "o": [
+      "fährt",
+      "fuhr",
+      "fuhrte",
+      "fahrte",
+      "gefahren"
+     ],
+     "a": 1,
+     "e": "Anlatı geçmişte (als … ankamen) olduğu için ana cümlede de Präteritum gerekir; 'gerade' iki olayın aynı anda gerçekleştiğini gösterir, bu yüzden Plusquamperfekt değil Präteritum seçilir. abfahren güçlü bir fiildir: fahren – fuhr – ist gefahren; ayrılabilen önek ab cümle sonuna gider. 'fuhrte' ve 'fahrte' düzenli fiil ekiyle yapılmış yanlış biçimlerdir; 'fährt' şimdiki zamandır.",
+     "l": 2
+    },
+    {
+     "q": "Früher ---- ich die Telefonnummern aller Freunde auswendig.",
+     "o": [
+      "wisste",
+      "weißte",
+      "wusst",
+      "gewusst",
+      "wusste"
+     ],
+     "a": 4,
+     "e": "wissen karışık (mixed) bir fiildir: kökü değişir ama düzenli fiil eki -te alır: wissen – wusste – gewusst. 'Früher' (eskiden) zarfı geçmiş zamanı gösterir; yazı ve anlatımda Präteritum doğaldır. 'wisste' ve 'weißte' yanlış uydurma biçimlerdir; 'gewusst' Partizip II'dir ve yardımcı fiil (habe) olmadan kullanılamaz. Aynı gruptan: denken – dachte, bringen – brachte, kennen – kannte.",
+     "l": 2
+    },
+    {
+     "q": "Sie hat fünf Jahre in Wien Medizin ----.",
+     "o": [
+      "studiert",
+      "gestudiert",
+      "studieren",
+      "studierte",
+      "gestudieret"
+     ],
+     "a": 0,
+     "e": "-ieren ile biten fiiller Partizip II'de ge- öneki almaz ve -t ile biter: studieren → studiert, telefonieren → telefoniert, passieren → passiert. Vurgu ilk hecede olmadığı için ge- eklenmez; bu kural be-, ver-, er- önekli fiillerle aynı mantığa dayanır. 'gestudiert' en sık yapılan hatadır. 'studierte' Präteritum biçimidir ve hat ile birlikte kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Hast du mir das Buch ----, das ich dir geliehen habe?",
+     "o": [
+      "mitgebringt",
+      "mitgebrachen",
+      "gemitbracht",
+      "mitgebracht",
+      "mitbrachte"
+     ],
+     "a": 3,
+     "e": "mitbringen hem ayrılabilen hem de karışık bir fiildir. bringen'in Partizip II'si gebracht'tır (kök değişir, -t eki alır); ayrılabilen önek mit başa gelir ve ge- önek ile kök arasına girer: mitgebracht. 'mitgebringt' kök değişimini, 'gemitbracht' ge-'nin yerini yanlış yapar. 'mitbrachte' Präteritum'dur ve Perfekt'te hast ile kullanılamaz.",
+     "l": 2
+    },
+    {
+     "q": "Das Baby ---- nach dem Füttern sofort eingeschlafen.",
+     "o": [
+      "hat",
+      "habe",
+      "ist",
+      "wurde",
+      "hatte"
+     ],
+     "a": 2,
+     "e": "einschlafen bir durum değişikliği (uyanıklıktan uykuya geçiş) bildirir; bu tür fiiller Perfekt'i sein ile kurar: Das Baby ist eingeschlafen. Buna karşılık schlafen (uyumak) bir durumdur ve haben alır: Es hat lange geschlafen. 'hat' ve 'hatte' bu nedenle yanlıştır; 'wurde' Passiv yardımcı fiilidir ve geçişsiz einschlafen edilgen yapılamaz. 'habe' şahıs olarak da uymaz.",
+     "l": 1
+    },
+    {
+     "q": "Was ist gestern Abend vor dem Bahnhof ----?",
+     "o": [
+      "gepassiert",
+      "passieren",
+      "passierte",
+      "passiert",
+      "gepasst"
+     ],
+     "a": 3,
+     "e": "passieren (olmak, meydana gelmek) iki kurala birden uyar: -ieren ile bittiği için Partizip II'de ge- almaz (passiert) ve bir olay ya da değişim bildirdiği için Perfekt'i sein ile kurar (ist passiert). Aynı şekilde geschehen: Was ist geschehen? 'gepassiert' ge- hatası; 'gepasst' ise passen (uymak) fiilinin Partizip II'sidir. 'passierte' Präteritum'dur.",
+     "l": 2
+    },
+    {
+     "q": "Der Pilot ---- das Flugzeug trotz des Sturms sicher nach Frankfurt geflogen.",
+     "o": [
+      "ist",
+      "hat",
+      "sei",
+      "wurde",
+      "habe"
+     ],
+     "a": 1,
+     "e": "Hareket fiilleri normalde sein alır (Ich bin nach Frankfurt geflogen), ancak doğrudan Akkusativ nesne alıp geçişli kullanıldıklarında Perfekt haben ile kurulur: Der Pilot hat das Flugzeug geflogen (uçağı uçurdu). Burada das Flugzeug nesnedir, bu yüzden hat doğrudur. Aynı kural fahren için de geçerlidir: Er hat das Auto in die Garage gefahren. 'sei' ve 'habe' Konjunktiv I'dir.",
+     "l": 3
+    },
+    {
+     "q": "„Er wird jetzt wohl im Büro sein.“ cümlesinin en uygun anlamı hangisidir?",
+     "o": [
+      "Muhtemelen şu an bürodadır.",
+      "Yarın büroya gidecektir.",
+      "Şu an büroda olması gerekirdi.",
+      "Şu an kesinlikle büroda değildir.",
+      "Büroda çalışmak istemektedir."
+     ],
+     "a": 0,
+     "e": "werden + mastar (Futur I), şimdi ya da gelecek için bir tahmin de bildirebilir; 'wohl, vielleicht, sicher, wahrscheinlich' gibi zarflar bu anlamı güçlendirir. 'jetzt' zarfı burada gelecek anlamını dışlar, bu nedenle cümle 'Muhtemelen şu an bürodadır' demektir. 'Yarın gidecek' Futur'un zaman anlamıdır ama jetzt ile uyuşmaz. 'Olması gerekirdi' Konjunktiv II (müsste) ile anlatılır.",
+     "l": 3
+    },
+    {
+     "q": "Ich glaube, dass der Film erst um 20 Uhr ----.",
+     "o": [
+      "fängt an",
+      "anfangt",
+      "anfängt",
+      "angefangen",
+      "fängt"
+     ],
+     "a": 2,
+     "e": "Yan cümlede (dass, weil, wenn …) çekimli fiil cümlenin sonuna gider ve ayrılabilen fiilin öneki ayrılmaz, fiille bitişik yazılır: …, dass der Film um 20 Uhr anfängt. Ana cümlede ise önek ayrılır: Der Film fängt um 20 Uhr an. 'fängt an' ana cümle düzenidir; 'anfangt' umlautu unutmuştur; 'angefangen' Partizip II'dir ve yardımcı fiil gerektirir; 'fängt' tek başına önek eksik kalır.",
+     "l": 2
+    },
+    {
+     "q": "Der Chef scheint heute schlechte Laune ----.",
+     "o": [
+      "haben",
+      "hat",
+      "gehabt",
+      "zu hat",
+      "zu haben"
+     ],
+     "a": 4,
+     "e": "scheinen (görünmek) zu + mastar ile kullanılır: Er scheint krank zu sein. Bu yapı bir tahmin ya da izlenim bildirir (Şef bugün keyifsiz görünüyor). Kip fiillerinden (müssen, können) sonra zu kullanılmaz, ama scheinen, brauchen (nicht/nur), pflegen gibi fiiller zu ister. 'haben' zu'suz olduğu için, 'hat' ve 'zu hat' çekimli fiil olduğu için, 'gehabt' ise Partizip II olduğu için yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "Ich höre die Kinder im Garten ----.",
+     "o": [
+      "zu spielen",
+      "gespielt",
+      "spielen",
+      "spielt",
+      "gespielen"
+     ],
+     "a": 2,
+     "e": "Algı fiilleri hören, sehen, fühlen ile lassen, kip fiilleri gibi zu'suz mastar alır: Ich sehe ihn kommen. Ich höre die Kinder spielen (Çocukların oynadığını duyuyorum). 'zu spielen' bu fiillerden sonra yanlıştır. 'spielt' çekimli fiildir ve ikinci çekimli fiil olamaz; 'gespielt' Partizip II'dir ve anlamı bozar. Perfekt'te bu yapı çift mastar alabilir: Ich habe sie singen hören.",
+     "l": 1
+    },
+    {
+     "q": "Bitte setz ---- doch! Der Kaffee ist gleich fertig.",
+     "o": [
+      "dich",
+      "dir",
+      "sich",
+      "du",
+      "dein"
+     ],
+     "a": 0,
+     "e": "sich setzen (oturmak) dönüşlü bir fiildir ve dönüşlü zamir Akkusativ'dedir. Emir kipinde du şahsı söylenmez (Setz dich!) ama dönüşlü zamir du'ya göre çekilir: dich. 'dir' Dativ dönüşlü zamirdir ve cümlede ayrı bir Akkusativ nesne olduğunda kullanılır (Ich kaufe mir ein Buch). 'sich' üçüncü şahıs ve Sie içindir (Setzen Sie sich!). 'du' özne zamiridir.",
+     "l": 1
+    },
+    {
+     "q": "---- wartest du denn so lange? — Auf den Bus nach Hause.",
+     "o": [
+      "Wofür",
+      "Worauf",
+      "Woran",
+      "Wovon",
+      "Womit"
+     ],
+     "a": 1,
+     "e": "Edatlı fiillerde şeyler için soru wo(r) + edat ile kurulur; edat ünlüyle başlıyorsa araya -r- girer: warten auf → Worauf wartest du? Cevaptaki 'auf den Bus' soruda hangi edatın kullanılacağını gösterir. Wofür (für), Woran (an), Wovon (von), Womit (mit) farklı edatlara aittir: Woran denkst du? Wofür interessierst du dich? Kişiler için ise edat + kim: Auf wen wartest du?",
+     "l": 1
+    },
+    {
+     "q": "Freust du dich auf den Urlaub? — Ja, ich freue mich schon sehr ----.",
+     "o": [
+      "daran",
+      "darüber",
+      "dafür",
+      "damit",
+      "darauf"
+     ],
+     "a": 4,
+     "e": "Daha önce anılan bir şeyi edatlı fiilde tekrar ederken da(r) + edat kullanılır: sich freuen auf → darauf. Soruda 'auf den Urlaub' geçtiği için cevapta da auf korunur. 'darüber' sich freuen über (olmuş bir şeye sevinmek) için kullanılır; tatil henüz gelmemiştir. daran (denken an), dafür (sich interessieren für), damit (zufrieden sein mit) başka fiillere aittir.",
+     "l": 1
+    },
+    {
+     "q": "---- denkst du gerade? — An meine Großmutter.",
+     "o": [
+      "Woran",
+      "An was",
+      "Wem",
+      "An wen",
+      "Wen"
+     ],
+     "a": 3,
+     "e": "Edatlı fiillerde soru kelimesi cevabın kişi mi şey mi olduğuna göre değişir. Kişi için edat + soru zamiri (an wen, mit wem, auf wen), şey için wo(r)- birleşimi (woran, womit, worauf) kullanılır. Cevap bir kişidir (meine Großmutter) ve denken an Akkusativ ister: An wen denkst du? 'Woran' şeyler içindir; 'An was' günlük konuşmada duyulsa da standart değildir; 'Wem/Wen' edatı eksik bırakır.",
+     "l": 3
+    },
+    {
+     "q": "Die Tür des Geschäfts ---- seit gestern Abend geöffnet.",
+     "o": [
+      "wird",
+      "wurde",
+      "hat",
+      "worden",
+      "ist"
+     ],
+     "a": 4,
+     "e": "Bir eylemin sonucu olan durumu anlatan durum edilgeni (Zustandspassiv) sein + Partizip II ile kurulur: Die Tür ist geöffnet (kapı açık). 'seit gestern Abend' devam eden bir durumu gösterir; bu nedenle süreç bildiren werden-Passiv (wird/wurde geöffnet = açılıyor/açıldı) uymaz. 'hat geöffnet' etken çatıdır ve öznenin kapı olmasıyla anlamsızlaşır. 'worden' tek başına çekimli fiil olamaz.",
+     "l": 3
+    },
+    {
+     "q": "In der Bibliothek ---- nicht laut gesprochen.",
+     "o": [
+      "werden",
+      "ist",
+      "wird",
+      "hat",
+      "sind"
+     ],
+     "a": 2,
+     "e": "Öznesi olmayan (kişisiz) edilgen cümlelerde werden her zaman üçüncü tekil şahıstadır: Hier wird nicht geraucht, Am Sonntag wird nicht gearbeitet. Bu yapı genel bir kuralı ya da yasağı bildirir (Kütüphanede yüksek sesle konuşulmaz). Özne olmadığı için çoğul 'werden' ya da 'sind' kullanılamaz; 'ist gesprochen' durum edilgenidir ve anlam vermez; 'hat' etken çatı yardımcı fiilidir.",
+     "l": 2
+    },
+    {
+     "q": "Die Pakete ---- gestern vom Postboten gebracht.",
+     "o": [
+      "wurde",
+      "wurden",
+      "wird",
+      "worden",
+      "hat"
+     ],
+     "a": 1,
+     "e": "Edilgen cümlede werden, öznenin sayısına uyar. Özne die Pakete çoğul olduğundan ve gestern geçmişi gösterdiğinden Präteritum çoğul wurden gerekir: Die Pakete wurden gebracht. 'wurde' tekil öznede doğru olurdu; 'wird' şimdiki zamandır. 'worden' Perfekt edilgende sein ile birlikte kullanılır (sind gebracht worden). Etken yapan kişi von + Dativ ile verilir: vom Postboten.",
+     "l": 1
+    },
+    {
+     "q": "Dieses Problem ---- leicht lösen, wenn alle zusammenarbeiten.",
+     "o": [
+      "ist sich",
+      "wird sich",
+      "hat sich",
+      "lässt sich",
+      "lassen sich"
+     ],
+     "a": 3,
+     "e": "sich lassen + mastar, edilgen ve olanak anlamını birlikte taşır: Das Problem lässt sich lösen = Das Problem kann gelöst werden (çözülebilir). Özne das Problem tekil olduğundan lässt sich doğrudur; 'lassen sich' çoğul özneyle kullanılır. sein + zu + mastar da benzer anlam verir ama zu gerektirir (ist leicht zu lösen). 'wird sich' ve 'hat sich' yapıları mastarla bu anlamı kuramaz.",
+     "l": 3
+    },
+    {
+     "q": "„Der Antrag ist bis Freitag abzugeben.“ cümlesinin en uygun anlamı hangisidir?",
+     "o": [
+      "Dilekçe cuma gününe kadar teslim edilmelidir.",
+      "Dilekçe cuma günü teslim edildi.",
+      "Dilekçe cumaya kadar geri alınabilir.",
+      "Dilekçe cumadan önce teslim edilmemelidir.",
+      "Dilekçe cuma günü teslim alınacaktır."
+     ],
+     "a": 0,
+     "e": "sein + zu + mastar edilgen anlamlı bir yapıdır ve bağlama göre zorunluluk (müssen) ya da olanak (können) bildirir. Resmî talimatlarda çoğunlukla zorunluluktur: Der Antrag ist abzugeben = Der Antrag muss abgegeben werden. 'teslim edildi' geçmiş bir olay anlatır, yapıda geçmiş yoktur. 'edilmemelidir' olumsuzluk ekler; 'geri alınabilir' ise abgeben (teslim etmek) fiilinin anlamını tersine çevirir.",
+     "l": 3
+    },
+    {
+     "q": "„Das Wasser in diesem See ist nicht trinkbar.“ cümlesinin anlamca en yakın karşılığı hangisidir?",
+     "o": [
+      "Das Wasser wird nicht getrunken.",
+      "Das Wasser darf getrunken werden.",
+      "Man muss das Wasser trinken.",
+      "Das Wasser kann nicht getrunken werden.",
+      "Das Wasser wurde nicht getrunken."
+     ],
+     "a": 3,
+     "e": "Fiil kökü + -bar eki, edilgen ve olanak anlamını taşır: trinkbar = getrunken werden kann (içilebilir). Olumsuzla 'içilemez' olur: Das Wasser kann nicht getrunken werden. 'wird nicht getrunken' içilmediğini (bir alışkanlığı) anlatır, olanaktan söz etmez. 'darf' izin bildirir ve olumsuzluğu kaldırır. Benzer sözcükler: lesbar, machbar, erreichbar, waschbar.",
+     "l": 2
+    },
+    {
+     "q": "Wenn wir früher losgefahren ----, hätten wir den Zug nicht verpasst.",
+     "o": [
+      "hätten",
+      "wären",
+      "würden",
+      "waren",
+      "sind"
+     ],
+     "a": 1,
+     "e": "Geçmişteki gerçek dışı şart Konjunktiv II'nin geçmiş biçimiyle kurulur: hätte/wäre + Partizip II. Yardımcı fiil, Perfekt'teki gibi seçilir. losfahren hareket bildirdiği için sein alır (wir sind losgefahren), Konjunktiv II'de wären olur. 'hätten' haben alan fiiller için doğrudur; ana cümledeki hätten (verpasst) tuzaktır. 'waren' Plusquamperfekt'tir ve gerçek dışılık bildirmez.",
+     "l": 3
+    },
+    {
+     "q": "---- Sie mir bitte sagen, wie spät es ist?",
+     "o": [
+      "Konnten",
+      "Könnte",
+      "Könnten",
+      "Gekonnt",
+      "Kannst"
+     ],
+     "a": 2,
+     "e": "Kibar ricalarda Konjunktiv II biçimleri kullanılır: Könnten Sie …? Würden Sie …? Hätten Sie …? können'in Konjunktiv II'si umlaut taşır: ich könnte, Sie könnten. 'Konnten' umlautsuz olduğu için Präteritum'dur ve geçmiş anlamı verir. 'Könnte' Sie ile şahıs uyumu bozuk, 'Kannst' du şahsına aittir ve Sie ile kullanılamaz. 'Gekonnt' Partizip II'dir, çekimli fiil yerine geçemez.",
+     "l": 1
+    },
+    {
+     "q": "Guten Tag, ich ---- gern ein Glas Wasser und die Speisekarte, bitte.",
+     "o": [
+      "hätte",
+      "hatte",
+      "hättet",
+      "hat",
+      "gehabt"
+     ],
+     "a": 0,
+     "e": "Restoran ve mağazada kibar istek bildirmek için ich hätte gern / ich möchte kalıpları kullanılır. hätte, haben'in Konjunktiv II biçimidir ve umlaut taşır. 'hatte' umlautsuz Präteritum'dur; 'geçmişte bir bardak suyum vardı' gibi bağlama uymayan bir anlam verir. 'hättet' ihr, 'hat' er/sie/es biçimidir. 'gehabt' Partizip II'dir ve yardımcı fiil olmadan kullanılamaz.",
+     "l": 1
+    },
+    {
+     "q": "Er spricht so laut, als ---- er der Chef im Büro.",
+     "o": [
+      "war",
+      "ist",
+      "würde",
+      "wird",
+      "wäre"
+     ],
+     "a": 4,
+     "e": "als ob / als wenn ya da yalnız als ile kurulan karşılaştırma cümleleri gerçek dışı bir durumu anlatır ve Konjunktiv kullanır. Yalnız als ile kurulduğunda çekimli fiil hemen als'tan sonra gelir: als wäre er der Chef (sanki şefmiş gibi). Bu yapıda haber kipi (war, ist, wird) kullanılmaz. 'würde' tek başına yüklem olamaz; würde + mastar gerekirdi (als würde er …).",
+     "l": 3
+    },
+    {
+     "q": "Die Nachbarn sagten, sie ---- in der Nacht nichts gehört.",
+     "o": [
+      "hätten",
+      "haben",
+      "hatten",
+      "habe",
+      "hätte"
+     ],
+     "a": 0,
+     "e": "Dolaylı anlatımda Konjunktiv I kullanılır; ancak Konjunktiv I biçimi haber kipiyle aynıysa (sie haben = sie haben) yerine Konjunktiv II geçer: sie hätten. Özne çoğul (sie = die Nachbarn) olduğundan 'habe' ve 'hätte' şahıs bakımından uymaz. 'haben' ayırt edici değildir, 'hatten' ise doğrudan anlatım gibi gerçeği aktarır. Tekil öznede ise Konjunktiv I yeterlidir: Er sagte, er habe nichts gehört.",
+     "l": 3
+    },
+    {
+     "q": "---- doch nicht so ungeduldig! (du)",
+     "o": [
+      "Bist",
+      "Seid",
+      "Sein",
+      "Sei",
+      "Wäre"
+     ],
+     "a": 3,
+     "e": "sein fiilinin emir kipi düzensizdir: du → Sei!, ihr → Seid!, Sie → Seien Sie! Parantezdeki 'du' tekil samimi hitabı gösterir, bu yüzden Sei doğrudur. 'Seid' ihr biçimidir; 'Bist' haber kipinin şimdiki zaman çekimidir ve emir cümlesi kurmaz. 'Sein' mastardır; 'Wäre' Konjunktiv II'dir ve emir anlamı vermez. Emir kipinde du zamiri söylenmez.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki emir cümlelerinden hangisi dil bilgisi bakımından doğrudur? (Sie, aufmachen)",
+     "o": [
+      "Aufmachen Sie bitte das Fenster!",
+      "Machen bitte Sie das Fenster auf!",
+      "Machen Sie bitte das Fenster auf!",
+      "Sie machen bitte auf das Fenster!",
+      "Machen Sie bitte auf das Fenster!"
+     ],
+     "a": 2,
+     "e": "Sie ile emir kipinde çekimli fiil başa gelir, hemen ardından Sie söylenir; ayrılabilen fiilin öneki cümlenin sonuna gider: Machen Sie bitte das Fenster auf! 'Aufmachen Sie' öneki ayırmamıştır. 'Machen bitte Sie' zamirin yerini bozar. 'auf das Fenster' yapısında önek edat gibi kullanılmış ve sona gitmemiştir; bu, Türk öğrencilerin ayrılabilen fiillerde yaptığı tipik hatadır.",
+     "l": 2
+    },
+    {
+     "q": "Als Kind ---- ich nie früh ins Bett gehen.",
+     "o": [
+      "willte",
+      "wolle",
+      "will",
+      "gewollt",
+      "wollte"
+     ],
+     "a": 4,
+     "e": "Kip fiilleri Präteritum'da umlautlarını kaybeder ve -te alır: wollen → wollte, können → konnte, müssen → musste, dürfen → durfte. 'Als Kind' geçmişi gösterir; konuşmada da kip fiillerinin geçmişi çoğunlukla Präteritum'la anlatılır. 'willte' uydurma bir biçimdir; 'will' şimdiki zaman, 'wolle' Konjunktiv I'dir. 'gewollt' Partizip II'dir; mastarla kullanıldığında Perfekt'te çift mastar gerekir (habe gehen wollen).",
+     "l": 2
+    },
+    {
+     "q": "Entschuldigung, ich ----, du kommst heute nicht mehr.",
+     "o": [
+      "denkte",
+      "dachte",
+      "dachtete",
+      "gedacht",
+      "denkt"
+     ],
+     "a": 1,
+     "e": "denken karışık bir fiildir: kök değişir ama düzenli -te eki alır: denken – dachte – gedacht. 'Sanmıştım ki gelmeyeceksin' anlamında geçmiş bir düşünce anlatıldığından Präteritum dachte gerekir. 'denkte' düzenli fiil gibi çekilmiştir; 'dachtete' eki iki kez almıştır. 'gedacht' Partizip II olup haben olmadan kullanılamaz; 'denkt' üçüncü tekil şahıs şimdiki zamandır.",
+     "l": 2
+    },
+    {
+     "q": "Wir bitten Sie ---- Verständnis für die Verspätung.",
+     "o": [
+      "für",
+      "auf",
+      "nach",
+      "über",
+      "um"
+     ],
+     "a": 4,
+     "e": "bitten um + Akkusativ (bir şeyi rica etmek) sabit bir kalıptır: um Hilfe bitten, um Verständnis bitten. Duyurularda ve resmî metinlerde sık geçer (Gecikme için anlayışınızı rica ederiz). 'für' Verständnis'ten sonra 'für die Verspätung' olarak ayrıca geçmektedir, çeldirici bu yüzden cazip görünür. bitten'i fragen nach ve sich bedanken für ile karıştırmamak gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Nach dem langen Spaziergang hat er sich müde aufs Sofa ----.",
+     "o": [
+      "gesessen",
+      "gesitzt",
+      "gesetzt",
+      "sitzen",
+      "setzte"
+     ],
+     "a": 2,
+     "e": "setzen (oturtmak, sich setzen = oturmak) hareket bildiren düzenli bir fiildir ve yön (Wohin?) ister: aufs Sofa (auf das, Akkusativ). Partizip II'si gesetzt'tir. sitzen ise bir durumdur (oturuyor olmak), Dativ ister (auf dem Sofa) ve düzensizdir: gesessen. Burada hem dönüşlü sich hem Akkusativ (aufs) hareket fiilini gösterir. 'gesitzt' yanlış bir biçim, 'setzte' Präteritum'dur.",
+     "l": 2
     }
    ]
   },
@@ -2625,6 +3600,487 @@
      "a": 1,
      "e": "indem 'yaparak, -mek suretiyle' anlamında yol/yöntem bildirir. 'damit' amaç bildirir, burada anlamı bozar.",
      "l": 3
+    },
+    {
+     "q": "Er hat zwar viel gelernt, ---- die Prüfung hat er trotzdem nicht bestanden.",
+     "o": [
+      "sondern",
+      "denn",
+      "aber",
+      "oder",
+      "weil"
+     ],
+     "a": 2,
+     "e": "zwar … aber çift bağlacı 'gerçi … ama' anlamında bir taviz ve karşıtlık bildirir: Er hat zwar viel gelernt, aber … Cümledeki trotzdem de karşıtlığı destekler. 'sondern' ilk cümlede bir olumsuzluk (nicht, kein) gerektirir. 'denn' ve 'weil' sebep bildirir, oysa çok çalışmak sınavı geçememenin sebebi değildir. 'oder' seçenek sunar ve zwar ile kalıp oluşturmaz.",
+     "l": 2
+    },
+    {
+     "q": "Ich spreche ---- Deutsch ---- Englisch. (Hem Almanca hem de İngilizce konuşurum.)",
+     "o": [
+      "sowohl / als auch",
+      "weder / noch",
+      "entweder / oder",
+      "zwar / aber",
+      "je / desto"
+     ],
+     "a": 0,
+     "e": "sowohl … als auch 'hem … hem de' anlamında iki öğeyi birlikte olumlar: sowohl Deutsch als auch Englisch. weder … noch 'ne … ne de' anlamında iki öğeyi birlikte olumsuzlar, entweder … oder 'ya … ya da' anlamında seçenek bildirir. zwar … aber taviz-karşıtlık, je … desto orantı bildirir. Türkçe ipucundaki 'hem … hem de' kalıbı doğrudan sowohl … als auch'a karşılık gelir.",
+     "l": 1
+    },
+    {
+     "q": "---- ich das Abendessen koche, deckst du bitte den Tisch. (Ben yemeği pişirirken)",
+     "o": [
+      "Bevor",
+      "Nachdem",
+      "Seit",
+      "Damit",
+      "Während"
+     ],
+     "a": 4,
+     "e": "während yan cümle bağlacı olarak iki eylemin aynı anda gerçekleştiğini bildirir: Während ich koche, … (Ben pişirirken). Türkçe ipucundaki '-irken' eki eşzamanlılığı gösterir. 'Bevor' (-meden önce) ve 'Nachdem' (-dikten sonra) sıralı olaylar içindir. 'Seit' geçmişten beri süren durumu, 'Damit' ise amacı anlatır. während ayrıca Genitiv edatı olarak da kullanılır: während des Essens.",
+     "l": 1
+    },
+    {
+     "q": "Ich weiß nicht mehr genau, ---- ich ihn zum letzten Mal gesehen habe.",
+     "o": [
+      "als",
+      "wann",
+      "wenn",
+      "seit",
+      "damit"
+     ],
+     "a": 1,
+     "e": "wann bir soru sözcüğüdür; doğrudan ve dolaylı zaman sorularında kullanılır: Wann kommst du? / Ich weiß nicht, wann … Burada 'ne zaman gördüğümü hatırlamıyorum' anlamında dolaylı bir soru vardır. 'als' geçmişteki tek bir olayı bağlar (Als ich ihn sah, …), soru bildirmez. 'wenn' şart ya da tekrar bildirir. Türkçedeki 'ne zaman' ve '-dığında' ayrımı wann/als/wenn seçimini belirler.",
+     "l": 2
+    },
+    {
+     "q": "Früher, ---- wir im Sommer Ferien hatten, fuhren wir immer ans Meer.",
+     "o": [
+      "als",
+      "wann",
+      "ob",
+      "wenn",
+      "dass"
+     ],
+     "a": 3,
+     "e": "Geçmişte bir kez olan olaylar als ile, geçmişte tekrarlanan olaylar ise wenn ile bağlanır. Cümlede 'immer' ve 'im Sommer' her yaz tekrarlanan bir alışkanlığı gösterir: Her yaz tatil olduğunda denize giderdik. Bu nedenle als değil wenn doğrudur; als burada en güçlü çeldiricidir çünkü cümle geçmiş zamandadır. 'wann' soru sözcüğü, 'ob' dolaylı evet/hayır sorusu bağlacıdır.",
+     "l": 3
+    },
+    {
+     "q": "„dennoch“ kelimesi anlamca aşağıdakilerden hangisine en yakındır?",
+     "o": [
+      "deshalb",
+      "trotzdem",
+      "außerdem",
+      "danach",
+      "sonst"
+     ],
+     "a": 1,
+     "e": "dennoch (yine de, buna rağmen) karşıtlık ve taviz bildiren bir bağlaç zarfıdır; anlamca trotzdem ile aynıdır: Es regnete, dennoch gingen wir spazieren. İkisinden sonra da çekimli fiil hemen gelir. 'deshalb' sebep-sonuç (bu yüzden), 'außerdem' ekleme (ayrıca), 'danach' zaman sırası (ondan sonra), 'sonst' koşullu sonuç (yoksa) bildirir. Akademik metinlerde dennoch ve jedoch sık kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Die Wohnung ist zu teuer. ---- liegt sie sehr weit vom Stadtzentrum entfernt.",
+     "o": [
+      "Trotzdem",
+      "Deshalb",
+      "Stattdessen",
+      "Sonst",
+      "Außerdem"
+     ],
+     "a": 4,
+     "e": "İkinci cümle, daireye karşı ikinci bir olumsuz özellik ekler; ekleme bildiren bağlaç zarfı außerdem (ayrıca, üstelik) bu ilişkiyi kurar. Bağlaç zarfı ilk sıraya geçince çekimli fiil hemen ardından gelir: Außerdem liegt sie … 'Trotzdem' karşıtlık, 'Deshalb' sonuç bildirir; ama pahalı olması uzak olmasının sebebi değildir. 'Stattdessen' bir şeyin yerine başka bir şeyi, 'Sonst' ise koşullu sonucu anlatır.",
+     "l": 1
+    },
+    {
+     "q": "Beeil dich, ---- verpassen wir den letzten Bus!",
+     "o": [
+      "sonst",
+      "deshalb",
+      "trotzdem",
+      "außerdem",
+      "denn"
+     ],
+     "a": 0,
+     "e": "sonst (yoksa, aksi takdirde) bir uyarıdan sonra istenmeyen sonucu bildirir: Acele et, yoksa son otobüsü kaçırırız. Bağlaç zarfı olduğu için fiil hemen ardından gelir: sonst verpassen wir. 'deshalb' sebep-sonuç kurar ama acele etmek otobüsü kaçırmanın sebebi değildir. 'trotzdem' karşıtlık bildirir. 'denn' sıralama bağlacıdır ve fiili ikinci sırada tutar (denn wir verpassen); ayrıca anlam da uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Der Einbrecher verließ das Haus, ---- jemand ihn bemerkt hat.",
+     "o": [
+      "ohne zu",
+      "statt",
+      "damit",
+      "ohne dass",
+      "um"
+     ],
+     "a": 3,
+     "e": "ohne dass (-meden, -mediği hâlde) iki cümlenin öznesi farklı olduğunda kullanılan yan cümle bağlacıdır: Kimse onu fark etmeden evden çıktı. Burada ana cümlenin öznesi der Einbrecher, yan cümlenin öznesi jemand'dır. Özneler aynı olsaydı ohne … zu kullanılırdı (Er ging, ohne ein Wort zu sagen). 'ohne zu' sonda mastar gerektirir. 'damit' amaç bildirir; 'um' ise zu'lu mastarla gelir.",
+     "l": 3
+    },
+    {
+     "q": "Amaç bildiren aşağıdaki cümlelerden hangisi dil bilgisi bakımından doğrudur?",
+     "o": [
+      "Ich spare Geld, damit ich mir ein Auto zu kaufen.",
+      "Ich spare Geld, um ich mir ein Auto kaufe.",
+      "Ich spare Geld, um mir ein Auto zu kaufen.",
+      "Ich spare Geld, um mir zu ein Auto kaufen.",
+      "Ich spare Geld, damit mir ein Auto kaufen."
+     ],
+     "a": 2,
+     "e": "Amaç bildirirken özneler aynıysa um … zu + mastar kullanılır ve zu mastarın hemen önüne gelir: um mir ein Auto zu kaufen. damit ise çekimli fiil ve ayrı bir özne ister (damit ich mir ein Auto kaufe); zu kullanılmaz. 'damit … zu kaufen' iki yapıyı karıştırır. 'um ich …' yapısında um'dan sonra özne ve çekimli fiil olamaz. zu'nun yeri de yanlış verilmiş seçenek hatalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Der Koffer war ---- schwer, ---- ich ihn allein nicht tragen konnte.",
+     "o": [
+      "zu / um",
+      "sodass / so",
+      "je / desto",
+      "so / dass",
+      "so / ob"
+     ],
+     "a": 3,
+     "e": "so + sıfat … dass yapısı 'o kadar … ki' anlamında bir sonuç bildirir: Bavul o kadar ağırdı ki tek başıma taşıyamadım. so, sıfatın derecesini vurgular; dass ise sonucu bağlar ve fiili sona gönderir. 'zu … um' yapısı zu'lu mastar gerektirir (zu schwer, um ihn zu tragen). 'sodass' tek parça kullanılır, sıfatın önüne gelmez. 'je … desto' karşılaştırmalı sıfat ister.",
+     "l": 2
+    },
+    {
+     "q": "Dolaylı soru içeren aşağıdaki cümlelerden hangisinin kelime dizilişi doğrudur?",
+     "o": [
+      "Kannst du mir sagen, wo wohnst du?",
+      "Kannst du mir sagen, wo du wohnst?",
+      "Kannst du mir sagen, wo du wohnen?",
+      "Kannst du mir sagen, du wo wohnst?",
+      "Kannst du mir sagen, wo wohnst?"
+     ],
+     "a": 1,
+     "e": "Dolaylı soru cümleleri (Kannst du mir sagen, …; Ich weiß nicht, …) yan cümle gibi davranır: soru sözcüğü başa, çekimli fiil sona gider: wo du wohnst. Doğrudan sorudaki düzeni (wo wohnst du?) korumak Türk öğrencilerin en sık hatasıdır. 'du wo wohnst' soru sözcüğünün yerini bozar; 'wo du wohnen' fiili çekmemiştir; son seçenekte ise özne eksiktir.",
+     "l": 1
+    },
+    {
+     "q": "Die Firma, für ---- meine Schwester arbeitet, ist sehr bekannt.",
+     "o": [
+      "die",
+      "der",
+      "den",
+      "dem",
+      "deren"
+     ],
+     "a": 0,
+     "e": "Edatlı ilgi cümlelerinde edat ilgi zamirinin önüne gelir ve hâli edat belirler. für hep Akkusativ ister; die Firma dişil olduğundan Akkusativ dişil ilgi zamiri die olur: für die meine Schwester arbeitet. 'der' Dativ dişil biçimdir ve mit, bei gibi Dativ edatlarıyla gelir (bei der sie arbeitet). 'deren' Genitiv, 'den' eril Akkusativ, 'dem' eril/nötr Dativ'dir.",
+     "l": 2
+    },
+    {
+     "q": "Die Nachbarn, ---- Hund jede Nacht bellt, sind endlich umgezogen.",
+     "o": [
+      "dessen",
+      "denen",
+      "deren",
+      "die",
+      "der"
+     ],
+     "a": 2,
+     "e": "Genitiv ilgi zamiri iyelik bildirir ('köpeği her gece havlayan komşular'). Biçimi ana cümledeki isme göre seçilir: eril ve nötr tekil için dessen, dişil tekil ve bütün çoğullar için deren. die Nachbarn çoğul olduğu için deren doğrudur. Hund'un eril olması öğrenciyi dessen'e yönlendirir; ancak ilgi zamiri sahip olunan şeye değil sahibine uyar. 'denen' çoğul Dativ'dir.",
+     "l": 3
+    },
+    {
+     "q": "Das ist das kleine Café, ---- wir uns vor zehn Jahren kennengelernt haben.",
+     "o": [
+      "wohin",
+      "was",
+      "wer",
+      "wann",
+      "wo"
+     ],
+     "a": 4,
+     "e": "Bir yer bildiren isimden sonra edatlı ilgi zamiri (in dem) yerine wo kullanılabilir: das Café, wo wir uns kennengelernt haben = in dem wir … Şehir ve ülke adlarından sonra wo zorunluya yakındır (in Berlin, wo …). 'wohin' yön bildirir, tanışma yer bildirir. 'was' alles, nichts, das Beste gibi sözcüklerden sonra gelir; 'wer' genel kişi bildiren ilgi cümlesi kurar. 'wann' soru sözcüğüdür.",
+     "l": 2
+    },
+    {
+     "q": "---- zu spät zur Prüfung kommt, darf den Raum nicht mehr betreten.",
+     "o": [
+      "Wem",
+      "Was",
+      "Wer",
+      "Welcher",
+      "Wen"
+     ],
+     "a": 2,
+     "e": "wer, belli olmayan herkesi kapsayan genel ilgi cümleleri kurar: Wer zu spät kommt, darf nicht … (Geç gelen kimse giremez). wer, ilgi cümlesinde öznedir, bu yüzden Nominativ'dedir. 'Wem' Dativ, 'Wen' Akkusativ biçimidir ve 'kommt' fiilinin öznesi olamaz. 'Was' kişi değil şey için kullanılır. Atasözlerinde de sık görülür: Wer A sagt, muss auch B sagen.",
+     "l": 3
+    },
+    {
+     "q": "Das war das Beste, ---- ich in diesem Urlaub gegessen habe.",
+     "o": [
+      "was",
+      "das",
+      "dass",
+      "welches",
+      "wo"
+     ],
+     "a": 0,
+     "e": "İsimleşmiş en üstünlük sıfatlarından (das Beste, das Schönste) ve alles, nichts, etwas, vieles gibi belirsiz sözcüklerden sonra ilgi zamiri olarak was kullanılır: das Beste, was ich gegessen habe. das Beste nötr görünse de das ya da welches kullanmak standart dilde yanlıştır. 'dass' bir bağlaçtır, ilgi zamiri değildir. 'wo' yer bildiren isimlerden sonra gelir.",
+     "l": 3
+    },
+    {
+     "q": "Er sagt, dass er gestern leider nicht ---- kommen können.",
+     "o": [
+      "ist",
+      "hat",
+      "wird",
+      "war",
+      "wurde"
+     ],
+     "a": 1,
+     "e": "Kip fiilli Perfekt'te çift mastar oluşur: Er hat nicht kommen können. Bu yapı yan cümleye girdiğinde çekimli yardımcı fiil sona değil, iki mastarın önüne geçer: …, dass er nicht hat kommen können. kommen tek başına sein alsa da yardımcı fiili kip fiili können belirler ve können haben ile kurulur; bu yüzden 'ist' tuzaktır. 'wird' gelecek zaman, 'war' ve 'wurde' farklı yapılardır.",
+     "l": 3
+    },
+    {
+     "q": "„Onu tanımıyorum.“ cümlesinin Almanca karşılığı olarak hangisinde nicht doğru yerdedir?",
+     "o": [
+      "Ich nicht kenne ihn.",
+      "Kenne ich nicht ihn.",
+      "Nicht ich ihn kenne.",
+      "Ich ihn kenne nicht.",
+      "Ich kenne ihn nicht."
+     ],
+     "a": 4,
+     "e": "Bütün cümleyi olumsuzlayan nicht, çekimli fiilden ve zamir nesneden sonra, cümlenin sonuna doğru gelir: Ich kenne ihn nicht. Ana cümlede fiil ikinci sırada olmalıdır; 'Ich nicht kenne ihn' ve 'Ich ihn kenne nicht' bu kuralı bozar. 'Kenne ich nicht ihn' soru düzenindedir ve nicht zamirden önce gelmiştir. nicht yalnız bir öğeyi vurguluyorsa o öğenin önüne geçer: nicht ihn, sondern sie.",
+     "l": 1
+    },
+    {
+     "q": "TeKaMoLo (zaman – sebep – tarz – yer) sıralamasına göre hangi cümlenin orta alanı en doğal düzendedir?",
+     "o": [
+      "Ich fahre nach Berlin mit dem Zug wegen der Konferenz morgen.",
+      "Ich fahre mit dem Zug morgen nach Berlin wegen der Konferenz.",
+      "Ich fahre wegen der Konferenz nach Berlin morgen mit dem Zug.",
+      "Ich fahre morgen wegen der Konferenz mit dem Zug nach Berlin.",
+      "Ich fahre nach Berlin morgen mit dem Zug wegen der Konferenz."
+     ],
+     "a": 3,
+     "e": "Orta alandaki zarf tümleçlerinin vurgusuz sırası TeKaMoLo kuralıyla özetlenir: temporal (wann? morgen), kausal (warum? wegen der Konferenz), modal (wie? mit dem Zug), lokal (wo/wohin? nach Berlin). Doğru seçenek bu sırayı izler. Diğer seçeneklerde yer bildiren 'nach Berlin' öne alınmış ya da zaman ifadesi sona atılmıştır; bunlar ancak özel vurgu taşıyınca kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "„Weil er krank war, konnte er nicht kommen.“ cümlesindeki yan cümlenin isim üslubundaki (Nominalstil) karşılığı hangisidir?",
+     "o": [
+      "Trotz seiner Krankheit",
+      "Während seiner Krankheit",
+      "Statt seiner Krankheit",
+      "Außer seiner Krankheit",
+      "Wegen seiner Krankheit"
+     ],
+     "a": 4,
+     "e": "Akademik ve resmî metinlerde yan cümleler sık sık edat grubuna dönüştürülür. weil (çünkü) bildiren yan cümlenin karşılığı wegen + Genitiv'dir: Wegen seiner Krankheit konnte er nicht kommen. obwohl'un karşılığı trotz, während (bağlaç) karşılığı während (edat), statt dass karşılığı statt'tır. 'Trotz' anlamı tersine çevirir; 'Während' yalnız zaman bildirir, sebep değil.",
+     "l": 2
+    },
+    {
+     "q": "„Trotz der hohen Kosten wurde das Projekt fortgesetzt.“ cümlesinin yan cümleli karşılığı hangisidir?",
+     "o": [
+      "Weil die Kosten hoch waren, wurde das Projekt fortgesetzt.",
+      "Wenn die Kosten hoch sind, wird das Projekt fortgesetzt.",
+      "Obwohl die Kosten hoch waren, wurde das Projekt fortgesetzt.",
+      "Damit die Kosten hoch bleiben, wurde das Projekt fortgesetzt.",
+      "Nachdem die Kosten hoch waren, wurde das Projekt eingestellt."
+     ],
+     "a": 2,
+     "e": "trotz + Genitiv bir taviz bildirir ve yan cümlede obwohl'a karşılık gelir: Maliyetler yüksek olmasına rağmen proje sürdürüldü. Zaman (Präteritum) ve edilgen yapı korunmalıdır. 'Weil' sebep bildirir ve anlamı çarpıtır; 'Wenn … sind' zamanı ve anlamı değiştirir. 'Damit' amaç bildirir. Son seçenekte fortgesetzt (sürdürüldü) yerine eingestellt (durduruldu) gelmiştir.",
+     "l": 3
+    },
+    {
+     "q": "„die von der Polizei gesuchte Frau“ ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "polisi arayan kadın",
+      "polisin aradığı kadın",
+      "polisin bulduğu kadın",
+      "polise yardım eden kadın",
+      "polisi arayacak kadın"
+     ],
+     "a": 1,
+     "e": "Partizip II ile kurulan sıfat-fiil grubu (Partizipialattribut) edilgen ve tamamlanmış/süregelen bir anlam taşır: gesucht = aranan. von der Polizei eylemi yapanı gösterir: polis tarafından aranan, yani polisin aradığı kadın. 'polisi arayan kadın' etken anlam verir ve Partizip I (die die Polizei suchende Frau) gerektirir. 'bulduğu' başka bir fiildir (gefunden). Bu yapılar Türkçeye çoğunlukla -dığı/-an ekiyle çevrilir.",
+     "l": 2
+    },
+    {
+     "q": "„die ständig steigenden Mietpreise“ ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "sürekli artırılmış kira fiyatları",
+      "sürekli düşen kira fiyatları",
+      "artık değişmeyen kira fiyatları",
+      "sürekli artan kira fiyatları",
+      "yakında artacak kira fiyatları"
+     ],
+     "a": 3,
+     "e": "Partizip I (mastar + d) etken ve eşzamanlı bir anlam taşır: steigend = artan, yükselen. ständig (sürekli) süregiden durumu vurgular. 'artırılmış' edilgen ve tamamlanmış bir anlam verir; bu Partizip II'ye (gesteigert) aittir. 'düşen' fiilin anlamını tersine çevirir (sinkend). 'artacak' gelecek bildirir; Partizip I zamanı değil, eşzamanlılığı gösterir.",
+     "l": 1
+    },
+    {
+     "q": "„das Ergebnis“ kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "sonuç",
+      "neden",
+      "deney",
+      "koşul",
+      "hedef"
+     ],
+     "a": 0,
+     "e": "das Ergebnis (sonuç, netice) akademik metinlerde en sık geçen isimlerdendir: Die Ergebnisse der Studie zeigen, … Eş anlamlıları das Resultat ve (bir eylemin sonucu olarak) die Folge'dir. 'neden' die Ursache ya da der Grund, 'deney' das Experiment ya da der Versuch, 'koşul' die Bedingung ya da die Voraussetzung, 'hedef' das Ziel ile karşılanır. YDS'de bu çiftlerin ayırt edilmesi sık sorulur.",
+     "l": 1
+    },
+    {
+     "q": "„die Voraussetzung“ kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "sonuç, netice",
+      "araştırma",
+      "gelişme",
+      "önkoşul, şart",
+      "karşılaştırma"
+     ],
+     "a": 3,
+     "e": "die Voraussetzung (önkoşul, ön şart) bir şeyin gerçekleşmesi için önceden sağlanması gerekeni anlatır: Gute Deutschkenntnisse sind eine Voraussetzung für das Studium. Yakın anlamlısı die Bedingung'dur. 'sonuç' das Ergebnis, 'araştırma' die Forschung ya da die Untersuchung, 'gelişme' die Entwicklung, 'karşılaştırma' der Vergleich ile karşılanır. voraus- öneki 'önceden' anlamı taşır.",
+     "l": 2
+    },
+    {
+     "q": "„verursachen“ fiilinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "önlemek, engellemek",
+      "neden olmak, yol açmak",
+      "araştırmak, incelemek",
+      "kanıtlamak",
+      "azaltmak"
+     ],
+     "a": 1,
+     "e": "verursachen (neden olmak) die Ursache (neden) ismiyle aynı köktendir: Der Sturm verursachte große Schäden. Akademik metinlerde führen zu ve auslösen eş anlamlı olarak kullanılır. 'önlemek' verhindern ya da vermeiden, 'araştırmak' untersuchen ya da erforschen, 'kanıtlamak' beweisen, 'azaltmak' verringern ya da senken ile karşılanır. ver- önekli fiilleri ayırt etmek kelime sorularının temel tuzağıdır.",
+     "l": 2
+    },
+    {
+     "q": "„zunehmen“ fiilinin zıt anlamlısı hangisidir?",
+     "o": [
+      "annehmen",
+      "aufnehmen",
+      "abnehmen",
+      "teilnehmen",
+      "mitnehmen"
+     ],
+     "a": 2,
+     "e": "zunehmen (artmak, kilo almak) ile abnehmen (azalmak, kilo vermek) zıt anlamlı bir çifttir: Die Zahl der Studierenden nimmt zu / nimmt ab. zu- ve ab- önekleri burada artış ve azalış bildirir. Diğer seçenekler aynı kökten (nehmen) türemiştir ama farklı anlamlar taşır: annehmen (kabul etmek, varsaymak), aufnehmen (kaydetmek, almak), teilnehmen (katılmak), mitnehmen (yanına almak).",
+     "l": 1
+    },
+    {
+     "q": "„die Ankunft“ kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "die Abfahrt",
+      "die Auskunft",
+      "die Zukunft",
+      "die Herkunft",
+      "die Vernunft"
+     ],
+     "a": 0,
+     "e": "die Ankunft (varış) ile die Abfahrt (kalkış, hareket) istasyon ve havalimanı tabelalarında birlikte görülen zıt anlamlı çifttir; uçak için der Abflug da kullanılır. Diğer seçenekler -kunft/-unft ile biten ve biçimce benzeyen sözcüklerdir: die Auskunft (bilgi, danışma), die Zukunft (gelecek), die Herkunft (köken), die Vernunft (akıl). Ses benzerliği kelime sorularında tipik bir çeldirici tekniğidir.",
+     "l": 1
+    },
+    {
+     "q": "„Die Regierung senkt die Steuern, damit die Wirtschaft schneller wächst.“ cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hükûmet, ekonomi daha hızlı büyüdüğü için vergileri düşürüyor.",
+      "Ekonomi hızla büyümesine rağmen hükûmet vergileri düşürüyor.",
+      "Hükûmet vergileri düşürünce ekonomi yavaşladı.",
+      "Ekonomi hızlı büyürse hükûmet vergileri düşürecek.",
+      "Hükûmet, ekonomi daha hızlı büyüsün diye vergileri düşürüyor."
+     ],
+     "a": 4,
+     "e": "damit amaç bildiren bir yan cümle bağlacıdır ve Türkçeye '-sın diye, -mesi için' şeklinde çevrilir: ekonomi daha hızlı büyüsün diye. 'büyüdüğü için' weil (sebep), 'büyümesine rağmen' obwohl (taviz), 'büyürse' wenn/falls (şart) çevirisidir. Bir seçenekte ise zaman ve anlam değişmiştir. Çeviri sorularında önce bağlacın anlamını belirlemek seçenekleri hızla eler.",
+     "l": 2
+    },
+    {
+     "q": "„Evden çıkmadan önce bütün pencereleri kapattı.“ cümlesinin en uygun Almanca karşılığı hangisidir?",
+     "o": [
+      "Bevor er das Haus verließ, schloss er alle Fenster.",
+      "Nachdem er das Haus verlassen hatte, schloss er alle Fenster.",
+      "Während er das Haus verließ, öffnete er alle Fenster.",
+      "Weil er das Haus verließ, schloss er keine Fenster.",
+      "Bevor er das Haus verließ, öffnete er alle Fenster."
+     ],
+     "a": 0,
+     "e": "Türkçedeki '-meden önce' bevor bağlacıyla karşılanır ve iki eylemin sırasını gösterir: önce pencereler kapatıldı, sonra evden çıkıldı. 'Nachdem' sırayı tersine çevirir (çıktıktan sonra). 'Während' eşzamanlılık bildirir ve ayrıca öffnete (açtı) anlamı bozar. 'Weil' sebep ilişkisi kurar ve olumsuzluk ekler. Son seçenekte bağlaç doğru ama fiil zıt anlamlıdır: kapatmak = schließen, açmak = öffnen.",
+     "l": 3
+    },
+    {
+     "q": "„Dün tanıştığım kadın bir doktor.“ cümlesinin en uygun Almanca karşılığı hangisidir?",
+     "o": [
+      "Die Frau, der ich gestern kennengelernt habe, ist Ärztin.",
+      "Die Frau, die mich gestern kennengelernt hat, war beim Arzt.",
+      "Die Ärztin, die ich gestern gesehen habe, ist eine Frau.",
+      "Die Frau, die ich gestern kennengelernt habe, ist Ärztin.",
+      "Die Frau, die ich gestern kennengelernt habe, war beim Arzt."
+     ],
+     "a": 3,
+     "e": "Türkçedeki '-dığım' sıfat-fiili Almancada ilgi cümlesiyle karşılanır. kennenlernen Akkusativ nesne alır; die Frau dişil olduğundan Akkusativ ilgi zamiri die olur: die ich gestern kennengelernt habe. 'der' Dativ'dir ve fiile uymaz. 'die mich … kennengelernt hat' özne-nesneyi değiştirir. 'war beim Arzt' (doktordaydı) anlamı bozar. Meslek bildiren yüklem ismi artikelsiz kullanılır: Sie ist Ärztin.",
+     "l": 3
+    },
+    {
+     "q": "Die Stadtbibliothek ist von Montag bis Freitag von 9 bis 19 Uhr geöffnet. Am Samstag schließt sie schon um 14 Uhr, sonntags bleibt sie geschlossen. Bücher kann man vier Wochen ausleihen; wer sie später zurückbringt, muss eine Gebühr zahlen.\nMetne göre aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kütüphane pazar günleri öğlene kadar açıktır.",
+      "Cumartesi günü kütüphane 19.00'a kadar açıktır.",
+      "Kitabı geç getiren kişi ücret öder.",
+      "Kitaplar en fazla iki hafta ödünç alınabilir.",
+      "Kütüphane haftanın her günü aynı saatlerde açıktır."
+     ],
+     "a": 2,
+     "e": "Metindeki 'wer sie später zurückbringt, muss eine Gebühr zahlen' cümlesi kitabı süresinden geç getirenin ücret ödediğini söyler. Pazar günü kütüphane kapalıdır (sonntags bleibt sie geschlossen). Cumartesi 14.00'te kapanır. Ödünç süresi iki değil dört haftadır (vier Wochen). Çalışma saatleri günlere göre değiştiği için son seçenek de yanlıştır. Okuma sorularında her seçeneği metindeki karşılığıyla eşleştirin.",
+     "l": 2
+    },
+    {
+     "q": "Studien zeigen, dass Kinder, denen regelmäßig vorgelesen wird, später oft einen größeren Wortschatz haben. Das bedeutet allerdings nicht automatisch, dass das Vorlesen allein die Ursache dafür ist. Solche Familien besitzen meist auch mehr Bücher und sprechen mehr mit ihren Kindern.\nParagrafta asıl vurgulanan düşünce hangisidir?",
+     "o": [
+      "Kitap okumak çocukların kelime dağarcığını mutlaka geliştirir.",
+      "Ailelerin evde daha az kitap bulundurması gerekir.",
+      "Çocuklarla konuşmak kitap okumaktan daha önemsizdir.",
+      "Araştırmalar kitap okumanın zararlı olduğunu gösteriyor.",
+      "Gözlenen ilişki, kitap okumanın tek başına neden olduğunu kanıtlamaz."
+     ],
+     "a": 4,
+     "e": "Paragraf bir bulgu verir, ardından 'allerdings nicht automatisch' (ancak otomatik olarak … anlamına gelmez) ile bu bulgunun yorumunu sınırlar: ilişki var ama nedensellik kanıtlanmamıştır; başka etkenler (kitap sayısı, konuşma) de rol oynar. Okuma sorularında allerdings, jedoch, aber gibi karşıtlık sözcüklerinden sonra gelen cümle çoğunlukla ana fikri taşır. 'mutlaka geliştirir' seçeneği metnin çürüttüğü aşırı genellemedir.",
+     "l": 3
+    },
+    {
+     "q": "Immer mehr Menschen kaufen ihre Kleidung im Internet. ---- Deshalb müssen viele kleine Geschäfte in den Innenstädten schließen.\nBoşluğa anlam akışına göre hangi cümle gelmelidir?",
+     "o": [
+      "Online-Shopping ist in Deutschland noch unbekannt.",
+      "Dadurch verlieren die Läden vor Ort viele Kunden.",
+      "Die Innenstädte werden dadurch immer voller.",
+      "Viele Geschäfte eröffnen deshalb neue Filialen.",
+      "Kleidung ist im Internet meistens teurer."
+     ],
+     "a": 1,
+     "e": "Boşluktan sonraki cümle deshalb (bu yüzden) ile başlar; demek ki boşluğa dükkânların kapanmasının sebebi gelmelidir. 'Dadurch verlieren die Läden vor Ort viele Kunden' hem önceki cümleye (internetten alışveriş) bağlanır hem de kapanmayı açıklar. 'noch unbekannt' ilk cümleyle çelişir; şehir merkezlerinin dolması ve yeni şube açılması kapanmayla çelişir. Paragraf tamamlamada boşluğun öncesine ve sonrasına birlikte bakılır.",
+     "l": 3
+    },
+    {
+     "q": "„folglich“ kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "buna rağmen",
+      "örneğin",
+      "bunun yerine",
+      "öte yandan",
+      "dolayısıyla, bu nedenle"
+     ],
+     "a": 4,
+     "e": "folglich (dolayısıyla, sonuç olarak) bir sonuç bildiren bağlaç zarfıdır ve die Folge (sonuç) ile aynı köktendir: Die Preise stiegen, folglich sank die Nachfrage. Fiil hemen ardından gelir. Yakın anlamlıları deshalb, daher, somit ve also'dur. 'buna rağmen' trotzdem/dennoch, 'örneğin' zum Beispiel, 'bunun yerine' stattdessen, 'öte yandan' andererseits ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "---- du Fieber hast, solltest du lieber im Bett bleiben.",
+     "o": [
+      "Bevor",
+      "Bis",
+      "Solange",
+      "Obwohl",
+      "Damit"
+     ],
+     "a": 2,
+     "e": "solange (-dığı sürece) bir durumun devam ettiği zaman dilimini bildirir: Ateşin olduğu sürece yatakta kalsan iyi olur. 'Bevor' (-meden önce) ateş çıkmadan yatakta kalmayı önerir, mantık dışıdır. 'Bis' (-e kadar) bir bitiş noktası bildirir ve 'bis das Fieber weg ist' gibi bir yapı gerektirirdi. 'Obwohl' taviz, 'Damit' amaç bildirir; ikisi de cümleye anlam olarak uymaz.",
+     "l": 2
     }
    ]
   }

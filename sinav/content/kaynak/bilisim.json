@@ -3837,7 +3837,7 @@
       "50, 70, 80, 60, 30, 40, 20"
      ],
      "a": 2,
-     "e": "Kök 50; solunda 30 (çocukları 20 ve 40), sağında 70 (çocukları 60 ve 80). Preorder: 50, sonra sol alt ağaç (30, 20, 40), sonra sağ alt ağaç (70, 60, 80). İkinci seçenek inorder (sıralı), üçüncüsü postorder, dördüncüsü düzey sırası (BFS) dolaşımıdır.",
+     "e": "Kök 50; solunda 30 (çocukları 20 ve 40), sağında 70 (çocukları 60 ve 80). Preorder: 50, sonra sol alt ağaç (30, 20, 40), sonra sağ alt ağaç (70, 60, 80). 20, 30, 40, … seçeneği inorder (sıralı), 20, 40, 30, … seçeneği postorder, 50, 30, 70, … seçeneği düzey sırası (BFS) dolaşımıdır.",
      "l": 3
     },
     {
@@ -4032,7 +4032,7 @@
       "[10, 13, 14, 37, 29]"
      ],
      "a": 4,
-     "e": "1. geçiş: En küçük 10, 29 ile yer değiştirir → [10, 29, 14, 37, 13]. 2. geçiş: Kalan [29, 14, 37, 13] içinde en küçük 13, 29 ile yer değiştirir → [10, 13, 14, 37, 29]. Üçüncü seçenek yalnızca ilk geçişin sonucudur.",
+     "e": "1. geçiş: En küçük 10, 29 ile yer değiştirir → [10, 29, 14, 37, 13]. 2. geçiş: Kalan [29, 14, 37, 13] içinde en küçük 13, 29 ile yer değiştirir → [10, 13, 14, 37, 29]. [10, 29, 14, 37, 13] seçeneği yalnızca ilk geçişin sonucudur.",
      "l": 3
     },
     {

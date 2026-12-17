@@ -875,6 +875,526 @@
      "a": 4,
      "e": "Birinin evine/yanına götürmek chez + kişi ile anlatılır: chez ses parents.",
      "l": 1
+    },
+    {
+     "q": "Il a ---- beaux yeux bleus.",
+     "o": [
+      "des",
+      "les",
+      "de",
+      "du",
+      "aux"
+     ],
+     "a": 2,
+     "e": "Çoğul belirsiz artikel des, isimden ÖNCE gelen çoğul bir sıfatın önünde yazı dilinde 'de' olur: de beaux yeux, de grandes maisons, de bons amis. 'des' konuşma dilinde duyulsa da sınavda kurala uygun biçim 'de'dir. 'les' belirli artikeldir, belirli gözlerden söz edilmiyor; 'du' tekil eril parçalıdır, 'aux' ise à + les birleşimidir ve yönelme anlamı taşır. Ölçülen kural: des + çoğul sıfat + isim → de.",
+     "l": 3
+    },
+    {
+     "q": "Voici la liste ---- candidats admis à l'oral.",
+     "o": [
+      "de les",
+      "du",
+      "aux",
+      "des",
+      "de la"
+     ],
+     "a": 3,
+     "e": "'-in listesi' anlamındaki aitlik de edatıyla kurulur; de ile çoğul belirli artikel les zorunlu olarak birleşir: de + les = des. 'de les' biçimi Fransızcada hiçbir zaman yazılmaz. 'du' (de + le) tekil eril isim için, 'de la' tekil dişil isim içindir; candidats ise çoğul olduğundan uymaz. 'aux' (à + les) yön ya da dolaylı nesne bildirir. Ölçülen beceri: de + artikel birleşmeleri (du, des).",
+     "l": 1
+    },
+    {
+     "q": "Je voudrais parler ---- directeur, s'il vous plaît.",
+     "o": [
+      "au",
+      "à le",
+      "du",
+      "de la",
+      "en"
+     ],
+     "a": 0,
+     "e": "parler à quelqu'un 'biriyle konuşmak' demektir. à edatı eril tekil belirli artikel le ile birleşir: à + le = au → parler au directeur. 'à le' yazılmaz. 'du' (de + le) parler de kalıbında 'hakkında konuşmak' anlamı verir; müdür hakkında değil müdürle konuşulmak istendiği için uymaz. 'de la' dişil isim için, 'en' ise artikelsiz isimlerle kullanılır. Kural: à + le → au, à + les → aux; à la ve à l' değişmez.",
+     "l": 1
+    },
+    {
+     "q": "Ce n'est pas ---- vin, c'est du jus de raisin.",
+     "o": [
+      "de",
+      "un",
+      "des",
+      "le",
+      "du"
+     ],
+     "a": 4,
+     "e": "Olumsuzlukta un/une/du/des'nin 'de'ye dönüşmesi kuralının önemli istisnası être fiilidir: être olumsuz olduğunda artikel değişmez. 'C'est du vin' → 'Ce n'est pas du vin'. Burada bir şeyin ne OLMADIĞI söylenir, miktar inkâr edilmez. 'de' en çekici çeldiricidir ama yalnız avoir, manger, boire gibi fiillerin olumsuzunda kullanılır. 'le' genel/belirli anlam verir, karşıtlıktaki 'c'est du jus' ile uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "Je n'aime pas ---- café, je préfère le thé.",
+     "o": [
+      "de",
+      "le",
+      "du",
+      "un",
+      "des"
+     ],
+     "a": 1,
+     "e": "aimer, adorer, préférer, détester gibi beğeni fiilleri genel anlamda belirli artikel ister: j'aime le café. Olumsuzlukta 'de'ye dönüşen yalnız belirsiz ve parçalı artikellerdir (un, une, du, de la, des); belirli artikel le/la/les olumsuzlukta DEĞİŞMEZ. Bu yüzden 'Je n'aime pas le café' doğrudur. 'de' bu kuralı belirli artikele yanlış uygulayan öğrencinin seçeceği tuzaktır; 'du' ise beğeni fiilleriyle kullanılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Mon cousin travaille depuis deux ans ---- Irak.",
+     "o": [
+      "au",
+      "à",
+      "aux",
+      "en",
+      "dans"
+     ],
+     "a": 3,
+     "e": "Ülke adlarında genel kural: dişil ülke → en, eril ülke → au. Ancak ünlüyle başlayan eril ülke adlarında da ses uyumu için 'en' kullanılır: en Irak, en Iran, en Afghanistan, en Équateur. 'au' (au Japon, au Canada) ünsüzle başlayan eril ülkelere aittir; 'au Irak' kulağa eril kuralı gibi gelse de yanlıştır. 'aux' çoğul ülkeler, 'à' şehirler içindir. Ölçülen ayrıntı: ünlüyle başlayan eril ülke + en.",
+     "l": 3
+    },
+    {
+     "q": "L'été prochain, elle voyagera ---- Asie.",
+     "o": [
+      "au",
+      "à l'",
+      "aux",
+      "en",
+      "dans"
+     ],
+     "a": 3,
+     "e": "Kıta adlarının hepsi dişildir ve 'de/da, -e' anlamı en ile verilir: en Asie, en Europe, en Afrique, en Amérique, en Océanie. 'au' eril ülke adları için kullanılır; 'à l'' ve 'aux' kıta adlarıyla yer bildirmede kullanılmaz. 'dans' yalnız nitelenmiş durumlarda (dans l'Asie du Sud-Est gibi) mümkündür, yalın kıta adıyla değil. Ölçülen kural: kıta ve dişil ülke → en.",
+     "l": 1
+    },
+    {
+     "q": "Ces tulipes viennent ---- Pays-Bas.",
+     "o": [
+      "de",
+      "des",
+      "aux",
+      "du",
+      "en"
+     ],
+     "a": 1,
+     "e": "Pays-Bas çoğul bir ülke adıdır (les Pays-Bas). '-den gelmek' anlamında venir de kullanılır ve de + les birleşerek des olur: venir des Pays-Bas, des États-Unis. 'aux' yer/yön bildirir (aux Pays-Bas = Hollanda'da/Hollanda'ya), köken için uymaz. 'du' tekil eril (du Japon), yalın 'de' ise dişil ülkeler (de France) içindir. Ölçülen beceri: ülke adıyla köken bildirimi ve artikel birleşmesi.",
+     "l": 2
+    },
+    {
+     "q": "Tu as des enfants ? — Non, je n'---- ai pas.",
+     "o": [
+      "y",
+      "les",
+      "en",
+      "leur",
+      "lui"
+     ],
+     "a": 2,
+     "e": "Soruda 'des enfants' belirsiz bir miktar bildirir; de/des + isim yerine geçen zamir 'en'dir ve olumsuz cevapta da kullanılır: je n'en ai pas (hiç yok). 'les' yalnız belirli bir grubu (les enfants de Paul gibi) karşılar, burada belirsiz çoğul söz konusudur. 'y' à + yer/şey yerine geçer; 'leur' ve 'lui' à + kişi için dolaylı nesne zamirleridir. Ölçülen beceri: en zamirinin olumsuz cümlede kullanımı.",
+     "l": 2
+    },
+    {
+     "q": "Tu me prêtes ton stylo ? — Oui, je ---- prête.",
+     "o": [
+      "le te",
+      "te le",
+      "te lui",
+      "le lui",
+      "lui le"
+     ],
+     "a": 1,
+     "e": "İki nesne zamiri yan yana geldiğinde sıra: me/te/se/nous/vous → le/la/les → lui/leur. Burada 'sana' (te) ve 'onu' (le = ton stylo) vardır, bu nedenle doğru sıra 'je te le prête'dir. 'le te' sırayı tersine çevirir. 'le lui' ve 'te lui' üçüncü kişiye vermeyi anlatır; oysa soru 'bana ödünç verir misin' diye sorulmuştur ve cevapta karşılığı 'sana' olmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "« Donne-moi le sel ! » cümlesinde nesneler zamirle değiştirildiğinde doğru biçim hangisidir?",
+     "o": [
+      "Donne-moi-le !",
+      "Me le donne !",
+      "Donne-me-le !",
+      "Donne-le-moi !",
+      "Le me donne !"
+     ],
+     "a": 3,
+     "e": "Olumlu emir kipinde nesne zamirleri fiilden SONRA, tireyle gelir ve sıra değişir: önce doğrudan nesne (le/la/les), sonra dolaylı nesne (moi/toi/lui/nous/vous/leur). Ayrıca me ve te emir sonunda moi ve toi olur. Bu yüzden doğru biçim 'Donne-le-moi !'dir. 'Donne-moi-le' Türkçe sırayı taklit eder; 'Me le donne' olumsuz emirdeki öne alma düzenini olumlu emre taşır; 'me' fiil sonunda kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Tu dois aller à la poste ? Alors ----, elle ferme à midi !",
+     "o": [
+      "va-y",
+      "y va",
+      "vas-y",
+      "vas-en",
+      "va-le"
+     ],
+     "a": 2,
+     "e": "aller à la poste → y. Olumlu emirde zamir fiilden sonra tireyle gelir. -er fiillerinde ve aller'da tu emir kipi normalde -s almaz (va !), ama ardından y ya da en geldiğinde ses uyumu için -s geri döner: vas-y, manges-en. 'va-y' bu ses kuralını atlar; 'y va' zamiri yanlış yere koyar; 'en' de + şey yerine geçtiği için yer bildiren à la poste'u karşılamaz.",
+     "l": 3
+    },
+    {
+     "q": "Il reste du pain ? — Oui, il y ---- a encore un peu.",
+     "o": [
+      "le",
+      "y",
+      "lui",
+      "la",
+      "en"
+     ],
+     "a": 4,
+     "e": "'du pain' parçalı artikelle belirsiz bir miktar bildirir; de + isim yerine 'en' gelir: il y en a (ondan var). 'il y a' kalıbındaki y zaten kalıbın parçasıdır, zamir olarak ikinci bir 'y' eklenmez. 'le' belirli bir nesneyi (le pain = o ekmek) karşılar, miktar için kullanılmaz. 'lui' kişi bildiren dolaylı nesnedir. Ölçülen beceri: il y en a kalıbı ve parçalı artikelin en ile değiştirilmesi.",
+     "l": 1
+    },
+    {
+     "q": "Tu aides souvent ta mère ? — Oui, je ---- aide tous les jours.",
+     "o": [
+      "lui",
+      "l'",
+      "y",
+      "en",
+      "leur"
+     ],
+     "a": 1,
+     "e": "Türkçede 'annene yardım etmek' yönelme hâliyle kurulduğu için öğrenciler lui seçer; oysa Fransızcada aider quelqu'un doğrudan nesne alır (aider sa mère, edat yok). Doğrudan nesne zamiri la, ünlüden önce l' olur: je l'aide. 'lui' ancak téléphoner à, parler à, répondre à gibi à alan fiillerde kullanılır. 'y' ve 'en' kişi yerine geçmez. Ölçülen tuzak: Türkçe hâl eklerinin Fransızcaya aktarılması.",
+     "l": 3
+    },
+    {
+     "q": "Les élèves obéissent à leur professeur ? — Oui, ils ---- obéissent.",
+     "o": [
+      "le",
+      "la",
+      "y",
+      "leur",
+      "lui"
+     ],
+     "a": 4,
+     "e": "obéir à quelqu'un 'birine itaat etmek' demektir ve à alır; à + kişi yerine dolaylı nesne zamiri gelir. 'leur professeur' tek bir kişidir, dolayısıyla tekil lui kullanılır: ils lui obéissent. 'leur' çoğul dolaylı nesne zamiridir; buradaki 'leur' iyelik sıfatına bakarak çoğul zamir seçmek sık yapılan hatadır. 'le/la' doğrudan nesne zamirleridir ve obéir ile kullanılmaz; 'y' kişiler için kullanılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Mon frère est plus grand que ----.",
+     "o": [
+      "je",
+      "me",
+      "mon",
+      "moi",
+      "mien"
+     ],
+     "a": 3,
+     "e": "Karşılaştırmada que'dan sonra kişi zamiri yalnız kullanıldığında vurgulu zamir (pronom tonique) gelir: moi, toi, lui, elle, nous, vous, eux, elles. Bu yüzden 'plus grand que moi' doğrudur. 'je' ancak arkasında fiil olduğunda kullanılır (que je ne le pensais); 'me' nesne zamiridir ve fiile bağlıdır; 'mon' iyelik sıfatıdır, isimsiz duramaz; 'mien' ise artikelsiz kullanılmaz (le mien).",
+     "l": 1
+    },
+    {
+     "q": "Paul est venu avec ---- sœur.",
+     "o": [
+      "son",
+      "sa",
+      "ses",
+      "leur",
+      "ma"
+     ],
+     "a": 1,
+     "e": "Fransızcada iyelik sıfatı sahibin değil, sahip olunan ismin cinsiyet ve sayısına uyar. sœur dişil tekil ve ünsüzle başladığı için 'sa' kullanılır: sa sœur. Paul erkek olduğu için 'son' seçmek Türk öğrencilerin tipik hatasıdır; son yalnız eril isimlerle ya da ünlüyle başlayan dişil isimlerle (son amie) kullanılır. 'ses' çoğul, 'leur' birden fazla sahip içindir; 'ma' ise birinci tekil kişiye aittir.",
+     "l": 1
+    },
+    {
+     "q": "Les enfants ont rangé ---- jouets avant de dormir.",
+     "o": [
+      "leurs",
+      "leur",
+      "ses",
+      "son",
+      "les leurs"
+     ],
+     "a": 0,
+     "e": "Sahipler çoğul (les enfants), sahip olunan şeyler de çoğul (jouets) olduğu için iyelik sıfatı leurs olur. leur yalnız sahip olunan tek bir şey için kullanılır (leur maison). 'ses' tek sahip içindir (il range ses jouets). 'les leurs' iyelik zamiridir, isimden önce kullanılamaz. Ölçülen ayrım: leur (iyelik sıfatı, tekil) / leurs (çoğul) ile dolaylı nesne zamiri leur'ün (hiç -s almaz) karıştırılmaması.",
+     "l": 2
+    },
+    {
+     "q": "J'ai trouvé mes clés. Et toi, tu as trouvé ---- ?",
+     "o": [
+      "les tiens",
+      "tes",
+      "la tienne",
+      "les tiennes",
+      "le tien"
+     ],
+     "a": 3,
+     "e": "İyelik zamiri yerine geçtiği ismin cinsiyet ve sayısına uyar. Sözü edilen 'clés' dişil çoğuldur, sahibi 'tu' olduğundan doğru biçim 'les tiennes'dir. 'les tiens' eril çoğul isimler (tes livres) içindir. 'tes' iyelik sıfatıdır ve tek başına isim gibi kullanılamaz. 'la tienne' ve 'le tien' tekil biçimlerdir. Ölçülen beceri: le mien/la mienne/les miens/les miennes çizelgesinin doğru uygulanması.",
+     "l": 2
+    },
+    {
+     "q": "Ces chaussures ne sont pas à moi, ce sont ---- de ma sœur.",
+     "o": [
+      "celle",
+      "ceux",
+      "celui",
+      "ces",
+      "celles"
+     ],
+     "a": 4,
+     "e": "İşaret zamiri (celui, celle, ceux, celles) daha önce geçen ismin yerini tutar ve ardından genellikle de + isim ya da qui/que gelir. chaussures dişil çoğuldur, bu yüzden celles kullanılır: ce sont celles de ma sœur. 'ceux' eril çoğul (ceux de mon frère: ses gants), 'celle' dişil tekil içindir. 'ces' işaret sıfatıdır, isimsiz kullanılamaz ve de ile birleşmez. Ölçülen beceri: işaret zamirinin isimle uyumu.",
+     "l": 2
+    },
+    {
+     "q": "Entre ces deux robes, je préfère celle-ci à celle----.",
+     "o": [
+      "là",
+      "ci",
+      "ici",
+      "là-bas",
+      "ceci"
+     ],
+     "a": 0,
+     "e": "İki şey karşılaştırılırken celui-ci/celle-ci yakındakini, celui-là/celle-là uzaktakini ya da ikincisini gösterir. 'celle-ci à celle-là' = 'bunu şuna tercih ederim'. Aynı cümlede iki kez -ci kullanmak iki nesneyi ayırt etmeyi imkânsız kılar. 'ici' ve 'là-bas' yer zarflarıdır, işaret zamirine eklenmez; 'ceci' ise kendi başına nötr bir zamirdir. Ölçülen beceri: -ci / -là karşıtlığı.",
+     "l": 2
+    },
+    {
+     "q": "Pendant la réunion, j'ai appris quelque chose ---- intéressant.",
+     "o": [
+      "de l'",
+      "qui",
+      "d'",
+      "très",
+      "en"
+     ],
+     "a": 2,
+     "e": "quelque chose, rien, quelqu'un, personne gibi belgisiz zamirlerden sonra gelen sıfat 'de' ile bağlanır ve eril tekil kalır: quelque chose d'intéressant, rien de nouveau, quelqu'un d'important. Ünlüden önce de → d' olur. 'de l'' parçalı artikeldir, burada miktar yoktur. 'très' sıfatı güçlendirir ama zorunlu de bağını karşılamaz; 'qui' ise ardından fiil isterdi (qui est intéressant). Ölçülen kalıp: belgisiz zamir + de + sıfat.",
+     "l": 3
+    },
+    {
+     "q": "Elle a mangé ---- la tarte toute seule !",
+     "o": [
+      "tout",
+      "toute",
+      "toutes",
+      "tous",
+      "chaque"
+     ],
+     "a": 1,
+     "e": "Belgisiz sıfat tout, ardından gelen isme cinsiyet ve sayıca uyar: tout le gâteau, toute la tarte, tous les gâteaux, toutes les tartes. tarte dişil tekil olduğu için 'toute la tarte' (pastanın tamamı) doğrudur. 'tout' eril, 'tous' ve 'toutes' çoğul biçimlerdir. 'chaque' (her) artikelle birlikte kullanılmaz ve 'bütün' anlamı vermez. Ölçülen beceri: tout'nun dört biçimi.",
+     "l": 1
+    },
+    {
+     "q": "Mon voisin a ---- livres que moi : sa bibliothèque est immense.",
+     "o": [
+      "plus de",
+      "plus des",
+      "plus",
+      "meilleurs",
+      "autant"
+     ],
+     "a": 0,
+     "e": "Bir İSMİN miktarı karşılaştırılırken plus de / moins de / autant de + isim kullanılır ve isimden önce artikel gelmez: plus de livres que moi. 'plus des' artikel ekleyerek kuralı bozar. Yalın 'plus' sıfat ve zarfla kullanılır (plus grand). 'autant' isimden önce 'de' olmadan kullanılamaz. 'meilleurs' bon sıfatının üstünlüğüdür, miktar değil nitelik bildirir. Ölçülen kalıp: plus de + isim + que.",
+     "l": 2
+    },
+    {
+     "q": "J'ai ---- travail que toi cette semaine, ne te plains pas.",
+     "o": [
+      "aussi de",
+      "aussi",
+      "autant de",
+      "autant",
+      "si"
+     ],
+     "a": 2,
+     "e": "Eşitlik karşılaştırmasında sıfat ve zarfla aussi (aussi grand que), isimle ve fiille autant kullanılır. İsimden önce 'autant de' gelir: autant de travail que toi. 'aussi' isimle kullanılamaz; 'aussi de' diye bir yapı yoktur. Yalın 'autant' fiilden sonra gelir (il travaille autant que toi), isimden önce de ister. 'si' olumsuz karşılaştırmada sıfatla kullanılabilir (pas si grand), isimle değil.",
+     "l": 2
+    },
+    {
+     "q": "Ce deuxième film est encore ---- que le premier : quelle déception !",
+     "o": [
+      "plus pire",
+      "pire",
+      "mauvais",
+      "pis",
+      "le pire"
+     ],
+     "a": 1,
+     "e": "mauvais sıfatının üstünlük derecesi 'plus mauvais' ya da düzensiz 'pire'dir; cümlede bir karşılaştırma ve olumsuz yargı vardır, bu yüzden 'pire que le premier' doğrudur. 'plus pire' çifte karşılaştırmadır ve yanlıştır (tıpkı 'plus meilleur' gibi). 'mauvais' karşılaştırma bildirmez; 'pis' bugün zarf olarak sabit kalıplarda (tant pis) kullanılır; 'le pire' en üstünlük derecesidir ve que ile kurulan karşılaştırmaya uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Le Nil est le fleuve le plus long ---- monde ?",
+     "o": [
+      "de le",
+      "dans le",
+      "en",
+      "du",
+      "au"
+     ],
+     "a": 3,
+     "e": "En üstünlük derecesinde karşılaştırma alanı 'de' ile verilir (Türkçedeki 'dünyanın en uzunu'): le plus long du monde, la plus belle de la ville. de + le → du. 'dans le' Türkçe 'dünyada' düşüncesinden gelen yanlış bir aktarımdır. 'de le' birleşmeden yazılmaz. 'au' (à + le) ve 'en' karşılaştırma alanı bildirmez. Ölçülen kalıp: le plus/le moins + sıfat + de + alan.",
+     "l": 2
+    },
+    {
+     "q": "Dans ce village, les gens se déplacent encore ---- cheval.",
+     "o": [
+      "à",
+      "en",
+      "par",
+      "sur",
+      "avec"
+     ],
+     "a": 0,
+     "e": "Ulaşım araçlarında genel ölçüt: içine binilen kapalı araçlar 'en' (en voiture, en train, en avion), üstüne binilen ya da biniciliği yapılan araçlar ve yürüyüş 'à' ile kullanılır: à cheval, à pied, à moto. Bu yüzden 'à cheval' doğrudur. 'en cheval' Türkçe 'atla' düşüncesiyle kurulmuş yanlış bir biçimdir. 'par' yalnız 'par le train' gibi kalıplarda, 'avec' ise araç değil beraberlik bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Je suis né ---- mai, au printemps.",
+     "o": [
+      "au",
+      "à",
+      "le",
+      "dans",
+      "en"
+     ],
+     "a": 4,
+     "e": "Ay adlarıyla 'şu ayda' anlamı en ya da au mois de ile verilir: en mai, au mois de mai. Yalın ay adıyla 'au' kullanılmaz ('au mai' yanlıştır). 'le' tarih bildirirken gün sayısıyla gelir (le 3 mai). 'à' saatlerle (à midi), 'dans' gelecekteki bir süreyle kullanılır. Cümlede 'au printemps' görülüyor; ilkbahar istisnası (au) ay adlarına taşınmamalıdır. Ölçülen beceri: zaman edatları.",
+     "l": 1
+    },
+    {
+     "q": "Le nouveau TGV fait le trajet Paris-Lyon ---- deux heures.",
+     "o": [
+      "dans",
+      "depuis",
+      "il y a",
+      "pour",
+      "en"
+     ],
+     "a": 4,
+     "e": "'en + süre' bir işin tamamlanması için GEREKEN zamanı bildirir: il fait le trajet en deux heures (iki saatte). 'dans + süre' ise şimdiden itibaren gelecekteki bir anı gösterir: il part dans deux heures (iki saat sonra). Bu iki edatın karıştırılması en sık yapılan hatadır. 'depuis' hâlâ süren durum, 'il y a' geçmişteki bir an, 'pour' planlanan süre bildirir. Ölçülen ayrım: en ile dans.",
+     "l": 3
+    },
+    {
+     "q": "Après de longues discussions, l'avocat a réussi ---- convaincre le juge.",
+     "o": [
+      "à",
+      "de",
+      "pour",
+      "en",
+      "par"
+     ],
+     "a": 0,
+     "e": "Bazı fiiller mastardan önce belirli bir edat ister ve bunlar ezberlenmelidir. réussir à + mastar (başarmak), commencer à, apprendre à, aider à; buna karşılık décider de, finir de, essayer de, oublier de. Bu yüzden 'a réussi à convaincre' doğrudur. 'de' en güçlü çeldiricidir çünkü pek çok fiil de alır. 'pour' amaç bildirir ve réussir'in tamlayıcısı olamaz. Ölçülen beceri: fiil + edat + mastar kalıpları.",
+     "l": 2
+    },
+    {
+     "q": "Depuis l'âge de six ans, mon frère joue ---- guitare.",
+     "o": [
+      "à la",
+      "du",
+      "de la",
+      "la",
+      "en"
+     ],
+     "a": 2,
+     "e": "jouer fiili edata göre anlam değiştirir: çalgı çalmak 'jouer de' (jouer du piano, de la guitare), oyun ya da spor oynamak 'jouer à' (jouer au football, aux cartes). guitare dişil olduğu için 'de la guitare' doğrudur. 'à la guitare' çalgıyı oyun gibi gösterir; 'du' eril çalgılar içindir (du violon). Artikelsiz 'la' ve 'en' bu kalıpta kullanılmaz. Ölçülen kalıp: jouer de / jouer à.",
+     "l": 2
+    },
+    {
+     "q": "Le mercredi, ma fille fait ---- natation à la piscine.",
+     "o": [
+      "la",
+      "du",
+      "de la",
+      "de",
+      "à la"
+     ],
+     "a": 2,
+     "e": "Spor ve etkinlikler 'faire + parçalı artikel' ile söylenir: faire du sport, du vélo, de la natation, de la danse, de l'escalade. natation dişil olduğu için 'de la natation' doğrudur. 'du' eril spor adları içindir (du tennis). Yalın 'de' ancak olumsuz cümlede kullanılır (elle ne fait pas de natation). 'à la' oyunlar için jouer ile gelir. Ölçülen kalıp: faire de + spor.",
+     "l": 1
+    },
+    {
+     "q": "En jouant au football, Marc s'est cassé ---- jambe.",
+     "o": [
+      "sa",
+      "une",
+      "la",
+      "de la",
+      "son"
+     ],
+     "a": 2,
+     "e": "Dönüşlü fiillerle vücut bölümlerinden söz edilirken Fransızca iyelik sıfatı değil belirli artikel kullanır; sahiplik zaten dönüşlü zamir (se) ile belirtilmiştir: il s'est cassé la jambe, elle se lave les mains. Türkçedeki 'bacağını' yüzünden 'sa jambe' seçmek tipik bir aktarım hatasıdır. 'son' eril isimler içindir; 'une' ve 'de la' anlamı bozar. Ölçülen kural: vücut bölümü + belirli artikel.",
+     "l": 3
+    },
+    {
+     "q": "Pendant le ramadan, il ne boit ---- eau après le coucher du soleil.",
+     "o": [
+      "pas de l'",
+      "que de l'",
+      "que d'",
+      "pas d'",
+      "rien de l'"
+     ],
+     "a": 1,
+     "e": "ne ... que bir kısıtlama (yalnızca) bildirir ve gerçek bir olumsuzluk değildir; bu yüzden parçalı artikel 'de'ye dönüşmez: il ne boit que de l'eau (yalnızca su içer). 'que d'' artikeli olumsuzluk kuralına göre değiştirdiği için yanlıştır. 'pas d'' anlamı tersine çevirir (su içmez) ve bağlamla çelişir; 'pas de l'' hem dilbilgisi hem anlam açısından hatalıdır. Ölçülen ayrım: ne...que ile ne...pas.",
+     "l": 3
+    },
+    {
+     "q": "Tu reviens de la boulangerie ? — Oui, j'---- reviens à l'instant.",
+     "o": [
+      "en",
+      "y",
+      "la",
+      "lui",
+      "le"
+     ],
+     "a": 0,
+     "e": "de + yer bildiren tümleç (venir de, revenir de, sortir de) 'en' zamiriyle değiştirilir: j'en reviens (oradan dönüyorum). 'y' à/en/dans + yer yerine geçer ve 'oraya/orada' anlamındadır, 'oradan' değil. 'la' doğrudan nesne zamiridir, revenir doğrudan nesne almaz. 'lui' kişiler için kullanılır. Ölçülen ayrım: aller à → y; revenir de → en.",
+     "l": 2
+    },
+    {
+     "q": "Il y a encore des places pour le concert ? — Oui, il ---- a deux.",
+     "o": [
+      "y en",
+      "en y",
+      "les y",
+      "y les",
+      "y"
+     ],
+     "a": 0,
+     "e": "Aynı cümlede y ve en birlikte geldiğinde sıra her zaman y + en'dir; en akılda kalan örnek 'il y en a' kalıbıdır. des places belirsiz miktar bildirdiği için en ile değiştirilir ve sayı (deux) sonda kalır: il y en a deux. 'en y' sırayı bozar; 'les' belirli bir grubu karşılar ve sayı belirten cevaplarda kullanılmaz; yalnız 'y' bırakıldığında miktar zamiri eksik kalır. Ölçülen kural: zamir sıralaması ve il y en a.",
+     "l": 3
+    },
+    {
+     "q": "---- étudiants de cette promotion ont réussi le concours.",
+     "o": [
+      "La plupart de",
+      "Beaucoup des",
+      "La plupart",
+      "La plupart des",
+      "Plusieurs des"
+     ],
+     "a": 3,
+     "e": "'Çoğu' anlamındaki la plupart, beaucoup'tan farklı olarak belirli artikelle birleşen de ister: la plupart des étudiants (de + les). 'Beaucoup' ise artikel almaz: beaucoup d'étudiants. 'La plupart de' artikelsiz kullanılmaz (yalnız la plupart du temps gibi kalıplarda du olur). 'Beaucoup des' ve 'Plusieurs des' bu yapıda yanlıştır; plusieurs doğrudan isimle gelir (plusieurs étudiants). Fiil çoğuldur (ont réussi).",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisinde edat kullanımı YANLIŞTIR?",
+     "o": [
+      "Elle habite au Canada depuis 2015.",
+      "Ils reviennent du Maroc demain.",
+      "Je travaille aux Pays-Bas.",
+      "Il est né en Inde.",
+      "Nous partons en Japon cet été."
+     ],
+     "a": 4,
+     "e": "Japon eril ve ünsüzle başlayan bir ülke adıdır; '-e/-de' anlamı au ile verilir: au Japon. 'en Japon' yanlıştır. Diğer cümleler doğrudur: au Canada (eril), du Maroc (de + le, eril ülkeden köken), aux Pays-Bas (çoğul ülke), en Inde (dişil ülke). Bu soru tipinde her şıkta ülke adının cinsiyetini ve sayısını belirleyip uygun edatla karşılaştırmak gerekir. Ölçülen beceri: ülke adlarıyla en/au/aux/de/du.",
+     "l": 3
+    },
+    {
+     "q": "« Mektupları müdüre verdim. » cümlesinde nesneler zamirle değiştirildiğinde doğru Fransızca karşılık hangisidir?",
+     "o": [
+      "Je lui les ai donné.",
+      "Je les leur ai donnés.",
+      "Je lui ai donné les.",
+      "Je les lui ai donné.",
+      "Je les lui ai données."
+     ],
+     "a": 4,
+     "e": "Mektupları (les lettres, dişil çoğul) → les; müdüre (au directeur, tekil) → lui. Sıra: les + lui, ikisi de yardımcı fiilden önce: je les lui ai données. avoir ile kurulan passé composé'de doğrudan nesne fiilden önce geldiği için participe ona uyar: données (dişil çoğul). 'Je les lui ai donné' uyumu atlar; 'leur' müdür tekil olduğu için yanlıştır; 'lui les' sırayı bozar; zamir participe'ten sonra gelemez.",
+     "l": 3
     }
    ]
   },
@@ -1749,6 +2269,513 @@
      "a": 2,
      "e": "avoir'ın futur'ü + participe passé = futur antérieur: gelecekte tamamlanmış olacak eylem.",
      "l": 1
+    },
+    {
+     "q": "Le soir, mes parents ---- du thé après le dîner. (boire)",
+     "o": [
+      "buvent",
+      "boient",
+      "boivent",
+      "boivont",
+      "buvons"
+     ],
+     "a": 2,
+     "e": "boire présent'te iki kök kullanır: je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent. Üçüncü çoğul kişide kök 'boiv-' olur: ils boivent. 'buvent' nous/vous kökünü (buv-) yanlış kişiye taşır; 'boient' ve 'boivont' var olmayan biçimlerdir; 'buvons' birinci çoğul kişidir ve özne mes parents ile uyuşmaz. Ölçülen beceri: düzensiz fiillerin présent çekimi.",
+     "l": 1
+    },
+    {
+     "q": "Le matin, les enfants ---- le bus devant l'école. (prendre)",
+     "o": [
+      "prennent",
+      "prenent",
+      "prendent",
+      "prenons",
+      "prend"
+     ],
+     "a": 0,
+     "e": "prendre (ve comprendre, apprendre) présent'te tekilde 'prend-' kökünü, çoğulda 'pren-' kökünü kullanır; ils biçiminde n ikizleşir: ils prennent. 'prendent' mastardan kural dışı türetilmiş yanlış biçimdir; 'prenent' çift n'yi atlar; 'prenons' nous kişisine, 'prend' il/elle kişisine aittir. Ölçülen beceri: prendre ailesinin çoğul çekimi.",
+     "l": 1
+    },
+    {
+     "q": "Qu'est-ce que vous ---- ? Je n'ai pas bien entendu. (dire)",
+     "o": [
+      "disez",
+      "dîtes",
+      "disiez",
+      "dites",
+      "dirent"
+     ],
+     "a": 3,
+     "e": "dire fiilinin vous biçimi düzensizdir: vous dites (faire → vous faites, être → vous êtes ile birlikte -ez almayan üç fiilden biri). 'disez' kurallı -ez sonekini yanlış uygular (ancak contredire'de vous contredisez olur). 'dîtes' şapkalı yazımı passé simple'dan gelir; 'disiez' imparfait ya da subjonctif'tir; 'dirent' ise passé simple çoğul üçüncü kişidir. Ölçülen beceri: -ez almayan vous biçimleri.",
+     "l": 2
+    },
+    {
+     "q": "Nous discutions tranquillement quand soudain l'alarme ----.",
+     "o": [
+      "sonnait",
+      "sonnera",
+      "avait sonné",
+      "sonne",
+      "a sonné"
+     ],
+     "a": 4,
+     "e": "Geçmiş anlatımda imparfait arka planı (nous discutions), passé composé ise o arka planı bölen ani ve tamamlanmış olayı verir. 'soudain' (aniden) zarfı tek seferlik olay bildirdiği için 'a sonné' gerekir. 'sonnait' de bir arka plan durumu olurdu ve 'soudain' ile çelişir. 'avait sonné' konuşmadan önce olmuş bir işi gösterir; 'sonnera' ve 'sonne' zaman uyumunu bozar. Ölçülen ayrım: imparfait / passé composé.",
+     "l": 2
+    },
+    {
+     "q": "Ce jour-là, il ---- très froid et la neige tombait sans arrêt.",
+     "o": [
+      "faisait",
+      "a fait",
+      "fait",
+      "fera",
+      "fasse"
+     ],
+     "a": 0,
+     "e": "Geçmişteki hava durumu, ortam ve betimlemeler imparfait ile verilir; ikinci yan cümlede de 'tombait' (imparfait) kullanılmıştır, iki betimleme aynı zamanda olmalıdır: il faisait froid. 'a fait' hava durumunu tamamlanmış tek bir olay gibi sunar ve betimlemeye uymaz. 'fait' şimdiki, 'fera' gelecek zamandır; 'fasse' subjonctif'tir ve hiçbir tetikleyici yoktur. Ölçülen kural: geçmişte betimleme → imparfait.",
+     "l": 1
+    },
+    {
+     "q": "J'---- à Lyon pendant cinq ans, puis je me suis installé à Marseille.",
+     "o": [
+      "habitais",
+      "habite",
+      "ai habité",
+      "avais habité",
+      "habiterai"
+     ],
+     "a": 2,
+     "e": "Başı ve sonu belli olan, geçmişte kapanmış bir süre (pendant cinq ans, ardından taşınma) passé composé ile verilir: j'ai habité à Lyon pendant cinq ans. Sürenin uzun olması imparfait gerektirmez; Türk öğrencilerin 'yaşıyordum' çevirisiyle imparfait seçmesi tipik bir tuzaktır. 'avais habité' başka bir geçmiş olaydan önceliği vurgular, burada olaylar sırayla anlatılır. 'habite' depuis ile süren durumlar içindir.",
+     "l": 3
+    },
+    {
+     "q": "Si seulement j'---- écouté tes conseils ! Je n'aurais pas perdu mon argent.",
+     "o": [
+      "aurais",
+      "ai",
+      "avais",
+      "aie",
+      "aurai"
+     ],
+     "a": 2,
+     "e": "'Si seulement' (keşke) ile geçmişe ait gerçekleşmemiş bir dilek plus-que-parfait ile kurulur: si seulement j'avais écouté. si'den sonra conditionnel kullanılmaz; bu yüzden 'aurais' en çekici ama yanlış seçenektir, conditionnel passé ancak ana cümlede (je n'aurais pas perdu) yer alır. 'ai' (passé composé) pişmanlık anlamı vermez; 'aie' subjonctif, 'aurai' futur antérieur'dür. Ölçülen kural: si + plus-que-parfait.",
+     "l": 3
+    },
+    {
+     "q": "Demain, tu ---- enfin ta nouvelle école. (voir)",
+     "o": [
+      "voiras",
+      "verras",
+      "voyeras",
+      "vois",
+      "verrais"
+     ],
+     "a": 1,
+     "e": "voir futur simple'da düzensiz 'verr-' kökünü kullanır: je verrai, tu verras, il verra. 'voiras' mastardan kurallı türetme hatasıdır; 'voyeras' var olmayan bir biçimdir. 'vois' présent'tir ve 'demain' ile kullanılabilse de soru futur simple kökünü ölçmektedir; cümlede 'enfin' ile birlikte gelecek bir olay öngörülür. 'verrais' conditionnel'dir ve şart ya da kibarlık bağlamı yoktur.",
+     "l": 1
+    },
+    {
+     "q": "L'année prochaine, il ---- présenter un nouveau passeport biométrique.",
+     "o": [
+      "fallera",
+      "faut",
+      "faudrait",
+      "faudra",
+      "faille"
+     ],
+     "a": 3,
+     "e": "falloir kişisiz bir fiildir ve yalnız il ile çekilir; futur simple'daki düzensiz kökü 'faudr-' dir: il faudra. 'fallera' mastardan yanlış türetilmiş biçimdir. 'faut' présent'tir, 'l'année prochaine' ise gelecek zaman ister. 'faudrait' conditionnel'dir ve tavsiye ya da varsayım bildirir, kesin bir zorunluluk değil. 'faille' subjonctif'tir. Ölçülen beceri: falloir, valoir, pleuvoir gibi kişisiz fiillerin futur biçimleri.",
+     "l": 2
+    },
+    {
+     "q": "Quand tu ---- à Paris, n'oublie pas de m'appeler.",
+     "o": [
+      "es",
+      "seras",
+      "serais",
+      "sois",
+      "étais"
+     ],
+     "a": 1,
+     "e": "Türkçede ve İngilizcede 'when' sonrasında geniş zaman kullanılır, ama Fransızcada quand, lorsque, dès que, aussitôt que gelecekteki bir olayı anlatıyorsa futur ister: quand tu seras à Paris. Ana cümle de geleceğe yönelik bir emir (n'oublie pas) içerir. 'es' bu aktarım hatasının tuzağıdır. 'serais' conditionnel, 'sois' subjonctif'tir; quand subjonctif istemez. 'étais' geçmiş zamandır. Ölçülen kural: quand + futur.",
+     "l": 2
+    },
+    {
+     "q": "À ta place, je ---- un avocat avant de signer ce contrat.",
+     "o": [
+      "consulterai",
+      "consultais",
+      "consulte",
+      "consulterais",
+      "consulterait"
+     ],
+     "a": 3,
+     "e": "'À ta place' (senin yerinde olsam) varsayımsal bir durum kurar; tavsiye ve varsayım conditionnel présent ile verilir: je consulterais. 'consulterai' futur simple'dır ve yazılışı yalnız bir harf farklı olduğu için en sık karıştırılan biçimdir; sesli okunduğunda da benzer çıkar. 'consultais' imparfait, 'consulte' présent'tir. 'consulterait' üçüncü kişi biçimidir ve özne je ile uyuşmaz. Ölçülen beceri: conditionnel ile tavsiye.",
+     "l": 1
+    },
+    {
+     "q": "Selon les premières informations, l'incendie ---- trois blessés légers.",
+     "o": [
+      "a fait",
+      "ferait fait",
+      "avait fait",
+      "aurait fait",
+      "aura fait"
+     ],
+     "a": 3,
+     "e": "Haber dilinde doğrulanmamış bilgi, sorumluluk alınmadan conditionnel ile verilir ('iddiaya göre, söylendiğine göre'). Geçmişteki bir olay için conditionnel passé kullanılır: l'incendie aurait fait trois blessés. 'Selon les premières informations' bu ihtiyatlı anlatımın işaretidir. 'a fait' olayı kesin bilgi gibi sunar; 'avait fait' başka bir olaydan önceliği gösterir; 'aura fait' futur antérieur'dür; 'ferait fait' dilbilgisel değildir.",
+     "l": 3
+    },
+    {
+     "q": "Je suis arrivé en retard à l'entretien : j'---- partir plus tôt.",
+     "o": [
+      "devrais",
+      "avais dû",
+      "aurais dû",
+      "dois",
+      "aurai dû"
+     ],
+     "a": 2,
+     "e": "Geçmişte yapılmayan bir şeyden duyulan pişmanlık ya da sitem conditionnel passé ile, çoğunlukla 'aurais dû + mastar' (yapmalıydım) kalıbıyla verilir: j'aurais dû partir plus tôt. 'devrais' (yapmalıyım) şimdiye ve geleceğe yönelik tavsiyedir, geç kalma zaten olmuştur. 'avais dû' 'zorunda kalmıştım' anlamı verir; 'aurai dû' futur antérieur'dür. Ölçülen kalıp: pişmanlık için j'aurais dû.",
+     "l": 2
+    },
+    {
+     "q": "Paul ---- venu à la fête si on l'avait invité.",
+     "o": [
+      "serait",
+      "aurait",
+      "sera",
+      "était",
+      "soit"
+     ],
+     "a": 0,
+     "e": "Geçmişe ait gerçek dışı şart: si + plus-que-parfait (si on l'avait invité) → ana cümlede conditionnel passé. venir fiili être ile çekildiği için yardımcı fiil être'nin conditionnel biçimi olur: il serait venu. 'aurait' yardımcı fiil seçiminde hata yapar (aurait venu yanlış). 'était' plus-que-parfait'tir ve ana cümlede kullanılamaz; 'sera' futur antérieur'dür; 'soit' subjonctif'tir. Ölçülen beceri: şart tipi III + être alan fiiller.",
+     "l": 2
+    },
+    {
+     "q": "Il faut qu'elle ---- la vérité avant demain. (savoir)",
+     "o": [
+      "sait",
+      "sache",
+      "sachent",
+      "saura",
+      "sachait"
+     ],
+     "a": 1,
+     "e": "il faut que subjonctif ister. savoir'ın subjonctif çekimi düzensizdir: que je sache, que tu saches, qu'il/elle sache, que nous sachions, qu'ils sachent. Özne elle tekil olduğundan 'sache' doğrudur. 'sait' présent indicatif'tir; 'sachent' çoğul biçimdir; 'saura' futur'dür; 'sachait' diye bir biçim yoktur (imparfait 'savait'tir). Ölçülen beceri: savoir, pouvoir, faire, aller gibi düzensiz subjonctif'ler.",
+     "l": 2
+    },
+    {
+     "q": "Il est préférable que vous ---- à la préfecture dès l'ouverture. (aller)",
+     "o": [
+      "allez",
+      "ailliez",
+      "iriez",
+      "alliiez",
+      "alliez"
+     ],
+     "a": 4,
+     "e": "Il est préférable que subjonctif ister. aller subjonctif'te iki kök kullanır: que j'aille, tu ailles, il aille, ils aillent; ama nous ve vous imparfait'e benzer biçimdedir: que nous allions, que vous alliez. 'allez' indicatif présent'tir. 'ailliez' tekil kökü (aill-) nous/vous'ya yanlış taşır. 'iriez' conditionnel'dir. Ölçülen beceri: iki köklü subjonctif fiillerde nous/vous biçimleri.",
+     "l": 2
+    },
+    {
+     "q": "Je ne crois pas qu'ils ---- vraiment nous aider.",
+     "o": [
+      "veulent",
+      "voulent",
+      "veuillent",
+      "voudront",
+      "vouliez"
+     ],
+     "a": 2,
+     "e": "croire ve penser olumlu kullanıldığında indicatif, olumsuz ya da soru biçiminde kullanıldığında şüphe bildirdiği için subjonctif ister: je ne crois pas qu'ils veuillent. vouloir'ın subjonctif'i düzensizdir: que je veuille, qu'ils veuillent (nous/vous: voulions, vouliez). 'veulent' indicatif présent'tir ve olumlu 'je crois que' ile kullanılırdı. 'voulent' var olmayan biçimdir; 'voudront' futur'dür; 'vouliez' kişiyle uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "Je regrette vraiment qu'elle ---- partie sans nous dire au revoir.",
+     "o": [
+      "soit",
+      "est",
+      "ait",
+      "était",
+      "sera"
+     ],
+     "a": 0,
+     "e": "Pişmanlık, üzüntü, sevinç gibi duygu bildiren ifadeler (regretter que, être triste que) subjonctif ister. Eylem ana cümleden önce tamamlandığı için subjonctif passé kullanılır: que + être/avoir'ın subjonctif'i + participe. partir être ile çekildiğinden doğru biçim 'qu'elle soit partie'dir. 'ait' yardımcı fiil seçiminde hata yapar; 'est' ve 'était' indicatif'tir. Ölçülen beceri: subjonctif passé ve yardımcı fiil seçimi.",
+     "l": 3
+    },
+    {
+     "q": "Les experts sont certains que la situation ---- dans les prochains mois.",
+     "o": [
+      "s'améliorerait",
+      "s'améliorât",
+      "s'améliorait",
+      "se soit améliorée",
+      "s'améliorera"
+     ],
+     "a": 4,
+     "e": "Kesinlik bildiren ifadeler (être certain que, être sûr que, il est évident que) olumlu kullanıldığında indicatif ister; 'dans les prochains mois' gelecek zamanı işaret ettiği için futur simple gerekir: s'améliorera. Bütün 'que' bağlaçlarından sonra subjonctif geldiğini sanmak yaygın bir hatadır: 'se soit améliorée' bu tuzağın şıkkıdır. 's'améliorerait' conditionnel'dir; ana cümle présent'te olduğu için kesin bir öngörü futur ister. 's'améliorait' geçmişe aittir.",
+     "l": 3
+    },
+    {
+     "q": "Je ne pense pas qu'il ---- raison sur ce point.",
+     "o": [
+      "a",
+      "aura",
+      "avait",
+      "ait",
+      "aie"
+     ],
+     "a": 3,
+     "e": "penser olumlu kullanıldığında indicatif ister (je pense qu'il a raison), ama olumsuz (je ne pense pas que) ya da devrik soru (penses-tu que...?) biçiminde şüphe bildirdiği için subjonctif ister: je ne pense pas qu'il ait raison. 'a' olumlu yapının biçimidir ve bu soruda en güçlü çeldiricidir. 'aie' birinci tekil kişinin subjonctif'idir (que j'aie), özne il ile uyuşmaz. 'aura' ve 'avait' indicatif'tir.",
+     "l": 2
+    },
+    {
+     "q": "C'est le meilleur film que j'---- jamais vu.",
+     "o": [
+      "ai",
+      "aie",
+      "aurai",
+      "aurais",
+      "ait"
+     ],
+     "a": 1,
+     "e": "En üstünlük derecesinden (le meilleur, le plus beau) ya da le seul, le premier, le dernier gibi ifadelerden sonra gelen ilgi cümlesi, öznel bir değerlendirme bildirdiği için yazı dilinde subjonctif alır: le meilleur film que j'aie jamais vu. Konuşma dilinde 'que j'ai vu' de duyulur; ancak sınavlar standart biçimi ölçer. 'ait' üçüncü kişi biçimidir; 'aurai' ve 'aurais' futur antérieur ve conditionnel passé'dir. Ölçülen kural: üstünlük + subjonctif.",
+     "l": 3
+    },
+    {
+     "q": "Demain, je voudrais ---- tôt pour éviter les embouteillages.",
+     "o": [
+      "partir",
+      "que je parte",
+      "parte",
+      "partirai",
+      "je pars"
+     ],
+     "a": 0,
+     "e": "Ana cümlenin öznesiyle yan cümlenin öznesi aynıysa vouloir, souhaiter, préférer gibi fiillerden sonra 'que + subjonctif' yerine doğrudan mastar kullanılır: je voudrais partir. 'que je parte' aynı özne için yanlıştır; özneler farklı olsaydı doğru olurdu (je voudrais que tu partes). 'parte' bağlaçsız subjonctif'tir; 'partirai' ve 'je pars' çekimli fiili mastarın yerine koyar. Ölçülen kural: aynı özne → mastar.",
+     "l": 1
+    },
+    {
+     "q": "Après ---- dîné, ils sont allés se promener sur la plage.",
+     "o": [
+      "avoir été",
+      "être",
+      "avoir",
+      "ayant",
+      "eu"
+     ],
+     "a": 2,
+     "e": "'après' edatından sonra, ana fiilden önce tamamlanmış bir eylem geçmiş mastar (infinitif passé) ile verilir: après avoir + participe ya da après être + participe. dîner avoir ile çekildiği için 'après avoir dîné' doğrudur. 'être' ancak aller, partir, rentrer gibi être alan fiillerde kullanılır (après être rentrés). 'ayant' participe biçimidir ve après'den sonra gelmez; 'eu' ve 'avoir été' anlamı bozar.",
+     "l": 1
+    },
+    {
+     "q": "Les résultats du concours ---- publiés chaque lundi sur le site officiel.",
+     "o": [
+      "ont",
+      "a",
+      "est",
+      "font",
+      "sont"
+     ],
+     "a": 4,
+     "e": "Edilgen çatı être + participe passé ile kurulur ve zaman yardımcı fiil être'de belirtilir. 'chaque lundi' düzenli tekrar bildirdiği için présent edilgen gerekir; özne les résultats çoğul olduğundan être'nin çoğul biçimi kullanılır: sont publiés. 'ont publiés' etken çatıdaki passé composé'yi andırır ve hem anlam hem uyum açısından yanlıştır. 'est' tekil, 'a' ve 'font' ise edilgen kurmaz. Ölçülen beceri: présent edilgen.",
+     "l": 1
+    },
+    {
+     "q": "Ce professeur est très apprécié ---- tous ses élèves.",
+     "o": [
+      "par les",
+      "de",
+      "à",
+      "avec",
+      "pour"
+     ],
+     "a": 1,
+     "e": "Edilgen cümlede eylemi yapan genellikle par ile verilir; ancak duygu ve durum bildiren fiillerde (aimer, apprécier, respecter, connaître, craindre) ve betimleyici kullanımlarda 'de' tercih edilir: il est aimé de tous, apprécié de ses élèves. Ayrıca 'tous ses élèves' zaten belirleyici içerir; 'par les tous ses élèves' çifte belirleyici yaratır. 'à', 'avec', 'pour' edilgen yapıda yapanı göstermez. Ölçülen ayrıntı: edilgende par / de.",
+     "l": 3
+    },
+    {
+     "q": "Le français ---- dans plus de vingt-cinq pays comme langue officielle.",
+     "o": [
+      "parle",
+      "se parlent",
+      "est parlant",
+      "se parle",
+      "s'est parlé"
+     ],
+     "a": 3,
+     "e": "Fransızcada edilgen anlam çoğu zaman dönüşlü fiille (forme pronominale à sens passif) verilir: le français se parle (konuşulur), ce plat se mange froid. Özne tekil olduğundan 'se parle' doğrudur. 'parle' etken anlam verir (Fransızca konuşur), anlamsızdır. 'se parlent' çoğul özne ister. 'est parlant' participe présent ile kurulmuş yanlış bir yapıdır. 's'est parlé' geçmiş zamandır ve süregelen bir gerçeği anlatmaz.",
+     "l": 3
+    },
+    {
+     "q": "J'---- sortir quand le téléphone a sonné ; je suis donc resté à la maison.",
+     "o": [
+      "vais",
+      "suis allé",
+      "irai",
+      "étais allé",
+      "allais"
+     ],
+     "a": 4,
+     "e": "Geçmişte 'tam yapmak üzereydim' anlamı, futur proche'un imparfait biçimiyle verilir: j'allais sortir quand... Bu yapı yarım kalan bir niyeti anlatır ve ardından gelen 'je suis donc resté' ile uyumludur. 'vais sortir' şimdiki zamana göre yakın gelecek bildirir, geçmiş anlatıma uymaz. 'suis allé' aller'ı hareket fiili olarak kullanır ve 'gittim' anlamı verir. 'étais allé' ise önceden tamamlanmış bir gidişi gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Quand je suis arrivé à la gare, le train ---- de partir.",
+     "o": [
+      "vient",
+      "est venu",
+      "viendra",
+      "venait",
+      "venu"
+     ],
+     "a": 3,
+     "e": "Az önce olmuş bir iş (passé récent) venir de + mastar ile verilir. Geçmişteki bir ana göre 'az önce' anlatılırken venir'in imparfait biçimi kullanılır: le train venait de partir (tren az önce kalkmıştı). 'vient de' şimdiye göre yakın geçmiş bildirir ve geçmiş anlatıma uymaz. 'est venu de partir' bu kalıbın passé composé'si olarak kullanılmaz. 'viendra' gelecektir; 'venu' çekimli fiil değildir.",
+     "l": 3
+    },
+    {
+     "q": "Hier, Claire m'a dit qu'elle ---- très fatiguée.",
+     "o": [
+      "est",
+      "sera",
+      "soit",
+      "a été",
+      "était"
+     ],
+     "a": 4,
+     "e": "Dolaylı anlatımda ana fiil geçmiş zamanda (a dit) olduğunda zamanlar kayar: doğrudan anlatımdaki présent ('Je suis fatiguée') imparfait olur: elle m'a dit qu'elle était fatiguée. 'est' bu kaymayı yapmayan öğrencinin seçeceği şıktır. 'a été' tamamlanmış bir olayı anlatır ve süregelen bir durumu karşılamaz. 'sera' geleceği gösterir; 'soit' subjonctif'tir ve dire que indicatif ister. Ölçülen beceri: zamanların uyumu.",
+     "l": 2
+    },
+    {
+     "q": "Le professeur m'a demandé si j'---- déjà terminé mon mémoire.",
+     "o": [
+      "ai",
+      "avais",
+      "aurais",
+      "aie",
+      "aurai"
+     ],
+     "a": 1,
+     "e": "Doğrudan soru 'As-tu déjà terminé ton mémoire ?' passé composé'dedir. Ana fiil geçmişte (a demandé) olduğundan dolaylı anlatımda passé composé plus-que-parfait'ye kayar: il m'a demandé si j'avais déjà terminé. 'ai' kaydırmayı unutur. 'aurais' (conditionnel passé) ancak doğrudan anlatımda conditionnel ya da futur antérieur olsaydı kullanılırdı; burada asıl soru passé composé'dedir. 'aie' subjonctif'tir. Ölçülen beceri: dolaylı soru ve zaman kayması.",
+     "l": 3
+    },
+    {
+     "q": "---- vite à la pharmacie, elle ferme dans dix minutes ! (aller, tu)",
+     "o": [
+      "Vas",
+      "Va",
+      "Aller",
+      "Allez",
+      "Ailles"
+     ],
+     "a": 1,
+     "e": "aller fiilinin tu emir kipi 'va'dır; -er fiilleri ve aller tu emir kipinde -s almaz: va, mange, parle. -s yalnız ardından y ya da en geldiğinde geri döner (vas-y). Bu yüzden 'Vas vite' yanlıştır. 'Allez' vous kişisinin emridir ve soruda tu istenmektedir. 'Aller' mastardır; bazı genel yönergelerde mastar emir yerine kullanılsa da kişi belirtilen bu soruda uymaz. 'Ailles' subjonctif'tir.",
+     "l": 1
+    },
+    {
+     "q": "N'---- pas peur, le chien est gentil ! (avoir, vous)",
+     "o": [
+      "avez",
+      "ayiez",
+      "aviez",
+      "ayons",
+      "ayez"
+     ],
+     "a": 4,
+     "e": "avoir ve être emir kipinde subjonctif kökünü kullanır: aie, ayons, ayez; sois, soyons, soyez. vous kişisi için olumsuz emir: n'ayez pas peur. 'avez' indicatif présent'tir. 'ayiez' subjonctif'e fazladan i ekleyen yaygın bir yazım hatasıdır (doğru subjonctif 'que vous ayez'dir). 'aviez' imparfait, 'ayons' ise nous kişisinin emridir. Ölçülen beceri: düzensiz emir kipleri.",
+     "l": 2
+    },
+    {
+     "q": "Bonjour Madame, ---- , le docteur va vous recevoir. (s'asseoir, vous)",
+     "o": [
+      "vous asseyez",
+      "asseoyez-vous",
+      "asseyez-vous",
+      "assoyez-vous-en",
+      "assieds-toi"
+     ],
+     "a": 2,
+     "e": "Dönüşlü fiillerin olumlu emir kipinde zamir fiilden sonra tireyle gelir: asseyez-vous. s'asseoir'ın en yaygın vous biçimi 'asseyez'dir. 'vous asseyez' bildirme kipinin düz cümle sırasıdır ve emir anlamı vermez. 'asseoyez' var olmayan bir biçimdir; 'assoyez-vous-en' gereksiz en zamiri ekler. 'assieds-toi' doğru bir emir olsa da tu kişisindedir; hitap 'Madame' ve 'vous recevoir' ile resmîdir.",
+     "l": 2
+    },
+    {
+     "q": "C'est ---- attentif en classe qu'on apprend le mieux. (être)",
+     "o": [
+      "en étant",
+      "en étant d'",
+      "en être",
+      "étant",
+      "en été"
+     ],
+     "a": 0,
+     "e": "Gérondif, en + participe présent ile kurulur ve 'yaparak, olarak' anlamında yolu ya da biçimi bildirir: c'est en étant attentif qu'on apprend. être'nin participe présent'i 'étant'dır. Yalnız 'étant' en olmadan gérondif değil participe olur ve bu yapıda 'c'est ... que' vurgusuyla uyuşmaz. 'en être' mastardır; 'en été' anlamca 'yazın' demektir. Ölçülen beceri: gérondif ve düzensiz participe présent (étant, ayant, sachant).",
+     "l": 2
+    },
+    {
+     "q": "« Elle eut beaucoup de chance. » cümlesindeki 'eut' hangi fiilin passé simple biçimidir?",
+     "o": [
+      "avoir",
+      "être",
+      "aller",
+      "user",
+      "entendre"
+     ],
+     "a": 0,
+     "e": "Passé simple yazı dilinde, özellikle edebî metinlerde ve masallarda kullanılır; YDS tipi okuma parçalarında tanınması gerekir. avoir'ın passé simple çekimi: j'eus, tu eus, il eut, nous eûmes, vous eûtes, ils eurent. être'nin passé simple biçimi farklıdır: il fut, ils furent. aller 'il alla', entendre 'il entendit' olur. 'user' yalnız biçim benzerliği için konmuş bir çeldiricidir (il usa).",
+     "l": 2
+    },
+    {
+     "q": "Elles se sont ---- hier soir pendant une heure. (téléphoner)",
+     "o": [
+      "téléphonées",
+      "téléphonés",
+      "téléphoné",
+      "téléphonée",
+      "téléphoner"
+     ],
+     "a": 2,
+     "e": "Dönüşlü fiillerde participe uyumu, se'nin doğrudan mı dolaylı mı nesne olduğuna bağlıdır. téléphoner à quelqu'un dolaylı nesne alır; 'birbirlerine telefon ettiler' cümlesinde se dolaylı nesnedir (à elles-mêmes), bu yüzden participe uyum yapmaz: elles se sont téléphoné. Aynı durum se parler, se sourire, se succéder için geçerlidir. 'téléphonées' öznenin dişil çoğul olmasına bakarak yapılan yaygın aşırı uyum hatasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Pierre n'est pas encore là ? Il ---- le rendez-vous.",
+     "o": [
+      "oubliera",
+      "aurait oublier",
+      "a oublié de",
+      "aura oublié",
+      "oubliait"
+     ],
+     "a": 3,
+     "e": "Futur antérieur yalnız gelecekte tamamlanacak bir işi değil, geçmişe ilişkin bir TAHMİNİ de bildirebilir: il aura oublié (herhalde unutmuştur). Konuşan Pierre'in neden gelmediğini bilmiyor ve olasılık belirtiyor. 'oubliera' gelecekte olacak bir unutmayı anlatır; 'a oublié de' de ile mastar ister ve cümleyi eksik bırakır; 'aurait oublier' dilbilgisel değildir; 'oubliait' tamamlanmamış süreç bildirir.",
+     "l": 3
+    },
+    {
+     "q": "« Yarın bu saatte uçakta olacağım. » cümlesinin en uygun Fransızca karşılığı hangisidir?",
+     "o": [
+      "Demain à cette heure-ci, je suis dans le train.",
+      "Demain à cette heure-ci, je serai dans l'avion.",
+      "Hier à cette heure-ci, j'étais dans l'avion.",
+      "Demain à cette heure-ci, je serais dans l'avion.",
+      "Demain, je prendrai l'avion à cette heure-là."
+     ],
+     "a": 1,
+     "e": "'Olacağım' gelecekte kesin bir durum bildirir: futur simple 'je serai'. 'Yarın bu saatte' = demain à cette heure-ci; 'uçakta' = dans l'avion. 'je serais' conditionnel'dir ve 'olurdum' anlamı verir; yazılışı tek harf farklı olduğu için sık karıştırılır. 'Hier ... j'étais' geçmişe aittir. 'je suis dans le train' hem zaman hem araç bakımından hatalıdır. 'je prendrai l'avion' ise 'uçağa bineceğim' der, 'uçakta olacağım' değil.",
+     "l": 1
+    },
+    {
+     "q": "Ça fait deux heures que j'---- le bus sous la pluie !",
+     "o": [
+      "attends",
+      "ai attendu",
+      "attendrai",
+      "attendais",
+      "attende"
+     ],
+     "a": 0,
+     "e": "'Ça fait + süre + que' ve 'il y a + süre + que' kalıpları, depuis gibi, geçmişte başlayıp HÂLÂ süren bir eylemi anlatır ve Fransızcada présent ile kullanılır: ça fait deux heures que j'attends (iki saattir bekliyorum). 'ai attendu' bekleyişin bittiğini ima eder ve ünlem bağlamıyla çelişir. 'attendais' geçmişteki bir ana göre süreyi bildirir; 'attendrai' gelecektir; 'attende' subjonctif'tir ve tetikleyicisi yoktur.",
+     "l": 2
     }
    ]
   },
@@ -2624,6 +3651,487 @@
      ],
      "a": 4,
      "e": "de sorte que + indicatif sonuç bildirir (öyle ki). pour que/afin que amaç bildirir ve subjonctif ister.",
+     "l": 3
+    },
+    {
+     "q": "Le concours ---- je me suis inscrit cette année est très sélectif.",
+     "o": [
+      "dont",
+      "à lequel",
+      "à qui",
+      "que",
+      "auquel"
+     ],
+     "a": 4,
+     "e": "s'inscrire à quelque chose 'bir şeye kaydolmak' à edatı ister. Edatlı ilgi zamirinde à + lequel birleşerek auquel olur (concours eril tekil): le concours auquel je me suis inscrit. 'dont' de ile kurulan fiiller içindir. 'à lequel' birleşmesi gereken edatı ayrı yazar. 'à qui' yalnız kişiler için kullanılır, sınav bir şeydir. 'que' doğrudan nesne zamiridir, s'inscrire doğrudan nesne almaz. Ölçülen beceri: auquel / à laquelle / auxquels.",
+     "l": 3
+    },
+    {
+     "q": "Le parc près ---- nous habitons est fermé la nuit.",
+     "o": [
+      "dont",
+      "de lequel",
+      "où",
+      "duquel",
+      "lequel"
+     ],
+     "a": 3,
+     "e": "Bileşik edatlardan (près de, à côté de, au milieu de, en face de) sonra dont kullanılamaz; de + lequel birleşerek duquel olur: le parc près duquel nous habitons. 'dont' tek başına de tümlecinin yerine geçer ama bileşik edattan ayrılamaz; bu soru tipinin en güçlü tuzağıdır. 'de lequel' birleşmeyi atlar (de + lequel → duquel). 'où' edatın (près) ardından gelemez. 'lequel' de'yi düşürür. Ölçülen kural: bileşik edat + duquel.",
+     "l": 3
+    },
+    {
+     "q": "La question ---- tu as répondu était vraiment difficile.",
+     "o": [
+      "à laquelle",
+      "à qui",
+      "dont",
+      "laquelle",
+      "auquel"
+     ],
+     "a": 0,
+     "e": "répondre à quelque chose à edatı ister; question dişil tekil olduğundan à + laquelle kullanılır (à la ile birleşme olmaz): la question à laquelle tu as répondu. 'auquel' eril tekil isimler içindir. 'à qui' kişiler için kullanılır. 'laquelle' edatı eksik bırakır. 'dont' de alan fiiller (parler de, avoir besoin de) içindir. Ölçülen beceri: edatlı ilgi zamirinin cinsiyet uyumu.",
+     "l": 2
+    },
+    {
+     "q": "C'est exactement ---- je pensais quand tu as parlé.",
+     "o": [
+      "ce que",
+      "ce dont",
+      "ce à quoi",
+      "à quoi ce",
+      "ce qui"
+     ],
+     "a": 2,
+     "e": "penser à quelque chose 'bir şeyi düşünmek' à edatı ister. Önünde belirli bir isim olmayan nötr ilgi yapısında à + quoi ve önüne ce gelir: c'est ce à quoi je pensais (düşündüğüm şey buydu). 'ce que' penser'i doğrudan nesneyle kullanır (penser que başka anlamdadır). 'ce dont' de alan fiiller içindir (ce dont je parlais). 'ce qui' özne konumundadır. Ölçülen beceri: ce que / ce dont / ce à quoi ayrımı.",
+     "l": 3
+    },
+    {
+     "q": "La collègue avec ---- je partage mon bureau est très sympathique.",
+     "o": [
+      "laquelle qui",
+      "qui",
+      "que",
+      "dont",
+      "quoi"
+     ],
+     "a": 1,
+     "e": "Edattan sonra KİŞİ için ilgi zamiri olarak genellikle qui kullanılır: la collègue avec qui je partage... (avec laquelle de mümkündür). Şeyler için ise lequel/laquelle gerekir. 'que' edattan sonra gelemez. 'dont' de yerine geçer ve avec ile birleşmez. 'quoi' yalnız belirsiz nötr öncüllerle (ce, rien, quelque chose) kullanılır, kişiler için değil. Ölçülen beceri: edat + qui (kişi).",
+     "l": 2
+    },
+    {
+     "q": "J'ai quatre frères, ---- deux habitent à l'étranger.",
+     "o": [
+      "que",
+      "desquels",
+      "dont",
+      "lesquels",
+      "d'où"
+     ],
+     "a": 2,
+     "e": "Bir bütünün parçasını ya da sayısını belirtmek için dont kullanılır ('...-den ikisi'): j'ai quatre frères, dont deux habitent à l'étranger. Bu yapıda dont'tan sonra fiilsiz de gelebilir (plusieurs blessés, dont trois graves). 'lesquels' ve 'que' bu ilişkiyi kurmaz. 'desquels' edat gerektiren durumlarda kullanılır ama sayı + parça ilişkisinde standart biçim dont'tur. 'd'où' yer kökeni bildirir.",
+     "l": 3
+    },
+    {
+     "q": "C'est toi ---- je cherche depuis une heure !",
+     "o": [
+      "qui",
+      "dont",
+      "où",
+      "que",
+      "à qui"
+     ],
+     "a": 3,
+     "e": "'C'est ... que' vurgu yapısında, vurgulanan öğe yan cümlenin NESNESİ ise que kullanılır: je cherche toi değil, je te cherche → c'est toi que je cherche. Vurgulanan öğe özne olsaydı qui gelirdi (c'est toi qui as appelé). Yan cümlede ayrı bir özne (je) bulunması que gerektiğinin işaretidir. chercher doğrudan nesne aldığından 'à qui' ve 'dont' uymaz; 'où' yer bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Je ne connais pas la ville ---- il vient.",
+     "o": [
+      "d'où",
+      "où",
+      "dont",
+      "de laquelle où",
+      "que"
+     ],
+     "a": 0,
+     "e": "venir de + yer 'bir yerden gelmek' anlamındadır. Köken bildiren yer tümleci ilgi cümlesinde d'où (de + où) ile verilir: la ville d'où il vient (geldiği şehir). Yalın 'où' 'nerede / nereye' anlamı verir. 'dont' fiziksel yer kökeni için standart sayılmaz; sınavın beklediği biçim d'où'dur. 'que' doğrudan nesne içindir; 'de laquelle où' iki zamiri birleştiren hatalı bir yapıdır.",
+     "l": 2
+    },
+    {
+     "q": "Il économise chaque mois ---- acheter une maison.",
+     "o": [
+      "afin d'",
+      "afin qu'",
+      "parce qu'",
+      "bien qu'",
+      "malgré"
+     ],
+     "a": 0,
+     "e": "Amaç, mastardan önce pour ya da afin de ile verilir: afin d'acheter (ünlüden önce de → d'). Yan cümlede farklı bir özne olduğunda afin que + subjonctif kullanılır; burada özne aynıdır ve fiil mastardadır, bu yüzden 'afin qu'' uymaz. 'parce qu'' ve 'bien qu'' çekimli fiil ister. 'malgré' isimle kullanılır ve zıtlık bildirir. Ölçülen kural: afin de + mastar / afin que + subjonctif.",
+     "l": 1
+    },
+    {
+     "q": "Nous ferons le pique-nique demain, ---- il ne pleuve.",
+     "o": [
+      "à condition qu'",
+      "parce qu'",
+      "bien qu'",
+      "même s'",
+      "à moins qu'"
+     ],
+     "a": 4,
+     "e": "à moins que + subjonctif '-medikçe, ... olmazsa' anlamındadır ve çoğu zaman yazı dilinde anlamsız 'ne' (ne explétif) ile kullanılır: à moins qu'il ne pleuve (yağmur yağmazsa). 'à condition qu'' de subjonctif alır, ama 'yağması koşuluyla' anlamına gelir ve pikniğin mantığıyla çelişir. 'bien qu'' zıtlık bildirir; 'même s'' indicatif ister (même s'il pleut); 'parce qu'' de indicatif alır.",
+     "l": 3
+    },
+    {
+     "q": "---- il habite à la campagne, il est beaucoup plus calme.",
+     "o": [
+      "Depuis",
+      "Pendant qu'",
+      "Il y a qu'",
+      "Dès",
+      "Depuis qu'"
+     ],
+     "a": 4,
+     "e": "Bir durumun BAŞLANGIÇ noktası çekimli bir yan cümleyle verilecekse 'depuis que' kullanılır: depuis qu'il habite à la campagne (kırsalda yaşadığından beri). Yalın 'depuis' yalnız isim ya da süreyle gelir (depuis 2020, depuis un an). 'pendant que' eşzamanlılık bildirir ('...-ken'). 'Dès' de isimle kullanılır (dès demain). 'Il y a que' diye bir bağlaç yoktur. Ölçülen ayrım: edat ile bağlaç.",
+     "l": 2
+    },
+    {
+     "q": "Mon frère adore les sports d'hiver, ---- moi, je préfère la plage.",
+     "o": [
+      "tandis que",
+      "pour que",
+      "parce que",
+      "afin que",
+      "de sorte que"
+     ],
+     "a": 0,
+     "e": "tandis que ve alors que iki durumu karşılaştırarak zıtlık bildirir ('oysa, -iken'): il adore le ski tandis que moi, je préfère la plage. Bu bağlaçlar indicatif alır. 'parce que' sebep, 'de sorte que' sonuç bildirir; ikisi de iki zevkin karşılaştırılmasıyla uyuşmaz. 'pour que' ve 'afin que' amaç bildirir ve subjonctif ister. Cümledeki vurgulu 'moi' karşıtlığın işaretidir. Ölçülen beceri: zıtlık bağlaçları.",
+     "l": 2
+    },
+    {
+     "q": "Je pense, ---- je suis. (Descartes)",
+     "o": [
+      "car",
+      "mais",
+      "pourtant",
+      "donc",
+      "parce que"
+     ],
+     "a": 3,
+     "e": "donc bir önermeden çıkan SONUCU bildirir: 'düşünüyorum, öyleyse varım'. Cümlede ilk kısım neden, ikinci kısım sonuçtur. 'car' ve 'parce que' tersine, sebep bildirir ('çünkü varım' anlamı verir). 'mais' ve 'pourtant' zıtlık bildirir ve mantık ilişkisini bozar. Sınavda neden-sonuç yönünü doğru okumak için önce iki cümlecik arasındaki ilişkiyi Türkçe olarak kurmak işe yarar.",
+     "l": 1
+    },
+    {
+     "q": "Paul n'est pas venu à la réunion ; ----, il était malade depuis lundi.",
+     "o": [
+      "en effet",
+      "en revanche",
+      "par contre",
+      "pourtant",
+      "par conséquent"
+     ],
+     "a": 0,
+     "e": "en effet, önceki cümleyi doğrulayan bir AÇIKLAMA ya da gerekçe getirir ('nitekim, gerçekten de, çünkü'): gelmedi; nitekim hastaydı. Türk öğrenciler en effet'yi 'aslında, etkili' sanarak atlayabilir. 'par conséquent' tersine sonuç bildirir ve hastalığı gelmemenin sonucu gibi gösterir. 'pourtant', 'en revanche' ve 'par contre' zıtlık bildirir, cümleler arasında zıtlık yoktur. Ölçülen beceri: söylem bağlayıcıları.",
+     "l": 3
+    },
+    {
+     "q": "Le loyer de cet appartement est très élevé ; ----, il est situé en plein centre.",
+     "o": [
+      "donc",
+      "c'est pourquoi",
+      "en revanche",
+      "en effet",
+      "ainsi"
+     ],
+     "a": 2,
+     "e": "en revanche (buna karşılık, öte yandan) olumsuz bir özelliğin karşısına olumlu bir özellik koyar: kira çok yüksek; buna karşılık daire tam merkezde. 'donc', 'c'est pourquoi' ve 'ainsi' sonuç bildirir; merkezde olmak pahalılığın sonucu değil, onu dengeleyen bir avantajdır. 'en effet' bir açıklama ya da doğrulama getirir. Ölçülen beceri: zıtlık ve denge kuran bağlayıcıları (en revanche, par contre, au contraire) ayırt etmek.",
+     "l": 2
+    },
+    {
+     "q": "Je ne peux pas te prêter ma voiture : elle est en panne ; ----, je n'ai pas encore payé l'assurance.",
+     "o": [
+      "pourtant",
+      "d'ailleurs",
+      "en revanche",
+      "néanmoins",
+      "sinon"
+     ],
+     "a": 1,
+     "e": "d'ailleurs (üstelik, zaten) aynı yöndeki ikinci bir gerekçeyi ekler: arabayı veremem, bozuk; üstelik sigortası da ödenmedi. İki gerekçe de reddi destekler. 'pourtant' ve 'néanmoins' zıtlık bildirir ve ikinci cümleyi ilkine karşıt gibi gösterir. 'en revanche' olumsuzun karşısına olumlu koyar. 'sinon' 'yoksa, aksi hâlde' anlamındadır. Ölçülen beceri: ekleme bağlayıcıları (de plus, en outre, d'ailleurs).",
+     "l": 3
+    },
+    {
+     "q": "Il ne boit ---- café ---- thé : seulement de l'eau.",
+     "o": [
+      "ou / ou",
+      "ni / ni",
+      "soit / soit",
+      "pas / pas",
+      "et / et"
+     ],
+     "a": 1,
+     "e": "'Ne ... ni ... ni' iki öğeyi birlikte olumsuzlar ('ne ... ne'): il ne boit ni café ni thé. Bu yapıda ni'den sonra parçalı artikel düşer. Cümlede 'ne' bulunması olumsuz bir bağlacın gerektiğini gösterir. 'soit ... soit' ve 'ou ... ou' seçenek bildirir (ya ... ya) ve ne ile kullanılmaz. 'et ... et' iki öğeyi birlikte olumlar. 'pas ... pas' tekrarı dilbilgisel değildir. Ölçülen kalıp: ne ... ni ... ni.",
+     "l": 2
+    },
+    {
+     "q": "Tu peux sortir avec tes amis ---- rentrer avant minuit.",
+     "o": [
+      "à condition que",
+      "à condition de",
+      "à moins de",
+      "au lieu de",
+      "grâce à"
+     ],
+     "a": 1,
+     "e": "Koşul, özne aynı olduğunda à condition de + mastar ile verilir: tu peux sortir à condition de rentrer avant minuit (gece yarısından önce dönmek şartıyla). Özne farklı olsaydı à condition que + subjonctif gerekirdi (à condition que tu rentres). 'à moins de' tersine bir istisna bildirir ('-medikçe'). 'au lieu de' 'yerine', 'grâce à' 'sayesinde' anlamındadır ve isimle kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "« Lorsque » kelimesinin anlamca en yakın karşılığı hangisidir?",
+     "o": [
+      "pourquoi",
+      "comment",
+      "puisque",
+      "pourtant",
+      "quand"
+     ],
+     "a": 4,
+     "e": "lorsque, quand ile eş anlamlıdır ve zaman bildirir ('-dığında, -ince'): lorsque je suis arrivé = quand je suis arrivé. lorsque daha çok yazı dilinde ve resmî metinlerde tercih edilir. 'puisque' sebep bildirir ('madem'), 'pourtant' zıtlık bildirir ('yine de'). 'pourquoi' ve 'comment' soru kelimeleridir. Okuma parçalarında lorsque'yu tanımak zaman sırasını doğru izlemek için önemlidir.",
+     "l": 1
+    },
+    {
+     "q": "Prends ton parapluie, ---- il pleuvrait cet après-midi.",
+     "o": [
+      "à condition qu'",
+      "pour qu'",
+      "au cas où",
+      "bien qu'",
+      "si bien qu'"
+     ],
+     "a": 2,
+     "e": "au cas où 'olur da ... diye, ... ihtimaline karşı' anlamındadır ve conditionnel ile kullanılır: au cas où il pleuvrait. Cümledeki 'pleuvrait' (conditionnel) bu bağlacın en belirgin ipucudur. 'à condition qu'', 'pour qu'' ve 'bien qu'' subjonctif ister (qu'il pleuve), conditionnel ile kullanılamaz. 'si bien qu'' sonuç bildirir ve indicatif alır. Ölçülen beceri: bağlacın kip gerekliliğini ipucu olarak kullanmak.",
+     "l": 3
+    },
+    {
+     "q": "---- preuves suffisantes, le suspect a été remis en liberté.",
+     "o": [
+      "Grâce à",
+      "Faute de",
+      "Au lieu de",
+      "À force de",
+      "Afin de"
+     ],
+     "a": 1,
+     "e": "faute de + isim '... olmadığından, ... yokluğunda' anlamındadır: faute de preuves suffisantes (yeterli delil olmadığından şüpheli serbest bırakıldı). Bu yapıda artikel kullanılmaz. 'Grâce à' olumlu bir sebep bildirir ve delillerin serbest bırakmaya yardım ettiği gibi çelişkili bir anlam verir. 'À force de' 'çok ... yaparak', 'Afin de' amaç, 'Au lieu de' 'yerine' anlamındadır. Ölçülen beceri: sebep bildiren edat grupları.",
+     "l": 3
+    },
+    {
+     "q": "« La loi » kelimesinin anlamı hangisidir?",
+     "o": [
+      "dil",
+      "yol",
+      "kanun",
+      "hak",
+      "mahkeme"
+     ],
+     "a": 2,
+     "e": "la loi 'kanun, yasa' demektir: voter une loi (kanun çıkarmak), respecter la loi. Dişil bir isimdir; çoğulu les lois. 'Hak' le droit, 'mahkeme' le tribunal, 'yol' la route ya da le chemin, 'dil' la langue karşılığıdır. le droit hem 'hak' hem 'hukuk' anlamı taşıdığı için la loi ile karıştırılabilir; ancak loi tek bir yasal düzenlemeyi, droit ise hukuk alanını ya da bir hakkı anlatır.",
+     "l": 1
+    },
+    {
+     "q": "« Le chômage » kelimesinin anlamı hangisidir?",
+     "o": [
+      "emeklilik",
+      "maaş",
+      "grev",
+      "işsizlik",
+      "vergi"
+     ],
+     "a": 3,
+     "e": "le chômage 'işsizlik' demektir; işsiz kişi un chômeur / une chômeuse olur: le taux de chômage (işsizlik oranı), être au chômage (işsiz olmak). 'Emeklilik' la retraite, 'maaş' le salaire, 'grev' la grève, 'vergi' l'impôt karşılığıdır. Ekonomi ve toplum konulu okuma parçalarında chômage, emploi, salaire, grève kelimeleri birlikte sık geçer; bunları bir arada öğrenmek bağlamı doğru kurmayı kolaylaştırır.",
+     "l": 2
+    },
+    {
+     "q": "Fransızcadaki « librairie » kelimesinin doğru Türkçe karşılığı hangisidir?",
+     "o": [
+      "kütüphane",
+      "kitaplık",
+      "yayınevi",
+      "kırtasiye",
+      "kitapçı"
+     ],
+     "a": 4,
+     "e": "librairie bir 'faux ami'dir (yanıltıcı kelime): İngilizcedeki library ve Türkçedeki 'kütüphane' çağrışımına karşın 'kitap satılan dükkân, kitapçı' demektir. 'Kütüphane' Fransızcada la bibliothèque karşılığıdır; bibliothèque aynı zamanda evdeki 'kitaplık' anlamına da gelir. 'Yayınevi' la maison d'édition, 'kırtasiye' la papeterie'dir. Sınavlarda yanıltıcı kelimeler doğrudan sorulabilir.",
+     "l": 2
+    },
+    {
+     "q": "« Rendre visite à quelqu'un » ifadesinin anlamı hangisidir?",
+     "o": [
+      "birini ziyaret etmek",
+      "birine geri vermek",
+      "birini davet etmek",
+      "birini görmezden gelmek",
+      "birini karşılamak"
+     ],
+     "a": 0,
+     "e": "rendre visite à quelqu'un 'birini ziyaret etmek' demektir ve yalnız kişiler için kullanılır: je rends visite à ma grand-mère. Bir yeri ziyaret etmek ise visiter ile anlatılır: visiter un musée. rendre fiilinin tek başına 'geri vermek' anlamı ('rendre un livre') 'birine geri vermek' seçeneğini çekici kılar; ancak ifade bir kalıptır ve bütün olarak öğrenilmelidir. 'Davet etmek' inviter, 'karşılamak' accueillir'dir.",
+     "l": 1
+    },
+    {
+     "q": "« Se rendre compte de quelque chose » ifadesinin anlamı hangisidir?",
+     "o": [
+      "bir şeyin hesabını vermek",
+      "bir şeyi saymak",
+      "bir şeyi rapor etmek",
+      "bir şeyi hesaplamak",
+      "bir şeyin farkına varmak"
+     ],
+     "a": 4,
+     "e": "se rendre compte de / que 'farkına varmak, anlamak' demektir: je me suis rendu compte de mon erreur. compte kelimesinin 'hesap' anlamı yüzünden 'hesap vermek' (rendre des comptes) ya da 'hesaplamak' (calculer) ile karıştırılır. 'Saymak' compter, 'rapor etmek' rendre compte de (dönüşlü olmadan: 'rapor vermek') ile anlatılır; dönüşlü se'nin anlamı nasıl değiştirdiğine dikkat edilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "« Rapidement » kelimesinin eş anlamlısı hangisidir?",
+     "o": [
+      "lentement",
+      "souvent",
+      "vite",
+      "tard",
+      "rarement"
+     ],
+     "a": 2,
+     "e": "rapidement 'hızla, çabucak' demektir; en yaygın eş anlamlısı vite zarfıdır: il marche vite = il marche rapidement. 'lentement' (yavaşça) zıt anlamlısıdır. 'souvent' (sık sık) ve 'rarement' (nadiren) sıklık, 'tard' (geç) ise zaman bildirir. Dikkat: vite bir zarftır, sıfat olarak 'rapide' kullanılır (un train rapide); 'un train vite' yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "« La paix » kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "la gare",
+      "la loi",
+      "la joie",
+      "la guerre",
+      "la paie"
+     ],
+     "a": 3,
+     "e": "la paix 'barış' demektir; zıt anlamlısı la guerre (savaş)'dır: signer un traité de paix, la Seconde Guerre mondiale. 'la gare' (istasyon) ses benzerliği nedeniyle guerre ile karıştırılabilir. 'la paie' (maaş ödemesi) ise paix ile aynı okunur ve bu yüzden konmuş bir çeldiricidir. 'la joie' (sevinç) ve 'la loi' (kanun) anlamca ilgisizdir.",
+     "l": 1
+    },
+    {
+     "q": "« La cérémonie aura lieu samedi. » cümlesinde « avoir lieu » ifadesinin anlamı hangisidir?",
+     "o": [
+      "yer ayırtmak",
+      "yerinde olmak",
+      "ertelenmek",
+      "iptal edilmek",
+      "gerçekleşmek, yapılmak"
+     ],
+     "a": 4,
+     "e": "avoir lieu 'gerçekleşmek, düzenlenmek, yapılmak' anlamında bir kalıptır: la réunion a eu lieu hier (toplantı dün yapıldı). lieu kelimesinin 'yer' anlamı nedeniyle 'yer ayırtmak' (réserver) ya da 'yerinde olmak' gibi kelimesi kelimesine çeviriler çekici görünür. 'Ertelenmek' être reporté, 'iptal edilmek' être annulé ile anlatılır. Cümle: Tören cumartesi günü yapılacak.",
+     "l": 2
+    },
+    {
+     "q": "« Toutefois » kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "her zaman",
+      "bütünüyle",
+      "bununla birlikte",
+      "bu yüzden",
+      "her defasında"
+     ],
+     "a": 2,
+     "e": "toutefois zıtlık bildiren bir bağlayıcıdır: 'bununla birlikte, yine de, ancak'; cependant, néanmoins ve pourtant ile anlamca yakındır. Kelimenin içindeki 'tout' (her) ve 'fois' (kez) parçaları 'her defasında' gibi yanlış bir çözümlemeye yol açar; bu, şıklarda bilinçli olarak kullanılmış bir tuzaktır. 'Her zaman' toujours, 'bütünüyle' entièrement, 'bu yüzden' donc / c'est pourquoi demektir.",
+     "l": 2
+    },
+    {
+     "q": "« Plus on lit, plus on apprend. » cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Ne kadar çok okursak o kadar çok öğreniriz.",
+      "Okumak, öğrenmekten daha önemlidir.",
+      "Ne kadar çok okursak okuyalım yine de az öğreniriz.",
+      "Daha çok okumak için öğrenmeliyiz.",
+      "Okuduklarımızdan daha fazlasını öğreniriz."
+     ],
+     "a": 0,
+     "e": "'Plus ..., plus ...' yapısı orantı bildirir: '... ne kadar çok, ... o kadar çok'. Benzer biçimde 'plus ..., moins ...' ters orantıyı verir (plus on travaille, moins on dort). Burada 'on' genel bir özneyi (biz/insan) karşılar. 'yine de az öğreniriz' orantıyı tersine çevirir; 'Okumak, öğrenmekten daha önemlidir' bir karşılaştırma kurar; 'Okuduklarımızdan daha fazlasını' plus'yı karşılaştırma eki gibi okur. Ölçülen beceri: karşılaştırmalı orantı yapısını tanımak.",
+     "l": 2
+    },
+    {
+     "q": "« Hava çok sıcak olduğu için pencereyi açtım. » cümlesinin en uygun Fransızca karşılığı hangisidir?",
+     "o": [
+      "Bien qu'il fasse très chaud, j'ai ouvert la fenêtre.",
+      "Comme il fait très chaud, j'ouvrirai la fenêtre.",
+      "Il faisait très chaud, donc j'ai fermé la fenêtre.",
+      "Comme il faisait très chaud, j'ai ouvert la fenêtre.",
+      "Quand il faisait chaud, j'ouvrais la fenêtre."
+     ],
+     "a": 3,
+     "e": "'... olduğu için' sebep bildirir; cümle başında sebep comme ile verilir (comme cümle başında parce que yerine tercih edilir). Geçmişteki ortam (hava) imparfait, tek seferlik eylem (açtım) passé composé'dir: comme il faisait très chaud, j'ai ouvert la fenêtre. 'Bien que' zıtlık bildirir; 'j'ouvrirai' gelecek zamandır; 'j'ai fermé' anlamı tersine çevirir; 'Quand ... j'ouvrais' bir alışkanlık ('açardım') anlatır.",
+     "l": 2
+    },
+    {
+     "q": "« Il ne cesse de pleuvoir depuis ce matin. » cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sabahtan beri yağmur yağmıyor.",
+      "Sabahtan beri yağmur durmadan yağıyor.",
+      "Yağmur bu sabah dindi.",
+      "Sabah yağmur yağmaya başlayacak.",
+      "Bu sabahtan sonra hiç yağmur yağmadı."
+     ],
+     "a": 1,
+     "e": "ne cesser de + mastar 'durmadan ..., hiç durmadan ...' anlamındadır; cümledeki 'ne' yazı dilinde pas olmadan kullanılmıştır ve bir olumsuzluk gibi görünse de anlam olumludur ('kesmeden yağıyor'). 'depuis ce matin' ve présent birlikte süren bir durumu gösterir. 'yağmıyor' ve 'hiç yağmadı' seçenekleri 'ne'yi olumsuzluk sanarak anlamı tersine çevirir. 'dindi' cesser'in yalın anlamını kullanır; 'başlayacak' geleceğe aittir.",
+     "l": 3
+    },
+    {
+     "q": "« Il n'est pas aussi grand que son frère. » cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Il est plus grand que son frère.",
+      "Il est aussi grand que son frère.",
+      "Son frère est moins grand que lui.",
+      "Son frère est plus grand que lui.",
+      "Ils ne sont pas grands tous les deux."
+     ],
+     "a": 3,
+     "e": "'ne pas aussi ... que' (... kadar değil) eşitliği olumsuzlar ve ilk öğenin daha AZ olduğunu söyler: o, kardeşi kadar uzun değil → kardeşi ondan daha uzun. Bu yüzden 'Son frère est plus grand que lui' eş anlamlıdır. 'Il est plus grand' ve 'Son frère est moins grand' ilişkiyi tersine çevirir; 'Il est aussi grand' olumsuzluğu yok sayar; 'Ils ne sont pas grands tous les deux' ikisinin de kısa olduğunu iddia eder ki cümleden çıkmaz. Ölçülen beceri: karşılaştırmayı yeniden ifade etmek.",
+     "l": 2
+    },
+    {
+     "q": "Lisez le texte : « Depuis le 1er septembre, la bibliothèque municipale ouvre aussi le dimanche matin. L'entrée reste gratuite, mais il faut présenter sa carte de lecteur pour emprunter des livres. » Metne göre hangisi doğrudur?",
+     "o": [
+      "Kütüphaneye giriş artık ücretlidir.",
+      "Kitap ödünç almak için okuyucu kartı gerekir.",
+      "Kütüphane pazar günleri kapalıdır.",
+      "Kart olmadan kitap ödünç alınabilir.",
+      "Kütüphane artık yalnız pazar sabahları ziyaretçilere açıktır."
+     ],
+     "a": 1,
+     "e": "Metnin ikinci cümlesi 'il faut présenter sa carte de lecteur pour emprunter des livres' der: kitap ödünç almak için kart gösterilmelidir. 'L'entrée reste gratuite' girişin ÜCRETSİZ kaldığını söyler, 'giriş artık ücretlidir' seçeneği bununla çelişir. 'ouvre aussi le dimanche matin' pazar sabahları da açık olduğunu belirtir; 'aussi' (de, da) diğer günlerin de sürdüğünü gösterir, bu yüzden 'yalnız pazar' yanlıştır. Ölçülen beceri: ayrıntıya dayalı okuma.",
+     "l": 2
+    },
+    {
+     "q": "— Merci beaucoup pour votre aide !\n— ----\nDiyalogda boşluğa en uygun cevap hangisidir?",
+     "o": [
+      "Pardon, monsieur.",
+      "Je vous en prie.",
+      "Bon appétit !",
+      "À vos souhaits !",
+      "Excusez-moi."
+     ],
+     "a": 1,
+     "e": "Teşekküre verilen kibar ve resmî cevap 'Je vous en prie' (rica ederim)'dir; daha samimi biçimleri 'De rien' ve 'Il n'y a pas de quoi'dur. 'Pardon' ve 'Excusez-moi' özür ya da dikkat çekme ifadeleridir. 'Bon appétit !' yemekten önce, 'À vos souhaits !' biri hapşırdığında söylenir. Diyalog tamamlama sorularında önce konuşma işlevini (teşekkür, özür, istek) belirlemek doğru cevaba hızla götürür.",
+     "l": 1
+    },
+    {
+     "q": "« Malgré son âge, il continue à travailler. » cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Bien qu'il soit âgé, il continue à travailler.",
+      "Comme il est âgé, il continue à travailler.",
+      "Parce qu'il est âgé, il ne travaille plus.",
+      "Il est trop âgé pour travailler.",
+      "S'il était plus jeune, il travaillerait."
+     ],
+     "a": 0,
+     "e": "malgré + isim ile bien que + subjonctif aynı zıtlık anlamını taşır ('-e rağmen'): malgré son âge = bien qu'il soit âgé. Bu soru tipi isim grubunu cümleye çevirme becerisini ölçer. 'Comme' sebep bildirir ve yaşlılığı çalışmanın nedeni yapar. 'il ne travaille plus' ve 'trop âgé pour travailler' çalışmadığını söyleyerek anlamı tersine çevirir. 'S'il était plus jeune' gerçek dışı bir varsayım kurar ve şu an çalışmadığını ima eder.",
      "l": 3
     }
    ]

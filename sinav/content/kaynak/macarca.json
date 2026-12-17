@@ -1789,7 +1789,7 @@
       "Ez a könyv nem érdekes."
      ],
      "a": 2,
-     "e": "Karşılaştırma -bb + mint ile kurulur: Ez a könyv érdekesebb, mint az a könyv. İkinci şık yönü tersine çevirir; legérdekesebb üstünlük (en), olyan … mint eşitlik (kadar) bildirir; son şık karşılaştırmayı kaldırır.",
+     "e": "Karşılaştırma -bb + mint ile kurulur: Ez a könyv érdekesebb, mint az a könyv. 'Az a könyv érdekesebb, mint ez' yönü tersine çevirir; legérdekesebb üstünlük (en), olyan … mint eşitlik (kadar) bildirir; 'nem érdekes' karşılaştırmayı kaldırır.",
      "l": 1
     },
     {
@@ -1841,7 +1841,7 @@
       "Itt mindenki dohányzik."
      ],
      "a": 1,
-     "e": "Kibar olumsuz emir ne + 3. tekil istek kipiyle verilir: Kérem, itt ne dohányozzon! İkinci şık olumlu emirdir; 'Itt szabad dohányozni' izin verir; 'az utcán' yeri sokağa çevirir; son şık bir durum tespitidir, rica değildir.",
+     "e": "Kibar olumsuz emir ne + 3. tekil istek kipiyle verilir: Kérem, itt ne dohányozzon! 'Kérem, itt dohányozzon!' olumlu emirdir; 'Itt szabad dohányozni' izin verir; 'az utcán' yeri sokağa çevirir; 'Itt mindenki dohányzik' bir durum tespitidir, rica değildir.",
      "l": 2
     },
     {
@@ -1945,7 +1945,7 @@
       "A gyógyszerész azt mondta, hogy minden nap vegyem be ezt a gyógyszert."
      ],
      "a": 1,
-     "e": "Aktarılan istek azt mondta, hogy + istek kipiyle verilir: vegyem be 'almamı (yutmamı)'. ne vegyem be olumsuzdur; hetente egyszer 'haftada bir' sıklığı değiştirir; dördüncü şıkta ilacı doktor kendisi alır; gyógyszerész 'eczacı'dır.",
+     "e": "Aktarılan istek azt mondta, hogy + istek kipiyle verilir: vegyem be 'almamı (yutmamı)'. ne vegyem be olumsuzdur; hetente egyszer 'haftada bir' sıklığı değiştirir; 'Az orvos minden nap beveszi' şıkkında ilacı doktor kendisi alır; gyógyszerész 'eczacı'dır.",
      "l": 3
     },
     {
@@ -1984,7 +1984,7 @@
       "Korán keltél, ezért sokat dolgoztál."
      ],
      "a": 0,
-     "e": "'ne kadar … o kadar' yapısı minél … annál + karşılaştırma ile kurulur. később 'daha geç', kevesebbet 'daha az' yönü değiştirir; üçüncü şık orantıyı kaldırıp olumsuz bir şart kurar; son şık tek bir geçmiş olayı anlatır.",
+     "e": "'ne kadar … o kadar' yapısı minél … annál + karşılaştırma ile kurulur. később 'daha geç', kevesebbet 'daha az' yönü değiştirir; 'Ha korán kelsz, nem dolgozol' orantıyı kaldırıp olumsuz bir şart kurar; 'Korán keltél' şıkkı tek bir geçmiş olayı anlatır.",
      "l": 3
     },
     {
@@ -2010,7 +2010,7 @@
       "Nem volt időm, ezért nem segítettem neked."
      ],
      "a": 1,
-     "e": "Şimdiki zamana ait gerçek dışı şart, iki cümlede de şart kipiyle verilir: Ha lenne időm, segítenék neked. 'Ha lesz' gerçek gelecek şartıdır (olursa ederim); mivel 'çünkü' şartı ortadan kaldırır; dördüncü şık kişileri ters çevirir; son şık geçmişte olmuş bir olayı anlatır.",
+     "e": "Şimdiki zamana ait gerçek dışı şart, iki cümlede de şart kipiyle verilir: Ha lenne időm, segítenék neked. 'Ha lesz' gerçek gelecek şartıdır (olursa ederim); mivel 'çünkü' şartı ortadan kaldırır; 'Ha lenne időd, segítenél nekem' kişileri ters çevirir; 'Nem volt időm' geçmişte olmuş bir olayı anlatır.",
      "l": 3
     },
     {
@@ -2049,7 +2049,7 @@
       "Anneleri yemek pişirirken çocuklar bahçede oynuyor."
      ],
      "a": 4,
-     "e": "amíg 'iken, -dığı sürece' eş zamanlılık bildirir; anyjuk 'anneleri', főz 'yemek pişirir'. İkinci şık art arda olma (-dıktan sonra) ilişkisi kurar; üçüncü şık özneleri yer değiştirir; dördüncü şık yerleri değiştirir; son şık zamanı geçmişe taşır.",
+     "e": "amíg 'iken, -dığı sürece' eş zamanlılık bildirir; anyjuk 'anneleri', főz 'yemek pişirir'. 'oynadıktan sonra' art arda olma ilişkisi kurar; 'Anne bahçede oynarken' özneleri yer değiştirir; 'Çocuklar evde oynuyor' yerleri değiştirir; 'oynuyordu' zamanı geçmişe taşır.",
      "l": 2
     },
     {
@@ -2192,7 +2192,7 @@
       "Önemli olan kazanmamız değil, iyi oynamamızdır."
      ],
      "a": 4,
-     "e": "nem … hanem 'değil, … dır' yapısı vurguyu ikinci öğeye verir: önemli olan iyi oynamaktır. İkinci şık vurguyu tersine çevirir; üçüncü şık ikisini de önemsiz sayar; dördüncü şık sebep-sonuç kurar; son şık farklı bir yargı bildirir.",
+     "e": "nem … hanem 'değil, … dır' yapısı vurguyu ikinci öğeye verir: önemli olan iyi oynamaktır. 'Önemli olan kazanmamızdır' vurguyu tersine çevirir; 'Kazanmak da iyi oynamak da önemli değildir' ikisini de önemsiz sayar; 'İyi oynadığımız için kazandık' sebep-sonuç kurar; 'iyi oynamak gerekmez' farklı bir yargı bildirir.",
      "l": 3
     },
     {
@@ -2361,7 +2361,7 @@
       "Nem mentem dolgozni, mert beteg voltam."
      ],
      "a": 4,
-     "e": "mert çünkü, nem mentem gitmedim, beteg voltam hastaydım demektir. bár '-e rağmen' anlamı verir; üçüncü seçenek sebep-sonucu ters çevirir; diğerleri zamanı ya da eylemi değiştirir.",
+     "e": "mert çünkü, nem mentem gitmedim, beteg voltam hastaydım demektir. bár '-e rağmen' anlamı verir; 'Beteg lettem, mert dolgozni mentem' sebep-sonucu ters çevirir; diğerleri zamanı ya da eylemi değiştirir.",
      "l": 2
     },
     {
