@@ -514,6 +514,877 @@
      "a": 4,
      "e": "Lehçede dywan 'halı' demektir; Türkçedeki 'divan' (kanepe) ile karıştırılması tipik bir aldatıcı benzerlik hatasıdır. Cümledeki leży na podłodze 'yerde duruyor' ve przed kanapą 'kanepenin önünde' halıyı işaret eder. kanapa kanepedir ve cümlede zaten geçer; obraz 'tablo' duvarda, sufit 'tavan' yukarıdadır; fotel 'koltuk' yere serilmez. Ayrıca nowy, miękki eril sıfatlardır, kanapę ise dişildir.",
      "l": 2
+    },
+    {
+     "q": "Mała Zosia od zawsze bardzo boi się ----, nawet tych najmniejszych.",
+     "o": [
+      "psów",
+      "psy",
+      "psami",
+      "psom",
+      "psach"
+     ],
+     "a": 0,
+     "e": "bać się 'korkmak' fiili nesnesini dopełniacz (genitif) hâlinde ister: bać się psów, bać się ciemności. Türkçedeki '-den korkmak' ayrılma hâli bu kuralla örtüşür, ama öğrenciler çoğu zaman biernik (psy) seçer. psami narzędnik, psom celownik, psach miejscownik biçimidir. Aynı grupta szukać, potrzebować, słuchać, unikać da genitif ister.",
+     "l": 1
+    },
+    {
+     "q": "Nie ufam ----, którzy obiecują szybkie i pewne zyski.",
+     "o": [
+      "doradcom",
+      "doradców",
+      "doradcami",
+      "doradcy",
+      "doradcach"
+     ],
+     "a": 0,
+     "e": "ufać 'güvenmek' fiili kişiyi celownik (datif) hâlinde ister: ufać przyjacielowi, ufać doradcom. Olumsuzluk burada hâli değiştirmez, çünkü genitif kuralı yalnızca olumluda biernik alan nesneler için geçerlidir. doradców dopełniacz/biernik, doradcami narzędnik, doradcy yalın, doradcach miejscownik çoğuldur. Datif isteyen fiiller: ufać, wierzyć, pomagać, przeszkadzać, sprzyjać.",
+     "l": 1
+    },
+    {
+     "q": "Od pięciu lat dr Anna Wiśniewska kieruje ---- badawczym w instytucie.",
+     "o": [
+      "zespół",
+      "zespołem",
+      "zespołu",
+      "zespołowi",
+      "zespole"
+     ],
+     "a": 1,
+     "e": "kierować 'yönetmek' fiili yönettiği şeyi narzędnik (instrumental) hâlinde ister: kierować zespołem, kierować firmą. Sıfat da aynı hâle uyar: zespołem badawczym. zespół yalın/biernik, zespołu dopełniacz, zespołowi celownik, zespole miejscownik biçimidir. Türkçedeki 'ekibi yönetmek' belirtme hâli bierniğe çeker; aynı tuzak zarządzać, rządzić ve dowodzić için de geçerlidir.",
+     "l": 1
+    },
+    {
+     "q": "Na konferencji przez dwa dni dyskutowano o ---- klimatu i ich skutkach.",
+     "o": [
+      "zmiany",
+      "zmianami",
+      "zmianom",
+      "zmianach",
+      "zmian"
+     ],
+     "a": 3,
+     "e": "Konu bildiren o edatı ('hakkında') miejscownik (lokatif) ister: dyskutować o zmianach, mówić o problemach. Cümledeki ich skutkach da aynı hâldedir ve ipucu verir. zmiany yalın/biernik, zmianami narzędnik, zmianom celownik, zmian dopełniacz çoğuldur. Dikkat: o + biernik ise 'için, uğruna' anlamındaki kalıplarda geçer (walczyć o wolność, prosić o pomoc).",
+     "l": 1
+    },
+    {
+     "q": "W tym semestrze mamy wyjątkowo dużo ---- i prawie nie mamy wolnego czasu.",
+     "o": [
+      "egzaminy",
+      "egzaminami",
+      "egzaminów",
+      "egzaminach",
+      "egzaminom"
+     ],
+     "a": 2,
+     "e": "Miktar bildiren dużo, wiele, mało, kilka, trochę gibi sözcüklerden sonra sayılabilir isim çoğul dopełniacz hâline girer: dużo egzaminów, mało ludzi, kilka książek. egzaminy yalın/biernik, egzaminami narzędnik, egzaminach miejscownik, egzaminom celownik biçimidir. Bu kural 5 ve üzeri sayılardan sonra gelen çoğul genitif kuralıyla aynı mantığa dayanır.",
+     "l": 1
+    },
+    {
+     "q": "Na zebranie przyszło tylko ---- nowych pracowników działu.",
+     "o": [
+      "dwa",
+      "dwie",
+      "dwoje",
+      "dwaj",
+      "dwóch"
+     ],
+     "a": 4,
+     "e": "Erkek-şahıs isimlerle iki biçim vardır: dwaj + yalın + çoğul yüklem (dwaj nowi pracownicy przyszli) ya da dwóch + dopełniacz + nötr tekil yüklem (dwóch nowych pracowników przyszło). Cümlede hem pracowników hem przyszło olduğu için dwóch gerekir. dwaj yalın ve çoğul yüklem ister; dwa eril-şeyler, dwie dişil isimler içindir; dwoje topluluk sayısıdır ve dzieci gibi isimlerle kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Państwo Nowakowie mają ---- dzieci: syna i córkę.",
+     "o": [
+      "dwa",
+      "dwie",
+      "dwóch",
+      "dwaj",
+      "dwoje"
+     ],
+     "a": 4,
+     "e": "dziecko (çoğulu dzieci), oczy, drzwi, nożyczki gibi isimler ve karışık cinsiyetli gruplar topluluk sayısı (liczebnik zbiorowy) ister: dwoje dzieci, troje studentów (kız ve erkek). Bir oğul ve bir kızdan söz edildiği için dwoje doğrudur. dwa ve dwie cinsiyete göre sıradan sayılardır; dwóch ve dwaj erkek-şahıs gruplar içindir. Topluluk sayıları C1 düzeyinde sık sınanan bir inceliktir.",
+     "l": 2
+    },
+    {
+     "q": "Jutro rano ---- raport i od razu wyślę go do szefa.",
+     "o": [
+      "piszę",
+      "pisałem",
+      "napiszę",
+      "będę pisał",
+      "napisałem"
+     ],
+     "a": 2,
+     "e": "Lehçede dokonany (tamamlanmış) görünüşlü fiilin şimdiki zaman çekimi gelecek anlamı verir: napiszę 'yazıp bitireceğim'. Raporun yazılıp hemen gönderileceği söylendiği için sonuç odaklı dokonany gelecek gerekir. będę pisał süreç bildirir ve bitişi vurgulamaz; piszę şimdiki, pisałem ve napisałem geçmiş zamandır ve jutro ile çelişir.",
+     "l": 1
+    },
+    {
+     "q": "Kiedy ---- obiad, nagle zadzwonił telefon.",
+     "o": [
+      "jadłem",
+      "zjadłem",
+      "zjem",
+      "jem",
+      "będę jadł"
+     ],
+     "a": 0,
+     "e": "Bir eylem sürerken başka bir eylemin araya girdiği anlatımlarda arka plandaki süreç niedokonany geçmişle (jadłem 'yiyordum'), araya giren tek seferlik olay dokonany geçmişle (zadzwonił) verilir. zjadłem 'yiyip bitirdim' anlamıyla telefonun yemekten sonra çaldığını söyler ve nagle ile uyuşmaz; zjem, jem ve będę jadł geçmiş anlatıma uymaz. Ölçülen beceri: anlatıda görünüş dağılımı.",
+     "l": 2
+    },
+    {
+     "q": "Gdy tylko ---- wyniki badań, natychmiast cię poinformuję.",
+     "o": [
+      "dostanę",
+      "dostaję",
+      "dostawałem",
+      "dostać",
+      "dostałbym"
+     ],
+     "a": 0,
+     "e": "Ana cümle gelecek zamandadır (poinformuję); gdy tylko, kiedy, jak tylko ile kurulan zaman yan cümlesi de Lehçede gelecek zamanda olur. Tek seferlik ve tamamlanacak bir eylem söz konusu olduğundan dokonany gelecek gerekir: dostanę. Türkçedeki 'alır almaz' şimdiki-geniş zamanı dostaję seçeneğine götürebilir; dostawałem geçmiş, dostać mastar, dostałbym koşul kipidir.",
+     "l": 3
+    },
+    {
+     "q": "Dyrektor przed chwilą ---- z gabinetu i nie wiadomo, kiedy wróci.",
+     "o": [
+      "wszedł",
+      "przeszedł",
+      "wyszedł",
+      "doszedł",
+      "zaszedł"
+     ],
+     "a": 2,
+     "e": "Hareket fiillerinde önek yönü belirler: wy- 'içeriden dışarı çıkmak' demektir ve z + dopełniacz ile kullanılır: wyjść z gabinetu. nie wiadomo, kiedy wróci 'ne zaman döneceği belli değil' de çıkışı doğrular. wszedł 'girdi' ve do ister; przeszedł 'geçti', doszedł 'ulaştı', zaszedł 'uğradı' anlamındadır ve z gabinetu ile mantıklı bir yön oluşturmaz.",
+     "l": 1
+    },
+    {
+     "q": "Wracając z pracy, ---- na chwilę do apteki po leki dla mamy.",
+     "o": [
+      "odszedłem",
+      "zaszedłem",
+      "wyszedłem",
+      "przeszedłem",
+      "zszedłem"
+     ],
+     "a": 1,
+     "e": "za- öneki hareket fiillerinde 'yol üstünde bir yere uğramak' anlamı verir: zajść do apteki, zajechać do znajomych. Cümledeki wracając z pracy 'işten dönerken' ve na chwilę 'kısa bir süreliğine' bu anlamı doğrular. odszedłem 'uzaklaştım', wyszedłem 'çıktım', przeszedłem 'geçtim', zszedłem 'indim' anlamındadır ve do apteki po leki ile mantıklı bir bütün kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "W zeszłe wakacje ---- samochodem przez całą Europę, od Lizbony aż do Tallina.",
+     "o": [
+      "przejechaliśmy",
+      "przeszliśmy",
+      "przylecieliśmy",
+      "wyjechaliśmy",
+      "odjechaliśmy"
+     ],
+     "a": 0,
+     "e": "prze- öneki 'bir yerin içinden boydan boya geçmek' anlamı verir ve przez ile kullanılır: przejechać przez Europę. samochodem taşıtla hareketi gösterdiği için jechać kökü gerekir. przeszliśmy yaya hareket bildirir ve samochodem ile çelişir; przylecieliśmy uçakla varmayı anlatır; wyjechaliśmy 'yola çıktık', odjechaliśmy 'uzaklaştık' anlamındadır ve od … aż do güzergâhını karşılamaz.",
+     "l": 2
+    },
+    {
+     "q": "Winda nie działała, więc kurier ---- ciężką paczkę na trzecie piętro.",
+     "o": [
+      "wniósł",
+      "wwiózł",
+      "wszedł",
+      "wyniósł",
+      "przywiózł"
+     ],
+     "a": 0,
+     "e": "nieść/nosić 'elde taşımak', wieźć/wozić 'taşıtla taşımak' demektir. Asansör çalışmadığı için paket merdivenden elde taşınmıştır; w- öneki 'içeri, yukarı sokmak' anlamı verir: wnieść na trzecie piętro. wwiózł taşıtla taşımayı anlatır; wszedł nesne almaz; wyniósł 'dışarı çıkardı' anlamıyla yönü tersine çevirir; przywiózł taşıtla getirmektir ve merdiven bağlamına uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Obecnie stary dworzec ---- i zostanie otwarty dopiero w przyszłym roku.",
+     "o": [
+      "został wyremontowany",
+      "remontował",
+      "wyremontowano",
+      "jest remontujący",
+      "jest remontowany"
+     ],
+     "a": 4,
+     "e": "Süren bir edilgen süreç być + niedokonany sıfat-fiil ile kurulur: dworzec jest remontowany 'tamir ediliyor'. obecnie 'şu anda' ve dopiero w przyszłym roku açılacağı bilgisi işin bitmediğini gösterir. został wyremontowany ve wyremontowano tamamlanmış eylem bildirir; remontował etken çatıdır ve garın kendisini tamir eden yapar; jest remontujący etken sıfat-fiille kurulmuş bozuk bir yapıdır.",
+     "l": 2
+    },
+    {
+     "q": "Nowa ustawa o szkolnictwie wyższym została wczoraj podpisana ---- prezydenta.",
+     "o": [
+      "od",
+      "z",
+      "dla",
+      "przez",
+      "za"
+     ],
+     "a": 3,
+     "e": "Edilgen cümlede eylemi yapan kişi przez + biernik ile verilir: podpisana przez prezydenta 'cumhurbaşkanı tarafından imzalandı'. Türkçedeki 'tarafından' ifadesi bazen od seçeneğine götürür, ama od kaynak ya da başlangıç bildirir. z 'ile, -den', dla 'için', za 'yerine, karşılığında' anlamındadır ve eyleyeni göstermez.",
+     "l": 1
+    },
+    {
+     "q": "W ubiegłym tygodniu ---- nowe zasady rekrutacji na studia.",
+     "o": [
+      "ogłoszony",
+      "ogłaszając",
+      "ogłosiło",
+      "ogłoszono",
+      "ogłoszone"
+     ],
+     "a": 3,
+     "e": "Eyleyeni belirtmeden geçmişteki bir eylemi bildirmek için -no/-to ekli kişisiz biçim kullanılır: ogłoszono nowe zasady 'yeni kurallar açıklandı'. Nesne biernikte kalır (nowe zasady). ogłoszony ve ogłoszone edilgen sıfat-fiildir ve yardımcı fiil olmadan yüklem olamaz; ogłaszając zarf-fiildir; ogłosiło nötr tekil bir özne ister, oysa cümlede böyle bir özne yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Studenci ---- w akademiku mogą bezpłatnie korzystać z siłowni.",
+     "o": [
+      "mieszkając",
+      "mieszkający",
+      "mieszkany",
+      "mieszkawszy",
+      "mieszkali"
+     ],
+     "a": 1,
+     "e": "Boşluktaki sözcük studenci ismini niteler ('yurtta kalan öğrenciler'); bu görev etken sıfat-fiile (imiesłów przymiotnikowy czynny, -ący) aittir ve isimle hâl, sayı, cinsiyet bakımından uyar: mieszkający. mieszkając zarf-fiildir ve ismi nitelemez; mieszkany edilgen anlam verir; mieszkawszy önceliği bildiren zarf-fiildir; mieszkali çekimli fiildir ve cümlede ikinci bir yüklem yaratır.",
+     "l": 2
+    },
+    {
+     "q": "Gdybyś wtedy mnie posłuchał, nie ---- teraz tylu problemów.",
+     "o": [
+      "miałeś",
+      "masz",
+      "będziesz miał",
+      "mieć",
+      "miałbyś"
+     ],
+     "a": 4,
+     "e": "Gerçekleşmemiş bir koşulun şimdiki sonucu tryb przypuszczający ile verilir: Gdybyś posłuchał, nie miałbyś problemów. Kişi eki (-ś) hem gdybyś'te hem miałbyś'te ikinci tekil şahsı gösterir. miałeś düz geçmiş, masz şimdiki, będziesz miał gelecek zamandır ve gerçek dışılık bildirmez; mieć mastardır. Olumsuzluk nedeniyle nesnenin genitifte olduğuna (problemów) da dikkat edin.",
+     "l": 2
+    },
+    {
+     "q": "Lekarz zalecił mi, ---- codziennie więcej spacerował.",
+     "o": [
+      "żebym",
+      "żeby",
+      "żebyś",
+      "żebyśmy",
+      "że"
+     ],
+     "a": 0,
+     "e": "Tavsiye, rica ve emir bildiren fiillerden sonra żeby/aby + geçmiş zaman biçimi gelir ve kişi eki bağlaca eklenir. Yürüyecek kişi mi ile gösterilen konuşandır (ja), yüklem de eril tekildir (spacerował): żebym spacerował. żeby kişi eki taşımaz ve üçüncü şahıs özne ister; żebyś ikinci tekil, żebyśmy birinci çoğul şahıstır; że bildirme bağlacıdır ve tavsiye fiilinden sonra kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Wstałem dziś wcześniej niż zwykle, ---- zdążyć na pierwszy pociąg.",
+     "o": [
+      "żebym",
+      "że",
+      "ponieważ",
+      "chociaż",
+      "żeby"
+     ],
+     "a": 4,
+     "e": "Amaç yan cümlesinin öznesi ana cümlenin öznesiyle aynıysa żeby/aby + mastar kullanılır: Wstałem, żeby zdążyć. żebym kişi eki taşır ve ardından geçmiş zaman biçimi ister (żebym zdążył); mastarla birleşemez. że bildirme, ponieważ sebep, chociaż karşıtlık bağlacıdır ve 'yetişmek için' amacını kuramaz. Bu ayrım çeviri sorularında da sık sınanır.",
+     "l": 3
+    },
+    {
+     "q": "Sukces całego projektu ---- przede wszystkim od zaangażowania zespołu.",
+     "o": [
+      "zależy",
+      "wynika",
+      "polega",
+      "wpływa",
+      "dotyczy"
+     ],
+     "a": 0,
+     "e": "Boşluktan sonra od + dopełniacz gelir; od ile kalıp oluşturan ve 'bağlı olmak' anlamı veren fiil zależeć'tir: zależeć od zaangażowania. wynikać z, polegać na, wpływać na ile kullanılır; dotyczyć ise edatsız dopełniacz ister. Edatlı fiil sorularında önce boşluktan sonraki edata bakmak seçenekleri saniyeler içinde eler.",
+     "l": 1
+    },
+    {
+     "q": "Całe badanie ---- na analizie danych z ostatnich dziesięciu lat.",
+     "o": [
+      "zależało",
+      "wynikało",
+      "opierało się",
+      "przyczyniło się",
+      "dotyczyło"
+     ],
+     "a": 2,
+     "e": "opierać się na + miejscownik 'dayanmak, temellenmek' akademik metinlerde yöntem anlatırken çok kullanılır: badanie opiera się na analizie danych. Boşluktan sonraki na + miejscownik yapısı bunu doğrular. zależeć od, wynikać z, przyczyniać się do ister; dotyczyć ise edatsız dopełniacz alır ve na analizie ile birleşmez. Ölçülen beceri: edatlı akademik fiiller.",
+     "l": 2
+    },
+    {
+     "q": "Nadmierne korzystanie ze smartfonów może ---- do poważnych problemów ze snem.",
+     "o": [
+      "wpływać",
+      "prowadzić",
+      "zależeć",
+      "polegać",
+      "dotyczyć"
+     ],
+     "a": 1,
+     "e": "prowadzić do + dopełniacz 'yol açmak, neden olmak' anlamındaki temel akademik kalıptır: prowadzić do problemów. Boşluktan sonraki do bunu belirler. wpływać na 'etkilemek', zależeć od 'bağlı olmak', polegać na '-den ibaret olmak' farklı edat ister; dotyczyć edatsız dopełniacz alır. Anlamca wpływać yakın görünse de do ile kullanılamaz.",
+     "l": 1
+    },
+    {
+     "q": "Według policji główną ---- wypadku była nadmierna prędkość.",
+     "o": [
+      "skutkiem",
+      "wnioskiem",
+      "założeniem",
+      "przyczyną",
+      "zjawiskiem"
+     ],
+     "a": 3,
+     "e": "przyczyna 'neden', skutek 'sonuç, etki' demektir. Aşırı hız kazanın sonucu değil nedenidir: przyczyną wypadku była prędkość. Tüm seçenekler być'ten sonra gereken narzędnik hâlindedir, yani soru yalnızca anlamı sınar. skutek neden-sonuç yönünü tersine çevirir; wniosek 'yargı', założenie 'varsayım', zjawisko 'olgu' anlamındadır ve kazanın gerekçesini anlatmaz.",
+     "l": 1
+    },
+    {
+     "q": "Wyniki eksperymentu w pełni ---- hipotezę postawioną przez autorów, co bardzo ich ucieszyło.",
+     "o": [
+      "zaprzeczyły",
+      "przyczyniły",
+      "zależały",
+      "polegały",
+      "potwierdziły"
+     ],
+     "a": 4,
+     "e": "Yazarların sevinmesi sonuçların hipotezi doğruladığını gösterir: potwierdzić hipotezę 'hipotezi doğrulamak' (biernik). zaprzeczyć 'yalanlamak' hem anlamca bağlama ters düşer hem de celownik ister (zaprzeczyć hipotezie). przyczynić się, zależeć ve polegać edatlı fiillerdir ve doğrudan biernik nesne alamaz. Bağlamdaki duygu ifadesi (ucieszyło) yön sözcüğünü seçmede ipucudur.",
+     "l": 2
+    },
+    {
+     "q": "Możemy spotkać się w poniedziałek, ---- we wtorek, jeśli poniedziałek ci nie pasuje.",
+     "o": [
+      "ostatecznie",
+      "ewentualnie",
+      "aktualnie",
+      "dokładnie",
+      "wreszcie"
+     ],
+     "a": 1,
+     "e": "ewentualnie Lehçede 'gerekirse, olmazsa, alternatif olarak' demektir; İngilizcedeki eventually 'sonunda' ile karıştırılmamalıdır. Cümlede pazartesi uymazsa salı seçeneği sunulduğu için ewentualnie doğrudur. ostatecznie ve wreszcie 'sonunda', aktualnie 'şu anda', dokładnie 'tam olarak' anlamındadır. Bu sözcük, aldatıcı benzerler listesinin en sık sınanan üyesidir.",
+     "l": 2
+    },
+    {
+     "q": "'Aktualnie pracuję nad rozprawą doktorską.' cümlesindeki 'aktualnie' sözcüğüne anlamca en yakın sözcük hangisidir?",
+     "o": [
+      "faktycznie",
+      "obecnie",
+      "rzeczywiście",
+      "ostatecznie",
+      "właściwie"
+     ],
+     "a": 1,
+     "e": "aktualnie Lehçede 'şu anda, günümüzde' demektir; eş anlamlısı obecnie'dir. İngilizcedeki actually 'aslında' ile karıştırılarak faktycznie, rzeczywiście ya da właściwie seçilir; bunlar 'gerçekten, aslında' anlamındadır. ostatecznie 'nihayetinde' demektir. Aldatıcı benzerlerde Türk öğrenciler hem Türkçe hem İngilizce sezgiyle yanılabilir.",
+     "l": 2
+    },
+    {
+     "q": "Jego miesięczna ---- nie wystarcza na wynajęcie mieszkania w stolicy.",
+     "o": [
+      "pensjonat",
+      "posada",
+      "pensja",
+      "waluta",
+      "oszczędność"
+     ],
+     "a": 2,
+     "e": "pensja Lehçede 'aylık maaş' demektir; Türkçedeki 'pansiyon' ile karıştırılmamalıdır, pansiyon Lehçede pensjonat'tır. miesięczna 'aylık' ve kira ödemeye yetmeme bilgisi maaşı gösterir. posada 'görev, makam', waluta 'döviz', oszczędność 'tasarruf' anlamındadır; bunlar ay ay yetmeyen bir gelir anlamı vermez. Aldatıcı benzerler YDS kelime sorularında tipik çeldiricidir.",
+     "l": 1
+    },
+    {
+     "q": "Media społecznościowe ---- coraz większą rolę w kampaniach wyborczych.",
+     "o": [
+      "robią",
+      "biorą",
+      "mają",
+      "prowadzą",
+      "odgrywają"
+     ],
+     "a": 4,
+     "e": "'Rol oynamak' resmî Lehçede odgrywać rolę kalıbıyla söylenir: odgrywać ważną rolę. Akademik ve gazete dilinde bu fiil–isim birlikteliği sabittir. robić, brać, mieć ve prowadzić rola ile kalıp oluşturmaz; Türkçedeki 'rol almak' ifadesi brać seçeneğine çekebilir, ama brać udział 'katılmak' kalıbında kullanılır. Kalıp birliktelikleri (kolokacje) sözlükte birlikte öğrenilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Z powodu awarii systemu firma ---- ogromne straty finansowe.",
+     "o": [
+      "wzięła",
+      "zrobiła",
+      "dostała",
+      "odniosła",
+      "poniosła"
+     ],
+     "a": 4,
+     "e": "'Zarara uğramak' Lehçede ponieść straty kalıbıyla söylenir; aynı fiil ponieść konsekwencje 'sonuçlarına katlanmak', ponieść koszty 'masrafları üstlenmek' kalıplarında da geçer. odnieść ise odnieść sukces 'başarı kazanmak', odnieść obrażenia 'yaralanmak' kalıplarında kullanılır ve straty ile birleşmez. wziąć, zrobić, dostać bu isimle kalıp oluşturmaz.",
+     "l": 3
+    },
+    {
+     "q": "Rząd zamierza od przyszłego roku ---- nowy podatek od transakcji cyfrowych.",
+     "o": [
+      "przeprowadzić",
+      "doprowadzić",
+      "odprowadzić",
+      "wprowadzić",
+      "wyprowadzić"
+     ],
+     "a": 3,
+     "e": "wprowadzić 'yürürlüğe koymak, getirmek' anlamıyla podatek, przepisy, zmiany gibi isimlerle kullanılır. Aynı kökün önekli biçimleri farklı anlamlar taşır: przeprowadzić badanie/reformę 'yürütmek, gerçekleştirmek', doprowadzić do 'yol açmak', odprowadzić podatek 'vergiyi ödemek/aktarmak' (yeni vergi koymak değil), wyprowadzić 'dışarı çıkarmak'. Önek anlamı akademik kelime sorularında çeldiricinin kaynağıdır.",
+     "l": 3
+    },
+    {
+     "q": "Planowana fuzja obu firm ostatecznie nie doszła do ----, ponieważ zabrakło finansowania.",
+     "o": [
+      "wniosku",
+      "celu",
+      "porozumienia",
+      "skutku",
+      "siebie"
+     ],
+     "a": 3,
+     "e": "dojść do skutku kalıbı 'gerçekleşmek, hayata geçmek' anlamındadır ve finansman eksikliği nedeniyle birleşmenin gerçekleşmediğini anlatır. dojść do wniosku 'sonuca/kanıya varmak' bir kişinin düşünsel yargısıdır; dojść do porozumienia 'anlaşmaya varmak' taraflar için kullanılır, fuzja için değil; dojść do siebie 'kendine gelmek', dojść do celu 'hedefe ulaşmak' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "To jest profesor, ---- wszyscy studenci bardzo szanują.",
+     "o": [
+      "który",
+      "któremu",
+      "którym",
+      "którego",
+      "której"
+     ],
+     "a": 3,
+     "e": "İlgi zamiri który, hâlini yan cümledeki görevinden alır. szanować biernik ister ve profesor erkek-şahıs bir isimdir; erkek-canlıda biernik dopełniaczla aynıdır: którego. który yalın hâldir ve yan cümlenin öznesi olurdu, oysa özne studenci'dir. któremu celownik, którym narzędnik/miejscownik, której dişil biçimdir. Ölçülen beceri: ilgi zamirinin hâli.",
+     "l": 2
+    },
+    {
+     "q": "Koleżanka, ---- pożyczyłem słownik, wyjechała na stypendium do Wiednia.",
+     "o": [
+      "którą",
+      "której",
+      "która",
+      "którym",
+      "którego"
+     ],
+     "a": 1,
+     "e": "pożyczyć komu? co? 'birine bir şey ödünç vermek' kişiyi celownik ister. Ön ad koleżanka dişil tekil olduğundan celownik biçimi której'dir. którą biernik, która yalın hâldir; którym ve którego eril/nötr biçimlerdir ve dişil isimle uyuşmaz. Türkçedeki 'sözlüğü ödünç verdiğim arkadaş' yapısında hâl gizlidir, Lehçede ise zamire açıkça yansır.",
+     "l": 3
+    },
+    {
+     "q": "Miasto, w ---- się urodziłem, leży nad samym morzem.",
+     "o": [
+      "które",
+      "którego",
+      "któremu",
+      "którym",
+      "której"
+     ],
+     "a": 3,
+     "e": "w edatı yer bildirirken miejscownik ister; miasto nötr tekil olduğundan ilgi zamiri w którym biçimini alır: miasto, w którym się urodziłem. które yalın/biernik, którego dopełniacz, któremu celownik biçimidir; której dişil isimler içindir. Edatlı ilgi yan cümlelerinde hâli edat, cinsiyet ve sayıyı ise önceki isim belirler.",
+     "l": 1
+    },
+    {
+     "q": "Ten problem okazał się znacznie ----, niż początkowo sądzono.",
+     "o": [
+      "poważniejszy",
+      "poważny",
+      "najpoważniejszy",
+      "poważniej",
+      "bardziej poważniejszy"
+     ],
+     "a": 0,
+     "e": "niż 'den daha' karşılaştırma bildirir ve sıfatın üstünlük (stopień wyższy) biçimini ister: poważniejszy. znacznie 'çok daha' da karşılaştırmayı güçlendirir. poważny yalın biçimdir; najpoważniejszy en üstünlük derecesidir; poważniej zarftır ve okazać się'den sonra sıfat gerekir; bardziej poważniejszy çifte karşılaştırmadır ve yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "Kraków jest jednym ---- najczęściej odwiedzanych miast w Polsce.",
+     "o": [
+      "od",
+      "niż",
+      "przez",
+      "z",
+      "dla"
+     ],
+     "a": 3,
+     "e": "'… -den biri' anlamındaki yapı jeden z + dopełniacz çoğul ile kurulur: jednym z miast 'şehirlerden biri'. Türkçedeki ayrılma hâli od seçeneğine çekebilir, ama od karşılaştırmada ya da kaynakta kullanılır. niż karşılaştırma bağlacıdır; przez 'tarafından, boyunca', dla 'için' anlamındadır. jednym sözcüğünün narzędnik olması być yükleminden kaynaklanır.",
+     "l": 1
+    },
+    {
+     "q": "Mój brat jest starszy ---- mnie o trzy lata.",
+     "o": [
+      "od",
+      "niż",
+      "z",
+      "dla",
+      "ode"
+     ],
+     "a": 4,
+     "e": "Üstünlük derecesinden sonra iki yapı vardır: niż + yalın (starszy niż ja) ya da od + dopełniacz (starszy ode mnie). mnie dopełniacz olduğu için od gerekir; od, mnie zamirinden önce ses uyumu gereği ode biçimini alır. niż mnie yanlıştır, çünkü niż'den sonra yalın ja gelir; od mnie standart dilde kabul görmez; z ve dla karşılaştırma bildirmez.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde fiilin yönettiği hâl YANLIŞ kullanılmıştır?",
+     "o": [
+      "Dziękuję ci za pomoc.",
+      "Słucham uważnie wykładu.",
+      "Pomagam mamę w kuchni.",
+      "Uczę się języka polskiego.",
+      "Zależy mi na tej pracy."
+     ],
+     "a": 2,
+     "e": "pomagać celownik ister: pomagam mamie. Biernik mamę kullanmak Türkçedeki 'annemi …' yapısının aktarımıdır ve hatalıdır. Diğer cümleler doğrudur: dziękować + celownik (ci) ve za + biernik; słuchać + dopełniacz (wykładu); uczyć się + dopełniacz (języka); zależeć komuś na czymś 'birisi için önemli olmak' kalıbı (mi, na pracy). Ölçülen beceri: fiillerin hâl yönetimi.",
+     "l": 2
+    },
+    {
+     "q": "Olumsuz cümlelerden hangisinde nesnenin hâli doğru kullanılmıştır?",
+     "o": [
+      "Nie widziałem tego filmu.",
+      "Nie lubię kawę.",
+      "Nie mam brat.",
+      "Nie znam ta pani.",
+      "Nie czytałem tę książkę."
+     ],
+     "a": 0,
+     "e": "Olumsuz fiilden sonra, olumlu cümlede biernik alan nesne dopełniacz hâline girer: widziałem ten film → nie widziałem tego filmu. Diğer cümlelerde bu kural ihlal edilmiştir; doğruları: nie lubię kawy, nie mam brata, nie znam tej pani, nie czytałem tej książki. Ayrıca 'Nie znam ta pani' yalın hâl kullanır, oysa nesne en azından biernik olmalıydı.",
+     "l": 1
+    },
+    {
+     "q": "'Hava kötü olmasına rağmen maç yapıldı.' cümlesinin Lehçedeki en doğru karşılığı hangisidir?",
+     "o": [
+      "Z powodu złej pogody mecz się nie odbył.",
+      "Mimo że pogoda była dobra, mecz odwołano.",
+      "Mecz się odbył, bo pogoda była zła.",
+      "Gdyby pogoda była zła, mecz by się nie odbył.",
+      "Mimo złej pogody mecz się odbył."
+     ],
+     "a": 4,
+     "e": "'-e rağmen' karşıtlığı mimo + dopełniacz ile verilir: mimo złej pogody; 'maç yapıldı' mecz się odbył'dır. Z powodu 'nedeniyle' karşıtlığı sebebe çevirir ve olumsuzluk ekler; 'pogoda była dobra … odwołano' anlamı tamamen tersine çevirir; bo 'çünkü' kötü havayı maçın nedeni yapar; gdyby gerçek dışı koşul kurar. Çeviride önce bağlacın mantığını kontrol edin.",
+     "l": 2
+    },
+    {
+     "q": "'Nie sposób przecenić znaczenia tego odkrycia dla współczesnej medycyny.' cümlesinin Türkçedeki en doğru karşılığı hangisidir?",
+     "o": [
+      "Bu keşfin modern tıp için önemi abartılmaktadır.",
+      "Modern tıp bu keşfin önemini henüz değerlendirememiştir.",
+      "Bu keşfin modern tıp açısından önemi ne kadar vurgulansa azdır.",
+      "Bu keşif modern tıbbın önemini azaltmıştır.",
+      "Bu keşfin modern tıbba katkısını ölçmenin bir yolu yoktur."
+     ],
+     "a": 2,
+     "e": "nie sposób + mastar 'imkânsızdır, … -mek mümkün değil', przecenić 'abartmak, olduğundan fazla değerlendirmek' demektir; 'önemini abartmak imkânsız' Türkçede 'ne kadar vurgulansa azdır' ile karşılanır. 'abartılmaktadır' olumsuzluğu atar ve anlamı tersine çevirir; 'ölçmenin bir yolu yoktur' nie sposób'u alır ama przecenić'i yanlış çevirir; diğer ikisi özneyi ve yönü değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "'Toplantı başlamadan önce tüm belgeleri okumuş olmalıyız.' cümlesinin Lehçedeki en doğru karşılığı hangisidir?",
+     "o": [
+      "Dopóki trwa zebranie, powinniśmy czytać wszystkie dokumenty.",
+      "Zanim zacznie się zebranie, powinniśmy przeczytać wszystkie dokumenty.",
+      "Po rozpoczęciu zebrania przeczytamy wszystkie dokumenty.",
+      "Zebranie zaczęło się, zanim przeczytaliśmy wszystkie dokumenty.",
+      "Nie musimy czytać dokumentów przed zebraniem."
+     ],
+     "a": 1,
+     "e": "'-meden önce' zanim ile, 'olmalıyız' zorunluluk bildiren powinniśmy ile, 'okumuş olmak' sonucu vurgulayan dokonany przeczytać ile karşılanır. dopóki trwa 'sürdüğü müddetçe' zamanı değiştirir; po rozpoczęciu 'başladıktan sonra' sırayı tersine çevirir; 'Zebranie zaczęło się, zanim…' geçmişte yaşanmış bir olayı anlatır; nie musimy zorunluluğu kaldırır.",
+     "l": 3
+    },
+    {
+     "q": "'Z powodu braku funduszy projekt został wstrzymany.' cümlesindeki 'wstrzymany' sözcüğüne anlamca en yakın sözcük hangisidir?",
+     "o": [
+      "przyspieszony",
+      "przerwany",
+      "zatwierdzony",
+      "rozszerzony",
+      "sfinansowany"
+     ],
+     "a": 1,
+     "e": "wstrzymać 'durdurmak, askıya almak' demektir; para eksikliği nedeniyle projenin durdurulduğu anlatılır. En yakın karşılık przerwany 'kesintiye uğratılmış'tır. przyspieszony 'hızlandırılmış' ve rozszerzony 'genişletilmiş' zıt yönde; zatwierdzony 'onaylanmış' ve sfinansowany 'finanse edilmiş' ise fon eksikliğiyle çelişir. Eş anlam sorularında bağlamdaki neden (brak funduszy) yönü belirler.",
+     "l": 2
+    },
+    {
+     "q": "Moja siostra studiuje biologię ---- Uniwersytecie Warszawskim.",
+     "o": [
+      "w",
+      "na",
+      "do",
+      "przy",
+      "po"
+     ],
+     "a": 1,
+     "e": "Lehçede yükseköğretim kurumları ve fakülteler için yer bildirirken na + miejscownik kullanılır: studiować na uniwersytecie, na politechnice, na wydziale. w + miejscownik okul ve kurumlar için geçer (w szkole, w liceum), ama uniwersytet ile alışılmış değildir. do yönelme bildirir ve dopełniacz ister; przy 'yanında', po 'sonra, üzerinde' anlamındadır. Türkçedeki '-de' ekinin w'ye çekmesi tipik hatadır.",
+     "l": 1
+    },
+    {
+     "q": "W sobotę idziemy ---- koncert do filharmonii.",
+     "o": [
+      "na",
+      "do",
+      "w",
+      "przy",
+      "ku"
+     ],
+     "a": 0,
+     "e": "Etkinliğe gitmek Lehçede na + biernik ile, binaya ya da kuruma gitmek do + dopełniacz ile anlatılır: iść na koncert, do filharmonii. Cümlede yer zaten do filharmonii ile verildiği için etkinlik için na gerekir. do koncertu yanlış eşleşmedir; w + biernik zaman ya da şekil bildirir; przy 'yanında', ku 'doğru' anlamındadır. na/do ayrımı (na mecz, na wykład; do kina, do szkoły) sık sınanır.",
+     "l": 1
+    },
+    {
+     "q": "Ten długi artykuł ---- w dwie godziny i od razu oddałem go redaktorowi.",
+     "o": [
+      "tłumaczyłem",
+      "przetłumaczyłem",
+      "tłumaczę",
+      "przetłumaczę",
+      "tłumaczyłbym"
+     ],
+     "a": 1,
+     "e": "w + süre ('… sürede') eylemin belirli bir zamanda tamamlandığını bildirir ve dokonany görünüş ister: przetłumaczyłem w dwie godziny. przez + süre ise süreci vurgular ve niedokonany ister (tłumaczyłem przez dwie godziny). tłumaczyłem bitişi vurgulamaz ve w dwie godziny ile çelişir; tłumaczę şimdiki, przetłumaczę gelecek zamandır; tłumaczyłbym koşul kipidir ve oddałem ile uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "Kiedy byłem dzieckiem, często ---- na wakacje do babci na wieś.",
+     "o": [
+      "jeździłem",
+      "pojechałem",
+      "jechałem",
+      "jeżdżę",
+      "przyjadę"
+     ],
+     "a": 0,
+     "e": "często 'sık sık' geçmişte tekrarlanan bir alışkanlık bildirir; bu, çok yönlü taşıt fiili jeździć'in niedokonany geçmiş zamanını gerektirir: jeździłem. pojechałem tek seferlik ve tamamlanmış bir gidişi anlatır; jechałem tek yönlü ve belirli bir anda süren hareket bildirir; jeżdżę şimdiki, przyjadę gelecek zamandır ve kiedy byłem dzieckiem ile çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Gdybym ---- o tym wcześniej, na pewno przyszedłbym ci pomóc.",
+     "o": [
+      "wiem",
+      "będę wiedział",
+      "wiedział",
+      "wiedzieć",
+      "wiedząc"
+     ],
+     "a": 2,
+     "e": "Gerçek dışı koşulda gdyby + kişi eki + geçmiş zaman (-ł biçimi) kullanılır: gdybym wiedział 'bilseydim'. Ana cümledeki przyszedłbym da koşul kipindedir. wiem şimdiki, będę wiedział gelecek zamandır; gdyby'den sonra bu biçimler gelemez. wiedzieć mastar, wiedząc zarf-fiildir ve kişi eki taşıyan gdybym ile birleşmez. Ölçülen beceri: koşul kipinin kuruluşu.",
+     "l": 1
+    },
+    {
+     "q": "Zarf-fiil (imiesłów przysłówkowy) içeren cümlelerden hangisi Lehçe normuna göre YANLIŞTIR?",
+     "o": [
+      "Wracając z pracy, spotkałem starego kolegę.",
+      "Jadąc autobusem, rozbolała mnie głowa.",
+      "Czytając artykuł, robiłam notatki.",
+      "Skończywszy raport, dyrektor wyszedł z biura.",
+      "Słuchając muzyki, łatwiej się uczę."
+     ],
+     "a": 1,
+     "e": "Zarf-fiilin (imiesłów przysłówkowy) öznesi ana cümlenin öznesiyle aynı olmalıdır. 'Jadąc autobusem, rozbolała mnie głowa' cümlesinde otobüste giden kişi konuşandır, ama ana cümlenin öznesi głowa'dır; bu, Lehçe normunun ihlalidir. Doğrusu: Kiedy jechałem autobusem, rozbolała mnie głowa. Diğer cümlelerde zarf-fiilin ve yüklemin öznesi aynıdır (ja, ja, dyrektor, ja).",
+     "l": 3
+    },
+    {
+     "q": "Masowe szczepienia skutecznie zapobiegają ---- chorób zakaźnych.",
+     "o": [
+      "rozprzestrzenianie się",
+      "rozprzestrzeniania się",
+      "rozprzestrzenianiu się",
+      "rozprzestrzenianiem się",
+      "o rozprzestrzenianiu się"
+     ],
+     "a": 2,
+     "e": "zapobiegać 'önlemek' fiili celownik ister: zapobiegać chorobom, zapobiegać rozprzestrzenianiu się. Türkçedeki 'yayılmayı önlemek' belirtme hâli bierniğe, 'yayılmasının önüne geçmek' ise dopełniacza çekebilir; ikisi de yanlıştır. rozprzestrzenianiem narzędnik biçimidir; o + miejscownik konu bildirir ve bu fiille kullanılmaz. Fiilden türeyen isimler (-anie, -enie) de hâl ekini düzenli alır.",
+     "l": 3
+    },
+    {
+     "q": "Mimo licznych apeli w szpitalach powiatowych wciąż brakuje ----.",
+     "o": [
+      "lekarzy",
+      "lekarze",
+      "lekarzom",
+      "lekarzami",
+      "lekarzach"
+     ],
+     "a": 0,
+     "e": "brakować 'eksik olmak, yetmemek' kişisiz kullanılır ve eksik olan şeyi dopełniacz hâlinde ister: brakuje lekarzy, brakuje czasu. Türkçedeki 'doktorlar eksik' yapısında doktorlar öznedir, bu da yalın lekarze seçeneğine çeker. lekarzom celownik, lekarzami narzędnik, lekarzach miejscownik biçimidir. Aynı mantık zabraknąć ve wystarczyć fiillerinde de geçerlidir.",
+     "l": 2
+    },
+    {
+     "q": "Życzę ---- powodzenia na jutrzejszym egzaminie!",
+     "o": [
+      "cię",
+      "ciebie",
+      "ci",
+      "tobą",
+      "ty"
+     ],
+     "a": 2,
+     "e": "życzyć fiili iki tümleç alır: kişiye celownik, dileğe dopełniacz: życzyć komu? czego? → życzę ci powodzenia. ci ikinci tekil şahıs zamirinin vurgusuz celownik biçimidir. cię ve ciebie dopełniacz/biernik, tobą narzędnik, ty yalın biçimdir. Cümledeki powodzenia da dopełniacz hâlindedir ve ikinci tümlecin hâlini gösterir.",
+     "l": 1
+    },
+    {
+     "q": "W tegorocznym konkursie wzięło udział ---- drużyn z całego kraju.",
+     "o": [
+      "dwie",
+      "trzy",
+      "cztery",
+      "dwanaście",
+      "dwa"
+     ],
+     "a": 3,
+     "e": "Yüklem nötr tekil (wzięło), isim çoğul dopełniacz (drużyn) hâlindedir; bu dizilim yalnızca 5 ve üzeri sayılarla oluşur: dwanaście drużyn wzięło udział. 2–4 sayıları çoğul yalın ve çoğul yüklem ister: dwie drużyny wzięły udział. dwa ise eril ve nötr isimler içindir; drużyna dişil olduğundan zaten dwie olmalıdır. Sayı sorularında yüklemin biçimi en güvenilir ipucudur.",
+     "l": 3
+    },
+    {
+     "q": "Wczoraj wieczorem spotkałem się z ---- kolegami ze studiów.",
+     "o": [
+      "trzy",
+      "trzech",
+      "trzema",
+      "trzej",
+      "troje"
+     ],
+     "a": 2,
+     "e": "z 'ile' edatı narzędnik ister ve sayı da isimle birlikte bu hâle girer: z trzema kolegami. trzy yalın/biernik, trzech dopełniacz/miejscownik ya da erkek-şahıs biernik, trzej erkek-şahıs yalın biçimidir; troje topluluk sayısıdır ve karışık gruplar ya da dzieci gibi isimlerle kullanılır. Sayıların hâl çekimi yazılı YDS'de C1 düzeyinde sınanır.",
+     "l": 3
+    },
+    {
+     "q": "Urodziłem się ---- maja 1995 roku w Poznaniu.",
+     "o": [
+      "piąty",
+      "piątym",
+      "pięć",
+      "piątego",
+      "piątej"
+     ],
+     "a": 3,
+     "e": "Lehçede bir olayın tarihi sıra sayısının dopełniacz biçimiyle verilir: urodziłem się piątego maja, roku 1995 de dopełniaczdır. piąty yalın biçimdir ve 'Dziś jest piąty maja' gibi tarih bildirme cümlelerinde kullanılır; piątym narzędnik/miejscownik, piątej dişil biçimdir; pięć asıl sayıdır ve tarihlerde kullanılmaz. Türkçedeki '5 Mayıs'ta' yapısı Lehçede edatsız genitifle karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "Wszystkie dokumenty ---- już podpisane i wysłane do ministerstwa.",
+     "o": [
+      "zostali",
+      "został",
+      "zostały",
+      "zostanie",
+      "zostało"
+     ],
+     "a": 2,
+     "e": "Edilgen yardımcı fiil zostać özneyle uyar. dokumenty erkek-şahıs olmayan çoğul bir isim olduğu için geçmiş zamanda -ły eki gerekir: zostały podpisane. zostali yalnızca erkek-şahıs çoğulu içindir (studenci zostali przyjęci); został eril tekil, zostało nötr tekil biçimdir; zostanie gelecek zamandır ve już ile uyuşmaz. Sıfat-fiil de aynı biçimde uyar: podpisane, wysłane.",
+     "l": 2
+    },
+    {
+     "q": "Wczoraj nasi sąsiedzi ---- na wakacje do Grecji.",
+     "o": [
+      "wyjechały",
+      "wyjechał",
+      "wyjechało",
+      "wyjechali",
+      "wyjechała"
+     ],
+     "a": 3,
+     "e": "Lehçe geçmiş zamanda çoğulda iki biçim ayırır: erkek-şahıs özneler -li (sąsiedzi wyjechali), diğer bütün çoğullar -ły (sąsiadki wyjechały) alır. sąsiedzi erkek-şahıs çoğuldur. wyjechały kadın ya da nesne grupları içindir; wyjechał eril tekil, wyjechało nötr tekil, wyjechała dişil tekildir. Karışık gruplarda bir erkek bile varsa -li kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "W naszym domku letniskowym nie ma ani telewizora, ---- radia.",
+     "o": [
+      "albo",
+      "i",
+      "czy",
+      "ani",
+      "lub"
+     ],
+     "a": 3,
+     "e": "Olumsuz cümlede 'ne … ne …' anlamı ani … ani çift bağlacıyla verilir: nie ma ani telewizora, ani radia. Lehçede çifte olumsuzluk zorunludur, bu yüzden nie ile ani birlikte kullanılır. albo ve lub 'veya', czy 'mı, yoksa' anlamındadır; i 've' olumlu birleştirme yapar. Olumsuzluk nedeniyle her iki ismin de dopełniacz hâlinde olduğuna dikkat edin.",
+     "l": 1
+    },
+    {
+     "q": "Na spotkanie z autorem nie przyszedł niestety ----.",
+     "o": [
+      "ktoś",
+      "każdy",
+      "wszyscy",
+      "ktokolwiek",
+      "nikt"
+     ],
+     "a": 4,
+     "e": "Lehçede çifte olumsuzluk kuraldır: olumsuz fiille birlikte nikt, nic, nigdy, nigdzie gibi olumsuz zamirler kullanılır: nikt nie przyszedł 'kimse gelmedi'. ktoś 'biri' ve ktokolwiek 'herhangi biri' olumsuz fiille bu anlamı vermez; każdy ve wszyscy 'herkes' anlamındadır ve wszyscy ayrıca çoğul yüklem ister. Türkçedeki 'kimse gelmedi' yapısı bu kuralla örtüşür.",
+     "l": 1
+    },
+    {
+     "q": "Z ---- na brak czasu omówimy dziś tylko najważniejsze kwestie.",
+     "o": [
+      "powodu",
+      "przyczyny",
+      "uwagi",
+      "skutku",
+      "celu"
+     ],
+     "a": 2,
+     "e": "z uwagi na + biernik 'göz önünde bulundurarak, … nedeniyle' resmî bir kalıptır ve ze względu na ile eş anlamlıdır. Boşluktan sonra na brak (biernik) geldiği için yalnızca uwagi uyar. z powodu ve z przyczyny edatsız dopełniacz ister (z powodu braku czasu); z celu bir kalıp değildir (doğrusu w celu); skutku ile de böyle bir yapı yoktur. Edat sorularında boşluğun sağındaki yapı karar verir.",
+     "l": 3
+    },
+    {
+     "q": "---- projektu badawczego na uczelni powstało pięć nowych laboratoriów.",
+     "o": [
+      "W celu",
+      "Na rzecz",
+      "Pod warunkiem",
+      "W przeciwieństwie do",
+      "W ramach"
+     ],
+     "a": 4,
+     "e": "w ramach + dopełniacz '… çerçevesinde, kapsamında' demektir: w ramach projektu powstały laboratoria. w celu 'amacıyla' bir eylem ismi ister (w celu zbadania); na rzecz 'yararına, lehine' anlamındadır; pod warunkiem 'şartıyla' że'li bir yan cümle bekler; w przeciwieństwie do 'aksine' karşılaştırma kurar ve laboratuvarların projeden doğduğu anlamıyla çelişir.",
+     "l": 2
+    },
+    {
+     "q": "'Coraz więcej młodych ludzi decyduje się na pracę zdalną, choć nie wszyscy pracodawcy są do tego przekonani.' cümlesinin Türkçedeki en doğru karşılığı hangisidir?",
+     "o": [
+      "İşverenlerin tamamı uzaktan çalışmayı desteklediği için gençler bu yolu seçiyor.",
+      "Her ne kadar tüm işverenler buna ikna olmasa da giderek daha fazla genç uzaktan çalışmayı seçiyor.",
+      "Gençlerin çoğu, işverenleri ikna edemediği için uzaktan çalışmaktan vazgeçiyor.",
+      "Giderek daha az genç uzaktan çalışmayı tercih ediyor, çünkü işverenler buna karşı.",
+      "Uzaktan çalışmaya karar veren gençlerin sayısı işverenleri ikna etmiştir."
+     ],
+     "a": 1,
+     "e": "coraz więcej 'giderek daha fazla', decydować się na 'karar vermek, seçmek', choć 'her ne kadar … -se de', nie wszyscy 'hepsi değil' demektir. 'tamamı desteklediği için' olumsuzluğu atar ve karşıtlığı sebebe çevirir; 'vazgeçiyor' ve 'giderek daha az' eylemin yönünü tersine çevirir; 'sayısı işverenleri ikna etmiştir' ifadesi ilişkiyi tamamen değiştirir. Çeviride nie wszyscy gibi kısmi olumsuzlukları kaçırmamak gerekir.",
+     "l": 3
+    },
+    {
+     "q": "'Bu sorunu çözmek için hükümet uzmanlardan oluşan bir komisyon kurdu.' cümlesinin Lehçedeki en doğru karşılığı hangisidir?",
+     "o": [
+      "Aby rozwiązać ten problem, rząd powołał komisję złożoną z ekspertów.",
+      "Rząd rozwiązał problem, ponieważ eksperci powołali komisję.",
+      "Komisja ekspertów powołała rząd, żeby rozwiązać ten problem.",
+      "Aby powołać komisję, rząd musiał najpierw rozwiązać ten problem.",
+      "Eksperci z komisji rządowej nie potrafili rozwiązać tego problemu."
+     ],
+     "a": 0,
+     "e": "'-mek için' aby/żeby + mastar, 'kurmak' resmî dilde powołać (komisję), 'uzmanlardan oluşan' złożona z ekspertów ile verilir. Özne rząd, nesne komisję'dir. 'Komisja ekspertów powołała rząd' özne ve nesneyi karıştırır; 'eksperci powołali komisję' eylemi yapanı değiştirir; 'Aby powołać komisję' amaç ve araç ilişkisini tersine çevirir; sonuncusu başarısızlık anlatır.",
+     "l": 3
+    },
+    {
+     "q": "'W ostatnich latach liczba turystów gwałtownie wzrosła.' cümlesindeki 'gwałtownie' sözcüğüne anlamca en yakın sözcük hangisidir?",
+     "o": [
+      "stopniowo",
+      "nieznacznie",
+      "przewidywalnie",
+      "powoli",
+      "raptownie"
+     ],
+     "a": 4,
+     "e": "gwałtownie 'birden, sert biçimde, hızla' demektir ve ani, büyük bir artışı anlatır; en yakın karşılığı raptownie'dir. stopniowo 'aşamalı olarak' ve powoli 'yavaşça' zıt hızı, nieznacznie 'az miktarda' zıt büyüklüğü bildirir; przewidywalnie 'öngörülebilir biçimde' ani olma anlamıyla çelişir. Grafik ve eğilim anlatan cümlelerde bu zarflar okuma parçalarında da sık geçer.",
+     "l": 2
+    },
+    {
+     "q": "Mój ojciec od trzydziestu lat ---- matematyki w liceum.",
+     "o": [
+      "uczy się",
+      "uczy",
+      "nauczy się",
+      "studiuje",
+      "uczył się"
+     ],
+     "a": 1,
+     "e": "uczyć kogo? czego? 'birine bir şey öğretmek', uczyć się czego? 'bir şey öğrenmek' demektir; się anlamı tamamen değiştirir. Otuz yıldır lisede matematik veren biri öğretmendir: uczy matematyki. uczy się ve uczył się 'öğreniyor/öğreniyordu' anlamıyla bağlama uymaz; nauczy się gelecek zamandır; studiować biernik ister (studiuje matematykę) ve üniversite öğrenimi anlatır.",
+     "l": 2
     }
    ]
   },

@@ -856,6 +856,565 @@
      "a": 1,
      "e": "Hareket fiilleriyle (가다, 오다) amaç -(으)러 ile bildirilir: 빌리러 가요 = ödünç almaya gidiyorum.",
      "l": 2
+    },
+    {
+     "q": "이 사람은 제 동생___. (Bu kişi benim kardeşim.)",
+     "o": [
+      "예요",
+      "있어요",
+      "이에요",
+      "이요",
+      "가요"
+     ],
+     "a": 2,
+     "e": "İsim cümlesinin yüklemi 이다'dır; gündelik kibar biçimi, son ünsüzlü (받침) isimden sonra 이에요, ünlüyle biten isimden sonra 예요 olur. 동생 ㅇ ile bittiği için 동생이에요 doğrudur. 예요 yalnız ünlüyle biten isimlere gelir (친구예요). 있어요 'var, bulunuyor' anlamında varlık bildirir, 'kardeşimdir' demez. 이요 ve 가요 da isim yüklemi kurmaz; 가요 'gidiyor' fiilidir.",
+     "l": 1
+    },
+    {
+     "q": "저는 의사가 ___. (Ben doktor değilim.)",
+     "o": [
+      "아니에요",
+      "없어요",
+      "안 이에요",
+      "않아요",
+      "못해요"
+     ],
+     "a": 0,
+     "e": "'Değil' anlamı isim cümlesinde 아니다 ile verilir ve önündeki isim 이/가 alır: 의사가 아니에요. 없어요 'yok' demektir; varlık olumsuzlar, kimlik değil. 안 이에요 diye bir biçim yoktur; 안 fiil ve sıfatlardan önce gelir, 이다'yı olumsuzlamaz. 않아요 -지 않아요 kalıbının parçasıdır, isme doğrudan eklenmez. 못해요 'yapamıyorum' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "방에 고양이___ 있어요. (Odada bir kedi var.)",
+     "o": [
+      "이",
+      "가",
+      "를",
+      "에서",
+      "은"
+     ],
+     "a": 1,
+     "e": "Varlık cümlesinde (있다/없다) var olan şey özne ekini alır. 고양이 ünlüyle bittiği için özne eki 가 olur: 고양이가 있어요. 이 biçimi ünsüzle biten isimlere gelir (책이 있어요). 를 nesne ekidir; 있다 nesne almaz. 에서 eylemin yapıldığı yeri gösterir, varlık cümlesinde yer bile 에 alır (방에). 은 ise hem ünlü kuralına uymaz (doğrusu 는 olurdu) hem de yeni bilgiyi değil konuyu işaretler.",
+     "l": 1
+    },
+    {
+     "q": "___ 가방은 제 가방이에요. (Şuradaki, ikimize de uzak olan çanta benim çantam.)",
+     "o": [
+      "이",
+      "그",
+      "여기",
+      "거기",
+      "저"
+     ],
+     "a": 4,
+     "e": "Korecede üç işaret sıfatı vardır: 이 konuşana yakın (bu), 그 dinleyene yakın ya da daha önce anılan (o), 저 ikisine de uzak ve görülebilen (şu, şuradaki). Türkçe açıklama 'ikimize de uzak' dediği için 저 가방 doğrudur. 이 konuşanın yanındaki nesne için, 그 karşıdakinin yanındaki nesne için kullanılır. 여기 ve 거기 yer zamiridir ('burası', 'orası'); isimden önce sıfat olarak gelmez.",
+     "l": 2
+    },
+    {
+     "q": "이 이야기는 친구___ 들었어요. (Bu hikâyeyi arkadaşımdan duydum.)",
+     "o": [
+      "에서",
+      "께서",
+      "으로",
+      "한테서",
+      "까지"
+     ],
+     "a": 3,
+     "e": "Bir kişiden bir şey alınır, duyulur ya da öğrenilirse '-den' anlamı kişilerde 에게서/한테서 ile verilir: 친구한테서 들었어요. 에서 da '-den' bildirir ama yer ve kurumlar içindir (학교에서 왔어요); kişiye eklenmez. 께서 saygı gösterilen öznenin ekidir, 'tarafından/-den' anlamı taşımaz. 으로 araç ya da yön bildirir ve ünlüyle biten isimde 로 olurdu. 까지 '-e kadar' demektir.",
+     "l": 2
+    },
+    {
+     "q": "저는 날___ 운동해요. (Her gün spor yaparım.)",
+     "o": [
+      "부터",
+      "까지",
+      "처럼",
+      "밖에",
+      "마다"
+     ],
+     "a": 4,
+     "e": "마다 isme eklenerek 'her' anlamı verir: 날마다 (her gün), 주말마다 (her hafta sonu), 사람마다 (her insan). Türkçe açıklamadaki 'her gün' bu eki ister. 부터 '-den itibaren', 까지 '-e kadar' anlamındadır; tek başlarına sıklık bildirmez. 처럼 'gibi' demektir. 밖에 'yalnızca' anlamını ancak olumsuz yüklemle verir; burada yüklem olumlu olduğu için zaten kullanılamaz.",
+     "l": 1
+    },
+    {
+     "q": "지갑에 천 원___ 없어요. (Cüzdanımda yalnızca bin won var.)",
+     "o": [
+      "밖에",
+      "만",
+      "도",
+      "부터",
+      "마다"
+     ],
+     "a": 0,
+     "e": "'Yalnızca, -den başka' anlamı olumsuz yüklemle birlikte 밖에 ile kurulur: 천 원밖에 없어요 = Bin wondan başka (param) yok, yani yalnızca bin wonum var. 만 de 'yalnızca' demektir ama olumlu yüklem ister (천 원만 있어요); 천 원만 없어요 'yalnız bin won eksik' gibi farklı bir anlama kayar. 도 ile cümle 'bin won bile yok' olur ki bu, açıklamanın tersidir. 부터 ve 마다 anlamca uymaz.",
+     "l": 3
+    },
+    {
+     "q": "커피___ 차를 드릴까요? (Size kahve ya da çay ikram edeyim mi?)",
+     "o": [
+      "이나",
+      "도",
+      "나",
+      "만",
+      "처럼"
+     ],
+     "a": 2,
+     "e": "İki seçenek arasında 'ya da, veya' anlamı (이)나 ile verilir; ünlüyle biten isimden sonra 나, ünsüzle bitenden sonra 이나 gelir. 커피 ünlüyle bittiği için 커피나 차 doğrudur. 이나 biçim kuralına uymaz (빵이나 우유 gibi ünsüzlü isimlerde kullanılır). 도 'de/da', 만 'yalnızca', 처럼 'gibi' anlamı verir ve 'kahve ya da çay' seçeneğini kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "동생은 꽃___ 예뻐요. (Kız kardeşim çiçek gibi güzel.)",
+     "o": [
+      "보다",
+      "마다",
+      "밖에",
+      "처럼",
+      "에게"
+     ],
+     "a": 3,
+     "e": "Benzetme bildiren 'gibi' anlamı isme eklenen 처럼 ile verilir: 꽃처럼 예뻐요. 보다 karşılaştırma ekidir ve cümleyi 'çiçekten daha güzel' yapar; Türkçe açıklamadaki benzetmeyi karşılamaz. 마다 'her', 밖에 olumsuzla 'yalnızca', 에게 ise 'kişiye' anlamındadır. Bu soru, karşılaştırma ekleri arasındaki anlam farkını (보다 = -den daha, 처럼 = gibi, 만큼 = kadar) ölçer.",
+     "l": 1
+    },
+    {
+     "q": "이 가방이 너무 ___. (Bu çanta çok ağır.)",
+     "o": [
+      "무겁어요",
+      "무거워요",
+      "무거와요",
+      "무겁워요",
+      "무거어요"
+     ],
+     "a": 1,
+     "e": "무겁다 ㅂ düzensiz bir sıfattır: ünlüyle başlayan ek gelince kökteki ㅂ düşer ve yerine 우 gelir: 무겁 + 어요 → 무거우 + 어요 → 무거워요. 무겁어요 düzenli çekim gibi yapılmış hatalı biçimdir. 무거와요 yalnızca 돕다 ve 곱다 gibi istisnalarda görülen 와 dönüşümünü uygular. 무겁워요 ㅂ'yi düşürmeden 워 eklemiş, 무거어요 ise 우 ekini atlamıştır. Kural: 춥다 → 추워요, 덥다 → 더워요.",
+     "l": 3
+    },
+    {
+     "q": "아침마다 공원에서 ___. (Her sabah parkta yürürüm.)",
+     "o": [
+      "걷어요",
+      "거러요",
+      "걸어요",
+      "걸으요",
+      "걷워요"
+     ],
+     "a": 2,
+     "e": "걷다 (yürümek) ㄷ düzensiz bir fiildir: ünlüyle başlayan ek gelince kökteki ㄷ, ㄹ'ye dönüşür: 걷 + 어요 → 걸어요. 걷어요 düzenli çekim gibi yazılmıştır; bu biçim 걷다'nın başka bir anlamına ('toplamak, sıyırmak') aittir ve 'yürürüm' demez. 거러요 yazımı okunuşu taklit eder ama yanlıştır. 걸으요 ve 걷워요 ek birleşimini yanlış yapar. Aynı kural 듣다 → 들어요, 묻다 → 물어요 için de geçerlidir.",
+     "l": 3
+    },
+    {
+     "q": "어제 노래방에서 노래를 ___. (Dün karaokede şarkı söyledim.)",
+     "o": [
+      "부렀어요",
+      "부르었어요",
+      "불랐어요",
+      "부릈어요",
+      "불렀어요"
+     ],
+     "a": 4,
+     "e": "부르다 르 düzensiz bir fiildir: -아/어 ile başlayan ek gelince 르'nin ㅡ'su düşer, ㄹ bir önceki heceye geçer ve araya bir ㄹ daha girer: 부르 + 었어요 → 불렀어요. Kökteki son ünlü ㅜ olduğu için 어 seçilir; 불랐어요 bu yüzden yanlıştır (아, 모르다 → 몰랐어요 gibi ㅗ'lu köklerde gelir). 부렀어요 ikinci ㄹ'yi eksik bırakır, 부르었어요 ise hiç düzensizlik uygulamaz.",
+     "l": 3
+    },
+    {
+     "q": "감기가 다 ___. (Soğuk algınlığım tamamen geçti, iyileştim.)",
+     "o": [
+      "낫았어요",
+      "나았어요",
+      "났어요",
+      "나섰어요",
+      "낳았어요"
+     ],
+     "a": 1,
+     "e": "낫다 (iyileşmek) ㅅ düzensiz bir fiildir: ünlüyle başlayan ek gelince ㅅ düşer ama hece kaynaşmaz: 낫 + 았어요 → 나았어요. 낫았어요 düzensizliği uygulamaz. 났어요 ㅅ düştükten sonra heceleri birleştirmiş; bu biçim 나다 (çıkmak, olmak) fiiline aittir. 낳았어요 ise 낳다 (doğurmak) fiilinin geçmişidir; telaffuzu benzer olduğu için en tehlikeli çeldiricidir. 짓다 → 지었어요 da aynı kuralı izler.",
+     "l": 3
+    },
+    {
+     "q": "가을 하늘이 정말 ___. (Sonbahar göğü gerçekten mavi.)",
+     "o": [
+      "파랗아요",
+      "파라요",
+      "파랗어요",
+      "파래요",
+      "파레요"
+     ],
+     "a": 3,
+     "e": "파랗다 ㅎ düzensiz bir sıfattır: -아/어 ile başlayan ek gelince ㅎ düşer ve ünlü ㅐ'ye dönüşür: 파랗 + 아요 → 파래요. Renk sıfatlarının çoğu böyledir: 빨갛다 → 빨개요, 노랗다 → 노래요. 파랗아요 ve 파랗어요 düzenli çekim gibi yapılmış hatalı biçimlerdir. 파라요 ㅎ'yi düşürür ama ünlü değişimini atlar. 파레요 ise ㅔ ile yazılmıştır; 하얗다 → 하얘요 gibi ㅑ'lı kökler dışında ünlü ㅐ olur.",
+     "l": 3
+    },
+    {
+     "q": "회의는 오후 두 시에 ___. (Toplantı öğleden sonra saat ikide başlar. — resmî üslup)",
+     "o": [
+      "시작합니다",
+      "시작습니다",
+      "시작하습니다",
+      "시작합니까",
+      "시작함니다"
+     ],
+     "a": 0,
+     "e": "Resmî üslupta (합쇼체) ünlüyle biten köke -ㅂ니다, ünsüzle biten köke -습니다 eklenir. 시작하다'nın kökü 시작하- ünlüyle biter: 시작하 + ㅂ니다 → 시작합니다. 시작하습니다 ünsüz eki ünlü köke eklemiştir; 시작습니다 ise 하'yı atmıştır. 시작합니까 doğru biçimli ama soru ekidir ('başlıyor mu?'); verilen cümle bildirimdir. 시작함니다 okunuşa göre yazılmış yanlış yazımdır.",
+     "l": 2
+    },
+    {
+     "q": "숙제가 많아서 친구를 만나지 ___. (Ödevim çok olduğu için arkadaşımla buluşamadım.)",
+     "o": [
+      "않았어요",
+      "마세요",
+      "없었어요",
+      "못했어요",
+      "아니었어요"
+     ],
+     "a": 3,
+     "e": "Korecede iki olumsuzluk vardır: 안 / -지 않다 isteyerek yapmamayı ya da basit olumsuzluğu, 못 / -지 못하다 ise yapamamayı (dış engel, yetersizlik) bildirir. Ödev yüzünden buluşmak mümkün olmadığı için 만나지 못했어요 doğrudur. 만나지 않았어요 'buluşmadım' der, engeli değil tercihi anlatır. 마세요 yasaklama (-지 마세요 = yapmayın) kalıbıdır. 없었어요 ve 아니었어요 -지 ile olumsuz kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "교실에 ___ 없어요. (Sınıfta kimse yok.)",
+     "o": [
+      "누가",
+      "아무도",
+      "모두",
+      "다",
+      "여러 명"
+     ],
+     "a": 1,
+     "e": "'Kimse, hiç kimse' anlamı 아무도 ile verilir ve bu sözcük her zaman olumsuz yüklemle (없다, 안, 못) kullanılır: 아무도 없어요. 누가 'kim' sorusunun özne biçimidir; 누가 없어요? 'Kim yok?' diye sorar. 모두 ve 다 'hepsi' anlamındadır; 모두 없어요 'hepsi yok, hiçbiri burada değil' gibi farklı bir vurgu taşır ama 'kimse' karşılığı değildir. 여러 명 'birkaç kişi' demektir.",
+     "l": 1
+    },
+    {
+     "q": "그 영화는 ___ 재미없어요. (O film pek eğlenceli değil.)",
+     "o": [
+      "아주",
+      "너무",
+      "별로",
+      "정말",
+      "많이"
+     ],
+     "a": 2,
+     "e": "'Pek, o kadar da' anlamındaki 별로 olumsuz yüklemle kullanılır ve olumsuzluğu yumuşatır: 별로 재미없어요 / 별로 재미있지 않아요 = pek eğlenceli değil. 아주, 너무 ve 정말 derece zarflarıdır; olumsuzla birleşince 'çok sıkıcı' anlamı çıkar, Türkçe açıklamadaki ölçülü ifade kaybolur. 많이 miktar bildirir ve sıfatla bu biçimde kullanılmaz. 별로 olumlu yüklemle (별로 좋아요) kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "이건 제가 어제 ___ 케이크예요. (Bu, dün yaptığım kek.)",
+     "o": [
+      "만들은",
+      "만드는",
+      "만들",
+      "만들고",
+      "만든"
+     ],
+     "a": 4,
+     "e": "Fiil isim nitelediğinde zamana göre sıfat-fiil eki alır: geçmiş -(으)ㄴ, şimdiki -는, gelecek -(으)ㄹ. 만들다 ㄹ ile biten bir köktür; ㄴ eki gelince ㄹ düşer: 만들 + ㄴ → 만든. 만들은 ㄹ düşmesini uygulamaz, hatalıdır. 만드는 şimdiki zamandır ('yaptığım, yapmakta olduğum'), 어제 ile çelişir. 만들 gelecektir ('yapacağım'). 만들고 bağlama ekidir, ismi nitelemez.",
+     "l": 3
+    },
+    {
+     "q": "지금 무대에서 ___ 사람이 제 친구예요. (Şu anda sahnede şarkı söyleyen kişi benim arkadaşım.)",
+     "o": [
+      "노래하는",
+      "노래한",
+      "노래할",
+      "노래하고",
+      "노래해서"
+     ],
+     "a": 0,
+     "e": "Şu anda süren bir eylemle ismi nitelemek için fiil köküne -는 eklenir: 노래하는 사람 = şarkı söyleyen kişi. 지금 (şimdi) bu zamanı doğrular. 노래한 geçmiştir ('şarkı söylemiş olan'), 노래할 gelecektir ('şarkı söyleyecek olan'). 노래하고 ve 노래해서 bağlama ekleridir; iki cümleyi bağlar ama ismin önünde sıfat görevi göremez. Ölçülen beceri: zamana göre sıfat-fiil seçimi.",
+     "l": 2
+    },
+    {
+     "q": "날씨가 ___ 산책하러 갈까요? (Hava güzel, yürüyüşe çıkalım mı?)",
+     "o": [
+      "좋아서",
+      "좋지만",
+      "좋아도",
+      "좋다가",
+      "좋은데"
+     ],
+     "a": 4,
+     "e": "-(으)ㄴ데/는데 ikinci cümleye arka plan bilgisi verir: 'Hava güzel, (o hâlde) …'. Sıfatlarda -(으)ㄴ데 kullanılır: 좋은데. Tuzak 좋아서'tır: -아서/어서 sebep bildirse de arkasından öneri (-ㄹ까요, -ㅂ시다) ya da emir gelemez; bu durumda -(으)니까 ya da -는데 seçilir. 좋지만 ve 좋아도 karşıtlık kurar, anlamla çelişir. 좋다가 bir durumun yarıda değiştiğini anlatır.",
+     "l": 3
+    },
+    {
+     "q": "학교에 ___ 길에서 친구를 만났어요. (Okula giderken yolda arkadaşımla karşılaştım.)",
+     "o": [
+      "가다가",
+      "가려고",
+      "가니까",
+      "가도",
+      "가지만"
+     ],
+     "a": 0,
+     "e": "-다가 bir eylem sürerken araya başka bir olayın girdiğini ya da eylemin yarıda kesildiğini anlatır: 가다가 = giderken (yol üstünde). Gidiş sürerken arkadaşla karşılaşma olayı araya girdiği için 가다가 doğrudur. 가려고 amaç bildirir ('gitmek için'). 가니까 sebep ya da keşif ('gidince, gittiğim için') anlamı taşır. 가도 '-se bile', 가지만 'ama' anlamıyla karşıtlık kurar; cümledeki zaman ilişkisini vermez.",
+     "l": 3
+    },
+    {
+     "q": "아무리 ___ 포기하지 않을 거예요. (Ne kadar zor olsa da vazgeçmeyeceğim.)",
+     "o": [
+      "어려우면",
+      "어려워서",
+      "어려워도",
+      "어렵지만",
+      "어려우니까"
+     ],
+     "a": 2,
+     "e": "아무리 (ne kadar … olursa olsun) zarfı ödünleme eki -아도/어도 ile birlikte kullanılır: 아무리 어려워도 = ne kadar zor olsa da. 어렵다 ㅂ düzensiz olduğu için 어려워도 olur. 어려우면 koşul ('zor olursa'), 어려워서 ve 어려우니까 sebep ('zor olduğu için') bildirir; anlamca vazgeçmemeyle çelişir. 어렵지만 'zor ama' anlamında karşıtlık kurar fakat 아무리 ile kalıp oluşturmaz.",
+     "l": 2
+    },
+    {
+     "q": "주말에 친구를 ___ 명동에 갔어요. (Hafta sonu arkadaşımla buluşmak için Myeongdong'a gittim.)",
+     "o": [
+      "만나면",
+      "만나러",
+      "만나지만",
+      "만나도",
+      "만나니까"
+     ],
+     "a": 1,
+     "e": "-(으)러 yalnız gitmek, gelmek gibi hareket fiilleriyle (가다, 오다, 다니다) kullanılan amaç ekidir: 만나러 갔어요 = buluşmaya gittim. Ünlüyle biten kökte 러 gelir. 만나면 koşul ('buluşursam'), 만나지만 karşıtlık ('buluştum ama'), 만나도 ödünleme ('buluşsam da'), 만나니까 sebep ('buluştuğum için') bildirir; hiçbiri 'için' amaç ilişkisini vermez. Aynı anlamı -(으)려고 da verebilir ama o, hareket fiiliyle sınırlı değildir.",
+     "l": 1
+    },
+    {
+     "q": "저는 텔레비전을 ___ 밥을 먹어요. (Televizyon izlerken yemek yerim.)",
+     "o": [
+      "보려고",
+      "보러",
+      "보지만",
+      "보면서",
+      "보면"
+     ],
+     "a": 3,
+     "e": "-(으)면서 aynı öznenin iki eylemi aynı anda yaptığını anlatır: 보면서 먹어요 = izlerken (izleyerek) yerim. Ünlüyle biten kökte 면서 gelir. 보려고 ve 보러 amaç bildirir ('izlemek için'); 보러 ayrıca yalnız hareket fiilleriyle kullanılır. 보지만 'izlerim ama' diye karşıtlık kurar. 보면 koşul ya da 'izleyince' anlamı verir, eşzamanlılığı karşılamaz.",
+     "l": 1
+    },
+    {
+     "q": "글씨를 좀 크___ 써 주세요. (Yazıyı biraz büyük yazın lütfen.)",
+     "o": [
+      "고",
+      "게",
+      "서",
+      "기",
+      "지"
+     ],
+     "a": 1,
+     "e": "Sıfatı zarfa çevirmek, yani bir eylemin nasıl yapıldığını anlatmak için sıfat köküne -게 eklenir: 크게 = büyük (büyük biçimde), 작게 = küçük, 맛있게 = lezzetli biçimde. 크고 'büyük ve', 커서 'büyük olduğu için' gibi bağlama işlevi taşır. -기 isimleştirir ('büyük olmak'), -지 ise olumsuzluk ve yasak kalıplarının (-지 않다, -지 마세요) parçasıdır. Türkçedeki '-ce, biçimde' anlamı -게 ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "내일은 토요일이라서 일찍 ___. (Yarın cumartesi olduğu için erken kalkmak zorunda değilim.)",
+     "o": [
+      "일어나야 해요",
+      "일어나면 안 돼요",
+      "일어나지 않아도 돼요",
+      "일어나도 돼요",
+      "일어날 수 있어요"
+     ],
+     "a": 2,
+     "e": "Zorunluluğun olmadığını '-mek zorunda değil' anlamıyla -지 않아도 되다 (ya da 안 -아/어도 되다) kalıbı verir: 일어나지 않아도 돼요. 일어나야 해요 tam tersine zorunluluk bildirir ('kalkmalıyım'). 일어나면 안 돼요 yasaktır ('kalkmamalıyım'). 일어나도 돼요 izin verir ('kalkabilirim'). 일어날 수 있어요 yeterliliktir. Zorunluluk–izin–yasak–gereksizlik dörtlüsü sınavda sık karıştırılır.",
+     "l": 2
+    },
+    {
+     "q": "A: 이 짐 좀 들어 주시겠어요?\nB: 네, 제가 ___. (Evet, ben taşırım.)",
+     "o": [
+      "들을게요",
+      "들까요",
+      "들었어요",
+      "들게요",
+      "듭시다"
+     ],
+     "a": 3,
+     "e": "Konuşanın karşı tarafa söz verdiği ya da niyet bildirdiği durumda -(으)ㄹ게요 kullanılır. 들다 (taşımak, kaldırmak) ㄹ ile biter; ㄹ'li köklerde 을 değil yalnız ㄹ eklenir ve iki ㄹ birleşir: 들 + ㄹ게요 → 들게요. 들을게요 ㄷ düzensiz 듣다 (dinlemek) fiilinin biçimidir. 들까요 'taşıyayım mı?' diye sorar, 들었어요 geçmiştir. 듭시다 'taşıyalım' önerisidir.",
+     "l": 3
+    },
+    {
+     "q": "우리 같이 공원에 ___. (Hadi birlikte parka gidelim. — resmî üslup)",
+     "o": [
+      "갑시다",
+      "갔습니다",
+      "가십니까",
+      "가지 맙시다",
+      "가고 있습니다"
+     ],
+     "a": 0,
+     "e": "Resmî üslupta öneri (hadi …elim) -(으)ㅂ시다 ile kurulur; ünlüyle biten kökte -ㅂ시다 gelir: 가 + ㅂ시다 → 갑시다. 갔습니다 geçmiş zamanda bildirimdir ('gittim'). 가십니까 saygılı bir sorudur ('gidiyor musunuz?'). 가지 맙시다 olumsuz öneridir ('gitmeyelim'), açıklamaya ters düşer. 가고 있습니다 sürmekte olan eylemi anlatır ('gidiyoruz'). Not: -ㅂ시다 büyüklere karşı kaba kaçabilir.",
+     "l": 2
+    },
+    {
+     "q": "제가 할머니께 꽃을 사 ___. (Büyükanneme çiçek aldım. — saygılı anlatım)",
+     "o": [
+      "주셨어요",
+      "받았어요",
+      "드셨어요",
+      "줬어요",
+      "드렸어요"
+     ],
+     "a": 4,
+     "e": "Birine bir iyilik yapıldığında -아/어 주다 kullanılır; iyilik yapılan kişi büyükse 주다 yerine alçakgönüllülük fiili 드리다 gelir: 사 드렸어요. 께 ile de uyumludur. 주셨어요 özneyi yüceltir ve 'büyük biri (bana) aldı' anlamına kayar; özne 제가 olduğu için kendini yüceltmek yanlıştır. 줬어요 dilbilgisel olarak mümkün ama saygısızdır. 받았어요 yönü ters çevirir, 드셨어요 'yediler' demektir.",
+     "l": 3
+    },
+    {
+     "q": "할아버지, ___이/가 어떻게 되세요? (Büyükbaba, kaç yaşındasınız?)",
+     "o": [
+      "나이",
+      "성함",
+      "댁",
+      "연세",
+      "말씀"
+     ],
+     "a": 3,
+     "e": "Saygı dilinde bazı isimlerin özel karşılıkları vardır: 나이 → 연세 (yaş), 이름 → 성함 (ad), 집 → 댁 (ev), 말 → 말씀 (söz), 밥 → 진지 (yemek). Büyükbabaya yaşı sorulduğu için 연세가 어떻게 되세요? doğrudur. 나이 anlamca doğru ama yaşlı birine karşı saygısızdır. 성함 adı, 댁 evi, 말씀 sözü sorar; '어떻게 되세요' kalıbıyla kurulsalar da yaş sorusuna karşılık gelmez.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki saygı dili eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "말 → 진지",
+      "자다 → 주무시다",
+      "있다 (bulunmak) → 계시다",
+      "집 → 댁",
+      "이름 → 성함"
+     ],
+     "a": 0,
+     "e": "진지, 밥 (yemek) sözcüğünün saygı biçimidir; 말 (söz) sözcüğünün saygı karşılığı 말씀'dir, bu yüzden 말 → 진지 yanlıştır. Diğer eşleştirmeler doğrudur: 자다 → 주무시다 (uyumak), 있다 → 계시다 (bir kişi için 'bulunmak'; sahiplik anlamındaki 있다 ise 있으시다 olur), 집 → 댁 (ev), 이름 → 성함 (ad). Bu eşleştirmeler yaşlılara ve üstlere konuşurken zorunludur.",
+     "l": 2
+    },
+    {
+     "q": "바람 때문에 문이 ___. (Rüzgâr yüzünden kapı açıldı.)",
+     "o": [
+      "열었어요",
+      "열혔어요",
+      "열렸어요",
+      "열겼어요",
+      "열이었어요"
+     ],
+     "a": 2,
+     "e": "Edilgen fiiller bazı köklerden -이-, -히-, -리-, -기- ekleriyle türetilir; hangi ekin geleceği köke bağlıdır. 열다 (açmak) → 열리다 (açılmak): 열렸어요. Özne 문이 olduğu ve kapıyı açan biri bulunmadığı için edilgen gerekir. 열었어요 etken biçimdir ('açtım/açtı'); 문이 ile uyuşmaz, 문을 gerekirdi. 열혔어요, 열겼어요 ve 열이었어요 yanlış eklerle türetilmiş, Korecede bulunmayan biçimlerdir.",
+     "l": 2
+    },
+    {
+     "q": "도둑이 경찰에게 ___. (Hırsız polis tarafından yakalandı.)",
+     "o": [
+      "잡았어요",
+      "잡렸어요",
+      "잡기었어요",
+      "잡이었어요",
+      "잡혔어요"
+     ],
+     "a": 4,
+     "e": "잡다 (yakalamak) fiilinin edilgeni -히- ekiyle yapılır: 잡히다 (yakalanmak) → 잡혔어요. Edilgen cümlede eylemi yapan kişi 에게 (ya da 한테) alır: 경찰에게 = polis tarafından. 잡았어요 etken biçimdir; 도둑이 özne olunca 'hırsız (birini) yakaladı' anlamı çıkar ve 에게 ile uyuşmaz. 잡렸어요, 잡기었어요 ve 잡이었어요 yanlış edilgen ekleriyle kurulmuş, var olmayan biçimlerdir.",
+     "l": 3
+    },
+    {
+     "q": "엄마가 아기에게 우유를 ___. (Anne bebeğe süt içirdi.)",
+     "o": [
+      "먹었어요",
+      "먹였어요",
+      "먹혔어요",
+      "먹어 줬어요",
+      "먹이었었어요"
+     ],
+     "a": 1,
+     "e": "Ettirgen fiil, birine bir şeyi yaptırmayı anlatır; 먹다'nın ettirgeni 먹이다'dır (yedirmek, içirmek): 먹였어요. Korecede süt ve ilaç için de 먹다/먹이다 kullanılır. 먹었어요 'anne kendisi içti' demektir. 먹혔어요 edilgendir ('yenildi'). 먹어 줬어요 'onun yerine/onun için içti' anlamına gelir. 먹이었었어요 ise geçmişin geçmişini (-었었-) yanlış biçimde kurar ve açıklamadaki yalın geçmişi vermez.",
+     "l": 3
+    },
+    {
+     "q": "저는 우리 반에서 키가 ___ 커요. (Sınıfımızda en uzun boylu benim.)",
+     "o": [
+      "더",
+      "별로",
+      "조금",
+      "같이",
+      "제일"
+     ],
+     "a": 4,
+     "e": "Üstünlük derecesi ('en') 제일 ya da 가장 ile verilir: 반에서 제일 커요 = sınıfta en uzun. 에서 karşılaştırmanın yapıldığı grubu gösterir. 더 'daha' anlamındadır ve genellikle 보다 ile birlikte iki öğeyi karşılaştırır. 별로 olumsuzla 'pek' anlamı verir; olumlu yüklemle kullanılmaz. 조금 'biraz' derecesidir. 같이 'birlikte' ya da 'gibi' anlamındadır, derece bildirmez.",
+     "l": 1
+    },
+    {
+     "q": "우리는 다음 달에 결혼하___ 했어요. (Gelecek ay evlenmeye karar verdik.)",
+     "o": [
+      "기로",
+      "려고",
+      "게",
+      "고",
+      "지"
+     ],
+     "a": 0,
+     "e": "'-meye karar vermek' ya da 'sözleşmek' anlamı -기로 하다 kalıbıyla kurulur: 결혼하기로 했어요. Geçmiş biçim alınan bir kararı bildirir. 결혼하려고 했어요 'evlenmeyi düşünmüştük, niyetimiz buydu' anlamı verir ve çoğu zaman niyetin gerçekleşmediğini sezdirir; karar anlamı taşımaz. -게 하다 ettirgendir ('evlendirdi'), -고 하다 ve -지 하다 ise bu bağlamda kalıp oluşturmaz.",
+     "l": 2
+    },
+    {
+     "q": "땅이 젖어 있어요. 어젯밤에 비가 ___ 것 같아요. (Yer ıslak; dün gece yağmur yağmış gibi.)",
+     "o": [
+      "올",
+      "온",
+      "오는",
+      "와",
+      "오고"
+     ],
+     "a": 1,
+     "e": "-(으)ㄴ/는/(으)ㄹ 것 같다 tahmin bildirir; zaman sıfat-fiil ekiyle seçilir. Geçmişte olmuş bir olay tahmin ediliyorsa -(으)ㄴ kullanılır: 비가 온 것 같아요 = yağmur yağmış gibi. 어젯밤 zamanı ve ıslak yer bunu doğrular. 올 것 같아요 gelecek tahminidir ('yağacak gibi'), 오는 것 같아요 şu anki durumdur ('yağıyor gibi'). 와 ve 오고 sıfat-fiil değildir, 것'ten önce gelemez.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde 에서 eki doğru kullanılmıştır?",
+     "o": [
+      "내일 부산에서 가요.",
+      "집에서 고양이가 있어요.",
+      "저는 회사에서 일해요.",
+      "세 시에서 만나요.",
+      "친구에서 편지를 받았어요."
+     ],
+     "a": 2,
+     "e": "에서 eylemin yapıldığı yeri ya da yerden çıkışı ('-den') gösterir: 회사에서 일해요 = şirkette çalışırım. 부산에서 가요 'Busan'dan gidiyorum' anlamına kayar; gidilen yer 에 alır (부산에 가요). Varlık cümlesinde yer 에 ile kullanılır (집에 고양이가 있어요). Saat ve zaman 에 alır (세 시에). Kişiden alma 에게서/한테서 ile anlatılır; 에서 kişiye eklenmez.",
+     "l": 1
+    },
+    {
+     "q": "이 의자는 나무___ 만들었어요. (Bu sandalyeyi ağaçtan yaptık.)",
+     "o": [
+      "으로",
+      "에서",
+      "를",
+      "로",
+      "에게"
+     ],
+     "a": 3,
+     "e": "Bir şeyin yapıldığı malzeme (으)로 ile gösterilir: 나무로 만들었어요 = ağaçtan (tahtadan) yaptık. 나무 ünlüyle bittiği için 로 gelir; 으로 ㄹ dışındaki ünsüzle biten isimlere eklenir (손으로), ㄹ ile bitenler de 로 alır (돌로). Türkçedeki '-den' ekine bakıp 에서 seçmek tipik bir aktarma hatasıdır; 에서 yer ve çıkış noktası bildirir. 를 nesne ekidir ve cümlenin nesnesi zaten bağlamdan anlaşılır, 에게 kişiye yönelmedir.",
+     "l": 2
+    },
+    {
+     "q": "저는 운전할 줄 ___. (Araba kullanmayı bilmiyorum.)",
+     "o": [
+      "몰라요",
+      "없어요",
+      "않아요",
+      "아니에요",
+      "못 해요"
+     ],
+     "a": 0,
+     "e": "'Bir şeyi yapmayı bilmek / bilmemek' -(으)ㄹ 줄 알다 / 모르다 kalıbıyla anlatılır: 운전할 줄 몰라요 = araba kullanmayı bilmiyorum. 모르다 르 düzensiz olduğu için 몰라요 olur. 없어요 ise -(으)ㄹ 수 없다 kalıbına aittir; 줄 ile birleşmez. 않아요 ve 아니에요 bu kalıpta olumsuzluk vermez. 못 해요 'yapamam' anlamındadır ama 줄 ile kurulmuş kalıbın yüklemi olamaz.",
+     "l": 2
+    },
+    {
+     "q": "한국어는 ___ 더 재미있어요. (Korece öğrendikçe daha eğlenceli oluyor.)",
+     "o": [
+      "배운 후에",
+      "배우자마자",
+      "배우려고",
+      "배울수록",
+      "배워도"
+     ],
+     "a": 3,
+     "e": "-(으)ㄹ수록 'arttıkça, …dıkça' anlamıyla bir durumun ötekiyle birlikte arttığını anlatır; çoğu zaman 더 ile birlikte gelir: 배울수록 더 재미있어요. Ünlüyle biten kökte -ㄹ수록 eklenir. 배운 후에 'öğrendikten sonra' der, artış ilişkisini vermez. 배우자마자 'öğrenir öğrenmez', 배우려고 'öğrenmek için', 배워도 'öğrensem de' anlamındadır. Ölçülen beceri: orantı bildiren bağlama eki.",
+     "l": 3
+    },
+    {
+     "q": "수업이 ___ 집에 갔어요. (Ders biter bitmez eve gittim.)",
+     "o": [
+      "끝나려고",
+      "끝나도",
+      "끝나자마자",
+      "끝나는데",
+      "끝나기 전에"
+     ],
+     "a": 2,
+     "e": "-자마자 bir eylem biter bitmez hemen ötekinin başladığını anlatır: 끝나자마자 = biter bitmez. Kök ünlü ya da ünsüzle bitsin, ek değişmez. 끝나기 전에 'bitmeden önce' der, zaman sırasını tersine çevirir. 끝나려고 amaç ('bitmek için'), 끝나도 ödünleme ('bitse bile') bildirir. 끝나는데 ise arka plan verir ('bitiyor, …'); 'hemen' anlamı taşımaz.",
+     "l": 2
     }
    ]
   },
@@ -1707,6 +2266,539 @@
      "a": 1,
      "e": "안녕히 계세요 'esen kalın' demektir ve ayrılan kişi söyler; kalan kişi ayrılana 안녕히 가세요 der.",
      "l": 3
+    },
+    {
+     "q": "“시장” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "okul",
+      "istasyon, durak",
+      "liman, iskele",
+      "fabrika, atölye",
+      "pazar, çarşı"
+     ],
+     "a": 4,
+     "e": "시장 (市場) alışveriş yapılan açık pazar ya da çarşı demektir: 남대문 시장 = Namdaemun Pazarı. Aynı sözcük ekonomi metinlerinde 'piyasa' anlamına da gelir (주식 시장 = borsa piyasası). Çeldiricilerin Korece karşılıkları: okul 학교, istasyon 역, liman 항구, fabrika 공장. Not: 시장 eş sesli olarak 'belediye başkanı' (市長) anlamına da gelir; bağlam hangisi olduğunu gösterir.",
+     "l": 1
+    },
+    {
+     "q": "“대통령” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "başbakan",
+      "cumhurbaşkanı",
+      "bakan",
+      "milletvekili",
+      "belediye başkanı"
+     ],
+     "a": 1,
+     "e": "대통령, devlet başkanı ya da cumhurbaşkanı anlamındadır; Kore'de yürütmenin başıdır. Çeldiricilerin Korece karşılıkları farklıdır: başbakan 국무총리 (kısaca 총리), bakan 장관, milletvekili 국회의원, belediye başkanı 시장. Siyaset ve devlet metinlerinde sık geçen bu unvanlar çeviri sorularında birbirine karıştırılmak üzere çeldirici olarak verilir; 대(大) 'büyük', 통령 'yöneten' öğesinden gelir.",
+     "l": 2
+    },
+    {
+     "q": "“국회” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "bakanlık",
+      "belediye binası",
+      "yüksek mahkeme",
+      "meclis, parlamento",
+      "karakol"
+     ],
+     "a": 3,
+     "e": "국회 (國會) 'ülke' anlamındaki 국 ile 'toplantı, kurul' anlamındaki 회 hecelerinden oluşur: ulusal meclis, parlamento. 국회의원 milletvekili demektir. Çeldiricilerin karşılıkları: bakanlık 부, belediye 시청, mahkeme 법원, karakol 경찰서. 회 hecesini 회의 (toplantı) ve 회사 (şirket) sözcüklerinden tanımak, bilinmeyen Çince kökenli sözcüğü çözmede yardımcı olur.",
+     "l": 2
+    },
+    {
+     "q": "“세금” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "vergi",
+      "maaş",
+      "fiyat",
+      "borç",
+      "faiz"
+     ],
+     "a": 0,
+     "e": "세금 (稅金) devlete ödenen vergi demektir; 금 hecesi 'para, altın' anlamı taşır (요금 ücret, 현금 nakit). 세금을 내다 = vergi ödemek. Çeldiricilerin Korece karşılıkları: maaş 월급, fiyat 가격 ya da 값, borç 빚, faiz 이자. Ekonomi metinlerinde bu sözcükler sık birlikte geçtiği için anlamlarını tek tek ayırmak gerekir.",
+     "l": 1
+    },
+    {
+     "q": "“월급” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "kira",
+      "vergi",
+      "aylık maaş",
+      "fatura",
+      "harçlık"
+     ],
+     "a": 2,
+     "e": "월급 (月給) 'ay' anlamındaki 월 ile 'ödeme, verme' anlamındaki 급 hecesinden oluşur: her ay alınan maaş. 월급을 받다 = maaş almak. 월 hecesi ay adlarında da görülür (일월 ocak, 월요일 pazartesi). Çeldiricilerin karşılıkları: kira 월세 ya da 집세, vergi 세금, fatura 청구서, harçlık 용돈. 월세 da 월 içerdiği için en güçlü tuzaktır ama 'aylık kira' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“수출” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "ihracat",
+      "ithalat",
+      "üretim",
+      "tüketim",
+      "yatırım"
+     ],
+     "a": 0,
+     "e": "수출 (輸出) 'taşımak' anlamındaki 수 ile 'çıkmak' anlamındaki 출 hecesinden oluşur: mal dışarı çıkarılır, yani ihracat. Karşıtı 수입 (輸入) 'içeri taşıma', yani ithalattır; 출 (çıkış) ve 입 (giriş) heceleri 출구 (çıkış kapısı) ve 입구 (giriş kapısı) sözcüklerinde de görülür. Üretim 생산, tüketim 소비, yatırım 투자 demektir. Not: 수입 eş sesli olarak 'gelir' anlamına da gelir.",
+     "l": 3
+    },
+    {
+     "q": "“물가” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "su kaynağı, pınar",
+      "fiyatlar, hayat pahalılığı",
+      "deniz kenarı, sahil",
+      "maaş zammı",
+      "tasarruf, birikim"
+     ],
+     "a": 1,
+     "e": "물가 (物價) 'mal, eşya' anlamındaki 물 ile 'fiyat' anlamındaki 가 hecesinden oluşur: genel fiyat düzeyi, hayat pahalılığı. 물가가 올랐어요 = fiyatlar arttı. En güçlü tuzak, öz Korece 물 (su) sözcüğüdür; Çince kökenli 物 ile eş seslidir, bu yüzden 'su' anlamı içeren seçenekler yanıltıcıdır. Aynı yazılışlı 물가 'su kenarı' anlamında da kullanılır ama 'deniz kenarı' için 바닷가 denir. Maaş zammı 임금 인상, tasarruf 저축'tür.",
+     "l": 3
+    },
+    {
+     "q": "“환자” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "hemşire",
+      "doktor",
+      "hasta",
+      "eczacı",
+      "ziyaretçi"
+     ],
+     "a": 2,
+     "e": "환자 (患者) hastalık çeken kişi, yani hasta demektir; sondaki 자 hecesi 'kişi' anlamı verir (학자 bilim insanı, 기자 gazeteci). 환자를 치료하다 = hastayı tedavi etmek. Çeldiricilerin Korece karşılıkları: hemşire 간호사, doktor 의사, eczacı 약사, ziyaretçi 방문객. Hastane bağlamındaki bu meslek adları sınavda birbirinin çeldiricisi olarak sık kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "“기후” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "günlük hava durumu",
+      "mevsim",
+      "sıcaklık",
+      "nem",
+      "iklim"
+     ],
+     "a": 4,
+     "e": "기후 (氣候) bir bölgenin uzun yıllar boyunca görülen hava koşullarını, yani iklimi anlatır: 기후 변화 = iklim değişikliği. En güçlü tuzak 'günlük hava durumu'dur; bunun karşılığı 날씨'dır ve bugün, yarın gibi kısa süreli durumları anlatır. Mevsim 계절, sıcaklık 기온 ya da 온도, nem 습도 demektir. Çevre metinlerinde 기후 ile 날씨 ayrımı sık sorulur.",
+     "l": 2
+    },
+    {
+     "q": "“재판” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "ceza",
+      "hâkim",
+      "kanun",
+      "yargılama, dava",
+      "tanık"
+     ],
+     "a": 3,
+     "e": "재판 (裁判) mahkemede bir uyuşmazlığın görülmesi, yargılama ya da dava sürecidir: 재판을 받다 = yargılanmak. Hukuk sözlüğündeki diğer sözcükler çeldirici olarak verilmiştir: ceza 벌 ya da 형벌, hâkim 판사 (aynı 판 hecesini taşıdığı için en güçlü tuzaktır), kanun 법, tanık 증인. 판 hecesi 'karar vermek' anlamındadır ve 판결 (hüküm) sözcüğünde de geçer.",
+     "l": 3
+    },
+    {
+     "q": "“피해자” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "mağdur, zarar gören kişi",
+      "fail, zarar veren kişi",
+      "olay yeri tanığı",
+      "şüpheli",
+      "avukat"
+     ],
+     "a": 0,
+     "e": "피해자 (被害者) 'zarar' anlamındaki 피해 ile 'kişi' anlamındaki 자 hecesinden oluşur: zarar gören kişi, mağdur. Karşıtı 가해자'dır (zarar veren, fail); 피 'maruz kalmak', 가 'vermek' anlamındadır. Tanık 증인 ya da 목격자, şüpheli 용의자, avukat 변호사 demektir. Haber ve hukuk metinlerinde 피해자 ile 가해자 çiftini karıştırmak cümlenin anlamını tamamen tersine çevirir.",
+     "l": 3
+    },
+    {
+     "q": "기자, 과학자, 노동자 kelimelerinde ortak olan “자” hecesi hangi anlamı verir?",
+     "o": [
+      "bir yer ya da mekân",
+      "kullanılan alet, araç",
+      "o işi yapan kişi",
+      "bilim dalı",
+      "eylemin kendisi"
+     ],
+     "a": 2,
+     "e": "Çince kökenli 자 (者) hecesi sözcük sonunda 'kişi', Türkçedeki '-cı/-ci' anlamı verir: 기자 gazeteci, 과학자 bilim insanı, 노동자 işçi, 환자 hasta. Yer anlamı 장 (場, 시장, 공장) ya da 관 (館, 도서관) gibi hecelerle, bilim dalı 학 (學, 과학, 경제학) hecesiyle verilir. Bu tür heceleri tanımak, sınavda bilinmeyen sözcüğün anlamını tahmin etmeyi sağlar.",
+     "l": 3
+    },
+    {
+     "q": "“불가능” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "mümkün",
+      "zorunlu",
+      "yasal",
+      "imkânsız",
+      "önemli"
+     ],
+     "a": 3,
+     "e": "불가능 (不可能), 'mümkün' anlamındaki 가능 sözcüğüne olumsuzluk öneki 불 (不) getirilerek kurulur: imkânsız. Aynı önek 불편 (rahatsız, elverişsiz) ve 불안 (huzursuz, kaygılı) sözcüklerinde de vardır. 'Mümkün' seçeneği öneki görmezden gelen tuzaktır. Zorunlu 필수, yasal 합법, önemli 중요 demektir. Benzer olumsuzluk önekleri 무 (無, yok: 무료) ve 비 (非, değil: 비공식)'dir.",
+     "l": 3
+    },
+    {
+     "q": "“무료” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "ücretli",
+      "indirimli",
+      "pahalı",
+      "taksitli",
+      "ücretsiz"
+     ],
+     "a": 4,
+     "e": "무료 (無料) 'yok' anlamındaki 무 öneki ile 'ücret' anlamındaki 료 hecesinden oluşur: ücretsiz, bedava. Karşıtı 유료 'ücretli'dir (유 = var); bu yüzden ücretli seçeneği en güçlü tuzaktır. İndirimli 할인, pahalı 비싸다, taksitli 할부 ile anlatılır. 료 hecesi 요금 (ücret) ve 수수료 (komisyon) sözcüklerinde de karşımıza çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Bir kadının kendisinden büyük erkek kardeşine hitap ederken kullandığı sözcük hangisidir?",
+     "o": [
+      "형",
+      "오빠",
+      "누나",
+      "언니",
+      "남동생"
+     ],
+     "a": 1,
+     "e": "Korecede büyük kardeş adı konuşanın cinsiyetine göre değişir. Kadın konuşan büyük erkek kardeşe 오빠, büyük kız kardeşe 언니 der. Erkek konuşan ise büyük erkek kardeşe 형, büyük kız kardeşe 누나 der. Dolayısıyla 형 erkeğin kullandığı sözcük olduğu için tuzaktır. 남동생 'küçük erkek kardeş' demektir ve kişiye hitapta kullanılmaz. Aynı sözcükler yakın arkadaşlar arasında da kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "“켜다” (açmak: ışık, televizyon) fiilinin zıt anlamlısı hangisidir?",
+     "o": [
+      "닫다",
+      "열다",
+      "내리다",
+      "놓다",
+      "끄다"
+     ],
+     "a": 4,
+     "e": "켜다 ışık, televizyon, bilgisayar gibi elektrikli şeyleri açmak demektir; zıttı 끄다'dır (kapatmak, söndürmek): 불을 끄다 = ışığı kapatmak, yangını söndürmek. Türkçede iki eylem için de 'kapatmak' dendiği için 닫다 en güçlü tuzaktır, ama 닫다 kapı, pencere, dükkân gibi şeyler için kullanılır ve zıttı 열다'dır. 내리다 'inmek, indirmek', 놓다 'koymak, bırakmak' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "“입다” (giymek: elbise) fiilinin zıt anlamlısı hangisidir?",
+     "o": [
+      "신다",
+      "쓰다",
+      "빨다",
+      "벗다",
+      "걸다"
+     ],
+     "a": 3,
+     "e": "입다 elbise, gömlek, pantolon gibi giysileri giymek demektir; zıttı 벗다'dır (çıkarmak). 벗다 ayakkabı, şapka ve gözlük için de kullanılır: 신발을 벗다. Korecede 'giymek' giysinin türüne göre değişir: 신다 ayakkabı ve çorap, 쓰다 şapka ve gözlük için kullanılır; bunlar zıt değil, 입다 ile aynı alandan sözcüklerdir. 빨다 'yıkamak', 걸다 'asmak' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "“이기다” (kazanmak, yenmek) fiilinin zıt anlamlısı hangisidir?",
+     "o": [
+      "비기다",
+      "싸우다",
+      "지다",
+      "잡다",
+      "끝나다"
+     ],
+     "a": 2,
+     "e": "이기다 maç ya da yarışmayı kazanmak, rakibi yenmek demektir; zıttı 지다'dır (yenilmek, kaybetmek): 경기에서 졌어요 = maçı kaybettik. 비기다 'berabere kalmak' anlamındadır; aynı alandan olduğu için en güçlü tuzaktır ama zıt anlamlı değildir. 싸우다 'kavga etmek, savaşmak', 잡다 'yakalamak', 끝나다 'bitmek' demektir. Not: para ya da eşya kaybetmek 잃어버리다 ile anlatılır.",
+     "l": 2
+    },
+    {
+     "q": "“모자를 ___.” (Şapka takmak.) boşluğa gelecek fiil hangisidir?",
+     "o": [
+      "입다",
+      "쓰다",
+      "신다",
+      "벗다",
+      "차다"
+     ],
+     "a": 1,
+     "e": "Korecede 'giymek, takmak' fiili eşyanın türüne göre değişir: başa takılanlar (şapka, gözlük, maske) 쓰다, gövdeye giyilenler 입다, ayağa giyilenler (ayakkabı, çorap) 신다, bileğe ya da bele takılanlar (saat, kemer) 차다 ile kullanılır. Bu yüzden 모자를 쓰다 doğrudur. 입다 ve 신다 Türkçedeki 'giymek' karşılığı yüzünden tuzaktır. 벗다 ise 'çıkarmak' anlamındadır, takmanın tersidir.",
+     "l": 3
+    },
+    {
+     "q": "“이 차가 너무 ___. 조금 식혀서 드세요.” (Bu çay çok sıcak; biraz soğutup için.) boşluğa gelecek sözcük hangisidir?",
+     "o": [
+      "뜨거워요",
+      "더워요",
+      "따뜻해요",
+      "차가워요",
+      "추워요"
+     ],
+     "a": 0,
+     "e": "Korecede sıcaklık sıfatları, havaya mı nesneye mi ait olduğuna göre ayrılır. Dokunulan ya da içilen bir şeyin çok sıcak olması 뜨겁다 ile anlatılır: 차가 뜨거워요. 덥다 ise havanın ya da ortamın sıcak olmasıdır ('hava sıcak'), içecek için kullanılmaz. 따뜻하다 'ılık, hoş sıcak' anlamındadır ve soğutmayı gerektirmez. 차갑다 nesne için 'soğuk', 춥다 hava için 'soğuk' demektir; ikisi de anlama zıttır.",
+     "l": 2
+    },
+    {
+     "q": "“물이 너무 ___ 수영할 수 없어요.” (Su çok soğuk olduğu için yüzemiyorum.) boşluğa gelecek sözcük hangisidir?",
+     "o": [
+      "추워서",
+      "시원해서",
+      "차가워서",
+      "따뜻해서",
+      "더워서"
+     ],
+     "a": 2,
+     "e": "Dokunulan şeyin (su, buz, el) soğuk olması 차갑다 ile anlatılır: 물이 차가워서 = su soğuk olduğu için. 춥다 ise havanın soğuk olması ya da kişinin üşümesi içindir (날씨가 추워요, 저는 추워요); su için kullanılmaz. 시원하다 'serin, ferahlatıcı' demektir ve olumlu bir anlam taşır. 따뜻하다 'ılık', 덥다 'sıcak (hava)' anlamındadır. Sıcaklık sıfatlarındaki hava/nesne ayrımını ölçer.",
+     "l": 2
+    },
+    {
+     "q": "“레몬은 맛이 ___.” (Limonun tadı ekşidir.) boşluğa gelecek sözcük hangisidir?",
+     "o": [
+      "달아요",
+      "셔요",
+      "짜요",
+      "매워요",
+      "써요"
+     ],
+     "a": 1,
+     "e": "Ekşi tat 시다 ile anlatılır; çekiminde 시 + 어요 kaynaşarak 셔요 olur. Diğer tat sıfatları: 달다 tatlı (달아요), 짜다 tuzlu (짜요), 맵다 acı, yakıcı (매워요, ㅂ düzensiz), 쓰다 acı, buruk (써요; ilaç ya da kahve acılığı). Türkçede hem biber hem ilaç için 'acı' dendiği için 맵다 ile 쓰다 karıştırılır; limon için ikisi de yanlıştır. Ölçülen beceri: tat sıfatları ve çekimleri.",
+     "l": 2
+    },
+    {
+     "q": "“이 약은 너무 써요.” cümlesinde “쓰다” hangi anlamda kullanılmıştır?",
+     "o": [
+      "yazı yazmak",
+      "para harcamak, kullanmak",
+      "takmak",
+      "acı (buruk) tatta olmak",
+      "tatlı tatta olmak"
+     ],
+     "a": 3,
+     "e": "쓰다 eş sesli bir sözcüktür ve anlamı bağlamdan çıkarılır: 편지를 쓰다 (mektup yazmak), 돈을 쓰다 (para harcamak, kullanmak), 모자를 쓰다 (şapka takmak) ve 맛이 쓰다 (acı tatta olmak). Cümlenin öznesi 약 (ilaç) ve nesne eki yok; ilaç için 'acı, buruk' tat anlamı uyar: İlaç çok acı. Yazmak, kullanmak ve takmak anlamları 을/를 alan bir nesne gerektirir. 'Tatlı olmak' 달다'dır, anlamın tersidir.",
+     "l": 3
+    },
+    {
+     "q": "Kitap sayarken kullanılan sayma sözcüğü hangisidir?",
+     "o": [
+      "장",
+      "마리",
+      "대",
+      "잔",
+      "권"
+     ],
+     "a": 4,
+     "e": "Korecede sayılan şeyin türüne göre sayma sözcüğü (단위 명사) değişir. Kitap ve defter için 권 kullanılır: 책 두 권 = iki kitap. 장 kâğıt, bilet, fotoğraf gibi yassı şeyler; 마리 hayvanlar; 대 araba, bilgisayar gibi makineler; 잔 bardak ya da fincanla içilenler içindir. Sayma sözcüğü yerli sayılarla birlikte gelir ve 하나, 둘, 셋, 넷 sayıları kısalır: 한 권, 두 권, 세 권, 네 권.",
+     "l": 1
+    },
+    {
+     "q": "“주차장에 자동차가 세 ___ 있어요.” (Otoparkta üç araba var.) boşluğa gelecek sayma sözcüğü hangisidir?",
+     "o": [
+      "대",
+      "명",
+      "권",
+      "잔",
+      "장"
+     ],
+     "a": 0,
+     "e": "Araba, bisiklet, bilgisayar, buzdolabı gibi makine ve taşıtlar 대 ile sayılır: 자동차 세 대 = üç araba. 세 burada 셋 sayısının sayma sözcüğünden önceki kısalmış biçimidir. 명 insanları sayar (학생 세 명), 권 kitapları, 잔 fincan ya da bardakla içilenleri, 장 kâğıt ve bilet gibi yassı nesneleri. Yanlış sayma sözcüğü cümleyi anlamsız kılar; sınavda nesne türüyle eşleştirme sık sorulur.",
+     "l": 2
+    },
+    {
+     "q": "“50.000” sayısının Korece okunuşu hangisidir?",
+     "o": [
+      "오천",
+      "오십만",
+      "오백",
+      "오십",
+      "오만"
+     ],
+     "a": 4,
+     "e": "Korece büyük sayılar on bin (만) birimine göre okunur: 10.000 만, 50.000 = 5 × 10.000 = 오만. Türkçedeki 'elli bin' düşüncesiyle 오십 (50) ile 천 (bin) birleştirilmez; '오십천' diye bir sayı yoktur. 오천 5.000, 오백 500, 오십 50 demektir. 오십만 ise 50 × 10.000 = 500.000 eder. Para ve nüfus sorularında 만 tabanlı sistemi hızlı çevirmek gerekir.",
+     "l": 2
+    },
+    {
+     "q": "“삼백만” sayısının rakamla karşılığı hangisidir?",
+     "o": [
+      "300.000",
+      "3.000.000",
+      "30.000.000",
+      "3.000",
+      "30.000"
+     ],
+     "a": 1,
+     "e": "삼백만 = 삼백 (300) × 만 (10.000) = 3.000.000 (üç milyon). Korece büyük sayılar dört basamaklı gruplarla okunur: 만 = 10.000, 십만 = 100.000, 백만 = 1.000.000, 천만 = 10.000.000. 300.000 삼십만, 30.000.000 삼천만, 3.000 삼천, 30.000 삼만 olarak okunur. Hızlı çözüm: 만'ın önündeki sayıyı on binle çarpın.",
+     "l": 3
+    },
+    {
+     "q": "“작년” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "gelecek yıl",
+      "bu yıl",
+      "geçen yıl",
+      "geçen ay",
+      "her yıl"
+     ],
+     "a": 2,
+     "e": "작년 (昨年) geçen yıl demektir; 작 hecesi 'geçmiş, önceki' anlamı verir. Yıl bildiren zaman sözcükleri birlikte öğrenilmelidir: 재작년 iki yıl önce, 작년 geçen yıl, 올해 bu yıl, 내년 gelecek yıl, 매년 her yıl. 'Geçen ay' ise 지난달 ile anlatılır. Zaman ifadeleri çeviri sorularında fiilin zamanıyla birlikte kontrol edilir; yanlış zaman sözcüğü şıkkı geçersiz kılar.",
+     "l": 1
+    },
+    {
+     "q": "“가끔” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "bazen, ara sıra",
+      "her zaman, daima",
+      "sık sık",
+      "hiç",
+      "genellikle"
+     ],
+     "a": 0,
+     "e": "가끔 'bazen, ara sıra' anlamında bir sıklık zarfıdır: 가끔 영화를 봐요 = Ara sıra film izlerim. Sıklık zarfları sıralı biçimde öğrenilmelidir: 항상/늘 (her zaman) > 보통 (genellikle) > 자주 (sık sık) > 가끔 (bazen) > 거의 안 (neredeyse hiç) > 전혀 안 (hiç). 전혀 olumsuz yüklemle kullanılır. Çeldiriciler bu sıralamanın diğer basamaklarıdır.",
+     "l": 1
+    },
+    {
+     "q": "“전혀” zarfı aşağıdaki cümlelerin hangisinde doğru kullanılmıştır?",
+     "o": [
+      "저는 술을 전혀 마셔요.",
+      "저는 매일 전혀 운동해요.",
+      "그 영화는 전혀 재미있어요.",
+      "저는 술을 전혀 안 마셔요.",
+      "어제 전혀 많이 먹었어요."
+     ],
+     "a": 3,
+     "e": "전혀 'hiç, asla' anlamındadır ve yalnızca olumsuz yüklemle (안, -지 않다, 못, 없다, 모르다) kullanılır: 술을 전혀 안 마셔요 = hiç içki içmem. Diğer cümlelerin hepsinde yüklem olumludur, bu yüzden 전혀 ile uyuşmaz. Aynı olumsuz uyumu isteyen zarflar 별로 (pek), 아무도 (kimse) ve 결코 (asla)'dur. Ölçülen beceri: olumsuz kutuplu zarfların yüklemle uyumu.",
+     "l": 3
+    },
+    {
+     "q": "“배가 고팠어요. ___ 라면을 끓여 먹었어요.” boşluğa gelecek bağlaç hangisidir?",
+     "o": [
+      "그러나",
+      "그래서",
+      "그래도",
+      "그러면",
+      "그런데"
+     ],
+     "a": 1,
+     "e": "İki cümle arasında sebep-sonuç ilişkisi vardır: Acıkmıştım, bu yüzden ramen pişirip yedim. Korecede 'bu yüzden, o yüzden' anlamı 그래서 ile verilir. 그러나 'ancak', 그래도 'yine de' anlamıyla karşıtlık kurar. 그러면 'öyleyse, o hâlde' anlamıyla koşula dayalı bir sonuç ya da öneri bildirir. 그런데 'ama' ya da konu değiştirirken 'bu arada' anlamı taşır. Bağlaç seçiminde önce iki cümlenin mantıksal ilişkisi belirlenir.",
+     "l": 2
+    },
+    {
+     "q": "“비가 많이 와요. ___ 축구 경기는 계속해요.” (Yağmur çok yağıyor; yine de maç sürüyor.) boşluğa gelecek bağlaç hangisidir?",
+     "o": [
+      "그래서",
+      "그러면",
+      "그리고",
+      "그러니까",
+      "그래도"
+     ],
+     "a": 4,
+     "e": "Beklenene aykırı bir sonuç anlatılıyor: Yağmur yağıyor ama buna rağmen maç devam ediyor. 'Yine de, buna rağmen' anlamı 그래도 ile verilir. 그래서 ve 그러니까 sebep-sonuç bildirir; maçın yağmur yüzünden sürdüğünü söylemek mantıksızdır. 그러면 'o hâlde' anlamında bir çıkarım kurar. 그리고 yalnızca 've' ile ekleme yapar, karşıtlık bildirmez. Ölçülen beceri: karşıtlık ve sebep bağlaçlarının ayrımı.",
+     "l": 3
+    },
+    {
+     "q": "“실례합니다” ifadesi hangi durumda söylenir?",
+     "o": [
+      "Yemeğe başlamadan önce (afiyet olsun)",
+      "Bir başarıyı kutlarken (tebrikler)",
+      "Gece yatmadan önce (iyi geceler)",
+      "Dikkat çekerken (affedersiniz)",
+      "Biri hapşırınca (çok yaşa)"
+     ],
+     "a": 3,
+     "e": "실례합니다 (失禮) 'kabalık ediyorum' anlamından gelir; birine yol sorarken, birinin önünden geçerken ya da bir odaya girerken 'Affedersiniz, rahatsız ediyorum' demek için kullanılır. Yemeğe başlarken 잘 먹겠습니다, tebrik ederken 축하합니다, yatmadan önce 안녕히 주무세요 söylenir. Kore'de hapşırana özel bir kalıp yoktur. Ciddi bir hata için özür dilenirken 죄송합니다 tercih edilir.",
+     "l": 1
+    },
+    {
+     "q": "“여보세요” ifadesi en çok hangi durumda kullanılır?",
+     "o": [
+      "Telefonu açarken ya da telefonda seslenirken",
+      "Bir dükkândan çıkarken",
+      "Yemekten sonra teşekkür ederken",
+      "Biriyle ilk kez tanışırken",
+      "Bir hediyeyi alırken"
+     ],
+     "a": 0,
+     "e": "여보세요 telefonda 'Alo' anlamında kullanılır; ayrıca dikkati dağılmış birine 'Bakar mısınız, hey' diye seslenmek için de söylenebilir. Dükkândan çıkarken 안녕히 계세요, yemekten sonra 잘 먹었습니다, ilk tanışmada 처음 뵙겠습니다, hediye alınca 감사합니다 / 고맙습니다 denir. Kalıp ifadeler sınavda 'hangi durumda söylenir' biçiminde sorulur; ifade ile sosyal durumu eşleştirmek gerekir.",
+     "l": 1
+    },
+    {
+     "q": "“잘 먹었습니다” ifadesi ne zaman söylenir?",
+     "o": [
+      "Yemeğe başlamadan önce",
+      "Misafiri sofraya davet ederken",
+      "Yemek bittikten sonra",
+      "Yemek siparişi verirken",
+      "Birinin yemeğini beğenmediğinde"
+     ],
+     "a": 2,
+     "e": "잘 먹었습니다 geçmiş zaman eki -었- taşır: 'Güzelce yedim', yani yemek bittikten sonra ikram edene ya da hesabı ödeyene teşekkür edilir. Yemeğe başlamadan önce gelecek/niyet bildiren -겠- ile 잘 먹겠습니다 denir; zaman ekine dikkat etmeyen öğrenci ikisini karıştırır. Misafiri sofraya davet ederken 많이 드세요, sipariş verirken … 주세요 kalıbı kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "“눈이 많이 와서 길이 미끄러워요.” cümlesinde “눈” hangi anlamdadır?",
+     "o": [
+      "göz",
+      "kar",
+      "yağmur",
+      "rüzgâr",
+      "uyku"
+     ],
+     "a": 1,
+     "e": "눈 eş seslidir: 'göz' ve 'kar'. Anlam yüklemden çıkarılır: 오다 (gelmek) ile kullanılan doğa olayları yağış bildirir (비가 오다 yağmur yağmak, 눈이 오다 kar yağmak). Ayrıca kaygan yol (미끄럽다) karı doğrular: Çok kar yağdığı için yol kaygan. 'Göz' anlamı 눈이 아프다 (gözüm ağrıyor) gibi cümlelerde çıkar. Yağmur 비, rüzgâr 바람, uyku 잠 sözcükleriyle anlatılır.",
+     "l": 1
+    },
+    {
+     "q": "“강 위에 새 다리를 만들었어요.” cümlesinde “다리” hangi anlamdadır?",
+     "o": [
+      "köprü",
+      "bacak",
+      "yol",
+      "tünel",
+      "baraj"
+     ],
+     "a": 0,
+     "e": "다리 eş seslidir: 'bacak' ve 'köprü'. Bağlamda 강 위에 (nehrin üzerine) ve 만들었어요 (yaptılar) vardır; nehir üzerine yapılan şey köprüdür: Nehrin üzerine yeni bir köprü yaptılar. 'Bacak' anlamı 다리가 아파요 (bacağım ağrıyor) gibi beden bağlamında çıkar. Yol 길, tünel 터널, baraj 댐 sözcükleriyle anlatılır. Eş sesli sözcüklerde yüklem ve yer bildiren ekler anahtardır.",
+     "l": 2
+    },
+    {
+     "q": "“식사 후에 차를 한 잔 마셨어요.” cümlesinde “차” hangi anlamdadır?",
+     "o": [
+      "araba",
+      "kahve",
+      "meyve suyu",
+      "çay",
+      "maden suyu"
+     ],
+     "a": 3,
+     "e": "차 eş seslidir: 'araba' (車) ve 'çay' (茶). Bu cümlede 마시다 (içmek) fiili ve 한 잔 (bir fincan) sayma sözcüğü içilen bir şeyi gösterir: Yemekten sonra bir fincan çay içtim. 'Araba' anlamı 차를 타다 (arabaya binmek) ya da 차를 운전하다 gibi cümlelerde çıkar. Kahve 커피, meyve suyu 주스, maden suyu 탄산수 ile anlatılır.",
+     "l": 1
+    },
+    {
+     "q": "“오랫동안 고민했던 문제가 드디어 해결되었어요.” cümlesindeki “해결되다” fiilinin anlamı hangisidir?",
+     "o": [
+      "çözmek",
+      "ertelenmek",
+      "çözülmek",
+      "unutulmak",
+      "büyümek"
+     ],
+     "a": 2,
+     "e": "Çince kökenli bir isme 하다 eklenince etken, 되다 eklenince edilgen ya da kendiliğinden olma anlamı çıkar: 해결하다 çözmek, 해결되다 çözülmek. Öznesi 문제가 (sorun) olan cümlede 'Uzun süre kafa yorduğum sorun sonunda çözüldü' anlamı vardır. 'Çözmek' 하다 biçiminin anlamıdır ve nesne (문제를) isterdi. Ertelenmek 연기되다, unutulmak 잊히다, büyümek 커지다 ile anlatılır.",
+     "l": 3
+    },
+    {
+     "q": "“기술” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "bilim, fen",
+      "sanayi",
+      "araştırma",
+      "icat",
+      "teknik, teknoloji"
+     ],
+     "a": 4,
+     "e": "기술 (技術) bir işi yapma yöntemi, teknik ya da teknoloji demektir; 기술자 teknisyen, 과학 기술 bilim ve teknoloji anlamındadır. En güçlü tuzak 'bilim'dir; bunun karşılığı 과학'tır ve iki sözcük sık yan yana geçtiği için karıştırılır. Sanayi 산업, araştırma 연구, icat 발명 demektir. Bilim ve teknoloji metinlerinde bu dört sözcüğü ayırt etmek çeviriyi doğrudan etkiler.",
+     "l": 3
+    },
+    {
+     "q": "“결혼” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "evlilik",
+      "boşanma",
+      "doğum",
+      "tanışma",
+      "taşınma"
+     ],
+     "a": 0,
+     "e": "결혼 (結婚) evlilik demektir; 결혼하다 evlenmek, 결혼식 düğün (nikâh töreni) anlamındadır. Aile ve toplum konulu metinlerde karşıtı olan 이혼 (boşanma) ile birlikte geçer; bu yüzden boşanma en güçlü tuzaktır. Doğum 출생 ya da 출산, tanışma 만남, taşınma 이사 sözcükleriyle anlatılır. 혼 hecesi 'evlilik' anlamını taşır ve her iki sözcükte de bulunur.",
+     "l": 1
     }
    ]
   },

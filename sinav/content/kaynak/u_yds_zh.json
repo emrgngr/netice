@@ -540,6 +540,890 @@
      "a": 4,
      "e": "Resmî dilde bir işin kimin sorumluluğunda olduğunu bildirmek için 由 kullanılır: 由…负责 '… tarafından üstlenilir/… sorumludur'. 被 istenmeyen sonuç bildiren edilgenlik içindir ve 负责 ile kullanılmaz; 把 nesneyi işleme sokar ve burada özne-nesne ilişkisini bozar; 给 'için/e' ve 向 'e doğru' yön bildirir. 由 kalıbı yönetmelik, haber ve akademik metinlerde 'tarafından' çevirisinin en sık karşılığıdır.",
      "l": 3
+    },
+    {
+     "q": "他___把护照带来，所以没能登上飞机。",
+     "o": [
+      "不",
+      "别",
+      "没",
+      "不要",
+      "甭"
+     ],
+     "a": 2,
+     "e": "Geçmişte gerçekleşmemiş bir eylemin olumsuzu 没 ile yapılır ve olumsuzluk sözcüğü 把'dan ÖNCE gelir: 他没把护照带来. Cümlenin ikinci yarısı (没能登上飞机) olayın geçmişte kaldığını gösterir. 不 alışkanlık ya da istek olumsuzluğu bildirir ve tamamlanmış bir olayı anlatmaz; 别, 不要 ve 甭 yasaklama/uyarı bildirir ('getirme!'), bir olguyu aktarmaz. Kural: olumsuzluk + 把 + nesne + fiil + tümleç.",
+     "l": 1
+    },
+    {
+     "q": "请把这段中文翻译___土耳其语，下周一交给我。",
+     "o": [
+      "到",
+      "成",
+      "在",
+      "出",
+      "给"
+     ],
+     "a": 1,
+     "e": "Bir şeyi başka bir biçime dönüştürmeyi 把 + nesne + fiil + 成 + sonuç kalıbı anlatır: 把中文翻译成土耳其语 'Çinceyi Türkçeye çevirmek'. 成 burada 'hâline getirmek' anlamındaki sonuç öğesidir (换成, 改成, 写成). 到 yer ya da zaman noktasına ulaşmayı (送到学校), 在 bir yerde kalmayı (放在桌上), 给 alıcıyı (交给老师) bildirir; 出 ise 'ortaya çıkarmak' anlamındadır. Türkçedeki '-e çevirmek' 翻译到 diye kurulmaz.",
+     "l": 1
+    },
+    {
+     "q": "我已经把会议通知发___所有参会人员了，请大家查收邮件。",
+     "o": [
+      "向",
+      "对",
+      "跟",
+      "给",
+      "为"
+     ],
+     "a": 3,
+     "e": "把 cümlesinde fiilden sonra alıcıyı gösteren 给 öbeği gelebilir ve bu, fiilin 'çıplak kalmaması' koşulunu karşılar: 把通知发给参会人员. 向 ve 对 fiilden önce yön/hedef bildiren edatlardır (向老师请教, 对他说) ve 发 ile fiilden sonra kullanılmaz; 跟 'ile', 为 'için' anlamındadır ve alıcıyı fiil sonrasında belirtemez. Kalıp: 把 + nesne + 发/寄/交/送 + 给 + kişi.",
+     "l": 1
+    },
+    {
+     "q": "下列句子中，哪一句不能改成“把”字句？",
+     "o": [
+      "我知道这个消息。",
+      "我写完了作业。",
+      "他打破了杯子。",
+      "她洗干净了衣服。",
+      "我们搬走了桌子。"
+     ],
+     "a": 0,
+     "e": "把 cümlesi nesne üzerinde bir işlem yapılıp nesnenin durumunun değiştiğini anlatır. 知道 (bilmek) bir algı/durum fiilidir, nesneyi etkilemez; bu yüzden 我把这个消息知道了 yanlıştır. Diğer cümlelerde fiil nesneyi değiştirir ve sonuç tümleci taşır: 我把作业写完了, 他把杯子打破了, 她把衣服洗干净了, 我们把桌子搬走了. 知道, 认识, 喜欢, 有, 是, 觉得 gibi fiiller 把 ile kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "这一观点已为大多数学者___接受。",
+     "o": [
+      "被",
+      "把",
+      "给",
+      "而",
+      "所"
+     ],
+     "a": 4,
+     "e": "Yazı dilinde edilgenlik 为…所 + fiil kalıbıyla da kurulur: 为大多数学者所接受 'akademisyenlerin çoğunca kabul edilmiştir'. 为 faili, 所 ise fiilin edilgen okunacağını gösterir; bu kalıp özellikle akademik ve resmî metinlerde görülür ve olumsuz anlam zorunluluğu taşımaz. 被 zaten 为 ile aynı işlevi gördüğü için ikisi birlikte gelmez; 把 nesneyi öne alır, 给 alıcı bildirir, 而 bağlaçtır. YDS okuma metinlerinde 为…所 kalıbını tanımak önemlidir.",
+     "l": 3
+    },
+    {
+     "q": "经过多方努力，这个长期困扰居民的问题终于得到了___。",
+     "o": [
+      "问题",
+      "措施",
+      "方案",
+      "效果",
+      "解决"
+     ],
+     "a": 4,
+     "e": "Resmî dilde 得到 + iki heceli eylem ismi edilgen anlam verir: 得到解决 'çözüme kavuştu', 得到改善, 得到重视. Boşluğa bir eylem (解决) gelmelidir. 问题 zaten cümlenin öznesidir ve 'sorun soruna kavuştu' gibi saçma bir anlam çıkar; 措施 ve 方案 ise 采取措施, 制定方案 gibi başka fiillerle kullanılır. 效果 ancak 取得效果 ya da 产生效果 ile eşdizim kurar, 得到 ile doğal değildir.",
+     "l": 3
+    },
+    {
+     "q": "这部纪录片在国内外都___了观众的好评。",
+     "o": [
+      "受到",
+      "被",
+      "由",
+      "给予",
+      "发挥"
+     ],
+     "a": 0,
+     "e": "Olumlu bir değerlendirmeyi almak resmî Çincede 受到 + isim ile söylenir: 受到好评, 受到欢迎, 受到重视. 被 bir edattır ve ardından fiil gelmesi gerekir; ayrıca çoğunlukla istenmeyen sonuç bildirir, 被了好评 dil bilgisel değildir. 由 'tarafından (sorumluluk)' bildirir ve isimle biten cümle kurmaz; 给予 'vermek' anlamındadır ve yönü ters çevirir; 发挥 ise 作用/优势 ile eşdizim kurar.",
+     "l": 2
+    },
+    {
+     "q": "由于材料不全，他的签证申请___被批准。",
+     "o": [
+      "不了",
+      "没得",
+      "没有",
+      "别",
+      "不要"
+     ],
+     "a": 2,
+     "e": "被 cümlesinde olumsuzluk sözcüğü 被'dan önce gelir; gerçekleşmemiş bir sonuç 没(有) ile olumsuzlanır: 没有被批准 'onaylanmadı'. 不了 fiilden sonra gelen olanak tümlecidir ve 被'nın önüne konamaz; 没得 bu yapıda dil bilgisel değildir; 别 ve 不要 emir/yasak bildirir, bir başvurunun sonucunu aktarmaz. Kural: 没/不 + 被 + (fail) + fiil + tümleç.",
+     "l": 1
+    },
+    {
+     "q": "老师讲得太快了，我没听___他最后说的那句话。",
+     "o": [
+      "起来",
+      "清楚",
+      "得清楚",
+      "下去",
+      "过去"
+     ],
+     "a": 1,
+     "e": "听清楚 'net duymak' bir sonuç tümlecidir: eylem (dinlemek) + sonuç (netlik). Olumsuzu 没 ile kurulur: 没听清楚. 得清楚 olanak ya da derece yapısıdır ve 没 ile kullanılmaz; 听起来 'kulağa … geliyor' anlamındadır ve nesne almaz; 听下去 'dinlemeyi sürdürmek', 听过去 ise anlamsızdır. Sonuç tümleçleri geçmişte gerçekleşmeyen sonuçta 没 ile, olanaksızlıkta 不 ile (听不清楚) olumsuzlanır.",
+     "l": 1
+    },
+    {
+     "q": "这些生词你一定要记___，明天上课要听写。",
+     "o": [
+      "起",
+      "开",
+      "出",
+      "住",
+      "去"
+     ],
+     "a": 3,
+     "e": "记住 'akılda tutmak, ezberlemek' sonuç tümlecidir: 住 bir şeyin yerinde sabitlenmesini bildirir (记住, 站住, 抓住). 记起 'hatırlamak' anlamındadır (记起来) ve 'unutmayın, ezberleyin' bağlamına uymaz; 记开, 记出 ve 记去 Çincede doğal öbekler değildir. Dikte (听写) bağlamı, kelimelerin kalıcı olarak akılda tutulması gerektiğini gösterir.",
+     "l": 1
+    },
+    {
+     "q": "他今天___很累，是不是昨天晚上没睡好？",
+     "o": [
+      "看起来",
+      "看出来",
+      "看下去",
+      "看过来",
+      "看下来"
+     ],
+     "a": 0,
+     "e": "看起来 + sıfat 'görünüşe göre, … görünüyor' anlamını verir: 他看起来很累. Bu, 起来'nın 'değerlendirme/izlenim' bildiren mecazi kullanımıdır (听起来, 闻起来). 看出来 bir şeyi 'fark etmek, anlamak' demektir ve nesne ister (我看出来他很累); 看下去 'izlemeyi sürdürmek', 看过来 'bu yana bakmak', 看下来 ise 'baştan sona okuyup bitirmek' anlamındadır ve 很累 ile doğrudan birleşmez.",
+     "l": 2
+    },
+    {
+     "q": "虽然他一直在笑，但我还是___他心里很难过。",
+     "o": [
+      "看起来",
+      "看得出来",
+      "看上来",
+      "看下去",
+      "看过去"
+     ],
+     "a": 1,
+     "e": "Görünüşün ardındaki gerçeği 'fark edebilmek' 看出来 ile anlatılır; araya 得 girerek olanak tümleci olur: 看得出来 'fark edebiliyorum'. Nesne olarak bir cümle (他心里很难过) alabilir. 看起来 izlenim bildirir ve öznesi gözlenen kişidir (他看起来很难过), 我 öznesiyle bu yapı kurulmaz; 看上来, 看下去 ve 看过去 bu anlamı vermez. 看起来 ile 看出来 ayrımı YDS'de sık ölçülür.",
+     "l": 3
+    },
+    {
+     "q": "老师一走进教室，吵闹的学生们马上安静了___。",
+     "o": [
+      "起来",
+      "下去",
+      "上来",
+      "下来",
+      "出来"
+     ],
+     "a": 3,
+     "e": "Hareketli ya da gürültülü bir durumdan sakin bir duruma geçiş 下来 ile anlatılır: 安静下来, 冷静下来, 慢下来. Bu, 下来'nın 'azalma, durulma' mecazi anlamıdır. 起来 ise tersine bir hareketlenmenin başlamasını bildirir (热闹起来, 笑起来); 下去 süregelen bir durumun devamını (坚持下去), 上来 ve 出来 ise yukarı/dışarı yönünü bildirir. Sıfat + 下来 = sakinleşme; sıfat + 起来 = canlanma.",
+     "l": 2
+    },
+    {
+     "q": "作文里的错别字，请你看完以后及时改___。",
+     "o": [
+      "起来",
+      "下去",
+      "出去",
+      "上去",
+      "过来"
+     ],
+     "a": 4,
+     "e": "改过来 'yanlışı düzeltip doğru hâle döndürmek' demektir; 过来 burada 'normal ya da doğru duruma dönme' mecazi anlamını taşır (醒过来 kendine gelmek, 改过来 düzeltmek). 改起来 'düzeltmeye başlamak' ya da 'düzeltmesi (zor/kolay)' anlamında kullanılır; 改下去 'düzeltmeyi sürdürmek' olur ve 及时 ile uyuşmaz; 改出去 ve 改上去 anlamsızdır. YDS'de 过来/过去 çiftinin mecazi anlamları sık sorulur.",
+     "l": 3
+    },
+    {
+     "q": "你别停，接着说___，大家都在认真听呢。",
+     "o": [
+      "下来",
+      "起来",
+      "下去",
+      "过去",
+      "出来"
+     ],
+     "a": 2,
+     "e": "Başlamış bir eylemi sürdürmek 下去 ile anlatılır: 说下去 'konuşmaya devam et', 坚持下去, 活下去. 接着 (ardından, devam ederek) de süreklilik anlamını destekler. 说下来 'sözlü olarak tamamlamak' gibi anlaşılır ve doğal değildir; 说起来 'sözü açılmışken' ya da 'konuşmaya başlamak' anlamındadır; 说过去 ve 说出来 'ağzından çıkarmak' anlamına gelir ve 'durma' bağlamına uymaz.",
+     "l": 1
+    },
+    {
+     "q": "比赛结束了，请大家把场地上的器材收___。",
+     "o": [
+      "出来",
+      "起来",
+      "过去",
+      "下去",
+      "上来"
+     ],
+     "a": 1,
+     "e": "Ortalıkta duran eşyaları toplayıp kaldırmak 收起来 ile söylenir: 起来 burada 'bir araya toplama, gizleme/saklama' mecazi anlamını taşır (收起来, 藏起来, 包起来). 收出来 ve 收过去 doğal değildir; 收下去 'kabul etmeye devam etmek' gibi anlamsız bir okuma doğurur; 收上来 ise 'öğrencilerden ödevleri toplamak' gibi aşağıdan yukarıya toplamada kullanılır ve sahadaki malzemeye uymaz.",
+     "l": 2
+    },
+    {
+     "q": "电影七点开始，现在才六点半，我们打车去还___。",
+     "o": [
+      "来得及",
+      "来不及",
+      "赶不上",
+      "不能来",
+      "没来得及"
+     ],
+     "a": 0,
+     "e": "Saat 6.30, film 7'de ve taksiyle gidilecek: zaman yetiyor. Bunu olanak tümlecinin olumlusu 来得及 'yetişebiliriz, vakit var' anlatır. 来不及 ve 赶不上 tam tersini, yani yetişememeyi bildirir ve 才 (henüz) ile çelişir; 不能来 izin/kural olumsuzluğudur; 没来得及 geçmişte 'fırsat bulamadım' demektir ve gelecek planına uymaz. 才 + erken saat, olumlu olanak tümlecinin ipucudur.",
+     "l": 3
+    },
+    {
+     "q": "这套房子太贵了，像我们这样的普通家庭根本___。",
+     "o": [
+      "买不到",
+      "不能买",
+      "没买得起",
+      "买不了起",
+      "买不起"
+     ],
+     "a": 4,
+     "e": "Parası yetmediği için alamamak 买不起 ile söylenir: 起 olanak tümlecinde 'maddi gücü yetmek' anlamı taşır (买不起, 住不起, 看不起病). 买不到 ise ürün bulunamadığı için (tükenmiş) alamamaktır ve 太贵 bağlamına uymaz; 不能买 kural ya da izin bildirir; 没买得起 ve 买不了起 dil bilgisel değildir. 买不起 / 买不到 ayrımı Türk öğrencilerin sık karıştırdığı bir noktadır.",
+     "l": 3
+    },
+    {
+     "q": "医生说他的胃不太好，这几天___吃辣的东西。",
+     "o": [
+      "不会",
+      "不肯",
+      "没能",
+      "不能",
+      "不了"
+     ],
+     "a": 3,
+     "e": "Doktorun koyduğu bir yasak söz konusu; kural ya da izin olumsuzluğu 不能 ile anlatılır: 不能吃辣的 'acı yememeli/yiyemez'. 吃不了 gibi olanak tümleci koşulların elvermemesini bildirir, ama burada boşluk fiilden öncedir. 不会 'bilmemek' ya da 'olmayacak' tahminidir; 不肯 'istememek, yanaşmamak' anlamındadır ve doktor yasağıyla uyuşmaz; 没能 geçmiş başarısızlıktır; 不了 fiilden önce gelemez.",
+     "l": 1
+    },
+    {
+     "q": "下列句子中，哪一句语序正确？",
+     "o": [
+      "她弹钢琴得非常好。",
+      "她弹得钢琴非常好。",
+      "她弹钢琴弹得非常好。",
+      "她非常好弹钢琴得。",
+      "她弹钢琴非常得好。"
+     ],
+     "a": 2,
+     "e": "Derece tümleci (V + 得 + değerlendirme) nesne aldığında fiil tekrarlanır: 弹钢琴弹得非常好; ya da nesne öne alınır: 她钢琴弹得非常好. 得 her zaman doğrudan fiilin arkasına gelir, nesnenin arkasına gelmez; bu yüzden 弹钢琴得 yanlıştır. 弹得钢琴 nesneyi 得'den sonra koyar; diğer iki dizilişte 非常 ve 得 yanlış yerdedir. Türk öğrenciler sıklıkla 'V + O + 得' hatası yapar.",
+     "l": 1
+    },
+    {
+     "q": "___天气多么恶劣，救援人员___坚持在现场工作。",
+     "o": [
+      "因为…所以",
+      "只有…才",
+      "虽然…也",
+      "如果…才",
+      "不管…都"
+     ],
+     "a": 4,
+     "e": "Birinci yarıda 多么 (ne kadar) soru sözcüğü var: 'Hava ne kadar kötü olursa olsun, kurtarma ekipleri sahada çalışmayı sürdürüyor.' Koşul ne olursa olsun sonucun değişmediğini 不管/无论 + soru sözcüğü … 都 kalıbı verir. 因为…所以 neden bildirir ve 多么 ile kurulmaz; 只有…才 tek koşul bildirir; 虽然 gerçek bir olguyla 但是/却 ister, 也 ile eşleşmez; 如果 ise 就 ile eşleşir.",
+     "l": 1
+    },
+    {
+     "q": "___你按时提交全部材料，我们___会在一周内给你答复。",
+     "o": [
+      "只要…就",
+      "虽然…但是",
+      "即使…也",
+      "无论…都",
+      "既然…也"
+     ],
+     "a": 0,
+     "e": "Anlam: 'Bütün belgeleri zamanında teslim etmen yeterli, bir hafta içinde yanıt veririz.' Yeterli koşul 只要…就 ile kurulur. 虽然…但是 zıtlık bildirir ve 'teslim ettin ama yanıt vereceğiz' gibi anlamsız bir ilişki kurar; 即使…也 '-se bile' anlamıyla yanıtın teslimden bağımsız olduğunu ima eder; 无论 soru sözcüğü ya da seçenek ister; 既然 ise 就 ile eşleşir, 也 ile değil.",
+     "l": 1
+    },
+    {
+     "q": "___你已经决定出国留学，___应该早点儿开始准备语言考试。",
+     "o": [
+      "即使…也",
+      "既然…就",
+      "不管…都",
+      "不但…而且",
+      "宁可…也不"
+     ],
+     "a": 1,
+     "e": "Birinci yarı zaten gerçekleşmiş bir kararı öncül olarak alıyor, ikinci yarı bundan bir sonuç/öneri çıkarıyor: 'Madem yurt dışında okumaya karar verdin, dil sınavına erkenden hazırlanmalısın.' Bu ilişki 既然…就 ile kurulur. 即使…也 varsayımsal ödünleme, 不管…都 soru sözcüğü ister; 不但…而且 iki bilgiyi ekler, öneri bildirmez; 宁可…也不 bir tercihi reddetmeyi anlatır.",
+     "l": 2
+    },
+    {
+     "q": "___这种药效果很好，___有不少副作用，医生一般不建议长期服用。",
+     "o": [
+      "因为…所以",
+      "只要…就",
+      "尽管…却",
+      "既然…就",
+      "如果…就"
+     ],
+     "a": 2,
+     "e": "İlaç etkili, buna karşın yan etkileri var: iki bilgi birbirine karşıttır. Gerçek bir olguya rağmen beklenmedik bir durum 尽管…却/但是 ile anlatılır. 因为…所以 'etkili olduğu için yan etkisi var' gibi mantıksız bir neden-sonuç kurar; 只要…就 ve 如果…就 koşul bildirir; 既然…就 öncülden doğal bir sonuç çıkarır. İkinci yarıdaki 却 zıtlık işaretidir ve 尽管/虽然 ile eşleşir.",
+     "l": 2
+    },
+    {
+     "q": "他___到家___打开电脑查看工作邮件，一刻也不休息。",
+     "o": [
+      "又…又",
+      "越…越",
+      "既…也",
+      "一…就",
+      "边…边"
+     ],
+     "a": 3,
+     "e": "İki eylemin hemen ardı ardına gelmesi 一 A 就 B kalıbıyla anlatılır: 'Eve varır varmaz bilgisayarı açıp e-postalara bakıyor.' 一刻也不休息 ifadesi de aralıksız ardışıklığı vurgular. 又…又 ve 既…也 iki niteliği yan yana koyar; 越…越 orantılı artış bildirir; 边…边 eşzamanlı ve süren iki eylem içindir, 'eve varmak' gibi anlık bir eylemle kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "随着年龄的增长，他对中国传统文化___感兴趣了。",
+     "o": [
+      "越来越",
+      "越越",
+      "更加越",
+      "一直越",
+      "越来"
+     ],
+     "a": 0,
+     "e": "Zamanla artan bir değişim 越来越 + sıfat/fiil ile anlatılır: 越来越感兴趣 'gittikçe daha çok ilgi duyuyor'. 随着 (… ile birlikte) ve cümle sonundaki 了 da bir değişim bildirir. 越越 eksik biçimdir; 越 tek başına ancak 越 A 越 B kalıbında iki kez ve iki ayrı öğenin önünde kullanılır. 更加越 ve 一直越 iki zarfı yanlışça birleştirir; 越来 ise kalıbı yarım bırakır.",
+     "l": 1
+    },
+    {
+     "q": "请在表格上留下您的联系方式，___我们及时与您联系。",
+     "o": [
+      "以免",
+      "何况",
+      "以便",
+      "甚至",
+      "尚且"
+     ],
+     "a": 2,
+     "e": "İkinci yarı, bilgi bırakmanın olumlu amacını bildiriyor: 'sizinle zamanında iletişime geçebilelim diye'. Olumlu amaç 以便 ile kurulur ve genellikle cümlenin ikinci yarısının başına gelir. 以免 olumsuz amaç bildirir ('iletişime geçmeyelim diye' gibi ters bir anlam çıkar); 何况 'kaldı ki', 甚至 'hatta', 尚且 'bile' anlamındadır ve amaç bildirmez. 以便–以免 ayrımı YDS'nin klasik çeldiricisidir.",
+     "l": 2
+    },
+    {
+     "q": "该公司改进了生产技术，___大大降低了生产成本。",
+     "o": [
+      "以免",
+      "从而",
+      "何况",
+      "否则",
+      "不如"
+     ],
+     "a": 1,
+     "e": "Teknoloji iyileştirmesinin doğal sonucu maliyetin düşmesidir: 'böylece maliyeti büyük ölçüde düşürdü'. Bir eylemin ardından gelen sonucu ya da ulaşılan hedefi resmî dilde 从而 bildirir ve aynı özneyi sürdürür. 以免 olumsuz amaç, 否则 'aksi hâlde', 不如 '… daha iyi' anlamındadır; 何况 ise 'kaldı ki' diyerek daha güçlü bir örnek ekler. 从而 özellikle akademik metinlerde sık geçen bir sonuç bağlacıdır.",
+     "l": 3
+    },
+    {
+     "q": "你最好现在就出发，___会错过最后一班地铁。",
+     "o": [
+      "因此",
+      "何况",
+      "于是",
+      "否则",
+      "以便"
+     ],
+     "a": 3,
+     "e": "Birinci yarı bir öneri, ikinci yarı öneri yerine getirilmezse olacak olumsuz sonuç: 'Hemen yola çık, yoksa son metroyu kaçırırsın.' 'Aksi hâlde, yoksa' anlamı 否则 (= 不然) ile verilir. 因此 ve 于是 gerçekleşmiş bir sonucu bildirir ve öneriyle çelişir: çıkmak metroyu kaçırmaya neden olmaz. 以便 olumlu amaç bildirir ve 'kaçırasın diye' gibi saçma bir anlam üretir; 何况 'kaldı ki' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "___只有百分之一的希望，医生们___不会放弃抢救。",
+     "o": [
+      "只有…才",
+      "因为…所以",
+      "不是…就是",
+      "除非…否则",
+      "哪怕…也"
+     ],
+     "a": 4,
+     "e": "Anlam: 'Yalnızca yüzde bir umut olsa bile doktorlar müdahaleden vazgeçmez.' Uç bir varsayıma rağmen sonucun değişmediğini 哪怕/即使…也 bildirir; 哪怕 konuşma diline daha yakındır ve 'en kötü durum bile' tonunu güçlendirir. 只有…才 zorunlu koşul kurar ve cümlede zaten 只有 bulunduğundan anlamsızlaşır; 因为…所以 umudun azlığını vazgeçmemenin nedeni yapar; 不是…就是 seçenek, 除非…否则 '-medikçe' bildirir.",
+     "l": 2
+    },
+    {
+     "q": "他这次没通过考试，___因为不够聪明，___因为准备的时间太少。",
+     "o": [
+      "不仅…而且",
+      "或者…或者",
+      "与其…不如",
+      "不是…而是",
+      "一边…一边"
+     ],
+     "a": 3,
+     "e": "Konuşmacı yanlış bir nedeni reddedip doğrusunu veriyor: 'Zeki olmadığı için değil, hazırlık süresi az olduğu için.' Bu düzeltme ilişkisi 不是 A，而是 B ile kurulur. 不仅…而且 iki nedeni birlikte kabul eder ve 'hem zeki değil hem az çalıştı' anlamı çıkar; 或者…或者 belirsiz seçenek sunar; 与其…不如 tercih bildirir; 一边…一边 eşzamanlı eylem içindir ve neden bildirmez.",
+     "l": 2
+    },
+    {
+     "q": "周末他___在图书馆看书，___在实验室做实验，很少休息。",
+     "o": [
+      "不是…而是",
+      "不是…就是",
+      "既然…就",
+      "只有…才",
+      "虽然…但是"
+     ],
+     "a": 1,
+     "e": "Anlam: 'Hafta sonları ya kütüphanede kitap okur ya laboratuvarda deney yapar, pek dinlenmez.' İki olasılıktan birinin mutlaka gerçekleştiğini 不是 A 就是 B bildirir. Görünüşte çok benzeyen 不是…而是 ise birini reddedip ötekini onaylar ('kütüphanede değil laboratuvarda') ve 很少休息 ile kurulan 'hep meşgul' anlamını vermez. 既然…就, 只有…才 ve 虽然…但是 bu bağlama uymaz.",
+     "l": 3
+    },
+    {
+     "q": "这个问题___专业人员___说不清楚，更不用说我们这些外行了。",
+     "o": [
+      "不但…而且",
+      "虽然…可是",
+      "如果…就",
+      "因为…所以",
+      "连…都"
+     ],
+     "a": 4,
+     "e": "Cümle uç bir örnek veriyor: 'Bu sorunu uzmanlar bile açıklayamıyor, bizim gibi meslek dışı insanları hiç söyleme.' '… bile' anlamı 连 X 都/也 ile kurulur ve ardından 更不用说 ya da 何况 ile daha zayıf örneğe geçilir. 不但…而且 ekleme yapar, uç örnek vurgulamaz; 虽然…可是 zıtlık, 如果…就 koşul, 因为…所以 neden bildirir. 更不用说 ifadesi 连…都 için güçlü bir ipucudur.",
+     "l": 1
+    },
+    {
+     "q": "这种训练成年人___难以坚持，何况是几岁的孩子呢？",
+     "o": [
+      "尚且",
+      "何况",
+      "而且",
+      "并且",
+      "况且"
+     ],
+     "a": 0,
+     "e": "Kalıp: A 尚且 + yüklem，何况 B 呢 'A bile böyleyken B'yi düşün'. 尚且 güçlü örneğin (yetişkin) arkasına, yüklemin önüne gelir: 成年人尚且难以坚持. İkinci yarıda zaten 何况 bulunduğundan boşluğa tekrar 何况 konamaz. 而且 ve 并且 düz ekleme bağlaçlarıdır, 'bile' vurgusu taşımaz; 况且 yeni bir gerekçe ekler ve yüklemden önce bu konumda kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "这个山村交通不便，很多老人___一辈子都没有去过县城。",
+     "o": [
+      "何况",
+      "尚且",
+      "甚至",
+      "以免",
+      "否则"
+     ],
+     "a": 2,
+     "e": "Cümle, ulaşım güçlüğünün vardığı uç noktayı ekliyor: 'Birçok yaşlı hatta ömründe bir kez bile ilçe merkezine gitmemiş.' Bir önceki bilgiyi daha ileri bir örnekle güçlendirmeyi 甚至 sağlar. 何况 ve 尚且 iki parçalı karşılaştırma kalıbının (尚且…何况) yarısıdır ve burada eşleri yoktur; 以免 olumsuz amaç, 否则 'aksi hâlde' anlamındadır ve anlamı bozar.",
+     "l": 2
+    },
+    {
+     "q": "我本来打算去参加那场讲座，___临时有事没去成。",
+     "o": [
+      "并且",
+      "而且",
+      "于是",
+      "何况",
+      "却"
+     ],
+     "a": 4,
+     "e": "本来 (aslında, başta) bir planı bildiriyor; plan gerçekleşmedi. Beklentiyle çelişen sonucu 却 (ya da 但是/可是) bağlar: 却临时有事没去成 'ama son anda bir işim çıktı, gidemedim'. 并且 ve 而且 aynı yönde bilgi ekler; 于是 planın doğal sonucunu bildirir ve 'bu yüzden işim çıktı' gibi mantıksız bir okuma doğurur; 何况 ise 'kaldı ki' anlamındadır. 本来…却 kalıbı YDS'de sık görülür.",
+     "l": 2
+    },
+    {
+     "q": "下列句子中，关联词使用正确的一项是：",
+     "o": [
+      "只要努力学习，才能通过考试。",
+      "只有努力学习，才能通过考试。",
+      "除非努力学习，就能通过考试。",
+      "无论努力学习，都能通过考试。",
+      "即使努力学习，就能通过考试。"
+     ],
+     "a": 1,
+     "e": "Bağlaç çiftlerinin ikinci yarısı sabittir: 只有…才, 只要…就, 无论 + soru sözcüğü/seçenek…都, 即使…也. Doğru cümle 只有 ile 才'yı eşleştirir. 只要 ile 才, 即使 ile 就 eşleşmez; 除非 ise 否则 ya da 才 ile kurulur, 就 ile değil; 无论 'ne olursa olsun' anlamında bir soru sözcüğü veya 好不好 gibi seçenek ister. Bu tür sorularda ikinci yarıdaki zarfı kontrol etmek en hızlı yoldur.",
+     "l": 2
+    },
+    {
+     "q": "他___选择留在家乡工作，___想照顾年迈的父母。",
+     "o": [
+      "之所以…是因为",
+      "因为…所以",
+      "虽然…但是",
+      "只要…就",
+      "由于…因而"
+     ],
+     "a": 0,
+     "e": "Önce sonuç (memlekette kalmayı seçmesi), ardından nedeni veriliyor: 'Memlekette çalışmayı seçmesinin nedeni yaşlı anne babasına bakmak istemesidir.' Sonucu önce, nedeni sonra veren kalıp 之所以 A，是因为 B'dir. 因为…所以 ve 由于…因而 nedeni önce koyar; bu cümlede ise kalmayı seçmek anne babaya bakma isteğinin nedeni gibi ters bir ilişki kurulur. 虽然…但是 zıtlık, 只要…就 koşul bildirir.",
+     "l": 3
+    },
+    {
+     "q": "他___少睡几个小时，___把这篇论文按时完成。",
+     "o": [
+      "与其…不如",
+      "不管…都",
+      "宁可…也要",
+      "一边…一边",
+      "因为…所以"
+     ],
+     "a": 2,
+     "e": "Konuşmacı bir bedeli (daha az uyumak) göze alarak bir hedefe ulaşmak istiyor: 宁可 A 也要 B 'A'ya katlanırım, yeter ki B olsun'. 宁可…也不 bir şeyi reddetmeyi, 宁可…也要 ise ne pahasına olursa olsun yapmayı bildirir. 与其…不如 iki seçeneği karşılaştırıp ikincisini önerir; 不管…都 soru sözcüğü ister; 一边…一边 eşzamanlı iki eylem içindir; 因为…所以 uykuyu azaltmayı tezin nedeni yapar.",
+     "l": 3
+    },
+    {
+     "q": "这家餐厅离我们太远了，___今天又下着雨，我们还是在附近吃吧。",
+     "o": [
+      "尚且",
+      "否则",
+      "以免",
+      "况且",
+      "于是"
+     ],
+     "a": 3,
+     "e": "Konuşmacı önce bir gerekçe (lokanta uzak) veriyor, sonra buna ikinci bir gerekçe ekliyor: 'üstelik bugün yağmur da yağıyor'. Ek gerekçe sunan bağlaç 况且'dır ve genellikle 又, 也 ile birlikte kullanılır. 尚且 '… bile' anlamında 何况 ile eşleşen kalıbın yarısıdır; 否则 'aksi hâlde', 以免 '-mesin diye' anlamındadır; 于是 ise bir sonucu bildirir ve yağmuru uzaklığın sonucu yapar.",
+     "l": 2
+    },
+    {
+     "q": "这款手机___轻便___耐用，很受年轻人欢迎。",
+     "o": [
+      "既…又",
+      "越…越",
+      "一…就",
+      "不是…就是",
+      "或者…或者"
+     ],
+     "a": 0,
+     "e": "Telefonun aynı anda iki olumlu niteliğe sahip olduğu anlatılıyor: 'hem hafif hem dayanıklı'. İki niteliği birlikte bildiren kalıp 既 A 又 B'dir (又…又 ile aynı işlev). 越…越 orantılı değişim, 一…就 ardışık eylem bildirir; 不是…就是 'ya o ya bu' diyerek niteliklerden yalnız birinin geçerli olduğunu ima eder; 或者…或者 de seçenek sunar ve ürün tanıtımına uymaz.",
+     "l": 1
+    },
+    {
+     "q": "下列句子中，哪一句是正确的？",
+     "o": [
+      "无论天气很好，我们都要按计划出发。",
+      "无论天气好不好，我们都要按计划出发。",
+      "无论天气好不好，我们就要按计划出发。",
+      "无论天气好坏，我们才按计划出发。",
+      "天气无论很好，我们都要按计划出发。"
+     ],
+     "a": 1,
+     "e": "无论/不管 'ne olursa olsun' anlamı taşıdığı için ardından bir soru sözcüğü, bir seçenek (好不好, 好坏) ya da 多么 gibi bir belirsizlik gelmelidir; ikinci yarıda ise 都 ya da 也 bulunur. 无论天气很好 bu koşulu sağlamaz, çünkü 很好 tek ve belirli bir durumdur. 就 ve 才 无论 ile eşleşmez. Türk öğrenciler '-se de' anlamını 无论 ile çevirirken soru öğesini sık sık unutur.",
+     "l": 3
+    },
+    {
+     "q": "这___大桥全长三千多米，是该市的标志性建筑。",
+     "o": [
+      "张",
+      "台",
+      "辆",
+      "块",
+      "座"
+     ],
+     "a": 4,
+     "e": "Köprü, dağ, bina, kule, şehir gibi büyük ve yerinde sabit duran yapılar 座 ile sayılır: 一座大桥, 一座山, 一座城市. 张 düz nesneler (kâğıt, masa, bilet), 台 makine ve cihazlar, 辆 taşıtlar, 块 parça hâlindeki şeyler (taş, saat, para birimi) içindir. 标志性建筑 (simge yapı) ifadesi de büyük ve sabit bir yapıdan söz edildiğini gösterir.",
+     "l": 1
+    },
+    {
+     "q": "实验室上个月新购置了两___电子显微镜。",
+     "o": [
+      "座",
+      "副",
+      "台",
+      "篇",
+      "场"
+     ],
+     "a": 2,
+     "e": "Makine, cihaz ve elektronik aletler 台 ile sayılır: 一台电脑, 一台显微镜, 一台机器. 座 büyük sabit yapılar (köprü, bina), 副 takım oluşturan nesneler (gözlük, eldiven), 篇 yazılı metinler (makale, tez), 场 olay ve gösteriler (maç, yağmur, konser) içindir. 购置 (satın alıp edinmek) resmî bir fiildir ve genellikle cihaz ve donanım için kullanılır; bu da 台'yı destekler.",
+     "l": 1
+    },
+    {
+     "q": "请把这___申请表填好以后交到办公室。",
+     "o": [
+      "篇",
+      "封",
+      "幅",
+      "份",
+      "项"
+     ],
+     "a": 3,
+     "e": "Belge, form, rapor, gazete ve sözleşme gibi bir 'nüsha' olarak düşünülen kâğıt işleri 份 ile sayılır: 一份申请表, 一份报告, 一份合同. 篇 makale ya da deneme gibi içerik olarak bütün metinler, 封 mektuplar, 幅 resim ve tablolar, 项 politika, görev ve araştırma gibi soyut kalemler içindir. Form doldurulup teslim edilen bir nüshadır; bu yüzden 份 en uygun ölçü sözcüğüdür.",
+     "l": 2
+    },
+    {
+     "q": "昨天下午突然下了一___大雨，足球比赛不得不推迟。",
+     "o": [
+      "条",
+      "台",
+      "份",
+      "场",
+      "座"
+     ],
+     "a": 3,
+     "e": "Başlayıp biten olaylar ve doğa olayları 场 ile sayılır: 一场大雨, 一场比赛, 一场演出, 一场战争. 条 uzun ve ince şeyler ile haber/öneri, 台 makineler, 份 belgeler ve porsiyonlar, 座 büyük yapılar içindir. 大雨 burada bir süre yağıp dinen bir olay olarak düşünülür. YDS'de 场'nın hem yağmur hem maç için kullanılabildiğini bilmek, cümlede iki ayrı yerde ipucu verir.",
+     "l": 1
+    },
+    {
+     "q": "博物馆里展出了一___明代的山水画，吸引了很多参观者。",
+     "o": [
+      "副",
+      "篇",
+      "本",
+      "首",
+      "幅"
+     ],
+     "a": 4,
+     "e": "Resim, tablo, harita ve hat sanatı eserleri 幅 (fú) ile sayılır: 一幅画, 一幅地图. Okunuşu çok yakın olan 副 (fù) ise gözlük, eldiven gibi takım oluşturan nesneler içindir ve Türk öğrencilerin sık karıştırdığı çifttir. 篇 yazılı metinler, 本 ciltli kitaplar, 首 şiir ve şarkılar için kullanılır. 山水画 (manzara resmi) bir tablodur; doğru ölçü sözcüğü 幅'dır.",
+     "l": 2
+    },
+    {
+     "q": "这___大学有一百多年的历史，培养了许多优秀的科学家。",
+     "o": [
+      "台",
+      "所",
+      "副",
+      "场",
+      "篇"
+     ],
+     "a": 1,
+     "e": "Okul, üniversite, hastane gibi kurumlar 所 ile sayılır: 一所大学, 一所医院, 一所学校. 台 makine, 副 takım hâlindeki nesneler, 场 olay ve gösteriler, 篇 yazılı metinler içindir ve bir kurumu sayamaz. 所 aynı zamanda 研究所 (araştırma enstitüsü) gibi sözcüklerin de parçasıdır. Akademik metinlerde 一所大学, 一家公司, 一个机构 ayrımını bilmek kelime sorularında işe yarar.",
+     "l": 2
+    },
+    {
+     "q": "发生事故以后，公司应当___相应的法律责任。",
+     "o": [
+      "采取",
+      "发挥",
+      "承担",
+      "满足",
+      "实现"
+     ],
+     "a": 2,
+     "e": "责任 (sorumluluk) ismiyle kalıplaşmış fiil 承担'dır: 承担责任 'sorumluluk üstlenmek', 承担费用 'masrafı üstlenmek'. 采取 措施/行动 ile, 发挥 作用/优势 ile, 满足 需求/要求 ile, 实现 目标/梦想 ile eşdizim kurar. 负责 da 'sorumlu olmak' demektir ama nesne olarak 责任 almaz (负责这项工作). YDS kelime sorularında fiili ismiyle birlikte ezberlemek en güvenli yoldur.",
+     "l": 2
+    },
+    {
+     "q": "随着人口老龄化，许多国家都___着劳动力短缺的挑战。",
+     "o": [
+      "面临",
+      "引起",
+      "产生",
+      "促进",
+      "达到"
+     ],
+     "a": 0,
+     "e": "挑战 (meydan okuma, zorluk), 困难 ve 危机 isimleri 面临 ile eşdizim kurar: 面临挑战 'zorlukla karşı karşıya kalmak'. 着 eki de süregelen bir durumu bildirir. 引起 dikkat ya da tartışmaya yol açmak (引起注意), 产生 etki ve sonuç doğurmak (产生影响), 促进 gelişmeyi hızlandırmak (促进发展), 达到 ölçülebilir bir düzeye ulaşmak (达到标准) içindir. 'Ülkeler zorluğu doğuruyor' anlamı bağlama uymaz.",
+     "l": 3
+    },
+    {
+     "q": "这项新规定一公布，就在网上___了广泛的争议。",
+     "o": [
+      "采取",
+      "实现",
+      "引起",
+      "提高",
+      "满足"
+     ],
+     "a": 2,
+     "e": "争议 (tartışma), 注意, 关注, 重视 gibi tepki bildiren isimler 引起 ile eşdizim kurar: 引起争议 'tartışmaya yol açmak'. 一…就 kalıbı da düzenlemenin açıklanır açıklanmaz bir tepki doğurduğunu gösterir. 采取 措施 ile, 实现 目标 ile, 提高 水平 ile, 满足 需求 ile kullanılır ve hiçbiri 争议'yi nesne olarak almaz. 广泛 (geniş çaplı) de 引起广泛关注/争议 kalıbında sık geçer.",
+     "l": 2
+    },
+    {
+     "q": "现有的公共设施已经无法___居民日益增长的需求。",
+     "o": [
+      "达到",
+      "实现",
+      "完成",
+      "满足",
+      "发挥"
+     ],
+     "a": 3,
+     "e": "需求, 需要, 要求 isimleri 满足 ile eşdizim kurar: 满足需求 'talebi karşılamak'. 达到 ölçülebilir hedefler (标准, 水平, 目的), 实现 hayal ve amaçlar (梦想, 目标), 完成 görev ve işler (任务), 发挥 ise 作用/优势 için kullanılır. 日益增长 (giderek artan) ifadesi de 需求 ile sık kullanılan bir nitelemedir. Türk öğrenciler 'talebe ulaşmak' diye düşünüp 达到'yu seçerek yanılabilir.",
+     "l": 3
+    },
+    {
+     "q": "举办这次文化节的目的是___两国人民之间的交流与理解。",
+     "o": [
+      "促进",
+      "采取",
+      "满足",
+      "承担",
+      "面临"
+     ],
+     "a": 0,
+     "e": "交流, 发展, 合作 ve 理解 gibi süreç isimleri 'teşvik etmek, ilerletmek' anlamında 促进 ile eşdizim kurar: 促进交流, 促进发展. 采取 措施 ile, 满足 需求 ile, 承担 责任 ile, 面临 挑战 ile kullanılır. Kültür festivalinin amacı iki halk arasındaki iletişimi artırmaktır; bu olumlu ilerletme anlamını yalnız 促进 verir. 目的是 + fiil öbeği kalıbı da akademik metinlerde sık görülür.",
+     "l": 1
+    },
+    {
+     "q": "经检测，这批产品的质量完全___国家标准。",
+     "o": [
+      "实现",
+      "符合",
+      "发挥",
+      "采取",
+      "承担"
+     ],
+     "a": 1,
+     "e": "Bir şeyin bir ölçüte, kurala ya da koşula uygun olması 符合 ile söylenir: 符合标准, 符合要求, 符合条件, 符合实际. 实现 目标/梦想 ile, 发挥 作用 ile, 采取 措施 ile, 承担 责任 ile eşdizim kurar. 完全 (tamamen) zarfı da 'uygunluk' bildiren 符合 ile çok doğal bir birleşimdir. 达到标准 de mümkündür ama şıklar arasında bulunmuyor; 符合 'uymak', 达到 'erişmek' vurgusu taşır.",
+     "l": 3
+    },
+    {
+     "q": "研究人员不断___实验方法，终于得到了可靠的数据。",
+     "o": [
+      "改善",
+      "改革",
+      "改正",
+      "改编",
+      "改进"
+     ],
+     "a": 4,
+     "e": "Yöntem, teknik ve tasarım gibi şeyleri daha iyi hâle getirmek 改进 ile söylenir: 改进方法, 改进技术. 改善 koşul, ilişki ve ortam için kullanılır (改善条件, 改善关系); 改革 kurum ve sistemlerde reformdur (改革制度); 改正 hatayı düzeltmektir (改正错误); 改编 bir eseri uyarlamaktır (改编小说). 不断 (sürekli) ve 终于 (sonunda) da adım adım geliştirme sürecine işaret eder.",
+     "l": 3
+    },
+    {
+     "q": "为了满足市场需求，工厂决定再___两条生产线。",
+     "o": [
+      "增加",
+      "增长",
+      "提高",
+      "加强",
+      "发挥"
+     ],
+     "a": 0,
+     "e": "Sayısı artırılabilen somut şeyler 增加 ile çoğaltılır ve 增加 geçişli bir fiildir: 增加两条生产线 'iki üretim hattı eklemek'. 增长 geçişsizdir ve nesne almaz (收入增长了); 提高 düzey ve kalite için (提高质量), 加强 güç ve yoğunluk için (加强管理) kullanılır; 发挥 ise 作用 ile eşdizim kurar. Sayı + ölçü sözcüğü + isim nesnesi, 增加'yı seçtiren temel ipucudur.",
+     "l": 2
+    },
+    {
+     "q": "这项研究在癌症治疗方面取得了___突破。",
+     "o": [
+      "主要",
+      "巨额",
+      "严重",
+      "重大",
+      "深刻"
+     ],
+     "a": 3,
+     "e": "突破 (atılım), 事件, 进展 ve 贡献 gibi isimlerle 'büyük çaplı, önemli' anlamında 重大 kullanılır: 重大突破. 主要 'başlıca' demektir ve 主要原因, 主要内容 gibi bir bütünün ana parçasını gösterir; 巨额 yalnız para miktarı için (巨额资金), 严重 olumsuz durumlar için (严重问题), 深刻 izlenim ve anlam için (深刻印象) kullanılır. 取得重大突破 akademik haberlerde kalıplaşmış bir öbektir.",
+     "l": 3
+    },
+    {
+     "q": "昨天晚上，这条高速公路上___了一起严重的交通事故。",
+     "o": [
+      "产生",
+      "发现",
+      "发明",
+      "生产",
+      "发生"
+     ],
+     "a": 4,
+     "e": "Kaza, olay, değişim ve çatışma gibi şeylerin 'meydana gelmesi' 发生 ile söylenir: 发生事故, 发生变化. 产生 soyut sonuçlar için kullanılır (产生影响, 产生兴趣); 发现 'keşfetmek, fark etmek', 发明 'icat etmek', 生产 ise 'üretmek'tir. 一起 burada 'bir adet' anlamında olay sayan ölçü sözcüğüdür (一起事故). 发生 ile 产生'u karıştırmak Türk öğrencilerin en sık kelime hatalarındandır.",
+     "l": 1
+    },
+    {
+     "q": "___一名志愿者，他每个周末都去社区帮助独居老人。",
+     "o": [
+      "对于",
+      "关于",
+      "作为",
+      "根据",
+      "随着"
+     ],
+     "a": 2,
+     "e": "Birinin hangi sıfatla ya da kimlikle bir şey yaptığını 作为 '… olarak' bildirir: 作为一名志愿者 'bir gönüllü olarak'. 对于 konu ya da tutum (对于这个问题), 关于 'hakkında' (关于环境的报告), 根据 kaynak (根据调查), 随着 değişim (随着发展) bildirir ve hiçbiri kişinin rolünü anlatmaz. Türkçedeki '-olarak' ekini Çincede 作为 ile karşılamak gerekir.",
+     "l": 2
+    },
+    {
+     "q": "请___规定的格式提交论文，否则编辑部将不予受理。",
+     "o": [
+      "随着",
+      "按照",
+      "关于",
+      "对于",
+      "由于"
+     ],
+     "a": 1,
+     "e": "Bir kurala, plana ya da talimata uygun hareket etmek 按照 ile söylenir: 按照规定, 按照要求, 按照计划. 随着 değişim, 关于 konu başlığı, 对于 tutum ya da hedef, 由于 neden bildirir. 否则 (aksi hâlde) ile gelen uyarı da bir kurala uyulması gerektiğini gösterir. 根据 da kaynak gösterme açısından yakın anlamlıdır, ama 'kurala göre davranmak' vurgusunda 按照 daha doğaldır.",
+     "l": 2
+    },
+    {
+     "q": "___目前的数据来看，这种药物对老年患者的效果更加明显。",
+     "o": [
+      "对",
+      "向",
+      "往",
+      "从",
+      "给"
+     ],
+     "a": 3,
+     "e": "Bir değerlendirmenin hangi açıdan yapıldığını 从…来看 '… açısından bakıldığında' kalıbı verir: 从目前的数据来看. Bu kalıbın ikinci parçası 来看 cümlede zaten var; birinci parçası 从 olmalıdır. 对 'karşı, için', 向 ve 往 yön, 给 alıcı bildirir ve 来看 ile kalıp oluşturmaz. Akademik metinlerde 从…来看, 从…角度看 ve 就…而言 sık görülen bakış açısı ifadeleridir.",
+     "l": 3
+    },
+    {
+     "q": "近年来，两国在新能源___开展了广泛合作。",
+     "o": [
+      "以后",
+      "以来",
+      "方面",
+      "之下",
+      "上下"
+     ],
+     "a": 2,
+     "e": "Bir alanı ya da konuyu çerçevelemek için 在…方面 '… alanında, … açısından' kullanılır: 在新能源方面开展合作. 以后 ve 以来 zaman bildirir ve bir zaman ifadesinin ardından gelir (三年以来); 在…之下 bir koşul ya da destek altında olmayı bildirir (在…的帮助下); 上下 ise yaklaşık miktar ya da 'yukarı-aşağı' anlamındadır. Alan + 方面 kalıbı akademik metinlerde çok sık geçer.",
+     "l": 2
+    },
+    {
+     "q": "“Bu toplantıya katılamayacağım; o gün başka bir işim var.” cümlesinin en uygun Çince karşılığı hangisidir？",
+     "o": [
+      "这次会议我不参加了能，那天我有别的事。",
+      "这次会议我没能参加，那天我有别的事。",
+      "这次会议我参加得了，那天我有别的事。",
+      "我参加这次会议不了，那天我有别的事。",
+      "这次会议我参加不了，那天我有别的事。"
+     ],
+     "a": 4,
+     "e": "'-amayacağım' koşulların elvermemesinden doğan bir olanaksızlıktır ve olanak tümleciyle söylenir: 参加不了. Nesne (这次会议) cümle başına konu olarak alınabilir. 没能参加 geçmişte 'katılamadım' demektir ve gelecekle çelişir; 参加得了 'katılabilirim' anlamıyla ters düşer; 不参加了能 dil bilgisel değildir; 参加这次会议不了 ise 不了'yı nesnenin arkasına koyarak fiilden ayırır.",
+     "l": 2
+    },
+    {
+     "q": "“Bu proje uzmanlar tarafından yürütülecek.” cümlesinin resmî dile en uygun Çince karşılığı hangisidir？",
+     "o": [
+      "这个项目将由专家负责实施。",
+      "这个项目将把专家负责实施。",
+      "专家将被这个项目负责实施。",
+      "这个项目将由专家被负责实施。",
+      "这个项目由专家负责实施了。"
+     ],
+     "a": 0,
+     "e": "Bir işin kimin sorumluluğunda yürütüleceği resmî dilde 由 + kişi + 负责 + fiil ile söylenir; gelecek zaman 将 ile verilir. 把 nesneyi öne alır ve uzmanları işlenen nesne yapar; 专家将被这个项目… rolleri tersine çevirir; 由 ile 被'yi aynı cümlede birleştirmek fazlalıktır. Sonu 了 ile biten seçenek tamamlanmış bir olay bildirir ve Türkçedeki gelecek zamanı karşılamaz.",
+     "l": 3
+    },
+    {
+     "q": "“Çince öğrenmeye ne zaman başladın?” cümlesinin en uygun Çince karşılığı hangisidir？",
+     "o": [
+      "你什么时候开始学汉语是的？",
+      "你是什么时候开始学汉语的？",
+      "你是开始学汉语什么时候的？",
+      "你什么时候是开始学了汉语？",
+      "你是什么时候开始学汉语了的？"
+     ],
+     "a": 1,
+     "e": "Geçmişte gerçekleşmiş bir olayın zamanını, yerini ya da biçimini vurgulamak için 是…的 yapısı kullanılır: 是 vurgulanan öğenin (什么时候) önüne, 的 cümle sonuna gelir. 是的'yı cümle sonunda birleştirmek, soru sözcüğünü fiilden sonraya atmak ya da 是…的 ile 了'yı birlikte kullanmak yanlıştır. Türk öğrenciler '-dı' geçmiş ekini otomatik olarak 了 ile çevirdiği için bu yapıda sık hata yapar.",
+     "l": 3
+    },
+    {
+     "q": "“他把我的名字写错了。”这句话的意思最接近哪一项？",
+     "o": [
+      "Adımı yazmayı unuttu.",
+      "Adımı yazamadı.",
+      "Adımı benim yerime yazdı.",
+      "Adımın yanlış yazıldığını fark etti.",
+      "Adımı yanlış yazdı."
+     ],
+     "a": 4,
+     "e": "写错 bir sonuç tümlecidir: 写 'yazmak' + 错 'yanlış' = yazıp yanlış sonuç elde etmek. 把 yapısı nesnenin (adım) bu eylemden etkilendiğini gösterir. 'Unuttu' 忘了 ile, 'yazamadı' 写不了/没能写 ile, 'benim yerime' 替我 ile, 'fark etti' ise 发现 ile söylenirdi ve hiçbiri cümlede yoktur. Fiil + 错 kalıbı (看错, 听错, 说错) Türkçede 'yanlış + fiil' ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "“这个问题我们一时还解决不了，需要请专家来看看。”这句话的意思最接近哪一项？",
+     "o": [
+      "Bu sorunu bir anda çözdük; yine de bir uzman görüşü alalım.",
+      "Bu sorunu çözmemiz yasak; onu yalnızca uzmanlar çözebilir.",
+      "Bu sorunu çözmek istemiyoruz; bir uzman çağırmamız gerek.",
+      "Bu sorunu şimdilik çözemiyoruz; bir uzmanın bakması gerekiyor.",
+      "Bu sorun bir uzman tarafından çözüldü; biz yalnızca baktık."
+     ],
+     "a": 3,
+     "e": "一时 'şu an için, kısa sürede' ve 还 'henüz' anlamındadır; 解决不了 olanak tümlecidir ve koşulların elvermediği bir olanaksızlık bildirir: 'şimdilik çözemiyoruz'. 'Bir anda çözdük' 一时'yi yanlış yorumlar ve olumsuzluğu atlar; 'yasak' 不能 ya da 不许 ile söylenirdi; 'istemiyoruz' 不想 ile kurulurdu; 'uzman tarafından çözüldü' ise hem zamanı hem özneyi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "“Bu yılki başvuru sayısı geçen yıla göre iki katına çıktı.” cümlesinin en uygun Çince karşılığı hangisidir？",
+     "o": [
+      "今年的申请人数比去年增加了一倍。",
+      "今年的申请人数比去年增加到一倍。",
+      "今年的申请人数比去年很增加了。",
+      "今年的申请人数没有去年增加一倍。",
+      "去年的申请人数比今年增加了一倍。"
+     ],
+     "a": 0,
+     "e": "Çincede 增加了一倍 '%100 arttı', yani 'iki katına çıktı' demektir; 增加了 artış miktarını, 增加到 ise ulaşılan son düzeyi bildirir. 增加到一倍 'bir katına ulaştı' gibi anlamsız bir sonuç verir. 比 karşılaştırmasında 很, 非常 gibi derece zarfları kullanılamaz; 没有…增加一倍 cümleyi olumsuza çevirir; 去年…比今年 diye kuran seçenek ise yılların yerini değiştirerek anlamı tersine çevirir.",
+     "l": 3
     }
    ]
   },

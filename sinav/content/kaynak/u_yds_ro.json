@@ -510,6 +510,890 @@
      "a": 1,
      "e": "este posibil ca ... să (… olması mümkün) yapısında olasılık geçmişe ait olduğunda (înainte de 1900) dilek kipinin geçmiş biçimi kullanılır: să fi terminat (bitirmiş olması). să termine şimdiki dilek kipidir ve geçmiş zaman ifadesiyle uyuşmaz; a terminat ve terminase bildirme kipidir ve ca ... să yapısına girmez; va termina gelecek zamandır. Akademik metinlerde varsayım bildiren bu yapı sık geçer.",
      "l": 3
+    },
+    {
+     "q": "Am plecat de acasă foarte devreme ---- prindem primul autobuz spre aeroport.",
+     "o": [
+      "ca să",
+      "pentru că",
+      "deși",
+      "încât",
+      "dacă"
+     ],
+     "a": 0,
+     "e": "Amaç bildiren yan cümle Rumencede ca să (ya da pentru ca să) + dilek kipiyle kurulur: ca să prindem (yakalamak için). pentru că sebep bildirir ve ardından bildirme kipi gelir, burada amaç anlamını vermez; deși ödünleme (-e rağmen), dacă koşul bildirir; încât sonuç bağlacıdır ve önünde atât de gibi bir ifade ister. Türkçedeki '-mek için' yapısını gördüğünüzde ca să arayın.",
+     "l": 1
+    },
+    {
+     "q": "Studenta a ieșit din sală fără ---- nimic profesorului.",
+     "o": [
+      "să spune",
+      "a spus",
+      "spunând",
+      "că spune",
+      "să spună"
+     ],
+     "a": 4,
+     "e": "fără (-meden, -meksizin) ya fără a + mastar ya da fără să + dilek kipi ister. a spune fiilinin 3. kişi dilek kipi biçimi să spună'dır; 'să spune' bildirme kipinin să ile yanlış birleştirilmiş hâlidir. a spus çekimli geçmiş zamandır ve fără'ya bağlanmaz; spunând ulaçtır; că spune bildirme kipli bir yan cümle kurar. 3. kişide -ă/-e değişimine dikkat: spune → să spună, merge → să meargă.",
+     "l": 2
+    },
+    {
+     "q": "Ministerul a anunțat noile reguli din timp, pentru ca toate școlile ---- pregătite din septembrie.",
+     "o": [
+      "să fie",
+      "să sunt",
+      "vor fi",
+      "fiind",
+      "să fiu"
+     ],
+     "a": 0,
+     "e": "pentru ca ... să amaç yapısıdır ve yan cümlenin öznesi ana cümleden farklı olduğunda kullanılır; a fi fiilinin 3. kişi dilek kipi düzensizdir: să fie. 'să sunt' bildirme kipiyle să'yı birleştiren yanlış bir biçimdir; să fiu 1. tekil kişidir ve toate școlile ile uyuşmaz; vor fi gelecek zamandır, pentru ca'dan sonra să olmadan gelmez; fiind ulaçtır. a fi ve a avea'nın dilek kipi biçimleri (să fie, să aibă) mutlaka ezberlenmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Bunicul meu nu-și amintește ---- vreodată la mare în copilărie.",
+     "o": [
+      "să fie",
+      "fusese",
+      "fiind",
+      "va fi",
+      "să fi fost"
+     ],
+     "a": 4,
+     "e": "a-și aminti (hatırlamak) fiili olumsuz kullanıldığında ve hatırlanmayan şey geçmişe ait olduğunda dilek kipinin geçmiş biçimi gelir: nu-și amintește să fi fost (bulunmuş olduğunu hatırlamıyor). să fie şimdiki/gelecek dilek kipidir ve în copilărie ile çelişir; fusese çekimli mai mult ca perfectul'dür ve bağlaçsız bağlanmaz; va fi gelecek zamandır; fiind ulaçtır. să fi + ortaç değişmezdir: kişi ne olursa olsun fi biçimi aynı kalır.",
+     "l": 3
+    },
+    {
+     "q": "Părinții vor ca fiul lor ---- medicina la o universitate din București.",
+     "o": [
+      "să studiază",
+      "studiază",
+      "să studiez",
+      "să studieze",
+      "a studia"
+     ],
+     "a": 3,
+     "e": "a vrea (istemek) fiilinden sonra farklı özneli yan cümle ca ... să + dilek kipiyle kurulur. -a ile biten -ez grubundaki fiillerde 3. kişi dilek kipi -eze ile biter: să studieze. să studiază bildirme kipi biçimini să ile birleştirir ve yanlıştır; studiază să'sız bildirme kipidir; să studiez 1. tekil kişidir ve fiul lor ile uyuşmaz; a studia mastarı ca'dan sonra kullanılmaz. Benzer: lucrează → să lucreze, organizează → să organizeze.",
+     "l": 1
+    },
+    {
+     "q": "Ar fi trebuit ---- biletele mai devreme; acum toate locurile s-au ocupat.",
+     "o": [
+      "să rezervăm",
+      "rezervăm",
+      "am rezervat",
+      "rezervând",
+      "a rezerva"
+     ],
+     "a": 0,
+     "e": "ar fi trebuit (… meliydik) geçmişte yapılmamış bir gerekliliği anlatır ve diğer trebuie yapıları gibi să + dilek kipi ister: ar fi trebuit să rezervăm (ayırtmalıydık). rezervăm să olmadan bildirme kipidir; am rezervat olayın gerçekleştiğini söyler ve 'acum toate locurile s-au ocupat' ile çelişir; rezervând ulaçtır; a rezerva mastarı trebuie ile kullanılmaz. Türkçedeki '-meliydik' yapısının karşılığıdır.",
+     "l": 2
+    },
+    {
+     "q": "Te rog, nu ---- ușa deschisă când pleci de la birou!",
+     "o": [
+      "lasă",
+      "lăsând",
+      "lăsat",
+      "lăsa",
+      "lăsase"
+     ],
+     "a": 3,
+     "e": "Rumencede 2. tekil kişinin olumsuz emir kipi nu + mastar (a'sız) ile kurulur: nu lăsa! (bırakma!). Olumlu emir lasă'dır ama olumsuzda kullanılmaz; 'nu lasă' Türk adayların sık yaptığı bir hatadır. lăsând ulaç, lăsat ortaçtır; lăsase mai mult ca perfectul biçimidir ve emir bildirmez. Aynı kural: Fă! → Nu face!, Vino! → Nu veni!, Scrie! → Nu scrie!",
+     "l": 3
+    },
+    {
+     "q": "La sfârșitul ceremoniei, ministrul le-a mulțumit ---- pentru sprijinul acordat în timpul crizei.",
+     "o": [
+      "voluntarii",
+      "voluntari",
+      "la voluntari",
+      "pe voluntari",
+      "voluntarilor"
+     ],
+     "a": 4,
+     "e": "a mulțumi (teşekkür etmek) fiili teşekkür edilen kişiyi dativle alır: a mulțumi cuiva. Tanımlıklı çoğul dativ -lor ile biter: voluntarilor (gönüllülere). Fiildeki le- kısa zamiri de çoğul dativi doğrular. voluntarii yalın-belirtme biçimidir; pe voluntari belirtme hâli işaretidir ve a mulțumi ile kullanılmaz; la voluntari konuşma dilinde duyulsa da yazılı standartta dativin yerini tutmaz; tanımlıksız voluntari da dativ değildir.",
+     "l": 1
+    },
+    {
+     "q": "O colegă ---- mi-a recomandat această carte despre istoria Dobrogei.",
+     "o": [
+      "a mamei mele",
+      "al mamei mele",
+      "ale mamei mele",
+      "mamei mele",
+      "a mama mea"
+     ],
+     "a": 0,
+     "e": "Tanımlıksız bir isimden (o colegă) sonra gelen tamlayan, iyelik tanımlığı al/a/ai/ale ile bağlanır; tanımlık sahip olunan isimle uyum gösterir: colegă dişil tekil → a. Tamlayanın kendisi genitiv biçimindedir: mamei mele. al eril/nötr tekil, ale dişil/nötr çoğul sahip olunan ister; tanımlıksız bir isimden sonra mamei mele tek başına bağlanamaz; 'a mama mea' tamlayanı yalın hâlde bırakır. Karşılaştırın: colega mamei mele (tanımlıklı, a gerekmez).",
+     "l": 3
+    },
+    {
+     "q": "Majoritatea profesorilor au votat ---- noului regulament, considerându-l mai echitabil decât cel vechi.",
+     "o": [
+      "împotriva",
+      "datorită",
+      "în favoarea",
+      "conform",
+      "în ciuda"
+     ],
+     "a": 2,
+     "e": "Cümlenin ikinci bölümü (daha adil buldukları için) oyun yönetmelik lehine verildiğini gösterir: au votat în favoarea noului regulament. în favoarea genitiv ister, noului regulament genitivdir. împotriva da genitiv ister ama anlamca gerekçeyle çelişir (karşı oy); datorită 'sayesinde', conform 'uyarınca' anlamındadır ve a vota ile bu yapıyı kurmaz; în ciuda karşıtlık bildirir. Edatı seçerken hem hâli hem de cümlenin mantığını kontrol edin.",
+     "l": 2
+    },
+    {
+     "q": "Toate zborurile de dimineață au fost anulate ---- furtunii puternice care a lovit coasta.",
+     "o": [
+      "datorită",
+      "în ciuda",
+      "conform",
+      "din cauza",
+      "în favoarea"
+     ],
+     "a": 3,
+     "e": "Olumsuz bir sonucun (uçuşların iptali) sebebi din cauza (yüzünden) ile verilir ve genitiv ister: din cauza furtunii. Normatif Rumencede datorită yalnızca olumlu sebepler için kullanılır ('sayesinde'); fırtınayla birlikte kullanılması YDS'nin bilinçli tuzağıdır. în ciuda karşıtlık bildirir ve iptal fırtınaya aykırı değildir; conform 'göre', în favoarea 'lehine' demektir. Kural: datorită + olumlu, din cauza + olumsuz.",
+     "l": 3
+    },
+    {
+     "q": "Conform ---- în vigoare, cererea trebuie depusă în termen de treizeci de zile.",
+     "o": [
+      "legii",
+      "legea",
+      "lege",
+      "pe lege",
+      "de lege"
+     ],
+     "a": 0,
+     "e": "conform (uyarınca, göre) edatı, potrivit ve datorită gibi dativ ister. Dişil tekil lege isminin tanımlıklı dativi legii'dir: conform legii în vigoare (yürürlükteki yasa uyarınca). legea yalın-belirtme hâlidir; tanımlıksız lege belirli bir yasayı göstermez ve dativ eki taşımaz; pe lege ve de lege edat ekleyerek yapıyı bozar. Hukuk ve yönetmelik metinlerinde conform + dativ çok sık geçer.",
+     "l": 1
+    },
+    {
+     "q": "Opinia ---- profesoare a fost decisivă pentru acordarea bursei.",
+     "o": [
+      "această",
+      "acestui",
+      "acestor",
+      "acesta",
+      "acestei"
+     ],
+     "a": 4,
+     "e": "Gösterme sıfatı isimden önce geldiğinde hâl ve cins eki sıfata geçer, isim tanımlıksız kalır: opinia acestei profesoare (bu öğretmenin görüşü). profesoară dişil tekildir; dişil tekil genitiv biçimi acestei'dir. această yalın-belirtme hâlidir; acestui eril/nötr tekil, acestor çoğul genitivdir ve profesoare'nin tekil olduğu bağlamla uyuşmaz; acesta isimden sonra gelen ya da zamir olarak kullanılan biçimdir.",
+     "l": 2
+    },
+    {
+     "q": "Romanele ---- au fost traduse în peste douăzeci de limbi.",
+     "o": [
+      "Andreiului Popescu",
+      "ale Andrei Popescu",
+      "la Andrei Popescu",
+      "lui Andrei Popescu",
+      "Andrei Popescu"
+     ],
+     "a": 3,
+     "e": "Eril özel isimler ve -a ile bitmeyen isimler genitiv-dativde önlerine lui tanımlığını alır: romanele lui Andrei Popescu (Andrei Popescu'nun romanları). Rumencede özel isme -ului eki eklenmez; ale iyelik tanımlığı tanımlıklı romanele'den sonra gerekmez ve isim yine lui ister; la Andrei konuşma dilinde 'Andrei'ye' anlamında kullanılır, tamlayan değildir; yalın Andrei Popescu genitiv işareti taşımaz.",
+     "l": 1
+    },
+    {
+     "q": "I-am lăsat cheile ---- ca să ude florile cât sunt plecat în concediu.",
+     "o": [
+      "Ioana",
+      "Ioanei",
+      "lui Ioana",
+      "la Ioana",
+      "pe Ioana"
+     ],
+     "a": 1,
+     "e": "-a ile biten dişil özel isimler genitiv-dativi isme -ei ekleyerek kurar: Ioana → Ioanei (Ioana'ya). Fiildeki i- kısa zamiri tekil dativi doğrular. lui yalnızca eril adlarla ve -a ile bitmeyen adlarla kullanılır, standart dilde 'lui Ioana' yanlıştır; pe Ioana belirtme hâlidir ve anahtarların bırakıldığı kişiyi göstermez; la Ioana konuşma diline aittir ve yazılı sınavda dativin yerini almaz; yalın Ioana dativ değildir.",
+     "l": 2
+    },
+    {
+     "q": "Colegii ---- le-am trimis invitația nu au răspuns încă.",
+     "o": [
+      "care",
+      "cărora",
+      "pe care",
+      "căruia",
+      "ai căror"
+     ],
+     "a": 1,
+     "e": "İlgi cümlesinde meslektaşlar davetiyenin gönderildiği kişilerdir, yani verme hâlindedir; çoğul dativ ilgi zamiri cărora'dır ve fiilde le- ile ikilenir: cărora le-am trimis invitația. care özne, pe care belirli nesne biçimidir; căruia tekil dativdir ve colegii ile uyuşmaz; ai căror tamlayandır ve ardından sahip olunan bir isim ister. İlgi zamirinin biçimini ana cümleye göre değil, ilgi cümlesindeki görevine göre seçin.",
+     "l": 2
+    },
+    {
+     "q": "Orașele ---- primari au semnat acordul vor primi fonduri europene suplimentare.",
+     "o": [
+      "ale căror",
+      "ai cărora",
+      "a căror",
+      "ai căror",
+      "care"
+     ],
+     "a": 3,
+     "e": "Tamlayan ilgi zamirinde iki uyum vardır: iyelik tanımlığı sahip olunanla (primari, eril çoğul → ai), căror ise sahiple (orașele, çoğul → căror) uyum gösterir: ai căror primari (belediye başkanları ... olan şehirler). ale căror dişil/nötr çoğul sahip olunan ister; a căror tekil dişil sahip olunan ister; cărora dativ biçimidir ve tamlayan ilgi zamirinde kullanılmaz; care tek başına iyelik anlamı taşımaz.",
+     "l": 3
+    },
+    {
+     "q": "Conducerea a anulat în ultimul moment ședința de bilanț, ---- i-a nemulțumit pe mulți angajați.",
+     "o": [
+      "care",
+      "pe care",
+      "ceea ce",
+      "cea ce",
+      "cel ce"
+     ],
+     "a": 2,
+     "e": "İlgi cümlesi tek bir isme değil, önceki cümlenin tamamına (toplantının iptal edilmesi olayına) gönderme yapıyorsa ceea ce (ki bu) kullanılır. care ve pe care bir isme bağlanır ve burada ședința'yı nesne/özne yapar, anlamı bozar; 'cea ce' yanlış yazımdır; cel ce 'yapan kişi' anlamında kişi bildirir. Akademik metinlerde '..., ceea ce înseamnă că ...' kalıbı çok sık geçer.",
+     "l": 2
+    },
+    {
+     "q": "---- vrea să participe la excursia de sâmbătă trebuie să se înscrie până vineri.",
+     "o": [
+      "Care",
+      "Cine",
+      "Ceea ce",
+      "Pe cine",
+      "Cel care nu"
+     ],
+     "a": 1,
+     "e": "Öncülü olmayan ve kişi bildiren ilgi cümlesi cine (kim ... ise) ile kurulur: Cine vrea să participe ... trebuie să se înscrie (katılmak isteyen kaydolmalı). Care öncül ister (studentul care); Ceea ce kişiyi değil olayı ya da şeyi gösterir; Pe cine belirtme hâlidir, oysa ilgi cümlesinde özne gerekir; Cel care nu olumsuzluk ekleyerek anlamı tersine çevirir. Atasözlerinde de aynı yapı vardır: Cine se scoală de dimineață ...",
+     "l": 1
+    },
+    {
+     "q": "Tema ---- am discutat ieri la seminar va apărea și la examenul final.",
+     "o": [
+      "căreia",
+      "despre care",
+      "a cărei",
+      "unde",
+      "cu cine"
+     ],
+     "a": 1,
+     "e": "a discuta despre ceva (bir şey hakkında konuşmak) yapısındaki edat ilgi zamirinin önüne geçer: tema despre care am discutat (tartıştığımız konu). căreia dativtir ve 'konuya ... verdik' gibi anlamsız bir ilişki kurar; a cărei tamlayandır ve ardından bir isim bekler; unde yer bildirir; cu cine soru zamiridir ve kişi için kullanılır. İlgi cümlesindeki fiilin aldığı edatı (despre, cu, în, la) zamirin önüne taşıyın.",
+     "l": 1
+    },
+    {
+     "q": "– Le-ai trimis florile bunicilor de ziua lor?\n– Da, ---- trimis ieri prin curier.",
+     "o": [
+      "le le-am",
+      "i le-am",
+      "li le-am",
+      "li-am",
+      "le-am"
+     ],
+     "a": 2,
+     "e": "Bir cümlede hem verme (bunicilor → le) hem belirtme (florile → le) kısa zamiri varsa sıra datif + akuzatiftir ve çoğul datif le, ikinci bir zamirin önünde li biçimini alır: li le-am trimis (onları onlara gönderdim). 'le le-am' bu ses değişimini yapmaz; i le-am tekil datif (ona) kullanır; li-am akuzatifi, le-am datifi atlar. Benzer: Mi le-a dat, Ți l-a adus, Li s-a spus.",
+     "l": 3
+    },
+    {
+     "q": "– Ce ai făcut cu scrisoarea de recomandare?\n– ---- ieri la secretariat.",
+     "o": [
+      "O am trimis",
+      "Am trimis-o",
+      "Am o trimis",
+      "Am-o trimis",
+      "L-am trimis"
+     ],
+     "a": 1,
+     "e": "Dişil tekil belirtme zamiri o, birleşik geçmiş zamanda (perfect compus) yardımcı fiilden önce değil ortaçtan sonra gelir ve kısa çizgiyle bağlanır: am trimis-o (onu gönderdim). Diğer zamirler yardımcı fiilden önce gelir (l-am, i-am, le-am), o bu açıdan istisnadır. 'O am trimis', 'Am o trimis', 'Am-o trimis' sıralamayı bozar; L-am trimis eril/nötr nesne içindir ve dişil scrisoarea ile uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "Pe colegele noastre de la departamentul juridic ---- vom invita la petrecerea de sfârșit de an.",
+     "o": [
+      "le",
+      "îi",
+      "o",
+      "li",
+      "îl"
+     ],
+     "a": 0,
+     "e": "pe ile işaretlenmiş belirli insan nesnesi fiilde kısa zamirle ikilenir; colegele dişil çoğul olduğu için belirtme zamiri le'dir: Pe colege le vom invita. îi eril çoğul belirtme (ya da tekil verme), îl eril tekil, o dişil tekil zamirdir ve sayıca uyuşmaz; li yalnızca başka bir kısa zamirden önce gelen datif biçimidir. Zamiri seçmeden önce ismin cinsini, sayısını ve hâlini belirleyin.",
+     "l": 1
+    },
+    {
+     "q": "Copiilor din grădiniță ---- plac foarte mult poveștile cu animale.",
+     "o": [
+      "le",
+      "îi",
+      "li",
+      "îl",
+      "se"
+     ],
+     "a": 0,
+     "e": "a plăcea (hoşa gitmek) fiilinde hoşlanan kişi datif hâlindedir ve kısa datif zamiriyle ikilenir: Copiilor le plac poveștile (Çocuklar hikâyeleri sever). Çoğul datif zamiri le'dir; îi tekil datif ya da eril çoğul akuzatiftir; li yalnızca başka zamirden önce gelir (li se pare); îl akuzatiftir; se dönüşlü zamirdir. Türkçe 'sevmek' fiili özneli olduğundan Türk adaylar bu datif yapısını sık atlar.",
+     "l": 1
+    },
+    {
+     "q": "Andrei ---- uitat din nou umbrela în autobuzul de seară.",
+     "o": [
+      "s-a",
+      "i-a",
+      "își",
+      "se",
+      "și-a"
+     ],
+     "a": 4,
+     "e": "Kişinin kendi eşyası söz konusu olduğunda Rumence dönüşlü datif zamirini kullanır ve iyelik zamirine gerek kalmaz: și-a uitat umbrela (şemsiyesini unuttu). s-a akuzatif dönüşlüdür ve 'kendini unuttu' gibi anlamsız bir yapı kurar; i-a başka bir kişiyi (ona) gösterir; își tam biçimdir ve yardımcı fiil a'dan önce kısaltılarak și-a olur; se de akuzatif dönüşlüdür. Benzer: și-a pierdut cheile, mi-am rupt piciorul.",
+     "l": 2
+    },
+    {
+     "q": "Studenților din anul întâi ---- s-a comunicat că examenul de anatomie va fi amânat.",
+     "o": [
+      "le",
+      "lor",
+      "li",
+      "îi",
+      "i"
+     ],
+     "a": 2,
+     "e": "Çoğul datif kısa zamiri le, dönüşlü se gibi başka bir kısa zamirden önce geldiğinde li biçimini alır: Studenților li s-a comunicat (Birinci sınıf öğrencilerine bildirildi). 'le s-a' standart dışıdır; lor vurgulu zamirdir ve kısa zamir konumunda kullanılmaz; îi ve i tekil datif biçimleridir, studenților çoğuldur. Bu ses değişimi (le → li) özellikle resmî duyuru dilinde sık karşınıza çıkar: li se cere, li se recomandă.",
+     "l": 3
+    },
+    {
+     "q": "În ultimii cinci ani, în acest cartier ---- multe blocuri de locuințe.",
+     "o": [
+      "s-a construit",
+      "au construit-o",
+      "se construiește",
+      "s-au construit",
+      "a fost construite"
+     ],
+     "a": 3,
+     "e": "Dönüşlü edilgen yapıda fiil, anlamca nesne olan ama dil bilgisi bakımından özne olan isimle sayıca uyum gösterir: s-au construit multe blocuri (birçok blok inşa edildi). s-a construit tekildir ve çoğul blocuri ile uyuşmaz; se construiește hem tekil hem şimdiki zamandır, oysa 'în ultimii cinci ani' tamamlanmış süreç bildirir; au construit-o etken çatıdır ve dişil tekil nesne ekler; a fost construite yardımcı fiili tekil bırakır.",
+     "l": 3
+    },
+    {
+     "q": "Rezultatele finale ale concursului ---- pe site-ul universității la sfârșitul lunii viitoare.",
+     "o": [
+      "vor fi anunțați",
+      "vor fi anunțate",
+      "va fi anunțat",
+      "vor anunța",
+      "au fost anunțate"
+     ],
+     "a": 1,
+     "e": "Sonuçlar duyuran değil duyurulan şeydir ve zaman gelecektir (lunii viitoare); bu yüzden gelecek zaman edilgeni gerekir: vor fi anunțate. Ortaç özneyle uyum gösterir: rezultatele nötr çoğuldur, çoğulda dişil gibi davranır → anunțate. anunțați eril çoğuldur; va fi anunțat tekildir; vor anunța etken çatıdır ve sonuçları duyuran yapar; au fost anunțate geçmiş zamandır ve 'gelecek ay' ile çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Proiectul de restaurare a mănăstirii a fost finanțat în mare parte ---- Uniunea Europeană.",
+     "o": [
+      "de către",
+      "prin",
+      "pentru",
+      "cu",
+      "la"
+     ],
+     "a": 0,
+     "e": "Edilgen çatıda işi yapan (eyleyen) de ya da resmî üslupta de către ile verilir: a fost finanțat de către Uniunea Europeană (Avrupa Birliği tarafından finanse edildi). prin 'aracılığıyla' anlamında araç bildirir ve eyleyeni göstermez; pentru amaç ya da yarar bildirir; cu birliktelik ya da araç bildirir; la yön bildirir. Akademik ve resmî metinlerde 'de către' eyleyeni vurgulamak için tercih edilir.",
+     "l": 1
+    },
+    {
+     "q": "'Comisia va analiza toate cererile depuse până în prezent.' cümlesinin edilgen çatıdaki karşılığı hangisidir?",
+     "o": [
+      "Toate cererile depuse până în prezent au fost analizate de comisie.",
+      "Toate cererile depuse până în prezent vor fi analizate de comisie.",
+      "Comisia va fi analizată de toate cererile depuse până în prezent.",
+      "Toate cererile depuse până în prezent vor fi analizat de comisie.",
+      "Toate cererile depuse până în prezent ar fi analizate de comisie."
+     ],
+     "a": 1,
+     "e": "Etkenden edilgene geçerken nesne (toate cererile) özne olur, zaman korunur (va analiza → vor fi analizate) ve ortaç yeni özneyle uyum gösterir (cereri dişil çoğul → analizate); eyleyen de ile verilir. au fost analizate zamanı geçmişe çevirir; 'Comisia va fi analizată' rolleri ters çevirir; analizat uyum yapmaz; ar fi analizate kipi şart kipine değiştirir. Dönüşümde zaman, uyum ve roller birlikte denetlenmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Dacă ---- mai mult timp liber, aș învăța încă o limbă străină.",
+     "o": [
+      "voi avea",
+      "am avut",
+      "aș avea",
+      "avusesem",
+      "având"
+     ],
+     "a": 2,
+     "e": "Şimdiki zamana ait gerçek dışı koşulda Rumence iki tarafta da şart kipini kullanır: Dacă aș avea timp, aș învăța (Zamanım olsa öğrenirdim). voi avea gerçek koşul için gelecek zaman olur ve ana cümlede de gelecek gerektirir (voi învăța); am avut geçmiş zamandır ve aș învăța ile uyuşmaz; avusesem mai mult ca perfectul'dür; având ulaçtır ve dacă'dan sonra gelmez. Türkçeden farklı olarak koşul tarafında da şart kipi kullanıldığına dikkat.",
+     "l": 1
+    },
+    {
+     "q": "'Nu răspunde la telefon. O fi plecat deja la serviciu.' cümlelerindeki 'o fi plecat' ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "işe çoktan gitti",
+      "işe çoktan gitmiş olmalı",
+      "işe birazdan gidecek",
+      "işe gitmesi gerekiyor",
+      "işe gitseydi iyi olurdu"
+     ],
+     "a": 1,
+     "e": "o fi + ortaç Rumencenin tahmin kipidir (prezumtiv); konuşan kesin bilmediği geçmiş bir olay hakkında varsayımda bulunur: o fi plecat = gitmiş olmalı / gitmiştir herhalde. 'işe çoktan gitti' kesinlik bildirir ve tahmin anlamını kaybeder; 'birazdan gidecek' gelecek zamandır (o să plece ile karıştırılır); 'gitmesi gerekiyor' trebuie să plece'nin karşılığıdır; 'gitseydi iyi olurdu' şart kipi anlamıdır.",
+     "l": 3
+    },
+    {
+     "q": "Mâine dimineață ---- la bibliotecă să caut articolele pentru referat.",
+     "o": [
+      "o să merge",
+      "va merg",
+      "am mers",
+      "mergeam",
+      "o să merg"
+     ],
+     "a": 4,
+     "e": "Konuşma ve gazete dilinde gelecek zaman o să + dilek kipiyle kurulur: o să merg (gideceğim). o değişmez, kişi fiilde gösterilir; 1. tekil kişide să merg gerekir, 'o să merge' 3. kişi biçimini yanlış kullanır. va 3. tekil yardımcı fiildir ve mastar ister (va merge), 'va merg' karışık bir biçimdir; am mers ve mergeam geçmiş zamandır ve mâine ile çelişir. Resmî biçim voi merge'dir.",
+     "l": 1
+    },
+    {
+     "q": "Abia ---- acasă când a început o ploaie torențială.",
+     "o": [
+      "ajung",
+      "voi ajunge",
+      "ajunsesem",
+      "ajungând",
+      "să ajung"
+     ],
+     "a": 2,
+     "e": "abia ... când (… mıştım ki / henüz ... mıştım ki) yapısında ilk eylem, geçmişteki ikinci eylemden (yağmurun başlaması) hemen önce tamamlanmıştır; bu yüzden mai mult ca perfectul gerekir: ajunsesem (varmıştım). ajung şimdiki zamandır ve a început ile zaman uyumunu bozar; voi ajunge gelecek zamandır; ajungând ulaçtır, yüklem olamaz; să ajung dilek kipidir ve bağlayıcı bir yapı olmadan kullanılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Pe când ---- student, locuiam într-un cămin vechi din centrul Clujului.",
+     "o": [
+      "sunt",
+      "voi fi",
+      "aș fi",
+      "eram",
+      "fiind"
+     ],
+     "a": 3,
+     "e": "pe când (… iken) geçmişte süregelen bir durumu anlatır ve ana cümledeki locuiam gibi imperfect (bitmemiş geçmiş) ister: Pe când eram student (öğrenciyken). sunt şimdiki zamandır; voi fi gelecek zamandır; aș fi şart kipidir ve gerçek bir geçmiş durumu anlatmaz; fiind ulaçtır ve pe când'dan sonra çekimli fiil gerekir. İmperfect, geçmişte süren durum ve alışkanlıkları anlatır: locuiam, eram, mergeam.",
+     "l": 1
+    },
+    {
+     "q": "'Domnitorul porni spre cetate și ajunse acolo în zori.' cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hükümdar kaleye doğru yola çıkacak ve şafakta oraya varacak.",
+      "Hükümdar kaleye doğru yola çıktı ve şafakta oraya vardı.",
+      "Hükümdar kaleye doğru yola çıksaydı şafakta oraya varırdı.",
+      "Hükümdar kaleden ayrıldı ve şafakta oraya geri döndü.",
+      "Hükümdar şafakta varmak için kaleye doğru yola çıkmak istiyordu."
+     ],
+     "a": 1,
+     "e": "porni ve ajunse, edebî ve tarihî metinlerde kullanılan perfect simplu (basit geçmiş) biçimleridir; anlamca a pornit ve a ajuns ile aynıdır: yola çıktı, vardı. Gelecek zamanlı çeviri bu biçimleri gelecek zamanla karıştırır; '-saydı ... -ırdı' şart kipi anlamı uydurur; 'kaleden ayrıldı ... geri döndü' spre (doğru) edatını ve yönü yanlış çevirir; 'istiyordu' metinde olmayan bir istek ekler. Okuma parçalarında bu zamanı tanımak gerekir.",
+     "l": 3
+    },
+    {
+     "q": "---- că nu va reuși singur, i-a cerut ajutorul fratelui său mai mare.",
+     "o": [
+      "Dându-se seama",
+      "Își dând seama",
+      "Să-și dea seama",
+      "Dat seama",
+      "Dându-și seama"
+     ],
+     "a": 4,
+     "e": "a-și da seama (farkına varmak) dönüşlü datif zamirli bir fiildir; ulaçta kısa zamir fiilin arkasına kısa çizgiyle eklenir ve -u- bağlantı ünlüsü alır: dându-și seama (farkına vararak). 'Dându-se' akuzatif dönüşlü zamiri kullanır ve bu fiil için yanlıştır; 'Își dând' zamiri ulaçtan önce koyar; Să-și dea seama dilek kipidir ve ana cümleye bağlaçsız bağlanamaz; Dat ortaçtır. Benzer: amintindu-și, gândindu-se.",
+     "l": 3
+    },
+    {
+     "q": "Mai am multe lucrări ---- până la sfârșitul semestrului.",
+     "o": [
+      "corectând",
+      "la corectat",
+      "de corectat",
+      "pentru corectând",
+      "corectase"
+     ],
+     "a": 2,
+     "e": "a avea de + supin (yapılacak ... olmak) Rumencede çok yaygın bir yapıdır: am multe lucrări de corectat (düzeltilecek çok ödevim var). Supin de + eril tekil ortaç biçimindedir ve değişmez. corectând ulaçtır ve 'düzelterek' anlamı verir; 'la corectat' edatı yanlış seçer; 'pentru corectând' iki yapıyı karıştırır; corectase mai mult ca perfectul'dür ve özneyle bağlanmaz. Benzer: am de citit, e de mirare, e greu de spus.",
+     "l": 3
+    },
+    {
+     "q": "Nu mai avem ---- zece minute până la începerea probei scrise.",
+     "o": [
+      "doar",
+      "decât",
+      "numai",
+      "ca",
+      "cât"
+     ],
+     "a": 1,
+     "e": "Olumsuz fiille birlikte kullanılan nu ... decât yapısı 'yalnızca, sadece' anlamı verir: Nu mai avem decât zece minute (Yalnızca on dakikamız kaldı). doar ve numai da 'sadece' demektir ama olumsuz fiille birleştiğinde anlam 'yalnızca on dakikamız yok' gibi tersine döner; ca ve cât bu yapıda kullanılmaz. Türk adaylar nu'yu olumsuzluk sanıp cümleyi yanlış çevirir; nu ... decât olumsuz değil kısıtlayıcıdır.",
+     "l": 3
+    },
+    {
+     "q": "Noul laborator al facultății este la fel de spațios ---- cel vechi.",
+     "o": [
+      "decât",
+      "că",
+      "încât",
+      "de cât",
+      "ca"
+     ],
+     "a": 4,
+     "e": "Eşitlik karşılaştırması la fel de + sıfat + ca (ya da ca și) ile kurulur: la fel de spațios ca cel vechi (eskisi kadar geniş). decât üstünlük ve eksiklik karşılaştırmasında (mai ... decât, mai puțin ... decât) kullanılır; că bildirme bağlacıdır ('ki'); încât sonuç bağlacıdır (atât de ... încât); 'de cât' yanlış yazımdır. Karşılaştırmanın türünü önce belirleyin: eşitlik → ca, üstünlük → decât.",
+     "l": 1
+    },
+    {
+     "q": "Lucrările de renovare au costat mult mai mult ---- se estimase inițial.",
+     "o": [
+      "ca",
+      "cât",
+      "încât",
+      "decât",
+      "că"
+     ],
+     "a": 3,
+     "e": "Üstünlük karşılaştırması (mai mult) bir yan cümleyle (se estimase) tamamlandığında decât kullanılır: mai mult decât se estimase (başta tahmin edildiğinden daha fazla). ca konuşma dilinde isimden önce görülebilir ama çekimli fiilli bir yan cümleden önce gelmez; cât 'ne kadar' demektir ve karşılaştırma kurmaz; încât sonuç bildirir; că bildirme bağlacıdır. mai ... decât + yan cümle yapısı akademik metinlerde sıktır.",
+     "l": 2
+    },
+    {
+     "q": "Prezentarea doctorandului a fost ---- de bine documentată, încât comisia nu a avut nicio obiecție.",
+     "o": [
+      "foarte",
+      "cel mai",
+      "mult",
+      "atât",
+      "prea"
+     ],
+     "a": 3,
+     "e": "Cümlenin ikinci yarısındaki încât, sonuç bildiren atât de ... încât (o kadar ... ki) yapısının parçasıdır; bu yüzden boşluğa atât gelir: atât de bine documentată, încât ... foarte ve prea önünde de almaz ve încât ile ikili yapı kurmaz; 'cel mai de bine' biçimi yanlıştır; mult ile 'mult de bine' kalıbı yoktur. Yalnızca sıfata bakmayın, cümlenin sonundaki bağlaç doğru cevabı belirler.",
+     "l": 2
+    },
+    {
+     "q": "Juriul a selectat ---- candidate pentru etapa finală a concursului de interpretare.",
+     "o": [
+      "doisprezece",
+      "două spre zece",
+      "douăsprezece",
+      "doisprezecea",
+      "douăsprezece de"
+     ],
+     "a": 2,
+     "e": "Rumencede 2 ve 12 sayıları isimle cins uyumu yapar: eril doi/doisprezece, dişil două/douăsprezece. candidate dişil çoğul olduğundan douăsprezece candidate gerekir. doisprezece eril biçimdir; 'două spre zece' sayının ayrı yazılmış yanlış biçimidir; doisprezecea sıra sayısıdır (on ikinci); 'de' edatı yalnızca son iki basamağı 20 ve üzeri olan sayılardan sonra gelir, 12'den sonra gelmez.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki sayı-isim öbeklerinden hangisi dil bilgisi bakımından doğrudur?",
+     "o": [
+      "nouăsprezece de studenți",
+      "doisprezece de studente",
+      "trei de cărți noi",
+      "douăzeci și cinci de studenți",
+      "cincisprezece de lei"
+     ],
+     "a": 3,
+     "e": "Rumencede sayının son iki basamağı 20 ya da daha büyükse isimden önce de edatı gelir: douăzeci și cinci de studenți, o sută de lei, două sute treizeci de pagini. 1–19 arasındaki sayılar ve son iki basamağı 01–19 olan sayılar (o sută cinci) de almadan isme bağlanır: nouăsprezece studenți, trei cărți, cincisprezece lei. doisprezece de studente ayrıca dişil isimle eril sayıyı kullanarak çifte hata yapar.",
+     "l": 3
+    },
+    {
+     "q": "Am așteptat o oră în fața sălii, dar nu a venit ---- la întâlnirea de aseară.",
+     "o": [
+      "cineva",
+      "oricine",
+      "fiecare",
+      "nimeni",
+      "careva"
+     ],
+     "a": 3,
+     "e": "Rumencede olumsuz cümlede olumsuz zamir kullanılır ve fiildeki nu ile birlikte çifte olumsuzluk oluşur: nu a venit nimeni (kimse gelmedi). cineva olumlu cümlede 'birisi' demektir ve nu ile birlikte standart değildir; oricine 'herhangi biri', fiecare 'her biri' anlamındadır ve 'kimse gelmedi' anlamını vermez; careva halk ağzına özgü 'biri' anlamındadır. Türkçedeki 'kimse gelmedi' yapısıyla örtüşür: hem zamir hem fiil olumsuz.",
+     "l": 1
+    },
+    {
+     "q": "Deși am trimis trei e-mailuri, nu am primit ---- răspuns de la companie.",
+     "o": [
+      "niciun",
+      "nimic",
+      "nimeni",
+      "oricare",
+      "fiecare"
+     ],
+     "a": 0,
+     "e": "İsimden önce gelen olumsuz belirleyici niciun (eril/nötr) / nicio (dişil) biçimindedir ve fiildeki nu ile birlikte kullanılır: nu am primit niciun răspuns (hiçbir cevap almadım). nimic 'hiçbir şey' anlamında bir zamirdir, isimden önce sıfat gibi kullanılmaz; nimeni kişi bildirir; oricare ve fiecare olumsuz anlam taşımaz. răspuns nötr tekil olduğu için niciun; dişil bir isimle nicio şanse, nicio problemă denir.",
+     "l": 1
+    },
+    {
+     "q": "Pericolul unei noi alunecări de teren era ----, așa că autoritățile au evacuat imediat satul.",
+     "o": [
+      "iminent",
+      "eminent",
+      "imun",
+      "inocent",
+      "emigrant"
+     ],
+     "a": 0,
+     "e": "iminent 'eli kulağında, kaçınılmaz, çok yakın' anlamındadır ve tehlike, kriz, savaş gibi isimlerle kullanılır: pericol iminent (yakın tehlike). eminent paronimidir ve 'seçkin, üstün' anlamında kişiler için kullanılır (un profesor eminent); imun 'bağışık', inocent 'masum', emigrant 'göçmen' demektir. Köyün hemen tahliye edilmesi tehlikenin yakın olduğunu gösterir; ses benzerliğine değil bağlama bakın.",
+     "l": 2
+    },
+    {
+     "q": "Bunicii mei sunt ---- din Bucovina, dar s-au stabilit la Timișoara după război.",
+     "o": [
+      "originali",
+      "orientați",
+      "organici",
+      "ordinari",
+      "originari"
+     ],
+     "a": 4,
+     "e": "originar din (… kökenli, ... doğumlu) bir kişinin ya da şeyin nereden geldiğini bildirir ve din edatıyla kullanılır: sunt originari din Bucovina (Bukovina kökenliler). original 'özgün, orijinal' anlamındadır (o idee originală) ve köken bildirmez; bu çift YDS'nin klasik paronim tuzağıdır. orientați 'yönelmiş', organici 'organik', ordinari 'sıradan, kaba' demektir. Cümledeki din edatı doğru cevabı doğrulayan yapısal ipucudur.",
+     "l": 3
+    },
+    {
+     "q": "În anii '90, mulți ingineri și medici au ---- din țară în Canada și în Statele Unite.",
+     "o": [
+      "emigrat",
+      "imigrat",
+      "emis",
+      "eliminat",
+      "imitat"
+     ],
+     "a": 0,
+     "e": "a emigra bir ülkeden dışarıya göç etmek (göç vermek) demektir ve din edatıyla çıkış noktasını gösterir: au emigrat din țară (ülkeden göç ettiler). a imigra tersine bir ülkeye dışarıdan gelip yerleşmektir (au imigrat în România); cümlede bakış açısı çıkılan ülkedir. a emite 'yaymak, çıkarmak', a elimina 'elemek', a imita 'taklit etmek' anlamındadır. e-/i- paronimleri: emigrant/imigrant, eminent/iminent.",
+     "l": 3
+    },
+    {
+     "q": "Directoarea i-a făcut un ---- sincer pentru discursul emoționant ținut la festivitate.",
+     "o": [
+      "complement",
+      "complot",
+      "compliment",
+      "comportament",
+      "component"
+     ],
+     "a": 2,
+     "e": "a face un compliment (iltifat etmek, övmek) kalıplaşmış bir eşdizimdir: i-a făcut un compliment pentru discurs. complement paronimdir; dil bilgisinde 'tümleç' ya da 'tamamlayıcı öge' anlamındadır ve övgü bildirmez. complot 'komplo', comportament 'davranış', component 'bileşen' demektir. sincer (içten) sıfatı ve konuşmanın duygusal olması övgü anlamını destekler. Paronimlerde tek harf farkı anlamı tamamen değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "Comisia de experți va ---- proiectele depuse în funcție de impactul lor social și economic.",
+     "o": [
+      "evolua",
+      "evacua",
+      "evalua",
+      "evoca",
+      "eluda"
+     ],
+     "a": 2,
+     "e": "a evalua 'değerlendirmek, puanlamak' anlamındadır ve în funcție de (… göre) ile ölçüt bildiren bağlamlarda kullanılır: va evalua proiectele. a evolua paronimdir ve 'gelişmek, evrilmek' demektir; nesne almaz (situația evoluează). a evacua 'tahliye etmek', a evoca 'anmak, hatırlatmak', a eluda 'atlatmak, kaçınmak' anlamındadır. Uzman komisyonun projeleri etki ölçütüne göre ele alması yalnızca 'değerlendirme' ile anlamlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Noul președinte al Curții a fost ---- în funcție în cadrul unei ceremonii oficiale.",
+     "o": [
+      "investit",
+      "învestit",
+      "înrolat",
+      "învins",
+      "inventat"
+     ],
+     "a": 1,
+     "e": "a învesti (pe cineva) bir kişiyi resmî olarak göreve getirmek, yetki vermek demektir: a fost învestit în funcție (göreve getirildi). a investi paronimdir ve 'yatırım yapmak' anlamındadır (a investi bani în ...); 'investit în funcție' bilinen bir hatadır. a înrola 'askere almak', a învinge 'yenmek', a inventa 'icat etmek' demektir. î- ile başlayan biçim makam ve yetki, i- ile başlayan biçim para ve kaynak için kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Revista publică lunar eseuri de critică ---- și interviuri cu scriitori contemporani.",
+     "o": [
+      "literală",
+      "literară",
+      "litorală",
+      "liberală",
+      "laterală"
+     ],
+     "a": 1,
+     "e": "literar 'edebiyatla ilgili, edebî' demektir: critică literară (edebiyat eleştirisi). literal paronimdir ve 'harfi harfine, kelimesi kelimesine' anlamındadır (o traducere literală); edebiyat eleştirisi anlamı vermez. litoral 'kıyıya ait', liberal 'liberal, serbest', lateral 'yanal' demektir. Bağlamda yazarlarla söyleşi ve deneme sözcükleri edebiyat alanını açıkça gösterir. Çeviri sorularında da literal/literar ayrımı tuzak olarak kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Psihologii avertizează că tensiunile de natură ---- pot afecta performanța școlară a copiilor.",
+     "o": [
+      "familiară",
+      "formală",
+      "fatală",
+      "familială",
+      "finală"
+     ],
+     "a": 3,
+     "e": "familial 'aileye ait, ailevi' anlamındadır: tensiuni de natură familială (ailevi gerginlikler). familiar paronimdir ve 'tanıdık, bildik, samimi' demektir (un chip familiar, un ton familiar); aile ilişkisi bildirmez. formal 'biçimsel', fatal 'ölümcül', final 'son' anlamındadır. Psikologlar ve çocukların okul başarısı bağlamı aile ortamını işaret eder. Akademik metinde 'mediu familial, buget familial' kalıplarına dikkat edin.",
+     "l": 3
+    },
+    {
+     "q": "Guvernul trebuie să ---- o decizie rapidă privind plafonarea prețurilor la energie.",
+     "o": [
+      "facă",
+      "dea",
+      "pună",
+      "țină",
+      "ia"
+     ],
+     "a": 4,
+     "e": "Rumencede 'karar almak' a lua o decizie ile söylenir: să ia o decizie (bir karar alması). a face o decizie İngilizce 'make a decision' yapısından çevrilen yanlış bir kalıptır; a da o decizie hukukta mahkeme kararı için sınırlı kullanılır ve genel bağlamda doğal değildir; a pune ve a ține bu isimle eşdizim kurmaz. a lua fiilinin 3. kişi dilek kipi să ia'dır (să ieie değil). Benzer: a lua măsuri, a lua în considerare.",
+     "l": 1
+    },
+    {
+     "q": "Spitalele mici din zonele rurale nu pot ---- numărului mare de pacienți din timpul iernii.",
+     "o": [
+      "da față",
+      "pune față",
+      "face față",
+      "ține față",
+      "lua față"
+     ],
+     "a": 2,
+     "e": "a face față (+ datif) 'başa çıkmak, karşılamak' anlamında kalıplaşmış bir deyimdir: nu pot face față numărului mare de pacienți (çok sayıda hastayla başa çıkamıyorlar). Tümleç datif hâlindedir: numărului. Diğer fiillerle (a da, a pune, a ține, a lua) față isminden bu anlamda deyim kurulmaz. Akademik ve gazete metinlerinde 'a face față provocărilor, crizei, cererii' kalıpları sık geçer.",
+     "l": 2
+    },
+    {
+     "q": "Profesorii ar trebui să ---- mai multă atenție elevilor timizi din clasă.",
+     "o": [
+      "facă",
+      "ia",
+      "pună",
+      "acorde",
+      "țină"
+     ],
+     "a": 3,
+     "e": "Rumencede 'dikkat göstermek, önem vermek' a acorda atenție (cuiva/ceva) ile söylenir: să acorde atenție elevilor (öğrencilere dikkat göstermeleri). Tümleç datif hâlindedir (elevilor). a face atenție konuşma dilinde 'dikkat etmek, dikkatli olmak' anlamında kullanılır ve datif tümleçle 'birine ilgi göstermek' anlamı vermez; a lua, a pune, a ține atenție ile eşdizim kurmaz. Benzer: a acorda o bursă, a acorda prioritate.",
+     "l": 3
+    },
+    {
+     "q": "Este încă prea devreme pentru a ---- concluzii definitive din aceste date preliminare.",
+     "o": [
+      "trage",
+      "lua",
+      "pune",
+      "da",
+      "ține"
+     ],
+     "a": 0,
+     "e": "'Sonuç çıkarmak' Rumencede a trage concluzii ile söylenir: a trage concluzii din date (verilerden sonuç çıkarmak). din edatı da bu kalıbın parçasıdır. a lua, a pune, a da ve a ține concluzii ismiyle eşdizim kurmaz. Türkçe 'sonuç çıkarmak' ifadesinin kelimesi kelimesine çevirisi yerine kalıbı bütün olarak öğrenin. Benzer akademik kalıplar: a trage un semnal de alarmă, a formula o ipoteză, a efectua un studiu.",
+     "l": 2
+    },
+    {
+     "q": "Din motive financiare, mulți tineri renunță ---- studii înainte de a obține diploma.",
+     "o": [
+      "de",
+      "din",
+      "pe",
+      "cu",
+      "la"
+     ],
+     "a": 4,
+     "e": "a renunța (vazgeçmek, bırakmak) fiili la edatını yönetir: a renunța la studii (okulu bırakmak), a renunța la un plan. Türkçede '-den vazgeçmek' çıkma hâli kullanıldığı için din ve de en güçlü çeldiricilerdir; pe ve cu bu fiille kullanılmaz. Fiil-edat çiftlerini birlikte ezberleyin: a renunța la, a se gândi la, a se referi la, a participa la, a contribui la.",
+     "l": 1
+    },
+    {
+     "q": "Departamentul nostru se ocupă ---- relațiile cu partenerii universitari din străinătate.",
+     "o": [
+      "cu",
+      "la",
+      "pe",
+      "în",
+      "de"
+     ],
+     "a": 4,
+     "e": "a se ocupa (ilgilenmek, uğraşmak) fiili de edatını yönetir: se ocupă de relațiile cu partenerii (ortaklarla ilişkilerle ilgilenir). Türkçede '... ile ilgilenmek' denildiği için cu en güçlü çeldiricidir ve Türk adayların tipik aktarım hatasıdır. la, pe ve în bu fiille kullanılmaz. de edatını isteyen diğer sık fiiller: a depinde de, a se teme de, a avea nevoie de, a-și aminti de.",
+     "l": 1
+    },
+    {
+     "q": "Concluziile raportului se bazează ---- date colectate pe parcursul a zece ani.",
+     "o": [
+      "pe",
+      "de",
+      "la",
+      "în",
+      "cu"
+     ],
+     "a": 0,
+     "e": "a se baza (dayanmak) fiili pe edatını yönetir: se bazează pe date (verilere dayanır). Türkçedeki '-e dayanmak' yönelme hâli la'yı çağrıştırdığı için la güçlü bir çeldiricidir. de (a depinde de), în (a consta în) ve cu başka fiillerin edatlarıdır. Akademik metinlerde 'pe baza', 'pe baza datelor', 'se bazează pe' kalıpları sıktır; edatı fiille birlikte öğrenmek kelime ve cloze sorularını hızlandırır.",
+     "l": 1
+    },
+    {
+     "q": "'Datele preliminare sugerează o ameliorare treptată a situației economice.' cümlesindeki 'ameliorare' sözcüğüne anlamca en yakın sözcük hangisidir?",
+     "o": [
+      "înrăutățire",
+      "amânare",
+      "evaluare",
+      "stagnare",
+      "îmbunătățire"
+     ],
+     "a": 4,
+     "e": "ameliorare 'iyileşme, düzelme' anlamındadır (a ameliora = iyileştirmek) ve en yakın eş anlamlısı îmbunătățire'dir. înrăutățire tam tersidir (kötüleşme); stagnare 'durgunluk', amânare 'erteleme', evaluare 'değerlendirme' demektir. Eş anlam sorularında önce sözcüğün olumlu mu olumsuz mu olduğunu belirleyin: treptată (kademeli) ve sugerează bağlamı yönü göstermez, bu yüzden sözcüğün kendisini bilmek gerekir.",
+     "l": 1
+    },
+    {
+     "q": "'Autoritățile au luat măsuri pentru a diminua efectele secetei asupra agriculturii.' cümlesindeki 'a diminua' fiiline anlamca en yakın fiil hangisidir?",
+     "o": [
+      "a reduce",
+      "a amplifica",
+      "a analiza",
+      "a ignora",
+      "a prevedea"
+     ],
+     "a": 0,
+     "e": "a diminua 'azaltmak, hafifletmek' demektir ve eş anlamlısı a reduce'dir: a diminua / a reduce efectele (etkileri azaltmak). a amplifica zıt anlamlıdır (artırmak, büyütmek); a analiza 'çözümlemek', a ignora 'görmezden gelmek', a prevedea 'öngörmek' demektir. Önlem almak (a lua măsuri) bağlamı da kuraklığın etkilerini azaltma amacını destekler. Akademik eş anlamlılar: a spori = a crește, a diminua = a reduce.",
+     "l": 1
+    },
+    {
+     "q": "Noua lege privind protecția datelor a stârnit ---- aprinse în rândul specialiștilor.",
+     "o": [
+      "descoperiri",
+      "dezbateri",
+      "dezastre",
+      "deznodăminte",
+      "desene"
+     ],
+     "a": 1,
+     "e": "a stârni dezbateri (tartışma başlatmak, alevlendirmek) yaygın bir eşdizimdir; aprins sıfatı da 'hararetli' anlamında dezbateri ile kalıplaşmıştır: dezbateri aprinse. descoperiri 'keşifler', dezastre 'felaketler', deznodăminte 'sonuçlar, çözülmeler', desene 'çizimler' demektir ve bir yasanın uzmanlar arasında yarattığı etkiyi anlatmaz. Kelime sorularında boşluğun hem fiille (a stârni) hem sıfatla (aprinse) uyumunu kontrol edin.",
+     "l": 2
+    },
+    {
+     "q": "Scandalul de corupție a provocat o lipsă de ---- a cetățenilor în instituțiile statului.",
+     "o": [
+      "încercare",
+      "încălzire",
+      "încredere",
+      "încărcare",
+      "încheiere"
+     ],
+     "a": 2,
+     "e": "lipsă de încredere (güven eksikliği) ve încredere în (… e güven) kalıpları birlikte kullanılır: lipsa de încredere a cetățenilor în instituții. Cümledeki în instituțiile statului ifadesi a avea încredere în yapısını doğrular. încercare 'deneme', încălzire 'ısınma', încărcare 'yükleme', încheiere 'bitiş, sonuç' demektir ve yolsuzluk skandalının yarattığı etkiyi anlatmaz. Aynı önekle başlayan sözcükler YDS'de sık çeldirici olarak verilir.",
+     "l": 2
+    },
+    {
+     "q": "'Raporu okumadan imzaladı.' cümlesinin Rumence karşılığı hangisidir?",
+     "o": [
+      "A semnat raportul după ce l-a citit.",
+      "A citit raportul fără să-l semneze.",
+      "A semnat raportul fără să-l citească.",
+      "Nu a semnat raportul pentru că nu l-a citit.",
+      "A semnat raportul înainte să-l fi scris."
+     ],
+     "a": 2,
+     "e": "'-meden' yapısı fără să + dilek kipiyle karşılanır; nesne kısa zamirle tekrar edilir: fără să-l citească (onu okumadan). 'după ce l-a citit' okuduktan sonra imzaladığını söyler ve anlamı tersine çevirir; 'A citit raportul fără să-l semneze' eylemlerin rollerini değiştirir (imzalamadan okudu); 'pentru că nu l-a citit' imzanın atılmadığını söyler; 'înainte să-l fi scris' yazma eylemini uydurur. Çeviride ana yüklemi ve yan cümle ilişkisini birlikte eşleyin.",
+     "l": 2
+    },
+    {
+     "q": "'Konferansın düzenlendiği şehir, tarihî yapılarıyla ünlüdür.' cümlesinin Rumence karşılığı hangisidir?",
+     "o": [
+      "Orașul care organizează conferința este renumit pentru clădirile sale istorice.",
+      "Orașul în care este organizată conferința este renumit pentru clădirile sale istorice.",
+      "Conferința organizată în oraș a fost renumită pentru clădirile sale istorice.",
+      "Orașul în care a fost organizată conferința va deveni renumit pentru clădirile istorice.",
+      "Clădirile istorice ale orașului au găzduit o conferință renumită."
+     ],
+     "a": 1,
+     "e": "Türkçedeki '-diği şehir' yer bildiren bir ilgi cümlesidir ve în care ile karşılanır; konferans düzenleyen değil düzenlenen olduğu için edilgen gerekir: orașul în care este organizată conferința. 'Orașul care organizează' şehri düzenleyici yapar; 'Conferința ... a fost renumită' ünlü olanı konferans yapar; 'va deveni renumit' zamanı ve anlamı değiştirir; son seçenek yapıları ve ünün sahibini bozar. Önce ana cümlenin öznesini (şehir) ve yüklemini (ünlüdür) bulun.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Rumence cümlelerden hangisi ilgi zamiri ve ikileme kullanımı bakımından hatalıdır?",
+     "o": [
+      "Studenta căreia i-am împrumutat notițele a promovat examenul.",
+      "Orașul în care locuiesc are un parc foarte mare.",
+      "Cartea pe care am citit ieri mi s-a părut foarte interesantă.",
+      "Profesorul al cărui curs îl urmez este foarte exigent.",
+      "Colegii cu care lucrez sunt foarte amabili."
+     ],
+     "a": 2,
+     "e": "İlgi zamiri pe care belirli nesne konumunda kullanıldığında standart Rumence fiilde kısa zamirle ikileme ister: Cartea pe care am citit-o ieri. -o zamiri eksik olduğu için bu cümle hatalıdır. căreia i-am împrumutat datif ikilemesini doğru yapar; în care yer bildirir; al cărui curs îl urmez hem tamlayan uyumunu hem nesne ikilemesini doğru kurar; cu care edatlı ilgi zamiridir ve ikileme istemez. Hata bulma sorularında önce pe ve ikileme kontrol edilir.",
+     "l": 3
     }
    ]
   },

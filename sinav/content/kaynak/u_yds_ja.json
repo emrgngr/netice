@@ -536,6 +536,877 @@
      "a": 4,
      "e": "でさえ '… bile' anlamındadır; しかねている ise かねる'nın süren biçimidir: 'çözmekte zorlanıyor, çözemiyor'. Bu iki bilgi birleşince 'uzmanlar bile çözmekte güçlük çekiyor' anlamı çıkar. 'Yalnızca uzmanlar' でさえ'yi だけ gibi okur; 'kolayca çözüldü' かねる'yı olumlu sanır; 'istemiyor' isteksizlik bildirir, oysa かねる güçlük bildirir; son seçenek metinde olmayan bir karşılaştırma ekler.",
      "l": 3
+    },
+    {
+     "q": "はじめまして。私は山本と___。どうぞよろしくお願いいたします。",
+     "o": [
+      "おっしゃいます",
+      "お言いになります",
+      "申します",
+      "言われます",
+      "申されます"
+     ],
+     "a": 2,
+     "e": "Kendini tanıtan kişi kendi 'söylemek' eylemini alçaltır: 言う fiilinin 謙譲語 karşılığı 申す'dır ve 'adım … ' kalıbı 〜と申します olur. おっしゃる ve お言いになる başkasının sözünü yüceltir (お言いになる zaten kullanılmayan bir biçimdir); 言われます ya edilgen ya da hafif 尊敬語'dur. 申されます alçaltma fiiline yüceltme eki ekleyen karışık bir biçimdir ve hatalı sayılır. Ölçülen beceri: kendini tanıtırken 謙譲語.",
+     "l": 1
+    },
+    {
+     "q": "社長、来月の展示会の件は、もう___か。",
+     "o": [
+      "ご存じです",
+      "存じております",
+      "存じ上げております",
+      "承知しております",
+      "拝見しております"
+     ],
+     "a": 0,
+     "e": "Soru şirket başkanına soruluyor; 'biliyor musunuz?' 尊敬語 ile ご存じですか olur. 存じる, 存じ上げる ve 承知する 'bilmek/anlamak' fiillerinin 謙譲語 biçimleridir ve yalnızca konuşanın kendi bilgisi için kullanılır; üstüne sorulduğunda onu alçaltmış olursunuz. 拝見する ise 'bakmak' anlamında 謙譲語'dur ve anlamca da uymaz. Ölçülen beceri: 知る fiilinin saygı biçimleri.",
+     "l": 2
+    },
+    {
+     "q": "先ほど部長が___ように、来月から新しい勤務制度が始まります。",
+     "o": [
+      "申し上げた",
+      "伺った",
+      "拝聴した",
+      "お申しになった",
+      "おっしゃった"
+     ],
+     "a": 4,
+     "e": "Söyleyen kişi müdürdür (部長), yani saygı gösterilen üst kişidir; onun 'söylemek' eylemi おっしゃる ile yüceltilir. 申し上げる konuşanın üste söylemesi, 伺う 'sormak/dinlemek', 拝聴する 'dinlemek' anlamında 謙譲語'dur; özne 部長 olduğunda kullanılamaz. お申しになる biçimi alçaltma fiili 申す'yı yüceltme kalıbına sokan hatalı bir yapıdır. Kural: önce öznenin kim olduğunu bulun.",
+     "l": 2
+    },
+    {
+     "q": "（受付で客に）ただ今、担当の者がこちらに___ので、少々お待ちください。",
+     "o": [
+      "いらっしゃいます",
+      "参ります",
+      "お越しになります",
+      "お見えになります",
+      "来られます"
+     ],
+     "a": 1,
+     "e": "Konuşan resepsiyon görevlisi, kendi şirketinin çalışanından dışarıdaki müşteriye söz ediyor. Japon saygı dilinde iç grup (内) dış gruba (外) karşı alçaltılır; bu yüzden şirket çalışanının gelişi 謙譲語 参る ile söylenir. いらっしゃる, お越しになる, お見えになる ve 来られる hepsi 尊敬語'dur ve kendi çalışanını müşterinin önünde yüceltmek hatasıdır. Ölçülen beceri: 内・外 ayrımı.",
+     "l": 3
+    },
+    {
+     "q": "先生がお書きになった新しいご本を、さっそく___。",
+     "o": [
+      "お読みになりました",
+      "ご覧になりました",
+      "読まれました",
+      "拝読しました",
+      "お読みくださいました"
+     ],
+     "a": 3,
+     "e": "Kitabı okuyan konuşanın kendisidir; kendi 'okumak' eylemi için 謙譲語 拝読する kullanılır. お読みになる ve ご覧になる öğretmenin eylemi için kurulan 尊敬語'dur; 読まれる hafif 尊敬語 ya da edilgendir ve konuşana uygulanamaz; お読みくださる 'bana okuma iyiliğinde bulunmak' anlamına gelir ve öznenin öğretmen olmasını gerektirir. Cümlenin ilk yarısında お書きになった doğru biçimde öğretmeni yüceltiyor.",
+     "l": 2
+    },
+    {
+     "q": "部長、会議の議事録を今日中にメールで___ましょうか。",
+     "o": [
+      "お送りになり",
+      "お送りし",
+      "送られ",
+      "お送りくださり",
+      "送らせられ"
+     ],
+     "a": 1,
+     "e": "Konuşan, kendi yapacağı bir işi üstüne öneriyor: 'tutanağı e-postayla göndereyim mi?' Kendi eylemi için お + ます kökü + する kalıbı (謙譲語) kullanılır: お送りしましょうか. お送りになる 尊敬語'dur ve konuşanı yüceltir; 送られる edilgen ya da 尊敬語; お送りくださる karşı tarafın gönderme iyiliğini anlatır; 送らせられる ettirgen-edilgendir ve 'göndermeye zorlanmak' anlamı verir.",
+     "l": 2
+    },
+    {
+     "q": "社長は明日の取締役会に___か。",
+     "o": [
+      "ご出席します",
+      "ご出席いたします",
+      "ご出席申します",
+      "ご出席させます",
+      "ご出席になります"
+     ],
+     "a": 4,
+     "e": "Toplantıya katılacak kişi şirket başkanıdır; Çince kökenli isimlerde 尊敬語 kalıbı ご + isim + になる'dır: ご出席になりますか. ご出席します ve ご出席いたします 謙譲語 kalıbıdır (ご〜する/いたす) ve üstün eylemine uygulanınca onu alçaltır; bu, Türk öğrencilerin en sık yaptığı hatalardandır. ご出席申します diye bir kalıp yoktur; ご出席させます ettirgen olup 'katılmasını sağlamak' anlamı verir.",
+     "l": 1
+    },
+    {
+     "q": "次の文のうち、敬語の使い方が誤っているものはどれか。",
+     "o": [
+      "お客様、こちらで少々お待ちしてください。",
+      "お客様、こちらで少々お待ちください。",
+      "先生がお書きになった論文を拝読しました。",
+      "明日、改めてこちらからご連絡いたします。",
+      "部長はただ今、席を外しております。"
+     ],
+     "a": 0,
+     "e": "お待ちしてください hatalıdır: お〜する 謙譲語 kalıbıdır ve konuşanın kendi eylemi içindir; müşteriden rica ederken 尊敬語 rica kalıbı お + ます kökü + ください kullanılır (お待ちください). Öteki cümleler doğrudur: öğretmenin yazması お書きになる, konuşanın okuması 拝読する, kendi iletişimi ご連絡いたします ile kurulmuştur; müdürden dışarıya söz ederken 席を外しております demek de iç grubu alçaltma kuralına uyar.",
+     "l": 3
+    },
+    {
+     "q": "先生がわざわざ私のために推薦状を書いて___。",
+     "o": [
+      "いただきました",
+      "さしあげました",
+      "くださいました",
+      "もらいました",
+      "あげました"
+     ],
+     "a": 2,
+     "e": "Cümlede yapan kişi 先生 ve が ile gösterilmiştir; üstün konuşana bir iyilik yapması 〜てくださる ile anlatılır. いただく ve もらう 'iyiliği almak' anlamındadır ve yapan kişi に ile gösterilir (先生に書いていただいた); 先生が … いただきました yapısı bu yüzden hatalıdır. さしあげる ve あげる konuşanın başkasına vermesidir ve yönü ters çevirir. Ölçülen beceri: verme-alma fiillerinde yön ve partikül.",
+     "l": 3
+    },
+    {
+     "q": "私どもは、___の新製品について詳しくお話を伺いたいと考えております。",
+     "o": [
+      "弊社",
+      "当社",
+      "小社",
+      "御社",
+      "私ども"
+     ],
+     "a": 3,
+     "e": "Konuşan karşı şirketin yeni ürünü hakkında bilgi almak istiyor; karşı şirket iş dilinde konuşurken 御社 diye anılır (yazıda 貴社). 弊社, 当社 ve 小社 konuşanın kendi şirketini alçakgönüllülükle anan sözcüklerdir; cümlenin başında zaten 私ども (biz) geçtiği için kendi şirketinin ürününü sormak da mantıksızdır. 私ども ise 'biz' anlamında alçakgönüllü bir zamirdir ve şirket adı yerine geçmez.",
+     "l": 1
+    },
+    {
+     "q": "どうぞ、温かいうちに___ください。",
+     "o": [
+      "召し上がって",
+      "いただいて",
+      "頂戴して",
+      "召し上がられて",
+      "食べられて"
+     ],
+     "a": 0,
+     "e": "Ev sahibi misafire yemeğini sıcakken yemesini rica ediyor; misafirin eylemi 尊敬語 召し上がる ile yüceltilir: 召し上がってください. いただく ve 頂戴する konuşanın kendi yemesi ya da alması için kullanılan 謙譲語'dur; misafire söylenirse onu alçaltır. 召し上がられる 尊敬語 fiile bir de られる ekleyen çifte saygıdır (二重敬語) ve hatalı kabul edilir; 食べられて edilgen ya da yeterlilik biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "この小説は三十以上の言語に___、世界中で読まれている。",
+     "o": [
+      "翻訳させ",
+      "翻訳し",
+      "翻訳させられ",
+      "翻訳され",
+      "翻訳でき"
+     ],
+     "a": 3,
+     "e": "Özne 小説 (roman) bir eylemi yapamaz, eylemden etkilenir: 'otuzdan fazla dile çevrilmiş ve dünyanın her yerinde okunuyor'. Bu doğrudan edilgen 翻訳される ile kurulur; yüklemdeki 読まれている da edilgendir. 翻訳させる ettirgen, 翻訳する etken, 翻訳させられる ettirgen-edilgen, 翻訳できる yeterlilik biçimidir; hiçbiri romanı eylemden etkilenen öğe yapmaz. Ölçülen beceri: nesnel edilgen.",
+     "l": 1
+    },
+    {
+     "q": "夜中に隣の家の赤ちゃんに___、ほとんど眠れなかった。",
+     "o": [
+      "泣かせて",
+      "泣かれて",
+      "泣いて",
+      "泣けて",
+      "泣かして"
+     ],
+     "a": 1,
+     "e": "Bebeğin ağlaması konuşanın elinde olmayan ve onu rahatsız eden bir olaydır; nesnesi olmayan geçişsiz fiiller bile Japoncada 'zarar gören' edilgene girer: 赤ちゃんに泣かれる 'bebek ağladı, uyuyamadım'. 泣かせる ve 泣かす ettirgendir ('ağlatmak'); 泣いて etken olup ağlayanı konuşan yapar ve 赤ちゃんに ile uyuşmaz; 泣ける 'ağlayabilmek, ağlayası gelmek' anlamındadır. Türkçede bu yapının karşılığı yoktur.",
+     "l": 2
+    },
+    {
+     "q": "このお寺は、八世紀に建て___と言われている。",
+     "o": [
+      "させた",
+      "た",
+      "られた",
+      "させられた",
+      "られる"
+     ],
+     "a": 2,
+     "e": "Konu 寺 (tapınak) olduğu için eylemden etkilenen öğedir; geçmişte tamamlanmış bir olay anlatıldığından geçmiş zamanlı edilgen 建てられた gerekir: 'sekizinci yüzyılda inşa edildiği söylenir'. 建てさせた ettirgen, 建てた etken biçimdir ve tapınağı inşa eden kişi yapar; 建てさせられた 'inşa etmeye zorlandı' anlamındadır; 建てられる şimdiki/gelecek zamandır ve 八世紀 ile çelişir.",
+     "l": 1
+    },
+    {
+     "q": "会議は毎月第一月曜日に本社で___。",
+     "o": [
+      "開く",
+      "開かせる",
+      "開ける",
+      "開けられる",
+      "開かれる"
+     ],
+     "a": 4,
+     "e": "Toplantı kendiliğinden açılamaz, düzenlenir; 'toplantı düzenlenir' anlamını edilgen 開かれる verir (会議が開かれる). 開く (ひらく) geçişli olarak 'düzenlemek' anlamındadır ve 会議は öznesiyle etken okunur; 開かせる ettirgen biçimdir; 開ける (あける) kapı ya da kutu açmak içindir ve toplantıyla eşdizim kurmaz; 開けられる da aynı fiilin edilgenidir. Haber ve duyuru dilinde 〜が開かれる kalıbı çok yaygındır.",
+     "l": 1
+    },
+    {
+     "q": "「私は弟にケーキを食べられた。」の意味に最も近いものはどれか。",
+     "o": [
+      "Kardeşime pasta yedirdim.",
+      "Kardeşim bana pasta yedirdi.",
+      "Kardeşim pastamı yedi ve bu beni üzdü.",
+      "Kardeşim pastayı yiyebildi.",
+      "Ben kardeşimin pastasını yedim."
+     ],
+     "a": 2,
+     "e": "食べられた burada dolaylı (zarar gören) edilgendir: eylemi yapan 弟 (に ile), etkilenen 私'dır; nesne ケーキ を ile kalır. Anlam: 'kardeşim (benim) pastamı yedi, başıma bu geldi'. 'Yedirdim' ve 'yedirdi' ettirgen anlamıdır (食べさせた); 'yiyebildi' yeterlilik biçimi olarak okunmuştur ama özne 私 olduğundan bu yorum olmaz; 'Kardeşimin pastasını yedim' ise yiyen kişiyi ters çevirir. Türkçede bu ton çoğu zaman 'başıma geldi' ile verilir.",
+     "l": 2
+    },
+    {
+     "q": "この写真を見ると、子どものころのことが自然と思い___。",
+     "o": [
+      "出される",
+      "出させる",
+      "出させられる",
+      "出す",
+      "出している"
+     ],
+     "a": 0,
+     "e": "自然と (kendiliğinden) zarfı ve が partikülü kendiliğinden oluşan bir duyguyu gösterir; Japoncada bu, edilgen biçimin 自発 (kendiliğinden) kullanımıyla anlatılır: 思い出される 'insanın aklına geliyor'. 思い出す etken fiildir ve nesneyi を ile ister; 思い出させる ettirgendir ve nesne を ile gelir (写真が…を思い出させる); 思い出させられる ve 思い出している da が ile ve 自然と ile uyuşmaz. 案じられる, 感じられる da aynı türdendir.",
+     "l": 3
+    },
+    {
+     "q": "部長は新人に報告書を三回も書き直___。",
+     "o": [
+      "された",
+      "させられた",
+      "せた",
+      "した",
+      "させた"
+     ],
+     "a": 4,
+     "e": "Yaptıran kişi 部長 (は), yapan kişi 新人 (に), eylem 書き直す: 'müdür yeni çalışana raporu üç kez yeniden yazdırdı'. Bu ettirgen 書き直させる ile kurulur. 書き直された edilgen olur ve müdürü etkilenen kişi yapar; 書き直させられた müdürün zorla yaptırıldığını söyler; 書き直せた yeterlilik biçimidir; 書き直した etken biçimdir ve 新人に ile uyuşmaz. 三回も (üç kez birden) vurgusu da yaptırmanın ağırlığını gösterir.",
+     "l": 1
+    },
+    {
+     "q": "子どもが留学したいと言うので、親として好きなように___ことにした。",
+     "o": [
+      "される",
+      "させる",
+      "させられる",
+      "してもらう",
+      "してくれる"
+     ],
+     "a": 1,
+     "e": "Ettirgen yalnızca zorlama değil izin verme anlamı da taşır: 好きなようにさせる 'istediği gibi yapmasına izin vermek'. Bağlam (çocuk istiyor, ebeveyn karar veriyor) izin anlamını gösterir. される edilgendir ve ebeveyni etkilenen kişi yapar; させられる ebeveynin zorla yaptırıldığını söyler; してもらう ve してくれる iyilik alma-verme kalıplarıdır ve öznenin kendisinin değil başkasının yapmasını gerektirir. Ölçülen beceri: izin ettirgeni.",
+     "l": 2
+    },
+    {
+     "q": "先生の冗談が、教室のみんなを___。",
+     "o": [
+      "笑われた",
+      "笑わされた",
+      "笑った",
+      "笑わせた",
+      "笑えた"
+     ],
+     "a": 3,
+     "e": "Şaka sınıftakileri güldürdü: geçişsiz bir fiil (笑う) ettirgen yapılınca etkilenen kişi を ile gösterilir: みんなを笑わせた. 笑われた edilgendir ve 'alay edildi' anlamı verir; 笑わされた ettirgen-edilgendir ve öznenin güldürüldüğünü söyler; 笑った etken biçim みんなを nesnesiyle 'herkese güldü' gibi farklı bir anlam doğurur; 笑えた yeterlilik bildirir. Duygu fiillerinde (泣かせる, 驚かせる, 喜ばせる) bu yapı çok yaygındır.",
+     "l": 1
+    },
+    {
+     "q": "新入社員のころは、毎晩遅くまで上司に酒を飲ま___。",
+     "o": [
+      "せた",
+      "された",
+      "れた",
+      "せてくれた",
+      "せてもらった"
+     ],
+     "a": 1,
+     "e": "Yeni çalışanken her gece amir tarafından içmeye zorlanmak, ettirgen-edilgenle anlatılır. 飲む gibi う-grubu fiillerde 飲ませられる'nın kısa biçimi 飲まされる'dır: 飲まされた 'içirildim'. 飲ませた konuşanın amire içirmesidir; 飲まれた edilgen ya da 尊敬語'dur; 飲ませてくれた ve 飲ませてもらった iyilik anlamı taşır ve 毎晩遅くまで ifadesindeki yakınma tonuyla çelişir. Ölçülen beceri: kısa ettirgen-edilgen biçimi.",
+     "l": 2
+    },
+    {
+     "q": "彼の講演を聞いて、自分の働き方について深く考え___。",
+     "o": [
+      "させた",
+      "られた",
+      "てもらった",
+      "ていただいた",
+      "させられた"
+     ],
+     "a": 4,
+     "e": "考えさせられる, ettirgen-edilgenin 'bir şeyin insanı düşünmeye sevk etmesi' anlamındaki N1 kullanımıdır: 'konuşmayı dinleyince kendi çalışma biçimim üzerine derin derin düşündüm (düşünmeden edemedim)'. 考えさせた konuşanın başkasını düşündürmesidir; 考えられた edilgen ya da yeterlilik okunur ve 'düşünülebildi' gibi anlamsız olur; 考えてもらった ve 考えていただいた başkasının düşünmesini anlatır ve özneyle çelişir.",
+     "l": 3
+    },
+    {
+     "q": "「母は私に好きな大学を選ばせてくれた。」の意味に最も近いものはどれか。",
+     "o": [
+      "Annem istediğim üniversiteyi seçmeme izin verdi.",
+      "Annem benim yerime bir üniversite seçti.",
+      "Annem beni istemediğim bir üniversiteye zorladı.",
+      "Annem üniversite seçmemi hiç istemedi.",
+      "Annem üniversiteyi seçmek zorunda kaldı."
+     ],
+     "a": 0,
+     "e": "選ばせる ettirgendir; 〜てくれる ile birleşince zorlama değil, konuşan için yapılan bir iyilik olarak 'izin verme' anlamı kazanır: 'annem istediğim üniversiteyi seçmeme izin verdi'. 'Benim yerime seçti' 選んでくれた olurdu; 'zorladı' ettirgenin zorlama okumasıdır ama くれた ve 好きな ile çelişir; 'istemedi' anlamı cümlede yoktur; 'seçmek zorunda kaldı' ettirgen-edilgen (選ばされた) okumasıdır.",
+     "l": 2
+    },
+    {
+     "q": "台風は、今夜から明日の朝___九州に最も接近する見込みです。",
+     "o": [
+      "にわたって",
+      "に沿って",
+      "にかけて",
+      "に際して",
+      "をめぐって"
+     ],
+     "a": 2,
+     "e": "〜から〜にかけて iki zaman ya da yer noktası arasındaki yaklaşık aralığı bildirir: 'bu geceden yarın sabaha kadar'. Hava durumu dilinde çok sık geçer. にわたって bir sürenin ya da alanın tamamını kaplama bildirir ve genellikle から ile değil, 三日間にわたって gibi süre ifadesiyle gelir; に沿って 'boyunca, uygun olarak'; に際して 'vesilesiyle, sırasında'; をめぐって 'üzerine tartışma' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "この調査は、十年___全国で行われ、多くの貴重なデータが集められた。",
+     "o": [
+      "に先立って",
+      "に応じて",
+      "に沿って",
+      "にわたって",
+      "に際して"
+     ],
+     "a": 3,
+     "e": "十年 bir süre ifadesidir ve araştırmanın bu sürenin tamamını kapladığı anlatılıyor: 'on yıl boyunca ülke çapında yapıldı'. Süre ya da alan kaplamayı にわたって (〜にわたり) bildirir. に先立って 'den önce', に応じて 'e göre, -e uygun olarak', に沿って 'boyunca, doğrultusunda', に際して 'vesilesiyle' anlamındadır; hiçbiri bir sürenin tamamını kaplama anlamı vermez. Ölçülen beceri: süre bildiren bileşik partikül.",
+     "l": 2
+    },
+    {
+     "q": "工事の開始___、地域住民を対象とした説明会が開かれた。",
+     "o": [
+      "に先立って",
+      "にわたって",
+      "に応じて",
+      "に反して",
+      "を問わず"
+     ],
+     "a": 0,
+     "e": "Bilgilendirme toplantısı inşaat başlamadan önce yapıldı; resmî dilde 'bir şeyden önce, hazırlık olarak' anlamını に先立って verir. にわたって süre kaplama, に応じて 'e göre, uygun olarak', に反して 'aksine', を問わず 'fark etmeksizin' anlamındadır. 'İnşaatın başlamasının aksine toplantı yapıldı' ya da 'başlamasına göre' anlamsız olur. に先立ち biçimi de haber ve duyurularda sık görülür.",
+     "l": 2
+    },
+    {
+     "q": "会場の広さは、参加者の人数___決めることにしましょう。",
+     "o": [
+      "にわたって",
+      "に先立って",
+      "をこめて",
+      "に応じて",
+      "に際して"
+     ],
+     "a": 3,
+     "e": "Salonun büyüklüğü katılımcı sayısına göre belirlenecek: bir değişkene uyum sağlama anlamını に応じて verir. にわたって süre ya da alan kaplama, に先立って 'den önce', をこめて 'katarak' (心をこめて), に際して 'vesilesiyle' anlamındadır. 'Katılımcı sayısı boyunca' ya da 'katılımcı sayısını katarak' anlamsızdır. に応じて genellikle 人数, 能力, 必要, 状況, 要望 gibi değişebilen isimlerle kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "東京___、大阪や名古屋などの大都市で地価が上昇している。",
+     "o": [
+      "をこめて",
+      "をはじめ",
+      "に際して",
+      "に応じて",
+      "にわたって"
+     ],
+     "a": 1,
+     "e": "Cümlede bir grup sayılıyor ve ilk, en temsilî örnek öne çıkarılıyor: 'başta Tokyo olmak üzere Osaka ve Nagoya gibi büyük kentlerde'. Bu anlamı をはじめ (をはじめとして) verir; ardından gelen や…など sıralaması da ipucudur. をこめて 'katarak', に際して 'vesilesiyle', に応じて 'e göre', にわたって 'boyunca' anlamındadır ve sayma işlevi görmez.",
+     "l": 1
+    },
+    {
+     "q": "母は家族のために、毎朝心___お弁当を作ってくれる。",
+     "o": [
+      "を通じて",
+      "をめぐって",
+      "をこめて",
+      "に沿って",
+      "をもとに"
+     ],
+     "a": 2,
+     "e": "'Anne her sabah sevgiyle (yürekten) yemek kutusu hazırlıyor': bir duyguyu eyleme katma anlamını をこめて verir ve 心, 愛, 感謝, 願い gibi isimlerle kalıplaşmıştır. を通じて 'aracılığıyla, boyunca', をめぐって 'üzerine tartışma', に沿って 'doğrultusunda', をもとに 'temel alarak' anlamındadır. 'Yüreği temel alarak' ya da 'yürek üzerine tartışarak' anlamsız olur.",
+     "l": 1
+    },
+    {
+     "q": "この映画は、実際に起きた事件___作られた。",
+     "o": [
+      "をこめて",
+      "にわたって",
+      "に際して",
+      "を問わず",
+      "をもとに"
+     ],
+     "a": 4,
+     "e": "Film gerçek bir olaydan yola çıkılarak yapılmıştır; bir kaynağı malzeme ya da çıkış noktası olarak kullanmayı をもとに (をもとにして) bildirir. をこめて duygu katma, にわたって süre kaplama, に際して 'vesilesiyle', を問わず 'fark etmeksizin' anlamındadır. をもとに ile に基づいて yakındır; ancak をもとに yaratıcı uyarlamada, に基づいて ise veri ya da kurala dayanmada daha sık kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "一年間の留学生活___、さまざまな国の友人を作ることができた。",
+     "o": [
+      "に際して",
+      "に先立って",
+      "を通じて",
+      "をこめて",
+      "に反して"
+     ],
+     "a": 2,
+     "e": "Arkadaş edinme, bir yıllık yurt dışı öğrenim süresi boyunca ve onun aracılığıyla gerçekleşti; hem 'boyunca' hem 'aracılığıyla' anlamını を通じて (を通して) verir. に際して belirli bir anı ('vesilesiyle') bildirir ve süreç anlamı taşımaz; に先立って 'den önce', をこめて 'katarak', に反して 'aksine' anlamındadır. Türk öğrenciler に際して ile を通じて'yu 'sırasında' çevirisi yüzünden karıştırabilir.",
+     "l": 3
+    },
+    {
+     "q": "本日の会議は、お手元の資料___進めさせていただきます。",
+     "o": [
+      "に沿って",
+      "を問わず",
+      "をめぐって",
+      "にわたって",
+      "に先立って"
+     ],
+     "a": 0,
+     "e": "Toplantı elinizdeki belgeye uygun olarak, onu izleyerek yürütülecek: bir plan, kılavuz ya da akışı izlemeyi に沿って bildirir (方針に沿って, 計画に沿って). を問わず 'fark etmeksizin', をめぐって 'üzerine tartışma', にわたって 'boyunca' süre kaplama, に先立って 'den önce' anlamındadır. 進めさせていただきます ise ettirgen + いただく ile kurulan kibar bir iş dili kalıbıdır.",
+     "l": 2
+    },
+    {
+     "q": "受験___、受験生は次の注意事項をよく読んでおいてください。",
+     "o": [
+      "にわたって",
+      "をこめて",
+      "を問わず",
+      "にかけて",
+      "に際して"
+     ],
+     "a": 4,
+     "e": "Sınava girme gibi özel ve resmî bir durum 'vesilesiyle, … sırasında' yapılacak işler に際して ile anlatılır; resmî duyurularda çok kullanılır (入学に際して, 出発に際して). にわたって süre kaplama, をこめて duygu katma, を問わず 'fark etmeksizin' anlamındadır; にかけて ise iki zaman ya da yer arasını bildirir ve tek bir isimle 'sınav sırasında' anlamı vermez.",
+     "l": 3
+    },
+    {
+     "q": "今年の卒業式は、市民会館の大ホール___行われる。",
+     "o": [
+      "にとって",
+      "において",
+      "について",
+      "に対して",
+      "として"
+     ],
+     "a": 1,
+     "e": "Törenin yapılacağı yer belirtiliyor; resmî yazı dilinde で yerine において kullanılır: 大ホールにおいて行われる 'büyük salonda yapılacak'. にとって değerlendirme ('… açısından'), について konu ('hakkında'), に対して yönelme ya da zıtlık, として rol ('olarak') bildirir; hiçbiri olay yeri bildirmez. において ayrıca 'alanında' anlamında da kullanılır (経済において).",
+     "l": 1
+    },
+    {
+     "q": "子どものころは、夏になると毎日のようにこの川で泳いだ___だ。",
+     "o": [
+      "べき",
+      "まい",
+      "っこない",
+      "もの",
+      "ついで"
+     ],
+     "a": 3,
+     "e": "た hâli + ものだ geçmişte sık tekrarlanan bir alışkanlığı özlemle hatırlamayı bildirir: 'çocukken neredeyse her gün bu nehirde yüzerdik'. 子どものころ ve 毎日のように ipuçlarıdır. べきだ 'yapılmalı' öğüt bildirir ve sözlük hâline bağlanır; まい olumsuz niyet ya da tahmindir; っこない 'asla olmaz' anlamında ます köküne bağlanır; ついで 'fırsat bu fırsat' anlamındadır ve だ ile bu yapıyı kuramaz.",
+     "l": 1
+    },
+    {
+     "q": "これはあくまで私の個人的な意見に___、会社の正式な方針ではありません。",
+     "o": [
+      "ほかならず",
+      "すぎず",
+      "限らず",
+      "違いなく",
+      "越したことはなく"
+     ],
+     "a": 1,
+     "e": "あくまで (yalnızca, sadece) ve cümlenin devamındaki 'şirketin resmî politikası değildir' ifadesi önemsizleştirmeyi gösterir: にすぎない '… den ibarettir, sadece …dir'. にほかならない tam tersine 'tam olarak … dir' diye vurgular; に限らず 'yalnız … değil'; に違いない 'kesinlikle'; に越したことはない 'en iyisi … dır' anlamındadır. すぎず biçimi bağlaç olarak cümleyi sürdürür.",
+     "l": 3
+    },
+    {
+     "q": "山道は天気が急に変わることがあるから、用心するに___。",
+     "o": [
+      "すぎない",
+      "限らない",
+      "ほかならない",
+      "堪えない",
+      "越したことはない"
+     ],
+     "a": 4,
+     "e": "に越したことはない 'en iyisi …, … dan daha iyisi yoktur' anlamında temkinli bir öğüt bildirir: 'dağ yolunda hava aniden değişebildiği için dikkatli olmaktan iyisi yok'. にすぎない 'sadece … dir' küçümseme; に限らない 'yalnız … değil'; にほかならない 'tam olarak … dir' kesin açıklama; に堪えない 'katlanılamaz' ya da 感謝に堪えない gibi duygu vurgusudur. 〜から ile verilen gerekçe öğüt anlamını destekler.",
+     "l": 2
+    },
+    {
+     "q": "そんな簡単なことは、わざわざ説明する___もない。",
+     "o": [
+      "まで",
+      "わけ",
+      "はず",
+      "ため",
+      "ばかり"
+     ],
+     "a": 0,
+     "e": "までもない 'o kadarına gerek yok, söylemeye bile gerek yok' anlamındadır: 'bu kadar basit bir şeyi özellikle açıklamaya gerek yok'. わざわざ (zahmet edip) zarfı da gereksizliği vurgular. わけもない ve はずもない kalıpları 'kolayca' ya da 'olamaz' anlamına kayar ve bağlama uymaz; ためもない ve ばかりもない dil bilgisel değildir. 言うまでもない 'söylemeye gerek yok' bu kalıbın en sık görülen biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "電話番号も住所も分からないので、彼には___。",
+     "o": [
+      "連絡しっこない",
+      "連絡しかねない",
+      "連絡しようがない",
+      "連絡しつつある",
+      "連絡するまでもない"
+     ],
+     "a": 2,
+     "e": "Ne telefon ne adres bilindiği için iletişim kurmanın hiçbir yolu yok: ます kökü + ようがない 'yapmanın yolu/imkânı yok'. しっこない 'asla yapmaz' konuşma dilinde iradeye ya da olasılığa dair güçlü bir tahmindir; しかねない olumsuz bir olasılık bildirir; しつつある süren değişimdir; するまでもない 'gerek yok' anlamındadır ve 分からないので gerekçesiyle çelişir. Ölçülen beceri: yöntem yokluğu kalıbı.",
+     "l": 3
+    },
+    {
+     "q": "あまりに感動的な結末だったので、最後の場面では___。",
+     "o": [
+      "泣くわけにはいかなかった",
+      "泣くまでもなかった",
+      "泣きかねなかった",
+      "泣かずにはいられなかった",
+      "泣くにすぎなかった"
+     ],
+     "a": 3,
+     "e": "Çok dokunaklı bir son, insanın kendini tutamamasına yol açar: ない kökü + ずにはいられない 'yapmadan edemez' (する → せずには). 泣くわけにはいかなかった toplumsal bir engel yüzünden ağlayamadığını söyler ve 感動的 gerekçesiyle ters düşer; 泣くまでもなかった 'ağlamaya gerek yoktu'; 泣きかねなかった 'ağlaması olasıydı' gibi olumsuz olasılık; 泣くにすぎなかった 'sadece ağladı' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "来週発表される試験の結果が、気になって___。",
+     "o": [
+      "ならない",
+      "すぎない",
+      "かねない",
+      "ほかならない",
+      "っこない"
+     ],
+     "a": 0,
+     "e": "て biçimi + ならない kendiliğinden gelen ve bastırılamayan bir duyguyu bildirir: 気になってならない 'aklımdan çıkmıyor, çok merak ediyorum'. Genellikle 心配, 気になる, 残念, 不思議 gibi duygu sözcükleriyle gelir. にすぎない ve にほかならない isimlere ya da sözlük hâline bağlanır; かねない ve っこない ます köküne bağlanır ve て biçiminden sonra gelemez. Ölçülen beceri: kalıpların bağlanma biçimi ve duygu vurgusu.",
+     "l": 3
+    },
+    {
+     "q": "暑い日の仕事帰りには、冷たい麦茶に___。",
+     "o": [
+      "すぎない",
+      "ほかならない",
+      "反する",
+      "限る",
+      "沿う"
+     ],
+     "a": 3,
+     "e": "に限る 'en iyisi …dır, … dan iyisi yoktur' anlamında konuşanın kişisel önerisini bildirir: 'sıcak günlerde işten dönünce soğuk arpa çayından iyisi yok'. にすぎない 'sadece … dir' küçümseme; にほかならない 'tam olarak … dir' açıklama; に反する 'aykırı olmak'; に沿う 'uygun olmak' anlamındadır ve hiçbiri tercih ya da öneri bildirmez. に限る genellikle 〜には (… ise) ile başlayan bir durumla birlikte gelir.",
+     "l": 1
+    },
+    {
+     "q": "彼はまるで自分の目で見てきた___、その事件について詳しく話した。",
+     "o": [
+      "ものの",
+      "かのように",
+      "とたんに",
+      "ことなく",
+      "くせに"
+     ],
+     "a": 1,
+     "e": "まるで (sanki) zarfı ile birlikte gerçek olmayan bir benzetme kurulur: 〜かのように 'sanki … mış gibi'. 'Sanki kendi gözüyle görmüş gibi olayı ayrıntılı anlattı'. ものの 'gerçi … ama' zıtlık; とたんに 'yapar yapmaz' ani ardışıklık; ことなく '… meden'; くせに 'olduğu hâlde' kınama bildirir ve まるで ile birlikte kullanılmaz. Ölçülen beceri: まるで ile uyumlu benzetme kalıbı.",
+     "l": 2
+    },
+    {
+     "q": "実際に使ってみない___、この機械の本当の良さは分からない。",
+     "o": [
+      "どころか",
+      "ものの",
+      "ことには",
+      "くせに",
+      "かのように"
+     ],
+     "a": 2,
+     "e": "〜ないことには … ない 'yapmadıkça … olmaz' anlamında zorunlu bir ön koşul bildirir; ikinci yarı da olumsuz olmak zorundadır: 'gerçekten kullanmadıkça bu makinenin değeri anlaşılmaz'. どころか 'şöyle dursun' zıt düzeltme; ものの 'gerçi … ama'; くせに kınama içeren zıtlık; かのように benzetme bildirir. 分からない olumsuz yüklemi ないことには kalıbını doğrulayan ipucudur.",
+     "l": 2
+    },
+    {
+     "q": "記録的な大雨のため、決勝戦は中止を余儀なく___。",
+     "o": [
+      "した",
+      "させた",
+      "できた",
+      "させられた",
+      "された"
+     ],
+     "a": 4,
+     "e": "〜を余儀なくされる 'mecbur kalmak, … zorunda bırakılmak' anlamında sabit bir edilgen kalıptır; dış koşulların zorladığı durumlar için haber dilinde kullanılır: 中止を余儀なくされた 'iptal etmek zorunda kalındı'. 余儀なくする ve 余儀なくさせる etken biçimlerdir ve yaptıran özneyi (大雨が…を余儀なくさせた) gerektirir; 決勝戦は öznesiyle uyuşmaz. 余儀なくできた ve 余儀なくさせられた kalıplaşmış biçimler değildir.",
+     "l": 3
+    },
+    {
+     "q": "今さら謝った___、彼女はもう許してくれないだろう。",
+     "o": [
+      "以上",
+      "とたんに",
+      "ところで",
+      "ついでに",
+      "ばかりか"
+     ],
+     "a": 2,
+     "e": "た hâli + ところで '… sa bile (boşuna)' anlamında, yapılacak eylemin beklenen sonucu vermeyeceğini bildirir; ardından olumsuz ya da değersiz bir sonuç gelir: 'şimdi özür dilesen bile artık affetmez'. 今さら (iş işten geçtikten sonra) da bunu destekler. 以上 'madem' zorunluluk; とたんに ani ardışıklık; ついでに 'fırsattan yararlanıp'; ばかりか ekleme bildirir ve tahmin bildiren だろう ile mantıklı bağ kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "二度とこんな失敗はする___と、彼は心に誓った。",
+     "o": [
+      "まい",
+      "べき",
+      "はず",
+      "わけ",
+      "ばかり"
+     ],
+     "a": 0,
+     "e": "Sözlük hâli + まい yazı dilinde güçlü bir olumsuz niyet bildirir: 'bir daha asla böyle bir hata yapmayacağım'. 二度と (bir daha asla) zarfı olumsuz yüklem ister ve 誓った (yemin etti) niyeti doğrular. べき, はず ve わけ olumlu kip bildirir ve 二度と ile birlikte kullanılamaz; ばかり 'hep, sadece' anlamındadır. まい ayrıca 'olmasa gerek' tahmini de bildirebilir (雨は降るまい).",
+     "l": 3
+    },
+    {
+     "q": "留学の資金をためる___、彼は毎日夜遅くまでアルバイトをしている。",
+     "o": [
+      "まい",
+      "ものの",
+      "あまり",
+      "くせに",
+      "べく"
+     ],
+     "a": 4,
+     "e": "Sözlük hâli + べく 'yapmak amacıyla' anlamında yazı diline özgü bir amaç kalıbıdır (= ために); する fiilinde すべく biçimini alır. 'Yurt dışı öğrenim parası biriktirmek amacıyla her gün geç saate kadar çalışıyor'. まい olumsuz niyet; ものの 'gerçi … ama'; あまり 'aşırı … den, … mekten' aşırılık bildirir (心配するあまり); くせに kınama içeren zıtlık bildirir ve amaç ilişkisi kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "細い路地に古い町家が並ぶ、京都___の美しい町並みだ。",
+     "o": [
+      "をはじめ",
+      "ならでは",
+      "にかけて",
+      "をめぐって",
+      "に先立って"
+     ],
+     "a": 1,
+     "e": "〜ならではの + isim 'yalnızca …'e özgü, … dışında bulunmayan' anlamında olumlu bir değerlendirme bildirir: 京都ならではの町並み 'Kyoto'ya özgü sokak dokusu'. をはじめ 'başta … olmak üzere', にかけて 'arasında', をめぐって 'üzerine tartışma', に先立って 'den önce' anlamındadır; ayrıca bu partiküller の ile isme doğrudan bağlanarak bu anlamı kuramaz. Turistik tanıtım metinlerinde çok sık geçer.",
+     "l": 2
+    },
+    {
+     "q": "彼は真面目だが、何でも一人で抱え込む___がある。",
+     "o": [
+      "はず",
+      "べき",
+      "まい",
+      "きらい",
+      "ついで"
+     ],
+     "a": 3,
+     "e": "〜きらいがある 'olumsuz bir şeye eğilimi var' anlamında N1 düzeyi bir kalıptır ve eleştirel değerlendirme içerir: 'ciddi biri ama her şeyi tek başına üstlenmeye eğilimli'. だが ile kurulan zıtlık da olumsuz bir özelliğe işaret eder. はずがある, べきがある, まいがある ve ついでがある dil bilgisel değildir; bu sözcükler がある ile birleşip 'eğilim' anlamı veremez. Benzer anlamlı kalıplar: 〜がちだ, 〜傾向がある.",
+     "l": 3
+    },
+    {
+     "q": "彼女は周囲の心配を___、たった一人で冬山に登った。",
+     "o": [
+      "もとに",
+      "よそに",
+      "こめて",
+      "通じて",
+      "問わず"
+     ],
+     "a": 1,
+     "e": "〜をよそに 'aldırmadan, umursamadan' anlamındadır: 'çevresindekilerin endişesine aldırmadan tek başına kış dağına tırmandı'. もとに 'temel alarak', こめて 'katarak', 通じて 'aracılığıyla', 問わず 'fark etmeksizin' anlamındadır. を問わず da 'önemsememek' gibi görünür; ancak 年齢を問わず gibi bir ölçütün önemsizliğini anlatır, birinin uyarısını hiçe saymayı değil. たった一人で da başkalarının endişesine rağmen yapılan eylemi vurgular.",
+     "l": 3
+    },
+    {
+     "q": "人気歌手の十年ぶりのコンサート___、会場の周りは朝から大勢のファンでにぎわっていた。",
+     "o": [
+      "をよそに",
+      "をこめて",
+      "に反して",
+      "を問わず",
+      "とあって"
+     ],
+     "a": 4,
+     "e": "〜とあって 'özel bir durum olduğu için (doğal olarak)' anlamında, haber dilinde sık görülen bir gerekçe kalıbıdır: 'ünlü şarkıcının on yıl aradan sonraki konseri olduğundan, salonun çevresi sabahtan kalabalıktı'. をよそに 'aldırmadan', をこめて 'katarak', に反して 'aksine', を問わず 'fark etmeksizin' anlamındadır ve konser ile kalabalık arasındaki neden-sonuç ilişkisini kuramaz.",
+     "l": 3
+    },
+    {
+     "q": "運転免許は取った___、まだ一度も一人で運転したことがない。",
+     "o": [
+      "ものの",
+      "以上",
+      "とたんに",
+      "ついでに",
+      "あげく"
+     ],
+     "a": 0,
+     "e": "ものの 'gerçi … ama' anlamında, birinci yarıdaki olgudan beklenen sonucun gerçekleşmediğini bildirir: 'ehliyeti aldım ama hâlâ bir kez bile tek başıma araba kullanmadım'. 以上 'madem' ardından zorunluluk ister; とたんに 'yapar yapmaz' ani bir olay ister; ついでに 'fırsattan yararlanıp' başka bir eylem ister; あげく uzun ve yorucu bir süreç sonunda olumsuz sonuç bildirir. まだ…ない yapısı zıtlığı doğrular.",
+     "l": 1
+    },
+    {
+     "q": "どのかばんにするか店の中で一時間もさんざん迷った___、結局何も買わずに帰った。",
+     "o": [
+      "ついでに",
+      "以上",
+      "あげく",
+      "かわりに",
+      "くせに"
+     ],
+     "a": 2,
+     "e": "た hâli + あげく 'uzun süre … sonunda (olumsuz ya da beklenmedik sonuç)' anlamındadır: 'bir saat boyunca kararsız kaldıktan sonra sonunda hiçbir şey almadan döndüm'. さんざん ve 結局 sözcükleri yorucu süreç ve hayal kırıklığı veren sonucu gösterir. ついでに 'fırsattan yararlanıp', 以上 'madem', かわりに 'yerine, karşılığında', くせに kınama bildiren zıtlıktır; hiçbiri süreç sonunu anlatmaz.",
+     "l": 2
+    },
+    {
+     "q": "彼が今回の大会で優勝できたのは、毎日の地道な努力の結果に___。",
+     "o": [
+      "越したことはない",
+      "反する",
+      "応じる",
+      "ほかならない",
+      "限らない"
+     ],
+     "a": 3,
+     "e": "〜のは…にほかならない 'tam olarak … dir, başka bir şey değildir' anlamında, bir sonucun nedenini kesin biçimde açıklar: 'şampiyon olmasının nedeni günlük sabırlı çabasından başka bir şey değildir'. に越したことはない 'en iyisi … dır' öğüt; に反する 'aykırı olmak'; に応じる 'karşılık vermek'; に限らない 'yalnız … değil' anlamındadır. 〜のは ile başlayan açıklama cümlesi bu kalıbı sık çağırır.",
+     "l": 2
+    },
+    {
+     "q": "会社は、新しい人事評価制度を来年度から___することを決めた。",
+     "o": [
+      "導入",
+      "普及",
+      "解消",
+      "獲得",
+      "発揮"
+     ],
+     "a": 0,
+     "e": "Bir sistemi ya da yöntemi kurum içine getirip uygulamaya koymak 導入する ile anlatılır: 制度を導入する 'sistemi uygulamaya koymak'. 普及する 'yaygınlaşmak' geçişsiz kullanılır ve bir şirketin karar verip yapacağı eylem değildir; 解消する 'gidermek' (不安を解消する); 獲得する 'kazanmak' (賞を獲得する); 発揮する 'ortaya koymak' (力を発揮する) anlamındadır. YDS'de bu tür Çince kökenli fiiller eşdizimle ayırt edilir.",
+     "l": 2
+    },
+    {
+     "q": "キャプテンとして、彼はチームの優勝に大きな役割を___。",
+     "o": [
+      "占めた",
+      "講じた",
+      "及ぼした",
+      "果たした",
+      "下した"
+     ],
+     "a": 3,
+     "e": "役割 (rol) ismi 果たす ile sabit eşdizim kurar: 役割を果たす 'rol oynamak, görevini yerine getirmek'. 占める 割合 ya da 地位 ile ('pay/yer tutmak'); 講じる 対策 ile ('önlem almak'); 及ぼす 影響 ile ('etkide bulunmak'); 下す 判断 ya da 決定 ile ('karar vermek') kullanılır. 責任を果たす, 約束を果たす, 目的を果たす da aynı fiilin sık eşdizimleridir.",
+     "l": 1
+    },
+    {
+     "q": "両国は長年の貿易摩擦を___するため、閣僚級の協議を重ねている。",
+     "o": [
+      "発揮",
+      "解消",
+      "促進",
+      "獲得",
+      "普及"
+     ],
+     "a": 1,
+     "e": "摩擦 (sürtüşme, anlaşmazlık) olumsuz bir durumdur ve ortadan kaldırılması 解消する ile anlatılır: 摩擦を解消する 'anlaşmazlığı gidermek'. 発揮する yetenek ya da güç için, 促進する 'teşvik etmek, hızlandırmak' olumlu süreçler için kullanılır ve sürtüşmeyi artırmak gibi ters bir anlam verir; 獲得する 'kazanmak', 普及する 'yaygınlaşmak' anlamındadır. 不安・ストレス・不満を解消する da sık eşdizimlerdir.",
+     "l": 2
+    },
+    {
+     "q": "彼は大事な決勝戦で、日ごろの実力を十分に___。",
+     "o": [
+      "実施した",
+      "導入した",
+      "発揮した",
+      "確保した",
+      "解消した"
+     ],
+     "a": 2,
+     "e": "実力 (gerçek yetenek) ya da 能力 ortaya konduğunda 発揮する kullanılır: 実力を発揮する 'yeteneğini ortaya koymak'. 実施する bir planı ya da sınavı uygulamak; 導入する bir sistemi getirmek; 確保する yer, kaynak ya da güvenliği sağlamak; 解消する bir sorunu gidermek içindir. Hepsi 〜する ile biten resmî fiiller olduğundan biçim değil, isimle kurulan eşdizim ayırt edicidir.",
+     "l": 1
+    },
+    {
+     "q": "長い審理の末、裁判所は被告に無罪の判決を___。",
+     "o": [
+      "講じた",
+      "果たした",
+      "及ぼした",
+      "掲げた",
+      "下した"
+     ],
+     "a": 4,
+     "e": "判決 (hüküm, karar) ismi 下す ile eşdizim kurar: 判決を下す 'karar vermek, hüküm açıklamak'; 判断を下す ve 決定を下す da aynı yapıdadır. 講じる 対策・手段 ile, 果たす 役割・責任 ile, 及ぼす 影響・被害 ile, 掲げる 目標・看板 ile ('ortaya koymak, asmak') kullanılır. 審理の末 ('uzun duruşmanın sonunda') ifadesi de 末に kalıbının tekrarıdır.",
+     "l": 3
+    },
+    {
+     "q": "「彼の説明はどうもあいまいだった。」の「あいまいだった」に最も意味が近いものはどれか。",
+     "o": [
+      "長すぎた",
+      "間違っていた",
+      "はっきりしなかった",
+      "面白かった",
+      "丁寧だった"
+     ],
+     "a": 2,
+     "e": "あいまい (曖昧) 'belirsiz, net olmayan' anlamındadır; en yakın karşılığı はっきりしない 'açık değil'dir. Uzun olmak, yanlış olmak, ilginç olmak ya da özenli olmak farklı niteliklerdir; bir açıklama uzun ya da yanlış olduğu hâlde açık olabilir. どうも zarfı burada 'nedense, pek' anlamıyla olumsuz bir izlenimi güçlendirir. Kelime sorularında önce sözcüğün olumlu mu olumsuz mu olduğunu belirlemek şıkların yarısını eler.",
+     "l": 1
+    },
+    {
+     "q": "「この問題については、さらに慎重に検討する必要がある。」の「検討する」に最も意味が近いものはどれか。",
+     "o": [
+      "よく調べて考える",
+      "すぐに決定する",
+      "他の人に任せる",
+      "計画を中止する",
+      "広く公表する"
+     ],
+     "a": 0,
+     "e": "検討する 'incelemek, enine boyuna değerlendirmek' anlamındadır; en yakın karşılığı よく調べて考える'dır. 慎重に (dikkatle) zarfı da acele etmeden incelemeyi destekler. すぐに決定する bunun tersidir; 他の人に任せる 'başkasına bırakmak', 計画を中止する 'planı durdurmak', 広く公表する 'kamuya duyurmak' anlamındadır. Resmî metinlerde 検討中 'değerlendirme aşamasında' biçimi de sık görülür.",
+     "l": 1
+    },
+    {
+     "q": "「地方の医師不足は年々深刻化している。」の「深刻化している」に最も意味が近いものはどれか。",
+     "o": [
+      "少しずつ解決している",
+      "以前と変わらない",
+      "一時的に止まっている",
+      "すでに解消された",
+      "ますます重大になっている"
+     ],
+     "a": 4,
+     "e": "深刻 'ciddi, vahim' ile 化 'hâline gelme' birleşerek 'giderek ciddileşmek' anlamı verir; en yakın karşılığı ますます重大になっている'dır. 年々 (yıldan yıla) zarfı da sürekli kötüleşmeyi doğrular. Çözülmeye başlamak ve giderilmiş olmak anlamı tersine çevirir; 'değişmiyor' ve 'geçici olarak durdu' değişimi ortadan kaldırır. 〜化 eki YDS metinlerinde sık geçer: 高齢化, 少子化, 多様化, 国際化.",
+     "l": 2
+    },
+    {
+     "q": "研究チームは何年も___を重ね、ようやく新しい技術を完成させた。",
+     "o": [
+      "一石二鳥",
+      "試行錯誤",
+      "自業自得",
+      "以心伝心",
+      "異口同音"
+     ],
+     "a": 1,
+     "e": "試行錯誤 'deneme yanılma' anlamındadır ve 重ねる (tekrarlamak) ile eşdizim kurar: 試行錯誤を重ねる 'defalarca deneyip yanılmak'. 何年も ve ようやく da uzun ve zahmetli süreci gösterir. 一石二鳥 'bir taşla iki kuş', 自業自得 'ettiğini bulmak', 以心伝心 'sözsüz anlaşmak', 異口同音 'hep bir ağızdan' anlamındaki dört karakterli deyimlerdir (四字熟語) ve araştırma sürecini anlatmaz.",
+     "l": 3
+    },
+    {
+     "q": "“Bu sorunu çözmek için hükümetin acilen önlem alması gerekiyor.” cümlesinin en uygun Japonca karşılığı hangisidir？",
+     "o": [
+      "この問題が解決したので、政府が対策を講じる必要はなくなった。",
+      "政府が対策を講じたにもかかわらず、この問題は解決しなかった。",
+      "この問題を解決するには、政府の対策だけでは足りない。",
+      "この問題を解決するために、政府は早急に対策を講じる必要がある。",
+      "政府は、この問題の解決を急ぐ必要はないと考えている。"
+     ],
+     "a": 3,
+     "e": "'-mek için' amaç bildirir ve 〜ために ile, 'acilen' 早急に ile, 'önlem almak' 対策を講じる ile, 'gerekiyor' 〜必要がある ile karşılanır. 'Çözüldüğü için gerek kalmadı' yargıyı tersine çevirir; にもかかわらず kurulan seçenek geçmişte alınmış ve işe yaramamış önlemi anlatır; 'hükümetin önlemleri tek başına yetmez' ek bir yargı ekler; 'acele etmeye gerek yok' anlamı tümüyle zıttır.",
+     "l": 1
+    },
+    {
+     "q": "「新しい技術の導入に伴い、働き方も大きく変わりつつある。」の意味に最も近いものはどれか。",
+     "o": [
+      "Yeni teknolojiler benimsenmesine rağmen çalışma biçimleri hiç değişmemiştir.",
+      "Yeni teknolojilerin benimsenmesiyle birlikte çalışma biçimleri de büyük ölçüde değişmektedir.",
+      "Yeni teknolojilerin benimsenmesi için çalışma biçimlerinin değişmesi gerekir.",
+      "Çalışma biçimleri değiştiği için yeni teknolojiler benimsenmiştir.",
+      "Yeni teknolojiler benimsenirse çalışma biçimleri tamamen değişecektir."
+     ],
+     "a": 1,
+     "e": "に伴い 'ile birlikte, … e bağlı olarak' eşzamanlı değişim, つつある 'giderek … mekte' süren bir süreç bildirir; doğru çeviri bu ikisini korur. 'Rağmen değişmedi' zıtlık ve olumsuzluk ekler; 'için gerekir' amaç ve zorunluluk anlamı katar; 'değiştiği için benimsendi' neden-sonuç yönünü ters çevirir; 'benimsenirse değişecek' koşul ve gelecek zaman kurar ve つつある'nın şu anda süren anlamını kaybeder.",
+     "l": 2
+    },
+    {
+     "q": "「先生に論文を読んでいただいたおかげで、多くの誤りに気づくことができた。」の意味に最も近いものはどれか。",
+     "o": [
+      "Hocamın makalesini okuduğum için onun birçok hatasını fark ettim.",
+      "Hocam makalemi okumadığı için hatalarımı fark edemedim.",
+      "Makalemi hocama okutmak zorunda kaldım ve o birçok hata buldu.",
+      "Hocam makalemi okumasına rağmen hatalarımı fark edemedim.",
+      "Hocam makalemi okuma inceliğini gösterdiği için birçok hatamı fark edebildim."
+     ],
+     "a": 4,
+     "e": "先生に…読んでいただく, okuma eylemini öğretmenin yaptığını ve konuşanın bunu bir iyilik olarak aldığını bildirir; おかげで olumlu neden, 気づくことができた 'fark edebildim' demektir. 'Hocamın makalesini okudum' okuyanı ve makalenin sahibini ters çevirir; 'okumadığı için' olumsuzluk ekler; 'okutmak zorunda kaldım' ettirgen ve zorunluluk katar; 'rağmen fark edemedim' おかげで'yu zıtlığa çevirir.",
+     "l": 3
     }
    ]
   },
@@ -1075,6 +1946,883 @@
      "a": 4,
      "e": "Metin 批判されることもあるだろう der: 'eleştirilebilir de', yani bazen. 'Mutlaka eleştirilir' (必ず) bu ifadeyi aşırı genelleştirir ve metinle uyuşmaz. Öteki dört şık metinle örtüşür: denemeyen kişi az değildir (少なくない), para kaybedilebilir, araştırmacı yüzlerce denemenin sonunda malzeme geliştirmiştir (末に), başarının ipuçları çoğu zaman başarısızlıkta gizlidir. 〜こともある → 必ず dönüşümü klasik bir tuzaktır.",
      "l": 3
+    },
+    {
+     "q": "感染症の流行[1]、日本でもテレワークが急速に広がった。通勤時間がなくなり、家族と過ごす時間が増えたと感じる人は多い。[2]、同僚と顔を合わせる機会が減ったことで、孤独を感じたり、仕事と私生活の区別がつきにくくなったりする人も[3]。そこで、週に数日だけ出社する「ハイブリッド型」の働き方を取り入れる企業が増えている。働く場所を選べることは、社員の満足度を高める[4]、優秀な人材の確保にもつながる。今後は、それぞれの仕事の性質に[5]、最適な働き方を考えていくことが求められるだろう。\n\n[1]に入る最も適当なものはどれか。",
+     "o": [
+      "に反して",
+      "をよそに",
+      "をきっかけに",
+      "にかかわらず",
+      "に先立って"
+     ],
+     "a": 2,
+     "e": "Paragraf, salgının uzaktan çalışmanın yayılmasını başlatan olay olduğunu anlatıyor: 'salgın vesilesiyle uzaktan çalışma hızla yaygınlaştı'. Tetikleyici olayı をきっかけに bildirir. に反して 'aksine' ve をよそに 'aldırmadan' zıtlık kurar; にかかわらず 'fark etmeksizin' ilgisizlik bildirir; に先立って 'den önce' anlamıyla salgından önce yayılmış gibi mantıksız bir zaman ilişkisi doğurur. Ölçülen beceri: neden bildiren bileşik partikül.",
+     "l": 1
+    },
+    {
+     "q": "感染症の流行[1]、日本でもテレワークが急速に広がった。通勤時間がなくなり、家族と過ごす時間が増えたと感じる人は多い。[2]、同僚と顔を合わせる機会が減ったことで、孤独を感じたり、仕事と私生活の区別がつきにくくなったりする人も[3]。そこで、週に数日だけ出社する「ハイブリッド型」の働き方を取り入れる企業が増えている。働く場所を選べることは、社員の満足度を高める[4]、優秀な人材の確保にもつながる。今後は、それぞれの仕事の性質に[5]、最適な働き方を考えていくことが求められるだろう。\n\n[2]に入る最も適当なものはどれか。",
+     "o": [
+      "一方で",
+      "そのため",
+      "つまり",
+      "例えば",
+      "しかも"
+     ],
+     "a": 0,
+     "e": "Önceki cümle uzaktan çalışmanın olumlu yönünü (aileyle daha çok zaman) anlatıyor; boşluktan sonra olumsuz yönler (yalnızlık, iş-özel yaşam ayrımının bulanıklaşması) geliyor. İki yönü karşılaştıran bağlaç 一方で'dır. そのため sonuç, つまり yeniden ifade, 例えば örnek bildirir; しかも aynı yöndeki bir bilgiyi ekler ve olumlu bilgiye olumsuz bilgi eklerken kullanılmaz. Ölçülen beceri: paragraf içi karşıtlık.",
+     "l": 1
+    },
+    {
+     "q": "感染症の流行[1]、日本でもテレワークが急速に広がった。通勤時間がなくなり、家族と過ごす時間が増えたと感じる人は多い。[2]、同僚と顔を合わせる機会が減ったことで、孤独を感じたり、仕事と私生活の区別がつきにくくなったりする人も[3]。そこで、週に数日だけ出社する「ハイブリッド型」の働き方を取り入れる企業が増えている。働く場所を選べることは、社員の満足度を高める[4]、優秀な人材の確保にもつながる。今後は、それぞれの仕事の性質に[5]、最適な働き方を考えていくことが求められるだろう。\n\n[3]に入る最も適当なものはどれか。",
+     "o": [
+      "欠かせない",
+      "限らない",
+      "違いない",
+      "やむを得ない",
+      "少なくない"
+     ],
+     "a": 4,
+     "e": "Cümle 'yalnızlık hisseden ya da iş ile özel yaşamı ayıramayan insanlar da az değil' diyor; sayıca azımsanmayacak bir grubu 少なくない bildirir ve 人も ile doğal birleşir. 欠かせない 'vazgeçilmez' bir şeyin önemini bildirir; 限らない 'her zaman değil' ve 違いない 'kesinlikle' kip bildirir ve 人も yüklemi olarak anlam vermez; やむを得ない 'kaçınılmaz' anlamındadır. 少なくない'yı 'hepsi' gibi okumamak gerekir.",
+     "l": 2
+    },
+    {
+     "q": "感染症の流行[1]、日本でもテレワークが急速に広がった。通勤時間がなくなり、家族と過ごす時間が増えたと感じる人は多い。[2]、同僚と顔を合わせる機会が減ったことで、孤独を感じたり、仕事と私生活の区別がつきにくくなったりする人も[3]。そこで、週に数日だけ出社する「ハイブリッド型」の働き方を取り入れる企業が増えている。働く場所を選べることは、社員の満足度を高める[4]、優秀な人材の確保にもつながる。今後は、それぞれの仕事の性質に[5]、最適な働き方を考えていくことが求められるだろう。\n\n[4]に入る最も適当なものはどれか。",
+     "o": [
+      "どころか",
+      "だけでなく",
+      "ものの",
+      "にもかかわらず",
+      "かわりに"
+     ],
+     "a": 1,
+     "e": "Çalışma yerini seçebilmek iki olumlu sonuç doğuruyor: memnuniyeti artırmak ve nitelikli personel bulmak. İkinci yarıdaki 確保にも'daki も ekleme ilişkisini gösterir; bunu だけでなく kurar. どころか birinciyi reddedip tersini vurgular; ものの ve にもかかわらず zıtlık bildirir; かわりに 'yerine, karşılığında' anlamıyla memnuniyetin feda edildiği gibi yanlış bir ilişki kurar. Ölçülen beceri: ekleme bağlayıcısı.",
+     "l": 2
+    },
+    {
+     "q": "感染症の流行[1]、日本でもテレワークが急速に広がった。通勤時間がなくなり、家族と過ごす時間が増えたと感じる人は多い。[2]、同僚と顔を合わせる機会が減ったことで、孤独を感じたり、仕事と私生活の区別がつきにくくなったりする人も[3]。そこで、週に数日だけ出社する「ハイブリッド型」の働き方を取り入れる企業が増えている。働く場所を選べることは、社員の満足度を高める[4]、優秀な人材の確保にもつながる。今後は、それぞれの仕事の性質に[5]、最適な働き方を考えていくことが求められるだろう。\n\n[5]に入る最も適当なものはどれか。",
+     "o": [
+      "反して",
+      "先立って",
+      "わたって",
+      "応じて",
+      "際して"
+     ],
+     "a": 3,
+     "e": "Paragrafın sonucu: her işin niteliğine göre en uygun çalışma biçimi düşünülmeli. Bir değişkene uyum sağlamayı に応じて bildirir. に反して 'aksine' anlamıyla işin niteliğine aykırı davranmayı önerir; に先立って 'den önce', にわたって 'boyunca' süre kaplama, に際して 'vesilesiyle' anlamındadır ve 性質 (nitelik) ismiyle doğal eşdizim kurmaz. Paragraf sorun → uyum → öneri akışıyla biter.",
+     "l": 2
+    },
+    {
+     "q": "睡眠は、健康を保つうえで[1]要素の一つである。しかし、日本人の平均睡眠時間は、先進国の中でも短い[2]。その原因[3]、長時間労働や、寝る直前までスマートフォンを見る習慣が挙げられる。画面から出る光には脳を目覚めさせる働きがあり、寝つきが悪くなるからだ。[4]、睡眠不足は集中力の低下を招き、仕事の効率を下げることも分かっている。よく眠ることは、決して時間の無駄[5]、むしろ生産性を高めるための投資なのである。\n\n[1]に入る最も適当なものはどれか。",
+     "o": [
+      "ありふれた",
+      "欠かせない",
+      "取るに足りない",
+      "余計な",
+      "見慣れない"
+     ],
+     "a": 1,
+     "e": "Paragraf uykunun önemini savunuyor ve son cümlede uykunun bir yatırım olduğunu söylüyor; bu yüzden ilk cümlede uyku 'sağlığı korumada vazgeçilmez öğelerden biri' olmalıdır: 欠かせない. ありふれた 'sıradan', 取るに足りない 'önemsiz', 余計な 'gereksiz' anlamıyla paragrafın tezine ters düşer; 見慣れない 'alışılmadık' ise anlamca bağlanmaz. 〜うえで 'bakımından, … de' anlamında resmî bir bağlantıdır.",
+     "l": 1
+    },
+    {
+     "q": "睡眠は、健康を保つうえで[1]要素の一つである。しかし、日本人の平均睡眠時間は、先進国の中でも短い[2]。その原因[3]、長時間労働や、寝る直前までスマートフォンを見る習慣が挙げられる。画面から出る光には脳を目覚めさせる働きがあり、寝つきが悪くなるからだ。[4]、睡眠不足は集中力の低下を招き、仕事の効率を下げることも分かっている。よく眠ることは、決して時間の無駄[5]、むしろ生産性を高めるための投資なのである。\n\n[2]に入る最も適当なものはどれか。",
+     "o": [
+      "わけがない",
+      "ものか",
+      "っこない",
+      "まい",
+      "ほうだ"
+     ],
+     "a": 4,
+     "e": "Japonların ortalama uyku süresi gelişmiş ülkelerle kıyaslanınca kısa sayılır: sıfat + ほうだ 'nispeten …, … sayılır' karşılaştırmalı bir değerlendirme bildirir. の中でも (arasında bile) ifadesi de karşılaştırmayı gösterir. わけがない 'olamaz', ものか 'asla … olmaz' (konuşma dilinde güçlü ret), っこない 'asla olmaz' ve まい 'olmasa gerek' anlamındadır; bunlar olguyu inkâr eder ve paragrafın sorun tespitiyle çelişir.",
+     "l": 3
+    },
+    {
+     "q": "睡眠は、健康を保つうえで[1]要素の一つである。しかし、日本人の平均睡眠時間は、先進国の中でも短い[2]。その原因[3]、長時間労働や、寝る直前までスマートフォンを見る習慣が挙げられる。画面から出る光には脳を目覚めさせる働きがあり、寝つきが悪くなるからだ。[4]、睡眠不足は集中力の低下を招き、仕事の効率を下げることも分かっている。よく眠ることは、決して時間の無駄[5]、むしろ生産性を高めるための投資なのである。\n\n[3]に入る最も適当なものはどれか。",
+     "o": [
+      "として",
+      "にとって",
+      "に対して",
+      "をこめて",
+      "に反して"
+     ],
+     "a": 0,
+     "e": "'Bunun nedenleri olarak uzun çalışma saatleri ve yatmadan önce akıllı telefon kullanma alışkanlığı gösteriliyor': bir şeyi belli bir sıfatla anma anlamını として verir ve 〜が挙げられる kalıbıyla çok sık birlikte gelir. にとって 'açısından', に対して 'e karşı', をこめて 'katarak', に反して 'aksine' anlamındadır ve 原因 ismini 'neden sıfatıyla' sunamaz. Ölçülen beceri: 〜として挙げられる kalıbı.",
+     "l": 1
+    },
+    {
+     "q": "睡眠は、健康を保つうえで[1]要素の一つである。しかし、日本人の平均睡眠時間は、先進国の中でも短い[2]。その原因[3]、長時間労働や、寝る直前までスマートフォンを見る習慣が挙げられる。画面から出る光には脳を目覚めさせる働きがあり、寝つきが悪くなるからだ。[4]、睡眠不足は集中力の低下を招き、仕事の効率を下げることも分かっている。よく眠ることは、決して時間の無駄[5]、むしろ生産性を高めるための投資なのである。\n\n[4]に入る最も適当なものはどれか。",
+     "o": [
+      "ところが",
+      "それとも",
+      "さらに",
+      "すなわち",
+      "ただし"
+     ],
+     "a": 2,
+     "e": "Önceki cümleler uyku eksikliğinin nedenlerini anlattı; bu cümle uykusuzluğun yeni bir olumsuz sonucunu (dikkat ve verim düşüşü) ekliyor ve cümle sonundaki 〜ことも分かっている da eklemeyi gösterir. Ekleme bağlacı さらに'dır. ところが beklenmedik zıtlık, それとも soru cümlesinde 'yoksa', すなわち 'yani' yeniden ifade, ただし istisna ya da koşul bildirir. Ölçülen beceri: ekleme bağlacı ve も ipucu.",
+     "l": 2
+    },
+    {
+     "q": "睡眠は、健康を保つうえで[1]要素の一つである。しかし、日本人の平均睡眠時間は、先進国の中でも短い[2]。その原因[3]、長時間労働や、寝る直前までスマートフォンを見る習慣が挙げられる。画面から出る光には脳を目覚めさせる働きがあり、寝つきが悪くなるからだ。[4]、睡眠不足は集中力の低下を招き、仕事の効率を下げることも分かっている。よく眠ることは、決して時間の無駄[5]、むしろ生産性を高めるための投資なのである。\n\n[5]に入る最も適当なものはどれか。",
+     "o": [
+      "ばかりか",
+      "にすぎず",
+      "にほかならず",
+      "ではなく",
+      "に限らず"
+     ],
+     "a": 3,
+     "e": "決して zarfı olumsuz yüklem ister ve ardından むしろ (aksine) gelir: 'iyi uyumak asla zaman kaybı değil, aksine verimliliği artıran bir yatırımdır'. 〜ではなく、むしろ〜 kalıbı bunu kurar. ばかりか ve に限らず ekleme yapıp uykuyu hem kayıp hem yatırım gibi gösterir; にすぎず 'sadece kayıptır' der; にほかならず 'tam da kayıptır' anlamıyla tezi tersine çevirir. Ölçülen beceri: 決して…ない ve むしろ uyumu.",
+     "l": 3
+    },
+    {
+     "q": "雨が降ろうが雪が降ろうが、________。",
+     "o": [
+      "試合は予定どおり行われる",
+      "試合は中止せざるを得ない",
+      "天気がよければ試合をする",
+      "雨の日だけ試合が延期される",
+      "雪が降ったら試合はしない"
+     ],
+     "a": 0,
+     "e": "〜（よ）うが〜（よ）うが 'ister … ister …, ne olursa olsun' anlamındadır ve ardından koşullardan etkilenmeyen bir sonuç gelir: 'yağmur da yağsa kar da yağsa maç planlandığı gibi yapılır'. Diğer tamamlamalar sonucu hava koşuluna bağlar (iptal, ertelenme, havaya göre oynama); bu, kalıbın 'fark etmeksizin' işleviyle çelişir. Benzer kalıplar: 〜にかかわらず, 〜を問わず, 〜ても〜ても.",
+     "l": 2
+    },
+    {
+     "q": "彼は医者のくせに、________。",
+     "o": [
+      "いつも患者一人一人の健康を第一に考えている",
+      "毎日病院で遅くまで働いている",
+      "医学部を優秀な成績で卒業した",
+      "自分の健康にはまったく気をつけない",
+      "医者になるために必死に勉強した"
+     ],
+     "a": 3,
+     "e": "くせに 'olduğu hâlde' anlamında, konuşanın kınamasını içeren bir zıtlık bildirir: bir doktordan beklenen davranışın tersi gelmelidir. 'Kendi sağlığına hiç dikkat etmiyor' bu beklentiyi bozar. Hastalarını önemsemek, hastanede geç saate kadar çalışmak ve tıp fakültesini başarıyla bitirmek doktordan beklenen şeylerdir ve zıtlık kurmaz; doktor olmak için çalışmak ise mantıksal sırayı bozar.",
+     "l": 1
+    },
+    {
+     "q": "せっかく遠くから来てくれたのだから、________。",
+     "o": [
+      "もう帰ったほうがいいですよ",
+      "ゆっくりしていってください",
+      "来るべきではなかったですね",
+      "二度と来ないでください",
+      "遠いので来られないでしょう"
+     ],
+     "a": 1,
+     "e": "せっかく 'madem zahmet edildi, bu fırsat boşa gitmesin' anlamındadır ve ardından o çabanın değerlendirilmesini isteyen bir öneri gelir: 'madem uzaktan geldin, biraz kal, dinlen'. 'Artık git', 'gelmemeliydin' ve 'bir daha gelme' çabayı boşa çıkarır ve kalıbın sıcak tonuyla çelişir; 'gelemezsin' ise gelinmiş olduğunu söyleyen 来てくれた ile çelişir.",
+     "l": 1
+    },
+    {
+     "q": "この作業は、経験者ならともかく、________。",
+     "o": [
+      "経験者にとっても難しいはずだ",
+      "初心者でも簡単にできるだろう",
+      "初心者にはかなり難しいだろう",
+      "誰にでもすぐにできる",
+      "経験者にしかできないとは限らない"
+     ],
+     "a": 2,
+     "e": "〜ならともかく 'X için bir şey demem ama Y için …' anlamında, kolay ya da kabul edilebilir durumu bir kenara koyup daha zor bir durumu öne çıkarır. 'Deneyimliler için neyse de, yeni başlayanlar için oldukça zor olsa gerek' bu yapıyı kurar. 'Deneyimliler için de zor' kalıbın ayırdığı durumu geri getirir; 'yeni başlayan da kolayca yapar' ve 'herkes yapar' karşıtlığı yok eder; 'yalnızca deneyimliler yapabilir diye bir şey yok' tamamlaması ise ilk yarıyla mantıksal bağ kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "年をとるにつれて、________。",
+     "o": [
+      "昨日初めて東京へ行った",
+      "一度だけ大きな病気をした",
+      "若いころは毎日とても元気に走り回っていた",
+      "年齢は何の関係もない",
+      "昔のことをよく思い出すようになった"
+     ],
+     "a": 4,
+     "e": "〜につれて 'dıkça' anlamında orantılı bir değişim bildirir ve ikinci yarıda da süreç içinde gelişen bir değişim beklenir: 'yaşlandıkça eski günleri daha sık hatırlar oldum'. 〜ようになった bu değişimi kurar. 'Dün ilk kez Tokyo'ya gittim' ve 'bir kez hastalandım' tek seferlik olaylardır; 'gençken çok dinçtim' geçmişteki sabit bir durumdur; 'yaşın hiçbir ilgisi yok' kalıbın kurduğu ilişkiyi reddeder.",
+     "l": 1
+    },
+    {
+     "q": "いくら頼まれても、________。",
+     "o": [
+      "喜んですぐに引き受けた",
+      "一度頼まれたら断れない",
+      "できないことはできない",
+      "頼まれる前に手伝った",
+      "彼に一度だけ頼まれた"
+     ],
+     "a": 2,
+     "e": "いくら〜ても 'ne kadar … olsa da' anlamındadır; ardından koşul ne kadar güçlenirse güçlensin değişmeyen bir sonuç, çoğu zaman bir ret gelir: 'ne kadar rica edilse de yapamayacağım şeyi yapamam'. 'Hemen seve seve üstlendim' ve 'bir kez rica edilince reddedemem' ricanın etkili olduğunu söyler; 'rica edilmeden yardım ettim' ve 'bir kez rica edildi' いくら'nın 'ne kadar' derecelendirmesiyle bağ kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "彼女は、両親の強い反対を押し切って、________。",
+     "o": [
+      "海外の大学に進学することを決めた",
+      "海外留学をあきらめることにした",
+      "両親の言うとおりに地元で就職した",
+      "両親に留学を賛成してもらった",
+      "自分も留学に反対することにした"
+     ],
+     "a": 0,
+     "e": "反対を押し切る 'karşı çıkışa rağmen kendi bildiğini yapmak' anlamında bir deyimdir; ardından karşı çıkılan şeyin yapılması gelir: 'ailesinin güçlü itirazına rağmen yurt dışında üniversiteye gitmeye karar verdi'. 'Vazgeçti' ve 'ailesinin dediği gibi yaptı' itiraza boyun eğmeyi anlatır; 'ailesine onaylattı' 強い反対 ile çelişir; 'kendisi de karşı çıktı' deyimin anlamını tümüyle tersine çevirir.",
+     "l": 2
+    },
+    {
+     "q": "たとえ失敗したとしても、________。",
+     "o": [
+      "失敗したのですぐにやめた",
+      "失敗する前にあきらめた",
+      "前に一度成功したことがある",
+      "失敗したので、先生にひどく叱られてしまった",
+      "挑戦してみる価値はあると思う"
+     ],
+     "a": 4,
+     "e": "たとえ〜としても 'farz edelim ki … olsun, yine de' anlamında varsayımsal bir ödünleme bildirir; ardından bu varsayıma rağmen geçerli kalan bir yargı ya da irade gelir: 'başarısız olsam bile denemeye değer'. 'Başarısız olunca hemen bıraktım' ve 'başarısız olduğum için azarlandım' gerçekleşmiş geçmiş olaylar anlatır ve varsayım yapısını bozar; 'başarısız olmadan önce vazgeçtim' ve 'bir kez başarmıştım' ödünleme ilişkisi kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "この問題については、専門家の間ですら意見が分かれている。まして、________。",
+     "o": [
+      "専門家ならこの問題には誰でも簡単に答えられるだろう",
+      "素人の私に正しい答えが分かるはずがない",
+      "素人の私にはすぐに答えが分かる",
+      "専門家の意見はすでに一つにまとまった",
+      "誰が考えても同じ答えになるだろう"
+     ],
+     "a": 1,
+     "e": "ですら '… bile' ile kurulan cümleden sonra まして 'hele ki, kaldı ki' daha da güçlü bir sonuç getirir: uzmanlar bile anlaşamıyorsa, bir amatörün doğru cevabı bilmesi hiç mümkün değildir. 'Amatör hemen bilir' mantığı tersine çevirir; 'uzmanlar kolayca cevaplar' ve 'uzman görüşü birleşti' ilk cümledeki 意見が分かれている ile çelişir; 'herkes aynı cevaba varır' de görüş ayrılığını yok sayar.",
+     "l": 3
+    },
+    {
+     "q": "部長が来ないことには、________。",
+     "o": [
+      "会議はすぐに始まった",
+      "部長がやっと来たので、すぐに会議を始めることにした",
+      "会議を始めても構わない",
+      "会議を始めるわけにはいかない",
+      "部長は会議が好きではない"
+     ],
+     "a": 3,
+     "e": "〜ないことには 'yapılmadıkça' anlamında zorunlu bir ön koşul bildirir ve ikinci yarı olumsuz bir sonuç ister: 'müdür gelmedikçe toplantıya başlayamayız'. 'Toplantı hemen başladı' ve 'müdür geldiği için başladık' koşulu ortadan kaldırır ve zamanı geçmişe taşır; 'başlasak da olur' koşulun zorunluluğunu reddeder; 'müdür toplantıları sevmez' koşul ile sonuç arasında bağ kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "「この映画は、子どもはもちろん、大人も十分に楽しめる。」の意味に最も近いものはどれか。",
+     "o": [
+      "この映画は、子どもは楽しめるが大人は楽しめない。",
+      "この映画は、子どもだけでなく大人も楽しめる。",
+      "この映画は、大人しか楽しめない。",
+      "この映画は、子どもも大人も楽しめない。",
+      "この映画を子どもが楽しめるかどうかは分からない。"
+     ],
+     "a": 1,
+     "e": "〜はもちろん、〜も 'X zaten, Y de' anlamında, açık olan durumu verip ona daha az beklenen bir durumu ekler; eşdeğeri 〜だけでなく〜も'dur. 'Çocuklar sever ama yetişkinler sevmez' ve 'yalnızca yetişkinler' kapsamı daraltır; 'kimse sevmez' olumsuzluk ekler; 'çocukların sevip sevmeyeceği belli değil' もちろん'nun kesinliğini ortadan kaldırır. Yakın anlam sorularında kapsamı koruyun.",
+     "l": 1
+    },
+    {
+     "q": "「彼が明日の会議に来るとは限らない。」の意味に最も近いものはどれか。",
+     "o": [
+      "彼は必ず明日の会議に来る。",
+      "彼は絶対に明日の会議に来ない。",
+      "彼はこれまで一度も、この会社の会議に来たことがない。",
+      "彼は明日の会議に来るべきだ。",
+      "彼は明日の会議に来ないかもしれない。"
+     ],
+     "a": 4,
+     "e": "〜とは限らない 'her zaman/kesin … değildir' anlamında kısmi olumsuzluktur: gelmesi kesin değil, yani gelmeyebilir. 'Kesinlikle gelir' kalıbın reddettiği kesinliği geri getirir; 'kesinlikle gelmez' olumsuzluğu tam olumsuzluğa çevirir; 'hiç gelmedi' geçmiş deneyim bildirir; 'gelmeli' öğüt kipidir. Japoncada olumsuzluğun kapsamı (kısmi ↔ tam) en sık değiştirilen ayrıntılardan biridir.",
+     "l": 1
+    },
+    {
+     "q": "「彼のあの発言は、とても聞くに堪えない。」の意味に最も近いものはどれか。",
+     "o": [
+      "あまりにひどくて、聞いていられない。",
+      "何度でもくり返し聞きたい。",
+      "聞く価値が十分にある。",
+      "声が小さすぎて、後ろの席からはよく聞こえない。",
+      "聞かなくても内容が分かる。"
+     ],
+     "a": 0,
+     "e": "〜に堪えない (堪える 'katlanmak' fiilinden) 'katlanılamayacak kadar kötü' anlamındadır: 見るに堪えない, 聞くに堪えない. En yakın karşılığı 'o kadar kötü ki dinlenemez'dir. 'Tekrar tekrar dinlemek istiyorum' ve 'dinlemeye değer' anlamı tersine çevirir; 'ses çok kısık' fiziksel bir duyamamayı anlatır; 'dinlemeden de anlaşılır' gereksizlik bildirir. Not: 感謝に堪えない ise 'minnetimi anlatamam' anlamında başka bir kullanımdır.",
+     "l": 3
+    },
+    {
+     "q": "「彼女の努力なしには、このプロジェクトは成功しなかっただろう。」の意味に最も近いものはどれか。",
+     "o": [
+      "彼女が努力しなかったので、プロジェクトは失敗した。",
+      "彼女は努力したが、プロジェクトは失敗した。",
+      "彼女が努力したからこそ、プロジェクトは成功した。",
+      "プロジェクトの成功は、彼女の努力とは関係がない。",
+      "彼女が努力しても、プロジェクトは成功しなかっただろう。"
+     ],
+     "a": 2,
+     "e": "〜なしには…ない '… olmadan … olmazdı' gerçekleşmemiş bir koşul kurar; gerçekte ise o çaba vardı ve proje başarılı oldu. Eşdeğeri 'tam da onun çabası sayesinde başarılı oldu' (からこそ) cümlesidir. 'Çaba göstermedi, başarısız oldu' ve 'çaba gösterdi ama başarısız oldu' gerçek sonucu tersine çevirir; 'ilgisi yok' koşul ilişkisini reddeder; 'çaba gösterse de başaramazdı' anlamı tümüyle değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "「そんなことは、小さな子どもでも知っている。」の意味に最も近いものはどれか。",
+     "o": [
+      "それは小さな子どもしか知らない。",
+      "小さな子どもはそれを知らない。",
+      "それは大人でも知らない難しいことだ。",
+      "それは誰でも知っている当然のことだ。",
+      "それは小さな子どもに教えるべきことだ。"
+     ],
+     "a": 3,
+     "e": "〜でも 'bile' en az beklenen öğeyi örnek vererek genelleme yapar: küçük çocuklar bile biliyorsa herkes bilir, yani bu çok açık bir şeydir. 'Yalnızca çocuklar bilir' でも'yu しか gibi okur; 'çocuklar bilmez' olumsuzluk ekler; 'yetişkinlerin bile bilmediği zor bir şey' anlamı tersine çevirir; 'çocuklara öğretilmeli' öğüt bildirir. そんなこと ifadesi de küçümseyici bir ton taşır.",
+     "l": 1
+    },
+    {
+     "q": "「彼のとった行動は、周囲から非難されてもしかたがない。」の意味に最も近いものはどれか。",
+     "o": [
+      "彼の行動は、非難されて当然だ。",
+      "彼の行動は、非難されるべきではない。",
+      "彼の行動は、一度も非難されたことがない。",
+      "彼の行動が非難されるかどうかは分からない。",
+      "彼は行動を非難されて悲しんでいる。"
+     ],
+     "a": 0,
+     "e": "〜てもしかたがない '… e itiraz edilemez, … olsa yeridir' anlamındadır; eleştirilmesi haklı ve doğal görülür. Eşdeğeri 非難されて当然だ'dır. 'Eleştirilmemeli' yargıyı tersine çevirir; 'hiç eleştirilmedi' geçmiş olgu bildirir; 'eleştirilip eleştirilmeyeceği belli değil' konuşanın kesin yargısını kaldırır; 'üzülüyor' ise kişinin duygusunu anlatır ve konuşanın değerlendirmesini içermez.",
+     "l": 2
+    },
+    {
+     "q": "「彼は社長と言っても、社員が三人しかいない小さな会社の社長だ。」の意味に最も近いものはどれか。",
+     "o": [
+      "彼は大企業の社長として有名だ。",
+      "彼は実は社長ではなく、社員が三人しかいない会社の普通の社員の一人にすぎない。",
+      "彼の会社には社長が三人いる。",
+      "彼は社長ではあるが、大きな会社の社長というわけではない。",
+      "彼の会社では最近、社員が三人辞めた。"
+     ],
+     "a": 3,
+     "e": "〜と言っても 'her ne kadar … dense de' anlamında, bir sözcüğün uyandırdığı beklentiyi sınırlar: şirket başkanı ama yalnızca üç çalışanlı küçük bir şirketin. Eşdeğeri 'başkan ama büyük bir şirketin başkanı değil'dir. 'Büyük şirket başkanı olarak ünlü' beklentiyi doğrular; 'aslında başkan değil' gerçeği reddeder; 'üç başkan var' ve 'üç kişi ayrıldı' sayıyı yanlış öğeye bağlar.",
+     "l": 3
+    },
+    {
+     "q": "「恩師の最後の言葉に、私は深く胸を打たれた。」の意味に最も近いものはどれか。",
+     "o": [
+      "恩師の最後の言葉に、強い怒りを感じた。",
+      "恩師の最後の言葉に、心から感動した。",
+      "恩師の最後の言葉を聞いて、胸が痛くなった。",
+      "恩師の最後の言葉が、よく理解できなかった。",
+      "恩師の最後の言葉を、すぐに忘れてしまった。"
+     ],
+     "a": 1,
+     "e": "胸を打たれる 'yüreğine dokunmak, derinden etkilenmek' anlamında bir deyimdir; en yakın karşılığı 心から感動した'dır. 'Öfke duydum' duygunun yönünü değiştirir; 'göğsüm ağrıdı' deyimi sözcük sözcük, fiziksel anlamda okur ve Türk öğrencilerin sık düştüğü bir tuzaktır; 'anlayamadım' ve 'hemen unuttum' etkilenme anlamını ortadan kaldırır. Deyim sorularında mecaz anlamı arayın.",
+     "l": 2
+    },
+    {
+     "q": "「日本では、少子高齢化が進むにつれて、労働力不足が深刻な問題となっている。」の意味に最も近いものはどれか。",
+     "o": [
+      "Japonya'da doğum oranı düştükçe ve nüfus yaşlandıkça işgücü açığı çözülmektedir.",
+      "Japonya'da işgücü açığı yüzünden doğum oranı düşmekte ve nüfus yaşlanmaktadır.",
+      "Japonya'da doğum oranının düşmesi ve nüfusun yaşlanması ilerledikçe işgücü açığı ciddi bir sorun hâline gelmektedir.",
+      "Japonya'da nüfus hızla yaşlansa da işgücü açığı, alınan önlemler sayesinde artık ciddi bir sorun olmaktan çıkmıştır.",
+      "Japonya'da doğum oranının düşmesine rağmen işgücü açığı yaşanmamaktadır."
+     ],
+     "a": 2,
+     "e": "少子高齢化 'doğum oranının düşmesi ve yaşlanma', につれて 'ilerledikçe' orantılı değişim, 深刻な問題となっている 'ciddi bir sorun hâline gelmektedir' demektir. 'Açık çözülüyor' ve 'sorun olmaktan çıktı' sonucu tersine çevirir; 'işgücü açığı yüzünden doğum oranı düşüyor' neden-sonuç yönünü değiştirir; 'rağmen açık yok' zıtlık ve olumsuzluk ekler. Çeviride önce yüklemi ve olumsuzluğu kontrol edin.",
+     "l": 1
+    },
+    {
+     "q": "「専門家の中には、この治療法の効果を疑問視する声もある。」の意味に最も近いものはどれか。",
+     "o": [
+      "Uzmanların tamamı bu tedavi yönteminin etkisinden kuşku duyuyor.",
+      "Uzmanlar bu tedavi yönteminin etkili olduğunu kanıtlamıştır.",
+      "Bu tedavi yöntemi uzmanlar tarafından geliştirilmiştir.",
+      "Uzmanlar arasında bu yönteme itiraz eden kimse yoktur.",
+      "Uzmanlar arasında bu tedavi yönteminin etkisini sorgulayanlar da var."
+     ],
+     "a": 4,
+     "e": "〜の中には…もある 'arasında … olanlar da var' anlamında bir bölümü anlatır, hepsini değil; 疑問視する 'kuşkuyla bakmak, sorgulamak' demektir. 'Uzmanların tamamı' kapsamı genişletir; 'etkili olduğunu kanıtlamıştır' yargıyı tersine çevirir; 'uzmanlar geliştirmiştir' metinde olmayan bir bilgi ekler; 'itiraz eden yok' doğrudan zıt anlamdır. Okuma sorularında da 一部, 〜もいる gibi kısmi ifadeleri genellemeyin.",
+     "l": 2
+    },
+    {
+     "q": "「必ずしも値段の高い製品のほうが品質がよいとは限らない。」の意味に最も近いものはどれか。",
+     "o": [
+      "Pahalı ürünler mutlaka daha kalitelidir.",
+      "Ucuz ürünler her zaman kalitesizdir.",
+      "Pahalı ürünlerin kalitesi her zaman daha iyi olmayabilir.",
+      "Pahalı ürünlerin hiçbiri kaliteli değildir.",
+      "Gerçekten kaliteli ürünler piyasada genellikle pahalı ürünler arasında bulunmaz, çoğu zaman ucuzdur."
+     ],
+     "a": 2,
+     "e": "必ずしも〜とは限らない 'her zaman … değildir' kısmi olumsuzluk bildirir: pahalı ürün çoğu zaman iyi olabilir ama bunun garantisi yoktur. 'Mutlaka daha kalitelidir' olumsuzluğu siler; 'pahalıların hiçbiri kaliteli değil' kısmi olumsuzluğu tam olumsuzluğa çevirir; 'ucuzlar her zaman kalitesiz' ve 'kaliteliler genellikle ucuz' cümlenin konusu olan pahalı ürünlerden başka bir genelleme yapar.",
+     "l": 3
+    },
+    {
+     "q": "「彼の提案は、費用の面はともかく、実現の可能性は高いと言えよう。」の意味に最も近いものはどれか。",
+     "o": [
+      "Onun önerisinin maliyet boyutu bir yana, hayata geçirilme olasılığının yüksek olduğu söylenebilir.",
+      "Onun önerisinin maliyeti düşük olduğu için uygulanma olasılığı yüksektir.",
+      "Onun önerisi hem çok pahalıdır hem de uygulanamaz.",
+      "Onun önerisinin maliyeti yüksek olduğundan uygulanma olasılığı düşüktür.",
+      "Onun önerisinin uygulanıp uygulanamayacağı tamamen maliyetine bağlıdır."
+     ],
+     "a": 0,
+     "e": "〜はともかく '… bir yana, … ı şimdilik bırakırsak' anlamındadır; maliyet konusu değerlendirme dışında tutulur. と言えよう 'denebilir' ölçülü bir yargıdır. 'Maliyeti düşük olduğu için' ve 'maliyeti yüksek olduğu için' maliyeti neden yapar, oysa cümle onu kenara koyar; 'hem pahalı hem uygulanamaz' olasılığı tersine çevirir; 'tamamen maliyete bağlı' ともかく'nun ayırdığı iki konuyu birbirine bağlar.",
+     "l": 3
+    },
+    {
+     "q": "“Ne kadar meşgul olursa olsun, her gün en az yarım saat kitap okur.” cümlesinin en uygun Japonca karşılığı hangisidir？",
+     "o": [
+      "忙しいときは、本を三十分も読まない。",
+      "忙しくなければ、毎日三十分本を読む。",
+      "忙しいので、毎日三十分しか本を読めない。",
+      "どんなに忙しくても、毎日本を読む時間は三十分もとれないものだ。",
+      "どんなに忙しくても、毎日少なくとも三十分は本を読む。"
+     ],
+     "a": 4,
+     "e": "'Ne kadar … olursa olsun' どんなに〜ても ile, 'en az' 少なくとも ile, 'yarım saat' 三十分 ile karşılanır; は vurgusu 'hiç değilse otuz dakika' anlamını güçlendirir. 'Meşgulken okumaz' ve 'okuyacak vakti yok' anlamı tersine çevirir; 'meşgul değilse okur' koşul kurar ve ödünleme anlamını kaybeder; 'meşgul olduğu için yalnızca otuz dakika okuyabilir' neden ilişkisi kurar ve 'en az' anlamını 'yalnızca' ile değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "“Raporun teslim tarihi yaklaştıkça çalışanlar daha da gerildi.” cümlesinin en uygun Japonca karşılığı hangisidir？",
+     "o": [
+      "報告書の締め切りが過ぎたので、社員たちはようやく安心した。",
+      "報告書の締め切りが近づくにつれて、社員たちはますます緊張してきた。",
+      "社員たちが緊張していたため、報告書の締め切りが延期された。",
+      "報告書の締め切りが近づいても、社員たちは落ち着いていた。",
+      "報告書の締め切りが近づく前から、社員たちは緊張しなくなった。"
+     ],
+     "a": 1,
+     "e": "'-dıkça' 〜につれて ile, 'daha da' ますます ile, 'gerilmek' 緊張する ile karşılanır; 〜てきた değişimin bugüne doğru geliştiğini gösterir. 'Süre geçti, rahatladılar' hem zamanı hem duyguyu değiştirir; 'gergin oldukları için süre uzatıldı' neden-sonuç ilişkisini başka bir olaya kaydırır; 'yaklaşsa da sakindiler' zıtlık kurar; 'süre yaklaşmadan gerginlik kalmadı' seçeneği gerginliğin azaldığını söyler ve anlamı tersine çevirir.",
+     "l": 2
+    },
+    {
+     "q": "“Bu kararın bölge ekonomisini olumsuz etkileme ihtimali göz ardı edilmemelidir.” cümlesinin en uygun Japonca karşılığı hangisidir？",
+     "o": [
+      "この決定は地域経済にむしろよい影響を与えるはずなので、特に心配する必要はまったくない。",
+      "地域経済が悪化したため、この決定が下された。",
+      "この決定が地域経済に影響を及ぼすことは、まずあり得ない。",
+      "この決定が地域経済に悪影響を及ぼしかねないことを、見過ごしてはならない。",
+      "この決定が地域経済に悪影響を及ぼしたことは、すでに明らかだ。"
+     ],
+     "a": 3,
+     "e": "'Olumsuz etkileme ihtimali' 悪影響を及ぼしかねない (olumsuz bir sonuca yol açabilir) ile, 'göz ardı edilmemelidir' 見過ごしてはならない ile karşılanır. 'İyi etkiler, endişeye gerek yok' etkinin yönünü ve öğüdü tersine çevirir; 'ekonomi kötüleştiği için karar alındı' neden-sonuç yönünü değiştirir; 'pek olası değil' olasılığı reddeder; 'olumsuz etkilediği zaten açık' olasılığı gerçekleşmiş bir olguya dönüştürür.",
+     "l": 3
+    },
+    {
+     "q": "“Toplantıya katılıp katılmayacağınızı en geç cuma gününe kadar bildirmenizi rica ederiz.” cümlesinin en uygun Japonca karşılığı hangisidir？",
+     "o": [
+      "金曜日の会議には、必ずご出席くださいますようお願いいたします。",
+      "会議にご出席いただけるかどうか、遅くとも金曜日までにお知らせくださいますようお願いいたします。",
+      "会議に出席したかどうかを、金曜日に改めてお知らせいたします。",
+      "金曜日までに会議の資料をお送りいたしますので、ご確認ください。",
+      "会議を欠席される場合のみ、金曜日以降に担当者までメールまたはお電話にてご連絡くださいますようお願いいたします。"
+     ],
+     "a": 1,
+     "e": "'Katılıp katılmayacağınızı' 〜かどうか ile, 'en geç' 遅くとも ile, 'cuma gününe kadar' 金曜日までに ile, 'bildirmenizi rica ederiz' お知らせくださいますようお願いいたします ile karşılanır. 'Mutlaka katılın' seçim olanağını kaldırır; 'katılıp katılmadığımızı bildireceğiz' bildirimi yapanı değiştirir; 'belgeleri göndereceğiz' konuyu değiştirir; 'yalnız katılmayacaksanız, cumadan sonra' hem kapsamı hem tarihi bozar.",
+     "l": 3
+    },
+    {
+     "q": "次の文章の空欄に入る最も適当な文はどれか。日本の多くの駅には、点字ブロックが設置されている。これは、目の不自由な人が安全に歩けるようにするためのものである。________。そのため、点字ブロックの上に物を置いたり、立ち止まったりしないよう呼びかけられている。",
+     "o": [
+      "点字ブロックは、日本で最初に考え出されたと言われている",
+      "目の不自由な人の数は、地域によって大きく異なる",
+      "駅の利用者数は、都市と地方で大きな差がある",
+      "点字ブロックが十分に整備されているため、目の不自由な人は今では駅で何の不便も感じていない",
+      "しかし、その上に自転車や荷物が置かれ、通行の妨げになることも少なくない"
+     ],
+     "a": 4,
+     "e": "Boşluktan sonraki cümle そのため ile başlıyor ve 'blokların üzerine eşya bırakmayın, durmayın' çağrısını bir sonuç olarak sunuyor. Demek ki boşlukta bu çağrıya yol açan sorun anlatılmalıdır: blokların üzerine bisiklet ya da eşya bırakılması. Blokların Japonya'da icat edilmesi, görme engelli sayısı ve yolcu sayıları çağrıyla neden ilişkisi kurmaz; 'hiçbir sorun yaşamıyorlar' cümlesi ise uyarının gerekçesini ortadan kaldırır.",
+     "l": 2
+    },
+    {
+     "q": "次の文章の空欄に入る最も適当な文はどれか。________。例えば、「よろしくお願いします」という表現は、場面によって「はじめまして」の意味にも、「頼みます」の意味にもなる。このため、この表現を一つの外国語の言葉に訳すのは容易ではない。",
+     "o": [
+      "日本語には、文脈によって意味が大きく変わる表現が少なくない",
+      "日本語の文字には、ひらがな、カタカナ、漢字の三種類がある",
+      "外国語を学ぶ日本人の数は、年々増えている",
+      "「よろしくお願いします」は、最近ではあまり使われなくなった",
+      "日本語は、世界で最も習得しやすい言語の一つだと言われる"
+     ],
+     "a": 0,
+     "e": "Boşluktan sonra 例えば ile bir örnek geliyor: aynı ifade duruma göre farklı anlamlar kazanıyor. Boşluk, bu örneğin desteklediği genel yargı olmalıdır: 'Japoncada bağlama göre anlamı değişen ifadeler az değil'. Yazı sistemleri ve dil öğrenen Japonların sayısı konudan sapar; 'artık pek kullanılmıyor' örneğin işleviyle ilgisizdir; 'en kolay öğrenilen dil' ise çevirinin zor olduğunu söyleyen son cümleyle çelişir.",
+     "l": 1
+    },
+    {
+     "q": "次の文章の空欄に入る最も適当な文はどれか。かつて、ごみは燃やすか埋めるかして処理されるのが一般的だった。しかし、埋め立て地の不足や環境への影響が問題となり、________。その結果、現在では多くの自治体で、ごみを細かく分別して出すことが求められている。",
+     "o": [
+      "埋め立て地をさらに増やすことが決められた",
+      "ごみを燃やす量をいっそう増やすことになった",
+      "ごみを資源として再利用しようという考え方が広まった",
+      "ごみの量は、その後も変わらず増え続けた",
+      "ごみの処理に対する人々の関心は、すっかり失われた"
+     ],
+     "a": 2,
+     "e": "Paragraf geçmiş uygulamayı (yakma, gömme) ve onun yarattığı sorunları anlatıyor; boşluktan sonra その結果 ile ayrıştırma zorunluluğu geliyor. Boşluk, ayrıştırmaya yol açan yeni düşünceyi vermelidir: çöpü kaynak olarak yeniden kullanma anlayışı. Daha çok depolama alanı açmak ve daha çok yakmak eski yöntemi sürdürür; çöpün artması ayrıştırmayı açıklamaz; ilginin kaybolması ise ayrıştırma kuralıyla çelişir.",
+     "l": 2
+    },
+    {
+     "q": "次の文章の空欄に入る最も適当な文はどれか。人は、自分と同じ意見を持つ人の話ばかり聞きたがる傾向がある。インターネットでは、利用者の好みに合わせた情報が自動的に表示される仕組みがあり、この傾向がさらに強まっている。________。",
+     "o": [
+      "そのため、インターネット上の情報はすべて信頼してよいと言えよう",
+      "つまり、人はもともと自分と違う意見を好む生き物なのである",
+      "インターネットの利用時間は、年齢によって大きく異なっている",
+      "だからこそ、異なる意見にも意識して耳を傾けることが、これまで以上に大切になっていると言えよう",
+      "その結果、インターネットの普及によって人々の意見は以前よりもずっと多様で豊かなものになってきていると言えよう"
+     ],
+     "a": 3,
+     "e": "Paragraf bir sorun tespit ediyor: insanlar yalnızca kendi görüşlerini duymak istiyor ve internet bunu güçlendiriyor. Son cümle bu sorundan çıkan dersi vermelidir: 'tam da bu yüzden farklı görüşlere bilinçli olarak kulak vermek her zamankinden önemli'. 'Bilgilerin hepsine güvenilebilir' ilgisiz bir sonuçtur; 'farklı görüşü severiz' ilk cümleyle çelişir; kullanım süresi konudan sapar; 'görüşler çeşitlendi' tespit edilen etkinin tersidir.",
+     "l": 3
+    },
+    {
+     "q": "次の文章の空欄に入る最も適当な文はどれか。日本の伝統工芸の多くは、後継者不足に悩んでいる。職人の高齢化が進む一方で、厳しい修業を敬遠する若者が多いからだ。________。SNSで作品を発信し、海外の若い世代から注文を受ける工房も現れている。",
+     "o": [
+      "とはいえ、新しい方法で活路を見いだそうとする動きもある",
+      "そのため、伝統工芸はすでに完全に姿を消してしまった",
+      "職人の修業は、昔に比べてずっと楽になっている",
+      "現在の若者は、伝統工芸の修業に強いあこがれを抱いている",
+      "海外では、日本の伝統工芸品はほとんど知られていない"
+     ],
+     "a": 0,
+     "e": "İlk iki cümle bir sorun anlatıyor; boşluktan sonraki cümle ise olumlu bir örnek veriyor (sosyal medya üzerinden yurt dışından sipariş alan atölyeler). Aradaki cümle yön değiştirmeli ve örneği genel bir ifadeye bağlamalıdır: 'yine de yeni yöntemlerle çıkış yolu arayanlar var'. 'Tamamen yok oldu' örnekle çelişir; 'çıraklık kolaylaştı' ve 'gençler hevesli' önceki cümlelerle çelişir; 'yurt dışında bilinmiyor' yurt dışı siparişlerle çelişir.",
+     "l": 2
+    },
+    {
+     "q": "次の文章の空欄に入る最も適当な文はどれか。読書の方法には、大きく分けて「精読」と「多読」の二つがある。精読とは、一冊の本を辞書を引きながら細かく読む方法である。________。どちらにも長所があり、目的に応じて使い分けることが大切だ。",
+     "o": [
+      "精読は時間がかかるだけで、外国語の学習にとってはまったく意味のない、避けるべき方法である",
+      "辞書は、紙のものよりも電子辞書のほうが便利だ",
+      "最近では、本をまったく読まない人が増えている",
+      "これに対して多読とは、細部にこだわらず、多くの本をどんどん読み進める方法である",
+      "つまり、精読とは多くの本を速く読むことなのである"
+     ],
+     "a": 3,
+     "e": "Paragraf iki okuma yöntemini tanıtıyor; birincisi (精読) tanımlandı, ikinci tanım eksik ve son cümle どちらにも (her ikisinin de) diyerek iki yöntemi birlikte değerlendiriyor. Boşluğa これに対して ile başlayan 多読 tanımı gelmelidir. '精読 anlamsız' son cümledeki 'ikisinin de yararı var' yargısıyla çelişir; sözlük türü ve okumayan insanlar konudan sapar; 'yani 精読 hızlı çok okumaktır' tanımı tersine çevirir.",
+     "l": 1
+    },
+    {
+     "q": "次の文章の中で、全体の流れに合わない文はどれか。（I）日本には二万か所以上の温泉があると言われている。（II）火山の噴火は、ときに周辺の町に大きな被害をもたらす。（III）温泉は、火山の多い日本の地形が生んだ自然の恵みである。（IV）古くから人々は、けがや病気を治すために温泉を利用してきた。（V）現在では、温泉は観光資源としても地域の経済を支えている。",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Paragraf kaplıcaları anlatıyor: sayıları (I), volkanik coğrafyanın armağanı olmaları (III), tedavi amaçlı kullanım (IV) ve turizmdeki yeri (V). II. cümle volkan patlamalarının verdiği zarardan söz ediyor; III'teki 火山 sözcüğü yüzünden bağlantılı görünür, bu yüzden zor bir sorudur. Ancak paragraf kaplıcaları bir 'nimet' olarak sunar; afet zararı bu akışa katkı yapmaz ve I ile III arasındaki konuyu böler.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "次の文章の中で、全体の流れに合わない文はどれか。（I）日本は、世界でも有数の自動販売機大国である。（II）街中や駅はもちろん、山の中にまで設置されていることがある。（III）治安がよく、機械が壊されにくいことが、普及の理由の一つとされる。（IV）また、温かい飲み物と冷たい飲み物を一台で売れるなど、技術面の工夫も進んでいる。（V）日本の鉄道は、時間に正確なことで世界的に知られている。",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Paragrafın konusu Japonya'daki otomatik satış makineleridir: yaygınlık (I), bulundukları yerler (II), yaygınlığın nedenleri (III) ve teknik yenilikler (IV, また ile eklenir). V. cümle Japon demiryollarının dakikliğini anlatır; Japonya'nın tanınan bir özelliği olsa da otomatik satış makineleriyle ilgisi yoktur. Anlam bütünlüğü sorularında 'aynı ülke' ya da 'aynı alan' bağlantısı tek başına yeterli değildir; alt konu aynı olmalıdır.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "次の文章の中で、全体の流れに合わない文はどれか。（I）笑うことは、心だけでなく体の健康にもよいとされる。（II）笑うと、ストレスを感じたときに出るホルモンが減るという研究結果がある。（III）日本の伝統的な話芸には、落語や漫才などがある。（IV）また、笑いには体の免疫の働きを高める効果があるとも言われている。（V）こうしたことから、医療の現場でも笑いを取り入れる試みが行われている。",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Paragraf gülmenin sağlığa yararlarını anlatıyor: genel yargı (I), stres hormonu (II), bağışıklık (IV, また ile ekleme) ve tıpta kullanımı (V, こうしたことから). III. cümle geleneksel Japon güldürü sanatlarını (rakugo, manzai) tanıtır; 'gülme' ile ilişkili görünse de sağlık konusuna katkı yapmaz ve II ile IV arasındaki また bağını koparır. V'deki こうしたこと göndermesi yalnızca sağlık etkilerini toplar.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "次の文章の中で、全体の流れに合わない文はどれか。（I）日本語には、外国語から入った言葉、いわゆる外来語が多い。（II）漢字は中国から伝わり、ひらがなとカタカナは漢字をもとに日本で作られた。（III）特に第二次世界大戦後は、英語から入った外来語が急増した。（IV）しかし、外来語が増えすぎて、高齢者などに意味が伝わりにくいという問題も指摘されている。（V）そのため、役所の文書では、なるべく分かりやすい日本語に言い換える工夫がなされている。",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Paragraf alıntı sözcükleri (外来語) anlatıyor: çokluğu (I), savaş sonrası artış (III), anlaşılırlık sorunu (IV) ve resmî yazışmalardaki önlem (V, そのため). II. cümle yazı sistemlerinin kökenini anlatır; Japon dili ve yabancı etkisi alanından olduğu için zor bir çeldiricidir, ancak sözcük alıntısı değil yazı sistemi konusudur. III'teki 特に 'özellikle' de I'deki alıntı sözcüklere bağlanır, II'ye değil.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "次の文章の中で、全体の流れに合わない文はどれか。（I）近年、通勤に自転車を利用する人が増えている。（II）自転車は二酸化炭素を出さず、運動不足の解消にも役立つ。（III）一方で、自転車と歩行者の事故も増加している。（IV）自転車レースは、ヨーロッパで特に人気のあるスポーツである。（V）そのため、自転車専用の道を整備する自治体が増えている。",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragraf bisikletle işe gidişi anlatıyor: artış (I), yararları (II), kaza sorunu (III, 一方で) ve önlem olarak bisiklet yolları (V, そのため). IV. cümle Avrupa'daki bisiklet yarışlarından söz eder; 'bisiklet' sözcüğünü paylaşsa da günlük ulaşım konusuyla ilgisi yoktur. Ayrıca V'deki そのため, III'teki kaza artışının sonucudur; IV araya girince neden-sonuç bağı kopar.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "次の文章の中で、全体の流れに合わない文はどれか。（I）日本の各地には、それぞれ独自の方言がある。（II）かつては、テレビの普及によって方言はやがて消えていくと考えられていた。（III）しかし最近では、若者の間で方言が「温かい」「親しみやすい」と見直されている。（IV）テレビ番組の数は、この二十年で大きく増えた。（V）方言を使った土産物や広告が作られるなど、方言は地域の魅力を伝える手段にもなっている。",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragraf yerel ağızların (方言) durumunu anlatıyor: çeşitlilik (I), yok olacağı beklentisi (II), gençler arasında yeniden değer kazanması (III, しかし) ve bölgeyi tanıtma aracı olması (V). IV. cümle televizyon programlarının sayısındaki artıştan söz eder; II'de televizyon geçtiği için bağlantılı görünür, ama yerel ağızlar konusuna hiçbir katkı yapmaz ve III ile V arasındaki akışı keser.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "A：来週の金曜日の飲み会、田中さんも来られますか。\nB：________\nA：そうですか、残念です。じゃあ、また今度ぜひ。",
+     "o": [
+      "はい、もちろんです。その日は空いていますので、喜んで参加させていただきます。",
+      "行きたいのはやまやまなんですが、その日は出張なんです。",
+      "飲み会なら、先週もう終わりましたよ。",
+      "田中さんなら、もう会場に着いていますよ。",
+      "ところで、会場はどちらですか。"
+     ],
+     "a": 1,
+     "e": "A'nın son repliği 'öyle mi, ne yazık; bir dahaki sefere mutlaka' diyor; demek ki B katılamayacağını söylemiştir. 〜たいのはやまやまだが 'çok isterdim ama' kibar ve dolaylı bir ret kalıbıdır. 'Seve seve katılırım' ve 'Tanaka zaten salona vardı' A'nın 残念です tepkisiyle çelişir; 'içki toplantısı geçen hafta bitti' A'nın 来週 ifadesiyle uyuşmaz; 'salon nerede?' bir soru olup A'nın üzüntüsünü açıklamaz.",
+     "l": 1
+    },
+    {
+     "q": "客：すみません、この靴の二十五センチはありますか。\n店員：________\n客：じゃあ、取り寄せをお願いできますか。",
+     "o": [
+      "はい、そのサイズでしたら、こちらの棚にございます。どうぞお試しになってください。",
+      "お客様には、二十五センチは大きすぎると思います。",
+      "申し訳ございません。そのサイズは、ただ今在庫を切らしておりまして…。",
+      "こちらの靴は、先月発売されたばかりなんです。",
+      "お客様、靴はお好きでいらっしゃいますか。"
+     ],
+     "a": 2,
+     "e": "Müşteri sonunda 'o zaman sipariş edebilir misiniz?' diyor; demek ki istenen numara mağazada yoktur. 在庫を切らしておりまして 'stokta kalmadı' bunu kibarca, cümleyi yarım bırakarak söyler; Japonca hizmet dilinde olumsuz bilgi böyle yumuşatılır. 'Burada var, deneyin' siparişi gereksiz kılar; 'size büyük gelir' ve 'geçen ay çıktı' stok durumunu açıklamaz; son replik ise konuyla ilgisizdir.",
+     "l": 1
+    },
+    {
+     "q": "A：部長、この企画書、少し見ていただけないでしょうか。\nB：________\nA：承知しました。では、三時ごろにもう一度お持ちします。",
+     "o": [
+      "もう全部読んだよ。よくできているね。",
+      "いいよ、今ここですぐに見よう。",
+      "企画書は、君が自分で確認しておいて。",
+      "悪いけど、その企画はもう中止になったんだ。",
+      "今はちょっと手が離せないから、午後にしてくれるかな。"
+     ],
+     "a": 4,
+     "e": "A'nın son repliği 'anlaşıldı, saat üç sularında tekrar getiririm' diyor; demek ki B şu an bakamayacağını ve daha sonraya ertelediğini söylemiştir. 手が離せない 'elim kolum dolu, işimi bırakamam' anlamında bir deyimdir. 'Hepsini okudum' ve 'hemen burada bakalım' belgeyi yeniden getirmeyi gereksiz kılar; 'kendin kontrol et' ve 'proje iptal oldu' A'nın tekrar getirme planıyla çelişir.",
+     "l": 2
+    },
+    {
+     "q": "A：最近、山田さん、なんだか元気がないね。\nB：________\nA：そうか。じゃあ、しばらくはそっとしておいたほうがいいかもしれないね。",
+     "o": [
+      "うん、宝くじで一等が当たったらしいよ。",
+      "そうかな。昨日は楽しそうに笑っていたけど。",
+      "うん、長年飼っていた犬が死んでしまったらしいよ。",
+      "来週、山田さんの誕生日パーティーがあるんだって。",
+      "山田さんなら、さっきから会議室にいるよ。"
+     ],
+     "a": 2,
+     "e": "A sonunda 'bir süre kendi hâline bırakmak iyi olabilir' diyor; bu, Yamada'nın üzücü bir olay yaşadığını öğrendiğini gösterir. そっとしておく 'rahatsız etmemek, kendi hâline bırakmak' anlamındadır. Uzun yıllar beslediği köpeğin ölmesi bu tepkiyi açıklar. Piyango kazanmak ve doğum günü partisi neşeli olaylardır; 'dün mutlu görünüyordu' A'nın kanısını çürütür ve そうか tepkisine uymaz; 'toplantı odasında' yalnızca yer bildirir.",
+     "l": 3
+    },
+    {
+     "q": "A：この報告書、明日の朝までに仕上げられそう？\nB：________\nA：分かった。じゃあ、締め切りを金曜日まで延ばしてもらえないか、先方に聞いてみるよ。",
+     "o": [
+      "正直に申し上げると、ちょっと厳しいかもしれません。",
+      "はい、もう全部終わっています。",
+      "もちろんです。明日の朝までと言わず、今日中には必ず提出いたします。",
+      "報告書なんて、書く必要はありませんよ。",
+      "その報告書なら、もう部長に提出済みです。"
+     ],
+     "a": 0,
+     "e": "A sonunda teslim tarihini cumaya ertelemeyi önermek için karşı tarafa soracağını söylüyor; demek ki B zamanında yetiştiremeyeceğini dolaylı olarak belirtmiştir. ちょっと厳しい 'biraz zor' Japonca iş dilinde 'yetişmez' demenin yumuşak yoludur. 'Bitti', 'bugün teslim ederim' ve 'zaten teslim edildi' ertelemeyi gereksiz kılar; 'yazmaya gerek yok' hem kaba hem A'nın planıyla ilgisizdir.",
+     "l": 2
+    },
+    {
+     "q": "A：はい、さくら商事でございます。\nB：もしもし、わかば銀行の佐藤と申しますが、営業部の鈴木部長はいらっしゃいますか。\nA：________\nB：では、お戻りになりましたら、お電話をいただけるようお伝えください。",
+     "o": [
+      "はい、鈴木部長はいらっしゃいます。少々お待ちください。",
+      "鈴木部長は、ただ今外出していらっしゃいます。",
+      "はい、私が佐藤でございます。",
+      "弊社には営業部はございません。",
+      "申し訳ございません。鈴木はただ今、外出しております。"
+     ],
+     "a": 4,
+     "e": "B'nin son repliği 'döndüğünde beni arasın' diyor; demek ki Suzuki şu an ofiste değildir. A kendi şirketinin çalışanından dış birine söz ettiği için unvan kullanmadan 鈴木 der ve 謙譲語 おる ile 外出しております kurar. 外出していらっしゃいます anlamca uygun görünür ama kendi müdürünü dışarıya yücelttiği için saygı dili hatasıdır; 'Suzuki burada' B'nin talebiyle çelişir; diğer iki replik konuşmayla bağ kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "地方を走るローカル線の多くが、利用者の減少に苦しんでいる。人口が減っているうえに、車で移動する人が多いため、列車に乗る人は年々少なくなっている。赤字が続く路線の中には、すでに廃止され、バスに置き換えられたものもある。しかし、鉄道は単なる移動手段ではない。高校生や高齢者など、車を運転できない人々にとっては、生活に欠かせない「足」である。また、車窓からの景色を楽しむために、わざわざ遠くから訪れる観光客も少なくない。ある路線では、地元の食材を使った料理を車内で出す観光列車を走らせたところ、予約が取れないほどの人気となった。もちろん、すべての路線を残すことは現実的ではないだろう。大切なのは、住民と自治体、鉄道会社が一緒になって、その路線が地域にとってどのような価値を持つのかを話し合うことである。\n\n本文によると、ローカル線の利用者が減っている理由として正しいものはどれか。",
+     "o": [
+      "運賃が大きく値上がりしたこと",
+      "人口の減少と、車で移動する人が多いこと",
+      "観光列車の予約が取れないこと",
+      "列車よりもバスのほうが速くて便利だと考えられていること",
+      "高校生が列車を使わなくなったこと"
+     ],
+     "a": 1,
+     "e": "Metin nedeni açıkça veriyor: 人口が減っているうえに、車で移動する人が多いため. Bilet fiyatı ve otobüsün hızı metinde geçmez; otobüs yalnızca kapatılan hatların yerine konan bir araç olarak anılır. Turistik trenin rezervasyon bulunamayacak kadar popüler olması bir başarı örneğidir, düşüşün nedeni değil; lise öğrencileri ise trene en çok ihtiyaç duyan grup olarak anılır. Ayrıntı sorularında neden ile örneği karıştırmayın.",
+     "l": 1
+    },
+    {
+     "q": "地方を走るローカル線の多くが、利用者の減少に苦しんでいる。人口が減っているうえに、車で移動する人が多いため、列車に乗る人は年々少なくなっている。赤字が続く路線の中には、すでに廃止され、バスに置き換えられたものもある。しかし、鉄道は単なる移動手段ではない。高校生や高齢者など、車を運転できない人々にとっては、生活に欠かせない「足」である。また、車窓からの景色を楽しむために、わざわざ遠くから訪れる観光客も少なくない。ある路線では、地元の食材を使った料理を車内で出す観光列車を走らせたところ、予約が取れないほどの人気となった。もちろん、すべての路線を残すことは現実的ではないだろう。大切なのは、住民と自治体、鉄道会社が一緒になって、その路線が地域にとってどのような価値を持つのかを話し合うことである。\n\n本文中の「足」は、どのような意味で使われているか。",
+     "o": [
+      "観光客が歩いて回る散歩道",
+      "鉄道会社の経営を支える収入",
+      "列車が走る速さ",
+      "日常生活に欠かせない移動手段",
+      "運転免許を持つ人の数"
+     ],
+     "a": 3,
+     "e": "Metinde 足, araba kullanamayan lise öğrencileri ve yaşlılar için 'yaşamda vazgeçilmez ulaşım aracı' anlamında mecaz olarak kullanılmıştır; 生活に欠かせない ifadesi de bunu destekler. Japoncada 足 'ulaşım aracı' anlamıyla yaygındır (市民の足). Yürüyüş yolu sözcüğü kelimesi kelimesine 'ayak' olarak okur; şirketin geliri, trenin hızı ve ehliyet sahiplerinin sayısı metindeki bağlamla ilgisizdir.",
+     "l": 3
+    },
+    {
+     "q": "地方を走るローカル線の多くが、利用者の減少に苦しんでいる。人口が減っているうえに、車で移動する人が多いため、列車に乗る人は年々少なくなっている。赤字が続く路線の中には、すでに廃止され、バスに置き換えられたものもある。しかし、鉄道は単なる移動手段ではない。高校生や高齢者など、車を運転できない人々にとっては、生活に欠かせない「足」である。また、車窓からの景色を楽しむために、わざわざ遠くから訪れる観光客も少なくない。ある路線では、地元の食材を使った料理を車内で出す観光列車を走らせたところ、予約が取れないほどの人気となった。もちろん、すべての路線を残すことは現実的ではないだろう。大切なのは、住民と自治体、鉄道会社が一緒になって、その路線が地域にとってどのような価値を持つのかを話し合うことである。\n\n観光列車の例は、何を示すために挙げられているか。",
+     "o": [
+      "観光列車を走らせたことが、路線の赤字の大きな原因になっていること",
+      "鉄道が観光の面でも新しい価値を生み出せること",
+      "地元の食材は値段が高すぎること",
+      "予約の仕組みに問題があること",
+      "すべての路線を観光列車にすべきであること"
+     ],
+     "a": 1,
+     "e": "Örnek, 'demiryolu yalnızca bir ulaşım aracı değildir' tezini desteklemek için verilmiştir: manzara için gelen turistlerden sonra, yerel yemek sunan turistik trenin çok rağbet görmesi demiryolunun turizm açısından değer yaratabildiğini gösterir. Zarar ve fiyat iddiaları metinde yoktur; rezervasyon zorluğu sorun değil popülerlik göstergesidir; 'bütün hatlar turistik tren olsun' yazarın 'hepsini korumak gerçekçi değil' görüşüyle de uyuşmaz.",
+     "l": 2
+    },
+    {
+     "q": "地方を走るローカル線の多くが、利用者の減少に苦しんでいる。人口が減っているうえに、車で移動する人が多いため、列車に乗る人は年々少なくなっている。赤字が続く路線の中には、すでに廃止され、バスに置き換えられたものもある。しかし、鉄道は単なる移動手段ではない。高校生や高齢者など、車を運転できない人々にとっては、生活に欠かせない「足」である。また、車窓からの景色を楽しむために、わざわざ遠くから訪れる観光客も少なくない。ある路線では、地元の食材を使った料理を車内で出す観光列車を走らせたところ、予約が取れないほどの人気となった。もちろん、すべての路線を残すことは現実的ではないだろう。大切なのは、住民と自治体、鉄道会社が一緒になって、その路線が地域にとってどのような価値を持つのかを話し合うことである。\n\n本文の内容と合っているものはどれか。",
+     "o": [
+      "今ではすべてのローカル線が黒字になっている",
+      "観光客はローカル線にまったく関心を示していない",
+      "高齢者の多くは、列車よりも自分で車を運転することを好む",
+      "筆者は、すべての路線を必ず残すべきだと主張している",
+      "赤字の路線の中には、すでにバスに置き換えられたものがある"
+     ],
+     "a": 4,
+     "e": "Metin, zarar eden bazı hatların kapatılıp otobüsle değiştirildiğini söyler (廃止され、バスに置き換えられたものもある). 'Hepsi kâra geçti' zarar eden hatlardan söz eden metinle çelişir; 'turistler ilgisiz' 少なくない観光客 ifadesiyle çelişir; 'yaşlılar araba kullanmayı tercih ediyor' metindeki 'araba kullanamayan yaşlılar' ifadesine ters düşer; 'hepsi mutlaka korunmalı' yazarın 現実的ではない yargısıyla çelişir.",
+     "l": 2
+    },
+    {
+     "q": "地方を走るローカル線の多くが、利用者の減少に苦しんでいる。人口が減っているうえに、車で移動する人が多いため、列車に乗る人は年々少なくなっている。赤字が続く路線の中には、すでに廃止され、バスに置き換えられたものもある。しかし、鉄道は単なる移動手段ではない。高校生や高齢者など、車を運転できない人々にとっては、生活に欠かせない「足」である。また、車窓からの景色を楽しむために、わざわざ遠くから訪れる観光客も少なくない。ある路線では、地元の食材を使った料理を車内で出す観光列車を走らせたところ、予約が取れないほどの人気となった。もちろん、すべての路線を残すことは現実的ではないだろう。大切なのは、住民と自治体、鉄道会社が一緒になって、その路線が地域にとってどのような価値を持つのかを話し合うことである。\n\n筆者の考えに最も近いものはどれか。",
+     "o": [
+      "関係者が話し合い、路線が地域にとって持つ価値を考えるべきだ",
+      "赤字の路線は、すぐにすべて廃止すべきだ",
+      "路線の将来は、鉄道会社だけで決めるべきだ",
+      "すべての路線を観光列車に変えるべきだ",
+      "国がすべての路線の赤字を負担すべきだ"
+     ],
+     "a": 0,
+     "e": "Yazarın görüşü 大切なのは ile başlayan son cümlededir: halk, yerel yönetim ve demiryolu şirketi birlikte hattın bölge için taşıdığı değeri tartışmalıdır. 'Hepsi hemen kapatılmalı' ve 'devlet tüm zararı üstlenmeli' metinde olmayan uç önerilerdir; 'yalnızca şirket karar versin' yazarın vurguladığı 一緒になって (birlikte) ifadesiyle çelişir; 'hepsi turistik tren olsun' tek bir örneği aşırı genelleştirir.",
+     "l": 3
+    },
+    {
+     "q": "「若者の言葉が乱れている」という声は、いつの時代にも聞かれる。例えば、「見れる」「来れる」のように「ら」を抜いた言い方は、かつては誤りだと強く批判された。しかし、この言い方は、可能の意味を尊敬や受身の意味と区別できるという点で、むしろ合理的だと考える研究者もいる。実際、国の調査でも、「見れる」を使う人の割合は増える傾向にある。言葉は生き物のように、時代とともに変化していくものなのだ。もちろん、改まった場面や公的な文書では、伝統的な形を使うほうが無難である。大事なのは、新しい言い方を一方的に否定することではなく、場面に応じて言葉を使い分ける力を身につけることだろう。\n\n「ら」を抜いた言い方について、本文の内容と合っているものはどれか。",
+     "o": [
+      "最近になって初めて批判されるようになった",
+      "改まった場面や公的な文書でこそ使うことが国から勧められている",
+      "可能の意味をほかの意味と区別しやすいと考える研究者もいる",
+      "使う人の割合は年々減り続けている",
+      "すべての研究者が誤りだと考えている"
+     ],
+     "a": 2,
+     "e": "Metin, bu kullanımın yeterlilik anlamını saygı ve edilgen anlamlarından ayırabildiği için akılcı bulunabileceğini düşünen araştırmacılar olduğunu söyler (考える研究者もいる). Metne göre eleştiri yeni değildir, 'eskiden' (かつては) yapılmıştır; resmî belgelerde geleneksel biçim önerilir; kullanım oranı artma eğilimindedir; 'bütün araştırmacılar' ifadesi metindeki kısmi 〜もいる ifadesini aşırı genelleştirir.",
+     "l": 2
+    },
+    {
+     "q": "「若者の言葉が乱れている」という声は、いつの時代にも聞かれる。例えば、「見れる」「来れる」のように「ら」を抜いた言い方は、かつては誤りだと強く批判された。しかし、この言い方は、可能の意味を尊敬や受身の意味と区別できるという点で、むしろ合理的だと考える研究者もいる。実際、国の調査でも、「見れる」を使う人の割合は増える傾向にある。言葉は生き物のように、時代とともに変化していくものなのだ。もちろん、改まった場面や公的な文書では、伝統的な形を使うほうが無難である。大事なのは、新しい言い方を一方的に否定することではなく、場面に応じて言葉を使い分ける力を身につけることだろう。\n\n本文中の「言葉は生き物のように」という表現は、何を言おうとしているか。",
+     "o": [
+      "言葉には寿命があり、いつか必ず消えるということ",
+      "言葉は動物の鳴き声から生まれたということ",
+      "若者の言葉は正しくないということ",
+      "言葉は時代とともに変わっていくものだということ",
+      "言葉は決して変えてはならないということ"
+     ],
+     "a": 3,
+     "e": "Benzetmenin devamı açıklamayı verir: 時代とともに変化していくものなのだ. Yani dil, canlılar gibi zamanla değişir. 'Ömrü var, bir gün yok olur' benzetmeyi metinde olmayan bir yöne taşır; 'hayvan seslerinden doğdu' metinle ilgisizdir; 'gençlerin dili yanlış' yazarın eleştirdiği görüştür; 'dil asla değiştirilmemeli' benzetmenin anlamını tersine çevirir. Benzetme sorularında açıklama genellikle aynı cümlenin devamındadır.",
+     "l": 2
+    },
+    {
+     "q": "「若者の言葉が乱れている」という声は、いつの時代にも聞かれる。例えば、「見れる」「来れる」のように「ら」を抜いた言い方は、かつては誤りだと強く批判された。しかし、この言い方は、可能の意味を尊敬や受身の意味と区別できるという点で、むしろ合理的だと考える研究者もいる。実際、国の調査でも、「見れる」を使う人の割合は増える傾向にある。言葉は生き物のように、時代とともに変化していくものなのだ。もちろん、改まった場面や公的な文書では、伝統的な形を使うほうが無難である。大事なのは、新しい言い方を一方的に否定することではなく、場面に応じて言葉を使い分ける力を身につけることだろう。\n\n筆者の考えとして最も適当なものはどれか。",
+     "o": [
+      "場面に応じて言葉を使い分ける力を身につけることが大切だ",
+      "新しい言い方はすべて正しいものとして認めるべきだ",
+      "どんな場面でも伝統的な形だけを使うべきだ",
+      "若者の言葉の乱れは深刻で、早急に正すべきだ",
+      "公的な文書でも新しい言い方を積極的に使うべきだ"
+     ],
+     "a": 0,
+     "e": "Yazarın görüşü 大事なのは ile başlayan son cümlede: yeni kullanımları tek taraflı reddetmek değil, duruma göre dili ayarlama becerisi kazanmak önemlidir. 'Hepsi doğru kabul edilmeli' ve 'resmî belgelerde de kullanılmalı' yazarın もちろん cümlesindeki sınırlamayı yok sayar; 'her yerde yalnız geleneksel biçim' ve 'bozulma ciddi, düzeltilmeli' yazarın 一方的に否定する tutumuna yönelttiği eleştiriyle çelişir.",
+     "l": 3
+    },
+    {
+     "q": "「若者の言葉が乱れている」という声は、いつの時代にも聞かれる。例えば、「見れる」「来れる」のように「ら」を抜いた言い方は、かつては誤りだと強く批判された。しかし、この言い方は、可能の意味を尊敬や受身の意味と区別できるという点で、むしろ合理的だと考える研究者もいる。実際、国の調査でも、「見れる」を使う人の割合は増える傾向にある。言葉は生き物のように、時代とともに変化していくものなのだ。もちろん、改まった場面や公的な文書では、伝統的な形を使うほうが無難である。大事なのは、新しい言い方を一方的に否定することではなく、場面に応じて言葉を使い分ける力を身につけることだろう。\n\n「もちろん」で始まる文は、文章の中でどのような働きをしているか。",
+     "o": [
+      "前の主張を完全に否定している",
+      "まったく新しい話題を始めている",
+      "前の主張を支えるための具体的な例を、新たにいくつも挙げて説明している",
+      "前の主張を認めつつ、それに一定の限度があることを補っている",
+      "文章全体の結論を述べている"
+     ],
+     "a": 3,
+     "e": "もちろん ile başlayan cümle, dilin değiştiğini kabul eden önceki görüşü korur ama bir sınır ekler: resmî ortamlarda geleneksel biçim daha güvenlidir. Bu, 'kabul edip sınırlama' (譲歩) işlevidir. Önceki görüşü tümden reddetmez; yeni bir konu açmaz, konu hâlâ dil kullanımıdır; somut örnek vermez; sonuç ise 大事なのは ile başlayan son cümlede verilir. Bağlaç işlevi soruları C1 düzeyindedir.",
+     "l": 3
+    },
+    {
+     "q": "【市民講座のご案内】\nひまわり市では、市民の皆様を対象に、日本の伝統文化を学ぶ講座を開催いたします。\n・日時：十月の毎週土曜日（全四回）午前十時～十二時\n・会場：ひまわり市民会館　三階和室\n・内容：第一回 茶道／第二回 書道／第三回 生け花／第四回 着物の着付け\n・定員：各回二十名（先着順）\n・受講料：一回五百円（材料費を含む）。ただし、四回すべてにお申し込みの方は千五百円となります。\n・申し込み：九月二十日までに、電話または市のホームページからお申し込みください。\n※第四回の着物はこちらでご用意いたしますが、ご自分の着物をお持ちいただいても構いません。\n\nこの講座について、案内の内容と合っているものはどれか。",
+     "o": [
+      "講座は平日の夜に開かれる",
+      "申し込みは電話でもホームページからでもできる",
+      "定員は四回合わせて二十名である",
+      "第四回の着物は、参加者が必ず自分で用意しなければならない",
+      "申し込みは十月に入ってから受け付ける"
+     ],
+     "a": 1,
+     "e": "Duyuruda başvurunun telefonla ya da belediyenin internet sitesinden yapılabileceği yazılıdır (電話またはホームページから). Kurslar ekimde cumartesi sabahları yapılır, hafta içi akşam değil; kontenjan her oturum için yirmi kişidir (各回); kimono kurum tarafından sağlanır, kendi kimononuzu getirmek yalnızca isteğe bağlıdır (構いません); son başvuru tarihi 20 eylüldür. Duyuru metinlerinde 各, ただし, ※ işaretli ayrıntılar sık sorulur.",
+     "l": 1
+    },
+    {
+     "q": "【市民講座のご案内】\nひまわり市では、市民の皆様を対象に、日本の伝統文化を学ぶ講座を開催いたします。\n・日時：十月の毎週土曜日（全四回）午前十時～十二時\n・会場：ひまわり市民会館　三階和室\n・内容：第一回 茶道／第二回 書道／第三回 生け花／第四回 着物の着付け\n・定員：各回二十名（先着順）\n・受講料：一回五百円（材料費を含む）。ただし、四回すべてにお申し込みの方は千五百円となります。\n・申し込み：九月二十日までに、電話または市のホームページからお申し込みください。\n※第四回の着物はこちらでご用意いたしますが、ご自分の着物をお持ちいただいても構いません。\n\n市民が四回すべての講座に申し込んだ場合、受講料は合計でいくらになるか。",
+     "o": [
+      "二千円",
+      "五百円",
+      "千五百円",
+      "千円",
+      "二千五百円"
+     ],
+     "a": 2,
+     "e": "Ücret oturum başına beş yüz yendir; dört oturum ayrı ayrı alınsa iki bin yen eder. Ancak ただし ile başlayan istisna, dört oturumun hepsine başvuranlar için toplam ücretin bin beş yüz yen olduğunu söyler. Doğru cevap bu nedenle 千五百円'dir. İki bin yen indirimi göz ardı eden hesaptır; beş yüz yen tek oturumun ücretidir; diğer tutarlar duyuruda geçmez. ただし istisnayı haber veren önemli bir işarettir.",
+     "l": 1
+    },
+    {
+     "q": "【市民講座のご案内】\nひまわり市では、市民の皆様を対象に、日本の伝統文化を学ぶ講座を開催いたします。\n・日時：十月の毎週土曜日（全四回）午前十時～十二時\n・会場：ひまわり市民会館　三階和室\n・内容：第一回 茶道／第二回 書道／第三回 生け花／第四回 着物の着付け\n・定員：各回二十名（先着順）\n・受講料：一回五百円（材料費を含む）。ただし、四回すべてにお申し込みの方は千五百円となります。\n・申し込み：九月二十日までに、電話または市のホームページからお申し込みください。\n※第四回の着物はこちらでご用意いたしますが、ご自分の着物をお持ちいただいても構いません。\n\n案内の中の「先着順」とは、どういう意味か。",
+     "o": [
+      "抽選で参加者を決めるということ",
+      "年齢の高い人から優先するということ",
+      "市外に住む人を優先するということ",
+      "前の年にこの講座に参加したことのある人を優先するということ",
+      "申し込みの早い人から順に受け付けるということ"
+     ],
+     "a": 4,
+     "e": "先着順 'ilk gelen önce alınır' anlamındadır; başvuru bağlamında başvuranlar sırayla kabul edilir ve kontenjan dolunca kayıt kapanır. Kura (抽選) tam tersine rastlantıya dayanır; yaş, ikamet yeri ya da önceki katılım ölçütü duyuruda geçmez ve 先着 sözcüğünün içinde de yoktur. Sözcüğün kanjileri de ipucu verir: 先 'önce', 着 'varmak', 順 'sıra'.",
+     "l": 2
+    },
+    {
+     "q": "【市民講座のご案内】\nひまわり市では、市民の皆様を対象に、日本の伝統文化を学ぶ講座を開催いたします。\n・日時：十月の毎週土曜日（全四回）午前十時～十二時\n・会場：ひまわり市民会館　三階和室\n・内容：第一回 茶道／第二回 書道／第三回 生け花／第四回 着物の着付け\n・定員：各回二十名（先着順）\n・受講料：一回五百円（材料費を含む）。ただし、四回すべてにお申し込みの方は千五百円となります。\n・申し込み：九月二十日までに、電話または市のホームページからお申し込みください。\n※第四回の着物はこちらでご用意いたしますが、ご自分の着物をお持ちいただいても構いません。\n\n第二回の書道の講座だけに参加したい市民がすべきこととして、最も適当なものはどれか。",
+     "o": [
+      "十月に入ってから会館の受付で申し込む",
+      "着物を用意して、書道の講座に参加する",
+      "九月二十日までに申し込み、受講料として五百円を払う",
+      "千五百円を払って、四回分の講座に申し込む",
+      "前もって申し込みをせずに、当日の朝に直接市民会館三階の和室に行く"
+     ],
+     "a": 2,
+     "e": "Tek bir oturuma katılmak isteyen kişi son başvuru tarihi olan 20 eylüle kadar başvurmalı ve oturum ücreti olan beş yüz yeni ödemelidir. Ekimde başvurmak süreyi kaçırmaktır; kimono yalnızca dördüncü oturum (giydirme) içindir; bin beş yüz yen dört oturumun tamamı içindir ve kişinin amacına uymaz; başvurusuz gitmek, kontenjanlı ve 先着順 bir kursta uygun değildir. Bu soru birden çok bilgiyi birleştirmeyi ister.",
+     "l": 2
     }
    ]
   }
