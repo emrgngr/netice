@@ -1990,5 +1990,507 @@
     }
    ]
   }
+ ],
+ "kolluk_kisa": [
+  {
+   "id": "klk_kanca",
+   "tur": "ekran",
+   "ekran": "tel_96_netice_kolluk",
+   "ekran_pc": "pc_96_netice_kolluk",
+   "manset": "警察・憲兵隊\n夜間警備・軍人",
+   "rozet": "NETICE KOLLUK",
+   "metin": "警察、憲兵隊、沿岸警備、夜間警備員、軍人。治安に関わるすべてが、Netice Kolluk の一か所にそろうよ。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      480
+     ],
+     "kelime": "一か所に",
+     "yazi": "すべてが一か所に",
+     "kutu_pc": [
+      210,
+      126,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "26651e9196"
+  },
+  {
+   "id": "klk_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_96b_kolluk_mevzuat",
+   "ekran_pc": "pc_96b_kolluk_mevzuat",
+   "manset": "全mevzuatを\n条文ごとに",
+   "metin": "法律、規則、通達。どのテーマも公式文書に結びついているよ。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "公式文書",
+     "yazi": "公式文書リンク付き",
+     "kutu_pc": [
+      208,
+      200,
+      1156,
+      724
+     ]
+    }
+   ],
+   "_kaynak": "acc38e2375"
+  },
+  {
+   "id": "klk_soru",
+   "tur": "ekran",
+   "ekran": "tel_96g_kolluk_soru",
+   "ekran_pc": "pc_96g_kolluk_soru",
+   "manset": "25,000問以上\n理由つきの解答",
+   "metin": "二万五千問を超える問題。どの答えにも、その理由と根拠条文がついています。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "その理由",
+     "yazi": "根拠条文つき",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "6274216abd"
+  },
+  {
+   "id": "klk_hata",
+   "tur": "ekran",
+   "ekran": "tel_96d_kolluk_hatalar",
+   "ekran_pc": "pc_96d_kolluk_hatalar",
+   "manset": "現場でミスを\nしない",
+   "metin": "現場でも事務でも、よくあるミスを正解つきで。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      540,
+      374,
+      800
+     ],
+     "kelime": "正解つき",
+     "yazi": "ミスと正解",
+     "kutu_pc": [
+      248,
+      420,
+      1116,
+      590
+     ]
+    }
+   ],
+   "_kaynak": "1d72be7ad3"
+  },
+  {
+   "id": "klk_hap",
+   "tur": "ekran",
+   "ekran": "tel_96f_kolluk_hap",
+   "ekran_pc": "pc_96f_kolluk_hap",
+   "ekran2": "tel_96h_kolluk_sozluk",
+   "ekran2_pc": "pc_96h_kolluk_sozluk",
+   "manset": "HAP BILGI\nと用語集",
+   "metin": "七千三百を超える hap bilgi と、根拠条文つきの治安用語集。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "hap bilgi",
+     "yazi": "7,300枚以上",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      326,
+      374,
+      696
+     ],
+     "kelime": "用語集",
+     "yazi": "860語以上",
+     "kutu_pc": [
+      248,
+      280,
+      1040,
+      432
+     ],
+     "ekran2": true
+    }
+   ],
+   "_kaynak": "749ab782c5"
+  },
+  {
+   "id": "klk_kapanis",
+   "tur": "kapanis",
+   "baslik": "任務への準備を整えよう。",
+   "maddeler": [
+    "無料でダウンロード",
+    "アカウント不要",
+    "オフラインで使える"
+   ],
+   "metin": "Netice Kolluk は、スマホでもパソコンでも、無料で使えます。",
+   "_kaynak": "31173ebdb5"
+  }
+ ],
+ "kolluk": [
+  {
+   "id": "kl_kapak",
+   "tur": "kapak",
+   "baslik": "法執行に関わることがすべて、ひとつに",
+   "rozet": "25,000問以上",
+   "maddeler": [
+    "警察",
+    "憲兵隊",
+    "沿岸警備隊",
+    "夜間警備員",
+    "民間警備",
+    "軍人",
+    "税関警備",
+    "刑務官"
+   ],
+   "metin": "Netice Kolluk は、警察、憲兵隊、沿岸警備隊、夜間警備員、民間警備、軍人、税関警備、刑務官のために作られました。受験生は試験に、現職の人は現場に備えられます。法執行に関わることがすべて、ひとつの場所に。",
+   "_kaynak": "dae19871f2"
+  },
+  {
+   "id": "kl_basla",
+   "tur": "ekran",
+   "ekran": "tel_96_netice_kolluk",
+   "ekran_pc": "pc_96_netice_kolluk",
+   "baslik": "アカデミータブ",
+   "metin": "Netice Kolluk は、独立したアプリになりました。スマホでもタブレットでもパソコンでも使えます。下の「アカデミー」タブをタップしてね。「スタート」では Netice Kolluk アカデミーが迎えてくれて、概要を見せてくれます。mevzuat のテーマが九十二、二万五千問を超える問題、七千三百を超えるハップ情報、そして公式の条文。数字は新しい内容が増えるたびに、自動で増えていきます。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      480
+     ],
+     "kelime": "概要を見せてくれます",
+     "yazi": "セクション概要",
+     "kutu_pc": [
+      210,
+      126,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "a4d992bc96"
+  },
+  {
+   "id": "kl_yol",
+   "tur": "ekran",
+   "ekran": "tel_96k_kolluk_rehberi",
+   "ekran_pc": "pc_96k_kolluk_rehberi",
+   "baslik": "職務別の学習ルート",
+   "metin": "職務を選んでね。警察、警察アカデミー志望、憲兵隊、沿岸警備、夜間警備員、民間警備、軍人、税関警備、刑務官、それか昇進。あなた専用の学習ルートが出て、まず基本テーマ、その後で職務別の五十問の模擬試験があるよ。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      486,
+      374,
+      720
+     ],
+     "kelime": "学習ルート",
+     "yazi": "あなた専用ルート",
+     "kutu_pc": [
+      208,
+      494,
+      1156,
+      600
+     ]
+    }
+   ],
+   "_kaynak": "f7615d35b3"
+  },
+  {
+   "id": "kl_teskilat",
+   "tur": "ekran",
+   "ekran": "tel_96c_kolluk_teskilat",
+   "ekran_pc": "pc_96c_kolluk_teskilat",
+   "ekran2": "tel_96j_teskilat_detay",
+   "ekran2_pc": "pc_96j_teskilat_detay",
+   "baslik": "組織",
+   "metin": "「組織」タブでは、治安機関を法律上の位置づけで六つのカテゴリーに分けているよ。各組織の所属先、任務範囲、権限、そして関連mevzuatが条文番号つきで、一ページにまとまっているんだ。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      368,
+      374,
+      604
+     ],
+     "kelime": "六つのカテゴリー",
+     "yazi": "6カテゴリー",
+     "kutu_pc": [
+      208,
+      266,
+      1156,
+      450
+     ]
+    }
+   ],
+   "_kaynak": "69499ecbbe"
+  },
+  {
+   "id": "kl_hatalar",
+   "tur": "ekran",
+   "ekran": "tel_96d_kolluk_hatalar",
+   "ekran_pc": "pc_96d_kolluk_hatalar",
+   "baslik": "ミスと思い込みの間違い",
+   "metin": "職務でよくあるミスは、現場と事務に分かれているよ。各カードには、まずミス、次に正解と根拠条文が書いてある。思い込みの間違いは「○か×か」テストで自分で試してみてね。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      224,
+      374,
+      320
+     ],
+     "kelime": "現場と事務",
+     "yazi": "現場と事務",
+     "kutu_pc": [
+      248,
+      160,
+      770,
+      200
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      540,
+      374,
+      800
+     ],
+     "kelime": "根拠条文",
+     "yazi": "正解と根拠",
+     "kutu_pc": [
+      248,
+      420,
+      1116,
+      590
+     ]
+    }
+   ],
+   "_kaynak": "810d484edd"
+  },
+  {
+   "id": "kl_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_96b_kolluk_mevzuat",
+   "ekran_pc": "pc_96b_kolluk_mevzuat",
+   "baslik": "mevzuatと公式文書",
+   "metin": "法律、規則、通達、そして大統領通達が八つの章に分かれているよ。各文書の番号と日付も書いてあって、公式文書はワンタップで開く。mevzuat が変わると、アプリが知らせてくれるよ。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "八つの章",
+     "yazi": "mevzuat8章",
+     "kutu_pc": [
+      208,
+      200,
+      1156,
+      724
+     ]
+    }
+   ],
+   "_kaynak": "b8c6ed2956"
+  },
+  {
+   "id": "kl_anlatim",
+   "tur": "ekran",
+   "ekran": "tel_96e_kolluk_anlatim",
+   "ekran_pc": "pc_96e_kolluk_anlatim",
+   "ekran2": "tel_95_kolluk_konu",
+   "ekran2_pc": "pc_95_kolluk_konu",
+   "baslik": "条文ごとの講義",
+   "metin": "講義は、公式文書の条文番号つきで、テーマごとに進むよ。拘束、捜索、実力行使、懲戒。そして各テーマの最後には、そのテーマでよくあるミスもあるんだ。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      200,
+      374,
+      700
+     ],
+     "kelime": "テーマごと",
+     "yazi": "講義ごとのテーマ",
+     "kutu_pc": [
+      208,
+      186,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "c57fb7ccbe"
+  },
+  {
+   "id": "kl_hap",
+   "tur": "ekran",
+   "ekran": "tel_96f_kolluk_hap",
+   "ekran_pc": "pc_96f_kolluk_hap",
+   "baslik": "hap bilgi と現場カード",
+   "metin": "よく出る情報、期間や数字、各条文のカード、そして現場カード。カードをめくって覚えよう。わからなかったものは復習リストに入るよ。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "期間や数字",
+     "yazi": "期間をまとめて",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "c43335ed75"
+  },
+  {
+   "id": "kl_soru",
+   "tur": "ekran",
+   "ekran": "tel_96g_kolluk_soru",
+   "ekran_pc": "pc_96g_kolluk_soru",
+   "baslik": "問題集と理由つき解答",
+   "metin": "架空の事例にもとづく二万五千問を超える問題。どの答えにも理由と根拠条文があります。総合テスト、五十問の模擬試験、法律番号テスト、そして任務別の模擬試験が待っています。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "模擬試験",
+     "yazi": "50問、60分",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "9c9645cebf"
+  },
+  {
+   "id": "kl_sozluk",
+   "tur": "ekran",
+   "ekran": "tel_96h_kolluk_sozluk",
+   "ekran_pc": "pc_96h_kolluk_sozluk",
+   "baslik": "治安用語集",
+   "metin": "八百六十を超える用語を、短い定義と根拠条文つきで。分野を選んで、検索して、カードで学ぶか、用語集テストで力試しをしてね。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      326,
+      374,
+      696
+     ],
+     "kelime": "分野を選んで",
+     "yazi": "11分野",
+     "kutu_pc": [
+      248,
+      280,
+      1040,
+      432
+     ]
+    }
+   ],
+   "_kaynak": "7fe2e8cb15"
+  },
+  {
+   "id": "kl_hizli",
+   "tur": "ekran",
+   "ekran": "tel_93_hizli_cevap",
+   "ekran_pc": "pc_93_hizli_cevap",
+   "baslik": "クイック回答",
+   "metin": "検索欄に、供述聴取、拘束期間、銃の許可証などと入れてみて。一番上に短い答えと根拠条文、そして「テーマへ移動」のリンクが出るよ。オフラインでも使えるんだ。",
+   "_kaynak": "de1b005ae0"
+  },
+  {
+   "id": "kl_kariyer",
+   "tur": "ekran",
+   "ekran": "tel_96i_kolluk_kariyer",
+   "ekran_pc": "pc_96i_kolluk_kariyer",
+   "ekran2": "tel_73_mulakat_provasi",
+   "ekran2_pc": "pc_73_mulakat_provasi",
+   "baslik": "キャリアと現場ツール",
+   "metin": "体力検定のストップウォッチ、面接の練習、当直モード、昇進カレンダー。警察アカデミー、夜間警備員、下士官、昇進試験もここにあるよ。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "ストップウォッチ",
+     "yazi": "キャリアツール",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      484
+     ]
+    }
+   ],
+   "_kaynak": "7264caf04c"
+  },
+  {
+   "id": "kl_kapanis",
+   "tur": "kapanis",
+   "baslik": "任務への準備を整えよう。",
+   "maddeler": [
+    "無料でダウンロード",
+    "アカウント不要",
+    "オフラインで使える"
+   ],
+   "metin": "Netice Kolluk は無料で、スマホでもタブレットでもパソコンでも使えます。内容は公式の条文にもとづいています。正確な手続きは、最新の条文で確認してね。任務での成功を祈っています。",
+   "_kaynak": "fda09b0e7c"
+  }
  ]
 }

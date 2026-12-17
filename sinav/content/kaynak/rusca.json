@@ -875,6 +875,513 @@
      "a": 0,
      "e": "видеть винительный ister; canlı çoğulda винительный = родительный: родителей.",
      "l": 3
+    },
+    {
+     "q": "Мой младший брат боится ---- . (собака)",
+     "o": [
+      "собаку",
+      "собака",
+      "собаки",
+      "собаке",
+      "собакой"
+     ],
+     "a": 2,
+     "e": "бояться (korkmak) fiili родительный падеж ister: бояться кого? чего? → собаки. Türkçedeki 'köpekten korkmak' kalıbı bu yüzden ilgi hâline denk gelir. собаку (винительный) Türkçe düşünüp 'köpeği' diye nesne sanan öğrencinin tuzağıdır; собакой araç hâli, собаке yönelme hâlidir ve bu fiille kullanılmaz. Benzer fiiller: избегать, стесняться, ждать (belirsiz nesnede) de родительный alabilir.",
+     "l": 1
+    },
+    {
+     "q": "Я каждый вечер помогаю ---- делать уроки. (младший брат)",
+     "o": [
+      "младшему брату",
+      "младшим братом",
+      "младшем брате",
+      "младшего брата",
+      "младший брат"
+     ],
+     "a": 0,
+     "e": "помогать (yardım etmek) fiili дательный падеж ister: помогать кому? → младшему брату. Sıfat da isimle uyar: eril tekil yönelme hâlinde sıfat -ому, isim -у alır. Türkçede 'kardeşime yardım etmek' dediğimiz için doğru sezgi yönelme hâlidir; младшего брата (belirtme/ilgi) Rusçada 'birine yardım etmek'i nesne gibi düşünen öğrencinin hatasıdır, младшим братом ise araç hâlidir.",
+     "l": 1
+    },
+    {
+     "q": "Я буду ждать тебя у ---- в метро. (вход)",
+     "o": [
+      "вход",
+      "входа",
+      "входу",
+      "входом",
+      "входе"
+     ],
+     "a": 1,
+     "e": "у edatı 'yanında, yakınında' anlamında daima родительный падеж ister: у входа (girişin yanında). Eril -а eki alır. вход yalın/belirtme, входу yönelme, входом araç, входе bulunma hâlidir; hiçbiri у ile kullanılmaz. Aynı edat 'birinin yanında/sahipliğinde' anlamı da verir: у меня, у друга. Kural: у, около, возле, напротив, без, для, из, от, до, после + родительный.",
+     "l": 1
+    },
+    {
+     "q": "Мы ходили в театр в ---- . (суббота)",
+     "o": [
+      "субботы",
+      "субботе",
+      "субботой",
+      "суббота",
+      "субботу"
+     ],
+     "a": 4,
+     "e": "Haftanın günleriyle 'ne zaman?' sorusuna в + винительный падеж cevap verir: в субботу, в понедельник, в среду. Dişil -а → -у olur. субботе (предложный) tuzağı, aylarla kullanılan 'в июле' kalıbından gelir; aylar ve yıllar в + предложный alır, günler ise в + винительный. субботы родительный, субботой творительный hâldir.",
+     "l": 2
+    },
+    {
+     "q": "На ---- неделе я был в командировке. (прошлый)",
+     "o": [
+      "прошлым",
+      "прошлую",
+      "прошлая",
+      "прошлой",
+      "прошлого"
+     ],
+     "a": 3,
+     "e": "неделя kelimesi zaman bildirirken на + предложный падеж alır: на прошлой неделе, на этой неделе, на следующей неделе. Dişil sıfat bulunma hâlinde -ой ekini alır. прошлую (винительный) 'в субботу' kalıbıyla karıştıran öğrencinin seçeceği şıktır; günler в + винительный, hafta ise на + предложный ister. Ay ve yıl için ise в + предложный: в прошлом году.",
+     "l": 2
+    },
+    {
+     "q": "Мы приехали в Казань три дня ---- .",
+     "o": [
+      "после",
+      "до",
+      "через",
+      "перед",
+      "назад"
+     ],
+     "a": 4,
+     "e": "'Üç gün önce' Rusçada 'süre + назад' ile kurulur: три дня назад. назад edat değil zarf gibi davranır ve süreden SONRA gelir. через 'sonra' anlamındadır ve süreden önce gelir (через три дня = üç gün sonra) ve geçmiş zamanlı cümleyle bu sırada kullanılamaz. перед ve до 'önce' anlamı taşısa da bir olaydan önce demektir ve ardından isim ister (перед уроком, до войны).",
+     "l": 1
+    },
+    {
+     "q": "Магазин работает с девяти до ---- . (шесть)",
+     "o": [
+      "шести",
+      "шестом",
+      "шестого",
+      "шестью",
+      "шесть"
+     ],
+     "a": 0,
+     "e": "'...den ...e kadar' saat aralığı с + родительный ... до + родительный ile kurulur: с девяти до шести. шесть, -ь ile biten sayı olarak родительный hâlinde шести olur. шестью araç hâlidir (шестью рублями), шесть yalın/belirtme biçimidir. шестого sıra sayısıdır (altıncı) ve 'ayın altısına kadar' gibi tarihlerde kullanılır; saat ifadesinde asıl sayı gerekir.",
+     "l": 3
+    },
+    {
+     "q": "Дети весь день играли в ---- . (сад)",
+     "o": [
+      "сад",
+      "саде",
+      "саду",
+      "сада",
+      "садом"
+     ],
+     "a": 2,
+     "e": "Bazı tek heceli eril isimler в/на ile 'nerede' anlamında özel -у eki alır: в саду, в лесу, на мосту, в шкафу, на полу. Düzenli kural -е olduğu için саде tuzaktır; ama 'о саде' (bahçe hakkında) gibi 'hakkında' anlamında normal -е kullanılır. сад ise 'bahçeye' (yön, винительный) olurdu; 'играли' bir yer bildirdiği için bulunma hâli gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Наша кошка любит спать под ---- . (стол)",
+     "o": [
+      "стола",
+      "столе",
+      "столу",
+      "столом",
+      "стол"
+     ],
+     "a": 3,
+     "e": "под 'altında' (konum, nerede?) anlamında творительный падеж ister: под столом. Yön (nereye?) bildirseydi винительный alırdı: кошка залезла под стол. Burada 'спать' bir konum fiilidir, hareket yoktur, bu yüzden araç hâli doğrudur. столе bulunma hâlidir ve в/на ile kullanılır; стола ilgi hâli 'из-под стола' (masanın altından) kalıbında görülür.",
+     "l": 1
+    },
+    {
+     "q": "Испуганный кот быстро залез под ---- . (кровать)",
+     "o": [
+      "кроватям",
+      "кровать",
+      "кроватей",
+      "кроватью",
+      "кровати"
+     ],
+     "a": 1,
+     "e": "под ve за edatları iki hâl alır: nerede? → творительный, nereye? → винительный. залезть (içine/altına girmek) hareket ve yön bildirdiği için винительный gerekir: под кровать. -ь ile biten dişil isimde belirtme hâli yalın hâlle aynıdır. кроватью konum bildirir (кот лежит под кроватью). кровати ilgi veya bulunma hâlidir ve под ile bu anlamda kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Вечером солнце медленно зашло за ---- . (гора)",
+     "o": [
+      "горой",
+      "горе",
+      "гору",
+      "горы",
+      "гора"
+     ],
+     "a": 2,
+     "e": "за edatı hareket fiiliyle (зайти, уйти, поставить) yön bildirirse винительный ister: зашло за гору (dağın arkasına battı). Konum olsaydı творительный olurdu: деревня за горой (köy dağın arkasında). горой bu konum anlamının tuzağıdır. горы ilgi, горе ise bulunma/yönelme hâlidir. Yön mü konum mu sorusunu fiil belirler: зайти hareket fiilidir.",
+     "l": 3
+    },
+    {
+     "q": "Мы заплатили за ---- пятьсот рублей. (билет)",
+     "o": [
+      "билету",
+      "билетом",
+      "билета",
+      "билете",
+      "билет"
+     ],
+     "a": 4,
+     "e": "платить/заплатить за + винительный 'bir şeyin parasını ödemek' anlamındadır: заплатить за билет. Cansız eril isimde belirtme hâli yalınla aynıdır. Türkçedeki 'bilet için' ifadesi öğrenciyi для + родительный (для билета) ya da ilgi hâline yöneltir; bu yanlıştır. билетом araç hâlidir ve 'за' ile ancak 'arkasında' ya da 'almaya' (пошёл за хлебом) anlamında kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Все говорят, что сын очень похож на ---- . (отец)",
+     "o": [
+      "отце",
+      "отца",
+      "отец",
+      "отцу",
+      "отцом"
+     ],
+     "a": 1,
+     "e": "быть похожим на + винительный 'birine benzemek' anlamındadır. отец canlı eril isim olduğu için belirtme hâli ilgi hâliyle aynıdır: на отца. отец (yalın) cansız isimdeki belirtme kuralını uygulayan öğrencinin tuzağıdır. отцу Türkçedeki 'babasına benziyor' kalıbının yönelme hâline aktarılmasıdır; Rusçada на ile yönelme hâli kullanılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Студенты благодарят ---- за помощь. (преподаватель)",
+     "o": [
+      "преподаватели",
+      "преподавателю",
+      "преподавателем",
+      "преподавателя",
+      "преподавателе"
+     ],
+     "a": 3,
+     "e": "благодарить (teşekkür etmek) fiili Rusçada винительный падеж ister: благодарить кого? за что? → преподавателя. Canlı eril isim olduğu için belirtme ilgi hâline eşittir. Türkçede 'öğretmene teşekkür etmek' dendiği için Türk öğrencilerin en sık hatası преподавателю (дательный) seçmektir. Karşılaştırın: 'спасибо преподавателю' kalıbında ise yönelme hâli kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Мы уже месяц готовимся к ---- . (экзамен)",
+     "o": [
+      "экзамену",
+      "экзамена",
+      "экзаменом",
+      "экзамен",
+      "экзамене"
+     ],
+     "a": 0,
+     "e": "к edatı daima дательный падеж ister: готовиться к экзамену (sınava hazırlanmak). Eril isim -у eki alır. экзамен (belirtme) 'в/на + винительный' yön kalıbıyla karışır; ama 'hazırlanmak' fiili к ister. экзамене bulunma hâlidir ve 'на экзамене' (sınavda) anlamına gelir. к ile kullanılan diğer kalıplar: идти к врачу, привыкнуть к климату.",
+     "l": 1
+    },
+    {
+     "q": "В аудитории стоит двадцать один ---- . (стул)",
+     "o": [
+      "стулья",
+      "стула",
+      "стулом",
+      "стул",
+      "стульев"
+     ],
+     "a": 3,
+     "e": "Bileşik sayıda son rakam isim hâlini belirler: 1 (один, одна) ile biten sayılardan sonra isim yalın tekil kalır: двадцать один стул. 2–4 ile bitenler tekil ilgi (двадцать два стула), 5–20 ve 0 ile bitenler çoğul ilgi ister (двадцать пять стульев). стульев 'yirmi' kelimesine bakan, стула ise 'iki' gibi düşünen öğrencinin tuzağıdır.",
+     "l": 3
+    },
+    {
+     "q": "Моей сестре двадцать три ---- .",
+     "o": [
+      "годом",
+      "года",
+      "лет",
+      "годов",
+      "год"
+     ],
+     "a": 1,
+     "e": "Yaş ifadesinde 'yıl' kelimesi sayıya göre değişir: 1 → год (двадцать один год), 2–4 → года (двадцать три года), 5–20 ve 0 → лет (двадцать пять лет). Bileşik sayıda son rakam (три) belirleyicidir, bu yüzden года doğrudur. лет 'yirmi' kelimesine bakarak verilen yanlış cevaptır; годов ise 'годов' biçimi yaş ifadesinde hiç kullanılmaz. Kişi дательный hâlde: моей сестре.",
+     "l": 2
+    },
+    {
+     "q": "На рынке я купил килограмм ---- . (помидоры)",
+     "o": [
+      "помидорам",
+      "помидорами",
+      "помидоров",
+      "помидоры",
+      "помидорах"
+     ],
+     "a": 2,
+     "e": "Ölçü ve miktar bildiren kelimeler (килограмм, литр, бутылка, много, мало, сколько) родительный падеж ister; sayılabilen nesnede çoğul ilgi hâli kullanılır: килограмм помидоров. Sert ünsüzle biten eril isimler çoğul ilgi hâlinde -ов alır. помидоры yalın/belirtme biçimidir ve 'купил помидоры' gibi miktar sözcüğü olmadan kullanılır. Benzer: бутылка воды, пачка чая.",
+     "l": 2
+    },
+    {
+     "q": "Мы договорились встретиться около ---- . (музей)",
+     "o": [
+      "музею",
+      "музей",
+      "музеем",
+      "музее",
+      "музея"
+     ],
+     "a": 4,
+     "e": "около (yakınında, civarında) edatı daima родительный падеж ister: около музея. -й ile biten eril isimler ilgi hâlinde -я alır. музей belirtme hâli 'в музей' (müzeye) kalıbından, музее bulunma hâli 'в музее' (müzede) kalıbından gelir; около ile ikisi de yanlıştır. Aynı grup: у, возле, напротив, вокруг, мимо değil (мимо de родительный alır: мимо музея).",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki edatlardan hangisi творительный падеж ile kullanılır?",
+     "o": [
+      "между",
+      "после",
+      "через",
+      "для",
+      "около"
+     ],
+     "a": 0,
+     "e": "между (arasında) edatı творительный падеж ister: между домом и школой. Aynı grupta над, под (konum), перед, за (konum) ve с (birlikte) vardır. после, около ve для daima родительный, через ise винительный ister (через час, через мост). Bu tür sorularda edatları hâl gruplarına ayırarak ezberlemek en güvenli yoldur; перед ve между en sık unutulan творительный edatlardır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde hâl kullanımı yanlıştır?",
+     "o": [
+      "Дети боятся темноты.",
+      "Он интересуется историей.",
+      "Мы долго ждали автобус.",
+      "Я помогаю маме на кухне.",
+      "Я каждый день звоню брата."
+     ],
+     "a": 4,
+     "e": "звонить (telefon etmek) fiili дательный ister: звонить кому? → брату. 'звоню брата' yanlıştır. Diğerleri doğrudur: помогать + дательный (маме), ждать + винительный (belirli nesnede автобус), интересоваться + творительный (историей), бояться + родительный (темноты). Fiil-hâl eşleşmesi sınavda en sık ölçülen bilgilerden biridir; fiilleri hâlleriyle birlikte öğrenin.",
+     "l": 2
+    },
+    {
+     "q": "Я давно знаю ---- , это хорошие люди. (они)",
+     "o": [
+      "их",
+      "них",
+      "они",
+      "им",
+      "ими"
+     ],
+     "a": 0,
+     "e": "знать fiili винительный ister; они zamirinin belirtme hâli их'tir. Edat olmadığı için başa н- eklenmez. них biçimi yalnız edattan sonra kullanılır (о них, у них, для них). им yönelme (им нравится), ими araç hâlidir. Kural: 3. kişi zamirleri (он, она, оно, они) edattan sonra н- alır: его → у него, ей → к ней, их → для них.",
+     "l": 1
+    },
+    {
+     "q": "В субботу мы пришли к ---- в гости. (она)",
+     "o": [
+      "неё",
+      "ним",
+      "ней",
+      "ей",
+      "её"
+     ],
+     "a": 2,
+     "e": "к edatı дательный ister; она zamirinin yönelme hâli ей'dir. Edattan sonra 3. kişi zamirine н- eklenir: к ней. ей edatsız kullanımda doğrudur (Я позвонил ей) ama к'dan sonra yanlıştır. неё ilgi/belirtme hâlinin edatlı biçimidir (у неё, для неё) ve к ile kullanılmaz. её edatsız ilgi/belirtme ya da iyelik (её книга) biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "Анна с удовольствием рассказала нам о ---- поездке в Сочи. (kendi gezisi)",
+     "o": [
+      "своего",
+      "своей",
+      "свою",
+      "своим",
+      "своя"
+     ],
+     "a": 1,
+     "e": "Özne (Анна) kendisine ait bir şeyden söz ediyorsa iyelik zamiri свой kullanılır ve isimle hâl, cins, sayı bakımından uyar. о + предложный, поездка dişil tekil → о своей поездке. свою belirtme, своя yalın hâldir. своего eril/nötr ilgi hâlidir ve dişil isimle uyuşmaz. своим eril araç ya da çoğul yönelme biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "Вчера по ---- показывали интересный документальный фильм. (телевизор)",
+     "o": [
+      "телевизор",
+      "телевизора",
+      "телевизором",
+      "телевизору",
+      "телевизоре"
+     ],
+     "a": 3,
+     "e": "по edatı 'aracılığıyla, üzerinden' ve 'boyunca' anlamlarında дательный падеж ister: по телевизору, по радио, по телефону, по улице. Eril isim -у eki alır. телевизоре bulunma hâlidir ve 'в телевизоре' (televizyonun içinde, cihazda) anlamı verir, yayın anlamında kullanılmaz. телевизор belirtme hâli 'смотреть телевизор' kalıbında doğrudur ama по ile değil.",
+     "l": 1
+    },
+    {
+     "q": "„Kardeşim için bir hediye aldım.“ cümlesinin Rusçası hangisidir?",
+     "o": [
+      "Я купил подарка для брата.",
+      "Я купил подарок для брата.",
+      "Я купил подарок для брату.",
+      "Я купил подарок для братом.",
+      "Я купил подарок для брат."
+     ],
+     "a": 1,
+     "e": "для (için) edatı daima родительный ister: для брата. подарок купить fiilinin nesnesidir, cansız eril olduğu için belirtme hâli yalınla aynıdır: подарок. для брату Türkçedeki '-e' sezgisinden, для братом araç hâli karışıklığından gelir. подарка ise olumsuzluk ya da miktar olmadan ilgi hâli kullanmaktır; olumlu cümlede doğrudan nesne belirtme hâlinde kalır.",
+     "l": 2
+    },
+    {
+     "q": "„Akşam yemeğinden sonra yürüyüşe çıktık.“ cümlesinin Rusçası hangisidir?",
+     "o": [
+      "После ужином мы пошли гулять.",
+      "После ужине мы пошли гулять.",
+      "После ужина мы пошли гулять.",
+      "После ужин мы пошли гулять.",
+      "После ужину мы пошли гулять."
+     ],
+     "a": 2,
+     "e": "после (-den sonra) edatı родительный падеж ister: после ужина. Türkçede '-den sonra' ayrılma hâli kullandığımız için öğrenciler bazen yalın ya da araç hâline kayar. ужином, творительный hâlidir ve 'с ужином' (yemekle birlikte) gibi kalıplarda görülür. Zaman edatlarında hâl: после, до, во время + родительный; перед + творительный; через + винительный.",
+     "l": 1
+    },
+    {
+     "q": "---- было холодно на улице, и они быстро вернулись домой. (дети)",
+     "o": [
+      "Детей",
+      "Детьми",
+      "Детях",
+      "Детям",
+      "Дети"
+     ],
+     "a": 3,
+     "e": "Rusçada kişinin durumunu, hissini anlatan öznesiz yapılarda (холодно, скучно, весело, трудно, нужно) kişi дательный падеж alır: Детям было холодно (çocuklar üşüdü). Дети yalın hâli Türkçedeki 'çocuklar üşüdü' cümlesinin özneli yapısını aktarır ve yanlıştır. Детей ilgi/belirtme, Детьми araç hâlidir. дети düzensiz çoğuldur: детей, детям, детьми, детях.",
+     "l": 2
+    },
+    {
+     "q": "Я давно переписываюсь с ---- из Испании. (новые друзья)",
+     "o": [
+      "новыми друзьями",
+      "новых друзьях",
+      "новых друзей",
+      "новые друзья",
+      "новым друзьям"
+     ],
+     "a": 0,
+     "e": "с edatı 'ile, birlikte' anlamında творительный ister. Çoğul araç hâlinde sıfat -ыми, isim -ами/-ями alır: с новыми друзьями. друг kelimesinin çoğulu düzensizdir (друзья) ve -ья grubu gibi çekilir. новых друзей ilgi/belirtme çoğuludur (у меня нет новых друзей). новым друзьям yönelme hâlidir. с + родительный ise 'üzerinden, -den' anlamındadır (с работы).",
+     "l": 3
+    },
+    {
+     "q": "В ---- обычно много парков и музеев. (большие города)",
+     "o": [
+      "большие города",
+      "большим городам",
+      "большими городами",
+      "больших городов",
+      "больших городах"
+     ],
+     "a": 4,
+     "e": "в edatı 'nerede?' sorusunda предложный ister. Çoğul bulunma hâlinde sıfat -их (sert grup -ых, г/к/х'den sonra -их), isim -ах/-ях alır: в больших городах. больших городов ilgi hâlidir; 'много' sözcüğü cümlede geçtiği için öğrenci yanlışlıkla boşluğa ilgi hâli koyabilir; oysa 'много' парков'u etkiler, boşluktaki yer ifadesini değil. большие города yön (в + винительный) olurdu.",
+     "l": 3
+    },
+    {
+     "q": "К сожалению, на сегодня у нас нет ---- . (свободные места)",
+     "o": [
+      "свободные места",
+      "свободным местам",
+      "свободных местах",
+      "свободных мест",
+      "свободными местами"
+     ],
+     "a": 3,
+     "e": "нет + родительный kuralı: olumsuz varlık/yokluk cümlesinde isim ilgi hâline geçer. Çoğul ilgi hâlinde sıfat -ых, -о ile biten nötr isim eksiz kalır: место → мест. свободные места yalın hâldir ve 'есть свободные места' cümlesinde doğrudur. свободных местах bulunma hâli olup sıfat eki tuzağıdır (-ых hem ilgi hem bulunma çoğulunda görülür, fark isim ekindedir).",
+     "l": 3
+    },
+    {
+     "q": "Сегодня ---- марта, мамин день рождения.",
+     "o": [
+      "первое",
+      "первого",
+      "первом",
+      "первому",
+      "первый"
+     ],
+     "a": 0,
+     "e": "'Bugün ayın ...'ı' cümlesinde tarih yalın hâlde ve nötr sıra sayısıyla söylenir, çünkü gizli 'число' kelimesi nötrdür: Сегодня первое марта. Ay adı ilgi hâlinde kalır (марта). первого 'hangi tarihte?' (когда?) sorusunun cevabıdır: Он родился первого марта. первый eril biçimdir ve 'число' ile uyuşmaz; первом 'в первом классе' gibi bulunma hâlidir.",
+     "l": 3
+    },
+    {
+     "q": "Давай встретимся завтра в два ---- у библиотеки.",
+     "o": [
+      "часу",
+      "час",
+      "часа",
+      "часом",
+      "часов"
+     ],
+     "a": 2,
+     "e": "Saat ifadesi в + винительный ile kurulur ve sayıdan sonra isim sayı kuralına uyar: 2, 3, 4 → tekil родительный (в два часа), 5 ve üstü → çoğul родительный (в пять часов), 1 → в час. часов 5–20 için doğrudur; час yalnız 'saat birde' anlamında kullanılır. часу özel bulunma biçimidir ('в первом часу' = saat bir ile iki arasında).",
+     "l": 2
+    },
+    {
+     "q": "Этот собор построили в девятнадцатом ---- .",
+     "o": [
+      "век",
+      "веку",
+      "веком",
+      "века",
+      "веке"
+     ],
+     "a": 4,
+     "e": "Yüzyıl ve yıl için 'ne zaman?' sorusu в + предложный ile cevaplanır: в девятнадцатом веке, в двухтысячном году. век kelimesi bulunma hâlinde normal -е ekini alır: в веке. веку özel -у eki gibi görünür, ancak bu kelime için yalnız kalıplaşmış 'на моём веку' (ömrümde) ifadesinde kullanılır. века ilgi hâlidir ve 'начало девятнадцатого века' gibi tamlamalarda geçer.",
+     "l": 2
+    },
+    {
+     "q": "Все критики считают этот фильм ---- . (интересный)",
+     "o": [
+      "интересном",
+      "интересным",
+      "интересный",
+      "интересному",
+      "интересного"
+     ],
+     "a": 1,
+     "e": "считать (saymak, kabul etmek) fiili 'kimi/neyi + ne olarak' yapısında nesneyi винительный, yüklemi ise творительный hâlde ister: считать фильм интересным. Aynı yapıdaki fiiller: называть, находить, делать (кого чем). интересный yalın hâlde kalırsa Türkçedeki 'ilginç sayıyorlar' sözdizimi aktarılmış olur. интересного ise canlı nesne gibi belirtme biçimidir; sıfat burada nesne değil yüklem durumundadır.",
+     "l": 3
+    },
+    {
+     "q": "Мы вернулись ---- Москвы только вчера вечером.",
+     "o": [
+      "к",
+      "с",
+      "у",
+      "от",
+      "из"
+     ],
+     "a": 4,
+     "e": "Kaynak (nereden?) edatı, yer edatının karşıtıdır: в → из, на → с, к/у (kişi) → от. Moskova için в Москве / в Москву kullanıldığından dönüş из Москвы olur. с kullanımı на ile söylenen yerler içindir (на работе → с работы). от kişiden ya da noktadan uzaklaşmada kullanılır (от врача). у ve к ise yön/konum bildirir, 'nereden' anlamı vermez.",
+     "l": 1
+    },
+    {
+     "q": "В воскресенье я поеду ---- родителям.",
+     "o": [
+      "к",
+      "у",
+      "в",
+      "на",
+      "до"
+     ],
+     "a": 0,
+     "e": "Kişiye doğru yön bildirirken к + дательный kullanılır: поехать к родителям, идти к врачу. в ve на yerle kullanılır (в Москву, на дачу), kişi adıyla kullanılmaz. у + родительный kişinin yanında olmayı (bulunma) bildirir: я был у родителей; yön değil. до + родительный 'kadar' anlamındadır (доехать до вокзала). Boşluktan sonraki родителям zaten yönelme hâlini gösteriyor; yalnız к bu hâli ister.",
+     "l": 1
+    },
+    {
+     "q": "Следователь задал ---- несколько вопросов. (свидетель)",
+     "o": [
+      "свидетелем",
+      "свидетелю",
+      "свидетеле",
+      "свидетеля",
+      "свидетель"
+     ],
+     "a": 1,
+     "e": "задать вопрос кому? → дательный: задать вопрос свидетелю (tanığa soru sormak). -ь ile biten eril isim yönelme hâlinde -ю alır. свидетеля canlı eril belirtme biçimidir ve 'спросить свидетеля' (tanığa sormak) kalıbında doğrudur; задать ise nesnesini (вопрос) zaten aldığı için kişi yönelme hâline geçer. Bu iki fiilin farkı sınavda sık ölçülür.",
+     "l": 2
+    },
+    {
+     "q": "На праздник пришли все, кроме ---- . (Иван)",
+     "o": [
+      "Иваном",
+      "Ивану",
+      "Ивана",
+      "Иване",
+      "Иван"
+     ],
+     "a": 2,
+     "e": "кроме (-den başka, hariç) edatı родительный падеж ister: кроме Ивана. Erkek isimleri sıradan eril isim gibi çekilir: Иван → Ивана. Иван yalın hâli edat olmadan özneyi gösterir. Ивану yönelme hâlidir ve к, по ile kullanılır. Aynı anlama yakın 'вместо' (yerine) ve 'без' (-sız) da родительный ister: вместо Ивана, без Ивана.",
+     "l": 1
     }
    ]
   },
@@ -1749,6 +2256,500 @@
      ],
      "a": 1,
      "e": "Geçmişte gidip dönülen yolculuk çok yönlü fiille anlatılır: летали. 'летим' şu anki tek yönlü harekettir.",
+     "l": 2
+    },
+    {
+     "q": "Я ---- русский язык уже два года и хочу сдать экзамен.",
+     "o": [
+      "изучил",
+      "учусь",
+      "изучаю",
+      "занимаюсь",
+      "изучается"
+     ],
+     "a": 2,
+     "e": "изучать + винительный (bir dili/bilimi öğrenmek, incelemek) doğrudan nesne alır: изучаю русский язык. учиться nesnesiz ya da дательный ile kullanılır (учиться в школе, учиться русскому языку); 'учусь русский язык' yanlıştır. заниматься творительный ister (заниматься русским языком). изучил bitmiş eylemdir ve 'уже два года' süregelen eylemle çelişir; süre bildiren ifade несовершенный ister.",
+     "l": 2
+    },
+    {
+     "q": "Я очень ---- классическую музыку. (любить)",
+     "o": [
+      "любим",
+      "любю",
+      "любит",
+      "люблю",
+      "любишь"
+     ],
+     "a": 3,
+     "e": "любить II. çekim fiilidir ve 1. tekil kişide б'den sonra -л- eklenir: люблю, любишь, любит. Bu л-ekleme dudak ünsüzlerinde (б, п, в, ф, м) görülür: готовить → готовлю, спать → сплю, купить → куплю. любю bu kuralı bilmeyen öğrencinin kurduğu yanlış biçimdir. любит 3. tekil, любишь 2. tekil, любим 1. çoğul kişidir; özne я olduğu için 1. tekil gerekir.",
+     "l": 1
+    },
+    {
+     "q": "Вчера Ольга заболела и не ---- прийти на занятие.",
+     "o": [
+      "смогла",
+      "смог",
+      "сможет",
+      "смогли",
+      "смочь"
+     ],
+     "a": 0,
+     "e": "мочь/смочь fiilinin geçmiş zamanı düzensizdir: смог (eril), смогла (dişil), смогло, смогли. Özne Ольга dişil tekil olduğu için смогла gerekir. смог eril biçimdir ve cinsiyet uyumu bozulur. сможет gelecek zamandır, 'вчера' ile çelişir. Geçmiş zamanda Rusça fiil kişiye değil cinsiyet ve sayıya göre çekilir; bu yüzden özneye bakmak yeterlidir.",
+     "l": 1
+    },
+    {
+     "q": "Вечером отец ---- домой большую ёлку.",
+     "o": [
+      "принесите",
+      "принесу",
+      "приносить",
+      "принесла",
+      "принёс"
+     ],
+     "a": 4,
+     "e": "нести kökünden türeyen принести 'getirmek' fiilinin eril geçmişi düzensizdir: принёс (принесла, принесли). Özne отец eril tekil ve 'вечером' geçmiş bir tekil olayı anlatıyor; sonuçlanan tek eylem совершенный ister. принесла dişil biçimdir. принесу gelecek zaman, приносить mastar ve tekrarlanan eylem, принесите emir kipidir. Aynı düzensizlik: везти → вёз, вести → вёл.",
+     "l": 2
+    },
+    {
+     "q": "Когда я ---- в комнату, все сразу замолчали.",
+     "o": [
+      "вышел",
+      "вошёл",
+      "отошёл",
+      "обошёл",
+      "перешёл"
+     ],
+     "a": 1,
+     "e": "Hareket fiillerinde önek yönü belirler: в- (içeri) + в + винительный → вошёл в комнату (odaya girdim). вы- dışarı çıkmayı anlatır ve из + родительный ister (вышел из комнаты). от- uzaklaşma (отошёл от окна), пере- karşıya geçme (перешёл улицу), об- etrafından dolaşma (обошёл дом) anlamı verir. Boşluktan sonraki 'в комнату' yalnız в- önekiyle uyumludur.",
+     "l": 2
+    },
+    {
+     "q": "Мы ---- до вокзала на такси всего за двадцать минут.",
+     "o": [
+      "уехали",
+      "доходили",
+      "заехали",
+      "доехали",
+      "ездили"
+     ],
+     "a": 3,
+     "e": "до- öneki 'bir noktaya kadar varmak' anlamı verir ve до + родительный ister: доехать до вокзала. Taşıtla (на такси) gidildiği için ехать kökü gerekir; доходили yürüyerek ve tekrar anlamı taşır. уехать 'ayrılıp gitmek' (из города), заехать 'uğramak' (заехать за другом / в магазин) anlamındadır. ездили çok yönlü gidiş-dönüştür ve 'за двадцать минут' sonuç vurgusuyla uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "Обычно я ---- сына в детский сад, а забирает его жена.",
+     "o": [
+      "веду",
+      "вёз",
+      "вожусь",
+      "ношу",
+      "вожу"
+     ],
+     "a": 4,
+     "e": "вести/водить 'birini yürüterek götürmek' fiilidir. 'Обычно' düzenli, tekrarlanan hareketi bildirdiği için çok yönlü водить gerekir; д→ж değişimiyle вожу. веду tek yönlü ve şu anki hareketi anlatır (Сейчас я веду сына в сад). вёз 'taşıtla götürdü' (везти) geçmişidir. ношу 'kucakta taşımak' anlamındadır. вожусь (возиться) ise 'uğraşmak' demektir.",
+     "l": 3
+    },
+    {
+     "q": "Сейчас я ---- детей в школу на машине, перезвоню позже.",
+     "o": [
+      "веду",
+      "вожу",
+      "везу",
+      "несу",
+      "возил"
+     ],
+     "a": 2,
+     "e": "Araçla birini/bir şeyi götürmek везти/возить ile anlatılır. 'Сейчас' şu anki tek yönlü hareketi bildirdiği için tek yönlü везти: везу. вожу düzenli tekrarı anlatır (каждый день вожу). веду yürüterek götürmektir, на машине ile çelişir. несу elde taşımaktır. возил geçmiş zamanlı ve çok yönlüdür; 'сейчас' ile uyuşmaz. Üçlü: нести (elde), вести (yürüterek), везти (taşıtla).",
+     "l": 3
+    },
+    {
+     "q": "Здесь нельзя ---- улицу: это запрещено правилами.",
+     "o": [
+      "переходить",
+      "перейти",
+      "перешёл",
+      "перейдёт",
+      "переходит"
+     ],
+     "a": 0,
+     "e": "нельзя + несовершенный mastar 'yasak, yapılmamalı' anlamı verir: нельзя переходить улицу здесь (burada karşıya geçmek yasak). нельзя + совершенный mastar ise 'mümkün değil, yapılamaz' anlamındadır: нельзя перейти (geçilemiyor, örneğin yol kapalı). Cümlede 'запрещено правилами' yasak vurgusu var, bu yüzden imperfektif mastar gerekir. Çekimli biçimler нельзя'dan sonra kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Дверь заперта, а ключа нет: в комнату нельзя ---- .",
+     "o": [
+      "вошёл",
+      "войти",
+      "входит",
+      "входить",
+      "войдёт"
+     ],
+     "a": 1,
+     "e": "Bu cümlede yasak değil imkânsızlık var (kapı kilitli, anahtar yok). нельзя + совершенный mastar 'yapılması mümkün değil' anlamı verir: нельзя войти (girilemiyor). нельзя входить ise 'girmek yasak' demektir (Не входить! levhası gibi). Görünüş burada anlamı tamamen değiştirir. Çekimli biçimler (вошёл, входит, войдёт) нельзя'dan sonra gelemez; mastar zorunludur.",
+     "l": 3
+    },
+    {
+     "q": "---- , пожалуйста, погромче, я вас плохо слышу.",
+     "o": [
+      "Говорили",
+      "Говорят",
+      "Говорите",
+      "Говорить",
+      "Говорим"
+     ],
+     "a": 2,
+     "e": "Kibar rica ve emir 'вы' için emir kökü + -те ile kurulur: говори → говорите. Kişi вы olduğu için çoğul/nezaket emri gerekir. Говорят 3. çoğul şimdiki zamandır ('söylüyorlar'). Говорить mastar olarak yazılı talimatlarda emir anlamı verebilir ama 'пожалуйста ... я вас' diye karşıdakine hitap eden canlı konuşmada kullanılmaz. Говорим 1. çoğul kişidir.",
+     "l": 1
+    },
+    {
+     "q": "---- мне, пожалуйста, ваш паспорт и билет.",
+     "o": [
+      "Дать",
+      "Даёте",
+      "Дадите",
+      "Дали",
+      "Дайте"
+     ],
+     "a": 4,
+     "e": "дать (совершенный) fiilinin emri düzensizdir: дай (sen), дайте (siz). Tek seferlik somut istekte совершенный emir kullanılır: Дайте паспорт. Даёте давать fiilinin şimdiki zamanı, Дадите дать'ın gelecek zamanıdır ('verecek misiniz?' soru tonlamasıyla mümkün olsa da 'пожалуйста' ile kurulan doğrudan rica emir ister). Дать mastar, Дали geçmiş zamandır.",
+     "l": 1
+    },
+    {
+     "q": "---- пойдём сегодня вечером в кино!",
+     "o": [
+      "Дадим",
+      "Пусть",
+      "Давать",
+      "Давай",
+      "Дай"
+     ],
+     "a": 3,
+     "e": "Birinci çoğul kişiye öneri ('hadi ... -elim') давай/давайте + 1. çoğul gelecek (pf) ya da mastar (ipf) ile kurulur: Давай пойдём в кино! Пусть üçüncü kişiye emir/izin için kullanılır (Пусть он придёт). Дай 'ver' anlamında tekil emirdir; konuşma dilinde 'дай подумаю' gibi 1. tekille sınırlıdır. Давать mastar, Дадим ise 'vereceğiz' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "---- он сам позвонит мне завтра, если хочет.",
+     "o": [
+      "Чтобы",
+      "Пусть",
+      "Пока",
+      "Давай",
+      "Если бы"
+     ],
+     "a": 1,
+     "e": "Üçüncü kişiye dolaylı emir, izin ya da istek пусть + 3. kişi fiil ile kurulur: Пусть он позвонит (o arasın, arasın bakalım). Давай yalnız konuşulan kişiyle birlikte yapılacak eylem için kullanılır (давай позвоним). Чтобы geçmiş zaman ister (чтобы он позвонил) ve ana cümle olmadan kullanılmaz. Если бы gerçek dışı şart kurar ve fiili geçmiş zamanda ister.",
+     "l": 2
+    },
+    {
+     "q": "Если завтра будет дождь, мы ---- дома.",
+     "o": [
+      "останемся",
+      "остаёмся",
+      "оставаться",
+      "остались бы",
+      "останутся"
+     ],
+     "a": 0,
+     "e": "Gerçek (olası) şartta если + gelecek zaman, ana cümlede de gelecek zaman kullanılır: Если будет дождь, мы останемся дома. Tek seferlik, sonuç bildiren eylem совершенный gelecek ister: останемся. остались бы gerçek dışı şartın (если бы) yapısıdır, 'если' ile kurulmuş olası şartla karışmaz. останутся 3. çoğuldur; özne мы olduğu için 1. çoğul gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Завтра я весь день ---- готовиться к экзамену.",
+     "o": [
+      "буду",
+      "быть",
+      "будешь",
+      "был",
+      "будет"
+     ],
+     "a": 0,
+     "e": "Bileşik gelecek zaman быть'in gelecek çekimi + несовершенный mastar ile kurulur: я буду готовиться. 'Весь день' süreç vurgusu imperfektif bileşik geleceği gerektirir. Özne я olduğu için буду; будет 3. tekil, будешь 2. tekil kişidir. был geçmiş zamandır ve 'завтра' ile çelişir. Dikkat: совершенный fiiller буду ile kullanılmaz (буду прочитать yanlıştır).",
+     "l": 1
+    },
+    {
+     "q": "Подождите минутку, я ---- через пять минут.",
+     "o": [
+      "верну",
+      "вернуться",
+      "вернулся",
+      "вернусь",
+      "вернётся"
+     ],
+     "a": 3,
+     "e": "через + süre gelecekteki tek bir eylemi bildirir; совершенный fiilin şimdiki çekimi gelecek anlamı verir: я вернусь (döneceğim). вернулся geçmiş zamandır. вернётся 3. tekil kişidir. верну ise -ся olmadan 'bir şeyi geri vermek' anlamındadır (верну книгу); dönüşlü вернуться 'geri dönmek' demektir. -ся eki fiilin anlamını değiştirebildiği için dikkatle okunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Раньше он каждое утро ---- в парке, а теперь ходит в спортзал.",
+     "o": [
+      "бежал",
+      "побежал",
+      "побегу",
+      "бегает",
+      "бегал"
+     ],
+     "a": 4,
+     "e": "'Каждое утро' tekrarlanan, alışkanlık hâlindeki geçmiş eylemi gösterir; bu hem несовершенный hem de çok yönlü hareket fiili ister: бегать → бегал (koşardı). бежал tek yönlü olup belirli bir anda belirli bir yöne koşmayı anlatır. побежал 'koşmaya başladı/koştu gitti' anlamında tek seferliktir. бегает şimdiki zamandır ve 'раньше' (eskiden) ile çelişir.",
+     "l": 2
+    },
+    {
+     "q": "„Я читал эту книгу“ ile „Я прочитал эту книгу“ cümleleri arasındaki anlam farkı hangisidir?",
+     "o": [
+      "İlki kitabı bitirmeyi, ikincisi yarım bırakmayı anlatır.",
+      "İlki okuma deneyimini/sürecini, ikincisi kitabı bitirmeyi anlatır.",
+      "İkisi tamamen aynı anlamdadır, fark yalnız üsluptadır.",
+      "İlki gelecek zamanı, ikincisi geçmiş zamanı anlatır.",
+      "İlki tekrar tekrar okumayı, ikincisi hiç okumamayı anlatır."
+     ],
+     "a": 1,
+     "e": "несовершенный geçmiş (читал) eylemin gerçekleştiğini ya da süreci bildirir: 'bu kitabı okudum (okumuşluğum var)', bitip bitmediği vurgulanmaz. совершенный geçmiş (прочитал) eylemin tamamlandığını ve sonucunu vurgular: 'okudum, bitirdim'. İki fiil de geçmiş zamandır; gelecek anlamı yoktur. Yarım bırakma 'не дочитал' ile anlatılır. Görünüş farkı zaman değil eylemin bakış açısıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki fiillerden hangisi совершенный вид'dır?",
+     "o": [
+      "говорить",
+      "покупать",
+      "купить",
+      "делать",
+      "читать"
+     ],
+     "a": 2,
+     "e": "купить (satın almak) совершенный görünüştedir; çifti покупать'tır (несовершенный). Görünüş çiftleri çoğu zaman sonek değişimiyle (покупать/купить, решать/решить), önekle (читать/прочитать, делать/сделать) ya da farklı kökle (говорить/сказать, брать/взять) oluşur. читать, делать, говорить öneksiz temel fiiller olup несовершенный'dir. Önekli olan her fiil совершенный değildir; покупать buna örnektir.",
+     "l": 1
+    },
+    {
+     "q": "„Брать“ fiilinin совершенный вид karşılığı hangisidir?",
+     "o": [
+      "забрать",
+      "брала",
+      "выбирать",
+      "взять",
+      "побрать"
+     ],
+     "a": 3,
+     "e": "брать (almak) fiilinin совершенный çifti farklı köklü взять'tır: брать/взять, говорить/сказать, класть/положить gibi supletif çiftler ezberlenmelidir. побрать Rusçada yoktur; öneki takmak her zaman çift üretmez. забрать de совершенный'dir ama 'alıp götürmek, geri almak' anlamında ayrı bir fiildir (çifti забирать). брала geçmiş zaman biçimidir, выбирать ise 'seçmek' anlamında несовершенный fiildir.",
+     "l": 2
+    },
+    {
+     "q": "Я долго ---- ключи и наконец ---- их под диваном.",
+     "o": [
+      "искал / искал",
+      "искал / нашёл",
+      "находил / нашёл",
+      "нашёл / искал",
+      "нашёл / нашёл"
+     ],
+     "a": 1,
+     "e": "Aramak süreçtir (несовершенный искать), bulmak ise sonuçtur (совершенный найти). 'Долго' sürecin, 'наконец' sonucun işaretidir: долго искал, наконец нашёл. найти/находить çiftinde 'долго нашёл' mantıksızdır; çünkü bulmak anlık bir sonuçtur. находил tekrarı anlatır (her seferinde bulurdum). Görünüş sorularında zarflar (долго, весь день / наконец, уже, сразу) en önemli ipucudur.",
+     "l": 1
+    },
+    {
+     "q": "Я ---- друга помочь мне с переездом, и он согласился.",
+     "o": [
+      "задал",
+      "ответил",
+      "попросил",
+      "спросил",
+      "рассказал"
+     ],
+     "a": 2,
+     "e": "просить/попросить 'rica etmek, istemek' anlamındadır ve kişi + mastar alır: попросил друга помочь. спросить 'soru sormak, bilgi istemek'tir (спросил друга, где он живёт); Türkçede ikisi de 'istemek/sormak' diye karışır. задать 'soru sormak' kalıbında nesne olarak вопрос ister. ответил дательный ister (ответил другу). рассказать 'anlatmak' anlamındadır ve mastarla kullanılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Ребёнок очень устал и сразу ---- на диван.",
+     "o": [
+      "положил",
+      "лежал",
+      "лежит",
+      "лечь",
+      "лёг"
+     ],
+     "a": 4,
+     "e": "лечь (yatmak, uzanmak) hareket bildirir ve на + винительный ister: лёг на диван (kanepeye uzandı). Eril geçmişi düzensizdir: лёг, легла. лежать konumu anlatır ve на + предложный ister (лежал на диване); 'на диван' yön bildirdiği için uymaz. положить bir şeyi koymaktır, nesne ister. 'сразу' tek seferlik sonucu gösterir, совершенный geçmiş uygundur. Benzer: сесть/сидеть, встать/стоять.",
+     "l": 3
+    },
+    {
+     "q": "Скажите, пожалуйста, сколько ---- эти билеты?",
+     "o": [
+      "стоят",
+      "стоит",
+      "стоять",
+      "стоил",
+      "стоящие"
+     ],
+     "a": 0,
+     "e": "стоить (fiyatı olmak) yüklemi özneyle uyar. 'Сколько' soru sözcüğüdür, özne эти билеты çoğuldur; bu yüzden 3. çoğul стоят gerekir. стоит tekil özne içindir (сколько стоит билет?). стоил tekil eril geçmiştir, çoğul özneyle uyuşmaz. Dikkat: стоить (fiyat) ile стоять (ayakta durmak) farklı fiillerdir ama стоят biçimi ikisinde ortaktır; anlamı bağlam belirler.",
+     "l": 1
+    },
+    {
+     "q": "Летом мои друзья ---- поехать в Петербург.",
+     "o": [
+      "хочет",
+      "хотят",
+      "хочут",
+      "хотеть",
+      "хочешь"
+     ],
+     "a": 1,
+     "e": "хотеть karışık çekimli bir fiildir: tekilde I. çekim (хочу, хочешь, хочет), çoğulda II. çekim (хотим, хотите, хотят). Özne мои друзья 3. çoğul olduğu için хотят gerekir. хочут tekil kökü çoğula taşıyan yaygın bir hatadır. хочет 3. tekil, хочешь 2. tekil kişidir. хотеть mastar olarak çekimli fiil yerini tutamaz.",
+     "l": 1
+    },
+    {
+     "q": "Что вы будете ---- : чай или кофе?",
+     "o": [
+      "пил",
+      "пьёте",
+      "выпить",
+      "пьют",
+      "пить"
+     ],
+     "a": 4,
+     "e": "Bileşik gelecek zamanda буду/будешь/будете yalnız несовершенный mastarla kullanılır: будете пить. выпить совершенный olduğu için 'будете выпить' yanlıştır; совершенный gelecek doğrudan çekimle kurulur (выпьете). пьёте ve пьют çekimli biçimlerdir, будете'den sonra mastar gerekir. Restoranda sık duyulan bu soru 'Ne içeceksiniz?' demektir.",
+     "l": 2
+    },
+    {
+     "q": "Магазин ---- в десять часов вечера.",
+     "o": [
+      "закрывается",
+      "закрыть",
+      "закрытый",
+      "закроет",
+      "закрывает"
+     ],
+     "a": 0,
+     "e": "Kurum, kapı, toplantı gibi cansız öznelerin kendiliğinden açılıp kapanması -ся'lı fiille anlatılır: магазин закрывается (mağaza kapanıyor). закрывает geçişli fiildir ve nesne ister (продавец закрывает магазин). закрыть mastar, закрытый sıfat-fiildir. закроет tek seferlik gelecektir ve nesne gerektirir. Düzenli saat bilgisi şimdiki zaman, несовершенный ile verilir.",
+     "l": 1
+    },
+    {
+     "q": "Извините, сегодня магазин ---- : у нас ремонт.",
+     "o": [
+      "закрыто",
+      "закрыта",
+      "закрыла",
+      "закрыт",
+      "закрыты"
+     ],
+     "a": 3,
+     "e": "Kısa edilgen sıfat-fiil özneyle cins ve sayıca uyar: магазин (eril tekil) → закрыт. Dişil özne için закрыта (аптека закрыта), nötr için закрыто (кафе закрыто), çoğul için закрыты (двери закрыты) kullanılır. закрыла etken geçmiş zamandır ve nesne ister. Kısa biçim durum bildirir: 'mağaza kapalı'. Edilgen yapı -н/-т sonekiyle совершенный fiilden türer.",
+     "l": 2
+    },
+    {
+     "q": "Студент, ---- лучшую работу, получил приз.",
+     "o": [
+      "написав",
+      "написавшая",
+      "написавший",
+      "написанный",
+      "написал"
+     ],
+     "a": 2,
+     "e": "Etken geçmiş sıfat-fiil (-вший) 'yazan/yazmış olan' anlamı verir ve nitelediği isimle uyar: студент, написавший работу. написанный edilgen sıfat-fiildir (yazılmış) ve nesne alamaz: работа, написанная студентом. написав zarf-fiildir (yazıp, yazınca) ve isim nitelemez. написавшая dişil biçimdir, eril студент ile uyuşmaz. Çekimli написал ise virgüllü ilgi yapısı içinde который olmadan kullanılamaz.",
+     "l": 3
+    },
+    {
+     "q": "---- работу, он выключил компьютер и пошёл домой.",
+     "o": [
+      "Заканчивая",
+      "Закончил",
+      "Законченный",
+      "Закончив",
+      "Закончить"
+     ],
+     "a": 3,
+     "e": "совершенный zarf-fiil (-в) ana eylemden önce tamamlanan eylemi anlatır: Закончив работу, он пошёл домой (işi bitirince/bitirip). несовершенный zarf-fiil (-я/-а) ise ana eylemle eş zamanlıdır: Заканчивая работу (işi bitirirken). Bilgisayarı işi bitirdikten sonra kapattığı için önceki eylem gerekir. Законченный edilgen sıfat-fiildir. Закончил çekimli fiildir ve bağlaç olmadan iki yan yana cümle kuramaz.",
+     "l": 3
+    },
+    {
+     "q": "Заявления граждан ---- в течение трёх рабочих дней.",
+     "o": [
+      "рассматривающий",
+      "рассматриваются",
+      "рассматривать",
+      "рассматривается",
+      "рассмотрено"
+     ],
+     "a": 1,
+     "e": "Resmî dilde düzenli yapılan işler несовершенный + -ся ile edilgen anlatılır: заявления рассматриваются (dilekçeler inceleniyor/incelenir). Özne заявления çoğul olduğu için çoğul biçim gerekir; рассматривается tekildir. рассмотрено nötr tekil kısa sıfat-fiildir ve çoğul özneyle uyuşmaz. рассматривающий etken sıfat-fiildir (inceleyen), рассматривать mastardır ve yüklem olamaz.",
+     "l": 3
+    },
+    {
+     "q": "„Her gün işe otobüsle gidiyorum.“ cümlesinin Rusçası hangisidir?",
+     "o": [
+      "Каждый день я поеду на работу на автобусе.",
+      "Каждый день я еду на работу на автобусе.",
+      "Каждый день я езжу на работу на автобусе.",
+      "Каждый день я ездил на работу на автобусе.",
+      "Каждый день я хожу на работу на автобусе."
+     ],
+     "a": 2,
+     "e": "Düzenli gidip gelme (каждый день) çok yönlü fiille anlatılır; taşıt kullanıldığı için ездить gerekir: я езжу (д→ж değişimi). еду tek yönlüdür ve şu anki ya da belirli bir yolculuğu anlatır. хожу yürüyerek gitmektir ve 'на автобусе' ile çelişir. поеду tek seferlik gelecektir, ездил ise geçmiş zamandır; Türkçe cümle geniş/şimdiki zamandadır.",
+     "l": 2
+    },
+    {
+     "q": "„Он собирался позвонить, но забыл.“ cümlesinin Türkçesi hangisidir?",
+     "o": [
+      "Aradı ama söylemeyi unuttu.",
+      "Arayacak, ama unutabilir.",
+      "Aramak için toplandılar ama unuttular.",
+      "Aramayı hiç düşünmedi ve unuttu.",
+      "Aramaya niyetliydi ama unuttu."
+     ],
+     "a": 4,
+     "e": "собираться + mastar 'bir şeyi yapmaya niyetlenmek, hazırlanmak' anlamındadır: собирался позвонить = aramaya niyetliydi/arayacaktı. Ana fiil geçmiş zamandadır, забыл da 'unuttu' demektir; arama gerçekleşmemiştir. 'Aradı' seçeneği собирался'ı yok sayar. собираться'ın 'toplanmak' anlamı da vardır, ancak özne tekil (он) ve mastar aldığı için niyet anlamı kesindir. Son şık zaman yanlışıdır.",
+     "l": 2
+    },
+    {
+     "q": "Он умеет плавать, но сегодня не ---- : у него болит рука.",
+     "o": [
+      "может",
+      "знает",
+      "можно",
+      "умеет",
+      "мочь"
+     ],
+     "a": 0,
+     "e": "уметь öğrenilmiş beceriyi (yüzmeyi bilmek), мочь ise o anki fiziksel imkânı ya da izni anlatır. Eli ağrıdığı için bugün yüzemiyor: не может. не умеет yüzme bilmediği anlamına gelir ve cümlenin ilk kısmıyla çelişir. знать bilgiyi anlatır, beceri ya da imkân için kullanılmaz. можно kişisiz yapıdır ve дательный ister (ему нельзя). мочь çekimsiz mastardır.",
+     "l": 2
+    },
+    {
+     "q": "Я бы ---- тебе вчера, но у меня разрядился телефон.",
+     "o": [
+      "позвонить",
+      "позвонит",
+      "звоню",
+      "позвонил",
+      "позвоню"
+     ],
+     "a": 3,
+     "e": "Gerçekleşmemiş geçmiş eylem (dilek-şart kipi) бы + geçmiş zaman biçimi ile kurulur: я бы позвонил (arardım). бы'dan sonra şimdiki ya da gelecek çekim gelmez; позвоню ve звоню bu yüzden yanlıştır. позвонить mastar olarak бы ile ancak 'позвонить бы!' gibi dilek ünlemlerinde görülür, özneli cümlede kullanılmaz. позвонит 3. tekil kişidir. бы fiilden önce ya da sonra gelebilir.",
+     "l": 2
+    },
+    {
+     "q": "Не волнуйся, я ---- эту статью за час.",
+     "o": [
+      "переведу",
+      "переводил",
+      "перевожу",
+      "перевёл",
+      "переводить"
+     ],
+     "a": 0,
+     "e": "за + süre eylemin ne kadar sürede tamamlanacağını bildirir ve совершенный fiil ister: переведу за час (bir saatte çeviririm). Gelecek anlam совершенный fiilin şimdiki çekimiyle verilir. перевожу şu anki süreçtir. перевёл geçmiş zamandır ve 'не волнуйся' ile kurulan teselli bağlamında gelecekle çelişir. Karşılaştırın: 'час' (süre boyunca) → несовершенный: переводил час.",
+     "l": 3
+    },
+    {
+     "q": "Вчера я ---- эту статью два часа, но так и не закончил.",
+     "o": [
+      "перевожу",
+      "переводил",
+      "перевёл",
+      "переведу",
+      "переводить"
+     ],
+     "a": 1,
+     "e": "Edatsız süre ifadesi (два часа, весь вечер) eylemin ne kadar sürdüğünü anlatır ve несовершенный ister: переводил два часа (iki saat çevirdim/çeviriyordum). Cümlenin devamı 'так и не закончил' (bitiremedim) eylemin tamamlanmadığını gösterir; bu yüzden sonuç bildiren перевёл mantıkla çelişir. переведу ve перевожу 'вчера' ile uyumsuzdur. Karşıt kalıp: за два часа → совершенный.",
      "l": 2
     }
    ]
@@ -2626,6 +3627,500 @@
      "a": 1,
      "e": "несмотря на то что '-e rağmen' anlamında karşıtlık bildirir.",
      "l": 3
+    },
+    {
+     "q": "Ты пойдёшь с нами в кино ---- останешься дома?",
+     "o": [
+      "ни",
+      "но",
+      "а",
+      "или",
+      "и"
+     ],
+     "a": 3,
+     "e": "или (veya, yoksa) seçenek bildirir ve soru cümlelerinde iki ihtimali bağlar: пойдёшь или останешься? а karşılaştırma/zıtlık bildirir (я иду, а ты остаёшься), но beklentiye aykırılık (хотел, но не пошёл), и ekleme bildirir. ни yalnız olumsuz cümlede tekrarlı kullanılır (ни ... ни). Soru iki seçenek sunduğu için yalnız или anlamlıdır.",
+     "l": 1
+    },
+    {
+     "q": "Он ---- опаздывает, ---- забывает документы. (bazen ... bazen)",
+     "o": [
+      "то / то",
+      "ни / ни",
+      "если / то",
+      "чем / тем",
+      "как / так и"
+     ],
+     "a": 0,
+     "e": "Tekrarlı то ... то 'bazen ... bazen, kâh ... kâh' anlamında birbirini izleyen durumları bağlar: то опаздывает, то забывает. ни ... ни olumsuz cümle ister (ни опаздывает değil, не опаздывает). как ... так и 'hem ... hem de' anlamında iki öğeyi eşitler, sırayla değişen durumları değil. чем ... тем orantı (-dıkça), если ... то şart bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Этот закон касается ---- граждан, ---- иностранцев. (hem ... hem de)",
+     "o": [
+      "хотя / но",
+      "ни / ни",
+      "как / так и",
+      "то / то",
+      "чем / тем"
+     ],
+     "a": 2,
+     "e": "как ... так и 'hem ... hem de' anlamında resmî üslupta sık kullanılan ikili bağlaçtır: касается как граждан, так и иностранцев (hem vatandaşları hem yabancıları kapsar). Konuşma dilindeki karşılığı и ... и'dir. то ... то sırayla değişen durumlar, ни ... ни olumsuzluk, чем ... тем orantı bildirir. хотя ... но Rusçada birlikte kullanılmaz; Türkçedeki 'gerçi ... ama' aktarımıdır.",
+     "l": 3
+    },
+    {
+     "q": "Квартира у нас маленькая, ---- в самом центре города.",
+     "o": [
+      "потому что",
+      "зато",
+      "поэтому",
+      "если",
+      "чтобы"
+     ],
+     "a": 1,
+     "e": "зато 'buna karşılık, ama (öte yandan iyi tarafı)' anlamında bir olumsuzluğu dengeleyen olumlu bilgiyi bağlar: маленькая, зато в центре. потому что neden, поэтому sonuç bildirir; dairenin küçüklüğü merkezde olmasının nedeni ya da sonucu değildir. чтобы amaç, если şart bağlacıdır ve fiil gerektirir. зато yerine 'но' da kullanılabilir, ama telafi anlamını yalnız зато taşır.",
+     "l": 2
+    },
+    {
+     "q": "---- много читает, тот много знает.",
+     "o": [
+      "Что",
+      "Чей",
+      "Который",
+      "Какой",
+      "Кто"
+     ],
+     "a": 4,
+     "e": "тот, кто ... (... olan kişi) yapısında ilgi zamiri olarak кто kullanılır: Кто много читает, тот много знает (çok okuyan çok bilir). Önceki isim yokken, işaret zamiri тот'a bağlanan kişi için который kullanılmaz; который bir isme bağlanır (человек, который...). Что cansız varlıklar için (то, что), Чей aitlik, Какой nitelik bildirir. Atasözü ve genellemelerde bu yapı çok sık geçer.",
+     "l": 2
+    },
+    {
+     "q": "Расскажите, пожалуйста, всё, ---- вы видели вчера на остановке.",
+     "o": [
+      "чтобы",
+      "что",
+      "чем",
+      "кто",
+      "который"
+     ],
+     "a": 1,
+     "e": "всё, что ... (... olan her şey) yapısında ilgi zamiri что kullanılır: всё, что вы видели (gördüğünüz her şey). Burada что bildirme bağlacı değil, yan cümlede видели fiilinin nesnesidir. который isme bağlanır, всё zamirine bağlanmaz. кто kişi için kullanılır (все, кто). чтобы amaç ya da istek bildirir ve geçmiş zaman gerektirir; burada amaç anlamı yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Он говорит так уверенно, ---- всё знает, хотя на самом деле ничего не знает.",
+     "o": [
+      "как будто",
+      "чтобы",
+      "если бы",
+      "хотя",
+      "потому что"
+     ],
+     "a": 0,
+     "e": "как будто 'sanki, -mış gibi' anlamında gerçek olmayan bir benzetme kurar: говорит так, как будто всё знает. Cümlenin sonu ('на самом деле ничего не знает') bunun bir izlenim olduğunu gösterir. потому что gerçek nedeni bildirir ve 'gerçekte hiçbir şey bilmiyor' ifadesiyle çelişir. если бы şart kurar ve geçmiş zaman ister. хотя taviz bildirir ve zaten cümlenin sonunda kullanılmıştır.",
+     "l": 3
+    },
+    {
+     "q": "---- мы поужинали, мы пошли гулять по набережной.",
+     "o": [
+      "Пока не",
+      "Чтобы",
+      "До того как",
+      "Перед тем как",
+      "После того как"
+     ],
+     "a": 4,
+     "e": "после того как '-dıktan sonra' anlamındadır ve önce gerçekleşen eylemi bağlar: После того как мы поужинали, мы пошли гулять. Önce yemek, sonra yürüyüş var. перед тем как ve до того как '-madan önce' anlamındadır; olayların sırasını tersine çevirir. пока не '-ene kadar' demektir ve olumsuz eylemle kurulur. чтобы amaç bildirir; geçmiş zamanlı yan cümleyle istek anlamı taşır.",
+     "l": 2
+    },
+    {
+     "q": "---- выйти из дома, выключите, пожалуйста, свет.",
+     "o": [
+      "Потому что",
+      "Хотя",
+      "Как только",
+      "Перед тем как",
+      "После того как"
+     ],
+     "a": 3,
+     "e": "перед тем как + mastar '-madan önce' anlamındadır; yan cümlenin öznesi ana cümleyle aynıysa mastar kullanılır: Перед тем как выйти, выключите свет (çıkmadan önce ışığı kapatın). После того как mantığı tersine çevirir (çıktıktan sonra ışık kapatılamaz) ve mastarla kurulmaz. Как только '-ır -mez' anlamındadır ve çekimli fiil ister. Хотя ve Потому что mastar almaz.",
+     "l": 2
+    },
+    {
+     "q": "Это книга, без ---- я не могу представить свою жизнь.",
+     "o": [
+      "которая",
+      "которого",
+      "которой",
+      "которую",
+      "котором"
+     ],
+     "a": 2,
+     "e": "который ismin (книга) cinsini ve sayısını alır: dişil tekil. Hâli ise yan cümledeki edat belirler: без + родительный → без которой. которую belirtme hâlidir ve edatsız nesne olsaydı kullanılırdı (книга, которую я читаю). котором bulunma hâlidir ve eril/nötrdür. которого eril/nötr ilgi hâlidir; cins uyumu bozulur. Üç adım: cins/sayı → edat/fiil → hâl.",
+     "l": 3
+    },
+    {
+     "q": "Это мои старые друзья, ---- я всегда доверяю.",
+     "o": [
+      "которым",
+      "которых",
+      "которыми",
+      "которые",
+      "которому"
+     ],
+     "a": 0,
+     "e": "доверять (güvenmek) fiili дательный ister: доверять кому? Öncül isim друзья çoğul olduğu için çoğul yönelme hâli gerekir: которым. которых çoğul ilgi/belirtme hâlidir (друзья, которых я знаю). которые yalın çoğuldur ve yan cümlede özne olurdu. которому tekil eril yönelme hâlidir; sayı uyumu bozulur. Türkçe 'güvendiğim' ifadesi hâli göstermediği için fiilin yönetimi bilinmelidir.",
+     "l": 3
+    },
+    {
+     "q": "Это инспектор, с ---- я работаю уже десять лет.",
+     "o": [
+      "которого",
+      "которым",
+      "который",
+      "которому",
+      "котором"
+     ],
+     "a": 1,
+     "e": "с 'ile birlikte' anlamında творительный ister. Öncül инспектор eril tekil olduğu için araç hâli которым gerekir: с которым я работаю (birlikte çalıştığım). которого ilgi/belirtme hâlidir; с + родительный 'üstünden, -den' anlamına gelir ve burada anlamsızdır. котором bulunma hâlidir, о/в/на ile kullanılır. который yalın hâlde edat alamaz.",
+     "l": 2
+    },
+    {
+     "q": "Студенты, ---- уже сдали экзамен, могут идти домой.",
+     "o": [
+      "которыми",
+      "которых",
+      "которым",
+      "которые",
+      "который"
+     ],
+     "a": 3,
+     "e": "Yan cümlede özne görevindeki который yalın hâldedir ve öncülle sayıca uyar: студенты (çoğul) → которые сдали (sınavı geçen öğrenciler). которых belirtme/ilgi çoğuludur ve yan cümlede nesne olsaydı gelirdi (студенты, которых я видел). который tekil yalındır; çoğul özneyle uyuşmaz. Ayrıca сдали yüklemi de çoğuldur; bu da öznenin çoğul olduğunu doğrular.",
+     "l": 1
+    },
+    {
+     "q": "Это то самое кафе, ---- мы с тобой познакомились.",
+     "o": [
+      "что",
+      "когда",
+      "где",
+      "откуда",
+      "куда"
+     ],
+     "a": 2,
+     "e": "Yer bildiren isimden sonra 'nerede' anlamında где ilgi sözcüğü kullanılabilir: кафе, где мы познакомились (= в котором). познакомиться konum bildirir, hareket değil; bu yüzden куда (nereye) ve откуда (nereden) uymaz. когда zaman bildirir (день, когда...). что ilgi zamiri olarak 'tanıştığımız şey' anlamı verir ve yer bildirmez. Yer + hareket fiili olsaydı куда gelirdi.",
+     "l": 1
+    },
+    {
+     "q": "Город, ---- мы переехали в прошлом году, находится на юге страны.",
+     "o": [
+      "который",
+      "где",
+      "откуда",
+      "что",
+      "куда"
+     ],
+     "a": 4,
+     "e": "переехать (taşınmak) bir hareket ve hedef bildirir, bu yüzden 'nereye' anlamında куда kullanılır (= в который). где konum bildirir ve hareket fiiliyle uyuşmaz. откуда 'nereden' anlamındadır; taşındığımız değil, ayrıldığımız şehri anlatırdı. который yalın hâlde edat olmadan bu fiile bağlanamaz; doğrusu в который olurdu. Hareket fiillerinde где/куда ayrımı Türkçe 'taşındığımız' kalıbında gizlenir.",
+     "l": 2
+    },
+    {
+     "q": "Он сказал мне, что ---- в Москве уже пять лет. (şu anda orada yaşıyor)",
+     "o": [
+      "жить",
+      "живёт",
+      "живущий",
+      "жил бы",
+      "живя"
+     ],
+     "a": 1,
+     "e": "Rusçada zaman uyumu yoktur: dolaylı anlatımda yan cümle, konuşma anındaki asıl zamanı korur. Kişi hâlâ Moskova'da yaşıyorsa, ana fiil geçmişte olsa da şimdiki zaman kullanılır: сказал, что живёт ('yaşadığını söyledi'). жил бы şart kipidir ve gerçek dışı anlam katar. живя zarf-fiil, живущий sıfat-fiildir ve что'dan sonra yüklem olamaz. жить mastardır.",
+     "l": 3
+    },
+    {
+     "q": "Я позвонил в справочную, чтобы ---- расписание поездов.",
+     "o": [
+      "узнать",
+      "узнаю",
+      "узнал",
+      "узнавший",
+      "узнав"
+     ],
+     "a": 0,
+     "e": "чтобы amaç bildirir. Ana cümle ile yan cümlenin öznesi aynıysa (я позвонил, я узнать istiyorum) чтобы'dan sonra mastar gelir: чтобы узнать. Özneler farklı olsaydı geçmiş zaman biçimi kullanılırdı (чтобы ты узнал). узнал bu nedenle yanlıştır. узнаю çekimli şimdiki/gelecek biçimdir ve чтобы ile kullanılmaz. узнав zarf-fiil, узнавший sıfat-fiildir.",
+     "l": 2
+    },
+    {
+     "q": "Я не уверен, правильно ---- я понял задание.",
+     "o": [
+      "если",
+      "что",
+      "чтобы",
+      "бы",
+      "ли"
+     ],
+     "a": 4,
+     "e": "ли '-ip -mediğini' anlamında dolaylı evet-hayır sorusu kurar ve sorgulanan kelimeden hemen sonra gelir: правильно ли я понял (doğru anlayıp anlamadığımdan). если 'eğer' anlamındadır; İngilizcedeki 'if' (whether) aktarımı Rusçada yanlıştır. что bildirim bağlacıdır ve cümle başında olmalıdır (не уверен, что правильно понял). бы şart kipi oluşturur ve bu sırada anlamsızdır.",
+     "l": 2
+    },
+    {
+     "q": "---- , хочу поблагодарить всех участников конференции. Во-вторых, ...",
+     "o": [
+      "Итак",
+      "Зато",
+      "Во-первых",
+      "Например",
+      "Наконец"
+     ],
+     "a": 2,
+     "e": "Sıralama bildiren söylem sözcükleri: во-первых (ilk olarak), во-вторых (ikinci olarak), в-третьих, наконец (son olarak). Metinde 'во-вторых' geldiği için önceki madde во-первых olmalıdır. Наконец son maddeyi açar. Итак sonuç ve özet bildirir ('kısacası'). Например örnek verir. Зато bir olumsuzluğu dengeler. Söylem sözcükleri virgülle ayrılır.",
+     "l": 1
+    },
+    {
+     "q": "Многие виды спорта очень полезны для здоровья, ---- , плавание.",
+     "o": [
+      "однако",
+      "наоборот",
+      "поэтому",
+      "например",
+      "итак"
+     ],
+     "a": 3,
+     "e": "например 'örneğin' anlamında genel bir ifadeye örnek ekler: полезны виды спорта, например, плавание. однако karşıtlık, поэтому sonuç, итак özet/sonuç bildirir; hiçbiri örnekleme yapmaz. наоборот 'tam tersine' anlamındadır ve önceki fikri reddeder. Yüzme, faydalı spor türlerinin bir örneğidir; bu yüzden örnekleme sözcüğü gerekir.",
+     "l": 1
+    },
+    {
+     "q": "Мы проанализировали все причины аварии. ---- , главная причина — превышение скорости.",
+     "o": [
+      "Таким образом",
+      "Например",
+      "Во-первых",
+      "Несмотря на это",
+      "Зато"
+     ],
+     "a": 0,
+     "e": "Таким образом 'böylece, sonuç olarak' anlamında yapılan analizden çıkan sonucu sunar: tüm nedenler incelendi, sonuç olarak ana neden hız. Например örnek verir; ana nedeni bir örnek gibi sunmak mantıksızdır. Во-первых ilk maddeyi açar, ardından ikinci madde beklenir. Несмотря на это taviz bildirir ve önceki bilgiyle çelişen bir sonuç gerektirir. Зато bir olumsuzluğu dengeler.",
+     "l": 3
+    },
+    {
+     "q": "Эта работа очень интересная. ---- , здесь хорошо платят.",
+     "o": [
+      "Наоборот",
+      "Иначе",
+      "Однако",
+      "Например",
+      "Кроме того"
+     ],
+     "a": 4,
+     "e": "Кроме того 'bunun yanı sıra, ayrıca' anlamında aynı yönde ek bir bilgi ekler: iş ilginç, ayrıca maaş iyi. Однако karşıtlık bildirir; iki olumlu bilgiyi zıtlıkla bağlamak mantıksızdır. Наоборот önceki fikri tersine çevirir. Например ilk cümleye örnek verir; maaş, işin ilginçliğinin örneği değildir. Иначе 'yoksa, aksi hâlde' demektir.",
+     "l": 2
+    },
+    {
+     "q": "Он совсем не устал, ---- , он полон энергии.",
+     "o": [
+      "кроме того",
+      "наоборот",
+      "например",
+      "поэтому",
+      "итак"
+     ],
+     "a": 1,
+     "e": "наоборот 'tam tersine' anlamında olumsuz bir ifadeden sonra karşıt durumu vurgular: не устал, наоборот, полон энергии. поэтому sonuç bildirir; yorgun olmamak enerjinin nedeni gibi sunulamaz. например örnek verir. кроме того 'ayrıca' anlamında ek bilgi verir, zıt yöne çevirmez. итак özet/sonuç bildirir. Olumsuzluktan sonra güçlü karşıtlık наоборот ile kurulur.",
+     "l": 3
+    },
+    {
+     "q": "Поторопись, ---- опоздаешь на последний поезд.",
+     "o": [
+      "чтобы",
+      "зато",
+      "поэтому",
+      "иначе",
+      "хотя"
+     ],
+     "a": 3,
+     "e": "иначе 'yoksa, aksi hâlde' anlamında bir uyarının sonucunu bildirir: Поторопись, иначе опоздаешь (acele et, yoksa kaçıracaksın). поэтому sonuç bildirir ama 'acele et, bu yüzden geç kalacaksın' mantıksızdır. зато olumlu dengeleyici, хотя taviz bağlacıdır. чтобы amaç bildirir ve mastar ya da geçmiş zaman ister; 'чтобы опоздаешь' dilbilgisi olarak yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "Мы опоздали на совещание из-за ---- на дороге. (пробка)",
+     "o": [
+      "пробкой",
+      "пробку",
+      "пробки",
+      "пробка",
+      "пробке"
+     ],
+     "a": 2,
+     "e": "из-за (yüzünden) edatı родительный ister: из-за пробки (trafik sıkışıklığı yüzünden). Olumsuz bir sonucun nedenini bildirir. благодаря (sayesinde) ise дательный ister ve olumlu sonuçta kullanılır: благодаря помощи. пробке yönelme/bulunma, пробку belirtme, пробкой araç hâlidir. Neden edatları: из-за + род., благодаря + дат., от + род. (от страха), по + дат. (по ошибке).",
+     "l": 1
+    },
+    {
+     "q": "„Расписание“ kelimesinin anlamı hangisidir?",
+     "o": [
+      "imza",
+      "rapor",
+      "makbuz",
+      "adres",
+      "program, tarife"
+     ],
+     "a": 4,
+     "e": "расписание 'zaman çizelgesi, (ders/sefer) programı, tarife' demektir: расписание поездов (tren tarifesi), расписание занятий (ders programı). Kök писать (yazmak) ile ilgilidir; 'imza' anlamındaki подпись ile karıştırılır, çünkü ikisi de yazmak kökünden türemiştir. rapor доклад/отчёт, adres адрес, makbuz квитанция'dır. Kelimeleri kökleriyle birlikte öğrenmek bu tür karışıklıkları azaltır.",
+     "l": 2
+    },
+    {
+     "q": "„Иностранец“ kelimesinin anlamı hangisidir?",
+     "o": [
+      "yolcu",
+      "vatandaş",
+      "yabancı",
+      "komşu",
+      "misafir"
+     ],
+     "a": 2,
+     "e": "иностранец 'yabancı (başka ülkenin vatandaşı)' demektir; иностранный (yabancı) sıfatından türer, kök страна (ülke) ile ilişkilidir: ино- (başka) + стран- (ülke). yolcu пассажир, komşu сосед, misafir гость, vatandaş гражданин'dir. Resmî metinlerde 'граждане и иностранцы' gibi kalıplarla birlikte sık geçer. -ец eki kişi bildirir: иностранец, американец.",
+     "l": 1
+    },
+    {
+     "q": "„Громкий“ kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "мягкий",
+      "тихий",
+      "низкий",
+      "тёмный",
+      "короткий"
+     ],
+     "a": 1,
+     "e": "громкий (yüksek sesli, gürültülü) kelimesinin zıttı тихий'dir (sessiz, alçak sesli): громкий голос / тихий голос. низкий 'alçak' anlamında yükseklik ve ses perdesi (низкий голос = kalın ses) için kullanılır, sesin gücünü değil. мягкий 'yumuşak', короткий 'kısa', тёмный 'karanlık' demektir. Türkçedeki 'yüksek/alçak ses' ifadesi öğrenciyi низкий'ya yöneltebilir.",
+     "l": 1
+    },
+    {
+     "q": "„Помнить“ fiilinin zıt anlamlısı hangisidir?",
+     "o": [
+      "напоминать",
+      "понимать",
+      "знать",
+      "забывать",
+      "вспоминать"
+     ],
+     "a": 3,
+     "e": "помнить (hatırlamak, aklında tutmak) fiilinin zıttı забывать (unutmak)'tır. вспоминать 'hatırına getirmek, anımsamak' demektir ve aslında eş anlama yakındır. напоминать 'hatırlatmak' (birine bir şeyi) anlamındadır. знать 'bilmek', понимать 'anlamak' demektir. Aynı kökten gelen kelimeler (помнить, вспоминать, напоминать) zıt anlam sorularında en güçlü çeldiricilerdir.",
+     "l": 2
+    },
+    {
+     "q": "„Остановка“ kelimesinin anlamı hangisidir?",
+     "o": [
+      "durak",
+      "otopark",
+      "istasyon",
+      "gişe",
+      "kavşak"
+     ],
+     "a": 0,
+     "e": "остановка 'durak' (otobüs, tramvay durağı) demektir ve остановить(ся) (durmak, durdurmak) fiilinden türer: автобусная остановка. 'istasyon' için станция (метро, поезд) ve вокзал (büyük tren/otobüs garı) kullanılır; bu yüzden en güçlü çeldirici istasyondur. kavşak перекрёсток, otopark стоянка/парковка, gişe касса'dır. -к(а) eki fiilden isim türetir.",
+     "l": 1
+    },
+    {
+     "q": "„Читать“ fiilinden türeyen ve „okur, okuyucu“ anlamına gelen kelime hangisidir?",
+     "o": [
+      "читальня",
+      "чтение",
+      "читательский",
+      "читатель",
+      "прочитанный"
+     ],
+     "a": 3,
+     "e": "-тель eki fiilden 'eylemi yapan kişi' anlamında isim türetir: читать → читатель (okur), писать → писатель (yazar), учить → учитель (öğretmen), водить → водитель (sürücü). чтение eylem adıdır (okuma). читальня 'okuma salonu' gibi yer bildirir. прочитанный edilgen sıfat-fiildir (okunmuş). читательский ise читатель'den türeyen sıfattır (okur ile ilgili).",
+     "l": 3
+    },
+    {
+     "q": "„Студент, сидящий у окна, — мой брат.“ cümlesinin Türkçesi hangisidir?",
+     "o": [
+      "Pencerenin yanında oturduğum öğrenci kardeşimdir.",
+      "Pencere kenarındaki öğrencinin kardeşi benim.",
+      "Pencerenin yanında oturan öğrenci kardeşimdir.",
+      "Pencerenin yanında oturmuş olan öğrenci kardeşimdi.",
+      "Pencerenin yanına oturan öğrenci kardeşimdir."
+     ],
+     "a": 2,
+     "e": "сидящий, сидеть fiilinin etken şimdiki zaman sıfat-fiilidir: 'oturan' (şu anda oturmakta olan). у + родительный konum bildirir: pencerenin yanında. 'Yanına oturan' hareket (сесть) bildirir. 'Oturduğum' özneyi değiştirir; Rusçada öğrenci oturuyor, ben değil. 'Kardeşi benim' tamlamayı ters çevirir. Son şık zaman yanlışıdır; Rusçada tire 'dır' anlamında şimdiki zaman bildirir.",
+     "l": 3
+    },
+    {
+     "q": "„Yağmura rağmen maç devam etti.“ cümlesinin Rusçası hangisidir?",
+     "o": [
+      "Несмотря на дождь, матч продолжался.",
+      "Если бы шёл дождь, матч продолжался бы.",
+      "Благодаря дождю матч продолжался.",
+      "Хотя дождь, матч продолжался.",
+      "Из-за дождя матч продолжался."
+     ],
+     "a": 0,
+     "e": "'-e rağmen' isimle несмотря на + винительный ile verilir: несмотря на дождь. Благодаря 'sayesinde', из-за 'yüzünden' anlamındadır; yağmuru maçın devamının nedeni yapar ve anlamı bozar. хотя bir bağlaçtır ve ardından yüklemli cümle ister (хотя шёл дождь); 'хотя дождь' eksiktir. Son şık gerçek dışı şarttır ('yağsaydı devam ederdi') ve olmuş bir olayı anlatmaz.",
+     "l": 2
+    },
+    {
+     "q": "„Trenin zamanında gelip gelmeyeceğini bilmiyorum.“ cümlesinin Rusçası hangisidir?",
+     "o": [
+      "Я не знаю, ли поезд придёт вовремя.",
+      "Я не знаю, придёт ли поезд вовремя.",
+      "Я не знаю, чтобы поезд пришёл вовремя.",
+      "Я не знаю, что поезд придёт вовремя.",
+      "Я не знаю, если поезд придёт вовремя."
+     ],
+     "a": 1,
+     "e": "'-ip -mediğini' anlamı ли ile verilir; ли sorgulanan kelimeden hemen sonra gelir: придёт ли поезд. если ile kurulan şık İngilizce 'if' aktarımıdır ve Rusçada yanlıştır. ли cümle başında, fiilden önce kullanılamaz. что ile kurulan cümle 'trenin geleceğini bilmiyorum' anlamı verir; şüphe/seçenek anlamını kaybeder. чтобы istek bildirir ve знать fiiliyle kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Марина работает медсестрой в городской больнице. Обычно она работает днём, но на этой неделе у неё ночные смены. Хотя работа трудная, Марина её любит, потому что может помогать людям.\nMetne göre aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Marina bir şehir hastanesinde hemşiredir.",
+      "Marina bu hafta gece çalışıyor.",
+      "Marina işini zor bulsa da seviyor.",
+      "Marina işini insanlara yardım edebildiği için seviyor.",
+      "Marina her zaman gece vardiyasında çalışır."
+     ],
+     "a": 4,
+     "e": "Metinde 'Обычно она работает днём' (genellikle gündüz çalışır) ve 'на этой неделе у неё ночные смены' (bu hafta gece vardiyası var) deniyor; demek ki gece çalışması geçicidir, 'her zaman' ifadesi yanlıştır. Diğer şıklar metinde açıkça var: медсестрой в городской больнице, хотя работа трудная ... любит, потому что может помогать людям. Okuma sorularında обычно/иногда/всегда gibi sıklık zarflarına dikkat edin.",
+     "l": 1
+    },
+    {
+     "q": "Вчера в магазине на улице Ленина произошла кража. Продавщица рассказала, что молодой человек в чёрной куртке взял телефон с витрины и убежал, пока она разговаривала с другим покупателем. Камера наблюдения всё записала, поэтому полиция надеется быстро найти вора.\nMetne göre hırsız telefonu ne zaman almıştır?",
+     "o": [
+      "Polis mağazaya girdiğinde",
+      "Satıcı başka bir müşteriyle konuşurken",
+      "Kamera kapalıyken",
+      "Mağaza kapandıktan sonra",
+      "Satıcı vitrini düzenlerken"
+     ],
+     "a": 1,
+     "e": "Metinde 'пока она разговаривала с другим покупателем' (o başka bir müşteriyle konuşurken) ifadesi geçiyor. пока + несовершенный eş zamanlılık bildirir: '-ken'. витрина kelimesi metinde geçer ama satıcının vitrini düzenlediği söylenmez; bu bir kelime tuzağıdır. Kameranın kapalı olduğu da yanlıştır: 'Камера наблюдения всё записала' (her şeyi kaydetti). Polis olaydan sonra devreye girmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Летом я поеду не в Москву, ---- в Петербург.",
+     "o": [
+      "и",
+      "или",
+      "ни",
+      "а",
+      "но"
+     ],
+     "a": 3,
+     "e": "не ..., а ... yapısı yanlış bilgiyi reddedip doğrusunu verir: 'Moskova'ya değil, Petersburg'a'. Rusçada bu düzeltme anlamı а ile kurulur. но 'ama' anlamında beklentiye aykırılık bildirir (хотел поехать в Москву, но не смог); 'не ... но' düzeltme kalıbı yanlıştır. и ekleme, или seçenek bildirir; ни yalnız olumsuz tekrarlarda kullanılır. Bu, Türk öğrencilerin а/но karıştırmasının tipik örneğidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde что / чтобы kullanımı yanlıştır?",
+     "o": [
+      "Я хочу, что ты пришёл ко мне.",
+      "Мы пришли, чтобы помочь вам.",
+      "Он сказал, что придёт позже.",
+      "Я знаю, что он сейчас дома.",
+      "Мама просит, чтобы мы не шумели."
+     ],
+     "a": 0,
+     "e": "хотеть, просить, требовать gibi istek fiilleri farklı özneli yan cümleyi чтобы + geçmiş zaman ile kurar: Я хочу, чтобы ты пришёл. 'Я хочу, что ты пришёл' yanlıştır. знать ve сказать bildirim fiilleridir ve что alır. 'пришли, чтобы помочь' aynı özneli amaç yapısıdır, mastar doğrudur. просит, чтобы мы не шумели de istek yapısına uygundur.",
+     "l": 2
     }
    ]
   }
