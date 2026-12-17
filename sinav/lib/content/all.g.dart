@@ -59,6 +59,11 @@ import 'tus_patoloji.g.dart';
 import 'tus_farmakoloji.g.dart';
 import 'tus_dahiliye.g.dart';
 import 'tus_pediatri.g.dart';
+import 'tus_cerrahi.g.dart';
+import 'tus_kucuk_stajlar.g.dart';
+import 'tus_kadin_dogum.g.dart';
+import 'dus_temel.g.dart';
+import 'dus_klinik.g.dart';
 import 'grammar.g.dart';
 import 'vocabulary.g.dart';
 import 'reading.g.dart';
@@ -290,6 +295,11 @@ const allSubjects = <Subject>[
   subject_tus_farmakoloji,
   subject_tus_dahiliye,
   subject_tus_pediatri,
+  subject_tus_cerrahi,
+  subject_tus_kucuk_stajlar,
+  subject_tus_kadin_dogum,
+  subject_dus_temel,
+  subject_dus_klinik,
   subject_grammar,
   subject_vocabulary,
   subject_reading,
