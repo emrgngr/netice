@@ -501,6 +501,877 @@
      "a": 0,
      "e": "Yan cümle başında tavız (-e rağmen) bildiren bağlaç 'iako'dur: Iako je bio umoran 'yorgun olmasına rağmen'. 'Ipak' (yine de) iki bağımsız cümleyi bağlar ve yan cümle başlatmaz; YDS tarzı sorularda en sık kurulan tuzaktır. 'Zato' (bu yüzden) mantığı bozar; 'Čim' (-ır -maz) ve 'Kao da' (sanki) karşıtlık bildirmez. Ayrıca 'nastaviti' sonrası bitmemiş mastar (raditi) geldiğine dikkat edin.",
      "l": 3
+    },
+    {
+     "q": "Uvijek vjerujem ---- koji ima dugogodišnje iskustvo u ovom poslu.",
+     "o": [
+      "čovjeku",
+      "čovjeka",
+      "čovjekom",
+      "čovjek",
+      "o čovjeku"
+     ],
+     "a": 0,
+     "e": "'vjerovati' (birine güvenmek, inanmak) fiili kişiyi dativ ile alır: vjerujem čovjeku 'adama güveniyorum'. Türkçedeki '-e güvenmek' yönelme hâli bu kuralı hatırlatır. 'čovjeka' akuzativ/genitiv, 'čovjekom' instrumental, 'čovjek' yalın hâldir. 'vjerovati u' ise inanç bildirir (vjerovati u Boga); 'o čovjeku' ise hakkında konuşmak fiilleriyle kullanılır. Ölçülen beceri: fiilin hâl yönetimi.",
+     "l": 1
+    },
+    {
+     "q": "Direktor je na kraju sastanka zahvalio svim ---- na trudu.",
+     "o": [
+      "saradnicima",
+      "saradnike",
+      "saradnika",
+      "saradnici",
+      "sa saradnicima"
+     ],
+     "a": 0,
+     "e": "'zahvaliti' (teşekkür etmek) kişiyi dativ, sebebi 'na + lokativ' ile alır: zahvalio je saradnicima na trudu 'çalışanlara emekleri için teşekkür etti'. Türkçedeki 'birine teşekkür etmek' dativle örtüşür. 'saradnike' akuzativ, 'saradnika' genitiv, 'saradnici' yalın çoğuldur; 'sa saradnicima' birliktelik bildirir ve 'çalışanlarla birlikte teşekkür etti' gibi yanlış bir anlam kurar. Önceki 'svim' de dativ çoğuldur.",
+     "l": 1
+    },
+    {
+     "q": "Nakon dugog razmišljanja, odlučio se odreći ---- na nasljedstvo u korist svoje sestre.",
+     "o": [
+      "pravo",
+      "prava",
+      "pravu",
+      "pravom",
+      "o pravu"
+     ],
+     "a": 1,
+     "e": "'odreći se' (bir şeyden vazgeçmek) genitiv yönetir: odreći se prava 'haktan vazgeçmek'. Türkçedeki '-den vazgeçmek' ayrılma hâli bu kuralla örtüşür. 'pravo' yalın/akuzativ, 'pravu' dativ/lokativ, 'pravom' instrumentaldir; 'o pravu' hakkında konuşmak anlamına gelir. Aynı grupta bojati se, sjećati se, stidjeti se gibi genitiv yöneten dönüşlü fiiller vardır; bunları tek liste hâlinde ezberleyin.",
+     "l": 2
+    },
+    {
+     "q": "Kompanijom ---- već dvadeset godina ista porodica.",
+     "o": [
+      "vodi",
+      "posjeduje",
+      "kontroliše",
+      "upravlja",
+      "nadgleda"
+     ],
+     "a": 3,
+     "e": "Boşluktan önceki 'Kompanijom' instrumental hâldedir; bu hâli yöneten fiil 'upravljati'dır (yönetmek): upravljati kompanijom. 'voditi', 'posjedovati', 'kontrolisati' ve 'nadgledati' anlamca uygun görünse de akuzativ nesne ister (vodi kompaniju, posjeduje kompaniju). Bu tip soruda boşluk fiildir ve doğru cevabı ismin hâl eki belirler; önce eki okuyup sonra fiili seçin.",
+     "l": 3
+    },
+    {
+     "q": "Tokom ispita studenti se smiju koristiti samo ----.",
+     "o": [
+      "rječnik",
+      "rječnika",
+      "rječnikom",
+      "rječniku",
+      "s rječnikom"
+     ],
+     "a": 2,
+     "e": "'koristiti se' (bir şeyden yararlanmak) dönüşlü biçimiyle instrumental yönetir: koristiti se rječnikom 'sözlük kullanmak'. 'se' olmadan aynı anlam akuzativle verilir (koristiti rječnik); cümlede 'se' bulunduğu için instrumental gerekir. 'rječnika' genitiv, 'rječniku' dativ/lokativdir; 's rječnikom' birliktelik bildiren edatlı yapıdır ve bu fiille kullanılmaz.",
+     "l": 2
+    },
+    {
+     "q": "---- novoj metodi, učenici su brže savladali gradivo.",
+     "o": [
+      "Uprkos",
+      "Nasuprot",
+      "Tokom",
+      "Umjesto",
+      "Zahvaljujući"
+     ],
+     "a": 4,
+     "e": "Yeni yöntem sayesinde öğrenciler konuyu daha hızlı kavradılar: olumlu neden ilişkisi. 'Zahvaljujući' (sayesinde) dativ yönetir ve 'novoj metodi' dativ biçimdedir. 'Uprkos' ve 'Nasuprot' da dativ alır ama karşıtlık bildirir ve anlamı bozar; 'Tokom' ve 'Umjesto' genitiv ister (tokom nove metode), bu yüzden biçim de uymaz. Edat sorularında anlamı ve hâl ekini birlikte denetleyin.",
+     "l": 1
+    },
+    {
+     "q": "Ova knjiga govori ---- ratu i životu običnih ljudi u opkoljenom gradu.",
+     "o": [
+      "od",
+      "kroz",
+      "iz",
+      "bez",
+      "o"
+     ],
+     "a": 4,
+     "e": "'govoriti o + lokativ' (hakkında konuşmak, anlatmak) temel bir yönetimdir: govori o ratu 'savaşı anlatıyor'. Boşluktan sonraki 'ratu' dativ/lokativ biçimidir; 'od', 'iz' ve 'bez' genitiv (rata), 'kroz' akuzativ (rat) ister, bu yüzden hiçbiri biçimce uymaz. Aynı kalıp pisati, razmišljati, pričati, sanjati fiilleriyle de kullanılır. Ölçülen beceri: edat seçimi ve hâl uyumu.",
+     "l": 1
+    },
+    {
+     "q": "Kad uđem u stan, odmah stavim ključeve ---- da ih ne bih tražio ujutro.",
+     "o": [
+      "na stolu",
+      "za stolom",
+      "na sto",
+      "stolu",
+      "pod stolom"
+     ],
+     "a": 2,
+     "e": "'staviti' (koymak) bir nesneyi bir yere doğru hareket ettirmektir; 'kamo?' sorusuna cevap veren yön ifadesi 'na + akuzativ' ister: stavim ključeve na sto 'anahtarları masaya koyarım'. 'na stolu', 'za stolom' ve 'pod stolom' konum (gdje?) bildirir ve 'staviti' ile kullanılmaz; 'stolu' edatsız dativtir. Kural: hareket ve yerleştirme → A, bulunma → L/I.",
+     "l": 2
+    },
+    {
+     "q": "Novi učenik brzo je stekao prijatelje ---- ostalom djecom u razredu.",
+     "o": [
+      "među",
+      "između",
+      "kod",
+      "pored",
+      "iz"
+     ],
+     "a": 0,
+     "e": "'među' (arasında) konum bildirirken instrumental yönetir: među ostalom djecom 'diğer çocuklar arasında'. 'djeca' dişil tekil gibi çekimlenen bir topluluk ismidir; instrumental biçimi 'djecom', sıfatı 'ostalom'dur. 'između', 'kod', 'pored' ve 'iz' genitiv ister (između ostale djece), bu yüzden biçim uymaz. Ölçülen beceri: anlamı yakın edatları hâl ekinden ayırt etmek.",
+     "l": 2
+    },
+    {
+     "q": "Supu u ovoj porodici svi jedu drvenom ----.",
+     "o": [
+      "kašikom",
+      "s kašikom",
+      "kašiku",
+      "kašike",
+      "na kašiku"
+     ],
+     "a": 0,
+     "e": "Araç bildiren isim Boşnakçada edatsız instrumental hâldedir: jesti kašikom 'kaşıkla yemek'. Önündeki sıfat 'drvenom' da instrumentaldir ve doğru biçimi doğrular. 's kašikom' birliktelik bildiren yapıdır ve Türkçenin tek '-le' ekinin aktarımından doğan tipik bir hatadır. 'kašiku' akuzativ, 'kašike' genitiv/yalın çoğul, 'na kašiku' yön bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Cijelo ljeto provela je u Neumu ---- roditeljima i mlađim bratom.",
+     "o": [
+      "kod",
+      "od",
+      "s",
+      "iz",
+      "bez"
+     ],
+     "a": 2,
+     "e": "Birliktelik (kiminle?) 's/sa + instrumental' ile verilir: s roditeljima i mlađim bratom 'anne babası ve küçük kardeşiyle'. Boşluktan sonraki isimler instrumentaldir. 'kod', 'od', 'iz' ve 'bez' genitiv yönetir (kod roditelja 'anne babasının yanında'); hem biçim hem anlam uymaz. Araçta edat kullanılmaz (pišem olovkom), birliktelikte ise 's/sa' zorunludur; iki yapıyı karıştırmayın.",
+     "l": 1
+    },
+    {
+     "q": "Na ovom spratu nalazi se dvadeset dva ----.",
+     "o": [
+      "stanova",
+      "stana",
+      "stanovi",
+      "stanu",
+      "stane"
+     ],
+     "a": 1,
+     "e": "Bileşik sayılarda ismin biçimini son rakam belirler: 21 → tekil (dvadeset jedan stan), 22–24 → 2–4 biçimi (dvadeset dva stana), 25 ve üzeri → çoğul genitiv (dvadeset pet stanova). 'dvadeset' kelimesine bakıp çoğul genitiv seçmek tipik bir tuzaktır. 'stanovi' yalın çoğul, 'stanu' dativ/lokativ, 'stane' akuzativ çoğuldur. Bu yapıda fiil tekil kalabilir: nalazi se.",
+     "l": 3
+    },
+    {
+     "q": "Većina ---- podržala je prijedlog o izgradnji nove bolnice.",
+     "o": [
+      "građana",
+      "građani",
+      "građanima",
+      "građanin",
+      "građane"
+     ],
+     "a": 0,
+     "e": "'većina' (çoğunluk) miktar bildirir ve sayılabilir isimle çoğul genitiv ister: većina građana 'vatandaşların çoğunluğu'. Fiil 'većina' ile uyuşur ve dişil tekil olur: podržala je. 'građani' yalın çoğul, 'građanima' dativ/lokativ/instrumental çoğul, 'građanin' tekil yalın, 'građane' akuzativ çoğuldur. Aynı kural mnogo, malo, nekoliko, puno için de geçerlidir.",
+     "l": 1
+    },
+    {
+     "q": "Na konferenciji ---- osam stručnjaka iz cijelog regiona.",
+     "o": [
+      "je govorilo",
+      "je govorio",
+      "je govorila",
+      "su govorile",
+      "će govorio"
+     ],
+     "a": 0,
+     "e": "5 ve üzeri sayılar ve miktar sözcükleriyle kurulan özne, standart dilde çoğunlukla tekil nötr fiil alır: govorilo je osam stručnjaka 'sekiz uzman konuştu'. 'je govorio' eril tekil, 'je govorila' dişil tekildir ve sayıyla uyuşmaz; 'su govorile' dişil çoğuldur, oysa 'stručnjak' erildir; 'će govorio' ise gelecek yardımcısıyla ortacı yanlış birleştirir. Ölçülen beceri: sayı-fiil uyumu.",
+     "l": 3
+    },
+    {
+     "q": "Imamo jako malo ---- do polaska aviona, pa moramo požuriti.",
+     "o": [
+      "vrijeme",
+      "vremenu",
+      "vremenom",
+      "vremenima",
+      "vremena"
+     ],
+     "a": 4,
+     "e": "'malo' ve 'mnogo' sayılamayan isimlerle tekil genitiv ister: malo vremena 'az zaman', mnogo vode 'çok su'. Sayılabilir isimlerde ise çoğul genitiv gelir (malo ljudi). 'vrijeme' yalın/akuzativ, 'vremenu' dativ/lokativ, 'vremenom' instrumental, 'vremenima' çoğul biçimdir. Türkçede 'az zamanımız var' yapısında ek bulunmadığı için Türk öğrenciler sıkça yalın biçimi seçer.",
+     "l": 1
+    },
+    {
+     "q": "Do kraja semestra ostale su nam još samo dvije ----.",
+     "o": [
+      "sedmica",
+      "sedmicama",
+      "sedmicu",
+      "sedmice",
+      "sedmici"
+     ],
+     "a": 3,
+     "e": "2, 3, 4 sayıları (dişilde 'dvije') sonrası isim tekil genitive benzeyen biçimde gelir: dvije sedmice 'iki hafta'. 'sedmica' burada çoğul genitiv olarak okunur ve 5 ve üzeri sayılarla kullanılır (pet sedmica); 'sedmicama' çoğul dativ/lokativ, 'sedmicu' akuzativ, 'sedmici' dativ/lokativdir. Fiilin 'ostale su' (dişil çoğul) olması da 2–4 yapısıyla uyumludur.",
+     "l": 2
+    },
+    {
+     "q": "Dok je otac ---- večeru, djeca su gledala crtani film.",
+     "o": [
+      "spremio",
+      "spremi",
+      "spremati",
+      "spremao",
+      "spremiti"
+     ],
+     "a": 3,
+     "e": "'dok' (-ken) eşzamanlı ve süren iki eylemi bağlar; süreç bildirdiği için bitmemiş görünüş gerekir: dok je otac spremao večeru 'baba akşam yemeğini hazırlarken'. 'spremio' bitmiş görünüştür ve tamamlanmış sonucu bildirir, eşzamanlılıkla çelişir; 'spremi' şimdiki/emir biçimidir; mastarlar 'je' yardımcı fiiliyle birleşmez. Görünüş seçiminde bağlaç güçlü bir ipucudur.",
+     "l": 2
+    },
+    {
+     "q": "Dok smo živjeli u Tuzli, baka nas je ---- svake nedjelje.",
+     "o": [
+      "posjetila",
+      "posjećivala",
+      "posjeti",
+      "posjetiti",
+      "posjećivati"
+     ],
+     "a": 1,
+     "e": "'svake nedjelje' (her pazar) geçmişteki düzenli bir alışkanlığı bildirir; tekrar eden eylem bitmemiş görünüş ister: posjećivala nas je 'bizi ziyaret ederdi'. 'posjetila' bitmiş görünüştür ve tek seferlik ziyareti anlatır; 'posjeti' şimdiki/emir biçimi, 'posjetiti' ve 'posjećivati' mastardır ve 'je' ile perfekt kurmaz. Sıklık zarfları (često, obično, svaki dan) bitmemiş görünüşü çağırır.",
+     "l": 2
+    },
+    {
+     "q": "Nazvat ću te čim ---- na aerodrom u Sarajevu.",
+     "o": [
+      "stižem",
+      "ću stići",
+      "sam stigao",
+      "stizati",
+      "stignem"
+     ],
+     "a": 4,
+     "e": "'čim' (-ır -maz) yan cümlesinde gelecekte tamamlanacak eylem bitmiş fiilin şimdiki zamanıyla ya da futur II ile verilir: čim stignem 'varır varmaz'. Bu yan cümlede futur I ('ću stići') kullanılmaz; Türk öğrencilerin sık hatasıdır. 'stižem' bitmemiş şimdiki zamandır ve süreç bildirir; 'sam stigao' geçmiştir, ana cümledeki 'nazvat ću' ile çelişir; 'stizati' mastardır.",
+     "l": 2
+    },
+    {
+     "q": "Poštovani putnici, molimo vas, ne ---- vrata dok se voz potpuno ne zaustavi.",
+     "o": [
+      "otvarajte",
+      "otvorite",
+      "otvoriti",
+      "otvaranje",
+      "otvorili"
+     ],
+     "a": 0,
+     "e": "Olumsuz emirde Boşnakçada bitmemiş görünüş kullanılır: ne otvarajte vrata 'kapıları açmayın'. Bitmiş fiilin olumsuz emri ('ne otvorite') standart dilde kurulmaz; aynı anlam 'nemojte otvarati/otvoriti' ile de verilebilir. 'otvoriti' mastar, 'otvaranje' isim, 'otvorili' ortaçtır. 'dok se ... ne zaustavi' yan cümlesinde ise bitmiş fiil gelir, çünkü eylemin bitiş noktası (-ene kadar) bildirilir.",
+     "l": 3
+    },
+    {
+     "q": "Ostat ćemo u kafiću dok kiša ne ----.",
+     "o": [
+      "prestaje",
+      "prestala",
+      "prestati",
+      "prestajati",
+      "prestane"
+     ],
+     "a": 4,
+     "e": "'dok ne' (-ene kadar) bir eylemin bitiş noktasını bildirir ve bitmiş fiilin şimdiki zamanını ister: dok kiša ne prestane 'yağmur dinene kadar'. 'prestaje' bitmemiş görünüştür ve süreç bildirir; 'prestala' ortaçtır ve yardımcı fiil olmadan yüklem olamaz; 'prestati' ve 'prestajati' mastardır. Türkçede olumlu '-ene kadar' Boşnakçada olumsuz 'ne' ile kurulur; bu da sık yapılan bir hatadır.",
+     "l": 3
+    },
+    {
+     "q": "Ako sutra ---- slobodnog vremena, pomoći ću ti oko selidbe.",
+     "o": [
+      "budem imao",
+      "ću imati",
+      "sam imao",
+      "bih imao",
+      "imati"
+     ],
+     "a": 0,
+     "e": "Gelecekteki gerçek koşulu bildiren 'ako' yan cümlesinde futur I kullanılmaz; 'imati' fiilinin bitmiş çifti olmadığı için futur II tercih edilir: ako budem imao 'olursa'. 'ću imati' Türkçedeki '-ecek' yapısının hatalı aktarımıdır; 'sam imao' geçmiş, 'bih imao' gerçek dışı koşul kipidir; 'imati' mastardır. Bu cümle 'ako imam vremena' biçiminde de doğru kurulabilir.",
+     "l": 2
+    },
+    {
+     "q": "Kad bih znao njen broj telefona, odmah bih je ----.",
+     "o": [
+      "nazvat",
+      "nazovem",
+      "nazvao",
+      "zovem",
+      "nazvati"
+     ],
+     "a": 2,
+     "e": "'Kad bih znao' (bilseydim) şimdiye ait gerçek dışı ya da olası koşuldur; ana cümlede kondicional kurulur: bih + -l ortacı → bih je nazvao 'onu arardım'. 'nazvat' kısaltılmış mastardır ve yalnız 'ću' ile futur kurar; 'nazovem' ve 'zovem' şimdiki zamandır; 'nazvati' mastardır ve 'bih' ile birleşmez. Kondicional her zaman bih/bi/bismo/biste + -l ortacından oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Kada bi vlada ---- više novca u obrazovanje, rezultati učenika bili bi bolji.",
+     "o": [
+      "uložio",
+      "uložila",
+      "uložili",
+      "uloži",
+      "uložiti"
+     ],
+     "a": 1,
+     "e": "Kondicionalde -l ortacı özneyle cins ve sayıca uyuşur. 'vlada' (hükümet) dişil tekildir; bu yüzden 'bi uložila' gerekir: 'hükümet eğitime daha çok para yatırsaydı'. 'uložio' eril, 'uložili' çoğuldur; 'uloži' şimdiki zaman, 'uložiti' mastardır ve 'bi' ile birleşmez. Türkçede fiil cins bildirmediği için ortaç ekini özneye uydurmak Türk öğrencilerin sık atladığı bir noktadır.",
+     "l": 2
+    },
+    {
+     "q": "Mi ---- rado došli na vašu svadbu, ali tog vikenda smo na putu.",
+     "o": [
+      "bi",
+      "biste",
+      "bih",
+      "bismo",
+      "smo"
+     ],
+     "a": 3,
+     "e": "Kibar ve gerçekleşmeyecek bir isteği bildiren kondicionalde yardımcı biçim özneye göre çekimlenir: ja bih, ti bi, on bi, mi bismo, vi biste, oni bi. Özne 'mi' olduğu için 'bismo došli' 'memnuniyetle gelirdik' doğrudur. 'bi' 2./3. kişi, 'biste' 2. çoğul, 'bih' 1. tekil biçimdir; 'smo' ise perfekt kurar ve 'geldik' anlamına gelir, cümlenin devamıyla çelişir.",
+     "l": 1
+    },
+    {
+     "q": "Keşke bize daha önce haber verseydin. — Bu cümlenin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Javio si nam ranije.",
+      "Javit ćeš nam ranije.",
+      "Kad nam javiš ranije, doći ćemo.",
+      "Nisi nam morao ranije javiti.",
+      "Da si nam barem ranije javio."
+     ],
+     "a": 4,
+     "e": "Türkçedeki 'keşke ... -seydin' geçmişe yönelik gerçekleşmemiş bir dilek bildirir; Boşnakçada 'da + perfekt' ve pekiştirici 'barem/bar' ile kurulur: Da si nam barem ranije javio. 'Javio si nam ranije' gerçekleşmiş olayı, 'Javit ćeš' geleceği bildirir; 'Kad nam javiš' gerçek koşuldur; 'Nisi morao' ise 'gerek yoktu' anlamına gelir. Çeviride kipi (dilek) korumak gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Nova gradska biblioteka ---- prošlog mjeseca u starom dijelu grada.",
+     "o": [
+      "otvoren je",
+      "otvorena je",
+      "otvoreno je",
+      "otvorila je",
+      "otvorene su"
+     ],
+     "a": 1,
+     "e": "Kütüphane kendini açmaz, açılmıştır; edilgen yapı biti + trpni pridjev ile kurulur ve ortaç özneyle uyuşur. 'biblioteka' dişil tekildir: otvorena je 'açıldı'. 'otvoren' eril, 'otvoreno' nötr, 'otvorene' dişil çoğuldur; 'otvorila je' etkendir ve 'kütüphane (bir şeyi) açtı' anlamı verir, nesne ister. Edilgen sorularında önce öznenin cinsini ve sayısını belirleyin.",
+     "l": 1
+    },
+    {
+     "q": "U ovoj regiji ---- najkvalitetniji med u cijeloj zemlji.",
+     "o": [
+      "proizvode se",
+      "proizvodi se",
+      "proizvodi ga",
+      "proizveden",
+      "proizvoditi"
+     ],
+     "a": 1,
+     "e": "Eylemi yapan belirtilmediğinde Boşnakçada sık kullanılan edilgen yapı dönüşlü edilgendir: se + 3. kişi fiil. Özne 'med' eril tekildir, bu yüzden fiil de tekil olur: proizvodi se 'üretilir'. 'proizvode se' çoğuldur ve özneyle uyuşmaz; 'proizvodi ga' etken yapıdır ve özne ister; 'proizveden' yardımcı fiilsiz bir ortaçtır; 'proizvoditi' mastardır. Dönüşlü edilgen genel gerçekleri anlatmak için idealdir.",
+     "l": 2
+    },
+    {
+     "q": "Svi ugovori su ---- prije početka radova.",
+     "o": [
+      "potpisan",
+      "potpisane",
+      "potpisani",
+      "potpisana",
+      "potpisali"
+     ],
+     "a": 2,
+     "e": "Özne 'svi ugovori' (bütün sözleşmeler) eril çoğuldur; edilgen ortaç da eril çoğul olmalıdır: su potpisani 'imzalandı'. 'potpisan' eril tekil, 'potpisane' dişil çoğul, 'potpisana' dişil tekil ya da nötr çoğuldur. 'potpisali' etken ortaçtır ve 'sözleşmeler (bir şeyi) imzaladı' gibi anlamsız bir cümle kurar. Edilgende '-n/-t' ortacını, etken perfektte '-l' ortacını arayın.",
+     "l": 2
+    },
+    {
+     "q": "---- sve ispite, studenti su otišli da proslave kraj semestra.",
+     "o": [
+      "Polažući",
+      "Položiti",
+      "Položen",
+      "Položili",
+      "Položivši"
+     ],
+     "a": 4,
+     "e": "Geçmiş zarf-fiil (glagolski prilog prošli) bitmiş fiilden '-vši' ile kurulur ve ana eylemden önce tamamlanmış eylemi bildirir: Položivši sve ispite 'bütün sınavları geçtikten sonra'. 'Polažući' şimdiki zarf-fiildir ve eşzamanlılık bildirir (sınavlara girerken kutlamaya gitmek mantıksızdır); 'Položiti' mastar, 'Položen' edilgen ortaç, 'Položili' yardımcı fiilsiz ortaçtır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisinde zarf-fiil YANLIŞ kullanılmıştır?",
+     "o": [
+      "Čitajući pismo, Lejla je počela plakati.",
+      "Vrativši se kući, otac je odmah zaspao.",
+      "Ušavši u sobu, primijetila je otvoren prozor.",
+      "Slušajući muziku, brat je pisao zadaću.",
+      "Čitajući pismo, suze su joj potekle niz lice."
+     ],
+     "a": 4,
+     "e": "Zarf-fiilin öznesi ana cümlenin öznesiyle aynı olmalıdır. 'Čitajući pismo, suze su joj potekle' cümlesinde mektubu okuyan kadındır, ana cümlenin öznesi ise 'suze' (gözyaşları); gözyaşları mektup okuyamaz, bu yüzden yapı hatalıdır. Doğrusu: Dok je čitala pismo, suze su joj potekle. Diğer cümlelerde zarf-fiil ile ana yüklem aynı kişiye (Lejla, otac, ona, brat) aittir.",
+     "l": 3
+    },
+    {
+     "q": "Kolege ---- sam poslao izvještaj još mi nisu odgovorile.",
+     "o": [
+      "koje",
+      "koji",
+      "kojih",
+      "kojima",
+      "čije"
+     ],
+     "a": 3,
+     "e": "İlgi zamiri öncülle (kolege: dişil çoğul) cins-sayı, yan cümledeki görevle hâlce uyuşur. Yan cümlede meslektaşlar rapor gönderilen kişilerdir, yani dolaylı nesne: 'poslati nekome' dativ ister → kojima 'rapor gönderdiğim meslektaşlar'. 'koje' akuzativ (ya da yalın dişil çoğul), 'koji' yalın eril, 'kojih' genitiv çoğuldur; 'čije' iyelik bildirir ve ardından sahip olunan isim ister.",
+     "l": 2
+    },
+    {
+     "q": "To je upravo onaj problem o ---- smo razgovarali na prošlom sastanku.",
+     "o": [
+      "koji",
+      "kojeg",
+      "kojim",
+      "kojem",
+      "kojoj"
+     ],
+     "a": 3,
+     "e": "'razgovarati o + lokativ' (hakkında konuşmak) kalıbında ilgi zamiri de lokativ hâle girer; öncül 'problem' eril tekildir: o kojem 'hakkında konuştuğumuz'. 'koji' yalın, 'kojeg' akuzativ/genitiv, 'kojim' instrumental biçimdir; 'kojoj' dişil dativ/lokativdir ve öncülle cinsiyet bakımından uyuşmaz. Edatlı ilgi yan cümlelerinde edatın yönettiği hâli doğrudan zamire uygulayın.",
+     "l": 1
+    },
+    {
+     "q": "Ovo je knjiga bez ---- ne bih mogao napisati diplomski rad.",
+     "o": [
+      "koju",
+      "kojoj",
+      "kojom",
+      "koje",
+      "koja"
+     ],
+     "a": 3,
+     "e": "'bez' (-sız, olmadan) edatı genitiv yönetir; öncül 'knjiga' dişil tekil olduğundan genitiv biçimi 'koje'dir: knjiga bez koje 'onsuz ... yazamayacağım kitap'. 'koju' akuzativ, 'kojoj' dativ/lokativ, 'kojom' instrumental, 'koja' yalın hâldir. Dikkat: 'koje' aynı zamanda dişil çoğul yalın/akuzativ biçimidir; burada tekil genitiv olarak okunduğunu edat belirler.",
+     "l": 3
+    },
+    {
+     "q": "Upoznao sam profesora ---- je kćerka moja kolegica s fakulteta.",
+     "o": [
+      "čiji",
+      "čija",
+      "čije",
+      "čijeg",
+      "kojeg"
+     ],
+     "a": 1,
+     "e": "İyelik ilgi zamiri 'čiji' sahibe (profesor) değil, sahip olunan isme uyar. Sahip olunan 'kćerka' dişil tekil ve yan cümlede öznedir (yalın): čija je kćerka 'kızı ... olan profesör'. 'čiji' eril, 'čije' dişil çoğul/genitiv, 'čijeg' eril akuzativ/genitiv biçimidir; 'kojeg' iyelik bildirmez. Türk öğrenciler zamiri çoğunlukla öncüle (profesor, eril) uydurarak hata yapar.",
+     "l": 3
+    },
+    {
+     "q": "Sve ---- je rekao na sastanku kasnije se pokazalo tačnim.",
+     "o": [
+      "koje",
+      "koji",
+      "kojeg",
+      "što",
+      "čije"
+     ],
+     "a": 3,
+     "e": "'sve, nešto, ništa, ono' gibi belirsiz ve nötr zamirlerden sonra ilgi zamiri olarak çekimsiz 'što' kullanılır: sve što je rekao 'söylediği her şey'. 'koje', 'koji' ve 'kojeg' belirli bir isim öncülü bekler; 'čije' iyelik bildirir. Bu kuralı, bütün bir cümleye gönderme yapan 'što' ile birlikte öğrenin (..., što me iznenadilo). Ölçülen beceri: ilgi zamiri seçimi.",
+     "l": 2
+    },
+    {
+     "q": "Da li ---- pokazao novi stan? (Anlam: Sen ona, yani erkek kardeşine, daireyi gösterdin mi?)",
+     "o": [
+      "si mu ga",
+      "mu si ga",
+      "si ga mu",
+      "ga si mu",
+      "mu ga si"
+     ],
+     "a": 0,
+     "e": "Kısa biçimler (klitikler) sabit bir sırayla dizilir: yardımcı fiil (si) – dativ (mu) – akuzativ (ga). Bu yüzden doğru sıra 'si mu ga'dır: Da li si mu ga pokazao? Diğer dizilişler kuralı bozar: dativ yardımcı fiilden önce gelemez, akuzativ dativden önce gelmez. Tek istisna 3. tekil 'je'dir; o dizinin en sonuna geçer (on mu ga je pokazao). Klitik sırası C1 düzeyinin tipik tuzaklarındandır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisinde kısa biçimlerin (klitiklerin) sırası doğrudur?",
+     "o": [
+      "Profesor ga nam je objasnio dva puta.",
+      "Profesor je nam ga objasnio dva puta.",
+      "Profesor nam je ga objasnio dva puta.",
+      "Profesor nam ga je objasnio dva puta.",
+      "Nam ga je profesor objasnio dva puta."
+     ],
+     "a": 3,
+     "e": "Klitikler cümlenin ikinci sırasına yerleşir ve dativ – akuzativ – je sırasını izler: Profesor nam ga je objasnio 'profesör onu bize iki kez açıkladı'. 'ga nam' akuzativi dativin önüne alır; 'je nam ga' ve 'nam je ga' 3. tekil 'je'yi dizinin sonundan çıkarır; 'Nam ga je profesor' cümlesi ise klitikle başlar, oysa klitik cümlenin ilk sözcüğü olamaz.",
+     "l": 3
+    },
+    {
+     "q": "— Kofer ti izgleda jako težak. Da ---- pomognem?",
+     "o": [
+      "te",
+      "tebe",
+      "ga",
+      "ih",
+      "ti"
+     ],
+     "a": 4,
+     "e": "'pomoći' (yardım etmek) fiili dativ yönetir; 2. tekil kişinin kısa dativ biçimi 'ti'dir: Da ti pomognem? 'Sana yardım edeyim mi?'. 'te' ve 'tebe' akuzativ/genitiv biçimleridir; 'ga' ve 'ih' akuzativdir ve hem kişi hem hâl bakımından uymaz. Türkçedeki 'sana yardım etmek' de yönelme hâli kullandığı için kural kolay hatırlanır; kısa biçimin ikinci sırada durduğuna dikkat edin.",
+     "l": 1
+    },
+    {
+     "q": "Rezultati istraživanja ---- na to da se broj korisnika interneta udvostručio.",
+     "o": [
+      "zavise",
+      "sastoje se",
+      "ukazuju",
+      "bave se",
+      "nalaze se"
+     ],
+     "a": 2,
+     "e": "'ukazivati na + akuzativ' (işaret etmek, göstermek) akademik metinlerde sonuçları sunmak için kullanılan temel fiildir: rezultati ukazuju na to da ... 'sonuçlar ... olduğuna işaret ediyor'. 'zavisiti' ve 'sastojati se' 'od' ister; 'baviti se' instrumental yönetir; 'nalaziti se' mekân bildirir. Hepsi çoğul olduğu için uyum değil, edat ve anlam belirleyicidir.",
+     "l": 2
+    },
+    {
+     "q": "Turizam je posljednjih godina značajno ---- razvoju lokalne privrede.",
+     "o": [
+      "doprinio",
+      "uticao",
+      "zavisio",
+      "donio",
+      "dodao"
+     ],
+     "a": 0,
+     "e": "'doprinijeti + dativ' (katkıda bulunmak) akademik bir eşdizimdir: turizam je doprinio razvoju 'turizm kalkınmaya katkıda bulundu'; 'razvoju' dativ biçimdedir. 'uticati' anlamca yakın ama 'na + akuzativ' ister (uticao na razvoj); 'zavisiti' 'od' ister; 'donijeti' (getirmek) ve 'dodati' (eklemek) akuzativ nesne alır ve dativle anlam kurmaz. Fiili edatıyla birlikte öğrenin.",
+     "l": 2
+    },
+    {
+     "q": "Dugotrajan nedostatak padavina mogao bi ---- do ozbiljne nestašice vode.",
+     "o": [
+      "uzrokovati",
+      "izazvati",
+      "pružiti",
+      "dati",
+      "dovesti"
+     ],
+     "a": 4,
+     "e": "Boşluktan sonraki 'do + genitiv' kalıbını yalnız 'dovesti' tamamlar: dovesti do nestašice 'kıtlığa yol açmak'. 'uzrokovati' ve 'izazvati' anlamca çok yakındır ama doğrudan akuzativ nesne alır (izazvati nestašicu); 'do' ile kullanılmaz. 'pružiti' (sunmak) ve 'dati' (vermek) anlamca uymaz. Bu soru, anlamın yetmediği, sözdizimin cevabı belirlediği tipik bir C1 kelime sorusudur.",
+     "l": 3
+    },
+    {
+     "q": "Ispitna komisija se ---- od pet članova različitih fakulteta.",
+     "o": [
+      "zasniva",
+      "bavi",
+      "sastoji",
+      "oslanja",
+      "odnosi"
+     ],
+     "a": 2,
+     "e": "'sastojati se od + genitiv' (-den oluşmak) bir bütünün parçalarını bildirir: komisija se sastoji od pet članova 'kurul beş üyeden oluşur'. 'zasnivati se' ve 'oslanjati se' 'na' ister (-e dayanmak); 'baviti se' instrumental yönetir (ilgilenmek); 'odnositi se na' (ilgili olmak) de 'na' ister. Boşluktan sonraki 'od' edatı doğru fiili tek başına seçtirir.",
+     "l": 2
+    },
+    {
+     "q": "Vlada je preduzela niz mjera kako bi ublažila posljedice ekonomske krize. — 'ublažila' fiiline anlamca en yakın fiil hangisidir?",
+     "o": [
+      "pogoršala",
+      "smanjila",
+      "izazvala",
+      "istražila",
+      "objavila"
+     ],
+     "a": 1,
+     "e": "'ublažiti' (hafifletmek, yumuşatmak) olumsuz bir şeyin etkisini azaltmak demektir; en yakın karşılığı 'smanjiti'dir (azaltmak). 'pogoršati' (kötüleştirmek) ters anlamdadır; 'izazvati' (yol açmak) sonuç üretmeyi bildirir; 'istražiti' (araştırmak) ve 'objaviti' (yayımlamak) akademik bağlamda akla yatkın ama anlamca ilgisizdir. 'kako bi' amaç bağlacı da olumlu bir hedefe işaret eder.",
+     "l": 2
+    },
+    {
+     "q": "Ovaj podatak je ključan za razumijevanje cijelog problema. — 'ključan' sözcüğüne anlamca en yakın ifade hangisidir?",
+     "o": [
+      "potpuno nevažan",
+      "od presudne važnosti",
+      "teško razumljiv",
+      "nedavno objavljen",
+      "sasvim netačan"
+     ],
+     "a": 1,
+     "e": "'ključan' (anahtar, kilit, belirleyici) mecazi anlamda bir şeyin anlaşılması için vazgeçilmez olanı anlatır; en yakın karşılık 'od presudne važnosti'dir (belirleyici önemde). 'potpuno nevažan' tam zıt anlamdadır; 'teško razumljiv', 'nedavno objavljen' ve 'sasvim netačan' bağlama uyabilecek ama 'ključan'ın anlamını vermeyen tarafsız ya da olumsuz niteliklerdir.",
+     "l": 1
+    },
+    {
+     "q": "Nakon zatvaranja najveće fabrike u gradu zabilježen je nagli ---- broja nezaposlenih.",
+     "o": [
+      "pad",
+      "porast",
+      "ulaz",
+      "uzrok",
+      "pristup"
+     ],
+     "a": 1,
+     "e": "Büyük fabrikanın kapanması işsiz sayısını artırır; bu yüzden 'nagli porast broja nezaposlenih' (işsiz sayısında ani artış) mantıklıdır. 'pad' (düşüş) karşıt anlamdadır ve sonuç ilişkisine ters düşer; 'ulaz' (giriş), 'uzrok' (neden) ve 'pristup' (erişim, yaklaşım) 'broja' ile anlamlı bir eşdizim kurmaz. 'porast/pad + genitiv' veri anlatan akademik metinlerin temel kalıbıdır.",
+     "l": 1
+    },
+    {
+     "q": "Cijene energije su se udvostručile; ---- mnoge porodice štede na grijanju.",
+     "o": [
+      "stoga",
+      "međutim",
+      "iako",
+      "naprotiv",
+      "dok"
+     ],
+     "a": 0,
+     "e": "İlk cümle neden, ikincisi sonuçtur: enerji fiyatları ikiye katlandı, bu yüzden birçok aile ısınmadan tasarruf ediyor. Sonuç bildiren 'stoga' (bu nedenle) ilişkiyi doğru kurar. 'međutim' (ancak) ve 'naprotiv' (aksine) karşıtlık bildirir; 'iako' (-e rağmen) yan cümle başlatır ve noktalı virgülden sonra kullanılmaz; 'dok' (oysa) iki farklı durumu karşılaştırır.",
+     "l": 1
+    },
+    {
+     "q": "Plan je na papiru izgledao savršeno. ----, u praksi se pokazao potpuno neizvodljivim.",
+     "o": [
+      "Stoga",
+      "Međutim",
+      "Na primjer",
+      "Zbog toga",
+      "Osim toga"
+     ],
+     "a": 1,
+     "e": "Kâğıt üzerinde mükemmel görünen plan uygulamada imkânsız çıkmıştır: beklentiye ters bir sonuç. Cümleler arası karşıtlık 'Međutim' (ancak, fakat) ile kurulur. 'Stoga' ve 'Zbog toga' (bu yüzden) neden-sonuç bildirir; 'Na primjer' (örneğin) örnek verir; 'Osim toga' (bunun yanı sıra) aynı yönde ek bilgi ekler. Bağlaç sorusunda iki cümlenin ilişkisini önce Türkçe adlandırın.",
+     "l": 1
+    },
+    {
+     "q": "Ovaj stan je samo pet minuta od centra. ----, ima veliku terasu i podzemnu garažu.",
+     "o": [
+      "Osim toga",
+      "Ipak",
+      "Naprotiv",
+      "Zato",
+      "Umjesto toga"
+     ],
+     "a": 0,
+     "e": "İkinci cümle daireye dair yeni bir olumlu özellik ekler: merkeze yakın, ayrıca büyük terası ve garajı var. Ekleme bildiren bağlaç 'Osim toga'dır (bunun yanı sıra). 'Ipak' (yine de) ve 'Naprotiv' (aksine) karşıtlık kurar; 'Zato' (bu yüzden) neden-sonuç ilişkisi varmış gibi gösterir; 'Umjesto toga' (bunun yerine) ilk özelliğin olmadığını ima eder. Ölçülen beceri: söylem bağlaçları.",
+     "l": 1
+    },
+    {
+     "q": "Novi zakon nije smanjio birokratiju; ----, procedure su postale još složenije.",
+     "o": [
+      "zato",
+      "na primjer",
+      "naprotiv",
+      "ukratko",
+      "ipak"
+     ],
+     "a": 2,
+     "e": "İlk cümle bir beklentiyi olumsuzlar (bürokrasi azalmadı), ikinci cümle ise durumun tam tersine geliştiğini söyler (işlemler daha da karmaşıklaştı). Olumsuzlanan beklentinin karşıtını getiren bağlaç 'naprotiv'dir (aksine). 'zato' neden-sonuç, 'na primjer' örnek, 'ukratko' özet bildirir; 'ipak' (yine de) iki cümle arasında beklentiye ters bir ilişki ister, burada ise ikinci cümle birinciyi pekiştirir.",
+     "l": 3
+    },
+    {
+     "q": "Ustao je u pet sati ujutro ---- stigao na prvi autobus za Bihać.",
+     "o": [
+      "iako",
+      "kako bi",
+      "jer",
+      "zato što",
+      "dok"
+     ],
+     "a": 1,
+     "e": "Sabah beşte kalkmasının amacı ilk otobüse yetişmektir; amaç 'kako bi / da bi + -l ortacı' ile kurulur: kako bi stigao '-mek için, yetişsin diye'. Boşluktan sonraki 'stigao' ortacı da kondicional yapısını gerektirir. 'iako' tavız, 'jer' ve 'zato što' neden bildirir ve ortaçla tek başına yüklem kuramaz; 'dok' eşzamanlılık ya da karşıtlık bildirir. Ölçülen beceri: amaç yan cümlesi.",
+     "l": 1
+    },
+    {
+     "q": "---- je zazvonio telefon u ponoć, znala je da vijesti nisu dobre.",
+     "o": [
+      "Iako",
+      "Osim",
+      "Čim",
+      "Zato",
+      "Umjesto"
+     ],
+     "a": 2,
+     "e": "'Čim' (-ır -maz, -dığı anda) iki eylemin art arda, hemen gerçekleştiğini bildirir: telefon gece yarısı çalar çalmaz haberlerin iyi olmadığını anladı. 'Iako' (-e rağmen) mantığı bozar; 'Osim' ve 'Umjesto' genitiv yöneten edatlardır ve yan cümle başlatmaz; 'Zato' (bu yüzden) ana cümle başında sonuç bildirir, yan cümle kurmaz. Zaman bağlaçları: kad, čim, dok, nakon što, prije nego što.",
+     "l": 2
+    },
+    {
+     "q": "Ukoliko imate dodatnih pitanja, slobodno nas kontaktirajte. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Ako imate još pitanja, slobodno nam se obratite.",
+      "Iako imate još pitanja, nemojte nam se obraćati.",
+      "Pošto nemate pitanja, ne morate nam se javljati.",
+      "Ako imate pitanja, morate nas posjetiti lično.",
+      "Kad budete imali pitanja, nećemo moći odgovoriti."
+     ],
+     "a": 0,
+     "e": "'Ukoliko' resmî üslupta 'ako' (eğer) ile eş anlamlıdır; 'kontaktirati' ile 'obratiti se nekome' de aynı işlevi görür. Bu yüzden 'Ako imate još pitanja, slobodno nam se obratite' cümlesi anlamı korur. 'Iako' koşulu tavza çevirir; 'Pošto nemate pitanja' öncülü olumsuzlar; 'morate nas posjetiti lično' serbest daveti zorunluluğa dönüştürür; son cümle olumlu daveti olumsuz bir bildirime çevirir.",
+     "l": 2
+    },
+    {
+     "q": "Čim završi fakultet, planira se zaposliti u inostranstvu. — Bu cümlenin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Fakülteyi bitirdi ve hemen yurt dışında çalışmaya başladı.",
+      "Fakülteyi bitirmeden yurt dışında işe girmeyi düşünüyor.",
+      "Fakülteyi bitirir bitirmez yurt dışında işe girmeyi planlıyor.",
+      "Yurt dışında çalıştıktan sonra fakülteyi bitirmeyi planlıyor.",
+      "Fakülteyi bitirse bile yurt dışında çalışmayı düşünmüyor."
+     ],
+     "a": 2,
+     "e": "'Čim završi' bitmiş fiilin şimdiki zamanıyla gelecekte tamamlanacak eylemi bildirir: 'bitirir bitirmez'; 'planira se zaposliti' ise 'işe girmeyi planlıyor' demektir. 'bitirdi ve başladı' zamanı geçmişe kaydırır; 'bitirmeden' sıralamayı bozar; 'çalıştıktan sonra bitirmeyi' olayların sırasını tersine çevirir; 'bitirse bile ... düşünmüyor' olumsuzluk ve tavız ekler. Zaman ve sıra kontrolü çeviri sorusunun anahtarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Toplantıya katılan elli kişiden yalnızca beşi soru sordu. — Bu cümlenin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Pedeset osoba prisustvovalo je sastanku i sve su postavile pitanja.",
+      "Samo pet osoba prisustvovalo je sastanku na kojem je postavljeno pedeset pitanja.",
+      "Od pedeset osoba koje su prisustvovale sastanku, nijedna nije postavila pitanje.",
+      "Od pedeset osoba koje su prisustvovale sastanku, samo je pet postavilo pitanje.",
+      "Na sastanku je postavljeno pet pitanja, a prisustvovalo je pedeset osoba."
+     ],
+     "a": 3,
+     "e": "Doğru çeviri 'elli kişiden' kısmını 'od pedeset osoba', 'yalnızca beşi'ni 'samo je pet' ile verir; 5 ve üzeri sayı özne olduğunda fiil tekil nötrdür: pet je postavilo. 'sve su postavile' herkesin sorduğunu söyler; 'pet osoba prisustvovalo je' sayıların rolünü değiştirir; 'nijedna nije' olumsuzluk ekler; 'postavljeno pet pitanja' ise soru sayısını kişi sayısıyla karıştırır. Sayı-rol eşleşmesini kontrol edin.",
+     "l": 3
+    },
+    {
+     "q": "Amra je na rođendan pozvala ---- najbolju prijateljicu iz djetinjstva. (kendi en iyi arkadaşını)",
+     "o": [
+      "njenu",
+      "njegovu",
+      "svoju",
+      "svoja",
+      "sebe"
+     ],
+     "a": 2,
+     "e": "Sahip cümlenin öznesiyle aynı kişi olduğunda Boşnakçada dönüşlü iyelik zamiri 'svoj' kullanılır ve sahip olunan isme uyar: pozvala je svoju prijateljicu (akuzativ dişil tekil). 'njenu' başka bir kadının arkadaşını anlatır, yani 'kendi' anlamını vermez; 'njegovu' erkek sahip bildirir; 'svoja' yalın hâldir; 'sebe' dönüşlü kişi zamiridir (kendini). Türkçedeki 'kendi' karşılığını 'svoj' ile vermek gerekir.",
+     "l": 3
+    },
+    {
+     "q": "Ovogodišnja žetva bila je mnogo bolja ---- prošlogodišnje.",
+     "o": [
+      "nego",
+      "kao",
+      "nad",
+      "od",
+      "prema"
+     ],
+     "a": 3,
+     "e": "Karşılaştırma sıfatından sonra karşılaştırılan öğe 'od + genitiv' ile verilir: bolja od prošlogodišnje '(bu yılki hasat) geçen yılkinden daha iyi'. 'nego' da 'daha' anlamı kurar ama ardından genitiv değil aynı hâl gelir (nego prošlogodišnja); 'prošlogodišnje' genitiv biçimi 'od' ile uyar. 'kao' eşitlik (gibi) bildirir; 'nad' ve 'prema' anlamca uymaz. Türkçedeki '-den daha' ayrılma hâli 'od + G' ile örtüşür.",
+     "l": 1
+    },
+    {
+     "q": "Toplantıda kimse tek bir soru bile sormadı. — Bu cümlenin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Na sastanku niko je postavio nijedno pitanje.",
+      "Na sastanku neko nije postavio nijedno pitanje.",
+      "Na sastanku niko nije postavio nijedno pitanje.",
+      "Na sastanku svako je postavio barem jedno pitanje.",
+      "Na sastanku niko nije postavio mnogo pitanja."
+     ],
+     "a": 2,
+     "e": "Boşnakçada çifte (çoklu) olumsuzluk zorunludur: olumsuz zamir (niko, nijedan) olsa bile yüklem de olumsuz olmalıdır: niko nije postavio nijedno pitanje. 'niko je postavio' yüklemdeki 'nije'yi atladığı için yanlıştır; 'neko nije' 'birisi sormadı' demektir; 'svako je postavio' anlamı tersine çevirir; 'mnogo pitanja' 'tek bir soru bile' vurgusunu kaybeder. Türkçede de 'kimse sormadı' çifte olumsuzluktur.",
+     "l": 3
+    },
+    {
+     "q": "Mladim istraživačima ---- više vremena i podrške da bi objavili kvalitetne radove.",
+     "o": [
+      "trebaju",
+      "trebamo",
+      "trebate",
+      "treba",
+      "trebao"
+     ],
+     "a": 3,
+     "e": "'trebati' ihtiyaç anlamında kişiyi dativ ile alır (mladim istraživačima 'genç araştırmacılara'); ihtiyaç duyulan şey 'više vremena i podrške' genitivde olduğu için fiil öznesiz, tekil 3. kişi kalır: treba. 'trebaju' çoğul bir yalın özne ister; 'trebamo' ve 'trebate' kişiyi biz/siz yapar ve dativle çelişir; 'trebao' ortaçtır ve yardımcı fiil olmadan yüklem kuramaz. Türkçedeki '-in ... ihtiyacı var' yapısının karşılığıdır.",
+     "l": 3
+    },
+    {
+     "q": "---- je završila studij, odmah se zaposlila u jednoj banci u Zenici.",
+     "o": [
+      "Nakon",
+      "Dok ne",
+      "Osim",
+      "Nakon što",
+      "Zbog"
+     ],
+     "a": 3,
+     "e": "Ardında çekimli bir yüklem (je završila) bulunan zaman yan cümlesi bağlaç ister: Nakon što je završila studij 'öğrenimini bitirdikten sonra'. 'Nakon' tek başına edattır ve isim ister (nakon studija); 'Osim' ve 'Zbog' da genitiv yöneten edatlardır, yan cümle kurmaz. 'Dok ne' gelecekteki bir sınırı bildirir ve bitmiş şimdiki zamanla kullanılır (dok ne završi). Edat ile bağlacı ayırt etmek sık sorulur.",
+     "l": 1
+    },
+    {
+     "q": "Uska staza do sela vodi ---- gustu borovu šumu.",
+     "o": [
+      "između",
+      "iz",
+      "pored",
+      "uprkos",
+      "kroz"
+     ],
+     "a": 4,
+     "e": "'kroz' (içinden, -den geçerek) akuzativ yönetir: kroz gustu šumu 'sık ormanın içinden'. Boşluktan sonraki 'gustu borovu šumu' akuzativ biçimdedir. 'između', 'iz' ve 'pored' genitiv ister (pored guste šume), 'uprkos' ise dativ yönetir ve anlamca da uymaz. Edat sorularında ismin ekini okumak çoğu seçeneği hemen eler; 'kroz' ayrıca zaman için de kullanılır: kroz nekoliko dana.",
+     "l": 1
+    },
+    {
+     "q": "Mještani ovog sela odnose se veoma gostoljubivo ---- strancima.",
+     "o": [
+      "za",
+      "od",
+      "prema",
+      "kod",
+      "iz"
+     ],
+     "a": 2,
+     "e": "'odnositi se prema nekome' (birine karşı davranmak) kalıbında 'prema' dativ yönetir: prema strancima 'yabancılara karşı'. 'strancima' dativ/lokativ/instrumental çoğul biçimidir; 'od', 'kod' ve 'iz' genitiv ister (od stranaca); 'za' ise akuzativ ya da konumda instrumental alır ve bu fiille anlam kurmaz. 'odnositi se na' ise 'ilgili olmak' anlamına gelir; edat anlamı tamamen değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "Uspjeh ovog projekta u velikoj mjeri ---- od podrške lokalne zajednice.",
+     "o": [
+      "utiče",
+      "doprinosi",
+      "zasniva se",
+      "odnosi se",
+      "zavisi"
+     ],
+     "a": 4,
+     "e": "'zavisiti od + genitiv' (-e bağlı olmak) akademik metinlerin temel eşdizimidir: uspjeh zavisi od podrške 'başarı desteğe bağlıdır'. Boşluktan sonraki 'od' edatı doğru fiili belirler. 'uticati' 'na' ile kullanılır; 'doprinositi' dativ yönetir; 'zasnivati se' ve 'odnositi se' 'na' ister. Türkçedeki '-e bağlı' yönelme hâli kullandığı için Türk öğrenciler 'na' arayabilir; Boşnakçada 'od' gelir.",
+     "l": 2
+    },
+    {
+     "q": "Autor u ---- rada sumira glavne rezultate i predlaže pravce daljih istraživanja.",
+     "o": [
+      "uvodu",
+      "zaključku",
+      "naslovu",
+      "posveti",
+      "sadržaju"
+     ],
+     "a": 1,
+     "e": "Ana sonuçların özetlenip ileri araştırma yönlerinin önerildiği bölüm makalenin sonuç bölümüdür: u zaključku rada. 'uvod' (giriş) konuyu ve amacı tanıtır; 'naslov' (başlık), 'posveta' (ithaf) ve 'sadržaj' (içindekiler) sonuç özetlemez. Hepsi 'u + lokativ' biçimindedir, bu yüzden soru dil bilgisini değil akademik metin yapısına ilişkin kelime bilgisini ölçer.",
+     "l": 1
+    },
+    {
+     "q": "Glavni ---- požara još nije utvrđen, ali policija isključuje mogućnost podmetanja.",
+     "o": [
+      "uzrok",
+      "posljedica",
+      "ishod",
+      "doprinos",
+      "pristup"
+     ],
+     "a": 0,
+     "e": "Yangının henüz belirlenmemiş olan şeyi ve polisin kundaklamayı (podmetanje) dışlaması, sözü edilenin yangının nedeni olduğunu gösterir: glavni uzrok požara. 'uzrok' eril olduğu için 'utvrđen' ortacıyla da uyuşur. 'posljedica' (sonuç) dişildir ve 'utvrđena' isterdi; 'ishod' (sonuç, akıbet), 'doprinos' (katkı) ve 'pristup' (yaklaşım) bağlamla anlam kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "Projekat neće biti završen na vrijeme ukoliko se ne osiguraju dodatna sredstva. — Bu cümlenin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Ek kaynak sağlandığı hâlde proje zamanında bitmedi.",
+      "Ek kaynak sağlandığı için proje zamanında bitirildi.",
+      "Proje zamanında bitse bile ek kaynağa ihtiyaç duyulacak.",
+      "Ek kaynak sağlanırsa proje zamanında bitirilemeyecek.",
+      "Ek kaynak sağlanmazsa proje zamanında bitirilemeyecek."
+     ],
+     "a": 4,
+     "e": "'neće biti završen' gelecek zamanda edilgen olumsuzdur (bitirilmeyecek); 'ukoliko se ne osiguraju' ise olumsuz koşuldur (sağlanmazsa). Doğru çeviri ikisini birlikte korur. 'sağlandığı hâlde bitmedi' zamanı geçmişe kaydırır ve koşulu tavza çevirir; 'sağlandığı için bitirildi' gerçekleşmiş olay bildirir; 'bitse bile' yeni bir anlam ekler; 'sağlanırsa ... bitirilemeyecek' koşuldaki olumsuzluğu siler.",
+     "l": 3
+    },
+    {
+     "q": "Araştırmaya katılan öğrencilerin çoğu sınav kaygısı yaşadığını belirtti. — Bu cümlenin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Svi studenti koji su učestvovali u istraživanju naveli su da ne osjećaju ispitnu anksioznost.",
+      "Većina studenata koji su učestvovali u istraživanju navela je da osjeća ispitnu anksioznost.",
+      "Mali broj studenata koji su učestvovali u istraživanju naveo je da osjeća ispitnu anksioznost.",
+      "Većina studenata odbila je da učestvuje u istraživanju o ispitnoj anksioznosti.",
+      "Istraživanje je pokazalo da ispitna anksioznost ne utiče na većinu studenata."
+     ],
+     "a": 1,
+     "e": "'öğrencilerin çoğu' 'većina studenata' (çoğul genitiv), 'belirtti' 'navela je' ile verilir; fiil 'većina' ile dişil tekil uyuşur. 'Svi ... ne osjećaju' hem niceliği hem olumsuzluğu değiştirir; 'Mali broj' 'çoğu' yerine 'az sayıda' der; 'odbila je da učestvuje' katılımı reddetmek anlamı verir; 'ne utiče na većinu' öğrencilerin beyanını araştırmanın bulgusuna çevirip olumsuzlar.",
+     "l": 3
     }
    ]
   },
@@ -997,6 +1868,877 @@
      ],
      "a": 4,
      "e": "Son cümlede eleştirmenler, kütüphanelerin sıradan sosyal merkezlere dönüşmemesi ve kitabın faaliyetlerin merkezinde kalması gerektiği konusunda uyarır. Ödünç vermeyi bırakma ve e-kitabın yerini alması bu görüşün tam tersidir; internet erişimini genişletme önerisi eleştirmenlerin değil, metnin anlattığı dönüşümün yönüdür; yalnızca çocuklara hizmet metinde yoktur. 'S druge strane' karşıt görüşü işaret eder.",
+     "l": 3
+    },
+    {
+     "q": "Pčele imaju ključnu ulogu u prirodi, jer oprašuju veliki broj biljaka (1)---- ljudi koriste za ishranu. Posljednjih decenija broj pčela u mnogim zemljama znatno je opao. Ovaj trend (2)---- i naučnike i poljoprivrednike. Stručnjaci smatraju da je pad broja pčela (3)---- više faktora: upotrebe pesticida, klimatskih promjena i gubitka prirodnih staništa. (4)---- se ništa ne promijeni, prinosi mnogih kultura mogli bi se ozbiljno smanjiti. Zato mnoge općine danas (5)---- cvjetne livade i ograničavaju upotrebu hemikalija.\n\n(1) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "koji",
+      "koje",
+      "kojima",
+      "čije",
+      "kojih"
+     ],
+     "a": 1,
+     "e": "Öncül 'biljaka' (bitkiler) dişil çoğuldur; yan cümlede bitkiler 'koriste' fiilinin nesnesidir, öznesi 'ljudi'dir. Dişil çoğul akuzativ biçim 'koje'dir: biljaka koje ljudi koriste 'insanların kullandığı bitkiler'. 'koji' eril yalın, 'kojima' dativ/instrumental, 'kojih' genitiv çoğuldur; 'čije' iyelik bildirir. Dikkat: öncülün 'broj' sonrası genitivde olması zamirin hâlini belirlemez; hâli yan cümledeki görev verir.",
+     "l": 2
+    },
+    {
+     "q": "Pčele imaju ključnu ulogu u prirodi, jer oprašuju veliki broj biljaka (1)---- ljudi koriste za ishranu. Posljednjih decenija broj pčela u mnogim zemljama znatno je opao. Ovaj trend (2)---- i naučnike i poljoprivrednike. Stručnjaci smatraju da je pad broja pčela (3)---- više faktora: upotrebe pesticida, klimatskih promjena i gubitka prirodnih staništa. (4)---- se ništa ne promijeni, prinosi mnogih kultura mogli bi se ozbiljno smanjiti. Zato mnoge općine danas (5)---- cvjetne livade i ograničavaju upotrebu hemikalija.\n\n(2) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "zabrinjavaju",
+      "raduje",
+      "zabrinjava",
+      "zabrinut je",
+      "smiruje"
+     ],
+     "a": 2,
+     "e": "Arılardaki azalma bilim insanlarını ve çiftçileri endişelendirir; özne 'Ovaj trend' eril tekil olduğu için fiil 3. tekildir: zabrinjava 'endişelendiriyor'. 'zabrinjavaju' çoğuldur ve özneyle uyuşmaz; 'raduje' (sevindirir) ve 'smiruje' (yatıştırır) bağlamın olumsuz havasıyla çelişir; 'zabrinut je' (endişeli) bir durum bildirir ve akuzativ nesne alamaz. Cloze'da önce özneyi, sonra metnin tonunu kontrol edin.",
+     "l": 1
+    },
+    {
+     "q": "Pčele imaju ključnu ulogu u prirodi, jer oprašuju veliki broj biljaka (1)---- ljudi koriste za ishranu. Posljednjih decenija broj pčela u mnogim zemljama znatno je opao. Ovaj trend (2)---- i naučnike i poljoprivrednike. Stručnjaci smatraju da je pad broja pčela (3)---- više faktora: upotrebe pesticida, klimatskih promjena i gubitka prirodnih staništa. (4)---- se ništa ne promijeni, prinosi mnogih kultura mogli bi se ozbiljno smanjiti. Zato mnoge općine danas (5)---- cvjetne livade i ograničavaju upotrebu hemikalija.\n\n(3) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "uzrok",
+      "rješenje",
+      "prednost",
+      "posljedica",
+      "cilj"
+     ],
+     "a": 3,
+     "e": "İki nokta üst üsteden sonra sayılan pestisit kullanımı, iklim değişikliği ve yaşam alanı kaybı arı sayısındaki düşüşün nedenleridir; dolayısıyla düşüş bu etkenlerin sonucudur: pad je posljedica više faktora. 'uzrok' ilişkiyi tersine çevirir (düşüş etkenlerin nedeni olmaz); 'rješenje' (çözüm), 'prednost' (avantaj) ve 'cilj' (amaç) metnin mantığına uymaz. Neden-sonuç yönünü doğru okumak paragraf sorularının da temelidir.",
+     "l": 3
+    },
+    {
+     "q": "Pčele imaju ključnu ulogu u prirodi, jer oprašuju veliki broj biljaka (1)---- ljudi koriste za ishranu. Posljednjih decenija broj pčela u mnogim zemljama znatno je opao. Ovaj trend (2)---- i naučnike i poljoprivrednike. Stručnjaci smatraju da je pad broja pčela (3)---- više faktora: upotrebe pesticida, klimatskih promjena i gubitka prirodnih staništa. (4)---- se ništa ne promijeni, prinosi mnogih kultura mogli bi se ozbiljno smanjiti. Zato mnoge općine danas (5)---- cvjetne livade i ograničavaju upotrebu hemikalija.\n\n(4) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "Iako",
+      "Ako",
+      "Kao da",
+      "Zato što",
+      "Osim što"
+     ],
+     "a": 1,
+     "e": "Cümlenin ikinci yarısı 'mogli bi se smanjiti' (azalabilir) olası bir sonucu anlatır; ilk yarısı bu sonucun koşuludur: Ako se ništa ne promijeni 'hiçbir şey değişmezse'. 'Iako' (-e rağmen) tavız bildirir; 'Kao da' (sanki) benzetme yapar; 'Zato što' gerçekleşmiş bir nedeni anlatır ve olasılık kipine uymaz; 'Osim što' (-mesinin yanı sıra) ekleme yapar. Bağlacı, ana cümlenin kipine bakarak seçin.",
+     "l": 1
+    },
+    {
+     "q": "Pčele imaju ključnu ulogu u prirodi, jer oprašuju veliki broj biljaka (1)---- ljudi koriste za ishranu. Posljednjih decenija broj pčela u mnogim zemljama znatno je opao. Ovaj trend (2)---- i naučnike i poljoprivrednike. Stručnjaci smatraju da je pad broja pčela (3)---- više faktora: upotrebe pesticida, klimatskih promjena i gubitka prirodnih staništa. (4)---- se ništa ne promijeni, prinosi mnogih kultura mogli bi se ozbiljno smanjiti. Zato mnoge općine danas (5)---- cvjetne livade i ograničavaju upotrebu hemikalija.\n\n(5) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "obnove",
+      "obnovila je",
+      "obnavljati",
+      "obnovljene",
+      "obnavljaju"
+     ],
+     "a": 4,
+     "e": "Özne 'mnoge općine' çoğuldur ve 'danas' ile süregelen bir uygulama anlatılır; boşluk, 'i' ile bağlanan 'ograničavaju' fiiliyle paralel olmalıdır: obnavljaju 'yeniliyorlar' (bitmemiş, şimdiki, çoğul). 'obnove' bitmiş şimdiki zamandır ve bağımsız yüklem olamaz; 'obnovila je' tekil ve geçmiştir; 'obnavljati' mastar, 'obnovljene' edilgen ortaçtır. Paralel yapılarda bağlacın iki yanındaki fiiller aynı biçimde olur.",
+     "l": 2
+    },
+    {
+     "q": "Rad od kuće postao je uobičajen (1)---- pandemije, kada su mnoge firme morale zatvoriti urede. Iako su (2)---- radnici isprva bili oduševljeni, ubrzo su se pojavili i problemi. Mnogi su se žalili na osjećaj usamljenosti i na to da im je teško (3)---- privatni od poslovnog života. S druge strane, poslodavci su primijetili da produktivnost nije opala, (4)---- je u nekim slučajevima čak porasla. Danas mnoge kompanije nude kombinovani model, (5)---- zaposleni dio sedmice rade u uredu, a dio od kuće.\n\n(1) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "uprkos",
+      "prema",
+      "kroz",
+      "tokom",
+      "umjesto"
+     ],
+     "a": 3,
+     "e": "Evden çalışma pandemi sırasında yaygınlaştı; zaman bildiren 'tokom' (boyunca, sırasında) genitiv yönetir ve 'pandemije' genitiv biçimdedir. 'uprkos' ve 'prema' dativ ister (uprkos pandemiji); 'kroz' akuzativ ister (kroz pandemiju); 'umjesto' (yerine) genitiv alır ama anlam kurmaz. Devamındaki 'kada su ... morale zatvoriti urede' de zaman ilişkisini doğrular.",
+     "l": 1
+    },
+    {
+     "q": "Rad od kuće postao je uobičajen (1)---- pandemije, kada su mnoge firme morale zatvoriti urede. Iako su (2)---- radnici isprva bili oduševljeni, ubrzo su se pojavili i problemi. Mnogi su se žalili na osjećaj usamljenosti i na to da im je teško (3)---- privatni od poslovnog života. S druge strane, poslodavci su primijetili da produktivnost nije opala, (4)---- je u nekim slučajevima čak porasla. Danas mnoge kompanije nude kombinovani model, (5)---- zaposleni dio sedmice rade u uredu, a dio od kuće.\n\n(2) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "mnogo",
+      "nekoliko",
+      "većina",
+      "mnogih",
+      "mnogi"
+     ],
+     "a": 4,
+     "e": "Boşluktan sonraki 'radnici' yalın çoğuldur ve fiil 'su bili' çoğul eril yüklemdir; bu yüzden isimle uyuşan sıfat 'mnogi' (birçok) gelir. 'mnogo' ve 'nekoliko' miktar sözcüğüdür ve çoğul genitiv ister (mnogo radnika); 'većina' da genitiv ister (većina radnika) ve dişil tekil fiil alır; 'mnogih' genitiv biçimdir. Ölçülen beceri: sıfat gibi çekimlenen 'mnogi' ile miktar sözcüğü 'mnogo' ayrımı.",
+     "l": 2
+    },
+    {
+     "q": "Rad od kuće postao je uobičajen (1)---- pandemije, kada su mnoge firme morale zatvoriti urede. Iako su (2)---- radnici isprva bili oduševljeni, ubrzo su se pojavili i problemi. Mnogi su se žalili na osjećaj usamljenosti i na to da im je teško (3)---- privatni od poslovnog života. S druge strane, poslodavci su primijetili da produktivnost nije opala, (4)---- je u nekim slučajevima čak porasla. Danas mnoge kompanije nude kombinovani model, (5)---- zaposleni dio sedmice rade u uredu, a dio od kuće.\n\n(3) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "spojiti",
+      "odvojiti",
+      "povezati",
+      "odvajaju",
+      "ujediniti"
+     ],
+     "a": 1,
+     "e": "'teško je + mastar' (… zor) kalıbında mastar gerekir; 'X od Y' yapısı ise ayırma bildirir: odvojiti privatni od poslovnog života 'özel hayatı iş hayatından ayırmak'. 'spojiti', 'povezati' ve 'ujediniti' birleştirme bildirir ve 's/sa' ile kullanılır; hem anlam hem edat uymaz. 'odvajaju' çekimli çoğul fiildir ve mastar konumunda kullanılamaz. Evden çalışanların tipik şikâyeti de sınırların karışmasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Rad od kuće postao je uobičajen (1)---- pandemije, kada su mnoge firme morale zatvoriti urede. Iako su (2)---- radnici isprva bili oduševljeni, ubrzo su se pojavili i problemi. Mnogi su se žalili na osjećaj usamljenosti i na to da im je teško (3)---- privatni od poslovnog života. S druge strane, poslodavci su primijetili da produktivnost nije opala, (4)---- je u nekim slučajevima čak porasla. Danas mnoge kompanije nude kombinovani model, (5)---- zaposleni dio sedmice rade u uredu, a dio od kuće.\n\n(4) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "jer",
+      "iako",
+      "kao da",
+      "osim",
+      "već"
+     ],
+     "a": 4,
+     "e": "İlk kısım bir beklentiyi olumsuzlar (verimlilik düşmedi), ikinci kısım onun yerine geçen gerçeği verir (hatta arttı). Bu 'ne ..., već/nego ...' (değil, aksine) kalıbıdır: nije opala, već je čak porasla. 'jer' (çünkü) ve 'iako' (-e rağmen) mantığı bozar; 'kao da' (sanki) gerçeği varsayıma çevirir; 'osim' genitiv yöneten bir edattır ve yan cümle başlatmaz. 'čak' (hatta) kelimesi düzeltme ilişkisinin ipucudur.",
+     "l": 3
+    },
+    {
+     "q": "Rad od kuće postao je uobičajen (1)---- pandemije, kada su mnoge firme morale zatvoriti urede. Iako su (2)---- radnici isprva bili oduševljeni, ubrzo su se pojavili i problemi. Mnogi su se žalili na osjećaj usamljenosti i na to da im je teško (3)---- privatni od poslovnog života. S druge strane, poslodavci su primijetili da produktivnost nije opala, (4)---- je u nekim slučajevima čak porasla. Danas mnoge kompanije nude kombinovani model, (5)---- zaposleni dio sedmice rade u uredu, a dio od kuće.\n\n(5) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "koji",
+      "kojeg",
+      "u kojoj",
+      "u kojem",
+      "čiji"
+     ],
+     "a": 3,
+     "e": "Öncül 'kombinovani model' eril tekildir; yan cümlenin öznesi 'zaposleni'dir ve model, çalışmanın gerçekleştiği çerçeveyi bildirir: u kojem zaposleni ... rade 'çalışanların ... çalıştığı model'. 'koji' yalın, 'kojeg' akuzativ biçimdir ve yan cümlede özne ya da nesne bulunduğu için yer bulamaz; 'u kojoj' dişildir; 'čiji' iyelik bildirir ve ardından sahip olunan isim ister.",
+     "l": 3
+    },
+    {
+     "q": "Kafa u Bosni i Hercegovini nije samo napitak, (1)---- i poseban ritual. Priprema se u džezvi, a servira na tacni s fildžanima, kockama šećera i ratlukom. Za razliku od espresa, koji se pije brzo, bosanska kafa se pije polako, (2)---- razgovora s prijateljima ili porodicom. Kafa se nudi svakom gostu (3)---- uđe u kuću, a odbijanje se ponekad smatra nepristojnim. Mnogi zato kažu da se uz kafu (4)---- najvažnije odluke i rješavaju najveći problemi. U posljednje vrijeme ovaj običaj privlači i pažnju turista, (5)---- u Sarajevu sve više kafana nudi radionice o pripremi kafe.\n\n(1) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "jer",
+      "ako",
+      "iako",
+      "dakle",
+      "nego"
+     ],
+     "a": 4,
+     "e": "'nije samo ..., nego i ...' (yalnızca ... değil, aynı zamanda ...) sabit bir kalıptır: nije samo napitak, nego i poseban ritual 'sadece bir içecek değil, aynı zamanda özel bir ritüel'. Aynı anlam 'već i' ile de kurulabilir. 'jer' (çünkü), 'ako' (eğer), 'iako' (-e rağmen) ve 'dakle' (demek ki) cümledeki 'samo ... i' ilişkisini tamamlamaz. Kalıbın ilk parçasını (samo) görünce ikinci parçayı (nego/već i) arayın.",
+     "l": 1
+    },
+    {
+     "q": "Kafa u Bosni i Hercegovini nije samo napitak, (1)---- i poseban ritual. Priprema se u džezvi, a servira na tacni s fildžanima, kockama šećera i ratlukom. Za razliku od espresa, koji se pije brzo, bosanska kafa se pije polako, (2)---- razgovora s prijateljima ili porodicom. Kafa se nudi svakom gostu (3)---- uđe u kuću, a odbijanje se ponekad smatra nepristojnim. Mnogi zato kažu da se uz kafu (4)---- najvažnije odluke i rješavaju najveći problemi. U posljednje vrijeme ovaj običaj privlači i pažnju turista, (5)---- u Sarajevu sve više kafana nudi radionice o pripremi kafe.\n\n(2) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "uz",
+      "prema",
+      "uprkos",
+      "tokom",
+      "kroz"
+     ],
+     "a": 3,
+     "e": "Kahve arkadaşlarla sohbet sırasında yavaşça içilir; boşluktan sonraki 'razgovora' genitivdir ve genitiv yöneten tek seçenek 'tokom'dur (sırasında). 'uz' anlamca uygun görünür ama akuzativ ister (uz razgovor); 'kroz' da akuzativ alır; 'prema' ve 'uprkos' dativ yönetir ve anlamca da uymaz. Bu soru, anlamı yakın iki edatın ancak hâl ekiyle ayrıldığı tipik bir cloze tuzağıdır.",
+     "l": 2
+    },
+    {
+     "q": "Kafa u Bosni i Hercegovini nije samo napitak, (1)---- i poseban ritual. Priprema se u džezvi, a servira na tacni s fildžanima, kockama šećera i ratlukom. Za razliku od espresa, koji se pije brzo, bosanska kafa se pije polako, (2)---- razgovora s prijateljima ili porodicom. Kafa se nudi svakom gostu (3)---- uđe u kuću, a odbijanje se ponekad smatra nepristojnim. Mnogi zato kažu da se uz kafu (4)---- najvažnije odluke i rješavaju najveći problemi. U posljednje vrijeme ovaj običaj privlači i pažnju turista, (5)---- u Sarajevu sve više kafana nudi radionice o pripremi kafe.\n\n(3) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "kojem",
+      "kojeg",
+      "čiji",
+      "koji",
+      "kojim"
+     ],
+     "a": 3,
+     "e": "Öncül 'gostu' (misafire) eril tekildir ve ana cümlede dativ hâldedir; ancak ilgi zamirinin hâlini yan cümledeki görev belirler. Yan cümlede misafir 'uđe' (girer) fiilinin öznesidir, bu yüzden yalın hâl gerekir: svakom gostu koji uđe 'eve giren her misafire'. 'kojem' öncülün hâlini kopyalayan tipik bir hatadır; 'kojeg' akuzativ, 'kojim' instrumentaldir; 'čiji' iyelik bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Kafa u Bosni i Hercegovini nije samo napitak, (1)---- i poseban ritual. Priprema se u džezvi, a servira na tacni s fildžanima, kockama šećera i ratlukom. Za razliku od espresa, koji se pije brzo, bosanska kafa se pije polako, (2)---- razgovora s prijateljima ili porodicom. Kafa se nudi svakom gostu (3)---- uđe u kuću, a odbijanje se ponekad smatra nepristojnim. Mnogi zato kažu da se uz kafu (4)---- najvažnije odluke i rješavaju najveći problemi. U posljednje vrijeme ovaj običaj privlači i pažnju turista, (5)---- u Sarajevu sve više kafana nudi radionice o pripremi kafe.\n\n(4) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "donose",
+      "donosi",
+      "donijeli",
+      "donijeti",
+      "donesene"
+     ],
+     "a": 0,
+     "e": "'se' ile kurulan dönüşlü edilgende fiil, mantıksal nesne olan özneyle uyuşur. Özne 'najvažnije odluke' (en önemli kararlar) çoğuldur ve cümle genel bir gerçeği anlatır: se donose odluke 'kararlar alınır'. Paralel 'rješavaju' fiili de çoğul şimdiki zamandır. 'donosi' tekildir; 'donijeli' yardımcısız ortaç, 'donijeti' mastardır; 'donesene' edilgen ortaçtır ve 'su' yardımcısı olmadan yüklem kuramaz.",
+     "l": 2
+    },
+    {
+     "q": "Kafa u Bosni i Hercegovini nije samo napitak, (1)---- i poseban ritual. Priprema se u džezvi, a servira na tacni s fildžanima, kockama šećera i ratlukom. Za razliku od espresa, koji se pije brzo, bosanska kafa se pije polako, (2)---- razgovora s prijateljima ili porodicom. Kafa se nudi svakom gostu (3)---- uđe u kuću, a odbijanje se ponekad smatra nepristojnim. Mnogi zato kažu da se uz kafu (4)---- najvažnije odluke i rješavaju najveći problemi. U posljednje vrijeme ovaj običaj privlači i pažnju turista, (5)---- u Sarajevu sve više kafana nudi radionice o pripremi kafe.\n\n(5) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "uprkos čemu",
+      "zbog čega",
+      "iako",
+      "osim što",
+      "kao da"
+     ],
+     "a": 1,
+     "e": "Geleneğin turistlerin ilgisini çekmesi, kahvehanelerin atölye düzenlemesinin nedenidir; önceki cümlenin tamamına gönderme yapan 'zbog čega' (bu yüzden, bu nedenle ki) ilişkiyi kurar. 'uprkos čemu' (buna rağmen) ve 'iako' (-e rağmen) karşıtlık bildirir ve mantığı ters çevirir; 'osim što' ekleme, 'kao da' benzetme yapar. 'što/čega' gibi cümleye gönderme yapan zamirler cloze'da sık sorulur.",
+     "l": 3
+    },
+    {
+     "q": "Premda je stan bio malen i prilično star, ----.",
+     "o": [
+      "nismo ga htjeli ni pogledati, a kamoli iznajmiti",
+      "zato je kirija bila jako visoka",
+      "vlasnik ga je odlučio prodati",
+      "bio je pun starog namještaja",
+      "zbog niske cijene odlučili smo ga iznajmiti"
+     ],
+     "a": 4,
+     "e": "'Premda' (-e rağmen) 'iako' ile eş anlamlıdır ve beklentiye ters bir sonuç ister: daire küçük ve eski olmasına rağmen düşük fiyatı yüzünden kiralamaya karar verdik. 'nismo ga htjeli ni pogledati' beklenen sonuçtur ve tavız ilişkisi kurmaz; 'zato' ile başlayan seçenek tavız cümlesine sonuç bağlacı ekleyerek yapıyı bozar; satış ve eşya bilgisi karşıtlık oluşturmaz.",
+     "l": 1
+    },
+    {
+     "q": "----, pa smo morali odgoditi izlet na Bjelašnicu.",
+     "o": [
+      "Prognoza je najavila jaku snježnu oluju",
+      "Vrijeme je bilo sunčano i toplo",
+      "Svi su se mjesecima unaprijed veselili tom izletu",
+      "Planinari su bili dobro opremljeni",
+      "Bjelašnica je poznata po skijalištima"
+     ],
+     "a": 0,
+     "e": "'pa' (bu yüzden, ve böylece) önceki cümlenin sonucunu getirir: geziyi ertelemek zorunda kaldık. Bu sonucu açıklayan tek neden kar fırtınası uyarısıdır. Güneşli hava, gezi heyecanı ve iyi donanım ertelemeyi açıklamaz, hatta tersini düşündürür; 'Bjelašnica kayak merkezleriyle ünlüdür' doğru ama ilgisiz bir bilgidir. Cümle tamamlamada önce bağlacın kurduğu ilişkiyi adlandırın.",
+     "l": 1
+    },
+    {
+     "q": "Tek kad je ostao bez posla, ----.",
+     "o": [
+      "shvatio je koliko mu je značila redovna plata",
+      "počeo je svaki dan dolaziti na posao ranije nego inače",
+      "dobio je povišicu od direktora",
+      "radio je prekovremeno svakog vikenda",
+      "kupio je novi stan u centru grada"
+     ],
+     "a": 0,
+     "e": "'Tek kad' (ancak -ince) bir farkındalığın ya da olayın ancak belirli bir noktadan sonra gerçekleştiğini bildirir: ancak işsiz kalınca düzenli maaşın kendisi için ne kadar önemli olduğunu anladı. İşe erken gelmek, zam almak, fazla mesai yapmak ve ev almak işsiz kalmakla mantıksal olarak çelişir. 'Tek kad' yapısında ikinci yarı tipik olarak geç gelen bir anlayışı (shvatiti, uvidjeti) içerir.",
+     "l": 2
+    },
+    {
+     "q": "Što se ranije počne s liječenjem, ----.",
+     "o": [
+      "jer bolest napreduje vrlo sporo",
+      "to su veće šanse za potpuni oporavak",
+      "šanse za oporavak bit će manje",
+      "to je oporavak pacijenta duži, teži i neizvjesniji",
+      "iako ljekari to ne preporučuju"
+     ],
+     "a": 1,
+     "e": "'Što + karşılaştırma ..., to + karşılaştırma ...' (ne kadar ... o kadar ...) orantı kalıbıdır; ikinci yarı 'to' ile başlamalı ve anlam mantıklı olmalıdır: tedaviye ne kadar erken başlanırsa tam iyileşme şansı o kadar artar. 'to je oporavak ... duži, teži' kalıba uyar ama tıbbi mantığı tersine çevirir; 'jer', 'iako' ve 'to'suz seçenek kalıbı tamamlamaz.",
+     "l": 2
+    },
+    {
+     "q": "Kako bi smanjila gužve u centru grada, ----.",
+     "o": [
+      "općina je izgradila novi tržni centar u samom centru",
+      "broj automobila u centru se udvostručio",
+      "općina je uvela naplatu parkiranja u užem centru",
+      "građani su prestali koristiti javni prevoz",
+      "općina je ukinula sve autobuske linije"
+     ],
+     "a": 2,
+     "e": "'Kako bi smanjila' (azaltmak için) amaç bildirir ve dişil tekil ortaç, öznenin dişil tekil 'općina' olduğunu gösterir. Merkezde ücretli park uygulaması trafiği azaltmaya yönelik mantıklı bir önlemdir. Merkezde AVM inşa etmek ve otobüs hatlarını kaldırmak trafiği artırır; araç sayısının ikiye katlanması ve vatandaşların toplu taşımayı bırakması bir önlem değil, sonuçtur ve özne de uyuşmaz.",
+     "l": 1
+    },
+    {
+     "q": "Da nisu na vrijeme pozvali hitnu pomoć, ----.",
+     "o": [
+      "povrijeđeni planinar možda ne bi preživio",
+      "povrijeđeni planinar je preminuo na putu do bolnice",
+      "hitna pomoć je stigla za deset minuta",
+      "povrijeđeni planinar brzo bi se oporavio",
+      "niko ne bi primijetio da su otišli"
+     ],
+     "a": 0,
+     "e": "'Da nisu pozvali' (çağırmamış olsalardı) geçmişe ait gerçek dışı koşuldur; gerçekte ambulansı zamanında çağırmışlardır. Ana cümlede kondicional (bi + ortaç) ve mantıklı bir sonuç gerekir: yaralı dağcı belki hayatta kalamazdı. 'je preminuo' ve 'je stigla' gerçekleşmiş olay bildirir, kipe uymaz; 'brzo bi se oporavio' mantığı ters çevirir; 'niko ne bi primijetio' koşulla ilgisizdir.",
+     "l": 3
+    },
+    {
+     "q": "Dok stanovništvo u razvijenim zemljama ubrzano stari, ----.",
+     "o": [
+      "i u većini evropskih zemalja broj starijih osoba stalno se povećava",
+      "zato se penzioni sistemi suočavaju s problemima",
+      "u mnogim afričkim zemljama stanovništvo je izrazito mlado",
+      "starijim osobama treba više zdravstvene zaštite",
+      "broj rođenih u tim zemljama opada"
+     ],
+     "a": 2,
+     "e": "Bu cümlede 'dok' zaman değil karşıtlık (oysa) bildirir; ikinci yarı birinciyle zıt bir durum sunmalıdır: gelişmiş ülkelerde nüfus hızla yaşlanırken birçok Afrika ülkesinde nüfus çok gençtir. Avrupa'da yaşlı sayısının artması, emeklilik sorunları, sağlık ihtiyacı ve doğumların azalması aynı yöndeki bilgilerdir; karşıtlık kurmaz. 'zato' ise 'dok' ile başlayan yapıya sonuç bağlacı ekleyerek yapıyı bozar.",
+     "l": 3
+    },
+    {
+     "q": "Naučnici još nisu sigurni šta uzrokuje ovu pojavu, ----.",
+     "o": [
+      "jer su je potpuno i precizno objasnili prije više od deset godina",
+      "zato je problem konačno riješen",
+      "ali se većina slaže da su potrebna dalja istraživanja",
+      "pa su objavili konačne rezultate",
+      "iako su njen uzrok davno otkrili"
+     ],
+     "a": 2,
+     "e": "İlk yarı belirsizlik bildirir (bilim insanları nedenden emin değil); 'ali' ile başlayan devam, bu belirsizlikle uyumlu bir uzlaşıyı ekler: çoğu, ileri araştırma gerektiği konusunda hemfikir. 'potpuno objasnili', 'konačno riješen', 'konačne rezultate' ve 'davno otkrili' ifadeleri belirsizlikle doğrudan çelişir. Okuma ve tamamlama sorularında kesinlik derecesini korumak doğru cevabı bulmanın anahtarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Iako je roman napisan prije stotinu godina, ----.",
+     "o": [
+      "njegove teme i danas su veoma aktuelne",
+      "jezik romana je pomalo arhaičan",
+      "u njemu se opisuje život u tadašnjem Sarajevu",
+      "pisac ga je završio za dvije godine",
+      "objavljen je u malom broju primjeraka"
+     ],
+     "a": 0,
+     "e": "'Iako' (-e rağmen) beklentiye ters bir sonuç ister: yüz yıl önce yazılmış bir romanın bugün eskimiş olması beklenir, oysa konuları hâlâ günceldir. 'jezik je arhaičan' beklenen sonuçtur ve tavız kurmaz; dönemin Saraybosna'sını anlatması, iki yılda yazılması ve az sayıda basılması zamanla çelişen bir karşıtlık oluşturmaz. 'i danas' (bugün bile) ifadesi tavız ilişkisinin ipucudur.",
+     "l": 1
+    },
+    {
+     "q": "Bu müze, şehrin en eski binalarından birinde bulunmaktadır. — Bu cümlenin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Ovaj muzej je najstarija zgrada u gradu.",
+      "Ovaj muzej nalazi se u jednoj od najstarijih zgrada u gradu.",
+      "Ovaj muzej uskoro se seli u jednu od najstarijih zgrada u gradu.",
+      "U gradu se nalazi jedan od najstarijih muzeja u zemlji.",
+      "Ovaj muzej nalazi se pored najstarije zgrade u gradu."
+     ],
+     "a": 1,
+     "e": "'en eski binalarından birinde' Boşnakçada 'u jednoj od najstarijih zgrada' (od + çoğul genitiv) ile, 'bulunmaktadır' 'nalazi se' ile verilir. 'je najstarija zgrada' müzeyi binanın kendisi yapar ve 'birinde' kısmını siler; 'uskoro se seli' zamanı geleceğe kaydırır; 'jedan od najstarijih muzeja' en eski olanı müzeye aktarır; 'pored' (yanında) konumu değiştirir. Çeviride üstünlük derecesi ve konumu kontrol edin.",
+     "l": 1
+    },
+    {
+     "q": "Hükümet, gençlerin yurt dışına göçünü önlemek için yeni teşvikler açıkladı. — Bu cümlenin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Vlada je najavila nove podsticaje kako bi spriječila odlazak mladih u inostranstvo.",
+      "Vlada je najavila nove podsticaje za mlade koji žele što prije otići na studij u inostranstvo.",
+      "Mladi odlaze u inostranstvo iako je vlada najavila nove podsticaje.",
+      "Vlada će ukinuti podsticaje kako bi spriječila odlazak mladih.",
+      "Zbog novih podsticaja vlade, mladi se vraćaju iz inostranstva."
+     ],
+     "a": 0,
+     "e": "'göçünü önlemek için' amaç bildirir: kako bi spriječila odlazak mladih; 'açıkladı' 'je najavila' ile karşılanır ve 'vlada' dişil olduğu için ortaç da dişildir. 'za mlade koji žele ... otići' teşviki göçe destek gibi gösterir; 'iako' tavız ekler; 'će ukinuti' hem zamanı hem eylemi tersine çevirir; 'mladi se vraćaju' amacı gerçekleşmiş bir sonuca dönüştürür.",
+     "l": 2
+    },
+    {
+     "q": "Rapor, kazanın nedenine ilişkin ayrıntıları içermiyordu. — Bu cümlenin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Izvještaj nije sadržavao pojedinosti o uzroku nesreće.",
+      "Izvještaj je sadržavao sve pojedinosti o uzroku nesreće.",
+      "Uzrok nesreće precizno je naveden u izvještaju.",
+      "Izvještaj o nesreći još nije napisan.",
+      "Izvještaj nije sadržavao pojedinosti o posljedicama nesreće."
+     ],
+     "a": 0,
+     "e": "Cümlede üç öğe vardır: olumsuz geçmiş (içermiyordu → nije sadržavao), konu (kazanın nedeni → o uzroku nesreće) ve ayrıntılar (pojedinosti). İlk iki seçenekten biri olumsuzluğu siler, diğeri nedenin açıkça yazıldığını söyler; 'još nije napisan' raporun hiç yazılmadığını iddia eder; 'o posljedicama' nedeni sonuçla değiştirir. En sinsi çeldirici, tek bir kelimeyi (uzrok/posljedica) değiştirendir.",
+     "l": 3
+    },
+    {
+     "q": "Doktor, hastaya en az bir hafta dinlenmesini tavsiye etti. — Bu cümlenin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Pacijent je ljekaru preporučio jednu sedmicu odmora.",
+      "Ljekar je pacijentu preporučio da se odmara najmanje jednu sedmicu.",
+      "Ljekar se odmarao najmanje jednu sedmicu.",
+      "Ljekar je pacijentu preporučio da se odmara najviše jednu sedmicu.",
+      "Ljekar je pacijentu rekao da se i sam odmarao cijelu prošlu sedmicu."
+     ],
+     "a": 1,
+     "e": "'tavsiye etti' 'preporučio je', 'hastaya' dativ 'pacijentu', 'dinlenmesini' 'da se odmara', 'en az' 'najmanje' ile verilir. 'Pacijent je ljekaru' rolleri tersine çevirir; 'Ljekar se odmarao' tavsiyeyi siler; 'najviše' (en fazla) sınırın yönünü değiştirir; 'se odmarao' geçmişte gerçekleşmiş bir dinlenmeyi aktarır. Çeviri sorularında rolleri (kim kime) ve sayısal sınırları (najmanje/najviše) tek tek eşleştirin.",
+     "l": 2
+    },
+    {
+     "q": "Yağmur yağmasaydı maç ertelenmezdi. — Bu cümlenin Boşnakça karşılığı hangisidir?",
+     "o": [
+      "Utakmica je odgođena iako nije padala kiša.",
+      "Ako bude padala kiša, utakmica će biti odgođena.",
+      "Kiša je padala cijeli dan, ali utakmica ipak nije odgođena.",
+      "Da je padala kiša, utakmica bi bila odgođena.",
+      "Da nije padala kiša, utakmica ne bi bila odgođena."
+     ],
+     "a": 4,
+     "e": "Türkçe cümle geçmişe ait gerçek dışı koşuldur: gerçekte yağmur yağmış ve maç ertelenmiştir. Boşnakçada 'da + olumsuz perfekt' ve ana cümlede olumsuz edilgen kondicional gerekir: Da nije padala kiša, utakmica ne bi bila odgođena. 'iako' tavız kurar; 'Ako bude' gerçek gelecek koşuldur; 'ali ... nije odgođena' gerçeği tersine çevirir; 'Da je padala' olumsuzlukları kaldırarak başka bir varsayım kurar.",
+     "l": 3
+    },
+    {
+     "q": "Stanovnici sela traže da se put popravi prije zime. — Bu cümlenin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Köy sakinleri yolu kıştan önce kendileri onardı.",
+      "Yol kış gelmeden onarıldı ve köylüler memnun.",
+      "Köy sakinleri yolun kıştan sonra onarılmasını istiyor.",
+      "Köy sakinleri yolun kıştan önce onarılmasını istiyor.",
+      "Köy sakinleri kış nedeniyle yola çıkamıyor."
+     ],
+     "a": 3,
+     "e": "'traže da se put popravi' bir isteği ve dönüşlü edilgeni (yolun onarılması) bildirir; 'prije zime' 'kıştan önce'dir. 'kendileri onardı' isteği gerçekleşmiş bir eyleme ve etken yapıya çevirir; 'onarıldı ve memnun' da eylemi tamamlanmış gösterir; 'kıştan sonra' zamanı ters çevirir; 'yola çıkamıyor' metinde olmayan bir durum anlatır. Ölçülen beceri: kip (istek), çatı ve zaman edatlarını korumak.",
+     "l": 1
+    },
+    {
+     "q": "Nijedan od kandidata nije ispunio sve uslove konkursa. — Bu cümlenin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Adaylardan hiçbiri ilanın tüm şartlarını karşılamadı.",
+      "Adayların hepsi ilanın tüm şartlarını karşıladı.",
+      "Adaylardan biri ilanın şartlarını karşılamadı.",
+      "Adayların hiçbiri ilana başvurmadı.",
+      "Adaylardan hiçbiri ilanın şartlarından hiçbirini karşılamadı."
+     ],
+     "a": 0,
+     "e": "'Nijedan od kandidata' 'adaylardan hiçbiri', 'nije ispunio sve uslove' 'tüm şartları karşılamadı' demektir; Boşnakçadaki çifte olumsuzluk Türkçede tek olumsuzlukla verilir. 'hepsi karşıladı' anlamı tersine çevirir; 'biri karşılamadı' niceliği değiştirir; 'başvurmadı' eylemi değiştirir; 'şartlardan hiçbirini' ise 'sve' (tümü) ifadesini 'hiçbiri' yaparak aşırı genelleme yapar: adaylar bazı şartları karşılamış olabilir.",
+     "l": 2
+    },
+    {
+     "q": "Mnogi smatraju da je odluka donesena prenaglo, bez dovoljno javne rasprave. — Bu cümlenin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Pek çok kişi, kararın aylarca süren uzun bir kamuoyu tartışmasından sonra alındığını düşünüyor.",
+      "Karar, kamuoyunun talebi üzerine aceleyle alındı.",
+      "Pek çok kişi, kararın yeterli kamuoyu tartışması yapılmadan aceleyle alındığını düşünüyor.",
+      "Pek çok kişi kararın ertelenmesini istiyor.",
+      "Bazı kişiler kamuoyu tartışmasının gereksiz olduğunu düşünüyor."
+     ],
+     "a": 2,
+     "e": "'Mnogi smatraju' 'pek çok kişi düşünüyor', 'donesena prenaglo' 'aceleyle alındı' (edilgen), 'bez dovoljno javne rasprave' 'yeterli kamuoyu tartışması olmadan' demektir. 'uzun bir tartışmadan sonra' anlamı tersine çevirir; 'kamuoyunun talebi üzerine' metinde olmayan bir neden ekler ve görüşü olgu gibi sunar; 'ertelenmesini istiyor' ve 'tartışma gereksiz' farklı iddialardır.",
+     "l": 2
+    },
+    {
+     "q": "Da je znao koliko je put opasan, nikad ne bi krenuo sam. — Bu cümlenin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Yolun ne kadar tehlikeli olduğunu bilseydi asla tek başına yola çıkmazdı.",
+      "Yolun tehlikeli olduğunu bildiği için tek başına yola çıkmadı.",
+      "Yolun tehlikeli olduğunu bilmesine rağmen tek başına yola çıktı.",
+      "Yol tehlikeli olursa tek başına yola çıkmayacak.",
+      "Yolun ne kadar tehlikeli olduğunu öğrenince yine de yalnız gitmeye karar verdi."
+     ],
+     "a": 0,
+     "e": "'Da je znao ..., ne bi krenuo' geçmişe ait gerçek dışı koşuldur: gerçekte bilmiyordu ve yalnız yola çıktı. Türkçede '-seydi ... -mazdı' ile verilir. 'bildiği için çıkmadı' olayı tersine çevirir; 'bilmesine rağmen çıktı' bilgiyi gerçekleşmiş sayar ve tavız kurar; 'olursa çıkmayacak' gerçek gelecek koşuldur; 'öğrenince karar verdi' koşulu zamana çevirip anlamı tersler.",
+     "l": 3
+    },
+    {
+     "q": "Iako se o tome rijetko govori, problem nasilja među vršnjacima sve je izraženiji. — Bu cümlenin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Akranlar arasındaki şiddet sık sık konuşulduğu için sorun azalıyor.",
+      "Bu konu nadiren konuşulsa da akran şiddeti sorunu giderek belirginleşiyor.",
+      "Akranlar arasındaki şiddet nadiren konuşulduğundan sorun ortadan kalktı.",
+      "Bu konu sık sık konuşulmasına rağmen akranlar arasındaki şiddet hiç artmıyor.",
+      "Akranlar arasındaki şiddet hiç konuşulmadı ve hep aynı düzeyde kaldı."
+     ],
+     "a": 1,
+     "e": "'Iako se rijetko govori' 'nadiren konuşulsa da' (tavız), 'sve je izraženiji' 'giderek belirginleşiyor' (artış) demektir; 'sve + karşılaştırma' giderek artan bir süreci bildirir. 'sık sık konuşulduğu için azalıyor' hem sıklığı hem yönü tersine çevirir; 'ortadan kalktı' ve 'artmıyor' artışı siler; 'hep aynı düzeyde' değişimi yok sayar. 'sve + komparativ' kalıbını iyi öğrenin.",
+     "l": 3
+    },
+    {
+     "q": "Sastanak je odgođen do daljnjeg. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Sastanak je završen ranije nego što je planirano.",
+      "Sastanak neće biti održan u planiranom terminu, a novi datum još nije određen.",
+      "Sastanak je konačno otkazan i nikad se više neće održati, ni u kojem drugom terminu.",
+      "Sastanak će se održati sutra u isto vrijeme.",
+      "Sastanak je trajao duže nego što je planirano."
+     ],
+     "a": 1,
+     "e": "'odgođen do daljnjeg' (ikinci bir duyuruya kadar ertelendi) iki bilgi içerir: toplantı planlanan zamanda yapılmayacak ve yeni tarih henüz belli değil. 'nikad se neće održati' ertelemeyi kesin iptale çevirerek aşırı genelleme yapar; 'sutra u isto vrijeme' tarihi belirli gösterir; erken bitme ve uzun sürme ise toplantının yapıldığını varsayar. Eş anlamlı cümle sorusunda kesinlik derecesini koruyun.",
+     "l": 2
+    },
+    {
+     "q": "Ovaj lijek se ne smije uzimati bez prethodnog savjetovanja s ljekarom. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Ovaj lijek se može uzimati i bez savjeta ljekara.",
+      "Ljekari ovaj lijek ne preporučuju nikome.",
+      "Ovaj lijek je zabranjen u svim apotekama.",
+      "Prije uzimanja ovog lijeka potrebno je posavjetovati se s ljekarom.",
+      "Ljekar mora uzimati ovaj lijek prije savjetovanja."
+     ],
+     "a": 3,
+     "e": "'ne smije se uzimati bez prethodnog savjetovanja' (önceden danışmadan alınmamalı) olumsuz bir yasağı dolaylı olarak anlatır; olumlu karşılığı 'prije uzimanja potrebno je posavjetovati se' (almadan önce danışmak gerekir) cümlesidir. 'može se uzimati i bez savjeta' yasağı kaldırır; 'ne preporučuju nikome' ve 'zabranjen u svim apotekama' aşırı genelleme yapar; 'Ljekar mora uzimati' rolleri karıştırır.",
+     "l": 1
+    },
+    {
+     "q": "Teško da će projekat biti završen do kraja godine. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Projekat će sigurno biti završen do kraja godine.",
+      "Projekat je bio težak, ali je završen prije kraja godine.",
+      "Projekat nikad neće biti završen.",
+      "Završetak projekta do kraja ove godine bit će jako težak i naporan posao.",
+      "Malo je vjerovatno da će projekat biti završen do kraja godine."
+     ],
+     "a": 4,
+     "e": "'Teško da ...' kalıbı 'zorlukla' değil, 'pek olası değil' anlamına gelir: Malo je vjerovatno da ... 'Projenin yıl sonuna kadar bitmesi pek olası değil.' En güçlü çeldirici, 'teško'yu kelimesi kelimesine 'zor' diye okuyup 'bit će jako težak posao' diyen seçenektir; anlam olasılıktan zorluğa kayar. 'sigurno' kesinliği tersine çevirir, 'nikad' aşırı genelleme yapar, 'je završen' olayı gerçekleşmiş sayar.",
+     "l": 3
+    },
+    {
+     "q": "Koliko god se trudio, nije uspijevao savladati njemački izgovor. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Nije se trudio, pa nije naučio njemački izgovor.",
+      "Zahvaljujući trudu, savladao je njemački izgovor.",
+      "Njemački izgovor mu je bio lak, pa se nije morao truditi.",
+      "Iako se mnogo trudio, nije mogao savladati njemački izgovor.",
+      "Trudio se samo onoliko koliko je bilo potrebno da nauči njemački izgovor."
+     ],
+     "a": 3,
+     "e": "'Koliko god + fiil' (ne kadar ... -se de) güçlü bir tavız kalıbıdır; anlamca 'Iako se mnogo trudio' (çok çabalamasına rağmen) ile örtüşür ve sonuç olumsuzdur. 'Nije se trudio' çabayı siler ve tavızı nedene çevirir; 'Zahvaljujući trudu' ve 'bio mu je lak' sonucu olumluya çevirir; 'samo koliko je bilo potrebno' çabanın derecesini azaltır. Tavız kalıplarını (iako, premda, koliko god, makar) birlikte çalışın.",
+     "l": 2
+    },
+    {
+     "q": "Ne samo da je kasnio, nego nije donio ni potrebne dokumente. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Kasnio je jer je zaboravio potrebne dokumente.",
+      "Nije kasnio, ali je zaboravio potrebne dokumente.",
+      "Donio je potrebne dokumente iako je kasnio.",
+      "Osim što je kasnio, nije donio ni potrebne dokumente.",
+      "Kasnio je samo zato što je tražio dokumente."
+     ],
+     "a": 3,
+     "e": "'Ne samo da ..., nego ni ...' iki olumsuz durumu üst üste ekler: hem geç kaldı hem de gerekli belgeleri getirmedi. 'Osim što ...' (-mesinin yanı sıra) aynı ekleme ilişkisini kurar. 'jer' ve 'samo zato što' iki olay arasında metinde olmayan bir neden-sonuç ilişkisi yaratır; 'Nije kasnio' ilk bilgiyi olumsuzlar; 'Donio je' ikinci bilgiyi tersine çevirir. Ölçülen beceri: ekleme kalıbını yeniden ifade etmek.",
+     "l": 2
+    },
+    {
+     "q": "Bez obzira na visoke cijene, broj turista na obali raste iz godine u godinu. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Zbog visokih cijena smještaja i hrane turisti iz godine u godinu sve rjeđe dolaze na obalu.",
+      "Kada cijene padnu, na obalu dolazi više turista.",
+      "Cijene na obali rastu jer dolazi sve više turista.",
+      "Broj turista na obali ne zavisi od godišnjeg doba.",
+      "Iako su cijene visoke, na obalu svake godine dolazi sve više turista."
+     ],
+     "a": 4,
+     "e": "'Bez obzira na' (-e bakmaksızın, -e rağmen) tavız bildirir ve 'iako' ile değiştirilebilir; 'raste iz godine u godinu' ise 'svake godine dolazi sve više' ile karşılanır. 'Zbog visokih cijena ... sve rjeđe' tavızı nedene çevirip yönü tersler; 'Kada cijene padnu' metinde olmayan bir koşul ekler; 'Cijene rastu jer' neden-sonucu ters kurar; 'ne zavisi od godišnjeg doba' konuyu değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "Odluka o zatvaranju škole izazvala je ogorčenje roditelja. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Roditelji su zatražili da se škola zatvori.",
+      "Roditelji su s olakšanjem prihvatili odluku o zatvaranju škole.",
+      "Roditelji su bili jako ljuti i nezadovoljni zbog odluke da se škola zatvori.",
+      "Škola je zatvorena zato što su roditelji bili ogorčeni.",
+      "Roditelji nisu znali ništa o odluci o zatvaranju škole."
+     ],
+     "a": 2,
+     "e": "'ogorčenje' (öfke, derin kızgınlık) olumsuz ve güçlü bir duygudur; 'izazvala je ogorčenje roditelja' anne babaların karar yüzünden çok kızgın ve memnuniyetsiz olduğunu anlatır. 'zatražili su da se zatvori' kararı velilere mal eder; 's olakšanjem' (rahatlamayla) duyguyu tersine çevirir; 'zato što su bili ogorčeni' neden-sonucu ters kurar; 'nisu znali ništa' tepkiyi yok sayar. Duygu kelimelerinin yönünü belirleyin.",
+     "l": 3
+    },
+    {
+     "q": "— Dobar dan, želio bih rezervisati sto za četiri osobe za subotu u osam.\n— ----\n— U redu, može i u devet, nema problema.",
+     "o": [
+      "Nažalost, u osam smo potpuno popunjeni. Slobodno imamo tek od devet.",
+      "Žao mi je, ali naš restoran subotom uveče uopće ne radi, otvoreni smo samo za ručak.",
+      "Naravno, za koliko osoba želite rezervaciju?",
+      "Kod nas se ne može platiti karticom.",
+      "Hvala vam, uživajte u večeri."
+     ],
+     "a": 0,
+     "e": "Son replik 'može i u devet' (dokuzda da olur) müşterinin önerilen yeni saati kabul ettiğini gösterir; bu yüzden boşlukta sekizin dolu olduğunu ve dokuzu öneren bir cevap gelmelidir. 'restoran ... ne radi' kapalı olduğunu söyler, dokuz önerisiyle çelişir; 'za koliko osoba' zaten verilen bilgiyi sorar; kartla ödeme ve 'uživajte' bağlamla ilgisizdir. Diyalogda boşluktan sonraki replik en güçlü ipucudur.",
+     "l": 1
+    },
+    {
+     "q": "— Čula sam da si dobila stipendiju za studij u Beču. Čestitam!\n— ----\n— Ma kakva sreća, to je rezultat tvog rada!",
+     "o": [
+      "Nažalost, nisam je dobila ove godine.",
+      "Ne idem u Beč, nego u Grac.",
+      "Hvala! Još ne mogu vjerovati da sam imala toliko sreće.",
+      "Studij u Beču je jako skup.",
+      "Ko ti je to rekao? To nije istina."
+     ],
+     "a": 2,
+     "e": "Son replikte 'Ma kakva sreća' (ne şansı) itirazı, önceki konuşmacının başarısını şansa bağladığını gösterir: 'Hâlâ bu kadar şanslı olduğuma inanamıyorum.' 'nisam je dobila' ve 'To nije istina' bursun alınmadığını söyler, tebrik ve devamla çelişir; Graz düzeltmesi ve Viyana'nın pahalılığı 'sreća' itirazını açıklamaz. Diyalog sorularında sondaki tepkinin neye cevap verdiğini bulun.",
+     "l": 2
+    },
+    {
+     "q": "— ----\n— Jesam, ali samo pola. Druga polovina mi je preteška.\n— Onda ti mogu posuditi svoj rječnik.",
+     "o": [
+      "Hoćeš li sutra ići na predavanje?",
+      "Gdje si kupio taj rječnik?",
+      "Koliko dugo već učiš bosanski?",
+      "Je li profesor danas bio na predavanju?",
+      "Jesi li pročitao članak koji nam je profesor zadao?"
+     ],
+     "a": 4,
+     "e": "Cevaptaki 'Jesam' (evet, -dim) 'Jesi li ...?' biçimindeki bir perfekt sorusuna verilen kısa cevaptır; 'samo pola' ve 'druga polovina' okunabilen bir metni, sözlük önerisi de zor bir metni gösterir: Jesi li pročitao članak ...? 'Hoćeš li' sorusuna 'Hoću' ile, 'Je li profesor' sorusuna 'Jeste/Bio je' ile cevap verilir; sözlük nereden alındı ve ne kadar süredir öğreniyor soruları 'pola' cevabına uymaz.",
+     "l": 3
+    },
+    {
+     "q": "— Izvinite, je li ovo mjesto slobodno?\n— ----\n— U redu, pitat ću nekog drugog.",
+     "o": [
+      "Jeste, izvolite sjesti.",
+      "Nažalost nije, čuvam ga za prijateljicu.",
+      "Voz kreće za pet minuta.",
+      "Ne znam, nisam iz ovog grada.",
+      "Hvala, vi ste jako ljubazni."
+     ],
+     "a": 1,
+     "e": "Son replik 'pitat ću nekog drugog' (başka birine soracağım) yerin boş olmadığını gösterir; bu yüzden olumsuz ve gerekçeli cevap uygundur: 'Maalesef değil, arkadaşıma tutuyorum.' 'Jeste, izvolite' yeri verir ve konuşmacının başkasına sorması anlamsızlaşır; trenin kalkış saati ve şehre yabancı olmak soruya cevap vermez; 'Hvala' teşekkürü soruyu soran kişiye ait olmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "— Moramo što prije donijeti odluku o budžetu za sljedeću godinu.\n— ----\n— Slažem se, bolje je pričekati dok ne dobijemo sve podatke.",
+     "o": [
+      "U pravu si, odlučimo odmah danas.",
+      "Mislim da je ipak prerano; još nemamo izvještaj o ovogodišnjim troškovima.",
+      "Budžet za sljedeću godinu već je usvojen na sjednici općinskog vijeća prošle sedmice.",
+      "Nemam pojma o čemu govoriš.",
+      "Troškovi su ove godine bili manji nego lani."
+     ],
+     "a": 1,
+     "e": "Üçüncü replik 'Slažem se, bolje je pričekati' (katılıyorum, beklemek daha iyi) bir öneriye katılır; demek ki boşlukta beklemeyi öneren ve eksik veriden söz eden bir cevap vardır: 'Bence henüz erken; bu yılın harcama raporu elimizde yok.' 'odlučimo odmah' tersini önerir; 'već usvojen' tartışmayı anlamsızlaştırır; 'Nemam pojma' ve harcamaların düşük olması bekleme gerekçesi sunmaz.",
+     "l": 3
+    },
+    {
+     "q": "— Kako ti je bilo prvog dana na novom poslu?\n— ----\n— Ne brini, svima je na početku teško.",
+     "o": [
+      "Prilično naporno, imam osjećaj da ništa ne razumijem.",
+      "Odlično, sve mi je bilo jasno od prvog trenutka.",
+      "Još nisam počeo raditi tamo.",
+      "Posao je blizu moje kuće.",
+      "Šef mi je odmah dao povišicu."
+     ],
+     "a": 0,
+     "e": "Son replik 'Ne brini, svima je na početku teško' (merak etme, başta herkes zorlanır) bir yakınmaya verilen teselli cevabıdır; boşlukta zorlandığını anlatan bir ifade olmalıdır: 'Oldukça yorucu, hiçbir şey anlamıyormuşum gibi hissediyorum.' 'Odlično, sve jasno' ve 'povišica' olumlu deneyimdir, teselliye gerek bırakmaz; 'još nisam počeo' soruyla çelişir; işin evine yakınlığı zorluk bildirmez.",
+     "l": 1
+    },
+    {
+     "q": "— Jesi li vidio da su opet poskupjele karte za tramvaj?\n— ----\n— Možda, ali ja svoj tramvaj ipak ne bih mijenjao za gužve i traženje parkinga.",
+     "o": [
+      "Jesam. Uskoro će se više isplatiti voziti se vlastitim autom.",
+      "Nisam, ali ionako uvijek idem pješice.",
+      "Jesam, i zato sam prošle sedmice prodao auto.",
+      "Tramvaj danas ne vozi zbog štrajka.",
+      "Karte su prošlog mjeseca pojeftinile."
+     ],
+     "a": 0,
+     "e": "Son replik 'Možda, ali ... ne bih mijenjao za gužve i traženje parkinga' (belki, ama tramvayımı trafik ve park yeri derdine değişmem) otomobil kullanmayı öneren bir görüşe itirazdır: 'Yakında kendi arabanla gitmek daha kârlı olacak.' 'idem pješice' ve 'prodao auto' arabayı gündemden çıkarır; grev ve fiyatların düşmesi ilk replikle ve itirazla bağlantı kurmaz. Örtük öneriye verilen cevabı yakalamak C1 becerisidir.",
+     "l": 3
+    },
+    {
+     "q": "(I) Tinejdžerima je potrebno više sna nego odraslima. (II) Ipak, mnogi od njih spavaju manje od sedam sati. (III) Jedan od razloga je korištenje mobitela do kasno u noć. (IV) Mobiteli su postali dostupni većini ljudi krajem devedesetih godina. (V) Nedostatak sna utiče na koncentraciju i uspjeh u školi.\n\nParçada anlam bütünlüğünü bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parçanın konusu ergenlerin uyku eksikliği, nedenleri ve sonuçlarıdır. (IV) cümlesi cep telefonlarının yaygınlaşma tarihini verir; telefon kelimesiyle (III) cümlesine bağlı görünse de konuyu uykudan teknoloji tarihine kaydırır. (V) cümlesi uyku eksikliğinin sonucunu anlatarak akışı sürdürür. Anlam bütünlüğü sorularında ortak kelimeye değil, ana fikre bakın.",
+     "l": 1
+    },
+    {
+     "q": "(I) Nacionalni park Una nalazi se na sjeverozapadu Bosne i Hercegovine. (II) Bosna i Hercegovina ima kratak izlaz na Jadransko more kod Neuma. (III) Park je poznat po brojnim slapovima i čistoj vodi rijeke Une. (IV) Najpoznatiji među tim slapovima je Štrbački buk. (V) Ljubitelji adrenalina ovdje se mogu baviti raftingom i kajakom.\n\nParçada anlam bütünlüğünü bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Parça Una Milli Parkı'nı tanıtır: konumu, şelaleleri, en ünlü şelalesi ve parktaki etkinlikler. (II) cümlesi ülkenin Adriyatik'e kısa çıkışından söz eder; aynı ülkeyle ilgili ve doğru bir bilgi olsa da parkla bağlantısı yoktur. (IV) cümlesindeki 'tim slapovima' ifadesi (III) cümlesine gönderme yapar, bu yüzden akış (III)–(IV) arasında kesintisizdir. Aynı ülke ya da şehir hakkında olmak, konuya ait olmak demek değildir.",
+     "l": 2
+    },
+    {
+     "q": "(I) Volontiranje mladima pruža priliku da steknu radno iskustvo. (II) Volonteri često rade u udruženjima koja pomažu starijim osobama ili djeci. (III) Većina takvih udruženja finansira se iz donacija i međunarodnih projekata. (IV) Kroz taj rad mladi razvijaju vještine komunikacije i timskog rada. (V) Osim toga, mnogi poslodavci cijene volontersko iskustvo pri zapošljavanju.\n\nParçada anlam bütünlüğünü bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Parçanın ana fikri gönüllülüğün gençlere sağladığı yararlardır: iş deneyimi, iletişim becerisi, işverenlerin takdiri. (III) cümlesi derneklerin nasıl finanse edildiğini anlatır; 'udruženja' kelimesiyle (II) cümlesine bağlı göründüğü için fark etmesi zordur. Ayrıca (IV) cümlesindeki 'Kroz taj rad' ifadesi doğrudan (II) cümlesindeki gönüllü çalışmaya gönderme yapar; araya giren (III) bu bağı koparır.",
+     "l": 3
+    },
+    {
+     "q": "(I) Plastika se u prirodi razgrađuje stotinama godina. (II) Zbog toga se sve više zemalja odlučuje na ograničavanje upotrebe plastičnih kesa. (III) U mnogim trgovinama kupci sada moraju platiti svaku kesu. (IV) Na taj način potrošnja kesa u tim zemljama znatno je smanjena. (V) Prve plastične mase proizvedene su još u 19. stoljeću.\n\nParçada anlam bütünlüğünü bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça plastiğin doğada çok geç ayrışmasını neden olarak sunar ve poşet kullanımını sınırlayan önlemleri ve sonuçlarını anlatır: (I) neden, (II) karar, (III) uygulama, (IV) sonuç. (V) cümlesi ilk plastiklerin üretim tarihini verir; plastikle ilgili doğru bir bilgi olsa da neden-önlem-sonuç zincirine katkı yapmaz. Son cümlenin de konudan sapabileceğini unutmayın.",
+     "l": 2
+    },
+    {
+     "q": "(I) Mnogi gradovi u regionu imaju bogatu i burnu historiju. (II) Učenje kroz igru sve se češće primjenjuje u osnovnim školama. (III) Djeca kroz igru lakše pamte nove pojmove i pravila. (IV) Osim toga, igra razvija saradnju, kreativnost i samopouzdanje. (V) Zbog toga mnogi nastavnici na časovima redovno koriste edukativne igre.\n\nParçada anlam bütünlüğünü bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 0,
+     "e": "Parçanın konusu ilkokullarda oyun yoluyla öğrenmedir; bu konu (II) cümlesinde açılır ve (III), (IV), (V) cümleleri yararları ve sonucu anlatır. (I) cümlesi bölgedeki şehirlerin tarihinden söz eder ve sonraki hiçbir cümleyle bağ kurmaz. Bu soru tipinde birinci cümle de konudan sapabilir; ana fikri ilk cümleden değil, cümlelerin çoğunluğunun paylaştığı konudan belirleyin.",
+     "l": 3
+    },
+    {
+     "q": "(I) Stećci su srednjovjekovni nadgrobni spomenici koji se najviše nalaze u Bosni i Hercegovini. (II) Mnogi od njih ukrašeni su motivima lova, plesa i biljaka. (III) Ti ukrasi danas su važan izvor saznanja o životu ljudi tog vremena. (IV) Turisti koji posjećuju Bosnu često kupuju suvenire od drveta i bakra. (V) Zbog svoje vrijednosti stećci su upisani na UNESCO-ovu listu svjetske baštine.\n\nParçada anlam bütünlüğünü bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça stećak adlı ortaçağ mezar taşlarını anlatır: ne oldukları, süslemeleri, bu süslemelerin önemi ve UNESCO listesine girmeleri. (IV) cümlesi turistlerin aldığı hediyelikleri anlatır; Bosna ve turizm çağrışımıyla ilgili görünse de mezar taşlarıyla bağlantısı yoktur. (V) cümlesindeki 'svoje vrijednosti' ifadesi (III) cümlesinde anlatılan değere bağlanır ve akışı tamamlar.",
+     "l": 1
+    },
+    {
+     "q": "Mnogi ljudi vjeruju da je doručak najvažniji obrok u danu. ---- Neka novija istraživanja, naime, nisu pronašla jasnu vezu između preskakanja doručka i povećanja tjelesne težine.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Zato svi nutricionisti preporučuju obilan doručak.",
+      "Doručak se u Bosni često sastoji od pite i jogurta.",
+      "Preskakanje doručka glavni je uzrok gojaznosti.",
+      "Ipak, naučnici o tome nemaju jedinstven stav.",
+      "Najzdraviji doručak sadrži voće i žitarice."
+     ],
+     "a": 3,
+     "e": "Boşluktan sonraki cümlede 'naime' (çünkü, şöyle ki) bir önceki iddiayı açıklar: bazı araştırmalar kahvaltı ile kilo arasında bağ bulamamıştır. Bu açıklamaya ihtiyaç duyan iddia 'bilim insanları bu konuda hemfikir değil' cümlesidir; 'Ipak' da ilk cümledeki yaygın inanca karşıtlık kurar. 'svi nutricionisti' ve 'glavni uzrok gojaznosti' sonraki cümleyle çelişir; diğerleri konuyu değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "---- Prvo, jezik se najbolje uči u stvarnim životnim situacijama. Drugo, boravak u inostranstvu razvija samostalnost i sposobnost prilagođavanja.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Studiranje u inostranstvu preskupo je za većinu studenata.",
+      "Mnogi studenti nakon povratka ne mogu naći posao.",
+      "Studiranje u inostranstvu ima nekoliko važnih prednosti.",
+      "Strani jezici danas se mogu učiti i preko interneta.",
+      "Većina studenata ne želi napustiti svoju zemlju."
+     ],
+     "a": 2,
+     "e": "Boşluktan sonra 'Prvo' ve 'Drugo' (birincisi, ikincisi) ile iki olumlu gerekçe sıralanır; demek ki boşluktaki cümle bu sıralamayı başlatan genel bir yargı olmalıdır: 'Yurt dışında okumanın birkaç önemli avantajı vardır.' Pahalılık, iş bulamama ve gitmek istememe olumsuz yönlerdir ve sıralanan avantajlarla çelişir; internetten dil öğrenme ise yurt dışını gereksiz gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Sarajevski tramvaj jedan je od najstarijih u Evropi. ---- Danas ga svakodnevno koriste hiljade građana, iako mnogi smatraju da su vozila zastarjela.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Tramvaji su ekološki prihvatljiviji od automobila.",
+      "Gradske vlasti planiraju potpuno ukinuti tramvaj i zamijeniti ga autobusima sljedeće godine.",
+      "Prve linije, koje su vukli konji, uvedene su još krajem 19. stoljeća.",
+      "Sarajevo je glavni grad Bosne i Hercegovine.",
+      "Karte se mogu kupiti na kiosku ili kod vozača."
+     ],
+     "a": 2,
+     "e": "İlk cümle tramvayın Avrupa'nın en eskilerinden biri olduğunu söyler; boşluğa bu iddiayı destekleyen tarihî bilgi gelir: atlı tramvay hatları daha 19. yüzyılın sonunda kurulmuştur. Ardından 'Danas' (bugün) ile geçmişten bugüne doğal bir geçiş yapılır. Çevreye etki, bilet satışı ve başkent bilgisi 'en eski' iddiasını desteklemez; tramvayın kaldırılacağı bilgisi ise sonraki cümleyle uyuşmaz.",
+     "l": 2
+    },
+    {
+     "q": "Sve više kompanija uvodi četverodnevnu radnu sedmicu. Zagovornici tvrde da zaposleni tako imaju više vremena za odmor i porodicu. ---- Oni upozoravaju da bi kraća sedmica mogla povećati pritisak na radnike da isti posao obave za manje vremena.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Zbog toga su svi zaposleni zadovoljni.",
+      "Kritičari, međutim, nisu toliko optimistični.",
+      "Prva takva kompanija osnovana je prošle godine.",
+      "Na primjer, neki radnici slobodan dan koriste za sport.",
+      "Zaposleni u javnom sektoru rade osam sati dnevno."
+     ],
+     "a": 1,
+     "e": "Boşluktan sonraki cümle 'Oni upozoravaju' (onlar uyarıyor) ile başlar ve olumsuz bir görüş aktarır; 'Oni' zamiri savunuculara değil, yeni bir gruba gönderme yapmalıdır. Bu yüzden eleştirmenleri tanıtan ve 'međutim' ile karşıtlık kuran cümle gelir. 'svi zaposleni zadovoljni' uyarıyla çelişir; 'Na primjer' cümlesi savunucuların görüşünü sürdürür ve 'Oni' zamirini açıklamaz; diğerleri konudan sapar.",
+     "l": 3
+    },
+    {
+     "q": "Pčelarstvo ima dugu tradiciju u Bosni i Hercegovini. ---- Na primjer, med s planinskih livada cijenjen je i daleko izvan granica zemlje.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Pčele ne mogu preživjeti u planinskim krajevima.",
+      "Med se najčešće koristi kao lijek protiv prehlade.",
+      "Pčelarstvo je relativno nova djelatnost u ovoj regiji.",
+      "Domaći med poznat je po visokom kvalitetu.",
+      "Uvozni med je jeftiniji od domaćeg."
+     ],
+     "a": 3,
+     "e": "'Na primjer' (örneğin) bir önceki genel yargıyı örnekler; örnek, dağ çayırlarından elde edilen balın ülke dışında da değer görmesidir. Bu örneğin desteklediği genel yargı 'yerli bal yüksek kalitesiyle bilinir' cümlesidir. Arıların dağda yaşayamaması örnekle, 'yeni bir faaliyet' ilk cümleyle çelişir; soğuk algınlığı ve ithal balın fiyatı örnekle bağlantı kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "Posljednjih deset godina iz zemalja Zapadnog Balkana iselio se velik broj mladih i obrazovanih ljudi. Najčešće odlaze ljekari, medicinske sestre i inženjeri, i to uglavnom u Njemačku, Austriju i Sloveniju. Ankete pokazuju da mladi ne odlaze samo zbog plata: jednako važni razlozi su nepovjerenje u institucije, korupcija i osjećaj da trud ne donosi uspjeh. Posljedice se već osjećaju u zdravstvu, gdje pojedine bolnice teško pronalaze specijaliste. Neki ekonomisti ipak ističu i pozitivnu stranu: novac koji iseljenici šalju porodicama predstavlja značajan izvor prihoda za mnoga domaćinstva. Većina se ipak slaže da taj novac ne može nadoknaditi gubitak znanja i radne snage, te da je potrebno stvoriti uslove u kojima će mladi vidjeti budućnost u vlastitoj zemlji.\n\nMetne göre gençlerin göç etme nedenleri arasında hangisi sayılmamıştır?",
+     "o": [
+      "Kurumlara güvensizlik",
+      "Yolsuzluk",
+      "Konut fiyatlarının yüksekliği",
+      "Emeğin karşılığını alamama duygusu",
+      "Ücretler"
+     ],
+     "a": 2,
+     "e": "Metin gençlerin 'samo zbog plata' (yalnızca ücretler yüzünden) gitmediğini söyler ve ücretlerin yanında 'nepovjerenje u institucije' (kurumlara güvensizlik), 'korupcija' (yolsuzluk) ve 'osjećaj da trud ne donosi uspjeh' (emeğin karşılık bulmadığı duygusu) nedenlerini sayar. Konut fiyatları metinde hiç geçmez. 'ne samo zbog plata' ifadesi ücretlerin de bir neden olduğunu gösterir; bu yüzden ücretleri elemek bir tuzaktır.",
+     "l": 1
+    },
+    {
+     "q": "Posljednjih deset godina iz zemalja Zapadnog Balkana iselio se velik broj mladih i obrazovanih ljudi. Najčešće odlaze ljekari, medicinske sestre i inženjeri, i to uglavnom u Njemačku, Austriju i Sloveniju. Ankete pokazuju da mladi ne odlaze samo zbog plata: jednako važni razlozi su nepovjerenje u institucije, korupcija i osjećaj da trud ne donosi uspjeh. Posljedice se već osjećaju u zdravstvu, gdje pojedine bolnice teško pronalaze specijaliste. Neki ekonomisti ipak ističu i pozitivnu stranu: novac koji iseljenici šalju porodicama predstavlja značajan izvor prihoda za mnoga domaćinstva. Većina se ipak slaže da taj novac ne može nadoknaditi gubitak znanja i radne snage, te da je potrebno stvoriti uslove u kojima će mladi vidjeti budućnost u vlastitoj zemlji.\n\nMetne göre göçün sonuçları şu anda özellikle hangi alanda hissedilmektedir?",
+     "o": [
+      "Eğitimde; okullar öğretmen bulamıyor.",
+      "Tarımda; köyler hızla boşalıyor.",
+      "Turizmde; birçok otel personel eksikliği yüzünden kapanmak zorunda kalıyor.",
+      "Sağlıkta; bazı hastaneler uzman hekim bulmakta zorlanıyor.",
+      "Bankacılıkta; krediler azalıyor."
+     ],
+     "a": 3,
+     "e": "Metin 'Posljedice se već osjećaju u zdravstvu, gdje pojedine bolnice teško pronalaze specijaliste' der: sonuçlar şimdiden sağlıkta hissediliyor, bazı hastaneler uzman bulmakta zorlanıyor. 'zdravstvo' (sağlık) ve 'specijalisti' (uzman hekimler) anahtar kelimelerdir. Eğitim, tarım, turizm ve bankacılık metinde geçmez; bunlar konuya uygun görünen ama metne dayanmayan çeldiricilerdir.",
+     "l": 1
+    },
+    {
+     "q": "Posljednjih deset godina iz zemalja Zapadnog Balkana iselio se velik broj mladih i obrazovanih ljudi. Najčešće odlaze ljekari, medicinske sestre i inženjeri, i to uglavnom u Njemačku, Austriju i Sloveniju. Ankete pokazuju da mladi ne odlaze samo zbog plata: jednako važni razlozi su nepovjerenje u institucije, korupcija i osjećaj da trud ne donosi uspjeh. Posljedice se već osjećaju u zdravstvu, gdje pojedine bolnice teško pronalaze specijaliste. Neki ekonomisti ipak ističu i pozitivnu stranu: novac koji iseljenici šalju porodicama predstavlja značajan izvor prihoda za mnoga domaćinstva. Većina se ipak slaže da taj novac ne može nadoknaditi gubitak znanja i radne snage, te da je potrebno stvoriti uslove u kojima će mladi vidjeti budućnost u vlastitoj zemlji.\n\nBazı ekonomistlerin göçle ilgili vurguladığı olumlu yön hangisidir?",
+     "o": [
+      "Göçmenlerin kısa süre içinde ülkelerine geri dönmesi",
+      "İşsizliğin ülkede tamamen ortadan kalkması",
+      "Yurt dışında edinilen bilginin hemen ülkeye aktarılması",
+      "Ülkedeki ücretlerin hızla yükselmesi",
+      "Göçmenlerin ailelerine gönderdiği paranın birçok hane için önemli bir gelir kaynağı olması"
+     ],
+     "a": 4,
+     "e": "Metinde 'Neki ekonomisti ipak ističu i pozitivnu stranu: novac koji iseljenici šalju porodicama predstavlja značajan izvor prihoda' denir: göçmenlerin ailelerine gönderdiği para birçok hane için önemli bir gelir kaynağıdır. Geri dönüş, işsizliğin bitmesi, bilgi aktarımı ve ücret artışı metinde yoktur; hatta metin bilgi kaybının telafi edilemediğini söyler. 'ističu pozitivnu stranu' ifadesi cevabın yerini gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Posljednjih deset godina iz zemalja Zapadnog Balkana iselio se velik broj mladih i obrazovanih ljudi. Najčešće odlaze ljekari, medicinske sestre i inženjeri, i to uglavnom u Njemačku, Austriju i Sloveniju. Ankete pokazuju da mladi ne odlaze samo zbog plata: jednako važni razlozi su nepovjerenje u institucije, korupcija i osjećaj da trud ne donosi uspjeh. Posljedice se već osjećaju u zdravstvu, gdje pojedine bolnice teško pronalaze specijaliste. Neki ekonomisti ipak ističu i pozitivnu stranu: novac koji iseljenici šalju porodicama predstavlja značajan izvor prihoda za mnoga domaćinstva. Većina se ipak slaže da taj novac ne može nadoknaditi gubitak znanja i radne snage, te da je potrebno stvoriti uslove u kojima će mladi vidjeti budućnost u vlastitoj zemlji.\n\nParçadan çıkarılabilecek en kapsamlı sonuç hangisidir?",
+     "o": [
+      "Gençler yalnızca daha yüksek ücret için göç etmektedir.",
+      "Göçmenlerin gönderdiği para, ülkenin yaşadığı bilgi ve iş gücü kaybını tamamen telafi etmektedir.",
+      "Göçün maddi bir yararı olsa da asıl çözüm, gençlere kendi ülkelerinde gelecek sunmaktır.",
+      "Göç yalnızca sağlık çalışanlarını etkilemektedir.",
+      "Ekonomistlerin tamamı göçü olumlu bir gelişme olarak görmektedir."
+     ],
+     "a": 2,
+     "e": "Son cümle metnin vardığı yargıdır: gönderilen para bilgi ve iş gücü kaybını telafi edemez, gençlerin kendi ülkelerinde gelecek görebileceği koşullar yaratılmalıdır. Doğru seçenek hem olumlu yönü hem bu sonucu birleştirir. 'yalnızca ücret' metindeki 'ne samo zbog plata' ile çelişir; 'tamamen telafi' son cümleyi tersine çevirir; 'yalnızca sağlık' ve 'ekonomistlerin tamamı' aşırı genellemedir.",
+     "l": 3
+    },
+    {
+     "q": "Dugo se vjerovalo da je san period u kojem mozak jednostavno miruje. Danas, međutim, znamo da je mozak tokom sna veoma aktivan. Jedna od njegovih najvažnijih zadaća jeste učvršćivanje pamćenja: informacije koje smo tokom dana usvojili prenose se iz kratkoročnog u dugoročno pamćenje. U jednom eksperimentu studenti koji su nakon učenja spavali zapamtili su znatno više riječi od onih koji su isto vrijeme proveli budni. Istraživači ipak upozoravaju da rezultati ne znače da se može učiti u snu, nego samo da san pomaže da se već naučeno sačuva. Zbog toga stručnjaci studentima savjetuju da ne žrtvuju san neposredno pred ispit, jer probdjevena noć može poništiti učinak učenja.\n\nMetne göre uykuyla ilgili uzun süre kabul gören görüş neydi?",
+     "o": [
+      "Uykunun hafızayı güçlendirdiği",
+      "Uykuda yeni bilgi öğrenilebileceği",
+      "Öğrencilerin sınavdan önce daha az uyuması gerektiği",
+      "Uykunun yalnızca bedensel yorgunluğu giderdiği",
+      "Uyku sırasında beynin dinlendiği ve etkinlik göstermediği"
+     ],
+     "a": 4,
+     "e": "Metnin ilk cümlesi 'Dugo se vjerovalo da je san period u kojem mozak jednostavno miruje' der: uzun süre uykunun beynin sadece dinlendiği bir dönem olduğuna inanılmıştır. 'Danas, međutim, znamo' ile bu görüş çürütülür. Hafızanın güçlenmesi bugünkü bilgidir, eski görüş değildir; uykuda öğrenme metinde reddedilir; az uyuma önerisi metnin tavsiyesinin tersidir; bedensel yorgunluk metinde geçmez.",
+     "l": 1
+    },
+    {
+     "q": "Dugo se vjerovalo da je san period u kojem mozak jednostavno miruje. Danas, međutim, znamo da je mozak tokom sna veoma aktivan. Jedna od njegovih najvažnijih zadaća jeste učvršćivanje pamćenja: informacije koje smo tokom dana usvojili prenose se iz kratkoročnog u dugoročno pamćenje. U jednom eksperimentu studenti koji su nakon učenja spavali zapamtili su znatno više riječi od onih koji su isto vrijeme proveli budni. Istraživači ipak upozoravaju da rezultati ne znače da se može učiti u snu, nego samo da san pomaže da se već naučeno sačuva. Zbog toga stručnjaci studentima savjetuju da ne žrtvuju san neposredno pred ispit, jer probdjevena noć može poništiti učinak učenja.\n\nMetinde sözü edilen deneyin sonucu hangisidir?",
+     "o": [
+      "Uyanık kalan öğrenciler, uyuyanlardan daha çok kelime hatırladı.",
+      "İki grup arasında hatırlanan kelime sayısı bakımından fark bulunmadı.",
+      "Öğrendikten sonra uyuyan öğrenciler, uyanık kalanlardan belirgin biçimde daha çok kelime hatırladı.",
+      "Uyurken kulaklıkla dinletilen kelimeler, öğrenciler tarafından ertesi gün de hatırlanarak kalıcı olarak öğrenildi.",
+      "Uyuyan öğrenciler öğrendikleri kelimelerin çoğunu unuttu."
+     ],
+     "a": 2,
+     "e": "Metinde 'studenti koji su nakon učenja spavali zapamtili su znatno više riječi od onih koji su isto vrijeme proveli budni' denir: öğrendikten sonra uyuyanlar, aynı süreyi uyanık geçirenlerden belirgin biçimde ('znatno') daha çok kelime hatırladı. Uyanık grubun üstünlüğü ve fark olmaması sonucu tersine çevirir; uykuda dinletilen kelimeler deneyde yoktur; unutma iddiası metinle çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Dugo se vjerovalo da je san period u kojem mozak jednostavno miruje. Danas, međutim, znamo da je mozak tokom sna veoma aktivan. Jedna od njegovih najvažnijih zadaća jeste učvršćivanje pamćenja: informacije koje smo tokom dana usvojili prenose se iz kratkoročnog u dugoročno pamćenje. U jednom eksperimentu studenti koji su nakon učenja spavali zapamtili su znatno više riječi od onih koji su isto vrijeme proveli budni. Istraživači ipak upozoravaju da rezultati ne znače da se može učiti u snu, nego samo da san pomaže da se već naučeno sačuva. Zbog toga stručnjaci studentima savjetuju da ne žrtvuju san neposredno pred ispit, jer probdjevena noć može poništiti učinak učenja.\n\nAraştırmacıların uyarısına göre deneyin sonuçları ----.",
+     "o": [
+      "uykuda öğrenilebileceğini değil, uykunun öğrenilmiş bilgiyi korumaya yardım ettiğini gösterir",
+      "uykuda yabancı dil öğrenilebileceğini kanıtlar",
+      "yalnızca üniversite öğrencileri için geçerlidir",
+      "kısa süreli hafızanın uzun süreli hafızadan önemli olduğunu gösterir",
+      "küçük bir örneklem ve hatalı bir yönteme dayandığı için bilimsel açıdan hiç dikkate alınmamalıdır"
+     ],
+     "a": 0,
+     "e": "Metin 'rezultati ne znače da se može učiti u snu, nego samo da san pomaže da se već naučeno sačuva' der: sonuçlar uykuda öğrenilebileceği anlamına gelmez, yalnızca uykunun öğrenilmiş olanın korunmasına yardım ettiğini gösterir. 'ne ..., nego samo ...' kalıbı iddiayı daraltır. Uykuda dil öğrenme bu uyarının tam tersidir; öğrencilere sınırlama, kısa süreli hafıza ve yöntem hatası metinde yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Dugo se vjerovalo da je san period u kojem mozak jednostavno miruje. Danas, međutim, znamo da je mozak tokom sna veoma aktivan. Jedna od njegovih najvažnijih zadaća jeste učvršćivanje pamćenja: informacije koje smo tokom dana usvojili prenose se iz kratkoročnog u dugoročno pamćenje. U jednom eksperimentu studenti koji su nakon učenja spavali zapamtili su znatno više riječi od onih koji su isto vrijeme proveli budni. Istraživači ipak upozoravaju da rezultati ne znače da se može učiti u snu, nego samo da san pomaže da se već naučeno sačuva. Zbog toga stručnjaci studentima savjetuju da ne žrtvuju san neposredno pred ispit, jer probdjevena noć može poništiti učinak učenja.\n\nMetinde geçen 'probdjevena noć' ifadesinin anlamı hangisidir?",
+     "o": [
+      "Erken yatılan ve uzun uyunan gece",
+      "Kâbuslarla geçen huzursuz gece",
+      "Hiç uyumadan, uyanık geçirilen gece",
+      "Sınavın ertesinde gelen gece",
+      "Arkadaşlarla eğlenerek geçirilen gece"
+     ],
+     "a": 2,
+     "e": "'probdjeti' (gece boyunca uyanık kalmak) fiilinin edilgen ortacı 'probdjeven'dir; 'probdjevena noć' uykusuz, uyanık geçirilen gecedir. Bağlam da bunu doğrular: uzmanlar sınavdan hemen önce uykudan fedakârlık edilmemesini öğütler, çünkü böyle bir gece öğrenmenin etkisini silebilir. Erken yatmak tersini anlatır; kâbus, sınav sonrası ve eğlence anlamları bağlamdaki 'ne žrtvuju san' uyarısıyla örtüşmez.",
      "l": 3
     }
    ]
