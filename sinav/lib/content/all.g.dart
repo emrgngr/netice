@@ -36,9 +36,13 @@ import 'kimya.g.dart';
 import 'kimya_ayt.g.dart';
 import 'biyoloji.g.dart';
 import 'biyoloji_ayt.g.dart';
+import 'tarih_ayt.g.dart';
+import 'cografya_ayt.g.dart';
 import 'fen.g.dart';
 import 'inkilap.g.dart';
 import 'din.g.dart';
+import 'din_lise.g.dart';
+import 'din_ayt.g.dart';
 import 'kolluk.g.dart';
 import 'kmev_teskilat.g.dart';
 import 'kmev_yonetmelik.g.dart';
@@ -275,9 +279,13 @@ const allSubjects = <Subject>[
   subject_kimya_ayt,
   subject_biyoloji,
   subject_biyoloji_ayt,
+  subject_tarih_ayt,
+  subject_cografya_ayt,
   subject_fen,
   subject_inkilap,
   subject_din,
+  subject_din_lise,
+  subject_din_ayt,
   subject_kolluk,
   subject_kmev_teskilat,
   subject_kmev_yonetmelik,
