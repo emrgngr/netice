@@ -3,7 +3,7 @@
 - Görev: asliye hukuk ve sulh hukuk mahkemeleri, özel mahkemeler, görevsizlik kararı ve sonuçları
 - Yetki: genel yetki, özel yetki, kesin yetki, yetki sözleşmesi ve yetki itirazı
 - Taraflar: taraf ve dava ehliyeti, dava takip yetkisi, dava arkadaşlığı, asli ve fer'i müdahale, davanın ihbarı
-- Dava şartları ve ilk itirazlar; dava türleri (eda, tespit, inşai, belirsiz alacak, kısmi dava)
+- Dava şartları ve ilk itirazlar; dava türleri (eda, tespit, inşai, kısmi dava)
 - Yargılama aşamaları, süreler, iddia ve savunmanın genişletilmesi yasağı, ıslah
 - İspat ve deliller: ispat yükü, kesin ve takdiri deliller, senetle ispat zorunluluğu, hukuka aykırı deliller
 - Davaya son veren taraf işlemleri, geçici hukuki korumalar, kanun yolları, kesin hüküm, arabuluculuk ve tahkim
@@ -46,7 +46,7 @@ Bu ilkenin istisnası **resen araştırma ilkesidir.** Kamu düzenini ilgilendir
 
 ### Taleple bağlılık: somut örnek
 
-Davacı 50.000 TL tazminat istemiş, yapılan bilirkişi incelemesinde zararın 70.000 TL olduğu anlaşılmıştır. Hâkim **50.000 TL**'ye hükmeder; fazlasına karar veremez. Davacı fazlasını almak istiyorsa ıslah yoluyla talebini artırmalı veya belirsiz alacak davası açmışsa talebini artırmalıdır. Zarar 30.000 TL çıkarsa hâkim 30.000 TL'ye hükmeder ve fazlayı reddeder; çünkü **daha azına karar verebilir.**
+Davacı 50.000 TL tazminat istemiş, yapılan bilirkişi incelemesinde zararın 70.000 TL olduğu anlaşılmıştır. Hâkim **50.000 TL**'ye hükmeder; fazlasına karar veremez. Davacı fazlasını almak istiyorsa ıslah yoluyla talebini artırmalı ya da kısmi dava açmışsa talebini HMK m. 109/4 uyarınca bir defaya mahsus artırmalıdır. Zarar 30.000 TL çıkarsa hâkim 30.000 TL'ye hükmeder ve fazlayı reddeder; çünkü **daha azına karar verebilir.**
 
 :::ornek Örnek 1 — Kavram eşleştirme
 Aşağıdaki durumlar ile HMK'daki yargılama ilkeleri eşleştirilmiştir.
@@ -291,22 +291,24 @@ E) Şirketin feshi davası
 Çözüm: Doğru cevap **A**. Birikmiş kira bedellerinin ödenmesinin istenmesi, davalının bir şeyi **vermeye** mahkûm edilmesine yöneliktir; bu bir **eda davasıdır** ve hükmü cebri icraya konu olabilir. B, C, D ve E'de mahkeme kararıyla yeni bir hukuki durum yaratılmakta (evliliğin sona ermesi, paylı mülkiyetin bitmesi, soybağının kurulması, şirketin sona ermesi) veya mevcut durum değiştirilmektedir; bunlar inşai davalardır. Ayırt edici soru: "Karar, kesinleşmesiyle kendiliğinden yeni bir hukuki durum mu yaratıyor, yoksa davalıyı bir edime mi mahkûm ediyor?"
 :::
 
-### Belirsiz alacak davası (m. 107)
+### Kısmi dava (m. 109) ve kaldırılan belirsiz alacak davası
 
-Davacı, dava açarken alacağın miktarını veya değerini **tam ve kesin olarak belirleyebilmesi kendisinden beklenemiyorsa ya da bu imkânsızsa**, hukuki ilişkiyi ve **asgari bir miktar veya değeri** belirterek belirsiz alacak davası açabilir. Karşı tarafın verdiği bilgiyle veya delillerin incelenmesiyle alacak belirlenebilir hâle geldiğinde davacı, **ıslaha gerek olmaksızın** talebini artırabilir.
+Talep konusunun niteliği itibarıyla **bölünebilir** olduğu durumlarda, alacağın yalnızca bir kısmı dava yoluyla ileri sürülebilir (m. 109/1). Dava açılırken kalan kısımdan **açıkça feragat edilmedikçe**, kısmi dava açılması geri kalan kısımdan feragat edildiği anlamına gelmez (m. 109/3).
 
-Somut örnek: İş kazasında yaralanan işçi, tedavi süreci ve iş göremezlik oranı kesinleşmeden zararını tam olarak bilemez. Asgari bir miktar göstererek belirsiz alacak davası açar; bilirkişi raporuyla zarar belirlendiğinde talebini artırır.
+7589 sayılı Kanunla (2026) eklenen m. 109/4'e göre kısmi davada talep, aynı davada **bir defaya mahsus**, iddianın genişletilmesi yasağına tabi olmaksızın **tahkikatın sona ermesine kadar** artırılabilir; artırılan kısım bakımından zamanaşımı da dava tarihinden itibaren kesilmiş sayılır.
 
-### Kısmi dava (m. 109)
+:::dikkat
+**Belirsiz alacak davası (m. 107)** aynı Kanunla yürürlükten kaldırılmıştır (mülga). Eski kaynaklarda geçen "asgari miktar gösterip ıslaha gerek olmadan talebi artırma" bilgisi artık geçerli değildir; bu ihtiyaç kısmi davadaki tek seferlik artırım imkânıyla karşılanır.
+:::
 
-Talep konusunun niteliği itibarıyla **bölünebilir** olduğu durumlarda, alacağın yalnızca bir kısmı dava yoluyla ileri sürülebilir. Ancak miktarı **taraflar arasında tartışmasız** veya **açıkça belirli** olan alacaklar için kısmi dava açılamaz. Kısmi dava açılması, kural olarak geri kalan kısımdan **feragat edildiği** anlamına gelmez.
+Somut örnek: İş kazasında yaralanan işçi, zararı henüz kesinleşmediği için 100.000 TL'lik kısmi dava açar. Bilirkişi raporu zararı 400.000 TL olarak belirleyince talebini tahkikat bitmeden bir kez 400.000 TL'ye artırabilir.
 
 ### Terditli ve seçimlik davalar, davaların yığılması
 
 - **Terditli dava (m. 111):** Davacı, birbiriyle bağlantılı birden fazla talebini **öncelik sırası** belirterek ileri sürer: "Asıl talebim kabul edilmezse terditli talebimi kabul edin."
 - **Davaların yığılması (m. 110):** Davacı, aynı davalıya karşı birbirinden bağımsız birden fazla talebini aynı dava dilekçesinde ileri sürebilir.
 
-**Sınav ipucu:** Dava türlerinde eda–tespit–inşai üçlüsünü örneklerle eşleştirin; belirsiz alacak davasında talep ıslaha gerek olmadan artırılabilir.
+**Sınav ipucu:** Dava türlerinde eda–tespit–inşai üçlüsünü örneklerle eşleştirin; belirsiz alacak davası 2026'da kaldırıldı; kısmi davada talep bir defaya mahsus tahkikat sonuna kadar artırılabilir.
 
 ## 8. Yargılama Aşamaları
 

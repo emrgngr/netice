@@ -5002,6 +5002,2067 @@
    ]
   },
   {
+   "id": "tr_paragraf_anlam",
+   "title": "Paragrafta Anlam",
+   "minutes": 12,
+   "kaynak": "ÖSYM KPSS Genel Yetenek (Türkçe: sözel mantık ve paragraf) ve ALES sözel bölüm soru tipleri; MEB Türk Dili ve Edebiyatı Dersi Öğretim Programı (okuma becerileri: ana düşünce, yardımcı düşünce, çıkarım); TDK Güncel Türkçe Sözlük terimleri",
+   "summary": [
+    [
+     "Paragrafta anlam soruları",
+     "KPSS GY ve ALES sözel bölümde Türkçe sorularının yaklaşık yarısı ya da daha fazlası paragraf temellidir. Anlam soruları metnin ne söylediğini (konu, ana düşünce, yardımcı düşünceler) ve ne söylemediğini (değinilmeyen, çıkarılamayan yargı) sınar. Yapı soruları ise cümlelerin dizilişini ölçer; bu konu yalnız anlama odaklanır."
+    ],
+    [
+     "Konu",
+     "Konu, paragrafta üzerinde durulan, söz konusu edilen şeydir; 'Bu metin neyden söz ediyor?' sorusunun cevabıdır. Konu genellikle isim tamlaması biçiminde, yargı bildirmeden ifade edilir (ör. 'yazma eser onarımında geri alınabilirlik ilkesi'). Çok geniş ya da çok dar seçenekler konu olamaz."
+    ],
+    [
+     "Ana düşünce",
+     "Ana düşünce, yazarın konu hakkında okura iletmek istediği temel yargıdır; 'Yazar bu metinle bize ne demek istiyor?' sorusunun cevabıdır. Çoğunlukla giriş ya da sonuç cümlesinde, özellikle 'oysa, ancak, demek ki, bu yüzden' gibi sözlerden sonra gelir. Bütün cümleler onu destekler; tek bir cümlenin içeriği ana düşünce olamaz."
+    ],
+    [
+     "Başlık",
+     "Başlık, metnin bütününü kapsayan kısa ve çarpıcı bir addır. Doğru başlık hem konuyu hem de yazarın yaklaşımını sezdirir. Metinde geçen ama yalnız bir örneğe ya da ayrıntıya ait sözcüklerle kurulmuş başlıklar en sık çeldiricidir."
+    ],
+    [
+     "Yardımcı düşünce",
+     "Ana düşünceyi açıklayan, örnekleyen, kanıtlayan ayrıntılardır. 'Değinilmemiştir / söz edilmemiştir' sorularında metinde açıkça geçen dört bilgi şıklara konur; metinde bulunmayan ya da metindekinin abartılmış hâli doğru cevaptır. Her şıkkı metindeki bir cümleyle eşleştirmek en güvenli yoldur."
+    ],
+    [
+     "Çıkarım ve çıkarılamayan yargı",
+     "Çıkarılabilir yargı, metnin açıkça söylediğinden ya da zorunlu olarak ima ettiğinden doğar. Çıkarılamaz şık genellikle genelleme (her zaman, hiç, tamamen), neden-sonuç tersine çevirme, metinde olmayan bir karşılaştırma ya da yazarın karşı çıktığı görüşü yazara mal etme yoluyla kurulur."
+    ],
+    [
+     "Yazarın tutumu ve amacı",
+     "Yazar bir görüşü eleştiriyor, savunuyor, sınırlıyor ya da iki görüş arasında denge kuruyor olabilir. 'Ne var ki, ancak, oysa' sözleri tutumun yönünü değiştirir. 'Kabul etmekle birlikte yetersiz bulma' gibi ölçülü tutumlar ÖSYM'nin sık doğru cevabıdır; uç tutum bildiren seçenekler çoğu kez çeldiricidir."
+    ],
+    [
+     "Altı çizili / tırnak içindeki söz",
+     "Metinde mecazlı kullanılan bir sözün anlamı sorulduğunda, sözü kendi başına değil paragrafın düşünce akışı içinde yorumlamak gerekir. Sözün gerçek anlamına dayanan seçenekler ('birden çok ressamın ortak eseri' gibi) tipik tuzaktır."
+    ],
+    [
+     "Uzun paragraf ve çoklu sorular",
+     "KPSS ve ALES'te tek bir uzun metne iki soru bağlanabilir ya da tek soruda çok sayıda bilgi sınanır. Önce soru kökü okunmalı, ardından metin bölüm bölüm işaretlenerek okunmalıdır. 'Hangisi doğrudur?' türünde her şık metindeki sayısal ya da karşılaştırmalı ayrıntıyla tek tek denetlenmelidir."
+    ],
+    [
+     "Olumsuz kök ve zaman yönetimi",
+     "'Değinilmemiştir, çıkarılamaz, söylenemez' köklerinde doğru cevap metinde olmayandır; bu kökler altı çizilerek okunmalıdır. Paragraf sorularına ortalama 60–90 saniye ayrılır; önce kökü, sonra metni okumak gereksiz tekrar okumayı azaltır."
+    ]
+   ],
+   "mustKnow": [
+    "Konu yargı bildirmez (ad öbeği); ana düşünce yargıdır (cümle).",
+    "Ana düşünce çoğunlukla 'oysa, ancak, aslında, demek ki, bu yüzden' sözlerinden sonraki cümlede saklıdır.",
+    "Ana düşünce bütün metni kapsar; yalnız bir örneği ya da ayrıntıyı anlatan şık ana düşünce olamaz.",
+    "Başlık metnin bütününü kapsamalı; metinde geçen bir ayrıntının adı tek başına başlık olmaz.",
+    "'Değinilmemiştir' sorusunda dört şık metinde bulunur; metinde olmayan ya da abartılan bilgi doğru cevaptır.",
+    "'Her zaman, hiçbir, tamamen, yalnızca' gibi kesin sözler çoğunlukla çıkarılamayan yargıyı işaret eder.",
+    "Yazarın karşı çıktığı görüş (ör. 'Yaratıcılık sınırsız özgürlükten doğar.') metinde geçse de yazarın düşüncesi değildir.",
+    "Ölçülü tutum ('kabul etmekle birlikte yetersiz bulur') ÖSYM'nin sık doğru cevabıdır.",
+    "Mecazlı söz, paragrafın akışına göre yorumlanır; gerçek anlam tuzağına düşülmez.",
+    "Uzun paragrafta önce soru kökü okunur; metin, kökün aradığı bilgiye göre işaretlenir.",
+    "Metinde olmayan bilgi doğru olsa bile 'parçaya göre' sorusunda cevap olamaz."
+   ],
+   "haps": [
+    {
+     "f": "Konu ile ana düşünce nasıl ayrılır?",
+     "b": "Konu 'Neyden söz ediliyor?' (ad öbeği, yargısız); ana düşünce 'Ne söylenmek isteniyor?' (yargı bildiren cümle).",
+     "hot": true
+    },
+    {
+     "f": "'Değinilmemiştir' sorusunun çözüm yolu?",
+     "b": "Her şıkkı metindeki bir cümleyle eşleştir; eşi olmayan ya da metindekini abartan şık cevaptır.",
+     "hot": true
+    },
+    {
+     "f": "Ana düşünce metnin neresinde aranır?",
+     "b": "Çoğunlukla giriş ya da sonuç cümlesinde; 'oysa, ancak, demek ki, bu yüzden' sonrasında."
+    },
+    {
+     "f": "Çıkarılamaz yargının tipik kuruluşu?",
+     "b": "Aşırı genelleme, neden-sonuç tersine çevirme, metinde olmayan karşılaştırma, yazarın reddettiği görüşü yazara mal etme."
+    },
+    {
+     "f": "Doğru başlığın ölçütü?",
+     "b": "Metnin tamamını kapsar, konuyu ve yazarın yaklaşımını sezdirir; ayrıntı adı olmaz."
+    },
+    {
+     "f": "Yazarın tutumu sorularında hangi seçenekler şüphelidir?",
+     "b": "Uç tutumlar (tamamen reddeder, kesinlikle savunur); doğru cevap çoğunlukla ölçülüdür."
+    },
+    {
+     "f": "Mecazlı söz sorusu nasıl çözülür?",
+     "b": "Sözün geçtiği cümleden önceki ve sonraki cümleye bak; gerçek anlamlı yorumu ele."
+    },
+    {
+     "f": "Uzun paragrafta ilk adım?",
+     "b": "Soru kökünü oku, olumsuz kökse işaretle; metni bölümlere ayırıp her bölümün iletisini kenara not et."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir sözlüğün kalınlığı, bir dilin zenginliğini tek başına göstermez. Sözcüklerin sayısından çok, o sözcüklerin ince anlam ayrımlarını taşıyabilmesi, bir kavramı başka bir kavramdan ayırt edebilmesi önemlidir. Binlerce sözcüğü olup da 'üzüntü' ile 'keder' arasındaki farkı söyleyemeyen bir dil, sayıca fakir ama nüansça zengin bir dilin gerisinde kalır. Bu parçada asıl anlatılmak istenen aşağıdakilerden hangisidir?",
+     "o": [
+      "Bir dilin zenginliği, sözcük sayısından çok sözcüklerin anlam inceliklerini karşılayabilmesiyle ölçülür.",
+      "Sözlükler bir dilin bütün sözcüklerini kapsamakta yetersiz kalır.",
+      "Duyguları anlatan sözcükler dilin en zengin bölümünü oluşturur.",
+      "Eş anlamlı sözcüklerin çokluğu bir dilin fakirliğini gösterir.",
+      "Az sözcüklü diller öğrenilmesi en kolay dillerdir."
+     ],
+     "a": 0,
+     "e": "Paragraf, sözlüğün kalınlığını (sözcük sayısını) zenginlik ölçütü olmaktan çıkarıp yerine 'ince anlam ayrımlarını taşıyabilme'yi koyuyor; son cümledeki karşılaştırma da bunu destekliyor. Sözlüklerin kapsamı ya da duygu sözcükleri metinde yalnızca örnek olarak geçer, yargı konusu değildir. Az sözcüklü dillerin kolay öğrenildiği ise metinde hiç yoktur.",
+     "l": 1,
+     "k": "Ana düşünce: yazarın iletisi"
+    },
+    {
+     "q": "Yazma eser onarımında ilk kural, esere yapılan her müdahalenin geri alınabilir olmasıdır. Yırtık bir sayfa, yıllar sonra çözülebilecek bir yapıştırıcıyla birleştirilir; eksik bir köşe, aslından ayırt edilebilecek tonda bir kâğıtla tamamlanır. Böylece gelecekte daha iyi bir yöntem bulunduğunda bugünkü onarım eseri bozmadan sökülebilir. Bu parçanın konusu aşağıdakilerden hangisidir?",
+     "o": [
+      "Yazma eserlerin zamanla yıpranma nedenleri",
+      "Yazma eser onarımında müdahalelerin geri alınabilir olması ilkesi",
+      "Onarımda kullanılan kâğıt türlerinin tarihi",
+      "Onarım uzmanlarının yetiştirilme süreci",
+      "Yazma eserlerin dijital ortama aktarılması"
+     ],
+     "a": 1,
+     "e": "Metnin bütün cümleleri tek bir ilkenin etrafında döner: Yapıştırıcının çözülebilir, ek kâğıdın ayırt edilebilir seçilmesi müdahalenin geri alınabilmesi içindir. Kâğıt seçimi bu ilkenin bir örneğidir, kâğıt türlerinin tarihi anlatılmaz. Yıpranma nedenleri, dijitalleştirme ve uzman yetiştirme ise metinde hiç söz konusu edilmez; bu yüzden konu olamaz.",
+     "l": 1,
+     "k": "Konu: paragrafta söz konusu edilen şey"
+    },
+    {
+     "q": "Bir kentin su borularından kaybolan su, çoğu zaman görünmez. Toprağın altındaki küçük çatlaklardan sızan su ne caddeyi ıslatır ne de kimsenin dikkatini çeker; ama yıl sonunda hesaplandığında arıtılıp şebekeye verilen suyun azımsanmayacak bir bölümünün musluğa hiç ulaşmadığı anlaşılır. Kuraklığın konuşulduğu dönemlerde yeni baraj tartışmalarından önce bu sessiz kaybın önlenmesi gerekir. Bu parçaya en uygun başlık aşağıdakilerden hangisidir?",
+     "o": [
+      "Arıtma Tesislerinin Çalışma İlkesi",
+      "Şebekedeki Sessiz Kayıp",
+      "Barajların Kentler İçin Önemi",
+      "Su Faturalarındaki Artışın Nedenleri",
+      "Kuraklıkla Mücadelede Yeni Barajlar"
+     ],
+     "a": 1,
+     "e": "Metin, borulardaki görünmeyen sızıntıların büyük bir kayba yol açtığını ve önce bunun önlenmesi gerektiğini anlatır; yazar metnin sonunda bu kaybı 'sessiz kayıp' diye adlandırır. Baraj sözcüğü metinde geçer ama yazar baraj tartışmasını ikinci plana iter; bu yüzden baraj odaklı başlıklar metni karşılamaz. Arıtma tesisi ve faturalar metinde konu edilmez.",
+     "l": 1,
+     "k": "Başlık: metnin bütününü kapsayan ad"
+    },
+    {
+     "q": "Ahşap yapılar, depremde taş ve tuğla yapılara göre daha esnek davranır; sarsıntıyı gövdesinde sönümler ve kolay kolay çökmez. Hafif oldukları için yıkıldıklarında da altında kalanlara daha az zarar verir. Ne var ki ahşap, nem ve böceklere karşı korunmadığında çabuk çürür; yangına karşı da özel önlem gerektirir. Bu nedenle ahşap yapı geleneği, malzemenin bakımını bilen ustalarla birlikte yaşar. Bu parçada ahşap yapılarla ilgili olarak aşağıdakilerden hangisine değinilmemiştir?",
+     "o": [
+      "Hafifliğinin yıkım anında zararı azalttığına",
+      "Taş yapılara göre daha düşük maliyetle inşa edildiğine",
+      "Yangına karşı önlem gerektirdiğine",
+      "Nem ve böceklere karşı korunması gerektiğine",
+      "Depremde esnek davrandığına"
+     ],
+     "a": 1,
+     "e": "Esneklik ilk cümlede, hafifliğin zararı azaltması ikinci cümlede, nem-böcek ve yangın riski üçüncü cümlede açıkça geçer. Maliyetle ilgili hiçbir bilgi yoktur; metin taş yapılarla yalnızca deprem davranışı bakımından karşılaştırma yapar. 'Değinilmemiştir' kökünde metinde eşi bulunmayan bilgi, yani maliyet karşılaştırması doğru cevaptır.",
+     "l": 2,
+     "k": "Yardımcı düşünce: değinilmeyen bilgi"
+    },
+    {
+     "q": "Bir müzede sergilenen nesne, bulunduğu yerden koparıldığı anda anlamının bir bölümünü yitirir. Bir köy evinin duvarında asılı duran işlemeli havlu, o evin düğünlerini, bayramlarını, kızına çeyiz hazırlayan bir anneyi de anlatır. Vitrine konduğunda ise yalnızca bir motif örneğine dönüşür. Müzecilikte nesnenin hikâyesini de toplamak, bu yüzden en az nesnenin kendisini korumak kadar önemlidir. Bu parçadan aşağıdakilerden hangisi çıkarılamaz?",
+     "o": [
+      "Köy evlerinden toplanan nesneler müzelerde sergilenmemelidir.",
+      "Vitrin, nesneyi yaşamsal bağlamından ayırabilir.",
+      "Bir nesnenin ardındaki anlatı da korunmaya değerdir.",
+      "Nesnenin anlamı, kullanıldığı ortamla bağlantılıdır.",
+      "Müzecilik yalnızca nesne toplamaktan ibaret görülmemelidir."
+     ],
+     "a": 0,
+     "e": "Yazar nesnelerin sergilenmesine karşı çıkmaz; nesneyle birlikte hikâyesinin de toplanmasını ister. Bu nedenle sergilemeyi yasaklayan yargı metinden çıkarılamaz, metnin önerisini aşan bir uç yorumdur. Nesnenin anlamının bağlamla ilişkisi, vitrinin onu bağlamından koparması ve hikâyenin korunmaya değer oluşu metinde doğrudan ya da açık bir çıkarımla yer alır.",
+     "l": 2,
+     "k": "Çıkarım: çıkarılamayan yargı (uç yorum)"
+    },
+    {
+     "q": "Bilimsel bir buluşun kamuoyuna duyurulma biçimi, çoğu zaman buluşun kendisinden daha çok tartışılır. Laboratuvarda 'farelerde belirli koşullarda gözlenen sınırlı bir etki' olarak raporlanan bulgu, haber başlığına 'kanserin ilacı bulundu' diye taşınabilir. Bu abartı kısa vadede ilgi çekse de uzun vadede bilime duyulan güveni aşındırır; çünkü vaat edilen mucize gelmeyince okur, bilim insanlarının sürekli fikir değiştirdiğini düşünmeye başlar. Oysa değişen bilim değil, bilimin aktarılma biçimidir. Bu parçada asıl vurgulanmak istenen aşağıdakilerden hangisidir?",
+     "o": [
+      "Hayvan deneylerinin sonuçları insanlara uygulanamaz.",
+      "Gazeteciler bilimsel makaleleri okuyacak donanıma sahip değildir.",
+      "Bilimsel bulguların abartılı aktarılması, toplumda bilime karşı güvensizlik yaratır.",
+      "Bilimsel bilgi sürekli değiştiği için güvenilir değildir.",
+      "Bilim insanları bulgularını kamuoyuyla paylaşmaktan kaçınmalıdır."
+     ],
+     "a": 2,
+     "e": "Metin, sınırlı bir bulgunun haberde mucizeye dönüştürülmesinin uzun vadede güveni aşındırdığını anlatır; 'Oysa' ile başlayan son cümle sorunun bilimde değil aktarımda olduğunu vurgular. 'Bilimsel bilgi sürekli değiştiği için güvenilmezdir' yargısı, yazarın okura yanlışlıkla yerleştiğini söylediği algıdır, yazarın görüşü değildir. Hayvan deneyleri ve gazetecilerin donanımı ise yargı konusu değildir.",
+     "l": 2,
+     "k": "Ana düşünce: 'oysa' sonrasındaki vurgu"
+    },
+    {
+     "q": "Çeviri edebiyatta en çok övülen özellik, metnin 'çeviri kokmaması'dır. Ancak bu övgü bazen başka bir kaybı gizler. Uzak bir kültürün deyişleri bizim deyimlerimizle değiştirildiğinde metin akıcılaşır ama okur, o kültürün dünyaya bakışındaki farkı göremez olur. Bir Japon yazarın kahramanı Anadolu atasözleriyle konuşmaya başladığında çevirmen metni okura yaklaştırmış, okuru ise metinden uzaklaştırmıştır. Bu parçada yazar aşağıdakilerden hangisini eleştirmektedir?",
+     "o": [
+      "Uzak kültürlerden yapılan çevirilerin azlığını",
+      "Çevirmenlerin kaynak dili yeterince bilmemesini",
+      "Akıcılık uğruna kaynak kültüre özgü anlatımların yerelleştirilmesini",
+      "Okurların çeviri edebiyata ilgisizliğini",
+      "Çeviri metinlerde dipnot kullanılmasını"
+     ],
+     "a": 2,
+     "e": "Eleştirinin hedefi, yabancı deyişlerin yerli deyimlerle değiştirilmesidir: Metin akıcılaşır ama okur kaynak kültürün bakışını kaybeder. Japon kahramanın atasözleriyle konuşması bu yerelleştirmenin örneğidir. Çevirmenin dil bilgisi yetersizliği, çevirilerin azlığı, dipnot ve okur ilgisi metinde hiç tartışılmaz; bu seçenekler metne dışarıdan bilgi taşır.",
+     "l": 2,
+     "k": "Yazarın tutumu: eleştirilen durum"
+    },
+    {
+     "q": "Arıcılıkta 'gezgin' yöntem, kovanların mevsime göre farklı bölgelere taşınması esasına dayanır. İlkbaharda kıyı ovalarındaki narenciye çiçeklerinden yararlanan arıcı, yaz başında kovanlarını yaylalara çıkarır; sonbaharda ise kestane ya da pamuk bölgelerine yönelir. Bu yöntem bal verimini artırsa da arıcıya yol masrafı ve uzun süre evinden uzak kalma gibi yükler getirir. Bu parçaya göre gezgin arıcılıkla ilgili aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Elde edilen balın kalitesini düşürür.",
+      "Arıların hastalanma riskini azaltır.",
+      "Verimi artırmakla birlikte arıcıya ek külfetler yükler.",
+      "Yalnızca yayla bölgelerinde uygulanır.",
+      "Sabit arıcılığa göre daha az emek ister."
+     ],
+     "a": 2,
+     "e": "Son cümle yöntemin hem verimi artırdığını hem de yol masrafı ve evden uzak kalma gibi yükler getirdiğini söyler; doğru seçenek bu iki bilgiyi birlikte özetler. Yöntem ova, yayla ve kestane-pamuk bölgelerini kapsadığından 'yalnızca yayla' yanlıştır. Bal kalitesi, hastalık riski ve emek karşılaştırması metinde yer almaz.",
+     "l": 1,
+     "k": "Paragrafa göre yargı (doğrudan bilgi)"
+    },
+    {
+     "q": "Yaratıcılığın sınırsız özgürlükten doğduğu sıkça söylenir. Oysa sanat tarihine bakıldığında en özgün eserlerin bir kısmının katı kuralların içinde üretildiği görülür. On dört dizeyle sınırlı bir sone, aruzun kalıpları ya da üç dakikalık bir plak yüzü sanatçıyı kısıtlamış ama aynı zamanda onu sıradan çözümlerin ötesine itmiştir. Boş bir sayfa her şeyi mümkün kılar; bu yüzden de çoğu zaman hiçbir şeyi zorunlu kılmaz. Bu parçada asıl anlatılmak istenen aşağıdakilerden hangisidir?",
+     "o": [
+      "Biçimsel sınırlamalar, sanatçıyı özgün çözümler bulmaya zorlayarak yaratıcılığı besleyebilir.",
+      "Sanatçılar kendi kurallarını koymadıkça özgün olamaz.",
+      "Geleneksel nazım biçimleri günümüz şiirinde de kullanılmalıdır.",
+      "Kısa eserler, uzun eserlere göre daha kalıcıdır.",
+      "Yaratıcılık ancak sınırsız özgürlük ortamında gelişebilir."
+     ],
+     "a": 0,
+     "e": "İlk cümle yaygın bir görüşü aktarır, 'Oysa' ile yazar bu görüşe karşı çıkar: Sone, aruz ve plak süresi gibi sınırlar sanatçıyı sıradanlığın ötesine itmiştir. 'Yaratıcılık ancak sınırsız özgürlükte gelişir' yazarın reddettiği görüştür, en güçlü çeldiricidir. Nazım biçimlerinin bugün kullanılması önerilmez; kısa eser-uzun eser kalıcılığı da tartışılmaz.",
+     "l": 3,
+     "k": "Ana düşünce: karşı görüşü çürütme yapısı"
+    },
+    {
+     "q": "Sözlü tarih çalışmalarında araştırmacı, dinlediği kişinin anlattıklarını belgeyle karşılaştırmak zorundadır; çünkü bellek yaşananları olduğu gibi saklamaz, yıllar içinde yeniden düzenler. Ne var ki bu durum tanıklığı değersiz kılmaz. Bir olayın tarihini arşiv belgeleri verir; o olayın nasıl yaşandığını, insanlara ne hissettirdiğini ise çoğu zaman yalnızca tanıklar anlatabilir. İyi bir sözlü tarihçi, belleğin yanılgılarını da araştırmanın konusu yapar: Bir topluluğun neyi unuttuğu, neyi büyüttüğü de onun hakkında bilgi verir. Bu parçadan aşağıdakilerden hangisi çıkarılabilir?",
+     "o": [
+      "Bellek, yaşananları zamanla daha doğru biçimde düzenler.",
+      "Sözlü tarih, arşiv belgelerinin yerini alabilecek bir yöntemdir.",
+      "Tanıkların anlattıkları belgeyle çeliştiğinde göz ardı edilmelidir.",
+      "Arşiv belgeleri olayların duygusal boyutunu da yansıtır.",
+      "Tanıklıklardaki bellek kaymaları da yorumlanmaya değer veriler sunar."
+     ],
+     "a": 4,
+     "e": "Son cümle belleğin yanılgılarının da araştırma konusu yapıldığını, unutulan ve büyütülen şeylerin topluluk hakkında bilgi verdiğini söyler; doğru seçenek bunun özetidir. Metin sözlü tarihi belgeyle karşılaştırılması gereken tamamlayıcı bir kaynak sayar, belgelerin yerine koymaz. Çelişen tanıklığın atılması önerilmez; duygusal boyutu tanıkların verdiği söylenir, belgelerin değil.",
+     "l": 3,
+     "k": "Çıkarım: uzun paragrafta çoklu bilgi"
+    },
+    {
+     "q": "Kentlerdeki bisiklet yollarının çoğu, bisikletliler düşünülerek değil, araç trafiğinden arta kalan yerler değerlendirilerek çiziliyor. Kaldırımın kenarına boyayla çekilmiş bir şerit otobüs durağında aniden kesiliyor, bir kavşakta ise hiçbir uyarı olmadan araç yoluna karışıyor. Böyle bir yolu kullanmaya cesaret eden az sayıda kişi olunca da yetkililer 'Bisiklet yolu yaptık, kimse kullanmıyor.' diyebiliyor. Oysa kullanılmayan bisiklet değil, güvenle bisiklete binilemeyecek bir tasarımdır. Bu parçaya göre bisiklet yollarının az kullanılmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Bisiklet fiyatlarının yüksek olması",
+      "Bisiklet yollarının yeterince duyurulmaması",
+      "Kentlerin engebeli bir yapıya sahip olması",
+      "Yolların kesintili ve güvensiz biçimde tasarlanması",
+      "Kentlilerin bisiklete ilgi duymaması"
+     ],
+     "a": 3,
+     "e": "Yazar, durakta kesilen ve kavşakta araç yoluna karışan şeritleri örnek verir; son cümlede de sorunun 'güvenle bisiklete binilemeyecek bir tasarım' olduğunu açıkça söyler. Kentlilerin ilgisizliği, yetkililerin varsaydığı ama yazarın reddettiği açıklamadır. Fiyat, engebe ve tanıtım metinde hiç geçmez; bu seçenekler dış bilgiye dayanır.",
+     "l": 1,
+     "k": "Paragrafa göre neden-sonuç"
+    },
+    {
+     "q": "Bir dilin yabancı sözcükler alması tek başına bir yozlaşma belirtisi değildir; bütün canlı diller komşularından sözcük alır, verir. Sorun, alınan sözcüğün dilin kendi imkânlarıyla karşılanabilecek bir kavramın yerine geçmesi ve zamanla o imkânı unutturmasıdır. 'Toplantı' dururken yabancı bir sözcüğü yeğleyen kişi yalnızca bir kelime seçmez, dilin türetme gücünü kullanmama alışkanlığını da besler. Bu yüzden ölçüt, sözcüğün nereden geldiği değil, dile ne kattığı ya da dilden ne eksilttiği olmalıdır. Bu parçada asıl anlatılmak istenen aşağıdakilerden hangisidir?",
+     "o": [
+      "Türkçenin türetme gücü yabancı sözcükleri karşılamakta yetersizdir.",
+      "Alıntı sözcükler, kökenlerine göre değil dile katkıları ya da dildeki karşılıkları unutturmaları bakımından değerlendirilmelidir.",
+      "Günlük konuşmada yabancı sözcük kullanmak iletişimi kolaylaştırır.",
+      "Canlı diller birbirinden sözcük almadan gelişemez.",
+      "Yabancı kökenli sözcüklerin tamamı dilden ayıklanmalıdır."
+     ],
+     "a": 1,
+     "e": "Yazar önce alıntıyı doğal bir süreç sayar, sonra sorunu karşılığı olan kavramın unutturulmasına bağlar; 'Bu yüzden' ile başlayan son cümle ölçütü açıkça koyar: köken değil, katkı ya da eksiltme. Bütün alıntıların ayıklanması yazarın ilk cümlesiyle çelişir. Canlı dillerin alıntı yapması bir ara bilgidir, ana düşünce değildir; türetme gücünün yetersizliği ise yazarın görüşünün tersidir.",
+     "l": 3,
+     "k": "Ana düşünce: 'bu yüzden' ile gelen sonuç cümlesi"
+    },
+    {
+     "q": "Lavanta, Akdeniz havzasında yetişen, kuraklığa dayanıklı, mor çiçekli bir bitkidir. Çiçeklerinden damıtma yoluyla elde edilen yağı sabun ve kozmetik üretiminde kullanılır. Son yıllarda bazı iç bölge köylerinde, su isteği az olduğu için buğday tarlalarının bir bölümüne lavanta ekilmeye başlanmıştır. Hasat temmuz ayında yapılır; bu dönemde mor tarlalar fotoğraf çekmek isteyen ziyaretçilerle dolar. Bu parçada aşağıdaki sorulardan hangisinin cevabı yoktur?",
+     "o": [
+      "Lavanta yağı hangi alanlarda kullanılır?",
+      "Lavanta hangi ayda hasat edilir?",
+      "Bazı köylerde neden lavantaya yönelinmiştir?",
+      "Bir dönüm lavanta tarlasından ne kadar yağ elde edilir?",
+      "Lavanta yağı nasıl elde edilir?"
+     ],
+     "a": 3,
+     "e": "Hasat zamanı (temmuz), yağın elde ediliş yolu (damıtma), köylerde lavantaya yönelme nedeni (su isteğinin az olması) ve yağın kullanım alanları (sabun, kozmetik) metinde açıkça verilmiştir. Verimle ilgili hiçbir sayısal bilgi yoktur; dolayısıyla birim alandan elde edilen yağ miktarını soran sorunun cevabı metinde bulunmaz.",
+     "l": 1,
+     "k": "Yardımcı düşünce: cevabı olmayan soru"
+    },
+    {
+     "q": "Eleştirmenin görevi, bir eseri beğenip beğenmediğini ilan etmek değildir. Okur zaten kendi beğenisine sahiptir ve bir başkasının 'iyi' ya da 'kötü' demesiyle bu beğeni kolay kolay değişmez. Eleştirmenin okura sunabileceği asıl şey, eserin nasıl çalıştığını gösteren bir bakıştır: Romancının zamanı nasıl kırdığı, şairin bir sözcüğü neden dize sonuna yerleştirdiği, oyun yazarının sahneyi neden boş bıraktığı... Bu bakışı edinen okur, sonraki eserleri de daha derinden okur. Bu parçaya göre eleştirmenin temel işlevi aşağıdakilerden hangisidir?",
+     "o": [
+      "Eserleri iyi ve kötü olarak sınıflandırmak",
+      "Yeni çıkan eserleri tanıtarak okura duyurmak",
+      "Yazarlara eserlerindeki kusurları göstermek",
+      "Eserin işleyişini çözümleyerek okura daha derin bir okuma olanağı kazandırmak",
+      "Okurun beğenisini değiştirerek onu nitelikli eserlere yönlendirmek"
+     ],
+     "a": 3,
+     "e": "Yazar eleştirmenin 'asıl' katkısını eserin nasıl çalıştığını gösteren bakış olarak tanımlar ve bunun okurun sonraki okumalarını derinleştirdiğini söyler. Beğeniyi değiştirme ve iyi-kötü sınıflaması, yazarın ilk iki cümlede açıkça reddettiği işlevlerdir. Yazara kusur gösterme ve tanıtım ise metinde hiç söz konusu edilmez.",
+     "l": 2,
+     "k": "Paragrafa göre yargı: reddedilen işlevler tuzağı"
+    },
+    {
+     "q": "(I) Kara yosunlarının gerçek kökleri yoktur; suyu ve mineralleri doğrudan yüzeyleriyle emerler. (II) Bu yüzden genellikle nemli ve gölgeli ortamlarda yaşarlar. (III) Kuruduklarında uzun süre etkinliklerini durdurup yağmurla yeniden canlanabilirler. (IV) Ormanda bir kaya yüzeyini kaplayan yosundan daha dinlendirici bir yeşil bulmak bence imkânsızdır. (V) Kara yosunları, çıplak kayalarda toprak oluşumunun ilk aşamalarına da katkı sağlar. Bu parçadaki numaralanmış cümlelerin hangisinde kişisel bir yargıya yer verilmiştir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Dördüncü cümledeki 'daha dinlendirici bir yeşil bulmak bence imkânsızdır' ifadesi, kanıtlanamayan ve kişiden kişiye değişebilecek bir beğeni yargısıdır; 'bence' sözü bunu açıkça gösterir. Kök yapısı, nemli ortamda yaşama, kuruyup yeniden canlanma ve toprak oluşumuna katkı ise gözlem ve araştırmayla doğrulanabilecek nesnel bilgilerdir.",
+     "l": 2,
+     "k": "Nesnel-öznel yargı ayrımı"
+    },
+    {
+     "q": "Dikkat, sınırsız bir kaynak gibi kullanılsa da aslında gün içinde tükenen bir sermayedir. Sabah karmaşık bir metni rahatça okuyabilen kişi, akşamüstü aynı metnin aynı paragrafını üç kez okumak zorunda kalabilir. Bunun nedeni yalnızca yorgunluk değildir; gün boyunca verilen küçük kararlar, yanıtlanan bildirimler, yarım bırakılıp dönülen işler de bu sermayeden pay alır. Araştırmacılar, bir işten başka bir işe geçen zihnin önceki işin bir bölümünü bir süre daha taşıdığını, bu yüzden yeni işe tam odaklanamadığını belirtiyor. Dolayısıyla verimli çalışmanın yolu daha uzun çalışmaktan değil, dikkat gerektiren işleri günün uygun saatlerine yerleştirmekten ve iş geçişlerini azaltmaktan geçer. Bu parçada aşağıdakilerden hangisine değinilmemiştir?",
+     "o": [
+      "İşler arasında geçiş yapmanın odaklanmayı zorlaştırdığına",
+      "Dikkat süresinin yaşla birlikte kısaldığına",
+      "Çalışma süresini uzatmanın verimliliği tek başına artırmadığına",
+      "Dikkatin gün içinde azalan bir kaynak olduğuna",
+      "Küçük kararların da dikkati tükettiğine"
+     ],
+     "a": 1,
+     "e": "Uzun metin beş ayrı bilgiyi sıralar: dikkatin tükenen bir sermaye oluşu, küçük kararların ve bildirimlerin payı, iş geçişinde zihnin önceki işi taşıması ve verimin uzun çalışmaya değil doğru zamanlamaya bağlılığı. Bunların hepsi seçeneklerde karşılığını bulur. Yaşın dikkat üzerindeki etkisine ise hiçbir cümlede değinilmez.",
+     "l": 3,
+     "k": "Uzun paragraf: değinilmeyen bilgi"
+    },
+    {
+     "q": "Dikkat, sınırsız bir kaynak gibi kullanılsa da aslında gün içinde tükenen bir sermayedir. Sabah karmaşık bir metni rahatça okuyabilen kişi, akşamüstü aynı metnin aynı paragrafını üç kez okumak zorunda kalabilir. Bunun nedeni yalnızca yorgunluk değildir; gün boyunca verilen küçük kararlar, yanıtlanan bildirimler, yarım bırakılıp dönülen işler de bu sermayeden pay alır. Araştırmacılar, bir işten başka bir işe geçen zihnin önceki işin bir bölümünü bir süre daha taşıdığını, bu yüzden yeni işe tam odaklanamadığını belirtiyor. Dolayısıyla verimli çalışmanın yolu daha uzun çalışmaktan değil, dikkat gerektiren işleri günün uygun saatlerine yerleştirmekten ve iş geçişlerini azaltmaktan geçer. Bu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Uzun süre çalışmak zihnin dikkat kapasitesini zamanla artırır.",
+      "Bildirimler tamamen kapatılmadıkça verimli çalışılamaz.",
+      "Karmaşık metinler yalnızca sabah saatlerinde okunmalıdır.",
+      "Verimlilik, dikkat gerektiren işleri uygun zamana yerleştirmek ve iş geçişlerini azaltmakla sağlanır.",
+      "Yorgunluk, dikkat dağınıklığının tek nedenidir."
+     ],
+     "a": 3,
+     "e": "'Dolayısıyla' ile başlayan son cümle önceki bütün bilgilerden sonuç çıkarır ve metnin iletisini verir. Sabah okuma örneği yalnızca bir ayrıntıdır, kural olarak sunulmaz. Bildirimler pay alan etkenlerden biridir, tamamen kapatılmaları istenmez. Yorgunluğun tek neden olduğu yargısı metindeki 'yalnızca yorgunluk değildir' ifadesiyle çelişir; uzun çalışma ise açıkça çözüm sayılmaz.",
+     "l": 2,
+     "k": "Ana düşünce: 'dolayısıyla' ile kurulan sonuç"
+    },
+    {
+     "q": "Eski haritalarda bilinmeyen topraklar boş bırakılmaz, deniz canavarları ya da hayalî kentlerle doldurulurdu. Bugün bu çizimlere gülümseyerek bakıyoruz; oysa onlar, haritacıların bilgisizliğinden çok, boşluğa katlanamayan insan zihninin ürünüydü. Bilmediğimizi 'bilinmiyor' diye işaretlemek, bilimin geç kazandığı ve hâlâ zorlandığı bir erdemdir. Bu parçaya en uygun başlık aşağıdakilerden hangisidir?",
+     "o": [
+      "Haritacılığın Kısa Tarihi",
+      "Bilinmeyeni Boş Bırakabilmek",
+      "Keşif Çağında Denizcilik",
+      "Eski Haritalardaki Deniz Canavarları",
+      "Haritaların Sanatsal Değeri"
+     ],
+     "a": 1,
+     "e": "Haritalar metinde bir örnek olarak kullanılır; asıl ileti, insan zihninin bilinmeyeni hayalle doldurma eğilimi ve bilinmeyeni olduğu gibi kabul etmenin değerli bir erdem oluşudur. Deniz canavarları başlığı metinde geçen çarpıcı bir ayrıntıya dayanır ama metnin bütününü karşılamaz. Haritacılık tarihi, denizcilik ve sanatsal değer ise metnin vurgusunun dışında kalır.",
+     "l": 2,
+     "k": "Başlık: ayrıntı-bütün ayrımı"
+    },
+    {
+     "q": "Dijital arşivler, kütüphanelerin raflarında tozlanan belgeleri herkesin erişimine açtı. Bir köy öğretmeni, yüz yıl önceki bir gazetenin sayfasına artık evinden ulaşabiliyor. Bu kazanımı küçümsemek haksızlık olur. Ne var ki taranmış bir sayfanın ekranda açılması onun okunduğu anlamına gelmez. Eski yazıyı sökemeyen, belgenin hangi koşullarda yazıldığını bilmeyen biri için erişim, yalnızca görüntüye erişimdir. Arşivi gerçekten açan, teknoloji kadar o belgeyi okuyabilecek insanı yetiştiren eğitimdir. Bu parçada yazarın dijital arşivlere yönelik tutumu aşağıdakilerden hangisiyle en iyi açıklanır?",
+     "o": [
+      "Belgelerin özgünlüğünü bozduğu için karşı çıkmaktadır.",
+      "Kazanımlarını abartılı bulup önemsiz saymaktadır.",
+      "Yalnızca uzmanların kullanımına açılmasını önermektedir.",
+      "Geleneksel kütüphanelerin yerini tamamen alacağını savunmaktadır.",
+      "Erişimi kolaylaştırdığını kabul etmekle birlikte tek başına yeterli görmemektedir."
+     ],
+     "a": 4,
+     "e": "Yazar 'Bu kazanımı küçümsemek haksızlık olur.' diyerek dijital arşivin değerini kabul eder; 'Ne var ki' ile de belgeyi okuyacak eğitim olmadan erişimin eksik kalacağını belirtir. Bu ölçülü tutum doğru seçenekte özetlenmiştir. Karşı çıkma ve önemsizleştirme, yazarın açık kabulüyle çelişir; kütüphanelerin yerini alma ve uzmanlara kısıtlama ise metinde yoktur.",
+     "l": 3,
+     "k": "Yazarın tutumu: ölçülü değerlendirme"
+    },
+    {
+     "q": "Halk arasında 'sağlıklı' diye bilinen pek çok besinin bu ünü, bilimsel bir araştırmadan değil, bir zamanlar yapılmış etkili bir reklam kampanyasından gelir. Kampanya unutulur ama bıraktığı inanç kuşaktan kuşağa aktarılır. Bu yüzden bir besinin yararını sorgularken 'herkes böyle biliyor' demek yeterli değildir; bu bilginin ilk olarak nereden çıktığını sormak gerekir. Bu parçadan aşağıdakilerden hangisi çıkarılabilir?",
+     "o": [
+      "Halkın sağlıklı bildiği besinlerin hiçbiri yararlı değildir.",
+      "Reklamlarda yer alan bütün bilgiler yanlıştır.",
+      "Yaygın kabul gören bir bilgi, kaynağı sorgulanmadan doğru sayılmamalıdır.",
+      "Besinlerle ilgili inançlar yalnızca bir kuşak boyunca etkili olur.",
+      "Bilimsel araştırmalar reklamlardan daha uzun süre akılda kalır."
+     ],
+     "a": 2,
+     "e": "Son cümle 'herkes böyle biliyor' gerekçesinin yetmediğini, bilginin kaynağının sorulması gerektiğini söyler; doğru seçenek bunu genel bir ilke olarak ifade eder. 'Bütün' ve 'hiçbiri' içeren seçenekler metnin 'pek çok' sözünü aşırı genelleştirir. İnancın kuşaktan kuşağa aktarıldığı söylendiğinden 'yalnızca bir kuşak' yanlıştır; akılda kalma karşılaştırması metinde yoktur.",
+     "l": 2,
+     "k": "Çıkarım: aşırı genelleme çeldiricisi"
+    },
+    {
+     "q": "Bir romanın ilk cümlesi, okurla yazar arasında imzalanan bir sözleşmenin ilk maddesi gibidir. O cümle metnin ritmini, anlatıcının sesini, hatta okurdan beklenen sabrı bildirir. Uzun, virgüllerle dolu bir açılış okura acele etmemesini söyler; kısa ve sert bir cümle ise olayların hızla gelişeceğinin haberini verir. Bu yüzden bazı yazarlar, ilk cümleyi romanın geri kalanını bitirdikten sonra yazdıklarını söyler. Bu parçanın konusu aşağıdakilerden hangisidir?",
+     "o": [
+      "Okurun bir romanı seçerken dikkat ettiği ölçütler",
+      "Yazarların roman yazarken edindikleri alışkanlıklar",
+      "Roman ile öykü arasındaki yapı farkları",
+      "Romanın ilk cümlesinin metnin niteliğini okura sezdirmesi",
+      "Romanlarda cümle uzunluğunun anlatım hızına etkisi"
+     ],
+     "a": 3,
+     "e": "Bütün cümleler ilk cümlenin işlevine bağlanır: ritmi, anlatıcının sesini ve beklenen sabrı bildirmesi, yazarların bu yüzden onu en son yazması. Cümle uzunluğu yalnızca ilk cümlenin nasıl ipucu verdiğini gösteren bir ayrıntıdır; konu olarak alınırsa metin daraltılmış olur. Yazar alışkanlıkları da bir sonuç cümlesidir; okurun seçim ölçütleri ve öykü karşılaştırması metinde yoktur.",
+     "l": 2,
+     "k": "Konu: dar ve geniş seçenek tuzağı"
+    },
+    {
+     "q": "Bir çocuğa her sorusunun cevabını hemen vermek, ona iyilik ediyor gibi görünse de merakını köreltebilir. Cevabı kendi bulmaya çalışan çocuk; yanılmayı, yeniden denemeyi ve sonunda bulmanın sevincini öğrenir. Ona yol göstermek, haritayı elinden almadan yanında yürümektir. Bu parçada asıl anlatılmak istenen aşağıdakilerden hangisidir?",
+     "o": [
+      "Çocuklar yetişkinlere sürekli soru sormamalıdır.",
+      "Yanılgı, çocuklarda öğrenme isteğini yok eder.",
+      "Harita okumak çocukların yön bulma becerisini geliştirir.",
+      "Çocukların sorularını cevapsız bırakmak onları içine kapanık yapar.",
+      "Çocuğun soruları, kendi başına cevap bulmasına fırsat verecek biçimde yönlendirilmelidir."
+     ],
+     "a": 4,
+     "e": "Metin hazır cevap vermenin merakı köreltebileceğini, kendi arayan çocuğun yanılmayı ve bulmanın sevincini öğrendiğini anlatır; son cümledeki harita benzetmesi de yetişkinin yönlendirici rolünü vurgular. Harita sözü mecazdır, gerçek anlamda yön bulmayla ilgisi yoktur. Yanılgı metinde öğrenmenin parçası sayıldığından 'öğrenme isteğini yok eder' metinle çelişir.",
+     "l": 1,
+     "k": "Ana düşünce: mecazlı sonuç cümlesi"
+    },
+    {
+     "q": "Bir yabancı dilde okuma yaparken her bilinmeyen sözcükte sözlüğe başvuran okur, metnin akışını kaçırır ve kısa sürede yorulur. Oysa metnin bütününden anlam çıkarmak, sözcüklerin çoğunu bağlamdan tahmin etmeyi mümkün kılar. Yalnızca anlamı kavramayı engelleyen ya da metinde birkaç kez tekrar eden sözcükler için sözlük açmak hem okumayı hızlandırır hem de öğrenileni kalıcı kılar. Bu parçada yazar aşağıdakilerden hangisini önermektedir?",
+     "o": [
+      "Sözlük yerine çeviri uygulamaları kullanmayı",
+      "Bilinmeyen sözcükleri not alıp okuma bitince hepsine bakmayı",
+      "Yabancı dilde okumaya sözlük ezberleyerek başlamayı",
+      "Yalnızca düzeye uygun kolay metinler okumayı",
+      "Sözlüğü yalnızca anlamı kavramak için zorunlu ya da sık tekrar eden sözcüklerde kullanmayı"
+     ],
+     "a": 4,
+     "e": "Son cümle önerinin kendisidir: Sözlük, anlamı kavramayı engelleyen ya da metinde tekrar eden sözcüklerle sınırlanmalıdır. Not alıp sonra hepsine bakma, metinde önerilmeyen bir yöntemdir; hepsine bakmak yazarın seçici kullanım fikriyle de uyuşmaz. Sözlük ezberi, kolay metin seçimi ve çeviri uygulaması metinde hiç anılmaz.",
+     "l": 1,
+     "k": "Paragrafa göre öneri"
+    },
+    {
+     "q": "Ormancılıkta 'tek tür ağaçlandırma', hızlı büyüyen tek bir ağaç türünün geniş alanlara dikilmesidir. Bu yöntem kısa sürede yeşil bir görüntü ve ölçülebilir bir odun verimi sağlar. Ancak tek tür ormanlar, bir zararlı böcek ya da hastalık ortaya çıktığında bütünüyle etkilenebilir; çünkü zararlının ilerleyişini yavaşlatacak farklı türler yoktur. Ayrıca bu ormanlar karışık ormanlara göre daha az canlıya barınak olur. Uzmanlar, odun verimi beklentisiyle ekosistemin dayanıklılığı arasında bir denge kurulması gerektiğini vurguluyor. Bu parçaya göre aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Karışık ormanlar daha fazla canlıya yaşam alanı sunar.",
+      "Tür çeşitliliği, zararlıların yayılmasını yavaşlatabilir.",
+      "Tek tür ormanlar hastalıklara karşı daha savunmasızdır.",
+      "Uzmanlar, tek tür ağaçlandırmanın tamamen yasaklanmasını istemektedir.",
+      "Tek tür ağaçlandırma kısa vadede ekonomik getiri sağlayabilir."
+     ],
+     "a": 3,
+     "e": "Uzmanlar metinde yasak değil, verim ile ekosistem dayanıklılığı arasında 'denge' isterler; bu yüzden tam yasak istendiği söylenemez. Hastalık karşısındaki savunmasızlık ve tür çeşitliliğinin zararlıyı yavaşlatması 'çünkü' cümlesinden, karışık ormanların daha çok canlı barındırması 'Ayrıca' cümlesinden, kısa vadeli getiri ise ölçülebilir odun verimi bilgisinden çıkar.",
+     "l": 3,
+     "k": "Söylenemeyecek yargı: uç yorum"
+    },
+    {
+     "q": "Toplantı salonunda herkes başını sallıyordu. Proje müdürü yeni planı anlatırken kimse soru sormadı, kimse itiraz etmedi. Toplantıdan çıkınca ise koridorda küçük gruplar oluştu; herkes planın neden işlemeyeceğini fısıltıyla birbirine anlatıyordu. Altı ay sonra proje başarısız olduğunda müdür hâlâ planın oy birliğiyle kabul edildiğini düşünüyordu. Bu parçadan çıkarılabilecek en kapsamlı yargı aşağıdakilerden hangisidir?",
+     "o": [
+      "Açıkça dile getirilmeyen itirazlar, kurumlarda yanlış kararların sürmesine yol açar.",
+      "Toplantılar, karar alma sürecinde gereksiz bir zaman kaybıdır.",
+      "Oy birliğiyle alınan kararlar her zaman başarıya ulaşır.",
+      "Başarısız projelerin sorumluluğu yalnızca yöneticilere aittir.",
+      "Proje müdürleri çalışanların görüşlerini hiç önemsemez."
+     ],
+     "a": 0,
+     "e": "Paragraf ana düşünceyi açıkça söylemez, bir olayla sezdirir: Toplantıda susan çalışanlar itirazlarını koridorda dile getirir, müdür sessizliği onay sanır ve proje başarısız olur. Çıkarılacak genel yargı, söylenmeyen itirazın yanlış kararı sürdürdüğüdür. Müdürün görüşleri önemsemediğine dair bilgi yoktur; o, itiraz duymadığı için yanılır. Sorumluluğu yalnız yöneticiye yüklemek de metnin vurgusunu ters çevirir.",
+     "l": 3,
+     "k": "Örtük ana düşünce: olaydan yargıya"
+    },
+    {
+     "q": "Aynı kentte doğup büyüyen iki kardeş, yıllar sonra çocukluklarının geçtiği sokağı birbirinden bambaşka anlatabilir. Biri sokağı dar ve karanlık hatırlarken öteki geniş ve güneşli bulur. Bunun nedeni sokağın değil, o sokakta yaşananların farklı olmasıdır: Belleğimiz mekânı, orada hissettiklerimizle birlikte saklar. Bu parçada aşağıdaki sorulardan hangisine cevap aranmaktadır?",
+     "o": [
+      "Aynı mekân neden farklı kişilerce farklı hatırlanır?",
+      "Kentlerdeki sokaklar zamanla neden daralır?",
+      "Çocukluk anıları yetişkinlikte neden silinir?",
+      "Bir sokağın aydınlatması nasıl planlanır?",
+      "Kardeşler arasındaki anlaşmazlıklar nasıl çözülür?"
+     ],
+     "a": 0,
+     "e": "Metin, aynı sokağın iki kardeşçe farklı hatırlanmasını örnek verir ve nedenini açıklar: Bellek mekânı yaşanan duygularla birlikte saklar. Yani yazar 'aynı yer neden farklı hatırlanır?' sorusunu cevaplar. Sokağın daralması ya da aydınlatılması gerçek anlamda tartışılmaz; kardeş anlaşmazlığı ve anıların silinmesi de metinde yoktur, anılar tersine canlıdır.",
+     "l": 1,
+     "k": "Konu: cevabı aranan soru"
+    },
+    {
+     "q": "Bir araştırmada üç ayrı okulda öğrencilerin kitap okuma alışkanlığı incelenmiş. Okul kütüphanesinin ders saatleri dışında da açık tutulduğu birinci okulda, öğrencilerin ay başına ödünç aldığı kitap sayısı ötekilerin neredeyse iki katı çıkmış. Kütüphanesi yalnızca teneffüslerde açık olan ikinci okulla, hiç kütüphanesi bulunmayan ama sınıflarında küçük kitaplıklar oluşturulan üçüncü okul arasında ise belirgin bir fark görülmemiş. Araştırmacılar, kitaba ulaşmanın kolaylığının kitabın bulunduğu yerin büyüklüğünden daha belirleyici olduğu sonucuna varmış. Bu parçaya göre aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Birinci okuldaki öğrenciler ötekilerin dört katı kitap ödünç almıştır.",
+      "Sınıf kitaplıkları, kısıtlı saatlerde açık olan bir okul kütüphanesine yakın sonuç vermiştir.",
+      "Araştırmacılara göre kütüphanenin büyüklüğü en belirleyici etkendir.",
+      "Kütüphanesi olmayan okulda öğrenciler hiç kitap ödünç almamıştır.",
+      "Teneffüslerde açık olan kütüphane en yüksek ödünç alma oranına ulaşmıştır."
+     ],
+     "a": 1,
+     "e": "İkinci okul (teneffüste açık kütüphane) ile üçüncü okul (sınıf kitaplıkları) arasında belirgin fark görülmediği söylendiğinden doğru seçenek metinle birebir örtüşür. Üçüncü okulda sınıf kitaplıkları olduğu için 'hiç kitap almadı' yanlıştır. En yüksek oran birinci okuldadır ve oran 'neredeyse iki kat'tır, dört kat değil. Araştırmacılar büyüklüğü değil ulaşma kolaylığını belirleyici bulmuştur.",
+     "l": 3,
+     "k": "Çoklu bilgi: karşılaştırmalı veri okuma"
+    },
+    {
+     "q": "Bir tablonun 'gerçek' rengini bugün tam olarak bilemeyiz. Yüzyıllar içinde vernik sararır, bazı boyalar ışıkla solar, bazıları kimyasal tepkimeyle koyulaşır. Restoratör sararmış verniği temizlediğinde tablo birden parlar ve izleyici 'işte asıl hâli' der. Oysa bu da bir yorumdur; çünkü solmuş boyanın ilk tonunu kimse geri getiremez. Müzede gördüğümüz, ressamın tuvali değil, zamanla ressamın ortak eseridir. Bu parçanın konusu aşağıdakilerden hangisidir?",
+     "o": [
+      "Zamanın ve onarımın tabloların özgün görünümünü belirsizleştirmesi",
+      "Müzelerde tabloların ışıklandırılması",
+      "Restorasyonda kullanılan kimyasal maddeler",
+      "Ressamların boya seçimindeki ustalıkları",
+      "Vernik sürmenin tabloyu korumadaki önemi"
+     ],
+     "a": 0,
+     "e": "Metin, vernik sararması ve boyaların değişmesiyle başlayıp restorasyonun da bir yorum olduğunu söyleyerek tabloların ilk görünümünün bilinemezliğini işler. Vernik ve kimyasal tepkime yalnızca değişimin nedenleri olarak anılır; vernik sürmenin koruyucu önemi ya da kimyasal maddeler konu edilmez. Işıklandırma ve ressamın ustalığı da metnin odağında değildir.",
+     "l": 3,
+     "k": "Konu: soyut konunun ayrıntıdan ayrılması"
+    },
+    {
+     "q": "Bir tablonun 'gerçek' rengini bugün tam olarak bilemeyiz. Yüzyıllar içinde vernik sararır, bazı boyalar ışıkla solar, bazıları kimyasal tepkimeyle koyulaşır. Restoratör sararmış verniği temizlediğinde tablo birden parlar ve izleyici 'işte asıl hâli' der. Oysa bu da bir yorumdur; çünkü solmuş boyanın ilk tonunu kimse geri getiremez. Müzede gördüğümüz, ressamın tuvali değil, zamanla ressamın ortak eseridir. Bu parçada geçen 'zamanla ressamın ortak eseri' sözüyle anlatılmak istenen aşağıdakilerden hangisidir?",
+     "o": [
+      "Ressamın tabloyu yıllar içinde defalarca elden geçirdiği",
+      "Restoratörlerin ressamlar kadar yaratıcı olduğu",
+      "Tablonun bugünkü görünümünün, ressamın emeği kadar yıllar içindeki değişimlerin de ürünü olduğu",
+      "Tabloların birden fazla ressam tarafından birlikte yapıldığı",
+      "Eski tabloların bugün yeniden boyanması gerektiği"
+     ],
+     "a": 2,
+     "e": "Söz mecazlıdır: Zaman, verniği sarartıp boyaları değiştirerek tablonun görünümüne 'ortak' olmuştur. Doğru seçenek bu yorumu verir. Birden çok ressamın birlikte çalışması, sözün gerçek anlamına dayanan tipik tuzaktır. Ressamın tabloyu elden geçirmesi de zamanın etkisini ressama yükler; restoratörün yaratıcılığı ve yeniden boyama önerisi metinde yoktur.",
+     "l": 2,
+     "k": "Tırnak içindeki sözün mecaz anlamı"
+    },
+    {
+     "q": "'Okumak her durumda iyidir' sözü iyi niyetli ama eksik bir öğüttür. Yalnızca kendi görüşlerini doğrulayan kitapları seçen bir okur, yıllar boyunca yüzlerce kitap bitirse de düşünce dünyasını genişletemez; aksine var olan önyargılarını kalınlaştırır. Okumayı değerli kılan sayfa sayısı değil, okurun kendisini rahatsız edecek fikirlerle karşılaşmayı göze almasıdır. Bu parçada asıl anlatılmak istenen aşağıdakilerden hangisidir?",
+     "o": [
+      "Çok kitap okuyan kişiler zamanla önyargılı olur.",
+      "Okunan kitapların sayısı okurun düşünce düzeyini gösterir.",
+      "Okumanın yararı, okurun kendisine karşıt düşüncelerle yüzleşmeyi göze almasına bağlıdır.",
+      "Okurlar yalnızca alanlarındaki uzmanların kitaplarını okumalıdır.",
+      "Kitap okumanın yararı toplumda abartılmaktadır."
+     ],
+     "a": 2,
+     "e": "Yazar okumayı reddetmez, 'eksik' bulduğu öğüdü sınırlar: Değeri belirleyen sayı değil, rahatsız edici fikirlere açık olmaktır. 'Okumanın yararı abartılıyor' seçeneği yazarın 'iyi niyetli' dediği öğüdü bütünüyle reddeder gibi davranır; yazarın amacı bu değildir. Önyargı yalnızca tek yönlü okuyan okur için söylenir; kitap sayısının ölçüt olması ise açıkça reddedilir.",
+     "l": 2,
+     "k": "Ana düşünce: sınırlandırılan görüş"
+    },
+    {
+     "q": "Şehir plancısı olarak işe başlayan Leyla Aras, ilk yıllarında masa başında haritalar üzerinde çalıştı. Sonra planladığı mahallelerde dolaşmaya, sakinlerle konuşmaya başladı. Kâğıt üzerinde kusursuz görünen bir parkın, yaşlıların çıkamayacağı kadar dik bir yokuşun başında kaldığını orada fark etti. O günden sonra hiçbir planı, o yerde yaşayanları dinlemeden imzalamadı. Bu parçada sözü edilen kişiyle ilgili olarak aşağıdakilerden hangisine değinilmemiştir?",
+     "o": [
+      "Mesleğe başladığı ilk yıllardaki çalışma biçimine",
+      "Planladığı yerleri yerinde incelemeye başladığına",
+      "Bir planlama hatasını fark ettiği bir duruma",
+      "Çalışma anlayışında meydana gelen değişikliğe",
+      "Meslek hayatında aldığı ödüllere"
+     ],
+     "a": 4,
+     "e": "Masa başı çalışma ilk cümlede, mahallelerde dolaşmaya başlaması ikinci cümlede, dik yokuştaki park hatası üçüncü cümlede, sakinleri dinlemeden plan imzalamama kararı son cümlede yer alır. Kişinin aldığı ödüllerle ilgili hiçbir bilgi yoktur. Kurgusal kişi anlatılan paragraflarda da her şık metindeki bir cümleyle eşleştirilerek çözülür.",
+     "l": 1,
+     "k": "Yardımcı düşünce: kişi anlatan paragraf"
+    },
+    {
+     "q": "Bilimsel dergilerde yalnızca 'işe yarayan' sonuçların yayımlanması, bilimin bütün resmini bozar. Bir ilacın etkisiz olduğunu gösteren on araştırma çekmecede kalırken etkili olduğunu gösteren tek bir araştırma yayımlanırsa, alanda çalışanlar ilacın gerçekte olduğundan daha başarılı olduğunu düşünür. Bu yüzden bazı dergiler, araştırma tasarımını sonuçlar alınmadan önce değerlendirmeye ve sonuç ne çıkarsa çıksın yayımlamaya başladı. Bu parçadan aşağıdakilerden hangisi çıkarılamaz?",
+     "o": [
+      "Olumsuz sonuç veren araştırmalar, yöntem bakımından olumlu sonuç verenlerden daha güvenilirdir.",
+      "Olumsuz sonuçların bilinmesi de bilimsel açıdan değerlidir.",
+      "Bazı dergiler sonuçtan bağımsız bir değerlendirme yoluna gitmiştir.",
+      "Yayımlama tercihleri, bir tedavinin etkisine ilişkin algıyı değiştirebilir.",
+      "Yayımlanan çalışmalar, yapılan bütün çalışmaları temsil etmeyebilir."
+     ],
+     "a": 0,
+     "e": "Metin olumsuz sonuçların görünmez kalmasının yanıltıcı olduğunu söyler, ama olumsuz sonuçlu araştırmaların yöntemce daha güvenilir olduğunu ileri sürmez; bu, metinde olmayan bir karşılaştırmadır. Yayımlananın bütünü temsil etmemesi ve algının çarpılması ilacın örneğinden, sonuçtan bağımsız değerlendirme son cümleden, olumsuz sonucun değeri ise metnin genel kaygısından çıkar.",
+     "l": 3,
+     "k": "Çıkarılamaz: metinde olmayan karşılaştırma"
+    },
+    {
+     "q": "Kasabanın tek kitapçısı kapanınca belediye, boşalan dükkâna bir telefon mağazası açılmasına izin verdi. Kimse itiraz etmedi; çünkü kitapçı zaten yıllardır boş duruyordu, telefon mağazası ise ilk günden kalabalıktı. Ancak birkaç yıl sonra kasabanın öğretmenleri, öğrencilerin kitabı yalnızca ders listelerinde gördüklerini fark etti. Bir kitapçının, içine girilmese bile vitriniyle bir kasabaya kitabın var olduğunu hatırlattığını, vitrin karardıktan sonra anladılar. Bu parçaya en uygun başlık aşağıdakilerden hangisidir?",
+     "o": [
+      "Kasabada Ticaretin Canlanması",
+      "Kararan Vitrinin Bıraktığı Boşluk",
+      "Telefon Mağazalarının Yükselişi",
+      "Belediyelerin Esnafa Yönelik Kararları",
+      "Öğretmenlerin Hazırladığı Okuma Listeleri"
+     ],
+     "a": 1,
+     "e": "Metnin iletisi, kimsenin girmediği bir kitapçının bile vitriniyle kitabı görünür kıldığı ve kapanınca bunun yokluğunun hissedildiğidir; son cümle bu ileti ile başlığın imgesini verir. Telefon mağazası ve belediye kararı olayın arka planıdır, metnin vurgusu değildir. Ticaretin canlanması metnin olumsuz sonucunu gözden kaçırır; okuma listeleri yalnızca bir göstergedir.",
+     "l": 3,
+     "k": "Başlık: örtük iletiyi karşılayan ad"
+    },
+    {
+     "q": "Pek çok kullanım kılavuzu, cihazın özelliklerini uzun listelerle sıralıyor; ama kullanıcının asıl merak ettiği 'bu düğmeye basınca ne olur' sorusunun cevabı teknik terimlerin arasında kayboluyor. Kılavuzu yazan mühendis, cihazı ilk kez eline alan birinin neyi bilmediğini unutmuş gibi. Sonunda kullanıcı kılavuzu kenara bırakıp deneme yanılmayla ilerliyor. Bu parçada yazar aşağıdakilerden hangisinden yakınmaktadır?",
+     "o": [
+      "Kullanım kılavuzlarının kullanıcının bakış açısı gözetilmeden yazılmasından",
+      "Kılavuzların yabancı dilde basılmasından",
+      "Mühendislerin cihaz tasarımında yaptığı hatalardan",
+      "Cihazların gereğinden fazla özellik içermesinden",
+      "Kullanıcıların kılavuz okumaya üşenmesinden"
+     ],
+     "a": 0,
+     "e": "Yakınmanın hedefi kılavuzun dilidir: Asıl merak edilen bilgi teknik terimler arasında kaybolur, yazan kişi yeni kullanıcının neyi bilmediğini unutmuştur. Kullanıcının kılavuzu bırakması tembellikten değil, kılavuzun işe yaramamasından kaynaklanır; bu yüzden 'üşenme' seçeneği nedeni tersine çevirir. Özellik fazlalığı, yabancı dil ve tasarım hatası metinde eleştirilmez.",
+     "l": 1,
+     "k": "Yazarın yakındığı durum"
+    },
+    {
+     "q": "Bir alanda uzmanlaşmak, o alandaki sorunları hızla tanımayı sağlar; deneyimli bir hekim, hastasının yüzüne bakar bakmaz tanıya yaklaşabilir. Ne var ki aynı hız bazen bir tuzağa dönüşür. Uzman, karşısındaki durumu bildiği bir kalıba yerleştirmekte o kadar ustalaşır ki kalıba uymayan ayrıntıyı görmezden gelebilir. Acemi ise her şeye yeni baktığı için uzmanın 'önemsiz' saydığı bir işareti fark edebilir. Bu yüzden en iyi ekipler, deneyimi soru sormaktan çekinmeyen taze gözlerle bir araya getirenlerdir. Bu parçada asıl anlatılmak istenen aşağıdakilerden hangisidir?",
+     "o": [
+      "Uzmanlaşmak kişinin öğrenme isteğini tamamen ortadan kaldırır.",
+      "Hekimler tanı koyarken hastanın görünüşüne güvenmemelidir.",
+      "Uzmanlığın kalıplaşmış bakışı, deneyimsiz kişilerin yeni bakışıyla dengelendiğinde daha sağlıklı sonuçlar alınır.",
+      "Deneyimsiz kişiler, uzmanlara göre daha doğru tanı koyar.",
+      "Ekiplerde görev dağılımı deneyim süresine göre yapılmalıdır."
+     ],
+     "a": 2,
+     "e": "Metin uzmanlığın hem avantajını (hız) hem riskini (kalıba uymayanı görmeme) verir, acemiliğin de bir üstünlüğünü ekler; 'Bu yüzden' cümlesi ikisinin bir araya getirilmesini önerir. Acemilerin daha doğru tanı koyduğu söylenmez; yalnızca bir işareti fark edebilecekleri belirtilir. Hekim örneği bir ayrıntıdır; öğrenme isteğinin tamamen yok olması ise aşırı genellemedir.",
+     "l": 3,
+     "k": "Ana düşünce: iki yönlü değerlendirme ve sentez"
+    },
+    {
+     "q": "Ders kitaplarında tarihî olaylar çoğu zaman tek bir nedene bağlanır: Bir savaş bir kişinin hırsıyla, bir imparatorluğun çöküşü bir yenilgiyle açıklanır. Bu sadelik ezberi kolaylaştırır ama öğrenciye, toplumsal olayların ekonomik, coğrafi ve kültürel etkenlerin iç içe geçtiği karmaşık süreçler olduğunu öğretmez. Tarih dersinden geriye kalan, olayların kendisinden çok olaylara bakma biçimi olmalıdır. Bu parçadan hareketle yazarın aşağıdaki görüşlerden hangisini benimsediği söylenebilir?",
+     "o": [
+      "Tarihte bireylerin olaylar üzerinde hiçbir etkisi yoktur.",
+      "Toplumsal olaylar yalnızca ekonomik nedenlerle açıklanabilir.",
+      "Ders kitaplarındaki tarihî bilgilerin çoğu yanlıştır.",
+      "Tarih dersinde olayları öğrenmek gereksizdir.",
+      "Tarih öğretimi, olayları çok yönlü nedenlerle düşünmeyi kazandırmalıdır."
+     ],
+     "a": 4,
+     "e": "Yazar tek nedenli anlatımı eleştirir ve olayların ekonomik, coğrafi, kültürel etkenlerle birlikte düşünülmesini ister; son cümle bakış biçiminin kazandırılmasını vurgular. Bilgilerin yanlış olduğu söylenmez, yalnız eksik olduğu ima edilir. Bireyin hiçbir etkisi olmadığı ve olayları öğrenmenin gereksizliği aşırı yorumdur; 'yalnızca ekonomik' seçeneği yazarın çok nedenlilik ilkesiyle çelişir.",
+     "l": 2,
+     "k": "Yazarın görüşü: aşırı yorum çeldiricileri"
+    },
+    {
+     "q": "Kış aylarında kentlerde artan hava kirliliğinin önemli nedenlerinden biri, düşük kaliteli yakıtların sobalarda yakılmasıdır. Rüzgârsız günlerde soğuk hava yere yakın bir katmanda sıkışır ve dumanın yükselip dağılmasını engeller. Bu nedenle bazı kentlerde kirlilik, yakıt tüketiminin en yüksek olduğu sabah ve akşam saatlerinde belirgin biçimde artar. Bu parçanın konusu aşağıdakilerden hangisidir?",
+     "o": [
+      "Kentlerde trafikten kaynaklanan gürültü",
+      "Kış aylarında kentlerdeki hava kirliliğinin nedenleri",
+      "Sobalı evlerde ısınma maliyetleri",
+      "Hava kirliliğinin insan sağlığına zararları",
+      "Rüzgârın iklim üzerindeki etkileri"
+     ],
+     "a": 1,
+     "e": "Metin kış kirliliğinin iki nedenini (düşük kaliteli yakıt, rüzgârsız havada soğuk hava katmanının dumanı tutması) ve bunun günlük saatlere yansımasını anlatır. Rüzgâr yalnızca kirliliği etkileyen bir koşul olarak geçer, iklimdeki genel etkisi tartışılmaz. Isınma maliyeti, gürültü ve sağlık zararları metinde hiç yer almaz; sağlık zararı doğru bir bilgi olsa da parçanın konusu değildir.",
+     "l": 1,
+     "k": "Konu: metindeki bilgi ile dış bilgi ayrımı"
+    },
+    {
+     "q": "Bir işi iyi yapmanın ilk koşulu, onu neden yaptığını bilmektir. Amacını bilmeyen kişi en küçük güçlükte yolunu kaybeder; çünkü emeğinin karşılığını göremediği anda sürdürmek için bir gerekçesi kalmaz. Amacını bilen ise yorulsa da durmaz. Bu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Yorgunluk, kişinin amacını unutmasının sonucudur.",
+      "Güç işler yalnızca deneyimli kişilerce yapılmalıdır.",
+      "İnsan, yaptığı işin karşılığını hiç beklememelidir.",
+      "Amacının bilincinde olmak, kişinin güçlüklere rağmen işini sürdürmesini sağlar.",
+      "Her iş, karşılığı hemen alındığında değer kazanır."
+     ],
+     "a": 3,
+     "e": "Paragraf amacını bilen ve bilmeyen kişiyi karşılaştırır: Birincisi güçlükte yolunu kaybeder, ikincisi yorulsa da durmaz. Ortak ileti amacın kişiye dayanıklılık kazandırmasıdır. Karşılığın hemen alınması ya da hiç beklenmemesi metinde öğüt olarak verilmez; yorgunluğun amacı unutturduğu da söylenmez, tam tersine amacı bilenin yorulsa da sürdürdüğü belirtilir.",
+     "l": 1,
+     "k": "Ana düşünce: karşılaştırmadan genel yargı"
+    },
+    {
+     "q": "Makine çevirisi son yıllarda gündelik metinlerde şaşırtıcı bir başarıya ulaştı. Bir otel rezervasyonu, bir ürün tanıtımı ya da resmî bir yazışma çoğu zaman anlaşılır biçimde başka dile aktarılabiliyor. Sorun, metin ironi, kültürel gönderme ya da bilinçli belirsizlik içerdiğinde başlıyor. Bir şairin iki anlama birden gelen sözcüğü makine için çözülmesi gereken bir hatadır; oysa o sözcük şiirin kalbidir. Üstelik sistemler, eğitildikleri metinlerde sık görülen kalıpları yeğlediği için sıra dışı bir üslubu sıradanlaştırma eğilimindedir. Bu nedenle edebî çeviride makine olsa olsa çevirmenin taslak defteri olabilir. Bu parçada aşağıdakilerden hangisine değinilmemiştir?",
+     "o": [
+      "Gündelik metinlerde başarılı sonuçlar verdiğine",
+      "Çok anlamlılığı bir hata gibi ele aldığına",
+      "Makine çevirisinin çevirmenlik mesleğinde iş kaybına yol açtığına",
+      "Sık rastlanan kalıplara yöneldiği için özgün üslubu düzleştirdiğine",
+      "Edebî çeviride ancak yardımcı bir araç olabileceğine"
+     ],
+     "a": 2,
+     "e": "Gündelik metinlerdeki başarı ilk iki cümlede, çok anlamlı sözcüğün hata gibi görülmesi dördüncü cümlede, sık kalıplara yönelip üslubu sıradanlaştırma 'Üstelik' cümlesinde, taslak defteri benzetmesiyle yardımcı araç olma son cümlede geçer. Mesleki iş kaybı ise metinde hiç tartışılmaz; güncel bir tartışma olsa da parçada yer almadığı için doğru cevaptır.",
+     "l": 3,
+     "k": "Uzun paragraf: değinilmeyen bilgi"
+    },
+    {
+     "q": "Makine çevirisi son yıllarda gündelik metinlerde şaşırtıcı bir başarıya ulaştı. Bir otel rezervasyonu, bir ürün tanıtımı ya da resmî bir yazışma çoğu zaman anlaşılır biçimde başka dile aktarılabiliyor. Sorun, metin ironi, kültürel gönderme ya da bilinçli belirsizlik içerdiğinde başlıyor. Bir şairin iki anlama birden gelen sözcüğü makine için çözülmesi gereken bir hatadır; oysa o sözcük şiirin kalbidir. Üstelik sistemler, eğitildikleri metinlerde sık görülen kalıpları yeğlediği için sıra dışı bir üslubu sıradanlaştırma eğilimindedir. Bu nedenle edebî çeviride makine olsa olsa çevirmenin taslak defteri olabilir. Bu parçada asıl vurgulanmak istenen aşağıdakilerden hangisidir?",
+     "o": [
+      "Makine çevirisi yakında edebî çeviride de çevirmenin yerini alacaktır.",
+      "İroni içeren metinler hiçbir dile çevrilemez.",
+      "Şairler, çevrilmesi kolay sözcükler seçmelidir.",
+      "Makine çevirisi resmî yazışmalarda kullanılmamalıdır.",
+      "Makine çevirisi, edebî metinlerin çok anlamlılığını ve özgün üslubunu aktarmakta yetersiz kalır."
+     ],
+     "a": 4,
+     "e": "Metin gündelik başarıyı kabul ettikten sonra sorunu edebî metne taşır: çok anlamlılık ve özgün üslup. 'Bu nedenle' ile gelen sonuç, makinenin edebî çeviride yalnız taslak işlevi görebileceğidir. Resmî yazışmalar başarı örneğidir, kullanım yasağı yoktur. Çevirmenin yerini alma yargısı sonuçla çelişir; ironinin hiçbir dile çevrilemeyeceği ise makine-insan ayrımını yok sayan aşırı genellemedir.",
+     "l": 2,
+     "k": "Ana düşünce: kabul + sınırlama yapısı"
+    },
+    {
+     "q": "Bir ürünün fiyatı düştüğünde talebin artması beklenir. Ancak bazı ürünlerde bu kural tersine işler: Pahalı olduğu için 'nitelikli' sayılan bir parfümün fiyatı ansızın yarıya indiğinde, bazı alıcılar onu artık eskisi kadar değerli bulmaz ve almaktan vazgeçer. Bu durum, fiyatın yalnızca bir maliyet değil, aynı zamanda bir mesaj olduğunu gösterir. Tüketici, ürünün niteliğini her zaman doğrudan değerlendiremediği için fiyatı bir işaret olarak okur. Bu parçadan çıkarılabilecek en kapsamlı yargı aşağıdakilerden hangisidir?",
+     "o": [
+      "Fiyat ile talep arasında hiçbir ilişki yoktur.",
+      "Parfüm üreticileri fiyatlarını sürekli yüksek tutmalıdır.",
+      "Fiyatı düşen ürünlerin talebi her durumda azalır.",
+      "Tüketiciler ürünün niteliğini her zaman doğru değerlendirir.",
+      "Niteliği kolayca sınanamayan ürünlerde fiyat, tüketiciye değer hakkında bilgi veren bir işaret olabilir."
+     ],
+     "a": 4,
+     "e": "Metin genel kuralı verir, sonra 'bazı ürünlerde' istisnayı açıklar ve son iki cümlede nedenini genelleştirir: Nitelik doğrudan anlaşılamayınca fiyat bir işarettir. Doğru seçenek bu genellemeyi metnin sınırları içinde kalarak ifade eder. 'Her durumda azalır' istisnayı kurala çevirir; 'hiçbir ilişki yoktur' ilişkiyi yok sayar. Tüketicinin her zaman doğru değerlendirmesi son cümleyle çelişir.",
+     "l": 3,
+     "k": "Çıkarım: en kapsamlı yargı (ALES tipi)"
+    },
+    {
+     "q": "Komşumuz Nuri Bey, emekli olduktan sonra bahçesine domates ekmeye karar verdi. İlk yıl fidelerin hepsi kurudu. İkinci yıl kitaplar aldı, yaşlı bahçıvanlarla konuştu, toprağı tahlil ettirdi. Üçüncü yaz sokağın bütün evlerine domates dağıttı; ama bundan çok, her fidenin neden tuttuğunu ya da tutmadığını anlatmaktan hoşlanıyordu. Bu parçada sözü edilen Nuri Bey'le ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Bahçesinde yetiştirdiği ürünleri satarak gelir elde etmiştir.",
+      "Ürününü çevresindekilerle paylaşmıştır.",
+      "Edindiği bilgiyi paylaşmaktan keyif almaktadır.",
+      "Yeni bir uğraşı öğrenmek için farklı kaynaklara başvurmuştur.",
+      "Başarısızlık karşısında yılmamıştır."
+     ],
+     "a": 0,
+     "e": "Metinde Nuri Bey domatesleri dağıtır, satmaz; satış ve gelirle ilgili hiçbir bilgi yoktur, bu yüzden bu yargı söylenemez. İlk yılki başarısızlıktan sonra vazgeçmemesi yılmadığını; kitap, bahçıvan ve toprak tahlili farklı kaynaklara başvurduğunu; fidelerin neden tuttuğunu anlatmaktan hoşlanması bilgi paylaşmaktan keyif aldığını; komşulara domates dağıtması ürününü paylaştığını gösterir.",
+     "l": 1,
+     "k": "Kişiyle ilgili çıkarım: söylenemeyecek yargı"
+    }
+   ]
+  },
+  {
+   "id": "tr_paragraf_yapi",
+   "title": "Paragrafın Yapısı ve Anlatım Teknikleri",
+   "minutes": 12,
+   "kaynak": "ÖSYM KPSS Genel Yetenek (Türkçe) ve ALES sözel bölüm paragraf yapısı soru tipleri (akışı bozan cümle, cümle sıralama, paragraf bölme, paragraf tamamlama, giriş-sonuç cümlesi); MEB Türk Dili ve Edebiyatı Dersi Öğretim Programı (metnin yapısı, anlatım biçimleri, düşünceyi geliştirme yolları); TDK Güncel Türkçe Sözlük",
+   "summary": [
+    [
+     "Paragrafın bölümleri",
+     "Paragraf giriş, gelişme ve sonuç bölümlerinden oluşur. Giriş cümlesi konuyu ortaya koyar ve kendinden önceki bir cümleye bağlı değildir; gelişme bölümü düşünceyi açıklar, örneklendirir, kanıtlar; sonuç cümlesi varılan yargıyı toparlar. Bu yapı, bütün yapı sorularının temelidir."
+    ],
+    [
+     "Giriş cümlesinin özellikleri",
+     "Giriş cümlesi genel bir yargı ya da tanım içerir; 'bu, şu, bunun, böylece, bu yüzden, ayrıca, ama, örneğin, çünkü' gibi önceki bir cümleye gönderme yapan sözlerle başlamaz. Soru biçiminde başlayan, merak uyandıran cümleler de giriş olabilir."
+    ],
+    [
+     "Sonuç cümlesinin özellikleri",
+     "Sonuç cümlesi gelişmede söylenenlerden çıkan yargıyı verir; 'bu yüzden, demek ki, kısacası, sonuç olarak, böylece, dolayısıyla' gibi sözlerle başlayabilir. Yeni bir konu açmaz, örnek vermez; paragrafı kapatır."
+    ],
+    [
+     "Akışı bozan cümle",
+     "Paragraftaki bütün cümleler aynı konuya ve aynı yöne hizmet eder. Akışı bozan cümle, aynı genel alandan söz etse bile paragrafın odaklandığı konudan sapar (tuzun tarihi anlatılırken iyotlu tuzun sağlığa etkisi gibi). Bağlaçlı cümleler (bu yüzden, ancak) kendinden önceki cümleyle denetlenmelidir."
+    ],
+    [
+     "Cümle sıralama ve yer değiştirme",
+     "Sıralamada önce giriş cümlesi (bağlantı sözü içermeyen genel cümle) bulunur; sonra gönderme sözleri (bu, bunlar, böylece, ardından, ancak) zinciri izlenir. Yer değiştirme sorularında başa gelmiş bağlantılı cümle ya da sona düşmüş giriş cümlesi aranır."
+    ],
+    [
+     "Paragraf bölme",
+     "İki paragrafa ayırma sorularında konu ya da bakış açısının değiştiği cümle aranır: 'oysa, ne var ki, ancak, öte yandan' ile yön değişimi; tanımdan nedenlere, sorundan çözüme, geçmişten bugüne geçiş. Yeni paragrafın ilk cümlesi o bölümün giriş cümlesi işlevi görür."
+    ],
+    [
+     "Paragraf tamamlama",
+     "Boşluk başta ise giriş cümlesi (çoğunlukla ana düşünce), ortada ise önceki ve sonraki cümleye köprü, sonda ise sonuç cümlesi aranır. Boşluktan sonraki cümledeki 'bu, oysa, örneğin' gibi sözler boşluğun içeriğini belirler."
+    ],
+    [
+     "Anlatım biçimleri",
+     "Açıklama bilgi verir; tartışma bir görüşü savunup karşı görüşü çürütür; öyküleme olayı zaman içinde aktarır; betimleme bir varlığı ya da yeri sözcüklerle resmeder. Bir paragrafta birden çok anlatım biçimi bulunabilir; soru çoğunlukla ağır basanı ya da geçişi sorar."
+    ],
+    [
+     "Düşünceyi geliştirme yolları",
+     "Tanımlama (… nedir?), örnekleme (örneğin), karşılaştırma (benzerlik ya da farklılık), benzetme/analoji (soyutu somutla açıklama), tanık gösterme (bir yetkinin sözü), sayısal verilerden yararlanma. 'Başvurulmamıştır' sorularında her yöntemin metindeki karşılığı tek tek aranır."
+    ],
+    [
+     "KPSS ve ALES'te yapı soruları",
+     "Yapı soruları anlam sorularından daha mekaniktir: Gönderme sözleri, bağlaçlar ve konu odağı izlenerek kısa sürede çözülür. Ancak ince akış bozan cümlelerde konuyla ilgili ama odağı değiştiren cümle en büyük tuzaktır."
+    ]
+   ],
+   "mustKnow": [
+    "Giriş cümlesi 'bu, şu, ayrıca, ama, çünkü, örneğin, bu yüzden' gibi gönderme sözleriyle başlamaz.",
+    "Sonuç cümlesi 'demek ki, kısacası, bu yüzden, dolayısıyla' gibi sözlerle başlayabilir; yeni konu açmaz.",
+    "Akışı bozan cümle çoğunlukla paragrafla aynı genel alandadır ama odağı değiştirir; yalnızca konu benzerliğine bakmak yetmez.",
+    "Bağlaçla başlayan cümle (bu yüzden, ancak, böylece) kendinden önceki cümleyle mantıksal ilişki kurmalıdır; kuramıyorsa akış bozulmuştur.",
+    "Cümle sıralamada önce giriş cümlesini bul; sonra gönderme sözlerinin zincirini izle.",
+    "İki paragrafa ayırmada 'oysa, ne var ki, ancak, öte yandan' ile yön değiştiren ya da yeni bir alt konu açan cümle aranır.",
+    "Boşluk sondaysa sonuç cümlesi; boşluktan sonra 'oysa' geliyorsa boşlukta karşı çıkılacak görüş aranır.",
+    "Dört temel anlatım biçimi: açıklayıcı, tartışmacı, öyküleyici, betimleyici.",
+    "Altı temel düşünceyi geliştirme yolu: tanımlama, örnekleme, karşılaştırma, benzetme, tanık gösterme, sayısal veri.",
+    "Tanık göstermede söz, bir yetkiye (yazar, bilim insanı, düşünür) dayandırılır; sıradan bir kişinin sözü tanık gösterme sayılmaz.",
+    "Benzetme soyut bir durumu somut bir şeyle açıklar; karşılaştırma iki varlık arasındaki gerçek benzerlik ya da farkları ortaya koyar."
+   ],
+   "haps": [
+    {
+     "f": "Giriş cümlesi nasıl tanınır?",
+     "b": "Kendinden önce bir cümleye ihtiyaç duymaz: gönderme sözü (bu, bunun için, ayrıca, ama, örneğin) içermez; genel yargı ya da tanım bildirir.",
+     "hot": true
+    },
+    {
+     "f": "Akışı bozan cümlenin tipik tuzağı?",
+     "b": "Konuyla aynı alanda ama odağı farklı cümle (ör. tuzun tarihi anlatılırken iyotlu tuz). Bağlaçlı cümleleri önceki cümleyle denetle.",
+     "hot": true
+    },
+    {
+     "f": "Paragraf bölmede ne aranır?",
+     "b": "Yön değiştiren bağlaç (oysa, ne var ki, öte yandan) ya da yeni alt konu açan, giriş cümlesi niteliği taşıyan cümle."
+    },
+    {
+     "f": "Boşluk başta, ortada, sonda ise?",
+     "b": "Başta: ana düşünceyi veren giriş. Ortada: iki cümleyi bağlayan köprü. Sonda: varılan sonuç."
+    },
+    {
+     "f": "Dört anlatım biçimi ve amaçları?",
+     "b": "Açıklama: bilgilendirmek. Tartışma: ikna etmek. Öyküleme: olay aktarmak. Betimleme: resmetmek."
+    },
+    {
+     "f": "Benzetme ile karşılaştırmanın farkı?",
+     "b": "Benzetme soyutu somutla açıklar (bellek bir kütüphanedir). Karşılaştırma iki şeyin benzer ya da farklı yönlerini gösterir."
+    },
+    {
+     "f": "Tanık gösterme ile örnekleme nasıl ayrılır?",
+     "b": "Tanık gösterme: bir yetkinin sözü ya da görüşü aktarılır. Örnekleme: düşünceyi somut bir olay ya da durumla destekleme."
+    },
+    {
+     "f": "Cümle sıralamada pratik yol?",
+     "b": "Önce giriş cümlesini bul ve seçenekleri ona göre ele; sonra yalnızca kalan seçeneklerde gönderme zincirini sına."
+    }
+   ],
+   "questions": [
+    {
+     "q": "(I) Tuz, insanlık tarihinin en eski ticaret mallarından biridir. (II) Buzdolabının olmadığı çağlarda eti ve balığı uzun süre saklamanın en güvenilir yolu onu tuzlamaktı. (III) Günümüzde sofra tuzuna iyot eklenmesi, guatr gibi hastalıkların önlenmesinde etkili bir yöntem olarak kabul edilir. (IV) Bu yüzden tuz yolları üzerindeki kentler zenginleşmiş, kimi dönemlerde tuz para yerine bile kullanılmıştır. (V) Tuzun bu ekonomik gücü, onu devletlerin vergilendirdiği ve tekel altına aldığı başlıca mallardan biri yapmıştır. Bu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Paragraf tuzun tarih boyunca taşıdığı ekonomik değeri anlatır: saklama aracı oluşu, tuz yollarındaki zenginlik ve devletlerin vergilendirmesi. Üçüncü cümle tuzla ilgili olsa da günümüzdeki sağlık uygulamasına geçerek odağı değiştirir. Ayrıca dördüncü cümledeki 'Bu yüzden' ancak ikinci cümleye bağlanınca anlam kazanır; araya giren sağlık cümlesi bu bağı da koparır.",
+     "l": 2,
+     "k": "Akışı bozan cümle: aynı alanda odak kayması"
+    },
+    {
+     "q": "(I) Bir şiiri yüksek sesle okumak, onu sessizce okumaktan farklı bir deneyimdir. (II) Sessiz okumada göz, dizenin ritmini atlayıp anlama koşabilir. (III) Sesli okumada ise her hece kulağa çarpar; uyak, ölçü ve duraklar kendini hissettirir. (IV) Şiir kitaplarının satışları, roman satışlarının çok gerisinde kalmaktadır. (V) Bu yüzden şairlerin çoğu, şiirin ancak sesle tamamlandığını söyler. Bu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragraf sessiz ve sesli okuma arasındaki farkı karşılaştırarak sesli okumanın şiirin ritmini görünür kıldığı sonucuna varır. Dördüncü cümle şiirle ilgili görünse de satış rakamlarına geçerek bu karşılaştırmanın dışına çıkar. Beşinci cümledeki 'Bu yüzden' de satışlara değil, sesli okumanın ritmi duyurmasına bağlanır; bu bağ, akışı bozan cümleyi açıkça ele verir.",
+     "l": 1,
+     "k": "Akışı bozan cümle: konu dışı bilgi"
+    },
+    {
+     "q": "(I) Arkeolojide kazı, bir anlamda geri dönüşü olmayan bir yıkımdır. (II) Kazı ekiplerinde arkeologların yanı sıra mimarlar, restoratörler ve fotoğrafçılar da görev alır. (III) Toprağın katmanları bir kez kaldırıldığında buluntuların birbirine göre konumu ancak kazı sırasında tutulan kayıtlarla yeniden kurulabilir. (IV) Bu yüzden arkeologlar her katmanı çizer, fotoğraflar, ölçer ve not eder. (V) Özenle tutulmamış bir kazı defteri, kazılan alanın bilgisini sonsuza dek yok eder. Bu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Paragrafın düşünce zinciri şudur: kazı yıkıcıdır, çünkü katmanlar bir kez kaldırılır; bu yüzden kayıt tutmak zorunludur; kayıt eksikse bilgi yok olur. İkinci cümle kazı ekibinin kimlerden oluştuğunu anlatarak bu zinciri keser. Dördüncü cümledeki fotoğraflama sözü ikinci cümleyle yüzeysel bir bağ kuruyor gibi görünse de akışın odağı ekip değil, kayıt zorunluluğudur.",
+     "l": 3,
+     "k": "Akışı bozan cümle: ince odak sapması"
+    },
+    {
+     "q": "(I) Dağcılıkta en tehlikeli bölümün zirveye çıkış değil iniş olduğu sıkça vurgulanır. (II) Zirveye ulaşan dağcı, amacına eriştiği duygusuyla dikkatini gevşetir. (III) Üstelik bu sırada yorgunluk en üst düzeydedir ve hava koşulları günün ilerleyen saatlerinde çoğu zaman kötüleşir. (IV) Bu nedenle deneyimli dağcılar, belirledikleri saate kadar zirveye ulaşamazlarsa zirveye birkaç yüz metre kala bile geri dönmeyi göze alır. (V) Dünyanın en yüksek zirvelerinin çoğu Asya'daki sıradağlarda yer alır. Bu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "İlk dört cümle inişin neden tehlikeli olduğunu (gevşeyen dikkat, yorgunluk, kötüleşen hava) ve bunun dağcıların kararlarına etkisini anlatır. Beşinci cümle doğru bir coğrafi bilgi verse de inişin tehlikesiyle ilgisi yoktur; paragrafın sonucunu toparlamak yerine yeni bir konu açar. Doğru bilgi içermesi, cümlenin akışa uyduğu anlamına gelmez.",
+     "l": 1,
+     "k": "Akışı bozan cümle: sonda yeni konu"
+    },
+    {
+     "q": "(I) Ekonomide 'batık maliyet', geri alınamayacak biçimde harcanmış kaynak demektir. (II) Akılcı bir karar, yalnızca bundan sonraki maliyet ve kazançlara bakılarak verilmelidir. (III) Maliyet muhasebesi, işletmelerin giderlerini sınıflandırmasını ve ürün fiyatlarını belirlemesini kolaylaştırır. (IV) Oysa insanlar çoğu zaman 'Bu kadar emek verdim, şimdi bırakamam.' diyerek kazancı olmayan bir işi sürdürür. (V) Yarısını izlediği sıkıcı bir filmi, bilete para verdiği için sonuna kadar izleyen seyirci de bu yanılgının küçük bir örneğidir. Bu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Paragraf batık maliyet kavramını tanımlar, akılcı kararın ilkesini koyar, 'Oysa' ile insanların bu ilkeye aykırı davranışını gösterir ve bir örnekle bitirir. Üçüncü cümle de maliyetle ilgili bir terim içerdiği için yerinde görünür; ama muhasebe tekniğine geçerek karar yanılgısı odağından sapar. 'Oysa' ancak ikinci cümledeki akılcı karar ilkesine karşıtlık kurduğunda anlamlıdır.",
+     "l": 3,
+     "k": "Akışı bozan cümle: terim benzerliği tuzağı"
+    },
+    {
+     "q": "(I) Eski İstanbul evlerinde cumbalar, yalnızca odaya genişlik kazandırmak için yapılmazdı. (II) Sokağa doğru taşan bu çıkıntılar, ev halkının görünmeden dışarıyı izleyebilmesini sağlar, sokağın iki ucunu birden görme imkânı verirdi. (III) Dar sokaklarda karşılıklı cumbalar neredeyse birbirine değer, komşular pencereden pencereye sohbet ederdi. (IV) Ahşap evlerin büyük bölümü, yüzyıllar boyunca çıkan yangınlarda yok olmuştur. (V) Böylece cumba, evin içi ile sokak arasında bir tür toplumsal geçiş alanı işlevi görürdü. Bu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragraf cumbanın yalnızca mimari değil, toplumsal işlevini anlatır: dışarıyı izleme, komşularla sohbet ve sonuçta ev ile sokak arasında geçiş alanı oluşu. Dördüncü cümle ahşap evlerin yangınlarla yok oluşuna geçerek bu işlev anlatımını keser. Beşinci cümledeki 'Böylece' de yangınlara değil, üçüncü cümledeki komşuluk ilişkisine bağlanır.",
+     "l": 2,
+     "k": "Akışı bozan cümle: 'böylece' bağının denetlenmesi"
+    },
+    {
+     "q": "(I) Bir dilde yeni bir kavrama ad bulunurken birkaç yol izlenebilir. (II) Dil, insanı öteki canlılardan ayıran en temel özelliklerden biridir. (III) Bunlardan ilki, dilde var olan bir köke yapım eki getirerek yeni bir sözcük türetmektir. (IV) İkincisi, iki sözcüğü birleştirerek birleşik bir sözcük oluşturmaktır. (V) Son olarak başka bir dilden sözcük alıp ses yapısını kendi diline uydurmak da yaygın bir yoldur. Bu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Paragraf yeni kavramlara ad bulmanın yollarını sıralar: türetme, birleştirme, ödünçleme. Üçüncü cümledeki 'Bunlardan ilki' ifadesi doğrudan birinci cümledeki 'birkaç yol'a gönderme yapar. İkinci cümle dilin genel önemine geçerek bu sıralamayı böler ve 'Bunlardan' sözünün göndermesini de belirsizleştirir.",
+     "l": 1,
+     "k": "Akışı bozan cümle: gönderme zincirinin kopması"
+    },
+    {
+     "q": "(I) Göz hekimleri, çocuklarda miyopinin son yıllarda belirgin biçimde arttığını söylüyor. (II) Araştırmacılar bu artışı yalnızca ekran kullanımına değil, çocukların gün ışığında geçirdiği sürenin azalmasına da bağlıyor. (III) Açık havada uzağa bakan göz, yakına odaklanmaktan dinlenir; gün ışığının da göz küresinin aşırı uzamasını engellediği düşünülüyor. (IV) Bu nedenle uzmanlar, çocukların her gün bir süre açık havada oynamasını öneriyor. (V) Miyop çocuklarda gözlük kullanımının ertelenmesi, okulda tahtayı görmekte zorlanmalarına yol açabilir. Bu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Paragraf miyopi artışını, nedenlerini ve önleme önerisini neden-sonuç zinciriyle sunar; dördüncü cümle bu zinciri öneriyle kapatır. Beşinci cümle de miyopiyle ilgilidir ama önlemeden düzeltmeye, yani gözlük kullanımına geçerek odağı değiştirir. Paragrafın sorusu 'miyopi neden artıyor ve nasıl önlenir?' olduğu için bu cümle akışı bozar.",
+     "l": 2,
+     "k": "Akışı bozan cümle: neden-öneri zincirinden sapma"
+    },
+    {
+     "q": "(I) Kooperatif, ortak ekonomik ihtiyaçları olan kişilerin bir araya gelerek kurduğu ve ortaklarının yönettiği bir örgütlenmedir. (II) Bu yapıda her ortak, sermaye payı ne olursa olsun genel kurulda genellikle tek oy hakkına sahiptir. (III) Ancak kooperatiflerin başarısı yalnızca bu eşitlikçi kurala bağlı değildir. (IV) Ortakların birbirine güveni, yönetimin şeffaflığı ve ürünün pazara ulaşabilmesi de en az kurallar kadar belirleyicidir. (V) Nitekim kâğıt üzerinde kusursuz kurulan pek çok kooperatif, ortaklar arasındaki güvensizlik yüzünden kısa sürede dağılmıştır. (VI) Başarılı örneklerde ise ortakların karar süreçlerine düzenli katılımı dikkat çeker. Bu parça iki paragrafa ayrılmak istenirse ikinci paragraf hangi cümleyle başlar?",
+     "o": [
+      "II.",
+      "III.",
+      "IV.",
+      "V.",
+      "VI."
+     ],
+     "a": 1,
+     "e": "İlk iki cümle kooperatifin tanımını ve temel kuralını verir. Üçüncü cümle 'Ancak' ile yön değiştirir ve başarı etkenleri gibi yeni bir alt konu açar; sonraki cümleler bu etkenleri açıklayıp örneklendirir. Beşinci cümledeki 'Nitekim' ve altıncı cümledeki 'ise' önceki cümlelere bağlı olduğundan yeni bir paragraf başlatamaz.",
+     "l": 2,
+     "k": "Paragraf bölme: 'ancak' ile alt konu değişimi"
+    },
+    {
+     "q": "(I) Doğal afetlerden sonraki ilk yardım çalışmaları, kamuoyunun ilgisinin en yoğun olduğu dönemde gerçekleşir. (II) Televizyonlar günlerce bölgeden yayın yapar, yardım kampanyaları kısa sürede büyük destek görür. (III) Gönüllüler, ellerinde ne varsa bölgeye ulaştırmak için yollara düşer. (IV) Oysa iyileşme sürecinin asıl uzun ve zor bölümü, kameralar bölgeden ayrıldıktan sonra başlar. (V) Yıkılan okulların yeniden yapılması, işini kaybedenlerin geçimini sağlaması, yaşadıklarının izini taşıyan çocukların desteklenmesi yıllar sürer. (VI) Bu dönemde ilgi azaldığı için kaynak bulmak da giderek zorlaşır. Bu parça iki paragrafa ayrılmak istenirse ikinci paragraf hangi cümleyle başlar?",
+     "o": [
+      "II.",
+      "III.",
+      "IV.",
+      "V.",
+      "VI."
+     ],
+     "a": 2,
+     "e": "İlk üç cümle afet sonrasındaki yoğun ilgi dönemini anlatır. Dördüncü cümle 'Oysa' ile zamanı ve bakış açısını değiştirerek ilginin azaldığı uzun iyileşme dönemine geçer; beşinci ve altıncı cümleler bu dönemi açıklar. Altıncı cümledeki 'Bu dönemde' ifadesi dördüncü cümlede başlayan bölüme bağlıdır, yeni paragraf başlatamaz.",
+     "l": 1,
+     "k": "Paragraf bölme: 'oysa' ile zaman ve bakış değişimi"
+    },
+    {
+     "q": "(I) Yeni bir müzik aleti öğrenmeye başlayan yetişkin, ilk haftalarda hızlı bir ilerleme kaydeder. (II) Notaları tanır, birkaç basit ezgiyi çalabilir hâle gelir. (III) Bu dönem, öğrencinin motivasyonunun en yüksek olduğu dönemdir. (IV) Her ders yeni bir şey öğrendiği duygusuyla biter. (V) Birkaç ay sonra ise ilerleme yavaşlar ve öğrenci aylarca aynı yerde saydığını düşünmeye başlar. (VI) Pek çok kişinin çalgısını bu durgunluk döneminde bırakması, öğretmenlerin bu evreye özel önem vermesini gerektirir. Bu parça iki paragrafa ayrılmak istenirse ikinci paragraf hangi cümleyle başlar?",
+     "o": [
+      "II.",
+      "III.",
+      "IV.",
+      "V.",
+      "VI."
+     ],
+     "a": 3,
+     "e": "İlk dört cümle öğrenmenin hızlı ve coşkulu başlangıç evresini anlatır. Beşinci cümle 'Birkaç ay sonra ise' sözüyle zamanı değiştirir ve durgunluk evresini başlatır; altıncı cümle bu evrenin sonucunu verir. Üçüncü cümle yeni bir dönem açmıyor, ilk evreyi değerlendiriyor; bu yüzden bölme noktası olamaz.",
+     "l": 3,
+     "k": "Paragraf bölme: zaman değişimiyle yeni evre"
+    },
+    {
+     "q": "(I) Yazar, ilk romanını yayımladığında edebiyat çevrelerince neredeyse hiç fark edilmemişti. (II) Kitap birkaç küçük dergide kısa tanıtım yazılarıyla anıldı, ardından raflardan çekildi. (III) Yazarın kendisi de sonraki yıllarda bu romandan pek söz etmedi. (IV) Oysa romanın asıl özelliği, aynı akşamı birbirini hiç tanımayan üç ayrı anlatıcının ağzından aktarmasıydı. (V) Her anlatıcının dili de ayrıydı: Biri uzun ve dolambaçlı, öteki kısa ve kesik cümlelerle konuşuyor, üçüncüsü neredeyse yalnızca diyaloglarla ilerliyordu. (VI) Okur, gerçeğin ancak bu üç anlatının kesiştiği yerde belirdiğini fark ediyordu. Bu parça iki paragrafa ayrılmak istenirse ikinci paragraf hangi cümleyle başlar?",
+     "o": [
+      "II.",
+      "III.",
+      "IV.",
+      "V.",
+      "VI."
+     ],
+     "a": 2,
+     "e": "İlk üç cümle romanın yayımlandığı dönemde görmezden gelinişini, yani eserin karşılanışını anlatır. Dördüncü cümle 'Oysa' ile eserin kendi yapısına, üç anlatıcılı kurguya geçer; sonraki iki cümle bu yapıyı açıklar. Beşinci cümle anlatıcıların dilini ayrıntılandırdığı için dördüncü cümleye bağlıdır, yeni bir paragraf açamaz.",
+     "l": 2,
+     "k": "Paragraf bölme: karşılanıştan esere geçiş"
+    },
+    {
+     "q": "(I) Bir kentin dokusunu korumak yalnızca tarihî yapıları onarmak demek değildir. (II) Sokakların genişliği, yapıların yüksekliği, meydanların büyüklüğü de o dokunun parçasıdır. (III) Tek tek onarılmış ama arasına çok katlı binalar sıkıştırılmış eski yapılar, bağlamından koparılmış müze parçalarına dönüşür. (IV) Bir çeşmenin anlamı, çevresindeki meydan ve onu kullanan mahalleliyle birlikte var olur. (V) Bu yüzden koruma, yapıyı değil yapının içinde durduğu bütünü hedef almalıdır. (VI) Ne var ki bütüncül korumanın önünde ciddi engeller vardır. (VII) Mülkiyetin parçalı olması, sakinlerin evleri üzerinde söz hakkı istemesi ve onarımın yüksek maliyeti bu engellerin başında gelir. Bu parça iki paragrafa ayrılmak istenirse ikinci paragraf hangi cümleyle başlar?",
+     "o": [
+      "III.",
+      "IV.",
+      "V.",
+      "VI.",
+      "VII."
+     ],
+     "a": 3,
+     "e": "İlk beş cümle bütüncül koruma gerekliliğini anlatır ve 'Bu yüzden' ile sonucunu verir; beşinci cümle birinci paragrafın sonuç cümlesidir. Altıncı cümle 'Ne var ki' ile yön değiştirerek bu korumanın önündeki engellere geçer; yedinci cümle engelleri sıralar. Beşinci cümleyi yeni paragrafın başı sanmak, sonuç cümlesini giriş cümlesiyle karıştırmaktır.",
+     "l": 3,
+     "k": "Paragraf bölme: sonuç cümlesi ile yeni giriş ayrımı"
+    },
+    {
+     "q": "(I) Bu sayede ürün, depolarda bekletilmeden doğrudan tüketiciye ulaşır. (II) Bazı çiftçiler, ürünlerini aracıya değil, internet üzerinden kurdukları satış ağlarıyla doğrudan tüketiciye satmaya başladı. (III) Böylece hem tüketici daha taze ürüne ulaşıyor hem de üretici emeğinin karşılığını daha adil biçimde alıyor. (IV) Ancak bu yöntem, ürünün paketlenmesi ve kargolanması gibi yeni işleri de çiftçinin omzuna yüklüyor. (V) Küçük üreticiler için bu ek yük, kimi zaman doğrudan satışın kazancını eritebiliyor. Bu parçadaki numaralanmış cümlelerden hangi ikisinin yeri değiştirilirse düşüncenin akışı düzelir?",
+     "o": [
+      "I ve II",
+      "II ve III",
+      "I ve III",
+      "III ve IV",
+      "IV ve V"
+     ],
+     "a": 0,
+     "e": "Birinci cümle 'Bu sayede' ile başladığı için kendinden önce bir yöntemin anlatılmasını gerektirir; paragrafa giriş olamaz. Asıl giriş cümlesi, yöntemi tanıtan ikinci cümledir. Bu iki cümlenin yeri değiştirildiğinde sıra yöntem, yararlar ve sakıncalar biçiminde düzelir. Öteki eşleştirmeler ya 'Bu sayede' ile açılışı korur ya da 'Ancak' ile kurulan karşıtlığı bozar.",
+     "l": 2,
+     "k": "Yer değiştirme: başa düşmüş bağlantılı cümle"
+    },
+    {
+     "q": "(I) Kentlerde yeşil çatı uygulamaları giderek yaygınlaşıyor. (II) Bitkilerle kaplanan çatılar, yaz aylarında binanın üst katlarını serin tutarak soğutma ihtiyacını azaltıyor. (III) Yağmur suyunu da emerek yağışlı günlerde kanalizasyona binen yükü hafifletiyor. (IV) Ne var ki her bina bu uygulamaya uygun değildir. (V) Toprak ve bitkinin ağırlığını taşıyamayacak eski çatılarda önce taşıyıcı sistemin güçlendirilmesi gerekir. 'Üstelik bütün bu yararlarının yanında kentin ortasında kuşlara ve böceklere küçük yaşam alanları da sunuyor.' cümlesi bu parçada numaralanmış cümlelerden hangisinden sonra getirilmelidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Eklenecek cümle 'bütün bu yararlarının yanında' diyerek önceki yararların tamamına gönderme yapar; bu yüzden yararları sıralayan ikinci ve üçüncü cümlelerden sonra gelmelidir. Üçüncü cümleden sonra yerleştirildiğinde yararlar dizisi tamamlanır ve 'Ne var ki' ile sınırlamaya geçilir. İkinci cümleden sonra konursa 'bütün bu yararlar' ifadesi henüz anlatılmamış bir yarara da gönderme yapmış olur.",
+     "l": 3,
+     "k": "Cümle ekleme: gönderme sözüne göre yer bulma"
+    },
+    {
+     "q": "(I) Kent ağaçları, yaz aylarında çevrelerindeki havayı serinletir. (II) Bu etki, yapraklardan suyun buharlaşmasıyla ve ağacın gölgesiyle ortaya çıkar. (III) Bir kent ekolojisi uzmanı, 'Bir sokağa dikilen her ağaç, o sokağa küçük bir serinlik kaynağı eklemektir.' diyor. (IV) Ağaçlık bir caddeyle ağaçsız bir cadde arasındaki sıcaklık farkı öğle saatlerinde belirgin biçimde hissedilir. (V) Pek çok kentte yaz günlerinde insanların ağaçlı parklara yönelmesi de bu yüzdendir. Bu parçadaki numaralanmış cümlelerin hangisinde tanık göstermeye başvurulmuştur?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Tanık gösterme, düşünceyi bir alan uzmanının ya da yetkin bir kişinin sözüyle desteklemektir. Üçüncü cümlede bir kent ekolojisi uzmanının sözü tırnak içinde aktarılır. İkinci cümle serinlemenin nedenini açıklar, dördüncü cümle iki caddeyi karşılaştırır, beşinci cümle ise gündelik bir durumu örnek gösterir; bunların hiçbiri bir yetkinin sözüne dayanmaz.",
+     "l": 1,
+     "k": "Düşünceyi geliştirme: tanık gösterme"
+    },
+    {
+     "q": "(I) Sırt çantalı gezginlik, az eşyayla ve düşük bütçeyle uzun yolculuklar yapmaya dayanan bir gezi biçimidir. (II) Bu gezginler çoğunlukla ucuz pansiyonlarda kalır, toplu taşımayı kullanır. (III) Amaç, turistik rotalardan çok yerel yaşamı tanımaktır. (IV) Geçen yaz ben de sırt çantamı hazırlayıp doğuya giden ilk trene bindim. (V) İkinci gün, adını bile bilmediğim bir istasyonda inip köylülerle kahvaltı ettim. Bu parçada açıklayıcı anlatımdan öyküleyici anlatıma numaralanmış cümlelerden hangisiyle geçilmiştir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "İlk üç cümle sırt çantalı gezginliği tanımlar ve özelliklerini anlatır; bu bölüm bilgi vermeye dayalı açıklayıcı anlatımdır. Dördüncü cümlede birinci kişi anlatıcı ortaya çıkar, geçmiş zamanda bir olay ('trene bindim') başlar ve beşinci cümlede olay zaman içinde sürer. Bu nedenle öyküleyici anlatıma geçiş dördüncü cümleyle olur; ikinci ve üçüncü cümleler hâlâ genel bilgi verir.",
+     "l": 2,
+     "k": "Anlatım biçimi geçişi: açıklama → öyküleme"
+    },
+    {
+     "q": "(I) Nitekim şehir, yüzyıllar boyunca pek çok kez el değiştirmiştir. (II) Boğazın iki yakasına kurulan kent, deniz ticaretinin kavşağında yer alır. (III) Ticaret yollarını denetleyen bu konum, kente hem zenginlik hem de stratejik önem kazandırır. (IV) Ancak bu önem, kenti sık sık kuşatmalarla ve savaşlarla da karşı karşıya bırakmıştır. (V) Kentin kalın surları da bu çalkantılı tarihin bugüne ulaşan en somut tanıklarıdır. Numaralanmış cümlelerle anlamlı bir paragraf oluşturulmak istenirse sıralama nasıl olmalıdır?",
+     "o": [
+      "II - III - I - IV - V",
+      "III - II - IV - I - V",
+      "I - II - III - IV - V",
+      "II - IV - III - I - V",
+      "II - III - IV - I - V"
+     ],
+     "a": 4,
+     "e": "Gönderme sözü içermeyen ve genel bir yargı bildiren ikinci cümle giriştir. 'Bu konum' sözü üçüncü cümleyi ona bağlar; 'Ancak bu önem' dördüncü cümleyi üçüncüye; 'Nitekim' birinci cümleyi, kuşatma ve savaşların kanıtı olarak dördüncüye bağlar. Surlar da bu çalkantılı tarihin tanığıdır (cevap II - III - IV - I - V). 'Nitekim' ile başlayan cümle giriş olamayacağı için birinci cümleyle başlayan sıralama elenir.",
+     "l": 1,
+     "k": "Cümle sıralama: gönderme zinciri"
+    },
+    {
+     "q": "(I) Ardından su, tarla başına gün ve saat olarak bölüştürülürdü. (II) Köyün yaşlıları, kurak yıllarda suyun nasıl paylaştırılacağını kararlaştırmak için caminin avlusunda toplanırdı. (III) Bir anlaşmazlık çıktığında başvurulan ilk belge de bu defter olurdu. (IV) Önce her tarlanın büyüklüğü ve ekili ürün tek tek konuşulurdu. (V) Alınan karar bir deftere yazılır, defter muhtarın evinde saklanırdı. Numaralanmış cümlelerle anlamlı bir paragraf oluşturulmak istenirse sıralama nasıl olmalıdır?",
+     "o": [
+      "II - IV - V - I - III",
+      "II - IV - I - V - III",
+      "II - IV - I - III - V",
+      "IV - II - I - V - III",
+      "II - I - IV - V - III"
+     ],
+     "a": 1,
+     "e": "Olay sırası zaman bildiren sözlerle kurulur: Toplanma (ikinci cümle) girişi oluşturur; 'Önce' ile dördüncü, 'Ardından' ile birinci cümle gelir. Karar deftere yazılır (beşinci cümle), en sonda 'bu defter' sözüyle üçüncü cümle defterin sonraki işlevini anlatır (cevap II - IV - I - V - III). Defterden söz eden cümle, defter tanıtılmadan gelemeyeceği için üçüncü cümleyi beşinciden önce koyan sıralama yanlıştır.",
+     "l": 1,
+     "k": "Cümle sıralama: zaman sırası (öyküleme)"
+    },
+    {
+     "q": "(I) Dolayısıyla satış rakamları, okumanın ancak kaba bir göstergesi olabilir. (II) Oysa satın alınan her kitap okunmaz; kimi hediye edilir, kimi rafta bekler. (III) Okuma alışkanlığını ölçmek için insanların ne okuduğunu ve okumaya ne kadar zaman ayırdığını soran araştırmalara ihtiyaç vardır. (IV) Bir toplumda okuma oranı tartışılırken çoğunlukla satılan kitap sayısına bakılır. (V) Üstelik kütüphanelerden ödünç alınan ya da elden ele dolaşan kitaplar bu hesaba hiç girmez. Numaralanmış cümlelerle anlamlı bir paragraf oluşturulmak istenirse sıralama nasıl olmalıdır?",
+     "o": [
+      "IV - II - V - I - III",
+      "IV - II - V - III - I",
+      "IV - II - I - V - III",
+      "IV - V - II - I - III",
+      "II - IV - V - I - III"
+     ],
+     "a": 0,
+     "e": "Giriş, yaygın uygulamayı aktaran dördüncü cümledir. 'Oysa' ile ikinci cümle bu uygulamaya ilk itirazı getirir, 'Üstelik' ile beşinci cümle ikinci itirazı ekler. 'Dolayısıyla' ile birinci cümle iki itirazdan sonucu çıkarır; üçüncü cümle de bu sonuca dayanarak bir öneri sunar (cevap IV - II - V - I - III). 'Üstelik' bir ekleme sözü olduğundan ilk itirazdan önce gelemez.",
+     "l": 3,
+     "k": "Cümle sıralama: tartışmacı paragraf iskeleti"
+    },
+    {
+     "q": "(I) Çarşının ortasında, gölgesinde esnafın çay içtiği yaşlı bir çınar durur. (II) Hanın avlusundan, kasabanın yüzyıllardır kervanların uğrak yeri olduğunu anlatan bir sessizlik taşar. (III) Kasabaya girerken önce tepenin yamacına serpilmiş kiremit çatılı evler görünür. (IV) Çınarın hemen arkasında ise kasabanın en eski yapısı olan taş han yükselir. (V) Yokuş aşağı inildikçe evler sıklaşır ve dar sokaklar çarşıda birleşir. Numaralanmış cümlelerle anlamlı bir paragraf oluşturulmak istenirse sıralama nasıl olmalıdır?",
+     "o": [
+      "III - V - IV - I - II",
+      "III - I - V - IV - II",
+      "V - III - I - IV - II",
+      "III - V - I - II - IV",
+      "III - V - I - IV - II"
+     ],
+     "a": 4,
+     "e": "Betimleme, gözün kasabaya girişten merkeze doğru ilerleyişine göre düzenlenmiştir: uzaktan görünen evler (üçüncü cümle), yokuşta sıklaşan evler ve çarşı (beşinci), çarşıdaki çınar (birinci), çınarın arkasındaki han (dördüncü), hanın avlusu (ikinci). Bu mekânsal sıra III - V - I - IV - II dizisini verir. 'Çınarın hemen arkasında' sözü çınar tanıtılmadan kullanılamayacağı için dördüncü cümle birinciden önce gelemez.",
+     "l": 2,
+     "k": "Cümle sıralama: mekânsal düzen (betimleme)"
+    },
+    {
+     "q": "(I) Asıl önemli olan, kuramın hangi gözlemle çürütülebileceğini açıkça belirtmesidir. (II) Ne var ki hiçbir koşulda yanlışlanamayan bir açıklama, aslında hiçbir şeyi açıklamıyor demektir. (III) Bilimsel bir kuramın değeri yalnızca açıkladığı olgularla ölçülmez. (IV) Bu yüzden bilim felsefecileri, sınanabilirliği bilimi bilim dışı açıklamalardan ayıran temel ölçütlerden biri sayar. (V) Her sonucu kendisini doğrulayan bir kanıt gibi yorumlayabilen bir açıklama ilk bakışta güçlü görünür. Numaralanmış cümlelerle anlamlı bir paragraf oluşturulmak istenirse sıralama nasıl olmalıdır?",
+     "o": [
+      "III - I - V - II - IV",
+      "III - I - II - V - IV",
+      "III - I - V - IV - II",
+      "I - III - V - II - IV",
+      "III - V - I - II - IV"
+     ],
+     "a": 0,
+     "e": "Giriş, olumsuz bir genel yargı kuran üçüncü cümledir; 'yalnızca … ölçülmez' ifadesi birinci cümledeki 'Asıl önemli olan' ile tamamlanır. Beşinci cümle her şeyi açıklayabilen kuramın ilk bakıştaki gücünü söyler, 'Ne var ki' ile ikinci cümle bu gücün sahte olduğunu gösterir, 'Bu yüzden' ile dördüncü cümle sonucu verir (cevap III - I - V - II - IV). 'Ne var ki' karşıtlık kurduğu için kendisinden önce olumlu bir yargı gerektirir.",
+     "l": 3,
+     "k": "Cümle sıralama: kavramsal (ALES tipi) paragraf"
+    },
+    {
+     "q": "---- Kartpostaldaki kare, şehrin en parlak köşesini gösterir; oysa o köşenin hemen arkasındaki sokağın sesi, kokusu ve kalabalığı karenin dışında kalır. Bir şehri tanımak, ancak o sokaklarda kaybolmayı göze almakla mümkündür. Bu parçada boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Fotoğrafçılık, ışığı doğru kullanma sanatıdır.",
+      "Kartpostal biriktirmek, eski yıllarda çok yaygın bir uğraştı.",
+      "Bir şehrin fotoğrafı, o şehrin kendisi değil, yalnızca seçilmiş bir kesitidir.",
+      "Gezginler, gittikleri şehirlerde en çok müzeleri ziyaret eder.",
+      "Şehirlerde yürüyüş yolları her geçen yıl artıyor."
+     ],
+     "a": 2,
+     "e": "Boşluk paragrafın başında olduğu için giriş cümlesi, yani paragrafın ana düşüncesini hazırlayan genel yargı aranır. Sonraki cümleler kartpostalın şehri yalnızca bir köşesiyle gösterdiğini ve şehrin gerçek yüzünün karenin dışında kaldığını anlatır; doğru seçenek bu karşıtlığı genel bir yargıyla kurar. Kartpostal biriktirme ve fotoğrafçılık tanımı konuya değinse de düşünceyi başlatmaz.",
+     "l": 1,
+     "k": "Paragraf tamamlama: başa giriş cümlesi"
+    },
+    {
+     "q": "Uzun süre tek bir türden ağaç dikilen bir yamaçta toprak zamanla yoksullaşır. ---- Bu nedenle ormancılar, yamaçlarda iğne yapraklılarla yaprak döken türleri birlikte dikmeyi öneriyor. Bu parçada boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Çünkü her tür topraktan belirli besinleri çeker ve toprağa hep aynı tür yaprak döker.",
+      "İğne yapraklı ağaçların çoğu kışın yapraklarını dökmez.",
+      "Ormanlarda yangınlar en çok yaz aylarında çıkar.",
+      "Yamaçlar, düz arazilere göre daha çok rüzgâr alır.",
+      "Oysa tek tür ağaçlandırma toprağı her zaman zenginleştirir."
+     ],
+     "a": 0,
+     "e": "Boşluk, toprağın yoksullaşması ile ormancıların karma dikim önerisi arasında köprü olmalıdır. Doğru seçenek yoksullaşmanın nedenini açıklar ve 'Bu nedenle' sözüyle gelen öneriyi mantıklı kılar. 'Oysa' ile başlayan seçenek ilk cümleyle çelişir. İğne yapraklıların yaprak dökmemesi doğru bir bilgi olsa da yoksullaşmanın nedenini vermez ve öneriyi temellendirmez.",
+     "l": 2,
+     "k": "Paragraf tamamlama: ortaya köprü cümlesi"
+    },
+    {
+     "q": "Yeni bir alışkanlık edinmek isteyen kişiler genellikle büyük hedeflerle başlar: her gün bir saat spor, haftada iki kitap... İlk günlerin heyecanı geçince bu hedefler ağır gelir ve vazgeçilir. ---- Bu parçada boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Bu yüzden alışkanlık kazanmak için küçük ama sürdürülebilir adımlarla başlamak daha etkilidir.",
+      "Kitap okumak, kelime dağarcığını zenginleştirir.",
+      "Heyecan, insanın en güçlü duygularından biridir.",
+      "Spor yapmak, insan sağlığına pek çok yarar sağlar.",
+      "Büyük hedefler koymak insanı her zaman başarıya taşır."
+     ],
+     "a": 0,
+     "e": "Boşluk sonda olduğu için paragrafın sonuç cümlesi aranır. Paragraf büyük hedeflerin heyecan geçince bırakıldığını anlatmıştır; buradan çıkan sonuç, küçük ve sürdürülebilir adımların daha etkili olduğudur. Spor ve kitap okuma yalnızca örnek olarak geçer, yararları anlatılmaz. Büyük hedeflerin başarıya taşıdığı yargısı paragrafın gösterdiğinin tersidir.",
+     "l": 1,
+     "k": "Paragraf tamamlama: sona sonuç cümlesi"
+    },
+    {
+     "q": "Bir müzik eserinin icrası, notaların kusursuz çalınmasından ibaret değildir. Aynı partisyonu çalan iki piyanist, birbirinden çok farklı yorumlar ortaya koyabilir. ---- Dinleyiciyi etkileyen de çoğu zaman bu kişisel dokunuştur. Bu parçada boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Bu yüzden besteciler eserlerini yalnızca kendileri seslendirmelidir.",
+      "Çünkü icracı tempoyu, vurguları ve sessizliklerin süresini kendi duyarlığına göre biçimlendirir.",
+      "Piyano, en geniş ses aralığına sahip çalgılardan biridir.",
+      "Notaları kusursuz çalamayan bir icracı dinleyiciyi hiçbir zaman etkileyemez.",
+      "Konser salonlarının akustiği de icrayı etkileyen önemli bir etkendir."
+     ],
+     "a": 1,
+     "e": "Boşluktan sonraki cümledeki 'bu kişisel dokunuş' ifadesi, boşluğa icracının kişisel katkısını anlatan bir cümle gelmesini zorunlu kılar. Doğru seçenek iki piyanistin farklı yorumunun nedenini tempo, vurgu ve sessizliklerle açıklar. Salon akustiği de icrayı etkileyen bir etken olarak cazip görünür; ama kişisel değil, dışsal bir etkendir ve 'bu kişisel dokunuş' göndermesini karşılamaz.",
+     "l": 3,
+     "k": "Paragraf tamamlama: sonraki cümlenin göndermesi"
+    },
+    {
+     "q": "Eskiden bir sözlük hazırlamak onlarca yıl süren bir emekti. Sözlükçüler fişlere yazdıkları örnek cümleleri kutularda biriktirir, her sözcüğün anlamını bu örneklerden çıkarırdı. Bugün ise milyonlarca sözcüklük metin derlemleri bilgisayarla saniyeler içinde taranabiliyor. ---- Bu parçada boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Ne var ki makinenin önüne serdiği örneklerden ince anlam farklarını ayırt etmek hâlâ sözlükçünün dil duyarlığına kalmıştır.",
+      "Sözlüklerde sözcükler alfabetik sıraya göre dizilir.",
+      "Bilgisayarlar en çok hesap işlerinde kullanılır.",
+      "Fiş yöntemi, dilbilimde yalnızca sözlük hazırlamakta kullanılmıştır.",
+      "Bu yüzden basılı sözlükler artık hiç kullanılmamaktadır."
+     ],
+     "a": 0,
+     "e": "Paragraf eski ve yeni sözlük hazırlama yöntemlerini karşılaştırır; sona gelecek cümle bu karşılaştırmayı anlamlı bir yargıyla kapatmalıdır. Doğru seçenek teknolojinin kazandırdığı hızı kabul edip insan emeğinin hâlâ gerekli olduğunu söyleyerek paragrafı tamamlar. Basılı sözlüklerin hiç kullanılmadığı yargısı paragraftan çıkmaz ve aşırıdır; alfabetik dizilim ve bilgisayarların hesap işlevi konu dışıdır.",
+     "l": 2,
+     "k": "Paragraf tamamlama: karşılaştırmayı kapatan sonuç"
+    },
+    {
+     "q": "---- Örneğin 'çay' sözcüğünü bilen biri 'çaydanlık, çaycı, çaylık' sözcüklerini hiç görmeden de anlayabilir. Çünkü eklerin anlamı köke düzenli biçimde eklenir. Bu düzenlilik, Türkçeyi öğrenenlere başlangıçta zor gelen ek yığınını zamanla bir kolaylığa dönüştürür. Bu parçada boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Türkçede bir kökü ve yaygın yapım eklerini bilen kişi, çok sayıda yeni sözcüğün anlamını tahmin edebilir.",
+      "Türkçe, dünyada en çok konuşulan diller arasında yer alır.",
+      "Sözlüklerde türemiş sözcükler kökün altında verilir.",
+      "Türkçeyi öğrenmek, ek sayısı nedeniyle her zaman zordur.",
+      "Çay, Türkiye'de en çok tüketilen içeceklerden biridir."
+     ],
+     "a": 0,
+     "e": "İkinci cümle 'Örneğin' ile başladığı için boşluğa, bu örneğin desteklediği genel bir yargı gelmelidir. Örnek, kökü bilen kişinin türemiş sözcükleri tahmin edebildiğini gösterir; doğru seçenek bu yargıyı genel olarak kurar. 'Her zaman zordur' seçeneği son cümledeki 'kolaylığa dönüştürür' yargısıyla çelişir. Çay tüketimi ise örnekteki sözcüğün gerçek anlamına kapılmaktır.",
+     "l": 2,
+     "k": "Paragraf tamamlama: 'örneğin' öncesi genel yargı"
+    },
+    {
+     "q": "Ders başarısı düştüğünde akla gelen ilk çözüm, öğrencinin çalışma süresini artırmaktır. ---- Oysa çoğu zaman sorun sürede değil yöntemdedir: Okuduğunu yalnızca tekrar eden öğrenci, kendini sınayan öğrenciden daha uzun çalışsa da daha az hatırlar. Bu parçada boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Öğrencilerin ders seçimini ilgi alanlarına göre yapması gerekir.",
+      "Sınav kaygısı da başarıyı etkileyen etkenlerden biridir.",
+      "Oysa çalışma süresinin başarıya hiçbir etkisi yoktur.",
+      "Bu yüzden ek dersler, hafta sonu kursları ve uzun çalışma çizelgeleri hemen devreye sokulur.",
+      "Bu durum, çalışma yönteminin gözden geçirilmesi gerektiğini gösterir."
+     ],
+     "a": 3,
+     "e": "Boşluktan sonra gelen 'Oysa', yazarın karşı çıkacağı görüşün boşlukta sürdürülmesini gerektirir. Doğru seçenek ilk cümledeki süre artırma çözümünü somut uygulamalarla geliştirir; böylece 'Oysa' ile yönteme geçiş anlamlı olur. Yöntemi gözden geçirme önerisi doğru bir düşüncedir ama 'Oysa'dan önce gelirse karşıtlık ortadan kalkar. Sürenin hiçbir etkisi olmadığı yargısı da aşırıdır.",
+     "l": 3,
+     "k": "Paragraf tamamlama: 'oysa' öncesi karşı görüş"
+    },
+    {
+     "q": "Bir ürünün reklamında 'yüzde doksan memnuniyet' ifadesi kullanılabilir. Ne var ki bu oranın kaç kişiye sorularak, hangi koşullarda ve kimlerden elde edildiği belirtilmedikçe ifade tek başına pek bir şey söylemez. On kişiyle yapılmış bir ankette dokuz kişinin memnun kalması da bu oranı verir. ---- Bu parçada boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Memnuniyet oranı yüksek ürünler genellikle daha pahalıdır.",
+      "Bu yüzden bir istatistiği değerlendirirken önce o sayının nasıl elde edildiği sorgulanmalıdır.",
+      "Reklamlarda yüzde ifadesi kullanılması yasaklanmalıdır.",
+      "Tüketiciler reklamlara hiç güvenmemektedir.",
+      "On kişilik anketler her zaman yanlış sonuç verir."
+     ],
+     "a": 1,
+     "e": "Paragraf bir oranın, nasıl elde edildiği bilinmeden anlamsız kalabileceğini gösterir; on kişiden dokuzunun memnun olması da yüzde doksan eder (cevap: sayının kaynağını sorgulamak). Sona gelecek sonuç cümlesi bu gözlemi genel bir ilkeye dönüştürmelidir. Yasak önerisi ve tüketicilerin hiç güvenmediği yargısı paragrafın ölçülü uyarısını aşar; küçük anketlerin her zaman yanlış olduğu da söylenmez.",
+     "l": 3,
+     "k": "Paragraf tamamlama: ALES tipi sonuç çıkarma"
+    },
+    {
+     "q": "Uzun yıllar 'kötü' sayılan bazı alışkanlıkların, ölçülü olduğunda yararlı olabileceği anlaşılıyor. Örneğin gün içindeki kısa süreli dalgınlık, zihnin dağınık bilgileri yeniden düzenlemesine fırsat veriyor. Ders arasında pencereden dışarı bakan öğrenci aslında boşa vakit geçirmiyor olabilir. ---- Bu parçanın sonuna düşüncenin akışına göre aşağıdakilerden hangisi getirilemez?",
+     "o": [
+      "Ne var ki dalgınlığın yararlı olması, onun süresine ve sıklığına bağlıdır.",
+      "Elbette bu, dalgınlığın her durumda öğrenmeyi desteklediği anlamına gelmez.",
+      "Bu bulgular, sürekli odaklanmayı tek erdem sayan anlayışı sorgulatıyor.",
+      "Bu yüzden derslerde dikkat dağınıklığı her zaman öğrenmeyi engeller.",
+      "Belki de dikkat, ara ara gevşetildiğinde daha uzun süre korunabilen bir yetenektir."
+     ],
+     "a": 3,
+     "e": "Paragraf kısa dalgınlığın ölçülü olduğunda yararlı olabileceğini savunur. 'Bu yüzden' ile başlayıp dikkat dağınıklığının her zaman öğrenmeyi engellediğini söyleyen cümle, önceki cümlelerden çıkan sonucun tam tersidir; sonuç bağlacı ile çelişen yargı bir arada akışı bozar. Ölçü vurgusu yapan ya da düşünceyi geliştiren öteki cümleler paragrafın sonuna uygun düşer.",
+     "l": 3,
+     "k": "Paragraf tamamlama: getirilemeyecek cümle (olumsuz kök)"
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisiyle yeni bir paragrafa başlanabilir?",
+     "o": [
+      "Bunun en güzel örneğini bayram sofralarında görmek mümkündür.",
+      "Bu yüzden o yöreye özgü yemekler, başka yerlerde aynı lezzette pişirilemez.",
+      "Üstelik bu tarifler kuşaktan kuşağa yalnızca sözlü olarak aktarılmıştır.",
+      "Örneğin kıyı kentlerinde zeytinyağlı yemekler sofranın vazgeçilmezidir.",
+      "Bir toplumun yemek kültürü, onun coğrafyasını, tarihini ve komşularıyla ilişkilerini aynı sofrada buluşturur."
+     ],
+     "a": 4,
+     "e": "Giriş cümlesi kendinden önce bir cümleye ihtiyaç duymaz ve genel bir yargı bildirir. Doğru seçenek yemek kültürü hakkında, açıklanmaya ve örneklenmeye açık bağımsız bir yargıdır. 'Bu yüzden' bir sonuç, 'Üstelik' bir ekleme, 'Örneğin' bir örnek, 'Bunun' ise önceki bir düşünceye gönderme bildirir; bu sözlerle başlayan cümleler paragrafın ortasında ya da sonunda yer alabilir.",
+     "l": 1,
+     "k": "Giriş cümlesi: gönderme sözü içermeme"
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisiyle bir yazıya başlanması uygun düşmez?",
+     "o": [
+      "Bu nedenle o yıllarda yazılan şiirlerin çoğu kayıp duygusunun izlerini taşır.",
+      "Edebiyat tarihleri çoğu zaman yalnızca büyük adları anar.",
+      "Her kuşak, kendi döneminin sorunlarını kendi edebiyatında dile getirir.",
+      "Çeviri, bir kültürün başka kültürlere açılan penceresidir.",
+      "Şiir, dilin en yoğun ve en ekonomik kullanım biçimidir."
+     ],
+     "a": 0,
+     "e": "'Bu nedenle' sözü kendinden önce bir neden bildirilmesini gerektirir; ayrıca 'o yıllarda' ifadesi daha önce sözü edilmiş bir döneme gönderme yapar. Bu yüzden bu cümle paragrafa başlayamaz, ancak bir neden açıklandıktan sonra gelebilir. Öteki dört cümle şiir, kuşak, çeviri ve edebiyat tarihi hakkında bağımsız, açıklanmaya elverişli genel yargılar olduğu için giriş cümlesi olabilir.",
+     "l": 1,
+     "k": "Giriş cümlesi: gönderme sözleri"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir paragrafın sonuç cümlesi olmaya en uygundur?",
+     "o": [
+      "Örneğin aynı yazılım hem hastalık teşhisinde hem de sahte haber üretiminde kullanılabilir.",
+      "Bu konuda birbirine karşıt iki görüş öne sürülmektedir.",
+      "Teknolojinin tarihi, insanın ilk aleti yaptığı döneme kadar uzanır.",
+      "Peki, teknoloji insanı gerçekten özgürleştiriyor mu?",
+      "Kısacası teknoloji, onu kullananın amacından bağımsız olarak ne iyi ne de kötüdür."
+     ],
+     "a": 4,
+     "e": "Sonuç cümlesi paragrafta tartışılanları toparlar ve 'kısacası, demek ki, sonuç olarak' gibi özetleme sözleriyle başlayabilir. Doğru seçenek teknolojinin iyi ya da kötü oluşunun kullanım amacına bağlı olduğu yargısıyla tartışmayı kapatır. 'Örneğin' ile başlayan cümle gelişme bölümüne aittir; soru cümlesi ve 'iki görüş öne sürülmektedir' cümlesi ise tartışmayı açar, kapatmaz.",
+     "l": 2,
+     "k": "Sonuç cümlesi: özetleyici sözler"
+    },
+    {
+     "q": "Bu yöntemin en büyük sakıncası ise öğrencinin öğrendiği bilgiyi yalnızca sınavda kullanılacak geçici bir yük olarak görmesidir. Sınav biter bitmez bilgi de zihinden silinir. Kalıcı öğrenme, bilginin gündelik yaşamla ilişkilendirildiği durumlarda gerçekleşir. Bu parçadan önce aşağıdakilerden hangisi anlatılmış olabilir?",
+     "o": [
+      "Okul dışı etkinliklerin öğrenmeye katkısı",
+      "Sınav öncesinde bilgilerin yoğun biçimde ezberlenmesine dayanan bir çalışma yöntemi ve sağladığı kısa vadeli kolaylık",
+      "Sınavların öğrenciler üzerinde yarattığı kaygı",
+      "Öğretmenlerin ders anlatım teknikleri",
+      "Gündelik yaşamla ilişkilendirilmiş öğrenme etkinliklerinin yararları"
+     ],
+     "a": 1,
+     "e": "Parçanın ilk cümlesindeki 'Bu yöntem' bir çalışma yönteminin önceden tanıtıldığını, 'en büyük sakıncası ise' ifadesi de daha önce bu yöntemin bir yararından ya da kolaylığından söz edildiğini gösterir. Anlatılan sakınca bilginin sınavdan sonra silinmesi olduğundan söz konusu yöntem sınav öncesi ezberdir. Gündelik yaşamla ilişkilendirme ise parçanın kendi çözüm önerisidir, önceki bölümün konusu olamaz.",
+     "l": 3,
+     "k": "Paragrafın öncesi: gönderme sözlerinden çıkarım"
+    },
+    {
+     "q": "Bazıları, sosyal medyanın insanları birbirine yaklaştırdığını öne sürüyor. Bu görüşün haklı bir yanı var: Uzak kentlerdeki akrabalarımızla bağımızı sürdürmek hiç bu kadar kolay olmamıştı. Ancak sanal yakınlığın yüz yüze ilişkinin yerine geçtiğini söylemek zor. Ekran başında yüzlerce 'arkadaşı' olan birinin, zor bir gününde kapısını çalacak kimseyi bulamaması bunun en açık göstergesidir. Demek ki teknoloji bağ kurmayı kolaylaştırsa da bağı derinleştiren hâlâ birlikte geçirilen zamandır. Bu parçanın anlatımıyla ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Olaylar zaman sırasına göre aktarılmıştır.",
+      "Görüşü desteklemek için somut bir duruma başvurulmuştur.",
+      "Karşıt bir görüşe yer verilip bu görüş sınırlandırılmıştır.",
+      "Sonuç cümlesinde varılan yargı açıkça ifade edilmiştir.",
+      "Yazar, okuru belli bir yargıya ulaştırmaya çalışmıştır."
+     ],
+     "a": 0,
+     "e": "Parça tartışmacı anlatımın tipik iskeletine sahiptir: karşıt görüş ('Bazıları … öne sürüyor'), görüşün haklı yanının kabulü, 'Ancak' ile sınırlama, somut bir durumla kanıt ve 'Demek ki' ile sonuç. Okuru ikna etmeye yönelik bu yapıda zaman sırasıyla gelişen bir olay yoktur; zaman sırası öyküleyici anlatımın özelliğidir. Bu yüzden söylenemeyecek yargı olay sırasıyla ilgili olandır.",
+     "l": 2,
+     "k": "Tartışmacı anlatım: karşıt görüş-kanıt-sonuç iskeleti"
+    },
+    {
+     "q": "Kapıyı açtığımda oda yarı karanlıktı. Pencerenin önündeki kalın perde içeriye yalnızca ince bir ışık çizgisi bırakıyor, bu çizgi tozlu halının üzerinde soluk bir yol çiziyordu. Duvardaki saat çoktan durmuştu. Perdeyi araladım, pencereyi açtım ve yıllardır kapalı kalan odaya ilk kez taze havanın dolmasını seyrettim. Bu parçada aşağıdaki anlatım biçimlerinden hangileri birlikte kullanılmıştır?",
+     "o": [
+      "Yalnızca betimleme",
+      "Açıklama ve betimleme",
+      "Açıklama ve tartışma",
+      "Tartışma ve öyküleme",
+      "Öyküleme ve betimleme"
+     ],
+     "a": 4,
+     "e": "Parçada birinci kişi anlatıcının yaptığı eylemler zaman içinde sıralanır (kapıyı açtım, perdeyi araladım, pencereyi açtım); bu öyküleyici anlatımdır. Bu eylemlerin arasına odanın görünümünü resmeden ayrıntılar (ince ışık çizgisi, tozlu halı, durmuş saat) yerleştirilmiştir; bu da betimlemedir. Bilgi verme ya da bir görüşü savunma amacı yoktur; eylem bulunduğu için 'yalnızca betimleme' de eksiktir.",
+     "l": 1,
+     "k": "Anlatım biçimi: öyküleme içinde betimleme"
+    },
+    {
+     "q": "Yanardağ, yerin derinliklerindeki erimiş kayaç olan magmanın yeryüzüne ulaştığı açıklıktır. Magma yüzeye çıktığında lav adını alır. Patlamalarda lavla birlikte kül, gaz ve kayaç parçaları da havaya savrulur. Bazı yanardağlar yüzyıllarca sessiz kaldıktan sonra yeniden etkinleşebilir; bu nedenle bilim insanları 'sönmüş' ile 'uykuda' yanardağı birbirinden ayırır. Bu parçanın yazılış amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bir olayı zaman sırasıyla anlatmak",
+      "Okuru bir düşünceye inandırmak",
+      "Bir varlığın görünüşünü ayrıntılarıyla canlandırmak",
+      "Okurda coşkulu bir duygu uyandırmak",
+      "Okuru bir konu hakkında bilgilendirmek"
+     ],
+     "a": 4,
+     "e": "Parça yanardağın tanımını, magma ile lav arasındaki farkı, patlamada çıkan maddeleri ve sönmüş ile uykudaki yanardağ ayrımını nesnel bir dille aktarır. Bu, açıklayıcı anlatımın amacı olan bilgilendirmedir. Karşı çıkılan bir görüş olmadığı için ikna, belirli bir olay olmadığı için öyküleme, duyulara seslenen ayrıntılar olmadığı için betimleme amacı yoktur.",
+     "l": 1,
+     "k": "Açıklayıcı anlatım: bilgilendirme amacı"
+    },
+    {
+     "q": "Empati, başkasının duygu ve düşüncelerini onun bakış açısından anlayabilme yeteneğidir. Bir yazar empatiyi 'başkasının penceresinden bakmak' diye tarif eder. Örneğin sınavdan düşük not alan bir arkadaşına 'Boş ver, önemli değil.' diyen kişi onu teselli ettiğini sanır; oysa empati kuran biri önce onun ne hissettiğini sorar. Sempatiden farkı da buradadır: Sempati karşıdakinin durumuna üzülmekse empati, kendini onun yerine koyabilmektir. Bu parçada düşünceyi geliştirme yollarından hangisine başvurulmamıştır?",
+     "o": [
+      "Karşılaştırma",
+      "Örnekleme",
+      "Tanık gösterme",
+      "Sayısal verilerden yararlanma",
+      "Tanımlama"
+     ],
+     "a": 3,
+     "e": "İlk cümle empatiyi 'nedir' sorusunu cevaplayarak tanımlar. İkinci cümle bir yazarın sözünü aktararak tanık gösterir. 'Örneğin' ile başlayan cümle somut bir durumla örnekleme yapar. Son cümle empati ile sempati arasındaki farkı ortaya koyarak karşılaştırma yapar. Parçada hiçbir oran, sayı ya da istatistik bulunmadığı için sayısal verilerden yararlanılmamıştır.",
+     "l": 3,
+     "k": "Düşünceyi geliştirme: başvurulmayan yol"
+    },
+    {
+     "q": "Bir öğrenci sesli okuyarak çalıştığında yarım saatte yaklaşık on sayfa ilerlerken sessiz okuduğunda aynı sürede on beş sayfa okuyabiliyor. Ancak bir hafta sonra yapılan küçük bir sınavda, sesli okuduğu konulardan daha çok soruyu doğru cevaplıyor. Hız ile kalıcılık her zaman aynı yönde ilerlemiyor. Bu parçada düşünceyi geliştirmek için aşağıdakilerin hangilerinden birlikte yararlanılmıştır?",
+     "o": [
+      "Benzetme ve örnekleme",
+      "Tanık gösterme ve sayısal veriler",
+      "Sayısal veriler ve karşılaştırma",
+      "Tanımlama ve karşılaştırma",
+      "Tanımlama ve tanık gösterme"
+     ],
+     "a": 2,
+     "e": "Parça sesli ve sessiz okumayı hız ve kalıcılık bakımından karşı karşıya koyar; bu karşılaştırmadır. 'Yarım saatte on sayfa, on beş sayfa' gibi ifadelerle düşünce sayısal verilerle desteklenir. Parçada bir kavramın tanımı, bir yetkinin sözü ya da soyut bir durumu somutla açıklayan bir benzetme bulunmaz. Bu yüzden içinde tanımlama, tanık gösterme ya da benzetme geçen seçenekler elenir.",
+     "l": 2,
+     "k": "Düşünceyi geliştirme: sayısal veri + karşılaştırma"
+    },
+    {
+     "q": "Bellek bir kütüphaneye benzer. Kitapların raflara gelişigüzel konduğu bir kütüphanede aradığınızı bulmak saatler alır; konularına göre dizildiği bir kütüphanede ise birkaç dakikada istediğiniz kitaba ulaşırsınız. Bilgiyi de zihnimize düzenli bir biçimde, birbiriyle ilişkilendirerek yerleştirdiğimizde ona ihtiyaç duyduğumuz anda kolayca ulaşırız. Bu parçada düşünceyi geliştirmek için asıl olarak hangi yoldan yararlanılmıştır?",
+     "o": [
+      "Tanık gösterme",
+      "Benzetme",
+      "Sayısal verilerden yararlanma",
+      "Örnekleme",
+      "Tanımlama"
+     ],
+     "a": 1,
+     "e": "Parça soyut bir kavram olan belleğin işleyişini, somut ve bilinen bir şey olan kütüphane üzerinden açıklar; bu benzetmedir (analoji). İkinci cümlede iki kütüphane arasında bir karşıtlık kurulur, ama bu karşıtlık benzetmenin içinde, bellekteki düzenin yararını göstermek için kullanılır. 'Saatler, birkaç dakika' gibi ifadeler sayısal veri değildir; tanım ya da yetkinin sözü de yoktur.",
+     "l": 3,
+     "k": "Düşünceyi geliştirme: benzetme (analoji)"
+    },
+    {
+     "q": "Bir metni yazmak kadar onu kısaltmak da emek ister. Ünlü bir düşünür, bir mektubunun sonuna 'Kısa yazacak vaktim olmadığı için uzun yazdım.' notunu düşmüştür. Gerçekten de gereksiz sözcükleri ayıklamak, akla ilk geleni yazmaktan çok daha fazla zaman ve dikkat gerektirir. Bu parçada düşünceyi geliştirme yollarından hangisi kullanılmıştır?",
+     "o": [
+      "Karşılaştırma",
+      "Tanık gösterme",
+      "Sayısal verilerden yararlanma",
+      "Tanımlama",
+      "Benzetme"
+     ],
+     "a": 1,
+     "e": "Yazar, metni kısaltmanın emek istediği düşüncesini ünlü bir düşünürün mektubundaki sözle destekler; bir yetkinin sözüne başvurmak tanık göstermedir. Parçada sayı, tanım ya da benzetme yoktur. Son cümlede yazmak ile kısaltmak arasında küçük bir karşıtlık sezilse de bu karşıtlık düşünürün sözünü doğrulamak için kullanılır; parçanın belirgin yöntemi tanık göstermedir.",
+     "l": 1,
+     "k": "Düşünceyi geliştirme: tanık gösterme"
+    }
+   ]
+  },
+  {
+   "id": "tyt_tr_anlatim_bicimleri",
+   "title": "Anlatım Biçimleri ve Düşünceyi Geliştirme Yolları",
+   "minutes": 10,
+   "kaynak": "MEB Türk Dili ve Edebiyatı Dersi Öğretim Programı (metin türleri, anlatım biçimleri, düşünceyi geliştirme yolları, anlatıcı ve bakış açısı); ÖSYM YKS TYT Türkçe paragraf soru tipleri; TDK Güncel Türkçe Sözlük",
+   "summary": [
+    [
+     "Anlatım biçimi nedir?",
+     "Anlatım biçimi, yazarın amacına göre seçtiği anlatma yoludur. Dört temel biçim vardır: açıklayıcı (bilgilendirmek), tartışmacı (ikna etmek), öyküleyici (olay aktarmak), betimleyici (resmetmek). TYT'de her yıl birkaç soru, ağır basan biçimi ya da birlikte kullanılan biçimleri sorar."
+    ],
+    [
+     "Açıklayıcı anlatım",
+     "Bir konuyu öğretmek, bilgi vermek amacıyla yazılır. Dil nesneldir, terimler ve tanımlar kullanılır, yüklemler çoğunlukla geniş zamandadır. Ders kitapları, ansiklopedi maddeleri, bilimsel yazılar ve haberler açıklayıcıdır. Bilgi içinde geçen 'oysa' gibi bir söz, metni tartışmacı yapmaz."
+    ],
+    [
+     "Tartışmacı anlatım",
+     "Yazar bir görüşü savunur ve okuru ikna etmeye çalışır. Tipik iskelet: karşıt görüş ('Kimileri … der'), itiraz ('Oysa'), kanıt ya da gerekçe, sonuç ('Demek ki'). Okura sorular yöneltilebilir. Deneme, makale ve köşe yazılarında ağır basar."
+    ],
+    [
+     "Öyküleyici anlatım",
+     "Olaylar belirli bir zaman ve mekânda, kişiler etrafında, genellikle zaman sırasıyla aktarılır. Hareket ve eylem bildiren yüklemler çoktur; çoğunlukla geçmiş zaman kullanılır. Öykü, roman, anı, gezi yazısı gibi türlerde ağır basar."
+    ],
+    [
+     "Betimleyici anlatım",
+     "Bir varlığı, yeri ya da kişiyi sözcüklerle resmeder; okurun zihninde görüntü oluşturur. Duyulara (görme, işitme, koklama, tatma, dokunma) seslenen ayrıntılar ve sıfatlar kullanılır. Nesnel betimleme ölçülebilir özellikleri, öznel betimleme yazarın izlenimini yansıtır. Kişi betimlemesine portre denir."
+    ],
+    [
+     "Öyküleme ile betimlemeyi ayırma",
+     "Zaman ilerliyorsa (eylemler art arda geliyorsa) öyküleme, zaman durmuş ve bir görüntü resmediliyorsa betimleme vardır. Hareketli betimlemede de fiiller bulunur, ama bir olay örgüsü kurulmaz; aynı anda olan görüntüler sıralanır. İkisi çoğu zaman birlikte kullanılır."
+    ],
+    [
+     "Düşünceyi geliştirme yolları",
+     "Tanımlama (bir kavramın ne olduğunu söyleme), örnekleme (somut durumla destekleme), karşılaştırma (iki şeyin benzer ve farklı yönleri), benzetme (soyutu somutla açıklama), tanık gösterme (alanında yetkin birinin sözüne başvurma), sayısal veri (oran, sayı, istatistik). Bir paragrafta birkaçı birlikte bulunabilir."
+    ],
+    [
+     "Karıştırılan yollar",
+     "Benzetmede soyut bir durum somut bir şeyle açıklanır; karşılaştırmada iki gerçek varlık yan yana konur. Tanık göstermede bir yetkinin sözü, örneklemede bir olay ya da durum vardır. Saat, adet gibi olay içinde geçen sayılar sayısal veri değildir; sayısal veri bir düşünceyi kanıtlamak için verilir."
+    ],
+    [
+     "Anlatıcı ve bakış açısı",
+     "Kahraman anlatıcı birinci kişi ağzından kendi yaşadıklarını anlatır; başkalarının içini yalnızca tahmin edebilir. Gözlemci anlatıcı olayların dışındadır, yalnızca görüleni ve duyulanı aktarır. Hâkim (ilahi) anlatıcı her şeyi bilir: kişilerin düşüncelerini, geçmişini, birbirinden habersiz yaşadıklarını."
+    ],
+    [
+     "TYT'de soru tipleri",
+     "Ağır basan anlatım biçimi; birlikte kullanılan biçimler (öncüllü); hangi duyuya seslenilmediği; nesnel ve öznel betimleme; kullanılan ya da başvurulmayan düşünceyi geliştirme yolu; numaralı cümlelerde yöntem bulma; anlatıcı ve bakış açısı. Seçenekleri tek tek paragraftaki dil ipuçlarıyla denetlemek en güvenli yoldur."
+    ]
+   ],
+   "mustKnow": [
+    "Dört anlatım biçimi dört amaca karşılık gelir: açıklama-bilgilendirme, tartışma-ikna, öyküleme-olay aktarma, betimleme-resmetme.",
+    "Tartışmacı anlatımın işareti karşıt görüş ve ona itirazdır: 'Kimileri … der. Oysa …'",
+    "Öykülemede zaman ilerler; betimlemede zaman durur ve görüntü resmedilir.",
+    "Betimleme sorularında beş duyu tek tek aranır: görme, işitme, koklama, tatma, dokunma.",
+    "Nesnel betimlemede ölçülebilir özellikler, öznel betimlemede yazarın izlenim ve duyguları vardır.",
+    "Tanımlama 'X nedir?' sorusunu cevaplar; her açıklama tanım değildir.",
+    "Tanık gösterme alanında yetkin birinin sözüne ya da görüşüne başvurmaktır.",
+    "Benzetme soyutu somutla açıklar; karşılaştırma iki gerçek varlığın benzerlik ve farklılıklarını gösterir.",
+    "Olay içinde geçen saat, adet gibi sayılar sayısal veri sayılmaz; sayısal veri düşünceyi kanıtlamak için verilir.",
+    "Kahraman anlatıcı 'ben' diye anlatır, başkalarının içini yalnızca tahmin eder.",
+    "Hâkim anlatıcı kişilerin düşüncelerini ve birbirinden habersiz yaşadıklarını bilir; gözlemci anlatıcı yalnızca dışarıdan görüneni aktarır."
+   ],
+   "haps": [
+    {
+     "f": "Öyküleme ile betimlemeyi nasıl ayırırım?",
+     "b": "Zaman ilerliyor, eylemler art arda geliyorsa öyküleme; zaman durmuş, bir görüntü resmediliyorsa betimleme.",
+     "hot": true
+    },
+    {
+     "f": "Hâkim, gözlemci ve kahraman anlatıcı farkı?",
+     "b": "Kahraman: 'ben', kendi yaşadığı. Gözlemci: dışarıdan görüneni aktarır. Hâkim: herkesin içini, gizlisini bilir.",
+     "hot": true
+    },
+    {
+     "f": "Tartışmacı anlatımın iskeleti?",
+     "b": "Karşıt görüş → itiraz (oysa, ancak) → kanıt/gerekçe → sonuç (demek ki)."
+    },
+    {
+     "f": "Açıklayıcı anlatımın dil özellikleri?",
+     "b": "Nesnel dil, terim ve tanım, geniş zaman; duygu ve kişisel yargı yok."
+    },
+    {
+     "f": "Benzetme mi karşılaştırma mı?",
+     "b": "Soyut bir şey somutla anlatılıyorsa benzetme; iki gerçek varlık yan yana konuyorsa karşılaştırma."
+    },
+    {
+     "f": "Tanık gösterme mi örnekleme mi?",
+     "b": "Bir yetkinin sözü ya da görüşü varsa tanık gösterme; somut bir olay ya da durum varsa örnekleme."
+    },
+    {
+     "f": "Nesnel ve öznel betimleme farkı?",
+     "b": "Nesnel: ölçülebilir, herkesçe doğrulanabilir özellikler. Öznel: yazarın izlenimi, duygusu, yorumu."
+    },
+    {
+     "f": "Sayısal veri tuzağı nedir?",
+     "b": "Öyküdeki 'saat dokuzda, üç yolcu' gibi sayılar düşünceyi kanıtlamaz; sayısal veri sayılmaz."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Mantarlar uzun süre bitki sanılmıştır; oysa bugün ayrı bir canlı grubu olarak sınıflandırılır. Bitkiler gibi fotosentez yapamadıkları için besinlerini çevrelerindeki organik maddelerden sağlarlar. Ormanda yere düşen yaprakların, devrilen ağaçların ayrışmasında mantarların büyük payı vardır. Bu yönüyle mantarlar doğanın geri dönüşüm görevlileri sayılır. Bu parçanın anlatımında aşağıdakilerden hangisi ağır basmaktadır?",
+     "o": [
+      "Olayları zaman sırasıyla aktaran öyküleyici anlatım",
+      "Bilgi vermeye dayalı açıklayıcı anlatım",
+      "Duyguları coşkuyla dile getiren lirik anlatım",
+      "Bir yeri ayrıntılarla resmeden betimleyici anlatım",
+      "Bir görüşü savunmaya dayalı tartışmacı anlatım"
+     ],
+     "a": 1,
+     "e": "Parça mantarların sınıflandırılması, beslenme biçimi ve doğadaki işlevi hakkında nesnel bilgiler verir; amaç okuru bilgilendirmektir. İlk cümledeki 'oysa' bir karşıt görüşü çürütmek için değil, eski ve yeni bilgiyi ayırmak için kullanılmıştır; bu yüzden metin tartışmacı değildir. Olay, mekân betimlemesi ya da coşkulu bir duygu da yoktur.",
+     "l": 1,
+     "k": "Açıklayıcı anlatım"
+    },
+    {
+     "q": "Bazı anne babalar, çocuklarının boş vakitlerini tamamen kurslarla doldurmayı başarının şartı sayıyor. Oysa hiçbir şey yapmadan geçirilen saatler de çocuk için bir kayıp değildir. Canı sıkılan çocuk oyun icat eder, çevresini keşfeder, kendi kendine yetmeyi öğrenir. Her saati planlanmış bir çocuk ise başkası tarafından eğlendirilmeyi bekleyen bir yetişkine dönüşebilir. Bu parçada ağır basan anlatım biçimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Açıklayıcı anlatım",
+      "Betimleyici anlatım",
+      "Lirik (coşku bildiren) anlatım",
+      "Öyküleyici anlatım",
+      "Tartışmacı anlatım"
+     ],
+     "a": 4,
+     "e": "Yazar önce bazı anne babaların görüşünü aktarır, 'Oysa' ile bu görüşe itiraz eder ve canı sıkılan çocuğun kazandıklarını gerekçe olarak sıralar. Karşıt görüş, itiraz ve gerekçe üçlüsü tartışmacı anlatımın iskeletidir; amaç okuru ikna etmektir. Belirli kişilerle zaman içinde gelişen bir olay, resmedilen bir görüntü ya da coşkulu bir duygu anlatımı yoktur.",
+     "l": 1,
+     "k": "Tartışmacı anlatım: karşıt görüş-itiraz-gerekçe"
+    },
+    {
+     "q": "Otobüs köy meydanında durduğunda öğle olmuştu. Genç doktor bavulunu indirip etrafına bakındı; onu karşılamaya kimse gelmemişti. Kahveden çıkan yaşlı bir adam yanına yaklaştı, kim olduğunu sordu. Doktor kendini tanıtınca adam şapkasını çıkarıp elini sıktı ve onu sağlık ocağına kadar götürmeyi önerdi. Bu parçada kullanılan anlatım biçimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Lirik (coşku bildiren) anlatım",
+      "Tartışmacı anlatım",
+      "Öyküleyici anlatım",
+      "Açıklayıcı anlatım",
+      "Betimleyici anlatım"
+     ],
+     "a": 2,
+     "e": "Parçada kişiler (genç doktor, yaşlı adam), yer (köy meydanı), zaman (öğle) ve art arda gelişen eylemler (indirdi, baktı, sordu, tanıttı, sıktı) vardır; olay zaman sırasıyla ilerler. Bu özellikler öyküleyici anlatımı gösterir. Bilgi verme ya da bir görüşü savunma amacı yoktur; mekân resmedilmeden yalnızca anılır, bu yüzden betimleme ağır basmaz.",
+     "l": 1,
+     "k": "Öyküleyici anlatım: olay, kişi, yer, zaman"
+    },
+    {
+     "q": "Eski iskelenin tahtaları yer yer çürümüş, aralarından yeşil suyun kıpırtısı görünüyordu. Direklere yapışmış midye kabukları güneşte kurumuş, kenarları ağarmıştı. İskelenin ucunda paslı bir fener, eğri boynuyla denize doğru eğilmiş, sanki yıllardır gelmeyen bir vapuru bekliyordu. Bu parçada ağır basan anlatım biçimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Öyküleyici anlatım",
+      "Açıklayıcı anlatım",
+      "Tartışmacı anlatım",
+      "Betimleyici anlatım",
+      "Lirik (coşku bildiren) anlatım"
+     ],
+     "a": 3,
+     "e": "Parça eski bir iskeleyi çürümüş tahtalar, ağarmış midye kabukları ve paslı fener gibi görsel ayrıntılarla okurun gözünde canlandırır. Zaman ilerlemez, bir olay gelişmez; yalnızca bir görüntü resmedilir. Fenerin vapuru bekler gibi anlatılması da betimlemeyi güçlendiren bir kişileştirmedir. Bilgi verme ve ikna etme amacı bulunmadığı için açıklama ve tartışma elenir.",
+     "l": 1,
+     "k": "Betimleyici anlatım: görsel ayrıntı"
+    },
+    {
+     "q": "Fırının kapısı açılınca içeriye sıcak bir buğu doldu. Kızarmış kabuğun kokusu burnumuza geldi; ekmeği ikiye böldüğümüzde çıtırtısı odada yankılandı. Elimizi yakan yumuşak içini tereyağıyla birlikte bir tabağa yerleştirdik. Bu parçada betimleme yapılırken aşağıdaki duyulardan hangisine seslenilmemiştir?",
+     "o": [
+      "Dokunma",
+      "Koklama",
+      "Tatma",
+      "Görme",
+      "İşitme"
+     ],
+     "a": 2,
+     "e": "Odaya dolan buğu görme, kızarmış kabuğun kokusu koklama, ekmeğin çıtırtısı işitme, eli yakan sıcaklık ve yumuşaklık dokunma duyusuna seslenir. Ekmek tabağa konur ama yenmez; tadına ilişkin hiçbir ayrıntı verilmez. Bu yüzden tatma duyusuna seslenilmemiştir. Yemekle ilgili metinlerde tatma duyusunun kendiliğinden var sayılması sık yapılan bir hatadır.",
+     "l": 2,
+     "k": "Betimleme: duyulara seslenme"
+    },
+    {
+     "q": "Gece yarısı ev uykuya dalınca sesler büyür. Mutfaktaki buzdolabı derin bir uğultuyla çalışmaya başlar, eski parke bir köşede tıkırdar. Dışarıda rüzgâr pencere çerçevesinde ince bir ıslık çalar; uzaktan bir köpeğin havlaması duyulur, sonra yine sessizlik. Bu parçada betimleme yapılırken ağırlıklı olarak hangi duyudan yararlanılmıştır?",
+     "o": [
+      "Koklama",
+      "Görme",
+      "İşitme",
+      "Dokunma",
+      "Tatma"
+     ],
+     "a": 2,
+     "e": "Buzdolabının uğultusu, parkenin tıkırtısı, rüzgârın ıslığı ve köpeğin havlaması seslerle kurulmuş ayrıntılardır; parça gecenin evini kulakla algılanan izlenimlerle resmeder. Hiçbir renk, biçim, koku ya da dokunuş ayrıntısı verilmez. Bu yüzden betimlemede ağırlıklı olarak işitme duyusundan yararlanılmıştır.",
+     "l": 1,
+     "k": "Betimleme: işitsel ayrıntı"
+    },
+    {
+     "q": "Kentin ana meydanında, on iki metre yüksekliğinde taştan bir saat kulesi bulunur. Kulenin dört yüzünde de birer kadran vardır. Kare planlı yapının üst bölümü sekizgen bir kasnakla son bulur ve kurşun kaplı küçük bir kubbeyle örtülür. Bu parçadaki betimleme ile ilgili aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Yazar, kişisel izlenimlerini katmadan nesnel bir betimleme yapmıştır.",
+      "Betimlemede birden çok duyuya seslenilmiştir.",
+      "Varlık, hareket hâlindeyken betimlenmiştir.",
+      "Betimleme, yazarın duygularını yansıtan sıfatlarla yapılmıştır.",
+      "Betimlenen varlık kişileştirilerek anlatılmıştır."
+     ],
+     "a": 0,
+     "e": "Kulenin yüksekliği, malzemesi, kadran sayısı, planı ve örtüsü ölçülebilir, herkesçe doğrulanabilir özelliklerdir; yazar güzel, hüzünlü gibi izlenim bildiren hiçbir söz kullanmaz. Bu, nesnel betimlemedir. Yalnızca görme duyusuna seslenilmiştir; kule duran bir yapıdır ve kişileştirilmemiştir. Duygu yansıtan sıfat seçeneği öznel betimlemenin özelliğini verir.",
+     "l": 2,
+     "k": "Nesnel ve öznel betimleme"
+    },
+    {
+     "q": "Kapıyı açan kadın, uzun boylu, ince yapılı, saçları erkenden ağarmış biriydi. Gözlerinin çevresindeki ince çizgiler, çok güldüğünü değil, çok kaygılandığını düşündürüyordu. Konuşurken sesini hiç yükseltmiyor, ama her cümlesini sanki yüzlerce kez düşünmüş gibi söylüyordu. Bu parçada betimlenen kişiyle ilgili olarak aşağıdakilerden hangisine yer verilmemiştir?",
+     "o": [
+      "Yüzündeki ayrıntılara",
+      "Konuşma biçimine",
+      "Boyuna",
+      "Giyimine",
+      "Saçlarına"
+     ],
+     "a": 3,
+     "e": "Parça bir portre betimlemesidir: Boy ve beden yapısı ile saçların erken ağarması ilk cümlede, göz çevresindeki çizgiler ikinci cümlede, sesini yükseltmeden ve tartarak konuşması üçüncü cümlede verilir. Kadının ne giydiğine dair hiçbir ayrıntı yoktur. Portrede dış görünüşün yanı sıra kaygılı yapısı gibi iç dünyaya ait ipuçlarına da yer verildiğine dikkat edin.",
+     "l": 2,
+     "k": "Portre betimleme: fiziksel ve ruhsal özellikler"
+    },
+    {
+     "q": "Pazar yeri sabahın erken saatinde canlanıyordu. Satıcılar tezgâhlara domatesleri, biberleri özenle diziyor; kasalar el arabalarıyla bir uçtan öbür uca taşınıyordu. Bir köşede balıkçı, buz dolu kasanın üzerinde parlayan hamsileri avucuyla karıştırıyor, karşıdaki simitçi tablasını başının üstünde dengede tutarak kalabalığın arasından süzülüyordu. Bu parçanın anlatımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Pazar yerleri hakkında nesnel bilgiler verilmiştir.",
+      "Bir yerin canlı ve hareketli görüntüsü betimlenmiş, belirli bir olay örgüsü kurulmamıştır.",
+      "Bir görüş savunulmuş ve karşıt görüş çürütülmüştür.",
+      "Anlatıcı, olayları kendi yaşadığı biçimde birinci kişi ağzından aktarmıştır.",
+      "Olaylar, neden-sonuç ilişkisi içinde bir çatışmaya doğru ilerlemektedir."
+     ],
+     "a": 1,
+     "e": "Parçada fiiller (diziyor, taşınıyor, karıştırıyor, süzülüyordu) bulunduğu için öyküleme sanılabilir; ama bu eylemler aynı anda olan görüntülerdir, birbirini izleyen bir olay örgüsü ve çatışma yoktur. Bu, hareketli betimlemedir. Anlatıcı üçüncü kişi ağzından dışarıdan anlatır; pazar yerleri hakkında genel bilgi verilmez, savunulan bir görüş de yoktur.",
+     "l": 3,
+     "k": "Hareketli betimleme ile öyküleme ayrımı"
+    },
+    {
+     "q": "(I) Bazı eğitimciler, sınıflarda akıllı tahta ve tablet kullanımının öğrenmeyi kendiliğinden artıracağını düşünüyor. (II) Oysa bir aracın değeri, onu kullanan öğretmenin yönteminden bağımsız değildir. (III) Ders kitabını ekrana taşıyıp aynen okutan bir öğretmen, araç değiştirmiş ama yöntem değiştirmemiş olur. (IV) Öte yandan iyi tasarlanmış bir etkinlikte tablet, öğrencinin kendi sorusunu araştırmasına imkân verebilir. (V) Demek ki teknoloji ancak yöntemle birleştiğinde öğrenmeye katkı sağlar. Bu parçadaki numaralanmış cümlelerin hangisinde yazarın karşı çıktığı görüşe yer verilmiştir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 0,
+     "e": "Tartışmacı paragraflar çoğunlukla karşıt görüşle başlar. Birinci cümle bazı eğitimcilerin teknolojinin öğrenmeyi kendiliğinden artıracağı görüşünü aktarır; ikinci cümle 'Oysa' ile bu görüşe itiraz eder. Üçüncü ve dördüncü cümleler yazarın gerekçeleri, beşinci cümle 'Demek ki' ile varılan sonuçtur. Yazarın kendi görüşünü bildiren cümleler karşı görüş değildir.",
+     "l": 2,
+     "k": "Tartışmacı anlatım: karşıt görüşün yeri"
+    },
+    {
+     "q": "Kutup ayılarının derisi siyahtır; tüyleri ise renksiz ve içi boştur. Bu tüyler ışığı dağıttığı için hayvan bize beyaz görünür. Siyah deri güneşin ısısını emerken içi boş tüyler, bir evin duvarındaki yalıtım katmanı gibi bu ısının kaybolmasını engeller. Bu parçada ağır basan anlatım biçimi ile kullanılan düşünceyi geliştirme yolu aşağıdakilerin hangisinde birlikte verilmiştir?",
+     "o": [
+      "Öyküleme — örnekleme",
+      "Açıklama — benzetme",
+      "Betimleme — sayısal veri",
+      "Tartışma — tanık gösterme",
+      "Açıklama — tanık gösterme"
+     ],
+     "a": 1,
+     "e": "Parça kutup ayısının deri ve tüy yapısını nesnel bir dille anlatarak bilgi verir; bu açıklayıcı anlatımdır. Son cümlede tüylerin ısıyı tutma işlevi, bir evin duvarındaki yalıtım katmanına benzetilerek somutlaştırılmıştır. Parçada bir uzmanın sözü, sayısal veri ya da olay anlatımı yoktur; renk ayrıntıları bulunsa da amaç resmetmek değil açıklamaktır.",
+     "l": 3,
+     "k": "Açıklayıcı anlatım + benzetme"
+    },
+    {
+     "q": "Yağmur başladığında Kemal köprünün ortasındaydı. Şemsiyesini açmaya çalıştı, rüzgâr şemsiyeyi ters çevirdi. Gülerek vazgeçti, ıslanmayı göze alıp yürümeye devam etti. Karşı yakaya vardığında ceketinden sular süzülüyordu ama yıllardır olmadığı kadar hafif hissediyordu. Bu parçada aşağıdakilerden hangisi hakkında bilgi verilmemiştir?",
+     "o": [
+      "Olayın geçtiği yer",
+      "Olayın yaşandığı mevsim ya da tarih",
+      "Kahramanın olayın sonundaki ruh hâli",
+      "Olayın kahramanı",
+      "Kahramanın karşılaştığı güçlük"
+     ],
+     "a": 1,
+     "e": "Öyküleyici metinlerin unsurları kişi, yer, zaman ve olaydır. Kahraman Kemal'dir, olay köprüde ve karşı yakada geçer; rüzgârın şemsiyeyi ters çevirmesi karşılaşılan güçlük, 'hafif hissediyordu' ifadesi olay sonundaki ruh hâlidir. 'Yağmur başladığında' yalnızca olayın başladığı anı gösterir; hangi mevsimde ya da tarihte yaşandığı belirtilmez.",
+     "l": 2,
+     "k": "Öyküleyici anlatımın unsurları"
+    },
+    {
+     "q": "Kapıdan girer girmez dedemin odasının o tanıdık kokusunu duydum: eski kitaplar, tütün ve lavanta. Pencerenin önündeki koltuk, bıraktığım gibi duruyordu; minderi hâlâ onun oturuşunun izini taşıyordu. Yavaşça koltuğa oturdum, masanın üstündeki yarım kalmış bulmacayı elime aldım. Bu parçada aşağıdaki anlatım biçimlerinden hangileri birlikte kullanılmıştır?",
+     "o": [
+      "Betimleme ve öyküleme",
+      "Yalnızca açıklama",
+      "Açıklama ve tartışma",
+      "Açıklama ve öyküleme",
+      "Tartışma ve betimleme"
+     ],
+     "a": 0,
+     "e": "Anlatıcının art arda yaptığı eylemler (girdim, oturdum, elime aldım) zaman içinde ilerleyen bir olayı aktarır; bu öykülemedir. Odanın kokusu, koltuğun duruşu ve minderdeki iz ise mekânı okurun zihninde canlandıran betimleyici ayrıntılardır. Parçada bilgi verme ya da bir görüşü savunma amacı olmadığı için açıklama ve tartışma içeren seçenekler elenir.",
+     "l": 1,
+     "k": "Öyküleme ve betimlemenin birlikte kullanımı"
+    },
+    {
+     "q": "Zeytinyağı, zeytin meyvesinin ezilip sıkılmasıyla elde edilir. Dedem her kasım bahçedeki ağaçlardan zeytinleri toplar, eşeğe yükleyip köyün taş değirmenine götürürdü. Değirmenin karanlık, serin odasında taşın ağır ağır dönüşünü, oluklardan süzülen yeşil sarı yağın ışıltısını saatlerce izlerdim. Bu parçada; I. açıklama, II. öyküleme, III. betimleme anlatım biçimlerinden hangilerine başvurulmuştur?",
+     "o": [
+      "Yalnız III",
+      "I, II ve III",
+      "Yalnız I",
+      "II ve III",
+      "I ve II"
+     ],
+     "a": 1,
+     "e": "İlk cümle zeytinyağının nasıl elde edildiğini nesnel olarak bildirir; bu açıklamadır. İkinci cümle dedenin her yıl yaptığı işleri zaman sırasıyla aktarır; bu öykülemedir. Üçüncü cümle değirmenin karanlık, serin odasını ve yağın ışıltısını duyulara seslenerek resmeder; bu da betimlemedir. Üç biçim de kullanıldığından yalnız ikisini içeren seçenekler eksiktir.",
+     "l": 3,
+     "k": "Öncüllü: birlikte kullanılan anlatım biçimleri"
+    },
+    {
+     "q": "Ekoloji, canlıların birbirleriyle ve çevreleriyle olan ilişkilerini inceleyen bilim dalıdır. Bir ormandaki ağaçların, böceklerin, kuşların ve toprağın birbirini nasıl etkilediği bu bilimin konusudur. Bu parçada düşünceyi geliştirmek için öncelikle hangi yola başvurulmuştur?",
+     "o": [
+      "Karşılaştırma",
+      "Benzetme",
+      "Sayısal verilerden yararlanma",
+      "Tanımlama",
+      "Tanık gösterme"
+     ],
+     "a": 3,
+     "e": "İlk cümle ekolojinin ne olduğunu söyleyerek 'Ekoloji nedir?' sorusunu cevaplar; bu tanımlamadır. İkinci cümle tanımı orman örneğiyle somutlaştırır, ama parçanın öncelikli yolu tanımdır. Parçada iki şeyin karşılaştırılması, bir uzmanın sözü, soyutu somutla açıklayan bir benzetme ya da sayı ve oran bulunmaz.",
+     "l": 1,
+     "k": "Düşünceyi geliştirme: tanımlama"
+    },
+    {
+     "q": "Büyük buluşların bir kısmı, aranan şeyin değil, rastlantının ürünüdür. Örneğin radar cihazları üzerinde çalışan bir mühendisin cebindeki çikolatanın eridiğini fark etmesi, mikrodalga fırının icadına giden yolu açmıştır. Bu parçada düşünceyi desteklemek için hangi yoldan yararlanılmıştır?",
+     "o": [
+      "Tanımlama",
+      "Tanık gösterme",
+      "Örnekleme",
+      "Benzetme",
+      "Sayısal verilerden yararlanma"
+     ],
+     "a": 2,
+     "e": "Yazar, buluşların bir kısmının rastlantıyla ortaya çıktığı düşüncesini 'Örneğin' sözüyle başlayan somut bir olayla destekler; bu örneklemedir. Mühendisin bir sözü aktarılmadığı için tanık gösterme yoktur; olay bir kişinin deneyimi olarak anlatılır. Parçada tanım, benzetme ya da sayısal bilgi de bulunmaz.",
+     "l": 1,
+     "k": "Düşünceyi geliştirme: örnekleme"
+    },
+    {
+     "q": "Kentte yaşayan biri için zaman, dakikalarla ölçülen ve hep yetişilmesi gereken bir şeydir; otobüs saatleri, toplantılar, randevular günü parçalara böler. Köyde ise zaman mevsimlerle ve güneşin konumuyla akar; işler takvimle değil havanın durumuyla belirlenir. Bu parçada hangi düşünceyi geliştirme yoluna başvurulmuştur?",
+     "o": [
+      "Tanımlama",
+      "Tanık gösterme",
+      "Sayısal verilerden yararlanma",
+      "Benzetme",
+      "Karşılaştırma"
+     ],
+     "a": 4,
+     "e": "Parça kent ve köy yaşamını zamanın algılanışı bakımından yan yana koyar ve 'ise' sözüyle aralarındaki farkı vurgular; bu karşılaştırmadır. 'Dakikalarla ölçülen' ifadesi bir sayı ya da oran vermediği için sayısal veri değildir. Zaman kavramı tanımlanmaz, soyut bir şey somut bir varlığa benzetilmez, bir yetkinin sözüne de başvurulmaz.",
+     "l": 1,
+     "k": "Düşünceyi geliştirme: karşılaştırma"
+    },
+    {
+     "q": "Bir dilin inceliği en çok çevirisi zor sözcüklerde ortaya çıkar. Bir dil bilimci, her dilin başka dillere tam aktarılamayan sözcüklerini o dilin parmak izi olarak niteler. Türkçedeki 'gönül' sözcüğü de 'kalp' ya da 'istek' sözcükleriyle tam olarak karşılanamayan anlam katmanları taşır. Bu parçada düşünceyi geliştirme yollarından hangileri birlikte kullanılmıştır?",
+     "o": [
+      "Tanık gösterme ve örnekleme",
+      "Benzetme ve sayısal veri",
+      "Karşılaştırma ve tanımlama",
+      "Tanımlama ve sayısal veri",
+      "Tanık gösterme ve sayısal veri"
+     ],
+     "a": 0,
+     "e": "İkinci cümle bir dil bilimcinin görüşüne başvurur; alanında yetkin birinin sözü tanık göstermedir. Üçüncü cümle 'gönül' sözcüğünü, çevirisi zor sözcüklere somut bir örnek olarak verir. Parçada hiçbir sayı ya da oran olmadığından sayısal veri içeren seçenekler elenir; bir kavramın tanımı da yapılmamıştır. 'Parmak izi' ifadesi, aktarılan görüşün içindeki bir mecazdır.",
+     "l": 3,
+     "k": "Düşünceyi geliştirme: tanık gösterme + örnekleme"
+    },
+    {
+     "q": "Bir okulda yapılan ankette öğrencilerin yüzde altmışı günde iki saatten fazla ekran başında kaldığını, yalnızca yüzde on beşi her gün kitap okuduğunu belirtti. Ekran süresi iki saati aşan öğrencilerin uyku süresinin de ötekilere göre ortalama kırk dakika kısa olduğu görüldü. Bu parçada düşünceyi geliştirmek için ağırlıklı olarak hangi yoldan yararlanılmıştır?",
+     "o": [
+      "Tanık gösterme",
+      "Sayısal verilerden yararlanma",
+      "Tanımlama",
+      "Benzetme",
+      "Örnekleme"
+     ],
+     "a": 1,
+     "e": "Parça anket sonuçlarını yüzde altmış, yüzde on beş ve kırk dakika gibi ölçülebilir bilgilerle verir; düşünce sayı ve oranlarla desteklendiği için ağır basan yol sayısal verilerden yararlanmadır. Anket bir uzmanın sözü olmadığı için tanık gösterme sayılmaz. Parçada bir kavram tanımlanmaz, benzetme yapılmaz; somut bir olay örneği de anlatılmaz.",
+     "l": 1,
+     "k": "Düşünceyi geliştirme: sayısal veri"
+    },
+    {
+     "q": "Öfke, ucu yanan bir kibrit gibidir: Başkasına uzatılana kadar önce onu tutan parmakları yakar. Bu yüzden öfkeyle verilen kararlar çoğu zaman ilk olarak kararı veren kişiye zarar verir. Bu parçada düşünce hangi yolla geliştirilmiştir?",
+     "o": [
+      "Tanımlama",
+      "Karşılaştırma",
+      "Tanık gösterme",
+      "Sayısal verilerden yararlanma",
+      "Benzetme"
+     ],
+     "a": 4,
+     "e": "Soyut bir duygu olan öfke, somut bir nesne olan yanan kibritle açıklanır: Kibrit başkasını yakmadan önce tutanı yaktığı gibi öfke de önce öfkelenene zarar verir. Bu, benzetme yoludur. Karşılaştırma iki gerçek varlığın benzer ve farklı yönlerini yan yana koyar; burada öfke ile kibrit gerçekten karşılaştırılmaz, biri ötekini anlamak için araç olarak kullanılır.",
+     "l": 2,
+     "k": "Düşünceyi geliştirme: benzetme"
+    },
+    {
+     "q": "Uyku, vücudun ve zihnin kendini onardığı bir dinlenme hâlidir. Uzmanlar yetişkinlerin gecede yedi ila dokuz saat uyumasını öneriyor. Uykusunu almış bir öğrenci sınavda soruları daha hızlı okurken uykusuz bir öğrenci aynı paragrafı birkaç kez okumak zorunda kalır. Bu parçada düşünceyi geliştirme yollarından hangisine başvurulmamıştır?",
+     "o": [
+      "Karşılaştırma",
+      "Sayısal verilerden yararlanma",
+      "Tanık gösterme",
+      "Tanımlama",
+      "Benzetme"
+     ],
+     "a": 4,
+     "e": "Birinci cümle uykunun ne olduğunu söyleyerek tanımlar. İkinci cümle uzmanların önerisine dayanır; bu tanık göstermedir ve 'yedi ila dokuz saat' ifadesi sayısal veridir. Üçüncü cümle uykulu ve uykusuz öğrenciyi karşılaştırır. Uykunun ya da yorgunluğun somut bir nesneye benzetildiği hiçbir ifade bulunmadığından benzetmeye başvurulmamıştır.",
+     "l": 2,
+     "k": "Düşünceyi geliştirme: başvurulmayan yol"
+    },
+    {
+     "q": "(I) Kâğıt haritalar, yolculuk öncesinde bütün güzergâhı bir bakışta görmeyi sağlar. (II) Haritayı açan kişi, gideceği yerin çevresindeki dağları, gölleri ve kasabaları da tanır. (III) Bu yüzden kâğıt harita, yolculuğa çıkmadan önce bile bir keşif duygusu verir. (IV) Telefondaki yol tarifi ise yalnızca bir sonraki dönemeci gösterir, bütün yolu değil. (V) Yolculuğu bir öğrenme deneyimi olarak görenler kâğıt haritadan bu yüzden vazgeçmez. Bu parçadaki numaralanmış cümlelerin hangisinde karşılaştırmaya başvurulmuştur?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Dördüncü cümle telefondaki yol tarifini 'ise' sözüyle kâğıt haritanın karşısına koyar: Harita bütün güzergâhı gösterirken yol tarifi yalnızca bir sonraki dönemeci gösterir. İki aracın farkı ortaya konduğu için bu cümlede karşılaştırma vardır. Öteki cümleler yalnızca kâğıt haritanın özelliklerini ve bunun sonucunu anlatır; ikinci bir varlıkla ilişki kurmaz.",
+     "l": 2,
+     "k": "Düşünceyi geliştirme: numaralı cümlede karşılaştırma"
+    },
+    {
+     "q": "Sürdürülebilirlik, bugünün ihtiyaçlarını karşılarken gelecek kuşakların kendi ihtiyaçlarını karşılama imkânını ortadan kaldırmamaktır. Bunu en iyi, ormanlarını yüzyıllardır kesip yeniden diken köylüler bilir: Her yıl ormanın yalnızca küçük bir parçasını keser, kestikleri yere fidan dikerler. Böylece torunlarına da kesilecek bir orman bırakırlar. Bu parçada; I. tanımlama, II. örnekleme, III. tanık gösterme yollarından hangilerine başvurulmuştur?",
+     "o": [
+      "I ve II",
+      "I, II ve III",
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "İlk cümle sürdürülebilirliğin ne olduğunu açıklayarak tanımlama yapar. Köylülerin ormanın küçük bir parçasını kesip yerine fidan dikmesi bu kavramı somutlaştıran bir örnektir. Köylüler bir sözleri aktarılan yetkin kişiler olarak değil, davranışlarıyla örnek olarak anılır; bu yüzden tanık gösterme yoktur. Üç yolu birden içeren seçenek bu ayrımı gözden kaçırır.",
+     "l": 3,
+     "k": "Öncüllü: tanımlama-örnekleme-tanık gösterme"
+    },
+    {
+     "q": "Tren saat dokuzu on geçe istasyondan ayrıldığında kompartımanda yalnızca üç yolcu vardı. Yaşlı kadın, kucağındaki sepeti iki eliyle sıkıca tutuyor; karşısındaki genç, pencereden geride kalan kenti izliyordu. Üçüncü yolcu ise daha tren hareket etmeden uyumuştu. Bu parçayla ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Anlatıcı, olayların dışında yer alan bir gözlemcidir.",
+      "Öyküleyici anlatımdan yararlanılmıştır.",
+      "Olaylar belirli bir zaman ve mekânda geçmektedir.",
+      "Düşünce sayısal verilerle desteklenmiştir.",
+      "Kişiler yaptıkları davranışlar üzerinden tanıtılmıştır."
+     ],
+     "a": 3,
+     "e": "Parçadaki 'dokuzu on geçe' ve 'üç yolcu' ifadeleri olayın zamanını ve sahnenin ayrıntısını verir; bir düşünceyi kanıtlamak için kullanılmaz. Bu yüzden sayısal veri sayılmaz. Olay belirli bir zamanda tren kompartımanında geçer; kişiler sepet tutma, kenti izleme ve uyuma davranışlarıyla tanıtılır; üçüncü kişi ağzından dışarıdan anlatan bir gözlemci vardır.",
+     "l": 3,
+     "k": "Sayısal veri tuzağı: olay içindeki sayılar"
+    },
+    {
+     "q": "Bir sözcüğün anlamı zamanla daralabilir; yani geniş bir kavramı karşılayan sözcük, o kavramın yalnızca bir bölümünü anlatır hâle gelebilir. Sözgelimi 'yemiş' sözcüğü genel olarak meyve anlamı taşırken bazı yörelerde özellikle kuru incir için kullanılır. Bu parçada düşünceyi geliştirme yollarından hangileri birlikte kullanılmıştır?",
+     "o": [
+      "Tanımlama ve örnekleme",
+      "Tanımlama ve sayısal veri",
+      "Benzetme ve sayısal veri",
+      "Örnekleme ve tanık gösterme",
+      "Karşılaştırma ve tanık gösterme"
+     ],
+     "a": 0,
+     "e": "İlk cümle 'yani' ile anlam daralmasının ne olduğunu açıklar; bu tanımlamadır. 'Sözgelimi' ile başlayan ikinci cümle, 'yemiş' sözcüğünü kavramın somut örneği olarak verir. Parçada bir dil bilimcinin ya da yetkin bir kişinin sözü aktarılmadığı için tanık gösterme, sayı ve oran bulunmadığı için sayısal veri içeren seçenekler elenir.",
+     "l": 2,
+     "k": "Düşünceyi geliştirme: tanımlama + örnekleme"
+    },
+    {
+     "q": "Arılar ile karıncalar benzer biçimde örgütlenir: İkisinde de koloni bir kraliçe etrafında toplanır ve işçiler farklı görevler üstlenir. Ancak arılar besinlerini çiçeklerden toplayıp bal olarak depolarken karıncaların çoğu tohum, böcek ya da tatlı salgılarla beslenir. Bu parçada düşünceyi geliştirme yollarından hangisine başvurulmuştur?",
+     "o": [
+      "Benzetme",
+      "Tanık gösterme",
+      "Tanımlama",
+      "Karşılaştırma",
+      "Sayısal verilerden yararlanma"
+     ],
+     "a": 3,
+     "e": "Parça iki gerçek canlı topluluğunu, arıları ve karıncaları, önce benzer yönleriyle (kraliçe, görev bölümü), sonra 'Ancak' ile farklı yönleriyle (beslenme) yan yana koyar; bu karşılaştırmadır. 'Benzer' sözcüğü benzetme yoluna yönlendirebilir; ama benzetmede soyut bir durum somut bir şeyle açıklanır, burada ise iki somut varlığın özellikleri kıyaslanır.",
+     "l": 3,
+     "k": "Karşılaştırma ile benzetme ayrımı"
+    },
+    {
+     "q": "Bir ürünün çevreye etkisi, yalnızca kullanıldığı süreyle değil, üretiminden çöpe gidişine kadar geçen bütün yaşamıyla ölçülmelidir. Örneğin tek kullanımlık bir karton bardak birkaç dakikalık bir çay için üretilir, ama ormandan kesilen ağaçtan çöp sahasına kadar uzun bir yol izler. Bu parçada karton bardaktan söz edilmesinin amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Karton bardağın plastik bardaktan daha zararlı olduğunu kanıtlamak",
+      "Tek kullanımlık ürünlerin tanımını yapmak",
+      "Ürünlerin üretim maliyetlerini sayısal verilerle göstermek",
+      "Ürünlerin çevresel etkisinin bütün yaşam süreciyle değerlendirilmesi gerektiği düşüncesini somutlaştırmak",
+      "Bir uzmanın görüşüne başvurarak düşünceyi güçlendirmek"
+     ],
+     "a": 3,
+     "e": "Örneklemenin işlevi, soyut bir düşünceyi somut bir durumla anlaşılır kılmaktır. Karton bardağın birkaç dakikalık kullanımına karşın ağaçtan çöpe uzanan yolu, çevresel etkinin bütün yaşam süreciyle ölçülmesi gerektiği düşüncesini somutlaştırır. Parçada plastik bardakla karşılaştırma, bir tanım, bir uzman görüşü ya da maliyet verisi yoktur.",
+     "l": 3,
+     "k": "Örneklemenin işlevi"
+    },
+    {
+     "q": "Sınav sonuçlarının açıklanacağı sabah erkenden uyandım. Bilgisayarı açmaya cesaret edemiyordum; mutfağa gidip bir bardak su içtim, sonra yeniden odama döndüm. Sonunda gözlerimi yarı kapalı tutarak ekrana baktım. Bu parçanın anlatıcısıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Olayları yaşayan kişi, birinci kişi ağzından anlatmaktadır.",
+      "Olayları başkasından duyduğu biçimde aktarmaktadır.",
+      "Olayların dışında kalan bir gözlemcidir.",
+      "Kahramanların iç dünyasını bilen her şeyi bilen bir anlatıcıdır.",
+      "Birden çok kahramanın bakış açısını yansıtmaktadır."
+     ],
+     "a": 0,
+     "e": "Fiillerdeki birinci tekil kişi ekleri (uyandım, edemiyordum, içtim, baktım) anlatıcının olayları kendisinin yaşadığını gösterir; bu kahraman anlatıcıdır. Anlatıcı olayın içinde olduğu için gözlemci değildir. Yalnızca kendi duygularını (cesaret edememe) bilir; başka kahraman yoktur, başkasından duyulan bir olay da aktarılmaz.",
+     "l": 1,
+     "k": "Kahraman (birinci kişi) anlatıcı"
+    },
+    {
+     "q": "Adam bankın ucuna oturdu. Cebinden bir mektup çıkardı, açmadan uzun süre elinde tuttu. Sonra zarfı yırtmadan yeniden cebine koydu, ayağa kalktı ve parkın çıkışına doğru yürüdü. Bu parça hangi bakış açısıyla yazılmıştır?",
+     "o": [
+      "Anlatıcının okura doğrudan seslendiği bakış açısı",
+      "Gözlemci (dışarıdan izleyen) bakış açısı",
+      "Kahraman anlatıcının bakış açısı",
+      "Hâkim (ilahi) bakış açısı",
+      "Birden çok kahramanın bakış açısı"
+     ],
+     "a": 1,
+     "e": "Anlatıcı adamın yalnızca dışarıdan görülebilen davranışlarını (oturdu, çıkardı, tuttu, koydu, yürüdü) aktarır; mektubu neden açmadığını, ne düşündüğünü söylemez. Kişinin iç dünyasına girilmediği için bakış açısı gözlemcidir. Hâkim anlatıcı adamın düşüncelerini de bilirdi; kahraman anlatıcı ise birinci kişi ağzından konuşurdu.",
+     "l": 2,
+     "k": "Gözlemci bakış açısı"
+    },
+    {
+     "q": "Selma, odasının penceresinden yağmuru izlerken annesinin ne kadar yorgun olduğunu düşünüyordu. Aynı saatlerde mutfakta bulaşıkları yıkayan annesi ise kızının kendisine kırgın olduğunu sanıyor, bir türlü konuşmaya cesaret edemiyordu. İkisi de birbirini özlüyor ama bunu söylemenin yolunu bilmiyordu. Bu parçanın anlatıcısı için aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Birden çok kişinin iç dünyasını bilen hâkim bir anlatıcıdır.",
+      "Olayları bir mektupta okuduğu biçimde aktarmaktadır.",
+      "Olayların kahramanı olarak birinci kişi ağzından anlatmaktadır.",
+      "Yalnızca kişilerin dışarıdan görülebilen davranışlarını aktarmaktadır.",
+      "Olaylara tanık olan bir komşunun gözünden anlatmaktadır."
+     ],
+     "a": 0,
+     "e": "Anlatıcı hem Selma'nın hem annesinin düşüncelerini bilir; üstelik ikisinin birbirinden habersiz neler hissettiğini de aktarır. Farklı odalardaki iki kişinin iç dünyasına aynı anda girebilen anlatıcı hâkim (ilahi) anlatıcıdır. Üçüncü kişi ağzından anlatıldığı için kahraman anlatıcı değildir; düşünceler aktarıldığı için gözlemci ya da tanık bir komşu da olamaz.",
+     "l": 2,
+     "k": "Hâkim (ilahi) bakış açısı"
+    },
+    {
+     "q": "Komşumuzun oğlu her akşam aynı saatte balkona çıkıp keman çalardı. Ben de pencereden onu dinler, hangi ezgide takıldığını ezberlerdim. Bir akşam keman sesi gelmedi; ertesi gün de, ondan sonraki gün de. Bu parçanın anlatıcısıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Olayları gelecekte gerçekleşecekmiş gibi anlatmaktadır.",
+      "Birinci kişi ağzından anlatan ve olaylara tanıklık eden bir anlatıcıdır.",
+      "Kişilerin bütün düşüncelerini bilen hâkim bir anlatıcıdır.",
+      "Komşunun oğlunun iç dünyasını ayrıntılarıyla yansıtmaktadır.",
+      "Üçüncü kişi ağzından anlatan ve olayların tamamen dışında kalan bir anlatıcıdır."
+     ],
+     "a": 1,
+     "e": "Anlatıcı 'Ben de … dinler, ezberlerdim' diyerek birinci kişi ağzından konuşur; olayın odağında komşunun oğlu vardır, anlatıcı ise onu pencereden izleyen bir tanıktır. Kemanın neden sustuğunu bilmez; bu yüzden hâkim anlatıcı değildir ve komşunun oğlunun iç dünyasını yansıtmaz. Anlatım geçmiş zamandadır.",
+     "l": 2,
+     "k": "Birinci kişi tanık anlatıcı"
+    },
+    {
+     "q": "Meryem Öğretmen sınıfa girdiğinde öğrenciler hemen sustu. Öğretmen, en arka sırada başını önüne eğmiş oturan Ali'nin bu sabah babasıyla tartıştığını bilmiyordu; Ali ise öğretmenin kendisine soru sormaması için içinden dua ediyordu. Bu parçanın anlatıcısıyla ilgili; I. Olayların dışında yer alır. II. Kişilerin bilmediklerini de bilir. III. Kahramanlardan birinin ağzından konuşur. yargılarından hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "II ve III",
+      "Yalnız III",
+      "I, II ve III",
+      "Yalnız I"
+     ],
+     "a": 0,
+     "e": "Anlatıcı üçüncü kişi ağzından anlatır ve olaylarda yer almaz; birinci yargı doğrudur. Öğretmenin bilmediği tartışmayı ve Ali'nin içinden geçenleri bildiği için kişilerin bilmediklerini de bilir; ikinci yargı doğrudur. Bu, hâkim anlatıcının özelliğidir. Anlatıcı ne öğretmen ne de Ali olarak 'ben' diye konuşmadığından üçüncü yargı yanlıştır.",
+     "l": 3,
+     "k": "Öncüllü: hâkim anlatıcının özellikleri"
+    },
+    {
+     "q": "Yemekte babam her zamankinden sessizdi. Belki de iş yerinde bir sorun yaşamıştı ya da yalnızca yorgundu; bilemiyorum. Annem ona bir şey sormadı, ben de soramadım. Tabaklar toplanırken babam birden gülümsedi ve 'Yarın denize gidiyoruz.' dedi. Bu parçanın anlatımıyla ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Anlatıcı, olayların içinde yer alan bir kişidir.",
+      "Anlatıcı, babanın neden sessiz olduğunu kesin olarak bilmektedir.",
+      "Parçada öyküleyici anlatım kullanılmıştır.",
+      "Anlatıcı, başka kişilerin düşüncelerini ancak tahmin edebilmektedir.",
+      "Olaylar birinci kişi ağzından aktarılmıştır."
+     ],
+     "a": 1,
+     "e": "Anlatıcı 'Belki de … bilemiyorum' diyerek babasının sessizliğinin nedenini yalnızca tahmin ettiğini açıkça söyler; bu yüzden nedeni kesin olarak bildiği söylenemez. Kahraman anlatıcı başkalarının içini bilemez, ancak tahmin eder; hâkim anlatıcıdan ayrıldığı nokta budur. Anlatıcı ailenin bir üyesidir, birinci kişi ağzından konuşur ve bir akşam yemeğini zaman sırasıyla aktarır.",
+     "l": 3,
+     "k": "Kahraman anlatıcının sınırlı bilgisi"
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde hâkim (ilahi) bakış açısı kullanılmıştır?",
+     "o": [
+      "Kapıyı çaldım, kimse açmadı; bir süre bekledikten sonra merdivenlerden indim.",
+      "Çocuk topu duvara vurdu, topu yakaladı ve yeniden vurdu.",
+      "Adam şapkasını çıkardı, masaya bıraktı ve pencereye doğru yürüdü.",
+      "O gün okula geç kaldım, çünkü otobüsü kaçırmıştım.",
+      "Kadın gülümsüyordu ama içinden, bu evde bir gün daha kalamayacağını düşünüyordu; karşısındaki adam ise onun mutlu olduğundan emindi."
+     ],
+     "a": 4,
+     "e": "Doğru seçenekte anlatıcı hem kadının içinden geçeni hem de adamın ondan habersiz inancını bilir; iki kişinin iç dünyasını ve aralarındaki yanılgıyı gören anlatıcı hâkimdir. Kapıyı çalan ve okula geç kalan cümlelerde birinci kişi kahraman anlatıcı vardır. Şapkasını çıkaran adam ile topla oynayan çocuk cümlelerinde yalnızca dış davranış aktarılır; bunlar gözlemci bakış açısıdır.",
+     "l": 3,
+     "k": "Bakış açısı ayırt etme"
+    },
+    {
+     "q": "(I) Yaşlı balıkçı ağlarını teknenin kıç tarafına yığdı. (II) Motoru çalıştırdı ve limandan ağır ağır uzaklaştı. (III) Martılar teknenin peşine takıldı, dalgalar teknenin burnunda köpürdü. (IV) Otuz yıldır her sabah yaptığı bu yolculuğun bugün son kez yapıldığını yalnızca kendisi biliyordu. (V) Kıyıdan el sallayan çocuklara karşılık verdi ve yüzünü denize döndü. Bu parçada numaralanmış cümlelerin hangisinde anlatıcının, kahramanın iç dünyasından bilgi verdiği görülür?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Birinci, ikinci ve beşinci cümleler balıkçının dışarıdan görülebilen eylemlerini, üçüncü cümle ise çevredeki görüntüyü aktarır; bu cümlelerde gözlemci bir bakış vardır. Dördüncü cümlede anlatıcı, balıkçının kimseye söylemediği bir bilgiyi, bu yolculuğun son yolculuğu olduğunu bildiğini aktarır. Kahramanın iç dünyasına girildiği için bu cümle hâkim bakış açısını gösterir.",
+     "l": 3,
+     "k": "Bakış açısı: iç dünyaya giriş"
+    },
+    {
+     "q": "Kasabanın tek kütüphanesi eski bir konaktan dönüştürülmüştü. Yüksek tavanlı salonlarda ahşap raflar tavana kadar uzanıyor, gıcırdayan merdivenler üst kattaki okuma odasına çıkıyordu. Ben, çocukluğumun bütün yaz tatillerini o odanın penceresinin önündeki masada geçirdim. Kütüphaneci Nermin Hanım, okuduğum her kitabı küçük bir deftere yazar, yaz sonunda defteri bana hediye ederdi. Bu parçanın anlatımıyla ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Anlatıcı, olayların içinde yer alan bir kişidir.",
+      "Geçmişte yaşanan olaylar aktarılmıştır.",
+      "Bir mekân görsel ve işitsel ayrıntılarla canlandırılmıştır.",
+      "Betimleyici anlatımdan yararlanılmıştır.",
+      "Bir görüşü kanıtlamak için sayısal verilere başvurulmuştur."
+     ],
+     "a": 4,
+     "e": "Yüksek tavanlar, ahşap raflar ve gıcırdayan merdivenler mekânı görsel ve işitsel ayrıntılarla betimler. Anlatıcı 'Ben … geçirdim' diyerek olayların içinde yer alır ve çocukluğunda yaşadıklarını geçmiş zamanda aktarır. Parçada kanıtlanmaya çalışılan bir görüş yoktur; tek sayı benzeri ifade olan 'tek kütüphane' de bir veri değil, mekânın özelliğidir.",
+     "l": 3,
+     "k": "Karma: anlatım biçimi, anlatıcı, düşünceyi geliştirme"
+    },
+    {
+     "q": "Kimileri, el yazısının artık gereksiz olduğunu, klavyenin her işi gördüğünü söylüyor. Oysa elle not almak, yazılanı zihinde yeniden düzenlemeyi gerektirdiği için öğrenmeyi derinleştirir. Klavyede hızla yazan öğrenci duyduğunu olduğu gibi kopyalarken kalemle yazan öğrenci, ancak özünü yazmaya vakit bulduğu için özetlemek zorunda kalır. Bu parçada yazar karşı görüşü çürütmek için aşağıdakilerden hangisine başvurmuştur?",
+     "o": [
+      "Bir bilim insanının sözünü aktarmaya",
+      "Sayısal verilerle bir araştırma sonucu sunmaya",
+      "İki farklı not alma biçimini karşılaştırarak gerekçe göstermeye",
+      "El yazısının tanımını yapmaya",
+      "Kişisel bir anısını anlatmaya"
+     ],
+     "a": 2,
+     "e": "Yazar, el yazısının gereksiz olduğu görüşüne 'Oysa' ile itiraz eder ve gerekçesini klavyeyle ve kalemle not alan iki öğrenciyi karşılaştırarak sunar: Biri kopyalar, öteki özetler. Parçada bir bilim insanının adı ya da sözü, oran veya araştırma sonucu, el yazısının tanımı ve yazarın kendi anısı yoktur. Tartışmacı anlatımda karşılaştırma güçlü bir kanıt aracıdır.",
+     "l": 2,
+     "k": "Tartışmacı anlatımda kanıt olarak karşılaştırma"
+    },
+    {
+     "q": "(I) Göl, sabahın ilk ışıklarında gümüş bir ayna gibi parlıyordu. (II) Kıyıdaki sazlıklar rüzgârla hafifçe eğiliyor, aralarından yaban ördeklerinin sesleri yükseliyordu. (III) Göller, yeraltı ve yerüstü sularının çukur alanlarda birikmesiyle oluşur. (IV) Uzakta, sisin içinden yarı yarıya seçilen karlı tepeler göle doğru eğilmiş gibiydi. (V) Havada ıslak otların keskin kokusu vardı. Bu parçada numaralanmış cümlelerin hangisinde betimleme yapılmamıştır?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Birinci cümle gölün parlaklığını, ikinci cümle sazlıkların hareketini ve ördeklerin sesini, dördüncü cümle sisin içindeki tepeleri, beşinci cümle ıslak otların kokusunu duyulara seslenerek resmeder. Üçüncü cümle ise göllerin nasıl oluştuğunu nesnel ve genel bir bilgi olarak verir; bu açıklayıcı bir cümledir ve betimleme içermez.",
+     "l": 1,
+     "k": "Betimleme ile açıklama ayrımı"
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde açıklayıcı anlatım ağır basmaktadır?",
+     "o": [
+      "Kara bulutlar kurşuni bir örtü gibi kasabanın üstüne çökmüş, ağaçların yaprakları kıpırtısız kalmıştı.",
+      "Gök gürledi, pencereler titredi; ben de korkuyla annemin yanına koştum.",
+      "Kimileri fırtınalı havada dışarı çıkmanın tehlikesiz olduğunu söyler; oysa en güvenli yer kapalı bir yapının içidir.",
+      "Ne güzel yağıyor yağmur, ne güzel kokuyor toprak, ah bu bahar akşamları!",
+      "Gök gürültüsü, şimşeğin oluşturduğu ani ısınmayla havanın hızla genleşmesi sonucu ortaya çıkan sestir; ışık sesten hızlı yayıldığı için şimşek önce görülür."
+     ],
+     "a": 4,
+     "e": "Doğru seçenek gök gürültüsünün nasıl oluştuğunu ve şimşeğin neden önce görüldüğünü nesnel, bilimsel bir dille anlatır; amaç bilgilendirmektir. Pencerelerin titremesi ve koşma eylemi öyküleme, kurşuni bulutlar ve kıpırtısız yapraklar betimleme, karşıt görüşe 'oysa' ile itiraz tartışma, ünlemli ve coşkulu cümle ise lirik anlatım örneğidir.",
+     "l": 3,
+     "k": "Anlatım biçimlerini ayırt etme"
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde öyküleyici anlatım kullanılmıştır?",
+     "o": [
+      "Mermer çeşmenin yalağı yosun tutmuş, musluğundan ince bir su sızıyordu.",
+      "Çeşme, suyu bir oluk ya da musluk aracılığıyla akıtan yapıdır.",
+      "Sabah erkenden yola çıktık, öğleye doğru köyün girişindeki çeşmeye vardık ve atlarımızı suladık.",
+      "Eski kentlerde çeşmeler, suyu halka ulaştırmak için mahallelerin pek çok noktasına yapılırdı.",
+      "Bazıları çeşmelerin yalnızca süs olduğunu düşünür; oysa onlar kentin su düzeninin bir parçasıydı."
+     ],
+     "a": 2,
+     "e": "Doğru seçenekte birinci kişi anlatıcının zaman sırasıyla gerçekleştirdiği eylemler (yola çıktık, vardık, suladık) bir olayı aktarır; bu öykülemedir. Yosun tutmuş yalak betimleme, süs görüşüne 'oysa' ile karşı çıkılması tartışma, çeşmenin ne olduğunu söyleyen cümle tanımlama, çeşmelerin işlevini anlatan cümle açıklamadır.",
+     "l": 1,
+     "k": "Öyküleyici anlatımı tanıma"
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde tanık göstermeye başvurulmuştur?",
+     "o": [
+      "Minyatürde gölge kullanılmazken Batı resminde ışık ve gölge derinlik yaratır.",
+      "Minyatür, kitap sayfalarını süslemek için yapılan küçük boyutlu resimdir.",
+      "Örneğin bir av sahnesinde atlılar ve hayvanlar aynı boyutta, yan yana çizilir.",
+      "Minyatür, sessiz bir tiyatro sahnesi gibidir; her figür kendi rolünü bekler.",
+      "Bir sanat tarihçisi, minyatürü 'zamanın durduğu bir pencere' diye niteler; gerçekten de minyatürde gölge ve derinlik yoktur."
+     ],
+     "a": 4,
+     "e": "Doğru seçenekte düşünce, alanında yetkin bir kişinin, bir sanat tarihçisinin nitelemesine dayandırılır; bu tanık göstermedir. Minyatürün ne olduğunu söyleyen cümle tanımlama, Batı resmiyle kıyaslayan cümle karşılaştırma, av sahnesini anlatan cümle örnekleme, sessiz tiyatro sahnesine benzeten cümle ise benzetmedir.",
+     "l": 2,
+     "k": "Düşünceyi geliştirme yollarını ayırt etme"
+    },
+    {
+     "q": "Kimileri, şiirin yalnızca duygusal insanların ilgisini çekeceğini düşünür. Oysa iyi bir şiir, duygudan çok dilin imkânlarını keşfeden bir düşünme biçimidir. Bir sözcüğü ilk kez başka bir sözcükle yan yana gördüğümüzde zihnimizde açılan yeni anlam, şiirin asıl armağanıdır. Bu parçanın yazılış amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Şiir türlerini sınıflandırarak bilgi vermek",
+      "Şiirin tarihsel gelişimini anlatmak",
+      "Yaygın bir görüşe karşı çıkarak okuru kendi düşüncesine inandırmak",
+      "Bir şiir kitabının görünüşünü betimlemek",
+      "Bir şairin hayatını zaman sırasıyla aktarmak"
+     ],
+     "a": 2,
+     "e": "Yazar, şiirin yalnızca duygusal insanlara seslendiği görüşünü aktarır ve 'Oysa' ile kendi görüşünü savunur: Şiir dilin imkânlarını keşfeden bir düşünme biçimidir. Karşıt görüşe itiraz ederek okuru ikna etmeye çalışmak tartışmacı anlatımın amacıdır. Parçada tarih, biyografi, betimleme ya da sınıflandırma yoktur.",
+     "l": 1,
+     "k": "Tartışmacı anlatımın amacı"
+    }
+   ]
+  },
+  {
    "id": "ses_bilgisi",
    "title": "Ses bilgisi",
    "minutes": 5,
