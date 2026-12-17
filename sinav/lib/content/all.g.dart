@@ -54,6 +54,8 @@ import 'tus_anatomi.g.dart';
 import 'tus_histoloji_embriyoloji.g.dart';
 import 'tus_fizyoloji.g.dart';
 import 'tus_biyokimya.g.dart';
+import 'tus_mikrobiyoloji.g.dart';
+import 'tus_patoloji.g.dart';
 import 'grammar.g.dart';
 import 'vocabulary.g.dart';
 import 'reading.g.dart';
@@ -280,6 +282,8 @@ const allSubjects = <Subject>[
   subject_tus_histoloji_embriyoloji,
   subject_tus_fizyoloji,
   subject_tus_biyokimya,
+  subject_tus_mikrobiyoloji,
+  subject_tus_patoloji,
   subject_grammar,
   subject_vocabulary,
   subject_reading,
