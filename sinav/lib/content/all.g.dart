@@ -27,6 +27,7 @@ import 'calisma_ekonomisi.g.dart';
 import 'istatistik.g.dart';
 import 'kamu_yonetimi.g.dart';
 import 'uluslararasi_iliskiler.g.dart';
+import 'hukuk_alan.g.dart';
 import 'matematik_ayt.g.dart';
 import 'edebiyat.g.dart';
 import 'fizik.g.dart';
@@ -248,6 +249,7 @@ const allSubjects = <Subject>[
   subject_istatistik,
   subject_kamu_yonetimi,
   subject_uluslararasi_iliskiler,
+  subject_hukuk_alan,
   subject_matematik_ayt,
   subject_edebiyat,
   subject_fizik,
