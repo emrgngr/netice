@@ -4624,6 +4624,680 @@
    ]
   },
   {
+   "id": "o5_mat_veri",
+   "title": "İstatistiksel Araştırma ve Veri",
+   "minutes": 8,
+   "kaynak": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (araştırma sorusu, veri toplama, çetele ve sıklık tablosu, sütun grafiği, verileri yorumlama ve veriye dayalı karar verme); MEB İOKBS (Bursluluk) 5. sınıf Matematik kapsamı",
+   "summary": [
+    [
+     "İstatistiksel araştırma",
+     "Bir konuda bilgi edinmek için soru sorup veri toplama, verileri düzenleme, grafikle gösterme ve yorumlama sürecine istatistiksel araştırma denir. Süreç bir araştırma sorusuyla başlar ve sonuçlara göre karar vermeyle biter."
+    ],
+    [
+     "Araştırma sorusu",
+     "Araştırma sorusunun cevabı kişiden kişiye değişir: 'Sınıfımızdaki öğrencilerin en sevdiği meyve hangisidir?' gibi. 'Bir yılda kaç ay vardır?' sorusunun tek cevabı olduğu için veri toplamaz."
+    ],
+    [
+     "Veri toplama yolları",
+     "Anket (insanlara soru sorma), gözlem (izleyip not etme) ve ölçme (cetvel, terazi, mezura ile) en sık kullanılan yollardır. Tercih ve görüşler anketle, kuş türleri gibi olaylar gözlemle, boy ve kütle ölçmeyle toplanır."
+    ],
+    [
+     "Çetele",
+     "Veriler sayılırken her cevap için bir çizgi çekilir; dört çizginin üzerine çapraz beşinci çizgi çekilerek beşli gruplar yapılır. Beşli gruplar saymayı kolaylaştırır: iki beşli grup ve 3 çizgi 13'tür."
+    ],
+    [
+     "Sıklık tablosu",
+     "Her grubun (seçeneğin) kaç kez seçildiğini gösteren tablodur. Tablodaki sayıların toplamı, cevap veren kişi sayısına eşittir. Eksik bir değer, toplamdan diğerleri çıkarılarak bulunur."
+    ],
+    [
+     "Sütun grafiği",
+     "Sıklık tablosundaki veriler eşit genişlikte ve aralıklı sütunlarla gösterilir. Grafiğin başlığı, eksen adları ve ölçeği olmalıdır. Sütunun uzunluğu o gruptaki sayıyı gösterir; dikey eksen 0'dan başlamalıdır."
+    ],
+    [
+     "Ölçek",
+     "Grafikte her kare ya da çizgi birden fazla kişiyi gösterebilir. Her kare 5 kişiyi gösteriyorsa 4 karelik sütun 20 kişidir. Farklı ölçekli iki grafikte aynı boydaki sütunlar farklı sayılar gösterebilir."
+    ],
+    [
+     "Tepe değer",
+     "Bir veri grubunda en çok tekrar eden değere tepe değer denir. Sütun grafiğinde tepe değer en uzun sütunun gösterdiği gruptur."
+    ],
+    [
+     "Yorumlama ve karar",
+     "Grafikten en çok, en az, fark, toplam ve kat bilgisi okunur. Yorum yalnız verilere dayanmalıdır; tabloda olmayan bilgi (cinsiyet, neden) hakkında karar verilemez. İki şubenin verisi birlikte değerlendirilecekse önce toplanır."
+    ],
+    [
+     "Bursluluk sınavında",
+     "Sorular kısa ve somuttur: tablo ya da grafikten sayı okuma, eksik değer bulma, ölçekli grafik, veri toplama yolunu seçme ve 'hangisi söylenemez' türünden yorum soruları sık görülür."
+    ]
+   ],
+   "mustKnow": [
+    "Araştırma sorusunun cevabı kişiden kişiye değişmelidir.",
+    "Tercih ve görüş → anket; olay ve davranış → gözlem; boy, kütle, süre → ölçme.",
+    "Çetelede her beşli grup 5'i gösterir.",
+    "Sıklık tablosundaki sayıların toplamı = cevap veren kişi sayısı.",
+    "Eksik değer = toplam − diğer değerlerin toplamı.",
+    "Sütun grafiğinde başlık, eksen adları ve ölçek bulunmalıdır.",
+    "Sütunlar eşit genişlikte ve eşit aralıklı çizilir.",
+    "Ölçekli grafikte kare sayısı × ölçek = gerçek sayı.",
+    "Dikey eksen 0'dan başlamazsa grafik yanıltıcı olur.",
+    "Tepe değer en çok tekrar eden veridir; en uzun sütundur.",
+    "'Kaç fazla' → çıkarma; 'kaç katı' → bölme.",
+    "Tabloda olmayan bilgi hakkında yorum yapılmaz."
+   ],
+   "haps": [
+    {
+     "f": "Araştırmanın adımları",
+     "b": "Soru sor → veri topla → çetele ve tabloyla düzenle → sütun grafiği çiz → yorumla, karar ver.",
+     "hot": true
+    },
+    {
+     "f": "Ölçekli sütun grafiği",
+     "b": "Kare (çizgi) sayısı × her karenin gösterdiği sayı = gerçek sayı. Önce ölçeğe bak!",
+     "hot": true
+    },
+    {
+     "f": "Çetele nasıl okunur?",
+     "b": "Her beşli grup 5, her tek çizgi 1: üç beşli grup ve 2 çizgi = 17."
+    },
+    {
+     "f": "Hangi veri nasıl toplanır?",
+     "b": "Anket: en sevdiğin oyun. Gözlem: bahçeye gelen kuşlar. Ölçme: boy uzunluğu."
+    },
+    {
+     "f": "Sıklık tablosunda toplam",
+     "b": "Bütün sıklıkların toplamı = ankete katılan kişi sayısı."
+    },
+    {
+     "f": "Eksik değer",
+     "b": "Toplam − bilinenlerin toplamı. Sonra soru ne istiyorsa (fark, kat) onu hesapla."
+    },
+    {
+     "f": "Yanıltıcı grafik",
+     "b": "Eksen 0'dan başlamıyorsa sütunların boyuna değil eksendeki sayılara bak."
+    },
+    {
+     "f": "Fazla mı, katı mı?",
+     "b": "12 ile 4: 8 fazla (12 − 4), 3 katı (12 ÷ 4)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir öğrenci sınıf arkadaşlarına aşağıdaki sorulardan hangisini sorarsa farklı cevaplar toplayarak veri elde edebilir?",
+     "o": [
+      "Bir hafta kaç gündür?",
+      "Türkiye'nin başkenti neresidir?",
+      "Okulumuzun adı nedir?",
+      "5 ile 4'ün toplamı kaçtır?",
+      "En sevdiğin oyun hangisidir?"
+     ],
+     "a": 4,
+     "e": "Veri toplamak için sorulan sorunun cevabı kişiden kişiye değişmelidir. 'En sevdiğin oyun hangisidir?' sorusuna her öğrenci farklı bir cevap verebilir; bu cevaplar toplanıp sayılabilir. Bir haftanın gün sayısı, başkent, 5 + 4 işlemi ve okulun adı herkes için aynıdır; bu soruların tek bir doğru cevabı vardır ve araştırma için veri oluşturmaz.",
+     "l": 1,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (araştırma sorusu ve veri toplama)"
+    },
+    {
+     "q": "Bir çetelede 'Mavi' rengi için iki tane beşli grup ve 4 tek çizgi vardır. Mavi rengi seçen öğrenci sayısı kaçtır?",
+     "o": [
+      "6",
+      "9",
+      "11",
+      "14",
+      "15"
+     ],
+     "a": 3,
+     "e": "Çetelede dört dik çizginin üzerine çapraz bir çizgi çekilerek beşli grup yapılır; her beşli grup 5'i gösterir. İki beşli grup 5 + 5 = 10 eder, 4 tek çizgi eklenince 10 + 4 = 14 olur (cevap 14). 6 sonucu, her beşli grubu 1 sayıp 2 + 4 yazmaktan gelir. 15 ise üç beşli grup varmış gibi saymaktır.",
+     "l": 1,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (çetele ve sıklık tablosu)"
+    },
+    {
+     "q": "Bir sınıfta öğrencilerin en sevdiği renk sorulmuş ve sonuçlar sıklık tablosuna yazılmıştır.\n\n| Renk | Öğrenci sayısı |\n|---|---|\n| Kırmızı | 7 |\n| Mavi | 9 |\n| Yeşil | 5 |\n| Mor | 4 |\n\nHer öğrenci yalnız bir renk seçtiğine göre ankete kaç öğrenci katılmıştır?",
+     "o": [
+      "20",
+      "23",
+      "29",
+      "27",
+      "25"
+     ],
+     "a": 4,
+     "e": "Her öğrenci bir renk seçtiği için tablodaki bütün sayıların toplamı ankete katılan öğrenci sayısını verir: 7 + 9 + 5 + 4 = 25 (cevap 25). 23 ya da 27 gibi sonuçlar toplamada bir sayıyı yanlış eklemekten gelir. 9, yalnız en çok seçilen rengin sayısıdır; soruda katılan öğrencilerin tamamı istenmektedir.",
+     "l": 1,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (çetele ve sıklık tablosu)"
+    },
+    {
+     "q": "Bir okuldaki kulüplerin üye sayıları aşağıdaki tabloda verilmiştir.\n\n| Kulüp | Üye sayısı |\n|---|---|\n| Satranç | 12 |\n| Robotik | 15 |\n| Drama | 9 |\n| Müzik | 14 |\n\nEn az üyesi olan kulüp hangisidir?",
+     "o": [
+      "Drama",
+      "Robotik",
+      "Satranç",
+      "Müzik",
+      "Satranç ve Drama"
+     ],
+     "a": 0,
+     "e": "Tablodaki üye sayıları karşılaştırılır: 12, 15, 9 ve 14. Bu sayıların en küçüğü 9'dur ve Drama kulübüne aittir. Robotik en çok üyesi olan kulüptür (15); soru en azı sorduğu için yanlıştır. Satranç (12) ile Drama'nın (9) üye sayıları eşit değildir, bu yüzden ikisini birlikte veren seçenek de yanlıştır.",
+     "l": 1,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (verileri yorumlama ve veriye dayalı karar verme)"
+    },
+    {
+     "q": "Bir sınıfın geri dönüşüm kutusuna bir hafta boyunca attığı şişe sayıları sütun grafiğinde şöyle gösterilmiştir: pazartesi 6, salı 9, çarşamba 4, perşembe 8, cuma 7. En çok şişe atılan gün ile en az şişe atılan gün arasındaki fark kaçtır?",
+     "o": [
+      "5",
+      "3",
+      "4",
+      "2",
+      "6"
+     ],
+     "a": 0,
+     "e": "En çok şişe atılan gün salıdır (9), en az şişe atılan gün çarşambadır (4). Aradaki fark 9 − 4 = 5'tir (cevap 5). 3 sonucu, salıyı pazartesiyle (9 − 6) karşılaştırmaktan gelir. Önce en büyük ve en küçük değeri bulmak, sonra çıkarma yapmak gerekir. Grafikte en uzun sütun en çok, en kısa sütun en az değeri gösterir.",
+     "l": 2,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (sütun grafiği oluşturma ve okuma)"
+    },
+    {
+     "q": "Bir sütun grafiğinde her kare 5 öğrenciyi göstermektedir. Futbol sütunu 6 kare, basketbol sütunu 4 kare uzunluğundadır. Futbolu seçen öğrenci sayısı, basketbolu seçenlerden kaç fazladır?",
+     "o": [
+      "2",
+      "10",
+      "5",
+      "20",
+      "30"
+     ],
+     "a": 1,
+     "e": "Futbol sütunu 6 · 5 = 30 öğrenciyi, basketbol sütunu 4 · 5 = 20 öğrenciyi gösterir. Fark 30 − 20 = 10 öğrencidir (cevap 10). 2 sonucu, kare sayılarını çıkarıp ölçeği unutmaktan gelir; 2 kare fark 2 · 5 = 10 öğrenci demektir. Ölçekli grafiklerde her karenin kaç öğrenciyi gösterdiğine mutlaka bakılmalıdır.",
+     "l": 2,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (sütun grafiği oluşturma ve okuma)"
+    },
+    {
+     "q": "30 kişilik bir sınıfta öğrencilere en sevdikleri hayvan sorulmuştur: 11 öğrenci kediyi, 6 öğrenci kuşu, 5 öğrenci balığı seçmiş; geri kalanlar köpeği seçmiştir. Köpeği seçen öğrenci sayısı, kuşu ve balığı seçenlerin toplamından kaç eksiktir?",
+     "o": [
+      "1",
+      "2",
+      "5",
+      "4",
+      "3"
+     ],
+     "a": 4,
+     "e": "Önce köpeği seçenler bulunur: 30 − (11 + 6 + 5) = 30 − 22 = 8 öğrenci. Kuşu ve balığı seçenlerin toplamı 6 + 5 = 11'dir. Köpeği seçenler bu toplamdan 11 − 8 = 3 eksiktir (cevap 3). Köpek sayısını (8) bulup soruyu orada bitirmek eksik çözümdür. Soru iki adımlıdır: önce eksik sayı, sonra karşılaştırma.",
+     "l": 2,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (çetele ve sıklık tablosu)"
+    },
+    {
+     "q": "Defne, okul bahçesine gelen kuşların hangi türlerden olduğunu öğrenmek istiyor. Bu veriyi toplamak için en uygun yol hangisidir?",
+     "o": [
+      "Bahçeyi belirli saatlerde izleyip gördüğü kuşları not etmek",
+      "Sınıf arkadaşlarına anket yapmak",
+      "Kuşları cetvelle ölçmek",
+      "İnternetten bir kuş resmi bulmak",
+      "Öğretmenine en sevdiği kuşu sormak"
+     ],
+     "a": 0,
+     "e": "Bahçeye gelen kuşların türlerini öğrenmenin en doğru yolu gözlem yapmaktır: belirli saatlerde bahçeyi izleyip görülen her kuşu türüne göre çeteleye işlemek. Anket, insanların düşüncesini ya da tercihini öğrenmek için kullanılır; arkadaşların veya öğretmenin cevabı bahçedeki gerçek kuşları göstermez. Ölçme uzunluk gibi sayısal bilgi verir, internetteki bir resim ise bu bahçenin verisi değildir.",
+     "l": 1,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (araştırma sorusu ve veri toplama)"
+    },
+    {
+     "q": "Bir öğretmen, sınıfındaki öğrencilerin boy uzunluklarıyla ilgili veri toplamak istiyor. Bu veriyi toplamak için en uygun yol hangisidir?",
+     "o": [
+      "Öğrencilere en sevdikleri sporu sormak",
+      "Okul bahçesini gözlemlemek",
+      "Öğrencilerin hangi sırada oturduğuna bakmak",
+      "Her öğrencinin boyunu mezura ile ölçmek",
+      "Öğrencilerin doğum aylarını sormak"
+     ],
+     "a": 3,
+     "e": "Boy uzunluğu ölçülerek elde edilen bir veridir; bu yüzden her öğrencinin boyunu mezura ile ölçmek en doğru yoldur. En sevilen spor ve doğum ayı başka konulara ait verilerdir; boy hakkında bilgi vermez. Oturma sırasına bakmak ya da bahçeyi gözlemlemek de boyların kaç santimetre olduğunu göstermez. Veri toplama yolu, toplanacak verinin türüne göre seçilir.",
+     "l": 1,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (araştırma sorusu ve veri toplama)"
+    },
+    {
+     "q": "Bir istatistiksel araştırmada aşağıdakilerden hangisi veri toplamaya başlamadan ÖNCE yapılmalıdır?",
+     "o": [
+      "Sütun grafiğini çizmek",
+      "Sonuçları sınıfa sunmak",
+      "Araştırma sorusunu belirlemek",
+      "Sıklık tablosunu doldurmak",
+      "Grafiğe bakarak karar vermek"
+     ],
+     "a": 2,
+     "e": "Bir araştırma, neyi öğrenmek istediğimizi gösteren bir soruyla başlar. Araştırma sorusu belli olmadan kime, neyin sorulacağı bilinemez. Sıklık tablosunu doldurmak ve sütun grafiğini çizmek veriler toplandıktan sonra yapılır. Grafiğe bakarak karar vermek ve sonuçları sunmak ise sürecin son adımlarıdır.",
+     "l": 2,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (araştırma sorusu ve veri toplama)"
+    },
+    {
+     "q": "15 öğrencinin okula geliş şekilleri sırayla şöyle not edilmiştir (Y: yürüyerek, S: servisle, O: otobüsle):\n\nY, S, Y, O, Y, S, S, Y, O, Y, S, Y, Y, O, S\n\nYürüyerek gelen öğrenciler, otobüsle gelenlerden kaç fazladır?",
+     "o": [
+      "2",
+      "3",
+      "7",
+      "5",
+      "4"
+     ],
+     "a": 4,
+     "e": "Liste tek tek sayılır: Y harfi 7 kez, S harfi 5 kez, O harfi 3 kez geçer; toplam 7 + 5 + 3 = 15 olduğundan sayım doğrudur. Yürüyerek gelenler otobüsle gelenlerden 7 − 3 = 4 fazladır (cevap 4). 2 sonucu, servisle gelenleri (5) otobüsle gelenlerle karıştırmaktan gelir. Uzun listelerde çetele tutmak sayım hatalarını önler.",
+     "l": 3,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (çetele ve sıklık tablosu)"
+    },
+    {
+     "q": "Bir sınıfın en sevdiği meyveler tabloda şöyledir: elma 8, armut 5, muz 6, kiraz 3. Bu tablodan çizilen sütun grafiğinde sütunların gösterdiği değerler ise şöyledir: elma 8, armut 6, muz 6, kiraz 3. Grafikte hangi sütun yanlış çizilmiştir?",
+     "o": [
+      "Elma",
+      "Muz",
+      "Armut",
+      "Kiraz",
+      "Hiçbiri"
+     ],
+     "a": 2,
+     "e": "Tablodaki her değer grafikteki sütunla karşılaştırılır. Elma 8 ve 8, muz 6 ve 6, kiraz 3 ve 3'tür; bunlar doğrudur. Armut tabloda 5 iken grafikte 6 olarak çizilmiştir; armut sütunu yanlıştır. Muz ile armut sütunlarının grafikte aynı boyda görünmesi bir ipucudur, çünkü tabloda bu iki meyvenin sayıları farklıdır.",
+     "l": 2,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (sütun grafiği oluşturma ve okuma)"
+    },
+    {
+     "q": "Bir sınıfta öğrencilerin en sevdiği kitap türü sorulmuş ve sonuçlar tabloya yazılmıştır.\n\n| Kitap türü | Öğrenci sayısı |\n|---|---|\n| Masal | 9 |\n| Macera | 12 |\n| Bilim | 6 |\n| Şiir | 3 |\n\nBu tabloya göre aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Masalı seçenler, macerayı seçenlerden fazladır.",
+      "Macerayı seçenler, şiiri seçenlerin 4 katıdır.",
+      "Bilimi seçenler, şiiri seçenlerin 3 katıdır.",
+      "Ankete 27 öğrenci katılmıştır.",
+      "En az seçilen tür bilimdir."
+     ],
+     "a": 1,
+     "e": "Macerayı 12, şiiri 3 öğrenci seçmiştir; 3 · 4 = 12 olduğundan macerayı seçenler şiiri seçenlerin 4 katıdır. Masal (9) macera (12) sayısından azdır. Bilim (6) şiirin 2 katıdır, 3 katı değildir. Katılan öğrenci sayısı 9 + 12 + 6 + 3 = 30'dur. En az seçilen tür bilim değil şiirdir (3).",
+     "l": 2,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (verileri yorumlama ve veriye dayalı karar verme)"
+    },
+    {
+     "q": "Bir sınıfta öğrencilerin en sevdiği kitap türleri masal 9, macera 12, bilim 6, şiir 3 olarak tabloya yazılmıştır. Aşağıdaki bilgilerden hangisi bu tabloya bakarak öğrenilemez?",
+     "o": [
+      "Macerayı seçen öğrenci sayısı",
+      "En çok seçilen kitap türü",
+      "Ankete katılan öğrenci sayısı",
+      "Bilimi seçenlerle şiiri seçenlerin toplamı",
+      "Masalı seçen öğrencilerin kaçının kız olduğu"
+     ],
+     "a": 4,
+     "e": "Tabloda yalnız kitap türleri ve her türü seçen öğrenci sayısı vardır. Macera sayısı (12), en çok seçilen tür (macera), katılan öğrenci sayısı (30) ve bilim ile şiirin toplamı (9) tablodan bulunabilir. Ancak tabloda öğrencilerin kız ya da erkek olduğu yazmaz; masalı seçenlerin kaçının kız olduğu bu verilerle öğrenilemez. Tabloda olmayan bilgiyle yorum yapılmaz.",
+     "l": 3,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (verileri yorumlama ve veriye dayalı karar verme)"
+    },
+    {
+     "q": "İki şubenin öğrenci sayıları tabloda verilmiştir.\n\n| Şube | Kız | Erkek |\n|---|---|---|\n| 5-A | 14 | 12 |\n| 5-B | 11 | 15 |\n\nİki şubedeki erkek öğrencilerin toplamı, kız öğrencilerin toplamından kaç fazladır?",
+     "o": [
+      "2",
+      "1",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 0,
+     "e": "Kızların toplamı 14 + 11 = 25, erkeklerin toplamı 12 + 15 = 27'dir. Erkekler kızlardan 27 − 25 = 2 fazladır (cevap 2). 5-A'da kızlar 2 fazla, 5-B'de erkekler 4 fazladır; yalnız bir şubeye bakarak cevap vermek yanlış olur. İki şubenin sayıları önce toplanmalı, sonra karşılaştırılmalıdır.",
+     "l": 2,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (çetele ve sıklık tablosu)"
+    },
+    {
+     "q": "Bir sütun grafiğinin dikey ekseninde sayılar 0, 2, 4, 6, 8, 10 şeklinde yazılmıştır. 'Kırmızı' sütununun üst ucu 6 ile 8 çizgilerinin tam ortasındadır. Kırmızıyı seçen öğrenci sayısı kaçtır?",
+     "o": [
+      "7",
+      "6",
+      "8",
+      "13",
+      "14"
+     ],
+     "a": 0,
+     "e": "Dikey eksen ikişer ikişer artmaktadır. 6 ile 8'in tam ortası 7'dir; sütunun ucu bu noktada olduğu için kırmızıyı seçen 7 öğrenci vardır (cevap 7). 6 ya da 8 demek sütunun ucunu bir alt ya da üst çizgiye yuvarlamaktır. 14 ise çizgi sayısını ikiyle çarpmak gibi yanlış bir hesaptan gelir. Ölçek ikişer artıyorsa iki çizgi arasının ortası tek sayıdır.",
+     "l": 2,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (sütun grafiği oluşturma ve okuma)"
+    },
+    {
+     "q": "Okul kantininde üç günde satılan ürünlerin sayıları tabloda verilmiştir.\n\n| Gün | Tost | Simit | Poğaça |\n|---|---|---|---|\n| Pazartesi | 12 | 15 | 9 |\n| Salı | 14 | 10 | 13 |\n| Çarşamba | 10 | 13 | 17 |\n\nÜç günde toplam en çok satılan ürün hangisidir?",
+     "o": [
+      "Tost",
+      "Poğaça",
+      "Simit",
+      "Tost ve Simit",
+      "Üçü eşit satılmıştır."
+     ],
+     "a": 1,
+     "e": "Her ürünün üç günlük toplamı bulunur: tost 12 + 14 + 10 = 36, simit 15 + 10 + 13 = 38, poğaça 9 + 13 + 17 = 39. En çok satılan ürün poğaçadır. Pazartesi en çok simit, salı en çok tost satılmıştır; tek bir güne bakarak karar vermek yanlış olur. Toplamlar birbirine yakın olduğu için dikkatli toplama gerekir.",
+     "l": 3,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (verileri yorumlama ve veriye dayalı karar verme)"
+    },
+    {
+     "q": "Bir sütun grafiğinin yatay ekseninde genellikle ne yazılır?",
+     "o": [
+      "Veri gruplarının (seçeneklerin) adları",
+      "Grafiğin başlığı",
+      "Toplam öğrenci sayısı",
+      "Araştırmayı yapan kişinin adı",
+      "Tarih ve saat"
+     ],
+     "a": 0,
+     "e": "Dikey sütun grafiğinde yatay eksene veri gruplarının adları yazılır: meyveler, renkler, sporlar gibi. Dikey eksen ise her gruptaki sayıyı (sıklığı) gösterir. Grafiğin başlığı eksende değil grafiğin üstünde yer alır. Toplam öğrenci sayısı ve araştırmacının adı eksene yazılmaz; tarih ve saat ise ancak zamana göre yapılan özel grafiklerde kullanılabilir.",
+     "l": 1,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (sütun grafiği oluşturma ve okuma)"
+    },
+    {
+     "q": "Bir sütun grafiğinde 'Elma' ve 'Muz' sütunları aynı uzunluktadır. Bu durum aşağıdakilerden hangisini gösterir?",
+     "o": [
+      "Elmayı seçenler daha fazladır.",
+      "Muzu seçenler daha fazladır.",
+      "Elma ve muz en çok seçilen meyvelerdir.",
+      "Elmayı ve muzu seçen öğrenci sayıları eşittir.",
+      "Grafik yanlış çizilmiştir."
+     ],
+     "a": 3,
+     "e": "Sütun grafiğinde her sütunun uzunluğu o grubu seçenlerin sayısını gösterir. İki sütunun aynı uzunlukta olması, iki grubu seçenlerin sayısının eşit olduğu anlamına gelir. Bu durumda biri diğerinden fazla olamaz. Eşit sütunların en uzun sütunlar olduğu söylenemez, çünkü diğer sütunları bilmiyoruz. Eşitlik bir hata değildir; iki grubun sayısı gerçekten aynı olabilir.",
+     "l": 1,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (sütun grafiği oluşturma ve okuma)"
+    },
+    {
+     "q": "Bir anket sorusuna verilen cevaplar sıklık tablosunda şöyledir: 'Evet' 13, 'Hayır' 8, 'Kararsızım' 4. Her kişi yalnız bir cevap verdiğine göre bu soru kaç kişiye sorulmuştur?",
+     "o": [
+      "21",
+      "23",
+      "24",
+      "25",
+      "26"
+     ],
+     "a": 3,
+     "e": "Her kişi bir cevap verdiği için cevapların sayıları toplanarak soru sorulan kişi sayısı bulunur: 13 + 8 + 4 = 25 kişi (cevap 25). 21, 'Kararsızım' diyenleri saymayıp yalnız 13 + 8 almaktır; kararsız olanlar da soruyu cevaplamıştır. Sıklık tablosundaki sayıların toplamı, verinin toplandığı kişi sayısına eşittir.",
+     "l": 1,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (çetele ve sıklık tablosu)"
+    },
+    {
+     "q": "Bir sınıf başkanlığı seçiminde oylar şöyledir: Ece 11, Kaan 9, Su 7, Ali 3. Diğer adayların oyları değişmeden Kaan'ın seçimi tek başına kazanabilmesi için en az kaç oy daha alması gerekir?",
+     "o": [
+      "1",
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "a": 1,
+     "e": "Kaan'ın tek başına kazanması için oyu Ece'nin oyundan (11) fazla olmalıdır, yani en az 12 oy almalıdır. Kaan'ın 9 oyu olduğundan 12 − 9 = 3 oy daha alması gerekir (cevap 3). 2 oy alırsa oyu 11 olur ve Ece ile berabere kalır; tek başına kazanamaz. 'Geçmek' için eşitlik yetmez, en az 1 fazla olmak gerekir.",
+     "l": 3,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (verileri yorumlama ve veriye dayalı karar verme)"
+    },
+    {
+     "q": "Yağmur, sınıfındaki 28 öğrencinin hepsine en sevdiği dersi sormuştur. Ancak sıklık tablosundaki sayıların toplamı 27 çıkmıştır. Bunun nedeni aşağıdakilerden hangisi olabilir?",
+     "o": [
+      "Bir öğrencinin cevabı tabloya yazılmamıştır.",
+      "Bir öğrenci iki ders seçmiştir.",
+      "Sınıfta 30 öğrenci vardır.",
+      "Tabloya bir öğrenci fazladan yazılmıştır.",
+      "Sütun grafiği yanlış çizilmiştir."
+     ],
+     "a": 0,
+     "e": "28 öğrenciye sorulmuş ve her öğrenci bir ders söylemişse tablodaki sayıların toplamı 28 olmalıdır. Toplamın 27 çıkması bir cevabın eksik yazıldığını gösterir. Bir öğrencinin iki ders seçmesi ya da fazladan yazılan bir öğrenci toplamı artırırdı, azaltmazdı. Sütun grafiği tablodan sonra çizilir; tablodaki eksikliğin nedeni olamaz.",
+     "l": 3,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (araştırma sorusu ve veri toplama)"
+    },
+    {
+     "q": "5-A ve 5-B şubelerinin en sevdiği oyunlar iki ayrı sütun grafiğinde gösterilmiştir. 5-A'nın grafiğinde her çizgi 2 öğrenciyi, 5-B'nin grafiğinde her çizgi 5 öğrenciyi göstermektedir. Her iki grafikte de 'Saklambaç' sütunu 4. çizgiye kadar uzanmaktadır. Saklambacı seçenler hangi şubede kaç kişi fazladır?",
+     "o": [
+      "Eşittirler.",
+      "5-A'da 3 kişi fazla",
+      "5-B'de 3 kişi fazla",
+      "5-B'de 12 kişi fazla",
+      "5-A'da 12 kişi fazla"
+     ],
+     "a": 3,
+     "e": "5-A'da sütun 4 çizgi ve her çizgi 2 öğrenci olduğundan 4 · 2 = 8 öğrenci; 5-B'de 4 · 5 = 20 öğrenci saklambacı seçmiştir. 5-B'de 20 − 8 = 12 kişi fazladır. Sütunlar aynı boyda göründüğü için 'eşittirler' demek, iki grafiğin ölçeklerinin farklı olduğunu gözden kaçırmaktır. 3 ise ölçeklerin farkıdır (5 − 2), öğrenci farkı değildir.",
+     "l": 3,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (sütun grafiği oluşturma ve okuma)"
+    },
+    {
+     "q": "Bir sütun grafiği yatay çizildiğinde (sütunlar soldan sağa uzandığında) her gruptaki öğrenci sayısı hangi eksende okunur?",
+     "o": [
+      "Dikey eksende",
+      "Grafiğin altındaki tarihte",
+      "Grafiğin başlığında",
+      "Yatay eksende",
+      "Sütunların renginde"
+     ],
+     "a": 3,
+     "e": "Yatay sütun grafiğinde sütunlar soldan sağa uzanır; grup adları dikey eksende, sayılar (sıklıklar) yatay eksende yazılır. Her sütunun ucunun yatay eksende hangi sayıya geldiğine bakılarak öğrenci sayısı okunur. Dikey eksen bu grafikte grupların adlarını gösterir. Başlık grafiğin neyle ilgili olduğunu söyler, sayıları vermez; renkler ise yalnız sütunları ayırmaya yarar.",
+     "l": 2,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (sütun grafiği oluşturma ve okuma)"
+    },
+    {
+     "q": "Bir dondurmacıda bir günde satılan dondurmalar şöyledir: çikolatalı 18, vanilyalı 11, çilekli 15, limonlu 7. En çok satılan dondurma ile en az satılan dondurmanın sayılarının toplamı kaçtır?",
+     "o": [
+      "22",
+      "26",
+      "25",
+      "29",
+      "33"
+     ],
+     "a": 2,
+     "e": "En çok satılan çikolatalı dondurmadır (18), en az satılan limonlu dondurmadır (7). Toplamları 18 + 7 = 25'tir (cevap 25). 33, çikolatalı ile çilekliyi (18 + 15) toplamaktan gelir; çilekli en az satılan değildir. 11 yerine 7'yi doğru seçmek için bütün sayılar karşılaştırılmalıdır.",
+     "l": 1,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (verileri yorumlama ve veriye dayalı karar verme)"
+    },
+    {
+     "q": "40 öğrencinin en sevdiği spor şöyledir: futbol 20, voleybol 10, basketbol 6, tenis 4. Buna göre aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Öğrencilerin yarısı futbolu seçmiştir.",
+      "Voleybolu seçenler, futbolu seçenlerin yarısıdır.",
+      "Basketbolu seçenler, tenisi seçenlerin 2 katıdır.",
+      "Tenisi seçenler, voleybolu seçenlerden 6 kişi azdır.",
+      "Basketbolu ve tenisi seçenlerin toplamı voleybolu seçenlere eşittir."
+     ],
+     "a": 2,
+     "e": "40'ın yarısı 20 olduğundan öğrencilerin yarısı futbolu seçmiştir. 20'nin yarısı 10 olduğundan voleybol futbolun yarısıdır. Basketbol ve tenis 6 + 4 = 10, voleybola eşittir. Tenis (4), voleyboldan (10) 6 kişi azdır. Basketbol 6, tenis 4'tür; 4'ün 2 katı 8 olduğundan basketbolu seçenler tenisi seçenlerin 2 katı değildir. Yanlış olan ifade budur.",
+     "l": 2,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (verileri yorumlama ve veriye dayalı karar verme)"
+    },
+    {
+     "q": "Bir sınıftaki 36 öğrencinin en sevdiği mevsimi gösteren sütun grafiğinde ilkbahar 10, yaz 11, sonbahar 8 öğrencidir. Kış sütunu silinmiştir. Kış sütunu, en uzun sütundan kaç öğrenci kısadır?",
+     "o": [
+      "3",
+      "5",
+      "4",
+      "7",
+      "8"
+     ],
+     "a": 2,
+     "e": "Kışı seçenler 36 − (10 + 11 + 8) = 36 − 29 = 7 öğrencidir. En uzun sütun yazı gösterir (11). Kış sütunu bundan 11 − 7 = 4 öğrenci kısadır (cevap 4). 7, kışı seçenlerin sayısıdır; soru fark istediği için eksik cevaptır. Önce eksik değeri bulmak, sonra en uzun sütunla karşılaştırmak gerekir.",
+     "l": 3,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (sütun grafiği oluşturma ve okuma)"
+    },
+    {
+     "q": "Can, bir sütun grafiği çizmiştir ancak dikey ekseni 0'dan değil 20'den başlatmıştır. Grafikte A ürünü 22, B ürünü 24 olarak gösterilmiş ve B sütunu A sütununun 2 katı uzunlukta görünmektedir. Gerçekte B ürünü, A ürününden kaç fazladır?",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "22",
+      "24"
+     ],
+     "a": 1,
+     "e": "Gerçek değerler A için 22, B için 24'tür; fark 24 − 22 = 2'dir (cevap 2). Eksen 20'den başladığı için grafikte A sütunu 2, B sütunu 4 birim uzunluğunda görünür ve B, A'nın iki katıymış gibi algılanır. Bu bir görüntü yanılgısıdır. Sütun grafiğinde eksenin 0'dan başlaması, sütunların doğru karşılaştırılması için önemlidir.",
+     "l": 3,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (sütun grafiği oluşturma ve okuma)"
+    },
+    {
+     "q": "Bir tablodaki değerler sütun grafiğine aktarılacaktır: kalem 12, silgi 8, defter 16. Grafikte her kare 4 ürünü gösterecektir. Üç sütun için toplam kaç kare boyanır?",
+     "o": [
+      "6",
+      "8",
+      "9",
+      "12",
+      "36"
+     ],
+     "a": 2,
+     "e": "Her sütunun kare sayısı değer 4'e bölünerek bulunur: kalem 12 ÷ 4 = 3, silgi 8 ÷ 4 = 2, defter 16 ÷ 4 = 4 kare. Toplam 3 + 2 + 4 = 9 kare boyanır (cevap 9). 36, ürünlerin toplamıdır; kare sayısı değildir. 8 ise bir sütunu eksik hesaplamaktan gelir. Toplam ürün sayısını 4'e bölerek de (36 ÷ 4 = 9) aynı sonuca ulaşılır.",
+     "l": 3,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (sütun grafiği oluşturma ve okuma)"
+    },
+    {
+     "q": "Sınıf kütüphanesinde 14 masal, 9 bilim ve 7 tarih kitabı vardır. Bu bilgiler bir sıklık tablosuna yazılırsa tablodaki sayıların toplamı kaç olur?",
+     "o": [
+      "23",
+      "28",
+      "35",
+      "32",
+      "30"
+     ],
+     "a": 4,
+     "e": "Sıklık tablosuna her kitap türü ve o türdeki kitap sayısı yazılır. Tablodaki sayıların toplamı kütüphanedeki bütün kitapların sayısıdır: 14 + 9 + 7 = 30 (cevap 30). 23, tarih kitaplarını eklemeyi unutup 14 + 9 almaktır. Tabloda her veri bir kez yer almalıdır; hiçbir tür atlanmamalı ya da iki kez yazılmamalıdır.",
+     "l": 1,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (çetele ve sıklık tablosu)"
+    },
+    {
+     "q": "Bir sınıfta en sevilen rengi gösteren tabloda kırmızı 15, mavi 8 ve yeşil sayısı silinmiş olarak verilmiştir. Mavi ve yeşili seçenlerin toplamı kırmızıyı seçenlere eşittir. Yeşili seçen kaç öğrenci vardır?",
+     "o": [
+      "5",
+      "7",
+      "6",
+      "8",
+      "9"
+     ],
+     "a": 1,
+     "e": "Mavi ve yeşilin toplamı kırmızıya, yani 15'e eşittir. Mavi 8 olduğuna göre yeşil 15 − 8 = 7 öğrencidir (cevap 7). Kontrol: 8 + 7 = 15 ✓. 8 cevabı yeşilin maviyle eşit olduğunu varsaymaktır; soruda böyle bir bilgi yoktur. Eksik değer sorularında verilen eşitlik dikkatle kurulmalıdır.",
+     "l": 2,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (çetele ve sıklık tablosu)"
+    },
+    {
+     "q": "Bir sınıftaki 32 öğrencinin her biri bir kulübe yazılmıştır. Robotik kulübünde 4, drama kulübünde 8 öğrenci vardır. Satranç kulübündeki öğrenci sayısı robotiktekinin 2 katıdır. Geri kalan öğrenciler müzik kulübündedir. Müzik kulübünde kaç öğrenci vardır?",
+     "o": [
+      "8",
+      "10",
+      "12",
+      "14",
+      "16"
+     ],
+     "a": 2,
+     "e": "Satranç kulübünde 4 · 2 = 8 öğrenci vardır. Robotik, drama ve satrançtaki öğrenciler 4 + 8 + 8 = 20'dir. Müzik kulübünde 32 − 20 = 12 öğrenci vardır (cevap 12). 16 sonucu, satrancı hesaba katmadan 32 − 4 − 8 − 4 gibi yanlış çıkarma yapmaktan gelir. Çok adımlı sorularda önce bilinmeyen kulübü hesaplayıp sonra toplamdan çıkarmak gerekir.",
+     "l": 3,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (çetele ve sıklık tablosu)"
+    },
+    {
+     "q": "Bir ankette 'En sevdiğin meyve hangisidir?' sorusu için yalnız 'elma' ve 'armut' seçenekleri verilmiştir. Bu ankete aşağıdakilerden hangisinin eklenmesi daha doğru sonuç almayı sağlar?",
+     "o": [
+      "'Diğer' seçeneği",
+      "Daha büyük bir başlık",
+      "Anketi dolduranların adları",
+      "Bir sütun grafiği",
+      "Seçeneklerin renkleri"
+     ],
+     "a": 0,
+     "e": "Yalnız iki seçenek verilirse muz ya da çilek seven bir öğrenci kendi cevabını işaretleyemez ve sevmediği bir meyveyi seçmek zorunda kalır; sonuçlar gerçeği göstermez. 'Diğer' seçeneği eklenirse her öğrenci doğru cevabını verebilir. Başlık, isimler ve renkler cevapların doğruluğunu değiştirmez. Sütun grafiği veriler toplandıktan sonra çizilir.",
+     "l": 2,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (araştırma sorusu ve veri toplama)"
+    },
+    {
+     "q": "Bir kitap fuarında beş günde satılan kitap sayıları şöyledir: pazartesi 25, salı 30, çarşamba 20, perşembe 35, cuma 40. Satışın bir önceki güne göre arttığı kaç gün vardır?",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "3",
+      "5"
+     ],
+     "a": 3,
+     "e": "Her gün bir önceki günle karşılaştırılır: salı 30 > 25 (arttı), çarşamba 20 < 30 (azaldı), perşembe 35 > 20 (arttı), cuma 40 > 35 (arttı). Satışın arttığı günler salı, perşembe ve cumadır; sayıları 3'tür (cevap 3). Pazartesinden önce bir gün verilmediği için pazartesi karşılaştırılamaz. 4 cevabı, pazartesiyi de saymaktan gelir.",
+     "l": 2,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (verileri yorumlama ve veriye dayalı karar verme)"
+    },
+    {
+     "q": "Bir tabloda A 6, B 10, C 4 öğrenci olarak verilmiştir. Bu veriler her karenin 2 öğrenciyi gösterdiği bir sütun grafiğine aktarılacaktır. A, B ve C sütunları sırasıyla kaç kare uzunluğunda olmalıdır?",
+     "o": [
+      "3, 5, 2",
+      "6, 10, 4",
+      "2, 5, 3",
+      "3, 4, 2",
+      "4, 5, 2"
+     ],
+     "a": 0,
+     "e": "Her kare 2 öğrenciyi gösterdiğinden öğrenci sayıları 2'ye bölünür: A için 6 ÷ 2 = 3, B için 10 ÷ 2 = 5, C için 4 ÷ 2 = 2 kare. Doğru sıralama 3, 5, 2'dir. 6, 10, 4 sonucu her karenin 1 öğrenci olduğunu sanmaktır. 2, 5, 3 ise doğru sayıları yanlış sütunlara yerleştirmektir; sıralama tablodaki sıraya uymalıdır.",
+     "l": 2,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (sütun grafiği oluşturma ve okuma)"
+    },
+    {
+     "q": "Okul bahçesine dikilecek fidan türü için iki şubede oylama yapılmıştır.\n\n| Fidan | 5-A | 5-B |\n|---|---|---|\n| Çam | 6 | 9 |\n| Çınar | 10 | 3 |\n| Ihlamur | 7 | 10 |\n\nİki şubenin oyları birlikte sayıldığında hangi fidan seçilir?",
+     "o": [
+      "Çam",
+      "Çınar",
+      "Çınar ve Ihlamur berabere",
+      "Çam ve Ihlamur berabere",
+      "Ihlamur"
+     ],
+     "a": 4,
+     "e": "İki şubenin oyları toplanır: çam 6 + 9 = 15, çınar 10 + 3 = 13, ıhlamur 7 + 10 = 17. En çok oyu ıhlamur aldığı için ıhlamur seçilir. 5-A'da en çok oyu çınar almıştır (10); yalnız bir şubeye bakmak yanlış karar verdirir. Çam ile ıhlamurun toplamları da eşit değildir (15 ve 17).",
+     "l": 3,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (verileri yorumlama ve veriye dayalı karar verme)"
+    },
+    {
+     "q": "Grafiğe başlık yazmanın en önemli nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Grafiği daha renkli yapmak",
+      "Grafiğin neyi gösterdiğini anlatmak",
+      "Sütunları uzatmak",
+      "Verilerin sayısını artırmak",
+      "Eksenleri kaldırmak"
+     ],
+     "a": 1,
+     "e": "Başlık, grafiğe bakan kişiye grafiğin hangi konuyla ilgili olduğunu söyler; örneğin '5-A Sınıfının En Sevdiği Meyveler'. Başlık olmadan sayıların neyi gösterdiği anlaşılmaz. Başlık grafiğin rengini, sütunların boyunu ya da veri sayısını değiştirmez. Eksenler de grafiğin gerekli parçalarıdır; başlık onların yerine geçmez.",
+     "l": 1,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (sütun grafiği oluşturma ve okuma)"
+    },
+    {
+     "q": "Üç arkadaşın bir ayda okuduğu kitap sayıları tabloda verilmiştir: Ayşe 4, Mert 12, Deniz 8. Mert'in okuduğu kitap sayısı, Ayşe'nin okuduğu kitap sayısının kaç katıdır?",
+     "o": [
+      "2",
+      "8",
+      "4",
+      "3",
+      "16"
+     ],
+     "a": 3,
+     "e": "Mert 12, Ayşe 4 kitap okumuştur. 4 · 3 = 12 olduğundan Mert, Ayşe'nin 3 katı kitap okumuştur (cevap 3). 8 sonucu, kat yerine farkı (12 − 4) hesaplamaktır. 'Kaç katı' sorusunda bölme yapılır: 12 ÷ 4 = 3. 'Kaç fazla' sorusunda ise çıkarma yapılır; iki soru türü karıştırılmamalıdır.",
+     "l": 1,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (verileri yorumlama ve veriye dayalı karar verme)"
+    },
+    {
+     "q": "Ece, 20 gün boyunca her sabah havayı gözlemleyip not almıştır (G: güneşli, B: bulutlu, Y: yağmurlu):\n\nG, B, G, Y, B, G, B, Y, G, G, B, Y, B, G, Y, B, G, Y, B, G\n\nGüneşli günlerin sayısı, yağmurlu günlerin sayısından kaç fazladır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "e": "Notlar tek tek sayılır: G 8 kez, B 7 kez, Y 5 kez geçer. Toplam 8 + 7 + 5 = 20 olduğundan sayım doğrudur. Güneşli günler yağmurlu günlerden 8 − 5 = 3 fazladır (cevap 3). 1 sonucu, bulutlu günleri (7) güneşli sanıp 7 − 5 yapmaktan ya da sayımı eksik yapmaktan gelir. Uzun listeleri önce çeteleye aktarmak hatayı azaltır.",
+     "l": 3,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (çetele ve sıklık tablosu)"
+    },
+    {
+     "q": "Bir sütun grafiğinde her karenin kaç öğrenciyi gösterdiği yazılmamıştır. 3 karelik 'Resim' sütununun 12 öğrenciyi gösterdiği bilinmektedir. 7 karelik 'Spor' sütunu kaç öğrenciyi gösterir?",
+     "o": [
+      "21",
+      "28",
+      "24",
+      "32",
+      "35"
+     ],
+     "a": 1,
+     "e": "Önce bir karenin kaç öğrenciyi gösterdiği bulunur: 12 ÷ 3 = 4 öğrenci. Spor sütunu 7 kare olduğundan 7 · 4 = 28 öğrenciyi gösterir (cevap 28). 21, her karenin 3 öğrenci olduğunu sanmaktan gelir (7 · 3). 35 ise her kareyi 5 öğrenci kabul etmektir. Ölçek verilmediğinde, değeri bilinen bir sütundan bir karenin değeri hesaplanır.",
+     "l": 3,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (sütun grafiği oluşturma ve okuma)"
+    },
+    {
+     "q": "Bir sınıfta gezi yeri için oylama yapılmaktadır. Şu ana kadar müze 9, park 8, hayvanat bahçesi 7 oy almıştır. Henüz oy kullanmayan 6 öğrencinin hepsi parkı seçerse sonuç ne olur?",
+     "o": [
+      "Müze 1 oy farkla kazanır.",
+      "Hayvanat bahçesi kazanır.",
+      "Park 6 oy farkla kazanır.",
+      "Park ile müze berabere kalır.",
+      "Park 5 oy farkla kazanır."
+     ],
+     "a": 4,
+     "e": "6 öğrenci parkı seçerse parkın oyu 8 + 6 = 14 olur. Müzenin oyu 9, hayvanat bahçesinin oyu 7'de kalır. Park, en yakın rakibi müzeyi 14 − 9 = 5 oy farkla geçer. 6 oy farkı, yeni oyların sayısını fark sanmaktır; park başlangıçta müzeden 1 oy geride olduğu için fark 6 − 1 = 5'tir. Mevcut durumda müze önde olsa da sonuç yeni oylarla değişir.",
+     "l": 3,
+     "k": "MEB Türkiye Yüzyılı Maarif Modeli Ortaokul Matematik Dersi Öğretim Programı (2024), 5. sınıf İstatistiksel Araştırma Süreci teması (verileri yorumlama ve veriye dayalı karar verme)"
+    }
+   ]
+  },
+  {
    "id": "o5_mat_veri_olasilik",
    "title": "İstatistiksel Araştırma Süreci ve Veriden Olasılığa",
    "minutes": 9,
