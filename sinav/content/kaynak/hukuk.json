@@ -8275,7 +8275,7 @@
     ],
     [
      "Dava şartları ve dava türleri",
-     "Dava şartları; yargı yolunun caiz olması, görev, kesin yetki, taraf ve dava ehliyeti, hukuki yarar, derdestlik ve kesin hükmün bulunmaması gibi şartlardır; mahkeme bunları davanın her aşamasında kendiliğinden araştırır. Eda davasında davalının bir şey vermeye, yapmaya veya yapmamaya mahkûm edilmesi, tespit davasında bir hakkın veya hukuki ilişkinin varlığı ya da yokluğunun belirlenmesi, inşai (yenilik doğuran) davada ise yeni bir hukuki durum yaratılması (boşanma gibi) istenir. Alacağın miktarını tam ve kesin olarak belirleyemeyen davacı, asgari bir miktar göstererek belirsiz alacak davası açabilir."
+     "Dava şartları; yargı yolunun caiz olması, görev, kesin yetki, taraf ve dava ehliyeti, hukuki yarar, derdestlik ve kesin hükmün bulunmaması gibi şartlardır; mahkeme bunları davanın her aşamasında kendiliğinden araştırır. Eda davasında davalının bir şey vermeye, yapmaya veya yapmamaya mahkûm edilmesi, tespit davasında bir hakkın veya hukuki ilişkinin varlığı ya da yokluğunun belirlenmesi, inşai (yenilik doğuran) davada ise yeni bir hukuki durum yaratılması (boşanma gibi) istenir. Belirsiz alacak davası (HMK m. 107) 7589 sayılı Kanunla 2026'da kaldırılmıştır; alacağın bir kısmını dava eden davacı, kısmi davada talebini aynı davada bir defaya mahsus tahkikat sonuna kadar artırabilir (HMK m. 109/4)."
     ],
     [
      "Yargılamaya hâkim ilkeler",
@@ -8531,17 +8531,18 @@
      "l": 2
     },
     {
-     "q": "İş kazası sonucu uğradığı zararın tam miktarını dava açarken belirleyemeyen işçinin asgari bir miktar göstererek açabileceği dava hangisidir?",
+     "q": "7589 sayılı Kanunla 2026'da yapılan değişiklikten sonra, iş kazası nedeniyle uğradığı zararın yalnız bir kısmını dava eden işçinin talebini aynı davada artırmasıyla ilgili aşağıdakilerden hangisi doğrudur?",
      "o": [
-      "Topluluk davası",
-      "İnşai dava",
-      "Seçimlik dava",
-      "Tespit davası",
-      "Belirsiz alacak davası"
+      "Talep, iddianın genişletilmesi yasağına tabi olmaksızın bir defaya mahsus tahkikatın sonuna kadar artırılabilir.",
+      "Talep ancak karşı tarafın açık muvafakatiyle artırılabilir.",
+      "Talep yalnızca belirsiz alacak davası açılmışsa artırılabilir.",
+      "Talep istinaf aşamasında sınırsız olarak artırılabilir.",
+      "Kısmi davada talep hiçbir şekilde artırılamaz."
      ],
-     "a": 4,
-     "e": "HMK'ya göre alacağın miktarını tam ve kesin olarak belirlemesi kendisinden beklenemeyen veya imkânsız olan davacı, asgari bir miktar veya değer belirterek belirsiz alacak davası açabilir.",
-     "l": 2
+     "a": 0,
+     "e": "HMK m. 109/4 (7589 sayılı Kanunla eklendi) uyarınca alacağın bir kısmının dava edildiği durumlarda talep, aynı davada bir defaya mahsus ve iddianın genişletilmesi yasağına tabi olmaksızın tahkikatın sona ermesine kadar artırılabilir; artırılan kısım bakımından zamanaşımı dava tarihinden kesilmiş sayılır. Belirsiz alacak davasını düzenleyen m. 107 aynı Kanunla mülga olmuştur.",
+     "l": 2,
+     "k": "HMK m. 109/4, m. 107 (mülga)"
     },
     {
      "q": "Davacı 50.000 TL tazminat istemiştir; mahkeme yargılama sonunda davacının 70.000 TL zararı olduğunu tespit etmiştir. Hâkim ne yapmalıdır?",

@@ -15,14 +15,34 @@ import 'matematik_6.g.dart';
 import 'turkce_6.g.dart';
 import 'fen_6.g.dart';
 import 'sosyal_6.g.dart';
+import 'turkce_7.g.dart';
+import 'matematik_7.g.dart';
+import 'fen_7.g.dart';
+import 'sosyal_7.g.dart';
+import 'iktisat.g.dart';
+import 'maliye.g.dart';
+import 'isletme.g.dart';
+import 'muhasebe.g.dart';
+import 'calisma_ekonomisi.g.dart';
+import 'istatistik.g.dart';
+import 'kamu_yonetimi.g.dart';
+import 'uluslararasi_iliskiler.g.dart';
+import 'hukuk_alan.g.dart';
 import 'matematik_ayt.g.dart';
 import 'edebiyat.g.dart';
 import 'fizik.g.dart';
+import 'fizik_ayt.g.dart';
 import 'kimya.g.dart';
+import 'kimya_ayt.g.dart';
 import 'biyoloji.g.dart';
+import 'biyoloji_ayt.g.dart';
+import 'tarih_ayt.g.dart';
+import 'cografya_ayt.g.dart';
 import 'fen.g.dart';
 import 'inkilap.g.dart';
 import 'din.g.dart';
+import 'din_lise.g.dart';
+import 'din_ayt.g.dart';
 import 'kolluk.g.dart';
 import 'kmev_teskilat.g.dart';
 import 'kmev_yonetmelik.g.dart';
@@ -37,6 +57,20 @@ import 'misyon.g.dart';
 import 'mulakat.g.dart';
 import 'hukuk.g.dart';
 import 'tip_temel.g.dart';
+import 'tus_anatomi.g.dart';
+import 'tus_histoloji_embriyoloji.g.dart';
+import 'tus_fizyoloji.g.dart';
+import 'tus_biyokimya.g.dart';
+import 'tus_mikrobiyoloji.g.dart';
+import 'tus_patoloji.g.dart';
+import 'tus_farmakoloji.g.dart';
+import 'tus_dahiliye.g.dart';
+import 'tus_pediatri.g.dart';
+import 'tus_cerrahi.g.dart';
+import 'tus_kucuk_stajlar.g.dart';
+import 'tus_kadin_dogum.g.dart';
+import 'dus_temel.g.dart';
+import 'dus_klinik.g.dart';
 import 'grammar.g.dart';
 import 'vocabulary.g.dart';
 import 'reading.g.dart';
@@ -224,14 +258,34 @@ const allSubjects = <Subject>[
   subject_turkce_6,
   subject_fen_6,
   subject_sosyal_6,
+  subject_turkce_7,
+  subject_matematik_7,
+  subject_fen_7,
+  subject_sosyal_7,
+  subject_iktisat,
+  subject_maliye,
+  subject_isletme,
+  subject_muhasebe,
+  subject_calisma_ekonomisi,
+  subject_istatistik,
+  subject_kamu_yonetimi,
+  subject_uluslararasi_iliskiler,
+  subject_hukuk_alan,
   subject_matematik_ayt,
   subject_edebiyat,
   subject_fizik,
+  subject_fizik_ayt,
   subject_kimya,
+  subject_kimya_ayt,
   subject_biyoloji,
+  subject_biyoloji_ayt,
+  subject_tarih_ayt,
+  subject_cografya_ayt,
   subject_fen,
   subject_inkilap,
   subject_din,
+  subject_din_lise,
+  subject_din_ayt,
   subject_kolluk,
   subject_kmev_teskilat,
   subject_kmev_yonetmelik,
@@ -246,6 +300,20 @@ const allSubjects = <Subject>[
   subject_mulakat,
   subject_hukuk,
   subject_tip_temel,
+  subject_tus_anatomi,
+  subject_tus_histoloji_embriyoloji,
+  subject_tus_fizyoloji,
+  subject_tus_biyokimya,
+  subject_tus_mikrobiyoloji,
+  subject_tus_patoloji,
+  subject_tus_farmakoloji,
+  subject_tus_dahiliye,
+  subject_tus_pediatri,
+  subject_tus_cerrahi,
+  subject_tus_kucuk_stajlar,
+  subject_tus_kadin_dogum,
+  subject_dus_temel,
+  subject_dus_klinik,
   subject_grammar,
   subject_vocabulary,
   subject_reading,

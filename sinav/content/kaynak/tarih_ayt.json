@@ -1,0 +1,2885 @@
+{
+ "id": "tarih_ayt",
+ "name": "AYT Tarih (Çağdaş Türk ve Dünya)",
+ "color": "0xFFC2185B",
+ "topics": [
+  {
+   "id": "ayt_tar_sermaye_emek",
+   "title": "Sermaye ve Emek; Değişen Gündelik Hayat (19-20. yy)",
+   "minutes": 12,
+   "kaynak": "MEB Ortaöğretim Tarih Dersi Öğretim Programı (11. sınıf: Sermaye ve Emek; XIX. ve XX. Yüzyılda Değişen Gündelik Hayat üniteleri); ÖSYM YKS AYT Tarih-1 ve Tarih-2 kapsamı",
+   "summary": [
+    [
+     "Sanayi İnkılabı",
+     "18. yüzyılın ikinci yarısında İngiltere'de başladı. Kömür-demir kaynakları, sömürge ticaretinden gelen sermaye, çitleme hareketleriyle oluşan ucuz iş gücü ve geniş pazarlar etkili oldu. Buhar makinesi enerjiyi akarsudan bağımsızlaştırdı; fabrika, seri üretim ve sanayi kentleri doğdu."
+    ],
+    [
+     "Sanayileşmenin toplumsal sonuçları",
+     "Burjuvazi güçlendi, ücretli işçi sınıfı ortaya çıktı. Uzun iş günleri, çocuk emeği ve kötü konut koşulları makine kırıcılık, sendikalaşma, grev ve sosyalist düşünceyi doğurdu. Liberalizm (Adam Smith) serbest piyasayı, sosyalizm (Marx-Engels, 1848) toplumsal mülkiyeti savundu."
+    ],
+    [
+     "Sömürgecilikten emperyalizme",
+     "Sanayi ham madde, pazar ve sermaye yatırım alanı istedi. 19. yüzyıl sonunda Afrika Berlin Konferansı (1884-1885) kurallarıyla paylaşıldı; Çin Afyon Savaşları'yla açıldı. Süveyş Kanalı (1869) İngiltere'yi Mısır'a yöneltti; rekabet I. Dünya Savaşı'na giden bloklaşmayı besledi."
+    ],
+    [
+     "Osmanlı'nın geleneksel ekonomisi",
+     "Lonca düzeni gedik, narh ve ihtisap ile üretimi ve fiyatı denetledi; amaç bolluk, kalite ve gelenekti. Bu düzen rekabeti ve sermaye birikimini sınırladığı için Avrupa fabrika malları karşısında dayanıksız kaldı."
+    ],
+    [
+     "Serbest ticaret ve yerli üretim",
+     "1838 Balta Limanı Antlaşması ve ardından yapılan benzer antlaşmalarla tekeller kalktı, yabancı tüccar iç pazarda serbestleşti. Ucuz İngiliz kumaşı el tezgâhlarını kapattı; Osmanlı ham madde satan, mamul mal alan açık bir pazar oldu."
+    ],
+    [
+     "Sanayileşme çabaları",
+     "Feshane, Hereke, Zeytinburnu ve Bakırköy gibi devlet fabrikaları ağırlıkla ordu ve saray ihtiyacı için kuruldu. 1860'larda Islah-ı Sanayi Komisyonu esnafı şirketleşmeye özendirdi; 1913 Teşvik-i Sanayi Kanunu millî iktisat anlayışıyla yerli girişimciyi destekledi."
+    ],
+    [
+     "Borçlanma ve iflas",
+     "İç kaynaklar (tağşiş, esham, kaime, Galata bankerleri) yetmeyince 1854'te ilk dış borç alındı. Savaş, saray harcamaları ve verimsiz vergi düzeni borcu büyüttü; 1875 Ramazan Kararnamesi ile ödemeler yarıya indirildi (moratoryum)."
+    ],
+    [
+     "Düyun-ı Umumiye",
+     "1881 Muharrem Kararnamesi ile alacaklıların temsilcilerinden oluşan Düyun-ı Umumiye İdaresi kuruldu; tuz, tütün, ipek öşrü, damga ve alkollü içki gibi gelirleri doğrudan topladı. Kilometre garantilerine teminat oldu; mali bağımsızlık zedelendi, devlet içinde devlet sayıldı."
+    ],
+    [
+     "Nüfus hareketleri",
+     "Kırım, Kafkas, 93 Harbi ve Balkan Savaşları sonrasında büyük göç dalgaları Anadolu'ya yöneldi. 1860'ta Muhacirin Komisyonu kuruldu. Anadolu'da Müslüman nüfus oranı arttı, yeni yerleşimler kuruldu, milliyetçi duygu güçlendi."
+    ],
+    [
+     "Gündelik hayatta modernleşme",
+     "Şehremaneti (1855), Şirket-i Hayriye (1851), atlı tramvay (1871), Tünel (1875), telgraf, havagazı, fotoğraf, tiyatro, sinema, kıraathane ve saat kuleleri kent hayatını değiştirdi. Kız okulları ve Darülmuallimat (1870) kadını kamusal hayata yaklaştırdı; alafranga-alaturka ikiliği doğdu."
+    ]
+   ],
+   "mustKnow": [
+    "Sanayi İnkılabı İngiltere'de başladı: kömür-demir, sermaye, ucuz iş gücü (çitleme), pazar.",
+    "Buhar makinesi fabrikayı akarsudan kurtarıp kentlere taşıdı; sanayi kentleri ve işçi sınıfı doğdu.",
+    "Liberalizm: Adam Smith, Milletlerin Zenginliği (1776); sosyalizm: Komünist Manifesto (1848).",
+    "Emperyalizm = ham madde + pazar + sermaye yatırımı; Afrika Berlin Konferansı (1884-1885) ile paylaşıldı.",
+    "Lonca düzeni: gedik (dükkân hakkı), narh (azami fiyat), ihtisap (çarşı denetimi).",
+    "1838 Balta Limanı: tekeller kalktı, yabancı mal iç pazarı sardı, el tezgâhları kapandı.",
+    "Devlet fabrikaları (Feshane, Hereke vb.) ordu ve saray içindi; 1913 Teşvik-i Sanayi Kanunu millî iktisadın ürünüdür.",
+    "İlk dış borç 1854 (Kırım); 1875 Ramazan Kararnamesi = moratoryum; 1881 Muharrem Kararnamesi = Düyun-ı Umumiye.",
+    "Düyun-ı Umumiye tuz, tütün, ipek öşrü, damga, alkollü içki gelirlerini topladı; Reji (1883) tütün tekelidir.",
+    "Kilometre garantisi: demiryolu şirketinin gelir açığını devletin ödemesi.",
+    "1860 Muhacirin Komisyonu; göçler Anadolu'da Müslüman nüfus oranını artırdı.",
+    "Şirket-i Hayriye 1851, atlı tramvay 1871, Tünel 1875, Hicaz Demiryolu Medine 1908; Darülmuallimat 1870."
+   ],
+   "haps": [
+    {
+     "f": "Ramazan Kararnamesi ile Muharrem Kararnamesi farkı?",
+     "b": "Ramazan (1875): borç ödemeleri yarıya indirildi, fiilî iflas. Muharrem (1881): alacaklılarla uzlaşma, Düyun-ı Umumiye kuruldu.",
+     "hot": true
+    },
+    {
+     "f": "Osmanlı neden sanayileşemedi? (3 anahtar)",
+     "b": "Kapitülasyon + düşük gümrük (koruma yok), sermaye ve teknik eleman eksikliği, girişimci sınıf yokluğu.",
+     "hot": true
+    },
+    {
+     "f": "Gedik, narh, ihtisap",
+     "b": "Gedik: dükkân/meslek hakkı. Narh: devletin belirlediği azami fiyat. İhtisap: çarşı-pazar denetimi."
+    },
+    {
+     "f": "Düyun-ı Umumiye'nin topladığı gelirler",
+     "b": "Tuz, tütün, ipek öşrü, damga resmi, alkollü içkiler, balık avı (gümrük değil)."
+    },
+    {
+     "f": "Kilometre garantisi nedir?",
+     "b": "Demiryolu şirketinin kilometre başına geliri belli tutarın altında kalırsa farkı devletin ödemesi."
+    },
+    {
+     "f": "Emperyalizmin üç ekonomik hedefi",
+     "b": "Ham madde, pazar, birikmiş sermaye için yatırım alanı."
+    },
+    {
+     "f": "İstanbul ulaşım kronolojisi",
+     "b": "Şirket-i Hayriye 1851 → atlı tramvay 1871 → Tünel 1875 → elektrikli tramvay 1914."
+    },
+    {
+     "f": "Darülmuallimin mi, Darülmuallimat mı?",
+     "b": "Darülmuallimin (1848) erkek öğretmen; Darülmuallimat (1870) kız öğretmen okulu."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Sanayi İnkılabı'nın 18. yüzyılın ikinci yarısında ilk olarak İngiltere'de başlamasını kolaylaştıran etkenler arasında aşağıdakilerden hangisi gösterilemez?",
+     "o": [
+      "Zengin kömür ve demir yataklarına sahip olunması",
+      "Sömürge ve deniz ticaretinden büyük bir sermaye birikiminin sağlanması",
+      "Loncaların üretim ve fiyatlar üzerindeki denetiminin güçlenmesi",
+      "Çitleme hareketleriyle topraksız kalan köylülerin kentlere göç ederek ucuz iş gücü oluşturması",
+      "Geniş bir deniz ticaret ağı sayesinde mamul mallar için pazar bulunabilmesi"
+     ],
+     "a": 2,
+     "e": "İngiltere'de sanayileşmeyi kömür-demir kaynakları, sömürge ticaretinden gelen sermaye, çitlemeyle oluşan ucuz iş gücü ve geniş pazarlar hızlandırdı. Loncaların üretimi ve fiyatı denetlemesi ise serbest rekabeti ve büyük ölçekli fabrika üretimini engelleyen bir etkendir; İngiltere'de lonca gücü bu dönemde zaten zayıflamıştı. Bu nedenle sanayileşmeyi kolaylaştıran bir neden sayılamaz.",
+     "l": 1,
+     "k": "Sanayi İnkılabı'nın nedenleri (İngiltere)"
+    },
+    {
+     "q": "Buhar gücünün fabrikalarda yaygın olarak kullanılmaya başlanmasıyla sanayi tesislerinin kuruluş yerinde aşağıdaki değişikliklerden hangisi görülmüştür?",
+     "o": [
+      "Fabrikalar akarsu kenarına bağımlı olmaktan kurtularak kömür kaynaklarına ve pazarlara yakın kentlerde toplanmıştır.",
+      "Fabrikalar kırsal alana dağılmış ve ev tipi üretim yeniden yaygınlaşmıştır.",
+      "Üretim yeniden loncaların denetimine bırakılmıştır.",
+      "Fabrikaların yalnız devlet eliyle kurulması zorunlu hâle gelmiştir.",
+      "Sanayi tesisleri tamamen sömürgelere taşınmış ve Avrupa'da üretim durmuştur."
+     ],
+     "a": 0,
+     "e": "Su çarkıyla çalışan ilk fabrikalar akarsu kenarına kurulmak zorundaydı. Buhar makinesi enerjiyi kömürden sağladığı için fabrikalar kömür havzalarına, limanlara ve iş gücünün bulunduğu kentlere yerleşebildi; Manchester ve Birmingham gibi sanayi kentleri böyle büyüdü. Ev tipi üretimin yayılması ya da üretimin sömürgelere taşınması sanayileşmenin tersidir; İngiltere'de fabrikaları büyük ölçüde özel girişimciler kurmuştur.",
+     "l": 2,
+     "k": "Buhar makinesi; sanayi kentlerinin doğuşu"
+    },
+    {
+     "q": "İngiltere'de 16. yüzyıldan itibaren ortak kullanılan arazilerin çitlerle çevrilerek büyük çiftliklere ve otlaklara dönüştürülmesinin Sanayi İnkılabı'na en önemli katkısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kırsal nüfusun artmasıyla fabrikalara ihtiyaç kalmaması",
+      "Topraksız kalan köylülerin kentlere göç ederek fabrikalar için ucuz iş gücü sağlaması",
+      "Toprak sahiplerinin sermayelerini sömürgelere taşıyarak ülke içinde yatırımı durdurması",
+      "Tarımsal üretimin azalmasıyla kentlerde kıtlık yaşanması ve sanayinin gerilemesi",
+      "Loncaların köylere yerleşerek kırsal üretimi denetlemesi"
+     ],
+     "a": 1,
+     "e": "Çitleme hareketleri küçük köylüyü ortak arazilerden yoksun bıraktı; topraksız kalanlar kentlere göç ederek fabrikalarda düşük ücretle çalışan bir iş gücüne dönüştü. Aynı süreç tarımsal verimliliği de artırarak büyüyen kentlerin beslenmesini kolaylaştırdı. Kırsal nüfusun artması ya da kıtlık iddiaları süreçle çelişir; toprak sahiplerinin birikimi de büyük ölçüde ülke içindeki yatırımlara yöneldi.",
+     "l": 2,
+     "k": "Çitleme (enclosure) hareketleri"
+    },
+    {
+     "q": "Sanayi İnkılabı'nın sonuçları ile ilgili\nI. Ticaret ve sanayiyle zenginleşen burjuvazinin siyasi ağırlığı artmıştır.\nII. Fabrikalarda ücretle çalışan işçi sınıfı ortaya çıkmış, sosyalist düşünceler yayılmıştır.\nIII. Ham madde ve pazar arayışı sömürgeciliği hızlandırmıştır.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Üç yargı da doğrudur. Sanayi burjuvazisi ekonomik gücünü siyasi temsile dönüştürmek istedi ve liberal reformları destekledi. Fabrika sistemi emeğinden başka geliri olmayan işçi sınıfını doğurdu; ağır çalışma koşulları sendikal hareketi ve sosyalist düşünceyi besledi. Seri üretim hem ham madde hem de mamul mallar için yeni pazar gerektirdiğinden sömürge yarışı 19. yüzyılın sonunda emperyalizme dönüştü.",
+     "l": 2,
+     "k": "Sanayi İnkılabı'nın siyasi, toplumsal ve ekonomik sonuçları"
+    },
+    {
+     "q": "19. yüzyılın başlarında İngiltere'de bazı dokumacıların geceleri fabrikalara girerek makineleri kırması aşağıdakilerden hangisinin göstergesidir?",
+     "o": [
+      "İşçilerin fabrika sahipleriyle toplu sözleşme imzalamasının",
+      "Devletin sanayileşmeyi yasaklamak istemesinin",
+      "Makinelerin üretimi azaltarak fiyatları yükseltmesinin",
+      "Makineleşmenin el emeğine dayalı geleneksel üretimi ve zanaatkârların geçim kaynağını tehdit etmesinin",
+      "Sosyalist partilerin seçimle iktidara gelmesinin"
+     ],
+     "a": 3,
+     "e": "Makine kırıcılık (Luddizm) hareketi, mekanik tezgâhların az sayıda işçiyle çok daha ucuz üretim yapması karşısında işini ve ustalığını kaybetme korkusu yaşayan dokumacıların tepkisidir. Makineler üretimi azaltmamış, tersine artırıp fiyatları düşürmüştür. Toplu sözleşme ve sendikal kazanımlar sonraki dönemin örgütlü mücadelesine aittir; devlet ise bu eylemleri sert biçimde bastırmıştır.",
+     "l": 2,
+     "k": "Makine kırıcılık (Luddizm); işçi tepkileri"
+    },
+    {
+     "q": "Devletin ekonomiye müdahale etmemesini, serbest rekabeti ve piyasanın kendi kendini düzenleyeceğini savunan, Adam Smith'in Milletlerin Zenginliği adlı eseriyle sistemleşen ekonomik anlayış aşağıdakilerden hangisidir?",
+     "o": [
+      "Merkantilizm",
+      "Sosyalizm",
+      "Devletçilik",
+      "Otarşi",
+      "Ekonomik liberalizm"
+     ],
+     "a": 4,
+     "e": "Adam Smith 1776'da yayımlanan eserinde iş bölümünün ve serbest piyasanın zenginliği artırdığını, devletin ekonomiye karışmaması gerektiğini savundu; bu görüş ekonomik liberalizmin temeli oldu. Merkantilizm devletin değerli maden biriktirmek için ticareti yönlendirdiği önceki anlayıştır. Sosyalizm ve devletçilik devlet ya da toplum müdahalesini, otarşi ise kendi kendine yetmeyi öne çıkarır.",
+     "l": 1,
+     "k": "Adam Smith; ekonomik liberalizm"
+    },
+    {
+     "q": "Sanayi toplumundaki eşitsizliğin kaynağını üretim araçlarının özel mülkiyetinde gören ve işçi sınıfının örgütlenmesi çağrısıyla 1848'de Marx ve Engels tarafından yayımlanan eser aşağıdakilerden hangisidir?",
+     "o": [
+      "Komünist Manifesto",
+      "Milletlerin Zenginliği",
+      "Toplum Sözleşmesi",
+      "Kanunların Ruhu",
+      "Leviathan"
+     ],
+     "a": 0,
+     "e": "Komünist Manifesto (1848), sınıf mücadelesini tarihin itici gücü sayar ve proletaryanın örgütlenmesini ister; sanayi kapitalizmine en etkili sosyalist eleştirilerden biridir. Milletlerin Zenginliği liberal iktisadın kurucu eseridir. Toplum Sözleşmesi Rousseau'nun, Kanunların Ruhu Montesquieu'nün, Leviathan ise Hobbes'un siyaset kuramı eserleridir ve sanayi işçisiyle ilgili değildir.",
+     "l": 1,
+     "k": "Marx-Engels; sosyalizmin doğuşu"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Sanayi İnkılabı'ndan sonra Avrupa'da işçilerin çalışma ve yaşam koşullarını iyileştirmeye yönelik arayışlardan biri değildir?",
+     "o": [
+      "İşçilerin sendikalarda örgütlenmesi",
+      "Grev yoluyla ücret ve çalışma saati taleplerinin dile getirilmesi",
+      "Fiyatların narh ile belirlendiği lonca düzeninin yeniden kurulması",
+      "Çocukların fabrikalarda çalıştırılmasını sınırlayan yasaların çıkarılması",
+      "Hastalık ve kaza sigortası gibi sosyal güvenlik düzenlemelerinin getirilmesi"
+     ],
+     "a": 2,
+     "e": "Sendikalaşma, grev, çocuk işçiliğini sınırlayan fabrika yasaları ve Almanya'da 1880'lerde başlayan sosyal sigorta uygulamaları, sanayi işçisinin sorunlarına verilen yanıtlardır. Narh ve lonca düzeni ise sanayi öncesi esnaf üretimine ait bir kurumdur; fabrika sisteminde böyle bir dönüş yaşanmamıştır. Bu nedenle işçi sorununa yönelik bir arayış sayılamaz.",
+     "l": 2,
+     "k": "İşçi hareketleri, sendikalar ve sosyal mevzuat"
+    },
+    {
+     "q": "Afrika kıtasının Avrupa devletleri arasında paylaşılmasına ilişkin kuralların belirlendiği ve 1884-1885 yıllarında toplanan uluslararası konferans aşağıdakilerden hangisidir?",
+     "o": [
+      "Viyana Kongresi",
+      "Paris Barış Konferansı",
+      "Lahey Barış Konferansı",
+      "Berlin Konferansı",
+      "Lozan Konferansı"
+     ],
+     "a": 3,
+     "e": "1884-1885 Berlin Konferansı, bir bölgenin sömürge sayılması için fiilî işgal ve bildirimi esas alarak Afrika'nın hızla paylaşılmasının önünü açtı. Viyana Kongresi (1815) Napolyon sonrası Avrupa düzenini, Paris Barış Konferansı (1919) I. Dünya Savaşı sonrasını düzenledi. Lahey konferansları savaş hukuku ve silahsızlanma, Lozan Konferansı ise Türkiye'nin bağımsızlığı ile ilgilidir.",
+     "l": 1,
+     "k": "Emperyalizm; Afrika'nın paylaşılması"
+    },
+    {
+     "q": "19. yüzyılın son çeyreğinde yoğunlaşan Avrupa sömürgeciliğini (emperyalizm) Coğrafi Keşifler sonrasındaki sömürgecilikten ayıran temel özellik aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnız baharat ve değerli maden ticaretine yönelmesi",
+      "Sanayi için ham madde, seri üretilen mallar için pazar ve birikmiş sermaye için yatırım alanı arayışının belirleyici olması",
+      "Sömürge yarışına yalnız İspanya ve Portekiz'in katılması",
+      "Sömürgelerin yalnız dinî yayılma amacıyla ele geçirilmesi",
+      "Avrupa devletlerinin rekabetten kaçınarak sömürgeleri ortak yönetmesi"
+     ],
+     "a": 1,
+     "e": "Keşifler sonrasındaki ilk sömürgecilik ağırlıkla değerli maden ve baharat ticaretine dayanıyordu ve İspanya ile Portekiz öndeydi. Sanayi İnkılabı'ndan sonra ise fabrikaların ham madde ve pazar ihtiyacı, bankaların biriken sermayeyi yatırım alanına yöneltmesi sömürge yarışını belirledi. Bu rekabet devletleri iş birliğine değil, I. Dünya Savaşı'na giden bloklaşmaya götürdü.",
+     "l": 2,
+     "k": "Emperyalizmin ekonomik temelleri"
+    },
+    {
+     "q": "İngiltere'nin Çin'e afyon satışını sürdürebilmek için yaptığı savaşlardan sonra Çin'in bazı limanlarını İngiliz ticaretine açması ve Hong Kong'u bırakması, sömürgeciliğin aşağıdaki yönlerinden hangisini en açık biçimde gösterir?",
+     "o": [
+      "Sömürgecilerin yerel halkın kültürünü koruma amacını",
+      "Sömürgeciliğin yalnız diplomatik yollarla yürütüldüğünü",
+      "Pazar açmak ve ticari ayrıcalık elde etmek için askerî gücün kullanılmasını",
+      "Çin'in sanayileşmiş bir devlet olarak İngiltere ile eşit ilişki kurduğunu",
+      "Sömürgeciliğin yalnız toprak ilhakıyla gerçekleştiğini"
+     ],
+     "a": 2,
+     "e": "Afyon Savaşları'nda İngiltere, Çin hükümetinin afyon ticaretini yasaklamasına silahla karşılık verdi; savaş sonunda limanlar açıldı ve Hong Kong İngiltere'ye geçti. Bu, pazara girişin zorla sağlandığını gösterir. Olay diplomatik bir uzlaşma değildir; Çin eşit bir taraf olarak değil, ayrıcalık tanımaya zorlanan taraf olarak masaya oturmuştur. Ayrıca sömürgecilik yalnız ilhakla değil, ticari ayrıcalıklarla da yürütülmüştür.",
+     "l": 3,
+     "k": "Afyon Savaşları; ticari emperyalizm"
+    },
+    {
+     "q": "Süveyş Kanalı'nın 1869'da açılması ve İngiltere'nin 1875'te Mısır hidivinin kanal hisselerini satın alması, İngiltere'nin Doğu Akdeniz politikasında aşağıdaki sonuçlardan hangisini doğurmuştur?",
+     "o": [
+      "Hindistan'daki sömürge yönetimini sona erdirme kararını",
+      "Akdeniz'deki deniz ticaretinden tamamen çekilmeyi",
+      "Mısır'ın bağımsızlığını güvence altına alma politikasını",
+      "Rusya ile Boğazlar konusunda ortak yönetim kurmayı",
+      "Hindistan yolunun güvenliğini Mısır'ı denetim altına alarak sağlama yönelimini"
+     ],
+     "a": 4,
+     "e": "Kanal, Hindistan'a giden deniz yolunu büyük ölçüde kısalttı; bu yolun güvenliği İngiltere için hayati önem kazandı. Hisselerin alınmasıyla başlayan süreç 1882'de Mısır'ın İngiliz işgaline vardı. İngiltere Hindistan'dan vazgeçmemiş, tersine bu sömürgeyi korumak için Mısır'a yerleşmiştir; Mısır'ın bağımsızlığını güvenceye almak ya da Akdeniz'den çekilmek bu politikayla çelişir.",
+     "l": 3,
+     "k": "Süveyş Kanalı; İngiltere'nin Mısır politikası"
+    },
+    {
+     "q": "19. yüzyılda Osmanlı Devleti'nin sanayileşme girişimlerinin istenen sonucu verememesinin nedenleri ile ilgili\nI. Kapitülasyonlar ve düşük gümrük vergileri yerli üreticiyi yabancı mallar karşısında korumasız bırakmıştır.\nII. Sermaye birikimi, yetişmiş teknik eleman ve yerli girişimci sınıfı yetersiz kalmıştır.\nIII. Devlet bu dönemde hiçbir fabrika kurmamış, sanayiyi tamamen özel girişime bırakmıştır.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "Yalnız III",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 1,
+     "e": "Kapitülasyonlar ve 1838 sonrası serbest ticaret düzeni gümrük korumasını ortadan kaldırdı; sermaye, teknik bilgi ve girişimci eksikliği de fabrikaların ayakta kalmasını zorlaştırdı. Üçüncü yargı yanlıştır: Feshane, Hereke, Zeytinburnu ve Bakırköy fabrikaları gibi tesisler doğrudan devlet eliyle kuruldu; ancak bu fabrikalar çoğunlukla ordu ve saray ihtiyacına yönelik kaldı.",
+     "l": 3,
+     "k": "Osmanlı'da sanayileşme çabaları ve engelleri"
+    },
+    {
+     "q": "1840'larda saray ve ordunun kumaş ihtiyacını karşılamak amacıyla İzmit körfezi kıyısında kurulan, zamanla ipekli dokumaları ve halılarıyla ünlenen devlet fabrikası aşağıdakilerden hangisidir?",
+     "o": [
+      "Tophane-i Amire",
+      "Tersane-i Amire",
+      "Darphane-i Amire",
+      "Hereke Fabrika-i Hümayunu",
+      "Baruthane-i Amire"
+     ],
+     "a": 3,
+     "e": "Hereke Fabrika-i Hümayunu 1840'larda kuruldu; önce saray ve ordunun kumaş ihtiyacını karşıladı, sonra ipekli kumaş ve halı üretimiyle tanındı. Tophane top döküm, Tersane gemi yapım, Darphane para basım, Baruthane ise barut üretim kurumudur. Bu kurumlar da devlete aitti; ancak dokuma üretimiyle değil, askerî ve mali ihtiyaçlarla ilgiliydi.",
+     "l": 1,
+     "k": "Devlet fabrikaları: Hereke"
+    },
+    {
+     "q": "1860'larda kurulan Islah-ı Sanayi Komisyonu'nun esnafı birleşerek şirket kurmaya özendirmesinin temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Dağınık ve küçük ölçekli esnaf üretimini güçlendirerek Avrupa mallarıyla rekabet edebilir hâle getirmek",
+      "Loncaları tamamen kaldırıp üretimi yabancı şirketlere devretmek",
+      "Esnaftan alınan vergileri Düyun-ı Umumiye'ye bırakmak",
+      "Fabrika üretimini yasaklayarak el tezgâhlarını korumak",
+      "Gümrük vergilerini sıfırlayarak dış ticareti serbestleştirmek"
+     ],
+     "a": 0,
+     "e": "Komisyon, ucuz Avrupa mallarıyla rekabette çöken esnafı ortaklıklar hâlinde birleştirmeyi, makine kullanımını ve mesleki eğitimi teşvik etmeyi amaçladı; yani yerli üretimi güçlendirmeye çalıştı. Üretimi yabancılara devretmek ya da gümrükleri sıfırlamak bu amaca terstir. Düyun-ı Umumiye ise 1881'de kurulmuştur; fabrika üretimini yasaklamak da komisyonun hedefi değildir.",
+     "l": 2,
+     "k": "Islah-ı Sanayi Komisyonu"
+    },
+    {
+     "q": "1913'te çıkarılan Teşvik-i Sanayi Kanunu ile yerli sanayicilere vergi muafiyeti, makine ithalinde gümrük kolaylığı ve arazi tahsisi gibi imkânlar tanınması en çok aşağıdaki anlayışlardan hangisinin ürünüdür?",
+     "o": [
+      "Serbest ticareti savunan klasik liberalizm",
+      "Üretim araçlarının devletleştirilmesini öngören sosyalizm",
+      "Ekonomiyi yabancı alacaklıların denetimine bırakma anlayışı",
+      "Yerli ve millî bir girişimci sınıfı oluşturmayı hedefleyen millî iktisat anlayışı",
+      "Altın ve gümüş biriktirmeyi esas alan merkantilizm"
+     ],
+     "a": 3,
+     "e": "İttihat ve Terakki iktidarı, Balkan Savaşları'ndan sonra ekonomik bağımsızlık için yerli, özellikle Müslüman-Türk girişimcileri destekleyen millî iktisat politikasını benimsedi; Teşvik-i Sanayi Kanunu bunun en önemli aracıdır. Kanun özel girişimi teşvik ettiği için sosyalist devletleştirme değildir; korumacı niteliğiyle serbest ticareti savunan liberalizmle de bağdaşmaz.",
+     "l": 3,
+     "k": "Teşvik-i Sanayi Kanunu (1913); millî iktisat"
+    },
+    {
+     "q": "Osmanlı esnaf düzeninde bir zanaatı icra etme ve dükkân açma hakkını gösteren, sayısı sınırlı tutularak rekabetin denetlendiği ruhsata ne ad verilir?",
+     "o": [
+      "Berat",
+      "Gedik",
+      "Narh",
+      "İhtisap",
+      "Yed-i vahid"
+     ],
+     "a": 1,
+     "e": "Gedik, bir esnafın mesleğini icra etmesini ve dükkân açmasını sağlayan sınırlı sayıdaki haktır; sayının sınırlanması aşırı rekabeti önlüyordu. Narh devletin belirlediği azami fiyat, ihtisap çarşı ve pazar denetimidir. Yed-i vahid bir malın alım-satımının tek elde toplanması (tekel), berat ise padişahın verdiği ayrıcalık ya da atama belgesidir.",
+     "l": 1,
+     "k": "Lonca düzeni: gedik, narh, ihtisap"
+    },
+    {
+     "q": "1838'den sonra ucuz İngiliz pamuklu kumaşlarının Osmanlı pazarına geniş ölçüde girmesiyle Anadolu ve Rumeli'deki el tezgâhlarının önemli bir kısmının kapanması aşağıdakilerden hangisiyle açıklanabilir?",
+     "o": [
+      "Osmanlı'da pamuk tarımının tamamen sona ermesiyle",
+      "Esnafın üretimi bırakarak fabrikalara ortak olmasıyla",
+      "Fabrika üretiminin düşük maliyetinin, gümrük korumasından yoksun geleneksel el üretimini rekabet dışı bırakmasıyla",
+      "Devletin yerli kumaş üretimini yasaklamasıyla",
+      "İngiliz kumaşlarının yerli kumaştan daha pahalı satılmasıyla"
+     ],
+     "a": 2,
+     "e": "Makineyle üretilen İngiliz kumaşı çok daha ucuzdu; düşük gümrükler ve iç ticaretteki ayrıcalıklar nedeniyle Osmanlı esnafı bu fiyatlarla rekabet edemedi ve birçok tezgâh kapandı. İngiliz malları pahalı olsaydı yerli üretim zarar görmezdi. Pamuk tarımı sürmüş, hatta ham pamuk ihracatı artmıştır; devletin yerli üretimi yasaklaması da söz konusu değildir.",
+     "l": 3,
+     "k": "Balta Limanı sonrası dış ticaret; yerli üretimin çöküşü"
+    },
+    {
+     "q": "19. yüzyılın ikinci yarısında Osmanlı ihracatında pamuk, ham ipek, tiftik, kuru üzüm ve tütün öne çıkarken ithalatta pamuklu dokuma, şeker, demir eşya ve gaz yağı ağırlık kazanmıştır.\nBu bilgilere dayanarak aşağıdakilerden hangisine ulaşılabilir?",
+     "o": [
+      "Osmanlı Devleti, Avrupa'ya sanayi ürünü ihraç eden bir ülke hâline gelmiştir.",
+      "Osmanlı dış ticaretinde tarım ürünlerinin payı tamamen ortadan kalkmıştır.",
+      "Osmanlı Devleti, dış ticaretini yalnız Asya ülkeleriyle yürütmüştür.",
+      "Osmanlı ekonomisi dış ticaretten bütünüyle bağımsızlaşmıştır.",
+      "Osmanlı ekonomisi, sanayileşmiş Avrupa'ya ham madde satan ve ondan mamul mal alan bir pazar konumuna girmiştir."
+     ],
+     "a": 4,
+     "e": "İhraç edilen kalemlerin tamamı tarımsal ya da işlenmemiş ürünlerdir; ithal edilenler ise fabrika ürünüdür. Bu tablo, Osmanlı'nın Avrupa sanayisine ham madde sağlayan ve mamul mal tüketen açık bir pazar olduğunu gösterir. Sanayi ürünü ihracatı veride yoktur; tarım ürünleri ihracatın tamamını oluşturduğu için ortadan kalktığı da söylenemez. Avrupa ile yoğun ticaret bağımsızlık iddiasını da çürütür.",
+     "l": 3,
+     "k": "Osmanlı dış ticaretinin yapısı; dünya ekonomisine eklemlenme"
+    },
+    {
+     "q": "Osmanlı Devleti'nin dış borç taksitlerini ödeyemeyeceğini 1875'te ilan ederek faiz ve anapara ödemelerini yarıya indirdiği, böylece fiilen moratoryuma girdiği düzenleme aşağıdakilerden hangisidir?",
+     "o": [
+      "Ramazan Kararnamesi",
+      "Muharrem Kararnamesi",
+      "Arazi Kanunnamesi",
+      "Islahat Fermanı",
+      "Teşvik-i Sanayi Kanunu"
+     ],
+     "a": 0,
+     "e": "1875'teki Ramazan Kararnamesi, borç ödemelerinin bir bölümünün ertelendiğini duyurdu; bu karar Avrupa sermaye piyasalarında Osmanlı'nın itibarını sarstı. Muharrem Kararnamesi (1881) bu iflasın ardından alacaklılarla uzlaşıp Düyun-ı Umumiye'yi kuran düzenlemedir; ikisi sık karıştırılır. Arazi Kanunnamesi toprak mülkiyetini, Islahat Fermanı gayrimüslim haklarını düzenler.",
+     "l": 2,
+     "k": "Ramazan Kararnamesi (1875); Osmanlı mali iflası"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 19. yüzyılda Osmanlı Devleti'ni dış borç almaya yönelten nedenlerden biri değildir?",
+     "o": [
+      "Uzun süren savaşların ağır harcamaları",
+      "Saray ve yeni yapıların masraflarının artması",
+      "Vergi gelirlerinin iltizam düzeni nedeniyle düzensiz kalması",
+      "Dış ticaret açığının sürekli büyümesi",
+      "Tımar sisteminden elde edilen gelirlerin hızla artması"
+     ],
+     "a": 4,
+     "e": "Savaşlar, saray ve yapı harcamaları, verimsiz vergi toplama ve ithalatın ihracatı aşması bütçe açıklarını büyüttü ve borçlanmayı zorunlu kıldı. Tımar sistemi ise 1831'de kaldırılmıştı; gelir artışı bir yana, artık işleyen bir sistem bile değildi. Gelirlerin artması borçlanma ihtiyacını azaltacağı için bu ifade borçlanmanın nedeni olamaz.",
+     "l": 1,
+     "k": "Osmanlı dış borçlanmasının nedenleri"
+    },
+    {
+     "q": "1881 Muharrem Kararnamesi ile kurulan Düyun-ı Umumiye İdaresi'nin toplama hakkını aldığı gelirler arasında aşağıdakilerden hangisi yer alır?",
+     "o": [
+      "Tuz ve tütün gelirleri",
+      "Cizye gelirleri",
+      "Tımar gelirleri",
+      "Devşirme gelirleri",
+      "Müsadere gelirleri"
+     ],
+     "a": 0,
+     "e": "Düyun-ı Umumiye; tuz, tütün, ipek öşrü, damga resmi, alkollü içkiler ve balık avı gibi kalemlerin gelirlerini doğrudan topladı. Tütün gelirini artırmak için 1883'te Reji Şirketi kuruldu. Cizye 1856 sonrasında kaldırılmış, tımar 1831'de sona ermişti; devşirme bir gelir değil asker toplama yöntemiydi, müsadere de 19. yüzyılda terk edilmişti.",
+     "l": 1,
+     "k": "Düyun-ı Umumiye'ye bırakılan gelirler"
+    },
+    {
+     "q": "Düyun-ı Umumiye İdaresi ile ilgili\nI. Osmanlı Devleti'nin mali bağımsızlığını zedelemiştir.\nII. Avrupa sermayesinin Osmanlı'daki demiryolu ve benzeri yatırımları için bir güvence işlevi görmüştür.\nIII. Kurulmasıyla Osmanlı Devleti'nin dış borçları tamamen sona ermiştir.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 2,
+     "e": "İdare, alacaklı ülke temsilcilerinden oluşan bir yönetimle önemli devlet gelirlerine el koydu; bu yüzden devlet içinde devlet sayıldı ve mali bağımsızlığı zedeledi. Yabancı şirketlere verilen kilometre garantilerinin ödenmesinde de bu gelirler teminat olarak kullanıldı. Üçüncü yargı yanlıştır: Borçlanma 1881'den sonra da sürdü; Osmanlı borçları Lozan'da paylaştırıldı ve Türkiye'ye düşen pay ancak 1954'te bitti.",
+     "l": 3,
+     "k": "Düyun-ı Umumiye'nin önemi; mali bağımsızlık"
+    },
+    {
+     "q": "Osmanlı Devleti'nin yabancı şirketlere demiryolu yapım imtiyazı verirken, hattın her kilometresi için yıllık gelir belirli bir tutarın altında kalırsa aradaki farkı ödemeyi taahhüt etmesine ne ad verilir?",
+     "o": [
+      "İltizam",
+      "Kilometre garantisi",
+      "Esham",
+      "Yed-i vahid",
+      "Malikâne"
+     ],
+     "a": 1,
+     "e": "Kilometre garantisi, yabancı sermayeyi demiryolu yatırımına çekmek için verilen gelir güvencesidir; şirket zarar etmez, fark hazineden ödenir. Bu yüzden şirketler hatları gereğinden uzun çizme eğilimi gösterdi. İltizam vergi toplama hakkının açık artırmayla verilmesi, malikâne bu hakkın ömür boyu verilmesi, esham ise iç borçlanma senedidir; yed-i vahid tekel anlamına gelir.",
+     "l": 2,
+     "k": "Demiryolu imtiyazları ve kilometre garantisi"
+    },
+    {
+     "q": "1863'te İngiliz ve Fransız sermayesiyle yeniden yapılandırılarak devletin bankası işlevini üstlenen ve banknot çıkarma ayrıcalığı alan kurum aşağıdakilerden hangisidir?",
+     "o": [
+      "Ziraat Bankası",
+      "Türkiye İş Bankası",
+      "Türkiye Cumhuriyet Merkez Bankası",
+      "Bank-ı Osmani-i Şahane",
+      "Emniyet Sandığı"
+     ],
+     "a": 3,
+     "e": "Bank-ı Osmani-i Şahane (Osmanlı Bankası), yabancı sermayeli olduğu hâlde devletin hazine işlemlerini yürüten ve banknot basma ayrıcalığı taşıyan bir kurum oldu; ayrıca Düyun-ı Umumiye yönetiminde temsil edildi. Ziraat Bankası çiftçiye kredi vermek için 1888'de kuruldu. İş Bankası (1924) ve Merkez Bankası (1930) Cumhuriyet dönemine aittir; Emniyet Sandığı küçük kredi kurumudur.",
+     "l": 1,
+     "k": "Osmanlı Bankası; yabancı sermaye ve bankacılık"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Osmanlı Devleti'nin 1854'ten önce mali sıkıntılarını aşmak için başvurduğu yöntemlerden biri değildir?",
+     "o": [
+      "Paranın değerini düşürmek (tağşiş)",
+      "Avrupa sermaye piyasalarında devlet tahvili satarak dış borç almak",
+      "Esham adı verilen iç borçlanma senetleri çıkarmak",
+      "Galata bankerlerinden kısa vadeli borç almak",
+      "Kaime adıyla kâğıt para basmak"
+     ],
+     "a": 1,
+     "e": "Tağşiş, esham (1775), Galata bankerlerinden alınan borçlar ve 1840'ta basılan kaime, Osmanlı'nın dış borçlanmadan önceki iç kaynaklı çözümleridir. Avrupa piyasalarından tahvil satarak borçlanma ise ilk kez Kırım Savaşı sırasında, 1854'te gerçekleşti. Soru 1854 öncesini sorduğu için dış borç bu yöntemler arasında sayılamaz.",
+     "l": 3,
+     "k": "Osmanlı iç borçlanma yöntemleri"
+    },
+    {
+     "q": "Osmanlı lonca düzeninde narh uygulaması, sınırlı gedik sayısı ve sıkı kalite denetimi aşağıdaki sonuçlardan hangisine yol açmıştır?",
+     "o": [
+      "Esnafın kısa sürede fabrikatöre dönüşmesini sağlamıştır.",
+      "Fiyatların serbest piyasada belirlenmesini kolaylaştırmıştır.",
+      "Rekabeti ve sermaye birikimini sınırlayarak büyük ölçekli üretime geçişi zorlaştırmıştır.",
+      "Osmanlı'yı 18. yüzyılda sanayileşmiş bir devlet yapmıştır.",
+      "Yabancı tüccarların iç pazarda tekel kurmasını sağlamıştır."
+     ],
+     "a": 2,
+     "e": "Narh kârı sınırladı, gedik sayısının sabitliği yeni girişimcinin pazara girişini engelledi, kalite denetimi de üretim yöntemlerini değişmez kıldı. Bu düzen tüketiciyi ve esnafı korumayı amaçlıyordu; ancak sermaye birikimini ve rekabeti kısıtladığı için fabrika üretimine geçişi zorlaştırdı. Serbest fiyat ve hızlı sanayileşme iddiaları bu kurumların doğasına ters düşer.",
+     "l": 3,
+     "k": "Lonca düzeni ve kapitalizmin gelişimi"
+    },
+    {
+     "q": "19. yüzyılda Kırım, Kafkasya ve Balkanlardan gelen göçmenlerin yerleştirilmesi ve ihtiyaçlarının karşılanması amacıyla 1860'ta kurulan kurum aşağıdakilerden hangisidir?",
+     "o": [
+      "Düyun-ı Umumiye İdaresi",
+      "Şehremaneti",
+      "Meclis-i Vala-yı Ahkâm-ı Adliye",
+      "Muhacirin Komisyonu",
+      "Islah-ı Sanayi Komisyonu"
+     ],
+     "a": 3,
+     "e": "Kırım Savaşı sonrasında hızlanan göçler karşısında göçmenlerin iskânı, iaşesi ve toprak tahsisi için Muhacirin Komisyonu kuruldu. Şehremaneti İstanbul'un belediye hizmetlerini, Meclis-i Vala yasama ve yargı işlerini yürütüyordu. Düyun-ı Umumiye borç yönetimiyle, Islah-ı Sanayi Komisyonu ise esnafın güçlendirilmesiyle ilgilidir.",
+     "l": 1,
+     "k": "Göç ve iskân: Muhacirin Komisyonu"
+    },
+    {
+     "q": "19. yüzyılın ikinci yarısında Osmanlı topraklarına yönelen göç dalgalarının sonuçları ile ilgili\nI. Anadolu'da Müslüman nüfusun oranı artmıştır.\nII. Boş araziler tarıma açılmış ve yeni yerleşim yerleri kurulmuştur.\nIII. Osmanlı Devleti'nin Balkanlardaki nüfus üstünlüğü güçlenmiştir.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "Göçlerin büyük kısmı Müslüman halkların Rusya'nın ilerlediği ya da Balkan devletlerinin kurulduğu bölgelerden Anadolu'ya gelmesidir; bu, Anadolu'da Müslüman nüfus oranını artırdı ve yeni köyler kurulup boş topraklar işlendi. Üçüncü yargı yanlıştır: Göç Balkanlardan Anadolu'ya doğru olduğu için Osmanlı'nın Balkanlardaki nüfus ağırlığı güçlenmemiş, tersine zayıflamıştır.",
+     "l": 3,
+     "k": "Göçlerin demografik ve ekonomik sonuçları"
+    },
+    {
+     "q": "1860'larda Kafkasya'dan Osmanlı topraklarına yönelen kitlesel göçlerin temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Osmanlı Devleti'nin Kafkasya'da yeni topraklar kazanması",
+      "Kafkasya'da sanayileşmenin işsizlik yaratması",
+      "Avrupa'da başlayan ekonomik bunalımın bölgeyi etkilemesi",
+      "Osmanlı Devleti'nin bölgeden zorunlu asker toplaması",
+      "Rusya'nın Kafkasya'yı ele geçirerek yerli Müslüman halkları yurtlarından çıkarması"
+     ],
+     "a": 4,
+     "e": "Rusya'nın Kafkasya'daki uzun savaşlarını bitirmesinin ardından Çerkesler başta olmak üzere birçok Müslüman topluluk yurtlarından sürüldü ve Osmanlı topraklarına sığındı. Bu göç sanayileşme ya da bunalım kaynaklı değildir; Kafkasya henüz sanayileşmemişti. Osmanlı da bölgede toprak kazanmamış, tersine Rusya karşısında geri çekilmiştir.",
+     "l": 1,
+     "k": "Kafkas göçleri"
+    },
+    {
+     "q": "19. yüzyılın son çeyreği ile 20. yüzyılın başında Anadolu'nun nüfus yapısında yaşanan değişimlerle ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Balkan ve Kafkas göçmenleri birçok kentte yeni mahalleler oluşturmuştur.",
+      "Göçmenlerin iskânı devlet bütçesine ağır bir yük getirmiştir.",
+      "Kaybedilen topraklardan gelen göçmenler Türk milliyetçiliğinin güçlenmesinde etkili olmuştur.",
+      "Göçler sonucunda Anadolu'da gayrimüslim nüfusun oranı belirgin biçimde artmıştır.",
+      "Göçmenler yeni tarım teknikleri ve meslekleri Anadolu'ya taşımıştır."
+     ],
+     "a": 3,
+     "e": "93 Harbi ve Balkan Savaşları sonrasındaki göçler ağırlıkla Müslüman nüfusun Anadolu'ya gelmesi biçiminde gerçekleşti; bu da Müslüman nüfusun oranını artırdı. Bu yüzden gayrimüslim oranının arttığı söylenemez. Yeni mahalleler, iskân giderlerinin bütçeye yükü, göçmenlerin yaşadıklarının milliyetçi duyguyu beslemesi ve yeni tarım tekniklerinin taşınması ise kaynaklarda yer alan doğru tespitlerdir.",
+     "l": 3,
+     "k": "Göçlerin toplumsal ve siyasi etkileri"
+    },
+    {
+     "q": "1875'te Galata ile Beyoğlu arasında hizmete giren ve dünyanın en eski yeraltı raylı sistemlerinden biri sayılan ulaşım aracı aşağıdakilerden hangisidir?",
+     "o": [
+      "Tünel",
+      "Marmaray",
+      "Atlı tramvay",
+      "Şirket-i Hayriye vapurları",
+      "Hicaz Demiryolu"
+     ],
+     "a": 0,
+     "e": "Tünel, Karaköy ile Beyoğlu arasındaki dik yokuşu aşmak için 1875'te açılan kısa bir yeraltı füniküler hattıdır. Atlı tramvay 1871'de yer üstünde çalışmaya başladı; Şirket-i Hayriye vapurları deniz ulaşımı içindi. Marmaray 21. yüzyılda açılmış bir projedir, Hicaz Demiryolu ise Şam'dan Medine'ye uzanan bir hattır ve İstanbul içi ulaşımla ilgisi yoktur.",
+     "l": 1,
+     "k": "İstanbul'da modern ulaşım: Tünel"
+    },
+    {
+     "q": "İstanbul Boğazı'nda düzenli yolcu taşımacılığı yapmak üzere 1851'de kurulan ve vapur seferleriyle kentin iki yakası arasındaki ulaşımı kolaylaştıran şirket aşağıdakilerden hangisidir?",
+     "o": [
+      "Reji Şirketi",
+      "Bank-ı Osmani",
+      "Şirket-i Hayriye",
+      "Anadolu Osmanlı Demiryolu Şirketi",
+      "Düyun-ı Umumiye"
+     ],
+     "a": 2,
+     "e": "Şirket-i Hayriye, Boğaz'da vapurla yolcu taşımak için kuruldu ve hisse senedi satan ilk Osmanlı şirketlerinden biri olarak bilinir; Boğaz köylerinin gelişmesini ve sayfiye hayatını etkiledi. Reji tütün tekeli, Bank-ı Osmani bankacılık, Anadolu Osmanlı Demiryolu Şirketi demiryolu işletmesi kurumudur. Düyun-ı Umumiye ise borç idaresidir ve ulaşımla ilgisi yoktur.",
+     "l": 1,
+     "k": "Şirket-i Hayriye; Boğaz vapurları"
+    },
+    {
+     "q": "Kentsel hizmetlerin geleneksel olarak kadı ve ihtisap ağası eliyle görülmesi yerine modern bir kurum aracılığıyla yürütülmesi amacıyla İstanbul'da 1855'te kurulan kurum aşağıdakilerden hangisidir?",
+     "o": [
+      "Zaptiye Nezareti",
+      "Evkaf Nezareti",
+      "Meclis-i Vala",
+      "Divan-ı Hümayun",
+      "Şehremaneti"
+     ],
+     "a": 4,
+     "e": "Şehremaneti, İstanbul'da temizlik, yol, kaldırım, fiyat denetimi ve imar gibi hizmetleri üstlenen ilk belediye örgütlenmesidir; ardından Galata-Beyoğlu'nda Altıncı Daire-i Belediye kuruldu. Zaptiye Nezareti güvenlik, Evkaf Nezareti vakıflarla ilgilenirdi. Meclis-i Vala yasama-yargı kurulu, Divan-ı Hümayun ise klasik dönemin yönetim organıydı.",
+     "l": 2,
+     "k": "Belediyecilik: Şehremaneti"
+    },
+    {
+     "q": "19. yüzyılın ikinci yarısında telgraf hatlarının Osmanlı ülkesinin büyük bölümüne ulaşması en çok aşağıdaki sonuçlardan hangisini doğurmuştur?",
+     "o": [
+      "Ayanların taşradaki gücünün artması",
+      "Merkezî yönetimin taşra üzerindeki denetiminin güçlenmesi",
+      "Haberleşmenin yalnız gayrimüslimlerin tekeline girmesi",
+      "Postanın tamamen kaldırılması",
+      "Taşra valilerinin merkezden bağımsız karar alması"
+     ],
+     "a": 1,
+     "e": "Telgraf, merkezden verilen emirlerin saatler içinde taşraya ulaşmasını ve valilerden anında bilgi alınmasını sağladı; böylece merkezî denetim güçlendi. Bu, ayanların ya da valilerin merkezden bağımsız hareket alanını genişletmez, daraltır. Posta kaldırılmamış, tersine Posta ve Telgraf Nezareti biçiminde birleştirilmiştir; haberleşme belirli bir topluluğun tekelinde de değildi.",
+     "l": 2,
+     "k": "Telgraf ve merkezîleşme"
+    },
+    {
+     "q": "II. Abdülhamit döneminde birçok kentte saat kuleleri yapılması ve alafranga saat kullanımının yaygınlaşması gündelik hayatta aşağıdaki değişimlerden hangisinin göstergesidir?",
+     "o": [
+      "Namaz vakitlerinin gündelik hayattaki öneminin tamamen ortadan kalkması",
+      "Kentlerde ticaretin gece saatlerinde yasaklanması",
+      "Takvimin tümüyle değiştirilerek Miladi takvime geçilmesi",
+      "Saat üretiminin Osmanlı'nın başlıca ihraç ürünü hâline gelmesi",
+      "Zaman düzeninin okul, resmî daire ve ulaşım saatlerine göre ortaklaşan modern bir anlayışa yönelmesi"
+     ],
+     "a": 4,
+     "e": "Demiryolu tarifeleri, okul saatleri ve resmî mesai, herkesin aynı ölçüye göre davrandığı ortak bir zaman düzenini gerekli kıldı; saat kuleleri bu modern zaman bilincinin kamusal simgeleri oldu. Ezani saat ve namaz vakitleri ortadan kalkmadı, iki düzen bir süre yan yana yaşadı. Miladi takvime ve uluslararası saate geçiş Cumhuriyet döneminde, 1925'te gerçekleşmiştir.",
+     "l": 3,
+     "k": "Modern zaman algısı; saat kuleleri"
+    },
+    {
+     "q": "19. yüzyılın sonlarında İstanbul'da Pera'daki apartman dairelerinde piyano çalan, Fransızca roman okuyan ve alafranga sofra düzenini benimseyen aileler ile geleneksel konak ve mahalle hayatını sürdüren aileler aynı kentte yan yana yaşamaktaydı.\nBu durum aşağıdakilerden hangisini en iyi açıklar?",
+     "o": [
+      "Modernleşmenin toplumun bütün kesimlerini aynı hızda etkilemediğini ve kentte ikili bir yaşam tarzının ortaya çıktığını",
+      "Batılılaşmanın yalnız gayrimüslimleri etkilediğini",
+      "Geleneksel yaşam tarzının kentlerde tamamen ortadan kalktığını",
+      "Osmanlı kentlerinde mahalle örgütlenmesinin hiç bulunmadığını",
+      "Modernleşmenin yalnız devlet kurumlarıyla sınırlı kaldığını"
+     ],
+     "a": 0,
+     "e": "Metin, aynı kentte alafranga ve alaturka diye adlandırılan iki yaşam biçiminin bir arada var olduğunu anlatır; bu, modernleşmenin kesimler arasında farklı hızlarda yayıldığını ve bir ikilik yarattığını gösterir. Geleneksel hayatın sürdüğü açıkça belirtildiğinden tamamen kalktığı söylenemez. Ev içi yaşam örnekleri, değişimin yalnız devlet kurumlarıyla sınırlı kalmadığını da gösterir.",
+     "l": 2,
+     "k": "Alafranga-alaturka ikiliği; gündelik hayatta modernleşme"
+    },
+    {
+     "q": "Geleneksel olarak Türk yapımı ilk film kabul edilen ve 1914'te İstanbul'da bir anıtın yıkılışını kaydeden belgesel aşağıdakilerden hangisidir?",
+     "o": [
+      "Vatan yahut Silistre",
+      "Ayastefanos'taki Rus Abidesi'nin Yıkılışı",
+      "Leblebici Horhor Ağa",
+      "İntibah",
+      "Taaşşuk-ı Talat ve Fitnat"
+     ],
+     "a": 1,
+     "e": "Fuat Uzkınay'a atfedilen Ayastefanos'taki Rus Abidesi'nin Yıkılışı, Türk sinemasının başlangıcı olarak kabul edilir; ilk film gösterimleri ise İstanbul'da 1890'ların sonunda yapılmıştı. Vatan yahut Silistre Namık Kemal'in tiyatro oyunu, Leblebici Horhor Ağa bir operettir. İntibah ile Taaşşuk-ı Talat ve Fitnat ise Tanzimat dönemi romanlarıdır; hiçbiri film değildir.",
+     "l": 2,
+     "k": "Eğlence hayatında yenilikler: sinema"
+    },
+    {
+     "q": "Kadınların eğitim hayatına katılımı bakımından önemli bir adım olan ve kız öğretmen yetiştirmek amacıyla 1870'te açılan okul aşağıdakilerden hangisidir?",
+     "o": [
+      "Darülmuallimin",
+      "Mekteb-i Mülkiye",
+      "Darülmuallimat",
+      "Darüşşafaka",
+      "Mekteb-i Harbiye"
+     ],
+     "a": 2,
+     "e": "Darülmuallimat, kız rüştiyelerine öğretmen yetiştirmek için açıldı ve kadınların meslek sahibi olmasının yolunu açtı. Darülmuallimin 1848'de erkek öğretmen yetiştirmek için kurulmuştu; adları benzediği için sık karıştırılır. Mekteb-i Mülkiye yönetici, Mekteb-i Harbiye subay yetiştiren okullardı; Darüşşafaka ise yetim ve yoksul erkek çocuklara eğitim veren bir kurumdu.",
+     "l": 1,
+     "k": "Kadın eğitimi: Darülmuallimat"
+    },
+    {
+     "q": "Aşağıdaki ulaşım yeniliklerinin İstanbul'da ya da Osmanlı ülkesinde hizmete girdiği sıra hangisinde doğru verilmiştir?\nI. Şirket-i Hayriye vapurlarının Boğaz seferleri\nII. Tünel'in açılması\nIII. Hicaz Demiryolu'nun Medine'ye ulaşması\nIV. Atlı tramvayın çalışmaya başlaması",
+     "o": [
+      "I - II - IV - III",
+      "IV - I - II - III",
+      "I - IV - III - II",
+      "I - IV - II - III",
+      "IV - II - I - III"
+     ],
+     "a": 3,
+     "e": "Şirket-i Hayriye 1851'de kuruldu ve vapur seferleri 1850'lerin başında başladı. Atlı tramvay 1871'de, Tünel 1875'te hizmete girdi. Hicaz Demiryolu ise 1908'de Medine'ye ulaştı. Böylece sıra I - IV - II - III olur. Tünel ile atlı tramvayın yeri en sık karıştırılan noktadır: Yer üstündeki atlı tramvay, Tünel'den dört yıl önce çalışmaya başlamıştır.",
+     "l": 3,
+     "k": "Ulaşımda modernleşme kronolojisi"
+    },
+    {
+     "q": "19. yüzyılın ikinci yarısında İstanbul'daki kahvehanelerin bir kısmının kıraathaneye dönüşmesi ve buralarda gazetelerin yüksek sesle okunması aşağıdakilerden hangisini gösterir?",
+     "o": [
+      "Okuma yazma oranının düşük olduğu bir toplumda basının etkisini sözlü yollarla geniş kesimlere yaydığını",
+      "Gazetelerin yalnız yabancı dillerde yayımlandığını",
+      "Kahvehanelerin devlet tarafından tamamen kapatıldığını",
+      "Halkın tamamının okuryazar olduğunu",
+      "Basının yalnız saray çevresine hitap ettiğini"
+     ],
+     "a": 0,
+     "e": "Okuryazarlık sınırlıyken gazetelerin kıraathanelerde yüksek sesle okunması, haberin ve fikirlerin okuma bilmeyenlere de ulaşmasını sağladı; kamuoyu böyle oluştu. Halkın tamamı okuryazar olsaydı sesli okumaya gerek kalmazdı. Gazetelerin halka açık mekânlarda okunması, basının yalnız saraya hitap ettiği iddiasıyla çelişir; Türkçe gazeteler de bu dönemde yaygındı.",
+     "l": 2,
+     "k": "Kıraathane ve kamuoyu; basının toplumsal etkisi"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 19. yüzyılda Osmanlı kentlerinde gündelik hayatı değiştiren gelişmelerden biri değildir?",
+     "o": [
+      "Sokakların havagazı lambalarıyla aydınlatılmaya başlanması",
+      "Tiyatro ve opera gibi yeni eğlence biçimlerinin yayılması",
+      "Fotoğrafhanelerin açılması ve vesikalık fotoğrafın yaygınlaşması",
+      "Tımar sisteminin yeniden kurulmasıyla kentlilerin sipahi denetimine girmesi",
+      "Vapur, tramvay ve demiryolu gibi yeni ulaşım araçlarının kullanılması"
+     ],
+     "a": 3,
+     "e": "Havagazıyla aydınlatma, tiyatro ve operanın yayılması, fotoğrafhaneler ve yeni ulaşım araçları 19. yüzyılda kent yaşamını derinden değiştirdi. Tımar sistemi ise 1831'de kaldırılmış, bir daha da kurulmamıştır; ayrıca tımar kırsal toprak düzeniyle ilgiliydi, kentlilerin gündelik hayatına dair bir yenilik değildir. Bu yüzden değişim örnekleri arasında sayılamaz.",
+     "l": 1,
+     "k": "Kent hayatında modernleşme"
+    },
+    {
+     "q": "Bir tarihçi şöyle yazar: \"Sanayileşen Avrupa kentlerinde servet hiç olmadığı kadar artarken işçi mahallelerinde salgın hastalıklar, çocuk emeği ve on dört saati bulan iş günleri yaygındı.\"\nBu değerlendirmeden aşağıdaki sonuçlardan hangisine ulaşılabilir?",
+     "o": [
+      "Sanayileşme yalnız işçilerin yaşam koşullarını iyileştirmiştir.",
+      "Avrupa'da sanayileşme kentlerin nüfusunu azaltmıştır.",
+      "Sanayileşmenin yarattığı zenginlik toplumsal kesimler arasında eşit paylaşılmamıştır.",
+      "Çocukların fabrikalarda çalıştırılması yasayla tamamen önlenmiştir.",
+      "Salgın hastalıklar sanayileşmeden önce hiç görülmemiştir."
+     ],
+     "a": 2,
+     "e": "Alıntı, servetin arttığını söylerken işçi mahallelerindeki ağır koşulları sıralar; bu karşıtlık, zenginliğin dağılımındaki eşitsizliği anlatır ve sosyalist düşüncenin bu zemin üzerinde geliştiğini düşündürür. İşçilerin koşullarının iyileştiği yorumu metinle çelişir. Çocuk emeğinin yaygın olduğu belirtildiğinden yasayla önlendiği söylenemez; kent nüfusu da sanayileşmeyle artmıştır.",
+     "l": 3,
+     "k": "Sanayi toplumu ve sosyal sorun"
+    },
+    {
+     "q": "I. Dünya Savaşı öncesinde Osmanlı Devleti'nde bir kısım ekonomik etkinliklerin yabancı şirketlerin elinde bulunmasıyla ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Tütün tekeli - Reji Şirketi",
+      "Boğaz vapur işletmesi - Reji Şirketi",
+      "Bağdat demiryolu - Alman sermayesi",
+      "Banknot çıkarma - Osmanlı Bankası",
+      "Borç gelirlerinin toplanması - Düyun-ı Umumiye"
+     ],
+     "a": 1,
+     "e": "Reji Şirketi 1883'te tütün üretimi ve satışı üzerinde tekel kurdu; Boğaz vapurlarını ise Şirket-i Hayriye işletiyordu, bu yüzden o eşleştirme yanlıştır. Bağdat demiryolu Alman sermayesiyle yapıldı; banknot çıkarma ayrıcalığı Osmanlı Bankası'ndaydı; borç gelirlerini ise alacaklıların temsilcilerinden oluşan Düyun-ı Umumiye İdaresi topluyordu.",
+     "l": 3,
+     "k": "Osmanlı ekonomisinde yabancı sermaye"
+    }
+   ]
+  },
+  {
+   "id": "ayt_tar_ikinci_dunya",
+   "title": "İki Savaş Arası Dönem ve II. Dünya Savaşı",
+   "minutes": 12,
+   "kaynak": "MEB Ortaöğretim T.C. İnkılap Tarihi ve Atatürkçülük ile Çağdaş Türk ve Dünya Tarihi öğretim programları (12. sınıf: iki savaş arası dönemde Türkiye ve dünya; II. Dünya Savaşı sürecinde Türkiye ve dünya); ÖSYM YKS AYT Tarih-1 ve Tarih-2 kapsamı",
+   "summary": [
+    [
+     "Versay düzeni ve revizyonizm",
+     "I. Dünya Savaşı sonrası antlaşmalar Almanya'ya ağır tazminat, toprak kaybı ve ordu sınırlaması getirdi. İtalya beklediğini alamadı (sakat zafer), Japonya Asya'da yayılmak istedi. Bu üç devlet düzeni değiştirmek isteyen revizyonist blok oldu; İngiltere ve Fransa statükoyu savundu, ABD yalnızcılık izledi."
+    ],
+    [
+     "Yumuşama yılları (1924-1929)",
+     "Dawes Planı (1924) tazminatları ABD kredileriyle yeniden düzenledi. Locarno (1925) Almanya'nın batı sınırlarını tanıdı; Almanya 1926'da Milletler Cemiyeti'ne girdi. Briand-Kellogg Paktı (1928) savaşı ulusal politika aracı olmaktan çıkarmayı amaçladı. Bu iyimser hava 1929'da çöktü."
+    ],
+    [
+     "1929 Dünya Ekonomik Buhranı",
+     "Ekim 1929'da New York Borsası çöktü. Aşırı üretim, kredili spekülasyon, düşen tarım fiyatları ve gelir eşitsizliği buhranın nedenleridir. Sonuçta işsizlik, korumacılık ve devlet müdahalesi yayıldı; ABD'de New Deal, Türkiye'de devletçilik uygulandı, Keynes'in talep yönlü görüşleri öne çıktı."
+    ],
+    [
+     "Totaliter rejimler",
+     "İtalya'da Mussolini (1922 Roma Yürüyüşü), Almanya'da Hitler (1933), SSCB'de Stalin (beş yıllık planlar, kolektifleştirme) tek parti, lider kültü, propaganda ve gizli polise dayalı rejimler kurdu. Nazi ırkçılığı Nürnberg Yasaları (1935) ile hukuka dönüştü."
+    ],
+    [
+     "Milletler Cemiyeti'nin çöküşü",
+     "Japonya Mançurya'yı (1931), İtalya Habeşistan'ı (1935) işgal etti; Almanya Ren bölgesine asker soktu (1936). Yaptırım gücü olmayan örgüt etkisiz kaldı. İspanya İç Savaşı (1936-1939) ideolojik blokların sınandığı alan oldu; Anti-Komintern Paktı ve Çelik Pakt ile Mihver bloğu oluştu."
+    ],
+    [
+     "Yatıştırma ve savaşın başlaması",
+     "İngiltere ve Fransa tavizle savaşı önlemeye çalıştı: Avusturya'nın ilhakı (1938) ve Münih'te Südet bölgesi. Mart 1939'da Çekoslovakya'nın tamamen işgali yatıştırmayı bitirdi, Polonya'ya güvence verildi. Alman-Sovyet saldırmazlık paktından sonra Almanya 1 Eylül 1939'da Polonya'ya saldırdı."
+    ],
+    [
+     "Mihver üstünlüğü (1939-1942)",
+     "Yıldırım savaşıyla Polonya, Norveç, Fransa (1940, Vichy) düştü; Britanya Savaşı'nda İngiltere direndi. Üçlü Pakt (1940), Balkanların işgali, SSCB'ye saldırı (Haziran 1941) ve Pearl Harbor (Aralık 1941) savaşı küreselleştirdi. ABD Ödünç Verme ve Kiralama ile Müttefiklere destek verdi."
+    ],
+    [
+     "Dönüm noktaları ve Müttefik zaferi",
+     "Midway (1942), El Alamein (1942) ve Stalingrad (1942-1943) savaşın yönünü değiştirdi. İtalya 1943'te teslim oldu; Tahran'da kararlaştırılan ikinci cephe Normandiya (1944) ile açıldı. Yalta'da (Şubat 1945) savaş sonrası planlandı; Almanya Mayıs, Japonya atom bombalarından sonra Ağustos-Eylül 1945'te teslim oldu."
+    ],
+    [
+     "Türkiye'nin tutumu",
+     "İnönü (Millî Şef) yönetiminde amaç savaş dışı kalmaktı. Ekim 1939 İngiltere-Fransa ittifakına SSCB ile çatışmaya sürüklenmeme protokolü eklendi; İtalya savaşa girince Türkiye bu gerekçeyle savaş dışı kaldı. 1941'de Almanya ile saldırmazlık paktı, 1943 Adana ve Kahire görüşmeleri, 1944'te krom satışının durdurulması ve Almanya ile ilişkilerin kesilmesi, Şubat 1945'te sembolik savaş ilanı geldi."
+    ],
+    [
+     "Savaşın sonuçları",
+     "On milyonlarca insan öldü, Holokost yaşandı. BM kuruldu, Almanya işgal bölgelerine ayrıldı, ABD ve SSCB süper güç oldu, Soğuk Savaş başladı, nükleer çağ açıldı ve sömürgelerde bağımsızlık hareketleri hızlandı. Türkiye'de savaş ekonomisi karaborsa ve yoksulluk yarattı; çok partili hayata geçişin zemini hazırlandı."
+    ]
+   ],
+   "mustKnow": [
+    "Revizyonist devletler: Almanya, İtalya, Japonya; statükocular: İngiltere, Fransa.",
+    "Dawes Planı 1924, Locarno 1925, Almanya Milletler Cemiyeti'nde 1926-1933.",
+    "1929 Buhranı: Ekim 1929 New York Borsası; çözüm arayışları New Deal (Roosevelt), devletçilik (Türkiye), Keynes.",
+    "Mussolini 1922 Roma Yürüyüşü; Hitler 1933 şansölye, Yetki Yasası; Stalin beş yıllık planlar.",
+    "Milletler Cemiyeti'nin başarısızlıkları: Mançurya 1931, Habeşistan 1935, Ren bölgesi 1936.",
+    "Mihver: Roma-Berlin Mihveri ve Anti-Komintern 1936, Çelik Pakt 1939, Üçlü Pakt 1940.",
+    "Yatıştırma: Anschluss ve Münih 1938; Mart 1939 Prag işgaliyle sona erdi.",
+    "Kronoloji: Polonya 1939, Fransa 1940, SSCB'ye saldırı Haziran 1941, Pearl Harbor Aralık 1941, İtalya'nın teslimi 1943, Normandiya 1944.",
+    "Dönüm noktaları: Midway (Pasifik), El Alamein (Kuzey Afrika), Stalingrad (Doğu cephesi).",
+    "Konferanslar: Tahran 1943 (ikinci cephe), Yalta Şubat 1945, Potsdam Temmuz-Ağustos 1945.",
+    "Türkiye: aktif tarafsızlık; 1939 ittifakında SSCB protokolü; Nisan 1944 krom, Ağustos 1944 ilişkilerin kesilmesi, Şubat 1945 savaş ilanı.",
+    "Savaşın sonucu: iki kutuplu dünya, BM, nükleer çağ, sömürgelerin bağımsızlığı."
+   ],
+   "haps": [
+    {
+     "f": "II. Dünya Savaşı'nın 3 dönüm noktası savaşı ve cepheleri",
+     "b": "Midway: Pasifik (deniz). El Alamein: Kuzey Afrika. Stalingrad: Doğu cephesi.",
+     "hot": true
+    },
+    {
+     "f": "Türkiye'nin savaş dışı kalma aşamaları",
+     "b": "1939 İngiltere-Fransa ittifakı (SSCB protokolü) → 1941 Almanya ile saldırmazlık paktı → 1943 Adana, Kahire → 1944 krom durduruldu, ilişkiler kesildi → Şubat 1945 savaş ilanı.",
+     "hot": true
+    },
+    {
+     "f": "Revizyonist üçlü ve gerekçeleri",
+     "b": "Almanya (Versay), İtalya (sakat zafer), Japonya (Asya'da yayılma)."
+    },
+    {
+     "f": "Buhrana üç yanıt",
+     "b": "ABD: New Deal. Türkiye: devletçilik ve planlı sanayileşme. Almanya-İtalya: militarist ve kapalı ekonomi."
+    },
+    {
+     "f": "Milletler Cemiyeti'nin üç büyük başarısızlığı",
+     "b": "Mançurya (1931), Habeşistan (1935), Ren bölgesi (1936)."
+    },
+    {
+     "f": "Tahran, Yalta, Potsdam",
+     "b": "Tahran 1943: ikinci cephe. Yalta Şubat 1945: Almanya'nın bölünmesi, BM, SSCB-Japonya. Potsdam 1945: Almanya'nın yönetimi, Japonya'ya ültimatom."
+    },
+    {
+     "f": "Vichy ile Özgür Fransa farkı",
+     "b": "Vichy: Petain, Almanya ile iş birliği. Özgür Fransa: de Gaulle, Londra'dan direniş."
+    },
+    {
+     "f": "Yatıştırma (appeasement) nedir, nerede bitti?",
+     "b": "İngiltere ve Fransa'nın Almanya'ya taviz vermesi; Mart 1939'da Çekoslovakya'nın tamamen işgaliyle sona erdi."
+    }
+   ],
+   "questions": [
+    {
+     "q": "1929 Dünya Ekonomik Buhranı'nı başlatan olay aşağıdakilerden hangisidir?",
+     "o": [
+      "Fransa ve Belçika'nın Ruhr Havzası'nı işgal etmesi",
+      "Almanya'da 1923'te yaşanan hiperenflasyon",
+      "New York Borsası'nda Ekim 1929'da hisse senedi fiyatlarının çökmesi",
+      "Rusya'da Bolşevik İhtilali'nin gerçekleşmesi",
+      "Süveyş Kanalı'nın uluslararası ticarete kapatılması"
+     ],
+     "a": 2,
+     "e": "Buhran, Ekim 1929'da New York Borsası'nda hisse fiyatlarının çökmesiyle başladı; bankalar iflas etti, krediler geri çekildi ve bunalım ABD sermayesine bağlı Avrupa'ya yayıldı. Ruhr işgali ve Alman hiperenflasyonu 1923'te yaşanmış, bunalımdan önceki savaş sonrası sorunlardır. Bolşevik İhtilali 1917'ye aittir; Süveyş Kanalı bu dönemde ticarete kapatılmamıştır.",
+     "l": 1,
+     "k": "1929 Dünya Ekonomik Buhranı'nın başlangıcı"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 1929 Dünya Ekonomik Buhranı'nın nedenleri arasında gösterilemez?",
+     "o": [
+      "Üretim artışı karşısında talebin yetersiz kalması",
+      "Kredili hisse senedi alımlarıyla borsada aşırı spekülasyon yapılması",
+      "Tarım ürünleri fiyatlarının düşmesiyle çiftçilerin borç ödeyemez hâle gelmesi",
+      "ABD'nin I. Dünya Savaşı'ndan borçlu ve ekonomisi yıkılmış olarak çıkması",
+      "Gelir dağılımındaki eşitsizliğin tüketimi sınırlaması"
+     ],
+     "a": 3,
+     "e": "ABD, I. Dünya Savaşı'ndan dünyanın en büyük alacaklı ve üretici ülkesi olarak çıktı; Avrupa'ya kredi veren oydu. Bu nedenle ABD'nin borçlu ve yıkılmış çıktığı ifadesi yanlıştır. Aşırı üretim-yetersiz talep, kredili borsa spekülasyonu, düşen tarım fiyatları ve gelir eşitsizliği ise buhranın yaygın kabul gören nedenleridir.",
+     "l": 2,
+     "k": "1929 Buhranı'nın nedenleri"
+    },
+    {
+     "q": "1933'ten itibaren ABD'de bayındırlık yatırımları, tarım destekleri, bankacılık düzenlemeleri ve sosyal güvenlik uygulamalarıyla buhrandan çıkmayı amaçlayan program aşağıdakilerden hangisidir?",
+     "o": [
+      "New Deal (Yeni Düzen)",
+      "Marshall Planı",
+      "Truman Doktrini",
+      "Monroe Doktrini",
+      "Dawes Planı"
+     ],
+     "a": 0,
+     "e": "Başkan Franklin D. Roosevelt'in uyguladığı New Deal, devletin ekonomiye müdahale ederek istihdam yaratması ve talebi canlandırması esasına dayanıyordu. Marshall Planı ve Truman Doktrini II. Dünya Savaşı sonrasının yardım programlarıdır. Monroe Doktrini 19. yüzyıldaki ABD dış politika ilkesidir; Dawes Planı ise 1924'te Alman savaş tazminatlarını yeniden düzenlemiştir.",
+     "l": 1,
+     "k": "New Deal; Roosevelt"
+    },
+    {
+     "q": "1929 Dünya Ekonomik Buhranı'nın sonuçları ile ilgili\nI. Liberal ekonomiye güven sarsılmış, devletin ekonomiye müdahalesi yaygınlaşmıştır.\nII. Devletler korumacı önlemlere yönelmiş, dünya ticareti daralmıştır.\nIII. Almanya'da artan işsizlik aşırı uçtaki siyasi hareketleri güçlendirmiştir.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Üç yargı da doğrudur. Buhrandan sonra kendi kendini düzenleyen piyasa anlayışı sorgulandı; New Deal ve Türkiye'deki devletçilik gibi müdahaleci politikalar yayıldı. Gümrük duvarları yükseldi, dünya ticareti küçüldü. Almanya'da işsizliğin milyonlara ulaşması Nazi Partisi'nin oylarını hızla artırdı ve Weimar Cumhuriyeti'nin çöküşünü hızlandırdı.",
+     "l": 2,
+     "k": "1929 Buhranı'nın siyasi ve ekonomik sonuçları"
+    },
+    {
+     "q": "Aşağıdaki görüşlerden hangisi, buhran dönemlerinde ekonominin kendiliğinden dengeye geleceği düşüncesini eleştiren John Maynard Keynes'in yaklaşımıyla en uyumludur?",
+     "o": [
+      "Devlet hiçbir koşulda ekonomiye müdahale etmemelidir.",
+      "Durgunluk dönemlerinde devlet harcamaları artırılarak toplam talep canlandırılmalıdır.",
+      "Bunalım dönemlerinde kamu harcamaları kısılarak bütçe her yıl denk tutulmalıdır.",
+      "Üretim araçlarının tamamı devletleştirilmelidir.",
+      "Ülkeler altın ve gümüş biriktirmeyi tek amaç edinmelidir."
+     ],
+     "a": 1,
+     "e": "Keynes, buhranın temel nedenini yetersiz talepte gördü ve işsizliğin piyasanın kendiliğinden düzelmesini bekleyerek çözülemeyeceğini savundu; devletin harcamalarını artırarak talebi canlandırması gerektiğini ileri sürdü. Müdahaleye tamamen karşı çıkmak klasik liberalizme, üretim araçlarının devletleştirilmesi sosyalizme, değerli maden biriktirme merkantilizme aittir. Harcamaları kısmak ise Keynes'in eleştirdiği yaklaşımdır.",
+     "l": 3,
+     "k": "Keynesyen iktisat; devlet müdahalesi"
+    },
+    {
+     "q": "1930'larda Türkiye'de Sümerbank ve Etibank'ın kurulması ile I. Beş Yıllık Sanayi Planı'nın uygulanması aşağıdakilerden hangisinin göstergesidir?",
+     "o": [
+      "Türkiye'nin dış ticareti tamamen yasaklamasının",
+      "Ekonomik liberalizmin sınırsız biçimde uygulanmasının",
+      "Sanayinin yabancı şirketlere devredilmesinin",
+      "Özel sermayenin yetersizliği ve dünya buhranı karşısında devletin ekonomide öncü rol üstlenmesinin",
+      "Tarımın devlet eliyle tasfiye edilmesinin"
+     ],
+     "a": 3,
+     "e": "Buhranla birlikte tarım ürünleri fiyatları düştü ve özel girişimin sanayi yatırımı yapacak gücü olmadığı görüldü. Bunun üzerine devletçilik benimsendi; devlet, Sümerbank ve Etibank gibi kurumlar ve plan aracılığıyla sanayileşmeye öncülük etti. Bu politika liberalizmin sınırsız uygulanmasının tersidir; dış ticaret yasaklanmamış, sanayi yabancılara devredilmemiş, tarım da tasfiye edilmemiştir.",
+     "l": 2,
+     "k": "Türkiye'de devletçilik ve buhranın etkisi"
+    },
+    {
+     "q": "İki savaş arası dönemde I. Dünya Savaşı'ndan sonra kurulan düzeni değiştirmek isteyen ve bu nedenle revizyonist olarak nitelendirilen devletler aşağıdakilerin hangisinde birlikte verilmiştir?",
+     "o": [
+      "İngiltere, Fransa ve ABD",
+      "İngiltere, Fransa ve Belçika",
+      "ABD, Fransa ve Yunanistan",
+      "İngiltere, Romanya ve Yugoslavya",
+      "Almanya, İtalya ve Japonya"
+     ],
+     "a": 4,
+     "e": "Versay düzeni Almanya'ya ağır koşullar yükledi; İtalya galip olduğu hâlde beklediği toprakları alamadı; Japonya ise Asya'da yayılmak istiyordu. Bu üç devlet düzeni zorla değiştirmeye yöneldi ve Mihver bloğunu oluşturdu. İngiltere, Fransa ve onların müttefikleri düzeni korumak isteyen statükocu devletlerdir; ABD ise bu dönemde yalnızcılık politikası izledi.",
+     "l": 1,
+     "k": "Revizyonist ve statükocu devletler"
+    },
+    {
+     "q": "I. Dünya Savaşı'ndan galip çıkmasına rağmen beklediği toprakları alamayan, ekonomik sıkıntılar ve grevlerle sarsılan İtalya'da 1922'de Roma Yürüyüşü ile iktidara gelen hareket aşağıdakilerden hangisidir?",
+     "o": [
+      "Hitler önderliğindeki Nasyonal Sosyalist hareket",
+      "Lenin önderliğindeki Bolşevik hareket",
+      "Mussolini önderliğindeki faşist hareket",
+      "Franco önderliğindeki milliyetçi hareket",
+      "Garibaldi önderliğindeki birlik hareketi"
+     ],
+     "a": 2,
+     "e": "İtalyanların sakat zafer diye nitelendirdiği hayal kırıklığı, işsizlik ve komünizm korkusu Mussolini'nin faşist hareketine zemin hazırladı; 1922'deki Roma Yürüyüşü'nden sonra kral onu hükümet kurmakla görevlendirdi. Hitler Almanya'da, Lenin Rusya'da, Franco İspanya'da iktidara geldi. Garibaldi ise 19. yüzyıldaki İtalyan birliğinin öncülerindendir.",
+     "l": 1,
+     "k": "İtalyan faşizmi; Mussolini"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi iki savaş arası dönemde ortaya çıkan totaliter rejimlerin ortak özelliklerinden biri değildir?",
+     "o": [
+      "İktidarın çok partili serbest seçimlerle düzenli olarak el değiştirmesi",
+      "Tek parti yönetiminin kurulması",
+      "Liderin yanılmaz bir figür olarak yüceltilmesi",
+      "Basın, eğitim ve sanatın propaganda amacıyla denetlenmesi",
+      "Muhaliflerin gizli polis eliyle izlenip bastırılması"
+     ],
+     "a": 0,
+     "e": "Faşist İtalya, Nazi Almanyası ve Stalin dönemi SSCB gibi totaliter rejimler tek parti, lider kültü, propaganda ve gizli polisle toplumun her alanını denetlemeye çalıştı. Muhalefetin yasaklandığı bu rejimlerde iktidarın serbest seçimlerle el değiştirmesi mümkün değildi; bu özellik çoğulcu demokrasilere aittir. Bu yüzden ortak özellik sayılamaz.",
+     "l": 1,
+     "k": "Totaliter rejimlerin özellikleri"
+    },
+    {
+     "q": "Hitler'in 1933'te şansölye olmasından kısa süre sonra meclisin hükümete kanun çıkarma yetkisi vermesi ve ardından diğer partilerin kapatılması aşağıdakilerden hangisini gösterir?",
+     "o": [
+      "Almanya'da yasama yetkisinin halkoylamasıyla meclise geri verildiğini",
+      "Demokratik kurumların yasal görünümlü yollarla tasfiye edilerek diktatörlüğe geçildiğini",
+      "Nazi Partisi'nin iktidara askerî darbeyle geldiğini",
+      "Weimar Anayasası'nın güçler ayrılığını güçlendirdiğini",
+      "Almanya'da çok partili hayatın genişlediğini"
+     ],
+     "a": 1,
+     "e": "Hitler iktidara darbeyle değil, seçimlerde birinci parti olmasının ardından atanarak geldi; Yetki Yasası ile meclisin yasama gücü hükümete geçti, kısa sürede diğer partiler kapatıldı. Böylece diktatörlük yasal bir görünüm altında kuruldu. Bu süreç çok partili hayatı genişletmemiş, ortadan kaldırmıştır; güçler ayrılığı da güçlenmemiş, yok edilmiştir.",
+     "l": 3,
+     "k": "Nazi diktatörlüğünün kuruluşu; Yetki Yasası"
+    },
+    {
+     "q": "1928 seçimlerinde oyların küçük bir bölümünü alan Nazi Partisi, buhranın ardından Almanya'da işsiz sayısının milyonlara ulaşmasıyla 1932 seçimlerinde meclisteki en büyük parti olmuştur.\nBu bilgiden aşağıdaki sonuçlardan hangisine ulaşılabilir?",
+     "o": [
+      "Nazi Partisi iktidara askerî darbeyle gelmiştir.",
+      "Almanya'da işsizlik buhrandan sonra azalmıştır.",
+      "Ekonomik bunalım, aşırı uçtaki siyasi hareketlerin yükselişini kolaylaştırmıştır.",
+      "Seçmenlerin tercihleri ekonomik koşullardan hiç etkilenmemiştir.",
+      "Nazi Partisi 1928'de tek başına iktidardaydı."
+     ],
+     "a": 2,
+     "e": "Parti oylarını, işsizliğin patladığı buhran yıllarında hızla artırmıştır; bu, ekonomik çöküşün radikal hareketlere zemin hazırladığını gösterir. Bilgide işsizliğin arttığı açıkça belirtilir, dolayısıyla azaldığı söylenemez; oyların değişimi seçmenin ekonomiden etkilendiğini kanıtlar. Parti seçimle büyüdüğü için darbe yorumu, 1928'de küçük bir parti olduğu için de tek başına iktidar yorumu yanlıştır.",
+     "l": 3,
+     "k": "Buhran ve Nazizmin yükselişi"
+    },
+    {
+     "q": "1935'te Almanya'da Yahudileri vatandaşlık haklarından yoksun bırakan ve karma evlilikleri yasaklayan düzenlemeler aşağıdakilerden hangisidir?",
+     "o": [
+      "Yetki Yasası",
+      "Weimar Anayasası",
+      "Münih Antlaşması",
+      "Versay Antlaşması",
+      "Nürnberg Yasaları"
+     ],
+     "a": 4,
+     "e": "Nürnberg Yasaları, Nazi ırkçılığını hukuka dönüştürdü; Yahudiler vatandaşlıktan çıkarıldı ve ayrımcılık sistemleşti. Bu süreç savaş yıllarındaki Holokost'a giden yolun aşamalarından biridir. Yetki Yasası (1933) hükümete kanun çıkarma yetkisi vermişti; Weimar Anayasası 1919 cumhuriyetinin anayasasıdır. Münih ve Versay ise uluslararası antlaşmalardır.",
+     "l": 1,
+     "k": "Nazi ırkçılığı; Nürnberg Yasaları"
+    },
+    {
+     "q": "Japonya'nın 1931'de Mançurya'yı işgal etmesi ve Milletler Cemiyeti'nin bu işgali kınaması üzerine örgütten çekilmesi aşağıdakilerden hangisini göstermektedir?",
+     "o": [
+      "Japonya'nın Versay düzenini korumak istediğini",
+      "Milletler Cemiyeti'nin Japonya'ya karşı ortak askerî harekât düzenlediğini",
+      "Asya'da sömürgeciliğin sona erdiğini",
+      "Milletler Cemiyeti'nin saldırgan devletleri durduracak yaptırım gücünden yoksun olduğunu",
+      "ABD'nin Milletler Cemiyeti'nin en etkili üyesi olduğunu"
+     ],
+     "a": 3,
+     "e": "Milletler Cemiyeti'nin kendi ordusu yoktu ve büyük devletler yaptırım uygulamaya yanaşmadı; Japonya kınamaya örgütten çekilerek karşılık verdi ve işgal sürdü. Bu, kolektif güvenlik sisteminin zayıflığını gösterir. Örgüt ortak askerî harekât düzenlememiştir. Japonya düzeni korumak değil değiştirmek isteyen bir devlettir; ABD ise Milletler Cemiyeti'ne hiç üye olmamıştır.",
+     "l": 3,
+     "k": "Mançurya bunalımı; Milletler Cemiyeti'nin zayıflığı"
+    },
+    {
+     "q": "Aşağıdaki gelişmelerden hangileri Milletler Cemiyeti'nin kolektif güvenlik sistemini işletemediğini gösteren örneklerdendir?\nI. Japonya'nın Mançurya'yı işgal etmesi\nII. İtalya'nın Habeşistan'ı işgal etmesi\nIII. Almanya'nın askerden arındırılmış Ren bölgesine asker sokması",
+     "o": [
+      "Yalnız I",
+      "I, II ve III",
+      "Yalnız II",
+      "I ve II",
+      "II ve III"
+     ],
+     "a": 1,
+     "e": "Üç gelişmede de saldırgan devlet hedefine ulaştı ve etkili bir yaptırımla karşılaşmadı. Mançurya işgali kınamayla geçiştirildi; Habeşistan işgalinde uygulanan ekonomik yaptırımlar petrol gibi kritik malları kapsamadığı için etkisiz kaldı; Almanya'nın 1936'da Ren bölgesine asker sokması karşısında İngiltere ve Fransa harekete geçmedi. Bu olaylar kolektif güvenliğin çöküşünü gösterir.",
+     "l": 3,
+     "k": "Kolektif güvenliğin çöküşü"
+    },
+    {
+     "q": "1936-1939 İspanya İç Savaşı'nın II. Dünya Savaşı öncesi uluslararası ilişkiler açısından önemi aşağıdakilerden hangisidir?",
+     "o": [
+      "Almanya ve İtalya'nın Franco'yu, SSCB'nin cumhuriyetçileri desteklemesiyle ideolojik kutuplaşmanın ve yeni savaş tekniklerinin sınandığı bir alan olması",
+      "İngiltere ve Fransa'nın cumhuriyetçiler yanında doğrudan savaşa girerek Almanya'yı durdurması",
+      "Milletler Cemiyeti'nin kurduğu ortak ordunun savaşı sona erdirmesi",
+      "Savaşın sonunda İspanya'da komünist bir rejimin kurulması",
+      "Almanya ile SSCB arasında kalıcı bir ittifakın doğması"
+     ],
+     "a": 0,
+     "e": "İç savaş, faşist devletlerle SSCB'nin karşıt tarafları desteklediği bir vekâlet savaşı niteliği kazandı; Alman hava kuvvetleri yeni taktikleri burada denedi. İngiltere ve Fransa karışmazlık politikası izleyerek doğrudan savaşa girmedi. Savaşı Franco kazandı ve otoriter bir rejim kurdu; komünist rejim kurulmadı. Milletler Cemiyeti'nin ortak ordusu yoktu.",
+     "l": 3,
+     "k": "İspanya İç Savaşı"
+    },
+    {
+     "q": "Almanya ile Japonya'nın 1936'da komünizmin yayılmasına karşı imzaladığı ve İtalya'nın da 1937'de katıldığı antlaşma aşağıdakilerden hangisidir?",
+     "o": [
+      "Çelik Pakt",
+      "Briand-Kellogg Paktı",
+      "Locarno Antlaşması",
+      "Anti-Komintern Paktı",
+      "Rapallo Antlaşması"
+     ],
+     "a": 3,
+     "e": "Anti-Komintern Paktı, Komünist Enternasyonal'e karşı imzalandı ve Mihver bloğunun ideolojik temelini oluşturdu; İtalya'nın katılmasıyla üçlü yapı belirginleşti. Çelik Pakt 1939'da Almanya ile İtalya arasında imzalanan askerî ittifaktır. Briand-Kellogg savaşı ulusal politika aracı olmaktan çıkarmayı, Locarno Almanya'nın batı sınırlarını güvenceye almayı amaçladı; Rapallo ise 1922 Almanya-Sovyet Rusya antlaşmasıdır.",
+     "l": 2,
+     "k": "Mihver bloğunun oluşumu"
+    },
+    {
+     "q": "1925'te Almanya'nın batı sınırlarını tanıdığı ve ardından Milletler Cemiyeti'ne kabul edilmesinin yolunu açan antlaşma aşağıdakilerden hangisidir?",
+     "o": [
+      "Versay Antlaşması",
+      "Brest-Litovsk Antlaşması",
+      "Rapallo Antlaşması",
+      "Münih Antlaşması",
+      "Locarno Antlaşması"
+     ],
+     "a": 4,
+     "e": "Locarno'da Almanya, Fransa ve Belçika ile olan sınırlarını tanıdı; İngiltere ve İtalya bu sınırların güvencesi oldu. Bu uzlaşma havası Almanya'nın 1926'da Milletler Cemiyeti'ne girmesini sağladı. Versay 1919'da Almanya'ya dayatılan barış antlaşmasıdır; Brest-Litovsk Rusya'nın savaştan çekilişini, Rapallo Almanya-Sovyet yakınlaşmasını, Münih ise 1938 Südet krizini ilgilendirir.",
+     "l": 2,
+     "k": "Locarno ve yumuşama yılları"
+    },
+    {
+     "q": "Fransa ve Belçika'nın 1923'te Ruhr'u işgal etmesinin ardından Alman savaş tazminatlarının ödenmesini ABD kredileriyle yeniden düzenleyen 1924 tarihli plan aşağıdakilerden hangisidir?",
+     "o": [
+      "Marshall Planı",
+      "Dawes Planı",
+      "Schlieffen Planı",
+      "New Deal",
+      "Truman Doktrini"
+     ],
+     "a": 1,
+     "e": "Dawes Planı, tazminat taksitlerini Almanya'nın ödeme gücüne göre yeniden düzenledi ve ABD kredileriyle Alman ekonomisini canlandırdı. Bu bağımlılık nedeniyle 1929'da ABD kredileri kesilince Almanya buhrandan en çok etkilenen ülkelerden biri oldu. Marshall Planı ve Truman Doktrini II. Dünya Savaşı sonrasına, Schlieffen Planı I. Dünya Savaşı'nın Alman savaş planına, New Deal ise ABD iç politikasına aittir.",
+     "l": 3,
+     "k": "Tazminat sorunu; Dawes Planı"
+    },
+    {
+     "q": "1928'den itibaren SSCB'de ağır sanayiye öncelik veren beş yıllık planların uygulanması ve tarımda zorla kolektifleştirmeye gidilmesi hangi liderin dönemine aittir?",
+     "o": [
+      "Lenin",
+      "Troçki",
+      "Stalin",
+      "Kruşçev",
+      "Gorbaçov"
+     ],
+     "a": 2,
+     "e": "Stalin, Lenin'in sınırlı piyasa ekonomisine izin veren Yeni Ekonomi Politikası'nı (NEP) sona erdirdi; beş yıllık planlarla ağır sanayiyi hızla büyüttü, köylü topraklarını kolektif çiftliklerde birleştirdi. Bu süreç büyük kıtlık ve baskılarla birlikte yaşandı. Troçki Stalin'in rakibiydi ve sürgüne gönderildi; Kruşçev ve Gorbaçov ise II. Dünya Savaşı'ndan sonraki dönemin liderleridir.",
+     "l": 1,
+     "k": "Stalin dönemi SSCB"
+    },
+    {
+     "q": "II. Dünya Savaşı'nın başlarında Almanya'nın tank, motorlu piyade ve uçakları birlikte kullanarak düşman hatlarını hızla yarmasına dayanan savaş yöntemi aşağıdakilerden hangisidir?",
+     "o": [
+      "Yıldırım savaşı (Blitzkrieg)",
+      "Siper savaşı",
+      "Gerilla savaşı",
+      "Yıpratma savaşı",
+      "Soğuk savaş"
+     ],
+     "a": 0,
+     "e": "Yıldırım savaşı, zırhlı birliklerle hava gücünü birleştirerek hızlı ilerlemeyi ve düşmanı toparlanmadan yenmeyi amaçlar; Polonya, Fransa ve Balkanlarda başarıyla uygulandı. Siper ve yıpratma savaşı I. Dünya Savaşı'nın Batı cephesini simgeler. Gerilla savaşı düzensiz kuvvetlerin vur-kaç taktiğidir; soğuk savaş ise II. Dünya Savaşı'ndan sonraki bloklar arası gerginliği anlatır.",
+     "l": 1,
+     "k": "Yıldırım savaşı"
+    },
+    {
+     "q": "1940'ta Almanya'ya yenilen Fransa'nın güneyinde Mareşal Petain başkanlığında kurulan ve Almanya ile iş birliği yapan yönetim aşağıdakilerden hangisidir?",
+     "o": [
+      "Özgür Fransa",
+      "Paris Komünü",
+      "Halk Cephesi",
+      "Vichy yönetimi",
+      "Weimar Cumhuriyeti"
+     ],
+     "a": 3,
+     "e": "Fransa'nın Haziran 1940'ta teslim olmasından sonra kuzeyi Alman işgaline girdi, güneyde Vichy merkezli iş birlikçi yönetim kuruldu. De Gaulle ise Londra'dan Özgür Fransa adıyla direnişi sürdürdü; ikisi sık karıştırılır. Paris Komünü 1871 ayaklanması, Halk Cephesi 1930'larda Fransa'daki sol koalisyon hükümeti, Weimar ise 1919-1933 Alman cumhuriyetidir.",
+     "l": 2,
+     "k": "Fransa'nın yenilgisi; Vichy"
+    },
+    {
+     "q": "1940 yazında Almanya'nın İngiltere'yi teslim almak için yoğun hava saldırıları düzenlemesine karşın hava üstünlüğünü sağlayamaması aşağıdaki sonuçlardan hangisini doğurmuştur?",
+     "o": [
+      "İngiltere'nin Almanya ile ayrı barış imzalaması",
+      "İngiltere'yi işgal planının ertelenmesi ve İngiltere'nin Almanya'ya karşı direnişini sürdürmesi",
+      "Almanya'nın Batı'da savaşı kesin olarak kazanması",
+      "ABD'nin Almanya safında savaşa girmesi",
+      "Fransa'nın yeniden bağımsızlığını kazanması"
+     ],
+     "a": 1,
+     "e": "Britanya Savaşı'nda İngiliz hava kuvvetleri ve radar ağı Alman hava saldırılarını püskürttü; deniz yoluyla işgal için gerekli hava üstünlüğü kurulamadığından plan ertelendi. İngiltere savaşın dışına çıkmadı ve Almanya'ya karşı direnen başlıca güç olarak kaldı. Ayrı barış yapılmadı; ABD sonradan Müttefikler safında savaşa girdi; Fransa ise 1944'e kadar işgal altında kaldı.",
+     "l": 2,
+     "k": "Britanya Savaşı"
+    },
+    {
+     "q": "ABD'nin henüz savaşa girmeden Mart 1941'de çıkardığı ve Almanya'ya karşı savaşan devletlere silah ve savaş malzemesi sağlanmasına imkân veren düzenleme aşağıdakilerden hangisidir?",
+     "o": [
+      "Marshall Planı",
+      "Truman Doktrini",
+      "Ödünç Verme ve Kiralama Kanunu",
+      "Monroe Doktrini",
+      "New Deal"
+     ],
+     "a": 2,
+     "e": "Ödünç Verme ve Kiralama Kanunu ile ABD, tarafsızlığını resmen sürdürürken İngiltere'ye, sonra SSCB'ye ve başka devletlere büyük miktarda malzeme gönderdi; Türkiye de 1941'in sonlarından itibaren bu yardımlardan yararlandı. Marshall Planı ve Truman Doktrini savaş sonrasına aittir. Monroe Doktrini 19. yüzyıl ilkesi, New Deal ise buhrana karşı iç ekonomik programdır.",
+     "l": 2,
+     "k": "ABD'nin savaşa katkısı: Ödünç Verme ve Kiralama"
+    },
+    {
+     "q": "Pasifik'te Japon donanmasının ağır kayıplar verdiği ve ABD'nin deniz üstünlüğünü ele geçirmesinde dönüm noktası sayılan 1942 tarihli deniz savaşı aşağıdakilerden hangisidir?",
+     "o": [
+      "El Alamein",
+      "Dunkirk",
+      "Kursk",
+      "Monte Cassino",
+      "Midway"
+     ],
+     "a": 4,
+     "e": "Haziran 1942'deki Midway Savaşı'nda Japonya birkaç uçak gemisini kaybetti ve Pasifik'teki saldırı gücü kırıldı; ABD bundan sonra adadan adaya ilerledi. El Alamein Kuzey Afrika'da, Kursk Doğu cephesinde yapılmış kara savaşlarıdır. Dunkirk 1940'ta İngiliz kuvvetlerinin Fransa kıyılarından tahliyesi, Monte Cassino ise İtalya cephesindeki bir muharebedir.",
+     "l": 1,
+     "k": "Pasifik cephesi: Midway"
+    },
+    {
+     "q": "1942'de Mihver kuvvetlerinin Mısır'a ve Süveyş Kanalı'na doğru ilerleyişinin durdurulduğu Kuzey Afrika muharebesi aşağıdakilerden hangisidir?",
+     "o": [
+      "El Alamein",
+      "Midway",
+      "Stalingrad",
+      "Normandiya",
+      "Dunkirk"
+     ],
+     "a": 0,
+     "e": "El Alamein'de İngiliz kuvvetleri Rommel komutasındaki Alman-İtalyan ordusunu durdurup geri püskürttü; Süveyş Kanalı ve Orta Doğu petrolleri güvenceye alındı. Midway Pasifik'teki deniz savaşıdır. Stalingrad Doğu cephesinde, Normandiya çıkarması 1944'te Fransa'da gerçekleşmiştir. Dunkirk ise 1940'taki tahliye harekâtıdır ve Kuzey Afrika ile ilgisi yoktur.",
+     "l": 1,
+     "k": "Kuzey Afrika cephesi: El Alamein"
+    },
+    {
+     "q": "Aşağıdaki gelişmelerin kronolojik sırası hangisinde doğru verilmiştir?\nI. Japonya'nın Pearl Harbor'a saldırması\nII. İtalya'nın Müttefiklere teslim olması\nIII. Almanya, İtalya ve Japonya arasında Üçlü Pakt'ın imzalanması\nIV. Almanya'nın Sovyetler Birliği'ne saldırması",
+     "o": [
+      "III - I - IV - II",
+      "III - IV - I - II",
+      "IV - III - I - II",
+      "I - III - IV - II",
+      "III - IV - II - I"
+     ],
+     "a": 1,
+     "e": "Üçlü Pakt Eylül 1940'ta imzalandı. Almanya Haziran 1941'de SSCB'ye saldırdı; Japonya Aralık 1941'de Pearl Harbor'ı vurdu. İtalya ise Müttefiklerin Sicilya'ya çıkmasının ardından Eylül 1943'te teslim oldu. Doğru sıra III - IV - I - II'dir. En sık hata, aynı yıl içindeki SSCB saldırısı ile Pearl Harbor'ın sırasını karıştırmaktır: Haziran, Aralık'tan önce gelir.",
+     "l": 3,
+     "k": "II. Dünya Savaşı kronolojisi"
+    },
+    {
+     "q": "Şubat 1945'te Roosevelt, Churchill ve Stalin'in bir araya gelerek Almanya'nın işgal bölgelerine ayrılmasını, SSCB'nin Japonya'ya karşı savaşa girmesini ve Birleşmiş Milletler'in kurulmasına ilişkin adımları görüştüğü konferans aşağıdakilerden hangisidir?",
+     "o": [
+      "Potsdam Konferansı",
+      "Tahran Konferansı",
+      "Münih Konferansı",
+      "Kahire Konferansı",
+      "Yalta Konferansı"
+     ],
+     "a": 4,
+     "e": "Yalta, savaşın son aylarında Avrupa'nın geleceğine ilişkin temel kararların alındığı konferanstır; San Francisco'ya davet edilecek devletler için Mihver'e savaş ilanı şartı da burada belirlendi. Tahran (1943) ikinci cephe kararının, Potsdam (Temmuz-Ağustos 1945) Almanya'nın yenilgisi sonrasındaki uygulama kararlarının konferansıdır. Münih 1938'e, Kahire ise Aralık 1943 görüşmelerine aittir.",
+     "l": 2,
+     "k": "Savaş konferansları: Yalta"
+    },
+    {
+     "q": "Kasım 1943'te Roosevelt, Churchill ve Stalin'in ilk kez bir araya geldiği Tahran Konferansı'nda alınan kararlardan biri aşağıdakilerden hangisidir?",
+     "o": [
+      "Batı Avrupa'da Almanya'ya karşı ikinci bir cephe açılması",
+      "Almanya'nın dört işgal bölgesine ayrılmasının uygulanması",
+      "Japonya'ya atom bombası atılması",
+      "Nazi yöneticilerinin uluslararası mahkemede yargılanmasının başlatılması",
+      "Birleşmiş Milletler Antlaşması'nın imzalanması"
+     ],
+     "a": 0,
+     "e": "Stalin'in uzun süredir istediği Batı'da ikinci cephe, Tahran'da kararlaştırıldı ve Haziran 1944'te Normandiya çıkarmasıyla gerçekleşti; Türkiye'nin savaşa katılması konusu da gündeme geldi. Almanya'nın işgal bölgelerinin uygulanması ve yargılamalar Almanya'nın 1945'teki yenilgisinden sonradır. BM Antlaşması Haziran 1945'te San Francisco'da imzalandı; atom bombası ise Ağustos 1945'te kullanıldı.",
+     "l": 3,
+     "k": "Tahran Konferansı ve ikinci cephe"
+    },
+    {
+     "q": "II. Dünya Savaşı sırasında Nazi Almanyası'nın başta Yahudiler olmak üzere çeşitli toplulukları toplama ve imha kamplarında sistemli biçimde yok etmesine verilen ad aşağıdakilerden hangisidir?",
+     "o": [
+      "Anschluss",
+      "Yıldırım savaşı",
+      "Yatıştırma politikası",
+      "Holokost",
+      "Hayat sahası"
+     ],
+     "a": 3,
+     "e": "Holokost, Nazi rejiminin ırkçı ideolojisi doğrultusunda milyonlarca Yahudi ile Roman, engelli ve diğer toplulukları sistemli biçimde öldürmesidir; savaş sonrasında insanlığa karşı suç kavramının gelişmesine yol açtı. Anschluss 1938'de Avusturya'nın ilhakıdır. Yıldırım savaşı bir askerî yöntem, yatıştırma bir dış politika anlayışı, hayat sahası ise Nazi yayılmacılığının gerekçesidir.",
+     "l": 1,
+     "k": "Holokost"
+    },
+    {
+     "q": "Hitler'in Alman ırkının doğuda yeni topraklara yayılması gerektiği düşüncesine dayanan ve Sovyetler Birliği'ne saldırının ideolojik gerekçelerinden biri olan kavram aşağıdakilerden hangisidir?",
+     "o": [
+      "Yatıştırma (Appeasement)",
+      "Kolektif güvenlik",
+      "Hayat sahası (Lebensraum)",
+      "Yalnızcılık (İzolasyonizm)",
+      "Self-determinasyon"
+     ],
+     "a": 2,
+     "e": "Hayat sahası düşüncesi, Almanların Doğu Avrupa ve Rusya topraklarını ele geçirip yerleşmesini öngörüyordu; Polonya'nın işgali ve SSCB'ye saldırı bu ideolojiyle meşrulaştırıldı. Yatıştırma İngiltere ve Fransa'nın taviz politikası, kolektif güvenlik Milletler Cemiyeti'nin ilkesi, yalnızcılık ABD'nin iki savaş arasındaki dış politikasıdır. Self-determinasyon ise Wilson ilkeleriyle öne çıkan ulusların kendi kaderini belirleme hakkıdır.",
+     "l": 2,
+     "k": "Nazi yayılmacılığı: hayat sahası"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi II. Dünya Savaşı'nın sonuçlarından biri değildir?",
+     "o": [
+      "Birleşmiş Milletler'in kurulması",
+      "Sömürgelerde bağımsızlık hareketlerinin hızlanması",
+      "Almanya'nın işgal bölgelerine ayrılması",
+      "Avrupa devletlerinin dünya siyasetindeki üstünlüklerini pekiştirmesi",
+      "Nükleer silahların uluslararası ilişkileri belirleyen bir unsur olması"
+     ],
+     "a": 3,
+     "e": "Savaş Avrupa'yı ekonomik ve askerî olarak yıprattı; dünya siyasetinde öncülük ABD ile SSCB'ye geçti ve iki kutuplu düzen doğdu. Bu yüzden Avrupa'nın üstünlüğünü pekiştirdiği söylenemez. BM'nin kurulması, zayıflayan sömürgeci devletlere karşı bağımsızlık hareketlerinin hızlanması, Almanya'nın işgal bölgelerine ayrılması ve nükleer çağın başlaması savaşın doğrudan sonuçlarıdır.",
+     "l": 2,
+     "k": "II. Dünya Savaşı'nın sonuçları"
+    },
+    {
+     "q": "II. Dünya Savaşı'nın Avrupa'da sona ermesini sağlayan gelişme aşağıdakilerden hangisidir?",
+     "o": [
+      "Japonya'nın Eylül 1945'te teslim belgesini imzalaması",
+      "Almanya'nın Mayıs 1945'te koşulsuz teslim olması",
+      "İtalya'nın 1943'te Müttefiklere teslim olması",
+      "Müttefiklerin 1944'te Normandiya'ya çıkarma yapması",
+      "Yalta Konferansı'nın toplanması"
+     ],
+     "a": 1,
+     "e": "Berlin'in düşmesinin ardından Almanya Mayıs 1945'in başında koşulsuz teslim oldu ve Avrupa'daki savaş sona erdi. Japonya'nın teslimi savaşın Asya-Pasifik'te ve bütünüyle bitişidir. İtalya'nın teslimi ve Normandiya çıkarması Almanya'nın yenilgisini hızlandıran ara aşamalar, Yalta ise savaş sonrasını planlayan bir konferanstır; hiçbiri Avrupa'da savaşı bitirmemiştir.",
+     "l": 1,
+     "k": "Savaşın sona ermesi"
+    },
+    {
+     "q": "İngiltere ve Fransa'nın Münih'te Almanya'nın Südet bölgesine ilişkin taleplerini kabul etmesinden birkaç ay sonra Almanya'nın Çekoslovakya'nın geri kalanını da işgal etmesi aşağıdaki sonuçlardan hangisine yol açmıştır?",
+     "o": [
+      "Almanya'nın Milletler Cemiyeti'ne yeniden katılması",
+      "İngiltere ve Fransa'nın Almanya ile askerî ittifak kurması",
+      "Taviz politikasının saldırgan devleti durdurmadığının anlaşılması ve İngiltere ile Fransa'nın Polonya'ya güvence vermesi",
+      "SSCB'nin Polonya'yı Almanya'ya karşı savunma sözü vermesi",
+      "Almanya'nın Doğu Avrupa'daki bütün taleplerinden vazgeçmesi"
+     ],
+     "a": 2,
+     "e": "Mart 1939'daki Prag işgali, Münih'te verilen tavizlerin Hitler'i yatıştırmadığını açıkça gösterdi; İngiltere ve Fransa sıradaki hedef olarak görülen Polonya'ya güvence verdi. Bu güvence, Eylül 1939'da Almanya Polonya'ya saldırınca iki devletin savaş ilan etmesinin dayanağı oldu. Almanya taleplerinden vazgeçmedi; SSCB ise Ağustos 1939'da Almanya ile saldırmazlık paktı imzaladı.",
+     "l": 3,
+     "k": "Yatıştırma politikasının çöküşü"
+    },
+    {
+     "q": "II. Dünya Savaşı boyunca Türkiye'nin dış politikasını en iyi özetleyen ifade aşağıdakilerden hangisidir?",
+     "o": [
+      "Savaşın başından itibaren Mihver Devletleri yanında savaşa katılma",
+      "Savaşın başından itibaren Müttefikler yanında bütün cephelerde savaşma",
+      "Komşu ülkelerin topraklarını ele geçirmeye yönelik yayılmacı bir politika",
+      "Uluslararası örgütlerden ve antlaşmalardan tamamen uzak durma",
+      "Savaşa girmeden bağımsızlığını ve toprak bütünlüğünü korumayı amaçlayan, dengelere dayalı bir politika"
+     ],
+     "a": 4,
+     "e": "Türkiye, İnönü yönetiminde savaşa sürüklenmemeyi temel hedef edindi; İngiltere ve Fransa ile ittifak yaptı ama Almanya ile de saldırmazlık paktı imzaladı ve iki taraf arasında denge kurdu. Ancak savaşın sonunda, BM'ye kurucu üye olabilmek için Şubat 1945'te sembolik olarak savaş ilan etti. Türkiye hiçbir cephede savaşmamış, yayılmacı bir politika izlememiş ve antlaşmalardan uzak durmamıştır.",
+     "l": 1,
+     "k": "Türkiye'nin II. Dünya Savaşı politikası"
+    },
+    {
+     "q": "1939'da İngiltere ve Fransa ile imzalanan ittifak antlaşmasına eklenen bir protokolle Türkiye'nin, antlaşmadan doğan yükümlülüklerinin kendisini Sovyetler Birliği ile silahlı çatışmaya sürükleyemeyeceğini kabul ettirmesi aşağıdakilerden hangisini gösterir?",
+     "o": [
+      "Türkiye'nin ittifaka girerken Sovyetler Birliği ile karşı karşıya gelmekten özenle kaçındığını",
+      "Türkiye'nin Sovyetler Birliği'ne savaş ilan etmeye hazırlandığını",
+      "İngiltere ve Fransa'nın Sovyetler Birliği ile ittifak kurduğunu",
+      "Türkiye'nin Mihver Devletleri'ne katıldığını",
+      "Türkiye'nin Boğazları Sovyetler Birliği'ne açtığını"
+     ],
+     "a": 0,
+     "e": "Ağustos 1939'da Almanya ile SSCB'nin anlaşması yeni bir tehlike yarattı; Türkiye bu protokolle Batılı müttefiklerinin yanında yer alırken kuzeydeki güçlü komşusuyla savaşa sürüklenmeyi engelledi. Bu, savaşa girmeme ve dengeyi koruma kaygısının göstergesidir. Protokol SSCB'ye karşı bir savaş hazırlığını değil, tersine bundan kaçınmayı anlatır; Türkiye Mihver'e katılmamış, Boğazlar rejimini de değiştirmemiştir.",
+     "l": 3,
+     "k": "1939 Türk-İngiliz-Fransız İttifakı ve SSCB protokolü"
+    },
+    {
+     "q": "İtalya'nın Haziran 1940'ta savaşa girmesi üzerine İngiltere ve Fransa ittifak gereği Türkiye'nin de savaşa girmesini beklemiş; Türkiye ise askerî hazırlıksızlığını ve antlaşmadaki Sovyetler Birliği ile ilgili protokolü gerekçe göstererek savaş dışında kalmıştır.\nBu durum aşağıdakilerden hangisini göstermektedir?",
+     "o": [
+      "Türkiye'nin İngiltere ve Fransa ile ittifakını feshederek Mihver'e katıldığını",
+      "Türkiye'nin İtalya'ya savaş ilan ettiğini",
+      "İngiltere ve Fransa'nın Türkiye'yi ittifaktan çıkardığını",
+      "Türkiye'nin ittifak yükümlülüklerini kendi güvenliğini öncelleyerek yorumladığını",
+      "Türkiye'nin askerî bakımdan savaşa tamamen hazır olduğunu"
+     ],
+     "a": 3,
+     "e": "Fransa'nın aynı günlerde çökmekte olması ve ordunun modern silahlardan yoksunluğu karşısında Türkiye, antlaşmanın kendisine tanıdığı gerekçelere dayanarak savaş dışı kaldı; ittifakı resmen bozmadı. Bu, yükümlülüklerin ülke güvenliği ölçüsünde yorumlandığını gösterir. Türkiye İtalya'ya savaş ilan etmemiş, Mihver'e katılmamıştır; hazırlıksızlığı bizzat gerekçe gösterdiği için tamamen hazır olduğu da söylenemez.",
+     "l": 2,
+     "k": "Türkiye'nin savaş dışı kalma politikası"
+    },
+    {
+     "q": "Türkiye'nin Nisan 1944'te Almanya'ya krom satışını durdurması ve Ağustos 1944'te Almanya ile diplomatik ilişkilerini kesmesi aşağıdakilerden hangisini gösterir?",
+     "o": [
+      "Savaşın Müttefikler lehine dönmesiyle Türkiye'nin politikasını Müttefiklere yaklaştırdığını",
+      "Türkiye'nin Almanya ile ittifak kurduğunu",
+      "Türkiye'nin savaşın başından beri Almanya'ya hiç ham madde satmadığını",
+      "Türkiye'nin Müttefiklerle bütün ilişkilerini kestiğini",
+      "Türkiye'nin Almanya'ya karşı fiilen cepheye asker gönderdiğini"
+     ],
+     "a": 0,
+     "e": "Krom, Alman silah sanayisi için stratejik bir ham maddeydi; Türkiye Müttefik baskısı ve savaşın Almanya aleyhine dönmesi üzerine satışı durdurdu, ardından ilişkileri kesti. Bu adımlar Müttefiklere doğru aşamalı yakınlaşmayı gösterir. Satışın durdurulması, daha önce satış yapıldığını da ortaya koyar; Türkiye ise hiçbir cepheye asker göndermemiştir.",
+     "l": 2,
+     "k": "Krom meselesi; Türkiye'nin Müttefiklere yakınlaşması"
+    },
+    {
+     "q": "II. Dünya Savaşı sırasında Türkiye'nin Montrö Boğazlar Sözleşmesi'ni uygulayarak savaşan devletlerin savaş gemilerinin Boğazlardan geçişine izin vermemesi aşağıdakilerden hangisine katkı sağlamıştır?",
+     "o": [
+      "Boğazların uluslararası bir komisyona devredilmesine",
+      "Türkiye'nin tarafsızlığını korumasına ve Boğazların denetimini elinde tutmasına",
+      "Türkiye'nin Mihver Devletleri'ne katılmasına",
+      "Sovyetler Birliği'nin Boğazlarda üs kurmasına",
+      "Montrö Sözleşmesi'nin savaş sırasında yürürlükten kaldırılmasına"
+     ],
+     "a": 1,
+     "e": "Montrö, Türkiye'nin savaşta tarafsız kalması durumunda savaşan devletlerin savaş gemilerinin Boğazlardan geçişini kısıtlıyordu; Türkiye bu hükmü uygulayarak iki tarafa da bahane vermedi ve tarafsızlığını korudu. Boğazlar Komisyonu Montrö ile zaten kaldırılmıştı. Sözleşme savaş boyunca yürürlükte kaldı; SSCB'nin üs talebi ise savaştan sonra gündeme gelmiş ve Türkiye tarafından reddedilmiştir.",
+     "l": 2,
+     "k": "Montrö'nün savaş sırasında uygulanması"
+    },
+    {
+     "q": "Atatürk'ün ölümünden sonra cumhurbaşkanı seçilen ve II. Dünya Savaşı yıllarında Türkiye'yi yöneten İsmet İnönü'ye CHP tarafından verilen unvan aşağıdakilerden hangisidir?",
+     "o": [
+      "Ebedî Şef",
+      "Gazi",
+      "Millî Şef",
+      "Başbuğ",
+      "Mareşal"
+     ],
+     "a": 2,
+     "e": "İnönü, 1938'de cumhurbaşkanı seçildikten sonra CHP'nin değişmez genel başkanı oldu ve parti tüzüğünde Millî Şef olarak anıldı; Atatürk için ise Ebedî Şef unvanı kullanıldı. Gazi unvanı Atatürk'e Sakarya Zaferi'nden sonra TBMM tarafından verilmişti. Mareşal rütbesi Atatürk ve Fevzi Çakmak'a aittir; Başbuğ ise eski Türklerde komutan anlamında kullanılan bir sözcüktür.",
+     "l": 1,
+     "k": "İnönü dönemi: Millî Şef"
+    },
+    {
+     "q": "II. Dünya Savaşı yıllarında Türkiye ekonomisi ile ilgili\nI. Seferberlik nedeniyle tarım ve sanayi üretiminde iş gücü sıkıntısı yaşanmıştır.\nII. Temel tüketim mallarında karaborsa ve hızlı fiyat artışları görülmüştür.\nIII. Devlet ekonomiye müdahaleyi tamamen bırakarak serbest piyasaya geçmiştir.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I ve II"
+     ],
+     "a": 4,
+     "e": "Türkiye savaşa girmese de büyük bir orduyu silah altında tuttu; üretimden çekilen iş gücü tarım ve sanayi üretimini düşürdü. Kıtlık, karaborsa ve fiyat artışları yaşandı. Üçüncü yargı yanlıştır: Devlet müdahaleyi bırakmadı, tersine olağanüstü yetkiler alarak fiyat, üretim ve dağıtımı denetledi, yeni vergiler koydu ve bazı ürünleri karneyle dağıttı.",
+     "l": 2,
+     "k": "Savaş yıllarında Türkiye ekonomisi"
+    },
+    {
+     "q": "Almanya ile Sovyetler Birliği'nin Ağustos 1939'da saldırmazlık paktı imzalaması Türkiye'nin dış politikasını aşağıdakilerden hangisi yönünde etkilemiştir?",
+     "o": [
+      "Türkiye'nin Almanya ve SSCB ile üçlü bir ittifak kurmasını sağlamıştır.",
+      "SSCB ile ortak bir güvenlik düzenlemesi umudunu zayıflatarak İngiltere ve Fransa ile ittifakı hızlandırmıştır.",
+      "Türkiye'yi Balkan Antantı'ndan çekilmeye zorlamıştır.",
+      "Türkiye'nin Montrö Sözleşmesi'ni feshetmesine yol açmıştır.",
+      "Türkiye'nin İngiltere ve Fransa ile ilişkilerini kesmesine neden olmuştur."
+     ],
+     "a": 1,
+     "e": "Türkiye, Batılı devletlerle ittifak yaparken SSCB ile de güvenlik iş birliği arıyordu; ancak Alman-Sovyet yakınlaşmasıyla 1939 sonbaharındaki Moskova görüşmeleri sonuçsuz kaldı. Bunun üzerine Ekim 1939'da İngiltere ve Fransa ile ittifak imzalandı. Türkiye Almanya ve SSCB ile üçlü ittifak kurmadı, Batılı müttefikleriyle ilişkilerini kesmedi; Montrö de yürürlükte kaldı.",
+     "l": 3,
+     "k": "Alman-Sovyet Paktı'nın Türkiye'ye etkisi"
+    },
+    {
+     "q": "II. Dünya Savaşı sırasında Türkiye'nin Müttefiklerin savaşa girme çağrılarına karşı hava savunması, modern silah ve teçhizat eksikliğini öne sürmesi aşağıdakilerden hangisinin göstergesidir?",
+     "o": [
+      "Türkiye'nin savaşa girmeyi ancak askerî hazırlığı tamamlandığında düşüneceğini belirterek zaman kazanmaya çalıştığının",
+      "Türkiye'nin Mihver Devletleri'nden silah yardımı aldığının",
+      "Türkiye ordusunun savaşa tamamen hazır olduğunun",
+      "Müttefiklerin Türkiye'ye hiçbir yardım teklif etmediğinin",
+      "Türkiye'nin savaşın başında Müttefiklere savaş ilan ettiğinin"
+     ],
+     "a": 0,
+     "e": "Adana ve Kahire görüşmelerinde Türkiye, savaşa girmek için büyük miktarda silah ve hava desteği gerektiğini öne sürdü; bu tutum, hazırlık şartı üzerinden zaman kazanarak savaş dışı kalma stratejisinin parçasıydı. Eksiklik vurgusu ordunun tam hazır olmadığını gösterir. Müttefikler yardım teklif etmişti; Türkiye Müttefiklere değil, 1945'te Mihver'e savaş ilan etmiştir.",
+     "l": 3,
+     "k": "Türkiye'nin savaşa girmeme stratejisi"
+    },
+    {
+     "q": "İki savaş arası dönemde İngiltere ve Fransa'nın, Almanya'nın Versay hükümlerini çiğneyen adımlarına sert karşılık vermek yerine tavizlerle savaşı önlemeye çalışmasının nedenleri arasında aşağıdakilerden hangisi gösterilemez?",
+     "o": [
+      "Kamuoyunun yeni bir büyük savaştan derin biçimde kaçınması",
+      "Silahlanmalarının henüz yetersiz olması",
+      "Bazı çevrelerin Almanya'yı komünizme karşı bir set olarak görmesi",
+      "Buhranın yarattığı ekonomik sıkıntıların askerî harcamaları sınırlaması",
+      "Almanya'nın Milletler Cemiyeti'nin en güçlü kurucu üyesi olması"
+     ],
+     "a": 4,
+     "e": "Yatıştırma politikasının arkasında I. Dünya Savaşı'nın acı hatırası, yetersiz silahlanma, buhranın bütçeleri daraltması ve Almanya'yı Sovyet komünizmine karşı bir set olarak görme eğilimi vardı. Almanya ise Milletler Cemiyeti'nin kurucusu değildi; 1926'da üye olmuş, 1933'te de örgütten çekilmişti. Bu yüzden bu ifade yatıştırmanın nedeni sayılamaz.",
+     "l": 3,
+     "k": "Yatıştırma (appeasement) politikasının nedenleri"
+    },
+    {
+     "q": "İki savaş arası dönemde ABD'nin Milletler Cemiyeti'ne üye olmaması ve Avrupa'daki siyasi sorunlara karışmaktan kaçınması aşağıdaki politikalardan hangisiyle açıklanır?",
+     "o": [
+      "Kolektif güvenlik",
+      "Yatıştırma",
+      "Yalnızcılık (izolasyonizm)",
+      "Çevreleme",
+      "Hayat sahası"
+     ],
+     "a": 2,
+     "e": "ABD Senatosu Versay Antlaşması'nı onaylamadı ve ülke, Başkan Wilson'ın önerdiği Milletler Cemiyeti'ne katılmadı; Avrupa'nın siyasi sorunlarından uzak durma eğilimi yalnızcılık olarak adlandırılır. Kolektif güvenlik Milletler Cemiyeti'nin ilkesi, yatıştırma İngiltere ve Fransa'nın politikası, hayat sahası Nazi yayılmacılığıdır. Çevreleme ise ABD'nin savaş sonrası SSCB'ye karşı izlediği politikadır.",
+     "l": 1,
+     "k": "ABD'nin yalnızcılık politikası"
+    },
+    {
+     "q": "Bir tarihçi şöyle yazar: \"Versay'da Almanya'ya savaşın tek sorumlusu olarak ağır tazminat, toprak kaybı ve ordu sınırlaması yüklendi; bu antlaşma bir barış değil, yirmi yıllık bir ateşkes oldu.\"\nTarihçinin bu değerlendirmesiyle aşağıdakilerden hangisi vurgulanmaktadır?",
+     "o": [
+      "Versay Antlaşması'nın Almanya'yı güçlendirdiği",
+      "I. Dünya Savaşı'ndan sonra Avrupa'da kalıcı barışın sağlandığı",
+      "Almanya'nın savaş tazminatı ödemekten muaf tutulduğu",
+      "I. Dünya Savaşı sonrası kurulan düzenin yeni bir savaşın tohumlarını taşıdığı",
+      "Milletler Cemiyeti'nin bütün sorunları çözdüğü"
+     ],
+     "a": 3,
+     "e": "Tarihçi, Versay'ın ağır koşullarının Almanya'da intikam duygusunu besleyerek yirmi yıl sonra yeni bir savaşa yol açtığını, bu yüzden gerçek bir barış olmadığını ileri sürer. Ateşkes benzetmesi kalıcı barış yorumunu çürütür. Ağır tazminattan söz edildiği için muafiyet ya da güçlenme yorumları metinle çelişir; Milletler Cemiyeti'nden ise hiç söz edilmemektedir.",
+     "l": 3,
+     "k": "Versay düzeni ve II. Dünya Savaşı'nın nedenleri"
+    }
+   ]
+  },
+  {
+   "id": "ayt_tar_soguk_savas",
+   "title": "Soğuk Savaş Dönemi Türkiye ve Dünya",
+   "minutes": 9,
+   "kaynak": "MEB Ortaöğretim Çağdaş Türk ve Dünya Tarihi Dersi Öğretim Programı (12. sınıf, Soğuk Savaş Dönemi ünitesi: blokların oluşumu, paylaşılamayan Orta Doğu, Uzak Doğu'da çatışma, Asya ve Afrika'nın kurtuluşu, Soğuk Savaş döneminde Türkiye); ÖSYM YKS AYT Sosyal Bilimler-2 Tarih kapsamı",
+   "summary": [
+    [
+     "İki kutuplu dünya",
+     "II. Dünya Savaşı'ndan sonra Avrupa'nın eski büyük güçleri zayıfladı; ABD liberal-kapitalist Batı Bloku'nun, SSCB ise komünist Doğu Bloku'nun lideri oldu. İki süper güç doğrudan savaşmadan ittifaklar, silahlanma, propaganda ve vekâlet savaşlarıyla rekabet etti; bu döneme Soğuk Savaş denir. Birleşmiş Milletler 1945'te kuruldu ve Türkiye kurucu üyeler arasında yer aldı."
+    ],
+    [
+     "Blokların kurumlaşması",
+     "ABD, Sovyet yayılmasını sınırlamak (çevreleme) için 1947'de Truman Doktrini'ni ve Marshall Planı'nı ilan etti; 1949'da NATO kuruldu. SSCB buna Kominform (1947), COMECON (1949) ve Batı Almanya'nın NATO'ya alınmasının ardından Varşova Paktı (1955) ile karşılık verdi. Almanya 1949'da ikiye bölündü; Berlin Duvarı 1961'de örüldü."
+    ],
+    [
+     "Türkiye'nin Batı'ya yönelişi",
+     "SSCB'nin 1945'te 1925 tarihli Dostluk ve Tarafsızlık Antlaşması'nı yenilemeyeceğini bildirmesi, Boğazlarda üs ve Kars-Ardahan talepleri Türkiye'yi Batı'ya yaklaştırdı. Türkiye Truman ve Marshall yardımlarından yararlandı, Avrupa Konseyi'ne (1949) katıldı, Kore'ye asker gönderdi ve 1952'de NATO üyesi oldu."
+    ],
+    [
+     "Uzak Doğu'da çatışma",
+     "1949'da Mao önderliğinde Çin Halk Cumhuriyeti kuruldu. 1950'de Kuzey Kore'nin 38. paralelin güneyine saldırmasıyla Kore Savaşı başladı; SSCB'nin Güvenlik Konseyi'ni boykot ettiği bir dönemde BM müdahale kararı aldı. 1953 ateşkesi kesin barış getirmedi. Hindiçini'de Fransa 1954'te Dien Bien Phu'da yenildi; Vietnam 17. paralelden bölündü."
+    ],
+    [
+     "Paylaşılamayan Orta Doğu",
+     "İsrail 1948'de kuruldu ve ilk Arap-İsrail savaşı başladı; Türkiye İsrail'i 1949'da tanıdı. 1956 Süveyş Bunalımı İngiltere ve Fransa'nın bölgedeki etkisini zayıflattı, ABD ve SSCB'yi öne çıkardı. Türkiye, Bağdat Paktı (1955) ve Eisenhower Doktrini ile Batı'nın bölge politikasını desteklediği için Arap dünyasıyla ilişkilerinde gerginlik yaşadı."
+    ],
+    [
+     "Asya ve Afrika'nın kurtuluşu",
+     "Sömürge imparatorluklarının çözülmesiyle Hindistan ve Pakistan (1947), Endonezya (1949), Gana (1957), Cezayir (1962) gibi devletler bağımsızlık kazandı; 1960 'Afrika Yılı' olarak anıldı. 1955 Bandung Konferansı'nın ardından 1961'de Belgrad'da Bağlantısızlar Hareketi doğdu. Türkiye Bandung'da Batı yanlısı tezleri savundu."
+    ],
+    [
+     "Silahlanma ve uzay yarışı",
+     "SSCB 1949'da atom bombası yaptı; nükleer tekel sona erdi. 1957'de Sputnik'in fırlatılması ABD'de şok etkisi yarattı, NASA kuruldu (1958). 1961'de Gagarin uzaya çıkan ilk insan oldu; ABD 1969'da Ay'a insan indirdi. Küba Füze Krizi (1962) dünyayı nükleer savaşın eşiğine getirdi; ABD gizlice Türkiye'deki Jüpiter füzelerini çekmeyi kabul etti."
+    ],
+    [
+     "Türkiye'de çok partili hayat",
+     "1945'te Millî Kalkınma Partisi, 1946'da Demokrat Parti kuruldu. 1946 seçimleri ilk tek dereceli seçimdi ancak açık oy-gizli tasnif ile yapıldı. 1950 seçim kanunu gizli oy, açık tasnif ve yargı güvencesi getirdi; 14 Mayıs 1950'de iktidar seçimle değişti. DP liberal ekonomi, tarımda makineleşme ve yol yatırımlarıyla büyümeyi sağladı; 1950'lerin sonunda enflasyon, dış borç ve muhalefetle gerginlik arttı."
+    ],
+    [
+     "27 Mayıs ve 1961 Anayasası",
+     "Tahkikat Komisyonu tartışmaları ve öğrenci olaylarının ardından 27 Mayıs 1960'ta ordu yönetime el koydu; Millî Birlik Komitesi kuruldu. Yassıada yargılamaları sonunda Menderes, Zorlu ve Polatkan idam edildi. Kurucu Meclis'in hazırladığı 1961 Anayasası halkoylamasıyla kabul edildi; Anayasa Mahkemesi, iki meclisli yapı, sosyal devlet ilkesi ve geniş özgürlükler getirdi."
+    ],
+    [
+     "Kıbrıs sorununun doğuşu",
+     "1878'de İngiltere yönetimine geçen ada, Lozan'da İngiltere'ye bırakıldı. 1950'lerde Rumlar Enosis'i istedi, EOKA silahlı eylemlere başladı; Türkiye önce statükoyu, sonra Taksim tezini savundu. 1959 Zürih-Londra antlaşmalarıyla 1960'ta iki toplumun ortaklığına dayanan Kıbrıs Cumhuriyeti kuruldu. 1963 Kanlı Noel, 1964 BM Barış Gücü ve Johnson Mektubu sorunu derinleştirdi."
+    ]
+   ],
+   "mustKnow": [
+    "Truman Doktrini 1947: Türkiye ve Yunanistan'a askerî-ekonomik yardım; çevreleme politikasının ilk somut adımı.",
+    "Marshall Planı (1947) → OEEC (1948, Türkiye kurucu); karşılığı COMECON (1949).",
+    "NATO 4 Nisan 1949 Washington; 5. madde kolektif savunma; Türkiye ve Yunanistan 18 Şubat 1952'de üye.",
+    "Varşova Paktı 1955: Batı Almanya'nın NATO'ya katılmasına tepki.",
+    "Kore Savaşı 1950–1953: Türk Tugayı, Kunuri; ateşkes 38. paralel civarı, barış antlaşması yok.",
+    "Balkan Paktı: 1953 Ankara (dostluk), 1954 Bled (ittifak) — Türkiye, Yunanistan, Yugoslavya.",
+    "Bağdat Paktı 1955 Türkiye-Irak; 1959'da Irak ayrılınca CENTO; ABD tam üye değil.",
+    "Küba Füze Krizi Ekim 1962 → Jüpiter füzeleri Türkiye'den söküldü, kırmızı hat (1963).",
+    "1946 seçimi: ilk tek dereceli seçim, açık oy-gizli tasnif; 1950: gizli oy-açık tasnif, yargı güvencesi.",
+    "27 Mayıs 1960 → Millî Birlik Komitesi (Cemal Gürsel) → 1961 Anayasası (halkoylamasıyla kabul edilen ilk anayasa).",
+    "Kıbrıs: Enosis (Rum hedefi), Taksim (Türk tezi), 1960 Kıbrıs Cumhuriyeti, garantörler Türkiye-Yunanistan-İngiltere.",
+    "1963 Kanlı Noel → 1964 BM Barış Gücü → 5 Haziran 1964 Johnson Mektubu → Türkiye'de çok yönlü dış politika arayışı."
+   ],
+   "haps": [
+    {
+     "f": "Soğuk Savaş'ta ABD'nin temel stratejisinin adı?",
+     "b": "Çevreleme (containment): SSCB'nin yayılmasını Truman, Marshall, NATO ve bölgesel paktlarla sınırlamak.",
+     "hot": true
+    },
+    {
+     "f": "Batı girişimi → Doğu karşılığı",
+     "b": "Truman/Marshall → Kominform (1947), COMECON (1949); NATO (1949) + Batı Almanya'nın üyeliği (1955) → Varşova Paktı (1955).",
+     "hot": true
+    },
+    {
+     "f": "Türkiye'nin NATO yolunda anahtar adım?",
+     "b": "Kore Savaşı'na asker göndermesi (1950); üyelik 18 Şubat 1952."
+    },
+    {
+     "f": "Kore'de BM kararı neden veto edilmedi?",
+     "b": "SSCB, Çin'in BM'deki temsili meselesi yüzünden Güvenlik Konseyi'ni boykot ediyordu."
+    },
+    {
+     "f": "1946 ve 1950 seçimleri farkı?",
+     "b": "1946: açık oy, gizli tasnif (ilk tek dereceli). 1950: gizli oy, açık tasnif, yargı gözetimi → DP iktidarı."
+    },
+    {
+     "f": "Enosis – Taksim – Ortaklık devleti",
+     "b": "Enosis: adanın Yunanistan'a bağlanması (Rum). Taksim: adanın bölünmesi (Türk tezi). 1960: iki toplumun ortaklığına dayalı Kıbrıs Cumhuriyeti."
+    },
+    {
+     "f": "Süveyş Bunalımı (1956) sonucu?",
+     "b": "İngiltere ve Fransa'nın Orta Doğu'daki etkisi geriledi; ABD ve SSCB belirleyici oldu; Nasır Arap dünyasında güçlendi."
+    },
+    {
+     "f": "Bandung (1955) ve Belgrad (1961)?",
+     "b": "Bandung: Asya-Afrika ülkelerinin konferansı; Belgrad: Bağlantısızlar Hareketi'nin ilk zirvesi (Tito, Nasır, Nehru, Sukarno)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "1945 sonrasında ABD ile SSCB arasında doğrudan bir sıcak çatışmaya dönüşmeden; ittifaklar, silahlanma, propaganda ve başka ülkelerde yaşanan vekâlet savaşları yoluyla sürdürülen küresel rekabete ne ad verilir?",
+     "o": [
+      "Soğuk Savaş",
+      "Silahlı Barış",
+      "Yumuşama (Detant)",
+      "Dekolonizasyon",
+      "Bağlantısızlık"
+     ],
+     "a": 0,
+     "e": "Doğrudan savaşa dönüşmeyen, ideolojik ve askerî-ekonomik rekabet 1945–1991 arasındaki Soğuk Savaş'ı tanımlar. Silahlı Barış I. Dünya Savaşı öncesi Avrupa'daki silahlanma dönemidir. Yumuşama, 1960'ların sonundan itibaren gerginliğin azaldığı evredir. Dekolonizasyon sömürgelerin bağımsızlığı, bağlantısızlık ise bloklar dışında kalma politikasıdır.",
+     "l": 1,
+     "k": "Soğuk Savaş kavramı; iki kutuplu sistem"
+    },
+    {
+     "q": "İngiltere'nin 1947 başında Yunanistan ve Türkiye'ye yaptığı desteği artık sürdüremeyeceğini bildirmesi üzerine ABD Başkanı'nın Kongre'den iki ülkeye yardım istemesi aşağıdakilerden hangisiyle sonuçlanmıştır?",
+     "o": [
+      "Marshall Planı'nın uygulamaya konması",
+      "NATO'nun kurulması",
+      "Eisenhower Doktrini'nin açıklanması",
+      "Truman Doktrini'nin ilan edilmesi",
+      "Balkan Paktı'nın imzalanması"
+     ],
+     "a": 3,
+     "e": "Mart 1947'de açıklanan Truman Doktrini, Sovyet baskısı altındaki Yunanistan ve Türkiye'ye askerî ve ekonomik yardımı öngördü; ABD'nin çevreleme politikasının ilk somut adımıdır. Marshall Planı aynı yıl ama tüm Avrupa'nın ekonomik kalkınmasına yönelikti. NATO 1949'da, Balkan Paktı 1953–1954'te, Eisenhower Doktrini ise 1957'de Orta Doğu için ortaya çıktı.",
+     "l": 2,
+     "k": "Truman Doktrini (1947)"
+    },
+    {
+     "q": "1945–1947 yılları arasında Türk dış politikasında görülen temel değişim aşağıdakilerden hangisidir?",
+     "o": [
+      "Sovyetler Birliği ile ittifak antlaşması imzalanması",
+      "Savaş yıllarındaki denge ve tarafsızlık politikasından Batı Bloku'na açıkça yönelinmesi",
+      "Bağlantısızlar Hareketi'nin kurucuları arasında yer alınması",
+      "Balkan ülkeleriyle tüm ilişkilerin kesilmesi",
+      "Orta Doğu'da tarafsızlık ilan edilerek bölgesel paktlara karşı çıkılması"
+     ],
+     "a": 1,
+     "e": "SSCB'nin 1925 antlaşmasını yenilememesi, Boğazlarda üs ve Kars-Ardahan talepleri Türkiye'yi savaş yıllarındaki denge siyasetinden vazgeçirip ABD ve İngiltere'ye yaklaştırdı. SSCB ile ittifak tam tersidir. Bağlantısızlar Hareketi 1961'de kuruldu ve Türkiye içinde yer almadı. Türkiye sonraki yıllarda Balkan ve Bağdat paktlarına öncülük ettiği için diğer seçenekler de yanlıştır.",
+     "l": 1,
+     "k": "SSCB'nin 1945 talepleri; Türk dış politikasında Batı'ya yöneliş"
+    },
+    {
+     "q": "Nisan 1946'da ABD'nin Washington Büyükelçisi Münir Ertegün'ün naaşını İstanbul'a getiren Missouri zırhlısının ziyareti, dönemin koşullarında aşağıdakilerden hangisinin göstergesi olarak yorumlanmıştır?",
+     "o": [
+      "Türkiye'nin NATO'ya üye olduğu",
+      "Boğazlar rejiminin ABD lehine değiştirildiği",
+      "Türkiye'nin Marshall yardımı almaya başladığı",
+      "ABD'nin Türkiye'de askerî üs kurduğu",
+      "ABD'nin Sovyet baskısına karşı Türkiye'nin yanında olduğu"
+     ],
+     "a": 4,
+     "e": "Missouri'nin ziyareti, SSCB'nin Boğazlar ve Doğu Anadolu talepleriyle Türkiye'yi sıkıştırdığı günlerde ABD'nin Türkiye'ye desteğini simgeleyen bir jest olarak algılandı. Türkiye NATO'ya 1952'de katıldı, Marshall yardımı 1948'de başladı. Montrö rejimi değişmedi; ABD ile üslere ilişkin düzenlemeler ise NATO üyeliğinden sonraki yıllara aittir.",
+     "l": 2,
+     "k": "Missouri zırhlısının İstanbul ziyareti (1946)"
+    },
+    {
+     "q": "Marshall Planı yardımlarının 1950'li yıllarda Türkiye'ye etkileriyle ilgili olarak\nI. Tarımda traktör kullanımı ve makineleşme hızlandı.\nII. Karayolu yapımına ağırlık verilerek ulaşımda demir yolundan kara yoluna doğru bir kayma başladı.\nIII. Ağır sanayi yatırımları devlet eliyle hızla artırıldı.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Marshall yardımları Türkiye'de ağırlıkla tarıma ve altyapıya yöneldi; traktör sayısı arttı, 1950'de Karayolları Genel Müdürlüğü kurularak yol ağı genişletildi ve ulaşım politikası kara yoluna kaydı. Yardım veren taraf, Türkiye'nin tarım ve hammadde üretimine odaklanmasını öngördüğü için devlet eliyle ağır sanayi atılımı bu dönemin özelliği değildir; bu yüzden III. öncül yanlıştır.",
+     "l": 3,
+     "k": "Marshall Planı'nın Türkiye'ye etkileri"
+    },
+    {
+     "q": "4 Nisan 1949'da imzalanan Kuzey Atlantik Antlaşması'nın 5. maddesinin özü aşağıdakilerden hangisidir?",
+     "o": [
+      "Üyelerin ortak para birimi kullanması",
+      "Üyeler arasında gümrük vergilerinin kaldırılması",
+      "Üyelerden birine yapılan silahlı saldırının tüm üyelere yapılmış sayılması",
+      "Sömürgelerin bağımsızlığının ortaklaşa tanınması",
+      "Nükleer silahların üyeler arasında eşit paylaştırılması"
+     ],
+     "a": 2,
+     "e": "NATO'nun temel ilkesi kolektif savunmadır: bir üyeye yapılan saldırı hepsine yapılmış sayılır ve üyeler gerekli gördükleri karşılığı verir. Ortak para ve gümrük birliği ekonomik bütünleşmenin, yani AET ve AB sürecinin konusudur. NATO'nun sömürgelerle ya da nükleer silahların paylaştırılmasıyla ilgili böyle bir hükmü yoktur.",
+     "l": 1,
+     "k": "Kuzey Atlantik Antlaşması m. 5 (kolektif savunma)"
+    },
+    {
+     "q": "Türkiye'nin NATO'ya ilk başvurusu sonuçsuz kalmış, ancak kısa süre sonra üyeliği kabul edilmiştir.\nBu değişimde aşağıdakilerden hangisinin etkili olduğu söylenebilir?",
+     "o": [
+      "Türkiye'nin Bağdat Paktı'nı kurması",
+      "Küba Füze Krizi'nin barışçıl yolla çözülmesi",
+      "Türkiye'nin Avrupa Ekonomik Topluluğu ile ortaklık antlaşması imzalaması",
+      "Varşova Paktı'nın kurulması",
+      "Türkiye'nin Kore Savaşı'na asker göndererek Batı ittifakına bağlılığını göstermesi"
+     ],
+     "a": 4,
+     "e": "1950'de Kore'ye tugay gönderen Türkiye, savaş alanında gösterdiği başarıyla Batı'nın güvenini kazandı ve 18 Şubat 1952'de NATO üyesi oldu. Bağdat Paktı (1955), Varşova Paktı (1955), Ankara Antlaşması (1963) ve Küba krizi (1962) üyelikten sonraki olaylardır; kronolojik olarak etkili olamazlar.",
+     "l": 2,
+     "k": "Türkiye'nin NATO üyeliği (1952); Kore Savaşı"
+    },
+    {
+     "q": "Haziran 1950'de Kuzey Kore ordusu 38. paraleli aşarak Güney Kore'ye girdiğinde BM Güvenlik Konseyi askerî müdahale kararı alabilmiş, bu karar veto edilmemiştir.\nKararın veto edilmemesini mümkün kılan durum aşağıdakilerden hangisidir?",
+     "o": [
+      "Çin Halk Cumhuriyeti'nin Güvenlik Konseyi'nde ABD'yi desteklemesi",
+      "SSCB'nin, Çin'in BM'deki temsili meselesi nedeniyle o sırada Güvenlik Konseyi toplantılarını boykot etmesi",
+      "Güvenlik Konseyi'nde veto yetkisinin henüz tanımlanmamış olması",
+      "SSCB'nin Kuzey Kore'nin saldırısını kınaması",
+      "Türkiye'nin Güvenlik Konseyi daimi üyesi olarak karara destek vermesi"
+     ],
+     "a": 1,
+     "e": "Çin'in BM koltuğu 1971'e kadar Tayvan'daki Milliyetçi Çin yönetimindeydi; SSCB bu nedenle 1950 başından itibaren Konsey'i boykot ediyordu ve veto hakkını kullanamadı. Çin Halk Cumhuriyeti o yıllarda BM üyesi değildi. Veto yetkisi BM Antlaşması'yla baştan tanımlanmıştı. SSCB saldırıyı kınamadı; Türkiye de hiçbir zaman daimi üye olmadı.",
+     "l": 3,
+     "k": "Kore Savaşı ve BM Güvenlik Konseyi (1950)"
+    },
+    {
+     "q": "Kore Savaşı (1950–1953) ile ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Savaş, Soğuk Savaş'ın Asya'daki ilk büyük sıcak çatışmalarından biridir.",
+      "Çin Halk Cumhuriyeti savaşa Kuzey Kore'nin yanında katılmıştır.",
+      "Türkiye BM kuvvetleri içinde bir tugayla yer almıştır.",
+      "Savaş, Kore Yarımadası'nın tek bir devlet altında birleşmesiyle sonuçlanmıştır.",
+      "1953'teki ateşkesten sonra kalıcı bir barış antlaşması imzalanmamıştır."
+     ],
+     "a": 3,
+     "e": "1953 Panmunjom ateşkesi sınırı yaklaşık olarak 38. paralel civarında dondurdu; Kuzey ve Güney Kore ayrı devletler olarak kaldı, bu nedenle birleşme ifadesi yanlıştır. Diğer ifadeler doğrudur: Kore, ideolojik bölünmenin Asya'daki ilk büyük sıcak çatışmasıydı; Çin gönüllüleri Kuzey'in yanında savaştı; Türk Tugayı Kunuri'de öne çıktı ve barış antlaşması hâlâ yoktur.",
+     "l": 3,
+     "k": "Kore Savaşı'nın sonuçları"
+    },
+    {
+     "q": "Fransa'nın Hindiçini'deki sömürge yönetimini fiilen sona erdiren ve ardından Vietnam'ın 17. paralelden ikiye ayrılmasına yol açan 1954 yenilgisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Dien Bien Phu",
+      "Kunuri",
+      "Stalingrad",
+      "Domuzlar Körfezi",
+      "Inchon"
+     ],
+     "a": 0,
+     "e": "1954'te Dien Bien Phu'da Vietnamlı kuvvetlere yenilen Fransa, Cenevre Konferansı'nda Hindiçini'den çekilmeyi kabul etti; Vietnam 17. paralelden kuzey ve güney olarak bölündü. Kunuri ve Inchon Kore Savaşı'na, Stalingrad II. Dünya Savaşı'na, Domuzlar Körfezi ise 1961'de ABD destekli Küba çıkarmasına ait adlardır.",
+     "l": 1,
+     "k": "Hindiçini Savaşı; Cenevre Konferansı (1954)"
+    },
+    {
+     "q": "Bağdat Paktı ile ilgili olarak\nI. Türkiye ile Irak arasında imzalanan antlaşmayla başlamış, İngiltere, Pakistan ve İran da katılmıştır.\nII. ABD paktın kurucu ve tam üyesi olmuştur.\nIII. Irak'taki 1958 darbesinin ardından bu ülkenin ayrılmasıyla örgüt yeni bir ad almıştır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve III",
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "1955'te Türkiye-Irak antlaşmasıyla doğan pakta İngiltere, Pakistan ve İran katıldı. 1958 darbesinden sonra Irak'ın 1959'da çekilmesiyle örgüt CENTO adını aldı ve merkezi Ankara'ya taşındı. ABD pakta destek verip komitelerinde yer aldıysa da tam üye olmadı; bu yüzden II. öncül yanlıştır.",
+     "l": 2,
+     "k": "Bağdat Paktı (1955) – CENTO"
+    },
+    {
+     "q": "1953–1954'te Türkiye, Yunanistan ve Yugoslavya arasında kurulan Balkan Paktı kısa sürede işlevini yitirmiştir.\nBu durumun nedenleri arasında aşağıdakilerden hangisi gösterilebilir?",
+     "o": [
+      "Türkiye'nin NATO'dan ayrılması",
+      "Yunanistan'ın Varşova Paktı'na katılması",
+      "Yugoslavya'nın NATO'ya üye olması",
+      "Stalin'in ölümünden sonra Yugoslavya'nın SSCB ile yakınlaşması ve Kıbrıs sorunu nedeniyle Türk-Yunan ilişkilerinin bozulması",
+      "Paktın Birleşmiş Milletler tarafından feshedilmesi"
+     ],
+     "a": 3,
+     "e": "Pakt, Sovyet tehdidine karşı kurulmuştu. 1953'te Stalin ölünce Yugoslavya Moskova ile ilişkilerini düzeltti; 1955'ten sonra Kıbrıs anlaşmazlığı Türkiye ile Yunanistan'ı karşı karşıya getirdi. Böylece paktın iki ayağı zayıfladı. Türkiye NATO'dan ayrılmadı, Yunanistan Varşova Paktı'na girmedi; Yugoslavya ise ne NATO'ya katıldı ne de pakt BM tarafından feshedildi.",
+     "l": 3,
+     "k": "Balkan Paktı (1953 Ankara, 1954 Bled)"
+    },
+    {
+     "q": "1956'da Mısır'ın Süveyş Kanalı'nı millîleştirmesinin ardından İngiltere, Fransa ve İsrail'in başlattığı harekât, ABD ve SSCB'nin baskısıyla durdurulmuştur.\nBu gelişmenin Orta Doğu'daki güç dengesine etkisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Mısır'ın Bağdat Paktı'na katılması",
+      "İngiltere ve Fransa'nın bölgedeki etkisinin gerileyip ABD ve SSCB'nin belirleyici güç hâline gelmesi",
+      "Süveyş Kanalı'nın uluslararası denetime bırakılması",
+      "İsrail'in Sina Yarımadası'nı kalıcı olarak ilhak etmesi",
+      "Arap ülkelerinin NATO'ya üye olması"
+     ],
+     "a": 1,
+     "e": "Süveyş Bunalımı, eski sömürge güçlerinin süper güçlerin onayı olmadan bölgede hareket edemeyeceğini gösterdi; İngiltere ve Fransa çekildi, Nasır Arap dünyasının lideri olarak öne çıktı. Mısır Bağdat Paktı'na karşı bir tutum izledi. Kanal Mısır'da kaldı, İsrail Sina'dan çekildi ve hiçbir Arap ülkesi NATO'ya üye olmadı.",
+     "l": 3,
+     "k": "Süveyş Bunalımı (1956)"
+    },
+    {
+     "q": "1950'li yıllarda Türkiye'nin Bağdat Paktı'na öncülük etmesi, Eisenhower Doktrini'ni desteklemesi ve 1958 Lübnan bunalımında İncirlik Üssü'nün ABD tarafından kullanılması aşağıdaki sonuçlardan hangisini doğurmuştur?",
+     "o": [
+      "Türkiye'nin Avrupa Konseyi'nden çıkarılması",
+      "Türkiye'nin İslam Konferansı Örgütü'nün kurucu lideri olması",
+      "ABD'nin Türkiye'ye silah ambargosu uygulaması",
+      "Türkiye'nin Bağlantısızlar Hareketi'ne katılması",
+      "Türkiye'nin Arap ülkeleriyle ilişkilerinin gerilmesi"
+     ],
+     "a": 4,
+     "e": "Türkiye bu yıllarda Orta Doğu'da Batı'nın sözcüsü gibi hareket ettiği için Nasır'ın Mısır'ı ve Suriye başta olmak üzere Arap dünyasında tepki gördü; Türkiye bu yalnızlığı 1960'ların ortasından sonra gidermeye çalıştı. ABD ambargosu 1975'te Kıbrıs nedeniyle uygulandı. Türkiye Avrupa Konseyi'nden çıkarılmadı ve Bağlantısızlar Hareketi'ne katılmadı.",
+     "l": 3,
+     "k": "1950'lerde Türkiye'nin Orta Doğu politikası"
+    },
+    {
+     "q": "Türkiye'nin İsrail'i Mart 1949'da tanıyarak bu devleti tanıyan ilk Müslüman nüfuslu ülke olması, dönemin dış politika tercihlerinden en çok hangisiyle ilişkilendirilebilir?",
+     "o": [
+      "Bağlantısızlar Hareketi'nin ilkelerine bağlılık",
+      "Arap Birliği'nin kararlarına uyulması",
+      "Batı Bloku ile uyumlu bir dış politika izlenmesi",
+      "SSCB ile kurulan ittifakın gereği olması",
+      "İslam Konferansı Örgütü'nün tavsiyesine uyulması"
+     ],
+     "a": 2,
+     "e": "1949'da Türkiye, Batı ittifakına girmek için ABD ve Batı Avrupa ile uyumlu adımlar atıyordu; İsrail'in tanınması da bu Batı yönelimli dış politikanın parçası olarak değerlendirilir. Bağlantısızlar Hareketi 1961'de, İslam Konferansı Örgütü 1969'da doğdu. Arap Birliği İsrail'in tanınmasına karşıydı; Türkiye'nin SSCB ile ittifakı da yoktu.",
+     "l": 2,
+     "k": "Türkiye'nin İsrail'i tanıması (1949)"
+    },
+    {
+     "q": "1955 Bandung Konferansı'nda Türkiye'nin tutumu aşağıdakilerden hangisidir?",
+     "o": [
+      "Bağlantısızlar Hareketi'nin kurucu bildirisini hazırlamak",
+      "Sovyetler Birliği'nin bölgedeki politikalarını desteklemek",
+      "Batı Bloku'nun tezlerini savunarak tarafsızlık akımına mesafeli durmak",
+      "Konferansa katılmayı reddetmek",
+      "Sömürgeciliği savunan bir bildiri yayımlamak"
+     ],
+     "a": 2,
+     "e": "Türkiye Bandung'a katıldı, ancak heyet komünizmin de bir tür sömürgecilik olduğunu vurgulayarak Batı ittifakını savundu ve tarafsızlık eğilimine mesafeli kaldı; bu tutum Asya-Afrika ülkelerinde eleştirildi. Bağlantısızlar Hareketi 1961'de Belgrad'da kuruldu ve Türkiye yer almadı. Türkiye ne SSCB'yi destekledi ne de sömürgeciliği savunan bir bildiri yayımladı.",
+     "l": 2,
+     "k": "Bandung Konferansı (1955)"
+    },
+    {
+     "q": "1960 yılının dünya tarihinde \"Afrika Yılı\" olarak anılmasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Afrika Birliği'nin bu yıl kurulması",
+      "Güney Afrika'da ırk ayrımının sona ermesi",
+      "Süveyş Kanalı'nın açılması",
+      "Cezayir Savaşı'nın başlaması",
+      "Bu yıl çok sayıda Afrika ülkesinin bağımsızlığını kazanması"
+     ],
+     "a": 4,
+     "e": "1960'ta başta Fransız sömürgeleri olmak üzere çok sayıda Afrika ülkesi bağımsızlık kazandı; dekolonizasyonun Afrika'daki doruk noktası olduğu için 'Afrika Yılı' denir. Afrika Birliği Örgütü 1963'te kuruldu. Güney Afrika'da apartheid 1990'larda sona erdi. Süveyş Kanalı 1869'da açıldı; Cezayir Savaşı 1954'te başlayıp 1962'de bağımsızlıkla bitti.",
+     "l": 1,
+     "k": "Dekolonizasyon; 1960 Afrika Yılı"
+    },
+    {
+     "q": "Soğuk Savaş döneminde sömürgelerin bağımsızlık kazanmasıyla ilgili olarak\nI. Yeni bağımsız devletlerin bir kısmı Bağlantısızlar Hareketi içinde yer almıştır.\nII. ABD ve SSCB bu ülkeleri ekonomik ve askerî yardımlarla kendi bloklarına çekmeye çalışmıştır.\nIII. Sömürgeciliğin sona ermesi Birleşmiş Milletler'in üye sayısını azaltmıştır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "Yalnız III",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 1,
+     "e": "Yeni devletlerin önemli bir kısmı Bandung'dan sonra Bağlantısızlar Hareketi'nde buluştu; süper güçler ise yardım, silah ve danışmanlarla bu ülkeleri etki alanlarına katmaya çalıştı. Bağımsızlığını kazanan her devlet BM'ye üye olduğu için örgütün üye sayısı azalmadı, tam tersine hızla arttı; bu nedenle III. öncül yanlıştır.",
+     "l": 2,
+     "k": "Dekolonizasyon ve Soğuk Savaş"
+    },
+    {
+     "q": "SSCB'nin 1957'de Sputnik'i yörüngeye oturtmasından sonra ABD'nin uzay çalışmalarını tek çatı altında toplamak amacıyla 1958'de kurduğu kurum aşağıdakilerden hangisidir?",
+     "o": [
+      "NATO",
+      "CENTO",
+      "SEATO",
+      "NASA",
+      "OEEC"
+     ],
+     "a": 3,
+     "e": "Sputnik şoku ABD'de bilim, eğitim ve uzay yatırımlarını hızlandırdı; 1958'de sivil uzay ajansı NASA kuruldu ve uzay yarışı 1969'da Ay'a insan indirilmesine kadar sürdü. NATO, CENTO ve SEATO askerî ittifaklardır; OEEC ise Marshall yardımlarını düzenlemek için 1948'de kurulan ekonomik örgüttür.",
+     "l": 1,
+     "k": "Uzay yarışı; NASA (1958)"
+    },
+    {
+     "q": "I. Domuzlar Körfezi çıkarması\nII. Küba Devrimi'yle Castro'nun iktidara gelmesi\nIII. Washington-Moskova kırmızı hattının kurulması\nIV. Küba Füze Krizi\nYukarıdaki gelişmelerin kronolojik sıralaması aşağıdakilerden hangisidir?",
+     "o": [
+      "II - I - IV - III",
+      "I - II - III - IV",
+      "II - IV - I - III",
+      "IV - II - I - III",
+      "I - IV - II - III"
+     ],
+     "a": 0,
+     "e": "Castro 1959'da iktidara geldi; ABD destekli sürgünlerin Domuzlar Körfezi çıkarması Nisan 1961'de başarısız oldu; SSCB'nin Küba'ya füze yerleştirmesi Ekim 1962 krizine yol açtı; krizden çıkarılan ders üzerine 1963'te kırmızı hat kuruldu. Doğru sıra II, I, IV, III'tür (cevap II - I - IV - III). Devrimi çıkarmadan sonraya ya da krizi devrimden önceye koyan sıralamalar yanlıştır.",
+     "l": 2,
+     "k": "Küba Devrimi (1959) ve Küba Füze Krizi (1962)"
+    },
+    {
+     "q": "1962 Küba Füze Krizi'nin sonuçlarıyla ilgili olarak\nI. SSCB, Küba'daki füzelerini sökmeyi kabul etmiştir.\nII. ABD, Küba'yı işgal etmeme güvencesi vermiş ve Türkiye'deki Jüpiter füzelerini kaldırmıştır.\nIII. İki süper güç, nükleer savaş riskini azaltacak doğrudan iletişim ve silah denetimi adımlarına yönelmiştir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I, II ve III",
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "Krizin çözümünde SSCB füzeleri çekti; ABD Küba'yı işgal etmeyeceğini açıkladı ve gizli tutulan uzlaşma gereği 1963'te Türkiye ile İtalya'daki Jüpiter füzelerini kaldırdı. Nükleer savaşın eşiğinden dönülmesi, kırmızı hat ve 1963 Kısmi Nükleer Deneme Yasağı gibi adımlarla yumuşamanın zeminini hazırladı. Bu nedenle üç öncül de doğrudur.",
+     "l": 3,
+     "k": "Küba Füze Krizi'nin sonuçları"
+    },
+    {
+     "q": "Stalin'in 1953'teki ölümünden sonra SSCB yönetimine gelen Kruşçev'in, kapitalist ve sosyalist sistemlerin savaşmadan rekabet edebileceğini öngören dış politika anlayışı aşağıdakilerden hangisidir?",
+     "o": [
+      "Çevreleme",
+      "Domino teorisi",
+      "Glasnost",
+      "Barış içinde bir arada yaşama",
+      "Brejnev Doktrini"
+     ],
+     "a": 3,
+     "e": "Kruşçev 1956'daki Komünist Parti kongresinde Stalin dönemini eleştirdi ve iki sistemin savaşmadan yarışabileceğini savunan 'barış içinde bir arada yaşama' görüşünü öne çıkardı. Çevreleme ve domino teorisi ABD'nin yaklaşımlarıdır. Glasnost 1980'lerde Gorbaçov'un açıklık politikası, Brejnev Doktrini ise 1968'de sosyalist ülkelere müdahaleyi meşrulaştıran anlayıştır.",
+     "l": 2,
+     "k": "Destalinizasyon; barış içinde bir arada yaşama"
+    },
+    {
+     "q": "Sovyetler Birliği'nin Truman Doktrini ve Marshall Planı'na tepki olarak 1947'de Avrupa'daki komünist partiler arasında eş güdüm sağlamak amacıyla kurduğu yapı aşağıdakilerden hangisidir?",
+     "o": [
+      "Komintern",
+      "Kominform",
+      "Varşova Paktı",
+      "NATO",
+      "Avrupa Konseyi"
+     ],
+     "a": 1,
+     "e": "Kominform (Komünist Enformasyon Bürosu) 1947'de kuruldu ve Doğu Bloku'nun siyasi disiplinini sağlamayı amaçladı; Yugoslavya 1948'de buradan çıkarıldı. Komintern 1919'da kurulup 1943'te kapatılmıştı. Varşova Paktı 1955 tarihli askerî ittifaktır. NATO ve Avrupa Konseyi ise Batı'ya ait kuruluşlardır.",
+     "l": 1,
+     "k": "Kominform (1947)"
+    },
+    {
+     "q": "Güneydoğu Asya'da komünizmin yayılmasını önlemek amacıyla ABD önderliğinde 1954'te kurulan savunma örgütü aşağıdakilerden hangisidir?",
+     "o": [
+      "CENTO",
+      "COMECON",
+      "OEEC",
+      "ASEAN",
+      "SEATO"
+     ],
+     "a": 4,
+     "e": "SEATO (Güneydoğu Asya Antlaşması Örgütü), Hindiçini'deki gelişmelerin ardından 1954'te ABD önderliğinde kuruldu ve çevreleme politikasının Asya halkasını oluşturdu. CENTO, Bağdat Paktı'nın 1959 sonrasındaki adıdır. COMECON Doğu Bloku'nun ekonomik örgütü, OEEC Marshall yardımlarının düzenleyicisidir. ASEAN ise 1967'de kurulan bölgesel iş birliği örgütüdür.",
+     "l": 1,
+     "k": "SEATO (1954)"
+    },
+    {
+     "q": "İngiltere'nin 1947'de Hindistan'dan çekilmesiyle bölgede yaşanan gelişme aşağıdakilerden hangisidir?",
+     "o": [
+      "Hindistan'ın Fransız sömürgesi hâline gelmesi",
+      "Pakistan'ın SSCB'ye katılması",
+      "Hindistan ve Pakistan'ın ayrı devletler olarak bağımsızlığını kazanması",
+      "Hindistan'ın Varşova Paktı'na üye olması",
+      "Bölgenin BM vesayetine bırakılması"
+     ],
+     "a": 2,
+     "e": "1947'de İngiliz yönetimi sona erdiğinde alt kıta ağırlıklı olarak Hindu nüfuslu Hindistan ve Müslüman nüfuslu Pakistan olarak bölündü; bu ayrılık büyük göçlere ve Keşmir sorununa yol açtı. Hindistan Fransız sömürgesi olmadı, Varşova Paktı'na girmedi; tersine Bağlantısızlar Hareketi'nin öncüsü oldu. Pakistan Batı yanlısı paktlarda yer aldı.",
+     "l": 1,
+     "k": "Hindistan ve Pakistan'ın bağımsızlığı (1947)"
+    },
+    {
+     "q": "Türkiye'de çok partili hayata geçiş sürecinde 1945'te Nuri Demirağ tarafından kurulan ve cumhuriyet döneminin bu süreçteki ilk muhalefet partisi kabul edilen parti aşağıdakilerden hangisidir?",
+     "o": [
+      "Demokrat Parti",
+      "Millet Partisi",
+      "Millî Kalkınma Partisi",
+      "Serbest Cumhuriyet Fırkası",
+      "Terakkiperver Cumhuriyet Fırkası"
+     ],
+     "a": 2,
+     "e": "Millî Kalkınma Partisi Temmuz 1945'te kuruldu ve çok partili döneme geçişin ilk adımı oldu, ancak etkili bir kitle partisine dönüşemedi. Demokrat Parti 1946'da, Millet Partisi 1948'de kuruldu. Terakkiperver Cumhuriyet Fırkası (1924) ve Serbest Cumhuriyet Fırkası (1930) Atatürk dönemindeki çok partili hayat denemeleridir.",
+     "l": 1,
+     "k": "Millî Kalkınma Partisi (1945)"
+    },
+    {
+     "q": "Türkiye'de 1945'ten sonra çok partili hayata geçilmesinin nedenleriyle ilgili olarak\nI. Birleşmiş Milletler'e katılım ve Batı ile yakınlaşmanın demokratikleşmeyi gerekli kılması\nII. Savaş yıllarının ekonomik sıkıntıları nedeniyle tek parti yönetimine yönelik hoşnutsuzluğun artması\nIII. Sovyetler Birliği'nin Türkiye'den çok partili sisteme geçmesini talep etmesi\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I, II ve III",
+      "I ve II"
+     ],
+     "a": 4,
+     "e": "Demokrasi vurgusu taşıyan BM Antlaşması ve Batı ittifakına girme isteği ile savaş yıllarındaki darlık, Varlık Vergisi ve Millî Korunma uygulamalarının yarattığı tepki geçişi hızlandırdı. SSCB'nin böyle bir talebi olmadı; Sovyet talepleri toprak ve Boğazlarla ilgiliydi. Bu nedenle III. yargı yanlıştır.",
+     "l": 2,
+     "k": "Çok partili hayata geçişin nedenleri"
+    },
+    {
+     "q": "21 Temmuz 1946 genel seçimlerini Türk seçim tarihi açısından önemli kılan yeniliklerden biri aşağıdakilerden hangisidir?",
+     "o": [
+      "Kadınların ilk kez milletvekili seçimlerine katılması",
+      "Milletvekillerinin seçmenler tarafından doğrudan seçildiği ilk tek dereceli genel seçim olması",
+      "Gizli oy ve açık tasnif ilkesinin ilk kez uygulanması",
+      "Seçimlerin yargı gözetiminde yapılması",
+      "İktidarın seçimle el değiştirmesi"
+     ],
+     "a": 1,
+     "e": "1946 seçimleri tek dereceli sisteme göre yapıldı, ancak açık oy-gizli tasnif uygulandığı için tartışmalı oldu. Kadınlar milletvekili seçimlerine ilk kez 1935'te katıldı. Gizli oy-açık tasnif ve yargı güvencesi 1950 seçim kanunuyla geldi; iktidar da ilk kez 14 Mayıs 1950'de seçimle değişti.",
+     "l": 2,
+     "k": "1946 seçimleri; tek dereceli seçim"
+    },
+    {
+     "q": "14 Mayıs 1950 seçimlerinde iktidarın sandık yoluyla barışçıl biçimde değişmesini kolaylaştıran gelişme aşağıdakilerden hangisidir?",
+     "o": [
+      "Seçmen yaşının 18'e indirilmesi",
+      "İki dereceli seçim sistemine geri dönülmesi",
+      "Seçimlerin Birleşmiş Milletler gözetiminde yapılması",
+      "Gizli oy, açık tasnif ve yargı gözetimini getiren seçim kanununun çıkarılması",
+      "Muhalefet partilerinin seçimden önce birleştirilmesi"
+     ],
+     "a": 3,
+     "e": "Şubat 1950'de çıkarılan seçim kanunu oyların gizli verilip açık sayılmasını ve seçimlerin yargıçların gözetiminde yapılmasını sağladı; seçmen güveni arttı ve DP büyük bir zaferle iktidara geldi. İki dereceli sisteme dönülmedi; seçim BM gözetiminde yapılmadı. Seçmen yaşı 18'e çok sonra, 1995'te indirildi; muhalefet partileri de birleşmedi.",
+     "l": 2,
+     "k": "1950 seçim kanunu; 14 Mayıs 1950 seçimi"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 1950–1960 yıllarında Demokrat Parti iktidarının ekonomi politikasının özelliklerinden biri değildir?",
+     "o": [
+      "Beş yıllık kalkınma planlarıyla planlı ekonomiye geçilmesi",
+      "Özel teşebbüsün ve tarımın desteklenmesi",
+      "Yabancı sermayeyi teşvik eden düzenlemeler yapılması",
+      "Karayolu yatırımlarının hızlandırılması",
+      "Dönemin sonlarında dış borç ve enflasyon sorunlarının ağırlaşması"
+     ],
+     "a": 0,
+     "e": "Planlı ekonomiye geçiş 27 Mayıs'tan sonra kurulan Devlet Planlama Teşkilatı ve 1963'te başlayan Birinci Beş Yıllık Kalkınma Planı ile gerçekleşti; DP döneminin özelliği değildir. DP liberal bir anlayışla tarımı ve özel sektörü destekledi, 1954'te yabancı sermaye ve petrol kanunlarını çıkardı, yolları genişletti; 1950'lerin sonunda borç ve enflasyon 1958 istikrar kararlarını zorunlu kıldı.",
+     "l": 2,
+     "k": "Demokrat Parti dönemi ekonomisi (1950–1960)"
+    },
+    {
+     "q": "Nisan 1960'ta TBMM'de Demokrat Parti milletvekillerinden oluşturulan ve muhalefetin ve basının faaliyetlerini soruşturmak üzere geniş yetkilerle donatılan komisyon aşağıdakilerden hangisidir?",
+     "o": [
+      "Tahkikat Komisyonu",
+      "Millî Birlik Komitesi",
+      "Temsilciler Meclisi",
+      "Danışma Meclisi",
+      "Vatan Cephesi"
+     ],
+     "a": 0,
+     "e": "Tahkikat Komisyonu'nun kurulması muhalefet ve üniversite gençliği tarafından demokrasiye aykırı bulundu, protestolar 27 Mayıs müdahalesinden önceki gerginliği tırmandırdı. Millî Birlik Komitesi müdahaleyi yapan askerî yönetimdir; Temsilciler Meclisi Kurucu Meclis'in sivil kanadıdır. Danışma Meclisi 1981'e aittir. Vatan Cephesi ise DP'nin 1958'de kurduğu taraftar örgütlenmesidir.",
+     "l": 1,
+     "k": "Tahkikat Komisyonu (1960)"
+    },
+    {
+     "q": "1961 Anayasası'nı hazırlayan Kurucu Meclis aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Millet Meclisi ile Cumhuriyet Senatosu",
+      "Millî Güvenlik Konseyi ile Danışma Meclisi",
+      "Heyet-i Temsiliye ile Meclis-i Mebusan",
+      "Millî Birlik Komitesi ile Temsilciler Meclisi",
+      "Anayasa Mahkemesi ile Danıştay"
+     ],
+     "a": 3,
+     "e": "27 Mayıs'tan sonra Millî Birlik Komitesi ile siyasi parti ve meslek kuruluşlarının temsilcilerinden oluşan Temsilciler Meclisi birlikte Kurucu Meclis'i oluşturdu; anayasa 9 Temmuz 1961'de halkoyuyla kabul edildi. Millet Meclisi ve Cumhuriyet Senatosu 1961 Anayasası'nın getirdiği yasama organıdır. Millî Güvenlik Konseyi ile Danışma Meclisi 1982 Anayasası'nı hazırlamıştır.",
+     "l": 2,
+     "k": "1961 Kurucu Meclis"
+    },
+    {
+     "q": "1924 Anayasası, milletin egemenliğini tek başına kullanan meclisin çoğunluğunu sınırlayacak güçlü denetim kurumları öngörmüyordu. 1950'lerde iktidar ile muhalefet arasındaki gerginlik bu boşluğu görünür kıldı.\nBuna göre 1961 Anayasası'nı hazırlayanların temel önceliği aşağıdakilerden hangisi olmuştur?",
+     "o": [
+      "Yasama, yürütme ve yargıyı tek bir mecliste birleştirmek",
+      "Kuvvetler ayrılığı ve yargı denetimiyle çoğunluk iktidarını sınırlayarak temel hak ve özgürlükleri güvenceye almak",
+      "Cumhurbaşkanını halkın doğrudan seçmesini sağlamak",
+      "Siyasi partileri kaldırarak tek parti yönetimine dönmek",
+      "Üniversiteleri ve radyoyu doğrudan hükümete bağlamak"
+     ],
+     "a": 1,
+     "e": "Metin çoğunluğun denetimsiz kalmasını sorun olarak gösteriyor. 1961 Anayasası bu yüzden Anayasa Mahkemesi, Cumhuriyet Senatosu, özerk üniversite ve TRT, geniş sosyal haklar gibi denetim ve denge araçları getirdi. Güçlerin tek mecliste birleşmesi tam tersidir. Cumhurbaşkanının halkça seçilmesi 2007 değişikliğine aittir; tek parti ve hükümete bağlı kurumlar da anayasanın ruhuna aykırıdır.",
+     "l": 3,
+     "k": "1961 Anayasası'nın temel anlayışı"
+    },
+    {
+     "q": "1950'li yıllarda Türk edebiyatında Mahmut Makal, Fakir Baykurt ve Talip Apaydın gibi yazarların öne çıkmasıyla yaygınlaşan eğilim aşağıdakilerden hangisidir?",
+     "o": [
+      "Divan şiiri geleneğini sürdüren klasik şiir",
+      "Saray çevresini anlatan tarihî romanlar",
+      "Bilimkurgu ağırlıklı fütürist anlatılar",
+      "Yalnızca şehir burjuvazisini konu edinen salon romanları",
+      "Köy gerçekliğini ve köylünün sorunlarını anlatan köy edebiyatı"
+     ],
+     "a": 4,
+     "e": "Köy Enstitüleri'nde yetişen bu yazarlar 1950'lerde köydeki yoksulluk, toprak ve eğitim sorunlarını yansıtan eserler verdi; Makal'ın 'Bizim Köy'ü bu eğilimin simgesi oldu. Eğilim, köyden kente göç ve kırsal dönüşümün tartışıldığı dönemin sosyokültürel havasını yansıtır. Divan şiiri, saray romanları ve salon romanları dönemin bu ana akımıyla ilgisizdir.",
+     "l": 2,
+     "k": "1950'lerde köy edebiyatı; Köy Enstitüleri"
+    },
+    {
+     "q": "Kıbrıs'ın yönetiminin İngiltere'ye geçmesine yol açan 1878 tarihli düzenleme aşağıdakilerden hangisidir?",
+     "o": [
+      "Lozan Barış Antlaşması",
+      "Zürih Antlaşması",
+      "Osmanlı Devleti ile İngiltere arasında imzalanan Kıbrıs Sözleşmesi",
+      "Paris Antlaşması",
+      "Mondros Ateşkes Antlaşması"
+     ],
+     "a": 2,
+     "e": "93 Harbi'nden sonra İngiltere, Rusya'ya karşı destek vaadi karşılığında 1878'de Kıbrıs'ın yönetimini geçici olarak üstlendi; ada hukuken Osmanlı'ya bağlı kaldı. İngiltere 1914'te adayı ilhak etti, Lozan (1923) bunu tanıdı. Zürih 1959'a, Paris 1856'ya, Mondros 1918'e aittir ve adanın İngiliz yönetimine geçişini başlatmamıştır.",
+     "l": 1,
+     "k": "Kıbrıs Sözleşmesi (1878)"
+    },
+    {
+     "q": "Kıbrıslı Rumların, adayı Yunanistan'a bağlama hedefini ifade eden kavram aşağıdakilerden hangisidir?",
+     "o": [
+      "Taksim",
+      "Megali İdea",
+      "Enosis",
+      "Anşlus",
+      "Garanti"
+     ],
+     "a": 2,
+     "e": "Enosis, Rumca 'birleşme' anlamına gelir ve Kıbrıs'ın Yunanistan'a katılmasını hedefler; 1950'de Rum kilisesi bu yönde bir plebisit düzenledi. Taksim adanın Türk ve Rum kesimleri arasında bölünmesini savunan Türk tezidir. Megali İdea Yunanistan'ın daha geniş yayılmacı ülküsü, Anşlus ise Almanya'nın Avusturya'yı ilhakıdır. Garanti, 1960 düzenlemesine ait antlaşmanın adıdır.",
+     "l": 1,
+     "k": "Enosis"
+    },
+    {
+     "q": "1950'lerin ikinci yarısında Türkiye'nin Kıbrıs için savunduğu, adanın Türk ve Rum kesimleri arasında paylaşılmasını öngören tez aşağıdakilerden hangisidir?",
+     "o": [
+      "Enosis",
+      "Statüko",
+      "Federal Avrupa",
+      "Self-determinasyon yoluyla Yunanistan'a katılma",
+      "Taksim"
+     ],
+     "a": 4,
+     "e": "Türkiye başlangıçta adanın İngiltere yönetiminde kalmasını (statüko) yeğledi; Rum talepleri ve EOKA şiddeti artınca adanın bölünmesini öngören Taksim tezini savundu. 1959'da ise ortaklık devleti formülünü kabul etti. Enosis ve self-determinasyon yoluyla Yunanistan'a katılma Rum tarafının hedefidir; Federal Avrupa ifadesinin Kıbrıs teziyle ilgisi yoktur.",
+     "l": 1,
+     "k": "Taksim tezi"
+    },
+    {
+     "q": "Kıbrıs'ı Yunanistan'a bağlamak amacıyla 1955'te silahlı eylemlere başlayan ve Grivas'ın önderlik ettiği Rum örgütü aşağıdakilerden hangisidir?",
+     "o": [
+      "TMT",
+      "EOKA",
+      "ASALA",
+      "FKÖ",
+      "Kominform"
+     ],
+     "a": 1,
+     "e": "EOKA, Enosis'i silah yoluyla gerçekleştirmek için İngiliz yönetimine ve Kıbrıs Türklerine karşı eylemler yaptı. TMT, Kıbrıs Türklerinin bu saldırılara karşı kurduğu direniş örgütüdür. ASALA 1970'lerde Türk diplomatlarını hedef alan Ermeni terör örgütü, FKÖ Filistin Kurtuluş Örgütü, Kominform ise Sovyet eş güdüm bürosudur.",
+     "l": 1,
+     "k": "EOKA (1955)"
+    },
+    {
+     "q": "1959 Zürih ve Londra antlaşmalarıyla 1960'ta kurulan Kıbrıs Cumhuriyeti'nde cumhurbaşkanının Rum, yardımcısının Türk olması; bakanlar kurulu, meclis ve kamu görevlerinde iki topluma belirli oranlarda yer verilmesi ve yardımcının önemli kararlarda veto yetkisine sahip olması aşağıdaki ilkelerden hangisini yansıtır?",
+     "o": [
+      "Adanın Yunanistan'a bağlanması",
+      "Adanın İngiliz sömürgesi olarak kalması",
+      "Türk toplumunun azınlık statüsüne indirilmesi",
+      "Devletin iki toplumun siyasi eşitliği ve ortaklığı üzerine kurulması",
+      "Adanın BM vesayetine bırakılması"
+     ],
+     "a": 3,
+     "e": "1960 düzenlemesi, Kıbrıs Türklerini azınlık değil kurucu ortak sayıyordu; görev paylaşımı ve veto yetkisi bu siyasi eşitliğin güvencesiydi. Makarios'un 1963'teki değişiklik önerileri tam da bu güvenceleri kaldırmayı hedeflediği için çatışma çıktı. Enosis ve Taksim antlaşmalarla yasaklandı; ada bağımsız oldu, İngiltere yalnız iki üs bölgesini elde tuttu; BM vesayeti söz konusu olmadı.",
+     "l": 3,
+     "k": "1959 Zürih-Londra antlaşmaları; 1960 Kıbrıs Cumhuriyeti"
+    },
+    {
+     "q": "1963'ün sonlarında Kıbrıs'ta toplumlar arası çatışmaların başlamasının doğrudan nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Makarios'un, Kıbrıs Türklerinin anayasal güvencelerini kaldırmayı amaçlayan anayasa değişikliği önerileri",
+      "Türkiye'nin adaya asker çıkarması",
+      "İngiltere'nin adadaki üslerini boşaltması",
+      "Kıbrıs'ın Avrupa Birliği'ne üye olması",
+      "Yunanistan'da askerî cuntanın adada darbe yaptırması"
+     ],
+     "a": 0,
+     "e": "Makarios Kasım 1963'te, Türk tarafının veto ve temsil haklarını kaldıracak değişiklikler önerdi; Türk tarafının reddinin ardından Aralık 1963'te Kanlı Noel saldırıları başladı. Cunta destekli darbe ve Türkiye'nin asker çıkarması 1974'e aittir. İngiltere üslerini boşaltmadı; Güney Kıbrıs Rum yönetiminin AB üyeliği ise 2004'te gerçekleşti.",
+     "l": 3,
+     "k": "Makarios'un anayasa değişikliği önerileri; Kanlı Noel (1963)"
+    },
+    {
+     "q": "I. Kıbrıs Cumhuriyeti'nin kurulması\nII. BM Barış Gücü'nün adaya yerleştirilmesi\nIII. Türk savaş uçaklarının Erenköy çevresindeki Rum mevzilerini bombalaması\nIV. Kanlı Noel saldırılarının başlaması\nYukarıdaki gelişmelerin kronolojik sıralaması aşağıdakilerden hangisidir?",
+     "o": [
+      "I - IV - II - III",
+      "I - II - IV - III",
+      "IV - I - II - III",
+      "I - IV - III - II",
+      "IV - II - I - III"
+     ],
+     "a": 0,
+     "e": "Kıbrıs Cumhuriyeti Ağustos 1960'ta kuruldu; Kanlı Noel Aralık 1963'te başladı; BM Güvenlik Konseyi'nin Mart 1964 kararıyla Barış Gücü adaya yerleşti; Ağustos 1964'te Erenköy'deki Türklere saldırılar üzerine Türk uçakları müdahale etti. Doğru sıra I, IV, II, III'tür (cevap I - IV - II - III). Barış Gücü'nü Kanlı Noel'den önceye koyan sıralama yanlıştır.",
+     "l": 3,
+     "k": "Kıbrıs sorununun 1960–1964 evresi"
+    },
+    {
+     "q": "I. Truman Doktrini'nin ilan edilmesi\nII. Bağdat Paktı'nın kurulması\nIII. Türkiye'nin NATO'ya üye olması\nIV. Balkan İttifakı'nın Bled'de imzalanması\nYukarıdaki gelişmelerin kronolojik sıralaması aşağıdakilerden hangisidir?",
+     "o": [
+      "I - II - III - IV",
+      "III - I - IV - II",
+      "I - IV - III - II",
+      "I - III - IV - II",
+      "I - III - II - IV"
+     ],
+     "a": 3,
+     "e": "Truman Doktrini 1947'de ilan edildi; Türkiye Şubat 1952'de NATO üyesi oldu; Balkan Paktı Ağustos 1954'te Bled'de askerî ittifaka dönüştü; Bağdat Paktı ise Şubat 1955'te kuruldu. Doğru sıra I, III, IV, II'dir (cevap I - III - IV - II). Bled ile Bağdat'ın yerini değiştiren sıralama, iki paktın aralarındaki birkaç aylık farkı gözden kaçırır.",
+     "l": 3,
+     "k": "Türkiye'nin Batı ittifaklarına katılım kronolojisi"
+    },
+    {
+     "q": "Soğuk Savaş'ın ilk yıllarında Türkiye bir yandan çok partili hayata geçmiş, diğer yandan Batı Bloku'nun kurumlarına katılmak için yoğun çaba göstermiştir.\nBu iki süreç arasındaki ilişki için aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Çok partili hayat, Türkiye'nin NATO'dan uzaklaşmasına neden olmuştur.",
+      "Batı ittifakına katılma isteği, demokratikleşme adımlarını hızlandıran dış etkenlerden biri olmuştur.",
+      "Batı ile yakınlaşma, tek parti yönetiminin güçlenmesiyle sonuçlanmıştır.",
+      "Demokratikleşme yalnızca SSCB'nin baskısıyla gerçekleşmiştir.",
+      "İki süreç arasında hiçbir etkileşim yoktur."
+     ],
+     "a": 1,
+     "e": "Demokrasi ilkesini öne çıkaran BM, Avrupa Konseyi ve NATO gibi Batı kurumlarına katılma hedefi, iç dinamiklerle birlikte çok partili hayatı hızlandıran bir dış etken oldu. Türkiye NATO'dan uzaklaşmadı, 1952'de üye oldu. Tek parti yönetimi güçlenmedi, 1950'de iktidar seçimle değişti. SSCB'nin demokratikleşme baskısı yoktur; süreçler arasında açık bir etkileşim vardır.",
+     "l": 3,
+     "k": "Soğuk Savaş ve Türkiye'de demokratikleşme"
+    },
+    {
+     "q": "Soğuk Savaş'ta ABD ile SSCB hiçbir zaman doğrudan savaşmamış, ancak Kore, Vietnam ve Afganistan gibi bölgelerde taraflardan birine destek vererek çatışmalara dolaylı biçimde katılmıştır.\nBu durumun temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Birleşmiş Milletler'in süper güçler arasında savaşı yasaklayan bir ordusunun bulunması",
+      "İki ülke arasında kalıcı bir ittifak antlaşması bulunması",
+      "ABD'nin askerî gücünün SSCB'nin çok gerisinde kalması",
+      "Uluslararası toplumun ideolojik rekabete kayıtsız kalması",
+      "Her iki tarafın nükleer silaha sahip olmasının doğrudan savaşı karşılıklı yok oluş riski hâline getirmesi"
+     ],
+     "a": 4,
+     "e": "1949'da SSCB'nin de atom bombası yapmasıyla 'dehşet dengesi' oluştu; doğrudan çatışma iki tarafın da yok olmasına yol açabileceği için rekabet vekâlet savaşlarına kaydı. BM'nin süper güçleri durduracak bir ordusu yoktu. ABD ile SSCB arasında ittifak yoktu; ABD askerî açıdan geride de değildi. Dünya bu rekabete kayıtsız kalmadı, aksine bloklara bölündü.",
+     "l": 3,
+     "k": "Nükleer caydırıcılık; vekâlet savaşları"
+    }
+   ]
+  },
+  {
+   "id": "ayt_tar_kuresellesme",
+   "title": "Yumuşama Dönemi ve Küreselleşen Dünya",
+   "minutes": 9,
+   "kaynak": "MEB Ortaöğretim Çağdaş Türk ve Dünya Tarihi Dersi Öğretim Programı (12. sınıf, Yumuşama Dönemi ve Sonrası ile Küreselleşen Dünya üniteleri); ÖSYM YKS AYT Sosyal Bilimler-2 Tarih kapsamı",
+   "summary": [
+    [
+     "Yumuşama (Detant)",
+     "Küba Füze Krizi'nin gösterdiği nükleer savaş tehlikesi, silahlanmanın ekonomik yükü ve blok içi çatlaklar 1960'ların sonundan itibaren ABD-SSCB gerginliğini azalttı. 1963 Kısmi Nükleer Deneme Yasağı, 1968 Nükleer Silahların Yayılmasını Önleme Antlaşması, 1972 SALT I ve 1975 Helsinki Nihai Senedi bu dönemin başlıca adımlarıdır. Çin 1971'de BM'de Tayvan'ın yerini aldı, Nixon 1972'de Çin'i ziyaret etti."
+    ],
+    [
+     "Yumuşama döneminin çatışmaları",
+     "Yumuşama savaşsız bir dönem değildi: Vietnam Savaşı 1975'te Saygon'un düşüşüyle bitti; 1967 ve 1973 Arap-İsrail savaşları oldu, 1973 petrol ambargosu dünya ekonomisini sarstı. 1979'da İran İslam Devrimi ve SSCB'nin Afganistan'ı işgali yumuşamayı sona erdirdi; 1980–1988 İran-Irak Savaşı yaşandı."
+    ],
+    [
+     "Türk dış politikası (1964–1990)",
+     "Johnson Mektubu sonrası Türkiye SSCB, Arap ve Bağlantısız ülkelerle ilişkilerini geliştirdi, 1969'da İslam Konferansı Örgütü'ne katıldı. 1974'te Garanti Antlaşması'na dayanarak Kıbrıs Barış Harekâtı yapıldı; ABD 1975–1978 arasında silah ambargosu uyguladı. ASALA terörü, Ege sorunları ve 1989'da Bulgaristan Türklerinin zorunlu göçü dönemin diğer gündemleriydi."
+    ],
+    [
+     "Türkiye'de bunalımlı yıllar",
+     "1960'larda koalisyonlar ve Adalet Partisi iktidarı, 1971'de 12 Mart Muhtırası ve partiler üstü hükümetler, 1970'lerde istikrarsız koalisyonlar, ekonomik darboğaz ve siyasi şiddet görüldü. 24 Ocak 1980 kararları ihracata dayalı serbest piyasa modelini başlattı. 12 Eylül 1980'de Millî Güvenlik Konseyi yönetime el koydu."
+    ],
+    [
+     "1980'ler Türkiye'si",
+     "1982 Anayasası halkoylamasıyla kabul edildi; YÖK 1981'de kuruldu. 1983 seçimleriyle ANAP iktidara geldi; Özal döneminde dışa açılma, ihracat ve özelleştirme öne çıktı. 1987 halkoylamasıyla siyasi yasaklar kaldırıldı; Türkiye aynı yıl Avrupa Topluluğu'na tam üyelik başvurusu yaptı."
+    ],
+    [
+     "SSCB'nin dağılması",
+     "Gorbaçov'un 1985 sonrası glasnost ve perestroyka politikaları, ekonomik durgunluk ve milliyetçi hareketler Doğu Bloku'nu çözdü. Berlin Duvarı 9 Kasım 1989'da yıkıldı, Almanya 3 Ekim 1990'da birleşti, Varşova Paktı 1991'de feshedildi ve SSCB Aralık 1991'de dağıldı. Türkiye Azerbaycan'ın bağımsızlığını tanıyan ilk ülke oldu."
+    ],
+    [
+     "Bölgesel krizler",
+     "Yugoslavya'nın dağılması Bosna Savaşı'na (1992–1995, Dayton ile sona erdi) ve 1999 Kosova müdahalesine yol açtı. Kafkasya'da Karabağ ve Çeçenistan sorunları yaşandı. Irak'ın 1990'da Kuveyt'i işgali Körfez Savaşı'nı doğurdu; 1991'de Kuzey Irak'tan Türkiye'ye kitlesel göç yaşandı. TBMM 1 Mart 2003'te ABD askerlerinin Türkiye üzerinden Irak'a geçişine izin vermedi."
+    ],
+    [
+     "Türkiye ve Avrupa Birliği",
+     "1963 Ankara Antlaşması, 1987 tam üyelik başvurusu, 1996 Gümrük Birliği, 1999 Helsinki Zirvesi'nde adaylık ve 3 Ekim 2005'te katılım müzakerelerinin başlaması süreçtir. AB 1992 Maastricht Antlaşması'yla kuruldu; Kopenhag kriterleri (1993) üyelik ölçütlerini belirledi. Uyum sürecinde 2002'de barış zamanında idam cezası kaldırıldı."
+    ],
+    [
+     "Küreselleşme",
+     "Malların, sermayenin, bilginin, insanların ve kültürün ulusal sınırları aşarak dünya ölçeğinde dolaşması ve karşılıklı bağımlılığın artmasıdır. Dünya Ticaret Örgütü (1995), internet ve iletişim teknolojileri süreci hızlandırdı. Gelir eşitsizliği, kültürel tektipleşme, küresel ısınma ve salgın hastalıklar gibi sorunlar da küreselleşti."
+    ],
+    [
+     "2000 sonrası dünya",
+     "11 Eylül 2001 saldırılarından sonra NATO ilk kez 5. maddeyi işletti, ABD Afganistan'a ve 2003'te Irak'a müdahale etti. 2010'da Tunus'ta başlayan Arap Baharı Suriye'de iç savaşa dönüştü. Rusya 2014'te Kırım'ı ilhak etti ve 24 Şubat 2022'de Ukrayna'ya saldırdı; Finlandiya (2023) ve İsveç (2024) NATO'ya katıldı. Birleşik Krallık 31 Ocak 2020'de AB'den ayrıldı."
+    ]
+   ],
+   "mustKnow": [
+    "Yumuşamanın adımları: 1963 Kısmi Nükleer Deneme Yasağı, 1968 NPT, 1972 SALT I, 1975 Helsinki Nihai Senedi (AGİK → 1995 AGİT).",
+    "Yumuşamanın sonu: 1979 İran Devrimi ve SSCB'nin Afganistan'ı işgali (Aralık 1979).",
+    "Arap-İsrail: 1967 Altı Gün Savaşı (BM 242), 1973 savaşı ve petrol ambargosu, 1978 Camp David, 1993 Oslo.",
+    "Kıbrıs Barış Harekâtı 20 Temmuz 1974 (dayanak Garanti Antlaşması); ABD ambargosu 1975–1978; KKTC 15 Kasım 1983.",
+    "12 Mart 1971 Muhtırası → partiler üstü hükümetler; 12 Eylül 1980 → Millî Güvenlik Konseyi, 1982 Anayasası.",
+    "24 Ocak 1980 kararları: ithal ikameciden ihracata dayalı serbest piyasa modeline geçiş.",
+    "1987: AT'ye tam üyelik başvurusu (14 Nisan) ve siyasi yasakları kaldıran halkoylaması.",
+    "Berlin Duvarı 9 Kasım 1989; Almanya'nın birleşmesi 3 Ekim 1990; SSCB'nin dağılması Aralık 1991.",
+    "Türkiye Azerbaycan'ı 9 Kasım 1991'de tanıyan ilk ülke; TİKA 1992, TÜRKSOY 1993, Türk Devletleri Teşkilatı 2021.",
+    "AB süreci: Gümrük Birliği 1 Ocak 1996 → Helsinki adaylığı 1999 → müzakereler 3 Ekim 2005.",
+    "TBMM 1 Mart 2003 tezkeresi kabul edilmedi; 11 Eylül 2001'de NATO 5. madde ilk kez işletildi.",
+    "Küreselleşme: DTÖ 1995, internet, çok uluslu şirketler; sorunlar: eşitsizlik, iklim değişikliği (Kyoto 1997, Paris 2015), salgınlar."
+   ],
+   "haps": [
+    {
+     "f": "Yumuşama neden başladı?",
+     "b": "Küba krizinin nükleer savaş korkusu + silahlanmanın ekonomik yükü + blok içi çatlaklar (Çin-SSCB ayrılığı, Fransa'nın NATO askerî kanadından çekilmesi).",
+     "hot": true
+    },
+    {
+     "f": "Türkiye–AB kronolojisi",
+     "b": "1959 başvuru → 1963 Ankara Antlaşması → 1987 tam üyelik başvurusu → 1996 Gümrük Birliği → 1999 Helsinki adaylık → 2005 müzakereler.",
+     "hot": true
+    },
+    {
+     "f": "1979 neden kırılma yılı?",
+     "b": "İran İslam Devrimi (ABD bölgesel müttefikini kaybetti, CENTO dağıldı) + SSCB'nin Afganistan işgali → yumuşama bitti."
+    },
+    {
+     "f": "1973 petrol krizi Türkiye'ye etkisi?",
+     "b": "Döviz darboğazı, enflasyon, karaborsa ve kuyruklar → 1980'de 24 Ocak kararları."
+    },
+    {
+     "f": "12 Mart ve 12 Eylül farkı?",
+     "b": "12 Mart 1971: muhtıra, meclis açık, partiler üstü hükümetler. 12 Eylül 1980: yönetime doğrudan el konuldu, meclis ve partiler kapatıldı, 1982 Anayasası."
+    },
+    {
+     "f": "SSCB'nin dağılmasının Türkiye'ye etkisi?",
+     "b": "Kafkasya ve Orta Asya'da Türk cumhuriyetleriyle yeni ilişki alanı; TİKA, TÜRKSOY, KEİ; enerji hatları (Bakü-Tiflis-Ceyhan, 2006)."
+    },
+    {
+     "f": "Çekiç Güç nedir?",
+     "b": "1991 Körfez Savaşı sonrası Kuzey Irak'tan göç üzerine bölgede uçuş yasağını denetleyen çok uluslu güç; Türkiye'deki üsleri kullandı."
+    },
+    {
+     "f": "Küreselleşmenin iki yüzü",
+     "b": "Olumlu: ticaret, iletişim, bilgiye erişim. Olumsuz: gelir eşitsizliği, kültürel tektipleşme, çevre sorunları, terör ve salgınların hızla yayılması."
+    }
+   ],
+   "questions": [
+    {
+     "q": "1960'ların sonundan itibaren ABD ile SSCB arasındaki gerginliğin azaldığı, silah denetimi anlaşmalarının ve diyalogun öne çıktığı döneme ne ad verilir?",
+     "o": [
+      "Yumuşama (Detant)",
+      "Soğuk Savaş'ın başlangıcı",
+      "Dekolonizasyon",
+      "Çevreleme",
+      "Silahlı Barış"
+     ],
+     "a": 0,
+     "e": "Detant olarak da anılan yumuşama dönemi, Küba krizinden sonra gelişen ve 1979'a kadar süren diyalog ve silah denetimi evresidir. Çevreleme ABD'nin Soğuk Savaş'ın başındaki stratejisidir. Dekolonizasyon sömürgelerin bağımsızlık süreci, Silahlı Barış ise I. Dünya Savaşı öncesindeki silahlanma dönemidir; Soğuk Savaş'ın başlangıcı da 1945–1947'ye aittir.",
+     "l": 1,
+     "k": "Yumuşama (detant) kavramı"
+    },
+    {
+     "q": "Soğuk Savaş'ta yumuşama döneminin başlamasının nedenleriyle ilgili olarak\nI. Küba Füze Krizi'nin nükleer savaş tehlikesini somut biçimde göstermesi\nII. Silahlanma harcamalarının iki süper gücün ekonomisine ağır yük getirmesi\nIII. Çin ile SSCB arasındaki anlaşmazlık gibi blok içi çatlakların ortaya çıkması\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "I, II ve III",
+      "II ve III"
+     ],
+     "a": 3,
+     "e": "1962 krizi tarafları diyalog kanalları açmaya zorladı; nükleer ve konvansiyonel silahlanmanın maliyeti iki ekonomiyi de yordu; Çin-SSCB ayrılığı ve Fransa'nın bağımsız politikası gibi gelişmeler blokların tek sesliliğini zayıflattı. Bu üç etken birlikte yumuşamayı doğurdu; bu nedenle tüm öncüller doğrudur.",
+     "l": 2,
+     "k": "Yumuşamanın nedenleri"
+    },
+    {
+     "q": "ABD Başkanı Nixon ile SSCB lideri Brejnev arasında 1972'de imzalanan ve stratejik nükleer silahların sayısına sınır getiren anlaşmalar aşağıdakilerden hangisidir?",
+     "o": [
+      "Helsinki Nihai Senedi",
+      "SALT I",
+      "Varşova Paktı",
+      "Kyoto Protokolü",
+      "Paris Şartı"
+     ],
+     "a": 1,
+     "e": "SALT I (Stratejik Silahların Sınırlandırılması Görüşmeleri), 1972'de imzalanan ve iki süper gücün stratejik silahlarına ilk kez sayısal sınır koyan anlaşmalardır; yumuşamanın simgesidir. Helsinki Nihai Senedi 1975'te Avrupa güvenliğine ilişkindir. Varşova Paktı bir askerî ittifak, Kyoto bir iklim protokolü, Paris Şartı ise 1990'da Soğuk Savaş'ın bitişini ilan eden belgedir.",
+     "l": 1,
+     "k": "SALT I (1972)"
+    },
+    {
+     "q": "1968'de imzaya açılan ve nükleer silaha sahip olmayan devletlerin bu silahları edinmemesini, sahip olanların ise bu silahları başkalarına aktarmamasını öngören antlaşma aşağıdakilerden hangisidir?",
+     "o": [
+      "Kısmi Nükleer Deneme Yasağı Antlaşması",
+      "Kuzey Atlantik Antlaşması",
+      "Roma Antlaşması",
+      "Camp David Anlaşması",
+      "Nükleer Silahların Yayılmasını Önleme Antlaşması"
+     ],
+     "a": 4,
+     "e": "Nükleer Silahların Yayılmasını Önleme Antlaşması (NPT) 1968'de imzaya açıldı ve nükleer silahlı devletlerin sayısının artmasını engellemeyi amaçladı. 1963 tarihli Kısmi Nükleer Deneme Yasağı atmosferde, uzayda ve su altında denemeleri yasakladı ama silahların yayılmasını konu almadı. Diğerleri NATO'yu, AET'yi ve Mısır-İsrail barışını kuran belgelerdir.",
+     "l": 1,
+     "k": "NPT (1968)"
+    },
+    {
+     "q": "Çin Halk Cumhuriyeti'nin 1971'de BM'de Tayvan'ın yerini alması ve ABD Başkanı Nixon'un 1972'de Çin'i ziyaret etmesi birlikte değerlendirildiğinde aşağıdaki yargılardan hangisine ulaşılabilir?",
+     "o": [
+      "Çin'in Varşova Paktı'na katıldığı",
+      "ABD'nin Tayvan'ı ilhak ettiği",
+      "Uluslararası sistemin iki kutuplu katı yapısından daha esnek, çok merkezli bir görünüme doğru evrildiği",
+      "SSCB ile Çin arasındaki ittifakın güçlendiği",
+      "Soğuk Savaş'ın 1972'de resmen sona erdiği"
+     ],
+     "a": 2,
+     "e": "SSCB ile arası açılmış komünist Çin'in Batı ile yakınlaşması, dünyanın yalnızca iki blok üzerinden okunamayacağını gösterdi; bu, yumuşama döneminin çok merkezli yapısına işaret eder. Çin Varşova Paktı'na katılmadı ve SSCB ile ilişkileri zaten bozuktu. ABD Tayvan'ı ilhak etmedi. Soğuk Savaş 1972'de değil, 1989–1991 sürecinde sona erdi.",
+     "l": 3,
+     "k": "ÇHC'nin BM üyeliği (1971); Nixon'un Çin ziyareti (1972)"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 1960'larda bloklar içinde yaşanan çözülme ve bağımsız politika arayışlarına örnek gösterilemez?",
+     "o": [
+      "Fransa'nın 1966'da NATO'nun askerî kanadından çekilmesi",
+      "Çin ile SSCB arasında ideolojik ve sınır anlaşmazlıklarının derinleşmesi",
+      "Varşova Paktı kuvvetlerinin 1968'de Çekoslovakya'daki reform hareketini bastırması",
+      "Türkiye'nin Johnson Mektubu'ndan sonra SSCB ile ilişkilerini geliştirmesi",
+      "Batı Almanya'nın Doğu Bloku ülkeleriyle ilişkileri düzeltmeye yönelik politikası"
+     ],
+     "a": 2,
+     "e": "1968'de Prag'daki reform hareketinin Varşova Paktı tanklarıyla bastırılması, blok içi çözülmeye değil tam tersine blok disiplininin zorla korunmasına örnektir. Fransa'nın NATO askerî yapısından çekilmesi, Çin-SSCB ayrılığı, Türkiye'nin çok yönlü politikası ve Batı Almanya'nın Doğu'ya açılan politikası ise blokların tek sesliliğinin zayıfladığını gösterir.",
+     "l": 3,
+     "k": "Blok içi çözülme; Prag Baharı (1968)"
+    },
+    {
+     "q": "Vietnam Savaşı'nın sonuçlarından biri aşağıdakilerden hangisidir?",
+     "o": [
+      "Vietnam'ın NATO'ya üye olması",
+      "Fransa'nın Hindiçini'ye geri dönmesi",
+      "Güney Vietnam'ın ABD'ye bağlanması",
+      "Kore Yarımadası'nın birleşmesi",
+      "Vietnam'ın komünist yönetim altında birleşmesi"
+     ],
+     "a": 4,
+     "e": "ABD 1973 Paris Barış Antlaşması'yla çekildi; 1975'te Saygon'un düşmesinin ardından Vietnam 1976'da Kuzey'in komünist yönetimi altında birleşti. ABD'nin bu yenilgisi ülkede güçlü bir savaş karşıtı tepki yarattı. Vietnam NATO'ya girmedi; Fransa 1954'te bölgeden çekilmişti. Güney Vietnam ABD'ye bağlanmadı; Kore ise bugün de bölünmüştür.",
+     "l": 1,
+     "k": "Vietnam Savaşı'nın sonu (1975)"
+    },
+    {
+     "q": "1968'de ABD ve Batı Avrupa'da yaygınlaşan gençlik hareketlerinin ortak özellikleri arasında aşağıdakilerden hangisi gösterilebilir?",
+     "o": [
+      "Monarşinin yeniden kurulmasını talep etmesi",
+      "Savaş karşıtlığı, otoriteye ve yerleşik düzene karşı çıkış ile sivil hak taleplerinin öne çıkması",
+      "Yalnızca Doğu Bloku ülkelerinde görülmesi",
+      "Sömürgeciliği savunması",
+      "Silahlanma harcamalarının artırılmasını istemesi"
+     ],
+     "a": 1,
+     "e": "1968 hareketleri üniversitelerde başlayıp Vietnam Savaşı'na karşıtlık, eğitim ve toplumsal düzenin eleştirisi ve sivil haklar taleplerini birleştirdi; Türkiye'deki öğrenci hareketleri de bu küresel dalgadan etkilendi. Hareketler monarşi ya da sömürgecilik yanlısı değildi; silahlanmaya karşıydı. Batı'da yaygındı; Doğu'daki Prag Baharı ise farklı bir bağlamdaydı.",
+     "l": 2,
+     "k": "1968 gençlik hareketleri"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 1967 Arap-İsrail Savaşı sonucunda İsrail'in denetimine geçen bölgelerden biri değildir?",
+     "o": [
+      "Sina Yarımadası",
+      "Golan Tepeleri",
+      "Batı Şeria",
+      "Amman",
+      "Gazze"
+     ],
+     "a": 3,
+     "e": "Altı Gün Savaşı'nda İsrail Mısır'dan Sina Yarımadası ve Gazze'yi, Ürdün'den Batı Şeria ve Doğu Kudüs'ü, Suriye'den Golan Tepeleri'ni aldı. Amman Ürdün'ün başkentidir ve İsrail denetimine geçmemiştir. BM Güvenlik Konseyi'nin 242 sayılı kararı işgal edilen topraklardan çekilmeyi istedi; Sina, 1979 Mısır-İsrail barışından sonra iade edildi.",
+     "l": 2,
+     "k": "1967 Altı Gün Savaşı; BM GK 242"
+    },
+    {
+     "q": "1973 Arap-İsrail Savaşı sırasında başlayan petrol ambargosu ve petrol fiyatlarındaki hızlı artış, 1970'lerin sonunda Türkiye'yi derinden etkilemiştir.\nBu etkiler ile Türkiye'nin 1980'de izlediği ekonomi politikası arasındaki ilişki için aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Döviz darboğazı ve enflasyonun yol açtığı bunalım, ihracata dayalı serbest piyasa modeline geçişi öngören 24 Ocak kararlarını zorunlu kılmıştır.",
+      "Petrol krizi Türkiye'nin planlı ekonomiden tamamen vazgeçip Gümrük Birliği'ne girmesine yol açmıştır.",
+      "Ambargo Türkiye'ye petrol ihracatçısı olarak büyük gelir sağlamıştır.",
+      "Kriz, Türkiye'de devletçiliğin ilk kez uygulanmasına neden olmuştur.",
+      "Petrol krizinin Türkiye ekonomisine hiçbir etkisi olmamıştır."
+     ],
+     "a": 0,
+     "e": "Petrol ithalatına bağımlı Türkiye'de fiyat artışları döviz açığını büyüttü; 1970'lerin sonunda karaborsa, kuyruklar ve yüksek enflasyon görüldü. Bu tablo 24 Ocak 1980'de ithal ikameci modelden dışa açık, ihracata dayalı modele geçişi getirdi. Gümrük Birliği 1996'ya, devletçilik 1930'lara aittir. Türkiye petrol ihracatçısı değildir; krizden etkilenmediği iddiası da yanlıştır.",
+     "l": 3,
+     "k": "1973 petrol krizi; 24 Ocak 1980 kararları"
+    },
+    {
+     "q": "1993'te İsrail ile Filistin Kurtuluş Örgütü'nün birbirini karşılıklı olarak tanıdığı ve Filistin'de bir özerk yönetimin kurulmasının yolunu açan süreç aşağıdakilerden hangisidir?",
+     "o": [
+      "Oslo Anlaşmaları",
+      "Camp David Anlaşması",
+      "Dayton Antlaşması",
+      "Bağdat Paktı",
+      "Helsinki Nihai Senedi"
+     ],
+     "a": 0,
+     "e": "1993 Oslo Anlaşmaları, İsrail ile FKÖ'nün karşılıklı tanınmasını ve Gazze ile Batı Şeria'nın bazı bölgelerinde Filistin Özerk Yönetimi'nin kurulmasını öngördü. Camp David (1978) Mısır ile İsrail arasındadır. Dayton Bosna Savaşı'nı bitirdi; Bağdat Paktı 1955 tarihli bir ittifak, Helsinki ise 1975 Avrupa güvenlik belgesidir.",
+     "l": 2,
+     "k": "Oslo Anlaşmaları (1993)"
+    },
+    {
+     "q": "1979'daki İran İslam Devrimi ile ilgili olarak\nI. ABD, Orta Doğu'daki önemli müttefiklerinden birini kaybetmiştir.\nII. İran'ın ayrılmasıyla CENTO fiilen dağılmıştır.\nIII. Devrim, İran'ın Varşova Paktı'na katılmasıyla sonuçlanmıştır.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "I ve II",
+      "II ve III"
+     ],
+     "a": 3,
+     "e": "Şah yönetimi ABD'nin bölgedeki temel dayanaklarından biriydi; devrimle bu müttefiklik bitti ve İran'ın ayrılmasıyla CENTO 1979'da dağıldı. Yeni yönetim 'Ne Doğu ne Batı' anlayışını benimsedi, Varşova Paktı'na katılmadı; bu nedenle III. öncül yanlıştır. Aynı yıl SSCB'nin Afganistan'ı işgal etmesiyle birlikte yumuşama dönemi sona erdi.",
+     "l": 3,
+     "k": "İran İslam Devrimi (1979)"
+    },
+    {
+     "q": "1980–1988 İran-Irak Savaşı sırasında Türkiye'nin tutumu aşağıdakilerden hangisidir?",
+     "o": [
+      "Irak'ın yanında savaşa girmek",
+      "Tarafsız kalarak iki ülkeyle de ticari ilişkilerini sürdürmek",
+      "İran'ın yanında savaşa girmek",
+      "NATO'yu bölgeye müdahaleye çağırmak",
+      "Her iki ülkeyle de diplomatik ilişkileri kesmek"
+     ],
+     "a": 1,
+     "e": "Türkiye savaşta tarafsızlığını korudu; iki komşusuyla da ilişkilerini sürdürdü ve bu dönemde iki ülkeye yönelik ticareti önemli ölçüde arttı. Türkiye hiçbir tarafın yanında savaşa girmedi, NATO'yu müdahaleye çağırmadı ve diplomatik ilişkilerini kesmedi. Bu tutum 1980'lerin dışa açılan ekonomisiyle de uyumluydu.",
+     "l": 2,
+     "k": "İran-Irak Savaşı ve Türkiye"
+    },
+    {
+     "q": "Johnson Mektubu'ndan sonra Türk dış politikasında görülen değişikliklerle ilgili olarak\nI. SSCB ile ekonomik iş birliği gelişmiş, bu ülkenin desteğiyle bazı büyük sanayi tesisleri kurulmuştur.\nII. İslam ülkeleriyle ilişkiler geliştirilmiş, Türkiye İslam Konferansı Örgütü'nün toplantılarına katılmıştır.\nIII. Türkiye NATO'dan ayrılmıştır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III",
+      "I ve II"
+     ],
+     "a": 4,
+     "e": "1964'ten sonra Türkiye çok yönlü dış politika izledi: SSCB'nin kredi ve teknik desteğiyle Seydişehir Alüminyum ve İskenderun Demir-Çelik gibi tesisler kuruldu; 1969'dan itibaren İslam Konferansı Örgütü toplantılarına katılındı. Ancak Türkiye Batı ittifakından kopmadı, NATO üyeliğini sürdürdü; bu yüzden III. ifade yanlıştır.",
+     "l": 2,
+     "k": "Çok yönlü dış politika (1964 sonrası)"
+    },
+    {
+     "q": "1974 Kıbrıs Barış Harekâtı'nın uluslararası hukuktaki dayanağı olarak Türkiye'nin gösterdiği belge aşağıdakilerden hangisidir?",
+     "o": [
+      "Lozan Barış Antlaşması",
+      "Montrö Boğazlar Sözleşmesi",
+      "1960 Garanti Antlaşması",
+      "Kuzey Atlantik Antlaşması",
+      "1878 Kıbrıs Sözleşmesi"
+     ],
+     "a": 2,
+     "e": "Yunanistan'daki cuntanın desteğiyle 15 Temmuz 1974'te Makarios'a karşı yapılan Enosis yanlısı darbe, adanın anayasal düzenini yıktı. Türkiye, garantörlere ortak hareket mümkün olmazsa tek başına müdahale hakkı tanıyan 1960 Garanti Antlaşması'na dayanarak 20 Temmuz'da harekâtı başlattı. Lozan, Montrö ve NATO antlaşmaları ile 1878 sözleşmesi böyle bir yetki vermez.",
+     "l": 3,
+     "k": "1960 Garanti Antlaşması; Kıbrıs Barış Harekâtı"
+    },
+    {
+     "q": "ABD Kongresi'nin Kıbrıs Barış Harekâtı'nın ardından 1975'te Türkiye'ye silah ambargosu uygulamasına Türkiye'nin verdiği karşılık aşağıdakilerden hangisidir?",
+     "o": [
+      "NATO'dan çekilerek Varşova Paktı'na katılması",
+      "Kıbrıs'taki Türk askerlerini derhâl geri çekmesi",
+      "Ülkedeki ABD üslerinin faaliyetlerini askıya alarak bu üsleri Türk denetimine alması",
+      "ABD ile diplomatik ilişkilerini tamamen kesmesi",
+      "Ambargoyu kabul edip Kıbrıs'ın Yunanistan'a katılmasını onaylaması"
+     ],
+     "a": 2,
+     "e": "Türkiye 1975'te ortak savunma anlaşmasına dayanan ABD üslerindeki faaliyetleri durdurdu ve üsleri Türk denetimine aldı; ambargo 1978'de kaldırıldı ve 1980'de yeni bir savunma ve ekonomik iş birliği anlaşması imzalandı. Türkiye NATO'dan ayrılmadı, ABD ile ilişkileri kesmedi, askerini çekmedi ve Enosis'i asla kabul etmedi.",
+     "l": 3,
+     "k": "ABD ambargosu (1975–1978) ve Türkiye'nin tepkisi"
+    },
+    {
+     "q": "1970'li ve 1980'li yıllarda yurt dışında çok sayıda Türk diplomatına ve kurumuna yönelik suikast ve saldırı düzenleyen Ermeni terör örgütü aşağıdakilerden hangisidir?",
+     "o": [
+      "EOKA",
+      "TMT",
+      "FKÖ",
+      "SEATO",
+      "ASALA"
+     ],
+     "a": 4,
+     "e": "ASALA, 1970'lerin ortasından itibaren Türk diplomatlarını ve dış temsilciliklerini hedef alan saldırılar düzenledi; 1982'de Ankara Esenboğa Havalimanı'na da saldırdı. EOKA Kıbrıs'taki Rum örgütü, TMT Kıbrıs Türklerinin direniş teşkilatıdır. FKÖ Filistin Kurtuluş Örgütü'dür; SEATO ise Güneydoğu Asya'daki savunma örgütüdür.",
+     "l": 1,
+     "k": "ASALA terörü"
+    },
+    {
+     "q": "Türkiye ile Yunanistan arasındaki uyuşmazlıklar ele alınırken aşağıdaki konulardan hangisi \"Ege sorunları\" başlığı altında yer almaz?",
+     "o": [
+      "Kıta sahanlığının sınırlandırılması",
+      "Türk Boğazlarından geçiş rejimi",
+      "Karasularının genişliği",
+      "Hava sahasının genişliği",
+      "Doğu Ege adalarının silahlandırılması"
+     ],
+     "a": 1,
+     "e": "Ege sorunları kıta sahanlığı, karasuları, hava sahası ve uluslararası antlaşmalarla silahsızlandırılmış statüdeki adaların silahlandırılması gibi konuları kapsar; 1987 Sismik ve 1996 Kardak krizleri bu anlaşmazlıklardan doğdu. Boğazlardan geçiş rejimi ise 1936 Montrö Sözleşmesi'yle düzenlenen ayrı bir konudur ve iki ülke arasındaki Ege uyuşmazlıkları arasında yer almaz.",
+     "l": 2,
+     "k": "Ege sorunları"
+    },
+    {
+     "q": "1996'da Türkiye ile Yunanistan'ı silahlı çatışmanın eşiğine getiren ve Ege'deki küçük adacık ve kayalıkların egemenliğini tartışmaya açan kriz aşağıdakilerden hangisidir?",
+     "o": [
+      "Sismik krizi",
+      "Süveyş Bunalımı",
+      "Küba Füze Krizi",
+      "Kardak krizi",
+      "Berlin Ablukası"
+     ],
+     "a": 3,
+     "e": "Ocak 1996'daki Kardak krizi, iki ülkeyi karşı karşıya getirdi ve ABD'nin arabuluculuğuyla yatıştı; Türkiye, egemenliği antlaşmalarla belirlenmemiş adacık ve kayalıklar bulunduğunu ileri sürdü. 1987 Sismik krizi kıta sahanlığında araştırma yapılmasıyla ilgilidir. Süveyş, Küba ve Berlin bunalımları Soğuk Savaş'ın Ege dışındaki krizleridir.",
+     "l": 1,
+     "k": "Kardak krizi (1996)"
+    },
+    {
+     "q": "Bulgaristan'daki Türklere 1980'lerin ortasında adlarını değiştirme zorunluluğu getirilmesi ve 1989'da çok sayıda soydaşın Türkiye'ye göç etmek zorunda kalması aşağıdaki sorunlardan hangisiyle ilgilidir?",
+     "o": [
+      "Bulgaristan Türklerine yönelik asimilasyon politikası",
+      "Ege'de kıta sahanlığı sorunu",
+      "Kıbrıs sorunu",
+      "Kerkük meselesi",
+      "Hatay sorunu"
+     ],
+     "a": 0,
+     "e": "Bulgaristan'ın komünist yönetimi Türk azınlığın kimliğini silmeye yönelik ad değiştirme ve dil yasakları uyguladı; 1989'da yüz binlerce kişi zorunlu göçle Türkiye'ye geldi. Bu gelişme, Doğu Bloku'nun çözülme sürecinde uluslararası kamuoyunun gündemine girdi. Ege, Kıbrıs, Kerkük ve Hatay konularının bu olayla doğrudan ilgisi yoktur.",
+     "l": 1,
+     "k": "Bulgaristan Türklerinin zorunlu göçü (1989)"
+    },
+    {
+     "q": "12 Mart 1971 Muhtırası'ndan sonra Türkiye'de görülen gelişmeler arasında aşağıdakilerden hangisi yer alır?",
+     "o": [
+      "Partiler üstü hükümetlerin kurulması ve 1961 Anayasası'nda temel hak ve özgürlükleri daraltan değişiklikler yapılması",
+      "TBMM'nin feshedilerek Danışma Meclisi'nin kurulması",
+      "1982 Anayasası'nın halkoylamasıyla kabul edilmesi",
+      "Siyasi partilerin tamamının kapatılması",
+      "Cumhurbaşkanının ilk kez halk tarafından seçilmesi"
+     ],
+     "a": 0,
+     "e": "Muhtıra üzerine Demirel hükümeti istifa etti; Nihat Erim başkanlığında partiler üstü hükümetler kuruldu ve 1971–1973 değişiklikleriyle 1961 Anayasası'ndaki bazı özgürlükler sınırlandırıldı. Meclisin kapatılması, partilerin feshi, Danışma Meclisi ve 1982 Anayasası 12 Eylül 1980 sonrasına aittir. Cumhurbaşkanı halk tarafından ilk kez 2014'te seçildi.",
+     "l": 2,
+     "k": "12 Mart 1971 Muhtırası"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 1970'lerde Türkiye'de yaşanan siyasi istikrarsızlığın göstergelerinden biri değildir?",
+     "o": [
+      "Kısa ömürlü koalisyon hükümetlerinin art arda kurulması",
+      "Milliyetçi Cephe hükümetlerinin oluşturulması",
+      "Sağ-sol çatışmaları ve siyasi şiddetin artması",
+      "Anavatan Partisi'nin tek başına iktidar olması",
+      "TBMM'nin 1980'de uzun süre cumhurbaşkanı seçememesi"
+     ],
+     "a": 3,
+     "e": "Anavatan Partisi 1983'te kuruldu ve aynı yıl tek başına iktidar oldu; bu, 1970'lere değil 12 Eylül sonrasına ait bir istikrar örneğidir. 1970'lerde CHP-MSP ve Milliyetçi Cephe koalisyonları kısa ömürlü oldu, siyasi şiddet yaygınlaştı ve 1980'de meclis aylarca cumhurbaşkanı seçemedi; bunlar istikrarsızlığın göstergeleridir.",
+     "l": 1,
+     "k": "1970'lerde Türkiye'de siyasi bunalım"
+    },
+    {
+     "q": "12 Eylül 1980 askerî müdahalesinden sonra yükseköğretim kurumlarını tek çatı altında planlamak ve eş güdümlemek amacıyla 1981'de kurulan kurum aşağıdakilerden hangisidir?",
+     "o": [
+      "Devlet Planlama Teşkilatı",
+      "Yükseköğretim Kurulu (YÖK)",
+      "Türkiye Radyo Televizyon Kurumu",
+      "Millî Güvenlik Kurulu",
+      "Türk İşbirliği ve Koordinasyon Ajansı (TİKA)"
+     ],
+     "a": 1,
+     "e": "YÖK, 1981'de çıkarılan Yükseköğretim Kanunu ile kuruldu ve üniversitelerin planlanması, eş güdümü ve denetimi bu kurula verildi; daha sonra 1982 Anayasası'nda da yer aldı. DPT 1960'ta, TRT 1964'te kuruldu. Millî Güvenlik Kurulu 1961 Anayasası'nın kurumudur. TİKA ise 1992'de Türk cumhuriyetleriyle iş birliği için kuruldu.",
+     "l": 1,
+     "k": "YÖK (1981)"
+    },
+    {
+     "q": "1987'de yapılan halkoylamasının Türk siyasi hayatı açısından sonucu aşağıdakilerden hangisidir?",
+     "o": [
+      "Cumhurbaşkanının halk tarafından seçilmesinin kabul edilmesi",
+      "Cumhurbaşkanlığı hükümet sisteminin kabul edilmesi",
+      "1961 Anayasası'nın kabul edilmesi",
+      "Çok partili hayata geçilmesi",
+      "12 Eylül sonrasında bazı siyasetçilere getirilen siyasi yasakların kaldırılması"
+     ],
+     "a": 4,
+     "e": "1982 Anayasası'nın geçici maddesiyle eski parti yöneticilerine siyaset yasağı getirilmişti; Eylül 1987 halkoylamasında bu yasakların kaldırılması çok az bir farkla kabul edildi ve Demirel, Ecevit gibi liderler siyasete döndü. Cumhurbaşkanının halkça seçimi 2007, hükümet sistemi değişikliği 2017 halkoylamalarına aittir. 1961 Anayasası ve çok partili hayat çok daha eskidir.",
+     "l": 2,
+     "k": "1987 halkoylaması"
+    },
+    {
+     "q": "1980'lerde Türkiye ekonomisinde görülen değişimlerle ilgili olarak\nI. İhracata dayalı büyüme modeli benimsenmiştir.\nII. İthalat ve döviz işlemleri serbestleştirilmiştir.\nIII. Kamu iktisadi teşebbüslerinin sayısı ve ekonomideki payı artırılmıştır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "24 Ocak kararlarıyla başlayan ve Özal hükümetlerinde süren dönüşümde ihracat teşvik edildi, ithalat ve döviz rejimi serbestleşti, Türk ekonomisi dünya piyasalarına açıldı. Aynı dönemde özelleştirme gündeme geldi; yani devletin ekonomideki payının azaltılması hedeflendi. KİT'lerin artırılması bu anlayışın tersidir, bu nedenle III. ifade yanlıştır.",
+     "l": 3,
+     "k": "1980'lerde Türkiye ekonomisi; Özal dönemi"
+    },
+    {
+     "q": "Nisan 1986'da Ukrayna'da yaşanan ve etkileri Karadeniz kıyısındaki ülkeleri de kaygılandıran nükleer santral kazasının SSCB açısından önemi aşağıdakilerden hangisidir?",
+     "o": [
+      "SSCB'nin nükleer silahlarını tamamen yok etmesine yol açması",
+      "Varşova Paktı'nın kurulmasına neden olması",
+      "Sovyet yönetim sisteminin kapalılığını ve teknolojik sorunlarını gözler önüne sererek açıklık politikasının sorgulanmasını hızlandırması",
+      "SSCB'nin Afganistan'ı işgal etmesine yol açması",
+      "Gorbaçov'un iktidara gelmesini sağlaması"
+     ],
+     "a": 2,
+     "e": "Çernobil faciası başlangıçta gizlenmeye çalışıldı; bu durum Sovyet sisteminin kapalılığını ve teknolojik zaafını gösterdi, glasnost tartışmalarını hızlandırdı. SSCB nükleer silahlarını yok etmedi. Varşova Paktı 1955'te kurulmuştu; Afganistan işgali 1979'da gerçekleşti. Gorbaçov 1985'te, yani kazadan önce iktidara gelmişti.",
+     "l": 3,
+     "k": "Çernobil kazası (1986)"
+    },
+    {
+     "q": "I. SSCB'nin dağılması\nII. Berlin Duvarı'nın yıkılması\nIII. Varşova Paktı'nın feshedilmesi\nIV. Almanya'nın birleşmesi\nYukarıdaki gelişmelerin kronolojik sıralaması aşağıdakilerden hangisidir?",
+     "o": [
+      "I - II - III - IV",
+      "II - III - IV - I",
+      "IV - II - III - I",
+      "II - IV - I - III",
+      "II - IV - III - I"
+     ],
+     "a": 4,
+     "e": "Berlin Duvarı 9 Kasım 1989'da yıkıldı; Almanya 3 Ekim 1990'da birleşti; Varşova Paktı 1991 yazında resmen feshedildi; SSCB ise Aralık 1991'de dağıldı. Doğru sıra II, IV, III, I'dir (cevap II - IV - III - I). Varşova Paktı'nın SSCB'den sonra dağıldığını varsayan sıralama yanlıştır; pakt, Sovyetler Birliği'nden birkaç ay önce sona erdi.",
+     "l": 2,
+     "k": "Doğu Bloku'nun çözülme kronolojisi"
+    },
+    {
+     "q": "SSCB'nin dağılma sürecinde bağımsızlığını ilan eden Türk cumhuriyetlerinden, Türkiye'nin 9 Kasım 1991'de tanıyarak bağımsızlığını ilk tanıyan ülke olduğu devlet aşağıdakilerden hangisidir?",
+     "o": [
+      "Kazakistan",
+      "Azerbaycan",
+      "Özbekistan",
+      "Kırgızistan",
+      "Türkmenistan"
+     ],
+     "a": 1,
+     "e": "Türkiye, Azerbaycan'ın bağımsızlığını 9 Kasım 1991'de tanıyarak bu ülkeyi tanıyan ilk devlet oldu. Kazakistan, Özbekistan, Kırgızistan ve Türkmenistan'ı ise SSCB'nin dağılma sürecinin son haftalarında, Aralık 1991'de tanıdı ve bu ülkelerin de bağımsızlığını tanıyan ilk ülkeler arasında yer aldı.",
+     "l": 1,
+     "k": "Türkiye'nin Türk cumhuriyetlerini tanıması (1991)"
+    },
+    {
+     "q": "Türk dünyasının ortak dil, kültür ve sanat mirasını korumak ve tanıtmak amacıyla 1993'te kurulan uluslararası kuruluş aşağıdakilerden hangisidir?",
+     "o": [
+      "TİKA",
+      "KEİ",
+      "ECO",
+      "TÜRKSOY",
+      "AGİT"
+     ],
+     "a": 3,
+     "e": "TÜRKSOY (Uluslararası Türk Kültürü Teşkilatı) 1993'te kuruldu ve Türk dünyasında kültür-sanat iş birliğini amaçlar. TİKA 1992'de kurulan ve kalkınma yardımlarını yürüten bir Türk kamu kurumudur. KEİ Karadeniz Ekonomik İşbirliği, ECO bölgesel ekonomik iş birliği örgütü, AGİT ise Avrupa güvenliğiyle ilgili kuruluştur.",
+     "l": 1,
+     "k": "TÜRKSOY (1993)"
+    },
+    {
+     "q": "SSCB'nin dağılmasının Türkiye'ye etkileriyle ilgili olarak\nI. Kafkasya ve Orta Asya'da Türk cumhuriyetleriyle siyasi, ekonomik ve kültürel iş birliği için yeni bir alan açılmıştır.\nII. Türkiye, Hazar enerji kaynaklarının Batı'ya taşınmasına yönelik boru hattı projelerinde önemli bir güzergâh olmuştur.\nIII. Türkiye, Kuzey'deki tehdidin ortadan kalkması üzerine NATO'dan ayrılmıştır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "SSCB'nin dağılmasıyla Türkiye Türk cumhuriyetleriyle TİKA, TÜRKSOY, öğrenci programları ve ticaret yoluyla ilişkiler kurdu; 2006'da faaliyete geçen Bakü-Tiflis-Ceyhan boru hattı Türkiye'yi enerji güzergâhı yaptı. Türkiye NATO üyeliğini sürdürdü; Soğuk Savaş sonrası ittifakın yeni görevlerinde de yer aldı. Bu nedenle III. ifade yanlıştır.",
+     "l": 2,
+     "k": "SSCB'nin dağılmasının Türkiye'ye etkileri"
+    },
+    {
+     "q": "NATO'nun 1999'da BM Güvenlik Konseyi'nin açık bir yetkilendirmesi olmaksızın Sırbistan'a hava harekâtı düzenlediği ve 2008'de bağımsızlığını ilan eden bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "Kosova",
+      "Bosna-Hersek",
+      "Hırvatistan",
+      "Çeçenistan",
+      "Dağlık Karabağ"
+     ],
+     "a": 0,
+     "e": "Sırbistan'ın Kosova'daki Arnavut nüfusa yönelik baskıları üzerine NATO 1999'da hava harekâtı düzenledi; bölge BM yönetimine bırakıldı ve Kosova 2008'de bağımsızlığını ilan etti, Türkiye de tanıyan ülkeler arasında yer aldı. Bosna Savaşı 1995 Dayton ile sona ermişti; Hırvatistan 1991'de bağımsızlık ilan etti. Çeçenistan ve Karabağ Kafkasya sorunlarıdır.",
+     "l": 2,
+     "k": "Kosova (1999 NATO müdahalesi, 2008 bağımsızlık)"
+    },
+    {
+     "q": "Azerbaycan'ın 27 Eylül – 10 Kasım 2020 arasında süren ve yaklaşık 44 gün devam eden savaşla işgal altındaki topraklarının önemli bir kısmını geri aldığı bölge aşağıdakilerden hangisidir?",
+     "o": [
+      "Nahçıvan",
+      "Abhazya",
+      "Kırım",
+      "Dağlık Karabağ ve çevresi",
+      "Güney Osetya"
+     ],
+     "a": 3,
+     "e": "1990'ların başındaki savaşta Ermenistan kuvvetleri Dağlık Karabağ'ı ve çevresindeki Azerbaycan topraklarını işgal etmiş, 1994'te ateşkes imzalanmıştı. 2020'deki savaş sonunda Azerbaycan işgal altındaki bölgelerin önemli kısmını geri aldı. Nahçıvan zaten Azerbaycan'a bağlı özerk bir bölgedir. Abhazya ve Güney Osetya Gürcistan'la, Kırım ise Ukrayna ile ilgilidir.",
+     "l": 1,
+     "k": "Karabağ sorunu; 2020 savaşı"
+    },
+    {
+     "q": "1991 Körfez Savaşı'nın ardından Irak yönetiminin baskısından kaçan yüz binlerce kişinin Türkiye sınırına yığılması üzerine, bölgede uçuş yasağını denetlemek ve insani yardımı korumak amacıyla oluşturulan ve Türkiye'deki üsleri kullanan çok uluslu güç aşağıdakilerden hangisidir?",
+     "o": [
+      "BM Barış Gücü",
+      "Çekiç Güç",
+      "Varşova Paktı kuvvetleri",
+      "SEATO kuvvetleri",
+      "Avrupa Kömür ve Çelik Topluluğu"
+     ],
+     "a": 1,
+     "e": "Çekiç Güç, 1991'de Kuzey Irak'tan gelen göç dalgasının ardından ABD önderliğinde oluşturuldu ve Türkiye'deki üslerden bölgede uçuş yasağını denetledi. Uygulama, bölgede Bağdat'ın denetiminden çıkan bir otorite boşluğu yarattığı gerekçesiyle Türkiye'de tartışıldı. BM Barış Gücü Kıbrıs'tadır; Varşova Paktı 1991'de dağıldı, SEATO çok önce sona ermişti; AKÇT ise ekonomik bir topluluktur.",
+     "l": 3,
+     "k": "Çekiç Güç (1991)"
+    },
+    {
+     "q": "TBMM'nin 1 Mart 2003'te görüştüğü ve ABD askerlerinin Türkiye üzerinden Irak'a geçişine izin vermeyi öngören hükümet tezkeresinin sonucu aşağıdakilerden hangisidir?",
+     "o": [
+      "Tezkere oy birliğiyle kabul edilmiş ve Türkiye savaşa katılmıştır.",
+      "Tezkere görüşülmeden geri çekilmiş ve Türkiye NATO'dan ayrılmıştır.",
+      "Tezkere kabul edilmiş, ancak ABD Irak'a müdahaleden vazgeçmiştir.",
+      "Tezkere üzerine Irak, Türkiye'ye savaş ilan etmiştir.",
+      "Tezkere kabul için gerekli çoğunluğu sağlayamamış ve ABD kara kuvvetlerinin Türkiye üzerinden geçişine izin verilmemiştir."
+     ],
+     "a": 4,
+     "e": "1 Mart tezkeresi oylamada kabul için gerekli çoğunluğu sağlayamadı; ABD'nin kuzeyden kara cephesi açma planı gerçekleşmedi. ABD 20 Mart 2003'te Irak'a müdahaleyi başka yollarla başlattı. Türkiye savaşa katılmadı, NATO'dan ayrılmadı ve Irak Türkiye'ye savaş ilan etmedi. Olay, Türk dış politikasında meclis iradesinin belirleyiciliği açısından önemlidir.",
+     "l": 2,
+     "k": "1 Mart 2003 tezkeresi"
+    },
+    {
+     "q": "I. Gümrük Birliği'nin yürürlüğe girmesi\nII. Ankara Antlaşması'nın imzalanması\nIII. Katılım müzakerelerinin başlaması\nIV. Avrupa Topluluğu'na tam üyelik başvurusu\nV. Helsinki Zirvesi'nde adaylığın kabulü\nTürkiye-AB ilişkilerindeki yukarıdaki gelişmelerin kronolojik sıralaması aşağıdakilerden hangisidir?",
+     "o": [
+      "II - I - IV - V - III",
+      "IV - II - I - V - III",
+      "II - IV - I - V - III",
+      "II - IV - V - I - III",
+      "II - IV - I - III - V"
+     ],
+     "a": 2,
+     "e": "Ankara Antlaşması 1963'te imzalandı; tam üyelik başvurusu 14 Nisan 1987'de yapıldı; Gümrük Birliği 1 Ocak 1996'da yürürlüğe girdi; Helsinki Zirvesi'nde Aralık 1999'da adaylık kabul edildi; müzakereler 3 Ekim 2005'te başladı. Doğru sıra II, IV, I, V, III'tür (cevap II - IV - I - V - III). Gümrük Birliği'ni adaylıktan sonraya koyan sıralama sık yapılan hatadır.",
+     "l": 2,
+     "k": "Türkiye-AB ilişkilerinin kronolojisi"
+    },
+    {
+     "q": "Avrupa Birliği'nin Aralık 1997 Lüksemburg Zirvesi'nde aday ülkeler arasında Türkiye'ye yer vermemesi üzerine Türkiye siyasi diyaloğu askıya almış; iki yıl sonra ise Helsinki Zirvesi'nde Türkiye'nin adaylığı kabul edilmiştir.\nBu iki gelişme arasındaki değişimde aşağıdakilerden hangisinin etkili olduğu söylenebilir?",
+     "o": [
+      "Türkiye'nin Gümrük Birliği'nden çıkması",
+      "Kıbrıs sorununun kesin olarak çözülmesi",
+      "1999 depremlerinin ardından Türk-Yunan ilişkilerinde başlayan yumuşamanın AB'deki engellerin azalmasına katkı sağlaması",
+      "Türkiye'nin NATO'dan ayrılması",
+      "AB'nin genişleme politikasından tamamen vazgeçmesi"
+     ],
+     "a": 2,
+     "e": "1999 depremlerinde Türkiye ile Yunanistan'ın karşılıklı yardımlaşması ilişkilerde 'deprem diplomasisi' olarak anılan yumuşamayı başlattı; Yunanistan'ın Türkiye'nin adaylığına karşı tutumunu yumuşatması Helsinki kararını kolaylaştırdı. Türkiye Gümrük Birliği'nden çıkmadı. Kıbrıs sorunu çözülmedi; Türkiye NATO'da kaldı ve AB 2004'te büyük bir genişleme yaşadı.",
+     "l": 3,
+     "k": "Lüksemburg (1997) ve Helsinki (1999) zirveleri"
+    },
+    {
+     "q": "Türkiye'nin AB'ye uyum sürecinde Kopenhag siyasi kriterlerini karşılamak amacıyla 2000'li yılların başında yaptığı yasal düzenlemelerden biri aşağıdakilerden hangisidir?",
+     "o": [
+      "1961 Anayasası'nın yeniden yürürlüğe konması",
+      "Çok partili hayata ilk kez geçilmesi",
+      "Kadınlara seçme ve seçilme hakkının ilk kez tanınması",
+      "Devlet Planlama Teşkilatı'nın kurulması",
+      "2002'de barış zamanında idam cezasının kaldırılması"
+     ],
+     "a": 4,
+     "e": "Kopenhag siyasi kriterleri demokrasi, hukuk devleti, insan hakları ve azınlıkların korunmasını öngörür. Türkiye bu çerçevede uyum paketleri çıkardı ve Ağustos 2002'de barış zamanında idam cezasını kaldırdı; ceza 2004'te tümüyle anayasadan çıkarıldı. Diğer seçenekler ya bu dönemde olmayan (1961 Anayasası'na dönüş) ya da çok daha eski (1930'lar, 1946, 1960) gelişmelerdir.",
+     "l": 3,
+     "k": "Kopenhag kriterleri; AB uyum paketleri"
+    },
+    {
+     "q": "Birleşik Krallık'ın 2016'daki halkoylamasının ardından 31 Ocak 2020'de Avrupa Birliği üyeliğinden ayrılması sürecine verilen ad aşağıdakilerden hangisidir?",
+     "o": [
+      "Anşlus",
+      "Brexit",
+      "Glasnost",
+      "Perestroyka",
+      "Enosis"
+     ],
+     "a": 1,
+     "e": "Brexit, İngilizce 'Britain' ve 'exit' sözcüklerinden türetilmiş olup Birleşik Krallık'ın AB'den çıkışını ifade eder; ayrılık 31 Ocak 2020'de gerçekleşti. Anşlus Almanya'nın 1938'de Avusturya'yı ilhakıdır. Glasnost ve perestroyka Gorbaçov'un açıklık ve yeniden yapılanma politikalarıdır. Enosis ise Kıbrıs'ın Yunanistan'a bağlanması hedefidir.",
+     "l": 1,
+     "k": "Brexit (2020)"
+    },
+    {
+     "q": "Malların, sermayenin, bilginin, insanların ve kültürel ürünlerin ulusal sınırları aşarak dünya ölçeğinde hızla dolaşması ve ülkeler arasındaki karşılıklı bağımlılığın artması sürecine ne ad verilir?",
+     "o": [
+      "Sömürgecilik",
+      "Merkantilizm",
+      "Yumuşama",
+      "Küreselleşme",
+      "Ulusçuluk"
+     ],
+     "a": 3,
+     "e": "Küreselleşme, özellikle Soğuk Savaş sonrasında iletişim teknolojileri, serbest ticaret ve sermaye hareketleriyle hızlanan dünya ölçeğindeki bütünleşme sürecidir. Sömürgecilik bir devletin başka toprakları egemenlik altına almasıdır; merkantilizm 16–18. yüzyılların değerli maden merkezli ekonomi anlayışıdır. Yumuşama ABD-SSCB gerginliğinin azalması, ulusçuluk ise ulus-devlet ideolojisidir.",
+     "l": 1,
+     "k": "Küreselleşme kavramı"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi küreselleşmenin sonuçlarından biri olarak gösterilemez?",
+     "o": [
+      "Ulus-devletlerin tümüyle ortadan kalkarak tek bir dünya devletinin kurulması",
+      "Çok uluslu şirketlerin ekonomik etkisinin artması",
+      "Bilgi ve iletişim teknolojileriyle haberlerin anında yayılması",
+      "Salgın hastalıkların kısa sürede kıtalar arasında yayılabilmesi",
+      "Tüketim alışkanlıklarında ve popüler kültürde benzeşmenin artması"
+     ],
+     "a": 0,
+     "e": "Küreselleşme ulus-devletlerin bazı yetkilerini uluslararası kuruluşlarla paylaşmasına yol açsa da devletler ortadan kalkmadı; tek bir dünya devleti de kurulmadı. Çok uluslu şirketlerin güçlenmesi, internetle bilginin anında yayılması, COVID-19 örneğinde görüldüğü gibi salgınların hızla küreselleşmesi ve kültürel tektipleşme ise küreselleşmenin yaygın kabul gören sonuçlarıdır.",
+     "l": 3,
+     "k": "Küreselleşmenin sonuçları"
+    },
+    {
+     "q": "1995'te GATT'ın yerine kurulan ve uluslararası ticaretin kurallarını belirleyip ticari uyuşmazlıkları çözmeye çalışan kuruluş aşağıdakilerden hangisidir?",
+     "o": [
+      "Dünya Ticaret Örgütü (DTÖ)",
+      "Uluslararası Para Fonu (IMF)",
+      "Avrupa İktisadi İşbirliği Teşkilatı",
+      "COMECON",
+      "Karadeniz Ekonomik İşbirliği Örgütü"
+     ],
+     "a": 0,
+     "e": "Dünya Ticaret Örgütü 1 Ocak 1995'te, 1947'den beri süren GATT sisteminin yerine kuruldu; Türkiye de aynı yıl üye oldu. IMF 1944 Bretton Woods sisteminin parasal kurumudur. OEEC Marshall yardımlarını düzenlemişti; COMECON Doğu Bloku'nun ekonomik örgütüydü ve 1991'de dağıldı. KEİ ise 1992'de kurulan bölgesel bir örgüttür.",
+     "l": 1,
+     "k": "Dünya Ticaret Örgütü (1995)"
+    },
+    {
+     "q": "Küresel ısınmaya karşı gelişmiş ülkelere sera gazı salımlarını azaltma yükümlülüğü getiren 1997 tarihli uluslararası belge aşağıdakilerden hangisidir?",
+     "o": [
+      "Helsinki Nihai Senedi",
+      "Maastricht Antlaşması",
+      "Oslo Anlaşmaları",
+      "Kyoto Protokolü",
+      "Dayton Antlaşması"
+     ],
+     "a": 3,
+     "e": "Kyoto Protokolü, BM İklim Değişikliği Çerçeve Sözleşmesi kapsamında 1997'de kabul edildi ve gelişmiş ülkelere bağlayıcı salım azaltımı hedefleri getirdi; bu süreç 2015 Paris Anlaşması ile devam etti. Helsinki 1975 Avrupa güvenliği, Maastricht 1992 AB'nin kuruluşu, Oslo 1993 İsrail-FKÖ, Dayton ise 1995 Bosna barışıyla ilgilidir.",
+     "l": 2,
+     "k": "Kyoto Protokolü (1997); çevre sorunlarının küreselleşmesi"
+    },
+    {
+     "q": "11 Eylül 2001 saldırılarından sonra uluslararası sistemde görülen gelişmelerle ilgili olarak\nI. NATO, kuruluşundan bu yana ilk kez kolektif savunma maddesini işletmiştir.\nII. ABD, terörle mücadele gerekçesiyle Ekim 2001'de Afganistan'a askerî harekât başlatmıştır.\nIII. Güvenlik kaygıları, uluslararası gündemde terörle mücadeleyi öne çıkarmıştır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I, II ve III",
+      "Yalnız II",
+      "I ve II",
+      "II ve III"
+     ],
+     "a": 1,
+     "e": "Saldırıların ardından NATO 5. maddeyi ilk kez işletti; ABD Ekim 2001'de Afganistan'daki Taliban yönetimine karşı harekât başlattı ve 2003'te Irak'a müdahale etti. Havalimanı güvenliğinden istihbarat paylaşımına kadar pek çok alanda terörle mücadele küresel gündemin merkezine yerleşti. Bu nedenle üç ifade de doğrudur.",
+     "l": 3,
+     "k": "11 Eylül 2001 ve sonrası"
+    },
+    {
+     "q": "Rusya'nın 24 Şubat 2022'de Ukrayna'ya saldırmasının ardından Avrupa güvenliğinde yaşanan gelişmelerden biri aşağıdakilerden hangisidir?",
+     "o": [
+      "Varşova Paktı'nın yeniden kurulması",
+      "NATO'nun dağılması",
+      "Türkiye'nin Montrö Sözleşmesi'nden çekilmesi",
+      "Avrupa Birliği'nin ortak para birimini kaldırması",
+      "Uzun süre askerî bağlantısızlık politikası izleyen Finlandiya ve İsveç'in NATO'ya katılması"
+     ],
+     "a": 4,
+     "e": "Savaş, Avrupa'da güvenlik algısını değiştirdi; geleneksel olarak askerî ittifak dışında kalan Finlandiya 2023'te, İsveç 2024'te NATO üyesi oldu. Varşova Paktı 1991'de dağılmıştı ve yeniden kurulmadı; NATO dağılmadı, genişledi. Türkiye Montrö'den çekilmedi, aksine sözleşmenin savaş gemilerine ilişkin hükümlerini uyguladı. Euro kullanımda kalmaya devam etti.",
+     "l": 3,
+     "k": "Rusya-Ukrayna Savaşı (2022) ve NATO'nun genişlemesi"
+    }
+   ]
+  }
+ ]
+}
