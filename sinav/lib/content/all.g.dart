@@ -25,6 +25,8 @@ import 'isletme.g.dart';
 import 'muhasebe.g.dart';
 import 'calisma_ekonomisi.g.dart';
 import 'istatistik.g.dart';
+import 'kamu_yonetimi.g.dart';
+import 'uluslararasi_iliskiler.g.dart';
 import 'matematik_ayt.g.dart';
 import 'edebiyat.g.dart';
 import 'fizik.g.dart';
@@ -244,6 +246,8 @@ const allSubjects = <Subject>[
   subject_muhasebe,
   subject_calisma_ekonomisi,
   subject_istatistik,
+  subject_kamu_yonetimi,
+  subject_uluslararasi_iliskiler,
   subject_matematik_ayt,
   subject_edebiyat,
   subject_fizik,
