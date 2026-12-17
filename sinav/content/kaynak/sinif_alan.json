@@ -1,0 +1,1411 @@
+{
+ "id": "sinif_alan",
+ "name": "Sınıf Öğretmenliği Alan Bilgisi",
+ "color": "0xFFF59E0B",
+ "topics": [
+  {
+   "id": "sab_mat_sayilar",
+   "title": "Sayılar ve Sayı Sistemleri",
+   "minutes": 10,
+   "kaynak": "ÖSYM ÖABT Sınıf Öğretmenliği testi temel matematik alan bilgisi kapsamı (sayılar ve sayı sistemleri); lisans düzeyi temel matematik ve sayılar kuramı (Burton, Elementary Number Theory); MEB Türkiye Yüzyılı Maarif Modeli Matematik Dersi Öğretim Programı (2024) sayılar ve işlemler alanı",
+   "summary": [
+    [
+     "Sayı kümeleri",
+     "Sayma sayıları {1, 2, 3, …}, doğal sayılar N = {0, 1, 2, …}, tam sayılar Z, rasyonel sayılar Q = {a/b : a, b ∈ Z, b ≠ 0}, irrasyonel sayılar ve reel sayılar R kümeleri iç içe bir yapı oluşturur: N ⊂ Z ⊂ Q ⊂ R. İrrasyonel sayılar ondalık açılımı devretmeyen ve sonsuz olan sayılardır (√2, π, e). Türkiye'deki okul matematiğinde 0 doğal sayıdır."
+    ],
+    [
+     "İşlemlere göre kapalılık",
+     "N toplama ve çarpmaya göre kapalıdır, çıkarmaya göre değildir; Z çıkarmaya göre de kapalıdır ama bölmeye göre değildir; Q ve R sıfır dışındaki sayılarla bölmeye göre de kapalıdır. İrrasyonel sayılar toplama ve çarpmaya göre kapalı değildir (√2 + (−√2) = 0). Rasyonel ile irrasyonelin toplamı daima irrasyoneldir."
+    ],
+    [
+     "Rasyonel sayıların ondalık gösterimi",
+     "Her rasyonel sayı ya sonlu ya da devirli ondalık açılıma sahiptir. Sadeleştirilmiş a/b kesrinin paydası yalnız 2 ve 5 çarpanlarından oluşuyorsa ondalık açılım sonludur. Devirli ondalık sayı kesre çevrilirken (tüm sayı − devretmeyen kısım) payı, paydaya devreden basamak sayısı kadar 9 ve devretmeyen ondalık basamak sayısı kadar 0 yazılır; 0,9̄ = 1'dir."
+    ],
+    [
+     "Sayı sistemleri ve taban",
+     "Konumsal sayı sisteminde bir rakamın değeri bulunduğu basamağa göre tabanın kuvvetiyle çarpılır: (abc)_b = a·b² + b·b + c. b tabanında yalnız 0, 1, …, b − 1 rakamları kullanılır. Onluk tabandan b tabanına geçişte sayı art arda b'ye bölünüp kalanlar sondan başa yazılır. Mısır ve Roma sistemleri toplamsal, Babil sistemi 60 tabanlı konumsal sistemlerdir."
+    ],
+    [
+     "Taban aritmetiği",
+     "Başka tabanda toplama ve çarpmada basamak toplamı tabana ulaşınca elde bir sonraki basamağa aktarılır; çıkarmada bir üst basamaktan alınan 1, alt basamağa taban kadar değer ekler. Sonuçları onluk tabana çevirerek kontrol etmek en güvenli yöntemdir. Bu işlemler, ilkokulda onluk bozma ve eldeli işlemlerin mantığını anlamaya yardım eder."
+    ],
+    [
+     "Bölünebilme kuralları",
+     "2 ve 5 son basamağa, 4 son iki basamağa, 8 son üç basamağa bakar; 3 ve 9 rakamlar toplamına, 11 sağdan başlayarak sırayla + ve − işaretli rakamlar toplamına bakar. Bileşik bölenlerde aralarında asal çarpanlara ayrılarak (36 = 4 · 9, 12 = 3 · 4) her kural ayrı uygulanır; 24 için 4 ve 6 değil, 3 ve 8 kullanılır."
+    ],
+    [
+     "Asal sayılar ve aritmetiğin temel teoremi",
+     "Asal sayı tam iki pozitif böleni olan doğal sayıdır; 1 asal değildir, 2 tek çift asaldır. Birden büyük her doğal sayı asal çarpanların çarpımı olarak sıralama dışında tek biçimde yazılır. n = p^a · q^b · r^c ise pozitif bölen sayısı (a + 1)(b + 1)(c + 1)'dir. Asal sayıların sonsuz olduğu Öklid'in olmayana ergi ispatıyla gösterilir; bir sayının asallığı √n'ye kadar olan asallarla denetlenir."
+    ],
+    [
+     "EBOB ve EKOK",
+     "EBOB ortak asal çarpanların en küçük kuvvetlerinin, EKOK tüm asal çarpanların en büyük kuvvetlerinin çarpımıdır. İki sayı için EBOB(a, b) · EKOK(a, b) = a · b. Öklid algoritması art arda bölmelerle EBOB'u bulur. Eşit parçalara bölme, en az sayıda kare döşeme problemleri EBOB; birlikte tekrar etme (zil, otobüs) problemleri EKOK'tur."
+    ],
+    [
+     "Modüler aritmetik ve kalan problemleri",
+     "a ≡ b (mod n), a ile b'nin n'ye bölümünden kalanların eşit olmasıdır. Kuvvetlerin kalanları döngüseldir; Fermat'nın küçük teoremine göre p asal ve p ∤ a ise a^(p−1) ≡ 1 (mod p). Haftanın günleri mod 7, saatler mod 12 aritmetiğinin günlük örnekleridir. \"Her birine bölündüğünde aynı kalanı veren\" sayı EKOK·k + kalan biçimindedir."
+    ],
+    [
+     "Öğretimde kavram yanılgıları",
+     "Öğrenciler 1'i asal sanır, 0'a bölmeyi 0 kabul eder, 0,9̄'ı 1'den küçük görür, ondalık sayılarda \"basamak sayısı çok olan büyüktür\" (0,25 > 0,3) yanılgısına düşer, çarpmanın her zaman büyüttüğünü düşünür. Basamak değeri ve onluk bozma kavramları somut modellerle (onluk taban blokları, abaküs) kurulmalıdır."
+    ]
+   ],
+   "mustKnow": [
+    "N ⊂ Z ⊂ Q ⊂ R; Q ∪ irrasyoneller = R; Türk okul matematiğinde 0 doğal sayıdır.",
+    "Rasyonel + irrasyonel daima irrasyoneldir; iki irrasyonelin toplamı ya da çarpımı rasyonel olabilir.",
+    "Sadeleşmiş kesrin paydası yalnız 2 ve 5 içeriyorsa ondalık açılım sonludur.",
+    "(abc)_b = a·b² + b·b + c; b tabanında en büyük rakam b − 1'dir.",
+    "4: son iki basamak; 8: son üç basamak; 9: rakamlar toplamı; 11: sağdan +, −, + … toplamı.",
+    "1 asal değildir; 2 tek çift asaldır; asal sayılar sonsuzdur (Öklid).",
+    "n = p^a·q^b ise bölen sayısı (a + 1)(b + 1); bölenler toplamı (1 + p + … + p^a)(1 + q + … + q^b).",
+    "EBOB · EKOK = a · b (iki sayı için).",
+    "n! sonundaki sıfır sayısı: [n/5] + [n/25] + [n/125] + …",
+    "Fermat: p asal, p ∤ a ise a^(p−1) ≡ 1 (mod p).",
+    "ax + by = c'nin tam sayı çözümü ancak EBOB(a, b) c'yi bölüyorsa vardır.",
+    "Q sayılabilir, R ve irrasyoneller sayılamaz (Cantor)."
+   ],
+   "haps": [
+    {
+     "f": "Devirli ondalık sayıyı kesre çevirme kuralı?",
+     "b": "(Virgülsüz tüm sayı − devretmeyen kısım) / (devreden basamak kadar 9, ardından devretmeyen ondalık basamak kadar 0). Ör. 0,13̄ = (13 − 1)/90 = 2/15.",
+     "hot": true
+    },
+    {
+     "f": "Onluk tabandan b tabanına çevirme?",
+     "b": "Sayıyı art arda b'ye böl; kalanları son bölümden başlayarak sondan başa yaz. Ör. 100 = (10201)₃.",
+     "hot": true
+    },
+    {
+     "f": "Bir sayının asal olup olmadığını denetlemek için hangi asallara bölmek yeter?",
+     "b": "√n'ye eşit ya da küçük asallara. Hiçbirine bölünmüyorsa n asaldır."
+    },
+    {
+     "f": "Aynı kalan problemi?",
+     "b": "a, b, c'ye bölündüğünde hep r kalanını veren sayılar EKOK(a, b, c)·k + r biçimindedir. Farklı ama \"eksik\" kalanlarda (bölen − kalan sabitse) EKOK·k − sabit."
+    },
+    {
+     "f": "Bölünebilmede bileşik bölen nasıl ayrılır?",
+     "b": "Aralarında asal çarpanlara: 12 = 3·4, 18 = 2·9, 24 = 3·8, 36 = 4·9, 45 = 5·9. 24 için 4 ve 6 yanlış (aralarında asal değil)."
+    },
+    {
+     "f": "EBOB mu, EKOK mu?",
+     "b": "Parçalama, en büyük eş parça, en az sayıda eşit kutu → EBOB. Birlikte tekrar, ilk ortak an, en küçük ortak kat → EKOK."
+    },
+    {
+     "f": "İrrasyonelliğin klasik ispat yöntemi?",
+     "b": "Olmayana ergi: √2 = p/q (sadeleşmiş) varsayılırsa p ve q'nun ikisinin de çift olduğu çıkar; çelişki."
+    },
+    {
+     "f": "Sayma sistemleri: toplamsal mı, konumsal mı?",
+     "b": "Mısır, Roma: toplamsal (Roma'da çıkarma ilkesi de var: IV). Babil (60 tabanı), Maya (20 tabanı), Hint-Arap (10 tabanı): konumsal; sıfır sembolü konumsal sistemi tamamlar."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdaki sayılardan hangisinin ondalık açılımı sonsuzdur ve devretmez, yani hangisi irrasyonel bir sayıdır?",
+     "o": [
+      "√2 · √8",
+      "0,333…",
+      "π",
+      "√(9/4)",
+      "−7/3"
+     ],
+     "a": 2,
+     "e": "π'nin ondalık açılımı sonsuzdur ve devretmez; bu nedenle irrasyoneldir. √2 · √8 = √16 = 4 rasyoneldir; 0,333… devirli ondalık olduğundan 1/3'e eşittir; √(9/4) = 3/2'dir; −7/3 iki tam sayının oranıdır. Kök işareti görmek irrasyonellik için yeterli değildir, sonuç sadeleştirilip incelenmelidir.",
+     "l": 1,
+     "k": "Sayı kümeleri ve gerçel sayıların yapısı (analize giriş ve temel matematik lisans ders kitapları)"
+    },
+    {
+     "q": "İki tabanında yazılmış (1011)₂ sayısının onluk tabandaki karşılığı kaçtır?",
+     "o": [
+      "11",
+      "13",
+      "9",
+      "1011",
+      "7"
+     ],
+     "a": 0,
+     "e": "Basamak değerleriyle açılım 1·2³ + 0·2² + 1·2 + 1 = 8 + 0 + 2 + 1 = 11 verir (cevap 11). 13 değeri (1101)₂ sayısına aittir; basamakları ters okumak bu hataya yol açar. 1011 rakamlarını onluk tabanda okumak taban kavramının hiç kullanılmamasıdır.",
+     "l": 1,
+     "k": "Sayı sistemleri ve taban aritmetiği; ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "Asal sayılarla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "1 yalnız kendisine bölündüğü için asaldır.",
+      "Bütün tek sayılar asaldır.",
+      "İki asal sayının toplamı her zaman asaldır.",
+      "En küçük asal sayı 2'dir ve 2 tek çift asal sayıdır.",
+      "Asal sayıların sayısı sonludur."
+     ],
+     "a": 3,
+     "e": "Asal sayı tam iki pozitif böleni olan doğal sayıdır; 2'nin bölenleri 1 ve 2'dir, diğer bütün çift sayılar 2'ye de bölündüğü için asal olamaz. 1'in tek pozitif böleni vardır, asal değildir. 9 tek ama asal değildir; 3 + 5 = 8 asal değildir; Öklid asal sayıların sonsuz olduğunu ispatlamıştır.",
+     "l": 1,
+     "k": "Sayılar kuramı (Burton, Elementary Number Theory); ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "84 ile 126 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+     "o": [
+      "21",
+      "42",
+      "14",
+      "252",
+      "6"
+     ],
+     "a": 1,
+     "e": "84 = 2² · 3 · 7 ve 126 = 2 · 3² · 7'dir. Ortak asal çarpanların en küçük kuvvetleri 2 · 3 · 7 = 42 verir (cevap 42). 21 ve 14 ortak bölen olsa da en büyüğü değildir; 252 ise iki sayının EKOK'udur. EBOB · EKOK = 42 · 252 = 10584 = 84 · 126 eşitliğiyle sonuç doğrulanabilir.",
+     "l": 1,
+     "k": "EBOB-EKOK ve Öklid algoritması (Burton, Elementary Number Theory)"
+    },
+    {
+     "q": "12, 18 ve 30 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+     "o": [
+      "360",
+      "90",
+      "6",
+      "540",
+      "180"
+     ],
+     "a": 4,
+     "e": "12 = 2² · 3, 18 = 2 · 3², 30 = 2 · 3 · 5'tir. Tüm asal çarpanların en büyük kuvvetleri alınırsa 2² · 3² · 5 = 180 bulunur (cevap 180). 6 sayıların EBOB'udur; 360 ve 540 ortak kat olsa da en küçüğü değildir; 90 ise 12'ye bölünmediği için ortak kat bile değildir.",
+     "l": 1,
+     "k": "EBOB-EKOK ve Öklid algoritması (Burton, Elementary Number Theory)"
+    },
+    {
+     "q": "0,444… devirli ondalık sayısının kesir gösterimi hangisidir?",
+     "o": [
+      "4/10",
+      "2/5",
+      "4/9",
+      "44/100",
+      "4/99"
+     ],
+     "a": 2,
+     "e": "Devreden tek basamak olduğu için paydaya bir tane 9 yazılır: 0,4̄ = 4/9. 4/10 = 2/5 = 0,4 sonlu ondalıktır ve 0,444…'den küçüktür; 44/100 = 0,44 de sonludur. 4/99 ise 0,0404… sayısına karşılık gelir; iki basamak devretmediği için paydada 99 kullanılmaz.",
+     "l": 1,
+     "k": "Sayı kümeleri ve gerçel sayıların yapısı (analize giriş ve temel matematik lisans ders kitapları)"
+    },
+    {
+     "q": "72 sayısının kaç tane pozitif böleni vardır?",
+     "o": [
+      "12",
+      "6",
+      "8",
+      "10",
+      "36"
+     ],
+     "a": 0,
+     "e": "72 = 2³ · 3² olduğundan pozitif bölen sayısı (3 + 1)(2 + 1) = 12'dir (cevap 12). 6 değeri üslerin toplanıp 1 eklenmesinden, 8 ise yalnız (3 + 1)·2 alınmasından doğar. 36 bölen değil 72'nin yarısıdır. Formül, her asal çarpanın üssünün 0'dan en büyük değerine kadar seçilebilmesine dayanır.",
+     "l": 1,
+     "k": "Sayılar kuramı (Burton, Elementary Number Theory); ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "Dört basamaklı 2a35 sayısı 9 ile tam bölünebildiğine göre a rakamı kaçtır?",
+     "o": [
+      "1",
+      "0",
+      "9",
+      "8",
+      "7"
+     ],
+     "a": 3,
+     "e": "9 ile bölünebilmede rakamlar toplamı 9'un katı olmalıdır: 2 + a + 3 + 5 = 10 + a. a bir rakam olduğundan 10 + a = 18 için a = 8 bulunur (cevap 8). a = 1 iken toplam 11, a = 7 iken 17 olur; a = 0 ve a = 9 da 9'un katını vermez. Sonuç 2835 = 9 · 315 ile doğrulanır.",
+     "l": 1,
+     "k": "Bölünebilme kuralları ve modüler aritmetik (Burton, Elementary Number Theory)"
+    },
+    {
+     "q": "Beş tabanında yazılmış (243)₅ sayısının onluk tabandaki değeri kaçtır?",
+     "o": [
+      "243",
+      "73",
+      "68",
+      "48",
+      "83"
+     ],
+     "a": 1,
+     "e": "(243)₅ = 2 · 5² + 4 · 5 + 3 = 50 + 20 + 3 = 73'tür (cevap 73). 243 rakamları onluk okumaktır. 48 ve 68 basamak kuvvetlerinin karıştırılmasıyla elde edilir. Ayrıca 5 tabanında 4 en büyük rakam olduğu için verilen gösterim geçerlidir; 5 ya da daha büyük bir rakam görülseydi sayı 5 tabanında yazılamazdı.",
+     "l": 1,
+     "k": "Sayı sistemleri ve taban aritmetiği; ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "Aşağıdaki sayı kümelerinden hangisi çıkarma işlemine göre kapalıdır ancak bölme işlemine göre kapalı değildir?",
+     "o": [
+      "Doğal sayılar",
+      "Sayma sayıları",
+      "Rasyonel sayılar",
+      "İrrasyonel sayılar",
+      "Tam sayılar"
+     ],
+     "a": 4,
+     "e": "İki tam sayının farkı yine tam sayıdır; ancak 3 : 2 = 1,5 tam sayı değildir, bu nedenle Z çıkarmaya göre kapalı, bölmeye göre kapalı değildir. Doğal ve sayma sayıları çıkarmaya göre kapalı değildir (3 − 5); rasyonel sayılar sıfır hariç bölmeye göre de kapalıdır; irrasyoneller çıkarmaya göre bile kapalı değildir.",
+     "l": 1,
+     "k": "Sayı kümeleri ve gerçel sayıların yapısı (analize giriş ve temel matematik lisans ders kitapları)"
+    },
+    {
+     "q": "Dört basamaklı 4a17 sayısı 11 ile tam bölünebildiğine göre a rakamı kaçtır?",
+     "o": [
+      "2",
+      "4",
+      "9",
+      "0",
+      "7"
+     ],
+     "a": 2,
+     "e": "11 ile bölünebilmede sağdan başlayarak rakamlar +, −, +, − işaretleriyle toplanır: 7 − 1 + a − 4 = a + 2. Bu değer 11'in katı olmalıdır; a rakam olduğundan a + 2 = 11 ve a = 9 bulunur (cevap 9). Sağlama: 4917 = 11 · 447. Rakamlar toplamına bakmak 3 ve 9 kuralıdır, 11 için kullanılmaz.",
+     "l": 1,
+     "k": "Bölünebilme kuralları ve modüler aritmetik (Burton, Elementary Number Theory)"
+    },
+    {
+     "q": "Türkiye'deki okul matematiğinde kullanılan tanımlara göre sayma sayıları kümesi ile doğal sayılar kümesi arasındaki fark hangisidir?",
+     "o": [
+      "Doğal sayılar kümesi 0'ı da içerir, sayma sayıları 1'den başlar.",
+      "Sayma sayıları negatif sayıları da içerir.",
+      "Doğal sayılar yalnız çift sayılardan oluşur.",
+      "Sayma sayıları kesirli sayıları da içerir.",
+      "İki küme arasında hiçbir fark yoktur."
+     ],
+     "a": 0,
+     "e": "Okul matematiğinde doğal sayılar kümesinin ilk elemanı 0 iken sayma sayıları 1 ile başlar; iki küme arasındaki tek fark 0 sayısıdır. Negatif sayılar tam sayılarla, kesirli sayılar rasyonel sayılarla gelir. Bazı yabancı kaynaklar doğal sayıları 1'den başlattığı için ÖABT sorularında verilen tanıma dikkat etmek gerekir.",
+     "l": 1,
+     "k": "MEB Matematik Dersi Öğretim Programı sayı kümesi tanımları; temel matematik ders kitapları"
+    },
+    {
+     "q": "120 sayısının birbirinden farklı asal çarpanlarının toplamı kaçtır?",
+     "o": [
+      "14",
+      "12",
+      "9",
+      "10",
+      "7"
+     ],
+     "a": 3,
+     "e": "120 = 2³ · 3 · 5 biçiminde asal çarpanlarına ayrılır. Farklı asal çarpanlar 2, 3 ve 5'tir; toplamları 10'dur (cevap 10). 2'yi üç kez saymak 2 + 2 + 2 + 3 + 5 = 14 verir; soru farklı çarpanları istediği için tekrarlar alınmaz. 1 asal olmadığından toplama katılmaz.",
+     "l": 1,
+     "k": "Sayılar kuramı (Burton, Elementary Number Theory); ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "3507 sayısında 5 rakamının basamak değeri kaçtır?",
+     "o": [
+      "5",
+      "500",
+      "50",
+      "5000",
+      "3500"
+     ],
+     "a": 1,
+     "e": "Konumsal onluk sistemde rakamın basamak değeri, rakamın bulunduğu basamağın değeriyle çarpımıdır. 5 yüzler basamağındadır; basamak değeri 5 · 100 = 500'dür (cevap 500). 5 rakamın sayı değeridir; basamak değeri ile sayı değerini karıştırmak ilkokulda en sık görülen kavram yanılgılarındandır.",
+     "l": 1,
+     "k": "Matematik eğitiminde kavram yanılgıları (Van de Walle, İlkokul ve Ortaokul Matematiği); MEB Matematik Dersi Öğretim Programı (2024)"
+    },
+    {
+     "q": "Onluk tabandaki 100 sayısının üç tabanındaki gösterimi hangisidir?",
+     "o": [
+      "(10102)₃",
+      "(1021)₃",
+      "(10210)₃",
+      "(2201)₃",
+      "(10201)₃"
+     ],
+     "a": 4,
+     "e": "100 art arda 3'e bölünür: 100 = 3 · 33 + 1, 33 = 3 · 11 + 0, 11 = 3 · 3 + 2, 3 = 3 · 1 + 0, 1 = 3 · 0 + 1. Kalanlar sondan başa yazılınca (10201)₃ elde edilir (cevap 10201). Kalanları baştan sona yazmak (10201) dizisini ters çevirir ve (10102)₃ gibi yanlış bir sonuç verir. Sağlama: 81 + 18 + 1 = 100.",
+     "l": 2,
+     "k": "Sayı sistemleri ve taban aritmetiği; ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "Altı tabanında (245)₆ + (153)₆ toplamı hangisidir?",
+     "o": [
+      "(398)₆",
+      "(432)₆",
+      "(442)₆",
+      "(402)₆",
+      "(1042)₆"
+     ],
+     "a": 2,
+     "e": "Onluk karşılıklar 2 · 36 + 4 · 6 + 5 = 101 ve 36 + 5 · 6 + 3 = 69, toplam 170'tir. 170 = 4 · 36 + 4 · 6 + 2 olduğundan sonuç (442)₆'dır (cevap 442). Doğrudan toplamada 5 + 3 = 8 = 6 + 2 yazılıp 1 elde aktarılır. (398)₆ onluk toplama yapıp 6 tabanında 8 ve 9 rakamını kullanmaktır; bu rakamlar 6 tabanında yoktur.",
+     "l": 2,
+     "k": "Sayı sistemleri ve taban aritmetiği; ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "(123)_b = 38 olduğuna göre b tabanı kaçtır?",
+     "o": [
+      "5",
+      "4",
+      "6",
+      "7",
+      "8"
+     ],
+     "a": 0,
+     "e": "(123)_b = b² + 2b + 3 = 38 denkleminden b² + 2b − 35 = 0, yani (b + 7)(b − 5) = 0 ve b = 5 bulunur (cevap 5). b = −7 taban olamaz. Ayrıca sayıdaki en büyük rakam 3 olduğu için tabanın en az 4 olması gerekir; 5 bu koşulu sağlar. Sağlama: 25 + 10 + 3 = 38.",
+     "l": 2,
+     "k": "Sayı sistemleri ve taban aritmetiği; ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "Öklid algoritmasıyla 391 ve 299 sayılarının en büyük ortak böleni bulunduğunda sonuç kaçtır?",
+     "o": [
+      "13",
+      "17",
+      "92",
+      "23",
+      "1"
+     ],
+     "a": 3,
+     "e": "391 = 1 · 299 + 92; 299 = 3 · 92 + 23; 92 = 4 · 23 + 0 olduğundan son sıfırdan farklı kalan 23'tür ve EBOB 23'tür (cevap 23). 391 = 17 · 23 ve 299 = 13 · 23 olduğu için 13 ve 17 yalnız birer sayının çarpanıdır. 92 ilk kalandır, EBOB değildir. Algoritma büyük sayılarda asal çarpanlara ayırmaktan daha hızlıdır.",
+     "l": 3,
+     "k": "EBOB-EKOK ve Öklid algoritması (Burton, Elementary Number Theory)"
+    },
+    {
+     "q": "İki doğal sayının EBOB'u 6, EKOK'u 180'dir. Sayılardan biri 36 olduğuna göre diğeri kaçtır?",
+     "o": [
+      "18",
+      "30",
+      "60",
+      "90",
+      "5"
+     ],
+     "a": 1,
+     "e": "İki sayı için EBOB · EKOK = a · b eşitliği geçerlidir: 6 · 180 = 36 · b, b = 1080/36 = 30 (cevap 30). Sağlama: EBOB(36, 30) = 6, EKOK(36, 30) = 180. 60 ve 90 EKOK'u sağlasa da EBOB'u 12 ve 18 yapar; 18 ise 36'nın böleni olduğundan EKOK 36 olurdu.",
+     "l": 2,
+     "k": "EBOB-EKOK ve Öklid algoritması (Burton, Elementary Number Theory)"
+    },
+    {
+     "q": "Uzunlukları 48 cm, 72 cm ve 120 cm olan üç tahta çıta hiç artmayacak biçimde birbirine eşit ve mümkün olan en uzun parçalara bölünecektir. Toplam kaç parça elde edilir?",
+     "o": [
+      "24",
+      "12",
+      "8",
+      "15",
+      "10"
+     ],
+     "a": 4,
+     "e": "En uzun eşit parça uzunluğu EBOB(48, 72, 120) = 24 cm'dir. Parça sayısı 48/24 + 72/24 + 120/24 = 2 + 3 + 5 = 10 olur (cevap 10). 24 parça uzunluğudur, parça sayısı değildir. Bu tür \"en büyük eşit parça\" problemleri EBOB; \"birlikte tekrar etme\" problemleri EKOK ile çözülür.",
+     "l": 2,
+     "k": "EBOB-EKOK ve Öklid algoritması (Burton, Elementary Number Theory)"
+    },
+    {
+     "q": "Bir okulda üç zil sırasıyla 12, 15 ve 20 dakikada bir çalmaktadır. Üç zil saat 09.00'da birlikte çaldığına göre bir sonraki birlikte çalış saati kaçtır?",
+     "o": [
+      "09.47",
+      "10.30",
+      "10.00",
+      "12.00",
+      "09.20"
+     ],
+     "a": 2,
+     "e": "Birlikte tekrar eden olaylarda EKOK alınır: EKOK(12, 15, 20) = 60 dakika. Zil üçlüsü 60 dakika sonra, saat 10.00'da yeniden birlikte çalar (cevap 10.00). 09.47 süreleri toplamaktan, 12.00 ise sayıları çarpıp fazla büyük bir ortak kat almaktan doğar; 09.20 yalnız 20 dakikalık zili dikkate alır.",
+     "l": 2,
+     "k": "EBOB-EKOK ve Öklid algoritması (Burton, Elementary Number Theory)"
+    },
+    {
+     "q": "0,1333… devirli ondalık sayısının sadeleştirilmiş kesir gösterimi hangisidir?",
+     "o": [
+      "2/15",
+      "13/99",
+      "4/30",
+      "1/9",
+      "13/90"
+     ],
+     "a": 0,
+     "e": "Devretmeyen bir, devreden bir basamak vardır: (13 − 1)/90 = 12/90 = 2/15 (cevap 2/15). Sağlama 2 : 15 = 0,1333… verir. 13/99 iki basamağın birden devrettiğini varsayar (0,1313…); 13/90 paydan devretmeyen kısmı çıkarmayı unutur. 4/30 değer olarak doğrudur ama sadeleştirilmemiştir.",
+     "l": 2,
+     "k": "Sayı kümeleri ve gerçel sayıların yapısı (analize giriş ve temel matematik lisans ders kitapları)"
+    },
+    {
+     "q": "1 · 2 · 3 · … · 50 çarpımının (50!) sonunda kaç tane sıfır vardır?",
+     "o": [
+      "10",
+      "5",
+      "11",
+      "12",
+      "25"
+     ],
+     "a": 3,
+     "e": "Sondaki her sıfır bir 2 · 5 çiftinden gelir ve 5 çarpanları daha az olduğu için onlar sayılır: [50/5] + [50/25] = 10 + 2 = 12 (cevap 12). 10 yalnız 5'in katlarını saymak, 25 ve 50'nin ikişer 5 çarpanı taşıdığını gözden kaçırmaktır. 5 ise yalnız 10'un katlarını saymaktır.",
+     "l": 2,
+     "k": "Sayılar kuramı (Burton, Elementary Number Theory); ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "Asal çarpanlarına ayırma yöntemiyle hesaplandığında 36 sayısının bütün pozitif bölenlerinin toplamı kaçtır?",
+     "o": [
+      "55",
+      "91",
+      "90",
+      "78",
+      "36"
+     ],
+     "a": 1,
+     "e": "36 = 2² · 3² olduğundan bölenler toplamı (1 + 2 + 4)(1 + 3 + 9) = 7 · 13 = 91 bulunur (cevap 91). Bölenler 1, 2, 3, 4, 6, 9, 12, 18, 36 olup doğrudan toplam da 91 verir. 55 kendisi hariç bölenlerin toplamıdır; bu nedenle 36 bir \"bolluk\" (zengin) sayıdır, çünkü 55 > 36.",
+     "l": 2,
+     "k": "Sayılar kuramı (Burton, Elementary Number Theory); ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "7²⁰²⁵ sayısının 5 ile bölümünden kalan kaçtır?",
+     "o": [
+      "1",
+      "3",
+      "4",
+      "0",
+      "2"
+     ],
+     "a": 4,
+     "e": "7 ≡ 2 (mod 5) olduğundan 2'nin kuvvetlerine bakılır: 2 → 4 → 3 → 1 kalanları dört adımda bir tekrar eder. 2025 = 4 · 506 + 1 olduğundan kalan döngünün ilk terimidir, yani 2'dir (cevap 2). 7 ile 5 aralarında asal olduğu için kalan 0 olamaz; döngü uzunluğunu 5 sanmak 1 ya da 4 gibi hatalı sonuçlara götürür.",
+     "l": 2,
+     "k": "Bölünebilme kuralları ve modüler aritmetik (Burton, Elementary Number Theory)"
+    },
+    {
+     "q": "50 ile 70 arasında kaç tane asal sayı vardır?",
+     "o": [
+      "3",
+      "5",
+      "4",
+      "6",
+      "2"
+     ],
+     "a": 2,
+     "e": "Aralıktaki asallar 53, 59, 61 ve 67'dir (cevap 4). 51 = 3 · 17, 57 = 3 · 19, 63 = 7 · 9, 69 = 3 · 23 olduğundan tek olmalarına karşın asal değildir. Bir sayının asallığını denetlemek için √70 < 9 olduğundan 2, 3, 5 ve 7'ye bölünüp bölünmediğine bakmak yeterlidir.",
+     "l": 2,
+     "k": "Sayılar kuramı (Burton, Elementary Number Theory); ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "Aşağıdaki kesirlerden hangisinin ondalık açılımı sonludur?",
+     "o": [
+      "7/40",
+      "5/12",
+      "3/14",
+      "2/15",
+      "11/30"
+     ],
+     "a": 0,
+     "e": "Sadeleştirilmiş bir kesrin paydası yalnız 2 ve 5 çarpanlarını içeriyorsa ondalık açılım sonludur. 40 = 2³ · 5 olduğundan 7/40 = 0,175'tir. 12, 14, 15 ve 30 paydalarında 3 ya da 7 çarpanı bulunur ve kesirler sadeleşmiş durumdadır; bu nedenle açılımları devirlidir.",
+     "l": 2,
+     "k": "Sayı kümeleri ve gerçel sayıların yapısı (analize giriş ve temel matematik lisans ders kitapları)"
+    },
+    {
+     "q": "Bugün salı ise 100 gün sonra haftanın hangi günüdür?",
+     "o": [
+      "Çarşamba",
+      "Cuma",
+      "Pazartesi",
+      "Perşembe",
+      "Salı"
+     ],
+     "a": 3,
+     "e": "Haftanın günleri mod 7 aritmetiğiyle izlenir: 100 = 7 · 14 + 2 olduğundan 100 gün sonrası, 2 gün sonrasıyla aynı gündür. Salıdan iki gün sonra perşembe gelir. Kalanı 1 almak çarşambaya, kalanı hiç hesaba katmamak salıya götürür. Bu tür sorular ilkokulda modüler aritmetiğin sezgisel temelini oluşturur.",
+     "l": 2,
+     "k": "Bölünebilme kuralları ve modüler aritmetik (Burton, Elementary Number Theory)"
+    },
+    {
+     "q": "Sınıf öğretmeni Derya Hanım'ın öğrencisi \"1 asal sayıdır, çünkü yalnız kendisine ve 1'e bölünür.\" diyor. Bu kavram yanılgısını gidermek için en uygun yaklaşım hangisidir?",
+     "o": [
+      "Öğrenciye 1'in asal olmadığını ezberletmek",
+      "Asal sayıyı \"tam iki farklı pozitif böleni olan sayı\" olarak vurgulayıp 1, 2, 3, 4'ün bölenlerini dikdörtgen dizilimlerle karşılaştırmak",
+      "Asal sayılar konusunu bir sonraki yıla ertelemek",
+      "Öğrenciye yalnız 2'den 100'e kadar asal sayılar tablosunu vermek",
+      "1'in hem asal hem bileşik olduğunu söylemek"
+     ],
+     "a": 1,
+     "e": "Yanılgı tanımdaki \"iki farklı bölen\" ögesinin gözden kaçmasından doğar. Sayıları kare birimlerle dikdörtgen olarak dizdirmek (asal sayılar yalnız tek sıra dizilebilir) ve bölen sayılarını karşılaştırmak kavramsal anlamayı sağlar. Ezber ya da tablo yanılgının nedenini gidermez; 1 ne asal ne bileşiktir.",
+     "l": 2,
+     "k": "Matematik eğitiminde kavram yanılgıları (Van de Walle, İlkokul ve Ortaokul Matematiği); MEB Matematik Dersi Öğretim Programı (2024)"
+    },
+    {
+     "q": "8 ile 15 sayıları için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "İkisi de asal olduğu için aralarında asaldır.",
+      "Ortak bölenleri 1 ve 2'dir.",
+      "EKOK'ları 60'tır.",
+      "EBOB'ları 8'dir.",
+      "Aralarında asaldır; ancak ikisi de asal sayı değildir."
+     ],
+     "a": 4,
+     "e": "İki sayının aralarında asal olması EBOB'larının 1 olmasıdır; 8 = 2³ ve 15 = 3 · 5 ortak asal çarpan taşımaz, bu nedenle aralarında asaldır. Oysa 8 ve 15 bileşik sayılardır. Aralarında asal sayıların EKOK'u çarpımlarıdır: 120. 15 tek olduğu için 2 ortak bölen olamaz.",
+     "l": 2,
+     "k": "Sayılar kuramı (Burton, Elementary Number Theory); ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "Dört basamaklı 7a4b sayısı 36 ile tam bölünebildiğine göre a + b toplamının alabileceği en büyük değer kaçtır?",
+     "o": [
+      "7",
+      "13",
+      "16",
+      "17",
+      "18"
+     ],
+     "a": 2,
+     "e": "36 = 4 · 9 ve 4 ile 9 aralarında asaldır. 4 kuralı için son iki basamak 4b, 4'e bölünmeli: b ∈ {0, 4, 8}. 9 kuralı için 7 + a + 4 + b = 11 + a + b, 9'un katı olmalı: a + b = 7 ya da 16. a + b = 16 için b = 8, a = 8 uygundur ve 7848 = 36 · 218 (cevap 16). 18 için a = b = 9 gerekir ama 49 4'e bölünmez.",
+     "l": 3,
+     "k": "Bölünebilme kuralları ve modüler aritmetik (Burton, Elementary Number Theory)"
+    },
+    {
+     "q": "1'den 200'e kadar (200 dâhil) olan doğal sayılardan kaç tanesi 3 ile ya da 5 ile tam bölünür?",
+     "o": [
+      "93",
+      "106",
+      "80",
+      "66",
+      "40"
+     ],
+     "a": 0,
+     "e": "İçerme-dışarma ilkesiyle: 3'ün katları [200/3] = 66, 5'in katları 40, ikisinin birden (15'in katları) 13 tanedir. 66 + 40 − 13 = 93 (cevap 93). 106 ortak katları iki kez saymaktan doğar; 66 ve 40 yalnız tek koşulun sayısıdır. Ortak katlar EKOK(3, 5) = 15'in katlarıdır.",
+     "l": 3,
+     "k": "Bölünebilme kuralları ve modüler aritmetik (Burton, Elementary Number Theory)"
+    },
+    {
+     "q": "1'den 36'ya kadar olan doğal sayılardan kaç tanesi 36 ile aralarında asaldır?",
+     "o": [
+      "18",
+      "24",
+      "11",
+      "12",
+      "6"
+     ],
+     "a": 3,
+     "e": "Euler φ fonksiyonu kullanılır: 36 = 2² · 3² için φ(36) = 36 · (1 − 1/2)(1 − 1/3) = 36 · 1/2 · 2/3 = 12 (cevap 12). Aynı sonuç içerme-dışarma ile 36 − 18 − 12 + 6 = 12 olarak bulunur. 18 yalnız tek sayıları, 24 yalnız 3'e bölünmeyenleri sayar; iki koşul birlikte gerekir.",
+     "l": 3,
+     "k": "Sayılar kuramı (Burton, Elementary Number Theory); ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "Fermat'nın küçük teoremi kullanılarak 3¹⁰⁰ sayısının 7 ile bölümünden kalan bulunursa sonuç kaçtır?",
+     "o": [
+      "1",
+      "4",
+      "2",
+      "3",
+      "5"
+     ],
+     "a": 1,
+     "e": "Fermat'nın küçük teoremine göre 7 asal ve 7 ∤ 3 olduğundan 3⁶ ≡ 1 (mod 7)'dir. 100 = 6 · 16 + 4 olduğundan 3¹⁰⁰ ≡ 3⁴ = 81 ≡ 4 (mod 7) bulunur (cevap 4). Kalan 1 sanmak üssün 6'nın katı olduğunu varsaymaktır; 3 ile 7 aralarında asal olduğundan kalan 0 olamaz.",
+     "l": 3,
+     "k": "Sayılar kuramı (Burton, Elementary Number Theory); ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "6x + 9y = c denkleminin tam sayılarda çözümü olduğuna göre c aşağıdakilerden hangisi olabilir?",
+     "o": [
+      "20",
+      "22",
+      "25",
+      "26",
+      "21"
+     ],
+     "a": 4,
+     "e": "ax + by = c doğrusal Diofant denkleminin tam sayı çözümü ancak EBOB(a, b) c'yi bölüyorsa vardır. EBOB(6, 9) = 3 olduğundan c 3'ün katı olmalıdır; seçeneklerden yalnız 21 uygundur (cevap 21). Örneğin x = 2, y = 1 için 12 + 9 = 21. Diğer seçenekler 3'ün katı olmadığı için çözümsüzdür.",
+     "l": 3,
+     "k": "Sayılar kuramı (Burton, Elementary Number Theory); ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "Yedi tabanında yazılabilen üç basamaklı en büyük sayının onluk tabandaki değeri kaçtır?",
+     "o": [
+      "666",
+      "343",
+      "342",
+      "999",
+      "294"
+     ],
+     "a": 2,
+     "e": "Yedi tabanında en büyük rakam 6'dır; üç basamaklı en büyük sayı (666)₇ = 6 · 49 + 6 · 7 + 6 = 294 + 42 + 6 = 342 olur (cevap 342). Kısa yol: (666)₇ = 7³ − 1 = 343 − 1. 343 dört basamaklı en küçük sayı olan (1000)₇'dir; 294 yalnız ilk basamağın değeridir. 666 ve 999 onluk okumadır.",
+     "l": 3,
+     "k": "Sayı sistemleri ve taban aritmetiği; ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "Dört tabanında (23)₄ · (3)₄ çarpımının sonucu dört tabanında hangisidir?",
+     "o": [
+      "(201)₄",
+      "(69)₄",
+      "(33)₄",
+      "(123)₄",
+      "(211)₄"
+     ],
+     "a": 0,
+     "e": "(23)₄ = 2 · 4 + 3 = 11 ve 11 · 3 = 33'tür. 33 = 2 · 16 + 0 · 4 + 1 olduğundan sonuç (201)₄ olur (cevap 201). Doğrudan çarpmada 3 · 3 = 9 = 2 · 4 + 1 yazılıp 2 elde aktarılır, 2 · 3 + 2 = 8 = 2 · 4 + 0 bulunur. (69)₄ tabanda bulunmayan rakam kullanır; (33)₄ onluk sonucu dönüştürmeden yazmaktır.",
+     "l": 3,
+     "k": "Sayı sistemleri ve taban aritmetiği; ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "3'e, 4'e ve 5'e bölündüğünde her seferinde 2 kalanını veren, 2'den büyük en küçük doğal sayı kaçtır?",
+     "o": [
+      "58",
+      "122",
+      "32",
+      "62",
+      "60"
+     ],
+     "a": 3,
+     "e": "Aynı kalan veren sayılar EKOK · k + kalan biçimindedir. EKOK(3, 4, 5) = 60 olduğundan sayılar 60k + 2'dir; k = 0 için 2 bulunur, 2'den büyük en küçüğü 62'dir (cevap 62). 58 kalanı eklemek yerine çıkarmaktan doğar; 60 her üçüne tam bölünür ve kalan vermez; 122 sonraki çözümdür.",
+     "l": 3,
+     "k": "Bölünebilme kuralları ve modüler aritmetik (Burton, Elementary Number Theory)"
+    },
+    {
+     "q": "4'e bölündüğünde 1, 5'e bölündüğünde 2, 6'ya bölündüğünde 3 kalanını veren en küçük doğal sayı kaçtır?",
+     "o": [
+      "63",
+      "57",
+      "27",
+      "117",
+      "33"
+     ],
+     "a": 1,
+     "e": "Her durumda bölen ile kalan arasındaki fark 3'tür; yani sayıya 3 eklenince 4, 5 ve 6'ya tam bölünür. EKOK(4, 5, 6) = 60 olduğundan n + 3 = 60 ve n = 57 (cevap 57). Sağlama: 57 = 4 · 14 + 1 = 5 · 11 + 2 = 6 · 9 + 3. 63 kalanı eklemekten doğar; 63'ün 4'e bölümünden kalan 3'tür.",
+     "l": 3,
+     "k": "Bölünebilme kuralları ve modüler aritmetik (Burton, Elementary Number Theory)"
+    },
+    {
+     "q": "a pozitif tam sayı olmak üzere 2^a · 3² sayısının 15 tane pozitif böleni vardır. Bu sayı kaçtır?",
+     "o": [
+      "72",
+      "288",
+      "108",
+      "36",
+      "144"
+     ],
+     "a": 4,
+     "e": "Bölen sayısı (a + 1)(2 + 1) = 15 olduğundan a + 1 = 5 ve a = 4'tür. Sayı 2⁴ · 3² = 16 · 9 = 144 bulunur (cevap 144). 72 = 2³ · 3² için bölen sayısı 12, 288 = 2⁵ · 3² için 18, 36 için 9'dur. 108 = 2² · 3³ ise verilen biçime uymaz.",
+     "l": 3,
+     "k": "Sayılar kuramı (Burton, Elementary Number Theory); ÖABT Sınıf Öğretmenliği temel matematik kapsamı"
+    },
+    {
+     "q": "Aşağıdaki kümelerden hangisi sayılamaz (sayılabilir sonsuz olmayan) bir kümedir?",
+     "o": [
+      "Doğal sayılar",
+      "Tam sayılar",
+      "0 ile 1 arasındaki reel sayılar",
+      "Rasyonel sayılar",
+      "Asal sayılar"
+     ],
+     "a": 2,
+     "e": "Cantor'un köşegen yöntemi 0 ile 1 arasındaki reel sayıların doğal sayılarla birebir eşlenemeyeceğini gösterir; bu küme sayılamaz. Tam sayılar sıfırdan başlayıp pozitif ve negatif değerler sırayla dizilerek, rasyonel sayılar Cantor'un eşleme tablosuyla sıralanabildiği için sayılabilir sonsuzdur. Asal sayılar doğal sayıların sonsuz bir alt kümesidir ve sayılabilirdir.",
+     "l": 3,
+     "k": "Cantor köşegen yöntemi; küme kuramı ve analize giriş lisans ders kitapları"
+    },
+    {
+     "q": "Reel sayılarla ilgili;\nI. İki irrasyonel sayının toplamı her zaman irrasyoneldir.\nII. Bir rasyonel sayı ile bir irrasyonel sayının toplamı her zaman irrasyoneldir.\nIII. Sıfırdan farklı bir rasyonel sayı ile bir irrasyonel sayının çarpımı her zaman irrasyoneldir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "II ve III",
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I, II ve III"
+     ],
+     "a": 0,
+     "e": "I yanlıştır: √2 ve −√2 irrasyoneldir ama toplamları 0'dır. II doğrudur: r + x = s rasyonel olsaydı x = s − r rasyonel olurdu, çelişki. III doğrudur: r · x = s rasyonel olsaydı x = s/r rasyonel olurdu. Bu nedenle yalnız II ve III doğrudur. Sıfır koşulu önemlidir; 0 · √2 = 0 rasyoneldir.",
+     "l": 3,
+     "k": "Sayı kümeleri ve gerçel sayıların yapısı (analize giriş ve temel matematik lisans ders kitapları)"
+    },
+    {
+     "q": "Öğretmen adayı Kaan, \"0,999… sayısı 1'den küçüktür, çünkü 9'lar hiç bitmez.\" diyen bir öğrenciyle karşılaşıyor. Aşağıdaki açıklamalardan hangisi hem matematiksel olarak doğru hem de öğrencinin düzeyine uygundur?",
+     "o": [
+      "0,999…'un 1'e çok yakın ama ondan küçük bir sayı olduğunu onaylamak",
+      "Sonsuz ondalık sayıların reel sayı olmadığını söylemek",
+      "0,999…'un yaklaşık 1 olduğunu, tam eşitliğin tanımsız olduğunu belirtmek",
+      "1/3 = 0,333… eşitliğinin her iki yanını 3 ile çarparak 1 = 0,999… sonucunu göstermek",
+      "Sorunun ilkokul düzeyinde yanıtı olmadığını söyleyip geçmek"
+     ],
+     "a": 3,
+     "e": "0,9̄ = 9/9 = 1'dir; iki sayı arasında başka bir reel sayı bulunamadığı için eşittirler. Öğrencinin kabul ettiği 1/3 = 0,333… eşitliğinden yola çıkıp 3 ile çarpmak, sezgisel ve doğru bir kanıt sunar. Yanılgıyı onaylamak ya da \"yaklaşık\" demek matematiksel olarak yanlıştır; sonsuz ondalık açılımlar reel sayıları temsil eder.",
+     "l": 3,
+     "k": "Matematik eğitiminde kavram yanılgıları (Van de Walle, İlkokul ve Ortaokul Matematiği); MEB Matematik Dersi Öğretim Programı (2024)"
+    }
+   ]
+  },
+  {
+   "id": "sab_fen_dunya_evren",
+   "title": "Dünya ve Evren: Güneş Sistemi, Ay, Mevsimler, Yer Kabuğu, Depremler ve Atmosfer",
+   "minutes": 11,
+   "kaynak": "ÖSYM ÖABT Sınıf Öğretmenliği testi fen bilimleri alan bilgisi (Dünya ve evren); lisans düzeyi genel astronomi, genel jeoloji ve atmosfer bilimi; IAU 2006 gezegen tanımı; fen öğretiminde kavram yanılgıları literatürü",
+   "summary": [
+    [
+     "Güneş sistemi",
+     "Güneş sistemi; Güneş, sekiz gezegen (Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün), cüce gezegenler, uydular, asteroitler ve kuyruklu yıldızlardan oluşur. Güneş enerjisini çekirdekteki hidrojen füzyonundan alır. Karasal gezegenler küçük ve kayalık, dış gezegenler büyük ve gazlıdır; asteroit kuşağı Mars ile Jüpiter arasındadır. Plüton 2006'dan beri cüce gezegendir."
+    ],
+    [
+     "Kepler yasaları",
+     "Birinci yasa: yörüngeler Güneş'in bir odakta bulunduğu elipslerdir. İkinci yasa: gezegeni Güneş'e bağlayan doğru eşit sürelerde eşit alanlar tarar; gezegen günberide hızlı, günötede yavaştır. Üçüncü yasa: T² ∝ a³; süre yıl, uzaklık AB alınırsa T² = a³."
+    ],
+    [
+     "Dünya'nın hareketleri",
+     "Dönme (yaklaşık 24 saat) gece-gündüzü, yerel saat farklarını ve Güneş'in doğudan doğup batıdan batmasını oluşturur; 1° boylam 4 dakikalık fark yaratır. Dolanma (yaklaşık 365 gün 6 saat) ve 23,5°'lik eksen eğikliği mevsimleri, gün dönümlerini, ekinoksları ve gece-gündüz sürelerinin değişmesini sağlar."
+    ],
+    [
+     "Mevsimler ve Güneş ışınları",
+     "21 Haziran'da ışınlar Yengeç, 21 Aralık'ta Oğlak Dönencesi'ne, 21 Mart ve 23 Eylül'de Ekvator'a dik gelir. Öğle Güneş yüksekliği 90° − (enlem farkı) ile bulunur; bir yerde yaz ve kış gün dönümü yükseklik farkı 47°'dir. Mevsimlerin nedeni uzaklık değil eksen eğikliğidir."
+    ],
+    [
+     "Ay, evreler ve tutulmalar",
+     "Ay'ın evreleri (yeni ay, hilal, ilk dördün, şişkin ay, dolunay, son dördün) aydınlık yarının farklı oranlarda görülmesiyle oluşur; döngü yaklaşık 29,5 gündür. Güneş tutulması yeni ayda, Ay tutulması dolunayda olabilir; Ay'ın yörünge düzlemi yaklaşık 5° eğik olduğu için her ay tutulma olmaz."
+    ],
+    [
+     "Yer'in iç yapısı",
+     "Dünya kabuk, manto, dış çekirdek (sıvı) ve iç çekirdekten (katı) oluşur. Litosfer kabuk ve üst mantonun katı kısmıdır; levhalar astenosfer üzerinde hareket eder. Okyanusal kabuk ince ve yoğun (bazaltik), kıtasal kabuk kalın ve daha az yoğundur (granitik). S dalgalarının dış çekirdekten geçememesi dış çekirdeğin sıvı olduğunu gösterir."
+    ],
+    [
+     "Mineraller ve kayaçlar",
+     "Magmatik kayaçlar magmanın derinde yavaş (granit, iri kristal) ya da yüzeyde hızlı (bazalt, obsidyen, pomza) soğumasıyla; tortul kayaçlar birikme ve çimentolanmayla (kumtaşı, kalker, kaya tuzu, kömür; fosil ve katman içerir); başkalaşım kayaçları sıcaklık ve basınçla (kalker → mermer, granit → gnays) oluşur. Mohs ölçeğinde talk 1, elmas 10'dur."
+    ],
+    [
+     "Levha tektoniği ve depremler",
+     "Uzaklaşan sınırlarda okyanus ortası sırtı ve rift, yaklaşan sınırlarda dalma-batma, çukur, volkan ve sıradağ, yanal sınırlarda doğrultu atımlı fay oluşur. Deprem odakta başlar; merkez üssü odağın yüzeydeki izdüşümüdür. Büyüklük enerjiyi (her birimde genlik 10 kat), şiddet yerel etkiyi gösterir. P dalgası hızlıdır ve sıvıdan geçer, S dalgası geçmez."
+    ],
+    [
+     "Atmosfer",
+     "Kuru hava hacimce yaklaşık %78 azot, %21 oksijen, %0,9 argon ve %0,04 karbondioksit içerir. Katmanlar: troposfer (hava olayları, yükseldikçe soğuma), stratosfer (ozon, ısınma), mezosfer (en soğuk, meteorlar yanar), termosfer (iyonosfer, kutup ışıkları) ve ekzosfer. Basınç yükseldikçe azalır; rüzgâr yüksek basınçtan alçak basınca eser; sera etkisi yeryüzünü ılıman tutar."
+    ],
+    [
+     "Öğretim ve kavram yanılgıları",
+     "Sık yanılgılar: mevsimler uzaklıktan, evreler Dünya'nın gölgesinden kaynaklanır; en bol gaz oksijendir; depremler kesin tahmin edilebilir; büyüklük ve şiddet aynıdır. Kavramsal değişim için mevcut düşünceyle çelişen kanıt, model (lamba-küre-top) ve tartışma kullanılmalı; modellerin ölçek sınırlılığı öğrencilerle konuşulmalıdır."
+    ]
+   ],
+   "mustKnow": [
+    "Gezegen sırası: Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün; Plüton 2006'dan beri cüce gezegendir.",
+    "Kepler: elips yörünge, eşit sürede eşit alan (günberide hızlı), T² = a³ (yıl ve AB).",
+    "Mevsimlerin nedeni eksen eğikliğidir; Dünya Güneş'e ocak başında en yakındır.",
+    "21 Haziran Yengeç, 21 Aralık Oğlak, 21 Mart ve 23 Eylül Ekvator'a dik ışın.",
+    "Öğle Güneş yüksekliği = 90° − enlem farkı; yaz-kış gün dönümü farkı 47°.",
+    "1° boylam = 4 dakika yerel saat farkı; doğudaki yerin saati ileridir.",
+    "Güneş tutulması yeni ayda, Ay tutulması dolunayda gerçekleşebilir; evreler gölgeyle oluşmaz.",
+    "Magmatik (granit, bazalt, obsidyen, pomza), tortul (kumtaşı, kalker, kaya tuzu; fosil), başkalaşım (mermer, gnays, kuvarsit).",
+    "S dalgası sıvıdan geçmez → dış çekirdek sıvıdır; P dalgası en hızlıdır ve ilk ulaşır.",
+    "Büyüklük tektir (enerji), şiddet yere göre değişir (hasar); Richter'de her birim genlikte 10 kat.",
+    "Troposfer: hava olayları ve yükseldikçe soğuma; stratosfer: ozon ve ısınma; mezosfer: en soğuk.",
+    "Atmosfer: yaklaşık %78 azot, %21 oksijen; deniz seviyesinde basınç 76 cmHg."
+   ],
+   "haps": [
+    {
+     "f": "Mevsimlerin nedeni ve en yaygın yanılgı?",
+     "b": "Neden: 23,5°'lik eksen eğikliği + dolanma → ışınların geliş açısı ve gündüz süresi değişir. Yanılgı: \"Yazın Güneş'e yaklaşırız.\" Oysa Dünya ocak başında Güneş'e en yakındır.",
+     "hot": true
+    },
+    {
+     "f": "Öğle Güneş yüksekliği nasıl hesaplanır?",
+     "b": "90° − (yerin enlemi ile ışınların dik geldiği enlem arasındaki fark). 40° K'de: 21 Haziran 73,5°, ekinoks 50°, 21 Aralık 26,5°.",
+     "hot": true
+    },
+    {
+     "f": "Kepler'in üç yasası?",
+     "b": "1) Elips yörünge, Güneş bir odakta. 2) Eşit sürede eşit alan; günberide hızlı. 3) T² = a³ (yıl, AB): a = 4 → T = 8; a = 9 → T = 27."
+    },
+    {
+     "f": "Ay evreleri ve doğuş saatleri?",
+     "b": "Yeni ay Güneş'le doğar; ilk dördün öğlen doğar, akşam tepede; dolunay gün batımında doğar; son dördün gece yarısı doğar. Döngü yaklaşık 29,5 gün."
+    },
+    {
+     "f": "Üç kayaç türü ve örnekleri?",
+     "b": "Magmatik: granit (derinlik), bazalt, obsidyen, pomza (yüzey). Tortul: kumtaşı, kalker, kaya tuzu, kömür; fosil ve katman. Başkalaşım: kalker→mermer, kumtaşı→kuvarsit, granit→gnays."
+    },
+    {
+     "f": "P ve S dalgaları?",
+     "b": "P: boyuna, en hızlı, katı-sıvı-gazdan geçer. S: enine, daha yavaş, sıvıdan geçmez → dış çekirdek sıvı. S − P süre farkı odak uzaklığını verir."
+    },
+    {
+     "f": "Büyüklük ile şiddet farkı?",
+     "b": "Büyüklük (Richter/moment): enerji, tek değer, logaritmik (1 birim = 10 kat genlik, ≈ 32 kat enerji). Şiddet (Mercalli): yerel etki ve hasar, yerden yere değişir."
+    },
+    {
+     "f": "Atmosfer katmanlarında sıcaklık?",
+     "b": "Troposfer: yükseldikçe azalır. Stratosfer: ozon nedeniyle artar. Mezosfer: azalır, en soğuk. Termosfer: artar, iyonosfer ve kutup ışıkları. Ekzosfer: uzaya geçiş."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Güneş sistemindeki gezegenlerin Güneş'e yakından uzağa doğru sıralaması aşağıdakilerin hangisinde doğru verilmiştir?",
+     "o": [
+      "Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün",
+      "Venüs, Merkür, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün",
+      "Merkür, Venüs, Dünya, Mars, Satürn, Jüpiter, Uranüs, Neptün",
+      "Merkür, Venüs, Mars, Dünya, Jüpiter, Satürn, Neptün, Uranüs",
+      "Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Neptün, Uranüs"
+     ],
+     "a": 0,
+     "e": "Güneş'ten uzaklığa göre sıra Merkür, Venüs, Dünya, Mars (karasal gezegenler), ardından asteroit kuşağı ve Jüpiter, Satürn (gaz devleri), Uranüs, Neptün (buz devleri) biçimindedir. Venüs ile Merkür'ün, Jüpiter ile Satürn'ün ya da Uranüs ile Neptün'ün yer değiştirdiği diziler yanlıştır. Plüton 2006'dan beri cüce gezegen sayıldığı için listede yer almaz.",
+     "l": 1,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı)"
+    },
+    {
+     "q": "Uluslararası Astronomi Birliği'nin 2006 kararıyla Plüton'un gezegen yerine cüce gezegen olarak sınıflandırılmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Güneş'in çevresinde dolanmaması",
+      "Kendi kütle çekimiyle yaklaşık küresel bir biçim alamaması",
+      "Yörünge çevresindeki bölgeyi diğer cisimlerden temizlememiş olması",
+      "Bir gezegenin uydusu olması",
+      "Kendi ışığını üreten bir gök cismi olması"
+     ],
+     "a": 2,
+     "e": "IAU'ya göre gezegen; Güneş'in çevresinde dolanan, kendi kütle çekimiyle yaklaşık küresel biçim alacak kütlede olan ve yörünge çevresini temizlemiş bir cisimdir. Plüton ilk iki ölçütü sağlar ama Kuiper kuşağındaki cisimlerle yörüngesini paylaştığı için üçüncüyü sağlamaz. Plüton Güneş'in çevresinde dolanır, küreseldir, uydu değildir ve ışık üretmez.",
+     "l": 1,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı); IAU 2006 Genel Kurul kararı"
+    },
+    {
+     "q": "Güneş'in enerjisinin kaynağı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ağır çekirdeklerin parçalandığı fisyon tepkimeleri",
+      "Yüzeydeki gazların oksijenle yanması",
+      "Güneş'in yüzeyine düşen meteorların sürtünmesi",
+      "Gezegenlerden yansıyan ışığın Güneş'te toplanması",
+      "Çekirdekte hidrojen çekirdeklerinin birleşerek helyuma dönüştüğü füzyon tepkimeleri"
+     ],
+     "a": 4,
+     "e": "Güneş'in çekirdeğinde çok yüksek sıcaklık ve basınç altında hidrojen çekirdekleri birleşerek helyum oluşturur; bu çekirdek kaynaşmasında (füzyon) kütlenin bir kısmı enerjiye dönüşür. Fisyon ağır çekirdeklerin bölünmesidir ve nükleer santrallerde kullanılır. Güneş'te yanma (oksijenle kimyasal tepkime) gerçekleşmez; meteor sürtünmesi ve yansıyan ışık enerji kaynağı değildir.",
+     "l": 1,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı)"
+    },
+    {
+     "q": "Kuzey ve güney yarımkürelerde aynı tarihte zıt mevsimlerin yaşanmasını da açıklayan, Dünya'da mevsimlerin oluşmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Dünya'nın yazın Güneş'e yaklaşıp kışın uzaklaşması",
+      "Dünya'nın dönme ekseninin yörünge düzlemine göre eğik olması ve Güneş çevresinde dolanması",
+      "Dünya'nın kendi ekseni çevresinde dönmesi",
+      "Ay'ın Dünya çevresinde dolanması",
+      "Güneş'in yıl içinde farklı miktarda enerji yayması"
+     ],
+     "a": 1,
+     "e": "Eksen eğikliği nedeniyle Dünya Güneş çevresinde dolanırken bir yarımküre Güneş ışınlarını daha dik açıyla ve daha uzun gündüzlerle alır; bu yarımkürede yaz yaşanır. Uzaklık açıklaması yaygın bir kavram yanılgısıdır: Dünya Güneş'e ocak başında en yakın, temmuz başında en uzaktır; buna karşın kuzey yarımkürede ocakta kış yaşanır. Dönme gece-gündüzü, Ay'ın dolanması evreleri oluşturur.",
+     "l": 1,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı); Fen öğretiminde kavram yanılgıları (astronomi ve yer bilimleri); ÖABT Sınıf Öğretmenliği fen alan eğitimi"
+    },
+    {
+     "q": "21 Haziran'da Güneş ışınları öğle vakti hangi enlemi dik açıyla aydınlatır?",
+     "o": [
+      "Ekvator (0°)",
+      "Oğlak Dönencesi (yaklaşık 23,5° güney)",
+      "Kuzey Kutup Dairesi (yaklaşık 66,5° kuzey)",
+      "Yengeç Dönencesi (yaklaşık 23,5° kuzey)",
+      "45° kuzey enlemi"
+     ],
+     "a": 3,
+     "e": "21 Haziran kuzey yarımkürede yaz gün dönümüdür; Güneş ışınları öğle vakti Yengeç Dönencesi'ne dik gelir, kuzey yarımkürede en uzun gündüz yaşanır ve Kuzey Kutup Dairesi ile kutup arasında Güneş batmaz. Ekvator'a dik geliş 21 Mart ve 23 Eylül ekinokslarında, Oğlak Dönencesi'ne dik geliş 21 Aralık'ta olur. Kutup dairesine ışınlar hiçbir zaman dik gelmez.",
+     "l": 1,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı)"
+    },
+    {
+     "q": "Bir öğrenci gökyüzünde Ay'ın görünüşünün gün geçtikçe değiştiğini fark etmiştir. Ay'ın evrelerinin oluşumuyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Evreler, Dünya'nın gölgesinin Ay'ın üzerine düşmesiyle oluşur.",
+      "Ay kendi ışığını ürettiği için evreler Ay'ın parlaklığındaki değişimden kaynaklanır.",
+      "Evreler, bulutların Ay'ın bir kısmını örtmesiyle oluşur.",
+      "Evreler, Ay'ın Güneş tarafından aydınlatılan yarısının Dünya'dan farklı oranlarda görülmesiyle oluşur.",
+      "Ay'ın aydınlık yarısı Dünya'dan her zaman tamamen görülür."
+     ],
+     "a": 3,
+     "e": "Ay her an Güneş'e bakan yarısıyla aydınlıktır; Ay Dünya çevresinde dolanırken bu aydınlık yarının ne kadarını gördüğümüz değişir ve evreler oluşur. Dünya'nın gölgesi yalnız ay tutulmasında Ay'a düşer; evreleri gölgeyle açıklamak en yaygın kavram yanılgısıdır. Ay ışık üretmez, yansıtır; bulutlar evre oluşturmaz.",
+     "l": 1,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı); Fen öğretiminde kavram yanılgıları (astronomi ve yer bilimleri); ÖABT Sınıf Öğretmenliği fen alan eğitimi"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi tortul (sedimanter) bir kayaçtır?",
+     "o": [
+      "Granit",
+      "Kumtaşı",
+      "Bazalt",
+      "Mermer",
+      "Gnays"
+     ],
+     "a": 1,
+     "e": "Kumtaşı, kum boyutundaki kırıntıların taşınıp birikmesi, sıkışması ve çimentolanmasıyla oluşan kırıntılı tortul kayaçtır. Granit magmanın yer altında yavaş soğumasıyla oluşan derinlik kayacı, bazalt yüzeyde hızlı soğuyan volkanik kayaçtır. Mermer kalkerin, gnays ise genellikle granitin sıcaklık ve basınç altında başkalaşmasıyla oluşan başkalaşım kayaçlarıdır.",
+     "l": 1,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji)"
+    },
+    {
+     "q": "Mohs sertlik ölçeğinde en sert mineral olarak 10 değerini alan mineral hangisidir?",
+     "o": [
+      "Elmas",
+      "Kuvars",
+      "Talk",
+      "Kalsit",
+      "Korindon"
+     ],
+     "a": 0,
+     "e": "Mohs ölçeği minerallerin birbirini çizebilme özelliğine dayanan göreli bir sertlik sıralamasıdır; en yumuşak talk (1), en sert elmas (10) kabul edilir. Kalsit 3, kuvars 7, korindon 9 değerindedir. Ölçek göreli olduğu için basamaklar arası farklar eşit değildir; örneğin elmas korindondan çok daha serttir. Bu nedenle ölçek sıralama düzeyinde bir ölçektir.",
+     "l": 1,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji); Mohs sertlik ölçeği"
+    },
+    {
+     "q": "Bir depremde yer içinde enerjinin ilk boşaldığı nokta ile bu noktanın yeryüzündeki tam üstünde bulunan nokta sırasıyla nasıl adlandırılır?",
+     "o": [
+      "Merkez üssü – odak",
+      "Fay – kırık",
+      "Odak – fay düzlemi",
+      "Merkez üssü – sismograf",
+      "Odak (hiposantr) – merkez üssü (episantr)"
+     ],
+     "a": 4,
+     "e": "Depremde enerjinin ilk boşaldığı yer içindeki nokta odak (hiposantr), odağın yeryüzündeki dik izdüşümü olan nokta merkez üssüdür (episantr). Hasar genellikle merkez üssü çevresinde en yüksektir. Fay, kayaçların kırılıp yer değiştirdiği kırık düzlemidir; sismograf deprem dalgalarını kaydeden alettir. Kavramların yerinin değiştirilmesi sık yapılan bir hatadır.",
+     "l": 1,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji)"
+    },
+    {
+     "q": "Atmosferin hava olaylarının (bulut, yağış, rüzgâr) büyük ölçüde gerçekleştiği ve yükseldikçe sıcaklığın genellikle azaldığı katmanı hangisidir?",
+     "o": [
+      "Stratosfer",
+      "Mezosfer",
+      "Troposfer",
+      "Termosfer",
+      "Ekzosfer"
+     ],
+     "a": 2,
+     "e": "Troposfer atmosferin yere en yakın katmanıdır; su buharının ve hava kütlesinin büyük kısmını içerdiği için bulut, yağış ve rüzgâr gibi hava olayları burada oluşur ve yükseldikçe sıcaklık genellikle azalır. Stratosferde ozon morötesi ışınları soğurduğu için sıcaklık artar; mezosfer en soğuk katmandır; termosferde iyonlaşma görülür, ekzosfer uzaya geçiş katmanıdır.",
+     "l": 1,
+     "k": "Genel meteoroloji ve atmosfer bilimi"
+    },
+    {
+     "q": "Kepler'in yasalarıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Gezegenlerin yörüngeleri merkezinde Güneş bulunan tam çemberlerdir.",
+      "Gezegenin yörüngesindeki hızı her noktada aynıdır.",
+      "Bir gezegen Güneş'e yakınken (günberi) uzakken (günöte) olduğundan daha hızlı hareket eder.",
+      "Güneş'e uzak gezegenlerin dolanım süresi daha kısadır.",
+      "Kepler yasaları yalnız Dünya için geçerlidir."
+     ],
+     "a": 2,
+     "e": "Kepler'in ikinci yasasına göre gezegeni Güneş'e bağlayan doğru eşit sürelerde eşit alanlar tarar; bu nedenle gezegen günberide hızlı, günötede yavaş hareket eder. Birinci yasaya göre yörüngeler Güneş'in bir odakta bulunduğu elipslerdir. Üçüncü yasaya göre (T² ∝ a³) uzak gezegenlerin dolanım süresi daha uzundur. Yasalar tüm gezegenler için geçerlidir.",
+     "l": 2,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı); Kepler yasaları"
+    },
+    {
+     "q": "Bir gök cisminin Güneş'e ortalama uzaklığı 9 astronomik birimdir (AB). Kepler'in üçüncü yasasına göre bu cismin Güneş çevresindeki dolanım süresi yaklaşık kaç Dünya yılıdır?",
+     "o": [
+      "9",
+      "81",
+      "3",
+      "729",
+      "27"
+     ],
+     "a": 4,
+     "e": "Kepler'in üçüncü yasası, süre yıl ve uzaklık AB alındığında T² = a³ biçiminde yazılır. a = 9 için a³ = 729 ve T = √729 = 27 yıl bulunur (cevap 27). 9 süreyi uzaklığa eşit sanmaktan, 81 uzaklığın karesini almaktan, 3 uzaklığın karekökünü almaktan doğar; 729 ise karekök alınmadan bırakılan T² değeridir.",
+     "l": 2,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı); Kepler'in üçüncü yasası"
+    },
+    {
+     "q": "Güneş ile Dünya arasındaki uzaklık yaklaşık 150 milyon km, ışığın boşluktaki hızı yaklaşık 300 000 km/s'dir. Güneş'ten çıkan ışığın Dünya'ya ulaşması yaklaşık kaç dakika sürer?",
+     "o": [
+      "500",
+      "5",
+      "0,5",
+      "8,3",
+      "83"
+     ],
+     "a": 3,
+     "e": "Süre = uzaklık/hız = 150 000 000/300 000 = 500 saniyedir. 500 saniye 60'a bölündüğünde yaklaşık 8,3 dakika bulunur (cevap 8,3). 500 saniye cinsinden değerdir ama soru dakika istemektedir; 5 ve 0,5 basamak kaydırma hatası, 83 ise ondalık virgülün yanlış yerleştirilmesiyle elde edilir. Bu nedenle Güneş'i yaklaşık 8 dakika önceki hâliyle görürüz.",
+     "l": 2,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı)"
+    },
+    {
+     "q": "Kuzey yarımkürede 40° enleminde bulunan bir yerde 21 Haziran günü öğle vakti Güneş ışınlarının yatay düzlemle yaptığı açı (Güneş yüksekliği) kaç derecedir? (Dönence enlemi 23,5° alınacaktır.)",
+     "o": [
+      "73,5",
+      "50",
+      "26,5",
+      "66,5",
+      "63,5"
+     ],
+     "a": 0,
+     "e": "Öğle Güneş yüksekliği = 90° − (yerin enlemi ile ışınların dik geldiği enlem arasındaki fark) bağıntısıyla bulunur. 21 Haziran'da ışınlar 23,5° K'ye dik gelir; fark 40 − 23,5 = 16,5° ve yükseklik 90 − 16,5 = 73,5° olur (cevap 73,5). 26,5° aynı yerin 21 Aralık değeri, 50° ekinoks değeridir; 66,5 ve 63,5 enlemlerin toplanması ya da çıkarılmasıyla yapılan hatalardır.",
+     "l": 2,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı); öğle Güneş yüksekliği"
+    },
+    {
+     "q": "Edirne yaklaşık 26° doğu, Kars yaklaşık 43° doğu boylamındadır. Bu iki şehir arasındaki yerel saat farkı yaklaşık kaç dakikadır ve yerel saati ileri olan şehir hangisidir?",
+     "o": [
+      "68 dakika; Edirne",
+      "68 dakika; Kars",
+      "17 dakika; Kars",
+      "34 dakika; Kars",
+      "60 dakika; Edirne"
+     ],
+     "a": 1,
+     "e": "Dünya 360° boylamı 24 saatte döndüğü için 1° boylam farkı 4 dakikalık yerel saat farkı oluşturur. Boylam farkı 43 − 26 = 17° olduğundan saat farkı 17 · 4 = 68 dakikadır (cevap 68). Dünya batıdan doğuya döndüğü için Güneş doğudaki Kars'ta önce doğar ve Kars'ın yerel saati ileridir. 17 dakika 4 ile çarpmayı unutmaktan, 34 dakika 2 ile çarpmaktan doğar.",
+     "l": 2,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı); yerel saat"
+    },
+    {
+     "q": "Bir gözlemci gün batımında Ay'ın doğu ufkunda yükseldiğini ve tam yuvarlak göründüğünü gözlemliyor. Bu sırada Ay hangi evrededir ve Güneş, Dünya, Ay'ın dizilişi nasıldır?",
+     "o": [
+      "Yeni ay; Ay, Güneş ile Dünya arasındadır.",
+      "Dolunay; Dünya, Güneş ile Ay arasındadır.",
+      "İlk dördün; Ay ile Güneş Dünya'dan bakıldığında 90° açı yapar.",
+      "Son dördün; Ay, Güneş ile Dünya arasındadır.",
+      "Dolunay; Ay, Güneş ile Dünya arasındadır."
+     ],
+     "a": 1,
+     "e": "Ay'ın gün batımında doğması, Güneş'in tam karşısında, yani gökyüzünde Güneş'ten 180° uzakta bulunduğunu gösterir. Bu dizilişte Dünya Güneş ile Ay arasındadır ve Ay'ın aydınlık yarısının tamamı görülür: dolunay. Ay Güneş ile Dünya arasında olduğunda yeni ay evresi yaşanır ve Ay Güneş'le birlikte doğar. Dördün evrelerinde Güneş ile Ay arasında yaklaşık 90° vardır.",
+     "l": 2,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı)"
+    },
+    {
+     "q": "Güneş ve Ay tutulmalarıyla ilgili;\nI. Güneş tutulması yalnız yeni ay evresinde gerçekleşebilir.\nII. Ay tutulması yalnız dolunay evresinde gerçekleşebilir.\nIII. Her yeni ay evresinde mutlaka bir Güneş tutulması gerçekleşir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "I ve II",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Güneş tutulmasında Ay Güneş ile Dünya arasına girer; bu diziliş yeni ay evresidir. Ay tutulmasında Dünya Güneş ile Ay arasına girer ve gölgesini Ay'a düşürür; bu da dolunay evresidir. Ancak Ay'ın yörünge düzlemi Dünya'nın yörünge düzlemine göre yaklaşık 5° eğik olduğundan üç cisim her yeni ayda ve her dolunayda aynı doğru üzerine gelmez; bu yüzden III yanlıştır.",
+     "l": 2,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı)"
+    },
+    {
+     "q": "Ay'ın evreleri yaklaşık 29,5 günlük bir döngüyle tekrarlanır. Bir gece dolunay gözlenmiştir. Bundan yaklaşık kaç gün sonra ilk dördün evresi gözlenir?",
+     "o": [
+      "7",
+      "15",
+      "22",
+      "29",
+      "11"
+     ],
+     "a": 2,
+     "e": "Dolunaydan sonra sırasıyla son dördün (yaklaşık 7,4 gün), yeni ay (yaklaşık 14,8 gün) ve ilk dördün gelir. Dolunaydan ilk dördüne döngünün dörtte üçü geçer: 29,5 · 3/4 ≈ 22 gün (cevap 22). 7 gün son dördünün, yaklaşık 15 gün yeni ayın zamanıdır. İlk dördünü dolunaydan önce gelen evre sanmak, sıranın tersine okunmasından kaynaklanır.",
+     "l": 2,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı); Ay'ın evreleri"
+    },
+    {
+     "q": "Kayaç türleri ile oluşumları eşleştirildiğinde hangisi yanlış olur?",
+     "o": [
+      "Granit — magmanın yer kabuğu içinde yavaş soğuması",
+      "Bazalt — lavın yeryüzünde hızlı soğuması",
+      "Mermer — kalkerin yüksek sıcaklık ve basınç altında başkalaşması",
+      "Kaya tuzu — sudaki çözünmüş tuzların buharlaşmayla çökelmesi",
+      "Obsidyen — tortulların uzun sürede sıkışıp çimentolanması"
+     ],
+     "a": 4,
+     "e": "Obsidyen, lavın çok hızlı soğumasıyla kristalleşmeye fırsat bulamadan oluşan camsı bir volkanik (magmatik) kayaçtır; tortulların çimentolanmasıyla oluşmaz. Granitin derinlikte yavaş soğuyarak iri kristalli, bazaltın yüzeyde hızlı soğuyarak ince taneli oluşması doğrudur. Mermer başkalaşım, kaya tuzu ise kimyasal tortul kayaçtır.",
+     "l": 2,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji); kayaç döngüsü"
+    },
+    {
+     "q": "Bir öğrenci arazide incelediği kayaçta deniz canlılarına ait fosiller ve katmanlı bir yapı gözlemlemiştir. Bu kayaç büyük olasılıkla hangi gruptandır?",
+     "o": [
+      "Tortul kayaç",
+      "Derinlik (iç püskürük) kayacı",
+      "Volkanik (dış püskürük) kayaç",
+      "Başkalaşım kayacı",
+      "Manto kayacı"
+     ],
+     "a": 0,
+     "e": "Fosiller, canlı kalıntılarının çökeltilerle örtülüp korunmasıyla oluşur ve katmanlanma tortulların ardışık birikmesinin izidir; bu iki özellik tortul kayaçlara özgüdür. Magmatik kayaçlar erimiş kayacın soğumasıyla oluştuğu için fosil içermez. Başkalaşım sırasında yüksek sıcaklık ve basınç fosilleri genellikle bozar. Manto kayacı yüzeyde fosilli ve katmanlı bulunmaz.",
+     "l": 1,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji)"
+    },
+    {
+     "q": "Bir depremde P dalgalarının hızı 6 km/s, S dalgalarının hızı 3 km/s'dir. Bir istasyonda P dalgası ile S dalgasının varış süreleri arasında 20 saniye fark ölçülmüştür. İstasyonun depremin odağına uzaklığı kaç km'dir?",
+     "o": [
+      "60",
+      "180",
+      "40",
+      "90",
+      "120"
+     ],
+     "a": 4,
+     "e": "Uzaklık d ise S dalgasının süresi d/3, P dalgasının süresi d/6 saniyedir. Fark d/3 − d/6 = d/6 = 20 saniye olduğundan d = 120 km bulunur (cevap 120). 60 farkı S hızıyla çarpmaktan, 180 iki hızın toplamıyla çarpmaktan, 40 farkı ikiye katlamaktan doğar. Üç istasyonun uzaklıkları bilindiğinde merkez üssü üçgenleme ile belirlenir.",
+     "l": 2,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji); sismik dalgalar"
+    },
+    {
+     "q": "Bir depremin büyüklüğü (magnitüd) ile şiddeti arasındaki farkı en iyi açıklayan ifade hangisidir?",
+     "o": [
+      "Büyüklük depremde açığa çıkan enerjiyle ilgili tek bir değerdir; şiddet ise depremin belirli bir yerdeki etkisini ve hasarı gösterir ve yerden yere değişir.",
+      "Büyüklük ve şiddet aynı kavramdır; ikisi de yerden yere değişir.",
+      "Şiddet aletle ölçülen enerjidir; büyüklük gözlenen hasara göre belirlenir.",
+      "Büyüklük merkez üssünden uzaklaştıkça azalır.",
+      "Şiddet yalnız deprem odağının derinliğine bağlıdır."
+     ],
+     "a": 0,
+     "e": "Büyüklük (Richter ya da moment büyüklüğü), sismograf kayıtlarından hesaplanan ve depremde açığa çıkan enerjiyle ilgili tek bir değerdir. Şiddet (ör. Mercalli ölçeği) ise depremin bir yerdeki gözlenen etkisini ve hasarını derecelendirir; merkez üssüne uzaklık, zemin ve yapı kalitesine göre değişir. Bu nedenle aynı depremin tek büyüklüğü ama farklı yerlerde farklı şiddetleri vardır.",
+     "l": 3,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji); deprem büyüklüğü ve şiddeti"
+    },
+    {
+     "q": "Büyüklüğü 6 olan bir depremin sismograf kaydındaki dalga genliği, aynı uzaklıktan kaydedilen büyüklüğü 4 olan bir depreme göre yaklaşık kaç kat fazladır?",
+     "o": [
+      "2",
+      "100",
+      "20",
+      "1000",
+      "1,5"
+     ],
+     "a": 1,
+     "e": "Richter büyüklük ölçeği logaritmiktir: büyüklükteki her 1 birimlik artış, kayıttaki dalga genliğinde 10 katlık artışa karşılık gelir. 6 ile 4 arasında 2 birim fark vardır; genlik 10² = 100 kat fazladır (cevap 100). 2 ve 1,5 ölçeği doğrusal sanmaktan doğar. Açığa çıkan enerji ise her birimde yaklaşık 32 kat arttığından 2 birimde yaklaşık 1000 kat artar; 1000 genlik değil enerji oranıdır.",
+     "l": 2,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji); Richter ölçeği"
+    },
+    {
+     "q": "Dünya'nın iç yapısıyla ilgili olarak S (enine) dalgalarının dış çekirdekten geçememesi aşağıdakilerden hangisini kanıtlar?",
+     "o": [
+      "Dış çekirdeğin katı demirden oluştuğunu",
+      "Dış çekirdeğin yer kabuğundan daha soğuk olduğunu",
+      "Dış çekirdeğin sıvı hâlde olduğunu",
+      "Mantonun tamamen gaz hâlinde olduğunu",
+      "İç çekirdeğin sıvı olduğunu"
+     ],
+     "a": 2,
+     "e": "Enine (S) dalgalar ancak katılar içinde yayılabilir; sıvılar kesme gerilmesine direnç göstermediği için S dalgalarını iletmez. Deprem kayıtlarında S dalgalarının dış çekirdekte kesilmesi dış çekirdeğin sıvı olduğunu gösterir. P dalgaları sıvıdan geçer ama kırılır. İç çekirdek yüksek basınç nedeniyle katıdır; manto büyük ölçüde katıdır, sıcaklık çekirdeğe doğru artar.",
+     "l": 2,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji); sismik dalgalar ve Dünya'nın iç yapısı"
+    },
+    {
+     "q": "Deniz kıyısında hava sıcaklığı 20 °C'dir. Yükseldikçe sıcaklığın her 100 metrede 0,5 °C azaldığı varsayılırsa, aynı anda 2400 m yükseklikteki bir dağ zirvesinde hava sıcaklığı kaç °C olur?",
+     "o": [
+      "12",
+      "−4",
+      "14",
+      "8",
+      "32"
+     ],
+     "a": 3,
+     "e": "2400 m yükselmede sıcaklık 2400/100 · 0,5 = 24 · 0,5 = 12 °C azalır; zirvedeki sıcaklık 20 − 12 = 8 °C olur (cevap 8). 12 azalma miktarının kendisidir; 32 azalmanın eklenmesiyle, −4 her 100 metrede 1 °C azalma alınmasıyla bulunur. Troposferde yükseldikçe sıcaklığın azalmasının nedeni, atmosferin daha çok yeryüzünden yayılan ısıyla ısınmasıdır.",
+     "l": 2,
+     "k": "Genel meteoroloji ve atmosfer bilimi"
+    },
+    {
+     "q": "Stratosferde yükseldikçe sıcaklığın artmasının temel nedeni hangisidir?",
+     "o": [
+      "Bu katmanda bulut ve yağışın çok olması",
+      "Yeryüzünden yansıyan ışınların bu katmanda yoğunlaşması",
+      "Ozon tabakasının Güneş'ten gelen morötesi ışınları soğurması",
+      "Bu katmanda su buharının en yoğun olması",
+      "Meteorların bu katmanda yanması"
+     ],
+     "a": 2,
+     "e": "Stratosferdeki ozon tabakası Güneş'ten gelen morötesi ışınların büyük kısmını soğurur; soğurulan enerji katmanı ısıtır ve yükseldikçe sıcaklık artar. Bulut, yağış ve su buharı büyük ölçüde troposfere özgüdür. Meteorlar çoğunlukla mezosferde yanar. Yeryüzünden yayılan ısı daha çok troposferi ısıtır; bu yüzden troposferde yükseldikçe sıcaklık azalır.",
+     "l": 1,
+     "k": "Genel meteoroloji ve atmosfer bilimi"
+    },
+    {
+     "q": "Fay türleri ile oluşum koşulları eşleştirildiğinde hangisi doğru olur?",
+     "o": [
+      "Doğrultu atımlı fay — bloklar fay düzlemi boyunca yatay olarak birbirine göre kayar.",
+      "Normal fay — sıkışma kuvvetleri altında tavan bloğu yukarı çıkar.",
+      "Ters fay — çekme (gerilme) kuvvetleri altında tavan bloğu aşağı iner.",
+      "Doğrultu atımlı fay — bloklar yalnız düşey yönde hareket eder.",
+      "Normal fay — bloklar arasında hiçbir hareket olmaz."
+     ],
+     "a": 0,
+     "e": "Doğrultu atımlı faylarda bloklar fay düzlemi boyunca yatay olarak birbirine göre kayar; Kuzey Anadolu Fayı sağ yanal doğrultu atımlı faya örnektir. Normal fay çekme (gerilme) kuvvetleri altında oluşur ve tavan bloğu aşağı iner; ters fay sıkışma altında oluşur ve tavan bloğu yukarı çıkar. Normal ve ters fay için verilen eşleştirmeler kuvvetlerin yerini değiştirmiştir.",
+     "l": 2,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji); fay türleri"
+    },
+    {
+     "q": "Hava basıncı ve rüzgârla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Yükseldikçe hava basıncı artar.",
+      "Isınan hava yoğunlaşıp çöker ve yüksek basınç oluşturur.",
+      "Basınç farkı arttıkça rüzgârın hızı azalır.",
+      "Rüzgâr, yüksek basınç alanından alçak basınç alanına doğru eser.",
+      "Deniz seviyesinde normal hava basıncı yaklaşık 760 cm cıva sütununa eşittir."
+     ],
+     "a": 3,
+     "e": "Hava, basıncın yüksek olduğu yerden alçak olduğu yere doğru hareket eder ve bu yatay hareket rüzgârdır; basınç farkı büyüdükçe rüzgâr hızlanır. Yükseldikçe üstteki hava sütunu azaldığı için basınç düşer. Isınan hava genleşip yükselir ve genellikle alçak basınç oluşturur. Deniz seviyesinde normal basınç 76 cm (760 mm) cıva sütununa eşittir; 760 cm birim hatasıdır.",
+     "l": 1,
+     "k": "Genel meteoroloji ve atmosfer bilimi"
+    },
+    {
+     "q": "Kayaç döngüsüyle ilgili;\nI. Bir magmatik kayaç aşınma, taşınma ve birikmeyle tortul kayaca dönüşebilir.\nII. Bir tortul kayaç yüksek sıcaklık ve basınç altında başkalaşım kayacına dönüşebilir.\nIII. Bir başkalaşım kayacı erime olmadan doğrudan magmatik kayaca dönüşebilir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "Yalnız II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "Kayaç döngüsünde her kayaç türü diğerine dönüşebilir. Magmatik kayaç aşınma, taşınma, birikme ve taşlaşmayla tortul kayaca; tortul kayaç sıcaklık ve basınçla katı hâlde başkalaşım kayacına dönüşebilir, bu nedenle I ve II doğrudur. Herhangi bir kayacın magmatik kayaca dönüşmesi için önce erimesi ve magmanın soğuması gerekir; erime olmadan dönüşüm gerçekleşmez, III yanlıştır.",
+     "l": 3,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji); kayaç döngüsü"
+    },
+    {
+     "q": "Aynı yerde 21 Haziran ve 21 Aralık günlerinde ölçülen öğle Güneş yükseklikleri arasındaki fark, dönenceler arasındaki enlem farkına eşittir. Dönence enlemi 23,5° alındığında bu fark kaç derecedir ve bu durum neyi gösterir?",
+     "o": [
+      "23,5°; farkın Dünya'nın Güneş'e uzaklığından kaynaklandığını",
+      "47°; farkın Dünya'nın kendi çevresinde dönmesinden kaynaklandığını",
+      "90°; farkın yerin enleminden kaynaklandığını",
+      "66,5°; farkın Ay'ın konumundan kaynaklandığını",
+      "47°; farkın yalnız eksen eğikliğinden kaynaklandığını"
+     ],
+     "a": 4,
+     "e": "Işınların dik geldiği enlem 21 Haziran'da 23,5° K, 21 Aralık'ta 23,5° G'dir; aradaki fark 23,5 + 23,5 = 47° olur (cevap 47°). Bu fark yerin enleminden bağımsızdır; örneğin 40° K'de yükseklikler 73,5° ve 26,5°, aradaki fark yine 47°'dir. Bu durum mevsimsel farkın eksen eğikliğinden kaynaklandığını gösterir; uzaklık ve dönme bu farkı açıklamaz.",
+     "l": 3,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı); öğle Güneş yüksekliği"
+    },
+    {
+     "q": "Kuzey yarımkürede bir gözlemci akşam karanlığında batı ufkunun hemen üzerinde ince bir hilal görmektedir. Hilalin dışbükey (aydınlık) kenarının yönü ve Ay'ın evresi ile ilgili hangisi doğrudur?",
+     "o": [
+      "Aydınlık kenar doğuya dönüktür; Ay küçülen hilal evresindedir.",
+      "Aydınlık kenar batıya dönüktür; Ay küçülen hilal evresindedir.",
+      "Aydınlık kenar yukarıya dönüktür; Ay dolunay evresindedir.",
+      "Aydınlık kenar batıya, yani batmakta olan Güneş'e dönüktür; Ay büyüyen hilal evresindedir.",
+      "Ay'ın aydınlık kenarının Güneş'in konumuyla bir ilişkisi yoktur."
+     ],
+     "a": 3,
+     "e": "Ay'ın aydınlık kısmı her zaman Güneş'e bakar. Akşam batı ufkunda görülen hilal, yeni aydan birkaç gün sonra Güneş'i izleyerek batar; aydınlık kenarı batmış olan Güneş'e, yani batıya dönüktür. Bu, büyüyen hilal evresidir; kuzey yarımkürede sağ tarafı aydınlıktır. Küçülen hilal sabaha karşı doğu ufkunda görülür ve aydınlık kenarı doğuya dönüktür.",
+     "l": 3,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı); Ay'ın evreleri"
+    },
+    {
+     "q": "Dünya'nın yörüngesindeki hızıyla ilgili olarak kuzey yarımkürede kış mevsiminin yaz mevsiminden birkaç gün kısa sürmesinin nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Kuzey yarımkürede kışın Güneş ışınlarının daha dik gelmesi",
+      "Dünya'nın kışın kendi ekseni çevresinde daha hızlı dönmesi",
+      "Ay'ın kışın Dünya'ya daha yakın olması",
+      "Güneş'in kışın daha az enerji üretmesi",
+      "Dünya'nın Güneş'e en yakın olduğu dönemin kuzey yarımkürenin kışına denk gelmesi ve bu dönemde yörüngede daha hızlı hareket etmesi"
+     ],
+     "a": 4,
+     "e": "Kepler'in ikinci yasasına göre Dünya günberi yakınında daha hızlı hareket eder. Günberi ocak başına, yani kuzey yarımkürenin kışına denk geldiğinden Dünya bu bölümü daha kısa sürede geçer ve kuzey yarımkürede kış birkaç gün kısa sürer. Kışın ışınlar daha eğik gelir; dönme hızı ve Güneş'in enerji üretimi mevsime göre değişmez, Ay'ın uzaklığı mevsim süresini etkilemez.",
+     "l": 3,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı); Kepler'in ikinci yasası"
+    },
+    {
+     "q": "Kepler'in üçüncü yasasına göre dolanım süresi 8 Dünya yılı olan bir cismin Güneş'e ortalama uzaklığı kaç astronomik birimdir? Bu cisim, uzaklığı 1 AB olan Dünya'ya göre yörüngesinde ortalama olarak daha hızlı mı, daha yavaş mı hareket eder?",
+     "o": [
+      "4 AB; daha yavaş",
+      "4 AB; daha hızlı",
+      "2 AB; daha yavaş",
+      "64 AB; daha yavaş",
+      "8 AB; daha hızlı"
+     ],
+     "a": 0,
+     "e": "T² = a³ bağıntısında T = 8 için T² = 64 ve a = ∛64 = 4 AB bulunur (cevap 4). Cismin yörünge çevresi Dünya'nınkinin yaklaşık 4 katıdır ama bu yolu 8 katı sürede alır; dolayısıyla ortalama hızı Dünya'nınkinin yaklaşık yarısıdır, yani daha yavaştır. 64 AB T²'nin kendisi, 2 AB 8'in küpkökünün yanlış alınması, 8 AB ise süreyi uzaklığa eşit saymaktır.",
+     "l": 3,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı); Kepler'in üçüncü yasası"
+    },
+    {
+     "q": "Levha sınırları ile bu sınırlarda tipik olarak oluşan yapılar eşleştirildiğinde hangisi yanlış olur?",
+     "o": [
+      "Yaklaşan kıtasal-kıtasal levha sınırı — kıvrımlı yüksek sıradağlar",
+      "Yaklaşan okyanusal-kıtasal levha sınırı — dalma-batma zonu, okyanus çukuru ve volkanik dağlar",
+      "Uzaklaşan (ıraksak) okyanusal levha sınırı — derin okyanus çukuru ve volkanik ada yayı",
+      "Yanal (dönüşüm) levha sınırı — doğrultu atımlı faylar ve sığ depremler",
+      "Uzaklaşan kıtasal levha sınırı — rift vadisi"
+     ],
+     "a": 2,
+     "e": "Uzaklaşan okyanusal levha sınırlarında magma yükselerek yeni okyanus kabuğu oluşturur; tipik yapı okyanus ortası sırtıdır. Derin okyanus çukuru ve volkanik ada yayları ise bir okyanusal levhanın diğerinin altına daldığı yaklaşan sınırlarda oluşur; bu yüzden ilk eşleştirme yanlıştır. Kıta-kıta çarpışması sıradağları, dalma-batma çukur ve volkanları, yanal sınır doğrultu atımlı fayları, kıtasal ıraksama rift vadisini oluşturur.",
+     "l": 3,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji); levha tektoniği"
+    },
+    {
+     "q": "Atmosferin katmanlarıyla ilgili;\nI. Troposferin kalınlığı ekvatorda kutuplara göre daha fazladır.\nII. Termosferde Güneş ışınlarının etkisiyle iyonlaşma görülür; bu bölge radyo dalgalarının yansımasında rol oynar.\nIII. Mezosfer atmosferin en sıcak katmanıdır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "Yalnız II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "Ekvatorda güçlü ısınma ve yükselici hava hareketleri nedeniyle troposfer kalınlığı ekvatorda yaklaşık 16-18 km, kutuplarda yaklaşık 8 km'dir; I doğrudur. Termosferin bir bölümünü oluşturan iyonosferde iyonlaşma görülür ve bazı radyo dalgaları buradan yansır; II doğrudur. Mezosfer ise sıcaklığın yükseldikçe azaldığı ve atmosferin en düşük sıcaklıklarının görüldüğü katmandır; III yanlıştır.",
+     "l": 3,
+     "k": "Genel meteoroloji ve atmosfer bilimi"
+    },
+    {
+     "q": "Sera etkisi ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Sera etkisi ozon tabakasındaki incelmenin kendisidir.",
+      "Atmosferdeki karbondioksit ve su buharı gibi gazlar yeryüzünün yaydığı kızılötesi ışınımın bir kısmını soğurup geri yayarak yeryüzünün daha sıcak kalmasını sağlar.",
+      "Sera gazları Güneş'ten gelen görünür ışığı tamamen engeller.",
+      "Sera etkisi olmasaydı yeryüzünün ortalama sıcaklığı bugünkünden daha yüksek olurdu.",
+      "Sera etkisine yalnız sanayi tesislerinden çıkan gazlar neden olur; doğal bir sera etkisi yoktur."
+     ],
+     "a": 1,
+     "e": "Yeryüzü Güneş'ten aldığı enerjiyi kızılötesi ışınım olarak geri yayar; sera gazları bunun bir kısmını soğurup yeniden yayar ve yeryüzünü ısıtır. Doğal sera etkisi olmasaydı yeryüzü çok daha soğuk olurdu; insan etkinlikleri ise sera gazlarını artırarak etkiyi güçlendirir. Ozon incelmesi morötesi ışınlarla ilgili ayrı bir sorundur; sera gazları görünür ışığın çoğunu geçirir.",
+     "l": 3,
+     "k": "Genel meteoroloji ve atmosfer bilimi; sera etkisi"
+    },
+    {
+     "q": "Bir sınıf öğretmeni, öğrencilerinden mevsimlerin nedenini açıklamalarını istediğinde çoğunun \"Yazın Dünya Güneş'e yaklaşır.\" dediğini görmüştür. Bu kavram yanılgısını gidermek için en etkili öğretim etkinliği hangisidir?",
+     "o": [
+      "Doğru tanımı tahtaya yazıp öğrencilerin ezberlemesini istemek",
+      "Öğrencilerin yanlış düşüncesini hiç tartışmadan yeni konuya geçmek",
+      "Yarımkürelerin aynı anda zıt mevsimleri yaşadığını ve Dünya'nın Güneş'e ocakta en yakın olduğunu gösteren verileri tartıştırıp, eğik eksenli bir küre ve el feneriyle ışığın geliş açısını modellemek",
+      "Yanlış yanıt veren öğrencilere düşük not vermek",
+      "Yalnız Dünya'nın Güneş'e uzaklığını gösteren bir şema çizdirmek"
+     ],
+     "a": 2,
+     "e": "Kavram yanılgılarının giderilmesinde kavramsal değişim yaklaşımı önerilir: öğrencinin mevcut düşüncesiyle çelişen kanıt sunulur (iki yarımkürede zıt mevsimler, ocakta en yakın konum) ve yeni açıklama akla yatkın bir modelle desteklenir. Eğik eksenli küre ve el feneri, ışığın geliş açısının ısınmayı nasıl etkilediğini somutlaştırır. Ezber, not cezası ve uzaklık şeması yanılgıyı ortadan kaldırmaz.",
+     "l": 3,
+     "k": "Fen öğretiminde kavram yanılgıları (astronomi ve yer bilimleri); ÖABT Sınıf Öğretmenliği fen alan eğitimi; Posner ve arkadaşlarının kavramsal değişim modeli"
+    },
+    {
+     "q": "Bir öğretmen Ay'ın evrelerini öğretmek için karanlık bir sınıfta bir lamba (Güneş), öğrencinin başı (Dünya) ve elde tutulan bir top (Ay) kullanıyor; öğrenci topu başının çevresinde döndürerek aydınlık kısmın görünüşünü gözlemliyor. Bu etkinlikle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Model, evrelerin Dünya'nın gölgesiyle oluştuğunu kanıtlar.",
+      "Model gerçeğin birebir kopyası olduğu için sınırlılıklarının tartışılmasına gerek yoktur.",
+      "Bu etkinlik yalnız ay tutulmasını açıklamak için kullanılabilir.",
+      "Ay modeli her konumda öğrencinin gözünde tamamen aydınlık görüneceği için evreler gözlenemez.",
+      "Model, evrelerin Ay'ın aydınlık yarısını farklı açılardan görmemizden kaynaklandığını somutlaştırır; ancak ölçek ve uzaklıkları gerçeğe uygun göstermediği modelin sınırlılığı olarak tartışılmalıdır."
+     ],
+     "a": 4,
+     "e": "Lamba-baş-top modeli, Ay'ın hep Güneş'e bakan yarısının aydınlık olduğunu ve Dünya'dan bu yarının farklı oranlarda görüldüğünü somut biçimde gösterir. Her model gerçeğin basitleştirilmiş temsilidir; gök cisimlerinin büyüklük ve uzaklık ölçeği bu modelde gerçeğe uymaz ve bu sınırlılık öğrencilerle tartışılmalıdır. Model evreleri gölgeyle açıklamaz; top dolanırken evreler açıkça gözlenir.",
+     "l": 3,
+     "k": "Fen öğretiminde kavram yanılgıları (astronomi ve yer bilimleri); ÖABT Sınıf Öğretmenliği fen alan eğitimi; fen öğretiminde model kullanımı"
+    },
+    {
+     "q": "Bir sınıf öğretmeni deprem konusunu işlerken öğrencilerine aşağıdaki bilgileri veriyor. Hangisi bilimsel olarak yanlıştır ve bir kavram yanılgısını pekiştirir?",
+     "o": [
+      "\"Depremler çoğunlukla levhaların hareketi sırasında biriken enerjinin faylarda aniden boşalmasıyla oluşur.\"",
+      "\"Deprem sırasında çök-kapan-tutun hareketi yaralanma riskini azaltır.\"",
+      "\"Aynı büyüklükteki bir depremde zemin ve yapı kalitesi hasarı büyük ölçüde etkiler.\"",
+      "\"Bilim insanları depremlerin gün ve saatini önceden kesin olarak tahmin edebilir.\"",
+      "\"Türkiye'nin önemli bir bölümü aktif fay hatları üzerinde bulunur.\""
+     ],
+     "a": 3,
+     "e": "Günümüzde depremlerin gün, saat ve büyüklüğünü önceden kesin olarak tahmin eden bilimsel bir yöntem yoktur; bilim insanları ancak belirli bölgeler için uzun dönemli olasılık hesapları yapabilir. Bu nedenle kesin tahmin ifadesi yanılgıyı pekiştirir. Depremin fayda enerji boşalmasıyla oluşması, çök-kapan-tutun hareketi, zemin ve yapı kalitesinin hasara etkisi ve Türkiye'nin aktif faylar üzerinde bulunması doğrudur.",
+     "l": 3,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji); Fen öğretiminde kavram yanılgıları (astronomi ve yer bilimleri); ÖABT Sınıf Öğretmenliği fen alan eğitimi; AFAD afet farkındalık eğitimleri"
+    },
+    {
+     "q": "Dünya'nın katmanlarıyla ilgili;\nI. Litosfer, yer kabuğu ile üst mantonun katı kısmından oluşur.\nII. Okyanusal kabuk kıtasal kabuğa göre daha ince ve daha yoğundur.\nIII. Astenosfer, litosfer levhalarının üzerinde hareket ettiği, kısmen akışkan davranan manto bölümüdür.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I, II ve III",
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "Litosfer yer kabuğu ile üst mantonun en üstteki katı kısmını kapsar ve levhalara bölünmüştür; I doğrudur. Bazaltik okyanusal kabuk yaklaşık 5-10 km kalınlığında ve granitik kıtasal kabuktan daha yoğundur, kıtasal kabuk ise ortalama 30-40 km, dağların altında daha kalındır; II doğrudur. Astenosfer yüksek sıcaklık nedeniyle plastik (kısmen akışkan) davranır ve levhalar onun üzerinde hareket eder; III doğrudur.",
+     "l": 3,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji); Dünya'nın iç yapısı"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Dünya'nın kendi ekseni çevresinde dönmesinin bir sonucudur?",
+     "o": [
+      "Mevsimlerin oluşması",
+      "Ay'ın evrelerinin oluşması",
+      "Güneş tutulması",
+      "Gün dönümlerinin yaşanması",
+      "Gece ile gündüzün birbirini izlemesi"
+     ],
+     "a": 4,
+     "e": "Dünya batıdan doğuya, kendi ekseni çevresinde yaklaşık 24 saatte bir tur döner; Güneş'e bakan yarıda gündüz, öteki yarıda gece yaşanır ve ikisi birbirini izler. Mevsimler ve gün dönümleri eksen eğikliği ile Güneş çevresindeki dolanmanın sonucudur. Ay'ın evreleri ve Güneş tutulması Ay'ın Dünya çevresindeki dolanımıyla ilgilidir.",
+     "l": 1,
+     "k": "Genel astronomi (Kepler yasaları, Güneş sistemi; IAU 2006 gezegen tanımı)"
+    },
+    {
+     "q": "Atmosferi oluşturan gazlardan hacimce en fazla bulunan hangisidir?",
+     "o": [
+      "Oksijen",
+      "Azot",
+      "Karbondioksit",
+      "Argon",
+      "Su buharı"
+     ],
+     "a": 1,
+     "e": "Kuru havada hacimce yaklaşık %78 azot, %21 oksijen, %0,9 argon bulunur; karbondioksit yaklaşık %0,04 düzeyindedir. Su buharı oranı yere ve zamana göre değişir ve genellikle birkaç yüzdeyi aşmaz. Canlılar için oksijen önemli olduğundan çoğu öğrenci en bol gazın oksijen olduğunu düşünür; bu bir kavram yanılgısıdır.",
+     "l": 1,
+     "k": "Genel meteoroloji ve atmosfer bilimi"
+    },
+    {
+     "q": "Volkanik bir arazide yapılan incelemede bir kayacın çok hafif olduğu, suda yüzdüğü ve içinde çok sayıda gaz boşluğu bulunduğu görülmüştür. Bu kayaç büyük olasılıkla hangisidir?",
+     "o": [
+      "Granit",
+      "Mermer",
+      "Kumtaşı",
+      "Pomza (süngertaşı)",
+      "Gnays"
+     ],
+     "a": 3,
+     "e": "Pomza, gaz bakımından zengin lavın hızla soğuması sırasında gazların kaçarken bıraktığı boşluklarla oluşan, gözenekli ve çok hafif bir volkanik kayaçtır; bu nedenle suda yüzebilir. Granit iri kristalli ve yoğun bir derinlik kayacı, mermer ve gnays başkalaşım kayaçları, kumtaşı ise tortul kayaçtır; hiçbiri gözenek yapısı nedeniyle suda yüzmez.",
+     "l": 2,
+     "k": "Genel jeoloji (kayaç döngüsü, levha tektoniği, sismoloji)"
+    }
+   ]
+  }
+ ]
+}

@@ -128,8 +128,10 @@ import 'ceviri_rumence.g.dart';
 import 'ceviri_rusca.g.dart';
 import 'ceviri_ukraynaca.g.dart';
 import 'ceviri_yunanca.g.dart';
+import 'cocuk_edebiyati.g.dart';
 import 'danimarkaca.g.dart';
 import 'deutsch.g.dart';
+import 'edebiyat_oabt.g.dart';
 import 'egitim_bilimleri.g.dart';
 import 'ermenice.g.dart';
 import 'felsefe.g.dart';
@@ -157,6 +159,7 @@ import 'rehberlik.g.dart';
 import 'rumence.g.dart';
 import 'sat_math.g.dart';
 import 'sat_rw.g.dart';
+import 'sinif_alan.g.dart';
 import 'sinif_ogretmenligi.g.dart';
 import 'sirpca.g.dart';
 import 'tatoeba_cmn.g.dart';
@@ -169,6 +172,7 @@ import 'tatoeba_por.g.dart';
 import 'tatoeba_rus.g.dart';
 import 'tatoeba_spa.g.dart';
 import 'toefl.g.dart';
+import 'turk_dili.g.dart';
 import 'u_ap.g.dart';
 import 'u_ar_lugha.g.dart';
 import 'u_ar_qudrat.g.dart';
@@ -240,6 +244,7 @@ import 'u_zh.g.dart';
 import 'u_zh_dil.g.dart';
 import 'ukraynaca.g.dart';
 import 'us_civics.g.dart';
+import 'yer_gok_bilimleri.g.dart';
 
 /// Uygulamadaki tüm dersler.
 const allSubjects = <Subject>[
@@ -371,8 +376,10 @@ const allSubjects = <Subject>[
   subject_ceviri_rusca,
   subject_ceviri_ukraynaca,
   subject_ceviri_yunanca,
+  subject_cocuk_edebiyati,
   subject_danimarkaca,
   subject_deutsch,
+  subject_edebiyat_oabt,
   subject_egitim_bilimleri,
   subject_ermenice,
   subject_felsefe,
@@ -400,6 +407,7 @@ const allSubjects = <Subject>[
   subject_rumence,
   subject_sat_math,
   subject_sat_rw,
+  subject_sinif_alan,
   subject_sinif_ogretmenligi,
   subject_sirpca,
   subject_tatoeba_cmn,
@@ -412,6 +420,7 @@ const allSubjects = <Subject>[
   subject_tatoeba_rus,
   subject_tatoeba_spa,
   subject_toefl,
+  subject_turk_dili,
   subject_u_ap,
   subject_u_ar_lugha,
   subject_u_ar_qudrat,
@@ -483,4 +492,5 @@ const allSubjects = <Subject>[
   subject_u_zh_dil,
   subject_ukraynaca,
   subject_us_civics,
+  subject_yer_gok_bilimleri,
 ];
