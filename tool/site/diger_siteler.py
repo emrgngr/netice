@@ -1,40 +1,88 @@
 #!/usr/bin/env python3
-"""Tüm site sayfalarının altbilgisine "Diğer sitelerimiz" şeridini koyar.
+"""Tüm site sayfalarının altbilgisine "Diğer sitelerimiz" alanını koyar.
 
 Kullanım: python3 tool/site/diger_siteler.py web-sitesi
-Şerit `<div class="wrap f-alt">` satırının hemen önüne girer; yeniden çalıştırınca
-eskisini değiştirir (iki kez eklenmez). Site adları çevrilmez (translate="no"),
-kısa açıklamalar yayında cevir.py ile 15 dile çevrilir.
-Siteyi eklemek/çıkarmak için SITELER listesini düzenleyip betiği çalıştırın.
+Bilgiler web-sitesi/diger-siteler.json dosyasından gelir (uygulamalar da aynı
+dosyayı okur). Her site bir kart: solda en çok 10 görselli slider, sağda logo,
+adres, kısa tanıtım, maddeler ve "Siteyi ziyaret et" düğmesi. Slider'ı
+site.js çalıştırır (kendiliğinden geçiş, noktalar, oklar, kaydırma).
+
+Alan `<div class="wrap f-alt">` satırının hemen önüne girer; yeniden
+çalıştırınca eskisini değiştirir (iki kez eklenmez). Site adları ve adresler
+çevrilmez (translate="no"); açıklamalar yayında cevir.py ile 15 dile çevrilir.
 """
 import glob
+import html
+import json
 import os
 import re
+import shutil
 import sys
 
-SITELER = [
-    # (adres, logo, ad, kısa açıklama)
-    ('https://www.cooktatlihayat.com', 'img/diger/cooktatlihayat_yazi.png', 'Çook Tatlı Hayat',
-     'Güncel haberler, ekonomi, borsa, sinema, gezi rehberi, yemek tarifleri'),
-    ('https://www.sepetmix.com', 'img/diger/sepetmix_yazi.png', 'SepetMix',
-     '200.000+ çeşit ürün, güvenli alışveriş'),
-]
-
 BAS, SON = '<!-- diger-siteler -->', '<!-- /diger-siteler -->'
+EN_COK_GORSEL = 10
 
 
-def blok():
-    kartlar = ''.join(
-        f'<a class="f-site" href="{adres}/?utm_source=neticeoptik.com&amp;utm_medium=footer" target="_blank" rel="noopener">'
-        f'<span class="f-site-logo"><img src="{logo}" alt="{ad}" translate="no" height="34" loading="lazy"></span>'
-        f'<div class="f-site-acik">{acik}</div></a>'
-        for adres, logo, ad, acik in SITELER)
+def oku(kok):
+    with open(os.path.join(kok, 'diger-siteler.json'), encoding='utf-8') as f:
+        return json.load(f)['siteler']
+
+
+def _e(s):
+    return html.escape(str(s), quote=True)
+
+
+def _utm(adres, kimlik):
+    ayrac = '&' if '?' in adres else '?'
+    return f'{adres}{ayrac}utm_source=neticeoptik.com&utm_medium=footer&utm_campaign=diger_{kimlik}'
+
+
+def kart(s):
+    kimlik, ad, adres = s['kimlik'], s['ad'], s['adres'].rstrip('/')
+    git = _utm(adres + '/', kimlik)
+    alan_adi = re.sub(r'^https?://', '', adres)
+    gorseller = s.get('gorseller', [])[:EN_COK_GORSEL]
+    slaytlar = ''.join(
+        f'<a class="ds-slayt" href="{_e(_utm(g.get("baglanti") or adres + "/", kimlik))}" target="_blank" rel="noopener"'
+        f' aria-label="{_e(ad)} {i + 1}/{len(gorseller)}" tabindex="{0 if i == 0 else -1}">'
+        f'<img src="{_e(g["src"])}" alt="{_e(g.get("alt") or ad)}" width="1280" height="720"'
+        f' loading="lazy" decoding="async" translate="no"></a>'
+        for i, g in enumerate(gorseller))
+    if not slaytlar:
+        # Görsel yoksa: logolu yer tutucu (alan boş görünmesin).
+        slaytlar = (f'<a class="ds-slayt ds-bos" href="{_e(git)}" target="_blank" rel="noopener">'
+                    f'<img src="{_e(s["logo"])}" alt="{_e(ad)}" loading="lazy" translate="no"></a>')
+    noktalar = ''
+    oklar = ''
+    if len(gorseller) > 1:
+        noktalar = '<div class="ds-noktalar" role="tablist">' + ''.join(
+            f'<button type="button" class="ds-nokta{" etkin" if i == 0 else ""}" aria-label="{i + 1}"></button>'
+            for i in range(len(gorseller))) + '</div>'
+        oklar = ('<button type="button" class="ds-ok ds-geri" aria-label="Önceki">‹</button>'
+                 '<button type="button" class="ds-ok ds-ileri" aria-label="Sonraki">›</button>')
+    maddeler = ''.join(f'<li>{_e(m)}</li>' for m in s.get('maddeler', []))
+    return (
+        f'<div class="ds-kart" style="--ds-renk:{_e(s.get("renk", "#D4A63C"))}">'
+        f'<div class="ds-slider" aria-roledescription="carousel" aria-label="{_e(ad)}">'
+        f'<div class="ds-iz">{slaytlar}</div>{oklar}{noktalar}</div>'
+        f'<div class="ds-bilgi">'
+        f'<a class="ds-ust" href="{_e(git)}" target="_blank" rel="noopener">'
+        f'<span class="ds-logo"><img src="{_e(s["logo"])}" alt="{_e(ad)}" height="30" loading="lazy" translate="no"></span>'
+        f'<span class="ds-ad"><b translate="no">{_e(ad)}</b><small translate="no">{_e(alan_adi)}</small></span></a>'
+        f'<p class="ds-acik">{_e(s.get("aciklama", ""))}</p>'
+        f'<ul class="ds-maddeler">{maddeler}</ul>'
+        f'<a class="ds-git" href="{_e(git)}" target="_blank" rel="noopener">Siteyi ziyaret et</a>'
+        f'</div></div>')
+
+
+def blok(siteler):
+    kartlar = ''.join(kart(s) for s in siteler)
     return (f'{BAS}<div class="wrap f-diger"><div class="f-baslik">Diğer sitelerimiz</div>'
             f'<div class="f-diger-liste">{kartlar}</div></div>{SON}\n  ')
 
 
 def main(kok):
-    yeni = blok()
+    yeni = blok(oku(kok))
     n = 0
     for yol in sorted(glob.glob(os.path.join(kok, '*.html'))):
         s = open(yol, encoding='utf-8').read()
@@ -46,6 +94,31 @@ def main(kok):
             open(yol, 'w', encoding='utf-8').write(s2)
             n += 1
     print(f'{n} sayfa güncellendi')
+    uygulamalara_kopyala(kok)
+
+
+def uygulamalara_kopyala(kok):
+    """Uygulamaların internetsiz yedeği: JSON + logolar + slider görselleri
+    assets/diger_siteler/ (Netice) ve sinav/assets/diger_siteler/ (Sınav, Kolluk).
+    Uygulamalar yeni görselleri zaten siteden indirir; bu yalnız ilk açılış/çevrimdışı içindir."""
+    depo = os.path.dirname(os.path.abspath(kok))
+    dosyalar = [os.path.join(kok, 'diger-siteler.json')]
+    for s in oku(kok):
+        dosyalar.append(os.path.join(kok, s['logo']))
+        dosyalar += [os.path.join(kok, g['src']) for g in s.get('gorseller', [])[:EN_COK_GORSEL]]
+    for hedef in ('assets/diger_siteler', 'sinav/assets/diger_siteler'):
+        h = os.path.join(depo, hedef)
+        if not os.path.isdir(os.path.dirname(h)):
+            continue
+        os.makedirs(h, exist_ok=True)
+        istenen = {os.path.basename(d) for d in dosyalar}
+        for eski in os.listdir(h):
+            if eski not in istenen:
+                os.remove(os.path.join(h, eski))
+        for d in dosyalar:
+            if os.path.exists(d):
+                shutil.copy2(d, os.path.join(h, os.path.basename(d)))
+        print(f'{hedef}: {len(istenen)} dosya')
 
 
 if __name__ == '__main__':
