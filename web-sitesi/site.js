@@ -372,3 +372,67 @@
     });
   });
 })();
+
+/* Altbilgi "Diğer sitelerimiz" slider'ları: havuzdan rastgele görseller, kendiliğinden geçiş (5 sn), noktalar,
+   oklar, parmakla kaydırma (scroll-snap). Fare üstündeyken ve sekme gizliyken durur. */
+(function () {
+  var azHareket = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('footer .ds-slider').forEach(function (sl) {
+    var iz = sl.querySelector('.ds-iz');
+    var slaytlar = iz ? iz.querySelectorAll('.ds-slayt') : [];
+    // Görsel havuzu: her ziyarette içinden rastgele (slayt sayısı kadar) görsel seçilir.
+    try {
+      var havuz = JSON.parse(sl.getAttribute('data-havuz') || 'null');
+      if (havuz && havuz.length > slaytlar.length) {
+        for (var h = havuz.length - 1; h > 0; h--) {
+          var r = Math.floor(Math.random() * (h + 1)), t = havuz[h]; havuz[h] = havuz[r]; havuz[r] = t;
+        }
+        slaytlar.forEach(function (s, k) {
+          var img = s.querySelector('img');
+          if (img) img.src = havuz[k][0];
+          s.href = havuz[k][1];
+        });
+      }
+    } catch (e) { /* havuz bozuksa sayfadaki ilk görseller kalır */ }
+    var noktalar = sl.querySelectorAll('.ds-nokta');
+    if (!iz || slaytlar.length < 2) return;
+    var rtl = getComputedStyle(iz).direction === 'rtl';
+    var simdiki = 0, dur = false, zaman = null;
+    function git(i) {
+      simdiki = (i + slaytlar.length) % slaytlar.length;
+      iz.scrollTo({ left: (rtl ? -1 : 1) * simdiki * iz.clientWidth, behavior: azHareket ? 'auto' : 'smooth' });
+      isaretle();
+    }
+    function isaretle() {
+      noktalar.forEach(function (n, k) { n.classList.toggle('etkin', k === simdiki); n.setAttribute('aria-selected', k === simdiki); });
+      slaytlar.forEach(function (s, k) { s.tabIndex = k === simdiki ? 0 : -1; });
+    }
+    var bekle = null;
+    iz.addEventListener('scroll', function () {
+      clearTimeout(bekle);
+      bekle = setTimeout(function () {
+        var i = Math.round(Math.abs(iz.scrollLeft) / iz.clientWidth);
+        if (i !== simdiki && i < slaytlar.length) { simdiki = i; isaretle(); }
+      }, 80);
+    }, { passive: true });
+    noktalar.forEach(function (n, k) { n.addEventListener('click', function () { git(k); yeniden(); }); });
+    var geri = sl.querySelector('.ds-geri'), ileri = sl.querySelector('.ds-ileri');
+    if (geri) geri.addEventListener('click', function () { git(simdiki - 1); yeniden(); });
+    if (ileri) ileri.addEventListener('click', function () { git(simdiki + 1); yeniden(); });
+    sl.addEventListener('mouseenter', function () { dur = true; });
+    sl.addEventListener('mouseleave', function () { dur = false; });
+    sl.addEventListener('focusin', function () { dur = true; });
+    sl.addEventListener('focusout', function () { dur = false; });
+    function yeniden() {
+      clearInterval(zaman);
+      if (azHareket) return;
+      zaman = setInterval(function () { if (!dur && !document.hidden) git(simdiki + 1); }, 5000);
+    }
+    // Ekrana girince başlasın (altbilgi çoğu zaman görünmez).
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) {
+        if (e[0].isIntersecting) yeniden(); else clearInterval(zaman);
+      }).observe(sl);
+    } else yeniden();
+  });
+})();

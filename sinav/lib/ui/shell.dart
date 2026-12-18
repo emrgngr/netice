@@ -171,6 +171,7 @@ class _ShellState extends State<Shell> {
       ));
     }
 
+    if (AppFlavor.kolluk) return _backScope(Scaffold(body: body, bottomNavigationBar: _KollukAltMenu(items: _items, tab: tab, onTap: go)));
     return _backScope(Scaffold(
       body: body,
       bottomNavigationBar: Container(
@@ -218,6 +219,74 @@ class _ShellState extends State<Shell> {
         ),
       ),
     ));
+  }
+}
+
+/// Netice Kolluk alt menüsü (Canva A taslağı): gece mavisi şerit, ince altın çizgi,
+/// seçili sekme simgesi ve adıyla altın kapsül içinde.
+class _KollukAltMenu extends StatelessWidget {
+  final List<(IconData, IconData, String)> items;
+  final int tab;
+  final ValueChanged<int> onTap;
+  const _KollukAltMenu({required this.items, required this.tab, required this.onTap});
+
+  static const _altinAcik = Color(0xFFF6DC8C);
+  static const _altin = Color(0xFFD9A93C);
+
+  @override
+  Widget build(BuildContext context) {
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        gradient: const LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0xFF13214F), Color(0xFF0A1330)]),
+        border: Border(top: BorderSide(color: _altin.withValues(alpha: .45))),
+        boxShadow: [BoxShadow(color: const Color(0xFF070E2A).withValues(alpha: .25), blurRadius: 12, offset: const Offset(0, -2))],
+      ),
+      child: SafeArea(
+        top: false,
+        child: SizedBox(
+          height: 70,
+          child: Row(children: [
+            for (var i = 0; i < items.length; i++)
+              Expanded(
+                child: Semantics(
+                  selected: tab == i,
+                  button: true,
+                  label: items[i].$3,
+                  child: InkWell(
+                    onTap: () => onTap(i),
+                    child: Center(
+                      child: AnimatedContainer(
+                        duration: const Duration(milliseconds: 220),
+                        curve: Curves.easeOutCubic,
+                        margin: const EdgeInsets.symmetric(horizontal: 3),
+                        padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 6),
+                        decoration: BoxDecoration(
+                          gradient: tab == i ? const LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [_altinAcik, _altin]) : null,
+                          borderRadius: BorderRadius.circular(16),
+                          boxShadow: tab == i ? [BoxShadow(color: _altin.withValues(alpha: .35), blurRadius: 10)] : null,
+                        ),
+                        child: Column(mainAxisSize: MainAxisSize.min, children: [
+                          Icon(tab == i ? items[i].$2 : items[i].$1, size: 23, color: tab == i ? const Color(0xFF2B1F05) : Colors.white.withValues(alpha: .72)),
+                          const SizedBox(height: 2),
+                          FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Text(items[i].$3,
+                                maxLines: 1,
+                                style: TextStyle(
+                                    fontSize: 11.5,
+                                    fontWeight: tab == i ? FontWeight.w900 : FontWeight.w600,
+                                    color: tab == i ? const Color(0xFF2B1F05) : Colors.white.withValues(alpha: .72))),
+                          ),
+                        ]),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+          ]),
+        ),
+      ),
+    );
   }
 }
 

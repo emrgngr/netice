@@ -30,6 +30,7 @@ import '../l10n/l10n.dart';
 import '../core/ads.dart';
 import 'ad_slot.dart';
 import 'ad_admin_screen.dart';
+import 'other_sites.dart';
 import 'social_links.dart';
 import 'sheet.dart';
 
@@ -632,6 +633,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
             ]),
           ),
           const SizedBox(height: 20),
+          // Diğer sitelerimiz (Çook Tatlı Hayat, SepetMix): görselli slider kartları; Pro'da yok.
+          OtherSitesSection(hidden: StoreScope.of(context).adFree, padding: const EdgeInsets.only(bottom: 20)),
           // Sosyal medya hesapları (adres girilmemişse hiçbir şey çıkmaz).
           const Padding(padding: EdgeInsets.only(bottom: 20), child: Center(child: SocialLinks())),
           // Yönetici girişi: logoya 4 saniye içinde 5 kez dokunmak (görünür bir iz bırakmaz), ardından PIN.

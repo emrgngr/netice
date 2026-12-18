@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import 'ads/ad_admin.dart';
 import 'ads/ads.dart';
 import 'core/flavor.dart';
+import 'core/kolluk_kutuphane.dart';
 import 'core/library.dart';
 import 'core/mevzuat.dart';
 import 'core/pro.dart';
@@ -56,7 +57,13 @@ Future<void> main() async {
   Future.delayed(const Duration(seconds: 3), SearchSuggest.instance.load);
   // Arama dizini (229.000+ soru, konu, hap): açılıştan hemen sonra ayrı bir
   // işlemcide bir kez kurulur; böylece aramalar anında (milisaniyeler) gelir.
-  Future.delayed(const Duration(milliseconds: 800), SearchWorker.instance.start);
+  // Netice Kolluk'ta arama ana iş: dizin ve mevzuat kütüphanesi beklemeden hazırlanır.
+  if (AppFlavor.kolluk) {
+    SearchWorker.instance.start();
+    Future.delayed(const Duration(milliseconds: 300), KollukKutuphane.instance.hazirla);
+  } else {
+    Future.delayed(const Duration(milliseconds: 800), SearchWorker.instance.start);
+  }
 }
 
 class SinavApp extends StatelessWidget {

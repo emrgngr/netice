@@ -497,6 +497,877 @@
      "a": 4,
      "e": "Doğru seçenek üç ögeyi korur: şimdiki zaman 'vurguluyor' → 'ressaltam', gereklilik 'gerektiğini' → 'é necessária', amaç 'genellenebilmesi için' → 'para que ... possam ser generalizados' (subjuntivo + edilgen). 'foi usada' seçeneği zamanı ve anlamı (kullanıldı) değiştirir; 'amostra pequena' ve 'exigem menos participantes' anlamı tersine çevirir; 'perguntam se' seçeneği vurgulamayı soruya dönüştürür.",
      "l": 3
+    },
+    {
+     "q": "Lamento que você não ---- vir à cerimônia de formatura ontem.",
+     "o": [
+      "pôde",
+      "possa",
+      "tenha podido",
+      "poderá",
+      "podia"
+     ],
+     "a": 2,
+     "e": "Duygu bildiren 'lamentar que' yan cümlede subjuntivo ister. Ana fiil şimdiki zamanda, üzülünen olay ise geçmişte ('ontem') olduğu için pretérito perfeito do subjuntivo kullanılır: 'tenha podido'. 'pôde' ve 'podia' bildirme kipidir; 'possa' şimdiki ya da gelecek bir olayı anlatır ve 'ontem' ile çelişir; 'poderá' gelecek zamandır. Ölçülen kural: duygu + que → subjuntivo, geçmiş olay için birleşik biçim.",
+     "l": 2
+    },
+    {
+     "q": "É importante que todos os documentos ---- assinados até o fim do mês.",
+     "o": [
+      "sejam",
+      "são",
+      "serão",
+      "foram",
+      "sendo"
+     ],
+     "a": 0,
+     "e": "'É importante que' gibi kişisel olmayan değerlendirme ifadeleri yan cümlede subjuntivo ister. Ana yapı şimdiki zamanda olduğu için presente do subjuntivo 'sejam' gelir ve edilgen yapı 'sejam assinados' olur. 'são' ve 'serão' bildirme kipidir, 'foram' geçmişi anlatır ve 'até o fim do mês' ile uyuşmaz; 'sendo' gerundio olup yan cümlenin yüklemi olamaz. Kural: é importante / é necessário / é essencial que + subjuntivo.",
+     "l": 1
+    },
+    {
+     "q": "Os moradores deixarão suas casas antes que a tempestade ----.",
+     "o": [
+      "chegar",
+      "chega",
+      "chegará",
+      "chegue",
+      "chegou"
+     ],
+     "a": 3,
+     "e": "'antes que' (-meden önce) bağlacı her zaman subjuntivo ister ve gelecekteki bir olay için presente do subjuntivo kullanılır: 'antes que chegue'. 'chegar' futuro do subjuntivo biçimidir ve 'quando, se, assim que' ile gelir, 'antes que' ile gelmez; bu ayrım sınavın sevdiği tuzaktır. 'chega', 'chegará' ve 'chegou' bildirme kipidir. Not: özne aynı olsaydı 'antes de + mastar' da kullanılabilirdi.",
+     "l": 1
+    },
+    {
+     "q": "O projeto não será aprovado sem que a comissão ---- o orçamento detalhadamente.",
+     "o": [
+      "revisa",
+      "revise",
+      "revisará",
+      "revisasse",
+      "revisou"
+     ],
+     "a": 1,
+     "e": "'sem que' (-meden, -maksızın) bağlacı subjuntivo ister. Ana cümle gelecek zamanda ('não será aprovado') olduğundan zaman uyumu gereği presente do subjuntivo 'revise' gelir. 'revisasse' imperfeito do subjuntivodur ve geçmiş ya da condicional ana fiille eşleşir. 'revisa', 'revisará' ve 'revisou' bildirme kipidir. Aynı anlam farklı özneyle 'sem a comissão revisar' biçiminde çekimli mastarla da verilebilir.",
+     "l": 1
+    },
+    {
+     "q": "Quando os resultados da pesquisa ---- divulgados, a equipe concederá uma entrevista coletiva.",
+     "o": [
+      "são",
+      "sejam",
+      "fossem",
+      "serão",
+      "forem"
+     ],
+     "a": 4,
+     "e": "Gelecekte gerçekleşecek bir zamanı bildiren 'quando' yan cümlesi futuro do subjuntivo ister: 'quando forem divulgados'. Türkçede '-dığında' şimdiki zaman gibi algılandığı için adaylar 'são' seçer; ama ana fiil 'concederá' gelecekte olduğundan bildirme kipi yanlıştır. 'sejam' presente do subjuntivo olup 'quando' ile gelecek anlamında kullanılmaz; 'fossem' gerçek dışı ya da geçmiş bağlam ister; 'serão' bildirme kipidir.",
+     "l": 1
+    },
+    {
+     "q": "Assim que você ---- o formulário, envie-o para a secretaria do departamento.",
+     "o": [
+      "preenche",
+      "preencher",
+      "preencha",
+      "preenchesse",
+      "preencherá"
+     ],
+     "a": 1,
+     "e": "'assim que' (-ır -maz) gelecekteki bir olaya bağlandığında futuro do subjuntivo ister. Düzenli fiillerde futuro do subjuntivo tekil biçimi mastarla aynı görünür: 'assim que você preencher'. Bu görünüş adayı yanıltır ve mastar sanılan doğru seçenek elenir. 'preencha' presente do subjuntivo olup bu bağlaçla gelecek anlamı vermez; 'preenche' ve 'preencherá' bildirme kipi, 'preenchesse' geçmişe uygun imperfeito do subjuntivodur.",
+     "l": 3
+    },
+    {
+     "q": "Se eu ---- mais tempo livre, estudaria uma terceira língua estrangeira.",
+     "o": [
+      "tiver",
+      "tenha",
+      "tinha",
+      "tivesse",
+      "terei"
+     ],
+     "a": 3,
+     "e": "Ana cümledeki 'estudaria' (condicional) şu anda gerçek olmayan, varsayımsal bir durumu anlatır. Bu tür koşulda 'se' imperfeito do subjuntivo alır: 'se eu tivesse'. 'tiver' futuro do subjuntivodur ve gelecek zamanlı ana cümleyle eşleşir ('se eu tiver, estudarei'). 'se' presente do subjuntivo ('tenha') almaz; 'tinha' konuşmada duyulsa da yazılı normda yanlıştır; 'terei' bildirme kipidir. Kural: se + imperfeito do subj. → condicional.",
+     "l": 1
+    },
+    {
+     "q": "Se a empresa tivesse investido em segurança, o acidente do ano passado não ----.",
+     "o": [
+      "teria acontecido",
+      "aconteceu",
+      "acontecerá",
+      "tenha acontecido",
+      "terá acontecido"
+     ],
+     "a": 0,
+     "e": "Geçmişte gerçekleşmemiş bir koşul 'se + mais-que-perfeito do subjuntivo' (tivesse investido) ile kurulur; sonucu da geçmişte kaldığında 'futuro do pretérito composto' gelir: 'teria acontecido'. 'aconteceu' gerçek bir olayı bildirir, 'acontecerá' ve 'terá acontecido' gelecekle ilgilidir. 'tenha acontecido' subjuntivodur ve ana cümle yüklemi olamaz. 'o ano passado' ifadesi sonucun da geçmişte kaldığını gösterir.",
+     "l": 2
+    },
+    {
+     "q": "O diretor exigiu que os funcionários ---- o novo protocolo imediatamente.",
+     "o": [
+      "cumprem",
+      "cumpriram",
+      "cumprirão",
+      "cumprindo",
+      "cumprissem"
+     ],
+     "a": 4,
+     "e": "'exigir que' istek/emir fiilidir ve yan cümlede subjuntivo ister. Ana fiil 'exigiu' pretérito perfeito olduğundan zaman uyumu imperfeito do subjuntivo gerektirir: 'cumprissem'. 'cumprem' ve 'cumprirão' bildirme kipidir; 'cumpriram' ise emrin yerine getirildiğini söyler, emri değil. 'cumprindo' gerundio olup çekimli yüklem yerine geçemez. Kural: geçmiş istek fiili + que → imperfeito do subjuntivo.",
+     "l": 1
+    },
+    {
+     "q": "Não há ninguém na equipe que ---- resolver esse problema sozinho.",
+     "o": [
+      "consegue",
+      "conseguiu",
+      "consiga",
+      "conseguirá",
+      "conseguindo"
+     ],
+     "a": 2,
+     "e": "Öncül olumsuzdur ('ninguém'): böyle bir kişinin varlığı reddedildiği için ilgi cümlesi subjuntivo alır: 'que consiga'. 'consegue' ve 'conseguiu' bildirme kipidir ve var olan, belirli bir kişiyi varsayar; 'conseguirá' gelecek zaman bildirir; 'conseguindo' gerundiodur. Türkçede '-ebilecek kimse yok' yapısında kip farkı olmadığı için bu soru Türk adayları sık yanıltır. Kural: olumsuz ya da belirsiz öncül + que → subjuntivo.",
+     "l": 2
+    },
+    {
+     "q": "Fico muito feliz que vocês ---- aceitado o nosso convite.",
+     "o": [
+      "tenham",
+      "têm",
+      "tinham",
+      "terão",
+      "tiveram"
+     ],
+     "a": 0,
+     "e": "Duygu bildiren 'ficar feliz que' subjuntivo ister. Sevinç şimdi duyuluyor ama kabul etme eylemi tamamlanmış olduğundan pretérito perfeito do subjuntivo kurulur: 'tenham aceitado'. 'têm' ve 'tinham' bildirme kipinin birleşik zamanlarını kurar; 'tiveram aceitado' Portekizcede birleşik zaman değildir; 'terão aceitado' gelecekte tamamlanmış eylem anlatır. Ölçülen beceri: duygu + que ve birleşik subjuntivo.",
+     "l": 2
+    },
+    {
+     "q": "Embora os índices de emprego ---- melhorado no último trimestre, a renda média ainda preocupa os economistas.",
+     "o": [
+      "têm",
+      "tiveram",
+      "terão",
+      "tendo",
+      "tenham"
+     ],
+     "a": 4,
+     "e": "'Embora' taviz bağlacıdır ve subjuntivo ister. İyileşme ana cümleden önce tamamlanmış bir olaydır ('no último trimestre') ve ana fiil şimdiki zamanda olduğundan pretérito perfeito do subjuntivo gelir: 'tenham melhorado'. 'têm melhorado' bildirme kipidir ve 'embora' ile normatif değildir; 'terão' gelecek, 'tendo' gerundio olup bağlaçtan sonra kullanılamaz; 'tiveram melhorado' Portekizcede kurulmayan bir yapıdır.",
+     "l": 3
+    },
+    {
+     "q": "Quem ---- interessado em participar do curso deve se inscrever até amanhã.",
+     "o": [
+      "estará",
+      "estiver",
+      "estivesse",
+      "estivera",
+      "estando"
+     ],
+     "a": 1,
+     "e": "Belirsiz bir kişiyi ve gelecekteki bir durumu anlatan 'quem' ilgi cümlesi futuro do subjuntivo alır: 'quem estiver interessado' (ilgilenen kim olursa). 'estará' bildirme kipidir, 'estivesse' geçmiş ya da gerçek dışı bağlam ister ve ana cümledeki 'deve' ile uyuşmaz. 'estivera' mais-que-perfeito do indicativo'nun basit biçimidir; 'estando' gerundio olup yüklem olamaz. Benzer kalıplar: 'o que for preciso', 'onde estiver'.",
+     "l": 3
+    },
+    {
+     "q": "A menos que ---- uma mudança na legislação, as tarifas continuarão as mesmas.",
+     "o": [
+      "há",
+      "houver",
+      "haja",
+      "havia",
+      "haverá"
+     ],
+     "a": 2,
+     "e": "'A menos que' (-medikçe, ... olmazsa) koşul bildiren bir bağlaçtır ve presente do subjuntivo ister: 'a menos que haja'. 'houver' futuro do subjuntivodur ve 'se' ya da 'quando' ile gelir; 'a menos que' ile kullanılmaz. 'há', 'havia', 'haverá' bildirme kipidir. Aynı grupta 'a não ser que', 'desde que' (koşul anlamında) ve 'contanto que' da subjuntivo ister. Varoluş anlamında 'haver' tekil kalır.",
+     "l": 3
+    },
+    {
+     "q": "O funcionário permanecerá afastado até que a investigação ----.",
+     "o": [
+      "termina",
+      "terminou",
+      "terminará",
+      "termine",
+      "terminasse"
+     ],
+     "a": 3,
+     "e": "'até que' (-ene kadar) gelecekteki bir sınırı anlatır ve presente do subjuntivo ister: 'até que a investigação termine'. Ana fiil 'permanecerá' gelecekte olduğundan geçmişe uygun 'terminasse' zaman uyumunu bozar. 'termina', 'terminará', 'terminou' bildirme kipidir; Türkçedeki '-ene kadar' yapısında kip farkı yoktur ve adaylar bildirme kipine kayar. Kural: até que / antes que / sem que + subjuntivo.",
+     "l": 2
+    },
+    {
+     "q": "Ele falou com tanta segurança como se ---- todas as respostas.",
+     "o": [
+      "sabe",
+      "saiba",
+      "soubesse",
+      "souber",
+      "sabia"
+     ],
+     "a": 2,
+     "e": "'como se' (sanki ... gibi) her zaman imperfeito do subjuntivo (ya da mais-que-perfeito do subjuntivo) ister, çünkü gerçek olmayan bir karşılaştırma yapar: 'como se soubesse'. 'saiba' presente, 'souber' futuro do subjuntivodur ve bu bağlaçla kullanılmaz. 'sabe' ve 'sabia' bildirme kipidir; 'sabia' Türkçedeki '-yormuş gibi' kalıbından ötürü cazip görünür ama normatif değildir.",
+     "l": 1
+    },
+    {
+     "q": "Quando chegarmos ao aeroporto, o avião já ----.",
+     "o": [
+      "terá partido",
+      "partiu",
+      "partirá",
+      "tinha partido",
+      "teria partido"
+     ],
+     "a": 0,
+     "e": "Gelecekteki bir andan ('quando chegarmos') önce tamamlanmış olacak eylem futuro composto ile anlatılır: 'terá partido' (kalkmış olacak). 'partirá' eylemi o andan sonraya yerleştirir; 'tinha partido' geçmişteki bir andan önceyi anlatır; 'teria partido' varsayım ya da gerçek dışı sonuç bildirir; 'partiu' ise anlatım anına göre geçmiştir. 'já' zarfı tamamlanmışlığı vurgular. Ölçülen beceri: birleşik zamanlar ve zaman ekseni.",
+     "l": 3
+    },
+    {
+     "q": "Quando a polícia chegou ao local, os assaltantes já ----.",
+     "o": [
+      "terão fugido",
+      "fogem",
+      "tenham fugido",
+      "tinham fugido",
+      "teriam fugido"
+     ],
+     "a": 3,
+     "e": "Geçmişteki bir olaydan ('a polícia chegou') önce tamamlanmış eylem mais-que-perfeito composto ile anlatılır: 'tinham fugido' (kaçmışlardı). 'terão fugido' gelecekte tamamlanmışlık ya da tahmin bildirir; 'teriam fugido' varsayım ya da aktarılan bilgi anlamı katar; 'tenham fugido' subjuntivodur ve tetikleyici yoktur; 'fogem' şimdiki zamandır. Türkçedeki '-mişti' eki bu zamanın doğrudan karşılığıdır.",
+     "l": 2
+    },
+    {
+     "q": "Depois de os técnicos ---- o novo equipamento, a produção foi retomada.",
+     "o": [
+      "instalaram",
+      "instalarem",
+      "instalando",
+      "instalassem",
+      "instalem"
+     ],
+     "a": 1,
+     "e": "'Depois de' bir edattır ve ardından mastar gelir. Mastarın öznesi ('os técnicos') ana cümlenin öznesinden ('a produção') farklı ve açıkça yazılmış olduğu için mastar çekimlenir: 'depois de os técnicos instalarem'. 'instalassem' ve 'instalem' subjuntivodur ve ancak 'depois que' gibi bağlaçlarla düşünülebilir; 'instalaram' bildirme kipi, 'instalando' gerundiodur. Not: yazımda 'depois dos técnicos' değil 'depois de os técnicos' tercih edilir.",
+     "l": 3
+    },
+    {
+     "q": "O professor pediu silêncio para os alunos ---- ouvir a gravação com atenção.",
+     "o": [
+      "puderem",
+      "possam",
+      "podendo",
+      "podiam",
+      "poderem"
+     ],
+     "a": 4,
+     "e": "'para' edatından sonra, kendi öznesi ('os alunos') olan amaç bildiren mastar çekimlenir: 'para os alunos poderem ouvir'. 'puderem' futuro do subjuntivodur; düzenli fiillerde çekimli mastarla aynı görünen bu biçim 'poder' gibi düzensiz fiillerde farklıdır ve tuzak olarak verilmiştir. 'possam' ancak 'para que' ile gelir; 'podendo' gerundio, 'podiam' bildirme kipidir. Ölçülen beceri: çekimli mastar ile futuro do subjuntivoyu ayırt etme.",
+     "l": 3
+    },
+    {
+     "q": "“Apesar de os dados serem limitados, o estudo traz contribuições importantes para a área.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Veriler sınırlı olduğu için çalışma alana önemli katkılar sunamıyor.",
+      "Veriler sınırlı olsa da çalışma alana önemli katkılar sunuyor.",
+      "Çalışma alana önemli katkılar sunduğu hâlde veriler sınırlı kaldı.",
+      "Veriler sınırlı olmasaydı çalışma alana daha önemli katkılar sunardı.",
+      "Çalışmanın alana katkısı, verilerin sınırlı olmasına bağlıdır."
+     ],
+     "a": 1,
+     "e": "'Apesar de + özne + çekimli mastar' taviz bildirir: 'veriler sınırlı olsa da / olmasına rağmen'. Doğru seçenek tavizi ve şimdiki zamanı ('traz': sunuyor) korur. 'olduğu için' neden ilişkisi kurar ve sonucu olumsuza çevirir; 'olmasaydı ... sunardı' gerçek dışı koşula dönüştürür; 'katkılar sunduğu hâlde' seçeneği taviz ilişkisinin yönünü ters çevirir; 'bağlıdır' ise metinde olmayan bir koşulluk kurar.",
+     "l": 2
+    },
+    {
+     "q": "É hora de nós ---- uma decisão definitiva sobre o orçamento.",
+     "o": [
+      "tomemos",
+      "tomaremos",
+      "tomando",
+      "tomarmos",
+      "tomássemos"
+     ],
+     "a": 3,
+     "e": "'É hora de' kalıbından sonra mastar gelir; mastarın öznesi 'nós' açıkça yazıldığı için mastar birinci çoğul kişiye göre çekimlenir: 'é hora de nós tomarmos'. 'tomemos' ve 'tomássemos' subjuntivodur ve 'é hora de que' gibi bir bağlaç gerektirir; 'tomaremos' gelecek zaman, 'tomando' gerundiodur. Benzer kalıplar: 'é preciso nós sairmos', 'o fato de eles terem'.",
+     "l": 1
+    },
+    {
+     "q": "Avrupa Portekizcesinin yazım normuna göre “Eles fariam isso sem hesitar.” cümlesinde “isso” yerine zamir konduğunda doğru biçim hangisidir?",
+     "o": [
+      "Eles fá-lo-iam sem hesitar.",
+      "Eles fariam-no sem hesitar.",
+      "Eles far-lo-iam sem hesitar.",
+      "Eles fariam-lo sem hesitar.",
+      "Eles fariam-o sem hesitar."
+     ],
+     "a": 0,
+     "e": "Condicional biçimlerinde Portekiz normu zamiri fiilin ortasına koyar (mesóclise): far(ia) kökü + o + iam. Kök -r ile bittiği için 'o' zamiri 'lo' olur, -r düşer ve 'fazer'in kısa kökü vurgu alır: 'fá-lo-iam'. 'far-lo-iam' -r'yi düşürmez; 'fariam-no', 'fariam-o' ve 'fariam-lo' zamiri sona ekler, oysa bu zamanda sona ekleme kurala aykırıdır. Brezilya'da konuşmada 'eles o fariam' tercih edilir.",
+     "l": 3
+    },
+    {
+     "q": "Portekiz normuna göre “Entreguei o livro ao aluno.” cümlesinde hem “o livro” hem “ao aluno” zamire dönüştürüldüğünde doğru biçim hangisidir?",
+     "o": [
+      "Entreguei-lhe-o.",
+      "Entreguei-lo-lhe.",
+      "Entreguei-o-lhe.",
+      "Lhe o entreguei.",
+      "Entreguei-lho."
+     ],
+     "a": 4,
+     "e": "Portekiz normunda dolaylı nesne zamiri 'lhe' ile doğrudan nesne zamiri 'o' yan yana geldiğinde kaynaşır: lhe + o → 'lho'. Bu yüzden 'Entreguei-lho' (onu ona teslim ettim) doğrudur. 'lhe-o' ve 'o-lhe' kaynaşmamış ve sıralaması bozuk biçimlerdir; 'lo' yalnızca -r, -s, -z sonrasında kullanılır; 'Lhe o entreguei' zamirle cümle başlatır. Bu kaynaşmalar (mo, to, lho) Brezilya'da pek kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "— Você já assinou os contratos?\n— Ainda não ----.",
+     "o": [
+      "assinei-os",
+      "assinei-lhes",
+      "os assinei",
+      "lhes assinei",
+      "assinei-los"
+     ],
+     "a": 2,
+     "e": "Olumsuzluk zarfı 'não' zamiri fiilin önüne çeker (próclise); bu kural hem Brezilya hem Portekiz normunda geçerlidir: 'Ainda não os assinei'. 'assinei-os' çekici sözcüğe rağmen zamiri sona koyar. 'lhes' dolaylı nesne zamiridir; 'assinar' ise doğrudan nesne alır. 'assinei-los' biçim kuralına uymaz, çünkü 'assinei' -r, -s ya da -z ile bitmez. Ölçülen beceri: çekici sözcük + zamir türü.",
+     "l": 1
+    },
+    {
+     "q": "“Fiz a tarefa ontem à noite.” cümlesinde “a tarefa” yerine zamir kullanıldığında doğru biçim hangisidir?",
+     "o": [
+      "Fi-la ontem à noite.",
+      "Fiz-la ontem à noite.",
+      "Fiz-a ontem à noite.",
+      "Fi-a ontem à noite.",
+      "Fize-a ontem à noite."
+     ],
+     "a": 0,
+     "e": "Fiil -z ile bittiğinde 'o, a, os, as' zamirleri 'lo, la, los, las' biçimine girer ve fiilin son ünsüzü düşer: fiz + a → 'fi-la'. Aynı kural -r ve -s için de geçerlidir (fazê-lo, fizemo-lo). 'Fiz-la' son ünsüzü düşürmez; 'Fiz-a' ve 'Fi-a' zamirin biçimini değiştirmez; 'Fize-a' Portekizcede bulunmayan bir biçimdir. Zamir sonda olduğu için bu cümle daha çok Portekiz normunda ve resmî yazıda görülür.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisi “Hadi gidelim” anlamında normatif yazıma uygundur?",
+     "o": [
+      "Vamos-nos embora.",
+      "Vamo-se embora.",
+      "Vamos-se embora.",
+      "Vamos-lo embora.",
+      "Vamo-nos embora."
+     ],
+     "a": 4,
+     "e": "Birinci çoğul kişi fiil biçimine '-nos' zamiri eklendiğinde fiilin sonundaki -s düşer: vamos + nos → 'vamo-nos', sentamos + nos → 'sentamo-nos'. 'Vamos-nos' bu düşmeyi yapmaz; 'se' üçüncü kişi zamiridir ve 'nós' öznesiyle uyuşmaz; 'lo' ise doğrudan nesne zamiridir, dönüşlü değildir. Konuşma dilinde 'Vamos embora' denir ama sınavda yazım kuralı sorulur.",
+     "l": 3
+    },
+    {
+     "q": "Hem Brezilya hem Portekiz yazılı normuna göre HATALI olan cümle hangisidir?",
+     "o": [
+      "Empreste-me o seu dicionário até amanhã.",
+      "Me empresta o seu dicionário até amanhã?",
+      "Ele nunca me emprestou nada.",
+      "Não me empreste o seu dicionário.",
+      "Quem me emprestou este dicionário?"
+     ],
+     "a": 1,
+     "e": "Yazılı normda cümle zayıf (atonik) zamirle başlamaz; bu yüzden 'Me empresta ...' biçimi Brezilya konuşma dilinde çok yaygın olsa da her iki normda da hatalı kabul edilir; doğrusu 'Empresta-me' ya da 'Você me empresta'. 'Empreste-me' emirde zamiri sona koyar; 'nunca', 'não' ve 'quem' çekici sözcüklerdir ve zamiri öne alır. Ölçülen beceri: konuşma alışkanlığı ile yazılı norm ayrımı.",
+     "l": 2
+    },
+    {
+     "q": "Convidamos o professor para a banca. → Normatif dil bilgisine göre “o professor” yerine zamir kullanılan doğru cümle hangisidir?",
+     "o": [
+      "Convidamos-lhe para a banca.",
+      "Convidamo-lhe para a banca.",
+      "Convidamo-lo para a banca.",
+      "Convidamos-o para a banca.",
+      "Convidamos-no para a banca."
+     ],
+     "a": 2,
+     "e": "'convidar alguém' doğrudan nesne alır; bu yüzden 'lhe' değil 'o' gerekir. Fiil -s ile bittiği için 'o' zamiri 'lo' olur ve -s düşer: 'convidamo-lo'. 'Convidamos-lhe' ve 'Convidamo-lhe' fiilin geçişliliğini yanlış belirler (Türk adayların sık hatası: 'birini davet etmek' yönelme eki almadığı hâlde 'ona' diye düşünmek). 'Convidamos-o' biçim kuralına uymaz; '-no' yalnız genizsi sesle biten biçimlerden sonra gelir.",
+     "l": 3
+    },
+    {
+     "q": "Quando cheguei ao prédio, a porta já ---- fechada; alguém a tinha trancado.",
+     "o": [
+      "foi",
+      "será",
+      "é",
+      "estava",
+      "seja"
+     ],
+     "a": 3,
+     "e": "Cümle bir eylemi değil, eylemin sonucunda oluşmuş durumu anlatıyor: kapıyı biri daha önce kilitlemişti ve ben geldiğimde kapı kapalıydı. Sonuç durumu 'estar + particípio' ile verilir: 'estava fechada'. 'foi fechada' kapatılma eyleminin o anda gerçekleştiğini söyler ve 'já' ile 'tinha trancado' bilgisiyle çelişir. 'será' ve 'é' zamanı bozar; 'seja' subjuntivodur ve tetikleyici yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Após longa discussão, a proposta do sindicato foi finalmente ---- pelo conselho.",
+     "o": [
+      "aceitado",
+      "aceitando",
+      "aceita",
+      "aceitar",
+      "aceitou"
+     ],
+     "a": 2,
+     "e": "Çift ortaçlı (particípio duplo) fiillerde düzensiz kısa biçim 'ser' ve 'estar' ile, düzenli biçim 'ter' ve 'haver' ile kullanılır. Edilgen 'foi ...' yapısında bu yüzden kısa ortaç gelir ve özneyle uyuşur: 'foi aceita' (Portekiz'de 'aceite'). 'aceitado' 'ter' ile kullanılır ('tinha aceitado'); 'aceitando' gerundio, 'aceitar' mastar, 'aceitou' çekimli fiildir ve 'foi'den sonra gelemez.",
+     "l": 2
+    },
+    {
+     "q": "Quando o caso chegou à imprensa, a polícia já tinha ---- os dois suspeitos.",
+     "o": [
+      "prendido",
+      "preso",
+      "presos",
+      "prendendo",
+      "prender"
+     ],
+     "a": 0,
+     "e": "'prender' çift ortaçlı bir fiildir: 'ter/haver' ile düzenli biçim 'prendido', 'ser/estar' ile düzensiz biçim 'preso' kullanılır. Burada yardımcı fiil 'tinha' olduğu için 'tinha prendido' doğrudur ve ortaç değişmez. 'preso' ve 'presos' edilgen ya da durum yapısına uygundur ('foram presos', 'estão presos'); 'presos' ayrıca 'ter' ile uyum kuramaz. 'prendendo' ve 'prender' birleşik zaman kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "“Os cientistas estão desenvolvendo uma nova vacina contra a dengue.” cümlesinin edilgen karşılığı hangisidir?",
+     "o": [
+      "Uma nova vacina contra a dengue foi desenvolvida pelos cientistas.",
+      "Uma nova vacina contra a dengue está sendo desenvolvido pelos cientistas.",
+      "Uma nova vacina contra a dengue estava sendo desenvolvida pelos cientistas.",
+      "Uma nova vacina contra a dengue está sendo desenvolvida pelos cientistas.",
+      "Uma nova vacina contra a dengue será desenvolvida pelos cientistas."
+     ],
+     "a": 3,
+     "e": "Etken cümlede 'estar + gerundio' süren bir eylemi anlatır; edilgende bu süreklilik 'estar sendo + particípio' ile korunur ve ortaç yeni özneyle uyuşur: 'uma nova vacina' dişil tekil → 'está sendo desenvolvida'. 'foi desenvolvida' eylemi bitmiş gösterir; 'estava sendo' zamanı geçmişe kaydırır; 'será' gelecek zamandır; 'desenvolvido' eril biçim olduğu için uyum hatasıdır.",
+     "l": 2
+    },
+    {
+     "q": "“Sabe-se que o consumo excessivo de sal eleva a pressão arterial.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Aşırı tuz tüketen kişiler kan basınçlarını bilmelidir.",
+      "Aşırı tuz tüketiminin kan basıncını yükselttiği bilinmektedir.",
+      "Tuz tüketimini bilen kişilerin kan basıncı yükselmez.",
+      "Aşırı tuz tüketiminin kan basıncını yükseltip yükseltmediği bilinmiyor.",
+      "Kan basıncı yükselen kişiler aşırı tuz tüketmektedir."
+     ],
+     "a": 1,
+     "e": "'Sabe-se que' öznesi belirtilmemiş, genel kabul bildiren bir yapıdır ve Türkçede '... bilinmektedir / bilinir' diye çevrilir. Doğru seçenek hem bu yapıyı hem de neden-sonuç yönünü (tuz → basınç) korur. 'bilmelidir' zorunluluk ekler; 'yükseltip yükseltmediği bilinmiyor' anlamı tersine çevirir; 'kan basıncı yükselen kişiler' seçeneği nedenle sonucu yer değiştirir; 'tuz tüketimini bilen' seçeneği 'saber' fiilini yanlış bağlar.",
+     "l": 1
+    },
+    {
+     "q": "O documentário a que ---- ontem à noite ganhou vários prêmios internacionais.",
+     "o": [
+      "vimos",
+      "gostamos",
+      "precisamos",
+      "falamos",
+      "assistimos"
+     ],
+     "a": 4,
+     "e": "İlgi zamirinden önceki 'a' edatı, ilgi cümlesindeki fiilin 'a' edatı istediğini gösterir. 'assistir' izlemek anlamında normatif olarak 'a' ile kullanılır ('assistir a um filme'); bu yüzden 'o documentário a que assistimos' doğrudur. 'ver' doğrudan nesne alır ('o documentário que vimos'); 'gostar' ve 'precisar' 'de', 'falar' ise 'de/sobre' ister. Bu, Türk adayların 'izlemek' fiilini İngilizce 'watch' gibi doğrudan nesneli düşünmesinden kaynaklanan bir tuzaktır.",
+     "l": 3
+    },
+    {
+     "q": "Na conclusão do artigo, os autores voltam a se referir ---- hipótese apresentada na introdução.",
+     "o": [
+      "a",
+      "à",
+      "há",
+      "as",
+      "ao"
+     ],
+     "a": 1,
+     "e": "'referir-se a' fiili 'a' edatı ister; ardından gelen 'hipótese apresentada na introdução' belirli, dişil tekil bir isimdir ve 'a' artikeli alır. Edat + artikel kaynaşması 'à' (crase) olur. Yalın 'a' artikeli düşürür, oysa isim belirlidir; 'há' haver fiilidir; 'as' çoğuldur; 'ao' eril artikelli biçimdir ve dişil 'hipótese' ile uyuşmaz. Ölçülen beceri: fiil edatı + artikel = crase.",
+     "l": 2
+    },
+    {
+     "q": "Muitos pesquisadores preferem trabalhar em equipe ---- trabalhar sozinhos.",
+     "o": [
+      "do que",
+      "que",
+      "de",
+      "a",
+      "por"
+     ],
+     "a": 3,
+     "e": "Normatif dil bilgisinde 'preferir' iki seçeneği 'a' edatıyla karşılaştırır: 'preferir X a Y'. Bu yüzden 'preferem trabalhar em equipe a trabalhar sozinhos' doğrudur. 'do que' ve 'que' konuşma dilinde çok yaygındır, ama 'preferir' zaten üstünlük anlamı taşıdığı için karşılaştırma bağlacı almaz; ayrıca 'preferir mais' de yanlıştır. 'de' ve 'por' bu fiille kalıp kurmaz. Sınavlarda normatif seçim beklenir.",
+     "l": 2
+    },
+    {
+     "q": "---- dez anos que o instituto iniciou a pesquisa sobre doenças tropicais.",
+     "o": [
+      "Há",
+      "A",
+      "À",
+      "Ah",
+      "Hão"
+     ],
+     "a": 0,
+     "e": "Geçmişte başlamış ve süre bildiren ifadede 'haver' fiili kişisiz ve tekil kullanılır: 'Há dez anos que ...' (… on yıl oldu / on yıldır). 'A' geleceğe dönük süre ya da uzaklık bildirir ('daqui a dez anos'); 'À' edat-artikel kaynaşmasıdır; 'Ah' ünlemdir; 'Hão' çoğul çekimdir ve zaman bildiren 'haver' kişisiz olduğu için çoğullaşmaz. 'Há' ile 'a' karışıklığı cloze sorularında da sık çıkar.",
+     "l": 1
+    },
+    {
+     "q": "Todos os motoristas devem obedecer ---- sinais de trânsito, inclusive à noite.",
+     "o": [
+      "os",
+      "nos",
+      "dos",
+      "pelos",
+      "aos"
+     ],
+     "a": 4,
+     "e": "Normatif dil bilgisinde 'obedecer' (ve karşıtı 'desobedecer') dolaylı nesne alır ve 'a' edatı ister: 'obedecer aos sinais'. Eril çoğul artikelle 'a + os = aos' olur. 'os' edatı düşürür; konuşma dilinde duyulsa da normatif değildir. 'nos', 'dos', 'pelos' sırasıyla 'em', 'de', 'por' edatlarıyla kurulur ve bu fiille kalıp oluşturmaz. Benzer fiiller: 'assistir a', 'aspirar a', 'visar a' (amaçlamak anlamında).",
+     "l": 1
+    },
+    {
+     "q": "A pesquisadora ---- trabalho foi premiado dará uma palestra na próxima semana.",
+     "o": [
+      "cuja",
+      "cujo o",
+      "cujo",
+      "que o seu",
+      "da qual o"
+     ],
+     "a": 2,
+     "e": "'cujo' iyelik bildiren ilgi zamiridir ve sahip olana değil sahip olunan isme uyar: 'trabalho' eril tekil olduğu için 'cujo' gelir. Ayrıca 'cujo' asla artikel almaz; 'cujo o' Türk adayların ve konuşma dilinin sık hatasıdır. 'cuja' sahip olana ('pesquisadora') uymaya çalışan yanlış uyumdur. 'que o seu' konuşma dilinde duyulan normatif olmayan bir yapıdır; 'da qual o' ise 'o trabalho da qual' biçiminde sıralanmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Este é o laboratório ---- realizamos os testes de resistência dos materiais.",
+     "o": [
+      "em que",
+      "que",
+      "cujo",
+      "o qual",
+      "aonde"
+     ],
+     "a": 0,
+     "e": "İlgi cümlesindeki fiil yer bildiren bir tümleç ister: testleri laboratuvarDA yaptık. Bu yüzden edatlı ilgi zamiri gerekir: 'em que' (eşdeğerleri 'no qual' ve 'onde'). Yalın 'que' ve 'o qual' edatı düşürür; konuşmada duyulsa da yazılı normda yanlıştır. 'cujo' iyelik bildirir ve ardından isim ister. 'aonde' yön bildiren fiillerle kullanılır ('o lugar aonde vamos'), 'realizar' ise yön bildirmez.",
+     "l": 2
+    },
+    {
+     "q": "Esse é o colega ---- quem te falei na semana passada.",
+     "o": [
+      "que",
+      "cujo",
+      "em",
+      "o qual",
+      "de"
+     ],
+     "a": 4,
+     "e": "İlgi cümlesindeki fiil 'falar de alguém' (birinden söz etmek) kalıbıdır; bu yüzden 'quem' zamirinden önce 'de' edatı gelir: 'o colega de quem te falei'. 'quem' kişi için kullanıldığında edatsız ilgi zamiri olamaz; 'que quem' anlamsızdır. 'cujo' iyelik bildirir, 'em quem' 'birine güvenmek, birini düşünmek' gibi fiillerle gelir. 'o qual' ise 'quem'in yerine geçer, önüne değil; edatsız da yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "“O governo pretende reduzir a burocracia para abertura de empresas.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hükümet, şirket kuruluşundaki bürokrasiyi azaltıyormuş gibi yapıyor.",
+      "Hükümet, şirket kuruluşundaki bürokrasiyi azaltmayı planlıyor.",
+      "Hükümet, şirket kuruluşundaki bürokrasiyi azalttığını iddia ediyor.",
+      "Hükümet, şirket kuruluşundaki bürokrasiyi azaltmak zorunda kalıyor.",
+      "Hükümet, şirket kuruluşundaki bürokrasiyi azaltmayı reddediyor."
+     ],
+     "a": 1,
+     "e": "'Pretender' Portekizcede 'niyetinde olmak, planlamak' demektir; İngilizcedeki 'pretend' (… gibi yapmak) ile karıştırılan tipik bir yalancı eştir. Bu yüzden doğru çeviri 'azaltmayı planlıyor / amaçlıyor'dur. '-mış gibi yapıyor' seçeneği tam da bu yalancı eş tuzağıdır. 'iddia ediyor' alegar ya da afirmar, 'zorunda kalıyor' ter de, 'reddediyor' recusar-se a ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "Durante a reunião, o diretor fez um comentário ---- que deixou todos confusos.",
+     "o": [
+      "esquecido",
+      "esclarecedor",
+      "esquisito",
+      "escasso",
+      "escrito"
+     ],
+     "a": 2,
+     "e": "Cümlenin devamı ('herkesi şaşkın bıraktı') yorumun tuhaf, alışılmadık olduğunu gösterir: 'esquisito' (tuhaf, garip). Bu sözcük İngilizcedeki 'exquisite' (zarif, nefis) ile karıştırılan bir yalancı eştir. 'esclarecedor' (aydınlatıcı) şaşkınlıkla çelişir; 'esquecido' unutulmuş, 'escasso' kıt, 'escrito' yazılı demektir ve hepsi 'es-' ile başlayan biçimsel çeldiricilerdir. Ölçülen beceri: bağlamdan anlam çıkarma ve yalancı eş.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki sözcük-anlam eşleştirmelerinden hangisi YANLIŞTIR?",
+     "o": [
+      "prejuízo – zarar",
+      "êxito – başarı",
+      "oficina – atölye, tamirhane",
+      "livraria – kütüphane",
+      "assinatura – imza; abonelik"
+     ],
+     "a": 3,
+     "e": "'Livraria' kitapçı (kitap satılan dükkân) demektir; kütüphane 'biblioteca'dır. İngilizcedeki 'library' benzerliği bu yanlışı doğurur. Diğer eşleştirmeler doğrudur: 'prejuízo' zarar (İngilizcedeki 'prejudice', önyargı, Portekizcede 'preconceito'dur), 'êxito' başarı ('exit' değil; çıkış 'saída'dır), 'oficina' atölye ya da tamirhane ('office' değil; ofis 'escritório'dur), 'assinatura' imza ve abonelik.",
+     "l": 2
+    },
+    {
+     "q": "A longa estiagem causou grande ---- aos pequenos agricultores da região.",
+     "o": [
+      "preconceito",
+      "proveito",
+      "prejuízo",
+      "privilégio",
+      "preço"
+     ],
+     "a": 2,
+     "e": "Kuraklığın küçük çiftçilere verdiği şey zarardır: 'causar prejuízo a alguém' (birine zarar vermek) yerleşik bir eşdizimdir. 'preconceito' önyargı demektir ve İngilizce 'prejudice' etkisiyle karıştırılır. 'proveito' fayda, yarar anlamına gelir ve bağlamı tersine çevirir; 'privilégio' ayrıcalık, 'preço' fiyat demektir. Hepsi 'pr-' ile başlayan biçimsel çeldiricilerdir. Önce cümlenin olumlu mu olumsuz mu olduğunu belirleyin.",
+     "l": 1
+    },
+    {
+     "q": "Os auditores ---- diversas irregularidades nas contas da prefeitura.",
+     "o": [
+      "constataram",
+      "constituíram",
+      "consentiram",
+      "consagraram",
+      "consumiram"
+     ],
+     "a": 0,
+     "e": "Denetçilerin işi usulsüzlükleri tespit etmektir: 'constatar' (saptamak, tespit etmek) bulgu bildiren akademik bir fiildir ve 'irregularidades' ile doğal eşdizim kurar. 'constituir' oluşturmak, kurmak; 'consentir' razı olmak; 'consagrar' kutsamak, yerleştirmek; 'consumir' tüketmek demektir. Hepsi 'cons-' ile başladığı için görsel çeldiricidir. Ölçülen beceri: özne-fiil-nesne mantığıyla sözcük seçimi.",
+     "l": 1
+    },
+    {
+     "q": "O anúncio do aumento das tarifas ---- uma onda de protestos em várias capitais.",
+     "o": [
+      "desembarcou",
+      "desencorajou",
+      "desenhou",
+      "desencadeou",
+      "desempenhou"
+     ],
+     "a": 3,
+     "e": "Bir duyurunun protesto dalgasını başlatması 'desencadear' (tetiklemek, başlatmak) fiiliyle anlatılır; 'desencadear uma onda de protestos / uma crise' sık geçen bir eşdizimdir. 'desencorajar' cesaretini kırmak demektir ve anlamı tersine çevirir; 'desembarcar' karaya ya da araçtan inmek, 'desenhar' çizmek, 'desempenhar' (bir rolü) yerine getirmek demektir. 'desen-/desem-' ile başlayan seçenekler biçimsel çeldiricidir.",
+     "l": 2
+    },
+    {
+     "q": "Diante da grave escassez de água, o governo estadual ---- o racionamento em toda a região metropolitana.",
+     "o": [
+      "dispensou",
+      "decretou",
+      "desmentiu",
+      "derrubou",
+      "desfrutou"
+     ],
+     "a": 1,
+     "e": "Ciddi su kıtlığı karşısında mantıklı idari karar karneyi (kısıtlamayı) ilan etmektir: 'decretar' (kararname ile ilan etmek) bu bağlamda doğal eşdizimdir. 'dispensar o racionamento' kısıtlamadan vazgeçmek anlamına gelir ve 'Diante da escassez' ile çelişir. 'desmentir' yalanlamak, 'derrubar' devirmek, 'desfrutar' tadını çıkarmak demektir. Ölçülen beceri: neden-sonuç mantığıyla fiil seçimi.",
+     "l": 2
+    },
+    {
+     "q": "“Os novos dados corroboram a hipótese inicial dos pesquisadores.” cümlesinde “corroboram” sözcüğüne anlamca en yakın seçenek hangisidir?",
+     "o": [
+      "refutam",
+      "ignoram",
+      "adiam",
+      "reformulam",
+      "confirmam"
+     ],
+     "a": 4,
+     "e": "'Corroborar' (doğrulamak, desteklemek) akademik metinlerde verilerin bir hipotezi desteklediğini anlatır; eş anlamlısı 'confirmar' ya da 'sustentar'dır. 'refutar' çürütmek demektir ve tam zıt anlamlı olduğu için en güçlü çeldiricidir. 'ignorar' görmezden gelmek, 'adiar' ertelemek, 'reformular' yeniden biçimlendirmek demektir. Okuma parçalarında yazarın bulguya yaklaşımını anlamak için bu fiil çifti çok önemlidir.",
+     "l": 2
+    },
+    {
+     "q": "O debate ---- reforma tributária durou mais de quatro horas.",
+     "o": [
+      "a cerca da",
+      "acerca da",
+      "há cerca da",
+      "cerca da",
+      "à cerca da"
+     ],
+     "a": 1,
+     "e": "'Acerca de' (hakkında) tek sözcük olarak yazılan bir edat öbeğidir; 'reforma' dişil ve belirli olduğu için 'acerca da reforma' olur. 'a cerca de' yaklaşık uzaklık ya da miktar bildirir ('a cerca de dois quilômetros'); 'há cerca de' geçmişte yaklaşık süre bildirir ('há cerca de dez anos'). 'cerca de' tek başına 'yaklaşık' demektir. 'à cerca da' ise kuralsız bir birleşimdir. Bu üçlü yazım sınavlarda sık sorulur.",
+     "l": 3
+    },
+    {
+     "q": "“Conquanto o modelo seja útil, ele não explica todos os casos observados.” cümlesinde “conquanto” yerine hangisi anlamı bozmadan gelebilir?",
+     "o": [
+      "Porquanto",
+      "Portanto",
+      "Contanto que",
+      "Embora",
+      "Enquanto"
+     ],
+     "a": 3,
+     "e": "'Conquanto' resmî ve edebî bir taviz bağlacıdır (-se de, -e rağmen) ve subjuntivo ister; eş anlamlıları 'embora' ve 'ainda que'dir. 'Porquanto' neden bildirir (çünkü), 'Portanto' sonuç bildirir (bu yüzden), 'Contanto que' koşul bildirir (yeter ki) ve 'Enquanto' zaman ya da karşıtlık (iken) anlatır. Sesçe benzeyen bu bağlaçlar özellikle cloze sorularında birbirinin çeldiricisi olarak kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "O projeto foi ---- planejado desde o início e, por isso, fracassou.",
+     "o": [
+      "mal",
+      "mau",
+      "maus",
+      "má",
+      "males"
+     ],
+     "a": 0,
+     "e": "Ortacı ('planejado') niteleyen sözcük zarf olmalıdır: 'mal' (kötü biçimde). Karşıtı 'bem'dir: 'bem planejado / mal planejado'. 'mau', 'má' ve 'maus' sıfattır ve ismi niteler ('um mau projeto'); 'males' ise 'mal' sözcüğünün isim olarak çoğuludur (kötülükler). Pratik kontrol: yerine 'bem' gelebiliyorsa 'mal', 'bom' gelebiliyorsa 'mau' yazılır.",
+     "l": 1
+    },
+    {
+     "q": "O relatório final foi revisado ---- três especialistas independentes.",
+     "o": [
+      "para",
+      "a",
+      "de",
+      "com",
+      "por"
+     ],
+     "a": 4,
+     "e": "Edilgen yapıda eylemi yapan (agente da passiva) 'por' edatıyla verilir: 'foi revisado por três especialistas'. 'para' amaç ya da yön bildirir ve Türk adayların 'por/para' karışıklığında en çok seçtiği çeldiricidir. 'a', 'de' ve 'com' edilgen yapıda eylemi yapanı göstermez; 'com' ancak araç bildirir ('revisado com cuidado'). Belirli artikelle birleşince 'pelo, pela, pelos, pelas' olur.",
+     "l": 1
+    },
+    {
+     "q": "Inicialmente cético, o pesquisador ---- aceitar a nova teoria depois de anos de debate.",
+     "o": [
+      "deixou de",
+      "voltou a",
+      "acabou por",
+      "parou de",
+      "estava por"
+     ],
+     "a": 2,
+     "e": "'acabar por + mastar' (sonunda … etmek, -mekle sonuçlanmak) süreç sonundaki varılan noktayı anlatır ve 'inicialmente cético' (başta kuşkucu) ile 'depois de anos de debate' ifadeleriyle uyumludur. 'deixar de' ve 'parar de' bir eylemi bırakmayı anlatır, oysa araştırmacı teoriyi önceden kabul etmiyordu. 'voltar a' (yeniden yapmak) önceki bir kabulü varsayar; 'estar por' henüz yapılmamışlık bildirir. Fiil öbekleri cloze sorularında sık çıkar.",
+     "l": 3
+    },
+    {
+     "q": "A cerimônia de abertura do congresso ---- no auditório principal da universidade.",
+     "o": [
+      "será",
+      "estará",
+      "esteja",
+      "estando",
+      "é sido"
+     ],
+     "a": 0,
+     "e": "Portekizcede bir olayın (evento) gerçekleşeceği yer 'ser' ile verilir: 'A cerimônia será no auditório' (tören amfide olacak / yapılacak). 'estar' ise nesnelerin ya da kişilerin bulunduğu yeri anlatır ('o livro está na mesa'). Bu ayrım Türk adayları zorlar, çünkü Türkçede her ikisi de bulunma ekiyle verilir. 'esteja' subjuntivodur ve tetikleyici yoktur; 'estando' gerundio olup yüklem olamaz; 'é sido' kuralsızdır.",
+     "l": 3
+    },
+    {
+     "q": "---- terminado o experimento, os pesquisadores passaram à análise estatística dos dados.",
+     "o": [
+      "Sendo",
+      "Estando",
+      "Tido",
+      "Ter",
+      "Tendo"
+     ],
+     "a": 4,
+     "e": "'Tendo + particípio' (gerúndio composto) ana eylemden önce tamamlanmış bir eylemi anlatır: deney bittikten sonra araştırmacılar analize geçti. Türkçedeki '-dikten sonra' ya da '-ıp' yapısının akademik karşılığıdır. 'Sendo' ve 'Estando' edilgen ya da durum bildirir ve 'terminado o experimento' ile bu anlamı kurmaz. 'Tido' ortaçtır, 'Ter' ise edatsız mastar olarak cümle başında bu işlevi göremez ('Depois de ter terminado' olmalıdır).",
+     "l": 2
+    },
+    {
+     "q": "“Yeni yasa yürürlüğe girmeden önce halk bilgilendirilmelidir.” cümlesinin en uygun Portekizce karşılığı hangisidir?",
+     "o": [
+      "A população foi informada depois que a nova lei entrou em vigor.",
+      "A população deve ser informada antes que a nova lei entre em vigor.",
+      "A população deve informar antes que a nova lei entre em vigor.",
+      "A população deveria ser informada se a nova lei entrasse em vigor.",
+      "A nova lei entrará em vigor assim que a população for informada."
+     ],
+     "a": 1,
+     "e": "Türkçe cümlede üç öge var: zorunluluk ('-melidir' → deve), edilgen ('bilgilendirilmeli' → ser informada) ve zaman ilişkisi ('girmeden önce' → antes que + subjuntivo). Doğru seçenek üçünü de korur. 'foi informada depois que' zamanı ve ilişkiyi değiştirir; 'deve informar' edilgeni etkene çevirir; 'se ... entrasse' gerçek dışı koşul kurar; 'assim que ... for informada' sıralamayı tersine çevirip bir kural cümlesini olay anlatımına dönüştürür.",
+     "l": 2
+    },
+    {
+     "q": "“Proje, yeterli kaynak sağlanması koşuluyla gelecek yıl tamamlanacak.” cümlesinin en uygun Portekizce karşılığı hangisidir?",
+     "o": [
+      "O projeto será concluído no próximo ano, mesmo que não sejam garantidos recursos suficientes.",
+      "O projeto seria concluído no próximo ano se fossem garantidos recursos suficientes.",
+      "O projeto será concluído no próximo ano, desde que sejam garantidos recursos suficientes.",
+      "O projeto foi concluído no ano passado porque foram garantidos recursos suficientes.",
+      "O projeto será concluído no próximo ano, a menos que sejam garantidos recursos suficientes."
+     ],
+     "a": 2,
+     "e": "'… koşuluyla' bir ön koşul bildirir ve Portekizcede 'desde que + subjuntivo' (ya da 'contanto que') ile verilir; gelecek zaman 'será concluído' ile korunur. 'mesmo que não' koşulu tavize çevirir; 'a menos que' koşulu tersine çevirir (sağlanmazsa); 'seria ... se fossem' gerçekleşmesi zayıf, varsayımsal bir koşul kurar; 'foi concluído ... porque' zamanı geçmişe alıp neden ilişkisi kurar. Kontrol sırası: bağlaç ilişkisi, zaman, olumsuzluk.",
+     "l": 3
+    },
+    {
+     "q": "“Caso não haja consenso, a votação será adiada para a próxima sessão.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Uzlaşma sağlandığı için oylama bir sonraki oturuma ertelendi.",
+      "Uzlaşma sağlansa bile oylama bir sonraki oturuma ertelenecek.",
+      "Oylama ertelenmezse bir sonraki oturumda uzlaşma sağlanacak.",
+      "Uzlaşma sağlanmazsa oylama bir sonraki oturuma ertelenecek.",
+      "Uzlaşma sağlanınca oylama bir sonraki oturumda yapılacak."
+     ],
+     "a": 3,
+     "e": "'Caso + presente do subjuntivo' gelecekteki olası bir koşulu anlatır: 'uzlaşma olmazsa / olmadığı takdirde'. 'será adiada' gelecek zaman edilgen yapıdır: 'ertelenecek'. 'sağlandığı için' koşulu nedene çevirir ve zamanı geçmişe alır; 'sağlansa bile' taviz kurar; 'sağlanınca' olumsuzluğu siler; 'ertelenmezse' seçeneği koşul ile sonucun yerini değiştirir. Çeviride önce bağlacın türünü belirleyin.",
+     "l": 1
+    },
+    {
+     "q": "“Por mais que se esforçasse, o atleta não conseguia superar o próprio recorde.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sporcu kendi rekorunu geçmek için hiç çaba göstermiyordu.",
+      "Sporcu çok çabaladığı için kendi rekorunu geçmeyi başardı.",
+      "Ne kadar çabalasa da sporcu kendi rekorunu geçemiyordu.",
+      "Sporcu daha fazla çabalasaydı kendi rekorunu geçebilirdi.",
+      "Sporcu, kendi rekorunu geçince çabalamayı bıraktı."
+     ],
+     "a": 2,
+     "e": "'Por mais que + subjuntivo' (ne kadar … -se de) taviz bildirir: çabaya rağmen başarısızlık. Ana cümledeki 'não conseguia' (imperfeito) süregelen bir durum olduğundan 'geçemiyordu' doğru zamandır. 'çabaladığı için başardı' tavizi nedene çevirip sonucu tersine döndürür; 'çabalasaydı ... geçebilirdi' gerçek dışı koşul kurar; 'hiç çaba göstermiyordu' anlamı bozar; 'rekorunu geçince' seçeneği olmayan bir başarıyı ekler.",
+     "l": 2
+    },
+    {
+     "q": "“Ne kadar erken başlarsak sonuç o kadar iyi olur.” cümlesinin en uygun Portekizce karşılığı hangisidir?",
+     "o": [
+      "Quanto antes começarmos, melhor será o resultado.",
+      "Quanto antes começamos, melhor foi o resultado.",
+      "Começamos cedo porque o resultado é melhor.",
+      "Se tivéssemos começado antes, o resultado seria melhor.",
+      "Assim que começarmos, o resultado será o melhor."
+     ],
+     "a": 0,
+     "e": "Türkçedeki 'ne kadar … -sa o kadar …' orantı yapısı Portekizcede 'quanto + karşılaştırma …, karşılaştırma …' ile kurulur. Gelecekteki bir koşul olduğu için 'quanto antes' futuro do subjuntivo alır: 'começarmos'. 'começamos ... foi' geçmişteki tek bir olaya bağlar; 'porque' neden ilişkisi kurar; 'se tivéssemos começado' geçmişe dönük pişmanlık anlatır; 'assim que' orantıyı yok edip zaman ilişkisine çevirir.",
+     "l": 3
+    },
+    {
+     "q": "Na véspera do feriado, ---- muitas pessoas na fila do banco.",
+     "o": [
+      "haviam",
+      "houveram",
+      "hão",
+      "havia",
+      "haverão"
+     ],
+     "a": 3,
+     "e": "Varoluş anlamındaki 'haver' (var olmak) kişisiz bir fiildir ve özne alması mümkün olmadığından her zaman tekil kalır: 'havia muitas pessoas'. 'haviam' ve 'houveram' çoğul ismi özne sanan adayın yaptığı uyum hatasıdır; bu hata Portekizce anadili konuşanlarda da yaygındır ve sınavın sevdiği tuzaktır. 'hão' ve 'haverão' da aynı nedenle yanlıştır. Not: 'haver' yardımcı fiil olduğunda çekimlenir ('eles haviam saído').",
+     "l": 3
+    },
+    {
+     "q": "---- dois anos que não visito meus avós no interior.",
+     "o": [
+      "Fazem",
+      "Faz",
+      "Fizeram",
+      "Façam",
+      "Farão"
+     ],
+     "a": 1,
+     "e": "Geçen süreyi bildiren 'fazer' kişisiz kullanılır ve her zaman tekil kalır: 'Faz dois anos que ...' (… iki yıl oldu). 'Fazem dois anos' çoğul sayıyı özne sanan yaygın bir uyum hatasıdır. 'Fizeram' ve 'Farão' hem uyum hem zaman hatasıdır; 'Façam' subjuntivodur ve tetikleyici yoktur. Aynı anlam 'Há dois anos que ...' ile de verilebilir; 'haver' de bu kullanımda tekil kalır.",
+     "l": 1
+    },
+    {
+     "q": "Oxalá ---- bom tempo no dia da cerimônia ao ar livre!",
+     "o": [
+      "faz",
+      "fará",
+      "fazia",
+      "fez",
+      "faça"
+     ],
+     "a": 4,
+     "e": "'Oxalá' (inşallah, keşke) dilek bildiren bir sözcüktür ve fiili subjuntivoya sokar. Gerçekleşmesi mümkün bir gelecek dileği için presente do subjuntivo kullanılır: 'Oxalá faça bom tempo'. Hava durumu bildiren 'fazer' kişisiz ve tekildir. 'faz', 'fará', 'fazia' ve 'fez' bildirme kipidir. Gerçekleşmesi zor ya da geçmişe dönük dilekte imperfeito do subjuntivo gelir ('Oxalá fizesse').",
+     "l": 1
+    },
+    {
+     "q": "Mesmo que o investimento inicial ---- alto, vale a pena modernizar os laboratórios.",
+     "o": [
+      "é",
+      "seja",
+      "será",
+      "fosse",
+      "sendo"
+     ],
+     "a": 1,
+     "e": "'Mesmo que' (… olsa bile) taviz bağlacıdır ve subjuntivo ister. Ana fiil 'vale a pena' şimdiki zamanda olduğundan zaman uyumu presente do subjuntivo gerektirir: 'seja'. 'fosse' de subjuntivodur, ama geçmiş ya da condicional ana fiille ('valeria a pena') eşleşir; bu nedenle en güçlü çeldiricidir. 'é' ve 'será' bildirme kipidir; 'sendo' gerundio olup bağlaçtan sonra kullanılamaz.",
+     "l": 1
+    },
+    {
+     "q": "Os pais querem que os filhos ---- a escola com bons hábitos de leitura.",
+     "o": [
+      "terminarem",
+      "terminam",
+      "terminaram",
+      "terminem",
+      "terminando"
+     ],
+     "a": 3,
+     "e": "'querer que' istek fiilidir ve ana fiil şimdiki zamanda olduğu için yan cümlede presente do subjuntivo gelir: 'querem que os filhos terminem'. 'terminarem' çekimli mastar ya da futuro do subjuntivo biçimidir; 'que' bağlacından sonra çekimli mastar gelmez ve 'querer que' futuro do subjuntivo almaz. 'terminam' bildirme kipi, 'terminaram' geçmiş zaman, 'terminando' gerundiodur. Ölçülen beceri: farklı özneli istek cümlesinde kip seçimi.",
+     "l": 1
     }
    ]
   },
@@ -1019,6 +1890,877 @@
      ],
      "a": 4,
      "e": "Metin, verimliliğin işin türüne göre değiştiğini ve bireysel işlerin uzaktan çalışmadan yararlandığını söyler; bu nedenle 'tüm etkinliklerde verimlilik düştü' genellemesi metinle çelişir ve doğru cevaptır. Yöneticilerin endişesi, ortak yaratıcı işlerin zarar görmesi, hibrit modele geçiş ve ilk çalışmaların karmaşık tablosu metinde açıkça yer alır. 'NÃO' içeren sorularda her seçeneği metinde işaretleyerek eleyin; 'todos, sempre, nunca' gibi mutlak ifadeler ipucudur.",
+     "l": 3
+    },
+    {
+     "q": "A poluição por microplásticos tornou-se uma das principais preocupações dos oceanógrafos. Essas partículas, com tamanho inferior a cinco milímetros, [1] tanto da degradação de embalagens quanto da lavagem de tecidos sintéticos em máquinas domésticas. [2] sejam invisíveis a olho nu, elas já foram encontradas em peixes, no sal de cozinha e até na água engarrafada. Os efeitos sobre a saúde humana ainda [3] de comprovação definitiva, mas experimentos em laboratório sugerem que as partículas podem transportar substâncias tóxicas. [4], vários países passaram a proibir microesferas plásticas em cosméticos. Especialistas alertam, contudo, que medidas isoladas terão pouco efeito se não [5] acompanhadas de mudanças nos padrões de consumo.\n\nQual alternativa preenche corretamente a lacuna [1]?",
+     "o": [
+      "desistem",
+      "resultam",
+      "carecem",
+      "se abstêm",
+      "convêm"
+     ],
+     "a": 1,
+     "e": "Boşluktan sonra 'tanto da degradação ... quanto da lavagem' geliyor: parçacıkların neyin sonucunda oluştuğu anlatılıyor. 'resultar de' (-den kaynaklanmak) bu anlamı ve 'de' edatını birlikte karşılar. 'desistir de' vazgeçmek, 'carecer de' -den yoksun olmak, 'abster-se de' kaçınmak demektir; 'de' edatını alsalar da anlam kurmazlar. 'convir' (uygun olmak) ise bu edatla kalıp oluşturmaz. Sözcük boşluğu: önce edat, sonra anlam.",
+     "l": 1
+    },
+    {
+     "q": "A poluição por microplásticos tornou-se uma das principais preocupações dos oceanógrafos. Essas partículas, com tamanho inferior a cinco milímetros, [1] tanto da degradação de embalagens quanto da lavagem de tecidos sintéticos em máquinas domésticas. [2] sejam invisíveis a olho nu, elas já foram encontradas em peixes, no sal de cozinha e até na água engarrafada. Os efeitos sobre a saúde humana ainda [3] de comprovação definitiva, mas experimentos em laboratório sugerem que as partículas podem transportar substâncias tóxicas. [4], vários países passaram a proibir microesferas plásticas em cosméticos. Especialistas alertam, contudo, que medidas isoladas terão pouco efeito se não [5] acompanhadas de mudanças nos padrões de consumo.\n\nQual alternativa preenche corretamente a lacuna [2]?",
+     "o": [
+      "Porque",
+      "Já que",
+      "Assim que",
+      "Como",
+      "Embora"
+     ],
+     "a": 4,
+     "e": "Boşluktan sonraki fiil 'sejam' subjuntivodur; bu, bağlacın subjuntivo isteyen bir bağlaç olması gerektiğini gösterir. Anlam da tavizdir: çıplak gözle görünmeseler BİLE balıkta, tuzda ve suda bulundular. 'Embora' hem anlamı hem kipi karşılar. 'Porque', 'Já que' ve 'Como' neden bildirir ve bildirme kipi alır; 'Assim que' zaman bildirir. Cloze'da yapı ipucu (fiilin kipi) seçenekleri hızla eler.",
+     "l": 2
+    },
+    {
+     "q": "A poluição por microplásticos tornou-se uma das principais preocupações dos oceanógrafos. Essas partículas, com tamanho inferior a cinco milímetros, [1] tanto da degradação de embalagens quanto da lavagem de tecidos sintéticos em máquinas domésticas. [2] sejam invisíveis a olho nu, elas já foram encontradas em peixes, no sal de cozinha e até na água engarrafada. Os efeitos sobre a saúde humana ainda [3] de comprovação definitiva, mas experimentos em laboratório sugerem que as partículas podem transportar substâncias tóxicas. [4], vários países passaram a proibir microesferas plásticas em cosméticos. Especialistas alertam, contudo, que medidas isoladas terão pouco efeito se não [5] acompanhadas de mudanças nos padrões de consumo.\n\nQual alternativa preenche corretamente a lacuna [3]?",
+     "o": [
+      "decorrem",
+      "carecem",
+      "gozam",
+      "tratam",
+      "abusam"
+     ],
+     "a": 1,
+     "e": "Cümlenin devamı 'mas experimentos ... sugerem' (ama deneyler … gösteriyor) bir karşıtlık kurar: insan sağlığına etkiler henüz kesin olarak kanıtlanmamıştır. 'carecer de comprovação' (kanıttan yoksun olmak) bu anlamı verir. 'gozar de' (-e sahip olmak, -den yararlanmak) anlamı tersine çevirir ve 'mas' ile çelişir. 'decorrer de' (-den kaynaklanmak), 'tratar de' (ele almak) ve 'abusar de' (kötüye kullanmak) 'comprovação' ile anlamlı bir öbek kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "A poluição por microplásticos tornou-se uma das principais preocupações dos oceanógrafos. Essas partículas, com tamanho inferior a cinco milímetros, [1] tanto da degradação de embalagens quanto da lavagem de tecidos sintéticos em máquinas domésticas. [2] sejam invisíveis a olho nu, elas já foram encontradas em peixes, no sal de cozinha e até na água engarrafada. Os efeitos sobre a saúde humana ainda [3] de comprovação definitiva, mas experimentos em laboratório sugerem que as partículas podem transportar substâncias tóxicas. [4], vários países passaram a proibir microesferas plásticas em cosméticos. Especialistas alertam, contudo, que medidas isoladas terão pouco efeito se não [5] acompanhadas de mudanças nos padrões de consumo.\n\nQual alternativa preenche corretamente a lacuna [4]?",
+     "o": [
+      "Em contrapartida",
+      "Apesar disso",
+      "Ou seja",
+      "Por precaução",
+      "Pelo contrário"
+     ],
+     "a": 3,
+     "e": "Önceki cümle parçacıkların zehirli maddeler taşıyabileceğini söylüyor; ardından ülkelerin kozmetikte mikro boncukları yasaklaması bu riske karşı alınmış bir önlemdir. 'Por precaução' (ihtiyaten, önlem olarak) bu sonuç-önlem ilişkisini kurar. 'Apesar disso' ve 'Em contrapartida' zıtlık bildirir, oysa yasak riskle çelişmez. 'Ou seja' yeniden ifade, 'Pelo contrário' tam karşıtlık bildirir. Bağlaç boşluğunda iki cümle arasındaki ilişkiyi adlandırın.",
+     "l": 2
+    },
+    {
+     "q": "A poluição por microplásticos tornou-se uma das principais preocupações dos oceanógrafos. Essas partículas, com tamanho inferior a cinco milímetros, [1] tanto da degradação de embalagens quanto da lavagem de tecidos sintéticos em máquinas domésticas. [2] sejam invisíveis a olho nu, elas já foram encontradas em peixes, no sal de cozinha e até na água engarrafada. Os efeitos sobre a saúde humana ainda [3] de comprovação definitiva, mas experimentos em laboratório sugerem que as partículas podem transportar substâncias tóxicas. [4], vários países passaram a proibir microesferas plásticas em cosméticos. Especialistas alertam, contudo, que medidas isoladas terão pouco efeito se não [5] acompanhadas de mudanças nos padrões de consumo.\n\nQual alternativa preenche corretamente a lacuna [5]?",
+     "o": [
+      "forem",
+      "são",
+      "sejam",
+      "fossem",
+      "foram"
+     ],
+     "a": 0,
+     "e": "Ana cümlede 'terão' (gelecek zaman) var; gelecekte olası bir koşul 'se + futuro do subjuntivo' ile kurulur: 'se não forem acompanhadas'. 'sejam' presente do subjuntivodur ve 'se' bağlacından sonra kullanılmaz; 'fossem' gerçek dışı koşulda condicional ile ('teriam') eşleşir. 'são' ve 'foram' bildirme kipidir. Cloze'da koşul boşluğu: önce ana cümlenin zamanına bakın, sonra 'se'nin alacağı biçimi seçin.",
+     "l": 2
+    },
+    {
+     "q": "A telemedicina, [1] até pouco tempo era vista com desconfiança por muitos médicos, consolidou-se durante a pandemia. Consultas por vídeo permitiram que pacientes de áreas remotas [2] atendimento especializado sem precisar viajar centenas de quilômetros. Os benefícios, no entanto, não se distribuem de forma igual: [3] boa parte da população rural não tem acesso a internet de qualidade, os mais necessitados continuam excluídos. Além disso, certos exames exigem contato físico e não podem ser feitos diante de uma tela. Por esse motivo, os especialistas defendem um modelo [4] o atendimento remoto complemente, e não substitua, a consulta presencial. A expansão do serviço dependerá, sobretudo, de investimentos capazes de [5] a infraestrutura digital do interior.\n\nQual alternativa preenche corretamente a lacuna [1]?",
+     "o": [
+      "cuja",
+      "onde",
+      "quem",
+      "cujo",
+      "que"
+     ],
+     "a": 4,
+     "e": "Boşluk, 'A telemedicina'yı açıklayan tanımlamayan ilgi cümlesinin başıdır ve ilgi cümlesinde özne görevindedir (telemedicina … era vista). Bu yüzden 'que' gelir. 'cuja' ve 'cujo' iyelik bildirir ve ardından sahip olunan bir isim ister; burada isim yok. 'onde' yer bildirir; 'quem' ise yalnızca kişiler için kullanılır; 'telemedicina' bir kişi değildir.",
+     "l": 1
+    },
+    {
+     "q": "A telemedicina, [1] até pouco tempo era vista com desconfiança por muitos médicos, consolidou-se durante a pandemia. Consultas por vídeo permitiram que pacientes de áreas remotas [2] atendimento especializado sem precisar viajar centenas de quilômetros. Os benefícios, no entanto, não se distribuem de forma igual: [3] boa parte da população rural não tem acesso a internet de qualidade, os mais necessitados continuam excluídos. Além disso, certos exames exigem contato físico e não podem ser feitos diante de uma tela. Por esse motivo, os especialistas defendem um modelo [4] o atendimento remoto complemente, e não substitua, a consulta presencial. A expansão do serviço dependerá, sobretudo, de investimentos capazes de [5] a infraestrutura digital do interior.\n\nQual alternativa preenche corretamente a lacuna [2]?",
+     "o": [
+      "recebem",
+      "receberão",
+      "recebessem",
+      "recebam",
+      "recebendo"
+     ],
+     "a": 2,
+     "e": "'permitir que' yan cümlede subjuntivo ister. Ana fiil 'permitiram' pretérito perfeito olduğundan zaman uyumu gereği imperfeito do subjuntivo gelir: 'recebessem'. 'recebam' de subjuntivodur ama şimdiki ya da gelecek ana fiille ('permitem que recebam') eşleşir; bu yüzden en güçlü çeldiricidir. 'recebem' ve 'receberão' bildirme kipi, 'recebendo' gerundiodur. Kural: geçmiş ana fiil + que → imperfeito do subjuntivo.",
+     "l": 2
+    },
+    {
+     "q": "A telemedicina, [1] até pouco tempo era vista com desconfiança por muitos médicos, consolidou-se durante a pandemia. Consultas por vídeo permitiram que pacientes de áreas remotas [2] atendimento especializado sem precisar viajar centenas de quilômetros. Os benefícios, no entanto, não se distribuem de forma igual: [3] boa parte da população rural não tem acesso a internet de qualidade, os mais necessitados continuam excluídos. Além disso, certos exames exigem contato físico e não podem ser feitos diante de uma tela. Por esse motivo, os especialistas defendem um modelo [4] o atendimento remoto complemente, e não substitua, a consulta presencial. A expansão do serviço dependerá, sobretudo, de investimentos capazes de [5] a infraestrutura digital do interior.\n\nQual alternativa preenche corretamente a lacuna [3]?",
+     "o": [
+      "como",
+      "embora",
+      "mesmo que",
+      "a não ser que",
+      "para que"
+     ],
+     "a": 0,
+     "e": "Boşluklu yan cümle, ihtiyaç sahiplerinin neden dışarıda kaldığını açıklar: kırsal nüfusun büyük kısmının iyi internete erişimi olmadığı İÇİN. Cümle başında neden bildiren bağlaç 'como'dur ve fiil bildirme kipindedir ('não tem'). 'embora' ve 'mesmo que' taviz, 'a não ser que' koşul, 'para que' amaç bildirir; dördü de subjuntivo ister ve 'tem' ile uyuşmaz. İki ipucu birlikte çalışır: anlam ilişkisi ve fiilin kipi.",
+     "l": 2
+    },
+    {
+     "q": "A telemedicina, [1] até pouco tempo era vista com desconfiança por muitos médicos, consolidou-se durante a pandemia. Consultas por vídeo permitiram que pacientes de áreas remotas [2] atendimento especializado sem precisar viajar centenas de quilômetros. Os benefícios, no entanto, não se distribuem de forma igual: [3] boa parte da população rural não tem acesso a internet de qualidade, os mais necessitados continuam excluídos. Além disso, certos exames exigem contato físico e não podem ser feitos diante de uma tela. Por esse motivo, os especialistas defendem um modelo [4] o atendimento remoto complemente, e não substitua, a consulta presencial. A expansão do serviço dependerá, sobretudo, de investimentos capazes de [5] a infraestrutura digital do interior.\n\nQual alternativa preenche corretamente a lacuna [4]?",
+     "o": [
+      "cujo",
+      "que",
+      "o qual",
+      "aonde",
+      "em que"
+     ],
+     "a": 4,
+     "e": "İlgi cümlesi 'um modelo'ya bağlanır ve anlamı 'uzaktan hizmetin yüz yüze muayeneyi tamamladığı bir model'dir; yani modelin İÇİNDE. Bu ilişki edatlı ilgi zamiri ister: 'em que' (ya da 'no qual'). Yalın 'que' ve 'o qual' edatı düşürür ve yazılı normda yanlıştır. 'cujo' iyelik bildirir ve ardından isim ister; 'aonde' yalnız yön bildiren fiillerle kullanılır. Ayrıca 'complemente' subjuntivosu, modelin henüz istenen bir durum olduğunu gösterir.",
+     "l": 3
+    },
+    {
+     "q": "A telemedicina, [1] até pouco tempo era vista com desconfiança por muitos médicos, consolidou-se durante a pandemia. Consultas por vídeo permitiram que pacientes de áreas remotas [2] atendimento especializado sem precisar viajar centenas de quilômetros. Os benefícios, no entanto, não se distribuem de forma igual: [3] boa parte da população rural não tem acesso a internet de qualidade, os mais necessitados continuam excluídos. Além disso, certos exames exigem contato físico e não podem ser feitos diante de uma tela. Por esse motivo, os especialistas defendem um modelo [4] o atendimento remoto complemente, e não substitua, a consulta presencial. A expansão do serviço dependerá, sobretudo, de investimentos capazes de [5] a infraestrutura digital do interior.\n\nQual alternativa preenche corretamente a lacuna [5]?",
+     "o": [
+      "dispensar",
+      "ampliar",
+      "esgotar",
+      "omitir",
+      "adiar"
+     ],
+     "a": 1,
+     "e": "Hizmetin yayılması, iç bölgelerdeki dijital altyapıyı geliştirecek yatırımlara bağlıdır: 'ampliar a infraestrutura' (altyapıyı genişletmek). 'dispensar' gerek duymamak, 'esgotar' tüketmek, 'omitir' atlamak, 'adiar' ertelemek demektir; hepsi metnin ana fikrine (erişim eksikliği bir sorundur) ters düşer. Sözcük boşluğunda paragrafın yönünü (sorun → çözüm) belirlemek doğru fiili hemen gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Visto que a demanda por energia elétrica continua crescendo, ----.",
+     "o": [
+      "embora o consumo tenha diminuído nos últimos anos",
+      "a menos que a população reduza o consumo",
+      "o governo planeja ampliar as usinas solares",
+      "as usinas antigas foram fechadas por excesso de energia",
+      "o preço da eletricidade caiu pela metade de repente"
+     ],
+     "a": 2,
+     "e": "'Visto que' (… olduğuna göre, … -dığı için) neden bildirir; ikinci kısım artan talebin mantıklı sonucunu vermelidir: hükümet güneş santrallerini genişletmeyi planlıyor. 'embora ...' ve 'a menos que ...' yan cümledir ve cümleyi tamamlamaz; ayrıca biri artan talebe zıt bir bilgi verir. Enerji fazlası yüzünden santral kapatılması ve fiyatların yarıya düşmesi artan talebin sonucu olamaz.",
+     "l": 1
+    },
+    {
+     "q": "----, a reunião do conselho foi transferida para a próxima semana.",
+     "o": [
+      "Assim que a reunião terminar",
+      "Para que a reunião pudesse ser concluída hoje",
+      "Desde que os diretores concordem",
+      "Como vários diretores estavam viajando",
+      "Caso nenhum diretor viaje"
+     ],
+     "a": 3,
+     "e": "Ana cümle geçmişte gerçekleşmiş bir ertelemeyi anlatır; başına bunun nedenini veren, zamanca uyumlu bir yan cümle gelmelidir: 'Como vários diretores estavam viajando' (birçok yönetici seyahatte olduğu için). 'Assim que ... terminar', 'Desde que ... concordem' ve 'Caso ... viaje' gelecek ya da koşul bildirir ve geçmiş ana fiille uyuşmaz. 'Para que a reunião pudesse ser concluída hoje' amacı ertelemeyle çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Tivesse o governo agido mais cedo, ----.",
+     "o": [
+      "a crise hídrica foi evitada a tempo",
+      "a crise hídrica será evitada em breve",
+      "a crise hídrica teria sido evitada",
+      "o governo agiu assim que a crise começou",
+      "embora a crise tenha sido grave"
+     ],
+     "a": 2,
+     "e": "'Tivesse o governo agido' bağlaçsız, devrik bir şart yapısıdır ve 'Se o governo tivesse agido' (hükümet daha erken harekete geçseydi) anlamına gelir. Geçmişte gerçekleşmemiş koşulun sonucu 'teria + particípio' ile verilir: 'teria sido evitada'. 'foi evitada' gerçekleşmiş bir olayı, 'será evitada' geleceği anlatır; 'o governo agiu ...' koşulla çelişir; 'embora ...' ana cümle kurmaz. Devrik şart C1 düzeyinde sık sorulur.",
+     "l": 3
+    },
+    {
+     "q": "À medida que a população envelhece, ----.",
+     "o": [
+      "aumentam os gastos com saúde e previdência",
+      "os gastos com saúde caíram em 2010",
+      "para que os idosos vivam mais tempo",
+      "a natalidade aumentou no século passado",
+      "embora os jovens ainda sejam a maioria da população"
+     ],
+     "a": 0,
+     "e": "'À medida que' (-dikçe) iki sürecin birlikte, orantılı değiştiğini anlatır ve ikinci kısım da süregelen bir değişim bildirmelidir: nüfus yaşlandıkça sağlık ve emeklilik harcamaları artar. '2010'da düştü' ve 'geçen yüzyılda arttı' tek seferlik, geçmişte kalmış olaylardır ve orantı kurmaz. 'para que ...' ve 'embora ...' yan cümledir ve ana cümle yerine geçemez. Orantı bağlacından sonra şimdiki zamanlı bir değişim arayın.",
+     "l": 2
+    },
+    {
+     "q": "O novo medicamento só será liberado para venda ----.",
+     "o": [
+      "porque os testes clínicos comprovaram sua ineficácia",
+      "embora os testes clínicos ainda estejam em andamento no exterior",
+      "assim que os testes clínicos foram concluídos",
+      "depois que os testes clínicos comprovarem sua segurança",
+      "a menos que os testes clínicos comprovem sua segurança"
+     ],
+     "a": 3,
+     "e": "'só será liberado' (ancak … satışa çıkacak) bir ön koşul ister: klinik testler güvenliğini kanıtladıktan sonra. 'depois que + futuro do subjuntivo' gelecek zamanla uyumludur. 'a menos que' koşulu tersine çevirir (kanıtlamazsa) ve en güçlü çeldiricidir; 'ineficácia' satış iznini mantıksız kılar; 'assim que ... foram' geçmiş zamanda olduğu için uyumsuzdur; 'embora' seçeneği 'só' ile kurulan koşul anlamını bozar.",
+     "l": 3
+    },
+    {
+     "q": "Os resultados do experimento foram tão surpreendentes ----.",
+     "o": [
+      "como os pesquisadores esperavam desde o início do projeto",
+      "que os pesquisadores decidiram repeti-lo",
+      "para que os pesquisadores o repitam",
+      "porque o experimento foi repetido",
+      "quanto mais os dados aumentavam"
+     ],
+     "a": 1,
+     "e": "'tão + sıfat + que' (o kadar … ki) sonuç bildiren bir yapıdır: sonuçlar o kadar şaşırtıcıydı ki araştırmacılar deneyi tekrarlamaya karar verdi. 'tão ... como' karşılaştırma yapar, ama 'beklendiği kadar şaşırtıcı' çelişkili bir anlam verir. 'para que ... repitam' hem zaman hem anlam bakımından uyumsuzdur; 'porque' sonucu nedene çevirir; 'quanto mais' ikinci bir karşılaştırma ögesi ister.",
+     "l": 1
+    },
+    {
+     "q": "Ainda que a vacina esteja disponível gratuitamente nos postos de saúde, ----.",
+     "o": [
+      "toda a população já foi vacinada",
+      "por isso a procura aumentou muito",
+      "caso a população decida se vacinar",
+      "o governo a distribui sem nenhum custo para os cidadãos",
+      "parte da população resiste em se vacinar"
+     ],
+     "a": 4,
+     "e": "'Ainda que' (… -se de, … olmasına rağmen) taviz bildirir; ikinci kısım ücretsiz aşıya rağmen beklenmeyen bir durumu anlatmalıdır: nüfusun bir kısmı aşı olmaya direniyor. 'toda a população já foi vacinada' ve 'a procura aumentou' ücretsizliğin beklenen sonucudur ve zıtlık kurmaz; 'por isso' ayrıca taviz bağlacıyla çelişir. 'caso ...' tamamlanmamış bir yan cümledir; 'sem nenhum custo' aynı bilgiyi tekrar eder.",
+     "l": 1
+    },
+    {
+     "q": "----, os índices de leitura entre os jovens continuam baixos.",
+     "o": [
+      "Graças aos programas de incentivo nas escolas",
+      "Apesar dos programas de incentivo nas escolas",
+      "Como os jovens leem cada vez mais",
+      "Para que os jovens leiam mais livros",
+      "Desde que as escolas fechem as bibliotecas"
+     ],
+     "a": 1,
+     "e": "Ana cümle olumsuz bir durumu ('continuam baixos': düşük kalmaya devam ediyor) bildirir; 'continuar' fiili beklentiye ters bir süreklilik ima eder. Bu yüzden başa bir çabaya RAĞMEN anlamı gelir: 'Apesar dos programas de incentivo'. 'Graças a' olumlu neden bildirir ve düşük oranla çelişir; 'Como os jovens leem cada vez mais' sonuçla çelişir; 'Para que ...' amacı sonuçla bağdaşmaz; 'Desde que ... fechem' zamanca uyumsuz bir koşuldur.",
+     "l": 2
+    },
+    {
+     "q": "A empresa contratou mais vinte engenheiros ----.",
+     "o": [
+      "apesar de precisar urgentemente de engenheiros",
+      "a menos que o produto fosse lançado",
+      "à medida que demitia toda a equipe técnica da fábrica",
+      "a fim de acelerar o desenvolvimento do novo produto",
+      "embora quisesse acelerar o projeto"
+     ],
+     "a": 3,
+     "e": "Yirmi mühendis daha işe almanın en mantıklı açıklaması bir amaçtır: 'a fim de' (… amacıyla) yeni ürünün geliştirilmesini hızlandırmak için. 'apesar de precisar' ihtiyaçla işe alma arasına anlamsız bir taviz koyar; 'embora quisesse acelerar' de aynı hatayı yapar. 'à medida que demitia toda a equipe técnica' çelişkili bir orantı kurar; 'a menos que' koşulu işe almayla mantıklı bir ilişki kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "Caso os sintomas persistam por mais de três dias, ----.",
+     "o": [
+      "o paciente deverá procurar um médico",
+      "o paciente procurou um médico ontem",
+      "o paciente teria procurado um médico",
+      "o médico disse que os sintomas sumiram",
+      "embora o paciente não precise de tratamento"
+     ],
+     "a": 0,
+     "e": "'Caso + presente do subjuntivo' gelecekte olası bir koşulu anlatır; ana cümle de gelecek ya da gereklilik bildirmelidir: 'deverá procurar um médico' (doktora başvurmalıdır). 'procurou ... ontem' geçmiş zamandır ve koşulla uyuşmaz; 'teria procurado' gerçek dışı geçmiş koşulun sonucudur; 'sintomas sumiram' koşulla çelişir; 'embora ...' ana cümle kurmaz. Koşul cümlesinde ana cümlenin zamanını yan cümleyle eşleştirin.",
+     "l": 1
+    },
+    {
+     "q": "Mal os resultados das eleições foram anunciados, ----.",
+     "o": [
+      "os mercados reagirão quando forem divulgados",
+      "embora ninguém soubesse ainda o resultado",
+      "os eleitores ainda aguardavam a contagem dos votos",
+      "caso os candidatos aceitem a derrota",
+      "os mercados financeiros reagiram com forte alta"
+     ],
+     "a": 4,
+     "e": "'Mal' zaman bağlacı olarak kullanıldığında '… -ır -maz' anlamına gelir: sonuçlar açıklanır açıklanmaz piyasalar sert yükselişle tepki verdi. İkinci kısım geçmiş zamanda, hemen ardından gelen bir olay olmalıdır. 'reagirão quando forem divulgados' zamanı geleceğe kaydırır; 'ninguém soubesse o resultado' ve 'aguardavam a contagem' sonuçların açıklanmış olmasıyla çelişir; 'caso ...' tamamlanmamış bir koşul cümlesidir.",
+     "l": 2
+    },
+    {
+     "q": "Por mais que os modelos climáticos tenham se aprimorado, ----.",
+     "o": [
+      "as previsões tornaram-se totalmente confiáveis",
+      "graças a eles, toda incerteza desapareceu",
+      "ainda há incerteza sobre o comportamento das nuvens",
+      "se os cientistas tivessem mais dados",
+      "à medida que os computadores ficam mais rápidos e mais baratos"
+     ],
+     "a": 2,
+     "e": "'Por mais que' (ne kadar … -se de) taviz bildirir; ikinci kısım iyileşmeye RAĞMEN süren bir sınırlılığı anlatmalıdır: bulutların davranışı konusunda hâlâ belirsizlik var. 'totalmente confiáveis' ve 'toda incerteza desapareceu' iyileşmenin beklenen sonucunu abartarak verir, zıtlık yoktur. 'se os cientistas tivessem ...' ve 'à medida que ...' yan cümledir ve ana cümle yerine geçemez. Taviz yapısında mutlak ifadeler çoğunlukla çeldiricidir.",
+     "l": 3
+    },
+    {
+     "q": "Qual alternativa completa o diálogo?\n\n— Ouvi dizer que você vai fazer mestrado em Portugal.\n— ----\n— Que ótimo! E quando começam as aulas?",
+     "o": [
+      "É verdade, fui aceito por uma universidade de Lisboa.",
+      "Não, desisti da ideia porque não consegui a bolsa.",
+      "Eu morei em Portugal quando era criança, com meus avós.",
+      "As aulas começaram na semana passada.",
+      "Portugal tem um clima bem agradável no outono."
+     ],
+     "a": 0,
+     "e": "Üçüncü replik ('Que ótimo! Dersler ne zaman başlıyor?') haberin doğrulandığını ve henüz derslerin başlamadığını gösterir. Bu yüzden boşluğa kabul haberini doğrulayan bir cevap gelir. 'desisti da ideia' sevinç tepkisiyle çelişir; 'As aulas começaram' sonraki soruyu anlamsız kılar; çocuklukta yaşamak ve iklim, yüksek lisans sorusuna cevap vermez. Diyalogda boşluğu iki yönlü kontrol edin.",
+     "l": 1
+    },
+    {
+     "q": "Qual alternativa completa o diálogo?\n\n— Com licença, o senhor poderia me dizer onde fica o setor de periódicos?\n— ----\n— Obrigado. E é permitido tirar fotocópias lá?",
+     "o": [
+      "Infelizmente, esta biblioteca não tem periódicos.",
+      "Os periódicos são publicados todo mês.",
+      "Sim, as fotocópias são permitidas em todo o prédio.",
+      "Eu também estou procurando esse setor.",
+      "Claro, fica no segundo andar, ao lado da sala de leitura."
+     ],
+     "a": 4,
+     "e": "İlk replik bir yer soruyor; üçüncü replikteki 'Obrigado' ve 'lá' (orada) sorunun yanıtlandığını ve bir yer tarif edildiğini gösterir. Bu yüzden boşluğa yeri tarif eden cevap gelir. 'não tem periódicos' 'lá' göndermesini boşa çıkarır; fotokopi bilgisi henüz sorulmamış bir soruyu yanıtlar; yayın sıklığı soruyla ilgisizdir; 'Eu também estou procurando' teşekkürü anlamsız kılar.",
+     "l": 1
+    },
+    {
+     "q": "Qual alternativa completa o diálogo?\n\n— Os resultados da pesquisa de satisfação já saíram?\n— Saíram, mas não são nada animadores.\n— ----\n— Principalmente o tempo de espera no atendimento telefônico.",
+     "o": [
+      "Que bom que os clientes estão satisfeitos!",
+      "O que mais incomodou os clientes?",
+      "Quando a pesquisa vai ser realizada?",
+      "Quantas pessoas trabalham no atendimento?",
+      "Você já ligou para o atendimento hoje?"
+     ],
+     "a": 1,
+     "e": "Son replik ('Principalmente o tempo de espera ...': özellikle telefon hattındaki bekleme süresi) bir şikâyet konusunu belirtir; bu yüzden boşluk müşterileri en çok neyin rahatsız ettiğini soran bir soru olmalıdır. 'Que bom ... satisfeitos' önceki replikteki 'não são nada animadores' ile çelişir; anketin ne zaman yapılacağı sorusu sonuçların çıktığı bilgisiyle uyuşmaz; çalışan sayısı ve bugünkü arama son replikle cevaplanmaz.",
+     "l": 2
+    },
+    {
+     "q": "Qual alternativa completa o diálogo?\n\n— Você acha que devemos adiar o lançamento do aplicativo?\n— ----\n— Concordo. Lançar um produto com falhas pode prejudicar a nossa reputação.",
+     "o": [
+      "Não, o aplicativo está perfeito e pronto para o lançamento.",
+      "Já lançamos o aplicativo na semana passada.",
+      "Acho, sim; ainda há erros graves que precisam ser corrigidos.",
+      "Prefiro aplicativos gratuitos aos pagos.",
+      "Depende do preço do aplicativo na loja virtual."
+     ],
+     "a": 2,
+     "e": "Üçüncü replikteki 'Concordo' (katılıyorum) ve 'hatalı bir ürün çıkarmak' ifadesi, boşlukta ertelemeyi destekleyen ve hatalardan söz eden bir görüş olduğunu gösterir. 'está perfeito' hem 'falhas' hem 'Concordo' ile çelişir; 'Já lançamos' ertelemeyi anlamsız kılar; fiyat ve ücretsiz uygulama tercihi konuyu değiştirir. Diyalogda onay ya da itiraz sözcükleri (concordo, discordo, pode ser, mas) boşluğun yönünü belirler.",
+     "l": 2
+    },
+    {
+     "q": "Qual alternativa completa o diálogo?\n\n— A prefeitura anunciou que vai cobrar pelo estacionamento no centro.\n— ----\n— Pode ser, mas também pode incentivar o uso do transporte público, que é justamente o objetivo.",
+     "o": [
+      "Ótimo, assim mais gente vai usar o transporte público.",
+      "O transporte público da cidade é totalmente gratuito.",
+      "Eu nunca estaciono o carro no centro da cidade.",
+      "Isso vai prejudicar o comércio local, não acha?",
+      "A prefeitura fica bem no centro da cidade."
+     ],
+     "a": 3,
+     "e": "Son replik 'Pode ser, mas também ...' (olabilir, ama aynı zamanda …) ile başlıyor: konuşan önceki replikteki olumsuz bir öngörüyü kısmen kabul edip karşı bir olumlu etki ekliyor. Bu yüzden boşlukta olumsuz bir sonuç öngörüsü olmalıdır: yerel ticarete zarar. Toplu taşıma kullanımını öven cevap, 'mas também' ile aynı fikri tekrar eder ve karşıtlık kalmaz. Ücretsiz toplu taşıma, kişisel alışkanlık ve belediye binasının yeri tartışmayla ilgisizdir.",
+     "l": 3
+    },
+    {
+     "q": "Qual alternativa completa o diálogo?\n\n— Li que um novo estudo contradiz tudo o que se sabia sobre o tema.\n— ----\n— Tem razão. Um único estudo raramente basta para derrubar um consenso científico.",
+     "o": [
+      "Então precisamos mudar imediatamente todos os manuais.",
+      "Os cientistas nunca discordam entre si.",
+      "Prefiro esperar que outros grupos confirmem os dados.",
+      "Eu não li esse estudo, mas confio totalmente nele.",
+      "O tema é estudado há poucos anos."
+     ],
+     "a": 2,
+     "e": "Son replik 'Tem razão' ile onaylıyor ve tek bir çalışmanın uzlaşıyı yıkmaya yetmeyeceğini söylüyor; demek ki boşlukta temkinli, sonuçların başka gruplarca doğrulanmasını bekleyen bir görüş vardır. 'mudar imediatamente todos os manuais' ve 'confio totalmente' bu temkinle çelişir; 'nunca discordam' haberin kendisiyle çelişir; konunun kaç yıldır çalışıldığı bilgisi 'Tem razão' tepkisini doğurmaz.",
+     "l": 3
+    },
+    {
+     "q": "Qual alternativa tem o sentido mais próximo da frase abaixo?\n\n“Os resultados não foram tão bons quanto se esperava.”",
+     "o": [
+      "Os resultados ficaram abaixo das expectativas.",
+      "Os resultados superaram as expectativas.",
+      "Ninguém esperava resultado algum.",
+      "Os resultados foram exatamente os esperados.",
+      "Esperava-se que os resultados fossem piores."
+     ],
+     "a": 0,
+     "e": "'não tão ... quanto se esperava' (beklendiği kadar iyi değil) sonuçların beklentinin altında kaldığını anlatır; eşdeğer ifade 'ficaram abaixo das expectativas'tır. 'superaram' ve 'esperava-se que fossem piores' anlamı tersine çevirir; 'exatamente os esperados' farkı yok sayar; 'Ninguém esperava resultado algum' beklentinin varlığını inkâr eder. Anlamca en yakın cümlede olumsuzluk ve karşılaştırma yönü birlikte korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Qual alternativa tem o sentido mais próximo da frase abaixo?\n\n“Só depois de perder o emprego é que ele percebeu a importância de ter uma reserva financeira.”",
+     "o": [
+      "Ele perdeu o emprego justamente porque não tinha uma reserva financeira.",
+      "Ele sempre soube da importância de ter uma reserva financeira.",
+      "Ele fez uma reserva financeira antes de perder o emprego.",
+      "Até perder o emprego, ele não via valor numa reserva financeira.",
+      "Ele perdeu a reserva financeira logo depois do emprego."
+     ],
+     "a": 3,
+     "e": "'Só depois de ... é que' (ancak … -dikten sonra) farkındalığın işini kaybetmesiyle başladığını vurgular; yani o ana kadar fark etmemişti. Eşdeğer ifade 'Até perder o emprego, ele não via valor ...'dur. 'porque' neden-sonuç ilişkisini değiştirir; 'sempre soube' ve 'fez uma reserva antes' anlamla çelişir; 'perdeu a reserva' seçeneği 'reserva' ve 'emprego' sözcüklerini tekrar eder ama anlamı bozar: aynı sözcükleri tekrarlayan seçenek çoğu zaman tuzaktır.",
+     "l": 2
+    },
+    {
+     "q": "Qual alternativa tem o sentido mais próximo da frase abaixo?\n\n“Dificilmente o projeto será concluído dentro do prazo.”",
+     "o": [
+      "O projeto será concluído com muita dificuldade, mas no prazo.",
+      "É pouco provável que o projeto termine no prazo.",
+      "Certamente o projeto terminará antes do prazo.",
+      "O prazo do projeto foi difícil de definir.",
+      "O projeto foi concluído depois do prazo."
+     ],
+     "a": 1,
+     "e": "'Dificilmente' Portekizcede çoğu zaman 'zorla' değil, 'pek olası değil, büyük ihtimalle … -meyecek' anlamında kullanılır. Bu yüzden eşdeğeri 'É pouco provável que ...'dir. 'com muita dificuldade, mas no prazo' sözcüğü harfiyen okuyan adayı yakalayan tuzaktır; 'Certamente ... antes do prazo' tersi anlamdadır; 'foi difícil de definir' konuyu değiştirir; 'foi concluído depois do prazo' bir olasılığı gerçekleşmiş olaya çevirir.",
+     "l": 3
+    },
+    {
+     "q": "Qual alternativa tem o sentido mais próximo da frase abaixo?\n\n“A pesquisa não só confirmou a hipótese como também revelou fenômenos até então desconhecidos.”",
+     "o": [
+      "A pesquisa revelou novos fenômenos, mas refutou a hipótese.",
+      "A pesquisa confirmou a hipótese, embora não tenha revelado nada novo.",
+      "A hipótese só foi confirmada por causa dos novos fenômenos.",
+      "A pesquisa tentou confirmar a hipótese, sem sucesso.",
+      "Além de confirmar a hipótese, a pesquisa revelou fenômenos antes desconhecidos."
+     ],
+     "a": 4,
+     "e": "'não só ... como também' (yalnızca … değil, aynı zamanda …) iki bilgiyi ekleme ilişkisiyle birleştirir; eşdeğeri 'Além de ...' yapısıdır. 'refutou a hipótese' ve 'sem sucesso' doğrulamayı inkâr eder; 'não tenha revelado nada novo' ikinci bilgiyi siler; 'só foi confirmada por causa dos' iki bilgi arasına metinde olmayan bir neden-sonuç ilişkisi koyar. Bağlacın türünü (ekleme) koruyan seçeneği arayın.",
+     "l": 1
+    },
+    {
+     "q": "Qual alternativa tem o sentido mais próximo da frase abaixo?\n\n“Por pouco o avião não caiu durante a tempestade.”",
+     "o": [
+      "O avião caiu por causa da tempestade.",
+      "O avião quase caiu durante a tempestade.",
+      "O avião caiu pouco depois da tempestade.",
+      "O avião não correu nenhum risco durante a tempestade.",
+      "A tempestade durou pouco e o avião pousou."
+     ],
+     "a": 1,
+     "e": "'Por pouco ... não' kalıbı 'az kalsın, neredeyse' anlamına gelir; olumsuzluk gerçek değildir, olayın gerçekleşmeye çok yaklaştığını anlatır: uçak neredeyse düşüyordu ama düşmedi. Eşdeğeri 'quase caiu'dur. 'caiu por causa da tempestade' ve 'caiu pouco depois' düşmeyi gerçekleşmiş gösterir; 'não correu nenhum risco' tehlikeyi inkâr eder; 'durou pouco' seçeneği 'pouco' sözcüğünü süre anlamında okur. Türk adaylar burada olumsuzluğu harfiyen çevirme eğilimindedir.",
+     "l": 3
+    },
+    {
+     "q": "Qual alternativa tem o sentido mais próximo da frase abaixo?\n\n“Não é que o governo não queira investir; é que faltam recursos.”",
+     "o": [
+      "O governo não quer investir, embora tenha recursos.",
+      "O governo tem recursos, mas prefere não investir.",
+      "Os recursos não são investidos porque o governo os desperdiça.",
+      "O governo deseja investir, mas não dispõe de recursos.",
+      "O governo já investiu todos os recursos disponíveis."
+     ],
+     "a": 3,
+     "e": "'Não é que ...; é que ...' (… değil, mesele şu ki …) yanlış bir açıklamayı reddedip gerçek nedeni verir: hükümet yatırım yapmak istemiyor değil, kaynak yok. Eşdeğeri 'deseja investir, mas não dispõe de recursos'tur. 'não quer investir' ve 'prefere não investir' reddedilen açıklamayı doğru sayar; 'desperdiça' metinde olmayan bir neden ekler; 'já investiu todos os recursos' kaynak eksikliğini başka bir olaya bağlar.",
+     "l": 2
+    },
+    {
+     "q": "Qual alternativa tem o sentido mais próximo da frase abaixo?\n\n“Quanto mais se adia a reforma, mais cara ela se torna.”",
+     "o": [
+      "O adiamento da reforma aumenta o seu custo.",
+      "A reforma é cara e, por isso, foi adiada.",
+      "Adiar a reforma reduz os gastos públicos.",
+      "A reforma ficou mais barata depois do adiamento.",
+      "O custo da reforma não depende do momento em que for feita."
+     ],
+     "a": 0,
+     "e": "'Quanto mais ..., mais ...' orantı yapısıdır: reform ertelendikçe pahalılaşır; yani ertelemek maliyeti artırır. Eşdeğeri 'O adiamento da reforma aumenta o seu custo'tur. 'é cara e, por isso, foi adiada' neden-sonuç yönünü tersine çevirir; 'reduz os gastos' ve 'ficou mais barata' orantının yönünü bozar; 'não depende do momento' orantıyı tümden inkâr eder. Orantı cümlelerinde hangi değişkenin hangisini etkilediğini işaretleyin.",
+     "l": 2
+    },
+    {
+     "q": "Qual alternativa completa o parágrafo de forma mais adequada?\n\nO hábito de cochilar depois do almoço é comum em diversas culturas. ----. Pesquisadores observaram que cochilos de até trinta minutos melhoram a atenção e o desempenho em tarefas de memória. Cochilos mais longos, por outro lado, podem deixar a pessoa sonolenta e prejudicar o sono noturno.",
+     "o": [
+      "O almoço é considerado a principal refeição do dia em muitos países.",
+      "Por isso, os especialistas recomendam cochilos de pelo menos duas horas por dia.",
+      "Muitas pessoas sofrem de insônia por tomar café à noite.",
+      "Cochilar, portanto, é sempre prejudicial à saúde.",
+      "Por muito tempo, porém, ele foi visto como sinal de preguiça e pouco estudado."
+     ],
+     "a": 4,
+     "e": "Boşluktan sonraki cümle bilimsel bulgular sunuyor ('Pesquisadores observaram ...'); boşluk, alışkanlıktan bilimsel incelemeye geçişi sağlamalıdır. Doğru seçenek hem 'ele' ile ilk cümledeki alışkanlığa gönderme yapar hem de konunun uzun süre az incelendiğini, yani bilimsel ilginin yeni olduğunu ima eder. 'duas horas' ve 'sempre prejudicial' sonraki bulgularla çelişir; öğle yemeğinin önemi ve kahve kaynaklı uykusuzluk konuyu kaydırır.",
+     "l": 2
+    },
+    {
+     "q": "Qual alternativa completa o parágrafo de forma mais adequada?\n\nAs abelhas são responsáveis pela polinização de grande parte das plantas cultivadas pelo ser humano. Nas últimas décadas, porém, suas populações vêm diminuindo em várias partes do mundo, em consequência do uso de agrotóxicos, da perda de habitat e de doenças. ----.",
+     "o": [
+      "As abelhas produzem mel desde tempos muito antigos.",
+      "Além disso, as abelhas são insetos de grande beleza.",
+      "Sem reversão dessa tendência, a oferta de vários alimentos poderá cair.",
+      "Assim, o uso de agrotóxicos deve ser ampliado nas lavouras de todo o país.",
+      "As borboletas também são encontradas em jardins urbanos."
+     ],
+     "a": 2,
+     "e": "Paragraf bir ilişki kurar: arılar tozlaşmayı sağlar ve arı nüfusu azalıyor. Son cümle bu iki bilgiyi birleştiren mantıklı sonucu vermelidir: eğilim tersine dönmezse gıda üretimi tehlikeye girebilir. 'agrotóxicos deve ser ampliado' sorunun nedenini çözüm gibi sunar; bal üretimi ve arıların güzelliği tartışmaya katkı sağlamaz; kelebekler konuyu değiştirir. Paragraf sonu çoğunlukla sonuç ya da öneri bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Qual alternativa completa o parágrafo de forma mais adequada?\n\nO Brasil possui uma das matrizes elétricas mais limpas do mundo, graças sobretudo às usinas hidrelétricas. ----. Mesmo assim, o país continua fortemente dependente dessa fonte, o que o torna vulnerável em anos de seca. Por isso, a expansão das energias solar e eólica é vista como estratégica.",
+     "o": [
+      "Essas usinas, contudo, alagam grandes áreas e deslocam populações.",
+      "As hidrelétricas não causam nenhum tipo de impacto ambiental.",
+      "Por isso, o país deixou de construir novas hidrelétricas há muitos anos.",
+      "A energia eólica é produzida pela força dos ventos.",
+      "As secas nunca afetaram o abastecimento de energia do país."
+     ],
+     "a": 0,
+     "e": "Boşluktan sonraki 'Mesmo assim' (yine de) önceki cümlede hidroelektriğin bir dezavantajı olduğunu gösterir: dezavantaja rağmen ülke bu kaynağa bağımlı kalmaya devam ediyor. Doğru seçenek bu dezavantajı (çevresel ve sosyal etkiler) verir. 'nenhum tipo de impacto' ve 'secas nunca afetaram' sonraki cümlelerle çelişir; 'deixou de construir' 'continua dependente' ile uyuşmaz; rüzgâr enerjisinin tanımı akışı koparır.",
+     "l": 3
+    },
+    {
+     "q": "Qual alternativa completa o parágrafo de forma mais adequada?\n\nOs aplicativos de navegação por satélite facilitaram muito a vida de motoristas em cidades desconhecidas. ----. Há casos de condutores que seguiram rotas inexistentes ou foram levados a estradas interditadas por não conferirem as informações recebidas.",
+     "o": [
+      "Por isso, os mapas de papel voltaram a ser vendidos em grande quantidade.",
+      "Os primeiros satélites artificiais foram lançados no século XX.",
+      "Além disso, eles nunca apresentam erros de localização.",
+      "Muitos motoristas preferem dirigir à noite.",
+      "Ainda assim, confiar cegamente neles pode ser arriscado."
+     ],
+     "a": 4,
+     "e": "İlk cümle uygulamaların faydasını, son cümle ise bilgileri kontrol etmeyen sürücülerin yaşadığı sorunları anlatır. Boşluk bu iki fikri bağlayan bir karşıtlık olmalıdır: 'Ainda assim' (yine de) onlara körü körüne güvenmek riskli olabilir. 'nunca apresentam erros' sonraki örneklerle çelişir; kâğıt haritaların satışı metinde dayanağı olmayan bir sonuçtur; uyduların tarihi ve gece sürüşü konuyu değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "Qual alternativa completa o parágrafo de forma mais adequada?\n\nNa Idade Média, os livros eram copiados à mão por monges, um trabalho que podia levar meses. ----. Com a invenção da prensa de tipos móveis, no século XV, esse cenário mudou radicalmente: as obras passaram a ser reproduzidas em grande quantidade e a custos muito menores.",
+     "o": [
+      "Os monges também cultivavam hortas nos mosteiros.",
+      "Por isso, eram raros, caros e acessíveis a pouquíssimas pessoas.",
+      "Assim, a maioria da população tinha vários livros em casa naquela época.",
+      "A prensa de tipos móveis foi inventada no século XX.",
+      "Hoje, muitos livros são lidos em formato digital."
+     ],
+     "a": 1,
+     "e": "Boşluk, el ile kopyalamanın sonucunu vermeli ve sonraki cümledeki 'esse cenário' (bu tablo) ifadesine dayanak oluşturmalıdır: kitaplar az, pahalı ve çok az kişinin erişebileceği şeylerdi. Matbaa bu tabloyu değiştirir. 'a maioria da população tinha livros' sonucu tersine çevirir; 'século XX' metindeki 'século XV' ile çelişir; manastır bahçeleri ve dijital kitap 'esse cenário' göndermesini karşılamaz.",
+     "l": 2
+    },
+    {
+     "q": "Qual alternativa completa o parágrafo de forma mais adequada?\n\nMuitos consumidores acreditam que produtos rotulados como “naturais” são automaticamente mais saudáveis. ----. Um suco industrializado pode conter apenas ingredientes naturais e, ainda assim, apresentar uma quantidade de açúcar superior à recomendada. Por isso, nutricionistas aconselham a leitura atenta da tabela nutricional, e não apenas do rótulo frontal.",
+     "o": [
+      "De fato, todos os produtos naturais têm baixo teor de açúcar.",
+      "Os sucos industrializados são vendidos em embalagens recicláveis.",
+      "Essa associação, no entanto, nem sempre se confirma.",
+      "Por isso, os produtos naturais costumam ser mais baratos.",
+      "Os nutricionistas recomendam evitar o consumo de frutas frescas."
+     ],
+     "a": 2,
+     "e": "İlk cümle bir inancı aktarıyor, sonraki cümle bu inancı çürüten bir örnek veriyor (doğal ama çok şekerli meyve suyu). Boşluk, inançtan karşı örneğe geçişi sağlayan bir karşıtlık olmalıdır: 'Essa associação ... nem sempre se confirma'. 'todos os produtos naturais têm baixo teor' örnekle çelişir; fiyat ve ambalaj konuyu kaydırır; taze meyveden kaçınma önerisi metnin mantığına aykırıdır. 'Essa' gönderme sözcüğü doğru seçeneğin ipucudur.",
+     "l": 3
+    },
+    {
+     "q": "Qual frase quebra a unidade de sentido do texto?\n\n(I) O lixo eletrônico é um dos tipos de resíduo que mais crescem no mundo. (II) Os primeiros computadores pessoais chegaram às lojas no fim da década de 1970. (III) Celulares e computadores descartados contêm metais pesados que podem contaminar o solo e a água. (IV) Ao mesmo tempo, eles abrigam materiais valiosos, como ouro e cobre, que podem ser recuperados. (V) Por isso, a reciclagem adequada desses aparelhos traz benefícios ambientais e econômicos.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "l": 1,
+     "e": "Paragrafın konusu elektronik atıklar ve geri dönüşümünün çevresel ve ekonomik faydasıdır: artış (I), zararlı metaller (III), değerli malzemeler (IV), sonuç olarak geri dönüşüm (V). II ise kişisel bilgisayarların piyasaya çıkış tarihini vererek konuyu bilgisayar tarihine kaydırır; 'bilgisayar' sözcüğü yalnızca yüzeysel bir bağ kurar. V'teki 'Por isso' III ve IV'e bağlanır; II çıkarıldığında akış bozulmaz."
+    },
+    {
+     "q": "Qual frase quebra a unidade de sentido do texto?\n\n(I) Durante muito tempo, acreditou-se que criar os filhos em duas línguas poderia atrasar o desenvolvimento da fala. (II) Pesquisas mais recentes, no entanto, não confirmaram essa preocupação. (III) Crianças bilíngues podem misturar as línguas no início, mas isso é uma fase normal da aprendizagem. (IV) O inglês, aliás, é hoje a língua estrangeira mais estudada no mundo. (V) Além disso, alguns estudos sugerem que o bilinguismo favorece a flexibilidade cognitiva.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "l": 2,
+     "e": "Metin çocukların iki dilli yetiştirilmesine ilişkin eski kaygıyı ve bu kaygıyı çürüten bulguları anlatıyor: eski inanç (I), yeni araştırmalar (II), karışımın normal olması (III), bilişsel esneklik (V). IV ise İngilizcenin dünyada en çok öğrenilen yabancı dil olduğunu söyleyerek konuyu yabancı dil öğrenimine kaydırır. 'aliás' (bu arada) geçişi de yan konuya sapıldığının tipik işaretidir; V'teki 'Além disso' III'e bağlanır."
+    },
+    {
+     "q": "Qual frase quebra a unidade de sentido do texto?\n\n(I) As árvores urbanas ajudam a reduzir a temperatura das cidades nos dias de calor. (II) Suas copas fazem sombra sobre ruas e calçadas, e a transpiração das folhas resfria o ar. (III) Elas também retêm parte da água da chuva, diminuindo o risco de alagamentos. (IV) Diante desses benefícios, muitas prefeituras criaram programas de arborização. (V) As florestas tropicais, por sua vez, abrigam a maior biodiversidade do planeta.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "l": 2,
+     "e": "Paragraf kentteki ağaçların faydalarını ve belediyelerin buna verdiği yanıtı anlatır: serinletme (I, II), su tutma (III), ağaçlandırma programları (IV). V ise tropik ormanların biyoçeşitliliğinden söz ederek kentsel ortamdan doğal ormanlara ve farklı bir odağa (biyoçeşitlilik) geçer. 'ağaç' ortak noktası yüzeyseldir; 'por sua vez' geçişi de yeni bir konu açıldığını gösterir. Son cümle de anlam bütünlüğünü bozabilir; konumuna değil içeriğine bakın."
+    },
+    {
+     "q": "Qual frase quebra a unidade de sentido do texto?\n\n(I) A procrastinação costuma ser vista como um simples problema de gestão do tempo. (II) Psicólogos, contudo, argumentam que ela está mais ligada à regulação das emoções. (III) Agendas e aplicativos de produtividade ajudam a organizar compromissos profissionais e pessoais. (IV) Adiar uma tarefa seria, nessa visão, uma forma de evitar sentimentos desagradáveis, como ansiedade ou medo do fracasso. (V) Por isso, estratégias que reduzem o desconforto associado à tarefa tendem a ser mais eficazes do que simples cronogramas.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "l": 3,
+     "e": "Metnin ana fikri, ertelemenin zaman yönetiminden çok duygu düzenlemesiyle ilgili olduğudur. IV'teki 'nessa visão' (bu görüşe göre) doğrudan II'deki psikologların görüşüne gönderme yapar. III ise ajanda ve uygulamaların işe yaradığını söyleyerek hem metnin çürüttüğü 'zaman yönetimi' bakışına geri döner hem de II ile IV arasındaki gönderme zincirini koparır. Aynı alandan söz ettiği için zor bir çeldiricidir; gönderme sözcüklerini takip edin."
+    },
+    {
+     "q": "Qual frase quebra a unidade de sentido do texto?\n\n(I) O turismo de massa trouxe receitas importantes para muitas cidades históricas europeias. (II) Com o tempo, porém, o excesso de visitantes passou a gerar problemas para os moradores. (III) Os aluguéis subiram à medida que imóveis residenciais foram convertidos em hospedagens temporárias. (IV) As companhias aéreas de baixo custo, surgidas no fim do século XX, revolucionaram o setor de transporte. (V) Diante disso, algumas cidades passaram a limitar o número de visitantes e a cobrar taxas de entrada.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "l": 3,
+     "e": "Paragraf kitle turizminin tarihî kentlere getirdiği gelir ve yarattığı sorunlar ile kentlerin buna tepkisini anlatır. V'teki 'Diante disso' (bunun üzerine) II ve III'teki sorunlara (kira artışı, ziyaretçi fazlalığı) bağlanmalıdır. IV düşük maliyetli havayollarının ulaşım sektörünü dönüştürdüğünü söyler; turizmle dolaylı ilgisi olsa da odağı ulaşım sektörüne kaydırır ve 'Diante disso' bağını koparır. Aynı alandan cümleler en zor çeldiricilerdir."
+    },
+    {
+     "q": "Qual frase quebra a unidade de sentido do texto?\n\n(I) O consumo mundial de água doce cresce mais rapidamente do que a população. (II) Muitos rios brasileiros têm nomes de origem indígena. (III) A agricultura irrigada é responsável pela maior parte desse consumo. (IV) Técnicas como o gotejamento podem reduzir de forma significativa o desperdício no campo. (V) Sua adoção em larga escala, no entanto, ainda esbarra no custo dos equipamentos.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "l": 1,
+     "e": "Metin tatlı su tüketimini, tarımsal sulamanın payını ve israfı azaltan damla sulama tekniğini anlatıyor. III'teki 'desse consumo' (bu tüketimin) doğrudan I'deki su tüketimine gönderme yapar. II ise Brezilya nehirlerinin yerli kökenli adlarından söz ederek konuyu dilbilime ve yer adlarına kaydırır; 'nehir' ve 'su' çağrışımı yüzeysel bir bağdır. II çıkarıldığında I ile III arasındaki gönderme kesintisiz kurulur."
+    },
+    {
+     "q": "Qual frase quebra a unidade de sentido do texto?\n\n(I) O uso de telas antes de dormir tem sido associado a dificuldades para pegar no sono. (II) A luz azul emitida pelos aparelhos inibe a produção de melatonina, hormônio que regula o ciclo do sono. (III) Além disso, o conteúdo das redes sociais pode manter o cérebro em estado de alerta. (IV) Por isso, especialistas recomendam desligar os dispositivos pelo menos uma hora antes de deitar. (V) Os smartphones, aliás, tornaram-se também a principal câmera fotográfica da maioria das pessoas.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "l": 2,
+     "e": "Paragraf yatmadan önce ekran kullanımının uykuya etkisini, iki nedenini (mavi ışık, sosyal medya içeriği) ve uzman önerisini anlatır; IV'teki 'Por isso' II ve III'e bağlanarak sonuca ulaşır. V ise akıllı telefonların fotoğraf makinesi olarak kullanılmasından söz eder; 'aliás' ile açılan bu yan konu uyku ile ilgili değildir. Cihaz ortak noktası yüzeysel bir bağdır; ana fikir uyku olduğu için V bütünlüğü bozar."
+    },
+    {
+     "q": "A chamada moda rápida transformou a maneira como as pessoas compram roupas. Grandes redes passaram a lançar novas coleções a cada poucas semanas, com preços baixos que estimulam compras frequentes e por impulso. O modelo é lucrativo, mas tem custos que raramente aparecem na etiqueta. A produção de tecidos consome enormes volumes de água, e o tingimento é uma das principais fontes de poluição de rios em países produtores. Além disso, como as peças são feitas para durar pouco, uma parcela crescente delas acaba em aterros poucos meses após a compra. Em resposta, surgiram movimentos que defendem o consumo consciente: comprar menos, preferir peças duráveis, consertar e trocar roupas. Os brechós, antes associados apenas à necessidade econômica, ganharam prestígio entre jovens de classe média. Críticos lembram, porém, que a responsabilidade não pode recair somente sobre o consumidor. Sem regras que obriguem as empresas a informar a origem de seus produtos e a se responsabilizar pelo descarte, argumentam, as mudanças individuais terão alcance limitado.\n\nQual é a ideia principal do texto?",
+     "o": [
+      "A história dos brechós e sua crescente popularidade entre os jovens de classe média.",
+      "As técnicas modernas de tingimento de tecidos sintéticos.",
+      "O crescimento das vendas de roupas de luxo no mundo.",
+      "Os impactos da moda rápida e as respostas a eles, individuais e regulatórias.",
+      "As vantagens econômicas da moda rápida para os países produtores."
+     ],
+     "a": 3,
+     "e": "Metin hızlı modanın nasıl işlediğini, çevresel maliyetlerini (su tüketimi, boya kirliliği, çöp) ve bunlara verilen tepkileri (bilinçli tüketim, ikinci el, şirketlere kural koyma çağrısı) anlatır. Ana fikir bu bütünü kapsayan seçenektir. İkinci el dükkânları ve boyama yalnızca birer ayrıntıdır; lüks giyim metinde hiç geçmez; üretici ülkelere ekonomik fayda ise metnin eleştirel yönüyle çelişir. Ana fikir sorusunda en kapsayıcı ama metin dışına taşmayan seçeneği seçin.",
+     "l": 1
+    },
+    {
+     "q": "A chamada moda rápida transformou a maneira como as pessoas compram roupas. Grandes redes passaram a lançar novas coleções a cada poucas semanas, com preços baixos que estimulam compras frequentes e por impulso. O modelo é lucrativo, mas tem custos que raramente aparecem na etiqueta. A produção de tecidos consome enormes volumes de água, e o tingimento é uma das principais fontes de poluição de rios em países produtores. Além disso, como as peças são feitas para durar pouco, uma parcela crescente delas acaba em aterros poucos meses após a compra. Em resposta, surgiram movimentos que defendem o consumo consciente: comprar menos, preferir peças duráveis, consertar e trocar roupas. Os brechós, antes associados apenas à necessidade econômica, ganharam prestígio entre jovens de classe média. Críticos lembram, porém, que a responsabilidade não pode recair somente sobre o consumidor. Sem regras que obriguem as empresas a informar a origem de seus produtos e a se responsabilizar pelo descarte, argumentam, as mudanças individuais terão alcance limitado.\n\nSegundo o texto, os preços baixos praticados pelas redes de moda rápida ----.",
+     "o": [
+      "refletem todos os custos ambientais da produção",
+      "reduziram o consumo de água nas fábricas",
+      "estimulam compras frequentes e por impulso",
+      "tornaram os brechós desnecessários",
+      "resultam de regras rigorosas sobre o descarte"
+     ],
+     "a": 2,
+     "e": "Metnin ikinci cümlesi düşük fiyatların sık ve dürtüsel alışverişi teşvik ettiğini doğrudan söyler ('estimulam compras frequentes e por impulso'). 'refletem os custos ambientais' metindeki 'custos que raramente aparecem na etiqueta' ifadesiyle çelişir. Su tüketiminin azalması metinde geçmez; ikinci el dükkânları tersine prestij kazanmıştır; atık kuralları ise eleştirmenlerin talep ettiği, henüz var olmayan düzenlemelerdir. Ayrıntı sorusunda ilgili cümleyi metinde bulun.",
+     "l": 1
+    },
+    {
+     "q": "A chamada moda rápida transformou a maneira como as pessoas compram roupas. Grandes redes passaram a lançar novas coleções a cada poucas semanas, com preços baixos que estimulam compras frequentes e por impulso. O modelo é lucrativo, mas tem custos que raramente aparecem na etiqueta. A produção de tecidos consome enormes volumes de água, e o tingimento é uma das principais fontes de poluição de rios em países produtores. Além disso, como as peças são feitas para durar pouco, uma parcela crescente delas acaba em aterros poucos meses após a compra. Em resposta, surgiram movimentos que defendem o consumo consciente: comprar menos, preferir peças duráveis, consertar e trocar roupas. Os brechós, antes associados apenas à necessidade econômica, ganharam prestígio entre jovens de classe média. Críticos lembram, porém, que a responsabilidade não pode recair somente sobre o consumidor. Sem regras que obriguem as empresas a informar a origem de seus produtos e a se responsabilizar pelo descarte, argumentam, as mudanças individuais terão alcance limitado.\n\nNo texto, a afirmação de que o modelo tem “custos que raramente aparecem na etiqueta” sugere que ----.",
+     "o": [
+      "o preço pago pelo consumidor não inclui os danos ambientais da produção",
+      "as etiquetas das roupas são pequenas demais para serem lidas",
+      "as roupas não trazem informações sobre tamanho e tecido",
+      "as empresas cobram secretamente um valor maior do que o preço anunciado na loja",
+      "os consumidores nunca leem as etiquetas antes de comprar"
+     ],
+     "a": 0,
+     "e": "İfade mecazdır: etikette yazan fiyat, üretimin çevreye verdiği zararı (su tüketimi, nehir kirliliği, çöp) yansıtmaz. Bunu hemen sonraki cümleler açıklar. Etiketlerin küçüklüğü ve beden bilgisi ifadeyi harfiyen okuyan çeldiricilerdir; gizli fazla ücret metinde yoktur; tüketicilerin etiketi hiç okumaması 'nunca' ile mutlak bir genelleme yapar. Bağlamdaki anlam sorusunda ifadeden sonraki cümleler genellikle açıklamayı verir.",
+     "l": 2
+    },
+    {
+     "q": "A chamada moda rápida transformou a maneira como as pessoas compram roupas. Grandes redes passaram a lançar novas coleções a cada poucas semanas, com preços baixos que estimulam compras frequentes e por impulso. O modelo é lucrativo, mas tem custos que raramente aparecem na etiqueta. A produção de tecidos consome enormes volumes de água, e o tingimento é uma das principais fontes de poluição de rios em países produtores. Além disso, como as peças são feitas para durar pouco, uma parcela crescente delas acaba em aterros poucos meses após a compra. Em resposta, surgiram movimentos que defendem o consumo consciente: comprar menos, preferir peças duráveis, consertar e trocar roupas. Os brechós, antes associados apenas à necessidade econômica, ganharam prestígio entre jovens de classe média. Críticos lembram, porém, que a responsabilidade não pode recair somente sobre o consumidor. Sem regras que obriguem as empresas a informar a origem de seus produtos e a se responsabilizar pelo descarte, argumentam, as mudanças individuais terão alcance limitado.\n\nPode-se inferir do texto que a mudança na imagem dos brechós ----.",
+     "o": [
+      "provocou o fechamento de muitas lojas das grandes redes de moda rápida",
+      "foi imposta por novas leis ambientais",
+      "aumentou o preço das roupas novas nas grandes redes",
+      "mostra que comprar roupa usada já não é visto só como necessidade",
+      "atingiu principalmente os consumidores de baixa renda"
+     ],
+     "a": 3,
+     "e": "Metin ikinci el dükkânlarının 'önceden yalnızca ekonomik ihtiyaçla ilişkilendirildiğini' ve şimdi orta sınıf gençler arasında prestij kazandığını söyler. Buradan, ikinci el giyim almanın artık yalnızca yoksulluk işareti olarak görülmediği çıkarılır. Büyük zincirlerin kapanması ve yeni giysi fiyatları metinde yoktur; yasalar ise hâlâ talep edilen düzenlemelerdir; değişim düşük gelirliler değil orta sınıf gençler arasında yaşanmıştır.",
+     "l": 3
+    },
+    {
+     "q": "A chamada moda rápida transformou a maneira como as pessoas compram roupas. Grandes redes passaram a lançar novas coleções a cada poucas semanas, com preços baixos que estimulam compras frequentes e por impulso. O modelo é lucrativo, mas tem custos que raramente aparecem na etiqueta. A produção de tecidos consome enormes volumes de água, e o tingimento é uma das principais fontes de poluição de rios em países produtores. Além disso, como as peças são feitas para durar pouco, uma parcela crescente delas acaba em aterros poucos meses após a compra. Em resposta, surgiram movimentos que defendem o consumo consciente: comprar menos, preferir peças duráveis, consertar e trocar roupas. Os brechós, antes associados apenas à necessidade econômica, ganharam prestígio entre jovens de classe média. Críticos lembram, porém, que a responsabilidade não pode recair somente sobre o consumidor. Sem regras que obriguem as empresas a informar a origem de seus produtos e a se responsabilizar pelo descarte, argumentam, as mudanças individuais terão alcance limitado.\n\nDe acordo com os críticos mencionados no final do texto, ----.",
+     "o": [
+      "os consumidores são os únicos responsáveis pelo problema",
+      "a ação individual precisa ser acompanhada de obrigações legais para as empresas",
+      "os brechós e as trocas de roupas resolverão sozinhos a crise ambiental da indústria da moda",
+      "as empresas já informam a origem de todos os seus produtos",
+      "o consumo consciente é inútil e deve ser abandonado"
+     ],
+     "a": 1,
+     "e": "Eleştirmenler sorumluluğun yalnızca tüketiciye yüklenemeyeceğini, şirketleri bilgi vermeye ve atıktan sorumlu olmaya zorlayan kurallar olmazsa bireysel değişimlerin etkisinin sınırlı kalacağını söyler. Yani bireysel çaba yasal yükümlülüklerle desteklenmelidir. 'únicos responsáveis' tersini söyler; 'inútil' 'alcance limitado' ifadesini abartır; 'já informam' kuralların henüz olmadığı bilgisiyle çelişir; ikinci el dükkânları tek çözüm olarak sunulmaz.",
+     "l": 3
+    },
+    {
+     "q": "O efeito placebo — a melhora de sintomas após a administração de uma substância sem princípio ativo — é conhecido há séculos, mas só recentemente passou a ser investigado com rigor. Estudos com imagens cerebrais mostram que a expectativa de alívio pode ativar mecanismos reais no organismo, como a liberação de substâncias analgésicas naturais. O efeito é mais intenso em condições subjetivas, como dor, náusea e ansiedade, e praticamente inexistente quando se trata de reduzir tumores ou curar infecções. Curiosamente, fatores aparentemente irrelevantes influenciam a resposta: comprimidos maiores ou mais caros tendem a produzir efeitos mais fortes, e a atitude atenciosa do médico também faz diferença. Há ainda o fenômeno inverso, o chamado efeito nocebo, em que a simples expectativa de efeitos colaterais provoca sintomas desagradáveis. Para a pesquisa farmacêutica, o placebo representa um desafio: um novo medicamento só é considerado eficaz se superar, de forma consistente, o desempenho de pílulas inertes em testes controlados.\n\nSegundo o texto, o efeito placebo é mais intenso em casos de ----.",
+     "o": [
+      "infecções bacterianas graves",
+      "tumores malignos",
+      "fraturas ósseas",
+      "doenças genéticas raras",
+      "dor, náusea e ansiedade"
+     ],
+     "a": 4,
+     "e": "Metin plasebo etkisinin öznel durumlarda (ağrı, bulantı, kaygı) daha güçlü olduğunu, tümörleri küçültmek ya da enfeksiyonları iyileştirmek söz konusu olduğunda ise neredeyse hiç görülmediğini açıkça söyler. 'tumores' ve 'infecções' metinde geçtiği için dikkatsiz okuyucuyu yakalar, ama etkinin YOK olduğu durumlar olarak anılır. Kırıklar ve genetik hastalıklar metinde hiç geçmez. Ayrıntı sorusunda sözcüğün hangi bağlamda geçtiğini kontrol edin.",
+     "l": 1
+    },
+    {
+     "q": "O efeito placebo — a melhora de sintomas após a administração de uma substância sem princípio ativo — é conhecido há séculos, mas só recentemente passou a ser investigado com rigor. Estudos com imagens cerebrais mostram que a expectativa de alívio pode ativar mecanismos reais no organismo, como a liberação de substâncias analgésicas naturais. O efeito é mais intenso em condições subjetivas, como dor, náusea e ansiedade, e praticamente inexistente quando se trata de reduzir tumores ou curar infecções. Curiosamente, fatores aparentemente irrelevantes influenciam a resposta: comprimidos maiores ou mais caros tendem a produzir efeitos mais fortes, e a atitude atenciosa do médico também faz diferença. Há ainda o fenômeno inverso, o chamado efeito nocebo, em que a simples expectativa de efeitos colaterais provoca sintomas desagradáveis. Para a pesquisa farmacêutica, o placebo representa um desafio: um novo medicamento só é considerado eficaz se superar, de forma consistente, o desempenho de pílulas inertes em testes controlados.\n\nNo texto, o efeito nocebo é apresentado como ----.",
+     "o": [
+      "um tipo de medicamento sem efeitos colaterais",
+      "um fenômeno em que a expectativa negativa provoca sintomas",
+      "um método usado por médicos para aumentar o efeito placebo",
+      "a ausência de qualquer reação ao tratamento",
+      "a substância analgésica liberada pelo cérebro"
+     ],
+     "a": 1,
+     "e": "Metin nosebo etkisini plasebonun 'ters olgusu' olarak tanımlar: yan etki beklentisinin tek başına rahatsız edici belirtilere yol açması. Doğru seçenek bu tanımı eş anlamlı sözcüklerle verir. 'sem efeitos colaterais' tanımla çelişir; 'aumentar o efeito placebo' ve 'ausência de reação' metinde dayanağı olmayan yorumlardır; doğal ağrı kesici maddeler plasebo mekanizmasının parçası olarak anılır, nosebonun tanımı değildir.",
+     "l": 2
+    },
+    {
+     "q": "O efeito placebo — a melhora de sintomas após a administração de uma substância sem princípio ativo — é conhecido há séculos, mas só recentemente passou a ser investigado com rigor. Estudos com imagens cerebrais mostram que a expectativa de alívio pode ativar mecanismos reais no organismo, como a liberação de substâncias analgésicas naturais. O efeito é mais intenso em condições subjetivas, como dor, náusea e ansiedade, e praticamente inexistente quando se trata de reduzir tumores ou curar infecções. Curiosamente, fatores aparentemente irrelevantes influenciam a resposta: comprimidos maiores ou mais caros tendem a produzir efeitos mais fortes, e a atitude atenciosa do médico também faz diferença. Há ainda o fenômeno inverso, o chamado efeito nocebo, em que a simples expectativa de efeitos colaterais provoca sintomas desagradáveis. Para a pesquisa farmacêutica, o placebo representa um desafio: um novo medicamento só é considerado eficaz se superar, de forma consistente, o desempenho de pílulas inertes em testes controlados.\n\nPor que, segundo o texto, o placebo representa um desafio para a pesquisa farmacêutica?",
+     "o": [
+      "Porque o uso de placebos é proibido em testes clínicos.",
+      "Porque os placebos custam mais do que os medicamentos reais.",
+      "Porque, na prática, nenhum medicamento novo consegue superar o efeito placebo.",
+      "Porque um novo remédio precisa superar o desempenho de pílulas inertes.",
+      "Porque o placebo sempre causa efeitos colaterais graves."
+     ],
+     "a": 3,
+     "e": "Son cümle açıktır: yeni bir ilaç ancak kontrollü testlerde etkisiz haplardan tutarlı biçimde daha iyi sonuç verirse etkili sayılır; plasebo da gerçek bir iyileşme yarattığı için bu çıtayı yükseltir. 'proibido' metindeki kontrollü test bilgisiyle çelişir; 'nenhum medicamento consegue' mutlak bir abartıdır; plasebonun pahalılığı ve her zaman ciddi yan etki yapması metinde yoktur.",
+     "l": 2
+    },
+    {
+     "q": "O efeito placebo — a melhora de sintomas após a administração de uma substância sem princípio ativo — é conhecido há séculos, mas só recentemente passou a ser investigado com rigor. Estudos com imagens cerebrais mostram que a expectativa de alívio pode ativar mecanismos reais no organismo, como a liberação de substâncias analgésicas naturais. O efeito é mais intenso em condições subjetivas, como dor, náusea e ansiedade, e praticamente inexistente quando se trata de reduzir tumores ou curar infecções. Curiosamente, fatores aparentemente irrelevantes influenciam a resposta: comprimidos maiores ou mais caros tendem a produzir efeitos mais fortes, e a atitude atenciosa do médico também faz diferença. Há ainda o fenômeno inverso, o chamado efeito nocebo, em que a simples expectativa de efeitos colaterais provoca sintomas desagradáveis. Para a pesquisa farmacêutica, o placebo representa um desafio: um novo medicamento só é considerado eficaz se superar, de forma consistente, o desempenho de pílulas inertes em testes controlados.\n\nPode-se inferir do texto que ----.",
+     "o": [
+      "a forma como um tratamento é apresentado ao paciente pode influenciar seu resultado",
+      "o placebo pode substituir os medicamentos no tratamento de tumores e de infecções graves",
+      "comprimidos pequenos são mais eficazes que os grandes",
+      "a atitude do médico não interfere na resposta do paciente",
+      "o efeito placebo foi descoberto graças às imagens cerebrais"
+     ],
+     "a": 0,
+     "e": "Metin hapın büyüklüğünün, fiyatının ve doktorun ilgili tavrının yanıtı etkilediğini söyler; bunlar tedavinin sunuluş biçimine ilişkin ögelerdir. Buradan sunuluş biçiminin sonucu etkileyebileceği çıkarılır. Tümör tedavisi metinde etkinin olmadığı alan olarak geçer; küçük hap bilgisi metnin tersidir; doktor tavrının etkisizliği metinle çelişir; plasebo yüzyıllardır bilinir, görüntüleme yalnızca mekanizmayı incelemiştir.",
+     "l": 3
+    },
+    {
+     "q": "O efeito placebo — a melhora de sintomas após a administração de uma substância sem princípio ativo — é conhecido há séculos, mas só recentemente passou a ser investigado com rigor. Estudos com imagens cerebrais mostram que a expectativa de alívio pode ativar mecanismos reais no organismo, como a liberação de substâncias analgésicas naturais. O efeito é mais intenso em condições subjetivas, como dor, náusea e ansiedade, e praticamente inexistente quando se trata de reduzir tumores ou curar infecções. Curiosamente, fatores aparentemente irrelevantes influenciam a resposta: comprimidos maiores ou mais caros tendem a produzir efeitos mais fortes, e a atitude atenciosa do médico também faz diferença. Há ainda o fenômeno inverso, o chamado efeito nocebo, em que a simples expectativa de efeitos colaterais provoca sintomas desagradáveis. Para a pesquisa farmacêutica, o placebo representa um desafio: um novo medicamento só é considerado eficaz se superar, de forma consistente, o desempenho de pílulas inertes em testes controlados.\n\nQual das afirmações abaixo NÃO é sustentada pelo texto?",
+     "o": [
+      "A expectativa do paciente pode desencadear processos fisiológicos reais.",
+      "O preço de um comprimido pode influenciar a resposta do paciente.",
+      "O efeito placebo é conhecido há muito tempo.",
+      "Testes controlados comparam medicamentos com pílulas inertes.",
+      "O efeito placebo é igualmente eficaz em todos os tipos de doença."
+     ],
+     "a": 4,
+     "e": "Metin plasebonun öznel durumlarda güçlü, tümör ve enfeksiyonlarda neredeyse etkisiz olduğunu söyler; bu yüzden 'bütün hastalıklarda eşit derecede etkili' ifadesi metinle çelişir. Diğer ifadeler metinde dayanak bulur: beklentinin gerçek mekanizmaları harekete geçirmesi (beyin görüntüleme), pahalı hapların daha güçlü etki yapması, etkinin yüzyıllardır bilinmesi ve kontrollü testlerde etkisiz haplarla karşılaştırma. 'igualmente, todos' gibi mutlak ifadeler şüphelidir.",
+     "l": 3
+    },
+    {
+     "q": "O conceito de “cidade de 15 minutos” propõe que os moradores possam satisfazer a maior parte de suas necessidades diárias — trabalho, escola, compras, saúde e lazer — a uma curta caminhada ou pedalada de casa. A ideia não é inteiramente nova: bairros tradicionais de muitas cidades já funcionavam assim antes da popularização do automóvel. O que mudou foi o contexto. Ao longo do século XX, o planejamento urbano privilegiou a separação de funções, com zonas exclusivamente residenciais distantes dos centros comerciais e industriais, o que tornou o carro indispensável. Os defensores da proposta afirmam que a reaproximação dessas funções reduziria a poluição, o tempo perdido em deslocamentos e o isolamento social. Os críticos, por sua vez, apontam dois riscos. O primeiro é que a melhoria de bairros bem servidos eleve o preço dos imóveis e expulse os moradores mais pobres. O segundo é que a proposta seja aplicada apenas em áreas centrais, aprofundando a desigualdade em relação às periferias, onde a carência de serviços é maior.\n\nO texto trata principalmente ----.",
+     "o": [
+      "da história da indústria automobilística no século XX",
+      "das vantagens de morar em zonas exclusivamente residenciais, longe do comércio e da indústria",
+      "de uma proposta de planejamento urbano, seus objetivos e possíveis efeitos negativos",
+      "do aumento dos preços dos combustíveis nas grandes cidades",
+      "da construção de novas rodovias nas periferias"
+     ],
+     "a": 2,
+     "e": "Metin '15 dakikalık şehir' önerisini tanımlar, tarihsel bağlamını verir, savunucuların beklediği faydaları ve eleştirmenlerin işaret ettiği iki riski aktarır. Ana fikir bu üç ögeyi kapsayan seçenektir. Otomobil endüstrisi ve yakıt fiyatları metinde ana konu değildir; yalnızca konut bölgelerinin avantajı metnin eleştirdiği eski planlama anlayışıdır; çevre yolları hiç geçmez.",
+     "l": 1
+    },
+    {
+     "q": "O conceito de “cidade de 15 minutos” propõe que os moradores possam satisfazer a maior parte de suas necessidades diárias — trabalho, escola, compras, saúde e lazer — a uma curta caminhada ou pedalada de casa. A ideia não é inteiramente nova: bairros tradicionais de muitas cidades já funcionavam assim antes da popularização do automóvel. O que mudou foi o contexto. Ao longo do século XX, o planejamento urbano privilegiou a separação de funções, com zonas exclusivamente residenciais distantes dos centros comerciais e industriais, o que tornou o carro indispensável. Os defensores da proposta afirmam que a reaproximação dessas funções reduziria a poluição, o tempo perdido em deslocamentos e o isolamento social. Os críticos, por sua vez, apontam dois riscos. O primeiro é que a melhoria de bairros bem servidos eleve o preço dos imóveis e expulse os moradores mais pobres. O segundo é que a proposta seja aplicada apenas em áreas centrais, aprofundando a desigualdade em relação às periferias, onde a carência de serviços é maior.\n\nSegundo o texto, a ideia de cidade de 15 minutos “não é inteiramente nova” porque ----.",
+     "o": [
+      "certos bairros antigos já reuniam diversas funções próximas antes da era do automóvel",
+      "foi criada no início do século XX por engenheiros de trânsito europeus e norte-americanos",
+      "já foi aplicada com sucesso em todas as periferias",
+      "os carros sempre foram indispensáveis nas cidades",
+      "as zonas residenciais sempre ficaram longe do comércio"
+     ],
+     "a": 0,
+     "e": "İfadenin hemen ardından gelen açıklama gerekçeyi verir: birçok kentin geleneksel mahalleleri otomobil yaygınlaşmadan önce zaten bu şekilde işliyordu. 20. yüzyıl planlaması tam tersine işlevleri ayırmıştır; 'todas as periferias' metinde yoktur ve eleştirmenler çevrenin dışarıda kalabileceğinden endişe eder. 'sempre' içeren iki seçenek ise metindeki tarihsel değişimi yok sayar.",
+     "l": 2
+    },
+    {
+     "q": "O conceito de “cidade de 15 minutos” propõe que os moradores possam satisfazer a maior parte de suas necessidades diárias — trabalho, escola, compras, saúde e lazer — a uma curta caminhada ou pedalada de casa. A ideia não é inteiramente nova: bairros tradicionais de muitas cidades já funcionavam assim antes da popularização do automóvel. O que mudou foi o contexto. Ao longo do século XX, o planejamento urbano privilegiou a separação de funções, com zonas exclusivamente residenciais distantes dos centros comerciais e industriais, o que tornou o carro indispensável. Os defensores da proposta afirmam que a reaproximação dessas funções reduziria a poluição, o tempo perdido em deslocamentos e o isolamento social. Os críticos, por sua vez, apontam dois riscos. O primeiro é que a melhoria de bairros bem servidos eleve o preço dos imóveis e expulse os moradores mais pobres. O segundo é que a proposta seja aplicada apenas em áreas centrais, aprofundando a desigualdade em relação às periferias, onde a carência de serviços é maior.\n\nNo texto, a expressão “o que tornou o carro indispensável” refere-se ----.",
+     "o": [
+      "ao aumento da poluição nos bairros tradicionais",
+      "à proposta da cidade de 15 minutos",
+      "à expulsão dos moradores mais pobres provocada pela valorização dos imóveis centrais",
+      "à carência de serviços nas áreas centrais",
+      "à consequência da separação entre áreas residenciais, comerciais e industriais"
+     ],
+     "a": 4,
+     "e": "'o que' önceki cümle parçasının tamamına gönderme yapar: işlevlerin ayrılması, yani yalnız konut bölgelerinin ticaret ve sanayi merkezlerinden uzak kurulması arabayı vazgeçilmez kıldı. Gönderme sorusunda ifadenin hemen öncesine bakılır. Önerinin kendisi arabayı azaltmayı amaçlar; yoksulların yerinden edilmesi eleştirmenlerin sonraki riskidir; hizmet eksikliği merkezlerde değil çevrededir; eski mahallelerin kirliliği metinde geçmez.",
+     "l": 2
+    },
+    {
+     "q": "O conceito de “cidade de 15 minutos” propõe que os moradores possam satisfazer a maior parte de suas necessidades diárias — trabalho, escola, compras, saúde e lazer — a uma curta caminhada ou pedalada de casa. A ideia não é inteiramente nova: bairros tradicionais de muitas cidades já funcionavam assim antes da popularização do automóvel. O que mudou foi o contexto. Ao longo do século XX, o planejamento urbano privilegiou a separação de funções, com zonas exclusivamente residenciais distantes dos centros comerciais e industriais, o que tornou o carro indispensável. Os defensores da proposta afirmam que a reaproximação dessas funções reduziria a poluição, o tempo perdido em deslocamentos e o isolamento social. Os críticos, por sua vez, apontam dois riscos. O primeiro é que a melhoria de bairros bem servidos eleve o preço dos imóveis e expulse os moradores mais pobres. O segundo é que a proposta seja aplicada apenas em áreas centrais, aprofundando a desigualdade em relação às periferias, onde a carência de serviços é maior.\n\nO primeiro risco apontado pelos críticos é que ----.",
+     "o": [
+      "o uso do carro aumente nas áreas centrais",
+      "a valorização dos bairros beneficiados acabe afastando quem tem menos renda",
+      "os moradores das periferias se recusem a caminhar",
+      "a poluição cresça com a instalação de novos serviços e comércios nos bairros",
+      "os preços dos imóveis caiam nas áreas centrais"
+     ],
+     "a": 1,
+     "e": "Eleştirmenlerin ilk endişesi, iyi hizmet alan mahallelerin iyileşmesinin konut fiyatlarını yükseltmesi ve yoksul sakinleri dışarı itmesidir. Doğru seçenek bunu 'valorização' (değer kazanma) ve 'afastando quem tem menos renda' ile yeniden ifade eder. 'preços caiam' yönü tersine çevirir; çevrede yürümeyi reddetme ve araba kullanımının artması metinde yoktur; kirliliğin artması savunucuların beklentisine terstir ve eleştirilerde geçmez.",
+     "l": 3
+    },
+    {
+     "q": "O conceito de “cidade de 15 minutos” propõe que os moradores possam satisfazer a maior parte de suas necessidades diárias — trabalho, escola, compras, saúde e lazer — a uma curta caminhada ou pedalada de casa. A ideia não é inteiramente nova: bairros tradicionais de muitas cidades já funcionavam assim antes da popularização do automóvel. O que mudou foi o contexto. Ao longo do século XX, o planejamento urbano privilegiou a separação de funções, com zonas exclusivamente residenciais distantes dos centros comerciais e industriais, o que tornou o carro indispensável. Os defensores da proposta afirmam que a reaproximação dessas funções reduziria a poluição, o tempo perdido em deslocamentos e o isolamento social. Os críticos, por sua vez, apontam dois riscos. O primeiro é que a melhoria de bairros bem servidos eleve o preço dos imóveis e expulse os moradores mais pobres. O segundo é que a proposta seja aplicada apenas em áreas centrais, aprofundando a desigualdade em relação às periferias, onde a carência de serviços é maior.\n\nA postura do autor em relação à proposta pode ser descrita como ----.",
+     "o": [
+      "entusiasmada, pois a considera solução para todos os problemas urbanos",
+      "hostil, pois a classifica como inviável",
+      "equilibrada, pois expõe argumentos favoráveis e objeções",
+      "indiferente, pois não apresenta informações sobre ela",
+      "irônica, pois ridiculariza os defensores do conceito"
+     ],
+     "a": 2,
+     "e": "Yazar öneriyi tanımlar, savunucuların görüşlerini ('afirmam que ...') ve eleştirmenlerin itirazlarını ('apontam dois riscos') kendi yargısını eklemeden aktarır; bu dengeli bir tutumdur. 'todos os problemas' ve 'inviável' metinde olmayan güçlü yargılardır; yazar öneri hakkında ayrıntılı bilgi verdiği için 'indiferente' yanlıştır; metinde alay ya da ironi işareti yoktur. Tutum sorusunda yazarın kendi değerlendirme sözcüklerine bakın.",
+     "l": 3
+    },
+    {
+     "q": "É comum ouvir que só as crianças conseguem aprender uma língua estrangeira com facilidade. A afirmação contém uma parte de verdade, mas costuma ser exagerada. De fato, quem começa na infância tende a alcançar uma pronúncia mais próxima à de um falante nativo. Em outros aspectos, porém, os adultos levam vantagem: compreendem regras gramaticais explícitas, dispõem de estratégias de estudo e, em geral, avançam mais depressa nas etapas iniciais. Pesquisas com pessoas que aprenderam um segundo idioma depois dos trinta anos mostram que muitas atingem níveis avançados de leitura e escrita, sobretudo quando mantêm contato regular com a língua. O principal obstáculo, segundo os pesquisadores, não é a idade em si, mas a falta de tempo e de exposição. Adultos costumam estudar em aulas semanais, ao passo que crianças imersas em outro idioma passam horas por dia em contato com ele.\n\nSegundo o texto, as crianças levam vantagem principalmente ----.",
+     "o": [
+      "no uso de estratégias de estudo",
+      "na compreensão de regras gramaticais explícitas",
+      "na rapidez de progresso nas etapas iniciais",
+      "na pronúncia, mais próxima à de um nativo",
+      "na leitura de textos acadêmicos"
+     ],
+     "a": 3,
+     "e": "Metin çocuklukta başlayanların anadili konuşurlarına daha yakın bir telaffuza ulaştığını söyler; 'De fato' ile verilen bu bilgi, yaygın inancın doğru olan kısmıdır. Çalışma stratejileri, açık dilbilgisi kurallarını anlama ve ilk aşamalarda hızlı ilerleme ise metinde yetişkinlerin avantajları olarak sayılır; bu çeldiriciler avantajın sahibini değiştirir. Akademik metin okuma metinde geçmez.",
+     "l": 1
+    },
+    {
+     "q": "É comum ouvir que só as crianças conseguem aprender uma língua estrangeira com facilidade. A afirmação contém uma parte de verdade, mas costuma ser exagerada. De fato, quem começa na infância tende a alcançar uma pronúncia mais próxima à de um falante nativo. Em outros aspectos, porém, os adultos levam vantagem: compreendem regras gramaticais explícitas, dispõem de estratégias de estudo e, em geral, avançam mais depressa nas etapas iniciais. Pesquisas com pessoas que aprenderam um segundo idioma depois dos trinta anos mostram que muitas atingem níveis avançados de leitura e escrita, sobretudo quando mantêm contato regular com a língua. O principal obstáculo, segundo os pesquisadores, não é a idade em si, mas a falta de tempo e de exposição. Adultos costumam estudar em aulas semanais, ao passo que crianças imersas em outro idioma passam horas por dia em contato com ele.\n\nAo afirmar que a crença comum “costuma ser exagerada”, o autor ----.",
+     "o": [
+      "rejeita totalmente a ideia de que a idade influencia a aprendizagem",
+      "concorda integralmente com a opinião popular",
+      "considera essa crença apenas parcialmente correta",
+      "defende que apenas adultos aprendem línguas",
+      "considera que a pronúncia não tem importância"
+     ],
+     "a": 2,
+     "e": "Yazar aynı cümlede inancın 'bir parça doğruluk içerdiğini' ('contém uma parte de verdade') ama abartıldığını söyler; yani inanç kısmen doğrudur. 'rejeita totalmente' doğru olan kısmı (telaffuz avantajı) yok sayar; 'concorda integralmente' abartı vurgusunu yok sayar; 'apenas adultos' ve 'pronúncia não tem importância' metinde dayanağı olmayan uç yorumlardır. Tutum sorularında 'mas, porém' gibi sınırlayıcı sözcüklere dikkat edin.",
+     "l": 2
+    },
+    {
+     "q": "É comum ouvir que só as crianças conseguem aprender uma língua estrangeira com facilidade. A afirmação contém uma parte de verdade, mas costuma ser exagerada. De fato, quem começa na infância tende a alcançar uma pronúncia mais próxima à de um falante nativo. Em outros aspectos, porém, os adultos levam vantagem: compreendem regras gramaticais explícitas, dispõem de estratégias de estudo e, em geral, avançam mais depressa nas etapas iniciais. Pesquisas com pessoas que aprenderam um segundo idioma depois dos trinta anos mostram que muitas atingem níveis avançados de leitura e escrita, sobretudo quando mantêm contato regular com a língua. O principal obstáculo, segundo os pesquisadores, não é a idade em si, mas a falta de tempo e de exposição. Adultos costumam estudar em aulas semanais, ao passo que crianças imersas em outro idioma passam horas por dia em contato com ele.\n\nDe acordo com o texto, um adulto que deseja aprender uma língua estrangeira deveria, sobretudo, ----.",
+     "o": [
+      "aumentar a frequência e a quantidade de contato com o idioma",
+      "começar os estudos antes de completar trinta anos de idade, se possível",
+      "evitar o estudo de regras gramaticais",
+      "concentrar-se exclusivamente na pronúncia",
+      "limitar-se às aulas semanais"
+     ],
+     "a": 0,
+     "e": "Metne göre asıl engel yaşın kendisi değil, zaman ve maruz kalma eksikliğidir; düzenli temas sürdüren yetişkinler ileri düzeye ulaşır. Bu yüzden en mantıklı öneri dile maruz kalmayı artırmaktır. 'antes de trinta anos' metnin otuzdan sonra öğrenenlerin başarısı bilgisiyle çelişir; dilbilgisi kuralları yetişkinlerin avantajıdır; 'exclusivamente na pronúncia' ve 'aulas semanais' metnin sorun olarak gördüğü duruma işaret eder.",
+     "l": 3
+    },
+    {
+     "q": "É comum ouvir que só as crianças conseguem aprender uma língua estrangeira com facilidade. A afirmação contém uma parte de verdade, mas costuma ser exagerada. De fato, quem começa na infância tende a alcançar uma pronúncia mais próxima à de um falante nativo. Em outros aspectos, porém, os adultos levam vantagem: compreendem regras gramaticais explícitas, dispõem de estratégias de estudo e, em geral, avançam mais depressa nas etapas iniciais. Pesquisas com pessoas que aprenderam um segundo idioma depois dos trinta anos mostram que muitas atingem níveis avançados de leitura e escrita, sobretudo quando mantêm contato regular com a língua. O principal obstáculo, segundo os pesquisadores, não é a idade em si, mas a falta de tempo e de exposição. Adultos costumam estudar em aulas semanais, ao passo que crianças imersas em outro idioma passam horas por dia em contato com ele.\n\nQual das afirmações abaixo NÃO pode ser feita com base no texto?",
+     "o": [
+      "Os adultos costumam progredir mais depressa no início do aprendizado.",
+      "A pouca exposição ao idioma é um obstáculo importante para os adultos que estudam.",
+      "Crianças imersas em outro idioma passam muitas horas em contato com ele.",
+      "Quem aprende uma língua depois dos trinta anos não alcança níveis avançados.",
+      "A crença de que só crianças aprendem línguas com facilidade é comum."
+     ],
+     "a": 3,
+     "e": "Metin, otuz yaşından sonra ikinci bir dil öğrenen birçok kişinin okuma ve yazmada ileri düzeye ulaştığını söyler; bu yüzden 'ileri düzeye ulaşamaz' ifadesi metinle çelişir. Diğer ifadelerin hepsi metinde dayanak bulur: yetişkinlerin başlangıçta hızlı ilerlemesi, maruz kalma eksikliğinin asıl engel olması, dile gömülü çocukların günde saatlerce temas kurması ve inancın yaygınlığı ('É comum ouvir').",
      "l": 3
     }
    ]

@@ -49,14 +49,36 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     super.dispose();
   }
 
+  /// Sınav seçmeden geçen kullanıcı için başlangıç sınavı: Türkçede ve Netice
+  /// Kolluk'ta uygulamanın varsayılanı, başka dillerde o dilin ilk ulusal sınavı.
+  /// Kullanıcı Sınavlarım'dan istediği an değiştirir.
+  static String _baslangicSinavi() {
+    if (AppFlavor.kolluk || L10n.code == 'tr') return AppFlavor.defaultExam;
+    for (final s in Content.sectionsFor(L10n.code)) {
+      for (final g in s.groups) {
+        if (g.exams.isNotEmpty) return g.exams.first.id;
+      }
+    }
+    return AppFlavor.defaultExam;
+  }
+
+  /// Sınav tercihi isteğe bağlıdır: hiç seçilmezse de uygulama açılır.
   void _finish() {
     final p = ProgressScope.read(context);
+    final secimYok = selected.isEmpty;
+    if (secimYok) {
+      final b = _baslangicSinavi();
+      selected.add(b);
+      active = b;
+      // Seçilmemiş sınava tarih/hedef yazılmaz; tahmini tarih kullanılır.
+      date = null;
+    }
     final a = active ?? selected.first;
     p.finishOnboarding(
       selected: [a, ...selected.where((e) => e != a)],
       active: a,
       date: date == null ? null : dayKey(date!),
-      target: target.round(),
+      target: secimYok ? null : target.round(),
       goal: goal,
       name: name.text,
     );
@@ -66,9 +88,13 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   @override
   Widget build(BuildContext context) {
     final c = context.c;
-    // Netice Kolluk personel uygulamasıdır: sınav ve tarih yerine görev sorulur.
-    final pages = AppFlavor.kolluk ? [_welcome(c), _gorev(c)] : [_welcome(c), _exams(c), _plan(c)];
+    // Netice Kolluk personel uygulamasıdır: önce görev, sonra hazırlanılan sınavlar.
+    // İkisi de isteğe bağlıdır; seçmeden geçilebilir.
+    final pages = AppFlavor.kolluk ? [_welcome(c), _gorev(c), _exams(c)] : [_welcome(c), _exams(c), _plan(c)];
     final son = pages.length - 1;
+    final sinavAdimi = AppFlavor.kolluk ? 2 : 1;
+    // Seçim adımında hiçbir şey seçilmemişse düğme "Seçmeden devam et" olur: seçmek şart değil.
+    final secimsiz = (step == sinavAdimi && selected.isEmpty) || (AppFlavor.kolluk && step == 1 && rol == null);
     return Scaffold(
       body: SafeArea(
         child: Center(
@@ -103,16 +129,21 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                   if (step > 0) const SizedBox(width: 12),
                   Expanded(
                     child: FilledButton(
-                      onPressed: step == 1 && selected.isEmpty
-                          ? null
-                          : () {
-                              if (step < son) {
-                                setState(() => step++);
-                              } else {
-                                _finish();
-                              }
-                            },
-                      child: Text(step == 0 ? tr('Başlayalım') : step < son ? tr('Devam') : tr('Hazırım')),
+                      key: const ValueKey('ilk-ileri'),
+                      onPressed: () {
+                        if (step < son) {
+                          setState(() => step++);
+                        } else {
+                          _finish();
+                        }
+                      },
+                      child: Text(step == 0
+                          ? tr('Başlayalım')
+                          : secimsiz
+                              ? tr('Seçmeden devam et')
+                              : step < son
+                                  ? tr('Devam')
+                                  : tr('Hazırım')),
                     ),
                   ),
                 ]),
@@ -157,7 +188,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   Widget _gorev(SinavColors c) => ListView(padding: const EdgeInsets.all(20), children: [
         Text(tr('Görevin ne?'), style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: c.ink)),
         const SizedBox(height: 6),
-        Text(tr('Ana sayfa, saha kartları ve çalışma yolu görevine göre düzenlenir. Sonra Profil\'den değiştirebilirsin.'), style: TextStyle(color: c.sub)),
+        Text(tr('Ana sayfa, saha kartları ve çalışma yolu görevine göre düzenlenir. Seçmek zorunda değilsin; sonra Profil\'den değiştirebilirsin.'), style: TextStyle(color: c.sub)),
         const SizedBox(height: 14),
         for (final r in kollukRolleri)
           Padding(
@@ -209,9 +240,28 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             ),
         ]);
     return ListView(padding: const EdgeInsets.all(20), children: [
-      Text(tr('Hangi sınava hazırlanıyorsun?'), style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: c.ink)),
+      Text(AppFlavor.kolluk ? tr('Hangi sınavlara hazırlanıyorsun?') : tr('Hangi sınava hazırlanıyorsun?'), style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: c.ink)),
       const SizedBox(height: 6),
       Text(tr('Birden çok seçebilirsin. Sonra da değiştirebilirsin.'), style: TextStyle(color: c.sub)),
+      const SizedBox(height: 10),
+      // Tercih isteğe bağlıdır: kullanıcı seçmeden de devam eder.
+      Container(
+        key: const ValueKey('ilk-istege-bagli'),
+        padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
+        decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(14)),
+        child: Row(children: [
+          Icon(Icons.info_outline_rounded, size: 20, color: c.accInk),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(
+              selected.isEmpty
+                  ? tr('Seçmek zorunlu değil. İstersen seçmeden devam edebilir, sınavlarını sonra Sınavlarım\'dan ekleyebilirsin.')
+                  : tr('{0} sınav seçtin. Ana sayfan ve denemelerin bunlara göre hazırlanır.', [selected.length]),
+              style: TextStyle(color: c.accInk, fontSize: 13, height: 1.35, fontWeight: FontWeight.w600),
+            ),
+          ),
+        ]),
+      ),
       for (final s in Content.sectionsFor(L10n.code))
         if (s.groups.isNotEmpty) ...[
           SectionHeader(section: s),
@@ -237,13 +287,15 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   }
 
   Widget _plan(SinavColors c) {
-    final a = active ?? selected.firstOrNull ?? 'kpss_lisans';
+    final secimYok = selected.isEmpty;
+    final a = active ?? selected.firstOrNull ?? _baslangicSinavi();
     final p = ProgressScope.read(context);
     final shown = date ?? p.examDate(a);
     return ListView(padding: const EdgeInsets.all(20), children: [
       Text(tr('Planını kuralım'), style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: c.ink)),
       const SizedBox(height: 6),
-      Text(tr('Ana sınavın: {0}', [Content.exam(a).name]), style: TextStyle(color: c.sub)),
+      Text(secimYok ? tr('Sınav seçmedin; sorun değil. Sınavlarını istediğin zaman Sınavlarım\'dan ekleyebilirsin.') : tr('Ana sınavın: {0}', [Content.exam(a).name]),
+          style: TextStyle(color: c.sub)),
       if (selected.length > 1) ...[
         const SizedBox(height: 10),
         Wrap(spacing: 8, runSpacing: 8, children: [
@@ -261,6 +313,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             ),
         ]),
       ],
+      if (!secimYok) ...[
       const SizedBox(height: 18),
       SCard(
         onTap: () async {
@@ -294,6 +347,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           Text(tr('Denemelerde netlerin bu orana ulaşsın.'), style: TextStyle(color: c.sub, fontSize: 13)),
         ]),
       ),
+      ],
       const SizedBox(height: 12),
       SCard(
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

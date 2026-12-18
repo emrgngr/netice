@@ -64,8 +64,17 @@ class KollukAnaSayfa extends StatelessWidget {
         leading: wide ? null : IconButton(tooltip: tr('Tüm menü'), onPressed: () => AppMenuDrawer.open(context), icon: const Icon(Icons.menu_rounded)),
         title: wide ? null : Semantics(label: tr('Netice Kolluk'), child: const KollukLockup(height: 34)),
         actions: [
-          IconButton(tooltip: tr('Ara'), onPressed: () => SearchScreen.open(context), icon: const Icon(Icons.search_rounded)),
-          const SizedBox(width: 6),
+          // Canva A taslağı: altın çerçeveli yuvarlak arama düğmesi.
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 8),
+            child: Material(
+              shape: CircleBorder(side: BorderSide(color: c.accInk.withValues(alpha: .55), width: 1.4)),
+              color: Colors.transparent,
+              clipBehavior: Clip.antiAlias,
+              child: IconButton(tooltip: tr('Ara'), onPressed: () => SearchScreen.open(context), icon: Icon(Icons.search_rounded, color: c.accInk)),
+            ),
+          ),
+          const SizedBox(width: 10),
         ],
       ),
       body: PageBody(max: 1100, children: [
@@ -73,7 +82,9 @@ class KollukAnaSayfa extends StatelessWidget {
         const SizedBox(height: 14),
         // Haber sitelerindeki manşet kaydırıcısı gibi: resmî duyurular ve sınav haberleri en üstte.
         const KollukDuyuruSlider(),
-        const SizedBox(height: 14),
+        const SizedBox(height: 16),
+        const _Kisayollar(),
+        const SizedBox(height: 16),
         const _HizliCevap(),
         SectionTitle(tr('Suç ve vaka rehberi')),
         TileGrid(phone: 2, wide: 4, minTile: 150, children: [
@@ -173,10 +184,30 @@ class _Gorevim extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final n = kollukSayilar();
-    Widget stat(String v, String l) => Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
-          Text(v, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 18)),
-          Text(l, style: TextStyle(color: Colors.white.withValues(alpha: .8), fontSize: 12)),
-        ]);
+    // Canva A taslağı: cam görünümlü, altın çerçeveli sayı çipleri.
+    Widget stat(IconData i, String v, String l, double w) => Container(
+          width: w,
+          padding: const EdgeInsets.fromLTRB(10, 9, 10, 9),
+          decoration: BoxDecoration(
+            color: Colors.white.withValues(alpha: .07),
+            borderRadius: BorderRadius.circular(14),
+            border: Border.all(color: _altin.withValues(alpha: .28)),
+          ),
+          child: Row(children: [
+            Icon(i, color: _altin, size: 18),
+            const SizedBox(width: 8),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+                FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: Alignment.centerLeft,
+                  child: Text(v, maxLines: 1, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 17)),
+                ),
+                Text(l, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: Colors.white.withValues(alpha: .78), fontSize: 11.5)),
+              ]),
+            ),
+          ]),
+        );
     return Container(
       key: const ValueKey('kolluk-gorevim'),
       padding: const EdgeInsets.fromLTRB(18, 18, 18, 16),
@@ -215,14 +246,77 @@ class _Gorevim extends StatelessWidget {
         const SizedBox(height: 10),
         Text(tr('Sahada doğru karar, sınavda net başarı.'), style: const TextStyle(color: _altin, fontWeight: FontWeight.w800)),
         const SizedBox(height: 12),
-        Wrap(spacing: 22, runSpacing: 10, children: [
-          stat('${n.konu}', tr('mevzuat konusu')),
-          stat('${kollukKanunlari.length}', tr('resmî metin')),
-          stat(fmtInt(n.hap), tr('hap bilgi')),
-          stat(fmtInt(n.soru), tr('soru')),
-        ]),
+        LayoutBuilder(builder: (context, box) {
+          const gap = 8.0;
+          final cols = box.maxWidth >= 560 ? 4 : 2;
+          final w = (box.maxWidth - gap * (cols - 1)) / cols;
+          return Wrap(spacing: gap, runSpacing: gap, children: [
+            stat(Icons.menu_book_rounded, '${n.konu}', tr('mevzuat konusu'), w),
+            stat(Icons.gavel_rounded, '${kollukKanunlari.length}', tr('resmî metin'), w),
+            stat(Icons.star_rounded, fmtInt(n.hap), tr('hap bilgi'), w),
+            stat(Icons.quiz_rounded, fmtInt(n.soru), tr('soru'), w),
+          ]);
+        }),
       ]),
     );
+  }
+}
+
+/// Canva A taslağı: lacivert cam karolarda altı ana kısayol (telefonda 3×2, genişte tek sıra).
+class _Kisayollar extends StatelessWidget {
+  const _Kisayollar();
+
+  @override
+  Widget build(BuildContext context) {
+    final ogeler = <(Key, IconData, String, VoidCallback)>[
+      (const ValueKey('kisayol-vaka'), Icons.manage_search_rounded, tr('Suç ve vaka rehberi'), () => KollukVakaScreen.open(context)),
+      (const ValueKey('kisayol-mevzuat'), Icons.gavel_rounded, tr('Mevzuat'), () => Shell.go(context, 1)),
+      (const ValueKey('kisayol-tutanak'), Icons.description_outlined, tr('Tutanaklar'), () => KollukTutanakScreen.open(context)),
+      (const ValueKey('kisayol-saha'), Icons.local_police_outlined, tr('Saha araçları'), () => Shell.go(context, 2)),
+      (const ValueKey('kisayol-hizli'), Icons.bolt_rounded, tr('Hızlı cevap'), () => _push(context, const KollukRehberiScreen())),
+      (const ValueKey('kisayol-sinav'), Icons.military_tech_outlined, tr('Sınav'), () => Shell.go(context, 3)),
+    ];
+    return LayoutBuilder(builder: (context, box) {
+      const gap = 10.0;
+      final cols = box.maxWidth >= 720 ? 6 : 3;
+      final w = (box.maxWidth - gap * (cols - 1)) / cols;
+      return Wrap(spacing: gap, runSpacing: gap, children: [
+        for (final (k, i, ad, ac) in ogeler)
+          SizedBox(
+            width: w,
+            height: 104,
+            child: Material(
+              key: k,
+              color: Colors.transparent,
+              borderRadius: BorderRadius.circular(18),
+              clipBehavior: Clip.antiAlias,
+              child: Ink(
+                decoration: BoxDecoration(
+                  gradient: _lacivert,
+                  borderRadius: BorderRadius.circular(18),
+                  border: Border.all(color: _altin.withValues(alpha: .32)),
+                  boxShadow: [BoxShadow(color: const Color(0xFF070E2A).withValues(alpha: .18), blurRadius: 10, offset: const Offset(0, 4))],
+                ),
+                child: InkWell(
+                  onTap: ac,
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(8, 12, 8, 10),
+                    child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                      Icon(i, color: _altin, size: 30),
+                      const SizedBox(height: 8),
+                      Text(ad,
+                          textAlign: TextAlign.center,
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13, height: 1.15)),
+                    ]),
+                  ),
+                ),
+              ),
+            ),
+          ),
+      ]);
+    });
   }
 }
 
