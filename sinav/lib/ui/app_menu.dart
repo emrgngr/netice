@@ -17,7 +17,10 @@ import '../core/library.dart';
 import '../core/mevzuat.dart';
 import '../core/models.dart';
 import '../core/quick_answer.dart';
+import '../core/kolluk_kutuphane.dart';
 import '../core/kolluk_sozluk.dart';
+import '../core/kolluk_tutanak.dart';
+import '../core/kolluk_vaka.dart' show kollukVakalari;
 import '../core/search.dart';
 import '../core/search_suggest.dart';
 import '../core/search_worker.dart';
@@ -47,6 +50,8 @@ import 'report.dart';
 import 'scope.dart';
 import 'score_screen.dart';
 import 'kolluk_duyuru_screen.dart';
+import 'kolluk_vaka_screen.dart';
+import 'kolluk_kutuphane_screen.dart';
 import 'kolluk_rehber_screen.dart';
 import 'kolluk_logo.dart';
 import 'netice_kolluk_screen.dart';
@@ -361,6 +366,15 @@ List<SearchEntry> searchIndex(BuildContext context) => [
         for (final m in g.items) SearchEntry(SearchKind.feature, m.title, subtitle: m.subtitle, keywords: '${g.title} ${m.keywords}', ref: m, boost: 3),
       for (final n in Library.instance.notes) SearchEntry(SearchKind.note, n.title, subtitle: n.file, keywords: n.body.length > 4000 ? n.body.substring(0, 4000) : n.body, ref: n),
       for (final e in Content.exams) SearchEntry(SearchKind.exam, e.name, subtitle: tr(e.detail), keywords: '${e.group} ${tr(e.group)} ${e.id} ${Content.regionNames[e.region] ?? ''}', ref: e, boost: 2),
+      // Netice Kolluk: suç ve vaka rehberi ile tutanak taslakları da anında bulunur.
+      if (AppFlavor.kolluk) ...[
+        for (final v in kollukVakalari)
+          SearchEntry(SearchKind.feature, v.ad, subtitle: tr('Suç ve vaka rehberi · {0}', [v.kategori]), keywords: '${v.anahtar} ${v.ozet} suç vaka olay delil',
+              ref: MenuEntry(Icons.manage_search_rounded, v.ad, v.ozet, (c) => _push(c, KollukVakaDetay(id: v.id))), boost: 4),
+        for (final t in kollukTutanaklari())
+          SearchEntry(SearchKind.feature, t.ad, subtitle: tr('Tutanak taslağı · {0}', [t.kategori]), keywords: 'tutanak ${t.dayanak}',
+              ref: MenuEntry(Icons.description_outlined, t.ad, t.kategori, (c) => kollukTutanakAc(c, t.id)), boost: 2),
+      ],
     ];
 
 void openSearchResult(BuildContext context, SearchEntry e) {
@@ -722,6 +736,40 @@ class _SearchScreenState extends State<SearchScreen> {
     _s.load().then((_) {
       if (mounted) _run();
     });
+    // Netice Kolluk: resmî metinlerde tam metin arama (kütüphane hazır olunca sonuçlar yenilenir).
+    if (AppFlavor.kolluk) {
+      final k = KollukKutuphane.instance;
+      if (!k.hazir) {
+        k.hazirla().then((_) {
+          if (mounted && _index != null) _run();
+        });
+      }
+    }
+  }
+
+  /// Netice Kolluk: sorgunun geçtiği en ilgili mevzuat maddeleri (en çok 6), milisaniyeler içinde.
+  List<SearchEntry> _maddeler(String text) {
+    if (!AppFlavor.kolluk || text.trim().length < 3) return const [];
+    final k = KollukKutuphane.instance;
+    if (!k.hazir) return const [];
+    final r = k.ara(text);
+    return [
+      for (final h in r.isabetler.take(6))
+        () {
+          final m = k.mevzuat[h.madde.mevzuat];
+          final md = h.madde;
+          final baslik = '${m.gorunenKisa} m. ${md.no}${md.baslik.isEmpty ? '' : ' · ${md.baslik}'}';
+          final metin = md.metin;
+          var bas = h.yerler.isEmpty ? 0 : (h.yerler.first - 40).clamp(0, metin.length);
+          if (bas > 0) {
+            final sp = metin.indexOf(' ', bas);
+            if (sp > 0 && sp - bas < 20) bas = sp + 1;
+          }
+          final ozet = '${bas > 0 ? '…' : ''}${metin.substring(bas, (bas + 180).clamp(0, metin.length))}'.replaceAll(RegExp(r'\s+'), ' ');
+          return SearchEntry(SearchKind.madde, baslik, subtitle: ozet,
+              ref: MenuEntry(Icons.gavel_rounded, baslik, ozet, (c) => KollukMevzuatScreen.open(c, m, madde: md.sira, sorgu: text)));
+        }(),
+    ];
   }
 
   @override
@@ -761,9 +809,12 @@ class _SearchScreenState extends State<SearchScreen> {
     final local = [for (final e in runSearch(_index!, text, perKind: 8, limit: 48)) (e, e.score(words) ?? 0)];
     final sugs = _s.suggest(text, limit: 8);
     final worker = SearchWorker.instance;
+    final maddeler = _maddeler(text);
     void show(List<(SearchEntry, double)> hits, QuickAnswer? quick) {
       final all = [...local, ...hits]..sort((a, b) => b.$2.compareTo(a.$2));
-      _results = [for (final (e, _) in all.take(48)) e];
+      // Netice Kolluk: önce en iyi özellik/vaka eşleşmeleri, hemen ardından resmî metindeki maddeler.
+      final ust = [for (final (e, sc) in all.take(3)) if (e.kind == SearchKind.feature && sc >= 10) e];
+      _results = [...ust, ...maddeler, for (final (e, _) in all.take(48)) if (!ust.contains(e)) e];
       _quick = quick;
       _sugs = sugs;
       _ghost = SearchSuggest.completionOf(text, sugs);
@@ -860,6 +911,7 @@ class _SearchScreenState extends State<SearchScreen> {
         SearchKind.hap => tr('Hap bilgiler'),
         SearchKind.question => tr('Sorular'),
         SearchKind.note => tr('Notlarım'),
+        SearchKind.madde => tr('Mevzuat maddeleri'),
       };
 
   static IconData _kindIcon(SearchKind k) => switch (k) {
@@ -869,6 +921,7 @@ class _SearchScreenState extends State<SearchScreen> {
         SearchKind.hap => Icons.medication_outlined,
         SearchKind.question => Icons.quiz_outlined,
         SearchKind.note => Icons.sticky_note_2_outlined,
+        SearchKind.madde => Icons.gavel_rounded,
       };
 
   static IconData _sugIcon(SuggestKind k) => switch (k) {
