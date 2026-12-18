@@ -3,7 +3,8 @@
 
 Kullanım: python3 tool/site/diger_siteler.py web-sitesi
 Bilgiler web-sitesi/diger-siteler.json dosyasından gelir (uygulamalar da aynı
-dosyayı okur). Her site bir kart: solda en çok 10 görselli slider, sağda logo,
+dosyayı okur). Her site bir kart: solda en çok 10 görselli slider (oran 16:9 ya da 5:1 şerit;
+şerit kartı tüm genişliği kaplar), sağda logo,
 adres, kısa tanıtım, maddeler ve "Siteyi ziyaret et" düğmesi. Slider'ı
 site.js çalıştırır (kendiliğinden geçiş, noktalar, oklar, kaydırma).
 
@@ -42,10 +43,14 @@ def kart(s):
     git = _utm(adres + '/', kimlik)
     alan_adi = re.sub(r'^https?://', '', adres)
     gorseller = s.get('gorseller', [])[:EN_COK_GORSEL]
+    # Görsellerin en/boy oranı: "16:9" (varsayılan) ya da şerit "5:1" (1200×240).
+    oen, oboy = (int(x) for x in str(s.get('oran') or '16:9').split(':'))
+    genis = oen / oboy > 2.2
+    ig, iy = (1200, 1200 * oboy // oen)
     slaytlar = ''.join(
         f'<a class="ds-slayt" href="{_e(_utm(g.get("baglanti") or adres + "/", kimlik))}" target="_blank" rel="noopener"'
         f' aria-label="{_e(ad)} {i + 1}/{len(gorseller)}" tabindex="{0 if i == 0 else -1}">'
-        f'<img src="{_e(g["src"])}" alt="{_e(g.get("alt") or ad)}" width="1280" height="720"'
+        f'<img src="{_e(g["src"])}" alt="{_e(g.get("alt") or ad)}" width="{ig}" height="{iy}"'
         f' loading="lazy" decoding="async" translate="no"></a>'
         for i, g in enumerate(gorseller))
     if not slaytlar:
@@ -62,7 +67,7 @@ def kart(s):
                  '<button type="button" class="ds-ok ds-ileri" aria-label="Sonraki">›</button>')
     maddeler = ''.join(f'<li>{_e(m)}</li>' for m in s.get('maddeler', []))
     return (
-        f'<div class="ds-kart" style="--ds-renk:{_e(s.get("renk", "#D4A63C"))}">'
+        f'<div class="ds-kart{" ds-genis" if genis else ""}" style="--ds-renk:{_e(s.get("renk", "#D4A63C"))};--ds-oran:{oen} / {oboy}">'
         f'<div class="ds-slider" aria-roledescription="carousel" aria-label="{_e(ad)}">'
         f'<div class="ds-iz">{slaytlar}</div>{oklar}{noktalar}</div>'
         f'<div class="ds-bilgi">'

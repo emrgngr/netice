@@ -10,6 +10,7 @@ import 'package:netice/main.dart';
 import 'package:netice/ui/ad_admin_screen.dart';
 import 'package:netice/ui/ad_slot.dart';
 import 'package:netice/ui/widgets.dart';
+import 'package:netice/ui/other_sites.dart';
 import 'package:netice/ui/settings_screen.dart';
 
 void main() {
@@ -407,6 +408,9 @@ void main() {
   });
 
   testWidgets('gizli hareket: logoya 4 sn içinde 5 dokunuş kod ekranını açar', (tester) async {
+    // "Diğer sitelerimiz" listesi sonradan yüklenip logoyu aşağı itmesin.
+    OtherSitesService.debugSites = const [];
+    addTearDown(() => OtherSitesService.debugSites = null);
     await tester.pumpWidget(
       StoreScope(
         store: AppStore(),

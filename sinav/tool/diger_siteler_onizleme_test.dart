@@ -17,14 +17,7 @@ void main() {
     final j = jsonDecode(File('assets/diger_siteler/diger-siteler.json').readAsStringSync());
     final sites = [for (final e in j['siteler']) OtherSite.fromJson(e)];
     expect(sites.length, 2);
-    // Noktalar görünsün diye her siteye 3 görsel (aynı dosya).
-    OtherSitesService.debugSites = [
-      for (final s in sites)
-        OtherSite(
-          id: s.id, name: s.name, url: s.url, logo: s.logo, description: s.description,
-          color: s.color, bullets: s.bullets, images: [for (var i = 0; i < 3; i++) s.images.first],
-        ),
-    ];
+    OtherSitesService.debugSites = sites;
     Future<void> wait() async {
       for (var i = 0; i < 4; i++) {
         await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 300)));
@@ -38,7 +31,7 @@ void main() {
     for (final night in [false, true]) {
       final m = night ? 'gece' : 'gunduz';
       await shot(tester, app(p, night, body()), const Size(390, 1250), 'diger_siteler_tel_$m', then: wait);
-      await shot(tester, app(p, night, body()), const Size(1280, 520), 'diger_siteler_pc_$m', then: wait);
+      await shot(tester, app(p, night, body()), const Size(1280, 860), 'diger_siteler_pc_$m', then: wait);
     }
     debugDisableShadows = true;
   });
