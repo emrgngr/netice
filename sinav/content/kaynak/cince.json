@@ -861,6 +861,630 @@
      "a": 1,
      "e": "把 yapısında fiil yalın kalamaz, ardından tümleç ya da 了 gelir; olumsuzluk 把'dan önce yer alır (没把作业做完).",
      "l": 3
+    },
+    {
+     "q": "桌子上___一本词典。（Masanın üstünde bir sözlük var.）",
+     "o": [
+      "在",
+      "着",
+      "是",
+      "有",
+      "个"
+     ],
+     "a": 3,
+     "e": "Bir yerde bir şeyin VAR olduğunu anlatan varlık cümlesinde düzen 'yer + 有 + şey'dir: 桌子上有一本词典. 在 ters düzende kullanılır, yani bilinen şey başta, yer sonda olur (词典在桌子上). 是 iki ismi eşitler; 'masanın üstü bir sözlüktür' gibi garip bir anlam verir. 着 bir fiile eklenen görünüş ekidir, tek başına yüklem olamaz; 个 ise sayı sözcüğüdür ve 一本 zaten yerindedir.",
+     "l": 1
+    },
+    {
+     "q": "我的手机___桌子上。（Telefonum masanın üstünde.）",
+     "o": [
+      "是",
+      "有",
+      "在",
+      "从",
+      "到"
+     ],
+     "a": 2,
+     "e": "Bilinen, belirli bir şeyin NEREDE bulunduğunu söylerken düzen 'şey + 在 + yer'dir: 我的手机在桌子上. 有 ters düzen ister (桌子上有一个手机) ve belirsiz bir nesne tanıtır; 'telefonum masanın üstüne sahip' anlamsız olur. 是 iki ismi denk tutar, konum bildirmez. 从 'den' ve 到 'e kadar' yön edatlarıdır; arkalarından bir fiil gerekir, tek başlarına 'bulunmak' anlamı taşımazlar.",
+     "l": 1
+    },
+    {
+     "q": "Sıfat yüklemli cümleler bakımından aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "她是漂亮。",
+      "她有漂亮。",
+      "她漂亮很。",
+      "她很漂亮。",
+      "她漂亮是。"
+     ],
+     "a": 3,
+     "e": "Çincede sıfat doğrudan yüklem olur, araya 是 girmez; olumlu cümlede sıfatın önüne genellikle derece zarfı 很 eklenir: 她很漂亮. Türkçedeki '-dır' ekini 是 ile karşılamak Türk öğrencilerin en sık hatasıdır, bu yüzden 是 kullanan biçimler yanlıştır. 有 'sahip olmak' fiilidir, sıfatla yüklem kurmaz. Zarf her zaman nitelediği sözcükten önce gelir; 很 sıfatın arkasına konamaz.",
+     "l": 2
+    },
+    {
+     "q": "我想买一___运动鞋。（Bir çift spor ayakkabı almak istiyorum.）",
+     "o": [
+      "只",
+      "双",
+      "条",
+      "张",
+      "件"
+     ],
+     "a": 1,
+     "e": "Çift hâlinde kullanılan şeyler için 双 kullanılır: 一双鞋 (bir çift ayakkabı), 一双筷子 (bir çift yemek çubuğu), 一双手. 只 tek bir ayakkabı ya da hayvan için kullanılabilir (一只鞋 = tek ayakkabı), ama cümle 'bir çift' dediği için yanlıştır. 件 giysiler (一件衬衫), 条 pantolon ve etek, 张 düz nesneler içindir; ayakkabı çiftini bunlarla saymak dil bilgisi hatasıdır.",
+     "l": 2
+    },
+    {
+     "q": "那___是我们的汉语老师。（O kişi bizim Çince öğretmenimizdir.）",
+     "o": [
+      "张",
+      "位",
+      "辆",
+      "本",
+      "只"
+     ],
+     "a": 1,
+     "e": "İnsanlar için genel sayı sözcüğü 个'dır; saygı gösterilen kişiler (öğretmen, misafir, müşteri) için ise kibar sayı sözcüğü 位 kullanılır: 那位老师, 这位先生, 几位? 只 hayvanlar ve eşli nesnelerin teki içindir; bir öğretmene 只 demek hem yanlış hem kabadır. 本 kitap, 张 düz yüzeyli nesne, 辆 araç sayar. İşaret sözcüğü 这/那 ile isim arasına da sayı sözcüğü girmek zorundadır.",
+     "l": 2
+    },
+    {
+     "q": "这本书___钱？（Bu kitap ne kadar?）",
+     "o": [
+      "多少",
+      "什么",
+      "怎么",
+      "几",
+      "哪"
+     ],
+     "a": 0,
+     "e": "Fiyat ve cevabı on ya da daha büyük olabilecek miktarlar 多少 ile sorulur: 多少钱? 几 küçük sayılar (genellikle 10'dan az) için kullanılır ve arkasından bir sayı sözcüğü ister (几本书, 几点); '几钱' biçimi yanlıştır. 什么 'ne', 哪 'hangi' anlamındadır ve miktar sormaz. 怎么 'nasıl' ya da 'neden' sorar; fiyat sorusu kuramaz.",
+     "l": 1
+    },
+    {
+     "q": "服务员，请给我一___咖啡。",
+     "o": [
+      "辆",
+      "本",
+      "杯",
+      "条",
+      "件"
+     ],
+     "a": 2,
+     "e": "İçecekler kabına göre sayılır: 一杯咖啡 (bir fincan/bardak kahve), 一杯水, 一瓶啤酒 (bir şişe bira), 一碗饭 (bir kâse pilav). Kap adı burada sayı sözcüğü işlevi görür. 本 kitaplar, 件 giysi ve olaylar, 辆 tekerlekli araçlar, 条 uzun ve ince şeyler içindir; hiçbiri kahve gibi bir içeceğin ölçüsünü vermez. Garsona yapılan bu sipariş kalıbı sınavlarda ve günlük dilde çok sık geçer.",
+     "l": 1
+    },
+    {
+     "q": "他明天___来上课，他要去医院。",
+     "o": [
+      "别",
+      "没有",
+      "还",
+      "没",
+      "不"
+     ],
+     "a": 4,
+     "e": "Gelecekteki ya da istemeye bağlı bir eylemi olumsuzlarken 不 kullanılır: 明天不来 'yarın gelmeyecek'. 没 ve 没有 geçmişte gerçekleşmemiş eylemi olumsuzlar (昨天没来); 'yarın' ile birlikte kullanılamaz. 别 'yapma' anlamında olumsuz emirdir, üçüncü kişi hakkında bilgi veren bu cümleye uymaz. 还 'hâlâ, daha' demektir ve olumsuzluk bildirmez. Kural: geçmiş için 没, gelecek ve alışkanlık için 不.",
+     "l": 1
+    },
+    {
+     "q": "我昨天身体不舒服，___去上班。",
+     "o": [
+      "没有过",
+      "不",
+      "没",
+      "别",
+      "不是"
+     ],
+     "a": 2,
+     "e": "Geçmişte gerçekleşmemiş bir eylem 没 (ya da 没有) ile olumsuzlanır: 昨天没去上班 'dün işe gitmedim'. 不 geçmiş olayı anlatırken kullanılmaz; 'gitmem, gitmek istemem' gibi istek ya da alışkanlık anlamı verir. 别 olumsuz emirdir. 没有过 'hiç …medim' deneyim anlamı taşır ve 过 fiilden sonra gelmelidir (没去过); burada tek bir günün olayı anlatıldığı için uygun değildir. 不是 isim cümlesini olumsuzlar.",
+     "l": 1
+    },
+    {
+     "q": "你明天去___去长城？",
+     "o": [
+      "不",
+      "没",
+      "也",
+      "吗",
+      "呢"
+     ],
+     "a": 0,
+     "e": "Olumlu-olumsuz soru (A-不-A) fiil ya da sıfatın olumlu ve olumsuz hâlini yan yana koyarak kurulur: 去不去? 是不是? 好不好? Bu yapıda sonuna 吗 eklenmez, çünkü soru anlamı zaten yapıdan gelir; bu nedenle 吗 de yanlış olur. 没 geçmiş için kullanılır (去没去 'gitti mi'), cümledeki 明天 ile çelişir. 呢 ve 也 fiili ikilemeye uymaz, cümleyi bozar.",
+     "l": 1
+    },
+    {
+     "q": "已经十二点了，我们一起去吃午饭___！",
+     "o": [
+      "呢",
+      "的",
+      "过",
+      "吗",
+      "吧"
+     ],
+     "a": 4,
+     "e": "Öneri, teklif ve yumuşak rica bildiren cümle sonu edatı 吧'dır: 我们走吧 'haydi gidelim', 一起去吃饭吧. Cümle ünlemle biten bir teklif olduğundan soru edatı 吗 uymaz; 吗 evet-hayır sorusu kurar ve soru işaretiyle kullanılır. 呢 karşı soru ve süreklilik bildirir. 的 geçmiş olayın ayrıntısını vurgulayan 是…的 yapısında, 过 ise deneyim için fiilden sonra gelir.",
+     "l": 1
+    },
+    {
+     "q": "我最近很忙，你___？（Ben bu aralar çok meşgulüm, ya sen?）",
+     "o": [
+      "的",
+      "吗",
+      "了",
+      "呢",
+      "吧"
+     ],
+     "a": 3,
+     "e": "Önce söylenen bir şeyi karşı tarafa 've sen?, ya sen?' diye kısaca yöneltmek için isimden sonra 呢 kullanılır: 我很好，你呢? 吗 bir yüklem içeren tam soruyu evet-hayır sorusuna çevirir; yalnız bir zamirden sonra gelemez (你吗 yanlıştır). 吧 öneri ya da tahmin bildirir; 了 durum değişikliği, 的 ise niteleme ve vurgu için kullanılır. Hiçbiri 'ya sen?' anlamını vermez.",
+     "l": 1
+    },
+    {
+     "q": "他刚来这个城市，___都不认识。（Bu şehre yeni geldi, kimseyi tanımıyor.）",
+     "o": [
+      "几",
+      "哪儿",
+      "谁",
+      "怎么",
+      "什么"
+     ],
+     "a": 2,
+     "e": "Soru sözcükleri 都/也 ve olumsuzlukla birlikte 'hiç kimse, hiçbir şey, hiçbir yer' anlamı verir: 谁都不认识 'kimseyi tanımıyor', 什么都不知道 'hiçbir şey bilmiyor', 哪儿都不去 'hiçbir yere gitmiyor'. Gloss 'kimseyi' dediği için kişi sorusu 谁 gerekir. 什么 'hiçbir şeyi' anlamına gelir; dil bilgisi açısından doğru olsa da Türkçe karşılıkla uyuşmaz. 哪儿 yer, 怎么 yol-yöntem, 几 küçük sayı sorar.",
+     "l": 3
+    },
+    {
+     "q": "我现在不喝咖啡___。（Artık kahve içmiyorum.）",
+     "o": [
+      "了",
+      "过",
+      "着",
+      "呢",
+      "的"
+     ],
+     "a": 0,
+     "e": "Cümle sonundaki 了 bir durum değişikliğini bildirir: 不喝咖啡了 'eskiden içiyordum, artık içmiyorum'. Türkçedeki 'artık' anlamının karşılığı budur. 过 fiile eklenen deneyim ekidir ve cümle sonunda olumsuz yapıya bağlanmaz. 着 süren durum bildirir. 的 vurgu yapar ama değişiklik anlamı katmaz. 呢 süreklilik ya da karşı soru içindir; 'artık' anlamını vermez.",
+     "l": 2
+    },
+    {
+     "q": "“我在这儿住了三年了。” cümlesinin anlamı hangisidir?",
+     "o": [
+      "Burada üç yıl oturdum (artık oturmuyorum).",
+      "Üç yıl önce buradan taşındım.",
+      "Üç yıldır burada oturuyorum (hâlâ oturuyorum).",
+      "Burada üç yıl daha oturacağım.",
+      "Üç yıl sonra buraya taşınacağım."
+     ],
+     "a": 2,
+     "e": "Fiilden sonra 了 + süre + cümle sonu 了 yapısı, eylemin o süre boyunca devam ettiğini ve hâlâ sürdüğünü gösterir: 住了三年了 'üç yıldır oturuyorum'. Sondaki 了 olmasaydı (住了三年) eylemin bittiği, yani 'üç yıl oturdum' anlamı ağır basardı; bu yüzden 'artık oturmuyorum' yorumu yanlıştır. Cümlede gelecek bildiren 要, 会 ya da 还要 olmadığı için 'taşınacağım, daha oturacağım' yorumları da yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "墙上挂___一张中国地图。（Duvarda bir Çin haritası asılı duruyor.）",
+     "o": [
+      "地",
+      "过",
+      "呢",
+      "着",
+      "得"
+     ],
+     "a": 3,
+     "e": "Bir yerde bir şeyin belli bir durumda bulunduğunu anlatan yapı 'yer + fiil + 着 + nesne'dir: 墙上挂着一张地图, 门口站着一个人. 着 eylemin sonucunda oluşan durumun sürdüğünü gösterir; Türkçedeki 'asılı duruyor' karşılığı budur. 过 geçmişteki bir deneyimi bildirir ve 'duruyor' anlamı vermez. 得 derece tümleci, 地 zarf işaretidir. 呢 cümle sonunda kullanılır, fiilden hemen sonra gelmez.",
+     "l": 2
+    },
+    {
+     "q": "他笑___说：“没问题，我来帮你。”（Gülerek “Sorun değil, ben yardım ederim.” dedi.）",
+     "o": [
+      "得",
+      "了",
+      "的",
+      "过",
+      "着"
+     ],
+     "a": 4,
+     "e": "İki fiil arasında 'V1 + 着 + V2' yapısı, birinci eylemin ikinci eylemi yaparken süren bir tarz olduğunu gösterir: 笑着说 'gülerek söyledi', 坐着看书 'oturarak kitap okumak'. Türkçedeki '-arak' zarf-fiiline karşılık gelir. 了 birinci eylemi bitirip ikincisine geçmeyi anlatırdı ('güldü, sonra söyledi'), eşzamanlılığı vermez. 得 sonuna derece tümleci ister; 过 deneyim bildirir; 的 isim niteler.",
+     "l": 3
+    },
+    {
+     "q": "你给我打电话的时候，我___洗澡呢，所以没听见。",
+     "o": [
+      "快要",
+      "已经",
+      "刚才",
+      "正在",
+      "曾经"
+     ],
+     "a": 3,
+     "e": "Belirli bir anda sürmekte olan eylem 正在…呢 ile anlatılır: 我正在洗澡呢 'duş alıyordum'. Cümledeki '…的时候' (…dığında) bir an belirtir; o anda süren eylem için 正在 gerekir. 已经 'çoktan' anlamında bitmişliği, 曾经 geçmişteki bir deneyimi, 刚才 'az önce' anlamında bir zaman noktasını, 快要 ise yaklaşan bir olayı bildirir. Bu dördü 呢 ile birlikte 'o sırada yapıyordum' anlamını kuramaz.",
+     "l": 2
+    },
+    {
+     "q": "明天就要考试___，你准备好了吗？",
+     "o": [
+      "吗",
+      "了",
+      "过",
+      "的",
+      "着"
+     ],
+     "a": 1,
+     "e": "Yakın gelecekte olacak bir şey '要…了', '快要…了' ya da '就要…了' kalıbıyla anlatılır; cümle sonundaki 了 kalıbın zorunlu parçasıdır: 明天就要考试了 'yarın artık sınav var'. Belirli bir zaman ifadesi (明天) olduğunda 快要 değil 就要 tercih edilir. 过 ve 着 görünüş ekleri fiile bağlanır, kalıbı tamamlamaz. 吗 soru edatıdır ve burada ikinci cümlede zaten yer alır. 的 ise yakın gelecek anlamı vermez.",
+     "l": 2
+    },
+    {
+     "q": "老师说的话我都听___了。（Öğretmenin söylediklerinin hepsini dinleyip anladım.）",
+     "o": [
+      "到",
+      "懂",
+      "完",
+      "见",
+      "开"
+     ],
+     "a": 1,
+     "e": "Sonuç tümleci fiilin sonucunu gösterir: 听懂 'dinleyip anlamak', 看懂 'okuyup anlamak'. Gloss 'anladım' dediği için 懂 gerekir. 听完 'dinlemeyi bitirmek' dil bilgisi bakımından doğrudur ama anlamamayı da kapsar; Türkçe karşılıkla uyuşmaz. 听见 ve 听到 'duymak' anlamındadır, kavramayı değil algılamayı bildirir. 听开 diye bir birleşim yoktur. Sınavda gloss sonuç tümlecini seçmenin anahtarıdır.",
+     "l": 2
+    },
+    {
+     "q": "我看___他了，他就站在门口。（Onu gördüm, tam kapıda duruyordu.）",
+     "o": [
+      "完",
+      "会",
+      "懂",
+      "开",
+      "见"
+     ],
+     "a": 4,
+     "e": "看 'bakmak' eylemidir; bakmanın sonucunda görmeyi 见 (ya da 到) sonuç tümleci verir: 看见他了 'onu gördüm'. Türkçede 'bakmak' ile 'görmek' ayrı fiillerken Çincede ikincisi tümleçle kurulur. 看懂 'okuyup anlamak' anlamındadır ve bir kişi için kullanılmaz. 看完 'izlemeyi bitirmek', 看会 'bakarak öğrenmek', 看开 ise 'bir şeyi dert etmemek' gibi mecazi anlam taşır.",
+     "l": 2
+    },
+    {
+     "q": "这个字写得太小了，我看不___。（Bu karakter çok küçük yazılmış, net göremiyorum.）",
+     "o": [
+      "过",
+      "了",
+      "清楚",
+      "着",
+      "得"
+     ],
+     "a": 2,
+     "e": "Olanak tümleci 'fiil + 得/不 + sonuç tümleci' biçiminde kurulur: 看得清楚 'net görebilmek', 看不清楚 'net görememek'. 不'dan sonra mutlaka bir sonuç ya da yön tümleci gelmelidir; bu yüzden yalnız 清楚 bu boşluğu tamamlar. 得 olumlu biçimin işaretidir ve 不 ile aynı yerde kullanılmaz. 了, 过 ve 着 görünüş ekleridir; olanak tümlecinin parçası olamazlar, '看不了' ise 'bakamam' gibi ayrı bir anlama gelir.",
+     "l": 3
+    },
+    {
+     "q": "这么多菜，我们两个人吃得___吗？（Bu kadar yemeği iki kişi bitirebilir miyiz?）",
+     "o": [
+      "见",
+      "完",
+      "到",
+      "开",
+      "懂"
+     ],
+     "a": 1,
+     "e": "Olanak tümlecinde 吃得完 'yiyip bitirebilmek', 吃不完 'bitirememek' demektir. Gloss 'bitirebilir miyiz' dediği için 完 gerekir. 吃得到 'yiyebilme fırsatı bulmak' anlamına gelir (ör. bir yemeği bir şehirde bulabilmek); miktarı bitirmeyi anlatmaz. 见 ve 懂 algılama ve anlama bildirir, yemekle birleşmez. 吃得开 ise 'sevilmek, iş çevirebilmek' gibi deyimsel bir anlam taşır.",
+     "l": 3
+    },
+    {
+     "q": "他从二楼走___来了。（İkinci kattan aşağı indi.）",
+     "o": [
+      "上",
+      "过",
+      "下",
+      "进",
+      "出"
+     ],
+     "a": 2,
+     "e": "Yön tümleci, hareketin yönünü fiilin arkasında gösterir: 走下来 'yürüyerek aşağı inmek', 走上去 'yukarı çıkmak', 走进来 'içeri girmek', 走出去 'dışarı çıkmak'. Gloss 'aşağı indi' dediği için 下 gerekir. 上 yukarı yönü verir ve anlamı tersine çevirir. 进 içeri, 出 dışarı yönüdür; katlar arası hareketi anlatmaz. 来 hareketin konuşana doğru olduğunu gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Yön tümleci ile yer adının sırası bakımından aşağıdaki cümlelerden hangisi doğrudur?",
+     "o": [
+      "他已经回家去了。",
+      "他已经家回去了。",
+      "他已经回去家了。",
+      "他已经回去了家。",
+      "他已经去回家了。"
+     ],
+     "a": 0,
+     "e": "Bileşik yön tümlecinde (回去, 进来, 上去…) yer bildiren nesne, 来/去'dan önce, iki parçanın arasına girer: 回家去, 进教室来, 上楼去. Yer adını 来/去'dan sonraya koymak (回去家, 回去了家) Çince'de yanlıştır; Türkçe sıraya göre kurulan bu hata sık görülür. Yer adını fiilin önüne almak ya da 去 ile 回'ün sırasını değiştirmek cümleyi tamamen bozar.",
+     "l": 3
+    },
+    {
+     "q": "“Her gün sekiz saat uyuyorum.” cümlesinin doğru Çincesi hangisidir?",
+     "o": [
+      "我每天八个小时睡。",
+      "我睡每天八个小时。",
+      "每天我八个小时睡觉。",
+      "我八个小时每天睡。",
+      "我每天睡八个小时。"
+     ],
+     "a": 4,
+     "e": "Zaman noktası (每天, 昨天) fiilden önce, süre (八个小时, 两年) ise fiilden sonra gelir: 我每天睡八个小时. Türk öğrenciler süreyi Türkçedeki gibi fiilin önüne koyma eğilimindedir; '八个小时睡' biçimindeki seçenekler bu yüzden yanlıştır. Zaman noktası fiil ile özne arasında ya da öznenin önünde durur; fiilden sonra gelemez, '睡每天' yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "我去过两___上海。（Şanghay'a iki kez gittim.）",
+     "o": [
+      "次",
+      "本",
+      "个",
+      "点",
+      "年"
+     ],
+     "a": 0,
+     "e": "Eylemin kaç kez yapıldığı sıklık tümleci 次 ile anlatılır ve fiilden sonra gelir: 去过两次 'iki kez gitmek'. Sayı 两 ile kullanılır. 个 nesneleri sayar, eylem sayısını vermez. 点 saat bildirir ('saat iki'), 年 ise süre bildirir ('iki yıl'); bunlar 'kez' anlamı taşımaz. 本 kitap sayı sözcüğüdür. 过 deneyim bildirdiği için cümle 'iki kez gitmişliğim var' anlamına gelir.",
+     "l": 2
+    },
+    {
+     "q": "我今天发烧了，不___去上课。（Bugün ateşim var, derse gidemem.）",
+     "o": [
+      "能",
+      "得",
+      "会",
+      "想",
+      "要"
+     ],
+     "a": 0,
+     "e": "Koşulların izin vermediği durumda 'yapamamak' 不能 ile anlatılır: 发烧了，不能去 'ateşim var, gidemem'. 不会 'bilmemek' (yetenek) ya da 'olmayacak' (tahmin) anlamı verir; hastalık nedeniyle yapamamayı karşılamaz. 不想 'istemiyorum', 不要 'yapma, istemem' demektir; isteksizlik bildirir. 得 (děi) 'zorunda olmak' anlamında olumsuzu 不用'dur, '不得' farklı anlama gelir.",
+     "l": 2
+    },
+    {
+     "q": "明天是星期天，你___早起，多睡一会儿吧。（Yarın pazar, erken kalkmana gerek yok.）",
+     "o": [
+      "没",
+      "不会",
+      "不用",
+      "别",
+      "不能"
+     ],
+     "a": 2,
+     "e": "'Gerek yok' anlamı 不用 (ya da 不必) ile verilir: 不用早起. 'Zorunda olmak' anlamındaki 得 (děi) ve 要'nın olumsuzu da 不用'dur. 不能 'yapamazsın, yasak' anlamı verir; erken kalkmayı yasaklamak gloss ile uyuşmaz. 别 'yapma' emridir, 'gerek yok' kadar yumuşak değildir ve yasak anlamına kayar. 不会 yetenek ya da tahmin, 没 ise geçmiş olumsuzu bildirir.",
+     "l": 3
+    },
+    {
+     "q": "我们都应该___他学习。（Hepimiz onu örnek almalıyız / ondan öğrenmeliyiz.）",
+     "o": [
+      "离",
+      "被",
+      "把",
+      "比",
+      "向"
+     ],
+     "a": 4,
+     "e": "向 'yöne, doğru' anlamındaki edattır; '向 + kişi + 学习' kalıbı 'birini örnek almak, ondan öğrenmek' demektir. 被 edilgen yapı, 把 nesneyi öne alma yapısıdır; ikisi de burada anlamsız bir cümle üretir. 离 iki yer ya da zaman arasındaki uzaklığı, 比 karşılaştırmayı bildirir. 跟他学习 de kullanılabilirdi ama seçenekler arasında yoktur.",
+     "l": 2
+    },
+    {
+     "q": "一直___前走，过了红绿灯就到了。",
+     "o": [
+      "往",
+      "对",
+      "给",
+      "被",
+      "离"
+     ],
+     "a": 0,
+     "e": "Hareketin yönünü bildiren edat 往'dır: 往前走 'düz ileri yürü', 往左拐 'sola dön'. Yol tarifinde çok sık kullanılır. 离 uzaklık bildirir (学校离这儿很近). 对 'karşı, -e' anlamında tutum ve davranış yönelimi içindir. 给 'için, -e' anlamında alıcıyı gösterir. 被 edilgen yapı kurar. Hiçbiri yürüme yönünü göstermez.",
+     "l": 1
+    },
+    {
+     "q": "今天比昨天___冷。",
+     "o": [
+      "更",
+      "最",
+      "很",
+      "非常",
+      "太"
+     ],
+     "a": 0,
+     "e": "比 ile kurulan karşılaştırmada sıfatın önüne 很, 非常, 太 gibi derece zarfları gelemez; yalnız 更 ya da 还 'daha da' anlamında kullanılabilir: 今天比昨天更冷. Türkçedeki 'çok daha soğuk' anlamı istenirse fark sıfattan sonra verilir: 冷多了, 冷得多. 最 'en' anlamında üstünlük bildirir ve 比 ile birlikte kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "我的手机跟你的___，都是黑色的。",
+     "o": [
+      "同时",
+      "更",
+      "一起",
+      "比较",
+      "一样"
+     ],
+     "a": 4,
+     "e": "Eşitlik 'A 跟/和 B 一样 (+ sıfat)' kalıbıyla kurulur: 我的手机跟你的一样 'telefonum seninkiyle aynı'. 一起 'birlikte' anlamındadır ve eylemle kullanılır (跟你一起去). 同时 'aynı anda' demektir. 比较 'oldukça, görece' ya da 'karşılaştırmak' anlamındadır ve 跟 ile eşitlik kurmaz. 更 'daha' anlamında 比 ile kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Karşılaştırma ve derece tümleci bakımından aşağıdaki cümlelerden hangisi doğrudur?",
+     "o": [
+      "他跑得快比我。",
+      "他跑比我得快。",
+      "他跑得比我很快。",
+      "他跑得比我快。",
+      "他比我很跑得快。"
+     ],
+     "a": 3,
+     "e": "Derece tümleciyle karşılaştırmada 比 B, 得'dan sonra ya da fiilden önce yer alır: 他跑得比我快 ya da 他比我跑得快. 得 fiile bitişik kalmalıdır; araya 比 girmez. Karşılaştırmada sıfatın önüne 很 konamaz, bu yüzden '比我很快' yanlıştır. 比 B öğesi sıfattan sonraya da atılamaz. Doğru seçenekteki kalıp sınavda sık sorulan biçimdir.",
+     "l": 3
+    },
+    {
+     "q": "“Uçakla gelmedim (trenle geldim).” cümlesinin doğru Çincesi hangisidir?",
+     "o": [
+      "我不是坐飞机来的。",
+      "我坐飞机没来的。",
+      "我是不坐飞机来的。",
+      "我不坐飞机来了。",
+      "我没是坐飞机来的。"
+     ],
+     "a": 0,
+     "e": "是…的 yapısı geçmişteki bir olayın aracını, zamanını, yerini vurgular; olumsuzu 是'nin önüne 不 getirilerek yapılır: 不是…的. 是 hiçbir zaman 没 ile olumsuzlanmaz, '没是' yanlıştır. Olumsuzluğu 是'den sonraya almak vurgunun yerini bozar. 我不坐飞机来了 'artık uçakla gelmeyeceğim' gibi gelecekle ilgili bir değişiklik bildirir, geçmişteki aracı vurgulamaz.",
+     "l": 3
+    },
+    {
+     "q": "被 yapısında olumsuzluğun yeri bakımından aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "我的自行车被没偷走。",
+      "我的自行车没被偷走。",
+      "我的自行车被偷没走。",
+      "我的自行车被偷走没。",
+      "我的自行车不被偷走了。"
+     ],
+     "a": 1,
+     "e": "被 ve 把 yapılarında olumsuzluk sözcüğü ve yardımcı fiiller 被/把'dan önce gelir: 没被偷走 'çalınmadı', 没把作业做完. Olumsuzluğu 被'den sonraya ya da fiilin arasına almak yanlıştır. Geçmişte gerçekleşmeyen bir olay için 不 değil 没 kullanılır; ayrıca 没 ile cümle sonu 了 birlikte kullanılmaz. Olumsuzluk sözcüğü cümle sonuna da gelemez.",
+     "l": 3
+    },
+    {
+     "q": "妈妈___我早点儿回家。（Annem erken eve dönmemi söyledi.）",
+     "o": [
+      "把",
+      "对",
+      "比",
+      "被",
+      "让"
+     ],
+     "a": 4,
+     "e": "Ettirgen yapı 'A + 让/叫 + B + fiil' biçimindedir ve 'A, B'ye bir şeyi yaptırır ya da yapmasını söyler' anlamı verir: 妈妈让我早点儿回家. 被 edilgendir ve 'anne tarafından …ildi' anlamına kayar; arkasında 'dönmek' gibi geçişsiz bir fiil anlamsızdır. 把 nesneyi öne alır, ardından bir işlem fiili ister. 对 tutum, 比 karşılaştırma bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Ayrılabilen fiiller (离合词) bakımından aşağıdaki cümlelerden hangisi doğrudur?",
+     "o": [
+      "我见面他过。",
+      "我跟他见过面。",
+      "我见过面他。",
+      "我见面过他。",
+      "我跟他面见过。"
+     ],
+     "a": 1,
+     "e": "见面 'görüşmek' ayrılabilen bir fiildir: 见 fiil, 面 nesnedir. Bu yüzden başka bir nesne alamaz; görüşülen kişi 跟 + kişi ile fiilden önce verilir. 过 ve 了 gibi ekler fiilin parçası 见'den sonra, 面'dan önce girer: 见过面. '见面他' Türkçe 'onunla görüşmek' sırasının aktarımıdır ve yanlıştır. Aynı kural 睡觉, 洗澡, 帮忙 için geçerlidir.",
+     "l": 3
+    },
+    {
+     "q": "___你每天坚持练习，就一定能说好汉语。",
+     "o": [
+      "只要",
+      "虽然",
+      "不但",
+      "只有",
+      "除了"
+     ],
+     "a": 0,
+     "e": "只要…就 'yeter ki … olsun, … olur' anlamında yeterli koşul bildirir: 只要坚持练习，就能说好. 只有 ise 'ancak … ise' anlamında zorunlu koşul bildirir ve 就 ile değil 才 ile eşleşir; bu yüzden buraya uymaz. 虽然 但是 ile karşıtlık, 不但 而且 ile ekleme kurar. 除了 以外 ile 'dışında' anlamı verir; hiçbiri 就 ile koşul ilişkisi kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "___天气怎么样，他每天早上都去跑步。",
+     "o": [
+      "只有",
+      "如果",
+      "因为",
+      "不管",
+      "虽然"
+     ],
+     "a": 3,
+     "e": "不管 (ya da 无论) bir soru sözcüğü veya seçenek ile birlikte kullanılır ve 都 ile eşleşir: 不管天气怎么样，他都去 'hava nasıl olursa olsun gider'. Cümlede 怎么样 soru sözcüğü ve 都 bulunduğu için yalnız 不管 uygundur. 虽然 karşıtlık bildirir ve soru sözcüğüyle kullanılmaz. 如果 ve 因为 koşul ve neden bildirir; 只有 ise 才 ile eşleşir.",
+     "l": 3
+    },
+    {
+     "q": "我们先去吃饭，___去看电影。",
+     "o": [
+      "所以",
+      "然后",
+      "而且",
+      "但是",
+      "以前"
+     ],
+     "a": 1,
+     "e": "Ardışık eylemler 先…然后… (önce …, sonra …) ile anlatılır: 先吃饭，然后去看电影. 以前 'önce' anlamındadır ve bir fiil ya da isimden sonra gelir; 先 ile kurulmuş cümlede 'sonra' gerekir. 所以 sonuç, 但是 karşıtlık, 而且 ekleme bildirir; sıralama ilişkisi kurmazlar. Bu kalıp günlük planlarda ve yol tariflerinde çok sık kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "“他们不都是学生。” cümlesinin anlamı hangisidir?",
+     "o": [
+      "Onlar da öğrenci değil.",
+      "Hepsi öğrenci değil; bazıları öğrenci.",
+      "Hiçbiri öğrenci değil.",
+      "Hepsi öğrenci.",
+      "Yalnızca onlar öğrenci değil."
+     ],
+     "a": 1,
+     "e": "都 ile 不'nun sırası kapsamı değiştirir. 不都 kısmi olumsuzluktur: 'hepsi … değil' yani bazıları öyle, bazıları değil. 都不 ise tam olumsuzluktur: 他们都不是学生 'hiçbiri öğrenci değil'. Bu yüzden 'hiçbiri öğrenci değil' yorumu 都不 için geçerli olurdu. 也 'de/da' anlamındadır, cümlede yer almadığından 'onlar da' yorumu yanlıştır. 只 olmadığı için 'yalnızca' anlamı da yoktur.",
+     "l": 3
+    },
+    {
+     "q": "他昨天迟到了，今天___迟到了。",
+     "o": [
+      "刚",
+      "才",
+      "又",
+      "再",
+      "就"
+     ],
+     "a": 2,
+     "e": "Geçmişte tekrarlanan eylem için 又 kullanılır: 今天又迟到了 'bugün yine geç kaldı'. 再 ise henüz olmamış, gelecekteki tekrarı anlatır (明天再来). Cümlede 了 eylemin gerçekleştiğini gösterdiği için 再 uygun değildir. 才 'ancak, geç', 刚 'yeni, az önce', 就 ise 'hemen, erken' anlamındadır; tekrar bildirmez. 又 ile 再 ayrımı sınavların en sevdiği noktalardandır.",
+     "l": 2
+    },
+    {
+     "q": "下课___，我们一起去打篮球吧。（Dersten sonra birlikte basketbol oynayalım.）",
+     "o": [
+      "然后",
+      "后来",
+      "时候",
+      "以前",
+      "以后"
+     ],
+     "a": 4,
+     "e": "Bir olaydan sonrasını anlatmak için olay ifadesinden sonra 以后 (ya da 之后) gelir: 下课以后 'dersten sonra'. Türkçedeki son-ek düzeniyle aynıdır. 以前 'önce' anlamı verir ve gloss ile çelişir. 时候 tek başına değil '…的时候' biçiminde kullanılır. 然后 bir yan cümlenin başına gelir, fiilin arkasına eklenmez. 后来 geçmişteki bir olayın ardından 'sonra, daha sonra' demektir; gelecek planı için kullanılmaz.",
+     "l": 2
+    },
+    {
+     "q": "我小___时候住在北京。（Küçükken Pekin'de yaşıyordum.）",
+     "o": [
+      "了",
+      "得",
+      "地",
+      "的",
+      "着"
+     ],
+     "a": 3,
+     "e": "'…iken, …dığı zaman' anlamı '…的时候' kalıbıyla verilir: 我小的时候 'küçükken', 吃饭的时候 'yemek yerken'. Burada 的, 时候 ismini niteleyen yapıyı bağlar. 得 fiilden sonra derece tümleci, 地 fiilden önce zarf işaretidir; isimle kullanılmaz. 了 tamamlanma, 着 süren durum bildirir ve 时候'dan önce gelemez.",
+     "l": 1
+    },
+    {
+     "q": "这件衣服你觉得___？（Bu elbiseyi nasıl buluyorsun?）",
+     "o": [
+      "什么",
+      "哪儿",
+      "为什么",
+      "怎么样",
+      "怎么"
+     ],
+     "a": 3,
+     "e": "Görüş ve değerlendirme sormak için 怎么样 kullanılır: 你觉得怎么样? 'nasıl buluyorsun?', 天气怎么样? 'hava nasıl?'. 怎么 tek başına bir fiilden önce gelir ve yöntem ya da şaşkınlık bildirir (怎么走?). 什么 'ne', 哪儿 'nerede', 为什么 'neden' anlamındadır; hiçbiri bir nesne hakkındaki kanaati sormaz.",
+     "l": 1
+    },
+    {
+     "q": "你___高？（Boyun kaç?）",
+     "o": [
+      "哪",
+      "怎么",
+      "多",
+      "什么",
+      "几"
+     ],
+     "a": 2,
+     "e": "Ölçü ve derece sorusu '多 + tek heceli sıfat' ile kurulur: 你多高? 'boyun ne kadar?', 多大? 'kaç yaşındasın?', 多远? 'ne kadar uzak?', 多长? 'ne kadar uzun?'. 几 bir sayı sözcüğüyle kullanılır (几岁), sıfatın önüne gelmez. 什么 'ne', 哪 'hangi' anlamındadır. 怎么 'nasıl' demektir; 怎么高 Çincede doğal değildir.",
+     "l": 2
+    },
+    {
+     "q": "“不是” ifadesinin doğru okunuşu (ton değişimiyle) hangisidir?",
+     "o": [
+      "bù shì",
+      "bú shì",
+      "bǜ shì",
+      "bǔ shì",
+      "bū shì"
+     ],
+     "a": 1,
+     "e": "不 (bù) dördüncü tondadır; ancak kendisinden sonraki hece de dördüncü tonda olduğunda ikinci tona dönüşür: 不是 bú shì, 不去 bú qù, 不对 bú duì. Diğer tonlardan önce bù olarak kalır (不好 bù hǎo, 不来 bù lái). 是 dördüncü ton taşıdığı için bù shì okunuşu kuralı uygulamaz. Üçüncü ya da birinci ton okunuşlar bu sözcükte hiç görülmez; ü ise bu sözcükte yer almaz.",
+     "l": 3
     }
    ]
   },
@@ -1711,6 +2335,591 @@
      ],
      "a": 1,
      "e": "打折 'indirim yapmak'tır; 八折 fiyatın %80'inin ödendiğini, yani %20 indirimi gösterir.",
+     "l": 3
+    },
+    {
+     "q": "“总统” (zǒngtǒng) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "cumhurbaşkanı, devlet başkanı",
+      "milletvekili",
+      "başbakan",
+      "belediye başkanı",
+      "bakan"
+     ],
+     "a": 0,
+     "e": "总统 'cumhurbaşkanı, devlet başkanı' demektir; 总 'genel, baş', 统 'yönetmek' anlamı taşır. Siyaset haberlerinde sık geçen yakın sözcüklerle karıştırılmamalıdır: 总理 başbakan, 部长 bakan, 议员 milletvekili, 市长 belediye başkanı. 总理 ile 总统 aynı 总 karakteriyle başladığı için sınavda en güçlü çeldiricidir; ikinci karaktere (统/理) bakarak ayırt edilir.",
+     "l": 2
+    },
+    {
+     "q": "“宪法” (xiànfǎ) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "yönetmelik",
+      "ceza kanunu",
+      "seçim yasası",
+      "anayasa",
+      "mahkeme"
+     ],
+     "a": 3,
+     "e": "宪法 'anayasa' demektir; 法 karakteri 'kanun, hukuk' kökünü taşır ve 法律 (hukuk), 法院 (mahkeme), 刑法 (ceza kanunu) gibi sözcüklerde de görülür. Bu yüzden 法 içeren her seçenek çeldirici olabilir; ayırt edici karakter 宪'dir ve yalnız anayasa ile ilgili sözcüklerde (宪法, 违宪 'anayasaya aykırı') geçer. Mahkeme 法院, yönetmelik 规定/条例, ceza kanunu 刑法 ile karşılanır.",
+     "l": 3
+    },
+    {
+     "q": "“边境” (biānjìng) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "sınır (bölgesi)",
+      "başkent",
+      "kıyı",
+      "liman",
+      "ova"
+     ],
+     "a": 0,
+     "e": "边境 'sınır, sınır bölgesi' demektir; 边 'kenar', 境 'bölge, toprak' anlamındadır. Askerî ve güvenlik metinlerinde 保卫边境 (sınırı korumak), 边境线 (sınır hattı) gibi kalıplarla geçer. Başkent 首都, liman 港口, kıyı 海岸, ova 平原 ile karşılanır. 边 karakterini 'kenar' olarak tanımak, 'kıyı' çeldiricisine düşmemek için yeterli değildir; 境 karakteri ülke toprağına işaret eder (入境 ülkeye giriş).",
+     "l": 2
+    },
+    {
+     "q": "“战争” (zhànzhēng) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "savaş",
+      "ordu",
+      "barış",
+      "zafer",
+      "silah"
+     ],
+     "a": 0,
+     "e": "战争 'savaş' demektir; 战 karakteri 'savaşmak' anlamını taşır ve 战士 (savaşçı, asker), 作战 (muharebe) gibi sözcüklerde de görülür. Zıt anlamlısı 和平 'barış'tır; ikisi haberlerde sık birlikte geçer. Zafer 胜利, ordu 军队, silah 武器 ile karşılanır. Çeldiriciler aynı anlam alanından seçildiği için karakteri tanımak, konuya göre tahmin etmekten daha güvenlidir.",
+     "l": 1
+    },
+    {
+     "q": "“失业” (shīyè) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "emeklilik",
+      "iş kazası",
+      "işsizlik, işini kaybetmek",
+      "grev",
+      "iflas"
+     ],
+     "a": 2,
+     "e": "失业 'işsizlik, işsiz kalmak' demektir: 失 'kaybetmek', 业 'iş, meslek'. 失业率 işsizlik oranıdır. 失 karakteri 失败 (başarısızlık), 失去 (kaybetmek) gibi sözcüklerde de 'yitirmek' anlamı verir. Emeklilik 退休, iş kazası 工伤, iflas 破产, grev 罢工 ile karşılanır. Ekonomi haberlerinde 就业 (istihdam) ile 失业 sık sık yan yana gelir; zıt anlamlı çift olarak öğrenilmelidir.",
+     "l": 3
+    },
+    {
+     "q": "‘hâkim, yargıç’ kelimesinin Çince karşılığı hangisidir?",
+     "o": [
+      "警察",
+      "律师",
+      "法院",
+      "法官",
+      "犯人"
+     ],
+     "a": 3,
+     "e": "Hâkim 法官'dır: 法 'hukuk', 官 'görevli, memur'. 律师 avukat, 法院 mahkeme (kurum), 犯人 suçlu ya da mahkûm, 警察 polis anlamındadır. 法官 ile 法院 aynı 法 karakteriyle başladığı için karıştırılır; 官 bir kişiyi (görevliyi), 院 ise bir kurumu ya da binayı bildirir (医院 hastane, 法院 mahkeme). Kişi mi, kurum mu sorusunu sormak doğru seçimi kolaylaştırır.",
+     "l": 2
+    },
+    {
+     "q": "“嫌疑人” (xiányírén) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "tanık",
+      "mağdur",
+      "hükümlü",
+      "avukat",
+      "şüpheli"
+     ],
+     "a": 4,
+     "e": "嫌疑人 'şüpheli' demektir; 嫌疑 'şüphe', 人 'kişi'. Polis haberlerinde 犯罪嫌疑人 (suç şüphelisi) biçiminde sık geçer. Tanık 证人, mağdur 受害者 (ya da 受害人), avukat 律师, hükümlü 罪犯 ile karşılanır. 人 son eki bu sözcüklerin çoğunda yer aldığı için ayırt edici olan ilk karakterlerdir; 疑 'şüphe etmek' anlamını 怀疑 sözcüğünden tanımak işinizi kolaylaştırır.",
+     "l": 2
+    },
+    {
+     "q": "‘tanık, şahit’ kelimesinin Çince karşılığı hangisidir?",
+     "o": [
+      "罪犯",
+      "受害者",
+      "证据",
+      "法官",
+      "证人"
+     ],
+     "a": 4,
+     "e": "Tanık 证人'dır: 证 'kanıtlamak, tanıklık', 人 'kişi'. Aynı 证 karakterini taşıyan 证据 'delil, kanıt' anlamındadır ve en güçlü çeldiricidir; fark ikinci karakterdedir: 人 bir kişiyi, 据 ise dayanak olan şeyi gösterir. 罪犯 suçlu, 受害者 mağdur, 法官 hâkimdir. Hukuk sözcüklerinde ortak karakterlere değil, sözcüğün tamamına bakmak gerekir.",
+     "l": 3
+    },
+    {
+     "q": "“地震” (dìzhèn) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "fırtına",
+      "sel",
+      "deprem",
+      "yangın",
+      "heyelan"
+     ],
+     "a": 2,
+     "e": "地震 'deprem' demektir: 地 'yer', 震 'sarsılmak'. Haberlerde 发生地震 (deprem oldu), 里氏六级地震 (Richter ölçeğine göre 6 büyüklüğünde deprem) kalıplarıyla geçer. Sel 洪水, yangın 火灾, fırtına 暴风雨/台风, heyelan 山体滑坡 ile karşılanır. Doğal afet sözcükleri aynı soruda çeldirici olarak sık birlikte verilir; karakterin anlamından (地 = yer) yola çıkmak en hızlı yoldur.",
+     "l": 1
+    },
+    {
+     "q": "‘yangın’ kelimesinin Çince karşılığı hangisidir?",
+     "o": [
+      "洪水",
+      "火灾",
+      "火车",
+      "地震",
+      "火山"
+     ],
+     "a": 1,
+     "e": "Yangın 火灾'dır: 火 'ateş', 灾 'felaket'. 灾 karakteri afet sözcüklerinde yer alır (灾难 felaket, 救灾 afete yardım). 火 ile başlayan iki sözcük güçlü çeldiricidir: 火车 'tren' (eski buharlı trenden kalma ad) ve 火山 'yanardağ'. 地震 deprem, 洪水 sel demektir. Yalnızca ilk karaktere bakmak hataya yol açar; ikinci karakter sözcüğün türünü belirler.",
+     "l": 2
+    },
+    {
+     "q": "“气候” (qìhòu) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "iklim",
+      "atmosfer",
+      "hava durumu",
+      "mevsim",
+      "sıcaklık"
+     ],
+     "a": 0,
+     "e": "气候 'iklim' demektir; 气候变化 iklim değişikliği anlamındadır. Aynı 气 karakterini taşıyan 天气 'hava durumu' en güçlü çeldiricidir: 天气 günlük ve kısa süreli durumu, 气候 uzun süreli ortalama koşulları anlatır. Sıcaklık 温度 ya da 气温, mevsim 季节, atmosfer 大气 ile karşılanır. Çevre metinlerinde 气候 ile 环境 sık birlikte geçer.",
+     "l": 2
+    },
+    {
+     "q": "“教育” (jiàoyù) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "eğitim",
+      "kültür",
+      "sanat",
+      "sağlık",
+      "spor"
+     ],
+     "a": 0,
+     "e": "教育 'eğitim' demektir: 教 'öğretmek', 育 'yetiştirmek'. 教育部 Eğitim Bakanlığı, 高等教育 yükseköğretim anlamındadır. 教 karakteri 教室 (sınıf), 教授 (profesör) gibi sözcüklerde de geçer. Sağlık 健康/卫生, kültür 文化, sanat 艺术, spor 体育 ile karşılanır. 体育 da 育 karakterini taşır, bu yüzden ilk karakteri tanımak gerekir.",
+     "l": 1
+    },
+    {
+     "q": "“科学” (kēxué) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "felsefe",
+      "bilim",
+      "teknoloji",
+      "sanat",
+      "edebiyat"
+     ],
+     "a": 1,
+     "e": "科学 'bilim' demektir; 科学家 bilim insanı, 科学技术 (科技) bilim ve teknoloji anlamındadır. 学 karakteri 'öğrenmek, bilgi dalı' anlamıyla birçok sözcükte geçer (数学 matematik, 文学 edebiyat, 哲学 felsefe). Teknoloji 技术, sanat 艺术, felsefe 哲学, edebiyat 文学 ile karşılanır. 科技 kısaltması haberlerde sık görüldüğünden 'teknoloji' çeldiricisi güçlüdür, ama 科学 tek başına 'bilim'dir.",
+     "l": 1
+    },
+    {
+     "q": "“新闻” (xīnwén) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "televizyon",
+      "dergi",
+      "haber",
+      "yeni bir kitap",
+      "gazete"
+     ],
+     "a": 2,
+     "e": "新闻 'haber' demektir: 新 'yeni', 闻 'duyulan şey'. 看新闻 haberleri izlemek, 新闻发布会 basın toplantısıdır. Gazete 报纸, dergi 杂志, televizyon 电视 ile karşılanır. 新 karakterinin 'yeni' anlamından yola çıkarak 'yeni bir kitap' gibi harfî yorumlar yapmak klasik bir tuzaktır; Çince sözcükler çoğu zaman karakterlerin toplamından fazlasını anlatır.",
+     "l": 1
+    },
+    {
+     "q": "‘hemşire’ kelimesinin Çince karşılığı hangisidir?",
+     "o": [
+      "司机",
+      "病人",
+      "医生",
+      "律师",
+      "护士"
+     ],
+     "a": 4,
+     "e": "Hemşire 护士'dır: 护 'korumak, bakmak', 士 'kişi, uzman'. 医生 doktor, 病人 hasta, 律师 avukat, 司机 şofördür. Hastane ortamındaki sözcükler aynı soruda sık birlikte verilir; 医 karakteri 'tıp' anlamıyla doktorla ilgilidir, 护 karakteri ise bakım ve korumayla ilgilidir (保护 korumak). 病人 hastanın kendisidir, sağlık çalışanı değildir.",
+     "l": 1
+    },
+    {
+     "q": "‘pazar (günü)’ kelimesinin Çince karşılığı hangisidir?",
+     "o": [
+      "星期六",
+      "星期一",
+      "星期七",
+      "星期天",
+      "周末"
+     ],
+     "a": 3,
+     "e": "Haftanın günleri 星期 + sayı ile kurulur: 星期一 pazartesi, 星期六 cumartesi. Pazar günü bu düzene uymaz; 星期天 ya da 星期日 denir. Bu yüzden 'yedinci gün' mantığıyla kurulan 星期七 Çince'de yoktur. 周末 'hafta sonu' demektir ve cumartesi ile pazarı birlikte kapsar. 星期一 ise pazartesidir; Türkçedeki 'pazar-tesi' benzerliği yanıltıcı olabilir.",
+     "l": 1
+    },
+    {
+     "q": "“Toplantı üç saat sürdü.” cümlesindeki süre bildiren ‘üç saat’ Çincede nasıl söylenir?",
+     "o": [
+      "三号",
+      "三个小时",
+      "三次",
+      "三点",
+      "三分"
+     ],
+     "a": 1,
+     "e": "Süre olarak 'saat' 小时 ile söylenir ve araya sayı sözcüğü 个 girer: 三个小时 'üç saat (süre)'. 三点 'saat üç' anlamında bir zaman noktasıdır. 三号 ayın üçü, 三次 üç kez, 三分 üç dakika ya da üç puan demektir. Türkçede 'saat' sözcüğü hem süre hem zaman noktası için kullanıldığından en sık yapılan hata 小时 ile 点'yı karıştırmaktır.",
+     "l": 2
+    },
+    {
+     "q": "‘Türkçe (dil)’ kelimesinin Çince karşılığı hangisidir?",
+     "o": [
+      "英语",
+      "土耳其语",
+      "土耳其",
+      "汉语",
+      "土耳其人"
+     ],
+     "a": 1,
+     "e": "Dil adları ülke adına 语 (ya da konuşma dilinde 话) eklenerek kurulur: 土耳其 Türkiye, 土耳其语 Türkçe, 土耳其人 Türk (kişi). Çince için 汉语 ya da 中文, İngilizce için 英语 kullanılır. Soru dili sorduğu için yalnız ülke adı ya da kişi bildiren 人 ekli sözcük yanlıştır. Bu son ekler (国, 人, 语) Çincedeki en verimli sözcük yapım yollarındandır.",
+     "l": 1
+    },
+    {
+     "q": "“德国” (Déguó) hangi ülkedir?",
+     "o": [
+      "Rusya",
+      "Almanya",
+      "Hollanda",
+      "İngiltere",
+      "Fransa"
+     ],
+     "a": 1,
+     "e": "德国 'Almanya' demektir; Çincede ülke adlarının çoğu ses benzeşmesine dayalı bir karakter + 国 'ülke' ile kurulur: 德国 (Deutschland'dan), 法国 Fransa, 英国 İngiltere, 俄罗斯 Rusya, 荷兰 Hollanda. 法国 ile 德国 sınavda en çok karıştırılan çifttir. Ülke adına 人 eklenince milliyet (德国人 Alman), 语 eklenince dil (德语 Almanca) elde edilir.",
+     "l": 1
+    },
+    {
+     "q": "“胖” (pàng, şişman) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "小",
+      "短",
+      "矮",
+      "轻",
+      "瘦"
+     ],
+     "a": 4,
+     "e": "胖 'şişman' kelimesinin zıt anlamlısı 瘦 'zayıf'tır: 他比以前瘦了 'eskisinden zayıfladı'. 矮 'kısa boylu' demektir ve 高'nın zıddıdır. 短 'kısa (uzunluk)', 长'ın zıddıdır. 轻 'hafif', 重'un zıddıdır. 小 'küçük', 大'nın zıddıdır. Zıt anlam sorularında her sözcüğün kendi eşini ezberlemek gerekir; aynı alandan (vücut, boyut) seçilen çeldiriciler kolayca yanıltır.",
+     "l": 1
+    },
+    {
+     "q": "“难” (nán, zor) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "麻烦",
+      "方便",
+      "困难",
+      "重要",
+      "容易"
+     ],
+     "a": 4,
+     "e": "难 'zor' kelimesinin zıt anlamlısı 容易 'kolay'dır; 简单 'basit' de yakın bir karşılıktır. 困难 'zorluk, zor' anlamında 难'nın eş anlamlısıdır, zıddı değildir; aynı anlam alanında olduğu için en güçlü çeldiricidir. 麻烦 'zahmetli, zahmet' demektir. 方便 'elverişli, uygun' anlamındadır ve 不方便 ile karşıtlık kurar. 重要 'önemli' demektir. Eş anlamlıyı zıt anlamlı sanmak bu tür soruların başlıca tuzağıdır.",
+     "l": 2
+    },
+    {
+     "q": "“增加” (zēngjiā, artmak) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "提高",
+      "增长",
+      "减少",
+      "发展",
+      "保持"
+     ],
+     "a": 2,
+     "e": "增加 'artmak, artırmak' sözcüğünün zıt anlamlısı 减少 'azalmak, azaltmak'tır; 减 'eksiltmek', 少 'az'. 增长 ve 提高 'artmak, yükseltmek' anlamında 增加 ile eş anlamlıdır; özellikle 增长 aynı 增 karakterini taşıdığı için dikkatsiz okumada seçilir. 发展 'gelişmek', 保持 'korumak, sürdürmek' anlamındadır. Ekonomi ve nüfus haberlerinde 增加/减少 çifti çok sık geçer.",
+     "l": 3
+    },
+    {
+     "q": "“进口” (jìnkǒu, ithalat) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "出口",
+      "入口",
+      "进步",
+      "人口",
+      "门口"
+     ],
+     "a": 0,
+     "e": "进口 'ithalat, ithal etmek' sözcüğünün zıddı 出口 'ihracat, ihraç etmek'tir. İki sözcük ayrıca 'giriş' ve 'çıkış' tabelası anlamına da gelir. 入口 'giriş' demektir ve 进口 ile eş anlamlı olarak kullanılabilir, zıddı değildir. 门口 'kapı önü', 人口 'nüfus', 进步 'ilerleme' anlamındadır. 口 karakterini taşıyan sözcükler bu yüzden çeldirici olarak seçilmiştir.",
+     "l": 3
+    },
+    {
+     "q": "“成功” (chénggōng, başarı) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "完成",
+      "胜利",
+      "努力",
+      "失败",
+      "放弃"
+     ],
+     "a": 3,
+     "e": "成功 'başarı, başarmak' sözcüğünün zıt anlamlısı 失败 'başarısızlık'tır: 失 'kaybetmek', 败 'yenilmek'. 胜利 'zafer' anlamında 成功 ile yakın anlamlıdır. 完成 'tamamlamak', 努力 'çaba göstermek' demektir. 放弃 'vazgeçmek' başarısızlığa yol açabilir ama sözcüğün zıddı değildir; zıt anlamlı sorusu sonucu değil sözcüğün kendi anlam karşıtını ister. Atasözü: 失败是成功之母 'başarısızlık başarının anasıdır'.",
+     "l": 3
+    },
+    {
+     "q": "“买” (mǎi, satın almak) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "送",
+      "换",
+      "卖",
+      "花",
+      "借"
+     ],
+     "a": 2,
+     "e": "买 (mǎi, üçüncü ton) 'satın almak' sözcüğünün zıddı 卖 (mài, dördüncü ton) 'satmak'tır. İki karakter yazı ve ses olarak çok benzer; 卖 üstte fazladan 十 taşır. Bu fark tonla birlikte öğrenilmelidir. 花 'harcamak', 换 'değiştirmek', 借 'ödünç almak/vermek', 送 'hediye etmek, götürmek' demektir; hiçbiri satın almanın zıddı değildir. 买卖 birlikte 'ticaret, alışveriş' anlamı verir.",
+     "l": 1
+    },
+    {
+     "q": "“漂亮” (piàoliang, güzel) kelimesinin eş anlamlısı hangisidir?",
+     "o": [
+      "干净",
+      "年轻",
+      "美丽",
+      "聪明",
+      "可爱"
+     ],
+     "a": 2,
+     "e": "漂亮 'güzel, hoş' sözcüğünün eş anlamlısı 美丽'dir; 美丽 daha yazınsal ve resmî bir sözcüktür (美丽的城市 güzel şehir). 可爱 'sevimli, şirin' anlamındadır ve yakın ama farklı bir niteliktir. 干净 'temiz', 年轻 'genç', 聪明 'zeki' demektir. Eş anlamlı sorularında aynı alandaki olumlu sıfatlar çeldirici olur; anlamın tam örtüşmesine bakılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "“马上” (mǎshàng) kelimesinin eş anlamlısı hangisidir?",
+     "o": [
+      "慢慢",
+      "以后",
+      "骑马",
+      "立刻",
+      "刚才"
+     ],
+     "a": 3,
+     "e": "马上 'hemen, derhal' anlamında bir zarftır; eş anlamlısı 立刻'dır (立刻出发 hemen yola çıkmak). Karakterlerin harfî anlamı 'atın üstünde'dir; bu yüzden 'ata binmek' anlamındaki 骑马 harfî yoruma dayanan bir tuzaktır. 刚才 'az önce' geçmişi, 以后 'sonra' ileri bir zamanı, 慢慢 ise 'yavaş yavaş' anlamını verir; hiçbiri 'hemen' değildir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki sözcüklerin hangisinde 家 karakteri ‘uzman, alanında usta kişi’ anlamı veren son ek olarak kullanılmıştır?",
+     "o": [
+      "大家",
+      "国家",
+      "家庭",
+      "科学家",
+      "回家"
+     ],
+     "a": 3,
+     "e": "家 asıl anlamıyla 'ev, aile' demektir (回家 eve dönmek, 家庭 aile). Bir alan sözcüğüne eklendiğinde 'uzman, -ci' anlamında son ek olur: 科学家 bilim insanı, 作家 yazar, 画家 ressam, 音乐家 müzisyen. 大家 'herkes' kalıplaşmış bir sözcüktür; 国家 'devlet, ülke' sözcüğünde de 家 uzman anlamı taşımaz. Bu son ek mantığı tanımadığınız sözcükleri çözmeye yardım eder.",
+     "l": 3
+    },
+    {
+     "q": "“现代化” (xiàndàihuà) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "modern çağ",
+      "modernleşme",
+      "çağdaş sanat",
+      "tarihî miras",
+      "gelenek"
+     ],
+     "a": 1,
+     "e": "化 bir isim ya da sıfata eklenince '-leşme, -leştirme' anlamı veren son ek olur: 现代 'modern, çağdaş' → 现代化 'modernleşme', 全球化 küreselleşme, 城市化 kentleşme, 绿化 yeşillendirme. 现代 tek başına 'modern çağ' anlamına gelir; 化 ekini görmezden gelmek bu çeldiriciye yol açar. Gelenek 传统, miras 遗产 ile karşılanır. Haber Çincesinde bu ek çok verimlidir.",
+     "l": 3
+    },
+    {
+     "q": "“银行” (yínháng) sözcüğündeki “行” karakterinin okunuşu ve anlamı hangisidir?",
+     "o": [
+      "hēng – ses taklidi",
+      "xìng – mutluluk",
+      "xíng – yürümek, olur",
+      "hàng – sıra, dizi",
+      "háng – kuruluş, meslek kolu"
+     ],
+     "a": 4,
+     "e": "行 birden çok okunuşu olan bir karakterdir (多音字). 'Kuruluş, sektör, sıra' anlamında háng okunur: 银行 banka, 行业 sektör, 一行字 bir satır yazı. 'Yürümek, gitmek, olur' anlamında xíng okunur: 步行 yürümek, 不行 olmaz, 自行车 bisiklet. Bankadaki 行 'yürümek' anlamına gelmez; bu yüzden xíng okunuşu yanlıştır. Diğer seçeneklerdeki okunuşlar bu karakterin okunuşu değildir.",
+     "l": 3
+    },
+    {
+     "q": "“三千零五” kaç eder?",
+     "o": [
+      "305",
+      "3500",
+      "30005",
+      "3050",
+      "3005"
+     ],
+     "a": 4,
+     "e": "Çincede ara basamaktaki sıfırlar 零 ile okunur ve kaç sıfır olursa olsun yalnız bir kez söylenir: 三千零五 = 3005 olur; 三千零五十 = 3050 ve 三千五 (三千五百) = 3500 eder. Sonda 零 kullanılmaz; bu yüzden 3500 sayısı 三千五 diye okunur. 305 için 三百零五, 30005 için 三万零五 denir. Sayı okumada önce en büyük birimi (千 bin, 百 yüz, 万 on bin) bulun, sonra 零'nun bir boşluğu gösterdiğini hatırlayın.",
+     "l": 2
+    },
+    {
+     "q": "“一亿” kaç eder?",
+     "o": [
+      "1000000",
+      "100000000",
+      "100000",
+      "1000000000",
+      "10000000"
+     ],
+     "a": 1,
+     "e": "Çince sayılar dört basamaklı gruplarla ilerler: 万 = 10.000, 亿 = 10.000 × 10.000 = 100.000.000 (yüz milyon). Yani 一亿 = 100000000. Bir milyon 一百万, on milyon 一千万, bir milyar 十亿 ile karşılanır. Türkçe ve İngilizcedeki üçlü gruplama alışkanlığı en büyük tuzaktır; sayıyı sağdan dörderli bölerek okumak hatayı önler.",
+     "l": 3
+    },
+    {
+     "q": "“百分之二十” ifadesinin anlamı hangisidir?",
+     "o": [
+      "yüzde yirmi",
+      "yüzde iki",
+      "beşte bir oranında artış",
+      "yirmi kat",
+      "iki yüz"
+     ],
+     "a": 0,
+     "e": "Yüzdeler 'X 分之 Y' kesir kalıbıyla okunur: 百分之二十 'yüzün yirmisi' yani yüzde yirmi. Paydanın (百) önce, payın (二十) sonra söylendiğine dikkat edin; Türkçedeki 'yüzde yirmi' sırasıyla aynıdır. 'Yirmi kat' 二十倍 ile söylenir. Yüzde yirmi oran olarak beşte bire eşittir, ama ifadede 'artış' anlamı yoktur; artış için 增长 gibi bir fiil gerekir.",
+     "l": 2
+    },
+    {
+     "q": "“三月八号” hangi tarihtir?",
+     "o": [
+      "3 Mart",
+      "8 Mart'tan itibaren üç ay",
+      "8 Mayıs",
+      "8 Mart",
+      "3 Ağustos"
+     ],
+     "a": 3,
+     "e": "Çince tarihler büyükten küçüğe sıralanır: yıl (年) – ay (月) – gün (号/日). Aylar sayıyla adlandırılır: 一月 ocak, 三月 mart, 八月 ağustos. Böylece 三月八号 '3. ayın 8'i', yani 8 Mart'tır. Türkçede gün önce söylendiği için sayıları ters okumak (3 Ağustos) en sık hatadır. 'Üç ay' süre bildirir ve 三个月 diye söylenir.",
+     "l": 1
+    },
+    {
+     "q": "“前天” kelimesinin anlamı hangisidir?",
+     "o": [
+      "yarından sonraki gün",
+      "dün",
+      "önceki gün (dünden önceki gün)",
+      "geçen hafta",
+      "bugün sabah"
+     ],
+     "a": 2,
+     "e": "Gün sözcükleri dizisi: 前天 önceki gün, 昨天 dün, 今天 bugün, 明天 yarın, 后天 öbür gün. 前 'ön, önce' ve 后 'arka, sonra' anlamı taşıdığı için 前天 geçmişe, 后天 geleceğe işaret eder. 'Geçen hafta' 上个星期, 'bu sabah' 今天早上 ile söylenir. Bu sözcükler zaman bildirdiği için cümlede fiilden önce gelir.",
+     "l": 2
+    },
+    {
+     "q": "“两点一刻” saat kaçtır?",
+     "o": [
+      "2.30",
+      "2.45",
+      "1.45",
+      "12.15",
+      "2.15"
+     ],
+     "a": 4,
+     "e": "一刻 'çeyrek' yani on beş dakika demektir; 两点一刻 = 2.15. 三刻 kırk beş dakikadır (两点三刻 = 2.45), 半 ise buçuk anlamına gelir (两点半 = 2.30). Saat bildirirken 'iki' için 二 değil 两 kullanılır. 1.45 'ikiye çeyrek var' anlamında 差一刻两点 diye söylenir. Saat kalıplarında ilk sayı her zaman saat, ardından gelen ifade dakikadır.",
+     "l": 2
+    },
+    {
+     "q": "“差五分八点” saat kaçtır?",
+     "o": [
+      "7.55",
+      "7.05",
+      "5.08",
+      "8.05",
+      "8.55"
+     ],
+     "a": 0,
+     "e": "差 'eksik olmak' anlamındadır; 差五分八点 'sekize beş dakika eksik', yani 7.55'tir. Türkçedeki 'sekize beş var' kalıbıyla birebir örtüşür. 8.05 için 八点五分 (ya da 八点零五分) denir. Sayıların sırasını görerek beşi saat sanmak da bir tuzaktır; 点 saati, 分 dakikayı gösterir. Kalıp konuşma dilinde 八点差五分 biçiminde de kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Bir pazarda satıcı “五块五” diyor. Fiyat nedir?",
+     "o": [
+      "5,05 yuan",
+      "55 yuan",
+      "5,5 yuan",
+      "5 yuan",
+      "50,5 yuan"
+     ],
+     "a": 2,
+     "e": "Konuşma dilinde para birimi 元 yerine 块, onda biri (jiao) 角 yerine 毛 kullanılır. 五块五 kısaltmadır, tamamı 五块五毛 'beş yuan beş jiao' yani 5,5 yuan'dır. Son birim (毛) söylenmediğinde bile ikinci rakam bir alt birimi gösterir; bu yüzden 55 yuan (五十五块) yorumu yanlıştır. 5,05 yuan için 五块零五分 denir. Pazar ve dükkân diyaloglarında bu kısaltma çok yaygındır.",
+     "l": 2
+    },
+    {
+     "q": "Sokakta birine yol sormadan önce söylenecek en uygun ifade hangisidir?",
+     "o": [
+      "再见",
+      "慢走",
+      "请问",
+      "没关系",
+      "不客气"
+     ],
+     "a": 2,
+     "e": "请问 'affedersiniz, bir şey sorabilir miyim?' anlamındadır ve yabancı birine soru sormadan önce kullanılır: 请问，地铁站怎么走? 没关系 özre 'önemli değil' diye karşılık verir; 不客气 teşekküre 'rica ederim' der. 再见 vedalaşma, 慢走 ise evden ya da dükkândan ayrılan misafiri uğurlarken söylenir. Kalıp ifade sorularında ifadenin hangi duruma yanıt olduğunu düşünmek gerekir.",
+     "l": 1
+    },
+    {
+     "q": "Ev sahibi, kapıdan çıkan misafirine “慢走！” diyor. Bu ifadeyle ne anlatmak istemektedir?",
+     "o": [
+      "Acele edin, geç kaldınız.",
+      "Güle güle, yolunuz açık olsun.",
+      "Biraz daha kalın.",
+      "Lütfen yavaş yürüyün, yol kaygan.",
+      "Bir daha gelmeyin."
+     ],
+     "a": 1,
+     "e": "慢走 harfî olarak 'yavaş yürü' demektir, ama kalıp ifade olarak giden misafiri nazikçe uğurlarken 'güle güle, dikkatli gidin' anlamında kullanılır. Ev sahipleri ve dükkân çalışanları bunu sık söyler. Harfî çeviriye dayanan 'yavaş yürüyün, yol kaygan' yorumu bu yüzden yanlıştır. 'Biraz daha kalın' için 再坐一会儿吧 denir. İfadede aceleye ya da istenmemeye dair bir anlam yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Gün boyu çalışmış bir arkadaşa “辛苦了！” demek hangi anlamı taşır?",
+     "o": [
+      "Bu iş çok kolaymış.",
+      "Çok tembelsin.",
+      "Daha çok çalışmalısın.",
+      "Emeğine sağlık, çok yoruldun.",
+      "Kendini iyi hissetmiyor musun?"
+     ],
+     "a": 3,
+     "e": "辛苦了 'çok zahmet çektin, emeğine sağlık' anlamında, bir işi bitiren kişiye teşekkür ve takdir bildiren kalıptır. 辛苦 'zahmetli, yorucu' demektir; Türkçedeki 'kolay gelsin' ve 'eline sağlık' ifadelerine yakındır. İfadede eleştiri ya da öğüt anlamı yoktur; bu nedenle 'tembelsin' ve 'daha çok çalışmalısın' yorumları yanlıştır. Hastalık sorusu 你不舒服吗 ile yapılır.",
+     "l": 3
+    },
+    {
+     "q": "Bir yemekte kadeh kaldıran birinin söylediği “干杯！” ifadesinin anlamı hangisidir?",
+     "o": [
+      "Doğum günün kutlu olsun!",
+      "Tebrikler!",
+      "Afiyet olsun!",
+      "Bardağı kurulayın!",
+      "Şerefe!"
+     ],
+     "a": 4,
+     "e": "干杯 'şerefe' anlamındadır; harfî olarak 'kadehi kurut', yani 'dibine kadar iç' demektir. Kadeh kaldırırken söylenir. 'Afiyet olsun' için 请慢用 ya da 慢慢吃 kullanılır. 干 karakterinin 'kuru' anlamından gelen 'bardağı kurulayın' yorumu harfî çeviri tuzağıdır. Doğum günü 生日快乐, tebrik ise 恭喜 ile ifade edilir.",
+     "l": 1
+    },
+    {
+     "q": "“一石二鸟” deyiminin Türkçe karşılığı hangisidir?",
+     "o": [
+      "taş yerinde ağırdır",
+      "bir taşla iki kuş vurmak",
+      "kuş uçurmamak",
+      "iki karpuz bir koltuğa sığmaz",
+      "damlaya damlaya göl olur"
+     ],
+     "a": 1,
+     "e": "一石二鸟 harfî olarak 'bir taş, iki kuş' demektir ve tek bir eylemle iki amaca ulaşmayı anlatır; Türkçedeki 'bir taşla iki kuş vurmak' deyiminin tam karşılığıdır. Aynı anlamda 一举两得 deyimi de kullanılır. 'İki karpuz bir koltuğa sığmaz' tam tersi, aynı anda iki işi yapamamayı anlatır. 'Taş yerinde ağırdır' ve 'kuş uçurmamak' yalnızca sözcük benzerliğiyle seçilmiştir.",
+     "l": 2
+    },
+    {
+     "q": "“入乡随俗” deyiminin anlamı hangisidir?",
+     "o": [
+      "Gittiğin yerin âdetine uy.",
+      "Köyden kente göç etmek.",
+      "Yabancılara kuşkuyla yaklaşmak.",
+      "Evine dönünce rahatlamak.",
+      "Geleneklere karşı çıkmak."
+     ],
+     "a": 0,
+     "e": "入乡随俗 'bir yöreye girince onun âdetlerine uy' anlamındadır: 入 'girmek', 乡 'yöre, köy', 随 'uymak', 俗 'âdet, gelenek'. Türkçedeki 'Gittiğin yerin âdetine uy' ya da 'Ne yerde ne kadar dur' sözlerine karşılık gelir. 乡 karakterinden yola çıkan 'köyden kente göç' yorumu harfî bir tuzaktır. Deyim geleneklere karşı çıkmayı değil, tam tersine onlara uyum sağlamayı öğütler.",
+     "l": 3
+    },
+    {
+     "q": "“半途而废” deyimi hangi durumu anlatır?",
+     "o": [
+      "Yarı fiyatına satın almak.",
+      "İşi zamanından önce bitirmek.",
+      "Bir işe hiç başlamamak.",
+      "Bir işi yarıda bırakmak.",
+      "Yolun yarısında mola vermek."
+     ],
+     "a": 3,
+     "e": "半途而废 'yolun yarısında bırakıp vazgeçmek', yani bir işi tamamlamadan yarıda bırakmak anlamındadır: 半途 'yolun yarısı', 废 'bırakmak, terk etmek'. Öğretmenler öğrencilere 学习不能半途而废 'öğrenmeyi yarıda bırakmamalı' der. 'Mola vermek' yalnızca geçici duraklamadır, vazgeçme bildirmez. Hiç başlamamak, deyimdeki 'yarıya kadar gelmiş olma' unsuruyla çelişir.",
      "l": 3
     }
    ]
@@ -2689,6 +3898,383 @@
      "a": 1,
      "e": "别忘了 'unutma' demektir; 锁门 kapıyı kilitlemek, 开门 kapıyı açmaktır.",
      "l": 1
+    },
+    {
+     "q": "“据报道，这次地震造成二十多人受伤。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu depremden yirmi gün sonra yaralılar taburcu edildi.",
+      "Haberlere göre depremde yaralananların sayısı yirmiden azdır.",
+      "Haberlere göre bu depremde yirmi kişi hayatını kaybetti.",
+      "Bu deprem haberinde yirmi kişinin yaralandığı yalanlandı.",
+      "Haberlere göre bu deprem yirmiyi aşkın kişinin yaralanmasına yol açtı."
+     ],
+     "a": 4,
+     "e": "据报道 'haberlere göre' anlamında kaynak bildiren haber kalıbıdır. 造成 'yol açmak, neden olmak', 受伤 'yaralanmak', 二十多人 ise 'yirmiden fazla kişi' demektir; sayıdan sonra gelen 多 'aşkın' anlamı verir. Bu yüzden 'yirmiden az' yorumu tersine çevirir. 受伤 ölüm değil yaralanma bildirir (ölüm 死亡). Cümlede yalanlama ya da 'gün' bildiren bir sözcük yoktur.",
+     "l": 3
+    },
+    {
+     "q": "“他让我在门口等他。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Kapının önünde beklemem yasaklandı.",
+      "Kapıda beni beklemesini istedim.",
+      "Kapıda onu beklememi istedi.",
+      "Kapıda onu bekledim ama gelmedi.",
+      "Kapıda beni bekliyordu."
+     ],
+     "a": 2,
+     "e": "'A 让 B + fiil' ettirgen yapısıdır: A, B'den bir şey yapmasını ister ya da ona yaptırır. Burada A = 他, B = 我, eylem 等他 'onu beklemek'tir; yani 'o, benim onu beklememi istedi'. Özne ile nesneyi ters çeviren 'beni beklemesini istedim' yorumu en güçlü çeldiricidir. Cümlede bekleme sonucu (gelmedi) ya da yasak bildiren 不许 gibi bir sözcük olmadığı için diğer yorumlar yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "“我不是不想去，是没有时间。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Gitmek istiyorum, vaktim de var.",
+      "Gitmek istemediğimden değil, vaktim yok.",
+      "Gitmek istiyordum ama vaktim olunca vazgeçtim.",
+      "Vaktim olsa da gitmek istemem.",
+      "Gitmek istemiyorum, çünkü vaktim yok."
+     ],
+     "a": 1,
+     "e": "不是…，是… 'değil, …' kalıbı bir nedeni reddedip asıl nedeni verir. 不是不想去 çift olumsuzluktur: 'istemediğimden değil' yani aslında istiyorum. Asıl neden 没有时间 'vaktim yok'tur. 'Gitmek istemiyorum' yorumu ilk 不'yu görmezden gelir; 'vaktim de var' yorumu ise 没有 olumsuzluğunu kaçırır. Çift olumsuzlukta her 不'yu tek tek saymak gerekir.",
+     "l": 3
+    },
+    {
+     "q": "“我已经三天没见到他了。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Onu yalnızca üç kez gördüm.",
+      "Onu üç gün boyunca gördüm.",
+      "Onu üç gün sonra göreceğim.",
+      "Onu üç gün önce gördüm.",
+      "Onu üç gündür görmedim."
+     ],
+     "a": 4,
+     "e": "'Süre + 没 + fiil + 了' yapısı, belirtilen süre boyunca bir eylemin gerçekleşmediğini ve bu durumun sürdüğünü anlatır: 三天没见到他了 'üç gündür onu görmedim'. 已经 'artık, şimdiden' süre vurgusunu güçlendirir. Olumsuz 没 nedeniyle 'üç gün boyunca gördüm' yorumu tersidir. 'Üç gün önce' için 三天前, 'üç kez' için 三次 gerekir; cümlede gelecek bildiren 会/要 da yoktur.",
+     "l": 3
+    },
+    {
+     "q": "“她比以前瘦多了。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Eskisinden çok daha zayıf.",
+      "Eskisinden biraz daha şişman.",
+      "Eskisinden biraz daha zayıf.",
+      "Eskisi kadar zayıf değil.",
+      "Eskiden çok zayıftı."
+     ],
+     "a": 0,
+     "e": "比 karşılaştırmasında sıfattan sonra gelen 多了 ya da 得多 'çok daha' anlamı verir: 瘦多了 'çok daha zayıf'. 'Biraz daha' için 一点儿 gerekir (瘦了一点儿); bu yüzden 'biraz daha zayıf' derece bakımından yanlıştır. 瘦 'zayıf', 胖 'şişman' demektir. 'Eskisi kadar zayıf değil' 没有以前瘦 ile kurulur. 'Eskiden çok zayıftı' ise karşılaştırma yerine geçmiş durum bildirir.",
+     "l": 2
+    },
+    {
+     "q": "“今年的出口比去年增长了百分之十。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Geçen yılki ihracat bu yıla göre on kat arttı.",
+      "Bu yılki ihracat geçen yıla göre yüzde on azaldı.",
+      "Bu yılki ithalat geçen yıla göre yüzde on arttı.",
+      "Bu yılki ihracat geçen yıla göre yüzde on arttı.",
+      "Bu yılki ihracat geçen yılın yüzde onu kadardır."
+     ],
+     "a": 3,
+     "e": "出口 'ihracat', 进口 'ithalat' demektir. 比去年 'geçen yıla göre', 增长了 'arttı', 百分之十 'yüzde on'. Bu yüzden ithalat yorumu konuyu, 'azaldı' yorumu yönü (减少) bozar. 'Yüzde onu kadardır' oranı bir artış değil oran eşitliği olarak okur. 'On kat' 十倍 ile söylenir ve karşılaştırma yönü de tersine çevrilmiştir. Ekonomi haberlerinde bu kalıp sık geçer.",
+     "l": 3
+    },
+    {
+     "q": "“我对这个结果不太满意。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu sonuçtan çok memnunum.",
+      "Bu sonuç beni hiç ilgilendirmiyor.",
+      "Bu sonuçtan hiç memnun değilim.",
+      "Bu sonucu kimse beğenmedi.",
+      "Bu sonuçtan pek memnun değilim."
+     ],
+     "a": 4,
+     "e": "'A 对 B 满意' kalıbı 'A, B'den memnun' demektir. 不太 olumsuzluğu yumuşatır ve 'pek … değil' anlamı verir: 不太满意 'pek memnun değil'. 'Hiç memnun değilim' için 一点儿也不满意 ya da 很不满意 gerekir; derece farkı bu soru tipinin ince noktasıdır. Özne 我 olduğu için 'kimse' yorumu yanlıştır. İlgi bildiren 感兴趣 da cümlede yoktur.",
+     "l": 2
+    },
+    {
+     "q": "“你最好别一个人去。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Kimseyle gitmemelisin.",
+      "Tek başına gitmen gerekiyor.",
+      "Tek başına gitmen en iyisi.",
+      "En iyi arkadaşınla gitme.",
+      "En iyisi tek başına gitme."
+     ],
+     "a": 4,
+     "e": "最好 'en iyisi, …sen iyi olur' anlamında öneri bildirir; 别 'yapma' olumsuz emirdir; 一个人 burada 'tek başına' demektir. Böylece cümle 'en iyisi tek başına gitme' olur. 别 görmezden gelinirse anlam 'tek başına gitmen en iyisi' biçiminde tersine döner. 'Gerekiyor' için 必须 ya da 得 gerekirdi. 一个人 kalıbını 'bir arkadaş' olarak okumak ise sözcük tuzağıdır.",
+     "l": 2
+    },
+    {
+     "q": "“这些照片是在伊斯坦布尔拍的。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu fotoğrafları İstanbul'dan gönderdiler.",
+      "Bu fotoğraflar İstanbul'da çekildi.",
+      "İstanbul'da fotoğraf çekmek yasaktır.",
+      "Bu fotoğraflar İstanbul'u göstermiyor.",
+      "Bu fotoğrafları İstanbul'da çekeceğiz."
+     ],
+     "a": 1,
+     "e": "是…的 yapısı geçmişte gerçekleşmiş bir olayın yerini, zamanını ya da biçimini vurgular; burada vurgulanan yer 在伊斯坦布尔'dur. 拍照片 'fotoğraf çekmek' demektir. Yapı geçmişe ait olduğu için 'çekeceğiz' yorumu zaman bakımından yanlıştır. 'Göndermek' 寄/发 ile söylenir. Cümlede olumsuzluk ya da yasak bildiren 不/禁止 bulunmadığından diğer iki yorum da yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "“我把这件事告诉了我的父母。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu olayı anne babamdan sakladım.",
+      "Bu olayı anne babama anlatmayı unuttum.",
+      "Anne babam bu olayı öğrenmek istedi.",
+      "Bu olayı anne babama anlattım.",
+      "Annem babam bu olayı bana anlattı."
+     ],
+     "a": 3,
+     "e": "把 yapısı nesneyi (这件事) fiilin önüne alır: 'A 把 B 告诉 C' = 'A, B'yi C'ye anlattı'. Özne 我, alıcı 我的父母'dur. Özne ve alıcıyı yer değiştiren 'annem babam bana anlattı' yorumu en güçlü çeldiricidir. 告诉了 'anlattı' olumlu ve tamamlanmış bir eylemdir; saklamak (瞒) ya da unutmak (忘了) cümlede yer almaz.",
+     "l": 2
+    },
+    {
+     "q": "“即使下大雨，比赛也会按时进行。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Şiddetli yağmur yağmadıkça maç yapılmayacak.",
+      "Şiddetli yağmur yağsa bile maç zamanında yapılacak.",
+      "Yağmur durunca maç hemen başlayacak.",
+      "Şiddetli yağmur yağdığı için maç zamanında yapılamadı.",
+      "Şiddetli yağmur yağarsa maç ertelenecek."
+     ],
+     "a": 1,
+     "e": "即使…也… 'olsa bile … yine de' anlamında varsayımlı karşıtlık bildirir. 下大雨 'şiddetli yağmur yağmak', 按时 'zamanında', 进行 'yapılmak, gerçekleşmek'. Maç yağmura rağmen yapılacaktır; bu yüzden 'ertelenecek' yorumu 如果…就 koşul ilişkisini, 'yağdığı için yapılamadı' yorumu ise 因为…所以 neden-sonuç ilişkisini yansıtır. Bağlacın kurduğu mantık çevirinin anahtarıdır.",
+     "l": 3
+    },
+    {
+     "q": "“我刚到家。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Eve hiç gitmedim.",
+      "Evden yeni çıktım.",
+      "Eve yeni vardım.",
+      "Eve varmak üzereyim.",
+      "Eve henüz varmadım."
+     ],
+     "a": 2,
+     "e": "刚 'yeni, az önce' anlamında, eylemin kısa süre önce gerçekleştiğini bildirir: 刚到家 'eve yeni vardım'. 'Henüz varmadım' 还没到 ile, 'varmak üzereyim' 快到了 ile söylenir. 到家 'eve varmak' demektir; 'evden çıkmak' ise 出门 ya da 离开家 ile anlatılır. Cümlede 没 ya da 从来 olmadığı için 'hiç gitmedim' yorumu da yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "“明天的会议改在下午三点了。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Yarınki toplantı sabah saat üçe alındı.",
+      "Yarınki toplantı öğleden sonra saat üçe alındı.",
+      "Yarınki toplantı saat üçte iptal edildi.",
+      "Yarınki toplantı öğleden sonra üç saat sürecek.",
+      "Yarınki toplantı ayın üçüne ertelendi."
+     ],
+     "a": 1,
+     "e": "改在 'yerine … olarak değiştirilmek' anlamındadır; cümle sonundaki 了 değişikliği vurgular. 下午三点 'öğleden sonra saat üç' bir zaman noktasıdır. Süre için 三个小时, tarih için 三号 gerekir; bu yüzden 'üç saat sürecek' ve 'ayın üçü' yorumları yanlıştır. 下午 'öğleden sonra', 上午 ya da 早上 'sabah' demektir. İptal 取消 ile söylenir.",
+     "l": 2
+    },
+    {
+     "q": "“请大家关掉手机。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Lütfen herkes telefonunu açsın.",
+      "Herkesin telefonu kapalı.",
+      "Lütfen telefonunuzu bana verin.",
+      "Lütfen telefonla konuşmayın.",
+      "Herkes lütfen telefonunu kapatsın."
+     ],
+     "a": 4,
+     "e": "请 kibar rica bildirir, 大家 'herkes', 关掉 'kapatmak' demektir; 掉 burada eylemin tamamen bitirildiğini gösteren sonuç tümlecidir. 'Açmak' 打开/开 ile söylenir, bu yüzden 'açsın' yorumu tersidir. Cümlede 给我 olmadığı için 'bana verin', 打电话 olmadığı için 'telefonla konuşmayın' yorumları yanlıştır. 'Telefonu kapalı' bir durum bildirir, oysa cümle bir ricadır.",
+     "l": 1
+    },
+    {
+     "q": "“博物馆星期一不开门。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Müze pazartesileri açık değil.",
+      "Müze pazartesi günü açılacak.",
+      "Müze pazartesileri ücretsiz.",
+      "Müze yalnızca pazartesi açık.",
+      "Müze pazar günleri kapalı."
+     ],
+     "a": 0,
+     "e": "开门 'kapıyı açmak' burada 'açık olmak, hizmet vermek' anlamındadır; 不开门 'kapalı' demektir. 星期一 pazartesidir; pazar günü 星期天/星期日 ile söylenir, bu yüzden 'pazar günleri' yorumu gün bakımından yanlıştır. 不 alışkanlık ve düzen bildirdiği için cümle her pazartesi için geçerlidir. 'Yalnızca pazartesi açık' tersine bir anlamdır; 'ücretsiz' ise 免费 ile söylenir.",
+     "l": 1
+    },
+    {
+     "q": "“Öğretmenin ne dediğini anlamadım.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "老师说的话我不想听。",
+      "我没听见老师说的话。",
+      "老师没听懂我说的话。",
+      "我没听懂老师说的话。",
+      "我听懂了老师说的话。"
+     ],
+     "a": 3,
+     "e": "'Dinleyip anlamak' 听懂 sonuç tümleciyle kurulur; olumsuzu 没听懂'dur. 老师说的话 'öğretmenin söylediği söz' anlamında 的 ile kurulmuş niteleme yapısıdır. 没听见 'duymadım' demektir; duymak ile anlamak farklıdır, en güçlü çeldirici budur. Özne ile öğretmeni yer değiştiren biçim anlamı tersine çevirir. 听懂了 olumludur; 不想听 ise 'dinlemek istemiyorum' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Yarın gelemeyeceğim.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "明天我一定来。",
+      "明天你别来了。",
+      "明天我能来。",
+      "明天我不能来了。",
+      "昨天我没能来。"
+     ],
+     "a": 3,
+     "e": "'Gelememek' koşulların elvermediğini bildirir ve 不能 ile çevrilir; cümle sonundaki 了 'planın değiştiğini' anlatır: 明天我不能来了 'yarın gelemeyeceğim (artık)'. 昨天我没能来 'dün gelemedim' zaman bakımından yanlıştır. 明天我能来 ve 一定来 olumludur. 你别来了 'sen gelme' anlamında özneyi ve kipi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "“Saat ikiden beri seni bekliyorum.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "我从两点就开始等你了。",
+      "我等你到两点。",
+      "我等了你两个小时。",
+      "我两点以后才开始等你。",
+      "你从两点就开始等我了。"
+     ],
+     "a": 0,
+     "e": "'-den beri' başlangıç noktası 从…开始 ile verilir; 就 başlangıcın erken olduğunu vurgular, sondaki 了 ise durumun sürdüğünü gösterir. 两点 'saat iki' bir zaman noktasıdır. 两个小时 'iki saat' süre bildirir; 'saat ikiden beri' ile karıştırılan en güçlü çeldiricidir. 等你到两点 'saat ikiye kadar bekledim' demektir. Özne ve nesneyi değiştiren biçim ise bekleyeni tersine çevirir.",
+     "l": 3
+    },
+    {
+     "q": "“Bu kitabı kime verdin?” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "这本书是谁写的？",
+      "你从谁那儿借了这本书？",
+      "你把这本书给谁了？",
+      "谁把这本书给你了？",
+      "你把这本书给我了吗？"
+     ],
+     "a": 2,
+     "e": "'Kime' sorusu 给谁 ile kurulur; 把 yapısı belirli nesneyi (这本书) öne alır: 你把这本书给谁了? 谁把这本书给你了 'bu kitabı sana kim verdi' anlamındadır ve veren ile alanı yer değiştirir. 给我了吗 evet-hayır sorusudur, soru sözcüğü içermez. 是谁写的 yazarı, 从谁那儿借 ise kimden ödünç alındığını sorar.",
+     "l": 2
+    },
+    {
+     "q": "“İstanbul'un nüfusu Ankara'nınkinden fazladır.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "伊斯坦布尔的人口没有安卡拉多。",
+      "安卡拉的人口比伊斯坦布尔多。",
+      "伊斯坦布尔的人口比安卡拉多。",
+      "伊斯坦布尔比安卡拉大得多。",
+      "伊斯坦布尔的人口跟安卡拉一样多。"
+     ],
+     "a": 2,
+     "e": "Karşılaştırma 'A 比 B + sıfat' ile kurulur: A = 伊斯坦布尔的人口, B = 安卡拉 (的人口), sıfat 多 'çok'. A ile B'yi yer değiştiren biçim anlamı tersine çevirir. 没有…多 'kadar fazla değil' olumsuz karşılaştırmadır. 跟…一样 eşitlik bildirir. Son biçim nüfus yerine büyüklüğü (大) karşılaştırır ve 'çok daha' derecesini ekler; bu nedenle Türkçe cümleye karşılık gelmez.",
+     "l": 2
+    },
+    {
+     "q": "“Ne kadar erken gelirsen o kadar iyi.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "你来得太早了，不好。",
+      "你来得越早越好。",
+      "你越来越早了。",
+      "你早点儿来，好吗？",
+      "你来得早不早都好。"
+     ],
+     "a": 1,
+     "e": "'Ne kadar …sa o kadar …' orantı ilişkisi 越…越… ile kurulur: 来得越早越好 'ne kadar erken gelirsen o kadar iyi'. 越来越 tek başına 'gittikçe' anlamı verir ve iki değişken arasındaki orantıyı kurmaz; bu yüzden en güçlü çeldiricidir. 太早了 'çok erken' olumsuz yargı bildirir. 好吗 kibar bir rica sorusudur. 早不早都好 'erken olsa da olmasa da iyi' demektir.",
+     "l": 3
+    },
+    {
+     "q": "“Herkes onun haklı olduğunu düşünüyor.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "大家都认为他错了。",
+      "大家不都认为他是对的。",
+      "大家都认为他是对的。",
+      "只有他认为自己是对的。",
+      "他认为大家都是对的。"
+     ],
+     "a": 2,
+     "e": "认为 'düşünmek, kanısında olmak', 对 'doğru, haklı' demektir: 大家都认为他是对的. Özne 大家 'herkes', 都 ise tüm kapsamı vurgular. 他认为大家都是对的 kimin kimi haklı bulduğunu tersine çevirir. 错了 'yanlış, haksız' anlamındadır. 只有他 'yalnızca o' kapsamı daraltır. 不都 kısmi olumsuzluktur: 'herkes düşünmüyor' anlamı verir.",
+     "l": 2
+    },
+    {
+     "q": "“Kapıyı kapatmayı unuttum.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "别忘了关门。",
+      "我忘了关门。",
+      "门忘了关我。",
+      "我忘了开门。",
+      "我没忘关门。"
+     ],
+     "a": 1,
+     "e": "忘了 'unuttum', 关门 'kapıyı kapatmak' demektir: 我忘了关门. 别忘了 'unutma' anlamında bir uyarıdır; Türkçe cümle ise geçmişte olmuş bir olayı anlatır. 开门 'kapıyı açmak' eylemi tersine çevirir. 没忘 'unutmadım' olumsuzluğu tersine çevirir. Son biçim özne ile nesneyi karıştıran anlamsız bir dizilimdir.",
+     "l": 1
+    },
+    {
+     "q": "“Hükümet işsizliği azaltmak için yeni önlemler aldı.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "政府采取了新措施来减少失业。",
+      "政府采取了新措施来增加就业机会。",
+      "政府打算采取新措施来减少失业。",
+      "政府没有采取新措施来减少失业。",
+      "企业采取了新措施来减少失业。"
+     ],
+     "a": 0,
+     "e": "采取措施 'önlem almak', 减少失业 'işsizliği azaltmak' demektir; 来 burada 'amacıyla' anlamında araç ile amaç arasına girer. 了 eylemin gerçekleştiğini gösterir. 打算 'planlamak' henüz alınmamış önlemi anlatır. 增加就业机会 'istihdam olanaklarını artırmak' benzer bir amaçtır ama Türkçe cümle işsizliği azaltmaktan söz eder. 没有 olumsuzluk ekler; 企业 'şirketler' ise özneyi değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "“Askerler halka yardım etti.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "老百姓帮助了士兵们。",
+      "士兵们需要老百姓的帮助。",
+      "士兵们没有帮助老百姓。",
+      "士兵们帮助了老百姓。",
+      "警察帮助了老百姓。"
+     ],
+     "a": 3,
+     "e": "士兵 'asker', 们 çoğul eki, 老百姓 'halk, sıradan vatandaşlar', 帮助 'yardım etmek' demektir. Çincede özne fiilden önce, nesne sonra gelir: 士兵们帮助了老百姓. Yerleri değiştirilince yardım eden ile edilen tersine döner. 没有 olumsuzluk ekler. 警察 'polis' özneyi değiştirir. 需要…的帮助 ise 'yardıma ihtiyaç duymak' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“Çay mı kahve mi istersiniz?” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "您不要茶也不要咖啡吗？",
+      "您要茶和咖啡吗？",
+      "您要茶还是咖啡？",
+      "您要茶或者咖啡。",
+      "您喜欢茶还是喜欢咖啡？"
+     ],
+     "a": 2,
+     "e": "Seçenek soran soru 还是 ile kurulur: 您要茶还是咖啡? 或者 da 'ya da' anlamındadır, ama soru değil bildirim cümlesinde kullanılır; bu yüzden 或者 içeren biçim soru anlamı vermez. 和 've' anlamındadır; 茶和咖啡 'çay ve kahve' ikisini birden ister. 不要…也不要 olumsuzluk ekler. 喜欢 'sevmek' demektir ve 'istemek' anlamındaki 要'dan farklıdır.",
+     "l": 2
+    },
+    {
+     "q": "“Bu akşam büyük ihtimalle kar yağacak.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "今天晚上很可能会下雪。",
+      "今天晚上雪已经停了。",
+      "今天晚上一定不会下雪。",
+      "昨天晚上下了很大的雪。",
+      "今天晚上很可能会下雨。"
+     ],
+     "a": 0,
+     "e": "'Büyük ihtimalle' 很可能 ile, gelecekteki olasılık 会 ile verilir; 下雪 'kar yağmak' demektir. 下雨 'yağmur yağmak'tır; tek karakter farkı (雪/雨) en sık gözden kaçan ayrıntıdır. 一定不会 'kesinlikle yağmayacak' olasılığı tersine çevirir. 昨天晚上 'dün akşam' zaman bakımından yanlıştır. 已经停了 ise karın durduğunu söyler.",
+     "l": 1
+    },
+    {
+     "q": "“O kadar yorgundu ki hemen uyuyakaldı.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "他累得马上就睡着了。",
+      "他虽然很累，但是没睡觉。",
+      "他睡着了以后就不累了。",
+      "他累得不想睡觉。",
+      "他太累了，所以睡不着。"
+     ],
+     "a": 0,
+     "e": "'O kadar … ki …' sonuç ilişkisi 'sıfat + 得 + sonuç' durum tümleciyle verilir: 累得马上就睡着了 'o kadar yorgundu ki hemen uyuyakaldı'. 睡着 'uykuya dalmak' anlamında sonuç tümlecidir. 睡不着 'uyuyamamak' sonucu tersine çevirir. 虽然…但是 karşıtlık kurar, sonuç değil. 不想睡觉 'uyumak istemiyor' demektir; Türkçe cümleyle çelişir.",
+     "l": 3
+    },
+    {
+     "q": "“Dün onu iki kez aradım ama açmadı.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "他昨天给我打了两次电话，但是我没接。",
+      "我昨天给他打了两个小时电话，但是他没接。",
+      "我明天要给他打两次电话。",
+      "我昨天给他打了两次电话，但是他没接。",
+      "我昨天给他打了两次电话，他都接了。"
+     ],
+     "a": 3,
+     "e": "'Birini aramak' 给 + kişi + 打电话 ile, 'iki kez' sıklık tümleci 两次 ile verilir ve fiil ile nesne arasına girer: 打了两次电话. 没接 'açmadı (telefonu)' demektir. 两个小时 süre bildirir ve 'iki saat konuştu' anlamına kayar. Arayan ile arananı değiştiren biçim kişileri tersine çevirir. 都接了 'hepsini açtı' olumsuzluğu kaldırır; 明天要 ise zamanı geleceğe taşır.",
+     "l": 2
     }
    ]
   }

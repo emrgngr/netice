@@ -78,6 +78,11 @@ def arrange(qid, o, a, fixed, en=False):
     if fixed:
         return o, a
     right = o[a]
+    roma = {'I': 1, 'II': 2, 'III': 3, 'IV': 4, 'V': 5, 'VI': 6, 'VII': 7}
+    if all(re.sub(r'[()\s.]', '', x) in roma for x in o):
+        # (I)–(V) cümle numaraları: karıştırılmaz, sırayla dizilir
+        o2 = sorted(o, key=lambda x: roma[re.sub(r'[()\s.]', '', x)])
+        return o2, o2.index(right)
     if all(re.match(r'^[-−]?[0-9]', x.strip()) for x in o):
         o2 = sorted(o, key=lambda x: _num(x, en))
         return o2, o2.index(right)

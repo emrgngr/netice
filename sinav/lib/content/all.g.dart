@@ -135,6 +135,7 @@ import 'edebiyat_oabt.g.dart';
 import 'egitim_bilimleri.g.dart';
 import 'ermenice.g.dart';
 import 'felsefe.g.dart';
+import 'fizik_oabt.g.dart';
 import 'gmat.g.dart';
 import 'gorsel_sanatlar.g.dart';
 import 'gre_verbal.g.dart';
@@ -383,6 +384,7 @@ const allSubjects = <Subject>[
   subject_egitim_bilimleri,
   subject_ermenice,
   subject_felsefe,
+  subject_fizik_oabt,
   subject_gmat,
   subject_gorsel_sanatlar,
   subject_gre_verbal,

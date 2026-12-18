@@ -527,6 +527,877 @@
      "a": 4,
      "e": "'ένας από τους + çoğul belirtme' kalıbı 'temel ... -lerden biri' anlamı verir ve çoğul belirtme hâlinde bir isim ister: τους βασικούς παράγοντες 'temel etkenlerden biri'. παράγοντας tekil yalın hâldir; παραγωγός 'üretici', παραγγελία 'sipariş', παράδοση 'gelenek, teslim' anlamındadır ve sesçe benzerlikleri yüzünden çeldirici yapılmıştır. Akademik kelime: παράγοντας = etken, faktör.",
      "l": 3
+    },
+    {
+     "q": "Αύριο το πρωί θα ---- επιτέλους το διαβατήριό μου από το αστυνομικό τμήμα.",
+     "o": [
+      "παραλάβω",
+      "παρέλαβα",
+      "παραλαμβάνω",
+      "παραλήφθηκε",
+      "παραλαμβάνοντας"
+     ],
+     "a": 0,
+     "e": "'Αύριο το πρωί' ve 'επιτέλους' tek seferlik, tamamlanacak bir eylemi gösterir; θα'dan sonra tek seferlik eylem anlık (aorist) gövdeyle kurulur: θα παραλάβω. θα παραλαμβάνω sürekli gövdedir ve 'düzenli olarak teslim alacağım' gibi tekrar anlamı verir. παρέλαβα geçmiş zamandır, παραλήφθηκε edilgen ve üçüncü kişidir, παραλαμβάνοντας ise ulaçtır; hiçbiri θα ile çekimli birinci tekil yüklem kuramaz.",
+     "l": 1
+    },
+    {
+     "q": "Ο γιατρός μού συνέστησε να ---- λιγότερο αλάτι στο εξής.",
+     "o": [
+      "έφαγα",
+      "φάω",
+      "τρώω",
+      "φαγώθηκε",
+      "τρώγοντας"
+     ],
+     "a": 2,
+     "e": "'στο εξής' (bundan sonra) sürekli, alışkanlık niteliğinde bir davranışı anlatır; να'dan sonra alışkanlık sürekli gövdeyle verilir: να τρώω. να φάω tek seferlik bir yemeği anlatır ve en güçlü çeldiricidir; doktor bir kez değil, her zaman az tuz yemeyi önermektedir. έφαγα gösterme kipinde geçmiş zamandır, να'dan sonra gelemez; τρώγοντας ulaç, φαγώθηκε edilgen aoristtir. Test edilen beceri: να'dan sonra görünüş seçimi.",
+     "l": 2
+    },
+    {
+     "q": "Μόλις ---- τα αποτελέσματα των εξετάσεων, θα σας ενημερώσουμε με μήνυμα.",
+     "o": [
+      "ανακοινώνονται",
+      "ανακοινωθούν",
+      "ανακοινώνοντας",
+      "ανακοινώθηκαν",
+      "θα ανακοινωθούν"
+     ],
+     "a": 1,
+     "e": "Ana cümle gelecek zamandadır (θα σας ενημερώσουμε); bu durumda μόλις, όταν, αφού gibi zaman bağlaçlarından sonra θα kullanılmaz, fiil υποτακτική biçiminde gelir: μόλις ανακοινωθούν 'açıklanır açıklanmaz'. Türkçeden aktarımla 'θα ανακοινωθούν' yazmak tipik bir hatadır. ανακοινώθηκαν geçmişe, ανακοινώνονται genel bir alışkanlığa işaret eder; ανακοινώνοντας ulaçtır ve özneyle bağ kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Όταν ---- στην Αθήνα την άλλη εβδομάδα, θα σου τηλεφωνήσω να βρεθούμε.",
+     "o": [
+      "θα φτάσω",
+      "έφτανα",
+      "έφτασα",
+      "φτάνοντας",
+      "φτάσω"
+     ],
+     "a": 4,
+     "e": "'την άλλη εβδομάδα' ve ana cümledeki θα τηλεφωνήσω geleceğe ait tek bir olayı gösterir. Gelecek anlamlı όταν yan cümlesi θα almaz; anlık gövdeli υποτακτική gerekir: όταν φτάσω 'vardığımda'. θα φτάσω Türkçedeki '-eceğim zaman' yapısının yanlış aktarımıdır. έφτασα ve έφτανα geçmiş zamandır ve 'gelecek hafta' ile çelişir; φτάνοντας ulaçtır, όταν ile birleşmez.",
+     "l": 1
+    },
+    {
+     "q": "Σου έχω πει πολλές φορές ---- αγγίζεις τα έγγραφα πάνω στο γραφείο μου.",
+     "o": [
+      "μη να",
+      "δεν να",
+      "ότι μην",
+      "να μην",
+      "να δεν"
+     ],
+     "a": 3,
+     "e": "Bir yasak ya da uyarı aktarıldığında 'λέω σε κάποιον να ...' kalıbı kullanılır ve να'lı yapının olumsuzu μη(ν)'dir; olumsuzluk sözcüğü να'dan sonra gelir: να μην αγγίζεις. 'να δεν' Türk adayların en sık yaptığı hatadır, çünkü δεν yalnız gösterme kipini olumsuz yapar. 'δεν να' ve 'μη να' sözcük sırasını bozar; 'ότι μην' ise bildirme bağlacını υποτακτική olumsuzuyla karıştırır.",
+     "l": 1
+    },
+    {
+     "q": "Φοβάμαι ---- δεν προλάβουμε το τελευταίο τρένο για τη Λάρισα.",
+     "o": [
+      "μήπως",
+      "αφού",
+      "επειδή",
+      "όπως",
+      "ότι"
+     ],
+     "a": 0,
+     "e": "φοβάμαι fiilinden sonra korkulan olasılık μήπως (ya da μη) + υποτακτική ile anlatılır: φοβάμαι μήπως δεν προλάβουμε 'yetişemeyeceğimizden korkuyorum'. ότι de φοβάμαι ile kullanılabilir ama ardından gösterme kipi ister (ότι δεν θα προλάβουμε); burada θα olmadığı için uymaz. επειδή neden, αφού 'madem/-dikten sonra', όπως 'gibi' anlamı verir ve korkunun içeriğini bildiremez.",
+     "l": 2
+    },
+    {
+     "q": "Έφυγε από τη συνεδρίαση χωρίς να ---- τίποτα σε κανέναν.",
+     "o": [
+      "ειπωθεί",
+      "πει",
+      "λέγοντας",
+      "είπε",
+      "θα πει"
+     ],
+     "a": 1,
+     "e": "χωρίς να ('-meden, -maksızın') her zaman υποτακτική ister; tek seferlik bir eylem söz konusu olduğundan anlık gövde seçilir: χωρίς να πει 'kimseye bir şey söylemeden'. είπε gösterme kipinde geçmiş zamandır ve να'dan sonra gelemez; θα πει gelecek zamandır, να ile birleşmez; λέγοντας ulaçtır ve 'söyleyerek' anlamıyla cümleyi çelişkili kılar; ειπωθεί edilgendir, nesne (τίποτα) alamaz.",
+     "l": 1
+    },
+    {
+     "q": "Η αίθουσα ήταν τόσο γεμάτη ---- πολλοί φοιτητές παρακολούθησαν τη διάλεξη όρθιοι.",
+     "o": [
+      "αφού",
+      "παρά",
+      "όπως",
+      "που",
+      "ώστε να"
+     ],
+     "a": 3,
+     "e": "τόσο ... που 'o kadar ... ki' kalıbı gerçekleşmiş bir sonucu bildirir ve ardından gösterme kipi gelir: salon o kadar doluydu ki birçok öğrenci ayakta dinledi. ώστε να amaç ya da hedeflenen sonuç bildirir ve υποτακτική ister; buradaki παρακολούθησαν gösterme kipinde geçmiş zaman olduğu için uymaz. όπως 'gibi', παρά 'rağmen', αφού 'madem/-dikten sonra' anlamıyla τόσο'yu tamamlamaz.",
+     "l": 2
+    },
+    {
+     "q": "Δεν μπορούσα να μπω στο διαμέρισμα, γιατί ---- τα κλειδιά μου στο γραφείο.",
+     "o": [
+      "θα ξεχάσω",
+      "να ξεχάσω",
+      "έχω ξεχάσει",
+      "ξεχνούσα",
+      "είχα ξεχάσει"
+     ],
+     "a": 4,
+     "e": "Anahtarları unutmak, eve girememekten (geçmişteki referans an) önce tamamlanmış bir eylemdir; bu öncelik υπερσυντέλικος ile anlatılır: είχα ξεχάσει 'unutmuştum'. έχω ξεχάσει şimdiye bağlı yakın geçmiştir ve 'δεν μπορούσα' ile zaman uyumu bozulur. ξεχνούσα tekrar ya da süreç anlatır ('unutuyordum'), θα ξεχάσω geleceğe aittir, να ξεχάσω ise γιατί'den sonra yüklem olamaz.",
+     "l": 2
+    },
+    {
+     "q": "Μέχρι το τέλος του επόμενου έτους, η εταιρεία ---- πάνω από χίλιες νέες κατοικίες.",
+     "o": [
+      "είχε κατασκευάσει",
+      "έχει κατασκευαστεί",
+      "θα έχει κατασκευάσει",
+      "να κατασκευάσει",
+      "κατασκεύαζε"
+     ],
+     "a": 2,
+     "e": "'Μέχρι το τέλος του επόμενου έτους' gelecekteki bir son tarihtir; eylem o tarihten önce tamamlanmış olacaktır. Bu, συντελεσμένος μέλλοντας ile kurulur: θα έχει κατασκευάσει 'inşa etmiş olacak'. είχε κατασκευάσει geçmişteki bir andan öncesini, κατασκεύαζε geçmişte süreci anlatır. έχει κατασκευαστεί edilgendir ve nesne (κατοικίες) alamaz; να κατασκευάσει bağımsız cümlede yüklem olamaz.",
+     "l": 2
+    },
+    {
+     "q": "Αν ---- καλύτερα τα ελληνικά, θα διάβαζα την ποίηση του Καβάφη στο πρωτότυπο.",
+     "o": [
+      "ήξερα",
+      "θα ήξερα",
+      "ξέροντας",
+      "να ξέρω",
+      "ξέρω"
+     ],
+     "a": 0,
+     "e": "Ana cümledeki θα διάβαζα (θα + παρατατικός) şimdiki zamana ait gerçek dışı koşulun sonucudur: 'Yunancayı daha iyi bilseydim okurdum' (ama bilmiyorum). Koşul kısmı da παρατατικός ile kurulur: αν ήξερα. αν ξέρω gerçekleşebilir koşul kurar ve θα + anlık gövde ister. θα ήξερα koşul cümlesine konmaz; ξέροντας ulaçtır, αν ile kullanılmaz; να ξέρω υποτακτική'dir ve αν ile bu anlamı vermez.",
+     "l": 2
+    },
+    {
+     "q": "Αν ---- αύριο, η εκδρομή στους Δελφούς θα αναβληθεί.",
+     "o": [
+      "έβρεξε",
+      "είχε βρέξει",
+      "έβρεχε",
+      "βρέξει",
+      "βρέχοντας"
+     ],
+     "a": 3,
+     "e": "'αύριο' ve ana cümledeki θα αναβληθεί gerçekleşmesi olası bir gelecek koşulunu gösterir; bu koşul αν + anlık gövdeli υποτακτική ile kurulur: αν βρέξει 'yağmur yağarsa'. έβρεχε gerçek dışı koşul kurar ve ana cümlede θα αναβαλλόταν gerektirirdi; έβρεξε geçmişteki bir olaya işaret eder; είχε βρέξει geçmişe dönük gerçek dışı koşuldur. βρέχοντας ulaçtır ve αν ile kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Στην Ελλάδα το Πάσχα ---- με ιδιαίτερη λαμπρότητα σε κάθε χωριό και πόλη.",
+     "o": [
+      "γιορτάστηκε",
+      "γιορτάζεται",
+      "γιορτάζοντας",
+      "γιορτάζει",
+      "γιορτασμένο"
+     ],
+     "a": 1,
+     "e": "Özne 'το Πάσχα' (Paskalya) kutlayan değil kutlanan şeydir; cümle genel ve tekrarlanan bir gerçeği anlattığı için edilgen şimdiki zaman gerekir: γιορτάζεται 'kutlanır'. γιορτάζει etken çatıdır ve 'Paskalya kutlar' gibi anlamsız bir cümle kurar. γιορτάστηκε tek seferlik geçmişe işaret eder ve 'her köy ve kentte' genellemesiyle uyuşmaz; γιορτάζοντας ulaç, γιορτασμένο ortaçtır, yüklem olamaz.",
+     "l": 1
+    },
+    {
+     "q": "Τα νέα μέτρα για την προστασία των ακτών ---- από τον Ιανουάριο του επόμενου έτους.",
+     "o": [
+      "να εφαρμόσουν",
+      "εφαρμόζοντας",
+      "εφαρμόστηκαν",
+      "θα εφαρμόσουν",
+      "θα εφαρμοστούν"
+     ],
+     "a": 4,
+     "e": "Önlemler uygulayan değil uygulanan şeydir ve 'gelecek yılın ocak ayından itibaren' ifadesi geleceği gösterir: edilgen gelecek zaman θα εφαρμοστούν 'uygulanacak'. θα εφαρμόσουν etken çatıdır ve nesnesi olmadığı için 'önlemler uygulayacak' gibi eksik bir anlam verir. εφαρμόστηκαν geçmiş zamandır ve gelecek zarfıyla çelişir; εφαρμόζοντας ulaçtır, να εφαρμόσουν bağımsız yüklem olamaz.",
+     "l": 2
+    },
+    {
+     "q": "Πολλοί πολίτες ---- αν τα νέα μέτρα θα είναι πραγματικά αποτελεσματικά.",
+     "o": [
+      "αναρωτούν",
+      "αναρωτώντας",
+      "αναρωτιούνται",
+      "ρωτιούνται",
+      "αναρωτήθηκε"
+     ],
+     "a": 2,
+     "e": "αναρωτιέμαι 'merak etmek, kendine sormak' etken biçimi olmayan bir αποθετικό fiildir; çoğul üçüncü kişisi αναρωτιούνται'dır ve ardından αν ile dolaylı soru gelir. 'αναρωτούν' diye bir etken biçim yoktur; Türk adaylar biçimi edilgen sanıp etkene çevirmeye çalışır. ρωτιούνται 'soruluyorlar' anlamında gerçek edilgendir ve anlamı değiştirir; αναρωτήθηκε tekildir, αναρωτώντας ise ulaçtır.",
+     "l": 3
+    },
+    {
+     "q": "\"Köprü, 1990'larda bir Fransız şirketi tarafından inşa edildi.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Η γέφυρα κατασκεύασε μια γαλλική εταιρεία τη δεκαετία του 1990.",
+      "Η γέφυρα θα κατασκευαστεί από μια γαλλική εταιρεία μέσα στη δεκαετία.",
+      "Η γέφυρα σχεδιάστηκε για μια γαλλική εταιρεία κατά τη δεκαετία του 1990.",
+      "Η γέφυρα κατασκευαζόταν από μια γαλλική εταιρεία ως το 1990.",
+      "Η γέφυρα κατασκευάστηκε από μια γαλλική εταιρεία τη δεκαετία του 1990."
+     ],
+     "a": 4,
+     "e": "'inşa edildi' edilgen geçmiş, 'tarafından' ise από + belirtme hâlidir: κατασκευάστηκε από μια γαλλική εταιρεία. Etken κατασκεύασε köprüyü inşa eden konumuna sokar. θα κατασκευαστεί gelecek zamandır; κατασκευαζόταν süreç bildirir ve 'ως το 1990' ile '1990'a kadar' anlamı katar. σχεδιάστηκε για ise 'için tasarlandı' diyerek hem fiili hem edatı değiştirir. Çeviride önce yüklemin zamanını ve çatısını eşleyin.",
+     "l": 2
+    },
+    {
+     "q": "Τα δεδομένα ---- βασίστηκε η ανάλυση συλλέχθηκαν από δεκαπέντε νοσοκομεία το 2022.",
+     "o": [
+      "από τα οποία",
+      "τα οποία",
+      "στα οποία",
+      "όποια",
+      "των οποίων"
+     ],
+     "a": 2,
+     "e": "İlgi cümlesindeki fiil βασίζομαι σε 'bir şeye dayanmak' kalıbıyla kullanılır; edat ilgi zamirinin önüne geçer: τα δεδομένα στα οποία βασίστηκε η ανάλυση 'analizin dayandığı veriler'. τα οποία edatsızdır ve βασίστηκε edilgen olduğu için nesne alamaz. από τα οποία 'kendisinden' anlamında başka bir fiil yönetimine uyar (ör. προέρχομαι από). των οποίων iyelik bildirir; όποια öncülsüzdür. Kural: edatlı fiil → edat + ο οποίος.",
+     "l": 3
+    },
+    {
+     "q": "Η χώρα ---- κατάγεται η οικογένεια του συγγραφέα βρίσκεται στη βόρεια Αφρική.",
+     "o": [
+      "την οποία",
+      "από την οποία",
+      "η οποία",
+      "στην οποία",
+      "της οποίας"
+     ],
+     "a": 1,
+     "e": "κατάγομαι από 'bir yerden gelmek, kökeni orası olmak' kalıbında από edatı zorunludur; ilgi cümlesinde edat zamirin önüne geçer: η χώρα από την οποία κατάγεται 'ailenin kökeninin bulunduğu ülke'. στην οποία 'içinde' anlamı verir ve κατάγομαι ile kullanılmaz; την οποία nesne, η οποία özne biçimidir, oysa ilgi cümlesinin öznesi η οικογένεια'dır. της οποίας iyelik bildirir. Konuşma dilinde απ' όπου da kullanılabilir.",
+     "l": 2
+    },
+    {
+     "q": "Μπορείς να πάρεις ---- θέλεις από τα βιβλία μου· εγώ δεν τα χρειάζομαι πια.",
+     "o": [
+      "ότι",
+      "ο οποίος",
+      "όποιος",
+      "ό,τι",
+      "όπου"
+     ],
+     "a": 3,
+     "e": "Öncül isim olmadan 'ne istersen' anlamı gereklidir; bu, virgüllü yazılan genel ilgi zamiri ό,τι ile verilir. Virgülsüz ότι 'ki, -dığını' anlamında bildirme bağlacıdır ve yazımdaki bu fark sınavda bilinçli bir tuzak olarak kullanılır. όποιος kişiler için 'kim ... ise' anlamındadır; ο οποίος öncül isim ister; όπου yer bildirir. Türkçedeki '-dığın her şeyi' yapısını ό,τι ile karşılayın.",
+     "l": 1
+    },
+    {
+     "q": "Η φοιτήτρια κρατούσε σημειώσεις ---- προσεκτικά τον ομιλητή.",
+     "o": [
+      "ακούγοντας",
+      "ακούστηκε",
+      "ακούει",
+      "ακουστές",
+      "ακουσμένη"
+     ],
+     "a": 0,
+     "e": "Not alma eylemiyle aynı anda yapılan ve aynı özneye ait ikinci bir eylem -οντας/-ώντας ulacıyla bağlanır: ακούγοντας 'dinleyerek'. Ulaç çekimsizdir ve öznesi ana cümlenin öznesiyle aynıdır. ακουσμένη edilgen ortaçtır ('dinlenmiş'), ακούστηκε edilgen aorist, ακούει çekimli fiil olduğu için bağlaçsız ikinci bir yüklem yaratır; ακουστές sıfattır ('işitilebilir'). Test edilen beceri: ulaç ile ortacı ayırt etme.",
+     "l": 1
+    },
+    {
+     "q": "Τα έγγραφα, ---- στα ελληνικά και στα αγγλικά, κατατέθηκαν στο υπουργείο.",
+     "o": [
+      "γράφοντας",
+      "γράφτηκαν",
+      "γραμμένες",
+      "γραμμένοι",
+      "γραμμένα"
+     ],
+     "a": 4,
+     "e": "-μένος ortacı sıfat gibi davranır ve nitelediği isimle cins, sayı ve hâlde uyuşur. 'Τα έγγραφα' nötr, çoğul ve yalın hâldedir; doğru biçim γραμμένα 'yazılmış'. γραμμένες dişil, γραμμένοι eril çoğuldur ve uyum hatası yapar. γράφοντας etken ulaçtır; belgeler yazan değil yazılan şeydir. γράφτηκαν çekimli fiil olduğu için virgüller arasında ikinci bir yüklem oluşturur ve yapıyı bozar.",
+     "l": 2
+    },
+    {
+     "q": "---- τις προσπάθειες των διασωστών, δεν κατέστη δυνατό να σωθεί το πλοίο.",
+     "o": [
+      "Χάρη σε",
+      "Παρά",
+      "Λόγω",
+      "Μαζί με",
+      "Εξαιτίας"
+     ],
+     "a": 1,
+     "e": "Kurtarıcıların çabaları ile geminin kurtarılamaması arasında beklenene aykırı bir ilişki vardır; ayrıca boşluktan sonra belirtme hâli (τις προσπάθειες) gelir. Her iki koşulu sağlayan edat Παρά 'rağmen'dır. Λόγω ve Εξαιτίας ilgi hâli ister (των προσπαθειών) ve neden bildirir; Χάρη σε olumlu bir sonuç bekler ve 'στις' biçiminde birleşir; Μαζί με 'ile birlikte' anlamıyla mantığı bozar.",
+     "l": 2
+    },
+    {
+     "q": "Η πλειονότητα των βουλευτών ψήφισε ---- του νομοσχεδίου, γι' αυτό το νομοσχέδιο απορρίφθηκε.",
+     "o": [
+      "κατά",
+      "χάρη",
+      "μεταξύ",
+      "λόγω",
+      "υπέρ"
+     ],
+     "a": 0,
+     "e": "Cümlenin ikinci yarısı tasarının reddedildiğini söyler; demek ki milletvekillerinin çoğu tasarının aleyhine oy vermiştir. ψηφίζω κατά + ilgi hâli 'aleyhine oy vermek' anlamındadır. υπέρ (lehine) de ilgi hâli alır ve dil bilgisi açısından uygundur, ancak 'γι' αυτό απορρίφθηκε' sonucuyla çelişir; bu yüzden en güçlü çeldiricidir. λόγω neden, μεταξύ 'arasında' bildirir; χάρη ise σε ile kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Ο καθηγητής δεν ---- με τα συμπεράσματα της μελέτης και ζήτησε νέα ανάλυση.",
+     "o": [
+      "απορρίπτει",
+      "επικρίνει",
+      "συμφωνεί",
+      "αμφισβητεί",
+      "αποδέχεται"
+     ],
+     "a": 2,
+     "e": "Boşluktan sonra με edatı gelmektedir; seçeneklerden yalnız συμφωνώ 'katılmak, aynı fikirde olmak' fiili με ile kurulur: δεν συμφωνεί με τα συμπεράσματα. αποδέχομαι, επικρίνω, απορρίπτω ve αμφισβητώ geçişli fiillerdir, nesneyi doğrudan belirtme hâlinde alır (απορρίπτει τα συμπεράσματα); με ile kullanılınca yapı bozulur. Ayrıca δεν ile birleşen απορρίπτει ya da αμφισβητεί anlamı tersine çevirirdi.",
+     "l": 1
+    },
+    {
+     "q": "Η επιτυχία της θεραπείας ---- σε μεγάλο βαθμό από την έγκαιρη διάγνωση της νόσου.",
+     "o": [
+      "συμβάλλει",
+      "οφείλεται",
+      "οδηγεί",
+      "εξαρτάται",
+      "επηρεάζει"
+     ],
+     "a": 3,
+     "e": "Boşluktan sonraki από edatı belirleyicidir: εξαρτώμαι από 'bir şeye bağlı olmak'. Tedavinin başarısı büyük ölçüde erken tanıya bağlıdır. οφείλομαι σε 'bir şeyden kaynaklanmak', συμβάλλω σε 'katkıda bulunmak', οδηγώ σε 'yol açmak' kalıplarında σε edatı vardır; από ile kullanılamaz. επηρεάζω ise geçişli fiildir ve doğrudan nesne ister. Akademik kelimeyi edatıyla birlikte öğrenmenin önemini gösteren tipik bir sorudur.",
+     "l": 2
+    },
+    {
+     "q": "Η αύξηση των δασικών πυρκαγιών ---- κυρίως στις υψηλές θερμοκρασίες και στην παρατεταμένη ξηρασία.",
+     "o": [
+      "προκαλεί",
+      "οδηγεί",
+      "οφείλεται",
+      "αποτελεί",
+      "εξαρτάται"
+     ],
+     "a": 2,
+     "e": "Neden-sonuç yönü doğru kurulmalıdır: yangınlardaki artış yüksek sıcaklık ve kuraklıktan kaynaklanır; οφείλομαι σε tam bu anlamı verir. οδηγεί σε da σε alır ama yönü tersine çevirir ('artış yüksek sıcaklıklara yol açar') ve en güçlü çeldiricidir. εξαρτάται από ister; προκαλεί ve αποτελεί doğrudan nesne alır, σε ile kullanılmaz. Bu tür sorularda önce edatı, sonra mantıksal yönü kontrol edin.",
+     "l": 3
+    },
+    {
+     "q": "Η πρόταση του δημάρχου φαίνεται ελκυστική· ----, το κόστος της είναι απαγορευτικό για έναν μικρό δήμο.",
+     "o": [
+      "επιπλέον",
+      "ωστόσο",
+      "επομένως",
+      "για παράδειγμα",
+      "δηλαδή"
+     ],
+     "a": 1,
+     "e": "İlk cümle öneriyi olumlu değerlendirir, ikinci cümle ise maliyetin küçük bir belediye için karşılanamaz olduğunu söyler; iki cümle arasında zıtlık vardır. Zıtlık bağlacı ωστόσο 'yine de, ancak' gerekir. επομένως sonuç, επιπλέον ekleme, δηλαδή açıklama ('yani'), για παράδειγμα örnekleme bildirir; hiçbiri olumludan olumsuza geçişi karşılamaz. Bağlaç sorusunda iki cümlenin ilişkisini önce Türkçe adlandırın.",
+     "l": 1
+    },
+    {
+     "q": "Τα διαθέσιμα στοιχεία είναι ελλιπή· ---- κάθε γενίκευση σε αυτό το στάδιο θα ήταν πρόωρη.",
+     "o": [
+      "αντίθετα",
+      "μολονότι",
+      "παρ' όλα αυτά",
+      "συνεπώς",
+      "ενώ"
+     ],
+     "a": 3,
+     "e": "Verilerin eksik olması, genellemenin erken olacağı yargısının nedenidir; ikinci cümle birincinin sonucudur. Sonuç bağlacı συνεπώς 'dolayısıyla' bu ilişkiyi kurar. αντίθετα 'tam tersine' ve παρ' όλα αυτά 'buna rağmen' zıtlık bildirir ve mantığı ters çevirir. ενώ ve μολονότι yan cümle bağlaçlarıdır; noktalı virgülden sonra bağımsız bir ana cümlenin başında kullanılmaz. Akademik metinlerde επομένως ve άρα de aynı işlevi görür.",
+     "l": 1
+    },
+    {
+     "q": "---- η Αθήνα έχει πάνω από τρία εκατομμύρια κατοίκους, η Θεσσαλονίκη έχει περίπου ένα εκατομμύριο.",
+     "o": [
+      "Ενώ",
+      "Για να",
+      "Επειδή",
+      "Αφού",
+      "Μόλις"
+     ],
+     "a": 0,
+     "e": "Cümle iki kenti nüfus bakımından karşılaştırır; ενώ 'iken, oysa' bağlacı bu karşılaştırmalı zıtlığı kurar. Επειδή ve Αφού neden bildirir ve 'Atina büyük olduğu için Selanik bir milyondur' gibi saçma bir ilişki kurar. Για να amaç bildirir ve υποτακτική ister; Μόλις '-ir -mez' anlamıyla zaman sırası kurar. ενώ hem eşzamanlılık hem karşıtlık bildirebilir; bağlam hangisinin kastedildiğini gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Η υποτροφία ανανεώνεται κάθε χρόνο ---- ο φοιτητής διατηρεί μέσο όρο βαθμολογίας πάνω από επτά.",
+     "o": [
+      "μήπως",
+      "μολονότι",
+      "εκτός αν",
+      "ώσπου",
+      "εφόσον"
+     ],
+     "a": 4,
+     "e": "Bursun yenilenmesi not ortalamasının yedinin üzerinde kalması şartına bağlıdır; εφόσον 'koşuluyla, -diği sürece' bu şartı bildirir. εκτός αν '-medikçe' de koşul bağlacıdır ama anlamı tersine çevirir: ortalama yüksekse burs yenilenmez gibi bir sonuç doğar; en güçlü çeldirici budur. μολονότι zıtlık, ώσπου '-e kadar' zaman sınırı, μήπως kuşku bildirir. Resmî metinlerde εφόσον ve υπό την προϋπόθεση ότι sık geçer.",
+     "l": 3
+    },
+    {
+     "q": "Η νέα μελέτη ---- ότι υπάρχει στενή σχέση ανάμεσα στον ύπνο και στη μακροπρόθεσμη μνήμη.",
+     "o": [
+      "καταλαμβάνει",
+      "καταναλώνει",
+      "κατασκευάζει",
+      "καταργεί",
+      "καταδεικνύει"
+     ],
+     "a": 4,
+     "e": "Bir çalışmanın ardından ότι ile bir bulgu geliyorsa 'göstermek, ortaya koymak' anlamlı bir fiil gerekir: καταδεικνύει 'açıkça gösteriyor'. Seçeneklerin hepsi κατα- önekiyle başlar ve biçimce benzer; bu, akademik kelime sorularında sık kullanılan bir tuzaktır. καταργώ 'yürürlükten kaldırmak', καταναλώνω 'tüketmek', καταλαμβάνω 'işgal etmek, kaplamak', κατασκευάζω 'inşa etmek' demektir ve ότι ile bir bulgu bildiremez.",
+     "l": 2
+    },
+    {
+     "q": "Η κυβέρνηση **αμφισβήτησε** τα στοιχεία της έκθεσης. Altı çizili sözcüğe anlamca en yakın ifade hangisidir?",
+     "o": [
+      "αγνόησε",
+      "δημοσίευσε",
+      "συμπλήρωσε",
+      "έθεσε σε αμφιβολία",
+      "επιβεβαίωσε"
+     ],
+     "a": 3,
+     "e": "αμφισβητώ 'itiraz etmek, doğruluğundan kuşku duymak' anlamındadır; aynı kökten gelen θέτω σε αμφιβολία 'kuşkuya düşürmek, sorgulamak' en yakın karşılıktır. επιβεβαιώνω 'doğrulamak' zıt anlamlıdır. δημοσιεύω 'yayımlamak' ve συμπληρώνω 'tamamlamak' alakasızdır. αγνοώ 'görmezden gelmek' olumsuz bir tutum bildirse de itiraz değil ilgisizlik anlatır; bu yüzden tuzak niteliğindedir.",
+     "l": 2
+    },
+    {
+     "q": "Για την εγγραφή στο μεταπτυχιακό πρόγραμμα, απαραίτητη ---- είναι η καλή γνώση δύο ξένων γλωσσών.",
+     "o": [
+      "πρόθεση",
+      "πρόταση",
+      "προϋπόθεση",
+      "διάθεση",
+      "υπόθεση"
+     ],
+     "a": 2,
+     "e": "Bir programa kayıt için zorunlu koşul anlatılmaktadır: απαραίτητη προϋπόθεση 'gerekli ön koşul'. Seçenekler -θεση/-θεση benzerliğine dayanan paronimlerdir. υπόθεση 'varsayım, hipotez; dava', πρόθεση 'niyet; edat', πρόταση 'öneri; cümle', διάθεση 'ruh hâli; eğilim' anlamındadır. Hepsi dişil ve dil bilgisi açısından uygundur; soru yalnızca sözcük bilgisini ve 'απαραίτητη προϋπόθεση' eşdizimini ölçer.",
+     "l": 2
+    },
+    {
+     "q": "Η λειψυδρία ---- σοβαρή απειλή για τη γεωργία των νησιών του Αιγαίου.",
+     "o": [
+      "αποτελεί",
+      "συνίσταται",
+      "προέρχεται",
+      "αποτελείται",
+      "οφείλεται"
+     ],
+     "a": 0,
+     "e": "αποτελώ 'oluşturmak, teşkil etmek' fiili belirtme hâlinde nesne alır: η λειψυδρία αποτελεί σοβαρή απειλή 'su kıtlığı ciddi bir tehdit oluşturuyor'. αποτελούμαι από 'bir şeylerden oluşmak' edilgen görünümlüdür ve από ister; aynı kökten geldiği için en güçlü çeldiricidir. συνίσταμαι σε 'bir şeyden ibaret olmak', οφείλομαι σε 'kaynaklanmak', προέρχομαι από 'gelmek' anlamındadır ve doğrudan nesne almaz.",
+     "l": 2
+    },
+    {
+     "q": "Το πιο απρόσμενο ---- της έρευνας ήταν ότι οι ηλικιωμένοι χρησιμοποιούν τα κοινωνικά δίκτυα περισσότερο από τους εφήβους.",
+     "o": [
+      "ευρετήριο",
+      "εύρημα",
+      "εφεύρεση",
+      "εύνοια",
+      "εύρος"
+     ],
+     "a": 1,
+     "e": "Bir araştırmanın ortaya çıkardığı sonuç εύρημα 'bulgu' sözcüğüyle anlatılır; 'το πιο απρόσμενο εύρημα' en beklenmedik bulgu demektir. εύρος 'kapsam, genişlik', ευρετήριο 'dizin', εφεύρεση 'icat', εύνοια 'kayırma, lütuf' anlamındadır. Seçenekler biçimce εύρ-/ευρ- benzerliğiyle seçilmiştir; anlamı karıştıran aday εφεύρεση'yi seçebilir, oysa icat yapılan bir şeydir, bulunmuş bir sonuç değil.",
+     "l": 2
+    },
+    {
+     "q": "Ο ρυθμός ανάπτυξης ---- σημαντικά μετά το 2017, όταν η οικονομία άρχισε να ανακάμπτει.",
+     "o": [
+      "απαγορεύτηκε",
+      "παραιτήθηκε",
+      "επιταχύνθηκε",
+      "επιβραδύνθηκε",
+      "ακυρώθηκε"
+     ],
+     "a": 2,
+     "e": "Yan cümle ekonominin toparlanmaya başladığını söyler; bu, büyüme hızının artmasıyla uyumludur: επιταχύνθηκε 'hızlandı'. επιβραδύνθηκε 'yavaşladı' biçimce en yakın çeldiricidir ama toparlanma bilgisiyle çelişir. ακυρώνομαι 'iptal edilmek', απαγορεύομαι 'yasaklanmak' bir hıza uygulanamaz; παραιτούμαι 'istifa etmek' yalnız kişiler için kullanılır. Doğru sözcüğü bağlamdaki ipucuyla (ανακάμπτει) doğrulayın.",
+     "l": 2
+    },
+    {
+     "q": "Η κατάσταση των ασθενών **επιδεινώθηκε** μετά τη διακοπή της θεραπείας. Altı çizili sözcüğe anlamca en yakın seçenek hangisidir?",
+     "o": [
+      "χειροτέρεψε",
+      "σταθεροποιήθηκε",
+      "βελτιώθηκε",
+      "ομαλοποιήθηκε",
+      "διερευνήθηκε"
+     ],
+     "a": 0,
+     "e": "επιδεινώνομαι 'kötüleşmek, ağırlaşmak' demektir; günlük dildeki karşılığı χειροτερεύω'dur. βελτιώνομαι 'iyileşmek' tam zıt anlamlıdır ve tedavinin kesilmesi bağlamıyla da çelişir. σταθεροποιούμαι 'istikrar kazanmak', ομαλοποιούμαι 'normale dönmek' olumlu ya da nötr gelişmelerdir; διερευνώμαι 'araştırılmak' durumun değişimini bildirmez. Akademik ve tıbbi metinlerde επιδείνωση / βελτίωση çifti çok sık geçer.",
+     "l": 2
+    },
+    {
+     "q": "\"Όσο περισσότερο διαβάζεις, τόσο ευκολότερα θα καταλαβαίνεις τα ακαδημαϊκά κείμενα.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Daha çok okusaydın akademik metinleri daha kolay anlardın.",
+      "Akademik metinleri kolay anlamak için daha çok okuman gerekir.",
+      "Ne kadar okursan oku akademik metinleri kolay anlayamazsın.",
+      "Çok okuduğun için akademik metinleri artık kolayca anlıyorsun.",
+      "Ne kadar çok okursan akademik metinleri o kadar kolay anlarsın."
+     ],
+     "a": 4,
+     "e": "Όσο ... τόσο ... yapısı iki niceliğin birlikte arttığını anlatır: 'ne kadar ... o kadar ...' ya da '-dıkça'. Doğru çeviri bu orantıyı korur. 'okuduğun için' neden-sonuç kurar ve orantı fikrini kaybeder; 'anlamak için okuman gerekir' gereklilik bildirir; 'okusaydın ... anlardın' gerçek dışı koşuldur. 'okursan oku ... anlayamazsın' ise ödünleme bildirir ve anlamı tersine çevirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Toplantıya katılamayanlar e-posta ile bilgilendirilecek.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Όσοι μπορέσουν να παρευρεθούν στη συνάντηση θα ενημερωθούν με email.",
+      "Όσοι δεν μπόρεσαν να παρευρεθούν στη συνάντηση ενημερώθηκαν με email.",
+      "Όσοι δεν μπορέσουν να παρευρεθούν στη συνάντηση θα ενημερώσουν με email.",
+      "Όσοι δεν μπορέσουν να παρευρεθούν στη συνάντηση θα ενημερωθούν με email.",
+      "Θα ενημερωθούν με email πριν από τη συνάντηση όσοι το ζητήσουν."
+     ],
+     "a": 3,
+     "e": "Türkçe cümle edilgen ve gelecek zamanlıdır ('bilgilendirilecek'); öznesi 'katılamayanlar'dır. Yunancada öncülsüz όσοι + υποτακτική (δεν μπορέσουν) ve edilgen gelecek θα ενημερωθούν bunu karşılar. Geçmiş zamanlı seçenek zamanı, θα ενημερώσουν çatıyı, olumsuzluğu atan seçenek anlamı bozar. 'talep edenler toplantıdan önce bilgilendirilecek' ise hem özneyi hem zamanlamayı değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Δεν αποκλείεται να έχει ήδη αναχωρήσει το πλοίο.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Geminin birazdan kalkması bekleniyor.",
+      "Geminin çoktan kalkmış olması mümkündür.",
+      "Geminin henüz kalkmamış olması imkânsızdır.",
+      "Geminin çoktan kalkmış olduğu kesindir.",
+      "Geminin kalkışı iptal edilmiş olabilir."
+     ],
+     "a": 1,
+     "e": "'Δεν αποκλείεται' kelimesi kelimesine 'dışlanmıyor' demektir ve bir olasılık bildirir: '... olması mümkündür / olabilir'. να έχει αναχωρήσει ise tamamlanmışlık bildirir: 'kalkmış olması'. 'kesindir' ve 'kalkmamış olması imkânsızdır' olasılığı kesinliğe çevirir. 'birazdan kalkması bekleniyor' zamanı geleceğe kaydırır; 'kalkışı iptal edilmiş olabilir' olasılığı korur ama eylemi değiştirir. Kesinlik derecesi çeviride korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Ο Νίκος δεν απαντά στο τηλέφωνο· ---- ήδη για το αεροδρόμιο.",
+     "o": [
+      "να είχε φύγει",
+      "θα φύγει",
+      "έπρεπε να φύγει",
+      "πρέπει να έχει φύγει",
+      "φεύγοντας"
+     ],
+     "a": 3,
+     "e": "Konuşan kişi bir kanıta (telefonu açmıyor) dayanarak geçmişe dönük güçlü bir tahmin yapmaktadır: 'havaalanına çoktan gitmiş olmalı'. Bu, πρέπει να + bileşik biçim (να έχει φύγει) ile anlatılır. έπρεπε να φύγει 'gitmesi gerekiyordu/gerekirdi' anlamında bir zorunluluk bildirir, tahmin değildir; en güçlü çeldirici budur. θα φύγει gelecek zamandır, 'ήδη' ile çelişir; να είχε φύγει tek başına yüklem olamaz; φεύγοντας ulaçtır.",
+     "l": 3
+    },
+    {
+     "q": "Μακάρι ---- νωρίτερα για το πρόβλημα· τώρα είναι πια πολύ αργά.",
+     "o": [
+      "να το είχαμε μάθει",
+      "να το μαθαίνουμε",
+      "θα το μάθουμε",
+      "να το μάθουμε",
+      "το μάθαμε"
+     ],
+     "a": 0,
+     "e": "'τώρα είναι πια πολύ αργά' gerçekleşmemiş bir geçmiş dileği, yani pişmanlığı gösterir: 'Keşke bunu daha önce öğrenmiş olsaydık.' Geçmişe dönük gerçek dışı dilek μακάρι να + υπερσυντέλικος ile kurulur: να το είχαμε μάθει. να το μάθουμε geleceğe dönük, gerçekleşebilir bir dilektir ve 'artık çok geç' ile çelişir. το μάθαμε gösterme kipidir; θα το μάθουμε gelecek zaman bildirir; να το μαθαίνουμε süreklilik anlatır.",
+     "l": 3
+    },
+    {
+     "q": "Η Κρήτη είναι το ---- νησί της Ελλάδας και το πέμπτο σε έκταση της Μεσογείου.",
+     "o": [
+      "πιο μεγαλύτερο",
+      "πιο μεγάλη",
+      "μεγαλύτερη",
+      "μέγιστος",
+      "μεγαλύτερο"
+     ],
+     "a": 4,
+     "e": "Üstünlük derecesi Yunancada belirli tanımlık + karşılaştırma biçimiyle kurulur ve sıfat nitelediği isimle uyuşur. Sıfatın bağlandığı isim νησί nötrdür; doğru biçim το μεγαλύτερο. μεγαλύτερη ve πιο μεγάλη Κρήτη'nin dişil cinsine göre çekimlenmiş biçimlerdir ama sıfat νησί'yi niteler. 'πιο μεγαλύτερο' çift karşılaştırmadır ve yanlıştır; μέγιστος eril ve kalıplaşmış bir biçimdir.",
+     "l": 1
+    },
+    {
+     "q": "Ο υπάλληλος της γραμματείας με ρώτησε ---- είχα συμπληρώσει όλα τα πεδία της αίτησης.",
+     "o": [
+      "όπως",
+      "ότι",
+      "αν",
+      "ό,τι",
+      "παρά"
+     ],
+     "a": 2,
+     "e": "ρωτάω fiilinden sonra evet-hayır türünde bir dolaylı soru gelir; bu, αν 'olup olmadığını' ile kurulur: με ρώτησε αν είχα συμπληρώσει 'doldurup doldurmadığımı sordu'. ότι bir bildirimi aktarır ve 'ρωτάω' ile uyuşmaz; ό,τι 'ne ... ise' anlamında ilgi zamiridir; όπως 'gibi', παρά 'rağmen/-den başka' anlamındadır. Türkçedeki '-ıp -madığını' yapısının karşılığı αν'dır.",
+     "l": 1
+    },
+    {
+     "q": "Ο πατέρας μου σταμάτησε να ---- πριν από δύο χρόνια, μετά από συμβουλή του καρδιολόγου.",
+     "o": [
+      "καπνίσει",
+      "καπνίζει",
+      "θα καπνίσει",
+      "κάπνιζε",
+      "καπνίζοντας"
+     ],
+     "a": 1,
+     "e": "σταματώ, αρχίζω, συνεχίζω gibi bir sürecin başlangıcını, devamını ya da bitişini bildiren fiillerden sonra να + sürekli gövde gelir, çünkü süren bir eylem söz konusudur: σταμάτησε να καπνίζει 'sigara içmeyi bıraktı'. να καπνίσει tek seferlik eylem bildirir ve Türk adayların bu yapıdaki tipik hatasıdır. κάπνιζε gösterme kipidir, να'dan sonra gelemez; θα καπνίσει ve καπνίζοντας da να ile birleşmez.",
+     "l": 3
+    },
+    {
+     "q": "Συγγνώμη, μπορείτε να μου ---- πού βρίσκεται η κεντρική βιβλιοθήκη;",
+     "o": [
+      "πείτε",
+      "λέτε",
+      "θα πείτε",
+      "ειπωθεί",
+      "είπατε"
+     ],
+     "a": 0,
+     "e": "Kibar bir ricada tek seferlik bir bilgi istenir; μπορώ να'dan sonra anlık gövdeli υποτακτική gelir: μπορείτε να μου πείτε 'söyleyebilir misiniz'. να λέτε sürekli gövdedir ve 'sürekli/her seferinde söyleyebilir misiniz' gibi alışkanlık anlamı verir. είπατε gösterme kipinde geçmiş zamandır; θα πείτε να ile birleşmez; ειπωθεί edilgendir ve 'μου' dolaylı nesnesi ile kişili bir rica kurulamaz.",
+     "l": 1
+    },
+    {
+     "q": "Αφού ---- το δείπνο, βγήκαμε για μια βόλτα στην παραλία.",
+     "o": [
+      "τρώγαμε",
+      "θα φάμε",
+      "φάγαμε",
+      "φάμε",
+      "να φάμε"
+     ],
+     "a": 2,
+     "e": "Cümle geçmişte birbirini izleyen iki olayı anlatır (βγήκαμε); αφού burada '-dikten sonra' anlamındadır ve geçmiş anlatımda gösterme kipinde aorist ister: αφού φάγαμε. Gelecekte olsaydı αφού φάμε, θα βγούμε denirdi; bu yüzden φάμε geçmiş anlatımla uyuşmaz. τρώγαμε süren bir eylem bildirir ve 'yemeği bitirdikten sonra' sıralamasını bozar; θα φάμε ve να φάμε zaman ve kip bakımından uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Τον 19ο αιώνα η Θεσσαλονίκη ---- από πολλές διαφορετικές θρησκευτικές και γλωσσικές κοινότητες.",
+     "o": [
+      "κατοικούσε",
+      "κατοικούνταν",
+      "κατοικώντας",
+      "θα κατοικηθεί",
+      "κατοικήσει"
+     ],
+     "a": 1,
+     "e": "Kent içinde yaşayan değil, içinde yaşanan yerdir; 'από πολλές κοινότητες' eylemi yapanları bildirir. Ayrıca 19. yüzyıl boyunca süren bir durum anlatıldığı için edilgen sürekli geçmiş gerekir: κατοικούνταν 'meskûndu, ... tarafından iskân ediliyordu'. κατοικούσε etken çatıdır ve 'Selanik toplulukları iskân ediyordu' gibi anlam bozukluğu yaratır. θα κατοικηθεί gelecek, κατοικώντας ulaç, κατοικήσει ise yardımcı sözcüksüz yüklem olamayan biçimdir.",
+     "l": 3
+    },
+    {
+     "q": "Μέχρι σήμερα δεν ---- καμία επίσημη ανακοίνωση από το υπουργείο για το θέμα.",
+     "o": [
+      "γινόταν",
+      "είχε γίνει",
+      "έκανε",
+      "έχει γίνει",
+      "θα γίνει"
+     ],
+     "a": 3,
+     "e": "'Μέχρι σήμερα' (bugüne kadar) geçmişte başlayıp şimdiye uzanan bir dönemi gösterir; bu dönemde gerçekleşmemiş bir olay παρακείμενος ile anlatılır: δεν έχει γίνει 'yapılmadı/yapılmış değil'. είχε γίνει geçmişteki bir referans anı ister, bu cümlede böyle bir an yoktur. θα γίνει geleceğe aittir; έκανε etken çatıdır ve 'bakanlıktan' ifadesiyle uyuşmaz; γινόταν süreklilik anlatır ve 'bugüne kadar' ile zaman bütünlüğü kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Το χωριό ---- γεννήθηκε ο ποιητής έχει σήμερα λιγότερους από εκατό κατοίκους.",
+     "o": [
+      "όταν",
+      "ό,τι",
+      "το οποίο",
+      "όποιος",
+      "όπου"
+     ],
+     "a": 4,
+     "e": "İlgi cümlesi bir yer bildirir: 'şairin doğduğu köy'. Yer bildiren ilgi zarfı όπου bu işlevi görür; resmî dilde στο οποίο da kullanılabilir. το οποίο edatsız olduğu için ilgi cümlesinde özne ya da nesne olmalıdır, oysa γεννήθηκε'nin öznesi ο ποιητής'tır; bu yüzden yanlıştır. ό,τι 'ne ... ise', όποιος 'kim ... ise' anlamında öncülsüz zamirlerdir; όταν zaman bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Στη συνάντηση ήρθαν τριάντα φοιτητές, οι περισσότεροι ---- ήταν πρωτοετείς.",
+     "o": [
+      "τους οποίους",
+      "όποιοι",
+      "οι οποίοι",
+      "στους οποίους",
+      "από τους οποίους"
+     ],
+     "a": 4,
+     "e": "Bir grubun bir kısmı anlatılırken (çoğu, ikisi, hiçbiri) Yunancada από + ilgi zamiri kullanılır: οι περισσότεροι από τους οποίους 'bunların çoğu'. Türkçedeki 'çoğu birinci sınıf öğrencisi olan otuz öğrenci' yapısının karşılığıdır. τους οποίους belirtme hâlidir ve kısmı bildiren edatı eksik bırakır; οι οποίοι tekrar bir özne kurar ve οι περισσότεροι ile çakışır; στους οποίους 'onlara' anlamı verir; όποιοι öncülsüzdür.",
+     "l": 3
+    },
+    {
+     "q": "Δεν επιτρέπεται η χρήση κινητών τηλεφώνων ---- της γραπτής εξέτασης.",
+     "o": [
+      "χάρη στη",
+      "σύμφωνα με τη",
+      "εξαιτίας",
+      "κατά τη διάρκεια",
+      "κατά την"
+     ],
+     "a": 3,
+     "e": "Yasağın geçerli olduğu zaman aralığı anlatılmaktadır: 'sınav süresince'. κατά τη διάρκεια + ilgi hâli bu anlamı verir. 'κατά την' ardından belirtme hâli ister; ilgi hâlindeki 'της εξέτασης' ile birleşmez. εξαιτίας 'yüzünden' ilgi hâli alır ama neden bildirir ve mantığı bozar; χάρη στη ve σύμφωνα με τη belirtme hâli ister ve 'sayesinde', 'uyarınca' anlamlarıyla bağlama uymaz.",
+     "l": 1
+    },
+    {
+     "q": "Ο συγγραφέας ---- ότι η παγκοσμιοποίηση ωφέλησε κυρίως τις ανεπτυγμένες χώρες, αλλά δεν παρουσιάζει επαρκή στοιχεία.",
+     "o": [
+      "αποκρύπτει",
+      "υποστηρίζει",
+      "απορρίπτει",
+      "αποδεικνύει",
+      "αγνοεί"
+     ],
+     "a": 1,
+     "e": "Cümlenin ikinci yarısı yazarın yeterli kanıt sunmadığını söyler; demek ki yazar bir iddiada bulunmaktadır ama bunu kanıtlamamıştır: υποστηρίζει 'ileri sürüyor, savunuyor'. αποδεικνύει 'kanıtlıyor' en güçlü çeldiricidir, fakat 'yeterli veri sunmuyor' bilgisiyle çelişir. απορρίπτει 'reddediyor' ve αγνοεί 'görmezden geliyor' yazarın tezini tersine çevirir; αποκρύπτει 'gizliyor' da bir savı ileri sürmekle uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "Η νέα αγροτική πολιτική ---- κυρίως τους μικρούς παραγωγούς, οι οποίοι δεν μπορούν να ανταγωνιστούν τις μεγάλες εταιρείες.",
+     "o": [
+      "πλήττει",
+      "εκπροσωπεί",
+      "ευνοεί",
+      "προστατεύει",
+      "ενισχύει"
+     ],
+     "a": 0,
+     "e": "İlgi cümlesi küçük üreticilerin büyük şirketlerle rekabet edemediğini söyler; bu, politikanın onlara zarar verdiğini gösterir: πλήττω 'vurmak, olumsuz etkilemek'. ευνοώ 'kayırmak', ενισχύω 'güçlendirmek', προστατεύω 'korumak' olumlu fiillerdir ve rekabet edememe bilgisiyle çelişir. εκπροσωπώ 'temsil etmek' bir politikanın özne olduğu cümlede anlamsızdır. Akademik ve haber metinlerinde πλήττω, πληγέντες (etkilenenler) sık geçer.",
+     "l": 3
+    },
+    {
+     "q": "Η εκδήλωση **ενδέχεται** να ακυρωθεί λόγω των ισχυρών ανέμων. Altı çizili sözcüğe anlamca en yakın ifade hangisidir?",
+     "o": [
+      "είναι βέβαιο",
+      "είναι αδύνατο",
+      "είναι πιθανό",
+      "απαγορεύεται",
+      "έχει αποφασιστεί"
+     ],
+     "a": 2,
+     "e": "ενδέχεται να 'olabilir, ihtimal dahilindedir' anlamında kişisiz bir fiildir; günlük dildeki karşılığı είναι πιθανό να ya da μπορεί να'dır. είναι βέβαιο ve έχει αποφασιστεί olasılığı kesinliğe çevirir; είναι αδύνατο ihtimali tümüyle dışlar; απαγορεύεται 'yasaktır' tamamen farklı bir kip bildirir. Bu tür sorularda kesinlik derecesinin korunup korunmadığına bakın; YDS'de en sık kayma bu noktadadır.",
+     "l": 2
+    },
+    {
+     "q": "Οι πόροι του προγράμματος δεν ήταν **επαρκείς** για να καλυφθούν όλες οι ανάγκες. Altı çizili sözcüğe anlamca en yakın seçenek hangisidir?",
+     "o": [
+      "νόμιμοι",
+      "επίκαιροι",
+      "περιττοί",
+      "διαθέσιμοι",
+      "αρκετοί"
+     ],
+     "a": 4,
+     "e": "επαρκής 'yeterli' demektir ve günlük dilde αρκετός ile karşılanır: kaynaklar bütün ihtiyaçları karşılamaya yetecek kadar değildi. διαθέσιμοι 'mevcut, kullanılabilir' anlamındadır; kaynakların var olup olmadığını söyler, miktarın yeterliğini değil, bu yüzden tuzaktır. περιττός 'gereksiz, fazla', νόμιμος 'yasal', επίκαιρος 'güncel' anlamındadır. επαρκής ile ανεπαρκής (yetersiz) çiftini birlikte öğrenin.",
+     "l": 1
+    },
+    {
+     "q": "Η επιτροπή δεν έλαβε ---- τις αντιρρήσεις των κατοίκων πριν εγκρίνει το σχέδιο.",
+     "o": [
+      "υπόψη",
+      "μέρος",
+      "θέση",
+      "μέτρα",
+      "χώρα"
+     ],
+     "a": 0,
+     "e": "λαμβάνω υπόψη 'dikkate almak' kalıplaşmış bir eşdizimdir ve belirtme hâlinde nesne alır: δεν έλαβε υπόψη τις αντιρρήσεις 'itirazları dikkate almadı'. Diğer seçenekler de λαμβάνω ile kalıp oluşturur ama anlamları farklıdır: λαμβάνω μέρος 'katılmak' (σε ister), λαμβάνω χώρα 'gerçekleşmek', λαμβάνω μέτρα 'önlem almak', λαμβάνω θέση 'tavır almak'. Bunlar nesne olarak 'itirazları' alamaz.",
+     "l": 3
+    },
+    {
+     "q": "Η οικογένεια ---- καθοριστικό ρόλο στην επιλογή σπουδών των νέων.",
+     "o": [
+      "διασκεδάζει",
+      "διαπραγματεύεται",
+      "διαδραματίζει",
+      "διακόπτει",
+      "διασώζει"
+     ],
+     "a": 2,
+     "e": "Akademik Yunancada 'rol oynamak' διαδραματίζω ρόλο ile anlatılır (günlük dilde παίζω ρόλο). Doğru cümle: Aile, gençlerin bölüm seçiminde belirleyici bir rol oynar. Diğer seçenekler aynı δια- önekiyle başlayan biçimsel tuzaklardır: διαπραγματεύομαι 'pazarlık etmek', διασκεδάζω 'eğlenmek', διακόπτω 'kesmek, yarıda bırakmak', διασώζω 'kurtarmak'. Hiçbiri ρόλο ile eşdizim oluşturmaz.",
+     "l": 2
+    },
+    {
+     "q": "\"Bu konuda henüz kesin bir karar alınmadı.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Δεν έχουμε πάρει ακόμα προσωρινή απόφαση.",
+      "Δεν έχει ληφθεί ακόμα οριστική απόφαση για το θέμα.",
+      "Δεν είχε ληφθεί ακόμα απόφαση για το θέμα όταν έφυγε.",
+      "Δεν θα ληφθεί ποτέ οριστική απόφαση για το θέμα.",
+      "Έχει ληφθεί ήδη οριστική απόφαση για το θέμα."
+     ],
+     "a": 1,
+     "e": "'henüz ... alınmadı' şimdiye uzanan bir eksikliği anlatır; Yunancada δεν + παρακείμενος + ακόμα ile verilir. 'karar almak' resmî dilde λαμβάνω απόφαση, edilgeni λαμβάνεται/ελήφθη/έχει ληφθεί'dir. Olumlu ve ήδη içeren seçenek anlamı tersine çevirir; 'asla alınmayacak' zamanı ve kesinliği değiştirir; 'o ayrıldığında alınmamıştı' yeni bir zaman referansı ekler; 'geçici bir karar almadık' ise 'kesin' sözcüğünü bozar ve özneyi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Η ανεργία των νέων, η οποία είχε μειωθεί πριν από την πανδημία, αυξήθηκε εκ νέου το 2020.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Genç işsizliği pandemiden önce artmıştı ve 2020'de yeniden azaldı.",
+      "Pandemiden önce azalması beklenen genç işsizliği 2020'de artmaya devam etti.",
+      "Genç işsizliği 2020'deki pandemiye rağmen azalmaya devam etti.",
+      "Pandemiden önce azalmış olan genç işsizliği 2020'de yeniden arttı.",
+      "Pandemiden sonra azalan genç işsizliği 2020'de ilk kez arttı."
+     ],
+     "a": 3,
+     "e": "İlgi cümlesindeki είχε μειωθεί '-mişti' yapısıdır ve azalmanın pandemiden önce tamamlandığını gösterir; εκ νέου 'yeniden' demektir. Doğru çeviri hem sıralamayı hem yönü korur. 'pandemiden sonra azalan' zamanı, 'ilk kez' ise εκ νέου'yu bozar. 'artmıştı ... azaldı' yönleri tersine çevirir; 'azalması beklenen' gerçekleşmiş bir olayı beklentiye dönüştürür; 'azalmaya devam etti' αυξήθηκε fiiliyle çelişir.",
+     "l": 3
+    },
+    {
+     "q": "\"Παρά τα προβλήματα, το έργο ολοκληρώθηκε εγκαίρως.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Sorunlar çözülünce proje zamanında tamamlanacak.",
+      "Sorunlar yüzünden proje zamanında tamamlanamadı.",
+      "Proje zamanında tamamlansaydı sorun çıkmazdı.",
+      "Sorunlara rağmen proje zamanında tamamlandı.",
+      "Sorunlar sayesinde proje erkenden tamamlandı."
+     ],
+     "a": 3,
+     "e": "παρά + belirtme hâli 'rağmen' anlamında ödünleme bildirir; ολοκληρώθηκε edilgen aorist 'tamamlandı', εγκαίρως ise 'zamanında' demektir. Doğru çeviri bu üç öğeyi korur. 'yüzünden ... tamamlanamadı' παρά'yı λόγω gibi okur ve sonucu tersine çevirir. 'çözülünce tamamlanacak' zamanı geleceğe taşır; 'tamamlansaydı' gerçek dışı koşul kurar; 'sayesinde' ise χάρη σε anlamına gelir ve zıtlığı ortadan kaldırır.",
+     "l": 1
+    },
+    {
+     "q": "Το ζήτημα της λειψυδρίας είναι ---- σημασίας για το μέλλον των νησιών.",
+     "o": [
+      "υπέρτατος",
+      "ψηλότερης",
+      "ύψιστης",
+      "ψηλής",
+      "πιο ψηλό"
+     ],
+     "a": 2,
+     "e": "'büyük önem taşımak' resmî dilde ilgi hâliyle kurulan kalıplaşmış bir ifadeyle verilir: είναι ύψιστης σημασίας 'son derece önemlidir, en yüksek öneme sahiptir'. ύψιστος, υψηλός sıfatının mutlak üstünlük biçimidir. ψηλός ise fiziksel yükseklik bildirir; ψηλότερης ve ψηλής önemi nitelemez. υπέρτατος yalın hâldedir ve σημασίας ile uyuşmaz; πιο ψηλό da hem anlam hem hâl bakımından yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "---- μου, σε παρακαλώ, το αλάτι που είναι δίπλα σου.",
+     "o": [
+      "Έδωσε",
+      "Να δίνεις",
+      "Δοσμένο",
+      "Δίνε",
+      "Δώσε"
+     ],
+     "a": 4,
+     "e": "Tek seferlik bir rica için emir kipi anlık gövdeden kurulur: Δώσε μου 'bana ver'. Δίνε sürekli gövdeli emirdir ve 'sürekli ver, vermeye devam et' anlamı taşır; masada bir kez tuz istemek için uygun değildir. Έδωσε üçüncü tekil kişide geçmiş zamandır; Να δίνεις alışkanlık bildiren bir öğüttür; Δοσμένο ortaçtır ('verilmiş'). Emir kipinde de görünüş ayrımı tıpkı θα ve να'dan sonra olduğu gibi işler.",
+     "l": 1
+    },
+    {
+     "q": "---- προσεκτικά τις οδηγίες, ο υπάλληλος έκανε σοβαρό λάθος στη συμπλήρωση της φόρμας.",
+     "o": [
+      "Να μη διάβασε",
+      "Μη διαβάζοντας",
+      "Δεν διαβάζοντας",
+      "Χωρίς διαβάζοντας",
+      "Μη διάβασε"
+     ],
+     "a": 1,
+     "e": "Ulaç (-οντας/-ώντας) olumsuz yapılırken δεν değil μη(ν) kullanılır: Μη διαβάζοντας 'okumadığı için/okumayarak'. 'Δεν διαβάζοντας' Türk adayların sık yaptığı bir hatadır, çünkü δεν yalnız çekimli gösterme kipini olumsuz yapar. χωρίς ulaçla değil χωρίς να + υποτακτική ile kullanılır (χωρίς να διαβάσει). 'Μη διάβασε' ve 'Να μη διάβασε' kip ile zaman uyumunu bozar.",
+     "l": 3
+    },
+    {
+     "q": "Παρά τις προσπάθειές μου, δεν κατάφερα να ---- εισιτήρια για τη συναυλία του Σαββάτου.",
+     "o": [
+      "βρω",
+      "θα βρω",
+      "βρίσκω",
+      "βρήκα",
+      "βρισκόμουν"
+     ],
+     "a": 0,
+     "e": "καταφέρνω να 'başarmak' fiilinden sonra υποτακτική gelir; belirli bir konser için bilet bulmak tek seferlik bir eylem olduğundan anlık gövde seçilir: να βρω. βρήκα gösterme kipinde geçmiş zamandır ve να'dan sonra kullanılmaz; θα βρω da να ile birleşmez. να βρίσκω sürekli gövdedir ve 'düzenli olarak bulmak' anlamı verir; βρισκόμουν ise 'bulunuyordum' anlamında başka bir fiildir.",
+     "l": 1
+    },
+    {
+     "q": "Η ---- των αποτελεσμάτων θα γίνει από ανεξάρτητη επιτροπή μετά την ολοκλήρωση της έρευνας.",
+     "o": [
+      "αξιόλογη",
+      "αξιολογώ",
+      "αξιολόγηση",
+      "αξιολογικά",
+      "αξιολογημένα"
+     ],
+     "a": 2,
+     "e": "Boşluğun önünde dişil tanımlık (Η), arkasında ilgi hâlinde bir tamlayan (των αποτελεσμάτων) vardır; bu yapı dişil bir isim ister: η αξιολόγηση 'değerlendirme'. -ση/-ηση eki fiilden isim türetir (αξιολογώ → αξιολόγηση). αξιολογώ fiil, αξιολογημένα ortaç, αξιολογικά zarftır. αξιόλογη 'kayda değer' anlamında ayrı bir sıfattır; biçim benzerliği nedeniyle seçilen bir paronim tuzağıdır.",
+     "l": 2
+    },
+    {
+     "q": "Οι ερευνητές θεωρούν ότι η χρήση του διαδικτύου από τα παιδιά ---- να ρυθμίζεται από τους γονείς και όχι να απαγορεύεται.",
+     "o": [
+      "οφείλει",
+      "οφειλόταν",
+      "οφείλεται",
+      "οφειλόμενη",
+      "οφείλοντας"
+     ],
+     "a": 0,
+     "e": "οφείλω να 'zorunda olmak, -meli' anlamında bir kip fiilidir ve ardından να + fiil gelir: η χρήση οφείλει να ρυθμίζεται 'kullanım düzenlenmelidir'. οφείλομαι σε ise 'kaynaklanmak' anlamındadır ve να değil σε ister; aynı kökten geldiği için en güçlü çeldiricidir. οφειλόταν geçmiş zamanlı ve aynı anlamdadır; οφείλοντας ulaç, οφειλόμενη ortaçtır ve yüklem olamaz. Burada να ρυθμίζεται'deki sürekli gövde genel bir kuralı anlatır.",
+     "l": 3
     }
    ]
   },
@@ -1036,6 +1907,886 @@
      ],
      "a": 1,
      "e": "Son cümle sonucu verir: anlaşmazlıklara rağmen artık neredeyse kimse iki dilliliğin gelişime zarar verdiğini savunmuyor. 'Kesin olarak kanıtlandı' ifadesi metindeki temkinli araştırmacılarla çelişir ve aşırı genelleme tuzağıdır. Eski görüşün hâlâ baskın olduğu ve araştırmaların hiçbir şey değiştirmediği iddiaları 'ανέτρεψαν' (altüst etti) ile çelişir; ebeveynlere öğüt metinde yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Ο θόρυβος θεωρείται σήμερα μία από τις σοβαρότερες περιβαλλοντικές απειλές για την υγεία των κατοίκων των πόλεων. Η κυκλοφορία, τα εργοτάξια και η νυχτερινή διασκέδαση δημιουργούν ένα ηχητικό περιβάλλον [1] πολλοί άνθρωποι δυσκολεύονται να ξεκουραστούν. Έρευνες των τελευταίων ετών [2] τη μακροχρόνια έκθεση σε υψηλά επίπεδα θορύβου με διαταραχές του ύπνου, άγχος και καρδιαγγειακά προβλήματα. [3], ο θόρυβος σπάνια αντιμετωπίζεται με την ίδια σοβαρότητα όπως η ατμοσφαιρική ρύπανση. Ορισμένοι δήμοι έχουν αρχίσει να καταγράφουν συστηματικά τα επίπεδα θορύβου και να [4] ηχοπετάσματα κοντά σε μεγάλους οδικούς άξονες. Οι ειδικοί πιστεύουν ότι, αν δεν [5] αυστηρότερα όρια, το πρόβλημα θα επιδεινωθεί τα επόμενα χρόνια.\n\n[1] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "όποιο",
+      "ό,τι",
+      "στο οποίο",
+      "του οποίου",
+      "το οποίο"
+     ],
+     "a": 2,
+     "e": "İlgi cümlesi bir ortamı (ένα ηχητικό περιβάλλον) niteler ve 'içinde insanların dinlenmekte zorlandığı ortam' anlamı gerekir. İlgi cümlesinin öznesi πολλοί άνθρωποι olduğu için zamir özne ya da nesne olamaz; yer bildiren σε + belirtme hâli gerekir: στο οποίο. το οποίο edatsızdır ve cümlede görev bulamaz; του οποίου iyelik bildirir; όποιο ve ό,τι öncülsüz zamirlerdir. Cloze'da ilgi zamiri boşluğunda önce zamirin ilgi cümlesindeki görevini bulun.",
+     "l": 2
+    },
+    {
+     "q": "Ο θόρυβος θεωρείται σήμερα μία από τις σοβαρότερες περιβαλλοντικές απειλές για την υγεία των κατοίκων των πόλεων. Η κυκλοφορία, τα εργοτάξια και η νυχτερινή διασκέδαση δημιουργούν ένα ηχητικό περιβάλλον [1] πολλοί άνθρωποι δυσκολεύονται να ξεκουραστούν. Έρευνες των τελευταίων ετών [2] τη μακροχρόνια έκθεση σε υψηλά επίπεδα θορύβου με διαταραχές του ύπνου, άγχος και καρδιαγγειακά προβλήματα. [3], ο θόρυβος σπάνια αντιμετωπίζεται με την ίδια σοβαρότητα όπως η ατμοσφαιρική ρύπανση. Ορισμένοι δήμοι έχουν αρχίσει να καταγράφουν συστηματικά τα επίπεδα θορύβου και να [4] ηχοπετάσματα κοντά σε μεγάλους οδικούς άξονες. Οι ειδικοί πιστεύουν ότι, αν δεν [5] αυστηρότερα όρια, το πρόβλημα θα επιδεινωθεί τα επόμενα χρόνια.\n\n[2] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "έχουν συνδέσει",
+      "συνέδεε",
+      "να συνδέσουν",
+      "συνδέθηκαν",
+      "θα συνδέσουν"
+     ],
+     "a": 0,
+     "e": "Özne 'Έρευνες των τελευταίων ετών' çoğuldur ve son yıllarda yapılmış, sonucu bugün de geçerli çalışmalardan söz eder; bu durum παρακείμενος ile anlatılır: έχουν συνδέσει 'ilişkilendirmiştir'. Boşluktan sonra belirtme hâlinde nesne (τη μακροχρόνια έκθεση) olduğundan edilgen συνδέθηκαν uymaz. θα συνδέσουν geleceğe kayar; να συνδέσουν bağımsız yüklem olamaz; συνέδεε tekildir ve çoğul özneyle uyuşmaz.",
+     "l": 1
+    },
+    {
+     "q": "Ο θόρυβος θεωρείται σήμερα μία από τις σοβαρότερες περιβαλλοντικές απειλές για την υγεία των κατοίκων των πόλεων. Η κυκλοφορία, τα εργοτάξια και η νυχτερινή διασκέδαση δημιουργούν ένα ηχητικό περιβάλλον [1] πολλοί άνθρωποι δυσκολεύονται να ξεκουραστούν. Έρευνες των τελευταίων ετών [2] τη μακροχρόνια έκθεση σε υψηλά επίπεδα θορύβου με διαταραχές του ύπνου, άγχος και καρδιαγγειακά προβλήματα. [3], ο θόρυβος σπάνια αντιμετωπίζεται με την ίδια σοβαρότητα όπως η ατμοσφαιρική ρύπανση. Ορισμένοι δήμοι έχουν αρχίσει να καταγράφουν συστηματικά τα επίπεδα θορύβου και να [4] ηχοπετάσματα κοντά σε μεγάλους οδικούς άξονες. Οι ειδικοί πιστεύουν ότι, αν δεν [5] αυστηρότερα όρια, το πρόβλημα θα επιδεινωθεί τα επόμενα χρόνια.\n\n[3] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Έτσι",
+      "Παρ' όλα αυτά",
+      "Δηλαδή",
+      "Για παράδειγμα",
+      "Γι' αυτό"
+     ],
+     "a": 1,
+     "e": "Önceki cümleler gürültünün ciddi sağlık sorunlarına yol açtığını söyler; boşluktan sonra ise gürültünün hava kirliliği kadar ciddiye alınmadığı belirtilir. Beklenene aykırı bu ilişki zıtlık bağlacı Παρ' όλα αυτά 'buna rağmen' ile kurulur. Γι' αυτό ve Έτσι sonuç bildirir ve 'zararlı olduğu için ciddiye alınmıyor' gibi mantıksız bir bağ kurar; Για παράδειγμα örnek, Δηλαδή açıklama getirir.",
+     "l": 2
+    },
+    {
+     "q": "Ο θόρυβος θεωρείται σήμερα μία από τις σοβαρότερες περιβαλλοντικές απειλές για την υγεία των κατοίκων των πόλεων. Η κυκλοφορία, τα εργοτάξια και η νυχτερινή διασκέδαση δημιουργούν ένα ηχητικό περιβάλλον [1] πολλοί άνθρωποι δυσκολεύονται να ξεκουραστούν. Έρευνες των τελευταίων ετών [2] τη μακροχρόνια έκθεση σε υψηλά επίπεδα θορύβου με διαταραχές του ύπνου, άγχος και καρδιαγγειακά προβλήματα. [3], ο θόρυβος σπάνια αντιμετωπίζεται με την ίδια σοβαρότητα όπως η ατμοσφαιρική ρύπανση. Ορισμένοι δήμοι έχουν αρχίσει να καταγράφουν συστηματικά τα επίπεδα θορύβου και να [4] ηχοπετάσματα κοντά σε μεγάλους οδικούς άξονες. Οι ειδικοί πιστεύουν ότι, αν δεν [5] αυστηρότερα όρια, το πρόβλημα θα επιδεινωθεί τα επόμενα χρόνια.\n\n[4] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "απαγορεύουν",
+      "καταργούν",
+      "αποφεύγουν",
+      "παραλείπουν",
+      "τοποθετούν"
+     ],
+     "a": 4,
+     "e": "Cümle belediyelerin gürültüyle mücadele için aldığı önlemleri sayar: seviyeleri ölçmek ve büyük yolların yakınına ses perdesi (ηχοπετάσματα) yerleştirmek. τοποθετώ 'yerleştirmek, kurmak' bu anlamı verir. καταργώ 'kaldırmak', απαγορεύω 'yasaklamak', αποφεύγω 'kaçınmak' ve παραλείπω 'atlamak, ihmal etmek' önlemi tersine çevirir; ses perdesini kaldırmak ya da yasaklamak gürültüyle mücadele etmek değildir. Kelime boşluğunda paragrafın yönünü esas alın.",
+     "l": 2
+    },
+    {
+     "q": "Ο θόρυβος θεωρείται σήμερα μία από τις σοβαρότερες περιβαλλοντικές απειλές για την υγεία των κατοίκων των πόλεων. Η κυκλοφορία, τα εργοτάξια και η νυχτερινή διασκέδαση δημιουργούν ένα ηχητικό περιβάλλον [1] πολλοί άνθρωποι δυσκολεύονται να ξεκουραστούν. Έρευνες των τελευταίων ετών [2] τη μακροχρόνια έκθεση σε υψηλά επίπεδα θορύβου με διαταραχές του ύπνου, άγχος και καρδιαγγειακά προβλήματα. [3], ο θόρυβος σπάνια αντιμετωπίζεται με την ίδια σοβαρότητα όπως η ατμοσφαιρική ρύπανση. Ορισμένοι δήμοι έχουν αρχίσει να καταγράφουν συστηματικά τα επίπεδα θορύβου και να [4] ηχοπετάσματα κοντά σε μεγάλους οδικούς άξονες. Οι ειδικοί πιστεύουν ότι, αν δεν [5] αυστηρότερα όρια, το πρόβλημα θα επιδεινωθεί τα επόμενα χρόνια.\n\n[5] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "θεσπίζοντας",
+      "θεσπισμένα",
+      "θεσπίστηκαν",
+      "θεσπιστούν",
+      "θεσπίζονταν"
+     ],
+     "a": 3,
+     "e": "Ana cümlede θα επιδεινωθεί (kötüleşecek) vardır; bu, gerçekleşmesi olası bir gelecek koşuludur ve koşul kısmı αν + υποτακτική ister. Sınırlar belirleyen değil belirlenen şey olduğundan edilgen gerekir: αν δεν θεσπιστούν 'belirlenmezse'. θεσπίστηκαν geçmişe ait bir olayı, θεσπίζονταν ise gerçek dışı koşulu (θα επιδεινωνόταν ister) çağrıştırır. θεσπίζοντας ulaç, θεσπισμένα ortaçtır; ikisi de αν'dan sonra yüklem olamaz.",
+     "l": 3
+    },
+    {
+     "q": "Η αξιοποίηση των ψηφιακών παιχνιδιών στην εκπαίδευση προκαλεί έντονες συζητήσεις. Οι υποστηρικτές της λένε ότι τα παιχνίδια κρατούν αμείωτο το ενδιαφέρον των μαθητών, [1] τους δίνουν άμεση ανατροφοδότηση για τα λάθη τους. Οι επικριτές, [2], φοβούνται ότι η διασκέδαση μπορεί να επισκιάσει τον μαθησιακό στόχο. Μια πρόσφατη μελέτη σε δημοτικά σχολεία προσπάθησε να [3] τις δύο απόψεις στην πράξη. Οι μαθητές [4] σε δύο ομάδες: η πρώτη διδάχτηκε κλάσματα μέσα από ένα παιχνίδι και η δεύτερη με παραδοσιακές ασκήσεις. Τα αποτελέσματα έδειξαν ότι η πρώτη ομάδα σημείωσε καλύτερες επιδόσεις, [5] μόνο όταν ο εκπαιδευτικός συζητούσε με τα παιδιά τι είχαν μάθει μετά το παιχνίδι.\n\n[1] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "ενώ παράλληλα",
+      "ώστε να",
+      "παρόλο που",
+      "εκτός αν",
+      "πριν"
+     ],
+     "a": 0,
+     "e": "Destekçilerin iki olumlu gerekçesi art arda sıralanmaktadır: oyunlar ilgiyi canlı tutar ve aynı zamanda hatalara anında geri bildirim verir. ενώ παράλληλα 'bununla birlikte aynı zamanda' iki eşzamanlı olumlu özelliği bağlar. παρόλο που zıtlık kurar, oysa iki bilgi aynı yöndedir; εκτός αν '-medikçe' koşul bildirir; ώστε να ve πριν υποτακτική ister, oysa boşluktan sonra gösterme kipinde δίνουν gelmektedir.",
+     "l": 2
+    },
+    {
+     "q": "Η αξιοποίηση των ψηφιακών παιχνιδιών στην εκπαίδευση προκαλεί έντονες συζητήσεις. Οι υποστηρικτές της λένε ότι τα παιχνίδια κρατούν αμείωτο το ενδιαφέρον των μαθητών, [1] τους δίνουν άμεση ανατροφοδότηση για τα λάθη τους. Οι επικριτές, [2], φοβούνται ότι η διασκέδαση μπορεί να επισκιάσει τον μαθησιακό στόχο. Μια πρόσφατη μελέτη σε δημοτικά σχολεία προσπάθησε να [3] τις δύο απόψεις στην πράξη. Οι μαθητές [4] σε δύο ομάδες: η πρώτη διδάχτηκε κλάσματα μέσα από ένα παιχνίδι και η δεύτερη με παραδοσιακές ασκήσεις. Τα αποτελέσματα έδειξαν ότι η πρώτη ομάδα σημείωσε καλύτερες επιδόσεις, [5] μόνο όταν ο εκπαιδευτικός συζητούσε με τα παιδιά τι είχαν μάθει μετά το παιχνίδι.\n\n[2] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "για τον λόγο αυτό",
+      "αντίθετα",
+      "με άλλα λόγια",
+      "πρώτα απ' όλα",
+      "επομένως"
+     ],
+     "a": 1,
+     "e": "Paragraf önce destekçilerin, sonra eleştirenlerin görüşünü verir; iki grup birbirine karşıt düşünmektedir. Virgüller arasına giren αντίθετα 'buna karşılık, öte yandan' bu karşıtlığı kurar. επομένως ve για τον λόγο αυτό sonuç bildirir ve eleştirileri destekçilerin görüşünün sonucu gibi gösterir; με άλλα λόγια 'başka bir deyişle' aynı fikri yeniden ifade eder; πρώτα απ' όλα sıralama başlatır. Cloze'da karşıt görüşlerin geçişine dikkat edin.",
+     "l": 1
+    },
+    {
+     "q": "Η αξιοποίηση των ψηφιακών παιχνιδιών στην εκπαίδευση προκαλεί έντονες συζητήσεις. Οι υποστηρικτές της λένε ότι τα παιχνίδια κρατούν αμείωτο το ενδιαφέρον των μαθητών, [1] τους δίνουν άμεση ανατροφοδότηση για τα λάθη τους. Οι επικριτές, [2], φοβούνται ότι η διασκέδαση μπορεί να επισκιάσει τον μαθησιακό στόχο. Μια πρόσφατη μελέτη σε δημοτικά σχολεία προσπάθησε να [3] τις δύο απόψεις στην πράξη. Οι μαθητές [4] σε δύο ομάδες: η πρώτη διδάχτηκε κλάσματα μέσα από ένα παιχνίδι και η δεύτερη με παραδοσιακές ασκήσεις. Τα αποτελέσματα έδειξαν ότι η πρώτη ομάδα σημείωσε καλύτερες επιδόσεις, [5] μόνο όταν ο εκπαιδευτικός συζητούσε με τα παιδιά τι είχαν μάθει μετά το παιχνίδι.\n\n[3] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "επιβάλει",
+      "αγνοήσει",
+      "συμφωνήσει",
+      "ελέγξει",
+      "ξεχάσει"
+     ],
+     "a": 3,
+     "e": "Bir araştırmanın amacı iki görüşü uygulamada sınamaktır: να ελέγξει τις δύο απόψεις 'iki görüşü test etmek'. συμφωνώ geçişsizdir ve με ister; ayrıca karşıt iki görüşe aynı anda katılmak anlamsızdır. αγνοώ 'görmezden gelmek' ve ξεχνώ 'unutmak' bir araştırmanın amacıyla çelişir; επιβάλλω 'dayatmak' de bilimsel bir sınamayı anlatmaz. 'στην πράξη' (uygulamada) ifadesi test etme anlamının ipucudur.",
+     "l": 2
+    },
+    {
+     "q": "Η αξιοποίηση των ψηφιακών παιχνιδιών στην εκπαίδευση προκαλεί έντονες συζητήσεις. Οι υποστηρικτές της λένε ότι τα παιχνίδια κρατούν αμείωτο το ενδιαφέρον των μαθητών, [1] τους δίνουν άμεση ανατροφοδότηση για τα λάθη τους. Οι επικριτές, [2], φοβούνται ότι η διασκέδαση μπορεί να επισκιάσει τον μαθησιακό στόχο. Μια πρόσφατη μελέτη σε δημοτικά σχολεία προσπάθησε να [3] τις δύο απόψεις στην πράξη. Οι μαθητές [4] σε δύο ομάδες: η πρώτη διδάχτηκε κλάσματα μέσα από ένα παιχνίδι και η δεύτερη με παραδοσιακές ασκήσεις. Τα αποτελέσματα έδειξαν ότι η πρώτη ομάδα σημείωσε καλύτερες επιδόσεις, [5] μόνο όταν ο εκπαιδευτικός συζητούσε με τα παιδιά τι είχαν μάθει μετά το παιχνίδι.\n\n[4] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "χώρισαν",
+      "χωρίζοντας",
+      "χωρίστηκαν",
+      "θα χωριστούν",
+      "χωρίζουν"
+     ],
+     "a": 2,
+     "e": "Öğrenciler araştırmacılar tarafından iki gruba ayrılmıştır; yani ayıran değil ayrılan konumundadır ve olay geçmişte tamamlanmıştır: edilgen aorist χωρίστηκαν 'ayrıldılar'. χώρισαν etken çatıdır ve nesne ister ('öğrenciler ... ayırdı'). χωρίζουν şimdiki zamandır, θα χωριστούν gelecek zamandır ve paragrafın geçmiş anlatımıyla (διδάχτηκε, έδειξαν) çelişir; χωρίζοντας ulaçtır ve yüklem olamaz.",
+     "l": 1
+    },
+    {
+     "q": "Η αξιοποίηση των ψηφιακών παιχνιδιών στην εκπαίδευση προκαλεί έντονες συζητήσεις. Οι υποστηρικτές της λένε ότι τα παιχνίδια κρατούν αμείωτο το ενδιαφέρον των μαθητών, [1] τους δίνουν άμεση ανατροφοδότηση για τα λάθη τους. Οι επικριτές, [2], φοβούνται ότι η διασκέδαση μπορεί να επισκιάσει τον μαθησιακό στόχο. Μια πρόσφατη μελέτη σε δημοτικά σχολεία προσπάθησε να [3] τις δύο απόψεις στην πράξη. Οι μαθητές [4] σε δύο ομάδες: η πρώτη διδάχτηκε κλάσματα μέσα από ένα παιχνίδι και η δεύτερη με παραδοσιακές ασκήσεις. Τα αποτελέσματα έδειξαν ότι η πρώτη ομάδα σημείωσε καλύτερες επιδόσεις, [5] μόνο όταν ο εκπαιδευτικός συζητούσε με τα παιδιά τι είχαν μάθει μετά το παιχνίδι.\n\n[5] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "δηλαδή",
+      "ώστε",
+      "γι' αυτό",
+      "επειδή",
+      "αλλά"
+     ],
+     "a": 4,
+     "e": "Birinci grup daha başarılı olmuştur, fakat bu başarı bir koşula bağlıdır: yalnızca öğretmen oyundan sonra öğrencilerle öğrenilenleri tartıştığında. Sonucu sınırlayan bu ekleme αλλά 'ama' ile bağlanır. γι' αυτό ve ώστε sonuç bildirir; δηλαδή açıklama getirir ama 'μόνο όταν' kısıtlamasını genel bir açıklama gibi sunar; επειδή neden bildirir ve tartışmanın başarının nedeni olduğunu kesinleştirir. 'μόνο' sözcüğü kısıtlama ipucudur.",
+     "l": 3
+    },
+    {
+     "q": "Δεν θα είχε ξεσπάσει η κρίση, ----.",
+     "o": [
+      "επειδή η κυβέρνηση έλαβε έγκαιρα μέτρα",
+      "αν η κυβέρνηση λάβει έγκαιρα μέτρα",
+      "παρόλο που η κυβέρνηση δεν έλαβε μέτρα",
+      "αν η κυβέρνηση είχε λάβει έγκαιρα μέτρα",
+      "όταν η κυβέρνηση θα λάβει τα απαραίτητα μέτρα"
+     ],
+     "a": 3,
+     "e": "Ana cümle 'δεν θα είχε ξεσπάσει' geçmişe dönük gerçek dışı koşulun sonuç kısmıdır (kriz patlak vermezdi). Koşul kısmı da υπερσυντέλικος ile kurulmalıdır: αν ... είχε λάβει 'almış olsaydı'. αν + λάβει gerçekleşebilir gelecek koşuldur ve θα + anlık gövde ister. επειδή ... έλαβε gerçek bir nedeni anlatır ve anlamı bozar; 'όταν θα λάβει' hem dil bilgisi hem zaman bakımından hatalıdır; παρόλο που mantıksal ilişkiyi tersine çevirir.",
+     "l": 2
+    },
+    {
+     "q": "Η αρχαιολογική ανασκαφή στο νησί διακόπηκε προσωρινά, ----.",
+     "o": [
+      "επειδή εξαντλήθηκε η χρηματοδότηση του προγράμματος",
+      "αφού είχε ήδη ολοκληρωθεί πλήρως",
+      "ώστε να ολοκληρωθεί πιο γρήγορα το ερευνητικό πρόγραμμα",
+      "για να ανακαλυφθούν περισσότερα ευρήματα",
+      "μόλις αρχίσει το επόμενο καλοκαίρι"
+     ],
+     "a": 0,
+     "e": "Kazının geçici olarak durdurulması bir neden gerektirir; mantıklı neden finansmanın tükenmesidir: επειδή εξαντλήθηκε η χρηματοδότηση. 'ώστε να ολοκληρωθεί πιο γρήγορα' ve 'για να ανακαλυφθούν περισσότερα' amaç bildirir ama durdurmanın amacı olamaz. 'μόλις αρχίσει' gelecek zaman ister, ana cümle ise geçmiştedir. 'tamamen bitmiş olduğu için' ise 'geçici olarak' (προσωρινά) ile çelişir, çünkü bitmiş bir kazı durdurulmaz.",
+     "l": 1
+    },
+    {
+     "q": "Ο δήμος αποφάσισε να φυτέψει δέντρα σε όλες τις κεντρικές πλατείες, ----.",
+     "o": [
+      "αφού οι πλατείες είχαν ήδη πάρα πολλά δέντρα",
+      "μόλις κόπηκαν όλα τα δέντρα της πόλης",
+      "εκτός αν τα δέντρα είχαν φυτευτεί πέρυσι",
+      "παρόλο που αυτό θα μειώσει τη θερμοκρασία",
+      "ώστε να μειωθεί η θερμοκρασία το καλοκαίρι"
+     ],
+     "a": 4,
+     "e": "Ağaç dikme kararının amacı yaz aylarında sıcaklığı düşürmektir; amaç ώστε να + υποτακτική ile bildirilir. παρόλο που zıtlık kurar ve 'sıcaklığı düşürecek olmasına rağmen' gibi mantıksız bir anlam verir. εκτός αν ile υπερσυντέλικος tutarsız bir koşul oluşturur. 'meydanlarda zaten çok ağaç olduğu için' yeni ağaç dikme kararıyla çelişir; 'bütün ağaçlar kesilir kesilmez' ise kararla ilgisiz bir zaman ilişkisi kurar.",
+     "l": 1
+    },
+    {
+     "q": "Μολονότι οι προβλέψεις για την τουριστική περίοδο ήταν αισιόδοξες, ----.",
+     "o": [
+      "επειδή ο καιρός ήταν εξαιρετικός όλο το καλοκαίρι",
+      "οι αφίξεις επισκεπτών έφτασαν σε επίπεδα ρεκόρ",
+      "οι αφίξεις επισκεπτών μειώθηκαν τελικά κατά δέκα τοις εκατό",
+      "οι ξενοδόχοι ήταν πολύ ικανοποιημένοι από την κίνηση όλη τη σεζόν",
+      "θα αυξηθούν οι αφίξεις, αν πέσουν οι τιμές"
+     ],
+     "a": 2,
+     "e": "μολονότι 'olmasına rağmen' ödünleme bağlacıdır; ana cümle beklentiye aykırı bir sonuç vermelidir. Tahminler iyimserken ziyaretçi sayısının yüzde on düşmesi bu aykırılığı sağlar. Otelcilerin memnun olması ve rekor seviyeler beklentiyi doğrular, yani zıtlık yoktur. 'επειδή ...' bir yan cümledir, ana cümle kuramaz. Koşullu gelecek zamanlı seçenek ise yan cümledeki geçmiş zamanla (ήταν) zaman uyumunu bozar.",
+     "l": 2
+    },
+    {
+     "q": "Πριν υπογράψετε τη σύμβαση μίσθωσης, ----.",
+     "o": [
+      "είχατε διαβάσει ήδη προσεκτικά όλους τους όρους της",
+      "βεβαιωθείτε ότι έχετε διαβάσει όλους τους όρους",
+      "θα έχετε ήδη υπογράψει τη σύμβαση",
+      "επειδή οι όροι είναι απολύτως σαφείς",
+      "διαβάσατε όλους τους όρους χθες το βράδυ"
+     ],
+     "a": 1,
+     "e": "Πριν + υποτακτική (υπογράψετε) bir talimatın zamanını belirtir; ana cümle de doğal olarak bir emir ya da öneri olmalıdır: βεβαιωθείτε 'emin olun'. είχατε διαβάσει ve διαβάσατε geçmiş zamanlı bildirimlerdir ve 'imzalamadan önce' talimatıyla uyuşmaz. 'θα έχετε ήδη υπογράψει' mantıksal olarak πριν ile çelişir, çünkü imzalamadan önce imzalamış olunamaz. 'επειδή ...' ise yalnız bir yan cümledir.",
+     "l": 1
+    },
+    {
+     "q": "Τα αποτελέσματα της δημοσκόπησης πρέπει να ερμηνεύονται με προσοχή, ----.",
+     "o": [
+      "καθώς το δείγμα ήταν πολύ μεγάλο και απολύτως αντιπροσωπευτικό",
+      "μόλις οι πολίτες ψηφίσουν στις εκλογές",
+      "καθώς το δείγμα ήταν μικρό και όχι αντιπροσωπευτικό",
+      "ώστε να τα αγνοήσουν οι πολιτικοί",
+      "αν και κανείς δεν τα έχει δημοσιεύσει"
+     ],
+     "a": 2,
+     "e": "'dikkatle yorumlanmalı' uyarısı bir gerekçe ister; καθώς burada 'çünkü' anlamındadır ve örneklemin küçük ve temsil gücünün zayıf olması bu temkini haklı çıkarır. Büyük ve temsili örneklem temkini gerektirmez, tersine güveni artırır; en güçlü çeldirici budur. 'politikacılar görmezden gelsin diye' amacı uyarıyla ilgisizdir; 'kimse yayımlamamış olsa da' ve 'vatandaşlar oy verir vermez' ise mantıksal bağ kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "----, κανείς δεν τόλμησε να βγει από το σπίτι.",
+     "o": [
+      "Παρόλο που η καταιγίδα ήταν ισχυρή",
+      "Μόλις τελειώσει η καταιγίδα",
+      "Επειδή ο καιρός ήταν ήπιος",
+      "Αν σταματήσει η βροχή",
+      "Όσο διαρκούσε η καταιγίδα"
+     ],
+     "a": 4,
+     "e": "Ana cümle geçmişte süren bir durumu anlatır: kimse evden çıkmaya cesaret edemedi. 'Όσο διαρκούσε η καταιγίδα' 'fırtına sürdüğü müddetçe' anlamıyla hem zaman hem anlam bakımından uyar. 'Μόλις τελειώσει' ve 'Αν σταματήσει' gelecek anlamlı υποτακτική içerir ve geçmiş anlatımla çelişir. Havanın ılıman olması dışarı çıkmamanın nedeni olamaz; 'Παρόλο που ... ισχυρή' ise beklenen sonucu zıtlık gibi sunarak mantığı bozar.",
+     "l": 2
+    },
+    {
+     "q": "Η ομιλία του καθηγητή ήταν τόσο περίπλοκη, ----.",
+     "o": [
+      "παρόλο που ήταν εξαιρετικά απλή και σαφής",
+      "που λίγοι κατάλαβαν το επιχείρημά της",
+      "επειδή όλοι τη βρήκαν απολύτως κατανοητή",
+      "αφού θα την παρακολουθήσουν πολλοί φοιτητές",
+      "ώστε να την καταλάβουν όλοι χωρίς δυσκολία"
+     ],
+     "a": 1,
+     "e": "τόσο ... που 'o kadar ... ki' yapısı bir sonucu ister ve bu sonuç karmaşıklıkla uyumlu olmalıdır: dinleyicilerin azı ana argümanı anladı. 'ώστε να την καταλάβουν όλοι' dil bilgisi açısından mümkün olsa da anlamca çelişir, çünkü karmaşık bir konuşma herkesin kolayca anlamasını sağlamaz. 'son derece basit olmasına rağmen' ve 'herkes anlaşılır bulduğu için' τόσο περίπλοκη ile çelişir; son seçenek geçmiş zamanla uyuşmaz.",
+     "l": 2
+    },
+    {
+     "q": "Αν οι επιστήμονες δεν είχαν ανακαλύψει τα αντιβιοτικά, ----.",
+     "o": [
+      "οι λοιμώξεις αντιμετωπίζονται σήμερα πιο εύκολα",
+      "επειδή οι λοιμώξεις ήταν εξαιρετικά σπάνιες εκείνη την εποχή",
+      "πολλές ζωές σώθηκαν χάρη σε αυτή την ανακάλυψη",
+      "εκατομμύρια άνθρωποι θα είχαν πεθάνει από απλές λοιμώξεις",
+      "εκατομμύρια άνθρωποι θα πεθάνουν από απλές λοιμώξεις"
+     ],
+     "a": 3,
+     "e": "αν + υπερσυντέλικος (δεν είχαν ανακαλύψει) geçmişe dönük gerçek dışı koşuldur; sonuç kısmı θα + υπερσυντέλικος ister: θα είχαν πεθάνει 'ölmüş olurdu'. θα πεθάνουν gerçekleşebilir gelecek koşula aittir. 'bugün daha kolay tedavi ediliyor' ve 'birçok hayat kurtarıldı' gerçekte olanı anlatır; bilgi olarak doğrudur ama koşul yapısının sonuç kısmı olamaz, bu yüzden en tehlikeli çeldiricilerdir. Son seçenek yan cümledir.",
+     "l": 3
+    },
+    {
+     "q": "Το αρχαιολογικό μουσείο θα παραμείνει κλειστό ----.",
+     "o": [
+      "μέχρι να ολοκληρωθούν οι εργασίες",
+      "αφού είχαν ολοκληρωθεί όλες οι εργασίες",
+      "μέχρι που ολοκληρώθηκαν οι εργασίες πέρυσι",
+      "επειδή είχε ανοίξει ξανά πριν από έναν μήνα",
+      "παρόλο που οι εργασίες δεν θα αρχίσουν ποτέ"
+     ],
+     "a": 0,
+     "e": "Ana cümle gelecektedir (θα παραμείνει κλειστό); kapanışın süresini sınırlayan zaman ifadesi μέχρι να + υποτακτική ile kurulur: 'çalışmalar tamamlanana kadar'. 'μέχρι που ολοκληρώθηκαν πέρυσι' geçmişte kalmış bir sınır verir. 'tüm çalışmalar bitmiş olduğu için' kapalı kalmayı açıklamaz. 'çalışmalar hiç başlamayacak olmasına rağmen' ve 'bir ay önce yeniden açıldığı için' ise mantıksal çelişki yaratır.",
+     "l": 2
+    },
+    {
+     "q": "Είναι ακόμα αμφίβολο ----.",
+     "o": [
+      "ότι το νέο φάρμακο εγκρίθηκε σίγουρα από τις αρχές πριν από έναν μήνα",
+      "αν το νέο φάρμακο θα εγκριθεί πριν από το τέλος του έτους",
+      "όποιος εγκρίνει το νέο φάρμακο πριν από το τέλος",
+      "ό,τι εγκρίθηκε από την επιτροπή του υπουργείου",
+      "επειδή το νέο φάρμακο είναι πολύ αποτελεσματικό"
+     ],
+     "a": 1,
+     "e": "Είναι αμφίβολο 'şüphelidir, belli değildir' ifadesi bir belirsizlik bildirir; içeriği dolaylı soru biçiminde αν ile kurulur: 'yeni ilacın yıl sonundan önce onaylanıp onaylanmayacağı'. ότι ... σίγουρα kesinlik bildirir ve 'αμφίβολο' ile çelişir; 'ακόμα' de olayın henüz gerçekleşmediğini gösterir. επειδή bir neden bildirir ve belirsizliğin içeriğini vermez; όποιος ve ό,τι öncülsüz ilgi zamirleridir ve bu yapıya uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Οι κάτοικοι του χωριού, ----, αντιτίθενται στην κατασκευή του αιολικού πάρκου.",
+     "o": [
+      "που ζει κυρίως από τον τουρισμό εδώ και χρόνια",
+      "των οποίων ζουν κυρίως από τον τουρισμό",
+      "τους οποίους ο τουρισμός ζει εδώ και χρόνια",
+      "οι περισσότεροι από τους οποίους ζουν από τον τουρισμό",
+      "όποιοι ζουν κυρίως από τον τουρισμό της ευρύτερης περιοχής"
+     ],
+     "a": 3,
+     "e": "Virgüller arasındaki ilgi cümlesi köylülerin bir kısmını niteler: 'çoğu turizmle geçinen köylüler'. Kısım bildirmek için οι περισσότεροι από τους οποίους kullanılır. 'που ζει' tekil fiille çoğul öncülle uyuşmaz. 'των οποίων ζουν' iyelik zamiriyle fiili doğrudan birleştirir ve bir isim (ör. οικογένειες) eksik kalır. όποιοι öncülsüzdür; son seçenek ise özne ile nesneyi karıştırarak anlamsız bir cümle kurar.",
+     "l": 3
+    },
+    {
+     "q": "Η ερευνητική ομάδα δεν έχει δημοσιεύσει ακόμα τα ευρήματά της, ----.",
+     "o": [
+      "όσο κι αν έχουν δημοσιευτεί τα ευρήματα",
+      "γιατί η ανάλυση ολοκληρώθηκε πριν από δύο χρόνια",
+      "ώστε να δημοσιευτούν τα ευρήματα αμέσως",
+      "μόλις δημοσιεύτηκαν τα πρώτα ευρήματα",
+      "γιατί η ανάλυση των δεδομένων συνεχίζεται"
+     ],
+     "a": 4,
+     "e": "Ana cümle bulguların henüz yayımlanmadığını söyler; buna uygun gerekçe veri analizinin hâlâ sürmesidir: γιατί η ανάλυση συνεχίζεται. Analizin iki yıl önce bitmiş olması yayımlanmamayı açıklamaz, aksine şaşırtıcı kılar. 'hemen yayımlansın diye' amacı ana cümleyle çelişir. 'ilk bulgular yayımlanır yayımlanmaz' ve 'bulgular ne kadar yayımlanmış olsa da' ise 'henüz yayımlamadı' bilgisiyle doğrudan çelişir.",
+     "l": 1
+    },
+    {
+     "q": "Κάθε χρόνο εκατομμύρια τόνοι πλαστικού καταλήγουν στους ωκεανούς. ---- Τα μικροπλαστικά αυτά καταπίνονται από ψάρια και, μέσω της τροφικής αλυσίδας, φτάνουν τελικά και στο πιάτο μας.\n\nBoş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Το πλαστικό εφευρέθηκε και διαδόθηκε κυρίως τον εικοστό αιώνα.",
+      "Οι ωκεανοί καλύπτουν περίπου το εβδομήντα τοις εκατό της επιφάνειας της Γης.",
+      "Με τον καιρό, τα μεγάλα αντικείμενα διασπώνται σε μικροσκοπικά σωματίδια.",
+      "Τα ψάρια είναι πλούσια σε πρωτεΐνες και ωμέγα-3 λιπαρά οξέα.",
+      "Πολλές χώρες έχουν απαγορεύσει τις πλαστικές σακούλες μιας χρήσης."
+     ],
+     "a": 2,
+     "e": "Boşluktan sonraki cümle 'Τα μικροπλαστικά αυτά' (bu mikroplastikler) diye başlar; işaret sıfatı αυτά, mikroplastiklerin bir önceki cümlede tanıtılmış olmasını gerektirir. Doğru cümle büyük plastik nesnelerin zamanla küçük parçacıklara ayrıştığını söyleyerek bu gönderimi hazırlar. Okyanusların yüzölçümü, poşet yasakları, balığın besin değeri ve plastiğin icadı konuyla ilgili görünse de 'bu mikroplastikler' ifadesine bağlanmaz.",
+     "l": 1
+    },
+    {
+     "q": "---- Αυτό ισχύει ιδιαίτερα για τα μικρά νησιά, όπου ο μόνιμος πληθυσμός μειώνεται συνεχώς. Χωρίς σχολείο και γιατρό, οι νέες οικογένειες δεν έχουν κανέναν λόγο να μείνουν εκεί τον χειμώνα.\n\nBoş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Οι βασικές δημόσιες υπηρεσίες είναι ζωτικές για τις απομακρυσμένες κοινότητες.",
+      "Οι γιατροί στις μεγάλες πόλεις εργάζονται υπερβολικά πολλές ώρες.",
+      "Τα ελληνικά νησιά προσελκύουν εκατομμύρια τουρίστες κάθε καλοκαίρι.",
+      "Ο χειμώνας στα νησιά είναι συνήθως ήπιος αλλά αρκετά βροχερός.",
+      "Πολλές οικογένειες μετακομίζουν στα νησιά για να ανοίξουν ξενοδοχεία."
+     ],
+     "a": 0,
+     "e": "Boşluk paragrafın ilk cümlesidir ve 'Αυτό ισχύει ιδιαίτερα για ...' (bu özellikle ... için geçerlidir) ifadesi genel bir yargıyı gerektirir; sonraki cümle okul ve doktor gibi temel hizmetlerden söz eder. Doğru cümle temel kamu hizmetlerinin uzak toplulukların hayatta kalması için kritik olduğunu söyleyerek bu genellemeyi kurar. Turist sayısı ve kış iklimi konu dışıdır; adalara otel açmak için taşınan aileler nüfusun azaldığı bilgisiyle çelişir; kentlerdeki doktorlar ise odağı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "Η νοηματική γλώσσα δεν είναι απλώς μια μετάφραση της ομιλούμενης γλώσσας με χειρονομίες. Έχει δική της γραμματική, δική της σύνταξη και τοπικές παραλλαγές, όπως ακριβώς οι φωνητικές γλώσσες. Μάλιστα, η ελληνική νοηματική γλώσσα διαφέρει σημαντικά από τη βρετανική ή την αμερικανική. ----\n\nBoş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Οι φωνητικές γλώσσες μαθαίνονται ευκολότερα από τα μικρά παιδιά.",
+      "Επομένως, η αντιμετώπισή της ως αυτόνομης γλώσσας είναι επιστημονικά τεκμηριωμένη.",
+      "Ωστόσο, πρόκειται απλώς για ένα σύστημα χειρονομιών χωρίς σταθερούς κανόνες.",
+      "Η αγγλική γλώσσα είναι σήμερα η πιο διαδεδομένη γλώσσα στον κόσμο.",
+      "Γι' αυτό όλοι οι κωφοί του κόσμου χρησιμοποιούν την ίδια νοηματική γλώσσα."
+     ],
+     "a": 1,
+     "e": "Paragraf işaret dilinin kendine özgü dil bilgisi, söz dizimi ve yerel çeşitleri olduğunu kanıtlarla sıralar; son cümle bu kanıtlardan bir sonuç çıkarmalıdır: Επομένως, bağımsız bir dil sayılması bilimsel olarak temellidir. 'bütün sağırlar aynı dili kullanır' Yunan ve İngiliz işaret dillerinin farklı olduğu bilgisiyle çelişir. 'kuralsız bir jest sistemi' paragrafın tezini tersine çevirir. İngilizcenin yaygınlığı ve çocukların dil edinimi ise konu dışıdır.",
+     "l": 2
+    },
+    {
+     "q": "Η πανδημία άλλαξε ριζικά τον τρόπο με τον οποίο ψωνίζουμε. ---- Σήμερα, ακόμα και άνθρωποι μεγαλύτερης ηλικίας, που παλαιότερα δυσπιστούσαν, παραγγέλνουν τρόφιμα και φάρμακα μέσω εφαρμογών.\n\nBoş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Οι ηλικιωμένοι εξακολουθούν να αρνούνται κάθε τεχνολογική καινοτομία.",
+      "Τα φυσικά καταστήματα έκλεισαν οριστικά σε όλες τις χώρες της Ευρώπης.",
+      "Τα φάρμακα είναι ακριβότερα στα φαρμακεία των μεγάλων πόλεων.",
+      "Πολλοί νέοι προτιμούν πλέον να μαγειρεύουν στο σπίτι τα Σαββατοκύριακα.",
+      "Οι ηλεκτρονικές αγορές, κάποτε υπόθεση των νέων, εξαπλώθηκαν σε όλες τις ηλικίες."
+     ],
+     "a": 4,
+     "e": "Son cümle 'ακόμα και' (bile) ile yaşlıların da uygulamalardan alışveriş yaptığını söyler; bu, daha önce online alışverişin başka bir grupla, yani gençlerle sınırlı olduğunu ima eder. Doğru cümle bu geçişi kurar: gençlere özgü olan online alışveriş her yaşa yayıldı. 'Avrupa'daki bütün mağazalar kapandı' aşırı genellemedir; 'yaşlılar hâlâ her yeniliği reddediyor' son cümleyle çelişir; ilaç fiyatları ve gençlerin yemek alışkanlığı konuyu dağıtır.",
+     "l": 2
+    },
+    {
+     "q": "Στην αρχαία Αθήνα, η συμμετοχή στην Εκκλησία του Δήμου θεωρούνταν δικαίωμα αλλά και υποχρέωση του πολίτη. ---- Γυναίκες, δούλοι και μέτοικοι αποκλείονταν από την πολιτική ζωή, γεγονός που περιόριζε σημαντικά τη βάση της αθηναϊκής δημοκρατίας.\n\nBoş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Επιπλέον, οι Αθηναίοι πλήρωναν υψηλούς φόρους για τη συντήρηση του στόλου.",
+      "Οι συνελεύσεις γίνονταν συνήθως στον λόφο της Πνύκας, κοντά στην Ακρόπολη.",
+      "Ωστόσο, η έννοια του «πολίτη» ήταν πολύ στενότερη από ό,τι σήμερα.",
+      "Γι' αυτό σχεδόν όλοι οι κάτοικοι της πόλης ψήφιζαν στις συνελεύσεις.",
+      "Η Σπάρτη, αντίθετα, είχε ένα εντελώς διαφορετικό πολιτικό σύστημα."
+     ],
+     "a": 2,
+     "e": "İlk cümle katılımın 'vatandaşın' hakkı olduğunu söyler; sonraki cümle ise kadınların, kölelerin ve yabancı yerleşiklerin dışlandığını anlatır. Aradaki cümle 'vatandaş' kavramının dar olduğunu belirterek bu geçişi kurmalıdır; Ωστόσο zıtlığı da hazırlar. Pnyx tepesindeki toplantılar tarihsel olarak doğru ama dışlanma bilgisine bağlanmaz; bu, 'doğru ama işlevsiz' tuzağıdır. 'neredeyse bütün sakinler oy verirdi' sonraki cümleyle çelişir; vergiler ve Sparta konuyu değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "Πολλοί πιστεύουν ότι η πολυδιεργασία, δηλαδή η ταυτόχρονη εκτέλεση πολλών εργασιών, αυξάνει την παραγωγικότητα. ---- Στην πραγματικότητα, ο εγκέφαλος μεταπηδά γρήγορα από τη μία εργασία στην άλλη, και κάθε μετάβαση κοστίζει χρόνο και προσοχή.\n\nBoş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Οι έρευνες, όμως, δείχνουν ότι σπάνια κάνουμε πραγματικά δύο πράγματα μαζί.",
+      "Γι' αυτό οι εργοδότες ζητούν όλο και συχνότερα αυτή τη δεξιότητα από τους υποψηφίους.",
+      "Πράγματι, όσοι κάνουν πολλά πράγματα μαζί ολοκληρώνουν τη δουλειά τους ταχύτερα.",
+      "Ο ανθρώπινος εγκέφαλος ζυγίζει κατά μέσο όρο περίπου ενάμισι κιλό.",
+      "Τα σύγχρονα κινητά τηλέφωνα διαθέτουν πολλές χρήσιμες εφαρμογές οργάνωσης."
+     ],
+     "a": 0,
+     "e": "Paragraf yaygın bir inançla başlar ve 'Στην πραγματικότητα' (aslında) ile bu inancı çürüten bir açıklama yapar. Aradaki cümle inanca karşı çıkan kanıtı tanıtmalıdır: araştırmalar (Οι έρευνες, όμως) insanın nadiren gerçekten iki işi birden yaptığını gösterir. 'Πράγματι' ile başlayan seçenek inancı doğrular ve 'aslında beyin işler arasında geçiş yapar' açıklamasıyla çelişir. İşverenlerin talebi inancı güçlendirir; beynin ağırlığı ve telefon uygulamaları konu dışıdır.",
+     "l": 3
+    },
+    {
+     "q": "Ο Μάιος είναι ιδανικός μήνας για να επισκεφθεί κανείς την Κρήτη. ---- Επιπλέον, οι τιμές στα ξενοδοχεία είναι αισθητά χαμηλότερες από ό,τι τον Αύγουστο.\n\nBoş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Γι' αυτό οι τουρίστες αποφεύγουν συνήθως το νησί την άνοιξη.",
+      "Το Ηράκλειο είναι η μεγαλύτερη πόλη και το κύριο λιμάνι του νησιού.",
+      "Τον χειμώνα χιονίζει συχνά στα ψηλότερα βουνά του νησιού.",
+      "Ο καιρός είναι ζεστός αλλά όχι αποπνικτικός και οι παραλίες ήσυχες.",
+      "Όμως, τα περισσότερα μουσεία του νησιού είναι κλειστά αυτή την εποχή."
+     ],
+     "a": 3,
+     "e": "İlk cümle mayısın Girit için ideal olduğunu söyler, son cümle ise 'Επιπλέον' (ayrıca) ile ikinci bir avantaj ekler. Demek ki boşlukta ilk avantaj yer almalıdır: hava sıcak ama boğucu değil, plajlar sakin (ήσυχες). 'Όμως' ile başlayan müze cümlesi bir dezavantaj getirir ve 'Επιπλέον' ile çelişir. Kış karı ve Kandiye bilgisi mayıs ayıyla ilgisizdir; turistlerin baharda adadan kaçınması ise ana fikri tersine çevirir.",
+     "l": 1
+    },
+    {
+     "q": "Η τεχνητή νοημοσύνη χρησιμοποιείται ήδη στη διάγνωση ορισμένων ασθενειών. Ειδικοί αλγόριθμοι αναλύουν ακτινογραφίες και εντοπίζουν ενδείξεις που μπορεί να διαφύγουν από το ανθρώπινο μάτι. ---- Τον τελικό λόγο, τονίζουν οι ειδικοί, πρέπει πάντα να τον έχει ο γιατρός.\n\nBoş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Πολλά νοσοκομεία αντιμετωπίζουν σοβαρή έλλειψη νοσηλευτικού προσωπικού.",
+      "Έτσι, οι γιατροί σύντομα δεν θα είναι πια απαραίτητοι στα νοσοκομεία.",
+      "Παρά τις δυνατότητές της, ωστόσο, η τεχνολογία αυτή δεν είναι αλάνθαστη.",
+      "Επιπλέον, οι αλγόριθμοι αυτοί δεν κάνουν ποτέ κανένα απολύτως διαγνωστικό λάθος.",
+      "Οι ακτίνες Χ ανακαλύφθηκαν στα τέλη του δέκατου ένατου αιώνα."
+     ],
+     "a": 2,
+     "e": "Son cümle son sözün her zaman doktorda olması gerektiğini vurgular; bu uyarı ancak yapay zekânın bir sınırı belirtilirse anlamlıdır. Doğru cümle teknolojinin yanılmaz olmadığını söyleyerek bu gerekçeyi verir. 'doktorlara artık gerek kalmayacak' ve 'algoritmalar asla hata yapmaz' son cümleyle doğrudan çelişir. Röntgenin keşfi doğru bir bilgi olsa da akışa katkı yapmaz; hemşire eksikliği ise konuyu değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "Η λέξη «κρίση» προέρχεται από το αρχαίο ρήμα «κρίνω», που σήμαινε «ξεχωρίζω» ή «αποφασίζω». ---- Με αυτή την έννοια, μια κρίση δεν είναι μόνο απειλή αλλά και ευκαιρία για αλλαγή.\n\nBoş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Πολλές ελληνικές λέξεις έχουν περάσει σε άλλες ευρωπαϊκές γλώσσες.",
+      "Αρχικά, λοιπόν, δήλωνε τη στιγμή της απόφασης, το σημείο καμπής μιας κατάστασης.",
+      "Το ρήμα «κρίνω» έχει πολλά παράγωγα και στη σύγχρονη ελληνική γλώσσα.",
+      "Σήμερα η λέξη χρησιμοποιείται κυρίως για να περιγράψει οικονομικά προβλήματα.",
+      "Γι' αυτό οι κρίσεις οδηγούν πάντα και αναπόφευκτα σε καταστροφή."
+     ],
+     "a": 1,
+     "e": "Son cümle 'Με αυτή την έννοια' (bu anlamda) diyerek krizi bir değişim fırsatı olarak yorumlar; bu yorum, kelimenin özgün anlamının 'karar anı, dönüm noktası' olduğunu söyleyen bir ara cümleye dayanmalıdır. Doğru seçenek bu köprüyü kurar. Bugünkü ekonomik kullanım fırsat yorumunu desteklemez; 'κρίνω'nun türevleri ve Yunanca kökenli kelimeler doğru ama işlevsiz bilgilerdir; 'krizler her zaman felakete yol açar' ise son cümleyle çelişir.",
+     "l": 3
+    },
+    {
+     "q": "(I) Οι δασικές πυρκαγιές στην Ελλάδα γίνονται όλο και συχνότερες και καταστροφικότερες. (II) Η κλιματική αλλαγή παρατείνει την ξηρή περίοδο και ανεβάζει τις θερμοκρασίες. (III) Παράλληλα, η εγκατάλειψη της υπαίθρου αφήνει τα δάση χωρίς καθαρισμό και βόσκηση. (IV) Τα πεύκα είναι από τα πιο συνηθισμένα δέντρα στα ελληνικά νησιά. (V) Γι' αυτό οι ειδικοί προτείνουν να δοθεί έμφαση στην πρόληψη και όχι μόνο στην κατάσβεση.\n\nYukarıdaki parçada düşüncenin akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça orman yangınlarının artışını (I), iki nedenini (II: iklim değişikliği, III: kırsalın terk edilmesi) ve önerilen çözümü (V: önleme) anlatır. (IV) numaralı cümle çam ağaçlarının adalarda yaygın olduğunu söyler; 'orman' çağrışımı nedeniyle ilgili görünür ama yangınların nedenlerine ya da önlenmesine katkı yapmaz. Ayrıca (V)'teki 'Γι' αυτό' doğrudan (II) ve (III)'te sayılan nedenlere bağlanır.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "(I) Ο εθελοντισμός προσφέρει οφέλη όχι μόνο στην κοινωνία αλλά και στους ίδιους τους εθελοντές. (II) Έρευνες δείχνουν ότι όσοι προσφέρουν τακτικά εθελοντική εργασία αναφέρουν μεγαλύτερη ικανοποίηση από τη ζωή τους. (III) Πολλές μη κυβερνητικές οργανώσεις χρηματοδοτούνται κυρίως από ιδιωτικές δωρεές. (IV) Επιπλέον, η εθελοντική δράση διευρύνει τον κοινωνικό κύκλο και μειώνει το αίσθημα μοναξιάς. (V) Για τους νέους, τέλος, αποτελεί ευκαιρία να αποκτήσουν δεξιότητες χρήσιμες στην αγορά εργασίας.\n\nYukarıdaki parçada düşüncenin akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Ana fikir (I)'de verilir: gönüllülük gönüllülerin kendisine de yarar sağlar. (II) yaşam doyumunu, (IV) sosyal çevreyi ve yalnızlığı, (V) gençlerin beceri kazanmasını sayar; 'Επιπλέον' ve 'τέλος' sıralama işaretleri bu listeyi birbirine bağlar. (III) numaralı cümle sivil toplum kuruluşlarının finansmanından söz eder; gönüllülük alanına ait olsa da gönüllülere sağlanan yararlarla ilgisi yoktur ve sıralamayı keser.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "(I) Στην αρχαία Ελλάδα η ελιά είχε τεράστια οικονομική και συμβολική αξία. (II) Η τιμή του ελαιολάδου στα σούπερ μάρκετ αυξήθηκε σημαντικά τα τελευταία χρόνια. (III) Το λάδι χρησιμοποιούνταν όχι μόνο στη διατροφή αλλά και για τον φωτισμό και την περιποίηση του σώματος. (IV) Οι νικητές των Ολυμπιακών Αγώνων στεφανώνονταν με κλαδί αγριελιάς. (V) Το δέντρο ήταν τόσο πολύτιμο, ώστε η καταστροφή των ιερών ελαιόδεντρων τιμωρούνταν αυστηρά.\n\nYukarıdaki parçada düşüncenin akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Parça antik Yunanistan'da zeytinin ekonomik ve simgesel değerini anlatır: yağın beslenme, aydınlatma ve vücut bakımında kullanılması (III), olimpiyat galiplerinin yabani zeytin dalıyla taçlandırılması (IV) ve kutsal zeytin ağaçlarına zarar vermenin cezalandırılması (V). (II) numaralı cümle bugünkü süpermarket fiyatlarından söz eder; 'zeytinyağı' sözcüğünü paylaşsa da hem dönem hem bakış açısı bakımından paragrafın dışında kalır.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "(I) Όλο και περισσότερες ευρωπαϊκές πόλεις επενδύουν σε δίκτυα ποδηλατοδρόμων. (II) Το ποδήλατο μειώνει την κυκλοφοριακή συμφόρηση και δεν προκαλεί ρύπους. (III) Ωστόσο, σε πόλεις με έντονες κλίσεις, όπως η Αθήνα, η χρήση του παραμένει περιορισμένη. (IV) Η λύση εκεί ίσως είναι τα ηλεκτρικά ποδήλατα, που κάνουν τις ανηφόρες πιο προσιτές. (V) Ο αθλητικός ποδηλατισμός, άλλωστε, απαιτεί ειδική προπόνηση και ακριβό εξοπλισμό.\n\nYukarıdaki parçada düşüncenin akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça bisikletin kentsel ulaşım aracı olarak kullanımını işler: yatırımlar (I), yararları (II), eğimli kentlerdeki sınırlılık (III) ve elektrikli bisiklet önerisi (IV). (III)'teki 'Ωστόσο' yön değiştirir ama konuyu değiştirmez; bu yüzden tuzaktır. (V) numaralı cümle ise sportif bisikletçilikten, antrenman ve pahalı ekipmandan söz eder; 'άλλωστε' bağlacı akıcı görünse de ulaşım konusuna katkı yapmaz ve akışı bozar.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "(I) Η λογοτεχνική μετάφραση θεωρείται από πολλούς περισσότερο τέχνη παρά τεχνική. (II) Ο μεταφραστής δεν μεταφέρει απλώς λέξεις, αλλά ρυθμό, ύφος και πολιτισμικές αναφορές. (III) Τα συστήματα αυτόματης μετάφρασης έχουν βελτιωθεί θεαματικά στα τεχνικά εγχειρίδια. (IV) Ένα λογοπαίγνιο, για παράδειγμα, συχνά πρέπει να αντικατασταθεί με ένα εντελώς διαφορετικό στη γλώσσα-στόχο. (V) Γι' αυτό δύο μεταφράσεις του ίδιου ποιήματος μπορεί να διαφέρουν σημαντικά χωρίς καμία να είναι «λάθος».\n\nYukarıdaki parçada düşüncenin akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Parçanın konusu edebî çevirinin yaratıcı bir sanat olmasıdır: çevirmen ritim ve üslup aktarır (II), kelime oyunları yeniden yaratılır (IV), bu yüzden iki çeviri farklı olabilir (V). (III) numaralı cümle 'çeviri' sözcüğünü paylaşır ama teknik kılavuzlardaki makine çevirisinden söz eder; edebî çeviriyle ilgili bir sav ileri sürmez ve (II) ile (IV) arasındaki örnekleme bağını koparır. Ortak anahtar sözcük bu soru tipinin klasik tuzağıdır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "(I) Οι μονάδες αφαλάτωσης έχουν γίνει βασική πηγή νερού για πολλά μικρά νησιά του Αιγαίου. (II) Οι μονάδες αυτές μετατρέπουν το θαλασσινό νερό σε πόσιμο. (III) Η διαδικασία, όμως, απαιτεί μεγάλες ποσότητες ενέργειας. (IV) Επιπλέον, η άλμη που επιστρέφει στη θάλασσα μπορεί να βλάψει τους θαλάσσιους οργανισμούς. (V) Τα νησιά του Αιγαίου είναι γνωστά σε όλο τον κόσμο για τα λευκά σπίτια με τα γαλάζια παράθυρα.\n\nYukarıdaki parçada düşüncenin akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça adalardaki tuzdan arındırma tesislerini anlatır: işlevleri (II), yüksek enerji tüketimi (III) ve deniz canlılarına zarar verebilen tuzlu atık su (IV). (III)'teki 'όμως' ve (IV)'teki 'Επιπλέον' tesislerin sakıncalarını sıralayan doğal bağlayıcılardır. (V) numaralı cümle Ege adalarının beyaz evlerinden ve mavi pencerelerinden söz eder; yalnızca 'Ege adaları' ifadesini paylaşır, su sorunu konusuna hiçbir katkı yapmaz.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "(I) Η ανάγνωση βιβλίων στα παιδιά από τους γονείς έχει πολλαπλά οφέλη. (II) Τα παιδιά εμπλουτίζουν το λεξιλόγιό τους και εξοικειώνονται με τη δομή της αφήγησης. (III) Παράλληλα, η κοινή ανάγνωση ενισχύει τον συναισθηματικό δεσμό γονέα και παιδιού. (IV) Οι τιμές των παιδικών βιβλίων έχουν αυξηθεί λόγω του κόστους του χαρτιού. (V) Τέλος, τα παιδιά που ακούν ιστορίες από μικρά αγαπούν συχνότερα το διάβασμα αργότερα.\n\nYukarıdaki parçada düşüncenin akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "(I) numaralı cümle ana fikri verir: ebeveynlerin çocuklara kitap okumasının birçok yararı vardır. (II) dil gelişimi, (III) duygusal bağ, (V) okuma sevgisi olarak yararları sıralar; 'Παράλληλα' ve 'Τέλος' bu sıralamanın işaretleridir. (IV) numaralı cümle çocuk kitaplarının kâğıt maliyeti yüzünden pahalandığını söyler; 'çocuk kitabı' çağrışımıyla ilgili görünür ama okumanın yararlarıyla ilgisi yoktur.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "(I) Αρκετές εταιρείες δοκιμάζουν την εβδομάδα εργασίας τεσσάρων ημερών. (II) Η παραγωγικότητα στη γεωργία αυξήθηκε θεαματικά τον εικοστό αιώνα χάρη στη μηχανοποίηση. (III) Τα πρώτα αποτελέσματα δείχνουν ότι η απόδοση δεν μειώνεται, ενώ οι εργαζόμενοι αισθάνονται λιγότερο εξαντλημένοι. (IV) Ωστόσο, το μοντέλο δεν εφαρμόζεται εύκολα σε τομείς όπως η υγεία, όπου απαιτείται συνεχής παρουσία. (V) Γι' αυτό οι ειδικοί προτείνουν ευέλικτες λύσεις προσαρμοσμένες σε κάθε κλάδο.\n\nYukarıdaki parçada düşüncenin akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Parça dört günlük çalışma haftası denemelerini anlatır: ilk sonuçlar olumludur (III), ama sağlık gibi alanlarda uygulamak zordur (IV), bu yüzden esnek çözümler önerilir (V). (II) numaralı cümle 'verimlilik' sözcüğünü paylaşır, fakat 20. yüzyılda tarımın makineleşmesinden söz eder; dört günlük haftayla ilgisi yoktur. Üstelik (III)'teki 'Τα πρώτα αποτελέσματα' doğrudan (I)'deki denemelere gönderme yapar; araya giren (II) bu bağı koparır.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "(I) Πολλά μουσεία προσφέρουν πλέον εικονικές περιηγήσεις στις συλλογές τους. (II) Έτσι, άνθρωποι που ζουν μακριά ή έχουν κινητικά προβλήματα μπορούν να θαυμάσουν έργα τέχνης από το σπίτι τους. (III) Οι εικονικές περιηγήσεις χρησιμοποιούνται επίσης από τα σχολεία ως εκπαιδευτικό εργαλείο. (IV) Ορισμένοι επικριτές, πάντως, υποστηρίζουν ότι καμία οθόνη δεν αντικαθιστά την άμεση επαφή με το έργο. (V) Πολλά μουσεία προσφέρουν μειωμένο εισιτήριο εισόδου στους φοιτητές.\n\nYukarıdaki parçada düşüncenin akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parçanın konusu müzelerin sanal turlarıdır: uzaktaki ve hareket kısıtlılığı olan kişilere erişim (II), okullarda eğitim aracı olarak kullanım (III) ve hiçbir ekranın doğrudan teması yerine geçemeyeceği eleştirisi (IV). (IV)'teki 'πάντως' karşı görüşü getirir ama konu içinde kalır. (V) numaralı cümle öğrencilere indirimli bilet verilmesinden söz eder; müze ziyaretiyle ilgilidir ama sanal turla hiçbir bağı yoktur ve akışı bozar.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "«Η συνεδρίαση του συμβουλίου αναβλήθηκε επ' αόριστον.» cümlesine anlamca en yakın cümle aşağıdakilerden hangisidir?",
+     "o": [
+      "Η συνεδρίαση διεξήχθη κανονικά χωρίς καμία καθυστέρηση.",
+      "Η συνεδρίαση ολοκληρώθηκε νωρίτερα από το αναμενόμενο.",
+      "Η συνεδρίαση θα γίνει την επόμενη εβδομάδα στην ίδια αίθουσα.",
+      "Η συνεδρίαση ακυρώθηκε οριστικά και δεν θα γίνει ποτέ.",
+      "Η συνεδρίαση μετατέθηκε χωρίς να οριστεί νέα ημερομηνία."
+     ],
+     "a": 4,
+     "e": "αναβάλλομαι 'ertelenmek', επ' αόριστον ise 'belirsiz bir süre için' demektir; toplantı ertelenmiş ama yeni tarih belirlenmemiştir. Doğru seçenek bunu μετατέθηκε χωρίς να οριστεί νέα ημερομηνία ile yeniden ifade eder. 'tamamen iptal edildi, hiç yapılmayacak' ertelemeyi iptale çevirir; 'gelecek hafta yapılacak' belirsizliği ortadan kaldırır. Erken bitmesi ve normal biçimde yapılması ise ertelemeyle çelişir.",
+     "l": 2
+    },
+    {
+     "q": "«Μόνο αφού ολοκληρώθηκε η έρευνα, ανακοινώθηκαν τα αποτελέσματα.» cümlesine anlamca en yakın cümle aşağıdakilerden hangisidir?",
+     "o": [
+      "Τα αποτελέσματα δεν ανακοινώθηκαν πριν ολοκληρωθεί η έρευνα.",
+      "Η έρευνα δεν έχει τελειώσει, αλλά τα αποτελέσματα είναι γνωστά.",
+      "Τα αποτελέσματα ανακοινώθηκαν πριν ολοκληρωθεί η έρευνα.",
+      "Τα αποτελέσματα θα ανακοινωθούν μόνο αν ολοκληρωθεί η έρευνα.",
+      "Η έρευνα ολοκληρώθηκε επειδή ανακοινώθηκαν τα αποτελέσματα."
+     ],
+     "a": 0,
+     "e": "'Μόνο αφού ...' 'ancak ... tamamlandıktan sonra' anlamındadır; sonuçlar araştırma bitmeden açıklanmamıştır. Doğru seçenek aynı bilgiyi olumsuz yapıyla verir: δεν ανακοινώθηκαν πριν ολοκληρωθεί. Olumlu 'πριν' sıralamayı tersine çevirir; 'επειδή' neden-sonuç yönünü bozar; 'henüz bitmedi' çelişir. Gelecek zamanlı koşul seçeneği anlamca yakındır ama gerçekleşmiş geçmiş bir olayı bir koşula dönüştürdüğü için zaman bakımından yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "«Δεν υπάρχει καμία αμφιβολία ότι η νέα μέθοδος είναι αποτελεσματική.» cümlesine anlamca en yakın cümle aşağıdakilerden hangisidir?",
+     "o": [
+      "Κανείς δεν πιστεύει ότι η νέα μέθοδος αποδίδει.",
+      "Είναι πιθανό η νέα μέθοδος να αποδίδει.",
+      "Η νέα μέθοδος δεν έχει ακόμα δοκιμαστεί στην πράξη.",
+      "Είναι βέβαιο ότι η νέα μέθοδος αποδίδει.",
+      "Αμφιβάλλουμε αν η νέα μέθοδος είναι αποτελεσματική."
+     ],
+     "a": 3,
+     "e": "'Hiç şüphe yok ki' kesinlik bildirir; Είναι βέβαιο 'kesindir' aynı dereceyi korur, αποδίδει de 'etkili olmak, sonuç vermek' anlamındadır. 'Είναι πιθανό' kesinliği olasılığa indirir; bu tip sorularda en sık görülen kaymadır. 'Αμφιβάλλουμε' ve 'Κανείς δεν πιστεύει' anlamı tersine çevirir; 'henüz denenmedi' ise etkililik hakkında hüküm vermez. Kesinlik derecesini her zaman ilk ölçüt olarak kontrol edin.",
+     "l": 1
+    },
+    {
+     "q": "«Όχι μόνο δεν βοήθησε, αλλά δυσκόλεψε κιόλας την κατάσταση.» cümlesine anlamca en yakın cümle aşağıdakilerden hangisidir?",
+     "o": [
+      "Θα βοηθούσε, αν η κατάσταση ήταν λιγότερο δύσκολη.",
+      "Βοήθησε πάρα πολύ, γιατί η κατάσταση ήταν ιδιαίτερα δύσκολη.",
+      "Δεν βοήθησε, όμως ούτε έβλαψε την κατάσταση.",
+      "Αντί να βοηθήσει, έκανε την κατάσταση ακόμα δυσκολότερη.",
+      "Βοήθησε λίγο, αλλά η κατάσταση παρέμεινε δύσκολη."
+     ],
+     "a": 3,
+     "e": "'Όχι μόνο ... αλλά ... κιόλας' 'yalnız ... değil, üstelik ...' anlamında kademeli bir yapıdır: yardım etmedi, üstelik durumu zorlaştırdı. Αντί να βοηθήσει 'yardım edeceğine' ve ακόμα δυσκολότερη 'daha da zor' bu iki bilgiyi korur. 'Biraz yardım etti' ve 'çok yardım etti' ilk olumsuzluğu bozar; 'ne yardım etti ne zarar verdi' ikinci bilgiyi siler; koşullu seçenek ise gerçekleşmiş bir olayı varsayıma çevirir.",
+     "l": 2
+    },
+    {
+     "q": "«Οι περισσότεροι ειδικοί συμφωνούν ότι η αύξηση των τιμών θα είναι προσωρινή.» cümlesine anlamca en yakın cümle aşağıdakilerden hangisidir?",
+     "o": [
+      "Όλοι ανεξαιρέτως οι ειδικοί πιστεύουν ότι οι τιμές θα μειωθούν αμέσως.",
+      "Κατά τους περισσότερους ειδικούς, οι τιμές δεν θα μείνουν για πολύ ψηλά.",
+      "Οι ειδικοί προβλέπουν ότι οι τιμές θα αυξάνονται για πολλά χρόνια ακόμα.",
+      "Λίγοι ειδικοί πιστεύουν ότι η αύξηση των τιμών θα σταματήσει κάποτε.",
+      "Οι ειδικοί διαφωνούν μεταξύ τους για το αν οι τιμές έχουν αυξηθεί πραγματικά."
+     ],
+     "a": 1,
+     "e": "Cümlede iki öğe korunmalıdır: nicelik (uzmanların çoğu) ve içerik (artış geçici olacak). Κατά τους περισσότερους ειδικούς 'uzmanların çoğuna göre' niceliği, 'uzun süre yüksek kalmayacak' ise geçiciliği karşılar. 'İstisnasız bütün uzmanlar' niceliği abartır ve 'hemen düşecek' fazladan bilgi ekler. 'Az sayıda uzman' niceliği ters çevirir; 'yıllarca artacak' içeriği bozar; 'artış gerçek mi tartışıyorlar' ise uzlaşma bilgisini siler.",
+     "l": 3
+    },
+    {
+     "q": "«Όσο κι αν προσπάθησε, δεν κατάφερε να πείσει την επιτροπή.» cümlesine anlamca en yakın cümle aşağıdakilerden hangisidir?",
+     "o": [
+      "Η επιτροπή τον έπεισε να σταματήσει τις προσπάθειες.",
+      "Επειδή δεν προσπάθησε αρκετά, η επιτροπή δεν πείστηκε.",
+      "Προσπάθησε λίγο και κατάφερε να πείσει την επιτροπή.",
+      "Αν είχε προσπαθήσει, θα είχε πείσει την επιτροπή.",
+      "Παρά τις προσπάθειές του, η επιτροπή δεν πείστηκε."
+     ],
+     "a": 4,
+     "e": "'Όσο κι αν' 'ne kadar ... -se de' anlamında ödünleme bildirir: çok çabaladı ama kurulu ikna edemedi. Παρά τις προσπάθειές του ve edilgen δεν πείστηκε aynı anlamı farklı yapıyla verir; bu, YDS'nin tipik etken-edilgen dönüşümüdür. 'yeterince çabalamadığı için' çabayı inkâr eder; 'ikna etmeyi başardı' sonucu tersine çevirir; gerçek dışı koşullu seçenek çabanın hiç olmadığını ima eder; son seçenek özne ile nesneyi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "«Το βιβλίο κυκλοφόρησε σχεδόν ταυτόχρονα σε δώδεκα χώρες.» cümlesine anlamca en yakın cümle aşağıdakilerden hangisidir?",
+     "o": [
+      "Το βιβλίο εκδόθηκε σε δώδεκα χώρες περίπου την ίδια στιγμή.",
+      "Το βιβλίο θα κυκλοφορήσει σύντομα σε δώδεκα διαφορετικές χώρες.",
+      "Το βιβλίο εκδόθηκε πρώτα σε μία χώρα και πολύ αργότερα σε έντεκα άλλες.",
+      "Το βιβλίο κυκλοφόρησε σε πολύ περισσότερες από δώδεκα χώρες.",
+      "Το βιβλίο μεταφράστηκε σε δώδεκα γλώσσες μέσα σε δέκα χρόνια."
+     ],
+     "a": 0,
+     "e": "κυκλοφορώ burada 'yayımlanmak, piyasaya çıkmak', σχεδόν ταυτόχρονα ise 'neredeyse aynı anda' demektir. Doğru seçenek εκδόθηκε ve περίπου την ίδια στιγμή ile aynı bilgiyi verir. 'önce bir ülkede, çok sonra diğerlerinde' eşzamanlılığı bozar; 'on yıl içinde on iki dile çevrildi' hem süreyi hem ülke-dil ayrımını değiştirir; 'çok daha fazla ülkede' sayıyı bozar; 'yakında çıkacak' zamanı geleceğe taşır.",
+     "l": 1
+    },
+    {
+     "q": "«Η είσοδος στην αίθουσα επιτρέπεται μόνο σε όσους έχουν πρόσκληση.» cümlesine anlamca en yakın cümle aşağıdakilerden hangisidir?",
+     "o": [
+      "Όσοι δεν έχουν πρόσκληση πληρώνουν εισιτήριο εισόδου.",
+      "Η είσοδος στην αίθουσα είναι ελεύθερη για όλους.",
+      "Χωρίς πρόσκληση δεν μπορεί κανείς να μπει στην αίθουσα.",
+      "Οι προσκλήσεις μοιράζονται στην είσοδο της αίθουσας.",
+      "Όσοι έχουν πρόσκληση δεν μπορούν να μπουν στην αίθουσα."
+     ],
+     "a": 2,
+     "e": "'μόνο σε όσους έχουν πρόσκληση' 'yalnızca davetiyesi olanlara' demektir; yani davetiyesi olmayan giremez. Doğru seçenek bu kısıtlamayı olumsuz yapıyla (Χωρίς πρόσκληση δεν μπορεί κανείς) verir. 'davetiyesi olanlar giremez' anlamı tersine çevirir; 'herkese serbest' kısıtlamayı kaldırır; 'davetiyeler girişte dağıtılıyor' yeni bilgi ekler; 'davetiyesi olmayanlar bilet öder' ise girişin başka yolla mümkün olduğunu ima eder.",
+     "l": 1
+    },
+    {
+     "q": "«Το φαινόμενο δεν περιορίζεται στις μεγάλες πόλεις.» cümlesine anlamca en yakın cümle aşağıdakilerden hangisidir?",
+     "o": [
+      "Το φαινόμενο παρατηρείται και εκτός των μεγάλων πόλεων.",
+      "Το φαινόμενο είναι πιο έντονο στις μεγάλες πόλεις.",
+      "Οι μεγάλες πόλεις προσπαθούν να περιορίσουν το φαινόμενο.",
+      "Το φαινόμενο εμφανίζεται μόνο στις μεγάλες πόλεις.",
+      "Το φαινόμενο δεν παρατηρείται στις μεγάλες πόλεις."
+     ],
+     "a": 0,
+     "e": "'δεν περιορίζεται σε' 'ile sınırlı değildir' demektir: olgu büyük kentlerde görülür, ama yalnız orada değil. Doğru seçenek 'και εκτός' (dışında da) ile bunu korur. 'yalnız büyük kentlerde' anlamı tersine çevirir; 'büyük kentlerde görülmez' olumsuzluğu yanlış öğeye bağlar. 'kentler olguyu sınırlamaya çalışıyor' περιορίζω fiilinin başka anlamını kullanan bir tuzaktır; 'en yoğun büyük kentlerde' ise metinde olmayan bir karşılaştırma ekler.",
+     "l": 3
+    },
+    {
+     "q": "— Καλημέρα σας, θα ήθελα να κλείσω ένα ραντεβού με τη γιατρό μέσα σε αυτή την εβδομάδα.\n— ----\n— Εντάξει, η Πέμπτη μού κάνει. Τι ώρα;\n\nDiyalogda boş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Βεβαίως, μπορείτε να έρθετε σήμερα στις δέκα.",
+      "Η γιατρός είναι παθολόγος με πολυετή εμπειρία.",
+      "Δυστυχώς είναι γεμάτη ως την Τετάρτη· έχει όμως κενό την Πέμπτη.",
+      "Τα ραντεβού κλείνονται μόνο μέσω της ιστοσελίδας.",
+      "Η γιατρός είναι δυστυχώς σε άδεια όλη αυτή την εβδομάδα και την επόμενη."
+     ],
+     "a": 2,
+     "e": "Sonraki replikte hasta 'Tamam, perşembe bana uyar. Saat kaçta?' der; demek ki boşluktaki cevap perşembe gününü önermelidir. Doğru seçenek çarşambaya kadar dolu olduğunu ama perşembe boşluk bulunduğunu söyler. 'Bütün hafta izinli' randevuyu imkânsız kılar; 'bugün saat onda' farklı bir gün önerir ve 'Πέμπτη' ile uyuşmaz. Doktorun uzmanlığı ve randevunun yalnız internetten alınması perşembe yanıtını açıklamaz.",
+     "l": 1
+    },
+    {
+     "q": "— Τελικά πήγες στη συνέντευξη για τη θέση στο πανεπιστήμιο;\n— ----\n— Μπράβο! Και πότε θα μάθεις το αποτέλεσμα;\n— Μου είπαν μέσα σε δύο εβδομάδες.\n\nDiyalogda boş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Όχι, την ακύρωσαν την τελευταία στιγμή.",
+      "Το πανεπιστήμιο είναι στο κέντρο της πόλης.",
+      "Δεν ξέρω αν θα κάνω τελικά αίτηση.",
+      "Ναι, και ήδη ξεκίνησα να δουλεύω εκεί.",
+      "Ναι, και νομίζω ότι πήγε αρκετά καλά."
+     ],
+     "a": 4,
+     "e": "'Μπράβο!' olumlu bir gelişmeye verilen tepkidir; 'sonucu ne zaman öğreneceksin?' sorusu ise görüşmenin yapıldığını ama sonucun henüz belli olmadığını gösterir. Doğru seçenek 'evet, bence oldukça iyi geçti' diyerek her iki koşulu sağlar. 'son anda iptal ettiler' Μπράβο ile çelişir; 'orada çalışmaya başladım bile' sonucun beklendiği bilgisiyle çelişir; 'başvuru yapıp yapmayacağımı bilmiyorum' görüşmenin yapılmadığını ima eder; konum bilgisi konuyu değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "— Διάβασα την εργασία σου. Το θέμα είναι ενδιαφέρον, αλλά η βιβλιογραφία σου είναι πολύ περιορισμένη.\n— ----\n— Θα σου στείλω μια λίστα με άρθρα που αξίζει να δεις.\n\nDiyalogda boş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Ευχαριστώ, χαίρομαι που σας άρεσε η βιβλιογραφία μου.",
+      "Θα αλλάξω εντελώς θέμα μέχρι την επόμενη εβδομάδα.",
+      "Δεν χρειάζεται, έχω ήδη παραδώσει την τελική μορφή της.",
+      "Έχετε δίκιο. Θα μπορούσατε να μου προτείνετε κάποιες πηγές;",
+      "Το θέμα το διάλεξα επειδή μου το πρότεινε ένας φίλος."
+     ],
+     "a": 3,
+     "e": "Hocanın son sözü 'okumaya değer makalelerin listesini göndereceğim' bir isteğe verilmiş yanıt gibidir; öğrencinin kaynak önerisi istemesi gerekir. Doğru seçenek eleştiriyi kabul eder ve kaynak ister. 'kaynakçamı beğenmenize sevindim' eleştiriyi yanlış anlar; 'gerek yok, son hâlini teslim ettim' listenin gönderilmesini anlamsız kılar; konunun seçilme nedeni ve konuyu tamamen değiştirme kararı kaynak listesiyle bağ kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "— Άκουσα ότι η εταιρεία σας θα μεταφέρει τα γραφεία της έξω από την πόλη.\n— ----\n— Δηλαδή θα χρειάζεσαι πάνω από μία ώρα για να πας στη δουλειά;\n— Δυστυχώς, ναι.\n\nDiyalogda boş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Ναι, και τα νέα γραφεία είναι ακριβώς δίπλα στο σπίτι μου.",
+      "Ναι, και για μένα αυτό σημαίνει πολύ μεγαλύτερη διαδρομή κάθε μέρα.",
+      "Η εταιρεία μας ιδρύθηκε πριν από είκοσι χρόνια.",
+      "Όχι, τελικά θα μείνουμε στο ίδιο κτίριο στο κέντρο.",
+      "Ναι, αλλά εγώ θα δουλεύω πλέον μόνο από το σπίτι, οπότε δεν με αφορά."
+     ],
+     "a": 1,
+     "e": "Üçüncü replik 'Yani işe gitmek için bir saatten fazla mı gerekecek?' diye sorar ve yanıt 'Maalesef evet' olur; boşluktaki cümle taşınmanın yolculuğu uzatacağını söylemelidir. Doğru seçenek bunu açıkça belirtir. 'aynı binada kalacağız' taşınmayı inkâr eder; 'evden çalışacağım' yolculuğu ortadan kaldırır; 'yeni ofis evimin yanında' bir saatlik yolla çelişir; şirketin kuruluş tarihi ise konuyla ilgisizdir.",
+     "l": 2
+    },
+    {
+     "q": "— Πιστεύεις ότι πρέπει να απαγορευτούν τα κινητά τηλέφωνα στα σχολεία;\n— ----\n— Δηλαδή δεν είσαι ούτε υπέρ ούτε κατά της απαγόρευσης;\n— Ακριβώς· εξαρτάται από το πώς θα χρησιμοποιούνται.\n\nDiyalogda boş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Όχι, τα κινητά είναι απαραίτητο εργαλείο και δεν βλάπτουν ποτέ.",
+      "Τα παιδιά μου πηγαίνουν σε ιδιωτικό σχολείο της περιοχής.",
+      "Το δικό μου κινητό χάλασε την περασμένη εβδομάδα.",
+      "Δεν είναι τόσο απλό· μπορεί να βοηθούν στο μάθημα, αλλά και να αποσπούν την προσοχή.",
+      "Οπωσδήποτε, πρέπει να απαγορευτούν αμέσως σε όλες τις τάξεις όλων των σχολείων της χώρας."
+     ],
+     "a": 3,
+     "e": "'Δηλαδή δεν είσαι ούτε υπέρ ούτε κατά;' sorusu boşluktaki cevabın kararsız, iki yönlü bir görüş bildirdiğini gösterir; son replik de 'kullanım biçimine bağlı' der. Doğru seçenek telefonların derse yardımcı olabileceğini ama dikkati de dağıtabileceğini söyler. 'Kesinlikle yasaklanmalı' ve 'asla zarar vermez' kesin taraf tutar ve 'ne lehte ne aleyhte' yorumuyla çelişir. Özel okul ve bozulan telefon bilgileri soruyu yanıtlamaz.",
+     "l": 3
+    },
+    {
+     "q": "— Ο κ. Δημητρίου είπε ότι θα παραδώσει την έκθεση μέχρι την Παρασκευή.\n— ----\n— Τότε ας μη βασιζόμαστε σε αυτή την ημερομηνία και ας ετοιμάσουμε ένα εναλλακτικό σχέδιο.\n\nDiyalogda boş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Ωραία, τότε δεν χρειάζεται να ανησυχούμε καθόλου.",
+      "Το ίδιο είχε πει και τον προηγούμενο μήνα, και τελικά άργησε δύο εβδομάδες.",
+      "Ο κ. Δημητρίου είναι ο νέος διευθυντής του τμήματος.",
+      "Την έκθεση την έχουμε ήδη λάβει και τη διαβάσαμε.",
+      "Τέλεια, είναι πάντα απόλυτα συνεπής στις προθεσμίες του και δεν έχει αργήσει ποτέ."
+     ],
+     "a": 1,
+     "e": "Son replik 'o zaman bu tarihe güvenmeyelim, alternatif plan hazırlayalım' der; bu sonuç, kişinin söz verdiği tarihe güvenilemeyeceğini gösteren bir bilgiye dayanmalıdır. Doğru seçenek geçen ay da aynı sözü verip iki hafta geciktiğini hatırlatır. 'her zaman tam dakiktir' ve 'hiç endişelenmemize gerek yok' güveni artırır ve sonuçla çelişir; 'raporu zaten aldık' plan ihtiyacını ortadan kaldırır; yeni müdür bilgisi gerekçe sunmaz.",
+     "l": 3
+    },
+    {
+     "q": "— Συγγνώμη, ξέρετε αν αυτό το λεωφορείο πηγαίνει στο Σύνταγμα;\n— ----\n— Α, ευχαριστώ πολύ! Θα περιμένω τότε.\n\nDiyalogda boş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Όχι, πρέπει να πάρετε το επόμενο, που περνάει σε δέκα λεπτά.",
+      "Ναι, ανεβείτε γρήγορα, γιατί φεύγει αμέσως τώρα από τη στάση.",
+      "Δεν έχω ιδέα, δυστυχώς δεν είμαι από εδώ.",
+      "Το Σύνταγμα είναι η κεντρική πλατεία της Αθήνας.",
+      "Το εισιτήριο κοστίζει περισσότερο τα βράδια."
+     ],
+     "a": 0,
+     "e": "Son replikte kişi teşekkür eder ve 'o zaman bekleyeceğim' der; demek ki boşluktaki cevap bu otobüsün gitmediğini ve beklenmesi gereken başka bir otobüs olduğunu söylemelidir. Doğru seçenek 'hayır, on dakika sonra geçen bir sonrakine binmelisiniz' der. 'Evet, hemen binin' beklemeyle çelişir; 'hiç bilmiyorum' teşekkür ve bekleme kararını açıklamaz; meydan bilgisi ve bilet fiyatı soruyu yanıtlamaz.",
+     "l": 1
+    },
+    {
+     "q": "— Θα ήθελα να επιστρέψω αυτό το πουκάμισο. Το αγόρασα χθες, αλλά μου είναι μικρό.\n— ----\n— Όχι, δυστυχώς την πέταξα. Μπορώ όμως να σας δείξω την πληρωμή στην κάρτα μου.\n\nDiyalogda boş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Λυπάμαι, δεν δεχόμαστε επιστροφές σε καμία περίπτωση.",
+      "Πόσο ακριβώς το πληρώσατε χθες στο ταμείο;",
+      "Θέλετε να το δοκιμάσετε σε μεγαλύτερο νούμερο;",
+      "Το πουκάμισο είναι σε έκπτωση αυτή την εβδομάδα.",
+      "Βεβαίως. Έχετε μαζί σας την απόδειξη αγοράς;"
+     ],
+     "a": 4,
+     "e": "Müşterinin yanıtı 'Hayır, maalesef onu attım' der; buradaki dişil zamir την, dişil bir isme gönderme yapar ve ödemeyi kartla kanıtlama önerisi bir belgenin istendiğini gösterir. Bu nedenle soru fiş (η απόδειξη) hakkında olmalıdır. 'Daha büyük bedeni denemek ister misiniz?' de 'Όχι' ile yanıtlanabilir, ama νούμερο nötr olduğu için 'την πέταξα' ile uyuşmaz. 'hiçbir şekilde iade almıyoruz' konuşmayı bitirir; indirim ve fiyat soruları atma eylemiyle bağ kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Για αιώνες, ο βυθός της Μεσογείου λειτουργούσε ως ένα τεράστιο, αθέατο αρχείο. Χιλιάδες πλοία βυθίστηκαν από την αρχαιότητα έως τα νεότερα χρόνια, μεταφέροντας αμφορείς, αγάλματα και εργαλεία. Μέχρι τα μέσα του εικοστού αιώνα, όμως, τα περισσότερα ευρήματα ανασύρονταν τυχαία από σφουγγαράδες ή ψαράδες, συχνά χωρίς καμία καταγραφή της θέσης τους. Έτσι χανόταν η πιο πολύτιμη πληροφορία: το πλαίσιο μέσα στο οποίο βρέθηκε κάθε αντικείμενο. Η υποβρύχια αρχαιολογία, ως επιστημονικός κλάδος, γεννήθηκε ακριβώς από την ανάγκη να εφαρμοστούν στον βυθό οι ίδιες αυστηρές μέθοδοι που ισχύουν στις ανασκαφές της ξηράς. Σήμερα, τηλεκατευθυνόμενα οχήματα και τρισδιάστατη χαρτογράφηση επιτρέπουν τη μελέτη ναυαγίων σε βάθη που κανένας δύτης δεν θα μπορούσε να φτάσει με ασφάλεια. Ωστόσο, η τεχνολογία δεν έλυσε όλα τα προβλήματα. Η λαθρανασκαφή παραμένει σοβαρή απειλή, ενώ η ανάσυρση ενός ευρήματος δεν είναι πάντα η καλύτερη επιλογή: ξύλα και μέταλλα που έμειναν αιώνες στο αλμυρό νερό μπορεί να καταστραφούν γρήγορα όταν εκτεθούν στον αέρα, αν δεν υποβληθούν σε δαπανηρή συντήρηση. Για τον λόγο αυτό, πολλοί ερευνητές υποστηρίζουν σήμερα ότι ορισμένα ναυάγια πρέπει να μελετώνται και να προστατεύονται εκεί όπου βρίσκονται.\n\nΣύμφωνα με το κείμενο, πριν από τα μέσα του εικοστού αιώνα τα περισσότερα ευρήματα του βυθού ----.",
+     "o": [
+      "βρίσκονταν σε βάθη που δεν μπορούσε να φτάσει κανείς",
+      "παραδίδονταν αμέσως στα μεγάλα μουσεία της ξηράς",
+      "ανασύρονταν τυχαία, χωρίς να καταγράφεται η θέση τους",
+      "χαρτογραφούνταν με ακρίβεια από αρχαιολόγους δύτες",
+      "μελετούνταν με τηλεκατευθυνόμενα υποβρύχια οχήματα"
+     ],
+     "a": 2,
+     "e": "Metnin üçüncü cümlesi bunu açıkça söyler: 20. yüzyılın ortalarına kadar buluntular sünger avcıları ve balıkçılar tarafından rastlantısal olarak çıkarılır, yerleri çoğu zaman kaydedilmezdi. Uzaktan kumandalı araçlar ve haritalama bugünkü yöntemlerdir; 'σήμερα' sözcüğünü atlayan aday bunları seçebilir. Müzelere hemen teslim edilme bilgisi metinde yoktur; derinlik sorunu bugünkü teknolojinin aştığı bir engel olarak anılır, eski buluntuların durumu olarak değil.",
+     "l": 1
+    },
+    {
+     "q": "Για αιώνες, ο βυθός της Μεσογείου λειτουργούσε ως ένα τεράστιο, αθέατο αρχείο. Χιλιάδες πλοία βυθίστηκαν από την αρχαιότητα έως τα νεότερα χρόνια, μεταφέροντας αμφορείς, αγάλματα και εργαλεία. Μέχρι τα μέσα του εικοστού αιώνα, όμως, τα περισσότερα ευρήματα ανασύρονταν τυχαία από σφουγγαράδες ή ψαράδες, συχνά χωρίς καμία καταγραφή της θέσης τους. Έτσι χανόταν η πιο πολύτιμη πληροφορία: το πλαίσιο μέσα στο οποίο βρέθηκε κάθε αντικείμενο. Η υποβρύχια αρχαιολογία, ως επιστημονικός κλάδος, γεννήθηκε ακριβώς από την ανάγκη να εφαρμοστούν στον βυθό οι ίδιες αυστηρές μέθοδοι που ισχύουν στις ανασκαφές της ξηράς. Σήμερα, τηλεκατευθυνόμενα οχήματα και τρισδιάστατη χαρτογράφηση επιτρέπουν τη μελέτη ναυαγίων σε βάθη που κανένας δύτης δεν θα μπορούσε να φτάσει με ασφάλεια. Ωστόσο, η τεχνολογία δεν έλυσε όλα τα προβλήματα. Η λαθρανασκαφή παραμένει σοβαρή απειλή, ενώ η ανάσυρση ενός ευρήματος δεν είναι πάντα η καλύτερη επιλογή: ξύλα και μέταλλα που έμειναν αιώνες στο αλμυρό νερό μπορεί να καταστραφούν γρήγορα όταν εκτεθούν στον αέρα, αν δεν υποβληθούν σε δαπανηρή συντήρηση. Για τον λόγο αυτό, πολλοί ερευνητές υποστηρίζουν σήμερα ότι ορισμένα ναυάγια πρέπει να μελετώνται και να προστατεύονται εκεί όπου βρίσκονται.\n\nΗ φράση «το πλαίσιο μέσα στο οποίο βρέθηκε κάθε αντικείμενο» αναφέρεται ----.",
+     "o": [
+      "στο κάδρο όπου εκτίθεται το αντικείμενο στο μουσείο",
+      "στην αξία που έχει το αντικείμενο στην αγορά",
+      "στο πλοίο που κατασκεύασε κάθε αμφορέα",
+      "στη θέση και στις συνθήκες εύρεσης κάθε αντικειμένου",
+      "στο υλικό από το οποίο είναι φτιαγμένο το αντικείμενο"
+     ],
+     "a": 3,
+     "e": "πλαίσιο hem 'çerçeve, kasnak' hem de 'bağlam' anlamına gelir; metinde bir önceki cümle buluntuların yerinin kaydedilmediğini söylediği için burada 'bağlam', yani nesnenin bulunduğu yer ve koşullar kastedilmektedir. 'müzedeki çerçeve' sözcüğün somut anlamını kullanan bir çok anlamlılık tuzağıdır. Gemi, malzeme ve piyasa değeri metinde bu ifadeyle ilişkilendirilmez. Sözcük anlamı sorularında çevredeki cümleleri okuyun.",
+     "l": 2
+    },
+    {
+     "q": "Για αιώνες, ο βυθός της Μεσογείου λειτουργούσε ως ένα τεράστιο, αθέατο αρχείο. Χιλιάδες πλοία βυθίστηκαν από την αρχαιότητα έως τα νεότερα χρόνια, μεταφέροντας αμφορείς, αγάλματα και εργαλεία. Μέχρι τα μέσα του εικοστού αιώνα, όμως, τα περισσότερα ευρήματα ανασύρονταν τυχαία από σφουγγαράδες ή ψαράδες, συχνά χωρίς καμία καταγραφή της θέσης τους. Έτσι χανόταν η πιο πολύτιμη πληροφορία: το πλαίσιο μέσα στο οποίο βρέθηκε κάθε αντικείμενο. Η υποβρύχια αρχαιολογία, ως επιστημονικός κλάδος, γεννήθηκε ακριβώς από την ανάγκη να εφαρμοστούν στον βυθό οι ίδιες αυστηρές μέθοδοι που ισχύουν στις ανασκαφές της ξηράς. Σήμερα, τηλεκατευθυνόμενα οχήματα και τρισδιάστατη χαρτογράφηση επιτρέπουν τη μελέτη ναυαγίων σε βάθη που κανένας δύτης δεν θα μπορούσε να φτάσει με ασφάλεια. Ωστόσο, η τεχνολογία δεν έλυσε όλα τα προβλήματα. Η λαθρανασκαφή παραμένει σοβαρή απειλή, ενώ η ανάσυρση ενός ευρήματος δεν είναι πάντα η καλύτερη επιλογή: ξύλα και μέταλλα που έμειναν αιώνες στο αλμυρό νερό μπορεί να καταστραφούν γρήγορα όταν εκτεθούν στον αέρα, αν δεν υποβληθούν σε δαπανηρή συντήρηση. Για τον λόγο αυτό, πολλοί ερευνητές υποστηρίζουν σήμερα ότι ορισμένα ναυάγια πρέπει να μελετώνται και να προστατεύονται εκεί όπου βρίσκονται.\n\nΣύμφωνα με το κείμενο, η ανάσυρση ενός ευρήματος μπορεί να είναι επιζήμια, επειδή ----.",
+     "o": [
+      "η τρισδιάστατη χαρτογράφηση καταστρέφει τα ξύλινα μέρη",
+      "υλικά που έμειναν αιώνες στο νερό φθείρονται γρήγορα στον αέρα",
+      "οι λαθρανασκαφείς παρακολουθούν τα επιστημονικά σκάφη",
+      "οι δύτες δεν μπορούν να κατέβουν με ασφάλεια σε πολύ μεγάλα βάθη",
+      "τα μουσεία δεν διαθέτουν χώρο για νέα εκθέματα"
+     ],
+     "a": 1,
+     "e": "Metnin sondan bir önceki cümlesi, yüzyıllarca tuzlu suda kalmış ahşap ve metallerin havaya çıkarıldıklarında pahalı bir koruma uygulanmazsa hızla bozulabileceğini söyler. Doğru seçenek bunu eş anlamlı ifadelerle (φθείρονται γρήγορα) verir. Dalgıçların derinlik sınırı, kaçak kazı ve üç boyutlu haritalama metinde geçer ama çıkarmanın zararlı olma nedeni olarak sunulmaz; müzelerdeki yer sorunu ise hiç anılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Για αιώνες, ο βυθός της Μεσογείου λειτουργούσε ως ένα τεράστιο, αθέατο αρχείο. Χιλιάδες πλοία βυθίστηκαν από την αρχαιότητα έως τα νεότερα χρόνια, μεταφέροντας αμφορείς, αγάλματα και εργαλεία. Μέχρι τα μέσα του εικοστού αιώνα, όμως, τα περισσότερα ευρήματα ανασύρονταν τυχαία από σφουγγαράδες ή ψαράδες, συχνά χωρίς καμία καταγραφή της θέσης τους. Έτσι χανόταν η πιο πολύτιμη πληροφορία: το πλαίσιο μέσα στο οποίο βρέθηκε κάθε αντικείμενο. Η υποβρύχια αρχαιολογία, ως επιστημονικός κλάδος, γεννήθηκε ακριβώς από την ανάγκη να εφαρμοστούν στον βυθό οι ίδιες αυστηρές μέθοδοι που ισχύουν στις ανασκαφές της ξηράς. Σήμερα, τηλεκατευθυνόμενα οχήματα και τρισδιάστατη χαρτογράφηση επιτρέπουν τη μελέτη ναυαγίων σε βάθη που κανένας δύτης δεν θα μπορούσε να φτάσει με ασφάλεια. Ωστόσο, η τεχνολογία δεν έλυσε όλα τα προβλήματα. Η λαθρανασκαφή παραμένει σοβαρή απειλή, ενώ η ανάσυρση ενός ευρήματος δεν είναι πάντα η καλύτερη επιλογή: ξύλα και μέταλλα που έμειναν αιώνες στο αλμυρό νερό μπορεί να καταστραφούν γρήγορα όταν εκτεθούν στον αέρα, αν δεν υποβληθούν σε δαπανηρή συντήρηση. Για τον λόγο αυτό, πολλοί ερευνητές υποστηρίζουν σήμερα ότι ορισμένα ναυάγια πρέπει να μελετώνται και να προστατεύονται εκεί όπου βρίσκονται.\n\nΠοιο από τα παρακάτω εκφράζει καλύτερα την κύρια ιδέα του κειμένου;",
+     "o": [
+      "Η Μεσόγειος κρύβει λιγότερα ναυάγια από όσα πίστευαν παλαιότερα.",
+      "Όλα τα ναυάγια πρέπει να ανασύρονται στην επιφάνεια το συντομότερο.",
+      "Ο κλάδος έγινε επιστήμη, αλλά η προστασία των ναυαγίων παραμένει δύσκολη.",
+      "Η τεχνολογία έλυσε οριστικά όλα τα προβλήματα της υποβρύχιας έρευνας.",
+      "Οι σφουγγαράδες είναι οι σημαντικότεροι αρχαιολόγοι της Μεσογείου."
+     ],
+     "a": 2,
+     "e": "Metin, rastlantısal buluntulardan bilimsel bir disipline geçişi anlatır, ardından 'Ωστόσο' ile teknolojinin her sorunu çözmediğini, kaçak kazı ve koruma güçlüğünün sürdüğünü vurgular. Doğru seçenek bu iki bölümü birlikte kapsar. 'teknoloji tüm sorunları kesin olarak çözdü' metinle doğrudan çelişir. 'Bütün batıklar en kısa sürede çıkarılmalı' son cümlenin tersidir. Sünger avcıları yalnızca bir ayrıntıdır; batık sayısı hakkında bir karşılaştırma yapılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Οι διάλεκτοι της ελληνικής, όπως τα κρητικά, τα κυπριακά ή τα ποντιακά, αντιμετωπίζονταν για πολύ καιρό ως «παραφθαρμένες» μορφές της γλώσσας. Στο σχολείο οι μαθητές συχνά διορθώνονταν όταν χρησιμοποιούσαν διαλεκτικές λέξεις ή προφορά, και πολλοί γονείς απέφευγαν να μιλούν τη διάλεκτο στα παιδιά τους, φοβούμενοι ότι θα τα εμπόδιζε να προοδεύσουν. Οι γλωσσολόγοι, ωστόσο, τονίζουν ότι καμία διάλεκτος δεν είναι γλωσσικά κατώτερη από την κοινή νεοελληνική· η κοινή γλώσσα είναι απλώς η ποικιλία που επικράτησε για ιστορικούς και πολιτικούς λόγους. Τα τελευταία χρόνια παρατηρείται μια αναζωπύρωση του ενδιαφέροντος: νέοι μουσικοί γράφουν τραγούδια σε διάλεκτο, ενώ στα μέσα κοινωνικής δικτύωσης κυκλοφορούν βίντεο που εξηγούν τοπικές λέξεις. Το αν αυτή η τάση αρκεί για να εξασφαλίσει τη μετάδοση των διαλέκτων στις επόμενες γενιές μένει να φανεί, αφού η καθημερινή χρήση τους στο σπίτι συνεχίζει να μειώνεται.\n\nΣύμφωνα με το κείμενο, πολλοί γονείς απέφευγαν να μιλούν τη διάλεκτο στα παιδιά τους, επειδή ----.",
+     "o": [
+      "οι γλωσσολόγοι τούς το είχαν συστήσει",
+      "δεν τη γνώριζαν οι ίδιοι αρκετά καλά",
+      "το σχολείο το είχε απαγορεύσει με νόμο",
+      "τα παιδιά προτιμούσαν τα ξένα τραγούδια",
+      "φοβούνταν ότι θα δυσκόλευε την πρόοδό τους"
+     ],
+     "a": 4,
+     "e": "Metnin ikinci cümlesi ebeveynlerin, lehçenin çocuklarının ilerlemesini engelleyeceğinden korktuklarını söyler (φοβούμενοι ότι θα τα εμπόδιζε να προοδεύσουν); doğru seçenek bunu eş anlamlı ifadelerle verir. Okulda düzeltme yapıldığı söylenir ama bir yasak ya da yasa anılmaz. Dilbilimciler tam tersine lehçelerin aşağı olmadığını vurgular. Ebeveynlerin lehçeyi bilmemesi ve yabancı şarkılar metinde geçmez.",
+     "l": 1
+    },
+    {
+     "q": "Οι διάλεκτοι της ελληνικής, όπως τα κρητικά, τα κυπριακά ή τα ποντιακά, αντιμετωπίζονταν για πολύ καιρό ως «παραφθαρμένες» μορφές της γλώσσας. Στο σχολείο οι μαθητές συχνά διορθώνονταν όταν χρησιμοποιούσαν διαλεκτικές λέξεις ή προφορά, και πολλοί γονείς απέφευγαν να μιλούν τη διάλεκτο στα παιδιά τους, φοβούμενοι ότι θα τα εμπόδιζε να προοδεύσουν. Οι γλωσσολόγοι, ωστόσο, τονίζουν ότι καμία διάλεκτος δεν είναι γλωσσικά κατώτερη από την κοινή νεοελληνική· η κοινή γλώσσα είναι απλώς η ποικιλία που επικράτησε για ιστορικούς και πολιτικούς λόγους. Τα τελευταία χρόνια παρατηρείται μια αναζωπύρωση του ενδιαφέροντος: νέοι μουσικοί γράφουν τραγούδια σε διάλεκτο, ενώ στα μέσα κοινωνικής δικτύωσης κυκλοφορούν βίντεο που εξηγούν τοπικές λέξεις. Το αν αυτή η τάση αρκεί για να εξασφαλίσει τη μετάδοση των διαλέκτων στις επόμενες γενιές μένει να φανεί, αφού η καθημερινή χρήση τους στο σπίτι συνεχίζει να μειώνεται.\n\nΗ στάση του συγγραφέα για το μέλλον των διαλέκτων μπορεί να χαρακτηριστεί ως ----.",
+     "o": [
+      "επιφυλακτική",
+      "αδιάφορη",
+      "απόλυτα απαισιόδοξη",
+      "εχθρική",
+      "ενθουσιώδης"
+     ],
+     "a": 0,
+     "e": "Son cümle ilginin yeniden canlanmasının lehçelerin aktarımını güvenceye almaya yetip yetmeyeceğinin 'μένει να φανεί' (henüz belli değil) olduğunu, çünkü evde kullanımın azalmaya devam ettiğini söyler. Bu, ne coşkulu ne de tamamen umutsuz, temkinli (επιφυλακτική) bir tutumdur. 'Ενθουσιώδης' yalnız müzisyenler ve videolar kısmına dayanır; 'απόλυτα απαισιόδοξη' ise belirsizliği kesin bir karamsarlığa çevirir. Yazar konuyla ilgilidir ve düşmanca değildir.",
+     "l": 3
+    },
+    {
+     "q": "Οι διάλεκτοι της ελληνικής, όπως τα κρητικά, τα κυπριακά ή τα ποντιακά, αντιμετωπίζονταν για πολύ καιρό ως «παραφθαρμένες» μορφές της γλώσσας. Στο σχολείο οι μαθητές συχνά διορθώνονταν όταν χρησιμοποιούσαν διαλεκτικές λέξεις ή προφορά, και πολλοί γονείς απέφευγαν να μιλούν τη διάλεκτο στα παιδιά τους, φοβούμενοι ότι θα τα εμπόδιζε να προοδεύσουν. Οι γλωσσολόγοι, ωστόσο, τονίζουν ότι καμία διάλεκτος δεν είναι γλωσσικά κατώτερη από την κοινή νεοελληνική· η κοινή γλώσσα είναι απλώς η ποικιλία που επικράτησε για ιστορικούς και πολιτικούς λόγους. Τα τελευταία χρόνια παρατηρείται μια αναζωπύρωση του ενδιαφέροντος: νέοι μουσικοί γράφουν τραγούδια σε διάλεκτο, ενώ στα μέσα κοινωνικής δικτύωσης κυκλοφορούν βίντεο που εξηγούν τοπικές λέξεις. Το αν αυτή η τάση αρκεί για να εξασφαλίσει τη μετάδοση των διαλέκτων στις επόμενες γενιές μένει να φανεί, αφού η καθημερινή χρήση τους στο σπίτι συνεχίζει να μειώνεται.\n\nΣύμφωνα με τους γλωσσολόγους που αναφέρονται στο κείμενο, η κοινή νεοελληνική ----.",
+     "o": [
+      "είναι μια παραφθαρμένη μορφή της αρχαίας",
+      "κινδυνεύει να εξαφανιστεί μέσα στα επόμενα χρόνια",
+      "προέρχεται αποκλειστικά από τα κρητικά",
+      "είναι γραμματικά πλουσιότερη από τις διαλέκτους",
+      "επικράτησε για λόγους ιστορικούς και πολιτικούς"
+     ],
+     "a": 4,
+     "e": "Metne göre dilbilimciler hiçbir lehçenin ortak Yeni Yunancadan dil bakımından aşağı olmadığını ve ortak dilin yalnızca tarihsel ve siyasal nedenlerle üstün gelen çeşit olduğunu vurgular. 'dil bilgisi bakımından daha zengin' bu eşitlik görüşüyle çelişir. 'yalnızca Giritçeden türedi' ve 'yok olma tehlikesi' metinde yoktur; tehlike lehçeler için söz konusudur. 'bozulmuş biçim' nitelemesi eskiden lehçeler için kullanılmıştır, ortak dil için değil.",
+     "l": 2
+    },
+    {
+     "q": "Τις καλοκαιρινές νύχτες, το κέντρο μιας μεγάλης πόλης μπορεί να είναι αρκετούς βαθμούς θερμότερο από τα γειτονικά προάστια. Το φαινόμενο, γνωστό ως «αστική θερμική νησίδα», οφείλεται κυρίως στα υλικά που καλύπτουν την πόλη: η άσφαλτος και το σκυρόδεμα απορροφούν τη θερμότητα κατά τη διάρκεια της ημέρας και την αποδίδουν σιγά σιγά τη νύχτα. Η έλλειψη πρασίνου επιδεινώνει την κατάσταση, αφού τα δέντρα δροσίζουν τον αέρα μέσω της σκιάς και της εξάτμισης. Οι συνέπειες δεν είναι μόνο θέμα άνεσης. Κατά τη διάρκεια καυσώνων, οι υψηλές νυχτερινές θερμοκρασίες δεν επιτρέπουν στον οργανισμό να ανακάμψει, με αποτέλεσμα να αυξάνονται οι εισαγωγές ηλικιωμένων στα νοσοκομεία. Λύσεις όπως οι «πράσινες» στέγες και οι ανοιχτόχρωμες επιφάνειες έχουν δοκιμαστεί με επιτυχία, αλλά η εφαρμογή τους σε μεγάλη κλίμακα απαιτεί χρόνο και χρήματα.\n\nΣτο κείμενο, η λέξη «αποδίδουν» είναι σημασιολογικά πλησιέστερη στη λέξη ----.",
+     "o": [
+      "αποδεικνύουν",
+      "κερδίζουν",
+      "απελευθερώνουν",
+      "μεταφράζουν",
+      "αποκρύπτουν"
+     ],
+     "a": 2,
+     "e": "Cümlede asfalt ve betonun gündüz ısıyı emdiği, geceleyse yavaş yavaş 'αποδίδουν' ettiği söylenir; emme ile karşıtlık kurulduğu için anlam 'geri vermek, salmak'tır: απελευθερώνουν. αποδίδω çok anlamlı bir fiildir ve 'çevirmek' (μεταφράζω) ya da 'kazanç getirmek' anlamlarında da kullanılır; bu seçenekler bağlamı göz ardı eden çok anlamlılık tuzaklarıdır. αποδεικνύω 'kanıtlamak', αποκρύπτω 'gizlemek' demektir.",
+     "l": 2
+    },
+    {
+     "q": "Τις καλοκαιρινές νύχτες, το κέντρο μιας μεγάλης πόλης μπορεί να είναι αρκετούς βαθμούς θερμότερο από τα γειτονικά προάστια. Το φαινόμενο, γνωστό ως «αστική θερμική νησίδα», οφείλεται κυρίως στα υλικά που καλύπτουν την πόλη: η άσφαλτος και το σκυρόδεμα απορροφούν τη θερμότητα κατά τη διάρκεια της ημέρας και την αποδίδουν σιγά σιγά τη νύχτα. Η έλλειψη πρασίνου επιδεινώνει την κατάσταση, αφού τα δέντρα δροσίζουν τον αέρα μέσω της σκιάς και της εξάτμισης. Οι συνέπειες δεν είναι μόνο θέμα άνεσης. Κατά τη διάρκεια καυσώνων, οι υψηλές νυχτερινές θερμοκρασίες δεν επιτρέπουν στον οργανισμό να ανακάμψει, με αποτέλεσμα να αυξάνονται οι εισαγωγές ηλικιωμένων στα νοσοκομεία. Λύσεις όπως οι «πράσινες» στέγες και οι ανοιχτόχρωμες επιφάνειες έχουν δοκιμαστεί με επιτυχία, αλλά η εφαρμογή τους σε μεγάλη κλίμακα απαιτεί χρόνο και χρήματα.\n\nΑπό το κείμενο συνάγεται ότι ----.",
+     "o": [
+      "τα δέντρα συμβάλλουν στην αύξηση της θερμοκρασίας του αστικού αέρα",
+      "η εφαρμογή των λύσεων σε όλη την πόλη είναι εύκολη και σχεδόν ανέξοδη",
+      "τα προάστια είναι θερμότερα από το κέντρο τη νύχτα",
+      "οι ζεστές νύχτες είναι ιδιαίτερα επικίνδυνες για τους ηλικιωμένους",
+      "οι «πράσινες» στέγες δεν έχουν δοκιμαστεί ακόμα σε καμία πόλη του κόσμου"
+     ],
+     "a": 3,
+     "e": "Metin, sıcak hava dalgalarında yüksek gece sıcaklıklarının vücudun toparlanmasına izin vermediğini ve bu yüzden yaşlıların hastaneye yatışlarının arttığını söyler; buradan sıcak gecelerin yaşlılar için özellikle tehlikeli olduğu çıkarılır. Banliyölerin merkezden sıcak olması metnin tersidir. Ağaçlar havayı serinletir, ısıtmaz. Yeşil çatılar başarıyla denenmiştir; geniş ölçekte uygulama ise zaman ve para ister, kolay ve ucuz değildir.",
      "l": 3
     }
    ]

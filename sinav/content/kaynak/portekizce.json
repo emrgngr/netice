@@ -841,6 +841,578 @@
      "a": 4,
      "e": "Geçmişteki alışkanlık pretérito imperfeito ile verilir: corria. 'corri' tek seferlik tamamlanmış olaydır.",
      "l": 1
+    },
+    {
+     "q": "Nós ---- turcos, mas moramos em Portugal há cinco anos.",
+     "o": [
+      "temos",
+      "somos",
+      "são",
+      "estamos",
+      "há"
+     ],
+     "a": 1,
+     "e": "Milliyet kalıcı bir kimlik özelliğidir ve ser fiiliyle söylenir; özne nós olduğu için çekim somos'tur: 'Türk'üz ama beş yıldır Portekiz'de yaşıyoruz.' estamos geçici durum ya da yer bildirir, milliyet için kullanılmaz. são ser fiilinin 3. çoğul (eles/vocês) biçimidir, nós öznesiyle uyuşmaz. temos 'sahibiz', há ise 'var' anlamı verir; ikisi de kimlik bildiremez.",
+     "l": 1
+    },
+    {
+     "q": "Eu ---- muito cansado depois do trabalho de hoje.",
+     "o": [
+      "tenho",
+      "estou",
+      "é",
+      "há",
+      "sou"
+     ],
+     "a": 1,
+     "e": "Yorgunluk geçici bir durumdur; geçici durumlar estar ile anlatılır: 'Bugünkü işten sonra çok yorgunum.' sou (ser) kalıcı özellik bildirir; 'Eu sou cansado' doğal değildir. tenho 'sahibim' demektir; Portekizcede yorgunluk ter ile kurulmaz (ter fome, ter sono gibi kalıplarla karıştırılmamalı). é 3. tekil çekimdir, eu öznesine uymaz. Kural: ser kimlik ve kalıcı nitelik, estar anlık durum.",
+     "l": 1
+    },
+    {
+     "q": "A reunião de amanhã ---- na sala 12, no segundo andar.",
+     "o": [
+      "está",
+      "tem",
+      "estão",
+      "há",
+      "é"
+     ],
+     "a": 4,
+     "e": "Toplantı, konser, parti gibi OLAYLARIN gerçekleştiği yer ser ile söylenir: A reunião é na sala 12 'Toplantı 12 numaralı salonda (yapılacak)'. Nesnelerin ve kişilerin bulunduğu yer ise estar ile söylenir (O livro está na mesa). Bu yüzden estar kuralını ezberleyen aday está'yı seçer; tuzak budur. estão çoğuldur, tem 'sahip' anlamı verir, há ise 'var' demektir ve özneyle kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "— Que horas são? — ---- três e meia.",
+     "o": [
+      "São",
+      "É",
+      "Têm",
+      "Estão",
+      "Há"
+     ],
+     "a": 0,
+     "e": "Saat ser ile söylenir ve saatin sayısına uyar: yalnız 'É uma hora', 'É meio-dia', 'É meia-noite' tekildir; ikiden itibaren çoğul kullanılır: São três e meia 'Saat üç buçuk'. É tekil olduğundan burada yanlıştır. Estão estar fiilidir, saat bildirmez. Há 'var' ya da '... önce', Têm 'sahipler' demektir. Kural: saat → ser, 1'den büyük saatlerde são.",
+     "l": 1
+    },
+    {
+     "q": "Ele saiu ---- escritório às seis da tarde.",
+     "o": [
+      "do",
+      "dos",
+      "da",
+      "no",
+      "ao"
+     ],
+     "a": 0,
+     "e": "sair fiili 'bir yerden çıkmak' anlamında de edatını ister; escritório eril tekil isimdir, de + o = do olur: 'Akşam altıda bürodan çıktı.' da dişil isim içindir (da casa). no 'içinde' (em + o) anlamı verir, çıkış yönünü göstermez. ao 'e doğru' (a + o) demektir. dos çoğuldur. Edat-artikel birleşmesinde hem edatı (de) hem ismin cinsiyet ve sayısını kontrol edin.",
+     "l": 1
+    },
+    {
+     "q": "Os documentos estão ---- gavetas da secretária.",
+     "o": [
+      "em as",
+      "nos",
+      "nas",
+      "às",
+      "das"
+     ],
+     "a": 2,
+     "e": "Bir şeyin içinde bulunma em edatıyla anlatılır; gavetas (çekmeceler) dişil çoğuldur, em + as = nas olur: 'Belgeler masanın çekmecelerinde.' nos eril çoğul isimler içindir. das 'çekmecelerden' anlamı verir, yer bildirmez. às yön bildiren a + as birleşmesidir. 'em as' biçimi ise yazıda birleşmeden bırakılamaz; Portekizcede em + artikel her zaman no/na/nos/nas olur.",
+     "l": 2
+    },
+    {
+     "q": "Chegamos ---- Lisboa às oito da manhã.",
+     "o": [
+      "há",
+      "a",
+      "ao",
+      "na",
+      "à"
+     ],
+     "a": 1,
+     "e": "Standart dilde chegar fiili yön için a edatını ister. Lisboa, Portugal gibi şehir adlarının çoğu artikel almaz, bu yüzden birleşme olmaz ve yalnız a yazılır: 'Sabah sekizde Lizbon'a vardık.' à (a + a) ancak artikel alan dişil isimlerde kullanılır (chegar à Turquia, à praia). ao eril artikellidir (ao Brasil). na yer bildirir. há ise haver fiilidir, edat değildir; a ile karıştırılmaması gerekir.",
+     "l": 3
+    },
+    {
+     "q": "Eles moram ---- apartamento pequeno perto da universidade.",
+     "o": [
+      "numa",
+      "num",
+      "nuns",
+      "dum",
+      "ao"
+     ],
+     "a": 1,
+     "e": "em edatı belirsiz artikelle de birleşebilir: em + um = num, em + uma = numa. apartamento eril tekil olduğu için num kullanılır: 'Üniversiteye yakın küçük bir dairede oturuyorlar.' numa dişil isimler içindir. dum (de + um) 'bir ... -den' anlamı verir. nuns çoğuldur. ao yön bildirir; morar fiili bulunulan yer için em ister. Brezilya'da 'em um' yazımı da yaygındır.",
+     "l": 2
+    },
+    {
+     "q": "Vi a Maria ontem na rua, mas não ---- cumprimentei.",
+     "o": [
+      "ela",
+      "lhe",
+      "la",
+      "o",
+      "a"
+     ],
+     "a": 4,
+     "e": "cumprimentar 'selamlamak' fiili doğrudan nesne alır (cumprimentar alguém); dişil tekil doğrudan nesne zamiri a'dır: 'Maria'yı dün sokakta gördüm ama onu selamlamadım.' lhe dolaylı nesnedir (a alguém), bu fiille kullanılmaz. o eril nesne içindir. ela özne zamiridir; nesne yerinde kullanımı konuşma diline özgüdür. la biçimi yalnız -r, -s, -z ile biten fiil biçimlerinden sonra görülür (cumprimentá-la).",
+     "l": 3
+    },
+    {
+     "q": "'Dei o livro ao Pedro.' cümlesinde 'ao Pedro' öğesi zamirle değiştirildiğinde doğru biçim hangisidir?",
+     "o": [
+      "Dei-me o livro.",
+      "Dei-lhe o livro.",
+      "Dei-a o livro.",
+      "Dei-ele o livro.",
+      "Dei-o o livro."
+     ],
+     "a": 1,
+     "e": "ao Pedro 'Pedro'ya' anlamında dolaylı nesnedir (dar algo a alguém); dolaylı nesne zamiri lhe'dir: Dei-lhe o livro 'Ona kitabı verdim.' -o ve -a doğrudan nesne zamirleridir; bu cümlede doğrudan nesne zaten o livro olduğundan anlamsız olur. ele özne zamiridir, kısa biçimle fiile bağlanmaz. -me 'bana' demektir ve kişiyi değiştirir. Brezilya'da zamir fiilden önce gelir: Lhe dei o livro / Dei o livro para ele.",
+     "l": 2
+    },
+    {
+     "q": "Esta é a Ana. O carro ---- é aquele azul.",
+     "o": [
+      "sua dela",
+      "dele",
+      "dela",
+      "seus",
+      "delas"
+     ],
+     "a": 2,
+     "e": "Sahip dişil tekil bir kişi (Ana) olduğundan de + ela = dela kullanılır: 'Bu Ana. Onun arabası şu mavi olan.' dele eril sahip için (o carro do Pedro → dele) kullanılır. delas çoğul dişil sahiptir. 'sua dela' gibi iki iyelik birlikte kullanılmaz. seus çoğuldur ve carro tekil olduğu için uymaz. Kural: dele/dela/deles/delas sahibe, seu/sua ise sahip olunan isme uyar.",
+     "l": 1
+    },
+    {
+     "q": "Lembra-se ---- dia em que nos conhecemos?",
+     "o": [
+      "àquele",
+      "naquele",
+      "aquele",
+      "daquela",
+      "daquele"
+     ],
+     "a": 4,
+     "e": "lembrar-se fiili de edatıyla kullanılır (lembrar-se de algo); de + aquele = daquele: 'Tanıştığımız o günü hatırlıyor musunuz?' naquele em + aquele'dir ve 'o günde' anlamı verir. aquele edatsız kalır, fiilin istediği de eksik olur. àquele a + aquele birleşmesidir. daquela dişildir; dia ise -a ile bitmesine rağmen eril bir isimdir (o dia). Edat ve cinsiyet birlikte kontrol edilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Quando eu ---- a notícia, liguei logo para a minha mãe.",
+     "o": [
+      "soubesse",
+      "soube",
+      "saber",
+      "sabi",
+      "sabia"
+     ],
+     "a": 1,
+     "e": "saber fiili pretérito perfeito'da 'öğrenmek, haberini almak' anlamı kazanır; eu çekimi düzensizdir: soube. 'Haberi öğrenince hemen anneme telefon ettim.' sabia (imperfeito) 'biliyordum' demektir ve süreç bildirir; ani öğrenme anına uymaz. saber futuro do subjuntivo'dur ve geleceğe ilişkin quando cümlesinde kullanılır, burada ana fiil geçmiştedir. sabi diye bir biçim yoktur. soubesse ise dilek kipidir.",
+     "l": 2
+    },
+    {
+     "q": "Antigamente as pessoas ---- cartas à mão.",
+     "o": [
+      "escrevem",
+      "escreverão",
+      "escrevido",
+      "escreviam",
+      "escrevam"
+     ],
+     "a": 3,
+     "e": "antigamente 'eskiden' zarfı geçmişteki alışkanlığı anlatır; alışkanlık pretérito imperfeito ile verilir: escreviam 'Eskiden insanlar mektupları elle yazardı.' escrevem şimdiki zamandır ve 'eskiden' ile çelişir. escreverão gelecek zamandır. escrevam present do subjuntivo'dur, bu cümlede kip gerektiren bir öğe yoktur. escrevido yanlış bir ortaçtır; escrever'in ortacı düzensizdir: escrito.",
+     "l": 1
+    },
+    {
+     "q": "Ontem ela ---- o carro do pai para a escola.",
+     "o": [
+      "trouxe",
+      "trazeu",
+      "trouxou",
+      "trazerá",
+      "traz"
+     ],
+     "a": 0,
+     "e": "trazer 'getirmek' düzensiz bir fiildir; pretérito perfeito 3. tekil biçimi trouxe'dir (eu trouxe, ele trouxe, nós trouxemos): 'Dün babasının arabasını okula getirdi.' trazeu ve trouxou düzenli fiil eklerinin yanlışlıkla eklendiği uydurma biçimlerdir. trazerá da yanlıştır; gelecek zamanı trará olur ve ontem ile çelişir. traz şimdiki zamandır. ontem zarfı bitmiş eylem ister.",
+     "l": 2
+    },
+    {
+     "q": "Vocês ---- em Coimbra no verão passado?",
+     "o": [
+      "estão",
+      "esteveram",
+      "estivessem",
+      "estiveram",
+      "estiveste"
+     ],
+     "a": 3,
+     "e": "no verão passado 'geçen yaz' belirli ve bitmiş bir zaman dilimidir; estar fiilinin pretérito perfeito'su düzensizdir ve vocês (3. çoğul çekim) için estiveram olur: 'Geçen yaz Coimbra'da bulundunuz mu?' estiveste tu çekimidir. esteveram yanlış yazılmış bir biçimdir. estão şimdiki zamandır. estivessem dilek kipidir ve bağımsız soru cümlesinde kullanılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Quando chegamos ao cinema, o filme já ---- .",
+     "o": [
+      "tem começado",
+      "começa",
+      "começará",
+      "começaria",
+      "tinha começado"
+     ],
+     "a": 4,
+     "e": "Geçmişteki bir andan (sinemaya vardığımız an) DAHA ÖNCE tamamlanmış eylem mais-que-perfeito composto ile anlatılır: ter (imperfeito) + ortaç → tinha começado 'Sinemaya vardığımızda film çoktan başlamıştı.' tem começado Portekizcede 'son zamanlarda tekrar tekrar başlıyor' gibi süregelen bir anlam taşır, İngilizcedeki present perfect değildir. começa ve começará zaman uyumunu bozar; começaria koşul anlamı verir.",
+     "l": 3
+    },
+    {
+     "q": "Não posso falar agora, estou ---- o jantar.",
+     "o": [
+      "faço",
+      "fazido",
+      "fazendo",
+      "fiz",
+      "feito"
+     ],
+     "a": 2,
+     "e": "Şu anda süren eylem Brezilya'da estar + gerúndio (estou fazendo), Portekiz'de estar a + mastar (estou a fazer) ile anlatılır: 'Şimdi konuşamam, akşam yemeğini hazırlıyorum.' feito fazer'in ortacıdır ve edilgen ya da birleşik zaman kurar. fazido diye bir biçim yoktur. fiz geçmiş zamandır, faço şimdiki zamandır; ikisi de estou'dan sonra çekimli olarak gelemez.",
+     "l": 1
+    },
+    {
+     "q": "No próximo ano, nós ---- uma casa nova no campo.",
+     "o": [
+      "fazeremos",
+      "faremos",
+      "fizéssemos",
+      "fizemos",
+      "fazíamos"
+     ],
+     "a": 1,
+     "e": "no próximo ano 'gelecek yıl' geleceği gösterir. fazer gelecek zamanda düzensizdir: kök far- olur (farei, farás, fará, faremos): 'Gelecek yıl kırsalda yeni bir ev yapacağız.' fazeremos mastara düzenli ek getirilerek uydurulmuş yanlış bir biçimdir. fizemos geçmiş zaman, fazíamos geçmişte alışkanlık bildirir. fizéssemos imperfeito do subjuntivo'dur ve se gibi bir öğe gerektirir. dizer (direi) ve trazer (trarei) de aynı şekilde kısalır.",
+     "l": 2
+    },
+    {
+     "q": "Ele disse que ---- no dia seguinte, mas não apareceu.",
+     "o": [
+      "vem",
+      "vinda",
+      "viria",
+      "venha",
+      "vier"
+     ],
+     "a": 2,
+     "e": "Geçmişteki bir sözün içinde gelecek anlamı, dolaylı anlatımda condicional ile verilir (futuro → futuro do pretérito): Ele disse: 'Virei amanhã' → Ele disse que viria no dia seguinte. 'Ertesi gün geleceğini söyledi ama gelmedi.' venha present do subjuntivo'dur, dizer que bildirme fiili olarak indicativo ister. vinda bir isim ya da ortaçtır. vier futuro do subjuntivo'dur, que'den sonra kullanılmaz. vem şimdiki zamandır ve zaman uyumunu bozar.",
+     "l": 3
+    },
+    {
+     "q": "Quero que tu ---- comigo ao médico amanhã.",
+     "o": [
+      "fores",
+      "foste",
+      "vás",
+      "vais",
+      "ir"
+     ],
+     "a": 2,
+     "e": "querer que (istek) yan cümlede present do subjuntivo ister; ir fiilinin tu çekimi düzensizdir: que tu vás 'Yarın benimle doktora gitmeni istiyorum.' vais bildirme kipidir (tu vais), istek fiilinden sonra kullanılmaz. fores futuro do subjuntivo'dur ve quando/se gibi zaman-şart bağlaçlarından sonra gelir. ir mastardır; özne değiştiği için que + çekimli fiil gerekir. foste geçmiş zamandır ve amanhã ile çelişir.",
+     "l": 3
+    },
+    {
+     "q": "Fico feliz que vocês ---- gostado do presente.",
+     "o": [
+      "tenham",
+      "teriam",
+      "tiveram",
+      "têm",
+      "terão"
+     ],
+     "a": 0,
+     "e": "Duygu bildiren ifadelerden (ficar feliz que, lamentar que) sonra subjuntivo gelir. Zaten gerçekleşmiş bir eylem söz konusu olduğundan pretérito perfeito do subjuntivo kullanılır: ter (present do subjuntivo) + ortaç → tenham gostado 'Hediyeyi beğenmenize sevindim.' têm ve tiveram bildirme kipidir. teriam gostado 'beğenirdiniz' anlamında koşul bildirir. terão gostado 'beğenmiş olacaksınız' gelecek bitmiş zamandır.",
+     "l": 3
+    },
+    {
+     "q": "Embora ---- muito frio, fomos à praia.",
+     "o": [
+      "faz",
+      "fizer",
+      "fazia",
+      "fizesse",
+      "fará"
+     ],
+     "a": 3,
+     "e": "embora '-e rağmen' her zaman subjuntivo ister. Ana cümle geçmişte olduğundan (fomos) yan cümlede imperfeito do subjuntivo kullanılır: Embora fizesse muito frio 'Hava çok soğuk olmasına rağmen plaja gittik.' fazia bildirme kipidir; embora ile kullanılmaz (aynı anlamı mastarla vermek için apesar de fazer frio denir). faz ve fará zaman uyumunu da bozar. fizer futuro do subjuntivo'dur, embora ile gelmez.",
+     "l": 2
+    },
+    {
+     "q": "Fale mais devagar para que todos ----.",
+     "o": [
+      "entendem",
+      "entendam",
+      "entendiam",
+      "entenderam",
+      "entenderão"
+     ],
+     "a": 1,
+     "e": "para que 'sın diye, -mesi için' amaç bağlacıdır ve her zaman subjuntivo ister; ana cümle emir/şimdiki zamanda olduğu için present do subjuntivo gelir: para que todos entendam 'Herkes anlasın diye daha yavaş konuşun.' entendem, entenderam, entendiam ve entenderão bildirme kipinin farklı zamanlarıdır; amaç bağlacından sonra kullanılamaz. Aynı anlam çekimli mastarla da verilebilir: para todos entenderem.",
+     "l": 2
+    },
+    {
+     "q": "Vamos sair agora, antes que ---- a chover.",
+     "o": [
+      "começará",
+      "começou",
+      "começasse",
+      "começa",
+      "comece"
+     ],
+     "a": 4,
+     "e": "antes que 'den önce' bağlacı subjuntivo ister; ana cümle şimdiki/gelecek anlamda olduğu için present do subjuntivo seçilir: antes que comece a chover 'Yağmur başlamadan önce şimdi çıkalım.' começa ve começará bildirme kipidir. começou geçmişte olmuş bir olayı anlatır. começasse imperfeito do subjuntivo'dur ve geçmişteki bir ana cümleyle uyuşur (Saímos antes que começasse a chover). Not: antes de + mastar da kullanılabilir.",
+     "l": 2
+    },
+    {
+     "q": "Quando vocês ---- a Portugal, visitem o Porto.",
+     "o": [
+      "virem",
+      "vêm",
+      "vierem",
+      "vieram",
+      "viriam"
+     ],
+     "a": 2,
+     "e": "Gelecekte gerçekleşecek bir zaman bildiren quando'dan sonra futuro do subjuntivo kullanılır. vir 'gelmek' fiilinin bu kipteki 3. çoğulu vierem'dir: 'Portekiz'e geldiğinizde Porto'yu ziyaret edin.' En güçlü tuzak virem'dir: bu biçim ver 'görmek' fiilinin futuro do subjuntivo'sudur (quando virem = gördüğünüzde). vêm şimdiki zaman, vieram geçmiş zaman, viriam ise koşul kipidir.",
+     "l": 3
+    },
+    {
+     "q": "Se você ----, ligue-me amanhã de manhã.",
+     "o": [
+      "poder",
+      "pôde",
+      "pudesse",
+      "puder",
+      "pode"
+     ],
+     "a": 3,
+     "e": "Gelecekle ilgili gerçek şart se + futuro do subjuntivo ile kurulur. poder düzensizdir, futuro do subjuntivo kökü pud- olur: se você puder 'Yapabilirseniz (fırsatınız olursa) yarın sabah beni arayın.' poder mastar biçimidir; düzenli fiillerde mastar ile futuro do subjuntivo aynı görünür ama poder'de görünmez. pode şimdiki zaman, pôde geçmiş zamandır. pudesse gerçek dışı şart kurar ve emir kipindeki ana cümleyle uyuşmaz.",
+     "l": 2
+    },
+    {
+     "q": "O professor pediu para os alunos ---- os livros na sexta-feira.",
+     "o": [
+      "trazem",
+      "trazendo",
+      "trazerem",
+      "trouxeram",
+      "trarem"
+     ],
+     "a": 2,
+     "e": "para + özne + mastar yapısında mastar kendi öznesine göre çekimlenebilir (infinitivo pessoal): para os alunos trazerem 'Öğretmen öğrencilerden kitapları cuma günü getirmelerini istedi.' Çekimli mastar mastara kişi eki eklenerek kurulur ve düzensiz fiillerde bile kök değişmez: trazer → trazerem. trarem, gelecek zamanın kısalan kökü (trar-) ile karıştırılarak uydurulmuştur. trazem ve trouxeram bildirme kipidir; trazendo ulaçtır.",
+     "l": 3
+    },
+    {
+     "q": "É preciso tu ---- mais cedo amanhã.",
+     "o": [
+      "acordarás",
+      "acorda",
+      "acordas",
+      "acordares",
+      "acordaste"
+     ],
+     "a": 3,
+     "e": "É preciso, é melhor, é importante gibi kişisiz ifadelerden sonra özne belirtiliyorsa çekimli mastar kullanılabilir: é preciso tu acordares 'Yarın daha erken uyanman gerekiyor.' tu için mastara -es eki gelir. acordas ve acorda şimdiki zamandır, acordaste geçmiş zamandır, acordarás ise gelecek zamandır; bu yapıda çekimli fiil kullanılacaksa 'é preciso que tu acordes' (subjuntivo) denmesi gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Por favor, não ---- isso de novo! (você)",
+     "o": [
+      "faça",
+      "fazer",
+      "fez",
+      "faz",
+      "fazes"
+     ],
+     "a": 0,
+     "e": "Olumsuz emir kipi present do subjuntivo biçimleriyle kurulur; você için 3. tekil biçim kullanılır: não faça 'Lütfen bunu bir daha yapma(yın)!' faz bildirme kipinin 3. tekilidir (Brezilya konuşma dilinde olumlu emir olarak duyulur, ama olumsuz emirde standart değildir). fazes tu'nun bildirme kipidir. fez geçmiş zamandır. fazer mastardır; yazılı talimatlarda 'Não fazer' görülse de você'ye hitap eden cümlede çekim gerekir.",
+     "l": 1
+    },
+    {
+     "q": "Crianças, ---- já para casa, que vai chover!",
+     "o": [
+      "venhamos",
+      "virão",
+      "vêm",
+      "venham",
+      "vinham"
+     ],
+     "a": 3,
+     "e": "Birden fazla kişiye (vocês) emir verilirken present do subjuntivo'nun 3. çoğul biçimi kullanılır: vir → venham 'Çocuklar, hemen eve gelin, yağmur yağacak!' vêm bildirme kipidir ve 'geliyorlar' demektir. vinham geçmişte süreklilik bildirir. venhamos 'gelelim' anlamında nós emridir. virão 'gelecekler' gelecek zaman bildirir ve emir anlamı taşımaz.",
+     "l": 2
+    },
+    {
+     "q": "---- casas e apartamentos nesta rua. (ilan metni)",
+     "o": [
+      "Vendem-se",
+      "Vende-lhes",
+      "Vendendo",
+      "Vende-a",
+      "Vendem-nos"
+     ],
+     "a": 0,
+     "e": "Edilgen se yapısında (se apassivador) fiil, Türkçedeki öznesi olan isimle uyum yapar: casas e apartamentos çoğul olduğundan Vendem-se 'Bu sokakta ev ve daireler satılır/satılıktır.' Standart dil bilgisinde tekil 'Vende-se casas' yanlış kabul edilir. Vende-lhes 'onlara satar', Vendem-nos 'bizi/bize satarlar' anlamı verir. Vendendo ulaçtır ve çekimli fiil yerine geçmez. Vende-a 'onu satar' demektir.",
+     "l": 3
+    },
+    {
+     "q": "O novo hospital ---- inaugurado no próximo mês.",
+     "o": [
+      "estava",
+      "é sido",
+      "será",
+      "seria",
+      "foi"
+     ],
+     "a": 2,
+     "e": "Edilgen yapı ser + ortaç ile kurulur ve zaman ser fiilinde gösterilir; no próximo mês 'gelecek ay' gelecek zaman ister: será inaugurado 'Yeni hastane gelecek ay açılacak.' foi geçmiş zamandır ve zaman zarfıyla çelişir. 'é sido' Portekizcede bulunmayan bir yapıdır. estava estar fiilidir; estar + ortaç bir durumu anlatır, eylemi değil. seria koşul bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Comprei este livro usado ---- dez euros.",
+     "o": [
+      "para",
+      "com",
+      "em",
+      "por",
+      "a"
+     ],
+     "a": 3,
+     "e": "Değiş tokuş ve fiyat bildirmek için por edatı kullanılır: comprar/vender algo por X 'Bu ikinci el kitabı on avroya aldım.' para amaç ve alıcı bildirir (um presente para a mãe). com araç ya da birliktelik anlatır. a ve em bu yapıda fiyat bildirmez. por ile para farkı sık sorulur: por = karşılığında, yoluyla, tarafından, sebebiyle; para = için, -e doğru, -e kadar (süre sonu).",
+     "l": 2
+    },
+    {
+     "q": "O ladrão entrou na casa ---- janela da cozinha.",
+     "o": [
+      "para a",
+      "pelo",
+      "pela",
+      "na",
+      "à"
+     ],
+     "a": 2,
+     "e": "Bir yerin içinden ya da üzerinden geçme por edatıyla anlatılır; janela dişil olduğundan por + a = pela: 'Hırsız eve mutfak penceresinden girdi.' pelo eril isimler içindir (pelo telhado). à yön bildirir, na bulunulan yeri gösterir; 'na janela' hırsızın pencerenin içinde durduğu anlamına gelir. para a 'pencereye doğru' demektir. Geçiş yolu bildiren por, Türkçedeki '-den' ekine denk gelir.",
+     "l": 1
+    },
+    {
+     "q": "Ela casou-se ---- um engenheiro alemão.",
+     "o": [
+      "com",
+      "a",
+      "de",
+      "em",
+      "por"
+     ],
+     "a": 0,
+     "e": "casar(-se) 'evlenmek' fiili birlikte olunan kişiyi com edatıyla alır: casar-se com alguém 'Alman bir mühendisle evlendi.' Türkçede '-le' ekiyle örtüştüğü için kolaydır, ama bazı adaylar İngilizce 'married to' etkisiyle a edatını seçer; bu yanlıştır. de 'den' anlamı, em 'de' anlamı verir; por ise 'tarafından, için' demektir. Benzer fiiller: sonhar com, encontrar-se com, falar com.",
+     "l": 1
+    },
+    {
+     "q": "Não confio ---- ele depois do que aconteceu.",
+     "o": [
+      "com ele",
+      "a ele",
+      "dele",
+      "nele",
+      "para ele"
+     ],
+     "a": 3,
+     "e": "confiar 'güvenmek' fiili em edatıyla kullanılır (confiar em alguém); em + ele birleşerek nele olur: 'Olanlardan sonra ona güvenmiyorum.' Türkçede 'ona' yönelme ekiyle söylendiği için adaylar a ele'yi seçer; bu tuzaktır. com ele 'onunla', dele 'onun / ondan', para ele 'onun için' demektir. em ile kullanılan diğer fiiller: pensar em, acreditar em, insistir em.",
+     "l": 2
+    },
+    {
+     "q": "O sucesso do projeto depende ---- esforço de todos.",
+     "o": [
+      "com o",
+      "do",
+      "pelo",
+      "ao",
+      "no"
+     ],
+     "a": 1,
+     "e": "depender 'bağlı olmak' fiili de edatı ister; esforço eril tekil olduğundan de + o = do olur: 'Projenin başarısı herkesin çabasına bağlıdır.' Türkçede '-e bağlı' dendiği için ao ya da no seçmek tipik bir aktarma hatasıdır. pelo 'çaba sayesinde/yoluyla' anlamı katar. com o 'çabayla' demektir. de alan diğer sık fiiller: gostar de, precisar de, lembrar-se de, esquecer-se de.",
+     "l": 2
+    },
+    {
+     "q": "Este exercício é ---- difícil de todos.",
+     "o": [
+      "o tanto",
+      "muito",
+      "tão",
+      "mais o",
+      "o mais"
+     ],
+     "a": 4,
+     "e": "Üstünlük derecesi (superlativo relativo) belirli artikel + mais + sıfat + de ile kurulur: o mais difícil de todos 'Bu alıştırma hepsinin en zorudur.' 'mais o' sıralaması yanlıştır; artikel önce gelir. 'o tanto' bir karşılaştırma yapısı değildir. muito difícil 'çok zor' anlamı verir, ama sonundaki 'de todos' ile uyuşmaz. tão ise eşitlik bildirir ve quanto/como ister.",
+     "l": 2
+    },
+    {
+     "q": "Nunca vi ---- pessoas na praça como hoje.",
+     "o": [
+      "tão",
+      "tantos",
+      "tanto",
+      "tanta",
+      "tantas"
+     ],
+     "a": 4,
+     "e": "Eşitlik ya da 'o kadar çok' anlamında isimle tanto kullanılır ve isimle cinsiyet-sayı uyumu yapar: pessoas dişil çoğul olduğundan tantas pessoas 'Meydanda hiç bugünkü kadar çok insan görmedim.' tantos eril çoğuldur. tanta tekildir. tão yalnız sıfat ve zarfla kullanılır (tão grande), isimle kullanılmaz. tanto ise eril tekil ya da zarf olarak (falou tanto) kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki cümlelerin hangisinde edat ile artikelin kullanımı yanlıştır?",
+     "o": [
+      "Gosto muito do teu casaco.",
+      "Passamos pela ponte ontem.",
+      "Faz três anos que moro aqui.",
+      "Moro em o centro da cidade.",
+      "Vou à escola de autocarro."
+     ],
+     "a": 3,
+     "e": "Portekizcede em, de, por ve a edatları belirli artikelle yan yana geldiğinde birleşmek zorundadır: em + o = no. Doğrusu 'Moro no centro da cidade' (Şehir merkezinde oturuyorum) olmalıdır. Diğer cümleler doğrudur: à = a + a (escola dişil), Faz três anos que '... yıldır', do = de + o (gostar de), pela = por + a (ponte dişil). Edat-artikel birleşmesi Portekizcede isteğe bağlı değildir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangileri dil bilgisi bakımından doğrudur?\nI. Não acho que ele tem razão.\nII. Talvez ela chegue mais tarde.\nIII. Acho que o museu está fechado hoje.",
+     "o": [
+      "II ve III",
+      "Yalnız II",
+      "I ve III",
+      "I, II ve III",
+      "Yalnız I"
+     ],
+     "a": 0,
+     "e": "achar que olumlu kullanıldığında görüş bildirir ve bildirme kipi ister: III doğrudur (Acho que o museu está fechado). Olumsuz 'não achar que' ise şüphe bildirdiği için subjuntivo ister: I 'Não acho que ele tenha razão' olmalıydı, bu yüzden yanlıştır. talvez fiilden önce geldiğinde subjuntivo ister: II'deki chegue doğrudur. Doğru cevap II ve III'tür; I'i doğru sayan aday olumsuzluğun kipi değiştirdiğini gözden kaçırmıştır.",
+     "l": 3
+    },
+    {
+     "q": "Isto fica só entre ---- e você, combinado?",
+     "o": [
+      "comigo",
+      "mi",
+      "me",
+      "eu",
+      "mim"
+     ],
+     "a": 4,
+     "e": "Edattan sonra 1. tekil şahıs için mim kullanılır; entre de bir edattır: entre mim e você 'Bu yalnız seninle benim aramda kalsın, anlaştık mı?' Konuşma dilinde sık duyulan 'entre eu e você' standart dilde yanlıştır; eu yalnız özne konumunda kullanılır. me fiile bağlanan nesne zamiridir. comigo yalnız com edatıyla birleşir. mi İspanyolcadır, Portekizcede böyle bir zamir yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Os ---- da empresa reuniram-se ontem com o diretor.",
+     "o": [
+      "homens",
+      "homãos",
+      "homes",
+      "homenes",
+      "homems"
+     ],
+     "a": 0,
+     "e": "-m ile biten isimler çoğul yapılırken m harfi n olur ve -s eklenir: homem → homens, viagem → viagens, jardim → jardins. 'Şirketin adamları dün müdürle toplandı.' homems yazımı Portekizce yazım kuralına aykırıdır, çünkü s'den önce m yazılmaz. homes ve homenes uydurma biçimlerdir. homãos, -ão ile biten isimlerin çoğuluyla karıştırılarak oluşturulmuştur; homem -ão ile bitmez.",
+     "l": 1
     }
    ]
   },
@@ -1670,6 +2242,565 @@
      "a": 2,
      "e": "ter pressa 'acelesi olmak' demektir: estou com pressa = acelem var.",
      "l": 2
+    },
+    {
+     "q": "'Livraria' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Kırtasiye",
+      "Yayınevi",
+      "Kitapçı",
+      "Okuma salonu",
+      "Kütüphane"
+     ],
+     "a": 2,
+     "e": "livraria kitap SATILAN dükkândır: 'kitapçı'. İngilizce library benzerliği yüzünden 'kütüphane' sanılır; bu tipik bir yanıltıcı kelimedir (falso amigo). Kütüphanenin Portekizcesi biblioteca'dır. Kırtasiye papelaria, yayınevi editora'dır. Okuma salonu sala de leitura olur. Kelimeyi livro (kitap) + -aria (dükkân, işyeri eki: padaria fırın, papelaria kırtasiye) diye çözümlemek doğru anlamı verir.",
+     "l": 2
+    },
+    {
+     "q": "'Pretendo viajar para o Brasil em julho.' cümlesindeki 'pretender' fiilinin anlamı nedir?",
+     "o": [
+      "Niyet etmek, planlamak",
+      "Ertelemek",
+      "Vazgeçmek",
+      "Beklemek",
+      "-mış gibi yapmak, rol yapmak"
+     ],
+     "a": 0,
+     "e": "pretender Portekizcede 'niyetinde olmak, planlamak' anlamındadır: 'Temmuzda Brezilya'ya gitmeyi düşünüyorum.' İngilizce pretend etkisiyle '-mış gibi yapmak' anlamını seçmek tipik bir yanıltıcı kelime hatasıdır; o anlam fingir fiiliyle verilir (Ele fingiu que estava doente). Ertelemek adiar, vazgeçmek desistir, beklemek esperar fiilleriyle karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "'Parentes' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Komşular",
+      "Anne ve baba",
+      "Akrabalar",
+      "Kardeşler",
+      "Çocuklar"
+     ],
+     "a": 2,
+     "e": "parentes 'akrabalar' demektir: Vou passar o Natal com os meus parentes 'Noeli akrabalarımla geçireceğim.' İngilizce parents etkisiyle 'anne ve baba' sanılır; anne babanın Portekizcesi os pais'dir (pai'nin çoğulu). Kardeşler irmãos, komşular vizinhos, çocuklar filhos ya da crianças ile karşılanır. Sınavda parentes ile pais farkı çeviri şıklarını sık değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "'Ele é um rapaz muito educado.' cümlesindeki 'educado' sıfatının anlamı nedir?",
+     "o": [
+      "Zeki",
+      "Eğitimli, okumuş",
+      "Disiplinli",
+      "Kibar, terbiyeli",
+      "Çalışkan"
+     ],
+     "a": 3,
+     "e": "educado Portekizcede öncelikle davranışla ilgilidir: 'kibar, terbiyeli, görgülü'. Cümle 'Çok kibar bir delikanlı' demektir. İngilizce educated benzerliği 'eğitimli' anlamını çağrıştırır; bu anlam için culto, instruído ya da com formação universitária kullanılır. Çalışkan trabalhador/estudioso, zeki inteligente, disiplinli disciplinado demektir. Zıt anlamı mal-educado 'terbiyesiz'dir.",
+     "l": 3
+    },
+    {
+     "q": "'Eventualmente, o horário pode mudar.' cümlesindeki 'eventualmente' zarfının anlamı nedir?",
+     "o": [
+      "Sonunda, en nihayetinde",
+      "Duruma göre, gerekirse",
+      "Hemen",
+      "Aslında",
+      "Kesinlikle"
+     ],
+     "a": 1,
+     "e": "eventualmente 'duruma göre, gerekirse, olası olarak; ara sıra' anlamındadır: 'Saat, duruma göre değişebilir.' İngilizce eventually 'sonunda' anlamıyla karıştırılır; Portekizcede 'sonunda' finalmente ya da por fim ile söylenir. Kesinlikle com certeza, hemen imediatamente, aslında na verdade demektir. eventual sıfatı da 'olası' anlamı taşır: um eventual atraso 'olası bir gecikme'.",
+     "l": 3
+    },
+    {
+     "q": "'Levei o carro à oficina porque o motor fazia um barulho estranho.' cümlesindeki 'oficina' kelimesinin anlamı nedir?",
+     "o": [
+      "Benzin istasyonu",
+      "Otopark",
+      "Resmî daire",
+      "Tamirhane, atölye",
+      "Ofis, yazıhane, büro"
+     ],
+     "a": 3,
+     "e": "oficina 'atölye, tamirhane' demektir: 'Motor tuhaf bir ses çıkardığı için arabayı tamirhaneye götürdüm.' İngilizce office benzerliği yüzünden 'ofis' sanılır; ofis ya da büro escritório'dur. Resmî daire repartição, otopark estacionamento, benzin istasyonu posto de gasolina (BR) / bomba de gasolina (PT) olur. Bağlamdaki motor ve barulho (gürültü) kelimeleri de tamirhaneyi gösterir.",
+     "l": 2
+    },
+    {
+     "q": "'O ministro assumiu a responsabilidade pelo erro.' cümlesindeki 'assumir' fiilinin anlamı nedir?",
+     "o": [
+      "Paylaştırmak",
+      "Devretmek",
+      "Varsaymak",
+      "Reddetmek",
+      "Üstlenmek"
+     ],
+     "a": 4,
+     "e": "assumir 'üstlenmek, sahiplenmek; (görevi) devralmak' anlamındadır: 'Bakan hatanın sorumluluğunu üstlendi.' İngilizce assume etkisiyle 'varsaymak' anlamını seçmek yanıltıcı kelime hatasıdır; varsaymak supor ya da presumir ile verilir. Reddetmek recusar/rejeitar, devretmek transferir ya da passar a outro olur. assumir o cargo 'göreve başlamak' kalıbı haber dilinde sık görülür.",
+     "l": 3
+    },
+    {
+     "q": "'O espetáculo foi um grande êxito.' cümlesindeki 'êxito' kelimesinin anlamı nedir?",
+     "o": [
+      "Gösteri",
+      "Kayıp",
+      "Çıkış",
+      "Gecikme",
+      "Başarı"
+     ],
+     "a": 4,
+     "e": "êxito 'başarı' demektir (sucesso ile eş anlamlı): 'Gösteri büyük bir başarıydı.' İngilizce exit benzerliği nedeniyle 'çıkış' sanılır; çıkışın Portekizcesi saída'dır (saída de emergência 'acil çıkış'). Gösteri espetáculo'nun kendisidir, gecikme atraso, kayıp perda demektir. Sıfat biçimi bem-sucedido ya da exitoso 'başarılı'dır.",
+     "l": 3
+    },
+    {
+     "q": "'Liguei três vezes, mas ninguém atendeu.' cümlesindeki 'atender' fiilinin anlamı nedir?",
+     "o": [
+      "Mesaj bırakmak",
+      "Telefon etmek, aramak",
+      "Telefona bakmak, açmak",
+      "Hattı meşgul etmek",
+      "Telefonu yüzüne kapatmak"
+     ],
+     "a": 2,
+     "e": "atender o telefone 'telefona bakmak, telefonu açıp cevap vermek' demektir: 'Üç kez aradım ama kimse açmadı.' Aramak ligar ya da telefonar'dır ve cümlenin ilk yarısında zaten geçer. Telefonu kapatmak desligar, mesaj bırakmak deixar recado olur. atender ayrıca 'hizmet vermek, ilgilenmek' anlamı taşır (O médico atende às segundas); İngilizce attend gibi 'katılmak' anlamına gelmez.",
+     "l": 2
+    },
+    {
+     "q": "'Os meus pais moram no Porto.' cümlesindeki 'pais' kelimesinin anlamı nedir?",
+     "o": [
+      "Anne baba",
+      "Akrabalar",
+      "Dedeler",
+      "Komşular",
+      "Ülke"
+     ],
+     "a": 0,
+     "e": "pais, pai 'baba' kelimesinin çoğuludur ve karışık bir grupta 'anne baba, ebeveynler' anlamına gelir: 'Annemle babam Porto'da oturuyor.' Vurgulu país ise 'ülke'dir; tek işaret anlamı değiştirir ve vurgulu biçim tekildir. Akrabalar parentes, dedeler avôs, komşular vizinhos ile karşılanır. Fiilin çoğul olması (moram) da çoğul bir isim olduğunu doğrular.",
+     "l": 1
+    },
+    {
+     "q": "'Avó' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Torun",
+      "Dede",
+      "Hala",
+      "Büyükanne",
+      "Kayınvalide"
+     ],
+     "a": 3,
+     "e": "Vurgu işareti avó ile avô'yu ayırır: avó (açık o, akut işaret) 'büyükanne', avô (kapalı o, şapka işareti) 'dede'dir. Çoğulda os avós 'büyükanne ve büyükbaba' anlamına gelir. Hala ya da teyze tia, torun neto/neta, kayınvalide sogra demektir. Bu tür işaret farkları (pais/país, esta/está, e/é) sınavda anlamı tersine çeviren ayrıntılardır.",
+     "l": 2
+    },
+    {
+     "q": "'O comboio está para partir.' cümlesindeki 'estar para + mastar' kalıbının anlamı nedir?",
+     "o": [
+      "-mek için beklemek",
+      "-mek üzere olmak",
+      "-meye devam etmek",
+      "-mek zorunda olmak",
+      "-meyi bırakmak"
+     ],
+     "a": 1,
+     "e": "estar para + mastar eylemin çok yakında gerçekleşeceğini bildirir: 'Tren kalkmak üzere.' para edatı burada 'için' anlamı vermez; bu yüzden '-mek için beklemek' tuzaktır. -mek zorunda olmak ter de / ter que, -meyi bırakmak deixar de, -meye devam etmek continuar a ile kurulur. Benzer yakınlık kalıbı: estar prestes a partir. comboio Portekiz'de 'tren'dir (BR trem).",
+     "l": 2
+    },
+    {
+     "q": "'Depois de muita discussão, ele acabou por aceitar a proposta.' cümlesindeki 'acabar por + mastar' kalıbının anlamı nedir?",
+     "o": [
+      "-meyi bitirmek",
+      "Sonunda -mek",
+      "-meyi reddetmek",
+      "-mek zorunda kalmak",
+      "Az önce -mek"
+     ],
+     "a": 1,
+     "e": "acabar por + mastar 'sonunda, en nihayetinde -mek' anlamındadır: 'Uzun tartışmadan sonra sonunda teklifi kabul etti.' En güçlü tuzak acabar de + mastar'dır; o kalıp 'az önce -mek' anlamı verir (Acabou de aceitar 'Az önce kabul etti'). Edat değişince anlam tamamen değişir. 'Bitirmek' anlamı acabar'ın edatsız kullanımıdır (acabar o trabalho). Reddetmek recusar demektir.",
+     "l": 3
+    },
+    {
+     "q": "'Só anos depois ela veio a saber a verdade.' cümlesinde 'vir a + mastar' kalıbı fiile hangi anlamı katar?",
+     "o": [
+      "Eylemi yapma zorunluluğu",
+      "Bir yere bir şey yapmaya gelme",
+      "Eylemin hemen bitmesi",
+      "Sonradan gerçekleşme",
+      "Eylemin defalarca tekrarlanması"
+     ],
+     "a": 3,
+     "e": "vir a + mastar 'sonradan, zamanla -mek; -ecek hâle gelmek' anlamındadır: 'Gerçeği ancak yıllar sonra öğrendi.' vir fiilinin 'gelmek' anlamına takılan aday 'bir yere gelme' yorumunu seçer; bu kalıpta hareket yoktur. Tekrar voltar a, bitirme acabar, zorunluluk ter de ile anlatılır. Haber dilinde sık görülür: O projeto veio a ser aprovado 'Proje sonunda onaylandı'.",
+     "l": 3
+    },
+    {
+     "q": "'Depois da pandemia, ela passou a trabalhar em casa.' cümlesindeki 'passar a + mastar' kalıbının anlamı nedir?",
+     "o": [
+      "Az önce -mek",
+      "-meye yine devam etmek",
+      "-meye başlamak",
+      "Geçerken -mek",
+      "-meyi bırakmak"
+     ],
+     "a": 2,
+     "e": "passar a + mastar yeni bir alışkanlığın ya da durumun başladığını gösterir: 'Pandemiden sonra evden çalışmaya başladı.' passar fiilinin 'geçmek' anlamı yanıltabilir; kalıp içinde hareket bildirmez. -meyi bırakmak deixar de, devam etmek continuar a, az önce yapmak acabar de ile kurulur. começar a'dan farkı, passar a'nın bir dönemin başlangıcını vurgulamasıdır.",
+     "l": 2
+    },
+    {
+     "q": "'Você tem razão, eu estava errado.' cümlesindeki 'ter razão' ifadesinin anlamı nedir?",
+     "o": [
+      "Akıllı olmak",
+      "Bir nedeni olmak",
+      "Haklı olmak",
+      "Mantıklı düşünmek",
+      "Sakin olmak"
+     ],
+     "a": 2,
+     "e": "ter razão 'haklı olmak' anlamında sabit bir ifadedir: 'Haklısın, ben yanılıyordum.' razão tek başına 'akıl; neden' anlamı taşıdığı için 'akıllı olmak' ya da 'bir nedeni olmak' çevirileri tuzaktır; bunlar ser inteligente ve ter um motivo ile söylenir. Cümlenin ikinci yarısı (eu estava errado 'ben yanılıyordum') da haklılık anlamını doğrular. Zıddı não ter razão ya da estar errado'dur.",
+     "l": 2
+    },
+    {
+     "q": "'Tenho fome, vamos almoçar?' cümlesindeki 'ter fome' ifadesinin anlamı nedir?",
+     "o": [
+      "Susamak",
+      "Aç olmak",
+      "Üşümek",
+      "Yorulmak",
+      "Uykusu gelmek"
+     ],
+     "a": 1,
+     "e": "Portekizcede bedensel durumlar çoğunlukla ter + isim ile anlatılır: ter fome 'aç olmak', ter sede 'susamak', ter sono 'uykusu gelmek', ter frio 'üşümek'. 'Acıktım, öğle yemeği yiyelim mi?' cümlesindeki almoçar (öğle yemeği yemek) de açlık anlamını destekler. Yorulmak estar cansado ile söylenir. Brezilya'da estar com fome biçimi de yaygındır.",
+     "l": 1
+    },
+    {
+     "q": "'Vale a pena visitar o centro histórico.' cümlesindeki 'valer a pena' ifadesinin anlamı nedir?",
+     "o": [
+      "Pahalı olmak",
+      "Ceza almak",
+      "Üzülmek",
+      "Acımak",
+      "Değmek"
+     ],
+     "a": 4,
+     "e": "valer a pena 'zahmetine değmek' anlamında sabit bir ifadedir: 'Tarihî merkezi ziyaret etmeye değer.' pena kelimesinin tek başına 'ceza' (pena de prisão) ya da 'yazık, acıma' (Que pena!) anlamları tuzak kurar; ifade bir bütün olarak öğrenilmelidir. Pahalı olmak ser caro, üzülmek ficar triste demektir. Olumsuzu: Não vale a pena 'Değmez'.",
+     "l": 2
+    },
+    {
+     "q": "'Os meus filhos fazem-me muita falta.' cümlesindeki 'fazer falta' ifadesinin anlamı nedir?",
+     "o": [
+      "Derse gelmeyip devamsızlık yapmak",
+      "Hata yapmak",
+      "Suçlu olmak",
+      "Faul yapmak",
+      "Yokluğu hissedilmek, aranmak"
+     ],
+     "a": 4,
+     "e": "fazer falta a alguém 'birinin yokluğunu hissettirmek, aranmak' demektir: 'Çocuklarımı çok arıyorum / Yoklukları bana çok koyuyor.' falta kelimesinin 'eksiklik, devamsızlık, faul' anlamları tuzak kurar: faltar às aulas 'derse gelmemek', cometer uma falta 'faul yapmak'. Hata yapmak cometer um erro, suçlu olmak ter culpa ile anlatılır. Anlamca ter saudades'e yakındır ama öznesi özlenen kişidir.",
+     "l": 3
+    },
+    {
+     "q": "'A avó toma conta dos netos durante a semana.' cümlesindeki 'tomar conta de' ifadesinin anlamı nedir?",
+     "o": [
+      "-e bakmak, ilgilenmek",
+      "Birinden hesap sormak, sorgulamak",
+      "Hesap tutmak",
+      "Farkına varmak",
+      "Hesabı ödemek"
+     ],
+     "a": 0,
+     "e": "tomar conta de 'birine/bir şeye bakmak, ilgilenmek, sorumluluğunu almak' anlamındadır: 'Büyükanne hafta içi torunlara bakıyor.' conta kelimesinin 'hesap' anlamı yanıltıcıdır; hesap tutmak fazer as contas, hesabı ödemek pagar a conta ile söylenir. Farkına varmak dar-se conta de kalıbıdır; benzer görünen bu iki ifade sık karıştırılır.",
+     "l": 2
+    },
+    {
+     "q": "— Vou agora para o aeroporto, o meu voo sai às dez.\n— ----!\nBoşluğa en uygun ifade hangisidir?",
+     "o": [
+      "Feliz aniversário",
+      "Bom apetite",
+      "Muito prazer",
+      "Com licença",
+      "Boa viagem"
+     ],
+     "a": 4,
+     "e": "Yola çıkan birine söylenen kalıp ifade Boa viagem! 'İyi yolculuklar!'dır; konuşan havalimanına gittiğini ve uçağının saat onda kalktığını söylemektedir. Bom apetite yemeğe başlayanlara 'afiyet olsun' demek için, Com licença birinin önünden geçerken ya da izin isterken, Muito prazer tanışırken 'memnun oldum' demek için, Feliz aniversário doğum gününde kullanılır. Diyalog sorularında durumu belirleyen kelimeyi (aeroporto, voo) bulun.",
+     "l": 1
+    },
+    {
+     "q": "Estava a chover muito; ----, o jogo foi adiado.",
+     "o": [
+      "apesar de",
+      "no entanto",
+      "por isso",
+      "embora",
+      "contudo"
+     ],
+     "a": 2,
+     "e": "Birinci cümle neden (çok yağmur yağıyordu), ikinci cümle bu nedenin beklenen sonucudur (maç ertelendi). Sonuç bağlacı por isso 'bu yüzden' gerekir: 'Çok yağmur yağıyordu; bu yüzden maç ertelendi.' no entanto ve contudo zıtlık bildirir ve 'yağmura rağmen ertelendi' gibi mantıksız bir ilişki kurar. embora (+ subjuntivo) ve apesar de (+ isim/mastar) '-e rağmen' anlamındadır ve hem anlam hem yapı bakımından uymaz.",
+     "l": 1
+    },
+    {
+     "q": "'Estudo todos os dias a fim de passar no exame.' cümlesindeki 'a fim de' ifadesinin anlamı nedir?",
+     "o": [
+      "-mek için",
+      "-e rağmen",
+      "-in yerine",
+      "Sonunda",
+      "-e kadar"
+     ],
+     "a": 0,
+     "e": "a fim de + mastar amaç bildirir ve para ile eş anlamlıdır: 'Sınavı geçmek için her gün çalışıyorum.' fim kelimesinin 'son' anlamı yanıltıcıdır; 'sonunda' anlamı por fim ya da finalmente ile verilir. -e rağmen apesar de, -in yerine em vez de, -e kadar até ile karşılanır. Özne değişirse a fim de que + subjuntivo kullanılır: a fim de que todos entendam.",
+     "l": 1
+    },
+    {
+     "q": "'Aumentar' fiilinin zıt anlamlısı hangisidir?",
+     "o": [
+      "subir",
+      "crescer",
+      "melhorar",
+      "diminuir",
+      "acrescentar"
+     ],
+     "a": 3,
+     "e": "aumentar 'artmak, artırmak' demektir; zıddı diminuir 'azalmak, azaltmak'tır: Os preços aumentaram ↔ Os preços diminuíram. acrescentar 'eklemek', crescer 'büyümek', subir 'yükselmek, çıkmak' anlamındadır; üçü de artış yönünde olduğundan zıt değil, yakın anlamlıdır. melhorar 'iyileşmek' demektir ve artma-azalma ekseninde yer almaz. Haber dilinde sık geçen bir çifttir (inflação, desemprego ile).",
+     "l": 1
+    },
+    {
+     "q": "'Responsável' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Cevap veren",
+      "Duyarlı",
+      "Sorumlu",
+      "Güvenilir",
+      "Saygılı"
+     ],
+     "a": 2,
+     "e": "responsável 'sorumlu' demektir: Ele é responsável pela segurança 'Güvenlikten o sorumludur.' -vel eki genellikle '-ebilir' ya da niteliğe sahip olma anlamı verir (possível, amável). responder 'cevap vermek' fiiline benzemesi 'cevap veren' çeldiricisini doğurur. Saygılı respeitoso, güvenilir confiável, duyarlı sensível demektir. İsim biçimi responsabilidade 'sorumluluk'tur.",
+     "l": 1
+    },
+    {
+     "q": "'O médico receitou um remédio para a dor de cabeça.' cümlesindeki 'remédio' kelimesinin anlamı nedir?",
+     "o": [
+      "Hastane",
+      "Hemşire",
+      "Reçete",
+      "İlaç",
+      "Ağrı"
+     ],
+     "a": 3,
+     "e": "remédio 'ilaç' demektir ve medicamento ile eş anlamlıdır: 'Doktor baş ağrısı için bir ilaç yazdı.' Reçete receita'dır; cümledeki receitar 'reçete etmek, yazmak' fiili bu yüzden çeldirici kurar. Ağrı dor (dor de cabeça 'baş ağrısı'), hastane hospital, hemşire enfermeiro/enfermeira olur. remédio ayrıca mecaz olarak 'çare' anlamı taşır: Não há remédio 'Çaresi yok'.",
+     "l": 1
+    },
+    {
+     "q": "'A seca deste verão destruiu as colheitas.' cümlesindeki 'seca' kelimesinin anlamı nedir?",
+     "o": [
+      "Deprem",
+      "Sel",
+      "Kirlilik",
+      "Kuraklık",
+      "Fırtına"
+     ],
+     "a": 3,
+     "e": "seca 'kuraklık' demektir (seco 'kuru' sıfatından): 'Bu yazki kuraklık ürünleri mahvetti.' Sel PT'de cheia, BR'de enchente ya da inundação'dur. Deprem terramoto (PT) / terremoto (BR) ya da sismo, fırtına tempestade, kirlilik poluição olur. Bağlamdaki verão (yaz) ve colheitas (hasat, ürünler) kelimeleri de kuraklık anlamını destekler.",
+     "l": 1
+    },
+    {
+     "q": "'Refugiado' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Esir",
+      "Asker",
+      "Mülteci",
+      "Kaçakçı",
+      "Turist"
+     ],
+     "a": 2,
+     "e": "refugiado 'mülteci' demektir; refúgio 'sığınak' kelimesiyle aynı köktendir: Milhares de refugiados atravessaram a fronteira 'Binlerce mülteci sınırı geçti.' Turist turista, esir prisioneiro, asker soldado, kaçakçı contrabandista ile karşılanır. Göç ve güvenlik haberlerinde fronteira (sınır), asilo (sığınma) ve imigrante (göçmen) kelimeleriyle birlikte geçer.",
+     "l": 1
+    },
+    {
+     "q": "'Vergi' kelimesinin Portekizce karşılığı hangisidir?",
+     "o": [
+      "salário",
+      "multa",
+      "dívida",
+      "imposto",
+      "preço"
+     ],
+     "a": 3,
+     "e": "Vergi imposto'dur: pagar impostos 'vergi ödemek', imposto de renda (BR) 'gelir vergisi'. multa 'para cezası', salário 'maaş', dívida 'borç', preço 'fiyat' demektir. multa ile imposto devlete yapılan ödemeler olduğu için karıştırılır; multa bir kural ihlalinin cezasıdır, imposto ise düzenli yükümlülüktür. imposto aynı zamanda impor 'dayatmak' fiilinin ortacıdır (imposto = dayatılmış).",
+     "l": 1
+    },
+    {
+     "q": "'A polícia encontrou uma arma no carro do suspeito.' cümlesindeki 'arma' kelimesinin anlamı nedir?",
+     "o": [
+      "Silah",
+      "Anahtar",
+      "Uyuşturucu",
+      "Kol",
+      "Para"
+     ],
+     "a": 0,
+     "e": "arma 'silah' demektir: 'Polis şüphelinin arabasında bir silah buldu.' Kol braço'dur; İngilizce arm benzerliği 'kol' çeldiricisini doğurur. Anahtar chave, para dinheiro, uyuşturucu droga ile karşılanır. Türetmeler: armado 'silahlı', desarmar 'silahsızlandırmak', forças armadas 'silahlı kuvvetler'. Bağlamdaki polícia ve suspeito kelimeleri de güvenlik alanını gösterir.",
+     "l": 1
+    },
+    {
+     "q": "'Ganhar' fiilinin zıt anlamlısı hangisidir?",
+     "o": [
+      "perder",
+      "lucrar",
+      "receber",
+      "conquistar",
+      "vencer"
+     ],
+     "a": 0,
+     "e": "ganhar 'kazanmak' (maç, para, ödül) demektir; zıddı perder 'kaybetmek'tir: O time ganhou o jogo ↔ O time perdeu o jogo. vencer 'yenmek, kazanmak', conquistar 'fethetmek, elde etmek', lucrar 'kâr etmek' ganhar'ın yakın anlamlılarıdır. receber 'almak, teslim almak' demektir ve zıt değildir. Eş ve zıt anlam sorularında önce kelimenin ana anlamını, sonra yönünü belirleyin.",
+     "l": 1
+    },
+    {
+     "q": "'Floresta' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Orman",
+      "Ova",
+      "Çiçek bahçesi",
+      "Çiçekçi",
+      "Göl"
+     ],
+     "a": 0,
+     "e": "floresta 'orman' demektir: A floresta amazónica 'Amazon ormanı'. flor 'çiçek' kelimesine benzediği için 'çiçek bahçesi' ya da 'çiçekçi' sanılabilir; çiçekçi florista, bahçe jardim'dir. Ova planície, göl lago ile karşılanır. Çevre haberlerinde desmatamento / desflorestação 'ormansızlaşma' ve incêndio florestal 'orman yangını' sık geçer.",
+     "l": 1
+    },
+    {
+     "q": "---- tenha estudado muito, ele não passou no exame.",
+     "o": [
+      "Como",
+      "Embora",
+      "Apesar de",
+      "Portanto",
+      "Porque"
+     ],
+     "a": 1,
+     "e": "Cümlede beklentiye aykırılık vardır (çok çalıştı ama geçemedi) ve boşluktan sonra subjuntivo (tenha estudado) gelir; bu iki ipucu embora '-e rağmen'i gösterir: 'Çok çalışmış olmasına rağmen sınavı geçemedi.' apesar de da '-e rağmen' demektir ama ardından çekimli fiil değil, mastar ya da isim gelir (apesar de ter estudado). Porque ve como neden, portanto sonuç bildirir.",
+     "l": 2
+    },
+    {
+     "q": "'Perceber' fiilinin eş anlamlısı hangisidir?",
+     "o": [
+      "pedir",
+      "entender",
+      "perder",
+      "receber",
+      "esquecer"
+     ],
+     "a": 1,
+     "e": "perceber 'anlamak, kavramak; fark etmek' anlamındadır ve entender/compreender ile eş anlamlıdır: Não percebi a pergunta = Não entendi a pergunta 'Soruyu anlamadım.' receber 'almak', perder 'kaybetmek', esquecer 'unutmak', pedir 'istemek' demektir. receber ile perceber yazılışça benzer olduğu için karıştırılır; İngilizce perceive benzerliği ise doğru yöne işaret eder.",
+     "l": 2
+    },
+    {
+     "q": "'Aceitar' fiilinin zıt anlamlısı hangisidir?",
+     "o": [
+      "acolher",
+      "recusar",
+      "admitir",
+      "aprovar",
+      "receber"
+     ],
+     "a": 1,
+     "e": "aceitar 'kabul etmek' demektir; zıddı recusar 'reddetmek'tir: Ele aceitou o convite ↔ Ele recusou o convite 'Daveti kabul etti / reddetti.' aprovar 'onaylamak', acolher 'kabul edip ağırlamak', admitir 'kabul etmek, itiraf etmek' aceitar'ın yakın anlamlılarıdır. receber 'almak' ise kabulle ilgili görünse de zıt anlam taşımaz. rejeitar da recusar ile eş anlamlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Brezilya'da 'celular' denen cep telefonuna Portekiz'de genellikle ne denir?",
+     "o": [
+      "aparelho fixo",
+      "móvel",
+      "telefonete",
+      "celulário",
+      "telemóvel"
+     ],
+     "a": 4,
+     "e": "Portekiz'de cep telefonu telemóvel, Brezilya'da celular'dır. Tek başına móvel Portekizcede 'mobilya' anlamına gelir (os móveis da sala); bu yüzden tuzaktır. telefonete Portekiz konuşma dilinde 'kısa telefon görüşmesi' demektir, cihaz adı değildir. aparelho fixo 'sabit telefon' anlamına gelir. celulário diye bir kelime yoktur. Benzer çiftler: ônibus/autocarro, trem/comboio, geladeira/frigorífico.",
+     "l": 2
+    },
+    {
+     "q": "Pode usar o meu carro, ---- o devolva antes das oito.",
+     "o": [
+      "por isso",
+      "desde que",
+      "porque",
+      "além disso",
+      "já que"
+     ],
+     "a": 1,
+     "e": "desde que + subjuntivo '... şartıyla' anlamında şart bağlacıdır: 'Saat sekizden önce geri getirmen şartıyla arabamı kullanabilirsin.' Boşluktan sonraki devolva (present do subjuntivo) bu yapıyı doğrular. desde que bildirme kipiyle '-den beri' anlamı taşır (desde que chegou). já que ve porque neden bildirir ve indicativo ister; por isso sonuç, além disso ekleme bildirir ve anlamı bozar.",
+     "l": 3
+    },
+    {
+     "q": "'Lucro' (kâr) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "preconceito",
+      "salário",
+      "prejuízo",
+      "investimento",
+      "imposto"
+     ],
+     "a": 2,
+     "e": "lucro 'kâr' demektir; zıddı prejuízo 'zarar'dır: A empresa teve prejuízo este ano 'Şirket bu yıl zarar etti.' İngilizce prejudice benzerliği yüzünden prejuízo 'önyargı' sanılır; önyargının Portekizcesi preconceito'dur, bu yüzden o çeldirici özellikle tehlikelidir. salário 'maaş', imposto 'vergi', investimento 'yatırım' anlamındadır ve kâr ile zıtlık ilişkisi kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "'Ela deu à luz gêmeos ontem à noite.' cümlesindeki 'dar à luz' ifadesinin anlamı nedir?",
+     "o": [
+      "Doğurmak",
+      "Açıklığa kavuşturmak",
+      "Elektriği bağlamak",
+      "Yayımlamak",
+      "Işığı yakmak"
+     ],
+     "a": 0,
+     "e": "dar à luz 'doğum yapmak, dünyaya getirmek' anlamında sabit bir ifadedir (kelimesi kelimesine 'ışığa vermek'): 'Dün gece ikiz doğurdu.' gêmeos 'ikizler' kelimesi de doğumu gösterir. luz 'ışık; elektrik' anlamına takılan aday 'ışığı yakmak' (acender a luz) ya da 'elektriği bağlamak' çevirisini seçer. Açıklığa kavuşturmak esclarecer, yayımlamak publicar ile söylenir.",
+     "l": 3
+    },
+    {
+     "q": "'O parlamento revogou a lei antiga.' cümlesindeki 'revogar' fiilinin anlamı nedir?",
+     "o": [
+      "Gözden geçirip düzeltmek",
+      "Oylamaya sunmak",
+      "Yürürlüğe koymak",
+      "Onaylamak",
+      "Yürürlükten kaldırmak"
+     ],
+     "a": 4,
+     "e": "revogar 'yürürlükten kaldırmak, iptal etmek' demektir: 'Parlamento eski kanunu yürürlükten kaldırdı.' Zıddı entrar em vigor / pôr em vigor 'yürürlüğe girmek / koymak'tır ve bu çift çeviri sorularında anlamı tersine çevirmek için sık kullanılır. Onaylamak aprovar, oylamaya sunmak pôr à votação, düzeltmek corrigir ya da rever ile karşılanır. re- öneki burada 'yeniden' anlamı taşımaz.",
+     "l": 3
+    },
+    {
+     "q": "O réu foi ---- a três anos de prisão pelo tribunal.",
+     "o": [
+      "acusado",
+      "preso",
+      "absolvido",
+      "julgado",
+      "condenado"
+     ],
+     "a": 4,
+     "e": "condenar alguém a + ceza 'birini ... cezasına çarptırmak' kalıbıdır: 'Sanık mahkeme tarafından üç yıl hapis cezasına çarptırıldı.' Boşluktan sonraki a três anos de prisão yalnız condenado ile uyuşur. absolvido 'beraat etmiş' anlamındadır ve cezayla çelişir. acusado 'suçlanan', julgado 'yargılanan' anlamı taşır ama ceza miktarıyla kurulmaz. preso 'tutuklu' demektir; 'preso a três anos' doğru bir kalıp değildir.",
+     "l": 3
+    },
+    {
+     "q": "'Que pena que você não pôde vir à festa!' cümlesindeki 'pena' kelimesinin anlamı nedir?",
+     "o": [
+      "Yazık, üzüntü",
+      "Utanç",
+      "Acı, ağrı",
+      "Tüy, kalem",
+      "Ceza"
+     ],
+     "a": 0,
+     "e": "Que pena! / É pena que 'Ne yazık!' anlamında üzüntü bildirir: 'Partiye gelememen ne yazık!' pena'nın başka anlamları da vardır: hukukta 'ceza' (pena de prisão), eski dilde 'tüy' ya da 'kalem'. Ancak bu ifadede bağlam üzüntüyü gösterir. Acı ya da ağrı dor, utanç vergonha ile karşılanır. Kalıp: Que pena que + subjuntivo da sık görülür (Que pena que não possas vir).",
+     "l": 3
+    },
+    {
+     "q": "Portekiz'de 'pequeno-almoço' denen öğüne Brezilya'da ne denir?",
+     "o": [
+      "lanche",
+      "café da manhã",
+      "ceia",
+      "jantar",
+      "almoço"
+     ],
+     "a": 1,
+     "e": "Kahvaltı Portekiz'de pequeno-almoço, Brezilya'da café da manhã'dır. pequeno-almoço kelimesi kelimesine 'küçük öğle yemeği' olduğu için almoço (öğle yemeği) ile karıştırılır. lanche 'ara öğün, atıştırmalık', jantar 'akşam yemeği', ceia 'gece geç saatte yenen yemek' demektir. Sınavda iki ülkenin kelimeleri karşılaştırıldığında anlamın aynı olduğunu, yalnız biçimin değiştiğini unutmayın.",
+     "l": 3
     }
    ]
   },

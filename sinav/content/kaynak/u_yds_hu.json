@@ -510,6 +510,877 @@
      "a": 1,
      "e": "Resmî hitapta Ön (siz) zamiri 3. kişi gibi çekimlenir; meghív (davet etmek) fiilinin nesnesi olduğu için -t alır: Önt is meghívták? (Sizi de davet ettiler mi?). Önt belirli nesne sayıldığından fiil belirli çekimdedir (meghívták). Ön yalın, Önnek verme, Önnel birliktelik biçimidir; Önét 'sizinkini' demektir. Resmî yazışma ve diyalog sorularında sık çıkar.",
      "l": 2
+    },
+    {
+     "q": "Péter tegnap egy érdekes cikket ---- a magyar nyelvjárásokról.",
+     "o": [
+      "olvasták",
+      "olvasta",
+      "olvasott volna",
+      "olvasott",
+      "olvas"
+     ],
+     "a": 3,
+     "e": "Nesne egy (bir) belirsiz tanımlığıyla gelir (egy érdekes cikket), bu yüzden belirsiz çekim gerekir; özne tekil Péter, zaman tegnap nedeniyle geçmiştir: olvasott. olvasta aynı zamanın belirli çekimidir ve egy + isim ile kullanılmaz; olvasták çoğuldur; olvas şimdiki zamandır; olvasott volna gerçek dışı koşul bildirir. Ölçülen beceri: nesnenin belirliliğine göre çekim seçimi.",
+     "l": 1
+    },
+    {
+     "q": "Évek óta ---- Kovács Évát, ugyanis egy évfolyamra jártunk az egyetemen.",
+     "o": [
+      "ismerek",
+      "ismerem",
+      "ismerés",
+      "ismerlek",
+      "ismerni"
+     ],
+     "a": 1,
+     "e": "Özel ad olan nesne (Kovács Évát) her zaman belirli sayılır, bu yüzden 1. tekil kişinin belirli çekimi gerekir: ismerem. ismerek belirsiz çekimdir ve özel adla kullanılmaz; ismerlek 'seni tanıyorum' demektir ve nesne 'sen' değildir; ismerni mastar, ismerés isimdir ve çekimli yüklem yerine geçemez. Türk adaylar özel adlı nesnelerde belirsiz çekime sık kayar.",
+     "l": 1
+    },
+    {
+     "q": "A szomszédunk minden reggel a kertben ---- a kutyáját.",
+     "o": [
+      "sétál",
+      "sétáltatok",
+      "sétáltat",
+      "sétáltatja",
+      "sétáltatják"
+     ],
+     "a": 3,
+     "e": "İyelik ekli nesne (a kutyáját: köpeğini) belirlidir; ayrıca köpeği yürütmek ettirgen bir eylemdir (sétál → sétáltat). Tekil özne ve belirli nesne birlikte sétáltatja biçimini verir. sétáltat belirsiz çekimdir; sétál 'yürür' anlamında geçişsizdir ve nesne alamaz; sétáltatják çoğuldur; sétáltatok 'ben yürütürüm' ya da 'siz yürütürsünüz' anlamına gelir ve özneyle uyuşmaz.",
+     "l": 1
+    },
+    {
+     "q": "A kutya valamit ---- a bokorban, ezért hangosan ugatni kezdett.",
+     "o": [
+      "észrevett",
+      "észrevette",
+      "észrevettek",
+      "észrevenne",
+      "észrevéve"
+     ],
+     "a": 0,
+     "e": "valamit (bir şeyi) belirsiz zamirdir; bu yüzden fiil belirsiz çekim alır: valamit észrevett. észrevette belirli çekimdir ve ancak a macskát gibi belirli bir nesneyle kullanılabilir; észrevettek çoğuldur ve tekil a kutya öznesiyle uyuşmaz; észrevenne şart kipidir ve ezért ile anlatılan geçmiş olayla çelişir; észrevéve zarf-fiildir, yüklem olamaz.",
+     "l": 2
+    },
+    {
+     "q": "A tanú azt állította, hogy semmit sem ---- a balesetből, mert éppen telefonált.",
+     "o": [
+      "lát",
+      "látta",
+      "láttak",
+      "látott",
+      "látná"
+     ],
+     "a": 3,
+     "e": "semmit (hiçbir şeyi) belirsiz zamirdir ve fiili belirsiz çekime zorlar: semmit sem látott. látta belirli çekimdir ve Türkçedeki 'kazayı görmedi' düşüncesiyle en çok seçilen çeldiricidir, ancak nesne a balesetet değil semmit'tir. láttak çoğuldur; lát şimdiki zamandır ve éppen telefonált geçmişiyle uyuşmaz; látná şart kipidir.",
+     "l": 3
+    },
+    {
+     "q": "A miniszter a fogadáson nem ---- jól magát, ezért már kilenckor távozott.",
+     "o": [
+      "érezné",
+      "érezték",
+      "érezve",
+      "érzett",
+      "érezte"
+     ],
+     "a": 4,
+     "e": "Dönüşlü zamir magát belirli nesne sayılır ve fiil belirli çekim alır: jól érzi magát → nem érezte jól magát (kendini iyi hissetmedi). érzett belirsiz çekimdir ve magát ile kullanılmaz; érezték çoğuldur; érezné şart kipidir ve távozott geçmişiyle çelişir; érezve zarf-fiildir. magát, magunkat gibi dönüşlü zamirler daima belirli çekim ister.",
+     "l": 2
+    },
+    {
+     "q": "A tanszékvezető asszony minket is ---- a tanév végi záróünnepségre.",
+     "o": [
+      "meghívtak",
+      "meghívtuk",
+      "meghívott",
+      "meghívlak",
+      "meghívta"
+     ],
+     "a": 2,
+     "e": "1. ve 2. kişi zamirleri (engem, minket, titeket) nesne olduğunda fiil belirsiz çekim alır: minket is meghívott. meghívta 3. kişi belirli nesne ister (őt, a kollégát); Türk adaylar 'bizi' sözcüğünü belirli saydığı için onu seçer. meghívtak çoğuldur; meghívtuk öznenin biz olduğunu söyler ve minket ile çelişir; meghívlak 'seni davet ediyorum' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Ha holnap találkozol Zsófival, kérlek, ---- őt a nevemben is!",
+     "o": [
+      "üdvözölj",
+      "üdvözölte",
+      "üdvözöllek",
+      "üdvözöld",
+      "üdvözlöd"
+     ],
+     "a": 3,
+     "e": "Rica ve emir (kérlek) emir kipini gerektirir; nesne őt (onu) 3. kişi zamiri olduğu için belirli çekim gerekir: üdvözöld (selamla). üdvözölj belirsiz emir biçimidir ve belirli nesneyle kullanılmaz; üdvözlöd bildirme kipidir ve rica anlamı vermez; üdvözöllek 'seni selamlıyorum' anlamındadır; üdvözölte geçmiş zamandır. őt ve őket belirli, engem ve téged belirsiz çekim ister.",
+     "l": 2
+    },
+    {
+     "q": "Hiába próbálkozom, egyszerűen nem ---- megérteni ezt a bonyolult táblázatot.",
+     "o": [
+      "tudnak",
+      "tudlak",
+      "tudok",
+      "tudni",
+      "tudom"
+     ],
+     "a": 4,
+     "e": "Yardımcı fiil (tud) mastarın nesnesine göre çekimlenir: mastarın nesnesi belirli (ezt a ... táblázatot) olduğu için tud da belirli çekim alır: nem tudom megérteni. tudok belirsiz çekimdir ve ancak nesne belirsizken doğrudur (nem tudok egy szót sem megérteni); tudlak 'seni' anlamı katar; tudnak 3. çoğuldur ve próbálkozom ile uyuşmaz; tudni mastardır. Bu kural C1 düzeyinde sık sorulur.",
+     "l": 3
+    },
+    {
+     "q": "A rendőrség eddig három gyanúsítottat ---- ki az ügyben.",
+     "o": [
+      "hallgatta",
+      "hallgatva",
+      "hallgatnak",
+      "hallgatták",
+      "hallgatott"
+     ],
+     "a": 4,
+     "e": "Sayı + isim (három gyanúsítottat) belirsiz nesnedir; bu yüzden belirsiz çekim gerekir: hallgatott ki (sorguladı). a rendőrség tekil bir kurum adıdır, fiil de tekil olmalıdır. hallgatta belirli çekimdir; hallgatták hem belirli hem çoğuldur; hallgatnak şimdiki zamandır ve eddig ile anlatılan tamamlanmış süreçle uyuşmaz; hallgatva zarf-fiildir ve yüklem olamaz.",
+     "l": 2
+    },
+    {
+     "q": "Holnap reggel nyolckor ---- a szállodánál, és együtt megyünk a konferenciára.",
+     "o": [
+      "felvettelek",
+      "felveszem",
+      "felveszlek",
+      "felveszel",
+      "felveszed"
+     ],
+     "a": 2,
+     "e": "Konuşan (ben) karşısındakini (seni) arabayla alacağını söylüyor; 1. kişiden 2. kişiye yönelen eylem -lak/-lek ekiyle anlatılır: felveszlek (seni alırım). felveszem belirli 3. kişi nesne ister; felveszel ve felveszed öznenin 'sen' olduğunu söyler; felvettelek geçmiş zamandır ve holnap ile çelişir. Önekli fiilin şimdiki zamanı burada gelecek anlamı taşır.",
+     "l": 1
+    },
+    {
+     "q": "Bocsáss meg, hogy tegnap nem ---- vissza; egész nap tárgyaláson voltam.",
+     "o": [
+      "hívlak",
+      "hívtak",
+      "hívtalak",
+      "hívtál",
+      "hívtam"
+     ],
+     "a": 2,
+     "e": "Konuşan özür diliyor ve dün karşısındakini geri aramadığını söylüyor: özne ben, nesne sen, zaman geçmiş: nem hívtalak vissza. hívtam 3. kişi belirli nesne ister ya da nesnesizdir; hívtál özneyi 'sen' yapar ve anlamı tersine çevirir; hívlak şimdiki zamandır; hívtak çoğul 3. kişidir. -lak/-lek geçmiş zamanda -talak/-telek biçimini alır.",
+     "l": 3
+    },
+    {
+     "q": "Kérem, ---- ki ezt az űrlapot, és adja le a recepción!",
+     "o": [
+      "töltse",
+      "tölti",
+      "kitöltse",
+      "töltsd",
+      "töltötte"
+     ],
+     "a": 0,
+     "e": "Resmî hitapta (adja le) emir 3. kişi bağlı kipiyle kurulur ve önek fiilden ayrılarak arkaya geçer: töltse ki. kitöltse öneki ikinci kez kullanır, çünkü ki zaten boşluğun ardındadır; tölti bildirme kipidir; töltsd senli hitaptır ve adja le ile kurulan resmî üslupla çelişir; töltötte geçmiş zamandır. Emir ve bağlı kipte önek ayrılır.",
+     "l": 1
+    },
+    {
+     "q": "Ki ---- meg ezt a festményt? – Egy fiatal debreceni művész.",
+     "o": [
+      "festette",
+      "festi",
+      "festett",
+      "festetett",
+      "megfestette"
+     ],
+     "a": 0,
+     "e": "Soru sözcüğü (ki) odak konumundadır; odakta önek fiilin arkasına geçer: Ki festette meg? Nesne belirli olduğundan (ezt a festményt) belirli çekim gerekir. megfestette öneki iki kez kullanır; festett belirsiz çekimdir; festetett ettirgen (boyattı) ve belirsiz çekimlidir, oysa soru resmi kimin yaptığını soruyor; festi şimdiki zamandır ve cevaptaki geçmiş olayla uyuşmaz.",
+     "l": 2
+    },
+    {
+     "q": "Egész délután ---- a pályázatot, de csak este sikerült befejeznem.",
+     "o": [
+      "megírtam",
+      "írnám",
+      "megírnám",
+      "írattam",
+      "írtam"
+     ],
+     "a": 4,
+     "e": "Önek (meg-) eylemi tamamlanmış gösterir; cümle ise eylemin öğleden sonra boyunca sürdüğünü ve ancak akşam bittiğini söyler. Bu yüzden süreç bildiren öneksiz biçim gerekir: írtam. megírtam 'yazıp bitirdim' demektir ve de csak este sikerült befejeznem ile çelişir; írattam ettirgendir (yazdırdım); írnám ve megírnám şart kipidir. Görünüş (aspekt) ayrımı ileri düzeyde önemlidir.",
+     "l": 2
+    },
+    {
+     "q": "Kérlek, ne ---- be az ablakot, mert nagyon meleg van a teremben.",
+     "o": [
+      "csukd",
+      "becsukd",
+      "csukod",
+      "csukjon",
+      "csuktad"
+     ],
+     "a": 0,
+     "e": "Olumsuz emir ne + emir kipiyle kurulur ve önek fiilin ardına geçer: ne csukd be (kapatma). Nesne belirli (az ablakot), hitap senli (kérlek) olduğundan 2. tekil belirli emir gerekir. becsukd öneki iki kez kullanır; csukod bildirme kipidir; csuktad geçmiş zamandır; csukjon resmî ya da 3. kişi biçimidir ve belirsizdir. Olumsuz emirde nem değil ne kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Hosszú várakozás után a megrendelt alkatrész végre ----.",
+     "o": [
+      "megérkezett",
+      "érkezett meg",
+      "érkezett",
+      "meg érkezett",
+      "érkezik meg"
+     ],
+     "a": 0,
+     "e": "Cümlede olumsuzluk, odak ya da yardımcı fiil yoktur; végre (sonunda) zarfı odak oluşturmaz. Bu nötr sırada önek fiile bitişik kalır: végre megérkezett. érkezett meg sırası ancak odak ya da olumsuzluk olsaydı doğru olurdu; meg érkezett yazım hatasıdır; érkezik meg şimdiki zamandır; öneksiz érkezett tamamlanmışlık anlamını vermez. Önek yalnızca belirli koşullarda ayrılır.",
+     "l": 1
+    },
+    {
+     "q": "Nem akarom ---- a régi jegyzeteimet, mert még szükségem lehet rájuk.",
+     "o": [
+      "dobni ki",
+      "kidobnom",
+      "kidobva",
+      "kidobni",
+      "ki dobni"
+     ],
+     "a": 3,
+     "e": "Olumsuzluk yardımcı fiile (nem akarom) bağlandığında önek mastarla birlikte kalır: nem akarom kidobni. Olumlu cümlede önek yardımcı fiilin önüne geçerdi (ki akarom dobni), ama nem yardımcı fiilin önünü doldurduğu için önek ayrılmaz. dobni ki sırası yanlıştır; ki dobni yazım hatasıdır; kidobnom kişi ekli mastardır ve akar ile kullanılmaz; kidobva zarf-fiildir.",
+     "l": 3
+    },
+    {
+     "q": "Pontosan mikor ---- a budapesti járat a ferihegyi repülőtérről?",
+     "o": [
+      "elindulva",
+      "indulja el",
+      "elindul",
+      "el indul",
+      "indul el"
+     ],
+     "a": 4,
+     "e": "Soru sözcüğü (mikor) odak konumunu doldurur; bu yüzden önekli fiilde önek fiilin arkasına geçer: Mikor indul el? elindul nötr cümlede doğrudur ama soru sözcüğünden hemen sonra kullanılmaz; el indul yazım hatasıdır; indulja belirli çekimdir, oysa indul geçişsizdir ve nesne almaz; elindulva zarf-fiildir. Kural: soru sözcüğü + fiil + önek.",
+     "l": 1
+    },
+    {
+     "q": "Idén több mint ötven ország kutatói vesznek részt a nemzetközi projekt----.",
+     "o": [
+      "en",
+      "hez",
+      "re",
+      "nek",
+      "ben"
+     ],
+     "a": 4,
+     "e": "részt vesz (katılmak) kalıbı -ban/-ben hâlini yönetir: részt vesz valamiben. projekt ince ünlülü olduğu için -ben gelir: a projektben. Türkçedeki 'projeye katılmak' yönelme hâli çağrıştırdığından -re ve -hez en güçlü çeldiricilerdir, ama Macarca bu fiil iç bulunma hâli ister. -en yüzey, -nek verme ekidir. Fiili hâl ekiyle birlikte ezberleyin.",
+     "l": 1
+    },
+    {
+     "q": "Doktori disszertációjában a kisebbségi nyelvek megőrzés---- foglalkozik.",
+     "o": [
+      "ére",
+      "ében",
+      "étől",
+      "ével",
+      "éhez"
+     ],
+     "a": 3,
+     "e": "foglalkozik (ilgilenmek, uğraşmak) -val/-vel hâlini yönetir; iyelikli megőrzése sözcüğüne eklenince -vel ünsüz benzeşmesiyle megőrzésével olur. Türkçedeki 'bir konuyla ilgilenmek' ile örtüşür. -ére yönelme (gondol, figyel gibi fiillerle), -ében iç bulunma, -étől ayrılma, -éhez yaklaşma bildirir. Önce iyelik eki (-e), sonra hâl eki gelir.",
+     "l": 2
+    },
+    {
+     "q": "A tanulmány következtetései egy tízéves longitudinális vizsgálat ---- alapulnak.",
+     "o": [
+      "adataitól",
+      "adatain",
+      "adataiban",
+      "adataira",
+      "adataival"
+     ],
+     "a": 1,
+     "e": "alapul (dayanmak) -on/-en/-ön yüzey hâlini yönetir: valamin alapul. Çoğul iyelikli adatai sözcüğüne eklenince adatain olur. Türkçedeki 'verilere dayanmak' yönelme hâli çağrıştırdığı için adataira en güçlü çeldiricidir. adataival birliktelik, adataitól ayrılma, adataiban iç bulunma bildirir; hiçbiri alapul fiiliyle kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Az új adatvédelmi szabályozás minden uniós tagállam---- egyformán vonatkozik.",
+     "o": [
+      "ra",
+      "tól",
+      "val",
+      "ban",
+      "hoz"
+     ],
+     "a": 0,
+     "e": "vonatkozik (kapsamak, ilgilendirmek) -ra/-re hâlini yönetir: vonatkozik valamire. tagállam kalın ünlülü olduğundan -ra gelir: minden uniós tagállamra. -ban 'içinde' anlamı verir ve 'kapsamak' fiiliyle kullanılmaz; -tól ayrılma, -hoz yaklaşma, -val birliktelik bildirir. Akademik ve hukuki metinlerde vonatkozik çok sık geçer.",
+     "l": 1
+    },
+    {
+     "q": "A fesztivál szervezői ---- számítanak, hogy idén legalább tízezer látogató érkezik.",
+     "o": [
+      "attól",
+      "ahhoz",
+      "arra",
+      "azzal",
+      "abban"
+     ],
+     "a": 2,
+     "e": "számít (beklemek, hesaba katmak) -ra/-re hâlini yönetir: számít valamire. Ardından hogy-cümlesi geldiği için ana cümlede işaret zamiri aynı hâli taşır: arra számítanak, hogy ... . attól függ, azzal egyetért, abban biztos, ahhoz hozzájárul kalıplarına aittir. Boşluk bir işaret zamiriyse yan cümleye değil ana fiilin yönettiği hâle bakın.",
+     "l": 2
+    },
+    {
+     "q": "A kutatócsoport vezetője ---- biztos, hogy a kísérlet eredményei megismételhetők.",
+     "o": [
+      "azon",
+      "attól",
+      "arra",
+      "abban",
+      "azzal"
+     ],
+     "a": 3,
+     "e": "biztos (emin) sıfatı -ban/-ben hâlini yönetir: biztos valamiben. hogy-cümlesi geldiği için işaret zamiri abban olur: abban biztos, hogy ... (... olduğundan emin). Türkçedeki 'den emin olmak' ayrılma hâli çağrıştırdığından attól güçlü bir çeldiricidir. arra (számít), azzal (egyetért) ve azon (múlik) başka kalıpların zamirleridir.",
+     "l": 3
+    },
+    {
+     "q": "Sokan ---- tartanak, hogy a mesterséges intelligencia tömegesen szünteti meg a munkahelyeket.",
+     "o": [
+      "azzal",
+      "attól",
+      "arra",
+      "ahhoz",
+      "abban"
+     ],
+     "a": 1,
+     "e": "tart valamitől (bir şeyden korkmak, endişe etmek) kalıbı -tól/-től hâlini yönetir; hogy-cümlesi geldiği için ana cümlede işaret zamiri attól olur: attól tartanak, hogy ... (... diye endişe ediyorlar). tart fiili başka hâllerle başka anlamlar kazanır (valaminek tart: bir şey saymak); arra, azzal, abban ve ahhoz bu anlamı vermez. Aynı fiilin hâle göre değişen anlamları C1 düzeyinde sınanır.",
+     "l": 3
+    },
+    {
+     "q": "Az igazgató személyesen felelős a beruházás pénzügyi átláthatóság----.",
+     "o": [
+      "ára",
+      "ában",
+      "ától",
+      "ának",
+      "áért"
+     ],
+     "a": 4,
+     "e": "felelős (sorumlu) sıfatı -ért hâlini yönetir: felelős valamiért. iyelikli átláthatósága sözcüğüne eklenince átláthatóságáért olur. Türkçedeki 'den sorumlu' ayrılma hâli çağrıştırdığından -ától en güçlü çeldiricidir. -ának verme/tamlayan, -ában iç bulunma, -ára yönelme bildirir. -ért aynı zamanda 'uğruna' ve 'karşılığında' anlamlarında da kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Az új modell sok szempontból ---- az elődjére, csak a motorja erősebb.",
+     "o": [
+      "eltér",
+      "alapul",
+      "származik",
+      "hasonlít",
+      "függ"
+     ],
+     "a": 3,
+     "e": "Boşluk bu kez fiildir ve ipucu tümlecin hâl ekidir: elődjére (-re). -ra/-re ile kullanılan ve anlama uyan fiil hasonlít (benzemek) olur: hasonlít valamire. eltér ve függ -tól/-től, alapul -on/-en, származik -ból/-ből ister. Ayrıca csak a motorja erősebb ifadesi benzerliği gösterir. Hâl ekinden geriye doğru fiil seçmek YDS'de sık kullanılan bir stratejidir.",
+     "l": 2
+    },
+    {
+     "q": "Anyagi okok miatt a család idén kénytelen volt lemondani a nyári utazás----.",
+     "o": [
+      "ban",
+      "ra",
+      "tól",
+      "hoz",
+      "ról"
+     ],
+     "a": 4,
+     "e": "lemond (vazgeçmek) -ról/-ről hâlini yönetir: lemond valamiről. utazás kalın ünlülü olduğundan -ról gelir: az utazásról. Türkçedeki '-den vazgeçmek' ayrılma hâlini çağrıştırdığı için -tól en güçlü çeldiricidir; ancak Macarcada bu fiil yüzeyden ayrılma ekini (-ról) ister. -ra yönelme, -ban iç bulunma, -hoz yaklaşma bildirir.",
+     "l": 2
+    },
+    {
+     "q": "A szakszervezet ragaszkodik ----, hogy a béremelés minden dolgozóra kiterjedjen.",
+     "o": [
+      "azon",
+      "arra",
+      "attól",
+      "ahhoz",
+      "abban"
+     ],
+     "a": 3,
+     "e": "ragaszkodik (ısrar etmek, sıkı sıkıya bağlı kalmak) -hoz/-hez/-höz hâlini yönetir: ragaszkodik valamihez. hogy-cümlesi geldiği için işaret zamiri ahhoz olur. Yan cümledeki kiterjedjen bağlı kiptir, çünkü bir istek bildirir. arra Türkçedeki 'ısrar etmek' ile ilişkilendirilebilir ama yanlıştır; attól, abban, azon başka fiillerin kalıplarıdır.",
+     "l": 3
+    },
+    {
+     "q": "A város lakossága az elmúlt tíz évben húsz százalékkal ----.",
+     "o": [
+      "növesztett",
+      "növelt",
+      "nőtt",
+      "növeltek",
+      "növelte"
+     ],
+     "a": 2,
+     "e": "Özne a város lakossága, cümlede nesne yoktur; bu yüzden geçişsiz nő (artmak) fiilinin geçmişi gerekir: nőtt. növelte ve növelt geçişli növel (artırmak) fiilinin biçimleridir ve nesne ister; növeltek çoğuldur; növeszt 'uzatmak, büyütmek' (saç, sakal) anlamındadır. -kal/-kel ile verilen fark (húsz százalékkal) artışın miktarını bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Tavaly a cég saját mérnökei ---- ki az új navigációs szoftvert.",
+     "o": [
+      "fejlődtek",
+      "fejlesztettek",
+      "fejlesztették",
+      "fejlesztik",
+      "fejlesztett"
+     ],
+     "a": 2,
+     "e": "Nesne belirli (az új ... szoftvert), özne çoğul (mérnökei), zaman geçmiştir (tavaly) ve fiil geçişli olmalıdır: fejlesztették ki (geliştirdiler). fejlődtek geçişsiz fejlődik (gelişmek) fiilidir ve nesne alamaz; fejlesztettek belirsiz çekimdir; fejlesztik şimdiki zamandır; fejlesztett tekildir. Geçişlilik, çekim ve zaman bir arada sınanmıştır.",
+     "l": 3
+    },
+    {
+     "q": "Az új kezelésnek köszönhetően a beteg állapota gyorsan ----.",
+     "o": [
+      "javított",
+      "javíttatott",
+      "javítani",
+      "javította",
+      "javult"
+     ],
+     "a": 4,
+     "e": "Özne a beteg állapota (hastanın durumu), nesne yoktur; durum kendiliğinden düzeldiği için geçişsiz javul (iyileşmek, düzelmek) gerekir: javult. javította ve javított geçişli javít (onarmak, iyileştirmek) fiilidir ve nesne ister; javíttatott ettirgendir (onarttı); javítani mastardır. köszönhetően (sayesinde) sebebi bildirir, eylemi yapanı değil.",
+     "l": 1
+    },
+    {
+     "q": "A tanár a diákokkal hangosan ---- a verset az irodalomórán.",
+     "o": [
+      "felolvasott",
+      "felolvastatta",
+      "felolvasták",
+      "felolvasta",
+      "felolvastatott"
+     ],
+     "a": 1,
+     "e": "Öğretmen şiiri öğrencilere okutuyor: işi yapan kişi -val/-vel alır (a diákokkal) ve fiil ettirgen olur (-tat/-tet). Nesne belirli (a verset) olduğu için belirli çekim gerekir: felolvastatta. felolvasta ve felolvasott 'kendisi okudu' anlamına gelir; felolvastatott ettirgen ama belirsizdir; felolvasták çoğuldur ve tekil a tanár öznesiyle uyuşmaz.",
+     "l": 2
+    },
+    {
+     "q": "A bizottság az utolsó pillanatban még ---- a pályázati feltételeken.",
+     "o": [
+      "változtatott",
+      "változva",
+      "változtatta",
+      "változott",
+      "változtak"
+     ],
+     "a": 0,
+     "e": "valamin változtat (bir şeyde değişiklik yapmak) kalıbında tümleç yüzey hâli alır (feltételeken) ve doğrudan nesne yoktur; bu yüzden geçişli fiilin belirsiz çekimi gerekir: változtatott. változott geçişsizdir (değişti) ve bir özne-eylemci gerektirmez; változtatta belirli nesne (-t) ister; változtak çoğul ve geçişsizdir; változva zarf-fiildir. Hem fiil hem hâl kalıbı sınanır.",
+     "l": 3
+    },
+    {
+     "q": "A kormány jövő januártól húsz százalékkal ---- a minimálbért.",
+     "o": [
+      "emelkedik",
+      "emelkedett",
+      "emeli",
+      "emel",
+      "emeltet"
+     ],
+     "a": 2,
+     "e": "Özne a kormány, nesne belirli (a minimálbért); bu yüzden geçişli emel (yükseltmek) fiilinin belirli çekimi gerekir: emeli. Önekli olmasa da şimdiki zaman jövő januártól ile gelecek anlamı taşır. emelkedik geçişsizdir (yükselmek) ve nesne alamaz; emel belirsiz çekimdir; emelkedett geçmiş ve geçişsizdir; emeltet ettirgendir (yükseltir) ve anlamı bozar.",
+     "l": 2
+    },
+    {
+     "q": "A betegséget elsősorban a szúnyogok ----, ezért a hatóságok irtási programot indítottak.",
+     "o": [
+      "terjesztenek",
+      "terjesztették volna",
+      "terjesztik",
+      "terjednek",
+      "terjed"
+     ],
+     "a": 2,
+     "e": "Özne a szúnyogok (sivrisinekler, çoğul), nesne a betegséget (belirli) ve eylem geçişlidir: terjeszt (yaymak) → terjesztik. terjed ve terjednek geçişsiz 'yayılmak' fiilidir ve nesne alamaz; terjesztenek belirsiz çekimdir; terjesztették volna gerçek dışı koşul bildirir ve ezért ile anlatılan gerçek önlemle çelişir. Geçişli/geçişsiz çifti: terjed/terjeszt.",
+     "l": 2
+    },
+    {
+     "q": "Fontos, hogy minden résztvevő határidőre ---- a regisztrációs díjat.",
+     "o": [
+      "befizetné",
+      "befizeti",
+      "befizesse",
+      "befizetni",
+      "befizette"
+     ],
+     "a": 2,
+     "e": "Fontos, hogy ... (... önemli) gibi gereklilik ve istek bildiren kalıplardan sonra hogy-cümlesi bağlı kip ister. Nesne belirli (a ... díjat) olduğu için 3. tekil belirli bağlı kip gelir: befizesse. befizeti bildirme kipidir ve gereklilik anlamını taşımaz; befizetné şart kipidir; befizette geçmiş zamandır; befizetni mastardır ve hogy'dan sonra çekimli fiil gerekir.",
+     "l": 1
+    },
+    {
+     "q": "Bárcsak több időm ---- a felkészülésre a múlt hónapban!",
+     "o": [
+      "lett volna",
+      "lesz",
+      "volt",
+      "volna",
+      "lenne"
+     ],
+     "a": 0,
+     "e": "Bárcsak (keşke) gerçekleşmemiş bir isteği anlatır. Cümle geçmişe ait olduğu için (a múlt hónapban) geçmiş şart kipi gerekir: bárcsak lett volna (keşke olsaydı). volna ve lenne şimdiki şart kipidir, yani 'keşke şimdi olsa' anlamı verir ve zaman zarfıyla çelişir; lesz gelecek, volt düz geçmiştir ve istek bildirmez. Türkçedeki -saydı yapısı lett volna ile karşılanır.",
+     "l": 3
+    },
+    {
+     "q": "Ha jobban beszélnék magyarul, könnyebben ---- munkát Budapesten.",
+     "o": [
+      "találnék",
+      "találnám",
+      "találtam",
+      "találtam volna",
+      "találok"
+     ],
+     "a": 0,
+     "e": "Ha + şimdiki şart kipi (beszélnék) şimdiye ait gerçek dışı koşul kurar; sonuç kısmı da şimdiki şart kipinde olmalıdır. Nesne munkát belirsiz olduğundan belirsiz çekim gelir: találnék. találnám belirli çekimdir ve belirsiz nesneyle kullanılmaz; találtam volna geçmiş şarttır ve koşulla zaman uyumunu bozar; találok gerçek koşul, találtam düz geçmiş bildirir.",
+     "l": 3
+    },
+    {
+     "q": "Szeretném, ha a jövő heti megbeszélésen mindenki ----.",
+     "o": [
+      "részt vett volna",
+      "részt venne",
+      "részt vegyen",
+      "részt vevő",
+      "részt vesz"
+     ],
+     "a": 1,
+     "e": "Szeretném, ha ... (... -mesini isterdim) kalıbında ha bağlacından sonra şart kipi gelir: ha mindenki részt venne. Aynı istek szeretném, hogy ... ile kurulsaydı bağlı kip (részt vegyen) gerekirdi; bu yüzden részt vegyen bu cümlede en güçlü çeldiricidir. részt vesz bildirme kipidir; részt vett volna geçmiş şarttır ve jövő heti ile çelişir; részt vevő sıfat-fiildir.",
+     "l": 3
+    },
+    {
+     "q": "A gyanúsított úgy viselkedett, mintha semmit sem ---- a történtekről.",
+     "o": [
+      "tudna",
+      "tud",
+      "tudott",
+      "tudva",
+      "tudjon"
+     ],
+     "a": 0,
+     "e": "mintha (sanki) gerçek olmayan bir karşılaştırma kurar ve şart kipi ister: mintha semmit sem tudna (sanki hiçbir şey bilmiyormuş gibi). tud ve tudott bildirme kipidir ve 'sanki' anlamındaki gerçek dışılığı vermez; tudjon bağlı kiptir ve istek ya da amaç bildirir; tudva zarf-fiildir. mintha'dan sonra geçmiş şart (tudott volna) da mümkündür, ancak seçeneklerde yalnız tudna şart kipidir.",
+     "l": 3
+    },
+    {
+     "q": "A minisztérium azért indította el a programot, hogy minél több fiatal ---- a szakmunkásképzést.",
+     "o": [
+      "választaná",
+      "választotta",
+      "választ",
+      "választja",
+      "válassza"
+     ],
+     "a": 4,
+     "e": "azért ..., hogy ... yapısı amaç bildirir ve hogy-cümlesi bağlı kip ister: hogy ... válassza. Nesne belirli (a szakmunkásképzést) olduğu için belirli çekim gelir. választja bildirme kipidir ve amaç anlamı vermez; választaná şart kipidir; választotta geçmiş zamandır ve amaç bildiremez; választ belirsiz çekimli bildirme kipidir. Amaç cümlesi = hogy + bağlı kip.",
+     "l": 2
+    },
+    {
+     "q": "Az orvos megtiltotta, hogy a beteg a műtét után egy hétig ----.",
+     "o": [
+      "sportolni",
+      "sportoljon",
+      "sportol",
+      "sportolna",
+      "sportolt"
+     ],
+     "a": 1,
+     "e": "Yasak bildiren megtilt (yasaklamak) fiilinden sonra gelen hogy-cümlesi bağlı kip ister: megtiltotta, hogy ... sportoljon (spor yapmasını yasakladı). sportol bildirme kipidir; sportolna şart kipidir ve yasak anlamı vermez; sportolt geçmiş zamandır; sportolni mastardır ve hogy'dan sonra kullanılmaz. Emir, istek, öneri ve yasak fiilleri (kér, javasol, megtilt, követel) bağlı kip ister.",
+     "l": 1
+    },
+    {
+     "q": "A konferencián ---- kutatók többsége doktorandusz volt.",
+     "o": [
+      "előadó",
+      "előadandó",
+      "előadható",
+      "előadva",
+      "előadott"
+     ],
+     "a": 0,
+     "e": "İsmi (kutatók) niteleyen ve eylemi yapanı gösteren sıfat-fiil -ó/-ő ile kurulur: előadó kutatók (sunum yapan araştırmacılar). előadott edilgen anlam taşır (sunulmuş) ve kişiyi nitelemez; előadandó 'sunulması gereken', előadható 'sunulabilir' anlamındadır ve kutatók ile anlamsız olur; előadva zarf-fiildir ve isim nitelemez. Etken ortaç (-ó) ile edilgen ortaç (-t) ayrımı sınanır.",
+     "l": 1
+    },
+    {
+     "q": "A tavaly ---- törvény jelentősen megváltoztatta a lakásbérleti piacot.",
+     "o": [
+      "elfogadható",
+      "elfogadott",
+      "elfogadva",
+      "elfogadandó",
+      "elfogadó"
+     ],
+     "a": 1,
+     "e": "Yasa tavaly kabul edildi; tamamlanmış ve edilgen anlam geçmiş ortaçla (-t/-tt) verilir: a tavaly elfogadott törvény (geçen yıl kabul edilen yasa). elfogadó 'kabul eden' (etken) anlam taşır; elfogadandó 'kabul edilmesi gereken' tavaly ile çelişir; elfogadható 'kabul edilebilir' demektir; elfogadva zarf-fiildir ve isim nitelemez. Zaman zarfı ortaç seçiminde ana ipucudur.",
+     "l": 1
+    },
+    {
+     "q": "A múzeum hétfőnként ---- tart, ezért inkább kedden látogattunk el oda.",
+     "o": [
+      "zárni",
+      "zárva",
+      "záró",
+      "zárt",
+      "zárandó"
+     ],
+     "a": 1,
+     "e": "zárva tart (kapalı olmak) ve nyitva tart (açık olmak) -va/-ve zarf-fiiliyle kurulan kalıplaşmış ifadelerdir; bir durumu bildirir. zárt sıfat ya da geçmiş ortaçtır ve tart ile kalıp oluşturmaz; záró 'kapanış' anlamında sıfattır (záróünnepség); zárandó 'kapatılması gereken'; zárni mastardır ve 'kapatmayı sürdürür' gibi anlamsız bir yapı kurar. Kalıbı bütün olarak öğrenin.",
+     "l": 2
+    },
+    {
+     "q": "Ez a hiba sajnos ----: a teljes rendszert újra kell telepíteni.",
+     "o": [
+      "javítható",
+      "javító",
+      "javíthatatlan",
+      "javítandó",
+      "javított"
+     ],
+     "a": 2,
+     "e": "İki noktadan sonraki açıklama (bütün sistem yeniden kurulmalı) hatanın onarılamaz olduğunu gösterir. Olanaksızlık -hatatlan/-hetetlen ekiyle verilir: javíthatatlan (onarılamaz). javítható tersini söyler (onarılabilir); javítandó 'onarılması gereken' anlamındadır ve yeniden kurma gerekçesini vermez; javított 'onarılmış', javító 'onaran' demektir. -ható ile -hatatlan karşıtlığı sık sorulur.",
+     "l": 2
+    },
+    {
+     "q": "Amikor beléptem, a levél gondosan ---- feküdt az asztalon.",
+     "o": [
+      "lezárandó",
+      "lezárva",
+      "lezárni",
+      "lezárt",
+      "lezáró"
+     ],
+     "a": 1,
+     "e": "fekszik, van, áll gibi durum fiilleriyle birlikte -va/-ve zarf-fiili bir nesnenin hangi durumda olduğunu anlatır: a levél lezárva feküdt (mektup kapalı/mühürlü bir hâlde duruyordu). lezárt sıfattır ve ismin önünde kullanılır (a lezárt levél), yüklemi tamamlamaz; lezáró etken anlam taşır; lezárandó 'kapatılması gereken' demektir; lezárni mastardır. Durum bildiren -va/-ve C1 düzeyinde sorulur.",
+     "l": 3
+    },
+    {
+     "q": "A hét végéig még ki kell ---- a kérdőívet, különben nem kapunk igazolást.",
+     "o": [
+      "töltenetek",
+      "töltünk",
+      "töltenem",
+      "töltjük",
+      "töltenünk"
+     ],
+     "a": 4,
+     "e": "kell ile zorunluluk kişi ekli mastarla anlatılır; kişi, ikinci yan cümledeki kapunk (biz alırız) ile belirlenir: ki kell töltenünk. töltenem 'benim doldurmam' anlamına gelir ve kapunk ile uyuşmaz; töltenetek 2. çoğul kişidir; töltünk ve töltjük çekimli fiildir ve kell'den sonra mastar yerine kullanılamaz. Kişi ekli mastar: -nom/-nem, -nod/-ned, -nia/-nie, -nunk/-nünk, -notok/-netek, -niuk/-niük.",
+     "l": 3
+    },
+    {
+     "q": "A kutatók átfogó ---- végeztek a Balaton vízminőségének romlásával kapcsolatban.",
+     "o": [
+      "vizsgáztatásokat",
+      "vizsgákat",
+      "vizsgálatokat",
+      "kiállításokat",
+      "felvételiket"
+     ],
+     "a": 2,
+     "e": "'Bilimsel inceleme yapmak' anlamı vizsgálatot végez eşdizimiyle kurulur: vizsgálatokat végeztek. vizsga 'sınav', vizsgáztatás 'sınav yaptırma' anlamındadır; aynı kökten geldikleri için Türk adayları yanıltır. kiállítás 'sergi', felvételi 'giriş sınavı' demektir ve su kalitesiyle ilgisi yoktur. Kelime sorularında aynı kökten türemiş sözcüklerin anlam farkını bilmek gerekir.",
+     "l": 1
+    },
+    {
+     "q": "A kutatócsoport abból a ---- indult ki, hogy a két jelenség között ok-okozati kapcsolat van, ezt azonban a mérések nem igazolták.",
+     "o": [
+      "eredményből",
+      "következményből",
+      "ellenvetésből",
+      "feltételezésből",
+      "megállapításból"
+     ],
+     "a": 3,
+     "e": "Ölçümlerle doğrulanmayan, araştırmanın başlangıç noktası olan düşünce bir varsayımdır: feltételezés. kiindul valamiből (bir şeyden yola çıkmak) -ból/-ből ister. következmény 'sonuç, etki', eredmény 'bulgu, sonuç' ve megállapítás 'saptama' araştırmanın sonunda ortaya çıkar, başında değil; ellenvetés 'itiraz' demektir. Bağlamdaki 'doğrulanmadı' bilgisi varsayımı işaret eder.",
+     "l": 2
+    },
+    {
+     "q": "A szakértők szerint a munkanélküliség csökkenésében több ---- is szerepet játszott, például a turizmus fellendülése.",
+     "o": [
+      "tétel",
+      "tényező",
+      "tájékoztató",
+      "tanú",
+      "tünet"
+     ],
+     "a": 1,
+     "e": "Bir sonucu birlikte doğuran etkenler tényező sözcüğüyle anlatılır: több tényező is szerepet játszott (birçok etken rol oynadı). tünet 'belirti' (hastalık bağlamı), tanú 'tanık', tétel 'madde, kalem; teorem', tájékoztató 'bilgilendirme' demektir. például ile verilen turizmin canlanması bir etkenin örneğidir. Akademik metinlerde tényező, ok ve befolyás sık birlikte kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "A régészeti leletek egyértelműen ----, hogy a területen már a bronzkorban is éltek emberek.",
+     "o": [
+      "bizonyítják",
+      "bíznak",
+      "biztosítanak",
+      "bizonyulnak",
+      "bírálják"
+     ],
+     "a": 0,
+     "e": "Buluntuların bir olguyu kanıtlaması bizonyít (kanıtlamak) fiiliyle anlatılır; hogy-cümlesi belirli nesne sayıldığından belirli çekim gelir: bizonyítják. bizonyul 'bir şey olduğu ortaya çıkmak' anlamındadır ve -nak/-nek ile kullanılır (hasznosnak bizonyul); bízik 'güvenmek', biztosít 'sağlamak, güvenceye almak', bírál 'eleştirmek' demektir. Benzer görünen köklerin anlam farkı sık sınanır.",
+     "l": 2
+    },
+    {
+     "q": "Számos tanulmány szerint az időjárás jelentősen ---- az emberek vásárlási szokásait.",
+     "o": [
+      "befolyásol",
+      "befogadja",
+      "befolyik",
+      "befolyásolja",
+      "beavatkozik"
+     ],
+     "a": 3,
+     "e": "'Etkilemek' anlamı befolyásol fiiliyle verilir; nesne belirli (az emberek ... szokásait) olduğu için belirli çekim gerekir: befolyásolja. befolyásol doğru fiil ama belirsiz çekimdedir; befolyik 'içeri akmak', beavatkozik 'müdahale etmek' (-ba/-be ister), befogad 'kabul etmek, barındırmak' anlamındadır. Hem kelime hem çekim aynı anda sınanmıştır.",
+     "l": 3
+    },
+    {
+     "q": "A rendszeres védőoltások segítenek ---- a súlyos fertőző betegségeket.",
+     "o": [
+      "előrejelezni",
+      "megelőlegezni",
+      "elősegíteni",
+      "előidézni",
+      "megelőzni"
+     ],
+     "a": 4,
+     "e": "Aşıların işlevi hastalıkları önlemektir: megelőz (önlemek) → segítenek megelőzni. előidéz 'neden olmak' anlamındadır ve tam tersini söyler; elősegít 'kolaylaştırmak, desteklemek' de olumlu bir şeyi ilerletmek için kullanılır ve hastalıkla anlamsız olur; előrejelez 'tahmin etmek', megelőlegez 'önceden ödemek, avans vermek' demektir. elő- önekli sözcükler birbirine çok benzediği için dikkat ister.",
+     "l": 3
+    },
+    {
+     "q": "A bíróság várhatóan a jövő héten ---- döntést az ügyben.",
+     "o": [
+      "csinál",
+      "tart",
+      "hoz",
+      "vesz",
+      "ad"
+     ],
+     "a": 2,
+     "e": "Macarcada 'karar vermek' döntést hoz eşdizimiyle kurulur (kelime kelime 'karar getirmek'). Türkçeden birebir çeviri ad (verir) seçeneğine götürür, ama döntést ad Macarcada kullanılmaz. csinál 'yapmak', vesz 'almak', tart 'tutmak' fiilleri de döntés ile eşdizim oluşturmaz. Benzer eşdizimler: intézkedést hoz (önlem almak), határozatot hoz (karar almak).",
+     "l": 1
+    },
+    {
+     "q": "A nyelvtanulásban a motiváció kulcsfontosságú szerepet ----.",
+     "o": [
+      "mutat",
+      "ad",
+      "csinál",
+      "játszik",
+      "nyer"
+     ],
+     "a": 3,
+     "e": "'Rol oynamak' Macarcada da szerepet játszik eşdizimiyle kurulur: kulcsfontosságú szerepet játszik (kilit rol oynar). csinál 'yapmak', ad 'vermek', mutat 'göstermek', nyer 'kazanmak' demektir ve szerep ile bu anlamı kurmaz. Bu eşdizim Türkçeyle örtüştüğü için kolaydır; aynı anlam resmî üslupta szerepet tölt be ile de verilebilir. Akademik metinlerde çok sık geçer.",
+     "l": 1
+    },
+    {
+     "q": "A hétvégi vihar jelentős ---- okozott a gyümölcsösökben.",
+     "o": [
+      "kárt",
+      "hasznot",
+      "kártérítést",
+      "kárpótlást",
+      "károsultat"
+     ],
+     "a": 0,
+     "e": "Fırtınanın meyve bahçelerinde neden olduğu şey zarardır: kárt okoz (zarara yol açmak). haszon 'yarar, kâr' anlamca terstir; kárpótlás 'tazminat, telafi' ve kártérítés 'zarar tazminatı' zarardan sonra ödenen bedeldir ve okoz ile anlamsız olur; károsult 'zarar gören kişi' demektir. Aynı kökten (kár) türemiş sözcükler kelime sorularında sık çeldirici olarak verilir.",
+     "l": 1
+    },
+    {
+     "q": "A vizsgálóbizottság ----, hogy a balesetet emberi mulasztás okozta.",
+     "o": [
+      "előállította",
+      "megállapodott",
+      "felállította",
+      "megállt",
+      "megállapította"
+     ],
+     "a": 4,
+     "e": "Bir inceleme kurulunun bir olguyu saptaması megállapít (tespit etmek) fiiliyle anlatılır; hogy-cümlesi nesne olduğundan belirli çekim gelir: megállapította. megállapodik 'anlaşmaya varmak' anlamındadır ve -ban/-ben ister; megáll 'durmak', előállít 'üretmek', felállít 'kurmak, dikmek' demektir. megállapít ile megállapodik ayrımı YDS'de klasik bir tuzaktır.",
+     "l": 3
+    },
+    {
+     "q": "A miniszter ---- elutasította az újságírók vádjait, és bizonyítékokat is bemutatott.",
+     "o": [
+      "hálásan",
+      "határozottan",
+      "határtalanul",
+      "hiányosan",
+      "haszontalanul"
+     ],
+     "a": 1,
+     "e": "İddiaları reddedip kanıt sunan bir bakanın tutumu kararlılıktır: határozottan elutasította (kesin bir dille reddetti). határtalanul 'sınırsızca', hiányosan 'eksik biçimde', hálásan 'minnetle', haszontalanul 'boş yere' anlamındadır ve elutasít fiiliyle doğal bir eşdizim kurmaz. határozott (kararlı) sözcüğü határ (sınır) kökünden gelse de anlamı farklıdır.",
+     "l": 2
+    },
+    {
+     "q": "'Araştırmanın sonuçları, uyku eksikliğinin dikkat süresini kısalttığını gösteriyor.' cümlesinin Macarca karşılığı hangisidir?",
+     "o": [
+      "A kutatás eredményei azt mutatják, hogy az alváshiány nem befolyásolja a figyelem időtartamát.",
+      "A kutatás eredményei azt mutatják, hogy az alváshiány lerövidíti a figyelem időtartamát.",
+      "Ha a kutatás eredményei igazak, az alváshiány lerövidítheti a figyelem időtartamát.",
+      "A kutatás eredményei szerint a figyelem hiánya lerövidíti az alvás időtartamát.",
+      "A kutatás eredményei azt mutatták, hogy az alváshiány meghosszabbítja a figyelem időtartamát."
+     ],
+     "a": 1,
+     "e": "Türkçe cümlede yüklem şimdiki zamandadır (gösteriyor), neden uyku eksikliği, etkilenen dikkat süresidir ve etki kısaltmaktır. Doğru seçenek bunların hepsini korur: azt mutatják, hogy az alváshiány lerövidíti. meghosszabbítja anlamı tersine çevirir; a figyelem hiánya ... az alvás neden ile sonucu yer değiştirir; Ha ... igazak metinde olmayan bir koşul ekler; nem befolyásolja olumsuzluk katar.",
+     "l": 2
+    },
+    {
+     "q": "'Bár a gyógyszer hatásos, mellékhatásai miatt csak orvosi felügyelet mellett szedhető.' cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "İlaç etkili olsa da yan etkileri nedeniyle hekimler onu artık reçete etmiyor.",
+      "İlaç etkili değildir; bu yüzden yalnızca hekim gözetiminde kullanılmalıdır.",
+      "İlacın yan etkileri, hekim gözetiminde kullanıldığında tamamen ortadan kalkar.",
+      "İlaç etkili olsa da yan etkileri nedeniyle yalnızca hekim gözetiminde kullanılabilir.",
+      "İlaç etkili olduğu için yan etkilerine rağmen hekim gözetimi olmadan kullanılabilir."
+     ],
+     "a": 3,
+     "e": "Bár ödünleme bildirir (-se de), miatt neden (nedeniyle), csak ... mellett 'yalnızca ... gözetiminde', szedhető ise -ható/-hető olanak ortacıdır (kullanılabilir). Doğru seçenek dört ögeyi de korur. 'etkili olduğu için' ödünlemeyi nedene çevirir ve gözetimi kaldırır; 'etkili değildir' olumsuzluk ekler; 'yan etkiler ortadan kalkar' metinde yoktur; 'reçete etmiyor' kullanım olanağını yasağa çevirir.",
+     "l": 2
+    },
+    {
+     "q": "'Belediye eski köprüyü bir mühendislik firmasına yeniden inşa ettirdi.' cümlesinin Macarca karşılığı hangisidir?",
+     "o": [
+      "Az önkormányzat egy mérnökirodával újjáépíttette a régi hidat.",
+      "Az önkormányzat egy mérnökirodának újjáépítette a régi hidat.",
+      "Egy mérnökiroda az önkormányzattal építtette újjá a régi hidat.",
+      "Az önkormányzat és egy mérnökiroda közösen építette újjá a régi hidat.",
+      "Az önkormányzat egy mérnökirodával újjáépítteti a régi hidat."
+     ],
+     "a": 0,
+     "e": "'İnşa ettirmek' ettirgen -tat/-tet ile verilir (újjáépíttet) ve işi yapan firma -val/-vel alır: egy mérnökirodával újjáépíttette. -nak ile kurulan seçenek Türkçedeki '-e yaptırmak' yönelmesini birebir aktarır ve ettirgeni de kaldırır; 'Egy mérnökiroda az önkormányzattal' kimin kime yaptırdığını tersine çevirir; újjáépítteti şimdiki/gelecek zamandır; közösen 'birlikte inşa ettiler' anlamı verir ve ettirgeni yok eder.",
+     "l": 3
+    },
+    {
+     "q": "'A projekt csak akkor valósítható meg, ha a kormány további forrásokat biztosít.' cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Proje hayata geçirilmeli, çünkü hükûmet ek kaynak sağladı.",
+      "Proje ancak hükûmet ek kaynak sağlarsa hayata geçirilebilir.",
+      "Proje, hükûmet ek kaynak sağlamasa da hayata geçirilebilir.",
+      "Hükûmet ek kaynak sağlarsa projeyi hayata geçirmek zorunda kalacak.",
+      "Hükûmet ek kaynak sağladığı için proje hayata geçirildi."
+     ],
+     "a": 1,
+     "e": "csak akkor ..., ha ... 'ancak ... -rsa' anlamında zorunlu koşul bildirir; megvalósítható -ható/-hető ortacıyla 'hayata geçirilebilir' demektir. Doğru seçenek koşulu ve olanağı korur. 'sağladığı için ... geçirildi' koşulu gerçekleşmiş nedene çevirir; 'sağlamasa da' koşulu ortadan kaldırır; 'zorunda kalacak' olanağı zorunluluğa çevirir ve özneyi değiştirir; 'geçirilmeli, çünkü' gereklilik ve neden ekler.",
+     "l": 1
+    },
+    {
+     "q": "'Size bu konuda yardım edebilmem için daha fazla bilgiye ihtiyacım var.' cümlesinin Macarca karşılığı hangisidir?",
+     "o": [
+      "Ha segítettem volna Önnek ebben az ügyben, több információm lett volna.",
+      "Ahhoz, hogy segíteni tudjak Önnek ebben az ügyben, több információra van szükségem.",
+      "Ahhoz, hogy segíteni tudjak Önnek ebben az ügyben, kevesebb információ is elég.",
+      "Ahhoz, hogy segíteni tudjon nekem ebben az ügyben, több információra van szüksége.",
+      "Mivel segítettem Önnek ebben az ügyben, több információra van szükségem."
+     ],
+     "a": 1,
+     "e": "'-ebilmem için' amaç bildirir ve Macarcada Ahhoz, hogy ... + bağlı kip ile kurulur (segíteni tudjak); 'size' resmî Önnek, 'ihtiyacım var' van szükségem valamire kalıbıdır. 'segíteni tudjon nekem' yardım edenle edileni yer değiştirir; Mivel amaç yerine neden bildirir; Ha ... volna geçmiş gerçek dışı koşuldur; kevesebb ... is elég 'daha az bilgi de yeter' diyerek anlamı tersine çevirir.",
+     "l": 3
+    },
+    {
+     "q": "Ez nem az én jegyzetfüzetem, hanem Péter----; ő hagyta itt reggel.",
+     "o": [
+      "vel",
+      "től",
+      "é",
+      "nek",
+      "ét"
+     ],
+     "a": 2,
+     "e": "Sahiplik zamiri işlevindeki -é eki 'birinin olan' anlamı verir: Péteré (Péter'inki). Cümle 'bu benim defterim değil, Péter'inki' demektedir; yüklem yalın olduğu için ek -é olarak kalır. -nek verme ya da tamlayan ekidir ve tek başına 'onunki' anlamı vermez; -ét aynı ekin nesne biçimidir ve yüklemde kullanılmaz; -től ayrılma, -vel birliktelik bildirir.",
+     "l": 1
     }
    ]
   },
@@ -1019,6 +1890,877 @@
      ],
      "a": 3,
      "e": "Olumsuz soruda dört seçenek metinden çıkar, biri çıkmaz. 1 Temmuz–15 Ağustos yaklaşık bir buçuk aydır; akadálymentes bejárat tekerlekli sandalyeyle girişi anlatır; şube Kossuth sokağındadır; kitaplar şubeye iade edilebilir. Çalışma saatlerinin uzayacağından ise hiç söz edilmez; bu yüzden metinden çıkmayan ifade odur. Olumsuz soruda her seçeneği metinde tek tek doğrulayın.",
+     "l": 2
+    },
+    {
+     "q": "A világon ma beszélt mintegy hétezer nyelv közel fele veszélyeztetett. (1)---- a nyelvek többségét csak néhány ezer ember beszéli, egyetlen generációváltás is elég lehet ahhoz, (2)---- egy nyelv végleg eltűnjön. A nyelvészek ezért egyre több kihalófélben lévő nyelvet (3)---- hangfelvételek és szótárak segítségével. A dokumentálás (4)---- önmagában nem elég: a nyelv csak akkor marad életben, ha a családok is továbbadják a gyermekeiknek. Ebben a folyamatban az iskoláknak és a helyi közösségeknek (5)---- szerepük van.\n\n(1) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "Mivel",
+      "Sőt",
+      "Bár",
+      "Mintha",
+      "Hogy"
+     ],
+     "a": 0,
+     "e": "Boşluklu yan cümle (nyelvlerin çoğunu yalnızca birkaç bin kişinin konuşması) ana cümledeki olgunun (tek bir kuşak değişiminin yetebilmesi) nedenidir; neden bildiren bağlaç Mivel (-dığı için) gerekir. Bár ödünleme kurar ve beklenene aykırı bir sonuç ister; Hogy amaç ya da içerik bildirir; Mintha 'sanki' anlamındadır; Sőt bir düşünceyi güçlendirir ve cümle başında yan cümle kuramaz.",
+     "l": 1
+    },
+    {
+     "q": "A világon ma beszélt mintegy hétezer nyelv közel fele veszélyeztetett. (1)---- a nyelvek többségét csak néhány ezer ember beszéli, egyetlen generációváltás is elég lehet ahhoz, (2)---- egy nyelv végleg eltűnjön. A nyelvészek ezért egyre több kihalófélben lévő nyelvet (3)---- hangfelvételek és szótárak segítségével. A dokumentálás (4)---- önmagában nem elég: a nyelv csak akkor marad életben, ha a családok is továbbadják a gyermekeiknek. Ebben a folyamatban az iskoláknak és a helyi közösségeknek (5)---- szerepük van.\n\n(2) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "ahogy",
+      "amely",
+      "mint",
+      "ha",
+      "hogy"
+     ],
+     "a": 4,
+     "e": "elég ahhoz, hogy ... (… için yeterli) kalıbında ana cümledeki ahhoz işaret zamiri bir hogy-cümlesini haber verir; yan cümledeki eltűnjön bağlı kipi de amaç/sonuç anlamını doğrular. mint karşılaştırma, amely ilgi zamiri, ha koşul, ahogy 'nasıl ki' anlamındadır; hiçbiri ahhoz ile kalıp oluşturmaz. Cloze'da ana cümlede ahhoz, arra, azt gibi işaret zamirleri görünce hogy bekleyin.",
+     "l": 1
+    },
+    {
+     "q": "A világon ma beszélt mintegy hétezer nyelv közel fele veszélyeztetett. (1)---- a nyelvek többségét csak néhány ezer ember beszéli, egyetlen generációváltás is elég lehet ahhoz, (2)---- egy nyelv végleg eltűnjön. A nyelvészek ezért egyre több kihalófélben lévő nyelvet (3)---- hangfelvételek és szótárak segítségével. A dokumentálás (4)---- önmagában nem elég: a nyelv csak akkor marad életben, ha a családok is továbbadják a gyermekeiknek. Ebben a folyamatban az iskoláknak és a helyi közösségeknek (5)---- szerepük van.\n\n(3) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "dokumentálva",
+      "dokumentálódnak",
+      "dokumentálnak",
+      "dokumentálják",
+      "dokumentálandók"
+     ],
+     "a": 2,
+     "e": "Nesne egyre több ... nyelvet niceleyiciyle gelir ve belirsiz sayılır; bu yüzden fiil belirsiz çekimdedir: egyre több nyelvet dokumentálnak (giderek daha çok dili belgeliyorlar). dokumentálják belirli çekimdir ve a nyelveket gibi belirli bir nesne ister; dokumentálódnak dönüşlü-edilgen anlam taşır ve nesne alamaz; dokumentálva zarf-fiil, dokumentálandók ortaçtır ve yüklem işlevini karşılamaz.",
+     "l": 3
+    },
+    {
+     "q": "A világon ma beszélt mintegy hétezer nyelv közel fele veszélyeztetett. (1)---- a nyelvek többségét csak néhány ezer ember beszéli, egyetlen generációváltás is elég lehet ahhoz, (2)---- egy nyelv végleg eltűnjön. A nyelvészek ezért egyre több kihalófélben lévő nyelvet (3)---- hangfelvételek és szótárak segítségével. A dokumentálás (4)---- önmagában nem elég: a nyelv csak akkor marad életben, ha a családok is továbbadják a gyermekeiknek. Ebben a folyamatban az iskoláknak és a helyi közösségeknek (5)---- szerepük van.\n\n(4) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "ráadásul",
+      "azonban",
+      "például",
+      "tehát",
+      "ugyanis"
+     ],
+     "a": 1,
+     "e": "Önceki cümle dilbilimcilerin belgeleme çalışmasını anlatır, boşluklu cümle ise bunun tek başına yeterli olmadığını söyler: karşıtlık bildiren azonban (ancak) gerekir. tehát bir sonuç çıkarır ve 'yeterli değil' yargısıyla mantık kurmaz; ugyanis bir açıklama getirir; például bir örnek sunar; ráadásul aynı yönde ek bilgi ekler. Cloze'da iki cümle arasındaki ilişkinin yönünü (zıtlık, sonuç, ekleme) belirleyin.",
+     "l": 2
+    },
+    {
+     "q": "A világon ma beszélt mintegy hétezer nyelv közel fele veszélyeztetett. (1)---- a nyelvek többségét csak néhány ezer ember beszéli, egyetlen generációváltás is elég lehet ahhoz, (2)---- egy nyelv végleg eltűnjön. A nyelvészek ezért egyre több kihalófélben lévő nyelvet (3)---- hangfelvételek és szótárak segítségével. A dokumentálás (4)---- önmagában nem elég: a nyelv csak akkor marad életben, ha a családok is továbbadják a gyermekeiknek. Ebben a folyamatban az iskoláknak és a helyi közösségeknek (5)---- szerepük van.\n\n(5) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "hiányzó",
+      "véletlenszerű",
+      "kizárólagos",
+      "elhanyagolható",
+      "meghatározó"
+     ],
+     "a": 4,
+     "e": "Paragraf, dilin ancak aileler aktardığında yaşayacağını söyler ve okullarla toplulukların bu süreçteki önemini vurgular; uygun sıfat meghatározó (belirleyici) olur. elhanyagolható 'önemsiz' vurguyla çelişir; véletlenszerű 'rastlantısal' ve hiányzó 'eksik' anlamca uymaz; kizárólagos 'tek, münhasır' rol demektir, oysa metin ailelere de rol verir. Mutlak anlamlı sözcükler cloze'da da tuzak olarak kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "A mikroműanyagok olyan apró műanyagrészecskék, (1)---- mérete nem haladja meg az öt millimétert. Ezek a részecskék (2)---- az óceánokban, hanem a hegyi tavakban és az ivóvízben is kimutathatók. Egyes kutatások szerint (3)---- az emberi szervezetbe is, elsősorban a táplálékon keresztül. Egészségügyi hatásaikról (4)---- keveset tudunk, ezért a tudósok további hosszú távú vizsgálatokat sürgetnek. Addig is a legfontosabb teendő a műanyag-felhasználás (5)----.\n\n(1) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "amelyek",
+      "ahol",
+      "amelyeknek",
+      "amelyeket",
+      "amelyekben"
+     ],
+     "a": 2,
+     "e": "İlgi zamiri önceki çoğul isme (részecskék) gönderme yapar ve ilgi cümlesinde iyelikli mérete sözcüğünün sahibidir; sahiplik ilişkisi -nak/-nek ile kurulur: amelyeknek ... mérete (boyutu ... olan). amelyek özne, amelyeket nesne biçimidir ve iyelik kuramaz; amelyekben iç bulunma bildirir ve iyelik kuramaz; ahol yer bildirir. İlgi zamirinin biçimini ilgi cümlesindeki görev belirler.",
+     "l": 3
+    },
+    {
+     "q": "A mikroműanyagok olyan apró műanyagrészecskék, (1)---- mérete nem haladja meg az öt millimétert. Ezek a részecskék (2)---- az óceánokban, hanem a hegyi tavakban és az ivóvízben is kimutathatók. Egyes kutatások szerint (3)---- az emberi szervezetbe is, elsősorban a táplálékon keresztül. Egészségügyi hatásaikról (4)---- keveset tudunk, ezért a tudósok további hosszú távú vizsgálatokat sürgetnek. Addig is a legfontosabb teendő a műanyag-felhasználás (5)----.\n\n(2) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "valamint",
+      "sem",
+      "akár",
+      "nemcsak",
+      "csak"
+     ],
+     "a": 3,
+     "e": "Cümlenin ikinci yarısındaki hanem ... is yapısı ilk yarıda nemcsak gerektirir: nemcsak az óceánokban, hanem ... is (yalnız okyanuslarda değil, ... da). csak tek başına 'yalnızca' demektir ve hanem ile çelişir; sem olumsuz bir dizi kurar; valamint 've, ayrıca' anlamındadır ve hanem ile kalıp kurmaz; akár ikili yapısı akár ..., akár ... biçiminde kullanılır. İkili bağlacın bir yarısı diğerini belirler.",
+     "l": 1
+    },
+    {
+     "q": "A mikroműanyagok olyan apró műanyagrészecskék, (1)---- mérete nem haladja meg az öt millimétert. Ezek a részecskék (2)---- az óceánokban, hanem a hegyi tavakban és az ivóvízben is kimutathatók. Egyes kutatások szerint (3)---- az emberi szervezetbe is, elsősorban a táplálékon keresztül. Egészségügyi hatásaikról (4)---- keveset tudunk, ezért a tudósok további hosszú távú vizsgálatokat sürgetnek. Addig is a legfontosabb teendő a műanyag-felhasználás (5)----.\n\n(3) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "bejutva",
+      "bejutnak",
+      "bejutottak volna",
+      "bejuttatják",
+      "kijutnak"
+     ],
+     "a": 1,
+     "e": "Cümle, parçacıkların besinlerle insan vücuduna girdiğini söyler; özne önceki cümledeki részecskék'tir ve -ba/-be yönelme hâli (szervezetbe) bir içeri girme fiili ister: bejutnak. bejuttatják geçişli ettirgendir ve nesne ister; kijutnak 'dışarı çıkmak' anlamıyla yönü tersine çevirir; bejutottak volna gerçek dışı geçmiştir ve araştırma bulgusuyla uyuşmaz; bejutva zarf-fiildir.",
+     "l": 2
+    },
+    {
+     "q": "A mikroműanyagok olyan apró műanyagrészecskék, (1)---- mérete nem haladja meg az öt millimétert. Ezek a részecskék (2)---- az óceánokban, hanem a hegyi tavakban és az ivóvízben is kimutathatók. Egyes kutatások szerint (3)---- az emberi szervezetbe is, elsősorban a táplálékon keresztül. Egészségügyi hatásaikról (4)---- keveset tudunk, ezért a tudósok további hosszú távú vizsgálatokat sürgetnek. Addig is a legfontosabb teendő a műanyag-felhasználás (5)----.\n\n(4) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "teljesen",
+      "egyelőre",
+      "egykor",
+      "mindig is",
+      "végre"
+     ],
+     "a": 1,
+     "e": "Sağlık etkileri hakkında 'şimdilik az şey biliyoruz' denmekte, bu yüzden bilim insanları yeni araştırmalar istemektedir; zaman sınırlaması egyelőre (şimdilik) ile verilir. végre 'nihayet' olumlu bir sonuca varmayı anlatır; egykor 'bir zamanlar' geçmişi bildirir ve tudunk şimdiki zamanıyla çelişir; teljesen 'tamamen' keveset ile anlamsızdır; mindig is 'her zaman' yeni araştırma isteğini gerekçelendirmez.",
+     "l": 2
+    },
+    {
+     "q": "A mikroműanyagok olyan apró műanyagrészecskék, (1)---- mérete nem haladja meg az öt millimétert. Ezek a részecskék (2)---- az óceánokban, hanem a hegyi tavakban és az ivóvízben is kimutathatók. Egyes kutatások szerint (3)---- az emberi szervezetbe is, elsősorban a táplálékon keresztül. Egészségügyi hatásaikról (4)---- keveset tudunk, ezért a tudósok további hosszú távú vizsgálatokat sürgetnek. Addig is a legfontosabb teendő a műanyag-felhasználás (5)----.\n\n(5) numaralı boşluğa hangisi getirilmelidir?",
+     "o": [
+      "csökkentője",
+      "csökkentése",
+      "növelése",
+      "megkönnyítése",
+      "népszerűsítése"
+     ],
+     "a": 1,
+     "e": "Metin, mikroplastiklerin her yerde bulunduğunu ve etkilerinin bilinmediğini anlatır; mantıklı önlem plastik kullanımının azaltılmasıdır: a műanyag-felhasználás csökkentése. növelése ve népszerűsítése tam tersini söyler; megkönnyítése 'kolaylaştırılması' da kullanımı artırır; csökkentője 'azaltanı' anlamındadır ve isim tamlamasına uymaz. Cloze'un son boşluğu çoğu zaman paragrafın vardığı sonucu sınar.",
+     "l": 1
+    },
+    {
+     "q": "Az új vasútvonal jelentősen lerövidíti az utazási időt, ---- a környezetet is kevésbé terheli, mint a közúti közlekedés.",
+     "o": [
+      "viszont",
+      "különben",
+      "ugyanis",
+      "ráadásul",
+      "ezért"
+     ],
+     "a": 3,
+     "e": "Cümlenin iki yarısı da yeni hattın birer avantajını sayar; ikinci avantajı ekleyen bağlaç ráadásul (üstelik) olur ve ardından gelen is (de) bu ekleme anlamını güçlendirir. viszont karşıtlık bildirir, oysa iki yarı aynı yöndedir; ezért sonuç bildirir ama sürenin kısalması çevre yükünün azalmasına yol açmaz; különben 'aksi takdirde', ugyanis 'çünkü' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Nem sikerült a nyelvvizsgája, ---- egész nyáron szorgalmasan készült rá.",
+     "o": [
+      "ezért",
+      "pedig",
+      "mivel",
+      "ha",
+      "tehát"
+     ],
+     "a": 1,
+     "e": "Sınavın başarısız olması ile bütün yaz çalışılmış olması arasında beklenene aykırılık vardır; sonradan gelen ödünleme Macarcada pedig (oysa, halbuki) ile kurulur. ezért ve tehát sonuç bildirir ve mantığı tersine çevirir; mivel neden bildirir (çalıştığı için başarısız oldu anlamsızdır); ha koşul kurar ve geçmişteki gerçek olayla uyuşmaz. pedig cümle ortasında 'oysa' anlamıyla sık sorulur.",
+     "l": 2
+    },
+    {
+     "q": "A kutatók abban a kis faluban végezték a felmérést, ---- a lakosok több mint fele nyolcvan év feletti.",
+     "o": [
+      "ahonnan",
+      "amely",
+      "ahol",
+      "ahova",
+      "amelyet"
+     ],
+     "a": 2,
+     "e": "İlgi cümlesi köyde bulunma durumunu anlatır (sakinlerin yarısından fazlası seksen yaşın üzerinde); yer bildiren ve bulunma anlamı taşıyan ilgi sözcüğü ahol gerekir. ahova yönelme (nereye), ahonnan ayrılma (nereden) bildirir; amely özne, amelyet nesne biçimidir ve ilgi cümlesinde köyün bu görevleri yoktur. Yer ilgi sözcüğünü ilgi cümlesindeki fiilin yön anlamına göre seçin.",
+     "l": 1
+    },
+    {
+     "q": "Akár esik, ---- fúj a szél, a szombati futóversenyt mindenképpen megrendezik.",
+     "o": [
+      "is",
+      "sem",
+      "vagy",
+      "hanem",
+      "akár"
+     ],
+     "a": 4,
+     "e": "akár ..., akár ... (ister ..., ister ...) ikili yapısı iki olasılığın hiçbirinin sonucu değiştirmediğini anlatır; mindenképpen (her durumda) bunu doğrular. vagy tek başına 'ya da' demektir ve ilk akár ile kalıbı tamamlamaz; sem olumsuz bir dizi kurar; is 'de/da' ekidir; hanem ancak nemcsak ya da nem sonrasında kullanılır. İkili bağlaçlarda ilk yarı ikinci yarıyı belirler.",
+     "l": 2
+    },
+    {
+     "q": "---- a kormány többször is ígéretet tett rá, az autópálya-beruházás végül elmaradt.",
+     "o": [
+      "Azért, mert",
+      "Annak ellenére, hogy",
+      "Annak érdekében, hogy",
+      "Abban az esetben, ha",
+      "Amint"
+     ],
+     "a": 1,
+     "e": "Hükûmetin söz vermesi ile yatırımın yapılmaması arasında beklenene aykırılık vardır: ödünleme bildiren Annak ellenére, hogy (-e rağmen) gerekir. Annak érdekében, hogy amaç bildirir ve bağlı kip ister; Azért, mert neden kurar ve 'söz verdiği için yapılmadı' anlamsızlığını doğurur; Abban az esetben, ha koşul bildirir; Amint 'olur olmaz' anlamındadır. Uzun bağlaç öbekleri C1 düzeyinde sorulur.",
+     "l": 3
+    },
+    {
+     "q": "Az előadás után a résztvevők ---- szóban tehették fel a kérdéseiket, ---- írásban küldhették el őket a szervezőknek.",
+     "o": [
+      "minél / annál",
+      "ha / akkor",
+      "sem / sem",
+      "vagy / vagy",
+      "nemcsak / de"
+     ],
+     "a": 3,
+     "e": "Katılımcılara iki seçenek sunulmaktadır: sözlü soru sormak ya da yazılı göndermek. Seçenek bildiren ikili bağlaç vagy ..., vagy ... (ya ..., ya ...) olur. sem ..., sem ... iki eylemi de olumsuzlar, oysa fiiller olumludur; nemcsak ikinci yarıda hanem ... is ister; minél ..., annál karşılaştırma derecesi gerektirir; ha ..., akkor bir koşul-sonuç ilişkisi kurar ve iki seçeneği eşit sunmaz.",
+     "l": 2
+    },
+    {
+     "q": "Amint a fesztivál jegyei felkerültek a honlapra, ----.",
+     "o": [
+      "néhány órán belül el is fogytak",
+      "mert a zenekar lemondta a fellépést",
+      "hogy minél többen eljöhessenek",
+      "a szervezők elhalasztották volna az eseményt",
+      "bár senki sem érdeklődött irántuk"
+     ],
+     "a": 0,
+     "e": "Amint (… -ir -mez, olur olmaz) bir eylemin hemen ardından gelen başka bir eylemi bağlar; ana cümle bildirme kipinde ve geçmişte, mantıklı bir sonuç olmalıdır: biletler birkaç saat içinde tükendi. elhalasztották volna gerçek dışı kiptir; mert ile başlayan seçenek ana cümle yerine ikinci bir yan cümle getirir; bár ödünleme bağlacıdır ve yapıyı yarım bırakır; hogy amaç bildirir.",
+     "l": 1
+    },
+    {
+     "q": "----, ezért a kísérletet a következő hónapban meg kellett ismételni.",
+     "o": [
+      "A mérések során több hiba is becsúszott",
+      "Mivel a mérések rendkívül pontosak voltak",
+      "A kísérletet sikeresen lezárták",
+      "Bár a mérések hibátlanok voltak",
+      "Hogy a mérések pontosak legyenek"
+     ],
+     "a": 0,
+     "e": "ezért (bu yüzden) önceki yarının sonucu tekrarlamayı gerektiren bir neden olduğunu gösterir: ölçümlere birkaç hata karışmıştı. Bár ile başlayan yan cümle ezért ile birlikte kullanılamaz; ölçümlerin çok doğru olması ya da deneyin başarıyla tamamlanması tekrarı gerekçelendirmez; Hogy ... legyenek amaç bildirir ve ezért'in neden-sonuç zincirini kurmaz. Önce bağlacın istediği mantık ilişkisini belirleyin.",
+     "l": 1
+    },
+    {
+     "q": "Akár elfogadják a módosító javaslatot, akár nem, ----.",
+     "o": [
+      "ezért a javaslatot végül elfogadták",
+      "a törvény csak akkor lép hatályba, ha elfogadják",
+      "mintha a törvény már érvényben lenne",
+      "a javaslatot nem lehet elutasítani",
+      "a törvény a jövő év elején hatályba lép"
+     ],
+     "a": 4,
+     "e": "akár ..., akár nem (ister ..., ister ... olmasın) iki durumda da sonucun değişmediğini bildirir; tamamlayıcı koşuldan bağımsız bir sonuç vermelidir: yasa her durumda yıl başında yürürlüğe girer. 'csak akkor ..., ha elfogadják' sonucu yeniden koşula bağlar ve kalıpla çelişir; ezért sonuç bildirir ve ikili yapıyı bozar; mintha 'sanki' anlamındadır; 'nem lehet elutasítani' akár nem olasılığıyla çelişir.",
+     "l": 3
+    },
+    {
+     "q": "A vállalat azért költöztette vidékre a gyárát, ----.",
+     "o": [
+      "mert a gyárat mindenképpen a fővárosban akarta megtartani",
+      "pedig a vidéki bérek alacsonyabbak",
+      "ha az állam is támogatta volna",
+      "hogy csökkentse a bérleti és a munkaerőköltségeit",
+      "hogy a költségei jelentősen megnőjenek"
+     ],
+     "a": 3,
+     "e": "azért ..., hogy ... yapısı amaç bildirir ve hogy-cümlesi bağlı kip ister; amaç da mantıklı olmalıdır: kira ve işçilik maliyetlerini düşürmek. 'költségei megnőjenek' dil bilgisi bakımından uygun ama mantıksızdır; mert ile kurulan cümle fabrikayı başkentte tutmak istediğini söyleyerek taşınmayla çelişir; pedig 'oysa' karşıtlığı burada anlamsızdır; ha ... volna gerçek dışı koşuldur.",
+     "l": 1
+    },
+    {
+     "q": "Jóllehet a régészek minden szükséges engedélyt beszereztek, ----.",
+     "o": [
+      "hogy az ásatás minél hamarabb elkezdődjön",
+      "ezért az ásatás a tervezett ütemben, zavartalanul folyt tovább egész nyáron",
+      "az ásatás megkezdéséhez engedély kellett volna",
+      "a helyi lakosok tiltakozása miatt az ásatást mégis felfüggesztették",
+      "mert az engedélyek hiányoztak"
+     ],
+     "a": 3,
+     "e": "Jóllehet (gerçi, -diği hâlde) ödünleme bildirir; ana cümle beklenene aykırı bir sonuç içermelidir ve mégis (yine de) bunu işaretler: izinler alındığı hâlde kazı durduruldu. ezért beklenen sonucu verir ve ödünlemeyle çelişir; 'engedélyek hiányoztak' öncülle çelişir; hogy amaç bildirir ve ana cümle kurmaz; 'engedély kellett volna' izinlerin zaten alındığı bilgisini görmezden gelir.",
+     "l": 3
+    },
+    {
+     "q": "Mielőtt bármilyen szerződést aláírna, ----.",
+     "o": [
+      "mert a feltételek akkor még nagyon kedvezőek voltak számára",
+      "a feltételeket utólag már megváltoztatták",
+      "érdemes alaposan átolvasnia minden feltételt",
+      "ha a feltételeket elolvasta volna",
+      "a szerződést már aláírta és elküldte"
+     ],
+     "a": 2,
+     "e": "Mielőtt (-meden önce) gelecekteki bir eylemden önce yapılacak şeyi ister; resmî 3. kişi hitapla (aláírna) uyumlu bir tavsiye gerekir: imzalamadan önce bütün koşulları dikkatle okumaya değer. 'már aláírta' zaman sırasını bozar; mert ana cümle yerine neden cümlesi getirir; 'utólag megváltoztatták' geçmişe ait ve mielőtt ile uyumsuzdur; ha ... volna gerçek dışı geçmiş bildirir.",
+     "l": 3
+    },
+    {
+     "q": "Ahelyett, hogy a problémák valódi okait vizsgálták volna, ----.",
+     "o": [
+      "ezért a problémák gyorsan megoldódtak",
+      "a vezetők alaposan feltárták az okokat",
+      "a vezetők csak a tüneteket próbálták enyhíteni",
+      "mintha nem is lettek volna problémák",
+      "hogy a problémák a jövőben semmiképp se ismétlődjenek meg"
+     ],
+     "a": 2,
+     "e": "Ahelyett, hogy ... (… yerine) yapılmayan bir eylemi ve onun yerine yapılanı karşılaştırır; ana cümle farklı, genellikle eleştirilen bir eylemi anlatmalıdır: nedenleri incelemek yerine yalnızca belirtileri hafifletmeye çalıştılar. 'alaposan feltárták az okokat' yan cümleyle çelişir; ezért sonuç bildirir ve yapıya uymaz; hogy amaç kurar; mintha ana cümle kuramaz ve karşılaştırmayı tamamlamaz.",
+     "l": 2
+    },
+    {
+     "q": "Annak érdekében, hogy több turista látogasson a térségbe, ----.",
+     "o": [
+      "az önkormányzat új kerékpárutakat és szálláshelyeket létesít",
+      "a szállodák a téli hónapokban bezártak",
+      "ha a turisták elégedettek lettek volna",
+      "bár a térség tömegközlekedéssel továbbra is nehezen megközelíthető",
+      "a turisták száma meredeken csökkent"
+     ],
+     "a": 0,
+     "e": "Annak érdekében, hogy ... (… için, … amacıyla) amaç bildirir; ana cümle bu amaca hizmet eden bir eylemi anlatmalıdır: belediye yeni bisiklet yolları ve konaklama yerleri yapıyor. Turist sayısının düşmesi ve otellerin kapanması amaçla çelişir; bár ödünleme yan cümlesidir ve ana cümle kurmaz; ha ... volna gerçek dışı koşuldur. Amaç cümlesinde ana cümlede bir 'çaba' ya da 'önlem' arayın.",
+     "l": 1
+    },
+    {
+     "q": "Csak akkor kezdhetjük el a terepmunkát, ----.",
+     "o": [
+      "bár az etikai bizottság elutasította a tervet",
+      "hogy a bizottság ne hagyja jóvá a tervet",
+      "miután befejeztük a terepmunkát",
+      "mert az etikai bizottság már a múlt héten jóváhagyta a tervet",
+      "ha az etikai bizottság jóváhagyja a kutatási tervet"
+     ],
+     "a": 4,
+     "e": "csak akkor ..., ha ... (ancak ... -rsa) zorunlu bir koşul kalıbıdır; ana cümledeki akkor ikinci yarıda ha gerektirir: etik kurul planı onaylarsa. mert ile başlayan seçenek kalıbı tamamlamaz ve 'ancak' anlamını boşa çıkarır; 'miután befejeztük' mantık döngüsü yaratır; bár ödünleme kurar; hogy ... ne hagyja jóvá amacın tersini söyler. Kalıbın ilk yarısını görünce ikinci yarıyı seçeneklerde arayın.",
+     "l": 2
+    },
+    {
+     "q": "A lakosság elöregedése azzal jár, hogy ----.",
+     "o": [
+      "a nyugdíjrendszer fenntartása egyre nagyobb terhet ró a költségvetésre",
+      "a nyugdíjasok száma évről évre csökken",
+      "mintha a költségvetés helyzete javulna",
+      "a fiatalok aránya a társadalomban évről évre folyamatosan és gyorsan nő",
+      "hogy a nyugdíjakat jelentősen csökkenteni kellene"
+     ],
+     "a": 0,
+     "e": "azzal jár, hogy ... (… sonucunu doğurur, … ile birlikte gelir) bir olgunun doğal sonucunu ister. Nüfusun yaşlanması emeklilik sisteminin bütçeye yükünü artırır. Gençlerin oranının artması ve emekli sayısının azalması yaşlanmayla çelişir; ikinci bir hogy ile başlayan seçenek yapıyı bozar; mintha 'sanki' anlamındadır ve sonuç bildirmez. Önce yapıya, sonra mantığa göre eleyin.",
+     "l": 3
+    },
+    {
+     "q": "– Elnézést, szabad ez a hely?\n– ----\n– Semmi baj, akkor keresek egy másikat.",
+     "o": [
+      "A vonat tíz perc múlva indul.",
+      "Köszönöm, nagyon kedves.",
+      "Ön is Debrecenbe utazik, vagy csak Szolnokig megy?",
+      "Igen, nyugodtan üljön le!",
+      "Sajnos nem, a kollégámnak tartom fenn."
+     ],
+     "a": 4,
+     "e": "Son replikteki 'Semmi baj, akkor keresek egy másikat' (Sorun değil, o zaman başka bir yer ararım) yerin boş olmadığını gösterir; boşluk bir ret içermelidir: hayır, meslektaşıma ayırıyorum. 'Igen, nyugodtan üljön le' olumlu cevaptır ve başka yer arama kararıyla çelişir; teşekkür ve tren bilgisi soruya cevap değildir; karşı soru da reddi açıklamaz. Boşluktan sonraki replik cevabın yönünü belirler.",
+     "l": 1
+    },
+    {
+     "q": "– Halló, Szabó Ügyvédi Iroda, miben segíthetek?\n– Jó napot kívánok! Dr. Szabóval szeretnék beszélni.\n– ----\n– Rendben, akkor délután visszahívom.",
+     "o": [
+      "Sajnos most tárgyaláson van, csak két óra után érhető el.",
+      "Máris kapcsolom, kérem, tartsa egy pillanatig a vonalat, ne tegye le.",
+      "Ön kicsoda, és miért keresi őt?",
+      "Igen, én vagyok az, hallgatom.",
+      "Holnap reggel nyolckor kezdünk."
+     ],
+     "a": 0,
+     "e": "Arayan kişi 'Tamam, o zaman öğleden sonra tekrar ararım' diyor; demek ki avukat şu anda ulaşılamazdır ve sekreter bir saat bildirmiştir: duruşmada, ancak saat ikiden sonra ulaşılabilir. 'Máris kapcsolom' ve 'én vagyok az' görüşmeyi hemen sağlar, geri arama gereksiz olur; kim olduğunu sorması kapanış cevabıyla uyuşmaz; yarın sabah sekiz bilgisi 'délután' ile çelişir.",
+     "l": 1
+    },
+    {
+     "q": "– Láttad már az új kiállítást a Nemzeti Galériában?\n– ----\n– Akkor menjünk el együtt szombaton!",
+     "o": [
+      "A galéria hétfőnként zárva tart.",
+      "Nem tudod véletlenül, ki rendezte ezt a nagy kiállítást?",
+      "Igen, és többet nem megyek oda.",
+      "Tavaly voltam ott utoljára.",
+      "Még nem, de nagyon szeretném megnézni."
+     ],
+     "a": 4,
+     "e": "'Akkor menjünk el együtt szombaton!' (O zaman cumartesi birlikte gidelim) önerisi, karşıdakinin sergiyi henüz görmediğini ve görmek istediğini gösterir. 'Igen, és többet nem megyek oda' öneriyi anlamsız kılar; kapalı gün bilgisi ve sergiyi kimin düzenlediği sorusu doğrudan soruyu cevaplamaz; 'Tavaly voltam ott utoljára' yeni sergiyi görüp görmediğini söylemez. Akkor sözcüğü önceki repliğe bağlanır.",
+     "l": 1
+    },
+    {
+     "q": "– Úgy hallottam, otthagyod az állásodat.\n– Igen, a hónap végén kilépek.\n– ----\n– Egy alapítványnál fogok dolgozni, ahol a saját szakterületemmel foglalkozhatok.",
+     "o": [
+      "És mihez kezdesz utána?",
+      "Mennyit kerestél eddig?",
+      "Ki kerül majd a helyedre?",
+      "Mióta dolgozol ott?",
+      "Miért nem szóltál erről korábban?"
+     ],
+     "a": 0,
+     "e": "Son replik gelecekteki planı anlatır: bir vakıfta çalışacağım (fogok dolgozni). Bu, 'Sonra ne yapacaksın?' anlamındaki Mihez kezdesz utána? sorusunun cevabıdır. 'Miért nem szóltál' bir gerekçe ister; 'Mióta dolgozol ott?' süre sorar; 'Mennyit kerestél' maaş sorar; 'Ki kerül a helyedre?' başka bir kişiyi sorar ve konuşanın kendi planıyla cevaplanmaz. Soru ile cevabın içeriğini eşleyin.",
+     "l": 2
+    },
+    {
+     "q": "– Szerinted érdemes most elektromos autót venni?\n– ----\n– Igaz, vidéken még kevés a töltőállomás, ezt én is tapasztaltam.",
+     "o": [
+      "Attól függ, hol közlekedsz többet; hosszú vidéki utakra még kockázatos.",
+      "Én inkább egy zöld színűt választanék.",
+      "Az elektromos autók ára tavaly jelentősen csökkent.",
+      "Mindenképpen, ma már az országban bárhol, még a falvakban is könnyen fel lehet tölteni.",
+      "Nem tudom, még sosem vezettem autót."
+     ],
+     "a": 0,
+     "e": "Son replik 'Doğru, kırsalda şarj istasyonu hâlâ az' diyerek önceki cevaptaki bir çekinceyi onaylar; boşluk kırsal yolculuklarla ilgili bir risk söylemelidir. 'bárhol könnyen fel lehet tölteni' onaylanan bilgiyle çelişir; araba kullanmamış olmak ve renk tercihi şarj konusuna bağlanmaz; fiyat düşüşü bir avantajdır ve 'Igaz' ile istasyon eksikliğine geçişi açıklamaz. Onaylama sözcüğü (Igaz) önceki içeriği yansıtır.",
+     "l": 3
+    },
+    {
+     "q": "– Jó napot! A tegnap vásárolt cipőt szeretném visszahozni, mert szorítja a lábamat.\n– ----\n– Igen, itt van, a pénztárnál adták.",
+     "o": [
+      "Szeretné, ha becsomagolnám?",
+      "Rendben. Megvan még a blokk?",
+      "Sajnos ez a modell már elfogyott.",
+      "Milyen színben kéri?",
+      "Hányas méretet hord általában?"
+     ],
+     "a": 1,
+     "e": "Son replik 'Evet, burada, kasada verdiler' bir belgeyi gösterir; kasada verilen ve iade için istenen şey fiştir: Megvan még a blokk? (Fiş hâlâ sizde mi?). Renk ve numara soruları 'itt van' cevabına uymaz; modelin tükendiğini söylemek bir soru değildir; paketleme önerisi iade durumuyla ilgisizdir. Cevaptaki somut ipucunu (a pénztárnál adták) boşlukta arayın.",
+     "l": 2
+    },
+    {
+     "q": "'Alig néhányan jelentkeztek az önkéntes programra.' cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Senki sem jelentkezett az önkéntes programra.",
+      "Sokan jelentkeztek volna, ha tudtak volna a programról.",
+      "Szinte mindenki jelentkezett az önkéntes programra.",
+      "A programra jelentkezők száma évről évre nő.",
+      "Csak nagyon kevesen jelentkeztek az önkéntes programra."
+     ],
+     "a": 4,
+     "e": "Alig néhányan 'ancak birkaç kişi, pek az kişi' anlamına gelir; az de olsa başvuru olmuştur. Csak nagyon kevesen (yalnızca çok az kişi) aynı miktarı korur. Szinte mindenki miktarı tersine çevirir; Senki sem sıfıra indirir ve alig'in 'pek az ama var' anlamını kaybeder; gerçek dışı koşul ve yıllık artış bilgisi metinde yoktur. alig sözcüğü Türk adaylarca sık sık 'hiç' diye yanlış anlaşılır.",
+     "l": 1
+    },
+    {
+     "q": "'A szerző nem annyira a gazdasági, mint inkább a társadalmi következményekre helyezi a hangsúlyt.' cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "A szerző kizárólag a gazdasági következményekkel foglalkozik.",
+      "A szerző a gazdasági következményeket tartja fontosabbnak a társadalmiaknál.",
+      "A szerző a társadalmi következményeket tartja fontosabbnak a gazdaságiaknál.",
+      "A szerző a gazdasági és a társadalmi következményeket egyformán hangsúlyozza.",
+      "A szerző egyik következménytípust sem tartja lényegesnek."
+     ],
+     "a": 2,
+     "e": "nem annyira X, mint inkább Y (X'ten çok Y) kalıbı ağırlığın Y'de, yani toplumsal sonuçlarda olduğunu söyler; X tamamen dışlanmaz, yalnız ikinci plandadır. Doğru seçenek bu önem sırasını korur. Ekonomik sonuçları öne alan seçenek sırayı tersine çevirir; egyformán eşitlik iddia eder; kizárólag mutlak bir dışlama yapar; egyiket sem iki türü de önemsiz sayar. Karşılaştırma kalıbında hangi ögenin öne çıktığına bakın.",
+     "l": 3
+    },
+    {
+     "q": "'Korántsem biztos, hogy az új módszer minden esetben hatékonyabb a réginél.' cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Biztos, hogy az új módszer minden esetben hatékonyabb a réginél.",
+      "Nem állítható biztosan, hogy az új módszer mindig jobb a réginél.",
+      "A régi módszer bizonyosan elavult, ezért már egyáltalán nem használható.",
+      "Az új módszer semmivel sem hatékonyabb a réginél.",
+      "Az új módszer soha nem hatékonyabb a réginél."
+     ],
+     "a": 1,
+     "e": "Korántsem biztos (hiç de kesin değil) bir iddianın kesinliğini reddeder ama tersini de iddia etmez: yeni yöntemin her durumda daha etkili olduğu kesin değildir. Doğru seçenek bu belirsizliği korur. Biztos kesinlik ekler; soha ve semmivel sem iddiayı tersine çevirir ve yeni bir kesinlik kurar; eski yöntemin kullanışsız olduğu metinde yoktur. Anlamca yakın cümlede kesinlik derecesi korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "'A pályázók közül csak az juthat tovább, aki mindkét írásbeli vizsgát legalább hatvan százalékra teljesíti.' cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Mindkét írásbeli vizsgát legfeljebb hatvan százalékra lehet teljesíteni.",
+      "A pályázóknak csak hatvan százaléka juthat tovább a következő fordulóba.",
+      "Elég, ha a pályázó az egyik írásbelin hatvan százalékot ér el.",
+      "Aki valamelyik írásbelit hatvan százalék alatt teljesíti, a következő héten szóbeli pótvizsgát tehet.",
+      "A továbbjutás feltétele, hogy a pályázó mindkét írásbelin legalább hatvan százalékot érjen el."
+     ],
+     "a": 4,
+     "e": "Cümle bir sonraki tura geçişin koşulunu verir: iki yazılı sınavda da en az yüzde altmış. Doğru seçenek koşulu feltétele (koşulu) ile aynen aktarır. 'egyik írásbelin elég' iki sınav şartını teke indirir; sözlü telafi sınavı metinde yoktur; 'pályázók hatvan százaléka' yüzdeyi başarı puanından kontenjana çevirir; legfeljebb (en çok) legalább'ın (en az) tersidir. Sayısal ifadelerde yönü ve kapsamı kontrol edin.",
+     "l": 2
+    },
+    {
+     "q": "'Mihelyt megérkeznek a mérési adatok, a csapat hozzálát az elemzéshez.' cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "A csapat közvetlenül a mérési adatok beérkezése után kezdi el az elemzést.",
+      "A csapat már a mérési adatok beérkezése előtt elkezdi az elemzést.",
+      "A csapat akkor is azonnal elkezdi az elemzést, ha végül nem érkeznek meg az adatok.",
+      "Az elemzés már befejeződött, mire a mérési adatok megérkeztek.",
+      "A csapat csak akkor kezd elemzésbe, ha a mérési adatok hibásak."
+     ],
+     "a": 0,
+     "e": "Mihelyt (… -ir -mez, olur olmaz) iki eylem arasındaki doğrudan ardışıklığı bildirir: veriler gelir gelmez analize başlanır; hozzálát valamihez 'bir işe girişmek' demektir. közvetlenül ... után aynı sırayı ve yakınlığı korur. előtt sırayı tersine çevirir; 'akkor is ..., ha nem érkeznek meg' veriye bağlılığı kaldırır; befejeződött zamanı değiştirir; hibásak metinde olmayan bir koşul ekler.",
+     "l": 3
+    },
+    {
+     "q": "'A tervezett felújítás az anyagi nehézségek ellenére is megvalósult.' cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "A felújítás után komoly anyagi nehézségek jelentkeztek.",
+      "Bár anyagi nehézségek voltak, a felújítást mégis elvégezték.",
+      "A felújítást kifejezetten az anyagi nehézségek megoldására tervezték.",
+      "Ha nem lettek volna anyagi nehézségek, a felújítás megvalósult volna.",
+      "Az anyagi nehézségek miatt a felújítás végül elmaradt."
+     ],
+     "a": 1,
+     "e": "valami ellenére (… -e rağmen) ödünleme bildirir: maddi güçlüklere rağmen yenileme yapıldı. Bár ..., mégis ... aynı ödünleme ilişkisini korur. miatt ödünlemeyi nedene çevirir ve sonucu tersine döndürür; ha ... volna gerçek dışı koşul kurar ve yenilemenin yapılmadığını ima eder; felújítás után zaman sırasını değiştirir; megoldására tervezték amaç ilişkisi uydurur. ellenére ile miatt ayrımı çok sık sınanır.",
+     "l": 1
+    },
+    {
+     "q": "'Kétségtelen, hogy a módszer hatékony, csakhogy rendkívül költséges.' cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Kétséges, hogy a módszer hatékony, bár valóban drága.",
+      "A módszer magas ára miatt valójában nem tekinthető igazán hatékonynak.",
+      "A módszer kétségkívül hatásos, ugyanakkor nagyon drága.",
+      "A módszer azért hatékony, mert rendkívül drága.",
+      "A módszer olcsó, de a hatékonysága kétséges."
+     ],
+     "a": 2,
+     "e": "Kétségtelen (şüphesiz) etkinliği kesin olarak onaylar, csakhogy (ne var ki) ise bir kısıtlama ekler: çok pahalıdır. Doğru seçenek kétségkívül (şüphesiz) ve ugyanakkor (öte yandan) ile iki ögeyi de korur. Kétséges 'şüpheli' anlamıyla kesinliği tersine çevirir; azért ..., mert neden-sonuç uydurur; olcsó maliyet bilgisini tersine çevirir; 'magas ára miatt ... nem tekinthető hatékonynak' pahalılığı etkinliğe engel sayar. Kétségtelen ile kétséges karıştırılmamalıdır.",
+     "l": 3
+    },
+    {
+     "q": "'Hiába figyelmeztették többször is a lakókat, a régi épületből senki sem költözött ki.' cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "A többszöri figyelmeztetés hatására végül valamennyi lakó kiköltözött a régi, omladozó épületből.",
+      "Bár a lakókat több alkalommal is figyelmeztették, mindannyian a régi épületben maradtak.",
+      "A figyelmeztetés után a lakók egy része elhagyta a régi épületet.",
+      "Mivel a lakókat senki sem figyelmeztette, nem költöztek ki a régi épületből.",
+      "Ha figyelmeztették volna a lakókat, kiköltöztek volna a régi épületből."
+     ],
+     "a": 1,
+     "e": "Hiába (boşuna, -e rağmen sonuçsuz) uyarıların bir işe yaramadığını söyler: birçok kez uyarıldılar ama kimse taşınmadı. Bár ..., mindannyian ... maradtak ödünlemeyi ve 'kimse' bilgisini ('hepsi kaldı') korur. Mivel ... senki sem figyelmeztette uyarının yapıldığı bilgisini siler; 'valamennyi lakó kiköltözött' sonucu tersine çevirir; 'egy része' senki sem'i kısmi taşınmaya çevirir; ha ... volna uyarının yapılmadığını ima eder.",
+     "l": 3
+    },
+    {
+     "q": "Paragrafta boşluğa hangisi getirilmelidir?\nEgyre több ember tapasztalja, hogy a folyamatos online jelenlét kimeríti. ---- Ezek a programok néhány napra teljesen elzárják a résztvevőket a telefonjuktól és az internettől.",
+     "o": [
+      "A mobiltelefonokat a 20. század végén kezdték tömegesen használni.",
+      "Sokan ezért még több időt töltenek a közösségi médiában.",
+      "A kimerültség leggyakoribb tünete az álmatlanság.",
+      "Ezért népszerűvé váltak az úgynevezett digitális méregtelenítő táborok.",
+      "Az internethasználat ma már szinte minden irodai munka elengedhetetlen és megkerülhetetlen része."
+     ],
+     "a": 3,
+     "e": "Boşluktan sonraki cümle Ezek a programok (bu programlar) diye başlar; demek ki boşlukta bir program türünün adı geçmelidir. Ayrıca boşluk, önceki cümledeki yorgunluğa bir çözüm olarak bağlanmalıdır: bu yüzden dijital arınma kampları popüler oldu. Telefonun tarihi ve internetin iş yaşamındaki yeri 'programlar' gönderimini karşılamaz; sosyal medyada daha çok vakit geçirmek mantıkla çelişir; uykusuzluk konuyu değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "Paragrafta boşluğa hangisi getirilmelidir?\nAz újrahasznosított papír előállítása jóval kevesebb energiát igényel, mint az új papíré. ---- Ráadásul így kevesebb hulladék kerül a lerakókba.",
+     "o": [
+      "A papírt az ókori Kínában találták fel.",
+      "Az újrahasznosított papír minősége azonban gyakran gyengébb.",
+      "Sokan mégis az új, fehérebb és simább papírt részesítik előnyben a mindennapokban.",
+      "Emellett kevesebb vizet is felhasznál, és nem kell hozzá fát kivágni.",
+      "Ezért a papírgyárak egyre több fát vágnak ki."
+     ],
+     "a": 3,
+     "e": "Paragraf geri dönüştürülmüş kâğıdın avantajlarını sıralar: ilk cümle enerji tasarrufunu, boşluktan sonraki Ráadásul (üstelik) ise bir avantaj daha ekler. Boşluk da aynı yönde bir avantaj olmalıdır: daha az su ve ağaç kesimi gerekmemesi. Kalitenin düşük olması (azonban) ve insanların yeni kâğıdı tercih etmesi (mégis) olumsuz yöne döner ve ardından gelen ráadásul ile çelişir; kâğıdın icadı konu dışıdır; daha çok ağaç kesilmesi mantığa aykırıdır.",
+     "l": 3
+    },
+    {
+     "q": "Paragrafta boşluğa hangisi getirilmelidir?\nA négynapos munkahetet több országban is kipróbálták. A kísérletekben részt vevő cégek többségénél a termelékenység nem csökkent, a munkavállalók pedig kevésbé voltak kimerültek. ----",
+     "o": [
+      "A hétvége fogalma csak a modern iparosodás korában alakult ki.",
+      "Sok munkavállaló ezért a kísérlet lezárulta után a munkahelye elhagyását fontolgatja, mert az új rendszert megterhelőnek érzi.",
+      "A termelékenység ugyanakkor jelentősen visszaesett.",
+      "Ezért a cégek többsége azonnal visszatért az ötnapos munkahétre.",
+      "Mindez arra utal, hogy a rövidebb munkahét bizonyos ágazatokban hosszú távon is működőképes lehet."
+     ],
+     "a": 4,
+     "e": "Paragraf deneyin olumlu sonuçlarını aktarır (verimlilik düşmedi, çalışanlar daha az yoruldu); son cümle bu bulgulardan bir sonuç çıkarmalıdır: Mindez arra utal (tüm bunlar ... işaret ediyor). Hemen beş günlük haftaya dönülmesi ve verimliliğin düşmesi önceki cümleyle çelişir; hafta sonu kavramının tarihi konu dışıdır; çalışanların işten ayrılmayı düşünmesi olumlu bulgulardan çıkmaz. Sonuç cümlesi bulguları özetlemelidir.",
+     "l": 2
+    },
+    {
+     "q": "Paragrafta boşluğa hangisi getirilmelidir?\n---- A kutatók szerint ennek fő oka a hosszabb tanulmányi idő és a lakhatási költségek emelkedése. Sokan ezért csak harmincéves koruk után alapítanak családot.",
+     "o": [
+      "Sok fiatal külföldön folytatja a tanulmányait.",
+      "A fiatalok többsége húszéves kora előtt önálló háztartást alapít.",
+      "A felsőoktatás Európa több országában tandíjmentes.",
+      "Az európai fiatalok egyre később költöznek el a szülői házból.",
+      "A lakásárak az utóbbi években számos országban csökkentek."
+     ],
+     "a": 3,
+     "e": "Boşluktan sonraki ennek fő oka (bunun başlıca nedeni) bir olgunun nedenini açıklar; nedenler uzun eğitim süresi ve artan konut maliyetidir, sonuç da geç aile kurmadır. Dolayısıyla boşluk gençlerin ailelerinin evinden giderek daha geç ayrıldığını söylemelidir. Konut fiyatlarının düşmesi ve yirmi yaşından önce ayrı ev kurmak nedenlerle çelişir; harçsız eğitim ve yurt dışında okumak açıklanan olgu değildir.",
+     "l": 1
+    },
+    {
+     "q": "Paragrafta boşluğa hangisi getirilmelidir?\nA városi méhészet néhány éve még különcségnek számított. ---- Ennek ellenére a szakemberek óvatosságra intenek: ha túl sok kaptár kerül egy kis területre, a vadon élő beporzók táplálékhiánnyal küzdhetnek.",
+     "o": [
+      "A méz az emberiség egyik legrégebbi édesítőszere.",
+      "Ma már számos nagyváros háztetőin tartanak méheket, és a mozgalom egyre népszerűbb.",
+      "A vadon élő beporzók száma a városokban gyorsan nő.",
+      "Ezért a városi méhészetet a hatóságok mindenhol betiltották.",
+      "A méhcsípés egyes embereknél súlyos allergiás reakciót okozhat."
+     ],
+     "a": 1,
+     "e": "İlk cümle kent arıcılığının eskiden tuhaf sayıldığını söyler (még ... számított), bu da 'bugün ise yaygın' bilgisini hazırlar. Ennek ellenére (buna rağmen) ile başlayan uyarı, boşlukta olumlu bir gelişme olduğunu gösterir: hareket bugün çok popüler. Balın tarihi ve arı sokması konuyu değiştirir; her yerde yasaklandığı bilgisi ennek ellenére ile kurulan uyarıyı anlamsız kılar; yabani tozlayıcıların artması uyarıyla çelişir.",
+     "l": 3
+    },
+    {
+     "q": "Paragrafta boşluğa hangisi getirilmelidir?\nSzámos kutató szerint a kézírás fejleszti a memóriát. ---- A kézzel jegyzetelő diákok ugyanis kénytelenek saját szavaikkal összefoglalni a hallottakat, ami mélyebb feldolgozást igényel.",
+     "o": [
+      "A laptopok ára az utóbbi években jelentősen csökkent.",
+      "A kézírás a középkorban a szerzetesek kiváltsága volt.",
+      "A laptoppal jegyzetelő diákok jóval többet jegyeznek meg az előadásból.",
+      "A kézírás tanítását ezért több országban megszüntették.",
+      "A kézzel jegyzetelő diákok általában többre emlékeznek az előadásból, mint a laptopot használók."
+     ],
+     "a": 4,
+     "e": "Boşluktan sonraki cümle ugyanis (çünkü) ile bir açıklama getirir: elle not alanlar duyduklarını özetlemek zorundadır. Bu açıklama, boşlukta elle not alanların daha çok hatırladığı iddiası olmasını gerektirir. Laptopla not alanların daha çok hatırlaması iddiayı tersine çevirir; el yazısı eğitiminin kaldırılması ilk cümleyle çelişir; laptop fiyatları ve Orta Çağ bilgisi ugyanis ile açıklanamaz. ugyanis önceki cümlenin gerekçesini verir.",
+     "l": 2
+    },
+    {
+     "q": "Paragrafta boşluğa hangisi getirilmelidir?\nA nyelvek folyamatosan kölcsönöznek szavakat egymástól. ---- A magyar nyelvben például számos ótörök eredetű szó található, mint az alma, a gyümölcs vagy a kecske.",
+     "o": [
+      "A kölcsönzés különösen intenzív ott, ahol a beszélők hosszú időn át szoros kapcsolatban éltek egymással.",
+      "A magyar nyelv írásrendszere a latin ábécén alapul.",
+      "A szókölcsönzés ezért mára szinte teljesen megszűnt.",
+      "A legtöbb nyelvtanuló a kiejtést tartja a legnehezebbnek.",
+      "Egyes nyelvek azonban teljesen elzárkóznak az idegen szavaktól."
+     ],
+     "a": 0,
+     "e": "Boşluktan sonraki cümle például (örneğin) ile Macarcadaki Eski Türkçe kökenli sözcükleri örnek verir; bu örnek, uzun süreli ve yakın temasın ödünçlemeyi yoğunlaştırdığı genellemesini somutlaştırır. Bazı dillerin yabancı sözcüklere kapalı olması ve ödünçlemenin sona ermesi örnekle çelişir; telaffuz zorluğu konu dışıdır; yazı sisteminin Latin alfabesine dayanması doğru olsa da ödünçleme konusunu ilerletmez.",
+     "l": 3
+    },
+    {
+     "q": "Paragrafta boşluğa hangisi getirilmelidir?\nSokan csak kellemetlenségnek tartják a városi zajt. A kutatások azonban kimutatták, hogy a tartós zajterhelés növeli a magas vérnyomás és az alvászavarok kockázatát. ----",
+     "o": [
+      "A zajcsökkentés tehát nem csupán kényelmi, hanem egészségügyi kérdés is.",
+      "A vidéki települések lakói is gyakran panaszkodnak a csendre.",
+      "A vérnyomást naponta többször ajánlott megmérni.",
+      "A zaj ezért egészségügyi szempontból teljesen ártalmatlan.",
+      "A városokban a legtöbb zajt az énekesmadarak okozzák."
+     ],
+     "a": 0,
+     "e": "Paragraf yaygın bir görüşü (gürültü yalnızca rahatsızlıktır) araştırma bulgusuyla düzeltir; son cümle iki ögeyi birleştiren bir sonuç olmalıdır: gürültüyü azaltmak yalnızca konfor değil sağlık meselesidir. tehát (demek ki) bu sonuç ilişkisini işaretler. 'teljesen ártalmatlan' bulguyla çelişir; kuşlar ve tansiyon ölçümü konuyu kaydırır; kırsalda sessizlikten şikâyet mantıksızdır ve konu dışıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir?\n(I) A kávé a 17. században vált népszerűvé Európában. (II) Az első kávéházak gyorsan a társasági és a szellemi élet központjaivá váltak. (III) A vendégek itt újságot olvastak, vitatkoztak és üzleteket kötöttek. (IV) A kakaóbab a trópusi esőerdők árnyékos részein terem a legjobban. (V) A budapesti kávéházak a 19. század végén élték fénykorukat, amikor a városban több százat is számláltak.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragrafın konusu Avrupa'daki kahvehane kültürüdür: kahvenin yayılması (I), kahvehanelerin toplumsal rolü (II), buradaki etkinlikler (III) ve Budapeşte kahvehanelerinin altın çağı (V). (IV) kakao çekirdeğinin yetiştiği koşulları anlatır; 'sıcak içecek' çağrışımı kursa da kahvehane konusunu ilerletmez. V'teki Budapeşte ayrıntısı konuyu daraltır ama ondan kopmaz. Bozan cümle genellikle aynı alanda çağrışım yapan ama konuyu değiştiren cümledir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir?\n(I) A napenergia az egyik leggyorsabban terjedő megújuló energiaforrás. (II) A napelemek ára az elmúlt évtizedben jelentősen csökkent. (III) Ennek köszönhetően egyre több háztartás szerel napelemet a tetejére. (IV) A tetőcserepek színe nagyban befolyásolja egy ház külső megjelenését. (V) A napenergia hasznosításának fő korlátja azonban továbbra is a tárolás, hiszen éjszaka nem termelődik áram.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragraf güneş enerjisinin yayılmasını (I), bunun nedenini (II), sonucunu (III, ennek köszönhetően) ve temel sınırlılığını (V, azonban) anlatır. (IV) çatı kiremitlerinin renginin evin görünümünü etkilediğini söyler; 'çatı' sözcüğüyle III'e bağlanıyor gibi görünse de enerji konusunu ilerletmez. V bir karşıtlık bildirir, ama sınırlılık da konunun meşru bir parçasıdır. Karşıtlık cümlesini otomatik olarak bozan sanmayın.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir?\n(I) A kisgyermekeknek való rendszeres felolvasás jelentősen bővíti a szókincsüket. (II) A gyermekkönyvek illusztrálása külön művészeti ágnak számít, amelynek saját díjai is vannak. (III) A közös olvasás emellett erősíti a szülő és a gyermek közötti érzelmi köteléket. (IV) Azok a gyerekek, akiknek rendszeresen olvastak, az iskolában általában könnyebben tanulnak meg olvasni. (V) A szakemberek ezért már csecsemőkortól javasolják a napi felolvasást.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Paragrafın ana fikri küçük çocuklara düzenli kitap okumanın yararlarıdır: söz varlığı (I), duygusal bağ (III), okul başarısı (IV) ve bunlardan çıkan öneri (V, ezért). (II) çocuk kitaplarının resimlenmesinin ayrı bir sanat dalı olduğunu anlatır; 'çocuk kitabı' çağrışımıyla konuya yakın görünse de yararlar zincirini keser. III'teki emellett (ayrıca) I'e bağlanır; II araya girdiği için bu bağ bozulur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir?\n(I) Az önkéntes turizmus során az utazók szabadidejük egy részét helyi közösségek segítésére fordítják. (II) Ez az utazási forma különösen a fiatalok körében népszerű. (III) Bírálói szerint azonban a rövid távú önkéntesek gyakran több terhet jelentenek a fogadó közösségnek, mint segítséget. (IV) A légitársaságok poggyászszabályai az utóbbi években jelentősen szigorodtak. (V) Ezért egyes szervezetek csak hosszabb, legalább több hónapos szerepvállalást fogadnak el.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragraf gönüllü turizmunu tanımlar (I), popülerliğini belirtir (II), eleştiriyi aktarır (III, azonban) ve eleştiriye verilen yanıtı anlatır (V, ezért). (IV) havayollarının bagaj kurallarından söz eder; 'seyahat' çağrışımı kursa da gönüllülük konusunu ilerletmez ve V'teki ezért'in III'e bağlanmasını keser. III bir karşıt görüş bildirdiği için bozan sanılabilir, ama tartışmanın meşru parçasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir?\n(I) A középkori orvoslás jelentős része a négy testnedv tanán alapult. (II) A bélrendszerünkben élő mikroorganizmusok összessége, a mikrobiom, fontos szerepet játszik az emésztésben. (III) Újabb kutatások szerint az immunrendszer működését is befolyásolja. (IV) Egyes vizsgálatok még a mikrobiom és a hangulat között is összefüggést találtak. (V) A változatos, rostban gazdag étrend ezért a mikrobiom egészségét is támogatja.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 0,
+     "e": "Paragrafın konusu bağırsak mikrobiyomudur: tanımı ve sindirimdeki rolü (II), bağışıklığa etkisi (III), ruh hâliyle ilişkisi (IV) ve beslenme önerisi (V). (I) Orta Çağ tıbbının dört sıvı kuramından söz eder; 'tıp' çağrışımı kursa da mikrobiyom konusuna bağlanmaz. Bozan cümlenin paragrafın başında olması adayı yanıltabilir; ilk cümleyi otomatik olarak konu cümlesi saymayın, diğer dört cümlenin ortak konusunu bulun.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir?\n(I) A nyelvtanuló alkalmazásoknak ma már több százmillió felhasználójuk van világszerte. (II) Népszerűségük egyik oka, hogy a rövid, játékos feladatok könnyen beilleszthetők a napi rutinba. (III) A latin évszázadokon át a tudomány és a diplomácia közös nyelve volt Európában. (IV) Kutatások szerint ugyanakkor az alkalmazások önmagukban ritkán vezetnek magas szintű nyelvtudáshoz. (V) Ehhez ugyanis valódi kommunikációs helyzetekre és rendszeres írásgyakorlásra is szükség van.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Paragraf dil öğrenme uygulamalarının yaygınlığını (I), popülerliklerinin nedenini (II), sınırlılıklarını (IV, ugyanakkor) ve bunun gerekçesini (V, ugyanis) anlatır. (III) Latincenin tarihsel rolünden söz eder; 'dil' çağrışımı kursa da uygulamalar konusunu ilerletmez. IV'teki ugyanakkor II'deki olumlu bilgiye karşıtlık kurar; III araya girince bu ilişki kopar. Bağlaçların hangi cümleye gönderme yaptığını izleyin.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir?\n(I) A városi parkok fontos szerepet játszanak a lakók testi és lelki egészségében. (II) A zöldterületeken töltött idő bizonyítottan csökkenti a stresszt. (III) A parkok emellett hűvösebb mikroklímát teremtenek a forró nyári napokon. (IV) Sok városban ezért a régi ipari területeket is parkokká alakítják. (V) Az első metróvonalat a 19. század második felében nyitották meg Londonban.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Paragraf kent parklarının yararlarını (I, II, III) ve bundan çıkan uygulamayı (IV, ezért) anlatır. (V) Londra'daki ilk metro hattının açılışından söz eder; 'şehir' çağrışımı dışında parklarla hiçbir bağı yoktur. Bozan cümlenin sonda olması, paragrafın IV'te doğal bir sonuca ulaşmasıyla da anlaşılır: V yeni bir konu açar ve önceki cümlelere hiçbir bağlaçla bağlanmaz.",
+     "l": 1
+    },
+    {
+     "q": "Becslések szerint a világon megtermelt élelmiszer mintegy harmada soha nem kerül emberi fogyasztásra. A veszteség egy része már a termelés és a szállítás során keletkezik, a fejlett országokban azonban a legtöbb élelmiszer a háztartásokban és az üzletekben megy kárba. Ennek egyik oka a dátumjelölések félreértése: sok vásárló nem tudja, hogy a „minőségét megőrzi” felirat nem jelenti azt, hogy a termék a dátum után ehetetlen. Több európai ország ezért tájékoztató kampányokat indított, néhány helyen pedig törvény kötelezi a nagy áruházakat arra, hogy az eladatlan, de még fogyasztható élelmiszert jótékonysági szervezeteknek adományozzák. A szakértők szerint azonban a legnagyobb változást a vásárlási szokások átalakítása hozhatná: a tervezett, kisebb mennyiségű bevásárlás.\n\nA szöveg fő témája ----.",
+     "o": [
+      "a fejlődő országok mezőgazdasági termelése",
+      "a tartósítószerek egészségügyi hatásai",
+      "az áruházláncok közötti árverseny",
+      "az élelmiszer-pazarlás okai és csökkentésének lehetőségei",
+      "a jótékonysági szervezetek finanszírozása"
+     ],
+     "a": 3,
+     "e": "Metin dünyada üretilen gıdanın önemli bir kısmının israf edildiğini, bunun nerelerde ve neden olduğunu (tarih etiketlerinin yanlış anlaşılması) ve hangi önlemlerin alındığını (kampanyalar, bağış yasaları, alışveriş alışkanlıkları) anlatır; ana fikir israfın nedenleri ve azaltılma yollarıdır. Hayır kurumları yalnızca bir ayrıntıdır; gelişmekte olan ülkeler, fiyat rekabeti ve koruyucu maddeler metinde ele alınmaz.",
+     "l": 1
+    },
+    {
+     "q": "Becslések szerint a világon megtermelt élelmiszer mintegy harmada soha nem kerül emberi fogyasztásra. A veszteség egy része már a termelés és a szállítás során keletkezik, a fejlett országokban azonban a legtöbb élelmiszer a háztartásokban és az üzletekben megy kárba. Ennek egyik oka a dátumjelölések félreértése: sok vásárló nem tudja, hogy a „minőségét megőrzi” felirat nem jelenti azt, hogy a termék a dátum után ehetetlen. Több európai ország ezért tájékoztató kampányokat indított, néhány helyen pedig törvény kötelezi a nagy áruházakat arra, hogy az eladatlan, de még fogyasztható élelmiszert jótékonysági szervezeteknek adományozzák. A szakértők szerint azonban a legnagyobb változást a vásárlási szokások átalakítása hozhatná: a tervezett, kisebb mennyiségű bevásárlás.\n\nA szöveg szerint a fejlett országokban az élelmiszer nagy része ----.",
+     "o": [
+      "a szállítás közben romlik meg",
+      "még a dátum lejárta előtt elfogy",
+      "a háztartásokban és az üzletekben vész kárba",
+      "a termelés során megy veszendőbe",
+      "jótékonysági szervezetekhez kerül"
+     ],
+     "a": 2,
+     "e": "Metindeki 'a fejlett országokban azonban a legtöbb élelmiszer a háztartásokban és az üzletekben megy kárba' cümlesi soruyu doğrudan cevaplar; doğru seçenek megy kárba ifadesini eş anlamlı vész kárba ile yeniden kurar. Üretim ve taşıma sırasındaki kayıp metinde genel olarak geçer ama azonban ile gelişmiş ülkeler için ayrıştırılır; hayır kurumlarına bağış yalnızca bazı yerlerde ve satılmayan ürünler içindir.",
+     "l": 2
+    },
+    {
+     "q": "Becslések szerint a világon megtermelt élelmiszer mintegy harmada soha nem kerül emberi fogyasztásra. A veszteség egy része már a termelés és a szállítás során keletkezik, a fejlett országokban azonban a legtöbb élelmiszer a háztartásokban és az üzletekben megy kárba. Ennek egyik oka a dátumjelölések félreértése: sok vásárló nem tudja, hogy a „minőségét megőrzi” felirat nem jelenti azt, hogy a termék a dátum után ehetetlen. Több európai ország ezért tájékoztató kampányokat indított, néhány helyen pedig törvény kötelezi a nagy áruházakat arra, hogy az eladatlan, de még fogyasztható élelmiszert jótékonysági szervezeteknek adományozzák. A szakértők szerint azonban a legnagyobb változást a vásárlási szokások átalakítása hozhatná: a tervezett, kisebb mennyiségű bevásárlás.\n\nA szöveg alapján a „minőségét megőrzi” felirattal kapcsolatban melyik állítás igaz?",
+     "o": [
+      "A vásárlók többsége pontosan érti a jelentését.",
+      "A felirat azt jelzi, hogy a termék a dátum után ehetetlen.",
+      "A jelölt dátum lejárta után a termék gyakran még fogyasztható.",
+      "A felirat kizárólag a friss húsárukon szerepel.",
+      "A dátum után a terméket a törvény szerint meg kell semmisíteni."
+     ],
+     "a": 2,
+     "e": "Metin birçok alıcının 'minőségét megőrzi' (… tarihine kadar kalitesini korur) ifadesinin ürünün o tarihten sonra yenmez olduğu anlamına gelmediğini bilmediğini söyler; buradan ürünün tarihten sonra çoğu zaman tüketilebilir olduğu çıkar. 'ehetetlen' yaygın yanlış anlamayı tekrarlar; alıcıların çoğunun anlamı bildiği metinle çelişir; imha zorunluluğu ve yalnızca et ürünleri (kizárólag) metinde yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Becslések szerint a világon megtermelt élelmiszer mintegy harmada soha nem kerül emberi fogyasztásra. A veszteség egy része már a termelés és a szállítás során keletkezik, a fejlett országokban azonban a legtöbb élelmiszer a háztartásokban és az üzletekben megy kárba. Ennek egyik oka a dátumjelölések félreértése: sok vásárló nem tudja, hogy a „minőségét megőrzi” felirat nem jelenti azt, hogy a termék a dátum után ehetetlen. Több európai ország ezért tájékoztató kampányokat indított, néhány helyen pedig törvény kötelezi a nagy áruházakat arra, hogy az eladatlan, de még fogyasztható élelmiszert jótékonysági szervezeteknek adományozzák. A szakértők szerint azonban a legnagyobb változást a vásárlási szokások átalakítása hozhatná: a tervezett, kisebb mennyiségű bevásárlás.\n\nMelyik állítás NEM következik a szövegből?",
+     "o": [
+      "A megtermelt élelmiszer jelentős része kárba vész.",
+      "Egyes országok kampányokkal próbálják tájékoztatni a vásárlókat.",
+      "A szakértők a vásárlási szokások megváltoztatásától várják a legtöbbet.",
+      "Minden európai országban törvény kötelezi az áruházakat az adományozásra.",
+      "Élelmiszer-veszteség már a termelés során is keletkezik."
+     ],
+     "a": 3,
+     "e": "Metin bağış yasasının yalnızca 'néhány helyen' (bazı yerlerde) bulunduğunu söyler; 'Minden európai országban' (bütün Avrupa ülkelerinde) bu kaydı yok sayan aşırı genellemedir ve metinden çıkmaz. Üretimdeki kayıp, bilgilendirme kampanyaları, uzmanların alışkanlık değişikliğine verdiği önem ve gıdanın üçte birinin israf edilmesi metinde açıkça geçer. Olumsuz soruda mutlak ifadeleri metindeki kayıtlamayla karşılaştırın.",
+     "l": 3
+    },
+    {
+     "q": "A gépi fordítóprogramok az elmúlt években látványos fejlődésen mentek keresztül. Egy hétköznapi e-mailt vagy egy egyszerű használati utasítást ma már meglepő pontossággal fordítanak le, ami sok felhasználó szemében feleslegessé teszi az idegen nyelvek tanulását. Ez a következtetés azonban elhamarkodott. A programok ugyanis továbbra is nehezen boldogulnak az iróniával, a kulturális utalásokkal és a szakszövegek finom árnyalataival, a hibákat pedig éppen az nem veszi észre, aki nem ismeri a nyelvet. Ráadásul a nyelvtanulás nem csupán információcsere: aki egy másik nyelven gondolkodik, egy másik kultúra nézőpontját is megismeri. A gépi fordítás így inkább hasznos segédeszköz, mint a nyelvtudás helyettesítője.\n\nA szerző elsősorban arra törekszik, hogy ----.",
+     "o": [
+      "bebizonyítsa, hogy a gépi fordítás mindig hibás",
+      "cáfolja azt a nézetet, hogy a gépi fordítás miatt fölösleges nyelvet tanulni",
+      "bemutassa a fordítóprogramok működésének technikai hátterét",
+      "a gépi fordítóprogramok betiltását javasolja",
+      "összehasonlítsa a különböző fordítóprogramok árát"
+     ],
+     "a": 1,
+     "e": "Yazar, birçok kullanıcının dil öğrenmeyi gereksiz gördüğünü aktarır ve hemen 'Ez a következtetés azonban elhamarkodott' der; metnin geri kalanı bu yargıyı gerekçelendirir. Amacı bu görüşü çürütmektir. Teknik arka plan ve fiyat karşılaştırması metinde yoktur; yazar çeviri programlarını 'hasznos segédeszköz' sayar, yasaklanmasını istemez; 'mindig hibás' metindeki 'meglepő pontossággal' ifadesiyle çelişir.",
+     "l": 3
+    },
+    {
+     "q": "A gépi fordítóprogramok az elmúlt években látványos fejlődésen mentek keresztül. Egy hétköznapi e-mailt vagy egy egyszerű használati utasítást ma már meglepő pontossággal fordítanak le, ami sok felhasználó szemében feleslegessé teszi az idegen nyelvek tanulását. Ez a következtetés azonban elhamarkodott. A programok ugyanis továbbra is nehezen boldogulnak az iróniával, a kulturális utalásokkal és a szakszövegek finom árnyalataival, a hibákat pedig éppen az nem veszi észre, aki nem ismeri a nyelvet. Ráadásul a nyelvtanulás nem csupán információcsere: aki egy másik nyelven gondolkodik, egy másik kultúra nézőpontját is megismeri. A gépi fordítás így inkább hasznos segédeszköz, mint a nyelvtudás helyettesítője.\n\nA szöveg szerint a gépi fordítóprogramok jól teljesítenek ----.",
+     "o": [
+      "a saját hibáik felismerésében",
+      "az ironikus megjegyzések visszaadásában",
+      "a szakszövegek finom árnyalatainak átadásában",
+      "a kulturális utalások értelmezésében",
+      "az egyszerű, hétköznapi szövegek fordításában"
+     ],
+     "a": 4,
+     "e": "Metne göre programlar gündelik bir e-postayı ya da basit bir kullanım kılavuzunu 'meglepő pontossággal' (şaşırtıcı bir doğrulukla) çevirir; doğru seçenek bu örnekleri 'egyszerű, hétköznapi szövegek' diye genelleştirir. İroni, kültürel göndermeler ve uzmanlık metinlerinin ince ayrıntıları programların zorlandığı alanlar olarak sayılır; hataları ise dili bilmeyen kullanıcının fark edemediği söylenir, programın değil.",
+     "l": 1
+    },
+    {
+     "q": "A gépi fordítóprogramok az elmúlt években látványos fejlődésen mentek keresztül. Egy hétköznapi e-mailt vagy egy egyszerű használati utasítást ma már meglepő pontossággal fordítanak le, ami sok felhasználó szemében feleslegessé teszi az idegen nyelvek tanulását. Ez a következtetés azonban elhamarkodott. A programok ugyanis továbbra is nehezen boldogulnak az iróniával, a kulturális utalásokkal és a szakszövegek finom árnyalataival, a hibákat pedig éppen az nem veszi észre, aki nem ismeri a nyelvet. Ráadásul a nyelvtanulás nem csupán információcsere: aki egy másik nyelven gondolkodik, egy másik kultúra nézőpontját is megismeri. A gépi fordítás így inkább hasznos segédeszköz, mint a nyelvtudás helyettesítője.\n\nA szövegből arra lehet következtetni, hogy a gépi fordítás hibáit ----.",
+     "o": [
+      "a programok maguk automatikusan kijavítják",
+      "kizárólag hivatásos fordítók szűrhetik ki",
+      "a hétköznapi e-mailekben a legnehezebb észrevenni",
+      "elsősorban a nyelvet ismerő felhasználók képesek észrevenni",
+      "semmilyen módon nem lehet felismerni"
+     ],
+     "a": 3,
+     "e": "Metin 'a hibákat pedig éppen az nem veszi észre, aki nem ismeri a nyelvet' der; buradan hataları en çok dili bilenlerin fark edebileceği çıkarılır. Programların hatalarını kendilerinin düzelttiği metinde yoktur; gündelik e-postalar tersine iyi çevrilen metinlerdir; kizárólag (yalnızca) profesyonel çevirmenlerle sınırlayan seçenek aşırı genellemedir; hiçbir şekilde fark edilemeyeceği iddiası çıkarımla çelişir.",
+     "l": 3
+    },
+    {
+     "q": "A gépi fordítóprogramok az elmúlt években látványos fejlődésen mentek keresztül. Egy hétköznapi e-mailt vagy egy egyszerű használati utasítást ma már meglepő pontossággal fordítanak le, ami sok felhasználó szemében feleslegessé teszi az idegen nyelvek tanulását. Ez a következtetés azonban elhamarkodott. A programok ugyanis továbbra is nehezen boldogulnak az iróniával, a kulturális utalásokkal és a szakszövegek finom árnyalataival, a hibákat pedig éppen az nem veszi észre, aki nem ismeri a nyelvet. Ráadásul a nyelvtanulás nem csupán információcsere: aki egy másik nyelven gondolkodik, egy másik kultúra nézőpontját is megismeri. A gépi fordítás így inkább hasznos segédeszköz, mint a nyelvtudás helyettesítője.\n\nA szerző gépi fordításhoz való viszonyulása leginkább ----.",
+     "o": [
+      "teljesen elutasító",
+      "feltétel nélkül lelkes",
+      "gúnyos és lenéző",
+      "elismerő, de kritikus",
+      "közömbös és érdektelen"
+     ],
+     "a": 3,
+     "e": "Yazar programların 'látványos fejlődés' ve 'meglepő pontosság' gösterdiğini kabul eder (takdir), ama dil öğreniminin yerini tutamayacaklarını savunur ve sınırlılıklarını sayar (eleştiri); son cümlede onları 'hasznos segédeszköz' olarak tanımlar. Tamamen reddeden ya da koşulsuz coşkulu bir tutum metnin dengesine uymaz; konuyu ayrıntılı tartıştığı için ilgisiz değildir; alaycı bir dil kullanmaz.",
+     "l": 2
+    },
+    {
+     "q": "A gépi fordítóprogramok az elmúlt években látványos fejlődésen mentek keresztül. Egy hétköznapi e-mailt vagy egy egyszerű használati utasítást ma már meglepő pontossággal fordítanak le, ami sok felhasználó szemében feleslegessé teszi az idegen nyelvek tanulását. Ez a következtetés azonban elhamarkodott. A programok ugyanis továbbra is nehezen boldogulnak az iróniával, a kulturális utalásokkal és a szakszövegek finom árnyalataival, a hibákat pedig éppen az nem veszi észre, aki nem ismeri a nyelvet. Ráadásul a nyelvtanulás nem csupán információcsere: aki egy másik nyelven gondolkodik, egy másik kultúra nézőpontját is megismeri. A gépi fordítás így inkább hasznos segédeszköz, mint a nyelvtudás helyettesítője.\n\nA szövegben szereplő „elhamarkodott” szó jelentése leginkább ----.",
+     "o": [
+      "gondosan megalapozott",
+      "túl gyorsan, alapos mérlegelés nélkül levont",
+      "régóta általánosan elfogadott",
+      "szándékosan félrevezető",
+      "tudományosan bizonyított"
+     ],
+     "a": 1,
+     "e": "elhamarkodott (aceleyle varılmış, aceleci) yargının yeterince düşünülmeden verildiğini anlatır. Bağlam da bunu doğrular: azonban ile kullanıcıların vardığı sonuç geri çevrilir ve ugyanis ile nedenleri sayılır. 'gondosan megalapozott' ve 'tudományosan bizonyított' tam tersini söyler; 'régóta elfogadott' zaman bilgisi ekler; 'szándékosan félrevezető' kasıt yükler, oysa metin kullanıcıların iyi niyetli bir yanılgısından söz eder.",
+     "l": 2
+    },
+    {
+     "q": "Tisztelt Lakók! Értesítjük Önöket, hogy a vízvezeték-hálózat karbantartása miatt október 14-én, kedden reggel 8 és délután 4 óra között a Petőfi utca 10–24. számú épületeiben szünetel a vízszolgáltatás. A munkálatok idejére a Petőfi utca és a Rákóczi tér sarkán lajtos kocsi biztosítja az ivóvizet. Kérjük, hogy előre gondoskodjanak a szükséges vízmennyiség tárolásáról. A szolgáltatás helyreállása után a víz néhány percig zavaros lehet; ez nem jelent egészségügyi kockázatot. Megértésüket köszönjük! – Városi Vízművek\n\nA hirdetmény szerint a karbantartás ideje alatt az ivóvizet ----.",
+     "o": [
+      "egy lajtos kocsiból lehet beszerezni",
+      "a szomszédos épületekből kell hozni",
+      "palackokban házhoz szállítják",
+      "semmilyen módon nem lehet beszerezni",
+      "a vízművek irodájában osztják"
+     ],
+     "a": 0,
+     "e": "Duyuruda 'a Petőfi utca és a Rákóczi tér sarkán lajtos kocsi biztosítja az ivóvizet' (köşede bir tanker araç içme suyu sağlar) denmektedir; doğru seçenek bunu yeniden ifade eder. Eve şişe teslimi, komşu binalardan su taşımak ve su idaresi ofisinde dağıtım duyuruda geçmez; suyun hiç bulunamayacağı da tanker bilgisiyle çelişir. Duyuru metinlerinde somut ayrıntıyı (yer, saat, araç) doğrudan metinde bulun.",
+     "l": 1
+    },
+    {
+     "q": "Tisztelt Lakók! Értesítjük Önöket, hogy a vízvezeték-hálózat karbantartása miatt október 14-én, kedden reggel 8 és délután 4 óra között a Petőfi utca 10–24. számú épületeiben szünetel a vízszolgáltatás. A munkálatok idejére a Petőfi utca és a Rákóczi tér sarkán lajtos kocsi biztosítja az ivóvizet. Kérjük, hogy előre gondoskodjanak a szükséges vízmennyiség tárolásáról. A szolgáltatás helyreállása után a víz néhány percig zavaros lehet; ez nem jelent egészségügyi kockázatot. Megértésüket köszönjük! – Városi Vízművek\n\nA hirdetményből arra lehet következtetni, hogy ----.",
+     "o": [
+      "a Petőfi utca valamennyi épületét érinti a szünet",
+      "a lakóknak a munkálatok idejére el kell hagyniuk otthonukat",
+      "a helyreállás utáni zavaros víz fogyasztása veszélyes",
+      "a vízszolgáltatás kedden délután négy óra után várhatóan helyreáll",
+      "a munkálatok több napig is eltarthatnak"
+     ],
+     "a": 3,
+     "e": "Kesinti salı sabah 8 ile öğleden sonra 4 arasında olacaktır; buradan suyun saat dörtten sonra yeniden gelmesinin beklendiği çıkarılır. Kesinti yalnızca 10–24 numaralı binaları kapsar, sokağın tamamını değil; bulanık suyun sağlık riski taşımadığı açıkça söylenir; işlerin tek bir gün sürdüğü belirtilir; evden ayrılma zorunluluğu yoktur, yalnızca önceden su depolanması istenir.",
+     "l": 2
+    },
+    {
+     "q": "Tisztelt Lakók! Értesítjük Önöket, hogy a vízvezeték-hálózat karbantartása miatt október 14-én, kedden reggel 8 és délután 4 óra között a Petőfi utca 10–24. számú épületeiben szünetel a vízszolgáltatás. A munkálatok idejére a Petőfi utca és a Rákóczi tér sarkán lajtos kocsi biztosítja az ivóvizet. Kérjük, hogy előre gondoskodjanak a szükséges vízmennyiség tárolásáról. A szolgáltatás helyreállása után a víz néhány percig zavaros lehet; ez nem jelent egészségügyi kockázatot. Megértésüket köszönjük! – Városi Vízművek\n\nA hirdetmény elsődleges célja, hogy ----.",
+     "o": [
+      "bejelentse egy új vízvezeték-hálózat építését",
+      "előre tájékoztassa a lakókat egy tervezett szolgáltatáskiesésről",
+      "felhívja a figyelmet a víztakarékosság fontosságára",
+      "bocsánatot kérjen egy váratlan csőtörés miatt",
+      "panaszt tegyen a lakók túlzott vízfogyasztása miatt"
+     ],
+     "a": 1,
+     "e": "Duyuru, bakım nedeniyle belirli bir gün ve saatte suyun kesileceğini önceden bildirir ve sakinlerden hazırlık yapmalarını ister; amacı planlı bir kesinti hakkında bilgilendirmektir. Olay beklenmedik bir boru patlaması değil planlı bir bakımdır; su tasarrufu çağrısı ya da tüketim şikâyeti yapılmaz; yeni şebeke değil mevcut şebekenin bakımı söz konusudur. Amaç sorusunda metnin bütününe bakın.",
      "l": 2
     }
    ]
