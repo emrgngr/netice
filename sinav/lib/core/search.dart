@@ -6,7 +6,7 @@ library;
 import 'dart:typed_data';
 
 /// Sonucun türü (gruplama ve simge için).
-enum SearchKind { feature, exam, topic, hap, question, note }
+enum SearchKind { feature, exam, topic, hap, question, note, madde }
 
 /// Aranabilir tek kayıt. [open] sonuç seçilince çalışır (arayüz katmanı verir).
 class SearchEntry {
