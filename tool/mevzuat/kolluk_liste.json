@@ -2,6 +2,55 @@
  "_aciklama": "Kolluk (polis, jandarma, sahil güvenlik, bekçi, askerî) sınavları için resmî mevzuat listesi. metin_getir.py adla arar (bedesten.adalet.gov.tr / mevzuat.gov.tr), resmî metni ve künyeyi indirir. grup: konu grubu. tur: KANUN, CB_KARARNAME, CB_YONETMELIK, YONETMELIK (kurum), TUZUK, KHK. konu: metnin madde kartlarının ekleneceği konu (yoksa kendi kimliği). kisa: kartlardaki kısa ad.",
  "liste": [
   {
+   "id": "km_anayasa",
+   "ad": "Türkiye Cumhuriyeti Anayasası",
+   "no": "2709",
+   "tur": "KANUN",
+   "grup": "Anayasa ve temel hukuk",
+   "kisa": "Anayasa"
+  },
+  {
+   "id": "km_medeni",
+   "ad": "Türk Medeni Kanunu",
+   "no": "4721",
+   "tur": "KANUN",
+   "grup": "Anayasa ve temel hukuk",
+   "kisa": "TMK (Medeni)"
+  },
+  {
+   "id": "km_iyuk",
+   "ad": "İdari Yargılama Usulü Kanunu",
+   "no": "2577",
+   "tur": "KANUN",
+   "grup": "Anayasa ve temel hukuk",
+   "kisa": "İYUK"
+  },
+  {
+   "id": "km_tebligat",
+   "ad": "Tebligat Kanunu",
+   "no": "7201",
+   "tur": "KANUN",
+   "grup": "Anayasa ve temel hukuk",
+   "kisa": "Tebligat K."
+  },
+  {
+   "id": "km_avukatlik",
+   "ad": "Avukatlık Kanunu",
+   "no": "1136",
+   "tur": "KANUN",
+   "grup": "Anayasa ve temel hukuk",
+   "kisa": "Avukatlık K."
+  },
+  {
+   "id": "km_hakim_savci",
+   "ad": "Hâkimler ve Savcılar Kanunu",
+   "no": "2802",
+   "tur": "KANUN",
+   "grup": "Anayasa ve temel hukuk",
+   "kisa": "Hâkimler ve Savcılar K.",
+   "mid": "102933"
+  },
+  {
    "id": "km_pvsk",
    "ad": "Polis Vazife ve Salahiyet Kanunu",
    "no": "2559",
@@ -1192,6 +1241,62 @@
    "kisa": "Uzlaştırma Yön.",
    "mid": "106359",
    "no": "23823"
+  },
+  {
+   "id": "km_basin",
+   "ad": "Basın Kanunu",
+   "no": "5187",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "kisa": "Basın K."
+  },
+  {
+   "id": "km_siyasi_partiler",
+   "ad": "Siyasi Partiler Kanunu",
+   "no": "2820",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "kisa": "Siyasi Partiler K."
+  },
+  {
+   "id": "km_belediye",
+   "ad": "Belediye Kanunu",
+   "no": "5393",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "kisa": "Belediye K."
+  },
+  {
+   "id": "km_hifzissihha",
+   "ad": "Umumi Hıfzıssıhha Kanunu",
+   "no": "1593",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "kisa": "Hıfzıssıhha K."
+  },
+  {
+   "id": "km_gumruk",
+   "ad": "Gümrük Kanunu",
+   "no": "4458",
+   "tur": "KANUN",
+   "grup": "Yabancılar, sınır ve göç",
+   "kisa": "Gümrük K."
+  },
+  {
+   "id": "km_uyusturucu_3298",
+   "ad": "Uyuşturucu Maddeler Kanunu",
+   "no": "3298",
+   "tur": "KANUN",
+   "grup": "Özel ceza kanunları (saha)",
+   "kisa": "3298 s. K."
+  },
+  {
+   "id": "km_petrol",
+   "ad": "Petrol Piyasası Kanunu",
+   "no": "5015",
+   "tur": "KANUN",
+   "grup": "Özel ceza kanunları (saha)",
+   "kisa": "Petrol Piyasası K."
   }
  ]
 }
