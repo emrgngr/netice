@@ -175,7 +175,8 @@ def main(argv=None):
                     kayit['uzunluk'] = len(metin)
         except Exception as e:  # noqa: BLE001
             kayit['hata_bedesten'] = f'{type(e).__name__}: {e}'
-        if False:
+        if not kayit.get('uzunluk') and k.get('tur') == 'KANUN':
+            # Eski kanunların bazılarında servis içerik vermiyor (404): mevzuat.gov.tr'den al.
             sonuc, hata = gov_dogrudan(k)
             if sonuc:
                 metin, tertip = sonuc
