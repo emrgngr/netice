@@ -141,6 +141,7 @@ class Progress extends ChangeNotifier {
   /// Otomatik görünümde gündüzün ve gecenin başladığı saat (0–23).
   int dayStartHour = 7;
   int nightStartHour = 19;
+  static const minTextScale = .8, maxTextScale = 2.0;
   double textScale = 1.0;
 
   /// Arayüz dili (boş: cihazın dili).
@@ -429,7 +430,7 @@ class Progress extends ChangeNotifier {
   }
 
   void setTextScale(double v) {
-    textScale = v.clamp(.85, 1.4);
+    textScale = v.clamp(minTextScale, maxTextScale);
     _changed();
   }
 

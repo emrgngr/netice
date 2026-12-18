@@ -25,6 +25,7 @@ import 'report.dart';
 import 'scope.dart';
 import 'share_card.dart';
 import 'tools_screen.dart';
+import 'yazi_ayari.dart';
 import 'other_sites.dart';
 import 'social_links.dart';
 import 'theme.dart';
@@ -269,7 +270,7 @@ class ProfileScreen extends StatelessWidget {
               ]),
             const SizedBox(height: 14),
             Text(tr('Yazı boyutu'), style: TextStyle(fontWeight: FontWeight.w700, color: c.ink)),
-            Slider(value: p.textScale, min: .85, max: 1.4, divisions: 11, activeColor: c.btn, label: '%${(p.textScale * 100).round()}', onChanged: p.setTextScale),
+            const YaziBoyutuAyari(),
           ]),
         ),
         SectionTitle(tr('Netice Sınav')),

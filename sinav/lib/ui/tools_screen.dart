@@ -23,6 +23,7 @@ import 'security_screen.dart';
 import 'share_card.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'yazi_ayari.dart';
 import 'word_games_screen.dart';
 import '../l10n/l10n.dart';
 
@@ -140,12 +141,58 @@ class _ToolCard extends StatelessWidget {
 class ReadingSettingsScreen extends StatelessWidget {
   const ReadingSettingsScreen({super.key});
 
-  static const fonts = [
-    ('PlusJakartaSans', 'Plus Jakarta Sans', 'Varsayılan'),
-    ('AtkinsonHyperlegible', 'Atkinson Hyperlegible', 'Az gören okurlar için, harfler kolay ayırt edilir'),
-    ('Lexend', 'Lexend', 'Akıcı okuma için geniş aralıklı'),
-    ('Andika', 'Andika', 'Disleksi dostu, sade harf biçimleri'),
+  /// Yazı tipi grupları: (başlık, [(aile, görünen ad, açıklama)]).
+  static const fontGroups = [
+    ('Okuma kolaylığı', [
+      ('PlusJakartaSans', 'Plus Jakarta Sans', 'Varsayılan'),
+      ('AtkinsonHyperlegible', 'Atkinson Hyperlegible', 'Az gören okurlar için, harfler kolay ayırt edilir'),
+      ('Lexend', 'Lexend', 'Akıcı okuma için geniş aralıklı'),
+      ('Andika', 'Andika', 'Disleksi dostu, sade harf biçimleri'),
+    ]),
+    ('Modern', [
+      ('Inter', 'Inter', 'Ekranda net, çok kullanılan'),
+      ('Roboto', 'Roboto', 'Android\'in tanıdık yazısı'),
+      ('Lato', 'Lato', 'Sıcak ve dengeli'),
+      ('Nunito', 'Nunito', 'Yumuşak köşeli'),
+      ('Montserrat', 'Montserrat', 'Geniş ve güçlü'),
+      ('Poppins', 'Poppins', 'Geometrik, ferah'),
+      ('Manrope', 'Manrope', 'Sade ve modern'),
+      ('Mulish', 'Mulish', 'İnce ve okunaklı'),
+      ('WorkSans', 'Work Sans', 'Uzun metinde rahat'),
+      ('PTSans', 'PT Sans', 'Resmî belgelerde rahat okunur'),
+      ('IBMPlexSans', 'IBM Plex Sans', 'Teknik ve düzenli'),
+      ('DMSans', 'DM Sans', 'Kompakt ve temiz'),
+      ('Figtree', 'Figtree', 'Dostça ve açık'),
+      ('Raleway', 'Raleway', 'Zarif başlıklar'),
+      ('TitilliumWeb', 'Titillium Web', 'Dar, çok metin sığar'),
+      ('Barlow', 'Barlow', 'Hafif yuvarlak, dar'),
+      ('Hind', 'Hind', 'Sade ve düz'),
+    ]),
+    ('Yuvarlak', [
+      ('Quicksand', 'Quicksand', 'Yuvarlak uçlu'),
+      ('VarelaRound', 'Varela Round', 'Yumuşak ve sakin'),
+      ('Comfortaa', 'Comfortaa', 'Yuvarlak, geniş'),
+    ]),
+    ('Klasik (tırnaklı)', [
+      ('NotoSerif', 'Noto Serif', 'Kitap gibi, her harfi var'),
+      ('Literata', 'Literata', 'E-kitap okuma yazısı'),
+      ('PTSerif', 'PT Serif', 'Mevzuat ve resmî metin havası'),
+      ('LibreBaskerville', 'Libre Baskerville', 'Klasik kitap yazısı'),
+      ('Bitter', 'Bitter', 'Ekran için tırnaklı'),
+      ('RobotoSlab', 'Roboto Slab', 'Kalın tırnaklı, net'),
+      ('ZillaSlab', 'Zilla Slab', 'Gazete havası'),
+      ('CrimsonPro', 'Crimson Pro', 'Zarif, ince'),
+      ('Alegreya', 'Alegreya', 'Edebî metinler için'),
+    ]),
+    ('El yazısı ve eşit aralıklı', [
+      ('PatrickHand', 'Patrick Hand', 'El yazısı, not havası'),
+      ('RobotoMono', 'Roboto Mono', 'Eşit aralıklı'),
+      ('JetBrainsMono', 'JetBrains Mono', 'Eşit aralıklı, net'),
+      ('CourierPrime', 'Courier Prime', 'Daktilo yazısı'),
+    ]),
   ];
+
+  static final fonts = [for (final g in fontGroups) ...g.$2];
 
   @override
   Widget build(BuildContext context) {
@@ -154,18 +201,25 @@ class ReadingSettingsScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: Text(tr('Okuma ve ses'))),
       body: PageBody(max: 1080, children: [
+        SectionTitle(tr('Yazı boyutu (punto)')),
+        const YaziBoyutuAyari(),
         SectionTitle(tr('Yazı tipi')),
-        TileGrid(phone: 2, wide: 4, minTile: 150, children: [
-          for (final f in fonts)
-            ChoiceTile(
-              selected: p.font == f.$1,
-              onTap: () => p.setFont(f.$1),
-              title: Text(f.$2, style: TextStyle(fontFamily: f.$1, fontWeight: FontWeight.w700, fontSize: 16, color: c.ink)),
-              subtitle: Text('Iı İi lI1 0O · ${tr(f.$3)}', style: TextStyle(fontFamily: f.$1, color: c.sub, fontSize: 12.5)),
-            ),
-        ]),
-        SectionTitle(tr('Yazı boyutu')),
-        Slider(value: p.textScale, min: .85, max: 1.4, divisions: 11, activeColor: c.btn, label: '%${(p.textScale * 100).round()}', onChanged: p.setTextScale),
+        for (final g in fontGroups) ...[
+          Padding(
+            padding: const EdgeInsets.only(top: 10, bottom: 6),
+            child: Text(tr(g.$1), style: TextStyle(fontWeight: FontWeight.w800, fontSize: 13.5, color: c.accInk)),
+          ),
+          TileGrid(phone: 2, wide: 4, minTile: 150, children: [
+            for (final f in g.$2)
+              ChoiceTile(
+                key: ValueKey('font-${f.$1}'),
+                selected: p.font == f.$1,
+                onTap: () => p.setFont(f.$1),
+                title: Text(f.$2, style: TextStyle(fontFamily: f.$1, fontWeight: FontWeight.w700, fontSize: 16, color: c.ink)),
+                subtitle: Text('Iı İi lI1 0O · ${tr(f.$3)}', style: TextStyle(fontFamily: f.$1, color: c.sub, fontSize: 12.5)),
+              ),
+          ]),
+        ],
         SectionTitle(tr('Satır aralığı')),
         Slider(value: p.lineHeight, min: 1.2, max: 2.0, divisions: 8, activeColor: c.btn, label: p.lineHeight.toStringAsFixed(1), onChanged: p.setLineHeight),
         SCard(
@@ -241,3 +295,4 @@ class ReadingSettingsScreen extends StatelessWidget {
     );
   }
 }
+
