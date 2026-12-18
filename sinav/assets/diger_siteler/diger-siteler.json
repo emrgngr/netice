@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Diğer sitelerimiz: sitenin altbilgisi ve Netice / Netice Sınav / Netice Kolluk uygulamaları bu dosyayı kullanır. Her siteye en çok 10 görsel; \"oran\" görsellerin en/boy oranı (varsayılan 16:9, şerit için 5:1 = 1200×240). Görseller img/diger/slider/ klasöründe. Değiştirince: python3 tool/site/diger_siteler.py web-sitesi",
+  "_aciklama": "Diğer sitelerimiz: sitenin altbilgisi ve Netice / Netice Sınav / Netice Kolluk uygulamaları bu dosyayı kullanır. 'gorseller' havuzdur (sınırsız); her ziyarette içinden 'gosterilen' kadarı (10) rastgele seçilip slider'da döner. 'oran' görsellerin en/boy oranı (varsayılan 16:9, şerit 5:1 = 1200×240). Görseller img/diger/slider/ klasöründe; uygulamalara yalnız ilk 10'u gömülür. Değiştirince: python3 tool/site/diger_siteler.py web-sitesi",
   "surum": 2,
   "siteler": [
     {
@@ -56,7 +56,8 @@
           "baglanti": ""
         }
       ],
-      "oran": "5:1"
+      "oran": "5:1",
+      "gosterilen": 10
     },
     {
       "kimlik": "sepetmix",
@@ -112,7 +113,8 @@
           "baglanti": ""
         }
       ],
-      "oran": "5:1"
+      "oran": "5:1",
+      "gosterilen": 10
     }
   ]
 }

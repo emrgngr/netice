@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Diğer sitelerimiz: sitenin altbilgisi ve Netice / Netice Sınav / Netice Kolluk uygulamaları bu dosyayı kullanır. Her siteye en çok 10 görsel; \"oran\" görsellerin en/boy oranı (varsayılan 16:9, şerit için 5:1 = 1200×240). Görseller img/diger/slider/ klasöründe. Değiştirince: python3 tool/site/diger_siteler.py web-sitesi",
+  "_aciklama": "Diğer sitelerimiz: sitenin altbilgisi ve Netice / Netice Sınav / Netice Kolluk uygulamaları bu dosyayı kullanır. 'gorseller' havuzdur (sınırsız); her ziyarette içinden 'gosterilen' kadarı (10) rastgele seçilip slider'da döner. 'oran' görsellerin en/boy oranı (varsayılan 16:9, şerit 5:1 = 1200×240). Görseller img/diger/slider/ klasöründe; uygulamalara yalnız ilk 10'u gömülür. Değiştirince: python3 tool/site/diger_siteler.py web-sitesi",
   "surum": 2,
   "siteler": [
     {
@@ -54,9 +54,218 @@
         {
           "src": "img/diger/slider/cooktatlihayat_10.webp",
           "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_11.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_12.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_13.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_14.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_15.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_16.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_17.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_18.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_19.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_20.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_21.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_22.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_23.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_24.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_25.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_26.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_27.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_28.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_29.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_30.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_31.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_32.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_33.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_34.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_35.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_36.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_37.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_38.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_39.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_40.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_41.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_42.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_43.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_44.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_45.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_46.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_47.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_48.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_49.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_50.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_51.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_52.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_53.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_54.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_55.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_56.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_57.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_58.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_59.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_60.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_61.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_62.webp",
+          "baglanti": ""
         }
       ],
-      "oran": "5:1"
+      "oran": "5:1",
+      "gosterilen": 10
     },
     {
       "kimlik": "sepetmix",
@@ -110,9 +319,42 @@
         {
           "src": "img/diger/slider/sepetmix_10.webp",
           "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_11.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_12.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_13.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_14.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_15.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_16.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_17.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_18.webp",
+          "baglanti": ""
         }
       ],
-      "oran": "5:1"
+      "oran": "5:1",
+      "gosterilen": 10
     }
   ]
 }
