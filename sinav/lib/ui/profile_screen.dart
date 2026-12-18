@@ -25,6 +25,7 @@ import 'report.dart';
 import 'scope.dart';
 import 'share_card.dart';
 import 'tools_screen.dart';
+import 'other_sites.dart';
 import 'social_links.dart';
 import 'theme.dart';
 import 'time_alert_screen.dart';
@@ -317,6 +318,8 @@ class ProfileScreen extends StatelessWidget {
           onTap: () => launchUrl(Uri.parse('https://www.neticeoptik.com/sinav'), mode: LaunchMode.externalApplication),
         ),
         ]),
+        // Diğer sitelerimiz (Çook Tatlı Hayat, SepetMix): görselli slider kartları; Pro'da yok.
+        OtherSitesSection(hidden: SinavPro.instance.adFree, padding: const EdgeInsets.only(top: 18)),
         const SizedBox(height: 18),
         const SocialLinks(),
         const SizedBox(height: 18),
