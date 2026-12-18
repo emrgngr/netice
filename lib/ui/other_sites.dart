@@ -23,6 +23,9 @@ import '../l10n/l10n.dart';
 class OtherSite {
   final String id, name, url, logo, description;
   final int color;
+
+  /// Görsellerin en/boy oranı (JSON 'oran': "16:9" varsayılan, şerit "5:1").
+  final double aspect;
   final List<String> bullets;
   final List<({String src, String link})> images;
   const OtherSite({
@@ -32,6 +35,7 @@ class OtherSite {
     required this.logo,
     this.description = '',
     this.color = 0xFFD4A63C,
+    this.aspect = 16 / 9,
     this.bullets = const [],
     this.images = const [],
   });
@@ -42,6 +46,12 @@ class OtherSite {
     int color = 0xFFD4A63C;
     final hex = '${j['renk'] ?? ''}'.replaceFirst('#', '');
     if (hex.length == 6) color = int.tryParse('FF$hex', radix: 16) ?? color;
+    double aspect = 16 / 9;
+    final o = '${j['oran'] ?? ''}'.split(':');
+    if (o.length == 2) {
+      final a = double.tryParse(o[0]), b = double.tryParse(o[1]);
+      if (a != null && b != null && a > 0 && b > 0) aspect = a / b;
+    }
     return OtherSite(
       id: '${j['kimlik'] ?? ''}',
       name: '${j['ad'] ?? ''}',
@@ -49,6 +59,7 @@ class OtherSite {
       logo: '${j['logo'] ?? ''}',
       description: '${j['aciklama'] ?? ''}',
       color: color,
+      aspect: aspect,
       bullets: [for (final m in (j['maddeler'] as List? ?? const [])) '$m'],
       images: [
         for (final g in (j['gorseller'] as List? ?? const []).take(maxImages))
@@ -57,18 +68,23 @@ class OtherSite {
     );
   }
 
+  /// Şerit görselli (5:1 gibi) site: kart tüm satırı kaplar.
+  bool get wideBanner => aspect > 2.2;
+
   String get domain => url.replaceFirst(RegExp(r'^https?://'), '').replaceAll(RegExp(r'/$'), '');
 
   /// Sitenin adresi, kaynak etiketiyle (hangi uygulamadan gelindiği sayılabilsin).
   Uri visitUri([String link = '']) {
     final base = link.isNotEmpty ? link : (url.endsWith('/') ? url : '$url/');
     final u = Uri.parse(base);
-    return u.replace(queryParameters: {
-      ...u.queryParameters,
-      'utm_source': OtherSitesService.source,
-      'utm_medium': 'app',
-      'utm_campaign': 'diger_$id',
-    });
+    return u.replace(
+      queryParameters: {
+        ...u.queryParameters,
+        'utm_source': OtherSitesService.source,
+        'utm_medium': 'app',
+        'utm_campaign': 'diger_$id',
+      },
+    );
   }
 }
 
@@ -124,7 +140,9 @@ class OtherSitesService extends ChangeNotifier {
     }
     notifyListeners();
     try {
-      final fresh = cache != null && await cache.exists() &&
+      final fresh =
+          cache != null &&
+          await cache.exists() &&
           DateTime.now().difference(await cache.lastModified()) < const Duration(hours: 20);
       if (fresh) return;
       final r = await http.get(Uri.parse(feedUrl)).timeout(const Duration(seconds: 12));
@@ -168,22 +186,37 @@ class _OtherSitesSectionState extends State<OtherSitesSection> {
         final muted = Theme.of(context).colorScheme.onSurfaceVariant;
         return Padding(
           padding: widget.padding,
-          child: LayoutBuilder(builder: (context, c) {
-            final cols = c.maxWidth >= 1100 ? 2 : 1;
-            final wideCard = c.maxWidth / cols >= 520;
-            const gap = 16.0;
-            final w = (c.maxWidth - gap * (cols - 1)) / cols;
-            return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Padding(
-                padding: const EdgeInsetsDirectional.only(start: 4, bottom: 10),
-                child: Text(tr('Diğer sitelerimiz').toUpperCase(),
-                    style: TextStyle(color: muted, fontSize: 12, fontWeight: FontWeight.w800, letterSpacing: 1.6)),
-              ),
-              Wrap(spacing: gap, runSpacing: gap, children: [
-                for (final s in sites) SizedBox(width: w, child: OtherSiteCard(site: s, wide: wideCard)),
-              ]),
-            ]);
-          }),
+          child: LayoutBuilder(
+            builder: (context, c) {
+              final cols = c.maxWidth >= 1100 ? 2 : 1;
+              const gap = 16.0;
+              final half = (c.maxWidth - gap * (cols - 1)) / cols;
+              double width(OtherSite s) => s.wideBanner ? c.maxWidth : half;
+              return Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Padding(
+                    padding: const EdgeInsetsDirectional.only(start: 4, bottom: 10),
+                    child: Text(
+                      tr('Diğer sitelerimiz').toUpperCase(),
+                      style: TextStyle(color: muted, fontSize: 12, fontWeight: FontWeight.w800, letterSpacing: 1.6),
+                    ),
+                  ),
+                  Wrap(
+                    spacing: gap,
+                    runSpacing: gap,
+                    children: [
+                      for (final s in sites)
+                        SizedBox(
+                          width: width(s),
+                          child: OtherSiteCard(site: s, wide: width(s) >= (s.wideBanner ? 820 : 520)),
+                        ),
+                    ],
+                  ),
+                ],
+              );
+            },
+          ),
         );
       },
     );
@@ -211,73 +244,111 @@ class OtherSiteCard extends StatelessWidget {
     // Açık temada ince marka rengi, koyuda okunur açık tonu.
     final domainColor = dark ? Color.lerp(accent, Colors.white, .45)! : Color.lerp(accent, Colors.black, .12)!;
 
-    final slider = ClipRRect(
-      borderRadius: BorderRadius.circular(14),
-      child: AspectRatio(aspectRatio: 16 / 9, child: OtherSiteSlider(site: site)),
-    );
-    final info = Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
-      InkWell(
-        borderRadius: BorderRadius.circular(12),
-        onTap: () => _open(site.visitUri()),
-        child: Wrap(spacing: 12, runSpacing: 8, crossAxisAlignment: WrapCrossAlignment.center, children: [
-          Container(
-            height: 40,
-            padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 5),
-            decoration: BoxDecoration(
-              color: Colors.white,
-              borderRadius: BorderRadius.circular(11),
-              border: dark ? null : Border.all(color: const Color(0x14000000)),
+    final slider = site.wideBanner && !wide
+        ? OtherSiteSlider(site: site, dotsBelow: true)
+        : ClipRRect(
+            borderRadius: BorderRadius.circular(14),
+            child: AspectRatio(
+              aspectRatio: site.aspect,
+              child: OtherSiteSlider(site: site),
             ),
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: 104),
-              child: _SiteImage(site.logo, fit: BoxFit.contain, fallback: Center(child: Text(site.name))),
-            ),
-          ),
-          Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
-            Text(site.name, style: TextStyle(color: fg, fontSize: 17, fontWeight: FontWeight.w800, height: 1.2)),
-            Text(site.domain, style: TextStyle(color: domainColor, fontSize: 13, fontWeight: FontWeight.w600)),
-          ]),
-        ]),
-      ),
-      if (site.description.isNotEmpty) ...[
-        const SizedBox(height: 10),
-        Text(tr(site.description), style: TextStyle(color: muted, fontSize: 13.5, height: 1.4)),
-      ],
-      if (site.bullets.isNotEmpty) ...[
-        const SizedBox(height: 8),
-        for (final b in site.bullets)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 5),
-            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          );
+    final info = Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        InkWell(
+          borderRadius: BorderRadius.circular(12),
+          onTap: () => _open(site.visitUri()),
+          child: Wrap(
+            spacing: 12,
+            runSpacing: 8,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
               Container(
-                width: 18,
-                height: 18,
-                margin: const EdgeInsets.only(top: 1),
-                decoration: BoxDecoration(color: accent, shape: BoxShape.circle),
-                child: const Icon(Icons.check_rounded, size: 13, color: Colors.white),
+                height: 40,
+                padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 5),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(11),
+                  border: dark ? null : Border.all(color: const Color(0x14000000)),
+                ),
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 104),
+                  child: _SiteImage(
+                    site.logo,
+                    fit: BoxFit.contain,
+                    fallback: Center(child: Text(site.name)),
+                  ),
+                ),
               ),
-              const SizedBox(width: 8),
-              Expanded(child: Text(tr(b), style: TextStyle(color: fg, fontSize: 13.5, fontWeight: FontWeight.w600))),
-            ]),
+              Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    site.name,
+                    style: TextStyle(color: fg, fontSize: 17, fontWeight: FontWeight.w800, height: 1.2),
+                  ),
+                  Text(
+                    site.domain,
+                    style: TextStyle(color: domainColor, fontSize: 13, fontWeight: FontWeight.w600),
+                  ),
+                ],
+              ),
+            ],
           ),
-      ],
-      const SizedBox(height: 8),
-      OutlinedButton.icon(
-        onPressed: () => _open(site.visitUri()),
-        style: OutlinedButton.styleFrom(
-          foregroundColor: dark ? Colors.white : fg,
-          side: BorderSide(color: accent, width: 1.5),
-          shape: const StadiumBorder(),
-          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-          textStyle: const TextStyle(fontWeight: FontWeight.w700),
         ),
-        iconAlignment: IconAlignment.end,
-        icon: Icon(L10n.rtl ? Icons.arrow_back_rounded : Icons.arrow_forward_rounded, size: 18),
-        label: Text(tr('Siteyi ziyaret et'),
-            style: DefaultTextStyle.of(context).style.copyWith(
-                color: dark ? Colors.white : fg, fontWeight: FontWeight.w700, fontSize: 14)),
-      ),
-    ]);
+        if (site.description.isNotEmpty) ...[
+          const SizedBox(height: 10),
+          Text(tr(site.description), style: TextStyle(color: muted, fontSize: 13.5, height: 1.4)),
+        ],
+        if (site.bullets.isNotEmpty) ...[
+          const SizedBox(height: 8),
+          for (final b in site.bullets)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 5),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Container(
+                    width: 18,
+                    height: 18,
+                    margin: const EdgeInsets.only(top: 1),
+                    decoration: BoxDecoration(color: accent, shape: BoxShape.circle),
+                    child: const Icon(Icons.check_rounded, size: 13, color: Colors.white),
+                  ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      tr(b),
+                      style: TextStyle(color: fg, fontSize: 13.5, fontWeight: FontWeight.w600),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+        ],
+        const SizedBox(height: 8),
+        OutlinedButton.icon(
+          onPressed: () => _open(site.visitUri()),
+          style: OutlinedButton.styleFrom(
+            foregroundColor: dark ? Colors.white : fg,
+            side: BorderSide(color: accent, width: 1.5),
+            shape: const StadiumBorder(),
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+            textStyle: const TextStyle(fontWeight: FontWeight.w700),
+          ),
+          iconAlignment: IconAlignment.end,
+          icon: Icon(L10n.rtl ? Icons.arrow_back_rounded : Icons.arrow_forward_rounded, size: 18),
+          label: Text(
+            tr('Siteyi ziyaret et'),
+            style: DefaultTextStyle.of(context).style
+                .copyWith(color: dark ? Colors.white : fg, fontWeight: FontWeight.w700, fontSize: 14),
+          ),
+        ),
+      ],
+    );
 
     return Container(
       padding: const EdgeInsets.all(12),
@@ -287,15 +358,24 @@ class OtherSiteCard extends StatelessWidget {
         border: Border.all(color: accent.withValues(alpha: .45)),
       ),
       child: wide
-          ? Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
-              Expanded(flex: 12, child: slider),
-              const SizedBox(width: 16),
-              Expanded(flex: 10, child: Padding(padding: const EdgeInsetsDirectional.only(end: 6), child: info)),
-            ])
-          : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-              slider,
-              Padding(padding: const EdgeInsets.fromLTRB(4, 12, 4, 4), child: info),
-            ]),
+          ? Row(
+              crossAxisAlignment: CrossAxisAlignment.center,
+              children: [
+                Expanded(flex: site.wideBanner ? 23 : 12, child: slider),
+                const SizedBox(width: 16),
+                Expanded(
+                  flex: 10,
+                  child: Padding(padding: const EdgeInsetsDirectional.only(end: 6), child: info),
+                ),
+              ],
+            )
+          : Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                slider,
+                Padding(padding: const EdgeInsets.fromLTRB(4, 12, 4, 4), child: info),
+              ],
+            ),
     );
   }
 }
@@ -305,7 +385,16 @@ class OtherSiteCard extends StatelessWidget {
 class OtherSiteSlider extends StatefulWidget {
   final OtherSite site;
   final Duration interval;
-  const OtherSiteSlider({super.key, required this.site, this.interval = const Duration(seconds: 5)});
+
+  /// true: kendi köşe yuvarlaması/oranıyla çizilir, noktalar görselin altında
+  /// (telefonda ince şerit görselin üstüne nokta binmesin).
+  final bool dotsBelow;
+  const OtherSiteSlider({
+    super.key,
+    required this.site,
+    this.interval = const Duration(seconds: 5),
+    this.dotsBelow = false,
+  });
 
   @override
   State<OtherSiteSlider> createState() => _OtherSiteSliderState();
@@ -364,58 +453,99 @@ class _OtherSiteSliderState extends State<OtherSiteSlider> {
         child: Container(
           color: Colors.white,
           alignment: Alignment.center,
-          child: SizedBox(height: 48, child: _SiteImage(s.logo, fit: BoxFit.contain, fallback: Text(s.name))),
+          child: SizedBox(
+            height: 48,
+            child: _SiteImage(s.logo, fit: BoxFit.contain, fallback: Text(s.name)),
+          ),
         ),
       );
     }
-    return Stack(fit: StackFit.expand, children: [
-      Listener(
-        onPointerDown: (_) => _timer?.cancel(),
-        onPointerUp: (_) => _restart(),
-        child: PageView.builder(
-          controller: _pc,
-          itemCount: _count,
-          onPageChanged: (i) => setState(() => _index = i),
-          itemBuilder: (_, i) {
-            final g = s.images[i];
-            return Semantics(
-              link: true,
-              label: '${s.name} ${i + 1}/$_count',
-              child: GestureDetector(
-                onTap: () => _open(s.visitUri(g.link)),
-                child: _SiteImage(g.src, fit: BoxFit.cover, fallback: Container(color: Color(s.color).withValues(alpha: .2))),
-              ),
-            );
-          },
-        ),
-      ),
-      if (_count > 1)
-        Positioned(
-          left: 0,
-          right: 0,
-          bottom: 8,
-          child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-              for (var i = 0; i < _count; i++)
-                GestureDetector(
-                  onTap: () {
-                    _pc.animateToPage(i, duration: const Duration(milliseconds: 400), curve: Curves.easeOutCubic);
-                    _restart();
-                  },
-                  child: AnimatedContainer(
-                    duration: const Duration(milliseconds: 250),
-                    margin: const EdgeInsets.symmetric(horizontal: 3),
-                    width: i == _index ? 20 : 7,
-                    height: 7,
-                    decoration: BoxDecoration(
-                      color: i == _index ? Colors.white : Colors.white.withValues(alpha: .6),
-                      borderRadius: BorderRadius.circular(99),
-                      boxShadow: const [BoxShadow(color: Color(0x66000000), blurRadius: 3)],
-                    ),
+    final stack = Stack(
+      fit: StackFit.expand,
+      children: [
+        Listener(
+          onPointerDown: (_) => _timer?.cancel(),
+          onPointerUp: (_) => _restart(),
+          child: PageView.builder(
+            controller: _pc,
+            itemCount: _count,
+            onPageChanged: (i) => setState(() => _index = i),
+            itemBuilder: (_, i) {
+              final g = s.images[i];
+              return Semantics(
+                link: true,
+                label: '${s.name} ${i + 1}/$_count',
+                child: GestureDetector(
+                  onTap: () => _open(s.visitUri(g.link)),
+                  child: _SiteImage(
+                    g.src,
+                    fit: BoxFit.cover,
+                    fallback: Container(color: Color(s.color).withValues(alpha: .2)),
                   ),
                 ),
-            ]),
+              );
+            },
+          ),
         ),
-    ]);
+        if (_count > 1 && !widget.dotsBelow)
+          Positioned.directional(
+            textDirection: Directionality.of(context),
+            start: s.wideBanner ? null : 0,
+            end: s.wideBanner ? 8 : 0,
+            bottom: s.wideBanner ? 6 : 8,
+            child: Container(
+              padding: s.wideBanner ? const EdgeInsets.symmetric(horizontal: 5, vertical: 4) : EdgeInsets.zero,
+              decoration: s.wideBanner
+                  ? BoxDecoration(color: const Color(0x800A1412), borderRadius: BorderRadius.circular(99))
+                  : null,
+              child: _dots(context, below: false),
+            ),
+          ),
+      ],
+    );
+    if (!widget.dotsBelow) return stack;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        ClipRRect(
+          borderRadius: BorderRadius.circular(12),
+          child: AspectRatio(aspectRatio: s.aspect, child: stack),
+        ),
+        if (_count > 1) ...[const SizedBox(height: 8), _dots(context, below: true)],
+      ],
+    );
+  }
+
+  /// Noktalar: görselin üstünde (beyaz) ya da altında (marka rengi).
+  Widget _dots(BuildContext context, {required bool below}) {
+    final s = widget.site;
+    final muted = Theme.of(context).colorScheme.onSurfaceVariant;
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        for (var i = 0; i < _count; i++)
+          GestureDetector(
+            onTap: () {
+              _pc.animateToPage(i, duration: const Duration(milliseconds: 400), curve: Curves.easeOutCubic);
+              _restart();
+            },
+            child: AnimatedContainer(
+              duration: const Duration(milliseconds: 250),
+              margin: const EdgeInsets.symmetric(horizontal: 3),
+              width: i == _index ? (s.wideBanner ? 15 : 20) : (s.wideBanner ? 6 : 7),
+              height: s.wideBanner ? 6 : 7,
+              decoration: BoxDecoration(
+                color: below
+                    ? (i == _index ? Color(s.color) : muted.withValues(alpha: .35))
+                    : (i == _index ? Colors.white : Colors.white.withValues(alpha: .6)),
+                borderRadius: BorderRadius.circular(99),
+                boxShadow: below ? null : const [BoxShadow(color: Color(0x66000000), blurRadius: 3)],
+              ),
+            ),
+          ),
+      ],
+    );
   }
 }
 
@@ -432,8 +562,7 @@ class _SiteImage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final name = src.split('/').last;
-    final asset = Image.asset('${OtherSitesService.assetDir}$name',
-        fit: fit, errorBuilder: (_, _, _) => fallback);
+    final asset = Image.asset('${OtherSitesService.assetDir}$name', fit: fit, errorBuilder: (_, _, _) => fallback);
     if (debugAssetsOnly || OtherSitesService.debugSites != null) return asset;
     final url = src.startsWith('http') ? src : '${OtherSitesService.site}$src';
     return Image.network(url, fit: fit, errorBuilder: (_, _, _) => asset);

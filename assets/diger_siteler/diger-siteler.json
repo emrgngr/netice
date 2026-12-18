@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Diğer sitelerimiz: sitenin altbilgisi ve Netice / Netice Sınav / Netice Kolluk uygulamaları bu dosyayı kullanır. Her siteye en çok 10 görsel (16:9, örn. 1280×720). Görseller img/diger/slider/ klasöründe. Değiştirince: python3 tool/site/diger_siteler.py web-sitesi",
+  "_aciklama": "Diğer sitelerimiz: sitenin altbilgisi ve Netice / Netice Sınav / Netice Kolluk uygulamaları bu dosyayı kullanır. Her siteye en çok 10 görsel; \"oran\" görsellerin en/boy oranı (varsayılan 16:9, şerit için 5:1 = 1200×240). Görseller img/diger/slider/ klasöründe. Değiştirince: python3 tool/site/diger_siteler.py web-sitesi",
   "surum": 2,
   "siteler": [
     {
@@ -9,10 +9,54 @@
       "logo": "img/diger/cooktatlihayat_yazi.png",
       "renk": "#E6197A",
       "aciklama": "Hayatın kolay hali: haber, hava durumu ve takvim tek ekranda.",
-      "maddeler": ["Güncel haberler, ekonomi ve borsa", "Sinema ve gezi rehberi", "Yemek tarifleri"],
+      "maddeler": [
+        "Güncel haberler, ekonomi ve borsa",
+        "Sinema ve gezi rehberi",
+        "Yemek tarifleri"
+      ],
       "gorseller": [
-        {"src": "img/diger/slider/cooktatlihayat_01.webp", "baglanti": ""}
-      ]
+        {
+          "src": "img/diger/slider/cooktatlihayat_01.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_02.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_03.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_04.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_05.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_06.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_07.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_08.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_09.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/cooktatlihayat_10.webp",
+          "baglanti": ""
+        }
+      ],
+      "oran": "5:1"
     },
     {
       "kimlik": "sepetmix",
@@ -21,10 +65,54 @@
       "logo": "img/diger/sepetmix_yazi.png",
       "renk": "#F26B1D",
       "aciklama": "Aradığınız her şey, en uygun fiyatlarla. Alışverişin yeni adresi.",
-      "maddeler": ["200.000+ çeşit ürün", "Hızlı kargo, kolay iade", "Güvenli ödeme"],
+      "maddeler": [
+        "200.000+ çeşit ürün",
+        "Hızlı kargo, kolay iade",
+        "Güvenli ödeme"
+      ],
       "gorseller": [
-        {"src": "img/diger/slider/sepetmix_01.webp", "baglanti": ""}
-      ]
+        {
+          "src": "img/diger/slider/sepetmix_01.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_02.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_03.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_04.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_05.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_06.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_07.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_08.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_09.webp",
+          "baglanti": ""
+        },
+        {
+          "src": "img/diger/slider/sepetmix_10.webp",
+          "baglanti": ""
+        }
+      ],
+      "oran": "5:1"
     }
   ]
 }
