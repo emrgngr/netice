@@ -21,7 +21,7 @@ import shutil
 import sys
 
 BAS, SON = '<!-- diger-siteler -->', '<!-- /diger-siteler -->'
-EN_COK_GORSEL = 10
+EN_COK_GORSEL = 10  # aynı anda slider'da dönen (JSON 'gosterilen'); havuz sınırsız
 
 
 def oku(kok):
@@ -42,7 +42,9 @@ def kart(s):
     kimlik, ad, adres = s['kimlik'], s['ad'], s['adres'].rstrip('/')
     git = _utm(adres + '/', kimlik)
     alan_adi = re.sub(r'^https?://', '', adres)
-    gorseller = s.get('gorseller', [])[:EN_COK_GORSEL]
+    havuz = s.get('gorseller', [])
+    gosterilen = int(s.get('gosterilen') or EN_COK_GORSEL)
+    gorseller = havuz[:gosterilen]
     # Görsellerin en/boy oranı: "16:9" (varsayılan) ya da şerit "5:1" (1200×240).
     oen, oboy = (int(x) for x in str(s.get('oran') or '16:9').split(':'))
     genis = oen / oboy > 2.2
@@ -65,10 +67,15 @@ def kart(s):
             for i in range(len(gorseller))) + '</div>'
         oklar = ('<button type="button" class="ds-ok ds-geri" aria-label="Önceki">‹</button>'
                  '<button type="button" class="ds-ok ds-ileri" aria-label="Sonraki">›</button>')
+    # Havuz gösterilenden büyükse site.js her ziyarette rastgele seçer.
+    havuz_attr = ''
+    if len(havuz) > len(gorseller):
+        liste = [[g['src'], _utm(g.get('baglanti') or adres + '/', kimlik)] for g in havuz]
+        havuz_attr = f' data-havuz="{_e(json.dumps(liste, ensure_ascii=False, separators=(",", ":")))}"'
     maddeler = ''.join(f'<li>{_e(m)}</li>' for m in s.get('maddeler', []))
     return (
         f'<div class="ds-kart{" ds-genis" if genis else ""}" style="--ds-renk:{_e(s.get("renk", "#D4A63C"))};--ds-oran:{oen} / {oboy}">'
-        f'<div class="ds-slider" aria-roledescription="carousel" aria-label="{_e(ad)}">'
+        f'<div class="ds-slider" aria-roledescription="carousel" aria-label="{_e(ad)}"{havuz_attr}>'
         f'<div class="ds-iz">{slaytlar}</div>{oklar}{noktalar}</div>'
         f'<div class="ds-bilgi">'
         f'<a class="ds-ust" href="{_e(git)}" target="_blank" rel="noopener">'
@@ -103,26 +110,33 @@ def main(kok):
 
 
 def uygulamalara_kopyala(kok):
-    """Uygulamaların internetsiz yedeği: JSON + logolar + slider görselleri
-    assets/diger_siteler/ (Netice) ve sinav/assets/diger_siteler/ (Sınav, Kolluk).
-    Uygulamalar yeni görselleri zaten siteden indirir; bu yalnız ilk açılış/çevrimdışı içindir."""
+    """Uygulamaların internetsiz yedeği: JSON + logolar + her sitenin ilk 'gosterilen'
+    (10) görseli assets/diger_siteler/ (Netice) ve sinav/assets/diger_siteler/ (Sınav,
+    Kolluk). Gömülü JSON yalnız bu görselleri listeler; tüm havuzu uygulamalar
+    siteden indirir."""
     depo = os.path.dirname(os.path.abspath(kok))
-    dosyalar = [os.path.join(kok, 'diger-siteler.json')]
-    for s in oku(kok):
+    with open(os.path.join(kok, 'diger-siteler.json'), encoding='utf-8') as f:
+        veri = json.load(f)
+    dosyalar = []
+    for s in veri['siteler']:
         dosyalar.append(os.path.join(kok, s['logo']))
-        dosyalar += [os.path.join(kok, g['src']) for g in s.get('gorseller', [])[:EN_COK_GORSEL]]
+        s['gorseller'] = s.get('gorseller', [])[:int(s.get('gosterilen') or EN_COK_GORSEL)]
+        dosyalar += [os.path.join(kok, g['src']) for g in s['gorseller']]
+    metin = json.dumps(veri, ensure_ascii=False, indent=2) + '\n'
     for hedef in ('assets/diger_siteler', 'sinav/assets/diger_siteler'):
         h = os.path.join(depo, hedef)
         if not os.path.isdir(os.path.dirname(h)):
             continue
         os.makedirs(h, exist_ok=True)
-        istenen = {os.path.basename(d) for d in dosyalar}
+        istenen = {os.path.basename(d) for d in dosyalar} | {'diger-siteler.json'}
         for eski in os.listdir(h):
             if eski not in istenen:
                 os.remove(os.path.join(h, eski))
         for d in dosyalar:
             if os.path.exists(d):
                 shutil.copy2(d, os.path.join(h, os.path.basename(d)))
+        with open(os.path.join(h, 'diger-siteler.json'), 'w', encoding='utf-8') as f:
+            f.write(metin)
         print(f'{hedef}: {len(istenen)} dosya')
 
 

@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math';
 
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:http/http.dart' as http;
@@ -19,8 +20,8 @@ import '../l10n/l10n.dart';
 /// kartların uygulamadaki karşılığı. Bilgiler sitedeki
 /// https://www.neticeoptik.com/diger-siteler.json dosyasından okunur (günde en çok
 /// bir kez, istekte kullanıcıya ait bilgi yok); internet yoksa son indirilen ya da
-/// uygulamaya gömülü kopya (assets/diger_siteler/) kullanılır. Her siteye en çok
-/// 10 görsellik slider.
+/// uygulamaya gömülü kopya (assets/diger_siteler/) kullanılır. Her sitenin görsel
+/// havuzundan her açılışta rastgele 10 tanesi slider'da döner.
 class OtherSite {
   final String id, name, url, logo, description;
   final int color;
@@ -41,6 +42,7 @@ class OtherSite {
     this.images = const [],
   });
 
+  /// Aynı anda slider'da dönen görsel sayısı (JSON 'gosterilen'); havuz sınırsız.
   static const maxImages = 10;
 
   factory OtherSite.fromJson(Map<String, dynamic> j) {
@@ -63,9 +65,26 @@ class OtherSite {
       aspect: aspect,
       bullets: [for (final m in (j['maddeler'] as List? ?? const [])) '$m'],
       images: [
-        for (final g in (j['gorseller'] as List? ?? const []).take(maxImages))
+        for (final g in (j['gorseller'] as List? ?? const []))
           if (g is Map && '${g['src'] ?? ''}'.isNotEmpty) (src: '${g['src']}', link: '${g['baglanti'] ?? ''}'),
       ],
+    );
+  }
+
+  /// Havuzdan rastgele [count] görsel (uygulama her açıldığında farklı).
+  OtherSite sampled(int count, Random rnd) {
+    if (images.length <= count) return this;
+    final pool = [...images]..shuffle(rnd);
+    return OtherSite(
+      id: id,
+      name: name,
+      url: url,
+      logo: logo,
+      description: description,
+      color: color,
+      aspect: aspect,
+      bullets: bullets,
+      images: pool.take(count).toList(),
     );
   }
 
@@ -116,11 +135,15 @@ class OtherSitesService extends ChangeNotifier {
     }
   }
 
+  static final _rnd = Random();
+
   List<OtherSite> _parse(String s) {
     final j = jsonDecode(s);
     return [
       for (final e in (j['siteler'] as List? ?? const []))
-        if (e is Map<String, dynamic>) OtherSite.fromJson(e),
+        if (e is Map<String, dynamic>)
+          OtherSite.fromJson(e)
+              .sampled((int.tryParse('${e['gosterilen'] ?? ''}') ?? OtherSite.maxImages).clamp(1, 50), _rnd),
     ].where((e) => e.name.isNotEmpty && e.url.isNotEmpty).toList();
   }
 
