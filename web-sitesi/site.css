@@ -189,7 +189,9 @@ html.nav-cekmece .menu.open { transform: none; visibility: visible; transition-d
 html.nav-cekmece .m-perde { display: block; position: fixed; top: var(--nav-h, 66px); left: 0; width: 100vw; height: calc(100dvh - var(--nav-h, 66px)); z-index: 40;
   background: rgba(4,20,15,.5); backdrop-filter: blur(2px); opacity: 0; visibility: hidden; transition: opacity .2s ease, visibility 0s linear .2s; }
 html.nav-cekmece.menu-acik .m-perde { opacity: 1; visibility: visible; transition-delay: 0s; }
-html.nav-cekmece.menu-acik, html.nav-cekmece.menu-acik body { overflow: hidden; }
+/* Kaydırmayı yalnız html'de kilitle: body'ye overflow:hidden verilirse body kaydırma kabı olur, yapışkan menü
+   sayfanın en üstüne döner ve aşağı kaydırılmışken açılan çekmece ekran dışında kalır, ekran donar (2026-12-18). */
+html.nav-cekmece.menu-acik { overflow: hidden; }
 html.nav-cekmece .m-grup { display: grid; gap: 4px; padding-bottom: 8px; border-bottom: 1px solid var(--line); margin-bottom: 4px; }
 html.nav-cekmece .m-ac { pointer-events: none; padding: 10px 6px 4px; background: none; font-size: .74rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-ink); }
 html.nav-cekmece .m-ac::before, html.nav-cekmece .m-ac::after { display: none; }
