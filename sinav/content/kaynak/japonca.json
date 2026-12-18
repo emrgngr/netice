@@ -3851,6 +3851,409 @@
      "a": 1,
      "e": "意味 'anlam'; わかる fiili nesnesini が ile alır, olumsuzu わかりません. 読み方 'okunuş' demektir.",
      "l": 2
+    },
+    {
+     "q": "「昨日（きのう）は 雨（あめ）が 降（ふ）らなかったので、公園（こうえん）を 散歩（さんぽ）しました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Dün yağmur yağmasına rağmen parkta yürüyüş yaptım.",
+      "Yarın yağmur yağmazsa parkta yürüyüş yapacağım.",
+      "Dün yağmur yağmadı ama parkta yürüyüş yapmadım.",
+      "Dün yağmur yağmadığı için parkta yürüyüş yaptım.",
+      "Dün yağmur yağdığı için parkta yürüyüş yapamadım."
+     ],
+     "a": 3,
+     "e": "Önce yüklemlere bakılır: 降らなかった, 降る fiilinin geçmiş olumsuz biçimidir (yağmadı); 散歩しました geçmiş olumludur (yürüyüş yaptım). Aradaki ので sebep bildirir, yani 'yağmadığı için yürüdüm' ilişkisi kurulur. 'Yağmasına rağmen' çevirisi ので'yu のに gibi okur; 'yarın … yağmazsa' hem zamanı hem şart anlamını bozar; 'yürüyüş yapamadım' ve 'yapmadım' çevirileri olumlu yüklemi olumsuza çevirir.",
+     "l": 1
+    },
+    {
+     "q": "「姉（あね）は 銀行（ぎんこう）で 働（はたら）いて います。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ablam bankada çalışmıyor.",
+      "Ablam eskiden bankada çalışıyordu.",
+      "Ablam bankaya iş başvurusu yaptı.",
+      "Kız kardeşim bankada çalışmak istiyor.",
+      "Ablam bankada çalışıyor."
+     ],
+     "a": 4,
+     "e": "働いています, 'çalışıyor' anlamında süregelen bir durumu, burada bir mesleği bildirir. 姉 konuşanın ablasıdır; küçük kız kardeş 妹 ile söylenir. で eylemin yapıldığı yeri gösterir. 'Çalışmak istiyor' için 働きたい, 'eskiden çalışıyordu' için 働いていました gerekirdi; olumsuzluk için 働いていません olmalıydı. 'Başvuru yaptı' ise cümlede hiç olmayan bir eylemdir.",
+     "l": 1
+    },
+    {
+     "q": "“Bu akşam sinemaya gitmek istiyorum.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "今晩（こんばん）、映画館（えいがかん）へ 行（い）って ください。",
+      "今晩（こんばん）、映画館（えいがかん）へ 行（い）きたくないです。",
+      "昨晩（さくばん）、映画館（えいがかん）へ 行（い）きたかったです。",
+      "今晩（こんばん）、映画館（えいがかん）へ 行（い）きました。",
+      "今晩（こんばん）、映画館（えいがかん）へ 行（い）きたいです。"
+     ],
+     "a": 4,
+     "e": "Türkçedeki 'istiyorum' isteği, Japoncada fiilin ます köküne eklenen ～たい ile karşılanır: 行く → 行きたい. 'Bu akşam' 今晩'dır. 行きたくない olumsuz istek (gitmek istemiyorum), 行きました gerçekleşmiş eylem (gittim), 昨晩～行きたかった geçmişteki istek (dün akşam gitmek istedim), 行ってください ise ricadır (gidin lütfen). Zaman sözcüğü ile yüklem birlikte kontrol edilmelidir.",
+     "l": 1
+    },
+    {
+     "q": "“Erkek kardeşim hasta olduğu için okula gelmedi.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "弟（おとうと）は 病気（びょうき）だったので、学校（がっこう）に 来（き）ませんでした。",
+      "弟（おとうと）は 病気（びょうき）だったら、学校（がっこう）に 来（き）ません。",
+      "弟（おとうと）は 病気（びょうき）だったのに、学校（がっこう）に 来（き）ました。",
+      "弟（おとうと）は 病気（びょうき）だったけれど、学校（がっこう）に 来（き）ましたよ。",
+      "弟（おとうと）は 病気（びょうき）でしたが、学校（がっこう）に 来（き）ました。"
+     ],
+     "a": 0,
+     "e": "Sebep ilişkisi ので ile kurulur; geçmiş olay olduğu için 病気だったので ve olumsuz geçmiş 来ませんでした gerekir (gelmedi). のに ve が zıtlık bildirir: 'hasta olmasına rağmen geldi' anlamı verir. ～たら şart kipidir (hasta olursa gelmez). けれど da zıtlık kurar ve 'geldi' der. Çeviride hem bağlacın mantığı hem yüklemin zamanı ve olumsuzluğu korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "「この 部屋（へや）には 窓（まど）が 二（ふた）つ あります。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu odanın iki kapısı var.",
+      "Bu odada tek bir pencere var.",
+      "Bu odada üç pencere var.",
+      "Bu odada hiç pencere yok.",
+      "Bu odada iki pencere var."
+     ],
+     "a": 4,
+     "e": "Var olma bildiren あります cansız nesneler için kullanılır; には yer bildirir ve konuyu öne çıkarır. 窓 pencere, 二つ Japon sayma sistemiyle 'iki tane' demektir (一つ bir, 三つ üç). Doğru çeviri 'Bu odada iki pencere var.' olur. Kapı ドア ya da 戸'dur; 'hiç pencere yok' için 窓が ありません gerekir. Sayı sözcüğü fiilden hemen önce gelir; sayıyı kontrol etmeden cevap vermek en sık yapılan hatadır.",
+     "l": 1
+    },
+    {
+     "q": "「宿題（しゅくだい）を してから、テレビを 見（み）ても いいです。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ödevini yaptıktan sonra televizyon izleyebilirsin.",
+      "Ödevini yaparken televizyon izleyebilirsin.",
+      "Ödevini yaptığın için televizyon izleyebildin.",
+      "Televizyon izledikten sonra ödevini yapabilirsin.",
+      "Ödevini yaptıktan sonra televizyon izlememen gerekiyor."
+     ],
+     "a": 0,
+     "e": "～てから 'yaptıktan sonra' demektir ve sıra bildirir: önce ödev, sonra televizyon. ～てもいいです izin kalıbıdır (izleyebilirsin). Sıranın ters çevrildiği çeviri ～てから'nın hangi fiile bağlı olduğunu karıştırır. 'Yaparken' için ～ながら gerekirdi. 'İzlememelisin' yasak bildiren ～てはいけません'in karşılığıdır. 'Yaptığın için … izleyebildin' ise sebep ve geçmiş zaman ekleyerek anlamı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "「この 漢字（かんじ）の 読（よ）み方（かた）を 教（おし）えて くれませんか。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu kanjinin anlamını bana söyler misiniz?",
+      "Bu kanjiyi nasıl yazacağımı bilmiyorum.",
+      "Bu kanjinin okunuşunu bana söyler misiniz?",
+      "Bu kanjinin okunuşunu ona öğrettiniz mi?",
+      "Bu kanjinin okunuşunu size ben söyleyeyim mi?"
+     ],
+     "a": 2,
+     "e": "～てくれませんか, eylemin konuşana (bana) yönelik yapılmasını isteyen kibar bir ricadır. 読み方 'okunuş' demektir; 方 'yapılış biçimi' anlamı katar (書き方 yazılış). 'Size söyleyeyim mi?' teklif bildirir ve ～ましょうか ile kurulurdu. 'Anlamını' için 意味 gerekirdi. 'Ona öğrettiniz mi?' hem yönü hem zamanı bozar. 'Nasıl yazacağımı bilmiyorum' ise ricayı bir itirafa çevirir.",
+     "l": 1
+    },
+    {
+     "q": "“Toplantıya geç kalmamak için taksiye bindim.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "会議（かいぎ）に 遅（おく）れたので、タクシーに 乗（の）りました。",
+      "会議（かいぎ）に 遅（おく）れても、タクシーに 乗（の）りませんでした。",
+      "会議（かいぎ）に 遅（おく）れないように、タクシーに 乗（の）りました。",
+      "会議（かいぎ）に 遅（おく）れないように、タクシーに 乗（の）りませんでした。",
+      "会議（かいぎ）に 遅（おく）れたのに、タクシーに 乗（の）りました。"
+     ],
+     "a": 2,
+     "e": "'-mamak için' amacı, iradeyle kontrol edilemeyen ya da olumsuz fiillerle ～ないように kalıbıyla verilir: 遅れないように (geç kalmamak için). Yüklem 乗りました 'bindim' olumludur. 遅れたので 'geç kaldığım için' sebep bildirir, amaç değil. 遅れても 'geç kalsam bile', 遅れたのに 'geç kalmama rağmen' anlamındadır. Amaç doğru olsa da 乗りませんでした yüklemi olumsuz olduğu için 'binmedim' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Bu nehirde yüzmek tehlikelidir.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "この 川（かわ）で 泳（およ）ぐのは 危（あぶ）ないです。",
+      "この 川（かわ）で 泳（およ）いでも 危（あぶ）なくないです。",
+      "この 川（かわ）で 泳（およ）ぎたく ありません。",
+      "この 川（かわ）で 泳（およ）いだ ことが あります。",
+      "この 川（かわ）で 泳（およ）ぐのは 楽（たの）しいです。"
+     ],
+     "a": 0,
+     "e": "Türkçedeki '-mak' mastarı özne olarak kullanıldığında Japoncada fiil sözlük biçimine の (ya da こと) eklenerek isimleştirilir: 泳ぐのは. Yüklem 危ないです 'tehlikelidir' olmalıdır. 泳いでも危なくない 'yüzsen de tehlikeli değil' anlamını tersine çevirir; 泳いだことがあります deneyim (yüzdüm), 楽しい 'eğlenceli', 泳ぎたくない 'yüzmek istemiyorum' anlamındadır. Sıfat yüklemini sözlükle doğrulamak gerekir.",
+     "l": 2
+    },
+    {
+     "q": "「レポートは 半分（はんぶん）しか 書（か）いて いません。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Raporun yarısından fazlasını yazdım.",
+      "Raporun tamamını yazdım.",
+      "Raporu yazmaya hiç başlamadım.",
+      "Raporun yarısını yazmam gerekiyor.",
+      "Raporun ancak yarısını yazdım."
+     ],
+     "a": 4,
+     "e": "しか her zaman olumsuz yüklemle kullanılır ama anlamı olumsuz değil, kısıtlayıcıdır: 'yalnızca, ancak'. 半分しか書いていません = 'yalnızca yarısını yazdım (fazlasını değil)'. Yüklemdeki ません'e bakıp 'hiç yazmadım' demek tipik tuzaktır. 'Tamamını' için 全部書きました, 'yazmam gerekiyor' için 書かなければなりません gerekirdi. 'Yarısından fazlası' ise しか'nın sınırladığı miktarı aşar.",
+     "l": 2
+    },
+    {
+     "q": "「友達（ともだち）が 駅（えき）まで 送（おく）って くれました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Arkadaşım istasyona kadar yalnız yürüdü.",
+      "Ben arkadaşımı istasyona kadar geçirdim.",
+      "Arkadaşımı istasyonda bekledim.",
+      "Arkadaşım beni istasyona kadar bıraktı.",
+      "Arkadaşım istasyondan bana mektup gönderdi."
+     ],
+     "a": 3,
+     "e": "～てくれる, eylemin başkası tarafından konuşan ya da konuşanın grubu için yapıldığını gösterir; özne 友達が olduğundan iyiliği yapan arkadaştır. 送る 'göndermek' dışında 'birini bir yere kadar götürmek, uğurlamak' anlamı da taşır; まで 'kadar' ile birlikte 'istasyona kadar bıraktı' olur. Arkadaşı uğurlayan konuşan olsaydı 送ってあげました denirdi. 'Mektup gönderdi' çevirisi まで'yı から gibi okur ve nesne uydurur.",
+     "l": 2
+    },
+    {
+     "q": "「彼（かれ）は 来（く）ると 言（い）って いたのに、結局（けっきょく） 来（こ）なかった。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Geleceğini söylediği hâlde sonunda gelmedi.",
+      "Geleceğini söylerse sonunda gelmez.",
+      "Geleceğini söyledi ve sonunda geldi.",
+      "Gelip gelmeyeceğini söylemedi ama sonunda geldi.",
+      "Gelmeyeceğini söylediği için sonunda gelmedi."
+     ],
+     "a": 0,
+     "e": "来ると言っていた 'geleceğini söylüyordu' demektir; と alıntıyı, 言っていた geçmişte süren söylemi gösterir. のに beklentiye ters düşen sonucu bildirir: 'söylediği hâlde'. 結局来なかった 'sonunda gelmedi'. 'Gelmeyeceğini söylediği için' çevirisi alıntıyı olumsuza, のに'yu sebebe çevirir. 'Sonunda geldi' yüklemi olumluya çevirir; 'söylerse … gelmez' ise geçmiş olayı şarta dönüştürür.",
+     "l": 3
+    },
+    {
+     "q": "「試験（しけん）に 落（お）ちたのは、勉強（べんきょう）しなかった せいです。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Sınavı geçmemin tek sebebi çok çalışmış olmamdır.",
+      "Sınavda kalmama rağmen çalışmaya başlamadım.",
+      "Çalışmadığım hâlde sınavı geçtim.",
+      "Sınavda kalmamın sebebi çalışmamış olmamdır.",
+      "Çalışmazsam sınavda kalacağım."
+     ],
+     "a": 3,
+     "e": "～のは～せいです yapısı 'X'in sebebi Y'dir' demektir; せい olumsuz bir sonucun suçlusunu gösterir (olumlu sonuçta おかげ kullanılır). 落ちた 'sınavda kaldım', 勉強しなかった 'çalışmadım'. 'Geçmemin sebebi çok çalışmam' hem 落ちる fiilini hem olumsuzluğu tersine çevirir. 'Hâlde' ve 'rağmen' çevirileri のに gibi zıtlık kurar; 'çalışmazsam kalacağım' ise gerçekleşmiş olayı geleceğe dönük şarta çevirir.",
+     "l": 3
+    },
+    {
+     "q": "「この 書類（しょるい）は 日本語（にほんご）で 書（か）かなくても かまいません。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu belgeyi Japonca yazmamalısınız.",
+      "Bu belgeyi mutlaka Japonca yazmalısınız.",
+      "Bu belgeyi Japonca yazamazsınız.",
+      "Bu belge Japonca yazılmamış.",
+      "Bu belgeyi Japonca yazmanız gerekmez."
+     ],
+     "a": 4,
+     "e": "～なくてもかまいません (～なくてもいいです) 'yapmasanız da olur, gerekmez' demektir ve zorunluluğu kaldırır; yasak koymaz. Bu yüzden 'yazmalısınız' (～なければなりません) ve 'yazmamalısınız' (～てはいけません) çevirileri yanlıştır. 'Yazılmamış' edilgen bir durum bildirir (書かれていません). 'Yazamazsınız' yeterlilik olumsuzu 書けません'in karşılığıdır. で burada dil/araç bildirir: 'Japonca olarak'.",
+     "l": 3
+    },
+    {
+     "q": "「部長（ぶちょう）に 報告書（ほうこくしょ）を 書（か）き直（なお）させられました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Rapor müdür tarafından onaylandı.",
+      "Müdür bana raporu yeniden yazdırdı.",
+      "Müdür raporu kendisi yeniden yazdı.",
+      "Müdürün raporunu yeniden yazmak istedim.",
+      "Müdüre raporu yeniden yazdırdım."
+     ],
+     "a": 1,
+     "e": "させられる ettirgen-edilgen biçimdir: özne (düşmüş 'ben') bir işi isteği dışında yapmak zorunda bırakılır; に alan 部長 zorlayan kişidir. 書き直す 'yeniden yazmak'. Türkçede 'Müdür bana raporu yeniden yazdırdı' ile verilir. 'Müdüre yazdırdım' sadece ettirgen (書き直させました) olurdu ve rolleri ters çevirir. 'Kendisi yazdı' ettirgenliği, 'yazmak istedim' zorlamayı, 'onaylandı' ise fiilin kendisini yok eder.",
+     "l": 3
+    },
+    {
+     "q": "「明日（あした）は 雨（あめ）が 降（ふ）る かもしれません。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Dün yağmur yağmış olabilir.",
+      "Yarın kesinlikle yağmur yağacak.",
+      "Yarın yağmur yağacakmış.",
+      "Yarın yağmur yağabilir.",
+      "Yarın yağmur yağmayacak."
+     ],
+     "a": 3,
+     "e": "～かもしれません düşük kesinlikte tahmin bildirir: 'belki …, …-ebilir'. Bu nedenle 'yağabilir' doğrudur. 'Kesinlikle yağacak' kesinlik derecesini abartır (きっと～でしょう ya da 必ず). 'Yağmayacak' olumsuz yüklem gerektirir. 'Dün … olabilir' zamanı bozar; 明日 yarın demektir. 'Yağacakmış' duyum bildirir ve Japoncada 降るそうです ile kurulur; tahmin ile duyum kalıpları sık karıştırılır.",
+     "l": 2
+    },
+    {
+     "q": "「彼女（かのじょ）は 何（なに）も 言（い）わずに 部屋（へや）を 出（で）て 行（い）った。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hiçbir şey söylemeden odadan çıkıp gitti.",
+      "Odadan çıkmadan önce her şeyi tek tek anlattı.",
+      "Bir şey söyledikten sonra odadan çıktı.",
+      "Hiçbir şey söylemedi ama odada kaldı.",
+      "Hiçbir şey söylemeden odaya girdi."
+     ],
+     "a": 0,
+     "e": "～ずに, ～ないで'nın yazı dilindeki karşılığıdır: 'yapmadan'. 何も + olumsuz 'hiçbir şey' anlamı verir. 部屋を出る 'odadan çıkmak'tır; を burada ayrılınan yeri gösterir, 出て行った 'çıkıp gitti'. 'Söyledikten sonra' ～てから olurdu. 'Odada kaldı' yüklemi tamamen değiştirir. 'Her şeyi anlattı' olumsuzluğu olumluya çevirir; 'çıkmadan önce' ise 前に'nin karşılığıdır. 'Odaya girdi' için 部屋に入った gerekirdi; を'nın yön değil ayrılma bildirdiği unutulmamalıdır.",
+     "l": 3
+    },
+    {
+     "q": "「この 仕事（しごと）は 経験（けいけん）の ある 人（ひと）で なければ できません。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu işi yapan herkes deneyim kazanır.",
+      "Bu iş deneyim kazanmak için yapılır.",
+      "Bu işi ancak deneyimli biri yapabilir.",
+      "Deneyimli kişiler bu işi yapmak istemez.",
+      "Bu işi deneyimsiz biri de yapabilir."
+     ],
+     "a": 2,
+     "e": "～でなければ～ない yapısı 'X olmazsa yapılamaz', yani 'ancak X yapabilir' anlamı verir; iki olumsuz bir koşulu zorunlu kılar. 経験のある人 'deneyimi olan kişi' demektir; isim niteleyen cümlede が yerine の kullanılabilir. 'Deneyimsiz biri de yapabilir' koşulu kaldırır. 'Deneyim kazanmak için' amaç (ために) ekler. 'Yapmak istemez' isteğe, 'herkes deneyim kazanır' sonuca dönüştürerek yapının anlamını bozar.",
+     "l": 3
+    },
+    {
+     "q": "「駅（えき）に 着（つ）いた とき、電車（でんしゃ）は もう 出（で）て いました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "İstasyona vardığımda tren henüz kalkmamıştı.",
+      "İstasyona vardığımda tren çoktan kalkmıştı.",
+      "Tren kalktıktan sonra istasyondan çıktım.",
+      "Tren kalkarken istasyona vardım.",
+      "İstasyona varınca hemen trene bindim."
+     ],
+     "a": 1,
+     "e": "着いたとき 'vardığımda' zaman bildirir. もう + ～ていました, varış anından önce tamamlanmış ve sonucu süren durumu anlatır: 'çoktan kalkmıştı'. Türkçede bu, '-mıştı' (geçmişin geçmişi) ile verilir. 'Henüz kalkmamıştı' için まだ出ていませんでした gerekirdi. 'Kalkarken' iki eylemi eşzamanlı yapar; 'trene bindim' ise cümlede olmayan bir eylem ekler. 出る burada trenin 'kalkması' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "“Kahve mi çay mı içersiniz?” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "コーヒーも 紅茶（こうちゃ）も 飲（の）みません。",
+      "コーヒーと 紅茶（こうちゃ）と、どちらが いいですか。",
+      "コーヒーと 紅茶（こうちゃ）を 飲（の）みました。",
+      "コーヒーより 紅茶（こうちゃ）の ほうが 好（す）きです。",
+      "コーヒーか 紅茶（こうちゃ）を 買（か）って ください。"
+     ],
+     "a": 1,
+     "e": "İki seçenek arasında tercih sorusu Japoncada 'AとBと、どちらが～' kalıbıyla kurulur; どちらがいいですか 'hangisi iyi olur, hangisini istersiniz' anlamında kibar bir sorudur. 'AもBも飲みません' iki seçeneği de reddeder (ne kahve ne çay içerim). 'Aと Bを飲みました' geçmişte ikisini de içmeyi anlatır. 'AよりBのほうが好き' bir cevaptır, soru değildir. 'Aか Bを買ってください' satın alma ricasıdır.",
+     "l": 1
+    },
+    {
+     "q": "“Ne kadar uğraşsam da bu kapıyı açamadım.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "がんばったら、この ドアを 開（あ）けられるでしょう。",
+      "いくら がんばっても、この ドアを 開（あ）けられませんでした。",
+      "がんばらなくても、この ドアは 開（あ）きました。",
+      "がんばって、この ドアを 閉（し）めました。",
+      "がんばったので、この ドアを 開（あ）けられました。"
+     ],
+     "a": 1,
+     "e": "'Ne kadar … -sam da' tavizi いくら～ても ile verilir: いくらがんばっても. 'Açamadım' yeterlilik biçiminin geçmiş olumsuzudur: 開けられませんでした. 'Uğraştığım için açabildim' çevirisi sonucu tersine çevirir; 'uğraşmasam da açıldı' çabayı gereksiz gösterir; ～たら～でしょう gelecekteki şart ve tahmindir. 閉めました 'kapattım' demektir; 開ける (açmak) ile 閉める (kapamak) fiilleri karıştırılmamalıdır.",
+     "l": 2
+    },
+    {
+     "q": "“Kimliğinizi göstermeniz gerekiyor.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "身分証明書（みぶんしょうめいしょ）を 見（み）せては いけません。",
+      "身分証明書（みぶんしょうめいしょ）を 見（み）せなくても いいです。",
+      "身分証明書（みぶんしょうめいしょ）を 見（み）せて もらいました。",
+      "身分証明書（みぶんしょうめいしょ）を 見（み）せなければ なりません。",
+      "身分証明書（みぶんしょうめいしょ）を なくして しまいました。"
+     ],
+     "a": 3,
+     "e": "Zorunluluk ～なければなりません ile kurulur: 見せる 'göstermek' → 見せなければなりません 'göstermeniz gerekiyor'. 見せなくてもいいです tam tersine zorunluluğu kaldırır (göstermeniz gerekmez). 見せてはいけません yasak bildirir (göstermemelisiniz). 見せてもらいました 'bana gösterdiler' anlamında verme-alma yapısıdır. なくしてしまいました 'kaybettim' demektir. 見る (bakmak) ile 見せる (göstermek) ayrımına dikkat edilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "“Japonya'dayken çok fotoğraf çektim.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "日本に 行ったら、写真（しゃしん）を たくさん 撮（と）りたいです。",
+      "日本に いた 時（とき）、写真（しゃしん）を たくさん 撮（と）りました。",
+      "日本から 帰（かえ）ってから、写真（しゃしん）を たくさん 撮（と）りました。",
+      "日本に いた 時（とき）、写真（しゃしん）を あまり 撮（と）りませんでした。",
+      "日本へ 行く 前（まえ）に、写真（しゃしん）を たくさん 撮（と）りました。"
+     ],
+     "a": 1,
+     "e": "'-dayken' bir yerde bulunma süresini anlatır: 日本にいた時 'Japonya'da olduğum zaman'. たくさん 'çok' ve 撮りました 'çektim' olumlu geçmiştir. 行く前に 'gitmeden önce', 帰ってから 'döndükten sonra' zamanı kaydırır. あまり + olumsuz 'pek çekmedim' anlamına gelir ve miktarı tersine çevirir. ～たら～たい ise gelecekteki bir dilektir (gidersem çekmek istiyorum). 'Fotoğraf çekmek' Japoncada 写真を撮る'dur.",
+     "l": 2
+    },
+    {
+     "q": "“Bu kitap çocuklar için bile anlaşılması kolay.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "この 本は 子（こ）どもには 分（わ）かりにくいです。",
+      "この 本は 子（こ）どもが 書（か）いた そうです。",
+      "この 本は 子（こ）どもの ために 書（か）かれて いません。",
+      "この 本は 子（こ）どもでも 分（わ）かりやすいです。",
+      "この 本を 子（こ）どもに 読（よ）ませないで ください。"
+     ],
+     "a": 3,
+     "e": "Fiilin ます köküne gelen ～やすい 'kolay …-an', ～にくい 'zor …-an' anlamı verir: 分かりやすい 'anlaşılması kolay'. でも, isimden sonra 'bile' demektir: 子どもでも 'çocuklar bile'. 分かりにくい anlamı tersine çevirir. 'Çocuklar için yazılmamış' edilgen ve olumsuz bir bilgi ekler. 子どもが書いたそうです duyumdur (çocuk yazmış). 読ませないでください ettirgen bir yasaktır (çocuklara okutmayın).",
+     "l": 3
+    },
+    {
+     "q": "“Polis, şüphelinin yalan söylediğinden şüpheleniyor.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "警察（けいさつ）は 容疑者（ようぎしゃ）が うそを ついたか どうか 知（し）りません。",
+      "警察（けいさつ）は 容疑者（ようぎしゃ）が 本当（ほんとう）の ことを 言って いると 信（しん）じて います。",
+      "警察（けいさつ）は 容疑者（ようぎしゃ）が うそを ついて いると 疑（うたが）って います。",
+      "容疑者（ようぎしゃ）は 警察（けいさつ）が うそを ついて いると 疑（うたが）って います。",
+      "警察（けいさつ）は 容疑者（ようぎしゃ）に うそを つかせました。"
+     ],
+     "a": 2,
+     "e": "Ana cümlenin öznesi 警察は, yan cümlenin öznesi 容疑者が'dır; yan cümle と ile ana fiil 疑っています'a bağlanır. うそをつく 'yalan söylemek'. Rolleri değiştiren çeviri şüphelenenle yalan söyleyeni yer değiştirir. 本当のことを言っていると信じています 'doğruyu söylediğine inanıyor' anlamını tersine çevirir. つかせました ettirgen (yalan söyletti); ～かどうか知りません ise 'bilmiyor' der, şüpheyi değil bilgisizliği anlatır.",
+     "l": 3
+    },
+    {
+     "q": "“Söylediklerinizi tam anlayamadım, bir daha söyler misiniz?” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "私が 言（い）った ことが 分（わ）からなかったら、もう 一度（いちど） 聞（き）いて ください。",
+      "おっしゃった ことが よく 分（わ）からなかったので、もう 一度（いちど） 言（い）って あげましょうか。",
+      "おっしゃった ことが よく 分（わ）からなかったので、もう 一度（いちど） 言（い）って いただけませんか。",
+      "おっしゃった ことは よく 分（わ）かったので、もう 一度（いちど） 言（い）わなくても いいです。",
+      "おっしゃった ことが よく 分（わ）からなくても、もう 一度（いちど） 言（い）わないで ください。"
+     ],
+     "a": 2,
+     "e": "おっしゃる 言う'nun saygı biçimidir; おっしゃったこと 'söyledikleriniz'. よく分からなかった 'tam anlayamadım', ので sebep bağlar. 言っていただけませんか, ～てもらう'nun alçakgönüllü biçimiyle kurulmuş çok kibar bir ricadır. 'Anladım, tekrar gerekmez' çevirisi her iki yüklemi tersine çevirir. 私が言ったこと konuşmacıyı değiştirir. 言わないでください 'söylemeyin' yasaktır; 言ってあげましょうか ise yönü tersine çevirip 'size tekrar söyleyeyim mi' teklifine dönüşür.",
+     "l": 3
+    },
+    {
+     "q": "“Pencere açık duruyor.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "窓（まど）が 閉（し）まって います。",
+      "窓（まど）が 開（あ）いて います。",
+      "窓（まど）を 開（あ）けましょう。",
+      "窓（まど）を 開（あ）けて います。",
+      "窓（まど）が 開（あ）きません。"
+     ],
+     "a": 1,
+     "e": "Japoncada geçişsiz fiil + ～ている, bir değişimin ardından kalan durumu anlatır: 窓が開いています 'pencere açık (duruyor)'. Geçişli 開ける ile kurulan 窓を開けています ise 'pencereyi açıyorum/açmaktayım' anlamında süren bir eylemdir; kimin açtığı da belirtilmiş olur. 閉まっています 'kapalı', 開けましょう 'açalım' önerisi, 開きません 'açılmıyor' anlamındadır. Geçişli-geçişsiz fiil çiftleri (開ける/開く, 閉める/閉まる) çeviride sık tuzaktır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki eşleştirmelerin hangisinde Japonca cümle Türkçeye YANLIŞ aktarılmıştır?",
+     "o": [
+      "来月（らいげつ） 大阪（おおさか）へ 転勤（てんきん）する ことに なりました。 → Gelecek ay Osaka'ya tayin olmaya karar verdim.",
+      "健康（けんこう）の ために、たばこを やめる ことに しました。 → Sağlığım için sigarayı bırakmaya karar verdim.",
+      "会議（かいぎ）の 前（まえ）に 資料（しりょう）を コピーして おきました。 → Toplantıdan önce belgeleri fotokopiyle çoğaltıp hazır ettim.",
+      "毎晩（まいばん） 日記（にっき）を つけて います。 → Her akşam günlük tutuyorum.",
+      "毎日（まいにち） 野菜（やさい）を 食（た）べる ように して います。 → Her gün sebze yemeye özen gösteriyorum."
+     ],
+     "a": 0,
+     "e": "～ことにする konuşanın kendi verdiği kararı, ～ことになる ise başkalarınca ya da koşullarca kararlaştırılan sonucu bildirir. 転勤することになりました 'tayinim çıktı, Osaka'ya tayin olacağım' demektir; 'karar verdim' çevirisi kararı konuşana yükler ve yanlıştır. やめることにしました ise gerçekten 'bırakmaya karar verdim'dir. ～ようにしている 'özen göstermek', ～ておく 'önceden yapıp hazır etmek', 日記をつける 'günlük tutmak' doğru aktarılmıştır.",
+     "l": 3
+    },
+    {
+     "q": "“Yağmur yağmadan önce eve dönelim.” cümlesinin Japonca karşılığı 「雨（あめ）が 降（ふ）らない ＿＿、家（いえ）に 帰（かえ）りましょう。」 ise boşluğa aşağıdakilerden hangisi gelmelidir?",
+     "o": [
+      "ながら",
+      "ので",
+      "うちに",
+      "までに",
+      "ために"
+     ],
+     "a": 2,
+     "e": "～ないうちに 'bir durum gerçekleşmeden, değişmeden önce (fırsat varken)' demektir: 雨が降らないうちに 'yağmur yağmadan önce'. 前に ise yalnız sözlük biçimiyle (降る前に) kullanılır; olumsuz biçimle kullanılmaz. ながら iki eylemin eşzamanlılığını bildirir ve olumsuz biçimle bu anlamı vermez. までに son tarih bildirir, olumsuz fiille 'yağmayana kadar' gibi tutarsız bir anlam çıkar. ので sebep (yağmadığı için), ために amaç ya da sebep bildirir.",
+     "l": 3
+    },
+    {
+     "q": "“Okula otobüsle gidiyorum.” cümlesinin Japonca karşılığı 「学校（がっこう）へ バス＿＿ 行（い）きます。」 ise boşluğa aşağıdakilerden hangisi gelmelidir?",
+     "o": [
+      "と",
+      "に",
+      "が",
+      "を",
+      "で"
+     ],
+     "a": 4,
+     "e": "Ulaşım aracı ya da araç-gereç で ile gösterilir: バスで行きます 'otobüsle giderim'. Türkçedeki '-la/-le' eki hem araç hem birliktelik bildirdiği için と ile karıştırılır; ancak と kişiyle birliktelik bildirir (友達と 'arkadaşımla'). に varış noktası ya da binilen aracı (バスに乗る 'otobüse binmek') gösterir, gitme fiiliyle araç anlamı vermez. を nesne, が özne bildirir.",
+     "l": 1
+    },
+    {
+     "q": "“Sabahları genellikle ekmek yerim.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "朝（あさ）は たいてい パンを 食（た）べます。",
+      "朝（あさ）は ぜんぜん パンを 食（た）べません。",
+      "朝（あさ）は パンを 食（た）べたいです。",
+      "今朝（けさ） パンを 食（た）べました。",
+      "朝（あさ）は ときどき ご飯（はん）を 食（た）べます。"
+     ],
+     "a": 0,
+     "e": "Alışkanlık Japoncada ます biçimiyle anlatılır; sıklık zarfı たいてい 'genellikle' demektir. ぜんぜん + olumsuz 'hiç yemem' anlamına gelir. 食べたいです istek bildirir (yemek istiyorum). 今朝～食べました tek bir olayı anlatır (bu sabah yedim). ときどき 'bazen' sıklığı düşürür; ご飯 ise 'pilav/yemek'tir, ekmek değil. Sıklık zarfları (いつも, たいてい, よく, ときどき, あまり, ぜんぜん) çeviride sık karşılaştırılır.",
+     "l": 1
     }
    ]
   }

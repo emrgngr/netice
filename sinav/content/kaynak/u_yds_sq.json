@@ -514,6 +514,877 @@
      "a": 4,
      "e": "Özne 'shishe' (şişeler) çoğuldur ve eylemi kendisi yapmaz; 'çdo vit' (her yıl) tekrarlanan şimdiki durumu bildirir. Bu nedenle edilgen şimdiki zaman çoğul 'prodhohen' (üretilir) gerekir. 'prodhohet' tekildir; 'prodhoi' etken geçmiştir; 'u prodhua' tekil ve tek seferlik geçmiştir, 'çdo vit' ile çelişir; 'prodhuar' ortaçtır. Edilgende özne fiilden sonra gelebileceği için sayı uyumunu sona kadar okuyarak kontrol edin.",
      "l": 3
+    },
+    {
+     "q": "Profesori ---- historisë na dha një detyrë shumë të vështirë për javën e ardhshme.",
+     "o": [
+      "të",
+      "i",
+      "së",
+      "u",
+      "e"
+     ],
+     "a": 1,
+     "e": "Ön tanımlık kendisinden önceki isme uyar. 'Profesori' eril, tekil, belirli ve yalın hâldedir (cümlenin öznesi); bu durumda ön tanımlık 'i' olur: profesori i historisë 'tarih profesörü'. 'e' dişil yalında ve belirtme hâlinde, 'të' eril eğik hâlde ya da çoğulda, 'së' dişil tekil belirli eğik hâlde kullanılır; 'u' ön tanımlık değil kısa zamirdir. Türk öğrenci 'historisë' kelimesine bakıp yanılmamalı.",
+     "l": 1
+    },
+    {
+     "q": "Ajo foli gjatë me drejtoreshën ---- shkollës për problemet e klasës.",
+     "o": [
+      "u",
+      "e",
+      "i",
+      "të",
+      "së"
+     ],
+     "a": 1,
+     "e": "'me' edatı belirtme hâli ister; 'drejtoreshën' dişil, tekil, belirli belirtme hâlindedir. Belirtme hâlinde ön tanımlık cinsiyetten bağımsız olarak 'e' olur: drejtoreshën e shkollës. 'së' yalnız dişil tekil belirli ismin tamlayan, yönelme ve ayrılma hâllerinde gelir; 'të' eril eğik hâl ve çoğul içindir; 'i' eril yalındır. Edat → hâl → ön tanımlık sırasıyla düşünmek bu tip soruları hızlandırır.",
+     "l": 2
+    },
+    {
+     "q": "Ministri u foli prindërve ---- nxënësve për reformën e re të provimeve.",
+     "o": [
+      "së",
+      "të",
+      "i",
+      "u",
+      "e"
+     ],
+     "a": 1,
+     "e": "'u foli prindërve' yapısında 'prindërve' (velilere) çoğul ve yönelme hâlindedir. Çoğul isimlerin eğik hâllerinde (tamlayan, yönelme, ayrılma) ön tanımlık her zaman 'të' olur: prindërve të nxënësve 'öğrencilerin velilerine'. 'e' çoğul yalın ve belirtme hâlinde (prindërit e nxënësve) kullanılır; 'së' yalnız dişil tekil belirli eğik hâl içindir; 'i' ve 'u' bu bağlamda uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Komisioni ia dha çmimin një vajze ---- zgjuar nga Korça.",
+     "o": [
+      "e",
+      "u",
+      "të",
+      "i",
+      "së"
+     ],
+     "a": 2,
+     "e": "'një vajze' belirsiz, dişil, tekil ve yönelme hâlindedir. 'së' yalnızca BELİRLİ dişil tekil eğik hâlde (vajzës së zgjuar) gelir; belirsiz eğik hâlde dişil isimden sonra da ön tanımlık 'të' olur: një vajze të zgjuar. 'e' yalın hâl içindir (një vajzë e zgjuar); 'i' erildir; 'u' zamirdir. Bu ince ayrım, belirlilik ile ön tanımlık arasındaki ilişkiyi ölçen C1 düzeyi bir sorudur.",
+     "l": 3
+    },
+    {
+     "q": "Në bibliotekën e fakultetit kanë ardhur disa libra ---- për gjuhësinë.",
+     "o": [
+      "e re",
+      "të rinj",
+      "të reja",
+      "i ri",
+      "të re"
+     ],
+     "a": 1,
+     "e": "'libër' eril bir isimdir ve çoğulu 'libra'dır; belirsiz çoğul isimden sonra ön tanımlıklı sıfat 'të' alır ve sıfat eril çoğul biçimde olur: libra të rinj 'yeni kitaplar'. 'të reja' dişil çoğul sıfattır (shtëpi të reja); 'i ri' eril tekil, 'e re' dişil tekil yalındır; 'të re' tekil eğik ya da belirtme biçimidir. Sıfat seçerken ismin cinsiyetini, sayısını ve belirliliğini birlikte kontrol edin.",
+     "l": 2
+    },
+    {
+     "q": "---- e huaja u pritën nga rektori në sallën e senatit.",
+     "o": [
+      "Studentët",
+      "Studentja",
+      "Studenti",
+      "Studentet",
+      "Studentit"
+     ],
+     "a": 3,
+     "e": "Sıfat 'e huaja' dişil, çoğul ve belirlidir; dolayısıyla özne dişil çoğul belirli 'Studentet' (kız öğrenciler) olmalıdır. 'Studentët' (ë ile) eril çoğuldur ve 'të huajt' ister; 'Studenti' eril tekil, 'Studentja' dişil tekildir ve 'u pritën' çoğul fiiliyle de uyuşmaz; 'Studentit' eğik hâldir, özne olamaz. -et / -ët farkı yazıda tek harftir ama cinsiyet bilgisinin tamamını taşır.",
+     "l": 3
+    },
+    {
+     "q": "Dua ---- një gotë ujë, të lutem, sepse kam shumë etje.",
+     "o": [
+      "piva",
+      "pirë",
+      "pi",
+      "pija",
+      "të pi"
+     ],
+     "a": 4,
+     "e": "'dua' (istemek) fiilinden sonra istenen eylem dilek kipiyle (lidhore) gelir: dua të pi 'içmek istiyorum'. Türkçedeki '-mek istemek' yapısında mastar vardır, Arnavutçada ise mastar yoktur; 'të' + çekimli fiil kullanılır. 'piva' geçmiş, 'pija' hikâye kipidir; yalın 'pi' bildirme kipidir ve 'të' olmadan ikinci yüklem olamaz; 'pirë' ortaçtır. Test edilen kural: dua + të + lidhore.",
+     "l": 1
+    },
+    {
+     "q": "Në vend që ---- televizor gjithë mbrëmjen, lexo një libër.",
+     "o": [
+      "shikove",
+      "të shikosh",
+      "shikon",
+      "duke shikuar",
+      "shikuar"
+     ],
+     "a": 1,
+     "e": "'në vend që' (-mek yerine) bağlacından sonra lidhore gelir: në vend që të shikosh 'izlemek yerine'. Emir kipindeki 'lexo' ikinci tekil kişiye seslendiği için lidhore de ikinci tekil 'të shikosh' olur. 'shikon' ve 'shikove' bildirme kipidir, 'të' olmadan bu bağlaçtan sonra gelmez; 'duke shikuar' (izleyerek) anlam ilişkisini bozar; çıplak 'shikuar' ortaçtır. Benzer bağlaçlar: para se të, pa që të, që të.",
+     "l": 2
+    },
+    {
+     "q": "Të lutem, ---- vonë sonte; nesër kemi provim herët.",
+     "o": [
+      "mos të vish",
+      "s'të vish",
+      "nuk të vish",
+      "të nuk vish",
+      "të mos vish"
+     ],
+     "a": 4,
+     "e": "Lidhorenin olumsuzu 'të mos' ile kurulur ve sıra sabittir: të mos vish 'gelme, gelmeyesin'. 'nuk' ve 's'' bildirme kipinin olumsuzluk sözcükleridir; lidhore ve emirle kullanılmaz. 'mos të vish' sırası standart dilde yanlıştır; 'të nuk vish' iki kuralı birden çiğner. Türk öğrenciler '-me' ekini her yerde 'nuk' ile karşılama eğilimindedir; lidhore, emir ve dilek yapılarında olumsuzluk 'mos'tur.",
+     "l": 2
+    },
+    {
+     "q": "Duhet ---- detyrën deri në orën pesë, përndryshe nuk pranohet.",
+     "o": [
+      "ta kesh mbaruar",
+      "ke mbaruar",
+      "e kishe mbaruar",
+      "mbaruar",
+      "ta mbarove"
+     ],
+     "a": 0,
+     "e": "Cümle belirli bir saate kadar tamamlanmış olması gereken bir işi anlatır; 'duhet' sonrasında geçmiş lidhore (të + kesh + ortaç) gelir: duhet ta kesh mbaruar 'bitirmiş olmalısın'. Belirli nesne 'detyrën' fiilden sonra geldiği için kısa zamir 'e' eklenir ve të + e birleşerek 'ta' olur. 'ke mbaruar' ve 'e kishe mbaruar' bildirme kipidir, 'duhet'ten sonra 'të'siz gelmez; 'ta mbarove' geçmiş zamanla lidhoreyi karıştırır; tek başına 'mbaruar' ortaçtır.",
+     "l": 3
+    },
+    {
+     "q": "Ai erdhi në zyrë që ---- drejtpërdrejt me drejtorin.",
+     "o": [
+      "foli",
+      "duke folur",
+      "të flasë",
+      "folur",
+      "flet"
+     ],
+     "a": 2,
+     "e": "'që' amaç bildirdiğinde (-mek için, -sın diye) arkasından lidhore gelir: që të flasë 'konuşmak için'. 'flas' düzensiz fiildir; lidhore üçüncü tekil 'të flasë' biçimindedir. 'flet' şimdiki, 'foli' geçmiş bildirme kipidir ve amaç anlamını vermez; 'folur' ortaçtır; 'duke folur' (konuşarak) tarz bildirir, amaç değil. Aynı anlam 'për të folur' ile de verilebilir; çeviri sorularında iki yapıyı da tanıyın.",
+     "l": 1
+    },
+    {
+     "q": "Para se ---- shtëpia e re, në këtë vend kishte një park të vogël.",
+     "o": [
+      "të ndërtohej",
+      "u ndërtua",
+      "ndërtohet",
+      "të ndërtojë",
+      "ndërtuar"
+     ],
+     "a": 0,
+     "e": "'para se' her zaman lidhore ister. Özne 'shtëpia' (ev) kendini inşa etmez, edilgen gerekir; anlatım da geçmişe ait olduğu için hikâye lidhoresi kullanılır: para se të ndërtohej 'inşa edilmeden önce'. 'u ndërtua' bildirme kipidir, 'para se'den sonra gelmez; 'ndërtohet' hem bildirme hem şimdiki zamandır; 'të ndërtojë' etken çatıdır ve nesne gerektirir; 'ndërtuar' çıplak ortaçtır. Kip, çatı ve zaman üçlüsünü birlikte denetleyin.",
+     "l": 3
+    },
+    {
+     "q": "Po të ---- shi nesër, do të rrimë në shtëpi e do të shohim një film.",
+     "o": [
+      "bie",
+      "binte",
+      "ra",
+      "rënë",
+      "bjerë"
+     ],
+     "a": 4,
+     "e": "'Po të' yalnız gerçek dışı koşulda değil, gerçek koşulda da kullanılır. Ana cümle 'do të rrimë' (kalacağız) gerçek gelecek bildirdiği için yan cümlede şimdiki lidhore gelir: po të bjerë shi 'yağmur yağarsa'. 'binte' hikâye kipidir ve ana cümlede 'do të rrinim' gerektirirdi; 'ra' geçmiş, 'bie' bildirme kipidir, 'të'den sonra gelmez; 'rënë' ortaçtır. Koşul türünü ana cümledeki fiil belirler.",
+     "l": 2
+    },
+    {
+     "q": "Nëse e ---- Arbenin në kafene, thuaji të më telefonojë.",
+     "o": [
+      "takofsh",
+      "takon",
+      "takuar",
+      "takoje",
+      "takonte"
+     ],
+     "a": 1,
+     "e": "'Nëse' (eğer) ile kurulan gerçek koşulda yan cümlede bildirme kipinin şimdiki zamanı kullanılır: nëse e takon 'onunla karşılaşırsan'. Belirli nesne 'Arbenin' için kısa zamir 'e' zaten verilmiştir. 'takoje' ve 'takonte' hikâye kipidir ve gerçek dışı koşula aittir; 'takofsh' dilek-beddua kipidir (karşılaşasın); 'takuar' ortaçtır. Ana cümledeki emir 'thuaji' koşulun gerçek olduğunu gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Sikur të ishe në vendin tim, çfarë ----?",
+     "o": [
+      "do të bësh",
+      "bën",
+      "bëre",
+      "do të bëje",
+      "ke bërë"
+     ],
+     "a": 3,
+     "e": "'Sikur të ishe' (benim yerimde olsaydın) şimdiki zamana ait gerçek dışı koşuldur; ana cümlede 'do të + hikâye' gelir: çfarë do të bëje? 'ne yapardın?'. 'do të bësh' gerçek koşulun gelecek zamanıdır ve kip uyumunu bozar; 'bëre' ve 'ke bërë' gerçekleşmiş geçmiş bildirir; 'bën' şimdiki zamandır. Gerçek dışı koşulda yan cümle ile ana cümlenin ikisi de hikâye kipinde olmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Po të kishe studiuar më shumë vitin e kaluar, sot ---- një punë më të mirë.",
+     "o": [
+      "paske",
+      "do të kesh",
+      "do të kishe pasur",
+      "ke",
+      "do të kishe"
+     ],
+     "a": 4,
+     "e": "Bu karma koşulda yan cümle geçmişe (vitin e kaluar), sonuç ise şimdiye (sot) aittir. Geçmişteki gerçek dışı koşulun bugünkü sonucu 'do të + hikâye' ile verilir: sot do të kishe 'bugün sahip olurdun'. 'do të kishe pasur' geçmişte kalmış bir sonucu anlatır ve 'sot' ile çelişir; 'do të kesh' gerçek gelecek zamandır; 'ke' bildirme kipidir; 'paske' şaşırma kipidir. Zaman zarfları koşulun hangi döneme ait olduğunu gösterir.",
+     "l": 3
+    },
+    {
+     "q": "---- të më lutesh gjithë ditën, nuk do ta ndryshoj mendimin.",
+     "o": [
+      "Edhe sikur",
+      "Ndërsa",
+      "Sapo",
+      "Prandaj",
+      "Meqë"
+     ],
+     "a": 0,
+     "e": "Cümle tavız koşulu kurar: bütün gün yalvarsan bile fikrimi değiştirmeyeceğim. 'Edhe sikur të' (-se bile) bu anlamı verir ve lidhore ister. 'Meqë' (-dığı için) neden bildirir ve 'të' almaz; 'Sapo' (-ır -maz) zaman bildirir; 'Prandaj' (bu yüzden) iki bağımsız cümleyi bağlar ve cümle başında yan cümle kurmaz; 'Ndërsa' (oysa, -ken) karşılaştırma bildirir. Türkçedeki 'bile' sözcüğü 'edhe'ye karşılık gelir.",
+     "l": 2
+    },
+    {
+     "q": "Erken yatsaydın şimdi bu kadar yorgun olmazdın. — Bu cümlenin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Sapo të flesh herët, nuk do të lodhesh më kaq.",
+      "Po të kishe fjetur herët, tani nuk do të ishe kaq i lodhur.",
+      "Edhe pse fjete herët, tani je shumë i lodhur.",
+      "Nëse fle herët, nuk do të jesh kaq i lodhur.",
+      "Po të kishe fjetur herët, tani do të ishe edhe më i lodhur."
+     ],
+     "a": 1,
+     "e": "Türkçe cümle geçmişte gerçekleşmemiş bir koşulun (erken yatmadın) bugünkü sonucunu anlatır: po të kishe fjetur 'uyumuş olsaydın' + tani nuk do të ishe 'şimdi olmazdın'. 'Nëse fle herët' gerçek koşuldur, gerçekleşmemiş olayı ifade etmez; 'Edhe pse fjete' (uyuduğun hâlde) yapıyı tavıza çevirir; 'edhe më i lodhur' olumsuzluğu tersine çevirir; 'Sapo të flesh' gelecek zamanlı bir öğüt kurar. Çeviride koşulun gerçekliğini ve olumsuzluğu koruyun.",
+     "l": 3
+    },
+    {
+     "q": "Do të ta huazoj makinën, ---- ta kthesh deri në mbrëmje.",
+     "o": [
+      "me kusht që",
+      "prandaj",
+      "sepse",
+      "sikur",
+      "megjithëse"
+     ],
+     "a": 0,
+     "e": "Cümle bir şart koşar: akşama kadar geri getirmen şartıyla arabayı sana ödünç veririm. 'me kusht që' (-mek şartıyla) arkasından lidhore alır: me kusht që ta kthesh. 'megjithëse' (-e rağmen) ve 'sepse' (çünkü) lidhore istemez ve anlamı bozar; 'prandaj' (bu yüzden) sonuç bildirir; 'sikur' (sanki, -se) gerçek dışı ya da benzetme bildirir. Şart bağlaçları: me kusht që, vetëm nëse, në qoftë se.",
+     "l": 2
+    },
+    {
+     "q": "Djali yt ---- shumë! Nuk e kisha parë që kur ishte pesë vjeç. — Boşluğa 'meğer ne kadar büyümüş' şaşkınlığını veren biçim hangisidir?",
+     "o": [
+      "është rritur",
+      "do të rritet",
+      "paska rritur",
+      "qenka rritur",
+      "u rrit"
+     ],
+     "a": 3,
+     "e": "Konuşan, uzun süre görmediği çocuğun büyüdüğünü şaşkınlıkla fark eder; bu, şaşırma kipinin (habitore) geçmiş biçimini gerektirir. 'rritem' (büyümek) dönüşlü-edilgen bir fiildir, bileşik zamanlarda 'jam' yardımcısını alır; bu yüzden habitorede 'qenka rritur' olur. 'paska rritur' etken 'rris' (büyütmek) fiiline aittir ve nesne ister; 'është rritur' tarafsız bildirme kipidir; 'u rrit' ve 'do të rritet' şaşkınlık taşımaz.",
+     "l": 3
+    },
+    {
+     "q": "Ti ---- shqip shumë mirë! Kur e ke mësuar? — Boşluğa 'meğer çok iyi öğrenmişsin' anlamını veren biçim hangisidir?",
+     "o": [
+      "ke mësuar",
+      "mësove",
+      "paske mësuar",
+      "paç mësuar",
+      "paskam mësuar"
+     ],
+     "a": 2,
+     "e": "Konuşan, karşısındakinin Arnavutçayı iyi bildiğini yeni fark edip şaşırır; bu, şaşırma kipinin (habitore) geçmiş biçimini gerektirir: ti paske mësuar 'meğer öğrenmişsin'. 'ke mësuar' ve 'mësove' tarafsız bildirme kipidir, şaşkınlık taşımaz; 'paskam mësuar' birinci tekil kişidir ve 'ti' ile uyuşmaz; 'paç' dilek-beddua kipidir. Habitore çekimi: paskam, paske, paska; Türkçedeki '-mış' ekine benzer.",
+     "l": 2
+    },
+    {
+     "q": "Sofraya oturan misafirlere ev sahibi şöyle der: \"Të ---- mirë!\" — Boşluğa gelmesi gereken biçim hangisidir?",
+     "o": [
+      "bëri",
+      "bëka",
+      "bën",
+      "bëftë",
+      "bëjë"
+     ],
+     "a": 3,
+     "e": "Yemek öncesi ya da sonrası söylenen 'Të bëftë mirë!' (Afiyet olsun, sana iyi gelsin) dilek-beddua kipinin (dëshirore) üçüncü tekil kişi biçimiyle kurulur. 'bën' şimdiki, 'bëri' geçmiş bildirme kipidir; 'bëjë' lidhoredir ve dilek anlamını kalıplaşmış biçimde vermez; 'bëka' şaşırma kipidir (meğer yapıyormuş). Dëshirore kalıpları ezberlenir: Rrofsh!, Qofsh i lumtur!, Paç fat!, Të bëftë mirë!",
+     "l": 1
+    },
+    {
+     "q": "Udhëtim të mbarë, biri im! Zoti të ----!",
+     "o": [
+      "ruajtka",
+      "ruajë",
+      "ruan",
+      "ruajttë",
+      "ruajti"
+     ],
+     "a": 3,
+     "e": "Yolcu uğurlarken söylenen 'Zoti të ruajttë!' (Allah seni korusun) dilek-beddua kipiyle (dëshirore) kurulur; 'ruaj' fiilinin üçüncü tekil dëshirore biçimi 'ruajttë'dir. 'ruan' şimdiki, 'ruajti' geçmiş bildirme kipidir; 'ruajë' lidhoredir ve 'të' zamirden sonra dilek anlamı vermez; 'ruajtka' şaşırma kipidir (meğer koruyormuş). Türkçedeki '-sın' dilek eki çoğu kez dëshirore ile karşılanır; C1 düzeyinde biçimi tanımak beklenir.",
+     "l": 3
+    },
+    {
+     "q": "Ky film qenka shumë i gjatë. — Bu cümlenin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu film çok uzun olacak.",
+      "Bu film çok uzun değil miydi?",
+      "Bu film meğer çok uzunmuş.",
+      "Bu film çok uzun olsaydı.",
+      "Bu film çok uzun olsun."
+     ],
+     "a": 2,
+     "e": "'qenka' 'jam' fiilinin şaşırma kipi (habitore) biçimidir ve konuşanın beklemediği bir durumu yeni fark ettiğini gösterir; Türkçede 'meğer ...-mış' ile karşılanır. 'olacak' tahmin ya da gelecek bildirir (do të jetë); 'olsun' dilek kipine (qoftë) karşılık gelir; soru ve olumsuzluk cümlede yoktur; 'olsaydı' gerçek dışı koşuldur (po të ishte). Habitoreyi çevirirken '-mış' kipini koruyun.",
+     "l": 1
+    },
+    {
+     "q": "Ky libër ---- nga shumë studentë çdo vit, sepse është në programin e provimit.",
+     "o": [
+      "do të lexojë",
+      "lexojnë",
+      "lexohet",
+      "lexon",
+      "u lexua"
+     ],
+     "a": 2,
+     "e": "Özne 'ky libër' okunan şeydir, okuyan değil; eylemi yapan 'nga shumë studentë' ile verildiği için edilgen gerekir. 'çdo vit' (her yıl) tekrarlanan şimdiki durumu gösterdiğinden doğru biçim şimdiki edilgen 'lexohet'tir. 'lexon' ve 'lexojnë' etkendir, 'nga' ile kullanılmaz ve 'lexojnë' tekil özneyle uyuşmaz; 'u lexua' tek seferlik geçmiştir; 'do të lexojë' etken gelecektir. Edilgen şimdiki: -het/-hen.",
+     "l": 1
+    },
+    {
+     "q": "Në atë kohë, letrat ---- me dorë dhe dërgoheshin me postë.",
+     "o": [
+      "shkruhen",
+      "shkruajtur",
+      "shkruheshin",
+      "u shkrua",
+      "shkruanin"
+     ],
+     "a": 2,
+     "e": "'Në atë kohë' (o zamanlar) geçmişte süregelen alışkanlığı gösterir ve cümlenin devamındaki 'dërgoheshin' de hikâye edilgendir; paralel yapı 'shkruheshin' (yazılırdı) gerektirir. 'shkruhen' şimdiki zamandır; 'u shkrua' tekil ve tek seferlik geçmiştir; 'shkruanin' etkendir ve 'mektuplar yazıyordu' gibi anlamsız bir anlam verir; 'shkruajtur' ortaçtır. Edilgen hikâye çekimi: -hesha, -heshe, -hej, -heshin.",
+     "l": 2
+    },
+    {
+     "q": "Teksti duhet ---- me kujdes nga redaktori para se të botohet.",
+     "o": [
+      "rishikohet",
+      "rishikuar",
+      "u rishikua",
+      "të rishikohet",
+      "të rishikojë"
+     ],
+     "a": 3,
+     "e": "'duhet' her zaman lidhore ister; özne 'teksti' (metin) incelenen şeydir ve eylemi yapan 'nga redaktori' ile verilmiştir. Bu yüzden edilgen lidhore 'të rishikohet' (gözden geçirilmeli) doğrudur. 'të rishikojë' etkendir, nesne ister ve 'nga' ile kullanılmaz; 'rishikohet' 'të' olmadan 'duhet'ten sonra gelmez; 'u rishikua' geçmiş bildirme kipidir; 'rishikuar' çıplak ortaçtır. Cümlenin sonundaki 'të botohet' de aynı yapının örneğidir.",
+     "l": 2
+    },
+    {
+     "q": "Ai ---- herët në mëngjes, piu një kafe dhe doli për vrapim.",
+     "o": [
+      "zgjoi",
+      "zgjuar",
+      "u zgjua",
+      "zgjohej",
+      "zgjohet"
+     ],
+     "a": 2,
+     "e": "'zgjohem' (uyanmak) dönüşlü bir fiildir; geçmiş zamanı 'u' + aorist ile kurulur: u zgjua 'uyandı'. Cümledeki diğer fiiller (piu, doli) tamamlanmış geçmiş olduğu için aynı zaman gerekir. 'zgjoi' etken 'zgjoj' (uyandırmak) fiilidir ve nesne ister; 'zgjohet' şimdiki zamandır; 'zgjohej' süreklilik ya da alışkanlık bildirir ve olay zinciriyle uyuşmaz; 'zgjuar' ortaçtır. Türkçedeki '-n/-l' dönüşlü ekleri Arnavutçada 'u' ve '-hem' ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "Vendimi përfundimtar për projektin ende nuk ----.",
+     "o": [
+      "mori",
+      "u merr",
+      "është marrë",
+      "ka marrë",
+      "do të marrë"
+     ],
+     "a": 2,
+     "e": "'vendim marr' (karar almak) eşdiziminde 'vendimi' özne konumuna geçtiğinde edilgen gerekir; 'ende nuk' (henüz ... değil) ise bileşik geçmişle kullanılır: ende nuk është marrë 'henüz alınmadı'. 'ka marrë' ve 'mori' etkendir; 'karar bir şeyi aldı' gibi anlamsız bir anlam verir; 'u merr' bozuk bir biçimdir; 'do të marrë' etken gelecek zamandır. Edilgen bileşik geçmiş: jam + ortaç (është marrë, janë marrë).",
+     "l": 2
+    },
+    {
+     "q": "Projekti për restaurimin e kalasë u financua ----.",
+     "o": [
+      "nga Bashkimin Evropian",
+      "nga Bashkimi Evropian",
+      "nga Bashkimit Evropian",
+      "prej Bashkimin Evropian",
+      "me Bashkimi Evropian"
+     ],
+     "a": 1,
+     "e": "Edilgen cümlede eylemi yapan 'nga' edatıyla verilir ve 'nga' yalın hâl (emërore) ister: nga Bashkimi Evropian 'Avrupa Birliği tarafından'. 'nga Bashkimit' ve 'nga Bashkimin' hâl hatası içerir; Türkçedeki '-den' ayrılma ekinin etkisiyle öğrenciler 'nga'dan sonra ayrılma hâli kullanmaya yatkındır. 'prej' ayrılma hâli ister ve belirtme hâliyle kurulmuş; 'me' ise 'ile' demektir ve belirtme hâli alır. Kural: nga + yalın, prej + ayrılma.",
+     "l": 3
+    },
+    {
+     "q": "Şehrin dördüncü yüzyılda kurulduğu söylenir. — Bu cümlenin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Thotë se qyteti themeloi shekullin e katërt.",
+      "Thuhet se qyteti e themeloi shekullin e katërt.",
+      "Qyteti thotë se u themelua në shekullin e katërt.",
+      "Thuhet se qyteti u themelua në shekullin e katërt.",
+      "U tha se qyteti do të themelohet në shekullin e katërt."
+     ],
+     "a": 3,
+     "e": "Türkçedeki kişisiz 'söylenir' Arnavutçada edilgen 'thuhet' ile, 'kurulduğu' ise edilgen geçmiş 'u themelua' ile karşılanır. 'Thotë se' belirli bir kişinin söylediğini bildirir ve 'qyteti themeloi' şehri kurucu yapar; 'U tha ... do të themelohet' zamanı geleceğe kaydırır; 'Qyteti thotë' şehri konuşan özne yapar; son çeldiricide etken fiil 'shekullin'i nesne yapar. Çeviride çatı ve zaman birlikte korunmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Vajza ---- takova dje në konferencë është motra e Arbenit.",
+     "o": [
+      "të cilën",
+      "të cilin",
+      "e cila",
+      "i cili",
+      "së cilës"
+     ],
+     "a": 0,
+     "e": "İlgi zamiri öncüle (vajza: dişil tekil) cins ve sayıca, yan cümledeki göreve hâlce uyar. Yan cümlede 'takova' (karşılaştım) fiilinin öznesi 'unë'dür; kız ise nesnedir, bu yüzden belirtme hâli 'të cilën' gelir. 'e cila' yalın hâldir ve özne görevi için kullanılır; 'i cili' ve 'të cilin' erildir; 'së cilës' yönelme-tamlayan-ayrılma hâlidir. Türkçede '-dığım kız' yapısı hâli göstermediği için dikkatli olun.",
+     "l": 1
+    },
+    {
+     "q": "Miku, ---- i dërgova letrën muajin e kaluar, ende nuk më është përgjigjur.",
+     "o": [
+      "të cilin",
+      "të cilit",
+      "të cilët",
+      "i cili",
+      "së cilës"
+     ],
+     "a": 1,
+     "e": "Yan cümlede mektup arkadaşa gönderilmiştir; arkadaş dolaylı nesnedir ve yönelme hâli (dhanore) gerekir. Öncül 'miku' eril tekil olduğundan ilgi zamiri 'të cilit' olur; fiilin önündeki 'i' kısa zamiri bu dolaylı nesneyi tekrar eder. 'i cili' yalın, 'të cilin' belirtme hâlidir; 'së cilës' dişildir; 'të cilët' çoğuldur. Yönelme hâlindeki ilgi zamiri ile kısa zamir 'i' birlikte gelir: të cilit i dhashë.",
+     "l": 3
+    },
+    {
+     "q": "Kolegët me ---- punoj prej pesë vitesh janë shumë të përkushtuar.",
+     "o": [
+      "të cilëve",
+      "të cilët",
+      "i cili",
+      "të cilat",
+      "të cilin"
+     ],
+     "a": 1,
+     "e": "'me' edatı belirtme hâli ister; öncül 'kolegët' eril çoğuldur. Eril çoğul belirtme hâlindeki ilgi zamiri 'të cilët'tir: kolegët me të cilët punoj 'birlikte çalıştığım meslektaşlar'. 'të cilat' dişil çoğuldur; 'të cilin' ve 'i cili' tekildir; 'të cilëve' çoğul yönelme-ayrılma hâlidir ve 'me' ile kullanılmaz. Türkçedeki '-dığım' sıfat-fiili edatı gizlediği için edat ilgi zamirinin önüne açıkça yazılmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Lufta, gjatë ---- u shkatërruan shumë qytete, zgjati katër vjet.",
+     "o": [
+      "e cila",
+      "së cilës",
+      "të cilit",
+      "të cilat",
+      "të cilën"
+     ],
+     "a": 1,
+     "e": "'gjatë' (boyunca, sırasında) edatı ayrılma hâli (rrjedhore) ister. Öncül 'lufta' dişil tekil olduğundan ayrılma hâlindeki ilgi zamiri 'së cilës'tir: gjatë së cilës 'sırasında'. 'e cila' yalın, 'të cilën' belirtme hâlidir ve bu edatla kullanılmaz; 'të cilit' erildir; 'të cilat' çoğuldur. Ayrılma hâli isteyen başlıca edatlar: gjatë, sipas, pas, para, afër, larg, për shkak të, përveç.",
+     "l": 2
+    },
+    {
+     "q": "Shkrimtari, romani ---- fitoi çmimin kombëtar, jeton tani në Tiranë.",
+     "o": [
+      "i të cilit",
+      "të cilit",
+      "i së cilës",
+      "e të cilit",
+      "i cili"
+     ],
+     "a": 0,
+     "e": "İyelik bildiren ilgi yapısında iki ayrı uyum vardır: ön tanımlık sahip olunan isme (romani: eril tekil yalın → i), ilgi zamiri sahibe (shkrimtari: eril tekil → të cilit) uyar: romani i të cilit 'romanı ... olan'. 'e të cilit' ön tanımlığı dişil ya da çoğul bir isme göre seçer; 'i së cilës' sahibi dişil yapar; tek başına 'të cilit' ön tanımlığı eksik bırakır; 'i cili' iyelik değil özne bildirir.",
+     "l": 3
+    },
+    {
+     "q": "Kjo është shtëpia ---- jetoi poeti në vitet e fundit të jetës.",
+     "o": [
+      "ku",
+      "kush",
+      "kur",
+      "çfarë",
+      "e cila"
+     ],
+     "a": 0,
+     "e": "Yan cümle mekân bildirir: şairin hayatının son yıllarında yaşadığı ev. Mekân bildiren ilgi bağlacı 'ku' (-dığı yer) bu ilişkiyi kurar; aynı anlam 'në të cilën' ile de verilebilir. 'e cila' yalın hâldedir ve yan cümlede özne olurdu, oysa öznesi 'poeti'dir; 'kur' zaman bildirir; 'kush' (kim) ve 'çfarë' (ne) soru zamiridir, ilgi yapısı kurmaz. Mekân ismine 'ku', zaman ismine 'kur' bağlanır.",
+     "l": 1
+    },
+    {
+     "q": "Pasi ---- darkën, dolëm për një shëtitje buzë liqenit.",
+     "o": [
+      "hëngrëm",
+      "të hamë",
+      "ngrënë",
+      "duke ngrënë",
+      "hamë"
+     ],
+     "a": 0,
+     "e": "'pasi' (-dıktan sonra) geçmişte tamamlanmış olaylarda bildirme kipinin geçmiş zamanıyla kullanılır: pasi hëngrëm 'yedikten sonra'. Ana cümlede 'dolëm' (çıktık) olduğu için yan cümle de birinci çoğul geçmiş olmalıdır. 'të hamë' lidhoredir ve 'pasi të hamë' gelecekte bir sıralama bildirir; 'hamë' şimdiki zamandır; 'ngrënë' çıplak ortaçtır; 'duke ngrënë' (yerken) eşzamanlılık bildirir ve 'pasi' ile birleşmez.",
+     "l": 1
+    },
+    {
+     "q": "Shkova në klinikë ---- nga mjeku për dhimbjen e shpinës.",
+     "o": [
+      "pa u kontrolluar",
+      "duke kontrolluar",
+      "për t'u kontrolluar",
+      "për të kontrolluar",
+      "kontrolluar"
+     ],
+     "a": 2,
+     "e": "Konuşan doktor tarafından muayene edilmek amacıyla kliniğe gitmiştir; amaç ve edilgen anlam birlikte 'për t'u + ortaç' kalıbıyla verilir: për t'u kontrolluar 'muayene olmak için'. 'për të kontrolluar' etkendir ve 'kontrol etmek için' anlamına gelir; 'nga mjeku' ile çelişir; 'duke kontrolluar' tarz bildirir; 'pa u kontrolluar' (muayene olmadan) amaca terstir; çıplak ortaç yüklem kuramaz. 't'u' = të + u (edilgen).",
+     "l": 3
+    },
+    {
+     "q": "---- mbërriti në zyrë, ai ndezi kompjuterin dhe lexoi postën.",
+     "o": [
+      "Sapo",
+      "Sikur",
+      "Në mënyrë që",
+      "Para se",
+      "Megjithëse"
+     ],
+     "a": 0,
+     "e": "Cümle iki olayın hemen arka arkaya geldiğini anlatır: ofise varır varmaz bilgisayarı açtı. 'Sapo' (-ır -maz) geçmiş olaylarda bildirme kipiyle kullanılır: sapo mbërriti. 'Para se' lidhore ister ve sırayı tersine çevirir; 'Megjithëse' (-e rağmen) karşıtlık bildirir, burada beklenmedik bir durum yoktur; 'Në mënyrë që' amaç bildirir ve lidhore ister; 'Sikur' gerçek dışı koşul ya da benzetme bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Kapıyı çalmadan içeri girdi. — Bu cümlenin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Hyri brenda pa trokitur në derë.",
+      "Nuk hyri brenda pa trokitur në derë.",
+      "Pasi trokiti në derë, hyri brenda.",
+      "Hyri brenda duke trokitur në derë.",
+      "Trokiti në derë për të hyrë brenda."
+     ],
+     "a": 0,
+     "e": "Türkçedeki '-madan' eki 'pa + ortaç' ile karşılanır: pa trokitur 'çalmadan'. 'duke trokitur' (çalarak) olumsuzluğu siler; 'për të hyrë' (girmek için) amaç bildirir ve kapıyı çaldığını söyler; 'Pasi trokiti' (çaldıktan sonra) olayı tersine çevirir. En güçlü çeldirici 'Nuk hyri ... pa trokitur'dur: çifte olumsuzluk 'kapıyı çalmadan girmedi', yani 'çalarak girdi' anlamına gelir. Olumsuzluğun sayısını ve yerini kontrol edin.",
+     "l": 2
+    },
+    {
+     "q": "---- ishte shumë vonë, vendosëm të ktheheshim në hotel.",
+     "o": [
+      "Edhe sikur",
+      "Para se",
+      "Me të",
+      "Në vend që",
+      "Duke qenë se"
+     ],
+     "a": 4,
+     "e": "Cümlenin ilk yarısı ikinci yarının nedenidir: çok geç olduğundan otele dönmeye karar verdik. 'Duke qenë se' (-dığından, olduğu için) neden bildiren bir bağlaçtır ve bildirme kipiyle kullanılır. 'Edhe sikur' (-se bile) ve 'Në vend që' (-mek yerine) lidhore ister ve anlamı bozar; 'Me të' arkasından ortaç alır (me të mbërritur), çekimli fiil almaz; 'Para se' (-den önce) de lidhore ister. Neden bağlaçları: sepse, pasi, meqë, duke qenë se.",
+     "l": 2
+    },
+    {
+     "q": "---- e librave që në moshë të vogël zhvillon imagjinatën e fëmijëve.",
+     "o": [
+      "Të lexojë",
+      "Për të lexuar",
+      "Lexuar",
+      "Të lexuarit",
+      "Duke lexuar"
+     ],
+     "a": 3,
+     "e": "Boşluk cümlenin öznesidir ve arkasından tamlayan 'e librave' gelir; bu yüzden fiilden yapılmış bir isim gerekir. Arnavutçada 'të + ortaç + -it' ile kurulan nötr isim Türkçedeki '-me/-ma' adına karşılık gelir: të lexuarit e librave 'kitap okuma'. 'Duke lexuar' (okuyarak) zarf-fiildir, özne olamaz; 'Për të lexuar' amaç bildirir; çıplak 'Lexuar' ortaçtır; 'Të lexojë' lidhoredir ve tamlama almaz. Akademik metinlerde sık görülür: të mësuarit, të shkruarit.",
+     "l": 3
+    },
+    {
+     "q": "Këto fotografi ---- tregova prindërve të mi dje pasdite.",
+     "o": [
+      "ia",
+      "u",
+      "i",
+      "ma",
+      "ua"
+     ],
+     "a": 4,
+     "e": "Fiilin iki nesnesi vardır: doğrudan nesne 'këto fotografi' (çoğul) ve dolaylı nesne 'prindërve' (çoğul). Doğrudan nesne cümle başına alındığı için iki kısa zamir birleşir: u (onlara) + i (onları) = ua: ua tregova 'onlara onları gösterdim'. 'ia' tekil alıcı (ona) bildirir; yalnız 'i' alıcıyı göstermez; yalnız 'u' fotoğrafları göstermez; 'ma' birinci tekil alıcı (bana) içindir. Birleşik zamirler: ma, m'i, ta, t'i, ia, ua, na e, jua.",
+     "l": 2
+    },
+    {
+     "q": "Numrin e telefonit, a mund ---- japësh mua, të lutem?",
+     "o": [
+      "të ma",
+      "të na",
+      "ta",
+      "të më",
+      "t'ia"
+     ],
+     "a": 0,
+     "e": "Belirli doğrudan nesne 'numrin' cümle başına alınmıştır; bu durumda kısa zamirle tekrar edilmesi zorunludur. Alıcı 'mua' (bana) olduğundan më + e birleşerek 'ma' olur ve lidhore işaretiyle 'të ma' kurulur. 'të më' nesneyi tekrar etmez; 'ta' alıcıyı göstermez ya da 'sana' anlamı verir; 't'ia' alıcıyı üçüncü kişi (ona) yapar; 'të na' (bize) 'mua' ile çelişir. Nesne ikilemesi, Türk öğrencilerin en çok atladığı yapılardandır.",
+     "l": 3
+    },
+    {
+     "q": "Këto këngë ---- dëgjoja shpesh kur isha fëmijë në fshat.",
+     "o": [
+      "ia",
+      "më",
+      "u",
+      "i",
+      "e"
+     ],
+     "a": 3,
+     "e": "Belirli çoğul doğrudan nesne 'këto këngë' (bu şarkılar) cümle başına alındığı için fiilin önünde çoğul belirtme kısa zamiriyle tekrar edilir: Këto këngë i dëgjoja 'bu şarkıları dinlerdim'. 'e' tekil belirtme zamiridir ve çoğul nesneyle uyuşmaz; 'ia' bir alıcı (ona) gerektirir; 'u' edilgen-dönüşlü işaret ya da çoğul yönelme zamiridir; 'më' (beni, bana) anlamsızdır. Nesne öne alındığında zamir tekrarı zorunludur.",
+     "l": 1
+    },
+    {
+     "q": "Motrës ---- bleva një dhuratë për ditëlindjen.",
+     "o": [
+      "i",
+      "u",
+      "ta",
+      "ia",
+      "e"
+     ],
+     "a": 0,
+     "e": "Cümle başındaki 'Motrës' (kız kardeşime) yönelme hâlindeki dolaylı nesnedir ve kısa zamir 'i' ile tekrar edilir: Motrës i bleva një dhuratë. Doğrudan nesne 'një dhuratë' belirsiz olduğu için zamirle tekrar edilmez; bu yüzden birleşik 'ia' (ona onu) yanlıştır. 'e' belirtme zamiridir ve alıcıyı göstermez; 'u' çoğul alıcı (onlara) bildirir; 'ta' ikinci kişi alıcı içindir. Kural: belirsiz nesne zamirle tekrarlanmaz.",
+     "l": 2
+    },
+    {
+     "q": "Fëmijëve ---- kemi thënë shumë herë të mos luajnë në rrugë.",
+     "o": [
+      "e",
+      "më",
+      "u",
+      "na",
+      "i"
+     ],
+     "a": 2,
+     "e": "Dolaylı nesne 'fëmijëve' (çocuklara) çoğul ve yönelme hâlindedir; fiilin önünde çoğul yönelme kısa zamiri 'u' ile tekrar edilir: Fëmijëve u kemi thënë 'çocuklara söyledik'. 'i' tekil yönelme ya da çoğul belirtme zamiridir; 'e' belirtme zamiridir; 'na' ve 'më' birinci kişi alıcıyı gösterir ve 'fëmijëve' ile çelişir. Dikkat: 'u' aynı zamanda edilgen-dönüşlü işaretidir; bağlam görevini belirler.",
+     "l": 1
+    },
+    {
+     "q": "Gjatë ---- studentët punojnë në hotelet bregdetare.",
+     "o": [
+      "verës",
+      "verë",
+      "verën",
+      "në verë",
+      "vera"
+     ],
+     "a": 0,
+     "e": "'gjatë' (boyunca, sırasında) edatı ayrılma hâli (rrjedhore) ister: gjatë verës 'yaz boyunca'. 'vera' yalın, 'verën' belirtme hâlidir; 'verë' belirsiz yalındır; 'në verë' (yazın) kendi başına doğru bir ifadedir ama 'gjatë' ile art arda iki edat kullanılmaz. Ayrılma hâli isteyen edatlar sık sorulur: gjatë, sipas, pas, para, afër, larg, pranë, përveç, për shkak të. Edatı gördüğünüz anda hâli belirleyin.",
+     "l": 1
+    },
+    {
+     "q": "Do të shkoj te ---- pasdite, sepse më dhemb dhëmbi.",
+     "o": [
+      "mjek",
+      "mjekut",
+      "mjekë",
+      "mjekun",
+      "mjeku"
+     ],
+     "a": 4,
+     "e": "'te/tek' (-in yanına) edatı, 'nga' gibi yalın hâl (emërore) ister: te mjeku 'doktora'. Türkçedeki '-e' yönelme eki öğrencileri 'mjekut' (yönelme) ya da 'mjekun' (belirtme) seçmeye iter; ikisi de yanlıştır. 'mjek' belirsizdir ve belirli bir doktora gidildiğini göstermez; 'mjekë' çoğuldur. Kural: te/tek ve nga + yalın; në, me, për, mbi, pa + belirtme; gjatë, sipas, pas, para + ayrılma.",
+     "l": 2
+    },
+    {
+     "q": "Shumë qytetarë protestuan kundër ---- së re mbi pronën.",
+     "o": [
+      "taksë",
+      "taksës",
+      "taksave",
+      "taksa",
+      "taksën"
+     ],
+     "a": 1,
+     "e": "'kundër' (karşı) edatı ayrılma hâli (rrjedhore) ister. Sıfatın ön tanımlığı 'së' olduğu için önceki isim dişil, tekil, belirli ve eğik hâlde olmalıdır: kundër taksës së re 'yeni vergiye karşı'. 'taksa' yalın, 'taksën' belirtme hâlidir; 'taksë' belirsizdir ve 'së' ile kullanılmaz; 'taksave' çoğuldur ve 'të reja' gerektirirdi. Ön tanımlık 'së' hâl ve sayı bilgisini ele veren güçlü bir ipucudur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki edat-hâl kullanımlarından hangisi yanlıştır?",
+     "o": [
+      "nga qyteti",
+      "sipas ligjit",
+      "pas luftën",
+      "me mikun",
+      "pranë shkollës"
+     ],
+     "a": 2,
+     "e": "'pas' (-den sonra) edatı ayrılma hâli ister; doğru biçim 'pas luftës'tir, 'pas luftën' belirtme hâli kullandığı için yanlıştır. Diğerleri doğrudur: 'sipas' ayrılma hâli alır (sipas ligjit 'yasaya göre'); 'me' belirtme hâli alır (me mikun 'arkadaşla'); 'nga' yalın hâl alır (nga qyteti 'şehirden'); 'pranë' ayrılma hâli alır (pranë shkollës 'okulun yanında'). 'Hangisi yanlıştır' sorularında her seçeneği kurala tek tek vurun.",
+     "l": 3
+    },
+    {
+     "q": "Numri i turistëve pësoi një ---- të ndjeshme gjatë pandemisë, por u rrit sërish vitin e ardhshëm.",
+     "o": [
+      "fitore",
+      "ngjarje",
+      "rritje",
+      "përmirësim",
+      "rënie"
+     ],
+     "a": 4,
+     "e": "'pësoj' (uğramak, maruz kalmak) olumsuz değişimlerle kullanılır; ayrıca cümledeki 'por u rrit sërish' (ama yeniden arttı) önce bir düşüş olduğunu gösterir: pësoi një rënie të ndjeshme 'belirgin bir düşüş yaşadı'. 'rritje' (artış) karşıtlığı bozar; 'përmirësim' (iyileşme) ve 'fitore' (zafer) hem 'pësoj' ile hem pandemi bağlamıyla uyuşmaz; 'ngjarje' (olay) anlamsız kalır. Veri dili: rritje/rënie, ulje, luhatje.",
+     "l": 1
+    },
+    {
+     "q": "Rezultatet e studimit janë ende paraprake. — 'paraprake' kelimesine anlamca en yakın kelime hangisidir?",
+     "o": [
+      "të rreme",
+      "përfundimtare",
+      "të publikuara",
+      "të sakta",
+      "fillestare"
+     ],
+     "a": 4,
+     "e": "'paraprak' (ön, öncül) henüz kesinleşmemiş, ilk aşamadaki sonuçlar için kullanılır; en yakın karşılığı 'fillestar'dır (başlangıçtaki, ilk). 'përfundimtare' (nihai) tam zıt anlamdadır ve en güçlü çeldiricidir; 'të sakta' (doğru) ve 'të rreme' (sahte) güvenilirlik hakkında yargı bildirir, aşama hakkında değil; 'të publikuara' (yayımlanmış) bambaşka bir bilgidir. Akademik sıfatları zıtlarıyla birlikte öğrenin.",
+     "l": 2
+    },
+    {
+     "q": "Qeveria duhet të ---- masa urgjente për të përballuar krizën e energjisë.",
+     "o": [
+      "marrë",
+      "hedhë",
+      "bëjë",
+      "vërë",
+      "japë"
+     ],
+     "a": 0,
+     "e": "Türkçedeki 'önlem almak' ifadesi Arnavutçada da aynı fiille kurulur: marr masa. 'duhet' sonrası lidhore gerektiği için 'të marrë' doğrudur. 'bëj masa', 'jap masa', 'vë masa' ve 'hedh masa' doğal eşdizim değildir; 'vë' (koymak) ve 'hedh' (atmak) başka ifadelerde kullanılır (vë në dukje 'vurgulamak', hedh poshtë 'reddetmek'). Tüm seçenekler dil bilgisi bakımından doğru lidhore biçimindedir; soru eşdizim bilgisini ölçer.",
+     "l": 2
+    },
+    {
+     "q": "Suksesi i projektit ---- kryesisht nga financimi i mjaftueshëm dhe nga përkushtimi i ekipit.",
+     "o": [
+      "bazohet",
+      "ndikon",
+      "përbëhet",
+      "varet",
+      "merret"
+     ],
+     "a": 3,
+     "e": "'varet nga' (-e bağlıdır) bağımlılık ilişkisi kurar: projenin başarısı yeterli finansmana bağlıdır. 'përbëhet nga' (-den oluşur) da 'nga' alır ama anlamca başarıyı finansmandan 'oluşan' bir şey yapar; 'bazohet' 'në' edatıyla kullanılır; 'merret me' (ilgilenir) farklı edat ister; 'ndikon në' (etkiler) hem edat hem yön bakımından uymaz. Akademik fiilleri edatlarıyla birlikte ezberleyin: varet nga, bazohet në, ndikon në, merret me.",
+     "l": 2
+    },
+    {
+     "q": "Të dhënat janë ende të pakta; është herët për të ---- përfundime të sigurta.",
+     "o": [
+      "bërë",
+      "vënë",
+      "hedhur",
+      "kaluar",
+      "nxjerrë"
+     ],
+     "a": 4,
+     "e": "'nxjerr përfundime' (sonuç çıkarmak) akademik metinlerin temel eşdizimidir; Türkçedeki 'sonuç çıkarmak' ifadesiyle de örtüşür. 'për të' kalıbından sonra ortaç gelir: për të nxjerrë. 'bëj përfundime', 'hedh përfundime', 'vë përfundime' ve 'kaloj përfundime' doğal değildir. Hepsi dil bilgisi açısından doğru ortaç biçimlerinde olduğundan çözüm yalnız eşdizim bilgisine dayanır. Benzer eşdizimler: marr vendim, bëj kërkime, kryej studim.",
+     "l": 3
+    },
+    {
+     "q": "Masat e reja pritet ta përmirësojnë situatën. — 'përmirësojnë' fiilinin zıt anlamlısı hangisidir?",
+     "o": [
+      "ndryshojnë",
+      "mbështesin",
+      "shqyrtojnë",
+      "zgjerojnë",
+      "përkeqësojnë"
+     ],
+     "a": 4,
+     "e": "'përmirësoj' (iyileştirmek) 'mirë' (iyi), 'përkeqësoj' (kötüleştirmek) ise 'keq' (kötü) kökünden türemiştir; ikisi tam zıt anlamlıdır. 'ndryshoj' (değiştirmek) yönü belirsiz bir değişimdir; 'shqyrtoj' (incelemek), 'zgjeroj' (genişletmek) ve 'mbështes' (desteklemek) farklı anlam alanlarındadır. 'për-' önekli fiiller çoğu zaman bir sıfattan türer: përmirësoj, përkeqësoj, përshpejtoj (hızlandırmak).",
+     "l": 1
+    },
+    {
+     "q": "Ndryshimet klimatike përbëjnë një nga ---- më të mëdha të shekullit tonë.",
+     "o": [
+      "përgjigjet",
+      "dhuratat",
+      "festat",
+      "sfidat",
+      "fitoret"
+     ],
+     "a": 3,
+     "e": "'një nga ... më të mëdha' (en büyük ...lerden biri) yapısı çoğul belirli isim ister; anlamca iklim değişikliğiyle uyumlu olan 'sfidat' (zorluklar, meydan okumalar) olur. 'fitoret' (zaferler), 'festat' (bayramlar) ve 'dhuratat' (hediyeler) olumlu anlam taşır ve konuyla çelişir; 'përgjigjet' (cevaplar) anlamsız kalır. 'sfidë' akademik ve basın dilinde çok sıktır: përballem me një sfidë 'bir zorlukla yüzleşmek'.",
+     "l": 1
+    },
+    {
+     "q": "Jo vetëm që foli bukur në konferencë, ---- edhe i bindi të gjithë me argumentet e tij.",
+     "o": [
+      "sepse",
+      "nëse",
+      "por",
+      "sikur",
+      "kur"
+     ],
+     "a": 2,
+     "e": "'Jo vetëm ... por edhe' (yalnızca ... değil, aynı zamanda ... da) kalıplaşmış bir bağlaç çiftidir ve iki olumlu bilgiyi sıralar. 'sepse' (çünkü) neden bildirir; 'nëse' (eğer) koşul, 'kur' (-dığında) zaman, 'sikur' (sanki) benzetme bildirir; hiçbiri 'jo vetëm' ile kalıp oluşturmaz. Bağlaç çiftleri: jo vetëm ... por edhe; as ... as (ne ... ne); ose ... ose (ya ... ya); qoftë ... qoftë.",
+     "l": 1
+    },
+    {
+     "q": "Plani është shumë i shtrenjtë. ----, ai nuk ka mbështetjen e banorëve të lagjes.",
+     "o": [
+      "Përkundrazi",
+      "Megjithatë",
+      "Për shembull",
+      "Si pasojë",
+      "Për më tepër"
+     ],
+     "a": 4,
+     "e": "İki cümle de plana karşı olumsuz bilgi verir; ikinci cümle birinciye yeni bir sorun ekler. Ekleme bildiren 'Për më tepër' (üstelik, ayrıca) bu ilişkiyi kurar. 'Përkundrazi' (aksine) önceki ifadeyi çürütür; 'Si pasojë' (sonuç olarak) pahalılığı desteksizliğin nedeni gibi gösterir; 'Për shembull' örnek verir; 'Megjithatë' (yine de) karşıtlık bildirir, oysa burada iki bilgi aynı yöndedir. Söylem belirleyicilerini işlevlerine göre gruplayın.",
+     "l": 1
+    },
+    {
+     "q": "Ilaçi nuk e uli temperaturën e pacientit; ----, gjendja e tij u rëndua gjatë natës.",
+     "o": [
+      "me fjalë të tjera",
+      "përkundrazi",
+      "megjithëse",
+      "në fillim",
+      "për shembull"
+     ],
+     "a": 1,
+     "e": "Birinci cümle beklenen sonucun gerçekleşmediğini söyler, ikinci cümle ise tam tersi yönde bir gelişmeyi ekler: ateş düşmedi, aksine durum ağırlaştı. Olumsuz bir ifadeden sonra zıt yönü vurgulayan bağlaç 'përkundrazi'dir (aksine). 'për shembull' örnek, 'me fjalë të tjera' (başka bir deyişle) yeniden ifade bildirir; 'në fillim' (başta) zaman bildirir; 'megjithëse' yan cümle bağlacıdır ve noktalı virgülden sonra bağımsız cümle başlatamaz.",
+     "l": 3
+    },
+    {
+     "q": "Të gjithë janë të mirëpritur në festival, ---- të rinj, ---- të moshuar.",
+     "o": [
+      "as ... as",
+      "sa ... aq",
+      "jo ... por",
+      "qoftë ... qoftë",
+      "nëse ... nëse"
+     ],
+     "a": 3,
+     "e": "Cümle iki grubu da kapsayan bir genelleme yapar: genç olsun yaşlı olsun herkes davetlidir. Bu kapsayıcı ilişki 'qoftë ... qoftë' (ister ... ister, ... olsun ... olsun) ile kurulur. 'as ... as' (ne ... ne) iki grubu da dışlar ve 'të gjithë' ile çelişir; 'jo ... por' birini reddedip ötekini seçer; 'sa ... aq' oran bildirir; 'nëse ... nëse' kalıp değildir. 'qoftë' aslında 'jam' fiilinin dilek kipidir.",
+     "l": 3
+    },
+    {
+     "q": "Ajo është studentja ---- e kursit; ka marrë notën dhjetë në çdo provim.",
+     "o": [
+      "e mirë më",
+      "më të mirë",
+      "më e mirë",
+      "më mirë",
+      "shumë e mirë se"
+     ],
+     "a": 2,
+     "e": "Üstünlük derecesi 'më' + ön tanımlıklı sıfatla kurulur; ön tanımlık ismin cinsine ve hâline uyar. 'studentja' dişil tekil yalın olduğundan 'më e mirë' (en iyi) gelir. 'e mirë më' sıralamayı bozar; 'më mirë' zarftır (daha iyi biçimde); 'më të mirë' eğik hâl ya da çoğul biçimidir; 'shumë e mirë se' karşılaştırma eki 'se' ile kurulmuş bozuk bir yapıdır. Belirli isimden sonra 'më e mirë' en üstünlük anlamı verir.",
+     "l": 2
+    },
+    {
+     "q": "Ai na tha se ---- të nesërmen për të na ndihmuar me shpërnguljen.",
+     "o": [
+      "ardhur",
+      "ardhka",
+      "kishte ardhur",
+      "të vijë",
+      "do të vinte"
+     ],
+     "a": 4,
+     "e": "Geçmişte söylenmiş bir sözün aktarıldığı cümlede, söz anına göre gelecekte kalan eylem 'do të + hikâye' (geçmişte gelecek) ile verilir: do të vinte 'geleceğini'. 'të nesërmen' (ertesi gün) de aktarılan bir zaman çerçevesini gösterir. 'kishte ardhur' (gelmişti) eylemi konuşmadan önceye taşır; 'të vijë' lidhoredir ve 'se'den sonra tek başına gelmez; 'ardhur' ortaçtır; 'ardhka' şaşırma kipidir.",
+     "l": 3
+    },
+    {
+     "q": "Nuk ---- ta harruar kurrë këtë ditë të veçantë.",
+     "o": [
+      "mund",
+      "kam për",
+      "duhet",
+      "do",
+      "dua"
+     ],
+     "a": 1,
+     "e": "Boşluktan sonra 'ta harruar' (të + e + ortaç) gelir; bu yapı yalnız 'kam për të + ortaç' kalıbında görülür: nuk kam për ta harruar 'asla unutmayacağım'. Bu kalıp gelecekte kesin bir niyet bildirir. 'do', 'duhet', 'mund' ve 'dua' ise lidhore ister ve çekimli fiil gerektirir (do ta harroj, duhet ta harroj); ortaçla birleşmez. Bu soru, kalıbı boşluktan sonraki biçimden tanıma becerisini ölçer.",
+     "l": 3
+    },
+    {
+     "q": "---- nuk erdhi në mbledhje, prandaj e shtymë për javën tjetër.",
+     "o": [
+      "Asgjë",
+      "Kushdo",
+      "Gjithçka",
+      "Askush",
+      "Askënd"
+     ],
+     "a": 3,
+     "e": "Boşluk cümlenin öznesidir ve insan bildirmelidir: hiç kimse toplantıya gelmedi. Yalın hâldeki olumsuz zamir 'Askush'tur; Türkçedeki gibi fiil de olumsuz kalır (askush nuk erdhi). 'Askënd' aynı zamirin belirtme hâlidir, özne olamaz; 'Asgjë' (hiçbir şey) insan bildirmez; 'Kushdo' (herhangi biri) ve 'Gjithçka' (her şey) 'nuk' ile anlamı bozar ve toplantının ertelenmesini açıklamaz.",
+     "l": 1
     }
    ]
   },
@@ -1010,6 +1881,877 @@
      "a": 1,
      "e": "Son cümle 'herkese uyan tek bir çözüm yok gibi görünüyor' der; buradan en uygun modelin şirketten şirkete değişebileceği sonucu çıkar. Karma modelin başarısızlığı ve yasaklanma metinde yoktur; ofiste uzun çalışma bilgisi metindeki 'evde farkında olmadan uzun çalışma' ile karıştırılmıştır; 'kimse evden çalışmamıştı' sürecin daha önce başladığı bilgisiyle çelişir.",
      "l": 3
+    },
+    {
+     "q": "Berati, i njohur si 'qyteti i një mbi një dritareve', (1)---- në vitin 2008 në listën e trashëgimisë botërore të UNESCO-s. Shtëpitë e bardha, dritaret (2)---- duken sikur ngjiten njëra mbi tjetrën, tërheqin çdo vit mijëra vizitorë. (3)----, rritja e shpejtë e turizmit ka sjellë edhe probleme: disa banorë të lagjeve historike janë larguar, (4)---- të tjerë i kanë kthyer shtëpitë në bujtina. Specialistët e trashëgimisë kërkojnë që çdo ndërhyrje në ndërtesat e vjetra (5)---- me kujdes, që qyteti të mos humbasë karakterin e tij.\n\n(1) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "ka përfshirë",
+      "u përfshi",
+      "përfshiu",
+      "përfshihet",
+      "do të përfshihet"
+     ],
+     "a": 1,
+     "e": "Özne 'Berati' listeye kendisi bir şey katmaz, listeye alınır; bu yüzden edilgen gerekir. 'në vitin 2008' tamamlanmış bir geçmiş olay bildirdiğinden edilgen geçmiş 'u përfshi' (dahil edildi) doğrudur. 'përfshiu' ve 'ka përfshirë' etkendir ve nesne ister; 'përfshihet' şimdiki zaman, 'do të përfshihet' gelecek zamandır ve yıl bilgisiyle çelişir. Cloze'da fiil boşluğunda önce çatıyı, sonra zamanı belirleyin.",
+     "l": 1
+    },
+    {
+     "q": "Berati, i njohur si 'qyteti i një mbi një dritareve', (1)---- në vitin 2008 në listën e trashëgimisë botërore të UNESCO-s. Shtëpitë e bardha, dritaret (2)---- duken sikur ngjiten njëra mbi tjetrën, tërheqin çdo vit mijëra vizitorë. (3)----, rritja e shpejtë e turizmit ka sjellë edhe probleme: disa banorë të lagjeve historike janë larguar, (4)---- të tjerë i kanë kthyer shtëpitë në bujtina. Specialistët e trashëgimisë kërkojnë që çdo ndërhyrje në ndërtesat e vjetra (5)---- me kujdes, që qyteti të mos humbasë karakterin e tij.\n\n(2) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "e së cilës",
+      "e të cilit",
+      "e të cilave",
+      "të cilat",
+      "i të cilit"
+     ],
+     "a": 2,
+     "e": "Boşluk iyelik bildiren ilgi yapısıdır: pencereleri üst üste duruyormuş gibi görünen beyaz evler. Ön tanımlık sahip olunan isme (dritaret: çoğul → e), ilgi zamiri sahibe (shtëpitë: dişil çoğul → të cilave) uyar: dritaret e të cilave. 'i të cilit' ve 'e të cilit' sahibi eril tekil yapar; 'e së cilës' dişil tekil sahibe aittir; 'të cilat' iyelik değil özne-nesne bildirir. Önce sahibi, sonra sahip olunanı bulun.",
+     "l": 3
+    },
+    {
+     "q": "Berati, i njohur si 'qyteti i një mbi një dritareve', (1)---- në vitin 2008 në listën e trashëgimisë botërore të UNESCO-s. Shtëpitë e bardha, dritaret (2)---- duken sikur ngjiten njëra mbi tjetrën, tërheqin çdo vit mijëra vizitorë. (3)----, rritja e shpejtë e turizmit ka sjellë edhe probleme: disa banorë të lagjeve historike janë larguar, (4)---- të tjerë i kanë kthyer shtëpitë në bujtina. Specialistët e trashëgimisë kërkojnë që çdo ndërhyrje në ndërtesat e vjetra (5)---- me kujdes, që qyteti të mos humbasë karakterin e tij.\n\n(3) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "Sapo",
+      "Me fjalë të tjera",
+      "Megjithatë",
+      "Prandaj",
+      "Për shembull"
+     ],
+     "a": 2,
+     "e": "Önceki cümle turizmin olumlu yanını (her yıl binlerce ziyaretçi) anlatır; boşluktan sonra ise turizmin getirdiği sorunlar gelir. Bu karşıtlığı 'Megjithatë' (yine de, bununla birlikte) kurar. 'Prandaj' (bu yüzden) sorunları ziyaretçi çekmenin doğal sonucu gibi sunar; 'Për shembull' örnek verir; 'Me fjalë të tjera' önceki bilgiyi yeniden ifade eder; 'Sapo' (-ır -maz) yan cümle bağlacıdır ve virgülden sonra bağımsız cümle kuramaz.",
+     "l": 1
+    },
+    {
+     "q": "Berati, i njohur si 'qyteti i një mbi një dritareve', (1)---- në vitin 2008 në listën e trashëgimisë botërore të UNESCO-s. Shtëpitë e bardha, dritaret (2)---- duken sikur ngjiten njëra mbi tjetrën, tërheqin çdo vit mijëra vizitorë. (3)----, rritja e shpejtë e turizmit ka sjellë edhe probleme: disa banorë të lagjeve historike janë larguar, (4)---- të tjerë i kanë kthyer shtëpitë në bujtina. Specialistët e trashëgimisë kërkojnë që çdo ndërhyrje në ndërtesat e vjetra (5)---- me kujdes, që qyteti të mos humbasë karakterin e tij.\n\n(4) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "sepse",
+      "ndërsa",
+      "pa",
+      "sikur",
+      "që të"
+     ],
+     "a": 1,
+     "e": "Boşluk, aynı sorunun iki farklı görünümünü karşılaştırır: bazı sakinler ayrılmış, diğerleri ise evlerini pansiyona çevirmiştir. Karşılaştırma bildiren 'ndërsa' (-ken, oysa) bu ilişkiyi kurar. 'sepse' (çünkü) iki olay arasında neden-sonuç kurar; 'sikur' (sanki) benzetme bildirir; 'pa' (-meden) ortaç ister; 'që të' amaç bildirir ve lidhore ister, oysa 'kanë kthyer' bildirme kipidir. 'disa ... të tjerë' yapısı tipik bir 'ndërsa' ipucudur.",
+     "l": 2
+    },
+    {
+     "q": "Berati, i njohur si 'qyteti i një mbi një dritareve', (1)---- në vitin 2008 në listën e trashëgimisë botërore të UNESCO-s. Shtëpitë e bardha, dritaret (2)---- duken sikur ngjiten njëra mbi tjetrën, tërheqin çdo vit mijëra vizitorë. (3)----, rritja e shpejtë e turizmit ka sjellë edhe probleme: disa banorë të lagjeve historike janë larguar, (4)---- të tjerë i kanë kthyer shtëpitë në bujtina. Specialistët e trashëgimisë kërkojnë që çdo ndërhyrje në ndërtesat e vjetra (5)---- me kujdes, që qyteti të mos humbasë karakterin e tij.\n\n(5) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "bëhet",
+      "ka bërë",
+      "u bë",
+      "të bëhet",
+      "bërë"
+     ],
+     "a": 3,
+     "e": "'kërkojnë që' (istiyorlar ki) bir istek bildirir ve arkasından lidhore gelir. Özne 'çdo ndërhyrje' (her müdahale) yapılan şeydir, bu yüzden edilgen lidhore gerekir: të bëhet me kujdes 'dikkatle yapılsın'. 'u bë' ve 'bëhet' bildirme kipidir ve istek anlamını vermez; 'ka bërë' etkendir ve geçmiş bildirir; 'bërë' çıplak ortaçtır. Cümlenin sonundaki 'që ... të mos humbasë' de aynı lidhore mantığını gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Gjumi luan një rol (1)---- në shëndetin e njeriut. Gjatë gjumit, truri përpunon informacionin e ditës dhe (2)---- kujtimet afatgjata. Studimet tregojnë se njerëzit që flenë më pak se gjashtë orë në natë (3)---- më shpesh probleme me përqendrimin. (4)---- kësaj, shumë të rinj e shtyjnë gjumin për të qëndruar në rrjetet sociale. Mjekët këshillojnë që ekranet (5)---- të paktën një orë para gjumit.\n\n(1) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "së rëndësishme",
+      "i rëndësishëm",
+      "e rëndësishme",
+      "të rëndësishëm",
+      "të rëndësishme"
+     ],
+     "a": 3,
+     "e": "Sıfat, 'luan' fiilinin nesnesi olan 'një rol' ismini niteler. 'rol' eril tekildir ve belirtme hâlindedir; belirsiz belirtme hâlindeki eril isimden sonra sıfat 'të' alır: një rol të rëndësishëm 'önemli bir rol'. 'i rëndësishëm' yalın hâldir (özne olsaydı gerekirdi); 'e rëndësishme' ve 'të rëndësishme' dişil biçimlerdir; 'së rëndësishme' dişil tekil belirli eğik hâle aittir. Cloze'da sıfat boşluğunda ismin hâlini fiilden çıkarın.",
+     "l": 2
+    },
+    {
+     "q": "Gjumi luan një rol (1)---- në shëndetin e njeriut. Gjatë gjumit, truri përpunon informacionin e ditës dhe (2)---- kujtimet afatgjata. Studimet tregojnë se njerëzit që flenë më pak se gjashtë orë në natë (3)---- më shpesh probleme me përqendrimin. (4)---- kësaj, shumë të rinj e shtyjnë gjumin për të qëndruar në rrjetet sociale. Mjekët këshillojnë që ekranet (5)---- të paktën një orë para gjumit.\n\n(2) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "harron",
+      "dobëson",
+      "forcon",
+      "humbet",
+      "pengon"
+     ],
+     "a": 2,
+     "e": "Cümle, uyku sırasında beynin yaptığı olumlu işlemleri sıralar: günün bilgisini işler ve uzun süreli anıları güçlendirir. Bu anlamı 'forcon' (güçlendirir) verir. 'dobëson' (zayıflatır), 'humbet' (kaybeder), 'pengon' (engeller) ve 'harron' (unutur) olumsuz anlam taşır; paragrafın uykunun önemini vurgulayan genel düşüncesiyle ve 'luan një rol' ifadesiyle çelişir. Kelime boşluklarında paragrafın olumlu-olumsuz yönünü izleyin.",
+     "l": 1
+    },
+    {
+     "q": "Gjumi luan një rol (1)---- në shëndetin e njeriut. Gjatë gjumit, truri përpunon informacionin e ditës dhe (2)---- kujtimet afatgjata. Studimet tregojnë se njerëzit që flenë më pak se gjashtë orë në natë (3)---- më shpesh probleme me përqendrimin. (4)---- kësaj, shumë të rinj e shtyjnë gjumin për të qëndruar në rrjetet sociale. Mjekët këshillojnë që ekranet (5)---- të paktën një orë para gjumit.\n\n(3) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "kishin",
+      "do të kenë",
+      "ka",
+      "kanë",
+      "paskan"
+     ],
+     "a": 3,
+     "e": "Yüklemin öznesi 'njerëzit' (insanlar) çoğuldur; yan cümle ('që flenë') şimdiki zamandadır ve genel bir araştırma bulgusu aktarılır. Bu yüzden şimdiki zaman çoğul 'kanë' (yaşarlar, sahiptirler) gerekir. 'ka' tekildir ve özneyle uyuşmaz; 'kishin' geçmişe kayar; 'do të kenë' bulguyu tahmine çevirir; 'paskan' şaşırma kipidir ve bilimsel bir aktarımda yersizdir. Özne ile yüklem arasındaki yan cümle uyumu gizleyebilir.",
+     "l": 1
+    },
+    {
+     "q": "Gjumi luan një rol (1)---- në shëndetin e njeriut. Gjatë gjumit, truri përpunon informacionin e ditës dhe (2)---- kujtimet afatgjata. Studimet tregojnë se njerëzit që flenë më pak se gjashtë orë në natë (3)---- më shpesh probleme me përqendrimin. (4)---- kësaj, shumë të rinj e shtyjnë gjumin për të qëndruar në rrjetet sociale. Mjekët këshillojnë që ekranet (5)---- të paktën një orë para gjumit.\n\n(4) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "Pavarësisht",
+      "Në vend të",
+      "Për shkak të",
+      "Sipas",
+      "Falë"
+     ],
+     "a": 0,
+     "e": "Önceki cümleler uykunun önemini anlatır; boşluklu cümlede ise gençlerin buna rağmen uykuyu ertelediği söylenir. Tavız bildiren 'Pavarësisht kësaj' (buna rağmen) doğrudur. 'Për shkak të kësaj' (bu yüzden) uykunun önemini ertelemenin nedeni yapar ve mantığı bozar; 'Falë kësaj' (bu sayede) olumlu sonuç bildirir; 'Sipas kësaj' (buna göre) dayanak bildirir; 'Në vend të kësaj' (bunun yerine) ikame bildirir. Seçenekler biçimce benzer olduğundan çözüm anlamdadır.",
+     "l": 3
+    },
+    {
+     "q": "Gjumi luan një rol (1)---- në shëndetin e njeriut. Gjatë gjumit, truri përpunon informacionin e ditës dhe (2)---- kujtimet afatgjata. Studimet tregojnë se njerëzit që flenë më pak se gjashtë orë në natë (3)---- më shpesh probleme me përqendrimin. (4)---- kësaj, shumë të rinj e shtyjnë gjumin për të qëndruar në rrjetet sociale. Mjekët këshillojnë që ekranet (5)---- të paktën një orë para gjumit.\n\n(5) numaralı boşluğa hangisi gelmelidir?",
+     "o": [
+      "të fikin",
+      "të fiken",
+      "u fikën",
+      "fikur",
+      "fiken"
+     ],
+     "a": 1,
+     "e": "'këshillojnë që' (tavsiye ederler ki) arkasından lidhore ister. Özne 'ekranet' kendini kapatmaz, kapatılır; bu yüzden edilgen-dönüşlü lidhore 'të fiken' (kapatılsın) gerekir. 'fiken' ve 'u fikën' bildirme kipidir, tavsiye anlamı vermez; 'të fikin' etkendir ve 'ekranların bir şeyi kapatması' gibi anlamsız bir anlam kurar; 'fikur' çıplak ortaçtır. Tavsiye-istek fiillerinden (këshilloj, kërkoj, propozoj) sonra lidhore beklenir.",
+     "l": 3
+    },
+    {
+     "q": "Meqë treni u vonua dy orë për shkak të borës, ----.",
+     "o": [
+      "treni ishte shumë më i shpejtë se zakonisht",
+      "arritëm në Durrës shumë vonë",
+      "nuk do të vonohemi më kurrë",
+      "arritëm në Durrës para kohe",
+      "po të kishim makinë tonën"
+     ],
+     "a": 1,
+     "e": "'Meqë' (-dığı için) neden bildirir; tamamlayan cümle bu nedenin mantıklı sonucunu vermelidir: tren iki saat geciktiği için Draç'a çok geç vardık. 'para kohe' (erken) sonucu tersine çevirir; 'treni ishte shumë më i shpejtë' gecikmeyle çelişir; 'nuk do të vonohemi' zamanı ve anlamı kaydırır; 'po të kishim' yarım kalmış bir koşul cümlesidir ve ana cümle kurmaz. Neden bağlacından sonra beklenen sonucu arayın.",
+     "l": 1
+    },
+    {
+     "q": "Në mënyrë që projekti të përfundojë në kohë, ----.",
+     "o": [
+      "duhet të punësohen edhe dy inxhinierë",
+      "askush nuk e dinte kush e financonte",
+      "projekti përfundoi me vonesë të madhe",
+      "inxhinierët kishin dalë në pension",
+      "po të ishte pak më i thjeshtë"
+     ],
+     "a": 0,
+     "e": "'Në mënyrë që ... të' (-sın diye) amaç bildirir; ana cümle bu amaca ulaşmak için yapılması gerekeni söylemelidir: projenin zamanında bitmesi için iki mühendis daha işe alınmalı. 'përfundoi me vonesë' amaçla çelişen gerçekleşmiş bir sonuç bildirir; finansman bilgisi ve emekliliğe ayrılma amaçla ilgisizdir; 'po të ishte' yarım bir koşul cümlesidir. Amaç cümlesinden sonra genellikle 'duhet', emir ya da gelecek zaman gelir.",
+     "l": 2
+    },
+    {
+     "q": "----, do të kishim mundur ta shpëtonim pyllin.",
+     "o": [
+      "Meqë zjarrfikësit mbërritën shumë herët",
+      "Sikur zjarrfikësit të kishin mbërritur më herët",
+      "Edhe pse pylli u dogj plotësisht atë natë të nxehtë",
+      "Nëse zjarrfikësit mbërrijnë nesër",
+      "Kur zjarrfikësit mbërrijnë në vend"
+     ],
+     "a": 1,
+     "e": "Ana cümle 'do të kishim mundur' (kurtarabilirdik) geçmişte gerçekleşmemiş bir sonucu anlatır; yan cümlede de geçmişe ait gerçek dışı koşul, yani 'sikur/po të + bileşik hikâye' gerekir. 'Meqë ... mbërritën herët' gerçekleşmiş bir olay bildirir ve kurtarılamamış ormanla çelişir; 'Kur ... mbërrijnë' ve 'Nëse ... nesër' şimdiki-gelecek zamanla kip uyumunu bozar; 'Edhe pse' tavız bildirir. Ana cümle kipinden yan cümle kipine gidin.",
+     "l": 2
+    },
+    {
+     "q": "Edhe pse teknologjia e ka lehtësuar shumë komunikimin, ----.",
+     "o": [
+      "do të kishim më shumë miq të vërtetë",
+      "sepse interneti është kudo sot",
+      "shumë njerëz ndihen më të vetmuar se kurrë",
+      "prandaj të gjithë përdorin telefona",
+      "njerëzit komunikojnë më shpejt se më parë"
+     ],
+     "a": 2,
+     "e": "'Edhe pse' (-e rağmen) beklentiye ters bir sonuç ister: teknoloji iletişimi kolaylaştırmasına rağmen pek çok insan kendini her zamankinden yalnız hisseder. 'komunikojnë më shpejt' beklenen sonucu verir, karşıtlık kurmaz; 'prandaj' ve 'sepse' yan cümleyle çakışan ikinci bir bağlaç ekler; 'do të kishim' gerçek dışı bir sonuçtur ve koşul cümlesi gerektirir. Tavız bağlacında 'şaşırtıcı' sonucu seçin.",
+     "l": 3
+    },
+    {
+     "q": "Studiuesi nuk i publikoi rezultatet ----.",
+     "o": [
+      "derisa i kontrolloi disa herë të dhënat",
+      "pasi i kishte publikuar tashmë në një revistë tjetër",
+      "në mënyrë që të publikohen",
+      "sepse ishin tepër të qarta",
+      "edhe sikur t'i kontrollonte"
+     ],
+     "a": 0,
+     "e": "'nuk ... derisa' (-ene kadar ... -medi) yapısı bir eylemin ancak başka bir eylemden sonra gerçekleştiğini anlatır: verileri birkaç kez kontrol edene kadar sonuçları yayımlamadı. 'tepër të qarta' (fazlasıyla açık) olması yayımlamamanın mantıklı nedeni değildir; 'edhe sikur' gerçek dışı bir tavız kurar ve ana cümleyle uyuşmaz; 'pasi i kishte publikuar' ana cümleyle çelişir; amaç cümlesi olumsuz yüklemle anlamsızlaşır.",
+     "l": 3
+    },
+    {
+     "q": "Duhet ta veshësh pallton e trashë sot, ----.",
+     "o": [
+      "megjithëse nuk ke pallto",
+      "edhe pse ke shumë ftohtë",
+      "sepse jashtë është shumë nxehtë",
+      "sepse jashtë po bie borë",
+      "kur të kthehesh nga plazhi"
+     ],
+     "a": 3,
+     "e": "Kalın palto giyme tavsiyesinin mantıklı nedeni soğuk havadır: dışarıda kar yağıyor. 'sepse' (çünkü) neden bildirir ve doğru nedeni vermelidir. 'shumë nxehtë' (çok sıcak) tavsiyeyle çelişir; 'megjithëse nuk ke pallto' kendi içinde mantıksızdır; 'kur të kthehesh nga plazhi' konuyla ilgisiz bir zaman verir; 'edhe pse ke shumë ftohtë' (çok üşümene rağmen) nedeni tavıza çevirir. Neden bağlacından sonra en doğal nedeni seçin.",
+     "l": 1
+    },
+    {
+     "q": "Sa më shpejt të veprojmë kundër ndotjes, ----.",
+     "o": [
+      "më shumë se dje",
+      "aq më pak kohë kishim për t'u përgatitur",
+      "sa më të mëdha të jenë",
+      "aq më të vogla do të jenë dëmet",
+      "dëmet ishin shumë të mëdha"
+     ],
+     "a": 3,
+     "e": "'Sa më ... aq më' (ne kadar ... o kadar) orantı bildirir; ikinci yarı 'aq më' ile başlamalı ve zaman bakımından birinci yarıya uymalıdır: ne kadar hızlı davranırsak zarar o kadar küçük olur. 'aq më pak kohë kishim' geçmiş zamanla uyumu bozar; 'dëmet ishin' kalıbı tamamlamaz; 'më shumë se dje' yarım bir karşılaştırmadır; 'sa më' kalıbı ikinci kez tekrar edilemez. Kalıbın iki parçasını birlikte arayın.",
+     "l": 2
+    },
+    {
+     "q": "Ndonëse kishte fituar çmimin më të lartë letrar të vendit, ----.",
+     "o": [
+      "prandaj nuk shkroi më asnjë libër",
+      "sepse librat e tij shiteshin shumë",
+      "autori vazhdoi të jetonte një jetë të thjeshtë",
+      "po të kishte shkruar më shumë",
+      "u bë menjëherë njeriu më i famshëm dhe më i pasur i vendit"
+     ],
+     "a": 2,
+     "e": "'Ndonëse' (-dığı hâlde) 'megjithëse' ile eş anlamlıdır ve beklenmedik bir sonuç ister: ülkenin en yüksek edebiyat ödülünü kazandığı hâlde yazar sade bir hayat sürmeye devam etti. Ünlü olmak beklenen sonuçtur, karşıtlık kurmaz; 'prandaj' ve 'sepse' yan cümle bağlacına ikinci bir bağlaç ekler; 'po të kishte' yarım bir koşul cümlesidir. Tavız bağlaçları: megjithëse, ndonëse, edhe pse, pavarësisht se.",
+     "l": 3
+    },
+    {
+     "q": "Biblioteka ishte e mbyllur për shkak të festës, ----.",
+     "o": [
+      "në mënyrë që të hapet",
+      "prandaj huazuam shumë libra",
+      "sepse lexuam gjithë ditën",
+      "nëse do të hapet nesër",
+      "prandaj u kthyem në shtëpi"
+     ],
+     "a": 4,
+     "e": "Kütüphanenin kapalı olması bir nedendir; 'prandaj' (bu yüzden) ile beklenen sonuç gelmelidir: bu yüzden eve döndük. 'huazuam shumë libra' kapalı kütüphaneyle çelişir; 'sepse lexuam' nedeni tersine çevirir; 'në mënyrë që të hapet' kapanmayı açılma amacına bağlar ve anlamsızdır; 'nëse do të hapet' geçmiş zamanlı ana cümleyle uyuşmaz. Neden-sonuç ilişkisini Türkçe tek cümleyle söyleyerek kontrol edin.",
+     "l": 1
+    },
+    {
+     "q": "Në vend që të ankohemi vazhdimisht, ----.",
+     "o": [
+      "më mirë të gjejmë një zgjidhje praktike",
+      "u ankuam edhe më shumë se herën e kaluar",
+      "do të ishim ankuar më pak",
+      "askush nuk u ankua dje",
+      "sepse ankesat janë të dobishme"
+     ],
+     "a": 0,
+     "e": "'Në vend që të' (-mek yerine) bir davranışın yerine başka bir davranış önerir; tamamlayan cümle şikâyetin alternatifi olmalıdır: sürekli şikâyet etmek yerine pratik bir çözüm bulalım. 'më mirë të' (-sak daha iyi) öneri bildirir. 'u ankuam edhe më shumë' alternatif değil, aynı davranıştır; 'askush nuk u ankua' çelişkilidir; 'sepse' neden bildirir; 'do të ishim ankuar' gerçek dışı bir sonuçtur ve koşul ister.",
+     "l": 2
+    },
+    {
+     "q": "Kütüphane her gün saat sekizde açılır. — Bu cümlenin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Biblioteka hapet çdo ditë në orën tetë.",
+      "Biblioteka do të hapet nesër në orën tetë.",
+      "Biblioteka nuk hapet çdo ditë në orën tetë.",
+      "Biblioteka hapte çdo ditë në orën tetë.",
+      "Biblioteka u hap dje në orën tetë."
+     ],
+     "a": 0,
+     "e": "Türkçe cümle düzenli tekrarlanan bir durumu geniş zamanla ve kişisiz 'açılır' fiiliyle anlatır; Arnavutçada bu, şimdiki edilgen-dönüşlü 'hapet' ile verilir. 'u hap dje' tek seferlik geçmiş, 'do të hapet nesër' tek seferlik gelecektir; 'nuk hapet' olumsuzluk ekler; 'hapte' etken hikâye kipidir, hem zamanı geçmişe kaydırır hem de kütüphaneyi bir şeyi açan özne yapar. Çeviride zaman, çatı ve olumsuzluğu tek tek kontrol edin.",
+     "l": 1
+    },
+    {
+     "q": "Sınava hazırlanmak için her gün iki saat çalışıyor. — Bu cümlenin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Studion dy orë në ditë, megjithëse nuk ka provim.",
+      "Studion dy orë në ditë për t'u përgatitur për provimin.",
+      "Studion dy orë në ditë për të përgatitur provimin.",
+      "Do të studiojë dy orë në ditë nëse ka provim.",
+      "Studioi dy orë për provimin pa u përgatitur."
+     ],
+     "a": 1,
+     "e": "'hazırlanmak' dönüşlü bir fiildir ve amaç bildirir; Arnavutçada 'për t'u përgatitur' (hazırlanmak için) ile karşılanır, 'për provimin' ise 'sınava' demektir. En güçlü çeldirici 'për të përgatitur provimin'dir: etken yapı 'sınavı hazırlamak için' anlamı verir, yani öğretmen gibi sınavı hazırlayan biri olur. Diğerleri zamanı (studioi, do të studiojë) değiştirir ya da koşul ve tavız ekler. Dönüşlü-edilgen 't'u' ayrıntısı çeviride belirleyicidir.",
+     "l": 2
+    },
+    {
+     "q": "Ne kadar çabalarsak çabalayalım, bu sorunu tek başımıza çözemeyiz. — Bu cümlenin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Sado që të përpiqemi, këtë problem nuk mund ta zgjidhim vetëm.",
+      "Nuk përpiqemi shumë, sepse problemin e zgjidhin të tjerët.",
+      "Po të përpiqeshim, këtë problem do ta kishim zgjidhur vetëm.",
+      "Sado që të përpiqemi, këtë problem e zgjidhim lehtë vetëm.",
+      "Meqë përpiqemi shumë, këtë problem do ta zgjidhim vetëm."
+     ],
+     "a": 0,
+     "e": "'Ne kadar ... -sak -alım' tavız bildirir ve Arnavutçada 'sado që të + lidhore' ile karşılanır; ana cümlede olumsuz yeterlilik 'nuk mund ta zgjidhim' (çözemeyiz) gelir. Aynı bağlaçla kurulan 'e zgjidhim lehtë' olumsuzluğu siler ve en güçlü çeldiricidir; 'Meqë' nedene, 'Po të përpiqeshim' gerçek dışı koşula çevirir; 'Nuk përpiqemi shumë' seçeneği cümleyi bambaşka bir neden-sonuca dönüştürür. Tavız bağlacı ve olumsuzluk birlikte korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Toplantıya katılan herkes yeni planı destekledi. — Bu cümlenin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Askush nga ata që morën pjesë në mbledhje nuk e mbështeti planin e ri.",
+      "Të gjithë ata që e mbështetën planin e ri morën pjesë në mbledhje.",
+      "Të gjithë ata që morën pjesë në mbledhje e mbështetën planin e ri.",
+      "Të gjithë do ta mbështesin planin e ri, nëse marrin pjesë në mbledhje.",
+      "Disa nga ata që morën pjesë në mbledhje e mbështetën planin e ri."
+     ],
+     "a": 2,
+     "e": "Türkçe cümlede özne 'toplantıya katılan herkes', yüklem 'destekledi'dir; Arnavutçada 'të gjithë ata që morën pjesë' (katılan herkes) + 'e mbështetën' (destekledi) ile karşılanır. 'Askush ... nuk' anlamı tersine çevirir; 'Të gjithë ata që e mbështetën' seçeneği özne ile yüklemi yer değiştirir (planı destekleyenler toplantıya katıldı); 'Disa' (bazıları) niceliği daraltır; 'nëse marrin pjesë' seçeneği gelecek zamanlı bir koşul ekler. Niceleyiciler (të gjithë, disa, askush) çeviride sık tuzaktır.",
+     "l": 2
+    },
+    {
+     "q": "Proje beklenenden çok daha kısa sürede tamamlandı. — Bu cümlenin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Projekti përfundoi për një kohë shumë më të gjatë se ç'pritej.",
+      "Projekti përfundoi për një kohë shumë më të shkurtër se ç'pritej.",
+      "Projekti do të përfundojë shumë shpejt, siç pritet.",
+      "Pritej që projekti të përfundonte shpejt, por u vonua.",
+      "Projekti nuk përfundoi brenda kohës që pritej."
+     ],
+     "a": 1,
+     "e": "'beklenenden çok daha kısa' karşılaştırması 'shumë më të shkurtër se ç'pritej' ile verilir; 'se ç'pritej' (beklenenden) kişisiz edilgen hikâye kipindedir. 'më të gjatë' (daha uzun) karşılaştırmanın yönünü tersine çevirir; 'nuk përfundoi brenda kohës' ve 'por u vonua' gecikme bildirir, Türkçe cümlede ise proje erken bitmiştir; 'do të përfundojë' zamanı geleceğe taşır. Karşılaştırmalı cümlede hem yönü hem ölçütü kontrol edin.",
+     "l": 3
+    },
+    {
+     "q": "Bu rapora göre işsizlik oranı son iki yılda belirgin biçimde düştü. — Bu cümlenin Arnavutça karşılığı hangisidir?",
+     "o": [
+      "Ky raport nuk e përmend shkallën e papunësisë së dy viteve të fundit.",
+      "Sipas këtij raporti, shkalla e papunësisë është rritur ndjeshëm në dy vitet e fundit.",
+      "Sipas këtij raporti, shkalla e punësimit ka rënë pak në dy vitet e fundit.",
+      "Sipas këtij raporti, shkalla e papunësisë do të bjerë ndjeshëm pas dy vitesh.",
+      "Sipas këtij raporti, shkalla e papunësisë ka rënë ndjeshëm në dy vitet e fundit."
+     ],
+     "a": 4,
+     "e": "Doğru çeviride dört öğe korunur: kaynak (sipas këtij raporti 'bu rapora göre'), kavram (papunësi 'işsizlik'), yön ve derece (ka rënë ndjeshëm 'belirgin biçimde düştü') ve zaman aralığı (në dy vitet e fundit 'son iki yılda'). 'është rritur' yönü tersine çevirir; 'do të bjerë pas dy vitesh' zamanı geleceğe kaydırır; raporttan söz etmeyen seçenek bilgiyi yok sayar; 'shkalla e punësimit' seçeneği 'istihdam' kavramına geçer ve 'pak' ile dereceyi değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "Fëmijët po luanin në oborr kur filloi shiu. — Bu cümlenin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çocuklar bahçede oynarken yağmur dinmişti.",
+      "Yağmur başlamadan önce çocuklar bahçede oynadı.",
+      "Yağmur yağdığı için çocuklar bahçede oynamadı.",
+      "Yağmur başladığında çocuklar bahçede oynuyordu.",
+      "Yağmur başlayınca çocuklar bahçeye çıktı."
+     ],
+     "a": 3,
+     "e": "'po luanin' (oynuyorlardı) geçmişte süren bir eylemi, 'kur filloi shiu' (yağmur başladığında) ise bu süreci kesen anlık olayı bildirir; Türkçede 'başladığında ... oynuyordu' olarak karşılanır. 'başlamadan önce ... oynadı' zaman ilişkisini değiştirir; 'bahçeye çıktı' farklı bir eylemdir; 'dinmişti' (durmuştu) yağmurun başlamasını tersine çevirir; 'oynamadı' olumsuzluk ve neden ekler. Hikâye kipi + geçmiş zaman örüntüsü YDS çevirilerinde çok sıktır.",
+     "l": 1
+    },
+    {
+     "q": "Do të ishte mirë sikur të na kishe njoftuar më herët. — Bu cümlenin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bize daha önce haber verirsen iyi olur.",
+      "Bize daha önce haber vermen iyi oldu.",
+      "Bize erken haber vermeseydin daha iyi olurdu.",
+      "Bize daha erken haber vermen gerekecek.",
+      "Bize daha önce haber vermiş olsaydın iyi olurdu."
+     ],
+     "a": 4,
+     "e": "'sikur të na kishe njoftuar' (bize haber vermiş olsaydın) geçmişte gerçekleşmemiş bir koşuldur, 'do të ishte mirë' (iyi olurdu) ise onun varsayımsal sonucudur; cümle hafif bir sitem içerir. 'haber vermen iyi oldu' olayın gerçekleştiğini söyler; 'gerekecek' gelecekte bir zorunluluk bildirir; 'vermeseydin' olumsuzluk ekleyerek anlamı tersine çevirir; 'verirsen iyi olur' gerçek koşuldur. Koşulun gerçekliği ve olumsuzluk çeviride korunmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Nuk ka gjë më të vështirë se të pranosh gabimin tënd. — Bu cümlenin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Zor şeyleri kabul etmemek bir hatadır.",
+      "Kendi hatanı kabul etmek hiç de zor değildir.",
+      "Kendi hatanı kabul etmekten daha zor bir şey yoktur.",
+      "Hatayı kabul etmek, onu yapmaktan daha zordur.",
+      "Hiçbir hata kabul edilemeyecek kadar büyük değildir."
+     ],
+     "a": 2,
+     "e": "'Nuk ka gjë më të vështirë se' (-den daha zor bir şey yoktur) bir üstünlük anlamı taşır: hatayı kabul etmek en zor şeydir. 'të pranosh' lidhoredir ve burada genel kişiyi (insanın kabul etmesi) bildirir. 'hiç de zor değildir' anlamı tersine çevirir; 'kabul edilemeyecek kadar büyük' bambaşka bir yargıdır; 'onu yapmaktan daha zordur' karşılaştırmanın ölçütünü değiştirir; 'Zor şeyleri kabul etmemek' seçeneği öğeleri karıştırır. Olumsuz + karşılaştırma yapılarını dikkatle çözümleyin.",
+     "l": 3
+    },
+    {
+     "q": "Ministri deklaroi se projekti do të financohej nga fondet publike. — Bu cümlenin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bakan, projenin özel fonlarla finanse edileceğini açıkladı.",
+      "Bakan, projeyi kamu fonlarıyla finanse ettiğini açıkladı.",
+      "Bakan, projenin kamu fonlarıyla finanse edilmediğini açıkladı.",
+      "Bakan, projenin kamu fonlarıyla finanse edilip edilmeyeceğini sordu.",
+      "Bakan, projenin kamu fonlarıyla finanse edileceğini açıkladı."
+     ],
+     "a": 4,
+     "e": "'do të financohej' geçmişte gelecek bildiren edilgen biçimdir: açıklama anında henüz gerçekleşmemiş bir finansman. Türkçede 'finanse edileceğini' ile karşılanır. 'finanse ettiğini' hem çatıyı etkene hem zamanı geçmişe çevirir; 'edilmediğini' olumsuzluk ekler; 'özel fonlarla' 'publike' (kamu) bilgisini değiştirir; 'sordu' yüklemi 'deklaroi' (açıkladı) ile uyuşmaz. Aktarılan sözde 'do të + hikâye' biçimini '-eceğini' ile çevirin.",
+     "l": 2
+    },
+    {
+     "q": "Pothuajse askush nuk e kuptoi sa i rëndësishëm ishte ai zbulim. — Bu cümlenin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Kimse o keşfi yapmanın ne kadar zor olduğunu anlamadı.",
+      "Pek çok kişi o keşfin önemsiz olduğunu düşündü.",
+      "Herkes o keşfin ne kadar önemli olduğunu hemen anladı.",
+      "Neredeyse hiç kimse o keşfin ne kadar önemli olduğunu anlamadı.",
+      "Neredeyse herkes o keşfin önemini sonradan anladı."
+     ],
+     "a": 3,
+     "e": "'Pothuajse askush nuk' (neredeyse hiç kimse ... -medi) olumsuz bir niceleyicidir; 'sa i rëndësishëm ishte' (ne kadar önemli olduğu) ise dolaylı bir soru cümlesidir. 'Herkes ... anladı' anlamı tersine çevirir; 'ne kadar zor olduğunu' sıfatı değiştirir; 'önemsiz olduğunu düşündü' metinde olmayan bir yargı ekler; 'neredeyse herkes ... sonradan anladı' hem niceleyiciyi hem zamanı değiştirir. 'pothuajse' kayıtlaması çeviride atlanmamalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Ky muze mbyllet të hënave. — Bu cümlenin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu müze pazar günleri kapalıdır.",
+      "Bu müze pazartesileri kapalıdır.",
+      "Bu müze pazartesi kapatıldı.",
+      "Bu müze pazartesileri de açıktır.",
+      "Bu müze pazartesi açılacak."
+     ],
+     "a": 1,
+     "e": "'mbyllet' (kapanır, kapalıdır) şimdiki edilgen-dönüşlü biçimdir ve düzenli durumu bildirir; 'të hënave' çoğul biçimiyle 'pazartesileri' anlamına gelir. 'açılacak' hem anlamı hem zamanı değiştirir; 'kapatıldı' tek seferlik geçmiş bir olaydır; 'pazar' (e diel) günü değiştirir; 'açıktır' anlamı tersine çevirir. Haftanın günleri: e hënë (pazartesi), e martë, e mërkurë, e enjte, e premte, e shtunë, e diel.",
+     "l": 1
+    },
+    {
+     "q": "Ai nuk erdhi në punë sepse ishte i sëmurë. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Për shkak të sëmundjes, ai nuk erdhi në punë.",
+      "Megjithëse ishte i sëmurë, ai erdhi në punë.",
+      "Ai nuk u sëmur, prandaj erdhi në punë.",
+      "Ai erdhi në punë edhe pse nuk ishte i sëmurë.",
+      "Ai u sëmur sepse erdhi në punë."
+     ],
+     "a": 0,
+     "e": "Asıl cümlede neden (hastalık) ve sonuç (işe gelmemek) vardır. 'Për shkak të sëmundjes' (hastalığı yüzünden) aynı nedeni bir edat öbeğiyle verir ve olumsuz sonucu korur. 'Megjithëse ... erdhi' sonucu tersine çevirir; 'u sëmur sepse erdhi' neden ile sonucun yerini değiştirir; 'edhe pse nuk ishte i sëmurë' ve 'nuk u sëmur, prandaj erdhi' hastalık bilgisini olumsuzlar. Yeniden ifade sorularında neden-sonuç yönünü koruyun.",
+     "l": 1
+    },
+    {
+     "q": "Sapo dëgjoi lajmin, ajo filloi të qajë. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Pasi qau shumë, ajo e dëgjoi lajmin.",
+      "Duke qarë, ajo nuk mundi ta dëgjonte lajmin.",
+      "Me të dëgjuar lajmin, ajo nisi të qante.",
+      "Ajo nuk qau, edhe pse e dëgjoi lajmin.",
+      "Ajo qau gjatë para se ta dëgjonte lajmin."
+     ],
+     "a": 2,
+     "e": "'Sapo dëgjoi' ve 'Me të dëgjuar' aynı anlamı taşır: haberi duyar duymaz. Her iki cümlede de ağlama, haberi duymanın hemen ardından başlar; 'filloi' ve 'nisi' eş anlamlıdır. 'Pasi qau ... e dëgjoi' ve 'para se ta dëgjonte' olayların sırasını tersine çevirir; 'nuk qau' olumsuzluk ekler; 'Duke qarë ... nuk mundi' yeni bir bilgi (duyamadı) ekler. 'sapo + geçmiş' ile 'me të + ortaç' yapılarının eşdeğerliği sık sorulur.",
+     "l": 2
+    },
+    {
+     "q": "Nuk është e nevojshme që të vini herët nesër. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Nuk mund të vini herët nesër.",
+      "Nuk keni pse të vini herët nesër.",
+      "Duhet patjetër të vini herët nesër.",
+      "Mund të vini herët vetëm nëse ju thërrasim.",
+      "Është e ndaluar të vini herët nesër."
+     ],
+     "a": 1,
+     "e": "Asıl cümle bir gerekliliğin yokluğunu bildirir: yarın erken gelmenize gerek yok. 'Nuk keni pse të' (-menize gerek yok, -meniz için bir neden yok) aynı anlamı verir. 'Duhet patjetër' (mutlaka gerekli) anlamı tersine çevirir; 'Nuk mund të' (gelemezsiniz) imkânsızlık bildirir; 'e ndaluar' (yasak) yasak bildirir; 'vetëm nëse ju thërrasim' koşullu bir izin kurar. 'Gerekmemek' ile 'yasak olmak' arasındaki fark YDS'nin klasik tuzaklarındandır.",
+     "l": 2
+    },
+    {
+     "q": "Ishte aq i lodhur sa nuk mundi ta vazhdonte punën. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Puna e vazhdueshme nuk e lodhi aspak.",
+      "Ishte i lodhur sepse nuk e vazhdoi punën.",
+      "Po të ishte i lodhur, nuk do ta vazhdonte punën.",
+      "Lodhja e madhe e pengoi ta vazhdonte punën.",
+      "Megjithëse ishte i lodhur, e vazhdoi punën."
+     ],
+     "a": 3,
+     "e": "'aq ... sa' (o kadar ... ki) aşırılık-sonuç ilişkisi kurar: o kadar yorgundu ki işe devam edemedi. 'Lodhja e madhe e pengoi' (büyük yorgunluk onu engelledi) aynı neden-sonucu isim öbeğiyle verir. 'Megjithëse ... e vazhdoi' sonucu tersine çevirir; 'nuk e lodhi aspak' yorgunluğu inkâr eder; 'sepse nuk e vazhdoi' nedenle sonucu yer değiştirir; 'Po të ishte' yorgunluğu varsayıma dönüştürür. Yapıyı değiştiren ama ilişkiyi koruyan seçeneği arayın.",
+     "l": 2
+    },
+    {
+     "q": "Nuk përjashtohet mundësia që të dhënat të jenë të pasakta. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Të dhënat janë patjetër të gabuara.",
+      "Është e sigurt që të dhënat janë të sakta.",
+      "Askush nuk i ka kontrolluar të dhënat.",
+      "Të dhënat nuk mund të jenë kurrë të pasakta.",
+      "Është e mundur që të dhënat të mos jenë të sakta."
+     ],
+     "a": 4,
+     "e": "'Nuk përjashtohet mundësia' (olasılık dışlanmıyor) iki olumsuzlukla bir olasılık bildirir: verilerin hatalı olması mümkündür. 'Është e mundur ... të mos jenë të sakta' aynı olasılığı farklı yapıyla verir. 'e sigurt ... të sakta' ve 'nuk mund të jenë kurrë' olasılığı ortadan kaldırır; 'patjetër të gabuara' olasılığı kesinliğe çevirir; 'Askush nuk i ka kontrolluar' metinde olmayan bilgi ekler. Kesinlik derecesini (mundësi, siguri, patjetër) koruyun.",
+     "l": 3
+    },
+    {
+     "q": "Vetëm pak studentë e kaluan provimin e matematikës. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Asnjë student nuk e kaloi provimin e matematikës.",
+      "Pak studentë hynë në provim, por të gjithë e kaluan.",
+      "Shumë studentë e kaluan me sukses provimin e matematikës.",
+      "Shumica e studentëve nuk e kaluan provimin e matematikës.",
+      "Të gjithë studentët e kaluan provimin e matematikës."
+     ],
+     "a": 3,
+     "e": "'Vetëm pak' (yalnızca birkaç) çok az kişinin geçtiğini, dolayısıyla çoğunluğun kaldığını anlatır; 'Shumica ... nuk e kaluan' (çoğunluk geçemedi) bu anlamı korur. 'Shumë studentë' ve 'Të gjithë' niceliği büyütür; 'Asnjë' (hiçbiri) birkaç kişinin geçtiği bilgisini siler; 'Pak studentë hynë' seçeneği sınava girenlerin sayısını değiştirir ve 'hepsi geçti' der. 'pak' ile 'vetëm pak' farkına ve olumsuz anlamına dikkat edin.",
+     "l": 2
+    },
+    {
+     "q": "Sa më shumë të vonohet reforma, aq më e kushtueshme do të bëhet ajo. — Bu cümleye anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Çdo vonesë e reformës do ta rrisë koston e saj.",
+      "Kostoja e reformës nuk varet nga koha e zbatimit.",
+      "Reforma do të bëhet më e lirë nëse vonohet.",
+      "Reforma duhet vonuar për të ulur koston e saj.",
+      "Reforma u vonua sepse ishte shumë e kushtueshme."
+     ],
+     "a": 0,
+     "e": "'Sa më ... aq më' orantı bildirir: reform ne kadar gecikirse o kadar pahalılaşır. 'Çdo vonesë ... do ta rrisë koston' (her gecikme maliyeti artıracak) aynı ilişkiyi isim öbeğiyle verir. 'u vonua sepse ... e kushtueshme' neden-sonucu tersine çevirir; 'më e lirë' (daha ucuz) yönü değiştirir; 'nuk varet nga koha' ilişkiyi inkâr eder; 'duhet vonuar për të ulur' öneriyi ters yöne çevirir. Orantı yapılarında artış-azalış yönünü kontrol edin.",
+     "l": 3
+    },
+    {
+     "q": "— Sa kushton bileta për në Shkodër?\n— ----\n— Atëherë më jepni dy, ju lutem.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Më vjen keq, nuk kanë mbetur më bileta.",
+      "Treni niset nga platforma e tretë.",
+      "Nuk është shtrenjtë, vetëm pesëqind lekë.",
+      "Shkodra është një qytet shumë i bukur.",
+      "Udhëtimi zgjat rreth dy orë e gjysmë."
+     ],
+     "a": 2,
+     "e": "İlk replik bir fiyat sorusudur (Sa kushton? 'Ne kadar?'); boşluk bu soruya fiyatla cevap vermeli, son replik de 'Atëherë më jepni dy' (o zaman iki tane verin) ile alım kararını bildirmelidir. Peron, şehir ve yolculuk süresi bilgisi fiyat sorusunu cevaplamaz. 'nuk kanë mbetur më bileta' (bilet kalmadı) son replikteki iki bilet isteğiyle çelişir. Diyalogda boşluktan önceki soruyu ve sonraki tepkiyi birlikte kullanın.",
+     "l": 1
+    },
+    {
+     "q": "— Pse nuk erdhe dje në festë?\n— ----\n— Shpresoj që tani të jesh më mirë.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Isha i sëmurë dhe nuk dola nga shtëpia.",
+      "Festa ishte vërtet shumë e bukur.",
+      "Do të vij patjetër vitin e ardhshëm.",
+      "Kisha shumë punë të prapambetur në zyrë.",
+      "Erdha, por ti nuk më pe fare."
+     ],
+     "a": 0,
+     "e": "Son replik 'Umarım şimdi daha iyisindir' der; bu, boşluktaki cevabın bir hastalıktan söz ettiğini gösterir. 'Isha i sëmurë' (hastaydım) hem 'Neden gelmedin?' sorusunu cevaplar hem son repliğe zemin hazırlar. 'Kisha shumë punë' (çok işim vardı) soruya uygun ama son replikle bağ kurmaz; bu yüzden en güçlü çeldiricidir. 'Erdha' soruyla çelişir; partiyi övmek ve gelecek yıl gelmek nedeni açıklamaz.",
+     "l": 2
+    },
+    {
+     "q": "— Kam lexuar se kjo pikturë u shit për një shumë rekord në ankand.\n— ----\n— Një koleksionist anonim nga Zvicra, me sa thuhet.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Të pëlqen ai stil pikture?",
+      "Kush e ka pikturuar?",
+      "Ku ekspozohet tani?",
+      "Sa kushtoi saktësisht?",
+      "E di kush e bleu?"
+     ],
+     "a": 4,
+     "e": "Son replik bir kişiyi tanımlar: İsviçreli anonim bir koleksiyoncu. Bu, boşlukta tabloyu kimin satın aldığını soran bir soru olduğunu gösterir: E di kush e bleu? 'Kimin satın aldığını biliyor musun?'. 'Kush e ka pikturuar?' da kişi sorar ama ressamı sorar; koleksiyoncu ressam olamayacağı için bu en güçlü tuzaktır. Yer, fiyat ve beğeni soruları son replikle cevaplanmaz. Cevaptaki kişinin rolüne dikkat edin.",
+     "l": 3
+    },
+    {
+     "q": "— Mendoj se duhet t'i ndajmë detyrat në mënyrë më të drejtë.\n— ----\n— Për shembull, secili të marrë përsipër një kapitull të raportit.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Kush e shkroi kapitullin e parë?",
+      "Dakord, por si e ke menduar konkretisht?",
+      "Nuk e di nëse do të vij.",
+      "Raporti duhet dorëzuar te drejtori nesër në mëngjes.",
+      "Jo, unë i bëj të gjitha vetë."
+     ],
+     "a": 1,
+     "e": "Son replik 'Örneğin, herkes raporun bir bölümünü üstlensin' diyerek somut bir öneri sunar; bu, boşlukta bir somutlaştırma isteği olduğunu gösterir: Dakord, por si e ke menduar konkretisht? 'Tamam, ama somut olarak nasıl düşündün?'. 'Jo, unë i bëj të gjitha vetë' öneriyi reddeder ve sonraki örnekle bağ kurmaz; teslim tarihi ve ilk bölümün yazarı ilgisiz bilgilerdir; 'gelip gelmeyeceğimi bilmiyorum' konuşmanın dışındadır.",
+     "l": 2
+    },
+    {
+     "q": "— Më falni, ku mund ta gjej farmacinë më të afërt?\n— ----\n— Faleminderit shumë, shumë i sjellshëm!\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Farmacisti është shoku im i vjetër.",
+      "Farmacia mbyllet çdo mbrëmje në orën tetë e gjysmë.",
+      "Ilaçet janë shumë të shtrenjta.",
+      "Ecni drejt dhe kthehuni majtas te semafori.",
+      "Dje isha edhe unë në farmaci."
+     ],
+     "a": 3,
+     "e": "İlk replik yol sorar (ku mund ta gjej 'nerede bulabilirim'); doğru cevap yön tarifi vermelidir: Ecni drejt dhe kthehuni majtas te semafori 'Düz gidin ve trafik ışığında sola dönün'. Son replikteki teşekkür ve 'çok naziksiniz' ifadesi de yardımcı bir cevaba işaret eder. Kapanış saati, ilaç fiyatı, eczacıyla arkadaşlık ve dünkü ziyaret 'nerede?' sorusunu cevaplamaz. Soru sözcüğü (ku, kur, sa, pse) cevabın türünü belirler.",
+     "l": 1
+    },
+    {
+     "q": "— Studimi juaj tregon se puna nga shtëpia rrit produktivitetin. A vlen kjo për të gjithë?\n— ----\n— Pra, varet nga lloji i punës dhe nga personi.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Jo gjithmonë; disa punonjës duan kontakt me kolegët.",
+      "Unë personalisht punoj gjithmonë nga zyra.",
+      "Studimi u botua në një revistë shkencore ndërkombëtare vitin e kaluar.",
+      "Produktiviteti matet çdo muaj në kompani.",
+      "Po, pa asnjë përjashtim, për çdo punonjës."
+     ],
+     "a": 0,
+     "e": "Son replik 'Demek ki işin türüne ve kişiye bağlı' diyerek bir sonuç çıkarır; bu sonuç, boşlukta bir genellemeye itiraz edildiğini gösterir: Jo gjithmonë 'Her zaman değil'. 'Po, pa asnjë përjashtim' (evet, istisnasız) son replikteki 'varet' (bağlı) ile çelişir; yayın bilgisi, konuşanın kişisel alışkanlığı ve ölçüm sıklığı soruyu cevaplamaz. 'Pra' (demek ki) ile başlayan replik önceki cevabın özetidir.",
+     "l": 3
+    },
+    {
+     "q": "— A e ke parë filmin e ri të atij regjisori?\n— ----\n— Atëherë të këshilloj ta shohësh sa më shpejt; ia vlen!\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Po, e pashë dy herë me radhë.",
+      "Regjisori është ende shumë i ri.",
+      "Filmat e tij i shoh gjithmonë në kinema.",
+      "Jo ende, kam dëgjuar vetëm komente.",
+      "Po, dhe nuk më pëlqeu aspak."
+     ],
+     "a": 3,
+     "e": "Son replik 'O zaman bir an önce izlemeni tavsiye ederim' der; bu tavsiye, karşıdakinin filmi henüz izlemediğini gösterir: Jo ende 'Henüz değil'. 'Po, e pashë dy herë' ve 'Po, dhe nuk më pëlqeu' filmi izlediğini söyler ve tavsiyeyle çelişir; yönetmenin yaşı soruyu cevaplamaz; 'filmlerini hep sinemada izlerim' bu filmi izleyip izlemediğini söylemez. 'Atëherë' (o zaman) önceki cevaptan çıkan sonucu bildirir.",
+     "l": 1
+    },
+    {
+     "q": "(I) Liqeni i Ohrit është një nga liqenet më të vjetra në Evropë. (II) Ai ndahet midis Shqipërisë dhe Maqedonisë së Veriut. (III) Në ujërat e tij jetojnë shumë lloje që nuk gjenden askund tjetër në botë. (IV) Tirana është kryeqyteti i Shqipërisë që nga viti 1920. (V) Për këtë arsye, liqeni dhe rajoni përreth janë nën mbrojtjen e UNESCO-s.\n\nParçada anlam bütünlüğünü bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragrafın konusu Ohri Gölü'dür: yaşı, iki ülke arasındaki konumu, endemik türleri ve bu nedenle UNESCO koruması altında olması. (IV) numaralı cümle Tiran'ın başkent oluşunu anlatır; 'Shqipëri' kelimesini taşısa da konudan tamamen kopar. Ayrıca (V)'teki 'Për këtë arsye' (bu nedenle) doğrudan (III)'teki endemik türlere bağlanır; (IV) bu bağı keser. Ortak kelime değil, ortak konu belirleyicidir.",
+     "l": 1
+    },
+    {
+     "q": "(I) Mësimi në distancë është përhapur shumë gjatë viteve të fundit. (II) Ai u jep studentëve mundësinë t'i ndjekin leksionet nga çdo vend. (III) Megjithatë, jo të gjithë kanë internet të shpejtë ose pajisje të përshtatshme. (IV) Kompjuterët e parë zinin dhoma të tëra dhe peshonin disa tonë. (V) Prandaj ekspertët theksojnë se pabarazia digjitale duhet trajtuar me përparësi.\n\nParçada anlam bütünlüğünü bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragraf uzaktan eğitimin yaygınlaşmasını, sağladığı olanağı, ardından eşitsizlik sorununu ve uzmanların önerisini anlatır. (IV) numaralı cümle ilk bilgisayarların büyüklüğünden söz eder; teknoloji alanına ait olsa da tarihsel ve konu dışı bir bilgidir. (V)'teki 'Prandaj' (bu yüzden) mantıksal olarak (III)'teki internet ve cihaz eksikliğine bağlanır; araya giren (IV) bu bağı koparır. Bağlaçların hangi cümleye dayandığını kontrol edin.",
+     "l": 2
+    },
+    {
+     "q": "(I) Dieta mesdhetare bazohet kryesisht te perimet, frutat, drithërat dhe vaji i ullirit. (II) Disa studime e lidhin atë me një rrezik më të ulët të sëmundjeve të zemrës. (III) Ulliri kultivohet në Shqipëri që në lashtësi dhe disa pemë kanë qindra vjet. (IV) Studiuesit besojnë se efekti vjen nga kombinimi i ushqimeve, jo nga një produkt i vetëm. (V) Kjo do të thotë se një suplement nuk mund ta zëvendësojë një mënyrë të shëndetshme të ushqyeri.\n\nParçada anlam bütünlüğünü bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Paragrafın konusu Akdeniz diyetinin sağlık etkisidir: bileşenleri, kalp hastalıklarıyla ilişkisi, etkinin besinlerin birleşiminden gelmesi ve takviyelerin bu diyetin yerini tutamaması. (III) numaralı cümle Arnavutluk'ta zeytin yetiştiriciliğinin tarihini anlatır; (I)'deki 'vaji i ullirit' ile ortak kelime taşıdığı için tuzaktır ama sağlık etkisi konusuna katkı yapmaz. (IV)'teki 'efekti' (etki) doğrudan (II)'ye bağlanır.",
+     "l": 3
+    },
+    {
+     "q": "(I) Shumë zogj udhëtojnë mijëra kilometra çdo vjeshtë drejt vendeve më të ngrohta. (II) Gjatë rrugës ata orientohen me ndihmën e diellit, të yjeve dhe të fushës magnetike të Tokës. (III) Lagunat bregdetare janë pika të rëndësishme pushimi për shumë prej tyre. (IV) Zogjtë e shtëpisë, si papagajtë, kanë nevojë për një dietë të larmishme. (V) Prandaj ndotja e këtyre lagunave kërcënon jo vetëm zogjtë vendas, por edhe ata shtegtarë.\n\nParçada anlam bütünlüğünü bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragraf göçmen kuşların yolculuğunu, yön bulma yollarını, kıyı lagünlerinin dinlenme noktası olarak önemini ve bu lagünlerin kirlenmesinin yarattığı tehlikeyi anlatır. (IV) numaralı cümle evde beslenen papağanların beslenmesinden söz eder; 'zogj' kelimesini taşısa da göç konusunun dışındadır. (V)'teki 'këtyre lagunave' (bu lagünlerin) (III)'e gönderme yapar; (IV) bu iki cümle arasındaki bağı koparır.",
+     "l": 2
+    },
+    {
+     "q": "(I) Përkthimi automatik ka bërë përparim të madh falë inteligjencës artificiale. (II) Sot programet mund të përkthejnë tekste të thjeshta me saktësi mjaft të lartë. (III) Megjithatë, ato ende hasin vështirësi me shprehjet idiomatike dhe me kontekstin kulturor. (IV) Për këtë arsye, në tekstet ligjore dhe letrare roli i përkthyesit njerëzor mbetet i domosdoshëm. (V) Shumë njerëz mësojnë gjuhë të huaja për të udhëtuar më lehtë.\n\nParçada anlam bütünlüğünü bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Paragraf otomatik çevirinin ilerlemesini, sınırlılıklarını ve bu yüzden insan çevirmenin hukuki ve edebî metinlerde vazgeçilmez kaldığını anlatır; (IV) mantıksal bir sonuçla paragrafı kapatır. (V) numaralı cümle insanların seyahat için yabancı dil öğrenmesinden söz eder; dil konusuna yakın görünse de çeviri teknolojisi tartışmasına katkı yapmaz. Bozan cümle sonda da olabilir; sonuç cümlesinden sonra gelen yeni konuya dikkat edin.",
+     "l": 2
+    },
+    {
+     "q": "Në shumë qytete, numri i biçikletave të përbashkëta është rritur ndjeshëm. ---- Si pasojë, bashkitë po ndërtojnë korsi të veçanta dhe parkime të sigurta për biçikleta.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Prandaj bashkitë po i mbyllin korsitë e biçikletave.",
+      "Biçikleta u shpik në shekullin e nëntëmbëdhjetë.",
+      "Megjithatë, askush në këto qytete nuk dëshiron të përdorë biçikleta sot.",
+      "Makinat elektrike janë gjithashtu shumë të kërkuara.",
+      "Gjithnjë e më shumë banorë i përdorin ato për të shkuar në punë."
+     ],
+     "a": 4,
+     "e": "Boşluktan sonraki 'Si pasojë' (sonuç olarak) belediyelerin bisiklet yolu yapmasının bir nedene dayandığını gösterir; bu neden, bisikletlerin işe gitmek için giderek daha çok kullanılmasıdır. 'ato' zamiri de önceki cümledeki bisikletlere gönderme yapar. Bisikletin icadı ve elektrikli arabalar konu dışıdır; 'askush ... nuk dëshiron' ve 'po i mbyllin korsitë' sonraki cümlenin sonucuyla çelişir. Boşluğun öncesi ile sonrası arasında köprü kuran cümleyi seçin.",
+     "l": 1
+    },
+    {
+     "q": "---- Ajo mund t'i përmirësojë diagnozat dhe t'i ulë kostot. Nga ana tjetër, ekzistojnë shqetësime serioze për privatësinë e të dhënave të pacientëve.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Inteligjenca artificiale nuk ka ende asnjë përdorim praktik në mjekësinë moderne.",
+      "Privatësia e të dhënave është një e drejtë themelore.",
+      "Shumë spitale nuk kanë mjaftueshëm mjekë.",
+      "Pacientët preferojnë të flasin drejtpërdrejt me mjekun.",
+      "Nga njëra anë, inteligjenca artificiale ofron përfitime të dukshme në mjekësi."
+     ],
+     "a": 4,
+     "e": "Paragrafın sonundaki 'Nga ana tjetër' (öte yandan), başta 'Nga njëra anë' (bir yandan) ile açılan bir karşılaştırma olduğunu gösterir. Ayrıca ikinci cümledeki dişil zamir 'Ajo' (o), dişil bir ismi (inteligjenca) gerektirir. 'asnjë përdorim' ifadesi sonraki faydalarla çelişir; doktor eksikliği ve hasta tercihi konuyu kaydırır; 'Privatësia' cümlesi ikinci yarının konusunu öne alır ve 'Ajo'nun teşhisleri iyileştirmesi anlamsız olur.",
+     "l": 3
+    },
+    {
+     "q": "Qeveria vendosi t'i ndalojë qeset plastike në supermarkete. Fillimisht shumë klientë u ankuan. ---- Sot, shumica e blerësve vijnë me çantat e tyre prej pëlhure.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Supermarketet e para u hapën në Amerikë.",
+      "Për këtë arsye ankesat u shtuan çdo vit.",
+      "Qeset plastike prodhohen kryesisht nga nafta.",
+      "Megjithatë, me kalimin e kohës ata u mësuan me rregullin e ri.",
+      "Prandaj qeveria e anuloi menjëherë vendimin pas protestave të tyre."
+     ],
+     "a": 3,
+     "e": "Paragrafta önce şikâyetler (Fillimisht 'başlangıçta'), sonra bugünkü olumlu durum (Sot 'bugün') vardır; boşluk bu değişimi açıklamalıdır: zamanla müşteriler yeni kurala alıştı. 'Megjithatë' (yine de) ve 'me kalimin e kohës' (zamanla) geçişi sağlar. Kararın iptal edilmesi ve şikâyetlerin artması bugünkü duruma ters düşer; plastiğin hammaddesi ve süpermarketlerin tarihi konu dışıdır. Zaman belirteçleri paragrafın akışını ele verir.",
+     "l": 2
+    },
+    {
+     "q": "Shumë njerëz besojnë se kujtesa funksionon si një kamerë që regjistron gjithçka me saktësi. ---- Çdo herë që kujtojmë një ngjarje, truri e rindërton atë dhe mund të shtojë detaje që nuk kanë ndodhur kurrë.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Shumë njerëz harrojnë shpesh emrat e të njohurve.",
+      "Në realitet, kujtimet tona janë shumë më pak të besueshme.",
+      "Kamerat moderne regjistrojnë me cilësi shumë të lartë.",
+      "Prandaj kujtimet tona janë gjithmonë të sakta.",
+      "Për shembull, kamerat përdoren në gjykata si provë."
+     ],
+     "a": 1,
+     "e": "İlk cümle yaygın bir inancı aktarır (hafıza bir kamera gibidir); son cümle ise bu inancı çürüten bilimsel bilgiyi verir. Aradaki köprü inancın yanlış olduğunu söylemelidir: Në realitet 'Gerçekte' anılarımız çok daha az güvenilirdir. 'Prandaj ... gjithmonë të sakta' son cümleyle çelişir; kameraların kalitesi ve mahkemede kullanımı benzetmeyi konu yapar; isim unutma ise başka bir hafıza sorunudur. 'Shumë njerëz besojnë' kalıbından sonra çoğu zaman bir düzeltme gelir.",
+     "l": 3
+    },
+    {
+     "q": "Dje në kryeqytet u zhvillua maratona vjetore. ---- Fituesi theu rekordin e garës, ndërsa mijëra qytetarë i brohoritën vrapuesit përgjatë rrugëve.\n\nBoş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Shumë njerëz preferojnë notin në vend të vrapimit.",
+      "Maratona u anulua për shkak të motit të keq.",
+      "Vrapues nga shumë vende të botës morën pjesë në garë.",
+      "Askush nuk arriti ta përfundonte garën.",
+      "Vrapimi është shumë i dobishëm për zemrën."
+     ],
+     "a": 2,
+     "e": "Paragraf dünkü maratonu haber diliyle anlatır: yapıldığı, katılımcılar, kazanan ve seyirciler. Boşluğa olayı sürdüren bir haber cümlesi gelmelidir: dünyanın birçok ülkesinden koşucular yarışa katıldı. 'u anulua' (iptal edildi) ve 'askush nuk arriti ta përfundonte' (kimse bitiremedi) kazananın rekor kırmasıyla çelişir; koşunun kalbe yararı ve yüzme tercihi genel bilgilerdir, haber akışını bozar.",
+     "l": 1
+    },
+    {
+     "q": "Në dekadat e fundit, një numër i madh shqiptarësh janë vendosur jashtë vendit, sidomos në Itali, Greqi, Gjermani dhe Zvicër. Fëmijët e tyre, të lindur ose të rritur në mërgim, shpesh e flasin shqipen vetëm në familje dhe me një fjalor të kufizuar. Për të penguar humbjen e gjuhës, mësues vullnetarë kanë hapur shkolla plotësuese, ku mësimi zhvillohet zakonisht në fundjavë. Në këto shkolla fëmijët mësojnë të lexojnë e të shkruajnë shqip, por njihen edhe me historinë, këngët dhe traditat e vendit të prindërve. Megjithatë, mësuesit përballen me vështirësi të shumta: mungesën e teksteve të përshtatshme, nivelet shumë të ndryshme të nxënësve brenda së njëjtës klasë dhe, jo rrallë, mungesën e motivimit, sepse fëmijët e shohin shqipen si një detyrë shtesë. Studiuesit theksojnë se roli i familjes mbetet vendimtar: aty ku prindërit flasin shqip në shtëpi dhe lexojnë me fëmijët, rezultatet janë dukshëm më të mira.\n\nMetne göre tamamlayıcı okullarda dersler genellikle ----.",
+     "o": [
+      "hafta sonlarında yapılmaktadır",
+      "Arnavutluk'taki okullarda yapılmaktadır",
+      "internet üzerinden yapılmaktadır",
+      "yalnızca yaz tatilinde yapılmaktadır",
+      "her akşam yapılmaktadır"
+     ],
+     "a": 0,
+     "e": "Metinde 'ku mësimi zhvillohet zakonisht në fundjavë' denir: dersler genellikle hafta sonu yapılır. 'zakonisht' (genellikle) soru kökündeki 'genellikle' ile örtüşür. Her akşam, yaz tatili ve internet üzerinden ders metinde geçmez; Arnavutluk'taki okullar ise metnin konusuyla çelişir, çünkü bu okullar yurt dışındaki çocuklar için açılmıştır. Ayrıntı sorularında anahtar kelimeyi (mësimi zhvillohet) metinde bulun.",
+     "l": 1
+    },
+    {
+     "q": "Në dekadat e fundit, një numër i madh shqiptarësh janë vendosur jashtë vendit, sidomos në Itali, Greqi, Gjermani dhe Zvicër. Fëmijët e tyre, të lindur ose të rritur në mërgim, shpesh e flasin shqipen vetëm në familje dhe me një fjalor të kufizuar. Për të penguar humbjen e gjuhës, mësues vullnetarë kanë hapur shkolla plotësuese, ku mësimi zhvillohet zakonisht në fundjavë. Në këto shkolla fëmijët mësojnë të lexojnë e të shkruajnë shqip, por njihen edhe me historinë, këngët dhe traditat e vendit të prindërve. Megjithatë, mësuesit përballen me vështirësi të shumta: mungesën e teksteve të përshtatshme, nivelet shumë të ndryshme të nxënësve brenda së njëjtës klasë dhe, jo rrallë, mungesën e motivimit, sepse fëmijët e shohin shqipen si një detyrë shtesë. Studiuesit theksojnë se roli i familjes mbetet vendimtar: aty ku prindërit flasin shqip në shtëpi dhe lexojnë me fëmijët, rezultatet janë dukshëm më të mira.\n\nMetne göre çocukların Arnavutçayı zaman zaman isteksizce öğrenmesinin nedeni nedir?",
+     "o": [
+      "Öğretmenlerin gönüllü olarak çalışması",
+      "Derslerde yalnızca tarih anlatılması",
+      "Arnavutçanın çok zor bir dil olması",
+      "Ailelerin evde Arnavutçayı yasaklaması",
+      "Dili fazladan bir yük olarak görmeleri"
+     ],
+     "a": 4,
+     "e": "Metinde motivasyon eksikliğinin nedeni açıkça verilir: 'sepse fëmijët e shohin shqipen si një detyrë shtesë' (çünkü çocuklar Arnavutçayı ek bir ödev olarak görürler). Öğretmenlerin gönüllü olması metinde geçer ama isteksizliğin nedeni olarak sunulmaz; dilin zorluğu söylenmez; ailelerin yasaklaması metinle çelişir; derslerde okuma-yazma da öğretildiği için 'yalnızca tarih' yanlıştır. 'sepse' sonrasındaki ifade neden sorularının anahtarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Në dekadat e fundit, një numër i madh shqiptarësh janë vendosur jashtë vendit, sidomos në Itali, Greqi, Gjermani dhe Zvicër. Fëmijët e tyre, të lindur ose të rritur në mërgim, shpesh e flasin shqipen vetëm në familje dhe me një fjalor të kufizuar. Për të penguar humbjen e gjuhës, mësues vullnetarë kanë hapur shkolla plotësuese, ku mësimi zhvillohet zakonisht në fundjavë. Në këto shkolla fëmijët mësojnë të lexojnë e të shkruajnë shqip, por njihen edhe me historinë, këngët dhe traditat e vendit të prindërve. Megjithatë, mësuesit përballen me vështirësi të shumta: mungesën e teksteve të përshtatshme, nivelet shumë të ndryshme të nxënësve brenda së njëjtës klasë dhe, jo rrallë, mungesën e motivimit, sepse fëmijët e shohin shqipen si një detyrë shtesë. Studiuesit theksojnë se roli i familjes mbetet vendimtar: aty ku prindërit flasin shqip në shtëpi dhe lexojnë me fëmijët, rezultatet janë dukshëm më të mira.\n\nMetne göre aşağıdakilerden hangisi tamamlayıcı okullarda öğretilenler arasındadır?",
+     "o": [
+      "Ailenin ülkesine ait şarkılar ve gelenekler",
+      "Bilgisayar programlama",
+      "Ailelerin yaşadığı ülkenin resmî dili ve edebiyatı",
+      "Matematik ve fen bilgisi",
+      "İtalyanca ve Yunanca"
+     ],
+     "a": 0,
+     "e": "Metinde 'njihen edhe me historinë, këngët dhe traditat e vendit të prindërve' denir: çocuklar ana babalarının ülkesinin tarihini, şarkılarını ve geleneklerini de tanır. Yaşanan ülkenin dili, matematik, programlama ve İtalyanca-Yunanca metinde ders konusu olarak geçmez; İtalya ve Yunanistan yalnızca göç edilen ülkeler olarak anılır. Metinde geçen bir ülke adının seçenekte farklı bir bağlamda kullanılması tipik bir çeldiricidir.",
+     "l": 1
+    },
+    {
+     "q": "Në dekadat e fundit, një numër i madh shqiptarësh janë vendosur jashtë vendit, sidomos në Itali, Greqi, Gjermani dhe Zvicër. Fëmijët e tyre, të lindur ose të rritur në mërgim, shpesh e flasin shqipen vetëm në familje dhe me një fjalor të kufizuar. Për të penguar humbjen e gjuhës, mësues vullnetarë kanë hapur shkolla plotësuese, ku mësimi zhvillohet zakonisht në fundjavë. Në këto shkolla fëmijët mësojnë të lexojnë e të shkruajnë shqip, por njihen edhe me historinë, këngët dhe traditat e vendit të prindërve. Megjithatë, mësuesit përballen me vështirësi të shumta: mungesën e teksteve të përshtatshme, nivelet shumë të ndryshme të nxënësve brenda së njëjtës klasë dhe, jo rrallë, mungesën e motivimit, sepse fëmijët e shohin shqipen si një detyrë shtesë. Studiuesit theksojnë se roli i familjes mbetet vendimtar: aty ku prindërit flasin shqip në shtëpi dhe lexojnë me fëmijët, rezultatet janë dukshëm më të mira.\n\nParçadan aşağıdakilerden hangisi çıkarılabilir?",
+     "o": [
+      "Ailenin evde dili kullanması okulun çabasını önemli ölçüde destekler.",
+      "Yurt dışına göç eden Arnavutların büyük çoğunluğu Almanya'ya yerleşmiştir.",
+      "Öğretmenler bu okullarda maaşlı devlet memuru olarak çalışır.",
+      "Yurt dışında doğan çocukların hiçbiri Arnavutça konuşamaz.",
+      "Tamamlayıcı okullar dil kaybını tek başına tamamen önler."
+     ],
+     "a": 0,
+     "e": "Son cümle, ana babanın evde Arnavutça konuştuğu ve çocuklarla okuduğu yerlerde sonuçların belirgin biçimde daha iyi olduğunu söyler; bu da ailenin okulun çabasını desteklediği çıkarımını doğrular. 'tek başına tamamen önler' ailenin rolünü yok sayar; 'hiçbiri konuşamaz' aşırı genellemedir, metin ailede konuştuklarını söyler; Almanya'nın çoğunluk olduğu metinde yoktur; 'vullnetarë' (gönüllü) maaşlı memurlukla çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Në dekadat e fundit, një numër i madh shqiptarësh janë vendosur jashtë vendit, sidomos në Itali, Greqi, Gjermani dhe Zvicër. Fëmijët e tyre, të lindur ose të rritur në mërgim, shpesh e flasin shqipen vetëm në familje dhe me një fjalor të kufizuar. Për të penguar humbjen e gjuhës, mësues vullnetarë kanë hapur shkolla plotësuese, ku mësimi zhvillohet zakonisht në fundjavë. Në këto shkolla fëmijët mësojnë të lexojnë e të shkruajnë shqip, por njihen edhe me historinë, këngët dhe traditat e vendit të prindërve. Megjithatë, mësuesit përballen me vështirësi të shumta: mungesën e teksteve të përshtatshme, nivelet shumë të ndryshme të nxënësve brenda së njëjtës klasë dhe, jo rrallë, mungesën e motivimit, sepse fëmijët e shohin shqipen si një detyrë shtesë. Studiuesit theksojnë se roli i familjes mbetet vendimtar: aty ku prindërit flasin shqip në shtëpi dhe lexojnë me fëmijët, rezultatet janë dukshëm më të mira.\n\nMetinde geçen 'vendimtar' kelimesine anlamca en yakın kelime hangisidir?",
+     "o": [
+      "i përkohshëm",
+      "i dyshimtë",
+      "përcaktues",
+      "i parëndësishëm",
+      "i rrallë"
+     ],
+     "a": 2,
+     "e": "'vendimtar' 'vendim' (karar) kökünden gelir ve 'belirleyici, kesin rol oynayan' anlamındadır; metinde ailenin rolünün sonucu belirlediği vurgulanır. En yakın karşılığı 'përcaktues'tir (belirleyici). 'i parëndësishëm' (önemsiz) tam zıt anlamdadır; 'i përkohshëm' (geçici), 'i dyshimtë' (şüpheli) ve 'i rrallë' (nadir) cümlenin devamındaki 'rezultatet janë dukshëm më të mira' bilgisiyle uyuşmaz. Bilinmeyen kelimeyi kökünden ve bağlamdan çözün.",
+     "l": 3
+    },
+    {
+     "q": "Në dekadat e fundit, një numër i madh shqiptarësh janë vendosur jashtë vendit, sidomos në Itali, Greqi, Gjermani dhe Zvicër. Fëmijët e tyre, të lindur ose të rritur në mërgim, shpesh e flasin shqipen vetëm në familje dhe me një fjalor të kufizuar. Për të penguar humbjen e gjuhës, mësues vullnetarë kanë hapur shkolla plotësuese, ku mësimi zhvillohet zakonisht në fundjavë. Në këto shkolla fëmijët mësojnë të lexojnë e të shkruajnë shqip, por njihen edhe me historinë, këngët dhe traditat e vendit të prindërve. Megjithatë, mësuesit përballen me vështirësi të shumta: mungesën e teksteve të përshtatshme, nivelet shumë të ndryshme të nxënësve brenda së njëjtës klasë dhe, jo rrallë, mungesën e motivimit, sepse fëmijët e shohin shqipen si një detyrë shtesë. Studiuesit theksojnë se roli i familjes mbetet vendimtar: aty ku prindërit flasin shqip në shtëpi dhe lexojnë me fëmijët, rezultatet janë dukshëm më të mira.\n\nParçanın ana konusu aşağıdakilerden hangisidir?",
+     "o": [
+      "Gönüllü öğretmenlerin eğitim düzeyleri",
+      "Yurt dışındaki Arnavut çocukların dilini koruma çabaları",
+      "İtalya'daki okul sisteminin özellikleri",
+      "Arnavutçanın lehçeleri arasındaki farklar",
+      "Arnavutların son on yıllarda yurt dışına göç etmesinin ekonomik nedenleri"
+     ],
+     "a": 1,
+     "e": "Metin göçü kısaca tanıttıktan sonra çocukların dil kaybını, bunu önlemek için açılan tamamlayıcı okulları, öğretmenlerin güçlüklerini ve ailenin rolünü anlatır; tüm bu bilgiler dili koruma çabası etrafında toplanır. Göçün ekonomik nedenleri, lehçe farkları, İtalya'nın okul sistemi ve öğretmenlerin eğitim düzeyi metinde ele alınmaz. Ana fikir sorularında her paragraf cümlesinin hizmet ettiği ortak konuyu bulun.",
+     "l": 2
+    },
+    {
+     "q": "Qytetet janë zakonisht disa gradë më të ngrohta se zonat rurale përreth. Ky fenomen, i njohur si 'ishulli urban i nxehtësisë', shkaktohet kryesisht nga betoni dhe asfalti, të cilët thithin nxehtësinë gjatë ditës dhe e lëshojnë atë natën. Mungesa e gjelbërimit e përkeqëson situatën, pasi pemët jo vetëm krijojnë hije, por edhe e freskojnë ajrin përmes avullimit të ujit nga gjethet. Pasojat nuk janë vetëm të pakëndshme: gjatë valëve të të nxehtit rritet numri i shtrimeve në spital, veçanërisht te të moshuarit. Disa qytete kanë filluar të mbjellin pemë përgjatë rrugëve dhe të lyejnë çatitë me ngjyra të çelëta, të cilat reflektojnë rrezet e diellit. Specialistët pranojnë se këto masa nuk e zgjidhin plotësisht problemin, por theksojnë se kostoja e tyre është shumë më e ulët se ajo e mosveprimit.\n\nMetne göre kentsel ısı adası olgusunun başlıca nedeni ----.",
+     "o": [
+      "yaprakların suyu buharlaştırmasıdır",
+      "betonun ve asfaltın gündüz ısıyı emip gece salmasıdır",
+      "şehirlerdeki yaşlı nüfusun artmasıdır",
+      "kırsal alanlarda ve şehir çevresinde ağaçların hızla azalmasıdır",
+      "çatıların açık renge boyanmasıdır"
+     ],
+     "a": 1,
+     "e": "Metinde olgunun 'shkaktohet kryesisht nga betoni dhe asfalti' (esas olarak beton ve asfalttan kaynaklanır) olduğu, bunların gündüz ısıyı emip gece saldığı söylenir. Kırsal ağaçlar metinde geçmez; yaşlılar olgunun nedeni değil, etkilenen gruptur; açık renkli çatılar ve yaprakların buharlaştırması ise sorunu azaltan unsurlardır. 'kryesisht' (esas olarak) neden sorularında anahtar kelimedir; çözümleri nedenlerle karıştırmayın.",
+     "l": 1
+    },
+    {
+     "q": "Qytetet janë zakonisht disa gradë më të ngrohta se zonat rurale përreth. Ky fenomen, i njohur si 'ishulli urban i nxehtësisë', shkaktohet kryesisht nga betoni dhe asfalti, të cilët thithin nxehtësinë gjatë ditës dhe e lëshojnë atë natën. Mungesa e gjelbërimit e përkeqëson situatën, pasi pemët jo vetëm krijojnë hije, por edhe e freskojnë ajrin përmes avullimit të ujit nga gjethet. Pasojat nuk janë vetëm të pakëndshme: gjatë valëve të të nxehtit rritet numri i shtrimeve në spital, veçanërisht te të moshuarit. Disa qytete kanë filluar të mbjellin pemë përgjatë rrugëve dhe të lyejnë çatitë me ngjyra të çelëta, të cilat reflektojnë rrezet e diellit. Specialistët pranojnë se këto masa nuk e zgjidhin plotësisht problemin, por theksojnë se kostoja e tyre është shumë më e ulët se ajo e mosveprimit.\n\nMetne göre ağaçlar havayı nasıl serinletir?",
+     "o": [
+      "Geceleri biriken ısıyı emerek",
+      "Asfaltın yerini alarak",
+      "Güneş ışınlarını açık renkli yüzeyleri sayesinde geri yansıtarak",
+      "Rüzgârı tamamen keserek",
+      "Gölge oluşturarak ve yapraklardan su buharlaştırarak"
+     ],
+     "a": 4,
+     "e": "Metinde 'pemët jo vetëm krijojnë hije, por edhe e freskojnë ajrin përmes avullimit të ujit nga gjethet' denir: ağaçlar hem gölge yapar hem de yapraklardan suyun buharlaşmasıyla havayı serinletir. 'jo vetëm ... por edhe' kalıbı iki yolu birlikte verir. Işınları yansıtmak açık renkli çatılara aittir; ısıyı emmek betona ve asfalta aittir; rüzgâr ve asfalt bilgisi metinde yoktur. Özelliği doğru öğeye bağlayın.",
+     "l": 1
+    },
+    {
+     "q": "Qytetet janë zakonisht disa gradë më të ngrohta se zonat rurale përreth. Ky fenomen, i njohur si 'ishulli urban i nxehtësisë', shkaktohet kryesisht nga betoni dhe asfalti, të cilët thithin nxehtësinë gjatë ditës dhe e lëshojnë atë natën. Mungesa e gjelbërimit e përkeqëson situatën, pasi pemët jo vetëm krijojnë hije, por edhe e freskojnë ajrin përmes avullimit të ujit nga gjethet. Pasojat nuk janë vetëm të pakëndshme: gjatë valëve të të nxehtit rritet numri i shtrimeve në spital, veçanërisht te të moshuarit. Disa qytete kanë filluar të mbjellin pemë përgjatë rrugëve dhe të lyejnë çatitë me ngjyra të çelëta, të cilat reflektojnë rrezet e diellit. Specialistët pranojnë se këto masa nuk e zgjidhin plotësisht problemin, por theksojnë se kostoja e tyre është shumë më e ulët se ajo e mosveprimit.\n\nMetne göre sıcak hava dalgaları sırasında hastaneye yatışlar ----.",
+     "o": [
+      "yalnızca kırsal bölgelerde artmaktadır",
+      "özellikle yaşlılar arasında artmaktadır",
+      "hiç değişmeden kalmaktadır",
+      "çoğunlukla gece saatlerinde görülmektedir",
+      "çocuklar arasında azalmaktadır"
+     ],
+     "a": 1,
+     "e": "Metinde 'rritet numri i shtrimeve në spital, veçanërisht te të moshuarit' denir: hastaneye yatışlar özellikle yaşlılarda artar. 'veçanërisht' (özellikle) soru kökündeki vurguyu karşılar. 'yalnızca kırsal' hem aşırı genelleme yapar hem de metnin kentsel konusuyla çelişir; çocuklar ve gece saatleri metinde anılmaz; 'değişmeden' artış bilgisini inkâr eder. Ayrıntı sorularında 'yalnızca' gibi sınırlayıcı sözcüklere şüpheyle bakın.",
+     "l": 2
+    },
+    {
+     "q": "Qytetet janë zakonisht disa gradë më të ngrohta se zonat rurale përreth. Ky fenomen, i njohur si 'ishulli urban i nxehtësisë', shkaktohet kryesisht nga betoni dhe asfalti, të cilët thithin nxehtësinë gjatë ditës dhe e lëshojnë atë natën. Mungesa e gjelbërimit e përkeqëson situatën, pasi pemët jo vetëm krijojnë hije, por edhe e freskojnë ajrin përmes avullimit të ujit nga gjethet. Pasojat nuk janë vetëm të pakëndshme: gjatë valëve të të nxehtit rritet numri i shtrimeve në spital, veçanërisht te të moshuarit. Disa qytete kanë filluar të mbjellin pemë përgjatë rrugëve dhe të lyejnë çatitë me ngjyra të çelëta, të cilat reflektojnë rrezet e diellit. Specialistët pranojnë se këto masa nuk e zgjidhin plotësisht problemin, por theksojnë se kostoja e tyre është shumë më e ulët se ajo e mosveprimit.\n\nUzmanların sözü edilen önlemlere bakışı en iyi hangisiyle ifade edilir?",
+     "o": [
+      "Yalnızca kırsal alanlarda ve küçük kasabalarda işe yarayabilirler.",
+      "Sorunu kesin olarak ve kalıcı biçimde çözerler.",
+      "Çok pahalı oldukları için uygulanmamaları gerekir.",
+      "Hem etkisiz hem de gereksiz bir masraftır.",
+      "Sorunu tümüyle çözmeseler de hareketsizlikten çok daha ucuzdurlar."
+     ],
+     "a": 4,
+     "e": "Son cümlede uzmanların önlemlerin sorunu tamamen çözmediğini kabul ettiği ('nuk e zgjidhin plotësisht'), ama maliyetlerinin hiçbir şey yapmamanın maliyetinden çok daha düşük olduğunu vurguladığı ('shumë më e ulët se ajo e mosveprimit') söylenir. 'Çok pahalı' maliyet karşılaştırmasını tersine çevirir; 'kesin olarak çözerler' 'plotësisht' olumsuzluğunu yok sayar; kırsal alan konu dışıdır; 'etkisiz ve gereksiz' metnin olumlu tutumuyla çelişir.",
+     "l": 3
+    },
+    {
+     "q": "Qytetet janë zakonisht disa gradë më të ngrohta se zonat rurale përreth. Ky fenomen, i njohur si 'ishulli urban i nxehtësisë', shkaktohet kryesisht nga betoni dhe asfalti, të cilët thithin nxehtësinë gjatë ditës dhe e lëshojnë atë natën. Mungesa e gjelbërimit e përkeqëson situatën, pasi pemët jo vetëm krijojnë hije, por edhe e freskojnë ajrin përmes avullimit të ujit nga gjethet. Pasojat nuk janë vetëm të pakëndshme: gjatë valëve të të nxehtit rritet numri i shtrimeve në spital, veçanërisht te të moshuarit. Disa qytete kanë filluar të mbjellin pemë përgjatë rrugëve dhe të lyejnë çatitë me ngjyra të çelëta, të cilat reflektojnë rrezet e diellit. Specialistët pranojnë se këto masa nuk e zgjidhin plotësisht problemin, por theksojnë se kostoja e tyre është shumë më e ulët se ajo e mosveprimit.\n\nMetinde geçen 'mosveprimit' sözcüğünün Türkçe karşılığı hangisidir?",
+     "o": [
+      "yanlış hareket etmenin",
+      "aşırı tepki vermenin",
+      "harekete geçmemenin",
+      "geç kalmanın",
+      "ağaç dikmenin"
+     ],
+     "a": 2,
+     "e": "'mosveprim' olumsuzluk öneki 'mos-' ile 'veprim' (eylem, hareket) kelimesinden oluşur ve 'eylemsizlik, harekete geçmeme' anlamındadır; '-it' eki ise tamlayan hâlini gösterir: 'kostoja ... e mosveprimit' 'harekete geçmemenin maliyeti'. 'yanlış hareket' ve 'aşırı tepki' olumsuzluğu yanlış yorumlar; 'geç kalmak' ayrı bir kavramdır; 'ağaç dikmek' metindeki önlemlerden biridir. 'mos-' önekli isimler: mosmarrëveshje, mospërfillje.",
+     "l": 2
     }
    ]
   }
