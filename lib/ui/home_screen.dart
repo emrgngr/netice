@@ -1248,11 +1248,11 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
         padding: const EdgeInsets.only(bottom: 12),
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           if (wide)
-            Row(children: [
-              // Uzun çevirilerde (ör. Endonezce) düğmeler küçülür, taşmaz.
+            Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
+              // Uzun çevirilerde (ör. Endonezce) düğmeler küçülür, taşmaz; arama kutusu sağda 300 px kalır.
               Flexible(child: FittedBox(fit: BoxFit.scaleDown, alignment: AlignmentDirectional.centerStart, child: toggle)),
               const SizedBox(width: 12),
-              Expanded(child: Align(alignment: AlignmentDirectional.centerEnd, child: SizedBox(width: 300, child: search))),
+              SizedBox(width: 300, child: search),
             ])
           else ...[
             // Dar ekranda uzun çevirilerde düğmeler küçülür, taşmaz.
