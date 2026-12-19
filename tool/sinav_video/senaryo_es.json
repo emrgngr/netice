@@ -3,11 +3,11 @@
  "_ui": {
   "bolum": "SECCIÓN {0}",
   "kapak_alt": "Guía de presentación y uso",
-  "kapak_rozet": "265.000+ PREGUNTAS",
-  "slogan": "Lee. Resuelve. Mira el resultado.",
+  "kapak_rozet": "+265.000 PREGUNTAS",
+  "slogan": "Lee. Resuelve. Mira tu resultado.",
   "maddeler": [
    "Descarga gratis",
-   "No necesitas cuenta",
+   "Sin cuenta",
    "Tus datos en tu dispositivo"
   ],
   "kars_sutunlar": [
@@ -28,8 +28,8 @@
    "id": "k_kanca",
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
-   "manset": "265.000+ PREGUNTAS.\nTODOS LOS EXÁMENES.",
-   "metin": "Más de doscientas sesenta y cinco mil preguntas, más de mil trescientos temas; los exámenes de Turquía y del mundo en una sola app: Netice Sınav.",
+   "manset": "+265.000 PREGUNTAS.\nTODOS LOS EXÁMENES.",
+   "metin": "Más de doscientas sesenta y cinco mil preguntas, más de mil trescientos temas; los exámenes de Turquía y del mundo en una sola aplicación: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -38,7 +38,7 @@
       372,
       570
      ],
-     "kelime": "una sola app",
+     "kelime": "una sola aplicación",
      "yazi": "Todo en uno",
      "kutu_pc": [
       396,
@@ -220,7 +220,7 @@
       540
      ],
      "kelime": "idioma",
-     "yazi": "Dominio de inglés",
+     "yazi": "Dominio del inglés",
      "kutu_pc": [
       241,
       282,
@@ -268,7 +268,7 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Te damos la bienvenida a Netice Sınav. En este video vas a conocer la app de principio a fin, sección por sección. Desde el KPSS, el examen de selección de personal público, hasta el LGS, el examen de ingreso a los liceos, y el YDS, el examen de nivel de lenguas extranjeras, además de los exámenes policiales y militares y los exámenes internacionales de idiomas y de universidad; con más de doscientas sesenta y cinco mil preguntas, todo lo que necesitas para prepararte está en una sola app.",
+     "metin": "Te damos la bienvenida a Netice Sınav. En este video conocerás la aplicación de principio a fin, sección por sección. Desde el KPSS, el examen de selección de personal público, hasta el LGS, el sistema de ingreso a los liceos, desde el YDS, el examen de nivel de lengua extranjera, hasta los exámenes policiales y militares, y los exámenes internacionales de idiomas y de universidad; con más de doscientas sesenta y cinco mil preguntas, todo lo que necesitas para prepararte está en una sola aplicación.",
      "_kaynak": "fbb292d324"
     },
     {
@@ -477,12 +477,12 @@
      "ekran_pc": "pc_78_lgs_dersler",
      "baslik": "Más de 1.300 temas, más de 265.000 preguntas",
      "maddeler": [
-      "158.000+ originales y 108.300+ de fuentes abiertas",
+      "Más de 158.000 originales y más de 108.300 de fuentes abiertas",
       "Docencia: examen de ingreso a la Academia y 25 especialidades",
-      "LGS: Ciencias, Historia de la Revolución, Cultura Religiosa",
-      "23 idiomas en el examen de lenguas"
+      "LGS: Ciencias, Historia de las Reformas, Cultura Religiosa",
+      "23 idiomas en el examen de lengua extranjera"
      ],
-     "metin": "El banco de preguntas superó las doscientas sesenta y cinco mil; además de más de ciento cincuenta y ocho mil preguntas originales, hay más de ciento ocho mil trescientas de fuentes con licencia abierta. Para el LGS llegaron Ciencias, Historia de la Revolución y Cultura Religiosa; para los futuros docentes, el examen de ingreso a la Academia del Ministerio de Educación y las veinticinco especialidades del examen de conocimientos de área docente. En el examen de lenguas extranjeras hay veintitrés idiomas.",
+     "metin": "El banco de preguntas superó las doscientas sesenta y cinco mil; además de más de ciento cincuenta y ocho mil preguntas originales, hay más de ciento ocho mil trescientas de fuentes con licencia abierta. Para el LGS llegaron Ciencias, Historia de las Reformas y Cultura Religiosa; para los futuros docentes, el examen de ingreso a la Academia del Ministerio de Educación y las veinticinco especialidades del examen de conocimientos de área docente. En el examen de lengua extranjera hay veintitrés idiomas.",
      "isaretler": [
       {
        "kutu": [
@@ -556,7 +556,7 @@
      "tur": "ekran",
      "ekran": "tel_80_konu_anlatimi",
      "ekran_pc": "pc_80_konu_anlatimi",
-     "baslik": "Explicación detallada de temas",
+     "baslik": "Explicación detallada de cada tema",
      "maddeler": [
       "Explicación académica pero sencilla en los 1.310 temas",
       "Muchos ejemplos resueltos y distintos tipos de preguntas",
@@ -1018,13 +1018,13 @@
      "id": "d_rozet",
      "tur": "ekran",
      "ekran": "tel_09_profil_rozetler",
-     "baslik": "Motívate con insignias",
+     "baslik": "Motivación con insignias",
      "maddeler": [
       "Insignias de racha, preguntas y tiempo",
       "Tu racha más larga y tu estudio total",
       "Perfil sin cuenta"
      ],
-     "metin": "En el perfil ves tu racha, tu racha más larga, la cantidad de preguntas que resolviste y tu tiempo total de estudio. A medida que estudias se desbloquean nuevas insignias, y cada insignia te lleva a la siguiente.",
+     "metin": "En el perfil ves tu racha, tu racha más larga, la cantidad de preguntas que resolviste y tu tiempo total de estudio. A medida que estudias se desbloquean nuevas insignias, y cada una te lleva a la siguiente.",
      "isaretler": [
       {
        "kutu": [
@@ -1049,7 +1049,7 @@
         376,
         752
        ],
-       "kelime": "insignias",
+       "kelime": "nuevas insignias",
        "yazi": "299 insignias",
        "kutu_pc": [
         460,
@@ -1258,7 +1258,7 @@
       "Mevzuat, clases, datos clave, banco de preguntas",
       "Glosario policial con más de 880 términos"
      ],
-     "metin": "En la parte superior del menú ahora hay tres categorías: Exámenes nacionales, Exámenes internacionales y Netice Kolluk. Netice Kolluk reúne en un solo lugar todo lo relacionado con las fuerzas del orden: policía, gendarmería, guardacostas, vigilantes, seguridad privada, personal militar, guardia aduanera y custodia penitenciaria. Elige tu cargo y se arma una ruta de estudio para ti. En la pestaña Mevzuat tienes leyes, reglamentos y directrices con enlace al texto oficial; además, explicaciones de clases, datos clave, un banco de más de treinta y tres mil ochocientas preguntas que sigue creciendo y un glosario con artículos de respaldo, todo lado a lado.",
+     "metin": "En la parte superior del menú ahora hay tres categorías: Exámenes nacionales, Exámenes internacionales y Netice Kolluk. Netice Kolluk reúne en un solo lugar todo lo relacionado con las fuerzas del orden: policía, gendarmería, guardacostas, vigilantes, seguridad privada, personal militar, guardia aduanera y custodios penitenciarios. Elige tu cargo y te saldrá una ruta de estudio a tu medida. En la pestaña Mevzuat, leyes, reglamentos y directivas con enlace al texto oficial; junto a clases, datos clave, un banco de más de treinta y tres mil ochocientas preguntas que sigue creciendo y un glosario con artículos de respaldo.",
      "_kaynak": "a81b640a47"
     },
     {
@@ -1836,7 +1836,7 @@
       "Preguntas de ciudadanía, textos literarios libres de derechos",
       "Fuente y licencia en cada pregunta"
      ],
-     "metin": "Más de ciento cincuenta y ocho mil preguntas son originales, escritas por nosotros. A ellas se sumaron, de fuentes con licencia abierta que permite el uso comercial, problemas de matemáticas, frases de traducción en veinte idiomas, preguntas de ciudadanía estadounidense y textos literarios libres de derechos. Cada pregunta indica su fuente y su licencia.",
+     "metin": "Más de ciento cincuenta y ocho mil preguntas son originales, escritas por nosotros. A ellas se sumaron, de fuentes con licencia abierta que permite uso comercial, problemas de matemáticas, frases de traducción en veinte idiomas, preguntas de ciudadanía estadounidense y textos literarios libres de derechos. Cada pregunta indica su fuente y licencia.",
      "_kaynak": "fe8054d23b"
     }
    ]
