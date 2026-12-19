@@ -6,6 +6,7 @@ import 'package:file_picker/file_picker.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../core/flavor.dart';
 import 'compat.dart';
 
 import 'package:url_launcher/url_launcher.dart';
@@ -154,9 +155,9 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
         builder: (ctx) => AlertDialog(
           icon: const Icon(Icons.check_circle_rounded, color: NColors.emerald, size: 40),
           title: const Text('Reklamlar yayınlandı'),
-          content: const Text(
+          content: Text(
             'Kullanıcılar uygulamayı bir sonraki açışlarında (en geç bir saat içinde) yeni reklamları görür. '
-            'Netice Sınav Pro abonelerine reklam gösterilmez.',
+            '${AppFlavor.name} Pro abonelerine reklam gösterilmez.',
           ),
           actions: [FilledButton(onPressed: () => Navigator.pop(ctx), child: const Text('Tamam'))],
         ),
