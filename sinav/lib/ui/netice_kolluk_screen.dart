@@ -30,6 +30,7 @@ import 'kolluk_duyuru_screen.dart';
 import 'kolluk_kutuphane_screen.dart';
 import 'kolluk_logo.dart';
 import 'kolluk_rehber_screen.dart';
+import 'pdf_export_sheet.dart';
 import 'pro_deger_ui.dart';
 import 'pro_screen.dart';
 import 'question_bank_screen.dart';
@@ -473,6 +474,24 @@ class _AnlatimState extends State<_Anlatim> {
             onSelected: (_) => setState(() => _ders = _ders == s.id ? null : s.id),
           ),
       ]),
+      if ([for (final s in dersler) if (_ders == null || _ders == s.id) ...s.topics.where(uygun)] case final gorunen when gorunen.isNotEmpty)
+        Padding(
+          padding: const EdgeInsets.only(top: 10),
+          child: Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: OutlinedButton.icon(
+              key: const ValueKey('kolluk-anlatim-pdf'),
+              onPressed: () => PdfExport.topics(
+                context,
+                _ders == null ? tr('Kolluk konu anlatımları') : dersKisaAdi(dersler.firstWhere((s) => s.id == _ders)),
+                gorunen,
+                subtitle: words.isEmpty ? '' : _q.trim(),
+              ),
+              icon: const Icon(Icons.picture_as_pdf_outlined),
+              label: Text(tr('Bu konuları PDF al ({0} konu)', [gorunen.length])),
+            ),
+          ),
+        ),
       for (final s in dersler)
         if (_ders == null || _ders == s.id)
           if (s.topics.where(uygun).toList() case final konular when konular.isNotEmpty) ...[
@@ -621,6 +640,13 @@ class _Soru extends StatelessWidget {
           onTap: () => kollukQuiz(context, tr('Sözlük testi'), kollukSozlukTesti(20)),
         ),
         FeatureTile(
+          key: const ValueKey('kolluk-soru-pdf'),
+          icon: Icons.picture_as_pdf_outlined,
+          title: tr('Soruları PDF al'),
+          text: tr('Bölüm seç, soru sayısını belirle; cevap anahtarı ve çözümlerle yazdır, paylaş, indir'),
+          onTap: () => PdfExport.topics(context, tr('Kolluk soru bankası'), [for (final s in [...kollukMevzuat, ...kollukMeslek]) ...s.topics], subtitle: rolAdi(rol.id)),
+        ),
+        FeatureTile(
           icon: Icons.inventory_2_outlined,
           title: tr('Tüm soru bankası'),
           text: tr('Sınavına göre süzgeç, arama ve çözmediklerin'),
@@ -640,10 +666,18 @@ class _Soru extends StatelessWidget {
               title: Text(dersKisaAdi(s), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
               subtitle: Text(tr('{0} konu · {1} soru', [s.topics.length, fmtInt(n)]), style: TextStyle(color: c.sub, fontSize: 12.5)),
               onTap: () => QuestionBankScreen.open(context, subjectId: s.id),
-              trailing: TextButton(
-                onPressed: () => kollukQuiz(context, dersKisaAdi(s), kollukKarma(s.topics, 20)),
-                child: Text(tr('20 soru')),
-              ),
+              trailing: Row(mainAxisSize: MainAxisSize.min, children: [
+                IconButton(
+                  key: ValueKey('kbanka-pdf-${s.id}'),
+                  tooltip: tr('PDF olarak al / paylaş'),
+                  onPressed: () => PdfExport.questions(context, dersKisaAdi(s), [for (final t in s.topics) ...t.questions], subtitle: s.name),
+                  icon: Icon(Icons.picture_as_pdf_outlined, color: c.accInk),
+                ),
+                TextButton(
+                  onPressed: () => kollukQuiz(context, dersKisaAdi(s), kollukKarma(s.topics, 20)),
+                  child: Text(tr('20 soru')),
+                ),
+              ]),
             ),
           ),
     ]);
@@ -838,7 +872,15 @@ class _KollukMaddeKartlariScreenState extends State<KollukMaddeKartlariScreen> {
                 if (words.every(foldSearch('${h.front} ${h.back}').contains)) h,
           ];
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Madde kartları'))),
+      appBar: AppBar(title: Text(tr('Madde kartları')), actions: [
+        PdfButton(
+          onPressed: () => PdfExport.haps(
+            context,
+            words.isEmpty ? tr('Madde kartları') : '${tr('Madde kartları')} · ${_q.trim()}',
+            words.isEmpty ? [for (final (_, m) in konular) ...m] : bulunan,
+          ),
+        ),
+      ]),
       body: PageBody(max: 900, children: [
         Text(
           tr('Her kartın ön yüzünde madde başlığı ve numarası, arka yüzünde resmî metin var. Uzun maddelerin devamı resmî kaynakta.'),

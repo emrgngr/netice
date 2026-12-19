@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../core/content.dart';
+import '../core/lesson.dart';
 import '../core/kolluk_rehber.dart';
 import '../core/mevzuat.dart';
 import '../core/mevzuat_kaynak.dart';
@@ -11,6 +12,7 @@ import '../l10n/l10n.dart';
 import 'app_menu.dart' show QuickAnswerCard;
 import 'hap_screen.dart';
 import 'mevzuat_screen.dart';
+import 'pdf_export_sheet.dart';
 import 'quiz_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
@@ -599,7 +601,9 @@ class KollukRolScreen extends StatelessWidget {
     ];
     final sonraki = hepsi.where((t) => !ProgressScope.of(context).readTopics.contains(t.id)).firstOrNull;
     return Scaffold(
-      appBar: AppBar(title: Text(rolAdi(rol.id))),
+      appBar: AppBar(title: Text(rolAdi(rol.id)), actions: [
+        PdfButton(onPressed: () => PdfExport.topics(context, rolAdi(rol.id), hepsi, subtitle: rolAciklama(rol.id))),
+      ]),
       body: PageBody(max: 900, children: [
         SCard(
           gradient: heroGradient(c),
@@ -650,6 +654,11 @@ class KollukRolScreen extends StatelessWidget {
             icon: const Icon(Icons.medication_outlined),
             label: Text(tr('Hap kartları')),
           ),
+          OutlinedButton.icon(
+            onPressed: () => PdfExport.topics(context, rolAdi(rol.id), hepsi, subtitle: rolAciklama(rol.id)),
+            icon: const Icon(Icons.picture_as_pdf_outlined),
+            label: Text(tr('PDF olarak al / paylaş')),
+          ),
         ]),
         if (rol.sinavlar.isNotEmpty) ...[
           const SizedBox(height: 10),
@@ -683,7 +692,9 @@ class KollukDersScreen extends StatelessWidget {
     final hap = s.topics.fold(0, (a, t) => a + t.haps.length);
     final v = _ilerleme(context, s.topics);
     return Scaffold(
-      appBar: AppBar(title: Text(dersKisaAdi(s))),
+      appBar: AppBar(title: Text(dersKisaAdi(s)), actions: [
+        PdfButton(onPressed: () => PdfExport.topics(context, dersKisaAdi(s), s.topics, subtitle: s.name)),
+      ]),
       body: PageBody(max: 900, children: [
         SCard(
           child: Row(children: [
@@ -711,6 +722,12 @@ class KollukDersScreen extends StatelessWidget {
             icon: const Icon(Icons.medication_outlined),
             label: Text(tr('Hap kartları')),
           ),
+          OutlinedButton.icon(
+            key: const ValueKey('kders-pdf'),
+            onPressed: () => PdfExport.topics(context, dersKisaAdi(s), s.topics, subtitle: s.name),
+            icon: const Icon(Icons.picture_as_pdf_outlined),
+            label: Text(tr('PDF olarak al / paylaş')),
+          ),
         ]),
         const SizedBox(height: 14),
         for (final t in s.topics) KollukKonuKarti(topic: t),
@@ -723,6 +740,17 @@ class KollukDersScreen extends StatelessWidget {
 // Saha kartı
 // ---------------------------------------------------------------------------
 
+/// Saha kartının PDF'i: her bölümün başlığı, konusu, metni ve dayanağı.
+List<LessonBlock> sahaKartiPdf(SahaKarti kart) => [
+      LBox(BoxKind.bilgi, '', [LPara(tr('Kısa bilgi ve dayanak maddesi. Ayrıntı için konunun tamamını, kesin işlem için resmî metni açın.'))], const []),
+      for (final (t, s) in kart.bolumler) ...[
+        LHeading(s.heading, 2),
+        LPara('*${t.title}*'),
+        LPara(s.body),
+        if (t.source?.trim().isNotEmpty ?? false) LBox(BoxKind.dayanak, '', [LPara(t.source!)], const []),
+      ],
+    ];
+
 class SahaKartiScreen extends StatelessWidget {
   final SahaKarti kart;
   const SahaKartiScreen({super.key, required this.kart});
@@ -733,7 +761,9 @@ class SahaKartiScreen extends StatelessWidget {
     final bolumler = kart.bolumler;
     final konular = kart.konular;
     return Scaffold(
-      appBar: AppBar(title: Text(sahaAdi(kart.id))),
+      appBar: AppBar(title: Text(sahaAdi(kart.id)), actions: [
+        PdfButton(onPressed: () => PdfExport.document(context, sahaAdi(kart.id), sahaKartiPdf(kart))),
+      ]),
       body: PageBody(max: 860, children: [
         SCard(
           color: c.emSoft,
@@ -831,7 +861,23 @@ class _KollukSureScreenState extends State<KollukSureScreen> {
       gruplar.putIfAbsent(b.topic, () => []).add(b);
     }
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Süreler ve sayılar'))),
+      appBar: AppBar(title: Text(tr('Süreler ve sayılar')), actions: [
+        PdfButton(
+          onPressed: () {
+            final g = <Topic, List<SureBilgi>>{};
+            for (final b in liste) {
+              g.putIfAbsent(b.topic, () => []).add(b);
+            }
+            PdfExport.document(context, tr('Süreler ve sayılar'), [
+              LPara(tr('Mevzuattaki süre, gün, ay ve yıl geçen bilgiler. Sınavda en çok karıştırılan yerler bunlardır.')),
+              for (final e in g.entries) ...[
+                LHeading(e.key.title, 2),
+                LTable([tr('Konu'), tr('Bilgi')], [for (final b in e.value) [b.baslik.isEmpty ? '•' : '**${b.baslik}**', b.metin]]),
+              ],
+            ]);
+          },
+        ),
+      ]),
       body: PageBody(max: 900, children: [
         Text(tr('Mevzuattaki süre, gün, ay ve yıl geçen bilgiler. Sınavda en çok karıştırılan yerler bunlardır.'), style: TextStyle(color: c.sub, height: 1.4)),
         const SizedBox(height: 10),

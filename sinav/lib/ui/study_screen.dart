@@ -51,7 +51,7 @@ class StudyScreen extends StatelessWidget {
               return PageBody(max: wide ? 1180 : 760, children: [
               const _PodcastBanner(),
               for (final s in subjects) ...[
-                SectionTitle(s.name),
+                SectionTitle(s.name, action: tr('PDF'), onAction: () => PdfExport.topics(context, s.name, s.topics, subtitle: p.exam.name)),
                 if (wide)
                   TileGrid(wide: 3, children: [for (final t in s.topics) _TopicTile(subjectColor: Color(s.color), topicId: t.id)])
                 else

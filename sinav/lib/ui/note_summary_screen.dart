@@ -3,10 +3,12 @@ import 'package:material_ui/material_ui.dart';
 
 import '../ads/compat.dart' show toast;
 import '../core/ai.dart';
+import '../core/lesson.dart';
 import '../core/library.dart';
 import '../core/models.dart';
 import '../l10n/l10n.dart';
 import 'hap_screen.dart';
+import 'pdf_export_sheet.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -123,6 +125,30 @@ Future<void> makeNoteSummary(BuildContext context, LibraryNote note, {bool again
   }
 }
 
+/// Not özetinin PDF'i: bölümler, hap bilgiler, kavramlar, akılda tutma
+/// ipucu ve sorular (sonda cevap anahtarı).
+List<LessonBlock> ozetPdf(NoteSummary s) {
+  const harf = 'ABCDEFGH';
+  final qs = s.questions;
+  return [
+    for (final (h, ps) in s.sections) ...[if (h.isNotEmpty) LHeading(h, 2), LList(ps, false)],
+    if (s.haps.isNotEmpty) ...[LHeading(tr('Hap bilgiler'), 2), LTable([tr('Hap bilgi'), tr('Bilgi')], [for (final (a, b) in s.haps) ['**$a**', b]])],
+    if (s.terms.isNotEmpty) ...[LHeading(tr('Kavramlar'), 2), LTable([tr('Kavram'), tr('Anlamı')], [for (final (a, b) in s.terms) ['**$a**', b]])],
+    if (s.mnemonic.isNotEmpty) LBox(BoxKind.akilda, '', [LPara(s.mnemonic)], const []),
+    if (qs.isNotEmpty) ...[
+      LHeading(tr('Sorular'), 2),
+      for (final (i, (q, opts, _, _)) in qs.indexed) ...[
+        LPara('**${i + 1}.** $q'),
+        LOptions([for (final (k, o) in opts.indexed) if (k < harf.length) (harf[k], o)]),
+      ],
+      LHeading(tr('Cevap anahtarı'), 2),
+      LTable(['#', tr('Doğru cevap'), tr('Çözüm')], [
+        for (final (i, (_, _, a, e)) in qs.indexed) ['${i + 1}', a >= 0 && a < harf.length ? harf[a] : '', e],
+      ]),
+    ],
+  ];
+}
+
 class NoteSummaryScreen extends StatelessWidget {
   final LibraryNote note;
   final NoteSummary summary;
@@ -137,6 +163,7 @@ class NoteSummaryScreen extends StatelessWidget {
       appBar: AppBar(
         title: Text(s.title),
         actions: [
+          PdfButton(onPressed: () => PdfExport.document(context, s.title, ozetPdf(s), subtitle: note.title)),
           IconButton(
             tooltip: tr('Kopyala'),
             icon: const Icon(Icons.copy_rounded),
