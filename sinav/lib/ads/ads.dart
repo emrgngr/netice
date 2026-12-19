@@ -11,6 +11,7 @@ import 'promo_feed.dart';
 
 export 'promo_feed.dart';
 
+import '../core/flavor.dart';
 import '../core/pro.dart';
 
 /// Netice Sınav'ın kendi reklamları (Netice'deki sistemin aynısı, ayrı liste) (reklam ağı yok, kullanıcı izlenmez).
@@ -799,8 +800,11 @@ class AdService extends ChangeNotifier {
   static const owner = 'emrgngr';
   static const repo = 'netice';
   static const branch = 'reklamlar';
-  static const feedPath = 'reklam/sinav_reklamlar.json';
-  static const mediaDir = 'reklam/sinav_medya';
+  /// Her uygulamanın kendi reklam listesi: Netice Sınav `sinav_reklamlar.json`,
+  /// Netice Kolluk `kolluk_reklamlar.json` (birbirinin reklamı ayrı ayrı girilir).
+  static const feedPath = 'reklam/${AppFlavor.feedName}_reklamlar.json';
+  static const mediaDir = 'reklam/${AppFlavor.feedName}_medya';
+  static const _cacheName = '${AppFlavor.feedName}_reklamlar.json';
   static String rawUrl(String path) => 'https://raw.githubusercontent.com/$owner/$repo/$branch/$path';
   static final feedUrl = rawUrl(feedPath);
 
@@ -1123,7 +1127,7 @@ class AdService extends ChangeNotifier {
     try {
       final dir = await _dir();
       await _loadSeen(dir);
-      final cache = File('${dir.path}${Platform.pathSeparator}sinav_reklamlar.json');
+      final cache = File('${dir.path}${Platform.pathSeparator}$_cacheName');
       if (!_loaded && await cache.exists()) {
         try {
           final j = jsonDecode(await cache.readAsString());
@@ -1170,7 +1174,7 @@ class AdService extends ChangeNotifier {
   Future<void> adopt(String json) async {
     try {
       final dir = await _dir();
-      await File('${dir.path}${Platform.pathSeparator}sinav_reklamlar.json').writeAsString(json);
+      await File('${dir.path}${Platform.pathSeparator}$_cacheName').writeAsString(json);
       final j = jsonDecode(json);
       ads = Ad.listFromJson(j);
       settings = AdSettings.fromJson(j is Map ? j['ayarlar'] : null);

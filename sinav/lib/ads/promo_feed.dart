@@ -1,6 +1,6 @@
 // Netice'deki öneri kartı veri modelinin Netice Sınav karşılığı. Liste
 // Reklam yönetimi > Ayarlar > "Öneri kartını düzenle"den girilir ve reklam
-// listesiyle (reklam/sinav_reklamlar.json) birlikte yayınlanır.
+// listesiyle (reklam/<sinav|kolluk>_reklamlar.json) birlikte yayınlanır.
 
 /// Öneri kartındaki bir ürün.
 class PromoItem {

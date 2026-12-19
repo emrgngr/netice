@@ -1,3 +1,4 @@
+import '../core/flavor.dart';
 import 'dart:io';
 import 'dart:typed_data';
 
@@ -304,7 +305,11 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                   children: [
                     Icon(Icons.campaign_rounded, color: adPink),
                     SizedBox(width: 10),
-                    Text('Reklam Yönetimi', style: TextStyle(fontWeight: FontWeight.w900)),
+                    // Her uygulamanın listesi ayrı: başlıkta hangisi olduğu yazar.
+                    Flexible(
+                      child: Text('Reklam Yönetimi · ${AppFlavor.name}',
+                          maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w900)),
+                    ),
                   ],
                 ),
                 actions: [
