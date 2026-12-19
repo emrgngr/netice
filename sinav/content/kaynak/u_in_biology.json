@@ -4,6 +4,666 @@
  "color": "0xFF2E7D32",
  "topics": [
   {
+   "id": "uin_bio_diversity",
+   "title": "Diversity in the Living World and Structural Organisation",
+   "minutes": 10,
+   "kaynak": "NCERT Biology Class 11 (rationalised): The Living World, Biological Classification, Plant Kingdom, Animal Kingdom, Morphology of Flowering Plants, Anatomy of Flowering Plants, Structural Organisation in Animals; NEET-UG syllabus (NMC), Units 'Diversity in Living World' and 'Structural Organisation in Animals and Plants'",
+   "summary": [
+    [
+     "What is living and taxonomy",
+     "Metabolism, cellular organisation and consciousness are defining properties of life; growth and reproduction are not. Taxonomy covers characterisation, identification, nomenclature and classification, while systematics also includes evolutionary relationships. Binomial nomenclature (Linnaeus) uses Latinised, italicised names with a capitalised genus and a small-letter specific epithet."
+    ],
+    [
+     "Hierarchy and taxonomic aids",
+     "Categories rise from species through genus, family, order, class and phylum (division in plants) to kingdom. Herbaria, botanical gardens, museums, zoological parks, keys, floras, manuals, monographs and catalogues help identification. NCERT's model hierarchies are man, housefly, mango and wheat."
+    ],
+    [
+     "Kingdoms and domains",
+     "Linnaeus used two kingdoms; Whittaker (1969) proposed five kingdoms based on cell structure, body organisation, mode of nutrition, reproduction and phylogeny. Carl Woese's three domains (Bacteria, Archaea, Eukarya) are based on rRNA comparisons."
+    ],
+    [
+     "Monera, Protista and Fungi",
+     "Archaebacteria include halophiles, thermoacidophiles and methanogens; cyanobacteria fix nitrogen in heterocysts; Mycoplasma lack a wall. Protists comprise chrysophytes, dinoflagellates, euglenoids, slime moulds and protozoans. Fungi are grouped into Phycomycetes, Ascomycetes, Basidiomycetes and Deuteromycetes."
+    ],
+    [
+     "Viruses, viroids and lichens",
+     "Viruses are acellular nucleoproteins with either DNA or RNA; Ivanowsky, Beijerinck and Stanley shaped early virology. Viroids are free RNA (Diener, 1971); prions are abnormally folded proteins. Lichens unite a phycobiont and a mycobiont and indicate clean air."
+    ],
+    [
+     "Plant kingdom",
+     "Algae divide into green, brown and red classes by pigments, stored food and wall. Bryophytes have a dominant haploid gametophyte; pteridophytes are the first vascular land plants with a dominant sporophyte; gymnosperms have naked ovules and haploid endosperm; angiosperms enclose seeds in fruits and show double fertilisation."
+    ],
+    [
+     "Animal kingdom: basis of classification",
+     "Levels of organisation, symmetry, germ layers, coelom, segmentation and notochord form the basis. Porifera is cellular, Cnidaria and Ctenophora are diploblastic and radial, flatworms are acoelomate, roundworms pseudocoelomate, and annelids onwards are coelomate."
+    ],
+    [
+     "Non-chordates and chordates",
+     "Arthropoda is the largest phylum and Mollusca the second largest. Echinoderms have a water vascular system and no excretory system; hemichordates have a stomochord. Chordates are classified into Urochordata, Cephalochordata and Vertebrata, and vertebrates into Cyclostomata, Chondrichthyes, Osteichthyes, Amphibia, Reptilia, Aves and Mammalia."
+    ],
+    [
+     "Morphology of flowering plants",
+     "Root, stem and leaf show many modifications for storage, support, climbing and protection. Flowers are described by symmetry, ovary position, aestivation, androecium and placentation; Fabaceae, Solanaceae and Liliaceae are described by floral formulae."
+    ],
+    [
+     "Anatomy and animal tissues",
+     "Meristems and permanent tissues build the epidermal, ground and vascular tissue systems; roots have radial, exarch bundles and stems conjoint, endarch ones. Animal tissues are epithelial, connective, muscular and neural; the frog illustrates organ systems of an amphibian."
+    ]
+   ],
+   "mustKnow": [
+    "Defining properties of life: metabolism, cellular organisation and consciousness; growth and reproduction are not defining.",
+    "Housefly: Muscidae - Diptera - Insecta - Arthropoda; wheat: Poaceae - Poales - Monocotyledonae - Angiospermae.",
+    "Whittaker's five kingdoms (1969); Woese's three domains: Bacteria, Archaea, Eukarya.",
+    "Heterocysts fix nitrogen; Mycoplasma lacks a cell wall; methanogens produce methane in the rumen.",
+    "Fungal classes: Phycomycetes (Mucor, Rhizopus, Albugo), Ascomycetes (Penicillium, Aspergillus, Claviceps, Neurospora), Basidiomycetes (Agaricus, Ustilago, Puccinia), Deuteromycetes (Alternaria, Colletotrichum, Trichoderma).",
+    "Agar: Gelidium and Gracilaria (red algae); algin: brown algae; carrageen: red algae; Chlorella: protein supplement.",
+    "Gymnosperm endosperm is haploid (female gametophyte); angiosperm endosperm is triploid.",
+    "Pseudocoelomate: Aschelminthes; acoelomate: Platyhelminthes; radial and diploblastic: Cnidaria and Ctenophora.",
+    "Crocodile has a four-chambered heart; platypus is oviparous; birds have pneumatic bones and an oil gland.",
+    "Placentation: marginal (pea), axile (China rose, tomato, lemon), parietal (mustard, Argemone), free central (Dianthus, Primrose), basal (sunflower, marigold).",
+    "Fabaceae: K(5) C1+2+(2) A(9)+1 G1; Solanaceae: K(5) C(5) A5 G(2); Liliaceae: P(3+3) A3+3 G(3).",
+    "Roots: radial bundles, exarch xylem; dicot stem: conjoint open bundles in a ring; monocot stem: scattered conjoint closed bundles with bundle sheath."
+   ],
+   "haps": [
+    {
+     "f": "Two features of life that are NOT defining?",
+     "b": "Growth and reproduction: non-living things can grow by accumulation, and mules or worker bees do not reproduce.",
+     "hot": true
+    },
+    {
+     "f": "Three domains of life and who proposed them?",
+     "b": "Bacteria, Archaea and Eukarya, proposed by Carl Woese on the basis of rRNA comparisons."
+    },
+    {
+     "f": "Which fungal class lacks asexual spores and sex organs?",
+     "b": "Basidiomycetes: plasmogamy by fusion of somatic cells; basidiospores form exogenously on basidia."
+    },
+    {
+     "f": "Pigments of brown and red algae?",
+     "b": "Brown: chlorophyll a, c and fucoxanthin (laminarin, mannitol). Red: chlorophyll a, d and phycoerythrin (floridean starch)."
+    },
+    {
+     "f": "Notochord in the three chordate subphyla?",
+     "b": "Urochordata: larval tail only. Cephalochordata: head to tail, lifelong. Vertebrata: replaced by vertebral column in adults.",
+     "hot": true
+    },
+    {
+     "f": "Stem modifications to remember?",
+     "b": "Tubers, rhizomes, corms; tendrils of cucumber and grapevine; thorns of Citrus and Bougainvillea; phylloclade of Opuntia; runner, stolon, offset, sucker."
+    },
+    {
+     "f": "Fabaceae floral formula?",
+     "b": "Zygomorphic, bisexual; K(5) C1+2+(2) A(9)+1 G1: papilionaceous corolla, diadelphous stamens, marginal placentation, legume fruit."
+    },
+    {
+     "f": "Exarch versus endarch?",
+     "b": "Exarch (protoxylem towards periphery) in roots; endarch (protoxylem towards centre) in stems."
+    }
+   ],
+   "questions": [
+    {
+     "q": "According to NCERT, which pair of features CANNOT be taken as defining properties of living organisms, because exceptions exist on both sides?",
+     "o": [
+      "Metabolism and cellular organisation",
+      "Consciousness and metabolism",
+      "Cellular organisation and consciousness",
+      "Growth and reproduction",
+      "Metabolism and ability to respond to stimuli"
+     ],
+     "a": 3,
+     "e": "Non-living mountains and sand mounds also 'grow' by accumulation, and mules, sterile worker bees and infertile couples do not reproduce, so growth and reproduction are not defining. Metabolism, cellular organisation and consciousness (sensing and responding to the environment) have no exception and are therefore treated as defining features of life.",
+     "l": 1,
+     "k": "NCERT Biology Class 11, chapter 'The Living World'"
+    },
+    {
+     "q": "Which of the following is NOT a rule of binomial nomenclature?",
+     "o": [
+      "Biological names are in Latin or Latinised and written in italics when printed.",
+      "The first word of the name denotes the genus.",
+      "When handwritten, the generic name and the specific epithet are underlined separately.",
+      "The name of the author appears after the specific epithet, in an abbreviated form.",
+      "The specific epithet starts with a capital letter."
+     ],
+     "a": 4,
+     "e": "The generic name begins with a capital letter, but the specific epithet always starts with a small letter, as in Mangifera indica. The other rules are genuine: Latinised names printed in italics, genus as the first word, separate underlining of both words in handwriting, and an abbreviated author citation such as Linn. at the end.",
+     "l": 1,
+     "k": "NCERT Biology Class 11, chapter 'The Living World'"
+    },
+    {
+     "q": "In the classification of the housefly, Musca domestica, which set correctly gives its family, order and class, in that sequence?",
+     "o": [
+      "Muscidae, Insecta, Diptera",
+      "Muscidae, Diptera, Insecta",
+      "Diptera, Muscidae, Arthropoda",
+      "Muscidae, Diptera, Arthropoda",
+      "Insecta, Diptera, Muscidae"
+     ],
+     "a": 1,
+     "e": "The housefly belongs to family Muscidae, order Diptera (two-winged insects), class Insecta and phylum Arthropoda. Reversing order and class breaks the ascending hierarchy, and Arthropoda is a phylum, not a class. Remember NCERT's three model organisms: man, housefly and wheat, each traced from species up to phylum or division.",
+     "l": 1,
+     "k": "NCERT Biology Class 11, chapter 'The Living World'"
+    },
+    {
+     "q": "Match the taxonomic aid in List I with its description in List II.\nP. Herbarium\nQ. Key\nR. Monograph\nS. Flora\n(i) Account of the habitat and distribution of plants of a given area\n(ii) Information on any one taxon\n(iii) Store-house of dried, pressed and preserved plant specimens on sheets\n(iv) Analytical device based on contrasting characters arranged in couplets",
+     "o": [
+      "P-(iii), Q-(iv), R-(ii), S-(i)",
+      "P-(iii), Q-(iv), R-(i), S-(ii)",
+      "P-(iv), Q-(iii), R-(ii), S-(i)",
+      "P-(i), Q-(iv), R-(ii), S-(iii)",
+      "P-(iii), Q-(ii), R-(iv), S-(i)"
+     ],
+     "a": 0,
+     "e": "A herbarium stores pressed, dried specimens on sheets; a key uses couplets of contrasting characters (lead choices); a monograph gives information on any one taxon; a flora describes the habitat and distribution of plants of an area. The common mistake is swapping monograph and flora: a flora covers an area, a monograph covers a single taxon.",
+     "l": 2,
+     "k": "NCERT Biology Class 11, chapter 'The Living World'"
+    },
+    {
+     "q": "The three-domain system, which separates prokaryotes into Bacteria and Archaea and places all eukaryotes in the third domain, was proposed by:",
+     "o": [
+      "R.H. Whittaker",
+      "Carolus Linnaeus",
+      "Carl Woese",
+      "Ernst Mayr",
+      "Aristotle"
+     ],
+     "a": 2,
+     "e": "Carl Woese proposed the three domains Bacteria, Archaea and Eukarya on the basis of ribosomal RNA comparisons. Whittaker gave the five kingdom system, Linnaeus the two kingdom system and binomial nomenclature, Ernst Mayr the biological species concept, and Aristotle the earliest classification of plants into trees, shrubs and herbs.",
+     "l": 1,
+     "k": "NEET-UG syllabus (NMC), Unit 'Diversity in Living World': three domains of life"
+    },
+    {
+     "q": "Consider the following statements:\nI. Mycoplasma completely lacks a cell wall and can survive without oxygen.\nII. Archaebacteria differ from other bacteria in having a different cell wall structure.\nIII. Methanogens in the rumen of cattle produce methane, which is used in biogas.\nIV. Heterocysts of Nostoc and Anabaena are specialised for photosynthesis.\nWhich statements are correct?",
+     "o": [
+      "I and IV only",
+      "II, III and IV only",
+      "I, II, III and IV",
+      "II and III only",
+      "I, II and III only"
+     ],
+     "a": 4,
+     "e": "Mycoplasma are wall-less and the smallest living cells, many surviving without oxygen; archaebacterial walls differ in structure, which helps them survive extremes; methanogens produce methane from cattle dung in the rumen. Statement IV is wrong because heterocysts are specialised for nitrogen fixation, not photosynthesis, so any set containing IV is rejected.",
+     "l": 3,
+     "k": "NCERT Biology Class 11, chapter 'Biological Classification'"
+    },
+    {
+     "q": "Which protist group is correctly described?",
+     "o": [
+      "Dinoflagellates: silica-impregnated walls whose deposits form diatomaceous earth",
+      "Euglenoids: a protein-rich pellicle instead of a cell wall; photosynthetic in sunlight but heterotrophic when deprived of light",
+      "Slime moulds: spores without walls that are easily killed in adverse conditions",
+      "Chrysophytes: rapid multiplication of red forms causing red tides in the sea",
+      "Sporozoans: flagellated parasites that cause sleeping sickness"
+     ],
+     "a": 1,
+     "e": "Euglena has a pellicle that makes its body flexible and switches from photosynthesis to heterotrophic nutrition in darkness. Diatomaceous earth comes from chrysophytes (diatoms), red tides from dinoflagellates such as Gonyaulax, slime mould spores have true, very resistant walls, and sleeping sickness is caused by the flagellate Trypanosoma, not a sporozoan.",
+     "l": 2,
+     "k": "NCERT Biology Class 11, chapter 'Biological Classification'"
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Slime moulds can survive adverse conditions for many years.\nReason (R): Under unfavourable conditions the plasmodium differentiates into fruiting bodies bearing spores that have true walls and are extremely resistant.\nChoose the correct answer.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Both statements come from the NCERT account of slime moulds. The saprophytic plasmodium forms fruiting bodies when conditions worsen; the spores have true walls, are extremely resistant, survive for many years and are dispersed by air currents. This resistance of the spores is exactly why slime moulds survive adverse periods, so the Reason correctly explains the Assertion.",
+     "l": 2,
+     "k": "NCERT Biology Class 11, chapter 'Biological Classification'"
+    },
+    {
+     "q": "Match each fungus in List I with its class in List II.\nP. Albugo\nQ. Neurospora\nR. Ustilago\nS. Alternaria\n(i) Basidiomycetes\n(ii) Deuteromycetes\n(iii) Phycomycetes\n(iv) Ascomycetes",
+     "o": [
+      "P-(iv), Q-(iii), R-(i), S-(ii)",
+      "P-(iii), Q-(iv), R-(ii), S-(i)",
+      "P-(iii), Q-(iv), R-(i), S-(ii)",
+      "P-(ii), Q-(iv), R-(i), S-(iii)",
+      "P-(iii), Q-(i), R-(iv), S-(ii)"
+     ],
+     "a": 2,
+     "e": "Albugo (white rust of mustard) is a phycomycete with aseptate, coenocytic mycelium; Neurospora, used in biochemical and genetic work, is an ascomycete; Ustilago (smut) is a basidiomycete; Alternaria is a deuteromycete known only by its asexual stage. Swapping Ustilago and Alternaria is the usual error.",
+     "l": 3,
+     "k": "NCERT Biology Class 11, chapter 'Biological Classification'"
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Members of Deuteromycetes are commonly called imperfect fungi.\nReason (R): Only the asexual or vegetative phases of these fungi are known, and when their sexual forms are discovered they are moved to the classes to which they rightly belong.\nChoose the correct answer.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Deuteromycetes are 'imperfect' because no sexual stage is known for them; they reproduce only by asexual spores called conidia. NCERT adds that once the sexual stage is found, the fungus is shifted to its proper class, and that the asexual and sexual stages may even carry different names. The Reason therefore states precisely why the name 'imperfect fungi' is used.",
+     "l": 2,
+     "k": "NCERT Biology Class 11, chapter 'Biological Classification'"
+    },
+    {
+     "q": "Which statement about viruses is correct?",
+     "o": [
+      "Viruses were first crystallised by D.J. Ivanowsky.",
+      "Viroids have a protein coat but no nucleic acid.",
+      "Every virus particle contains both DNA and RNA.",
+      "Plant viruses usually contain single-stranded RNA, whereas bacteriophages usually contain double-stranded DNA.",
+      "Viruses are cellular organisms with their own ribosomes."
+     ],
+     "a": 3,
+     "e": "A virus has either DNA or RNA, never both; plant viruses generally carry ssRNA and bacteriophages generally dsDNA. W.M. Stanley crystallised viruses, viroids are free RNA lacking a protein coat, and viruses are acellular, inert outside the host and lack ribosomes, which is why they are kept outside the five kingdoms.",
+     "l": 1,
+     "k": "NCERT Biology Class 11, chapter 'Biological Classification'"
+    },
+    {
+     "q": "Match the scientist in List I with the contribution in List II.\nP. D.J. Ivanowsky\nQ. M.W. Beijerinck\nR. W.M. Stanley\nS. T.O. Diener\n(i) Showed that viruses could be crystallised, the crystals consisting largely of proteins\n(ii) Recognised that the agent of mosaic disease of tobacco was smaller than bacteria\n(iii) Discovered a new infectious agent, smaller than viruses, causing potato spindle tuber disease\n(iv) Called the infectious extract of tobacco 'Contagium vivum fluidum'",
+     "o": [
+      "P-(iv), Q-(ii), R-(i), S-(iii)",
+      "P-(ii), Q-(iv), R-(iii), S-(i)",
+      "P-(ii), Q-(iv), R-(i), S-(iii)",
+      "P-(i), Q-(iv), R-(ii), S-(iii)",
+      "P-(ii), Q-(i), R-(iv), S-(iii)"
+     ],
+     "a": 2,
+     "e": "Ivanowsky (1892) found that tobacco mosaic was caused by agents passing bacteria-proof filters, so smaller than bacteria. Beijerinck called the infectious extract 'Contagium vivum fluidum'. Stanley showed viruses crystallise into largely protein crystals, and Diener (1971) discovered the viroid causing potato spindle tuber disease. Ivanowsky and Beijerinck are the pair most often swapped.",
+     "l": 3,
+     "k": "NCERT Biology Class 11, chapter 'Biological Classification'"
+    },
+    {
+     "q": "Agar, used to grow microbes and in the preparation of ice-creams and jellies, is commercially obtained from:",
+     "o": [
+      "Laminaria and Sargassum",
+      "Gelidium and Gracilaria",
+      "Chlorella and Spirulina",
+      "Fucus and Dictyota",
+      "Ulothrix and Spirogyra"
+     ],
+     "a": 1,
+     "e": "Agar is a hydrocolloid of the red algae Gelidium and Gracilaria. Brown algae such as Laminaria, Sargassum and Fucus yield algin, which is also a hydrocolloid but a different one; Chlorella and Spirulina are protein-rich food supplements; Ulothrix and Spirogyra are green filamentous algae with no commercial agar.",
+     "l": 1,
+     "k": "NCERT Biology Class 11, chapter 'Plant Kingdom'"
+    },
+    {
+     "q": "Which combination correctly describes members of Phaeophyceae?",
+     "o": [
+      "Chlorophyll a and b; food stored as starch; cellulose wall",
+      "Chlorophyll a and d with phycoerythrin; food stored as floridean starch",
+      "Chlorophyll a and b with fucoxanthin; food stored as floridean starch",
+      "Chlorophyll a, c and fucoxanthin; food stored as laminarin and mannitol; cellulose wall usually covered by algin",
+      "Chlorophyll a only; food stored as laminarin; silica wall"
+     ],
+     "a": 3,
+     "e": "Brown algae owe their olive to brown colour to fucoxanthin along with chlorophyll a and c; they store complex carbohydrates laminarin and mannitol, and their cellulose walls carry a gelatinous coat of algin. Chlorophyll a, b with starch describes green algae, and chlorophyll a, d with phycoerythrin and floridean starch describes red algae.",
+     "l": 2,
+     "k": "NCERT Biology Class 11, chapter 'Plant Kingdom'"
+    },
+    {
+     "q": "Which pair of algae correctly illustrates isogamy (with non-flagellated gametes) and oogamy, respectively?",
+     "o": [
+      "Eudorina and Ulothrix",
+      "Volvox and Spirogyra",
+      "Fucus and Eudorina",
+      "Eudorina and Spirogyra",
+      "Spirogyra and Volvox"
+     ],
+     "a": 4,
+     "e": "Spirogyra fuses non-flagellated gametes of similar size (isogamy); Ulothrix is also isogamous but with flagellated gametes. Volvox and Fucus are oogamous, with a large non-motile female gamete fused by a small motile male gamete. Eudorina is anisogamous, fusing gametes of dissimilar size, so any pair using it for isogamy or oogamy is wrong.",
+     "l": 3,
+     "k": "NCERT Biology Class 11, chapter 'Plant Kingdom'"
+    },
+    {
+     "q": "Which statement about liverworts such as Marchantia is INCORRECT?",
+     "o": [
+      "Gemmae are green, multicellular asexual buds formed in gemma cups.",
+      "The thallus is dorsiventral and closely appressed to the substrate.",
+      "Male and female sex organs may be produced on the same or different thalli.",
+      "The sporophyte is differentiated into root, stem and leaves and lives independently.",
+      "Spores are produced by meiosis inside the capsule."
+     ],
+     "a": 3,
+     "e": "In liverworts the sporophyte is only foot, seta and capsule and stays attached to the gametophyte for nourishment; true roots, stems and leaves are absent in all bryophytes. Gemmae in gemma cups, the dorsiventral appressed thallus, monoecious or dioecious thalli and meiotic spore formation in the capsule are all correct NCERT features.",
+     "l": 2,
+     "k": "NCERT Biology Class 11, chapter 'Plant Kingdom'"
+    },
+    {
+     "q": "Match each pteridophyte in List I with its class in List II.\nP. Psilotum\nQ. Selaginella\nR. Equisetum\nS. Dryopteris\n(i) Sphenopsida\n(ii) Psilopsida\n(iii) Pteropsida\n(iv) Lycopsida",
+     "o": [
+      "P-(ii), Q-(i), R-(iv), S-(iii)",
+      "P-(iii), Q-(iv), R-(i), S-(ii)",
+      "P-(ii), Q-(iv), R-(iii), S-(i)",
+      "P-(iv), Q-(ii), R-(i), S-(iii)",
+      "P-(ii), Q-(iv), R-(i), S-(iii)"
+     ],
+     "a": 4,
+     "e": "NCERT lists four pteridophyte classes: Psilopsida (Psilotum), Lycopsida (Selaginella, Lycopodium), Sphenopsida (Equisetum, horsetail) and Pteropsida (Dryopteris, Pteris, Adiantum - the ferns). Selaginella and Equisetum are the pair students swap most often, because both bear strobili.",
+     "l": 2,
+     "k": "NCERT Biology Class 11, chapter 'Plant Kingdom'"
+    },
+    {
+     "q": "Consider the following statements about gymnosperms:\nI. Their ovules are not enclosed by any ovary wall.\nII. The giant redwood, Sequoia, is one of the tallest tree species.\nIII. The female gametophyte is retained within the megasporangium.\nIV. Pollen grains are carried by water to the opening of the ovule.\nWhich statements are correct?",
+     "o": [
+      "I and IV only",
+      "II, III and IV only",
+      "I, II and III only",
+      "I, II, III and IV",
+      "I and III only"
+     ],
+     "a": 2,
+     "e": "Gymnosperm ovules are naked, Sequoia is among the tallest trees, and the multicellular female gametophyte stays inside the megasporangium, bearing archegonia. Statement IV is false: pollen is carried by air currents to the ovule opening, and the pollen tube then delivers the male gametes, so external water is not required for fertilisation.",
+     "l": 3,
+     "k": "NCERT Biology Class 11, chapter 'Plant Kingdom'"
+    },
+    {
+     "q": "If the leaf cells of Pinus and of a dicot such as pea are both diploid, what will be the ploidy of the endosperm of Pinus and of pea, respectively?",
+     "o": [
+      "Haploid (n) and triploid (3n)",
+      "Triploid (3n) and triploid (3n)",
+      "Diploid (2n) and triploid (3n)",
+      "Haploid (n) and diploid (2n)",
+      "Triploid (3n) and haploid (n)"
+     ],
+     "a": 0,
+     "e": "In gymnosperms there is no double fertilisation; the nutritive tissue is the female gametophyte itself, formed before fertilisation, so it is haploid. In angiosperms the endosperm forms after triple fusion of one male gamete with two polar nuclei and is triploid. A triploid answer for Pinus wrongly assumes double fertilisation in gymnosperms.",
+     "l": 3,
+     "k": "NCERT Biology Class 11, chapter 'Plant Kingdom'"
+    },
+    {
+     "q": "Which pairing of animal group and level of organisation is correct?",
+     "o": [
+      "Coelenterates - organ level",
+      "Sponges - cellular level",
+      "Platyhelminthes - tissue level",
+      "Annelids - cellular level",
+      "Ctenophores - organ system level"
+     ],
+     "a": 1,
+     "e": "Sponges are loose aggregates of cells (cellular level). Coelenterates and ctenophores show tissue level, platyhelminthes show organ level, and annelids, arthropods, molluscs, echinoderms and chordates show organ system level. A quick way to remember: cellular in Porifera, tissue in the two diploblastic phyla, organ in flatworms.",
+     "l": 1,
+     "k": "NCERT Biology Class 11, chapter 'Animal Kingdom'"
+    },
+    {
+     "q": "Which group contains animals that are radially symmetrical and diploblastic?",
+     "o": [
+      "Cnidarians and ctenophores",
+      "Adult echinoderms and ctenophores",
+      "Sponges and cnidarians",
+      "Platyhelminthes and aschelminthes",
+      "Annelids and arthropods"
+     ],
+     "a": 0,
+     "e": "Both Cnidaria and Ctenophora are radially symmetrical and diploblastic, with an undifferentiated mesoglea between ectoderm and endoderm. Adult echinoderms are radial but triploblastic, sponges are mostly asymmetrical, and flatworms, roundworms, annelids and arthropods are bilaterally symmetrical and triploblastic.",
+     "l": 1,
+     "k": "NCERT Biology Class 11, chapter 'Animal Kingdom'"
+    },
+    {
+     "q": "Which of the following is correctly matched with its common name or feature?",
+     "o": [
+      "Physalia - sea-fan",
+      "Obelia - alternation of polyp and medusa forms (metagenesis)",
+      "Pennatula - Portuguese man-of-war",
+      "Gorgonia - sea-pen",
+      "Meandrina - sea anemone"
+     ],
+     "a": 1,
+     "e": "Obelia shows metagenesis: polyps produce medusae asexually and medusae form polyps sexually. The correct names are Physalia - Portuguese man-of-war, Pennatula - sea-pen, Gorgonia - sea-fan, Meandrina - brain coral and Adamsia - sea anemone, so each of the other pairings has the name moved to the wrong cnidarian.",
+     "l": 2,
+     "k": "NCERT Biology Class 11, chapter 'Animal Kingdom'"
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Bioluminescence is well marked in ctenophores.\nReason (R): Ctenophores bear eight external rows of ciliated comb plates that help in locomotion.\nChoose the correct answer.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 1,
+     "e": "Both statements are true facts about comb jellies such as Pleurobrachia and Ctenoplana. However, comb plates are locomotory organs; bioluminescence, the property of a living organism to emit light, is a separate feature and is not caused by the comb plates. Hence both are true but the Reason does not explain the Assertion.",
+     "l": 3,
+     "k": "NCERT Biology Class 11, chapter 'Animal Kingdom'"
+    },
+    {
+     "q": "Which genus is correctly matched with its common name?",
+     "o": [
+      "Loligo - devil fish",
+      "Octopus - squid",
+      "Sepia - cuttlefish",
+      "Dentalium - sea hare",
+      "Aplysia - tusk shell"
+     ],
+     "a": 2,
+     "e": "NCERT pairs: Pila - apple snail, Pinctada - pearl oyster, Sepia - cuttlefish, Loligo - squid, Octopus - devil fish, Aplysia - sea hare, Dentalium - tusk shell, Chaetopleura - chiton. The wrong options each swap names within this list; note that cuttlefish and devil fish are molluscs, not fishes.",
+     "l": 1,
+     "k": "NCERT Biology Class 11, chapter 'Animal Kingdom'"
+    },
+    {
+     "q": "Which statement about echinoderms is INCORRECT?",
+     "o": [
+      "The water vascular system helps in locomotion, capture and transport of food and respiration.",
+      "Adults are radially symmetrical but larvae are bilaterally symmetrical.",
+      "The digestive system is complete, with the mouth on the ventral side and the anus on the dorsal side.",
+      "They have a well-developed excretory system made of nephridia.",
+      "Sexes are separate and fertilisation is usually external."
+     ],
+     "a": 3,
+     "e": "A distinctive feature of echinoderms is the absence of an excretory system; nephridia belong to annelids. The water vascular system, radial adults with bilateral larvae, a complete gut with ventral mouth and dorsal anus, separate sexes with external fertilisation and indirect development with a free-swimming larva are all correct.",
+     "l": 2,
+     "k": "NCERT Biology Class 11, chapter 'Animal Kingdom'"
+    },
+    {
+     "q": "Consider the following statements:\nI. Hemichordates have a stomochord in the collar region, a rudimentary structure similar to a notochord.\nII. In urochordates the notochord is present only in the larval tail.\nIII. In cephalochordates the notochord extends from head to tail and persists throughout life.\nIV. All chordates are vertebrates.\nWhich statements are correct?",
+     "o": [
+      "I and IV only",
+      "II and III only",
+      "I, II, III and IV",
+      "II, III and IV only",
+      "I, II and III only"
+     ],
+     "a": 4,
+     "e": "Balanoglossus has a stomochord, which is why hemichordates were once placed under Chordata and are now a separate phylum. Urochordates (Ascidia, Salpa) keep the notochord only in the larval tail, and cephalochordates (Branchiostoma) keep it throughout life. Statement IV is reversed: all vertebrates are chordates, but not all chordates are vertebrates.",
+     "l": 3,
+     "k": "NCERT Biology Class 11, chapter 'Animal Kingdom'"
+    },
+    {
+     "q": "A marine fish has a cartilaginous endoskeleton, a ventral mouth, placoid scales, separate gill slits without an operculum and no air bladder. Which genus fits this description?",
+     "o": [
+      "Labeo",
+      "Hippocampus",
+      "Exocoetus",
+      "Scoliodon",
+      "Petromyzon"
+     ],
+     "a": 3,
+     "e": "These are features of Chondrichthyes, and Scoliodon (dog fish) is the NCERT example along with Pristis and Carcharodon. Labeo, Hippocampus and Exocoetus are bony fishes with operculum, cycloid or ctenoid scales and an air bladder; Petromyzon is a jawless cyclostome lacking scales and paired fins.",
+     "l": 1,
+     "k": "NCERT Biology Class 11, chapter 'Animal Kingdom'"
+    },
+    {
+     "q": "Match the genus in List I with its description in List II.\nP. Pristis\nQ. Clarias\nR. Ichthyophis\nS. Hemidactylus\n(i) Magur, a freshwater bony fish\n(ii) Wall lizard\n(iii) Saw fish\n(iv) Limbless amphibian",
+     "o": [
+      "P-(iii), Q-(i), R-(iv), S-(ii)",
+      "P-(i), Q-(iii), R-(iv), S-(ii)",
+      "P-(iii), Q-(i), R-(ii), S-(iv)",
+      "P-(iii), Q-(iv), R-(i), S-(ii)",
+      "P-(ii), Q-(i), R-(iv), S-(iii)"
+     ],
+     "a": 0,
+     "e": "Pristis is the saw fish (Chondrichthyes), Clarias the magur (Osteichthyes), Ichthyophis the limbless amphibian, and Hemidactylus the wall lizard (Reptilia). Ichthyophis is often mistaken for a reptile or snake because it lacks limbs, but its moist glandular skin and amphibian life cycle place it in Amphibia.",
+     "l": 3,
+     "k": "NCERT Biology Class 11, chapter 'Animal Kingdom'"
+    },
+    {
+     "q": "Which statement about vertebrates is INCORRECT?",
+     "o": [
+      "Birds have pneumatic bones with air cavities.",
+      "Ornithorhynchus is an oviparous mammal.",
+      "The only skin gland of most birds is the oil gland at the base of the tail.",
+      "Mammals possess external ears (pinnae) and different types of teeth.",
+      "Crocodiles have a three-chambered heart like other reptiles."
+     ],
+     "a": 4,
+     "e": "Reptiles usually have a three-chambered heart, but crocodiles are the stated exception with a four-chambered heart. Hollow pneumatic bones and an oil (preen) gland as the sole skin gland are bird features, the platypus lays eggs, and pinnae plus heterodont dentition are typical mammalian features.",
+     "l": 2,
+     "k": "NCERT Biology Class 11, chapter 'Animal Kingdom'"
+    },
+    {
+     "q": "Which pairing of plant and root modification is correct?",
+     "o": [
+      "Banyan - stilt roots from lower nodes",
+      "Maize - hanging prop roots from branches",
+      "Rhizophora - pneumatophores that help in respiration",
+      "Sweet potato - swollen tap root",
+      "Carrot - swollen adventitious root"
+     ],
+     "a": 2,
+     "e": "Rhizophora grows in swampy, oxygen-poor soil and its pneumatophores grow upwards to get oxygen. Banyan has prop roots, maize and sugarcane have stilt roots, sweet potato stores food in swollen adventitious roots, and carrot and turnip store food in swollen tap roots, so the other pairs mix up these categories.",
+     "l": 1,
+     "k": "NCERT Biology Class 11, chapter 'Morphology of Flowering Plants'"
+    },
+    {
+     "q": "Which set consists only of modifications of the STEM?",
+     "o": [
+      "Tendrils of pea, spines of cactus and phyllode of Australian Acacia",
+      "Tendrils of pea, thorns of Citrus and swollen roots of carrot",
+      "Stilt roots of sugarcane, runners of grass and fleshy leaves of onion",
+      "Spines of cactus, thorns of Citrus and pitchers of the pitcher plant",
+      "Tendrils of cucumber, thorns of Bougainvillea and the flattened phylloclade of Opuntia"
+     ],
+     "a": 4,
+     "e": "Stem tendrils (cucumber, pumpkin, grapevine) and thorns (Citrus, Bougainvillea) arise from axillary buds, and Opuntia's green flattened stem is a phylloclade. Pea tendrils, cactus spines, phyllodes, onion's fleshy leaves and pitchers are leaf modifications, while carrot and stilt roots are root modifications, so each other set mixes organs.",
+     "l": 3,
+     "k": "NCERT Biology Class 11, chapter 'Morphology of Flowering Plants'"
+    },
+    {
+     "q": "Match the type of placentation in List I with an example in List II.\nP. Marginal\nQ. Parietal\nR. Free central\nS. Basal\n(i) Dianthus\n(ii) Argemone\n(iii) Sunflower\n(iv) Pea",
+     "o": [
+      "P-(iv), Q-(i), R-(ii), S-(iii)",
+      "P-(iv), Q-(ii), R-(i), S-(iii)",
+      "P-(ii), Q-(iv), R-(i), S-(iii)",
+      "P-(iv), Q-(ii), R-(iii), S-(i)",
+      "P-(iii), Q-(ii), R-(i), S-(iv)"
+     ],
+     "a": 1,
+     "e": "Pea has marginal placentation along a ridge on the ventral suture; Argemone and mustard have parietal placentation on the inner ovary wall; Dianthus and Primrose have free central placentation on a central axis without septa; sunflower and marigold have basal placentation with a single ovule at the base. Axile placentation (China rose, tomato, lemon) is not listed here.",
+     "l": 2,
+     "k": "NCERT Biology Class 11, chapter 'Morphology of Flowering Plants'"
+    },
+    {
+     "q": "A flower shows twisted aestivation of the corolla, monoadelphous stamens and axile placentation. It most probably belongs to:",
+     "o": [
+      "Pea",
+      "Calotropis",
+      "Mustard",
+      "China rose",
+      "Cassia"
+     ],
+     "a": 3,
+     "e": "China rose combines twisted aestivation (also seen in lady's finger and cotton), stamens united into one bundle (monoadelphous) and axile placentation. Pea has vexillary aestivation, diadelphous stamens and marginal placentation; Calotropis has valvate aestivation; mustard has parietal placentation; Cassia has imbricate aestivation.",
+     "l": 3,
+     "k": "NCERT Biology Class 11, chapter 'Morphology of Flowering Plants'"
+    },
+    {
+     "q": "Which statement about the family Liliaceae is correct?",
+     "o": [
+      "Flowers are trimerous with six tepals, stamens are epiphyllous and the superior tricarpellary ovary has axile placentation.",
+      "Stamens are diadelphous and the ovary is monocarpellary with marginal placentation.",
+      "The fruit is a legume and the seeds are non-endospermous.",
+      "The ovary is bicarpellary with obliquely placed carpels and a swollen placenta.",
+      "Flowers are tetramerous with four long and two short stamens."
+     ],
+     "a": 0,
+     "e": "Liliaceae (a monocot family) has the formula Br, actinomorphic, bisexual, P(3+3), A3+3, G(3): six tepals, stamens attached to the tepals and a superior, trilocular ovary with axile placentation; the fruit is a capsule or berry and seeds are endospermous. Diadelphous stamens and legumes belong to Fabaceae, and obliquely placed carpels to Solanaceae.",
+     "l": 2,
+     "k": "NCERT Biology Class 11, chapter 'Morphology of Flowering Plants'"
+    },
+    {
+     "q": "Casparian strips, deposits of water-impermeable waxy suberin, occur on the tangential and radial walls of:",
+     "o": [
+      "pericycle cells",
+      "epidermal cells of the stem",
+      "endodermal cells of the root",
+      "guard cells of the leaf",
+      "phloem parenchyma cells"
+     ],
+     "a": 2,
+     "e": "The endodermis is the innermost cortical layer of the root, a single layer of barrel-shaped cells whose tangential and radial walls bear suberin in the form of Casparian strips. The pericycle lies just inside the endodermis and gives rise to lateral roots and part of the vascular cambium, but it does not bear Casparian strips.",
+     "l": 1,
+     "k": "NCERT Biology Class 11, chapter 'Anatomy of Flowering Plants'"
+    },
+    {
+     "q": "A transverse section shows radial vascular bundles with more than six xylem bundles (polyarch) and a large, well-developed pith. The section is of a:",
+     "o": [
+      "dicot root",
+      "dicot stem",
+      "monocot stem",
+      "dorsiventral leaf",
+      "monocot root"
+     ],
+     "a": 4,
+     "e": "Radial bundles, where xylem and phloem lie on different radii, are found in roots. A dicot root usually has two to four xylem patches and a small or no pith, whereas a monocot root is polyarch with a large pith. Stems and leaves have conjoint bundles, so they are ruled out at once.",
+     "l": 1,
+     "k": "NCERT Biology Class 11, chapter 'Anatomy of Flowering Plants'"
+    },
+    {
+     "q": "Consider the following statements:\nI. In stems the protoxylem lies towards the centre (endarch), whereas in roots it lies towards the periphery (exarch).\nII. Phloem parenchyma is absent in most monocotyledons.\nIII. Bulliform cells occur on the abaxial epidermis of dicot leaves.\nIV. Collenchyma forms the hypodermis of dicot stems.\nWhich statements are correct?",
+     "o": [
+      "I, II and IV only",
+      "I, II and III only",
+      "II, III and IV only",
+      "I and III only",
+      "I, II, III and IV"
+     ],
+     "a": 0,
+     "e": "Endarch stems and exarch roots, absence of phloem parenchyma in most monocots and a collenchymatous hypodermis in dicot stems are correct. Statement III is wrong: bulliform cells are large, empty, colourless cells on the adaxial (upper) epidermis of grass (monocot) leaves; when flaccid they make the leaf roll and reduce water loss.",
+     "l": 3,
+     "k": "NCERT Biology Class 11, chapter 'Anatomy of Flowering Plants'"
+    },
+    {
+     "q": "Which cell junctions allow adjoining animal cells to communicate by connecting their cytoplasm, permitting rapid transfer of ions, small molecules and sometimes big molecules?",
+     "o": [
+      "Tight junctions",
+      "Adhering junctions",
+      "Synaptic junctions",
+      "Gap junctions",
+      "Plasmodesmata"
+     ],
+     "a": 3,
+     "e": "Gap junctions connect the cytoplasm of neighbouring cells for rapid exchange. Tight junctions stop substances leaking across a tissue, and adhering junctions perform cementing to keep cells together. Plasmodesmata are cytoplasmic connections in plant cells, and synapses link neurons, so neither is the epithelial junction described.",
+     "l": 1,
+     "k": "NCERT Biology Class 11, chapter 'Structural Organisation in Animals'"
+    },
+    {
+     "q": "Match the connective tissue in List I with its description in List II.\nP. Tendon\nQ. Dermis of skin\nR. Areolar tissue\nS. Adipose tissue\n(i) Dense irregular connective tissue\n(ii) Loose connective tissue beneath the skin acting as a supporting framework for epithelium\n(iii) Dense regular connective tissue attaching skeletal muscle to bone\n(iv) Loose connective tissue specialised to store fat",
+     "o": [
+      "P-(i), Q-(iii), R-(ii), S-(iv)",
+      "P-(iii), Q-(i), R-(ii), S-(iv)",
+      "P-(iii), Q-(i), R-(iv), S-(ii)",
+      "P-(iii), Q-(ii), R-(i), S-(iv)",
+      "P-(ii), Q-(i), R-(iii), S-(iv)"
+     ],
+     "a": 1,
+     "e": "Tendons and ligaments are dense regular tissue with collagen fibres in parallel bundles; the dermis has dense irregular tissue with fibres in many directions. Areolar tissue under the skin supports epithelium and contains fibroblasts, macrophages and mast cells, while adipose tissue is loose connective tissue that stores fat.",
+     "l": 3,
+     "k": "NCERT Biology Class 11, chapter 'Structural Organisation in Animals'"
+    },
+    {
+     "q": "Which statement about the frog, Rana tigrina, is INCORRECT?",
+     "o": [
+      "Males have vocal sacs and a copulatory pad on the first digit of each forelimb.",
+      "The heart is three-chambered, with a sinus venosus and a conus arteriosus.",
+      "Frogs drink water regularly through the mouth to stay hydrated.",
+      "Frogs are ureotelic, excreting urea as the main nitrogenous waste.",
+      "Frogs possess both a hepatic portal system and a renal portal system."
+     ],
+     "a": 2,
+     "e": "NCERT states that frogs never drink water but absorb it through the skin. Vocal sacs and copulatory pads in males, a three-chambered heart with sinus venosus on the dorsal side and conus arteriosus on the ventral side, ureotelic excretion and both hepatic and renal portal systems are all correct.",
+     "l": 3,
+     "k": "NCERT Biology Class 11, chapter 'Structural Organisation in Animals'"
+    }
+   ]
+  },
+  {
    "id": "uin_bio_cell_genetics",
    "title": "Cell, Biomolecules, Genetics, Evolution and Biotechnology",
    "minutes": 8,
@@ -540,6 +1200,1206 @@
      "a": 2,
      "e": "Eli Lilly prepared two DNA sequences corresponding to the A and B chains of human insulin, introduced them into plasmids of E. coli, produced the chains separately, and then joined them by creating disulphide bonds. Mature insulin lacks the C peptide that is present in proinsulin. Earlier insulin came from slaughtered cattle and pigs, which caused allergies in some patients.",
      "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uin_bio_molecular_biotech",
+   "title": "Molecular Basis of Inheritance and Biotechnology",
+   "minutes": 10,
+   "kaynak": "NCERT Biology Class 12 (rationalised): Molecular Basis of Inheritance; Biotechnology: Principles and Processes; Biotechnology and its Applications; NEET-UG syllabus (NMC), Units 'Genetics and Evolution' (molecular basis of inheritance) and 'Biotechnology and its Applications'",
+   "summary": [
+    [
+     "DNA and RNA structure",
+     "Nucleotides join by N-glycosidic (base-sugar) and phosphoester (phosphate-5'-OH) bonds, and polynucleotides by 3'-5' phosphodiester bonds. The Watson-Crick double helix has antiparallel strands, A=T (two H bonds) and G-C (three H bonds), about 10 bp per turn, a pitch of 3.4 nm and a rise of 0.34 nm per bp."
+    ],
+    [
+     "DNA packaging",
+     "Positively charged histones (rich in lysine and arginine) form an octamer around which negatively charged DNA wraps to form a nucleosome of about 200 bp. Beads-on-string chromatin coils further with non-histone proteins; euchromatin is loose and active, heterochromatin dense and inactive."
+    ],
+    [
+     "Search for the genetic material",
+     "Griffith's transformation (1928), the Avery-MacLeod-McCarty DNase result and the Hershey-Chase 32P/35S experiment (1952) established DNA as the genetic material. RNA came first (RNA world), but DNA is more stable because it lacks the 2'-OH and has thymine."
+    ],
+    [
+     "Replication",
+     "Replication is semiconservative (Meselson and Stahl, 1958, using 15N and CsCl gradients; Taylor with Vicia faba). DNA polymerase works only 5' to 3', so the leading strand is continuous and the lagging strand discontinuous, joined by DNA ligase."
+    ],
+    [
+     "Transcription",
+     "A transcription unit has a promoter, structural gene and terminator. Bacteria use one RNA polymerase with sigma and rho factors; eukaryotes use RNA polymerases I, II and III. hnRNA undergoes splicing, capping and tailing."
+    ],
+    [
+     "Genetic code",
+     "The code is triplet, 61 sense codons and 3 stop codons, unambiguous, degenerate, comma-less and nearly universal; AUG codes for methionine and initiates. Gamow, Khorana, Nirenberg and Ochoa contributed to deciphering it; frameshift insertions and deletions prove the triplet nature."
+    ],
+    [
+     "Translation and regulation",
+     "tRNA is the adapter; charging needs ATP; 23S rRNA is a ribozyme in bacteria; UTRs flank the coding sequence. The lac operon (Jacob and Monod) shows negative regulation, with lactose as inducer and the i gene repressor."
+    ],
+    [
+     "HGP and DNA fingerprinting",
+     "HGP (1990-2003) used ESTs and sequence annotation, BAC and YAC vectors and Sanger-based automated sequencers. Fingerprinting by Alec Jeffreys uses VNTR satellite DNA, Southern blotting and autoradiography."
+    ],
+    [
+     "Tools of recombinant DNA technology",
+     "Restriction endonucleases recognise palindromes and make sticky ends; DNA ligase joins fragments; agarose gel separates fragments by size; vectors need ori, selectable markers and cloning sites; hosts are made competent by calcium and heat shock or by micro-injection, biolistics or disarmed pathogens."
+    ],
+    [
+     "Processes and applications",
+     "PCR amplifies DNA by denaturation, annealing and extension; bioreactors and downstream processing deliver products. Applications include Bt crops, RNAi against nematodes, recombinant insulin, ADA gene therapy, molecular diagnosis and transgenic animals, regulated in India by GEAC."
+    ]
+   ],
+   "mustKnow": [
+    "H bonds: A=T two, G-C three; 10 bp per turn; pitch 3.4 nm; rise 0.34 nm.",
+    "Nucleosome: histone octamer (two each of H2A, H2B, H3, H4) with about 200 bp of DNA.",
+    "Hershey-Chase: 32P (DNA) entered bacteria; 35S (protein) stayed outside.",
+    "Meselson-Stahl: after n generations, hybrid fraction = 2/2^n; rest light.",
+    "DNA polymerase works only 5' to 3'; lagging strand fragments joined by DNA ligase.",
+    "Bacterial RNA polymerase: sigma for initiation, rho for termination; eukaryotic Pol I rRNA, Pol II hnRNA, Pol III tRNA, 5S rRNA, snRNA.",
+    "Capping: methyl guanosine triphosphate at 5'; tailing: 200-300 A residues at 3', template-independent.",
+    "Stop codons UAA, UAG, UGA; AUG = methionine and initiator; 61 sense codons.",
+    "Lac operon: i repressor; z beta-galactosidase; y permease; a transacetylase; lactose is the inducer.",
+    "HGP: ESTs and sequence annotation; dystrophin largest gene; 99.9 per cent bases identical; about 1.4 million SNPs.",
+    "DNA isolation: lysozyme (bacteria), cellulase (plant), chitinase (fungus); chilled ethanol precipitates DNA.",
+    "cryIAc and cryIIAb control cotton bollworms; cryIAb controls corn borer."
+   ],
+   "haps": [
+    {
+     "f": "Which strand has the same sequence as mRNA?",
+     "b": "The coding strand (with T in place of U); the template strand is complementary and runs 3' to 5'.",
+     "hot": true
+    },
+    {
+     "f": "Hybrid DNA after 3 generations in Meselson-Stahl?",
+     "b": "2 of 8 molecules: 25 per cent hybrid, 75 per cent light."
+    },
+    {
+     "f": "Who did what in the genetic code?",
+     "b": "Gamow: triplet logic; Khorana: synthetic RNA; Nirenberg: cell-free system; Ochoa: polynucleotide phosphorylase."
+    },
+    {
+     "f": "Lac operon without a functional repressor?",
+     "b": "Structural genes are expressed continuously, even without lactose."
+    },
+    {
+     "f": "Steps of DNA fingerprinting?",
+     "b": "Isolate DNA, digest, electrophorese, blot, hybridise with VNTR probe, autoradiograph.",
+     "hot": true
+    },
+    {
+     "f": "Insertion in ampR of pBR322?",
+     "b": "Recombinants grow on tetracycline but not on ampicillin."
+    },
+    {
+     "f": "PCR copies formula?",
+     "b": "Initial copies x 2^n after n cycles; Taq polymerase from Thermus aquaticus."
+    },
+    {
+     "f": "Rosie the cow?",
+     "b": "First transgenic cow (1997); milk with human alpha-lactalbumin, 2.4 grams per litre."
+    }
+   ],
+   "questions": [
+    {
+     "q": "In Griffith's experiments with Streptococcus pneumoniae, which injection resulted in the death of mice?",
+     "o": [
+      "Live R strain bacteria alone",
+      "Heat-killed S strain bacteria alone",
+      "A mixture of heat-killed S strain and live R strain bacteria",
+      "Heat-killed R strain bacteria alone",
+      "A mixture of heat-killed S strain and heat-killed R strain bacteria"
+     ],
+     "a": 2,
+     "e": "Live S (smooth, capsulated) bacteria kill mice, but heat-killed S or live R (rough) bacteria alone do not. When heat-killed S was mixed with live R, mice died and live S bacteria were recovered, showing that some 'transforming principle' from the dead S cells converted R into S. With both strains dead, nothing can be transformed.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "Avery, MacLeod and McCarty purified biochemicals from heat-killed S cells to identify the transforming principle. Transformation was inhibited only when the extract was treated with:",
+     "o": [
+      "DNase",
+      "Proteases",
+      "RNase",
+      "Lipase",
+      "Amylase"
+     ],
+     "a": 0,
+     "e": "Proteins, RNA and DNA were separated from heat-killed S cells. Proteases and RNases did not affect transformation, so neither protein nor RNA was the transforming substance, while digestion with DNase stopped it. This led to the conclusion that DNA is the hereditary material, although not all biologists were convinced until later experiments.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "In the Hershey and Chase experiment, which observation proved that DNA, and not protein, enters the bacterium from the virus?",
+     "o": [
+      "Bacteria infected with phages grown in radioactive sulphur became radioactive, while those infected with phages grown in radioactive phosphorus did not.",
+      "Bacteria infected with phages grown in radioactive phosphorus became radioactive, while those infected with phages grown in radioactive sulphur did not.",
+      "Both sets of infected bacteria became equally radioactive.",
+      "Radioactive phosphorus was found only in the supernatant after centrifugation.",
+      "Neither set of bacteria became radioactive, so the viral coats were the genetic material."
+     ],
+     "a": 1,
+     "e": "DNA contains phosphorus but not sulphur, and proteins contain sulphur but not phosphorus. After blending and centrifugation, radioactivity from 32P was inside the bacterial cells, while 35S stayed in the supernatant with the viral coats. Hence the material that passed from virus to bacterium was DNA, the genetic material.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): RNA, being catalytic and more reactive, is considered less stable than DNA.\nReason (R): The 2'-OH group present at every nucleotide in RNA is a reactive group that makes RNA labile and easily degradable.\nChoose the correct answer.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "NCERT explains that the free 2'-OH of ribose makes RNA reactive, labile and easily degraded, which is why DNA, lacking it, was chosen as the more stable store of genetic information. The presence of thymine in place of uracil adds further stability to DNA. The Reason thus directly explains why RNA is less stable.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "A double-stranded DNA segment contains 100 base pairs, of which 30 adenine residues are present. How many hydrogen bonds hold the two strands together?",
+     "o": [
+      "230",
+      "250",
+      "300",
+      "200",
+      "270"
+     ],
+     "a": 4,
+     "e": "By base pairing, 30 adenines pair with 30 thymines, giving 30 A-T pairs, so the remaining 70 pairs are G-C. A-T pairs have two hydrogen bonds and G-C pairs three: 30 x 2 + 70 x 3 = 60 + 210 (answer 270). Treating the 30 adenines as 30 per cent of nucleotides or giving every pair two bonds yields the wrong totals.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "If the diploid human genome contains about 6.6 x 10^9 bp and a nucleosome contains about 200 bp of DNA, approximately how many nucleosomes are present in a diploid human cell?",
+     "o": [
+      "3.3 x 10^9",
+      "1.3 x 10^12",
+      "6.6 x 10^7",
+      "3.3 x 10^7",
+      "3.3 x 10^6"
+     ],
+     "a": 3,
+     "e": "Number of nucleosomes = total base pairs / base pairs per nucleosome = 6.6 x 10^9 / 200 = 3.3 x 10^7 (answer 3.3 x 10^7). Multiplying instead of dividing gives 1.3 x 10^12; forgetting that each nucleosome holds 200 bp gives 3.3 x 10^9. The calculation shows why packaging into nucleosomes is essential to fit about 2.2 m of DNA in a nucleus.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "Given below are two statements.\nStatement I: Euchromatin is the loosely packed region of chromatin that stains light.\nStatement II: Heterochromatin is the region of chromatin that is transcriptionally active.\nIn the light of these statements, choose the correct answer.",
+     "o": [
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is correct but Statement II is incorrect.",
+      "Statement I is incorrect but Statement II is correct.",
+      "Statement I is correct, and Statement II is correct only for prokaryotes."
+     ],
+     "a": 2,
+     "e": "Statement I is correct: loosely packed euchromatin stains light and is transcriptionally active. Statement II is incorrect because heterochromatin is densely packed, stains dark and is transcriptionally inactive. The usual trap is linking dark staining with activity; in fact, tightly packed DNA is less accessible to the transcription machinery.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "E. coli cells with fully 15N-labelled DNA are transferred to a 14N medium and allowed to divide for three generations (about 60 minutes). What proportion of DNA molecules will then be hybrid (15N/14N) and light (14N/14N)?",
+     "o": [
+      "50 per cent hybrid and 50 per cent light",
+      "12.5 per cent hybrid and 87.5 per cent light",
+      "100 per cent hybrid",
+      "25 per cent hybrid and 75 per cent light",
+      "75 per cent hybrid and 25 per cent light"
+     ],
+     "a": 3,
+     "e": "After three generations one DNA molecule gives 2^3 = 8 molecules. In semiconservative replication the two original heavy strands are retained, each in one hybrid molecule, so 2 of 8 are hybrid and 6 of 8 are light (answer 25 per cent hybrid and 75 per cent light). Half and half is the result after two generations, not three.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "Which statement about DNA replication is INCORRECT?",
+     "o": [
+      "Deoxyribonucleoside triphosphates serve both as substrates and as the source of energy.",
+      "Discontinuously synthesised fragments on one strand are later joined by DNA ligase.",
+      "Replication begins at a definite region in DNA called the origin of replication.",
+      "In eukaryotes, replication of DNA takes place in the S phase of the cell cycle.",
+      "DNA-dependent DNA polymerase can polymerise nucleotides in both 5' to 3' and 3' to 5' directions."
+     ],
+     "a": 4,
+     "e": "DNA polymerase polymerises only in the 5' to 3' direction, which is why one strand is made continuously and the other discontinuously as fragments that DNA ligase joins. Triphosphate substrates supplying energy, a defined origin of replication and replication during S phase are all correct; failure of mitosis after S phase leads to polyploidy.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "If the coding strand of a DNA segment reads 5'-ATGCCTAAG-3', what is the sequence of the RNA transcribed from this segment?",
+     "o": [
+      "5'-UACGGAUUC-3'",
+      "5'-AUGCCUAAG-3'",
+      "3'-UACGGAUUC-5'",
+      "5'-CUUAGGCAU-3'",
+      "5'-ATGCCTAAG-3'"
+     ],
+     "a": 1,
+     "e": "The RNA has the same sequence and polarity as the coding strand, with uracil in place of thymine, because it is synthesised against the template strand (3'-TACGGATTC-5'). The complementary-looking choices describe the template, not the transcript, and a sequence containing T cannot be RNA. This is why the non-template strand is called the coding strand.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "In a transcription unit, defined with respect to the polarity of the coding strand, the promoter and the terminator are located, respectively:",
+     "o": [
+      "towards the 3' end and towards the 5' end of the structural gene",
+      "both towards the 5' end of the structural gene",
+      "towards the 5' end (upstream) and towards the 3' end (downstream) of the structural gene",
+      "within the first intron and within the last exon",
+      "on the template strand only, at its 5' end and 3' end"
+     ],
+     "a": 2,
+     "e": "By convention the promoter lies upstream, towards the 5' end of the structural gene on the coding strand, and provides the binding site for RNA polymerase; the terminator lies downstream, towards the 3' end, and defines the end of transcription. Introns are not promoter sites, and positions are defined with reference to the coding strand.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "In bacteria, a single DNA-dependent RNA polymerase catalyses transcription. It associates transiently with which factors for initiation and for termination, respectively?",
+     "o": [
+      "Rho factor and sigma factor",
+      "Release factor and sigma factor",
+      "Sigma factor and release factor",
+      "Sigma factor and rho factor",
+      "Initiation factor and elongation factor"
+     ],
+     "a": 3,
+     "e": "The sigma factor enables the polymerase to recognise the promoter and initiate transcription, and the rho factor makes it terminate. Release factors act in translation at stop codons, not in transcription. Reversing sigma and rho is the classic error; remember 'sigma starts, rho stops'.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "Consider these statements about processing of the primary transcript in eukaryotes:\nI. Splicing removes introns and joins exons in a defined order.\nII. Capping adds methyl guanosine triphosphate to the 5' end of hnRNA.\nIII. Tailing adds adenylate residues at the 3' end in a template-dependent manner.\nIV. The heterogeneous nuclear RNA (hnRNA) is the precursor of mRNA.\nWhich statements are correct?",
+     "o": [
+      "I, II and III only",
+      "I, II and IV only",
+      "II, III and IV only",
+      "I and III only",
+      "I, II, III and IV"
+     ],
+     "a": 1,
+     "e": "RNA polymerase II produces hnRNA, which is spliced to remove introns, capped at the 5' end with methyl guanosine triphosphate and tailed at the 3' end with 200 to 300 adenylate residues. Statement III fails because tailing is template-independent: the poly-A tail is not copied from the DNA. Only the processed mRNA leaves the nucleus.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "The coding region of an mRNA, counted from the start codon AUG up to and including the stop codon UAA, has 450 nucleotides. How many amino acids will the resulting polypeptide contain?",
+     "o": [
+      "149",
+      "150",
+      "450",
+      "151",
+      "148"
+     ],
+     "a": 0,
+     "e": "Each codon is three nucleotides read contiguously, so 450 / 3 = 150 codons. The stop codon UAA does not code for any amino acid and is not read by any tRNA, so 150 - 1 (answer 149) amino acids are joined. The start codon AUG is included in the count because it codes for methionine; forgetting the stop codon gives the most common wrong value.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "Match the scientist in List I with the contribution to deciphering the genetic code in List II.\nP. George Gamow\nQ. Har Gobind Khorana\nR. Marshall Nirenberg\nS. Severo Ochoa\n(i) Cell-free system for protein synthesis that helped decipher the code\n(ii) Argued that a code of three bases (4^3 = 64 combinations) is needed for 20 amino acids\n(iii) Chemical method for synthesising RNA molecules with defined base combinations\n(iv) Enzyme polynucleotide phosphorylase that polymerises RNA without a template",
+     "o": [
+      "P-(iii), Q-(ii), R-(i), S-(iv)",
+      "P-(ii), Q-(i), R-(iii), S-(iv)",
+      "P-(ii), Q-(iii), R-(iv), S-(i)",
+      "P-(i), Q-(iii), R-(ii), S-(iv)",
+      "P-(ii), Q-(iii), R-(i), S-(iv)"
+     ],
+     "a": 4,
+     "e": "The physicist Gamow reasoned that a doublet code (16 combinations) is insufficient, so a triplet code (64) is required. Khorana synthesised RNA of defined base combinations chemically; Nirenberg's cell-free system helped decipher codons; Ochoa's polynucleotide phosphorylase polymerised RNA with defined sequences in a template-independent way.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "Using the sentence RAM HAS RED CAP as an analogy for a gene, insertion or deletion of three bases (one codon) in the middle of a gene would result in:",
+     "o": [
+      "a shift in the reading frame from the point of change onwards",
+      "no change at all in the polypeptide",
+      "conversion of all downstream codons into stop codons",
+      "addition or loss of one amino acid, with the reading frame beyond the change remaining unaltered",
+      "a change in every amino acid of the polypeptide"
+     ],
+     "a": 3,
+     "e": "Inserting or deleting one or two bases shifts the reading frame from that point (frameshift), but inserting or deleting three bases adds or removes one 'word', so the rest of the message is read correctly. This experiment-style reasoning provided evidence that codons are triplets read in a contiguous manner.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "Which of the following codons does NOT code for any amino acid?",
+     "o": [
+      "UGA",
+      "AUG",
+      "UGG",
+      "UUU",
+      "GUG"
+     ],
+     "a": 0,
+     "e": "UAA, UAG and UGA are the three stop (terminator) codons; there are no tRNAs for them, and release factors bind there to end translation. AUG codes for methionine and is also the initiator codon, UGG codes for tryptophan, UUU for phenylalanine and GUG for valine, so the other choices all specify amino acids.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "Which statement about tRNA is INCORRECT?",
+     "o": [
+      "tRNA has an anticodon loop with bases complementary to the codon.",
+      "Specific tRNAs exist that recognise each of the three stop codons.",
+      "tRNA has an amino acid acceptor end to which amino acids bind.",
+      "The secondary structure of tRNA looks like a clover leaf, while in three dimensions it is an inverted L.",
+      "There is a specific initiator tRNA."
+     ],
+     "a": 1,
+     "e": "There are no tRNAs for stop codons, which is why translation halts there and a release factor binds. Called sRNA (soluble RNA) earlier, tRNA acts as the adapter: its anticodon reads the codon and its acceptor end carries the amino acid. The clover-leaf secondary structure, inverted L shape and the initiator tRNA are correct NCERT facts.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): In bacteria, the 23S rRNA acts as the enzyme (ribozyme) for formation of peptide bonds.\nReason (R): Ribosomes consist only of proteins, and the catalytic activity of ribosomes always resides in their proteins.\nChoose the correct answer.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 2,
+     "e": "The Assertion is true: NCERT states that in bacteria the 23S rRNA is the ribozyme that catalyses peptide bond formation. The Reason is false because ribosomes consist of structural RNAs and about 80 different proteins, and the catalytic activity in peptide bond formation lies in the rRNA, not in proteins. This is one of the examples supporting an RNA world.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "In E. coli, a mutation in the i gene prevents the formation of any functional repressor. When such cells are grown in a medium WITHOUT lactose, the z, y and a genes will be:",
+     "o": [
+      "completely switched off, because lactose is absent",
+      "transcribed only after glucose is exhausted",
+      "transcribed only if galactose is added",
+      "switched off, because the operator itself is deleted",
+      "transcribed continuously, because nothing blocks RNA polymerase at the operator"
+     ],
+     "a": 4,
+     "e": "Normally the repressor, made constitutively by the i gene, binds the operator and prevents RNA polymerase from transcribing the operon when lactose is absent. Lactose (the inducer) inactivates the repressor. If no functional repressor exists, the operator is always free, so the structural genes are expressed continuously even without lactose.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "Match each gene of the lac operon in List I with its product or function in List II.\nP. i gene\nQ. z gene\nR. y gene\nS. a gene\n(i) Permease, which increases the permeability of the cell to beta-galactosides\n(ii) Repressor\n(iii) Transacetylase\n(iv) Beta-galactosidase, which hydrolyses lactose into galactose and glucose",
+     "o": [
+      "P-(ii), Q-(i), R-(iv), S-(iii)",
+      "P-(iv), Q-(ii), R-(i), S-(iii)",
+      "P-(ii), Q-(iv), R-(iii), S-(i)",
+      "P-(ii), Q-(iv), R-(i), S-(iii)",
+      "P-(iii), Q-(iv), R-(i), S-(ii)"
+     ],
+     "a": 3,
+     "e": "The i gene (from inhibitor) codes for the repressor; the structural genes are z (beta-galactosidase, hydrolysing lactose into galactose and glucose), y (permease) and a (transacetylase). Students commonly exchange z and y because both act on lactose; z digests it, y helps it enter the cell.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "In the Human Genome Project, the approach that focused on identifying all genes expressed as RNA, as opposed to sequencing the whole genome blindly, is called:",
+     "o": [
+      "Sequence annotation",
+      "DNA fingerprinting",
+      "Southern blotting",
+      "Polymerase chain reaction",
+      "Expressed Sequence Tags (ESTs)"
+     ],
+     "a": 4,
+     "e": "HGP used two approaches: Expressed Sequence Tags, which identify all genes expressed as RNA, and sequence annotation, which sequences the whole set of genome, coding and non-coding, and later assigns functions. Fingerprinting, blotting and PCR are techniques, not the genome-identification approaches named in NCERT.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "Which statement about the salient features of the human genome is INCORRECT?",
+     "o": [
+      "The largest known human gene is the one coding for insulin.",
+      "An average gene consists of about 3000 bases.",
+      "About 99.9 per cent of nucleotide bases are exactly the same in all people.",
+      "The functions of over 50 per cent of the discovered genes are unknown.",
+      "About 1.4 million locations of single-base DNA differences (SNPs) were identified."
+     ],
+     "a": 0,
+     "e": "The largest known human gene is dystrophin, at about 2.4 million bases; insulin is a small gene. An average gene of about 3000 bases, 99.9 per cent identity between people, unknown function for more than half the genes and about 1.4 million SNPs are all features listed in NCERT's account of the HGP.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "Which sequence correctly lists the steps of DNA fingerprinting?",
+     "o": [
+      "Isolation of DNA, gel electrophoresis, digestion by restriction endonucleases, blotting, hybridisation, autoradiography",
+      "Isolation of DNA, digestion, blotting, gel electrophoresis, hybridisation, autoradiography",
+      "Isolation of DNA, digestion by restriction endonucleases, gel electrophoresis, blotting onto a nylon or nitrocellulose membrane, hybridisation with a labelled VNTR probe, autoradiography",
+      "Digestion, isolation of DNA, hybridisation, gel electrophoresis, blotting, autoradiography",
+      "Isolation of DNA, digestion, gel electrophoresis, hybridisation, autoradiography, blotting"
+     ],
+     "a": 2,
+     "e": "DNA must first be isolated and cut by restriction enzymes; the fragments are separated by electrophoresis, transferred (blotted) onto a synthetic membrane, hybridised with a labelled VNTR probe and finally detected by autoradiography. Electrophoresis before digestion, or autoradiography before blotting, is logically impossible.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Satellite DNA does not code for any protein, yet it forms the basis of DNA fingerprinting.\nReason (R): Satellite DNA sequences show a high degree of polymorphism and are inherited from parents to children.\nChoose the correct answer.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Repetitive DNA separated as satellite peaks in density gradient centrifugation is non-coding but highly polymorphic, as in VNTRs, whose copy number varies between individuals. Because these variations are inherited, they give each person a characteristic band pattern, useful in forensics and paternity testing. The Reason explains the Assertion.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Molecular Basis of Inheritance'"
+    },
+    {
+     "q": "The two core techniques that enabled the birth of modern biotechnology are:",
+     "o": [
+      "Tissue culture and plant breeding",
+      "Genetic engineering and bioprocess engineering",
+      "Hybridoma technology and cloning of animals",
+      "Gel electrophoresis and chromatography",
+      "Fermentation and distillation"
+     ],
+     "a": 1,
+     "e": "NCERT names genetic engineering (altering the chemistry of genetic material and introducing it into host organisms) and bioprocess engineering (maintaining a sterile, contamination-free environment so that only the desired microbe or eukaryotic cell grows in large quantities) as the two core techniques. The others are useful methods but not the defining core.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology: Principles and Processes'"
+    },
+    {
+     "q": "The first recombinant DNA was constructed in 1972 by Stanley Cohen and Herbert Boyer, who linked a gene encoding antibiotic resistance with a native plasmid of:",
+     "o": [
+      "Escherichia coli",
+      "Agrobacterium tumefaciens",
+      "Salmonella typhimurium",
+      "Bacillus thuringiensis",
+      "Thermus aquaticus"
+     ],
+     "a": 2,
+     "e": "Cohen and Boyer isolated the antibiotic resistance gene by cutting a piece of DNA from a plasmid and linked it to a native plasmid of Salmonella typhimurium; the recombinant was then transferred into E. coli, the host. Agrobacterium is a plant vector, Bacillus thuringiensis the Bt toxin source and Thermus aquaticus the Taq polymerase source.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology: Principles and Processes'"
+    },
+    {
+     "q": "Which of the following sequences (upper strand written 5' to 3') is palindromic, as recognition sites of restriction endonucleases are?",
+     "o": [
+      "5'-GAATTG-3'",
+      "5'-GGATCC-3'",
+      "5'-AAGCTA-3'",
+      "5'-CTGCAA-3'",
+      "5'-GCATGG-3'"
+     ],
+     "a": 1,
+     "e": "A DNA palindrome reads the same on both strands when each is read in the same 5' to 3' orientation. The complementary strand of GGATCC, read 5' to 3', is again GGATCC, so it is palindromic (it is the BamHI site). For each other sequence, the complementary strand read 5' to 3' gives a different sequence, so none of them is a palindrome.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology: Principles and Processes'"
+    },
+    {
+     "q": "Given below are two statements.\nStatement I: In agarose gel electrophoresis, DNA fragments move towards the cathode because they are negatively charged.\nStatement II: Separated DNA fragments stained with ethidium bromide can be seen as bright orange bands when exposed to ultraviolet light.\nIn the light of these statements, choose the correct answer.",
+     "o": [
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is correct but Statement II is incorrect.",
+      "Statement I is incorrect but Statement II is correct.",
+      "Statement I is correct, and Statement II is correct only for prokaryotes."
+     ],
+     "a": 3,
+     "e": "DNA is negatively charged, so under an electric field it moves towards the anode, not the cathode; Statement I is therefore incorrect. Smaller fragments move farther through the agarose matrix (sieving effect). Statement II is correct: ethidium bromide staining and UV exposure reveal orange bands, which are cut out and eluted.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology: Principles and Processes'"
+    },
+    {
+     "q": "In pBR322, a foreign gene is ligated at the PstI site, which lies within the ampicillin resistance gene. Bacteria that take up this recombinant plasmid will:",
+     "o": [
+      "grow on a medium containing ampicillin but not on one containing tetracycline",
+      "grow on both ampicillin and tetracycline media",
+      "grow on neither ampicillin nor tetracycline media",
+      "form blue colonies in the presence of a chromogenic substrate",
+      "grow on a medium containing tetracycline but not on one containing ampicillin"
+     ],
+     "a": 4,
+     "e": "Insertion within ampR inactivates it (insertional inactivation), while tetR stays intact. Recombinants therefore survive tetracycline but die on ampicillin, whereas non-recombinant plasmids confer resistance to both. Blue-white screening concerns the lacZ (beta-galactosidase) gene, not pBR322's antibiotic markers.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology: Principles and Processes'"
+    },
+    {
+     "q": "To make bacterial cells competent to take up plasmid DNA, they are commonly:",
+     "o": [
+      "bombarded with gold or tungsten particles coated with DNA",
+      "injected with DNA directly into the nucleus through a micro-needle",
+      "treated with a specific concentration of a divalent cation such as calcium, incubated on ice, given a brief heat shock at 42 degrees C and returned to ice",
+      "infected with a disarmed retrovirus carrying the gene",
+      "treated with lysozyme to dissolve the cell wall completely"
+     ],
+     "a": 2,
+     "e": "DNA is hydrophilic and cannot cross membranes on its own; divalent cations such as calcium increase the efficiency of entry, and the ice-heat shock-ice sequence lets the recombinant DNA enter through pores. Biolistics suits plant cells, micro-injection animal nuclei and disarmed retroviruses animal cells, while lysozyme is for isolating DNA, not transformation.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology: Principles and Processes'"
+    },
+    {
+     "q": "To release DNA from cells for genetic engineering, which enzymes would be used to break open bacterial, plant and fungal cells, respectively?",
+     "o": [
+      "Cellulase, lysozyme and chitinase",
+      "Lysozyme, cellulase and chitinase",
+      "Chitinase, cellulase and lysozyme",
+      "Lysozyme, chitinase and cellulase",
+      "Protease, ribonuclease and lipase"
+     ],
+     "a": 1,
+     "e": "Bacterial walls are broken with lysozyme, plant walls (cellulose) with cellulase and fungal walls (chitin) with chitinase. RNA is then removed with ribonuclease and proteins with protease, and purified DNA precipitates on adding chilled ethanol as fine threads. Protease and ribonuclease remove contaminants but do not open walls.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology: Principles and Processes'"
+    },
+    {
+     "q": "A PCR reaction is started with 10 double-stranded template molecules of a target DNA. Assuming 100 per cent efficiency, how many copies of the target DNA will be present after 6 cycles?",
+     "o": [
+      "60",
+      "120",
+      "320",
+      "1280",
+      "640"
+     ],
+     "a": 4,
+     "e": "Each PCR cycle (denaturation, primer annealing, extension by thermostable Taq polymerase) doubles the DNA, so copies = initial number x 2^n = 10 x 2^6 = 10 x 64 (answer 640). 320 corresponds to five cycles and 1280 to seven; 60 and 120 wrongly assume a linear increase. Real reactions plateau, but NEET uses ideal doubling.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology: Principles and Processes'"
+    },
+    {
+     "q": "Consider these statements about Bt toxin:\nI. It exists in Bacillus thuringiensis as an inactive protoxin.\nII. It becomes active in the alkaline pH of the insect gut.\nIII. The activated toxin binds to midgut epithelial cells, creating pores that cause swelling and lysis.\nIV. It kills the bacterium that produces it.\nWhich statements are correct?",
+     "o": [
+      "I, II and III only",
+      "I and IV only",
+      "II, III and IV only",
+      "I, II, III and IV",
+      "II and III only"
+     ],
+     "a": 0,
+     "e": "The bacterium stores the toxin as inactive protoxin crystals, so it does not harm itself; statement IV is false. When an insect ingests it, the alkaline gut solubilises the crystals and activates the toxin, which binds midgut epithelium, makes pores and kills the insect by swelling and lysis. This mechanism underlies Bt cotton.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology and its Applications'"
+    },
+    {
+     "q": "In Bt crops, the proteins encoded by which cry genes control cotton bollworms?",
+     "o": [
+      "cryIAb only",
+      "cryIAc and cryIAb",
+      "cryIIAb only",
+      "cryIAc and cryIIAb",
+      "cryIAb and cryIIAb"
+     ],
+     "a": 3,
+     "e": "NCERT states that the proteins encoded by cryIAc and cryIIAb control cotton bollworms, whereas the protein of cryIAb controls the corn borer. The trap lies in the similar names: cryIAb on its own is the corn borer gene. Bt toxin genes are chosen according to the crop and the targeted pest.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology and its Applications'"
+    },
+    {
+     "q": "To protect tobacco plants from the nematode Meloidogyne incognita, nematode-specific genes were introduced into the host using Agrobacterium vectors so that both sense and anti-sense RNA were produced in host cells. This strategy works because:",
+     "o": [
+      "the RNA molecules are translated into an insecticidal Bt protein",
+      "the dsRNA kills the plant cells that the nematode feeds upon",
+      "the complementary RNAs form dsRNA that initiates RNA interference and silences the specific mRNA of the nematode",
+      "the RNA molecules increase the production of tannins in roots",
+      "the anti-sense RNA is reverse-transcribed into DNA that destroys the nematode genome"
+     ],
+     "a": 2,
+     "e": "Sense and anti-sense RNAs pair to form dsRNA, which triggers RNA interference in the parasite and silences a specific nematode mRNA, so the nematode cannot survive in the transgenic host. RNAi is a natural defence of eukaryotes. The strategy produces no Bt protein and does not kill host cells.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology and its Applications'"
+    },
+    {
+     "q": "Match the transgenic animal application in List I with its example in List II.\nP. Biological products\nQ. Vaccine safety\nR. Transgenic cow Rosie\nS. Study of normal physiology\n(i) Testing safety of polio vaccine before human use\n(ii) Milk containing human alpha-lactalbumin\n(iii) Alpha-1-antitrypsin used to treat emphysema\n(iv) Study of factors such as insulin-like growth factor",
+     "o": [
+      "P-(ii), Q-(i), R-(iii), S-(iv)",
+      "P-(iii), Q-(iv), R-(ii), S-(i)",
+      "P-(i), Q-(iii), R-(ii), S-(iv)",
+      "P-(iii), Q-(i), R-(ii), S-(iv)",
+      "P-(iii), Q-(i), R-(iv), S-(ii)"
+     ],
+     "a": 3,
+     "e": "Transgenic animals produce useful biological products such as alpha-1-antitrypsin (emphysema). Transgenic mice are used to test polio vaccine safety. Rosie (1997) produced milk with human alpha-lactalbumin (2.4 grams per litre), nutritionally more balanced for babies. Genes regulating factors such as insulin-like growth factor are studied for normal physiology.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology and its Applications'"
+    },
+    {
+     "q": "In molecular diagnosis, a single-stranded radioactive probe is hybridised to DNA in a clone of cells and detected by autoradiography. A clone carrying a mutated version of the gene will NOT appear on the photographic film because:",
+     "o": [
+      "the mutated gene is not radioactive",
+      "autoradiography detects only proteins",
+      "the mutated gene is destroyed by restriction enzymes before hybridisation",
+      "the probe binds the mutated gene more strongly and quenches the signal",
+      "the probe will not find complementarity with the mutated gene"
+     ],
+     "a": 4,
+     "e": "The probe is complementary to the normal gene; it hybridises and its radioactivity exposes the film only where complementarity exists. In a clone with a mutated gene the probe does not pair, so no signal appears. Radioactivity comes from the probe, not from the gene, and autoradiography here detects labelled nucleic acid, not protein.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology and its Applications'"
+    },
+    {
+     "q": "Which Indian organisation makes decisions regarding the validity of GM research and the safety of introducing genetically modified organisms for public services?",
+     "o": [
+      "Indian Council of Medical Research",
+      "Genetic Engineering Approval Committee (GEAC)",
+      "Central Drug Research Institute",
+      "National AIDS Control Organisation",
+      "Indian Agricultural Research Institute"
+     ],
+     "a": 1,
+     "e": "NCERT names the GEAC as the body that decides on the validity of GM research and the safety of releasing GM organisms for public services. ICMR deals with medical research, CDRI developed Saheli, NACO handles HIV/AIDS control, and IARI is an agricultural research institute; none of them grants GM approvals.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology and its Applications'"
+    },
+    {
+     "q": "Human insulin is synthesised in the pancreas as a pro-hormone. Which statement correctly describes its maturation?",
+     "o": [
+      "An extra stretch called the C peptide is removed, leaving the A and B chains linked by disulphide bridges",
+      "The A and B chains are joined end to end by a peptide bond after removing a signal sequence",
+      "A poly-A tail is added to the protein to make it functional",
+      "The C peptide is added to the A and B chains to activate the hormone",
+      "The single chain folds into a functional form without removing any part"
+     ],
+     "a": 0,
+     "e": "Pro-insulin contains an additional C peptide which is removed during maturation; mature insulin has two short chains, A and B, joined by disulphide bridges. This was the difficulty faced in producing insulin by rDNA technology: Eli Lilly solved it by preparing the A and B chain sequences separately in E. coli and combining them by creating disulphide bonds.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Biotechnology and its Applications'"
+    }
+   ]
+  },
+  {
+   "id": "uin_bio_plant_ecology",
+   "title": "Diversity, Plant Biology, Plant Reproduction and Ecology",
+   "minutes": 8,
+   "summary": [
+    [
+     "Classification",
+     "Whittaker's five kingdoms (1969): Monera, Protista, Fungi, Plantae, Animalia. Archaebacteria (methanogens, halophiles, thermoacidophiles) live in extreme habitats. Viroids are free RNA without protein coat. Diatoms form diatomaceous earth; Gonyaulax causes red tides."
+    ],
+    [
+     "Plant and animal kingdoms",
+     "Bryophytes: dominant haploid gametophyte; pteridophytes: dominant sporophyte with vascular tissue; gymnosperms: naked ovules (Cycas coralloid roots, Pinus mycorrhiza); angiosperms: double fertilisation. Animal phyla are classified by symmetry, coelom, segmentation and organisation."
+    ],
+    [
+     "Morphology and anatomy",
+     "Monocot stems have scattered, conjoint, closed bundles; dicot stems have a ring of open bundles; roots have radial bundles. Solanaceae: epipetalous stamens, swollen axile placenta, oblique carpels; Fabaceae: diadelphous stamens, marginal placentation; Liliaceae: trimerous with epiphyllous stamens."
+    ],
+    [
+     "Photosynthesis",
+     "PS II (P680) splits water and releases O2; PS I (P700). Cyclic photophosphorylation gives only ATP. The Calvin cycle needs 18 ATP and 12 NADPH per glucose. C4 plants fix CO2 with PEP carboxylase into OAA in mesophyll and use RuBisCO in bundle sheath, avoiding photorespiration."
+    ],
+    [
+     "Respiration",
+     "Glycolysis in cytoplasm (net 2 ATP), Krebs cycle in the matrix, ETS on the inner membrane. NCERT balance sheet: net 38 ATP per glucose. RQ: carbohydrates 1, fats about 0.7, proteins about 0.9. Yeast fermentation stops at about 13 per cent alcohol."
+    ],
+    [
+     "Plant growth",
+     "Arithmetic growth: Lt = L0 + rt; geometric growth: W1 = W0 e^(rt), giving a sigmoid curve in limited conditions. Auxins, gibberellins and cytokinins promote growth; ethylene ripens fruits; ABA is the stress hormone."
+    ],
+    [
+     "Sexual reproduction in plants",
+     "Tapetum nourishes pollen; exine of sporopollenin. The embryo sac is 7-celled and 8-nucleate. Double fertilisation gives a diploid zygote and triploid endosperm. Apomixis and polyembryony occur in citrus and mango; dioecy prevents both autogamy and geitonogamy."
+    ],
+    [
+     "Populations and ecosystems",
+     "Interactions: mutualism (+,+), commensalism (+,0), amensalism (-,0), parasitism and predation (+,-), competition (-,-). Logistic growth dN/dt = rN(K-N)/K. NPP = GPP - R; 10 per cent law; energy pyramid always upright; biomass pyramid inverted in the sea."
+    ],
+    [
+     "Biodiversity and conservation",
+     "Species-area relation log S = log C + Z log A (Z 0.1-0.2; 0.6-1.2 for continents). Evil Quartet: habitat loss, over-exploitation, alien invasions, co-extinctions. 34 hotspots; India has parts of three. Rivet popper hypothesis by Paul Ehrlich."
+    ]
+   ],
+   "mustKnow": [
+    "Five kingdom classification: R.H. Whittaker, 1969.",
+    "Viroids: free RNA without protein coat (T.O. Diener); potato spindle tuber disease.",
+    "Bryophytes: dominant gametophyte; pteridophytes: dominant sporophyte.",
+    "PS I reaction centre P700, PS II P680; water splitting is linked to PS II.",
+    "Calvin cycle: 18 ATP and 12 NADPH per glucose; C4 first product OAA from PEP.",
+    "RQ of fats is about 0.7; NCERT net yield of aerobic respiration is 38 ATP per glucose.",
+    "Embryo sac: 7-celled, 8-nucleate; endosperm is triploid.",
+    "Logistic growth: dN/dt = rN(K - N)/K; maximum growth at N = K/2.",
+    "Energy pyramid always upright; 10 per cent law (Lindeman).",
+    "Evil Quartet: habitat loss and fragmentation, over-exploitation, alien species invasions, co-extinctions."
+   ],
+   "haps": [
+    {
+     "f": "Calvin cycle cost of one glucose?",
+     "b": "6 turns: 18 ATP and 12 NADPH (3 ATP + 2 NADPH per CO2).",
+     "hot": true
+    },
+    {
+     "f": "C4 primary acceptor and first product?",
+     "b": "PEP accepts CO2 via PEP carboxylase, forming oxaloacetic acid (4C) in mesophyll cells."
+    },
+    {
+     "f": "Typical embryo sac?",
+     "b": "7-celled, 8-nucleate: egg apparatus (3), antipodals (3), central cell with 2 polar nuclei."
+    },
+    {
+     "f": "Which pyramid is never inverted?",
+     "b": "Pyramid of energy. Biomass pyramid is inverted in the sea.",
+     "hot": true
+    },
+    {
+     "f": "Value of Z in species-area relation?",
+     "b": "0.1-0.2 normally; 0.6-1.2 for very large areas such as continents."
+    },
+    {
+     "f": "Dioecy vs monoecy as outbreeding devices?",
+     "b": "Dioecy prevents autogamy and geitonogamy; monoecy prevents only autogamy."
+    }
+   ],
+   "questions": [
+    {
+     "q": "The five kingdom classification of organisms (Monera, Protista, Fungi, Plantae, Animalia) was proposed by:",
+     "o": [
+      "R.H. Whittaker",
+      "Carolus Linnaeus",
+      "Aristotle",
+      "Carl Woese",
+      "Ernst Mayr"
+     ],
+     "a": 0,
+     "e": "R.H. Whittaker proposed the five kingdom classification in 1969, using cell structure, body organisation, mode of nutrition, reproduction and phylogenetic relationships. Linnaeus used a two kingdom system (Plantae and Animalia) and gave binomial nomenclature. Aristotle made the earliest attempt using simple morphological characters. Carl Woese is associated with the three-domain idea, and Ernst Mayr with the biological species concept.",
+     "l": 1
+    },
+    {
+     "q": "Methanogens, which live in the guts of ruminant animals such as cows and buffaloes, belong to:",
+     "o": [
+      "Eubacteria (cyanobacteria)",
+      "Chrysophytes",
+      "Archaebacteria",
+      "Slime moulds",
+      "Mycoplasma"
+     ],
+     "a": 2,
+     "e": "Methanogens are archaebacteria. Archaebacteria live in extreme habitats: halophiles in salty areas, thermoacidophiles in hot springs and methanogens in marshy areas and the guts of ruminants. Their different cell wall structure is responsible for survival in such conditions. Methanogens produce methane (biogas) from the dung of these animals, which is used in biogas plants.",
+     "l": 1
+    },
+    {
+     "q": "Which statement about viroids is correct?",
+     "o": [
+      "They have a protein coat but no nucleic acid",
+      "They contain double-stranded DNA enclosed in a capsid",
+      "They are free RNA molecules lacking a protein coat and cause potato spindle tuber disease",
+      "They were discovered by D.J. Ivanowsky in 1892",
+      "They are prokaryotic cells without a cell wall"
+     ],
+     "a": 2,
+     "e": "Viroids, discovered by T.O. Diener in 1971, are infectious agents smaller than viruses, made of free RNA without a protein coat; the RNA has a low molecular weight. They cause potato spindle tuber disease. Ivanowsky worked on tobacco mosaic disease and viruses. Prions are infectious proteins, and mycoplasma are prokaryotes without a cell wall.",
+     "l": 2
+    },
+    {
+     "q": "Which group of protists has cell walls that form two thin overlapping shells and whose deposits form 'diatomaceous earth'?",
+     "o": [
+      "Dinoflagellates",
+      "Protozoans",
+      "Euglenoids",
+      "Slime moulds",
+      "Chrysophytes"
+     ],
+     "a": 4,
+     "e": "Chrysophytes include diatoms and golden algae (desmids). In diatoms the cell walls are embedded with silica, making them indestructible, and form two thin overlapping shells that fit like a soap box. Their deposits accumulate as diatomaceous earth, used in polishing and filtration of oils and syrups. Diatoms are the chief producers in the oceans. Dinoflagellates such as Gonyaulax cause red tides.",
+     "l": 2
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): In bryophytes, the main plant body is haploid.\nReason (R): The main plant body of a bryophyte is the gametophyte, while the sporophyte is dependent on it.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Both are true and R explains A. In mosses and liverworts the dominant, free-living plant body is the gametophyte, which is haploid and produces sex organs (antheridia and archegonia). The diploid sporophyte remains attached to the gametophyte and derives nourishment from it. In pteridophytes, by contrast, the main plant body is a diploid sporophyte differentiated into true root, stem and leaves.",
+     "l": 2
+    },
+    {
+     "q": "Which feature is correctly matched with the gymnosperm in which it occurs?",
+     "o": [
+      "Motile antherozoids swimming through soil water - Ginkgo leaves",
+      "Fruits with enclosed seeds - Pinus",
+      "Free-living gametophyte - Cedrus",
+      "Coralloid roots associated with nitrogen-fixing cyanobacteria - Cycas",
+      "Double fertilisation - Cycas"
+     ],
+     "a": 3,
+     "e": "Cycas has specialised coralloid roots associated with nitrogen-fixing cyanobacteria, while Pinus roots have fungal association (mycorrhiza). Gymnosperms have naked ovules and produce no fruits, so seeds are not enclosed. Their gametophytes are not free-living; they remain within sporangia retained on the sporophyte. Double fertilisation is a characteristic of angiosperms.",
+     "l": 2
+    },
+    {
+     "q": "Match the phylum with the correct example:\nP. Porifera\nQ. Cnidaria\nR. Platyhelminthes\nS. Aschelminthes\n(i) Ascaris\n(ii) Physalia\n(iii) Taenia\n(iv) Spongilla",
+     "o": [
+      "P-(iv), Q-(ii), R-(iii), S-(i)",
+      "P-(ii), Q-(iv), R-(i), S-(iii)",
+      "P-(iv), Q-(iii), R-(ii), S-(i)",
+      "P-(i), Q-(ii), R-(iii), S-(iv)",
+      "P-(iv), Q-(i), R-(iii), S-(ii)"
+     ],
+     "a": 0,
+     "e": "Spongilla (freshwater sponge) is a poriferan with a water canal system. Physalia (Portuguese man-of-war) is a cnidarian with cnidoblasts. Taenia (tapeworm) is a flatworm with flame cells and dorso-ventrally flattened body. Ascaris (roundworm) belongs to Aschelminthes with a pseudocoelom. Such match questions are frequent from the Animal Kingdom chapter.",
+     "l": 3
+    },
+    {
+     "q": "Arrange the taxonomic categories of mango in ascending order from species to class:",
+     "o": [
+      "Dicotyledonae, Sapindales, Anacardiaceae, Mangifera, indica",
+      "Mangifera, indica, Sapindales, Anacardiaceae, Dicotyledonae",
+      "indica, Anacardiaceae, Mangifera, Sapindales, Dicotyledonae",
+      "indica, Mangifera, Sapindales, Anacardiaceae, Dicotyledonae",
+      "indica, Mangifera, Anacardiaceae, Sapindales, Dicotyledonae"
+     ],
+     "a": 4,
+     "e": "The hierarchy is species, genus, family, order, class. For mango: species indica, genus Mangifera, family Anacardiaceae, order Sapindales and class Dicotyledonae. The option starting from Dicotyledonae is in descending order. Note that family names of plants end in -aceae and orders often end in -ales, which helps to place them quickly in a sequence question.",
+     "l": 1
+    },
+    {
+     "q": "A transverse section of a plant organ shows scattered, conjoint, closed vascular bundles surrounded by bundle sheaths, and no distinct ground tissue differentiation. The organ is most likely:",
+     "o": [
+      "Dicot root",
+      "Monocot root",
+      "Dicot stem",
+      "Monocot stem",
+      "Dicot leaf"
+     ],
+     "a": 3,
+     "e": "A monocot stem has numerous scattered vascular bundles, each surrounded by a sclerenchymatous bundle sheath; they are conjoint and closed (no cambium), and the ground tissue is not differentiated into cortex, pericycle and pith. Dicot stems have bundles arranged in a ring and open. Roots have radial bundles with xylem and phloem on different radii. Dicot leaves show differentiated palisade and spongy mesophyll.",
+     "l": 2
+    },
+    {
+     "q": "A plant family shows five epipetalous stamens, a bicarpellary syncarpous superior ovary with obliquely placed carpels, and a swollen placenta with axile placentation. The family is:",
+     "o": [
+      "Fabaceae",
+      "Solanaceae",
+      "Liliaceae",
+      "Brassicaceae",
+      "Poaceae"
+     ],
+     "a": 1,
+     "e": "These are the classic features of Solanaceae (potato family): flowers bisexual, actinomorphic; stamens five, epipetalous; ovary bicarpellary, syncarpous, superior, bilocular, placenta swollen with many ovules, axile; carpels obliquely placed. Fabaceae has ten diadelphous stamens and a monocarpellary ovary with marginal placentation. Liliaceae has six tepals, six epiphyllous stamens and a tricarpellary ovary.",
+     "l": 3
+    },
+    {
+     "q": "The reaction centre chlorophyll a of Photosystem II has its absorption peak at:",
+     "o": [
+      "700 nm",
+      "680 nm",
+      "660 nm",
+      "730 nm",
+      "450 nm"
+     ],
+     "a": 1,
+     "e": "In PS II the reaction centre chlorophyll a absorbs maximally at 680 nm and is called P680; in PS I it absorbs at 700 nm (P700). The light harvesting complexes surround each reaction centre and contain other pigments. Red light around 660 nm and blue light are well absorbed by chlorophylls, but 660 nm is not the name of a reaction centre. PS II is associated with water splitting.",
+     "l": 1
+    },
+    {
+     "q": "How many molecules of ATP and NADPH are required in the Calvin cycle to produce one molecule of glucose?",
+     "o": [
+      "6 ATP and 6 NADPH",
+      "12 ATP and 18 NADPH",
+      "18 ATP and 12 NADPH",
+      "3 ATP and 2 NADPH",
+      "30 ATP and 12 NADPH"
+     ],
+     "a": 2,
+     "e": "Fixing one CO2 through carboxylation, reduction and regeneration requires 3 ATP and 2 NADPH. One glucose (C6) requires six turns of the cycle, so 6 x 3 = 18 ATP and 6 x 2 = 12 NADPH. The option 3 ATP and 2 NADPH is for one CO2. The cyclic flow of electrons can supply the extra ATP needed, since non-cyclic photophosphorylation alone produces ATP and NADPH in a fixed ratio.",
+     "l": 3
+    },
+    {
+     "q": "In C4 plants such as maize, the primary CO2 acceptor and the first stable product of CO2 fixation in mesophyll cells are, respectively:",
+     "o": [
+      "RuBP and 3-PGA",
+      "RuBP and oxaloacetic acid",
+      "PEP and malic acid in bundle sheath",
+      "PEP and oxaloacetic acid",
+      "Pyruvate and 3-PGA"
+     ],
+     "a": 3,
+     "e": "In the Hatch and Slack pathway, PEP (phosphoenol pyruvate, a 3-carbon molecule) in mesophyll cells accepts CO2 with the enzyme PEP carboxylase, forming the 4-carbon oxaloacetic acid (OAA). OAA is converted to malic or aspartic acid, which moves to the bundle sheath, where CO2 is released and enters the Calvin cycle using RuBisCO. Mesophyll cells lack RuBisCO; RuBP and 3-PGA are C3 features.",
+     "l": 3
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Photorespiration does not occur in C4 plants.\nReason (R): In C4 plants, the mechanism increases the CO2 concentration at the site of RuBisCO in bundle sheath cells, so the enzyme functions mainly as a carboxylase.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Both are true and R explains A. RuBisCO has a greater affinity for CO2 than O2 when CO2 is high, and binding depends on the relative concentration. The C4 pathway concentrates CO2 in bundle sheath cells, minimising the oxygenase activity, so photorespiration, which wastes ATP and releases CO2 without producing sugar, does not occur. This is why C4 plants are more productive and tolerate higher temperatures.",
+     "l": 2
+    },
+    {
+     "q": "Given below are two statements.\nStatement I: Cyclic photophosphorylation involves only Photosystem I and produces ATP but not NADPH.\nStatement II: Oxygen is evolved during cyclic photophosphorylation because water is split by Photosystem I.\nChoose the correct answer.",
+     "o": [
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is correct but Statement II is incorrect.",
+      "Statement I is incorrect but Statement II is correct.",
+      "Statement II is correct only for C4 plants."
+     ],
+     "a": 2,
+     "e": "Statement I is correct: in cyclic flow, electrons from PS I return to the chlorophyll via the electron transport chain, producing only ATP; it occurs in stroma lamellae, which lack PS II and NADP reductase. Statement II is wrong: water splitting is linked to PS II, located on the inner side of the thylakoid membrane, and since PS II is not involved in cyclic flow, no O2 is released.",
+     "l": 2
+    },
+    {
+     "q": "In aerobic respiration in eukaryotes, the Krebs cycle takes place in:",
+     "o": [
+      "the cytoplasm",
+      "the inner mitochondrial membrane",
+      "the intermembrane space",
+      "the thylakoid lumen",
+      "the mitochondrial matrix"
+     ],
+     "a": 4,
+     "e": "Glycolysis occurs in the cytoplasm and produces pyruvate. Pyruvate enters the mitochondrial matrix, where oxidative decarboxylation forms acetyl CoA and the TCA (Krebs) cycle occurs. The electron transport system and oxidative phosphorylation are located on the inner mitochondrial membrane, where complex V (ATP synthase) makes ATP. The thylakoid lumen is a chloroplast compartment.",
+     "l": 1
+    },
+    {
+     "q": "The respiratory quotient (RQ) for the complete oxidation of tripalmitin, according to the equation 2 C51H98O6 + 145 O2 -> 102 CO2 + 98 H2O, is approximately:",
+     "o": [
+      "1.0",
+      "1.4",
+      "0.9",
+      "0.7",
+      "0.5"
+     ],
+     "a": 3,
+     "e": "RQ = volume of CO2 evolved / volume of O2 consumed = 102 / 145, which is approximately 0.7. Fats have RQ less than one because they are poorer in oxygen and need more O2 for oxidation. Carbohydrates have RQ = 1, proteins about 0.9, and organic acids more than 1. Anaerobic respiration can give an RQ of infinity because CO2 is produced without O2 consumption.",
+     "l": 3
+    },
+    {
+     "q": "Under the assumptions made in NCERT's balance sheet, what is the net gain of ATP during aerobic respiration of one molecule of glucose?",
+     "o": [
+      "2 ATP",
+      "8 ATP",
+      "30 ATP",
+      "36 ATP",
+      "38 ATP"
+     ],
+     "a": 4,
+     "e": "The NCERT balance sheet calculates a net gain of 38 ATP molecules per glucose under hypothetical assumptions: a sequential, orderly pathway, NADH from glycolysis transferred into mitochondria, and no intermediates withdrawn for other compounds. In reality these assumptions do not hold, so the actual yield is lower. Glycolysis alone gives a net gain of 2 ATP, which is also the yield of fermentation.",
+     "l": 2
+    },
+    {
+     "q": "Match the plant growth regulator with its effect:\nP. Gibberellin\nQ. Cytokinin\nR. Ethylene\nS. Abscisic acid\n(i) Delays leaf senescence\n(ii) Stomatal closure under stress\n(iii) Increases length of sugarcane stem\n(iv) Promotes fruit ripening",
+     "o": [
+      "P-(iii), Q-(i), R-(iv), S-(ii)",
+      "P-(i), Q-(iii), R-(ii), S-(iv)",
+      "P-(iii), Q-(iv), R-(i), S-(ii)",
+      "P-(iv), Q-(i), R-(iii), S-(ii)",
+      "P-(ii), Q-(i), R-(iv), S-(iii)"
+     ],
+     "a": 0,
+     "e": "Spraying sugarcane with gibberellins increases stem length and yield. Cytokinins delay leaf senescence by promoting nutrient mobilisation. Ethylene promotes ripening of fruits (and is applied as ethephon). Abscisic acid is the stress hormone: it stimulates closure of stomata, induces dormancy and acts as a growth inhibitor. Auxins cause apical dominance and are used in rooting and weed control.",
+     "l": 2
+    },
+    {
+     "q": "A root grows by adding a constant length of 2 mm per day from an initial length of 10 mm. Which type of growth does this represent and what will be its length after 5 days?",
+     "o": [
+      "Geometric growth; 320 mm",
+      "Arithmetic growth; 20 mm",
+      "Geometric growth; 20 mm",
+      "Arithmetic growth; 50 mm",
+      "Sigmoid growth; 12 mm"
+     ],
+     "a": 1,
+     "e": "In arithmetic growth only one daughter cell continues to divide while the other differentiates, so growth is linear: Lt = L0 + rt = 10 + 2 x 5 = 20 mm. Geometric growth follows W1 = W0 e^(rt), giving an exponential curve, and in a limited environment it leads to a sigmoid curve. The 320 mm option comes from wrongly doubling the length each day.",
+     "l": 3
+    },
+    {
+     "q": "The innermost wall layer of the microsporangium, which nourishes the developing pollen grains, is:",
+     "o": [
+      "Endothecium",
+      "Epidermis",
+      "Middle layers",
+      "Tapetum",
+      "Exine"
+     ],
+     "a": 3,
+     "e": "The microsporangium wall has four layers: epidermis, endothecium, middle layers and tapetum. The tapetum is the innermost layer; its cells have dense cytoplasm and generally more than one nucleus, and they nourish the developing pollen grains. The outer three layers perform protection and help in dehiscence of the anther. Exine is a layer of the pollen grain wall made of sporopollenin, not of the microsporangium.",
+     "l": 1
+    },
+    {
+     "q": "A typical angiosperm embryo sac at maturity is:",
+     "o": [
+      "8-celled and 8-nucleate",
+      "7-celled and 8-nucleate",
+      "7-celled and 7-nucleate",
+      "8-celled and 7-nucleate",
+      "6-celled and 8-nucleate"
+     ],
+     "a": 1,
+     "e": "The functional megaspore undergoes three successive free nuclear divisions to form eight nuclei. Six of them are surrounded by cell walls: three at the micropylar end (egg apparatus: egg and two synergids) and three antipodals at the chalazal end. The two polar nuclei remain in the large central cell. So the embryo sac is 7-celled and 8-nucleate. This is monosporic development.",
+     "l": 2
+    },
+    {
+     "q": "In an angiosperm, the egg cell has 12 chromosomes. What will be the chromosome numbers in the nucellus, the endosperm and the zygote, respectively?",
+     "o": [
+      "12, 24, 24",
+      "24, 36, 24",
+      "24, 24, 36",
+      "12, 36, 24",
+      "36, 24, 12"
+     ],
+     "a": 1,
+     "e": "The egg is haploid (n = 12), so the plant is diploid with 2n = 24. The nucellus is part of the ovule, which is sporophytic tissue, so it has 24. Endosperm forms by triple fusion of a male gamete with two polar nuclei, giving 3n = 36 (primary endosperm nucleus). The zygote is formed by syngamy of male gamete and egg, so it is 2n = 24.",
+     "l": 3
+    },
+    {
+     "q": "Development of more than one embryo in a seed, as seen in many citrus and mango varieties, is called:",
+     "o": [
+      "Parthenocarpy",
+      "Geitonogamy",
+      "Apogamy only",
+      "Polyembryony",
+      "Perisperm formation"
+     ],
+     "a": 3,
+     "e": "Polyembryony is the occurrence of more than one embryo in a seed. In many citrus and mango varieties, some nucellar cells divide, protrude into the embryo sac and develop into embryos without fertilisation, a form of apomixis. Parthenocarpy is fruit formation without fertilisation (banana). Geitonogamy is pollination between flowers of the same plant. Perisperm is persistent nucellus, as in black pepper and beet.",
+     "l": 2
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Dioecy prevents both autogamy and geitonogamy.\nReason (R): In dioecious plants, male and female flowers are present on different plants.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Both are true and R explains A. If male and female flowers are borne on separate plants, as in papaya, self-pollination within a flower (autogamy) and between flowers of the same plant (geitonogamy) are both impossible. Monoecy, as in castor and maize, prevents autogamy but not geitonogamy. Other outbreeding devices include self-incompatibility and asynchronous release of pollen and stigma receptivity.",
+     "l": 3
+    },
+    {
+     "q": "An orchid growing as an epiphyte on a mango branch, and barnacles growing on the back of a whale, are examples of:",
+     "o": [
+      "Mutualism",
+      "Parasitism",
+      "Amensalism",
+      "Commensalism",
+      "Competition"
+     ],
+     "a": 3,
+     "e": "In commensalism one species benefits and the other is neither harmed nor benefited (+, 0). The orchid gets support and light, while the mango tree is unaffected; barnacles get a habitat and transport without harming the whale. Mutualism is (+, +), as in lichens and mycorrhizae; amensalism is (-, 0); parasitism (+, -); competition (-, -). The cattle egret and grazing cattle is another commensal example.",
+     "l": 1
+    },
+    {
+     "q": "A population grows according to the logistic equation dN/dt = rN[(K - N)/K]. If r = 0.1 per year, K = 1000 and the present population N = 500, the growth rate at this moment is:",
+     "o": [
+      "50 individuals per year",
+      "25 individuals per year",
+      "100 individuals per year",
+      "10 individuals per year",
+      "0 individuals per year"
+     ],
+     "a": 1,
+     "e": "Substituting: dN/dt = 0.1 x 500 x (1000 - 500)/1000 = 0.1 x 500 x 0.5 = 25 individuals per year. Without the resistance term, exponential growth would give 50 per year. When N = K the growth rate becomes zero. In logistic growth, the rate is highest at N = K/2, which is the case here. This Verhulst-Pearl model is considered more realistic than exponential growth.",
+     "l": 3
+    },
+    {
+     "q": "Which ecological pyramid can never be inverted in any ecosystem?",
+     "o": [
+      "Pyramid of numbers",
+      "Pyramid of biomass",
+      "Pyramid of energy",
+      "Both pyramids of numbers and biomass",
+      "Pyramid of standing crop"
+     ],
+     "a": 2,
+     "e": "The pyramid of energy is always upright because energy is lost as heat at each step, so the energy at a lower trophic level is always more than that at a higher level. The pyramid of biomass in the sea is generally inverted, since the biomass of fishes exceeds that of phytoplankton. Pyramids of numbers can be inverted, for example a single tree supporting many insects.",
+     "l": 1
+    },
+    {
+     "q": "If producers in a food chain fix 10,000 J of energy, how much energy is expected to be available to the tertiary consumer according to the 10 per cent law?",
+     "o": [
+      "1000 J",
+      "100 J",
+      "10 J",
+      "1 J",
+      "0.1 J"
+     ],
+     "a": 2,
+     "e": "Lindeman's 10 per cent law states that only about 10 per cent of energy is transferred from one trophic level to the next. Producers (10,000 J) to primary consumers 1000 J, to secondary consumers 100 J, to tertiary consumers 10 J. A common mistake is to stop one level early. This progressive decrease limits the length of food chains to usually 3-4 or at most 5 trophic levels.",
+     "l": 2
+    },
+    {
+     "q": "Which sequence correctly represents the steps of decomposition of detritus?",
+     "o": [
+      "Fragmentation, catabolism, leaching, mineralisation, humification",
+      "Leaching, fragmentation, mineralisation, catabolism, humification",
+      "Catabolism, fragmentation, leaching, mineralisation, humification",
+      "Humification, fragmentation, leaching, catabolism, mineralisation",
+      "Fragmentation, leaching, catabolism, humification, mineralisation"
+     ],
+     "a": 4,
+     "e": "Detritivores such as earthworms first break detritus into smaller particles (fragmentation). Water-soluble inorganic nutrients go down into the soil and precipitate as salts (leaching). Bacterial and fungal enzymes degrade detritus (catabolism). Humus, a dark amorphous substance resistant to microbial action, accumulates (humification), and is slowly degraded to release inorganic nutrients (mineralisation). Warm, moist, oxygen-rich conditions favour decomposition.",
+     "l": 2
+    },
+    {
+     "q": "In an ecosystem, if gross primary productivity is 1500 kcal per square metre per year and respiration losses of producers are 600 kcal per square metre per year, the net primary productivity is:",
+     "o": [
+      "2100 kcal per square metre per year",
+      "900 kcal per square metre per year",
+      "600 kcal per square metre per year",
+      "2.5 kcal per square metre per year",
+      "1500 kcal per square metre per year"
+     ],
+     "a": 1,
+     "e": "Net primary productivity = GPP - R = 1500 - 600 = 900 kcal per square metre per year. GPP is the rate of production of organic matter during photosynthesis; a considerable amount is used by plants in respiration. NPP is the biomass available for consumption by heterotrophs (herbivores and decomposers). Secondary productivity is the rate of formation of new organic matter by consumers.",
+     "l": 1
+    },
+    {
+     "q": "In the species-area relationship log S = log C + Z log A, the value of Z for very large areas such as entire continents is found to be much steeper, in the range of:",
+     "o": [
+      "0.01 to 0.05",
+      "0.1 to 0.2",
+      "0.6 to 1.2",
+      "2 to 5",
+      "Exactly 1.0 in all cases"
+     ],
+     "a": 2,
+     "e": "Alexander von Humboldt observed that species richness increases with explored area up to a limit. On a log scale, the relationship is a straight line with slope Z. For smaller areas, Z typically lies between 0.1 and 0.2 regardless of taxonomic group or region, but for very large areas like whole continents the slope is much steeper, about 0.6 to 1.2, as in frugivorous birds and mammals of tropical forests.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following correctly lists the 'Evil Quartet', the four major causes of biodiversity loss?",
+     "o": [
+      "Ozone depletion, acid rain, eutrophication, biomagnification only",
+      "Climate change, earthquakes, volcanoes, floods",
+      "Habitat loss, sacred groves, hotspots, gene banks",
+      "Mutation, genetic drift, gene flow, natural selection",
+      "Habitat loss and fragmentation, over-exploitation, alien species invasions, co-extinctions"
+     ],
+     "a": 4,
+     "e": "The Evil Quartet describes habitat loss and fragmentation (the most important cause), over-exploitation (for example Steller's sea cow and passenger pigeon), alien species invasions (Nile perch in Lake Victoria; Parthenium, Lantana, water hyacinth; African catfish Clarias gariepinus) and co-extinctions (a host fish and its specific parasites). Sacred groves and gene banks are conservation tools, not causes of loss.",
+     "l": 1
+    },
+    {
+     "q": "Given below are two statements.\nStatement I: Biodiversity hotspots are regions with very high species richness and a high degree of endemism; India has parts of three of them.\nStatement II: Although all hotspots together cover less than 2 per cent of the Earth's land area, they harbour a very large share of the world's species.\nChoose the correct answer.",
+     "o": [
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is correct but Statement II is incorrect.",
+      "Statement I is incorrect but Statement II is correct.",
+      "Statement II is correct only for marine ecosystems."
+     ],
+     "a": 0,
+     "e": "Both statements are correct. The number of hotspots worldwide is now 34. Three of them, the Western Ghats and Sri Lanka, Indo-Burma and the Himalaya, cover India's biodiversity-rich regions. Together, hotspots cover less than 2 per cent of the Earth's land area, yet their strict protection could reduce ongoing mass extinctions by almost 30 per cent. Hotspots are an in situ conservation strategy.",
+     "l": 2
+    },
+    {
+     "q": "The 'rivet popper' hypothesis, which compares species in an ecosystem to rivets in an aeroplane, was proposed by:",
+     "o": [
+      "David Tilman",
+      "Edward Wilson",
+      "Alexander von Humboldt",
+      "Robert May",
+      "Paul Ehrlich"
+     ],
+     "a": 4,
+     "e": "Paul Ehrlich, a Stanford ecologist, proposed the rivet popper hypothesis: the ecosystem is the aeroplane and species are rivets. Losing a few rivets may not affect flight, but as more are lost the plane becomes dangerously weak; loss of rivets on key parts like wings (key species driving major functions) is more serious. David Tilman's experiments linked diversity to stable productivity, and Robert May estimated global species diversity at about 7 million.",
+     "l": 2
     }
    ]
   },
@@ -1084,142 +2944,147 @@
    ]
   },
   {
-   "id": "uin_bio_plant_ecology",
-   "title": "Diversity, Plant Biology, Plant Reproduction and Ecology",
-   "minutes": 8,
+   "id": "uin_bio_reproduction_health",
+   "title": "Reproduction, Reproductive Health, Human Health and Microbes",
+   "minutes": 10,
+   "kaynak": "NCERT Biology Class 12 (rationalised): Sexual Reproduction in Flowering Plants; Human Reproduction; Reproductive Health; Human Health and Disease; Microbes in Human Welfare; NEET-UG syllabus (NMC), Units 'Reproduction' and 'Biology and Human Welfare'",
    "summary": [
     [
-     "Classification",
-     "Whittaker's five kingdoms (1969): Monera, Protista, Fungi, Plantae, Animalia. Archaebacteria (methanogens, halophiles, thermoacidophiles) live in extreme habitats. Viroids are free RNA without protein coat. Diatoms form diatomaceous earth; Gonyaulax causes red tides."
+     "Male gametophyte",
+     "The tetrasporangiate anther wall has epidermis, endothecium, middle layers and multinucleate tapetum. Microspore mother cells undergo meiosis to form tetrads; pollen has sporopollenin exine with germ pores and is shed mostly at the 2-celled stage (vegetative and generative cell)."
     ],
     [
-     "Plant and animal kingdoms",
-     "Bryophytes: dominant haploid gametophyte; pteridophytes: dominant sporophyte with vascular tissue; gymnosperms: naked ovules (Cycas coralloid roots, Pinus mycorrhiza); angiosperms: double fertilisation. Animal phyla are classified by symmetry, coelom, segmentation and organisation."
+     "Female gametophyte",
+     "The ovule has funicle, hilum, integuments, micropyle, chalaza and nucellus. One megaspore mother cell gives four megaspores, one functional (monosporic development); three mitoses yield the 7-celled, 8-nucleate embryo sac with egg apparatus, antipodals and central cell."
     ],
     [
-     "Morphology and anatomy",
-     "Monocot stems have scattered, conjoint, closed bundles; dicot stems have a ring of open bundles; roots have radial bundles. Solanaceae: epipetalous stamens, swollen axile placenta, oblique carpels; Fabaceae: diadelphous stamens, marginal placentation; Liliaceae: trimerous with epiphyllous stamens."
+     "Pollination and outbreeding",
+     "Autogamy (including cleistogamy), geitonogamy and xenogamy occur; agents are wind, water and animals. Outbreeding devices include asynchrony of pollen release and stigma receptivity, different positions of anther and stigma, self-incompatibility and unisexuality (monoecy in castor and maize; dioecy in papaya)."
     ],
     [
-     "Photosynthesis",
-     "PS II (P680) splits water and releases O2; PS I (P700). Cyclic photophosphorylation gives only ATP. The Calvin cycle needs 18 ATP and 12 NADPH per glucose. C4 plants fix CO2 with PEP carboxylase into OAA in mesophyll and use RuBisCO in bundle sheath, avoiding photorespiration."
+     "Double fertilisation and seed",
+     "Syngamy forms the zygote and triple fusion the triploid PEN. Endosperm precedes embryo; coconut water is free-nuclear endosperm. Seeds may be albuminous or non-albuminous; perisperm persists in black pepper and beet; apomixis and polyembryony give seeds without fertilisation."
     ],
     [
-     "Respiration",
-     "Glycolysis in cytoplasm (net 2 ATP), Krebs cycle in the matrix, ETS on the inner membrane. NCERT balance sheet: net 38 ATP per glucose. RQ: carbohydrates 1, fats about 0.7, proteins about 0.9. Yeast fermentation stops at about 13 per cent alcohol."
+     "Human reproductive systems",
+     "Testis lobules contain seminiferous tubules with spermatogonia and Sertoli cells, and Leydig cells secrete androgens. The female system has ovaries, oviducts (infundibulum, ampulla, isthmus), a three-layered uterus and mammary glands."
     ],
     [
-     "Plant growth",
-     "Arithmetic growth: Lt = L0 + rt; geometric growth: W1 = W0 e^(rt), giving a sigmoid curve in limited conditions. Auxins, gibberellins and cytokinins promote growth; ethylene ripens fruits; ABA is the stress hormone."
+     "Gametogenesis, cycle and pregnancy",
+     "Spermatogenesis is regulated by GnRH, LH and FSH; oogenesis starts in foetal life and meiosis II completes at sperm entry. The menstrual cycle has menstrual, follicular, ovulatory and luteal phases. Fertilisation occurs in the ampulla, the blastocyst implants, the placenta secretes hormones and oxytocin drives parturition."
     ],
     [
-     "Sexual reproduction in plants",
-     "Tapetum nourishes pollen; exine of sporopollenin. The embryo sac is 7-celled and 8-nucleate. Double fertilisation gives a diploid zygote and triploid endosperm. Apomixis and polyembryony occur in citrus and mango; dioecy prevents both autogamy and geitonogamy."
+     "Reproductive health",
+     "Contraceptives include natural methods, barriers, IUDs, pills, injectables, implants, emergency methods and surgery. STIs other than hepatitis B, genital herpes and HIV are curable if detected early. ART includes IVF-ET, ZIFT, IUT, GIFT, ICSI and IUI."
     ],
     [
-     "Populations and ecosystems",
-     "Interactions: mutualism (+,+), commensalism (+,0), amensalism (-,0), parasitism and predation (+,-), competition (-,-). Logistic growth dN/dt = rN(K-N)/K. NPP = GPP - R; 10 per cent law; energy pyramid always upright; biomass pyramid inverted in the sea."
+     "Diseases and immunity",
+     "Typhoid, pneumonia, common cold, malaria, amoebiasis, ascariasis, filariasis, ringworm, dengue and chikungunya have specific pathogens and vectors. Innate barriers are physical, physiological, cellular and cytokine; acquired immunity is humoral (B cells) and cell-mediated (T cells) with memory; vaccines, allergy and autoimmunity follow from this."
     ],
     [
-     "Biodiversity and conservation",
-     "Species-area relation log S = log C + Z log A (Z 0.1-0.2; 0.6-1.2 for continents). Evil Quartet: habitat loss, over-exploitation, alien invasions, co-extinctions. 34 hotspots; India has parts of three. Rivet popper hypothesis by Paul Ehrlich."
+     "AIDS, cancer and drugs",
+     "HIV, a retrovirus, multiplies in macrophages and destroys helper T cells; ELISA is used for diagnosis. Cancer cells lose contact inhibition and are detected by biopsy, imaging and antibodies. Opioids, cannabinoids, cocaine, alcohol and tobacco cause dependence and organ damage, especially in adolescents."
+    ],
+    [
+     "Microbes in human welfare",
+     "Microbes make curd, idli, bread, cheese and beverages; produce antibiotics, acids, enzymes, cyclosporin A and statins; treat sewage through flocs and anaerobic digesters; produce biogas through methanogens; and act as biocontrol agents and biofertilisers."
     ]
    ],
    "mustKnow": [
-    "Five kingdom classification: R.H. Whittaker, 1969.",
-    "Viroids: free RNA without protein coat (T.O. Diener); potato spindle tuber disease.",
-    "Bryophytes: dominant gametophyte; pteridophytes: dominant sporophyte.",
-    "PS I reaction centre P700, PS II P680; water splitting is linked to PS II.",
-    "Calvin cycle: 18 ATP and 12 NADPH per glucose; C4 first product OAA from PEP.",
-    "RQ of fats is about 0.7; NCERT net yield of aerobic respiration is 38 ATP per glucose.",
-    "Embryo sac: 7-celled, 8-nucleate; endosperm is triploid.",
-    "Logistic growth: dN/dt = rN(K - N)/K; maximum growth at N = K/2.",
-    "Energy pyramid always upright; 10 per cent law (Lindeman).",
-    "Evil Quartet: habitat loss and fragmentation, over-exploitation, alien species invasions, co-extinctions."
+    "Sporopollenin exine resists high temperature, strong acids and alkali; germ pores lack it.",
+    "100 pollen grains need 25 meioses; 100 embryo sacs need 100 meioses.",
+    "Monoecy (castor, maize) prevents autogamy only; dioecy (papaya) prevents autogamy and geitonogamy.",
+    "Coconut water = free-nuclear endosperm; white kernel = cellular endosperm; perisperm in black pepper and beet.",
+    "LH acts on Leydig cells (androgens); FSH acts on Sertoli cells (spermiogenesis factors).",
+    "Meiosis II of the human oocyte completes only after sperm entry; fertilisation occurs in the ampulla.",
+    "Foetal heart after one month; limbs and digits by end of month two; major organs by 12 weeks; first movements in month five.",
+    "Saheli: once-a-week non-steroidal pill (CDRI, Lucknow); emergency contraception within 72 hours; periodic abstinence days 10 to 17.",
+    "Incurable STIs: hepatitis B, genital herpes, HIV.",
+    "Plasmodium: sporozoites infective; liver then RBCs; fertilisation in mosquito gut; sporozoites stored in salivary glands.",
+    "Allergy: IgE, histamine and serotonin from mast cells; MALT is about 50 per cent of lymphoid tissue.",
+    "Citric acid: Aspergillus niger; acetic acid: Acetobacter aceti; butyric acid: Clostridium butylicum; lactic acid: Lactobacillus."
    ],
    "haps": [
     {
-     "f": "Calvin cycle cost of one glucose?",
-     "b": "6 turns: 18 ATP and 12 NADPH (3 ATP + 2 NADPH per CO2).",
+     "f": "Which outbreeding device prevents both autogamy and geitonogamy?",
+     "b": "Dioecy (male and female flowers on different plants), as in papaya.",
      "hot": true
     },
     {
-     "f": "C4 primary acceptor and first product?",
-     "b": "PEP accepts CO2 via PEP carboxylase, forming oxaloacetic acid (4C) in mesophyll cells."
+     "f": "Ploidy of synergid, PEN and integument if meiocyte has 2n?",
+     "b": "n, 3n and 2n respectively."
     },
     {
-     "f": "Typical embryo sac?",
-     "b": "7-celled, 8-nucleate: egg apparatus (3), antipodals (3), central cell with 2 polar nuclei."
+     "f": "Development timeline of the human foetus?",
+     "b": "Heart after 1 month; limbs and digits by month 2; major organs by 12 weeks; movements and head hair in month 5; eyelids separate by 24 weeks."
     },
     {
-     "f": "Which pyramid is never inverted?",
-     "b": "Pyramid of energy. Biomass pyramid is inverted in the sea.",
+     "f": "GIFT versus ZIFT versus IUT?",
+     "b": "GIFT: donor ovum into fallopian tube. ZIFT: zygote or embryo up to 8 blastomeres into tube. IUT: embryo with more than 8 blastomeres into uterus."
+    },
+    {
+     "f": "Where does Plasmodium fertilise and where are sporozoites stored?",
+     "b": "Fertilisation in the mosquito's stomach (gut); sporozoites stored in its salivary glands.",
      "hot": true
     },
     {
-     "f": "Value of Z in species-area relation?",
-     "b": "0.1-0.2 normally; 0.6-1.2 for very large areas such as continents."
+     "f": "Four barriers of innate immunity?",
+     "b": "Physical (skin, mucus), physiological (acid, saliva, tears), cellular (PMNL, monocytes, NK cells, macrophages), cytokine (interferons)."
     },
     {
-     "f": "Dioecy vs monoecy as outbreeding devices?",
-     "b": "Dioecy prevents autogamy and geitonogamy; monoecy prevents only autogamy."
+     "f": "Cyclosporin A and statins come from?",
+     "b": "Cyclosporin A: Trichoderma polysporum (immunosuppressant). Statins: Monascus purpureus (lower cholesterol)."
+    },
+    {
+     "f": "What happens in secondary sewage treatment?",
+     "b": "Aerobic flocs reduce BOD in aeration tanks; activated sludge is partly recycled and the rest digested anaerobically to biogas."
     }
    ],
    "questions": [
     {
-     "q": "The five kingdom classification of organisms (Monera, Protista, Fungi, Plantae, Animalia) was proposed by:",
+     "q": "Pollen grains are well preserved as fossils mainly because their exine is made of:",
      "o": [
-      "R.H. Whittaker",
-      "Carolus Linnaeus",
-      "Aristotle",
-      "Carl Woese",
-      "Ernst Mayr"
-     ],
-     "a": 0,
-     "e": "R.H. Whittaker proposed the five kingdom classification in 1969, using cell structure, body organisation, mode of nutrition, reproduction and phylogenetic relationships. Linnaeus used a two kingdom system (Plantae and Animalia) and gave binomial nomenclature. Aristotle made the earliest attempt using simple morphological characters. Carl Woese is associated with the three-domain idea, and Ernst Mayr with the biological species concept.",
-     "l": 1
-    },
-    {
-     "q": "Methanogens, which live in the guts of ruminant animals such as cows and buffaloes, belong to:",
-     "o": [
-      "Eubacteria (cyanobacteria)",
-      "Chrysophytes",
-      "Archaebacteria",
-      "Slime moulds",
-      "Mycoplasma"
-     ],
-     "a": 2,
-     "e": "Methanogens are archaebacteria. Archaebacteria live in extreme habitats: halophiles in salty areas, thermoacidophiles in hot springs and methanogens in marshy areas and the guts of ruminants. Their different cell wall structure is responsible for survival in such conditions. Methanogens produce methane (biogas) from the dung of these animals, which is used in biogas plants.",
-     "l": 1
-    },
-    {
-     "q": "Which statement about viroids is correct?",
-     "o": [
-      "They have a protein coat but no nucleic acid",
-      "They contain double-stranded DNA enclosed in a capsid",
-      "They are free RNA molecules lacking a protein coat and cause potato spindle tuber disease",
-      "They were discovered by D.J. Ivanowsky in 1892",
-      "They are prokaryotic cells without a cell wall"
-     ],
-     "a": 2,
-     "e": "Viroids, discovered by T.O. Diener in 1971, are infectious agents smaller than viruses, made of free RNA without a protein coat; the RNA has a low molecular weight. They cause potato spindle tuber disease. Ivanowsky worked on tobacco mosaic disease and viruses. Prions are infectious proteins, and mycoplasma are prokaryotes without a cell wall.",
-     "l": 2
-    },
-    {
-     "q": "Which group of protists has cell walls that form two thin overlapping shells and whose deposits form 'diatomaceous earth'?",
-     "o": [
-      "Dinoflagellates",
-      "Protozoans",
-      "Euglenoids",
-      "Slime moulds",
-      "Chrysophytes"
+      "cellulose and pectin, which resist all enzymes",
+      "lignin deposited in the germ pores",
+      "chitin, which withstands strong acids",
+      "callose, which is not degraded by any enzyme",
+      "sporopollenin, one of the most resistant organic materials known"
      ],
      "a": 4,
-     "e": "Chrysophytes include diatoms and golden algae (desmids). In diatoms the cell walls are embedded with silica, making them indestructible, and form two thin overlapping shells that fit like a soap box. Their deposits accumulate as diatomaceous earth, used in polishing and filtration of oils and syrups. Diatoms are the chief producers in the oceans. Dinoflagellates such as Gonyaulax cause red tides.",
-     "l": 2
+     "e": "The exine contains sporopollenin, which withstands high temperatures and strong acids and alkali; no enzyme that degrades it is known. The inner intine is made of cellulose and pectin, and the germ pores are the places where sporopollenin is absent. Chitin is the fungal wall polymer, and callose is not the exine material.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Sexual Reproduction in Flowering Plants'"
     },
     {
-     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): In bryophytes, the main plant body is haploid.\nReason (R): The main plant body of a bryophyte is the gametophyte, while the sporophyte is dependent on it.",
+     "q": "Consider the following statements about the angiosperm anther:\nI. A typical anther is bilobed, dithecous and tetrasporangiate.\nII. The microsporangium wall has the epidermis, endothecium, middle layers and tapetum from outside to inside.\nIII. Tapetal cells have dense cytoplasm and generally more than one nucleus.\nIV. Each microspore mother cell divides by mitosis to form a microspore tetrad.\nWhich statements are correct?",
+     "o": [
+      "I, II and III only",
+      "I and IV only",
+      "II, III and IV only",
+      "I, II, III and IV",
+      "I and II only"
+     ],
+     "a": 0,
+     "e": "A typical anther has two lobes, each with two theca, and four microsporangia; the wall layers run epidermis, endothecium, middle layers and tapetum, and the nourishing tapetal cells are often multinucleate. Statement IV is false because microspore mother cells undergo meiosis (microsporogenesis) to form haploid tetrads.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Sexual Reproduction in Flowering Plants'"
+    },
+    {
+     "q": "How many meiotic divisions are required to produce 100 pollen grains, and how many to produce 100 female gametophytes, in an angiosperm?",
+     "o": [
+      "100 and 25",
+      "25 and 25",
+      "100 and 100",
+      "25 and 100",
+      "50 and 100"
+     ],
+     "a": 3,
+     "e": "One microspore mother cell gives four microspores by one meiosis, and each becomes a pollen grain: 100 / 4 = 25 meioses. In the ovule one megaspore mother cell gives four megaspores, but only one is functional and forms the embryo sac, so 100 embryo sacs need 100 meioses (answer 25 and 100). Assuming all four megaspores survive gives the wrong value.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Sexual Reproduction in Flowering Plants'"
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Cleistogamous flowers produce assured seed set even in the absence of pollinators.\nReason (R): Cleistogamous flowers do not open at all, and their anthers and stigma lie close to each other.\nChoose the correct answer.",
      "o": [
       "Both A and R are true and R is the correct explanation of A.",
       "Both A and R are true but R is NOT the correct explanation of A.",
@@ -1228,115 +3093,54 @@
       "Both A and R are false."
      ],
      "a": 0,
-     "e": "Both are true and R explains A. In mosses and liverworts the dominant, free-living plant body is the gametophyte, which is haploid and produces sex organs (antheridia and archegonia). The diploid sporophyte remains attached to the gametophyte and derives nourishment from it. In pteridophytes, by contrast, the main plant body is a diploid sporophyte differentiated into true root, stem and leaves.",
-     "l": 2
+     "e": "In cleistogamous flowers, found with chasmogamous flowers in Viola, Oxalis and Commelina, anthers dehisce inside the closed flower and pollen reaches the nearby stigma. Because no pollinator is needed, seed set is assured. The closed structure and the closeness of anther and stigma are the cause, so R explains A.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Sexual Reproduction in Flowering Plants'"
     },
     {
-     "q": "Which feature is correctly matched with the gymnosperm in which it occurs?",
+     "q": "Which statement about pollination by water is INCORRECT?",
      "o": [
-      "Motile antherozoids swimming through soil water - Ginkgo leaves",
-      "Fruits with enclosed seeds - Pinus",
-      "Free-living gametophyte - Cedrus",
-      "Coralloid roots associated with nitrogen-fixing cyanobacteria - Cycas",
-      "Double fertilisation - Cycas"
-     ],
-     "a": 3,
-     "e": "Cycas has specialised coralloid roots associated with nitrogen-fixing cyanobacteria, while Pinus roots have fungal association (mycorrhiza). Gymnosperms have naked ovules and produce no fruits, so seeds are not enclosed. Their gametophytes are not free-living; they remain within sporangia retained on the sporophyte. Double fertilisation is a characteristic of angiosperms.",
-     "l": 2
-    },
-    {
-     "q": "Match the phylum with the correct example:\nP. Porifera\nQ. Cnidaria\nR. Platyhelminthes\nS. Aschelminthes\n(i) Ascaris\n(ii) Physalia\n(iii) Taenia\n(iv) Spongilla",
-     "o": [
-      "P-(iv), Q-(ii), R-(iii), S-(i)",
-      "P-(ii), Q-(iv), R-(i), S-(iii)",
-      "P-(iv), Q-(iii), R-(ii), S-(i)",
-      "P-(i), Q-(ii), R-(iii), S-(iv)",
-      "P-(iv), Q-(i), R-(iii), S-(ii)"
-     ],
-     "a": 0,
-     "e": "Spongilla (freshwater sponge) is a poriferan with a water canal system. Physalia (Portuguese man-of-war) is a cnidarian with cnidoblasts. Taenia (tapeworm) is a flatworm with flame cells and dorso-ventrally flattened body. Ascaris (roundworm) belongs to Aschelminthes with a pseudocoelom. Such match questions are frequent from the Animal Kingdom chapter.",
-     "l": 3
-    },
-    {
-     "q": "Arrange the taxonomic categories of mango in ascending order from species to class:",
-     "o": [
-      "Dicotyledonae, Sapindales, Anacardiaceae, Mangifera, indica",
-      "Mangifera, indica, Sapindales, Anacardiaceae, Dicotyledonae",
-      "indica, Anacardiaceae, Mangifera, Sapindales, Dicotyledonae",
-      "indica, Mangifera, Sapindales, Anacardiaceae, Dicotyledonae",
-      "indica, Mangifera, Anacardiaceae, Sapindales, Dicotyledonae"
-     ],
-     "a": 4,
-     "e": "The hierarchy is species, genus, family, order, class. For mango: species indica, genus Mangifera, family Anacardiaceae, order Sapindales and class Dicotyledonae. The option starting from Dicotyledonae is in descending order. Note that family names of plants end in -aceae and orders often end in -ales, which helps to place them quickly in a sequence question.",
-     "l": 1
-    },
-    {
-     "q": "A transverse section of a plant organ shows scattered, conjoint, closed vascular bundles surrounded by bundle sheaths, and no distinct ground tissue differentiation. The organ is most likely:",
-     "o": [
-      "Dicot root",
-      "Monocot root",
-      "Dicot stem",
-      "Monocot stem",
-      "Dicot leaf"
-     ],
-     "a": 3,
-     "e": "A monocot stem has numerous scattered vascular bundles, each surrounded by a sclerenchymatous bundle sheath; they are conjoint and closed (no cambium), and the ground tissue is not differentiated into cortex, pericycle and pith. Dicot stems have bundles arranged in a ring and open. Roots have radial bundles with xylem and phloem on different radii. Dicot leaves show differentiated palisade and spongy mesophyll.",
-     "l": 2
-    },
-    {
-     "q": "A plant family shows five epipetalous stamens, a bicarpellary syncarpous superior ovary with obliquely placed carpels, and a swollen placenta with axile placentation. The family is:",
-     "o": [
-      "Fabaceae",
-      "Solanaceae",
-      "Liliaceae",
-      "Brassicaceae",
-      "Poaceae"
+      "In Vallisneria, the female flower reaches the water surface on a long stalk.",
+      "Water hyacinth and water lily are typical water-pollinated plants.",
+      "In Vallisneria, male flowers or pollen grains are released onto the water surface and carried passively.",
+      "In sea-grasses such as Zostera, pollen grains are long and ribbon-like.",
+      "Pollen grains of most water-pollinated species are protected from wetting by a mucilaginous covering."
      ],
      "a": 1,
-     "e": "These are the classic features of Solanaceae (potato family): flowers bisexual, actinomorphic; stamens five, epipetalous; ovary bicarpellary, syncarpous, superior, bilocular, placenta swollen with many ovules, axile; carpels obliquely placed. Fabaceae has ten diadelphous stamens and a monocarpellary ovary with marginal placentation. Liliaceae has six tepals, six epiphyllous stamens and a tricarpellary ovary.",
-     "l": 3
+     "e": "Water hyacinth and water lily grow in water but their flowers emerge above the surface and are pollinated by insects or wind, as in most land plants. Water pollination is limited to about 30 genera, mostly monocots, such as Vallisneria, Hydrilla and Zostera; their surface-floating or submerged mechanisms and mucilage-coated pollen are correctly described.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Sexual Reproduction in Flowering Plants'"
     },
     {
-     "q": "The reaction centre chlorophyll a of Photosystem II has its absorption peak at:",
+     "q": "Which plant bears unisexual flowers on the same plant, so that autogamy is prevented but geitonogamy is NOT?",
      "o": [
-      "700 nm",
-      "680 nm",
-      "660 nm",
-      "730 nm",
-      "450 nm"
-     ],
-     "a": 1,
-     "e": "In PS II the reaction centre chlorophyll a absorbs maximally at 680 nm and is called P680; in PS I it absorbs at 700 nm (P700). The light harvesting complexes surround each reaction centre and contain other pigments. Red light around 660 nm and blue light are well absorbed by chlorophylls, but 660 nm is not the name of a reaction centre. PS II is associated with water splitting.",
-     "l": 1
-    },
-    {
-     "q": "How many molecules of ATP and NADPH are required in the Calvin cycle to produce one molecule of glucose?",
-     "o": [
-      "6 ATP and 6 NADPH",
-      "12 ATP and 18 NADPH",
-      "18 ATP and 12 NADPH",
-      "3 ATP and 2 NADPH",
-      "30 ATP and 12 NADPH"
+      "Papaya",
+      "Viola",
+      "Maize",
+      "Vallisneria",
+      "Pea"
      ],
      "a": 2,
-     "e": "Fixing one CO2 through carboxylation, reduction and regeneration requires 3 ATP and 2 NADPH. One glucose (C6) requires six turns of the cycle, so 6 x 3 = 18 ATP and 6 x 2 = 12 NADPH. The option 3 ATP and 2 NADPH is for one CO2. The cyclic flow of electrons can supply the extra ATP needed, since non-cyclic photophosphorylation alone produces ATP and NADPH in a fixed ratio.",
-     "l": 3
+     "e": "Castor and maize are monoecious: male and female flowers occur on the same plant, so self-pollination within a flower is impossible, but pollen can still move between flowers of the same plant (geitonogamy). Papaya and Vallisneria are dioecious, preventing both; Viola and pea have bisexual flowers that allow autogamy.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Sexual Reproduction in Flowering Plants'"
     },
     {
-     "q": "In C4 plants such as maize, the primary CO2 acceptor and the first stable product of CO2 fixation in mesophyll cells are, respectively:",
+     "q": "In a tender coconut, the coconut water and the surrounding white kernel represent, respectively:",
      "o": [
-      "RuBP and 3-PGA",
-      "RuBP and oxaloacetic acid",
-      "PEP and malic acid in bundle sheath",
-      "PEP and oxaloacetic acid",
-      "Pyruvate and 3-PGA"
+      "cellular endosperm and free-nuclear endosperm",
+      "nucellus and perisperm",
+      "embryo sac fluid and cotyledons",
+      "free-nuclear endosperm and cellular endosperm",
+      "perisperm and endosperm"
      ],
      "a": 3,
-     "e": "In the Hatch and Slack pathway, PEP (phosphoenol pyruvate, a 3-carbon molecule) in mesophyll cells accepts CO2 with the enzyme PEP carboxylase, forming the 4-carbon oxaloacetic acid (OAA). OAA is converted to malic or aspartic acid, which moves to the bundle sheath, where CO2 is released and enters the Calvin cycle using RuBisCO. Mesophyll cells lack RuBisCO; RuBP and 3-PGA are C3 features.",
-     "l": 3
+     "e": "The primary endosperm nucleus divides repeatedly without wall formation to give free-nuclear endosperm, which in coconut is the water with thousands of nuclei. Cell walls then form from the periphery, producing cellular endosperm, the white kernel. Perisperm is persistent nucellus seen in black pepper and beet, not in coconut.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Sexual Reproduction in Flowering Plants'"
     },
     {
-     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Photorespiration does not occur in C4 plants.\nReason (R): In C4 plants, the mechanism increases the CO2 concentration at the site of RuBisCO in bundle sheath cells, so the enzyme functions mainly as a carboxylase.",
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Apomixis is of great interest to the hybrid seed industry.\nReason (R): If hybrids are made into apomicts, there is no segregation of characters in the hybrid progeny, so farmers can keep using hybrid seeds year after year.\nChoose the correct answer.",
      "o": [
       "Both A and R are true and R is the correct explanation of A.",
       "Both A and R are true but R is NOT the correct explanation of A.",
@@ -1345,141 +3149,306 @@
       "Both A and R are false."
      ],
      "a": 0,
-     "e": "Both are true and R explains A. RuBisCO has a greater affinity for CO2 than O2 when CO2 is high, and binding depends on the relative concentration. The C4 pathway concentrates CO2 in bundle sheath cells, minimising the oxygenase activity, so photorespiration, which wastes ATP and releases CO2 without producing sugar, does not occur. This is why C4 plants are more productive and tolerate higher temperatures.",
-     "l": 2
+     "e": "Hybrid seeds must be bought every year because their progeny segregate and lose hybrid characters, and producing them is costly. Apomixis forms seeds without fertilisation, so the embryo is genetically identical to the parent; an apomictic hybrid would keep its hybrid characters. This is exactly why the industry is interested, so R explains A.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Sexual Reproduction in Flowering Plants'"
     },
     {
-     "q": "Given below are two statements.\nStatement I: Cyclic photophosphorylation involves only Photosystem I and produces ATP but not NADPH.\nStatement II: Oxygen is evolved during cyclic photophosphorylation because water is split by Photosystem I.\nChoose the correct answer.",
+     "q": "The meiocyte of a flowering plant has 20 chromosomes. How many chromosomes will be present in a synergid, in the primary endosperm nucleus and in a cell of the integument, respectively?",
+     "o": [
+      "20, 30 and 10",
+      "10, 20 and 20",
+      "10, 30 and 10",
+      "20, 20 and 30",
+      "10, 30 and 20"
+     ],
+     "a": 4,
+     "e": "The meiocyte is diploid (2n = 20), so n = 10. A synergid belongs to the embryo sac (n = 10); the primary endosperm nucleus forms by triple fusion (3n = 30); the integument is maternal sporophytic tissue (2n = 20). Hence the triple is synergid 10 with PEN 30 and integument 20 (answer 10 / 30 / 20). Taking the integument as haploid gives the most common mistake.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Sexual Reproduction in Flowering Plants'"
+    },
+    {
+     "q": "The interstitial cells (Leydig cells) present between the seminiferous tubules of the testis:",
+     "o": [
+      "provide nutrition to developing germ cells",
+      "synthesise and secrete androgens",
+      "produce sperms by meiosis",
+      "secrete the fluid of the seminal vesicles",
+      "store sperms until ejaculation"
+     ],
+     "a": 1,
+     "e": "Leydig cells lie in the interstitial spaces and secrete androgens, mainly testosterone; other immunologically competent cells are also present there. Sertoli cells inside the tubules nourish germ cells, spermatogonia undergo meiosis to form sperms, seminal fluid comes from accessory glands, and the epididymis stores sperms.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Human Reproduction'"
+    },
+    {
+     "q": "Which sequence correctly traces the path of sperms from their site of formation to the exterior?",
+     "o": [
+      "Seminiferous tubules, vasa efferentia, rete testis, epididymis, vas deferens, ejaculatory duct, urethra",
+      "Seminiferous tubules, rete testis, epididymis, vasa efferentia, vas deferens, ejaculatory duct, urethra",
+      "Seminiferous tubules, rete testis, vasa efferentia, epididymis, vas deferens, ejaculatory duct, urethra",
+      "Rete testis, seminiferous tubules, vasa efferentia, epididymis, ejaculatory duct, vas deferens, urethra",
+      "Seminiferous tubules, rete testis, vasa efferentia, vas deferens, epididymis, ejaculatory duct, urethra"
+     ],
+     "a": 2,
+     "e": "Sperms formed in the seminiferous tubules pass into the rete testis, then the vasa efferentia, which open into the epididymis on the posterior surface of the testis. The vas deferens ascends into the abdomen, loops over the urinary bladder and joins the duct of the seminal vesicle to form the ejaculatory duct, which opens into the urethra.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Human Reproduction'"
+    },
+    {
+     "q": "Given below are two statements.\nStatement I: LH acts on the Leydig cells and stimulates the synthesis and secretion of androgens.\nStatement II: FSH acts on the Sertoli cells and stimulates the secretion of some factors that help in the process of spermiogenesis.\nIn the light of these statements, choose the correct answer.",
      "o": [
       "Both Statement I and Statement II are correct.",
       "Both Statement I and Statement II are incorrect.",
       "Statement I is correct but Statement II is incorrect.",
       "Statement I is incorrect but Statement II is correct.",
-      "Statement II is correct only for C4 plants."
+      "Statement I is correct, and Statement II is correct only for prokaryotes."
      ],
-     "a": 2,
-     "e": "Statement I is correct: in cyclic flow, electrons from PS I return to the chlorophyll via the electron transport chain, producing only ATP; it occurs in stroma lamellae, which lack PS II and NADP reductase. Statement II is wrong: water splitting is linked to PS II, located on the inner side of the thylakoid membrane, and since PS II is not involved in cyclic flow, no O2 is released.",
-     "l": 2
+     "a": 0,
+     "e": "At puberty, increased GnRH from the hypothalamus acts on the anterior pituitary to release LH and FSH. LH targets Leydig cells, which secrete androgens that stimulate spermatogenesis, and FSH targets Sertoli cells, which secrete factors aiding spermiogenesis. Both statements are therefore correct as written.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Human Reproduction'"
     },
     {
-     "q": "In aerobic respiration in eukaryotes, the Krebs cycle takes place in:",
+     "q": "Consider the following statements about oogenesis:\nI. Oogenesis is initiated during the embryonic development stage.\nII. Primary oocytes enter prophase I of meiosis and are temporarily arrested there.\nIII. In the tertiary follicle, the primary oocyte completes meiosis I, forming a secondary oocyte and the first polar body.\nIV. The second meiotic division is completed before ovulation.\nWhich statements are correct?",
      "o": [
-      "the cytoplasm",
-      "the inner mitochondrial membrane",
-      "the intermembrane space",
-      "the thylakoid lumen",
-      "the mitochondrial matrix"
-     ],
-     "a": 4,
-     "e": "Glycolysis occurs in the cytoplasm and produces pyruvate. Pyruvate enters the mitochondrial matrix, where oxidative decarboxylation forms acetyl CoA and the TCA (Krebs) cycle occurs. The electron transport system and oxidative phosphorylation are located on the inner mitochondrial membrane, where complex V (ATP synthase) makes ATP. The thylakoid lumen is a chloroplast compartment.",
-     "l": 1
-    },
-    {
-     "q": "The respiratory quotient (RQ) for the complete oxidation of tripalmitin, according to the equation 2 C51H98O6 + 145 O2 -> 102 CO2 + 98 H2O, is approximately:",
-     "o": [
-      "1.0",
-      "1.4",
-      "0.9",
-      "0.7",
-      "0.5"
+      "I, II, III and IV",
+      "II, III and IV only",
+      "I and IV only",
+      "I, II and III only",
+      "I and III only"
      ],
      "a": 3,
-     "e": "RQ = volume of CO2 evolved / volume of O2 consumed = 102 / 145, which is approximately 0.7. Fats have RQ less than one because they are poorer in oxygen and need more O2 for oxidation. Carbohydrates have RQ = 1, proteins about 0.9, and organic acids more than 1. Anaerobic respiration can give an RQ of infinity because CO2 is produced without O2 consumption.",
-     "l": 3
+     "e": "Oogonia form a couple of million gamete mother cells in each foetal ovary; primary oocytes are arrested in prophase I, and meiosis I is completed in the tertiary follicle with unequal division producing the large secondary oocyte and a tiny first polar body. Statement IV is wrong: meiosis II is completed only when a sperm enters the secondary oocyte.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Human Reproduction'"
     },
     {
-     "q": "Under the assumptions made in NCERT's balance sheet, what is the net gain of ATP during aerobic respiration of one molecule of glucose?",
+     "q": "Match the time of pregnancy in List I with the developmental event in List II.\nP. After one month\nQ. By the end of the second month\nR. By the end of 12 weeks (first trimester)\nS. During the fifth month\n(i) Most of the major organ systems are formed\n(ii) First movements of the foetus and hair on the head appear\n(iii) The embryo's heart is formed\n(iv) The foetus develops limbs and digits",
      "o": [
-      "2 ATP",
-      "8 ATP",
-      "30 ATP",
-      "36 ATP",
-      "38 ATP"
-     ],
-     "a": 4,
-     "e": "The NCERT balance sheet calculates a net gain of 38 ATP molecules per glucose under hypothetical assumptions: a sequential, orderly pathway, NADH from glycolysis transferred into mitochondria, and no intermediates withdrawn for other compounds. In reality these assumptions do not hold, so the actual yield is lower. Glycolysis alone gives a net gain of 2 ATP, which is also the yield of fermentation.",
-     "l": 2
-    },
-    {
-     "q": "Match the plant growth regulator with its effect:\nP. Gibberellin\nQ. Cytokinin\nR. Ethylene\nS. Abscisic acid\n(i) Delays leaf senescence\n(ii) Stomatal closure under stress\n(iii) Increases length of sugarcane stem\n(iv) Promotes fruit ripening",
-     "o": [
+      "P-(iv), Q-(iii), R-(i), S-(ii)",
       "P-(iii), Q-(i), R-(iv), S-(ii)",
-      "P-(i), Q-(iii), R-(ii), S-(iv)",
       "P-(iii), Q-(iv), R-(i), S-(ii)",
-      "P-(iv), Q-(i), R-(iii), S-(ii)",
-      "P-(ii), Q-(i), R-(iv), S-(iii)"
+      "P-(iii), Q-(iv), R-(ii), S-(i)",
+      "P-(i), Q-(iv), R-(iii), S-(ii)"
+     ],
+     "a": 2,
+     "e": "NCERT gives this timeline: the heart forms after one month, limbs and digits by the end of the second month, most major organ systems by the end of the first trimester (12 weeks), and the first movements and hair on the head in the fifth month. By the end of 24 weeks the body is covered with fine hair, the eyelids separate and eyelashes form.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Human Reproduction'"
+    },
+    {
+     "q": "Mild uterine contractions called the foetal ejection reflex trigger the release of which hormone, which then causes stronger contractions leading to parturition?",
+     "o": [
+      "Progesterone from the corpus luteum",
+      "Relaxin from the placenta",
+      "hCG from the trophoblast",
+      "Prolactin from the foetal pituitary",
+      "Oxytocin from the maternal pituitary"
+     ],
+     "a": 4,
+     "e": "Signals for parturition come from the fully developed foetus and the placenta, producing the foetal ejection reflex. This triggers oxytocin release from the maternal pituitary; oxytocin causes stronger uterine contractions, which stimulate further oxytocin secretion until the baby is expelled. Progesterone maintains pregnancy instead of ending it.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Human Reproduction'"
+    },
+    {
+     "q": "For normal fertility, at least what percentage of sperms in an ejaculate must have normal shape and size, and at least what percentage must show vigorous motility?",
+     "o": [
+      "40 per cent normal and 60 per cent vigorously motile",
+      "60 per cent normal and 40 per cent vigorously motile",
+      "90 per cent normal and 50 per cent vigorously motile",
+      "50 per cent normal and 50 per cent vigorously motile",
+      "60 per cent normal and 90 per cent vigorously motile"
+     ],
+     "a": 1,
+     "e": "A human male ejaculates about 200 to 300 million sperms during a coitus. NCERT states that for normal fertility at least 60 per cent of them must have normal shape and size, and at least 40 per cent must show vigorous motility (answer 60 and 40). Interchanging the two values is the commonly offered trap.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Human Reproduction'"
+    },
+    {
+     "q": "Match the contraceptive method in List I with its description in List II.\nP. Lactational amenorrhea\nQ. LNG-20\nR. Saheli\nS. Vasectomy\n(i) Non-steroidal oral pill taken once a week, developed at CDRI, Lucknow\n(ii) Absence of menstruation during intense lactation, effective up to a maximum of six months after parturition\n(iii) Hormone-releasing IUD that makes the uterus unsuitable for implantation and the cervix hostile to sperms\n(iv) Small part of the vas deferens removed or tied up",
+     "o": [
+      "P-(iii), Q-(ii), R-(i), S-(iv)",
+      "P-(ii), Q-(i), R-(iii), S-(iv)",
+      "P-(ii), Q-(iii), R-(i), S-(iv)",
+      "P-(ii), Q-(iii), R-(iv), S-(i)",
+      "P-(iv), Q-(iii), R-(i), S-(ii)"
+     ],
+     "a": 2,
+     "e": "Lactational amenorrhea relies on the absence of ovulation during intense breastfeeding for up to six months. LNG-20 and Progestasert are hormone-releasing IUDs. Saheli, a once-a-week non-steroidal pill, came from the Central Drug Research Institute in Lucknow. Vasectomy is the male sterilisation procedure, tubectomy the female one.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Reproductive Health'"
+    },
+    {
+     "q": "Oral contraceptive pills containing progestogens or progestogen-oestrogen combinations prevent conception mainly by:",
+     "o": [
+      "killing sperms inside the vagina",
+      "inhibiting ovulation and implantation, and altering the quality of cervical mucus to retard sperm entry",
+      "increasing phagocytosis of sperms in the uterus",
+      "physically blocking the entry of sperms into the cervix",
+      "cutting off the transport of ova through the fallopian tubes"
+     ],
+     "a": 1,
+     "e": "Pills are taken daily for 21 days, starting within the first five days of the menstrual cycle, and act by inhibiting ovulation and implantation and making cervical mucus hostile to sperms. Spermicides kill sperms, IUDs increase phagocytosis, barrier methods block entry, and tubectomy interrupts ovum transport.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Reproductive Health'"
+    },
+    {
+     "q": "In the natural method of periodic abstinence, a couple avoids coitus from:",
+     "o": [
+      "day 1 to day 5 of the menstrual cycle",
+      "day 20 to day 28 of the menstrual cycle",
+      "the start of the luteal phase until menstruation",
+      "day 10 to day 17 of the menstrual cycle, when ovulation is expected",
+      "the 72 hours after any coitus"
+     ],
+     "a": 3,
+     "e": "Periodic abstinence avoids coitus during the fertile period, from day 10 to day 17 of the cycle, because ovulation is expected around that time and chances of fertilisation are high. Menstrual and late luteal days are not the fertile window, and the 72-hour period relates to emergency contraception after unprotected coitus.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Reproductive Health'"
+    },
+    {
+     "q": "Which group of sexually transmitted infections is NOT completely curable, even when detected early?",
+     "o": [
+      "Gonorrhoea, syphilis and chlamydiasis",
+      "Trichomoniasis, gonorrhoea and genital warts",
+      "Syphilis, trichomoniasis and chlamydiasis",
+      "Chlamydiasis, gonorrhoea and trichomoniasis",
+      "Hepatitis B, genital herpes and HIV infection"
+     ],
+     "a": 4,
+     "e": "NCERT notes that, except for hepatitis B, genital herpes and HIV infections, the other STIs are completely curable if detected early and treated properly. Gonorrhoea, syphilis, chlamydiasis and trichomoniasis respond to treatment. Untreated STIs may cause pelvic inflammatory diseases, abortions, still births, ectopic pregnancies, infertility or even cancer of the reproductive tract.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Reproductive Health'"
+    },
+    {
+     "q": "In which assisted reproductive technique is an ovum collected from a donor transferred into the fallopian tube of another female who cannot produce ova but can provide a suitable environment for fertilisation?",
+     "o": [
+      "GIFT",
+      "ZIFT",
+      "IUT",
+      "ICSI",
+      "IUI"
      ],
      "a": 0,
-     "e": "Spraying sugarcane with gibberellins increases stem length and yield. Cytokinins delay leaf senescence by promoting nutrient mobilisation. Ethylene promotes ripening of fruits (and is applied as ethephon). Abscisic acid is the stress hormone: it stimulates closure of stomata, induces dormancy and acts as a growth inhibitor. Auxins cause apical dominance and are used in rooting and weed control.",
-     "l": 2
+     "e": "Gamete intra-fallopian transfer (GIFT) places a donor ovum in the fallopian tube so that fertilisation occurs in vivo. ZIFT transfers a zygote or early embryo up to 8 blastomeres into the tube, IUT transfers embryos with more than 8 blastomeres into the uterus, ICSI injects a sperm directly into the ovum, and IUI places semen into the uterus.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Reproductive Health'"
     },
     {
-     "q": "A root grows by adding a constant length of 2 mm per day from an initial length of 10 mm. Which type of growth does this represent and what will be its length after 5 days?",
+     "q": "Administration of progestogens or progestogen-oestrogen combinations, or insertion of an IUD, can be used as emergency contraception if done within:",
      "o": [
-      "Geometric growth; 320 mm",
-      "Arithmetic growth; 20 mm",
-      "Geometric growth; 20 mm",
-      "Arithmetic growth; 50 mm",
-      "Sigmoid growth; 12 mm"
-     ],
-     "a": 1,
-     "e": "In arithmetic growth only one daughter cell continues to divide while the other differentiates, so growth is linear: Lt = L0 + rt = 10 + 2 x 5 = 20 mm. Geometric growth follows W1 = W0 e^(rt), giving an exponential curve, and in a limited environment it leads to a sigmoid curve. The 320 mm option comes from wrongly doubling the length each day.",
-     "l": 3
-    },
-    {
-     "q": "The innermost wall layer of the microsporangium, which nourishes the developing pollen grains, is:",
-     "o": [
-      "Endothecium",
-      "Epidermis",
-      "Middle layers",
-      "Tapetum",
-      "Exine"
+      "12 hours of coitus",
+      "7 days of coitus",
+      "the first trimester",
+      "72 hours of coitus",
+      "one month of coitus"
      ],
      "a": 3,
-     "e": "The microsporangium wall has four layers: epidermis, endothecium, middle layers and tapetum. The tapetum is the innermost layer; its cells have dense cytoplasm and generally more than one nucleus, and they nourish the developing pollen grains. The outer three layers perform protection and help in dehiscence of the anther. Exine is a layer of the pollen grain wall made of sporopollenin, not of the microsporangium.",
-     "l": 1
+     "e": "NCERT states that these methods, used within 72 hours of coitus, are very effective emergency contraceptives that can avoid possible pregnancy after rape or casual unprotected intercourse. Longer intervals are not described as emergency contraception; ending a pregnancy that has already begun falls under the separate topic of medical termination of pregnancy.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Reproductive Health'"
     },
     {
-     "q": "A typical angiosperm embryo sac at maturity is:",
+     "q": "A disease in which alveoli get filled with fluid, causing severe problems in respiration and, in severe cases, lips and finger nails turning grey to bluish, is caused by:",
      "o": [
-      "8-celled and 8-nucleate",
-      "7-celled and 8-nucleate",
-      "7-celled and 7-nucleate",
-      "8-celled and 7-nucleate",
-      "6-celled and 8-nucleate"
+      "Salmonella typhi",
+      "Rhinoviruses",
+      "Streptococcus pneumoniae and Haemophilus influenzae",
+      "Entamoeba histolytica",
+      "Wuchereria bancrofti"
+     ],
+     "a": 2,
+     "e": "These are the symptoms of pneumonia, which infects the alveoli of the lungs and spreads by inhaling droplets or aerosols from an infected person or by sharing glasses and utensils. Salmonella typhi causes typhoid, rhinoviruses cause the common cold, which affects the nose and respiratory passage but not the lungs, and the others cause amoebiasis and filariasis.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Human Health and Disease'"
+    },
+    {
+     "q": "Consider the following statements about the life cycle of Plasmodium:\nI. Plasmodium enters the human body as sporozoites through the bite of an infected female Anopheles.\nII. The parasites first multiply within liver cells and then attack red blood cells.\nIII. Fertilisation of gametes takes place in the salivary glands of the mosquito.\nIV. Male and female gametocytes develop in human red blood cells.\nWhich statements are correct?",
+     "o": [
+      "I, II and III only",
+      "II, III and IV only",
+      "I and III only",
+      "I, II, III and IV",
+      "I, II and IV only"
+     ],
+     "a": 4,
+     "e": "Sporozoites are the infective stage; they multiply asexually in liver cells and then in RBCs, whose rupture releases haemozoin. Sexual stages (gametocytes) develop in RBCs and are taken up by a biting female Anopheles. Statement III is wrong: fertilisation and development occur in the mosquito's stomach (gut), and the resulting sporozoites are stored in the salivary glands.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Human Health and Disease'"
+    },
+    {
+     "q": "Match the disease in List I with its causative organism in List II.\nP. Amoebiasis\nQ. Ringworm\nR. Filariasis\nS. Common cold\n(i) Microsporum\n(ii) Rhinovirus\n(iii) Wuchereria bancrofti\n(iv) Entamoeba histolytica",
+     "o": [
+      "P-(i), Q-(iv), R-(iii), S-(ii)",
+      "P-(iv), Q-(i), R-(iii), S-(ii)",
+      "P-(iv), Q-(iii), R-(i), S-(ii)",
+      "P-(iv), Q-(i), R-(ii), S-(iii)",
+      "P-(ii), Q-(i), R-(iii), S-(iv)"
      ],
      "a": 1,
-     "e": "The functional megaspore undergoes three successive free nuclear divisions to form eight nuclei. Six of them are surrounded by cell walls: three at the micropylar end (egg apparatus: egg and two synergids) and three antipodals at the chalazal end. The two polar nuclei remain in the large central cell. So the embryo sac is 7-celled and 8-nucleate. This is monosporic development.",
-     "l": 2
+     "e": "Amoebiasis is caused by the protozoan Entamoeba histolytica in the large intestine, with houseflies as mechanical carriers. Ringworm is caused by fungi of the genera Microsporum, Trichophyton and Epidermophyton. Filariasis (elephantiasis) is caused by Wuchereria, transmitted by female mosquitoes, and the common cold by rhinoviruses.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Human Health and Disease'"
     },
     {
-     "q": "In an angiosperm, the egg cell has 12 chromosomes. What will be the chromosome numbers in the nucellus, the endosperm and the zygote, respectively?",
+     "q": "Match the barrier of innate immunity in List I with its example in List II.\nP. Physical barrier\nQ. Physiological barrier\nR. Cellular barrier\nS. Cytokine barrier\n(i) Interferons secreted by virus-infected cells\n(ii) Skin and mucus coating of the respiratory epithelium\n(iii) Polymorpho-nuclear leukocytes, monocytes and natural killer lymphocytes\n(iv) Acid in the stomach, saliva in the mouth and tears from the eyes",
      "o": [
-      "12, 24, 24",
-      "24, 36, 24",
-      "24, 24, 36",
-      "12, 36, 24",
-      "36, 24, 12"
+      "P-(ii), Q-(iv), R-(iii), S-(i)",
+      "P-(iv), Q-(ii), R-(iii), S-(i)",
+      "P-(ii), Q-(iii), R-(iv), S-(i)",
+      "P-(ii), Q-(iv), R-(i), S-(iii)",
+      "P-(i), Q-(iv), R-(iii), S-(ii)"
      ],
-     "a": 1,
-     "e": "The egg is haploid (n = 12), so the plant is diploid with 2n = 24. The nucellus is part of the ovule, which is sporophytic tissue, so it has 24. Endosperm forms by triple fusion of a male gamete with two polar nuclei, giving 3n = 36 (primary endosperm nucleus). The zygote is formed by syngamy of male gamete and egg, so it is 2n = 24.",
-     "l": 3
+     "a": 0,
+     "e": "Innate immunity is non-specific and present at birth. Skin and mucus physically stop entry; stomach acid, saliva and tears are physiological barriers; neutrophils, monocytes, natural killer lymphocytes and macrophages are cellular barriers that phagocytose microbes; interferons from virus-infected cells protect non-infected cells.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Human Health and Disease'"
     },
     {
-     "q": "Development of more than one embryo in a seed, as seen in many citrus and mango varieties, is called:",
+     "q": "A person bitten by a snake is given an injection of antivenin. This is an example of:",
      "o": [
-      "Parthenocarpy",
-      "Geitonogamy",
-      "Apogamy only",
-      "Polyembryony",
-      "Perisperm formation"
+      "active immunisation with an attenuated pathogen",
+      "natural active immunity",
+      "passive immunisation with preformed antibodies",
+      "innate immunity by physiological barriers",
+      "autoimmunity against the venom"
      ],
-     "a": 3,
-     "e": "Polyembryony is the occurrence of more than one embryo in a seed. In many citrus and mango varieties, some nucellar cells divide, protrude into the embryo sac and develop into embryos without fertilisation, a form of apomixis. Parthenocarpy is fruit formation without fertilisation (banana). Geitonogamy is pollination between flowers of the same plant. Perisperm is persistent nucellus, as in black pepper and beet.",
-     "l": 2
+     "a": 2,
+     "e": "When a quick response is needed, as with snake bite or tetanus, preformed antibodies or antitoxins are injected directly; this is passive immunisation, which acts immediately but gives no memory. Active immunity develops when the body produces its own antibodies after exposure to antigens, as in vaccination, and takes time.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Human Health and Disease'"
     },
     {
-     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Dioecy prevents both autogamy and geitonogamy.\nReason (R): In dioecious plants, male and female flowers are present on different plants.",
+     "q": "In an allergic reaction, the antibodies produced and the chemicals released from mast cells are, respectively:",
+     "o": [
+      "IgG type; interferons",
+      "IgA type; adrenaline and nor-adrenaline",
+      "IgM type; histamine and heparin only",
+      "IgE type; insulin and glucagon",
+      "IgE type; histamine and serotonin"
+     ],
+     "a": 4,
+     "e": "Allergy is an exaggerated response to allergens such as pollen, mites and animal dander. IgE antibodies are produced, and mast cells release histamine and serotonin, causing sneezing, watery eyes, running nose and difficulty in breathing. Antihistamines, adrenaline and steroids quickly reduce the symptoms, so adrenaline is a drug, not a mediator.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Human Health and Disease'"
+    },
+    {
+     "q": "Given below are two statements.\nStatement I: The bone marrow and the thymus are primary lymphoid organs where immature lymphocytes differentiate into antigen-sensitive lymphocytes.\nStatement II: The spleen, lymph nodes and tonsils are also primary lymphoid organs, because lymphocytes first become antigen-sensitive there.\nIn the light of these statements, choose the correct answer.",
+     "o": [
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is correct but Statement II is incorrect.",
+      "Statement I is incorrect but Statement II is correct.",
+      "Statement I is correct, and Statement II is correct only for prokaryotes."
+     ],
+     "a": 2,
+     "e": "Statement I is correct: bone marrow and thymus are the primary lymphoid organs where lymphocytes mature. Statement II is wrong: spleen, lymph nodes, tonsils, Peyer's patches, appendix and MALT are secondary lymphoid organs, to which mature lymphocytes migrate and where they interact with antigens and proliferate into effector cells. MALT forms about half of all lymphoid tissue.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Human Health and Disease'"
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Cancer cells grow and divide uncontrollably to form masses of cells called tumours.\nReason (R): Normal cells show contact inhibition, by which contact with other cells inhibits their uncontrolled growth, and cancer cells have lost this property.\nChoose the correct answer.",
      "o": [
       "Both A and R are true and R is the correct explanation of A.",
       "Both A and R are true but R is NOT the correct explanation of A.",
@@ -1488,138 +3457,149 @@
       "Both A and R are false."
      ],
      "a": 0,
-     "e": "Both are true and R explains A. If male and female flowers are borne on separate plants, as in papaya, self-pollination within a flower (autogamy) and between flowers of the same plant (geitonogamy) are both impossible. Monoecy, as in castor and maize, prevents autogamy but not geitonogamy. Other outbreeding devices include self-incompatibility and asynchronous release of pollen and stigma receptivity.",
-     "l": 3
+     "e": "In normal cells, growth and differentiation are highly regulated, and contact inhibition stops division when cells touch neighbours. Cancer cells lose contact inhibition, so they keep dividing and form tumours; malignant tumours may spread by metastasis. The loss of contact inhibition explains the uncontrolled growth, so R explains A.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Human Health and Disease'"
     },
     {
-     "q": "An orchid growing as an epiphyte on a mango branch, and barnacles growing on the back of a whale, are examples of:",
+     "q": "Match the drug in List I with its source or effect in List II.\nP. Heroin\nQ. Cannabinoids\nR. Cocaine\nS. Atropa belladonna and Datura\n(i) Interferes with the transport of the neurotransmitter dopamine\n(ii) Plants with hallucinogenic properties\n(iii) Depressant that slows down body functions; obtained by acetylation of morphine\n(iv) Known for their effects on the cardiovascular system",
      "o": [
-      "Mutualism",
-      "Parasitism",
-      "Amensalism",
-      "Commensalism",
-      "Competition"
+      "P-(iv), Q-(iii), R-(i), S-(ii)",
+      "P-(iii), Q-(i), R-(iv), S-(ii)",
+      "P-(iii), Q-(iv), R-(ii), S-(i)",
+      "P-(iii), Q-(iv), R-(i), S-(ii)",
+      "P-(i), Q-(iv), R-(iii), S-(ii)"
      ],
      "a": 3,
-     "e": "In commensalism one species benefits and the other is neither harmed nor benefited (+, 0). The orchid gets support and light, while the mango tree is unaffected; barnacles get a habitat and transport without harming the whale. Mutualism is (+, +), as in lichens and mycorrhizae; amensalism is (-, 0); parasitism (+, -); competition (-, -). The cattle egret and grazing cattle is another commensal example.",
-     "l": 1
+     "e": "Heroin (smack, diacetylmorphine) is an opioid depressant made by acetylating morphine from the latex of Papaver somniferum. Cannabinoids from Cannabis sativa act on cannabinoid receptors and affect the cardiovascular system. Cocaine from Erythroxylum coca interferes with dopamine transport, and Atropa belladonna and Datura are hallucinogenic plants.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Human Health and Disease'"
     },
     {
-     "q": "A population grows according to the logistic equation dN/dt = rN[(K - N)/K]. If r = 0.1 per year, K = 1000 and the present population N = 500, the growth rate at this moment is:",
+     "q": "Which of the following is a side-effect of anabolic steroid abuse seen in FEMALES but not listed for males?",
      "o": [
-      "50 individuals per year",
-      "25 individuals per year",
-      "100 individuals per year",
-      "10 individuals per year",
-      "0 individuals per year"
+      "Increased aggressiveness and mood swings",
+      "Enlargement of the clitoris and deepening of the voice",
+      "Depression",
+      "Acne and premature baldness",
+      "Reduction in the size of the testicles"
      ],
      "a": 1,
-     "e": "Substituting: dN/dt = 0.1 x 500 x (1000 - 500)/1000 = 0.1 x 500 x 0.5 = 25 individuals per year. Without the resistance term, exponential growth would give 50 per year. When N = K the growth rate becomes zero. In logistic growth, the rate is highest at N = K/2, which is the case here. This Verhulst-Pearl model is considered more realistic than exponential growth.",
-     "l": 3
+     "e": "In females, anabolic steroids cause masculinisation, abnormal menstrual cycles, excessive facial and body hair, enlargement of the clitoris and deepening of the voice. Aggressiveness, mood swings and depression occur in both sexes, while acne, premature baldness, reduced testicle size, decreased sperm production and breast enlargement are listed for males.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Human Health and Disease'"
     },
     {
-     "q": "Which ecological pyramid can never be inverted in any ecosystem?",
+     "q": "The large holes in Swiss cheese are due to the production of a large amount of carbon dioxide by:",
      "o": [
-      "Pyramid of numbers",
-      "Pyramid of biomass",
-      "Pyramid of energy",
-      "Both pyramids of numbers and biomass",
-      "Pyramid of standing crop"
+      "Lactobacillus acidophilus",
+      "Saccharomyces cerevisiae",
+      "Penicillium roquefortii",
+      "Propionibacterium sharmanii",
+      "Acetobacter aceti"
      ],
-     "a": 2,
-     "e": "The pyramid of energy is always upright because energy is lost as heat at each step, so the energy at a lower trophic level is always more than that at a higher level. The pyramid of biomass in the sea is generally inverted, since the biomass of fishes exceeds that of phytoplankton. Pyramids of numbers can be inverted, for example a single tree supporting many insects.",
-     "l": 1
+     "a": 3,
+     "e": "Propionibacterium sharmanii releases a large amount of CO2 during ripening, producing the characteristic holes of Swiss cheese. Lactic acid bacteria convert milk to curd, baker's yeast leavens dough, fungi ripen Roquefort cheese to give a particular flavour, and Acetobacter aceti produces acetic acid.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Microbes in Human Welfare'"
     },
     {
-     "q": "If producers in a food chain fix 10,000 J of energy, how much energy is expected to be available to the tertiary consumer according to the 10 per cent law?",
+     "q": "Match the organic acid in List I with the microbe used for its commercial production in List II.\nP. Citric acid\nQ. Acetic acid\nR. Butyric acid\nS. Lactic acid\n(i) Clostridium butylicum\n(ii) Lactobacillus\n(iii) Aspergillus niger\n(iv) Acetobacter aceti",
      "o": [
-      "1000 J",
-      "100 J",
-      "10 J",
-      "1 J",
-      "0.1 J"
-     ],
-     "a": 2,
-     "e": "Lindeman's 10 per cent law states that only about 10 per cent of energy is transferred from one trophic level to the next. Producers (10,000 J) to primary consumers 1000 J, to secondary consumers 100 J, to tertiary consumers 10 J. A common mistake is to stop one level early. This progressive decrease limits the length of food chains to usually 3-4 or at most 5 trophic levels.",
-     "l": 2
-    },
-    {
-     "q": "Which sequence correctly represents the steps of decomposition of detritus?",
-     "o": [
-      "Fragmentation, catabolism, leaching, mineralisation, humification",
-      "Leaching, fragmentation, mineralisation, catabolism, humification",
-      "Catabolism, fragmentation, leaching, mineralisation, humification",
-      "Humification, fragmentation, leaching, catabolism, mineralisation",
-      "Fragmentation, leaching, catabolism, humification, mineralisation"
-     ],
-     "a": 4,
-     "e": "Detritivores such as earthworms first break detritus into smaller particles (fragmentation). Water-soluble inorganic nutrients go down into the soil and precipitate as salts (leaching). Bacterial and fungal enzymes degrade detritus (catabolism). Humus, a dark amorphous substance resistant to microbial action, accumulates (humification), and is slowly degraded to release inorganic nutrients (mineralisation). Warm, moist, oxygen-rich conditions favour decomposition.",
-     "l": 2
-    },
-    {
-     "q": "In an ecosystem, if gross primary productivity is 1500 kcal per square metre per year and respiration losses of producers are 600 kcal per square metre per year, the net primary productivity is:",
-     "o": [
-      "2100 kcal per square metre per year",
-      "900 kcal per square metre per year",
-      "600 kcal per square metre per year",
-      "2.5 kcal per square metre per year",
-      "1500 kcal per square metre per year"
+      "P-(iv), Q-(iii), R-(i), S-(ii)",
+      "P-(iii), Q-(iv), R-(i), S-(ii)",
+      "P-(iii), Q-(i), R-(iv), S-(ii)",
+      "P-(iii), Q-(iv), R-(ii), S-(i)",
+      "P-(ii), Q-(iv), R-(i), S-(iii)"
      ],
      "a": 1,
-     "e": "Net primary productivity = GPP - R = 1500 - 600 = 900 kcal per square metre per year. GPP is the rate of production of organic matter during photosynthesis; a considerable amount is used by plants in respiration. NPP is the biomass available for consumption by heterotrophs (herbivores and decomposers). Secondary productivity is the rate of formation of new organic matter by consumers.",
-     "l": 1
+     "e": "NCERT lists Aspergillus niger (a fungus) for citric acid, Acetobacter aceti for acetic acid, Clostridium butylicum for butyric acid and Lactobacillus for lactic acid; yeast (Saccharomyces cerevisiae) produces ethanol commercially. Aspergillus niger and Acetobacter aceti are the pair most often interchanged.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Microbes in Human Welfare'"
     },
     {
-     "q": "In the species-area relationship log S = log C + Z log A, the value of Z for very large areas such as entire continents is found to be much steeper, in the range of:",
-     "o": [
-      "0.01 to 0.05",
-      "0.1 to 0.2",
-      "0.6 to 1.2",
-      "2 to 5",
-      "Exactly 1.0 in all cases"
-     ],
-     "a": 2,
-     "e": "Alexander von Humboldt observed that species richness increases with explored area up to a limit. On a log scale, the relationship is a straight line with slope Z. For smaller areas, Z typically lies between 0.1 and 0.2 regardless of taxonomic group or region, but for very large areas like whole continents the slope is much steeper, about 0.6 to 1.2, as in frugivorous birds and mammals of tropical forests.",
-     "l": 3
-    },
-    {
-     "q": "Which of the following correctly lists the 'Evil Quartet', the four major causes of biodiversity loss?",
-     "o": [
-      "Ozone depletion, acid rain, eutrophication, biomagnification only",
-      "Climate change, earthquakes, volcanoes, floods",
-      "Habitat loss, sacred groves, hotspots, gene banks",
-      "Mutation, genetic drift, gene flow, natural selection",
-      "Habitat loss and fragmentation, over-exploitation, alien species invasions, co-extinctions"
-     ],
-     "a": 4,
-     "e": "The Evil Quartet describes habitat loss and fragmentation (the most important cause), over-exploitation (for example Steller's sea cow and passenger pigeon), alien species invasions (Nile perch in Lake Victoria; Parthenium, Lantana, water hyacinth; African catfish Clarias gariepinus) and co-extinctions (a host fish and its specific parasites). Sacred groves and gene banks are conservation tools, not causes of loss.",
-     "l": 1
-    },
-    {
-     "q": "Given below are two statements.\nStatement I: Biodiversity hotspots are regions with very high species richness and a high degree of endemism; India has parts of three of them.\nStatement II: Although all hotspots together cover less than 2 per cent of the Earth's land area, they harbour a very large share of the world's species.\nChoose the correct answer.",
+     "q": "Given below are two statements.\nStatement I: Cyclosporin A, produced by the fungus Trichoderma polysporum, is used to lower blood cholesterol in heart patients.\nStatement II: Statins, produced by the yeast Monascus purpureus, lower blood cholesterol by competitively inhibiting the enzyme responsible for cholesterol synthesis.\nIn the light of these statements, choose the correct answer.",
      "o": [
       "Both Statement I and Statement II are correct.",
       "Both Statement I and Statement II are incorrect.",
       "Statement I is correct but Statement II is incorrect.",
       "Statement I is incorrect but Statement II is correct.",
-      "Statement II is correct only for marine ecosystems."
+      "Statement I is correct, and Statement II is correct only for prokaryotes."
      ],
-     "a": 0,
-     "e": "Both statements are correct. The number of hotspots worldwide is now 34. Three of them, the Western Ghats and Sri Lanka, Indo-Burma and the Himalaya, cover India's biodiversity-rich regions. Together, hotspots cover less than 2 per cent of the Earth's land area, yet their strict protection could reduce ongoing mass extinctions by almost 30 per cent. Hotspots are an in situ conservation strategy.",
-     "l": 2
+     "a": 3,
+     "e": "Statement I is incorrect: cyclosporin A from Trichoderma polysporum is an immunosuppressive agent used in organ-transplant patients, not a cholesterol-lowering drug. Statement II is correct: statins from Monascus purpureus are competitive inhibitors of the enzyme catalysing cholesterol synthesis and are commercialised as blood-cholesterol lowering agents.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Microbes in Human Welfare'"
     },
     {
-     "q": "The 'rivet popper' hypothesis, which compares species in an ecosystem to rivets in an aeroplane, was proposed by:",
+     "q": "Streptokinase, produced by Streptococcus and modified by genetic engineering, is used as:",
      "o": [
-      "David Tilman",
-      "Edward Wilson",
-      "Alexander von Humboldt",
-      "Robert May",
-      "Paul Ehrlich"
+      "an immunosuppressant in organ transplants",
+      "a cholesterol-lowering agent",
+      "an enzyme in detergents to remove oily stains",
+      "an antibiotic against Staphylococci",
+      "a clot buster to remove clots from blood vessels of patients who have had a myocardial infarction"
      ],
      "a": 4,
-     "e": "Paul Ehrlich, a Stanford ecologist, proposed the rivet popper hypothesis: the ecosystem is the aeroplane and species are rivets. Losing a few rivets may not affect flight, but as more are lost the plane becomes dangerously weak; loss of rivets on key parts like wings (key species driving major functions) is more serious. David Tilman's experiments linked diversity to stable productivity, and Robert May estimated global species diversity at about 7 million.",
-     "l": 2
+     "e": "Streptokinase dissolves blood clots and is given to patients after myocardial infarction (heart attack). Cyclosporin A is the immunosuppressant, statins lower cholesterol, lipases are used in detergents, and penicillin, not streptokinase, was the antibiotic first noticed acting on Staphylococci.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Microbes in Human Welfare'"
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): During secondary treatment of sewage, the BOD of the effluent is significantly reduced.\nReason (R): Flocs of aerobic bacteria and fungal filaments grow vigorously in aeration tanks and consume the major part of the organic matter in the effluent.\nChoose the correct answer.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "BOD is the amount of oxygen that would be consumed if all the organic matter in one litre of water were oxidised by bacteria. In the aeration tanks of secondary (biological) treatment, constant agitation lets flocs of aerobic microbes oxidise most organic matter, so BOD falls; the effluent then settles to form activated sludge. R explains A.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Microbes in Human Welfare'"
+    },
+    {
+     "q": "Match the biocontrol agent in List I with its target or feature in List II.\nP. Ladybird\nQ. Dragonflies\nR. Bacillus thuringiensis\nS. Nucleopolyhedrovirus\n(i) Butterfly caterpillars\n(ii) Mosquitoes\n(iii) Aphids\n(iv) Species-specific, narrow-spectrum insecticidal applications",
+     "o": [
+      "P-(ii), Q-(iii), R-(i), S-(iv)",
+      "P-(iii), Q-(ii), R-(i), S-(iv)",
+      "P-(iii), Q-(ii), R-(iv), S-(i)",
+      "P-(iii), Q-(i), R-(ii), S-(iv)",
+      "P-(i), Q-(ii), R-(iii), S-(iv)"
+     ],
+     "a": 1,
+     "e": "Ladybirds feed on aphids and dragonflies on mosquitoes. Dried spores of Bacillus thuringiensis sprayed on plants are eaten by insect larvae and kill butterfly caterpillars while leaving other insects unharmed. Baculoviruses of the genus Nucleopolyhedrovirus attack specific insects and other arthropods, so they suit species-specific, narrow-spectrum IPM programmes.",
+     "l": 2,
+     "k": "NCERT Biology Class 12, chapter 'Microbes in Human Welfare'"
+    },
+    {
+     "q": "Which statement about biofertilisers is INCORRECT?",
+     "o": [
+      "Azospirillum and Azotobacter are free-living bacteria that fix atmospheric nitrogen in the soil.",
+      "Fungi of the genus Glomus form mycorrhiza and absorb phosphorus from soil for the plant.",
+      "Rhizobium is a free-living bacterium that fixes nitrogen in the soil without forming any association with plants.",
+      "Anabaena, Nostoc and Oscillatoria are cyanobacteria that fix atmospheric nitrogen.",
+      "Blue-green algae add organic matter to the soil and increase its fertility in paddy fields."
+     ],
+     "a": 2,
+     "e": "Rhizobium is a symbiotic bacterium that fixes nitrogen in the root nodules of leguminous plants; it is the free-living Azospirillum and Azotobacter that enrich soil nitrogen on their own. Mycorrhizal Glomus improves phosphorus uptake and resistance to root-borne pathogens, salinity and drought, and cyanobacteria are important biofertilisers in paddy fields.",
+     "l": 3,
+     "k": "NCERT Biology Class 12, chapter 'Microbes in Human Welfare'"
+    },
+    {
+     "q": "Penicillin was discovered when a mould was found inhibiting bacteria in an unwashed culture plate. Who made this observation, and on which bacteria was he working?",
+     "o": [
+      "Louis Pasteur, working on Streptococci",
+      "Ernest Chain, working on Salmonella",
+      "Howard Florey, working on Clostridium",
+      "Selman Waksman, working on Mycobacterium",
+      "Alexander Fleming, working on Staphylococci"
+     ],
+     "a": 4,
+     "e": "Alexander Fleming, working on Staphylococci, noticed that they could not grow around a mould, Penicillium notatum, and the chemical was named penicillin. Its full potential as an effective antibiotic was established later by Ernest Chain and Howard Florey; all three shared the Nobel Prize in 1945. Penicillin was used extensively to treat wounded soldiers in World War II.",
+     "l": 1,
+     "k": "NCERT Biology Class 12, chapter 'Microbes in Human Welfare'"
     }
    ]
   }
