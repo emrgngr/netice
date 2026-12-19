@@ -17,6 +17,7 @@ import '../core/flavor.dart';
 import '../core/kolluk_basucu.dart';
 import '../core/kolluk_kutuphane.dart';
 import '../core/kolluk_rehber.dart';
+import '../core/kolluk_sartlar.dart';
 import '../core/kolluk_sozluk.dart';
 import '../core/mevzuat_kaynak.dart';
 import '../core/models.dart';
@@ -45,10 +46,11 @@ import 'widgets.dart';
 void _push(BuildContext context, Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
 
 /// Sekmeler (sıra = ekrandaki sıra).
-enum KollukSekme { basla, teskilat, hatalar, mevzuat, kutuphane, anlatim, hap, soru, sozluk, kariyer }
+enum KollukSekme { basla, sinav, teskilat, hatalar, mevzuat, kutuphane, anlatim, hap, soru, sozluk, kariyer }
 
 String _sekmeAdi(KollukSekme s) => switch (s) {
       KollukSekme.basla => AppFlavor.kolluk ? tr('Görev yolu') : tr('Başla'),
+      KollukSekme.sinav => tr('Sınavım'),
       KollukSekme.teskilat => tr('Teşkilatlar'),
       KollukSekme.hatalar => tr('Hatalar ve yanlışlar'),
       KollukSekme.mevzuat => tr('Mevzuat'),
@@ -62,6 +64,7 @@ String _sekmeAdi(KollukSekme s) => switch (s) {
 
 IconData _sekmeSimge(KollukSekme s) => switch (s) {
       KollukSekme.basla => Icons.flag_rounded,
+      KollukSekme.sinav => Icons.assignment_turned_in_outlined,
       KollukSekme.teskilat => Icons.account_tree_outlined,
       KollukSekme.hatalar => Icons.rule_rounded,
       KollukSekme.mevzuat => Icons.gavel_rounded,
@@ -98,6 +101,7 @@ class NeticeKollukScreen extends StatelessWidget {
 
   static Widget _govde(KollukSekme s) => switch (s) {
         KollukSekme.basla => const _Basla(),
+        KollukSekme.sinav => const _Sinavim(),
         KollukSekme.teskilat => const KollukTeskilatlarSekmesi(),
         KollukSekme.hatalar => const KollukHatalarSekmesi(),
         KollukSekme.mevzuat => const _Mevzuat(),
@@ -245,6 +249,7 @@ class _Basla extends StatelessWidget {
             icon: _sekmeSimge(s),
             title: _sekmeAdi(s),
             text: switch (s) {
+              KollukSekme.sinav => tr('{0} kolluk sınavı: seç, dersi, konusu, soru bankası ve mevzuatı hazır gelsin', [kollukSinavlari.length]),
               KollukSekme.teskilat => tr('{0} teşkilat, 6 kategori: görev alanı, yetkiler, mevzuat', [kollukTeskilatlari.length]),
               KollukSekme.hatalar => tr('Sahada ve masada {0} sık hata, {1} doğru bilinen yanlış', [kollukHatalari.length, yanlisBilinenler.length]),
               KollukSekme.mevzuat => tr('8 mevzuat bölümü ve {0} resmî metin', [kollukKanunlari.length]),
@@ -591,6 +596,254 @@ class _Hap extends StatelessWidget {
             ),
       ]),
     ]);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Sınavım: sınavı seç, içeriği otomatik gelsin
+// ---------------------------------------------------------------------------
+
+/// Kolluk sınavlarının kümeleri (ekrandaki sıra). Listede olmayan yeni bir
+/// kolluk sınavı "Diğer kolluk ve güvenlik" kümesine düşer; hiçbiri kaybolmaz.
+const _sinavKumeleri = <(String, IconData, List<String>)>[
+  ('Polis', Icons.local_police_outlined, ['guv_polis_akademisi', 'guv_polis_okullari', 'guv_komiser_terfi', 'guv_ozel_harekat', 'guv_bekci']),
+  ('Jandarma ve Sahil Güvenlik', Icons.shield_outlined, ['guv_jsga', 'guv_jandarma_astsubay', 'guv_korucu']),
+  ('Askerî', Icons.military_tech_outlined, ['guv_msu', 'guv_amyo', 'guv_uzman_cavus', 'guv_tsk_terfi']),
+];
+
+/// Sınavları kümelere ayırır: (küme adı, simge, sınavlar).
+List<(String, IconData, List<Exam>)> kollukSinavKumeleri() {
+  final tum = kollukSinavlari;
+  final kullanilan = <String>{};
+  final sonuc = <(String, IconData, List<Exam>)>[];
+  for (final (ad, simge, ids) in _sinavKumeleri) {
+    final liste = [for (final e in tum) if (ids.contains(e.id)) e];
+    kullanilan.addAll(liste.map((e) => e.id));
+    if (liste.isNotEmpty) sonuc.add((ad, simge, liste));
+  }
+  final diger = [for (final e in tum) if (!kullanilan.contains(e.id)) e];
+  if (diger.isNotEmpty) sonuc.add(('Diğer kolluk ve güvenlik', Icons.verified_user_outlined, diger));
+  return sonuc;
+}
+
+/// Seçilen sınavın otomatik hazırlanan paketi: dersler, konular, sorular,
+/// hap bilgiler ve ilgili resmî metinler (sınavın derslerinden türetilir).
+class KollukSinavPaketi {
+  final Exam exam;
+  final List<Subject> dersler;
+  final List<Topic> konular;
+  final List<Kanun> mevzuat;
+  KollukSinavPaketi._(this.exam, this.dersler, this.konular, this.mevzuat);
+
+  factory KollukSinavPaketi(String examId) {
+    final e = Content.exam(examId);
+    final dersler = [for (final s in Content.subjectsOf(e.id)) if (s.topics.isNotEmpty) s];
+    final konular = [for (final s in dersler) ...s.topics];
+    final ids = {for (final t in konular) t.id};
+    final mevzuat = [for (final k in kanunlar) if (k.konular.any(ids.contains)) k];
+    return KollukSinavPaketi._(e, dersler, konular, mevzuat);
+  }
+
+  int get soru => konular.fold(0, (a, t) => a + t.questions.length);
+  int get hap => konular.fold(0, (a, t) => a + t.haps.length);
+}
+
+/// Bu sınava bağlı görev yolu (rol); yoksa null.
+String? sinavinRolu(String examId) {
+  for (final r in kollukRolleri) {
+    if (r.sinavlar.contains(examId)) return r.id;
+  }
+  return null;
+}
+
+class _Sinavim extends StatefulWidget {
+  const _Sinavim();
+
+  @override
+  State<_Sinavim> createState() => _SinavimState();
+}
+
+class _SinavimState extends State<_Sinavim> {
+  bool _tumMevzuat = false;
+
+  void _sec(BuildContext context, Exam e) {
+    final p = ProgressScope.of(context);
+    p.setActiveExam(e.id);
+    if (sinavinRolu(e.id) case final rol?) p.setKollukRol(rol);
+    setState(() => _tumMevzuat = false);
+    // Paket en üstte açılır: sayfayı başa kaydır ([context] kartın kendi
+    // bağlamıdır; en yakın dikey kaydırılabilir alan sayfanın listesi).
+    Scrollable.maybeOf(context, axis: Axis.vertical)?.position.animateTo(0, duration: const Duration(milliseconds: 350), curve: Curves.easeOutCubic);
+    final n = KollukSinavPaketi(e.id);
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(
+        content: Text(tr('{0} seçildi: {1} ders, {2} konu, {3} soru ve {4} resmî metin hazır.', [e.name, n.dersler.length, n.konular.length, fmtInt(n.soru), n.mevzuat.length])),
+      ));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final p = ProgressScope.of(context);
+    final kumeler = kollukSinavKumeleri();
+    final secili = kollukSinavlari.any((e) => e.id == p.activeExam) ? p.activeExam : null;
+    final paket = secili == null ? null : KollukSinavPaketi(secili);
+    return PageBody(max: 980, children: [
+      Text(tr('Hazırlandığın kolluk sınavını seç; o sınavın dersleri, konu anlatımları, soru bankası, hap bilgileri ve mevzuatı otomatik hazırlanır.'),
+          style: TextStyle(color: c.sub, height: 1.4)),
+      // Seçili sınavın paketi en üstte; sınav listesi altında (değiştirmek için).
+      if (paket != null) ..._paket(context, paket),
+      if (paket != null) SectionTitle(tr('Sınavını değiştir')),
+      for (final (ad, simge, sinavlar) in kumeler) ...[
+        SectionTitle(tr(ad)),
+        TileGrid(children: [
+          for (final e in sinavlar)
+            Builder(
+              key: ValueKey('ksinav-${e.id}'),
+              builder: (tile) => ChoiceTile(
+                selected: e.id == secili,
+                onTap: () => _sec(tile, e),
+              title: Row(children: [
+                Icon(simge, size: 20, color: c.accInk),
+                const SizedBox(width: 8),
+                Expanded(child: Text(tr(e.name), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, height: 1.25))),
+              ]),
+              subtitle: Text(
+                tr('{0} ders · {1} soru', [Content.subjectsOf(e.id).where((s) => s.topics.isNotEmpty).length, fmtInt(Content.topicsOf(e.id).fold(0, (a, t) => a + t.questions.length))]),
+                style: TextStyle(color: c.sub, fontSize: 12.5),
+              ),
+            )),
+        ]),
+      ],
+      const SizedBox(height: 10),
+      Text(tr('Sınav içeriği sınavın derslerinden otomatik oluşur. Resmî soru sayısı, süre ve tarih için kurumun güncel kılavuzuna bakın.'),
+          style: TextStyle(color: c.mute, fontSize: 12, height: 1.4)),
+    ]);
+  }
+
+  List<Widget> _paket(BuildContext context, KollukSinavPaketi n) {
+    final c = context.c;
+    final e = n.exam;
+    final rol = sinavinRolu(e.id);
+    final sik = [for (final t in n.konular) ...t.haps.where((h) => h.hot)];
+    final haplar = [for (final t in n.konular) ...t.haps];
+    final mevzuat = _tumMevzuat ? n.mevzuat : n.mevzuat.take(8).toList();
+    Widget stat(String v, String l) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text(v, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 20)),
+          Text(l, style: TextStyle(color: Colors.white.withValues(alpha: .85), fontSize: 12)),
+        ]);
+    return [
+      const SizedBox(height: 14),
+      SCard(
+        key: const ValueKey('ksinav-paket'),
+        gradient: heroGradient(c),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text(tr('Sınavına özel hazırlık paketi'), style: const TextStyle(color: Color(0xFFF6DC8C), fontWeight: FontWeight.w800)),
+          const SizedBox(height: 2),
+          Text(tr(e.name), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 21, height: 1.2)),
+          const SizedBox(height: 12),
+          Wrap(spacing: 22, runSpacing: 10, children: [
+            stat('${n.dersler.length}', tr('ders')),
+            stat(fmtInt(n.konular.length), tr('konu')),
+            stat(fmtInt(n.soru), tr('soru')),
+            stat(fmtInt(n.hap), tr('hap bilgi')),
+            if (n.mevzuat.isNotEmpty) stat('${n.mevzuat.length}', tr('resmî metin')),
+          ]),
+        ]),
+      ),
+      const SizedBox(height: 12),
+      TileGrid(children: [
+        FeatureTile(
+          key: const ValueKey('ksinav-prova'),
+          icon: Icons.timer_outlined,
+          title: tr('Sınav provası'),
+          text: tr('{0} soru, {1} dakika; bu sınavın bütün derslerinden', [e.questionCount, e.minutes]),
+          onTap: () => kollukQuiz(context, tr('{0}: sınav provası', [tr(e.name)]), kollukKarma(n.konular, e.questionCount), mode: QuizMode.exam, timeLimit: e.minutes * 60),
+        ),
+        FeatureTile(
+          icon: Icons.shuffle_rounded,
+          title: tr('Karma test'),
+          text: tr('20 soru; her sorudan sonra açıklama'),
+          onTap: () => kollukQuiz(context, tr('{0}: karma test', [tr(e.name)]), kollukKarma(n.konular, 20)),
+        ),
+        FeatureTile(
+          key: const ValueKey('ksinav-banka'),
+          icon: Icons.inventory_2_outlined,
+          title: tr('Soru bankası'),
+          text: tr('Bu sınavın {0} sorusu; derse ve konuya göre süz', [fmtInt(n.soru)]),
+          onTap: () => QuestionBankScreen.open(context, examId: e.id),
+        ),
+        if (sik.isNotEmpty)
+          FeatureTile(
+            icon: Icons.local_fire_department_outlined,
+            title: tr('Sık çıkan hap bilgiler'),
+            text: tr('Bu sınavın derslerinden en çok sorulanlar'),
+            trailing: fmtInt(sik.length),
+            onTap: () => _push(context, HapScreen(title: tr('{0}: sık çıkanlar', [tr(e.name)]), haps: sik)),
+          ),
+        if (haplar.isNotEmpty)
+          FeatureTile(
+            icon: Icons.medication_outlined,
+            title: tr('Hap kartları'),
+            text: tr('Bu sınavın bütün hap bilgileri'),
+            trailing: fmtInt(haplar.length),
+            onTap: () => _push(context, HapScreen(title: tr('{0}: hap kartları', [tr(e.name)]), haps: haplar)),
+          ),
+        FeatureTile(
+          icon: Icons.picture_as_pdf_outlined,
+          title: tr('Konu anlatımları PDF'),
+          text: tr('Bu sınavın konularını yazdır, paylaş, indir'),
+          onTap: () => PdfExport.topics(context, tr(e.name), n.konular, subtitle: tr('Konu anlatımları')),
+        ),
+        if (sinavSartlari(e.id) != null)
+          FeatureTile(
+            icon: Icons.how_to_reg_outlined,
+            title: tr('Başvuru şartları'),
+            text: tr('Yaş, öğrenim, boy-kilo ve diğer şartlar; resmî ilan bağlantısıyla'),
+            onTap: () => KollukSartScreen.open(context, e.id),
+          ),
+        if (rol != null)
+          FeatureTile(
+            icon: rolSimge(rol),
+            title: tr('Görev yolu: {0}', [rolAdi(rol)]),
+            text: tr('Önce temel, sonra sık çıkan, en son tamamlayıcı konular'),
+            onTap: () => _sekmeyeGit(context, KollukSekme.basla),
+          ),
+      ]),
+      SectionTitle(tr('Dersler ve konular ({0})', [n.dersler.length])),
+      for (final s in n.dersler)
+        Card(
+          margin: const EdgeInsets.only(bottom: 8),
+          color: c.card,
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16), side: BorderSide(color: c.line)),
+          child: ListTile(
+            key: ValueKey('ksinav-ders-${s.id}'),
+            leading: Icon(dersSimge(s.id), color: c.accInk),
+            title: Text(dersKisaAdi(s), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+            subtitle: Text(tr('{0} konu · {1} soru', [s.topics.length, fmtInt(s.topics.fold(0, (a, t) => a + t.questions.length))]),
+                style: TextStyle(color: c.sub, fontSize: 12.5)),
+            onTap: () => _push(context, KollukDersScreen(subject: s)),
+            trailing: TextButton(
+              onPressed: () => kollukQuiz(context, dersKisaAdi(s), kollukKarma(s.topics, 20)),
+              child: Text(tr('20 soru')),
+            ),
+          ),
+        ),
+      if (n.mevzuat.isNotEmpty) ...[
+        SectionTitle(tr('Sınavın mevzuatı ({0})', [n.mevzuat.length])),
+        for (final k in mevzuat) _KanunSatiri(k: k),
+        if (n.mevzuat.length > mevzuat.length)
+          Center(
+            child: TextButton.icon(
+              key: const ValueKey('ksinav-mevzuat-tumu'),
+              onPressed: () => setState(() => _tumMevzuat = true),
+              icon: const Icon(Icons.expand_more_rounded),
+              label: Text(tr('Tümünü göster ({0})', [n.mevzuat.length])),
+            ),
+          ),
+      ],
+    ];
   }
 }
 

@@ -107,8 +107,8 @@ class _ShellState extends State<Shell> {
               sekmeler: const [KollukSekme.hatalar, KollukSekme.hap, KollukSekme.teskilat]),
           3 => NeticeKollukScreen(
               baslik: tr('Sınav ve kariyer'),
-              sekme: KollukSekme.soru,
-              sekmeler: const [KollukSekme.soru, KollukSekme.basla, KollukSekme.kariyer]),
+              sekme: KollukSekme.sinav,
+              sekmeler: const [KollukSekme.sinav, KollukSekme.soru, KollukSekme.basla, KollukSekme.kariyer]),
           _ => const ProfileScreen(),
         }
       : switch (tab) {
