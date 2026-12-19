@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../core/flavor.dart';
 import 'compat.dart';
 
 import 'ads.dart';
@@ -244,7 +245,7 @@ class MockPage extends StatelessWidget {
       color: bg,
       alignment: Alignment.centerLeft,
       child: Text(
-        'Netice Sınav',
+        AppFlavor.name,
         style: TextStyle(color: fg, fontSize: 22, fontWeight: FontWeight.w900),
       ),
     );
@@ -287,7 +288,7 @@ class MockPage extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       const Text(
-                        'Netice Sınav',
+                        AppFlavor.name,
                         style: TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w900),
                       ),
                       const SizedBox(height: 24),

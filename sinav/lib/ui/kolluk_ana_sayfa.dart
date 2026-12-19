@@ -27,6 +27,7 @@ import 'shell.dart';
 import 'theme.dart';
 import 'security_screen.dart';
 import 'topic_screen.dart';
+import 'update_ui.dart';
 import 'widgets.dart';
 
 void _push(BuildContext context, Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
@@ -78,6 +79,9 @@ class KollukAnaSayfa extends StatelessWidget {
         ],
       ),
       body: PageBody(max: 1100, children: [
+        // Yeni sürüm ve mevzuat değişikliği kartları (yoksa yer kaplamaz).
+        const UpdateBanner(),
+        const MevzuatBanner(),
         _Gorevim(rolId: rol.id, ad: p.nickname),
         const SizedBox(height: 14),
         // Haber sitelerindeki manşet kaydırıcısı gibi: resmî duyurular ve sınav haberleri en üstte.
@@ -369,8 +373,10 @@ class _HizliCevap extends StatelessWidget {
         Row(children: [
           Icon(Icons.bolt_rounded, color: c.accInk),
           const SizedBox(width: 8),
-          Text(tr('Hızlı cevap'), style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: c.ink)),
-          const Spacer(),
+          Expanded(
+            child: Text(tr('Hızlı cevap'), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: c.ink)),
+          ),
+          const SizedBox(width: 8),
           Pill(tr('İnternetsiz')),
         ]),
         const SizedBox(height: 10),

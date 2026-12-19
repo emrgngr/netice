@@ -6,6 +6,7 @@ import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 
+import 'flavor.dart';
 import 'library.dart';
 import 'podcast.dart';
 import 'studio_voice.dart';
@@ -208,7 +209,7 @@ class PodcastPlayer extends BaseAudioHandler {
         id: e.id,
         title: e.title,
         album: tr('Netice Sınav podcast'),
-        artist: 'Netice Sınav',
+        artist: AppFlavor.name,
         duration: e.estimate,
       ));
       _bump();
