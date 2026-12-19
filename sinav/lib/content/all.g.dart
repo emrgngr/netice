@@ -149,6 +149,7 @@ import 'ielts.g.dart';
 import 'ihl_meslek.g.dart';
 import 'ileri_matematik.g.dart';
 import 'ingilizce_alan.g.dart';
+import 'kimya_oabt.g.dart';
 import 'lehce.g.dart';
 import 'macarca.g.dart';
 import 'meb_mevzuat.g.dart';
@@ -398,6 +399,7 @@ const allSubjects = <Subject>[
   subject_ihl_meslek,
   subject_ileri_matematik,
   subject_ingilizce_alan,
+  subject_kimya_oabt,
   subject_lehce,
   subject_macarca,
   subject_meb_mevzuat,
