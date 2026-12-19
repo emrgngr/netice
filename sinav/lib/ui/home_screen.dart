@@ -15,6 +15,7 @@ import 'exam_day_screen.dart';
 import 'exam_editor.dart';
 import 'exam_picker.dart';
 import 'focus_screen.dart';
+import 'hap_calisma_screen.dart';
 import 'hap_screen.dart';
 import 'library_screen.dart';
 import 'pro_deger_ui.dart';
@@ -86,8 +87,10 @@ class HomeScreen extends StatelessWidget {
       ),
       const SizedBox(height: 18),
       _QuickGrid(p: p),
+      const SizedBox(height: 18),
+      const HapCalismaKarti(),
       if (hap != null) ...[
-        const SizedBox(height: 18),
+        const SizedBox(height: 12),
         _HapOfDay(hap: hap),
       ],
     ];
@@ -387,13 +390,12 @@ class _QuickGrid extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     void push(Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
-    final examId = p.activeExam;
     final items = [
       if (p.exam.group == 'Güvenlik') QuickTile(icon: Icons.local_police_rounded, label: tr('Netice\nKolluk'), onTap: () => push(const NeticeKollukScreen())),
       if (p.exam.group == 'Güvenlik') QuickTile(icon: Icons.local_police_outlined, label: tr('Kolluk\nrehberi'), onTap: () => push(const KollukRehberiScreen())),
       if (p.exam.group == 'Güvenlik') QuickTile(icon: Icons.shield_outlined, label: tr('Güvenlik\nmerkezi'), onTap: () => push(const SecurityScreen())),
       QuickTile(icon: Icons.menu_book_outlined, label: tr('Konu\nözetleri'), onTap: () => Shell.go(context, 1)),
-      QuickTile(icon: Icons.medication_outlined, label: tr('Hap\nbilgi'), onTap: () => push(HapScreen(title: tr('Hap bilgi'), haps: Content.hapsOf(examId)))),
+      QuickTile(icon: Icons.style_outlined, label: tr('Hap\nkartları'), onTap: () => push(const HapCalismaScreen())),
       QuickTile(icon: Icons.inventory_2_outlined, label: tr('Soru\nbankası'), onTap: () => push(const QuestionBankScreen())),
       QuickTile(icon: Icons.timer_outlined, label: tr('Deneme'), onTap: () => Shell.go(context, 2)),
       QuickTile(

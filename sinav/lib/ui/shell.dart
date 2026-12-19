@@ -4,7 +4,9 @@ import '../ads/ad_admin_screen.dart';
 import 'app_menu.dart';
 import 'back_nav.dart';
 import 'badge_toast.dart';
+import 'hap_calisma_screen.dart';
 import 'home_screen.dart';
+import '../core/home_widget.dart';
 import 'kolluk_ana_sayfa.dart';
 import 'netice_kolluk_screen.dart';
 import '../core/flavor.dart';
@@ -66,6 +68,10 @@ class _ShellState extends State<Shell> {
     // Yeni sürüm ilk açıldığında "Bu sürümde yenilikler" (bir kez).
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) maybeShowWhatsNew(context, ProgressScope.read(context));
+      // Ana ekrandaki "Hap kartı" widget'ından açıldıysa doğrudan kart çalışması.
+      HomeWidget.dinle((hedef) {
+        if (hedef == 'hap' && mounted) HapCalismaScreen.open(context);
+      });
     });
   }
 
