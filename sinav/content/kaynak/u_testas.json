@@ -514,6 +514,777 @@
    ]
   },
   {
+   "id": "utestas_figuren_zahlenreihen",
+   "title": "Figurenfolgen, Zahlenreihen und Lateinische Quadrate (Kernmodul)",
+   "minutes": 14,
+   "kaynak": "g.a.s.t.: Beschreibung des digitalen TestAS (Kernmodul: Figurale Sequenzen, Mathematische Gleichungen, Lateinische Quadrate) und des papierbasierten Kerntests (Zahlenreihen fortsetzen, Muster ergänzen)",
+   "summary": [
+    [
+     "Regeln erkennen statt raten",
+     "Alle drei Aufgabentypen prüfen schlussfolgerndes Denken: Aus wenigen Beispielen wird eine Regel gebildet, an allen Elementen geprüft und dann angewendet. Wer mit einer festen Prüfliste arbeitet, ist schneller und macht weniger Fehler."
+    ],
+    [
+     "Zahlenreihen: Prüfreihenfolge",
+     "Zuerst Differenzen, bei starkem Wachstum Quotienten, dann eine zweite Differenzenreihe, danach Wechsel zweier Operationen, verschränkte Teilfolgen und Summenregeln. Bekannte Zahlenfamilien (Quadrat-, Kubik-, Primzahlen, Zweierpotenzen) sollte man sofort erkennen."
+    ],
+    [
+     "Differenzenreihen höherer Ordnung",
+     "Sind die Differenzen nicht konstant, bildet man von ihnen erneut Differenzen oder Quotienten. Typische Muster sind ungerade Zahlen, Quadratzahlen oder Potenzen von 2 und 3 als Differenzen."
+    ],
+    [
+     "Verschränkte Reihen und Operationswechsel",
+     "Unruhige Reihen bestehen oft aus zwei ineinander geschobenen Teilfolgen (jedes zweite Glied) oder aus zwei abwechselnden Rechenschritten wie · 2 und + 3. Man prüft beides getrennt und entscheidet erst, wenn eine Deutung an allen Gliedern passt."
+    ],
+    [
+     "Figurenfolgen in Merkmale zerlegen",
+     "Jedes Bild wird in Merkmale zerlegt: Form, Farbe, Anzahl, Position, Ausrichtung, Größe. Jedes Merkmal folgt meist einer eigenen Regel mit eigener Zykluslänge; das gesuchte Bild ergibt sich aus der Kombination."
+    ],
+    [
+     "Bewegung und Drehung",
+     "Bei Bewegungen im Raster legt man fest, wie der Rand überschritten wird (Umlauf oder Pendeln). Bei Drehungen notiert man die Winkel (45°, 90°, 180°) und die Richtung; wechselnde oder wachsende Winkel sind typische Steigerungen."
+    ],
+    [
+     "Matrizen und Überlagerung",
+     "In 3 × 3-Matrizen gilt eine Regel pro Zeile oder Spalte: jede Eigenschaft genau einmal, Summenregel bei Anzahlen oder Überlagerung von Linien (UND, ODER, ENTWEDER-ODER). Die Regel wird an einer vollständigen Zeile geprüft."
+    ],
+    [
+     "Lateinische Quadrate",
+     "In einem 5 × 5-Raster steht jeder Buchstabe in jeder Zeile und Spalte genau einmal. Man bildet für das Zielfeld die Kandidatenliste aus Zeile und Spalte; bleiben zwei Kandidaten, löst ein Nachbarfeld mit nur einem Kandidaten die Aufgabe."
+    ],
+    [
+     "Zeitmanagement",
+     "Die Untertests des digitalen Kernmoduls sind zeitlich begrenzt. Feste Routinen, das Überspringen festgefahrener Aufgaben und das Ausnutzen der Antwortoptionen (welches Merkmal unterscheidet sie?) sparen Zeit."
+    ],
+    [
+     "Trainingsplan",
+     "Kurze tägliche Einheiten mit Zeitmessung, Fehleranalyse nach Regeltyp und das Üben mit der offiziellen Demoversion bereiten am besten auf die Bildschirmdarstellung des digitalen Tests vor."
+    ]
+   ],
+   "mustKnow": [
+    "Prüfreihenfolge Zahlenreihen: Differenzen → Quotienten → 2. Differenzen → Operationswechsel → Teilfolgen → Summenregel.",
+    "Kleine, gleichmäßige Änderungen → Differenzen; schnelles Wachstum → Quotienten.",
+    "Pendelnde Differenzen (z. B. 2, 6, 2, 6) bedeuten zwei abwechselnde Rechenschritte.",
+    "Quadratzahlen bis 20², Kubikzahlen bis 6³, Zweierpotenzen bis 2¹⁰ und Primzahlen bis 50 auswendig erkennen.",
+    "Fibonacci-Typ: Glied = Summe der zwei Vorgänger; Differenzen wiederholen die Folge.",
+    "Figurenfolgen: jedes Merkmal einzeln verfolgen, Zykluslängen notieren, am Ende kombinieren.",
+    "Zwei Zyklen der Längen m und n wiederholen sich gemeinsam nach dem kleinsten gemeinsamen Vielfachen.",
+    "Pendelbewegung über n Felder hat die Periode 2n − 2, Umlauf über n Felder die Periode n.",
+    "Überlagerung: UND = Schnittmenge, ODER = Vereinigung, ENTWEDER-ODER = nur in einem der Felder.",
+    "Lateinisches Quadrat: Kandidaten aus Zeile und Spalte; jeder Buchstabe kommt insgesamt genau fünfmal vor.",
+    "Bleiben zwei Kandidaten: ein Feld derselben Zeile/Spalte mit nur einem Kandidaten suchen."
+   ],
+   "haps": [
+    {
+     "f": "Erste Prüfung bei jeder Zahlenreihe?",
+     "b": "Differenzen bilden; bei schnellem Wachstum Quotienten",
+     "hot": true
+    },
+    {
+     "f": "Lateinisches Quadrat: erster Schritt für das Fragezeichenfeld?",
+     "b": "Kandidatenliste aus Zeile UND Spalte bilden",
+     "hot": true
+    },
+    {
+     "f": "Differenzen 1, 3, 9, 27 – was ist die nächste?",
+     "b": "81 (Faktor 3)"
+    },
+    {
+     "f": "Was bedeuten pendelnde Differenzen wie 2, 6, 2, 6?",
+     "b": "zwei abwechselnde Rechenschritte"
+    },
+    {
+     "f": "Periode einer Pendelbewegung über 5 Felder?",
+     "b": "8 Bilder (2 · 5 − 2)"
+    },
+    {
+     "f": "Form-Zyklus 3 und Farb-Zyklus 2: wann ist alles wie in Bild 1?",
+     "b": "in Bild 7 (kgV 6, plus 1)"
+    },
+    {
+     "f": "Überlagerung „ENTWEDER-ODER“?",
+     "b": "nur Linien, die in genau einem der beiden Felder vorkommen"
+    },
+    {
+     "f": "1, 1, 2, 4, 7, 13, …?",
+     "b": "24 – Summe der drei Vorgänger"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 96, 88, 80, 72, …",
+     "o": [
+      "62",
+      "66",
+      "56",
+      "64",
+      "70"
+     ],
+     "a": 3,
+     "e": "Jedes Glied ist um 8 kleiner als das vorige: 96 − 8 = 88, 88 − 8 = 80, 80 − 8 = 72. Das nächste Glied ist also 72 − 8 (64). Wer nur einmal subtrahiert und dabei 6 oder 10 abzieht, landet bei den Nachbarwerten; 56 entsteht, wenn man zwei Schritte auf einmal macht. Erste Prüfung bei jeder Reihe: Sind die Differenzen konstant?",
+     "l": 1,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl steht an der Stelle des Fragezeichens? 4, 9, ?, 25, 36",
+     "o": [
+      "15",
+      "18",
+      "20",
+      "17",
+      "16"
+     ],
+     "a": 4,
+     "e": "Die Glieder sind Quadratzahlen aufeinanderfolgender Zahlen: 2² = 4, 3² = 9, 4² = 16; 5² = 25; 6² = 36. Die Lücke ist also (16). Die Differenzen 5, 7, 9, 11 bestätigen das: Sie wachsen um 2. Werte wie 15 oder 17 entstehen, wenn man nur ungefähr in die Mitte zwischen 9 und 25 schätzt. Lücken in der Mitte prüft man mit beiden Nachbarn.",
+     "l": 1,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 2, 5, 4, 7, 6, 9, …",
+     "o": [
+      "11",
+      "10",
+      "12",
+      "8",
+      "7"
+     ],
+     "a": 3,
+     "e": "Die Rechenschritte wechseln: +3, −1, +3, −1, +3. Nach 9 folgt daher wieder −1, das ergibt (8). Wer nur die Glieder 2, 4, 6 an ungeraden Stellen betrachtet, kommt ebenfalls auf 8 – denn diese Teilfolge wächst um 2. Die Option 11 setzt fälschlich +2 fort, 12 wiederholt +3. Bei Auf-und-ab-Bewegungen immer an zwei Rechenschritte im Wechsel denken.",
+     "l": 1,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 5, 2, −1, −4, …",
+     "o": [
+      "−6",
+      "−8",
+      "−7",
+      "7",
+      "−5"
+     ],
+     "a": 2,
+     "e": "Die Differenz ist konstant −3: 5 − 3 = 2, 2 − 3 = −1, −1 − 3 = −4. Also folgt −4 − 3, das ist (−7). Ein häufiger Fehler ist, im negativen Bereich die Richtung zu verwechseln und −4 + 3 = −1 oder nur −4 − 1 zu rechnen. Die Option 7 vergisst das Vorzeichen. Auch negative Zahlen folgen derselben Prüfreihenfolge wie positive.",
+     "l": 1,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 1, 8, 27, 64, …",
+     "o": [
+      "100",
+      "81",
+      "125",
+      "128",
+      "96"
+     ],
+     "a": 2,
+     "e": "Die Glieder sind Kubikzahlen: 1³ = 1, 2³ = 8, 3³ = 27, 4³ = 64. Als Nächstes kommt 5³ = 5 · 5 · 5 (125). Die Differenzen 7, 19, 37 sehen unregelmäßig aus; das ist ein Hinweis, Potenzen zu prüfen. 100 wäre 10², 81 ist 3⁴ bzw. 9², 128 ist 2⁷. Quadrat- und Kubikzahlen bis mindestens 15² und 6³ sollte man auswendig erkennen.",
+     "l": 1,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 4, 5, 7, 11, 19, 35, …",
+     "o": [
+      "51",
+      "67",
+      "70",
+      "65",
+      "64"
+     ],
+     "a": 1,
+     "e": "Die Differenzen lauten 1, 2, 4, 8, 16; sie verdoppeln sich. Die nächste Differenz ist 32, also folgt 35 + 32 (67). Wer die Glieder selbst verdoppelt (35 · 2 = 70), übersieht die Konstruktion; 51 entsteht mit Differenz 16 statt 32. Man erkennt die Regel, indem man eine Differenzenreihe notiert und dort erneut nach einem Muster sucht.",
+     "l": 2,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 2, 3, 5, 7, 11, 13, …",
+     "o": [
+      "15",
+      "19",
+      "16",
+      "17",
+      "14"
+     ],
+     "a": 3,
+     "e": "Die Glieder sind die Primzahlen der Reihe nach. Nach 13 folgt 14 (gerade), 15 (= 3 · 5) und 16 (gerade), die keine Primzahlen sind; die nächste Primzahl ist (17). Die Differenzen 1, 2, 2, 4, 2 zeigen kein arithmetisches Muster, deshalb führt reines Differenzenbilden hier nicht weiter. 19 ist zwar prim, überspringt aber 17.",
+     "l": 2,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 1, 3, 4, 7, 11, 18, …",
+     "o": [
+      "25",
+      "26",
+      "36",
+      "29",
+      "28"
+     ],
+     "a": 3,
+     "e": "Jedes Glied ist die Summe der beiden vorigen: 1 + 3 = 4, 3 + 4 = 7, 4 + 7 = 11, 7 + 11 = 18. Also folgt 11 + 18 (29). Die Differenzen 2, 1, 3, 4, 7 wiederholen die Folge selbst, ein typisches Zeichen für eine Summenregel. 25 entsteht, wenn man die letzte Differenz 7 nochmals addiert, 36 durch Verdoppeln von 18.",
+     "l": 2,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 100, 50, 52, 26, 28, 14, …",
+     "o": [
+      "16",
+      "7",
+      "12",
+      "18",
+      "28"
+     ],
+     "a": 0,
+     "e": "Die Schritte wechseln zwischen „halbieren“ und „+2“: 100 : 2 = 50, 50 + 2 = 52, 52 : 2 = 26, 26 + 2 = 28, 28 : 2 = 14. Der nächste Schritt ist +2, also (16). Die Option 7 halbiert ein zweites Mal hintereinander und verletzt den Wechsel. 12 rechnet −2 statt +2. Bei Reihen, die abwechselnd stark fallen und leicht steigen, nach zwei verschiedenen Operationen suchen.",
+     "l": 2,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 5, 1, 7, 3, 9, 9, 11, …",
+     "o": [
+      "13",
+      "27",
+      "15",
+      "18",
+      "10"
+     ],
+     "a": 1,
+     "e": "Zwei Teilfolgen sind ineinander verschachtelt. Stellen 1, 3, 5, 7: 5, 7, 9, 11 (jeweils +2). Stellen 2, 4, 6: 1, 3, 9 (jeweils · 3). Das gesuchte 8. Glied gehört zur zweiten Teilfolge: 9 · 3 (27). Die Option 13 setzt fälschlich die erste Teilfolge fort, 18 verdoppelt statt zu verdreifachen. Bei langen, unruhigen Reihen jedes zweite Glied getrennt betrachten.",
+     "l": 2,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 2, 6, 12, 20, 30, 42, …",
+     "o": [
+      "54",
+      "56",
+      "52",
+      "60",
+      "49"
+     ],
+     "a": 1,
+     "e": "Die Differenzen sind 4, 6, 8, 10, 12; sie wachsen um 2. Die nächste Differenz ist 14, also 42 + 14 (56). Gleichwertig ist die Bildungsregel n · (n + 1): 1 · 2, 2 · 3, …, 7 · 8 = 56. Wer die letzte Differenz 12 wiederholt, erhält 54, und 49 ist 7² ohne den zweiten Faktor. Bei wachsenden Differenzen immer eine zweite Differenzenreihe bilden.",
+     "l": 2,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 2, 4, 7, 14, 17, 34, 37, …",
+     "o": [
+      "40",
+      "68",
+      "71",
+      "111",
+      "74"
+     ],
+     "a": 4,
+     "e": "Die Operationen wechseln: · 2, + 3, · 2, + 3, · 2, + 3. Nach dem Schritt + 3 (34 → 37) folgt wieder · 2, also 37 · 2 (74). Die Option 40 addiert nochmals 3 und durchbricht den Wechsel; 68 verdoppelt das vorletzte statt das letzte Glied. Prüfstrategie: Quotienten bilden, wenn sich Zahlen ungefähr verdoppeln, und Differenzen, wenn sie nur wenig wachsen.",
+     "l": 2,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 2, 3, 6, 11, 18, 27, …",
+     "o": [
+      "36",
+      "38",
+      "39",
+      "40",
+      "37"
+     ],
+     "a": 1,
+     "e": "Die Differenzen lauten 1, 3, 5, 7, 9 – die ungeraden Zahlen. Die nächste Differenz ist 11, also 27 + 11 (38). Man kann die Reihe auch als n² − 2n + 3 beschreiben, doch im Test genügt die Differenzenreihe. 36 übernimmt die alte Differenz 9; 39 und 40 entstehen durch Rechenfehler. Eine Differenzenreihe zweiter Ordnung ist im Test sehr häufig.",
+     "l": 3,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 2, 2, 4, 12, 48, …",
+     "o": [
+      "96",
+      "240",
+      "192",
+      "144",
+      "288"
+     ],
+     "a": 1,
+     "e": "Die Faktoren steigen: 2 · 1 = 2, 2 · 2 = 4, 4 · 3 = 12, 12 · 4 = 48. Der nächste Faktor ist 5, also 48 · 5 (240). Die Option 192 multipliziert erneut mit 4, 96 verdoppelt nur. Quotienten bilden (1, 2, 3, 4) zeigt die Regel sofort, Differenzen (0, 2, 8, 36) helfen hier nicht. Bei schnell wachsenden Reihen ist der Quotient die bessere Prüfung.",
+     "l": 3,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 3, 4, 7, 16, 43, …",
+     "o": [
+      "124",
+      "86",
+      "129",
+      "97",
+      "133"
+     ],
+     "a": 0,
+     "e": "Die Differenzen lauten 1, 3, 9, 27 – Potenzen von 3, jeweils mal 3. Die nächste Differenz ist 81, also 43 + 81 (124). 129 = 43 · 3 verwechselt Glied und Differenz; 97 addiert 54 (= 27 · 2). Auch Folgen mit geometrischen Differenzen sind typisch: Erst die Differenzen bilden, dann auf diese die Quotientenprüfung anwenden.",
+     "l": 3,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 1, 1, 2, 4, 7, 13, …",
+     "o": [
+      "20",
+      "21",
+      "24",
+      "26",
+      "19"
+     ],
+     "a": 2,
+     "e": "Jedes Glied ist die Summe der drei vorangehenden: 1 + 1 + 2 = 4, 1 + 2 + 4 = 7, 2 + 4 + 7 = 13. Also folgt 4 + 7 + 13 (24). Wer nur die letzten zwei addiert, erhält 20; 26 verdoppelt 13. Wenn die Summe zweier Vorgänger nicht passt, prüft man drei Vorgänger. Solche Reihen sind selten, aber im oberen Schwierigkeitsbereich möglich.",
+     "l": 3,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Zahl setzt die Reihe fort? 1, 2, 6, 15, 31, …",
+     "o": [
+      "47",
+      "62",
+      "49",
+      "56",
+      "52"
+     ],
+     "a": 3,
+     "e": "Die Differenzen lauten 1, 4, 9, 16 – Quadratzahlen 1², 2², 3², 4². Die nächste Differenz ist 5² = 25, also 31 + 25 (56). Die Option 47 addiert 16 noch einmal, 62 verdoppelt 31. Wer die Differenzen nur als „wachsend“ erkennt, aber nicht als Quadrate, rät leicht 49 oder 52. Typische Differenzenmuster: konstant, linear wachsend, Quadrate, Zweierpotenzen.",
+     "l": 3,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Ein Pfeil dreht sich von Bild zu Bild um 45° im Uhrzeigersinn. In Bild 1 zeigt er nach oben. Wohin zeigt er in Bild 4?",
+     "o": [
+      "nach rechts",
+      "schräg nach rechts unten",
+      "nach unten",
+      "schräg nach rechts oben",
+      "schräg nach links unten"
+     ],
+     "a": 1,
+     "e": "Drei Schritte zu je 45° ergeben 135°. Von oben aus im Uhrzeigersinn: Bild 2 schräg rechts oben (45°), Bild 3 rechts (90°), Bild 4 schräg rechts unten (135°). „Nach rechts“ wäre Bild 3, „nach unten“ entspräche 180° und damit Bild 5. Schräg links unten entstünde bei Drehung gegen den Uhrzeigersinn. Bild 1 zählt als Ausgangslage, nicht als erster Schritt.",
+     "l": 1,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "In einer Folge enthält Bild 1 einen Strich, Bild 2 drei Striche, Bild 3 fünf Striche. Die Regel bleibt gleich. Wie viele Striche enthält Bild 6?",
+     "o": [
+      "9",
+      "12",
+      "11",
+      "13",
+      "10"
+     ],
+     "a": 2,
+     "e": "Die Zahl der Striche wächst pro Bild um 2: 1, 3, 5, 7, 9, 11. Bild 6 enthält also (11) Striche; allgemein gilt 2n − 1. Die Option 9 gehört zu Bild 5, 12 würde die Anzahl verdoppeln (2 · 6). Bei Figurenfolgen mit Mengen hilft es, die Anzahl als kleine Zahlenreihe zu notieren und diese wie eine normale Zahlenreihe zu behandeln.",
+     "l": 1,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "Ein Quadrat ist in vier gleich große Felder geteilt. Bild 1: oben links und oben rechts schwarz. Bild 2: oben rechts und unten rechts schwarz. Bild 3: unten rechts und unten links schwarz. Was ist in Bild 4 schwarz?",
+     "o": [
+      "oben links und oben rechts",
+      "oben rechts und unten links",
+      "unten links und oben links",
+      "nur unten links",
+      "unten rechts und oben links"
+     ],
+     "a": 2,
+     "e": "Ein Block aus zwei benachbarten schwarzen Feldern dreht sich pro Bild um 90° im Uhrzeigersinn: oben → rechts → unten → links. In Bild 4 ist daher die linke Hälfte schwarz, also unten links und oben links. Oben links plus oben rechts wäre wieder Bild 1 (Bild 5). Diagonale Kombinationen entstehen bei dieser Drehung nie, weil der Block zusammenhängend bleibt.",
+     "l": 1,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "Ein Zeiger zeigt in Bild 1 nach oben, in Bild 2 nach rechts, in Bild 3 nach links, in Bild 4 nach oben und in Bild 5 nach unten. Wohin zeigt er in Bild 6?",
+     "o": [
+      "nach rechts",
+      "nach oben",
+      "nach unten",
+      "schräg nach links oben",
+      "nach links"
+     ],
+     "a": 4,
+     "e": "Die Drehwinkel wechseln: von oben nach rechts 90°, von rechts nach links 180°, von links nach oben 90°, von oben nach unten 180° (jeweils im Uhrzeigersinn). Als Nächstes folgt wieder eine Drehung um 90°: von unten im Uhrzeigersinn nach links. „Nach oben“ ergäbe sich bei 180°, „nach rechts“ bei einer Drehung gegen den Uhrzeigersinn. Rotationen immer als Winkelfolge notieren.",
+     "l": 3,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "In einem 3 × 3-Raster sind die Felder zeilenweise von 1 (oben links) bis 9 (unten rechts) nummeriert. Ein Kreis springt pro Bild zwei Felder in dieser Reihenfolge weiter; nach Feld 9 geht es bei Feld 1 weiter. In Bild 1 liegt er in Feld 2. In welchem Feld liegt er in Bild 5?",
+     "o": [
+      "Feld 10",
+      "Feld 8",
+      "Feld 9",
+      "Feld 2",
+      "Feld 1"
+     ],
+     "a": 4,
+     "e": "Die Positionen lauten: Bild 1 Feld 2, Bild 2 Feld 4, Bild 3 Feld 6, Bild 4 Feld 8, Bild 5 Feld 10 – das gibt es nicht; nach Feld 9 zählt man bei Feld 1 weiter, also landet der Kreis in Feld 1. Feld 8 ist Bild 4, „Feld 10“ übersieht den Umlauf. Bei Bewegungen im Raster immer festlegen, wie der Rand überschritten wird (Umlauf, Pendeln, Spiegeln).",
+     "l": 2,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "In einer Bildfolge wechselt die Form in der Reihenfolge Kreis, Dreieck, Quadrat und beginnt dann von vorn; die Farbe wechselt zwischen schwarz und weiß. Bild 1 zeigt einen schwarzen Kreis. Was zeigt Bild 6?",
+     "o": [
+      "ein schwarzes Quadrat",
+      "ein weißes Dreieck",
+      "ein schwarzes Dreieck",
+      "einen weißen Kreis",
+      "ein weißes Quadrat"
+     ],
+     "a": 4,
+     "e": "Die Form hat einen Zyklus der Länge 3: Bild 1, 4 Kreis; Bild 2, 5 Dreieck; Bild 3, 6 Quadrat. Die Farbe hat Zyklus 2: ungerade Bilder schwarz, gerade Bilder weiß. Bild 6 ist also ein weißes Quadrat. Das schwarze Quadrat ist Bild 3. Eigenschaften mit verschiedenen Zykluslängen getrennt verfolgen und erst am Ende kombinieren.",
+     "l": 2,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "Feld 3 einer Zeile zeigt genau die Linien, die sowohl in Feld 1 als auch in Feld 2 vorkommen. Erste Zeile: Feld 1 hat die Linien a, b, d, f; Feld 2 hat b, c, d, e; Feld 3 hat b, d. Zweite Zeile: Feld 1 hat a, c, e; Feld 2 hat a, b, e, f. Welche Linien zeigt Feld 3 der zweiten Zeile?",
+     "o": [
+      "a, b, c, e, f",
+      "b, c, f",
+      "nur a",
+      "a und e",
+      "a, c und e"
+     ],
+     "a": 3,
+     "e": "Die Regel ist eine Schnittmenge („UND“): Erhalten bleibt nur, was in beiden Feldern vorkommt. In Zeile 1 ist das b und d, das bestätigt die Regel. In Zeile 2 kommen a und e in beiden Feldern vor; c fehlt in Feld 2, b und f fehlen in Feld 1. Die Vereinigung wäre a, b, c, e, f, die „ENTWEDER-ODER“-Regel ergäbe b, c, f. Erst an einer vollständigen Zeile prüfen, welche Überlagerungsregel gilt.",
+     "l": 2,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "Eine 3 × 3-Matrix enthält in jeder Zeile und jeder Spalte genau einen Kreis, ein Quadrat und ein Dreieck sowie genau eine Figur mit 1, 2 und 3 Punkten. Zeile 1: Kreis mit 1 Punkt, Quadrat mit 2, Dreieck mit 3. Zeile 2: Quadrat mit 3, Dreieck mit 1, Kreis mit 2. Zeile 3: Dreieck mit 2, Kreis mit 3, ?. Was gehört in das letzte Feld?",
+     "o": [
+      "Quadrat mit 1 Punkt",
+      "Quadrat mit 2 Punkten",
+      "Kreis mit 1 Punkt",
+      "Dreieck mit 1 Punkt",
+      "Quadrat mit 3 Punkten"
+     ],
+     "a": 0,
+     "e": "In Zeile 3 fehlt die Form Quadrat, weil Dreieck und Kreis schon vorkommen; die Spalte 3 enthält Dreieck und Kreis, das bestätigt das Quadrat. Bei den Punkten fehlt in Zeile 3 die Eins (2 und 3 sind vergeben), Spalte 3 enthält 3 und 2. Also: Quadrat mit 1 Punkt. Jede Eigenschaft wird wie ein eigenes kleines Lateinisches Quadrat gelöst.",
+     "l": 2,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "In einer 3 × 3-Matrix gilt in jeder Zeile: Die Eckenzahl der dritten Figur ist die Summe der Eckenzahlen der ersten beiden. Zeile 1: Dreieck, Quadrat, Siebeneck. Zeile 2: Quadrat, Fünfeck, Neuneck. Zeile 3: Dreieck, Fünfeck, ?. Welche Figur fehlt?",
+     "o": [
+      "ein Achteck",
+      "ein Sechseck",
+      "ein Neuneck",
+      "ein Siebeneck",
+      "ein Quadrat"
+     ],
+     "a": 0,
+     "e": "Die Regel lautet Ecken(Feld 1) + Ecken(Feld 2) = Ecken(Feld 3): 3 + 4 = 7 und 4 + 5 = 9. In Zeile 3 ergibt sich 3 + 5 = 8 Ecken; also ein Achteck. Das Sechseck entsteht, wenn man nur die Reihenfolge Dreieck → … weiterzählt, das Neuneck übernimmt Zeile 2. Bei Matrizen zuerst messbare Eigenschaften (Anzahl, Ecken, Größe) zählen und auf Rechenregeln prüfen.",
+     "l": 2,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "Ein Kreis bewegt sich in einer Reihe aus fünf Feldern hin und her: Bild 1 Feld 1, Bild 2 Feld 2 und so weiter bis Feld 5; danach läuft er Feld für Feld zurück bis Feld 1 und kehrt dann wieder um. In welchem Feld steht er in Bild 10?",
+     "o": [
+      "Feld 5",
+      "Feld 1",
+      "Feld 4",
+      "Feld 3",
+      "Feld 2"
+     ],
+     "a": 4,
+     "e": "Die Positionen lauten 1, 2, 3, 4, 5, 4, 3, 2, 1, 2. Ab Bild 9 beginnt die Bewegung von vorn: Die Periode der Pendelbewegung beträgt 8 Bilder, nicht 10, weil die Endfelder nur einmal besucht werden. Bild 10 entspricht also Bild 2 und damit Feld 2. Feld 5 erhält man mit einem Umlauf statt Pendeln, Feld 1 durch einen Zählfehler um eins.",
+     "l": 3,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "Die acht Randfelder eines 3 × 3-Rasters werden im Uhrzeigersinn mit 1 (oben links) bis 8 (links Mitte) nummeriert. Ein Punkt beginnt in Bild 1 auf Feld 1 und wandert pro Bild ein Feld im Uhrzeigersinn; ein Stern beginnt auf Feld 5 (unten rechts) und wandert pro Bild ein Feld gegen den Uhrzeigersinn. In welchem Bild stehen beide erstmals auf demselben Feld?",
+     "o": [
+      "in Bild 3 auf Feld 3 (oben rechts)",
+      "in Bild 2 auf Feld 2",
+      "in Bild 5 auf Feld 5",
+      "in Bild 3 auf Feld 7 (unten links)",
+      "sie treffen sich nie"
+     ],
+     "a": 0,
+     "e": "Bild 1: Punkt 1, Stern 5. Bild 2: Punkt 2, Stern 4. Bild 3: Punkt 3, Stern 3. Beide stehen also in Bild 3 auf dem Feld oben rechts. Da sich der Abstand auf dem Ring pro Bild um 2 verkleinert und am Anfang 4 beträgt, braucht es zwei Schritte. Feld 7 erreichen sie gemeinsam erst später (Bild 7). Zwei Objekte immer in einer kleinen Tabelle Bild für Bild verfolgen.",
+     "l": 3,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "Ein Pfeil wechselt seine Farbe in der Reihenfolge schwarz, grau, weiß und dreht sich pro Bild um 90° im Uhrzeigersinn. Bild 1 zeigt einen schwarzen Pfeil nach oben. Wie sieht Bild 7 aus?",
+     "o": [
+      "schwarzer Pfeil nach unten",
+      "weißer Pfeil nach unten",
+      "schwarzer Pfeil nach oben",
+      "grauer Pfeil nach links",
+      "schwarzer Pfeil nach links"
+     ],
+     "a": 0,
+     "e": "Die Farbe hat den Zyklus 3: Bild 1, 4 und 7 sind schwarz. Die Richtung hat Zyklus 4: oben, rechts, unten, links, dann wieder oben (Bild 5), rechts (Bild 6), unten (Bild 7). Bild 7 zeigt also einen schwarzen Pfeil nach unten. Der schwarze Pfeil nach links ist Bild 4, der nach oben wäre erst Bild 13 (gemeinsames Vielfaches 12 plus 1).",
+     "l": 3,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "In einer Bildfolge wird ein Sechseck betrachtet, dessen Ecken im Uhrzeigersinn nummeriert sind (Ecke 1 oben). Ein Punkt springt von Bild zu Bild zuerst 1 Ecke, dann 2 Ecken, dann 3 Ecken weiter usw., immer im Uhrzeigersinn. In Bild 1 liegt er auf Ecke 1. Auf welcher Ecke liegt er in Bild 5?",
+     "o": [
+      "Ecke 4",
+      "Ecke 5",
+      "Ecke 11",
+      "Ecke 6",
+      "Ecke 1"
+     ],
+     "a": 1,
+     "e": "Die Sprünge wachsen: 1 + 2 + 3 + 4 = 10 Ecken nach vier Schritten. Ausgehend von Ecke 1 ergibt das rechnerisch 11; bei sechs Ecken zieht man 6 ab und erhält Ecke 5. Zwischenstand: Bild 2 Ecke 2, Bild 3 Ecke 4, Bild 4 Ecke 1, Bild 5 Ecke 5. Wer die Sprünge konstant hält, kommt auf Ecke 4 oder 6. „Ecke 11“ vergisst den Umlauf.",
+     "l": 3,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "In einer Folge wird ein schwarzes Quadrat von Bild zu Bild halb so breit, bleibt aber gleich hoch; nach jeder Halbierung wechselt die Farbe zwischen schwarz und weiß. Bild 1: schwarzes Quadrat mit 8 cm Breite. Was zeigt Bild 4?",
+     "o": [
+      "weißes Rechteck mit 1 cm Breite",
+      "schwarzes Rechteck mit 1 cm Breite",
+      "weißes Rechteck mit 2 cm Breite",
+      "schwarzes Rechteck mit 2 cm Breite",
+      "weißes Quadrat mit 1 cm Breite"
+     ],
+     "a": 0,
+     "e": "Breite: 8, 4, 2, 1 cm in Bild 1 bis 4. Farbe: schwarz, weiß, schwarz, weiß. Bild 4 zeigt also ein weißes Rechteck mit (1) cm Breite bei unveränderter Höhe. Mit 2 cm Breite wäre es Bild 3 (schwarz). „Quadrat“ ist falsch, weil Höhe und Breite nicht mehr gleich sind. Pro Bild zuerst jede Größe einzeln notieren, dann kombinieren.",
+     "l": 1,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "Bei welcher Zahlenreihe ist es am sinnvollsten, zuerst die Quotienten benachbarter Glieder zu prüfen?",
+     "o": [
+      "20, 23, 26, 29, 32",
+      "3, 6, 12, 24, 48",
+      "40, 37, 35, 34, 34",
+      "10, 11, 13, 16, 20",
+      "7, 7, 8, 8, 9"
+     ],
+     "a": 1,
+     "e": "Quotienten lohnen sich, wenn die Zahlen schnell und ungefähr gleichmäßig wachsen; 3, 6, 12, 24, 48 verdoppelt sich in jedem Schritt (Quotient 2). Die anderen Reihen ändern sich nur langsam und additiv: konstante Differenz +3, Differenzen −3, −2, −1, 0 oder wachsende Differenzen +1, +2, +3, +4. Faustregel: kleine Änderungen → Differenzen, starkes Wachstum → Quotienten.",
+     "l": 1,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Welche Vorgehensweise ist bei einer Figurenfolge mit mehreren gleichzeitig veränderten Merkmalen am zuverlässigsten?",
+     "o": [
+      "nur die Form betrachten, weil Farbe meist zufällig ist",
+      "das Bild auswählen, das dem letzten Bild am ähnlichsten ist",
+      "jedes Merkmal (Form, Farbe, Position, Ausrichtung) einzeln verfolgen und erst zum Schluss kombinieren",
+      "die Option mit den meisten Elementen wählen",
+      "die Folge rückwärts lesen und das erste Bild wiederholen"
+     ],
+     "a": 2,
+     "e": "Figurale Sequenzen kombinieren oft zwei oder drei unabhängige Regeln mit unterschiedlichen Zykluslängen. Wer jedes Merkmal getrennt notiert, sieht diese Zyklen und kann sie dann zusammensetzen. Ähnlichkeit zum letzten Bild ist eine typische Falle, weil sich in jedem Schritt etwas ändert. Farbe ist nie bloße Dekoration, und die Zahl der Elemente sagt nichts über die richtige Lösung.",
+     "l": 1,
+     "k": "TestAS Kernmodul (digital): Figurale Sequenzen – Regeln zu Position, Form, Farbe, Ausrichtung"
+    },
+    {
+     "q": "Bei einer Zahlenreihe sind die Differenzen 2, 6, 2, 6, 2. Was ist die naheliegendste Deutung?",
+     "o": [
+      "die Differenzen wachsen um 4",
+      "die Reihe besteht aus Quadratzahlen",
+      "zwei Rechenschritte (+2 und +6) wechseln sich ab",
+      "jedes Glied ist die Summe der beiden vorigen",
+      "die Reihe ist geometrisch mit Faktor 3"
+     ],
+     "a": 2,
+     "e": "Eine Differenzenreihe, die zwischen zwei Werten pendelt, zeigt einen Wechsel zweier Operationen: + 2, + 6, + 2, + 6. Gleichwertig kann man die Reihe auch in zwei verschränkte Teilfolgen mit der Differenz 8 zerlegen. Wachsende Differenzen sähen anders aus (2, 6, 10, …), Quadratzahlen hätten ungerade Differenzen. Eine geometrische Reihe hätte konstante Quotienten, nicht pendelnde Differenzen.",
+     "l": 2,
+     "k": "TestAS Kernmodul: Zahlenreihen fortsetzen (Aufgabentyp des papierbasierten Kerntests)"
+    },
+    {
+     "q": "Lateinisches Quadrat, 5 × 5 Felder (in jeder Zeile und jeder Spalte stehen A, B, C, D und E je genau einmal; „–“ = leeres Feld). Z1: – D A B E; Z2: D B – – –; Z3: A – – – –; Z4: – E D ? –; Z5: – – – C D. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 0,
+     "e": "Das Fragezeichen liegt in Zeile 4 und Spalte 4. In dieser Zeile stehen schon D und E, in dieser Spalte schon B und C. Zusammen sind damit vier verschiedene Buchstaben ausgeschlossen; übrig bleibt nur A. Jeder andere Buchstabe käme in Zeile oder Spalte doppelt vor. Strategie: zuerst Zeile und Spalte des Zielfeldes gemeinsam auswerten, die übrigen Felder sind hier nur Ablenkung.",
+     "l": 1,
+     "k": "TestAS Kernmodul (digital): Lateinische Quadrate"
+    },
+    {
+     "q": "Lateinisches Quadrat, 5 × 5 Felder (in jeder Zeile und jeder Spalte stehen A, B, C, D und E je genau einmal; „–“ = leeres Feld). Z1: D C – – –; Z2: – – B C –; Z3: C B E A –; Z4: – – – – B; Z5: ? A – E –. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 1,
+     "e": "Das Fragezeichen liegt in Zeile 5 und Spalte 1. In dieser Zeile stehen schon A und E, in dieser Spalte schon C und D. Zusammen sind damit vier verschiedene Buchstaben ausgeschlossen; übrig bleibt nur B. Jeder andere Buchstabe käme in Zeile oder Spalte doppelt vor. Strategie: zuerst Zeile und Spalte des Zielfeldes gemeinsam auswerten, die übrigen Felder sind hier nur Ablenkung.",
+     "l": 1,
+     "k": "TestAS Kernmodul (digital): Lateinische Quadrate"
+    },
+    {
+     "q": "Lateinisches Quadrat, 5 × 5 Felder (in jeder Zeile und jeder Spalte stehen A, B, C, D und E je genau einmal; „–“ = leeres Feld). Z1: A – D – C; Z2: – D – – –; Z3: D – – B –; Z4: – C – D A; Z5: – E A ? –. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 2,
+     "e": "Das Fragezeichen liegt in Zeile 5 und Spalte 4. In dieser Zeile stehen schon A und E, in dieser Spalte schon B und D. Zusammen sind damit vier verschiedene Buchstaben ausgeschlossen; übrig bleibt nur C. Jeder andere Buchstabe käme in Zeile oder Spalte doppelt vor. Strategie: zuerst Zeile und Spalte des Zielfeldes gemeinsam auswerten, die übrigen Felder sind hier nur Ablenkung.",
+     "l": 1,
+     "k": "TestAS Kernmodul (digital): Lateinische Quadrate"
+    },
+    {
+     "q": "Lateinisches Quadrat, 5 × 5 Felder (in jeder Zeile und jeder Spalte stehen A, B, C, D und E je genau einmal; „–“ = leeres Feld). Z1: A – – C –; Z2: B A – ? –; Z3: D – – E B; Z4: – E – – A; Z5: E – C – –. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 3,
+     "e": "Das Fragezeichen liegt in Zeile 2 und Spalte 4. In dieser Zeile stehen schon A und B, in dieser Spalte schon C und E. Zusammen sind damit vier verschiedene Buchstaben ausgeschlossen; übrig bleibt nur D. Jeder andere Buchstabe käme in Zeile oder Spalte doppelt vor. Strategie: zuerst Zeile und Spalte des Zielfeldes gemeinsam auswerten, die übrigen Felder sind hier nur Ablenkung.",
+     "l": 2,
+     "k": "TestAS Kernmodul (digital): Lateinische Quadrate"
+    },
+    {
+     "q": "Lateinisches Quadrat, 5 × 5 Felder (in jeder Zeile und jeder Spalte stehen A, B, C, D und E je genau einmal; „–“ = leeres Feld). Z1: – – – – –; Z2: A – C – –; Z3: D – B C –; Z4: – D A ? –; Z5: C A E B –. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 4,
+     "e": "Das Fragezeichen liegt in Zeile 4 und Spalte 4. In dieser Zeile stehen schon A und D, in dieser Spalte schon B und C. Zusammen sind damit vier verschiedene Buchstaben ausgeschlossen; übrig bleibt nur E. Jeder andere Buchstabe käme in Zeile oder Spalte doppelt vor. Strategie: zuerst Zeile und Spalte des Zielfeldes gemeinsam auswerten, die übrigen Felder sind hier nur Ablenkung.",
+     "l": 2,
+     "k": "TestAS Kernmodul (digital): Lateinische Quadrate"
+    },
+    {
+     "q": "Lateinisches Quadrat, 5 × 5 Felder (in jeder Zeile und jeder Spalte stehen A, B, C, D und E je genau einmal; „–“ = leeres Feld). Z1: D E ? – C; Z2: – – – E B; Z3: – – C – E; Z4: C – – B A; Z5: – B – – D. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 1,
+     "e": "Für das Fragezeichen (Zeile 1, Spalte 3) bleiben nach Zeile und Spalte zunächst zwei Kandidaten: A und B. Das leere Feld in Zeile 1, Spalte 4 lässt dagegen nur A zu, weil seine Zeile und Spalte alle anderen Buchstaben schon enthalten. Steht A dort, ist es in Zeile 1 verbraucht. Also gehört B an die Stelle des Fragezeichens. Typische Falle: beim ersten Kandidaten stehen bleiben.",
+     "l": 2,
+     "k": "TestAS Kernmodul (digital): Lateinische Quadrate"
+    },
+    {
+     "q": "Lateinisches Quadrat, 5 × 5 Felder (in jeder Zeile und jeder Spalte stehen A, B, C, D und E je genau einmal; „–“ = leeres Feld). Z1: C E B D A; Z2: – A ? – –; Z3: – – D E B; Z4: – B – – E; Z5: – D – B C. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 4,
+     "e": "Für das Fragezeichen (Zeile 2, Spalte 3) bleiben nach Zeile und Spalte zunächst zwei Kandidaten: C und E. Das leere Feld in Zeile 2, Spalte 4 lässt dagegen nur C zu, weil seine Zeile und Spalte alle anderen Buchstaben schon enthalten. Steht C dort, ist es in Zeile 2 verbraucht. Also gehört E an die Stelle des Fragezeichens. Typische Falle: beim ersten Kandidaten stehen bleiben.",
+     "l": 2,
+     "k": "TestAS Kernmodul (digital): Lateinische Quadrate"
+    },
+    {
+     "q": "Lateinisches Quadrat, 5 × 5 Felder (in jeder Zeile und jeder Spalte stehen A, B, C, D und E je genau einmal; „–“ = leeres Feld). Z1: – E – – A; Z2: C – – – –; Z3: – A E D –; Z4: – – C – B; Z5: E C ? B –. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 0,
+     "e": "Für das Fragezeichen (Zeile 5, Spalte 3) bleiben nach Zeile und Spalte zunächst zwei Kandidaten: A und D. Das leere Feld in Zeile 5, Spalte 5 lässt dagegen nur D zu, weil seine Zeile und Spalte alle anderen Buchstaben schon enthalten. Steht D dort, ist es in Zeile 5 verbraucht. Also gehört A an die Stelle des Fragezeichens. Typische Falle: beim ersten Kandidaten stehen bleiben.",
+     "l": 3,
+     "k": "TestAS Kernmodul (digital): Lateinische Quadrate"
+    },
+    {
+     "q": "Lateinisches Quadrat, 5 × 5 Felder (in jeder Zeile und jeder Spalte stehen A, B, C, D und E je genau einmal; „–“ = leeres Feld). Z1: – B E A –; Z2: E – C – A; Z3: B A – C –; Z4: A – – E –; Z5: ? – A – B. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 2,
+     "e": "Für das Fragezeichen (Zeile 5, Spalte 1) bleiben nach Zeile und Spalte zunächst zwei Kandidaten: C und D. Das leere Feld in Zeile 5, Spalte 4 lässt dagegen nur D zu, weil seine Zeile und Spalte alle anderen Buchstaben schon enthalten. Steht D dort, ist es in Zeile 5 verbraucht. Also gehört C an die Stelle des Fragezeichens. Typische Falle: beim ersten Kandidaten stehen bleiben.",
+     "l": 3,
+     "k": "TestAS Kernmodul (digital): Lateinische Quadrate"
+    },
+    {
+     "q": "Lateinisches Quadrat, 5 × 5 Felder (in jeder Zeile und jeder Spalte stehen A, B, C, D und E je genau einmal; „–“ = leeres Feld). Z1: C A D – B; Z2: D – E – A; Z3: – ? – – C; Z4: A B – – –; Z5: B – – C D. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 3,
+     "e": "Für das Fragezeichen (Zeile 3, Spalte 2) bleiben nach Zeile und Spalte zunächst zwei Kandidaten: D und E. Das leere Feld in Zeile 3, Spalte 1 lässt dagegen nur E zu, weil seine Zeile und Spalte alle anderen Buchstaben schon enthalten. Steht E dort, ist es in Zeile 3 verbraucht. Also gehört D an die Stelle des Fragezeichens. Typische Falle: beim ersten Kandidaten stehen bleiben.",
+     "l": 3,
+     "k": "TestAS Kernmodul (digital): Lateinische Quadrate"
+    },
+    {
+     "q": "In einem Lateinischen Quadrat (5 × 5, Buchstaben A–E) stehen in Zeile 3 bereits B und E, in Spalte 4 bereits A und E sowie C. Welche Buchstaben kommen für das Feld in Zeile 3, Spalte 4 noch in Frage?",
+     "o": [
+      "B und D",
+      "C und D",
+      "nur D",
+      "A, C und D",
+      "D und E"
+     ],
+     "a": 2,
+     "e": "Aus der Zeile scheiden B und E aus, aus der Spalte A, C und E. Zusammen sind A, B, C und E vergeben, sodass für das Feld nur noch D übrig bleibt. B steht schon in der Zeile, C schon in der Spalte; E kommt sogar in beiden vor. Wer Zeile und Spalte nicht gemeinsam auswertet, behält fälschlich zwei Kandidaten. Diese Kandidatenliste ist der erste Schritt jeder Lösung.",
+     "l": 1,
+     "k": "TestAS Kernmodul (digital): Lateinische Quadrate"
+    },
+    {
+     "q": "In einem Lateinischen Quadrat (5 × 5, Buchstaben A–E) ist Zeile 2 bis auf zwei Felder gefüllt: A, C und E stehen schon, B und D fehlen. Das erste leere Feld liegt in Spalte 1, in der weiter unten bereits ein B steht. Welche Aussage folgt zwingend?",
+     "o": [
+      "In Spalte 1 von Zeile 2 steht B.",
+      "Beide leeren Felder können B oder D enthalten.",
+      "Im zweiten leeren Feld steht D.",
+      "Zeile 2 lässt sich ohne weitere Angaben nicht vervollständigen.",
+      "In Spalte 1 von Zeile 2 steht D, im zweiten leeren Feld B."
+     ],
+     "a": 4,
+     "e": "In Zeile 2 fehlen genau B und D. Für das Feld in Spalte 1 ist B unmöglich, weil Spalte 1 schon ein B enthält. Also steht dort D, und das zweite leere Feld bekommt das verbleibende B. Dieses „Paar-Argument“ (zwei Felder, zwei Buchstaben, einer davon ausgeschlossen) löst viele schwierige Aufgaben. Die Aussage, beide Felder seien offen, übersieht die Spaltenregel.",
+     "l": 2,
+     "k": "TestAS Kernmodul (digital): Lateinische Quadrate"
+    },
+    {
+     "q": "Bei einem Lateinischen Quadrat (5 × 5) ist das Fragezeichenfeld nach Zeile und Spalte noch zwischen C und D offen. Welcher nächste Schritt ist am sinnvollsten?",
+     "o": [
+      "ein anderes leeres Feld derselben Zeile oder Spalte suchen, das nur einen der beiden Kandidaten zulässt",
+      "zufällig C wählen, da es im Alphabet zuerst kommt",
+      "die Aufgabe als nicht lösbar markieren",
+      "alle Buchstaben der Diagonalen zählen",
+      "den Buchstaben wählen, der im ganzen Quadrat am häufigsten vorkommt"
+     ],
+     "a": 0,
+     "e": "Bleiben zwei Kandidaten, braucht man einen Zwischenschritt: Man sucht in derselben Zeile oder Spalte ein Feld, dessen Kandidatenliste nur noch C oder nur noch D enthält. Steht dort etwa D fest, ist D in der Zeile verbraucht und das Fragezeichen muss C sein. Diagonalen spielen im Lateinischen Quadrat keine Rolle. Häufigkeitsargumente sind falsch, weil jeder Buchstabe am Ende genau fünfmal vorkommt.",
+     "l": 3,
+     "k": "TestAS Kernmodul (digital): Lateinische Quadrate"
+    },
+    {
+     "q": "Wie oft kommt jeder Buchstabe in einem vollständig ausgefüllten Lateinischen Quadrat mit 5 × 5 Feldern und den Buchstaben A–E insgesamt vor?",
+     "o": [
+      "genau 4-mal",
+      "genau 25-mal",
+      "genau 10-mal",
+      "genau 5-mal",
+      "je nach Quadrat unterschiedlich oft"
+     ],
+     "a": 3,
+     "e": "Jeder Buchstabe steht in jeder der fünf Zeilen genau einmal, also insgesamt 5 · 1 = (5) Mal; dasselbe Ergebnis erhält man über die Spalten. 25 ist die Gesamtzahl der Felder, nicht die Häufigkeit eines Buchstabens. Diese Zählregel hilft beim Kontrollieren: Kommt ein Buchstabe in den gefüllten Feldern schon fünfmal vor, ist er überall sonst ausgeschlossen.",
+     "l": 1,
+     "k": "TestAS Kernmodul (digital): Lateinische Quadrate"
+    }
+   ]
+  },
+  {
    "id": "utestas_relationen",
    "title": "Beziehungen, Schlussfolgern, Zahlenreihen und Muster",
    "minutes": 9,
@@ -1046,6 +1817,1522 @@
      "a": 3,
      "e": "Die Folge wechselt mit Periode 2 zwischen „oben rechts“ (ungerade Bilder) und „unten links“ (gerade Bilder). Bild 6 ist gerade, also ist das Viertel unten links schwarz. Bild 5 wäre oben rechts. Die übrigen Viertel kommen in der Folge gar nicht vor. Bei Figurenfolgen lohnt es sich, die Periode zu bestimmen und dann über gerade/ungerade zu entscheiden.",
      "l": 2
+    }
+   ]
+  },
+  {
+   "id": "utestas_mathe_naturwiss",
+   "title": "Fachmodul Mathematik, Informatik und Naturwissenschaften: Formale Darstellungen, Diagramme, Rechnen",
+   "minutes": 15,
+   "kaynak": "g.a.s.t.: Beschreibung des digitalen TestAS, Fachmodul Mathematik, Informatik und Naturwissenschaften (formale Darstellungen verstehen, naturwissenschaftliche Zusammenhänge analysieren); Schulstoff Mathematik, Physik, Chemie, Biologie, Informatik der Sekundarstufe II",
+   "summary": [
+    [
+     "Was das Modul prüft",
+     "Das Fachmodul Mathematik, Informatik und Naturwissenschaften prüft, ob man fachtypische Informationen versteht und anwendet: formale Darstellungen wie Formeln, Pseudocode, Wahrheitstabellen und Mengen sowie naturwissenschaftliche Zusammenhänge in Texten, Tabellen und Diagrammen. Nötiges Wissen geht meist nicht über Schulniveau hinaus."
+    ],
+    [
+     "Testlets",
+     "Zu einem Informationstext oder einer Darstellung gehören mehrere Fragen. Die im Material gegebenen Definitionen und Formeln haben Vorrang vor Vorwissen; viele Fragen prüfen, ob man sie korrekt formalisiert und anwendet."
+    ],
+    [
+     "Pseudocode und Algorithmen",
+     "Programme werden mit einer Wertetabelle Schritt für Schritt nachverfolgt. Typische Fallen sind Abbruchbedingungen, verschachtelte Schleifen und das Überschreiben von Variablen. Fragen lauten oft „Welcher Wert wird ausgegeben?“ oder „Was berechnet der Algorithmus allgemein?“"
+    ],
+    [
+     "Zahlensysteme und Logik",
+     "Dual- und Hexadezimalzahlen werden über Stellenwerte umgerechnet; n Bit codieren 2^n Zustände. Logische Verknüpfungen (UND, ODER, NICHT, XOR) und die Kontraposition gehören zum Grundwerkzeug."
+    ],
+    [
+     "Funktionen und Tabellen",
+     "Aus Wertetabellen erkennt man lineare (konstante Differenzen), quadratische (konstante zweite Differenzen), exponentielle (konstante Quotienten) und Wurzelzusammenhänge (Faktor 4 → Faktor 2)."
+    ],
+    [
+     "Diagramme lesen",
+     "Steigung im s-t-Diagramm = Geschwindigkeit, Fläche unter v(t) = Weg, Kreisdiagramm: 1 % = 3,6°, logarithmische Achse: gleiche Abstände = gleiche Faktoren. Korrelation in Daten ist kein Beweis für Kausalität."
+    ],
+    [
+     "Physik",
+     "Dichte, Druck, Energie, Leistung, Wirkungsgrad, Wellen und gleichmäßig beschleunigte Bewegung werden mit einfachen Formeln berechnet. Einheiten mitzuschreiben verhindert die häufigsten Fehler."
+    ],
+    [
+     "Chemie",
+     "Stoffmenge n = m / M, Konzentration c = n / V, Verdünnung c₁V₁ = c₂V₂, Ausgleichen von Reaktionsgleichungen und Stöchiometrie über Stoffmengenverhältnisse; der pH-Wert ist logarithmisch."
+    ],
+    [
+     "Biologie",
+     "Mendelsche Regeln (1 : 2 : 1, 3 : 1, 9 : 3 : 3 : 1), Rückkreuzung, exponentielles Wachstum und Halbwertszeiten sind typische quantitative Inhalte."
+    ],
+    [
+     "Arbeitsweise",
+     "Material zuerst überfliegen, dann Fragen lesen, gezielt rechnen, Ergebnis auf Plausibilität und Einheit prüfen. Optionen, die durch typische Fehler entstehen (Kehrwert, Zehnerpotenz, fehlender Faktor ½), gezielt ausschließen."
+    ]
+   ],
+   "mustKnow": [
+    "Pseudocode: Wertetabelle mit einer Spalte pro Variable führen; Bedingung vor jedem Durchlauf prüfen.",
+    "n Bit → 2^n Zustände; 2^10 = 1024.",
+    "Dual → dezimal: Stellenwerte 1, 2, 4, 8, 16, 32, …; Hex: Stellenwerte 1, 16, 256.",
+    "Kontraposition: „Wenn p, dann q“ ⇔ „Wenn nicht q, dann nicht p“.",
+    "Vollständiger Graph mit n Knoten: n · (n − 1) : 2 Kanten; |A ∪ B| = |A| + |B| − |A ∩ B|.",
+    "Linear: konstante Differenzen; quadratisch: konstante 2. Differenzen; exponentiell: konstante Quotienten.",
+    "Steigung s-t = Geschwindigkeit; Fläche unter v-t = Weg; 1 m/s = 3,6 km/h.",
+    "ρ = m / V; p = F / A; E = P · t; P = U · I; c = λ · f; η = P_ab / P_zu.",
+    "n = m / M; c = n / V; Verdünnung c₁V₁ = c₂V₂; pH-Unterschied 1 = Faktor 10.",
+    "Aa × Aa → 3 : 1 im Phänotyp; AaBb × AaBb → 9 : 3 : 3 : 1.",
+    "Halbwertszeit: Anteil = (1/2)^(t / T½); Wachstum p % pro Schritt: Faktor (1 + p/100) pro Schritt.",
+    "Korrelation ≠ Kausalität."
+   ],
+   "haps": [
+    {
+     "f": "Fläche unter der v-t-Kurve?",
+     "b": "zurückgelegter Weg",
+     "hot": true
+    },
+    {
+     "f": "Verdünnung: was bleibt gleich?",
+     "b": "die Stoffmenge: c₁ · V₁ = c₂ · V₂",
+     "hot": true
+    },
+    {
+     "f": "Wie viele Bit für 200 Zustände?",
+     "b": "8 (2^8 = 256)"
+    },
+    {
+     "f": "pH 2 gegenüber pH 5?",
+     "b": "1000-mal mehr H₃O⁺"
+    },
+    {
+     "f": "Dualzahl 110101?",
+     "b": "53"
+    },
+    {
+     "f": "Faktor 4 in L, Faktor 2 in T – welcher Zusammenhang?",
+     "b": "T proportional zu √L"
+    },
+    {
+     "f": "Anteil aabb bei AaBb × AaBb?",
+     "b": "1/16"
+    },
+    {
+     "f": "72 km/h in m/s?",
+     "b": "20 m/s"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Fachmodul MINT – Pseudocode: a ← 5; b ← 2; a ← a + b; b ← a · b; gib b aus. Welcher Wert wird ausgegeben?",
+     "o": [
+      "10",
+      "14",
+      "7",
+      "35",
+      "12"
+     ],
+     "a": 1,
+     "e": "Die Anweisungen werden der Reihe nach ausgeführt, und eine Zuweisung überschreibt den alten Wert. Nach a ← a + b ist a = 7; danach wird b ← 7 · 2 berechnet, also ist die Ausgabe (14). Die Option 10 multipliziert mit dem alten a = 5, 35 verwendet b = 5. Bei Pseudocode immer eine kleine Wertetabelle mit einer Spalte pro Variable führen.",
+     "l": 1,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Pseudocode: n ← 1; z ← 0; solange n < 50: n ← n · 3; z ← z + 1; gib z aus. Welcher Wert wird ausgegeben?",
+     "o": [
+      "4",
+      "3",
+      "5",
+      "81",
+      "50"
+     ],
+     "a": 0,
+     "e": "Die Schleife läuft, solange die Bedingung vor dem Durchlauf erfüllt ist: n = 1 → 3 (z = 1), 3 → 9 (z = 2), 9 → 27 (z = 3), 27 → 81 (z = 4). Jetzt ist 81 nicht mehr kleiner als 50, die Schleife endet, ausgegeben wird (4). Wer nach dem Durchlauf mit n = 27 aufhört, erhält 3; 81 ist der Wert von n, nicht von z. Abbruchbedingungen sind die häufigste Fehlerquelle.",
+     "l": 2,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Ein Algorithmus erhält eine Liste L mit fünf Zahlen: m ← L[1]; für i von 2 bis 5: wenn L[i] > m, dann m ← L[i]; gib m aus. Was berechnet der Algorithmus allgemein?",
+     "o": [
+      "den kleinsten Wert der Liste",
+      "die Summe aller Werte",
+      "den größten Wert der Liste",
+      "den letzten Wert der Liste",
+      "die Anzahl der Werte, die größer als der erste sind"
+     ],
+     "a": 2,
+     "e": "m startet mit dem ersten Element und wird nur dann ersetzt, wenn ein späteres Element größer ist. Am Ende steht in m also das Maximum. Für den kleinsten Wert müsste der Vergleich „<“ lauten; für die Summe würde m ← m + L[i] stehen. Der letzte Wert würde nur ausgegeben, wenn die Liste aufsteigend sortiert wäre. Solche „Was macht der Algorithmus?“-Fragen löst man mit einem kleinen Testbeispiel.",
+     "l": 1,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Pseudocode: s ← 0; für i von 1 bis 3: für j von 1 bis i: s ← s + j; gib s aus. Welcher Wert wird ausgegeben?",
+     "o": [
+      "6",
+      "10",
+      "9",
+      "14",
+      "18"
+     ],
+     "a": 1,
+     "e": "Die innere Schleife hängt von i ab. Für i = 1 wird 1 addiert, für i = 2 werden 1 + 2 = 3 addiert, für i = 3 werden 1 + 2 + 3 = 6 addiert. Insgesamt 1 + 3 + 6 (10). Wer die innere Schleife immer bis 3 laufen lässt, erhält 3 · 6 = 18; 6 entsteht, wenn man nur den letzten Durchlauf zählt. Bei verschachtelten Schleifen jeden äußeren Durchlauf getrennt notieren.",
+     "l": 3,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Eine Funktion ist rekursiv definiert: f(0) = 1 und f(n) = 2 · f(n − 1) + 1 für n ≥ 1. Welchen Wert hat f(4)?",
+     "o": [
+      "15",
+      "63",
+      "17",
+      "31",
+      "33"
+     ],
+     "a": 3,
+     "e": "Man rechnet von unten nach oben: f(1) = 2 · 1 + 1 = 3, f(2) = 7, f(3) = 15, f(4) = 2 · 15 + 1 (31). Allgemein gilt f(n) = 2^(n+1) − 1. Die Option 15 ist f(3), 63 ist f(5); 17 entsteht, wenn man nur verdoppelt und am Ende 1 addiert. Rekursionen immer mit einer Tabelle n | f(n) abarbeiten, beginnend beim Startwert.",
+     "l": 2,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Der Algorithmus von Euklid berechnet den größten gemeinsamen Teiler: solange b ≠ 0: r ← a mod b; a ← b; b ← r; gib a aus. Welchen Wert gibt er für a = 84 und b = 36 aus?",
+     "o": [
+      "12",
+      "6",
+      "4",
+      "36",
+      "3"
+     ],
+     "a": 0,
+     "e": "Erster Durchlauf: 84 mod 36 = 12; danach a = 36, b = 12. Zweiter Durchlauf: 36 mod 12 = 0, danach a = 12 und b = 0. Die Schleife endet; ausgegeben wird (12). Probe: 84 = 7 · 12 und 36 = 3 · 12; 7 und 3 sind teilerfremd. 6, 4 und 3 sind zwar gemeinsame Teiler, aber nicht die größten; 36 ist kein Teiler von 84.",
+     "l": 2,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Welche Dezimalzahl entspricht der Dualzahl 110101?",
+     "o": [
+      "43",
+      "51",
+      "53",
+      "106",
+      "37"
+     ],
+     "a": 2,
+     "e": "Stellenwerte von rechts: 1, 2, 4, 8, 16, 32. Gesetzt sind die Stellen 32, 16, 4 und 1: 32 + 16 + 4 + 1 (53). Die Option 106 entsteht, wenn man eine Stelle zu weit links beginnt (Verdopplung), 51 vergisst die 4 und addiert eine 2. Beim Umrechnen hilft es, die Zweierpotenzen über die Ziffern zu schreiben.",
+     "l": 1,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Wie lautet die Dezimalzahl 45 im Dualsystem?",
+     "o": [
+      "110101",
+      "101101",
+      "101011",
+      "100101",
+      "111001"
+     ],
+     "a": 1,
+     "e": "Man zerlegt 45 in Zweierpotenzen: 45 = 32 + 8 + 4 + 1. Gesetzt sind also die Stellen 32, 8, 4, 1, nicht aber 16 und 2: 101101. Alternativ dividiert man fortlaufend durch 2 und liest die Reste von unten nach oben. 110101 ist 53, 101011 ist 43, 100101 ist 37 – typische Vertauschungen von Stellen.",
+     "l": 2,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Im Hexadezimalsystem stehen die Ziffern A bis F für 10 bis 15. Welche Dezimalzahl entspricht 2F?",
+     "o": [
+      "31",
+      "215",
+      "45",
+      "47",
+      "17"
+     ],
+     "a": 3,
+     "e": "Die erste Stelle zählt Sechzehner, die zweite Einer: 2 · 16 + 15 = 32 + 15 (47). Die Option 31 rechnet mit 16 + 15, also 1 statt 2 Sechzehner; 215 hängt die Ziffern dezimal aneinander (2 und 15). Im Hexadezimalsystem entspricht jede Stelle genau vier Bit, deshalb wird es in der Informatik für kompakte Binärdarstellungen verwendet.",
+     "l": 2,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Wie viele Bit braucht man mindestens, um 200 verschiedene Zustände eindeutig zu codieren?",
+     "o": [
+      "7",
+      "200",
+      "100",
+      "9",
+      "8"
+     ],
+     "a": 4,
+     "e": "Mit n Bit lassen sich 2^n Zustände darstellen. 2^7 = 128 reicht für 200 nicht, 2^8 = 256 reicht. Also sind mindestens (8) Bit nötig. 9 Bit wären möglich, aber nicht minimal. 100 oder 200 verwechseln die Zahl der Zustände mit der Zahl der Bits. Merke die Zweierpotenzen bis 2^10 = 1024.",
+     "l": 2,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Für eine logische Schaltung gilt Y = (A ODER B) UND (NICHT C). Bei welcher Eingabe ist Y = 1?",
+     "o": [
+      "A = 0, B = 1, C = 0",
+      "A = 1, B = 1, C = 1",
+      "A = 0, B = 0, C = 0",
+      "A = 1, B = 0, C = 1",
+      "A = 0, B = 0, C = 1"
+     ],
+     "a": 0,
+     "e": "Y ist nur 1, wenn beide Teile wahr sind: Mindestens eines von A oder B muss 1 sein, und C muss 0 sein (NICHT C = 1). Bei A = 0, B = 1, C = 0 sind beide Bedingungen erfüllt. Ist C = 1, wird NICHT C = 0 und Y = 0, egal was A und B sind. Bei A = B = 0 ist bereits die ODER-Verknüpfung falsch.",
+     "l": 1,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Eine Schaltung hat drei Eingänge A, B, C; der Ausgang ist Y = A XOR B (Y = 1 genau dann, wenn genau einer der beiden Eingänge 1 ist). C ist nicht angeschlossen. Für wie viele der 8 möglichen Eingangskombinationen ist Y = 1?",
+     "o": [
+      "2",
+      "6",
+      "3",
+      "1",
+      "4"
+     ],
+     "a": 4,
+     "e": "A XOR B ist 1 für A = 1 und B = 0 sowie für A = 0 und B = 1, also für 2 von 4 Kombinationen von A und B. Da C keinen Einfluss hat, kommt jede dieser Kombinationen zweimal vor (C = 0 und C = 1). Insgesamt also 2 · 2 (4) Kombinationen. Die Option 2 vergisst den freien Eingang C, 6 verwechselt XOR mit ODER (3 · 2). Nicht angeschlossene Eingänge verdoppeln die Tabelle.",
+     "l": 3,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Eine Aussage lautet: „Wenn ein Programm kompiliert, enthält es keinen Syntaxfehler.“ Welche Aussage ist logisch gleichwertig?",
+     "o": [
+      "Wenn ein Programm keinen Syntaxfehler enthält, kompiliert es.",
+      "Wenn ein Programm nicht kompiliert, enthält es einen Syntaxfehler.",
+      "Ein Programm kompiliert genau dann, wenn es keinen Syntaxfehler enthält.",
+      "Wenn ein Programm einen Syntaxfehler enthält, kompiliert es nicht.",
+      "Programme mit Syntaxfehler können manchmal kompilieren."
+     ],
+     "a": 3,
+     "e": "Zu „Wenn p, dann q“ ist nur die Kontraposition „Wenn nicht q, dann nicht p“ gleichwertig. Hier: Syntaxfehler vorhanden (nicht q) → kompiliert nicht (nicht p). Die Umkehrung („keine Syntaxfehler → kompiliert“) und die Negation der Bedingung („kompiliert nicht → Syntaxfehler“) folgen nicht: Ein Programm kann aus anderen Gründen scheitern. „Genau dann“ behauptet zu viel.",
+     "l": 2,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Eine Ganzzahl x wird nach folgender Vorschrift verändert, bis sie 1 ist: Ist x gerade, wird x halbiert; ist x ungerade, wird x durch 3x + 1 ersetzt. Wie viele Schritte sind es für den Startwert x = 13?",
+     "o": [
+      "7",
+      "10",
+      "9",
+      "8",
+      "12"
+     ],
+     "a": 2,
+     "e": "Die Folge lautet 13 → 40 → 20 → 10 → 5 → 16 → 8 → 4 → 2 → 1. Das sind (9) Schritte, denn gezählt werden die Pfeile, nicht die Zahlen. Wer die Zahlen zählt, kommt auf 10; wer bei 5 vergisst, 3x + 1 zu rechnen, verkürzt die Folge. Bei Flussdiagrammen und Schleifen immer klären, ob Schritte oder Zustände gezählt werden.",
+     "l": 3,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – In einem Netzwerk aus 5 Rechnern soll jeder Rechner mit jedem anderen direkt durch genau ein Kabel verbunden sein. Wie viele Kabel braucht man?",
+     "o": [
+      "20",
+      "25",
+      "10",
+      "5",
+      "15"
+     ],
+     "a": 2,
+     "e": "Jeder der 5 Rechner braucht 4 Verbindungen, das ergibt 5 · 4 = 20 Kabelenden. Jedes Kabel verbindet aber zwei Rechner und wurde doppelt gezählt, also 20 : 2 (10). Allgemein hat ein vollständiger Graph mit n Knoten n · (n − 1) : 2 Kanten. 20 vergisst die Halbierung, 25 zählt auch Verbindungen eines Rechners mit sich selbst.",
+     "l": 2,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Wie viele der Zahlen von 1 bis 30 sind durch 2 oder durch 3 teilbar (oder durch beide)?",
+     "o": [
+      "25",
+      "15",
+      "10",
+      "20",
+      "5"
+     ],
+     "a": 3,
+     "e": "Durch 2 teilbar sind 15 Zahlen, durch 3 teilbar 10 Zahlen. Die durch 6 teilbaren (5 Zahlen) wurden dabei doppelt gezählt. Nach dem Prinzip |A ∪ B| = |A| + |B| − |A ∩ B| ergibt sich 15 + 10 − 5 (20). 25 vergisst den Abzug der Schnittmenge; 5 ist nur die Schnittmenge. Mengen-Diagramme sind im Fachmodul eine typische formale Darstellung.",
+     "l": 3,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: formale Darstellungen verstehen"
+    },
+    {
+     "q": "Fachmodul MINT – Eine Wertetabelle zeigt: x = 0 → y = 3; x = 2 → y = 7; x = 4 → y = 11. Der Zusammenhang ist linear. Welchen Wert hat y für x = 10?",
+     "o": [
+      "20",
+      "30",
+      "23",
+      "21",
+      "33"
+     ],
+     "a": 2,
+     "e": "Pro Erhöhung von x um 2 steigt y um 4; die Steigung beträgt also 2, der y-Achsenabschnitt 3. Damit gilt y = 2x + 3 und für x = 10 folgt y = 20 + 3 (23). Die Option 20 vergisst den Achsenabschnitt, 30 rechnet 3 · 10. Bei linearen Tabellen zuerst die Steigung aus zwei Wertepaaren bestimmen, dann den Startwert.",
+     "l": 1,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: Diagramme und Tabellen analysieren"
+    },
+    {
+     "q": "Fachmodul MINT – Eine Wertetabelle zeigt: x = 1 → y = 2; x = 2 → y = 8; x = 3 → y = 18; x = 4 → y = 32. Welchen Wert hat y für x = 6?",
+     "o": [
+      "48",
+      "50",
+      "64",
+      "72",
+      "36"
+     ],
+     "a": 3,
+     "e": "Die Differenzen 6, 10, 14 sind nicht konstant, ihre zweiten Differenzen (4) schon: ein quadratischer Zusammenhang. Prüfung ergibt y = 2x²: 2 · 1, 2 · 4, 2 · 9, 2 · 16. Für x = 6 gilt 2 · 36 (72). Die Option 50 ist der Wert für x = 5, 48 setzt die Differenzen falsch fort, 36 vergisst den Faktor 2. Verdoppelt sich x, vervierfacht sich y – typisch für Quadrate.",
+     "l": 2,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: Diagramme und Tabellen analysieren"
+    },
+    {
+     "q": "Fachmodul MINT – Eine Messreihe zeigt die Zahl noch nicht zerfallener Kerne: t = 0 h → 800; t = 1 h → 400; t = 2 h → 200. Das Zerfallsgesetz bleibt gleich. Wie viele sind es nach 5 Stunden?",
+     "o": [
+      "50",
+      "25",
+      "0",
+      "100",
+      "12,5"
+     ],
+     "a": 1,
+     "e": "Pro Stunde halbiert sich die Zahl, die Halbwertszeit beträgt also 1 Stunde. Nach 5 Stunden gilt 800 · (1/2)^5 = 800 : 32 (25). 50 ist der Wert nach 4 Stunden, 12,5 nach 6 Stunden. Wer linear rechnet (pro Stunde − 400), kommt fälschlich auf 0. Exponentieller Zerfall nähert sich null an, erreicht sie aber in endlicher Zeit nicht.",
+     "l": 2,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: Diagramme und Tabellen analysieren"
+    },
+    {
+     "q": "Fachmodul MINT – In einem Weg-Zeit-Diagramm ist die Kurve eines Radfahrers eine Gerade durch den Ursprung und den Punkt (8 s | 40 m). Wie hoch ist seine Geschwindigkeit in km/h?",
+     "o": [
+      "5 km/h",
+      "40 km/h",
+      "1,4 km/h",
+      "20 km/h",
+      "18 km/h"
+     ],
+     "a": 4,
+     "e": "Die Steigung im Weg-Zeit-Diagramm ist die Geschwindigkeit: 40 m : 8 s = 5 m/s. Umrechnung: 1 m/s = 3,6 km/h, also 5 · 3,6 (18) km/h. Die Option 5 km/h vergisst die Umrechnung, 1,4 km/h teilt durch 3,6 statt zu multiplizieren. Eine Gerade im s-t-Diagramm bedeutet konstante Geschwindigkeit.",
+     "l": 2,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: Diagramme und Tabellen analysieren"
+    },
+    {
+     "q": "Fachmodul MINT – Ein v-t-Diagramm zeigt: Die Geschwindigkeit steigt in den ersten 10 s gleichmäßig von 0 auf 20 m/s und bleibt dann 5 s lang konstant. Welchen Weg legt der Körper in den 15 s zurück?",
+     "o": [
+      "200 m",
+      "300 m",
+      "100 m",
+      "150 m",
+      "250 m"
+     ],
+     "a": 0,
+     "e": "Der Weg ist die Fläche unter der v-t-Kurve. Erste Phase: Dreieck mit ½ · 10 s · 20 m/s = 100 m. Zweite Phase: Rechteck mit 5 s · 20 m/s = 100 m. Zusammen (200) m. 300 m entsteht, wenn man auch die erste Phase als Rechteck rechnet; 100 m berücksichtigt nur eine Phase. Fläche unter v(t) = Weg ist eine der wichtigsten Diagrammregeln.",
+     "l": 3,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: Diagramme und Tabellen analysieren"
+    },
+    {
+     "q": "Fachmodul MINT – Eine Messreihe zur Pendellänge L und Schwingungsdauer T ergibt: L = 0,25 m → T = 1,0 s; L = 1 m → T = 2,0 s; L = 4 m → T = 4,0 s. Welche Schwingungsdauer ist für L = 9 m zu erwarten?",
+     "o": [
+      "9,0 s",
+      "8,0 s",
+      "4,5 s",
+      "18,0 s",
+      "6,0 s"
+     ],
+     "a": 4,
+     "e": "Vervierfacht sich L, verdoppelt sich T; also ist T proportional zur Wurzel aus L. Mit T = 2 s · √(L / 1 m) folgt für 9 m: 2 · √9 = 2 · 3 (6) s. Lineare Fortsetzung (T proportional zu L) ergäbe 18 s, „nächster Schritt verdoppeln“ ergäbe 8 s. Bei Tabellen erkennt man Wurzelzusammenhänge daran, dass ein Faktor 4 in der Eingabe nur Faktor 2 in der Ausgabe bewirkt.",
+     "l": 3,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: Diagramme und Tabellen analysieren"
+    },
+    {
+     "q": "Fachmodul MINT – Eine Tabelle zeigt für 50 Städte: Je mehr Fahrradwege eine Stadt hat, desto niedriger ist im Durchschnitt die Feinstaubbelastung. Welche Schlussfolgerung ist durch diese Daten allein gerechtfertigt?",
+     "o": [
+      "Fahrradwege senken die Feinstaubbelastung.",
+      "Feinstaub verhindert den Bau von Fahrradwegen.",
+      "Zwischen beiden Größen besteht in den Daten ein negativer Zusammenhang.",
+      "In jeder einzelnen Stadt mit vielen Fahrradwegen ist die Luft sauber.",
+      "Der Zusammenhang ist rein zufällig."
+     ],
+     "a": 2,
+     "e": "Die Tabelle zeigt nur eine Korrelation: Hohe Werte der einen Größe gehen mit niedrigen Werten der anderen einher (negativer Zusammenhang). Eine Ursache-Wirkungs-Beziehung in eine der beiden Richtungen lässt sich daraus nicht ablesen; es könnte Drittvariablen geben, etwa Stadtgröße oder Industrie. Aussagen über jede einzelne Stadt gehen über einen Durchschnitt hinaus, „zufällig“ widerspricht dem berichteten Muster.",
+     "l": 2,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: Diagramme und Tabellen analysieren"
+    },
+    {
+     "q": "Fachmodul MINT – In einem Kreisdiagramm zum Energieverbrauch eines Labors hat der Sektor „Kühlung“ einen Mittelpunktswinkel von 72°. Welchem Anteil entspricht das?",
+     "o": [
+      "72 %",
+      "7,2 %",
+      "25 %",
+      "20 %",
+      "18 %"
+     ],
+     "a": 3,
+     "e": "Der volle Kreis (360°) entspricht 100 %. Der Anteil ist 72 : 360 = 0,2, also (20) %. 72 % verwechselt Grad und Prozent, 25 % wären 90°. Allgemein gilt: Anteil = Winkel : 360°, und 1 % entspricht 3,6°. Kreisdiagramme im Test werden oft nur in Worten oder als Winkelangabe beschrieben.",
+     "l": 1,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: Diagramme und Tabellen analysieren"
+    },
+    {
+     "q": "Fachmodul MINT – Ein Diagramm hat eine logarithmische y-Achse: Jeder Gitterschritt nach oben bedeutet eine Verzehnfachung. Eine Bakterienzahl steigt in 3 Stunden um 2 Gitterschritte. Um welchen Faktor ist sie gewachsen?",
+     "o": [
+      "um den Faktor 100",
+      "um den Faktor 2",
+      "um den Faktor 20",
+      "um den Faktor 1000",
+      "um den Faktor 10"
+     ],
+     "a": 0,
+     "e": "Auf einer logarithmischen Achse bedeuten gleiche Abstände gleiche Faktoren. Zwei Schritte von je Faktor 10 ergeben 10 · 10 = (100). Faktor 20 addiert die Schritte, statt sie zu multiplizieren; Faktor 1000 entspräche drei Schritten. Exponentielles Wachstum erscheint in einem solchen Diagramm als Gerade – ein häufiger Testinhalt.",
+     "l": 3,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: Diagramme und Tabellen analysieren"
+    },
+    {
+     "q": "Fachmodul MINT – Ein Metallstück hat die Masse 540 g und das Volumen 200 cm³. Welche Dichte hat es?",
+     "o": [
+      "0,37 g/cm³",
+      "108 g/cm³",
+      "27 g/cm³",
+      "1,08 g/cm³",
+      "2,7 g/cm³"
+     ],
+     "a": 4,
+     "e": "Die Dichte ist Masse geteilt durch Volumen: ρ = m / V = 540 g : 200 cm³ = (2,7) g/cm³. Das entspricht etwa der Dichte von Aluminium. 0,37 g/cm³ teilt Volumen durch Masse, 27 g/cm³ ist ein Kommafehler. Bei Dichteaufgaben die Einheiten mitschreiben, dann sieht man sofort, ob Zähler und Nenner richtig gewählt sind.",
+     "l": 1,
+     "k": "Schulphysik (Sekundarstufe II): Dichte ρ = m / V"
+    },
+    {
+     "q": "Fachmodul MINT – Eine Kiste mit der Gewichtskraft 600 N steht auf einer Fläche von 0,03 m². Welchen Druck übt sie auf den Boden aus?",
+     "o": [
+      "20 kPa",
+      "18 kPa",
+      "200 Pa",
+      "2 kPa",
+      "180 kPa"
+     ],
+     "a": 0,
+     "e": "Druck ist Kraft pro Fläche: p = F / A = 600 N : 0,03 m² = 20 000 Pa, das sind (20) kPa. 18 kPa entsteht durch Multiplikation statt Division (600 · 0,03 = 18). 2 kPa und 200 Pa sind Zehnerpotenzfehler. Halbiert man die Fläche bei gleicher Kraft, verdoppelt sich der Druck – das Prinzip von Messer und Schneeschuh.",
+     "l": 2,
+     "k": "Schulphysik (Sekundarstufe II): Druck p = F / A"
+    },
+    {
+     "q": "Fachmodul MINT – Ein Ball fällt aus 5 m Höhe reibungsfrei herab (g = 10 m/s²). Mit welcher Geschwindigkeit trifft er auf den Boden?",
+     "o": [
+      "50 m/s",
+      "10 m/s",
+      "100 m/s",
+      "5 m/s",
+      "25 m/s"
+     ],
+     "a": 1,
+     "e": "Die Lageenergie m · g · h wird vollständig in Bewegungsenergie ½ · m · v² umgewandelt. Die Masse kürzt sich heraus: v = √(2 · g · h) = √(2 · 10 · 5) = √100 (10) m/s. Die Option 100 m/s vergisst die Wurzel, 50 m/s rechnet g · h. Die Masse spielt bei reibungsfreiem Fall keine Rolle – eine beliebte Verständnisfrage.",
+     "l": 3,
+     "k": "Schulphysik (Sekundarstufe II): Energieerhaltung"
+    },
+    {
+     "q": "Fachmodul MINT – Ein Wasserkocher mit 2000 W Leistung läuft 3 Minuten. Wie viel elektrische Energie nimmt er auf?",
+     "o": [
+      "6 kJ",
+      "360 kJ",
+      "6000 kJ",
+      "36 kJ",
+      "600 kJ"
+     ],
+     "a": 1,
+     "e": "Energie ist Leistung mal Zeit, wobei die Zeit in Sekunden einzusetzen ist: E = 2000 W · 180 s = 360 000 J, also (360) kJ. 6 kJ rechnet mit 3 statt 180 Sekunden, 6000 kJ mit falschem Präfix. Alternativ in Kilowattstunden: 2 kW · 0,05 h = 0,1 kWh, und 1 kWh = 3600 kJ ergibt ebenfalls 360 kJ.",
+     "l": 2,
+     "k": "Schulphysik (Sekundarstufe II): E = P · t"
+    },
+    {
+     "q": "Fachmodul MINT – Ein Haushaltsgerät ist an 230 V angeschlossen und nimmt einen Strom von 5 A auf. Wie groß ist seine elektrische Leistung?",
+     "o": [
+      "46 W",
+      "235 W",
+      "1150 W",
+      "225 W",
+      "11 500 W"
+     ],
+     "a": 2,
+     "e": "Die elektrische Leistung ist das Produkt aus Spannung und Stromstärke: P = U · I = 230 V · 5 A = (1150) W. 46 W teilt die Spannung durch den Strom, das wäre ein Widerstand in Ohm. 235 W addiert die Werte. Leistung in Watt, Spannung in Volt, Strom in Ampere – die Einheiten verraten die richtige Rechenart.",
+     "l": 1,
+     "k": "Schulphysik (Sekundarstufe II): P = U · I"
+    },
+    {
+     "q": "Fachmodul MINT – Schall breitet sich in Luft mit etwa 340 m/s aus. Welche Wellenlänge hat ein Ton mit der Frequenz 680 Hz?",
+     "o": [
+      "0,5 m",
+      "2 m",
+      "231 200 m",
+      "0,2 m",
+      "5 m"
+     ],
+     "a": 0,
+     "e": "Für Wellen gilt c = λ · f, also λ = c / f = 340 m/s : 680 Hz = (0,5) m. 2 m entsteht durch Division in umgekehrter Richtung (680 : 340), 231 200 m durch Multiplikation. Eine Plausibilitätsprüfung hilft: Höhere Frequenz bedeutet bei gleicher Geschwindigkeit kürzere Wellenlänge.",
+     "l": 2,
+     "k": "Schulphysik (Sekundarstufe II): c = λ · f"
+    },
+    {
+     "q": "Fachmodul MINT – Ein Elektromotor nimmt 500 W elektrische Leistung auf und gibt 400 W mechanische Leistung ab. Wie groß ist sein Wirkungsgrad?",
+     "o": [
+      "125 %",
+      "80 %",
+      "20 %",
+      "90 %",
+      "40 %"
+     ],
+     "a": 1,
+     "e": "Der Wirkungsgrad ist das Verhältnis von nutzbarer zu aufgenommener Leistung: η = 400 W : 500 W = 0,8 = (80) %. 125 % vertauscht Zähler und Nenner und ist physikalisch unmöglich, weil kein Gerät mehr Energie abgibt, als es aufnimmt. 20 % ist der Verlustanteil, der meist als Wärme abgegeben wird.",
+     "l": 1,
+     "k": "Schulphysik (Sekundarstufe II): Wirkungsgrad η = P_ab / P_zu"
+    },
+    {
+     "q": "Fachmodul MINT – Ein Fahrzeug beschleunigt gleichmäßig in 9 s aus dem Stand auf 27 m/s. Wie groß ist seine Beschleunigung, und welchen Weg legt es dabei zurück?",
+     "o": [
+      "3 m/s² und 243 m",
+      "243 m/s² und 121,5 m",
+      "0,33 m/s² und 121,5 m",
+      "3 m/s² und 81 m",
+      "3 m/s² und 121,5 m"
+     ],
+     "a": 4,
+     "e": "Die Beschleunigung ist a = Δv / Δt = 27 m/s : 9 s = 3 m/s². Der Weg bei gleichmäßiger Beschleunigung aus dem Stand ist s = ½ · a · t² = ½ · 3 · 81 = 121,5 m (das ist auch die Dreiecksfläche im v-t-Diagramm). 243 m vergisst den Faktor ½, 0,33 m/s² teilt Zeit durch Geschwindigkeit. Zwei Größen in einer Option müssen beide stimmen.",
+     "l": 3,
+     "k": "Schulphysik (Sekundarstufe II): gleichmäßig beschleunigte Bewegung"
+    },
+    {
+     "q": "Fachmodul MINT – Kohlenstoffdioxid hat die molare Masse 44 g/mol. Welche Stoffmenge sind 22 g CO₂?",
+     "o": [
+      "2 mol",
+      "968 mol",
+      "0,5 mol",
+      "0,25 mol",
+      "22 mol"
+     ],
+     "a": 2,
+     "e": "Die Stoffmenge ist Masse geteilt durch molare Masse: n = m / M = 22 g : 44 g/mol = (0,5) mol. 2 mol entsteht durch die umgekehrte Division, 968 mol durch Multiplikation. Die Einheiten zeigen den Weg: g geteilt durch g/mol ergibt mol. Die molare Masse wird in solchen Aufgaben immer angegeben.",
+     "l": 1,
+     "k": "Schulchemie: n = m / M"
+    },
+    {
+     "q": "Fachmodul MINT – 0,2 mol Natriumchlorid werden in Wasser gelöst; die fertige Lösung hat ein Volumen von 500 mL. Wie groß ist die Stoffmengenkonzentration?",
+     "o": [
+      "0,1 mol/L",
+      "100 mol/L",
+      "0,4 mol/L",
+      "0,04 mol/L",
+      "2,5 mol/L"
+     ],
+     "a": 2,
+     "e": "Die Konzentration ist c = n / V, wobei V in Litern einzusetzen ist: 0,2 mol : 0,5 L = (0,4) mol/L. 0,1 mol/L multipliziert Stoffmenge und Volumen, 100 mol/L rechnet mit Millilitern statt Litern. Eine Kontrolle: Die halbe Menge Lösung enthält die ganze Stoffmenge, also muss die Konzentration doppelt so groß sein wie die Stoffmenge pro Liter.",
+     "l": 2,
+     "k": "Schulchemie: c = n / V"
+    },
+    {
+     "q": "Fachmodul MINT – 50 mL einer Salzsäure mit c = 2 mol/L werden mit Wasser auf c = 0,5 mol/L verdünnt. Welches Endvolumen hat die Lösung?",
+     "o": [
+      "12,5 mL",
+      "200 mL",
+      "150 mL",
+      "100 mL",
+      "250 mL"
+     ],
+     "a": 1,
+     "e": "Beim Verdünnen bleibt die Stoffmenge gleich: c₁ · V₁ = c₂ · V₂. Also V₂ = 2 mol/L · 50 mL : 0,5 mol/L = (200) mL. Die Konzentration sinkt auf ein Viertel, also muss das Volumen viermal so groß werden. 150 mL ist die zugegebene Wassermenge, nicht das Endvolumen – eine typische Falle. 12,5 mL würde die Lösung konzentrieren.",
+     "l": 3,
+     "k": "Schulchemie: Verdünnungsregel c₁ · V₁ = c₂ · V₂"
+    },
+    {
+     "q": "Fachmodul MINT – Propan verbrennt vollständig: C₃H₈ + x O₂ → 3 CO₂ + 4 H₂O. Welchen Wert muss x haben, damit die Gleichung ausgeglichen ist?",
+     "o": [
+      "7",
+      "10",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 4,
+     "e": "Rechts stehen 3 · 2 = 6 Sauerstoffatome im CO₂ und 4 · 1 = 4 im Wasser, zusammen 10. Jedes O₂-Molekül liefert 2 Atome, also braucht man 10 : 2 (5) Moleküle O₂. Die Option 10 verwechselt Atome und Moleküle, 7 entsteht durch 3 + 4. Kohlenstoff (3) und Wasserstoff (8) sind schon ausgeglichen. Reihenfolge: C, dann H, zuletzt O.",
+     "l": 2,
+     "k": "Schulchemie: Stoffbilanz chemischer Gleichungen"
+    },
+    {
+     "q": "Fachmodul MINT – Lösung X hat den pH-Wert 3, Lösung Y den pH-Wert 5. Welche Aussage über die Konzentration der Oxonium-Ionen (H₃O⁺) trifft zu?",
+     "o": [
+      "In X ist sie 2-mal so groß wie in Y.",
+      "In X ist sie 100-mal so groß wie in Y.",
+      "In Y ist sie 100-mal so groß wie in X.",
+      "In X ist sie 1,67-mal so groß wie in Y.",
+      "Beide Lösungen haben dieselbe Konzentration."
+     ],
+     "a": 1,
+     "e": "Der pH-Wert ist der negative dekadische Logarithmus der Oxoniumkonzentration. Ein pH-Unterschied von 1 bedeutet Faktor 10; ein Unterschied von 2 bedeutet Faktor 10 · 10 = 100. Ein kleinerer pH-Wert heißt saurer, also mehr H₃O⁺ in X. Faktor 2 oder 5 : 3 behandeln die Skala fälschlich linear; „Y hat mehr“ verwechselt die Richtung.",
+     "l": 3,
+     "k": "Schulchemie: pH = −lg c(H₃O⁺)"
+    },
+    {
+     "q": "Fachmodul MINT – Wasserstoff reagiert nach 2 H₂ + O₂ → 2 H₂O. Molare Massen: H₂ = 2 g/mol, H₂O = 18 g/mol. Wie viel Wasser entsteht höchstens aus 4 g Wasserstoff bei genügend Sauerstoff?",
+     "o": [
+      "18 g",
+      "72 g",
+      "36 g",
+      "22 g",
+      "9 g"
+     ],
+     "a": 2,
+     "e": "4 g H₂ sind 4 : 2 = 2 mol. Laut Gleichung entsteht aus 2 mol H₂ genau 2 mol H₂O, also 2 · 18 g = (36) g. Die Option 18 g halbiert fälschlich (1 mol), 72 g verdoppelt das Stoffmengenverhältnis. 22 g addiert die Massen. Stöchiometrie immer über die Stoffmenge rechnen: Masse → mol → Verhältnis laut Gleichung → Masse.",
+     "l": 3,
+     "k": "Schulchemie: Stöchiometrie"
+    },
+    {
+     "q": "Fachmodul MINT – Bei einer Pflanze ist die Blütenfarbe Rot (A) dominant über Weiß (a). Zwei mischerbige Pflanzen (Aa × Aa) werden gekreuzt. Welcher Anteil der Nachkommen blüht im Erwartungswert weiß?",
+     "o": [
+      "25 %",
+      "50 %",
+      "75 %",
+      "0 %",
+      "12,5 %"
+     ],
+     "a": 0,
+     "e": "Das Kreuzungsschema ergibt AA, Aa, aA und aa im Verhältnis 1 : 2 : 1. Nur aa zeigt das rezessive Merkmal Weiß, also (25) %. 75 % ist der Anteil der roten Nachkommen (AA und Aa), 50 % der Anteil der Mischerbigen. Es handelt sich um Wahrscheinlichkeiten; bei wenigen Nachkommen kann die tatsächliche Verteilung abweichen.",
+     "l": 1,
+     "k": "Schulbiologie: Mendelsche Regeln"
+    },
+    {
+     "q": "Fachmodul MINT – Eine mischerbige Pflanze (Aa) wird mit einer reinerbig rezessiven Pflanze (aa) gekreuzt (Rückkreuzung). Welcher Anteil der Nachkommen zeigt im Erwartungswert das dominante Merkmal?",
+     "o": [
+      "25 %",
+      "75 %",
+      "100 %",
+      "50 %",
+      "0 %"
+     ],
+     "a": 3,
+     "e": "Die Pflanze Aa bildet zur Hälfte Keimzellen mit A und zur Hälfte mit a, die Pflanze aa nur Keimzellen mit a. Nachkommen: Aa und aa je zur Hälfte, also zeigen (50) % das dominante Merkmal. 75 % gilt für Aa × Aa. Die Rückkreuzung wird genutzt, um zu prüfen, ob ein Lebewesen mit dominantem Merkmal reinerbig oder mischerbig ist.",
+     "l": 2,
+     "k": "Schulbiologie: Mendelsche Regeln, Rückkreuzung"
+    },
+    {
+     "q": "Fachmodul MINT – Zwei Merkmale werden unabhängig vererbt. Zwei Eltern sind in beiden Genen mischerbig (AaBb × AaBb). Welcher Anteil der Nachkommen ist im Erwartungswert in beiden Merkmalen reinerbig rezessiv (aabb)?",
+     "o": [
+      "1/4",
+      "1/8",
+      "3/16",
+      "9/16",
+      "1/16"
+     ],
+     "a": 4,
+     "e": "Bei unabhängiger Vererbung multipliziert man die Einzelwahrscheinlichkeiten: P(aa) = 1/4 und P(bb) = 1/4, zusammen 1/4 · 1/4 = 1/16. Die Option 9/16 ist der Anteil mit beiden dominanten Merkmalen, 3/16 der Anteil mit genau einer rezessiven Merkmalskombination (z. B. aaB-). 1/4 betrachtet nur ein Merkmal. Das klassische Verhältnis lautet 9 : 3 : 3 : 1.",
+     "l": 3,
+     "k": "Schulbiologie: Mendelsche Regeln, dihybrider Erbgang"
+    },
+    {
+     "q": "Fachmodul MINT – Ein radioaktives Isotop hat eine Halbwertszeit von 8 Tagen. Welcher Anteil der ursprünglichen Kerne ist nach 24 Tagen noch nicht zerfallen?",
+     "o": [
+      "25 %",
+      "0 %",
+      "33,3 %",
+      "12,5 %",
+      "6,25 %"
+     ],
+     "a": 3,
+     "e": "24 Tage sind 3 Halbwertszeiten. Nach jeder halbiert sich die Zahl: 100 % → 50 % → 25 % → (12,5) %. 25 % gehört zu 16 Tagen, 6,25 % zu 32 Tagen. Wer linear denkt („in 24 Tagen ist alles weg“), wählt 0 %, und 33,3 % teilt fälschlich durch 3. Allgemein: Anteil = (1/2)^(t / T½).",
+     "l": 2,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: naturwissenschaftliche Zusammenhänge analysieren"
+    },
+    {
+     "q": "Fachmodul MINT – Eine Bakterienkultur umfasst 300 Zellen und wächst pro Stunde um 20 % gegenüber der Vorstunde. Wie viele Zellen sind es nach 2 Stunden?",
+     "o": [
+      "420",
+      "432",
+      "360",
+      "720",
+      "400"
+     ],
+     "a": 1,
+     "e": "Prozentuales Wachstum bedeutet Multiplikation mit dem Wachstumsfaktor 1,2 pro Stunde: 300 · 1,2 = 360 nach einer Stunde, 360 · 1,2 = (432) nach zwei. Die Option 420 rechnet zweimal 20 % vom Anfangswert (lineares Wachstum), 360 ist der Wert nach einer Stunde. Beim exponentiellen Wachstum wachsen die absoluten Zunahmen von Schritt zu Schritt.",
+     "l": 2,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: naturwissenschaftliche Zusammenhänge analysieren"
+    },
+    {
+     "q": "Fachmodul MINT – Ein Text beschreibt ein Experiment: Bei konstanter Temperatur wird ein Gas langsam zusammengedrückt; Druck und Volumen sind umgekehrt proportional. Das Gas hat bei 100 kPa ein Volumen von 6 L. Welches Volumen hat es bei 300 kPa?",
+     "o": [
+      "2 L",
+      "18 L",
+      "3 L",
+      "1,5 L",
+      "4 L"
+     ],
+     "a": 0,
+     "e": "Umgekehrte Proportionalität bedeutet: p · V bleibt konstant. 100 kPa · 6 L = 600 kPa · L, also V = 600 : 300 = (2) L. Wer direkt proportional rechnet, erhält 18 L, was der Beschreibung „zusammengedrückt“ widerspricht. Die Aufgabe prüft, ob Sie den im Text angegebenen Zusammenhang korrekt formalisieren – das Gesetz selbst muss man nicht auswendig kennen.",
+     "l": 1,
+     "k": "TestAS Fachmodul Mathematik, Informatik und Naturwissenschaften: naturwissenschaftliche Zusammenhänge analysieren; Gesetz von Boyle-Mariotte"
+    },
+    {
+     "q": "Fachmodul MINT – Wie lautet 0,00042 in wissenschaftlicher Schreibweise?",
+     "o": [
+      "4,2 · 10⁻³",
+      "42 · 10⁻⁴",
+      "4,2 · 10⁴",
+      "4,2 · 10⁻⁴",
+      "0,42 · 10⁻⁵"
+     ],
+     "a": 3,
+     "e": "In wissenschaftlicher Schreibweise steht vor der Zehnerpotenz eine Zahl zwischen 1 und 10. Das Komma muss von 0,00042 um vier Stellen nach rechts zu 4,2 wandern, deshalb ist der Exponent −4. 4,2 · 10⁻³ wären 0,0042. 42 · 10⁻⁴ ist 0,0042, also zehnmal zu groß und zudem nicht normiert. 10⁴ hat das falsche Vorzeichen.",
+     "l": 1,
+     "k": "Rechnen mit Zehnerpotenzen"
+    },
+    {
+     "q": "Fachmodul MINT – Für welchen Wert von x gilt 2^x = 64?",
+     "o": [
+      "32",
+      "8",
+      "5",
+      "7",
+      "6"
+     ],
+     "a": 4,
+     "e": "Man sucht den Exponenten: 2^6 = 64, denn 2, 4, 8, 16, 32, 64 sind die Potenzen 2^1 bis 2^6. Also x = log₂(64) = (6). Die Option 32 halbiert 64, 8 ist die Wurzel aus 64 (8² = 64), 5 und 7 sind Nachbarexponenten. Zweierpotenzen auswendig zu kennen spart Zeit bei Aufgaben zu Bits, Verdopplung und Halbwertszeiten.",
+     "l": 1,
+     "k": "Potenzen und Logarithmen"
+    },
+    {
+     "q": "Fachmodul MINT – Ein Zug fährt mit 72 km/h. Wie viele Meter legt er in 15 Sekunden zurück?",
+     "o": [
+      "300 m",
+      "1080 m",
+      "20 m",
+      "270 m",
+      "4,8 m"
+     ],
+     "a": 0,
+     "e": "Zuerst umrechnen: 72 km/h = 72 000 m : 3600 s = 20 m/s. In 15 s sind das 20 · 15 = (300) m. 1080 m entsteht, wenn man 72 · 15 rechnet und km/h wie m/s behandelt; 20 m ist nur die Strecke pro Sekunde. Merkregel: km/h durch 3,6 teilen ergibt m/s.",
+     "l": 1,
+     "k": "Einheiten umrechnen"
+    }
+   ]
+  },
+  {
+   "id": "utestas_wirtschaft_ingenieur",
+   "title": "Fachmodule Wirtschaftswissenschaften und Ingenieurwissenschaften: Kennzahlen, Märkte, Technik, Ansichten",
+   "minutes": 15,
+   "kaynak": "g.a.s.t.: Beschreibung des digitalen TestAS, Fachmodule Wirtschaftswissenschaften (wirtschaftliche Zusammenhänge analysieren) und Ingenieurwissenschaften (technische Zusammenhänge verstehen und formalisieren, Ansichten von Körpern erschließen); Schulstoff Wirtschaft, Mathematik und Physik",
+   "summary": [
+    [
+     "Zwei Fachmodule, ein Prinzip",
+     "Beide Module prüfen, ob man fachtypische Informationen aus Texten, Tabellen, Grafiken und Skizzen versteht, in Formeln übersetzt und richtig anwendet. Spezialwissen wird kaum vorausgesetzt; Begriffe und Formeln stehen meist im Material."
+    ],
+    [
+     "Kennzahlen",
+     "Kennzahlen sind Verhältnisse: Umsatzrendite = Gewinn : Umsatz, Eigenkapitalquote = Eigenkapital : Bilanzsumme, Kapitalrendite = Gewinn : Kapital, Marktanteil = eigener Umsatz : Marktvolumen. Entscheidend ist, die richtige Größe in den Nenner zu setzen."
+    ],
+    [
+     "Kosten und Gewinnschwelle",
+     "Deckungsbeitrag pro Stück = Preis − variable Stückkosten; Break-even-Menge = Fixkosten : Deckungsbeitrag. Durchschnittskosten sinken mit der Menge, weil sich die Fixkosten verteilen. Höchster Umsatz bedeutet nicht höchsten Gewinn."
+    ],
+    [
+     "Prozente, Indizes, Wechselkurse",
+     "Veränderungen werden auf den Ausgangswert bezogen; Indexpunkte und Prozente sind nur bei Basis 100 gleich; Differenzen von Prozentsätzen sind Prozentpunkte. Wechselkurse werden je nach Richtung multipliziert oder dividiert; eine Aufwertung verbilligt Importe."
+    ],
+    [
+     "Märkte",
+     "Kostensteigerungen verschieben das Angebot nach links, Einkommenssteigerungen bei normalen Gütern die Nachfrage nach rechts. Höchstpreise unter dem Gleichgewicht erzeugen Knappheit, Mindestpreise darüber Überschüsse. Opportunitätskosten und komparative Vorteile erklären Entscheidungen und Handel."
+    ],
+    [
+     "Mechanik",
+     "Hebel und Drehmoment (Kraft · Hebelarm), Zahnräder und Riementriebe (Durchmesser bzw. Zähnezahl · Drehzahl konstant), Hydraulik (gleicher Druck, gleiches verdrängtes Volumen), schiefe Ebene und die goldene Regel der Mechanik."
+    ],
+    [
+     "Elektrotechnik und Energie",
+     "Reihenschaltung: Widerstände addieren, Spannung teilt sich im Widerstandsverhältnis. Parallelschaltung: 1/R = 1/R₁ + 1/R₂. Leistung P = U · I = U²/R; Hubleistung = m · g · h : t; Wirkungsgrade einer Kette multiplizieren sich."
+    ],
+    [
+     "Formalisieren",
+     "Technische Abläufe werden als Formeln beschrieben: Startwert plus Rate mal Zeit, Kontinuitätsgleichung A · v = konstant, Längenausdehnung Δl = α · l · ΔT. Kontrolle mit t = 0 und mit Einheiten."
+    ],
+    [
+     "Ansichten von Körpern",
+     "Vorder-, Seiten- und Draufsicht zeigen einen Körper aus drei Richtungen. Aus ihnen erschließt man den Körper (Kegel, Pyramide, Zylinder) oder die Ansicht eines Würfelbauwerks: pro Spalte zählt der höchste Turm. Würfelnetze und Kippbewegungen verfolgt man Seite für Seite."
+    ],
+    [
+     "Arbeitsweise",
+     "Material lesen, Definitionen markieren, Formel aufschreiben, Werte mit Einheiten einsetzen, Ergebnis auf Plausibilität prüfen. Viele falsche Optionen entstehen aus vertauschten Verhältnissen oder vergessenen Schritten."
+    ]
+   ],
+   "mustKnow": [
+    "Umsatzrendite = Gewinn : Umsatz; Kapitalrendite = Gewinn : Kapital; Eigenkapitalquote = EK : Bilanzsumme.",
+    "Break-even-Menge = Fixkosten : (Preis − variable Stückkosten).",
+    "Prozentuale Veränderung immer auf den Ausgangswert beziehen; Prozentpunkte ≠ Prozent.",
+    "Index = Berichtswert : Basiswert · 100.",
+    "Umsatz = Preis · Menge; Prozentänderungen multiplizieren (1,1 · 0,8 = 0,88).",
+    "Angebot links bei Kostensteigerung; Nachfrage rechts bei Einkommensanstieg (normales Gut).",
+    "Komparativer Vorteil: Wer die geringeren Opportunitätskosten hat, spezialisiert sich.",
+    "Riementrieb/Zahnräder: Durchmesser (Zähne) · Drehzahl konstant; Riemen offen = gleiche Richtung, Zahnräder = gegensinnig.",
+    "Hydraulik: F₁/A₁ = F₂/A₂ und A₁ · s₁ = A₂ · s₂.",
+    "Spannungsteiler: U₂ = U · R₂ : (R₁ + R₂); P = U²/R.",
+    "Wirkungsgrade in Reihe multiplizieren; Getriebestufen multiplizieren.",
+    "Würfelbau: Würfelzahl = Summe der Höhen; Vorderansicht = höchster Turm je Spalte."
+   ],
+   "haps": [
+    {
+     "f": "Break-even-Menge?",
+     "b": "Fixkosten : (Preis − variable Stückkosten)",
+     "hot": true
+    },
+    {
+     "f": "Hydraulische Presse: Fläche 20-mal größer – Kraft?",
+     "b": "20-mal größer, Weg 20-mal kleiner",
+     "hot": true
+    },
+    {
+     "f": "Index von 120 auf 132 – wie viel Prozent?",
+     "b": "+10 % (12 : 120)"
+    },
+    {
+     "f": "Zins 4 % → 5 %?",
+     "b": "+1 Prozentpunkt = +25 %"
+    },
+    {
+     "f": "Preis +10 %, Menge −20 % – Umsatz?",
+     "b": "−12 % (1,1 · 0,8 = 0,88)"
+    },
+    {
+     "f": "Spannungsteiler 1 kΩ/3 kΩ an 12 V – Spannung an 3 kΩ?",
+     "b": "9 V"
+    },
+    {
+     "f": "Draufsicht Kreis, Vorder-/Seitenansicht Dreieck?",
+     "b": "Kegel"
+    },
+    {
+     "f": "Gegenüberliegende Flächen im Würfelnetz?",
+     "b": "in einer Reihe mit genau einem Quadrat dazwischen"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Fachmodul Wirtschaft – Ein Unternehmen erzielt bei einem Umsatz von 900 000 € einen Gewinn von 45 000 €. Wie hoch ist die Umsatzrendite (Gewinn bezogen auf den Umsatz)?",
+     "o": [
+      "20 %",
+      "4,5 %",
+      "50 %",
+      "5 %",
+      "0,5 %"
+     ],
+     "a": 3,
+     "e": "Die Umsatzrendite ist Gewinn geteilt durch Umsatz: 45 000 € : 900 000 € = 0,05 = (5) %. Von jedem Euro Umsatz bleiben also 5 Cent Gewinn. 20 % entsteht durch die umgekehrte Division (Umsatz durch Gewinn), 4,5 % und 0,5 % sind Kommafehler. Bei Kennzahlen immer prüfen, welche Größe im Nenner steht – das steht in der Definition des Materials.",
+     "l": 1,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Ein Betrieb hat eine Bilanzsumme von 1,2 Mio. €; davon sind 300 000 € Eigenkapital. Wie hoch ist die Eigenkapitalquote?",
+     "o": [
+      "33 %",
+      "75 %",
+      "400 %",
+      "30 %",
+      "25 %"
+     ],
+     "a": 4,
+     "e": "Eigenkapitalquote = Eigenkapital : Gesamtkapital (Bilanzsumme) = 300 000 : 1 200 000 = 0,25 = (25) %. 75 % ist die Fremdkapitalquote, also der Rest. 33 % entsteht, wenn man Eigenkapital durch Fremdkapital (900 000) teilt – das wäre eine andere Kennzahl. Eine hohe Eigenkapitalquote gilt als Zeichen finanzieller Stabilität.",
+     "l": 2,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Ein Produkt wird für 40 € verkauft; die variablen Kosten betragen 25 € pro Stück, die Fixkosten 30 000 € pro Jahr. Wie hoch ist der Gewinn bei 2500 verkauften Stück?",
+     "o": [
+      "37 500 €",
+      "100 000 €",
+      "70 000 €",
+      "−7500 €",
+      "7500 €"
+     ],
+     "a": 4,
+     "e": "Der Deckungsbeitrag pro Stück ist 40 € − 25 € = 15 €. 2500 Stück decken 2500 · 15 € = 37 500 €; nach Abzug der Fixkosten bleibt ein Gewinn von (7500) €. 37 500 € ist der gesamte Deckungsbeitrag ohne Fixkosten, 100 000 € der Umsatz. Die Gewinnschwelle liegt bei 30 000 : 15 = 2000 Stück; jedes weitere Stück bringt 15 € Gewinn.",
+     "l": 2,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Fixkosten 12 000 €, Verkaufspreis 20 €, variable Stückkosten 12 €. Der Preis wird auf 22 € erhöht; alle anderen Größen bleiben gleich. Wie verändert sich die Gewinnschwelle (Break-even-Menge)?",
+     "o": [
+      "Sie sinkt von 1500 auf 1200 Stück.",
+      "Sie steigt von 1500 auf 1800 Stück.",
+      "Sie sinkt von 1500 auf 1364 Stück.",
+      "Sie bleibt bei 1500 Stück.",
+      "Sie sinkt von 600 auf 545 Stück."
+     ],
+     "a": 0,
+     "e": "Break-even-Menge = Fixkosten : Deckungsbeitrag pro Stück. Vorher: 12 000 : (20 − 12) = 1500 Stück. Nachher: 12 000 : (22 − 12) = 1200 Stück. Ein höherer Preis vergrößert den Deckungsbeitrag, deshalb reichen weniger Stück. 1364 (≈ 1500 : 1,1) überträgt die Preiserhöhung um 10 % einfach auf die Menge; 600 und 545 rechnen mit Fixkosten : Preis.",
+     "l": 3,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Der Gesamtmarkt für E-Bikes in einer Region hat ein Volumen von 60 Mio. €; ein Hersteller setzt dort 15 Mio. € um. Wie groß ist sein Marktanteil?",
+     "o": [
+      "15 %",
+      "40 %",
+      "25 %",
+      "4 %",
+      "75 %"
+     ],
+     "a": 2,
+     "e": "Marktanteil = eigener Umsatz : Marktvolumen = 15 : 60 = 0,25 = (25) %. 4 % entsteht, wenn man 60 : 15 rechnet und die Einheit falsch deutet; 75 % ist der Anteil aller anderen Anbieter. 15 % verwechselt den Umsatz in Mio. € mit einem Prozentsatz. Marktanteile werden oft in Kreisdiagrammen dargestellt.",
+     "l": 1,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Ein Warenkorb kostete im Basisjahr 80 € (Index = 100) und im Berichtsjahr 92 €. Welchen Indexwert hat das Berichtsjahr?",
+     "o": [
+      "112",
+      "92",
+      "12",
+      "108",
+      "115"
+     ],
+     "a": 4,
+     "e": "Ein Index setzt den Wert des Berichtsjahres ins Verhältnis zum Basisjahr: 92 : 80 · 100 = (115). Die Preise sind also um 15 % gestiegen. 112 addiert nur die Euro-Differenz (12) zu 100 – das wäre nur richtig, wenn der Basiswert 100 € betrüge. 92 übernimmt den Preis direkt. Ein Index hat keine Einheit.",
+     "l": 2,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Ein Preisindex steigt von 120 Punkten auf 132 Punkte. Um wie viel Prozent sind die Preise gestiegen?",
+     "o": [
+      "um 12 %",
+      "um 10 %",
+      "um 32 %",
+      "um 1,1 %",
+      "um 20 %"
+     ],
+     "a": 1,
+     "e": "Die prozentuale Veränderung bezieht sich auf den Ausgangswert: (132 − 120) : 120 = 12 : 120 = 0,1, also (10) %. Die Option 12 % verwechselt Indexpunkte mit Prozent; das wäre nur richtig, wenn der Ausgangsindex 100 wäre. 32 % rechnet gegen die Basis 100. Merke: Punkte-Differenz und Prozent-Veränderung sind nur bei Index 100 gleich.",
+     "l": 3,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Der Leitzins einer Zentralbank steigt von 4 % auf 5 %. Welche Beschreibung ist korrekt?",
+     "o": [
+      "Er steigt um 1 % bzw. um 25 Prozentpunkte.",
+      "Er steigt um 1 Prozentpunkt bzw. um 20 %.",
+      "Er steigt um 1 Prozentpunkt bzw. um 25 %.",
+      "Er steigt um 5 Prozentpunkte.",
+      "Er steigt um 1 Prozentpunkt bzw. um 1 %."
+     ],
+     "a": 2,
+     "e": "Die Differenz zweier Prozentsätze wird in Prozentpunkten angegeben: 5 % − 4 % = 1 Prozentpunkt. Relativ zum Ausgangswert ist das 1 : 4 = 25 % Steigerung. 20 % entsteht, wenn man auf den Endwert 5 bezieht. „Um 1 %“ wäre ein Anstieg von 4 % auf 4,04 %. Medien verwechseln die Begriffe oft – im Test werden sie genau unterschieden.",
+     "l": 2,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Eine Studentin kann am Samstag 3 Stunden für 15 € pro Stunde jobben oder in dieser Zeit für eine Prüfung lernen. Sie entscheidet sich fürs Lernen. Wie hoch sind ihre Opportunitätskosten?",
+     "o": [
+      "45 € entgangener Lohn",
+      "0 €, weil sie kein Geld ausgibt",
+      "15 €",
+      "5 € pro Stunde",
+      "der Preis der Lehrbücher"
+     ],
+     "a": 0,
+     "e": "Opportunitätskosten sind der Nutzen der besten nicht gewählten Alternative. Wer lernt, verzichtet auf 3 · 15 € = (45) € Lohn. „0 €“ übersieht, dass auch entgangene Einnahmen Kosten sind. 15 € betrachtet nur eine Stunde. Lehrbücher wären ausgegebenes Geld, also gewöhnliche Kosten, und fielen auch ohne die Entscheidung an.",
+     "l": 1,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Land P kann pro Arbeitstag entweder 6 t Weizen oder 2 Maschinen herstellen, Land Q entweder 4 t Weizen oder 2 Maschinen. Welche Spezialisierung ist nach dem Prinzip des komparativen Vorteils sinnvoll?",
+     "o": [
+      "P stellt Weizen her, Q Maschinen.",
+      "P stellt Maschinen her, Q Weizen.",
+      "P stellt beides her, weil es bei Weizen absolut besser ist.",
+      "Keine Spezialisierung lohnt sich, weil beide gleich viele Maschinen bauen.",
+      "Q stellt beides her."
+     ],
+     "a": 0,
+     "e": "Entscheidend sind die Opportunitätskosten: Eine Maschine kostet in P 3 t Weizen, in Q nur 2 t. Q hat also den komparativen Vorteil bei Maschinen, P bei Weizen (1 t kostet in P 1/3 Maschine, in Q 1/2). Gleiche absolute Produktivität bei Maschinen schließt Handelsgewinne nicht aus. Ein absoluter Vorteil allein entscheidet nicht über die Spezialisierung.",
+     "l": 3,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Der Preis eines wichtigen Rohstoffs für die Herstellung von Fahrrädern steigt stark. Was ist nach dem einfachen Marktmodell auf dem Fahrradmarkt zu erwarten (alles andere bleibt gleich)?",
+     "o": [
+      "Die Nachfrage sinkt, Preis und Menge sinken.",
+      "Das Angebot steigt, der Preis sinkt.",
+      "Das Angebot sinkt, der Gleichgewichtspreis steigt, die Menge sinkt.",
+      "Die Nachfrage steigt, Preis und Menge steigen.",
+      "Preis und Menge bleiben unverändert."
+     ],
+     "a": 2,
+     "e": "Höhere Produktionskosten verschieben die Angebotskurve nach links: Zu jedem Preis wird weniger angeboten. Entlang der unveränderten Nachfragekurve stellt sich ein höherer Preis bei geringerer Menge ein. Die Nachfrage selbst ändert sich nicht; die Käufer reagieren nur auf den höheren Preis (Bewegung auf der Kurve). Unterscheiden Sie Verschiebung einer Kurve und Bewegung auf ihr.",
+     "l": 2,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Die Einkommen der Haushalte steigen. Wie wirkt sich das im einfachen Marktmodell auf den Markt für ein normales Gut aus (alles andere bleibt gleich)?",
+     "o": [
+      "Die Nachfragekurve verschiebt sich nach rechts; Preis und Menge steigen.",
+      "Die Angebotskurve verschiebt sich nach rechts; der Preis sinkt.",
+      "Die Nachfragekurve verschiebt sich nach links; Preis und Menge sinken.",
+      "Nur der Preis steigt, die Menge bleibt gleich.",
+      "Die Nachfragekurve verschiebt sich nach rechts; der Preis sinkt."
+     ],
+     "a": 0,
+     "e": "Bei einem normalen Gut steigt die Nachfrage mit dem Einkommen: Zu jedem Preis wird mehr gekauft, die Nachfragekurve verschiebt sich nach rechts. Mit unveränderter Angebotskurve ergibt sich ein neues Gleichgewicht mit höherem Preis und größerer Menge. Bei einem inferioren Gut wäre es umgekehrt. Das Angebot ist von Einkommen der Käufer nicht direkt betroffen.",
+     "l": 1,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Der Staat legt für Mietwohnungen einen Höchstpreis fest, der unter dem Gleichgewichtspreis liegt. Was ist nach dem Marktmodell die typische Folge?",
+     "o": [
+      "ein Angebotsüberhang: Wohnungen stehen leer",
+      "ein Nachfrageüberhang: Es werden mehr Wohnungen gesucht als angeboten",
+      "keine Wirkung, weil der Höchstpreis unter dem Gleichgewicht liegt",
+      "der Marktpreis steigt über den Gleichgewichtspreis",
+      "Angebot und Nachfrage gleichen sich sofort aus"
+     ],
+     "a": 1,
+     "e": "Ein Höchstpreis wirkt nur, wenn er unter dem Gleichgewichtspreis liegt. Dann fragen mehr Haushalte nach als zum niedrigen Preis angeboten wird: Es entsteht ein Nachfrageüberhang (Knappheit, Wartelisten). Ein Angebotsüberhang entstünde bei einem Mindestpreis über dem Gleichgewicht. Wirkungslos wäre ein Höchstpreis über dem Gleichgewichtspreis.",
+     "l": 2,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Ein Kino erhöht den Ticketpreis um 10 %; daraufhin sinkt die Zahl der verkauften Tickets um 20 %. Wie verändert sich der Umsatz?",
+     "o": [
+      "Er sinkt um 12 %.",
+      "Er sinkt um 10 %.",
+      "Er steigt um 12 %.",
+      "Er sinkt um 20 %.",
+      "Er bleibt gleich."
+     ],
+     "a": 0,
+     "e": "Umsatz = Preis · Menge. Neuer Umsatz = 1,1 · 0,8 = 0,88 des alten, also ein Rückgang um (12) %. Einfaches Verrechnen der Prozentsätze (+10 − 20 = −10) ist falsch, weil sich Prozente multiplikativ verketten. Die Nachfrage ist hier preiselastisch (Betrag 20 : 10 = 2 > 1); deshalb senkt eine Preiserhöhung den Umsatz.",
+     "l": 3,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Ein typischer Warenkorb kostet im Januar 250 € und ein Jahr später 260 €. Wie hoch ist die Inflationsrate gemessen an diesem Warenkorb?",
+     "o": [
+      "10 %",
+      "3,8 %",
+      "2,6 %",
+      "4 %",
+      "40 %"
+     ],
+     "a": 3,
+     "e": "Die Inflationsrate ist die prozentuale Veränderung des Preisniveaus: (260 − 250) : 250 = 10 : 250 = 0,04 = (4) %. 3,8 % bezieht die Differenz auf den Endwert 260, 10 % verwechselt Euro mit Prozent. Für die Kaufkraft bedeutet das: Mit demselben Geldbetrag kann man etwa 4 % weniger kaufen.",
+     "l": 1,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Der Wechselkurs beträgt 1 € = 1,10 US-$. Wie viel Euro erhält man (ohne Gebühren) für 550 US-$?",
+     "o": [
+      "500 €",
+      "605 €",
+      "550 €",
+      "450 €",
+      "510 €"
+     ],
+     "a": 0,
+     "e": "Aus 1 € = 1,10 $ folgt: Euro-Betrag = Dollar-Betrag : 1,10. 550 : 1,10 = (500) €. 605 € multipliziert statt zu dividieren – das wäre der Dollarwert von 550 €. Plausibilität: Ein Euro ist mehr wert als ein Dollar, also muss der Euro-Betrag kleiner sein als der Dollar-Betrag.",
+     "l": 1,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Der Euro wertet gegenüber dem US-Dollar auf: Statt 1,10 $ bekommt man nun 1,25 $ für 1 €. Welche Wirkung ist im einfachen Modell zu erwarten?",
+     "o": [
+      "Exporte aus dem Euroraum werden für Käufer in den USA billiger.",
+      "Importe aus den USA werden für Käufer im Euroraum billiger, Exporte in die USA für amerikanische Käufer teurer.",
+      "Importe aus den USA werden für Käufer im Euroraum teurer.",
+      "Die Preise in beiden Währungsräumen bleiben für alle Käufer gleich.",
+      "Nur die Zinsen ändern sich, der Handel bleibt unberührt."
+     ],
+     "a": 1,
+     "e": "Bei einer Aufwertung bekommt man für einen Euro mehr Dollar. Ein US-Produkt für 50 $ kostet dann nur noch 40 € statt etwa 45 €. Umgekehrt müssen Amerikaner für ein Produkt aus dem Euroraum mehr Dollar zahlen, was Exporte erschwert. Die Behauptung, Exporte würden billiger, kehrt den Zusammenhang um – ein häufiger Fehler bei Wechselkursaufgaben.",
+     "l": 3,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Ein Balkendiagramm zeigt die Quartalsumsätze eines Unternehmens: Q1 120 000 €, Q2 150 000 €, Q3 135 000 €, Q4 180 000 €. Zwischen welchen Quartalen ist das prozentuale Wachstum am größten?",
+     "o": [
+      "von Q3 nach Q4",
+      "von Q1 nach Q2",
+      "von Q2 nach Q3",
+      "von Q1 nach Q4",
+      "in allen Quartalen gleich"
+     ],
+     "a": 0,
+     "e": "Prozentuale Veränderungen: Q1 → Q2: 30 000 : 120 000 = 25 %; Q2 → Q3: −10 %; Q3 → Q4: 45 000 : 135 000 ≈ 33,3 %. Am größten ist das Wachstum also von Q3 nach Q4. Q1 → Q4 ist kein Vergleich benachbarter Quartale. Wer nur absolute Zuwächse vergleicht, liegt hier zufällig auch richtig – im Test sind beide Maßstäbe oft absichtlich verschieden.",
+     "l": 2,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Ein Betrieb hat Fixkosten von 5000 € und variable Kosten von 10 € pro Stück. Wie hoch sind die durchschnittlichen Gesamtkosten pro Stück bei einer Produktion von 1000 Stück?",
+     "o": [
+      "10 €",
+      "15 €",
+      "5 €",
+      "20 €",
+      "15 000 €"
+     ],
+     "a": 1,
+     "e": "Die Gesamtkosten betragen 5000 € + 10 € · 1000 = 15 000 €; pro Stück sind das 15 000 : 1000 = (15) €. 15 000 € ist der Gesamtbetrag, nicht der Stückwert. 10 € sind nur die variablen Stückkosten, 20 € entsprächen einer Produktion von 500 Stück. Mit steigender Menge verteilen sich die Fixkosten auf mehr Stück (Fixkostendegression).",
+     "l": 2,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Ein Händler hat einen jährlichen Wareneinsatz von 240 000 € und einen durchschnittlichen Lagerbestand von 40 000 €. Das Jahr wird mit 360 Tagen gerechnet. Wie lange liegt die Ware durchschnittlich im Lager?",
+     "o": [
+      "6 Tage",
+      "60 Tage",
+      "40 Tage",
+      "90 Tage",
+      "600 Tage"
+     ],
+     "a": 1,
+     "e": "Die Umschlagshäufigkeit ist Wareneinsatz : durchschnittlicher Lagerbestand = 240 000 : 40 000 = 6; das Lager wird also sechsmal im Jahr umgeschlagen. Die durchschnittliche Lagerdauer ist 360 : 6 = (60) Tage. 6 Tage verwechselt Umschlagshäufigkeit und Dauer. Eine höhere Umschlagshäufigkeit bedeutet kürzere Lagerzeiten und weniger gebundenes Kapital.",
+     "l": 3,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Ein Investor setzt 120 000 € Kapital ein und erzielt damit in einem Jahr einen Gewinn von 18 000 €. Wie hoch ist die Kapitalrendite (Rentabilität des eingesetzten Kapitals)?",
+     "o": [
+      "18 %",
+      "15 %",
+      "6,7 %",
+      "1,5 %",
+      "12 %"
+     ],
+     "a": 1,
+     "e": "Kapitalrendite = Gewinn : eingesetztes Kapital = 18 000 : 120 000 = 0,15 = (15) %. 6,7 % ist der Kehrwert (120 000 : 18 000 ≈ 6,7 – das wäre eine Amortisationszeit in Jahren, kein Prozentsatz). 18 % setzt den Gewinn in Tausend Euro mit Prozent gleich. Rentabilitätskennzahlen haben immer die Form Gewinn durch Bezugsgröße.",
+     "l": 1,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Wirtschaft – Eine Tabelle zeigt für verschiedene Produktionsmengen Erlös und Kosten: 100 Stück: Erlös 2000 €, Kosten 1800 €; 200 Stück: 3800 €, 3200 €; 300 Stück: 5400 €, 4500 €; 400 Stück: 6800 €, 6000 €. Bei welcher Menge ist der Gewinn am größten?",
+     "o": [
+      "400 Stück",
+      "200 Stück",
+      "100 Stück",
+      "bei allen Mengen gleich",
+      "300 Stück"
+     ],
+     "a": 4,
+     "e": "Gewinn = Erlös − Kosten: 100 Stück 200 €, 200 Stück 600 €, 300 Stück 900 €, 400 Stück 800 €. Das Maximum liegt bei 300 Stück. 400 Stück hat zwar den höchsten Erlös, aber die Kosten wachsen dort stärker als der Erlös. Dieser Fehler – höchsten Umsatz mit höchstem Gewinn zu verwechseln – ist in Wirtschaftsaufgaben sehr beliebt.",
+     "l": 2,
+     "k": "TestAS Fachmodul Wirtschaftswissenschaften: wirtschaftliche Zusammenhänge analysieren, Kennzahlen und Grafiken"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Ein offener Riementrieb verbindet eine Antriebsscheibe mit 10 cm Durchmesser (1200 U/min) mit einer Abtriebsscheibe von 30 cm Durchmesser. Der Riemen rutscht nicht. Was gilt für die Abtriebsscheibe?",
+     "o": [
+      "3600 U/min, gleiche Drehrichtung",
+      "400 U/min, entgegengesetzte Drehrichtung",
+      "400 U/min, gleiche Drehrichtung",
+      "1200 U/min, gleiche Drehrichtung",
+      "3600 U/min, entgegengesetzte Drehrichtung"
+     ],
+     "a": 2,
+     "e": "Der Riemen hat überall dieselbe Geschwindigkeit, deshalb gilt Durchmesser · Drehzahl = konstant: 10 · 1200 = 30 · n, also n = (400) U/min. Beim offenen (nicht gekreuzten) Riemen drehen beide Scheiben in dieselbe Richtung – anders als bei direkt kämmenden Zahnrädern. 3600 U/min verwechselt die Richtung des Verhältnisses: Die größere Scheibe dreht langsamer.",
+     "l": 1,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Ein zweistufiges Getriebe hat in der ersten Stufe eine Übersetzung von 3 : 1 und in der zweiten Stufe von 4 : 1 (jeweils ins Langsame). Der Motor dreht mit 2400 U/min. Wie schnell dreht die Abtriebswelle?",
+     "o": [
+      "343 U/min",
+      "600 U/min",
+      "200 U/min",
+      "800 U/min",
+      "28 800 U/min"
+     ],
+     "a": 2,
+     "e": "Bei hintereinander geschalteten Stufen multiplizieren sich die Übersetzungen: 3 · 4 = 12. Die Abtriebsdrehzahl ist 2400 : 12 = (200) U/min. Die Option 343 addiert die Übersetzungen (2400 : 7), 600 und 800 berücksichtigen nur eine Stufe, 28 800 multipliziert statt zu teilen. Das Drehmoment steigt dabei (ohne Verluste) im selben Verhältnis.",
+     "l": 2,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Bei einer hydraulischen Presse hat der kleine Kolben eine Fläche von 5 cm², der große eine Fläche von 100 cm². Auf den kleinen Kolben wirkt eine Kraft von 50 N. Welche Kraft übt der große Kolben aus (ohne Verluste)?",
+     "o": [
+      "2,5 N",
+      "250 N",
+      "500 N",
+      "1000 N",
+      "5000 N"
+     ],
+     "a": 3,
+     "e": "Der Druck in der Flüssigkeit ist überall gleich: p = F₁ / A₁ = F₂ / A₂. Daraus folgt F₂ = 50 N · 100 cm² : 5 cm² = (1000) N. Die Fläche ist 20-mal so groß, also auch die Kraft. 2,5 N kehrt das Verhältnis um. Der Preis der Kraftverstärkung: Der kleine Kolben muss einen 20-mal so langen Weg zurücklegen wie der große.",
+     "l": 2,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Bei derselben hydraulischen Presse (kleiner Kolben 5 cm², großer Kolben 100 cm²) wird der kleine Kolben um 20 cm hineingedrückt. Um wie viel hebt sich der große Kolben?",
+     "o": [
+      "um 20 cm",
+      "um 400 cm",
+      "um 1 cm",
+      "um 4 cm",
+      "um 0,25 cm"
+     ],
+     "a": 2,
+     "e": "Die verdrängte Flüssigkeitsmenge ist auf beiden Seiten gleich: A₁ · s₁ = A₂ · s₂. Also s₂ = 5 cm² · 20 cm : 100 cm² = (1) cm. Das passt zur goldenen Regel der Mechanik: Die Kraft wird 20-mal größer, der Weg 20-mal kleiner, die Arbeit bleibt gleich. 400 cm multipliziert statt zu dividieren, 4 cm verwendet das Verhältnis 5 statt 20.",
+     "l": 3,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Wasser fließt durch ein Rohr mit dem Querschnitt 20 cm² mit 1,5 m/s. An einer Verengung beträgt der Querschnitt nur 5 cm². Wie schnell fließt das Wasser dort (inkompressible Flüssigkeit)?",
+     "o": [
+      "0,375 m/s",
+      "6 m/s",
+      "1,5 m/s",
+      "3 m/s",
+      "7,5 m/s"
+     ],
+     "a": 1,
+     "e": "Pro Sekunde muss durch jeden Querschnitt dieselbe Wassermenge fließen (Kontinuitätsgleichung): A₁ · v₁ = A₂ · v₂. Also v₂ = 20 · 1,5 : 5 = (6) m/s. Der Querschnitt wird viermal kleiner, die Geschwindigkeit viermal größer. 0,375 m/s kehrt das Verhältnis um, 1,5 m/s nimmt an, die Geschwindigkeit bleibe gleich – dann würde sich Wasser stauen.",
+     "l": 2,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Bei einer Schubkarre liegt die Last von 600 N 0,4 m von der Radachse entfernt; die Griffe sind 1,2 m von der Radachse entfernt. Welche Kraft muss man an den Griffen nach oben aufbringen?",
+     "o": [
+      "1800 N",
+      "200 N",
+      "600 N",
+      "300 N",
+      "240 N"
+     ],
+     "a": 1,
+     "e": "Die Schubkarre ist ein einseitiger Hebel mit dem Drehpunkt an der Radachse. Gleichgewicht: Kraft · 1,2 m = 600 N · 0,4 m. Daraus folgt Kraft = 240 N·m : 1,2 m = (200) N. 1800 N vertauscht die Hebelarme, 240 N ist das Drehmoment in N·m, keine Kraft. Je weiter die Last nach vorne zum Rad rückt, desto leichter wird das Anheben.",
+     "l": 2,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Eine Schraube muss mit einem Drehmoment von 30 N·m angezogen werden. Der Schraubenschlüssel ist 0,4 m lang, und die Kraft wirkt senkrecht am Ende. Welche Kraft ist nötig?",
+     "o": [
+      "75 N",
+      "12 N",
+      "120 N",
+      "30 N",
+      "7,5 N"
+     ],
+     "a": 0,
+     "e": "Drehmoment = Kraft · Hebelarm, also Kraft = 30 N·m : 0,4 m = (75) N. 12 N multipliziert statt zu dividieren (30 · 0,4). 7,5 N ist ein Kommafehler. Ein längerer Schlüssel verringert die nötige Kraft; deshalb setzt man bei festsitzenden Schrauben eine Verlängerung auf. Wirkt die Kraft schräg, zählt nur der senkrechte Anteil.",
+     "l": 3,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Drei Widerstände von 2 Ω, 3 Ω und 5 Ω sind in Reihe an eine Spannung von 20 V angeschlossen. Wie groß ist die Stromstärke?",
+     "o": [
+      "200 A",
+      "10 A",
+      "4 A",
+      "0,5 A",
+      "2 A"
+     ],
+     "a": 4,
+     "e": "In der Reihenschaltung addieren sich die Widerstände: 2 + 3 + 5 = 10 Ω. Nach dem ohmschen Gesetz ist I = U / R = 20 V : 10 Ω = (2) A. 0,5 A teilt den Widerstand durch die Spannung, 200 A multipliziert. In einer Reihenschaltung fließt durch alle Bauteile derselbe Strom; die Spannung teilt sich im Verhältnis der Widerstände auf.",
+     "l": 1,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Zwei Widerstände R₁ = 1 kΩ und R₂ = 3 kΩ sind in Reihe an 12 V angeschlossen (Spannungsteiler). Welche Spannung liegt an R₂ an?",
+     "o": [
+      "3 V",
+      "4 V",
+      "6 V",
+      "36 V",
+      "9 V"
+     ],
+     "a": 4,
+     "e": "Bei der Reihenschaltung teilt sich die Spannung im Verhältnis der Widerstände: U₂ = 12 V · 3 kΩ : (1 kΩ + 3 kΩ) = (9) V. Am kleineren Widerstand liegen die restlichen 3 V. 4 V teilt die Spannung durch 3, 6 V halbiert sie, als wären beide Widerstände gleich. Kontrolle: 9 V + 3 V = 12 V und 9 : 3 = 3 : 1.",
+     "l": 3,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Ein Heizwiderstand von 6 Ω liegt an einer Spannung von 12 V. Welche elektrische Leistung setzt er um?",
+     "o": [
+      "72 W",
+      "2 W",
+      "24 W",
+      "12 W",
+      "864 W"
+     ],
+     "a": 2,
+     "e": "Zuerst die Stromstärke: I = U / R = 12 V : 6 Ω = 2 A. Dann P = U · I = 12 V · 2 A = (24) W; gleichwertig ist P = U² / R = 144 : 6. 72 W rechnet U · R, was keine sinnvolle Größe ist. 2 W verwechselt Strom und Leistung. Verdoppelt man die Spannung, vervierfacht sich die Leistung (quadratischer Zusammenhang).",
+     "l": 2,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Ein Widerstand R₁ = 2 Ω ist in Reihe mit einer Parallelschaltung aus 6 Ω und 12 Ω an 18 V angeschlossen. Welcher Strom fließt durch den 6-Ω-Widerstand?",
+     "o": [
+      "3 A",
+      "1 A",
+      "1,5 A",
+      "6 A",
+      "2 A"
+     ],
+     "a": 4,
+     "e": "Die Parallelschaltung hat 6 · 12 : (6 + 12) = 4 Ω, gesamt also 6 Ω. Gesamtstrom: 18 V : 6 Ω = 3 A. An R₁ fallen 2 Ω · 3 A = 6 V ab, an der Parallelschaltung 12 V. Durch den 6-Ω-Zweig fließen 12 V : 6 Ω = (2) A, durch den 12-Ω-Zweig 1 A. 3 A ist der Gesamtstrom, 1 A der Strom im anderen Zweig.",
+     "l": 3,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Für die Längenänderung gilt Δl = α · l · ΔT. Eine Stahlbrücke ist 50 m lang; für Stahl gilt α = 0,000012 pro Kelvin. Um wie viel dehnt sie sich bei einer Erwärmung um 40 K aus?",
+     "o": [
+      "2,4 mm",
+      "240 mm",
+      "0,24 mm",
+      "24 mm",
+      "48 mm"
+     ],
+     "a": 3,
+     "e": "Einsetzen: Δl = 0,000012 · 50 m · 40 = 0,024 m, das sind (24) mm. 2,4 mm und 240 mm sind Zehnerpotenzfehler, die beim Umrechnen von Metern in Millimeter entstehen. Brücken erhalten deshalb Dehnungsfugen. Bei Aufgaben mit sehr kleinen Koeffizienten lohnt es sich, in wissenschaftlicher Schreibweise zu rechnen: 1,2 · 10⁻⁵ · 2 · 10³ = 2,4 · 10⁻².",
+     "l": 2,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Ein Kran hebt eine Last von 500 kg in 20 s gleichmäßig um 12 m an (g = 10 m/s²). Welche mechanische Leistung ist dafür mindestens nötig?",
+     "o": [
+      "60 kW",
+      "300 W",
+      "30 kW",
+      "6 kW",
+      "3 kW"
+     ],
+     "a": 4,
+     "e": "Die Hubarbeit ist W = m · g · h = 500 · 10 · 12 = 60 000 J. Leistung ist Arbeit pro Zeit: 60 000 J : 20 s = 3000 W = (3) kW. 60 kW vergisst die Division durch die Zeit, 300 W ist ein Zehnerpotenzfehler. „Mindestens“, weil Reibung und Wirkungsgrad des Motors die tatsächlich benötigte Leistung erhöhen.",
+     "l": 2,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Ein Behälter enthält zu Beginn 40 L Wasser; pro Minute fließen gleichmäßig 8 L zu und nichts ab. Welche Formel beschreibt das Volumen V (in L) nach t Minuten?",
+     "o": [
+      "V(t) = 8 + 40 · t",
+      "V(t) = 40 + 8 · t",
+      "V(t) = 40 · 8 · t",
+      "V(t) = 40 − 8 · t",
+      "V(t) = 48 · t"
+     ],
+     "a": 1,
+     "e": "Der Anfangswert (40 L) ist konstant, und pro Minute kommen 8 L hinzu; nach t Minuten sind es 8 · t Liter mehr. Das ergibt eine lineare Funktion mit Achsenabschnitt 40 und Steigung 8. 8 + 40 · t vertauscht Anfangswert und Rate, 40 − 8 · t beschreibt einen Abfluss. Beim Formalisieren immer prüfen, ob die Formel für t = 0 den Startwert liefert.",
+     "l": 1,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Ein Speicher enthält zu Beginn V₀ Liter. Es fließen a Liter pro Minute zu und b Liter pro Minute ab, wobei b > a gilt. Nach wie vielen Minuten ist der Speicher leer?",
+     "o": [
+      "V₀ : (a − b)",
+      "V₀ : (a + b)",
+      "V₀ · (b − a)",
+      "V₀ : (b − a)",
+      "(b − a) : V₀"
+     ],
+     "a": 3,
+     "e": "Netto verliert der Speicher pro Minute b − a Liter (positive Zahl, da b > a). Das Volumen V(t) = V₀ − (b − a) · t wird null für t = V₀ : (b − a). Mit a − b im Nenner erhielte man eine negative Zeit. a + b behandelt den Zufluss als Abfluss. Einheitenprobe: Liter durch Liter pro Minute ergibt Minuten – der Kehrwert hätte die Einheit 1/min.",
+     "l": 2,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Ein Elektromotor mit 90 % Wirkungsgrad treibt ein Getriebe mit 80 % Wirkungsgrad an. Welcher Gesamtwirkungsgrad ergibt sich?",
+     "o": [
+      "85 %",
+      "170 %",
+      "10 %",
+      "72 %",
+      "80 %"
+     ],
+     "a": 3,
+     "e": "Bei hintereinander geschalteten Komponenten multiplizieren sich die Wirkungsgrade: 0,9 · 0,8 = 0,72 = (72) %. Der Mittelwert 85 % ist falsch, weil das Getriebe nur 80 % von dem weitergibt, was der Motor liefert. 170 % addiert die Werte und ist physikalisch unmöglich. Der Gesamtwirkungsgrad einer Kette ist immer kleiner als der schlechteste Einzelwirkungsgrad.",
+     "l": 2,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Eine Kiste mit der Gewichtskraft 1000 N wird reibungsfrei über eine Rampe von 5 m Länge auf eine Höhe von 1 m geschoben. Welche Kraft parallel zur Rampe ist mindestens nötig?",
+     "o": [
+      "1000 N",
+      "5000 N",
+      "250 N",
+      "200 N",
+      "800 N"
+     ],
+     "a": 3,
+     "e": "Nach der goldenen Regel der Mechanik ist die Arbeit gleich, egal ob man die Kiste senkrecht hebt oder über die Rampe schiebt: 1000 N · 1 m = F · 5 m. Also F = (200) N. Der längere Weg wird mit kleinerer Kraft „bezahlt“. 5000 N vertauscht Höhe und Länge, 800 N zieht 200 von 1000 ab. Mit Reibung wäre die nötige Kraft größer.",
+     "l": 1,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Vier Zahnräder kämmen nacheinander in einer Kette (Rad 1 mit Rad 2, Rad 2 mit Rad 3, Rad 3 mit Rad 4). Rad 1 dreht sich im Uhrzeigersinn. In welche Richtung dreht sich Rad 4?",
+     "o": [
+      "im Uhrzeigersinn",
+      "Rad 4 blockiert",
+      "gegen den Uhrzeigersinn",
+      "abwechselnd in beide Richtungen",
+      "das hängt von den Zähnezahlen ab"
+     ],
+     "a": 2,
+     "e": "Direkt kämmende Zahnräder drehen jeweils gegensinnig: Rad 1 im, Rad 2 gegen, Rad 3 im und Rad 4 gegen den Uhrzeigersinn. Allgemein drehen Räder an ungeraden Positionen wie Rad 1, Räder an geraden Positionen entgegengesetzt. Die Zähnezahlen beeinflussen nur die Drehzahl, nicht die Richtung. Blockieren würde eine Kette erst, wenn sie ringförmig mit ungerader Räderzahl geschlossen wäre.",
+     "l": 1,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: technische Zusammenhänge verstehen und formalisieren"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Ein Zylinder liegt auf dem Tisch; seine Achse verläuft waagerecht von links nach rechts. Wie sieht die Seitenansicht von links aus?",
+     "o": [
+      "ein Rechteck",
+      "ein Dreieck",
+      "ein Kreis",
+      "eine Ellipse mit Mittellinie",
+      "ein Quadrat mit einem Kreis darin"
+     ],
+     "a": 2,
+     "e": "Von links blickt man genau in Richtung der Achse auf eine der runden Stirnflächen; in der Seitenansicht erscheint daher ein Kreis. In der Vorderansicht und in der Draufsicht sieht man den Zylinder dagegen von der Seite, also als Rechteck. Eine Ellipse entstünde nur bei schrägem Blick, den technische Ansichten nicht verwenden. Ein Dreieck gehört zu Kegel oder Pyramide.",
+     "l": 1,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: räumliches Vorstellungsvermögen (Ansichten von Körpern)"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Ein Körper hat in der Vorderansicht ein gleichschenkliges Dreieck, in der Seitenansicht ebenfalls ein gleichschenkliges Dreieck und in der Draufsicht einen Kreis mit einem Punkt in der Mitte. Um welchen Körper handelt es sich?",
+     "o": [
+      "einen auf der Grundfläche stehenden Kegel",
+      "eine quadratische Pyramide",
+      "einen liegenden Zylinder",
+      "eine Kugel",
+      "einen auf der Spitze stehenden Würfel"
+     ],
+     "a": 0,
+     "e": "Ein Kreis in der Draufsicht verlangt eine runde Grundfläche; die Dreiecke in Vorder- und Seitenansicht zeigen, dass sich der Körper nach oben zu einer Spitze verjüngt, die von oben als Punkt in der Mitte erscheint. Das ist ein Kegel. Eine quadratische Pyramide hätte in der Draufsicht ein Quadrat mit Diagonalen, eine Kugel in allen Ansichten Kreise.",
+     "l": 2,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: räumliches Vorstellungsvermögen (Ansichten von Körpern)"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Ein Körper zeigt in der Draufsicht ein Quadrat mit beiden Diagonalen, in der Vorderansicht und in der Seitenansicht jeweils ein Dreieck. Um welchen Körper handelt es sich?",
+     "o": [
+      "ein Kegel",
+      "ein Würfel",
+      "ein dreiseitiges Prisma",
+      "ein Tetraeder",
+      "eine Pyramide mit quadratischer Grundfläche"
+     ],
+     "a": 4,
+     "e": "Das Quadrat in der Draufsicht ist die Grundfläche; die Diagonalen sind die Kanten, die von den Ecken zur Spitze in der Mitte laufen. Vorder- und Seitenansicht zeigen Dreiecke, weil sich der Körper nach oben zu einem Punkt verjüngt. Ein liegendes dreiseitiges Prisma hätte nur in einer Ansicht ein Dreieck, in der Draufsicht ein Rechteck ohne Diagonalen. Ein Kegel hätte eine runde Draufsicht.",
+     "l": 2,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: räumliches Vorstellungsvermögen (Ansichten von Körpern)"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Ein Bauwerk aus gleich großen Würfeln steht auf einer 2 × 2-Grundfläche. Die Draufsicht zeigt die Turmhöhen: hinten links 3, hinten rechts 1, vorne links 2, vorne rechts 1. Es gibt keine Hohlräume. Aus wie vielen Würfeln besteht es, und wie sieht die Vorderansicht aus?",
+     "o": [
+      "7 Würfel; links 3 hoch, rechts 1 hoch",
+      "7 Würfel; links 2 hoch, rechts 1 hoch",
+      "6 Würfel; links 3 hoch, rechts 1 hoch",
+      "7 Würfel; links 5 hoch, rechts 2 hoch",
+      "8 Würfel; links 3 hoch, rechts 1 hoch"
+     ],
+     "a": 0,
+     "e": "Die Zahl der Würfel ist die Summe der Turmhöhen: 3 + 1 + 2 + 1 = (7). In der Vorderansicht sieht man pro Spalte den höchsten Turm, weil höhere hintere Türme hinter den niedrigeren vorderen hervorragen: links max(3, 2) = 3, rechts max(1, 1) = 1. „Links 2 hoch“ berücksichtigt nur die vordere Reihe, „links 5“ addiert die Höhen statt das Maximum zu nehmen.",
+     "l": 3,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: räumliches Vorstellungsvermögen (Ansichten von Körpern)"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Ein Würfelnetz besteht aus sechs Quadraten: Die Quadrate 2, 1, 5 und 6 liegen in dieser Reihenfolge senkrecht untereinander; Quadrat 3 liegt links neben 1 und Quadrat 4 rechts neben 1. Welches Quadrat liegt nach dem Falten dem Quadrat 2 gegenüber?",
+     "o": [
+      "Quadrat 1",
+      "Quadrat 6",
+      "Quadrat 3",
+      "Quadrat 5",
+      "Quadrat 4"
+     ],
+     "a": 3,
+     "e": "In einem Streifen aus vier Quadraten liegen jeweils das erste und dritte sowie das zweite und vierte einander gegenüber: also 2 gegenüber 5 und 1 gegenüber 6. Die seitlichen Quadrate 3 und 4 neben 1 liegen einander gegenüber. Quadrat 1 und 6 grenzen beim Falten direkt an 2. Merke: Im gefalteten Würfel liegen Quadrate gegenüber, die im Netz mit genau einem Quadrat dazwischen in einer Reihe liegen.",
+     "l": 3,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: räumliches Vorstellungsvermögen (Ansichten von Körpern)"
+    },
+    {
+     "q": "Fachmodul Ingenieurwiss. – Bei einem Spielwürfel ergänzen sich gegenüberliegende Augenzahlen zu 7. Der Würfel liegt so, dass oben die 1, vorne die 2 und rechts die 3 zu sehen ist. Er wird einmal nach rechts gekippt (die Oberseite wird zur rechten Seite). Welche Augenzahl liegt danach oben?",
+     "o": [
+      "3",
+      "6",
+      "2",
+      "4",
+      "5"
+     ],
+     "a": 3,
+     "e": "Beim Kippen nach rechts wandert die Oberseite nach rechts, die rechte Seite nach unten, die Unterseite nach links und die linke Seite nach oben. Links lag die Gegenseite der 3, also 7 − 3 = (4). Vorne und hinten ändern sich nicht, deshalb bleibt die 2 vorne. Die 3 liegt danach unten, die 6 (Gegenseite der 1) links. Solche Aufgaben löst man, indem man jede Seite einzeln verfolgt.",
+     "l": 3,
+     "k": "TestAS Fachmodul Ingenieurwissenschaften: räumliches Vorstellungsvermögen (Ansichten von Körpern)"
     }
    ]
   },
