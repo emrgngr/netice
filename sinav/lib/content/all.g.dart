@@ -130,6 +130,7 @@ import 'ceviri_rusca.g.dart';
 import 'ceviri_ukraynaca.g.dart';
 import 'ceviri_yunanca.g.dart';
 import 'cocuk_edebiyati.g.dart';
+import 'cografya_oabt.g.dart';
 import 'danimarkaca.g.dart';
 import 'deutsch.g.dart';
 import 'edebiyat_oabt.g.dart';
@@ -383,6 +384,7 @@ const allSubjects = <Subject>[
   subject_ceviri_ukraynaca,
   subject_ceviri_yunanca,
   subject_cocuk_edebiyati,
+  subject_cografya_oabt,
   subject_danimarkaca,
   subject_deutsch,
   subject_edebiyat_oabt,

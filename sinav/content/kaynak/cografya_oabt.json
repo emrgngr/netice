@@ -1,0 +1,2141 @@
+{
+ "id": "cografya_oabt",
+ "name": "Coğrafya (ÖABT)",
+ "color": "0xFF0369A1",
+ "topics": [
+  {
+   "id": "ocog_harita",
+   "title": "Matematik Coğrafya ve Harita Bilgisi",
+   "minutes": 14,
+   "kaynak": "ÖSYM ÖABT Coğrafya Öğretmenliği alan bilgisi kapsamı (fiziki coğrafya: matematik coğrafya, kartografya, CBS ve uzaktan algılama); lisans fiziki coğrafya ve kartografya ders kitapları; coğrafya eğitiminde harita okuryazarlığı",
+   "summary": [
+    [
+     "Dünya'nın şekli",
+     "Dünya tam bir küre değil, kutuplardan basık ve Ekvator'dan şişkin bir geoittir. Ekvator yarıçapı yaklaşık 6378 km, kutup yarıçapı yaklaşık 6357 km, basıklık yaklaşık 1/298'dir. Basıklık yüzünden 1° enlem aralığının uzunluğu kutuplara doğru artar, yer çekimi ivmesi Ekvator'da en azdır."
+    ],
+    [
+     "Dönüş ve sonuçları",
+     "Dünya ekseni çevresinde batıdan doğuya bir yıldız gününde (23 sa 56 dk) döner. Gece-gündüzün ardışıklığı, yerel saat farkları, Coriolis sapması (Kuzey Yarım Küre'de sağa, Güney'de sola) ve günlük sıcaklık farkı dönüşün sonuçlarıdır. Çizgisel hız Ekvator'da yaklaşık 1670 km/sa olup enlemin kosinüsüyle azalır."
+    ],
+    [
+     "Yörünge hareketi ve mevsimler",
+     "Dünya Güneş çevresinde eliptik yörüngede 365 gün 6 saatte dolanır. Günberi (yaklaşık 3 Ocak) ve günöte (yaklaşık 4 Temmuz) uzaklık farkı mevsimleri açıklamaz; mevsimlerin asıl nedeni eksenin yörünge düzlemine 66°33', dikmeye göre 23°27' eğik olmasıdır. Kepler'in ikinci yasası gereği Kuzey Yarım Küre'nin yaz yarıyılı kış yarıyılından birkaç gün uzundur."
+    ],
+    [
+     "Güneş ışınlarının geliş açısı",
+     "Öğle güneş yükseltisi h = 90° − (yerin enlemi ile ışınların dik geldiği enlem arasındaki açı) ile bulunur. Aynı yarım kürede enlemler çıkarılır, farklı yarım kürelerde toplanır. 21 Haziran'da ışınlar Yengeç, 21 Aralık'ta Oğlak Dönencesi'ne, ekinokslarda Ekvator'a dik gelir."
+    ],
+    [
+     "Koordinat sistemi",
+     "Enlem, bir noktanın Ekvator'a açısal uzaklığı; boylam, başlangıç (Greenwich) meridyenine açısal uzaklığıdır. 1° enlem aralığı yaklaşık 111 km'dir; iki meridyen arasındaki uzaklık Ekvator'da yaklaşık 111 km olup cos(enlem) ile azalır. Kutup Yıldızı'nın ufuktan yüksekliği gözlem yerinin enlemine eşittir."
+    ],
+    [
+     "Yerel, ulusal ve evrensel saat",
+     "Her 1° boylam farkı 4 dakika yerel saat farkı doğurur; doğudaki yerin saati ileridir. Ulusal saat bir ülkenin seçtiği meridyenin yerel saatidir; Türkiye 2016'dan beri yıl boyu UTC+3 (45° D'nin yerel saati) uygular. 180° meridyenine yakın uzanan tarih değiştirme çizgisi doğudan batıya geçilirken takvimi bir gün ileri, batıdan doğuya geçilirken bir gün geri aldırır."
+    ],
+    [
+     "Projeksiyonlar",
+     "Küre düzleme bozulmasız açılamaz; projeksiyonlar ya açıları (konform), ya alanları (eşalan), ya da belirli uzaklıkları (eşuzaklık) korur. Silindirik (Mercator) Ekvator çevresi, konik orta enlem, düzlem (azimutal) kutup bölgeleri için uygundur. UTM, 6°'lik 60 dilimden oluşan transversal Mercator sistemidir."
+    ],
+    [
+     "Ölçek ve hesaplar",
+     "Ölçek = harita uzunluğu / gerçek uzunluk. Paydası küçük olan ölçek büyüktür ve daha ayrıntılı gösterir. Alanlar ölçeğin karesiyle değişir: payda 2 katına çıkarsa aynı yerin haritadaki alanı 4'te 1'e iner."
+    ],
+    [
+     "İzohipsler ve eğim",
+     "İzohipsler eşit yükseltideki noktaları birleştiren eğrilerdir. Sık eğriler dik, seyrek eğriler hafif eğimi; yükseltinin arttığı yöne sivrilen girintiler vadiyi, alçalan yöne uzanan çıkıntılar sırtı gösterir. Eğim (%) = yükselti farkı / yatay uzaklık × 100."
+    ],
+    [
+     "CBS ve uzaktan algılama",
+     "CBS konuma bağlı veriyi katmanlar halinde toplar, analiz eder ve sunar; vektör (nokta-çizgi-alan) ve raster (hücre) veri modellerini kullanır; tampon, çakıştırma ve ağ analizi temel işlemlerdir. Uzaktan algılama pasif (Güneş yansıması) ve aktif (radar, LiDAR) algılayıcılarla veri toplar; mekânsal, spektral, radyometrik ve zamansal çözünürlükle tanımlanır."
+    ]
+   ],
+   "mustKnow": [
+    "Basıklık sonucu: 1° enlem uzunluğu kutuplara doğru artar; yer çekimi kutuplarda en fazladır.",
+    "Yerel saat: 1° = 4 dk, 15° = 1 saat; doğu ileri, batı geri.",
+    "Türkiye 26°–45° D boylamları arasında; doğu ile batı ucu arasında 76 dk yerel saat farkı vardır; ulusal saat UTC+3.",
+    "Öğle güneş yükseltisi: h = 90° − |φ − δ| (δ: ışınların dik geldiği enlem, güneyde negatif).",
+    "Mevsimlerin nedeni eksen eğikliği ve yörünge hareketidir, Güneş'e uzaklık değildir.",
+    "Meridyenler arası uzaklık ≈ 111 km × cos(enlem); paraleller arası ≈ 111 km (kutuplara doğru az artar).",
+    "Ölçek paydası k katına çıkarsa harita uzunluğu 1/k, harita alanı 1/k² olur.",
+    "Eğim (%) = (yükselti farkı / yatay uzaklık) × 100; yatay uzaklık ölçekle gerçeğe çevrilir.",
+    "Mercator konform (açı koruyan), Mollweide ve Peters eşalan, gnomonik büyük daireyi doğru çizer, Robinson uzlaşmacıdır.",
+    "UTM dilim numarası = ⌊(boylam + 180)/6⌋ + 1; Türkiye 35, 36, 37 ve 38. dilimlerdedir.",
+    "Raster: hücre/piksel (uydu görüntüsü, SYM); vektör: nokta-çizgi-alan (yol, sınır, kuyu).",
+    "NDVI = (NIR − Kırmızı)/(NIR + Kırmızı); sağlıklı bitki yüksek pozitif, su negatif değer verir."
+   ],
+   "haps": [
+    {
+     "f": "Yerel saat farkı formülü?",
+     "b": "Boylam farkı × 4 dk. Doğudaki yerin saati ileridir; aynı yarım kürede çıkar, farklı yarım kürede topla.",
+     "hot": true
+    },
+    {
+     "f": "Öğle güneş yükseltisi nasıl bulunur?",
+     "b": "h = 90° − (yerin enlemi ile güneş ışınlarının dik geldiği enlem arasındaki açı).",
+     "hot": true
+    },
+    {
+     "f": "Ölçek paydası 3 katına çıkınca harita alanı?",
+     "b": "9'da 1'ine iner (alan ölçeğin karesiyle değişir)."
+    },
+    {
+     "f": "Mevsimlerin asıl nedeni?",
+     "b": "Eksen eğikliği (23°27') + Güneş çevresindeki dolanma. Günberi 3 Ocak'tadır; uzaklık mevsimi açıklamaz."
+    },
+    {
+     "f": "İzohips girintisi yükseltinin arttığı yöne sivri ise?",
+     "b": "Vadi (akarsu aşağıya, girintinin açık tarafına akar). Alçalan yöne uzanan çıkıntı ise sırttır."
+    },
+    {
+     "f": "Hangi projeksiyonda kutuplar gösterilemez ve Grönland çok büyük görünür?",
+     "b": "Mercator (silindirik, konform)."
+    },
+    {
+     "f": "Bulutlu havada ve gece görüntü alan algılayıcı?",
+     "b": "Radar (SAR): kendi sinyalini gönderen aktif algılayıcı."
+    },
+    {
+     "f": "GNSS ile üç boyutlu konum için en az kaç uydu?",
+     "b": "4: üç koordinat + alıcı saat hatası."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Dünya'nın kutuplardan basık, Ekvator'dan şişkin olmasının doğrudan sonuçları arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Ekvator yarıçapının kutup yarıçapından büyük olması",
+      "Bir derecelik enlem aralığının uzunluğunun kutuplara doğru artması",
+      "Yer çekimi ivmesinin Ekvator'da kutuplara göre az olması",
+      "Ekvator'daki bir noktanın yer merkezine kutuplardaki noktadan daha uzak olması",
+      "Aynı anda farklı boylamlarda farklı yerel saatlerin yaşanması"
+     ],
+     "a": 4,
+     "e": "Yerel saat farkları Dünya'nın küresel olması ve ekseni çevresinde dönmesinin sonucudur; basık bir şekil olmasa da ortaya çıkardı. Basıklık ise yarıçapların farklı olmasını, Ekvator'daki noktaların merkeze daha uzak olmasını ve bu yüzden yer çekiminin Ekvator'da daha az olmasını doğurur. Kutuplarda yeryüzü daha düz olduğundan 1° enlem yayı da kutuplara doğru uzar.",
+     "l": 2,
+     "k": "Geoit; basıklık (≈1/298) ve sonuçları"
+    },
+    {
+     "q": "30° doğu boylamındaki bir yerde yerel saat 14:00 iken 45° batı boylamındaki bir yerde yerel saat kaçtır?",
+     "o": [
+      "05:00",
+      "08:00",
+      "09:00",
+      "10:00",
+      "19:00"
+     ],
+     "a": 2,
+     "e": "İki yer farklı yarım kürelerde olduğundan boylamlar toplanır: 30 + 45 = 75°. Her derece 4 dakika olduğundan fark 300 dakika, yani 5 saattir. Batıdaki yerin saati geri olduğundan 14:00 − 5 sa = 09:00 bulunur (cevap 09:00). 19:00 saati ileri almaktan, 10:00 ve 08:00 ise boylam farkını hatalı hesaplamaktan kaynaklanır.",
+     "l": 1,
+     "k": "Yerel saat: 1° boylam = 4 dk"
+    },
+    {
+     "q": "Batı ucu 18° doğu, doğu ucu 41° doğu meridyeninden geçen bir ülkenin en doğusu ile en batısı arasındaki yerel saat farkı ne kadardır?",
+     "o": [
+      "1 sa 22 dk",
+      "1 sa 32 dk",
+      "1 sa 36 dk",
+      "1 sa 44 dk",
+      "2 sa 12 dk"
+     ],
+     "a": 1,
+     "e": "Aynı yarım kürede boylamlar çıkarılır: 41 − 18 = 23°. 23 × 4 = 92 dakika, yani 1 sa 32 dk (cevap 1 sa 32 dk). Meridyen sayısı (24) ile çarpmak 96 dakikayı (1 sa 36 dk) verir; bu, iki uç arasındaki aralık sayısıyla meridyen sayısını karıştırmaktır. Türkiye örneğinde de 26° ile 45° arasında 19 aralık, 76 dakika fark vardır.",
+     "l": 2,
+     "k": "Yerel saat farkı; boylam aralığı ve meridyen sayısı ayrımı"
+    },
+    {
+     "q": "Türkiye'de ulusal saat 12:00'yi gösterdiği anda 27° doğu meridyeni üzerindeki bir yerleşmede yerel saat kaçtır?",
+     "o": [
+      "10:12",
+      "10:48",
+      "11:12",
+      "11:48",
+      "13:12"
+     ],
+     "a": 1,
+     "e": "Türkiye 2016'dan beri yıl boyu UTC+3 uygular; bu, 45° doğu meridyeninin yerel saatidir. 45 − 27 = 18° fark 72 dakikadır. Yerleşme 45° D'nin batısında olduğundan yerel saati geridir: 12:00 − 1 sa 12 dk = 10:48 (cevap 10:48). 13:12 yönü ters almaktan, 11:12 ise ulusal saati 30° D'ye (UTC+2) göre hesaplamaktan doğar.",
+     "l": 2,
+     "k": "Ulusal saat; Türkiye'de sürekli UTC+3 uygulaması (2016)"
+    },
+    {
+     "q": "170° batı boylamındaki bir adada yerel saat 5 Mayıs 23:00 iken 170° doğu boylamındaki bir adada tarih ve yerel saat nedir?",
+     "o": [
+      "6 Mayıs 21:40",
+      "5 Mayıs 21:40",
+      "6 Mayıs 00:20",
+      "4 Mayıs 21:40",
+      "7 Mayıs 00:20"
+     ],
+     "a": 0,
+     "e": "170° B'de saat Greenwich'ten 680 dk geri, 170° D'de 680 dk ileridir; aradaki fark 22 sa 40 dk olur. 5 Mayıs 23:00'e 22 sa 40 dk eklenince 6 Mayıs 21:40 bulunur (cevap 6 Mayıs 21:40). Kısa yoldan bakılırsa 20° batıya gidilir (80 dk geri) ama tarih değiştirme çizgisi doğudan batıya geçildiği için takvim bir gün ileri alınır. 4 Mayıs seçeneği tarih kuralını ters uygulamaktır.",
+     "l": 3,
+     "k": "Tarih değiştirme çizgisi; Greenwich'e göre saat farkı"
+    },
+    {
+     "q": "Ölçeği 1:500.000 olan bir haritada iki yerleşme arası 6 cm ölçülmüştür. Bu iki yerleşme arasındaki gerçek kuş uçuşu uzaklık kaç km'dir?",
+     "o": [
+      "0,3",
+      "3",
+      "15",
+      "30",
+      "300"
+     ],
+     "a": 3,
+     "e": "Gerçek uzunluk = harita uzunluğu × ölçek paydası: 6 × 500.000 = 3.000.000 cm. 1 km = 100.000 cm olduğundan 3.000.000 / 100.000 = 30 km (cevap 30). 3 ve 300 seçenekleri cm-km dönüşümünde bir basamak kaydırmaktan doğar. Haritada ölçülen uzaklığın kuş uçuşu olduğunu, yol uzunluğunun daha fazla olacağını unutmayın.",
+     "l": 1,
+     "k": "Kesir ölçek; cm-km dönüşümü"
+    },
+    {
+     "q": "1:200.000 ölçekli bir haritada 8 cm² yer kaplayan bir göl, 1:400.000 ölçekli haritada kaç cm² yer kaplar?",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "16",
+      "32"
+     ],
+     "a": 1,
+     "e": "Ölçek paydası 2 katına çıktığında uzunluklar yarıya, alanlar ise ölçek oranının karesi kadar, yani 4'te 1'e iner: 8 / 4 = 2 cm² (cevap 2). 4 cm² seçeneği alanın da uzunluk gibi yarıya indiğini sanmaktan, 32 cm² ise küçük ölçeğin daha büyük gösterdiğini düşünmekten kaynaklanır. Ölçek küçüldükçe aynı alan haritada daha küçük yer tutar.",
+     "l": 2,
+     "k": "Ölçek değişiminde alan: (ölçek oranı)²"
+    },
+    {
+     "q": "1:50.000 ölçekli bir haritada kenarları 4 cm ve 6 cm olan dikdörtgen biçimli bir arazinin gerçek alanı kaç km²'dir?",
+     "o": [
+      "0,6",
+      "6",
+      "12",
+      "24",
+      "60"
+     ],
+     "a": 1,
+     "e": "Önce kenarlar gerçeğe çevrilir: 4 cm × 50.000 = 200.000 cm = 2 km, 6 cm × 50.000 = 300.000 cm = 3 km. Alan 2 × 3 = 6 km² olur (cevap 6). Harita alanını (24 cm²) ölçek paydasıyla bir kez çarpmak yanlış sonuç verir; alan dönüşümünde paydanın karesi kullanılmalıdır: 24 × 50.000² cm² = 6 km². 0,6 ve 60 birim dönüşüm hatalarıdır.",
+     "l": 3,
+     "k": "Ölçekte alan hesabı"
+    },
+    {
+     "q": "Aynı meridyen üzerindeki ardışık iki paralel arası (1° enlem ≈ 111 km) bir haritada 22,2 cm ölçülmüştür. Bu haritanın ölçeği aşağıdakilerden hangisidir?",
+     "o": [
+      "1:50.000",
+      "1:500.000",
+      "1:250.000",
+      "1:1.000.000",
+      "1:5.000.000"
+     ],
+     "a": 1,
+     "e": "Ölçek = harita uzunluğu / gerçek uzunluk. 111 km = 11.100.000 cm; 11.100.000 / 22,2 = 500.000 olduğundan ölçek 1:500.000'dir (cevap 1:500.000). 1:5.000.000 ve 1:50.000 seçenekleri km-cm dönüşümünde basamak hatasından doğar. Paralel aralığının sabite yakın olması, enlem ölçüsünü ölçek bulmada kullanışlı kılar; meridyen aralığı ise enleme göre değiştiğinden bu iş için uygun değildir.",
+     "l": 3,
+     "k": "Ölçek bulma; 1° enlem ≈ 111 km"
+    },
+    {
+     "q": "Eşyükselti aralığı 50 m olan 1:25.000 ölçekli bir haritada 200 m izohipsi üzerindeki A noktası ile 400 m izohipsi üzerindeki B noktası arası 2 cm'dir. A-B arasındaki ortalama eğim yüzde kaçtır?",
+     "o": [
+      "%4",
+      "%20",
+      "%25",
+      "%40",
+      "%80"
+     ],
+     "a": 3,
+     "e": "Yatay uzaklık: 2 × 25.000 = 50.000 cm = 500 m. Yükselti farkı: 400 − 200 = 200 m. Eğim = 200 / 500 × 100 = %40 (cevap %40). %80 seçeneği yatay uzaklığı 250 m almaktan, %25 ise eğri sayısını (4 aralık) ile yükselti farkını karıştırmaktan doğabilir. Eşyükselti aralığı bilgisi yükselti farkını doğrulamak içindir; hesapta doğrudan kullanılmaz.",
+     "l": 2,
+     "k": "Eğim (%) = yükselti farkı / yatay uzaklık × 100"
+    },
+    {
+     "q": "İzohipsli bir haritada akarsu vadisi nasıl tanınır?",
+     "o": [
+      "İzohipsler yükseltinin azaldığı yöne doğru uzanan yuvarlak çıkıntılar oluşturur.",
+      "İzohipsler yükseltinin arttığı yöne doğru V biçiminde sivrilen girintiler yapar.",
+      "İç içe kapalı eğrilerin en içtekinin değeri en yüksektir.",
+      "İki tepe arasında eğriler kum saati biçiminde birbirine yaklaşır.",
+      "Eğriler tek bir çizgi halinde üst üste biner."
+     ],
+     "a": 1,
+     "e": "Vadi, akarsuyun yatağını yükseklere doğru kazdığı yerdir; bu yüzden izohipsler yukarı (yükseltinin arttığı) yöne doğru sivrilen V girintileri yapar ve akarsu girintinin açık tarafına doğru akar. Alçalan yöne uzanan çıkıntılar sırtı, iç içe kapalı eğrilerde içe doğru artan değer tepeyi, kum saati görünümü boyun (geçit) alanını, üst üste binen eğriler falezi gösterir.",
+     "l": 1,
+     "k": "İzohips yorumu: vadi-sırt ayrımı"
+    },
+    {
+     "q": "İzohipslerle ilgili,\nI. Kapalı izohipsler her zaman bir tepeyi gösterir.\nII. Eğrilerin sıklaştığı yamaçta eğim artar.\nIII. Farklı değerdeki iki izohips, falez gibi dik yamaçlar dışında birbirini kesmez ve üst üste binmez.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Eşit yükselti aralığında eğriler birbirine yaklaştıkça aynı yükselti farkı daha kısa yatay uzaklıkta aşılır; eğim artar. Bir nokta tek bir yükseltiye sahip olduğundan izohipsler kesişmez; yalnız falez gibi dik ya da içeri doğru yamaçlarda üst üste binebilir. Kapalı eğriler ise çukurları (çöküntü, dolin, krater) da gösterebilir; bunlar genellikle içe dönük çentiklerle ve içe doğru azalan değerlerle ayırt edilir. Bu nedenle I yanlıştır.",
+     "l": 2,
+     "k": "İzohips kuralları"
+    },
+    {
+     "q": "Haritada yatay uzaklığı 400 m ölçülen bir yamaçta taban ile zirve arasındaki yükselti farkı 300 m'dir. Bu yamaç boyunca tırmanan bir kişinin aldığı gerçek (eğik) yol kaç metredir?",
+     "o": [
+      "300",
+      "400",
+      "500",
+      "700",
+      "1000"
+     ],
+     "a": 2,
+     "e": "Yatay uzaklık ile yükselti farkı dik üçgenin dik kenarlarıdır; eğik yol hipotenüstür: √(400² + 300²) = √250.000 = 500 m (cevap 500). 700 m kenarları toplamaktır. Haritalar yatay izdüşümü gösterdiğinden dağlık alanlarda haritadan ölçülen uzaklık her zaman gerçek yürüyüş uzunluğundan kısadır. Bu yamacın eğimi %75'tir.",
+     "l": 3,
+     "k": "Yatay izdüşüm ve eğik uzunluk; Pisagor"
+    },
+    {
+     "q": "Meridyenler için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Ardışık iki meridyen arası her enlemde yaklaşık 111 km'dir.",
+      "Meridyenler birbirine paralel tam çemberlerdir.",
+      "Meridyenler arası uzaklık kutuplara doğru artar.",
+      "Başlangıç meridyeni Dünya'yı Kuzey ve Güney yarım kürelere ayırır.",
+      "Bütün meridyenler kutuplarda birleşir ve uzunlukları birbirine eşittir."
+     ],
+     "a": 4,
+     "e": "Meridyenler kutupları birleştiren yarım çemberlerdir; hepsi kutuplarda birleştiğinden uzunlukları eşittir. Aradaki uzaklık Ekvator'da yaklaşık 111 km iken kutuplara doğru azalır ve kutupta sıfır olur. Birbirine paralel olan ve tam çember oluşturan çizgiler paralellerdir. Kuzey ve Güney yarım küreleri Ekvator ayırır; başlangıç meridyeni ise doğu ve batı yarım küreleri ayırır.",
+     "l": 1,
+     "k": "Koordinat sistemi: meridyen özellikleri"
+    },
+    {
+     "q": "Ekvator'da 1° boylam aralığı yaklaşık 111 km alınırsa 60° kuzey paraleli üzerinde aralarında 10° boylam farkı bulunan iki nokta arasındaki paralel boyunca uzaklık yaklaşık kaç km'dir?",
+     "o": [
+      "277,5",
+      "555",
+      "961",
+      "1110",
+      "2220"
+     ],
+     "a": 1,
+     "e": "Paralel üzerindeki boylam aralığı enlemin kosinüsüyle orantılı kısalır: 111 × cos 60° × 10 = 111 × 0,5 × 10 = 555 km (cevap 555). 1110 km, Ekvator'daki değerin kullanılmasıdır; 961 km sin yerine cos karıştırmasından (cos 30°) çıkar. 60° paralelinin uzunluğu Ekvator'un yarısı olduğundan derece başına uzaklık da yarıya iner.",
+     "l": 2,
+     "k": "Paralel üzerinde uzaklık = 111 km × cos(enlem) × boylam farkı"
+    },
+    {
+     "q": "Ekvator üzerindeki bir noktanın Dünya'nın dönüşüne bağlı çizgisel hızı yaklaşık 1670 km/sa ise 60° enlemindeki bir noktanın çizgisel hızı yaklaşık kaç km/sa'tir?",
+     "o": [
+      "0",
+      "418",
+      "835",
+      "1446",
+      "1670"
+     ],
+     "a": 2,
+     "e": "Bütün noktalar 24 saatte 360° döndüğünden açısal hız eşittir, ancak dönme çemberinin (paralelin) uzunluğu cos(enlem) ile kısalır. 1670 × cos 60° = 835 km/sa (cevap 835). 1670 seçeneği açısal ve çizgisel hızı karıştırmaktır; 1446 km/sa 30° enlemine ait değerdir. Kutuplarda çizgisel hız sıfırdır.",
+     "l": 2,
+     "k": "Dönüş hızı; açısal-çizgisel hız ayrımı"
+    },
+    {
+     "q": "40° kuzey enleminde bulunan bir yerde 21 Haziran günü öğle güneşinin ufuk düzlemiyle yaptığı açı kaçtır? (Eksen eğikliği 23°27')",
+     "o": [
+      "26°33'",
+      "50°00'",
+      "66°33'",
+      "73°27'",
+      "86°33'"
+     ],
+     "a": 3,
+     "e": "21 Haziran'da güneş ışınları öğle vakti 23°27' K'ye dik gelir. Yer ile dik gelme enlemi aynı yarım kürede olduğundan aradaki fark 40° − 23°27' = 16°33'tür. h = 90° − 16°33' = 73°27' (cevap 73°27'). 26°33' seçeneği 21 Aralık için bulunan değerdir; 50° ise ekinoks günlerindeki yükseltidir.",
+     "l": 1,
+     "k": "Öğle güneş yükseltisi: h = 90° − |φ − δ|"
+    },
+    {
+     "q": "21 Aralık günü öğle vakti güneşin ufuktan 30° yükseklikte görüldüğü ve cisimlerin gölgesinin kuzeye düştüğü bir yerin enlemi kaçtır? (Eksen eğikliği 23°27')",
+     "o": [
+      "53°27' K",
+      "36°33' G",
+      "6°33' K",
+      "60°00' K",
+      "36°33' K"
+     ],
+     "a": 4,
+     "e": "Gölge kuzeye düşüyorsa güneş güneydedir ve yer, Oğlak Dönencesi'nin kuzeyindedir; bu tarihte gölgenin kuzeye düşmesi ve 30°'lik düşük yükselti yerin Kuzey Yarım Küre'de olduğunu gösterir. h = 90° − (φ + 23°27') = 30° ⇒ φ = 36°33' K (cevap 36°33' K). 6°33' K, enlemler toplanacakken çıkarılmasıdır; 36°33' G'de 21 Aralık'ta güneş 76°54' yükseltide görülürdü.",
+     "l": 3,
+     "k": "Öğle güneş yükseltisinden enlem bulma"
+    },
+    {
+     "q": "Güneş ışınlarının öğle vakti 12° kuzey paraleline dik geldiği bir günde 50° güney enlemindeki bir yerde öğle güneş yükseltisi kaç derecedir?",
+     "o": [
+      "28",
+      "38",
+      "52",
+      "62",
+      "78"
+     ],
+     "a": 0,
+     "e": "Yer ile ışınların dik geldiği paralel farklı yarım kürelerde olduğundan enlemler toplanır: 50 + 12 = 62°. h = 90 − 62 = 28° (cevap 28). 52° enlemlerin çıkarılmasından (90 − 38), 62° ise 90'dan çıkarmayı unutmaktan doğar. Işınların kuzeyde dik geldiği bu dönem Güney Yarım Küre için kış yarıyılıdır; düşük yükselti bununla uyumludur.",
+     "l": 2,
+     "k": "Öğle güneş yükseltisi; farklı yarım küre"
+    },
+    {
+     "q": "Bir öğretmen adayı staj sırasında öğrencisinin “Yazın sıcak olmasının nedeni Dünya'nın Güneş'e yaklaşmasıdır.” dediğini fark ediyor. Bu kavram yanılgısını gidermek için en etkili yaklaşım hangisidir?",
+     "o": [
+      "Doğru tanımı tahtaya yazıp öğrencilerin ezberlemesini istemek",
+      "Günberinin ocak ayında olduğunu ve aynı tarihte Güney Yarım Küre'de yaz yaşandığını gösteren verilerle öğrencide bilişsel çatışma oluşturmak",
+      "Yanılgıyı düzeltmeden konuyu sonraki ünitede yeniden ele almak üzere ertelemek",
+      "Öğrenciye yanlış söylediğini belirtip başka bir öğrenciye söz vermek",
+      "Güneş sistemi maketinde gezegenlerin büyüklüklerini karşılaştırmak"
+     ],
+     "a": 1,
+     "e": "Kavramsal değişim yaklaşımına göre yanılgı, öğrencinin mevcut açıklamasıyla çelişen kanıt karşısında kalmasıyla (bilişsel çatışma) değişir. Günberinin 3 Ocak civarında olması ve iki yarım kürenin aynı anda zıt mevsim yaşaması uzaklık açıklamasını çürütür; ardından eksen eğikliği ve ışınların geliş açısı yeni açıklama olarak sunulur. Ezber ve erteleme yanılgıyı yerinde bırakır; gezegen büyüklükleri ise ilgisizdir.",
+     "l": 2,
+     "k": "Alan eğitimi: kavram yanılgısı, kavramsal değişim (Posner ve ark.)"
+    },
+    {
+     "q": "Kuzey Yarım Küre'de 21 Mart–23 Eylül arasındaki sürenin 23 Eylül–21 Mart arasındaki süreden birkaç gün uzun olmasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Eksen eğikliğinin yıl içinde değişmesi",
+      "Dünya'nın ekseni çevresindeki dönüş hızının yazın azalması",
+      "Dünya'nın günöteye yakın konumda yörüngesinde daha yavaş hareket etmesi",
+      "Kuzey Yarım Küre'de karaların daha geniş yer kaplaması",
+      "Güneş ışınlarının yazın Ekvator'a dik gelmesi"
+     ],
+     "a": 2,
+     "e": "Kepler'in ikinci yasasına göre gezegen eşit zamanlarda eşit alanlar tarar; Güneş'e uzakken (günöte, temmuz başı) yörüngede daha yavaş ilerler. Bu nedenle Kuzey Yarım Küre'nin yaz yarıyılı yaklaşık 186, kış yarıyılı yaklaşık 179 gün sürer. Eksen eğikliği yıllık ölçekte sabittir, dönüş hızı mevsime göre değişmez; kara oranı sıcaklığı etkiler ama süreyi değiştirmez.",
+     "l": 3,
+     "k": "Kepler'in ikinci yasası; günberi-günöte"
+    },
+    {
+     "q": "Dünya'nın eksen eğikliği 23°27' yerine 30° olsaydı,\nI. Kutup daireleri 60° enlemlerinden geçerdi.\nII. Matematik ılıman kuşağın genişliği artardı.\nIII. Orta enlemlerde yaz ve kış arasındaki sıcaklık farkı artardı.\nyargılarından hangileri doğru olurdu?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Dönenceler eksen eğikliğine, kutup daireleri 90° eksi eğikliğe karşılık gelir; eğiklik 30° olunca dönenceler 30°, kutup daireleri 60° olurdu. Böylece ılıman kuşak (dönence ile kutup dairesi arası) 36°54'ten 30°'ye daralırdı; II yanlıştır. Güneş ışınlarının geliş açısı ve gün uzunluğu mevsimler arasında daha çok değişeceğinden yıllık sıcaklık farkı artardı; I ve III doğrudur.",
+     "l": 3,
+     "k": "Eksen eğikliği; matematik iklim kuşakları"
+    },
+    {
+     "q": "21 Haziran günü aşağıdakilerden hangisi gerçekleşmez?",
+     "o": [
+      "Kuzey Kutup Dairesi ve kuzeyinde 24 saat gündüz yaşanması",
+      "Aydınlanma çemberinin kutuplardan geçmesi",
+      "Güney Kutup Dairesi ve güneyinde 24 saat gece yaşanması",
+      "Ekvator'da gece ile gündüzün eşit olması",
+      "Güneş ışınlarının öğle vakti Yengeç Dönencesi'ne dik gelmesi"
+     ],
+     "a": 1,
+     "e": "Aydınlanma çemberi yalnız 21 Mart ve 23 Eylül ekinokslarında kutuplardan geçer ve tüm yeryüzünde gece-gündüz eşitlenir. 21 Haziran'da aydınlanma çemberi kutup dairelerine teğettir: kuzeyde sürekli gündüz, güneyde sürekli gece yaşanır. Ekvator'da ise yıl boyu gün yaklaşık 12 saattir; bu tarihte de değişmez. Işınlar Yengeç Dönencesi'ne dik gelir.",
+     "l": 1,
+     "k": "Gündönümü ve ekinoks"
+    },
+    {
+     "q": "Haritada iki nokta arasında sabit pusula açısıyla izlenen rotanın (loksodrom) düz doğru olarak göründüğü, bu nedenle denizcilikte uzun süre kullanılmış projeksiyon aşağıdakilerden hangisidir?",
+     "o": [
+      "Mollweide projeksiyonu",
+      "Gnomonik düzlem projeksiyonu",
+      "Albers eşalan konik projeksiyonu",
+      "Mercator projeksiyonu",
+      "Robinson projeksiyonu"
+     ],
+     "a": 3,
+     "e": "Mercator, meridyenleri paralel doğrular olarak çizip paralel aralıklarını kutuplara doğru giderek açan konform bir silindirik projeksiyondur; açılar korunduğundan sabit pusula açısı düz doğrudur. Bedeli yüksek enlemlerde büyük alan bozulmasıdır. Gnomonik projeksiyon ise en kısa yolu (büyük daire) düz gösterir; Mollweide ve Albers eşalan, Robinson uzlaşmacı projeksiyonlardır.",
+     "l": 1,
+     "k": "Silindirik konform projeksiyon (Mercator, 1569)"
+    },
+    {
+     "q": "Türkiye gibi orta enlemlerde yer alan ve doğu-batı doğrultusunda uzanan bir ülkenin genel haritası için bozulmanın en az olacağı projeksiyon grubu aşağıdakilerden hangisidir?",
+     "o": [
+      "Silindirin Ekvator boyunca değdiği normal silindirik projeksiyonlar",
+      "Düzlemin kutup noktasında değdiği normal azimutal projeksiyonlar",
+      "Dünya'nın tamamını tek bir oval içinde gösteren eşalan projeksiyonlar",
+      "Kesik (bölünmüş) dünya projeksiyonları",
+      "Koninin bir ya da iki standart paralel boyunca küreye değdiği konik projeksiyonlar"
+     ],
+     "a": 4,
+     "e": "Konik projeksiyonlarda bozulma standart paralel(ler) boyunca sıfırdır ve bu paralellerden kuzey-güneye uzaklaştıkça artar; standart paraleller ülkenin içinden seçilince doğu-batı uzanışlı orta enlem ülkeleri az bozulmayla gösterilir (Lambert konform konik, Albers eşalan konik). Normal silindirik Ekvator çevresi, kutup değmeli düzlem projeksiyon kutup bölgeleri için uygundur.",
+     "l": 2,
+     "k": "Konik projeksiyon; standart paralel"
+    },
+    {
+     "q": "Projeksiyon ile koruduğu özellik eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Mercator — açıları korur",
+      "Mollweide — alanları korur",
+      "Gnomonik — büyük daireleri doğru olarak gösterir",
+      "Robinson — hiçbir özelliği tam korumaz, bozulmaları dengeler",
+      "Gall-Peters — açıları korur"
+     ],
+     "a": 4,
+     "e": "Gall-Peters projeksiyonu eşalan bir silindirik projeksiyondur; yoksul tropikal ülkelerin Mercator'daki küçük görünümüne karşı alan doğruluğu için savunulmuştur, açıları korumaz ve şekilleri belirgin biçimde uzatır. Mercator konform, Mollweide eşalan, gnomonik büyük daireleri doğru çizen, Robinson ise uzlaşmacı (kompromis) projeksiyondur.",
+     "l": 3,
+     "k": "Projeksiyon sınıflaması: konform, eşalan, uzlaşmacı"
+    },
+    {
+     "q": "Küre yüzeyinin harita düzlemine hiçbir bozulma olmaksızın aktarılamamasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Küre yüzeyinin yırtılmadan ve buruşmadan düzleme açılabilen bir yüzey olmaması",
+      "Harita ölçeklerinin yeterince büyük seçilememesi",
+      "Dünya'nın ekseni çevresinde dönmesi",
+      "Uydu görüntülerinin çözünürlüğünün sınırlı olması",
+      "Meridyenlerin uzunluklarının farklı olması"
+     ],
+     "a": 0,
+     "e": "Silindir ve koni kesilip düzleme açılabilir, küre ise açılamaz; bu yüzden her projeksiyon uzunluk, alan, açı ya da şekilde bozulma içerir ve hiçbir projeksiyon aynı anda hem alanı hem açıyı koruyamaz. Ölçek büyüdükçe bozulma önemsizleşse de ortadan kalkmaz. Meridyenlerin uzunluğu eşittir; dönüş ve görüntü çözünürlüğü projeksiyon sorunuyla ilgili değildir.",
+     "l": 1,
+     "k": "Projeksiyon bozulması; açılabilir yüzey"
+    },
+    {
+     "q": "UTM koordinat sisteminde 33° doğu boylamının bulunduğu dilimin numarası ve bu dilimin orta meridyeni aşağıdakilerin hangisinde birlikte doğru verilmiştir?",
+     "o": [
+      "35 — 27° D",
+      "36 — 30° D",
+      "37 — 39° D",
+      "6 — 33° D",
+      "36 — 33° D"
+     ],
+     "a": 4,
+     "e": "UTM, Dünya'yı 180° B'den başlayarak 6°'lik 60 dilime ayırır. Dilim numarası ⌊(33 + 180)/6⌋ + 1 = ⌊35,5⌋ + 1 = 36'dır; 36. dilim 30°–36° D arasıdır ve orta meridyeni 33° D'dir (cevap 36 — 33° D). 30° D dilim sınırıdır, orta meridyen değildir. Türkiye 35, 36, 37 ve 38. dilimlere yayılır.",
+     "l": 3,
+     "k": "UTM (Universal Transverse Mercator) dilimleri"
+    },
+    {
+     "q": "Uydu görüntüleri ve sayısal yükseklik modelleri gibi yüzeyi eşit boyutlu hücrelerden oluşan bir ızgara ile temsil eden CBS veri modeli aşağıdakilerden hangisidir?",
+     "o": [
+      "Raster veri modeli",
+      "Vektör veri modeli",
+      "Öznitelik tablosu",
+      "Topolojik ağ modeli",
+      "Metaveri"
+     ],
+     "a": 0,
+     "e": "Raster modelde yüzey satır ve sütunlardan oluşan hücrelere bölünür; her hücre tek bir değer (yansıma, yükselti, arazi sınıfı) taşır. Uydu görüntüsü ve SYM tipik rasterdir. Vektör model nesneleri nokta, çizgi ve alan geometrileriyle koordinat çiftleri üzerinden tanımlar. Öznitelik tablosu geometriye bağlı sözel-sayısal bilgileri, metaveri ise verinin kaynağı ve doğruluğu hakkındaki bilgiyi içerir.",
+     "l": 1,
+     "k": "CBS veri modelleri: raster-vektör"
+    },
+    {
+     "q": "Bir belediye, akarsu yatağının iki yanında 200 m genişliğinde yapılaşma yasağı getirilecek şeridi CBS ile belirlemek istiyor. Bu işlem için kullanılacak temel analiz aşağıdakilerden hangisidir?",
+     "o": [
+      "Tampon (buffer) analizi",
+      "Ağ (network) analizi",
+      "Mekânsal enterpolasyon",
+      "Sayısallaştırma",
+      "Görünürlük (viewshed) analizi"
+     ],
+     "a": 0,
+     "e": "Tampon analizi bir nokta, çizgi ya da alan nesnesinin çevresinde belirli uzaklıkta bölge üretir; akarsu çizgisinin iki yanında 200 m'lik koruma şeridi tipik tampon uygulamasıdır. Ağ analizi yol ağı üzerinde en kısa rota ve hizmet alanı, enterpolasyon ölçüm noktalarından yüzey kestirimi, görünürlük analizi bir noktadan görülebilen alanın belirlenmesi içindir; sayısallaştırma ise analoğu sayısal veriye çevirmektir.",
+     "l": 2,
+     "k": "CBS analizleri: tampon"
+    },
+    {
+     "q": "Düzenli katı atık depolama sahası için eğimi %10'dan az, fay hattı dışında ve yeraltı suyu koruma alanına girmeyen yerleri bulmak isteyen bir uzman, bu katmanları üst üste bindirip ölçütlerin hepsini karşılayan alanları seçiyor. Uzmanın temel olarak kullandığı CBS işlemi hangisidir?",
+     "o": [
+      "Coğrafi kodlama",
+      "Tampon analizi",
+      "Ağ analizi",
+      "Koordinat dönüşümü",
+      "Çakıştırma (overlay) analizi"
+     ],
+     "a": 4,
+     "e": "Farklı temalara ait katmanların aynı koordinat sisteminde üst üste konularak mantıksal (ve-veya) koşullarla yeni bir katman üretilmesi çakıştırmadır; çok ölçütlü yer seçiminin temelidir. Fay hattının çevresinde güvenlik şeridi gerekirse tampon yardımcı olarak kullanılabilir, ancak ölçütleri birleştiren işlem çakıştırmadır. Coğrafi kodlama adresi koordinata çevirir; ağ analizi rota içindir.",
+     "l": 3,
+     "k": "CBS analizleri: çakıştırma, çok ölçütlü yer seçimi"
+    },
+    {
+     "q": "Bulut örtüsünü geçebilen ve gece de görüntü alabilen, kendi sinyalini gönderip yüzeyden dönen yansımayı kaydeden algılayıcı türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Görünür ışık bantlarında çalışan pasif optik algılayıcılar",
+      "Pankromatik kameralar",
+      "Hava fotoğrafı çeken analog kameralar",
+      "Mikrodalga radar (SAR) gibi aktif algılayıcılar",
+      "Yakın kızılötesi bantta çalışan pasif algılayıcılar"
+     ],
+     "a": 3,
+     "e": "Aktif algılayıcılar enerji kaynağını kendisi taşır; radar mikrodalga sinyali gönderir ve uzun dalga boyu sayesinde buluttan geçer, Güneş ışığına ihtiyaç duymadığı için gece de çalışır. LiDAR da aktiftir ama lazer kullandığından buluttan geçemez. Optik, pankromatik ve yakın kızılötesi algılayıcılar Güneş'ten yansıyan enerjiyi kaydeden pasif sistemlerdir; bulut ve karanlık onları sınırlar.",
+     "l": 1,
+     "k": "Uzaktan algılama: aktif-pasif algılayıcı"
+    },
+    {
+     "q": "Bir tarla pikselinde yakın kızılötesi (NIR) yansıtma 0,50, kırmızı bant yansıtma 0,10 ölçülmüştür. Bu pikselin normalleştirilmiş fark bitki indeksi (NDVI) yaklaşık kaçtır?",
+     "o": [
+      "−0,67",
+      "0,40",
+      "0,67",
+      "0,83",
+      "5,00"
+     ],
+     "a": 2,
+     "e": "NDVI = (NIR − Kırmızı)/(NIR + Kırmızı) = (0,50 − 0,10)/(0,50 + 0,10) = 0,40/0,60 ≈ 0,67 (cevap 0,67). Sağlıklı yeşil bitki klorofil nedeniyle kırmızıyı soğurup yakın kızılötesini güçlü yansıttığından NDVI yüksek pozitiftir. 5,00 basit oran (NIR/Kırmızı), 0,40 yalnız pay, −0,67 ise farkı ters almaktır. NDVI −1 ile +1 arasında değişir; su yüzeyleri negatif değer verir.",
+     "l": 2,
+     "k": "NDVI; bitkinin spektral yansıtma özelliği"
+    },
+    {
+     "q": "Bir uydu sistemiyle ilgili,\nI. Aynı yeri beş günde bir yeniden görüntülemesi zamansal çözünürlüğünü,\nII. Piksel boyutunun 10 m olması mekânsal çözünürlüğünü,\nIII. Elektromanyetik spektrumda 13 ayrı bantta kayıt yapması radyometrik çözünürlüğünü\nifade eder.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Zamansal çözünürlük aynı alanın hangi sıklıkla yeniden görüntülendiği, mekânsal çözünürlük bir pikselin yerde karşılık geldiği alan büyüklüğüdür; I ve II doğrudur. Bant sayısı ve bant genişlikleri spektral çözünürlüğü verir; radyometrik çözünürlük ise algılayıcının ayırt edebildiği parlaklık düzeyi sayısıdır (ör. 8 bit = 256 düzey). Bu yüzden III yanlıştır.",
+     "l": 3,
+     "k": "Uzaktan algılamada çözünürlük türleri"
+    },
+    {
+     "q": "GNSS (ör. GPS) alıcısının yeryüzündeki üç boyutlu konumunu ve saat hatasını birlikte çözebilmesi için aynı anda sinyal alması gereken en az uydu sayısı kaçtır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "24"
+     ],
+     "a": 2,
+     "e": "Alıcı her uyduya olan uzaklığı sinyalin yolculuk süresinden hesaplar. Bilinmeyenler enlem, boylam, yükselti ve alıcının ucuz saatindeki zaman hatasıdır; dört bilinmeyen için en az dört uydu ölçümü gerekir (cevap 4). Üç uydu ancak saat hatası bilinseydi yeterdi. 24, sistemin temel takımyıldızındaki uydu sayısıyla karıştırılan değerdir.",
+     "l": 1,
+     "k": "GNSS konum belirleme; trilaterasyon"
+    },
+    {
+     "q": "Yakın kızılötesi bantta alınmış siyah-beyaz bir uydu görüntüsünde aşağıdaki yüzeylerden hangisi en koyu (yansıtması en düşük) görünür?",
+     "o": [
+      "Yaprakları gelişmiş sağlıklı bir orman",
+      "Taze kar örtüsü",
+      "Sulanan mısır tarlası",
+      "Kuru açık renkli kumul alanı",
+      "Derin ve berrak bir göl yüzeyi"
+     ],
+     "a": 4,
+     "e": "Su, yakın kızılötesi enerjiyi büyük ölçüde soğurduğundan bu bantta neredeyse siyah görünür; bu özellik kıyı çizgisi ve su yüzeylerinin ayrılmasında kullanılır. Sağlıklı bitki örtüsü yaprak hücre yapısı nedeniyle yakın kızılötesini güçlü yansıtır ve parlak görünür. Kar ve açık renkli kum da bu bantta yüksek yansıtma verir. Yüzeylerin dalga boyuna göre yansıtma eğrisine spektral imza denir.",
+     "l": 3,
+     "k": "Spektral imza"
+    },
+    {
+     "q": "Nüfus yoğunluğunun il sınırları içinde, değer sınıflarına göre açıktan koyuya renk tonlarıyla gösterildiği tematik harita türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Koroplet harita",
+      "İzoplet harita",
+      "Nokta yoğunluk haritası",
+      "Akış haritası",
+      "Topografik harita"
+     ],
+     "a": 0,
+     "e": "Koroplet haritada idari birimler gibi önceden belirlenmiş alanlar, oran ya da yoğunluk verisinin sınıflarına göre renk tonlarıyla boyanır; sınırlar idari sınırlardır. İzoplet harita eş değer noktalarını birleştiren eğrilerle (izoterm, izobar) sürekli dağılış gösterir. Nokta yoğunluk haritası her noktaya belirli bir miktar yükler, akış haritası hareketi okların kalınlığıyla gösterir; topografik harita ise genel amaçlıdır.",
+     "l": 1,
+     "k": "Tematik kartografya: harita türleri"
+    },
+    {
+     "q": "“Ankara 39°55' kuzey enlemi ile 32°50' doğu boylamı yakınındadır.” ifadesi aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Mutlak (matematik) konum",
+      "Göreli (özel) konum",
+      "Jeopolitik konum",
+      "Ulaşım konumu",
+      "Yöresel konum"
+     ],
+     "a": 0,
+     "e": "Bir yerin enlem ve boylam değerleriyle, yani koordinat sistemi üzerinde kesin olarak belirtilmesi mutlak (matematik) konumdur. Göreli konum bir yerin başka yerlere, denizlere, yollara ya da kaynaklara göre durumunu anlatır; Ankara'nın İç Anadolu'nun ortasında, kara ve demir yollarının düğüm noktasında olduğunu söylemek göreli konuma örnektir. Jeopolitik konum siyasi-stratejik önemi anlatır.",
+     "l": 1,
+     "k": "Mutlak ve göreli konum"
+    },
+    {
+     "q": "Bir sosyal bilgiler öğretmeni harita becerisini geliştirmek için önce sınıfın kuşbakışı planını, ardından okul bahçesinin krokisini, daha sonra mahalle haritasını çizdiriyor. Öğretmenin bu sıralamada izlediği ilke aşağıdakilerden hangisidir?",
+     "o": [
+      "Bilinmeyenden bilinene ilerleme",
+      "Uzaktan yakına (küresel ölçekten yerel ölçeğe) ilerleme",
+      "Tümevarımdan tümdengelime geçiş",
+      "Yakından uzağa ve somuttan soyuta ilerleme",
+      "Ezberden anlamaya geçiş"
+     ],
+     "a": 3,
+     "e": "Öğrenci önce doğrudan deneyimlediği küçük ve tanıdık mekânı kuşbakışı temsil eder, sonra daha geniş ve doğrudan göremediği mekâna geçer; bu, genişleyen çevreler yaklaşımına dayanan yakından uzağa ve somuttan soyuta ilkesidir. Harita okuryazarlığında kuşbakışı görünüm, ölçek ve sembol kavramları bu sırayla kazandırılır. Bilinmeyenden bilinene ve uzaktan yakına sıralamalar bu etkinliğin tersidir.",
+     "l": 1,
+     "k": "Alan eğitimi: harita okuryazarlığı, genişleyen çevreler"
+    },
+    {
+     "q": "Bir coğrafya öğretmeni, öğrencilerin izohipsli haritada dağın biçimini zihinde canlandıramadığını görünce kilden bir dağ maketi yaptırıp maketi eşit yüksekliklerde yatay iplerle çevreletiyor, sonra ipleri kâğıda kuşbakışı aktartıyor. Bu etkinlik en çok hangi güçlüğü gidermeye yöneliktir?",
+     "o": [
+      "Üç boyutlu yer şeklinin iki boyutlu sembollerle temsil edilmesini kavrama güçlüğü",
+      "Kesir ölçeği çizgi ölçeğe dönüştürme güçlüğü",
+      "Yerel saat hesaplarında yön belirleme güçlüğü",
+      "Projeksiyonların bozulma türlerini ayırt etme güçlüğü",
+      "Tematik haritalarda renk lejantını okuma güçlüğü"
+     ],
+     "a": 0,
+     "e": "İzohips, gerçekte üç boyutlu olan bir yüzeyin eşit yükseltilerden geçen yatay kesitlerinin kuşbakışı izdüşümüdür. Maket üzerinde ipleri gören öğrenci, sık iplerin dik yamaçta, seyrek iplerin hafif eğimde toplandığını somut olarak görür ve mekânsal düşünme becerisi gelişir. Ölçek dönüşümü, saat hesabı ve projeksiyon bozulması bu etkinliğin hedefi değildir.",
+     "l": 3,
+     "k": "Alan eğitimi: mekânsal düşünme, somut model kullanımı"
+    },
+    {
+     "q": "Kutup Yıldızı'nın ufuk düzleminden 41° yükseklikte görüldüğü bir yerde 21 Mart günü öğle güneş yükseltisi kaç derecedir?",
+     "o": [
+      "25°33'",
+      "41°00'",
+      "49°00'",
+      "64°27'",
+      "90°00'"
+     ],
+     "a": 2,
+     "e": "Kutup Yıldızı'nın ufuktan yüksekliği gözlem yerinin enlemine eşittir; yer 41° K'dedir. 21 Mart'ta ışınlar Ekvator'a dik geldiğinden h = 90° − 41° = 49° (cevap 49°00'). 41° seçeneği Kutup Yıldızı açısını doğrudan yanıt sanmaktır; 64°27' ve 25°33' ise sırasıyla 21 Haziran ve 21 Aralık hesabına girilmesidir. Ekinokslarda öğle güneş yükseltisi doğrudan 90 eksi enlemdir.",
+     "l": 2,
+     "k": "Kutup Yıldızı yüksekliği = enlem; ekinoks"
+    },
+    {
+     "q": "Aynı gün A kentinde gündüz 15 saat, B kentinde 9 saat sürmüştür. Bu bilgiye göre aşağıdakilerden hangisi kesinlikle söylenebilir?",
+     "o": [
+      "A ve B farklı yarım kürelerdedir.",
+      "A, B'den daha doğudadır.",
+      "A Ekvator'a B'den daha yakındır.",
+      "O gün ekinoks günüdür.",
+      "Her iki kent de kutup daireleri içindedir."
+     ],
+     "a": 0,
+     "e": "Ekinokslar dışında bir yarım kürede gündüzler 12 saatten uzunken diğerinde kısadır; gündüzün birinde 12 saatten uzun, ötekinde kısa olması kentlerin farklı yarım kürelerde olduğunu gösterir. Ekinoksta her yerde gündüz 12 saat olurdu. Gün uzunluğu boylama değil enleme bağlıdır. 15 ve 9 saatlik değerler 12'den eşit uzaklıkta olduğu için kentlerin enlemleri yaklaşık eşit olabilir; Ekvator'a yakınlık söylenemez.",
+     "l": 3,
+     "k": "Gün uzunluğu ve yarım küreler"
+    }
+   ]
+  },
+  {
+   "id": "ocog_klimatoloji",
+   "title": "Klimatoloji",
+   "minutes": 14,
+   "kaynak": "ÖSYM ÖABT Coğrafya Öğretmenliği alan bilgisi kapsamı (fiziki coğrafya: klimatoloji); lisans klimatoloji ders kitapları; Köppen iklim sınıflaması; IPCC AR6 (2021) ve Paris Anlaşması (2015)",
+   "summary": [
+    [
+     "Atmosferin yapısı",
+     "Kuru hava hacimce yaklaşık %78 azot, %21 oksijen, %0,9 argondan oluşur; karbondioksit ve su buharı az ama iklim açısından çok etkilidir. Troposfer (Ekvator'da 16–18 km, kutuplarda yaklaşık 8 km) hava olaylarının katmanıdır; stratosferde ozon morötesi ışınımı soğurduğu için sıcaklık yükseltiyle artar; mezosfer en soğuk katmandır."
+    ],
+    [
+     "Işınım dengesi",
+     "Güneş kısa dalga, Dünya uzun dalga (kızılötesi) ışıma yapar (Wien yasası). Sera gazları kısa dalgayı geçirir, uzun dalgayı soğurup geri yayar. Albedo yüzeyin yansıttığı oranıdır; taze kar en yüksek, okyanus düşük albedoludur."
+    ],
+    [
+     "Sıcaklık",
+     "Sıcaklığı enlem, yükselti, kara-deniz dağılışı, okyanus akıntıları, bakı ve bulutluluk belirler. Troposferde normal dikey gradyan yaklaşık 0,65 °C/100 m'dir. Sıcaklık terselmesi (inversiyon) sakin, açık kış gecelerinde çanak alanlarda soğuk havanın birikmesiyle oluşur."
+    ],
+    [
+     "Adyabatik süreçler",
+     "Yükselen hava genleşerek soğur: doymamış hava yaklaşık 1 °C/100 m (kuru adyabatik), doymuş hava gizli ısı açığa çıktığı için yaklaşık 0,5 °C/100 m (nemli adyabatik) soğur. Rüzgâraltı yamaçta inen hava kuru adyabatik ısınır; fön etkisi bundandır."
+    ],
+    [
+     "Basınç ve rüzgâr",
+     "Basınç termik (ısınma-soğuma) ya da dinamik (hava yığılması-ayrılması) kökenlidir. Ekvator termik alçak, 30° dinamik yüksek, 60° dinamik alçak, kutuplar termik yüksek basınç kuşaklarıdır. Rüzgâr basınç gradyanı yönünde doğar; Coriolis Kuzey Yarım Küre'de sağa saptırır, sürtünmesiz üst seviyede geostrofik rüzgâr izobarlara paralel eser."
+    ],
+    [
+     "Nem, bulut ve yağış",
+     "Bağıl nem = mutlak nem / maksimum nem × 100; sıcaklık düştükçe artar, çiy noktasında %100 olur. Yoğuşma çekirdekleri üzerinde bulut oluşur. Yağış oluşumuna göre konveksiyonel, orografik ve cephesel olarak ayrılır; rüzgâraltı yamaçta yağmur gölgesi oluşur."
+    ],
+    [
+     "Hava kütleleri ve cepheler",
+     "Hava kütleleri kaynak alanına göre adlandırılır: cP soğuk-kuru, mP serin-nemli, cT sıcak-kuru, mT sıcak-nemli. Soğuk cephe dik eğimli, hızlı, sağanaklı; sıcak cephe az eğimli, geniş alanda sürekli yağışlıdır. Orta enlem siklonları kutup cephesinde gelişir ve oklüzyonla sönümlenir."
+    ],
+    [
+     "Tropikal siklonlar ve muson",
+     "Tropikal siklonlar en az 26 °C dolayında sıcak deniz yüzeyi, yeterli Coriolis (Ekvator'dan en az 5° uzak) ve zayıf rüzgâr kesmesi ister. Muson, kara ile okyanus arasındaki mevsimlik basınç farkı ve ITCZ'nin kaymasıyla yön değiştiren rüzgâr sistemidir."
+    ],
+    [
+     "Köppen sınıflaması",
+     "A (en soğuk ay ≥ 18 °C), B (kurak; yağış eşiği sıcaklığa bağlı), C (en soğuk ay 18 °C ile −3 °C arası), D (en soğuk ay < −3 °C, en sıcak > 10 °C), E (en sıcak ay < 10 °C). İkinci harf yağış rejimini (f, s, w, m), üçüncü harf yaz sıcaklığını (a, b, c, d) verir; Csa Akdeniz, Cfb okyanusal iklimdir."
+    ],
+    [
+     "İklim değişikliği",
+     "IPCC AR6'ya göre insan etkisinin atmosferi, okyanusu ve karaları ısıttığı tartışmasızdır; 2011–2020 küresel yüzey sıcaklığı 1850–1900'e göre yaklaşık 1,1 °C yüksektir. Doğal etkenler arasında Milankoviç döngüleri, volkanizma ve ENSO; insan kaynaklı etkenler arasında fosil yakıt ve arazi kullanımı değişimi vardır. Paris Anlaşması (2015) ısınmayı 2 °C'nin oldukça altında tutmayı ve 1,5 °C için çaba göstermeyi hedefler."
+    ]
+   ],
+   "mustKnow": [
+    "Troposfer: hava olayları, sıcaklık yükseltiyle azalır; stratosfer: ozon, sıcaklık artar.",
+    "Normal dikey gradyan ≈ 0,65 °C/100 m; kuru adyabatik ≈ 1 °C/100 m; nemli adyabatik ≈ 0,5 °C/100 m.",
+    "Yoğuşma seviyesi ≈ 125 × (sıcaklık − çiy noktası) metre.",
+    "Bağıl nem = mutlak nem / maksimum nem × 100; sıcaklık düşerse artar.",
+    "Basınç kuşakları: 0° termik alçak, 30° dinamik yüksek, 60° dinamik alçak, 90° termik yüksek.",
+    "Coriolis: Kuzey Yarım Küre'de sağa; siklon KYK'de saat yönünün tersine ve içe doğru döner.",
+    "Soğuk cephe: dik, hızlı, cumulonimbus, sağanak; sıcak cephe: eğimli, nimbostratus, sürekli yağış.",
+    "Köppen A ≥ 18 °C; C 18 ile −3 °C; D < −3 °C; E en sıcak ay < 10 °C; Csa = kurak, sıcak yaz.",
+    "Erinç Im = P / Tom; De Martonne I = P / (T + 10).",
+    "Wien: λmax = 2898 / T (µm); Güneş ≈ 0,5 µm, Dünya ≈ 10 µm.",
+    "El Niño: doğu Pasifik ısınır, Peru kıyısında soğuk su yükselimi zayıflar; Avustralya-Endonezya kuraklaşır.",
+    "Paris Anlaşması: 2 °C'nin oldukça altı, 1,5 °C için çaba; IPCC AR6: ≈ 1,1 °C ısınma (2011–2020)."
+   ],
+   "haps": [
+    {
+     "f": "Fön rüzgârı neden sıcak ve kurudur?",
+     "b": "Rüzgâr alan yamaçta nemli adyabatik (≈0,5 °C/100 m) soğuyup nemini bırakan hava, rüzgâraltında kuru adyabatik (≈1 °C/100 m) ısınarak iner.",
+     "hot": true
+    },
+    {
+     "f": "Köppen ana grupları için sıcaklık eşikleri?",
+     "b": "A: en soğuk ay ≥ 18 °C; C: −3 ile 18 °C; D: < −3 °C (en sıcak > 10 °C); E: en sıcak ay < 10 °C; B kuraklıkla tanımlanır.",
+     "hot": true
+    },
+    {
+     "f": "30° enlemlerindeki yüksek basıncın kökeni?",
+     "b": "Dinamik: Hadley hücresinde üst troposferden alçalan havanın yığılması. Çöllerin çoğu bu kuşaktadır."
+    },
+    {
+     "f": "Soğuk cephe geçince hava nasıl değişir?",
+     "b": "Sıcaklık düşer, basınç yükselir, rüzgâr yön değiştirir, sağanaktan sonra hava açar."
+    },
+    {
+     "f": "Ekvator'da neden tropikal siklon oluşmaz?",
+     "b": "Coriolis etkisi çok zayıf olduğu için dönen sistem kurulamaz."
+    },
+    {
+     "f": "Sıcaklık terselmesi (inversiyon) ne zaman oluşur?",
+     "b": "Rüzgârsız, açık ve uzun kış gecelerinde çanak alanlarda; hava kirliliğini artırır."
+    },
+    {
+     "f": "Erinç yağış etkinlik indisi?",
+     "b": "Im = yıllık yağış (mm) / yıllık ortalama maksimum sıcaklık (°C)."
+    },
+    {
+     "f": "Buz-albedo geri beslemesi?",
+     "b": "Isınma → kar-buz erir → albedo düşer → daha fazla ışınım soğurulur → ısınma artar (pozitif geri besleme)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bulut, yağış ve fırtına gibi hava olaylarının neredeyse tamamının gerçekleştiği, su buharının büyük bölümünü içeren atmosfer katmanı aşağıdakilerden hangisidir?",
+     "o": [
+      "Stratosfer",
+      "Mezosfer",
+      "Termosfer",
+      "Troposfer",
+      "Ekzosfer"
+     ],
+     "a": 3,
+     "e": "Troposfer atmosfer kütlesinin büyük bölümünü ve su buharının neredeyse tamamını içerir; yükseldikçe sıcaklığın azalması dikey hava hareketlerini mümkün kıldığı için bulut ve yağış burada oluşur. Stratosferde sıcaklık yükseltiyle arttığından hava kararlıdır ve ozon tabakası burada bulunur. Mezosfer en soğuk katmandır; termosfer ve ekzosferde hava çok seyrektir, kutup ışıkları termosferde görülür.",
+     "l": 1,
+     "k": "Atmosfer katmanları"
+    },
+    {
+     "q": "Stratosferde sıcaklığın yükseltiyle birlikte artmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Yer yüzeyinin yaydığı uzun dalgalı ışımanın bu katmanda toplanması",
+      "Su buharının yoğuşarak gizli ısı açığa çıkarması",
+      "Yükselen havanın sıkışarak ısınması",
+      "Karbondioksitin bu katmanda en yüksek yoğunluğa ulaşması",
+      "Ozonun Güneş'ten gelen morötesi ışınımı soğurması"
+     ],
+     "a": 4,
+     "e": "Stratosferdeki ozon tabakası Güneş'in morötesi ışınımını soğurur ve bu enerji katmanı yukarıdan ısıtır; bu nedenle sıcaklık yükseltiyle artar ve sıcaklık terselmesi dikey karışımı engeller. Yer ışıması ve gizli ısı troposferi ısıtır. Yükselen hava sıkışmaz, genleşir; CO₂ ise atmosferde iyi karışmış bir gazdır ve bu katmanda yığılmaz.",
+     "l": 2,
+     "k": "Stratosfer; ozonun UV soğurması"
+    },
+    {
+     "q": "Troposferin kalınlığının Ekvator'da yaklaşık 16–18 km, kutuplarda ise yaklaşık 8 km olmasının başlıca nedeni hangisidir?",
+     "o": [
+      "Ekvator'da yer çekiminin kutuplardan fazla olması",
+      "Kutuplarda ozon miktarının çok yüksek olması",
+      "Ekvator'da hava basıncının kutuplardan yüksek olması",
+      "Kutuplarda Coriolis etkisinin bulunmaması",
+      "Ekvator'daki güçlü ısınmanın havayı genleştirip yükselici hareketleri yüksek seviyelere taşıması"
+     ],
+     "a": 4,
+     "e": "Isınan hava genleşir ve güçlü konveksiyonla yükselir; Ekvator kuşağında bu hareketler troposfer üst sınırını yukarı iter. Soğuk kutup havası ise yoğun ve sıkışıktır, troposfer incedir. Dünya'nın dönüşünün merkezkaç etkisi de katkı yapar. Yer çekimi Ekvator'da kutuplardan azdır; Coriolis kutuplarda en büyüktür; ozon miktarı bu farkı açıklamaz.",
+     "l": 2,
+     "k": "Troposferin kalınlığı; konveksiyon"
+    },
+    {
+     "q": "Deniz kıyısında hava sıcaklığının 22 °C olduğu bir anda, normal dikey sıcaklık azalışı (0,65 °C/100 m) geçerliyse 2400 m yükseltideki bir doruktaki sıcaklık kaç °C olur?",
+     "o": [
+      "0,4",
+      "6,4",
+      "9,4",
+      "12,0",
+      "15,6"
+     ],
+     "a": 1,
+     "e": "Yükselti farkı 2400 m'dir; 24 × 0,65 = 15,6 °C azalma olur. 22 − 15,6 = 6,4 °C (cevap 6,4). 15,6 seçeneği yalnız azalma miktarıdır; 0,4 ise kuru adyabatik oranla (1 °C/100 m) hesaplanan değerdir ve durgun atmosferin ortalama gradyanı ile yükselen hava parselinin soğumasını karıştırmaktan doğar.",
+     "l": 1,
+     "k": "Normal dikey sıcaklık gradyanı"
+    },
+    {
+     "q": "Deniz seviyesinde sıcaklığı 24 °C olan nemli hava, 3000 m yükseltideki bir dağ sırtını aşmaktadır. Yoğuşma 1000 m'de başlıyor ve yağış rüzgâr alan yamaçta bırakılıyorsa hava rüzgâraltı yamaçta deniz seviyesine indiğinde sıcaklığı kaç °C olur? (Kuru adyabatik 1 °C/100 m, nemli adyabatik 0,5 °C/100 m)",
+     "o": [
+      "4",
+      "14",
+      "24",
+      "29",
+      "34"
+     ],
+     "a": 4,
+     "e": "0–1000 m: kuru adyabatik, 24 − 10 = 14 °C. 1000–3000 m: nemli adyabatik, 14 − 10 = 4 °C. İnişte hava kurudur ve 3000 m boyunca kuru adyabatik ısınır: 4 + 30 = 34 °C (cevap 34). Başlangıçtan 10 °C daha sıcak inen bu hava fön rüzgârıdır. 24 seçeneği iniş ve çıkışın simetrik olduğunu sanmaktır.",
+     "l": 3,
+     "k": "Adyabatik süreçler; fön"
+    },
+    {
+     "q": "Yerde sıcaklığı 28 °C, çiy noktası 16 °C olan bir hava parseli konveksiyonla yükseliyor. Her 1 °C fark için yaklaşık 125 m kabul edilirse kümülüs bulutlarının taban yüksekliği yaklaşık kaç metredir?",
+     "o": [
+      "750",
+      "1200",
+      "1500",
+      "2000",
+      "3500"
+     ],
+     "a": 2,
+     "e": "Yükselen doymamış parsel yaklaşık 1 °C/100 m soğurken çiy noktası çok daha yavaş (yaklaşık 0,2 °C/100 m) azalır; ikisi her 100 m'de yaklaşık 0,8 °C yakınlaşır. Bu yüzden yoğuşma seviyesi ≈ 125 × (T − Td) = 125 × 12 = 1500 m'dir (cevap 1500). 1200 m, yakınlaşmayı 1 °C/100 m sanmaktan doğar. Kuru günlerde fark büyük olduğundan bulut tabanı yükselir.",
+     "l": 2,
+     "k": "Yükselim yoğuşma seviyesi; çiy noktası"
+    },
+    {
+     "q": "Bir hava kütlesinin bulunduğu sıcaklıkta taşıyabileceği en fazla su buharı 16 g/m³, içerdiği su buharı ise 12 g/m³ ise bağıl nem yüzde kaçtır?",
+     "o": [
+      "%4",
+      "%25",
+      "%75",
+      "%125",
+      "%133"
+     ],
+     "a": 2,
+     "e": "Bağıl nem = mutlak nem / maksimum nem × 100 = 12 / 16 × 100 = %75 (cevap %75). %133 oranı ters kurmaktır; bağıl nem %100'ü (doyma) geçemez. %25 doymaya kalan açığın oranıdır, %4 ise yalnız g/m³ farkıdır. Mutlak nem değişmeden hava soğursa maksimum nem azalır ve bağıl nem artar.",
+     "l": 1,
+     "k": "Bağıl nem"
+    },
+    {
+     "q": "20 °C sıcaklıkta bağıl nemi %50 olan hava, su buharı miktarı değişmeden 10 °C'ye soğuyor. 20 °C'de maksimum nem 17,3 g/m³, 10 °C'de 9,4 g/m³ ise havanın yeni bağıl nemi yaklaşık yüzde kaçtır?",
+     "o": [
+      "%46",
+      "%54",
+      "%75",
+      "%92",
+      "%100"
+     ],
+     "a": 3,
+     "e": "Mutlak nem: 17,3 × 0,50 = 8,65 g/m³. Soğumadan sonra bu değer değişmez, maksimum nem 9,4 g/m³'e iner: 8,65 / 9,4 × 100 ≈ %92 (cevap %92). Hava henüz doymamıştır; çiy noktası 10 °C'nin biraz altındadır. %54 oranı maksimum nemleri ters oranlamak, %100 ise her soğumada doyma olacağını sanmaktır.",
+     "l": 3,
+     "k": "Sıcaklık-bağıl nem ilişkisi"
+    },
+    {
+     "q": "Bir istasyonda gün içinde hava sıcaklığı ile çiy noktası sıcaklığı arasındaki farkın giderek azaldığı gözlenmiştir. Bu durum aşağıdakilerden hangisine işaret eder?",
+     "o": [
+      "Bağıl nemin arttığına ve yoğuşma olasılığının yükseldiğine",
+      "Havanın daha kuru hale geldiğine",
+      "Mutlak nemin kesinlikle azaldığına",
+      "Atmosferin kararsızlaştığına ve havanın ısındığına",
+      "Yüksek basınç merkezinin güçlendiğine"
+     ],
+     "a": 0,
+     "e": "Çiy noktası, havanın içindeki su buharıyla doyduğu sıcaklıktır. Hava sıcaklığı çiy noktasına yaklaştıkça bağıl nem %100'e yaklaşır; fark sıfırlanınca sis, çiy ya da bulut oluşur. Fark azalması havanın kuruduğunu değil nemlendiğini gösterir. Mutlak nem artarak da sıcaklık düşerek de fark azalabileceğinden mutlak nemin azaldığı kesin değildir; basınç hakkında bilgi vermez.",
+     "l": 2,
+     "k": "Çiy noktası"
+    },
+    {
+     "q": "Sıcaklık terselmesinin (inversiyon) oluşması ve şehirlerde hava kirliliğinin artması için en uygun koşullar aşağıdakilerin hangisinde birlikte verilmiştir?",
+     "o": [
+      "Rüzgârlı ve bulutlu yaz günleri ile açık kıyı ovası",
+      "Rüzgârsız, bulutsuz ve uzun kış geceleri ile çanak biçimli havza",
+      "Sağanak yağışlı ilkbahar öğleden sonraları ile yüksek plato",
+      "Güçlü cephe geçişleri ile dar boğaz",
+      "Sıcak ve nemli yaz geceleri ile denize açık körfez"
+     ],
+     "a": 1,
+     "e": "Bulutsuz gecelerde yer hızla ışıma yapıp soğur; rüzgâr olmadığı için soğuk ve yoğun hava yamaçlardan inip çanak alanların tabanında birikir ve üstte daha sıcak bir katman oluşur. Bu kararlı tabaka dikey karışımı engellediğinden baca ve egzoz gazları yere yakın kalır. Rüzgâr, bulut, sağanak ve cephe geçişleri karışımı artırarak terselmeyi bozar.",
+     "l": 1,
+     "k": "Sıcaklık terselmesi"
+    },
+    {
+     "q": "Yaklaşık 30° kuzey ve güney enlemleri boyunca uzanan yüksek basınç kuşağının oluşumu aşağıdakilerden hangisiyle açıklanır?",
+     "o": [
+      "Bu enlemlerde yerin çok soğuk olmasından kaynaklanan termik etki",
+      "Okyanus yüzeyinden yoğun buharlaşma",
+      "Kutup cephesinde soğuk ve sıcak hava kütlelerinin karşılaşması",
+      "Dağ sıralarının havayı yükseltmesi",
+      "Hadley hücresinde üst troposferden alçalan havanın yığılmasıyla oluşan dinamik etki"
+     ],
+     "a": 4,
+     "e": "Ekvator'da ısınıp yükselen hava üst troposferde kutuplara doğru akar, Coriolis etkisiyle saparak 30° çevresinde yığılır ve alçalır; alçalan hava ısınıp kurur. Bu yüksek basınç dinamik kökenlidir ve Sahra, Arabistan, Avustralya çöllerinin oluşumunda belirleyicidir. Kutuplardaki yüksek basınç termik, 60°'deki alçak basınç dinamiktir; kutup cephesi orta enlemlere aittir.",
+     "l": 3,
+     "k": "Küresel basınç kuşakları; Hadley hücresi"
+    },
+    {
+     "q": "Küresel rüzgâr sistemiyle ilgili,\nI. Alizeler subtropikal yüksek basınç kuşağından Ekvator'a doğru eser.\nII. Batı rüzgârları subtropikal yüksek basınçtan 60° alçak basınç kuşağına doğru eser.\nIII. Kuzey Yarım Küre'de kutup rüzgârları kuzeybatıdan eser.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Alizeler 30° yüksek basınçtan Ekvator alçak basıncına eser ve Coriolis nedeniyle Kuzey Yarım Küre'de kuzeydoğudan, Güney Yarım Küre'de güneydoğudan gelir; I doğrudur. Batı rüzgârları 30°'den 60°'ye eserken sağa saparak güneybatılı olur; II doğrudur. Kutup rüzgârları kutup yüksek basıncından 60°'ye eserken sağa sapar ve kuzeydoğudan eser; III yanlıştır.",
+     "l": 2,
+     "k": "Genel atmosfer dolaşımı"
+    },
+    {
+     "q": "Kuzey Yarım Küre'de yer yüzeyine yakın bir alçak basınç merkezinde (siklon) rüzgârların hareketi için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Saat yönünde dönerek merkezden dışarı doğru eser.",
+      "Saat yönünde dönerek merkeze doğru eser ve alçalır.",
+      "İzobarlara dik olarak dışarı doğru eser.",
+      "Saat yönünün tersine dönerek merkeze doğru eser ve merkezde yükselir.",
+      "Saat yönünün tersine dönerek merkezden dışa doğru eser ve alçalır."
+     ],
+     "a": 3,
+     "e": "Hava basınç gradyanı nedeniyle alçak basınç merkezine yönelir; Coriolis Kuzey Yarım Küre'de sağa saptırdığı için akış saat yönünün tersine döner, yüzey sürtünmesi de izobarları eğik keserek içe akışı sağlar. Merkezde toplanan hava yükselir, soğur ve bulut-yağış oluşur. Saat yönünde dışa akış Kuzey Yarım Küre antisiklonunun özelliğidir; Güney Yarım Küre'de yönler terstir.",
+     "l": 1,
+     "k": "Siklon-antisiklon; Coriolis etkisi"
+    },
+    {
+     "q": "Yer yüzeyinden yaklaşık 1 km'den yüksek, sürtünmenin ihmal edilebildiği seviyelerde rüzgârın izobarlara paralel esmesi aşağıdaki kuvvetlerden hangilerinin dengelenmesiyle açıklanır?",
+     "o": [
+      "Yer çekimi ile sürtünme kuvveti",
+      "Basınç gradyan kuvveti ile Coriolis kuvveti",
+      "Coriolis kuvveti ile sürtünme kuvveti",
+      "Basınç gradyan kuvveti ile sürtünme kuvveti",
+      "Merkezkaç kuvveti ile yer çekimi"
+     ],
+     "a": 1,
+     "e": "Basınç gradyan kuvveti havayı yüksek basınçtan alçak basınca iter; hava hızlandıkça Coriolis kuvveti de büyür ve hava sapar. İki kuvvet eşit ve zıt olduğunda rüzgâr izobarlara paralel eser; buna geostrofik rüzgâr denir. Yüzeye yakın sürtünme hızı ve Coriolis'i azalttığından rüzgâr izobarları alçak basınca doğru eğik keser. Yer çekimi yatay dengede rol oynamaz.",
+     "l": 3,
+     "k": "Geostrofik rüzgâr"
+    },
+    {
+     "q": "Açık ve sakin bir yaz günü öğleden sonra bir kıyı kentinde rüzgârın denizden karaya doğru estiği gözleniyor. Bunun nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Denizin karadan daha çabuk ısınması",
+      "Karanın denizden daha çabuk ısınarak termik alçak basınç alanı oluşturması",
+      "Gece boyunca karada yüksek basınç oluşması",
+      "Coriolis etkisinin gündüz artması",
+      "Dağlardan inen soğuk havanın denize akması"
+     ],
+     "a": 1,
+     "e": "Karanın özgül ısısı düşük olduğundan gündüz deniz yüzeyinden hızlı ısınır; ısınan hava yükselir ve karada termik alçak basınç oluşur. Deniz üzerindeki görece yüksek basınçtan karaya doğru deniz meltemi eser. Gece kara hızla soğuduğundan durum tersine döner ve kara meltemi oluşur. Dağdan inen soğuk hava gece görülen dağ meltemidir; Coriolis gün içinde değişmez.",
+     "l": 1,
+     "k": "Meltemler; termik basınç"
+    },
+    {
+     "q": "Güney ve Güneydoğu Asya'da yaz aylarında okyanustan karaya doğru esen nemli musonların oluşumunda aşağıdakilerden hangisi etkilidir?",
+     "o": [
+      "Sibirya üzerinde yazın güçlü bir yüksek basınç merkezinin oluşması",
+      "Kutup cephesinin Hint Okyanusu'na inmesi",
+      "Karaların yazın aşırı ısınarak termik alçak basınç alanı haline gelmesi ve tropikal yakınsama kuşağının kuzeye kayması",
+      "Batı rüzgârlarının Ekvator'a kadar sokulması",
+      "Okyanusların yazın karalardan daha fazla ısınması"
+     ],
+     "a": 2,
+     "e": "Yazın Asya kıtası iç kesimleri çok ısınır ve geniş bir termik alçak basınç oluşur; tropikal yakınsama kuşağı da kuzeye kayar. Hint Okyanusu üzerindeki görece yüksek basınçtan karaya nemli hava akar ve dağ yamaçlarında şiddetli yağış bırakır. Sibirya yüksek basıncı kış musonunun kaynağıdır. Okyanuslar karalardan daha yavaş ısınır; kutup cephesi bu enlemlere inmez.",
+     "l": 2,
+     "k": "Muson dolaşımı"
+    },
+    {
+     "q": "Jet akımlarıyla ilgili,\nI. Üst troposferde, tropopoz yakınında batıdan doğuya doğru esen hızlı hava akımlarıdır.\nII. Kutup jetinin dalgalanmaları orta enlem siklonlarının ve antisiklonlarının yolunu etkiler.\nIII. Kutup jeti kışın yaza göre daha güçlüdür ve daha güneyde yer alır.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Jet akımları tropopoz yakınında, büyük sıcaklık farklarının bulunduğu cephe kuşaklarının üzerinde batıdan doğuya esen dar ve hızlı akımlardır; I doğrudur. Kutup jetinin menderesler çizen (Rossby) dalgaları yüzeydeki siklon ve antisiklonları yönlendirir; II doğrudur. Kışın kutup ile Ekvator arasındaki sıcaklık farkı büyüdüğünden jet güçlenir ve daha alçak enlemlere iner; III de doğrudur.",
+     "l": 3,
+     "k": "Jet akımları; Rossby dalgaları"
+    },
+    {
+     "q": "Nemli batı rüzgârlarının etkisindeki bir kıtanın batı kıyısında kuzey-güney uzanışlı yüksek dağlar bulunmaktadır. Dağların batı yamaçlarında yıllık yağış 2000 mm'yi aşarken doğu eteklerinde 300 mm'nin altına düşmektedir. Bu farkı en iyi açıklayan kavramlar hangileridir?",
+     "o": [
+      "Orografik yağış ve yağmur gölgesi",
+      "Konveksiyonel yağış ve sıcaklık terselmesi",
+      "Cephesel yağış ve muson",
+      "Tropikal siklon ve fön",
+      "Konveksiyonel yağış ve deniz meltemi"
+     ],
+     "a": 0,
+     "e": "Nemli hava dağ yamacına çarparak yükselir, adyabatik olarak soğur ve rüzgâr alan yamaçta orografik yağış bırakır. Nemini kaybeden hava rüzgâraltı yamaçta alçalırken ısınır ve kurur; bu kesim yağmur gölgesinde kalır. Kuzey Amerika'nın batı kıyısındaki dağlar ve Patagonya bunun bilinen örnekleridir. Konveksiyonel yağış yerel ısınmaya, cephesel yağış hava kütlelerinin karşılaşmasına bağlıdır.",
+     "l": 1,
+     "k": "Yağış türleri; yağmur gölgesi"
+    },
+    {
+     "q": "Yaz öğleden sonrası birkaç kilometre yüksekliğe uzanan, üst kısmı örs biçiminde yayılan bir bulutla birlikte gök gürültüsü, şimşek ve dolulu sağanak görülmüştür. Bu bulut türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Sirrus",
+      "Kümülonimbus",
+      "Stratus",
+      "Altostratus",
+      "Nimbostratus"
+     ],
+     "a": 1,
+     "e": "Kümülonimbus güçlü dikey hava hareketleriyle troposferin üst sınırına kadar gelişen, tepesi buz kristallerinden oluşan ve örs biçiminde yayılan bulut türüdür; sağanak, dolu, şimşek ve hamle rüzgârları üretir. Sirrus yüksek ve ince buz bulutudur; stratus alçak, katmanlı ve çisentilidir. Nimbostratus sıcak cephede geniş alanda sürekli yağış veren katmanlı buluttur.",
+     "l": 1,
+     "k": "Bulut sınıflaması"
+    },
+    {
+     "q": "Hava kütlesi simgesi ile özelliği eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "cP — soğuk ve kuru, kışın kıta içlerinde oluşur",
+      "mT — sıcak ve nemli, subtropikal okyanuslardan kaynaklanır",
+      "mP — sıcak ve kuru",
+      "cT — sıcak ve kuru, subtropikal çöllerde oluşur",
+      "A — çok soğuk ve kuru, arktik bölgelerden kaynaklanır"
+     ],
+     "a": 2,
+     "e": "Hava kütlesi simgesinde küçük harf kaynak yüzeyini (c: kıtasal, kuru; m: denizel, nemli), büyük harf enlemi (P: kutupsal, T: tropikal, A: arktik) gösterir. mP denizel kutupsal olduğundan serin ve nemlidir; örneğin kuzey okyanuslarından gelen hava kütleleri. Diğer eşleştirmeler doğrudur: cP soğuk-kuru, mT sıcak-nemli, cT sıcak-kuru, A çok soğuk ve kurudur.",
+     "l": 1,
+     "k": "Hava kütlesi sınıflaması (Bergeron)"
+    },
+    {
+     "q": "Bir istasyonda önce güneybatıdan esen ılık rüzgâr, ardından kısa süreli ama şiddetli sağanak, sonra sıcaklığın birkaç saatte 8 °C düşmesi, basıncın yükselmesi ve rüzgârın kuzeybatıya dönmesi gözlenmiştir. Bu değişimler istasyondan hangisinin geçtiğini gösterir?",
+     "o": [
+      "Sıcak cephe",
+      "Durağan cephe",
+      "Subtropikal antisiklon merkezi",
+      "Soğuk cephe",
+      "Deniz meltemi cephesi"
+     ],
+     "a": 3,
+     "e": "Soğuk cephede yoğun soğuk hava sıcak havanın altına sokularak onu hızla yükseltir; dik cephe yüzeyinde kümülonimbus gelişir ve kısa süreli şiddetli sağanak görülür. Cephe geçince sıcaklık düşer, basınç yükselir, rüzgâr Kuzey Yarım Küre'de güneybatıdan kuzeybatıya döner. Sıcak cephede yağış uzun süreli ve hafif, geçişten sonra hava ısınır; durağan cephe ise yer değiştirmez.",
+     "l": 2,
+     "k": "Cepheler; soğuk cephe geçişi"
+    },
+    {
+     "q": "Cephelerle ilgili,\nI. Sıcak cephede yağış soğuk cepheye göre daha geniş bir alanda ve daha uzun süre görülür.\nII. Soğuk cepheler genellikle sıcak cephelerden daha hızlı ilerler.\nIII. Oklüzyon (kapanma) evresinde sıcak hava yerden koparak yükseğe itilir.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Sıcak cephede ılık hava az eğimli bir yüzey boyunca yavaşça yükselir; nimbostratus ve sürekli yağış cephenin önünde yüzlerce kilometreye yayılır, I doğrudur. Yoğun soğuk hava daha hızlı ilerler ve sonunda sıcak cepheyi yakalar; II doğrudur. Bu yakalamada sıcak sektördeki hava tümüyle yerden koparılıp yükseğe itilir, siklon oklüzyonla sönümlenmeye başlar; III de doğrudur.",
+     "l": 3,
+     "k": "Cepheler; oklüzyon"
+    },
+    {
+     "q": "Norveç ekolünün orta enlem siklonu modelinde bir siklonun yaşam evreleri hangi sırayla gerçekleşir?",
+     "o": [
+      "Oklüzyon → kutup cephesinde dalgalanma → sıcak sektör → sönümlenme",
+      "Kutup cephesinde dalgalanma → sıcak sektörün gelişmesi → soğuk cephenin sıcak cepheyi yakalaması (oklüzyon) → sönümlenme",
+      "Sıcak sektörün gelişmesi → sönümlenme → kutup cephesinde dalgalanma → oklüzyon",
+      "Tropikal depresyon → tropikal fırtına → kasırga → sönümlenme",
+      "Sönümlenme → oklüzyon → sıcak sektör → dalgalanma"
+     ],
+     "a": 1,
+     "e": "Bjerknes ve arkadaşlarının modeline göre siklon, kutup cephesi üzerinde küçük bir dalgalanmayla başlar; dalga büyüdükçe sıcak ve soğuk cepheler arasında sıcak sektör belirginleşir. Daha hızlı soğuk cephe sıcak cepheyi yakalayınca oklüzyon oluşur ve enerji kaynağı olan sıcaklık farkı azaldığından siklon söner. Tropikal depresyon-kasırga sırası tropikal siklonlara aittir.",
+     "l": 3,
+     "k": "Orta enlem siklonları; Norveç ekolü (Bjerknes)"
+    },
+    {
+     "q": "Ekvator'un hemen çevresinde (yaklaşık 0°–5° enlemleri arasında) tropikal siklonların oluşmamasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Coriolis etkisinin çok zayıf olması nedeniyle dönen bir sistemin kurulamaması",
+      "Deniz suyu sıcaklığının bu kuşakta çok düşük olması",
+      "Bu kuşakta havanın çok kuru olması",
+      "Bu kuşakta sürekli yüksek basınç bulunması",
+      "Bu kuşakta karaların okyanuslardan geniş olması"
+     ],
+     "a": 0,
+     "e": "Tropikal siklonlar sıcak deniz yüzeyi (yaklaşık 26 °C ve üzeri), nemli hava ve zayıf rüzgâr kesmesinin yanında, havanın merkez çevresinde dönmesini sağlayacak Coriolis etkisine gereksinim duyar. Coriolis Ekvator'da sıfır olduğundan sistem dönüş kazanamaz. Bu kuşakta deniz suyu sıcak, hava nemlidir ve basınç alçaktır; kara oranı da belirleyici değildir.",
+     "l": 2,
+     "k": "Tropikal siklon oluşum koşulları"
+    },
+    {
+     "q": "Bir istasyonda en soğuk ayın ortalama sıcaklığı 25 °C, en sıcak ayınki 28 °C, yıllık yağış 2600 mm'dir ve her ay 60 mm'den fazla yağış düşmektedir. Köppen sınıflamasına göre bu istasyonun iklim tipi hangisidir?",
+     "o": [
+      "Aw (savan iklimi)",
+      "Am (tropikal muson iklimi)",
+      "Cfa (nemli subtropikal iklim)",
+      "BSh (sıcak step iklimi)",
+      "Af (tropikal yağmur ormanı iklimi)"
+     ],
+     "a": 4,
+     "e": "En soğuk ayın 18 °C'nin üzerinde olması A grubunu, her ayın en az 60 mm yağış alması kurak mevsimin bulunmadığını, yani f alt tipini gösterir: Af. Aw belirgin kurak kış mevsimi, Am kısa bir kurak dönemi şiddetli muson yağışlarıyla telafi eden rejim içerir. C grubunda en soğuk ay 18 °C'nin altındadır; B grubu ise yetersiz yağışla tanımlanır.",
+     "l": 1,
+     "k": "Köppen iklim sınıflaması: A grubu"
+    },
+    {
+     "q": "Bir istasyonda en sıcak ay (temmuz) ortalaması 25 °C, en soğuk ay (ocak) ortalaması 9 °C'dir. Yağışın büyük bölümü kışın düşmekte, yazın en kurak ay yağışı en yağışlı kış ayının üçte birinden az ve 40 mm'nin altında kalmaktadır. Köppen'e göre bu istasyonun iklim tipi hangisidir?",
+     "o": [
+      "Csb",
+      "Cfa",
+      "Cwa",
+      "BSk",
+      "Csa"
+     ],
+     "a": 4,
+     "e": "En soğuk ay 18 °C ile −3 °C arasında olduğundan grup C'dir. Kurak mevsimin yaz olması s harfini verir. En sıcak ayın 22 °C'nin üzerinde olması üçüncü harf a'yı gerektirir: Csa (sıcak yazlı Akdeniz iklimi). Csb yazı serin (en sıcak ay 22 °C'nin altında) Akdeniz iklimidir; w kurak kış, f kurak mevsimsizliği gösterir. Yağış verisi B için gereken kuraklık eşiğini göstermez.",
+     "l": 3,
+     "k": "Köppen sınıflaması: C grubu ve alt tipler"
+    },
+    {
+     "q": "En sıcak ay ortalaması 6 °C, en soğuk ay ortalaması −28 °C olan, yazın üst toprak katmanı çözülse de altta sürekli donmuş toprak (permafrost) bulunan bir istasyonun Köppen iklim tipi aşağıdakilerden hangisidir?",
+     "o": [
+      "EF (sürekli buz örtüsü)",
+      "ET (tundra)",
+      "Dfc (subarktik)",
+      "Dwd (çok soğuk kışlı subarktik)",
+      "BWk (soğuk çöl)"
+     ],
+     "a": 1,
+     "e": "En sıcak ayın 10 °C'nin altında olması E grubunu gösterir; en sıcak ay 0 °C'nin üzerinde olduğundan buz iklimi (EF) değil tundra (ET) söz konusudur. D grubunda en sıcak ay 10 °C'yi aşar ve iğne yapraklı orman (tayga) gelişir. Tundrada bitki örtüsü yosun, liken ve bodur çalılardan oluşur. BW çöl iklimi kuraklıkla tanımlandığından burada belirleyici değildir.",
+     "l": 2,
+     "k": "Köppen sınıflaması: E grubu"
+    },
+    {
+     "q": "Batı Avrupa kıyılarında, kış ortalaması 0 °C'nin üzerinde, yaz ortalaması 22 °C'nin altında kalan ve her mevsim yağışlı olan iklimin (Köppen Cfb) bu enlemlerde görülmesinde en etkili iki etken hangileridir?",
+     "o": [
+      "Okyanustan esen nemli batı rüzgârları ve sıcak Kuzey Atlantik akıntısı",
+      "Subtropikal yüksek basınç ve soğuk Kanarya akıntısı",
+      "Muson rüzgârları ve tropikal siklonlar",
+      "Karasallık ve sıcaklık terselmesi",
+      "Alize rüzgârları ve Ekvator karşı akıntısı"
+     ],
+     "a": 0,
+     "e": "40°–60° enlemleri arasındaki kıtaların batı kıyıları yıl boyu okyanustan esen batı rüzgârlarının etkisindedir; sıcak Kuzey Atlantik akıntısı kıyıyı ılıtarak kışları yumuşatır. Bu yüzden Norveç kıyısındaki limanlar aynı enlemdeki Kanada kıyılarının aksine kışın donmaz. Subtropikal yüksek basınç ve soğuk akıntılar kuraklık, muson ve alizeler ise tropikal kuşak özellikleri üretir.",
+     "l": 2,
+     "k": "Okyanusal iklim; okyanus akıntıları"
+    },
+    {
+     "q": "Çöllerin dağılışında etkili olan faktörlerle ilgili,\nI. Atacama Çölü — kıyı boyunca uzanan soğuk Humboldt akıntısı\nII. Gobi Çölü — nem kaynaklarından uzaklık (karasallık) ve dağlarla çevrelenme\nIII. Patagonya kurak alanı — subtropikal dinamik yüksek basınç kuşağı\neşleştirmelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Soğuk akıntılar alttaki havayı soğutup kararlı hale getirdiğinden Atacama ve Namib gibi batı kıyısı çöllerini oluşturur; I doğrudur. Gobi, okyanuslardan uzaklık ve çevresindeki dağlarla nemli havadan yalıtılmıştır; II doğrudur. Patagonya ise 40°–50° G'de, And Dağları'nın batı rüzgârlarına göre rüzgâraltında kaldığı için kuraktır; neden yağmur gölgesidir, III yanlıştır.",
+     "l": 3,
+     "k": "Kuraklığın nedenleri; soğuk akıntı, karasallık, yağmur gölgesi"
+    },
+    {
+     "q": "Yıllık yağışı 600 mm, yıllık ortalama maksimum sıcaklığı 20 °C olan bir istasyonun Erinç yağış etkinlik indisi (Im) kaçtır?",
+     "o": [
+      "20",
+      "25",
+      "30",
+      "40",
+      "600"
+     ],
+     "a": 2,
+     "e": "Erinç indisi Im = yıllık yağış / yıllık ortalama maksimum sıcaklık formülüyle bulunur: 600 / 20 = 30 (cevap 30). 20 seçeneği, De Martonne formülündeki gibi paydaya 10 eklenerek (600 / 30) bulunur; Erinç indisinde paydaya ekleme yapılmaz ve ortalama sıcaklık değil ortalama maksimum sıcaklık kullanılır. İndis büyüdükçe yağışın etkinliği ve nemlilik artar; Türkiye'de iklim ve bitki örtüsü ilişkisinde sıkça kullanılır.",
+     "l": 2,
+     "k": "Erinç yağış etkinlik indisi (Im = P / Tom)"
+    },
+    {
+     "q": "Yıllık yağışı 450 mm, yıllık ortalama sıcaklığı 15 °C olan bir istasyonun De Martonne kuraklık indisi kaçtır?",
+     "o": [
+      "12",
+      "18",
+      "25",
+      "30",
+      "45"
+     ],
+     "a": 1,
+     "e": "De Martonne indisi I = P / (T + 10) = 450 / (15 + 10) = 450 / 25 = 18 (cevap 18). 30, paydaya 10 eklenmeden hesaplanan değerdir; 45 ise yalnız 10'a bölmektir. Paydaya 10 eklenmesi ortalama sıcaklığın sıfır ya da negatif olduğu istasyonlarda da indisin hesaplanabilmesini sağlar. İndis küçüldükçe kuraklık artar.",
+     "l": 2,
+     "k": "De Martonne kuraklık indisi"
+    },
+    {
+     "q": "Bir istasyonda en sıcak ayın ortalaması 28 °C, en soğuk ayınki −6 °C'dir. Bu istasyonun yıllık sıcaklık farkı (amplitüdü) kaç °C'dir?",
+     "o": [
+      "6",
+      "22",
+      "28",
+      "34",
+      "40"
+     ],
+     "a": 3,
+     "e": "Yıllık sıcaklık farkı en sıcak ay ile en soğuk ay ortalamaları arasındaki farktır: 28 − (−6) = 34 °C (cevap 34). 22 seçeneği negatif değerin işaretini ihmal etmekten doğar. Bu kadar büyük bir fark karasallığın belirgin olduğunu, istasyonun deniz etkisinden uzak bir iç bölgede bulunduğunu düşündürür; denizel iklimlerde yıllık fark küçüktür.",
+     "l": 1,
+     "k": "Yıllık sıcaklık farkı; karasallık"
+    },
+    {
+     "q": "Wien yasasına göre (λmax = 2898 / T µm·K) ortalama yüzey sıcaklığı yaklaşık 288 K olan Dünya'nın yaydığı ışınımın en yoğun olduğu dalga boyu yaklaşık kaç mikrometredir?",
+     "o": [
+      "0,5",
+      "1",
+      "4",
+      "10",
+      "50"
+     ],
+     "a": 3,
+     "e": "λmax = 2898 / 288 ≈ 10 µm (cevap 10). Bu dalga boyu kızılötesi bölgededir; sera gazları özellikle bu uzun dalgalı yer ışımasını soğurur. Güneş'in yüzey sıcaklığı yaklaşık 5800 K olduğundan en yoğun ışınımı yaklaşık 0,5 µm'de, görünür ışık bölgesindedir; 0,5 seçeneği Güneş'e ait değerdir. Bu fark kısa dalga-uzun dalga ayrımının temelidir.",
+     "l": 3,
+     "k": "Wien yer değiştirme yasası; kısa-uzun dalga ışınım"
+    },
+    {
+     "q": "Kutup bölgelerinde deniz buzunun erimesinin bölgesel ısınmayı daha da hızlandırması aşağıdaki süreçlerden hangisiyle açıklanır?",
+     "o": [
+      "Yüzey albedosunun düşmesiyle daha fazla güneş enerjisinin soğurulması (pozitif geri besleme)",
+      "Buz eridikçe atmosferdeki ozon miktarının artması",
+      "Deniz suyunun buzdan daha fazla ışınım yansıtması",
+      "Erimeyle tuzluluğun artıp suyun donma noktasının yükselmesi",
+      "Okyanus yüzeyinin karadan daha hızlı soğuması (negatif geri besleme)"
+     ],
+     "a": 0,
+     "e": "Kar ve buz güneş ışınımının büyük kısmını yansıtır; açık deniz suyunun albedosu ise çok düşüktür. Buz eridikçe koyu deniz yüzeyi açığa çıkar, daha fazla enerji soğurulur ve erime hızlanır. Bu kendini güçlendiren döngü pozitif geri beslemedir ve Arktik'in küresel ortalamadan daha hızlı ısınmasının nedenlerindendir. Deniz suyu buzdan daha az yansıtır; erime tuzluluğu artırmaz, azaltır.",
+     "l": 3,
+     "k": "Albedo; buz-albedo geri beslemesi"
+    },
+    {
+     "q": "Sera etkisinin işleyişi aşağıdakilerin hangisinde doğru açıklanmıştır?",
+     "o": [
+      "Sera gazları Güneş'ten gelen kısa dalgalı ışınımı büyük ölçüde geçirir, yerden yayılan uzun dalgalı ışımayı soğurup bir kısmını yere geri yayar.",
+      "Sera gazları Güneş'ten gelen morötesi ışınımı tamamen soğurarak yeryüzünü ısıtır.",
+      "Sera gazları yerden yayılan kısa dalgalı ışınımı uzaya yansıtır.",
+      "Sera etkisi yalnız insan faaliyetleriyle ortaya çıkmış bir olgudur.",
+      "Sera etkisi ozon tabakasındaki incelmenin doğrudan sonucudur."
+     ],
+     "a": 0,
+     "e": "Su buharı, CO₂, metan ve diğer sera gazları görünür bölgedeki kısa dalgalı güneş ışınımına büyük ölçüde geçirgendir, fakat yerin kızılötesi ışımasını soğurur ve her yöne, bir kısmı yere olmak üzere yeniden yayar. Doğal sera etkisi olmasaydı Dünya'nın ortalama sıcaklığı donma noktasının çok altında olurdu; insan etkisi bu etkiyi güçlendirir. Ozon incelmesi ayrı bir sorundur.",
+     "l": 1,
+     "k": "Sera etkisi; ışınım dengesi"
+    },
+    {
+     "q": "El Niño dönemleriyle ilgili,\nI. Doğu Pasifik'te Güney Amerika kıyılarında deniz yüzeyi sıcaklığı normalin üzerine çıkar.\nII. Peru kıyılarında soğuk ve besince zengin suyun yükselimi zayıflar, balıkçılık geriler.\nIII. Endonezya ve kuzey Avustralya'da yağışlar normalin üzerine çıkar.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "El Niño'da alizeler zayıflar, batı Pasifik'te biriken sıcak su doğuya yayılır; Güney Amerika kıyılarında deniz yüzeyi ısınır, I doğrudur. Soğuk su yükselimi zayıfladığından plankton ve balık stokları azalır; II doğrudur. Konveksiyon merkezi doğuya kaydığı için Endonezya ve Avustralya'da kuraklık ve orman yangınları artar; Peru'da ise sel görülür. III yanlıştır, bu durum La Niña'ya özgüdür.",
+     "l": 3,
+     "k": "ENSO (El Niño–Güney Salınımı)"
+    },
+    {
+     "q": "2015 yılında kabul edilen Paris Anlaşması'nın küresel sıcaklık hedefi aşağıdakilerden hangisidir?",
+     "o": [
+      "Küresel ortalama sıcaklık artışını sanayi öncesi döneme göre 2 °C'nin oldukça altında tutmak ve artışı 1,5 °C ile sınırlamak için çaba göstermek",
+      "Küresel sıcaklık artışını 2030'a kadar tamamen durdurmak",
+      "Sera gazı salımlarını yalnız gelişmiş ülkelerde 1990 düzeyine indirmek",
+      "Ozon tabakasını incelten maddelerin üretimini yasaklamak",
+      "Küresel sıcaklık artışını 3 °C ile sınırlamak"
+     ],
+     "a": 0,
+     "e": "Paris Anlaşması (2015), Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi kapsamında sıcaklık artışını sanayi öncesine göre 2 °C'nin oldukça altında tutmayı ve 1,5 °C için çaba göstermeyi hedefler; ülkeler ulusal katkı beyanları sunar. Yalnız gelişmiş ülkelere bağlayıcı salım azaltımı Kyoto Protokolü'nün yaklaşımıdır. Ozonu incelten maddeler Montreal Protokolü'nün konusudur.",
+     "l": 1,
+     "k": "Paris Anlaşması (2015); UNFCCC"
+    },
+    {
+     "q": "Hükümetlerarası İklim Değişikliği Paneli'nin (IPCC) Altıncı Değerlendirme Raporu'nda (AR6) yer alan aşağıdaki değerlendirmelerden hangisi doğrudur?",
+     "o": [
+      "İnsan etkisinin atmosferi, okyanusları ve karaları ısıttığı tartışmasızdır; 2011–2020 küresel yüzey sıcaklığı 1850–1900'e göre yaklaşık 1,1 °C yüksektir.",
+      "Son yüzyıldaki ısınmanın başlıca nedeni Güneş etkinliğindeki artıştır.",
+      "Küresel yüzey sıcaklığı 1850–1900'e göre yaklaşık 3 °C artmıştır.",
+      "Gözlenen ısınma yalnız kentsel ısı adası etkisinden kaynaklanan bir ölçüm hatasıdır.",
+      "Deniz seviyesi yükselmesi son yüzyılda durmuştur."
+     ],
+     "a": 0,
+     "e": "IPCC AR6 Birinci Çalışma Grubu raporu (2021) insan etkisinin iklim sistemini ısıttığını tartışmasız olarak niteler ve 2011–2020 ortalamasının 1850–1900'e göre yaklaşık 1,1 °C yüksek olduğunu belirtir. Güneş etkinliği bu ısınmayı açıklamaz; kentsel ısı adası etkisi küresel kayıtlarda düzeltilmiştir. 3 °C değeri gözlem değil, yüksek salım senaryolarının gelecek projeksiyonları arasındadır; deniz seviyesi yükselmesi hızlanmaktadır.",
+     "l": 2,
+     "k": "IPCC AR6 WG1 (2021)"
+    },
+    {
+     "q": "Milankoviç döngüleri ile yaklaşık periyotları eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Yörünge dış merkezliğinin (eksantrisite) değişimi — yaklaşık 100.000 yıl",
+      "Eksen eğikliğinin değişimi — yaklaşık 41.000 yıl",
+      "Eksenin yalpalaması ve günberi tarihinin kayması (presesyon) — yaklaşık 19.000–26.000 yıl",
+      "Eksen eğikliğinin değişimi — yaklaşık 400 yıl",
+      "Bu döngülerin buzul ve buzul arası dönemlerin zamanlamasıyla ilişkilendirilmesi — Kuvaterner iklim kayıtları"
+     ],
+     "a": 3,
+     "e": "Milankoviç kuramına göre yörüngenin dış merkezliği yaklaşık 100.000 (ve 400.000) yıllık, eksen eğikliği 22,1° ile 24,5° arasında yaklaşık 41.000 yıllık, eksen yalpalaması ve günberinin mevsimlere göre kayması yaklaşık 19.000–26.000 yıllık döngülerle değişir. Bu değişimler yüksek enlemlerin yaz ışınımını etkileyerek Kuvaterner buzul çağlarının zamanlamasını açıklar. Eğikliğe 400 yıllık periyot verilmesi yanlıştır.",
+     "l": 3,
+     "k": "Milankoviç döngüleri"
+    },
+    {
+     "q": "Bir öğrenci derste “Bu kış çok soğuk ve karlı geçti, demek ki küresel ısınma diye bir şey yok.” diyor. Öğretmenin bu kavram yanılgısını gidermek için yapacağı en uygun etkinlik hangisidir?",
+     "o": [
+      "Öğrencilere bir istasyonun on yıllar boyunca ortalama sıcaklık verilerini grafikleştirtip tek bir mevsim ile uzun dönem eğilim arasındaki farkı tartışmak",
+      "Öğrencinin görüşünü yanlış ilan edip konuyu kapatmak",
+      "Yalnız o günkü hava durumu haritasını incelemek",
+      "İklim değişikliğinin tanımını ezberletmek",
+      "Konuyu tartışmalı olduğu gerekçesiyle derste ele almamak"
+     ],
+     "a": 0,
+     "e": "Öğrenci hava durumu ile iklimi karıştırmaktadır: hava kısa süreli atmosfer koşulları, iklim ise uzun dönemli (Dünya Meteoroloji Örgütü'ne göre genellikle 30 yıllık) ortalamalar ve değişkenliktir. Uzun dönem verilerinin grafiklenmesi tek bir soğuk kışın eğilimi değiştirmediğini gösterir ve veriye dayalı akıl yürütmeyi geliştirir. Ezber, yanılgıyı yanlış ilan etme ve konuyu atlama kavramsal değişim sağlamaz.",
+     "l": 2,
+     "k": "Alan eğitimi: hava-iklim ayrımı, veriyle sorgulama"
+    },
+    {
+     "q": "Bir coğrafya öğretmeni öğrencilerle okul bahçesine basit bir meteoroloji istasyonu kurup bir ay boyunca her gün aynı saatte sıcaklık, basınç, nem ve bulutluluk ölçümleri yaptırıyor; ardından verileri grafikleştirip cephe geçişleriyle ilişkilendirmelerini istiyor. Bu uygulama en çok hangi yaklaşımı yansıtır?",
+     "o": [
+      "Düz anlatıma dayalı sunuş yoluyla öğretim",
+      "Doğrudan gözlem ve veri toplamaya dayalı sorgulayıcı (araştırmaya dayalı) öğrenme",
+      "Yalnız ezbere dayalı tekrar",
+      "Programlı öğretim",
+      "Gösterip yaptırma (demonstrasyon) yöntemi"
+     ],
+     "a": 1,
+     "e": "Öğrenciler soruyu kendi topladıkları verilerle araştırmakta, ölçüm yapmakta, verileri grafikleştirerek örüntüleri cephe geçişleri gibi kavramlarla açıklamaktadır; bu, sorgulamaya dayalı öğrenmenin ve coğrafi sorgulama becerilerinin uygulamasıdır. Sunuş yolunda öğretmen bilgiyi düzenli biçimde aktarır; gösterip yaptırma beceri öğretiminde öğretmen modelliğine dayanır. Programlı öğretim küçük adımlı bireysel materyal kullanır.",
+     "l": 3,
+     "k": "Alan eğitimi: coğrafi sorgulama, araştırmaya dayalı öğrenme"
+    },
+    {
+     "q": "Sıcaklığın yıl boyunca 24–28 °C arasında kaldığı, yağışın yaz yarıyılında yoğunlaştığı ve kışın 5–6 ay belirgin kuraklık yaşandığı, uzun otlar arasında seyrek ağaçların bulunduğu bir bölgenin Köppen iklim tipi hangisidir?",
+     "o": [
+      "Af (tropikal yağmur ormanı)",
+      "Csa (Akdeniz)",
+      "BWh (sıcak çöl)",
+      "Aw (savan)",
+      "Cwb (kurak kışlı serin yazlı)"
+     ],
+     "a": 3,
+     "e": "En soğuk ay 18 °C'nin üzerinde olduğundan grup A'dır; kurak mevsimin kış (güneşin alçak olduğu dönem) olması w harfini verir: Aw, yani savan iklimi. Uzun otlar ve seyrek ağaçlar (akasya, baobab) bu iklimin bitki örtüsüdür. Af'de kurak mevsim yoktur, Csa'da kurak mevsim yazdır ve kışlar 18 °C'nin altındadır; BWh'de yıllık yağış çok azdır.",
+     "l": 1,
+     "k": "Köppen: Aw (savan)"
+    }
+   ]
+  },
+  {
+   "id": "ocog_jeomorfoloji",
+   "title": "Jeomorfoloji ve Jeoloji",
+   "minutes": 15,
+   "kaynak": "ÖSYM ÖABT Coğrafya Öğretmenliği alan bilgisi kapsamı (fiziki coğrafya: jeoloji ve jeomorfoloji); lisans genel jeoloji ve jeomorfoloji ders kitapları; Uluslararası Stratigrafi Komisyonu jeolojik zaman çizelgesi; AFAD deprem verileri",
+   "summary": [
+    [
+     "Yerin iç yapısı",
+     "Yer; kabuk, manto ve çekirdekten oluşur. Moho süreksizliği kabuğu mantodan, Gutenberg süreksizliği (yaklaşık 2900 km) mantoyu çekirdekten, Lehmann süreksizliği (yaklaşık 5150 km) sıvı dış çekirdeği katı iç çekirdekten ayırır. S dalgalarının dış çekirdekten geçmemesi bu katmanın sıvı olduğunu gösterir."
+    ],
+    [
+     "Litosfer ve kabuk türleri",
+     "Litosfer kabuk ile üst mantonun katı kısmıdır ve plastik astenosfer üzerinde hareket eden levhalara bölünmüştür. Kıtasal kabuk kalın, hafif, granitik ve yaşlı; okyanusal kabuk ince, yoğun, bazaltik ve gençtir."
+    ],
+    [
+     "Levha tektoniği",
+     "Wegener'in kıtaların kayması kuramı, deniz tabanı yayılması (Hess) ve paleomanyetik kanıtlarla levha tektoniğine dönüşmüştür. Iraksak sınırlarda okyanus ortası sırtları ve riftler, yakınsak sınırlarda hendekler, volkanik yaylar ve çarpışma dağları, transform sınırlarda doğrultu atımlı faylar oluşur."
+    ],
+    [
+     "Tektonik yapılar",
+     "Sıkışma kıvrımlar (antiklinal, senklinal) ve ters faylar, gerilme normal faylar ile graben-horst sistemleri oluşturur. Epirojenez geniş alanların yavaş dikey hareketi, orojenez dağ oluşumudur; izostazi kabuğun manto üzerinde yüzer dengesini anlatır."
+    ],
+    [
+     "Volkanizma",
+     "Silisçe fakir bazaltik magma akışkandır ve kalkan volkanları, silisçe zengin magma viskozdur ve patlayıcı tabakalı volkanları oluşturur. Derinde katılaşan magma batolit, lakolit, dayk ve sil gibi sokulumlar yapar; magma odasının boşalmasıyla kaldera oluşur."
+    ],
+    [
+     "Depremler",
+     "Depremi oluşturan kırılmanın başladığı yer odak (hiposantr), yüzeydeki izdüşümü dış merkezdir (episantr). P dalgaları boyuna ve en hızlı, S dalgaları enine ve sıvıda yayılmaz, yüzey dalgaları en yıkıcıdır. Büyüklük (magnitüd) açığa çıkan enerjiyi, şiddet ise yerdeki etkiyi ölçer; bir birim büyüklük artışı yaklaşık 32 kat enerji demektir."
+    ],
+    [
+     "Kayaçlar",
+     "Magmatik (derinlik: granit, gabro; yüzey: bazalt, andezit; piroklastik: tüf), tortul (kırıntılı: konglomera, kumtaşı; kimyasal: kalker, jips, traverten; organik: kömür, tebeşir) ve başkalaşım kayaçları (mermer, kuvarsit, gnays, şist, arduvaz) kayaç döngüsüyle birbirine dönüşür."
+    ],
+    [
+     "Jeolojik zamanlar",
+     "Prekambriyen, Paleozoyik (trilobit, taşkömürü), Mesozoyik (ammonit, dinozorlar), Senozoyik (nummulit, Alp orojenezi, Kuvaterner buzul çağları) olarak ayrılır. Göreli yaş süperpozisyon, kesen-kesilen ilişkisi ve kılavuz fosillerle; mutlak yaş radyometrik yöntemlerle bulunur."
+    ],
+    [
+     "Akarsu, rüzgâr ve buzul",
+     "Akarsular V vadisi, boğaz, kanyon, menderes, birikinti yelpazesi, taşkın ovası ve delta oluşturur; delta gelgiti zayıf, sığ kıyılarda gelişir. Rüzgâr kurak alanlarda şahit kaya, yardang, barkan ve lös; buzullar sirk, U vadisi, hörgüç kaya, moren ve fiyort oluşturur."
+    ],
+    [
+     "Dalga ve karst",
+     "Dalgalar falez, abrazyon platformu, kıyı oku, kıyı kordonu, lagün ve tombolo oluşturur; kıyı tipleri boyuna, enine, ria, dalmaçya ve fiyort kıyılarıdır. Karst, karbonatlı kayaçların CO₂'li suda çözünmesiyle lapya, dolin, uvala, polye, obruk, mağara, sarkıt-dikit ve traverten oluşturur."
+    ]
+   ],
+   "mustKnow": [
+    "Moho: kabuk-manto; Gutenberg (≈2900 km): manto-çekirdek; Lehmann (≈5150 km): dış-iç çekirdek.",
+    "S dalgası sıvıda yayılmaz → dış çekirdek sıvıdır; P gölge zonu ≈104°–140°.",
+    "Kıtasal kabuk: kalın, hafif, granitik (sial); okyanusal kabuk: ince, yoğun, bazaltik (sima), genç.",
+    "Iraksak: sırt, rift; yakınsak: hendek, volkanik yay, çarpışma dağı; transform: doğrultu atımlı fay.",
+    "Kuzey Anadolu Fayı sağ yanal, Doğu Anadolu Fayı sol yanal doğrultu atımlıdır.",
+    "Normal fay: gerilme, graben-horst (Batı Anadolu); ters fay: sıkışma.",
+    "Bazaltik magma → kalkan volkanı, akışkan; silisçe zengin magma → tabakalı volkan, patlayıcı.",
+    "Episantr uzaklığı d = Δt × Vp × Vs / (Vp − Vs); büyüklükte +1 = genlik ×10, enerji ≈ ×32.",
+    "Kalker → mermer, kumtaşı → kuvarsit, şeyl → arduvaz → şist, granit → gnays.",
+    "C-14 yarı ömrü ≈ 5730 yıl; n yarı ömür sonra kalan oran (1/2)ⁿ.",
+    "Kılavuz fosil: trilobit Paleozoyik, ammonit Mesozoyik, nummulit Senozoyik.",
+    "Delta: gelgit zayıf, kıyı sığ, alüvyon bol; haliç: gelgit güçlü. Fiyort buzul, ria akarsu vadisinin deniz istilasıdır."
+   ],
+   "haps": [
+    {
+     "f": "Dış çekirdeğin sıvı olduğunu gösteren kanıt?",
+     "b": "S (enine) dalgalarının dış çekirdekten geçmemesi; episantrdan yaklaşık 104°'den uzak istasyonlarda doğrudan S dalgası kaydedilmez.",
+     "hot": true
+    },
+    {
+     "f": "Delta oluşumu için gerekli koşullar?",
+     "b": "Bol alüvyon, sığ kıyı, gelgit genliğinin ve kıyı akıntılarının zayıf olması. Gelgit güçlüyse haliç oluşur.",
+     "hot": true
+    },
+    {
+     "f": "Büyüklük 2 birim artarsa enerji kaç kat artar?",
+     "b": "Yaklaşık 32² ≈ 1000 kat (genlik 100 kat)."
+    },
+    {
+     "f": "Kalkan volkanı hangi magmayla oluşur?",
+     "b": "Silisçe fakir, akışkan bazaltik magma (ör. Hawaii)."
+    },
+    {
+     "f": "Kuzey Anadolu Fayı'nın türü?",
+     "b": "Sağ yanal doğrultu atımlı (transform karakterli) fay."
+    },
+    {
+     "f": "Kayaç tabakalarını kesen bir dayk ile tabakaların yaş ilişkisi?",
+     "b": "Kesen-kesilen ilkesi: dayk, kestiği tabakalardan gençtir."
+    },
+    {
+     "f": "Barkanın uçları hangi yöne bakar?",
+     "b": "Rüzgârın estiği yöne (rüzgâraltına); yumuşak yamaç rüzgâr alan taraftadır."
+    },
+    {
+     "f": "Polye nedir?",
+     "b": "Karstik alanlarda tabanı düz, kenarları dik, en büyük kapalı çukur; tabanında alüvyon ve çoğu kez düden bulunur."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Yerin iç yapısıyla ilgili olarak dış çekirdeğin sıvı halde olduğu sonucuna varılmasını sağlayan temel gözlem aşağıdakilerden hangisidir?",
+     "o": [
+      "Yanardağlardan çıkan lavların sıcaklığının yüksek olması",
+      "Derin maden ocaklarında sıcaklığın derinlikle artması",
+      "Enine (S) deprem dalgalarının dış çekirdekten geçememesi",
+      "Kıtasal kabuğun okyanusal kabuktan kalın olması",
+      "Yer manyetik alanının kutuplarda daha güçlü olması"
+     ],
+     "a": 2,
+     "e": "S dalgaları parçacıkları yayılma yönüne dik titreştirir ve kesme direnci olmayan sıvılarda yayılamaz. Episantrdan yaklaşık 104°'den daha uzaktaki istasyonlara doğrudan S dalgası ulaşmaması, yaklaşık 2900 km derinlikten itibaren sıvı bir katman bulunduğunu gösterir. Lav sıcaklığı ve jeotermal gradyan yalnız sığ derinlikler hakkında bilgi verir; kabuk kalınlığı ve manyetik alan bu sonuca doğrudan kanıt değildir.",
+     "l": 1,
+     "k": "Sismik dalgalar; dış çekirdek"
+    },
+    {
+     "q": "Süreksizlik yüzeyi ile ayırdığı katmanlar eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Mohorovičić süreksizliği — kabuk ile manto",
+      "Lehmann süreksizliği — dış çekirdek ile iç çekirdek",
+      "Gutenberg süreksizliği — kabuk ile manto",
+      "Conrad süreksizliği — kıtasal kabuğun üst ve alt kısımları",
+      "Gutenberg süreksizliği — manto ile dış çekirdek"
+     ],
+     "a": 2,
+     "e": "Gutenberg süreksizliği yaklaşık 2900 km derinlikte manto ile dış çekirdeği ayırır; burada S dalgaları kaybolur, P dalgalarının hızı ani düşer. Kabuk ile mantoyu Mohorovičić (Moho) süreksizliği ayırır. Lehmann süreksizliği yaklaşık 5150 km'de sıvı dış çekirdek ile katı iç çekirdeği, Conrad süreksizliği ise bazı kıtasal alanlarda üst (granitik) ve alt (bazaltik) kabuğu ayırır.",
+     "l": 2,
+     "k": "Yerin iç yapısı: süreksizlikler"
+    },
+    {
+     "q": "Kıtasal ve okyanusal kabuk karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Okyanusal kabuk kıtasal kabuktan daha ince, daha yoğun ve genel olarak daha gençtir.",
+      "Kıtasal kabuk bazaltik, okyanusal kabuk granitik bileşimlidir.",
+      "Okyanusal kabuk kıtasal kabuktan daha kalındır.",
+      "Kıtasal kabuk yakınsak sınırlarda okyanusal kabuğun altına dalar.",
+      "En yaşlı kabuk kayaçları okyanus tabanlarında bulunur."
+     ],
+     "a": 0,
+     "e": "Okyanusal kabuk ortalama 7 km kalınlıkta, bazaltik (sima) bileşimli ve yoğundur; okyanus ortası sırtlarında sürekli üretilip dalma-batma zonlarında tüketildiği için en yaşlı kısımları bile yaklaşık 200 milyon yılı pek geçmez. Kıtasal kabuk ortalama 35 km, dağların altında daha kalın, granitik (sial) ve hafiftir; hafif olduğu için dalmaz. Bu yüzden 4 milyar yılı aşan en yaşlı kayaçlar kıtalardadır.",
+     "l": 2,
+     "k": "Kıtasal ve okyanusal kabuk"
+    },
+    {
+     "q": "Levhaların üzerinde hareket ettiği, yüksek sıcaklık nedeniyle kısmen ergimiş ve plastik davranış gösteren üst manto katmanı aşağıdakilerden hangisidir?",
+     "o": [
+      "Litosfer",
+      "Mezosfer",
+      "Astenosfer",
+      "Dış çekirdek",
+      "Kıtasal kabuk"
+     ],
+     "a": 2,
+     "e": "Litosfer, kabuk ile üst mantonun katı ve rijit kısmını kapsar ve levhalara bölünmüştür. Altındaki astenosfer, yüksek sıcaklık ve basınç altında çok az oranda ergimiş olduğundan katı olmasına karşın uzun zaman ölçeğinde plastik akış gösterir; levhalar bu zayıf katman üzerinde kayar. Mezosfer (alt manto) daha rijittir; dış çekirdek ise sıvıdır ama levhaların hareket yüzeyi değildir.",
+     "l": 1,
+     "k": "Litosfer-astenosfer"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Alfred Wegener'in kıtaların kayması kuramını desteklemek için ileri sürdüğü kanıtlardan biri değildir?",
+     "o": [
+      "Güney Amerika ile Afrika kıyılarının birbirini tamamlar biçimi",
+      "Farklı kıtalarda aynı karasal canlılara ait fosillerin (Mesosaurus, Glossopteris) bulunması",
+      "Bugün tropikal kuşakta bulunan kıtalarda eski buzul izlerinin görülmesi",
+      "Okyanusla ayrılmış kıtalarda yaş ve yapı bakımından benzer dağ kuşaklarının bulunması",
+      "Okyanus ortası sırtlarının iki yanında simetrik uzanan manyetik anomali şeritleri"
+     ],
+     "a": 4,
+     "e": "Wegener 1910'lu yıllarda kıyı uyumu, ortak fosiller, paleoiklim (buzul izleri, kömür yatakları) ve kayaç-dağ kuşağı benzerliklerini kanıt olarak sundu; ancak hareketi açıklayan bir mekanizma öneremediği için kuramı uzun süre kabul görmedi. Okyanus ortası sırtlarındaki simetrik manyetik şeritler 1960'larda keşfedildi ve deniz tabanı yayılmasını kanıtlayarak levha tektoniğinin doğmasını sağladı.",
+     "l": 3,
+     "k": "Kıtaların kayması (Wegener); paleomanyetizma"
+    },
+    {
+     "q": "Okyanus ortası sırtından iki yana doğru uzaklaştıkça aşağıdakilerden hangisi gözlenir?",
+     "o": [
+      "Okyanus tabanı kayaçları gençleşir ve tortul katmanı incelir.",
+      "Kabuk kalınlığı ve ısı akışı artar.",
+      "Okyanus tabanı kayaçlarının yaşı ve üzerlerindeki tortul katmanının kalınlığı artar.",
+      "Manyetik şeritler sırtın yalnız bir yanında görülür.",
+      "Okyanus derinliği azalır."
+     ],
+     "a": 2,
+     "e": "Deniz tabanı yayılması kuramına (Hess) göre yeni okyanusal kabuk sırtta oluşur ve iki yana taşınır; bu nedenle sırttan uzaklaştıkça kayaçlar yaşlanır, üzerlerinde biriken tortul kalınlaşır. Kabuk soğudukça yoğunlaşıp çöktüğü için okyanus derinliği artar, ısı akışı azalır. Manyetik anomali şeritleri sırtın iki yanında simetriktir; bu simetri kuramın en güçlü kanıtlarındandır.",
+     "l": 3,
+     "k": "Deniz tabanı yayılması (Hess, 1960'lar)"
+    },
+    {
+     "q": "Himalaya Dağları ve Tibet Platosu'nun oluşumunu en iyi açıklayan levha sınırı türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Okyanusal levhanın kıtasal levha altına daldığı yakınsak sınır",
+      "İki kıtasal levhanın çarpıştığı yakınsak sınır",
+      "İki okyanusal levhanın birbirinden uzaklaştığı ıraksak sınır",
+      "Levhaların yan yana kaydığı transform sınır",
+      "Levha içi sıcak nokta"
+     ],
+     "a": 1,
+     "e": "Hint levhası kuzeye ilerleyerek Avrasya levhasıyla çarpışmıştır. Kıtasal kabuk hafif olduğu için dalmaz; kabuk kıvrılıp kalınlaşarak dünyanın en yüksek dağ kuşağını ve geniş bir yüksek platoyu oluşturur. Okyanus-kıta yakınsamasında And Dağları gibi volkanik dağ sıraları ve hendekler, ıraksak sınırda okyanus ortası sırtları, transform sınırda doğrultu atımlı faylar gelişir.",
+     "l": 1,
+     "k": "Yakınsak sınır: kıta-kıta çarpışması"
+    },
+    {
+     "q": "Okyanusal bir levhanın kıtasal levha altına daldığı yakınsak sınırlarla ilgili,\nI. Dalma zonu boyunca derin okyanus hendeği oluşur.\nII. Kıta kenarında volkanik dağ sıraları gelişir.\nIII. Deprem odakları dalan levha boyunca kıtanın içine doğru derinleşir.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Okyanusal levha yoğun olduğu için kıtasal levhanın altına dalar; dalma çizgisi boyunca derin hendek oluşur, I doğrudur. Dalan levhadan açığa çıkan sular üstteki mantonun ergime noktasını düşürür ve oluşan magma kıta kenarında And Dağları gibi volkanik yaylar kurar, II doğrudur. Deprem odakları dalan levha boyunca eğimli bir zonda (Wadati-Benioff zonu) kıtaya doğru derinleşir, III de doğrudur.",
+     "l": 3,
+     "k": "Dalma-batma zonu; Wadati-Benioff zonu"
+    },
+    {
+     "q": "Kuzey Anadolu Fay Zonu'nun hareket türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Sol yanal doğrultu atımlı",
+      "Normal (eğim atımlı) fay",
+      "Ters (bindirme) fay",
+      "Sağ yanal doğrultu atımlı",
+      "Okyanus ortası sırtı tipi ıraksak sınır"
+     ],
+     "a": 3,
+     "e": "Kuzey Anadolu Fay Zonu, Anadolu bloğunun batıya hareketini karşılayan sağ yanal doğrultu atımlı bir fay sistemidir: fayın karşısında duran gözlemciye karşı blok sağa doğru hareket etmiş görünür. Bu yapı transform sınır karakterindedir ve ABD'deki San Andreas Fayı'na benzetilir. Doğu Anadolu Fay Zonu ise sol yanal doğrultu atımlıdır; Batı Anadolu'daki grabenler normal faylarla sınırlanır.",
+     "l": 1,
+     "k": "Kuzey Anadolu Fay Zonu; doğrultu atımlı fay"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi ıraksak levha sınırında gelişen bir yapıya örnektir?",
+     "o": [
+      "Mariana Hendeği",
+      "Himalaya Dağları",
+      "San Andreas Fayı",
+      "And Dağları",
+      "Doğu Afrika Rift Vadisi"
+     ],
+     "a": 4,
+     "e": "Iraksak sınırlarda levhalar birbirinden uzaklaşır; karada kıtasal rift vadileri, okyanusta okyanus ortası sırtları oluşur. Doğu Afrika Rift Vadisi, kıtanın parçalanmaya başladığı ıraksak bir sınırdır; İzlanda ise Orta Atlantik Sırtı'nın karaya çıktığı yerdir. Mariana Hendeği okyanus-okyanus dalması, Himalayalar kıta-kıta çarpışması, And Dağları okyanus-kıta dalması, San Andreas transform sınır örneğidir.",
+     "l": 1,
+     "k": "Iraksak sınır; rift"
+    },
+    {
+     "q": "Hawaii-İmparator ada ve deniz dağı zincirinde volkanik adaların yaşının güneydoğudaki etkin Hawaii Adası'ndan kuzeybatıya doğru düzenli olarak artması aşağıdakilerden hangisiyle açıklanır?",
+     "o": [
+      "Sıcak noktanın levhayla birlikte kuzeybatıya hareket etmesi",
+      "Adaların bir dalma-batma zonu üzerinde oluşması",
+      "Volkanların okyanus ortası sırtı üzerinde oluşması",
+      "Pasifik levhasının sabit kabul edilen bir sıcak nokta (manto sorgucu) üzerinde kuzeybatıya hareket etmesi",
+      "Adaların bir transform fay boyunca yana kayması"
+     ],
+     "a": 3,
+     "e": "Sıcak nokta levha sınırından bağımsız, derin kökenli bir manto sorgucudur ve görece sabit kabul edilir. Levha bunun üzerinden geçtikçe yeni volkanlar oluşur, eskileri levhayla birlikte taşınarak sönük adalara ve deniz dağlarına dönüşür. Yaşların kuzeybatıya artması levhanın o yöne hareket ettiğini gösterir. Sıcak nokta levhayla hareket etseydi tek bir volkan büyürdü; Hawaii bir levha sınırında değildir.",
+     "l": 3,
+     "k": "Sıcak nokta (Wilson, Morgan)"
+    },
+    {
+     "q": "Yan basınçlarla kıvrılmış bir tortul katman dizisinde, kıvrımın çekirdeğinde en yaşlı katmanların bulunduğu ve katmanların merkezden dışa doğru eğimlendiği kıvrım yapısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Antiklinal",
+      "Senklinal",
+      "Graben",
+      "Horst",
+      "Monoklinal"
+     ],
+     "a": 0,
+     "e": "Antiklinal yukarı doğru kemerleşmiş kıvrımdır; aşınma tepesini kestiğinde çekirdekte en yaşlı katmanlar yüzeye çıkar ve katmanlar merkezden dışa doğru eğimlidir. Senklinal aşağı doğru bükülmüş tekne biçimli kıvrımdır ve çekirdeğinde en genç katmanlar bulunur. Graben ve horst kırılma (fay) yapılarıdır; monoklinal ise katmanların tek yönde basamak gibi büküldüğü yapıdır.",
+     "l": 2,
+     "k": "Kıvrım yapıları"
+    },
+    {
+     "q": "Batı Anadolu'da doğu-batı doğrultulu dağ sıraları arasında uzanan Gediz ve Büyük Menderes gibi çöküntü ovalarının oluşumu aşağıdaki tektonik süreçlerden hangisiyle açıklanır?",
+     "o": [
+      "Kabuğun kuzey-güney yönünde gerilmesiyle oluşan normal faylar boyunca blokların çökmesi (graben-horst)",
+      "Kuzey-güney yönlü sıkışmayla oluşan kıvrımlar",
+      "Okyanusal levhanın dalmasıyla oluşan hendekler",
+      "Buzul aşındırmasıyla oluşan U vadileri",
+      "Karstik çözünmeyle oluşan polyeler"
+     ],
+     "a": 0,
+     "e": "Batı Anadolu kuzey-güney yönünde gerilme altındadır; gerilme kabuğu normal faylarla kırar, faylar arasında çöken bloklar graben (ova), yüksekte kalan bloklar horst (dağ) olur. Gediz, Küçük ve Büyük Menderes grabenleri ile aralarındaki Bozdağlar ve Aydın Dağları bu yapının örnekleridir; bölgede sık görülen depremler de bu faylarla ilişkilidir. Kıvrılma sıkışma ürünüdür; U vadisi buzul, polye karst şeklidir.",
+     "l": 2,
+     "k": "Normal fay; graben-horst; Batı Anadolu açılma tektoniği"
+    },
+    {
+     "q": "Son buzul çağında kalın buz örtüsüyle kaplı olan İskandinavya'nın, buzların erimesinden sonra yavaşça yükselmeyi sürdürmesi aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Kıta-kıta çarpışmasına bağlı orojenez",
+      "Volkanik faaliyet",
+      "Karstlaşma",
+      "Rüzgâr aşındırması",
+      "İzostatik dengelenmeye bağlı epirojenik hareket"
+     ],
+     "a": 4,
+     "e": "İzostaziye göre litosfer astenosfer üzerinde yüzer gibi dengededir; üzerindeki buz yükü kabuğu çökertir, yük kalkınca kabuk yavaşça yükselir. Bu geniş alanlarda kıvrılma olmadan gerçekleşen yavaş dikey hareket epirojenezdir. Orojenez kıvrılma ve kırılmayla dağ oluşumudur; volkanizma, karst ve rüzgâr aşındırması bu yükselmeyi açıklamaz. Bölgedeki yükseltilmiş eski kıyı çizgileri bu hareketin kanıtıdır.",
+     "l": 1,
+     "k": "İzostazi; epirojenez"
+    },
+    {
+     "q": "Bir kıyıda bugünkü deniz seviyesinden onlarca metre yüksekte, deniz kabuklusu fosilleri içeren basamak biçimli düzlükler (deniz sekileri) bulunmaktadır. Bu şekiller aşağıdakilerden hangisini gösterir?",
+     "o": [
+      "Kıyının hızla çöktüğünü",
+      "Karanın yükseldiğini ya da deniz seviyesinin alçaldığını (göreli deniz seviyesi düşüşünü)",
+      "Bölgede buzul aşındırması olduğunu",
+      "Kıyıda delta oluştuğunu",
+      "Bölgede karstik çözünmenin yoğun olduğunu"
+     ],
+     "a": 1,
+     "e": "Deniz sekileri, eskiden dalga aşındırmasıyla deniz seviyesinde oluşmuş abrazyon platformlarının bugün yüksekte kalmış kalıntılarıdır; içlerindeki deniz fosilleri bir dönem deniz seviyesinde olduklarını kanıtlar. Yüksekte bulunmaları karanın tektonik ya da izostatik olarak yükseldiğini veya deniz seviyesinin düştüğünü gösterir. Çökme sekileri su altına gömerdi; buzul, delta ve karst bu basamakları açıklamaz.",
+     "l": 2,
+     "k": "Deniz sekileri; göreli deniz seviyesi değişimi"
+    },
+    {
+     "q": "Volkan türü ile oluşturan magmanın özelliği eşleştirmelerinden hangisi doğrudur?",
+     "o": [
+      "Kalkan volkanı — silisçe zengin, viskoz riyolitik magma",
+      "Tabakalı (strato) volkan — yalnız akışkan bazaltik lav akıntıları",
+      "Lav platosu — patlayıcı piroklastik püskürmeler",
+      "Kül-cüruf konisi — geniş alanlara yayılan çatlak püskürmeleri",
+      "Kalkan volkanı — silisçe fakir, akışkan bazaltik magma"
+     ],
+     "a": 4,
+     "e": "Silisçe fakir bazaltik magma düşük viskoziteli olduğundan gaz kolayca kaçar; lav uzaklara akarak yamaç eğimi az, geniş kalkan volkanları (Hawaii) ve çatlak püskürmeleriyle lav platoları oluşturur. Silisçe zengin andezitik-riyolitik magma viskozdur, gaz sıkışır ve patlayıcı püskürmeler lav ile piroklastik katmanların ardalandığı dik yamaçlı tabakalı volkanları kurar. Kül-cüruf konileri küçük ve dik yamaçlıdır.",
+     "l": 2,
+     "k": "Volkan tipleri; magma viskozitesi"
+    },
+    {
+     "q": "Magmanın silis (SiO₂) oranı arttıkça,\nI. Magmanın viskozitesi artar.\nII. Gazın magmadan kolayca kaçması zorlaşır ve püskürme daha patlayıcı olur.\nIII. Oluşan lav daha uzak mesafelere akar.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Silis tetrahedronları magmada zincir ve ağlar oluşturarak akmaya direnci, yani viskoziteyi artırır; I doğrudur. Viskoz magmada gaz kabarcıkları kolay kaçamaz, basınç birikir ve patlayıcı püskürme ile kül, pomza ve piroklastik akıntılar oluşur; II doğrudur. Viskoz lav kısa mesafede katılaşır ve kalın lav domları yapar; uzaklara akan lav silisçe fakir bazaltik lavdır, III yanlıştır.",
+     "l": 3,
+     "k": "Magma bileşimi ve püskürme biçimi"
+    },
+    {
+     "q": "Magmanın tortul katmanları dik ya da eğik açıyla keserek sokulduğu ve katılaştığı levha biçimli derinlik kayacı kütlesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Sil",
+      "Batolit",
+      "Lakolit",
+      "Dayk",
+      "Lav akıntısı"
+     ],
+     "a": 3,
+     "e": "Dayk, magmanın katmanları keserek çatlaklar boyunca yükselip katılaşmasıyla oluşan levha biçimli sokulumdur. Sil ise katman yüzeylerine paralel sokulmuş levhadır. Batolit yüzlerce kilometrekarelik dev derinlik kütlesi, lakolit üstteki katmanları kubbe gibi kabartan mercek biçimli sokulumdur. Lav akıntısı yüzeyde katılaştığı için derinlik kütlesi değildir. Kesen-kesilen ilkesine göre dayk kestiği katmanlardan gençtir.",
+     "l": 2,
+     "k": "Derinlik (plütonik) sokulumları"
+    },
+    {
+     "q": "Van Gölü'nün batısındaki Nemrut Dağı'nın tepesinde, magma odasının püskürmelerle boşalması sonucu volkan konisinin çökmesiyle oluşmuş geniş çukurluğa ne ad verilir?",
+     "o": [
+      "Krater",
+      "Maar",
+      "Dolin",
+      "Kaldera",
+      "Sirk"
+     ],
+     "a": 3,
+     "e": "Kaldera, büyük püskürmelerle magma odası boşalan volkanın tepe kısmının çökmesiyle oluşan, çapı genellikle birkaç kilometreyi aşan çanaktır; Nemrut Kalderası'nın içinde göller bulunur. Krater püskürme bacasının ağzındaki küçük çukurdur. Maar, magma ile yeraltı suyunun etkileşimiyle oluşan patlamalı sığ çukurdur. Dolin karstik çözünmeyle, sirk buzul aşındırmasıyla oluşan çukurlardır.",
+     "l": 1,
+     "k": "Volkanik şekiller: kaldera"
+    },
+    {
+     "q": "Bir deprem istasyonunda P ve S dalgalarının varış zamanları arasında 20 saniye fark ölçülmüştür. P dalgası hızı 6 km/s, S dalgası hızı 3,5 km/s kabul edilirse istasyonun depremin odağına uzaklığı kaç km'dir?",
+     "o": [
+      "70",
+      "120",
+      "168",
+      "210",
+      "420"
+     ],
+     "a": 2,
+     "e": "İki dalga aynı d yolunu farklı sürelerde alır: d/3,5 − d/6 = 20. d × (6 − 3,5)/(6 × 3,5) = 20 ⇒ d = 20 × 21 / 2,5 = 168 km (cevap 168). 120 km yalnız P hızını 20 s ile çarpmaktır; 70 km S hızıyla çarpmaktır. Üç istasyondan bulunan uzaklıklarla çizilen çemberlerin kesişimi episantrı verir (üçgenleme).",
+     "l": 3,
+     "k": "Episantr uzaklığı: d = Δt × Vp × Vs / (Vp − Vs)"
+    },
+    {
+     "q": "Büyüklüğü (moment magnitüdü) 7,0 olan bir depremde açığa çıkan enerji, büyüklüğü 5,0 olan bir depremdekinin yaklaşık kaç katıdır?",
+     "o": [
+      "2",
+      "20",
+      "100",
+      "1000",
+      "10000"
+     ],
+     "a": 3,
+     "e": "Büyüklük ölçeği logaritmiktir: bir birimlik artış kaydedilen dalga genliğinde 10 kat, açığa çıkan enerjide yaklaşık 10^1,5 ≈ 32 kat artış demektir. İki birimlik farkta enerji 10^3 = 1000 kat artar (cevap 1000). 100 kat genlik artışıdır; enerjiyle karıştırılmamalıdır. 2 ise ölçeğin doğrusal sanılmasından doğar. Bu yüzden 7 büyüklüğündeki bir deprem 5'lik depremden yaklaşık bin kat daha fazla enerji açığa çıkarır.",
+     "l": 2,
+     "k": "Deprem büyüklüğü ve enerji ilişkisi"
+    },
+    {
+     "q": "Deprem büyüklüğü (magnitüd) ile deprem şiddeti arasındaki fark aşağıdakilerin hangisinde doğru verilmiştir?",
+     "o": [
+      "Büyüklük depremde açığa çıkan enerjiyi gösteren tek bir değerdir; şiddet ise depremin belirli bir yerdeki gözlenen etkisidir ve yerden yere değişir.",
+      "Büyüklük yerden yere değişir, şiddet her yerde aynıdır.",
+      "Şiddet sismograf kayıtlarından hesaplanan logaritmik bir değerdir.",
+      "Büyüklük Romen rakamlarıyla, şiddet ondalık sayılarla ifade edilir.",
+      "Büyüklük ve şiddet aynı kavramın farklı adlarıdır."
+     ],
+     "a": 0,
+     "e": "Büyüklük (Richter yerel büyüklüğü, moment büyüklüğü Mw) sismograf kayıtlarından hesaplanan, enerjiyle ilişkili ve deprem başına tek olan ondalıklı bir değerdir. Şiddet ise binalardaki hasar, insanların hissetmesi ve zemindeki etkilere göre Romen rakamlarıyla (MSK, Değiştirilmiş Mercalli, EMS-98) verilir; uzaklık, zemin ve yapı kalitesine göre yerden yere değişir.",
+     "l": 1,
+     "k": "Büyüklük-şiddet ayrımı"
+    },
+    {
+     "q": "Deprem dalgalarıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "S dalgaları P dalgalarından hızlıdır ve istasyonlara ilk olarak ulaşır.",
+      "P dalgaları boyuna dalgalardır; katı, sıvı ve gaz ortamda yayılır.",
+      "S dalgaları enine dalgalardır ve sıvılarda yayılamaz.",
+      "Yüzey dalgaları (Love ve Rayleigh) en yavaş ama genellikle en yıkıcı dalgalardır.",
+      "Dalgaların hızı geçtikleri ortamın yoğunluğu ve esneklik özelliklerine bağlıdır."
+     ],
+     "a": 0,
+     "e": "İstasyona ilk ulaşan dalga P (primer) dalgasıdır; S (sekonder) dalgaları yaklaşık 1,7 kat daha yavaştır ve ikinci olarak gelir. Bu hız farkı sayesinde P-S varış zamanı farkından episantr uzaklığı hesaplanır. P boyuna, S enine dalgadır ve sıvıda yayılmaz; yüzey dalgaları en yavaş olmalarına karşın büyük genlikleri nedeniyle hasarın büyük kısmına yol açar.",
+     "l": 2,
+     "k": "Sismik dalga türleri"
+    },
+    {
+     "q": "Büyük bir depremden sonra episantrdan yaklaşık 104° ile 140° arasındaki açısal uzaklıklarda bulunan istasyonlara doğrudan P dalgası ulaşmamaktadır. Bu P dalgası gölge zonunun oluşmasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "P dalgalarının sıvılarda hiç yayılamaması",
+      "P dalgalarının sıvı dış çekirdeğe girerken hızlarının ani düşmesi nedeniyle kırılarak sapması",
+      "P dalgalarının yüzey dalgalarına dönüşmesi",
+      "Okyanusların P dalgalarını soğurması",
+      "Litosferin bu uzaklıklarda kesintiye uğraması"
+     ],
+     "a": 1,
+     "e": "P dalgaları sıvıda yayılabilir; ancak katı mantodan sıvı dış çekirdeğe geçerken hızları ani azalır ve dalgalar çekirdeğe doğru kırılarak sapar. Bu kırılma yaklaşık 104°–140° arasında doğrudan P dalgası ulaşmayan bir gölge zonu yaratır. S dalgaları ise sıvıda yayılmadığından 104°'nin ötesinde geniş bir gölge zonu oluşturur. P gölge zonu çekirdeğin sınırını, iç çekirdekten gelen zayıf yansımalar ise Lehmann süreksizliğini ortaya koymuştur.",
+     "l": 3,
+     "k": "P dalgası gölge zonu; kırılma"
+    },
+    {
+     "q": "6 Şubat 2023'te Kahramanmaraş merkezli iki büyük depremin oluştuğu fay sistemi ve bu sistemin hareket türü aşağıdakilerin hangisinde birlikte doğru verilmiştir?",
+     "o": [
+      "Doğu Anadolu Fay Zonu — sol yanal doğrultu atımlı",
+      "Kuzey Anadolu Fay Zonu — sağ yanal doğrultu atımlı",
+      "Doğu Anadolu Fay Zonu — normal fay",
+      "Batı Anadolu graben sistemi — normal fay",
+      "Ölü Deniz Fay Zonu — ters (bindirme) fay"
+     ],
+     "a": 0,
+     "e": "6 Şubat 2023 Pazarcık ve Elbistan depremleri Doğu Anadolu Fay Zonu ve bağlantılı kollar üzerinde gelişmiştir. Bu fay zonu Arap levhasının kuzeye ilerlemesiyle Anadolu bloğunun batıya kaçışını karşılayan sol yanal doğrultu atımlı bir sistemdir. Kuzey Anadolu Fay Zonu sağ yanal doğrultu atımlıdır; Batı Anadolu grabenleri normal faylarla sınırlanır. Ölü Deniz Fay Zonu da sol yanal karakterlidir, bindirme değildir.",
+     "l": 1,
+     "k": "Doğu Anadolu Fay Zonu; 6 Şubat 2023 depremleri (AFAD)"
+    },
+    {
+     "q": "Granit ve bazalt aynı mineral grubundan oluşmasa da en belirgin dokusal farkları kristal boyutudur. Granitte kristallerin iri, bazaltta çok küçük olmasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Granitin yer altında derinde yavaş soğuması, bazaltın yüzeyde ya da yüzeye yakın hızla soğuması",
+      "Granitin tortul, bazaltın magmatik kökenli olması",
+      "Granitin başkalaşım sırasında yeniden kristallenmesi",
+      "Bazaltın suda çökelerek oluşması",
+      "Granitin daha yüksek sıcaklıkta katılaşması"
+     ],
+     "a": 0,
+     "e": "Magmanın soğuma hızı kristallerin büyüyebileceği süreyi belirler. Derinde yavaş soğuyan magmada iri kristaller gelişir (granit, gabro, diyorit gibi derinlik kayaçları); yüzeyde hızla soğuyan lavda kristaller çok küçük kalır ya da hiç oluşmaz (bazalt, andezit, obsidyen). Granit ve bazaltın ikisi de magmatik kökenlidir; bazalt su içinde çökelme ürünü değildir. Granit bazalttan daha düşük sıcaklıkta katılaşır.",
+     "l": 2,
+     "k": "Magmatik kayaçlar; soğuma hızı-doku ilişkisi"
+    },
+    {
+     "q": "Ana kayaç ile başkalaşım sonucu dönüştüğü kayaç eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Kalker — mermer",
+      "Kumtaşı — kuvarsit",
+      "Şeyl (kiltaşı) — arduvaz",
+      "Bazalt — mermer",
+      "Granit — gnays"
+     ],
+     "a": 3,
+     "e": "Mermer, kalker ya da dolomit gibi karbonatlı kayaçların ısı ve basınç altında yeniden kristallenmesiyle oluşur; bazaltın başkalaşımı yeşilşist ve amfibolit gibi kayaçlar verir. Kumtaşı kuvarsite, kiltaşı ya da şeyl artan başkalaşım derecesiyle arduvaza (sleyt), sonra şiste dönüşür; granit yönlenmiş bantlı gnaysa dönüşür. Başkalaşımda kayaç ergimeden, katı halde değişir.",
+     "l": 2,
+     "k": "Başkalaşım (metamorfik) kayaçlar"
+    },
+    {
+     "q": "Pamukkale'deki beyaz basamaklar, kalsiyum bikarbonatlı sıcak su kaynaklarından çıkan suyun karbondioksit kaybederek kalsiyum karbonat çökeltmesiyle oluşmuştur. Bu kayacın türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Derinlik magmatik kayacı",
+      "Kimyasal tortul kayaç (traverten)",
+      "Yüzey magmatik kayacı",
+      "Kırıntılı tortul kayaç",
+      "Başkalaşım kayacı"
+     ],
+     "a": 1,
+     "e": "Traverten, sudaki çözünmüş kalsiyum karbonatın basınç düşmesi, ısınma ya da CO₂ kaybıyla çökelmesi sonucu oluşan kimyasal tortul kayaçtır; Pamukkale bunun dünyaca bilinen örneğidir. Kırıntılı tortul kayaçlar (konglomera, kumtaşı) aşınmış kayaç parçalarının taşınıp çimentolanmasıyla oluşur. Magmatik kayaçlar magmadan, başkalaşım kayaçları mevcut kayaçların ısı-basınçla değişmesinden oluşur.",
+     "l": 1,
+     "k": "Tortul kayaçlar: kimyasal (traverten)"
+    },
+    {
+     "q": "Aşağıdaki kayaçlardan hangisi organik kökenli tortul kayaçtır?",
+     "o": [
+      "Konglomera",
+      "Kaya tuzu",
+      "Kumtaşı",
+      "Jips",
+      "Taşkömürü"
+     ],
+     "a": 4,
+     "e": "Taşkömürü, bataklıklarda biriken bitki kalıntılarının oksijensiz ortamda gömülüp basınç ve sıcaklıkla kömürleşmesiyle oluşan organik tortul kayaçtır; tebeşir ve resif kalkerleri de canlı kalıntılarından oluşur. Konglomera ve kumtaşı kırıntılı tortuldur. Kaya tuzu ve jips, kapalı havzalarda suyun buharlaşmasıyla çözünmüş tuzların çökelmesi sonucu oluşan kimyasal tortullardır (evaporit).",
+     "l": 2,
+     "k": "Tortul kayaçlar: organik"
+    },
+    {
+     "q": "Kayaç döngüsüyle ilgili,\nI. Magmatik bir kayaç yüzeyde ayrışıp aşınarak tortul kayaca dönüşebilir.\nII. Tortul bir kayaç ergimeden, yüksek ısı ve basınç altında başkalaşım kayacına dönüşebilir.\nIII. Başkalaşım kayaçları yalnız ergiyerek magmatik kayaca dönüşebilir; aşınıp tortul kayaç oluşturamaz.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Kayaç döngüsü doğrusal değil, çok yönlüdür. Yüzeye çıkan her kayaç (magmatik, tortul ya da başkalaşım) ayrışma, aşınma, taşınma ve birikme ile tortul kayaca dönüşebilir; I doğrudur, III yanlıştır. Gömülme ve dağ oluşumu sırasında artan ısı ve basınç, ergime olmadan katı halde başkalaşıma yol açar; II doğrudur. Ergime gerçekleşirse magma ve yeni magmatik kayaçlar oluşur.",
+     "l": 3,
+     "k": "Kayaç döngüsü"
+    },
+    {
+     "q": "Bir mineral pencere camını (sertlik yaklaşık 5,5) çizebilmekte, ancak kuvars tarafından çizilmektedir. Mohs sertlik ölçeğine göre bu mineral aşağıdakilerden hangisi olabilir?",
+     "o": [
+      "Talk",
+      "Ortoklas",
+      "Kalsit",
+      "Topaz",
+      "Elmas"
+     ],
+     "a": 1,
+     "e": "Mohs ölçeği sırasıyla talk (1), alçıtaşı (2), kalsit (3), florit (4), apatit (5), ortoklas (6), kuvars (7), topaz (8), korindon (9) ve elmastan (10) oluşur. Camı çizip kuvars tarafından çizilen mineralin sertliği 5,5 ile 7 arasındadır; ortoklas (6) bu koşulu sağlar. Talk ve kalsit camı çizemez; topaz ve elmas kuvarstan serttir, kuvars onları çizemez.",
+     "l": 2,
+     "k": "Mohs sertlik ölçeği"
+    },
+    {
+     "q": "Bir arkeolojik kazıda bulunan odun kömüründe başlangıçtaki karbon-14 miktarının 1/8'i kaldığı belirlenmiştir. Karbon-14'ün yarı ömrü 5730 yıl kabul edilirse örneğin yaşı kaç yıldır?",
+     "o": [
+      "5730",
+      "11.460",
+      "17.190",
+      "22.920",
+      "45.840"
+     ],
+     "a": 2,
+     "e": "Her yarı ömürde kalan miktar yarıya iner: 1 → 1/2 → 1/4 → 1/8. 1/8'e inmek için üç yarı ömür geçmelidir: 3 × 5730 = 17.190 yıl (cevap 17.190). 45.840 yıl, paydadaki 8'i yarı ömür sayısı sanmaktır; 22.920 yıl dört yarı ömre (1/16) karşılık gelir. Karbon-14 yalnız organik maddelerde ve yaklaşık 50.000 yıla kadar kullanılabilir; daha yaşlı kayaçlar için U-Pb, K-Ar gibi yöntemler kullanılır.",
+     "l": 3,
+     "k": "Radyometrik yaşlandırma; yarı ömür"
+    },
+    {
+     "q": "Bir yarmada alttan üste doğru A, B ve C tortul katmanları yatay olarak dizilmiştir. Bir D daykı A ve B katmanlarını kesmekte, ancak C katmanının altında sona ermekte ve C katmanı D'nin aşınmış üst yüzeyini örtmektedir. Oluşum sırası en eskiden en gence doğru hangisidir?",
+     "o": [
+      "D, A, B, C",
+      "A, B, D, C",
+      "A, B, C, D",
+      "C, B, A, D",
+      "A, D, B, C"
+     ],
+     "a": 1,
+     "e": "Süperpozisyon ilkesine (Steno) göre bozulmamış katmanlarda alttaki üsttekinden yaşlıdır: A, sonra B, sonra C. Kesen-kesilen ilişkisi ilkesine göre bir dayk kestiği katmanlardan gençtir; D, A ve B'yi kestiğinden onlardan gençtir. C katmanı D'yi örttüğüne ve kesilmediğine göre D'den sonra çökelmiştir. Sıra A, B, D, C olur. D'yi en başa ya da en sona koyan seçenekler bu iki ilkeden birini ihlal eder.",
+     "l": 3,
+     "k": "Göreli yaşlandırma: süperpozisyon, kesen-kesilen ilişkisi"
+    },
+    {
+     "q": "Kılavuz fosil ile işaret ettiği jeolojik zaman eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Trilobit — Paleozoyik",
+      "Ammonit — Mesozoyik",
+      "Nummulit — Senozoyik",
+      "Trilobit — Senozoyik",
+      "Dinozor kalıntıları — Mesozoyik"
+     ],
+     "a": 3,
+     "e": "Kılavuz fosiller geniş alana yayılmış, kısa zaman aralığında yaşamış ve kolay tanınan canlıların fosilleridir. Trilobitler yalnız Paleozoyik'te yaşamış ve Permiyen sonundaki büyük yok oluşla ortadan kalkmıştır; Senozoyik'te bulunmaz. Ammonitler ve dinozorlar Mesozoyik'i, nummulitler Senozoyik'in Paleojen dönemini (özellikle Eosen) temsil eder.",
+     "l": 2,
+     "k": "Kılavuz fosiller; jeolojik zaman cetveli"
+    },
+    {
+     "q": "Jeolojik zamanlarla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Taşkömürü yataklarının büyük kısmı Paleozoyik'in Karbonifer döneminde oluşmuştur.",
+      "Toroslar ve Kuzey Anadolu Dağları Alp orojenezi ile şekillenmiştir.",
+      "Kuvaterner'de buzul ve buzul arası dönemler yaşanmıştır.",
+      "Zonguldak taşkömürü yatakları Senozoyik'in Neojen döneminde oluşmuştur.",
+      "Türkiye'deki linyit yataklarının çoğu Senozoyik'te (Neojen) oluşmuştur."
+     ],
+     "a": 3,
+     "e": "Zonguldak havzasındaki taşkömürü Paleozoyik'in Karbonifer döneminde, geniş bataklık ormanlarının gömülmesiyle oluşmuştur; Neojen bu nedenle yanlıştır. Türkiye'deki linyitlerin çoğu ise Senozoyik'in Neojen dönemindeki göl ve bataklık havzalarında oluşmuştur. Toroslar ve Kuzey Anadolu Dağları Mesozoyik sonundan Senozoyik'e uzanan Alp orojenezinin ürünüdür; Kuvaterner buzul dönemleriyle tanınır.",
+     "l": 1,
+     "k": "Jeolojik zamanlar ve Türkiye örnekleri"
+    },
+    {
+     "q": "Kimyasal ayrışmanın en hızlı ve en derin olduğu iklim koşulları aşağıdakilerden hangisidir?",
+     "o": [
+      "Soğuk ve kurak kutup iklimi",
+      "Sıcak ve kurak çöl iklimi",
+      "Günlük sıcaklığın sık sık 0 °C'nin altına ve üstüne geçtiği yüksek dağ iklimi",
+      "Soğuk ve kısa yazlı tundra iklimi",
+      "Yıl boyu sıcak ve yağışlı Ekvatoral iklim"
+     ],
+     "a": 4,
+     "e": "Kimyasal ayrışma çözünme, hidroliz, oksidasyon ve karbonatlaşma gibi tepkimelere dayanır; tepkimeler su varlığında ve yüksek sıcaklıkta hızlanır. Bu yüzden Ekvatoral kuşakta ayrışma örtüsü onlarca metre kalınlığa ulaşabilir. Kutup, tundra ve yüksek dağlarda donma-çözülmeye bağlı fiziksel (mekanik) ayrışma, sıcak çöllerde ise sıcaklık farkı ve tuz kristallenmesine bağlı fiziksel ayrışma baskındır.",
+     "l": 1,
+     "k": "Ayrışma türleri ve iklim"
+    },
+    {
+     "q": "Büyük bir akarsuyun bol alüvyon taşımasına karşın ağzında delta yerine geniş ve huni biçimli bir haliç (estuer) bulunmaktadır. Bunun en olası nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Akarsuyun ağızda çok yavaş akması",
+      "Kıyıda gelgit genliğinin ve akıntıların güçlü olması nedeniyle alüvyonun ağızda birikememesi",
+      "Kıyının sığ ve dalgaların zayıf olması",
+      "Denizde gelgitin hiç görülmemesi",
+      "Akarsuyun rejiminin düzenli olması"
+     ],
+     "a": 1,
+     "e": "Deltanın oluşması için akarsuyun getirdiği alüvyonun ağızda birikebilmesi gerekir: bol alüvyon, sığ kıyı ve gelgit ile kıyı akıntılarının zayıf olması. Gelgit genliğinin yüksek olduğu kıyılarda alçalan-yükselen su alüvyonu açığa taşır ve akarsu ağzı huni biçiminde genişler; bu şekle haliç denir. Thames ve Elbe ağızları örnek gösterilir. Sığ kıyı, zayıf dalga ve gelgitsizlik deltayı destekler.",
+     "l": 3,
+     "k": "Akarsu birikim şekilleri: delta-haliç"
+    },
+    {
+     "q": "Olgunluk evresindeki bir akarsuyun geçtiği bölgede tektonik yükselme gerçekleşmiştir. Aşağıdakilerden hangisi bu gençleşmenin beklenen sonuçlarından biri değildir?",
+     "o": [
+      "Akarsuyun yatağına alüvyon biriktirerek geniş taşkın ovası oluşturması",
+      "Akarsuyun yeniden derine aşındırması",
+      "Eski menderes kıvrımlarının ana kayaya gömülerek gömük menderese dönüşmesi",
+      "Vadi yamaçlarında eski taşkın ovası kalıntılarından seki (taraça) basamakları oluşması",
+      "Akarsu boyuna profilinde şelale ve çağlayan gibi kırıklar oluşması"
+     ],
+     "a": 0,
+     "e": "Yükselme, aşınım tabanı ile yatak arasındaki yükselti farkını artırır; akarsu yeniden derine aşındırmaya başlar (gençleşme). Menderesler ana kayaya gömülür, eski vadi tabanları yamaçlarda seki olarak kalır, boyuna profilde aşındırmanın geriye doğru ilerlediği kırıklar (knickpoint) belirir. Geniş taşkın ovası oluşturma ise eğimin azaldığı, yanal aşındırma ve birikimin baskın olduğu olgunluk-yaşlılık evresine aittir.",
+     "l": 3,
+     "k": "Akarsu gençleşmesi; gömük menderes, seki"
+    },
+    {
+     "q": "Kurak bölgelerde rüzgârın biriktirdiği hilal biçimli barkan kumulları için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Rüzgâr alan yamacı dik, rüzgâraltı yamacı hafif eğimlidir.",
+      "Rüzgâr alan yamacı hafif eğimli, rüzgâraltı yamacı dik olup uçları rüzgârın estiği yöne doğru uzanır.",
+      "Uçları rüzgârın geldiği yöne doğru uzanır.",
+      "Yalnız bitki örtüsünün sık olduğu alanlarda oluşur.",
+      "Rüzgârın aşındırmasıyla oluşan bir şekildir."
+     ],
+     "a": 1,
+     "e": "Barkan, kum miktarının sınırlı, rüzgâr yönünün sabit olduğu yerlerde oluşan birikim şeklidir. Kum taneleri hafif eğimli rüzgâr alan yamaçtan yukarı taşınır, tepeden dik rüzgâraltı yamaca dökülür. Kumulun kenarları ortasından hızlı ilerlediği için uçlar rüzgârın estiği yöne uzanır. Bitki örtüsü kumu tutarak parabolik kumullar oluşturur; şahit kaya ve yardang ise rüzgâr aşındırma şekilleridir.",
+     "l": 2,
+     "k": "Rüzgâr birikim şekilleri: barkan"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi buzul aşındırmasıyla oluşan bir şekil değildir?",
+     "o": [
+      "Moren",
+      "Sirk",
+      "U biçimli buzul vadisi (trog)",
+      "Hörgüç kaya",
+      "Asılı vadi"
+     ],
+     "a": 0,
+     "e": "Moren, buzulun taşıyıp eridiği yerde bıraktığı her boyuttan, boylanmamış malzemeden oluşan birikim şeklidir; yan, orta ve cephe morenleri olarak ayrılır. Sirk buzulun beslenme alanında oluşan koltuk biçimli çanak, trog buzulun aşındırdığı U profilli vadi, hörgüç kaya buzulun cilaladığı kaya tümseği, asılı vadi ise ana buzul vadisine yüksekten açılan yan vadidir; hepsi aşındırma şeklidir.",
+     "l": 1,
+     "k": "Buzul aşındırma ve birikim şekilleri"
+    },
+    {
+     "q": "Kıyıya yakın bir adanın, dalga ve kıyı akıntılarının biriktirdiği kum ve çakıllardan oluşan dar bir kordonla karaya bağlanmasıyla oluşan şekil aşağıdakilerden hangisidir?",
+     "o": [
+      "Lagün",
+      "Tombolo",
+      "Falez",
+      "Abrazyon platformu",
+      "Fiyort"
+     ],
+     "a": 1,
+     "e": "Tombolo, dalga kırılması ve kıyı akıntılarının ada ile kara arasındaki sığ alanda malzeme biriktirmesiyle oluşan, adayı karaya bağlayan kıyı oku ya da kordonudur; Türkiye'de Kapıdağ Yarımadası ve Sinop'un konumu bu oluşumla açıklanır. Lagün, kıyı kordonuyla denizden ayrılmış sığ göldür. Falez ve abrazyon platformu dalga aşındırma şekilleri, fiyort ise buzul vadisinin deniz altında kalmasıdır.",
+     "l": 1,
+     "k": "Dalga birikim şekilleri: tombolo"
+    },
+    {
+     "q": "Kıyı tipi ile oluşum biçimi eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Ria kıyı — akarsu vadilerinin deniz istilasına uğraması",
+      "Dalmaçya kıyı — kıyıya paralel uzanan dağ sıralarının kısmen deniz altında kalması",
+      "Enine kıyı — dağların kıyıya dik uzanması",
+      "Fiyort kıyı — akarsu vadilerinin deniz istilasına uğraması",
+      "Boyuna kıyı — dağların kıyıya paralel uzanması"
+     ],
+     "a": 3,
+     "e": "Fiyortlar, buzulların aşındırdığı derin U biçimli vadilerin buzul sonrası deniz seviyesi yükselmesiyle su altında kalmasıyla oluşur (Norveç, Şili). Akarsu vadilerinin deniz istilasıyla oluşan girintili kıyı ria kıyıdır; İstanbul Boğazı ve Haliç bu oluşuma örnektir. Dalmaçya kıyılarında kıyıya paralel adalar, enine kıyılarda girintili-çıkıntılı yapı, boyuna kıyılarda düz ve az girintili kıyı görülür.",
+     "l": 3,
+     "k": "Kıyı tipleri"
+    },
+    {
+     "q": "Karstik alanlarda tabanı düz ve genellikle alüvyonla örtülü, kenarları dik, birkaç kilometrekareden yüzlerce kilometrekareye ulaşabilen ve tabanındaki düdenlerle suyunu yer altına boşaltan büyük kapalı çukura ne ad verilir?",
+     "o": [
+      "Polye",
+      "Dolin",
+      "Uvala",
+      "Lapya",
+      "Obruk"
+     ],
+     "a": 0,
+     "e": "Polye karstik çukurların en büyüğüdür; kenarları dik, tabanı düz ve alüvyonlu olup suları düdenler yoluyla yer altına boşalır; Toroslarda çok sayıda polye vardır. Dolin, çözünmeyle oluşan küçük ve çanak biçimli çukurdur; dolinlerin birleşmesiyle uvala oluşur. Lapya kayaç yüzeyindeki küçük oluk ve sırtlardır. Obruk, yeraltı boşluğunun tavanının çökmesiyle oluşan dik kenarlı çukurdur.",
+     "l": 1,
+     "k": "Karstik şekiller"
+    },
+    {
+     "q": "Kalkerin çözünmesini sağlayan CaCO₃ + H₂O + CO₂ ⇌ Ca(HCO₃)₂ tepkimesi dikkate alındığında karstlaşmayla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "CO₂ miktarı azaldıkça kalkerin çözünmesi hızlanır.",
+      "Kalker saf suda karbondioksitli sudan daha hızlı çözünür.",
+      "Mağaralarda sarkıt ve dikitler, tepkimenin sola değil sağa ilerlemesiyle oluşur.",
+      "Karstlaşma yalnız granit gibi silikatlı kayaçlarda görülür.",
+      "Soğuk su daha çok CO₂ çözebildiğinden, diğer koşullar aynıyken soğuk sular kalkeri daha etkili çözebilir."
+     ],
+     "a": 4,
+     "e": "Gazların sudaki çözünürlüğü sıcaklık düştükçe artar; soğuk su daha çok CO₂ içerip daha fazla karbonik asit oluşturduğundan kalkeri daha etkili çözebilir. Bitki örtüsü ve topraktaki CO₂ de çözünmeyi artırır. Mağarada damlayan su CO₂ kaybedince tepkime sola ilerler ve CaCO₃ çökelerek sarkıt-dikit oluşur. Karstlaşma kalker, dolomit, jips ve kaya tuzu gibi çözünebilen kayaçlarda görülür.",
+     "l": 3,
+     "k": "Karstlaşmanın kimyası"
+    },
+    {
+     "q": "Bir coğrafya öğretmeni eğimi ayarlanabilen kum dolu bir tepsiye (akarsu masası) su akıtarak öğrencilerin eğim arttıkça aşındırmanın hızlandığını, suyun yavaşladığı yerde birikinti yelpazesi ve delta oluştuğunu gözlemlemesini sağlıyor. Bu etkinliğin temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Akarsuların adlarını ve uzunluklarını ezberletmek",
+      "Öğrencilerin harita çizim becerisini değerlendirmek",
+      "Uzun sürede gerçekleşen jeomorfolojik süreçleri somut bir modelle gözlemleyerek süreç ile oluşan yer şekli arasındaki ilişkiyi kavratmak",
+      "Tektonik hareketlerin nedenlerini açıklamak",
+      "Volkanik püskürme türlerini karşılaştırmak"
+     ],
+     "a": 2,
+     "e": "Jeomorfolojik süreçler insan ömrüyle kıyaslanamayacak kadar uzun sürede işler ve doğrudan gözlenmesi güçtür. Akarsu masası gibi modeller değişkenleri (eğim, su miktarı) kontrol ederek süreç-şekil ilişkisini kısa sürede görünür kılar; öğrenci hipotez kurup sınayabilir. Etkinlik ezber, harita çizimi, tektonik ya da volkanizmayla ilgili değildir; dış kuvvetlerin aşındırma-taşıma-biriktirme işlevine odaklanır.",
+     "l": 2,
+     "k": "Alan eğitimi: model ve benzetim kullanımı"
+    },
+    {
+     "q": "Bir coğrafya öğretmeni öğrencileriyle yakındaki bir akarsu vadisine arazi gezisi planlamaktadır. Aşağıdakilerden hangisi gezinin öncesinde yapılması gereken etkinliklerden biridir?",
+     "o": [
+      "Gezide yapılan gözlemleri raporlaştırıp sergilemek",
+      "Gezinin amacına uygun gözlem formu ve araştırma soruları hazırlayıp öğrencilerle paylaşmak",
+      "Gezi sonrası öğrencilerin gözlemlerini sınıfta tartışmak",
+      "Gezi alanında toplanan örnekleri sınıflandırmak",
+      "Gezi sonunda öğrencilerin ürünlerini değerlendirmek"
+     ],
+     "a": 1,
+     "e": "Arazi gezisi öncesi, sırası ve sonrası olmak üzere planlanır. Öncesinde amaç ve kazanımlar belirlenir, alan önceden incelenir, izin ve güvenlik önlemleri alınır, gözlem formu ile araştırma soruları hazırlanıp öğrencilere tanıtılır. Örnek toplama gezi sırasında; raporlama, tartışma, sınıflandırma ve ürün değerlendirme ise gezi sonrasında yapılır. Amaçsız bir gezi gözlemi gezintiye dönüştürür.",
+     "l": 3,
+     "k": "Alan eğitimi: arazi çalışması (gezi-gözlem yöntemi)"
+    },
+    {
+     "q": "Yüzyıllar boyunca duvarların yamaç aşağı yatması, ağaç gövdelerinin tabanda kavisli büyümesi ve çit direklerinin eğilmesi şeklinde kendini gösteren, gözle fark edilemeyecek kadar yavaş kütle hareketi aşağıdakilerden hangisidir?",
+     "o": [
+      "Heyelan",
+      "Kaya düşmesi",
+      "Çamur akıntısı",
+      "Çığ",
+      "Krip (toprak sürünmesi)"
+     ],
+     "a": 4,
+     "e": "Krip, toprak ve ayrışma malzemesinin donma-çözülme, ıslanma-kuruma döngüleriyle yamaç aşağı yılda milimetreler ya da santimetreler düzeyinde süzülmesidir; ağaçların kavisli gövdeleri, eğilmiş direk ve duvarlar başlıca kanıtlarıdır. Heyelan bir kayma yüzeyi üzerinde görece hızlı kütle hareketi, kaya düşmesi dik yamaçlarda serbest düşüş, çamur akıntısı suya doygun malzemenin hızlı akışıdır.",
+     "l": 1,
+     "k": "Kütle hareketleri"
+    }
+   ]
+  }
+ ]
+}
