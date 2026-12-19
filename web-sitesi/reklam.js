@@ -26,6 +26,9 @@
   // ---- Alan kataloğu (panel de bunu kullanır) ----
   var SAYFALAR = [
     ['index', 'Ana sayfa'],
+    ['netice', 'Netice'],
+    ['masaustu', 'Masaüstü programlar'],
+    ['fiyatlar', 'Fiyatlar'],
     ['ozellikler', 'Özellikler ve fiyatlar'],
     ['ornek-raporlar', 'Kılavuz ve örnekler'],
     ['ekranlar', 'Ekranlar'],

@@ -1,0 +1,97 @@
+"""Netice ailesinin (Netice, Netice Sınav, Netice Kolluk) mağaza bağlantıları tek yerde.
+
+Sitede resmî mağaza rozetleri iki yerde üretilir:
+  * altbilgide "Uygulamalarımızı indirin" bandı (menu.py çağırır),
+  * sayfalarda <!-- magaza:<uygulama> --> ... <!-- /magaza --> işaretleri arası.
+Rozet görselleri img/<magaza>_tr.(svg|png) yazılır; yayında cevir.py bunları
+assets/badges içindeki o dilin resmî rozetiyle değiştirir.
+
+Bir uygulamanın mağaza kimliği belli olunca (App Store id, Microsoft Store id)
+yalnız aşağıdaki MAGAZA sözlüğünü düzeltin ve `python3 tool/site/menu.py web-sitesi`
+çalıştırın; sitedeki bütün rozetler kendiliğinden güncellenir.
+GECICI işaretli bağlantılar mağazanın arama sayfasını açar (kimlik henüz bilinmiyor).
+"""
+import re
+
+GECICI = 'arama'  # kimliği bilinmeyen bağlantılar mağaza aramasına gider
+
+MAGAZA = {
+    'netice': {
+        'ad': 'Netice', 'sayfa': 'netice.html', 'simge': 'img/simge.png',
+        'kim': 'Öğretmen ve kurumlar için',
+        'android': 'https://play.google.com/store/apps/details?id=com.netice.netice',
+        'ios': 'https://apps.apple.com/app/id6838423827',
+        'windows': 'https://apps.microsoft.com/detail/9NWZCSG73NHL',
+        'mac': 'https://apps.apple.com/app/id6838423827',
+    },
+    'sinav': {
+        'ad': 'Netice Sınav', 'sayfa': 'sinav.html', 'simge': 'img/sinav/simge.png',
+        'kim': 'Öğrenci ve adaylar için',
+        'android': 'https://play.google.com/store/apps/details?id=com.netice.sinav',
+        # GECICI: App Store ve Microsoft Store kimlikleri gelince değiştirin.
+        'ios': 'https://apps.apple.com/tr/search?term=Netice%20S%C4%B1nav',
+        'windows': 'https://apps.microsoft.com/search?query=Netice%20S%C4%B1nav',
+        'mac': 'https://apps.apple.com/tr/search?term=Netice%20S%C4%B1nav',
+    },
+    'kolluk': {
+        'ad': 'Netice Kolluk', 'sayfa': 'netice-kolluk.html', 'simge': 'img/sinav/kolluk_simge.png',
+        'kim': 'Kolluk ve askerî personel için',
+        'android': 'https://play.google.com/store/apps/details?id=com.netice.kolluk',
+        # GECICI: App Store ve Microsoft Store kimlikleri gelince değiştirin.
+        'ios': 'https://apps.apple.com/tr/search?term=Netice%20Kolluk',
+        'windows': 'https://apps.microsoft.com/search?query=Netice%20Kolluk',
+        'mac': 'https://apps.apple.com/tr/search?term=Netice%20Kolluk',
+    },
+}
+
+# (anahtar, rozet görseli, mağaza adı) — sıra: App Store, Google Play, Microsoft Store, Mac App Store
+ROZET = [
+    ('ios', 'img/app_store_tr.svg', "App Store'dan"),
+    ('android', 'img/google_play_tr.png', "Google Play'den"),
+    ('windows', 'img/microsoft_tr.svg', "Microsoft Store'dan"),
+    ('mac', 'img/mac_app_store_tr.svg', "Mac App Store'dan"),
+]
+
+
+def ek(ad):
+    """Türkçe ünlü uyumuyla -'ı/-'i/-'u/-'ü eki: Netice'yi, Netice Sınav'ı, Netice Kolluk'u."""
+    son = [c for c in ad.lower() if c in 'aıoueiöü'][-1]
+    unlu = {'a': 'ı', 'ı': 'ı', 'o': 'u', 'u': 'u', 'e': 'i', 'i': 'i', 'ö': 'ü', 'ü': 'ü'}[son]
+    return ad + "'" + ('y' if ad[-1].lower() in 'aıoueiöü' else '') + unlu
+
+
+KUME = {'': ('ios', 'android', 'windows', 'mac'), 'masaustu': ('windows', 'mac'), 'telefon': ('ios', 'android')}
+
+
+def rozetler(uyg, sinif='badges magaza', kume=''):
+    m = MAGAZA[uyg]
+    adi = ek(m['ad'])
+    parca = []
+    for anahtar, gorsel, magaza in ROZET:
+        if anahtar not in KUME[kume]:
+            continue
+        parca.append(f'<a href="{m[anahtar]}" target="_blank" rel="noopener">'
+                     f'<img src="{gorsel}" alt="{adi} {magaza} indirin" height="40"></a>')
+    return f'<div class="{sinif}" data-uygulama="{uyg}">' + ''.join(parca) + '</div>'
+
+
+def isaretleri_doldur(s):
+    """<!-- magaza:netice --> ... <!-- /magaza --> arasını o uygulamanın rozetleriyle yeniden yazar.
+    <!-- magaza:netice:masaustu --> yalnız Windows ve Mac, <!-- magaza:netice:telefon --> yalnız App Store ve Google Play."""
+    return re.sub(r'<!-- magaza:(\w+)(?::(\w+))? -->.*?<!-- /magaza -->',
+                  lambda x: (f'<!-- magaza:{x.group(1)}{":" + x.group(2) if x.group(2) else ""} -->'
+                             f'{rozetler(x.group(1), kume=x.group(2) or "")}<!-- /magaza -->'), s, flags=re.S)
+
+
+def indir_bandi():
+    """Altbilgideki üç uygulamanın resmî mağaza bağlantıları."""
+    kartlar = []
+    for uyg, m in MAGAZA.items():
+        kartlar.append(
+            f'<div class="f-uyg f-{uyg}"><a class="f-uyg-ad" href="{m["sayfa"]}">'
+            f'<img src="{m["simge"]}" alt="" width="40" height="40" aria-hidden="true">'
+            f'<span><b>{m["ad"]}</b><small>{m["kim"]}</small></span></a>'
+            + rozetler(uyg, 'f-rozet') + '</div>')
+    return ('<div class="wrap f-indir-bant"><span class="f-baslik">Uygulamalarımızı indirin</span>'
+            '<p class="f-indir-acik">Telefon, tablet ve bilgisayar için ücretsiz; her biri o cihazın resmî mağazasından iner.</p>'
+            '<div class="f-uyg-liste">' + ''.join(kartlar) + '</div></div>')
