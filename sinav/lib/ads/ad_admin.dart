@@ -1,3 +1,4 @@
+import '../core/flavor.dart';
 import 'dart:convert';
 import 'dart:io';
 
@@ -210,7 +211,8 @@ class AdAdmin extends ChangeNotifier {
     save();
   }
 
-  static String newId() => 's${DateTime.now().millisecondsSinceEpoch.toRadixString(36)}';
+  /// Kimlik öneki uygulamaya göre (s: Netice Sınav, k: Netice Kolluk); sayaçta karışmaz.
+  static String newId() => '${AppFlavor.kolluk ? 'k' : 's'}${DateTime.now().millisecondsSinceEpoch.toRadixString(36)}';
 
   /// Seçilen dosyayı taslak klasörüne yazar.
   static int _importSeq = 0;
