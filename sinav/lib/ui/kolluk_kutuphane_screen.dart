@@ -16,6 +16,7 @@ import '../l10n/l10n.dart';
 import 'theme.dart';
 import 'topic_screen.dart';
 import 'widgets.dart';
+import 'yazi_ayari.dart';
 
 String _gun(DateTime? d) => d == null ? '' : '${d.day.toString().padLeft(2, '0')}.${d.month.toString().padLeft(2, '0')}.${d.year}';
 
@@ -767,6 +768,7 @@ class _OkuyucuState extends State<KollukMevzuatScreen> {
       appBar: AppBar(
         title: Text(m.gorunenKisa, maxLines: 1, overflow: TextOverflow.ellipsis),
         actions: [
+          const YaziAyariDugmesi(),
           IconButton(
             key: const ValueKey('okuyucu-bul'),
             tooltip: tr('Metinde bul'),

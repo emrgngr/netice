@@ -82,6 +82,172 @@ flutter:
         - asset: assets/fonts/Andika-Regular.ttf
         - asset: assets/fonts/Andika-Bold.ttf
           weight: 700
+    # Okuma ve ses › Yazı tipi: ek okuma yazı tipleri (Latin + Türkçe alt kümesi).
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/extra/Inter-Regular.ttf
+        - asset: assets/fonts/extra/Inter-Bold.ttf
+          weight: 700
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/extra/Roboto-Regular.ttf
+        - asset: assets/fonts/extra/Roboto-Bold.ttf
+          weight: 700
+    - family: Lato
+      fonts:
+        - asset: assets/fonts/extra/Lato-Regular.ttf
+        - asset: assets/fonts/extra/Lato-Bold.ttf
+          weight: 700
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/extra/Nunito-Regular.ttf
+        - asset: assets/fonts/extra/Nunito-Bold.ttf
+          weight: 700
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/extra/Montserrat-Regular.ttf
+        - asset: assets/fonts/extra/Montserrat-Bold.ttf
+          weight: 700
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/extra/Poppins-Regular.ttf
+        - asset: assets/fonts/extra/Poppins-Bold.ttf
+          weight: 700
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/extra/Manrope-Regular.ttf
+        - asset: assets/fonts/extra/Manrope-Bold.ttf
+          weight: 700
+    - family: Mulish
+      fonts:
+        - asset: assets/fonts/extra/Mulish-Regular.ttf
+        - asset: assets/fonts/extra/Mulish-Bold.ttf
+          weight: 700
+    - family: WorkSans
+      fonts:
+        - asset: assets/fonts/extra/WorkSans-Regular.ttf
+        - asset: assets/fonts/extra/WorkSans-Bold.ttf
+          weight: 700
+    - family: PTSans
+      fonts:
+        - asset: assets/fonts/extra/PTSans-Regular.ttf
+        - asset: assets/fonts/extra/PTSans-Bold.ttf
+          weight: 700
+    - family: IBMPlexSans
+      fonts:
+        - asset: assets/fonts/extra/IBMPlexSans-Regular.ttf
+        - asset: assets/fonts/extra/IBMPlexSans-Bold.ttf
+          weight: 700
+    - family: DMSans
+      fonts:
+        - asset: assets/fonts/extra/DMSans-Regular.ttf
+        - asset: assets/fonts/extra/DMSans-Bold.ttf
+          weight: 700
+    - family: Figtree
+      fonts:
+        - asset: assets/fonts/extra/Figtree-Regular.ttf
+        - asset: assets/fonts/extra/Figtree-Bold.ttf
+          weight: 700
+    - family: Raleway
+      fonts:
+        - asset: assets/fonts/extra/Raleway-Regular.ttf
+        - asset: assets/fonts/extra/Raleway-Bold.ttf
+          weight: 700
+    - family: TitilliumWeb
+      fonts:
+        - asset: assets/fonts/extra/TitilliumWeb-Regular.ttf
+        - asset: assets/fonts/extra/TitilliumWeb-Bold.ttf
+          weight: 700
+    - family: Barlow
+      fonts:
+        - asset: assets/fonts/extra/Barlow-Regular.ttf
+        - asset: assets/fonts/extra/Barlow-Bold.ttf
+          weight: 700
+    - family: Quicksand
+      fonts:
+        - asset: assets/fonts/extra/Quicksand-Regular.ttf
+        - asset: assets/fonts/extra/Quicksand-Bold.ttf
+          weight: 700
+    - family: VarelaRound
+      fonts:
+        - asset: assets/fonts/extra/VarelaRound-Regular.ttf
+        - asset: assets/fonts/extra/VarelaRound-Bold.ttf
+          weight: 700
+    - family: Hind
+      fonts:
+        - asset: assets/fonts/extra/Hind-Regular.ttf
+        - asset: assets/fonts/extra/Hind-Bold.ttf
+          weight: 700
+    - family: Comfortaa
+      fonts:
+        - asset: assets/fonts/extra/Comfortaa-Regular.ttf
+        - asset: assets/fonts/extra/Comfortaa-Bold.ttf
+          weight: 700
+    - family: NotoSerif
+      fonts:
+        - asset: assets/fonts/extra/NotoSerif-Regular.ttf
+        - asset: assets/fonts/extra/NotoSerif-Bold.ttf
+          weight: 700
+    - family: Literata
+      fonts:
+        - asset: assets/fonts/extra/Literata-Regular.ttf
+        - asset: assets/fonts/extra/Literata-Bold.ttf
+          weight: 700
+    - family: PTSerif
+      fonts:
+        - asset: assets/fonts/extra/PTSerif-Regular.ttf
+        - asset: assets/fonts/extra/PTSerif-Bold.ttf
+          weight: 700
+    - family: LibreBaskerville
+      fonts:
+        - asset: assets/fonts/extra/LibreBaskerville-Regular.ttf
+        - asset: assets/fonts/extra/LibreBaskerville-Bold.ttf
+          weight: 700
+    - family: Bitter
+      fonts:
+        - asset: assets/fonts/extra/Bitter-Regular.ttf
+        - asset: assets/fonts/extra/Bitter-Bold.ttf
+          weight: 700
+    - family: RobotoSlab
+      fonts:
+        - asset: assets/fonts/extra/RobotoSlab-Regular.ttf
+        - asset: assets/fonts/extra/RobotoSlab-Bold.ttf
+          weight: 700
+    - family: ZillaSlab
+      fonts:
+        - asset: assets/fonts/extra/ZillaSlab-Regular.ttf
+        - asset: assets/fonts/extra/ZillaSlab-Bold.ttf
+          weight: 700
+    - family: CrimsonPro
+      fonts:
+        - asset: assets/fonts/extra/CrimsonPro-Regular.ttf
+        - asset: assets/fonts/extra/CrimsonPro-Bold.ttf
+          weight: 700
+    - family: Alegreya
+      fonts:
+        - asset: assets/fonts/extra/Alegreya-Regular.ttf
+        - asset: assets/fonts/extra/Alegreya-Bold.ttf
+          weight: 700
+    - family: PatrickHand
+      fonts:
+        - asset: assets/fonts/extra/PatrickHand-Regular.ttf
+        - asset: assets/fonts/extra/PatrickHand-Bold.ttf
+          weight: 700
+    - family: RobotoMono
+      fonts:
+        - asset: assets/fonts/extra/RobotoMono-Regular.ttf
+        - asset: assets/fonts/extra/RobotoMono-Bold.ttf
+          weight: 700
+    - family: JetBrainsMono
+      fonts:
+        - asset: assets/fonts/extra/JetBrainsMono-Regular.ttf
+        - asset: assets/fonts/extra/JetBrainsMono-Bold.ttf
+          weight: 700
+    - family: CourierPrime
+      fonts:
+        - asset: assets/fonts/extra/CourierPrime-Regular.ttf
+        - asset: assets/fonts/extra/CourierPrime-Bold.ttf
+          weight: 700
     # Açılış ekranındaki büyük "SINAV" yazısı.
     - family: Anton
       fonts:
