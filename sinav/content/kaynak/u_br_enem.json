@@ -1032,6 +1032,764 @@
    ]
   },
   {
+   "id": "ubr_quimica_biologia",
+   "title": "Química e Biologia para o ENEM e a FUVEST: estequiometria, soluções, termoquímica, eletroquímica, orgânica e ambiental; citologia, genética, ecologia, fisiologia e evolução",
+   "minutes": 15,
+   "kaynak": "INEP — Matriz de Referência do ENEM (Ciências da Natureza e suas Tecnologias: objetos de conhecimento de Química e Biologia); FUVEST — Guia do Vestibular (conhecimentos gerais); BNCC — Ciências da Natureza",
+   "summary": [
+    [
+     "Estequiometria",
+     "A equação balanceada dá a proporção em mols; converte-se massa em mol (n = m/M), aplica-se a proporção e volta-se para a grandeza pedida. Reagente limitante, pureza e rendimento são as variações mais cobradas."
+    ],
+    [
+     "Soluções",
+     "Concentração comum C = m/V (g/L), concentração em quantidade de matéria M = n/V (mol/L), porcentagem e ppm. Na diluição o número de mols se conserva (C1·V1 = C2·V2); na mistura de soluções do mesmo soluto somam-se os mols; na titulação usam-se as proporções da neutralização."
+    ],
+    [
+     "Termoquímica",
+     "ΔH < 0 indica processo exotérmico e ΔH > 0, endotérmico. A lei de Hess soma etapas (invertendo sinal e multiplicando coeficientes quando necessário); energias de ligação: ΔH = energia para quebrar ligações dos reagentes − energia liberada na formação das ligações dos produtos."
+    ],
+    [
+     "Eletroquímica",
+     "Na pilha, o eletrodo de maior potencial de redução é o cátodo (reduz) e o de menor é o ânodo (oxida); ddp = E°maior − E°menor. Na eletrólise a energia elétrica força a reação; a massa depositada sai de Q = i·t e de 1 mol de elétrons = 96 500 C."
+    ],
+    [
+     "Orgânica e ambiental",
+     "Funções (álcool, ácido carboxílico, éster, amina, cetona), isomeria plana e geométrica, polímeros de adição e de condensação. Na química ambiental: efeito estufa, destruição do ozônio por CFC, chuva ácida, eutrofização e combustão incompleta."
+    ],
+    [
+     "Citologia",
+     "Membrana plasmática com transporte passivo (difusão, osmose) e ativo (bomba de sódio e potássio). Ribossomos e retículo granuloso sintetizam proteínas, o complexo golgiense as empacota, mitocôndrias fazem respiração celular. Mitose mantém o número de cromossomos; meiose o reduz à metade e gera variabilidade."
+    ],
+    [
+     "Genética",
+     "Código genético: DNA → RNA mensageiro → proteína. Primeira e segunda leis de Mendel, alelos múltiplos (sistema ABO), herança ligada ao X e equilíbrio de Hardy-Weinberg (p² + 2pq + q² = 1). Probabilidade: \"e\" multiplica, \"ou\" soma."
+    ],
+    [
+     "Ecologia",
+     "Fluxo de energia unidirecional com perda a cada nível (cerca de 10% passa adiante), ciclos da matéria (carbono, nitrogênio), relações ecológicas harmônicas e desarmônicas, sucessão ecológica e impactos humanos como eutrofização e biomagnificação."
+    ],
+    [
+     "Fisiologia humana",
+     "Digestão (bile emulsifica gorduras, enzimas pancreáticas e intestinais), circulação dupla e completa, controle hormonal da glicemia por insulina e glucagon, função renal regulada pelo ADH e imunidade com linfócitos B e plasmócitos produzindo anticorpos."
+    ],
+    [
+     "Evolução",
+     "Seleção natural atua sobre variabilidade preexistente (mutação e recombinação). Órgãos homólogos indicam ancestralidade comum (divergência); análogos, apenas mesma função (convergência). Especiação alopátrica começa com isolamento geográfico e termina em isolamento reprodutivo."
+    ]
+   ],
+   "mustKnow": [
+    "n = m/M; proporção da equação é sempre em mols; o reagente que acaba primeiro é o limitante e define a quantidade de produto.",
+    "C (g/L) = m/V; M (mol/L) = n/V; diluição: C1·V1 = C2·V2; mistura do mesmo soluto: M final = (n1 + n2)/(V1 + V2).",
+    "pH = −log[H+]; diluir um ácido forte 10 vezes aumenta o pH em 1 unidade.",
+    "Lei de Hess: inverter a equação inverte o sinal de ΔH; multiplicar coeficientes multiplica ΔH.",
+    "ΔH por energias de ligação = Σ(ligações rompidas nos reagentes) − Σ(ligações formadas nos produtos).",
+    "Pilha: cátodo = maior E° de redução (ganha massa); ânodo = menor E° (corrói); ddp = E°cátodo − E°ânodo. Metal de sacrifício é o mais reativo.",
+    "Eletrólise: Q = i·t; 1 mol de elétrons = 96 500 C (constante de Faraday).",
+    "Ésteres (aromas de frutas) vêm de ácido carboxílico + álcool; isomeria geométrica exige ligação dupla com ligantes diferentes em cada carbono.",
+    "Hemácia em solução hipotônica incha e pode sofrer hemólise; em solução hipertônica murcha (crenação).",
+    "Hardy-Weinberg: p + q = 1 e p² + 2pq + q² = 1; heterozigotos = 2pq.",
+    "Energia: cerca de 10% passa de um nível trófico ao seguinte; poluentes não biodegradáveis se acumulam no topo (biomagnificação).",
+    "Órgãos homólogos = mesma origem embrionária (divergência); análogos = mesma função, origens diferentes (convergência)."
+   ],
+   "haps": [
+    {
+     "f": "Roteiro da estequiometria",
+     "b": "Equação balanceada → massa em mol (n = m/M) → proporção em mols → converter para a grandeza pedida; conferir limitante, pureza e rendimento.",
+     "hot": true
+    },
+    {
+     "f": "Quem é cátodo e quem é ânodo na pilha?",
+     "b": "Cátodo: maior potencial de redução, recebe elétrons e ganha massa. Ânodo: menor potencial, oxida e se desgasta. ddp = E°maior − E°menor.",
+     "hot": true
+    },
+    {
+     "f": "Lei de Hess em uma linha",
+     "b": "Some as etapas para obter a equação desejada: inverteu, troca o sinal; multiplicou, multiplica o ΔH."
+    },
+    {
+     "f": "Diluição × mistura de soluções",
+     "b": "Diluição: n constante, C1·V1 = C2·V2. Mistura do mesmo soluto: soma os mols e divide pelo volume total."
+    },
+    {
+     "f": "Sistema ABO: genótipos",
+     "b": "A: IAIA ou IAi; B: IBIB ou IBi; AB: IAIB (codominância); O: ii. Pais IAi × IBi podem ter filhos dos quatro tipos, cada um com 1/4."
+    },
+    {
+     "f": "Hardy-Weinberg",
+     "b": "Frequência do recessivo homozigoto = q². Tire a raiz para achar q, faça p = 1 − q e heterozigotos = 2pq."
+    },
+    {
+     "f": "Caminho de uma proteína de secreção",
+     "b": "Ribossomos do retículo granuloso → complexo golgiense → vesículas de secreção → exocitose."
+    },
+    {
+     "f": "ADH (hormônio antidiurético)",
+     "b": "Aumenta a reabsorção de água nos túbulos renais e ductos coletores; urina mais concentrada. Álcool inibe o ADH e aumenta a diurese."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Em células a combustível, o hidrogênio reage com o oxigênio segundo 2 H2 + O2 → 2 H2O. Qual massa de água é formada a partir de 8 g de H2, com oxigênio em excesso? (H = 1; O = 16)",
+     "o": [
+      "36 g",
+      "144 g",
+      "72 g",
+      "18 g",
+      "8 g"
+     ],
+     "a": 2,
+     "e": "Massa molar do H2 = 2 g/mol, logo 8 g correspondem a 4 mol. A proporção H2 : H2O é 2 : 2, ou seja, 1 : 1, gerando 4 mol de água; como H2O = 18 g/mol, a massa é 4 · 18 (resposta 72 g). O valor 36 g aparece quando se usa 2 mol; 144 g, ao dobrar indevidamente; 18 g corresponde a 1 mol; e 8 g supõe conservação apenas da massa de hidrogênio.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — estequiometria"
+    },
+    {
+     "q": "Na síntese da amônia, N2 + 3 H2 → 2 NH3, um reator recebe 28 g de N2 e 9 g de H2. Qual é o reagente limitante e qual massa máxima de NH3 se forma? (H = 1; N = 14)",
+     "o": [
+      "N2 é o limitante; formam-se 34 g de NH3",
+      "H2 é o limitante; formam-se 51 g de NH3",
+      "N2 é o limitante; formam-se 17 g de NH3",
+      "H2 é o limitante; formam-se 34 g de NH3",
+      "Não há limitante; formam-se 37 g de NH3"
+     ],
+     "a": 0,
+     "e": "Há 28/28 = 1 mol de N2 e 9/2 = 4,5 mol de H2. Para 1 mol de N2 bastam 3 mol de H2, então o H2 está em excesso (sobram 1,5 mol, ou 3 g) e o N2 é o limitante. Formam-se 2 mol de NH3, isto é, 2 · 17 (resposta 34 g de NH3). Calcular a partir do H2 daria 51 g, impossível; 37 g é a soma das massas, ignorando o excesso; 17 g corresponde a só 1 mol.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — reagente limitante"
+    },
+    {
+     "q": "Na produção de cal virgem, o calcário é aquecido: CaCO3 → CaO + CO2. Se 200 g de CaCO3 forem decompostos com rendimento de 80%, qual massa de CaO será obtida? (C = 12; O = 16; Ca = 40)",
+     "o": [
+      "112 g",
+      "89,6 g",
+      "160 g",
+      "70 g",
+      "44,8 g"
+     ],
+     "a": 1,
+     "e": "CaCO3 tem massa molar 100 g/mol, então 200 g = 2 mol, que dariam teoricamente 2 mol de CaO (56 g/mol), ou 112 g. Com rendimento de 80%: 0,8 · 112 (resposta 89,6 g). O valor 112 g ignora o rendimento; 160 g aplica 80% sobre a massa de calcário; 70 g e 44,8 g resultam de usar a massa molar do CO2 ou de aplicar a porcentagem duas vezes.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — rendimento"
+    },
+    {
+     "q": "Uma amostra de 50 g de mármore contém 80% de CaCO3 e reage completamente com ácido clorídrico: CaCO3 + 2 HCl → CaCl2 + H2O + CO2. As impurezas não reagem. Qual massa de CO2 é liberada? (C = 12; O = 16; Ca = 40)",
+     "o": [
+      "17,6 g",
+      "22 g",
+      "44 g",
+      "8,8 g",
+      "35,2 g"
+     ],
+     "a": 0,
+     "e": "A massa de CaCO3 puro é 0,8 · 50 = 40 g, ou 40/100 = 0,4 mol. A proporção CaCO3 : CO2 é 1 : 1, logo saem 0,4 mol de CO2 (44 g/mol), isto é, 0,4 · 44 (resposta 17,6 g). O valor 22 g ignora a pureza (0,5 mol); 44 g supõe 1 mol; 8,8 g divide a pureza por dois; e 35,2 g usa a proporção 1 : 2 do HCl indevidamente.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — pureza"
+    },
+    {
+     "q": "Um soro caseiro foi preparado dissolvendo 30 g de glicose em água até completar 500 mL de solução. Qual é a concentração comum de glicose?",
+     "o": [
+      "15 g/L",
+      "30 g/L",
+      "60 g/L",
+      "6 g/L",
+      "0,06 g/L"
+     ],
+     "a": 2,
+     "e": "Concentração comum é massa de soluto por volume de solução, em litros: C = 30 g ÷ 0,5 L (resposta 60 g/L). O erro mais comum é dividir por 500 sem converter mL em L, o que dá 0,06 g/L; 15 g/L resulta de multiplicar o volume em vez de dividir; 30 g/L ignora o volume; e 6 g/L desloca a vírgula.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — concentração comum"
+    },
+    {
+     "q": "Uma solução foi preparada dissolvendo 11,7 g de cloreto de sódio em água até 250 mL. Qual é sua concentração em quantidade de matéria? (NaCl = 58,5 g/mol)",
+     "o": [
+      "0,2 mol/L",
+      "0,05 mol/L",
+      "46,8 mol/L",
+      "0,8 mol/L",
+      "2,9 mol/L"
+     ],
+     "a": 3,
+     "e": "n = 11,7/58,5 = 0,2 mol. Como o volume é 0,25 L, M = 0,2/0,25 (resposta 0,8 mol/L). O valor 0,2 mol/L confunde quantidade de matéria com concentração; 0,05 mol/L multiplica pelo volume; 46,8 mol/L divide a massa pelo volume sem usar a massa molar; e 2,9 mol/L é um resultado sem base no cálculo.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — concentração em mol/L"
+    },
+    {
+     "q": "Misturam-se 300 mL de solução de NaOH 0,2 mol/L com 200 mL de solução de NaOH 0,7 mol/L. Supondo volumes aditivos, qual a concentração final?",
+     "o": [
+      "0,45 mol/L",
+      "0,4 mol/L",
+      "0,9 mol/L",
+      "0,2 mol/L",
+      "0,5 mol/L"
+     ],
+     "a": 1,
+     "e": "Somam-se os mols: 0,3 · 0,2 = 0,06 mol e 0,2 · 0,7 = 0,14 mol, total 0,2 mol em 0,5 L (resposta 0,4 mol/L). A média simples das concentrações, 0,45 mol/L, ignora que os volumes são diferentes; 0,9 mol/L soma as concentrações; 0,2 mol/L confunde mols com concentração; 0,5 mol/L usa o volume como resultado.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — mistura de soluções"
+    },
+    {
+     "q": "O soro fisiológico é uma solução de NaCl a 0,9% (massa/volume). Quantos gramas de NaCl existem em uma bolsa de 500 mL desse soro?",
+     "o": [
+      "4,5 g",
+      "0,9 g",
+      "45 g",
+      "9 g",
+      "0,45 g"
+     ],
+     "a": 0,
+     "e": "0,9% m/V significa 0,9 g de soluto em cada 100 mL de solução. Em 500 mL há 5 vezes mais: 5 · 0,9 (resposta 4,5 g). O valor 0,9 g vale apenas para 100 mL; 9 g corresponde a 1 L; 45 g e 0,45 g resultam de deslocar a vírgula. Em questões do ENEM, a porcentagem m/V aparece em rótulos de soro, vinagre e álcool em gel.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — porcentagem em massa por volume"
+    },
+    {
+     "q": "Em uma titulação, 25 mL de solução de NaOH 0,2 mol/L foram neutralizados completamente por HCl 0,1 mol/L (HCl + NaOH → NaCl + H2O). Qual volume de ácido foi gasto?",
+     "o": [
+      "25 mL",
+      "12,5 mL",
+      "100 mL",
+      "5 mL",
+      "50 mL"
+     ],
+     "a": 4,
+     "e": "A proporção é 1 : 1. Mols de NaOH = 0,025 L · 0,2 = 0,005 mol, que exigem 0,005 mol de HCl. V = 0,005/0,1 = 0,05 L (resposta 50 mL). O volume de 25 mL só valeria se as concentrações fossem iguais; 12,5 mL inverte a razão das concentrações; 100 mL e 5 mL resultam de erros de conversão entre litros e mililitros.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — titulação ácido-base"
+    },
+    {
+     "q": "Uma solução de ácido clorídrico 0,01 mol/L é diluída com água até um volume dez vezes maior. Considerando ionização total, qual será o pH da solução final?",
+     "o": [
+      "2",
+      "1",
+      "7",
+      "12",
+      "3"
+     ],
+     "a": 4,
+     "e": "Inicialmente [H+] = 0,01 = 10^−2 mol/L, pH 2. Diluir 10 vezes reduz [H+] para 10^−3 mol/L, logo o pH passa a ser 3 (resposta 3). A diluição de um ácido aumenta o pH, mas ele não chega a 7, porque a solução continua ácida; manter 2 ignora a diluição; 1 supõe que o ácido ficou mais forte; 12 seria uma solução básica.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — pH e diluição"
+    },
+    {
+     "q": "São dadas: C(grafite) + O2 → CO2, ΔH = −394 kJ; CO + ½ O2 → CO2, ΔH = −283 kJ. Pela lei de Hess, qual é o ΔH da reação C(grafite) + ½ O2 → CO?",
+     "o": [
+      "−111 kJ",
+      "−677 kJ",
+      "+111 kJ",
+      "−394 kJ",
+      "+677 kJ"
+     ],
+     "a": 0,
+     "e": "Mantém-se a primeira equação (−394 kJ) e inverte-se a segunda, que passa a ser CO2 → CO + ½ O2, com ΔH = +283 kJ. Somando, o CO2 se cancela: ΔH = −394 + 283 (resposta −111 kJ). Somar sem inverter dá −677 kJ; o sinal positivo indicaria processo endotérmico, o que não ocorre; e −394 kJ é a combustão completa.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — lei de Hess"
+    },
+    {
+     "q": "Considere H2 + Cl2 → 2 HCl e as energias de ligação: H–H = 436 kJ/mol; Cl–Cl = 243 kJ/mol; H–Cl = 432 kJ/mol. A variação de entalpia da reação é",
+     "o": [
+      "+185 kJ",
+      "−247 kJ",
+      "+247 kJ",
+      "−185 kJ",
+      "−432 kJ"
+     ],
+     "a": 3,
+     "e": "Romper ligações absorve energia: 436 + 243 = 679 kJ. Formar 2 mol de H–Cl libera 2 · 432 = 864 kJ. ΔH = 679 − 864 (resposta −185 kJ), reação exotérmica. O valor positivo inverte a convenção; −247 kJ e +247 kJ surgem ao formar só 1 mol de HCl; e −432 kJ considera apenas uma ligação formada.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — energia de ligação"
+    },
+    {
+     "q": "Ao sair de uma piscina em dia de vento, uma pessoa sente frio, porque a água sobre a pele evapora. Sobre esse fenômeno, é correto afirmar que",
+     "o": [
+      "a evaporação é exotérmica e libera calor para a pele",
+      "a evaporação não envolve troca de energia",
+      "a evaporação é endotérmica e retira calor da pele",
+      "o frio é causado pela formação de gelo na pele",
+      "a água ganha massa ao evaporar"
+     ],
+     "a": 2,
+     "e": "Para passar do estado líquido ao gasoso, a água precisa absorver energia (ΔH > 0); ela retira calor da pele, que esfria. O vento acelera a evaporação. Dizer que o processo é exotérmico inverte o sentido da troca; toda mudança de estado envolve energia; não há formação de gelo; e a massa se conserva. É o mesmo princípio do suor e da moringa de barro.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — processos endotérmicos e exotérmicos"
+    },
+    {
+     "q": "A entalpia de combustão do etanol (C2H5OH, 46 g/mol) é −1 368 kJ/mol. Qual quantidade de energia é liberada na queima completa de 92 g de etanol?",
+     "o": [
+      "1 368 kJ",
+      "684 kJ",
+      "5 472 kJ",
+      "125 856 kJ",
+      "2 736 kJ"
+     ],
+     "a": 4,
+     "e": "92 g de etanol correspondem a 92/46 = 2 mol. Cada mol libera 1 368 kJ, então a energia é 2 · 1 368 (resposta 2 736 kJ). O valor 1 368 kJ vale para 1 mol; 684 kJ divide em vez de multiplicar; 5 472 kJ usa 4 mol; e 125 856 kJ multiplica a massa pela entalpia molar, sem converter gramas em mols.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — entalpia de combustão"
+    },
+    {
+     "q": "Monta-se uma pilha com eletrodos de prata (Ag+ + e− → Ag, E° = +0,80 V) e de cobre (Cu2+ + 2e− → Cu, E° = +0,34 V). Sobre essa pilha, é correto afirmar que",
+     "o": [
+      "o cobre é o cátodo e a ddp é 1,14 V",
+      "a prata é o cátodo e a ddp é 0,46 V",
+      "a prata é o ânodo e a ddp é 0,46 V",
+      "o cobre recebe elétrons e ganha massa",
+      "a ddp é 1,26 V, pois a prata recebe dois elétrons"
+     ],
+     "a": 1,
+     "e": "O maior potencial de redução (Ag, +0,80 V) define o cátodo, onde Ag+ se reduz e a placa ganha massa; o cobre é o ânodo e se oxida. A ddp é 0,80 − 0,34 = 0,46 V. Somar os potenciais (1,14 V) é erro clássico; multiplicar o potencial pelo número de elétrons (1,26 V) também é errado, porque E° não depende dos coeficientes; e o cobre perde massa.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — pilhas e potenciais de redução"
+    },
+    {
+     "q": "Para proteger o casco de aço de um navio contra a corrosão, fixam-se blocos de um metal que se desgasta no lugar do ferro. Esse metal deve",
+     "o": [
+      "ter menor potencial de redução que o ferro, oxidando-se preferencialmente",
+      "ter maior potencial de redução que o ferro, como o cobre",
+      "ser um metal nobre, que não reage com a água do mar",
+      "impedir a passagem de elétrons para o ferro",
+      "reduzir-se no lugar do ferro"
+     ],
+     "a": 0,
+     "e": "Na proteção catódica com metal de sacrifício, usa-se um metal mais reativo (menor potencial de redução), como zinco ou magnésio: ele atua como ânodo e se oxida, enquanto o ferro funciona como cátodo e fica protegido. Um metal de maior potencial, como o cobre, aceleraria a corrosão do ferro; metais nobres não se sacrificam; o metal de sacrifício cede elétrons, não se reduz.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — corrosão e proteção catódica"
+    },
+    {
+     "q": "Em um processo de prateação, uma corrente de 5 A passa durante 1 930 s por uma solução de íons Ag+. Qual massa de prata se deposita no cátodo? (Ag = 108 g/mol; 1 mol de elétrons = 96 500 C)",
+     "o": [
+      "5,4 g",
+      "21,6 g",
+      "108 g",
+      "10,8 g",
+      "1,08 g"
+     ],
+     "a": 3,
+     "e": "Carga: Q = i · t = 5 · 1 930 = 9 650 C, ou 9 650/96 500 = 0,1 mol de elétrons. Como Ag+ + e− → Ag, cada mol de elétrons deposita 1 mol de prata: 0,1 · 108 (resposta 10,8 g). O valor 5,4 g supõe dois elétrons por átomo; 21,6 g dobra a carga; 108 g corresponde a 1 mol; 1,08 g desloca a vírgula.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — eletrólise e leis de Faraday"
+    },
+    {
+     "q": "Na reação Zn + 2 HCl → ZnCl2 + H2, usada em laboratório para produzir hidrogênio, o agente redutor é",
+     "o": [
+      "o hidrogênio do HCl, que passa de +1 a 0",
+      "o cloro, que passa de −1 a 0",
+      "o gás hidrogênio formado",
+      "o íon cloreto, que se reduz",
+      "o zinco, cujo número de oxidação passa de 0 a +2"
+     ],
+     "a": 4,
+     "e": "O zinco perde elétrons (nox 0 → +2): sofre oxidação e, por isso, é o agente redutor, pois provoca a redução do outro reagente. O H+ do HCl ganha elétrons (+1 → 0), sendo o agente oxidante. O cloro mantém nox −1 dos dois lados, portanto não participa da transferência; e o H2 é produto, não agente.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — oxirredução"
+    },
+    {
+     "q": "Muitos aromatizantes de balas que imitam sabor de frutas são ésteres. Esses compostos podem ser obtidos pela reação entre",
+     "o": [
+      "dois alcanos, em presença de luz",
+      "um ácido carboxílico e um álcool, com eliminação de água",
+      "um aldeído e uma cetona",
+      "uma amina e um hidrocarboneto",
+      "um álcool e oxigênio, em combustão completa"
+     ],
+     "a": 1,
+     "e": "A esterificação de Fischer é a reação de um ácido carboxílico com um álcool, catalisada por ácido, formando éster e água; o acetato de isoamila, por exemplo, tem aroma de banana. Alcanos com luz sofrem substituição (halogenação); aldeído e cetona não formam ésteres; aminas geram amidas com ácidos; e a combustão completa de álcool produz CO2 e água.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — funções e reações orgânicas"
+    },
+    {
+     "q": "Qual dos compostos apresenta isomeria geométrica (cis-trans)?",
+     "o": [
+      "but-1-eno (CH2=CH–CH2–CH3)",
+      "propeno (CH2=CH–CH3)",
+      "butano (CH3–CH2–CH2–CH3)",
+      "but-2-eno (CH3–CH=CH–CH3)",
+      "eteno (CH2=CH2)"
+     ],
+     "a": 3,
+     "e": "A isomeria cis-trans exige ligação dupla (ou ciclo) e dois ligantes diferentes em cada carbono da dupla. No but-2-eno, cada carbono da dupla tem H e CH3, permitindo as formas cis e trans. No but-1-eno, no propeno e no eteno, um carbono da dupla tem dois hidrogênios iguais; o butano não tem dupla nem ciclo, e sua rotação livre impede a isomeria geométrica.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — isomeria"
+    },
+    {
+     "q": "O PET das garrafas é formado pela reação entre um diácido e um diálcool, com liberação de água; já o polietileno das sacolas forma-se pela abertura da dupla ligação do eteno. Esses polímeros são classificados, respectivamente, como",
+     "o": [
+      "de adição e de condensação",
+      "de condensação e de adição",
+      "naturais e sintéticos",
+      "ambos de adição",
+      "biodegradáveis e termorrígidos"
+     ],
+     "a": 1,
+     "e": "Polímeros de condensação formam-se pela reação entre monômeros com dois grupos funcionais, liberando moléculas pequenas como água: é o caso do PET, um poliéster. Polímeros de adição resultam da quebra da ligação dupla do monômero, sem subproduto, como o polietileno. Ambos são sintéticos e termoplásticos, e nenhum deles é facilmente biodegradável, o que explica o acúmulo no ambiente.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — polímeros"
+    },
+    {
+     "q": "Em ambientes fechados, aquecedores a gás mal regulados podem causar intoxicação grave. Isso ocorre porque, com pouco oxigênio, a combustão",
+     "o": [
+      "produz mais oxigênio, que é tóxico",
+      "torna-se incompleta e produz monóxido de carbono, que se liga à hemoglobina",
+      "gera ozônio na estratosfera",
+      "forma apenas vapor de água",
+      "deixa de liberar energia"
+     ],
+     "a": 1,
+     "e": "Sem oxigênio suficiente, a combustão é incompleta e forma CO (e fuligem). O monóxido de carbono liga-se à hemoglobina com afinidade muito maior que o O2, formando carboxiemoglobina e reduzindo o transporte de oxigênio. A combustão consome oxigênio, não o produz; ozônio estratosférico não tem relação; e a reação continua liberando energia, só que menos.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — química ambiental"
+    },
+    {
+     "q": "O ozônio é benéfico na estratosfera e prejudicial na troposfera. Sobre esse gás, avalie:\nI. Na estratosfera, absorve grande parte da radiação ultravioleta.\nII. Os CFCs, ao liberarem cloro sob ação da radiação UV, catalisam sua destruição.\nIII. A redução da camada de ozônio é a principal causa do efeito estufa.\nEstá correto o que se afirma em",
+     "o": [
+      "I, apenas",
+      "II e III, apenas",
+      "III, apenas",
+      "I e II, apenas",
+      "I, II e III"
+     ],
+     "a": 3,
+     "e": "I e II estão corretas: a camada de ozônio filtra UV, e o cloro liberado dos CFCs destrói O3 em ciclos catalíticos, razão do Protocolo de Montreal. III está errada: o efeito estufa intensificado deve-se ao acúmulo de gases como CO2, CH4 e N2O, que retêm radiação infravermelha. Os dois problemas são distintos, embora os CFCs também sejam gases de efeito estufa.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — química atmosférica"
+    },
+    {
+     "q": "Um estudante dissolve um comprimido efervescente inteiro em água fria e outro, triturado, em água quente. O segundo reage mais rápido porque",
+     "o": [
+      "a água quente diminui a energia de ativação da reação",
+      "o comprimido triturado tem mais massa de reagente",
+      "há maior superfície de contato e maior temperatura, aumentando a frequência de colisões efetivas",
+      "a temperatura alta torna a reação endotérmica",
+      "o pó funciona como catalisador"
+     ],
+     "a": 2,
+     "e": "Triturar aumenta a superfície de contato, e o aquecimento aumenta a energia cinética das partículas, elevando a fração de colisões com energia suficiente. A temperatura não altera a energia de ativação: quem a diminui é o catalisador. A massa é a mesma; a natureza exo ou endotérmica não muda com o aquecimento; e o pó é o próprio reagente, não um catalisador.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — cinética química"
+    },
+    {
+     "q": "Na síntese industrial da amônia, N2(g) + 3 H2(g) ⇌ 2 NH3(g), com ΔH < 0. Qual alteração desloca o equilíbrio no sentido de formação de NH3?",
+     "o": [
+      "Aumentar a temperatura",
+      "Retirar N2 do reator",
+      "Aumentar a pressão total do sistema",
+      "Adicionar um catalisador",
+      "Diminuir a pressão total do sistema"
+     ],
+     "a": 2,
+     "e": "Pelo princípio de Le Chatelier, aumentar a pressão favorece o lado com menos mols de gás: há 4 mols de gás nos reagentes e 2 nos produtos, logo forma-se mais NH3. Como a reação direta é exotérmica, aquecer desloca para os reagentes; retirar N2 também favorece os reagentes; o catalisador só acelera a chegada ao equilíbrio, sem deslocá-lo; e diminuir a pressão tem efeito oposto.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Química — equilíbrio químico"
+    },
+    {
+     "q": "Células do pâncreas produzem grande quantidade de enzimas digestivas que são liberadas para o intestino. Qual sequência descreve corretamente o caminho dessas proteínas na célula?",
+     "o": [
+      "Complexo golgiense → lisossomos → mitocôndrias → membrana plasmática",
+      "Núcleo → retículo não granuloso → centríolos → membrana plasmática",
+      "Ribossomos do retículo granuloso → complexo golgiense → vesículas de secreção → membrana plasmática",
+      "Mitocôndrias → ribossomos livres → vacúolo → membrana plasmática",
+      "Lisossomos → retículo granuloso → núcleo → membrana plasmática"
+     ],
+     "a": 2,
+     "e": "Proteínas de exportação são sintetizadas por ribossomos aderidos ao retículo endoplasmático granuloso, passam ao complexo golgiense, onde são modificadas e empacotadas, e saem em vesículas por exocitose. Lisossomos fazem digestão intracelular; mitocôndrias produzem ATP; o retículo não granuloso sintetiza lipídios; centríolos participam da divisão celular e de cílios.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — citologia: organelas"
+    },
+    {
+     "q": "Hemácias humanas foram colocadas em água destilada. Após alguns minutos, observou-se que muitas se romperam. Esse resultado é explicado por",
+     "o": [
+      "transporte ativo de sais para fora das células",
+      "difusão de glicose do meio para as células",
+      "osmose: a água saiu das células, pois o meio era hipertônico",
+      "osmose: a água entrou nas células, pois o meio externo era hipotônico",
+      "fagocitose da água pelas hemácias"
+     ],
+     "a": 3,
+     "e": "A água destilada é hipotônica em relação ao citoplasma da hemácia; por osmose, a água passa do meio menos concentrado para o mais concentrado, a célula incha e sofre hemólise, já que não tem parede celular. Em meio hipertônico ocorreria o contrário, com a célula murchando. Não há transporte ativo nem glicose envolvidos, e fagocitose é englobamento de partículas sólidas.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — membrana e osmose"
+    },
+    {
+     "q": "A bomba de sódio e potássio mantém mais Na+ fora e mais K+ dentro da célula, contra os gradientes de concentração. Trata-se de",
+     "o": [
+      "transporte ativo, com gasto de ATP",
+      "difusão simples, sem gasto de energia",
+      "osmose, pois envolve passagem de água",
+      "difusão facilitada por canais, sem gasto de energia",
+      "pinocitose de íons"
+     ],
+     "a": 0,
+     "e": "Mover íons contra o gradiente exige energia, fornecida pela hidrólise de ATP: é transporte ativo, realizado por uma proteína da membrana que expulsa 3 Na+ e introduz 2 K+ por ciclo. Difusão simples e facilitada ocorrem a favor do gradiente, sem gasto de ATP; osmose é passagem de solvente; e pinocitose é englobamento de líquido em vesículas.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — transporte através da membrana"
+    },
+    {
+     "q": "Comparando mitose e meiose em células humanas, é correto afirmar que",
+     "o": [
+      "a mitose forma gametas e reduz o número de cromossomos",
+      "as duas divisões produzem células geneticamente idênticas à célula-mãe",
+      "a meiose ocorre em todas as células do corpo para regenerar tecidos",
+      "a mitose envolve duas divisões sucessivas e permuta entre homólogos",
+      "a meiose forma quatro células com metade do número de cromossomos e permite crossing-over, aumentando a variabilidade"
+     ],
+     "a": 4,
+     "e": "A meiose ocorre nas células germinativas, tem duas divisões e produz quatro células haploides (23 cromossomos), com crossing-over e segregação independente gerando variabilidade. A mitose produz duas células idênticas à mãe, com 46 cromossomos, usadas no crescimento e na regeneração. As demais alternativas trocam as características das duas divisões.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — divisão celular"
+    },
+    {
+     "q": "Um trecho da fita molde de DNA tem a sequência TAC GGA TTT. Qual será a sequência do RNA mensageiro transcrito a partir dela?",
+     "o": [
+      "ATG CCT AAA",
+      "UAC GGA UUU",
+      "TAC GGA TTT",
+      "AUG CCU AAA",
+      "AUG GGU AAA"
+     ],
+     "a": 3,
+     "e": "Na transcrição, o RNA é complementar à fita molde, com uracila no lugar da timina: T pareia com A, A com U, C com G e G com C. Assim, TAC vira AUG (códon de início), GGA vira CCU e TTT vira AAA. A sequência com T é de DNA, não de RNA; copiar a fita molde trocando apenas T por U não respeita a complementaridade; e GGU troca bases.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — síntese proteica"
+    },
+    {
+     "q": "Em ervilhas, sementes amarelas (A) dominam verdes (a) e lisas (B) dominam rugosas (b), com genes em cromossomos diferentes. No cruzamento AaBb × AaBb, qual a proporção esperada de sementes verdes e rugosas?",
+     "o": [
+      "3/16",
+      "9/16",
+      "1/4",
+      "1/8",
+      "1/16"
+     ],
+     "a": 4,
+     "e": "Pela segunda lei de Mendel, os genes segregam independentemente. A chance de aa em Aa × Aa é 1/4, e a de bb em Bb × Bb também é 1/4. Como é preciso ter as duas condições, multiplica-se: 1/4 · 1/4 (resposta 1/16). A fração 9/16 corresponde a amarelas e lisas; 3/16, aos fenótipos com um caráter dominante e outro recessivo; e 1/4 considera apenas um gene.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — segunda lei de Mendel"
+    },
+    {
+     "q": "Um homem do grupo sanguíneo A, filho de mãe do grupo O, casa-se com uma mulher do grupo B, cujo pai é do grupo O. Qual a probabilidade de o casal ter um filho do grupo O?",
+     "o": [
+      "1/2",
+      "0",
+      "3/4",
+      "1/8",
+      "1/4"
+     ],
+     "a": 4,
+     "e": "Como cada um recebeu um alelo i do genitor do grupo O, o homem é IAi e a mulher é IBi. O filho será ii se receber i de cada um: 1/2 · 1/2 (resposta 1/4). Esse casal pode ter filhos A, B, AB e O, cada um com 1/4. A resposta 0 ignora a heterozigose; 1/2 considera só um dos pais; 1/8 multiplica indevidamente pela chance de sexo.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — alelos múltiplos: sistema ABO"
+    },
+    {
+     "q": "O daltonismo é uma herança recessiva ligada ao cromossomo X. Uma mulher de visão normal, filha de pai daltônico, casa-se com um homem de visão normal. Se o casal tiver um menino, qual a probabilidade de ele ser daltônico?",
+     "o": [
+      "1/4",
+      "0",
+      "1",
+      "3/4",
+      "1/2"
+     ],
+     "a": 4,
+     "e": "A mulher recebeu o Xd do pai, logo é portadora (XDXd). O homem é XDY. Um menino recebe o Y do pai e um dos X da mãe, com chance 1/2 de ser Xd (resposta 1/2). A fração 1/4 é a probabilidade de o casal ter, entre todos os filhos, um menino daltônico, e não a chance de um menino já nascido; 0 ignora que a mãe é portadora; e 1 supõe que ela é homozigota.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — herança ligada ao sexo"
+    },
+    {
+     "q": "Em uma população em equilíbrio de Hardy-Weinberg, 9% dos indivíduos manifestam uma característica autossômica recessiva. Qual a porcentagem esperada de heterozigotos?",
+     "o": [
+      "21%",
+      "9%",
+      "42%",
+      "49%",
+      "30%"
+     ],
+     "a": 2,
+     "e": "Os recessivos homozigotos correspondem a q² = 0,09, logo q = 0,3 e p = 1 − 0,3 = 0,7. Heterozigotos = 2pq = 2 · 0,7 · 0,3 = 0,42 (resposta 42%). O valor 21% esquece o fator 2; 49% é p², a frequência de dominantes homozigotos; 30% é a frequência do alelo recessivo; e 9% repete os afetados.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — genética de populações"
+    },
+    {
+     "q": "Relacione cada exemplo à relação ecológica correspondente:\n1. Fungo e alga formando um líquen\n2. Rêmora presa ao tubarão, aproveitando restos de alimento\n3. Lombriga no intestino humano\n4. Árvores de eucalipto que liberam substâncias que inibem plantas ao redor\nA associação correta é",
+     "o": [
+      "1 comensalismo; 2 mutualismo; 3 predatismo; 4 competição",
+      "1 mutualismo; 2 comensalismo; 3 parasitismo; 4 amensalismo",
+      "1 mutualismo; 2 parasitismo; 3 comensalismo; 4 amensalismo",
+      "1 protocooperação; 2 inquilinismo; 3 predatismo; 4 mutualismo",
+      "1 parasitismo; 2 comensalismo; 3 mutualismo; 4 competição"
+     ],
+     "a": 1,
+     "e": "No líquen, alga e fungo trocam nutrientes e proteção de forma obrigatória (mutualismo). A rêmora se beneficia sem prejudicar o tubarão (comensalismo). A lombriga vive à custa do hospedeiro (parasitismo). Substâncias que inibem outras espécies sem benefício direto caracterizam amensalismo (alelopatia). As demais trocam relações harmônicas e desarmônicas.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — relações ecológicas"
+    },
+    {
+     "q": "Agricultores costumam plantar leguminosas, como feijão-de-porco, antes da lavoura principal, e depois incorporá-las ao solo. Essa prática enriquece o solo em nitrogênio porque",
+     "o": [
+      "as leguminosas absorvem nitrato da chuva ácida",
+      "bactérias do gênero Rhizobium, associadas às raízes, fixam o N2 atmosférico",
+      "as folhas das leguminosas fazem fotossíntese do nitrogênio",
+      "fungos decompositores transformam N2 em oxigênio",
+      "as raízes liberam gás nitrogênio no solo"
+     ],
+     "a": 1,
+     "e": "Nos nódulos das raízes de leguminosas vivem bactérias fixadoras (Rhizobium) que convertem N2 em formas assimiláveis, como amônia; ao incorporar a planta, o nitrogênio fica disponível (adubação verde). Fotossíntese fixa carbono, não nitrogênio; a chuva ácida não é fonte significativa; decompositores fazem amonificação, não produzem oxigênio; e liberar N2 empobreceria o solo, o que ocorre na desnitrificação.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — ciclo do nitrogênio"
+    },
+    {
+     "q": "Após o recuo de uma geleira, uma rocha nua começa a ser colonizada. Os primeiros organismos a se estabelecer costumam ser",
+     "o": [
+      "liquens, que ajudam a formar o solo inicial",
+      "árvores de grande porte",
+      "mamíferos herbívoros",
+      "plantas epífitas como orquídeas",
+      "fungos parasitas de animais"
+     ],
+     "a": 0,
+     "e": "Na sucessão primária, os pioneiros são organismos resistentes que sobrevivem com poucos nutrientes, como liquens, cujos ácidos desagregam a rocha e cuja decomposição inicia o solo. Árvores grandes surgem nas fases finais (comunidade clímax); herbívoros dependem de vegetação já estabelecida; epífitas precisam de suporte em outras plantas; e parasitas de animais exigem hospedeiros.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — sucessão ecológica"
+    },
+    {
+     "q": "Em um ecossistema, os produtores fixam 100 000 kcal de energia por ano. Considerando que cerca de 10% da energia passa de um nível trófico para o seguinte, quanta energia chega aos consumidores terciários?",
+     "o": [
+      "1 000 kcal",
+      "10 000 kcal",
+      "10 kcal",
+      "30 000 kcal",
+      "100 kcal"
+     ],
+     "a": 4,
+     "e": "Produtores 100 000 kcal → consumidores primários 10 000 → secundários 1 000 → terciários 100 kcal (resposta 100 kcal). O valor 1 000 kcal corresponde aos secundários e 10 000 aos primários; 10 kcal já seria o nível quaternário; e 30 000 kcal soma porcentagens indevidamente. A perda ocorre principalmente por respiração (calor) e por matéria não consumida, por isso as cadeias raramente passam de quatro ou cinco níveis.",
+     "l": 2,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — fluxo de energia"
+    },
+    {
+     "q": "O lançamento de esgoto doméstico rico em fósforo e nitrogênio em uma lagoa provocou proliferação de algas e, semanas depois, morte de peixes. A causa direta da mortandade foi",
+     "o": [
+      "a queda do oxigênio dissolvido, consumido por bactérias aeróbias que decompõem a matéria orgânica",
+      "o excesso de oxigênio produzido pelas algas",
+      "o aumento da salinidade causado pelo fósforo",
+      "a redução da temperatura da água pelas algas",
+      "a falta de luz, que matou diretamente os peixes"
+     ],
+     "a": 0,
+     "e": "Na eutrofização, os nutrientes estimulam a explosão de algas na superfície; elas bloqueiam a luz, as algas do fundo morrem, e a decomposição da grande quantidade de matéria orgânica por bactérias aeróbias consome o oxigênio dissolvido, matando os peixes por asfixia. Não há excesso letal de oxigênio, aumento de salinidade nem resfriamento; a falta de luz atua sobre as algas, não diretamente sobre os peixes.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — eutrofização"
+    },
+    {
+     "q": "Uma pessoa que teve a vesícula biliar retirada é orientada a evitar refeições muito gordurosas. Isso se deve ao fato de que a bile",
+     "o": [
+      "é a principal enzima que digere proteínas",
+      "produz insulina para absorver gorduras",
+      "emulsifica as gorduras, aumentando a superfície de ação das lipases",
+      "digere o amido no estômago",
+      "neutraliza a ação da pepsina no esôfago"
+     ],
+     "a": 2,
+     "e": "A bile, produzida no fígado e armazenada na vesícula, não contém enzimas digestivas: seus sais emulsificam as gorduras, fragmentando-as em gotículas e facilitando a ação da lipase pancreática. Sem a vesícula, a bile chega ao intestino de forma contínua e em menor quantidade nas refeições. Proteínas são digeridas por proteases, a insulina vem do pâncreas, e o amido é digerido por amilases.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — sistema digestório"
+    },
+    {
+     "q": "Na circulação humana, o sangue que sai do ventrículo direito",
+     "o": [
+      "segue pela artéria pulmonar até os pulmões, rico em gás carbônico",
+      "segue pela aorta para todo o corpo, rico em oxigênio",
+      "volta ao átrio direito pelas veias cavas",
+      "segue pelas veias pulmonares, rico em oxigênio",
+      "mistura-se ao sangue do ventrículo esquerdo"
+     ],
+     "a": 0,
+     "e": "O ventrículo direito bombeia sangue pobre em oxigênio pela artéria pulmonar até os pulmões (pequena circulação). As veias pulmonares trazem sangue oxigenado ao átrio esquerdo, e o ventrículo esquerdo o envia pela aorta ao corpo. A artéria pulmonar é artéria (sai do coração) mesmo levando sangue venoso; em humanos não há mistura entre os ventrículos, pois a circulação é dupla e completa.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — sistema circulatório"
+    },
+    {
+     "q": "Após uma refeição rica em carboidratos, a glicemia sobe e um hormônio é liberado para favorecer a entrada de glicose nas células. Esse hormônio e o órgão que o produz são",
+     "o": [
+      "glucagon, produzido pelo pâncreas",
+      "adrenalina, produzida pela tireoide",
+      "tiroxina, produzida pelas suprarrenais",
+      "insulina, produzida pelo pâncreas",
+      "insulina, produzida pelo fígado"
+     ],
+     "a": 3,
+     "e": "As células beta das ilhotas pancreáticas secretam insulina quando a glicemia sobe; ela facilita a captação de glicose e seu armazenamento como glicogênio. O glucagon, também pancreático, tem efeito oposto, elevando a glicemia no jejum. A adrenalina vem das suprarrenais e a tiroxina da tireoide; o fígado armazena glicogênio, mas não produz insulina.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — sistema endócrino"
+    },
+    {
+     "q": "Após ingerir grande quantidade de bebida alcoólica, uma pessoa urina com mais frequência e a urina fica mais diluída. Esse efeito ocorre porque o álcool",
+     "o": [
+      "estimula a liberação de ADH, aumentando a reabsorção de água",
+      "destrói os glomérulos renais imediatamente",
+      "inibe a liberação do hormônio antidiurético (ADH), reduzindo a reabsorção de água nos rins",
+      "aumenta a produção de insulina pelos rins",
+      "bloqueia a filtração do sangue"
+     ],
+     "a": 2,
+     "e": "O ADH, liberado pela neuro-hipófise, aumenta a permeabilidade dos túbulos distais e ductos coletores à água, concentrando a urina. O álcool inibe sua liberação; com menos reabsorção, a urina fica abundante e diluída, favorecendo a desidratação. Estimular o ADH teria efeito contrário; o efeito é funcional, não destruição imediata dos glomérulos; e se a filtração fosse bloqueada, a urina diminuiria.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — sistema urinário e regulação hormonal"
+    },
+    {
+     "q": "Na resposta imune humoral, as células que produzem e secretam anticorpos em grande quantidade são",
+     "o": [
+      "as hemácias",
+      "os plasmócitos, originados da diferenciação de linfócitos B",
+      "os linfócitos T citotóxicos",
+      "as plaquetas",
+      "os neutrófilos"
+     ],
+     "a": 1,
+     "e": "Ao reconhecer um antígeno, com auxílio de linfócitos T auxiliares, o linfócito B prolifera e se diferencia em plasmócitos, que secretam anticorpos, e em células de memória, responsáveis pela resposta secundária mais rápida. Linfócitos T citotóxicos destroem células infectadas, mas não produzem anticorpos; neutrófilos fagocitam; hemácias transportam gases; plaquetas atuam na coagulação.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — imunologia"
+    },
+    {
+     "q": "A asa de um morcego e a asa de uma borboleta servem para voar, mas têm estruturas e origens embrionárias completamente diferentes. Essas estruturas são",
+     "o": [
+      "análogas, resultado de convergência evolutiva",
+      "homólogas, resultado de irradiação adaptativa",
+      "vestigiais, sem função atual",
+      "homólogas, indicando ancestral comum próximo",
+      "análogas, prova de que morcegos descendem de insetos"
+     ],
+     "a": 0,
+     "e": "Estruturas análogas têm a mesma função, mas origens diferentes, e surgem quando pressões ambientais semelhantes selecionam soluções parecidas em linhagens distintas (convergência). Homólogas têm mesma origem embrionária, como o braço humano e a asa do morcego, e indicam ancestralidade comum (divergência). As asas não são vestigiais, e analogia não indica parentesco direto.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — evolução: evidências"
+    },
+    {
+     "q": "Uma população de roedores foi dividida pelo surgimento de um grande rio. Depois de milhares de gerações, indivíduos das duas margens, colocados juntos, não produzem descendentes férteis. Esse processo descreve",
+     "o": [
+      "especiação por herança de caracteres adquiridos",
+      "convergência evolutiva entre espécies diferentes",
+      "mutação induzida pela necessidade de atravessar o rio",
+      "especiação alopátrica: isolamento geográfico seguido de isolamento reprodutivo",
+      "hibridização que formou uma única espécie"
+     ],
+     "a": 3,
+     "e": "Separadas geograficamente, as populações acumulam mutações e sofrem seleção e deriva diferentes; com o tempo, surge isolamento reprodutivo, e elas tornam-se espécies distintas: especiação alopátrica. A herança de caracteres adquiridos é ideia lamarckista; convergência envolve linhagens já diferentes; mutações não surgem por necessidade; e a hibridização unificaria, não separaria.",
+     "l": 3,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — especiação"
+    },
+    {
+     "q": "Na produção de pão, leveduras quebram açúcares na ausência de oxigênio e liberam um gás que faz a massa crescer. Esse processo é",
+     "o": [
+      "a respiração aeróbia, que produz O2",
+      "a fermentação alcoólica, que produz etanol e CO2 com saldo de 2 ATP por glicose",
+      "a fotossíntese, que libera CO2",
+      "a fermentação lática, que produz CO2 e ácido lático",
+      "a quimiossíntese, que produz amônia"
+     ],
+     "a": 1,
+     "e": "Leveduras em anaerobiose realizam fermentação alcoólica: a glicose é convertida em etanol e CO2, com saldo de apenas 2 ATP; o CO2 forma as bolhas da massa e o álcool evapora no forno. A respiração aeróbia consome O2; a fotossíntese consome CO2; a fermentação lática não libera gás; e a quimiossíntese é feita por certas bactérias, não por leveduras.",
+     "l": 1,
+     "k": "Matriz de Referência do ENEM — Ciências da Natureza: Biologia — metabolismo energético"
+    }
+   ]
+  },
+  {
    "id": "ubr_humanas",
    "title": "Ciências Humanas: História, Geografia, Filosofia e Sociologia",
    "minutes": 9,
@@ -1542,6 +2300,708 @@
      "a": 2,
      "e": "Em \"O Príncipe\", Maquiavel analisa a política como ela é, e não como deveria ser. O governante precisa de virtù (capacidade de agir diante das circunstâncias) para lidar com a fortuna (o acaso) e manter o poder, mesmo que isso exija atitudes contrárias à moral tradicional. Santo Agostinho subordina a política à fé; Aristóteles liga política e ética; Hobbes e Rousseau são contratualistas.",
      "l": 3
+    }
+   ]
+  },
+  {
+   "id": "ubr_redacao_historia",
+   "title": "História do Brasil e geral para o ENEM e Redação: Colônia, Império, República, Era Vargas, ditadura, redemocratização e as 5 competências",
+   "minutes": 14,
+   "kaynak": "INEP — Matriz de Referência do ENEM (Ciências Humanas e suas Tecnologias; Linguagens: Redação) e Cartilha do Participante — A Redação no ENEM; FUVEST — Guia do Vestibular; BNCC — Ciências Humanas e Sociais Aplicadas",
+   "summary": [
+    [
+     "Colônia: estrutura e exploração",
+     "A colonização portuguesa organizou-se em capitanias hereditárias (1534) e no Governo-Geral (1548–1549, sede em Salvador), sob o exclusivo metropolitano. A economia combinou latifúndio, monocultura de exportação e trabalho escravizado, primeiro indígena e depois majoritariamente africano, alimentado pelo tráfico atlântico."
+    ],
+    [
+     "Crises e rebeliões coloniais",
+     "A concorrência do açúcar antilhano após a expulsão dos holandeses (1654) e o ciclo do ouro deslocaram o eixo econômico para o Centro-Sul. A Inconfidência Mineira (1789), elitista e motivada pela derrama, e a Conjuração Baiana (1798), popular e com propostas de igualdade e abolição, mostram a difusão do Iluminismo."
+    ],
+    [
+     "Da corte joanina à Independência",
+     "A chegada da corte (1808) trouxe a abertura dos portos às nações amigas, os tratados de 1810 favoráveis à Inglaterra e a elevação a Reino Unido (1815). A Independência (1822) foi conduzida pela elite e preservou monarquia, escravidão, latifúndio e unidade territorial."
+    ],
+    [
+     "Império: instituições e revoltas",
+     "A Constituição de 1824 criou o Poder Moderador, o voto censitário e indireto e o catolicismo como religião oficial. No Período Regencial (1831–1840) eclodiram Cabanagem, Sabinada, Balaiada, Farroupilha e a Revolta dos Malês; o Golpe da Maioridade (1840) antecipou o reinado de D. Pedro II."
+    ],
+    [
+     "Segundo Reinado e crise do Império",
+     "Café no Vale do Paraíba e depois no Oeste Paulista, Lei Eusébio de Queirós e Lei de Terras (1850), Guerra do Paraguai (1864–1870) e leis graduais de abolição (1871, 1885, 1888). As questões religiosa e militar e o descontentamento dos ex-senhores sem indenização levaram à República (1889)."
+    ],
+    [
+     "Primeira República (1889–1930)",
+     "Constituição de 1891 (federalismo, presidencialismo, voto aberto, exclusão dos analfabetos), política dos governadores, café com leite, coronelismo e Convênio de Taubaté (1906). Conflitos sociais: Canudos, Revolta da Vacina, Chibata, Contestado, greves operárias e tenentismo."
+    ],
+    [
+     "Era Vargas (1930–1945)",
+     "A Revolução de 1930 rompeu a hegemonia cafeeira. Vieram o Código Eleitoral de 1932 (voto secreto e feminino), a Revolução Constitucionalista, a Constituição de 1934, o Estado Novo (1937) com DIP e censura, a CLT (1943), a CSN e um sindicalismo atrelado ao Estado."
+    ],
+    [
+     "República de 1946 a 1964 e ditadura",
+     "O período democrático teve nacionalismo (Petrobras, 1953), desenvolvimentismo de JK (Plano de Metas, Brasília) e as reformas de base de Jango, interrompidas pelo golpe de 1964. A ditadura governou por atos institucionais (AI-5, 1968), viveu o milagre econômico com concentração de renda e endividamento e iniciou abertura lenta e gradual."
+    ],
+    [
+     "Redemocratização",
+     "Lei da Anistia (1979), volta do pluripartidarismo, Diretas Já (1984), eleição indireta de Tancredo Neves (1985), Constituição de 1988, impeachment de Collor (1992) e Plano Real (1994) marcam a construção da Nova República."
+    ],
+    [
+     "Redação do ENEM",
+     "Texto dissertativo-argumentativo em prosa, de até 30 linhas, avaliado em 5 competências de 0 a 200 pontos (total 1000): norma-padrão, compreensão do tema com repertório, projeto de texto, coesão e proposta de intervenção detalhada que respeite os direitos humanos. Repertório deve ser legitimado, pertinente e produtivo."
+    ]
+   ],
+   "mustKnow": [
+    "Capitanias hereditárias: 1534; Governo-Geral: 1548–1549, Tomé de Sousa, sede em Salvador.",
+    "Inconfidência Mineira (1789): elite mineradora, derrama, ideais iluministas; Conjuração Baiana (1798): camadas populares, igualdade racial e abolição.",
+    "1808: abertura dos portos; 1810: tratados com tarifas preferenciais à Inglaterra; 1815: Reino Unido a Portugal e Algarves.",
+    "Constituição de 1824: Poder Moderador, voto censitário e indireto, catolicismo oficial; vigorou até 1889.",
+    "Regência (1831–1840): Cabanagem (PA), Sabinada (BA), Balaiada (MA), Farroupilha (RS–SC, 1835–1845), Malês (Salvador, 1835).",
+    "1850: Lei Eusébio de Queirós (fim do tráfico) e Lei de Terras (terra só por compra). Abolição gradual: Ventre Livre 1871, Sexagenários 1885, Áurea 1888.",
+    "Primeira República: Constituição de 1891, política dos governadores (Campos Sales), café com leite, coronelismo e voto de cabresto, Convênio de Taubaté (1906).",
+    "Era Vargas: Código Eleitoral 1932, Constituição 1934, Estado Novo 1937 (Plano Cohen, DIP), CLT 1943; Petrobras foi criada em 1953, no governo democrático de Vargas.",
+    "Ditadura: golpe de 1964, AI-5 (1968), milagre econômico (1968–1973), Anistia (1979), Diretas Já (1984), eleição indireta em 1985.",
+    "Redação: 5 competências × 200 = 1000 pontos; até 7 linhas escritas = texto insuficiente (nota zero); máximo de 30 linhas.",
+    "Proposta de intervenção completa: agente, ação, modo ou meio, finalidade (efeito) e detalhamento, articulada à discussão.",
+    "Repertório produtivo: legitimado (fonte verificável), pertinente ao tema e usado para sustentar o argumento, não apenas citado."
+   ],
+   "haps": [
+    {
+     "f": "Inconfidência Mineira × Conjuração Baiana",
+     "b": "Mineira (1789): elite, contra a derrama, não pregava abolição geral. Baiana (1798): alfaiates, soldados e escravizados; igualdade e abolição.",
+     "hot": true
+    },
+    {
+     "f": "As 5 competências da redação do ENEM",
+     "b": "C1 norma-padrão; C2 tema + tipo textual + repertório; C3 projeto de texto e argumentação; C4 coesão; C5 proposta de intervenção.",
+     "hot": true
+    },
+    {
+     "f": "Revoltas regenciais e onde ocorreram",
+     "b": "Cabanagem (Grão-Pará), Sabinada (Bahia), Balaiada (Maranhão), Farroupilha (Rio Grande do Sul), Malês (Salvador)."
+    },
+    {
+     "f": "Ordem das leis abolicionistas",
+     "b": "Eusébio de Queirós 1850 → Ventre Livre 1871 → Sexagenários 1885 → Áurea 1888."
+    },
+    {
+     "f": "O que foi o Convênio de Taubaté (1906)?",
+     "b": "Acordo de SP, MG e RJ para o governo comprar excedentes de café e manter o preço alto, socializando prejuízos dos cafeicultores."
+    },
+    {
+     "f": "Estado Novo (1937–1945): marcas",
+     "b": "Golpe justificado pelo Plano Cohen, Constituição \"Polaca\", fechamento do Congresso, DIP, censura, interventores e propaganda do líder."
+    },
+    {
+     "f": "Elementos da proposta de intervenção",
+     "b": "Agente (quem), ação (o quê), modo ou meio (como), finalidade (para quê) e detalhamento de um desses elementos."
+    },
+    {
+     "f": "Repertório legitimado, pertinente e produtivo",
+     "b": "Fonte reconhecível, relação com o tema e uso que sustenta o argumento; citação solta, de enfeite, não é produtiva."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Em 1548, a Coroa portuguesa criou o Governo-Geral, instalado em Salvador no ano seguinte. Essa medida teve como objetivo principal",
+     "o": [
+      "abolir as capitanias hereditárias e devolver as terras aos povos indígenas",
+      "transferir a sede do Império português de Lisboa para a América",
+      "conceder autonomia política aos colonos para eleger seus governantes",
+      "substituir a produção de açúcar pela mineração de ouro",
+      "centralizar a administração colonial e apoiar as capitanias, sem extingui-las de imediato"
+     ],
+     "a": 4,
+     "e": "Diante das dificuldades da maioria das capitanias (falta de recursos, ataques e isolamento), a Coroa criou o Governo-Geral para coordenar defesa, justiça e fazenda, mantendo as capitanias. Elas não foram abolidas nem as terras devolvidas aos indígenas; a corte só se transferiu em 1808; não havia autonomia eleitoral; e o ouro só ganhou destaque no fim do século XVII.",
+     "l": 1,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — Brasil Colônia: administração"
+    },
+    {
+     "q": "O chamado \"exclusivo metropolitano\", base do sistema colonial português, significava que",
+     "o": [
+      "os colonos podiam vender açúcar livremente para qualquer nação europeia",
+      "a metrópole proibia a escravidão nas áreas de plantação",
+      "apenas indígenas podiam exercer o comércio interno",
+      "a colônia deveria comerciar prioritariamente com a metrópole, que lucrava comprando barato e vendendo caro",
+      "a colônia controlava os preços das manufaturas portuguesas"
+     ],
+     "a": 3,
+     "e": "O exclusivo (ou pacto colonial) reservava à metrópole e a seus comerciantes o comércio da colônia, permitindo comprar gêneros coloniais a preços baixos e vender manufaturados a preços altos, segundo a lógica mercantilista. O livre comércio com outras nações só veio com a abertura dos portos de 1808; a escravidão era a base do sistema, não proibida; e os preços eram favoráveis à metrópole.",
+     "l": 1,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — Brasil Colônia: mercantilismo"
+    },
+    {
+     "q": "Sobre a resistência à escravidão no Brasil colonial, considere as afirmações:\nI. Os quilombos, como Palmares, reuniram africanos e descendentes fugidos e organizaram formas próprias de vida e produção.\nII. A resistência incluía também fugas, sabotagens, negociações cotidianas e preservação de práticas culturais.\nIII. Palmares foi destruído pacificamente por acordo, sem conflito armado com as autoridades coloniais.\nEstá correto o que se afirma em",
+     "o": [
+      "I, apenas",
+      "II e III, apenas",
+      "I e II, apenas",
+      "I e III, apenas",
+      "I, II e III"
+     ],
+     "a": 2,
+     "e": "As afirmativas I e II estão corretas: os quilombos foram a forma mais conhecida de resistência e conviviam com fugas, sabotagens, negociação e preservação religiosa e cultural. A III é falsa: Palmares, na Serra da Barriga, enfrentou expedições militares por décadas e foi destruído em 1694–1695; Zumbi foi morto em 20 de novembro de 1695, data hoje lembrada como Dia da Consciência Negra.",
+     "l": 2,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — escravidão e resistência"
+    },
+    {
+     "q": "Após a expulsão dos holandeses do Nordeste (1654), a economia açucareira da colônia entrou em declínio. Qual fator explica melhor essa crise?",
+     "o": [
+      "A proibição do consumo de açúcar na Europa por motivos religiosos",
+      "A abolição do tráfico negreiro determinada pela Inglaterra no século XVII",
+      "A descoberta de petróleo no litoral nordestino",
+      "O esgotamento total das terras férteis de todo o litoral brasileiro",
+      "A concorrência do açúcar produzido pelos holandeses nas Antilhas, com técnica e capital adquiridos no Brasil"
+     ],
+     "a": 4,
+     "e": "Os holandeses, que haviam dominado parte do Nordeste (1630–1654), levaram conhecimento técnico e capitais para as Antilhas e passaram a concorrer com o açúcar luso-brasileiro, derrubando preços. A pressão inglesa contra o tráfico é do século XIX; não houve proibição religiosa do açúcar; petróleo é anacronismo; e o desgaste do solo, embora real em áreas pontuais, não explica sozinho a crise.",
+     "l": 2,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — economia açucareira e invasões holandesas"
+    },
+    {
+     "q": "Um estudante compara dois movimentos do fim do século XVIII: o primeiro, liderado por membros da elite de Vila Rica, reagia à cobrança dos impostos atrasados sobre o ouro; o segundo, em Salvador, reuniu alfaiates, soldados e escravizados e defendia igualdade entre brancos e negros. Esses movimentos são, respectivamente,",
+     "o": [
+      "a Revolta de Vila Rica e a Sabinada",
+      "a Inconfidência Mineira e a Conjuração Baiana",
+      "a Conjuração Baiana e a Inconfidência Mineira",
+      "a Guerra dos Emboabas e a Revolta dos Malês",
+      "a Inconfidência Mineira e a Cabanagem"
+     ],
+     "a": 1,
+     "e": "A Inconfidência Mineira (1789) foi articulada por letrados, padres, militares e proprietários contra a derrama, com inspiração iluminista e na independência dos EUA. A Conjuração Baiana (1798), ou dos Alfaiates, teve base popular e propunha república, igualdade e fim da escravidão. Sabinada, Malês e Cabanagem são do período regencial; a Revolta de Vila Rica (1720) e a Guerra dos Emboabas são do início do século XVIII.",
+     "l": 3,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — movimentos de contestação colonial"
+    },
+    {
+     "q": "A chegada da família real portuguesa ao Rio de Janeiro, em 1808, provocou uma série de mudanças. Assinale a que NÃO ocorreu no período joanino.",
+     "o": [
+      "A abolição imediata da escravidão em todo o território colonial",
+      "A abertura dos portos às nações amigas",
+      "A criação do Banco do Brasil e da Imprensa Régia",
+      "A assinatura de tratados comerciais com tarifas favoráveis à Inglaterra",
+      "A elevação do Brasil à condição de Reino Unido a Portugal e Algarves"
+     ],
+     "a": 0,
+     "e": "Entre 1808 e 1821 houve abertura dos portos (1808), criação do Banco do Brasil e da Imprensa Régia, tratados de 1810 com tarifas preferenciais aos ingleses e elevação a Reino Unido (1815). A escravidão, ao contrário, continuou sendo a base da economia e só foi abolida em 1888, depois de um longo processo gradual; por isso é a única alternativa que não ocorreu.",
+     "l": 1,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — período joanino"
+    },
+    {
+     "q": "Historiadores costumam afirmar que a Independência do Brasil (1822) teve caráter conservador. Essa interpretação se apoia principalmente no fato de que",
+     "o": [
+      "o país adotou imediatamente a república e o voto universal",
+      "os escravizados conquistaram a liberdade no momento da emancipação",
+      "a independência resultou de uma revolução popular contra as elites",
+      "foram preservados a monarquia, a escravidão, o latifúndio e o poder das elites agrárias",
+      "o território foi dividido em várias repúblicas, como na América espanhola"
+     ],
+     "a": 3,
+     "e": "A emancipação foi negociada pela elite em torno de D. Pedro e manteve a estrutura social: monarquia, escravidão, grande propriedade e exclusão política da maioria. Não houve república nem voto universal; a escravidão durou até 1888; não se tratou de revolução popular; e o Brasil manteve a unidade territorial, diferentemente da fragmentação da América hispânica.",
+     "l": 2,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — Independência"
+    },
+    {
+     "q": "Na Constituição de 1824, para votar e ser votado era preciso comprovar renda mínima, e as eleições eram feitas em dois graus. Essas características definem um sistema eleitoral",
+     "o": [
+      "censitário e indireto",
+      "universal e direto",
+      "secreto e proporcional",
+      "censitário e direto para todos os cargos",
+      "universal e indireto"
+     ],
+     "a": 0,
+     "e": "Voto censitário é o que exige renda; indireto é o que ocorre em etapas, com votantes escolhendo eleitores que escolhem os representantes, como previa a Carta de 1824. \"Universal\" está errado porque a renda e o sexo excluíam a maioria; o voto não era secreto; e a eleição não era direta para todos os cargos. Essa exclusão ajuda a entender o caráter elitista do Império.",
+     "l": 1,
+     "k": "Constituição Política do Império do Brasil (1824)"
+    },
+    {
+     "q": "Relacione as revoltas do Período Regencial às suas características:\n1. Cabanagem  2. Farroupilha  3. Revolta dos Malês  4. Balaiada\n( ) Estancieiros gaúchos insatisfeitos com impostos sobre o charque proclamaram uma república.\n( ) Africanos muçulmanos escravizados e libertos levantaram-se em Salvador.\n( ) Camadas pobres do Grão-Pará, incluindo indígenas e mestiços, chegaram a tomar Belém.\n( ) Vaqueiros, escravizados e sertanejos do Maranhão revoltaram-se contra as elites locais.\nA sequência correta é",
+     "o": [
+      "2, 3, 1, 4",
+      "2, 1, 3, 4",
+      "4, 3, 1, 2",
+      "1, 3, 2, 4",
+      "2, 3, 4, 1"
+     ],
+     "a": 0,
+     "e": "Farroupilha (1835–1845) foi liderada por estancieiros do Rio Grande do Sul contra a taxação do charque; Malês (1835) foi o levante de africanos muçulmanos em Salvador; a Cabanagem (1835–1840) mobilizou cabanos pobres e tomou Belém; e a Balaiada (1838–1841) envolveu sertanejos e escravizados no Maranhão. Logo, a ordem é 2, 3, 1, 4. A troca entre Cabanagem e Balaiada é o erro mais comum.",
+     "l": 3,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — Período Regencial"
+    },
+    {
+     "q": "A Lei de Terras de 1850 estabeleceu que as terras devolutas só poderiam ser adquiridas por compra. Uma consequência social dessa lei foi",
+     "o": [
+      "promover uma ampla reforma agrária em favor dos ex-escravizados",
+      "dificultar o acesso à terra para imigrantes pobres, libertos e trabalhadores livres, reforçando a concentração fundiária",
+      "distribuir gratuitamente lotes a todos os imigrantes europeus",
+      "extinguir o latifúndio no Sudeste cafeeiro",
+      "garantir a demarcação das terras indígenas em todo o país"
+     ],
+     "a": 1,
+     "e": "Ao exigir compra, a lei transformou a terra em mercadoria cara e afastou dela quem não tinha capital, justamente quando o fim do tráfico apontava para o trabalho livre. Assim, imigrantes e futuros libertos tenderiam a trabalhar nas fazendas. Não houve reforma agrária nem doação a libertos; o latifúndio se fortaleceu; e a lei não protegeu terras indígenas.",
+     "l": 3,
+     "k": "Lei nº 601/1850 (Lei de Terras)"
+    },
+    {
+     "q": "Assinale a sequência cronológica correta das leis que marcaram o fim gradual da escravidão no Brasil.",
+     "o": [
+      "Lei do Ventre Livre → Lei Eusébio de Queirós → Lei Áurea → Lei dos Sexagenários",
+      "Lei dos Sexagenários → Lei do Ventre Livre → Lei Eusébio de Queirós → Lei Áurea",
+      "Lei Eusébio de Queirós → Lei dos Sexagenários → Lei do Ventre Livre → Lei Áurea",
+      "Lei Eusébio de Queirós → Lei do Ventre Livre → Lei dos Sexagenários → Lei Áurea",
+      "Lei Áurea → Lei do Ventre Livre → Lei dos Sexagenários → Lei Eusébio de Queirós"
+     ],
+     "a": 3,
+     "e": "A ordem é: Lei Eusébio de Queirós (1850), que proibiu o tráfico atlântico; Lei do Ventre Livre (1871), que declarou livres os filhos de escravizadas nascidos a partir dela; Lei dos Sexagenários (1885), sobre escravizados com 60 anos ou mais; e Lei Áurea (13 de maio de 1888). As outras sequências invertem as datas, sobretudo 1871 e 1885.",
+     "l": 1,
+     "k": "Leis nº 581/1850, nº 2.040/1871, nº 3.270/1885 e nº 3.353/1888"
+    },
+    {
+     "q": "O fim do tráfico negreiro em 1850 liberou capitais antes empregados na compra de africanos escravizados. Segundo a historiografia, esses recursos foram em parte direcionados para",
+     "o": [
+      "a reabertura imediata do tráfico pelo porto de Buenos Aires",
+      "a compra de terras indígenas na Amazônia para extração de ouro",
+      "a criação de uma reforma agrária no Nordeste",
+      "o financiamento da Inconfidência Mineira",
+      "ferrovias, bancos, indústrias e serviços urbanos, num surto de modernização"
+     ],
+     "a": 4,
+     "e": "A partir de 1850, o dinheiro do tráfico migrou para investimentos como ferrovias, bancos, pequenas indústrias e melhorias urbanas, fase associada ao Barão de Mauá. Não houve reabertura legal do tráfico nem reforma agrária; a Inconfidência Mineira é de 1789, anacronismo evidente; e a Amazônia viveria o ciclo da borracha, não do ouro, no fim do século.",
+     "l": 2,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — Segundo Reinado: economia"
+    },
+    {
+     "q": "Entre as consequências da Guerra do Paraguai (1864–1870) para o Império brasileiro, destaca-se",
+     "o": [
+      "o fim imediato da monarquia e a proclamação da república em 1870",
+      "a anexação de todo o território paraguaio ao Brasil",
+      "o fortalecimento político do Exército, que passou a se ver como ator nacional e se aproximou do ideal republicano",
+      "a redução da dívida externa brasileira com bancos ingleses",
+      "a extinção do Exército e a criação de milícias provinciais"
+     ],
+     "a": 2,
+     "e": "A guerra elevou o prestígio dos militares, que passaram a reivindicar participação política; a chamada Questão Militar e a difusão do positivismo aproximaram oficiais da república. A monarquia caiu só em 1889; o Paraguai perdeu territórios, mas não foi anexado; o conflito aumentou o endividamento com bancos ingleses; e o Exército saiu fortalecido, não extinto.",
+     "l": 2,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — crise do Império"
+    },
+    {
+     "q": "Na crise final do Império, vários grupos se afastaram da monarquia. Assinale a alternativa que associa corretamente o grupo a seu motivo.",
+     "o": [
+      "Antigos senhores de escravizados: abolição sem indenização em 1888",
+      "Igreja Católica: proibição do catolicismo pela Constituição de 1824",
+      "Cafeicultores do Oeste Paulista: obrigação de usar apenas mão de obra escravizada",
+      "Militares: redução do Exército após a vitória sobre a Inglaterra",
+      "Operários industriais: criação da CLT por D. Pedro II"
+     ],
+     "a": 0,
+     "e": "Os ex-proprietários, sobretudo do Vale do Paraíba, sentiram-se traídos pela Lei Áurea sem indenização e aderiram aos republicanos. Os demais pares estão errados: o catolicismo era religião oficial (o conflito foi a Questão Religiosa, sobre bispos e maçonaria); os cafeicultores paulistas já usavam imigrantes; não houve guerra contra a Inglaterra; e a CLT é de 1943.",
+     "l": 3,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — Proclamação da República"
+    },
+    {
+     "q": "A Constituição republicana de 1891 apresentou como característica",
+     "o": [
+      "voto feminino e secreto, garantido a todos os maiores de 18 anos",
+      "manutenção do Poder Moderador nas mãos do presidente",
+      "centralização total do poder e fim da autonomia dos estados",
+      "catolicismo como religião oficial e voto censitário",
+      "federalismo, presidencialismo, separação entre Igreja e Estado e voto aberto, com exclusão dos analfabetos"
+     ],
+     "a": 4,
+     "e": "A Carta de 1891 adotou a república federativa, o presidencialismo e a separação Igreja-Estado, mas manteve o voto aberto e excluiu analfabetos, mendigos, praças e, na prática, mulheres. O voto feminino e secreto veio com o Código Eleitoral de 1932; o Poder Moderador desapareceu com o Império; houve descentralização, não centralização; e a religião oficial deixou de existir.",
+     "l": 2,
+     "k": "Constituição da República dos Estados Unidos do Brasil (1891)"
+    },
+    {
+     "q": "Em 1906, governadores de São Paulo, Minas Gerais e Rio de Janeiro firmaram o Convênio de Taubaté. A principal medida desse acordo foi",
+     "o": [
+      "a substituição do café pela borracha como principal produto de exportação",
+      "a compra, pelo poder público, dos excedentes de café, com empréstimos externos, para sustentar os preços",
+      "a proibição do plantio de café fora do estado de São Paulo",
+      "a distribuição de terras cafeeiras aos colonos imigrantes",
+      "a nacionalização das exportações agrícolas sob controle do Exército"
+     ],
+     "a": 1,
+     "e": "O convênio criou a política de valorização do café: o governo comprava e estocava a superprodução, financiado por empréstimos estrangeiros, para manter o preço internacional. Isso socializava os prejuízos dos cafeicultores com toda a sociedade. A borracha teve auge paralelo na Amazônia, mas não substituiu o café; não houve proibição do plantio, reforma agrária nem nacionalização militar.",
+     "l": 3,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — Primeira República: economia cafeeira"
+    },
+    {
+     "q": "No sertão da Bahia, entre 1896 e 1897, uma comunidade liderada pelo beato Antônio Conselheiro foi destruída por sucessivas expedições do Exército. O episódio, narrado por Euclides da Cunha em \"Os Sertões\", é a",
+     "o": [
+      "Guerra do Contestado",
+      "Revolta da Chibata",
+      "Revolta da Armada",
+      "Guerra de Canudos",
+      "Cabanagem"
+     ],
+     "a": 3,
+     "e": "Canudos (Belo Monte) reuniu milhares de sertanejos pobres em torno de Antônio Conselheiro e foi visto pela República como ameaça monarquista; a quarta expedição arrasou o arraial em 1897. O Contestado (1912–1916) ocorreu na divisa entre Paraná e Santa Catarina; a Chibata (1910) foi dos marinheiros no Rio; a Revolta da Armada (1893–1894) envolveu a Marinha; e a Cabanagem é regencial.",
+     "l": 1,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — movimentos sociais na Primeira República"
+    },
+    {
+     "q": "Em 1904, no Rio de Janeiro, a população se rebelou contra a vacinação obrigatória. Para compreender a revolta, além do medo da vacina, deve-se considerar que",
+     "o": [
+      "a vacina era cobrada a preço elevado de cada morador",
+      "a reforma urbana demoliu cortiços e expulsou pobres do centro, e as brigadas sanitárias entravam nas casas sem diálogo",
+      "o governo pretendia proibir a imigração europeia para a capital",
+      "a epidemia de varíola já tinha sido erradicada no mundo inteiro",
+      "os revoltosos defendiam a volta da escravidão"
+     ],
+     "a": 1,
+     "e": "A Revolta da Vacina resultou do acúmulo de tensões: a reforma de Pereira Passos (\"bota-abaixo\") desalojou trabalhadores, e a campanha de Oswaldo Cruz impôs a vacinação contra a varíola de forma autoritária. A vacina não era vendida aos moradores; não havia proibição de imigração; a varíola só foi erradicada mundialmente em 1980; e o movimento não tinha pauta escravista.",
+     "l": 2,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — Revolta da Vacina (1904)"
+    },
+    {
+     "q": "Liderados por João Cândido, marinheiros se revoltaram em 1910 e apontaram os canhões dos navios para a capital federal. Sua principal reivindicação era",
+     "o": [
+      "a restauração da monarquia",
+      "o voto feminino",
+      "a reforma agrária no Nordeste",
+      "o fim dos castigos físicos aplicados aos marinheiros",
+      "a independência do Rio Grande do Sul"
+     ],
+     "a": 3,
+     "e": "Na Revolta da Chibata, marinheiros, majoritariamente negros e pobres, exigiram o fim das chibatadas, herança da disciplina escravista, além de melhores condições. O governo aprovou anistia, mas depois perseguiu e puniu os revoltosos. Restauração monárquica, voto feminino, reforma agrária e separatismo gaúcho não faziam parte da pauta.",
+     "l": 1,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — Revolta da Chibata (1910)"
+    },
+    {
+     "q": "O tenentismo, nos anos 1920, reuniu jovens oficiais do Exército contra as oligarquias. Entre suas bandeiras estavam",
+     "o": [
+      "restauração da monarquia e do Poder Moderador",
+      "voto secreto, moralização da política e fortalecimento do poder central",
+      "fim do Exército e criação de milícias populares",
+      "socialização imediata de todas as fábricas",
+      "manutenção do voto aberto e da política dos governadores"
+     ],
+     "a": 1,
+     "e": "Os tenentes (Revolta dos 18 do Forte em 1922, revoltas de 1924 e Coluna Prestes) criticavam a fraude eleitoral e o poder regional das oligarquias, defendendo voto secreto, moralização e um Estado central forte, embora com visão elitista e sem programa popular amplo. Não eram monarquistas nem socialistas como movimento, e combatiam o voto aberto e a política dos governadores.",
+     "l": 2,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — tenentismo"
+    },
+    {
+     "q": "Em 1929, o presidente Washington Luís, paulista, indicou outro paulista, Júlio Prestes, para sucedê-lo. Esse fato está ligado à Revolução de 1930 porque",
+     "o": [
+      "provocou a invasão do Brasil por tropas argentinas",
+      "levou à imediata convocação de eleições diretas com voto feminino",
+      "fez os cafeicultores paulistas apoiarem Getúlio Vargas",
+      "determinou o fim da crise de 1929 no Brasil",
+      "rompeu o acordo de alternância com Minas Gerais, que se uniu ao Rio Grande do Sul e à Paraíba na Aliança Liberal"
+     ],
+     "a": 4,
+     "e": "A indicação quebrou a política do café com leite; Minas apoiou a candidatura de Getúlio Vargas pela Aliança Liberal, com a Paraíba de João Pessoa como vice. Derrotada nas urnas, sob acusação de fraude, e após o assassinato de João Pessoa, a Aliança tomou o poder em outubro de 1930. Não houve invasão estrangeira; o voto feminino veio em 1932; e a elite cafeeira paulista apoiava Júlio Prestes.",
+     "l": 3,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — Revolução de 1930"
+    },
+    {
+     "q": "Sobre a Era Vargas (1930–1945), avalie:\nI. O Código Eleitoral de 1932 instituiu o voto secreto e o voto feminino e criou a Justiça Eleitoral.\nII. O Estado Novo (1937) foi implantado sob o pretexto de um suposto plano comunista e fechou o Congresso.\nIII. A Petrobras foi criada durante o Estado Novo, em 1941, por decreto.\nEstá correto o que se afirma em",
+     "o": [
+      "I, apenas",
+      "II, apenas",
+      "I e II, apenas",
+      "I e III, apenas",
+      "I, II e III"
+     ],
+     "a": 2,
+     "e": "I e II estão corretas: o Código de 1932 trouxe voto secreto, voto feminino e Justiça Eleitoral, e o golpe de 1937 usou o falso Plano Cohen para fechar o Congresso e outorgar nova Constituição. III está errada: a Petrobras foi criada em 1953, pela Lei nº 2.004, no governo eleito de Vargas, após a campanha \"O petróleo é nosso\"; no Estado Novo surgiram a CSN e a Vale do Rio Doce.",
+     "l": 3,
+     "k": "Decreto nº 21.076/1932 (Código Eleitoral); Lei nº 2.004/1953"
+    },
+    {
+     "q": "Na Era Vargas, os sindicatos precisavam ser reconhecidos pelo Ministério do Trabalho, só podia haver um por categoria em cada base territorial, e a contribuição sindical era obrigatória. Esse modelo é chamado de",
+     "o": [
+      "anarcossindicalismo, que rejeitava o Estado",
+      "pluralismo sindical, com livre concorrência entre sindicatos",
+      "corporativismo sindical, que integrava os sindicatos ao Estado",
+      "liberalismo econômico clássico",
+      "socialismo de conselhos operários"
+     ],
+     "a": 2,
+     "e": "O modelo varguista buscava harmonizar capital e trabalho sob tutela estatal: unicidade sindical, reconhecimento pelo Ministério e imposto sindical fizeram do sindicato um órgão de colaboração com o Estado, típico do corporativismo. O anarcossindicalismo, forte antes de 1930, recusava o Estado; o pluralismo seria o oposto da unicidade; e não se trata de liberalismo nem de conselhos operários socialistas.",
+     "l": 3,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — Era Vargas: trabalhismo e corporativismo"
+    },
+    {
+     "q": "A Revolução Constitucionalista de 1932, em São Paulo, teve como reivindicação central",
+     "o": [
+      "a convocação de uma Assembleia Constituinte e o fim do governo provisório sem constituição",
+      "a volta da monarquia e de D. Pedro II",
+      "a abolição da escravidão nas fazendas paulistas",
+      "a entrada imediata do Brasil na Segunda Guerra Mundial",
+      "a criação da Petrobras"
+     ],
+     "a": 0,
+     "e": "Após 1930, Vargas governava por decretos e nomeava interventores; elites paulistas, ressentidas pela perda do poder, exigiram uma Constituição. Embora derrotado militarmente, o movimento acelerou a Constituinte que produziu a Carta de 1934. Monarquia e escravidão já não estavam em pauta; a Segunda Guerra começou em 1939; e a Petrobras é de 1953.",
+     "l": 1,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — Revolução Constitucionalista (1932)"
+    },
+    {
+     "q": "O governo de Juscelino Kubitschek (1956–1961), com o lema \"50 anos em 5\", caracterizou-se por",
+     "o": [
+      "estatização de todas as empresas estrangeiras e ruptura com o FMI desde o primeiro ano",
+      "redução dos gastos públicos e abandono da industrialização",
+      "governo por atos institucionais e fechamento do Congresso",
+      "Plano de Metas, atração de capital estrangeiro, indústria automobilística e construção de Brasília, com aumento da inflação e da dívida",
+      "reforma agrária radical e nacionalização das terras"
+     ],
+     "a": 3,
+     "e": "JK aplicou o nacional-desenvolvimentismo: metas em energia, transportes e indústria de base, abertura ao capital estrangeiro (montadoras) e inauguração de Brasília em 1960. O custo foi a alta da inflação e do endividamento. Não houve estatização ampla; o rompimento com o FMI, de 1959, não foi política desde o início; não houve austeridade; atos institucionais são da ditadura; e a reforma agrária foi pauta de Jango.",
+     "l": 2,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — República de 1946: desenvolvimentismo"
+    },
+    {
+     "q": "No comício de 13 de março de 1964, na Central do Brasil, o presidente João Goulart defendeu publicamente as reformas de base. Entre elas estavam",
+     "o": [
+      "privatização da Petrobras e do Banco do Brasil",
+      "fim dos direitos trabalhistas da CLT",
+      "instituição do bipartidarismo e da eleição indireta para presidente",
+      "restabelecimento do voto censitário",
+      "reformas agrária, urbana, educacional e eleitoral, como a extensão do voto aos analfabetos"
+     ],
+     "a": 4,
+     "e": "As reformas de base incluíam reforma agrária, urbana, bancária, educacional e eleitoral (voto dos analfabetos e dos praças). O comício e a radicalização política alimentaram a oposição de setores militares, empresariais e de classe média, e o golpe veio entre 31 de março e 1º de abril de 1964. Bipartidarismo e eleição indireta foram impostos depois, pela ditadura; as demais opções contrariam o programa trabalhista.",
+     "l": 2,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — governo Jango e golpe de 1964"
+    },
+    {
+     "q": "Um gráfico apresenta, para 1968–1973, crescimento anual do PIB brasileiro superior a 10% e, ao mesmo tempo, aumento da participação dos 10% mais ricos na renda nacional e crescimento da dívida externa. A interpretação correta é que",
+     "o": [
+      "o crescimento eliminou a desigualdade social no Brasil",
+      "a dívida externa caiu porque as exportações superaram as importações em todos os anos",
+      "o crescimento resultou da reforma agrária feita pelos militares",
+      "o \"milagre econômico\" combinou crescimento acelerado com concentração de renda e dependência de crédito externo",
+      "os salários reais dos trabalhadores aumentaram mais que o PIB"
+     ],
+     "a": 3,
+     "e": "O milagre, conduzido por Delfim Netto, apoiou-se em crédito externo farto, investimentos estatais e arrocho salarial; o próprio governo dizia que era preciso \"fazer o bolo crescer para depois dividir\". Os dados descritos mostram desigualdade crescente, não sua eliminação; a dívida subiu; não houve reforma agrária; e os salários mínimos reais não acompanharam o PIB.",
+     "l": 3,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — ditadura militar: milagre econômico"
+    },
+    {
+     "q": "Ordene cronologicamente os acontecimentos da abertura política e da redemocratização:\n1. Campanha das Diretas Já\n2. Lei da Anistia\n3. Promulgação da Constituição Federal\n4. Eleição indireta de Tancredo Neves pelo Colégio Eleitoral",
+     "o": [
+      "1, 2, 4, 3",
+      "2, 4, 1, 3",
+      "2, 1, 4, 3",
+      "4, 2, 1, 3",
+      "2, 1, 3, 4"
+     ],
+     "a": 2,
+     "e": "A Lei da Anistia é de 1979; as Diretas Já mobilizaram o país em 1984, mas a emenda Dante de Oliveira foi rejeitada; em janeiro de 1985 o Colégio Eleitoral elegeu Tancredo Neves, que morreu antes da posse, assumindo José Sarney; e a Constituição foi promulgada em 5 de outubro de 1988. A sequência é 2, 1, 4, 3. Inverter Diretas e eleição indireta é o erro mais frequente.",
+     "l": 3,
+     "k": "Lei nº 6.683/1979; CF/1988"
+    },
+    {
+     "q": "A Lei da Anistia de 1979 é frequentemente debatida no ENEM porque",
+     "o": [
+      "condenou todos os militares que participaram do golpe de 1964",
+      "restabeleceu eleições diretas para presidente no mesmo ano",
+      "beneficiou opositores perseguidos, mas também foi interpretada como impedindo punir agentes do Estado acusados de tortura",
+      "extinguiu imediatamente o AI-5 e convocou uma Constituinte",
+      "garantiu indenização automática às vítimas desde 1979"
+     ],
+     "a": 2,
+     "e": "A anistia \"ampla, geral e irrestrita\" reivindicada pela sociedade veio de forma limitada e recíproca: permitiu a volta de exilados, mas foi lida como protegendo também agentes da repressão, debate retomado por comissões da verdade. Ninguém foi condenado por ela; eleições diretas para presidente só ocorreram em 1989; o AI-5 foi revogado no fim de 1978, por emenda; e as reparações vieram por leis posteriores.",
+     "l": 3,
+     "k": "Lei nº 6.683/1979"
+    },
+    {
+     "q": "O Plano Real, lançado em 1993–1994, é lembrado principalmente por",
+     "o": [
+      "congelar as contas bancárias da população, como medida de choque",
+      "criar a CLT e o salário mínimo",
+      "instituir o voto obrigatório para analfabetos",
+      "promover o impeachment do presidente Fernando Collor",
+      "controlar a hiperinflação por meio de uma unidade de referência transitória (URV) e de uma nova moeda"
+     ],
+     "a": 4,
+     "e": "O Real usou a URV como ponte para alinhar preços e depois converteu-a na nova moeda em julho de 1994, com âncoras cambial e monetária, encerrando a hiperinflação. O confisco das poupanças foi do Plano Collor (1990); a CLT é de 1943; o voto dos analfabetos é facultativo pela CF/88; e o impeachment de Collor ocorreu em 1992, antes do plano.",
+     "l": 1,
+     "k": "Conteúdo de História do Brasil — Matriz de Referência do ENEM (Ciências Humanas) — Nova República"
+    },
+    {
+     "q": "Comparando a Constituição de 1824 com a Constituição de 1988 quanto à cidadania política, é correto afirmar que",
+     "o": [
+      "ambas proibiam o voto feminino",
+      "a de 1988 restabeleceu o voto censitário",
+      "a de 1824 restringia o voto pela renda, enquanto a de 1988 adota sufrágio universal, com voto facultativo para analfabetos e jovens de 16 e 17 anos",
+      "a de 1824 previa voto direto e secreto para todos os maiores de 16 anos",
+      "ambas excluíam os analfabetos do direito de votar"
+     ],
+     "a": 2,
+     "e": "A Carta imperial vinculava o voto à renda e o organizava de forma indireta. A Constituição de 1988 (art. 14) garante sufrágio universal e voto direto e secreto, obrigatório dos 18 aos 70 anos e facultativo para analfabetos, maiores de 70 e jovens de 16 e 17. A CF/88 não proíbe voto feminino nem cria renda mínima, e os analfabetos podem votar desde 1985.",
+     "l": 3,
+     "k": "Constituição de 1824; CF/1988, art. 14"
+    },
+    {
+     "q": "Na redação do ENEM, a nota total pode chegar a 1000 pontos. Isso ocorre porque",
+     "o": [
+      "cada uma das 10 competências vale até 100 pontos",
+      "cada uma das 5 competências vale de 0 a 200 pontos",
+      "há 4 competências de 250 pontos cada",
+      "a nota é dada por um único corretor, de 0 a 1000, sem critérios fixos",
+      "há 2 competências de 500 pontos cada, forma e conteúdo"
+     ],
+     "a": 1,
+     "e": "A grade do INEP tem cinco competências, cada uma avaliada em níveis de 0 a 200 pontos (de 40 em 40), somando no máximo 1000. O texto passa por dois corretores independentes e, se houver grande discrepância, por um terceiro. Não existem 10 nem 4 competências, e a avaliação não se divide apenas em forma e conteúdo.",
+     "l": 1,
+     "k": "INEP — A Redação no ENEM: Cartilha do Participante — matriz de referência da redação"
+    },
+    {
+     "q": "Um participante escreveu um texto narrativo, contando a história de uma personagem que enfrentava o problema proposto no tema, sem defender explicitamente um ponto de vista. Esse texto",
+     "o": [
+      "recebe nota máxima na Competência 2 se o tema for citado",
+      "perde pontos apenas na Competência 1",
+      "desrespeita o tipo textual exigido e leva à nota zero",
+      "é corrigido normalmente, pois o ENEM aceita qualquer gênero",
+      "recebe nota máxima se tiver proposta de intervenção"
+     ],
+     "a": 2,
+     "e": "O ENEM exige texto dissertativo-argumentativo em prosa. O não atendimento à estrutura dissertativo-argumentativa, como uma narrativa ou um poema, está entre as situações de nota zero na Cartilha do Participante. Citar o tema não basta; o problema não se limita à norma-padrão (Competência 1); e a proposta de intervenção não salva um texto que fugiu do tipo pedido.",
+     "l": 1,
+     "k": "INEP — A Redação no ENEM: Cartilha do Participante — situações de nota zero"
+    },
+    {
+     "q": "Na Competência 2 da redação do ENEM, o participante é avaliado, entre outros aspectos, por",
+     "o": [
+      "escrever sem desvios de acentuação e concordância",
+      "usar conectivos variados entre os parágrafos",
+      "compreender a proposta e usar repertório de diferentes áreas do conhecimento dentro do tipo dissertativo-argumentativo",
+      "apresentar proposta de intervenção com agente e ação",
+      "copiar trechos da coletânea para mostrar leitura"
+     ],
+     "a": 2,
+     "e": "A Competência 2 avalia compreensão do tema, domínio do tipo textual e mobilização de repertório sociocultural pertinente. A correção gramatical é da Competência 1; os conectivos, da Competência 4; e a proposta, da Competência 5. Copiar os textos motivadores não comprova leitura: as linhas copiadas são desconsideradas e podem indicar falta de autoria.",
+     "l": 1,
+     "k": "INEP — A Redação no ENEM: Cartilha do Participante — Competência 2"
+    },
+    {
+     "q": "Leia a proposta final de uma redação sobre evasão escolar no ensino médio: \"Portanto, o Ministério da Educação deve ampliar bolsas de permanência para estudantes de baixa renda.\" Considerando os elementos valorizados na Competência 5, essa proposta está incompleta porque lhe faltam, sobretudo,",
+     "o": [
+      "o agente e a ação",
+      "o modo ou meio de execução, a finalidade e o detalhamento",
+      "o agente e a finalidade, apenas",
+      "a tese e a introdução",
+      "os conectivos e a norma-padrão"
+     ],
+     "a": 1,
+     "e": "O trecho apresenta agente (Ministério da Educação) e ação (ampliar bolsas de permanência). Faltam o meio ou modo (\"por meio de parcerias com redes estaduais\"), a finalidade (\"a fim de reduzir o abandono\") e o detalhamento de algum elemento. Agente e ação estão presentes; tese, introdução, conectivos e norma não são elementos da Competência 5.",
+     "l": 2,
+     "k": "INEP — A Redação no ENEM: Cartilha do Participante — Competência 5"
+    },
+    {
+     "q": "Em uma redação sobre desinformação nas redes sociais, qual uso de repertório tende a ser considerado legitimado, pertinente e produtivo?",
+     "o": [
+      "Mencionar o conceito de \"bolha de filtro\" e explicar como algoritmos que priorizam conteúdos semelhantes reforçam crenças e dificultam a checagem",
+      "Citar uma frase famosa sobre a vida sem relacioná-la ao tema",
+      "Afirmar que \"segundo especialistas, tudo piorou\", sem identificar fonte ou dado",
+      "Resumir o enredo de um filme sem conectá-lo ao argumento",
+      "Copiar integralmente o primeiro texto motivador da prova"
+     ],
+     "a": 0,
+     "e": "O repertório produtivo vem de fonte reconhecível, tem relação direta com o tema e é usado para sustentar a argumentação: o conceito de bolha de filtro explica um mecanismo da desinformação. Frase solta e enredo sem conexão são repertório não produtivo; \"segundo especialistas\" sem identificação não é legitimado; e a cópia da coletânea não conta como repertório do participante.",
+     "l": 2,
+     "k": "INEP — A Redação no ENEM: Cartilha do Participante — Competência 2: repertório sociocultural"
+    },
+    {
+     "q": "O tema proposto foi \"Desafios para a valorização dos cuidadores de idosos no Brasil\". Um candidato escreveu apenas sobre o envelhecimento da população brasileira em geral, sem tratar dos cuidadores. Segundo os critérios do ENEM, esse texto",
+     "o": [
+      "foge totalmente ao tema e recebe obrigatoriamente nota zero",
+      "tangencia o tema, o que não zera a redação, mas reduz fortemente as notas, em especial na Competência 2",
+      "atende plenamente ao tema, pois envelhecimento e cuidadores são a mesma coisa",
+      "é anulado por desrespeito aos direitos humanos",
+      "só perde pontos na Competência 4"
+     ],
+     "a": 1,
+     "e": "Quando o texto aborda apenas o assunto mais amplo (envelhecimento) sem enfrentar o recorte (valorização dos cuidadores), ocorre tangenciamento. Ele não leva à nota zero, que é reservada à fuga total, mas compromete a Competência 2 e se reflete nas demais. Não há violação de direitos humanos, e coesão (Competência 4) não é o problema principal.",
+     "l": 3,
+     "k": "INEP — A Redação no ENEM: Cartilha do Participante — tangenciamento e fuga ao tema"
+    },
+    {
+     "q": "Observe o trecho: \"As plataformas digitais ampliaram o acesso à informação. Portanto, muitos usuários compartilham notícias falsas sem verificar a fonte.\" A falha de coesão está no uso de \"Portanto\", porque",
+     "o": [
+      "o conectivo indica conclusão, mas a relação entre as frases é de contraste, que pediria \"No entanto\"",
+      "o conectivo indica adição e deveria ser trocado por \"e\"",
+      "conectivos não podem iniciar frases na norma-padrão",
+      "o conectivo indica tempo e deveria ser \"enquanto\"",
+      "não há erro: \"portanto\" pode ser usado em qualquer relação"
+     ],
+     "a": 0,
+     "e": "A segunda frase não é consequência lógica da primeira: o acesso ampliado à informação contrasta com o compartilhamento sem checagem. O operador adequado é adversativo (\"no entanto\", \"contudo\"). Iniciar frase com conectivo é permitido; \"e\" e \"enquanto\" não expressariam a oposição; e usar conectivo com valor incompatível é falha avaliada na Competência 4.",
+     "l": 2,
+     "k": "INEP — A Redação no ENEM: Cartilha do Participante — Competência 4"
+    },
+    {
+     "q": "Na Competência 3, a banca valoriza o \"projeto de texto\". Assinale o planejamento que melhor atende a esse critério.",
+     "o": [
+      "Introdução com uma pergunta retórica; desenvolvimento com dados variados sem relação entre si; conclusão com frase de efeito",
+      "Três parágrafos que repetem a mesma ideia com palavras diferentes",
+      "Texto em um único parágrafo para economizar linhas",
+      "Introdução com tese e dois argumentos anunciados; cada desenvolvimento aprofunda um deles; conclusão retoma a tese e propõe intervenção ligada aos problemas discutidos",
+      "Desenvolvimento com argumentos que contradizem a tese da introdução"
+     ],
+     "a": 3,
+     "e": "Projeto de texto é a organização estratégica dos argumentos: tese clara, argumentos anunciados e desenvolvidos com progressão e conclusão coerente com o que foi discutido. Dados soltos, repetição sem progressão e contradição com a tese indicam falta de projeto. Um único parágrafo prejudica a organização e também a Competência 4, por isso não é estratégia recomendada.",
+     "l": 2,
+     "k": "INEP — A Redação no ENEM: Cartilha do Participante — Competência 3"
+    },
+    {
+     "q": "Um participante copiou 10 das 25 linhas da sua redação a partir dos textos motivadores. Segundo a regra do ENEM, as linhas copiadas",
+     "o": [
+      "são desconsideradas na contagem; se restarem 7 linhas ou menos de texto próprio, a redação recebe nota zero",
+      "são contadas normalmente, pois os textos motivadores podem ser reproduzidos",
+      "garantem nota máxima na Competência 2, por demonstrar leitura",
+      "anulam sempre toda a redação, qualquer que seja o tamanho do texto restante",
+      "contam em dobro, por terem sido escritas com letra legível"
+     ],
+     "a": 0,
+     "e": "A cópia da coletânea não é considerada texto do participante: as linhas copiadas saem da contagem. Se o texto próprio restante tiver até 7 linhas, a redação é zerada por texto insuficiente; caso contrário, é avaliada, mas a autoria e o repertório ficam prejudicados. Copiar não demonstra leitura crítica, e a anulação não é automática quando sobra texto próprio suficiente.",
+     "l": 3,
+     "k": "INEP — A Redação no ENEM: Cartilha do Participante — cópia dos textos motivadores"
+    },
+    {
+     "q": "Em um texto sobre a falta de saneamento básico, lê-se: \"Os moradores das periferias e os gestores municipais discutiram o problema, mas eles não foram ouvidos.\" A ambiguidade do pronome \"eles\" compromete principalmente",
+     "o": [
+      "a proposta de intervenção, avaliada na Competência 5",
+      "a coesão referencial, avaliada na Competência 4",
+      "o repertório, avaliado na Competência 2",
+      "a ortografia, avaliada na Competência 1",
+      "a extensão mínima do texto"
+     ],
+     "a": 1,
+     "e": "O pronome pode retomar tanto \"moradores\" quanto \"gestores\", e o leitor não sabe quem não foi ouvido. Isso é falha de coesão referencial, ligada aos mecanismos linguísticos da Competência 4. A solução é explicitar o referente (\"os moradores não foram ouvidos\"). Não se trata de ortografia, de repertório nem de proposta, e o tamanho do texto não é afetado.",
+     "l": 1,
+     "k": "INEP — A Redação no ENEM: Cartilha do Participante — Competência 4: coesão referencial"
+    },
+    {
+     "q": "Considere três finais de redação sobre o lixo eletrônico:\nI. \"Assim, o governo deve resolver o problema o quanto antes.\"\nII. \"Desse modo, cabe às prefeituras, em parceria com fabricantes, instalar pontos de coleta em escolas e mercados, divulgados por campanhas locais, a fim de reduzir o descarte em lixões.\"\nIII. \"Logo, a população deve ser punida com prisão sempre que jogar eletrônicos no lixo comum.\"\nConsiderando a Competência 5, avalie a qualidade das propostas.",
+     "o": [
+      "Somente II é completa e adequada; I é genérica e III propõe medida desproporcional e desconectada da discussão",
+      "Somente I é completa, por ser breve e objetiva",
+      "II e III são igualmente completas e adequadas",
+      "Somente III é adequada, por indicar punição exemplar",
+      "Nenhuma é avaliada, pois o ENEM dispensa proposta"
+     ],
+     "a": 0,
+     "e": "II traz agente (prefeituras e fabricantes), ação (instalar pontos de coleta), meio (campanhas locais), detalhamento (em escolas e mercados) e finalidade (reduzir descarte em lixões). I é vaga, sem meio nem finalidade. III tem agente e ação, mas é desproporcional e não dialoga com causas estruturais; a proposta precisa ser exequível e respeitar direitos humanos. A proposta é sempre exigida no ENEM.",
+     "l": 3,
+     "k": "INEP — A Redação no ENEM: Cartilha do Participante — Competência 5"
+    },
+    {
+     "q": "Sobre a estrutura recomendada para o parágrafo de desenvolvimento de uma redação do ENEM, qual sequência é mais eficaz?",
+     "o": [
+      "Frase de efeito, pergunta retórica e citação sem explicação",
+      "Repetição da tese da introdução, sem novos dados",
+      "Proposta de intervenção completa já no primeiro desenvolvimento",
+      "Lista de tópicos sem verbos, para economizar linhas",
+      "Tópico frasal com o argumento, fundamentação com repertório ou exemplo, análise crítica e frase de fechamento ligada à tese"
+     ],
+     "a": 4,
+     "e": "Um desenvolvimento bem construído apresenta a ideia central (tópico frasal), sustenta-a com repertório pertinente, analisa como esse repertório prova o argumento e fecha relacionando-o à tese. Perguntas retóricas e citações soltas não argumentam; repetir a tese não faz o texto progredir; a proposta pertence à conclusão; e listas sem verbos fogem da prosa exigida.",
+     "l": 1,
+     "k": "INEP — A Redação no ENEM: Cartilha do Participante — Competência 3"
     }
    ]
   },
