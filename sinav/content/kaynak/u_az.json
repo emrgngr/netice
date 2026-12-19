@@ -540,6 +540,876 @@
    ]
   },
   {
+   "id": "uaz_fizika",
+   "title": "Fizika: mexanikadan nüvə fizikasınadək",
+   "minutes": 14,
+   "kaynak": "DİM ali təhsil müəssisələrinə qəbul imtahanı – fizika fənni proqramı (I və IV ixtisas qrupları); ümumi təhsil müəssisələri üçün fizika dərslikləri (VI–XI siniflər)",
+   "summary": [
+    [
+     "İmtahanda fizika",
+     "Fizika qəbul imtahanında I qrupda riyaziyyat və kimya ilə, IV qrupda biologiya və kimya ilə birlikdə verilir. Tapşırıqlar qanunların mənasını, düsturların tətbiqini, qrafik və cədvəl məlumatlarının təhlilini yoxlayır. Hesablamalarda adətən g = 10 m/s² götürülür. Tapşırıqların sayı və formatı hər il DİM proqramında dərc olunur."
+    ],
+    [
+     "Kinematika",
+     "Bərabəryeyinləşən hərəkətdə v = v₀ + at, s = v₀t + at²/2, v² − v₀² = 2as. Sərbəst düşmədə a = g, h = gt²/2. Üfüqi atılan cismin uçuş müddəti hündürlükdən asılıdır: t = √(2h/g), uçuş məsafəsi L = v₀t. Çevrə üzrə bərabərsürətli hərəkətdə mərkəzəqaçma təcili a = v²/R."
+    ],
+    [
+     "Dinamika",
+     "Nyutonun ikinci qanunu: F = ma (bütün qüvvələrin əvəzləyicisi). Sürtünmə qüvvəsi F = μN, elastiklik qüvvəsi F = kx (Huk qanunu). Ümumdünya cazibə qüvvəsi F = Gm₁m₂/r², məsafə iki dəfə artanda qüvvə dörd dəfə azalır. Təcillə yuxarı qalxan liftdə çəki P = m(g + a)."
+    ],
+    [
+     "Saxlanma qanunları",
+     "İmpuls p = mv; qapalı sistemdə impulslar cəmi saxlanır. Kinetik enerji Ek = mv²/2, potensial enerji Ep = mgh, yayın enerjisi kx²/2. İş A = Fs·cosα, güc N = A/t. Sürtünmə olmadıqda mexaniki enerji saxlanır: h hündürlükdən düşən cismin sürəti v = √(2gh)."
+    ],
+    [
+     "Rəqslər və dalğalar",
+     "Riyazi rəqqasın periodu T = 2π√(l/g), yay rəqqasınınkı T = 2π√(m/k). Tezlik ν = 1/T. Dalğa uzunluğu λ = v/ν. Səs uzununa, işıq eninə dalğadır; səs vakuumda yayılmır."
+    ],
+    [
+     "Molekulyar fizika və termodinamika",
+     "Mütləq temperatur T = t + 273. İdeal qaz üçün pV/T = const: izotermik prosesdə pV = const, izobar prosesdə V/T = const, izoxor prosesdə p/T = const. Termodinamikanın birinci qanunu Q = ΔU + A. Lazımi istilik Q = cmΔt. İdeal istilik maşınının f.i.ə. η = (T₁ − T₂)/T₁."
+    ],
+    [
+     "Elektrostatika",
+     "Kulon qanunu F = kq₁q₂/r². Sahə intensivliyi E = F/q. Kondensatorun yükü q = CU, enerjisi W = CU²/2. Eyniadlı yüklər itələnir, müxtəlifadlı yüklər cəzb olunur."
+    ],
+    [
+     "Sabit cərəyan",
+     "Ohm qanunu dövrə hissəsi üçün I = U/R, tam dövrə üçün I = ε/(R + r). Ardıcıl birləşmədə müqavimətlər toplanır, paralel birləşmədə 1/R = 1/R₁ + 1/R₂. Güc P = UI = I²R = U²/R, Coul–Lens qanunu Q = I²Rt."
+    ],
+    [
+     "Maqnetizm və induksiya",
+     "Amper qüvvəsi F = BIL·sinα, Lorens qüvvəsi F = qvB·sinα. Elektromaqnit induksiyası EHQ-si ε = ΔΦ/Δt (N sarğı üçün N dəfə çox); Lens qaydasına görə induksiya cərəyanı onu yaradan dəyişməyə əks təsir edir. Transformatorda U₁/U₂ = N₁/N₂."
+    ],
+    [
+     "Optika, atom və nüvə",
+     "Qayıtma bucağı düşmə bucağına bərabərdir. Nazik linza düsturu 1/F = 1/d + 1/f, optik qüvvə D = 1/F. Sındırma əmsalı n = c/v. Fotonun enerjisi E = hν; fotoeffekt üçün hν = A + Ek. α-parçalanmada kütlə ədədi 4, yük ədədi 2 azalır. Yarımparçalanma dövrü T-də nüvələrin yarısı parçalanır."
+    ]
+   ],
+   "mustKnow": [
+    "s = v₀t + at²/2; v = v₀ + at; v² − v₀² = 2as.",
+    "Sərbəst düşmə: h = gt²/2, v = √(2gh); g = 10 m/s².",
+    "F = ma; F_sürt = μN; F_el = kx; F = Gm₁m₂/r².",
+    "p = mv; Ek = mv²/2; Ep = mgh; A = Fs·cosα; N = A/t.",
+    "T = 2π√(l/g); T = 2π√(m/k); λ = v/ν.",
+    "pV/T = const; T = t + 273; Q = ΔU + A; Q = cmΔt.",
+    "η(ideal) = (T₁ − T₂)/T₁.",
+    "F = kq₁q₂/r²; E = F/q; q = CU; W = CU²/2.",
+    "I = U/R; I = ε/(R + r); P = UI; Q = I²Rt.",
+    "F_A = BIL·sinα; ε = ΔΦ/Δt; U₁/U₂ = N₁/N₂.",
+    "1/F = 1/d + 1/f; D = 1/F; n = c/v.",
+    "E = hν; hν = A + Ek; α: A − 4, Z − 2; T yarımparçalanma: yarısı qalır."
+   ],
+   "haps": [
+    {
+     "f": "Sərbəst düşmədə hündürlük və sürət",
+     "b": "h = gt²/2, v = gt = √(2gh)",
+     "hot": true
+    },
+    {
+     "f": "Tam dövrə üçün Ohm qanunu",
+     "b": "I = ε/(R + r); sıxaclardakı gərginlik U = IR",
+     "hot": true
+    },
+    {
+     "f": "Məsafə 2 dəfə artanda cazibə və ya Kulon qüvvəsi",
+     "b": "4 dəfə azalır (1/r²)"
+    },
+    {
+     "f": "Riyazi rəqqasın periodu",
+     "b": "T = 2π√(l/g); kütlədən asılı deyil"
+    },
+    {
+     "f": "Termodinamikanın birinci qanunu",
+     "b": "Q = ΔU + A (qaza verilən istilik = daxili enerjinin dəyişməsi + qazın işi)"
+    },
+    {
+     "f": "Paralel bağlanmış iki eyni R",
+     "b": "Ümumi müqavimət R/2"
+    },
+    {
+     "f": "α-parçalanma",
+     "b": "Kütlə ədədi 4, sıra nömrəsi 2 vahid azalır"
+    },
+    {
+     "f": "3 yarımparçalanma dövründən sonra",
+     "b": "Nüvələrin 1/8 hissəsi qalır"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Avtomobilin sürəti 72 km/saat-dır. Bu sürət neçə m/s-dir?",
+     "o": [
+      "72 m/s",
+      "7,2 m/s",
+      "36 m/s",
+      "20 m/s",
+      "259,2 m/s"
+     ],
+     "a": 3,
+     "e": "1 km/saat = 1000 m : 3600 s = 1/3,6 m/s olduğundan km/saat-ı m/s-yə çevirmək üçün 3,6-ya bölmək lazımdır: 72 : 3,6 = (cavab 20 m/s). 259,2 m/s cavabı 3,6-ya bölmək əvəzinə vuran şagirdin səhvidir. 7,2 m/s 10-a bölməyin, 36 m/s isə 2-yə bölməyin nəticəsidir. Bu çevirmə demək olar hər mexanika məsələsinin ilk addımıdır.",
+     "l": 1,
+     "k": "DİM fizika proqramı: kinematika"
+    },
+    {
+     "q": "Sükunətdən 2 m/s² təcillə hərəkətə başlayan cisim ilk 5 s-də hansı yolu gedər?",
+     "o": [
+      "25 m",
+      "10 m",
+      "50 m",
+      "5 m",
+      "12,5 m"
+     ],
+     "a": 0,
+     "e": "Başlanğıc sürət sıfır olduqda s = at²/2 = 2 · 5² : 2 = (cavab 25 m). 50 m cavabı 2-yə bölməyi unudan, 10 m isə yolu son sürətlə (v = at = 10 m/s) qarışdıran şagirdin səhvidir. 12,5 m yalnız orta sürəti (5 m/s) götürüb 2,5 s-yə vurmaqla alınır. Bərabəryeyinləşən hərəkətdə yol zamanın kvadratı ilə artır.",
+     "l": 1,
+     "k": "DİM fizika proqramı: kinematika"
+    },
+    {
+     "q": "Cisim 45 m hündürlükdən sərbəst düşür. Yerə düşmə müddəti nə qədərdir? (g = 10 m/s²)",
+     "o": [
+      "3 s",
+      "4,5 s",
+      "9 s",
+      "1,5 s",
+      "2 s"
+     ],
+     "a": 0,
+     "e": "Sərbəst düşmədə h = gt²/2, buradan t = √(2h/g) = √(2 · 45 : 10) = √9 = (cavab 3 s). 9 s cavabı kökalmanı unudan şagirdin, 4,5 s isə hündürlüyü g-yə bölüb dayanmağın nəticəsidir. 1,5 s 2-yə vurmaq əvəzinə bölmədən yaranır. Hava müqaviməti nəzərə alınmırsa, düşmə müddəti kütlədən asılı deyil.",
+     "l": 2,
+     "k": "DİM fizika proqramı: kinematika"
+    },
+    {
+     "q": "Cisim şaquli yuxarı 30 m/s sürətlə atılıb. Qalxdığı maksimal hündürlük nə qədərdir? (g = 10 m/s²)",
+     "o": [
+      "90 m",
+      "30 m",
+      "60 m",
+      "15 m",
+      "45 m"
+     ],
+     "a": 4,
+     "e": "Ən yüksək nöqtədə sürət sıfır olur: v₀² = 2gh, buradan h = v₀²/(2g) = 900 : 20 = (cavab 45 m). 90 m cavabı məxrəcdəki 2-ni unudan şagirdin səhvidir. 30 m sürətlə hündürlüyü eyniləşdirmək, 60 m isə qalxma müddəti (3 s) ilə sürətin hasilini 3-ə bölmədən götürməyin nəticəsidir. Qalxma müddəti v₀/g = 3 s-dir.",
+     "l": 3,
+     "k": "DİM fizika proqramı: kinematika"
+    },
+    {
+     "q": "20 m hündürlükdən üfüqi istiqamətdə 15 m/s sürətlə atılan cisim atılma nöqtəsindən üfüqi istiqamətdə hansı məsafədə yerə düşər? (g = 10 m/s²)",
+     "o": [
+      "15 m",
+      "20 m",
+      "45 m",
+      "30 m",
+      "60 m"
+     ],
+     "a": 3,
+     "e": "Üfüqi atılan cismin şaquli hərəkəti sərbəst düşmədir: t = √(2h/g) = √(40 : 10) = 2 s. Üfüqi istiqamətdə sürət sabitdir, məsafə L = v₀t = 15 · 2 = (cavab 30 m). 15 m bir saniyəlik məsafə, 60 m isə uçuş müddətini 4 s götürməyin (kökü almamağın) nəticəsidir. Uçuş müddəti üfüqi sürətdən asılı deyil.",
+     "l": 3,
+     "k": "DİM fizika proqramı: kinematika"
+    },
+    {
+     "q": "Cisim radiusu 50 m olan çevrə üzrə 10 m/s sabit sürətlə hərəkət edir. Mərkəzəqaçma təcili nə qədərdir?",
+     "o": [
+      "2 m/s²",
+      "0,2 m/s²",
+      "5 m/s²",
+      "500 m/s²",
+      "20 m/s²"
+     ],
+     "a": 0,
+     "e": "Çevrə üzrə bərabərsürətli hərəkətdə təcil mərkəzə yönəlir və a = v²/R = 100 : 50 = (cavab 2 m/s²). 0,2 m/s² cavabı sürəti kvadrata yüksəltməyən (10 : 50), 5 m/s² isə radiusu sürətə bölən şagirdin səhvidir. 500 m/s² v²R hasilidir. Sürətin modulu sabit olsa da, istiqaməti dəyişdiyi üçün təcil sıfır deyil.",
+     "l": 2,
+     "k": "DİM fizika proqramı: kinematika"
+    },
+    {
+     "q": "Avtomobil yolun birinci yarısını 40 km/saat, ikinci yarısını 60 km/saat sürətlə gedib. Bütün yolda orta sürət nə qədərdir?",
+     "o": [
+      "50 km/saat",
+      "45 km/saat",
+      "48 km/saat",
+      "52 km/saat",
+      "100 km/saat"
+     ],
+     "a": 2,
+     "e": "Orta sürət bütün yolun bütün vaxta nisbətidir. Yol 2s olsa, vaxt s/40 + s/60 = 5s/120 = s/24 olur. Orta sürət 2s : (s/24) = (cavab 48 km/saat). 50 km/saat sürətlərin ədədi ortasıdır – bu, yalnız bərabər zaman aralıqları üçün doğrudur, bərabər yollar üçün yox. Yavaş hissədə daha çox vaxt keçdiyinə görə orta sürət 50-dən azdır.",
+     "l": 3,
+     "k": "DİM fizika proqramı: kinematika"
+    },
+    {
+     "q": "4 kq kütləli cismə 12 N əvəzləyici qüvvə təsir edir. Cismin təcili nə qədərdir?",
+     "o": [
+      "48 m/s²",
+      "3 m/s²",
+      "0,33 m/s²",
+      "8 m/s²",
+      "16 m/s²"
+     ],
+     "a": 1,
+     "e": "Nyutonun ikinci qanununa görə a = F/m = 12 : 4 = (cavab 3 m/s²). 48 m/s² qüvvəni kütləyə vuran, 0,33 m/s² isə kütləni qüvvəyə bölən şagirdin səhvidir. 8 və 16 rəqəmləri fərq və cəmdir, fiziki mənası yoxdur. Təcilin istiqaməti həmişə əvəzləyici qüvvənin istiqaməti ilə üst-üstə düşür.",
+     "l": 1,
+     "k": "DİM fizika proqramı: dinamika"
+    },
+    {
+     "q": "5 kq kütləli taxta brus üfüqi səthdə 20 N üfüqi qüvvə ilə dartılır. Sürtünmə əmsalı 0,2-dir. Brusun təcili nə qədərdir? (g = 10 m/s²)",
+     "o": [
+      "2 m/s²",
+      "4 m/s²",
+      "0 m/s²",
+      "6 m/s²",
+      "3 m/s²"
+     ],
+     "a": 0,
+     "e": "Sürtünmə qüvvəsi F_s = μmg = 0,2 · 5 · 10 = 10 N. Əvəzləyici qüvvə 20 − 10 = 10 N, təcil a = 10 : 5 = (cavab 2 m/s²). 4 m/s² sürtünməni nəzərə almayan şagirdin cavabıdır. 6 m/s² sürtünməni dartı qüvvəsinə əlavə etməyin nəticəsidir. Dartı qüvvəsi sürtünmədən böyük olduğu üçün brus hərəkət edir, ona görə 0 cavabı yanlışdır.",
+     "l": 2,
+     "k": "DİM fizika proqramı: dinamika"
+    },
+    {
+     "q": "60 kq kütləli adam liftdə dayanıb. Lift 2 m/s² təcillə yuxarı qalxmağa başlayır. Adamın döşəməyə göstərdiyi təzyiq qüvvəsi (çəkisi) nə qədərdir? (g = 10 m/s²)",
+     "o": [
+      "600 N",
+      "480 N",
+      "720 N",
+      "120 N",
+      "1200 N"
+     ],
+     "a": 2,
+     "e": "Yuxarı təcil olduqda Nyutonun ikinci qanunu N − mg = ma verir, buradan N = m(g + a) = 60 · 12 = (cavab 720 N); Nyutonun üçüncü qanununa görə çəki də bu qədərdir. 600 N sükunətdəki çəkidir. 480 N təcili aşağı yönəlmiş hal üçün alınır. 120 N yalnız ma hissəsidir, 1200 N isə g + a əvəzinə 2g götürməyin nəticəsidir.",
+     "l": 3,
+     "k": "DİM fizika proqramı: dinamika"
+    },
+    {
+     "q": "Kütlələri 3 kq və 2 kq olan yüklər çəkisiz, uzanmayan sapla tərpənməz blokdan asılıb. Sürtünmə nəzərə alınmırsa, yüklərin təcili nə qədərdir? (g = 10 m/s²)",
+     "o": [
+      "10 m/s²",
+      "5 m/s²",
+      "3,3 m/s²",
+      "2 m/s²",
+      "1 m/s²"
+     ],
+     "a": 3,
+     "e": "Sistemi hərəkətə gətirən qüvvə ağırlıq qüvvələrinin fərqidir: (3 − 2) · 10 = 10 N; hərəkət edən kütlə 3 + 2 = 5 kq. Deməli a = 10 : 5 = (cavab 2 m/s²). 5 m/s² fərqi yalnız 2 kq-a bölən, 3,3 m/s² isə 3 kq-a bölən şagirdin səhvidir. 10 m/s² sərbəst düşmə təcilidir, sapla bağlı sistemdə təcil g-dən kiçik olur.",
+     "l": 3,
+     "k": "DİM fizika proqramı: dinamika"
+    },
+    {
+     "q": "Sərtliyi 200 N/m olan yay 5 sm dartılmışdır. Yaranan elastiklik qüvvəsi nə qədərdir?",
+     "o": [
+      "1000 N",
+      "40 N",
+      "100 N",
+      "1 N",
+      "10 N"
+     ],
+     "a": 4,
+     "e": "Huk qanununa görə F = kx; uzanmanı SI vahidinə çevirmək lazımdır: 5 sm = 0,05 m. F = 200 · 0,05 = (cavab 10 N). 1000 N cavabı santimetri metrə çevirməyən şagirdin səhvidir. 40 N k-nı x-ə (sm ilə) bölməyin, 100 N və 1 N isə vahidləri bir dəfə yanlış çevirmənin nəticəsidir.",
+     "l": 1,
+     "k": "DİM fizika proqramı: dinamika"
+    },
+    {
+     "q": "İki cisim arasındakı məsafə 2 dəfə artırılarsa, onların ümumdünya cazibə qüvvəsi necə dəyişər?",
+     "o": [
+      "2 dəfə azalar",
+      "2 dəfə artar",
+      "4 dəfə artar",
+      "Dəyişməz",
+      "4 dəfə azalar"
+     ],
+     "a": 4,
+     "e": "Ümumdünya cazibə qanununa görə F = Gm₁m₂/r², yəni qüvvə məsafənin kvadratı ilə tərs mütənasibdir. Məsafə 2 dəfə artanda r² 4 dəfə artır, qüvvə isə 4 dəfə azalır. \"2 dəfə azalar\" cavabı tərs mütənasibliyi xətti sayan şagirdin səhvidir. Artım variantları isə asılılığın istiqamətini səhv başa düşməkdən irəli gəlir.",
+     "l": 1,
+     "k": "DİM fizika proqramı: dinamika"
+    },
+    {
+     "q": "Planetin kütləsi Yerinkindən 2 dəfə, radiusu isə 2 dəfə böyükdür. Planetin səthində sərbəst düşmə təcili nə qədərdir? (Yerdə g = 10 m/s²)",
+     "o": [
+      "10 m/s²",
+      "20 m/s²",
+      "2,5 m/s²",
+      "5 m/s²",
+      "40 m/s²"
+     ],
+     "a": 3,
+     "e": "Səthdə g = GM/R². Kütlə 2 dəfə artanda g 2 dəfə artır, radius 2 dəfə artanda R² 4 dəfə artır və g 4 dəfə azalır. Nəticədə g' = 10 · 2 : 4 = (cavab 5 m/s²). 10 m/s² cavabı radiusu kvadrata yüksəltməyən (2 : 2), 2,5 m/s² isə kütlənin artımını nəzərə almayan şagirdin səhvidir.",
+     "l": 3,
+     "k": "DİM fizika proqramı: dinamika"
+    },
+    {
+     "q": "2 kq kütləli cisim 3 m/s sürətlə hərəkət edir. Onun impulsu nə qədərdir?",
+     "o": [
+      "9 kq·m/s",
+      "6 kq·m/s",
+      "1,5 kq·m/s",
+      "18 kq·m/s",
+      "5 kq·m/s"
+     ],
+     "a": 1,
+     "e": "İmpuls kütlə ilə sürətin hasilidir: p = mv = 2 · 3 = (cavab 6 kq·m/s). 9 kq·m/s kinetik enerjinin (mv²/2 = 9 C) ədədi qiymətidir, onu impulsla qarışdırmaq tipik səhvdir. 18 mv² hasilidir. 1,5 nisbət, 5 isə cəmdir. İmpuls vektordur və istiqaməti sürətin istiqaməti ilə üst-üstə düşür.",
+     "l": 1,
+     "k": "DİM fizika proqramı: saxlanma qanunları"
+    },
+    {
+     "q": "6 m/s sürətlə hərəkət edən 2 kq kütləli araba sükunətdəki 4 kq kütləli arabaya çırpılır və onlar birlikdə hərəkət edir. Toqquşmadan sonra sürət nə qədərdir?",
+     "o": [
+      "3 m/s",
+      "6 m/s",
+      "4 m/s",
+      "1,5 m/s",
+      "2 m/s"
+     ],
+     "a": 4,
+     "e": "Qeyri-elastik toqquşmada impuls saxlanır: m₁v₁ = (m₁ + m₂)v. 2 · 6 = 6 · v, buradan v = (cavab 2 m/s). 3 m/s impulsu yalnız ikinci arabanın kütləsinə bölməyin, 4 m/s isə kütlələri çıxmağın nəticəsidir. Bu toqquşmada mexaniki enerji saxlanmır: kinetik enerji 36 C-dan 12 C-a enir, fərq daxili enerjiyə çevrilir.",
+     "l": 2,
+     "k": "DİM fizika proqramı: saxlanma qanunları"
+    },
+    {
+     "q": "4 kq kütləli cisim 5 m/s sürətlə hərəkət edir. Onun kinetik enerjisi nə qədərdir?",
+     "o": [
+      "20 C",
+      "50 C",
+      "100 C",
+      "10 C",
+      "40 C"
+     ],
+     "a": 1,
+     "e": "Kinetik enerji Ek = mv²/2 = 4 · 25 : 2 = (cavab 50 C). 100 C cavabı 2-yə bölməyi unudan şagirdin, 20 C isə sürəti kvadrata yüksəltməyənin (mv) səhvidir; 20 əslində impulsun qiymətidir. 10 C mv/2 hasilidir. Sürət iki dəfə artanda kinetik enerji dörd dəfə artır.",
+     "l": 1,
+     "k": "DİM fizika proqramı: saxlanma qanunları"
+    },
+    {
+     "q": "Cisim 5 m hündürlükdən sürtünməsiz maili novla sükunətdən sürüşür. Novun aşağı ucunda cismin sürəti nə qədərdir? (g = 10 m/s²)",
+     "o": [
+      "5 m/s",
+      "50 m/s",
+      "100 m/s",
+      "10 m/s",
+      "7 m/s"
+     ],
+     "a": 3,
+     "e": "Sürtünmə olmadıqda mexaniki enerji saxlanır: mgh = mv²/2, buradan v = √(2gh) = √100 = (cavab 10 m/s). Nəticə novun meylindən və cismin kütləsindən asılı deyil. 100 m/s kökalmanı unutmaqdan, 50 m/s isə gh hasilini sürət saymaqdan irəli gəlir. 7 m/s √(gh)-ə yaxındır, yəni 2 vuruğu nəzərə alınmayıb.",
+     "l": 3,
+     "k": "DİM fizika proqramı: saxlanma qanunları"
+    },
+    {
+     "q": "Cisim üfüqlə 60° bucaq təşkil edən 50 N qüvvə ilə 4 m üfüqi yol boyunca dartılır. Qüvvənin gördüyü iş nə qədərdir?",
+     "o": [
+      "100 C",
+      "200 C",
+      "173 C",
+      "50 C",
+      "400 C"
+     ],
+     "a": 0,
+     "e": "İş A = Fs·cosα = 50 · 4 · cos60° = 50 · 4 · 0,5 = (cavab 100 C). 200 C bucağı nəzərə almayan, 173 C isə kosinus əvəzinə sinus (≈0,87) götürən şagirdin səhvidir. İşi yalnız qüvvənin yerdəyişmə istiqamətindəki toplananı görür, ona görə kosinus vuruğu vacibdir.",
+     "l": 2,
+     "k": "DİM fizika proqramı: saxlanma qanunları"
+    },
+    {
+     "q": "Kran 100 kq kütləli yükü 20 s-də bərabərsürətli olaraq 12 m hündürlüyə qaldırır. Kranın gücü nə qədərdir? (g = 10 m/s²)",
+     "o": [
+      "600 W",
+      "60 W",
+      "6000 W",
+      "240 W",
+      "1200 W"
+     ],
+     "a": 0,
+     "e": "Bərabərsürətli qaldırmada iş A = mgh = 100 · 10 · 12 = 12 000 C. Güc N = A/t = 12 000 : 20 = (cavab 600 W). 60 W g-ni nəzərə almayan, 6000 W isə vaxtı 2 s götürən şagirdin səhvidir. 1200 W yarıya bölməkdən, 240 W isə kütlə ilə hündürlüyün hasilini 5-ə bölməkdən yaranır, fiziki mənası yoxdur.",
+     "l": 2,
+     "k": "DİM fizika proqramı: saxlanma qanunları"
+    },
+    {
+     "q": "Sərtliyi 400 N/m olan yay 10 sm sıxılıb. Yayın potensial enerjisi nə qədərdir?",
+     "o": [
+      "20 C",
+      "4 C",
+      "40 C",
+      "0,2 C",
+      "2 C"
+     ],
+     "a": 4,
+     "e": "Elastiki deformasiya olunmuş yayın enerjisi E = kx²/2. 10 sm = 0,1 m, x² = 0,01 m². E = 400 · 0,01 : 2 = (cavab 2 C). 4 C 2-yə bölməyi unudan, 20 C isə x-i kvadrata yüksəltməyən (400 · 0,1 : 2) şagirdin səhvidir. 40 C kx hasilidir – bu, qüvvənin qiymətidir (N), enerjinin yox.",
+     "l": 3,
+     "k": "DİM fizika proqramı: saxlanma qanunları"
+    },
+    {
+     "q": "Uzunluğu 2,5 m olan riyazi rəqqasın rəqs periodu nə qədərdir? (g = 10 m/s²)",
+     "o": [
+      "2π s",
+      "0,5 s",
+      "π s",
+      "π/2 s",
+      "5π s"
+     ],
+     "a": 2,
+     "e": "Riyazi rəqqasın periodu T = 2π√(l/g) = 2π√(2,5 : 10) = 2π√0,25 = 2π · 0,5 = (cavab π s) ≈ 3,14 s. 2π s cavabı kökü almadan 2π yazan, π/2 s isə kökü iki dəfə alan şagirdin səhvidir. 5π s l/g əvəzinə l götürməkdən yaranır. Riyazi rəqqasın periodu kütlədən və kiçik amplituddan asılı deyil.",
+     "l": 2,
+     "k": "DİM fizika proqramı: mexaniki rəqslər və dalğalar"
+    },
+    {
+     "q": "Havada 340 m/s sürətlə yayılan səs dalğasının tezliyi 170 Hs-dir. Dalğa uzunluğu nə qədərdir?",
+     "o": [
+      "0,5 m",
+      "2 m",
+      "57 800 m",
+      "170 m",
+      "510 m"
+     ],
+     "a": 1,
+     "e": "Dalğa uzunluğu λ = v/ν = 340 : 170 = (cavab 2 m). 0,5 m cavabı nisbəti tərsinə hesablayan, 57 800 m isə sürətlə tezliyi vuran şagirdin səhvidir. 510 m cəmdir. Eyni mühitdə sürət sabit olduğundan tezlik artdıqca dalğa uzunluğu azalır; səs dalğası havada uzununa dalğadır.",
+     "l": 1,
+     "k": "DİM fizika proqramı: mexaniki rəqslər və dalğalar"
+    },
+    {
+     "q": "Rəqsin periodu 0,5 s-dir. Tezliyi nə qədərdir?",
+     "o": [
+      "0,5 Hs",
+      "2 Hs",
+      "5 Hs",
+      "50 Hs",
+      "0,2 Hs"
+     ],
+     "a": 1,
+     "e": "Tezlik vahid zamanda tam rəqslərin sayıdır və periodla tərs mütənasibdir: ν = 1/T = 1 : 0,5 = (cavab 2 Hs). 0,5 Hs periodu birbaşa tezlik sayan şagirdin səhvidir. 5 və 50 Hs onluq vergülün yerini dəyişməkdən, 0,2 Hs isə 1-i 5-ə bölməkdən yaranır. Saniyədə iki tam rəqs – period 0,5 s deməkdir.",
+     "l": 1,
+     "k": "DİM fizika proqramı: mexaniki rəqslər və dalğalar"
+    },
+    {
+     "q": "Yay rəqqasında yükün kütləsi 4 dəfə artırılarsa, rəqs periodu necə dəyişər?",
+     "o": [
+      "4 dəfə artar",
+      "2 dəfə azalar",
+      "16 dəfə artar",
+      "2 dəfə artar",
+      "Dəyişməz"
+     ],
+     "a": 3,
+     "e": "Yay rəqqasının periodu T = 2π√(m/k) düsturu ilə təyin olunur, yəni kütlənin kvadrat kökü ilə mütənasibdir. Kütlə 4 dəfə artanda √4 = 2, period 2 dəfə artır. \"4 dəfə artar\" kökü nəzərə almayan şagirdin səhvidir. \"Dəyişməz\" cavabı riyazi rəqqasla qarışdırmadan yaranır – riyazi rəqqasın periodu kütlədən asılı deyil, yay rəqqasınınkı isə asılıdır.",
+     "l": 3,
+     "k": "DİM fizika proqramı: mexaniki rəqslər və dalğalar"
+    },
+    {
+     "q": "Temperatur 27 °C-dir. Mütləq temperatur nə qədərdir?",
+     "o": [
+      "246 K",
+      "27 K",
+      "300 K",
+      "327 K",
+      "273 K"
+     ],
+     "a": 2,
+     "e": "Mütləq (Kelvin) temperatur Selsi temperaturuna 273 əlavə etməklə alınır: T = 27 + 273 = (cavab 300 K). 246 K 273-dən 27-ni çıxmağın nəticəsidir. 273 K suyun donma temperaturudur (0 °C). 327 K 300-ə 27 əlavə etmək səhvidir. Qaz qanunlarında həmişə Kelvin şkalası işlədilir.",
+     "l": 1,
+     "k": "DİM fizika proqramı: molekulyar fizika və termodinamika"
+    },
+    {
+     "q": "İdeal qazın həcmi sabit temperaturda 2 dəfə azaldılmışdır. Qazın təzyiqi necə dəyişər?",
+     "o": [
+      "2 dəfə azalar",
+      "4 dəfə artar",
+      "Dəyişməz",
+      "2 dəfə artar",
+      "4 dəfə azalar"
+     ],
+     "a": 3,
+     "e": "Sabit temperaturda (izotermik proses) Boyl–Mariott qanunu ödənir: pV = const. Həcm 2 dəfə azaldıqda təzyiq 2 dəfə artır. \"2 dəfə azalar\" mütənasibliyin istiqamətini səhv başa düşən şagirdin cavabıdır. 4 dəfəlik dəyişmələr kvadratik asılılıq təsəvvüründən irəli gəlir, \"dəyişməz\" isə izotermik prosesi izoxorla qarışdırmaqdır.",
+     "l": 1,
+     "k": "DİM fizika proqramı: molekulyar fizika və termodinamika"
+    },
+    {
+     "q": "Sabit təzyiqdə 2 l həcmli ideal qazın temperaturu 300 K-dən 450 K-ə qədər artırılır. Qazın yeni həcmi nə qədərdir?",
+     "o": [
+      "3 l",
+      "1,33 l",
+      "4 l",
+      "2,5 l",
+      "6 l"
+     ],
+     "a": 0,
+     "e": "İzobar prosesdə Gey-Lüssak qanunu V/T = const ödənir: V₂ = V₁ · T₂/T₁ = 2 · 450 : 300 = (cavab 3 l). 1,33 l nisbəti tərsinə götürən şagirdin, 4 l isə temperaturun artımını 2 dəfə sayanın səhvidir. Temperatur Kelvinlə verildiyi üçün birbaşa istifadə olunur; Selsi ilə verilsəydi, əvvəlcə 273 əlavə etmək lazım olardı.",
+     "l": 2,
+     "k": "DİM fizika proqramı: molekulyar fizika və termodinamika"
+    },
+    {
+     "q": "Qaza 500 C istilik verilmiş, qaz isə 200 C iş görmüşdür. Qazın daxili enerjisi necə dəyişmişdir?",
+     "o": [
+      "700 C artmışdır",
+      "300 C azalmışdır",
+      "300 C artmışdır",
+      "200 C artmışdır",
+      "500 C artmışdır"
+     ],
+     "a": 2,
+     "e": "Termodinamikanın birinci qanunu Q = ΔU + A, burada A qazın gördüyü işdir. ΔU = Q − A = 500 − 200 = (cavab 300 C). Nəticə müsbət olduğu üçün daxili enerji artır. 700 C cavabı işi istiliyə əlavə edən şagirdin səhvidir – bu, qaz üzərində iş görüldükdə doğru olardı. 500 C verilən istiliyin hamısını daxili enerjiyə aid etməkdir.",
+     "l": 3,
+     "k": "DİM fizika proqramı: molekulyar fizika və termodinamika"
+    },
+    {
+     "q": "2 kq suyu 10 °C qızdırmaq üçün nə qədər istilik lazımdır? (suyun xüsusi istilik tutumu 4200 C/(kq·°C))",
+     "o": [
+      "8,4 kC",
+      "42 kC",
+      "840 kC",
+      "84 kC",
+      "21 kC"
+     ],
+     "a": 3,
+     "e": "Lazımi istilik Q = cmΔt = 4200 · 2 · 10 = 84 000 C, yəni (cavab 84 kC). 42 kC kütləni nəzərə almayan, 21 kC isə kütləyə vurmaq əvəzinə bölən şagirdin səhvidir. 8,4 və 840 kC kilo prefiksinə çevirərkən sıfırları səhv saymaqdan irəli gəlir. Su xüsusi istilik tutumu böyük olan maddədir, ona görə yavaş qızır və yavaş soyuyur.",
+     "l": 2,
+     "k": "DİM fizika proqramı: molekulyar fizika və termodinamika"
+    },
+    {
+     "q": "İdeal istilik maşınında qızdırıcının temperaturu 500 K, soyuducununku 300 K-dir. Maşının faydalı iş əmsalı nə qədərdir?",
+     "o": [
+      "60%",
+      "67%",
+      "80%",
+      "20%",
+      "40%"
+     ],
+     "a": 4,
+     "e": "İdeal (Karno) maşının f.i.ə. η = (T₁ − T₂)/T₁ = (500 − 300) : 500 = 0,4, yəni (cavab 40%). 60% cavabı T₂/T₁ nisbətini f.i.ə. sayan şagirdin səhvidir. 67% fərqi soyuducunun temperaturuna bölməkdən (200 : 300) yaranır. Real maşınların f.i.ə. bu ideal həddən həmişə kiçik olur.",
+     "l": 3,
+     "k": "DİM fizika proqramı: molekulyar fizika və termodinamika"
+    },
+    {
+     "q": "İki nöqtəvi yükün hər biri 2 dəfə artırılır, aralarındakı məsafə də 2 dəfə artırılır. Onların qarşılıqlı təsir qüvvəsi necə dəyişər?",
+     "o": [
+      "Dəyişməz",
+      "2 dəfə artar",
+      "4 dəfə artar",
+      "4 dəfə azalar",
+      "16 dəfə artar"
+     ],
+     "a": 0,
+     "e": "Kulon qanununa görə F = kq₁q₂/r². Yüklərin hər biri 2 dəfə artanda hasil 4 dəfə artır, məsafə 2 dəfə artanda r² 4 dəfə artır. 4 : 4 = 1, qüvvə dəyişmir. \"4 dəfə artar\" məsafənin təsirini nəzərə almayan, \"4 dəfə azalar\" isə yüklərin artımını unudan şagirdin səhvidir. 16 dəfə həm surəti, həm məxrəci vurmaqdan yaranır.",
+     "l": 3,
+     "k": "DİM fizika proqramı: elektrostatika"
+    },
+    {
+     "q": "2 mkF tutumlu kondensator 100 V gərginlikli mənbəyə qoşulub. Kondensatorun yükü nə qədərdir?",
+     "o": [
+      "50 mkKl",
+      "2 mkKl",
+      "20 mkKl",
+      "200 mkKl",
+      "0,02 mkKl"
+     ],
+     "a": 3,
+     "e": "Kondensatorun yükü q = CU = 2 · 10⁻⁶ F · 100 V = 2 · 10⁻⁴ Kl, yəni (cavab 200 mkKl). 50 mkKl gərginliyi tutuma bölmək, 2 mkKl tutumu yüklə eyniləşdirmək səhvidir. 20 mkKl bir sıfır itirməkdən yaranır. Bu kondensatorun enerjisi CU²/2 = 0,01 C olardı; enerji ilə yükü qarışdırmamaq lazımdır.",
+     "l": 2,
+     "k": "DİM fizika proqramı: elektrostatika"
+    },
+    {
+     "q": "Elektrik sahəsinin müəyyən nöqtəsində 2 mkKl yükə 6 mN qüvvə təsir edir. Həmin nöqtədə sahə intensivliyi nə qədərdir?",
+     "o": [
+      "12 N/Kl",
+      "3000 N/Kl",
+      "3 N/Kl",
+      "333 N/Kl",
+      "12 000 N/Kl"
+     ],
+     "a": 1,
+     "e": "Sahə intensivliyi E = F/q = 6 · 10⁻³ N : 2 · 10⁻⁶ Kl = (cavab 3000 N/Kl). 3 N/Kl mili və mikro prefikslərini nəzərə almayan şagirdin səhvidir. 12 və 12 000 N/Kl qüvvəni yükə vurmaqdan, 333 N/Kl isə nisbəti tərsinə hesablamaqdan yaranır. İntensivlik sınaq yükündən asılı deyil, sahənin özünün xarakteristikasıdır.",
+     "l": 1,
+     "k": "DİM fizika proqramı: elektrostatika"
+    },
+    {
+     "q": "Müqaviməti 4 Om olan rezistora 12 V gərginlik verilir. Cərəyan şiddəti nə qədərdir?",
+     "o": [
+      "3 A",
+      "48 A",
+      "0,33 A",
+      "8 A",
+      "16 A"
+     ],
+     "a": 0,
+     "e": "Dövrə hissəsi üçün Ohm qanunu I = U/R = 12 : 4 = (cavab 3 A). 48 A gərginliyi müqavimətə vuran, 0,33 A isə müqaviməti gərginliyə bölən şagirdin səhvidir. 8 və 16 fərq və cəmdir. Ohm qanunu sabit temperaturda metal keçiricilər üçün doğrudur; cərəyan gərginliklə düz, müqavimətlə tərs mütənasibdir.",
+     "l": 1,
+     "k": "DİM fizika proqramı: sabit cərəyan"
+    },
+    {
+     "q": "2 Om, 3 Om və 5 Om müqavimətli rezistorlar ardıcıl birləşdirilib 20 V gərginliyə qoşulub. Dövrədəki cərəyan şiddəti nə qədərdir?",
+     "o": [
+      "2 A",
+      "10 A",
+      "1 A",
+      "20 A",
+      "4 A"
+     ],
+     "a": 0,
+     "e": "Ardıcıl birləşmədə müqavimətlər toplanır: R = 2 + 3 + 5 = 10 Om. Cərəyan I = U/R = 20 : 10 = (cavab 2 A) və bütün rezistorlardan eyni cərəyan keçir. 4 A yalnız 5 Om-luq rezistoru götürməyin, 10 A isə yalnız 2 Om-u götürməyin nəticəsidir. 1 A cərəyanı 20 Om-a bölməkdən yaranır, belə müqavimət dövrədə yoxdur.",
+     "l": 2,
+     "k": "DİM fizika proqramı: sabit cərəyan"
+    },
+    {
+     "q": "Hər birinin müqaviməti 6 Om olan iki rezistor paralel birləşdirilmişdir. Ümumi müqavimət nə qədərdir?",
+     "o": [
+      "12 Om",
+      "6 Om",
+      "3 Om",
+      "36 Om",
+      "1,5 Om"
+     ],
+     "a": 2,
+     "e": "Paralel birləşmədə 1/R = 1/R₁ + 1/R₂ = 1/6 + 1/6 = 1/3, buradan R = (cavab 3 Om). Eyni müqavimətli n rezistor paralel olduqda ümumi müqavimət R/n olur. 12 Om ardıcıl birləşmənin cavabıdır. 36 Om hasil, 1,5 Om isə R/4-dür. Paralel birləşmədə ümumi müqavimət ən kiçik müqavimətdən də kiçik olur.",
+     "l": 1,
+     "k": "DİM fizika proqramı: sabit cərəyan"
+    },
+    {
+     "q": "EHQ-si 12 V, daxili müqaviməti 1 Om olan mənbəyə 5 Om-luq xarici müqavimət qoşulub. Mənbəyin sıxaclarındakı gərginlik nə qədərdir?",
+     "o": [
+      "12 V",
+      "10 V",
+      "2 V",
+      "6 V",
+      "14,4 V"
+     ],
+     "a": 1,
+     "e": "Tam dövrə üçün Ohm qanunu: I = ε/(R + r) = 12 : 6 = 2 A. Sıxaclardakı gərginlik xarici müqavimətdəki gərginlikdir: U = IR = 2 · 5 = (cavab 10 V). 12 V cavabı daxili müqavimətdəki düşküyü nəzərə almayan şagirdin səhvidir. 2 V daxili müqavimətdəki gərginlik düşküsüdür (Ir). 6 V isə müqavimətlərin cəmidir.",
+     "l": 3,
+     "k": "DİM fizika proqramı: sabit cərəyan"
+    },
+    {
+     "q": "220 V gərginlikli şəbəkəyə qoşulan elektrik qızdırıcısının gücü 1100 W-dır. Qızdırıcıdan keçən cərəyan şiddəti nə qədərdir?",
+     "o": [
+      "0,2 A",
+      "5 A",
+      "44 A",
+      "242 A",
+      "2,5 A"
+     ],
+     "a": 1,
+     "e": "Güc P = UI düsturu ilə hesablanır, buradan I = P/U = 1100 : 220 = (cavab 5 A). 0,2 A nisbəti tərsinə götürən şagirdin səhvidir. 44 qızdırıcının müqavimətidir (U²/P = 44 Om), cərəyan deyil. 242 isə UI hasilini kiloya bölməkdən yaranan mənasız ədəddir. Qızdırıcı nə qədər güclüdürsə, ondan keçən cərəyan bir o qədər böyükdür.",
+     "l": 2,
+     "k": "DİM fizika proqramı: sabit cərəyan"
+    },
+    {
+     "q": "10 Om müqavimətli keçiricidən 2 A cərəyan 1 dəqiqə ərzində keçir. Ayrılan istilik miqdarı nə qədərdir?",
+     "o": [
+      "40 C",
+      "1200 C",
+      "240 C",
+      "120 C",
+      "2400 C"
+     ],
+     "a": 4,
+     "e": "Coul–Lens qanunu: Q = I²Rt = 2² · 10 · 60 = (cavab 2400 C). 40 C vaxtı nəzərə almayan, 240 C isə 1 dəqiqəni 6 s kimi götürməyin nəticəsidir; əslində 1 dəqiqə = 60 s. 1200 C cərəyanı kvadrata yüksəltməyən (IRt) şagirdin cavabıdır. Ayrılan istilik cərəyanın kvadratı ilə mütənasibdir.",
+     "l": 2,
+     "k": "DİM fizika proqramı: sabit cərəyan"
+    },
+    {
+     "q": "İnduksiyası 0,5 Tl olan bircinsli maqnit sahəsində induksiya xətlərinə perpendikulyar yerləşən 20 sm uzunluqlu naqildən 4 A cərəyan keçir. Naqilə təsir edən Amper qüvvəsi nə qədərdir?",
+     "o": [
+      "40 N",
+      "4 N",
+      "0,4 N",
+      "0,1 N",
+      "10 N"
+     ],
+     "a": 2,
+     "e": "Amper qüvvəsi F = BIL·sinα; α = 90° olduğundan sinα = 1. L = 20 sm = 0,2 m. F = 0,5 · 4 · 0,2 = (cavab 0,4 N). 40 N uzunluğu santimetrdə saxlayan şagirdin səhvidir. 0,1 N cərəyanı nəzərə almamaq (B·L), 4 N isə bir onluq mərtəbə səhvidir. Qüvvənin istiqaməti sol əl qaydası ilə təyin olunur.",
+     "l": 2,
+     "k": "DİM fizika proqramı: maqnetizm və elektromaqnit induksiyası"
+    },
+    {
+     "q": "Yüklü zərrəcik bircinsli maqnit sahəsinə induksiya xətlərinə perpendikulyar daxil olur. Zərrəciyin sürəti 2 dəfə artırılarsa, çevrənin radiusu necə dəyişər?",
+     "o": [
+      "2 dəfə azalar",
+      "4 dəfə artar",
+      "Dəyişməz",
+      "2 dəfə artar",
+      "4 dəfə azalar"
+     ],
+     "a": 3,
+     "e": "Lorens qüvvəsi mərkəzəqaçma qüvvəsi rolunu oynayır: qvB = mv²/R, buradan R = mv/(qB). Radius sürətlə düz mütənasibdir, sürət 2 dəfə artanda radius da 2 dəfə artır. \"4 dəfə artar\" sürətin kvadratını götürən şagirdin səhvidir. \"Dəyişməz\" fırlanma periodu ilə qarışdırmadır: period T = 2πm/(qB) həqiqətən sürətdən asılı deyil.",
+     "l": 3,
+     "k": "DİM fizika proqramı: maqnetizm və elektromaqnit induksiyası"
+    },
+    {
+     "q": "Konturdan keçən maqnit seli 0,2 s ərzində bərabər sürətlə 0,6 Vb dəyişmişdir. Konturda yaranan induksiya EHQ-si nə qədərdir?",
+     "o": [
+      "0,12 V",
+      "0,33 V",
+      "3 V",
+      "1,2 V",
+      "30 V"
+     ],
+     "a": 2,
+     "e": "Faradey qanununa görə ε = ΔΦ/Δt = 0,6 : 0,2 = (cavab 3 V). 0,12 V seli vaxta vuran, 0,33 V isə nisbəti tərsinə götürən şagirdin səhvidir. 30 V bir onluq mərtəbə xətasıdır. Kontur N sarğıdan ibarət olsaydı, EHQ N dəfə böyük olardı. İnduksiya cərəyanının istiqaməti Lens qaydası ilə təyin olunur.",
+     "l": 2,
+     "k": "DİM fizika proqramı: maqnetizm və elektromaqnit induksiyası"
+    },
+    {
+     "q": "Transformatorun birinci dolağında 100, ikinci dolağında 500 sarğı var. Birinci dolağa 220 V verilirsə, ikinci dolaqda gərginlik nə qədərdir?",
+     "o": [
+      "44 V",
+      "220 V",
+      "500 V",
+      "2200 V",
+      "1100 V"
+     ],
+     "a": 4,
+     "e": "İdeal transformatorda U₁/U₂ = N₁/N₂, buradan U₂ = U₁ · N₂/N₁ = 220 · 500 : 100 = (cavab 1100 V). İkinci dolaqda sarğı çox olduğundan transformator gərginliyi artırır. 44 V nisbəti tərsinə götürən şagirdin səhvidir – bu, azaldıcı transformator üçün olardı. 220 V transformasiyanı nəzərə almamaqdır.",
+     "l": 3,
+     "k": "DİM fizika proqramı: maqnetizm və elektromaqnit induksiyası"
+    },
+    {
+     "q": "Maqnit qapalı keçirici halqaya yaxınlaşdırılır. Halqada yaranan induksiya cərəyanı haqqında hansı fikir doğrudur?",
+     "o": [
+      "Onun maqnit sahəsi maqniti halqaya doğru dartır",
+      "Cərəyan yalnız maqnit dayandıqdan sonra yaranır",
+      "Onun maqnit sahəsi maqnitin yaxınlaşmasına mane olur",
+      "Cərəyanın istiqaməti maqnitin hərəkətindən asılı deyil",
+      "Halqa dielektrik olsa da cərəyan yaranar"
+     ],
+     "a": 2,
+     "e": "Lens qaydasına görə induksiya cərəyanının maqnit sahəsi onu yaradan maqnit selinin dəyişməsinə əks təsir edir: maqnit yaxınlaşanda halqa onu itələyir, uzaqlaşanda dartır. Ona görə \"maqniti dartır\" fikri yanlışdır. Cərəyan yalnız sel dəyişərkən, yəni hərəkət zamanı yaranır. Dielektrik halqada sərbəst yükdaşıyıcılar olmadığı üçün cərəyan yaranmır.",
+     "l": 1,
+     "k": "DİM fizika proqramı: maqnetizm və elektromaqnit induksiyası"
+    },
+    {
+     "q": "Şüa müstəvi güzgüyə güzgü səthi ilə 30° bucaq altında düşür. Qayıtma bucağı nə qədərdir?",
+     "o": [
+      "30°",
+      "60°",
+      "120°",
+      "90°",
+      "15°"
+     ],
+     "a": 1,
+     "e": "Düşmə və qayıtma bucaqları güzgü səthinə deyil, düşmə nöqtəsində qaldırılmış perpendikulyara nəzərən ölçülür. Şüa səthlə 30° bucaq əmələ gətirirsə, perpendikulyarla bucaq 90° − 30° = 60° olur. Qayıtma qanununa görə qayıtma bucağı (cavab 60°). 30° cavabı bucağı səthdən ölçən şagirdin səhvidir. 120° düşən və qayıdan şüalar arasındakı bucaqdır.",
+     "l": 2,
+     "k": "DİM fizika proqramı: optika"
+    },
+    {
+     "q": "Fokus məsafəsi 10 sm olan toplayıcı linzadan 30 sm məsafədə cisim yerləşir. Xəyal linzadan hansı məsafədə alınar?",
+     "o": [
+      "20 sm",
+      "7,5 sm",
+      "40 sm",
+      "30 sm",
+      "15 sm"
+     ],
+     "a": 4,
+     "e": "Nazik linza düsturu 1/F = 1/d + 1/f. 1/f = 1/10 − 1/30 = 3/30 − 1/30 = 2/30, buradan f = (cavab 15 sm). 20 sm məsafələri çıxan (30 − 10), 7,5 sm isə tərs ədədləri toplayan (1/10 + 1/30 = 4/30) şagirdin səhvidir. Cisim 2F-dən uzaqda olduğu üçün xəyal həqiqi, tərsinə və kiçilmiş alınır, F ilə 2F arasında yerləşir.",
+     "l": 2,
+     "k": "DİM fizika proqramı: optika"
+    },
+    {
+     "q": "Fokus məsafəsi 25 sm olan toplayıcı linzanın optik qüvvəsi nə qədərdir?",
+     "o": [
+      "0,04 dptr",
+      "25 dptr",
+      "4 dptr",
+      "0,25 dptr",
+      "40 dptr"
+     ],
+     "a": 2,
+     "e": "Optik qüvvə D = 1/F, burada F metrlə ifadə olunmalıdır: 25 sm = 0,25 m. D = 1 : 0,25 = (cavab 4 dptr). 0,04 dptr fokus məsafəsini santimetrdə saxlayan, 0,25 dptr isə F-in özünü optik qüvvə sayan şagirdin səhvidir. Toplayıcı linzanın optik qüvvəsi müsbət, səpələyici linzanınkı mənfidir.",
+     "l": 1,
+     "k": "DİM fizika proqramı: optika"
+    },
+    {
+     "q": "İşığın şüşədə yayılma sürəti 2 · 10⁸ m/s-dir. Şüşənin mütləq sındırma əmsalı nə qədərdir? (c = 3 · 10⁸ m/s)",
+     "o": [
+      "0,67",
+      "1,5",
+      "6",
+      "1",
+      "2"
+     ],
+     "a": 1,
+     "e": "Mütləq sındırma əmsalı vakuumda işıq sürətinin mühitdəki sürətə nisbətidir: n = c/v = 3 · 10⁸ : 2 · 10⁸ = (cavab 1,5). 0,67 nisbəti tərsinə götürən şagirdin səhvidir; sındırma əmsalı həmişə 1-dən böyükdür. 6 sürətləri vurmaqdan yaranır. 1 vakuumun sındırma əmsalıdır. Optik sıx mühitdə işıq daha yavaş yayılır.",
+     "l": 3,
+     "k": "DİM fizika proqramı: optika"
+    },
+    {
+     "q": "Tam daxili qayıtma hansı şərtdə baş verə bilər?",
+     "o": [
+      "İşıq az sıx mühitdən sıx mühitə keçərkən istənilən bucaqda",
+      "Düşmə bucağı sıfır olduqda",
+      "İşıq vakuumdan suya keçərkən",
+      "Yalnız güzgü səthində",
+      "İşıq optik sıx mühitdən az sıx mühitə keçərkən düşmə bucağı limit bucaqdan böyük olduqda"
+     ],
+     "a": 4,
+     "e": "Tam daxili qayıtma üçün iki şərt lazımdır: işıq sındırma əmsalı böyük olan mühitdən kiçik olana keçməlidir və düşmə bucağı limit bucaqdan böyük olmalıdır; onda sınan şüa yaranmır. Vakuumdan suya keçid tərs istiqamətdir, belə halda işıq həmişə sınır. Sıfır bucaqda şüa sınmadan keçir. Güzgüdə adi qayıtma baş verir. Optik lifin işi bu hadisəyə əsaslanır.",
+     "l": 1,
+     "k": "DİM fizika proqramı: optika"
+    },
+    {
+     "q": "Uran-238 nüvəsi (Z = 92) bir α-parçalanmaya məruz qalır. Yaranan nüvənin kütlə ədədi və sıra nömrəsi nə qədərdir?",
+     "o": [
+      "A = 234, Z = 90",
+      "A = 238, Z = 91",
+      "A = 234, Z = 92",
+      "A = 236, Z = 90",
+      "A = 238, Z = 93"
+     ],
+     "a": 0,
+     "e": "α-zərrəcik helium nüvəsidir: 2 proton və 2 neytrondan ibarətdir, kütlə ədədi 4, yükü 2-dir. α-parçalanmada nüvənin kütlə ədədi 4, sıra nömrəsi 2 vahid azalır: 238 − 4 = 234, 92 − 2 = 90; yaranan nüvə toriumdur. A = 238, Z = 93 β⁻-parçalanmanın nəticəsidir. A = 236 yalnız 2 vahid azaltmaqdan yaranır.",
+     "l": 2,
+     "k": "DİM fizika proqramı: atom və nüvə fizikası"
+    },
+    {
+     "q": "Radioaktiv izotopun yarımparçalanma dövrü 2 sutkadır. 80 q izotopdan 6 sutkadan sonra neçə qram parçalanmamış qalar?",
+     "o": [
+      "20 q",
+      "40 q",
+      "26,7 q",
+      "0 q",
+      "10 q"
+     ],
+     "a": 4,
+     "e": "6 sutka 6 : 2 = 3 yarımparçalanma dövrüdür. Hər dövrdə qalan miqdar yarıya enir: 80 → 40 → 20 → (cavab 10 q). Bu, ilkin miqdarın 1/8-idir. 20 q iki dövr, 40 q bir dövr hesablayan şagirdin cavabıdır. 26,7 q 80-i 3-ə bölməkdən yaranır, halbuki parçalanma xətti deyil, eksponensialdır. Nüvələr heç vaxt tam sıfıra enmir.",
+     "l": 3,
+     "k": "DİM fizika proqramı: atom və nüvə fizikası"
+    },
+    {
+     "q": "Tezliyi 5 · 10¹⁴ Hs olan fotonun enerjisi nə qədərdir? (h = 6,6 · 10⁻³⁴ C·s)",
+     "o": [
+      "1,32 · 10⁻⁴⁸ C",
+      "3,3 · 10⁻²⁰ C",
+      "3,3 · 10⁻¹⁹ C",
+      "1,3 · 10⁻¹⁹ C",
+      "7,6 · 10⁴⁷ C"
+     ],
+     "a": 2,
+     "e": "Fotonun enerjisi E = hν = 6,6 · 10⁻³⁴ · 5 · 10¹⁴ = 33 · 10⁻²⁰ C, yəni (cavab 3,3 · 10⁻¹⁹ C). 3,3 · 10⁻²⁰ C üstləri toplarkən bir vahid səhv edən şagirdin cavabıdır. 1,32 · 10⁻⁴⁸ C h-ı tezliyə bölməkdən, 7,6 · 10⁴⁷ C isə tezliyi h-ə bölməkdən yaranır. Belə enerji görünən işığa uyğundur.",
+     "l": 2,
+     "k": "DİM fizika proqramı: atom və nüvə fizikası"
+    },
+    {
+     "q": "Natrium-23 nüvəsinin (Z = 11) tərkibində neçə proton və neçə neytron var?",
+     "o": [
+      "11 proton, 23 neytron",
+      "23 proton, 11 neytron",
+      "12 proton, 11 neytron",
+      "11 proton, 12 neytron",
+      "11 proton, 11 neytron"
+     ],
+     "a": 3,
+     "e": "Sıra nömrəsi Z protonların sayını, kütlə ədədi A nuklonların ümumi sayını göstərir. Protonlar 11, neytronlar A − Z = 23 − 11 = 12. \"11 proton, 23 neytron\" kütlə ədədini neytron sayı kimi götürən şagirdin səhvidir. \"12 proton, 11 neytron\" ədədlərin yerini dəyişməkdir. Neytral atomda elektronların sayı da 11-dir.",
+     "l": 1,
+     "k": "DİM fizika proqramı: atom və nüvə fizikası"
+    },
+    {
+     "q": "Metal səthinə enerjisi 5 eV olan fotonlar düşür. Metaldan elektronun çıxış işi 2 eV-dir. Fotoelektronların maksimal kinetik enerjisi nə qədərdir?",
+     "o": [
+      "7 eV",
+      "3 eV",
+      "2,5 eV",
+      "10 eV",
+      "2 eV"
+     ],
+     "a": 1,
+     "e": "Fotoeffekt üçün Eynşteyn tənliyi: hν = A + Ek, buradan Ek = hν − A = 5 − 2 = (cavab 3 eV). 7 eV çıxış işini fotonun enerjisinə əlavə edən şagirdin səhvidir. 2,5 eV enerjiləri bölməkdən, 10 eV isə vurmaqdan yaranır. Fotonun enerjisi çıxış işindən kiçik olsaydı, fotoeffekt ümumiyyətlə baş verməzdi.",
+     "l": 3,
+     "k": "DİM fizika proqramı: atom və nüvə fizikası"
+    }
+   ]
+  },
+  {
    "id": "uaz_dil",
    "title": "Azərbaycan dili: fonetikadan sintaksisədək, mətnlə iş",
    "minutes": 8,
@@ -1067,6 +1937,904 @@
    ]
   },
   {
+   "id": "uaz_edebiyyat",
+   "title": "Ədəbiyyat: nəzəriyyə, şifahi xalq ədəbiyyatı, klassik və müasir dövr",
+   "minutes": 12,
+   "kaynak": "DİM ali təhsil müəssisələrinə qəbul imtahanı – ədəbiyyat fənni proqramı (III ixtisas qrupu); ümumi təhsil müəssisələri üçün ədəbiyyat dərslikləri (V–XI siniflər)",
+   "summary": [
+    [
+     "İmtahanda ədəbiyyat",
+     "Ədəbiyyat qəbul imtahanının III ixtisas qrupunda Azərbaycan dili və tarixlə birlikdə verilir. Tapşırıqlar ədəbiyyat nəzəriyyəsini, müəllif–əsər–obraz uyğunluğunu, ədəbi dövrləri və bədii mətnin təhlilini yoxlayır. Tapşırıqların sayı və formatı hər il DİM-in proqramında dərc olunur."
+    ],
+    [
+     "Ədəbi növlər və janrlar",
+     "Bədii ədəbiyyat üç növə bölünür: epik (hadisə nəql olunur – nağıl, dastan, hekayə, povest, roman, təmsil), lirik (hiss və duyğu ifadə olunur – qəzəl, qoşma, gəraylı, bayatı, rübai) və dramatik (səhnə üçün dialoq əsasında – faciə, komediya, dram). Poema lirik-epik növə aid edilir."
+    ],
+    [
+     "Vəzn və qafiyə",
+     "Heca vəznində misralardakı hecaların sayı bərabər olur: bayatı 7, gəraylı 8, qoşma 11 hecalıdır. Əruz vəzni uzun və qısa hecaların ardıcıllığına əsaslanır; qəzəl, rübai, məsnəvi, tuyuğ əruzla yazılır. Sərbəst şeirdə misraların həcmi və qafiyə sərbəstdir. Qəzəldə qafiyə aa, ba, ca…, məsnəvidə aa, bb, cc…, bayatı və rübaidə aaba şəklindədir."
+    ],
+    [
+     "Bədii təsvir vasitələri",
+     "Təşbeh bənzətmədir (\"ay kimi\"), istiarə gizli bənzətmədir, təşxis cansız varlığa insan xüsusiyyəti verir, mübaliğə şişirtmə, litota kiçiltmədir. Təzad əks anlayışları qarşılaşdırır, epitet bədii təyindir, ritorik sual cavab gözləmədən verilən sualdır."
+    ],
+    [
+     "Şifahi xalq ədəbiyyatı",
+     "Bayatı, nağıl, dastan, atalar sözü, tapmaca, laylay və oxşamalar şifahi yaranıb nəsildən-nəslə ötürülmüşdür. Aşıq dastanları ustadnamə ilə başlayır, duvaqqapma ilə bitir. Nağıllar \"biri vardı, biri yoxdu\" kimi formullarla açılır, xeyirin şər üzərində qələbəsi ilə bitir."
+    ],
+    [
+     "\"Kitabi-Dədə Qorqud\"",
+     "Oğuz qəhrəmanlıq dastanı müqəddimə və boylardan ibarətdir; Drezden nüsxəsində 12, Vatikan nüsxəsində 6 boy var. Əsas obrazlar: Bayandır xan, Salur Qazan, Buğac, Bamsı Beyrək, Dəli Domrul, Qanturalı, Basat, Uruz. Dədə Qorqud ağsaqqal, ozan və məsləhətçi kimi çıxış edir; mətndə nəsr və şeir (soylama) növbələşir."
+    ],
+    [
+     "Klassik poeziya: XII–XVI əsrlər",
+     "Nizami Gəncəvi \"Xəmsə\"nin (\"Sirlər xəzinəsi\", \"Xosrov və Şirin\", \"Leyli və Məcnun\", \"Yeddi gözəl\", \"İsgəndərnamə\") müəllifidir. Nəsimi hürufi şairdir. Şah İsmayıl Xətai \"Dəhnamə\"ni yazmış, heca vəznli şeirlər də yaratmışdır. Füzuli ana dilində \"Leyli və Məcnun\" poeması, \"Şikayətnamə\", \"Bəngü Badə\" və qəzəlləri ilə zirvədir."
+    ],
+    [
+     "XVIII–XIX əsrlər",
+     "Molla Pənah Vaqif qoşmada realist üslubun nümayəndəsidir, Molla Vəli Vidadi ilə deyişmələri məşhurdur. M.F.Axundzadə Azərbaycan dramaturgiyasının banisidir: altı komediya və \"Aldanmış kəvakib\" povesti. Seyid Əzim Şirvani satirik şair və maarifçi müəllimdir; Sabirin müəllimi olmuşdur. Natəvan Şuşada \"Məclisi-üns\"ə başçılıq etmişdir."
+    ],
+    [
+     "XX əsr",
+     "C.Məmmədquluzadə \"Molla Nəsrəddin\" jurnalının naşiri, \"Danabaş kəndinin əhvalatları\" və \"Ölülər\"in müəllifidir. M.Ə.Sabirin satiraları \"Hophopnamə\"də toplanıb. H.Cavid romantik faciələrin (\"Şeyx Sənan\", \"İblis\") müəllifidir. C.Cabbarlı \"Sevil\", \"Almaz\", S.Vurğun \"Vaqif\", R.Rza sərbəst şeir və \"Rənglər\" silsiləsi ilə tanınır."
+    ],
+    [
+     "Müasir dövr",
+     "B.Vahabzadə \"Gülüstan\" poeması, İ.Şıxlı \"Dəli Kür\" romanı, Anar \"Dantenin yubileyi\", Elçin \"Mahmud və Məryəm\", Y.Səmədoğlu \"Qətl günü\" əsərləri ilə tanınır. Bu dövr ədəbiyyatında milli yaddaş, tarixi keçmiş və cəmiyyət problemləri ön plandadır."
+    ]
+   ],
+   "mustKnow": [
+    "Üç ədəbi növ: epik, lirik, dramatik; poema lirik-epik növdür.",
+    "Bayatı – 7 heca, 4 misra, aaba; gəraylı – 8 heca; qoşma – 11 heca.",
+    "Qəzəl, rübai, məsnəvi, tuyuğ əruz vəznində yazılır.",
+    "Qəzəlin ilk beyti mətlə, son beyti (təxəllüslü) məqtadır; qafiyə aa, ba, ca…",
+    "Məsnəvidə hər beyt öz içində qafiyələnir: aa, bb, cc…",
+    "Təşbeh – açıq bənzətmə (kimi, tək, sanki); təşxis – canlandırma; təzad – qarşılaşdırma.",
+    "\"Kitabi-Dədə Qorqud\": Drezden nüsxəsi 12, Vatikan nüsxəsi 6 boy.",
+    "Basat Təpəgözü, Buğac buğanı öldürür; Dəli Domrul Əzrayılla qarşılaşır.",
+    "Nizami \"Xəmsə\": Sirlər xəzinəsi, Xosrov və Şirin, Leyli və Məcnun, Yeddi gözəl, İsgəndərnamə.",
+    "Füzuli: \"Leyli və Məcnun\" (ana dilində), \"Şikayətnamə\", \"Bəngü Badə\".",
+    "Axundzadə – dramaturgiyanın banisi; C.Məmmədquluzadə – \"Molla Nəsrəddin\" (1906).",
+    "H.Cavid – \"Şeyx Sənan\", \"İblis\"; S.Vurğun – \"Vaqif\"; R.Rza – sərbəst şeir."
+   ],
+   "haps": [
+    {
+     "f": "Bayatı, gəraylı, qoşma: neçə hecalı?",
+     "b": "Bayatı 7, gəraylı 8, qoşma 11 heca",
+     "hot": true
+    },
+    {
+     "f": "Qəzəlin ilk və son beyti",
+     "b": "İlk beyt – mətlə; təxəllüs gələn son beyt – məqta",
+     "hot": true
+    },
+    {
+     "f": "Təpəgözü kim öldürür?",
+     "b": "Aruz qocanın oğlu Basat"
+    },
+    {
+     "f": "\"Dəhnamə\"nin müəllifi",
+     "b": "Şah İsmayıl Xətai"
+    },
+    {
+     "f": "\"Aldanmış kəvakib\"in qəhrəmanı",
+     "b": "Yəhərçi Yusif Sərrac; müəllif M.F.Axundzadə"
+    },
+    {
+     "f": "\"Ölülər\" komediyasında fırıldaqçı",
+     "b": "Şeyx Nəsrullah; müəllif C.Məmmədquluzadə"
+    },
+    {
+     "f": "\"Hophopnamə\"",
+     "b": "M.Ə.Sabirin satirik şeirlər külliyyatı"
+    },
+    {
+     "f": "\"Dəli Kür\" və Cahandar ağa",
+     "b": "İsmayıl Şıxlının romanı"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Hansı janr dramatik növə aiddir?",
+     "o": [
+      "Qəzəl",
+      "Komediya",
+      "Bayatı",
+      "Təmsil",
+      "Hekayə"
+     ],
+     "a": 1,
+     "e": "Dramatik növdə əsər səhnədə oynanılmaq üçün yazılır, hadisələr müəllif təhkiyəsi ilə deyil, obrazların dialoqu və hərəkəti ilə açılır; komediya, faciə və dram bu növün janrlarıdır. Qəzəl və bayatı hiss-həyəcan ifadə edən lirik janrlardır. Təmsil və hekayə hadisəni nəql edən epik janrlardır, ona görə dramatik sayılmır.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "Bayatının misraları neçə hecalı olur?",
+     "o": [
+      "8",
+      "11",
+      "6",
+      "7",
+      "14"
+     ],
+     "a": 3,
+     "e": "Bayatı dörd misralı, yeddi hecalı (cavab 7) xalq şeiri şəklidir, qafiyə sxemi aaba olur; çox vaxt birinci misra \"Əzizim\", \"Mən aşiq\" kimi açarla başlayır. 8 heca gəraylıya, 11 heca qoşmaya aiddir. 6 və 14 hecalı misralar bu janr üçün xarakterik deyil, 14 heca isə əsasən yazılı ədəbiyyatda və xüsusi şəkillərdə rast gəlinir.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "Qoşma haqqında hansı fikir doğrudur?",
+     "o": [
+      "Əruz vəznində yazılır, mətlə və məqtası olur",
+      "Hər bəndi beş misradan ibarətdir",
+      "Misraları yeddi hecalıdır",
+      "Heca vəznində, 11 hecalı misralarla yazılır və son bənddə şairin adı çəkilir",
+      "Yalnız öz içində qafiyələnən beytlərdən ibarətdir"
+     ],
+     "a": 3,
+     "e": "Qoşma aşıq və yazılı ədəbiyyatın ən geniş yayılmış heca vəznli şəklidir: misraları 11 hecalıdır, bəndlər dörd misralıdır və son bənddə şair və ya aşıq adını (təxəllüsünü) çəkir. Mətlə və məqta qəzələ məxsus anlayışlardır. Beş misralı bənd müxəmməsin, yeddi heca bayatının, öz içində qafiyələnən beytlər isə məsnəvinin əlamətidir.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "Misraları 4+4 bölgülü, səkkiz hecalı olan xalq şeiri şəkli hansıdır?",
+     "o": [
+      "Gəraylı",
+      "Qoşma",
+      "Bayatı",
+      "Rübai",
+      "Müxəmməs"
+     ],
+     "a": 0,
+     "e": "Gəraylı səkkiz hecalı heca vəznli şeir şəklidir, misralar adətən 4+4 bölgü ilə oxunur, bəndlər dörd misralı olur. Qoşmanın misraları 11 hecalıdır. Bayatı yeddi hecalı dördlükdür. Rübai və müxəmməs əruz vəznində yazılan klassik şəkillərdir; rübai dörd misralı, müxəmməs isə beş misralı bəndlərdən ibarət olur.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "Qəzəlin birinci beyti necə adlanır?",
+     "o": [
+      "Məqta",
+      "Rədif",
+      "Mətlə",
+      "Bənd",
+      "Təxəllüs"
+     ],
+     "a": 2,
+     "e": "Qəzəlin ilk beyti mətlə adlanır; onun hər iki misrası qafiyələnir və bütün qəzəlin qafiyəsini müəyyən edir. Məqta son beytdir, burada adətən şairin təxəllüsü gəlir. Rədif qafiyədən sonra təkrarlanan söz və ya söz qrupudur. Bənd isə qoşma, müxəmməs kimi şəkillərdə misra qrupudur, qəzəldə vahid beytdir.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "Hansı qafiyə sxemi qəzəl üçün səciyyəvidir?",
+     "o": [
+      "aa, ba, ca, da…",
+      "abab, cccb, dddb…",
+      "aaba",
+      "aa, bb, cc, dd…",
+      "abcb, dddb, eeeb…"
+     ],
+     "a": 0,
+     "e": "Qəzəldə mətlənin hər iki misrası qafiyələnir, sonrakı beytlərdə isə yalnız ikinci misra mətlə ilə həmqafiyə olur; nəticədə sxem aa, ba, ca, da… alınır. aa, bb, cc… məsnəviyə aiddir, çünki orada hər beyt öz içində qafiyələnir. aaba bayatı və rübaidə, abab/cccb kimi sxemlər isə qoşma və gəraylıda işlənir.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "Hər beytin misraları öz aralarında qafiyələnən (aa, bb, cc…) və böyük həcmli poemalarda işlənən şeir şəkli hansıdır?",
+     "o": [
+      "Qəzəl",
+      "Rübai",
+      "Tuyuğ",
+      "Məsnəvi",
+      "Qoşma"
+     ],
+     "a": 3,
+     "e": "Məsnəvidə hər beytin iki misrası bir-biri ilə qafiyələnir və yeni beytdə qafiyə dəyişir; bu, uzun süjetli əsərləri yazmağa imkan verir, buna görə Nizami və Füzulinin poemaları məsnəvi şəklindədir. Qəzəldə qafiyə bütün beytlərdə eynidir. Rübai və tuyuğ dörd misralı kiçik şəkillərdir. Qoşma heca vəznində bəndlərlə yazılır.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "Əruz vəznində yazılan, dörd misradan ibarət olan və qafiyələri çox vaxt cinas sözlərdən düzələn şeir şəkli hansıdır?",
+     "o": [
+      "Rübai",
+      "Bayatı",
+      "Gəraylı",
+      "Müstəzad",
+      "Tuyuğ"
+     ],
+     "a": 4,
+     "e": "Tuyuğ əruz vəznində yazılan dördlükdür, qafiyəsi aaba olur və qafiyə sözləri çox vaxt cinas (eyni səslənən, ayrı mənalı) sözlərdən seçilir; Qazi Bürhanəddin bu janrın görkəmli nümayəndəsidir. Rübai də əruzlu dördlükdür, lakin cinas qafiyə onun əsas şərti deyil. Bayatı və gəraylı heca vəznindədir. Müstəzad misralara qısa əlavələr edilən şəkildir.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "\"Dağlar başını dumana bürüyüb dərin fikrə getmişdi\" cümləsində hansı bədii təsvir vasitəsi işlənib?",
+     "o": [
+      "Təşbeh",
+      "Litota",
+      "Mübaliğə",
+      "Ritorik sual",
+      "Təşxis"
+     ],
+     "a": 4,
+     "e": "Cümlədə dağlara insana məxsus hərəkət və hal – başını bürümək, fikrə getmək – aid edilir; cansız varlığın canlı kimi təsvir olunması təşxisdir (canlandırma). Təşbehdə \"kimi\", \"tək\" vasitəsilə açıq bənzətmə olardı. Litota kiçiltmə, mübaliğə şişirtmədir, burada ölçü dəyişdirilmir. Cümlə sual şəklində olmadığı üçün ritorik sual da deyil.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "Hansı nümunədə təşbeh işlənib?",
+     "o": [
+      "Külək pəncərəni döyürdü",
+      "Qızın üzü ay kimi parlayırdı",
+      "Göz yaşım sel olub dəryanı doldurdu",
+      "Ey vətən, səni unuda bilərəmmi?",
+      "Boyu bir qarış olan uşaq meydana çıxdı"
+     ],
+     "a": 1,
+     "e": "Təşbeh iki əşya arasında açıq bənzətmədir və çox vaxt \"kimi, tək, sanki, misli\" sözləri ilə qurulur: \"ay kimi parlayırdı\" buna nümunədir. Küləyin pəncərəni döyməsi canlandırmadır (təşxis). Göz yaşının dəryanı doldurması mübaliğədir. Vətənə müraciətlə verilən sual ritorik sualdır. \"Bir qarış boy\" isə əlaməti kiçildən litotadır.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "Əşya və ya hadisənin əlamətini həddindən artıq şişirdərək təsvir etmək hansı bədii vasitədir?",
+     "o": [
+      "Litota",
+      "Təşbeh",
+      "Epitet",
+      "Mübaliğə",
+      "Təzad"
+     ],
+     "a": 3,
+     "e": "Mübaliğə (hiperbola) əlaməti real ölçüdən qat-qat böyüdərək təsir gücünü artırır; dastan qəhrəmanlarının gücü, aşiqin göz yaşı çox vaxt belə təsvir olunur. Litota bunun əksidir, əlaməti kiçildir. Təşbeh bənzətmə, epitet bədii təyin, təzad isə əks anlayışların qarşılaşdırılmasıdır; onlarda şişirtmə əsas şərt deyil.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "Bədii mətndə \"gecə – gündüz\", \"ağ – qara\", \"dost – düşmən\" kimi əks mənalı anlayışların qarşılaşdırılması necə adlanır?",
+     "o": [
+      "Təkrir",
+      "Təzad",
+      "Təşbeh",
+      "İstiarə",
+      "Kinayə"
+     ],
+     "a": 1,
+     "e": "Təzad (antiteza) əks mənalı sözləri, obrazları və ya fikirləri qarşı-qarşıya qoyaraq fikri qabarıq göstərən vasitədir. Təkrir sözün və ya misranın təkrarı, təşbeh açıq bənzətmədir. İstiarə bənzədilən əşyanın adı çəkilmədən qurulan gizli bənzətmədir. Kinayə fikrin üstüörtülü, istehza ilə ifadəsidir; heç birində əksliklərin qarşılaşdırılması əsas deyil.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "\"Kitabi-Dədə Qorqud\"un Drezden nüsxəsində neçə boy var?",
+     "o": [
+      "6",
+      "12",
+      "10",
+      "14",
+      "7"
+     ],
+     "a": 1,
+     "e": "Drezden kitabxanasında saxlanılan nüsxə dastanın ən tam nüsxəsidir: müqəddimə və 12 boydan (cavab 12) ibarətdir. Vatikan nüsxəsində isə 6 boy var, ona görə 6 cavabı nüsxələri qarışdıran şagirdin seçimidir. 10, 14 və 7 rəqəmləri heç bir məlum nüsxəyə uyğun gəlmir. Boyların sayı imtahanda tez-tez nüsxə adı ilə birlikdə soruşulur.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: şifahi xalq ədəbiyyatı"
+    },
+    {
+     "q": "\"Kitabi-Dədə Qorqud\"da Təpəgözü öldürən qəhrəman kimdir?",
+     "o": [
+      "Buğac",
+      "Qanturalı",
+      "Bamsı Beyrək",
+      "Basat",
+      "Dəli Domrul"
+     ],
+     "a": 3,
+     "e": "Aruz qocanın oğlu Basat oğuz elini qorxu içində saxlayan Təpəgözlə vuruşur, onun yeganə gözünü kor edir və yalnız qılıncı ilə öldürmək mümkün olduğunu öyrənərək onu məhv edir. Buğac buğanı öldürüb ad alır. Qanturalı Selcan xatun uğrunda üç heyvanla vuruşur. Beyrək Banuçiçəyin nişanlısıdır, Dəli Domrul isə Əzrayılla qarşılaşır.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: şifahi xalq ədəbiyyatı"
+    },
+    {
+     "q": "Əzrayılla vuruşmaq istəyən, sonra həyat yoldaşının öz ömrünü ona bağışlamağa razı olması ilə xilas edilən qəhrəman kimdir?",
+     "o": [
+      "Bamsı Beyrək",
+      "Uruz",
+      "Dəli Domrul",
+      "Basat",
+      "Yeynək"
+     ],
+     "a": 2,
+     "e": "Dəli Domrul boyunda qəhrəman quru çay üzərində körpü saldırıb keçəndən pul alır, Əzrayıla meydan oxuyur, məğlub olanda can əvəzinə can tapmalı olur. Ata-anası razı olmur, həyat yoldaşı isə canını fəda etməyə hazır olur; Tanrı hər ikisinə ömür bağışlayır. Uruz Qazanın oğludur, Basat Təpəgözü öldürür, Beyrək və Yeynək başqa boyların qəhrəmanlarıdır.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: şifahi xalq ədəbiyyatı"
+    },
+    {
+     "q": "Dirsə xanın oğlu hansı hadisədən sonra Buğac adını alır?",
+     "o": [
+      "Təpəgözü öldürdükdən sonra",
+      "Selcan xatunla evləndikdən sonra",
+      "Qazan xanın evini xilas etdikdən sonra",
+      "Bayandır xanın meydanında buğanı vurub öldürdükdən sonra",
+      "Əzrayılla qarşılaşdıqdan sonra"
+     ],
+     "a": 3,
+     "e": "Oğuz adətinə görə oğlan igidlik göstərməyincə ona ad qoyulmurdu. Dirsə xanın oğlu Bayandır xanın meydanında üzərinə buraxılan buğanı yumruğu ilə yıxıb başını kəsir, Dədə Qorqud ona Buğac adını verir. Təpəgözü Basat öldürür, Selcan xatunla Qanturalı evlənir, Əzrayılla Dəli Domrul qarşılaşır; bunlar başqa boyların süjetidir.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: şifahi xalq ədəbiyyatı"
+    },
+    {
+     "q": "\"Kitabi-Dədə Qorqud\" haqqında hansı fikirlər doğrudur?\nI. Mətndə nəsr və şeir (soylama) növbələşir.\nII. Boylarda oğuz igidlərinin qəhrəmanlığı və məişəti əks olunur.\nIII. Dastan XVI əsrdə Füzuli tərəfindən yazılmış poemadır.",
+     "o": [
+      "I və II",
+      "yalnız I",
+      "yalnız III",
+      "II və III",
+      "I, II və III"
+     ],
+     "a": 0,
+     "e": "Dastanda nəsrlə nəql olunan hissələri qəhrəmanların dilindən deyilən şeirli parçalar – soylamalar əvəz edir, bu birinci fikri təsdiq edir. Boylarda oğuzların döyüşləri, toyları, ad qoyma adəti göstərilir, ikinci fikir də doğrudur. Dastan xalq yaradıcılığıdır, konkret müəllifi yoxdur və Füzuli ilə əlaqəsi yoxdur; üçüncü fikri ehtiva edən variantlar yanlışdır.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: şifahi xalq ədəbiyyatı"
+    },
+    {
+     "q": "Selcan xatunla evlənmək üçün buğa, aslan və buğra ilə vuruşan qəhrəman kimdir?",
+     "o": [
+      "Qanturalı",
+      "Bamsı Beyrək",
+      "Buğac",
+      "Basat",
+      "Səgrək"
+     ],
+     "a": 0,
+     "e": "Qanlı qoca oğlu Qanturalı boyunda gənc igid özünə layiq qız axtarır və Trabzon təkurunun qızı Selcan xatunun şərtinə görə üç vəhşi heyvanı – buğa, aslan və buğranı – məğlub edir. Beyrəyin sevgilisi Banuçiçəkdir. Buğac öz adını buğanı öldürməklə qazansa da, Selcan xatunla bağlı deyil. Basat Təpəgözü öldürür, Səgrək isə qardaşı Əgrəki axtaran qəhrəmandır.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: şifahi xalq ədəbiyyatı"
+    },
+    {
+     "q": "Şifahi xalq ədəbiyyatında \"Biri vardı, biri yoxdu\" kimi başlanğıc formulu hansı janr üçün səciyyəvidir?",
+     "o": [
+      "Bayatı",
+      "Qəzəl",
+      "Tapmaca",
+      "Rübai",
+      "Nağıl"
+     ],
+     "a": 4,
+     "e": "Nağıllar adətən sabit başlanğıc formulu ilə açılır, fantastik hadisələrlə inkişaf edir və \"Göydən üç alma düşdü\" kimi sonluqla bitir. Bayatı və tapmaca qısa şeirli janrlardır, belə nəqli giriş tələb etmir. Qəzəl və rübai yazılı ədəbiyyatın əruzla yazılan lirik şəkilləridir, xalq nağılının formulları onlarda işlənmir.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: şifahi xalq ədəbiyyatı"
+    },
+    {
+     "q": "Aşıq dastanının sonunda ifa olunan və dastanın xoşbəxt sonluğunu tamamlayan hissə necə adlanır?",
+     "o": [
+      "Ustadnamə",
+      "Soylama",
+      "Mətlə",
+      "Məqta",
+      "Duvaqqapma"
+     ],
+     "a": 4,
+     "e": "Aşıq dastanı adətən ustadnamələrlə başlayır, sonra əsas hissə nəql olunur və dastan duvaqqapma ilə tamamlanır. Ustadnamə nəsihətamiz giriş şeiridir, sonda deyil, əvvəldə oxunur. Soylama \"Kitabi-Dədə Qorqud\"dakı şeirli parçalardır. Mətlə və məqta qəzəlin ilk və son beytləridir, aşıq dastanının quruluş hissələri deyil.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: şifahi xalq ədəbiyyatı"
+    },
+    {
+     "q": "Hansı əsər Nizami Gəncəvinin \"Xəmsə\"sinə daxil deyil?",
+     "o": [
+      "\"Sirlər xəzinəsi\"",
+      "\"Yeddi gözəl\"",
+      "\"Bəngü Badə\"",
+      "\"Xosrov və Şirin\"",
+      "\"İsgəndərnamə\""
+     ],
+     "a": 2,
+     "e": "\"Xəmsə\" beş poemadan ibarətdir: \"Sirlər xəzinəsi\", \"Xosrov və Şirin\", \"Leyli və Məcnun\", \"Yeddi gözəl\" və \"İsgəndərnamə\". \"Bəngü Badə\" isə XVI əsrdə Füzulinin yazdığı alleqorik əsərdir, bəng və badənin mübahisəsini təsvir edir. Digər dörd variant Nizaminin \"Xəmsə\"sinin tərkib hissələridir.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: klassik ədəbiyyat"
+    },
+    {
+     "q": "Nizaminin \"Yeddi gözəl\" poemasının baş qəhrəmanı kimdir?",
+     "o": [
+      "Xosrov Pərviz",
+      "Fərhad",
+      "Bəhram Gur",
+      "İsgəndər",
+      "Məcnun"
+     ],
+     "a": 2,
+     "e": "\"Yeddi gözəl\"in mərkəzində Sasani hökmdarı Bəhram Gur dayanır; yeddi günbəzdə yeddi şahzadə qızın danışdığı hekayələr və Bəhramın ədalətli hökmdara çevrilməsi əsərin əsas xəttidir. Xosrov Pərviz və Fərhad \"Xosrov və Şirin\"in, İsgəndər \"İsgəndərnamə\"nin, Məcnun isə \"Leyli və Məcnun\"un qəhrəmanlarıdır.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: klassik ədəbiyyat"
+    },
+    {
+     "q": "Nizaminin \"Leyli və Məcnun\" poeması kimin sifarişi ilə yazılmışdır?",
+     "o": [
+      "Uzun Həsən",
+      "Nadir şah",
+      "Şirvanşah Axsitan",
+      "Qara Yusif",
+      "Fətəli xan"
+     ],
+     "a": 2,
+     "e": "Nizami \"Leyli və Məcnun\" poemasını Şirvanşah Axsitanın xahişi ilə yazmışdır, poemanın girişində bu barədə məlumat verilir. Uzun Həsən XV əsrdə Ağqoyunlu, Qara Yusif Qaraqoyunlu hökmdarı olmuşdur. Nadir şah XVIII əsrdə, Quba xanı Fətəli xan da XVIII əsrdə yaşamışdır; onlar Nizamidən əsrlər sonra gəlmişlər.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: klassik ədəbiyyat"
+    },
+    {
+     "q": "\"Məndə sığar iki cahan, mən bu cahana sığmazam\" misrası hansı şairə məxsusdur?",
+     "o": [
+      "Məhəmməd Füzuli",
+      "Şah İsmayıl Xətai",
+      "Molla Pənah Vaqif",
+      "Nizami Gəncəvi",
+      "İmadəddin Nəsimi"
+     ],
+     "a": 4,
+     "e": "Bu misra Nəsiminin məşhur qəzəlindəndir və hürufiliyin insanı ilahi gözəlliyin təcəllisi sayan fikrini ifadə edir: insan iki cahanı içinə sığdıra biləcək qədər böyükdür. Füzulinin qəzəllərində məhəbbət iztirabı, Vaqifin qoşmalarında real gözəl, Xətainin şeirində təriqət motivləri üstündür. Nizami isə poemalar müəllifidir.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: klassik ədəbiyyat"
+    },
+    {
+     "q": "Nəsiminin bağlı olduğu fəlsəfi təlim və onun banisi hansı variantda düzgün verilmişdir?",
+     "o": [
+      "Sufilik – Şah İsmayıl Xətai",
+      "Hürufilik – Seyid Əzim Şirvani",
+      "Maarifçilik – Fəzlullah Nəimi",
+      "Romantizm – Hüseyn Cavid",
+      "Hürufilik – Fəzlullah Nəimi"
+     ],
+     "a": 4,
+     "e": "Nəsimi hürufilik təliminin ardıcılı idi; bu təlimin banisi Fəzlullah Nəimidir, hərflərə və insan üzünə ilahi məna verirdi. Xətai Səfəvi hökmdarı və şairdir, hürufiliyin banisi deyil. Seyid Əzim XIX əsr maarifçi şairidir. Maarifçilik XIX əsr hərəkatıdır və Nəimi ilə əlaqəsizdir. Cavidin romantizmi XX əsrə aiddir.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: klassik ədəbiyyat"
+    },
+    {
+     "q": "\"Dəhnamə\" məsnəvisinin müəllifi kimdir?",
+     "o": [
+      "Məhəmməd Füzuli",
+      "İmadəddin Nəsimi",
+      "Şah İsmayıl Xətai",
+      "Molla Vəli Vidadi",
+      "M.F.Axundzadə"
+     ],
+     "a": 2,
+     "e": "\"Dəhnamə\" Şah İsmayıl Xətainin ana dilində yazdığı məsnəvidir, aşiqin məşuqəyə yazdığı on məktub əsasında qurulub; Xətai həm də qoşma və gəraylı kimi heca vəznli şeirlər yaratmışdır. Füzuli \"Leyli və Məcnun\"un, Nəsimi qəzəllərin, Vidadi müxəmməs və qoşmaların müəllifidir. Axundzadə XIX əsr dramaturqudur.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: klassik ədəbiyyat"
+    },
+    {
+     "q": "XVI əsrdə ana dilində \"Leyli və Məcnun\" poemasını yaradan şair kimdir?",
+     "o": [
+      "Məhəmməd Füzuli",
+      "Nizami Gəncəvi",
+      "İmadəddin Nəsimi",
+      "Molla Vəli Vidadi",
+      "Şah İsmayıl Xətai"
+     ],
+     "a": 0,
+     "e": "Füzuli \"Leyli və Məcnun\" poemasını Azərbaycan türkcəsində yazmış, mövzunu dərin lirizmlə, qəzəllərlə zənginləşdirmişdir. Nizami eyni mövzuda poemanı XII əsrdə fars dilində yazmışdı, ona görə tarix və dil şərtinə uyğun deyil. Nəsimi XIV–XV əsrlərdə yaşamış, Vidadi XVIII əsr şairidir. Xətai \"Dəhnamə\"nin müəllifidir.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: klassik ədəbiyyat"
+    },
+    {
+     "q": "Rəsmilərin rüşvətxorluğunu və şairə ayrılan təqaüdün verilməməsini ironiya ilə təsvir edən mənsur məktub hansıdır?",
+     "o": [
+      "\"Bəngü Badə\"",
+      "\"Rindü Zahid\"",
+      "\"Şikayətnamə\"",
+      "\"Dəhnamə\"",
+      "\"Sirlər xəzinəsi\""
+     ],
+     "a": 2,
+     "e": "Füzulinin \"Şikayətnamə\"si Nişançı paşaya yazılmış məktubdur: şair ona təyin olunan təqaüdü ala bilmədiyini, divanxana məmurlarının \"salam verdim, rüşvət deyildir deyə almadılar\" mövqeyini kəskin istehza ilə göstərir. \"Bəngü Badə\" və \"Rindü Zahid\" Füzulinin başqa alleqorik əsərləridir. \"Dəhnamə\" Xətainin, \"Sirlər xəzinəsi\" Nizaminin əsəridir.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: klassik ədəbiyyat"
+    },
+    {
+     "q": "Bəng ilə badənin üstünlük uğrunda mübahisəsi şəklində qurulan alleqorik əsər hansıdır?",
+     "o": [
+      "\"Bəngü Badə\"",
+      "\"Şikayətnamə\"",
+      "\"Dəhnamə\"",
+      "\"Sirlər xəzinəsi\"",
+      "\"Leyli və Məcnun\""
+     ],
+     "a": 0,
+     "e": "Füzulinin \"Bəngü Badə\" əsərində bəng və badə simvolik obrazlar kimi mübahisə edir, bu, hökmdarlar arasındakı çəkişmələrə alleqorik işarə kimi şərh olunur. \"Şikayətnamə\" məmur özbaşınalığını ifşa edən məktubdur. \"Dəhnamə\" on məktubdan ibarət məhəbbət məsnəvisidir. \"Sirlər xəzinəsi\" Nizaminin didaktik poemasıdır, \"Leyli və Məcnun\" isə məhəbbət dastanıdır.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: klassik ədəbiyyat"
+    },
+    {
+     "q": "Qarabağ xanı İbrahimxəlil xanın vəziri olmuş, qoşmalarında real, dünyəvi gözəli tərənnüm edən şair kimdir?",
+     "o": [
+      "Molla Vəli Vidadi",
+      "Xurşidbanu Natəvan",
+      "Qasım bəy Zakir",
+      "Seyid Əzim Şirvani",
+      "Molla Pənah Vaqif"
+     ],
+     "a": 4,
+     "e": "Molla Pənah Vaqif XVIII əsrdə Şuşada yaşamış, İbrahimxəlil xanın vəziri olmuşdur; onun qoşmalarında ilahi deyil, real, canlı gözəl təsvir olunur və bu, poeziyada realizmə doğru addım sayılır. Vidadi Vaqifin müasiri və dostu idi, lakin vəzir olmamışdır. Natəvan, Zakir və Seyid Əzim XIX əsrdə yaşamışlar.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: klassik ədəbiyyat"
+    },
+    {
+     "q": "Molla Vəli Vidadinin yaradıcılığı ilə bağlı hansı fikir doğrudur?",
+     "o": [
+      "Azərbaycan dilində ilk komediyaları yazmışdır",
+      "Hürufilik təliminin banisidir",
+      "Şeirlərində kədərli, nəsihətamiz ruh üstündür və Vaqiflə deyişmələri məşhurdur",
+      "\"Molla Nəsrəddin\" jurnalını nəşr etmişdir",
+      "Azərbaycan poeziyasında sərbəst şeirin yaradıcısıdır"
+     ],
+     "a": 2,
+     "e": "Vidadi zəmanədən şikayət, kədər və nəsihət motivləri ilə seçilir; Vaqiflə şeirlə deyişmələri iki fərqli dünyagörüşü – nikbin və bədbin baxışı – qarşılaşdırır. İlk komediyaları Axundzadə yazmışdır. Hürufiliyin banisi Fəzlullah Nəimidir. \"Molla Nəsrəddin\"i C.Məmmədquluzadə nəşr etmişdir. Sərbəst şeirin inkişafı XX əsrdə Rəsul Rza ilə bağlıdır.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: klassik ədəbiyyat"
+    },
+    {
+     "q": "Azərbaycan dramaturgiyasının banisi kim hesab olunur?",
+     "o": [
+      "Cəfər Cabbarlı",
+      "M.F.Axundzadə",
+      "Üzeyir Hacıbəyli",
+      "Hüseyn Cavid",
+      "Nəcəf bəy Vəzirov"
+     ],
+     "a": 1,
+     "e": "Mirzə Fətəli Axundzadə XIX əsrin ortalarında altı komediya yazaraq Azərbaycan dramaturgiyasının əsasını qoymuşdur, ona görə dramaturgiyanın banisi sayılır. Nəcəf bəy Vəzirov ilk faciənin müəllifidir, lakin ondan sonra gəlir. Cabbarlı və Cavid XX əsr dramaturqlarıdır. Üzeyir Hacıbəyli musiqili komediya və operanın banisidir.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: XIX əsr ədəbiyyatı"
+    },
+    {
+     "q": "Hansı əsər M.F.Axundzadəyə məxsus deyil?",
+     "o": [
+      "\"Sərgüzəşti-mərdi-xəsis\"",
+      "\"Aldanmış kəvakib\"",
+      "\"Ölülər\"",
+      "\"Hekayəti-xırs quldurbasan\"",
+      "\"Kəmalüddövlə məktubları\""
+     ],
+     "a": 2,
+     "e": "\"Ölülər\" komediyası Cəlil Məmmədquluzadənin əsəridir, Şeyx Nəsrullah obrazı ilə tanınır. \"Sərgüzəşti-mərdi-xəsis\" (Hacı Qara) və \"Hekayəti-xırs quldurbasan\" Axundzadənin komediyalarıdır, \"Aldanmış kəvakib\" onun povesti, \"Kəmalüddövlə məktubları\" isə fəlsəfi-publisistik əsəridir. Deməli, yeganə yad əsər \"Ölülər\"dir.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: XIX əsr ədəbiyyatı"
+    },
+    {
+     "q": "Ulduzların uğursuz təsirindən qorunmaq üçün şahın yerinə müvəqqəti olaraq taxta çıxarılan yəhərçi Yusif Sərrac hansı əsərin qəhrəmanıdır?",
+     "o": [
+      "\"Danabaş kəndinin əhvalatları\"",
+      "\"Şeyx Sənan\"",
+      "\"Aldanmış kəvakib\"",
+      "\"Ölülər\"",
+      "\"Vaqif\""
+     ],
+     "a": 2,
+     "e": "M.F.Axundzadənin \"Aldanmış kəvakib\" povestində münəccimlərin xəbərinə görə Şah Abbas taxtdan müvəqqəti çəkilir, taxta sadə sənətkar Yusif Sərrac çıxarılır və o, ədalətli islahatlar aparır. Bu, ideal hökmdar haqqında maarifçi düşüncənin bədii ifadəsidir. Digər variantlar Məmmədquluzadə, Cavid və Vurğunun əsərləridir, onlarda belə süjet yoxdur.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: XIX əsr ədəbiyyatı"
+    },
+    {
+     "q": "Şamaxıda yeni üsullu məktəb açmış, M.Ə.Sabirin müəllimi olmuş satirik şair kimdir?",
+     "o": [
+      "Seyid Əzim Şirvani",
+      "Qasım bəy Zakir",
+      "Abbasqulu ağa Bakıxanov",
+      "Xurşidbanu Natəvan",
+      "Həsən bəy Zərdabi"
+     ],
+     "a": 0,
+     "e": "Seyid Əzim Şirvani XIX əsrin ikinci yarısında Şamaxıda məktəb açmış, şagirdləri üçün dərslik tərtib etmişdir; gənc Sabir onun tələbəsi olmuşdur. Qəzəlləri ilə yanaşı satirik şeirləri ilə də tanınır. Zakir Şuşada yaşamış satirik şairdir, Bakıxanov alim-tarixçidir, Natəvan Qarabağ şairəsidir, Zərdabi isə \"Əkinçi\" qəzetinin naşiridir.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: XIX əsr ədəbiyyatı"
+    },
+    {
+     "q": "Şuşada \"Məclisi-üns\" ədəbi məclisinə başçılıq etmiş şairə kimdir?",
+     "o": [
+      "Məhsəti Gəncəvi",
+      "Xurşidbanu Natəvan",
+      "Heyran xanım",
+      "Aşıq Pəri",
+      "Mirvarid Dilbazi"
+     ],
+     "a": 1,
+     "e": "Qarabağ xanının qızı Xurşidbanu Natəvan XIX əsrdə Şuşada \"Məclisi-üns\" adlı ədəbi məclisi idarə etmiş, lirik qəzəlləri ilə tanınmışdır; məclis yerli şairləri bir araya gətirirdi. Məhsəti Gəncəvi XII əsrin rübai ustasıdır. Heyran xanım və Aşıq Pəri də qadın şairlərdir, lakin məclisin rəhbəri deyillər. Mirvarid Dilbazi XX əsr şairəsidir.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: XIX əsr ədəbiyyatı"
+    },
+    {
+     "q": "Azərbaycan ədəbiyyatında ilk faciə hesab olunan \"Müsibəti-Fəxrəddin\"in müəllifi kimdir?",
+     "o": [
+      "M.F.Axundzadə",
+      "Nəcəf bəy Vəzirov",
+      "Hüseyn Cavid",
+      "Əbdürrəhim bəy Haqverdiyev",
+      "Cəfər Cabbarlı"
+     ],
+     "a": 1,
+     "e": "\"Müsibəti-Fəxrəddin\" Nəcəf bəy Vəzirovun faciəsidir və Azərbaycan dramaturgiyasında bu janrın ilk nümunəsi sayılır; mövzusu bəylər arasındakı qan davasıdır. Axundzadə yalnız komediya yazmışdır. Cavid və Cabbarlı faciələrini XX əsrdə yaratmışlar. Haqverdiyev \"Dağılan tifaq\" faciəsinin müəllifidir, lakin ilk faciə onun deyil.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: XIX əsr ədəbiyyatı"
+    },
+    {
+     "q": "\"Molla Nəsrəddin\" jurnalının naşiri və redaktoru kim olmuşdur?",
+     "o": [
+      "Mirzə Ələkbər Sabir",
+      "Cəlil Məmmədquluzadə",
+      "Əbdürrəhim bəy Haqverdiyev",
+      "Həsən bəy Zərdabi",
+      "Üzeyir Hacıbəyli"
+     ],
+     "a": 1,
+     "e": "Satirik \"Molla Nəsrəddin\" jurnalı 1906-cı ildə Tiflisdə Cəlil Məmmədquluzadənin rəhbərliyi ilə nəşrə başlamışdır. Sabir və Haqverdiyev jurnalın fəal müəllifləri olsalar da, naşir deyildilər. Zərdabi 1875-ci ildə \"Əkinçi\" qəzetini çıxarmışdır. Hacıbəyli bəstəkar və publisistdir; jurnalda yazıları olsa da, onun naşiri olmamışdır.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: XX əsr ədəbiyyatı"
+    },
+    {
+     "q": "Ölüləri diriltmək vədi ilə xalqı aldadan fırıldaqçı Şeyx Nəsrullah hansı əsərin obrazıdır?",
+     "o": [
+      "\"Ölülər\"",
+      "\"Hekayəti-Molla İbrahimxəlil kimyagər\"",
+      "\"Danabaş kəndinin əhvalatları\"",
+      "\"Dağılan tifaq\"",
+      "\"İblis\""
+     ],
+     "a": 0,
+     "e": "C.Məmmədquluzadənin \"Ölülər\" komediyasında Şeyx Nəsrullah mövhumatdan istifadə edərək ölüləri diriltmək vədi ilə xalqı aldadır, İskəndər obrazı isə bu yalanı ifşa edir. \"Molla İbrahimxəlil kimyagər\" Axundzadənin, \"Dağılan tifaq\" Haqverdiyevin, \"İblis\" Cavidin əsəridir. \"Danabaş kəndinin əhvalatları\" isə Məmmədquluzadənin povestidir, Şeyx Nəsrullah orada yoxdur.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: XX əsr ədəbiyyatı"
+    },
+    {
+     "q": "Xudayar bəy, Məhəmmədhəsən əmi və Zeynəb obrazları hansı əsərdəndir?",
+     "o": [
+      "\"Poçt qutusu\"",
+      "\"Ölülər\"",
+      "\"Anamın kitabı\"",
+      "\"Danabaş kəndinin əhvalatları\"",
+      "\"Dəli Kür\""
+     ],
+     "a": 3,
+     "e": "C.Məmmədquluzadənin \"Danabaş kəndinin əhvalatları\" povestində sadəlövh Məhəmmədhəsən əminin, onun arvadı Zeynəbin və Xudayar bəyin hiylələrinin hekayəsi kənd həyatındakı haqsızlığı göstərir. \"Poçt qutusu\"nun qəhrəmanı Novruzəlidir. \"Ölülər\"də Şeyx Nəsrullah, \"Anamın kitabı\"nda üç qardaş təsvir edilir. \"Dəli Kür\" İ.Şıxlının romanıdır.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: XX əsr ədəbiyyatı"
+    },
+    {
+     "q": "M.Ə.Sabirin satirik şeirlərinin toplandığı külliyyat necə adlanır?",
+     "o": [
+      "\"Xəmsə\"",
+      "\"Hophopnamə\"",
+      "\"Gülüstani-İrəm\"",
+      "\"Kəmalüddövlə məktubları\"",
+      "\"Dəhnamə\""
+     ],
+     "a": 1,
+     "e": "Sabirin \"Molla Nəsrəddin\" jurnalında çap olunmuş satiraları və digər şeirləri \"Hophopnamə\" adı ilə toplanmışdır; ad şairin \"Hophop\" imzasından götürülüb. \"Xəmsə\" Nizaminin beş poeması, \"Gülüstani-İrəm\" Bakıxanovun tarix əsəri, \"Kəmalüddövlə məktubları\" Axundzadənin publisistikası, \"Dəhnamə\" Xətainin məsnəvisidir.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: XX əsr ədəbiyyatı"
+    },
+    {
+     "q": "M.Ə.Sabir haqqında hansı fikirlər doğrudur?\nI. Satiralarının çoxu \"Molla Nəsrəddin\" jurnalında çap olunmuşdur.\nII. Şeirlərində mənfi tip çox vaxt öz dili ilə danışaraq özünü ifşa edir.\nIII. \"Şeyx Sənan\" faciəsinin müəllifidir.",
+     "o": [
+      "yalnız I",
+      "yalnız II",
+      "II və III",
+      "I və II",
+      "I, II və III"
+     ],
+     "a": 3,
+     "e": "Sabirin satiraları əsasən \"Molla Nəsrəddin\"də dərc olunmuşdur, birinci fikir doğrudur. Onun əsas satirik üsulu mənfi tipi danışdırmaqdır: qəhrəman öz fikirlərini \"tərifləyərkən\" gülünc vəziyyətə düşür, ikinci fikir də doğrudur. \"Şeyx Sənan\" Hüseyn Cavidin romantik faciəsidir, ona görə üçüncü fikri saxlayan cavablar yanlışdır.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: XX əsr ədəbiyyatı"
+    },
+    {
+     "q": "Romantik faciə \"İblis\"in müəllifi kimdir?",
+     "o": [
+      "Hüseyn Cavid",
+      "Cəfər Cabbarlı",
+      "Səməd Vurğun",
+      "Abdulla Şaiq",
+      "Cəlil Məmmədquluzadə"
+     ],
+     "a": 0,
+     "e": "\"İblis\" Hüseyn Cavidin mənzum faciəsidir; əsərdə Birinci Dünya müharibəsi fonunda insanın daxilindəki şər qüvvəsi fəlsəfi planda təsvir olunur. Cavid \"Şeyx Sənan\", \"Peyğəmbər\", \"Topal Teymur\", \"Xəyyam\" kimi faciələrin də müəllifidir. Cabbarlı \"Sevil\", Vurğun \"Vaqif\", Məmmədquluzadə \"Ölülər\" ilə tanınır; Şaiq isə uşaq ədəbiyyatı və romantik şeirləri ilə məşhurdur.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: XX əsr ədəbiyyatı"
+    },
+    {
+     "q": "Hansı əsər Hüseyn Cavidə aid deyil?",
+     "o": [
+      "\"Şeyx Sənan\"",
+      "\"Peyğəmbər\"",
+      "\"Topal Teymur\"",
+      "\"Sevil\"",
+      "\"Xəyyam\""
+     ],
+     "a": 3,
+     "e": "\"Sevil\" Cəfər Cabbarlının dramıdır; qadın azadlığı mövzusunda yazılıb, Sevil və Balaş obrazları ilə tanınır. \"Şeyx Sənan\", \"Peyğəmbər\", \"Topal Teymur\" və \"Xəyyam\" isə Hüseyn Cavidin tarixi-fəlsəfi faciələridir. Cavidin əsərləri əsasən mənzum yazılır və romantik üslubdadır, Cabbarlının \"Sevil\"i isə nəsrlə yazılmış realist dramdır.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: XX əsr ədəbiyyatı"
+    },
+    {
+     "q": "Molla Pənah Vaqifin həyatını mövzu edən mənzum \"Vaqif\" dramının müəllifi kimdir?",
+     "o": [
+      "Hüseyn Cavid",
+      "Rəsul Rza",
+      "Bəxtiyar Vahabzadə",
+      "Cəfər Cabbarlı",
+      "Səməd Vurğun"
+     ],
+     "a": 4,
+     "e": "Səməd Vurğun \"Vaqif\" mənzum dramında XVIII əsr şairinin və vəzirin həyatını, Qacarın Şuşaya hücumu fonunda faciəli sonunu təsvir edir; o həm də \"Fərhad və Şirin\", \"İnsan\" dramlarının müəllifidir. Cavidin tarixi faciələri başqa şəxsiyyətlərə həsr olunub. Rəsul Rza lirik şairdir, Vahabzadə \"Gülüstan\" poeması ilə, Cabbarlı \"Sevil\" ilə tanınır.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: XX əsr ədəbiyyatı"
+    },
+    {
+     "q": "Azərbaycan poeziyasında sərbəst şeirin inkişafında xüsusi rolu olan, \"Rənglər\" silsiləsinin müəllifi kimdir?",
+     "o": [
+      "Səməd Vurğun",
+      "Mikayıl Müşfiq",
+      "Əliağa Vahid",
+      "Rəsul Rza",
+      "Məmməd Araz"
+     ],
+     "a": 3,
+     "e": "Rəsul Rza sərbəst şeiri Azərbaycan poeziyasında geniş yaymış, \"Rənglər\" silsiləsində hər rəngi insan duyğusu və həyat hadisəsi ilə əlaqələndirmişdir. Səməd Vurğun əsasən heca vəznində yazmışdır. Müşfiq lirik şair, Əliağa Vahid XX əsrin qəzəl ustasıdır, Məmməd Araz da heca vəznli vətən lirikası ilə tanınır.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: XX əsr ədəbiyyatı"
+    },
+    {
+     "q": "\"Sevil\" dramında qadın azadlığı problemini qaldıran yazıçı kimdir?",
+     "o": [
+      "Hüseyn Cavid",
+      "Nəcəf bəy Vəzirov",
+      "Üzeyir Hacıbəyli",
+      "Əbdürrəhim bəy Haqverdiyev",
+      "Cəfər Cabbarlı"
+     ],
+     "a": 4,
+     "e": "\"Sevil\" Cəfər Cabbarlının dramıdır: Sevil ərinin – Balaşın təhqirlərinə dözməyərək çadranı atır, təhsil alır və müstəqil həyat qurur. Cabbarlı \"Almaz\", \"Od gəlini\", \"1905-ci ildə\" əsərlərini də yazmışdır. Cavid romantik faciələr, Vəzirov ilk faciə, Hacıbəyli musiqili komediyalar, Haqverdiyev \"Dağılan tifaq\" ilə tanınır.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: XX əsr ədəbiyyatı"
+    },
+    {
+     "q": "XX əsrin əvvəllərində Azərbaycan ədəbiyyatında romantizmin nümayəndələri hansı sırada verilmişdir?",
+     "o": [
+      "Hüseyn Cavid, Məhəmməd Hadi, Abbas Səhhət",
+      "Cəlil Məmmədquluzadə, Mirzə Ələkbər Sabir, Əbdürrəhim bəy Haqverdiyev",
+      "Nizami Gəncəvi, Məhəmməd Füzuli, İmadəddin Nəsimi",
+      "Molla Pənah Vaqif, Molla Vəli Vidadi, Qasım bəy Zakir",
+      "Rəsul Rza, Bəxtiyar Vahabzadə, Anar"
+     ],
+     "a": 0,
+     "e": "Cavid, Hadi və Səhhət XX əsrin əvvəllərində romantik istiqamətin aparıcı şairləri sayılır: onların əsərlərində ideal, gələcəyə inam, fəlsəfi düşüncə önə çıxır. Məmmədquluzadə, Sabir və Haqverdiyev eyni dövrün tənqidi realistləridir, ən güclü çeldirici də budur. Digər sıralar klassik, XVIII–XIX əsr və müasir dövr müəlliflərini birləşdirir.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: XX əsr ədəbiyyatı"
+    },
+    {
+     "q": "Cahandar ağa obrazı hansı romandandır?",
+     "o": [
+      "\"Dəli Kür\"",
+      "\"Qətl günü\"",
+      "\"Mahmud və Məryəm\"",
+      "\"Danabaş kəndinin əhvalatları\"",
+      "\"Aldanmış kəvakib\""
+     ],
+     "a": 0,
+     "e": "İsmayıl Şıxlının \"Dəli Kür\" romanında XIX əsrin sonlarında Kür sahilində yaşayan, köhnə adətlərə bağlı, dəyişən zəmanə ilə barışmayan Cahandar ağanın faciəsi təsvir olunur. \"Qətl günü\" Yusif Səmədoğlunun, \"Mahmud və Məryəm\" Elçinin romanıdır. \"Danabaş kəndinin əhvalatları\" Məmmədquluzadənin, \"Aldanmış kəvakib\" Axundzadənin əsəridir.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: müasir dövr ədəbiyyatı"
+    },
+    {
+     "q": "1813-cü il müqaviləsi ilə xalqın iki yerə parçalanmasını mövzu edən \"Gülüstan\" poemasının müəllifi kimdir?",
+     "o": [
+      "Bəxtiyar Vahabzadə",
+      "Səməd Vurğun",
+      "Rəsul Rza",
+      "Anar",
+      "Elçin"
+     ],
+     "a": 0,
+     "e": "Bəxtiyar Vahabzadənin \"Gülüstan\" poeması Gülüstan müqaviləsi nəticəsində Azərbaycanın şimal və cənub hissələrə bölünməsinin milli faciəsini əks etdirir; poema müəllifin milli mövzulu əsərlərindəndir. Vurğun \"Vaqif\" dramı, Rəsul Rza sərbəst şeirləri ilə tanınır. Anar və Elçin nasirdir, poema müəllifi deyillər.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: müasir dövr ədəbiyyatı"
+    },
+    {
+     "q": "Müəllif–əsər uyğunluğu hansı variantda tam düzgündür?",
+     "o": [
+      "Anar – \"Mahmud və Məryəm\"; Elçin – \"Dantenin yubileyi\"; Y.Səmədoğlu – \"Qətl günü\"",
+      "Anar – \"Dantenin yubileyi\"; Elçin – \"Mahmud və Məryəm\"; Y.Səmədoğlu – \"Qətl günü\"",
+      "Anar – \"Qətl günü\"; Elçin – \"Mahmud və Məryəm\"; Y.Səmədoğlu – \"Dantenin yubileyi\"",
+      "Anar – \"Dantenin yubileyi\"; Elçin – \"Qətl günü\"; Y.Səmədoğlu – \"Mahmud və Məryəm\"",
+      "Anar – \"Dəli Kür\"; Elçin – \"Mahmud və Məryəm\"; Y.Səmədoğlu – \"Qətl günü\""
+     ],
+     "a": 1,
+     "e": "Anarın \"Dantenin yubileyi\" povesti istedadsız aktyor Feyzulla Kərimlinin həyatını yumor və kədərlə göstərir. Elçinin \"Mahmud və Məryəm\" romanı xalq məhəbbət dastanı əsasında yazılıb. Yusif Səmədoğlunun \"Qətl günü\" romanı fəlsəfi-tarixi əsərdir. Digər variantlarda ən azı bir cütlük dəyişdirilib; \"Dəli Kür\" isə İsmayıl Şıxlınındır.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: müasir dövr ədəbiyyatı"
+    },
+    {
+     "q": "Şairləri yaşadıqları dövrə görə ardıcıllıqla düzün.",
+     "o": [
+      "Nəsimi → Nizami → Füzuli → Vaqif",
+      "Nizami → Füzuli → Nəsimi → Vaqif",
+      "Füzuli → Nizami → Vaqif → Nəsimi",
+      "Nizami → Nəsimi → Vaqif → Füzuli",
+      "Nizami → Nəsimi → Füzuli → Vaqif"
+     ],
+     "a": 4,
+     "e": "Nizami Gəncəvi XII əsrdə, Nəsimi XIV əsrin sonu – XV əsrin əvvəlində, Füzuli XVI əsrdə, Vaqif isə XVIII əsrdə yaşamışdır; deməli düzgün sıra Nizamidən Vaqifə doğrudur. Ən çox qarışdırılan cüt Nəsimi və Füzulidir: Füzuli Nəsimidən təxminən bir əsr sonra yaşamışdır. Vaqifi Füzulidən əvvələ qoymaq isə iki əsrlik xətadır.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: klassik ədəbiyyat"
+    },
+    {
+     "q": "\"Doğma yurdun dağlarına baxıram\" misrası neçə hecalıdır və hansı şeir şəkli üçün uyğundur?",
+     "o": [
+      "8 heca – gəraylı",
+      "11 heca – qoşma",
+      "7 heca – bayatı",
+      "11 heca – gəraylı",
+      "10 heca – qoşma"
+     ],
+     "a": 1,
+     "e": "Misranı hecalara bölək: doğ-ma (2), yur-dun (2), dağ-la-rı-na (4), ba-xı-ram (3); cəmi 11 heca (cavab 11). On bir hecalı misra qoşma və onun növləri üçün səciyyəvidir. Gəraylı səkkiz, bayatı yeddi hecalıdır. 10 heca variantı hecaları səhv sayanın, \"11 – gəraylı\" isə hecanı düz sayıb şəkli səhv seçənin cavabıdır.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "Uzun və qısa hecaların müəyyən ardıcıllıqla təkrarına əsaslanan vəzn hansıdır?",
+     "o": [
+      "Heca vəzni",
+      "Sərbəst vəzn",
+      "Bölgü",
+      "Rədif",
+      "Əruz vəzni"
+     ],
+     "a": 4,
+     "e": "Əruz vəzni ərəb poetikasından gəlmişdir və misrada uzun (açıq olmayan və ya uzun saitli) və qısa hecaların müəyyən qəlib üzrə təkrarlanmasına əsaslanır; qəzəl, rübai, məsnəvi bu vəzndə yazılır. Heca vəznində yalnız hecaların sayı bərabər olur. Sərbəst şeirdə ölçü sabit deyil. Bölgü misranın hissələrə ayrılması, rədif isə qafiyədən sonra təkrarlanan sözdür.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "Hansı fikir yanlışdır?",
+     "o": [
+      "Qoşma heca vəznində yazılır",
+      "Bayatı əruz vəznində yazılır",
+      "Qəzəlin son beytində şairin təxəllüsü gəlir",
+      "Rübai dörd misradan ibarətdir",
+      "Məsnəvidə hər beyt öz içində qafiyələnir"
+     ],
+     "a": 1,
+     "e": "Bayatı xalq şeiri şəklidir və heca vəznində, yeddi hecalı misralarla yaranır; ona görə \"əruz vəznində yazılır\" fikri yanlışdır. Qoşmanın heca vəznli olması, qəzəlin məqtasında təxəllüsün gəlməsi, rübainin dörd misralı olması və məsnəvidə beytlərin öz içində qafiyələnməsi doğru nəzəri məlumatlardır. Olumsuz kökdə hər fikri ayrıca yoxlamaq lazımdır.",
+     "l": 3,
+     "k": "DİM ədəbiyyat proqramı: ədəbiyyat nəzəriyyəsi"
+    },
+    {
+     "q": "\"Arşın mal alan\" musiqili komediyasının müəllifi kimdir?",
+     "o": [
+      "Cəfər Cabbarlı",
+      "M.F.Axundzadə",
+      "Əbdürrəhim bəy Haqverdiyev",
+      "Üzeyir Hacıbəyli",
+      "Nəcəf bəy Vəzirov"
+     ],
+     "a": 3,
+     "e": "Üzeyir Hacıbəyli həm librettonun, həm də musiqinin müəllifi kimi \"Arşın mal alan\", \"O olmasın, bu olsun\" musiqili komediyalarını yaratmış, \"Leyli və Məcnun\" operası ilə Şərqdə ilk operanın əsasını qoymuşdur. Axundzadə və Vəzirov dramaturqdur, lakin musiqili komediya yazmamışlar. Cabbarlı və Haqverdiyev də dram əsərlərinin müəllifidir.",
+     "l": 1,
+     "k": "DİM ədəbiyyat proqramı: XX əsr ədəbiyyatı"
+    },
+    {
+     "q": "XII əsrdə rübailəri ilə tanınan Gəncə şairəsi kimdir?",
+     "o": [
+      "Xurşidbanu Natəvan",
+      "Heyran xanım",
+      "Məhsəti Gəncəvi",
+      "Mirvarid Dilbazi",
+      "Aşıq Pəri"
+     ],
+     "a": 2,
+     "e": "Məhsəti Gəncəvi Nizaminin müasiri olmuş, həyat sevgisi və azad düşüncə ilə dolu rübailəri ilə tanınmışdır; rübai əruzla yazılan, aaba qafiyəli dördlükdür. Natəvan, Heyran xanım və Aşıq Pəri XIX əsrdə, Mirvarid Dilbazi isə XX əsrdə yaşamışdır. Variantlardakı dövr fərqi əsas açardır: XII əsr Nizami və Məhsəti dövrüdür.",
+     "l": 2,
+     "k": "DİM ədəbiyyat proqramı: klassik ədəbiyyat"
+    }
+   ]
+  },
+  {
    "id": "uaz_tarix",
    "title": "Azərbaycan tarixi: qədim dövrdən müstəqilliyədək",
    "minutes": 8,
@@ -1564,6 +3332,862 @@
      "a": 0,
      "e": "Uzun Həsən XV əsrin ikinci yarısında Ağqoyunlu dövlətinin ən qüdrətli hökmdarı olmuşdur. Qara Yusif Qaraqoyunlu, Cavanşir Albaniya (Mehranilər), Şəmsəddin Eldəniz Eldənizlər (Atabəylər), I Şah İsmayıl isə Səfəvi dövlətinin hökmdarıdır. Uyğunlaşdırma tapşırıqlarında ən əmin olduğunuz cütlükdən başlayın.",
      "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uaz_cografiya",
+   "title": "Coğrafiya: Yer kürəsi, təbii sferalar, dünya və Azərbaycan coğrafiyası",
+   "minutes": 12,
+   "kaynak": "DİM ali təhsil müəssisələrinə qəbul imtahanı – coğrafiya fənni proqramı (II ixtisas qrupu); ümumi təhsil müəssisələri üçün coğrafiya dərslikləri (VI–XI siniflər)",
+   "summary": [
+    [
+     "İmtahanda coğrafiya",
+     "Coğrafiya qəbul imtahanının II ixtisas qrupunda riyaziyyat və tarixlə birlikdə verilir. Tapşırıqlar xəritə və miqyas hesablamalarını, saat qurşaqlarını, təbii proseslərin səbəb–nəticə əlaqələrini, dünya regionlarını və Azərbaycanın təbii və iqtisadi coğrafiyasını yoxlayır. Tapşırıqların sayı və formatı hər il DİM proqramında elan olunur."
+    ],
+    [
+     "Yer kürəsi və xəritə",
+     "Yer geoid formasındadır, orta radiusu təxminən 6371 km-dir. Meridian üzrə 1° təxminən 111 km-ə bərabərdir. Miqyas xəritədəki məsafənin həqiqi məsafədən neçə dəfə kiçik olduğunu göstərir: 1:100 000 miqyasında 1 sm 1 km-ə uyğundur. Yer öz oxu ətrafında 24 saata fırlanır, ona görə 15° uzunluq fərqi 1 saata, 1° isə 4 dəqiqəyə bərabərdir."
+    ],
+    [
+     "Litosfer",
+     "Yer qabığı materik və okean tiplərinə bölünür: materik qabığı qalın və üç laylıdır (çökmə, qranit, bazalt), okean qabığı nazikdir və qranit layı yoxdur. Litosfer tavaları toqquşanda dağlar və okean novları, aralananda rift zonaları yaranır. Vulkan və zəlzələlərin çoxu Sakit okeanın 'Od halqası' və Alp–Himalay qurşağındadır."
+    ],
+    [
+     "Atmosfer və iqlim",
+     "Troposferdə hava hadisələri baş verir; qalınlığı ekvatorda 16–18 km, qütblərdə 8–10 km-dir. Hündürlüyə qalxdıqca temperatur hər 100 m-də təxminən 0,6 °C azalır, təzyiq aşağı troposferdə hər 10,5 m-də təqribən 1 mm civə sütunu düşür. Ozon qatı stratosferdədir. Passatlar tropiklərdən ekvatora, mussonlar fəsillərə görə istiqamətini dəyişən küləklərdir."
+    ],
+    [
+     "Hidrosfer",
+     "Yerdəki suyun böyük hissəsi Dünya okeanındadır. Sakit okean ən böyük və ən dərin okeandır, Mariana novu ən dərin yerdir. Xəzər dənizi sahəsinə görə ən böyük göl, Baykal ən dərin göldür. Okean axınları isti (Qolfstrim) və soyuq (Peru, Kanar) olur; duzluluq promillə (‰) ölçülür, orta duzluluq təxminən 35 ‰-dir."
+    ],
+    [
+     "Biosfer və təbii zonalar",
+     "Təbii zonalar enlik üzrə istilik və rütubətin paylanmasına görə dəyişir: ekvatorial meşələr, savannalar, səhralar, sərt yarpaqlı meşələr, çöllər, enliyarpaqlı və iynəyarpaqlı meşələr (tayqa), tundra, arktik səhralar. Dağlarda bu dəyişmə hündürlük qurşaqlığı şəklində özünü göstərir."
+    ],
+    [
+     "Dünyanın əhalisi və təsərrüfatı",
+     "BMT-nin məlumatına görə dünya əhalisi 2022-ci ildə 8 milyardı keçmişdir. Təbii artım doğum və ölüm əmsallarının fərqidir və promillə ifadə olunur. Əhalinin sıxlığı əhali sayının sahəyə nisbətidir. Təsərrüfat birinci (kənd təsərrüfatı, hasilat), ikinci (emal sənayesi) və üçüncü (xidmət) sektorlara bölünür."
+    ],
+    [
+     "Azərbaycanın relyefi",
+     "Ərazinin şimalında Böyük Qafqaz (ən yüksək zirvə Bazardüzü, 4466 m), qərbində və cənub-qərbində Kiçik Qafqaz, cənub-şərqində Talış dağları, Naxçıvanda Zəngəzur və Dərələyəz silsilələri yerləşir; Naxçıvanın ən yüksək nöqtəsi Qapıcıq zirvəsidir. Mərkəzdə Kür–Araz ovalığı, Xəzər sahilində Samur–Dəvəçi və Lənkəran ovalıqları uzanır. Abşeron və Qobustan palçıq vulkanları ilə məşhurdur."
+    ],
+    [
+     "Azərbaycanın iqlimi və suları",
+     "Ərazidə quru subtropikdən rütubətli subtropikə və dağ-tundra iqliminədək müxtəlif iqlim tipləri var; ən çox yağıntı Lənkəran–Astara bölgəsinə düşür. Kür ən uzun çaydır, Araz Kürə Sabirabad yaxınlığında qovuşur. Mingəçevir ən böyük su anbarı, Sarısu ən böyük göldür. Göygöl XII əsrdə Kəpəz dağının uçqunu ilə yaranmışdır. Bakıda şimal küləyi xəzri, cənub küləyi gilavar adlanır."
+    ],
+    [
+     "Azərbaycanın iqtisadi coğrafiyası",
+     "2021-ci il 7 iyul tarixli Prezident Fərmanı ilə ölkədə 14 iqtisadi rayon yaradılmışdır (Bakı, Abşeron–Xızı, Dağlıq Şirvan, Gəncə–Daşkəsən, Qarabağ, Qazax–Tovuz, Quba–Xaçmaz, Lənkəran–Astara, Mərkəzi Aran, Mil–Muğan, Naxçıvan, Şəki–Zaqatala, Şərqi Zəngəzur, Şirvan–Salyan). Neft-qaz sənayesi (Azəri–Çıraq–Günəşli, Şahdəniz), BTC kəməri, Daşkəsən dəmir filizi, Gədəbəy qızılı, Lənkəranın çay və sitrus təsərrüfatı əsas mövzulardır."
+    ]
+   ],
+   "mustKnow": [
+    "Miqyas 1:100 000 → 1 sm = 1 km; xəritə məsafəsi × miqyas = həqiqi məsafə.",
+    "15° uzunluq = 1 saat; 1° = 4 dəqiqə; şərqə getdikcə yerli vaxt irəli gedir.",
+    "Meridian üzrə 1° ≈ 111 km.",
+    "Troposferdə hər 100 m-də temperatur ≈ 0,6 °C azalır.",
+    "Aşağı troposferdə hər 10,5 m-də təzyiq ≈ 1 mm civə sütunu düşür; normal təzyiq 760 mm.",
+    "Nisbi rütubət = mütləq rütubət / maksimal rütubət × 100%.",
+    "Günorta Günəşin hündürlüyü: h = 90° − φ ± δ (gecə-gündüz bərabərliyində δ = 0, 22 iyunda +23,5°).",
+    "Ozon qatı stratosferdə, hava hadisələri troposferdədir.",
+    "Sakit okean – ən böyük və dərin; Xəzər – ən böyük göl; Baykal – ən dərin göl.",
+    "Bazardüzü (4466 m) – Azərbaycanın ən yüksək zirvəsi; Qapıcıq – Naxçıvanın ən yüksək zirvəsi.",
+    "Kür – ən uzun çay; Mingəçevir – ən böyük su anbarı; Sarısu – ən böyük göl.",
+    "2021-ci ildən Azərbaycanda 14 iqtisadi rayon var."
+   ],
+   "haps": [
+    {
+     "f": "1° uzunluq fərqi neçə dəqiqəlik vaxt fərqi verir?",
+     "b": "4 dəqiqə (15° = 1 saat)",
+     "hot": true
+    },
+    {
+     "f": "Hündürlüyə qalxdıqca temperatur",
+     "b": "Hər 100 m-də ≈ 0,6 °C azalır",
+     "hot": true
+    },
+    {
+     "f": "Okean qabığını materik qabığından fərqləndirən",
+     "b": "Qranit layı yoxdur, daha nazikdir"
+    },
+    {
+     "f": "Passatlar hara əsir?",
+     "b": "Tropik yüksək təzyiq zonalarından ekvatora"
+    },
+    {
+     "f": "Göygöl necə yaranıb?",
+     "b": "XII əsrdə zəlzələ zamanı Kəpəz dağının uçqunu çay vadisini bağlayıb"
+    },
+    {
+     "f": "Xəzri və gilavar",
+     "b": "Xəzri – şimal küləyi, gilavar – cənub küləyi"
+    },
+    {
+     "f": "Araz Kürə harada qovuşur?",
+     "b": "Sabirabad yaxınlığında (Suqovuşan)"
+    },
+    {
+     "f": "Azərbaycanda neçə iqtisadi rayon var?",
+     "b": "14 (2021-ci il Fərmanı)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Miqyası 1:250 000 olan xəritədə iki şəhər arasındakı məsafə 4 sm-dir. Həqiqi məsafə neçə km-dir?",
+     "o": [
+      "1 km",
+      "10 km",
+      "25 km",
+      "100 km",
+      "40 km"
+     ],
+     "a": 1,
+     "e": "1:250 000 miqyasında xəritədəki 1 sm yerdə 250 000 sm-ə, yəni 2,5 km-ə uyğundur. 4 sm × 2,5 km = (cavab 10 km). 100 km cavabı santimetrləri kilometrə çevirərkən sıfırları səhv silən şagirdin, 25 km isə 1 sm-i 2,5 km əvəzinə 25 km götürənin seçimidir. Hesabda vahid çevrilməsi əsas addımdır: 1 km = 100 000 sm.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: Yer kürəsi və xəritə"
+    },
+    {
+     "q": "Adlı miqyas \"1 sm-də 5 km\" kimi verilib. Ədədi miqyas hansıdır?",
+     "o": [
+      "1:5 000",
+      "1:50 000",
+      "1:5 000 000",
+      "1:500 000",
+      "1:500"
+     ],
+     "a": 3,
+     "e": "5 km = 500 000 sm olduğundan xəritədəki 1 sm yerdə 500 000 sm-ə uyğundur və ədədi miqyas (cavab 1:500 000) olur. 1:50 000 miqyasında 1 sm 0,5 km-ə, 1:5 000 000 miqyasında isə 50 km-ə bərabərdir. Ədədi miqyasın məxrəci həmişə santimetrlə yazılır, ona görə km-i sm-ə çevirmək üçün 100 000-ə vurmaq lazımdır.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: Yer kürəsi və xəritə"
+    },
+    {
+     "q": "Həqiqi məsafəsi 36 km olan iki məntəqə 1:600 000 miqyaslı xəritədə neçə sm məsafədə göstərilir?",
+     "o": [
+      "0,6 sm",
+      "60 sm",
+      "3,6 sm",
+      "16 sm",
+      "6 sm"
+     ],
+     "a": 4,
+     "e": "1:600 000 miqyasında 1 sm yerdə 6 km-ə bərabərdir. Deməli 36 km : 6 km = (cavab 6 sm). 60 sm cavabı km-i sm-ə çevirərkən bir sıfır artıq yazan, 0,6 sm isə bir sıfır əskik yazan şagirdin cavabıdır. 3,6 sm 36 km-i 10-a bölərək alınır, miqyasla əlaqəsi yoxdur.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: Yer kürəsi və xəritə"
+    },
+    {
+     "q": "30° ş.u. meridianında yerli vaxt 12:00-dır. Həmin anda 75° ş.u. meridianında yerli vaxt neçədir?",
+     "o": [
+      "09:00",
+      "14:00",
+      "16:30",
+      "15:00",
+      "12:45"
+     ],
+     "a": 3,
+     "e": "Uzunluq fərqi 75° − 30° = 45°-dir; 15° bir saata uyğun gəldiyindən fərq 3 saatdır. Yer qərbdən şərqə fırlandığı üçün şərqdəki məntəqədə vaxt irəlidədir: 12:00 + 3 saat = (cavab 15:00). 09:00 vaxtı istiqaməti səhv götürüb çıxan şagirdin cavabıdır. 12:45 isə 45°-ni dəqiqə kimi qəbul etmənin nəticəsidir.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: Yer kürəsi və xəritə"
+    },
+    {
+     "q": "Eyni paralel üzərində yerləşən iki məntəqənin coğrafi uzunluqları 12° fərqlənir. Onların yerli vaxtları arasındakı fərq nə qədərdir?",
+     "o": [
+      "12 dəqiqə",
+      "1 saat 12 dəqiqə",
+      "24 dəqiqə",
+      "3 saat",
+      "48 dəqiqə"
+     ],
+     "a": 4,
+     "e": "Yer 24 saatda 360° fırlanır, deməli 1° 4 dəqiqəyə bərabərdir. 12° × 4 dəq = (cavab 48 dəqiqə). 12 dəqiqə cavabı dərəcəni birbaşa dəqiqə sayan, 3 saat isə 12°-ni 4 saata vuran şagirdin səhvidir. Yerli vaxt fərqi yalnız uzunluq fərqindən asılıdır, enlik fərqi vaxta təsir etmir.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: Yer kürəsi və xəritə"
+    },
+    {
+     "q": "Meridian üzrə 40° şm.e. ilə 50° şm.e. arasındakı məsafə təxminən neçə km-dir?",
+     "o": [
+      "111 km",
+      "4440 km",
+      "1110 km",
+      "555 km",
+      "11 100 km"
+     ],
+     "a": 2,
+     "e": "Meridian boyunca hər dərəcə təxminən 111 km-dir. Enlik fərqi 50° − 40° = 10° olduğundan məsafə 10 × 111 = (cavab 1110 km) olur. 111 km bir dərəcəlik məsafədir. 4440 km 40°-ni vuran, 11 100 km isə 100°-lik fərq kimi hesablayan şagirdin səhvidir. Paralel boyunca 1°-in uzunluğu enlik artdıqca azalır, meridian üzrə isə təxminən sabitdir.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: Yer kürəsi və xəritə"
+    },
+    {
+     "q": "Gecə-gündüz bərabərliyi günü (21 mart) 40° şm.e.-də günorta Günəşin üfüqdən hündürlüyü neçə dərəcədir?",
+     "o": [
+      "50°",
+      "40°",
+      "63,5°",
+      "26,5°",
+      "90°"
+     ],
+     "a": 0,
+     "e": "Günorta Günəşin hündürlüyü h = 90° − φ ± δ düsturu ilə hesablanır. Gecə-gündüz bərabərliyində Günəş ekvatorun üzərində zenitdədir, meyli δ = 0. Onda h = 90° − 40° = (cavab 50°). 63,5° və 26,5° Günəşin meylini 23,5° qəbul edən hesablamalardır, bu isə yalnız gündönümü günləri üçün keçərlidir. 90° Günəşin zenitdə olduğu ekvatora aiddir.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: Yer kürəsi və xəritə"
+    },
+    {
+     "q": "22 iyun günortası 40° şm.e.-də Günəşin üfüqdən hündürlüyü neçə dərəcədir?",
+     "o": [
+      "50°",
+      "26,5°",
+      "73,5°",
+      "66,5°",
+      "63,5°"
+     ],
+     "a": 2,
+     "e": "22 iyunda Günəş Şimal tropiki (23,5° şm.e.) üzərində zenitdə olur, ona görə şimal yarımkürəsi üçün h = 90° − φ + 23,5°. 90° − 40° + 23,5° = (cavab 73,5°). 26,5° qış gündönümü (22 dekabr) üçün nəticədir, çünki o vaxt meyl çıxılır. 50° gecə-gündüz bərabərliyinə uyğundur. 66,5° isə qütb dairəsinin enliyidir.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: Yer kürəsi və xəritə"
+    },
+    {
+     "q": "Qütb dairələri hansı enlikdən keçir?",
+     "o": [
+      "23,5°",
+      "45°",
+      "66,5°",
+      "90°",
+      "60°"
+     ],
+     "a": 2,
+     "e": "Yer oxu orbit müstəvisinə 66,5° bucaq altında meyillidir və ekvator müstəvisi ilə orbit arasında 23,5° bucaq var. Qütb dairələri 90° − 23,5° = 66,5° enlikdən keçir: bu enlikdən qütbədək qütb günü və gecəsi müşahidə olunur. 23,5° tropiklərin enliyidir. 45° və 60° xüsusi coğrafi xətt deyil, 90° qütbün özüdür.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: Yer kürəsi və xəritə"
+    },
+    {
+     "q": "Dağın ətəyində temperatur +20 °C, zirvəsində −4 °C-dir. Hər 100 m-də temperatur 0,6 °C azalırsa, dağın nisbi hündürlüyü nə qədərdir?",
+     "o": [
+      "4000 m",
+      "2400 m",
+      "1600 m",
+      "4800 m",
+      "3000 m"
+     ],
+     "a": 0,
+     "e": "Temperatur fərqi 20 − (−4) = 24 °C-dir. Hər 100 m-ə 0,6 °C düşdüyündən hündürlük 24 : 0,6 × 100 = (cavab 4000 m) olur. 1600 m cavabı fərqi 20 − 4 = 16 kimi hesablayan, yəni mənfi işarəni nəzərə almayan şagirdin səhvidir. 2400 m isə fərqi 0,6-ya bölmədən birbaşa 100-ə vurmanın nəticəsidir.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: atmosfer və iqlim"
+    },
+    {
+     "q": "Dağın ətəyində hava temperaturu +24 °C-dir. Hər 100 m-də temperatur 0,6 °C azalırsa, 3000 m hündürlükdə temperatur neçə dərəcə olar?",
+     "o": [
+      "6 °C",
+      "−6 °C",
+      "18 °C",
+      "0 °C",
+      "12 °C"
+     ],
+     "a": 0,
+     "e": "3000 m hündürlükdə temperatur 30 × 0,6 = 18 °C azalır. 24 − 18 = (cavab 6 °C). 18 °C cavabı azalmanın miqdarını son temperatur kimi yazan şagirdin seçimidir. −6 °C isə 24-ü azalmadan çıxmaq əvəzinə 18-dən 24-ü çıxmağın nəticəsidir. Bu qanunauyğunluq troposfer üçündür və dağlarda hündürlük qurşaqlığının əsas səbəbidir.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: atmosfer və iqlim"
+    },
+    {
+     "q": "Dəniz səviyyəsində atmosfer təzyiqi 760 mm civə sütunudur. Hər 10,5 m-də təzyiq 1 mm azalırsa, 1050 m hündürlükdə təzyiq neçə olar?",
+     "o": [
+      "660 mm",
+      "750 mm",
+      "700 mm",
+      "710 mm",
+      "1050 mm"
+     ],
+     "a": 0,
+     "e": "1050 m : 10,5 m = 100 olduğundan təzyiq 100 mm azalır: 760 − 100 = (cavab 660 mm). 750 mm cavabı hündürlüyü 105-ə bölən, 710 mm isə 50 mm azalma hesablayan şagirdin səhvidir. Bu qayda aşağı troposfer üçün təqribidir; yüksəklikdə təzyiq daha yavaş, eksponensial qanunla azalır, lakin məktəb məsələlərində belə hesablanır.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: atmosfer və iqlim"
+    },
+    {
+     "q": "Havanın mütləq rütubəti 6 q/m³, həmin temperaturda maksimal rütubət 15 q/m³-dir. Nisbi rütubət neçə faizdir?",
+     "o": [
+      "60%",
+      "25%",
+      "40%",
+      "9%",
+      "250%"
+     ],
+     "a": 2,
+     "e": "Nisbi rütubət mütləq rütubətin maksimal rütubətə nisbətinin faizlə ifadəsidir: 6 : 15 × 100% = (cavab 40%). 250% nisbəti tərsinə hesablayan şagirdin cavabıdır, nisbi rütubət isə 100%-dən çox ola bilməz. 9 fərqi (15 − 6) faiz sayan seçimdir, 60% isə doymaya qədər qalan hissədir. Nisbi rütubət 100%-ə çatanda hava doymuş olur.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: atmosfer və iqlim"
+    },
+    {
+     "q": "Məntəqədə ən isti ayın orta temperaturu +28 °C, ən soyuq ayınkı −6 °C-dir. İllik temperatur amplitudu neçədir?",
+     "o": [
+      "22 °C",
+      "28 °C",
+      "34 °C",
+      "11 °C",
+      "17 °C"
+     ],
+     "a": 2,
+     "e": "Amplitud ən yüksək və ən aşağı temperaturlar arasındakı fərqdir: 28 − (−6) = 28 + 6 = (cavab 34 °C). 22 °C cavabı mənfi işarəni nəzərə almayan şagirdin səhvidir. 11 °C orta qiymət ((28 − 6) : 2) hesablamağın nəticəsidir. Böyük amplitud kontinental iqlim, kiçik amplitud dəniz iqlimi əlamətidir.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: atmosfer və iqlim"
+    },
+    {
+     "q": "Atmosferin hansı qatında bulud, yağış, külək kimi hava hadisələri baş verir?",
+     "o": [
+      "Stratosfer",
+      "Mezosfer",
+      "Termosfer",
+      "Troposfer",
+      "Ekzosfer"
+     ],
+     "a": 3,
+     "e": "Troposfer atmosferin ən aşağı qatıdır, havanın kütləsinin böyük hissəsi və demək olar bütün su buxarı burada cəmlənir; buna görə buludlar, yağıntı və küləklər troposferdə yaranır. Stratosferdə ozon qatı yerləşir, su buxarı çox azdır. Mezosfer, termosfer və ekzosfer daha yuxarıda olan, çox seyrək qatlardır.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: atmosfer və iqlim"
+    },
+    {
+     "q": "Troposferin qalınlığı ilə bağlı hansı fikir doğrudur?",
+     "o": [
+      "Bütün enliklərdə eynidir",
+      "Ekvatorda qütblərə nisbətən daha qalındır",
+      "Qütblərdə ekvatora nisbətən iki dəfə qalındır",
+      "Yalnız okeanlar üzərində mövcuddur",
+      "Qışda yayda olduğundan qalın olur"
+     ],
+     "a": 1,
+     "e": "Ekvatorda güclü qızma və yüksələn hava axınları troposferi 16–18 km-ə qədər qaldırır, qütblərdə isə onun qalınlığı 8–10 km-dir. Ona görə troposfer ekvatorda daha qalındır. Qalınlığın hər yerdə eyni olması və ya qütblərdə daha böyük olması bu faktlara ziddir. Soyuq mövsümdə hava sıxılır, ona görə troposfer qışda nazikləşir, qalınlaşmır.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: atmosfer və iqlim"
+    },
+    {
+     "q": "Ozon qatı atmosferin hansı qatında yerləşir və hansı funksiyanı daşıyır?",
+     "o": [
+      "Troposferdə; yağıntı əmələ gətirir",
+      "Mezosferdə; meteorları yandırır",
+      "Stratosferdə; Günəşin ultrabənövşəyi şüalarının çoxunu udur",
+      "Termosferdə; qütb parıltılarını yaradır",
+      "Stratosferdə; atmosfer təzyiqini artırır"
+     ],
+     "a": 2,
+     "e": "Ozon qatı əsasən stratosferdə cəmlənir və Günəşin canlılar üçün təhlükəli ultrabənövşəyi şüalarının böyük hissəsini udur. Yağıntı troposferdə yaranır. Meteorların yanması mezosferlə, qütb parıltıları isə yuxarı atmosferlə əlaqələndirilir. Son variantda qat düzgün göstərilsə də funksiya yanlışdır – ozon təzyiq yaratmır.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: atmosfer və iqlim"
+    },
+    {
+     "q": "Tropik enliklərin yüksək təzyiq zonalarından ekvatora doğru il boyu əsən küləklər hansılardır?",
+     "o": [
+      "Mussonlar",
+      "Passatlar",
+      "Brizlər",
+      "Qərb küləkləri",
+      "Fen"
+     ],
+     "a": 1,
+     "e": "Passatlar tropik enliklərdəki yüksək təzyiq qurşağından ekvatorial alçaq təzyiq zonasına doğru il boyu sabit istiqamətdə əsən küləklərdir; Yerin fırlanması onları şimal yarımkürəsində şimal-şərq, cənubda cənub-şərq istiqamətinə yönəldir. Mussonlar mövsümə görə, brizlər sutka ərzində istiqamət dəyişir. Qərb küləkləri mülayim enliklərdə əsir, fen isə dağdan enən isti küləkdir.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: atmosfer və iqlim"
+    },
+    {
+     "q": "Yayda okeandan quruya, qışda isə qurudan okeana əsən, nəticədə yayı rütubətli, qışı quru edən küləklər necə adlanır?",
+     "o": [
+      "Passatlar",
+      "Brizlər",
+      "Xəzri",
+      "Qərb küləkləri",
+      "Mussonlar"
+     ],
+     "a": 4,
+     "e": "Mussonlar quru ilə okeanın fəsillərə görə fərqli qızmasından yaranır: yayda quru güclü qızır, üzərində alçaq təzyiq yaranır və rütubətli okean havası quruya axır; qışda proses tərsinə gedir. Brizlər də oxşar mexanizmlə yaranır, lakin istiqamətini sutka ərzində dəyişir. Passatlar il boyu sabit əsir. Xəzri Abşeronun yerli şimal küləyidir.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: atmosfer və iqlim"
+    },
+    {
+     "q": "Qışı mülayim və yağışlı, yayı isti və quraq olan iqlim hansıdır?",
+     "o": [
+      "Aralıq dənizi tipli subtropik iqlim",
+      "Ekvatorial iqlim",
+      "Mussonlu iqlim",
+      "Kontinental mülayim iqlim",
+      "Subarktik iqlim"
+     ],
+     "a": 0,
+     "e": "Aralıq dənizi tipli subtropik iqlimdə yayda tropik yüksək təzyiq hakim olur və quraqlıq yaranır, qışda isə mülayim enliklərin qərb küləkləri siklonlar və yağış gətirir. Ekvatorial iqlim il boyu isti və rütubətlidir. Mussonlu iqlimdə, əksinə, yay rütubətli, qış quru olur – ən güclü çeldirici budur. Kontinental və subarktik iqlimlərdə qış soyuqdur.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: atmosfer və iqlim"
+    },
+    {
+     "q": "Okean qabığını materik qabığından fərqləndirən əsas əlamət hansıdır?",
+     "o": [
+      "Yalnız qranit layından ibarətdir",
+      "Qalınlığı 70 km-ə çatır",
+      "Çökmə süxurları heç vaxt olmur",
+      "Yalnız qütb ərazilərində yayılıb",
+      "Qranit layı yoxdur və daha nazikdir"
+     ],
+     "a": 4,
+     "e": "Materik qabığı üç laydan – çökmə, qranit və bazalt laylarından ibarətdir, qalınlığı dağların altında xüsusilə böyükdür. Okean qabığında qranit layı yoxdur, əsasən bazaltdan ibarətdir və nazikdir. Ona görə \"yalnız qranitdən ibarətdir\" və \"70 km-ə çatır\" fikirləri yanlışdır. Okean dibində çökmə süxurlar da toplanır, deməli onların olmaması iddiası da səhvdir.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: litosfer"
+    },
+    {
+     "q": "Litosfer tavalarının toqquşduğu, vulkan və zəlzələlərin ən çox müşahidə olunduğu, Sakit okeanı əhatə edən zona necə adlanır?",
+     "o": [
+      "Orta Atlantik silsiləsi",
+      "Şərqi Afrika rifti",
+      "Qərbi Sibir düzənliyi",
+      "Sahara platforması",
+      "Sakit okeanın \"Od halqası\""
+     ],
+     "a": 4,
+     "e": "Sakit okeanın sahillərini əhatə edən \"Od halqası\" boyunca okean tavaları materik tavalarının altına batır; bu, güclü zəlzələlər və çoxsaylı fəal vulkanlar yaradır. Orta Atlantik silsiləsi və Şərqi Afrika rifti tavaların aralandığı zonalardır. Qərbi Sibir düzənliyi və Sahara platforması isə tektonik cəhətdən sabit ərazilərdir.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: litosfer"
+    },
+    {
+     "q": "Okean tavası materik tavasının altına batdıqda hansı relyef forması yaranır?",
+     "o": [
+      "Orta okean silsiləsi",
+      "Geniş düzənlik",
+      "Dərin okean novu və sahil boyu dağ silsiləsi",
+      "Mərcan adası",
+      "Delta"
+     ],
+     "a": 2,
+     "e": "Ağır okean tavası yüngül materik tavasının altına batanda (subduksiya) okeanda dərin nov, materik kənarında isə qırışıqlıq və vulkanlarla dağ silsiləsi yaranır; And dağları və Peru–Çili novu buna nümunədir. Orta okean silsiləsi tavaların aralanmasından yaranır. Düzənlik, mərcan adası və delta tektonik toqquşmanın deyil, başqa proseslərin nəticəsidir.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: litosfer"
+    },
+    {
+     "q": "Sahəsinə görə dünyanın ən böyük gölü hansıdır?",
+     "o": [
+      "Baykal",
+      "Xəzər dənizi",
+      "Viktoriya",
+      "Superior",
+      "Ladoqa"
+     ],
+     "a": 1,
+     "e": "Xəzər dənizi qapalı su hövzəsidir və okeanla əlaqəsi olmadığından coğrafiyada göl kimi təsnif edilir; sahəsinə görə dünyanın ən böyük gölüdür. Baykal dünyanın ən dərin gölüdür, ən böyük deyil – ən güclü çeldirici budur. Viktoriya Afrikanın, Superior Şimali Amerikanın, Ladoqa isə Avropanın böyük gölləridir.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: hidrosfer"
+    },
+    {
+     "q": "Hansı okean axını istidir?",
+     "o": [
+      "Peru axını",
+      "Kanar axını",
+      "Qolfstrim",
+      "Labrador axını",
+      "Bengel axını"
+     ],
+     "a": 2,
+     "e": "Qolfstrim Meksika körfəzindən başlayaraq Atlantik okeanının şimalına isti su aparır və Qərbi Avropanın iqlimini mülayimləşdirir. Peru, Kanar və Bengel axınları materiklərin qərb sahilləri boyunca ekvatora doğru soyuq su aparır, Labrador axını isə Arktikadan cənuba soyuq su gətirir. Soyuq axınların yaxınlığında çox vaxt səhralar yaranır.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: hidrosfer"
+    },
+    {
+     "q": "Suyun duzluluğu 35 ‰-dir. 1 ton (1000 kq) belə suda neçə kq duz həll olunub?",
+     "o": [
+      "35 kq",
+      "3,5 kq",
+      "350 kq",
+      "0,35 kq",
+      "28,6 kq"
+     ],
+     "a": 0,
+     "e": "Promil (‰) mində bir hissə deməkdir: 35 ‰ hər 1000 q suda 35 q duz olduğunu göstərir. Deməli 1000 kq suda 35 kq duz var (cavab 35 kq). 3,5 kq cavabı promili faizlə qarışdırıb 0,35% kimi hesablayan şagirdin səhvidir. 350 kq isə 35%-ə uyğundur – bu, hətta Ölü dənizdən də duzlu su olardı.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: hidrosfer"
+    },
+    {
+     "q": "Çayın mənbəyi 1500 m, mənsəbi 300 m yüksəklikdədir, uzunluğu 600 km-dir. Çayın orta meyilliyi neçə m/km-dir?",
+     "o": [
+      "2 m/km",
+      "0,5 m/km",
+      "3 m/km",
+      "1200 m/km",
+      "2,5 m/km"
+     ],
+     "a": 0,
+     "e": "Çayın düşməsi mənbə ilə mənsəbin hündürlük fərqidir: 1500 − 300 = 1200 m. Meyillik düşmənin uzunluğa nisbətidir: 1200 : 600 = (cavab 2 m/km). 2,5 m/km cavabı mənbə hündürlüyünü birbaşa uzunluğa bölən, 3 m/km isə hündürlükləri toplayıb bölən şagirdin səhvidir. 0,5 m/km nisbəti tərsinə hesablayanın cavabıdır.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: hidrosfer"
+    },
+    {
+     "q": "Daimi donuşluq, mamır və şibyə örtüyü, kol formalı cırtdan ağaclar hansı təbii zona üçün səciyyəvidir?",
+     "o": [
+      "Tayqa",
+      "Savanna",
+      "Çöl",
+      "Tundra",
+      "Rütubətli ekvatorial meşə"
+     ],
+     "a": 3,
+     "e": "Tundra subarktik qurşaqda, Arktika səhralarından cənubda yerləşir: yay qısa və sərin, torpaq daimi donuşluqludur, ona görə ağaclar böyüyə bilmir və bitki örtüyü mamır, şibyə, cırtdan kollardan ibarətdir. Tayqada iynəyarpaqlı meşələr var. Savanna, çöl və ekvatorial meşələr isti və ya mülayim zonalardadır.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: biosfer və təbii zonalar"
+    },
+    {
+     "q": "Seyrək ağaclı (baobab, akasiya), hündür otlu, il yağışlı və quraq fəsillərə bölünən təbii zona hansıdır?",
+     "o": [
+      "Tundra",
+      "Tayqa",
+      "Sərt yarpaqlı meşələr",
+      "Savanna",
+      "Arktika səhrası"
+     ],
+     "a": 3,
+     "e": "Savannalar subekvatorial qurşaqda yerləşir: yayda ekvatorial hava kütlələri yağış, qışda tropik hava kütlələri quraqlıq gətirir. Bu ritm hündür otlar və quraqlığa davamlı seyrək ağaclarla (baobab, akasiya) uyğunlaşır. Tundra və Arktika səhrası soyuq zonalardır, tayqa iynəyarpaqlıdır. Sərt yarpaqlı meşələr Aralıq dənizi tipli iqlimdə yayılıb.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: biosfer və təbii zonalar"
+    },
+    {
+     "q": "Dağlarda ətəkdən zirvəyə doğru təbii zonaların ardıcıl dəyişməsi necə adlanır?",
+     "o": [
+      "Enlik zonallığı",
+      "Hündürlük qurşaqlığı",
+      "Sektorluq",
+      "Azonallıq",
+      "İnversiya"
+     ],
+     "a": 1,
+     "e": "Hündürlük artdıqca temperatur azalır, rütubət şəraiti dəyişir və bitki örtüyü təbii zonaların enlik üzrə dəyişməsinə bənzər şəkildə qurşaqlarla əvəzlənir; buna hündürlük qurşaqlığı deyilir. Enlik zonallığı ekvatordan qütblərə doğru dəyişmədir. Sektorluq okeandan uzaqlaşdıqca dəyişmə, inversiya isə temperaturun hündürlüklə artmasıdır.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: biosfer və təbii zonalar"
+    },
+    {
+     "q": "BMT-nin məlumatına görə dünya əhalisinin sayı 2022-ci ildə hansı həddi keçmişdir?",
+     "o": [
+      "6 milyard",
+      "7 milyard",
+      "10 milyard",
+      "8 milyard",
+      "5 milyard"
+     ],
+     "a": 3,
+     "e": "BMT 2022-ci ilin noyabrında dünya əhalisinin 8 milyard nəfərə çatdığını elan etmişdir. 6 və 7 milyard hədləri daha əvvəl, müvafiq olaraq XX əsrin sonu və XXI əsrin əvvəlində keçilmişdir. 10 milyard isə gələcəyə aid proqnozlarda müzakirə olunan rəqəmdir. Əhali sayı dəyişkən göstəricidir, ona görə ən son rəsmi məlumata baxmaq lazımdır.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: dünyanın əhalisi və təsərrüfatı"
+    },
+    {
+     "q": "Ölkədə doğum əmsalı 18 ‰, ölüm əmsalı 7 ‰-dir. Əhalinin sayı 5 milyon nəfərdirsə, il ərzində təbii artım nə qədər olar?",
+     "o": [
+      "55 000 nəfər",
+      "11 000 nəfər",
+      "550 000 nəfər",
+      "125 000 nəfər",
+      "35 000 nəfər"
+     ],
+     "a": 0,
+     "e": "Təbii artım əmsalı 18 − 7 = 11 ‰-dir, yəni hər 1000 nəfərə 11 nəfər. 5 000 000 × 11 : 1000 = (cavab 55 000 nəfər). 125 000 əmsalları toplayan (25 ‰), 35 000 isə yalnız ölüm əmsalını götürən hesablamadır. 550 000 cavabı promili faiz kimi götürməyin nəticəsidir. Təbii artıma miqrasiya daxil deyil.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: dünyanın əhalisi və təsərrüfatı"
+    },
+    {
+     "q": "Sahəsi 30 000 km², əhalisi 2,4 milyon nəfər olan ölkədə əhalinin orta sıxlığı neçədir?",
+     "o": [
+      "8 nəfər/km²",
+      "80 nəfər/km²",
+      "800 nəfər/km²",
+      "125 nəfər/km²",
+      "72 nəfər/km²"
+     ],
+     "a": 1,
+     "e": "Əhalinin sıxlığı əhali sayının sahəyə nisbətidir: 2 400 000 : 30 000 = (cavab 80 nəfər/km²). 8 və 800 cavabları milyonu yazarkən bir sıfır az və ya çox götürən şagirdin səhvidir. 125 isə sahəni əhaliyə bölərək tərs nisbət almaqdan yaranır (km²/nəfər mənasında). Sıxlıq ərazi üzrə orta göstəricidir, real paylanma qeyri-bərabər ola bilər.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: dünyanın əhalisi və təsərrüfatı"
+    },
+    {
+     "q": "Hansı fəaliyyət təsərrüfatın üçüncü (xidmət) sektoruna aiddir?",
+     "o": [
+      "Taxılçılıq",
+      "Turizm və nəqliyyat xidmətləri",
+      "Neft hasilatı",
+      "Metallurgiya",
+      "Toxuculuq sənayesi"
+     ],
+     "a": 1,
+     "e": "Təsərrüfat sektorları: birinci sektor təbii resursların istifadəsidir (kənd təsərrüfatı, meşə təsərrüfatı, balıqçılıq, faydalı qazıntı hasilatı), ikinci sektor emal sənayesi və tikintidir, üçüncü sektor isə xidmətlərdir – ticarət, nəqliyyat, turizm, təhsil, maliyyə. Taxılçılıq və neft hasilatı birinci, metallurgiya və toxuculuq ikinci sektora aiddir.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: dünyanın əhalisi və təsərrüfatı"
+    },
+    {
+     "q": "Azərbaycanın ən yüksək zirvəsi hansıdır?",
+     "o": [
+      "Şahdağ",
+      "Tufandağ",
+      "Qapıcıq",
+      "Babadağ",
+      "Bazardüzü"
+     ],
+     "a": 4,
+     "e": "Bazardüzü Böyük Qafqazın Baş Suayırıcı silsiləsində, Rusiya ilə sərhəddə yerləşir və hündürlüyü 4466 m-dir; Azərbaycanın ən yüksək nöqtəsidir. Şahdağ və Tufandağ da Böyük Qafqazın yüksək zirvələridir, lakin Bazardüzüdən alçaqdır. Qapıcıq Naxçıvanın ən yüksək zirvəsidir. Babadağ isə Qəbələ–İsmayıllı ərazisindəki zirvədir.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın fiziki coğrafiyası"
+    },
+    {
+     "q": "Naxçıvan Muxtar Respublikasının ən yüksək zirvəsi olan Qapıcıq hansı silsilədə yerləşir?",
+     "o": [
+      "Baş Qafqaz silsiləsi",
+      "Talış dağları",
+      "Murovdağ silsiləsi",
+      "Qarabağ silsiləsi",
+      "Zəngəzur silsiləsi"
+     ],
+     "a": 4,
+     "e": "Qapıcıq zirvəsi Naxçıvanla Ermənistan sərhədi boyunca uzanan Zəngəzur silsiləsindədir və Naxçıvanın ən yüksək nöqtəsidir. Baş Qafqaz silsiləsi şimaldadır, Bazardüzü orada yerləşir. Talış dağları cənub-şərqdə, Murovdağ və Qarabağ silsilələri isə Kiçik Qafqazın Azərbaycanın əsas ərazisindəki hissələridir.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın fiziki coğrafiyası"
+    },
+    {
+     "q": "Relikt dəmirağac, Lənkəran akasiyası kimi bitkilərin qorunduğu Hirkan meşələri hansı ərazidədir?",
+     "o": [
+      "Abşeron yarımadası",
+      "Qobustan",
+      "Şəki–Zaqatala bölgəsi",
+      "Talış dağları və Lənkəran ovalığı",
+      "Mil düzü"
+     ],
+     "a": 3,
+     "e": "Hirkan meşələri Talış dağlarının yamacları və Lənkəran ovalığında yayılmışdır; bu ərazinin rütubətli subtropik iqlimi üçüncü dövrdən qalan relikt bitkilərin – dəmirağacın, şabalıdyarpaq palıdın – qorunmasına şərait yaratmışdır. Hirkan Milli Parkı da buradadır. Abşeron və Qobustan quru, yarımsəhra ərazilərdir. Şəki–Zaqatala enliyarpaqlı meşələri başqa tiplidir.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın fiziki coğrafiyası"
+    },
+    {
+     "q": "Azərbaycanın ən böyük ovalığı olan və bir hissəsi dəniz səviyyəsindən aşağıda yerləşən ovalıq hansıdır?",
+     "o": [
+      "Kür–Araz ovalığı",
+      "Lənkəran ovalığı",
+      "Samur–Dəvəçi ovalığı",
+      "Qanıx–Əyriçay vadisi",
+      "Naxçıvan düzü"
+     ],
+     "a": 0,
+     "e": "Kür–Araz ovalığı ölkənin mərkəzində geniş ərazini tutur, Mil, Muğan, Şirvan, Salyan düzlərini əhatə edir; Xəzərə yaxın hissələri okean səviyyəsindən aşağıdadır. Lənkəran və Samur–Dəvəçi ovalıqları dar sahil zolaqlarıdır. Qanıx–Əyriçay vadisi Böyük və Kiçik Qafqaz arasında deyil, Böyük Qafqazın cənub ətəyindədir, düzənlik kimi daha kiçikdir.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın fiziki coğrafiyası"
+    },
+    {
+     "q": "Azərbaycan ərazisində palçıq vulkanlarının ən çox yayıldığı bölgələr hansılardır?",
+     "o": [
+      "Naxçıvan və Zəngəzur",
+      "Şəki və Zaqatala",
+      "Lənkəran və Astara",
+      "Abşeron və Qobustan",
+      "Gədəbəy və Daşkəsən"
+     ],
+     "a": 3,
+     "e": "Palçıq vulkanları neft-qaz yataqları ilə bağlıdır: yeraltı qazların təzyiqi palçığı səthə çıxarır. Azərbaycan bu baxımdan dünyada ən zəngin ölkələrdən biridir və onların əksəriyyəti Abşeron yarımadası, Qobustan və Xəzərin sahil zolağında cəmlənib. Naxçıvan, Şəki, Lənkəran və Gədəbəy bölgələri neft-qazlı çökmə hövzəsi olmadığı üçün palçıq vulkanları ilə tanınmır.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın fiziki coğrafiyası"
+    },
+    {
+     "q": "Azərbaycanın ən uzun çayı və ən böyük su anbarı hansı variantda düzgün verilib?",
+     "o": [
+      "Araz – Mingəçevir su anbarı",
+      "Kür – Sərsəng su anbarı",
+      "Kür – Mingəçevir su anbarı",
+      "Samur – Ceyranbatan su anbarı",
+      "Araz – Şəmkir su anbarı"
+     ],
+     "a": 2,
+     "e": "Kür ölkə ərazisində ən uzun çaydır, Mingəçevir su anbarı isə ötən əsrin ortalarında Kür üzərində tikilmiş ən böyük su anbarıdır. Araz Kürün ən böyük qoludur, lakin ondan qısadır. Sərsəng Tərtər, Ceyranbatan Samur–Abşeron kanalı ilə qidalanır, Şəmkir su anbarı da Kür üzərindədir, amma Mingəçevirdən kiçikdir.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın fiziki coğrafiyası"
+    },
+    {
+     "q": "Araz çayı Kürə harada qovuşur?",
+     "o": [
+      "Sabirabad yaxınlığında (Suqovuşan)",
+      "Mingəçevir şəhərində",
+      "Neftçalada, Xəzərə töküldüyü yerdə",
+      "Naxçıvanda, Ordubad yaxınlığında",
+      "Gəncə şəhərində"
+     ],
+     "a": 0,
+     "e": "Araz Kür–Araz ovalığında, Sabirabad rayonu ərazisində Suqovuşan adlanan yerdə Kürə qovuşur; ondan sonra Kür Xəzərə Neftçala yaxınlığında tökülür. Mingəçevir və Gəncə qovuşmadan xeyli yuxarıdadır. Ordubad Arazın Naxçıvandan keçən hissəsindədir, burada çay hələ İranla sərhəd boyunca axır.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın fiziki coğrafiyası"
+    },
+    {
+     "q": "Göygöl gölünün yaranması ilə bağlı hansı fikir doğrudur?",
+     "o": [
+      "Vulkan kraterində yaranmışdır",
+      "Buzlaqların əriməsi ilə yaranmış qədim buzlaq gölüdür",
+      "Xəzər dənizinin geri çəkilməsindən qalmışdır",
+      "Zəlzələ nəticəsində Kəpəz dağının uçqunu çay vadisini bağlamışdır",
+      "İnsan tərəfindən qazılmış süni göldür"
+     ],
+     "a": 3,
+     "e": "XII əsrdəki güclü zəlzələ zamanı Kəpəz dağının bir hissəsi uçaraq Ağsu çayının vadisini bağlamış, nəticədə Göygöl və ətrafdakı digər göllər yaranmışdır; belə göllər uçqun-bənd gölləri adlanır. Vulkan krateri, buzlaq və Xəzərin geri çəkilməsi başqa göl tiplərinin mənşəyidir. Göygöl süni deyil, təbii göldür.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın fiziki coğrafiyası"
+    },
+    {
+     "q": "Azərbaycanın ən böyük təbii gölü hansıdır?",
+     "o": [
+      "Göygöl",
+      "Hacıqabul",
+      "Böyükşor",
+      "Sarısu",
+      "Batabat"
+     ],
+     "a": 3,
+     "e": "Sarısu gölü Kür–Araz ovalığında yerləşir və sahəsinə görə ölkənin ən böyük gölüdür. Göygöl Kiçik Qafqazda kiçik uçqun-bənd gölüdür, Hacıqabul gölü Şirvan düzündə, Böyükşor Abşeronda, Batabat isə Naxçıvanda üzən adası ilə tanınan dağ gölüdür. Su anbarları (məsələn, Mingəçevir) süni olduğundan təbii göl sayılmır.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın fiziki coğrafiyası"
+    },
+    {
+     "q": "Azərbaycanda ən çox illik yağıntı alan bölgə hansıdır?",
+     "o": [
+      "Lənkəran–Astara bölgəsi",
+      "Abşeron yarımadası",
+      "Kür–Araz ovalığı",
+      "Naxçıvan düzənliyi",
+      "Qobustan"
+     ],
+     "a": 0,
+     "e": "Lənkəran–Astara bölgəsində Xəzərdən gələn rütubətli hava kütlələri Talış dağlarına dirənir və bol yağıntı verir; burada rütubətli subtropik iqlim formalaşmışdır. Abşeron, Kür–Araz ovalığı, Qobustan və Naxçıvan düzənliyi isə quru subtropik, yarımsəhra və quru çöl iqlimlidir, illik yağıntı azdır. Ona görə çay və sitrus bitkiləri Lənkəranda becərilir.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın fiziki coğrafiyası"
+    },
+    {
+     "q": "Bakı və Abşerona soyuq, güclü şimal küləyi və isti cənub küləyi gətirən yerli küləklər hansı variantda düzgün göstərilib?",
+     "o": [
+      "Xəzri – cənub küləyi, gilavar – şimal küləyi",
+      "Xəzri – musson, gilavar – passat",
+      "Hər ikisi şərqdən əsən dəniz brizidir",
+      "Xəzri – fen, gilavar – bora",
+      "Xəzri – şimal küləyi, gilavar – cənub küləyi"
+     ],
+     "a": 4,
+     "e": "Abşeronda şimaldan əsən güclü, soyuq külək xəzri, cənubdan əsən isti və nisbətən zəif külək gilavar adlanır. Adların yerini dəyişən variant ən çox rast gəlinən səhvdir. Xəzri və gilavar yerli küləklərdir, planetar passat və musson deyil. Onlar dəniz brizi kimi sutka ritmi ilə də əsmir. Fen və bora dağ küləklərinin növləridir.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın fiziki coğrafiyası"
+    },
+    {
+     "q": "Azərbaycanın iqlimi ilə bağlı hansı fikir yanlışdır?",
+     "o": [
+      "Lənkəran–Astara bölgəsində rütubətli subtropik iqlim var",
+      "Ərazinin hamısında rütubətli subtropik iqlim hakimdir",
+      "Kür–Araz ovalığında quru subtropik iqlim yayılıb",
+      "Yüksək dağlıq ərazilərdə soyuq dağ iqlimi müşahidə olunur",
+      "Relyefin müxtəlifliyi iqlim tiplərinin çoxluğuna səbəb olur"
+     ],
+     "a": 1,
+     "e": "Azərbaycan kiçik ərazidə çoxlu iqlim tipinə malikdir: Lənkəranda rütubətli subtropik, ovalıqlarda quru subtropik və yarımsəhra, dağlarda mülayim və soyuq dağ iqlimləri. Səbəb relyefin müxtəlifliyi, Xəzərin təsiri və hava kütlələridir. Ona görə \"hamısında rütubətli subtropik\" fikri yanlışdır, digər dörd fikir isə doğrudur.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın fiziki coğrafiyası"
+    },
+    {
+     "q": "2021-ci il Fərmanına əsasən Azərbaycan Respublikasında neçə iqtisadi rayon müəyyən edilmişdir?",
+     "o": [
+      "10",
+      "11",
+      "12",
+      "14",
+      "9"
+     ],
+     "a": 3,
+     "e": "2021-ci il 7 iyul tarixli Prezident Fərmanı ilə iqtisadi rayonların yeni bölgüsü təsdiq olundu və onların sayı (cavab 14) oldu; Qarabağ və Şərqi Zəngəzur iqtisadi rayonları da bu bölgüdə yaradıldı. 10 və 11 rəqəmləri əvvəlki bölgü ilə bağlı dərsliklərdə rast gəlinən rəqəmlərlə qarışdırmadır. Sualda il göstərilibsə, həmin ilin bölgüsünü əsas götürün.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın iqtisadi coğrafiyası"
+    },
+    {
+     "q": "Hansı iqtisadi rayon 2021-ci ildə yaradılan yeni bölgüyə daxildir?",
+     "o": [
+      "Aran",
+      "Şərqi Zəngəzur",
+      "Kəlbəcər–Laçın",
+      "Yuxarı Qarabağ",
+      "Gəncə–Qazax"
+     ],
+     "a": 1,
+     "e": "2021-ci il bölgüsündə Şərqi Zəngəzur, Qarabağ, Mərkəzi Aran, Mil–Muğan, Şirvan–Salyan, Gəncə–Daşkəsən, Qazax–Tovuz kimi rayonlar yaradıldı. Aran, Kəlbəcər–Laçın, Yuxarı Qarabağ və Gəncə–Qazax isə əvvəlki bölgünün adlarıdır; onların əraziləri yeni rayonlar arasında bölüşdürülüb. Bu tip suallarda köhnə və yeni adları qarışdırmamaq vacibdir.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın iqtisadi coğrafiyası"
+    },
+    {
+     "q": "Xəzərin Azərbaycan sektorunda yerləşən böyük neft yataqları qrupu hansıdır?",
+     "o": [
+      "Şahdəniz–Gədəbəy",
+      "Azəri–Çıraq–Günəşli",
+      "Daşkəsən–Dağkəsəmən",
+      "Duzdağ–Naxçıvan",
+      "Hirkan–Lənkəran"
+     ],
+     "a": 1,
+     "e": "Azəri–Çıraq–Günəşli Xəzərdə, Abşerondan şərqdə yerləşən iri neft yataqları blokudur və müasir neft hasilatının əsas mənbəyidir. Şahdəniz qaz-kondensat yatağıdır, Gədəbəy isə qızıl yatağı ilə tanınır, ona görə birinci variant qarışıqdır. Daşkəsən dəmir filizi, Duzdağ daş duzu, Hirkan isə meşə və milli park ilə bağlıdır.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın iqtisadi coğrafiyası"
+    },
+    {
+     "q": "Bakı neftini Gürcüstan ərazisindən keçməklə Türkiyənin Aralıq dənizi sahilinə çatdıran boru kəməri hansıdır?",
+     "o": [
+      "Bakı–Novorossiysk",
+      "Bakı–Supsa",
+      "Bakı–Tbilisi–Ərzurum",
+      "TANAP",
+      "Bakı–Tbilisi–Ceyhan"
+     ],
+     "a": 4,
+     "e": "Bakı–Tbilisi–Ceyhan neft kəməri Azərbaycan neftini Gürcüstan və Türkiyə ərazisindən keçərək Aralıq dənizindəki Ceyhan limanına çatdırır. Bakı–Novorossiysk Rusiyanın Qara dəniz limanına, Bakı–Supsa Gürcüstanın Qara dəniz sahilinə gedir. Bakı–Tbilisi–Ərzurum və TANAP isə təbii qaz kəmərləridir, neft kəməri deyil.",
+     "l": 1,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın iqtisadi coğrafiyası"
+    },
+    {
+     "q": "Faydalı qazıntı ilə yatağın yerləşdiyi ərazi hansı variantda düzgün uyğunlaşdırılıb?",
+     "o": [
+      "Dəmir filizi – Naxçıvan; daş duz – Daşkəsən; qızıl – Gədəbəy",
+      "Dəmir filizi – Gədəbəy; daş duz – Naxçıvan; qızıl – Daşkəsən",
+      "Dəmir filizi – Daşkəsən; daş duz – Naxçıvan (Duzdağ); qızıl – Gədəbəy",
+      "Dəmir filizi – Daşkəsən; daş duz – Gədəbəy; qızıl – Naxçıvan",
+      "Dəmir filizi – Abşeron; daş duz – Lənkəran; qızıl – Quba"
+     ],
+     "a": 2,
+     "e": "Daşkəsən rayonu dəmir filizi yataqları ilə tanınır və metallurgiya üçün xammal mənbəyidir. Naxçıvandakı Duzdağ daş duz yatağıdır, həm də müalicə məqsədilə istifadə olunur. Gədəbəydə qızıl və mis yataqları istismar edilir. Digər variantlarda bu üç uyğunluqdan ən azı biri dəyişdirilib; sonuncu variant isə tamamilə yanlış ərazilər göstərir.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın iqtisadi coğrafiyası"
+    },
+    {
+     "q": "Çayçılıq, sitrus bitkiləri və erkən tərəvəzçilik hansı iqtisadi rayon üçün səciyyəvidir və bunun əsas səbəbi nədir?",
+     "o": [
+      "Abşeron–Xızı; quru subtropik iqlim",
+      "Naxçıvan; kəskin kontinental iqlim",
+      "Lənkəran–Astara; rütubətli subtropik iqlim",
+      "Quba–Xaçmaz; dağ-tundra iqlimi",
+      "Mil–Muğan; daimi donuşluq"
+     ],
+     "a": 2,
+     "e": "Çay kolu və sitrus bitkiləri isti, rütubətli və şaxtasız iqlim tələb edir; Lənkəran–Astara bölgəsinin rütubətli subtropik iqlimi və bol yağıntısı bu şərtləri təmin edir. Abşeron və Naxçıvanın iqlimi bu bitkilər üçün çox qurudur. Quba–Xaçmaz meyvəçiliklə (alma) tanınır və orada dağ-tundra iqlimi yalnız yüksək zirvələrdə var. Mil–Muğanda donuşluq yoxdur.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın iqtisadi coğrafiyası"
+    },
+    {
+     "q": "Böyük Qafqazın cənub yamacında yerləşən, ipəkçilik, tütünçülük və fındıqçılıqla tanınan iqtisadi rayon hansıdır?",
+     "o": [
+      "Lənkəran–Astara",
+      "Şəki–Zaqatala",
+      "Abşeron–Xızı",
+      "Naxçıvan",
+      "Mil–Muğan"
+     ],
+     "a": 1,
+     "e": "Şəki–Zaqatala iqtisadi rayonu Böyük Qafqazın cənub ətəklərində yerləşir; rütubətli və mülayim iqlim, meşələr fındıq, tütün, baramaçılıq üçün əlverişlidir, Şəki tarixən ipək istehsalı mərkəzidir. Lənkəran–Astara çay və sitrus, Abşeron–Xızı neft-qaz və sənaye, Naxçıvan duz və mineral sular, Mil–Muğan isə pambıqçılıq və taxılçılıqla tanınır.",
+     "l": 2,
+     "k": "DİM coğrafiya proqramı: Azərbaycanın iqtisadi coğrafiyası"
+    },
+    {
+     "q": "Şimal yarımkürəsində 40° şm.e.-də 22 dekabr günortası Günəşin üfüqdən hündürlüyü neçə dərəcədir?",
+     "o": [
+      "50°",
+      "73,5°",
+      "16,5°",
+      "33,5°",
+      "26,5°"
+     ],
+     "a": 4,
+     "e": "22 dekabrda Günəş Cənub tropiki üzərində zenitdədir, şimal yarımkürəsi üçün h = 90° − φ − 23,5°. 90° − 40° − 23,5° = (cavab 26,5°). 73,5° yay gündönümü üçün alınır, çünki o zaman meyl toplanır. 50° gecə-gündüz bərabərliyinə uyğundur. 16,5° və 33,5° meyli 33,5° və ya 16,5° kimi səhv götürmənin nəticəsidir.",
+     "l": 3,
+     "k": "DİM coğrafiya proqramı: Yer kürəsi və xəritə"
     }
    ]
   },
