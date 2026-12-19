@@ -47,7 +47,6 @@
  "Aynı ekranı aşağı kaydırdığınızda ek soru paketi, davet ve okul paketi bölümlerini görürsünüz.": "在同一界面向下滑动，可看到额外题目包、邀请和学校套餐。",
  "Aynı kartta düşünme düzeyini, şekilli soruları ve soruların notun hangi bölümünden geleceğini seçersiniz.": "在同一张卡片中，您可以选择思维层次、是否包含图形题，以及题目取材于笔记的哪一部分。",
  "Aynı okuldan 5 ve daha fazla öğretmen birlikte alırsa %45'e varan indirim.": "同一学校 5 位及以上教师一起购买，最多优惠 45%。",
- "Aynı sınavda A, B, C gibi farklı kitapçıklar ya da klasik (yazılı) sorular da kullanabilirsiniz. Bunları yine bu ekrandan eklersiniz.": "同一场考试可使用 A、B、C 等不同试卷，也可加入主观题。同样在此页面添加。",
  "Aynı sınavı birden çok sınıfa verdiyseniz Okut'a bastığınızda Netice nasıl okutmak istediğinizi sorar.": "如果同一场考试发给了多个班级，点击批改时，Netice 会询问你想用哪种方式读卡。",
  "Aynı sınavı birden çok şubede yaptıysanız ana ekrandaki Şube karşılaştırması şubeleri yan yana koyar.": "如果同一场考试在多个班级进行，主页上的“班级对比”会把各班并排比较。",
  "Açıkken geometri şekilleri, grafikler, sayı doğruları ve şemalar çizilir ve soruya görsel olarak eklenir.": "开启后，系统会绘制几何图形、图表、数轴和示意图，并将其作为图像加入题目。",
@@ -592,5 +591,6 @@
  "Şekiller kitapçıkta, PDF'te ve Word'de soruyla birlikte basılır.": "图形会与题目一起印在试卷、PDF 和 Word 中。",
  "Şekilli sorular": "图形题",
  "Şekilli sorular ve konu seçimi": "图形题与知识点选择",
- "Şube karşılaştırması": "班级对比"
+ "Şube karşılaştırması": "班级对比",
+ "Aynı sınavda A, B, C gibi farklı kitapçıklar ya da klasik (yazılı) sorular da kullanabilirsiniz. Bunları yine bu ekrandan eklersiniz. Kitapçık türü ayarında her kitapçık için ya soruların A'daki sırasını ya da kendi cevap anahtarını girersiniz (\"A'yı kopyala\", \"Fotoğraftan oku\"); anahtarı başka bir kitapçığın aynısıysa uyarı çıkar. Sonuç listesinde her kâğıdın kitapçık harfi görünür ve kâğıt ayrıntısındaki \"Değiştir\" ile düzeltilir.": "同一场考试可使用 A、B、C 等不同试卷，也可加入主观题。同样在此页面添加。 在试卷类型设置中，可为每套试卷输入题目在 A 卷中的顺序，或输入它自己的答案（“复制 A 卷”、“从照片读取”）；若某套答案与其他试卷相同会显示提醒。结果列表中显示每张答题卡的试卷字母，可在答题卡详情中用“更换”修正。"
 }
