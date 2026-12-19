@@ -110,11 +110,19 @@ def icerik(mid):
     return metin, mime, len(ham)
 
 
-def gov_dogrudan(k):
-    if not k.get('no'):
+def gov_dogrudan(k, url=''):
+    # Servisin seçtiği kaydın resmî adresi (MevzuatNo/Tur/Tertip) varsa onu kullan:
+    # yönetmelik, tüzük ve CB yönetmeliklerinde de çalışır.
+    m = re.search(r'MevzuatNo=(\d+)&MevzuatTur=(\d+)&MevzuatTertip=(\d+)', url or '')
+    if m:
+        no, tur, tertipler = m.group(1), m.group(2), (int(m.group(3)),)
+    elif k.get('no') and k.get('tur') == 'KANUN':
+        no, tur, tertipler = k['no'], 1, (5, 3, 4, 2)
+    else:
         return None, 'no yok'
-    for tertip in (5, 3, 4, 2):
-        kk = {'no': k['no'], 'tur': 1, 'tertip': tertip}
+    hata = ''
+    for tertip in tertipler:
+        kk = {'no': no, 'tur': tur, 'tertip': tertip}
         try:
             ok, metin, hata = izle.kanun_getir(kk, bekle=1.0)
         except Exception as e:  # noqa: BLE001
@@ -175,9 +183,9 @@ def main(argv=None):
                     kayit['uzunluk'] = len(metin)
         except Exception as e:  # noqa: BLE001
             kayit['hata_bedesten'] = f'{type(e).__name__}: {e}'
-        if not kayit.get('uzunluk') and k.get('tur') == 'KANUN':
-            # Eski kanunların bazılarında servis içerik vermiyor (404): mevzuat.gov.tr'den al.
-            sonuc, hata = gov_dogrudan(k)
+        if not kayit.get('uzunluk'):
+            # Servis bazı metinlerde içerik vermiyor (404): mevzuat.gov.tr'den al.
+            sonuc, hata = gov_dogrudan(k, (kayit.get('secilen') or {}).get('url') or '')
             if sonuc:
                 metin, tertip = sonuc
                 open(os.path.join(a.cikti, k['id'] + '.txt'), 'w', encoding='utf-8').write(metin)
