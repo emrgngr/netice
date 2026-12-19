@@ -157,7 +157,7 @@
  "cocuk_koruma": {
   "ad": "Çocuk Koruma Kanunu",
   "hash": "cabd36dd05a1e6074f59da5c5bcdedf2f51f5fa887dbea91ab7d6a00423bda1b",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5395&MevzuatTur=1&MevzuatTertip=5",
@@ -265,11 +265,12 @@
  "ek_infaz_saglik": {
   "ad": "Ceza ve Tevkifevleri Genel Müdürlüğü İnfaz ve Koruma Memuru Unvanına Atanacaklarda Aranan Sağlık Şartları Yönetmeliği",
   "hash": "d8f5892e7aa7a44416405e8ae0f5fa9e468c52d191152844013bceabfe7cd772",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found",
+  "kaynak": "mevzuat.gov.tr",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38931&MevzuatTur=7&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
  },
  "ek_izleme_kurul": {
   "ad": "Ceza İnfaz Kurumları ve Tutukevleri İzleme Kurulları Yönetmeliği",
@@ -301,21 +302,21 @@
  "ek_jgk_madalya": {
   "ad": "Jandarma Genel Komutanlığı Madalya ve Nakdi Ödül Yönetmeliği",
   "hash": "2e35d4d4e2982a3c4862f69eb12942feca009b6a0bb1496b94512e8349658ad5",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; URLError: <urlopen error timed out>",
-  "son_degisim": null,
-  "son_kontrol": "2026-12-18",
-  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38394&MevzuatTur=7&MevzuatTertip=5",
-  "url_ok": false
- },
- "ek_jsga_egitim_merkezi": {
-  "ad": "Jandarma ve Sahil Güvenlik Akademisi Eğitim Merkezi Komutanlığı Eğitim-Öğretim Yönetmeliği",
-  "hash": "01d1bdfcc581cc1dbf3a18041df2f7b34e44d458f4feeb2eb862510b8cf04fb6",
   "hata": "bedesten: HTTPError: HTTP Error 404: Not Found",
   "kaynak": "mevzuat.gov.tr",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
-  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34475&MevzuatTur=7&MevzuatTertip=5",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38394&MevzuatTur=7&MevzuatTertip=5",
   "url_ok": true
+ },
+ "ek_jsga_egitim_merkezi": {
+  "ad": "Jandarma ve Sahil Güvenlik Akademisi Eğitim Merkezi Komutanlığı Eğitim-Öğretim Yönetmeliği",
+  "hash": "01d1bdfcc581cc1dbf3a18041df2f7b34e44d458f4feeb2eb862510b8cf04fb6",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; URLError: <urlopen error timed out>",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-18",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34475&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": false
  },
  "ek_jsga_yeterlilik": {
   "ad": "Jandarma ve Sahil Güvenlik Akademisi Yeterlilik Sınavı Hakkında Yönetmelik",
@@ -338,20 +339,22 @@
  "ek_og_saglik": {
   "ad": "Özel Güvenlik Görevlileri Sağlık Şartları Yönetmeliği",
   "hash": "addcc7bd2b7e0d31f9a353b82eea22165d69e2c857eeb894d189c1933eb5fd98",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; URLError: <urlopen error timed out>",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found",
+  "kaynak": "mevzuat.gov.tr",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38750&MevzuatTur=7&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
  },
  "ek_sgk_atama": {
   "ad": "Sahil Güvenlik Komutanlığı Subay ve Astsubay Atama Yönetmeliği",
   "hash": "daed199cd7b19f1646a51509622b6af7d6a58fb7c046933705a9cd3794bee2ac",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found",
+  "kaynak": "mevzuat.gov.tr",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34329&MevzuatTur=7&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
  },
  "ek_sgk_odul": {
   "ad": "Sahil Güvenlik Komutanlığı Ödül Yönetmeliği",
@@ -457,7 +460,7 @@
  "hmk": {
   "ad": "Hukuk Muhakemeleri Kanunu",
   "hash": "768509d74469599f574fbeb2763d5410527ee2023eef401010a655f437e6f3e8",
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5",
@@ -521,7 +524,7 @@
  "iyuk": {
   "ad": "İdari Yargılama Usulü Kanunu",
   "hash": "8dd3a0720a426ab21c75bb444bc4b509927647202a77c538d79b62144942bffb",
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2577&MevzuatTur=1&MevzuatTertip=5",
@@ -548,7 +551,7 @@
  "jsga": {
   "ad": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği",
   "hash": "93e0e91a841a911cbecbe82a1087450470d9d5be64cb76d342ae21f622871a17",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23993&MevzuatTur=7&MevzuatTertip=5",
@@ -611,7 +614,7 @@
  "kolluk_gozetim": {
   "ad": "Kolluk Gözetim Komisyonu Kurulması Hakkında Kanun",
   "hash": "1d9fce4d681103ef7f6bf4eac9fd3da4aa1a3d8ca59dbe5a52dee47c78f37d53",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6713&MevzuatTur=1&MevzuatTertip=5",
@@ -629,7 +632,7 @@
  "koy_kanunu": {
   "ad": "Köy Kanunu",
   "hash": "e091964aa9645f52fc0b235e1ca0d8c588794d4ef1802f7763aa5cffd19732d2",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=442&MevzuatTur=1&MevzuatTertip=3",
@@ -647,7 +650,7 @@
  "kvkk": {
   "ad": "Kişisel Verilerin Korunması Kanunu",
   "hash": "ad6b0f913033c4a9dd43fba2ffd24ba806c9eae1dea021406b83d502ce1233d4",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5",
@@ -775,7 +778,7 @@
  "polis_akademisi": {
   "ad": "Polis Yüksek Öğretim Kanunu",
   "hash": "748d374907ebed9b48ed6b442e9c774e4ae67c65d026ffe2b67181aad138d948",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4652&MevzuatTur=1&MevzuatTertip=5",
@@ -811,11 +814,12 @@
  "rulet": {
   "ad": "Rulet, Tilt, Langırt ve Benzeri Oyun Alet ve Makinaları Hakkında Kanun",
   "hash": "2558ad1b567dc456e5176ffdd1ea27cdf8203364d51bd66284cfa20e7a850075",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found",
+  "kaynak": "mevzuat.gov.tr",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1072&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
  },
  "saglik_sartlari": {
   "ad": "Emniyet Teşkilatı Sağlık Şartları Yönetmeliği",
@@ -840,20 +844,22 @@
  "secim": {
   "ad": "Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanun",
   "hash": "c3d02d427049469593e5d0de645ef0c129613a65a4fe46b705755c0c191e10e5",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found",
+  "kaynak": "mevzuat.gov.tr",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=298&MevzuatTur=1&MevzuatTertip=4",
-  "url_ok": false
+  "url_ok": true
  },
  "seferberlik": {
   "ad": "Seferberlik ve Savaş Hali Kanunu",
   "hash": "41361f8f0f42d573b09fcda3b90a268855a688ce710da264867c39a7ea0cbb63",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; URLError: <urlopen error timed out>",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found",
+  "kaynak": "mevzuat.gov.tr",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2941&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
  },
  "seferberlik_yon": {
   "ad": "Seferberlik ve Savaş Hâli Yönetmeliği",
@@ -932,7 +938,7 @@
  "sporda_siddet": {
   "ad": "Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanun",
   "hash": "0915327d0ffa63669c309ab58cfdf4305732e494b2ca7695fc749f73c2139a68",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6222&MevzuatTur=1&MevzuatTertip=5",
@@ -941,7 +947,8 @@
  "sporda_siddet_yonetmelik": {
   "ad": "Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanunun Uygulanmasına İlişkin Yönetmelik",
   "hash": "3d344f75abcc5d1d20f2fef0769e045e526b0195db1be8bb08b9f20bd34792b2",
-  "kaynak": "bedesten",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found",
+  "kaynak": "mevzuat.gov.tr",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20124018&MevzuatTur=3&MevzuatTertip=5",
@@ -995,7 +1002,7 @@
  "teror_zarar_yon": {
   "ad": "Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik",
   "hash": null,
-  "hata": "bedesten: metin bulunamadı; kanun metni bulunamadı",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; kanun metni bulunamadı",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20047955&MevzuatTur=3&MevzuatTertip=5",
@@ -1031,7 +1038,7 @@
  "toplanti_gosteri": {
   "ad": "Toplantı ve Gösteri Yürüyüşleri Kanunu",
   "hash": "9ba4256509babf3de23a4adc465c806bb5d5cd49d73231039f1a587f5538773c",
-  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "bedesten: HTTPError: HTTP Error 404: Not Found; URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2911&MevzuatTur=1&MevzuatTertip=5",
@@ -1067,7 +1074,7 @@
  "ttk": {
   "ad": "Türk Ticaret Kanunu",
   "hash": "4a03cf5d6cb58cfd3cc99462d725c6b1d90dae58f505d6588abc990795839ef6",
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-18",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5",
