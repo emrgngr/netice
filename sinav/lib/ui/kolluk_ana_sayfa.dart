@@ -13,6 +13,7 @@ import '../core/kolluk_vaka.dart' show kollukVakalari;
 import '../core/models.dart';
 import '../l10n/l10n.dart';
 import 'app_menu.dart';
+import 'hap_calisma_screen.dart';
 import 'hap_screen.dart';
 import 'kolluk_araclar.dart';
 import 'kolluk_basucu_screen.dart';
@@ -129,6 +130,8 @@ class KollukAnaSayfa extends StatelessWidget {
             onTap: () => _push(context, const KollukSahaKartlariScreen()),
           ),
         ]),
+        SectionTitle(tr('Hap kart çalışması')),
+        const HapCalismaKarti(),
         SectionTitle(tr('Bugünün saha uyarısı')),
         HataKarti(hata: hata),
         if (madde != null) ...[

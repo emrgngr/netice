@@ -24,6 +24,7 @@ import '../core/pro.dart';
 import '../core/pro_deger.dart';
 import '../core/search.dart';
 import '../l10n/l10n.dart';
+import 'hap_calisma_screen.dart';
 import 'hap_screen.dart';
 import 'kolluk_basucu_screen.dart';
 import 'kolluk_duyuru_screen.dart';
@@ -518,6 +519,8 @@ class _Hap extends StatelessWidget {
     final ozet = [for (final h in tum) if (!h.madde) h];
     final madde = [for (final h in tum) if (h.madde) h];
     return PageBody(max: 980, children: [
+      const HapCalismaKarti(),
+      const SizedBox(height: 14),
       TileGrid(children: [
         FeatureTile(
           icon: Icons.local_fire_department_outlined,

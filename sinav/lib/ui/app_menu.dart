@@ -39,6 +39,7 @@ import 'exam_editor.dart';
 import 'exam_picker.dart';
 import 'focus_screen.dart';
 import 'guide_screens.dart';
+import 'hap_calisma_screen.dart';
 import 'hap_screen.dart';
 import 'help_screen.dart';
 import 'library_screen.dart';
@@ -173,6 +174,8 @@ List<MenuGroup> appMenu(BuildContext context) {
     ]),
     MenuGroup(Icons.menu_book_rounded, tr('Çalış'), [
       MenuEntry(Icons.bolt_rounded, tr('Günlük 5 dakika'), tr('3 soru, 3 hap bilgi, 1 tekrar'), _to(const DailyPackScreen()), keywords: 'günlük paket seri'),
+      MenuEntry(Icons.style_outlined, tr('Hap kart çalışması'), tr('Kaydırarak çalış: her gün yeni kartlar, aralıklı tekrar, Keşfet akışı'),
+          _to(const HapCalismaScreen()), keywords: 'hap kart flashcard tekrar ezber günlük keşfet'),
       MenuEntry(Icons.medication_outlined, tr('Hap bilgi'), tr('Dokun, çevir: "Biliyorum" ya da "Tekrar et"'),
           (c) => _push(c, HapScreen(title: tr('Hap bilgi'), haps: Content.hapsOf(examId))), keywords: 'kart flashcard'),
       MenuEntry(Icons.headphones_rounded, tr('Kütüphane ve podcast'), tr('Notların, özetlerin ve dinlediğin konular'), _to(const LibraryScreen()),
@@ -283,6 +286,8 @@ List<MenuGroup> _kollukMenu(BuildContext context) {
           keywords: 'süre gün saat sayı'),
       MenuEntry(Icons.rule_rounded, tr('Sık yapılan hatalar ve doğru bilinen yanlışlar'), tr('Sahada ve masada en çok yapılan hatalar, doğrusu ve dayanağı'),
           sekme(KollukSekme.hatalar), keywords: 'hata yanlış saha masa fezleke tutanak'),
+      MenuEntry(Icons.style_outlined, tr('Hap kart çalışması'), tr('Kaydırarak çalış: her gün yeni kartlar, aralıklı tekrar, Keşfet akışı'),
+          _to(const HapCalismaScreen()), keywords: 'hap kart flashcard tekrar ezber günlük keşfet madde'),
       MenuEntry(Icons.medication_outlined, tr('Hap bilgiler'), tr('Madde kartları, sık çıkanlar'), sekme(KollukSekme.hap), keywords: 'hap kart madde'),
       MenuEntry(Icons.account_tree_outlined, tr('Kolluk teşkilatları'), tr('Genel, yardımcı ve özel kolluk; görev alanı, yetkiler'), sekme(KollukSekme.teskilat),
           keywords: 'teşkilat emniyet jandarma sahil güvenlik bekçi gümrük infaz'),
