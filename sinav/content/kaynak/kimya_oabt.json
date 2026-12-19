@@ -4452,6 +4452,1410 @@
      "k": "Kimya eğitimi: katı yapısı ve koordinasyon kimyası kavram yanılgıları; uzamsal düşünme ve model kullanımı (Taber, 2002; Johnstone, 1991)"
     }
    ]
+  },
+  {
+   "id": "okim_organik_yapi",
+   "title": "Organik Bileşikler, Adlandırma ve İzomeri",
+   "minutes": 14,
+   "kaynak": "Lisans organik kimya ders kitapları: McMurry, Organik Kimya (yapı ve bağ, alkanlar, sikloalkanlar, stereokimya, alkenler, aromatiklik bölümleri); Solomons ve Fryhle, Organik Kimya (asitlik-bazlık, stereokimya); IUPAC 2013 organik adlandırma önerileri; ÖSYM ÖABT Kimya alan bilgisi ve alan eğitimi kapsamı",
+   "summary": [
+    [
+     "Fonksiyonel gruplar ve öncelik",
+     "Organik bileşiklerin tepkimesini fonksiyonel grup belirler. Adlandırmada son eki veren grup öncelik sırasıyla seçilir: karboksilik asit > anhidrit > ester > asit halojenür > amit > nitril > aldehit > keton > alkol > amin. Daha düşük öncelikli gruplar ön ek alır (hidroksi-, okso-, amino-). Alken ve alkin son ekleri (-en, -in) ana zincirin parçası olarak her durumda adda kalır."
+    ],
+    [
+     "IUPAC adlandırma basamakları",
+     "Ana zincir en çok fonksiyonel grup ve en uzun zincir ölçütüyle seçilir; numaralama ana fonksiyonel gruba, sonra çoklu bağlara, sonra sübstitüentlere en küçük numarayı verecek biçimde yapılır. Sübstitüentler alfabetik sırayla yazılır; di-, tri- gibi çokluk önekleri alfabeye katılmaz. Eşitlikte alfabede önce gelen gruba küçük numara verilir."
+    ],
+    [
+     "Halkalı ve köprülü sistemler",
+     "Sikloalkanlarda halka ana zincir sayılır (halka zincirden kısa değilse). Biskiklik bileşikler bisiklo[a.b.c]alkan biçiminde, köprübaşları arasındaki karbon sayıları büyükten küçüğe yazılarak adlandırılır: norbornan bisiklo[2.2.1]heptan, dekalin bisiklo[4.4.0]dekandır. Doymamışlık derecesi (C sayısı·2 + 2 + N − H − X)/2 ile halka + π bağ toplamını verir."
+    ],
+    [
+     "Yapı izomerliği",
+     "Aynı molekül formüllü, atomları farklı sırayla bağlanmış bileşikler yapı (konstitüsyon) izomeridir: zincir, konum, fonksiyonel grup izomerliği ve tautomerlik. C₆H₁₄'ün 5, C₇H₁₆'nın 9 yapı izomeri vardır. Keto-enol tautomerleri dengede bulunan gerçek yapı izomerleridir; rezonans yapılarıyla karıştırılmamalıdır."
+    ],
+    [
+     "Konformasyon analizi",
+     "Tekli bağ etrafındaki dönmeyle oluşan düzenlenmelere konformasyon denir. Etanda çakışık düzenin enerjisi çapraşıktan yaklaşık 12 kJ/mol yüksektir (burulma gerilimi). Bütanda anti en kararlı, gauche yaklaşık 3,8 kJ/mol daha yüksek, metil-metil çakışık en kararsızdır. Siklohekzan gerilimsiz sandalye biçimini tercih eder; büyük gruplar 1,3-diaksiyal etkileşimden kaçmak için ekvatoryal konuma geçer."
+    ],
+    [
+     "Halka gerilimi",
+     "Baeyer açı gerilimi, burulma gerilimi ve sterik gerilim halka kararlılığını belirler. Siklopropan en gergin halkadır (yaklaşık 115 kJ/mol); C–C–C açısı 60° olduğundan muz bağları oluşur. Siklobütan ve siklopentan büzülerek burulma gerilimini azaltır; siklohekzan sandalye konformasyonunda neredeyse gerilimsizdir."
+    ],
+    [
+     "Kiralite ve CIP kuralları",
+     "Ayna görüntüsüyle çakışmayan molekül kiraldir; dört farklı grup taşıyan sp³ karbon en yaygın stereomerkezdir. CIP önceliği doğrudan bağlı atomun atom numarasıyla belirlenir; eşitlikte bir sonraki atom kümeleri karşılaştırılır, çoklu bağlar ikilenmiş atom olarak sayılır. En düşük öncelikli grup gözlemciden uzakta iken 1→2→3 saat yönündeyse R, tersi ise S'dir."
+    ],
+    [
+     "Stereoizomer ilişkileri",
+     "n stereomerkezli bir yapı en çok 2ⁿ stereoizomer verir. Tüm stereomerkezleri ters olan çift enantiyomer, en az biri aynı en az biri farklı olan çift diastereomerdir. İç simetri düzlemi taşıyan mezo bileşikler stereomerkez içerdikleri hâlde akiraldir; 2,3-dibromobütanın 3, tartarik asidin 3 stereoizomeri vardır. Allenler ve bazı bifeniller stereomerkezsiz kiraldir (eksenel kiralite)."
+    ],
+    [
+     "Optik aktivite",
+     "Enantiyomerler düzlem polarize ışığı eşit büyüklükte, zıt yönde çevirir; spesifik çevirme [α] = α/(l·c) ile hesaplanır (l dm, c g/mL). Rasemik karışım optikçe inaktiftir. Enantiyomerik fazlalık ee = gözlenen [α]/saf [α]·100; çoğunluk enantiyomerinin yüzdesi (100 + ee)/2 ile bulunur. R/S gösterimi çevirme yönünü (+/−) öngörmez."
+    ],
+    [
+     "E/Z ve asitlik-yapı ilişkisi",
+     "Çift bağın her karbonundaki iki grup CIP ile sıralanır; yüksek öncelikliler aynı taraftaysa Z, zıt taraftaysa E'dir. Cis/trans ile E/Z her zaman örtüşmez. Asitliği konjuge bazın kararlılığı belirler: elektronegatif atom, büyüklük, rezonans, indüktif etki ve hibritleşme (sp > sp² > sp³). Hückel kuralına göre düzlemsel, tam konjuge halkalı ve 4n + 2 π elektronlu sistemler aromatiktir."
+    ]
+   ],
+   "mustKnow": [
+    "Son ek önceliği: karboksilik asit > ester > amit > nitril > aldehit > keton > alkol > amin; alken/alkin -en/-in olarak her zaman adda kalır.",
+    "Sübstitüentler alfabetik yazılır; di-, tri-, sek-, ters- alfabeye katılmaz, izo- katılır.",
+    "Doymamışlık derecesi = (2C + 2 + N − H − X)/2; O ve S hesaba girmez.",
+    "Bisiklo adında köprü karbon sayıları büyükten küçüğe yazılır: norbornan bisiklo[2.2.1]heptan.",
+    "Bütanda kararlılık: anti > gauche > H/CH₃ çakışık > CH₃/CH₃ çakışık; gauche farkı ≈ 3,8 kJ/mol.",
+    "Her iki grubun ekvatoryal olabildiği dimetilsiklohekzanlar: trans-1,2, cis-1,3, trans-1,4.",
+    "CIP: atom numarası büyük olan önceliklidir; çoklu bağ ikilenmiş atom sayılır; en düşük öncelikli grup öndeyse okunan yön tersine çevrilir.",
+    "Fischer projeksiyonunda iki grubun yer değiştirmesi ve 90° döndürme konfigürasyonu tersine çevirir; 180° döndürme korur.",
+    "n stereomerkez → en çok 2ⁿ stereoizomer; mezo form varsa sayı azalır (2,3-dibromobütan: 3).",
+    "ee = gözlenen [α]/saf [α]·100; çoğunluk enantiyomeri % = (100 + ee)/2.",
+    "Z/E: öncelikli gruplar aynı tarafta Z; cis-trans ile karıştırma.",
+    "Hückel: düzlemsel, döngüsel, tam konjuge ve 4n + 2 π elektron → aromatik; 4n π düzlemsel → antiaromatik."
+   ],
+   "haps": [
+    {
+     "f": "Hangi dimetilsiklohekzanlar mezodur?",
+     "b": "cis-1,2 ve cis-1,3 dimetilsiklohekzan mezodur (akiral). trans-1,2 kiraldir; 1,4 izomerlerinin ikisi de stereomerkez taşımaz, akiraldir.",
+     "hot": true
+    },
+    {
+     "f": "R/S belirlemede en düşük öncelikli grup öne bakıyorsa ne yapılır?",
+     "b": "1→2→3 yönü okunur ve sonuç tersine çevrilir: saat yönü görünüyorsa S, saat yönünün tersi görünüyorsa R.",
+     "hot": true
+    },
+    {
+     "f": "Vinil mi izopropil mi CIP'te önceliklidir?",
+     "b": "−CH=CH₂ > −CH(CH₃)₂. İkilenmiş karbon nedeniyle vinilin ikinci karbonu (C,H,H), izopropilin metil karbonu (H,H,H) taşır."
+    },
+    {
+     "f": "Bisiklo[2.2.1]heptan hangi bileşiktir?",
+     "b": "Norbornan: 7 karbonlu, köprübaşları arasında 2, 2 ve 1 karbonlu köprüler bulunan doymuş biskiklik hidrokarbon."
+    },
+    {
+     "f": "Stereomerkezsiz kiral moleküle örnek?",
+     "b": "Her iki ucunda farklı iki grup bulunan allenler (penta-2,3-dien) ve orto konumları hacimli gruplar taşıyan bifeniller (eksenel kiralite)."
+    },
+    {
+     "f": "L-sistein neden R konfigürasyonludur?",
+     "b": "Yan zincirdeki −CH₂SH grubunda kükürt bulunduğundan bu grup −COOH'tan önceliklidir; geometri diğer L-amino asitlerle aynı, yalnız CIP etiketi farklıdır."
+    },
+    {
+     "f": "Aromatik mi? Siklopentadienil anyonu, tropilyum katyonu, siklooktatetraen",
+     "b": "C₅H₅⁻ (6π) ve C₇H₇⁺ (6π) aromatiktir. Siklooktatetraen (8π) düzlemsel değildir, küvet biçimlidir ve aromatik olmayandır."
+    },
+    {
+     "f": "Üç farklı grup taşıyan tersiyer aminler neden enantiyomerlerine ayrılamaz?",
+     "b": "Azot hızlı piramidal ters dönme (inversiyon) yapar; enantiyomerler oda sıcaklığında birbirine dönüşür. Dört farklı gruplu kuaterner amonyum tuzları ise ayrılabilir."
+    }
+   ],
+   "questions": [
+    {
+     "q": "CH₃−CH₂−CH(CH₃)−CH(CH₂CH₃)−CH₂−CH₂−CH₃ bileşiğinin IUPAC adı aşağıdakilerden hangisidir?",
+     "o": [
+      "4-etil-3-metilheptan",
+      "3-metil-4-etilheptan",
+      "4-etil-5-metilheptan",
+      "3-metil-4-propilhekzan",
+      "2-etil-3-propilpentan"
+     ],
+     "a": 0,
+     "e": "En uzun zincir 7 karbonludur (heptan). Uçlardan numaralamada sübstitüent konumları {3,4} ve {4,5} olur; ilk farkta küçük olan 3 seçilir. Gruplar alfabetik sırayla yazıldığından etil, metilden önce gelir: 4-etil-3-metilheptan. 3-metil-4-etilheptan konumları doğru verse de alfabe kuralını çiğner; hekzan ve pentan temelli adlar en uzun zinciri seçmemenin sonucudur.",
+     "l": 1,
+     "k": "IUPAC organik adlandırma kuralları (McMurry, Organik Kimya, alkanlar ve fonksiyonel gruplar bölümleri)"
+    },
+    {
+     "q": "HO−CH₂−CH₂−CO−CH₃ bileşiğinin IUPAC adı aşağıdakilerden hangisidir?",
+     "o": [
+      "3-oksobütan-1-ol",
+      "4-hidroksibütan-2-on",
+      "1-hidroksibütan-3-on",
+      "4-oksobütan-2-ol",
+      "3-ketobütan-1-ol"
+     ],
+     "a": 1,
+     "e": "Keton, alkolden daha yüksek öncelikli olduğu için son eki belirler (-on); hidroksil grubu ön ek olarak hidroksi- adını alır. Numaralama karbonil karbonuna en küçük numarayı verecek uçtan başlar: karbonil 2. karbonda, OH 4. karbonda kalır. Oksobütanol adları önceliği tersine çevirir; 1-hidroksibütan-3-on ise karbonile büyük numara verdiği için yanlıştır. Keto- ön eki IUPAC'ta kullanılmaz.",
+     "l": 1,
+     "k": "IUPAC organik adlandırma kuralları (McMurry, Organik Kimya, alkanlar ve fonksiyonel gruplar bölümleri)"
+    },
+    {
+     "q": "Aşağıdaki fonksiyonel gruplardan hangisi, aynı molekülde diğerleriyle birlikte bulunduğunda IUPAC adlandırmasında son eki belirler?",
+     "o": [
+      "Ester",
+      "Amit",
+      "Nitril",
+      "Aldehit",
+      "Keton"
+     ],
+     "a": 0,
+     "e": "IUPAC öncelik sırasında karboksilik asitten sonra anhidrit ve ester gelir; ardından asit halojenür, amit, nitril, aldehit, keton, alkol ve amin sıralanır. Bu nedenle verilen gruplar arasında son eki ester belirler, diğerleri karbamoil-, siyano-, formil- ve okso- gibi ön eklerle anılır. Öğrenciler sık sık amidi esterden üstün sanar; oysa asit türevleri arasında oksijenli olanlar öne geçer.",
+     "l": 3,
+     "k": "IUPAC organik adlandırma kuralları (McMurry, Organik Kimya, alkanlar ve fonksiyonel gruplar bölümleri)"
+    },
+    {
+     "q": "Tütün bitkisinde bulunan nikotinin molekül formülü C₁₀H₁₄N₂'dir. Nikotinin doymamışlık derecesi (halka + π bağı sayısı) kaçtır?",
+     "o": [
+      "3",
+      "5",
+      "4",
+      "6",
+      "7"
+     ],
+     "a": 1,
+     "e": "Doymamışlık derecesi = (2C + 2 + N − H − X)/2 bağıntısıyla hesaplanır: (2·10 + 2 + 2 − 14)/2 = 10/2 = 5 (cevap 5). Bu değer nikotinin yapısıyla uyumludur: piridin halkası 1 halka + 3 π bağı, pirolidin halkası 1 halka katkı verir. Azotları hesaba katmayan öğrenci (22 − 14)/2 = 4 bulur; azot sayısını çıkaran ise daha küçük değere ulaşır.",
+     "l": 1,
+     "k": "Doymamışlık derecesi (indeks of hydrogen deficiency), McMurry, Organik Kimya, alkenler bölümü"
+    },
+    {
+     "q": "C₅H₈ molekül formülüne uyan bileşikler aşağıdakilerden hangileri olabilir?\nI. Siklopenten\nII. Pent-1-in\nIII. Metilsiklobütan",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "C₅H₈ için doymamışlık derecesi (2·5 + 2 − 8)/2 = 2'dir. Siklopenten bir halka ve bir çift bağ, pent-1-in ise bir üçlü bağ (iki π bağı) içerdiğinden ikisi de 2 doymamışlık taşır ve C₅H₈ formülündedir. Metilsiklobütan yalnız bir halka içerir; formülü C₅H₁₀'dur. Halkayı doymamışlık saymayan öğrenciler siklopenteni dışarıda bırakma eğilimindedir.",
+     "l": 2,
+     "k": "Doymamışlık derecesi ve yapı izomerliği (McMurry, Organik Kimya)"
+    },
+    {
+     "q": "İki köprübaşı karbonu arasında sırasıyla iki, iki ve bir karbonlu köprüler bulunan, toplam 7 karbonlu doymuş biskiklik hidrokarbonun (norbornan) IUPAC adı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bisiklo[1.2.2]heptan",
+      "Bisiklo[2.2.1]pentan",
+      "Bisiklo[3.2.1]oktan",
+      "Bisiklo[2.2.1]heptan",
+      "Spiro[2.4]heptan"
+     ],
+     "a": 3,
+     "e": "Biskiklik adlandırmada toplam karbon sayısı alkan adını verir (7 → heptan); köprübaşları dışındaki köprü karbonları köşeli parantezde büyükten küçüğe yazılır: [2.2.1]. Sayıları küçükten büyüğe yazmak kural dışıdır. Pentan adı yalnız köprü karbonlarını sayıp köprübaşlarını unutmaktan doğar; spiro adı tek ortak atomlu halkalar içindir, oysa burada iki ortak köprübaşı vardır.",
+     "l": 1,
+     "k": "IUPAC organik adlandırma kuralları (McMurry, Organik Kimya, alkanlar ve fonksiyonel gruplar bölümleri)"
+    },
+    {
+     "q": "C₇H₁₆ molekül formülüne sahip kaç farklı yapı izomeri (alkan) vardır?",
+     "o": [
+      "9",
+      "5",
+      "7",
+      "11",
+      "18"
+     ],
+     "a": 0,
+     "e": "Heptan izomerleri: heptan, 2-metilhekzan, 3-metilhekzan, 2,2-, 2,3-, 2,4- ve 3,3-dimetilpentan, 3-etilpentan ve 2,2,3-trimetilbütan; toplam 9 yapı izomeri vardır (cevap 9). 5 değeri C₆H₁₄ içindir. 3-metilhekzan ve 2,3-dimetilpentan kiral olduğundan stereoizomerler de sayılırsa sayı 11'e çıkar; soru yalnız yapı izomerini sorduğu için bu değer çeldiricidir.",
+     "l": 2,
+     "k": "Alkanlarda yapı izomerliği (McMurry, Organik Kimya, alkanlar bölümü)"
+    },
+    {
+     "q": "Bütanın C2–C3 bağı etrafında dönmesiyle oluşan konformasyonlardan hangisi en yüksek enerjiye sahiptir?",
+     "o": [
+      "Anti konformasyon (dihedral açı 180°)",
+      "Gauche konformasyon (dihedral açı 60°)",
+      "Metil ile hidrojenin çakıştığı konformasyon (120°)",
+      "İki metil grubunun çakıştığı (dihedral açı 0°) konformasyon",
+      "Tüm konformasyonlar eşit enerjilidir"
+     ],
+     "a": 3,
+     "e": "Bütanın en kararsız konformasyonunda iki metil grubu çakışıktır; hem burulma hem de sterik gerilim en büyüktür (anti düzene göre yaklaşık 19 kJ/mol yüksek). Anti düzen en kararlıdır; gauche yaklaşık 3,8 kJ/mol, CH₃/H çakışık düzen yaklaşık 16 kJ/mol daha yüksektir. Dönme engeli oda sıcaklığında hızla aşıldığı için konformerler ayrılamaz, ancak enerjileri eşit değildir.",
+     "l": 1,
+     "k": "Alkan ve sikloalkan konformasyonları (McMurry, Organik Kimya, sikloalkanların stereokimyası bölümü)"
+    },
+    {
+     "q": "Oda sıcaklığında metilsiklohekzan moleküllerinin büyük çoğunluğunun metil grubunu ekvatoryal konumda taşıyan sandalye konformasyonunda bulunmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Ekvatoryal konumda karbonun hibritleşmesinin sp²'ye dönüşmesi",
+      "Aksiyal metil grubunun C3 ve C5'teki aksiyal hidrojenlerle 1,3-diaksiyal sterik etkileşime girmesi",
+      "Aksiyal konformerde halka açı geriliminin artması",
+      "Ekvatoryal metilin halkayla rezonansa girmesi",
+      "Aksiyal konformerin halka dönmesiyle oluşamaması"
+     ],
+     "a": 1,
+     "e": "Aksiyal metil grubu aynı yüzdeki C3 ve C5 aksiyal hidrojenleriyle iki 1,3-diaksiyal etkileşim yapar; her biri gauche-bütan etkileşimine benzer ve toplam yaklaşık 7,6 kJ/mol kararsızlık getirir. Bu nedenle 25 °C'de yaklaşık %95 ekvatoryal konformer bulunur. Halka açıları iki konformerde aynıdır; halka dönmesi iki konformeri hızla birbirine çevirir ve hibritleşme değişmez.",
+     "l": 2,
+     "k": "Alkan ve sikloalkan konformasyonları (McMurry, Organik Kimya, sikloalkanların stereokimyası bölümü)"
+    },
+    {
+     "q": "Aşağıdaki dimetilsiklohekzan izomerlerinden hangilerinin en kararlı sandalye konformasyonunda her iki metil grubu da ekvatoryal konumdadır?\nI. trans-1,2-dimetilsiklohekzan\nII. cis-1,3-dimetilsiklohekzan\nIII. trans-1,4-dimetilsiklohekzan",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Sandalyede komşu karbonlarda (1,2) ve 1,4 konumlarında trans düzen, 1,3 konumunda ise cis düzen 'ekvatoryal-ekvatoryal' veya 'aksiyal-aksiyal' kombinasyonu verir; halka dönmesiyle e,e konformeri seçilir. Bu yüzden üç izomerin de en kararlı konformerinde iki metil de ekvatoryaldir. cis-1,2, trans-1,3 ve cis-1,4 izomerleri ise her konformerde bir aksiyal, bir ekvatoryal grup taşır.",
+     "l": 3,
+     "k": "Alkan ve sikloalkan konformasyonları (McMurry, Organik Kimya, sikloalkanların stereokimyası bölümü)"
+    },
+    {
+     "q": "Siklopropanın yüksek halka gerilimine aşağıdakilerden hangileri katkıda bulunur?\nI. C–C–C bağ açısının 109,5°'ten 60°'ye sıkışmasından doğan açı gerilimi\nII. Komşu karbonlardaki C–H bağlarının çakışık düzende bulunmasından doğan burulma gerilimi\nIII. Aksiyal sübstitüentler arasındaki 1,3-diaksiyal etkileşim",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Siklopropan düzlemsel ve rijittir: bağ açısı 60°'ye sıkıştığı için orbitaller tam örtüşemez, bükük (muz) bağlar oluşur ve büyük açı gerilimi doğar. Düzlemsel yapıda tüm komşu C–H bağları çakışık olduğundan burulma gerilimi de vardır. 1,3-diaksiyal etkileşim yalnız siklohekzan sandalye konformasyonuna özgüdür; siklopropanda aksiyal-ekvatoryal ayrımı yoktur.",
+     "l": 2,
+     "k": "Alkan ve sikloalkan konformasyonları (McMurry, Organik Kimya, sikloalkanların stereokimyası bölümü)"
+    },
+    {
+     "q": "Aşağıdaki grupların Cahn-Ingold-Prelog (CIP) öncelik sırası (büyükten küçüğe) hangisinde doğru verilmiştir?\n−CH(CH₃)₂, −CH=CH₂, −C≡CH, −C(CH₃)₃",
+     "o": [
+      "−C≡CH > −C(CH₃)₃ > −CH=CH₂ > −CH(CH₃)₂",
+      "−C(CH₃)₃ > −C≡CH > −CH(CH₃)₂ > −CH=CH₂",
+      "−C(CH₃)₃ > −CH(CH₃)₂ > −C≡CH > −CH=CH₂",
+      "−C≡CH > −CH=CH₂ > −C(CH₃)₃ > −CH(CH₃)₂",
+      "−CH=CH₂ > −C≡CH > −CH(CH₃)₂ > −C(CH₃)₃"
+     ],
+     "a": 0,
+     "e": "Birinci atomlar hepsinde karbondur; bağlı atom kümeleri karşılaştırılır. Etinil (ikilenmiş atomlarla C,C,C) ve ters-bütil (C,C,C) eşittir; sonraki küre etinilde (C,C,H), ters-bütilde (H,H,H) olduğundan etinil önce gelir. Vinil ve izopropil (C,C,H) eşittir; vinilin ikinci karbonu (C,H,H), metil ise (H,H,H) taşıdığından vinil önceliklidir. Çoklu bağı ikilenmiş atom saymamak en sık hatadır.",
+     "l": 3,
+     "k": "Stereokimya: CIP kuralları, R/S ve E/Z (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "Proteinlerdeki L-amino asitlerin çoğu S konfigürasyonundadır. Aşağıdaki L-amino asitlerden hangisi R konfigürasyonuna sahiptir?",
+     "o": [
+      "L-alanin",
+      "L-serin",
+      "L-valin",
+      "L-fenilalanin",
+      "L-sistein"
+     ],
+     "a": 4,
+     "e": "Tüm L-amino asitlerde α-karbonun uzaydaki düzeni aynıdır; değişen yalnız CIP etiketidir. Sisteinin yan zincirindeki −CH₂SH grubunda karbona kükürt bağlıdır ve S (Z = 16) oksijenden büyük olduğundan bu grup −COOH'tan önceliklidir; sıralama değişince L-sistein R olur. Serinde −CH₂OH (O,H,H) karboksilden (O,O,O) düşük öncelikli kaldığından L-serin S'dir. Alanin, valin ve fenilalanin de S'dir.",
+     "l": 3,
+     "k": "Stereokimya: CIP kuralları, R/S ve E/Z (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "Bir stereomerkezde gruplar 1 > 2 > 3 > 4 öncelik sırasındadır. En düşük öncelikli grup (4) gözlemciye doğru (kama ile öne) yönelmişken 1 → 2 → 3 yönü saat yönünde görünüyor. Bu stereomerkezin konfigürasyonu nedir?",
+     "o": [
+      "R, çünkü dönme yönü saat yönündedir",
+      "S, çünkü en düşük öncelikli grup öndeyken okunan yön tersine çevrilir",
+      "R, çünkü en düşük öncelikli grubun konumu sonucu etkilemez",
+      "S, çünkü dönme yönü saat yönündedir",
+      "Belirlenemez; çevirme yönünün (+/−) bilinmesi gerekir"
+     ],
+     "a": 1,
+     "e": "CIP kuralında yön, en düşük öncelikli grup gözlemciden uzakta tutularak okunur. Grup öndeyse görülen dönme gerçeğin tersidir: saat yönü görünüyorsa konfigürasyon S'dir. 'Saat yönü her zaman R' ezberi bu durumda yanlış sonuç verir. R/S, polarimetrede ölçülen (+)/(−) çevirme yönüyle ilişkili değildir; biri yapısal adlandırma, öteki deneysel özelliktir.",
+     "l": 2,
+     "k": "Stereokimya: CIP kuralları, R/S ve E/Z (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "Fischer projeksiyonlarıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Stereomerkeze bağlı herhangi iki grubun yer değiştirmesi konfigürasyonu tersine çevirir.\nII. Projeksiyon kâğıt düzleminde 90° döndürüldüğünde konfigürasyon değişmez.\nIII. Projeksiyon kâğıt düzleminde 180° döndürüldüğünde konfigürasyon korunur.",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Fischer projeksiyonunda yatay bağlar gözlemciye, dikey bağlar arkaya yönelir. Tek bir yer değiştirme enantiyomeri verir, iki yer değiştirme özgün yapıya döndürür. 180° döndürme yatay ve dikey bağların yönelimini korur, bu yüzden konfigürasyon aynı kalır. 90° döndürme ise yatay bağları dikeye çevirir; bu, yönelimleri tersine çevirdiğinden enantiyomeri çizmek demektir; II yanlıştır.",
+     "l": 2,
+     "k": "Stereokimya: CIP kuralları, R/S ve E/Z (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "CH₃−CHBr−CHBr−CH₃ (2,3-dibromobütan) için toplam kaç stereoizomer vardır?",
+     "o": [
+      "2",
+      "4",
+      "6",
+      "3",
+      "8"
+     ],
+     "a": 3,
+     "e": "Molekülde iki stereomerkez bulunduğundan 2² = 4 kombinasyon yazılabilir: (2R,3R), (2S,3S), (2R,3S) ve (2S,3R). Ancak iki stereomerkez aynı gruplarla çevrili olduğundan (2R,3S) ile (2S,3R) iç simetri düzlemine sahip tek bir mezo bileşiktir. Böylece bir enantiyomer çifti ve bir mezo form, toplam 3 stereoizomer vardır (cevap 3). 4, mezo formu gözden kaçırmanın sonucudur.",
+     "l": 2,
+     "k": "Stereokimya: CIP kuralları, R/S ve E/Z (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "meso-Tartarik asit (2,3-dihidroksibütandioik asit) ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. İki stereomerkez içerir.\nII. Optikçe inaktiftir.\nIII. (2R,3R)-tartarik asidin diastereomeridir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Mezo-tartarik asit (2R,3S) konfigürasyonundadır: iki stereomerkezi vardır ama molekülü ikiye bölen iç ayna düzlemi nedeniyle ayna görüntüsüyle çakışır, akiraldir ve düzlem polarize ışığı çevirmez. (2R,3R) izomeriyle bir merkezi aynı, diğeri farklı olduğundan ilişkileri diastereomerliktir; enantiyomer değildirler ve erime noktası gibi fiziksel özellikleri farklıdır. Üç öncül de doğrudur.",
+     "l": 2,
+     "k": "Stereokimya: CIP kuralları, R/S ve E/Z (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "Saf bir enantiyomerin spesifik çevirmesi +12,0°'dir. Aynı bileşiğin bir karışımının spesifik çevirmesi +9,0° ölçülüyor. Karışımda (+) enantiyomerin yüzdesi kaçtır?",
+     "o": [
+      "25",
+      "62,5",
+      "75",
+      "90",
+      "87,5"
+     ],
+     "a": 4,
+     "e": "Enantiyomerik fazlalık ee = (9,0/12,0)·100 = %75'tir. Bu, karışımın %75'inin saf (+) enantiyomer, kalan %25'inin rasemik (yarı yarıya) olduğu anlamına gelir. (+) enantiyomer yüzdesi = 75 + 25/2 = (100 + 75)/2 = 87,5 olur (cevap 87,5); (−) enantiyomer %12,5'tir. 75 değeri ee ile enantiyomer yüzdesini karıştırmaktan, 25 ise rasemik kısmı almaktan doğar.",
+     "l": 3,
+     "k": "Optik aktivite ve enantiyomerik fazlalık (McMurry, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "Bir sakkarozun sulu çözeltisinin derişimi 0,10 g/mL'dir. Bu çözelti 1,0 dm uzunluğundaki polarimetre tüpünde ölçüldüğünde gözlenen çevirme +6,65° bulunuyor. Sakkarozun spesifik çevirmesi kaç derecedir?",
+     "o": [
+      "+0,665",
+      "+66,5",
+      "+6,65",
+      "+33,3",
+      "+133"
+     ],
+     "a": 1,
+     "e": "Spesifik çevirme [α] = α/(l·c) bağıntısıyla hesaplanır; l desimetre, c g/mL birimindedir. [α] = 6,65/(1,0 · 0,10) = +66,5° bulunur (cevap +66,5). Derişime bölmeyi unutmak +6,65, çarpmak +0,665 sonucunu verir. +133 ise tüp uzunluğunu 0,5 dm almaktan doğar. Pozitif işaret çevirmenin sağa (dekstrorotatör) olduğunu gösterir ve R/S konfigürasyonundan çıkarılamaz.",
+     "l": 2,
+     "k": "Optik aktivite ve spesifik çevirme (McMurry, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "CH₃−CBr=CH−CH₃ bileşiğinin, iki metil grubunun çift bağın zıt taraflarında bulunduğu stereoizomerinin adı aşağıdakilerden hangisidir?",
+     "o": [
+      "(E)-2-bromobüt-2-en",
+      "trans-2-bromobüt-2-en olup E/Z ile adlandırılamaz",
+      "(Z)-3-bromobüt-2-en",
+      "(Z)-2-bromobüt-2-en",
+      "(E)-3-bromobüt-2-en"
+     ],
+     "a": 3,
+     "e": "C2'de Br > CH₃, C3'te CH₃ > H önceliklidir. İki metil zıt taraftaysa C2'deki Br, C3'teki metille aynı tarafa düşer; yüksek öncelikli gruplar aynı tarafta olduğundan izomer Z'dir. 'Metiller zıt tarafta, öyleyse E/trans' düşüncesi tipik yanılgıdır; E/Z sübstitüentlerin benzerliğine değil CIP önceliğine dayanır. Numaralama bromu taşıyan karbona küçük numara verecek uçtan yapılır, 3-bromo yanlıştır.",
+     "l": 3,
+     "k": "Stereokimya: CIP kuralları, R/S ve E/Z (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "Aşağıdaki bileşiklerden hangileri E/Z (geometrik) izomerliği gösterir?\nI. 2-metilbüt-2-en\nII. 1,2-dikloroeten\nIII. 3-metilpent-2-en",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Geometrik izomerlik için çift bağın her karbonu iki farklı grup taşımalıdır. 2-metilbüt-2-ende C2 iki metil grubu taşıdığı için izomerlik yoktur. 1,2-dikloroetende her karbonda Cl ve H vardır; Z ve E izomerleri bulunur. 3-metilpent-2-ende C2'de CH₃ ve H, C3'te CH₃ ve C₂H₅ bulunduğundan iki izomer vardır. Zincirde dal bulunmasını izomerliği engelleyen etken sanmak yaygın bir hatadır.",
+     "l": 1,
+     "k": "Stereokimya: CIP kuralları, R/S ve E/Z (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "İki farklı stereomerkezi bulunan bir bileşiğin aşağıdaki stereoizomer çiftlerinden hangileri birbirinin enantiyomeridir?\nI. (2R,3R) ve (2S,3S)\nII. (2R,3R) ve (2R,3S)\nIII. (2R,3S) ve (2S,3R)",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Enantiyomerlerde tüm stereomerkezlerin konfigürasyonu tersine dönmüştür: (2R,3R)/(2S,3S) ve (2R,3S)/(2S,3R) çiftleri bu koşulu sağlar. (2R,3R) ile (2R,3S) çiftinde yalnız bir merkez farklıdır; bu çift diastereomerdir ve farklı fiziksel özellikler gösterir. Stereomerkezler farklı gruplar taşıdığı için mezo form oluşmaz; mezo yalnız iki merkezin özdeş biçimde sübstitüe olduğu bileşiklerde görülür.",
+     "l": 2,
+     "k": "Stereokimya: CIP kuralları, R/S ve E/Z (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "Aşağıdaki bileşiklerden hangisi kiraldir?",
+     "o": [
+      "trans-1,2-dimetilsiklohekzan",
+      "cis-1,2-dimetilsiklohekzan",
+      "cis-1,3-dimetilsiklohekzan",
+      "(2R,3S)-bütan-2,3-diol",
+      "trans-1,4-dimetilsiklohekzan"
+     ],
+     "a": 0,
+     "e": "trans-1,2-dimetilsiklohekzanın (1R,2R) ve (1S,2S) enantiyomerleri vardır; iç simetri düzlemi yoktur, kiraldir. cis-1,2 ve cis-1,3 izomerleri iki stereomerkez taşısa da halkayı ikiye bölen ayna düzlemi nedeniyle mezodur. (2R,3S)-bütan-2,3-diol da mezo yapıdadır. 1,4-dimetilsiklohekzanlarda C1 ve C4 stereomerkez değildir; bu izomerler akiraldir. Stereomerkez sayısına bakarak kiralite kararı vermek yanıltıcıdır.",
+     "l": 3,
+     "k": "Stereokimya: CIP kuralları, R/S ve E/Z (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "Aşağıdaki bileşiklerden hangisi stereomerkez (asimetrik karbon) içermediği hâlde kiraldir?",
+     "o": [
+      "Penta-1,2-dien (CH₂=C=CH−CH₂−CH₃)",
+      "Penta-2,3-dien (CH₃−CH=C=CH−CH₃)",
+      "Propa-1,2-dien (CH₂=C=CH₂)",
+      "2-kloropropan",
+      "(E)-büt-2-en"
+     ],
+     "a": 1,
+     "e": "Allenlerde merkez karbon sp hibritleşmesindedir ve iki uç karbondaki sübstitüent düzlemleri birbirine diktir. Her iki uç iki farklı grup taşıdığında (penta-2,3-dienin her ucunda CH₃ ve H) molekül ayna görüntüsüyle çakışmaz; buna eksenel kiralite denir. Penta-1,2-dien ve propadienin bir ucunda iki H bulunur, simetri düzlemi oluşur. 2-kloropropan ve (E)-büt-2-en ayna düzlemi taşıdığından akiraldir.",
+     "l": 3,
+     "k": "Stereokimya: CIP kuralları, R/S ve E/Z (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "Azot içeren bileşiklerin stereokimyasıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Üç farklı grup taşıyan tersiyer aminlerin enantiyomerleri oda sıcaklığında genellikle ayrılamaz.\nII. Bunun nedeni azotun piramidal ters dönme (inversiyon) ile hızla diğer enantiyomere dönüşmesidir.\nIII. Dört farklı grup taşıyan kuaterner amonyum tuzları kararlı enantiyomerler hâlinde ayrılabilir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Tersiyer aminde azot, ortaklanmamış elektron çiftiyle birlikte sp³ benzeri piramidal yapıdadır ve düzlemsel bir geçiş hâli üzerinden şemsiyenin rüzgârda dönmesi gibi ters döner; engel yaklaşık 25 kJ/mol olduğundan dönüşüm oda sıcaklığında çok hızlıdır ve enantiyomerler ayrılamaz. Kuaterner amonyum iyonunda ortaklanmamış çift yoktur; dört farklı grup varsa ters dönme olmaz ve enantiyomerler ayrılabilir. Üç ifade de doğrudur.",
+     "l": 3,
+     "k": "Stereokimya: CIP kuralları, R/S ve E/Z (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "Amitlerde (R−CO−NH₂) azotun hibritleşmesi ve C–N bağı etrafındaki dönmenin kısıtlı olması ile ilgili aşağıdaki açıklamalardan hangisi doğrudur?",
+     "o": [
+      "Azot ortaklanmamış çiftini karbonille rezonansa verir; azot sp² hibritleşmesindedir ve C–N bağı kısmi çift bağ karakteri taşır",
+      "Azot sp³ hibritleşmesindedir; dönme kısıtı yalnız sterik engelden kaynaklanır",
+      "C–N bağı tam bir çift bağdır; amitler bu nedenle iki ayrı Lewis yapısıyla tanımlanır",
+      "Azot sp hibritleşmesindedir ve amitler doğrusal yapılıdır",
+      "Dönme kısıtı amit oksijeninin hidrojen bağı yapmasından kaynaklanır"
+     ],
+     "a": 0,
+     "e": "Amit azotunun ortaklanmamış çifti karbonil π sistemiyle örtüşür; rezonans melezinde C–N bağı kısmi çift bağ, azot düzlemsel ve sp² hibritleşmesindedir. Bu nedenle C–N dönme engeli yaklaşık 80 kJ/mol'dür ve peptit bağı düzlemseldir. Rezonans yapıları ayrı gerçek moleküller değildir; C–N tam çift bağ da sayılmaz. Hidrojen bağı ve sterik etki dönme engelinin kaynağı değildir; amitlerin bazlığının düşük olması da aynı rezonanstan gelir.",
+     "l": 2,
+     "k": "Organik asitlik-bazlık, indüktif etki ve rezonans (Solomons ve Fryhle, Organik Kimya, asitler ve bazlar bölümü)"
+    },
+    {
+     "q": "Aşağıdaki bileşiklerin asitlik kuvvetinin büyükten küçüğe sıralanışı hangisinde doğru verilmiştir?\nAsetik asit, fenol, etanol, p-nitrofenol",
+     "o": [
+      "Fenol > asetik asit > p-nitrofenol > etanol",
+      "p-Nitrofenol > asetik asit > fenol > etanol",
+      "Asetik asit > p-nitrofenol > fenol > etanol",
+      "Asetik asit > fenol > p-nitrofenol > etanol",
+      "Etanol > fenol > p-nitrofenol > asetik asit"
+     ],
+     "a": 2,
+     "e": "Asitlik konjuge bazın kararlılığıyla belirlenir. Asetat iyonunda eksi yük iki eşdeğer oksijene dağılır (pKa ≈ 4,8). Fenoksit yükü halkaya yayar (pKa ≈ 10); para konumundaki nitro grubu yükü kendi oksijenlerine de taşıyarak kararlılığı artırır (pKa ≈ 7,2). Etoksitte rezonans yoktur (pKa ≈ 16). Nitro grubunun fenolü asetik asitten kuvvetli yaptığını sanmak yanılgıdır; nitrofenol hâlâ karboksilik asitten zayıftır.",
+     "l": 3,
+     "k": "Organik asitlik-bazlık, indüktif etki ve rezonans (Solomons ve Fryhle, Organik Kimya, asitler ve bazlar bölümü)"
+    },
+    {
+     "q": "Aşağıdaki karboksilik asitlerden hangisi en kuvvetli asittir?",
+     "o": [
+      "Bütanoik asit",
+      "4-klorobütanoik asit",
+      "3-klorobütanoik asit",
+      "2-klorobütanoik asit",
+      "2-florobütanoik asit"
+     ],
+     "a": 4,
+     "e": "Elektron çeken halojenler indüktif etkiyle karboksilat anyonunu kararlı kılar ve asitliği artırır. İndüktif etki uzaklıkla hızla azaldığı için halojen karboksile en yakın (2) konumda olmalıdır. Flor klordan daha elektronegatif olduğundan 2-florobütanoik asit, 2-klorobütanoik asitten de kuvvetlidir. 3- ve 4-kloro türevlerinin asitliği bütanoik aside giderek yaklaşır; yalnız halojen sayısına bakıp konumu atlamak yaygın bir hatadır.",
+     "l": 2,
+     "k": "Organik asitlik-bazlık, indüktif etki ve rezonans (Solomons ve Fryhle, Organik Kimya, asitler ve bazlar bölümü)"
+    },
+    {
+     "q": "Aşağıdaki azotlu bileşiklerden hangisi en zayıf bazdır?",
+     "o": [
+      "Piridin",
+      "Anilin",
+      "Metilamin",
+      "Pirol",
+      "Piperidin"
+     ],
+     "a": 3,
+     "e": "Pirolde azotun ortaklanmamış çifti halkanın 6π aromatik sekstetinin parçasıdır; proton bağlarsa aromatiklik bozulur, bu yüzden pirol neredeyse hiç bazik değildir (konjuge asidinin pKa değeri yaklaşık 0'ın altında). Piridinde ortaklanmamış çift sp² orbitalinde ve aromatik sistemin dışındadır (pKaH ≈ 5,2). Anilinde çift halkaya kısmen dağılır (pKaH ≈ 4,6). Alkil aminler (metilamin, piperidin) pKaH ≈ 10,6–11 ile en kuvvetli bazlardır.",
+     "l": 3,
+     "k": "Organik asitlik-bazlık, indüktif etki ve rezonans (Solomons ve Fryhle, Organik Kimya, asitler ve bazlar bölümü)"
+    },
+    {
+     "q": "Aşağıdaki türlerden hangisi Hückel kuralına göre aromatiktir?",
+     "o": [
+      "Siklopentadienil katyonu (C₅H₅⁺)",
+      "Siklobütadien",
+      "Siklooktatetraen",
+      "Siklopentadienil anyonu (C₅H₅⁻)",
+      "Siklopentadien (C₅H₆)"
+     ],
+     "a": 3,
+     "e": "Siklopentadienil anyonunda beş karbonun tamamı sp²'dir; dört π elektronuna anyonik karbonun ortaklanmamış çifti eklenerek 6 π elektronu (4n + 2, n = 1) oluşur ve iyon düzlemsel, tam konjugedir. Katyonda ve siklobütadiende 4 π elektron bulunur; bu türler antiaromatiktir. Siklopentadienin sp³ CH₂ karbonu konjugasyonu keser. Siklooktatetraen 8 π elektronlu olsa da küvet biçimini alarak antiaromatiklikten kaçar ve aromatik olmayandır.",
+     "l": 3,
+     "k": "Aromatiklik ve Hückel kuralı (McMurry, Organik Kimya, benzen ve aromatiklik bölümü)"
+    },
+    {
+     "q": "Aromatiklik ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Tropilyum katyonu (C₇H₇⁺) aromatiktir.\nII. Furan, oksijenin bir ortaklanmamış çiftini π sistemine kattığı için aromatiktir.\nIII. Siklooktatetraen düzlemsel ve antiaromatiktir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Tropilyum katyonunda yedi sp² karbon ve 6 π elektronu bulunur; düzlemsel ve aromatiktir. Furanda oksijenin bir ortaklanmamış çifti p orbitalinde halkaya katılır, diğeri halka düzlemindeki sp² orbitalinde kalır; böylece 6 π elektronlu aromatik sistem oluşur. Siklooktatetraen düzlemsel olsaydı 8 π elektronla antiaromatik olurdu; bu yüzden küvet biçimine bükülür ve aromatik olmayan (nonaromatik) bir bileşik olarak davranır.",
+     "l": 3,
+     "k": "Aromatiklik ve Hückel kuralı (McMurry, Organik Kimya, benzen ve aromatiklik bölümü)"
+    },
+    {
+     "q": "Ağrı kesici olarak kullanılan asetilsalisilik asidin (aspirin) yapısında aşağıdaki fonksiyonel grup çiftlerinden hangisi bulunur?",
+     "o": [
+      "Karboksilik asit ve fenol",
+      "Ester ve keton",
+      "Karboksilik asit ve ester",
+      "Aldehit ve eter",
+      "Amit ve ester"
+     ],
+     "a": 2,
+     "e": "Aspirin, salisilik asidin fenolik OH grubunun asetik anhidritle asetillenmesiyle elde edilir; bu tepkimede fenol grubu asetil esterine dönüşür, benzen halkasına bağlı −COOH ise korunur. Bu yüzden aspirinde karboksilik asit ve ester grupları bulunur. Karboksilik asit ve fenol çifti başlangıç maddesi salisilik aside aittir. Asetil grubu bir oksijene bağlı olduğu için keton değil ester parçasıdır; yapıda azot olmadığından amit bulunmaz.",
+     "l": 1,
+     "k": "Fonksiyonel grupların tanınması (McMurry, Organik Kimya, fonksiyonel gruplar bölümü)"
+    },
+    {
+     "q": "CH₃−CH₂−COO−CH(CH₃)₂ bileşiğinin IUPAC adı aşağıdakilerden hangisidir?",
+     "o": [
+      "Propil propanoat",
+      "Propan-2-il bütanoat",
+      "Propanoil propan-2-olat",
+      "1-metilpropil etanoat",
+      "Propan-2-il propanoat"
+     ],
+     "a": 4,
+     "e": "Esterler alkil + karboksilat adı biçiminde adlandırılır: oksijene bağlı alkil grubu önce, karbonil karbonunu içeren asit kısmı -oat ekiyle sonra yazılır. Asit kısmı üç karbonludur (propanoat); oksijene ikinci karbonundan bağlı üç karbonlu grup propan-2-il (izopropil) grubudur. Propil propanoat düz zincirli izomerin adıdır. Bütanoat ve etanoat adları karbonil karbonunun asit kısmında sayılmamasından ya da iki kez sayılmasından doğar.",
+     "l": 1,
+     "k": "IUPAC organik adlandırma kuralları (McMurry, Organik Kimya, alkanlar ve fonksiyonel gruplar bölümleri)"
+    },
+    {
+     "q": "Bir benzen halkasında bromun ve nitro grubunun meta konumunda bulunduğu bileşiğin sistematik adı aşağıdakilerden hangisidir?",
+     "o": [
+      "1-bromo-2-nitrobenzen",
+      "1-bromo-3-nitrobenzen",
+      "1-bromo-4-nitrobenzen",
+      "3-bromo-1-nitrobenzen",
+      "1-nitro-3-bromobenzen"
+     ],
+     "a": 1,
+     "e": "Meta, halkada 1,3 ilişkisidir. İki sübstitüentin konum seti her iki numaralamada {1,3} olduğundan eşitlik alfabe kuralıyla bozulur: bromo, nitrodan önce geldiği için 1 numarayı alır ve 1-bromo-3-nitrobenzen yazılır. 1,2 orto, 1,4 para ilişkisidir. 3-bromo-1-nitrobenzen konumları doğru gösterse de alfabetik öncelik kuralına uymaz; ön eklerin alfabetik sırayla yazılması gerektiğinden nitro önce yazılamaz.",
+     "l": 1,
+     "k": "IUPAC organik adlandırma kuralları (McMurry, Organik Kimya, alkanlar ve fonksiyonel gruplar bölümleri)"
+    },
+    {
+     "q": "CH₂=CH−CH₂−CH(OH)−CH₃ bileşiğinin IUPAC adı aşağıdakilerden hangisidir?",
+     "o": [
+      "Pent-4-en-2-ol",
+      "Pent-1-en-4-ol",
+      "4-hidroksipent-1-en",
+      "Pent-4-en-2-on",
+      "Pent-1-en-2-ol"
+     ],
+     "a": 0,
+     "e": "Hidroksil grubu son ek (-ol) verdiği için numaralamada çift bağdan önce gelir: OH taşıyan karbona en küçük numara verilir (C2), çift bağ bu durumda C4–C5 arasına düşer. Ad pent-4-en-2-ol olur. Pent-1-en-4-ol çift bağa öncelik verir ve ana fonksiyonel grup kuralını çiğner; 4-hidroksipent-1-en ise -ol ekiyle anılması gereken grubu ön ek yapar. '-on' son eki ketona aittir.",
+     "l": 1,
+     "k": "IUPAC organik adlandırma kuralları (McMurry, Organik Kimya, alkanlar ve fonksiyonel gruplar bölümleri)"
+    },
+    {
+     "q": "Aseton (propanon) ile prop-1-en-2-ol (CH₂=C(OH)−CH₃) arasındaki ilişki aşağıdakilerden hangisidir?",
+     "o": [
+      "Dengede birbirine dönüşebilen tautomerlerdir; bir tür yapı izomerliğidir",
+      "Aynı molekülün iki rezonans yapısıdır",
+      "Birbirinin enantiyomeridir",
+      "Birbirinin konformasyon izomeridir",
+      "Aynı bileşiğin farklı adlandırılmasıdır"
+     ],
+     "a": 0,
+     "e": "Keto ve enol biçimleri, bir protonun karbondan oksijene göç etmesi ve π bağının yer değiştirmesiyle birbirine dönüşür; atomların bağlanma sırası değiştiği için gerçek yapı izomerleridir (tautomer). Asetonda denge büyük ölçüde keto biçimindedir. Rezonans yapılarında yalnız elektronlar yer değiştirir, atomlar yerinde kalır; bu nedenle tautomerleri rezonans sanmak temel bir kavram yanılgısıdır. Kiralite veya konformasyon söz konusu değildir.",
+     "l": 2,
+     "k": "Keto-enol tautomerliği (McMurry, Organik Kimya, karbonil alfa-yer değiştirme bölümü)"
+    },
+    {
+     "q": "Etanın çakışık konformasyonunun enerjisi, çapraşık konformasyonundan yaklaşık 12 kJ/mol yüksektir. Bu enerji farkının temel kaynağı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hidrojen atomları arasındaki van der Waals itmesi (sterik gerilim)",
+      "Baeyer açı gerilimi",
+      "Burulma (torsiyon) gerilimi",
+      "1,3-diaksiyal etkileşim",
+      "Dipol-dipol itmesi"
+     ],
+     "a": 2,
+     "e": "Etan çakışık düzende üç H/H çakışması içerir; her biri yaklaşık 4 kJ/mol katkı verir ve toplam 12 kJ/mol fark oluşur. Bu kararsızlık burulma gerilimidir: komşu C–H bağ orbitalleri arasındaki etkileşimin (hiperkonjugasyonun) çapraşık düzende daha iyi olması ve bağ elektronlarının itmesiyle açıklanır. Hidrojenler sterik itme yaratacak kadar büyük değildir. Açı gerilimi halkalara, 1,3-diaksiyal etkileşim siklohekzana özgüdür.",
+     "l": 1,
+     "k": "Alkan ve sikloalkan konformasyonları (McMurry, Organik Kimya, sikloalkanların stereokimyası bölümü)"
+    },
+    {
+     "q": "Aşağıdaki alkenlerden hangisinin 1 molünün katalitik hidrojenlenmesinde açığa çıkan ısı en küçüktür?",
+     "o": [
+      "But-1-en",
+      "cis-büt-2-en",
+      "trans-büt-2-en",
+      "2-metilprop-1-en",
+      "2,3-dimetilbüt-2-en"
+     ],
+     "a": 4,
+     "e": "Hidrojenlenme ısısı alkenin kararlılığının ölçüsüdür: daha kararlı alken daha az ısı açığa çıkarır. Çift bağ karbonlarındaki alkil sayısı arttıkça hiperkonjugasyon ve sp²–sp³ bağ güçlenmesiyle kararlılık artar. 2,3-dimetilbüt-2-en dört sübstitüentli olduğundan en kararlı, en düşük hidrojenlenme ısılı alkendir. trans-büt-2-en, cis izomerinden sterik nedenle kararlıdır; tek sübstitüentli but-1-en ise en kararsızdır.",
+     "l": 2,
+     "k": "Alken kararlılığı ve hidrojenlenme ısıları (McMurry, Organik Kimya, alkenler bölümü)"
+    },
+    {
+     "q": "Bir öğrenci 'İçinde asimetrik karbon bulunan her molekül optikçe aktiftir.' diyor. Öğretmen bu kavram yanılgısını gidermek için kavramsal değişim yaklaşımına uygun olarak hangi örneği molekül modeliyle göstermeyi seçmelidir?",
+     "o": [
+      "(R)-2-bromobütan",
+      "meso-Tartarik asit",
+      "L-alanin",
+      "Rasemik laktik asit",
+      "trans-büt-2-en"
+     ],
+     "a": 1,
+     "e": "Kavramsal değişim için öğrencinin görüşüyle çelişen, açıklanamayan bir durum sunulmalıdır. meso-Tartarik asit iki stereomerkez taşır ama iç simetri düzlemi nedeniyle akiral ve optikçe inaktiftir; model üzerinde ayna düzlemi gösterilerek yanılgı doğrudan sarsılır. (R)-2-bromobütan ve L-alanin yanılgıyı doğrular. Rasemik karışım inaktiftir ancak bu, tek tek moleküllerin kiral olduğu bir karışım etkisidir; trans-büt-2-ende stereomerkez yoktur.",
+     "l": 2,
+     "k": "Kimya eğitiminde kavram yanılgıları ve temsil düzeyleri (Johnstone 1991; Taber 2002)"
+    },
+    {
+     "q": "Johnstone'un kimyanın üç temsil düzeyi modeline göre, bir organik molekülün stereokimyasını kama-kesik çizgi gösterimiyle tahtaya çizmek hangi düzeyde temsildir?",
+     "o": [
+      "Makroskobik düzey",
+      "Mikroskobik (tanecik) düzey",
+      "Deneysel düzey",
+      "Sembolik düzey",
+      "Duyuşsal düzey"
+     ],
+     "a": 3,
+     "e": "Johnstone (1991) kimyayı makroskobik (gözlenebilir: erime noktası, çevirme açısı), mikroskobik/tanecik (atom ve moleküllerin uzaydaki düzeni) ve sembolik (formül, denklem, çizim gösterimleri) düzeylerinde ele alır. Kama-kesik çizgi, Fischer ve Newman gösterimleri tanecik düzeyindeki üç boyutlu düzenin kâğıt üzerindeki sembolleridir. Öğrenci zorluklarının çoğu sembolik gösterimin tanecik düzeyine çevrilememesinden doğar; deneysel ve duyuşsal düzey bu modelde yoktur.",
+     "l": 1,
+     "k": "Kimya eğitiminde kavram yanılgıları ve temsil düzeyleri (Johnstone 1991; Taber 2002)"
+    },
+    {
+     "q": "Kolesterol molekülünde 8 stereomerkez bulunur. Bu yapı için teorik olarak en çok kaç stereoizomer yazılabilir?",
+     "o": [
+      "256",
+      "8",
+      "16",
+      "64",
+      "512"
+     ],
+     "a": 0,
+     "e": "Birbirinden bağımsız n stereomerkez için en çok 2ⁿ stereoizomer olabilir: 2⁸ = 256 (cevap 256). Doğada bunlardan yalnız biri, kolesterolün kendisi, biyosentezle oluşur; enzimlerin stereoseçiciliğinin çarpıcı bir göstergesidir. 16 değeri stereomerkez sayısını iki ile çarpmaktan, 64 ve 512 ise üssü yanlış almaktan doğar. Mezo yapı olasılığı simetrik olmayan kolesterolde söz konusu olmadığından üst sınır azalmaz.",
+     "l": 1,
+     "k": "Stereokimya: CIP kuralları, R/S ve E/Z (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya, stereokimya bölümü)"
+    },
+    {
+     "q": "Aşağıdaki alkanlardan hangisi kiraldir?",
+     "o": [
+      "3-metilpentan",
+      "2-metilbütan",
+      "3-metilhekzan",
+      "3-etilpentan",
+      "2,2-dimetilbütan"
+     ],
+     "a": 2,
+     "e": "3-metilhekzanın C3 atomu H, metil, etil ve propil olmak üzere dört farklı grup taşır; bu karbon stereomerkezdir ve molekül kiraldir. 3-metilpentanda C3'e iki etil grubu bağlıdır. 2-metilbütanda C2'de iki metil, 3-etilpentanda üç etil vardır. 2,2-dimetilbütanda stereomerkez yoktur. Kiral karbon ararken yalnız atom türüne değil, bağlı grupların tamamına bakmak gerekir.",
+     "l": 1,
+     "k": "Stereokimya: CIP kuralları, R/S ve E/Z (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya, stereokimya bölümü)"
+    }
+   ]
+  },
+  {
+   "id": "okim_organik_tepkime",
+   "title": "Organik Tepkime Mekanizmaları ve Biyomoleküller",
+   "minutes": 15,
+   "kaynak": "Lisans organik kimya ve biyokimya ders kitapları: McMurry, Organik Kimya (alkil halojenür, alken, aromatik, karbonil ve biyomolekül bölümleri); Solomons ve Fryhle, Organik Kimya (yer değiştirme ve eliminasyon); Nelson ve Cox, Lehninger Biyokimyanın İlkeleri (amino asitler, karbonhidratlar, lipitler); ÖSYM ÖABT Kimya alan bilgisi ve alan eğitimi kapsamı",
+   "summary": [
+    [
+     "SN2 mekanizması",
+     "Tek basamaklı, eş zamanlı tepkimedir: nükleofil, ayrılan gruba göre arka taraftan saldırır ve hız = k[RX][Nu⁻] ikinci derecedir. Stereomerkezde Walden ters dönmesi olur. Sterik engel hızı belirler: CH₃X > 1° > 2° ≫ 3° (tepkime vermez); neopentil halojenürler de çok yavaştır. Polar aprotik çözücüler (DMSO, DMF, aseton) nükleofili çözmediği için SN2'yi hızlandırır."
+    ],
+    [
+     "SN1 mekanizması",
+     "İki basamaklıdır; hız belirleyen basamak karbokatyon oluşumudur ve hız = k[RX] birinci derecedir. Karbokatyon kararlılığı 3° > 2° > 1° sırasındadır; benzilik ve allilik katyonlar rezonansla kararlıdır. Düzlemsel karbokatyon her iki yüzden saldırıya açık olduğundan kiral substrat büyük ölçüde rasemleşir. Polar protik çözücüler ara ürünü kararlı kıldığından SN1'i destekler; hidrür ve metil kaymaları görülebilir."
+    ],
+    [
+     "E2 ve E1 eliminasyonları",
+     "E2 tek basamaklıdır, kuvvetli baz ister, hız = k[RX][B⁻]'dir ve β-H ile ayrılan grubun anti-periplanar düzende olması gerekir; siklohekzanda ikisi de aksiyal olmalıdır. E1 karbokatyon üzerinden yürür, SN1 ile yarışır. Küçük bazlarla daha çok sübstitüe Zaitsev alkeni, hacimli bazlarla (KOt-Bu) daha az sübstitüe Hofmann alkeni ana üründür."
+    ],
+    [
+     "Yer değiştirme mi eliminasyon mu?",
+     "Metil ve 1° substratlar iyi nükleofillerle SN2 verir; hacimli bazla E2'ye kayar. 2° substratlar kuvvetli bazla E2, zayıf bazlı iyi nükleofille (I⁻, CN⁻, RS⁻) SN2, protik çözücüde solvolizle SN1/E1 verir. 3° substratlar kuvvetli bazla E2, nötr protik ortamda SN1/E1 verir; asla SN2 vermez. Sıcaklık artışı eliminasyonu kayırır."
+    ],
+    [
+     "Alkenlere katılma",
+     "HX katılması Markovnikov kuralına uyar, çünkü daha kararlı karbokatyon oluşur; peroksit varlığında HBr radikal mekanizmayla anti-Markovnikov katılır. Br₂ bromonyum iyonu üzerinden anti katılır; OsO₄ ve hidroborasyon sin katılmadır. Hidroborasyon-yükseltgenme anti-Markovnikov alkol verir. Ozonoliz çift bağı keserek aldehit/keton oluşturur; Diels-Alder [4+2] halka katılmasıdır."
+    ],
+    [
+     "Elektrofilik aromatik yer değiştirme",
+     "Elektrofil halkaya katılarak rezonansla kararlı arenyum (σ) kompleksi oluşturur, ardından proton kaybıyla aromatiklik geri kazanılır. Nitrolamada NO₂⁺, halojenlemede FeX₃ ile etkinleştirilmiş X₂, Friedel-Crafts tepkimelerinde karbokatyon veya açilyum iyonu elektrofildir. Friedel-Crafts alkillemesi düzenlenme ve çoklu alkilleme verir, güçlü pasifleştirici halkalarda yürümez."
+    ],
+    [
+     "Sübstitüent etkileri",
+     "Elektron veren gruplar (−OH, −NH₂, −OR, alkil) halkayı aktifleştirir ve orto/para yönlendirir. Elektron çeken gruplar (−NO₂, −CN, −COOH, −CHO, −SO₃H) halkayı pasifleştirir ve meta yönlendirir. Halojenler indüktif etkiyle pasifleştirir, ortaklanmamış çiftleriyle rezonans vererek orto/para yönlendirir. Çok basamaklı sentezlerde yönlendirme etkisi basamak sırasını belirler."
+    ],
+    [
+     "Karbonil kimyası",
+     "Aldehit ve ketonlar nükleofilik katılma verir: Grignard ile alkol, hidrürlerle (NaBH₄, LiAlH₄) indirgenme, alkollerle hemiasetal/asetal, birincil aminlerle imin. Asit türevleri nükleofilik açil yer değiştirme verir; etkinlik açil klorür > anhidrit > ester > amit sırasındadır. α-Hidrojenler (pKa ≈ 19–20; 1,3-dikarbonilde ≈ 9) enolat oluşturur; aldol ve Claisen kondenzasyonları C–C bağı kurar; metil ketonlar haloform testi verir."
+    ],
+    [
+     "Karbonhidrat, protein ve nükleik asit",
+     "Monosakkaritler halkalı hemiasetal yapıda α ve β anomerleri olarak bulunur, sulu çözeltide mutarotasyon gösterir. D-glukoz ile D-galaktoz C4 epimeridir. Sakkaroz indirgen değildir; maltoz ve laktoz indirgendir. Selüloz β(1→4), amiloz α(1→4), glikojen ve amilopektin ek olarak α(1→6) bağları içerir. Amino asitler zwitteriyondur; pI nötr türü çevreleyen iki pKa'nın ortalamasıdır. Peptit bağı düzlemsel ve transtır."
+    ],
+    [
+     "Lipitler ve polimerler",
+     "Triaçilgliseroller gliserolün yağ asidi triesterleridir; bazik hidrolizle (sabunlaşma) sabun ve gliserol verir. Cis çift bağlar erime noktasını düşürür; kısmi hidrojenlemede trans yağlar oluşabilir. Fosfolipitler amfipatiktir; steroitler dört kaynaşık halkalıdır ve sabunlaşmaz. Polimerler katılma (polietilen, PVC, polistiren) ve kondenzasyon (naylon-6,6, PET, poliamitler) yoluyla oluşur; doğal kauçuk cis-1,4-poliizoprendir."
+    ]
+   ],
+   "mustKnow": [
+    "SN2: hız = k[RX][Nu⁻], tek basamak, ters dönme, CH₃ > 1° > 2°, polar aprotik çözücü.",
+    "SN1: hız = k[RX], karbokatyon, rasemleşme, 3° > 2°, polar protik çözücü, düzenlenme olası.",
+    "E2: anti-periplanar H ve ayrılan grup; siklohekzanda ikisi aksiyal. KOt-Bu → Hofmann, EtO⁻ → Zaitsev.",
+    "Ayrılan grup yeteneği konjuge asidin kuvvetiyle artar: TsO⁻ ≈ I⁻ > Br⁻ > Cl⁻ ≫ F⁻, OH⁻.",
+    "Markovnikov: H daha çok H taşıyan karbona; HBr + peroksit → anti-Markovnikov (radikal).",
+    "Br₂ anti; OsO₄ ve BH₃ sin katılır. trans-büt-2-en + Br₂ → mezo; cis-büt-2-en + Br₂ → rasemik.",
+    "o/p yönlendiren: −OH, −NH₂, −OR, −R, halojenler (halojenler pasifleştirir). m yönlendiren: −NO₂, −CN, −CHO, −COOH, −SO₃H.",
+    "Friedel-Crafts: pasif halkada yürümez; alkilasyonda düzenlenme ve çoklu alkilleme olur, açillemede olmaz.",
+    "Açil türevi etkinliği: açil klorür > anhidrit > ester > amit; NaBH₄ esteri indirgemez, LiAlH₄ indirger.",
+    "Grignard + HCHO → 1°, + aldehit → 2°, + keton → 3° alkol; ester + 2 RMgX → 3° alkol.",
+    "Sakkaroz indirgen değildir; glukoz-galaktoz C4, glukoz-mannoz C2 epimeridir.",
+    "pI = nötr türü çevreleyen iki pKa'nın ortalaması; peptit bağı düzlemsel, kısmi çift bağlıdır."
+   ],
+   "haps": [
+    {
+     "f": "SN1/SN2/E1/E2 hızlı karar tablosu?",
+     "b": "3° + kuvvetli baz → E2; 3° + su/alkol → SN1/E1. 2° + kuvvetli baz → E2; 2° + I⁻/CN⁻ (aprotik) → SN2. 1° + iyi nükleofil → SN2; 1° + KOt-Bu → E2.",
+     "hot": true
+    },
+    {
+     "f": "Alken + reaktif → stereokimya?",
+     "b": "Br₂, Cl₂: anti (bromonyum). OsO₄, KMnO₄ (soğuk), H₂/Pt, BH₃: sin. Epoksit açılması: anti. HBr/ROOR: anti-Markovnikov.",
+     "hot": true
+    },
+    {
+     "f": "Halojenler neden pasifleştirici ama o/p yönlendiricidir?",
+     "b": "İndüktif çekim halkanın elektron yoğunluğunu azaltır (hız düşer); ortaklanmamış çiftin rezonans bağışı orto/para saldırısındaki arenyum iyonunu kararlı kılar."
+    },
+    {
+     "f": "Haloform testi hangi bileşiklerde olumludur?",
+     "b": "Metil ketonlar (CH₃CO−), etanal ve yükseltgenince bunları veren CH₃CH(OH)− içeren alkoller (etanol, propan-2-ol). Sarı CHI₃ çöker."
+    },
+    {
+     "f": "NaBH₄ ile LiAlH₄ farkı?",
+     "b": "NaBH₄ yalnız aldehit ve ketonu indirger, protik çözücüde kullanılır. LiAlH₄ ester, karboksilik asit ve amitleri de indirger; susuz eterde kullanılır."
+    },
+    {
+     "f": "İndirgen olmayan yaygın disakkarit?",
+     "b": "Sakkaroz: glukozun C1'i ile fruktozun C2'si glikozit bağına katıldığı için serbest hemiasetal yoktur; Tollens ve Fehling testi olumsuzdur."
+    },
+    {
+     "f": "Aspartik asidin pI'sı nasıl bulunur?",
+     "b": "Nötr tür α-COOH (1,88) ve yan zincir COOH (3,65) iyonlaşmaları arasındadır: pI = (1,88 + 3,65)/2 ≈ 2,77."
+    },
+    {
+     "f": "Naylon-6,6 ile naylon-6 farkı?",
+     "b": "Naylon-6,6: hekzandioik asit + hekzan-1,6-diamin kondenzasyonu (iki monomer, 6+6 karbon). Naylon-6: kaprolaktamın halka açılma polimerleşmesi (tek monomer)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "SN2 mekanizmasıyla yürüyen bir tepkimede alkil halojenürün derişimi 2 katına, nükleofilin derişimi 3 katına çıkarılırsa başlangıç hızı kaç katına çıkar?",
+     "o": [
+      "6",
+      "2",
+      "3",
+      "5",
+      "9"
+     ],
+     "a": 0,
+     "e": "SN2 tek basamaklı ve iki molekülün çarpışmasına dayalıdır; hız = k[RX][Nu⁻] ikinci dereceden bir hız yasasıdır. Derişimler 2 ve 3 katına çıkınca hız 2·3 = 6 katına çıkar (cevap 6). Hızın yalnız substrata bağlı olduğunu düşünen öğrenci 2'yi seçer; bu SN1 hız yasasıdır. Katsayıları toplamak 5, nükleofilin karesini almak 9 sonucunu verir; mekanizma basamaklarında böyle bir üs yoktur.",
+     "l": 1,
+     "k": "Nükleofilik yer değiştirme: SN1 ve SN2 (McMurry, Organik Kimya, alkil halojenürlerin tepkimeleri bölümü)"
+    },
+    {
+     "q": "Aynı nükleofil ve çözücü koşullarında aşağıdaki alkil bromürlerden hangisi SN2 tepkimesini en hızlı verir?",
+     "o": [
+      "Bromoetan",
+      "2-bromopropan",
+      "1-bromo-2,2-dimetilpropan",
+      "Bromometan",
+      "2-bromo-2-metilpropan"
+     ],
+     "a": 3,
+     "e": "SN2'de nükleofil karbona ayrılan grubun arka tarafından saldırır ve beş bağlı bir geçiş hâli oluşur; karbon çevresindeki hacim arttıkça geçiş hâlinin enerjisi yükselir. Bu yüzden hız CH₃X > 1° > 2° sırasıyla azalır ve 3° halojenürler (2-bromo-2-metilpropan) SN2 vermez. 1-bromo-2,2-dimetilpropan (neopentil bromür) birincil olsa da β-karbondaki ters-bütil kalabalığı nedeniyle neredeyse tepkimesizdir; birincil-ikincil etiketi tek başına yetmez.",
+     "l": 1,
+     "k": "Nükleofilik yer değiştirme: SN1 ve SN2 (McMurry, Organik Kimya, alkil halojenürlerin tepkimeleri bölümü)"
+    },
+    {
+     "q": "(R)-2-bromobütan asetonda sodyum iyodürle SN2 mekanizmasıyla tepkimeye girdiğinde oluşan ana organik ürün aşağıdakilerden hangisidir?",
+     "o": [
+      "(R)-2-iyodobütan",
+      "(S)-2-iyodobütan",
+      "Rasemik 2-iyodobütan",
+      "1-iyodobütan",
+      "But-2-en"
+     ],
+     "a": 1,
+     "e": "SN2'de iyodür bromun arkasından saldırır ve stereomerkez şemsiyenin rüzgârda ters dönmesi gibi Walden ters dönmesine uğrar. Bromun yerini aynı öncelik sırasını koruyan iyot aldığı için uzaysal ters dönme etiketin de R'den S'ye değişmesi anlamına gelir. Rasemik ürün SN1'in, 1-iyodobütan konum değiştirmenin, but-2-en ise eliminasyonun ürünüdür; iyodür zayıf baz olduğundan eliminasyon önemsizdir. Etiketin her ters dönmede değişmeyebileceği unutulmamalıdır.",
+     "l": 2,
+     "k": "Nükleofilik yer değiştirme: SN1 ve SN2 (McMurry, Organik Kimya, alkil halojenürlerin tepkimeleri bölümü)"
+    },
+    {
+     "q": "SN1 tepkimeleriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Tepkime hızı yalnız substratın derişimine bağlıdır.\nII. Hız belirleyen basamakta oluşan karbokatyon sp² hibritleşmeli ve düzlemseldir.\nIII. Kiral bir substrat stereomerkezinde tamamen ters dönmüş tek bir enantiyomer verir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "SN1'de yavaş basamak C–X bağının iyonlaşmasıdır; nükleofil bu basamakta yer almadığından hız = k[RX]'tir. Oluşan karbokatyon üç gruplu, sp² hibritleşmeli ve düzlemseldir; boş p orbitaline iki yüzden de saldırı olabilir. Bu nedenle kiral substrat büyük ölçüde rasemleşir; ayrılan grubun bir yüzü kısmen perdelemesi yüzünden ters dönmüş ürün hafifçe fazla olabilir ama tek enantiyomer oluşmaz. Tamamen ters dönme SN2'ye özgüdür.",
+     "l": 2,
+     "k": "Nükleofilik yer değiştirme: SN1 ve SN2 (McMurry, Organik Kimya, alkil halojenürlerin tepkimeleri bölümü)"
+    },
+    {
+     "q": "1-bromobütanın sodyum azotürle SN2 tepkimesini en çok hızlandıran çözücü aşağıdakilerden hangisidir?",
+     "o": [
+      "Su",
+      "Metanol",
+      "Etanol",
+      "Dimetil sülfoksit (DMSO)",
+      "Asetik asit"
+     ],
+     "a": 3,
+     "e": "Polar aprotik çözücüler (DMSO, DMF, aseton, asetonitril) katyonları iyi çözer ama anyonik nükleofili hidrojen bağıyla sarmaz; 'çıplak' kalan nükleofil çok daha etkindir ve SN2 hızı büyük ölçüde artar. Su, metanol, etanol ve asetik asit protik çözücülerdir; O–H hidrojenleri nükleofilin çevresinde çözücü kafesi oluşturarak etkinliğini azaltır. Polar protik çözücüler ise karbokatyonu kararlı kıldığından SN1'i destekler.",
+     "l": 1,
+     "k": "Nükleofilik yer değiştirme: SN1 ve SN2 (McMurry, Organik Kimya, alkil halojenürlerin tepkimeleri bölümü)"
+    },
+    {
+     "q": "Aşağıdaki anyonlardan hangisi nükleofilik yer değiştirme tepkimelerinde en iyi ayrılan gruptur?",
+     "o": [
+      "p-Toluensülfonat (TsO⁻)",
+      "Hidroksit (OH⁻)",
+      "Florür (F⁻)",
+      "Metoksit (CH₃O⁻)",
+      "Amidür (NH₂⁻)"
+     ],
+     "a": 0,
+     "e": "İyi ayrılan grup, bağ elektronlarını alıp gittikten sonra kararlı kalabilen zayıf bazdır. Tosilat iyonunun eksi yükü üç oksijene rezonansla dağılır; konjuge asidi p-toluensülfonik asit kuvvetli bir asittir. Hidroksit, metoksit ve amidür kuvvetli bazlar olduğundan ayrılmaz; bu yüzden alkoller önce protonlanır ya da tosilata çevrilir. Florür, C–F bağının çok güçlü olması ve küçük iyonun yükü yayamaması nedeniyle zayıf ayrılan gruptur.",
+     "l": 1,
+     "k": "Nükleofilik yer değiştirme: SN1 ve SN2 (McMurry, Organik Kimya, alkil halojenürlerin tepkimeleri bölümü)"
+    },
+    {
+     "q": "3-metilbütan-2-ol derişik HBr ile ısıtıldığında oluşan ana organik ürün aşağıdakilerden hangisidir?",
+     "o": [
+      "2-bromo-3-metilbütan",
+      "2-bromo-2-metilbütan",
+      "1-bromo-3-metilbütan",
+      "3-metilbut-1-en",
+      "2-bromopentan"
+     ],
+     "a": 1,
+     "e": "Asidik ortamda OH protonlanır, su ayrılır ve ikincil karbokatyon oluşur (SN1). Komşu tersiyer karbondaki hidrojen, bağ elektronlarıyla birlikte 1,2-hidrür kayması yapar ve daha kararlı tersiyer karbokatyon oluşur; bromür bu karbona bağlanarak 2-bromo-2-metilbütan verir. Düzenlenmesiz ürün 2-bromo-3-metilbütan beklenen ama ana olmayan üründür. Karbon iskeleti değişmediği için 2-bromopentan oluşamaz; derişik HBr ile katılma ürünü eliminasyona baskındır.",
+     "l": 3,
+     "k": "Nükleofilik yer değiştirme: SN1 ve SN2 (McMurry, Organik Kimya, alkil halojenürlerin tepkimeleri bölümü)"
+    },
+    {
+     "q": "E2 eliminasyonunda ayrılan grup ile koparılan β-hidrojen arasındaki tercih edilen geometrik düzen aşağıdakilerden hangisidir?",
+     "o": [
+      "Sin-periplanar (dihedral açı 0°)",
+      "Gauche (dihedral açı 60°)",
+      "Dik (dihedral açı 90°)",
+      "Herhangi bir düzen; geometri hızı etkilemez",
+      "Anti-periplanar (dihedral açı 180°)"
+     ],
+     "a": 4,
+     "e": "E2 eş zamanlı bir tepkimedir: C–H bağı kırılırken oluşan π bağının iki p orbitalinin paralel hizalanması gerekir. Bu koşulu en iyi, H ile ayrılan grubun aynı düzlemde ve zıt yönde bulunduğu anti-periplanar (çapraşık) düzen sağlar; baz ve ayrılan grup birbirinden uzak kalır. Sin-periplanar düzen mümkündür ama çakışık konformasyon gerektirdiği için çok daha yavaştır. Gauche ve dik düzenlerde orbitaller örtüşemez.",
+     "l": 1,
+     "k": "Eliminasyon tepkimeleri: E1, E2, Zaitsev ve Hofmann kuralları (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya)"
+    },
+    {
+     "q": "2-bromo-2-metilbütan, potasyum ters-bütoksit (KOt-Bu) ile ısıtıldığında oluşan ana organik ürün aşağıdakilerden hangisidir?",
+     "o": [
+      "2-metilbut-2-en",
+      "2-metilbut-1-en",
+      "3-metilbut-1-en",
+      "2-ters-bütoksi-2-metilbütan",
+      "2-metilbütan-2-ol"
+     ],
+     "a": 1,
+     "e": "Tersiyer substrat ve kuvvetli baz E2 eliminasyonu verir. Hacimli ters-bütoksit, iç taraftaki CH₂ hidrojenine sterik nedenle zor ulaşır; uçtaki metil hidrojenlerini koparır ve daha az sübstitüe Hofmann ürünü 2-metilbut-1-en ana ürün olur. Sodyum etoksit gibi küçük bazlar ise Zaitsev kuralına uygun olarak daha kararlı 2-metilbut-2-eni verir. Tersiyer karbonda SN2 olmadığından eter oluşmaz; ortamda su olmadığı için alkol de oluşmaz.",
+     "l": 2,
+     "k": "Eliminasyon tepkimeleri: E1, E2, Zaitsev ve Hofmann kuralları (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya)"
+    },
+    {
+     "q": "Aşağıdaki tepkimelerin hangisinde ana ürün SN2 mekanizmasıyla oluşur?",
+     "o": [
+      "2-bromo-2-metilpropan + NaOCH₂CH₃ (etanol)",
+      "2-bromopropan + NaOCH₂CH₃ (etanol, ısıtma)",
+      "1-bromobütan + KOt-Bu (ters-bütil alkol)",
+      "1-bromobütan + NaCN (DMSO)",
+      "2-bromo-2-metilpropan + H₂O"
+     ],
+     "a": 3,
+     "e": "Birincil substrat, kuvvetli ama zayıf bazik siyanür nükleofili ve polar aprotik DMSO, SN2 için ideal koşullardır; pentannitril oluşur. Tersiyer bromür etoksitle E2, suyla SN1/E1 verir. İkincil bromür kuvvetli baz etoksitle, özellikle ısıtıldığında, çoğunlukla E2 ile propen oluşturur. Birincil olsa da hacimli KOt-Bu ile 1-bromobütan ağırlıklı olarak but-1-ene dönüşür; substratın birincil olması tek başına SN2 sonucuna götürmez.",
+     "l": 3,
+     "k": "Eliminasyon tepkimeleri: E1, E2, Zaitsev ve Hofmann kuralları (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya)"
+    },
+    {
+     "q": "trans-1-kloro-2-metilsiklohekzan sodyum etoksitle E2 tepkimesi verdiğinde oluşan ana alken aşağıdakilerden hangisidir?",
+     "o": [
+      "3-metilsiklohekzen",
+      "1-metilsiklohekzen",
+      "Metilensiklohekzan",
+      "4-metilsiklohekzen",
+      "Siklohekzen"
+     ],
+     "a": 0,
+     "e": "E2 için klor ve β-H anti-periplanar, yani siklohekzanda ikisi de aksiyal olmalıdır. trans-1,2 izomerinde Cl aksiyal olduğunda metil de aksiyaldir; bu durumda C2'deki tek H ekvatoryal kalır ve eliminasyona katılamaz. Aksiyal H yalnız C6'da bulunduğundan çift bağ C1–C6 arasında oluşur ve daha az sübstitüe 3-metilsiklohekzen ana üründür. Zaitsev ürünü 1-metilsiklohekzen geometrik koşul sağlanmadığı için oluşmaz.",
+     "l": 3,
+     "k": "Eliminasyon tepkimeleri: E1, E2, Zaitsev ve Hofmann kuralları (McMurry, Organik Kimya; Solomons ve Fryhle, Organik Kimya)"
+    },
+    {
+     "q": "2-metilprop-1-en, peroksit (ROOR) varlığında HBr ile tepkimeye girdiğinde oluşan ana ürün aşağıdakilerden hangisidir?",
+     "o": [
+      "1-bromo-2-metilpropan",
+      "2-bromo-2-metilpropan",
+      "1,2-dibromo-2-metilpropan",
+      "2-metilpropan-2-ol",
+      "2-bromobütan"
+     ],
+     "a": 0,
+     "e": "Peroksit, HBr'den brom radikali oluşturur ve tepkime radikal zincir mekanizmasıyla yürür. Br· çift bağın uç karbonuna katılarak daha kararlı tersiyer radikali verir; bu radikal HBr'den H koparınca brom daha az sübstitüe karbonda kalır (anti-Markovnikov). Peroksit yokken iyonik mekanizmayla tersiyer karbokatyon üzerinden 2-bromo-2-metilpropan oluşur. Peroksit etkisi HCl ve HI'da görülmez; Br₂ katılması dibromür verir.",
+     "l": 2,
+     "k": "Alkenlere katılma tepkimeleri ve stereokimyası (McMurry, Organik Kimya, alkenlerin tepkimeleri bölümü)"
+    },
+    {
+     "q": "1-metilsiklohekzen önce BH₃ (THF), ardından H₂O₂/NaOH ile tepkimeye sokulduğunda oluşan ana ürün aşağıdakilerden hangisidir?",
+     "o": [
+      "1-metilsiklohekzanol",
+      "cis-2-metilsiklohekzanol (rasemik)",
+      "Metilsiklohekzan",
+      "2-metilsiklohekzanon",
+      "trans-2-metilsiklohekzanol (rasemik)"
+     ],
+     "a": 4,
+     "e": "Hidroborasyonda B ve H aynı yüzden (sin) katılır; bor sterik ve elektronik nedenle daha az sübstitüe C2'ye bağlanır. Yükseltgenmede bor, konfigürasyon korunarak OH ile yer değiştirir. Böylece OH ile C1'e katılan H aynı yüzdedir, metil ise OH'ye göre zıt yüzde kalır: trans-2-metilsiklohekzanol oluşur (anti-Markovnikov, sin katılma). 1-metilsiklohekzanol asit katalizli hidratasyonun Markovnikov ürünüdür; keton oluşmaz.",
+     "l": 3,
+     "k": "Alkenlere katılma tepkimeleri ve stereokimyası (McMurry, Organik Kimya, alkenlerin tepkimeleri bölümü)"
+    },
+    {
+     "q": "Aşağıdaki tepkimelerden hangilerinin ürünü mezo bileşiktir?\nI. trans-büt-2-en + Br₂ (CCl₄)\nII. cis-büt-2-en + OsO₄, ardından NaHSO₃/H₂O\nIII. cis-büt-2-en + Br₂ (CCl₄)",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Br₂ bromonyum iyonu üzerinden anti, OsO₄ ise halkalı osmat esteri üzerinden sin katılır. Simetrik alkenlerde anti katılma trans alkenden mezo, cis alkenden rasemik ürün verir; sin katılmada ilişki tersine döner. Bu yüzden trans-büt-2-en + Br₂ mezo-2,3-dibromobütanı, cis-büt-2-en + OsO₄ mezo-bütan-2,3-diolü verir. cis-büt-2-en + Br₂ ise (2R,3R) ve (2S,3S) enantiyomerlerinin rasemik karışımını oluşturur.",
+     "l": 3,
+     "k": "Alkenlere katılma tepkimeleri ve stereokimyası (McMurry, Organik Kimya, alkenlerin tepkimeleri bölümü)"
+    },
+    {
+     "q": "Siklopenten CCl₄ içinde Br₂ ile tepkimeye girdiğinde oluşan ürün için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Karbokatyon üzerinden cis ve trans dibromür eşit oranda oluşur",
+      "Sin katılmayla mezo cis-1,2-dibromosiklopentan oluşur",
+      "Radikal yer değiştirmeyle 3-bromosiklopenten oluşur",
+      "Bromonyum iyonu üzerinden anti katılmayla rasemik trans-1,2-dibromosiklopentan oluşur",
+      "Halka açılarak 1,5-dibromopentan oluşur"
+     ],
+     "a": 3,
+     "e": "Br₂ çift bağa yaklaşınca üç üyeli halkalı bromonyum iyonu oluşur; bu köprü, ikinci bromürün yalnız arka yüzden saldırmasına izin verir. Sonuçta iki brom zıt yüzlerde, yani trans konumdadır; saldırı iki karbona eşit olasılıkla olduğundan (1R,2R) ve (1S,2S) enantiyomerleri rasemik karışım verir. Açık karbokatyon oluşsaydı cis ürün de görülürdü. Allilik bromlama için NBS ve ışık gerekir; halka açılması söz konusu değildir.",
+     "l": 1,
+     "k": "Alkenlere katılma tepkimeleri ve stereokimyası (McMurry, Organik Kimya, alkenlerin tepkimeleri bölümü)"
+    },
+    {
+     "q": "2-metilbut-2-en önce O₃ ile, ardından Zn/H₂O (indirgeyici ortam) ile tepkimeye sokuluyor. Oluşan ürünler aşağıdakilerin hangisinde doğru verilmiştir?",
+     "o": [
+      "Propanon ve etanoik asit",
+      "Propanon ve etanal",
+      "Bütanon ve metanal",
+      "İki mol etanal ve metanal",
+      "2-metilbütan-2,3-diol"
+     ],
+     "a": 1,
+     "e": "Ozonoliz C=C bağını tamamen keser; her çift bağ karbonu C=O'ya dönüşür. (CH₃)₂C= ucu iki metil taşıdığı için propanon (aseton), =CH−CH₃ ucu bir H taşıdığı için etanal verir. İndirgeyici ortam aldehitin karboksilik aside yükseltgenmesini önler; H₂O₂ ile yükseltgen işlemde etanoik asit oluşurdu. Diol, OsO₄ ile dihidroksillemenin ürünüdür; bütanon-metanal çifti 2-metilbut-1-enin değil, farklı bir alkenin ürünüdür.",
+     "l": 1,
+     "k": "Alkenlere katılma tepkimeleri ve stereokimyası (McMurry, Organik Kimya, alkenlerin tepkimeleri bölümü)"
+    },
+    {
+     "q": "Diels-Alder tepkimesiyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Tepkime iki basamaklıdır ve karbokatyon ara ürünü üzerinden yürür",
+      "Dien, s-cis konformasyonuna geçebilmelidir",
+      "Dienofilde elektron çeken grupların bulunması tepkimeyi hızlandırır",
+      "Tepkime sonunda altı üyeli bir halka oluşur",
+      "Dienofilin stereokimyası üründe korunur"
+     ],
+     "a": 0,
+     "e": "Diels-Alder, dienin 4 π ve dienofilin 2 π elektronunun tek bir halkalı geçiş hâlinde eş zamanlı yeniden düzenlendiği [4+2] perisiklik tepkimedir; ara ürün yoktur. Bu nedenle cis dienofil cis sübstitüentli halka verir, stereokimya korunur. Dien uçlarının aynı tarafta olduğu s-cis konformasyon zorunludur. Akrolein, maleik anhidrit gibi elektron çeken gruplu dienofiller tepkimeyi hızlandırır. Ürün siklohekzen türevi altı üyeli bir halkadır.",
+     "l": 2,
+     "k": "Alkenlere katılma tepkimeleri ve stereokimyası (McMurry, Organik Kimya, alkenlerin tepkimeleri bölümü)"
+    },
+    {
+     "q": "Benzenin derişik HNO₃ ve derişik H₂SO₄ karışımıyla nitrolanmasında halkaya saldıran elektrofil aşağıdakilerden hangisidir?",
+     "o": [
+      "Nitrit iyonu (NO₂⁻)",
+      "Nitrat iyonu (NO₃⁻)",
+      "Nitrik asit molekülü (HNO₃)",
+      "Hidronyum iyonu (H₃O⁺)",
+      "Nitronyum iyonu (NO₂⁺)"
+     ],
+     "a": 4,
+     "e": "Sülfürik asit, nitrik asidi protonlar; protonlanmış nitrik asit su kaybederek doğrusal ve güçlü elektrofil olan nitronyum iyonunu (NO₂⁺) oluşturur. NO₂⁺ benzenin π elektronlarına saldırarak arenyum iyonunu verir; proton kaybıyla nitrobenzen oluşur. Nitrit ve nitrat anyonları elektronca zengindir, elektrofil değildir. Nitrik asit tek başına benzeni nitrolayacak kadar elektrofilik değildir; H₂SO₄'ün görevi tam da bu etkinleştirmedir.",
+     "l": 1,
+     "k": "Elektrofilik aromatik yer değiştirme ve sübstitüent etkileri (McMurry, Organik Kimya, benzen kimyası bölümü)"
+    },
+    {
+     "q": "Klorobenzenin elektrofilik aromatik yer değiştirme davranışıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Halkayı aktifleştirir ve orto/para yönlendiricidir",
+      "Halkayı benzene göre pasifleştirir, fakat orto/para yönlendiricidir",
+      "Halkayı pasifleştirir ve meta yönlendiricidir",
+      "Halkayı aktifleştirir ve meta yönlendiricidir",
+      "Hızı ve yönlendirmeyi etkilemez"
+     ],
+     "a": 1,
+     "e": "Klor elektronegatif olduğundan indüktif olarak halkadan elektron çeker ve tepkimeyi benzenden yavaşlatır. Ancak ortaklanmamış elektron çiftlerini rezonansla halkaya verebildiği için orto ve para saldırılarında oluşan arenyum iyonlarından birinde pozitif yükü taşıyan ek bir rezonans yapısı (klorönyum) oluşur. Bu nedenle halojenler, pasifleştirici olup orto/para yönlendiren tek önemli gruptur. 'Pasifleştiren her grup meta yönlendirir' genellemesi bu istisnayı kaçırır.",
+     "l": 2,
+     "k": "Elektrofilik aromatik yer değiştirme ve sübstitüent etkileri (McMurry, Organik Kimya, benzen kimyası bölümü)"
+    },
+    {
+     "q": "Aşağıdaki bileşiklerin aynı koşullarda nitrolanma hızlarının büyükten küçüğe sıralanışı hangisinde doğru verilmiştir?\nBenzen, fenol, nitrobenzen, toluen, klorobenzen",
+     "o": [
+      "Toluen > fenol > benzen > nitrobenzen > klorobenzen",
+      "Nitrobenzen > klorobenzen > benzen > toluen > fenol",
+      "Fenol > benzen > toluen > klorobenzen > nitrobenzen",
+      "Fenol > toluen > benzen > klorobenzen > nitrobenzen",
+      "Klorobenzen > fenol > toluen > benzen > nitrobenzen"
+     ],
+     "a": 3,
+     "e": "−OH ortaklanmamış çiftini rezonansla vererek halkayı güçlü biçimde aktifleştirir; metil grubu hiperkonjugasyon ve indüktif etkiyle daha zayıf aktifleştiricidir. Benzen referanstır. Klor indüktif çekimle hafifçe, nitro grubu hem indüktif hem rezonans çekimiyle çok güçlü pasifleştirir; nitrobenzen benzenden yaklaşık milyonlarca kat yavaş nitrolanır. Klorun o/p yönlendirici olmasını aktifleştirici sanmak, klorobenzeni benzenin önüne koyma hatasına yol açar.",
+     "l": 3,
+     "k": "Elektrofilik aromatik yer değiştirme ve sübstitüent etkileri (McMurry, Organik Kimya, benzen kimyası bölümü)"
+    },
+    {
+     "q": "Benzenden başlanarak 1-bromo-3-nitrobenzen (m-bromonitrobenzen) sentezlenmek isteniyor. Ana ürünü en yüksek verimle veren basamak sırası aşağıdakilerden hangisidir?",
+     "o": [
+      "Önce HNO₃/H₂SO₄ ile nitrolama, sonra Br₂/FeBr₃ ile bromlama",
+      "Önce Br₂/FeBr₃ ile bromlama, sonra HNO₃/H₂SO₄ ile nitrolama",
+      "Br₂ ve HNO₃'ün aynı anda FeBr₃ ile kullanılması",
+      "Önce HNO₃/H₂SO₄ ile nitrolama, sonra Br₂ ile ışıkta radikal bromlama",
+      "Önce Br₂/FeBr₃ ile bromlama, sonra NaNO₂ ile nükleofilik yer değiştirme"
+     ],
+     "a": 0,
+     "e": "İlk takılan grup ikincinin yerini belirler. Nitro grubu meta yönlendirici olduğundan önce nitrolama yapılırsa bromlama meta konumuna gider ve hedef 1,3 ürün ana ürün olur. Önce bromlama yapılırsa brom orto/para yönlendirdiğinden çoğunlukla 1-bromo-4-nitro ve 1-bromo-2-nitro izomerleri oluşur. Işıkta radikal bromlama aromatik halkaya değil yan zincire etki eder; nitrit ile aril bromür yer değiştirmez. Sentez sorularında sırayı yönlendirme etkisi belirler.",
+     "l": 3,
+     "k": "Elektrofilik aromatik yer değiştirme ve sübstitüent etkileri (McMurry, Organik Kimya, benzen kimyası bölümü)"
+    },
+    {
+     "q": "Friedel-Crafts tepkimeleriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Nitrobenzen Friedel-Crafts alkillemesi vermez.\nII. Benzen 1-kloropropan ve AlCl₃ ile tepkimeye girdiğinde ana ürün izopropilbenzendir.\nIII. Friedel-Crafts açillemesinde oluşan keton halkayı pasifleştirdiği için çoklu açilleme görülmez.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Nitro gibi güçlü elektron çeken gruplar halkayı Friedel-Crafts elektrofillerine karşı tepkimesiz kılar; amino grubu ise AlCl₃ ile kompleks yaparak tepkimeyi durdurur. 1-kloropropandan oluşan birincil karbokatyon benzeri kompleks hidrür kaymasıyla ikincil karbokatyona düzenlenir, bu yüzden ana ürün izopropilbenzendir (kümen). Açil grubu halkayı pasifleştirdiğinden ikinci açilleme olmaz ve açilyum iyonu rezonansla kararlı olduğundan düzenlenme görülmez. Üç ifade de doğrudur.",
+     "l": 3,
+     "k": "Elektrofilik aromatik yer değiştirme ve sübstitüent etkileri (McMurry, Organik Kimya, benzen kimyası bölümü)"
+    },
+    {
+     "q": "Aşağıdaki aromatik bileşiklerden hangisi sıcak ve derişik KMnO₄ ile yükseltgendiğinde benzoik asit oluşturmaz?",
+     "o": [
+      "Toluen",
+      "Etilbenzen",
+      "İzopropilbenzen",
+      "Propilbenzen",
+      "ters-Bütilbenzen"
+     ],
+     "a": 4,
+     "e": "Benzilik yükseltgenme halkaya doğrudan bağlı karbonun (benzilik karbon) en az bir hidrojen taşımasını gerektirir; tepkime benzilik C–H bağının zayıflığından yararlanır. Toluen, etilbenzen, izopropilbenzen ve propilbenzen bu koşulu sağlar; zincirin uzunluğundan bağımsız olarak hepsi benzoik aside yükseltgenir. ters-Bütilbenzenin benzilik karbonu dört karbona bağlı olduğundan hidrojen taşımaz ve yükseltgenmeye dayanıklıdır. Zincir uzunluğuna göre farklı asit beklemek yaygın bir hatadır.",
+     "l": 2,
+     "k": "Elektrofilik aromatik yer değiştirme ve sübstitüent etkileri (McMurry, Organik Kimya, benzen kimyası bölümü)"
+    },
+    {
+     "q": "Etilmagnezyum bromür susuz eterde etanal ile tepkimeye sokulup ardından seyreltik asitle işlenirse oluşan ürün aşağıdakilerden hangisidir?",
+     "o": [
+      "Bütan-1-ol",
+      "Bütan-2-ol",
+      "2-metilpropan-2-ol",
+      "Bütanon",
+      "Propan-1-ol"
+     ],
+     "a": 1,
+     "e": "Grignard reaktifinin karbanyon benzeri etil grubu, etanalin elektrofilik karbonil karbonuna katılır ve alkoksit oluşur; asitle protonlanma alkolü verir. Yeni C–C bağı karbonil karbonunda oluştuğu için ürün CH₃−CH(OH)−CH₂−CH₃, yani ikincil alkol bütan-2-oldür. Formaldehit birincil, ketonlar tersiyer alkol verir; 2-metilpropan-2-ol metil Grignard ile asetonun ürünüdür. Tepkime bir indirgenme değildir, keton oluşmaz.",
+     "l": 1,
+     "k": "Karbonil kimyası: nükleofilik katılma, açil yer değiştirme, alfa-karbon tepkimeleri (McMurry, Organik Kimya, karbonil bölümleri)"
+    },
+    {
+     "q": "Metil benzoat (C₆H₅COOCH₃) aşırı miktarda fenilmagnezyum bromürle tepkimeye sokulduktan sonra asitle işleniyor. Oluşan ana organik ürün aşağıdakilerden hangisidir?",
+     "o": [
+      "Benzofenon",
+      "Benzil alkol",
+      "Difenilmetanol",
+      "Trifenilmetanol",
+      "Benzoik asit"
+     ],
+     "a": 3,
+     "e": "Grignard ilk olarak esterin karbonil karbonuna katılır; dörtyüzlü ara ürün metoksit kaybederek ketona (benzofenon) dönüşür. Keton esterden daha etkin olduğu için ortamda tutulamaz ve ikinci mol Grignard ile tepkimeye girer; asitle işlem tersiyer alkol olan trifenilmetanolü verir. Benzofenon ara üründür ve aşırı reaktifte birikmez. Difenilmetanol bir aldehit ya da hidrür indirgenmesi gerektirir; benzoik asit ise Grignard ile CO₂'nin ürünüdür.",
+     "l": 3,
+     "k": "Karbonil kimyası: nükleofilik katılma, açil yer değiştirme, alfa-karbon tepkimeleri (McMurry, Organik Kimya, karbonil bölümleri)"
+    },
+    {
+     "q": "Grignard reaktiflerinin hazırlanmasında ve kullanılmasında ortamın susuz olması gerekir. Bunun temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Su, magnezyumu pasifleştirerek oksit tabakası oluşturur",
+      "Su, Grignard reaktifini yükseltgeyerek alkole çevirir",
+      "Grignard reaktifi çok kuvvetli bir baz olduğundan sudan proton koparıp alkana dönüşür",
+      "Su varlığında Grignard reaktifi polimerleşir",
+      "Su, eterin kaynama noktasını yükselterek tepkimeyi durdurur"
+     ],
+     "a": 2,
+     "e": "R−MgX'teki karbon, kısmi eksi yükle karbanyon gibi davranır; konjuge asidi olan alkanın pKa'sı yaklaşık 50 olduğundan su (pKa ≈ 15,7), alkol ve hatta terminal alkinler bu bazı anında protonlar. Örneğin CH₃MgBr suyla metan gazı verir ve reaktif harcanır. Bu nedenle substratta O–H, N–H, S–H ve COOH bulunmamalıdır. Su Grignard reaktifini yükseltgemez; alkol oluşumu ancak oksijenle tepkimede görülür.",
+     "l": 1,
+     "k": "Karbonil kimyası: nükleofilik katılma, açil yer değiştirme, alfa-karbon tepkimeleri (McMurry, Organik Kimya, karbonil bölümleri)"
+    },
+    {
+     "q": "Etil 3-oksobütanoat (CH₃−CO−CH₂−COOCH₂CH₃) metanolde NaBH₄ ile tepkimeye sokulduğunda oluşan ana ürün aşağıdakilerden hangisidir?",
+     "o": [
+      "Bütan-1,3-diol",
+      "3-oksobütan-1-ol",
+      "Etil 3-hidroksibütanoat",
+      "Etil bütanoat",
+      "3-hidroksibütanoik asit"
+     ],
+     "a": 2,
+     "e": "NaBH₄ ılımlı bir hidrür kaynağıdır; aldehit ve ketonları indirger, ester, karboksilik asit ve amitleri indirgemez. Bu nedenle yalnız keton karbonu ikincil alkole dönüşür, ester grubu korunur ve etil 3-hidroksibütanoat oluşur. Bütan-1,3-diol, hem keton hem esteri indirgeyen LiAlH₄'ün ürünüdür. Yalnız esterin indirgenmesi seçicilik sırasını ters çevirir; C=O'nun CH₂'ye indirgenmesi ise Clemmensen ya da Wolff-Kishner koşulları gerektirir.",
+     "l": 2,
+     "k": "Karbonil kimyası: nükleofilik katılma, açil yer değiştirme, alfa-karbon tepkimeleri (McMurry, Organik Kimya, karbonil bölümleri)"
+    },
+    {
+     "q": "Etanal seyreltik NaOH ile soğukta tepkimeye sokulduğunda oluşan aldol ürünü aşağıdakilerden hangisidir?",
+     "o": [
+      "2-hidroksibütanal",
+      "Büt-2-enal",
+      "Bütan-1,3-diol",
+      "Etil etanoat",
+      "3-hidroksibütanal"
+     ],
+     "a": 4,
+     "e": "Baz, etanalin α-hidrojenini kopararak enolat iyonu oluşturur; enolat ikinci bir etanal molekülünün karbonil karbonuna katılır. Oluşan β-hidroksi aldehit 3-hidroksibütanaldir (aldol). Isıtma yapılırsa su kaybıyla konjuge büt-2-enal (krotonaldehit) oluşur; bu soğuk koşulda ana ürün değildir. Hidroksil grubu yeni C–C bağının kurulduğu karbonda, karbonile göre β konumundadır; 2-hidroksi ürün bu nedenle oluşmaz.",
+     "l": 2,
+     "k": "Karbonil kimyası: nükleofilik katılma, açil yer değiştirme, alfa-karbon tepkimeleri (McMurry, Organik Kimya, karbonil bölümleri)"
+    },
+    {
+     "q": "Asetaller ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Aldehit veya ketonun iki eşdeğer alkolle asit katalizörlüğünde tepkimesiyle oluşur.\nII. Bazik ve nükleofilik ortamlarda kararlı olduklarından karbonil grubunu korumada kullanılırlar.\nIII. Polisakkaritlerdeki glikozit bağı bir asetal (ya da ketal) bağıdır.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Asetal oluşumunda önce hemiasetal, ardından asit katalizli su kaybı ve ikinci alkolün katılmasıyla asetal oluşur; tepkime tersinirdir ve su uzaklaştırılarak ürüne kaydırılır. Asetaller baz, Grignard ve hidrürlere karşı tepkimesizdir; bu yüzden etilen glikolle halkalı asetal yapılarak karbonil korunur, sulu asitle geri açılır. Şekerlerin anomerik karbonu ile bir alkolün birleşmesiyle oluşan glikozit bağı da asetaldir. Üç ifade de doğrudur.",
+     "l": 3,
+     "k": "Karbonil kimyası: nükleofilik katılma, açil yer değiştirme, alfa-karbon tepkimeleri (McMurry, Organik Kimya, karbonil bölümleri)"
+    },
+    {
+     "q": "Siklohekzanon hafif asidik ortamda (pH ≈ 4–5) metilaminle (CH₃NH₂) tepkimeye girdiğinde su çıkışıyla oluşan ürün hangi sınıftandır?",
+     "o": [
+      "Enamin",
+      "Amit",
+      "Hemiasetal",
+      "İmin (Schiff bazı)",
+      "Oksim"
+     ],
+     "a": 3,
+     "e": "Birincil amin karbonil karbonuna katılarak karbinolamin ara ürününü oluşturur; asit katalizli su kaybıyla C=N bağı içeren imin oluşur. İkincil aminler azotta ikinci H taşımadığı için C=N kuramaz ve α-karbondan proton kaybıyla enamin verir. Amit oluşumu karboksilik asit türevi gerektirir; oksim, hidroksilaminle (NH₂OH) oluşur. Tepkimenin pH ≈ 4–5'te en hızlı olması, aminin protonlanmadan kalması ile OH'nin protonlanabilmesi arasındaki dengeden kaynaklanır.",
+     "l": 2,
+     "k": "Karbonil kimyası: nükleofilik katılma, açil yer değiştirme, alfa-karbon tepkimeleri (McMurry, Organik Kimya, karbonil bölümleri)"
+    },
+    {
+     "q": "Bir esterin NaOH ile bazik hidrolizi (sabunlaşma) ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Nükleofilik açil yer değiştirme tepkimesidir.\nII. Hidroksitin karbonile katılmasıyla dörtyüzlü bir ara ürün oluşur.\nIII. Asit katalizli hidroliz gibi tersinir bir denge tepkimesidir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Hidroksit, ester karbonil karbonuna katılır ve sp³ karbonlu dörtyüzlü ara ürün oluşur; ara ürün alkoksiti ayırarak karboksilik aside döner. Bu katılma-ayrılma süreci nükleofilik açil yer değiştirmedir. Oluşan karboksilik asit ortamdaki kuvvetli baz alkoksit/hidroksit tarafından hemen karboksilat iyonuna çevrilir; karboksilat nükleofilik saldırıya kapalı olduğundan tepkime pratikte tersinmezdir. Asit katalizli hidroliz ise esterleşmenin tersi olan bir dengedir.",
+     "l": 3,
+     "k": "Karbonil kimyası: nükleofilik katılma, açil yer değiştirme, alfa-karbon tepkimeleri (McMurry, Organik Kimya, karbonil bölümleri)"
+    },
+    {
+     "q": "Aşağıdaki bileşiklerden hangisi bazik ortamda I₂ ile tepkimeye girerek sarı iyodoform (CHI₃) çökeleği verir?",
+     "o": [
+      "Bütan-2-on",
+      "Pentan-3-on",
+      "Propanal",
+      "Benzaldehit",
+      "Propan-1-ol"
+     ],
+     "a": 0,
+     "e": "Haloform testi CH₃−CO− grubunu (ya da yükseltgenince bu grubu veren CH₃−CH(OH)− grubunu) tanır: metil üzerindeki üç α-H bazik ortamda ard arda iyotla yer değiştirir, ardından CI₃⁻ ayrılır ve CHI₃ çöker. Bütan-2-on bir metil ketondur. Pentan-3-on iki etil grubu taşır; propanalın karbonile bağlı grubu etildir. Benzaldehitte α-H yoktur. Propan-1-ol yükseltgendiğinde propanal verdiğinden test olumsuzdur.",
+     "l": 1,
+     "k": "Karbonil kimyası: nükleofilik katılma, açil yer değiştirme, alfa-karbon tepkimeleri (McMurry, Organik Kimya, karbonil bölümleri)"
+    },
+    {
+     "q": "D-glukoz ile D-galaktoz arasındaki stereokimyasal ilişki aşağıdakilerden hangisidir?",
+     "o": [
+      "Birbirinin enantiyomeridir",
+      "C4 epimerleridir; birbirinin diastereomeridir",
+      "C2 epimerleridir; birbirinin anomeridir",
+      "Biri aldoz, diğeri ketoz olan yapı izomerleridir",
+      "Aynı şekerin α ve β anomerleridir"
+     ],
+     "a": 1,
+     "e": "D-glukoz ve D-galaktoz aldoheksozdur ve dört stereomerkezlerinden yalnız C4'te farklı konfigürasyon taşır; tek bir stereomerkezde farklılaşan diastereomerlere epimer denir. D-glukozun C2 epimeri D-mannozdur. Enantiyomer olmaları için tüm stereomerkezlerinin ters olması gerekirdi (L-glukoz). Anomerler halkalı yapıda yalnız C1 (anomerik karbon) bakımından farklıdır. Fruktoz bir ketozdur ve glukozun yapı izomeridir.",
+     "l": 2,
+     "k": "Biyomoleküller: karbonhidratlar, amino asitler, proteinler, lipitler ve nükleik asitler (McMurry, Organik Kimya; Nelson ve Cox, Lehninger Biyokimyanın İlkeleri)"
+    },
+    {
+     "q": "Aşağıdaki karbonhidratlardan hangisi Tollens ve Fehling ayıraçlarıyla olumsuz sonuç veren (indirgen olmayan) bir şekerdir?",
+     "o": [
+      "Glukoz",
+      "Sakkaroz",
+      "Fruktoz",
+      "Maltoz",
+      "Laktoz"
+     ],
+     "a": 1,
+     "e": "İndirgen şekerlerde açık zincirli aldehit biçimine dönüşebilen serbest bir hemiasetal (veya hemiketal) karbonu bulunur. Sakkarozda glukozun anomerik C1'i ile fruktozun anomerik C2'si birbirine glikozit bağıyla bağlandığından serbest anomerik karbon kalmaz ve şeker indirgen değildir. Maltoz ve laktozda ikinci birimin anomerik karbonu serbesttir. Fruktoz ketoz olsa da bazik ortamda enediol üzerinden aldozlara dönüştüğü için Tollens testini olumlu verir.",
+     "l": 1,
+     "k": "Biyomoleküller: karbonhidratlar, amino asitler, proteinler, lipitler ve nükleik asitler (McMurry, Organik Kimya; Nelson ve Cox, Lehninger Biyokimyanın İlkeleri)"
+    },
+    {
+     "q": "Bitki hücre çeperinin ana bileşeni olan ve insanların sindiremediği selülozdaki glukoz birimleri arasındaki bağ aşağıdakilerden hangisidir?",
+     "o": [
+      "α(1→4) glikozit bağı",
+      "α(1→6) glikozit bağı",
+      "α(1→2) glikozit bağı",
+      "β(1→4) glikozit bağı",
+      "Peptit bağı"
+     ],
+     "a": 3,
+     "e": "Selüloz, β-D-glukoz birimlerinin β(1→4) glikozit bağlarıyla bağlandığı dallanmasız, düz zincirli bir polimerdir; zincirler arası hidrojen bağları lifli ve sağlam bir yapı oluşturur. İnsan sindirim enzimleri (amilaz) yalnız α bağlarını kırabildiği için selüloz sindirilemez. Nişastadaki amiloz α(1→4), amilopektin ve glikojen ek olarak dallanma noktalarında α(1→6) bağları içerir. α(1→2) bağı sakkarozdaki glukoz-fruktoz bağına özgüdür.",
+     "l": 1,
+     "k": "Biyomoleküller: karbonhidratlar, amino asitler, proteinler, lipitler ve nükleik asitler (McMurry, Organik Kimya; Nelson ve Cox, Lehninger Biyokimyanın İlkeleri)"
+    },
+    {
+     "q": "Aspartik asidin pKa değerleri α-COOH için 1,88, yan zincir COOH için 3,65 ve α-NH₃⁺ için 9,60'tır. Aspartik asidin izoelektrik noktası (pI) yaklaşık kaçtır?",
+     "o": [
+      "2,77",
+      "1,88",
+      "3,65",
+      "5,03",
+      "6,63"
+     ],
+     "a": 0,
+     "e": "pI, molekülün net yükünün sıfır olduğu pH'dir ve nötr türü çevreleyen iki iyonlaşmanın pKa ortalamasıdır. Aspartik asitte tam protonlu tür +1'dir; α-COOH iyonlaşınca nötr, yan zincir COOH iyonlaşınca −1 olur. Nötr tür bu iki pKa arasındadır: pI = (1,88 + 3,65)/2 ≈ 2,77 (cevap 2,77). Üç pKa'nın ortalaması 5,04'tür ve yanlış yöntemdir; yan zincirle amino grubunun ortalaması 6,63 olup bazik amino asitlerde kullanılan yaklaşımdır.",
+     "l": 3,
+     "k": "Biyomoleküller: karbonhidratlar, amino asitler, proteinler, lipitler ve nükleik asitler (McMurry, Organik Kimya; Nelson ve Cox, Lehninger Biyokimyanın İlkeleri)"
+    },
+    {
+     "q": "Proteinlerin yapısıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Peptit bağı, C–N bağının kısmi çift bağ karakteri nedeniyle düzlemseldir.\nII. α-Heliks yapısında bir kalıntının C=O grubu, dört kalıntı sonraki N–H grubuyla hidrojen bağı yapar.\nIII. Isıyla denatürasyon peptit bağlarını hidroliz ederek birincil yapıyı bozar.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Amit rezonansı nedeniyle peptit bağının C–N'si kısmi çift bağ karakterindedir; Cα–C(O)–N–Cα atomları bir düzlemdedir ve çoğunlukla trans düzendedir. α-Heliks ikincil yapısında i kalıntısının karbonil oksijeni i + 4 kalıntısının amit hidrojeniyle zincir içi hidrojen bağı kurar. Denatürasyon ikincil, üçüncül ve dördüncül yapıyı bozan kovalent olmayan etkileşimlerin kopmasıdır; amino asit dizisi (birincil yapı) korunur. Peptit bağlarının kırılması hidrolizdir.",
+     "l": 2,
+     "k": "Biyomoleküller: karbonhidratlar, amino asitler, proteinler, lipitler ve nükleik asitler (McMurry, Organik Kimya; Nelson ve Cox, Lehninger Biyokimyanın İlkeleri)"
+    },
+    {
+     "q": "Tristearin (gliseril tristearat, M = 891,5 g/mol) yağının 1,00 gramını tamamen sabunlaştırmak için gereken KOH kütlesi (sabunlaşma sayısı) yaklaşık kaç mg'dir? (KOH: 56,1 g/mol)",
+     "o": [
+      "63",
+      "126",
+      "198",
+      "252",
+      "189"
+     ],
+     "a": 4,
+     "e": "Bir triaçilgliserol üç ester bağı taşıdığından 1 mol yağ 3 mol KOH ile sabunlaşır. 1,00 g tristearin 1/891,5 ≈ 1,122·10⁻³ mol'dür; gereken KOH 3·1,122·10⁻³·56,1 g ≈ 0,1888 g, yani yaklaşık 189 mg'dir (cevap 189). 63 mg tek ester bağı, 126 mg iki ester bağı hesabıdır. Sabunlaşma sayısı yağ asidi zincirleri kısaldıkça (mol kütlesi azaldıkça) büyür; bu yüzden tereyağında daha yüksektir.",
+     "l": 3,
+     "k": "Biyomoleküller: karbonhidratlar, amino asitler, proteinler, lipitler ve nükleik asitler (McMurry, Organik Kimya; Nelson ve Cox, Lehninger Biyokimyanın İlkeleri)"
+    },
+    {
+     "q": "Yağ asitleri ve triaçilgliserollerle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Aynı karbon sayısındaki yağ asitlerinde cis çift bağ sayısı arttıkça erime noktası düşer.\nII. Bitkisel yağların kısmi katalitik hidrojenlenmesi sırasında trans yağ asitleri oluşabilir.\nIII. Kolesterol, NaOH ile ısıtıldığında sabun ve gliserol verir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Cis çift bağ zincirde yaklaşık 30°'lik bir bükülme oluşturur; zincirler sıkı istiflenemediği için van der Waals etkileşimleri zayıflar ve erime noktası düşer (stearik asit 70 °C, oleik asit yaklaşık 13 °C). Margarin üretimindeki kısmi hidrojenlemede çift bağların bir kısmı katalizör yüzeyinde izomerleşerek trans biçime geçer. Kolesterol bir steroittir; ester bağı içermediğinden sabunlaşmaz. Sabun ve gliserol yalnız triaçilgliserollerin bazik hidrolizinden oluşur.",
+     "l": 2,
+     "k": "Biyomoleküller: karbonhidratlar, amino asitler, proteinler, lipitler ve nükleik asitler (McMurry, Organik Kimya; Nelson ve Cox, Lehninger Biyokimyanın İlkeleri)"
+    },
+    {
+     "q": "DNA çift sarmalındaki baz eşleşmeleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Adenin-timin çifti üç, guanin-sitozin çifti iki hidrojen bağıyla bağlanır",
+      "Pürinler pürinlerle, pirimidinler pirimidinlerle eşleşir",
+      "Guanin-sitozin çifti üç, adenin-timin çifti iki hidrojen bağıyla bağlanır",
+      "Adenin DNA'da urasille eşleşir",
+      "Baz çiftleri arasında kovalent fosfodiester bağı bulunur"
+     ],
+     "a": 2,
+     "e": "Watson-Crick eşleşmesinde bir pürin bir pirimidinle eşleşir: guanin-sitozin üç, adenin-timin iki hidrojen bağı yapar. Bu nedenle G-C oranı yüksek DNA'nın erime sıcaklığı daha yüksektir. Urasil RNA'da timinin yerini alır. Fosfodiester bağları ardışık nükleotitlerin şeker (2'-deoksiriboz) birimlerini omurgada bağlar; zincirler arası bağlar kovalent değil, hidrojen bağı ve baz istiflenmesi etkileşimleridir.",
+     "l": 1,
+     "k": "Biyomoleküller: karbonhidratlar, amino asitler, proteinler, lipitler ve nükleik asitler (McMurry, Organik Kimya; Nelson ve Cox, Lehninger Biyokimyanın İlkeleri)"
+    },
+    {
+     "q": "Naylon-6,6 polimeri hangi monomerlerin kondenzasyon polimerleşmesiyle elde edilir?",
+     "o": [
+      "Hekzandioik asit (adipik asit) ve hekzan-1,6-diamin",
+      "Kaprolaktam",
+      "Tereftalik asit ve etan-1,2-diol",
+      "Vinil klorür ve stiren",
+      "Hekzan-1,6-diol ve hekzandioik asit"
+     ],
+     "a": 0,
+     "e": "Naylon-6,6 bir poliamittir: altı karbonlu dikarboksilik asit ile altı karbonlu diamin arasında su çıkışıyla amit bağları oluşur; adındaki iki 6 her monomerin karbon sayısını gösterir. Kaprolaktamın halka açılma polimerleşmesi naylon-6'yı verir. Tereftalik asit ve etilen glikol polyester PET'in monomerleridir. Diol ile diasit poliester verir, poliamit vermez. Vinil klorür ve stiren katılma polimerleri oluşturur.",
+     "l": 1,
+     "k": "Sentetik polimerler: katılma ve kondenzasyon polimerleri (McMurry, Organik Kimya, sentetik polimerler bölümü)"
+    },
+    {
+     "q": "Bağıl tepkime yatkınlıklarının birincil : ikincil : tersiyer C–H için 1 : 3,5 : 5 olduğu bir koşulda 2-metilbütan ışıkta Cl₂ ile monoklorlanıyor. Ürünlerin yaklaşık yüzde kaçı 2-kloro-2-metilbütandır?",
+     "o": [
+      "10",
+      "33",
+      "24",
+      "43",
+      "50"
+     ],
+     "a": 2,
+     "e": "2-metilbütanda 9 birincil, 2 ikincil ve 1 tersiyer hidrojen vardır. Her tür için hidrojen sayısı ile bağıl yatkınlık çarpılır: birincil 9·1 = 9, ikincil 2·3,5 = 7, tersiyer 1·5 = 5; toplam 21. Tersiyer ürünün payı 5/21 ≈ %24'tür (cevap 24). %33 ikincil ürünün (2-kloro-3-metilbütan), %43 tüm birincil ürünlerin toplamıdır. Yalnız kararlılığa bakıp tersiyer ürünü baskın sanmak, hidrojen sayısının istatistiksel etkisini unutmaktır.",
+     "l": 3,
+     "k": "Alkanların radikal halojenlenmesi ve seçicilik (McMurry, Organik Kimya, alkil halojenürler bölümü)"
+    },
+    {
+     "q": "Bir öğrenci 'SN2 adındaki 2, tepkimenin iki basamakta gerçekleştiğini gösterir; SN1 ise tek basamaklıdır.' diyor. Öğretmenin bu kavram yanılgısını düzeltirken vurgulaması gereken bilgi aşağıdakilerden hangisidir?",
+     "o": [
+      "Rakam, tepkimedeki ürün sayısını gösterir",
+      "Rakam, nükleofilin yükünü gösterir",
+      "Öğrenci haklıdır; yalnız SN1'in basamak sayısı yanlış söylenmiştir",
+      "Rakam, substratın birincil veya ikincil olduğunu gösterir",
+      "Rakam, hız belirleyen basamağa katılan tanecik sayısını (molekülerliği) gösterir; SN2 tek basamaklı, SN1 iki basamaklıdır"
+     ],
+     "a": 4,
+     "e": "SN1 ve SN2'deki 1 ve 2 tek moleküllü (unimoleküler) ve çift moleküllü (bimoleküler) anlamına gelir; hız belirleyen basamakta yer alan tanecik sayısını ve buna bağlı hız yasasını gösterir. SN2 tek basamaklı eş zamanlı bir tepkimedir, SN1 ise karbokatyon ara ürünlü iki basamaklıdır; öğrencinin önermesi tam tersidir. Rakamın substrat sınıfıyla (1°, 2°) eşleştirilmesi de yaygın bir yanılgıdır; ürün sayısı veya yükle ilgisi yoktur.",
+     "l": 2,
+     "k": "Kimya eğitiminde kavram yanılgıları: tepkime mekanizmaları ve eğri ok gösterimi (Bhattacharyya ve Bodner 2005; Taber 2002)"
+    },
+    {
+     "q": "Bir öğrenci, alkolün protonlanma basamağını gösterirken eğri oku H⁺ iyonundan alkolün oksijenine doğru çiziyor. Öğretmen bu gösterimin hatalı olduğunu belirtiyor. Öğretmenin gerekçesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Eğri oklar atomların hareketini gösterir; ok yalnız ağır atomdan hafif atoma çizilir",
+      "Eğri oklar elektron çiftinin hareketini gösterir; ok elektronca zengin oksijenin ortaklanmamış çiftinden H⁺'ya doğru çizilmelidir",
+      "Protonlanma basamakları mekanizmalarda eğri okla gösterilmez",
+      "Eğri ok yalnız radikal tepkimelerde kullanılır",
+      "Ok yönü önemsizdir; yalnız başlangıç ve son yapı doğru çizilmelidir"
+     ],
+     "a": 1,
+     "e": "Mekanizmalardaki eğri ok, bir elektron çiftinin kaynaktan (ortaklanmamış çift ya da bağ) hedefe hareketini gösterir; atomların hareketini değil. Bu nedenle ok elektronca zengin merkezden (nükleofil/baz) elektronca fakir merkeze (elektrofil/asit) çizilir: oksijenin ortaklanmamış çifti H⁺'ya bağ kurar. Atom hareketini gösteren ok yorumu en yaygın yanılgılardandır. Tek elektron hareketleri radikal tepkimelerde yarım uçlu (olta) oklarla gösterilir.",
+     "l": 2,
+     "k": "Kimya eğitiminde kavram yanılgıları: tepkime mekanizmaları ve eğri ok gösterimi (Bhattacharyya ve Bodner 2005; Taber 2002)"
+    }
+   ]
   }
  ]
 }
