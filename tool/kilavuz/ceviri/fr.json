@@ -47,7 +47,6 @@
  "Aynı ekranı aşağı kaydırdığınızda ek soru paketi, davet ve okul paketi bölümlerini görürsünüz.": "Faites défiler le même écran vers le bas pour voir le pack de questions supplémentaire, les invitations et l'offre école.",
  "Aynı kartta düşünme düzeyini, şekilli soruları ve soruların notun hangi bölümünden geleceğini seçersiniz.": "Dans la même carte, vous choisissez le niveau de réflexion, les questions avec figure et la partie de la note dont viendront les questions.",
  "Aynı okuldan 5 ve daha fazla öğretmen birlikte alırsa %45'e varan indirim.": "Jusqu'à 45 % de réduction si 5 enseignants ou plus d'une même école achètent ensemble.",
- "Aynı sınavda A, B, C gibi farklı kitapçıklar ya da klasik (yazılı) sorular da kullanabilirsiniz. Bunları yine bu ekrandan eklersiniz.": "Dans un même examen, vous pouvez utiliser plusieurs livrets (A, B, C) ou des questions ouvertes. Vous les ajoutez aussi ici.",
  "Aynı sınavı birden çok sınıfa verdiyseniz Okut'a bastığınızda Netice nasıl okutmak istediğinizi sorar.": "Si vous avez donné la même évaluation à plusieurs classes, Netice vous demande comment lire les feuilles quand vous appuyez sur Corriger.",
  "Aynı sınavı birden çok şubede yaptıysanız ana ekrandaki Şube karşılaştırması şubeleri yan yana koyar.": "Si vous avez donné la même épreuve dans plusieurs classes, la Comparaison des classes de l'écran d'accueil les place côte à côte.",
  "Açıkken geometri şekilleri, grafikler, sayı doğruları ve şemalar çizilir ve soruya görsel olarak eklenir.": "Lorsqu'elle est activée, la fonction dessine des figures de géométrie, des graphiques, des droites numériques et des schémas, et les ajoute visuellement à la question.",
@@ -592,5 +591,6 @@
  "Şekiller kitapçıkta, PDF'te ve Word'de soruyla birlikte basılır.": "Les figures sont imprimées avec la question dans le livret, dans le PDF et dans Word.",
  "Şekilli sorular": "Questions avec figure",
  "Şekilli sorular ve konu seçimi": "Questions avec figure et choix du thème",
- "Şube karşılaştırması": "Comparaison des classes"
+ "Şube karşılaştırması": "Comparaison des classes",
+ "Aynı sınavda A, B, C gibi farklı kitapçıklar ya da klasik (yazılı) sorular da kullanabilirsiniz. Bunları yine bu ekrandan eklersiniz. Kitapçık türü ayarında her kitapçık için ya soruların A'daki sırasını ya da kendi cevap anahtarını girersiniz (\"A'yı kopyala\", \"Fotoğraftan oku\"); anahtarı başka bir kitapçığın aynısıysa uyarı çıkar. Sonuç listesinde her kâğıdın kitapçık harfi görünür ve kâğıt ayrıntısındaki \"Değiştir\" ile düzeltilir.": "Dans un même examen, vous pouvez utiliser plusieurs livrets (A, B, C) ou des questions ouvertes. Vous les ajoutez aussi ici. Dans le réglage du type de cahier, vous saisissez pour chaque cahier soit l'ordre des questions dans A, soit son propre corrigé (« Copier A », « Lire depuis une photo ») ; un avertissement s'affiche si un corrigé est identique à celui d'un autre cahier. La lettre du cahier de chaque feuille apparaît dans la liste des résultats et se corrige avec « Remplacer » dans le détail de la feuille."
 }

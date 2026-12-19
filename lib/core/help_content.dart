@@ -76,6 +76,8 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('Sınav ayarlarında "Kitapçık türü"nü açın ve kitapçık sayısını seçin (en fazla 8: A–H).'),
       tr('A dışındaki her kitapçık için soruların A\'daki numaralarını sırayla yazın (veya "Karışık sıra öner").'),
       tr('Öğrenci formunda kendi kitapçığını işaretler; uygulama cevapları kendiliğinden A sırasına çevirir ve doğru anahtarla puanlar.'),
+      tr('Kitapçıkların soruları ayrı basıldıysa her kitapçığın kendi cevap anahtarını yazın: "A\'yı kopyala" ile başlayıp düzeltin ya da "Fotoğraftan oku" ile okutun. Bir kitapçığın anahtarı A\'nın ya da başka bir kitapçığın aynısıysa uyarı çıkar; ortak sınavda anahtar öbür şubelere de yazılır.'),
+      tr('Sonuç listesinde her kâğıdın kitapçık harfi görünür. Kitapçık yanlış okunduysa kâğıdı açıp "Değiştir" ile yeniden okutmadan düzeltin.'),
     ]),
     GuideTopic(tr('Uzun sınavlar (160 soruya kadar)'), [
       tr('Yeni sınavda soru sayısını 100\'ün üstüne çıkarın; en fazla 160 soru olabilir.'),

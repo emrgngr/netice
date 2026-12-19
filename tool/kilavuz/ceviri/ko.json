@@ -47,7 +47,6 @@
  "Aynı ekranı aşağı kaydırdığınızda ek soru paketi, davet ve okul paketi bölümlerini görürsünüz.": "같은 화면을 아래로 내리면 추가 문항 팩, 초대, 학교 패키지가 보입니다.",
  "Aynı kartta düşünme düzeyini, şekilli soruları ve soruların notun hangi bölümünden geleceğini seçersiniz.": "같은 카드에서 사고 수준, 그림 문항, 그리고 문항이 노트의 어느 부분에서 나올지 고릅니다.",
  "Aynı okuldan 5 ve daha fazla öğretmen birlikte alırsa %45'e varan indirim.": "같은 학교 교사 5명 이상이 함께 구매하면 최대 45% 할인.",
- "Aynı sınavda A, B, C gibi farklı kitapçıklar ya da klasik (yazılı) sorular da kullanabilirsiniz. Bunları yine bu ekrandan eklersiniz.": "한 시험에서 A, B, C 같은 여러 문항지나 서술형 문항도 쓸 수 있습니다. 이 화면에서 추가합니다.",
  "Aynı sınavı birden çok sınıfa verdiyseniz Okut'a bastığınızda Netice nasıl okutmak istediğinizi sorar.": "같은 시험을 여러 반에서 치렀다면 스캔을 누를 때 Netice가 어떻게 스캔할지 물어봅니다.",
  "Aynı sınavı birden çok şubede yaptıysanız ana ekrandaki Şube karşılaştırması şubeleri yan yana koyar.": "같은 시험을 여러 반에서 봤다면 홈 화면의 반 비교가 반들을 나란히 놓고 비교합니다.",
  "Açıkken geometri şekilleri, grafikler, sayı doğruları ve şemalar çizilir ve soruya görsel olarak eklenir.": "켜면 기하 도형, 그래프, 수직선, 도식이 그려지고 문항에 그림으로 붙습니다.",
@@ -592,5 +591,6 @@
  "Şekiller kitapçıkta, PDF'te ve Word'de soruyla birlikte basılır.": "그림은 문제지, PDF, Word에서 문항과 함께 인쇄됩니다.",
  "Şekilli sorular": "그림 문항",
  "Şekilli sorular ve konu seçimi": "그림 문항과 단원 선택",
- "Şube karşılaştırması": "반 비교"
+ "Şube karşılaştırması": "반 비교",
+ "Aynı sınavda A, B, C gibi farklı kitapçıklar ya da klasik (yazılı) sorular da kullanabilirsiniz. Bunları yine bu ekrandan eklersiniz. Kitapçık türü ayarında her kitapçık için ya soruların A'daki sırasını ya da kendi cevap anahtarını girersiniz (\"A'yı kopyala\", \"Fotoğraftan oku\"); anahtarı başka bir kitapçığın aynısıysa uyarı çıkar. Sonuç listesinde her kâğıdın kitapçık harfi görünür ve kâğıt ayrıntısındaki \"Değiştir\" ile düzeltilir.": "한 시험에서 A, B, C 같은 여러 문항지나 서술형 문항도 쓸 수 있습니다. 이 화면에서 추가합니다. 책형 설정에서 책형마다 A에서의 문항 순서나 그 책형의 정답을 입력합니다(\"A 복사\", \"사진에서 읽기\"). 정답이 다른 책형과 같으면 경고가 표시됩니다. 각 답안지의 책형 문자는 결과 목록에 표시되며 답안지 상세의 \"대체\"으로 고칠 수 있습니다."
 }

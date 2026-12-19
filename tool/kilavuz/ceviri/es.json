@@ -47,7 +47,6 @@
  "Aynı ekranı aşağı kaydırdığınızda ek soru paketi, davet ve okul paketi bölümlerini görürsünüz.": "Desplázate hacia abajo en la misma pantalla para ver el paquete extra, las invitaciones y el paquete para centros.",
  "Aynı kartta düşünme düzeyini, şekilli soruları ve soruların notun hangi bölümünden geleceğini seçersiniz.": "En la misma tarjeta elige el nivel de pensamiento, las preguntas con figura y de qué parte de la nota vendrán las preguntas.",
  "Aynı okuldan 5 ve daha fazla öğretmen birlikte alırsa %45'e varan indirim.": "Hasta un 45 % de descuento si 5 o más docentes del mismo centro compran juntos.",
- "Aynı sınavda A, B, C gibi farklı kitapçıklar ya da klasik (yazılı) sorular da kullanabilirsiniz. Bunları yine bu ekrandan eklersiniz.": "En un mismo examen puede usar modelos como A, B, C o preguntas abiertas (escritas). También se añaden aquí.",
  "Aynı sınavı birden çok sınıfa verdiyseniz Okut'a bastığınızda Netice nasıl okutmak istediğinizi sorar.": "Si aplicó el mismo examen a varias clases, al pulsar Corregir Netice le pregunta cómo quiere corregir.",
  "Aynı sınavı birden çok şubede yaptıysanız ana ekrandaki Şube karşılaştırması şubeleri yan yana koyar.": "Si hiciste el mismo examen en varias clases, «Comparar grupos» en la pantalla de inicio las pone una al lado de la otra.",
  "Açıkken geometri şekilleri, grafikler, sayı doğruları ve şemalar çizilir ve soruya görsel olarak eklenir.": "Cuando está activado, se dibujan figuras geométricas, gráficas, rectas numéricas y esquemas, y se agregan a la pregunta como imagen.",
@@ -592,5 +591,6 @@
  "Şekiller kitapçıkta, PDF'te ve Word'de soruyla birlikte basılır.": "Las figuras se imprimen en el cuadernillo, en el PDF y en Word junto con la pregunta.",
  "Şekilli sorular": "Preguntas con figura",
  "Şekilli sorular ve konu seçimi": "Preguntas con figura y elección de tema",
- "Şube karşılaştırması": "Comparar grupos"
+ "Şube karşılaştırması": "Comparar grupos",
+ "Aynı sınavda A, B, C gibi farklı kitapçıklar ya da klasik (yazılı) sorular da kullanabilirsiniz. Bunları yine bu ekrandan eklersiniz. Kitapçık türü ayarında her kitapçık için ya soruların A'daki sırasını ya da kendi cevap anahtarını girersiniz (\"A'yı kopyala\", \"Fotoğraftan oku\"); anahtarı başka bir kitapçığın aynısıysa uyarı çıkar. Sonuç listesinde her kâğıdın kitapçık harfi görünür ve kâğıt ayrıntısındaki \"Değiştir\" ile düzeltilir.": "En un mismo examen puede usar modelos como A, B, C o preguntas abiertas (escritas). También se añaden aquí. En el ajuste de tipo de cuadernillo introduces, para cada cuadernillo, el orden de las preguntas en A o su propia clave («Copiar A», «Leer desde foto»); aparece un aviso si una clave es igual a la de otro cuadernillo. La letra del cuadernillo de cada hoja se ve en la lista de resultados y se corrige con «Cambiar» en el detalle de la hoja."
 }
