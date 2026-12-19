@@ -47,7 +47,6 @@
  "Aynı ekranı aşağı kaydırdığınızda ek soru paketi, davet ve okul paketi bölümlerini görürsünüz.": "Прокрутите тот же экран вниз, чтобы увидеть дополнительный пакет вопросов, приглашения и пакет для школы.",
  "Aynı kartta düşünme düzeyini, şekilli soruları ve soruların notun hangi bölümünden geleceğini seçersiniz.": "В одной карточке выберите уровень мышления, вопросы с рисунками и раздел заметки, из которого будут браться вопросы.",
  "Aynı okuldan 5 ve daha fazla öğretmen birlikte alırsa %45'e varan indirim.": "Скидка до 45%, если 5 и более учителей одной школы покупают вместе.",
- "Aynı sınavda A, B, C gibi farklı kitapçıklar ya da klasik (yazılı) sorular da kullanabilirsiniz. Bunları yine bu ekrandan eklersiniz.": "В одной контрольной можно использовать варианты A, B, C или открытые (письменные) вопросы. Они тоже добавляются здесь.",
  "Aynı sınavı birden çok sınıfa verdiyseniz Okut'a bastığınızda Netice nasıl okutmak istediğinizi sorar.": "Если вы давали один тест нескольким классам, после нажатия Проверить Netice спросит, как вы хотите сканировать.",
  "Aynı sınavı birden çok şubede yaptıysanız ana ekrandaki Şube karşılaştırması şubeleri yan yana koyar.": "Если вы проводили одну и ту же работу в нескольких классах, Сравнение классов на главном экране ставит классы рядом.",
  "Açıkken geometri şekilleri, grafikler, sayı doğruları ve şemalar çizilir ve soruya görsel olarak eklenir.": "Когда функция включена, рисуются геометрические фигуры, графики, числовые прямые и схемы и добавляются к вопросу как изображения.",
@@ -592,5 +591,6 @@
  "Şekiller kitapçıkta, PDF'te ve Word'de soruyla birlikte basılır.": "Рисунки печатаются в буклете, в PDF и в Word вместе с вопросом.",
  "Şekilli sorular": "Вопросы с рисунками",
  "Şekilli sorular ve konu seçimi": "Вопросы с рисунками и выбор темы",
- "Şube karşılaştırması": "Сравнение классов"
+ "Şube karşılaştırması": "Сравнение классов",
+ "Aynı sınavda A, B, C gibi farklı kitapçıklar ya da klasik (yazılı) sorular da kullanabilirsiniz. Bunları yine bu ekrandan eklersiniz. Kitapçık türü ayarında her kitapçık için ya soruların A'daki sırasını ya da kendi cevap anahtarını girersiniz (\"A'yı kopyala\", \"Fotoğraftan oku\"); anahtarı başka bir kitapçığın aynısıysa uyarı çıkar. Sonuç listesinde her kâğıdın kitapçık harfi görünür ve kâğıt ayrıntısındaki \"Değiştir\" ile düzeltilir.": "В одной контрольной можно использовать варианты A, B, C или открытые (письменные) вопросы. Они тоже добавляются здесь. В настройке вариантов для каждого варианта вводится либо порядок вопросов в A, либо собственный ключ («Скопировать A», «Считать с фото»); если ключ совпадает с ключом другого варианта, появляется предупреждение. Буква варианта каждого бланка видна в списке результатов и исправляется кнопкой «Заменить» в карточке бланка."
 }

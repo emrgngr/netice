@@ -84,7 +84,7 @@ SAYFALAR = [
              ('yanlis', 'Yanlış götürme', 'İsterseniz "4 yanlış 1 doğruyu götürür" gibi bir kural seçin.'),
              ('form', 'Form türü', 'Öğrencilerin dolduracağı formu seçin. Önerilen Netice formudur.'),
          ],
-         ipucu='Aynı sınavda A, B, C gibi farklı kitapçıklar ya da klasik (yazılı) sorular da kullanabilirsiniz. Bunları yine bu ekrandan eklersiniz.'),
+         ipucu='Aynı sınavda A, B, C gibi farklı kitapçıklar ya da klasik (yazılı) sorular da kullanabilirsiniz. Bunları yine bu ekrandan eklersiniz. Kitapçık türü ayarında her kitapçık için ya soruların A\'daki sırasını ya da kendi cevap anahtarını girersiniz ("A\'yı kopyala", "Fotoğraftan oku"); anahtarı başka bir kitapçığın aynısıysa uyarı çıkar. Sonuç listesinde her kâğıdın kitapçık harfi görünür ve kâğıt ayrıntısındaki "Değiştir" ile düzeltilir.'),
     dict(bolum='3', baslik='Uzun sınavlar (160 soru)', ekran='63_uzun_sinav',
          giris='Bir sınavda 160 soruya kadar soru olabilir. TYT, KPSS ya da tüm AYT gibi uzun sınavlar tek optik forma sığar.',
          adimlar=[
