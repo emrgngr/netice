@@ -1,3 +1,4 @@
+import 'dart:math' as math;
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
@@ -66,8 +67,6 @@ class StatCard extends StatelessWidget {
             if (hint != null) ...[
               const SizedBox(height: 2),
               Text(hint!,
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
                   style: t.textTheme.bodySmall?.copyWith(
                       color: accent == null ? t.colorScheme.onSurface.withValues(alpha: 0.6) : NColors.on(context, accent!))),
             ],
@@ -507,7 +506,7 @@ class _LiveClockState extends State<LiveClock> {
               ..layout();
             final text = tp.width <= c.maxWidth ? long : dmy(_now);
             tp.dispose();
-            return Text(text, maxLines: 1, overflow: TextOverflow.ellipsis, style: style);
+            return Text(text, style: style);
           }),
         ),
         const SizedBox(width: 12),
@@ -678,4 +677,57 @@ class _NumberStepperState extends State<NumberStepper> {
       ]),
     ]);
   }
+}
+
+/// Yazıyı ayrılan yere sığdırır: "…" ile yarım bırakmak yerine gerekirse
+/// yazıyı küçültür (en çok [minScale] oranına kadar), böylece tamamı okunur.
+/// [maxLines] verilirse yazı o kadar satıra sığana dek küçülür (ör. sayfa
+/// başlığı); verilmezse kutunun yüksekliğine göre. İkisi de yoksa düz [Text]
+/// gibi alt satıra geçer.
+class FitText extends StatelessWidget {
+  final String text;
+  final TextStyle? style;
+  final TextAlign textAlign;
+  final double minScale;
+  final int? maxLines;
+  const FitText(this.text, {super.key, this.style, this.textAlign = TextAlign.start, this.minScale = 0.6, this.maxLines});
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(builder: (context, box) {
+        // Üstteki DefaultTextStyle (ör. AppBar) "…" ve tek satır dayatabilir; burada kapatılır.
+        Widget plain() => Text(text, style: style, textAlign: textAlign, softWrap: true, overflow: TextOverflow.clip);
+        if (!box.hasBoundedWidth || (maxLines == null && !box.hasBoundedHeight)) return plain();
+        final base = DefaultTextStyle.of(context).style.merge(style);
+        final size = base.fontSize ?? 14;
+        final scaler = MediaQuery.textScalerOf(context);
+        bool fits(double k) {
+          final tp = TextPainter(
+            text: TextSpan(text: text, style: base.copyWith(fontSize: size * k)),
+            textAlign: textAlign,
+            textDirection: Directionality.of(context),
+            textScaler: scaler,
+            maxLines: maxLines,
+          )..layout(maxWidth: box.maxWidth);
+          final ok = !tp.didExceedMaxLines && (!box.hasBoundedHeight || tp.height <= box.maxHeight);
+          tp.dispose();
+          return ok;
+        }
+
+        var k = 1.0;
+        while (k > minScale && !fits(k)) {
+          k -= 0.05;
+        }
+        if (k < minScale) k = minScale;
+        final ok = fits(k);
+        final lineH = size * k * (base.height ?? 1.25);
+        final byHeight = box.hasBoundedHeight ? math.max(1, (box.maxHeight / scaler.scale(lineH)).floor()) : null;
+        return Text(
+          text,
+          style: (style ?? const TextStyle()).copyWith(fontSize: size * k),
+          textAlign: textAlign,
+          softWrap: true,
+          maxLines: ok ? maxLines : (maxLines == null ? byHeight : math.min(maxLines!, byHeight ?? maxLines!)),
+          overflow: ok ? TextOverflow.clip : TextOverflow.ellipsis,
+        );
+      });
 }

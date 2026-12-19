@@ -35,7 +35,7 @@ class LibraryScreen extends StatelessWidget {
       builder: (context, _) {
         final lib = Library.instance;
         return Scaffold(
-          appBar: AppBar(title: Text(tr('Kütüphane ve podcast'))),
+          appBar: AppBar(title: FitText(tr('Kütüphane ve podcast'), maxLines: 2)),
           floatingActionButton: FloatingActionButton.extended(
             onPressed: () => addNote(context),
             icon: const Icon(Icons.note_add_outlined),
@@ -217,7 +217,7 @@ class _NoteEditorState extends State<_NoteEditor> {
     final c = context.c;
     return Scaffold(
       appBar: AppBar(
-        title: Text(widget.note == null ? tr('Yeni not') : tr('Notu düzenle')),
+        title: FitText(widget.note == null ? tr('Yeni not') : tr('Notu düzenle'), maxLines: 2),
         actions: [TextButton(onPressed: _save, child: Text(tr('Kaydet'))), const SizedBox(width: 8)],
       ),
       body: Center(
@@ -239,7 +239,7 @@ class _NoteEditorState extends State<_NoteEditor> {
                   maxLines: null,
                   textAlignVertical: TextAlignVertical.top,
                   decoration: InputDecoration(
-                    hintText: tr('Notunu buraya yaz ya da yapıştır.\n\nİpucu: Kısa satırlar başlık sayılır; podcast bu başlıklara göre bölümlere ayrılır.'),
+                    hintText: tr('Notunu buraya yaz ya da yapıştır.\n\nİpucu: Kısa satırlar başlık sayılır; podcast bu başlıklara göre bölümlere ayrılır.'), hintMaxLines: 8,
                     filled: true,
                     fillColor: c.card,
                     border: OutlineInputBorder(borderRadius: BorderRadius.circular(14)),
@@ -433,7 +433,7 @@ class _EpisodeCard extends StatelessWidget {
         const SizedBox(width: 14),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(e.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+            Text(e.title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
             const SizedBox(height: 3),
             Text(
               tr('{0} · {1} · {2} bölüm{3}', [tr(e.length.label), fmtDuration(e.estimate.inSeconds), e.chapters.length - 2, done > 0 ? tr(' · %{0} dinlendi', [(done * 100).round()]) : '']),
@@ -470,7 +470,7 @@ class _NoteCard extends StatelessWidget {
         Row(children: [
           Icon(n.file.toLowerCase().endsWith('.pdf') ? Icons.picture_as_pdf_outlined : Icons.description_outlined, color: c.accInk),
           const SizedBox(width: 10),
-          Expanded(child: Text(n.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink))),
+          Expanded(child: Text(n.title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink))),
           PopupMenuButton<String>(
             icon: Icon(Icons.more_vert_rounded, color: c.mute),
             onSelected: (v) async {
@@ -498,20 +498,17 @@ class _NoteCard extends StatelessWidget {
         ]),
         Text(
           n.body.replaceAll(RegExp(r'\s+'), ' '),
-          maxLines: 2,
-          overflow: TextOverflow.ellipsis,
           style: TextStyle(color: c.sub, fontSize: 13, height: 1.35),
         ),
         const SizedBox(height: 10),
-        Text(tr('{0} kelime{1}', [n.words, n.file.isEmpty ? '' : ' · ${n.file}']),
-            maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.mute, fontSize: 12)),
+        Text(tr('{0} kelime{1}', [n.words, n.file.isEmpty ? '' : ' · ${n.file}']), style: TextStyle(color: c.mute, fontSize: 12)),
         const SizedBox(height: 8),
         Row(children: [
           Expanded(
             child: OutlinedButton.icon(
               onPressed: () => makeNoteSummary(context, n),
               icon: const Icon(Icons.auto_awesome_rounded, size: 18),
-              label: Text(Library.instance.summaries.containsKey(n.id) ? tr('Özeti aç') : tr('Özet çıkar'), maxLines: 1, overflow: TextOverflow.ellipsis),
+              label: Text(Library.instance.summaries.containsKey(n.id) ? tr('Özeti aç') : tr('Özet çıkar')),
             ),
           ),
           const SizedBox(width: 8),
@@ -519,7 +516,7 @@ class _NoteCard extends StatelessWidget {
             child: FilledButton.icon(
               onPressed: () => makePodcast(context, note: n),
               icon: const Icon(Icons.headphones_rounded, size: 18),
-              label: Text(tr('Podcast yap'), maxLines: 1, overflow: TextOverflow.ellipsis),
+              label: Text(tr('Podcast yap')),
             ),
           ),
         ]),

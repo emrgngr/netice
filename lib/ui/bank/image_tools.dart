@@ -170,7 +170,7 @@ class _CropScreenState extends State<CropScreen> {
     final p = widget.pages[_page];
     return Scaffold(
       appBar: AppBar(
-        title: Text(tr('Bölgeyi seçin')),
+        title: FitText(tr('Bölgeyi seçin'), maxLines: 2),
         actions: [
           TextButton(onPressed: _busy ? null : () => _done(true), child: Text(tr('Tümü'))),
           const SizedBox(width: 4),

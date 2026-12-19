@@ -79,12 +79,10 @@ class _PodcastScreenState extends State<PodcastScreen> {
           child: Center(
             child: AnimatedSwitcher(
               duration: const Duration(milliseconds: 300),
-              child: Text(
+              child: FitText(
                 line.text,
                 key: ValueKey('$ch/$ln'),
                 textAlign: TextAlign.center,
-                maxLines: 6,
-                overflow: TextOverflow.ellipsis,
                 style: TextStyle(
                   color: line.second && lib.twoVoices ? const Color(0xFFFBCFE8) : Colors.white,
                   fontSize: 19,
@@ -203,7 +201,7 @@ class _PodcastScreenState extends State<PodcastScreen> {
     );
 
     return Scaffold(
-      appBar: AppBar(title: Text(e.title, maxLines: 1, overflow: TextOverflow.ellipsis)),
+      appBar: AppBar(title: FitText(e.title, maxLines: 2)),
       body: wide
           ? Center(
               child: ConstrainedBox(

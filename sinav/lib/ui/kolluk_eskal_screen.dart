@@ -81,7 +81,7 @@ class _KollukEskalScreenState extends State<KollukEskalScreen> {
   Widget build(BuildContext context) {
     final c = context.c;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Gözlem ve eşkal hafızası'))),
+      appBar: AppBar(title: FitText(tr('Gözlem ve eşkal hafızası'), maxLines: 2)),
       body: switch (_asama) {
         _Asama.secim => _secim(c),
         _Asama.goster => _goster(c),

@@ -74,7 +74,7 @@ class _SheetImageScreenState extends State<SheetImageScreen> {
     final muted = Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.6);
     return Scaffold(
       appBar: AppBar(
-        title: Text(st?.fullName ?? tr('İşaretli kâğıt')),
+        title: FitText(st?.fullName ?? tr('İşaretli kâğıt'), maxLines: 2),
         actions: [IconButton(tooltip: tr('Paylaş'), onPressed: _share, icon: const Icon(Icons.ios_share_rounded))],
       ),
       body: FutureBuilder<List<int>>(

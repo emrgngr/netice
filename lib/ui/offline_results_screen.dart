@@ -206,7 +206,7 @@ class _OfflineResultsScreenState extends State<OfflineResultsScreen> {
 
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.offline),
-      appBar: AppBar(title: Text(tr('Telefonsuz sonuç dağıtımı'))),
+      appBar: AppBar(title: FitText(tr('Telefonsuz sonuç dağıtımı'), maxLines: 2)),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 12, 16, 32), children: [
         Card(
           color: t.colorScheme.secondaryContainer,

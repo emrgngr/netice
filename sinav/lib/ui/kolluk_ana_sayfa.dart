@@ -210,7 +210,7 @@ class _Gorevim extends StatelessWidget {
                   alignment: Alignment.centerLeft,
                   child: Text(v, maxLines: 1, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 17)),
                 ),
-                Text(l, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: Colors.white.withValues(alpha: .78), fontSize: 11.5)),
+                Text(l, style: TextStyle(color: Colors.white.withValues(alpha: .78), fontSize: 11.5)),
               ]),
             ),
           ]),
@@ -237,7 +237,7 @@ class _Gorevim extends StatelessWidget {
                 Icon(rolSimge(rolId), color: _altin, size: 20),
                 const SizedBox(width: 6),
                 Flexible(
-                  child: Text(rolAdi(rolId), maxLines: 2, overflow: TextOverflow.ellipsis,
+                  child: Text(rolAdi(rolId),
                       style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 20, height: 1.2)),
                 ),
               ]),
@@ -313,8 +313,6 @@ class _Kisayollar extends StatelessWidget {
                       const SizedBox(height: 8),
                       Text(ad,
                           textAlign: TextAlign.center,
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
                           style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13, height: 1.15)),
                     ]),
                   ),
@@ -350,7 +348,7 @@ Future<void> gorevSec(BuildContext context) => showModalBottomSheet(
                 selectedTileColor: c.accSoft,
                 leading: Icon(rolSimge(r.id), color: c.accInk),
                 title: Text(rolAdi(r.id), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
-                subtitle: Text(rolAciklama(r.id), maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5)),
+                subtitle: Text(rolAciklama(r.id), style: TextStyle(color: c.sub, fontSize: 12.5)),
                 trailing: r.id == secili ? Icon(Icons.check_circle_rounded, color: c.accInk) : null,
                 onTap: () {
                   p.setKollukRol(r.id);
@@ -377,7 +375,7 @@ class _HizliCevap extends StatelessWidget {
           Icon(Icons.bolt_rounded, color: c.accInk),
           const SizedBox(width: 8),
           Expanded(
-            child: Text(tr('Hızlı cevap'), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: c.ink)),
+            child: Text(tr('Hızlı cevap'), style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: c.ink)),
           ),
           const SizedBox(width: 8),
           Pill(tr('İnternetsiz')),
@@ -389,7 +387,7 @@ class _HizliCevap extends StatelessWidget {
           onSubmitted: (s) => s.trim().isEmpty ? null : ac(s.trim()),
           decoration: InputDecoration(
             prefixIcon: const Icon(Icons.search_rounded),
-            hintText: tr('Sor: gözaltı süresi, ifade alma, kimlik sorma…'),
+            hintText: tr('Sor: gözaltı süresi, ifade alma, kimlik sorma…'), hintMaxLines: 8,
           ),
         ),
         const SizedBox(height: 10),
@@ -420,7 +418,7 @@ class _MaddeKarti extends StatelessWidget {
           Expanded(child: Text(hap.front, style: TextStyle(fontWeight: FontWeight.w900, color: c.ink, fontSize: 15.5))),
         ]),
         const SizedBox(height: 8),
-        Text(hap.back, maxLines: 7, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.ink, height: 1.45)),
+        Text(hap.back, style: TextStyle(color: c.ink, height: 1.45)),
         if (konu != null) ...[
           const SizedBox(height: 8),
           Text(konu!.title, style: TextStyle(color: c.sub, fontSize: 12.5, fontWeight: FontWeight.w700)),
@@ -447,7 +445,7 @@ class KollukSahaKartlariScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.c;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Saha kartları'))),
+      appBar: AppBar(title: FitText(tr('Saha kartları'), maxLines: 2)),
       body: PageBody(max: 1000, children: [
         Text(tr('Görevde en çok başvurulan durumlar: dayanak maddesiyle kısa bilgi, konunun tamamı ve resmî metin.'), style: TextStyle(color: c.sub, height: 1.4)),
         const SizedBox(height: 12),

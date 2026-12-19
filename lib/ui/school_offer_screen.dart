@@ -100,7 +100,7 @@ class _SchoolOfferScreenState extends State<SchoolOfferScreen> {
     final custom = _teachers >= SchoolPackage.customFrom;
     final pct = (SchoolPackage.discountFor(_teachers) * 100).round();
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Okul / zümre paketi'))),
+      appBar: AppBar(title: FitText(tr('Okul / zümre paketi'), maxLines: 2)),
       bottomNavigationBar: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),

@@ -17,7 +17,7 @@ import 'service_cards.dart' show RoundedPanel;
 import 'theme.dart';
 import 'ad_slot.dart';
 import '../core/ads.dart';
-import 'widgets.dart' show SectionTitle, errorText, toast;
+import 'widgets.dart' show FitText, SectionTitle, errorText, toast;
 
 /// Toplu optik form: birden çok ders ve sınıf için isimli formları tek
 /// seferde üretir. Dersler ve sınıflar seçim daireli kartlarla seçilir;
@@ -101,7 +101,7 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
           padding: const EdgeInsets.only(bottom: 10),
           child: TextField(
             onChanged: (v) => setState(() => _query = v),
-            decoration: InputDecoration(isDense: true, prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Derslerde ara…')),
+            decoration: InputDecoration(isDense: true, prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Derslerde ara…'), hintMaxLines: 8),
           ),
         ),
       if (groups.isEmpty)
@@ -292,7 +292,7 @@ class _BatchFormsScreenState extends State<BatchFormsScreen> {
 
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.batchForms),
-      appBar: AppBar(title: Text(tr('Toplu optik form'))),
+      appBar: AppBar(title: FitText(tr('Toplu optik form'), maxLines: 2)),
       body: LayoutBuilder(builder: (context, c) {
         if (c.maxWidth >= 900) {
           return Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -563,8 +563,6 @@ class PickCard extends StatelessWidget {
                     ],
                     Expanded(
                       child: Text(title,
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
                           style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
                     ),
                   ]),
@@ -573,7 +571,7 @@ class PickCard extends StatelessWidget {
                     Text(subtitle, style: t.textTheme.bodySmall?.copyWith(color: muted)),
                   ],
                   if (detail.isNotEmpty)
-                    Text(detail, maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall?.copyWith(color: muted)),
+                    Text(detail, style: t.textTheme.bodySmall?.copyWith(color: muted)),
                 ]),
               ),
             ]),

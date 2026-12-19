@@ -291,7 +291,7 @@ class _NewExamScreenState extends State<NewExamScreen> {
         textInputAction: TextInputAction.done,
         decoration: InputDecoration(
           labelText: all.isEmpty ? tr('Sınıf / şube') : tr('Başka sınıf / şube ekle'),
-          hintText: tr('ör. 9-A, 9-B, 9-C'),
+          hintText: tr('ör. 9-A, 9-B, 9-C'), hintMaxLines: 8,
           helperText: tr('Birden çok sınıf için virgülle ayırın.'),
           suffixIcon: IconButton(
             tooltip: tr('Ekle'),
@@ -316,7 +316,7 @@ class _NewExamScreenState extends State<NewExamScreen> {
     final t = Theme.of(context);
     final letterMax = letter(_choices - 1);
     return Scaffold(
-      appBar: AppBar(title: Text(widget.official == null ? tr('Yeni sınav') : tr('MEBİ / ÖSYM denemesi'))),
+      appBar: AppBar(title: FitText(widget.official == null ? tr('Yeni sınav') : tr('MEBİ / ÖSYM denemesi'), maxLines: 2)),
       bottomNavigationBar: AdBottomBar(page: AdPage.newExam, child: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 12),
@@ -340,7 +340,7 @@ class _NewExamScreenState extends State<NewExamScreen> {
               OfficialExamBanner(exam: widget.official!),
               const SizedBox(height: 12),
             ],
-            TextField(controller: _name, decoration: InputDecoration(labelText: tr('Sınav adı'), hintText: tr('ör. Fizik Quiz 3'))),
+            TextField(controller: _name, decoration: InputDecoration(labelText: tr('Sınav adı'), hintText: tr('ör. Fizik Quiz 3'), hintMaxLines: 8)),
             if (widget.official == null && officialSourcesFor(StoreScope.of(context).school))
               Align(
                 alignment: AlignmentDirectional.centerStart,
@@ -528,7 +528,7 @@ class _NewExamScreenState extends State<NewExamScreen> {
               minLines: 2,
               maxLines: 8,
               decoration: InputDecoration(
-                hintText: tr('1-5 Hareket\n6-10 Kuvvet'),
+                hintText: tr('1-5 Hareket\n6-10 Kuvvet'), hintMaxLines: 8,
                 helperText: tr('Her satıra soru aralığı ve konu adı yazın. Yüklediğiniz belgede konu dağılımı varsa buraya kendiliğinden yerleşir. Raporda konu bazlı başarı gösterilir.'),
                 helperMaxLines: 3,
               ),

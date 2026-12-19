@@ -207,7 +207,7 @@ class _EditorSheetState extends State<_EditorSheet> {
                 textInputAction: TextInputAction.search,
                 style: TextStyle(color: c.ink),
                 decoration: InputDecoration(
-                  hintText: tr('Sınav ara: KPSS, YKS, IELTS, ehliyet…'),
+                  hintText: tr('Sınav ara: KPSS, YKS, IELTS, ehliyet…'), hintMaxLines: 8,
                   hintStyle: TextStyle(color: c.mute),
                   prefixIcon: Icon(Icons.search_rounded, color: c.sub),
                   suffixIcon: q.isEmpty ? null : IconButton(tooltip: tr('Temizle'), onPressed: _q.clear, icon: Icon(Icons.close_rounded, color: c.sub)),
@@ -372,7 +372,7 @@ class _ResultRow extends StatelessWidget {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text('$region${exam.name}', style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
             const SizedBox(height: 2),
-            Text(examLine(exam), maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12.5, color: c.sub)),
+            Text(examLine(exam), style: TextStyle(fontSize: 12.5, color: c.sub)),
           ]),
         ),
         const SizedBox(width: 10),

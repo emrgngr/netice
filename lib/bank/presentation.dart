@@ -626,7 +626,7 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
     final shown = {for (final d in out) ...[d.text, ...d.points].map(stripEmphasis)};
     final left = <String>[
       for (final f in [...bullets, ...steps, ...sentences])
-        if (f.length >= 15 && !usedSentences.any((u) => u.contains(f) || f.contains(u)) && (o.style == DeckStyle.ozet || !_isWarn(f)) && !shown.any((x) => x.startsWith(_short(f, 60).replaceAll('…', ''))))
+        if (f.length >= 15 && !usedSentences.any((u) => u.contains(f) || f.contains(u)) && (o.style == DeckStyle.ozet || !_isWarn(f)) && !shown.any((x) => x.startsWith(_head(f, 60))))
           _short(f, 120),
     ];
     if (left.isNotEmpty) spare.add((title, left));
@@ -902,13 +902,24 @@ String _highlight(String s, Map<String, int> f) {
   return '${s.substring(0, i)}**$best**${s.substring(i + best.length)}';
 }
 
-/// Uzun cümleyi kelime sınırından kısaltır.
+/// Uzun cümleyi kısaltır; yazı yarım ("…") kalmasın diye önce cümle/yan cümle
+/// sınırında keser. Slayt, sığmayan yazıyı zaten küçülterek tamamını gösterir;
+/// bu yüzden sınırın 2 katına kadar yazı olduğu gibi kalır.
 String _short(String s, int max) {
   final t = s.trim();
-  if (t.length <= max) return t;
-  var cut = t.lastIndexOf(' ', max - 1);
-  if (cut < max ~/ 2) cut = max - 1;
+  final lim = max * 2;
+  if (t.length <= lim) return t;
+  final end = RegExp(r'[.!?;:](?=\s)').allMatches(t).map((m) => m.end).where((e) => e >= max ~/ 2 && e <= lim).lastOrNull;
+  if (end != null) return t.substring(0, end).trim();
+  var cut = t.lastIndexOf(' ', lim - 1);
+  if (cut < max) cut = lim - 1;
   return '${t.substring(0, cut).replaceAll(RegExp(r'[,;:\s]+$'), '')}…';
+}
+
+/// Tekrar denetimi için cümlenin başı (kısaltma işareti olmadan).
+String _head(String s, int n) {
+  final t = s.trim();
+  return t.length <= n ? t : t.substring(0, n);
 }
 
 // ———————————————————————————— Yapay zekâyla sunum

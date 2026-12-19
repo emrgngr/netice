@@ -268,7 +268,7 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                   icon: const Icon(Icons.close_rounded),
                   onPressed: () => setState(_selected.clear),
                 ),
-                title: Text('${_selected.length} seçili'),
+                title: FitText('${_selected.length} seçili', maxLines: 2),
                 actions: [
                   IconButton(
                     tooltip: 'Tümünü seç',
@@ -436,12 +436,8 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                               children: [
                                 AdPhoneMock(placement: p, width: 52, filled: false),
                                 const SizedBox(height: 5),
-                                Text(
-                                  p.title.split(' · ').first.toUpperCase(),
-                                  maxLines: 2,
-                                  textAlign: TextAlign.center,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: TextStyle(color: muted, fontSize: 9.5, fontWeight: FontWeight.w700),
+                                Expanded(
+                                  child: FitText(p.title.split(' · ').first.toUpperCase(), textAlign: TextAlign.center, minScale: 0.7, style: TextStyle(color: muted, fontSize: 9.5, fontWeight: FontWeight.w700)),
                                 ),
                               ],
                             ),
@@ -553,14 +549,10 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                               ),
                             ],
                           ),
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
                         ),
                         if (a.name.isNotEmpty)
                           Text(
                             a.name,
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
                             style: const TextStyle(fontWeight: FontWeight.w700),
                           ),
                         Text(
@@ -607,8 +599,6 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                         if (a.link.isNotEmpty)
                           Text(
                             a.link,
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
                             style: TextStyle(color: muted, fontSize: 11.5),
                           ),
                         if (chips.isNotEmpty)
@@ -644,8 +634,6 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                   Expanded(
                     child: Text(
                       a.active ? 'Yayında' : 'Durdu',
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
                       style: TextStyle(color: muted),
                     ),
                   ),
@@ -781,8 +769,9 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                   initialValue: s.whatsapp,
                   keyboardType: TextInputType.phone,
                   decoration: const InputDecoration(
-                    labelText: 'WhatsApp numarası (isteğe bağlı)',
-                    hintText: '905xxxxxxxxx',
+                    labelText: 'WhatsApp numarası',
+                    helperText: 'İsteğe bağlı',
+                    hintText: '905xxxxxxxxx', hintMaxLines: 8,
                     prefixIcon: Icon(Icons.chat_rounded),
                     border: OutlineInputBorder(),
                   ),
@@ -829,7 +818,7 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                     keyboardType: TextInputType.url,
                     decoration: InputDecoration(
                       labelText: n.label,
-                      hintText: n == SocialNetwork.youtube ? '@neticeoptik' : 'neticeoptik',
+                      hintText: n == SocialNetwork.youtube ? '@neticeoptik' : 'neticeoptik', hintMaxLines: 8,
                       prefixIcon: Padding(padding: const EdgeInsets.all(10), child: SocialIcon(n, size: 24)),
                       border: const OutlineInputBorder(),
                       helperText: (s.social[n.key] ?? '').isEmpty ? null : s.social[n.key],
@@ -1696,7 +1685,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
                                 color: _slideLinks[i].isEmpty ? muted : NColors.emerald,
                               ),
                               prefixIconConstraints: const BoxConstraints(minWidth: 30, minHeight: 30),
-                              hintText: 'Satış sayfası adresi',
+                              hintText: 'Satış sayfası adresi', hintMaxLines: 8,
                               hintStyle: TextStyle(fontSize: 12, color: muted),
                               contentPadding: const EdgeInsets.symmetric(horizontal: 6, vertical: 9),
                             ),
@@ -1795,8 +1784,6 @@ class _AdEditScreenState extends State<AdEditScreen> {
                             Expanded(
                               child: Text(
                                 st.label,
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
                                 style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12.5),
                               ),
                             ),
@@ -1997,7 +1984,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
         : Ad(id: _id, type: _type, media: _media!, format: _format);
     return Scaffold(
       appBar: AppBar(
-        title: Text(widget.ad == null ? 'Yeni reklam' : 'Reklamı düzenle'),
+        title: FitText(widget.ad == null ? 'Yeni reklam' : 'Reklamı düzenle', maxLines: 2),
         actions: [
           Padding(
             padding: const EdgeInsets.only(right: 12),
@@ -2083,7 +2070,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
                   controller: _url,
                   decoration: const InputDecoration(
                     labelText: 'ya da dosya adresi (isteğe bağlı)',
-                    hintText: 'https://…/reklam.jpg veya .mp4',
+                    hintText: 'https://…/reklam.jpg veya .mp4', hintMaxLines: 8,
                     border: OutlineInputBorder(),
                   ),
                 ),
@@ -2098,7 +2085,8 @@ class _AdEditScreenState extends State<AdEditScreen> {
               TextField(
                 controller: _name,
                 decoration: const InputDecoration(
-                  labelText: 'Reklam / firma adı (yalnızca siz görürsünüz)',
+                  labelText: 'Reklam / firma adı',
+                  helperText: 'Yalnızca siz görürsünüz',
                   border: OutlineInputBorder(),
                 ),
               ),
@@ -2108,7 +2096,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
                 keyboardType: TextInputType.url,
                 decoration: const InputDecoration(
                   labelText: 'Dokununca açılacak adres (isteğe bağlı)',
-                  hintText: 'https://www.ornek.com/kampanya',
+                  hintText: 'https://www.ornek.com/kampanya', hintMaxLines: 8,
                   border: OutlineInputBorder(),
                 ),
               ),
@@ -2140,7 +2128,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
                 onChanged: (_) => setState(() {}),
                 decoration: const InputDecoration(
                   labelText: 'Görsel üstünde düğme (isteğe bağlı)',
-                  hintText: 'Örn. Hemen al',
+                  hintText: 'Örn. Hemen al', hintMaxLines: 8,
                   border: OutlineInputBorder(),
                 ),
               ),
@@ -2158,7 +2146,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
                 maxLength: 20,
                 decoration: const InputDecoration(
                   labelText: 'İndirim kodu (isteğe bağlı)',
-                  hintText: 'Örn. NETICE15',
+                  hintText: 'Örn. NETICE15', hintMaxLines: 8,
                   helperText: 'Görselin üstünde çıkar; kullanıcı dokununca kod kopyalanır.',
                   border: OutlineInputBorder(),
                 ),
@@ -2349,7 +2337,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
                 textCapitalization: TextCapitalization.characters,
                 decoration: const InputDecoration(
                   labelText: 'Ülkeler (isteğe bağlı)',
-                  hintText: 'TR, AZ, DE',
+                  hintText: 'TR, AZ, DE', hintMaxLines: 8,
                   helperText: 'İki harfli ülke kodlarını virgülle yazın. Boşsa tüm ülkeler.',
                   border: OutlineInputBorder(),
                 ),

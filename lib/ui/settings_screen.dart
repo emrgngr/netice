@@ -127,7 +127,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             minLines: 5,
             maxLines: 10,
             decoration: InputDecoration(
-              hintText: tr('Ne iyi çalıştı, ne zorladı, ne eksik? Okunamayan bir kâğıt olduysa ne olduğunu yazın.'),
+              hintText: tr('Ne iyi çalıştı, ne zorladı, ne eksik? Okunamayan bir kâğıt olduysa ne olduğunu yazın.'), hintMaxLines: 8,
             ),
           ),
         ),
@@ -150,7 +150,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
   void _openText(String title, String text) => Navigator.of(context).push(MaterialPageRoute(
         builder: (_) => Scaffold(
-          appBar: AppBar(title: Text(title)),
+          appBar: AppBar(title: FitText(title, maxLines: 2)),
           body: SelectionArea(
             child: ListView(padding: EdgeInsets.fromLTRB(20, 8, 20, 40 + MediaQuery.paddingOf(context).bottom), children: [
               for (final para in text.split('\n\n'))
@@ -247,7 +247,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
         );
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Ayarlar'))),
+      appBar: AppBar(title: FitText(tr('Ayarlar'), maxLines: 2)),
       body: Watermark(
         child: SectionedList(padding: EdgeInsets.fromLTRB(16, 8, 16, 40 + MediaQuery.paddingOf(context).bottom), children: [
           SectionTitle(tr('Dil')),
@@ -729,8 +729,6 @@ class _MelodyOption extends StatelessWidget {
               const SizedBox(height: 4),
               Text(
                 label,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
                 style: TextStyle(fontWeight: FontWeight.w700, fontSize: 13.5, color: fg),
               ),
             ],

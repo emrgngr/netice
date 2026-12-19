@@ -235,7 +235,7 @@ class MevzuatBanner extends StatelessWidget {
 
   static String _short(String s) {
     final t = s.trim();
-    return t.length <= 160 ? t : '${t.substring(0, 157).trimRight()}…';
+    return t;
   }
 }
 

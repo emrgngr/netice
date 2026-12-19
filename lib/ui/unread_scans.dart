@@ -307,7 +307,7 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
 
     return Scaffold(
       appBar: AppBar(
-          title: Text(_show == UnreadScansScreen.showReview ? tr('Kontrol bekleyen kâğıtlar') : tr('Okunamayan kâğıtlar'))),
+          title: FitText(_show == UnreadScansScreen.showReview ? tr('Kontrol bekleyen kâğıtlar') : tr('Okunamayan kâğıtlar'), maxLines: 2)),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 32), children: [
         Text(
           tr('Okunamayan kâğıtlar burada görüntüsüyle saklanır: yeniden okutabilir ya da cevaplarını elle girebilirsiniz. Kontrol bekleyen kâğıtlar ve kâğıdı okutulmayan öğrenciler de sınıf ve derse göre listelenir.'),
@@ -517,8 +517,7 @@ class FilterMenu extends StatelessWidget {
           Icon(icon, size: 18, color: on ? t.colorScheme.primary : null),
           const SizedBox(width: 6),
           Flexible(
-            child: Text(compact ? shown : '$label: $shown',
-                maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
+            child: Text(compact ? shown : '$label: $shown', style: const TextStyle(fontWeight: FontWeight.w700)),
           ),
           const Icon(Icons.arrow_drop_down_rounded),
         ]),
@@ -752,17 +751,16 @@ class UnreadThumb extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.fromLTRB(8, 6, 8, 8),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(scan.source, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12)),
+                Text(scan.source, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12)),
                 Row(children: [
                   Icon(causeIcon(causeOf(scan)), size: 14, color: NColors.readable(NColors.coral, dark: t.brightness == Brightness.dark)),
                   const SizedBox(width: 4),
                   Expanded(
-                    child: Text(tr(causeOf(scan).title),
-                        maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall?.copyWith(fontWeight: FontWeight.w800)),
+                    child: Text(tr(causeOf(scan).title), style: t.textTheme.bodySmall?.copyWith(fontWeight: FontWeight.w800)),
                   ),
                 ]),
                 const SizedBox(height: 4),
-                FixLine(text: causeOf(scan).fixes.first, maxLines: 4),
+                FixLine(text: causeOf(scan).fixes.first),
               ]),
             ),
           ]),
@@ -789,18 +787,16 @@ class UnreadTile extends StatelessWidget {
               height: 58,
               child: _FullFormTap(onTap: () => openUnreadForm(context, scan, exam, studentId: studentId), small: true, child: UnreadImage(scan: scan))),
         ),
-        title: Text(scan.source, maxLines: 1, overflow: TextOverflow.ellipsis),
+        title: Text(scan.source),
         subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text.rich(
             TextSpan(children: [
               TextSpan(text: tr(causeOf(scan).title), style: const TextStyle(fontWeight: FontWeight.w800)),
               TextSpan(text: ' · ${L10n.date(scan.time)} ${_hm(scan.time)}'),
             ]),
-            maxLines: 2,
-            overflow: TextOverflow.ellipsis,
           ),
           const SizedBox(height: 2),
-          FixLine(text: causeOf(scan).fixes.first, maxLines: 3),
+          FixLine(text: causeOf(scan).fixes.first),
         ]),
         trailing: const Icon(Icons.chevron_right_rounded),
         onTap: () => UnreadScanScreen.open(context, scan, studentId: studentId),
@@ -1345,7 +1341,7 @@ class _UnreadScanScreenState extends State<UnreadScanScreen> {
       ),
     ]);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Okunamayan kâğıt'))),
+      appBar: AppBar(title: FitText(tr('Okunamayan kâğıt'), maxLines: 2)),
       body: wide
           ? Row(children: [Expanded(flex: 3, child: image), SizedBox(width: 380, child: info)])
           : Column(children: [SizedBox(height: MediaQuery.sizeOf(context).height * 0.42, child: image), Expanded(child: info)]),
@@ -1732,15 +1728,14 @@ class _ManualEntryScreenState extends State<ManualEntryScreen> {
       DropdownButtonFormField<String>(
         initialValue: _student,
         isExpanded: true,
-        decoration: InputDecoration(isDense: true, hintText: tr('Öğrenci seçin')),
+        decoration: InputDecoration(isDense: true, hintText: tr('Öğrenci seçin'), hintMaxLines: 8),
         items: [
-          for (final s in missing) DropdownMenuItem(value: s.id, child: Text('${s.number} · ${s.fullName} · ${s.className}', overflow: TextOverflow.ellipsis)),
+          for (final s in missing) DropdownMenuItem(value: s.id, child: FitText('${s.number} · ${s.fullName} · ${s.className}')),
           for (final s in all)
             if (!missing.contains(s))
               DropdownMenuItem(
                 value: s.id,
-                child: Text('${s.number} · ${s.fullName} · ${s.className} (${tr('okundu')})',
-                    overflow: TextOverflow.ellipsis, style: TextStyle(color: t.colorScheme.onSurface.withValues(alpha: 0.6))),
+                child: FitText('${s.number} · ${s.fullName} · ${s.className} (${tr('okundu')})', style: TextStyle(color: t.colorScheme.onSurface.withValues(alpha: 0.6))),
               ),
         ],
         onChanged: (v) => setState(() => _student = v),
@@ -1819,7 +1814,7 @@ class _ManualEntryScreenState extends State<ManualEntryScreen> {
             child: Center(child: Padding(padding: const EdgeInsets.all(8), child: UnreadImage(scan: widget.from!, fit: BoxFit.contain))),
           );
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Cevapları elle gir'))),
+      appBar: AppBar(title: FitText(tr('Cevapları elle gir'), maxLines: 2)),
       body: img == null
           ? Center(child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 620), child: form))
           : wide
@@ -1875,7 +1870,7 @@ class SheetQuestionPreview extends StatelessWidget {
       child: InkWell(
         onTap: () => Navigator.of(context).push(MaterialPageRoute(
           builder: (_) => Scaffold(
-            appBar: AppBar(title: Text(tr('Kâğıdın tamamı'))),
+            appBar: AppBar(title: FitText(tr('Kâğıdın tamamı'), maxLines: 2)),
             body: ZoomableImageView(
               child: Center(
                 child: Padding(
@@ -1979,7 +1974,7 @@ String reviewTitle(AppStore store, Sheet s) {
 /// Kontrol ekranını bu kâğıttan başlatır.
 Future<void> openReviewOf(BuildContext context, Exam exam, Sheet sheet) => Navigator.of(context).push(MaterialPageRoute(
       builder: (_) => Scaffold(
-        appBar: AppBar(title: Text('${exam.className} · ${exam.name}')),
+        appBar: AppBar(title: FitText('${exam.className} · ${exam.name}', maxLines: 2)),
         body: SafeArea(top: false, child: ReviewList(exam: exam, first: sheet)),
       ),
     ));
@@ -2023,10 +2018,8 @@ class ReviewThumb extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.fromLTRB(8, 6, 8, 8),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(reviewTitle(store, sheet),
-                    maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12)),
-                Text(reviewReasons(sheet).join(' · '),
-                    maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall?.copyWith(fontWeight: FontWeight.w600, color: amber)),
+                Text(reviewTitle(store, sheet), style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12)),
+                Text(reviewReasons(sheet).join(' · '), style: t.textTheme.bodySmall?.copyWith(fontWeight: FontWeight.w600, color: amber)),
               ]),
             ),
           ]),
@@ -2048,8 +2041,8 @@ class ReviewTile extends StatelessWidget {
     return ListTile(
       contentPadding: EdgeInsets.zero,
       leading: _FullFormTap(onTap: () => openReviewForm(context, exam, sheet), small: true, child: _SheetThumb(sheet: sheet)),
-      title: Text(reviewTitle(store, sheet), maxLines: 1, overflow: TextOverflow.ellipsis),
-      subtitle: Text(reviewReasons(sheet).join(' · '), maxLines: 2, overflow: TextOverflow.ellipsis),
+      title: Text(reviewTitle(store, sheet)),
+      subtitle: Text(reviewReasons(sheet).join(' · ')),
       trailing: const Icon(Icons.chevron_right_rounded),
       onTap: () => openReviewOf(context, exam, sheet),
     );

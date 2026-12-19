@@ -252,7 +252,7 @@ class _ClassroomExportScreenState extends State<ClassroomExportScreen> {
           initialValue: _course?.id,
           isExpanded: true,
           hint: Text(tr('Ders seçin')),
-          items: [for (final c in _courses!) DropdownMenuItem(value: c.id, child: Text(c.label, overflow: TextOverflow.ellipsis))],
+          items: [for (final c in _courses!) DropdownMenuItem(value: c.id, child: FitText(c.label))],
           onChanged: _busy ? null : (id) => _choose(_courses!.firstWhere((c) => c.id == id)),
         ),
         if (_error != null) ...[
@@ -295,8 +295,7 @@ class _ClassroomExportScreenState extends State<ClassroomExportScreen> {
                             if (!used.contains(s.id) || _match[g.student.id] == s.id)
                               DropdownMenuItem<String?>(
                                 value: s.id,
-                                child: Text(s.email.isEmpty ? s.name : '${s.name} · ${s.email}',
-                                    overflow: TextOverflow.ellipsis, style: TextStyle(color: muted, fontSize: 13)),
+                                child: Text(s.email.isEmpty ? s.name : '${s.name} · ${s.email}', style: TextStyle(color: muted, fontSize: 13)),
                               ),
                         ],
                         onChanged: (v) => setState(() => _match[g.student.id] = v),
@@ -322,7 +321,7 @@ class _ClassroomExportScreenState extends State<ClassroomExportScreen> {
 
     final canSend = _done == null && _theirs != null && matched > 0 && !_busy;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Google Classroom\'a gönder'))),
+      appBar: AppBar(title: FitText(tr('Google Classroom\'a gönder'), maxLines: 2)),
       body: body,
       bottomNavigationBar: AdBottomBar(page: AdPage.gradeExport, child: _done != null || _theirs == null
           ? null

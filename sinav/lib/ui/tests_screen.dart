@@ -35,7 +35,7 @@ class TestsScreen extends StatelessWidget {
     final history = p.results.where((r) => r.examId == exam.id).toList().reversed.toList();
     final full = history.where((r) => r.full).toList();
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Deneme')), actions: [
+      appBar: AppBar(title: FitText(tr('Deneme'), maxLines: 2), actions: [
         if (all.isNotEmpty) IconButton(tooltip: tr('PDF olarak al / paylaş'), onPressed: () => PdfExport.exam(context, exam.id), icon: const Icon(Icons.picture_as_pdf_outlined)),
         const SizedBox(width: 4),
       ]),

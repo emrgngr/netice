@@ -54,7 +54,7 @@ class _HapCalismaScreenState extends State<HapCalismaScreen> {
     final sikler = [for (final k in havuz) if (k.sik) k];
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Hap kart çalışması')), actions: [
+      appBar: AppBar(title: FitText(tr('Hap kart çalışması'), maxLines: 2), actions: [
         if (havuz.isNotEmpty)
           IconButton(
             tooltip: tr('PDF olarak al / paylaş'),
@@ -291,8 +291,7 @@ class _Tahmin extends StatelessWidget {
                     decoration: BoxDecoration(color: i == 0 ? c.em : c.acc.withValues(alpha: .75), borderRadius: BorderRadius.circular(6)),
                   ),
                   const SizedBox(height: 6),
-                  Text(i == 0 ? tr('Bugün') : gunler[now.add(Duration(days: i)).weekday - 1],
-                      maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 11.5, color: c.sub, fontWeight: FontWeight.w600)),
+                  Text(i == 0 ? tr('Bugün') : gunler[now.add(Duration(days: i)).weekday - 1], style: TextStyle(fontSize: 11.5, color: c.sub, fontWeight: FontWeight.w600)),
                 ]),
               ),
             ),
@@ -402,7 +401,7 @@ class _DersSuzgeci extends StatelessWidget {
     final a = p.hapCalisma;
     final dersler = _dersler(p);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Dersler')), actions: [
+      appBar: AppBar(title: FitText(tr('Dersler'), maxLines: 2), actions: [
         TextButton(
           onPressed: () {
             a.dersler.clear();
@@ -473,7 +472,7 @@ class _DersSec extends StatelessWidget {
       gruplar.putIfAbsent(s?.name ?? tr('Diğer'), () => []).add(t);
     }
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Ders ders çalış'))),
+      appBar: AppBar(title: FitText(tr('Ders ders çalış'), maxLines: 2)),
       body: ListView(padding: const EdgeInsets.only(bottom: 24), children: [
         for (final e in gruplar.entries)
           ExpansionTile(
@@ -687,7 +686,7 @@ class _KartOturumuScreenState extends State<KartOturumuScreen> {
         autofocus: true,
         child: Scaffold(
           bottomNavigationBar: const AdBannerBar(AdPage.hap),
-          appBar: AppBar(title: Text(widget.baslik), actions: [
+          appBar: AppBar(title: FitText(widget.baslik, maxLines: 2), actions: [
             IconButton(tooltip: tr('Geri al'), onPressed: gecmis.isEmpty ? null : _geriAl, icon: const Icon(Icons.undo_rounded)),
             IconButton(
               tooltip: p.hapCalisma.sesli ? tr('Sesli okumayı kapat') : tr('Kartları sesli oku'),
@@ -828,7 +827,7 @@ class _KartOturumuScreenState extends State<KartOturumuScreen> {
                 child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
                   Icon(icon, color: fg, size: 22),
                   const SizedBox(height: 3),
-                  Text(label, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: fg, fontWeight: FontWeight.w800, fontSize: 13.5)),
+                  Text(label, style: TextStyle(color: fg, fontWeight: FontWeight.w800, fontSize: 13.5)),
                 ]),
               ),
             ),
@@ -887,8 +886,6 @@ class _Yuz extends StatelessWidget {
             Flexible(
               child: Text(
                 kart.konu == null ? kart.tur.ad : '${kart.tur.ad} · ${kart.konu}',
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
                 style: TextStyle(color: sub, fontWeight: FontWeight.w700, fontSize: 12.5),
               ),
             ),

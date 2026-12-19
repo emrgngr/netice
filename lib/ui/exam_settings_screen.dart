@@ -284,7 +284,7 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
         style: const TextStyle(fontFamily: 'monospace', letterSpacing: 1.2),
         decoration: InputDecoration(
           labelText: tr('{0} kitapçığının cevap anahtarı', [letter]),
-          hintText: tr('Örn. ABCDE EDCBA …  (birden çok doğru şık: (AB))'),
+          hintText: tr('Örn. ABCDE EDCBA …  (birden çok doğru şık: (AB))'), hintMaxLines: 8,
           helperText: k == null ? tr('{0} / {1} soru yazıldı', [typed, n]) : null,
           errorText: c.text.trim().isEmpty || k != null
               ? null
@@ -341,7 +341,7 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
         maxLines: 3,
         decoration: InputDecoration(
           labelText: tr('{0} kitapçığındaki soruların A\'daki numaraları', [letter]),
-          hintText: tr('Örn. 3, 1, 4, 2, …  ({0}\'nin 1. sorusu A\'nın 3. sorusu)', [letter]),
+          hintText: tr('Örn. 3, 1, 4, 2, …  ({0}\'nin 1. sorusu A\'nın 3. sorusu)', [letter]), hintMaxLines: 8,
           errorText: c.text.trim().isEmpty || o != null ? null : tr('1–{0} arası her numara bir kez yazılmalı', [_qs.length]),
         ),
       ),
@@ -380,7 +380,7 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
     final t = Theme.of(context);
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Sınav ayarları')), actions: [
+      appBar: AppBar(title: FitText(tr('Sınav ayarları'), maxLines: 2), actions: [
         IconButton(tooltip: tr('Sınavı sil'), onPressed: _delete, icon: const Icon(Icons.delete_outline)),
       ]),
       bottomNavigationBar: AdBottomBar(page: AdPage.examSettings, child: SafeArea(
@@ -465,9 +465,9 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
                       initialValue: StoreScope.of(context).templateById(_template)?.id,
                       decoration: InputDecoration(labelText: tr('Öğrencilerin dolduracağı form')),
                       items: [
-                        DropdownMenuItem(value: null, child: Text(tr('Netice formu (önerilen)'), overflow: TextOverflow.ellipsis)),
+                        DropdownMenuItem(value: null, child: FitText(tr('Netice formu (önerilen)'))),
                         for (final tp in StoreScope.of(context).templates)
-                          DropdownMenuItem(value: tp.id, child: Text(tp.name, overflow: TextOverflow.ellipsis)),
+                          DropdownMenuItem(value: tp.id, child: FitText(tp.name)),
                       ],
                       onChanged: (v) => setState(() => _template = v),
                     ),
@@ -624,7 +624,7 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
                             flex: 3,
                             child: TextField(
                               controller: _open[i].$1,
-                              decoration: InputDecoration(labelText: tr('Soru adı'), hintText: tr('Klasik {0}', [i + 1])),
+                              decoration: InputDecoration(labelText: tr('Soru adı'), hintText: tr('Klasik {0}', [i + 1]), hintMaxLines: 8),
                             ),
                           ),
                           const SizedBox(width: 8),

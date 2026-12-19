@@ -515,11 +515,9 @@ class ExamScreen extends StatelessWidget {
       child: TabBackScope(enabled: !embedded, child: Scaffold(
         appBar: AppBar(
           title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(exam.name, maxLines: 1, overflow: TextOverflow.ellipsis),
-            Text('${exam.className} · ${dmy(exam.date)} ${hm(exam.date)} · ${tr('{0} soru', [exam.questionCount])}',
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: Theme.of(context).textTheme.bodySmall),
+            FitText(exam.name, maxLines: 1),
+            FitText('${exam.className} · ${dmy(exam.date)} ${hm(exam.date)} · ${tr('{0} soru', [exam.questionCount])}',
+                style: Theme.of(context).textTheme.bodySmall, maxLines: 1),
           ]),
           actions: [
             IconButton(
@@ -940,8 +938,6 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
               title: Row(children: [
                 Flexible(
                   child: Text(students[sorted[i].sheet.studentId]?.fullName ?? tr('Eşleşmeyen kâğıt'),
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
                       style: TextStyle(
                           fontWeight: FontWeight.w600,
                           color: sorted[i].sheet.studentId == null ? NColors.amber : null)),
@@ -1632,7 +1628,7 @@ class _AnalysisTab extends StatelessWidget {
               for (final l in bloomLevels)
                 Padding(
                   padding: const EdgeInsets.only(top: 10),
-                  child: TextField(controller: ctrls[l], decoration: InputDecoration(labelText: bloomLabel(l), hintText: '1-5, 9')),
+                  child: TextField(controller: ctrls[l], decoration: InputDecoration(labelText: bloomLabel(l), hintText: '1-5, 9', hintMaxLines: 8)),
                 ),
             ]),
           ),
@@ -1671,7 +1667,7 @@ class _AnalysisTab extends StatelessWidget {
             minLines: 4,
             maxLines: 10,
             decoration: InputDecoration(
-              hintText: tr('1-5 Hareket\n6-10 Kuvvet'),
+              hintText: tr('1-5 Hareket\n6-10 Kuvvet'), hintMaxLines: 8,
               helperText: tr('Her satıra soru aralığı ve konu adı yazın.'),
             ),
           ),
@@ -1880,8 +1876,6 @@ class _Heatmap extends StatelessWidget {
     Widget name(String s, {bool bold = false}) => SizedBox(
           width: 140,
           child: Text(s,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
               style: TextStyle(fontWeight: bold ? FontWeight.w800 : FontWeight.w500)),
         );
     return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -1891,9 +1885,7 @@ class _Heatmap extends StatelessWidget {
           SizedBox(
             width: 67,
             child: Text(o.code,
-                maxLines: 2,
                 textAlign: TextAlign.center,
-                overflow: TextOverflow.ellipsis,
                 style: t.textTheme.labelSmall?.copyWith(fontWeight: FontWeight.w700)),
           ),
       ]),

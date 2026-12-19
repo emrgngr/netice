@@ -33,7 +33,7 @@ class NotebookScreen extends StatelessWidget {
 
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.notebook),
-      appBar: AppBar(title: Text(tr('Defter')), actions: [
+      appBar: AppBar(title: FitText(tr('Defter'), maxLines: 2), actions: [
         if (wrong.isNotEmpty) IconButton(tooltip: tr('PDF olarak al / paylaş'), onPressed: () => PdfExport.questions(context, tr('Yanlışlarım · {0}', [p.exam.name]), wrong), icon: const Icon(Icons.picture_as_pdf_outlined)),
         const SizedBox(width: 4),
       ]),
@@ -115,7 +115,7 @@ class NotebookScreen extends StatelessWidget {
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                       Text(Content.topicOfQuestion(q.id)?.title ?? '', style: TextStyle(fontSize: 12, color: c.accInk, fontWeight: FontWeight.w800)),
                       const SizedBox(height: 4),
-                      Text(q.text, maxLines: 3, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.ink, height: 1.35)),
+                      Text(q.text, style: TextStyle(color: c.ink, height: 1.35)),
                       const SizedBox(height: 6),
                       Text(tr('Doğru: {0}) {1}', [String.fromCharCode(65 + q.answer), q.options[q.answer]]), style: TextStyle(color: c.em, fontWeight: FontWeight.w700, fontSize: 13)),
                       const SizedBox(height: 4),

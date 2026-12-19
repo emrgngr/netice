@@ -130,7 +130,7 @@ class _KollukSureHesapScreenState extends State<KollukSureHesapScreen> {
 
     final t = double.tryParse(tutar.text.replaceAll('.', '').replaceAll(',', '.'));
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Süre hesaplayıcı'))),
+      appBar: AppBar(title: FitText(tr('Süre hesaplayıcı'), maxLines: 2)),
       body: PageBody(max: 820, children: [
         Wrap(spacing: 8, runSpacing: 8, children: [
           for (final s in _SureTuru.values)
@@ -303,7 +303,7 @@ class KollukKontrolScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.c;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Adım adım kontrol listeleri')), actions: [
+      appBar: AppBar(title: FitText(tr('Adım adım kontrol listeleri'), maxLines: 2), actions: [
         PdfButton(
           onPressed: () => PdfExport.document(context, tr('Adım adım kontrol listeleri'), [
             for (final k in kollukKontrolleri()) ...[LHeading(k.ad, 2), LPara('*${k.ozet}*'), ...kontrolPdf(k).take(1)],
@@ -347,7 +347,7 @@ class _KontrolDetayState extends State<_KontrolDetay> {
     final c = context.c;
     final k = widget.k;
     return Scaffold(
-      appBar: AppBar(title: Text(k.ad), actions: [
+      appBar: AppBar(title: FitText(k.ad, maxLines: 2), actions: [
         PdfButton(onPressed: () => PdfExport.document(context, k.ad, kontrolPdf(k), subtitle: k.ozet)),
         IconButton(tooltip: tr('Baştan başla'), onPressed: () => setState(tamam.clear), icon: const Icon(Icons.restart_alt_rounded)),
       ]),
@@ -410,7 +410,7 @@ class _KollukTutanakScreenState extends State<KollukTutanakScreen> {
         if ((_kat == null || t.kategori == _kat) && (words.isEmpty || words.every(foldSearch('${t.ad} ${t.kategori} ${t.dayanak}').contains))) t,
     ];
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Tutanak taslakları'))),
+      appBar: AppBar(title: FitText(tr('Tutanak taslakları'), maxLines: 2)),
       body: PageBody(max: 900, children: [
         Text(tr('{0} tutanak, {1} kategoride; mevzuat eklerindeki resmî formlar dahil. Alanları elle ya da sesle doldur; Word (düzenlenebilir) ya da PDF olarak al, paylaş.',
                 [hepsi.length, kollukTutanakKategorileri().length]),
@@ -421,7 +421,7 @@ class _KollukTutanakScreenState extends State<KollukTutanakScreen> {
         TextField(
           key: const ValueKey('tutanak-ara'),
           onChanged: (v) => setState(() => _q = v),
-          decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Tutanak ara: arama, alkol, el koyma, çocuk…')),
+          decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Tutanak ara: arama, alkol, el koyma, çocuk…'), hintMaxLines: 8),
         ),
         const SizedBox(height: 10),
         Wrap(spacing: 8, runSpacing: 8, children: [
@@ -598,7 +598,7 @@ class _TutanakDetayState extends State<_TutanakDetay> {
     final c = context.c;
     final metin = widget.t.metin({for (final e in ctrl.entries) e.key: e.value.text}, birim: ProgressScope.of(context).kollukKimlik['birim'] ?? '');
     return Scaffold(
-      appBar: AppBar(title: Text(widget.t.ad), actions: [
+      appBar: AppBar(title: FitText(widget.t.ad, maxLines: 2), actions: [
         IconButton(
           tooltip: tr('Kopyala'),
           onPressed: () {
@@ -806,7 +806,7 @@ class NedenNeticeKollukScreen extends StatelessWidget {
           ),
         );
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Neden Netice Kolluk?'))),
+      appBar: AppBar(title: FitText(tr('Neden Netice Kolluk?'), maxLines: 2)),
       body: PageBody(max: 1000, children: [
         Text(tr('Kolluk personeli için yapılmış uygulamaları inceledik: kimi yalnız kanun metni, kimi yalnız tutanak, kimi yalnız sınav sorusu sunuyor. Netice Kolluk hepsini tek yerde, görevine göre birleştirir.'),
             style: TextStyle(color: c.ink, height: 1.45)),

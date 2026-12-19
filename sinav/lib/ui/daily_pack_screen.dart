@@ -83,7 +83,7 @@ class _DailyPackScreenState extends State<DailyPackScreen> {
     }
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('5 dakikalık paket'))),
+      appBar: AppBar(title: FitText(tr('5 dakikalık paket'), maxLines: 2)),
       body: PageBody(max: 560, children: [
         Text(step == 3 ? tr('Bugünkü paket bitti 🎉') : tr('Bugünün paketi'), style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: c.ink)),
         const SizedBox(height: 6),
@@ -105,7 +105,7 @@ class _DailyPackScreenState extends State<DailyPackScreen> {
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(steps[k].$1, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
                   const SizedBox(height: 2),
-                  Text(steps[k].$3, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 13)),
+                  Text(steps[k].$3, style: TextStyle(color: c.sub, fontSize: 13)),
                 ]),
               ),
             ]),

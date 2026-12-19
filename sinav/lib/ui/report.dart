@@ -89,7 +89,7 @@ class ReportSheet {
               maxLines: 3,
               style: TextStyle(color: c.ink),
               decoration: InputDecoration(
-                hintText: tr('Kısa açıklama (isteğe bağlı)'),
+                hintText: tr('Kısa açıklama (isteğe bağlı)'), hintMaxLines: 8,
                 hintStyle: TextStyle(color: c.mute),
                 filled: true,
                 fillColor: c.card,
@@ -141,7 +141,7 @@ class MyReportsScreen extends StatelessWidget {
     final c = context.c;
     final list = p.reports.reversed.toList();
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Bildirdiklerim'))),
+      appBar: AppBar(title: FitText(tr('Bildirdiklerim'), maxLines: 2)),
       body: PageBody(children: [
         Text(tr('Hata bildirdiğin sorular burada listelenir. Liste yalnız bu cihazda durur; bildirdiğin sorular gizlenmez.'),
             style: TextStyle(color: c.sub, height: 1.45)),
@@ -183,7 +183,7 @@ class _ReportTile extends StatelessWidget {
             icon: Icon(Icons.close_rounded, color: c.mute, size: 20),
           ),
         ]),
-        Text(q?.text ?? tr('Bu soru artık uygulamada yok.'), maxLines: 3, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.ink, height: 1.35)),
+        Text(q?.text ?? tr('Bu soru artık uygulamada yok.'), style: TextStyle(color: c.ink, height: 1.35)),
         const SizedBox(height: 6),
         Text(tr('Sebep: {0}', [ReportSheet.reasons[r.reason] ?? r.reason]), style: TextStyle(color: c.sub, fontSize: 13, fontWeight: FontWeight.w600)),
         if (r.note.isNotEmpty) Text(r.note, style: TextStyle(color: c.sub, fontSize: 13)),

@@ -133,7 +133,7 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
       },
       child: Scaffold(
         appBar: AppBar(
-          title: Text(widget.isNew ? tr('Yeni not') : tr('Notu düzenle')),
+          title: FitText(widget.isNew ? tr('Yeni not') : tr('Notu düzenle'), maxLines: 2),
           actions: [
             Padding(padding: const EdgeInsets.only(right: 10), child: FilledButton(onPressed: _save, child: Text(tr('Kaydet')))),
           ],
@@ -147,7 +147,7 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
                       child: OutlinedButton.icon(
                         onPressed: () => _save(again: true),
                         icon: const Icon(Icons.playlist_add_rounded),
-                        label: Text(tr('Kaydet, yenisini yaz'), maxLines: 1, overflow: TextOverflow.ellipsis),
+                        label: Text(tr('Kaydet, yenisini yaz')),
                       ),
                     ),
                     const SizedBox(width: 10),
@@ -239,7 +239,7 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
                   decoration: InputDecoration(
                     alignLabelWithHint: true,
                     labelText: tr('Metin'),
-                    hintText: tr('Konu özetini, kuralı ya da formülü yazın…'),
+                    hintText: tr('Konu özetini, kuralı ya da formülü yazın…'), hintMaxLines: 8,
                   ),
                 ),
                 const SizedBox(height: 12),
@@ -318,7 +318,7 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
                       TextField(
                         controller: _tags,
                         onChanged: (_) => _dirty = true,
-                        decoration: InputDecoration(labelText: tr('Etiketler'), hintText: tr('virgülle ayırın: deneme, LGS, tekrar'), prefixIcon: const Icon(Icons.tag_rounded)),
+                        decoration: InputDecoration(labelText: tr('Etiketler'), hintText: tr('virgülle ayırın: deneme, LGS, tekrar'), hintMaxLines: 8, prefixIcon: const Icon(Icons.tag_rounded)),
                       ),
                       const SizedBox(height: 10),
                       TextField(
@@ -567,7 +567,7 @@ class _SectionNav extends StatelessWidget {
               Expanded(
                 child: Column(crossAxisAlignment: next ? CrossAxisAlignment.end : CrossAxisAlignment.start, children: [
                   Text(next ? tr('Sonraki bölüm') : tr('Önceki bölüm'), style: const TextStyle(fontSize: 12)),
-                  Text(x.shortTitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
+                  Text(x.shortTitle, style: const TextStyle(fontWeight: FontWeight.w700)),
                 ]),
               ),
               if (next) const Icon(Icons.chevron_right_rounded),

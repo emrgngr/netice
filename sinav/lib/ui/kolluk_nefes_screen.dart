@@ -95,7 +95,7 @@ class _KollukNefesScreenState extends State<KollukNefesScreen> with SingleTicker
     final yazi = switch (asama) { 'al' => tr('Nefes al'), 'ver' => tr('Nefes ver'), _ => tr('Tut') };
     final toplamKalan = _dakika * 60 - _gecen.inSeconds;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Görev sonrası toparlanma'))),
+      appBar: AppBar(title: FitText(tr('Görev sonrası toparlanma'), maxLines: 2)),
       body: PageBody(max: 820, children: [
         SCard(
           gradient: heroGradient(c),

@@ -189,7 +189,7 @@ class _FocusScreenState extends State<FocusScreen> {
       appBar: AppBar(
         backgroundColor: Colors.transparent,
         foregroundColor: Colors.white,
-        title: Text(tr('Odak modu'), style: TextStyle(color: Colors.white)),
+        title: FitText(tr('Odak modu'), style: TextStyle(color: Colors.white), maxLines: 2),
       ),
       body: SafeArea(
         child: Center(

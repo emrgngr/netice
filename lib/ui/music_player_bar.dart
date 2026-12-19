@@ -4,6 +4,7 @@ import '../core/music.dart';
 import '../l10n/l10n.dart';
 import 'music_screen.dart';
 import 'theme.dart';
+import 'widgets.dart' show FitText;
 
 /// Her sayfanın üstünde duran küçük, yüzen müzik çalar. Yalnız bir parça
 /// başlatılmışsa görünür; sürüklenerek istenen yere taşınır, küçültülünce
@@ -169,13 +170,9 @@ class _MusicOverlayState extends State<MusicOverlay> {
               child: InkWell(
                 onTap: _openScreen,
                 child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(cur.title,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
+                  FitText(cur.title, maxLines: 1, minScale: 0.7,
                       style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13.5)),
-                  Text(cur.composer,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
+                  FitText(cur.composer, maxLines: 1, minScale: 0.7,
                       style: TextStyle(color: Colors.white.withValues(alpha: 0.75), fontSize: 12)),
                 ]),
               ),

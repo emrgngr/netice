@@ -22,7 +22,7 @@ class ExamDayScreen extends StatelessWidget {
     final days = p.daysLeft(exam.id);
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.examDay),
-      appBar: AppBar(title: Text(tr('Sınav günü'))),
+      appBar: AppBar(title: FitText(tr('Sınav günü'), maxLines: 2)),
       body: PageBody(max: 620, children: [
         SCard(
           gradient: heroGradient(c),

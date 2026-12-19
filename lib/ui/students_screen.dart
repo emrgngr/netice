@@ -168,7 +168,7 @@ class _StudentsScreenState extends State<StudentsScreen> with SelectableState<St
                   decoration: InputDecoration(labelText: tr('Okul no'), helperText: tr('Optik formdaki numarayla eşleşir. Boş bırakılırsa sıra numarası verilir.'))),
               const SizedBox(height: 10),
               TextField(controller: cls, textCapitalization: TextCapitalization.characters,
-                  decoration: InputDecoration(labelText: tr('Sınıf / şube'), hintText: tr('ör. 9-A'))),
+                  decoration: InputDecoration(labelText: tr('Sınıf / şube'), hintText: tr('ör. 9-A'), hintMaxLines: 8)),
               if (store.classNames.isNotEmpty) ...[
                 const SizedBox(height: 8),
                 Align(
@@ -189,7 +189,7 @@ class _StudentsScreenState extends State<StudentsScreen> with SelectableState<St
               TextField(controller: phone, keyboardType: TextInputType.phone,
                   decoration: InputDecoration(
                       labelText: tr('Veli telefonu (isteğe bağlı)'),
-                      hintText: tr('ör. 0532 123 45 67'),
+                      hintText: tr('ör. 0532 123 45 67'), hintMaxLines: 8,
                       helperText: tr('Karneyi WhatsApp, SMS veya Telegram ile doğrudan veliye göndermek için. Yalnız bu cihazda kalır.'),
                       helperMaxLines: 2,
                       prefixIcon: const Icon(Icons.phone_outlined))),
@@ -204,7 +204,7 @@ class _StudentsScreenState extends State<StudentsScreen> with SelectableState<St
               TextField(controller: pmail, keyboardType: TextInputType.emailAddress,
                   decoration: InputDecoration(
                       labelText: tr('Veli e-postası (isteğe bağlı)'),
-                      hintText: tr('ör. veli@ornek.com'),
+                      hintText: tr('ör. veli@ornek.com'), hintMaxLines: 8,
                       helperText: tr('Karneyi e-postayla göndermek için. Birden çok adresi virgülle ayırın. Yalnız bu cihazda kalır.'),
                       helperMaxLines: 3,
                       prefixIcon: const Icon(Icons.alternate_email_rounded))),
@@ -234,7 +234,7 @@ class _StudentsScreenState extends State<StudentsScreen> with SelectableState<St
               TextField(controller: goal, keyboardType: TextInputType.number,
                   decoration: InputDecoration(
                       labelText: tr('Kişisel hedef % (isteğe bağlı)'),
-                      hintText: tr('ör. 75'),
+                      hintText: tr('ör. 75'), hintMaxLines: 8,
                       helperText: tr('Karnede ve gelişim grafiğinde hedef çizgisi olarak görünür.'),
                       helperMaxLines: 2,
                       prefixIcon: const Icon(Icons.flag_outlined))),
@@ -311,7 +311,7 @@ class _StudentsScreenState extends State<StudentsScreen> with SelectableState<St
     // Aramadan (sınıf adı) ayrı sayfa olarak açılınca kendi çubuğu olur;
     // önceden Material zemini olmadığı için sayfa hata veriyordu.
     if (widget.embedded) return page;
-    return Scaffold(appBar: AppBar(title: Text(tr('Sınıflar ve öğrenciler'))), body: page);
+    return Scaffold(appBar: AppBar(title: FitText(tr('Sınıflar ve öğrenciler'), maxLines: 2)), body: page);
   }
 
   Widget _page(BuildContext context, AppStore store, List<String> classes, String? current, List<Student> list, List<String> order,
@@ -370,7 +370,7 @@ class _StudentsScreenState extends State<StudentsScreen> with SelectableState<St
         Row(children: [
           Expanded(
             child: TextField(
-              decoration: InputDecoration(prefixIcon: Icon(Icons.search), hintText: tr('Ad ya da numara ara')),
+              decoration: InputDecoration(prefixIcon: Icon(Icons.search), hintText: tr('Ad ya da numara ara'), hintMaxLines: 8),
               onChanged: (v) => setState(() => _query = v),
             ),
           ),
@@ -495,7 +495,7 @@ class _StudentCardState extends State<_StudentCard> {
                 const SizedBox(width: 12),
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(s.fullName, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
+                    Text(s.fullName, style: const TextStyle(fontWeight: FontWeight.w700)),
                     const SizedBox(height: 2),
                     Text('${tr('No')} ${s.number}',
                         style: TextStyle(fontSize: 12.5, color: t.colorScheme.onSurface.withValues(alpha: 0.6))),

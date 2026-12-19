@@ -231,7 +231,7 @@ class _KollukRehberiScreenState extends State<KollukRehberiScreen> {
     final rol = kollukRol(rolId);
     final sorgu = _q.text.trim();
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Kolluk rehberi'))),
+      appBar: AppBar(title: FitText(tr('Kolluk rehberi'), maxLines: 2)),
       body: ListenableBuilder(
         listenable: MevzuatIzleme.instance,
         builder: (context, _) => PageBody(max: 980, children: [
@@ -244,7 +244,7 @@ class _KollukRehberiScreenState extends State<KollukRehberiScreen> {
             textInputAction: TextInputAction.search,
             decoration: InputDecoration(
               prefixIcon: const Icon(Icons.search_rounded),
-              hintText: tr('Rehberde ara: ifade alma, gözaltı süresi, silah ruhsatı…'),
+              hintText: tr('Rehberde ara: ifade alma, gözaltı süresi, silah ruhsatı…'), hintMaxLines: 8,
               suffixIcon: sorgu.isEmpty ? null : IconButton(tooltip: tr('Temizle'), onPressed: () => _ara(''), icon: const Icon(Icons.close_rounded)),
             ),
           ),
@@ -581,7 +581,7 @@ class KollukKonuKarti extends StatelessWidget {
             Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Icon(Icons.push_pin_outlined, size: 16, color: c.accInk),
               const SizedBox(width: 6),
-              Expanded(child: Text(t.mustKnow.first, maxLines: 3, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.ink, fontSize: 13, height: 1.35))),
+              Expanded(child: Text(t.mustKnow.first, style: TextStyle(color: c.ink, fontSize: 13, height: 1.35))),
             ]),
           ],
           const SizedBox(height: 8),
@@ -641,7 +641,7 @@ class KollukRolScreen extends StatelessWidget {
     ];
     final sonraki = hepsi.where((t) => !ProgressScope.of(context).readTopics.contains(t.id)).firstOrNull;
     return Scaffold(
-      appBar: AppBar(title: Text(rolAdi(rol.id)), actions: [
+      appBar: AppBar(title: FitText(rolAdi(rol.id), maxLines: 2), actions: [
         PdfButton(onPressed: () => PdfExport.topics(context, rolAdi(rol.id), hepsi, subtitle: rolAciklama(rol.id))),
       ]),
       body: PageBody(max: 900, children: [
@@ -732,7 +732,7 @@ class KollukDersScreen extends StatelessWidget {
     final hap = s.topics.fold(0, (a, t) => a + t.haps.length);
     final v = _ilerleme(context, s.topics);
     return Scaffold(
-      appBar: AppBar(title: Text(dersKisaAdi(s)), actions: [
+      appBar: AppBar(title: FitText(dersKisaAdi(s), maxLines: 2), actions: [
         PdfButton(onPressed: () => PdfExport.topics(context, dersKisaAdi(s), s.topics, subtitle: s.name)),
       ]),
       body: PageBody(max: 900, children: [
@@ -801,7 +801,7 @@ class SahaKartiScreen extends StatelessWidget {
     final bolumler = kart.bolumler;
     final konular = kart.konular;
     return Scaffold(
-      appBar: AppBar(title: Text(sahaAdi(kart.id)), actions: [
+      appBar: AppBar(title: FitText(sahaAdi(kart.id), maxLines: 2), actions: [
         PdfButton(onPressed: () => PdfExport.document(context, sahaAdi(kart.id), sahaKartiPdf(kart))),
       ]),
       body: PageBody(max: 860, children: [
@@ -901,7 +901,7 @@ class _KollukSureScreenState extends State<KollukSureScreen> {
       gruplar.putIfAbsent(b.topic, () => []).add(b);
     }
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Süreler ve sayılar')), actions: [
+      appBar: AppBar(title: FitText(tr('Süreler ve sayılar'), maxLines: 2), actions: [
         PdfButton(
           onPressed: () {
             final g = <Topic, List<SureBilgi>>{};
@@ -924,7 +924,7 @@ class _KollukSureScreenState extends State<KollukSureScreen> {
         TextField(
           controller: _q,
           onChanged: (_) => setState(() => goster = 150),
-          decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Süre ara: gözaltı, itiraz, ruhsat…')),
+          decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Süre ara: gözaltı, itiraz, ruhsat…'), hintMaxLines: 8),
         ),
         const SizedBox(height: 10),
         Wrap(spacing: 8, runSpacing: 8, children: [

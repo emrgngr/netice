@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
+import '../ui/widgets.dart' show FitText;
 
 import '../core/content.dart';
 import '../core/flavor.dart';
@@ -267,7 +268,7 @@ Future<void> showPlacementOnPage(BuildContext context, AdPlacement p) async {
                 appBar: AppBar(
                   backgroundColor: Colors.transparent,
                   foregroundColor: Colors.white,
-                  title: Text(p.title),
+                  title: FitText(p.title, maxLines: 2),
                 ),
                 body: Center(
                   child: Padding(
@@ -426,8 +427,6 @@ class _AdPlacementsTabState extends State<AdPlacementsTab> {
                             padding: const EdgeInsets.only(top: 4),
                             child: Text(
                               ads.map((a) => a.name.isEmpty ? 'Adsız reklam' : a.name).join(', '),
-                              maxLines: 2,
-                              overflow: TextOverflow.ellipsis,
                               style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700),
                             ),
                           ),

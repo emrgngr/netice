@@ -127,7 +127,7 @@ class _AiNoteScreenState extends State<AiNoteScreen> {
             for (final n in notes)
               ListTile(
                 leading: IconBadge(noteIcon(n.kind), color: noteColor(n.kind)),
-                title: Text(n.displayTitle, maxLines: 1, overflow: TextOverflow.ellipsis),
+                title: Text(n.displayTitle),
                 subtitle: Text([n.subject, n.topicLabel].where((s) => s.isNotEmpty).toSet().join(' · '), maxLines: 1),
                 onTap: () => Navigator.pop(ctx, n),
               ),
@@ -149,7 +149,7 @@ class _AiNoteScreenState extends State<AiNoteScreen> {
         content: SizedBox(
           width: 520,
           child: Column(mainAxisSize: MainAxisSize.min, children: [
-            TextField(controller: title, decoration: InputDecoration(labelText: tr('Kaynağın adı'), hintText: tr('Örn. Ders kitabı, 3. ünite'))),
+            TextField(controller: title, decoration: InputDecoration(labelText: tr('Kaynağın adı'), hintText: tr('Örn. Ders kitabı, 3. ünite'), hintMaxLines: 8)),
             const SizedBox(height: 8),
             TextField(controller: text, minLines: 6, maxLines: 12, decoration: InputDecoration(labelText: tr('Metni yapıştırın'), alignLabelWithHint: true)),
           ]),
@@ -234,7 +234,7 @@ class _AiNoteScreenState extends State<AiNoteScreen> {
     final label = const TextStyle(fontWeight: FontWeight.w700);
     final tier = AiUsage.tierOf(StoreScope.of(context));
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Yapay zekâyla not hazırla'))),
+      appBar: AppBar(title: FitText(tr('Yapay zekâyla not hazırla'), maxLines: 2)),
       bottomNavigationBar: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
@@ -268,7 +268,7 @@ class _AiNoteScreenState extends State<AiNoteScreen> {
                   TextField(
                     controller: _topic,
                     textCapitalization: TextCapitalization.sentences,
-                    decoration: InputDecoration(labelText: tr('Konu'), hintText: tr('Örn. Fotosentez ve ışığın etkisi'), prefixIcon: const Icon(Icons.topic_outlined)),
+                    decoration: InputDecoration(labelText: tr('Konu'), hintText: tr('Örn. Fotosentez ve ışığın etkisi'), hintMaxLines: 8, prefixIcon: const Icon(Icons.topic_outlined)),
                   ),
                   const SizedBox(height: 10),
                   Row(children: [
@@ -283,7 +283,7 @@ class _AiNoteScreenState extends State<AiNoteScreen> {
                     controller: _outcomes,
                     minLines: 1,
                     maxLines: 4,
-                    decoration: InputDecoration(labelText: tr('Kazanımlar (isteğe bağlı)'), hintText: tr('Her satıra bir kazanım'), prefixIcon: const Icon(Icons.flag_outlined)),
+                    decoration: InputDecoration(labelText: tr('Kazanımlar (isteğe bağlı)'), hintText: tr('Her satıra bir kazanım'), hintMaxLines: 8, prefixIcon: const Icon(Icons.flag_outlined)),
                   ),
                 ]),
               ),
@@ -342,7 +342,7 @@ class _AiNoteScreenState extends State<AiNoteScreen> {
                     ListTile(
                       contentPadding: EdgeInsets.zero,
                       leading: const Icon(Icons.description_outlined),
-                      title: Text(m.title, maxLines: 1, overflow: TextOverflow.ellipsis),
+                      title: Text(m.title),
                       subtitle: Text(tr('{0} karakter', [m.text.length])),
                       trailing: IconButton(icon: const Icon(Icons.close_rounded), onPressed: () => setState(() => _materials.removeAt(i))),
                     ),
@@ -365,7 +365,7 @@ class _AiNoteScreenState extends State<AiNoteScreen> {
                     controller: _styleDesc,
                     minLines: 2,
                     maxLines: 6,
-                    decoration: InputDecoration(labelText: tr('Notlarım nasıl olur?'), hintText: tr('Örn. Kısa paragraflar, her bölüm sonunda "Unutma!" kutusu, sade dil'), alignLabelWithHint: true),
+                    decoration: InputDecoration(labelText: tr('Notlarım nasıl olur?'), hintText: tr('Örn. Kısa paragraflar, her bölüm sonunda "Unutma!" kutusu, sade dil'), hintMaxLines: 8, alignLabelWithHint: true),
                   ),
                   const SizedBox(height: 8),
                   TextField(
@@ -379,7 +379,7 @@ class _AiNoteScreenState extends State<AiNoteScreen> {
                     controller: _instructions,
                     minLines: 1,
                     maxLines: 5,
-                    decoration: InputDecoration(labelText: tr('Ek isteğiniz'), hintText: tr('Örn. Türkiye\'den örnekler ver; deney adımlarını tablo yap'), alignLabelWithHint: true),
+                    decoration: InputDecoration(labelText: tr('Ek isteğiniz'), hintText: tr('Örn. Türkiye\'den örnekler ver; deney adımlarını tablo yap'), hintMaxLines: 8, alignLabelWithHint: true),
                   ),
                 ],
               ),

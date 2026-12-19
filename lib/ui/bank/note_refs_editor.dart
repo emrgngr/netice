@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import '../widgets.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../bank/bank_models.dart';
@@ -31,7 +32,7 @@ class RefsEditor extends StatelessWidget {
         decoration: InputDecoration(labelText: tr('Atıf biçimi'), prefixIcon: const Icon(Icons.format_quote_rounded)),
         items: [
           for (final s in CitationStyle.values)
-            DropdownMenuItem(value: s, child: Text('${s.label} · ${s.hint}', maxLines: 1, overflow: TextOverflow.ellipsis)),
+            DropdownMenuItem(value: s, child: FitText('${s.label} · ${s.hint}')),
         ],
         onChanged: (s) => s == null ? null : onChanged(refs, s),
       ),
@@ -105,7 +106,7 @@ Future<NoteRef?> editRefDialog(BuildContext context, NoteRef r) {
                 items: [for (final k in RefKind.values) DropdownMenuItem(value: k, child: Text(k.label))],
                 onChanged: (k) => set(() => kind = k ?? kind),
               ),
-              TextField(controller: authors, decoration: InputDecoration(labelText: tr('Yazar(lar) ya da kurum'), hintText: tr('Soyadı, A.; Soyadı, B.'))),
+              TextField(controller: authors, decoration: InputDecoration(labelText: tr('Yazar(lar) ya da kurum'), hintText: tr('Soyadı, A.; Soyadı, B.'), hintMaxLines: 8)),
               TextField(controller: title, decoration: InputDecoration(labelText: tr('Başlık'))),
               TextField(controller: pub, decoration: InputDecoration(labelText: tr('Site, yayınevi ya da dergi'))),
               TextField(controller: year, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: tr('Yıl'))),

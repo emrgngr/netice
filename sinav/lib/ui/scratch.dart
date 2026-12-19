@@ -89,7 +89,7 @@ class ScratchToolbar extends StatelessWidget {
       child: Row(children: [
         Icon(Icons.draw_rounded, color: c.accInk, size: 20),
         const SizedBox(width: 8),
-        Expanded(child: Text(tr('Karalama açık: parmağınla ya da kalemle çiz'), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5, fontWeight: FontWeight.w600))),
+        Expanded(child: Text(tr('Karalama açık: parmağınla ya da kalemle çiz'), style: TextStyle(color: c.sub, fontSize: 12.5, fontWeight: FontWeight.w600))),
         for (final col in scratchColors)
           GestureDetector(
             onTap: () => onPen(col),

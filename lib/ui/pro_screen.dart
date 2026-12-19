@@ -382,7 +382,7 @@ class _ProScreenState extends State<ProScreen> {
               TextButton(
                 onPressed: () => Navigator.of(context).push(MaterialPageRoute(
                     builder: (_) => Scaffold(
-                          appBar: AppBar(title: Text(tr('Gizlilik politikası'))),
+                          appBar: AppBar(title: FitText(tr('Gizlilik politikası'), maxLines: 2)),
                           body: SingleChildScrollView(padding: const EdgeInsets.all(20), child: SelectableText(privacyPolicy)),
                         ))),
                 child: Text(tr('Gizlilik politikası'), style: TextStyle(color: Colors.white60, fontSize: 12)),

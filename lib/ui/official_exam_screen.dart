@@ -99,7 +99,7 @@ class OfficialExamScreen extends StatelessWidget {
           ),
         );
     return Scaffold(
-      appBar: AppBar(title: Text(tr('MEBİ / ÖSYM denemesi'))),
+      appBar: AppBar(title: FitText(tr('MEBİ / ÖSYM denemesi'), maxLines: 2)),
       body: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 720),

@@ -50,7 +50,7 @@ class _HapScreenState extends State<HapScreen> {
     final total = widget.haps.length;
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.hap),
-      appBar: AppBar(title: Text(widget.title), actions: [
+      appBar: AppBar(title: FitText(widget.title, maxLines: 2), actions: [
         if (widget.haps.isNotEmpty) IconButton(tooltip: tr('PDF olarak al / paylaş'), onPressed: () => PdfExport.haps(context, widget.title, widget.haps), icon: const Icon(Icons.picture_as_pdf_outlined)),
         const SizedBox(width: 4),
       ]),

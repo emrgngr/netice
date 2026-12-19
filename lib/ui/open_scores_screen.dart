@@ -100,9 +100,9 @@ class _OpenScoresScreenState extends State<OpenScoresScreen> {
       bottomNavigationBar: const AdBannerBar(AdPage.openScores),
       appBar: AppBar(
         title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text(tr('Klasik puan girişi')),
-          Text(tr('{0} · {1} / {2} öğrenci tamam', [exam.name, done, entries.length]),
-              style: t.textTheme.bodySmall, maxLines: 1, overflow: TextOverflow.ellipsis),
+          FitText(tr('Klasik puan girişi'), maxLines: 1),
+          FitText(tr('{0} · {1} / {2} öğrenci tamam', [exam.name, done, entries.length]),
+              style: t.textTheme.bodySmall, maxLines: 1),
         ]),
       ),
       body: Watermark(

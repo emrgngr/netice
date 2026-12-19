@@ -81,7 +81,7 @@ class _PassageEditorScreenState extends State<PassageEditorScreen> {
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.passage),
       appBar: AppBar(
-        title: Text(widget.passage == null ? tr('Yeni okuma parçası') : tr('Okuma parçası')),
+        title: FitText(widget.passage == null ? tr('Yeni okuma parçası') : tr('Okuma parçası'), maxLines: 2),
         actions: [
           if (widget.passage != null) IconButton(tooltip: tr('Sil'), onPressed: _delete, icon: const Icon(Icons.delete_outline)),
           Padding(
@@ -99,7 +99,7 @@ class _PassageEditorScreenState extends State<PassageEditorScreen> {
               style: TextStyle(color: muted, height: 1.4),
             ),
             const SizedBox(height: 16),
-            TextField(controller: _title, decoration: InputDecoration(labelText: tr('Başlık (isteğe bağlı)'), hintText: tr('Örn. Yağmur ormanları'))),
+            TextField(controller: _title, decoration: InputDecoration(labelText: tr('Başlık (isteğe bağlı)'), hintText: tr('Örn. Yağmur ormanları'), hintMaxLines: 8)),
             const SizedBox(height: 12),
             SuggestField(controller: _subject, label: tr('Ders'), icon: Icons.menu_book_outlined, options: () => bank.subjects),
             const SizedBox(height: 12),
@@ -108,7 +108,7 @@ class _PassageEditorScreenState extends State<PassageEditorScreen> {
               minLines: 8,
               maxLines: 30,
               textCapitalization: TextCapitalization.sentences,
-              decoration: InputDecoration(labelText: tr('Metin'), alignLabelWithHint: true, hintText: tr('Parçanın metnini yazın ya da yapıştırın')),
+              decoration: InputDecoration(labelText: tr('Metin'), alignLabelWithHint: true, hintText: tr('Parçanın metnini yazın ya da yapıştırın'), hintMaxLines: 8),
             ),
             const SizedBox(height: 12),
             if (_p.imageId == null)
@@ -140,7 +140,7 @@ class _PassageEditorScreenState extends State<PassageEditorScreen> {
                 Card(
                   child: ListTile(
                     dense: true,
-                    title: Text(q.text.trim().isEmpty ? q.type.label : q.text.trim(), maxLines: 2, overflow: TextOverflow.ellipsis),
+                    title: Text(q.text.trim().isEmpty ? q.type.label : q.text.trim()),
                     subtitle: Text(q.type.label),
                   ),
                 ),
@@ -172,7 +172,7 @@ class PassagePicker extends StatelessWidget {
           color: t.colorScheme.surfaceContainerHighest.withValues(alpha: 0.5),
           child: ListTile(
             leading: const Icon(Icons.article_outlined),
-            title: Text(p.label, maxLines: 2, overflow: TextOverflow.ellipsis),
+            title: Text(p.label),
             subtitle: Text(tr('{0} soru bağlı', [bank.questionsOfPassage(p.id).length])),
             trailing: IconButton(
               tooltip: tr('Parçayı düzenle'),
@@ -198,7 +198,7 @@ class PassagePicker extends StatelessWidget {
                       for (final x in bank.passages)
                         ListTile(
                           leading: const Icon(Icons.article_outlined),
-                          title: Text(x.label, maxLines: 2, overflow: TextOverflow.ellipsis),
+                          title: Text(x.label),
                           subtitle: Text([if (x.subject.isNotEmpty) x.subject, tr('{0} soru bağlı', [bank.questionsOfPassage(x.id).length])].join(' · ')),
                           selected: x.id == passageId,
                           onTap: () => Navigator.pop(ctx, x.id),

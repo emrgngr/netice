@@ -375,7 +375,7 @@ class ProHosGeldinScreen extends StatelessWidget {
     final pro = SinavPro.instance;
     final plan = pro.plan ?? ProPlan.yearly;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Netice Sınav Pro'))),
+      appBar: AppBar(title: FitText(tr('Netice Sınav Pro'), maxLines: 2)),
       body: PageBody(max: 980, children: [
         SCard(
           key: const ValueKey('pro-hos-geldin'),

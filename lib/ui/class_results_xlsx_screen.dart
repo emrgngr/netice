@@ -19,7 +19,7 @@ import 'batch_forms_screen.dart' show AllToggle, OptionSwitch, PickCard, PickCho
 import 'section_icons.dart';
 import 'service_cards.dart' show RoundedPanel;
 import 'theme.dart';
-import 'widgets.dart' show SectionTitle, toast;
+import 'widgets.dart' show FitText, SectionTitle, toast;
 
 const _xlsxMime = 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
 
@@ -328,7 +328,7 @@ class _ClassResultsXlsxScreenState extends State<ClassResultsXlsxScreen> {
     );
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Sınıf sonuç belgesi (Excel)'))),
+      appBar: AppBar(title: FitText(tr('Sınıf sonuç belgesi (Excel)'), maxLines: 2)),
       backgroundColor: t.scaffoldBackgroundColor,
       body: LayoutBuilder(builder: (context, c) {
         if (c.maxWidth >= 1000) {
@@ -624,9 +624,8 @@ class _CellView extends StatelessWidget {
       alignment: align,
       padding: const EdgeInsets.symmetric(horizontal: 4),
       decoration: BoxDecoration(color: bg, border: border),
-      child: Text(text,
-          maxLines: s == XStyle.head ? 2 : 1,
-          overflow: TextOverflow.ellipsis,
+      child: FitText(text,
+          minScale: 0.5,
           textAlign: align == Alignment.center ? TextAlign.center : TextAlign.start,
           style: TextStyle(
               color: fg,

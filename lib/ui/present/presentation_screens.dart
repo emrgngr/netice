@@ -488,7 +488,7 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
               controller: _audience,
               decoration: InputDecoration(
                 labelText: tr('Dinleyiciler (isteğe bağlı)'),
-                hintText: tr('ör. 9. sınıf, polis akademisi 1. sınıf, yetişkin kursiyerler'),
+                hintText: tr('ör. 9. sınıf, polis akademisi 1. sınıf, yetişkin kursiyerler'), hintMaxLines: 8,
               ),
             ),
           ),
@@ -551,7 +551,7 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
     );
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Sunum hazırla'))),
+      appBar: AppBar(title: FitText(tr('Sunum hazırla'), maxLines: 2)),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 4, 16, 120),
@@ -1028,7 +1028,7 @@ class _DeckEditorScreenState extends State<DeckEditorScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(d.name, maxLines: 1, overflow: TextOverflow.ellipsis),
+                  Text(d.name),
                   Text(tr('{0} slayt · {1}', [vis.length, SlideTheme.byId(d.themeId).name]), style: Theme.of(context).textTheme.bodySmall),
                 ],
               ),
@@ -1219,7 +1219,7 @@ class _SlideEditScreenState extends State<SlideEditScreen> {
         minLines: lines,
         maxLines: lines == 1 ? 1 : lines + 6,
         onChanged: (_) => setState(() {}),
-        decoration: InputDecoration(labelText: label, hintText: hint, alignLabelWithHint: lines > 1),
+        decoration: InputDecoration(labelText: label, hintText: hint, hintMaxLines: 8, alignLabelWithHint: lines > 1),
       ),
     );
     final hasTitle = k != SlideKind.definition && k != SlideKind.quote;
@@ -1342,7 +1342,7 @@ class _SlideEditScreenState extends State<SlideEditScreen> {
     final preview = DeckThumb(deck: widget.deck, slide: cur, number: widget.index + 1, radius: 14);
     return Scaffold(
       appBar: AppBar(
-        title: Text(tr('Slaytı düzenle')),
+        title: FitText(tr('Slaytı düzenle'), maxLines: 2),
         actions: [
           TextButton(onPressed: () => Navigator.pop(context, _current), child: Text(tr('Kaydet'))),
           const SizedBox(width: 8),
@@ -1777,7 +1777,7 @@ class _DeckPresentScreenState extends State<DeckPresentScreen> {
         backgroundColor: const Color(0xFF0B0F1A),
         child: Column(
           children: [
-            AppBar(backgroundColor: Colors.transparent, foregroundColor: Colors.white, title: Text(tr('Tüm slaytlar'))),
+            AppBar(backgroundColor: Colors.transparent, foregroundColor: Colors.white, title: FitText(tr('Tüm slaytlar'), maxLines: 2)),
             Expanded(
               child: GridView.builder(
                 padding: const EdgeInsets.all(20),
@@ -2032,8 +2032,6 @@ class DecksTab extends StatelessWidget {
                           children: [
                             Text(
                               d.name,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
                               style: const TextStyle(fontWeight: FontWeight.w800),
                             ),
                             Text(tr('{0} slayt · {1}', [d.visible.length, SlideTheme.byId(d.themeId).name]), style: t.textTheme.bodySmall),

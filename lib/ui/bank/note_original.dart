@@ -500,8 +500,6 @@ class _SectionsPanel extends StatelessWidget {
                     visualDensity: VisualDensity.compact,
                     contentPadding: EdgeInsetsDirectional.only(start: subs[i] ? 40 : 16, end: 12),
                     title: Text(titles[i],
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
                         style: TextStyle(fontWeight: subs[i] ? FontWeight.w500 : FontWeight.w700, fontSize: subs[i] ? 13.5 : 14.5)),
                     trailing: p == null
                         ? const Icon(Icons.chevron_right_rounded, size: 20)
@@ -803,7 +801,7 @@ class _SectionPicker extends StatelessWidget {
                     child: Text('${k + 1}',
                         style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: k == index ? Colors.white : Theme.of(ctx).colorScheme.onSurface)),
                   ),
-                  title: Text(titles[k], maxLines: 2, overflow: TextOverflow.ellipsis),
+                  title: Text(titles[k]),
                   onTap: () => Navigator.pop(ctx, k),
                 ),
               ),
@@ -843,7 +841,7 @@ class _SectionPicker extends StatelessWidget {
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                       Text(tr('Bölüm {0} / {1}', [index + 1, titles.length]), style: TextStyle(color: muted, fontSize: 12, fontWeight: FontWeight.w600)),
-                      Text(titles[index], maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800)),
+                      Text(titles[index], style: const TextStyle(fontWeight: FontWeight.w800)),
                     ]),
                   ),
                   const Icon(Icons.expand_more_rounded),
@@ -880,7 +878,7 @@ class _SectionSteps extends StatelessWidget {
               Expanded(
                 child: Column(crossAxisAlignment: next ? CrossAxisAlignment.end : CrossAxisAlignment.start, children: [
                   Text(next ? tr('Sonraki bölüm') : tr('Önceki bölüm'), style: const TextStyle(fontSize: 12)),
-                  Text(titles[i], maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
+                  Text(titles[i], style: const TextStyle(fontWeight: FontWeight.w700)),
                 ]),
               ),
               if (next) const Icon(Icons.chevron_right_rounded),

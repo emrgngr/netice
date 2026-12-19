@@ -127,7 +127,7 @@ class WhyNeticeScreen extends StatelessWidget {
     final pad = wide ? 28.0 : 16.0;
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.why),
-      appBar: AppBar(title: Text(tr('Neden Netice?'))),
+      appBar: AppBar(title: FitText(tr('Neden Netice?'), maxLines: 2)),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(

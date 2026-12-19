@@ -69,8 +69,8 @@ class MasteryScreen extends StatelessWidget {
       bottomNavigationBar: const AdBannerBar(AdPage.mastery),
       appBar: AppBar(
         title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text(tr('Ustalık takibi')),
-          Text(className, style: t.textTheme.bodySmall),
+          FitText(tr('Ustalık takibi'), maxLines: 1),
+          FitText(className, style: t.textTheme.bodySmall, maxLines: 1),
         ]),
       ),
       body: SafeArea(

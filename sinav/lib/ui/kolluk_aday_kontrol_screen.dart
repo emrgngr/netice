@@ -22,7 +22,7 @@ class KollukAdayKontrolScreen extends StatelessWidget {
         initialIndex: sekme,
         child: Scaffold(
           appBar: AppBar(
-            title: Text(tr('Aday ön kontrolü')),
+            title: FitText(tr('Aday ön kontrolü'), maxLines: 2),
             bottom: TabBar(tabs: [
               Tab(icon: const Icon(Icons.monitor_weight_outlined), text: tr('Boy ve kilo')),
               Tab(icon: const Icon(Icons.palette_outlined), text: tr('Renk görme')),

@@ -131,7 +131,7 @@ class _HelpScreenState extends State<HelpScreen> {
         child: TextField(
           onChanged: (v) => setState(() => _q = v.trim()),
           decoration: InputDecoration(
-            hintText: hint,
+            hintText: hint, hintMaxLines: 8,
             prefixIcon: const Icon(Icons.search_rounded),
             isDense: true,
             border: OutlineInputBorder(borderRadius: BorderRadius.circular(16)),
@@ -369,7 +369,7 @@ class _HelpScreenState extends State<HelpScreen> {
       initialIndex: widget.initialTab.clamp(0, 2),
       child: Scaffold(
         appBar: AppBar(
-          title: Text(tr('Yardım')),
+          title: FitText(tr('Yardım'), maxLines: 2),
           bottom: TabBar(
             labelColor: c.ink,
             unselectedLabelColor: c.sub,
@@ -411,9 +411,9 @@ class _VideoCard extends StatelessWidget {
         const SizedBox(width: 12),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(title, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+            Text(title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
             const SizedBox(height: 3),
-            Text(subtitle, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12.5, color: c.sub, height: 1.3)),
+            Text(subtitle, style: TextStyle(fontSize: 12.5, color: c.sub, height: 1.3)),
             const SizedBox(height: 4),
             Row(children: [
               Icon(Icons.play_circle_fill_rounded, size: 18, color: c.em),
@@ -558,7 +558,7 @@ class _GuideVideoScreenState extends State<GuideVideoScreen> {
       appBar: AppBar(
         backgroundColor: bg,
         foregroundColor: Colors.white,
-        title: Text(widget.title, maxLines: 1, overflow: TextOverflow.ellipsis),
+        title: FitText(widget.title, maxLines: 2),
         actions: [
           IconButton(
             tooltip: tr('Videoyu indir'),

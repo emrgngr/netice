@@ -476,8 +476,6 @@ class _ProgressCard extends StatelessWidget {
               if (complete) const Padding(padding: EdgeInsets.only(right: 4), child: Icon(Icons.check_circle_rounded, size: 15, color: Colors.white)),
               Expanded(
                 child: Text(name,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
                     style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13.5)),
               ),
             ]),
@@ -647,7 +645,7 @@ class _PlaceSheetState extends State<_PlaceSheet> {
                     decoration: InputDecoration(
                       isDense: true,
                       prefixIcon: const Icon(Icons.search_rounded),
-                      hintText: tr('Ad ya da numara ara…'),
+                      hintText: tr('Ad ya da numara ara…'), hintMaxLines: 8,
                     ),
                   ),
                   const SizedBox(height: 8),

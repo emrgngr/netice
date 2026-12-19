@@ -75,7 +75,7 @@ class LogosTab extends StatelessWidget {
       context: context,
       builder: (ctx) => AlertDialog(
         title: Text(tr('Logonun adı')),
-        content: TextField(controller: c, autofocus: true, decoration: InputDecoration(hintText: tr('Örn. Atatürk Anadolu Lisesi'))),
+        content: TextField(controller: c, autofocus: true, decoration: InputDecoration(hintText: tr('Örn. Atatürk Anadolu Lisesi'), hintMaxLines: 8)),
         actions: [
           TextButton(onPressed: () => Navigator.pop(ctx), child: Text(tr('Vazgeç'))),
           FilledButton(onPressed: () => Navigator.pop(ctx, c.text), child: Text(tr('Kaydet'))),
@@ -190,7 +190,7 @@ class LogoPicker extends StatelessWidget {
               child: InkWell(onTap: onTap, child: SizedBox(width: 72, height: 72, child: Padding(padding: const EdgeInsets.all(8), child: child))),
             ),
             const SizedBox(height: 4),
-            Text(label, maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: t.textTheme.bodySmall),
+            Text(label, textAlign: TextAlign.center, style: t.textTheme.bodySmall),
           ]),
         );
     // Kütüphanede olmayan (eski) bir logo seçiliyse o da gösterilir.

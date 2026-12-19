@@ -91,7 +91,7 @@ class _DuelScreenState extends State<DuelScreen> {
     final canPlay = Content.questionsOf(p.activeExam).isNotEmpty;
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.duel),
-      appBar: AppBar(title: Text(tr('Düello'))),
+      appBar: AppBar(title: FitText(tr('Düello'), maxLines: 2)),
       body: PageBody(max: 620, children: [
         SCard(
           gradient: heroGradient(c),
@@ -154,7 +154,7 @@ class _DuelScreenState extends State<DuelScreen> {
               controller: codeCtrl,
               textCapitalization: TextCapitalization.characters,
               decoration: InputDecoration(
-                hintText: tr('ABCD-EFGH-JK ya da bağlantı'),
+                hintText: tr('ABCD-EFGH-JK ya da bağlantı'), hintMaxLines: 8,
                 errorText: error,
                 filled: true,
                 fillColor: c.bg,

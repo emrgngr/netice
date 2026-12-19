@@ -107,7 +107,7 @@ class ProfileScreen extends StatelessWidget {
     final p = ProgressScope.of(context);
     final c = context.c;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Profil'))),
+      appBar: AppBar(title: FitText(tr('Profil'), maxLines: 2)),
       body: ListenableBuilder(listenable: SinavPro.instance, builder: (context, _) => PageBody(max: 1080, children: [
         SCard(
           child: Row(children: [
@@ -399,7 +399,7 @@ class _BadgesMenuState extends State<_BadgesMenu> {
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Row(children: [
-                    Flexible(child: Text(tr('Rozetler'), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: c.ink))),
+                    Flexible(child: Text(tr('Rozetler'), style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: c.ink))),
                     const SizedBox(width: 8),
                     Text('${earned.length} / ${all.length}', style: TextStyle(fontWeight: FontWeight.w700, color: c.accInk)),
                   ]),
@@ -517,8 +517,6 @@ class _BadgeTile extends StatelessWidget {
           const SizedBox(height: 4),
           Text(b.title,
               textAlign: TextAlign.center,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
               style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: earned ? c.ink : c.mute, height: 1.2)),
         ]),
       ),
@@ -564,7 +562,7 @@ class _Settings extends StatelessWidget {
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(s.title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
-                    Text(s.value, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 13)),
+                    Text(s.value, style: TextStyle(color: c.sub, fontSize: 13)),
                   ]),
                 ),
                 Icon(Directionality.of(context) == TextDirection.rtl ? Icons.chevron_left_rounded : Icons.chevron_right_rounded, color: c.mute),

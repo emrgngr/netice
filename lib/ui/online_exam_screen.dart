@@ -218,8 +218,8 @@ class _OnlineExamScreenState extends State<OnlineExamScreen> {
       child: Scaffold(
         appBar: AppBar(
           title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(tr('Ekrandan sınav (kâğıtsız)')),
-            Text('${exam.name} · ${exam.className}', style: Theme.of(context).textTheme.bodySmall, maxLines: 1, overflow: TextOverflow.ellipsis),
+            FitText(tr('Ekrandan sınav (kâğıtsız)'), maxLines: 1),
+            FitText('${exam.name} · ${exam.className}', style: Theme.of(context).textTheme.bodySmall, maxLines: 1),
           ]),
           actions: [
             if (s != null && !s.ended)
@@ -701,8 +701,7 @@ class _OnlineExamScreenState extends State<OnlineExamScreen> {
               Icon(icon, color: c, size: 20),
               const SizedBox(width: 8),
               Expanded(
-                child: Text('${seat.student.firstName} ${seat.student.lastName}',
-                    maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
+                child: Text('${seat.student.firstName} ${seat.student.lastName}', style: const TextStyle(fontWeight: FontWeight.w700)),
               ),
               if (seat.warnings > 0)
                 Container(
@@ -716,7 +715,7 @@ class _OnlineExamScreenState extends State<OnlineExamScreen> {
                 ),
             ]),
             const SizedBox(height: 4),
-            Text('${seat.student.number} · $status', maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c, fontSize: 13)),
+            Text('${seat.student.number} · $status', style: TextStyle(color: c, fontSize: 13)),
             if (seat.joined && s.started && !seat.submitted) ...[
               const SizedBox(height: 8),
               ClipRRect(

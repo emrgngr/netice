@@ -44,7 +44,7 @@ class CalendarScreen extends StatelessWidget {
     final hour = p.bestHour;
     final remindAt = hour ?? 20;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Sınav takvimi'))),
+      appBar: AppBar(title: FitText(tr('Sınav takvimi'), maxLines: 2)),
       body: PageBody(max: 1080, children: [
         Text(
           tr('Sınav ve başvuru tarihlerini gir; hatırlatıcıları tek dokunuşla telefonunun ya da bilgisayarının takvimine ekle. Kesin tarihleri sınavı yapan kurumun takviminden kontrol et.'),

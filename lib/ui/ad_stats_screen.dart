@@ -174,7 +174,7 @@ class _AdStatsScreenState extends State<AdStatsScreen> {
     if (widget.embedded) return body;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Reklam istatistikleri'),
+        title: FitText('Reklam istatistikleri', maxLines: 2),
         actions: [
           IconButton(tooltip: 'Yenile', onPressed: _loading ? null : _load, icon: const Icon(Icons.refresh_rounded)),
         ],
@@ -201,8 +201,6 @@ class _Tile extends StatelessWidget {
           children: [
             Text(
               label,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
               style: TextStyle(color: muted, fontSize: 12),
             ),
             const SizedBox(height: 4),
@@ -245,8 +243,6 @@ class _AdCard extends StatelessWidget {
                 Expanded(
                   child: Text(
                     ad.name.isEmpty ? 'Adsız reklam' : ad.name,
-                    maxLines: 2,
-                    overflow: TextOverflow.ellipsis,
                     style: const TextStyle(fontWeight: FontWeight.w800),
                   ),
                 ),

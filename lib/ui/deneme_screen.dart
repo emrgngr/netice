@@ -58,7 +58,7 @@ class DenemeScreen extends StatelessWidget {
           child: Padding(
             padding: const EdgeInsets.all(14),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(s.section.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800)),
+              Text(s.section.name, style: const TextStyle(fontWeight: FontWeight.w800)),
               const SizedBox(height: 6),
               Text.rich(TextSpan(children: [
                 TextSpan(text: _f(s.meanNet), style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: tone(s.percent))),
@@ -85,8 +85,8 @@ class DenemeScreen extends StatelessWidget {
       bottomNavigationBar: const AdBannerBar(AdPage.deneme),
       appBar: AppBar(
         title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text(tr('Ders ders sonuçlar')),
-          Text(exam.name, maxLines: 1, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall),
+          FitText(tr('Ders ders sonuçlar'), maxLines: 1),
+          FitText(exam.name, style: t.textTheme.bodySmall, maxLines: 1),
         ]),
         actions: [
           IconButton(tooltip: tr('Ders bölümleri'), onPressed: () => SectionsScreen.open(context, exam.id), icon: const Icon(Icons.tune)),
@@ -125,7 +125,7 @@ class DenemeScreen extends StatelessWidget {
                         padding: const EdgeInsets.symmetric(vertical: 5),
                         child: Row(children: [
                           SizedBox(width: 26, child: Text('${i + 1}.', style: TextStyle(color: muted, fontWeight: FontWeight.w700))),
-                          Expanded(flex: 4, child: Text(s.section.name, maxLines: 1, overflow: TextOverflow.ellipsis)),
+                          Expanded(flex: 4, child: Text(s.section.name)),
                           Expanded(
                             flex: 5,
                             child: ClipRRect(
@@ -165,7 +165,7 @@ class DenemeScreen extends StatelessWidget {
                         DataColumn(
                             label: Tooltip(
                                 message: s.name,
-                                child: Text(s.name.length > 12 ? '${s.name.substring(0, 11)}.' : s.name)),
+                                child: Text(s.name)),
                             numeric: true),
                       DataColumn(label: Text(tr('Toplam net')), numeric: true),
                       DataColumn(label: Text(w ? tr('Puan') : tr('Not')), numeric: true),

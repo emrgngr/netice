@@ -20,6 +20,8 @@ import 'package:netice_sinav/core/content.dart';
 import 'package:netice_sinav/core/progress.dart';
 import 'package:netice_sinav/l10n/l10n.dart';
 import 'package:netice_sinav/ui/ai_screens.dart';
+
+import 'kesik.dart';
 import 'package:netice_sinav/ui/solve_screen.dart';
 import 'package:netice_sinav/ui/app_menu.dart';
 import 'package:netice_sinav/ui/calendar_screen.dart';
@@ -72,6 +74,17 @@ Future<void> _gor(WidgetTester tester, String name) async {
 
 /// Bekleyen hatayı (taşma, çökme) alıp rapora yazar.
 void _al(WidgetTester tester) {
+  if (const bool.fromEnvironment('KESIK')) {
+    final k = <String>[];
+    kesikTopla(_yer, k);
+    for (final s in k) {
+      if (_hatalar.contains(s)) continue;
+      _hatalar.add(s);
+      File('$_kok/hatalar.txt')
+        ..createSync(recursive: true)
+        ..writeAsStringSync('$s\n', mode: FileMode.append);
+    }
+  }
   final x = tester.takeException();
   if (x == null) return;
   final m = '$x'.split('\n').first;

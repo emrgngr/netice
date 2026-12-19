@@ -59,7 +59,7 @@ class _PhoneLinkScreenState extends State<PhoneLinkScreen> {
           controller: c,
           autofocus: true,
           keyboardType: const TextInputType.numberWithOptions(decimal: true),
-          decoration: InputDecoration(labelText: tr('Bilgisayarın adresi'), hintText: '192.168.1.20'),
+          decoration: InputDecoration(labelText: tr('Bilgisayarın adresi'), hintText: '192.168.1.20', hintMaxLines: 8),
         ),
         actions: [
           TextButton(onPressed: () => Navigator.pop(ctx), child: Text(tr('Vazgeç'))),
@@ -147,7 +147,7 @@ class _PhoneLinkScreenState extends State<PhoneLinkScreen> {
 
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.phoneLink),
-      appBar: AppBar(title: Text(tr('Bilgisayara okut'))),
+      appBar: AppBar(title: FitText(tr('Bilgisayara okut'), maxLines: 2)),
       body: SafeArea(
         child: PanelBoard(padding: const EdgeInsets.fromLTRB(16, 12, 16, 32), children: [
           Card(

@@ -46,7 +46,7 @@ class _TemplatesScreenState extends State<TemplatesScreen> with SelectableState<
       onDelete: _deleteSelected,
       bar: SelectionBar<String>(sel: sel, all: order, label: (n) => tr('{0} şablon seçildi', [n]), onDelete: _deleteSelected, margin: EdgeInsets.zero),
       child: Scaffold(
-      appBar: AppBar(title: Text(tr('Başka firma formları')), actions: [
+      appBar: AppBar(title: FitText(tr('Başka firma formları'), maxLines: 2), actions: [
         IconButton(
           tooltip: tr('Şablon dosyası aç'),
           onPressed: () => importTemplateFile(context),
@@ -524,7 +524,7 @@ class _TemplateEditorScreenState extends State<TemplateEditorScreen> {
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.templates),
       appBar: AppBar(
-        title: Text(editing ? tr('Şablonu düzenle') : tr('Yeni şablon')),
+        title: FitText(editing ? tr('Şablonu düzenle') : tr('Yeni şablon'), maxLines: 2),
         actions: [
           if (_t.blocks.isNotEmpty)
             IconButton(tooltip: tr('Diğer öğretmenlere gönder'), onPressed: _share, icon: const Icon(Icons.ios_share_rounded)),
@@ -540,7 +540,7 @@ class _TemplateEditorScreenState extends State<TemplateEditorScreen> {
         final controls = ListView(padding: const EdgeInsets.fromLTRB(20, 8, 20, 40), shrinkWrap: !wide, physics: wide ? null : const NeverScrollableScrollPhysics(), children: [
           TextField(
             controller: _name,
-            decoration: InputDecoration(labelText: tr('Şablon adı'), hintText: tr('Örn. X Yayınları 40 soruluk form')),
+            decoration: InputDecoration(labelText: tr('Şablon adı'), hintText: tr('Örn. X Yayınları 40 soruluk form'), hintMaxLines: 8),
           ),
           const SizedBox(height: 12),
           Text(tr('1. Formun fotoğrafını ya da taramasını seçin. Kâğıdı koyu bir zemine koyun, dört kenarı görünsün. 2. Netice cevap dairelerini, numarayı ve kitapçık türünü kendisi bulur; renkli halkalar dairelerin üstünde mi bakın. Yanlış bulunan bloğu kaldırıp elle işaretleyebilirsiniz. 3. Dolu bir formla "Dene"ye basıp sonucu kontrol edin.'),
@@ -669,7 +669,7 @@ class _TemplateEditorScreenState extends State<TemplateEditorScreen> {
                     items: [
                       for (final a in {for (final a in NameBlock.alphabets) a.$2})
                         if (a.length == _t.nameGrid!.rows || a == _t.nameGrid!.letters)
-                          DropdownMenuItem(value: a, child: Text(alphabetLabel(a), overflow: TextOverflow.ellipsis)),
+                          DropdownMenuItem(value: a, child: FitText(alphabetLabel(a))),
                     ],
                     onChanged: (v) {
                       if (v == null) return;
@@ -725,7 +725,7 @@ class _TemplateEditorScreenState extends State<TemplateEditorScreen> {
                     TextFormField(
                       initialValue: f.options.join(', '),
                       decoration: InputDecoration(
-                          labelText: tr('Seçeneklerin adları (sırayla, virgülle)'), hintText: tr('Örn. Kadın, Erkek')),
+                          labelText: tr('Seçeneklerin adları (sırayla, virgülle)'), hintText: tr('Örn. Kadın, Erkek'), hintMaxLines: 8),
                       onChanged: (v) {
                         final opts = [for (final o in v.split(',')) o.trim()];
                         if (opts.length != f.cells || opts.any((o) => o.isEmpty)) return;

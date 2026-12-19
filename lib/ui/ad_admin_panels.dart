@@ -457,8 +457,6 @@ class _AdPlacementsTabState extends State<AdPlacementsTab> {
                             padding: const EdgeInsets.only(top: 4),
                             child: Text(
                               ads.map((a) => a.name.isEmpty ? 'Adsız reklam' : a.name).join(', '),
-                              maxLines: 2,
-                              overflow: TextOverflow.ellipsis,
                               style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700),
                             ),
                           ),

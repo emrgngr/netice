@@ -82,7 +82,7 @@ class _OutcomeListsScreenState extends State<OutcomeListsScreen> with Selectable
             minLines: 8,
             maxLines: 16,
             decoration: InputDecoration(
-              hintText: tr('Her satıra bir kazanım:\nM.5.1.1.1 Milyonlu sayıları okur ve yazar.\nM.5.1.1.2 Sayı örüntüleri oluşturur.'),
+              hintText: tr('Her satıra bir kazanım:\nM.5.1.1.1 Milyonlu sayıları okur ve yazar.\nM.5.1.1.2 Sayı örüntüleri oluşturur.'), hintMaxLines: 8,
             ),
           ),
         ),
@@ -110,7 +110,7 @@ class _OutcomeListsScreenState extends State<OutcomeListsScreen> with Selectable
           child: SingleChildScrollView(
             child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
               for (final e in items.take(4))
-                Padding(padding: const EdgeInsets.only(bottom: 4), child: Text('• ${OutcomeList.labelOf(e)}', maxLines: 2, overflow: TextOverflow.ellipsis)),
+                Padding(padding: const EdgeInsets.only(bottom: 4), child: Text('• ${OutcomeList.labelOf(e)}')),
               if (items.length > 4) Text(tr('… ve {0} kazanım daha', [items.length - 4])),
               const SizedBox(height: 12),
               TextField(controller: name, decoration: InputDecoration(labelText: tr('Listenin adı'))),
@@ -155,7 +155,7 @@ class _OutcomeListsScreenState extends State<OutcomeListsScreen> with Selectable
             sel: sel, all: order, label: (n) => tr('{0} liste seçildi', [n]), onDelete: () => _delete(sel.picked), margin: EdgeInsets.zero),
         child: Scaffold(
         bottomNavigationBar: const AdBannerBar(AdPage.outcomes),
-        appBar: AppBar(title: Text(tr('Kazanım listeleri'))),
+        appBar: AppBar(title: FitText(tr('Kazanım listeleri'), maxLines: 2)),
         body: SafeArea(
           child: Center(
             child: ConstrainedBox(

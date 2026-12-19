@@ -4,6 +4,7 @@
 // * Bilgisayar: Netice Akademi'nin tamamı ve 14 bölümü (yatay), sesli bilgisayar
 //   tanıtımı ve yatay tanıtım videosu.
 import 'package:material_ui/material_ui.dart';
+import 'widgets.dart' show FitText;
 
 import '../core/akademi_chapters.dart';
 import '../core/help_content.dart';
@@ -66,7 +67,7 @@ class VideoLibraryScreen extends StatelessWidget {
     final t = Theme.of(context);
     final items = videoItems();
     return Scaffold(
-      appBar: AppBar(title: Text(VideoGuide.desktop ? tr('Netice Akademi videoları') : tr('Videolar'))),
+      appBar: AppBar(title: FitText(VideoGuide.desktop ? tr('Netice Akademi videoları') : tr('Videolar'), maxLines: 2)),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 32), children: [
         Center(
           child: ConstrainedBox(

@@ -370,7 +370,7 @@ class _MevzuatState extends State<_Mevzuat> {
       TextField(
         key: const ValueKey('kolluk-mevzuat-ara'),
         onChanged: (v) => setState(() => _q = v),
-        decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Kanun adı ya da sayısı: 2559, CMK, silah…')),
+        decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Kanun adı ya da sayısı: 2559, CMK, silah…'), hintMaxLines: 8),
       ),
       const SizedBox(height: 8),
       for (final k in liste) _KanunSatiri(k: k),
@@ -466,7 +466,7 @@ class _AnlatimState extends State<_Anlatim> {
       TextField(
         key: const ValueKey('kolluk-anlatim-ara'),
         onChanged: (v) => setState(() => _q = v),
-        decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Konu ara: gözaltı, 6284, disiplin…')),
+        decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Konu ara: gözaltı, 6284, disiplin…'), hintMaxLines: 8),
       ),
       const SizedBox(height: 10),
       Wrap(spacing: 8, runSpacing: 8, children: [
@@ -991,7 +991,7 @@ class _SozlukState extends State<_Sozluk> {
           _q = v;
           _goster = 60;
         }),
-        decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Terim ara: suçüstü, makul sebep, firar…')),
+        decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Terim ara: suçüstü, makul sebep, firar…'), hintMaxLines: 8),
       ),
       const SizedBox(height: 10),
       Wrap(spacing: 8, runSpacing: 8, children: [
@@ -1127,7 +1127,7 @@ class _KollukMaddeKartlariScreenState extends State<KollukMaddeKartlariScreen> {
                 if (words.every(foldSearch('${h.front} ${h.back}').contains)) h,
           ];
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Madde kartları')), actions: [
+      appBar: AppBar(title: FitText(tr('Madde kartları'), maxLines: 2), actions: [
         PdfButton(
           onPressed: () => PdfExport.haps(
             context,
@@ -1145,7 +1145,7 @@ class _KollukMaddeKartlariScreenState extends State<KollukMaddeKartlariScreen> {
         TextField(
           key: const ValueKey('kolluk-madde-ara'),
           onChanged: (v) => setState(() => _q = v),
-          decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Maddelerde ara: önleme araması, nezarethane…')),
+          decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Maddelerde ara: önleme araması, nezarethane…'), hintMaxLines: 8),
         ),
         const SizedBox(height: 10),
         if (words.isNotEmpty) ...[

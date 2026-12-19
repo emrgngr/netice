@@ -148,7 +148,7 @@ class _TermScreenState extends State<TermScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(tr('Dönem sonu raporu')),
+        title: FitText(tr('Dönem sonu raporu'), maxLines: 2),
         actions: [IconButton(tooltip: tr('Excel'), onPressed: excel, icon: const Icon(Icons.table_view_outlined))],
       ),
       bottomNavigationBar: const AdBannerBar(AdPage.term),

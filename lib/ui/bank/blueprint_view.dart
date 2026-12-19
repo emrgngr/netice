@@ -51,8 +51,6 @@ class BlueprintTable extends StatelessWidget {
           decoration: BoxDecoration(color: bg, border: Border(bottom: BorderSide(color: t.dividerColor.withValues(alpha: 0.5)))),
           child: Text(s,
               textAlign: align,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
               style: TextStyle(fontWeight: bold ? FontWeight.w800 : FontWeight.w500, fontSize: 12.5, fontFeatures: tabular)),
         );
 

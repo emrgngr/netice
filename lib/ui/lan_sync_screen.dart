@@ -110,7 +110,7 @@ class _LanSyncScreenState extends State<LanSyncScreen> {
           controller: c,
           autofocus: true,
           keyboardType: const TextInputType.numberWithOptions(decimal: true),
-          decoration: InputDecoration(labelText: tr('Toplayıcı cihazın adresi'), hintText: '192.168.1.20'),
+          decoration: InputDecoration(labelText: tr('Toplayıcı cihazın adresi'), hintText: '192.168.1.20', hintMaxLines: 8),
         ),
         actions: [
           TextButton(onPressed: () => Navigator.pop(ctx), child: Text(tr('Vazgeç'))),
@@ -196,7 +196,7 @@ class _LanSyncScreenState extends State<LanSyncScreen> {
 
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.lanSync),
-      appBar: AppBar(title: Text(tr('Wi-Fi ile eşitle'))),
+      appBar: AppBar(title: FitText(tr('Wi-Fi ile eşitle'), maxLines: 2)),
       body: SafeArea(
         child: PanelBoard(padding: const EdgeInsets.fromLTRB(16, 12, 16, 32), children: [
           Text(

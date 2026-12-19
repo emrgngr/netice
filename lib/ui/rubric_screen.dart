@@ -92,7 +92,7 @@ class _RubricEditorState extends State<RubricEditor> {
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.rubric),
       appBar: AppBar(
-        title: Text(tr('Ölçütler · {0}', [widget.title])),
+        title: FitText(tr('Ölçütler · {0}', [widget.title]), maxLines: 2),
         actions: [
           if (widget.initial.isNotEmpty)
             TextButton(onPressed: () => Navigator.pop(context, const <RubricCriterion>[]), child: Text(tr('Ölçütleri kaldır'))),
@@ -159,7 +159,7 @@ class _RubricEditorState extends State<RubricEditor> {
                                       style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700, color: _levelColor(l))),
                                 ),
                               ),
-                              hintText: tr('Bu düzeyde öğrenci ne yapar? (isteğe bağlı)'),
+                              hintText: tr('Bu düzeyde öğrenci ne yapar? (isteğe bağlı)'), hintMaxLines: 8,
                             ),
                           ),
                         ),

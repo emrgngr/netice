@@ -70,7 +70,7 @@ class _HelpScreenState extends State<HelpScreen> {
           padding: const EdgeInsets.fromLTRB(20, 12, 20, 4),
           child: TextField(
             onChanged: (v) => setState(() => _q = v.trim()),
-            decoration: InputDecoration(hintText: hint, prefixIcon: const Icon(Icons.search_rounded), isDense: true),
+            decoration: InputDecoration(hintText: hint, hintMaxLines: 8, prefixIcon: const Icon(Icons.search_rounded), isDense: true),
           ),
         );
 
@@ -280,7 +280,7 @@ class _HelpScreenState extends State<HelpScreen> {
       initialIndex: widget.initialTab,
       child: Scaffold(
         appBar: AppBar(
-          title: Text(tr('Yardım')),
+          title: FitText(tr('Yardım'), maxLines: 2),
           bottom: TabBar(tabs: [
             Tab(icon: Icon(Icons.menu_book_outlined), text: tr('Kılavuz')),
             Tab(icon: Icon(Icons.quiz_outlined), text: tr('Sık sorulanlar')),

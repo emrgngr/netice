@@ -187,7 +187,7 @@ class _Product extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 8),
-          Text(item.title, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13)),
+          Text(item.title, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13)),
           if (item.price.isNotEmpty)
             Text(item.price,
                 style: t.textTheme.bodyMedium?.copyWith(color: NColors.emerald, fontWeight: FontWeight.w800)),
@@ -226,10 +226,10 @@ class _WideProduct extends StatelessWidget {
         const SizedBox(width: 14),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(item.title, maxLines: 2, overflow: TextOverflow.ellipsis,
+            Text(item.title,
                 style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14.5)),
             if (item.subtitle.isNotEmpty)
-              Text(item.subtitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: muted, fontSize: 12.5)),
+              Text(item.subtitle, style: TextStyle(color: muted, fontSize: 12.5)),
             const SizedBox(height: 6),
             Row(children: [
               if (item.price.isNotEmpty)

@@ -3,6 +3,7 @@ import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
 import 'package:material_ui/material_ui.dart';
+import 'widgets.dart';
 import 'package:printing/printing.dart';
 
 import '../core/content.dart';
@@ -345,7 +346,7 @@ class _PdfSheetState extends State<_PdfSheet> {
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(tr('PDF olarak al / paylaş'), style: TextStyle(color: c.sub, fontWeight: FontWeight.w700, fontSize: 12.5)),
-                Text(widget.title, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.ink, fontWeight: FontWeight.w800, fontSize: 18)),
+                Text(widget.title, style: TextStyle(color: c.ink, fontWeight: FontWeight.w800, fontSize: 18)),
               ]),
             ),
           ]),
@@ -537,7 +538,7 @@ class PdfOnizlemeScreen extends StatelessWidget {
     final c = context.c;
     return Scaffold(
       appBar: AppBar(
-        title: Text(title, maxLines: 1, overflow: TextOverflow.ellipsis),
+        title: FitText(title, maxLines: 2),
         actions: [
           Builder(
             builder: (btn) => IconButton(

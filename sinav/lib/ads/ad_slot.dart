@@ -234,8 +234,6 @@ class _AdSlotState extends State<AdSlot> {
                   children: [
                     Text(
                       tr('REKLAM ALANI · {0}', [title]),
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
                       style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 13.5),
                     ),
                     const SizedBox(height: 3),
@@ -243,8 +241,6 @@ class _AdSlotState extends State<AdSlot> {
                       tr('Reklam yönetimi > Yeni reklam ile bu alana reklam ekleyebilirsiniz (alan {0}).', [
                         p?.no ?? '-',
                       ]),
-                      maxLines: banner ? 1 : 3,
-                      overflow: TextOverflow.ellipsis,
                       style: TextStyle(color: Colors.white.withValues(alpha: 0.9), fontSize: 12),
                     ),
                   ],
@@ -1042,14 +1038,10 @@ class AdEmptyCard extends StatelessWidget {
                             children: [
                               Text(
                                 tr('Burada reklamınız olsun'),
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
                                 style: TextStyle(color: Colors.white, fontSize: 14 * k, fontWeight: FontWeight.w900),
                               ),
                               Text(
                                 tr('Öğretmenlere ve kurumlara ulaşın.'),
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
                                 style: TextStyle(color: Colors.white.withValues(alpha: 0.85), fontSize: 11 * k),
                               ),
                             ],
@@ -1089,8 +1081,6 @@ class AdEmptyCard extends StatelessWidget {
                       Flexible(
                         child: Text(
                           tr('Burada reklamınız olsun'),
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
                           style: TextStyle(color: Colors.white, fontSize: 20 * k, fontWeight: FontWeight.w900),
                         ),
                       ),
@@ -1098,8 +1088,6 @@ class AdEmptyCard extends StatelessWidget {
                       Flexible(
                         child: Text(
                           tr('Öğretmenlere ve kurumlara ulaşın. Bu alan için bize yazın.'),
-                          maxLines: 3,
-                          overflow: TextOverflow.ellipsis,
                           style: TextStyle(color: Colors.white.withValues(alpha: 0.85), fontSize: 12.5 * k),
                         ),
                       ),

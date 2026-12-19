@@ -359,7 +359,7 @@ class Pill extends StatelessWidget {
       decoration: BoxDecoration(color: bg ?? c.accSoft, borderRadius: BorderRadius.circular(20)),
       child: Row(mainAxisSize: MainAxisSize.min, children: [
         if (icon != null) ...[Icon(icon, size: 14, color: fg ?? c.accInk), const SizedBox(width: 4)],
-        Flexible(child: Text(text, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: fg ?? c.accInk))),
+        Flexible(child: Text(text, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: fg ?? c.accInk))),
       ]),
     );
   }
@@ -564,18 +564,16 @@ class FeatureTile extends StatelessWidget {
                               padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
                               decoration: BoxDecoration(color: t.withValues(alpha: c.dark ? .24 : .12), borderRadius: BorderRadius.circular(20)),
                               child: Text(trailing!,
-                                  maxLines: 1,
-                                  overflow: TextOverflow.ellipsis,
                                   style: TextStyle(fontWeight: FontWeight.w800, fontSize: 12.5, color: c.dark ? Colors.white : (tint == null ? c.accInk : Color.lerp(t, Colors.black, .25)!))),
                             ),
                           ),
                   ),
                 ]),
                 const SizedBox(height: 12),
-                Text(title, maxLines: 3, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 15, color: c.ink, height: 1.25)),
+                Text(title, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 15, color: c.ink, height: 1.25)),
                 if (text != null && text!.isNotEmpty) ...[
                   const SizedBox(height: 4),
-                  Text(text!, maxLines: textLines, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.35)),
+                  Text(text!, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.35)),
                 ],
                 const Spacer(),
                 if (arrow && onTap != null)
@@ -682,4 +680,57 @@ class ChoiceTile extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Yazıyı ayrılan yere sığdırır: "…" ile yarım bırakmak yerine gerekirse
+/// yazıyı küçültür (en çok [minScale] oranına kadar), böylece tamamı okunur.
+/// [maxLines] verilirse yazı o kadar satıra sığana dek küçülür (ör. sayfa
+/// başlığı); verilmezse kutunun yüksekliğine göre. İkisi de yoksa düz [Text]
+/// gibi alt satıra geçer.
+class FitText extends StatelessWidget {
+  final String text;
+  final TextStyle? style;
+  final TextAlign textAlign;
+  final double minScale;
+  final int? maxLines;
+  const FitText(this.text, {super.key, this.style, this.textAlign = TextAlign.start, this.minScale = 0.6, this.maxLines});
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(builder: (context, box) {
+        // Üstteki DefaultTextStyle (ör. AppBar) "…" ve tek satır dayatabilir; burada kapatılır.
+        Widget plain() => Text(text, style: style, textAlign: textAlign, softWrap: true, overflow: TextOverflow.clip);
+        if (!box.hasBoundedWidth || (maxLines == null && !box.hasBoundedHeight)) return plain();
+        final base = DefaultTextStyle.of(context).style.merge(style);
+        final size = base.fontSize ?? 14;
+        final scaler = MediaQuery.textScalerOf(context);
+        bool fits(double k) {
+          final tp = TextPainter(
+            text: TextSpan(text: text, style: base.copyWith(fontSize: size * k)),
+            textAlign: textAlign,
+            textDirection: Directionality.of(context),
+            textScaler: scaler,
+            maxLines: maxLines,
+          )..layout(maxWidth: box.maxWidth);
+          final ok = !tp.didExceedMaxLines && (!box.hasBoundedHeight || tp.height <= box.maxHeight);
+          tp.dispose();
+          return ok;
+        }
+
+        var k = 1.0;
+        while (k > minScale && !fits(k)) {
+          k -= 0.05;
+        }
+        if (k < minScale) k = minScale;
+        final ok = fits(k);
+        final lineH = size * k * (base.height ?? 1.25);
+        final byHeight = box.hasBoundedHeight ? math.max(1, (box.maxHeight / scaler.scale(lineH)).floor()) : null;
+        return Text(
+          text,
+          style: (style ?? const TextStyle()).copyWith(fontSize: size * k),
+          textAlign: textAlign,
+          softWrap: true,
+          maxLines: ok ? maxLines : (maxLines == null ? byHeight : math.min(maxLines!, byHeight ?? maxLines!)),
+          overflow: ok ? TextOverflow.clip : TextOverflow.ellipsis,
+        );
+      });
 }

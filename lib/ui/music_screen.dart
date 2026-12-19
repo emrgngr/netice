@@ -92,7 +92,7 @@ Future<String?> askPlaylistName(BuildContext context, {String initial = ''}) {
         key: const Key('liste_adi'),
         controller: c,
         autofocus: true,
-        decoration: InputDecoration(hintText: tr('Örn. Sabah çalışması')),
+        decoration: InputDecoration(hintText: tr('Örn. Sabah çalışması'), hintMaxLines: 8),
         onSubmitted: (v) => Navigator.pop(ctx, v),
       ),
       actions: [
@@ -211,7 +211,7 @@ class _MusicScreenState extends State<MusicScreen> {
         return Scaffold(
           bottomNavigationBar: const AdBannerBar(AdPage.music),
           appBar: AppBar(
-            title: Text(tr('Müzik')),
+            title: FitText(tr('Müzik'), maxLines: 2),
             actions: [
               IconButton(
                 key: const Key('muzik_karisik'),
@@ -428,8 +428,6 @@ class _NowPlayingPanel extends StatelessWidget {
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(
                 cur?.title ?? tr('Çalışırken dinleyin'),
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
                 style: const TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.w800),
               ),
               const SizedBox(height: 3),
@@ -442,8 +440,6 @@ class _NowPlayingPanel extends StatelessWidget {
               Text(
                 cur?.composer ??
                     tr('Ünlü bestecilerin eserleri, uygulamada gezinirken arka planda çalar. İstediğiniz zaman durdurun.'),
-                maxLines: 3,
-                overflow: TextOverflow.ellipsis,
                 style: TextStyle(color: white70, fontSize: 13.5),
               ),
             ]),
@@ -667,16 +663,13 @@ class _TrackCard extends StatelessWidget {
             const SizedBox(width: 12),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(track.title,
-                    maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14.5)),
+                Text(track.title, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14.5)),
                 const SizedBox(height: 2),
                 Text(
                   [
                     if (track.composer.isNotEmpty) track.composer,
                     if (track.seconds > 0) formatTrackTime(Duration(seconds: track.seconds)),
                   ].join(' · '),
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
                   style: TextStyle(fontSize: 12.5, color: muted),
                 ),
               ]),
@@ -765,8 +758,7 @@ class MusicEntryCard extends StatelessWidget {
             title: Text(tr('Müzik'), style: const TextStyle(fontWeight: FontWeight.w700)),
             subtitle: Text(cur == null
                 ? tr('Beethoven, Mozart, Dede Efendi... Telifsiz eserler, çalışırken dinleyin')
-                : tr('Çalıyor: {0}', ['${cur.composer} · ${cur.title}']),
-                maxLines: 2, overflow: TextOverflow.ellipsis),
+                : tr('Çalıyor: {0}', ['${cur.composer} · ${cur.title}'])),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => MusicScreen.open(context),
           ),

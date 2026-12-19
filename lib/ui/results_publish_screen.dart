@@ -348,7 +348,7 @@ class _ResultsPublishScreenState extends State<ResultsPublishScreen> {
         ]);
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Sonuçlarım karekodu'))),
+      appBar: AppBar(title: FitText(tr('Sonuçlarım karekodu'), maxLines: 2)),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 12, 16, 120),
         children: [

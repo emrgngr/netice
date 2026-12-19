@@ -153,7 +153,7 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
           // Uzun ders adları (ör. "Kolluk Mevzuatı: Kamu Düzeni ve Terörle Mücadele") taşmasın.
           label: ConstrainedBox(
             constraints: BoxConstraints(maxWidth: chipMax),
-            child: Text(label, maxLines: 2, overflow: TextOverflow.ellipsis),
+            child: Text(label),
           ),
           selected: selected,
           showCheckmark: false,
@@ -173,7 +173,7 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
         );
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Soru bankası')), actions: [
+      appBar: AppBar(title: FitText(tr('Soru bankası'), maxLines: 2), actions: [
         if (pool.isNotEmpty)
           IconButton(tooltip: tr('PDF olarak al / paylaş'), onPressed: () => PdfExport.questions(
                 context,
@@ -264,7 +264,7 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
                 }),
                 decoration: InputDecoration(
                   prefixIcon: const Icon(Icons.search_rounded),
-                  hintText: tr('Soru ya da şık içinde ara'),
+                  hintText: tr('Soru ya da şık içinde ara'), hintMaxLines: 8,
                   suffixIcon: query.isEmpty
                       ? null
                       : IconButton(
@@ -361,7 +361,7 @@ class _QuestionRow extends StatelessWidget {
         ),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(q.text, maxLines: 3, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.ink, height: 1.35)),
+            Text(q.text, style: TextStyle(color: c.ink, height: 1.35)),
             const SizedBox(height: 6),
             Wrap(spacing: 6, children: [
               Pill(lv),
@@ -403,7 +403,7 @@ class _ExamSheetState extends State<_ExamSheet> {
           child: TextField(
             autofocus: false,
             onChanged: (v) => setState(() => q = v),
-            decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Sınav ara')),
+            decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Sınav ara'), hintMaxLines: 8),
           ),
         ),
         Expanded(

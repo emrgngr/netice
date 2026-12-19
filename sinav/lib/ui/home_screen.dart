@@ -567,7 +567,7 @@ class _ExamGrid extends StatelessWidget {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Row(children: [
                   Expanded(
-                    child: Text(Content.exam(id).name, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                    child: Text(Content.exam(id).name, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
                   ),
                   Text(tr('{0} g', [p.daysLeft(id)]), style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700, color: c.accInk)),
                   if (!one)

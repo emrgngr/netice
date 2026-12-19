@@ -158,12 +158,51 @@ class _Canvas extends StatelessWidget {
         ),
       });
     }
-    return Text.rich(
-      TextSpan(style: style, children: spans),
-      maxLines: maxLines,
-      overflow: maxLines == null ? null : TextOverflow.ellipsis,
-      textAlign: align,
-    );
+    if (maxLines == null) return Text.rich(TextSpan(style: style, children: spans), textAlign: align);
+    // Yazı yarım kalmasın: sığmazsa "…" yerine yazı küçültülür (en çok %50'ye),
+    // satır sınırı da gerekirse iki katına çıkar; yazının tamamı slaytta kalır.
+    final plain = [for (final (part, _) in emphasisSpans(text)) part].join();
+    return LayoutBuilder(builder: (context, box) {
+      final base = DefaultTextStyle.of(context).style.merge(style);
+      final size = base.fontSize ?? 40;
+      var scale = 1.0;
+      var lines = maxLines;
+      if (box.maxWidth.isFinite) {
+        bool fits(double k, int n) {
+          final tp = TextPainter(
+            text: TextSpan(text: plain, style: base.copyWith(fontSize: size * k, fontWeight: FontWeight.w800)),
+            maxLines: n,
+            textAlign: align,
+            textDirection: Directionality.of(context),
+            textScaler: MediaQuery.textScalerOf(context),
+          )..layout(maxWidth: box.maxWidth);
+          final ok = !tp.didExceedMaxLines;
+          tp.dispose();
+          return ok;
+        }
+
+        const steps = [1.0, 0.92, 0.85, 0.78, 0.72, 0.66, 0.6, 0.55, 0.5];
+        var found = false;
+        for (final n in [maxLines, maxLines * 2]) {
+          for (final k in steps) {
+            if (n > maxLines && k > 0.8) continue;
+            if (fits(k, n)) {
+              (scale, lines, found) = (k, n, true);
+              break;
+            }
+          }
+          if (found) break;
+        }
+        if (!found) (scale, lines) = (0.5, maxLines * 2);
+      }
+      final scaled = scale == 1.0 ? style : style.copyWith(fontSize: size * scale);
+      return Text.rich(
+        TextSpan(style: scaled, children: spans),
+        maxLines: lines,
+        overflow: TextOverflow.ellipsis,
+        textAlign: align,
+      );
+    });
   }
 
   Widget _card({required Widget child, Color? color, EdgeInsets padding = const EdgeInsets.all(44), Color? border}) => Container(
@@ -1117,9 +1156,8 @@ class _Canvas extends StatelessWidget {
           child: d.showSource && s.source.isNotEmpty && !cover
               ? Text(
                   s.source,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: TextStyle(fontSize: 24, color: t.muted),
+                  maxLines: 2,
+                  style: TextStyle(fontSize: s.source.length > 90 ? 19 : 24, color: t.muted, height: 1.2),
                 )
               : const SizedBox(),
         ),

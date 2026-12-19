@@ -129,7 +129,7 @@ class _SchoolScreenState extends State<SchoolScreen> {
           textCapitalization: TextCapitalization.words,
           decoration: InputDecoration(
             labelText: label,
-            hintText: hint,
+            hintText: hint, hintMaxLines: 8,
             helperText: helper,
             helperMaxLines: 3,
             prefixIcon: Icon(icon),
@@ -220,7 +220,7 @@ class _SchoolScreenState extends State<SchoolScreen> {
     );
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.school),
-      appBar: AppBar(title: Text(tr('Kurum bilgileri')), actions: [
+      appBar: AppBar(title: FitText(tr('Kurum bilgileri'), maxLines: 2), actions: [
         Padding(
           padding: const EdgeInsets.only(right: 8),
           child: FilledButton(onPressed: _save, child: Text(tr('Kaydet'))),
@@ -237,7 +237,7 @@ class _SchoolScreenState extends State<SchoolScreen> {
             decoration: InputDecoration(labelText: tr('Kurum türü'), prefixIcon: const Icon(Icons.category_outlined)),
             items: [
               for (final k in InstitutionType.values)
-                DropdownMenuItem(value: k, child: Text(k.label, overflow: TextOverflow.ellipsis)),
+                DropdownMenuItem(value: k, child: FitText(k.label)),
             ],
             onChanged: (v) => setState(() {
               _type = v ?? _type;
@@ -266,7 +266,7 @@ class _SchoolScreenState extends State<SchoolScreen> {
             ),
             items: [
               for (final ts in TitleSystem.all)
-                DropdownMenuItem(value: ts.code, child: Text(ts.countryName, overflow: TextOverflow.ellipsis)),
+                DropdownMenuItem(value: ts.code, child: FitText(ts.countryName)),
             ],
             onChanged: (v) => setState(() => _system = v ?? _system),
           ),
@@ -367,7 +367,7 @@ class _SchoolScreenState extends State<SchoolScreen> {
           maxLines: 4,
           decoration: InputDecoration(
             labelText: tr('Ara birimler (isteğe bağlı)'),
-            hintText: tr('Her satıra bir birim, üstten alta'),
+            hintText: tr('Her satıra bir birim, üstten alta'), hintMaxLines: 8,
             helperText: tr('Üst kurum ile kurumunuz arasındaki birimler: fakülte, daire başkanlığı, komutanlık…'),
             helperMaxLines: 3,
             prefixIcon: const Icon(Icons.subdirectory_arrow_right_rounded),

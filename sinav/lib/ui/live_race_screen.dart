@@ -109,7 +109,7 @@ class _LiveRaceSetupScreenState extends State<LiveRaceSetupScreen> {
           onSelected: (_) => setState(tap),
         );
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Canlı yarışma'))),
+      appBar: AppBar(title: FitText(tr('Canlı yarışma'), maxLines: 2)),
       body: PageBody(max: 900, children: [
         SCard(
           gradient: heroGradient(c),
@@ -454,7 +454,7 @@ class _LiveRaceHostScreenState extends State<LiveRaceHostScreen> {
       },
       child: Scaffold(
         appBar: AppBar(
-          title: Text(race.phase == LivePhase.lobby ? tr('Yarışma odası') : race.title, maxLines: 1, overflow: TextOverflow.ellipsis),
+          title: FitText(race.phase == LivePhase.lobby ? tr('Yarışma odası') : race.title, maxLines: 2),
           actions: [
             if (race.phase != LivePhase.lobby && race.phase != LivePhase.podium)
               TextButton(onPressed: _finishNow, child: Text(tr('Bitir'))),
@@ -693,7 +693,7 @@ class _LiveRaceHostScreenState extends State<LiveRaceHostScreen> {
         child: Column(mainAxisAlignment: MainAxisAlignment.end, children: [
           if (p != null) ...[
             Text(p.avatar, style: const TextStyle(fontSize: 36)),
-            Text(p.nick, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+            Text(p.nick, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
             Text('${p.score}', style: TextStyle(color: c.sub, fontWeight: FontWeight.w700)),
             const SizedBox(height: 6),
           ],
@@ -894,8 +894,7 @@ class _RankRow extends StatelessWidget {
       Text(player.avatar, style: const TextStyle(fontSize: 24)),
       const SizedBox(width: 10),
       Expanded(
-        child: Text(player.host ? '${player.nick} (${tr('sen')})' : player.nick,
-            maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+        child: Text(player.host ? '${player.nick} (${tr('sen')})' : player.nick, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
       ),
       if (total != null) Text('✔ ${player.correct}/$total   ', style: TextStyle(color: c.sub, fontWeight: FontWeight.w700)),
       if (!flat && move != 0)

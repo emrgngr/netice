@@ -337,7 +337,7 @@ class _CropImportScreenState extends State<CropImportScreen> {
     ]);
     return Scaffold(
       appBar: AppBar(
-        title: Text(_questions ? tr('Sayfadan soru kes') : tr('Sayfadan not oluştur')),
+        title: FitText(_questions ? tr('Sayfadan soru kes') : tr('Sayfadan not oluştur'), maxLines: 2),
         actions: [
           if (_added > 0)
             Center(child: Padding(padding: const EdgeInsets.only(right: 6), child: Pill(tr('{0} eklendi', [_added]), icon: Icons.check_rounded))),
@@ -383,8 +383,7 @@ class _CropImportScreenState extends State<CropImportScreen> {
         childrenPadding: const EdgeInsets.only(bottom: 8),
         leading: const Icon(Icons.account_tree_outlined),
         title: Text(tr('Ders ve konu'), style: const TextStyle(fontWeight: FontWeight.w700)),
-        subtitle: Text([_subject.text, _grade.text, _topic.text].where((s) => s.trim().isNotEmpty).join(' · ').ifEmpty(tr('Tüm kesimlere uygulanır')),
-            maxLines: 1, overflow: TextOverflow.ellipsis),
+        subtitle: Text([_subject.text, _grade.text, _topic.text].where((s) => s.trim().isNotEmpty).join(' · ').ifEmpty(tr('Tüm kesimlere uygulanır'))),
         children: [
           SuggestField(controller: _subject, label: tr('Ders'), options: () => bank.subjects, onChanged: (_) => setState(() {})),
           const SizedBox(height: 8),

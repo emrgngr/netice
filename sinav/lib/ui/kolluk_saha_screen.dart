@@ -37,7 +37,7 @@ class KollukSahaScreen extends StatelessWidget {
           tr('Rehberli nefes, öz bakım'), KollukNefesScreen.open),
     ];
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Saha becerileri'))),
+      appBar: AppBar(title: FitText(tr('Saha becerileri'), maxLines: 2)),
       body: PageBody(max: 960, children: [
         SCard(
           key: const ValueKey('saha-ust'),

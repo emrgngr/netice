@@ -180,8 +180,6 @@ class DesktopSidebar extends StatelessWidget {
                 ),
                 Text(
                   tr('Optik okuma ve analiz'),
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
                   style: TextStyle(color: _muted(context), fontSize: 11.5),
                 ),
               ],
@@ -251,8 +249,6 @@ class _TileState extends State<_Tile> {
             Text(
               it.label,
               textAlign: TextAlign.center,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
               style: TextStyle(color: fg, fontSize: 11, fontWeight: FontWeight.w600, height: 1.15),
             ),
           ],
@@ -268,8 +264,6 @@ class _TileState extends State<_Tile> {
             Expanded(
               child: Text(
                 it.label,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
                 style: TextStyle(color: fg, fontSize: 14.5, fontWeight: sel ? FontWeight.w700 : FontWeight.w600),
               ),
             ),
@@ -504,16 +498,12 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> with Sele
                       children: [
                         Text(
                           e.name,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
                           style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14.5),
                         ),
                         const SizedBox(height: 2),
                         Text(
                           '${e.className.isEmpty ? '–' : e.className} · ${dmy(e.date)} · '
                           '${rs.length}${total > 0 ? '/$total' : ''}',
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
                           style: TextStyle(color: muted, fontSize: 12),
                         ),
                       ],
@@ -603,7 +593,7 @@ class _DesktopExamsWorkspaceState extends State<DesktopExamsWorkspace> with Sele
               decoration: InputDecoration(
                 isDense: true,
                 prefixIcon: const Icon(Icons.search_rounded),
-                hintText: tr('Sınavlarda ara…'),
+                hintText: tr('Sınavlarda ara…'), hintMaxLines: 8,
               ),
             ),
           ),
@@ -759,8 +749,7 @@ class _GroupHeader extends StatelessWidget {
               Icon(icon, size: 20, color: NColors.readable(accent, dark: dark)),
               const SizedBox(width: 10),
               Expanded(
-                child: Text(title,
-                    maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14.5)),
+                child: Text(title, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14.5)),
               ),
               if (review > 0)
                 Container(

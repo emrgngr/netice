@@ -18,7 +18,7 @@ import 'class_results_xlsx_screen.dart' show XlsxPreview;
 import 'section_icons.dart';
 import 'service_cards.dart' show RoundedPanel;
 import 'theme.dart';
-import 'widgets.dart' show SectionTitle, errorText, toast;
+import 'widgets.dart' show FitText, SectionTitle, errorText, toast;
 
 const _xlsxMime = 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
 
@@ -453,7 +453,7 @@ class _BulkResultsXlsxScreenState extends State<BulkResultsXlsxScreen> {
               isDense: true,
             ),
             items: [
-              for (final (i, f) in files.indexed.take(500)) DropdownMenuItem(value: i, child: Text(f.path, overflow: TextOverflow.ellipsis)),
+              for (final (i, f) in files.indexed.take(500)) DropdownMenuItem(value: i, child: FitText(f.path)),
             ],
             onChanged: (v) => setState(() {
               _file = v ?? 0;
@@ -465,7 +465,7 @@ class _BulkResultsXlsxScreenState extends State<BulkResultsXlsxScreen> {
     ]);
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Toplu Excel analiz çıktısı'))),
+      appBar: AppBar(title: FitText(tr('Toplu Excel analiz çıktısı'), maxLines: 2)),
       body: LayoutBuilder(builder: (context, c) {
         if (c.maxWidth >= 1000) {
           return Row(crossAxisAlignment: CrossAxisAlignment.start, children: [

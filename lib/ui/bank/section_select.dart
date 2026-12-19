@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import '../widgets.dart';
 
 import '../../l10n/l10n.dart';
 import '../theme.dart';
@@ -70,7 +71,7 @@ class _SectionSelectorState extends State<SectionSelector> {
           borderRadius: BorderRadius.circular(14),
           items: [
             for (var i = 0; i < _n; i++)
-              DropdownMenuItem(value: i, child: Text(_label(i), maxLines: 1, overflow: TextOverflow.ellipsis)),
+              DropdownMenuItem(value: i, child: FitText(_label(i))),
           ],
           onChanged: (v) => v == null ? null : on(v),
         );
@@ -186,8 +187,6 @@ class _SectionSelectorState extends State<SectionSelector> {
                         Expanded(
                           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                             Text(_label(i),
-                                maxLines: 2,
-                                overflow: TextOverflow.ellipsis,
                                 style: TextStyle(fontWeight: on ? FontWeight.w700 : FontWeight.w500, fontSize: 14)),
                             if (d != null && d.isNotEmpty) Text(d, style: TextStyle(color: muted, fontSize: 11.5)),
                           ]),

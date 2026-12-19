@@ -111,7 +111,7 @@ class _NoteSourceSheetState extends State<NoteSourceSheet> {
               const SizedBox(height: 10),
               TextField(
                 onChanged: (v) => setState(() => _q = v),
-                decoration: InputDecoration(isDense: true, hintText: tr('Not, ders, konu ara'), prefixIcon: const Icon(Icons.search_rounded)),
+                decoration: InputDecoration(isDense: true, hintText: tr('Not, ders, konu ara'), hintMaxLines: 8, prefixIcon: const Icon(Icons.search_rounded)),
               ),
               if (folders.isNotEmpty) ...[
                 const SizedBox(height: 8),
@@ -169,7 +169,7 @@ class _NoteSourceSheetState extends State<NoteSourceSheet> {
                             value: _sel.contains(n.id),
                             onChanged: (v) => setState(() => v == true ? _sel.add(n.id) : _sel.remove(n.id)),
                             secondary: IconBadge(noteIcon(n.kind), color: noteColor(n.kind)),
-                            title: Text(n.displayTitle, maxLines: 1, overflow: TextOverflow.ellipsis),
+                            title: Text(n.displayTitle),
                             subtitle: Text(
                               [
                                 n.topicLabel != n.displayTitle ? n.topicLabel : '',
@@ -177,8 +177,6 @@ class _NoteSourceSheetState extends State<NoteSourceSheet> {
                                 n.kind.label,
                                 if (widget.appendedNoteIds.contains(n.id)) tr('kitapçıkta'),
                               ].where((s) => s.trim().isNotEmpty).join(' · '),
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
                             ),
                           ),
                         ),
