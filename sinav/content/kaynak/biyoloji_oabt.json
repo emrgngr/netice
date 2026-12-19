@@ -734,6 +734,2434 @@
    ]
   },
   {
+   "id": "obiy_bitki",
+   "title": "Bitki Biyolojisi: Doku-Organ, Taşınma, Fotosentez ve Solunum",
+   "minutes": 15,
+   "kaynak": "Lisans bitki fizyolojisi ve genel biyoloji ders kitapları: Taiz, Zeiger, Møller ve Murphy, Plant Physiology and Development (su ve mineral beslenme, floem taşıması, fotosentez, solunum, büyüme düzenleyiciler, fitokrom ve çiçeklenme bölümleri); Urry ve ark., Campbell Biology (bitki yapısı ve büyümesi, bitkilerde taşıma, bitki beslenmesi, angiosperm üremesi, bitki tepkileri, hücresel solunum ve fotosentez bölümleri); Raven, Biology of Plants (bitki anatomisi); fotosentez ve bitki beslenmesi kavram yanılgıları alanyazını; ÖSYM ÖABT Biyoloji ve Fen Bilimleri alan bilgisi ve alan eğitimi kapsamı",
+   "summary": [
+    [
+     "Meristemler ve büyüme",
+     "Bitkiler ömür boyu bölünebilen meristemlerle büyür. Kök ve gövde ucundaki apikal meristemler birincil (boyuna) büyümeyi, vasküler kambiyum ve mantar kambiyumu gibi lateral meristemler ikincil (enine) büyümeyi sağlar. Çim gibi tek çeneklilerde boğum aralarındaki interkalar meristem, kesilen yaprak ve gövdenin yeniden uzamasını açıklar."
+    ],
+    [
+     "Temel, örtü ve iletim dokuları",
+     "Parankima canlı, ince çeperli; fotosentez, depo ve yara onarımı yapar. Kollenkima canlı, köşeleri kalınlaşmış esnek destek; sklerenkima (lif ve sklereidler) lignifiye, olgunlukta çoğunlukla ölü destek dokusudur. Ksilemde trakeid ve trake elemanları ölü hücrelerdir; floemde kalbur borusu elemanı canlıdır ama çekirdeksizdir ve arkadaş hücreye bağımlıdır."
+    ],
+    [
+     "Kök, gövde ve yaprak",
+     "Kökte kaliptra arkasında bölünme, uzama ve farklılaşma bölgeleri bulunur; endodermisteki Kaspari şeridi apoplastik akışı keser, yan kökler perisiklden çıkar. Çift çeneklilerde gövde iletim demetleri halka şeklinde, tek çeneklilerde dağınıktır. Yaprak mezofili palizat ve sünger parankimadan oluşur; C₄ bitkilerinde demet kını hücreleri Kranz anatomisi oluşturur."
+    ],
+    [
+     "Su potansiyeli ve suyun taşınması",
+     "Su, su potansiyeli yüksek yerden düşük yere hareket eder: Ψ = Ψs + Ψp (+Ψg). Ψs = −iCRT ile hesaplanır ve çözünen arttıkça düşer; turgor basıncı Ψp’yi artırır. Topraktan atmosfere su akışı, terlemenin oluşturduğu gerilim ve su moleküllerinin kohezyonu ile adezyona dayanan kohezyon-gerilim kuramıyla açıklanır; kök basıncı gütasyona yol açar."
+    ],
+    [
+     "Stomalar ve terleme",
+     "Stoma açılmasında mavi ışıkla uyarılan plazma zarı H⁺-ATPazı proton pompalar, bekçi hücrelere K⁺ ve Cl⁻ girer, malat birikir; su girişiyle turgor artar ve radyal mikrofibriller sayesinde por açılır. Kuraklıkta ABA, K⁺ çıkışını başlatarak stomayı kapatır. CAM bitkileri stomalarını gece açarak su kaybını azaltır."
+    ],
+    [
+     "Mineral beslenme ve azot fiksasyonu",
+     "Makro besinler (N, P, K, Ca, Mg, S) ve mikro besinler (Fe, Mn, Zn, Cu, B, Mo, Cl, Ni) zorunlu elementlerdir. Floemde hareketli N, P, K ve Mg eksikliği önce yaşlı yapraklarda, hareketsiz Ca, B ve Fe eksikliği önce genç dokularda görülür. Baklagil kök nodüllerindeki Rhizobium nitrojenazla N₂’yi amonyağa indirger; leghemoglobin oksijeni tamponlayarak enzimi korur."
+    ],
+    [
+     "Floemde taşıma",
+     "Floem özsuyu ağırlıkça çoğunlukla sakaroz taşır ve kaynaktan (olgun yaprak, depo organı) havuza (kök, meyve, genç yaprak) akar. Münch’ün basınç-akış modeline göre kaynakta aktif sakaroz yüklemesi su girişiyle yüksek basınç, havuzda boşaltma düşük basınç oluşturur. Apoplastik yüklemede H⁺-sakaroz simportu, simplastik yüklemede polimer tuzağı mekanizması iş görür."
+    ],
+    [
+     "Fotosentezin ışık reaksiyonları",
+     "Tilakoid zarda PSII (P680) suyu yükseltgeyerek O₂ açığa çıkarır; elektronlar plastokinon, sitokrom b₆f ve plastosiyanin üzerinden PSI’e (P700), oradan ferredoksin ve NADP⁺ redüktaz ile NADPH’ye geçer. Lümende biriken H⁺ ATP sentazdan stromaya dönerken ATP üretilir. Devirli elektron akışında yalnız PSI çalışır; ATP üretilir, NADPH ve O₂ oluşmaz."
+    ],
+    [
+     "Calvin döngüsü, fotorespirasyon, C₄ ve CAM",
+     "Stromada rubisco CO₂’yi RuBP’ye bağlar; 3 CO₂ için 9 ATP ve 6 NADPH harcanır, net 1 G3P çıkar. Rubisco O₂ bağladığında fotorespirasyon karbon kaybettirir. C₄ bitkileri PEP karboksilazla CO₂’yi mezofilde yakalayıp demet kınında yoğunlaştırır (mekânsal ayrım); CAM bitkileri CO₂’yi gece malat olarak depolar (zamansal ayrım)."
+    ],
+    [
+     "Hücresel solunum ve bitki tepkileri",
+     "Glikoliz sitoplazmada, Krebs döngüsü mitokondri matriksinde, oksidatif fosforilasyon iç zarda gerçekleşir; bir glukozdan yaklaşık 30–32 ATP elde edilir. Bitkiler gece-gündüz solunum yapar ve siyanüre dirençli alternatif oksidaz taşır. Büyüme oksin, giberellin, sitokinin, ABA ve etilenle; çiçeklenme fitokromla algılanan gece uzunluğu ve vernalizasyonla düzenlenir."
+    ]
+   ],
+   "mustKnow": [
+    "Ψ = Ψs + Ψp; Ψs = −iCRT; su yüksek Ψ’den düşük Ψ’ye gider; saf suyun Ψ’si 0, gevşek hücrede Ψp = 0.",
+    "Ksilem elemanları (trakeid, trake) olgunlukta ölü; kalbur borusu canlı ama çekirdeksiz; sklerenkima çoğunlukla ölü, kollenkima canlıdır.",
+    "Kaspari şeridi (süberin) endodermiste apoplastik yolu keser; mineraller burada zardan geçmek zorundadır.",
+    "Hareketli elementlerin (N, P, K, Mg) eksikliği yaşlı yaprakta, hareketsizlerin (Ca, Fe, B) eksikliği genç yaprakta başlar.",
+    "Fotosentezde açığa çıkan O₂ sudan gelir (Ruben-Kamen, ¹⁸O); Hill reaksiyonu CO₂ olmadan O₂ çıkışını gösterir.",
+    "Devirsiz akış: H₂O → PSII → PQ → Cyt b₆f → PC → PSI → Fd → NADP⁺; devirli akışta yalnız ATP üretilir.",
+    "Calvin: 1 glukoz (6 CO₂) için 18 ATP, 12 NADPH; 3 CO₂ başına 9 ATP, 6 NADPH ve net 1 G3P.",
+    "C₄: PEP karboksilaz, mezofil-demet kını (mekânsal); CAM: gece CO₂ alımı, malat depolama (zamansal).",
+    "Glukoz başına: glikoliz 2 ATP (net) + 2 NADH; Krebs (2 tur) 6 NADH, 2 FADH₂, 2 ATP; toplam yaklaşık 30–32 ATP.",
+    "Solunum katsayısı RQ = CO₂/O₂: karbonhidrat 1, yağ yaklaşık 0,7, protein yaklaşık 0,8; alkol fermantasyonunda RQ > 1.",
+    "Fitokrom: kırmızı ışık Pr → Pfr (aktif), uzak kırmızı Pfr → Pr; kısa gün bitkisi kritik gece uzunluğundan uzun kesintisiz gece ister.",
+    "Angiospermlerde çift döllenme: bir sperm + yumurta → 2n zigot; diğer sperm + iki polar çekirdek → 3n endosperm."
+   ],
+   "haps": [
+    {
+     "f": "Su potansiyeli sorusunu hızlı çözme",
+     "b": "Her bölme için Ψ = Ψs + Ψp yaz. Su daima daha yüksek (daha az negatif) Ψ’ye sahip taraftan diğerine akar. Saf su 0, çözelti negatif; turgorlu hücrede Ψp pozitif, ksilemde gerilim varken negatif.",
+     "hot": true
+    },
+    {
+     "f": "Calvin döngüsü sayıları",
+     "b": "3 CO₂ → 6 G3P oluşur, 5’i RuBP’ye döner, net 1 G3P. Bunun için 9 ATP (6 indirgeme + 3 RuBP yenileme) ve 6 NADPH. Glukoz için iki katı: 18 ATP, 12 NADPH.",
+     "hot": true
+    },
+    {
+     "f": "C₃, C₄, CAM ayrımı",
+     "b": "C₃: ilk ürün 3C (3-PGA), fotorespirasyon yüksek. C₄: ilk ürün 4C (oksaloasetat), mezofil + demet kını, mısır-şeker kamışı. CAM: gece stoma açık, malat vakuolde, kaktüs-ananas."
+    },
+    {
+     "f": "Elektron akışında kim nerede?",
+     "b": "PSII suyu yükseltger (O₂, lümende H⁺). PQ elektronla birlikte H⁺ taşır; Cyt b₆f lümene H⁺ pompalar. PSI’den sonra ferredoksin NADP⁺’yı stromada indirger. ATP sentaz H⁺’yı lümenden stromaya geçirir."
+    },
+    {
+     "f": "Besin eksikliği belirtisi nerede başlar?",
+     "b": "Floemde hareketli: N, P, K, Mg, Cl → yaşlı yaprak (kloroz önce alttaki yapraklarda). Hareketsiz: Ca, B, Fe, Mn, Cu → genç yaprak ve sürgün uçları."
+    },
+    {
+     "f": "Solunum ATP hesabı",
+     "b": "NADH ≈ 2,5 ATP, FADH₂ ≈ 1,5 ATP. Bir asetil-KoA turu: 3 NADH + 1 FADH₂ + 1 GTP ≈ 10 ATP. Glukoz: 10 NADH + 2 FADH₂ + 4 substrat düzeyi ≈ 32 ATP (gliserol fosfat mekiğiyle ≈ 30)."
+    },
+    {
+     "f": "Bitki hormonlarının imza etkileri",
+     "b": "Oksin: fototropizma, apikal baskınlık, adventif kök. Giberellin: gövde uzaması, aleuronda amilaz. Sitokinin: hücre bölünmesi, yaşlanmayı geciktirme. ABA: stoma kapanması, dormansi. Etilen: olgunlaşma, yaprak dökümü, üçlü tepki."
+    },
+    {
+     "f": "Fotoperiyot tuzağı",
+     "b": "Bitki gün uzunluğunu değil kesintisiz gece uzunluğunu ölçer. Kısa gün bitkisinin uzun gecesi kısa bir kırmızı ışıkla bölünürse çiçeklenmez; hemen ardından uzak kırmızı verilirse etki geri alınır."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bitki dokularıyla ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Kollenkima — köşeleri kalınlaşmış, canlı destek hücresi",
+      "Arkadaş hücre — lignifiye çeperli, ölü taşıma hücresi",
+      "Sklereid — lignifiye çeperli, çoğunlukla ölü destek hücresi",
+      "Trake elemanı — olgunlukta protoplastı olmayan ölü hücre",
+      "Kalbur borusu elemanı — olgunlukta çekirdeği olmayan canlı hücre"
+     ],
+     "a": 1,
+     "e": "Arkadaş hücre, çekirdeği ve yoğun organelleriyle kalbur borusu elemanının metabolik gereksinimini karşılayan canlı bir hücredir; plazmodezmlerle ona bağlıdır, lignifiye ve ölü değildir. Kalbur borusu canlı ama çekirdeksizdir; trake elemanı ölü, kollenkima canlı, sklereid ise kalın lignifiye çeperli ve çoğunlukla ölü olduğundan bu eşleştirmeler doğrudur.",
+     "l": 1,
+     "k": "Bitki dokuları (Raven, Biology of Plants; Campbell Biology bitki yapısı)"
+    },
+    {
+     "q": "Çim alanları biçildikten sonra yaprakların tabandan yeniden hızla uzamasını sağlayan yapı aşağıdakilerden hangisidir?",
+     "o": [
+      "Boğum aralarında ve yaprak tabanında bulunan interkalar meristem",
+      "Mantar kambiyumu",
+      "Vasküler kambiyum",
+      "Perisikl",
+      "Gövde ucundaki apikal meristem"
+     ],
+     "a": 0,
+     "e": "Çimenler gibi tek çeneklilerde yaprak tabanında ve boğum aralarında bulunan interkalar meristem, kesilen dokunun alttan büyümeye devam etmesini sağlar. Apikal meristem biçmede çoğunlukla zarar görmez ama yaprak boyunun yeniden uzamasını açıklamaz; vasküler ve mantar kambiyumu enine büyüme yapar ve tek çeneklilerde tipik değildir; perisikl yan kök oluşturur.",
+     "l": 1,
+     "k": "Meristem türleri (Campbell Biology, bitki büyümesi)"
+    },
+    {
+     "q": "Bir kök enine kesitinde, dıştan içe doğru dokuların doğru sıralanışı hangisidir?",
+     "o": [
+      "Epidermis — endodermis — korteks — perisikl — iletim dokusu",
+      "Korteks — epidermis — endodermis — perisikl — iletim dokusu",
+      "Epidermis — korteks — perisikl — endodermis — iletim dokusu",
+      "Epidermis — perisikl — korteks — endodermis — iletim dokusu",
+      "Epidermis — korteks — endodermis — perisikl — iletim dokusu"
+     ],
+     "a": 4,
+     "e": "Kökte en dışta emici tüyleri taşıyan epidermis, ardından geniş parankimatik korteks gelir. Korteksin en iç sırası Kaspari şeritli endodermistir; onun hemen içinde yan köklerin çıktığı perisikl, merkezde ise ksilem ve floem bulunur. Perisikli endodermisin dışına koymak, yan köklerin içten (endojen) çıktığı bilgisini de çelişkili hâle getirir.",
+     "l": 1,
+     "k": "Kök anatomisi (Raven, Biology of Plants)"
+    },
+    {
+     "q": "Kökte endodermis hücrelerindeki Kaspari şeridinin işlevi en iyi hangisiyle açıklanır?",
+     "o": [
+      "Floemdeki sakarozun köke boşaltılmasını sağlamak",
+      "Kök basıncını ortadan kaldırarak gütasyonu engellemek",
+      "Su ve çözünenlerin hücre çeperleri boyunca (apoplastik) ilerlemesini durdurarak zardan seçici geçişi zorunlu kılmak",
+      "Ksilem elemanlarına mekanik destek sağlamak",
+      "Emici tüylerin yüzey alanını artırarak su alımını hızlandırmak"
+     ],
+     "a": 2,
+     "e": "Kaspari şeridi endodermis hücrelerinin radyal ve enine çeperlerindeki süberin-lignin bandıdır; apoplastik akışı keser ve suyla minerallerin en az bir kez plazma zarından geçmesini zorunlu kılar. Böylece kök, iletim dokusuna giren iyonları seçer ve iyonların geri sızmasını önler. Bu sızdırmazlık kök basıncının oluşmasına katkı verir; onu ortadan kaldırmaz. Emici tüy ve floem boşaltma ayrı olaylardır.",
+     "l": 3,
+     "k": "Endodermis ve Kaspari şeridi (Taiz ve Zeiger, su ve mineral alımı)"
+    },
+    {
+     "q": "Bir öğrenci mikroskopta incelediği bir gövde kesitinde iletim demetlerinin temel doku içinde dağınık olduğunu, öz ve korteks ayrımının belirgin olmadığını ve kambiyum bulunmadığını not ediyor.\nBu kesit için aşağıdakilerden hangisi en olasıdır?",
+     "o": [
+      "Eğrelti gövdesinin yıllık halkalar oluşturduğu",
+      "Tek çenekli bir bitkinin gövdesi olduğu ve ikincil kalınlaşma göstermediği",
+      "Çift çenekli bir bitkinin kökü olduğu",
+      "Çift çenekli bir bitkinin ikincil büyüme yapmış gövdesi olduğu",
+      "Açık tohumlu bir ağacın gövdesi olduğu"
+     ],
+     "a": 1,
+     "e": "Dağınık iletim demetleri ve kambiyum yokluğu tek çenekli (ör. mısır) gövdesinin tipik özelliğidir; bu yüzden tipik ikincil kalınlaşma görülmez. Çift çenekli ve açık tohumlu gövdelerde demetler halka şeklindedir ve kambiyum ikincil büyüme yapar; kökte ise merkezî bir iletim silindiri bulunur. Eğreltilerde yıllık halka oluşturan vasküler kambiyum tipik değildir.",
+     "l": 1,
+     "k": "Gövde anatomisi: tek ve çift çenekliler (Campbell Biology)"
+    },
+    {
+     "q": "Odunsu bir ağacın gövdesindeki ikincil büyümeyle ilgili;\nI. Vasküler kambiyum içe doğru ikincil ksilem, dışa doğru ikincil floem üretir.\nII. Yıllık halkalar, ilkbahar ve yaz odunundaki trake çapı farkından kaynaklanır.\nIII. Gövdenin en eski ikincil floemi kambiyuma en yakın olandır.\nIV. Mantar kambiyumu periderm oluşturur.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "I ve III",
+      "I, II ve IV",
+      "II, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Kambiyum içe ksilem, dışa floem verir (I); ilkbaharda geniş, yaz sonunda dar ve kalın çeperli elemanlar oluştuğu için yıllık halkalar görülür (II); mantar kambiyumu mantar dokusu ve felloderm ile birlikte periderm oluşturur (IV). Floem dışa doğru üretildiğinden en yeni floem kambiyuma en yakın, en eski floem ise en dıştadır; bu yüzden III yanlıştır ve eski floem kabukla birlikte dökülür.",
+     "l": 3,
+     "k": "İkincil büyüme (Raven, Biology of Plants)"
+    },
+    {
+     "q": "C₄ bitkilerinin yaprak anatomisine özgü \"Kranz anatomisi\" aşağıdakilerden hangisini tanımlar?",
+     "o": [
+      "İletim demetlerini kuşatan, kloroplastça zengin demet kını hücreleri ve onları çevreleyen mezofil halkası",
+      "Palizat parankimasının iki taraflı dizilişi",
+      "Yaprak yüzeyindeki yoğun salgı tüyleri",
+      "Gece açılan stomalar ve büyük merkezî vakuoller",
+      "Yalnız alt epidermiste bulunan çökük stomalar"
+     ],
+     "a": 0,
+     "e": "Kranz (\"çelenk\") anatomisinde iletim demeti etrafında kalın çeperli, kloroplastça zengin demet kını hücreleri ve onları saran mezofil hücreleri vardır. Mezofilde PEP karboksilazla yakalanan CO₂ dört karbonlu asitle demet kınına taşınır ve rubisco çevresinde yoğunlaşır. Çökük stoma ve tüyler kurak ortam uyumlarıdır; gece açılan stomalar CAM bitkilerine özgüdür.",
+     "l": 2,
+     "k": "C₄ fotosentezi ve Kranz anatomisi (Taiz ve Zeiger)"
+    },
+    {
+     "q": "27 °C’de 0,2 M sakaroz çözeltisinin ozmotik (çözünen) potansiyeli yaklaşık kaç MPa’dır? (R = 0,00831 L·MPa·mol⁻¹·K⁻¹; sakaroz iyonlaşmaz.)",
+     "o": [
+      "−0,05",
+      "−0,25",
+      "−0,50",
+      "−1,00",
+      "+0,50"
+     ],
+     "a": 2,
+     "e": "Ψs = −iCRT formülünde sakaroz iyonlaşmadığı için i = 1’dir. T = 27 + 273 = 300 K alınır: Ψs = −1 × 0,2 × 0,00831 × 300 ≈ −0,50 MPa (cevap −0,50). Yarım değer i veya derişimin yanlış alınmasından, −1,00 ise sakarozun iki parçaya ayrıştığının sanılmasından gelir. Çözünen potansiyeli her zaman sıfır ya da negatiftir; pozitif bir değer kavramsal olarak hatalıdır.",
+     "l": 2,
+     "k": "Su potansiyeli, Ψs = −iCRT (Taiz ve Zeiger, su ve bitki hücreleri)"
+    },
+    {
+     "q": "Ozmotik potansiyeli −0,9 MPa, turgor basıncı 0,4 MPa olan bir bitki hücresi, su potansiyeli −0,3 MPa olan bir çözeltiye konuyor.\nBu durumla ilgili hangisi doğrudur?",
+     "o": [
+      "Hücrenin su potansiyeli +0,4 MPa’dır; net su hareketi olmaz",
+      "Hücrenin su potansiyeli −0,5 MPa’dır; su çözeltiden hücreye geçer ve turgor artar",
+      "Hücrenin su potansiyeli −1,3 MPa’dır; su hücreden çözeltiye geçer",
+      "Hücrenin su potansiyeli −0,3 MPa’dır; sistem dengededir",
+      "Hücrenin su potansiyeli −0,5 MPa’dır; su hücreden çözeltiye geçer ve plazmoliz olur"
+     ],
+     "a": 1,
+     "e": "Hücrenin su potansiyeli Ψ = Ψs + Ψp = −0,9 + 0,4 = −0,5 MPa’dır (cevap −0,5). Su, daha yüksek potansiyelli olan çözeltiden (−0,3) daha düşük olan hücreye geçer; hücre su aldıkça turgor basıncı artar ve Ψ’si çözeltininkine yaklaşır. −1,3 MPa turgorun eklenmesi yerine çıkarılmasından doğan hatadır; suyun hücreden çıkacağı ya da plazmoliz olacağı yönü tersine çevirir.",
+     "l": 3,
+     "k": "Su potansiyeli bileşenleri ve su hareketi (Taiz ve Zeiger)"
+    },
+    {
+     "q": "Topraktan yaprağa ve atmosfere su taşınmasını açıklayan kohezyon-gerilim kuramıyla ilgili hangisi yanlıştır?",
+     "o": [
+      "Yaprakta terleme ile mezofil çeperlerinde menisküsler oluşur ve negatif basınç doğar",
+      "Suyun ksilem çeperlerine adezyonu sütunun kopmasını zorlaştırır",
+      "Suyun yükselmesi için gereken enerji, ksilem hücrelerinin ATP hidrolizinden sağlanır",
+      "Ksilemde kavitasyonla oluşan hava kabarcıkları su akışını aksatabilir",
+      "Su moleküllerinin hidrojen bağlarıyla birbirine tutunması kesintisiz su sütunu sağlar"
+     ],
+     "a": 2,
+     "e": "Kohezyon-gerilim kuramında itici güç, güneş enerjisiyle sürülen terlemedir; olgun ksilem elemanları ölü olduğundan ATP üretemez ve su taşınması metabolik enerji harcamadan, su potansiyeli farkıyla gerçekleşir. Menisküslerdeki yüzey gerilimi negatif basınç doğurur; kohezyon ve adezyon sütunu korur. Kavitasyon (embolizm) ise sütunu koparıp iletimi aksatabilir, bu nedenle doğrudur.",
+     "l": 2,
+     "k": "Kohezyon-gerilim kuramı (Dixon ve Joly; Taiz ve Zeiger)"
+    },
+    {
+     "q": "Sabah erken saatlerde bazı otsu bitkilerin yaprak kenarlarında görülen su damlacıkları (gütasyon) aşağıdakilerden hangisinin sonucudur?",
+     "o": [
+      "Kohezyon-gerilimin gece en yüksek değerine ulaşması",
+      "Havadaki su buharının yaprak yüzeyinde yoğunlaşması",
+      "Stomaların gece açılarak terlemenin artması",
+      "Geceleyin kökte iyon birikimiyle oluşan kök basıncının suyu hidatotlardan dışarı itmesi",
+      "Floem özsuyunun yaprak kenarından sızması"
+     ],
+     "a": 3,
+     "e": "Gece terleme azalırken kök hücreleri iyonları ksileme pompalamaya devam eder; ksilemde su potansiyeli düşer, su köke girer ve pozitif kök basıncı oluşur. Bu basınç ksilem özsuyunu yaprak kenarındaki hidatotlardan damlacık olarak dışarı iter. Çiy yoğunlaşmadır ve tüm yüzeyde görülür; gece gerilim zayıflar, güçlenmez. Gütasyon sıvısı floem değil ksilem kökenlidir.",
+     "l": 1,
+     "k": "Kök basıncı ve gütasyon (Campbell Biology, bitkilerde taşıma)"
+    },
+    {
+     "q": "Stomaların açılma mekanizmasıyla ilgili;\nI. Mavi ışık, bekçi hücrelerin plazma zarındaki H⁺-ATPazı uyarır.\nII. Bekçi hücrelere K⁺ girişi su potansiyelini düşürerek su alımına yol açar.\nIII. Absisik asit, bekçi hücrelerden K⁺ çıkışını uyararak stomayı açar.\nIV. Çeperdeki radyal selüloz mikrofibrilleri, turgor arttığında hücrelerin dışa doğru kıvrılmasını sağlar.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "I ve III",
+      "II ve IV",
+      "I, II ve IV",
+      "I, III ve IV"
+     ],
+     "a": 3,
+     "e": "Mavi ışık H⁺-ATPazı uyarır, zar hiperpolarize olur ve K⁺ kanallardan girer; Cl⁻ ve malat da biriktiğinden su potansiyeli düşer, su girer (I ve II). Radyal mikrofibriller hücrenin enine şişmesini sınırlayıp boyuna uzayarak dışa kıvrılmasına ve porun açılmasına yol açar (IV). ABA ise K⁺ ve anyon çıkışını uyararak stomayı kapatır; açtığını söyleyen III yanlıştır.",
+     "l": 2,
+     "k": "Stoma hareketleri (Taiz ve Zeiger, mavi ışık tepkileri ve ABA)"
+    },
+    {
+     "q": "Bir serada domates fidelerinin önce yaşlı (alt) yapraklarında başlayan genel sararma (kloroz) gözleniyor; genç yapraklar ise yeşil kalıyor.\nBu belirtinin nedeni olarak en olası element eksikliği hangisidir?",
+     "o": [
+      "Azot",
+      "Bor",
+      "Kükürt",
+      "Kalsiyum",
+      "Demir"
+     ],
+     "a": 0,
+     "e": "Azot floemde hareketlidir; eksik olduğunda bitki yaşlı yapraklardaki proteinleri ve klorofili yıkarak azotu genç dokulara taşır, bu yüzden sararma alt yapraklarda başlar. Kalsiyum ve bor floemde hareketsizdir; eksiklikleri büyüme uçlarında ve genç yapraklarda görülür. Demir ve kükürt eksikliği de çoğunlukla önce genç yapraklarda kloroz yapar.",
+     "l": 1,
+     "k": "Mineral beslenme ve besin hareketliliği (Taiz ve Zeiger)"
+    },
+    {
+     "q": "Baklagil kök nodüllerinde bulunan leghemoglobinin temel işlevi hangisidir?",
+     "o": [
+      "Bakteriyi kök hücresine çeken kimyasal sinyal olmak",
+      "Oksijeni bağlayarak nitrojenazı korurken bakteroitlerin solunumu için düşük ve kararlı oksijen sağlamak",
+      "Atmosferik azotu doğrudan amonyağa indirgemek",
+      "Nodülde sakaroz depolamak",
+      "Amonyumu nitrata yükseltgemek"
+     ],
+     "a": 1,
+     "e": "Nitrojenaz oksijene çok duyarlı bir enzimdir; ancak bakteroitler yüksek ATP gereksinimi için aerobik solunum yapmak zorundadır. Leghemoglobin oksijeni yüksek ilgiyle bağlayarak serbest O₂’yi düşük tutar ve solunuma kontrollü biçimde iletir. N₂’nin indirgenmesini nitrojenaz yapar; nitrifikasyon topraktaki bakterilerin işidir; bakteriyi çeken sinyaller flavonoitlerdir.",
+     "l": 3,
+     "k": "Biyolojik azot fiksasyonu (Taiz ve Zeiger, mineral asimilasyonu)"
+    },
+    {
+     "q": "Floemde basınç-akış (Münch) modeline göre aşağıdakilerden hangisi beklenmez?",
+     "o": [
+      "Kaynak bölgesinde su girişiyle hidrostatik basınç yükselir",
+      "Özsu akışı her zaman kökten yapraklara doğru tek yönlüdür",
+      "Havuzda sakarozun boşaltılması basıncı düşürür",
+      "Ksilemden çekilen su floem akışına katkı verir ve sonra ksileme döner",
+      "Kaynakta sakarozun aktif yüklenmesi kalbur borusunun su potansiyelini düşürür"
+     ],
+     "a": 1,
+     "e": "Floemde yönü kaynak-havuz ilişkisi belirler: ilkbaharda kökteki depo kaynak olup yukarı, yazın olgun yapraklar kaynak olup köke ve meyveye taşıma yapar; aynı bitkide farklı borularda zıt yönlü akış olabilir. Bu yüzden tek yönlü akış beklenmez. Yükleme Ψ’yi düşürür, su girer, basınç artar; havuzda boşaltma basıncı düşürür ve su ksileme geri döner.",
+     "l": 3,
+     "k": "Floem taşıması, basınç-akış modeli (Münch; Taiz ve Zeiger)"
+    },
+    {
+     "q": "Bazı bitkilerde sakaroz, arkadaş hücreden kalbur borusuna apoplasttan geçerek yüklenir. Bu yüklemede plazma zarındaki taşıyıcının doğrudan kullandığı enerji kaynağı hangisidir?",
+     "o": [
+      "Doğrudan GTP hidrolizi",
+      "Işık reaksiyonlarında üretilen NADPH",
+      "Sakarozun derişim gradiyenti boyunca kolaylaştırılmış difüzyonu",
+      "Proton pompasının oluşturduğu H⁺ elektrokimyasal gradiyenti",
+      "Na⁺/K⁺-ATPazın oluşturduğu sodyum gradiyenti"
+     ],
+     "a": 3,
+     "e": "Apoplastik yüklemede plazma zarı H⁺-ATPazı protonları dışarı pompalar; sakaroz-H⁺ simport taşıyıcısı protonun gradiyent yönündeki akışından yararlanarak sakarozu derişim farkına karşı hücreye alır. Bu ikincil aktif taşımadır. Bitkilerde Na⁺/K⁺-ATPaz yerine H⁺ gradiyenti temel itici güçtür; sakaroz yüksek derişime pompalandığı için kolaylaştırılmış difüzyon yetersizdir.",
+     "l": 3,
+     "k": "Floem yüklemesi, sakaroz-H⁺ simportu (Taiz ve Zeiger)"
+    },
+    {
+     "q": "Engelmann, prizmadan geçirdiği ışığı ipliksi bir alge düşürmüş ve aerobik bakterilerin en çok mor-mavi ve kırmızı ışık alan bölgelerde toplandığını gözlemlemiştir.\nBu deneyin en doğru yorumu hangisidir?",
+     "o": [
+      "Karotenoitler fotosentezde hiçbir dalga boyunda rol almaz",
+      "Yeşil ışık en çok soğurulan ışıktır",
+      "Bakteriler fotosentez yaparak ışık enerjisini kullanır",
+      "Oksijen yalnız kırmızı ışıkta üretilir",
+      "Fotosentezin etki spektrumu en yüksek değerlere mavi ve kırmızı dalga boylarında ulaşır"
+     ],
+     "a": 4,
+     "e": "Aerobik bakteriler oksijenin bol olduğu yerlerde toplandığından, dağılımları farklı dalga boylarında fotosentez hızını (etki spektrumunu) gösterir. Mavi ve kırmızı bölgelerdeki birikim, klorofillerin bu ışığı soğurup fotosentezi sürdürdüğünü kanıtlar. Yeşil ışık en az soğurulan ve yansıtılan ışıktır; bakteriler gösterge olarak kullanılmıştır; mavide de O₂ üretildiğinden yalnız kırmızı yanlıştır.",
+     "l": 1,
+     "k": "Etki spektrumu, Engelmann deneyi (Campbell Biology, fotosentez)"
+    },
+    {
+     "q": "Bir bitkiye ¹⁸O ile işaretlenmiş su verilip normal CO₂ sağlandığında, işaretli oksijen ilk olarak nerede gözlenir?",
+     "o": [
+      "Üretilen glukozun yapısında",
+      "Fotorespirasyonla açığa çıkan CO₂’de",
+      "Fotosentezde açığa çıkan O₂ molekülünde",
+      "Rubisconun bağladığı CO₂’de",
+      "Calvin döngüsünde oluşan 3-fosfogliseratta"
+     ],
+     "a": 2,
+     "e": "Ruben ve Kamen’in izotop deneyleri, fotosentezde açığa çıkan O₂’nin sudan geldiğini göstermiştir: PSII’deki oksijen çıkaran kompleks suyu yükseltgeyerek O₂ salar. CO₂’deki oksijen ise Calvin döngüsü ürünlerine ve suya geçer. Bu nedenle işaretli su kullanıldığında etiket önce açığa çıkan O₂’de görülür; glukoz, 3-PGA ve bağlanan CO₂ işaretsiz kalır.",
+     "l": 1,
+     "k": "Ruben-Kamen izotop deneyleri (Campbell Biology)"
+    },
+    {
+     "q": "Tilakoid zardaki devirsiz (doğrusal) elektron akışında elektronların izlediği yol hangisinde doğru sıralanmıştır?",
+     "o": [
+      "H₂O → sitokrom b₆f → PSII → PSI → plastosiyanin → NADP⁺",
+      "H₂O → PSII → plastokinon → sitokrom b₆f → plastosiyanin → PSI → ferredoksin → NADP⁺",
+      "NADPH → PSI → ferredoksin → PSII → H₂O",
+      "H₂O → PSII → ferredoksin → PSI → plastokinon → NADP⁺",
+      "H₂O → PSI → plastosiyanin → sitokrom b₆f → plastokinon → PSII → NADP⁺"
+     ],
+     "a": 1,
+     "e": "Su PSII’de yükseltgenir; elektronlar mobil taşıyıcı plastokinonla sitokrom b₆f kompleksine, oradan lümen tarafındaki plastosiyaninle PSI’e gider. Işıkla yeniden uyarılan PSI elektronları ferredoksine, ferredoksin-NADP⁺ redüktaz da NADP⁺’ya aktarır. PSI ve PSII’nin numaraları keşif sırasından gelir, akış sırası PSII’den PSI’e doğrudur; diğer sıralamalar taşıyıcıların yerini karıştırır.",
+     "l": 1,
+     "k": "Z şeması, ışık reaksiyonları (Taiz ve Zeiger)"
+    },
+    {
+     "q": "İzole kloroplastlarda tilakoid lümenin pH’ı 5, stromanın pH’ı 8 olarak ölçülüyor.\nBu durumla ilgili hangisi doğrudur?",
+     "o": [
+      "Stromadaki H⁺ derişimi lümendekinin 1000 katıdır",
+      "İki bölme arasındaki H⁺ derişimi farkı yalnız 3 kattır",
+      "Protonlar ATP sentazdan stromadan lümene geçerken ATP üretilir",
+      "Lümendeki H⁺ derişimi stromadakinin yaklaşık 1000 katıdır ve bu gradiyent ATP sentezinde kullanılır",
+      "Gradiyent NADPH’nin lümende üretilmesine yol açar"
+     ],
+     "a": 3,
+     "e": "pH logaritmik bir ölçektir; 3 birimlik fark H⁺ derişiminde 10³ = 1000 kat farka karşılık gelir (cevap 1000). Su yıkımı ve sitokrom b₆f’nin proton pompalaması lümeni asitleştirir; protonlar ATP sentazdan lümenden stromaya dönerken ATP sentezlenir. NADPH stromada oluşur. \"3 kat\" yorumu pH’ın logaritmik olduğunu unutmaktan, yön hatası ise kemiozmotik akışın tersine düşünülmesinden doğar.",
+     "l": 2,
+     "k": "Kemiozmoz ve fotofosforilasyon (Jagendorf deneyi; Campbell Biology)"
+    },
+    {
+     "q": "Devirli (siklik) elektron akışıyla ilgili;\nI. Yalnız fotosistem I görev alır.\nII. O₂ açığa çıkar.\nIII. NADPH oluşmaz.\nIV. Calvin döngüsünün ATP/NADPH oranı gereksinimini dengelemeye yardım eder.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "II ve III",
+      "I, III ve IV",
+      "II, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Devirli akışta PSI’den çıkan elektronlar ferredoksinden sitokrom b₆f’ye döner; proton gradiyenti oluşur ve yalnız ATP üretilir, NADPH oluşmaz (I, III). Calvin döngüsü NADPH’ye göre daha fazla ATP gerektirdiğinden (3 CO₂ için 9 ATP, 6 NADPH) bu yol ek ATP sağlar (IV). Su yıkılmadığı için O₂ açığa çıkmaz; II yanlıştır ve bu öncülü içeren seçenekler elenir.",
+     "l": 2,
+     "k": "Devirli fotofosforilasyon (Taiz ve Zeiger)"
+    },
+    {
+     "q": "Calvin döngüsünde net 5 molekül gliseraldehit-3-fosfat (G3P) üretilebilmesi için kaç molekül ATP harcanması gerekir?",
+     "o": [
+      "15",
+      "30",
+      "45",
+      "54",
+      "90"
+     ],
+     "a": 2,
+     "e": "Net 1 G3P için 3 CO₂ bağlanmalı ve bu süreçte 9 ATP ile 6 NADPH harcanır (6 ATP 1,3-bisfosfogliserat oluşumuna, 3 ATP RuBP yenilenmesine). 5 G3P için 5 × 9 = 45 ATP gerekir (cevap 45); aynı süreçte 30 NADPH kullanılır ve 15 CO₂ bağlanır. 30 değeri NADPH ile, 15 değeri bağlanan CO₂ sayısıyla karıştırmaktan; 90 ise glukoz hesabını iki kez yapmaktan doğar.",
+     "l": 2,
+     "k": "Calvin döngüsü stokiyometrisi (Campbell Biology; Taiz ve Zeiger)"
+    },
+    {
+     "q": "Fotorespirasyonla ilgili hangisi yanlıştır?",
+     "o": [
+      "C₄ bitkilerinde, C₃ bitkilerine göre daha yüksek hızda gerçekleşir",
+      "Kloroplast, peroksizom ve mitokondri iş birliğiyle yürür",
+      "Sıcak ve kuru günlerde stomalar kapandığında artar",
+      "Rubisconun RuBP’ye CO₂ yerine O₂ bağlamasıyla başlar",
+      "Daha önce bağlanmış karbonun bir kısmının CO₂ olarak kaybına yol açar"
+     ],
+     "a": 0,
+     "e": "C₄ bitkileri CO₂’yi demet kını hücrelerinde rubisco etrafında yoğunlaştırdığı için oksijenaz tepkimesi baskılanır ve fotorespirasyon C₃ bitkilerine göre çok düşüktür; bu yüzden ifade yanlıştır. Rubisconun O₂ bağlaması fosfoglikolat üretir; sıcak-kuru koşullarda stoma kapanınca O₂/CO₂ oranı artar; süreç üç organel arasında yürür ve glisinden serine geçişte CO₂ kaybedilir.",
+     "l": 1,
+     "k": "Fotorespirasyon (Taiz ve Zeiger; Campbell Biology)"
+    },
+    {
+     "q": "Bir CAM bitkisinin yapraklarında gün boyunca ölçüm yapılıyor. Aşağıdaki gözlemlerden hangisi CAM metabolizmasıyla uyumlu değildir?",
+     "o": [
+      "Yaprak özsuyunun gece sonunda daha asidik olması",
+      "Gündüz malatın dekarboksile edilip CO₂’nin Calvin döngüsüne verilmesi",
+      "Stomaların gece açık, gündüz kapalı olması",
+      "Gece PEP karboksilazın CO₂’yi oksaloasetata bağlaması",
+      "Vakuoldeki malik asit miktarının öğleden sonra en yüksek değerine ulaşması"
+     ],
+     "a": 4,
+     "e": "CAM bitkileri CO₂’yi gece PEP karboksilazla bağlayıp malik asit olarak vakuolde biriktirir; asitlik şafak öncesi en yüksektir. Gündüz stomalar kapalıyken malat dekarboksile edilir ve CO₂ Calvin döngüsüne verilir; bu yüzden malik asit gün boyunca azalır ve öğleden sonra en düşük düzeydedir. En yüksek değerin öğleden sonra görülmesi CAM ile uyumsuzdur; diğer gözlemler tipik CAM özellikleridir.",
+     "l": 3,
+     "k": "CAM fotosentezi (Taiz ve Zeiger)"
+    },
+    {
+     "q": "Bir C₃ bitkisinde ışık şiddetine bağlı net fotosentez eğrisi çiziliyor. Işık kompanzasyon noktası için hangisi doğrudur?",
+     "o": [
+      "Fotosentezin artık artmadığı doyma ışık şiddetidir",
+      "Gölge bitkilerinde güneş bitkilerine göre daha yüksektir",
+      "Fotosentezle bağlanan CO₂ miktarının solunumla açığa çıkan CO₂ miktarına eşit olduğu ışık şiddetidir",
+      "Solunumun tamamen durduğu ışık şiddetidir",
+      "CO₂ derişiminin fotosentezi sınırlamaya başladığı andır"
+     ],
+     "a": 2,
+     "e": "Işık kompanzasyon noktasında brüt fotosentez solunumu tam karşılar, net CO₂ değişimi sıfırdır; bu noktanın altında bitki net CO₂ salar. Doyma noktası farklı bir kavramdır; solunum ışıkta durmaz. Gölge bitkileri düşük solunum hızına sahip olduklarından kompanzasyon noktaları güneş bitkilerine göre daha düşüktür. Işık doyumundan sonra sınırlayıcı etken CO₂ olabilir ama bu kompanzasyonu tanımlamaz.",
+     "l": 2,
+     "k": "Fotosentezi sınırlayan etkenler (Taiz ve Zeiger, fotosentezin fizyolojik ve ekolojik yönleri)"
+    },
+    {
+     "q": "Emerson, 680 nm’nin üzerindeki uzak kırmızı ışıkta fotosentez veriminin düştüğünü; bu ışığa daha kısa dalga boylu kırmızı ışık eklendiğinde ise hızın iki ışığın ayrı ayrı oluşturduğu hızların toplamından fazla olduğunu bulmuştur.\nBu bulgular en iyi hangisiyle açıklanır?",
+     "o": [
+      "Klorofil b’nin uzak kırmızı ışığı en iyi soğuran pigment olması",
+      "Fotosentezde farklı dalga boylarını tercih eden iki fotosistemin seri olarak çalışması",
+      "Kısa dalga boylu ışığın yalnız devirli fotofosforilasyonu uyarması",
+      "Karotenoitlerin fotosentezi engellemesi",
+      "Uzak kırmızı ışığın rubiscoyu doğrudan etkinleştirmesi"
+     ],
+     "a": 1,
+     "e": "Uzak kırmızıda verim düşüşü (kırmızı düşüşü) ve iki ışık birlikte verildiğinde ortaya çıkan artırma etkisi, PSI’in (P700) uzak kırmızıyı, PSII’nin daha kısa dalga boylarını tercih ettiğini ve iki fotosistemin seri bağlı çalıştığını gösterir; Z şemasının temel kanıtlarındandır. Klorofil b uzak kırmızıyı iyi soğurmaz; rubisco ışıkla doğrudan değil dolaylı düzenlenir.",
+     "l": 3,
+     "k": "Emerson artırma etkisi (Taiz ve Zeiger)"
+    },
+    {
+     "q": "Oksidatif fosforilasyonda NADH başına 2,5, FADH₂ başına 1,5 ATP üretildiği kabul edilirse, bir asetil-KoA molekülünün Krebs döngüsünde tamamen yükseltgenmesiyle toplam kaç ATP (veya eşdeğeri) elde edilir?",
+     "o": [
+      "4",
+      "8",
+      "10",
+      "12,5",
+      "15"
+     ],
+     "a": 2,
+     "e": "Bir Krebs turunda 3 NADH, 1 FADH₂ ve substrat düzeyinde 1 GTP (ATP) oluşur: 3 × 2,5 + 1 × 1,5 + 1 = 10 ATP (cevap 10). 12,5 değeri piruvat dehidrogenaz basamağındaki NADH’nin de eklenmesiyle bulunur; soru yalnız asetil-KoA’dan başladığı için bu basamak dahil değildir. 15 ise her NADH için 3, FADH₂ için 2 ATP alan eski hesapla elde edilir.",
+     "l": 2,
+     "k": "Krebs döngüsü ve oksidatif fosforilasyon verimi (Campbell Biology; Lehninger)"
+    },
+    {
+     "q": "Aşağıdaki maddelerden hangisinin mitokondrideki etkisi yanlış eşleştirilmiştir?",
+     "o": [
+      "2,4-Dinitrofenol — ATP sentazı doğrudan inhibe ederek elektron taşınmasını hızlandırır",
+      "Siyanür — sitokrom c oksidazı (kompleks IV) inhibe eder",
+      "Oligomisin — ATP sentazın proton kanalını tıkar",
+      "Rotenon — kompleks I’den ubikinona elektron aktarımını engeller",
+      "Karbon monoksit — kompleks IV’te oksijenin bağlanmasıyla yarışır"
+     ],
+     "a": 0,
+     "e": "2,4-Dinitrofenol bir ayrıştırıcıdır (uncoupler): protonları ATP sentazı atlayarak zarın öbür yüzüne taşır, gradiyent dağılır; elektron taşınması ve O₂ tüketimi sürer, hatta artar, ama ATP üretimi düşer ve enerji ısıya dönüşür. ATP sentazı doğrudan inhibe eden oligomisindir. Siyanür ve CO kompleks IV’ü, rotenon kompleks I’i engeller; bu eşleştirmeler doğrudur.",
+     "l": 2,
+     "k": "Solunum zinciri inhibitörleri ve ayrıştırıcılar (Lehninger; Campbell Biology)"
+    },
+    {
+     "q": "Bir maya kültüründe belirli bir sürede 6 mol O₂ tüketildiği ve toplam 18 mol CO₂ açığa çıktığı ölçülüyor. Glukozun yalnız oksijenli solunum ve etil alkol fermantasyonunda kullanıldığı varsayılırsa, bu sürede toplam kaç mol glukoz harcanmıştır?",
+     "o": [
+      "1",
+      "3",
+      "6",
+      "7",
+      "9"
+     ],
+     "a": 3,
+     "e": "Oksijenli solunumda 1 glukoz 6 O₂ tüketip 6 CO₂ verir; 6 mol O₂ tüketimi 1 mol glukozu ve 6 mol CO₂’yi açıklar. Kalan 12 mol CO₂ fermantasyondan gelir; etil alkol fermantasyonunda 1 glukozdan 2 CO₂ çıktığından 12 / 2 = 6 mol glukoz gerekir. Toplam 1 + 6 = 7 mol glukoz harcanmıştır (cevap 7). 3 değeri toplam CO₂’nin 6’ya bölünmesi, 9 ise tüm CO₂’nin fermantasyona atanmasıyla bulunur.",
+     "l": 3,
+     "k": "Oksijenli solunum ve alkol fermantasyonu stokiyometrisi (Campbell Biology)"
+    },
+    {
+     "q": "Tripalmitin (C₅₁H₉₈O₆) tamamen yükseltgendiğinde 1 molü için 72,5 mol O₂ tüketilip 51 mol CO₂ açığa çıkmaktadır.\nBu yağın solunum katsayısı (RQ) yaklaşık kaçtır?",
+     "o": [
+      "0,50",
+      "0,70",
+      "0,80",
+      "1,00",
+      "1,42"
+     ],
+     "a": 1,
+     "e": "Solunum katsayısı üretilen CO₂’nin tüketilen O₂’ye oranıdır: RQ = 51 / 72,5 ≈ 0,70 (cevap 0,70). Yağlar karbonhidratlara göre daha indirgenmiş (oksijence fakir) olduğu için yükseltgenmeleri daha çok O₂ gerektirir ve RQ 1’in altına düşer. 1,00 karbonhidratlar, yaklaşık 0,80 proteinler için beklenen değerdir; 1,42 ise oranın ters çevrilmesiyle (O₂/CO₂) elde edilir.",
+     "l": 2,
+     "k": "Solunum katsayısı (Taiz ve Zeiger, bitki solunumu)"
+    },
+    {
+     "q": "Bazı Araceae çiçeklerinde (ör. Arum) çiçeklenme sırasında dokuların ortam sıcaklığının birkaç derece üzerine ısınmasını sağlayan mekanizma hangisidir?",
+     "o": [
+      "Elektronların ubikinondan doğrudan oksijene aktarıldığı, siyanüre dirençli alternatif oksidaz yolu",
+      "ATP sentazın ters yönde çalışması",
+      "Fotosentezin ışık reaksiyonlarının hızlanması",
+      "Fotorespirasyonun artması",
+      "Glikolizin tamamen durması"
+     ],
+     "a": 0,
+     "e": "Bitki mitokondrilerinde bulunan alternatif oksidaz, elektronları ubikinondan doğrudan O₂’ye aktarır ve kompleks III ile IV’ü atlar; proton pompalanması azaldığından enerji ATP yerine ısı olarak açığa çıkar. Bu termojenez koku maddelerini uçurup tozlayıcıları çeker. Alternatif oksidaz siyanürle inhibe olmaz. Çiçek dokusu fotosentezle ısınmaz; glikoliz bu süreçte hızlanır.",
+     "l": 3,
+     "k": "Siyanüre dirençli solunum ve termojenez (Taiz ve Zeiger)"
+    },
+    {
+     "q": "Glikoliz, piruvat oksidasyonu ve Krebs döngüsü için aşağıdaki eşleştirmelerden hangisi doğrudur?",
+     "o": [
+      "Piruvatın asetil-KoA’ya dönüşümü — mitokondri matriksi, 1 CO₂ ve 1 NADH",
+      "Glikoliz — mitokondri iç zarı, 2 CO₂",
+      "Glikoliz — oksijen yoksa hiç gerçekleşmez",
+      "Krebs döngüsü — sitoplazma, O₂ doğrudan kullanılır",
+      "Krebs döngüsü — her turda 1 CO₂ ve 1 FADH₂ üretir"
+     ],
+     "a": 0,
+     "e": "Piruvat matrikse taşınır; piruvat dehidrogenaz kompleksi bir karbonu CO₂ olarak uzaklaştırır ve NAD⁺’yı NADH’ye indirger. Glikoliz sitoplazmada gerçekleşir ve CO₂ üretmez; oksijensiz koşulda da sürer (fermantasyonla NAD⁺ yenilenir). Krebs matrikste yürür, O₂ doğrudan kullanılmaz ve her turda 2 CO₂ açığa çıkar; tek CO₂ yazmak sık görülen bir hatadır.",
+     "l": 1,
+     "k": "Hücresel solunum evreleri (Campbell Biology)"
+    },
+    {
+     "q": "Kas hücrelerinde oksijen yetersizliğinde piruvatın laktata indirgenmesinin temel önemi hangisidir?",
+     "o": [
+      "Glikolizin sürmesi için NADH’yi yükseltgeyerek NAD⁺’yı yenilemek",
+      "Elektron taşıma zincirine elektron vermek",
+      "Laktattan doğrudan yüksek miktarda ATP elde etmek",
+      "Krebs döngüsüne asetil-KoA sağlamak",
+      "Piruvatı CO₂ ve etil alkole dönüştürmek"
+     ],
+     "a": 0,
+     "e": "Fermantasyonun ATP verimi yalnız glikolizdeki substrat düzeyinde fosforilasyondan gelir; laktat oluşumunun kendisi ATP üretmez. Bu adımın önemi, gliseraldehit-3-fosfat dehidrogenazın ihtiyaç duyduğu NAD⁺’nın yenilenmesidir; aksi hâlde glikoliz durur. Asetil-KoA ve elektron taşıma oksijenli yolun basamaklarıdır; CO₂ ile etil alkol üretimi maya ve bitkilerdeki alkol fermantasyonuna özgüdür.",
+     "l": 1,
+     "k": "Fermantasyon (Campbell Biology)"
+    },
+    {
+     "q": "Bir bitki fizyolojisi deneyinde aşağıdaki sonuçlar elde ediliyor:\n- Uç meristemi kesilen fasulye fidesinde yan tomurcuklar gelişiyor.\n- Kesik yüzeye lanolin içinde bir hormon uygulandığında yan tomurcuklar baskılanıyor.\nUygulanan hormon büyük olasılıkla hangisidir?",
+     "o": [
+      "Sitokinin",
+      "Oksin",
+      "Etilen",
+      "Absisik asit",
+      "Giberellin"
+     ],
+     "a": 1,
+     "e": "Apikal baskınlıkta uç tomurcuktan aşağı taşınan oksin yan tomurcukların gelişimini baskılar; uç kesilince baskı kalkar, kesik yüzeye oksin verilince yeniden kurulur. Sitokinin tersine yan tomurcukları uyarır; oksin-sitokinin dengesi dallanmayı belirler. Giberellin gövde uzamasıyla, ABA dormansi ve stoma kapanmasıyla, etilen olgunlaşma ve yaşlanmayla öne çıkar.",
+     "l": 1,
+     "k": "Apikal baskınlık ve oksin (Taiz ve Zeiger, oksin)"
+    },
+    {
+     "q": "Arpa tohumlarının çimlenmesi sırasında embriyodan salgılanan bir hormonun aleuron tabakasında α-amilaz sentezini başlatarak endospermdeki nişastanın yıkılmasını sağladığı bilinmektedir.\nBu hormon ve onun karşıt etkili hormonu hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Absisik asit — giberellin",
+      "Sitokinin — etilen",
+      "Giberellin — absisik asit",
+      "Etilen — oksin",
+      "Oksin — sitokinin"
+     ],
+     "a": 2,
+     "e": "Çimlenmede embriyo giberellin salgılar; giberellin aleuron hücrelerinde α-amilaz ve diğer hidrolazların genlerini etkinleştirir, nişasta şekerlere yıkılarak embriyoyu besler. Absisik asit bu tepkiyi baskılar, dormansiyi sürdürür; ikisinin oranı çimlenmeyi denetler. Hormon sırasını ters vermek, yani ABA’yı amilazı uyaran hormon saymak, sık yapılan bir hatadır.",
+     "l": 2,
+     "k": "Giberellin ve aleuron tepkisi (Taiz ve Zeiger)"
+    },
+    {
+     "q": "Kısa gün bitkisi olan bir türün kritik gece uzunluğu 10 saattir. Aşağıdaki aydınlatma programlarından hangisinde bu bitki çiçeklenir?",
+     "o": [
+      "16 saat ışık, 8 saat karanlık",
+      "8 saat ışık, 16 saat karanlık ama gecenin ortasında kısa kırmızı ışık",
+      "14 saat ışık, 10 saat karanlık",
+      "10 saat ışık, 14 saat kesintisiz karanlık",
+      "12 saat ışık, 12 saat karanlık ama gecenin ortasında kısa kırmızı ışık"
+     ],
+     "a": 3,
+     "e": "Kısa gün bitkileri aslında uzun gece bitkileridir: kritik uzunluktan (burada 10 saat) daha uzun kesintisiz karanlık gerektirir. 14 saatlik kesintisiz gece bu koşulu sağlar. Gecenin ortasında verilen kırmızı ışık Pr’yi Pfr’ye çevirerek geceyi iki kısa parçaya böler ve çiçeklenmeyi engeller. Tam 10 saatlik ve 8 saatlik geceler kritik uzunluğu aşmadığı için yetersizdir.",
+     "l": 2,
+     "k": "Fotoperiyodizm (Taiz ve Zeiger, çiçeklenmenin denetimi)"
+    },
+    {
+     "q": "Marul tohumlarına art arda verilen ışık uygulamaları ve sonuçları şöyledir:\n- K: çimlenme yüksek\n- K–UK: çimlenme düşük\n- K–UK–K: çimlenme yüksek\n(K: kırmızı, UK: uzak kırmızı)\nBu sonuçlardan hangi çıkarım yapılabilir?",
+     "o": [
+      "Çimlenmeyi ilk verilen ışık belirler",
+      "Uzak kırmızı ışık Pr’yi Pfr’ye çevirir",
+      "Fitokrom yalnız mavi ışığı algılar",
+      "Çimlenme toplam ışık süresiyle doğru orantılıdır",
+      "Çimlenmeyi en son verilen ışığın türü belirler; Pfr formu çimlenmeyi uyarır"
+     ],
+     "a": 4,
+     "e": "Kırmızı ışık fitokromu etkin Pfr formuna, uzak kırmızı ise etkin olmayan Pr formuna çevirir; dönüşüm geri alınabilir. Bu nedenle sonucu dizideki son ışık belirler: K ile biten uygulamalarda Pfr baskın olduğundan çimlenme yüksektir. Toplam ışık süresi belirleyici değildir; uzak kırmızının etkisi tersine Pfr’yi Pr’ye çevirmektir. Mavi ışık reseptörleri kriptokrom ve fototropinlerdir.",
+     "l": 2,
+     "k": "Fitokrom ve tohum çimlenmesi (Borthwick ve Hendricks; Taiz ve Zeiger)"
+    },
+    {
+     "q": "Bitki hormonu–etki eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Giberellin — cüce mutantlarda gövde uzamasını sağlar",
+      "Absisik asit — su stresinde stoma kapanmasını uyarır",
+      "Etilen — klimakterik meyvelerde olgunlaşmayı başlatır",
+      "Sitokinin — yaprak yaşlanmasını hızlandırır ve klorofil yıkımını artırır",
+      "Oksin — gövdede ışığa doğru büküm (fototropizma) sağlar"
+     ],
+     "a": 3,
+     "e": "Sitokininler hücre bölünmesini uyarır ve yaprak yaşlanmasını geciktirir; kopartılmış yaprakta sitokinin uygulanan bölgenin yeşil kalması bunun klasik göstergesidir. Yaşlanmayı ve yaprak dökümünü hızlandıran başlıca hormon etilendir. Etilen olgunlaşmayı başlatır, ABA stoma kapatır, oksin gölge tarafta birikerek ışığa büküm yapar, giberellin cüce mutantları uzatır; bu eşleştirmeler doğrudur.",
+     "l": 1,
+     "k": "Bitki büyüme düzenleyicileri (Campbell Biology, bitki tepkileri)"
+    },
+    {
+     "q": "Bir angiosperm türünde 2n = 14’tür. Bu türün tohumunda embriyo ve endosperm hücrelerinin kromozom sayıları sırasıyla hangisidir?",
+     "o": [
+      "14 ve 21",
+      "7 ve 14",
+      "14 ve 14",
+      "21 ve 14",
+      "14 ve 28"
+     ],
+     "a": 0,
+     "e": "Çift döllenmede bir sperm yumurtayla birleşerek diploit zigotu (14 kromozom), diğer sperm iki polar çekirdekle birleşerek triploit endosperm çekirdeğini oluşturur: 3 × 7 = 21 kromozom (cevap 14 ve 21). Endospermi diploit sanmak, polar çekirdeklerin sayısını gözden kaçırmaktan; 28 değeri ise endospermi tetraploit saymaktan doğar. Embriyo ile endosperm aynı döllenme olayının farklı ürünleridir.",
+     "l": 2,
+     "k": "Angiospermlerde çift döllenme (Campbell Biology, angiosperm üremesi)"
+    },
+    {
+     "q": "Tipik bir angiosperm embriyo kesesinin (dişi gametofit) oluşumu ve yapısı ile ilgili hangisi doğrudur?",
+     "o": [
+      "Dört megasporun dördü de gelişerek dört embriyo kesesi oluşturur",
+      "Embriyo kesesi diploit hücrelerden oluşur",
+      "Embriyo kesesinde yumurta hücresi bulunmaz; döllenme polar çekirdekte olur",
+      "Megaspor ana hücresi mitozla dört megaspor oluşturur",
+      "Tek işlevsel megaspor üç mitozla sekiz çekirdekli, yedi hücreli keseyi oluşturur"
+     ],
+     "a": 4,
+     "e": "Megaspor ana hücresi mayozla dört haploit megaspor oluşturur; genellikle yalnız biri yaşar. Bu megaspor sitokinezsiz üç mitoz geçirerek sekiz çekirdek oluşturur; ardından bir yumurta, iki sinerjit, üç antipot ve iki polar çekirdekli merkez hücreden oluşan yedi hücreli kese oluşur. Kese haploittir, yumurtası vardır; ana hücrenin bölünmesi mitoz değil mayozdur.",
+     "l": 3,
+     "k": "Dişi gametofit gelişimi (Raven, Biology of Plants)"
+    },
+    {
+     "q": "Bir çiçekte 50 mikrospor ana hücresi normal mayoz geçiriyor. Oluşan tüm polenlerin olgunlaştığı ve her polenin generatif hücresinin bölündüğü varsayılırsa toplam kaç sperm çekirdeği oluşur?",
+     "o": [
+      "50",
+      "100",
+      "200",
+      "400",
+      "800"
+     ],
+     "a": 3,
+     "e": "Her mikrospor ana hücresi mayozla 4 mikrospor verir: 50 × 4 = 200 polen. Her polende vejetatif (tüp) hücre ve generatif hücre bulunur; generatif hücre mitozla 2 sperm oluşturur. Böylece 200 × 2 = 400 sperm çekirdeği oluşur (cevap 400). 200 değeri polen sayısıyla sperm sayısını karıştırmaktan, 800 ise tüp çekirdeğini de sperm saymaktan ya da her mikrosporu ikinci kez mayoza sokmaktan doğar.",
+     "l": 3,
+     "k": "Erkek gametofit gelişimi (Raven, Biology of Plants)"
+    },
+    {
+     "q": "Fen bilimleri öğretmeni, \"Bitkiler besinlerini topraktan alır; gübre bitkinin yiyeceğidir.\" diyen öğrencilerine aşağıdaki etkinliklerden hangisini uygularsa bu yanılgıyla en doğrudan yüzleştirmiş olur?",
+     "o": [
+      "Fotosentez denklemini tahtaya yazıp ezberletmek",
+      "Gübre çeşitlerinin listesini hazırlatmak",
+      "Bitkileri kapalı kutuda karanlıkta bekletip rengini gözlemletmek",
+      "Bitkinin bölümlerini adlandırdıkları bir çalışma kâğıdı vermek",
+      "Van Helmont’un söğüt deneyini tartışarak, ağacın kazandığı kütle ile toprağın kaybettiği kütleyi karşılaştırmalarını istemek"
+     ],
+     "a": 4,
+     "e": "Van Helmont deneyinde söğüt yaklaşık 74 kg kütle kazanırken toprağın kütlesi yalnız birkaç gram azalmıştır; öğrenciyi mevcut fikriyle çelişen veriyle karşılaştırarak bilişsel çatışma yaratır ve karbonun havadan (CO₂) geldiği fikrine zemin hazırlar. Adlandırma ve gübre listesi yanılgıyı pekiştirebilir; denklemi ezberletmek kavramsal değişim sağlamaz; karanlık deneyi ışığın gerekliliğini gösterir, kütle kaynağını değil.",
+     "l": 1,
+     "k": "Bitki beslenmesi kavram yanılgıları; kavramsal değişim (Posner ve ark., 1982)"
+    },
+    {
+     "q": "Öğrencilerin fotosentez ve solunumla ilgili ifadelerinden hangisi bilimsel olarak doğrudur ve kavram yanılgısı içermez?",
+     "o": [
+      "Bitkiler gece ve gündüz sürekli solunum yapar; gündüz fotosentez hızı solunumdan büyük olduğundan net O₂ verirler",
+      "Bitkilerin solunumu ters fotosentezdir ve aynı organelde gerçekleşir",
+      "Kökler fotosentez yapamadığı için enerjiyi doğrudan güneşten alır",
+      "Bitkiler yalnız gece solunum yapar, gündüz yalnız fotosentez yapar",
+      "Bitkiler solunum yapmaz, yalnız fotosentez yapar"
+     ],
+     "a": 0,
+     "e": "Tüm canlı bitki hücreleri sürekli hücresel solunum yaparak ATP üretir; gündüz yaprakta fotosentez hızı genellikle solunumdan yüksek olduğundan net O₂ çıkışı görülür. \"Yalnız gece solunum\" ve \"bitkiler solunum yapmaz\" yaygın yanılgılardır. Solunum mitokondride, fotosentez kloroplastta farklı tepkimelerle yürür; kökler ihtiyaç duydukları şekeri floemle yapraktan alır.",
+     "l": 1,
+     "k": "Fotosentez-solunum kavram yanılgıları alanyazını"
+    },
+    {
+     "q": "Bir öğretmen, fotosentezde ışığın gerekliliğini sınamak için öğrencilerine aşağıdaki deneyi tasarlatıyor: Bir sardunyanın yaprağının bir kısmını alüminyum folyoyla örtüp bitkiyi güneşe bırakıyorlar, ertesi gün yaprağı iyot çözeltisiyle test ediyorlar.\nDeneyin geçerliliği için hangi işlem en kritik ön koşuldur?",
+     "o": [
+      "Bitkiyi deney süresince bol gübrelemek",
+      "İyot testini yaprağı kaynatmadan yapmak",
+      "Deney ve kontrol için farklı bitki türleri kullanmak",
+      "Folyonun yaprağın tamamını örtmesini sağlamak",
+      "Deneyden önce bitkiyi 1–2 gün karanlıkta bekleterek yapraklardaki nişastayı tükettirmek"
+     ],
+     "a": 4,
+     "e": "Yaprakta önceden birikmiş nişasta varsa, örtülü bölge de iyotla mavi-siyah renk verir ve sonuç ışığın etkisini göstermez; bu yüzden bitki önce karanlıkta bekletilerek nişasta tükettirilir. Gübreleme bağımsız değişkenle ilgisizdir; yaprağın tümünü örtmek kontrol bölgesini yok eder; klorofil iyot rengini maskelediği için yaprak kaynatılıp alkolle rengi giderilir; farklı türler değişken kontrolünü bozar.",
+     "l": 2,
+     "k": "Bilimsel süreç becerileri, değişken kontrolü (fen öğretimi)"
+    },
+    {
+     "q": "Bir öğretmen bitkide su taşınmasını öğretirken şu sırayı izliyor: Öğrenciler önce kereviz saplarını renkli suya koyarak gözlem yapıyor ve \"Su nasıl yukarı çıkıyor?\" sorusunu tartışıyor; ardından öğretmen kohezyon-gerilim kuramını açıklıyor; sonra öğrenciler kuramı rüzgârlı ve nemli ortamdaki terleme hızlarını karşılaştıran yeni bir duruma uyguluyor; son olarak öğrenme ürünleri değerlendiriliyor.\nBu sıralama en çok hangi öğretim modeline karşılık gelir?",
+     "o": [
+      "Programlı öğretim",
+      "Sunuş yoluyla öğretim (Ausubel)",
+      "Düz anlatım ve soru-cevap",
+      "Tam öğrenme modeli",
+      "5E öğrenme döngüsü"
+     ],
+     "a": 4,
+     "e": "Merak uyandıran kereviz etkinliği ve soru giriş-keşfetme, kuramın açıklanması açıklama, yeni duruma uygulama derinleştirme (genişletme), son basamak değerlendirme evresidir; bu sıra 5E (girme, keşfetme, açıklama, derinleştirme, değerlendirme) öğrenme döngüsüne uyar. Ausubel’in sunuş yolu ön örgütleyiciyle başlar; programlı öğretim küçük adımlarla anında dönüt, tam öğrenme ise ünite sonu düzeltme-zenginleştirme döngüsüyle tanımlanır.",
+     "l": 2,
+     "k": "5E öğrenme modeli (Bybee); fen öğretimi yöntemleri"
+    },
+    {
+     "q": "Fotosentez konusunda kavram haritası hazırlayan bir öğrencinin bağlantılarından hangisi bilimsel olarak yanlıştır?",
+     "o": [
+      "Su —(yükseltgenince verir)→ O₂",
+      "Rubisco —(bağlar)→ CO₂’yi RuBP’ye",
+      "Işık reaksiyonları —(üretir)→ ATP ve NADPH",
+      "Calvin döngüsü —(kullanır)→ ATP ve NADPH",
+      "Calvin döngüsü —(doğrudan ışık enerjisini kullanarak)→ ATP üretir"
+     ],
+     "a": 4,
+     "e": "Calvin döngüsü ışığı doğrudan kullanmaz ve ATP üretmez; ışık reaksiyonlarında üretilen ATP ve NADPH’yi tüketir. Bu nedenle \"karanlık tepkimeler\" adı da yanıltıcıdır; döngü ışığa bağlı enzim etkinleşmesi nedeniyle gündüz çalışır. Işık reaksiyonlarının ATP ve NADPH üretmesi, rubisconun CO₂’yi RuBP’ye bağlaması ve suyun yükseltgenip O₂ vermesi doğru bağlantılardır.",
+     "l": 3,
+     "k": "Kavram haritası ile değerlendirme (Novak); fotosentez kavram yanılgıları"
+    },
+    {
+     "q": "Bir fen bilimleri öğretmeni ölçme sorusunda \"Bir saksı bitkisinin kütlesindeki artışın büyük kısmı nereden gelir?\" diye soruyor. Bu sorunun bilimsel olarak doğru yanıtı hangisidir?",
+     "o": [
+      "Havadan alınan karbondioksit ve kökle alınan sudan",
+      "Topraktaki organik maddeden",
+      "Güneş ışığının kütleye dönüşmesinden",
+      "Topraktaki mineral tuzlardan",
+      "Yalnız kökle alınan sudan"
+     ],
+     "a": 0,
+     "e": "Bitki kuru kütlesinin büyük çoğunluğu fotosentezle CO₂’den bağlanan karbon ve sudan gelen hidrojen ile oksijenden oluşur; mineraller kütlenin küçük bir yüzdesidir. Güneş ışığı enerji sağlar, kütle sağlamaz. Topraktaki organik maddeyi besin sanmak ve kütle artışını yalnız suya bağlamak, öğrencilerde ve öğretmen adaylarında sık görülen kavram yanılgılarıdır.",
+     "l": 3,
+     "k": "Bitki beslenmesi kavram yanılgıları (fotosentez alanyazını)"
+    },
+    {
+     "q": "Fotosentez hızını ölçen bir öğrenci grubu, su bitkisi Elodea’yı farklı uzaklıklara konan lambayla aydınlatıp dakikadaki kabarcık sayısını sayıyor. Lamba yaklaştıkça kabarcık sayısı belli bir noktaya kadar artıyor, sonra sabit kalıyor.\nBu sonucu en iyi açıklayan yorum hangisidir?",
+     "o": [
+      "Lamba yaklaştığında solunum durmuştur",
+      "Kabarcıkların tamamı CO₂’dir",
+      "Bitki ışık kompanzasyon noktasının altına düşmüştür",
+      "Işık şiddeti arttıkça fotosentez sınırsızca artar",
+      "Belirli bir ışık şiddetinden sonra CO₂ derişimi veya sıcaklık gibi başka bir etken sınırlayıcı olmuştur"
+     ],
+     "a": 4,
+     "e": "Blackman’ın sınırlayıcı etkenler ilkesine göre hız, en kısıtlı etken tarafından belirlenir. Işık arttıkça hız yükselir, ancak ışık doyumundan sonra CO₂ ya da sıcaklık sınırlayıcı olunca eğri platoya ulaşır. Hız sınırsızca artmaz; solunum ışıkta durmaz; kabarcıklar çoğunlukla O₂’dir. Platoda bitki kompanzasyon noktasının çok üzerindedir; kompanzasyonda net gaz çıkışı sıfırdır.",
+     "l": 3,
+     "k": "Sınırlayıcı etkenler ilkesi (Blackman); grafik yorumlama"
+    },
+    {
+     "q": "Bir bitkide aynı anda ölçülen değerler şöyledir: toprak suyu −0,3 MPa, kök hücresi −0,6 MPa, yaprak hücresi −1,5 MPa, atmosfer −95 MPa.\nBu verilerle ilgili hangisi doğrudur?",
+     "o": [
+      "Bu değerlerde terleme gerçekleşmez",
+      "Su potansiyeli farkı en çok toprak ile kök arasındadır",
+      "Su atmosferden yaprağa doğru hareket eder",
+      "Su topraktan atmosfere doğru su potansiyelinin azaldığı yönde akar; en büyük düşüş yaprakla atmosfer arasındadır",
+      "Kök hücresinin su potansiyeli topraktan yüksek olduğu için su köke giremez"
+     ],
+     "a": 3,
+     "e": "Su daima yüksek su potansiyelinden düşüğe gider: −0,3 → −0,6 → −1,5 → −95 MPa sırası suyun topraktan köke, yaprağa ve atmosfere akacağını gösterir. Fark en çok yaprak ile atmosfer arasındadır (yaklaşık 93,5 MPa); bu buhar fazındaki farkı terlemeyi güçlü biçimde yönlendirir. Kök (−0,6) topraktan daha düşük olduğu için su köke girebilir; değerler terlemeyle tam uyumludur.",
+     "l": 3,
+     "k": "Toprak-bitki-atmosfer süreğenliği (Taiz ve Zeiger)"
+    },
+    {
+     "q": "Bitkilerde nastik hareket ile tropizma arasındaki fark aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Küstüm otunun dokunmayla yapraklarını kapatması bir tropizmadır",
+      "Nastiler yalnız köklerde, tropizmalar yalnız gövdede görülür",
+      "Tropizmalar turgor değişimiyle, nastiler yalnız farklı büyümeyle oluşur",
+      "Tropizmanın yönünü uyaranın geliş yönü belirler; nastide tepki yönü uyaranın yönünden bağımsızdır",
+      "Tropizmalar geri dönüşlüdür ve saniyeler içinde gerçekleşir"
+     ],
+     "a": 3,
+     "e": "Tropizmalarda (fototropizma, gravitropizma, tigmotropizma) büküm uyaranın yönüne göre gelişir ve çoğunlukla farklı büyümeyle oluşur. Nastilerde (sismonasti, niktinasti) tepki yönü bitkinin yapısıyla belirlenir; küstüm otundaki gibi pulvinus hücrelerinde hızlı turgor değişimi rol alabilir. Bu nedenle küstüm otu örneği nastidir; tropizmalar genellikle yavaş ve büyümeye dayalıdır.",
+     "l": 1,
+     "k": "Bitki hareketleri (Campbell Biology, bitki tepkileri)"
+    },
+    {
+     "q": "Bir glukoz molekülünün oksijenli solunumunda, sitoplazmadaki NADH elektronlarının mitokondriye gliserol fosfat mekiğiyle (FADH₂ düzeyinde) aktarıldığı kabul ediliyor. NADH için 2,5, FADH₂ için 1,5 ATP alınırsa en fazla kaç ATP üretilir?",
+     "o": [
+      "28",
+      "30",
+      "32",
+      "36",
+      "38"
+     ],
+     "a": 1,
+     "e": "Glukoz başına 10 NADH, 2 FADH₂ ve 4 substrat düzeyi ATP (2 glikoliz + 2 Krebs) vardır. Glikolizin 2 NADH’si mekikle FADH₂ eşdeğerine dönüştüğünden mitokondride 8 NADH ve 4 FADH₂ hesaplanır: 8 × 2,5 + 4 × 1,5 + 4 = 20 + 6 + 4 = 30 ATP (cevap 30). Malat-aspartat mekiğiyle 32 bulunur; 36 ve 38 ise NADH için 3, FADH₂ için 2 alan eski ders kitabı değerleridir.",
+     "l": 3,
+     "k": "Mekik sistemleri ve ATP verimi (Lehninger; Campbell Biology)"
+    }
+   ]
+  },
+  {
+   "id": "obiy_fizyoloji_1",
+   "title": "İnsan Fizyolojisi: Sinir, Endokrin ve Duyu Sistemleri",
+   "minutes": 15,
+   "kaynak": "Lisans fizyoloji ve genel biyoloji ders kitapları: Hall, Guyton and Hall Textbook of Medical Physiology (zar potansiyelleri ve aksiyon potansiyeli, sinaps, sinir sisteminin bölümleri, otonom sinir sistemi, endokrinoloji, göz, kulak, kimyasal duyular bölümleri); Urry ve ark., Campbell Biology (nöronlar, sinapslar ve sinyalleşme; sinir sistemleri; duyu ve motor mekanizmalar; hormonlar ve endokrin sistem bölümleri); Silverthorn, Human Physiology; Kandel ve ark., Principles of Neural Science; fizyoloji öğretiminde kavram yanılgıları alanyazını; ÖSYM ÖABT Biyoloji alan bilgisi ve alan eğitimi kapsamı",
+   "summary": [
+    [
+     "Nöron ve glia",
+     "Nöron; dendrit, hücre gövdesi, akson tepeciği, akson ve akson uçlarından oluşur; aksiyon potansiyeli çoğunlukla akson tepeciğinde başlar. Glia hücrelerinden oligodendrositler MSS’de, Schwann hücreleri PSS’de miyelin oluşturur; astrositler kan-beyin bariyerine ve iyon dengesine katkı verir, mikroglia bağışıklık görevi görür, ependim hücreleri beyin omurilik sıvısı üretimine katılır."
+    ],
+    [
+     "Dinlenim zar potansiyeli",
+     "Dinlenimdeki nöronun iç yüzü yaklaşık −70 mV’tur. Bu potansiyeli başlıca dinlenimde açık K⁺ sızıntı kanallarından K⁺’nın dışarı çıkışı belirler; Na⁺/K⁺-ATPaz her döngüde 3 Na⁺ çıkarıp 2 K⁺ alarak derişim farklarını korur. Bir iyonun denge potansiyeli Nernst eşitliğiyle hesaplanır: 37 °C’de E = (61,5/z)·log(Cdış/Ciç) mV."
+    ],
+    [
+     "Aksiyon potansiyeli",
+     "Eşik değere (yaklaşık −55 mV) ulaşan depolarizasyon voltaj kapılı Na⁺ kanallarını açar; Na⁺ girişiyle içerisi pozitifleşir. Ardından Na⁺ kanalları inaktive olur, voltaj kapılı K⁺ kanalları açılır ve repolarizasyon, kısa bir hiperpolarizasyon izler. Aksiyon potansiyeli ya hep ya hiç kuralına uyar; uyaran şiddeti genlikle değil frekansla kodlanır. Mutlak refrakter dönem yeni bir impulsu engeller ve iletimi tek yönlü kılar."
+    ],
+    [
+     "İletim hızı ve miyelin",
+     "İletim hızı akson çapı ve miyelinle artar. Miyelinli aksonlarda aksiyon potansiyeli yalnız Ranvier boğumlarında oluşur ve boğumdan boğuma sıçrar (saltatoryal iletim); bu hem hızlı hem enerji açısından tasarrufludur. Multipl skleroz MSS miyelininin, Guillain-Barré sendromu ise periferik miyelinin hasarıyla iletimi yavaşlatır."
+    ],
+    [
+     "Sinaps ve nörotransmiterler",
+     "Kimyasal sinapsta akson ucuna gelen impuls voltaj kapılı Ca²⁺ kanallarını açar; Ca²⁺ girişi kesecik ekzositozunu tetikler. Nörotransmiter postsinaptik reseptöre bağlanarak EPSP ya da IPSP oluşturur; postsinaptik nöron bu potansiyelleri uzaysal ve zamansal olarak toplar. Glutamat başlıca uyarıcı, GABA ve glisin başlıca baskılayıcı aracıdır; asetilkolin asetilkolinesterazla yıkılır."
+    ],
+    [
+     "Merkezî sinir sistemi",
+     "Beyin sapı (soğan, köprü, orta beyin) solunum ve dolaşımın temel merkezlerini içerir. Hipotalamus vücut sıcaklığı, açlık, susuzluk ve hipofizi denetler; talamus duyusal bilgiyi kortekse aktarır. Beyincik hareketlerin koordinasyonu ve denge, korteks ise bilinçli algı ve istemli hareket merkezidir. Omurilik refleks merkezi ve iletim yoludur."
+    ],
+    [
+     "Otonom sinir sistemi",
+     "Sempatik sistem torakolomber çıkışlı, kısa pregangliyonik ve uzun postgangliyonik liflidir; postgangliyonik uçlarında çoğunlukla norepinefrin salar (ter bezleri istisnadır). Parasempatik sistem kraniyosakral çıkışlı, uzun pregangliyonik liflidir ve asetilkolin kullanır. Böbrek üstü bezi medullası, sempatik pregangliyonik liflerle uyarılan değişmiş bir gangliyondur."
+    ],
+    [
+     "Hormonlar ve etki mekanizmaları",
+     "Peptit ve katekolamin hormonları suda çözünür, zar reseptörlerine bağlanır ve cAMP, IP₃/DAG, Ca²⁺ gibi ikinci habercilerle etki eder. Steroit ve tiroit hormonları lipitte çözünür, taşıyıcı proteinlerle taşınır, hücre içi reseptörlere bağlanıp gen ifadesini değiştirir. Hormon salgısı çoğunlukla negatif geri bildirimle denetlenir; LH dalgalanması önemli bir pozitif geri bildirim örneğidir."
+    ],
+    [
+     "Hipotalamus-hipofiz ve bezler",
+     "Hipotalamus ön hipofizi kapı dolaşımıyla taşınan salgılatıcı ve baskılayıcı hormonlarla denetler; ön hipofiz GH, TSH, ACTH, FSH, LH ve prolaktin salgılar. ADH ve oksitosin hipotalamusta üretilip arka hipofizde depolanır. Tiroit T₃/T₄ ile metabolizmayı, paratiroit PTH ile kan Ca²⁺ düzeyini, pankreas insülin ve glukagonla kan şekerini, böbrek üstü korteksi aldosteron ve kortizolle tuz ve stres yanıtını düzenler."
+    ],
+    [
+     "Duyu sistemleri",
+     "Retinada çubuklar loş ışıkta ve siyah-beyaz görmede, koniler renkli ve keskin görmede görevlidir; ışık fotoreseptörleri hiperpolarize eder. Kokleada baziler zarın tabanı yüksek, tepesi düşük frekanslara yanıt verir; tüy hücreleri endolenften K⁺ girişiyle depolarize olur. Yarım daire kanalları açısal, utrikulus ve sakkulus doğrusal ivmeyi algılar. Tat ve koku kimyasal duyulardır; koku reseptörleri G proteinine bağlıdır."
+    ]
+   ],
+   "mustKnow": [
+    "Nernst (37 °C): E = (61,5/z)·log(Cdış/Ciç) mV; E(K⁺) ≈ −90 mV, E(Na⁺) ≈ +60 mV; dinlenim potansiyeli E(K⁺)’ya yakındır.",
+    "Na⁺/K⁺-ATPaz: 3 Na⁺ dışarı, 2 K⁺ içeri, 1 ATP; elektrojeniktir ama dinlenim potansiyeline doğrudan katkısı küçüktür.",
+    "Aksiyon potansiyeli: eşik → Na⁺ girişi (depolarizasyon) → Na⁺ inaktivasyonu ve K⁺ çıkışı (repolarizasyon) → hiperpolarizasyon.",
+    "Mutlak refrakter dönem en yüksek impuls frekansını sınırlar (frekans ≤ 1 / refrakter süre) ve iletimi tek yönlü yapar.",
+    "Kimyasal sinapsta tetikleyici Ca²⁺ girişidir; sinaptik gecikme yaklaşık 0,5 ms; iletim tek yönlüdür.",
+    "Nikotinik ACh reseptörü iyon kanalıdır (iskelet kası); muskarinik reseptör G proteinine bağlıdır (parasempatik hedefler).",
+    "Sempatik: torakolomber, kısa pregangliyonik, NE; parasempatik: kraniyosakral, uzun pregangliyonik, ACh; ikisinde de pregangliyonik uç ACh salar.",
+    "Suda çözünen hormon → zar reseptörü + ikinci haberci (hızlı); lipitte çözünen hormon → hücre içi reseptör + gen ifadesi (yavaş).",
+    "ADH ve oksitosin hipotalamusta üretilir, arka hipofizden salınır; ön hipofiz hormonları hipotalamik kapı sistemiyle denetlenir.",
+    "PTH kan Ca²⁺’unu artırır (kemik yıkımı, böbrekte geri emilim, kalsitriol); kalsitonin azaltır.",
+    "Fotoreseptörler karanlıkta depolarize (karanlık akımı), ışıkta hiperpolarizedir; miyopide ıraksak, hipermetropide yakınsak mercek kullanılır.",
+    "Koklea: taban yüksek frekans, tepe düşük frekans; yarım daire kanalları açısal, otolit organları doğrusal ivme ve baş konumu."
+   ],
+   "haps": [
+    {
+     "f": "Nernst eşitliğini 10 saniyede kullanma",
+     "b": "37 °C’de E = (61,5/z)·log(dış/iç). Tek değerlikli katyonda dış > iç ise pozitif, iç > dış ise negatif. 10 kat fark ≈ 61,5 mV; z = 2 ise yarısı. Anyonda işaret ters döner.",
+     "hot": true
+    },
+    {
+     "f": "Sempatik ve parasempatik hızlı karşılaştırma",
+     "b": "Sempatik: göz bebeği büyür, kalp hızlanır, bronş genişler, sindirim yavaşlar, glikojen yıkılır. Parasempatik: göz bebeği küçülür, kalp yavaşlar, bronş daralır, sindirim ve salgı artar.",
+     "hot": true
+    },
+    {
+     "f": "Toksinlerin sinapstaki hedefleri",
+     "b": "Tetrodotoksin: voltaj kapılı Na⁺ kanalı. Botulinum toksini: ACh salınımı (SNARE). Kürar: nikotinik reseptörü bloke eder. Sarin ve organofosfatlar: asetilkolinesteraz inhibisyonu. Atropin: muskarinik reseptör antagonisti."
+    },
+    {
+     "f": "Ön ve arka hipofiz",
+     "b": "Ön (adenohipofiz): GH, TSH, ACTH, FSH, LH, prolaktin; bez dokusu, kapı dolaşımıyla denetlenir. Arka (nörohipofiz): ADH, oksitosin; hipotalamik nöronların akson uçları, kendisi hormon üretmez."
+    },
+    {
+     "f": "Kan şekeri ekseni",
+     "b": "Yükselince β hücreleri insülin salgılar: glukoz kas ve yağ hücrelerine (GLUT4) girer, glikojen sentezi artar. Düşünce α hücreleri glukagon salgılar: karaciğerde glikojenoliz ve glukoneogenez. Tip 1: otoimmün β hücre yıkımı; tip 2: insülin direnci."
+    },
+    {
+     "f": "Tiroit hastalıklarında geri bildirim",
+     "b": "Birincil hipotiroidi: T₄ düşük, TSH yüksek. Graves: TSH reseptörünü uyaran antikor; T₄ yüksek, TSH düşük. İyot eksikliği: T₄ düşük, TSH yüksek, guatr. Hipofizer yetmezlik: T₄ ve TSH birlikte düşük."
+    },
+    {
+     "f": "Göz kusurları",
+     "b": "Miyopi: görüntü retinanın önünde, göz küresi uzun; ıraksak mercek. Hipermetropi: görüntü arkada; yakınsak mercek. Presbiyopi: yaşla lens esnekliği azalır; yakın görme bozulur. Astigmatizma: kornea eğriliği düzensiz; silindirik mercek."
+    },
+    {
+     "f": "Ya hep ya hiç ve şiddet kodlaması",
+     "b": "Tek bir nöronda aksiyon potansiyelinin genliği uyaran şiddetinden bağımsızdır. Güçlü uyaran daha sık impuls (frekans kodu) ve daha çok nöronun uyarılmasıyla (toplanma) kodlanır."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Merkezî sinir sisteminde aksonları miyelinle saran ve tek hücresi birden çok aksonu sarabilen glia hücresi hangisidir?",
+     "o": [
+      "Astrosit",
+      "Mikroglia",
+      "Schwann hücresi",
+      "Ependim hücresi",
+      "Oligodendrosit"
+     ],
+     "a": 4,
+     "e": "Oligodendrositler MSS’de miyelin üretir ve uzantılarıyla birden çok aksonun bölümlerini sarabilir. Schwann hücreleri PSS’de miyelin yapar ve her biri tek bir aksonun yalnız bir bölümünü sarar. Astrositler kan-beyin bariyeri ve iyon dengesiyle, mikroglia fagositozla, ependim hücreleri beyin omurilik sıvısı üretimi ve dolaşımıyla ilişkilidir.",
+     "l": 1,
+     "k": "Glia hücreleri (Guyton and Hall; Campbell Biology)"
+    },
+    {
+     "q": "Memeli iskelet kası hücresinde K⁺ iyonunun hücre dışı derişimi 5 mM, hücre içi derişimi 150 mM’dir. 37 °C’de K⁺ iyonunun denge (Nernst) potansiyeli yaklaşık kaç mV’tur? (log 30 ≈ 1,48)",
+     "o": [
+      "+91",
+      "−61",
+      "−91",
+      "−30",
+      "+61"
+     ],
+     "a": 2,
+     "e": "Nernst eşitliği E = (61,5/z)·log(Cdış/Ciç) ile hesaplanır: 61,5 × log(5/150) = 61,5 × (−1,48) ≈ −91 mV (cevap −91). K⁺ hücre içinde daha derişik olduğundan dışarı çıkma eğilimi iç yüzü negatif yapar; pozitif değer işaret hatasıdır. −61 mV ise derişim farkının 10 kat sanılmasından gelir. Dinlenim potansiyelinin bu değere yakın olması, zarın dinlenimde en çok K⁺’ya geçirgen olduğunu gösterir.",
+     "l": 2,
+     "k": "Nernst denge potansiyeli (Guyton and Hall, zar potansiyelleri)"
+    },
+    {
+     "q": "Bir nöronda Na⁺ iyonunun hücre dışı derişimi 145 mM, hücre içi derişimi 15 mM’dir. 37 °C’de Na⁺ denge potansiyeli yaklaşık kaç mV’tur? (log 9,7 ≈ 0,99)",
+     "o": [
+      "−61",
+      "+30",
+      "+61",
+      "+122",
+      "−90"
+     ],
+     "a": 2,
+     "e": "E = 61,5 × log(145/15) = 61,5 × 0,99 ≈ +61 mV (cevap +61). Na⁺ dışarıda derişik olduğundan içeri girme eğilimi iç yüzü pozitifleştirir; aksiyon potansiyelinin tepe değeri bu yüzden pozitif bölgeye uzanır ama Na⁺ kanalları inaktive olduğu ve K⁺ kanalları açıldığı için bu değere tam ulaşmaz. Negatif değer işaret hatasıdır; +122 iki değerlikli iyon formülünün tersine uygulanmasından doğar.",
+     "l": 2,
+     "k": "Nernst denge potansiyeli (Guyton and Hall)"
+    },
+    {
+     "q": "Bir sinir hücresinde Ca²⁺ iyonunun hücre dışı derişimi 2 mM, sitoplazmadaki serbest derişimi 0,0001 mM’dir. 37 °C’de Ca²⁺ denge potansiyeli yaklaşık kaç mV’tur? (log 20 000 ≈ 4,3)",
+     "o": [
+      "+66",
+      "+132",
+      "+264",
+      "−132",
+      "−66"
+     ],
+     "a": 1,
+     "e": "Ca²⁺ iki değerlikli olduğundan z = 2’dir: E = (61,5/2) × log(2/0,0001) = 30,75 × 4,3 ≈ +132 mV (cevap +132). Derişim farkı çok büyük olduğu için denge potansiyeli de büyük ve pozitiftir; bu güçlü itici kuvvet, akson ucunda kanal açıldığında hızlı Ca²⁺ girişini sağlar. +264 değeri z’nin ihmal edilmesinden, negatif değerler ise gradiyent yönünün ters alınmasından doğar.",
+     "l": 3,
+     "k": "Nernst eşitliğinde iyon değerliği (Silverthorn, Human Physiology)"
+    },
+    {
+     "q": "Dinlenim zar potansiyeliyle ilgili;\nI. Dinlenimde zarın K⁺ geçirgenliği Na⁺ geçirgenliğinden yüksektir.\nII. Na⁺/K⁺-ATPaz her döngüde iki Na⁺ dışarı, üç K⁺ içeri taşır.\nIII. Hücre dışı K⁺ derişimi artarsa dinlenim potansiyeli daha negatif olur.\nIV. Dinlenim potansiyeli K⁺ denge potansiyeline Na⁺ denge potansiyelinden daha yakındır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "I ve IV",
+      "II ve III",
+      "I, III ve IV",
+      "II, III ve IV"
+     ],
+     "a": 1,
+     "e": "Dinlenimde açık K⁺ sızıntı kanalları zarı en çok K⁺’ya geçirgen kılar (I); bu nedenle potansiyel yaklaşık −70 mV ile K⁺ dengesine (yaklaşık −90 mV) yakındır (IV). Pompa üç Na⁺ çıkarıp iki K⁺ alır; II oranı ters vermiştir. Hücre dışı K⁺ arttığında derişim farkı azalır, E(K⁺) ve dinlenim potansiyeli daha az negatif olur (depolarizasyon); III bu yüzden yanlıştır. Hiperkalemide uyarılabilirliğin değişmesi buna dayanır.",
+     "l": 3,
+     "k": "Dinlenim zar potansiyeli (Guyton and Hall)"
+    },
+    {
+     "q": "Aksiyon potansiyelinin depolarizasyon evresinden sorumlu temel olay hangisidir?",
+     "o": [
+      "Cl⁻ kanallarının açılarak Cl⁻ girmesi",
+      "Voltaj kapılı Na⁺ kanallarının açılmasıyla Na⁺’nın hücre içine girmesi",
+      "Voltaj kapılı K⁺ kanallarının açılmasıyla K⁺’nın hücre dışına çıkması",
+      "Ca²⁺ pompasının Ca²⁺’u hücre dışına atması",
+      "Na⁺/K⁺-ATPazın hızlanması"
+     ],
+     "a": 1,
+     "e": "Eşiğe ulaşan zarda voltaj kapılı Na⁺ kanalları hızla açılır; Na⁺ elektrokimyasal gradiyent yönünde içeri girerek zarın iç yüzünü pozitifleştirir. K⁺ çıkışı repolarizasyonu sağlar. Na⁺/K⁺-ATPaz aksiyon potansiyeli sırasında belirleyici değildir; uzun vadede derişimleri korur. Cl⁻ girişi hücreyi hiperpolarize ederek baskılar; Ca²⁺ pompası depolarizasyona neden olmaz.",
+     "l": 1,
+     "k": "Aksiyon potansiyeli iyon mekanizması (Hodgkin ve Huxley; Guyton and Hall)"
+    },
+    {
+     "q": "Bir aksonda mutlak refrakter dönemin 2 ms sürdüğü ölçülüyor. Bu aksonun iletebileceği en yüksek kuramsal impuls frekansı kaç Hz’dir?",
+     "o": [
+      "50",
+      "200",
+      "500",
+      "1000",
+      "2000"
+     ],
+     "a": 2,
+     "e": "Mutlak refrakter dönem boyunca Na⁺ kanalları inaktif olduğu için ikinci bir aksiyon potansiyeli hiçbir uyaranla oluşturulamaz. Bu nedenle ardışık iki impuls arasında en az 2 ms bulunmalıdır: en yüksek frekans 1 / 0,002 s = 500 Hz’dir (cevap 500). 1000 değeri süre 1 ms alınarak, 2000 ise milisaniyenin saniyeye çevrilmesinde yapılan hatayla bulunur. Göreli refrakter dönemde güçlü uyaranlar yeni impuls oluşturabilir.",
+     "l": 2,
+     "k": "Refrakter dönem (Guyton and Hall)"
+    },
+    {
+     "q": "Bir duyu nöronuna uygulanan uyaran şiddeti iki katına çıkarıldığında aşağıdakilerden hangisi gözlenir?",
+     "o": [
+      "Her bir aksiyon potansiyelinin genliği iki katına çıkar",
+      "Aksiyon potansiyeli eşik altında kalır",
+      "İletim hızı iki katına çıkar",
+      "Refrakter dönem ortadan kalkar",
+      "Aksiyon potansiyellerinin frekansı artar, her bir aksiyon potansiyelinin genliği değişmez"
+     ],
+     "a": 4,
+     "e": "Aksiyon potansiyeli ya hep ya hiç kuralına uyar: eşiğe ulaşıldığında genlik iyon gradiyentleriyle belirlenir, uyaran şiddetiyle büyümez. Sinir sistemi şiddeti birim zamandaki impuls sayısıyla (frekans kodlaması) ve uyarılan nöron sayısıyla kodlar. İletim hızı akson çapı ve miyelinle belirlenir; refrakter dönem kanal özelliğidir. Şiddetin artması eşik altına düşürmez.",
+     "l": 1,
+     "k": "Ya hep ya hiç kuralı ve frekans kodlaması (Campbell Biology)"
+    },
+    {
+     "q": "Bir motor aksonda impuls iletim hızı 60 m/s, bir ağrı lifinde (ince, miyelinsiz) 2 m/s’dir. Her iki lif de ayak parmağından omuriliğe kadar 1,2 m uzunluktaysa, aynı anda başlayan impulslar omuriliğe hangi zaman farkıyla ulaşır?",
+     "o": [
+      "20 ms",
+      "58 ms",
+      "300 ms",
+      "580 ms",
+      "600 ms"
+     ],
+     "a": 3,
+     "e": "Süre = uzunluk / hız ile bulunur: hızlı lif için 1,2 / 60 = 0,02 s = 20 ms; yavaş lif için 1,2 / 2 = 0,6 s = 600 ms. Aradaki fark 600 − 20 = 580 ms’dir (cevap 580). Bu fark, ayağa vurulduğunda keskin \"ilk ağrı\" ile geç gelen yanıcı \"ikinci ağrı\" arasındaki ayrımı açıklar. 20 ve 600 tek tek sürelerdir; 58 ve 300 birim dönüşüm hatalarından gelir.",
+     "l": 2,
+     "k": "İletim hızı, miyelinli ve miyelinsiz lifler (Guyton and Hall, somatik duyular)"
+    },
+    {
+     "q": "Miyelinli aksonlarda saltatoryal iletimle ilgili hangisi yanlıştır?",
+     "o": [
+      "İyon akışı yalnız boğumlarda olduğundan Na⁺/K⁺-ATPazın harcadığı enerji azalır",
+      "Miyelin kaybı iletimin yavaşlamasına ya da durmasına yol açabilir",
+      "Voltaj kapılı Na⁺ kanalları Ranvier boğumlarında yoğunlaşmıştır",
+      "Aksiyon potansiyeli miyelinle kaplı bölgelerin tamamında art arda oluşur",
+      "İletim hızı aynı çaplı miyelinsiz aksona göre çok daha yüksektir"
+     ],
+     "a": 3,
+     "e": "Miyelin elektriksel yalıtım sağlar; miyelinli bölgelerde zar kapasitansı düşüktür ve iyon kanalı neredeyse yoktur. Aksiyon potansiyeli yalnız Ranvier boğumlarında yeniden oluşur, akım boğumlar arasında elektrotonik yayılır. Bu yüzden potansiyelin tüm miyelinli bölge boyunca oluştuğunu söylemek yanlıştır. Kanalların boğumda yoğunlaşması, yüksek hız, enerji tasarrufu ve demiyelinizan hastalıkta iletimin bozulması doğrudur.",
+     "l": 2,
+     "k": "Saltatoryal iletim (Guyton and Hall)"
+    },
+    {
+     "q": "Kimyasal sinapstaki olaylar karışık olarak verilmiştir:\n1. Nörotransmiterin postsinaptik reseptöre bağlanması\n2. Akson ucunda voltaj kapılı Ca²⁺ kanallarının açılması\n3. Sinaptik keseciklerin zarla kaynaşması\n4. Postsinaptik zarda iyon kanallarının açılması\n5. Aksiyon potansiyelinin akson ucuna ulaşması\nDoğru sıralama hangisidir?",
+     "o": [
+      "5 – 2 – 3 – 1 – 4",
+      "5 – 3 – 2 – 1 – 4",
+      "2 – 5 – 3 – 4 – 1",
+      "5 – 2 – 1 – 3 – 4",
+      "3 – 5 – 2 – 1 – 4"
+     ],
+     "a": 0,
+     "e": "Aksiyon potansiyeli akson ucuna ulaşır, voltaj kapılı Ca²⁺ kanalları açılır, Ca²⁺ girişi SNARE proteinleri aracılığıyla keseciklerin zarla kaynaşmasını (ekzositoz) tetikler; nörotransmiter yarığa yayılıp reseptöre bağlanır ve postsinaptik kanallar açılır: 5–2–3–1–4. Kesecik kaynaşmasını Ca²⁺ girişinden önce yazmak sık yapılan bir hatadır; Ca²⁺ bu adımın tetikleyicisidir.",
+     "l": 1,
+     "k": "Kimyasal sinaptik iletim (Campbell Biology; Kandel)"
+    },
+    {
+     "q": "Bir motor nöronun dinlenim potansiyeli −70 mV, eşik değeri −55 mV’tur. Her uyarıcı sinapsın aynı anda oluşturduğu EPSP +4 mV, her baskılayıcı sinapsın oluşturduğu IPSP −3 mV’tur ve potansiyellerin doğrusal toplandığı varsayılıyor.\nAşağıdaki eş zamanlı girdilerden hangisi aksiyon potansiyeli oluşturur?",
+     "o": [
+      "3 EPSP",
+      "4 EPSP ve 1 IPSP",
+      "5 EPSP ve 2 IPSP",
+      "6 EPSP ve 2 IPSP",
+      "7 EPSP ve 5 IPSP"
+     ],
+     "a": 3,
+     "e": "Eşiğe ulaşmak için en az +15 mV’luk net depolarizasyon gerekir. 6 EPSP ve 2 IPSP: 24 − 6 = +18 mV, zar −52 mV’a çıkar ve eşik aşılır (cevap 6 EPSP ve 2 IPSP). Diğerleri eşik altında kalır: 3 EPSP +12, 4 EPSP ve 1 IPSP +13, 5 EPSP ve 2 IPSP +14, 7 EPSP ve 5 IPSP +13 mV. Bu uzaysal toplamadır; aynı sinapstan art arda gelen girdilerin birikmesi zamansal toplamadır.",
+     "l": 3,
+     "k": "Sinaptik toplama, EPSP ve IPSP (Guyton and Hall)"
+    },
+    {
+     "q": "GABA’nın GABA-A reseptörüne bağlanmasıyla postsinaptik nöronda baskılanmanın oluşma biçimi en iyi hangisiyle açıklanır?",
+     "o": [
+      "Ca²⁺ kanallarının açılması kesecik salınımını artırır",
+      "Cl⁻ kanallarının açılması zarı hiperpolarize eder ya da eşikten uzak tutar",
+      "Na⁺ kanallarının açılması zarı depolarize eder",
+      "Asetilkolinesterazın etkinleşmesi uyarıcı aracı yıkar",
+      "K⁺ kanallarının kapanması dinlenim potansiyelini pozitifleştirir"
+     ],
+     "a": 1,
+     "e": "GABA-A reseptörü ligand kapılı bir Cl⁻ kanalıdır; açıldığında Cl⁻ girişi zarı hiperpolarize eder ya da potansiyeli Cl⁻ denge değerine sabitleyerek EPSP’lerin etkisini azaltır (şant inhibisyonu); sonuç IPSP’dir. Na⁺ ve Ca²⁺ girişi uyarıcıdır; K⁺ kanallarının kapanması da uyarılabilirliği artırır. Asetilkolinesteraz GABA ile ilişkili değildir; benzodiazepinler bu reseptörün etkisini güçlendirir.",
+     "l": 3,
+     "k": "GABA ve inhibitör sinapslar (Kandel, Principles of Neural Science)"
+    },
+    {
+     "q": "Aşağıdaki madde–sinapstaki etki eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Botulinum toksini — asetilkolinesterazı inhibe ederek kasta sürekli kasılma yapar",
+      "Atropin — muskarinik asetilkolin reseptörlerini bloke eder",
+      "Organofosfatlı sinir ajanları — asetilkolinesterazı inhibe eder",
+      "Kürar — nikotinik asetilkolin reseptörlerini bloke eder",
+      "Tetrodotoksin — voltaj kapılı Na⁺ kanallarını bloke eder"
+     ],
+     "a": 0,
+     "e": "Botulinum toksini SNARE proteinlerini keserek asetilkolin salınımını engeller; sonuç gevşek (flask) felçtir, sürekli kasılma değildir. Asetilkolinesterazın inhibisyonu organofosfatlara özgüdür ve ACh birikimiyle aşırı uyarılmaya yol açar. Tetrodotoksin Na⁺ kanalını, kürar nikotinik reseptörü, atropin muskarinik reseptörü bloke eder; bu eşleştirmeler doğrudur.",
+     "l": 3,
+     "k": "Nörotoksinler ve sinaptik iletim (Guyton and Hall; Kandel)"
+    },
+    {
+     "q": "Asetilkolin reseptörleriyle ilgili hangisi doğrudur?",
+     "o": [
+      "Kalpteki muskarinik reseptörler doğrudan Na⁺ kanalı olarak çalışarak kalbi hızlandırır",
+      "Otonom gangliyonlardaki reseptörler muskariniktir",
+      "Nikotinik reseptörler G proteini aracılığıyla ikinci haberci üretir",
+      "İskelet kası motor son plağındaki nikotinik reseptör, ligand kapılı bir katyon kanalıdır",
+      "Ter bezlerinde asetilkolin etkisi nikotinik reseptörlerle gerçekleşir"
+     ],
+     "a": 3,
+     "e": "Nikotinik reseptör iyonotropiktir: ACh bağlanınca Na⁺ ve K⁺’ya geçirgen kanal açılır ve son plak potansiyeli oluşur. Muskarinik reseptörler G proteinine bağlıdır (metabotropik); kalpte K⁺ kanallarını açarak kalbi yavaşlatır. Otonom gangliyonlardaki reseptörler nikotiniktir; ter bezlerinde sempatik postgangliyonik lifler ACh salar ve etki muskarinik reseptörlerle olur.",
+     "l": 2,
+     "k": "Kolinerjik reseptörler (Guyton and Hall, otonom sinir sistemi)"
+    },
+    {
+     "q": "Bir hastada istemli hareketler sırasında amaçlanan hedefin aşılması (dismetri), yürürken denge bozukluğu ve hızlı ardışık hareketleri yapamama gözleniyor; kas gücü ve duyu normal.\nHasarın en olası yeri hangisidir?",
+     "o": [
+      "Hipotalamus",
+      "Broca alanı",
+      "Soğan",
+      "Talamus",
+      "Beyincik"
+     ],
+     "a": 4,
+     "e": "Beyincik hareketin planlanan ve gerçekleşen hâlini karşılaştırarak düzeltir; hasarında kas gücü korunurken koordinasyon bozulur: dismetri, ataksi, ardışık hareketlerde güçlük ve niyet tremoru görülür. Soğan solunum ve dolaşımın yaşamsal merkezlerini, hipotalamus homeostazı, talamus duyusal aktarımı yönetir; Broca alanı hasarında konuşma üretimi bozulur, motor koordinasyon değil.",
+     "l": 1,
+     "k": "Beyincik işlevleri (Guyton and Hall)"
+    },
+    {
+     "q": "Hipotalamusun işlevleriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Plazma ozmolaritesini algılayarak susama ve ADH salgısını düzenler",
+      "İstemli iskelet kası hareketlerinin başlatıldığı birincil merkezdir",
+      "Ön hipofiz salgısını salgılatıcı ve baskılayıcı hormonlarla denetler",
+      "Vücut sıcaklığının düzenlenmesinde termostat görevi görür",
+      "Açlık ve tokluk duygularının düzenlenmesine katılır"
+     ],
+     "a": 1,
+     "e": "İstemli hareketler frontal lobdaki birincil motor korteksten başlatılır; hipotalamus homeostatik bir merkezdir. Sıcaklık düzenlemesi, açlık-tokluk (leptin ve diğer sinyaller), ozmoreseptörlerle susama ve ADH salınımı, hipofiz-kapı sistemiyle ön hipofizin denetimi hipotalamusun bilinen görevleridir. Bu nedenle motor korteks işlevini hipotalamusa atfeden seçenek yanlıştır.",
+     "l": 1,
+     "k": "Hipotalamus (Guyton and Hall; Campbell Biology)"
+    },
+    {
+     "q": "Diz kapağı (patella) refleksiyle ilgili;\nI. Kas iğciği gerilme reseptörüdür.\nII. Duyu nöronu omurilikte motor nöronla doğrudan sinaps yapar (monosinaptik).\nIII. Antagonist kasın gevşemesi ara nöron aracılığıyla sağlanır.\nIV. Refleks yanıtı için beynin onayı gereklidir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "I ve IV",
+      "II ve III",
+      "I, II ve III",
+      "II, III ve IV"
+     ],
+     "a": 3,
+     "e": "Patella tendonuna vurulması kuadrisepsi gerer, kas iğciği uyarılır (I). Duyu nöronu omurilikte kuadrisepsin motor nöronuyla doğrudan sinaps yapar; bu refleksin uyarıcı kolu monosinaptiktir (II). Aynı duyu lifi baskılayıcı ara nöron üzerinden hamstring motor nöronunu baskılar; karşılıklı inhibisyon (III). Refleks omurilik düzeyinde tamamlanır, beynin onayını gerektirmez; beyin yalnız sonradan haberdar olur.",
+     "l": 2,
+     "k": "Gerilme refleksi ve karşılıklı inhibisyon (Guyton and Hall)"
+    },
+    {
+     "q": "Sempatik sinir sisteminin uyarılması sonucunda aşağıdakilerden hangisi gözlenmez?",
+     "o": [
+      "Sindirim kanalı hareketlerinin ve salgısının artması",
+      "Göz bebeğinin büyümesi",
+      "Bronşların genişlemesi",
+      "Karaciğerde glikojen yıkımının artması",
+      "Kalp atım hızının artması"
+     ],
+     "a": 0,
+     "e": "Sempatik sistem \"savaş ya da kaç\" yanıtını düzenler: göz bebeği büyür, bronşlar genişler, kalp hızlanır, karaciğerde glikojenoliz artar ve kan kaslara yönlendirilir. Sindirim kanalının hareket ve salgılarının artması parasempatik \"dinlen ve sindir\" etkisidir; sempatik uyarı tersine sindirimi yavaşlatır ve sfinkterleri kasar. Bu nedenle sindirimin artması sempatik uyarıyla gözlenmez.",
+     "l": 1,
+     "k": "Otonom sinir sisteminin etkileri (Guyton and Hall)"
+    },
+    {
+     "q": "Otonom sinir sistemiyle ilgili aşağıdaki karşılaştırmalardan hangisi yanlıştır?",
+     "o": [
+      "Parasempatik postgangliyonik lifler, hedef organda norepinefrin salgılar",
+      "Parasempatik gangliyonlar hedef organa yakın ya da onun içindedir",
+      "Her iki bölümde de pregangliyonik lifler asetilkolin salar",
+      "Sempatik lifler omuriliğin göğüs ve bel bölgelerinden çıkar",
+      "Böbrek üstü bezi medullası sempatik pregangliyonik liflerle doğrudan uyarılır"
+     ],
+     "a": 0,
+     "e": "Parasempatik postgangliyonik lifler asetilkolin salar ve hedeflerde muskarinik reseptörlere bağlanır; norepinefrin sempatik postgangliyonik liflerin aracıdır. Sempatik çıkış torakolomberdir; parasempatik gangliyonlar organa yakın ya da içindedir; iki sistemde de pregangliyonik nörotransmiter ACh’dir ve böbrek üstü medullası değişmiş bir sempatik gangliyon gibi pregangliyonik liflerle uyarılıp kana epinefrin verir.",
+     "l": 3,
+     "k": "Otonom sinir sisteminin anatomisi ve nörotransmiterleri (Guyton and Hall)"
+    },
+    {
+     "q": "Bir hastada sol beyin yarım küresinde inme sonrası söylenenleri anlayabildiği, ancak akıcı konuşamadığı, kısa ve zorlanarak kelimeler ürettiği gözleniyor.\nHasar büyük olasılıkla hangi bölgededir?",
+     "o": [
+      "Oksipital lobdaki görme korteksi",
+      "Temporal lobdaki Wernicke alanı",
+      "Frontal lobdaki Broca alanı",
+      "Beyincik",
+      "Parietal lobdaki birincil somatik duyu korteksi"
+     ],
+     "a": 2,
+     "e": "Konuşmayı anlama korunmuşken akıcılığın bozulması ve zorlanarak kısa kelimeler üretilmesi, frontal lobdaki Broca alanı hasarına bağlı ekspresif (motor) afazinin tipik tablosudur. Wernicke alanı hasarında konuşma akıcı ama anlamsızdır ve anlama bozulur. Görme korteksi, somatik duyu korteksi ve beyincik hasarları farklı belirtilerle (görme kaybı, duyu kaybı, koordinasyon bozukluğu) ortaya çıkar.",
+     "l": 2,
+     "k": "Dil alanları ve afaziler (Kandel; Guyton and Hall)"
+    },
+    {
+     "q": "Hormonların etki mekanizmasıyla ilgili hangisi doğrudur?",
+     "o": [
+      "Adrenalin hücre içine geçip sitoplazmik reseptöre bağlanır",
+      "Kortizol hücre içi reseptörüne bağlanarak hedef genlerin transkripsiyonunu değiştirir",
+      "Steroit hormonların etkisi saniyeler içinde başlar ve hemen biter",
+      "İnsülin hücre çekirdeğine girerek doğrudan DNA’ya bağlanır",
+      "Tiroit hormonları yalnız zar reseptörleri ve cAMP aracılığıyla etki eder"
+     ],
+     "a": 1,
+     "e": "Kortizol lipitte çözünen bir steroittir; zardan geçer, sitoplazmik glukokortikoit reseptörüne bağlanır, kompleks çekirdekte hedef genlerin transkripsiyonunu değiştirir; etki genellikle yavaş başlar ve uzun sürer. İnsülin tirozin kinaz zar reseptörüne, adrenalin G proteinine bağlı zar reseptörlerine bağlanır. Tiroit hormonları da başlıca çekirdek reseptörleri üzerinden etki eder.",
+     "l": 1,
+     "k": "Hormon reseptörleri ve etki mekanizmaları (Guyton and Hall, endokrinoloji)"
+    },
+    {
+     "q": "Glukagonun karaciğer hücresindeki etkisini başlatan sinyal iletim basamakları hangisinde doğru sıralanmıştır?",
+     "o": [
+      "cAMP → G proteini → zar reseptörü → adenilat siklaz",
+      "Fosfolipaz C → cAMP → kalsitonin → glikojen yıkımı",
+      "Zar reseptörü → tirozin kinaz → GLUT4 → glukoz girişi",
+      "Hücre içi reseptör → çekirdek → mRNA → glikojen sentaz",
+      "Zar reseptörü → G proteini → adenilat siklaz → cAMP → protein kinaz A → glikojen fosforilazın etkinleşmesi"
+     ],
+     "a": 4,
+     "e": "Glukagon G proteinine bağlı bir reseptöre bağlanır; Gs proteini adenilat siklazı uyarır, oluşan cAMP protein kinaz A’yı etkinleştirir; bu da fosforilaz kinaz aracılığıyla glikojen fosforilazı etkinleştirip glikojen sentazı baskılar. Her basamakta sinyal yükseltilir. Tirozin kinaz ve GLUT4 insülin yoluna aittir; hücre içi reseptör steroitlere özgüdür; diğer sıralamalar basamakların yerini karıştırır.",
+     "l": 3,
+     "k": "İkinci haberciler, cAMP yolu (Sutherland; Campbell Biology)"
+    },
+    {
+     "q": "Bir hastada serum T₄ düşük, TSH yüksek bulunuyor; boyunda büyümüş tiroit bezi (guatr) dikkati çekiyor.\nBu bulgularla en uyumlu durum hangisidir?",
+     "o": [
+      "Tiroit bezinden kaynaklanan birincil hipotiroidi (ör. iyot eksikliği ya da Hashimoto tiroiditi)",
+      "Hipotalamustan TRH salgısının durması",
+      "Graves hastalığı",
+      "Tiroit hormonu içeren ilacın aşırı alınması",
+      "Hipofiz kaynaklı ikincil hipotiroidi"
+     ],
+     "a": 0,
+     "e": "T₄ düşükken negatif geri bildirim kalkar ve hipofiz TSH salgısını artırır; yüksek TSH tiroiti uyararak bezi büyütür (guatr). Bu tablo sorunun bezin kendisinde olduğunu, yani birincil hipotiroidiyi gösterir. Hipofiz ya da hipotalamus yetmezliğinde TSH da düşük olur. Graves ve dışarıdan hormon alımında T₄ yüksektir; dışarıdan alımda TSH baskılanır.",
+     "l": 2,
+     "k": "Tiroit ekseni ve negatif geri bildirim (Guyton and Hall)"
+    },
+    {
+     "q": "Kan kalsiyum düzeyinin düzenlenmesiyle ilgili hangisi yanlıştır?",
+     "o": [
+      "Paratiroit bezlerinin çıkarılması kan Ca²⁺ düzeyinin düşmesine ve tetaniye yol açabilir",
+      "Kalsitriol, bağırsaktan Ca²⁺ emilimini artırır",
+      "Kalsitonin, osteoklast etkinliğini artırarak kan Ca²⁺ düzeyini yükseltir",
+      "Parathormon, böbrekte D vitamininin etkin biçimi kalsitriolün oluşumunu uyarır",
+      "Parathormon, böbrekte Ca²⁺ geri emilimini artırır"
+     ],
+     "a": 2,
+     "e": "Kalsitonin tiroitin parafoliküler (C) hücrelerinden salgılanır, osteoklastları baskılayarak kan Ca²⁺ düzeyini düşürür; artırdığını söylemek yanlıştır. PTH kemikten Ca²⁺ salınımını dolaylı uyarır, böbrekte Ca²⁺ geri emilimini ve kalsitriol yapımını artırır; kalsitriol bağırsaktan emilimi artırır. Paratiroit kaybında hipokalsemi nöromüsküler uyarılabilirliği artırarak tetaniye yol açar.",
+     "l": 2,
+     "k": "Kalsiyum homeostazı: PTH, kalsitonin, D vitamini (Guyton and Hall)"
+    },
+    {
+     "q": "Ön ve arka hipofizle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "ADH ve oksitosin hipotalamustaki nöronlarda üretilip aksonlar boyunca arka hipofize taşınır",
+      "Arka hipofiz, hipotalamustan gelen salgılatıcı hormonlarla kapı dolaşımı aracılığıyla denetlenir",
+      "Prolaktin arka hipofizden salgılanır",
+      "TSH ve ACTH hipotalamusta üretilip ön hipofizde depolanır",
+      "Ön hipofiz sinir dokusundan, arka hipofiz bez dokusundan köken alır"
+     ],
+     "a": 0,
+     "e": "Arka hipofiz (nörohipofiz) bir sinir dokusu uzantısıdır: ADH ve oksitosin hipotalamusun supraoptik ve paraventriküler çekirdeklerinde üretilir, aksonal taşınmayla arka hipofize gelir ve oradan salınır. Kapı dolaşımıyla denetlenen ön hipofizdir; ön hipofiz bez (ağız boşluğu epiteli) kökenlidir. Prolaktin, TSH ve ACTH ön hipofizin kendi hücrelerinde üretilir.",
+     "l": 1,
+     "k": "Hipotalamus-hipofiz ilişkisi (Guyton and Hall; Campbell Biology)"
+    },
+    {
+     "q": "Bir hastada günde 10 litreden fazla seyreltik idrar çıkışı ve aşırı susama görülüyor; kan şekeri normal. Dışarıdan ADH analoğu verildiğinde idrar miktarı belirgin biçimde azalıyor.\nBu hasta için en olası tanı hangisidir?",
+     "o": [
+      "Nefrojenik diabetes insipidus",
+      "Uygunsuz ADH salgısı sendromu",
+      "Addison hastalığı",
+      "Merkezî (hipofizer) diabetes insipidus",
+      "Tip 1 diabetes mellitus"
+     ],
+     "a": 3,
+     "e": "Bol seyreltik idrar ve susama, toplama kanallarında su geri emiliminin yetersizliğini gösterir; normal kan şekeri diabetes mellitusu dışlar. Dışarıdan ADH verildiğinde böbreğin yanıt vermesi, sorunun ADH üretim ya da salınımında olduğunu, yani merkezî diabetes insipidusu gösterir. Nefrojenik tipte böbrek ADH’ye yanıt vermez; uygunsuz ADH salgısında idrar yoğun ve az olur.",
+     "l": 2,
+     "k": "ADH ve diabetes insipidus (Guyton and Hall)"
+    },
+    {
+     "q": "Tip 1 ve tip 2 diabetes mellitusla ilgili;\nI. Tip 1’de pankreas β hücreleri çoğunlukla otoimmün süreçle yıkılır.\nII. Tip 2’nin temelinde hedef dokularda insülin direnci vardır.\nIII. Tip 2’nin başlangıcında kan insülin düzeyi her zaman çok düşüktür.\nIV. İnsülin eksikliğinde yağ yıkımının artmasıyla keton cisimleri birikebilir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "II ve III",
+      "I, II ve IV",
+      "I, III ve IV",
+      "II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Tip 1 diyabette β hücreleri otoimmün yıkıma uğrar ve insülin mutlak eksiktir (I). Tip 2’de kas, yağ ve karaciğerde insülin direnci vardır (II). İnsülin etkisi yoksa lipoliz artar, karaciğerde yağ asitlerinden keton cisimleri oluşur ve ketoasidoz gelişebilir (IV). Tip 2’nin başında pankreas direnci yenmek için çoğunlukla fazla insülin salgılar; insülin düzeyi normal ya da yüksektir, bu yüzden III yanlıştır.",
+     "l": 2,
+     "k": "Diabetes mellitus fizyopatolojisi (Guyton and Hall)"
+    },
+    {
+     "q": "Uzun süre yüksek dozda kortizol benzeri ilaç kullanan bir hastanın ilacı aniden bırakmasından sonra halsizlik, düşük kan basıncı ve kan şekerinde düşme gelişiyor.\nBunun temel fizyolojik nedeni hangisidir?",
+     "o": [
+      "Kortizolün hücre içi reseptörlerinin sayısının aniden artması",
+      "Böbrek üstü medullasının aşırı epinefrin salgılaması",
+      "Hipofizin ACTH salgısının aşırı artması",
+      "Uzun süreli negatif geri bildirimle ACTH salgısının baskılanması ve böbrek üstü korteksinin körelmesi",
+      "Pankreastan aşırı glukagon salınması"
+     ],
+     "a": 3,
+     "e": "Dışarıdan verilen glukokortikoit hipotalamustan CRH, hipofizden ACTH salgısını negatif geri bildirimle baskılar; ACTH uyarısı olmayan böbrek üstü korteksi zamanla körelir. İlaç aniden kesilince kortizol yapılamaz ve böbrek üstü yetmezliği tablosu ortaya çıkar; bu yüzden doz kademeli azaltılır. ACTH’nin artması ya da epinefrin fazlalığı bu tabloyu açıklamaz; glukagon fazlalığı kan şekerini düşürmez.",
+     "l": 3,
+     "k": "HPA ekseni ve negatif geri bildirim (Guyton and Hall)"
+    },
+    {
+     "q": "Yarı ömrü 20 dakika olan bir hormonun salgısı bir anda tamamen durduruluyor. Salgı durduğu anda plazma derişimi 80 birim olduğuna göre, 1 saat sonra plazmada kaç birim hormon kalır? (Yıkımın birinci derece kinetikle gerçekleştiği varsayılacaktır.)",
+     "o": [
+      "5",
+      "10",
+      "20",
+      "26,7",
+      "40"
+     ],
+     "a": 1,
+     "e": "1 saat 60 / 20 = 3 yarı ömre karşılık gelir. Her yarı ömürde derişim yarıya iner: 80 → 40 → 20 → 10 birim (cevap 10). 26,7 değeri derişimin doğrusal azaldığının (her 20 dakikada 80’in üçte biri) sanılmasından, 20 ise iki yarı ömür hesaplanmasından doğar. Peptit hormonların yarı ömrü genellikle dakikalar, steroit ve tiroit hormonlarınınki taşıyıcı proteinler nedeniyle saatler ya da günler düzeyindedir.",
+     "l": 2,
+     "k": "Hormon yarı ömrü ve plazma klirensi (Guyton and Hall)"
+    },
+    {
+     "q": "Aşağıdaki durumlardan hangisi pozitif geri bildirimle düzenlenir?",
+     "o": [
+      "Plazma ozmolaritesi artınca ADH salgısının artması",
+      "Kan şekeri yükselince insülin salgısının artması",
+      "Kan Ca²⁺ düzeyi düşünce PTH salgısının artması",
+      "Doğum sırasında oksitosin salgısı ve rahim kasılmalarının giderek artması",
+      "T₄ yükselince TSH salgısının azalması"
+     ],
+     "a": 3,
+     "e": "Doğumda fetusun baş kısmının rahim ağzını germesi oksitosin salgısını artırır; oksitosin kasılmaları güçlendirir, bu da gerilmeyi ve oksitosini daha da artırır. Döngü doğumla sonlanır; bu pozitif geri bildirimdir. Diğer örneklerin tümünde düzenleyici yanıt sapmayı ortadan kaldırarak değişkeni normal değere döndürür; insülin, TSH, PTH ve ADH örnekleri negatif geri bildirimdir.",
+     "l": 1,
+     "k": "Geri bildirim mekanizmaları (Campbell Biology)"
+    },
+    {
+     "q": "Böbrek üstü bezinin bölgeleri ve salgıları ile ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+     "o": [
+      "Zona fasikülata — aldosteron; medulla — kortizol",
+      "Zona glomerulosa — kortizol; zona retikularis — aldosteron; medulla — norepinefrin",
+      "Zona glomerulosa — aldosteron; zona fasikülata — kortizol; medulla — epinefrin",
+      "Medulla — aldosteron ve kortizol; korteks — epinefrin",
+      "Zona retikularis — epinefrin; zona glomerulosa — androjen"
+     ],
+     "a": 2,
+     "e": "Korteks dıştan içe zona glomerulosa (mineralokortikoit: aldosteron), zona fasikülata (glukokortikoit: kortizol) ve zona retikularis (androjenler, kısmen kortizol) olarak sıralanır. Medulla sinir kökenlidir ve başlıca epinefrin, daha az norepinefrin salgılar. Aldosteron salgısı başlıca anjiyotensin II ve plazma K⁺ ile, kortizol ise ACTH ile denetlenir; diğer seçenekler katmanları karıştırır.",
+     "l": 3,
+     "k": "Böbrek üstü bezi (Guyton and Hall)"
+    },
+    {
+     "q": "Retinadaki fotoreseptörlerin ışığa yanıtıyla ilgili hangisi doğrudur?",
+     "o": [
+      "Çubuk hücreleri renkli görmeden, koniler gece görmesinden sorumludur",
+      "Işık Na⁺ kanallarını açarak çubuk hücresini depolarize eder",
+      "Işık, retinal molekülünü trans biçiminden cis biçimine çevirir",
+      "Karanlıkta fotoreseptörlerden nörotransmiter salınmaz",
+      "Işık rodopsini etkinleştirir, cGMP yıkılır, Na⁺ kanalları kapanır ve hücre hiperpolarize olur"
+     ],
+     "a": 4,
+     "e": "Karanlıkta cGMP kapılı Na⁺ kanalları açıktır (karanlık akımı), fotoreseptör depolarizedir ve sürekli glutamat salar. Işık 11-cis retinali tüm-trans biçime çevirir, rodopsin transdüsini etkinleştirir, fosfodiesteraz cGMP’yi yıkar, kanallar kapanır ve hücre hiperpolarize olur; glutamat salınımı azalır. Retinalin dönüşüm yönü ve çubuk-koni işlevleri diğer seçeneklerde ters verilmiştir.",
+     "l": 2,
+     "k": "Fototransdüksiyon (Guyton and Hall, göz; Kandel)"
+    },
+    {
+     "q": "Uzak noktası gözden 50 cm uzakta olan miyop bir kişinin uzağı net görebilmesi için gereken gözlük camının gücü yaklaşık kaç diyoptridir? (Camın göze çok yakın olduğu varsayılacaktır.)",
+     "o": [
+      "+0,5",
+      "+2",
+      "−0,5",
+      "−2",
+      "−5"
+     ],
+     "a": 3,
+     "e": "Miyop göz sonsuzdaki cismin görüntüsünü, kendi uzak noktasındaymış gibi görmelidir; bunun için odak uzaklığı −0,5 m olan ıraksak mercek gerekir. Güç P = 1/f = 1/(−0,5 m) = −2 diyoptri (cevap −2). Pozitif değerler yakınsak mercektir ve hipermetropide kullanılır; −0,5 odak uzaklığının kendisini güç sanmaktan, −5 ise santimetreyi metreye çevirmeden işlem yapmaktan doğar.",
+     "l": 3,
+     "k": "Gözün kırma kusurları ve düzeltilmesi (Guyton and Hall, göz optiği)"
+    },
+    {
+     "q": "Bir kişi gün ışığından karanlık bir sinema salonuna girdiğinde ilk dakikalarda çevreyi göremiyor, yaklaşık yarım saat içinde görmesi belirgin biçimde iyileşiyor.\nBu iyileşmeyi açıklayan temel olay hangisidir?",
+     "o": [
+      "Konilerin sayısının artması",
+      "Göz bebeğinin küçülmesi",
+      "Çubuk hücrelerinde rodopsinin yeniden sentezlenerek birikmesi ve duyarlılığın artması",
+      "Lensin kalınlaşması",
+      "Kör noktadaki fotoreseptörlerin etkinleşmesi"
+     ],
+     "a": 2,
+     "e": "Parlak ışıkta rodopsinin büyük kısmı ağarmıştır; karanlıkta retinal yeniden 11-cis biçimine dönüştürülüp opsinle birleşir ve çubukların duyarlılığı dakikalar içinde katlanarak artar (karanlığa uyum). Ayrıca göz bebeği küçülmez, tersine büyür. Koni sayısı değişmez; lensin kalınlaşması yakına uyumdur; kör noktada fotoreseptör bulunmaz. A vitamini eksikliği rodopsin yapımını bozarak gece körlüğüne yol açar.",
+     "l": 1,
+     "k": "Karanlığa uyum ve rodopsin (Guyton and Hall)"
+    },
+    {
+     "q": "İç kulakta ses algısıyla ilgili;\nI. Baziler zarın oval pencereye yakın tabanı yüksek frekanslı seslerle en çok titreşir.\nII. Tüy hücrelerinin depolarizasyonu, stereosilyaların bükülmesiyle endolenften K⁺ girişiyle olur.\nIII. Endolenfin K⁺ derişimi perilenften düşüktür.\nIV. Sesin şiddeti, uyarılan tüy hücresi sayısı ve impuls frekansıyla kodlanır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve III",
+      "II ve IV",
+      "I, II ve IV",
+      "I, III ve IV",
+      "II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Baziler zar tabanda dar ve sert olduğundan yüksek frekanslarla, tepede geniş ve esnek olduğundan düşük frekanslarla titreşir; tonotopik düzen budur (I). Stereosilyalar büküldüğünde mekanik kapılı kanallar açılır ve K⁺ girer (II). Şiddet, uyarılan hücre sayısı ve impuls frekansıyla kodlanır (IV). Endolenf, hücre içi sıvıya benzer biçimde K⁺’ca zengindir; III bu yüzden yanlıştır.",
+     "l": 3,
+     "k": "Koklea ve işitme (Guyton and Hall; Kandel)"
+    },
+    {
+     "q": "Dönen bir sandalyede belirli bir hızla döndürülen kişi sandalye aniden durdurulduğunda baş dönmesi hissediyor.\nBu algıdan sorumlu reseptörler ve uyaran hangisinde doğru verilmiştir?",
+     "o": [
+      "Yarım daire kanallarındaki kupula — açısal ivme",
+      "Kas iğcikleri — kas gerilmesi",
+      "Östaki borusu — basınç değişimi",
+      "Koklea içindeki Corti organı — ses dalgası",
+      "Utrikulus ve sakkulustaki otolitler — doğrusal ivme"
+     ],
+     "a": 0,
+     "e": "Dönme başladığında, sabit hızda ve aniden durduğunda yarım daire kanallarındaki endolenf eylemsizlik nedeniyle kanala göre geride kalır ya da ileri akar, kupulayı büker ve tüy hücrelerini uyarır; bu reseptörler açısal ivmeyi algılar. Ani durmadaki ters endolenf akışı dönme yanılsamasını açıklar. Otolit organları doğrusal ivme ve baş eğimini, Corti organı sesi algılar; Östaki borusu basınç dengeler.",
+     "l": 3,
+     "k": "Vestibüler sistem (Guyton and Hall)"
+    },
+    {
+     "q": "Duyu reseptörleri ve uyaran türleri eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Koni hücresi — ışık",
+      "Pacini cisimciği — sıcaklık değişimi",
+      "Koku reseptörü — kimyasal uyaran",
+      "Corti organındaki tüy hücresi — mekanik titreşim",
+      "Kas iğciği — kasın gerilmesi"
+     ],
+     "a": 1,
+     "e": "Pacini cisimcikleri derinin derin katmanlarında bulunan, kapsüllü ve hızlı uyum gösteren mekanoreseptörlerdir; titreşim ve derin basıncı algılar. Sıcaklık serbest sinir uçlarındaki termoreseptörlerle (TRP kanalları) algılanır. Koku reseptörü kemoreseptör, kas iğciği gerilme reseptörü (mekanoreseptör), koni fotoreseptör, tüy hücresi mekanoreseptördür; bu eşleştirmeler doğrudur.",
+     "l": 1,
+     "k": "Duyu reseptörlerinin sınıflandırılması (Guyton and Hall)"
+    },
+    {
+     "q": "Tat ve koku duyularıyla ilgili hangisi yanlıştır?",
+     "o": [
+      "Tatlı, acı ve umami tatları G proteinine bağlı reseptörlerle algılanır",
+      "Koku reseptörleri iyon kanalıdır ve tüm kokular aynı tek reseptör tipine bağlanır",
+      "Koku bilgisi beyin kabuğuna ulaşmadan önce talamusa uğramayan tek duyudur",
+      "Koku reseptör proteinleri G proteinine bağlı reseptörlerdir",
+      "Tuzlu ve ekşi tatların algılanmasında iyon kanalları rol oynar"
+     ],
+     "a": 1,
+     "e": "Koku reseptörleri G proteinine bağlı reseptörlerdir ve memelilerde yüzlerce farklı koku reseptör geni vardır; her koku nöronu tipik olarak bir reseptör tipi ifade eder ve kokular kombinasyonel bir kodla ayırt edilir. Tatlı, acı ve umami GPCR’larla; tuzlu ve ekşi iyon kanallarıyla algılanır. Koku yolu talamusa uğramadan koku korteksine ulaşabilir; bu doğru bir özelliktir.",
+     "l": 3,
+     "k": "Kimyasal duyular (Buck ve Axel; Guyton and Hall)"
+    },
+    {
+     "q": "Kırmızı-yeşil renk körlüğü genellikle hangi durumla açıklanır?",
+     "o": [
+      "Mercekte saydamlık kaybı",
+      "Optik sinirde miyelin kaybı",
+      "Kör noktanın genişlemesi",
+      "Çubuk hücrelerinde rodopsin eksikliği",
+      "X kromozomundaki kırmızı ya da yeşil opsin geninin kusurlu olmasıyla ilgili koni pigmentinin eksikliği"
+     ],
+     "a": 4,
+     "e": "İnsanda renkli görme, kısa, orta ve uzun dalga boylarına duyarlı üç koni tipine dayanır. Orta (yeşil) ve uzun (kırmızı) dalga opsin genleri X kromozomundadır; bu genlerdeki kusur bir koni tipinin eksikliğine yol açar ve kalıtım X’e bağlı çekinik olduğundan erkeklerde daha sık görülür. Rodopsin eksikliği gece körlüğüne, mercekte saydamlık kaybı kataraktaya yol açar.",
+     "l": 1,
+     "k": "Renkli görme ve renk körlüğü (Guyton and Hall)"
+    },
+    {
+     "q": "Duyusal uyumla (adaptasyon) ilgili hangisi doğrudur?",
+     "o": [
+      "Tüm reseptörler aynı hızda uyum gösterir",
+      "Ağrı reseptörleri en hızlı uyum gösteren reseptörlerdir",
+      "Uyum, aksiyon potansiyelinin genliğinin giderek küçülmesidir",
+      "Uyum yalnız beyin kabuğunda gerçekleşir, reseptörlerle ilgisi yoktur",
+      "Sabit bir uyaran sürdükçe bazı reseptörlerin impuls frekansı azalır; Pacini cisimciği hızlı, ağrı reseptörleri yavaş uyum gösterir"
+     ],
+     "a": 4,
+     "e": "Sürekli uyaranla reseptör potansiyeli ve impuls frekansı azalır; giyilen giysinin kısa sürede hissedilmemesi hızlı uyum gösteren dokunma reseptörlerine bağlıdır. Ağrı reseptörleri ve kas iğcikleri gibi koruyucu ya da konum bildiren reseptörler yavaş uyum gösterir; ağrının sürmesi doku hasarına karşı uyarıdır. Uyum frekans azalmasıdır; aksiyon potansiyelinin genliği ya hep ya hiç kuralına göre değişmez.",
+     "l": 2,
+     "k": "Duyusal uyum (Guyton and Hall)"
+    },
+    {
+     "q": "Bir öğretmen adayının \"Sinir impulsu, bakır telden geçen elektrik akımı gibi elektronların akson boyunca akmasıdır.\" ifadesi hangi kavram yanılgısını yansıtır ve en uygun düzeltme hangisidir?",
+     "o": [
+      "İmpulsun iyonların zar boyunca kanallardan geçişiyle art arda yeniden üretilen bir potansiyel değişimi olduğu vurgulanmalıdır",
+      "İmpulsun hormonlar gibi kanla taşındığı anlatılmalıdır",
+      "İmpulsun ses dalgası gibi mekanik bir titreşim olduğu açıklanmalıdır",
+      "İmpulsun yalnız miyelinsiz aksonlarda elektriksel olduğu söylenmelidir",
+      "İfade doğrudur; düzeltme gerekmez"
+     ],
+     "a": 0,
+     "e": "Teldeki akım elektron akışıdır ve uzaklıkla zayıflar; aksonda ise Na⁺ ve K⁺ iyonlarının zar boyunca kanallardan geçişiyle oluşan potansiyel değişimi her noktada yeniden üretilir, bu yüzden sönümlenmeden ilerler ve hızı teldeki akımdan çok düşüktür. Domino taşı ya da stadyumdaki \"dalga\" benzetmesi bu farkı göstermede kullanılabilir. Kanla taşınma, mekanik titreşim ve miyelinsiz akson ayrımı yeni yanılgılar üretir.",
+     "l": 1,
+     "k": "Sinir sistemi kavram yanılgıları; benzetmeyle öğretim"
+    },
+    {
+     "q": "Öğrencilerinin \"Hormonlar kanla bütün vücuda dağıldığına göre her hücreyi aynı biçimde etkiler.\" dediğini fark eden bir öğretmen, bu yanılgıyı gidermek için hangi açıklamayı merkeze almalıdır?",
+     "o": [
+      "Tüm hormonların aynı reseptöre bağlandığı",
+      "Hormonların yalnız salgılandıkları bezin çevresinde etkili olduğu",
+      "Bir hormonun yalnız o hormona özgü reseptör taşıyan hedef hücreleri etkilediği ve aynı hormonun farklı hücrelerde farklı yanıtlar doğurabileceği",
+      "Hormonların sinirler aracılığıyla taşındığı",
+      "Hormonların hücrelere yalnız enerji kaynağı olarak girdiği"
+     ],
+     "a": 2,
+     "e": "Endokrin sinyalleşmede hormon kanla her yere ulaşır, ancak yalnız uygun reseptörü taşıyan hücreler yanıt verir; anahtar-kilit benzetmesiyle anlatılabilir. Aynı hormon farklı reseptör alt tipleri ve sinyal yolları nedeniyle farklı dokularda farklı etkiler doğurabilir (epinefrin damar düz kasını bir yatakta kasar, iskelet kası damarlarında gevşetebilir). Yerel etki, sinirle taşınma ve tek reseptör yeni yanılgılardır.",
+     "l": 2,
+     "k": "Endokrin sistem kavram yanılgıları; hedef hücre kavramı"
+    },
+    {
+     "q": "Bir biyoloji öğretmeni refleks yayını öğretirken öğrencilerden, bir sıcak nesneye dokunulduğunda geri çekilme sürecini kartlarla (reseptör, duyu nöronu, ara nöron, motor nöron, efektör) sıralamalarını, ardından sıralamayı akran grubuyla tartışarak gerekçelendirmelerini istiyor.\nBu etkinlik en çok hangi öğrenme yaklaşımının özelliklerini taşır?",
+     "o": [
+      "Öğrencinin bilgiyi etkin olarak yapılandırdığı ve sosyal etkileşimle sınadığı yapılandırmacı yaklaşım",
+      "Yalnız ezber düzeyindeki bilgiyi yoklayan çoktan seçmeli test",
+      "Ödül ve cezaya dayalı sınıf yönetimi",
+      "Davranışçı yaklaşımda uyaran-tepki bağı kurmaya dayalı programlı öğretim",
+      "Öğretmen merkezli düz anlatım"
+     ],
+     "a": 0,
+     "e": "Öğrenciler kartlarla modeli kendileri kurar, ardından akranlarıyla tartışıp gerekçelendirerek anlamlarını sınar; etkin katılım, ön bilginin kullanılması ve sosyal etkileşim yapılandırmacı yaklaşımın temel özellikleridir. Programlı öğretim küçük adımlar ve anında pekiştireçle ilerler; düz anlatım öğretmen merkezlidir; test bir ölçme aracıdır; ödül-ceza bir sınıf yönetimi yaklaşımıdır.",
+     "l": 1,
+     "k": "Yapılandırmacı öğrenme (Piaget, Vygotsky); fen öğretiminde model kullanımı"
+    },
+    {
+     "q": "Bir öğretmen, insülin ve glukagonun kan şekerini düzenlemesini öğretmek için evdeki kombi termostatı benzetmesini kullanıyor. Benzetmeyle öğretimin (analoji) sınırlılığına ilişkin aşağıdaki uyarılardan hangisi en önemlidir?",
+     "o": [
+      "Benzetmeler yalnız ilkokulda kullanılabilir",
+      "Benzetmenin hedef kavramla örtüşmeyen yönlerinin (ör. iki karşıt hormonun eş zamanlı düzeyleri) açıkça tartışılmaması yeni kavram yanılgılarına yol açabilir",
+      "Benzetmenin kaynağı öğrencilerin tanımadığı bir sistem olmalıdır",
+      "Benzetme kullanmak her durumda öğrenmeyi engeller",
+      "Benzetme kullanıldığında kavramın bilimsel adı verilmemelidir"
+     ],
+     "a": 1,
+     "e": "Benzetmeler soyut kavramları somutlaştırır, ancak kaynak ile hedef arasında örtüşmeyen yönler belirtilmezse öğrenciler benzetmeyi birebir aktarır. Termostat tek bir aç-kapa düzeneğidir; kan şekerinde ise iki karşıt hormon birlikte, farklı düzeylerde salgılanır. Bu nedenle örtüşen ve örtüşmeyen yönlerin tartışılması önerilir. Kaynak öğrencilerin bildiği bir sistem olmalı, bilimsel ad mutlaka verilmelidir.",
+     "l": 3,
+     "k": "Benzetmeyle öğretim modeli (Glynn, TWA); kavram yanılgıları"
+    },
+    {
+     "q": "Bir öğretmen, sinapstaki iletimi öğrenen öğrencilerine \"Bir sinir ajanı asetilkolinesterazı engellerse kasta ne olur? Nedenini zincir hâlinde açıklayınız.\" sorusunu soruyor.\nBu soru Bloom’un yenilenmiş taksonomisinin bilişsel süreç boyutunda en çok hangi basamağı hedefler?",
+     "o": [
+      "Analiz etme",
+      "Anlama",
+      "Değerlendirme",
+      "Yaratma",
+      "Hatırlama"
+     ],
+     "a": 0,
+     "e": "Soru, öğrenilen sinaps bilgisini yeni bir duruma taşımayı ve enzim, ACh birikimi, reseptörün sürekli uyarılması, kas yanıtı arasındaki neden-sonuç ilişkilerini parçalara ayırıp düzenlemeyi gerektirir; bu analiz etme basamağıdır. Hatırlama bilgiyi geri çağırma, anlama kendi sözleriyle açıklama düzeyindedir. Değerlendirme ölçütlere göre yargıda bulunmayı, yaratma ise özgün bir ürün ya da tasarım ortaya koymayı gerektirir.",
+     "l": 3,
+     "k": "Bloom’un yenilenmiş taksonomisi (Anderson ve Krathwohl, 2001)"
+    },
+    {
+     "q": "Bir öğrenci \"Gözümüz ışık yayarak nesneleri görmemizi sağlar.\" diyor. Öğretmen bu yanılgıyı ele almak için hangi etkinliği seçerse kavramsal değişim için en uygun ortamı sağlamış olur?",
+     "o": [
+      "Gözün bölümlerini adlandırma çalışması",
+      "Göz hastalıklarının listesini ezberleme",
+      "Gözlük camlarının fiyatlarını karşılaştırma",
+      "Gözle ilgili bir şiir okuma",
+      "Tamamen karanlık bir kutuda bir nesneyi görmeye çalışma ve ardından ışığın nesneden yansıyıp göze gelmesini çizimle modelleme"
+     ],
+     "a": 4,
+     "e": "Karanlık kutu etkinliği öğrencinin \"göz ışık yayar\" fikrini kendi deneyimiyle sınamasını sağlar: göz ışık yaysaydı karanlıkta nesne görülürdü. Bu bilişsel çatışmadan sonra ışığın kaynaktan nesneye, nesneden göze geldiğini gösteren ışın modeli yeni ve akla yatkın bir açıklama sunar. Adlandırma, şiir, ezber ve fiyat karşılaştırması yanılgıyla yüzleştirmez.",
+     "l": 2,
+     "k": "Kavramsal değişim modeli (Posner ve ark., 1982); görme kavram yanılgıları"
+    },
+    {
+     "q": "Bir nöron iskelet kası hücresine bağlanan motor nöronken, aşağıdakilerden hangisi sinir-kas kavşağında gerçekleşmez?",
+     "o": [
+      "Son plak potansiyelinin kas zarında aksiyon potansiyeli başlatması",
+      "Asetilkolinin asetilkolinesterazla yıkılması",
+      "Nikotinik reseptörlerin açılmasıyla son plak potansiyelinin oluşması",
+      "Akson ucundan asetilkolin salınması",
+      "Asetilkolinin bağlanmasıyla kas zarında IPSP oluşması ve kasın gevşemesi"
+     ],
+     "a": 4,
+     "e": "Omurgalı iskelet kasında sinir-kas kavşağı her zaman uyarıcıdır: ACh nikotinik reseptörlere bağlanır, oluşan son plak potansiyeli normalde eşiği aşarak kas aksiyon potansiyeli başlatır ve kasılmayı tetikler; ACh hızla asetilkolinesterazla yıkılır. İskelet kasında baskılayıcı sinaps bulunmaz; kasın gevşemesi motor nöron uyarısının kesilmesiyle olur. Bu yüzden IPSP ile gevşeme gerçekleşmez.",
+     "l": 3,
+     "k": "Sinir-kas kavşağı (Guyton and Hall)"
+    }
+   ]
+  },
+  {
+   "id": "obiy_fizyoloji_2",
+   "title": "İnsan Fizyolojisi: Sindirim, Dolaşım, Solunum, Boşaltım, Destek-Hareket, Üreme ve Bağışıklık",
+   "minutes": 16,
+   "kaynak": "Lisans fizyoloji ve genel biyoloji ders kitapları: Hall, Guyton and Hall Textbook of Medical Physiology (kalp, dolaşım, vücut sıvıları ve böbrekler, kan hücreleri ve bağışıklık, solunum, gastrointestinal fizyoloji, kas kasılması, üreme ve endokrin bölümleri); Urry ve ark., Campbell Biology (hayvan beslenmesi, dolaşım ve gaz alışverişi, bağışıklık sistemi, ozmoregülasyon ve boşaltım, hayvan üremesi, hayvan gelişimi, kas ve iskelet bölümleri); Silverthorn, Human Physiology; Abbas ve ark., Cellular and Molecular Immunology; fizyoloji öğretiminde kavram yanılgıları alanyazını; ÖSYM ÖABT Biyoloji alan bilgisi ve alan eğitimi kapsamı",
+   "summary": [
+    [
+     "Sindirim ve emilim",
+     "Karbonhidrat sindirimi ağızda tükürük amilazıyla başlar, ince bağırsakta pankreas amilazı ve fırçamsı kenar disakkaritazlarıyla tamamlanır. Protein sindirimi midede pepsinle başlar; tripsin, kimotripsin ve peptidazlarla sürer. Yağlar safra tuzlarıyla emülsiyonlaşır, pankreas lipazıyla yıkılır, misel olarak emilir ve şilomikron hâlinde lenfe geçer. Gastrin, sekretin, CCK ve GIP sindirimi hormonal olarak düzenler."
+    ],
+    [
+     "Kalp ve iletim sistemi",
+     "Uyarı sinoatriyal düğümde doğar, kulakçıklara yayılır, atriyoventriküler düğümde gecikir, His demeti ve Purkinje lifleriyle karıncıklara iletilir. EKG’de P dalgası kulakçık depolarizasyonunu, QRS kompleksi karıncık depolarizasyonunu, T dalgası karıncık repolarizasyonunu gösterir. Kalp debisi = atım hacmi × kalp hızıdır; Frank-Starling yasasına göre diyastol sonu hacmi arttıkça atım hacmi artar."
+    ],
+    [
+     "Damarlar, basınç ve kılcal alışveriş",
+     "Ortalama arter basıncı yaklaşık diyastolik basınç + nabız basıncının üçte biridir. Akım direnci damar yarıçapının dördüncü kuvvetiyle ters orantılıdır; yarıçapı arteriyoller belirler. Kılcalda hidrostatik basınç sıvıyı dışarı, plazma proteinlerinin onkotik basıncı içeri çeker (Starling kuvvetleri); fazla sıvı lenfle döner. Baroreseptör refleksi kısa süreli basınç düzenlemesini sağlar."
+    ],
+    [
+     "Kan ve hemostaz",
+     "Eritrositler hemoglobinle O₂ taşır; yapımı böbrekten salgılanan eritropoetinle uyarılır. Hemostazda damar büzülmesi, trombosit tıkacı ve pıhtılaşma basamakları yer alır; protrombin trombine, fibrinojen fibrine dönüşür ve Ca²⁺ ile K vitamini gerekir. ABO sisteminde plazmada doğal antikorlar bulunur; Rh uyuşmazlığında Rh⁻ annenin IgG antikorları sonraki Rh⁺ fetusa geçer."
+    ],
+    [
+     "Solunum mekaniği ve gaz taşınması",
+     "İnspirasyonda diyafram ve dış interkostal kaslar kasılır, göğüs hacmi artar, alveol basıncı düşer (Boyle yasası). Sürfaktan yüzey gerilimini azaltarak alveollerin sönmesini önler. Alveolar ventilasyon = (soluk hacmi − ölü boşluk) × solunum sayısıdır. O₂ çoğunlukla hemoglobinle, CO₂ ise çoğunlukla bikarbonat olarak taşınır; CO₂, H⁺, sıcaklık ve 2,3-BPG artışı ayrışma eğrisini sağa kaydırır (Bohr etkisi)."
+    ],
+    [
+     "Solunumun denetimi",
+     "Solunum ritmi soğandaki merkezlerce oluşturulur, köprüdeki merkezlerce düzenlenir. Merkezî kemoreseptörler beyin omurilik sıvısındaki H⁺ değişimini, dolayısıyla arteriyel CO₂’yi; periferik kemoreseptörler (karotis ve aort cisimcikleri) ayrıca belirgin düşük O₂’yu algılar. Normal koşullarda solunumun en güçlü uyaranı CO₂ artışıdır."
+    ],
+    [
+     "Böbrek ve boşaltım",
+     "Nefronda glomerülde süzülme, tübüllerde geri emilim ve salgılama gerçekleşir; GFR yaklaşık 125 mL/dk, günlük süzüntü yaklaşık 180 L’dir. Glukoz proksimal tübülde taşıyıcılarla geri emilir; taşıma kapasitesi aşılırsa idrara geçer. Henle kulpunun karşı akım çoğaltıcı düzeneği iç bölgede yüksek ozmolarite oluşturur; ADH toplama kanalında akuaporinleri artırır, aldosteron Na⁺ geri emilimini artırır. Klirens = (U × V) / P."
+    ],
+    [
+     "Destek ve hareket",
+     "Kemikte osteoblast yapım, osteoklast yıkım yapar, osteosit matriksi korur. İskelet kasında kasılma kayan filamentler modeliyle açıklanır: Ca²⁺ troponine bağlanır, tropomiyozin kayar, miyozin başları aktine bağlanır; ATP başın ayrılmasını sağlar. Kasılmada A bandı sabit kalır, I bandı ve H bölgesi kısalır. Motor ünite bir motor nöron ve onun uyardığı tüm kas liflerinden oluşur."
+    ],
+    [
+     "Üreme ve gelişme",
+     "Testiste Leydig hücreleri LH etkisiyle testosteron, Sertoli hücreleri FSH ve testosteron etkisiyle spermatogenezi destekler ve inhibin salgılar. Menstrüel döngüde östrojen yükselişi LH dalgalanmasını tetikler, ovulasyon olur; korpus luteum progesteron salgılar, gebelikte hCG korpus luteumu sürdürür. Gastrulada ektoderm, mezoderm ve endoderm oluşur; her biri belirli organları verir."
+    ],
+    [
+     "Bağışıklık",
+     "Doğal bağışıklık deri, fagositler, NK hücreleri, komplement, interferonlar ve yangıyla hızlı ama özgül olmayan savunma sağlar. Kazanılmış bağışıklıkta B hücreleri plazma hücresine dönüşüp antikor salgılar; CD4⁺ yardımcı T hücreleri MHC II, CD8⁺ sitotoksik T hücreleri MHC I ile sunulan antijeni tanır. Bellek hücreleri ikincil yanıtı hızlı ve güçlü kılar; aşılar etkin, hazır antikor ise edilgin bağışıklık sağlar."
+    ]
+   ],
+   "mustKnow": [
+    "Kalp debisi = atım hacmi × kalp hızı; atım hacmi = DSH − SSH; ejeksiyon fraksiyonu = AH / DSH.",
+    "Ortalama arter basıncı ≈ DB + (SB − DB)/3; direnç ∝ 1/r⁴ (yarıçap yarıya inerse direnç 16 kat artar).",
+    "İletim: SA düğüm → kulakçıklar → AV düğüm (gecikme) → His → dallar → Purkinje; P, QRS, T dalgaları.",
+    "Alveolar ventilasyon = (VT − ölü boşluk) × f; sığ-hızlı solunum alveolar ventilasyonu azaltır.",
+    "Hb-O₂ eğrisi sağa kayar: CO₂ ↑, H⁺ ↑ (pH ↓), sıcaklık ↑, 2,3-BPG ↑; fetal Hb ve CO eğriyi sola kaydırır.",
+    "CO₂ taşınması: yaklaşık %70 HCO₃⁻, %20–23 karbaminohemoglobin, %7–10 çözünmüş; karbonik anhidraz eritrositte.",
+    "GFR ≈ 125 mL/dk (≈ 180 L/gün); inülin klirensi GFR’yi, PAH klirensi böbrek plazma akımını verir; FF = GFR / BPA.",
+    "Net süzülme basıncı = glomerül hidrostatik − Bowman hidrostatik − glomerül onkotik basıncı.",
+    "Sarkomer kısalırken A bandı sabit; I bandı ve H bölgesi kısalır; Ca²⁺ troponin C’ye bağlanır; ATP çapraz köprüyü ayırır.",
+    "Luteal evre yaklaşık 14 gün sabittir: ovulasyon ≈ döngü uzunluğu − 14; LH dalgalanması ovulasyonu tetikler.",
+    "IgG plasentayı geçer, IgA salgılarda, IgM ilk yanıtta ve beşli yapıda, IgE alerji ve parazitlerde, IgD B hücre yüzeyinde.",
+    "MHC I tüm çekirdekli hücrelerde → CD8⁺ T; MHC II antijen sunan hücrelerde → CD4⁺ T; HIV CD4⁺ hücreleri hedefler."
+   ],
+   "haps": [
+    {
+     "f": "Dolaşım formülleri tek kartta",
+     "b": "KD = AH × KH; AH = DSH − SSH; EF = AH / DSH; OAB ≈ DB + (SB − DB)/3; Fick: KD = O₂ tüketimi / (arter O₂ − ven O₂). Direnç ∝ 1/r⁴.",
+     "hot": true
+    },
+    {
+     "f": "Böbrek hesapları",
+     "b": "Klirens C = U·V/P. İnülin klirensi = GFR; PAH klirensi ≈ böbrek plazma akımı; FF = GFR/BPA (≈ 0,2). Süzülen yük = GFR × plazma derişimi; atılan = süzülen − geri emilen (+ salgılanan).",
+     "hot": true
+    },
+    {
+     "f": "Hb-O₂ eğrisi sağa mı sola mı?",
+     "b": "Sağa (O₂ bırakma kolay): CO₂, H⁺, sıcaklık, 2,3-BPG artışı; egzersiz yapan kas. Sola (O₂ tutma güçlü): fetal Hb, miyoglobin, CO zehirlenmesi, düşük sıcaklık."
+    },
+    {
+     "f": "Sindirim hormonları",
+     "b": "Gastrin: mide, HCl salgısı. Sekretin: duodenumdaki asit → pankreastan HCO₃⁻. CCK: yağ ve protein → safra kesesi kasılması, pankreas enzimleri. GIP: insülin salgısını artırır, mide boşalmasını yavaşlatır."
+    },
+    {
+     "f": "Menstrüel döngü sırası",
+     "b": "FSH → folikül gelişir → östrojen ↑ → (pozitif geri bildirim) LH dalgalanması → ovulasyon → korpus luteum → progesteron ↑ → döllenme yoksa korpus luteum geriler → hormonlar ↓ → menstrüasyon. Gebelikte hCG korpus luteumu korur."
+    },
+    {
+     "f": "Germ tabakalarının türevleri",
+     "b": "Ektoderm: epidermis, sinir sistemi, göz lensi, diş minesi. Mezoderm: kas, iskelet, kalp-damar, böbrek, eşey bezleri, kan. Endoderm: sindirim kanalı epiteli, karaciğer, pankreas, akciğer epiteli, tiroit."
+    },
+    {
+     "f": "Kayan filamentler kontrolü",
+     "b": "Kasılmada değişmeyen: A bandı, kalın ve ince filament boyu. Kısalan: sarkomer, I bandı, H bölgesi. Ölümden sonra ATP olmadığı için çapraz köprüler ayrılamaz: rigor mortis."
+    },
+    {
+     "f": "Etkin ve edilgin bağışıklık",
+     "b": "Doğal etkin: hastalığı geçirme. Yapay etkin: aşı (bellek oluşur). Doğal edilgin: plasentadan IgG, sütten IgA. Yapay edilgin: serum, hazır antikor (hızlı ama kısa süreli, bellek yok)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Sindirim enzimleri ve etki yerleri eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Tripsin — ince bağırsakta proteinleri peptitlere yıkar",
+      "Pepsin — ince bağırsakta, bazik ortamda trigliseritleri yıkar",
+      "Laktaz — ince bağırsak fırçamsı kenarında laktozu yıkar",
+      "Tükürük amilazı — ağızda nişastayı kısmen yıkar",
+      "Pankreas lipazı — ince bağırsakta trigliseritleri yıkar"
+     ],
+     "a": 1,
+     "e": "Pepsin midede, asidik ortamda (pH yaklaşık 2) proteinleri peptitlere yıkan bir proteazdır; ince bağırsağın bazik ortamında etkinliğini yitirir ve trigliseritlere etki etmez. Tükürük amilazı ağızda nişastayı, tripsin ince bağırsakta proteinleri, pankreas lipazı trigliseritleri, fırçamsı kenardaki laktaz ise laktozu yıkar; bu eşleştirmeler doğrudur.",
+     "l": 1,
+     "k": "Sindirim enzimleri (Guyton and Hall, gastrointestinal fizyoloji)"
+    },
+    {
+     "q": "Duodenuma asidik kimus geçtiğinde salgılanan ve pankreastan bikarbonatça zengin salgıyı uyaran hormon hangisidir?",
+     "o": [
+      "Kolesistokinin",
+      "Sekretin",
+      "Gastrin",
+      "Grelin",
+      "Somatostatin"
+     ],
+     "a": 1,
+     "e": "Sekretin, duodenum mukozasındaki S hücrelerinden asidik kimusa yanıt olarak salgılanır ve pankreas kanal hücrelerinden bikarbonat salgısını artırarak asidi nötralleştirir. Gastrin mideden salgılanıp HCl salgısını uyarır; kolesistokinin yağ ve proteinlere yanıt olarak safra kesesini kasar ve pankreas enzim salgısını artırır. Grelin açlık hormonudur; somatostatin sindirim salgılarını baskılar.",
+     "l": 1,
+     "k": "Gastrointestinal hormonlar (Bayliss ve Starling; Guyton and Hall)"
+    },
+    {
+     "q": "Mide bezlerinin hücreleri ve salgıları ile ilgili;\nI. Parietal (oksintik) hücreler HCl ve intrinsik faktör salgılar.\nII. Esas (chief) hücreler pepsinojen salgılar.\nIII. Pepsinojen, HCl ve etkin pepsin tarafından pepsine dönüştürülür.\nIV. İntrinsik faktör, B₁₂ vitamininin kalın bağırsakta emilimini sağlar.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "II ve IV",
+      "I, II ve III",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Parietal hücreler HCl ve intrinsik faktör (I), esas hücreler pepsinojen salgılar (II); pepsinojen asidik ortamda ve var olan pepsinin etkisiyle etkin pepsine dönüşür (otokatalitik etkinleşme, III). İntrinsik faktör B₁₂ ile birleşir ve kompleks ince bağırsağın son kısmında (ileum) emilir; kalın bağırsak denmesi yanlıştır. Bu yüzden IV yanlıştır ve mide çıkarılmış kişilerde B₁₂ eksikliği anemisi gelişebilir.",
+     "l": 3,
+     "k": "Mide salgı fizyolojisi (Guyton and Hall)"
+    },
+    {
+     "q": "Yağların sindirim ve emilimiyle ilgili hangisi doğrudur?",
+     "o": [
+      "Yağ sindirimi büyük ölçüde midede tamamlanır",
+      "Safra tuzları lipaz enzimi gibi trigliseritlerin ester bağlarını hidroliz eder",
+      "Şilomikronlar doğrudan karaciğere giden kılcal kana boşaltılır",
+      "Emilen yağ asitleri ve monogliseritler bağırsak hücresinde yeniden trigliseride çevrilir, şilomikronlara paketlenir ve lenf kılcallarına geçer",
+      "Trigliseritler bağırsak hücrelerine yıkılmadan girer ve doğrudan kapı toplardamarına geçer"
+     ],
+     "a": 3,
+     "e": "Pankreas lipazı trigliseritleri yağ asidi ve monogliseritlere yıkar; bunlar safra tuzu miselleriyle hücre yüzeyine taşınır, hücrede yeniden trigliseride dönüştürülüp şilomikronlara paketlenir ve büyüklükleri nedeniyle lenf kılcallarına (laktealler) geçer. Safra tuzları enzim değildir, yalnız emülsiyonlaştırır ve misel oluşturur. Yağ sindiriminin çoğu ince bağırsakta olur; şilomikronlar lenfle sol köprücük altı toplardamarına ulaşır.",
+     "l": 2,
+     "k": "Lipit sindirimi ve emilimi (Guyton and Hall; Campbell Biology)"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi karaciğerin görevlerinden biri değildir?",
+     "o": [
+      "Safra üretmek",
+      "Sindirim enzimlerinin büyük kısmını üretip ince bağırsağa salgılamak",
+      "Albumin ve pıhtılaşma faktörlerini sentezlemek",
+      "Glikojen depolamak ve glukoneogenez yapmak",
+      "Amonyağı üreye dönüştürmek"
+     ],
+     "a": 1,
+     "e": "Sindirim enzimlerinin büyük kısmını ince bağırsağa salgılayan organ ekzokrin pankreastır; karaciğerin sindirime katkısı enzim içermeyen safradır. Karaciğer üre döngüsüyle amonyağı detoksifiye eder, glikojen depolar ve glukoneogenez yapar, albumin ve fibrinojen, protrombin gibi pıhtılaşma faktörlerini sentezler. Karaciğer hastalığında ödem ve kanama eğiliminin görülmesi bu işlevlerin kaybına bağlıdır.",
+     "l": 1,
+     "k": "Karaciğer işlevleri (Guyton and Hall)"
+    },
+    {
+     "q": "Bir kişide diyastol sonu hacim 130 mL, sistol sonu hacim 60 mL ve kalp hızı 72 atım/dk ölçülüyor.\nBu kişinin kalp debisi yaklaşık kaç L/dk’dır?",
+     "o": [
+      "4,32",
+      "5,04",
+      "9,36",
+      "13,68",
+      "70"
+     ],
+     "a": 1,
+     "e": "Atım hacmi diyastol sonu hacminden sistol sonu hacmi çıkarılarak bulunur: 130 − 60 = 70 mL. Kalp debisi = atım hacmi × kalp hızı = 70 × 72 = 5040 mL/dk ≈ 5,04 L/dk (cevap 5,04). 9,36 diyastol sonu hacmin, 4,32 sistol sonu hacmin kalp hızıyla çarpılmasından; 70 ise yalnız atım hacminin yazılmasından doğar. Bu kişinin ejeksiyon fraksiyonu 70/130 ≈ %54’tür.",
+     "l": 1,
+     "k": "Kalp debisi (Guyton and Hall)"
+    },
+    {
+     "q": "Kan basıncı 135/90 mmHg olarak ölçülen bir kişinin ortalama arter basıncı yaklaşık kaç mmHg’dir?",
+     "o": [
+      "45",
+      "90",
+      "105",
+      "112,5",
+      "135"
+     ],
+     "a": 2,
+     "e": "Dinlenimde diyastol, kalp döngüsünün yaklaşık üçte ikisini oluşturduğundan ortalama arter basıncı aritmetik ortalamadan çok diyastolik değere yakındır: OAB ≈ DB + (SB − DB)/3 = 90 + 45/3 = 105 mmHg (cevap 105). 112,5 basit aritmetik ortalamadır ve diyastolün daha uzun sürdüğünü gözden kaçırır; 45 nabız basıncıdır. Organ perfüzyonunu belirleyen ortalama arter basıncıdır.",
+     "l": 1,
+     "k": "Ortalama arter basıncı (Guyton and Hall)"
+    },
+    {
+     "q": "Bir kişinin oksijen tüketimi 250 mL/dk, arter kanının O₂ içeriği 200 mL/L ve karışık venöz kanın O₂ içeriği 150 mL/L olarak ölçülüyor.\nFick ilkesine göre kalp debisi kaç L/dk’dır?",
+     "o": [
+      "1,25",
+      "2,5",
+      "5",
+      "7,5",
+      "50"
+     ],
+     "a": 2,
+     "e": "Fick ilkesine göre akciğerlerin aldığı O₂, kalp debisi ile arter-ven O₂ farkının çarpımına eşittir: KD = O₂ tüketimi / (CaO₂ − CvO₂) = 250 / (200 − 150) = 250 / 50 = 5 L/dk (cevap 5). Payda mL/L olduğu için sonuç doğrudan litre cinsindendir. 50 değeri arter-ven farkının yanıt sanılmasından, 1,25 ise oranın yalnız arter içeriğine bölünmesinden doğar.",
+     "l": 3,
+     "k": "Fick ilkesi (Guyton and Hall, kalp debisi ölçümü)"
+    },
+    {
+     "q": "Bir arteriyolün yarıçapı, damar düz kasının kasılmasıyla yarıya iniyor. Basınç farkı ve kan viskozitesi değişmezse bu damardan geçen kan akımı nasıl değişir?",
+     "o": [
+      "1/16’sına düşer",
+      "Yarıya düşer",
+      "1/4’üne düşer",
+      "2 katına çıkar",
+      "16 katına çıkar"
+     ],
+     "a": 0,
+     "e": "Poiseuille yasasına göre direnç yarıçapın dördüncü kuvvetiyle ters orantılıdır: yarıçap yarıya inince direnç 2⁴ = 16 kat artar ve aynı basınç farkında akım 1/16’sına düşer (cevap 1/16). Bu güçlü ilişki, arteriyollerin küçük çap değişiklikleriyle organ kan akımını nasıl ayarlayabildiğini açıklar. Yarıya ya da dörtte bire düşme doğrusal ya da kare ilişki varsayımından doğan hatalardır.",
+     "l": 2,
+     "k": "Poiseuille yasası, damar direnci (Guyton and Hall)"
+    },
+    {
+     "q": "Kalbin iletim sistemiyle ilgili hangisi yanlıştır?",
+     "o": [
+      "Vagus siniri uyarımı sinoatriyal düğümün ateşleme hızını azaltır",
+      "EKG’deki P dalgası kulakçıkların depolarizasyonunu gösterir",
+      "Purkinje lifleri uyarıyı karıncık kasına hızla yayar",
+      "Atriyoventriküler düğüm, uyarının en hızlı iletildiği bölgedir ve karıncıkların kulakçıklarla aynı anda kasılmasını sağlar",
+      "Sinoatriyal düğüm, kendiliğinden en yüksek frekansta uyarı oluşturduğu için kalp pili görevi yapar"
+     ],
+     "a": 3,
+     "e": "Atriyoventriküler düğüm, iletimin en yavaş olduğu bölgedir; yaklaşık 0,1 saniyelik gecikme kulakçıkların karıncıklardan önce kasılıp karıncıkları doldurmasını sağlar. Bu yüzden ifade yanlıştır. SA düğüm en hızlı kendiliğinden uyarı oluşturduğu için pacemaker’dır; Purkinje lifleri en hızlı iletim yapar; P dalgası kulakçık depolarizasyonudur ve vagus ACh ile SA düğümü yavaşlatır.",
+     "l": 1,
+     "k": "Kalbin iletim sistemi (Guyton and Hall)"
+    },
+    {
+     "q": "Kalp döngüsünün izovolümetrik kasılma evresi için hangisi doğrudur?",
+     "o": [
+      "Karıncık hacmi hızla azalır",
+      "Atriyoventriküler kapaklar açıktır ve karıncıklar dolar",
+      "Atriyoventriküler kapaklar kapanmış, aort ve pulmoner kapaklar henüz açılmamıştır; karıncık basıncı hızla artar",
+      "Tüm kapaklar açıktır ve kan hızla aorta akar",
+      "EKG’de P dalgasıyla eş zamanlıdır"
+     ],
+     "a": 2,
+     "e": "Karıncık kasılmaya başladığında basınç kulakçık basıncını aşar ve AV kapaklar kapanır (birinci kalp sesi); ancak basınç henüz aort ve pulmoner arter basıncını aşmadığı için semilunar kapaklar kapalıdır. Hacim değişmeden basınç hızla yükselir. Kapaklar açılınca atım evresi başlar ve hacim azalır. Bu evre QRS kompleksinden hemen sonra gelir; P dalgası kulakçık depolarizasyonudur.",
+     "l": 2,
+     "k": "Kalp döngüsü (Wiggers diyagramı; Guyton and Hall)"
+    },
+    {
+     "q": "Bir kılcalın arter ucunda kılcal hidrostatik basınç 35 mmHg, ven ucunda 15 mmHg’dir. Plazma onkotik basıncı 25 mmHg, doku sıvısı onkotik basıncı 3 mmHg ve doku sıvısı hidrostatik basıncı 0 mmHg kabul ediliyor.\nBu verilere göre hangisi doğrudur?",
+     "o": [
+      "Ven ucunda net 7 mmHg süzülme olur",
+      "Arter ucunda net 13 mmHg ile süzülme, ven ucunda net 7 mmHg ile geri emilim olur",
+      "Her iki uçta da net 13 mmHg süzülme olur",
+      "Arter ucunda net 10 mmHg ile geri emilim olur",
+      "Arter ucunda net 35 mmHg, ven ucunda net 15 mmHg süzülme olur"
+     ],
+     "a": 1,
+     "e": "Net basınç = (kılcal hidrostatik − doku hidrostatik) − (plazma onkotik − doku onkotik). Arter ucu: 35 − 22 = +13 mmHg, sıvı dışarı süzülür (cevap 13). Ven ucu: 15 − 22 = −7 mmHg, sıvı geri emilir. Süzülen sıvının geri emilmeyen kısmı lenfle dolaşıma döner. Onkotik basıncın ihmal edilmesi 35 ve 15 gibi yanlış değerlere, işaret hatası ise yönlerin ters yorumlanmasına yol açar.",
+     "l": 3,
+     "k": "Starling kuvvetleri ve kılcal alışveriş (Guyton and Hall)"
+    },
+    {
+     "q": "Karaciğer yetmezliği olan bir hastada bacaklarda ve karın boşluğunda ödem gelişiyor.\nBu ödemin en olası mekanizması hangisidir?",
+     "o": [
+      "Kılcal hidrostatik basıncın aniden sıfıra düşmesi",
+      "Albumin sentezinin azalmasıyla plazma onkotik basıncının düşmesi",
+      "Lenf damarlarının sayısının artması",
+      "Plazma onkotik basıncının yükselmesi",
+      "Kalp debisinin artması"
+     ],
+     "a": 1,
+     "e": "Karaciğer plazma albüminini sentezler; albumin plazma onkotik basıncının başlıca belirleyicisidir. Yetmezlikte albumin azalınca sıvıyı damar içinde tutan kuvvet zayıflar, kılcallardan süzülme geri emilimi aşar ve ödem oluşur; kapı hipertansiyonu karın boşluğunda sıvı (asit) birikimine katkı verir. Onkotik basıncın yükselmesi ya da lenf akışının artması ödemi azaltır; hidrostatik basıncın düşmesi de süzülmeyi azaltır.",
+     "l": 2,
+     "k": "Ödem mekanizmaları (Guyton and Hall)"
+    },
+    {
+     "q": "Oturur konumdan aniden ayağa kalkan bir kişide kanın bacaklarda göllenmesiyle arter basıncı düşüyor. Baroreseptör refleksinin oluşturduğu yanıt aşağıdakilerden hangisini içermez?",
+     "o": [
+      "Sempatik uyarının artması",
+      "Karotis sinüsü ve aort kavsindeki gerilme reseptörlerinden gelen impulsların azalması",
+      "Arteriyollerin büzülmesiyle çevresel direncin artması",
+      "Kalp hızının artması",
+      "Vagus sinirinin kalbe giden uyarılarının artması"
+     ],
+     "a": 4,
+     "e": "Basınç düşünce karotis sinüsü ve aort kavsi baroreseptörleri daha az gerilir ve beyin sapına daha az impuls gönderir. Yanıt olarak sempatik uyarı artar, parasempatik (vagal) uyarı azalır: kalp hızı ve kasılma gücü artar, arteriyoller ve venler büzülür. Vagal uyarının artması kalbi yavaşlatacağı için basıncı daha da düşürürdü; bu yanıt basınç yükseldiğinde görülür.",
+     "l": 2,
+     "k": "Baroreseptör refleksi (Guyton and Hall)"
+    },
+    {
+     "q": "Kanın pıhtılaşmasıyla ilgili hangisi yanlıştır?",
+     "o": [
+      "Trombositler damar hasarı bölgesinde yapışıp tıkaç oluşturur",
+      "Bazı pıhtılaşma faktörlerinin karaciğerde sentezi K vitaminine bağlıdır",
+      "Protrombinin trombine dönüşümü için Ca²⁺ gereklidir",
+      "Hemofili A, faktör VIII eksikliğine bağlı X’e bağlı kalıtsal bir hastalıktır",
+      "Trombin, fibrini çözünür fibrinojene dönüştürür"
+     ],
+     "a": 4,
+     "e": "Trombin, plazmadaki çözünür fibrinojeni çözünmez fibrin ipliklerine dönüştürür; ifade dönüşümün yönünü tersine çevirmiştir. Protrombinin trombine dönüşmesi ve pıhtılaşma basamaklarının birçoğu Ca²⁺ gerektirir; faktör II, VII, IX ve X’in karaciğerde işlevsel olarak sentezi K vitaminine bağlıdır. Trombosit tıkacı ilk hemostatik adımdır; hemofili A X’e bağlı faktör VIII eksikliğidir.",
+     "l": 1,
+     "k": "Hemostaz ve pıhtılaşma (Guyton and Hall)"
+    },
+    {
+     "q": "Rh⁻ bir kadının Rh⁺ bir erkekle evliliğinden doğan ilk çocuğu Rh⁺’tır ve doğumdan sonra anneye anti-D uygulanmamıştır. İkinci gebelikte fetus yine Rh⁺’tır.\nBu durumla ilgili hangisi doğrudur?",
+     "o": [
+      "Annede doğal olarak bulunan anti-Rh IgM antikorları ilk gebelikte fetusa zarar verir",
+      "İkinci fetusun Rh⁺ olması riski ortadan kaldırır",
+      "Anti-D uygulaması fetusa etkin bağışıklık kazandırmak için yapılır",
+      "Rh uyuşmazlığında risk yalnız fetus Rh⁻ olduğunda ortaya çıkar",
+      "Annede ilk doğumda oluşan anti-Rh IgG antikorları plasentayı geçerek ikinci fetusun eritrositlerini yıkabilir"
+     ],
+     "a": 4,
+     "e": "Rh sisteminde doğal antikor yoktur; Rh⁻ anne ilk doğumda fetal Rh⁺ eritrositlerle karşılaşınca duyarlanır ve bellek oluşur. Sonraki Rh⁺ gebelikte oluşan IgG antikorları plasentayı geçip fetal eritrositleri yıkabilir (yenidoğanın hemolitik hastalığı). Anti-D, annenin duyarlanmasını önleyen edilgin bağışıklık uygulamasıdır. IgM plasentayı geçmez; risk fetus Rh⁺ iken vardır.",
+     "l": 2,
+     "k": "Rh uyuşmazlığı (Guyton and Hall; Campbell Biology)"
+    },
+    {
+     "q": "Kan grupları ve kan nakli ile ilgili;\nI. AB Rh⁺ kişinin plazmasında anti-A ve anti-B antikorları bulunmaz.\nII. O grubu kişinin eritrositlerinde A ve B antijenleri bulunmaz.\nIII. A grubu kişiye B grubu eritrosit verilirse alıcının anti-B antikorları aglütinasyona yol açar.\nIV. Rh⁻ bir kişinin plazmasında, daha önce Rh⁺ kanla karşılaşmamış olsa bile anti-Rh antikoru bulunur.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "III ve IV",
+      "I, II ve III",
+      "I, II ve IV",
+      "II, III ve IV"
+     ],
+     "a": 2,
+     "e": "AB grubu kişi her iki antijeni taşıdığından plazmasında anti-A ve anti-B yoktur (I); O grubu eritrositler A ve B antijeni taşımaz (II). A grubu kişinin plazmasında doğal anti-B bulunduğundan B eritrositleri aglütine olur ve hemoliz gelişir (III). ABO antikorlarının aksine anti-Rh doğal olarak bulunmaz; ancak Rh⁺ kanla ya da Rh⁺ fetusla karşılaşma sonrası oluşur, bu yüzden IV yanlıştır.",
+     "l": 2,
+     "k": "ABO ve Rh sistemleri (Landsteiner; Guyton and Hall)"
+    },
+    {
+     "q": "Bir kişinin soluk hacmi 500 mL, anatomik ölü boşluğu 150 mL ve solunum sayısı 12/dk’dır. Bu kişi soluk hacmini 250 mL’ye indirip solunum sayısını 24/dk’ya çıkarırsa alveolar ventilasyonu nasıl değişir?",
+     "o": [
+      "4200 mL/dk’da sabit kalır",
+      "2400 mL/dk’dan 4200 mL/dk’ya çıkar",
+      "6000 mL/dk’dan 3600 mL/dk’ya düşer",
+      "4200 mL/dk’dan 2400 mL/dk’ya düşer",
+      "6000 mL/dk’da sabit kalır"
+     ],
+     "a": 3,
+     "e": "Alveolar ventilasyon = (soluk hacmi − ölü boşluk) × solunum sayısı. Başlangıçta (500 − 150) × 12 = 4200 mL/dk, sonra (250 − 150) × 24 = 2400 mL/dk’dır (cevap 2400). Dakika ventilasyonu her iki durumda 6000 mL/dk’da sabit kalsa da ölü boşluk her solukta sabit kaldığından sığ ve hızlı solunum gaz alışverişine katılan havayı azaltır. Sabit kaldığını söylemek ölü boşluğu ihmal etmektir.",
+     "l": 2,
+     "k": "Alveolar ventilasyon ve ölü boşluk (Guyton and Hall)"
+    },
+    {
+     "q": "Deniz seviyesinde atmosfer basıncı 760 mmHg, 37 °C’de su buharı basıncı 47 mmHg ve havadaki O₂ oranı %21’dir. Alveol CO₂ kısmi basıncı 40 mmHg ve solunum değişim oranı 0,8 ise alveol O₂ kısmi basıncı yaklaşık kaç mmHg’dir? (PAO₂ = PIO₂ − PACO₂ / R)",
+     "o": [
+      "50",
+      "100",
+      "110",
+      "150",
+      "160"
+     ],
+     "a": 1,
+     "e": "Önce solunan havanın nemlendirilmiş O₂ basıncı bulunur: PIO₂ = 0,21 × (760 − 47) ≈ 150 mmHg. Ardından alveol gaz eşitliği uygulanır: PAO₂ = 150 − 40 / 0,8 = 150 − 50 = 100 mmHg (cevap 100). 160 değeri su buharı düşülmeden kuru havadan, 150 ise CO₂ etkisinin ihmal edilmesinden, 110 ise CO₂’nin R’ye bölünmeden çıkarılmasından doğar.",
+     "l": 3,
+     "k": "Alveol gaz eşitliği (Guyton and Hall; West, Respiratory Physiology)"
+    },
+    {
+     "q": "Egzersiz yapan iskelet kasının kılcallarında oksihemoglobin ayrışma eğrisinde görülen değişiklik ve sonucu hangisinde doğru verilmiştir?",
+     "o": [
+      "pH yükseldiği için eğri sola kayar ve O₂ bırakımı azalır",
+      "2,3-BPG azaldığı için eğri sağa kayar",
+      "Eğrinin konumu değişmez; yalnız kan akımı artar",
+      "CO₂, H⁺ ve sıcaklık arttığı için eğri sağa kayar ve hemoglobin dokuya daha çok O₂ bırakır",
+      "Eğri sola kayar ve hemoglobinin O₂’ye ilgisi artar"
+     ],
+     "a": 3,
+     "e": "Etkin kasta CO₂ üretimi ve sıcaklık artar, laktik asit ve karbonik asit nedeniyle pH düşer; bu değişiklikler hemoglobinin O₂’ye ilgisini azaltarak eğriyi sağa kaydırır (Bohr etkisi). Aynı PO₂’de hemoglobin dokuya daha fazla O₂ bırakır. pH’ın yükselmesi ve 2,3-BPG’nin azalması eğriyi sola kaydırır; kan akımının artması da katkı verir ama eğri kaymasını açıklamaz.",
+     "l": 1,
+     "k": "Bohr etkisi (Guyton and Hall)"
+    },
+    {
+     "q": "Karbondioksitin kanda taşınmasıyla ilgili hangisi yanlıştır?",
+     "o": [
+      "CO₂’nin büyük kısmı plazmada fiziksel olarak çözünmüş hâlde taşınır",
+      "Eritrositlerdeki karbonik anhidraz CO₂ ve suyun karbonik aside dönüşümünü hızlandırır",
+      "Oluşan HCO₃⁻ eritrositten plazmaya geçerken yerine Cl⁻ girer",
+      "Deoksihemoglobin, oksihemoglobine göre daha fazla H⁺ ve CO₂ bağlayabilir",
+      "CO₂’nin bir kısmı hemoglobinin amino gruplarına bağlanarak karbaminohemoglobin oluşturur"
+     ],
+     "a": 0,
+     "e": "CO₂’nin yaklaşık %70’i bikarbonat, %20–23’ü karbaminohemoglobin, yalnız %7–10’u çözünmüş hâlde taşınır; büyük kısmın çözünmüş taşındığını söylemek yanlıştır. Karbonik anhidraz tepkimeyi hızlandırır, HCO₃⁻ plazmaya çıkarken Cl⁻ girer (klorür kayması). Deoksihemoglobin daha iyi bir tampondur ve daha çok CO₂ bağlar; dokuda O₂ bırakılması CO₂ yüklenmesini kolaylaştırır (Haldane etkisi).",
+     "l": 3,
+     "k": "CO₂ taşınması, klorür kayması ve Haldane etkisi (Guyton and Hall)"
+    },
+    {
+     "q": "Hemoglobin derişimi 15 g/dL olan bir kişide 1 g hemoglobinin en fazla 1,34 mL O₂ bağladığı ve arter kanında hemoglobin O₂ doygunluğunun %97 olduğu biliniyor. Çözünmüş O₂ ihmal edilirse, arter kanının hemoglobine bağlı O₂ içeriği yaklaşık kaç mL/dL’dir?",
+     "o": [
+      "1,3",
+      "14,6",
+      "19,5",
+      "20,1",
+      "97"
+     ],
+     "a": 2,
+     "e": "Hemoglobinin O₂ bağlama kapasitesi 1,34 × 15 = 20,1 mL/dL’dir. Kan %97 doygun olduğundan içerik 20,1 × 0,97 ≈ 19,5 mL/dL olur (cevap 19,5). 20,1 kapasiteyi, yani %100 doygunluğu gösterir ve doygunluk düzeltmesinin unutulmasından doğar. Bu hesap, anemide PO₂ normal olsa bile O₂ içeriğinin neden düştüğünü açıklar: içerik hemoglobin miktarına bağlıdır.",
+     "l": 2,
+     "k": "Kanın O₂ içeriği (Guyton and Hall)"
+    },
+    {
+     "q": "Kapalı bir garajda çalışan araçtan kaynaklanan karbon monoksit zehirlenmesiyle ilgili hangisi doğrudur?",
+     "o": [
+      "Periferik kemoreseptörler güçlü uyarılarak solunum hızı her zaman belirgin artar",
+      "CO hemoglobine O₂’den çok daha yüksek ilgiyle bağlanır; arter PO₂’si normal olabilirken O₂ içeriği belirgin düşer",
+      "CO, arter kanındaki çözünmüş O₂ kısmi basıncını sıfıra indirir",
+      "CO ayrışma eğrisini sağa kaydırarak dokulara O₂ bırakımını artırır",
+      "CO yalnız plazmada çözünerek taşınır ve hemoglobine bağlanmaz"
+     ],
+     "a": 1,
+     "e": "CO hemoglobine O₂’den yaklaşık 200 kattan fazla ilgiyle bağlanarak karboksihemoglobin oluşturur; O₂ bağlayacak bölgeler azalır ve kalan hemoglobinin eğrisi sola kayar, dokuya O₂ bırakımı güçleşir. Çözünmüş O₂ ve dolayısıyla arter PO₂’si normal kalabildiğinden PO₂’ye duyarlı periferik kemoreseptörler belirgin uyarılmaz. Bu nedenle tehlike sinsi biçimde gelişir; tedavide yüksek O₂ verilir.",
+     "l": 3,
+     "k": "Karbon monoksit zehirlenmesi (Guyton and Hall)"
+    },
+    {
+     "q": "Solunum mekaniğiyle ilgili;\nI. İnspirasyonda diyafram kasılarak aşağı iner ve göğüs boşluğu hacmi artar.\nII. Göğüs hacmi artınca Boyle yasasına göre alveol basıncı atmosfer basıncının altına düşer.\nIII. Sürfaktan alveollerin yüzey gerilimini artırarak açık kalmalarını sağlar.\nIV. Dinlenimde ekspirasyon büyük ölçüde edilgin bir süreçtir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve III",
+      "II ve IV",
+      "I, II ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "İnspirasyonda diyafram ve dış interkostal kaslar kasılır, göğüs hacmi artar (I); sabit sıcaklıkta hacim artınca basınç düşer ve hava içeri akar (II). Dinlenimde ekspirasyon kasların gevşemesi ve akciğerin esnek geri çekilmesiyle edilgin gerçekleşir (IV). Sürfaktan, tip II alveol hücrelerince salgılanır ve yüzey gerilimini azaltarak alveollerin sönmesini önler; artırdığını söyleyen III yanlıştır.",
+     "l": 1,
+     "k": "Solunum mekaniği ve sürfaktan (Guyton and Hall)"
+    },
+    {
+     "q": "Normal bir kişide solunumu en güçlü biçimde uyaran kimyasal değişiklik ve onu algılayan başlıca yapı hangisinde doğru eşleştirilmiştir?",
+     "o": [
+      "Kan pH’ının yükselmesi — aort kavsi baroreseptörleri",
+      "Kan glukoz düzeyinin düşmesi — hipotalamus",
+      "Arter kanında N₂ artışı — karotis cisimcikleri",
+      "Arter kanında O₂’nin hafifçe azalması — soğandaki merkezî kemoreseptörler",
+      "Arter kanında CO₂ artışı — beyin omurilik sıvısındaki H⁺ değişimini algılayan merkezî kemoreseptörler"
+     ],
+     "a": 4,
+     "e": "Normal koşullarda solunumun dakika dakika denetimi arter CO₂’sine dayanır: CO₂ kan-beyin bariyerini geçer, beyin omurilik sıvısında H⁺ oluşturur ve soğandaki merkezî kemoreseptörleri uyarır. O₂ ancak belirgin düştüğünde (yaklaşık 60 mmHg altı) karotis ve aort cisimciklerindeki periferik kemoreseptörlerle güçlü uyaran olur. Baroreseptörler basıncı algılar; glukoz ve N₂ solunumu doğrudan denetlemez.",
+     "l": 2,
+     "k": "Solunumun kimyasal denetimi (Guyton and Hall)"
+    },
+    {
+     "q": "Bir kişide idrardaki inülin derişimi 25 mg/mL, idrar akış hızı 1,5 mL/dk ve plazma inülin derişimi 0,3 mg/mL bulunuyor. Böbrek plazma akımı 625 mL/dk ise bu kişinin GFR’si ve süzme fraksiyonu sırasıyla hangisidir?",
+     "o": [
+      "125 mL/dk ve 0,2",
+      "125 mL/dk ve 5",
+      "37,5 mL/dk ve 0,06",
+      "250 mL/dk ve 0,4",
+      "12,5 mL/dk ve 0,02"
+     ],
+     "a": 0,
+     "e": "İnülin süzülür, ancak geri emilmez ve salgılanmaz; bu nedenle klirensi GFR’ye eşittir: C = U × V / P = 25 × 1,5 / 0,3 = 125 mL/dk. Süzme fraksiyonu GFR’nin böbrek plazma akımına oranıdır: 125 / 625 = 0,2 (cevap 0,2). 5 değeri oranın ters çevrilmesinden, 37,5 ise plazma derişimine bölmeyi unutmaktan doğar. Plazmanın yaklaşık beşte biri glomerülde süzülür.",
+     "l": 2,
+     "k": "İnülin klirensi ve süzme fraksiyonu (Guyton and Hall, böbrek)"
+    },
+    {
+     "q": "Glomerül kılcal hidrostatik basıncı 55 mmHg, Bowman kapsülü hidrostatik basıncı 15 mmHg ve glomerül kılcal onkotik basıncı 30 mmHg olarak veriliyor. Bowman kapsülündeki onkotik basınç ihmal edilirse net süzülme basıncı kaç mmHg’dir?",
+     "o": [
+      "10",
+      "25",
+      "40",
+      "70",
+      "100"
+     ],
+     "a": 0,
+     "e": "Süzülmeyi glomerül hidrostatik basıncı sağlar; Bowman kapsülü hidrostatik basıncı ve plazma proteinlerinin onkotik basıncı karşı koyar: 55 − 15 − 30 = 10 mmHg (cevap 10). 40 değeri yalnız hidrostatik basınç farkının alınmasından, 25 ise onkotik basıncın hidrostatik basınca eklenmeden yalnız 55’ten çıkarılmasından doğar. Afferent arteriyol daralırsa glomerül basıncı ve GFR düşer.",
+     "l": 1,
+     "k": "Glomerül süzülmesi ve Starling kuvvetleri (Guyton and Hall)"
+    },
+    {
+     "q": "Bir kişide GFR 125 mL/dk, glukozun böbrekte en büyük geri emilim kapasitesi (Tm) 375 mg/dk’dır. Plazma glukoz derişimi 4 mg/mL’ye yükselirse idrarla atılan glukoz miktarı yaklaşık kaç mg/dk olur? (Tüm nefronların aynı anda doyduğu varsayılacaktır.)",
+     "o": [
+      "0",
+      "125",
+      "375",
+      "500",
+      "875"
+     ],
+     "a": 1,
+     "e": "Süzülen glukoz yükü = GFR × plazma derişimi = 125 × 4 = 500 mg/dk. Geri emilim en fazla 375 mg/dk olabildiğinden atılan miktar 500 − 375 = 125 mg/dk’dır (cevap 125). 500 süzülen yükü, 375 geri emilen miktarı gösterir. Normal plazma glukozunda (yaklaşık 1 mg/mL) süzülen yük 125 mg/dk olup Tm’nin altında kaldığından idrarda glukoz bulunmaz; diyabette glukozüri bu yüzden ortaya çıkar.",
+     "l": 3,
+     "k": "Glukozun taşıma maksimumu ve glukozüri (Guyton and Hall)"
+    },
+    {
+     "q": "Henle kulpunun karşı akım çoğaltıcı düzeneğiyle ilgili hangisi doğrudur?",
+     "o": [
+      "Çıkan kol suyu geri emerek sıvıyı yoğunlaştırır",
+      "Düzenek böbrek kabuğunda en yüksek, iç bölgede en düşük ozmolariteyi oluşturur",
+      "Karşı akım düzeneği ADH olmadan da idrarın her zaman yoğun olmasını sağlar",
+      "İnen kol tuzu aktif olarak geri emer ve suya geçirgen değildir",
+      "Çıkan kalın kol Na⁺, K⁺ ve Cl⁻’yi aktif olarak geri emer ama suya geçirgen değildir; böylece böbrek iç bölgesinde yüksek ozmolarite oluşur"
+     ],
+     "a": 4,
+     "e": "Çıkan kalın kol Na⁺-K⁺-2Cl⁻ taşıyıcısıyla tuzu aktif olarak geri emer ancak suya geçirgen değildir; inen kol suya geçirgendir ve suyu yoğun ara dokuya kaptırır. Bu karşı akım düzeni böbrek iç bölgesinde (medulla) kabuktan çok daha yüksek ozmolarite oluşturur. İdrarın yoğunlaşması için ADH’nin toplama kanalını suya geçirgen kılması gerekir; ADH yoksa idrar seyreltik kalır.",
+     "l": 3,
+     "k": "Karşı akım çoğaltıcı düzenek (Guyton and Hall)"
+    },
+    {
+     "q": "Kan hacmi ve basıncı düşen bir kişide renin-anjiyotensin-aldosteron sisteminin etkinleşmesiyle ilgili hangisi yanlıştır?",
+     "o": [
+      "Anjiyotensin II arteriyolleri büzer ve aldosteron salgısını uyarır",
+      "Anjiyotensin dönüştürücü enzim anjiyotensin I’i anjiyotensin II’ye çevirir",
+      "Renin, jukstaglomerüler hücrelerden salgılanır",
+      "Aldosteron, toplama kanalında Na⁺ atılımını artırıp K⁺ geri emilimini artırır",
+      "Anjiyotensin II susama duygusunu ve ADH salgısını artırır"
+     ],
+     "a": 3,
+     "e": "Aldosteron distal tübül ve toplama kanalında Na⁺ geri emilimini ve K⁺ salgılanmasını artırır; su da Na⁺’yı izleyerek kan hacmi yükselir. İfade Na⁺ ve K⁺ yönlerini tersine çevirmiştir. Renin jukstaglomerüler hücrelerden salgılanır, anjiyotensinojeni anjiyotensin I’e çevirir; ACE (çoğunlukla akciğer endotelinde) anjiyotensin II oluşturur; anjiyotensin II damar büzer, aldosteron, ADH ve susamayı uyarır.",
+     "l": 3,
+     "k": "Renin-anjiyotensin-aldosteron sistemi (Guyton and Hall)"
+    },
+    {
+     "q": "Bir nefronda süzüntünün izlediği yol hangisinde doğru sıralanmıştır?",
+     "o": [
+      "Glomerül → Bowman kapsülü → proksimal tübül → Henle kulpu → distal tübül → toplama kanalı",
+      "Glomerül → proksimal tübül → Bowman kapsülü → distal tübül → Henle kulpu",
+      "Toplama kanalı → distal tübül → Henle kulpu → proksimal tübül → Bowman kapsülü",
+      "Bowman kapsülü → glomerül → Henle kulpu → proksimal tübül → toplama kanalı",
+      "Glomerül → Bowman kapsülü → distal tübül → Henle kulpu → proksimal tübül"
+     ],
+     "a": 0,
+     "e": "Kan glomerül kılcallarında süzülür, süzüntü Bowman kapsülüne geçer; ardından besinlerin ve tuzların büyük kısmının geri emildiği proksimal tübül, ozmotik gradiyenti oluşturan Henle kulpu, ince ayarın yapıldığı distal tübül ve ADH ile su geri emiliminin düzenlendiği toplama kanalı gelir. Proksimal ve distal tübülün yerlerini değiştiren sıralamalar sık yapılan hatadır.",
+     "l": 1,
+     "k": "Nefron yapısı (Campbell Biology)"
+    },
+    {
+     "q": "Dinlenimde sarkomer uzunluğu 2,4 µm ve A bandı uzunluğu 1,6 µm olan bir iskelet kası lifi, sarkomer uzunluğu 2,0 µm olana kadar kasılıyor.\nKasılma sonrasında I bandının uzunluğu kaç µm olur?",
+     "o": [
+      "0",
+      "0,2",
+      "0,4",
+      "0,8",
+      "1,6"
+     ],
+     "a": 2,
+     "e": "Kasılmada kalın filamentlerin uzunluğuna karşılık gelen A bandı değişmez (1,6 µm). Sarkomer = A bandı + iki yarım I bandının toplamı olduğundan I bandı = sarkomer − A bandıdır: dinlenimde 2,4 − 1,6 = 0,8 µm, kasılmadan sonra 2,0 − 1,6 = 0,4 µm (cevap 0,4). 0,8 dinlenim değeridir; 1,6 A bandının da kısaldığı yanılgısıyla ilgilidir. I bandı ve H bölgesi kısalır, filament boyları değişmez.",
+     "l": 3,
+     "k": "Kayan filamentler modeli (Huxley ve Hanson; Guyton and Hall)"
+    },
+    {
+     "q": "İskelet kasının kasılma ve gevşemesiyle ilgili hangisi doğrudur?",
+     "o": [
+      "Ca²⁺ doğrudan miyozine bağlanarak başları etkinleştirir",
+      "ATP miyozin başının aktine bağlanması için gereklidir; ayrılma için gerekli değildir",
+      "Gevşeme, Ca²⁺’un sitoplazmada birikmesiyle gerçekleşir",
+      "Sarkoplazmik retikulumdan salınan Ca²⁺ troponine bağlanır, tropomiyozin aktin üzerindeki bağlanma bölgelerini açığa çıkarır",
+      "Ölümden sonra ATP fazlalığı nedeniyle kaslar katılaşır"
+     ],
+     "a": 3,
+     "e": "Sinir uyarısıyla T tübüllerden gelen depolarizasyon sarkoplazmik retikulumdan Ca²⁺ salınımını tetikler; Ca²⁺ troponin C’ye bağlanır, troponin-tropomiyozin kompleksi kayar ve miyozin başları aktine bağlanır. ATP’nin bağlanması başın aktinden ayrılmasını sağlar; ölümde ATP tükenince köprüler ayrılamaz (rigor mortis). Gevşeme Ca²⁺’un SERCA pompalarıyla geri alınmasıyla olur.",
+     "l": 1,
+     "k": "Uyarılma-kasılma eşleşmesi (Guyton and Hall)"
+    },
+    {
+     "q": "Maraton koşucularının bacak kaslarında oranı yüksek olan yavaş kasılan (tip I) kas lifleri için hangisi doğrudur?",
+     "o": [
+      "Kısa süreli, çok güçlü kasılmalara özelleşmiştir",
+      "Kılcal damar ağı zayıftır",
+      "Miyoglobin içermediği için beyaz renklidir",
+      "Mitokondri ve miyoglobin bakımından zengindir, oksidatif metabolizma ağırlıklıdır ve yorgunluğa dirençlidir",
+      "Glikolitik enzimlerce zengin, mitokondrisi az ve çabuk yorulan liflerdir"
+     ],
+     "a": 3,
+     "e": "Tip I lifler çok sayıda mitokondri, bol miyoglobin (kırmızı renk) ve yoğun kılcal ağa sahiptir; ATP’yi çoğunlukla oksidatif fosforilasyonla ürettikleri için yorgunluğa dirençlidir ve dayanıklılık sporlarına uygundur. Glikolitik, mitokondrisi az, beyaz ve çabuk yorulan lifler tip IIx (hızlı glikolitik) liflerdir; kısa ve güçlü kasılmalar (sprint, halter) bu liflerle yapılır.",
+     "l": 2,
+     "k": "Kas lifi tipleri (Guyton and Hall)"
+    },
+    {
+     "q": "Kemik dokusu hücreleri ile ilgili hangisi yanlıştır?",
+     "o": [
+      "Osteoklastlar kemik matriksini sentezleyip kalsifiye eden hücrelerdir",
+      "Osteoblastlar kolajen ve kemik matriksi salgılar",
+      "Osteoklastlar asit ve enzim salgılayarak kemik yıkımı yapar",
+      "Osteositler matriks içindeki lakünlerde bulunan olgun kemik hücreleridir",
+      "Parathormon dolaylı olarak osteoklast etkinliğini artırır"
+     ],
+     "a": 0,
+     "e": "Osteoklastlar monosit-makrofaj kökenli çok çekirdekli hücrelerdir ve asit ile proteazlar salgılayarak kemiği yıkar; matriks sentezi ve kalsifikasyon osteoblastların işidir. Matriks içinde kalan osteoblastlar osteositlere dönüşür ve kanalcıklarla birbirine bağlanır. PTH osteoblastlar üzerinden RANKL ifadesini artırarak osteoklast etkinliğini dolaylı yoldan uyarır.",
+     "l": 1,
+     "k": "Kemik hücreleri ve kemik yeniden yapılanması (Guyton and Hall)"
+    },
+    {
+     "q": "Bir kas üzerinde yapılan deneyde art arda gelen uyarıların frekansı artırıldığında kasılmaların birbiri üzerine binerek kuvvetin arttığı, belirli bir frekansın üzerinde ise kasın gevşemeden sürekli ve en yüksek kuvvetle kasılı kaldığı gözleniyor.\nBu son duruma ne ad verilir ve temel nedeni nedir?",
+     "o": [
+      "Tetanoz; sitoplazmadaki Ca²⁺ düzeyinin uyarılar arasında düşmeye fırsat bulamaması",
+      "Tek seğirme; tek bir aksiyon potansiyeli",
+      "Kramp; motor nöronun ölmesi",
+      "Rigor; ATP fazlalığı",
+      "Kas yorgunluğu; ATP’nin tükenmesi"
+     ],
+     "a": 0,
+     "e": "Uyarı frekansı yüksek olduğunda kas bir sonraki uyarıdan önce gevşeyemez; seğirmeler toplanır (zamansal toplama) ve yeterince yüksek frekansta düzgün, sürekli en yüksek kasılmaya, yani tetanoza ulaşılır. Temel nedeni Ca²⁺’un sarkoplazmik retikuluma geri alınmasına fırsat kalmadan sitoplazmada yüksek düzeyde kalmasıdır. Yorgunluk ve rigor farklı kavramlardır; tetanoz hastalığı ise bir bakteri toksiniyle ilgilidir.",
+     "l": 3,
+     "k": "Kasılmaların toplanması ve tetanoz (Guyton and Hall)"
+    },
+    {
+     "q": "Erkek üreme sisteminin hormonal denetimiyle ilgili hangisi doğrudur?",
+     "o": [
+      "İnhibin LH salgısını seçici olarak artırır",
+      "LH Leydig hücrelerinden testosteron salgısını, FSH Sertoli hücrelerinden spermatogenezi destekleyici işlevleri uyarır",
+      "Sertoli hücreleri testosteron, Leydig hücreleri inhibin salgılar",
+      "FSH Leydig hücrelerinden testosteron salgısını uyarır",
+      "Testosteron hipotalamustan GnRH salgısını artırır (pozitif geri bildirim)"
+     ],
+     "a": 1,
+     "e": "Hipotalamik GnRH, ön hipofizden LH ve FSH salgısını uyarır. LH ara dokudaki Leydig hücrelerinde testosteron üretimini, FSH Sertoli hücrelerinin spermatogenezi destekleme işlevlerini ve androjen bağlayıcı protein yapımını uyarır. Sertoli hücreleri inhibin salgılar ve inhibin seçici olarak FSH’yi baskılar. Testosteron GnRH ve LH’yi negatif geri bildirimle baskılar; diğer seçenekler hücre ve hormon eşleşmelerini karıştırır.",
+     "l": 1,
+     "k": "Erkek üreme endokrinolojisi (Guyton and Hall)"
+    },
+    {
+     "q": "Menstrüel döngüsü düzenli olarak 32 gün süren bir kadında luteal evrenin 14 gün sürdüğü kabul edilirse, ovulasyonun döngünün yaklaşık kaçıncı gününde gerçekleşmesi beklenir?",
+     "o": [
+      "14",
+      "16",
+      "18",
+      "20",
+      "28"
+     ],
+     "a": 2,
+     "e": "Döngü uzunluğundaki değişkenlik çoğunlukla foliküler evreden kaynaklanır; korpus luteumun ömrüne bağlı luteal evre yaklaşık 14 gün sabittir. Bu nedenle ovulasyon günü ≈ döngü uzunluğu − 14 = 32 − 14 = 18. gün olur (cevap 18). 14. gün yalnız 28 günlük döngüye özgü değerdir; döngü uzunluğundan bağımsız olarak her kadında 14. günü kabul etmek sık yapılan bir hatadır.",
+     "l": 2,
+     "k": "Menstrüel döngünün evreleri (Guyton and Hall)"
+    },
+    {
+     "q": "Menstrüel döngüde ovulasyonu tetikleyen hormonal olay en iyi hangisiyle açıklanır?",
+     "o": [
+      "Gelişen folikülün salgıladığı östrojenin yüksek ve sürekli düzeyinin hipofizde pozitif geri bildirimle LH dalgalanmasına yol açması",
+      "hCG’nin korpus luteumu uyarması",
+      "Progesteronun en yüksek düzeye çıkarak FSH’yi baskılaması",
+      "Östrojenin negatif geri bildirimle LH’yi tamamen baskılaması",
+      "Oksitosinin yumurtalık duvarını kasması"
+     ],
+     "a": 0,
+     "e": "Foliküler evrenin sonunda baskın folikülün salgıladığı östrojen yüksek düzeye ulaşır ve belirli bir süre yüksek kalınca, düşük düzeylerdeki negatif etkisinin tersine, hipotalamus ve hipofizde pozitif geri bildirim yaratır; ani LH dalgalanması yaklaşık bir gün içinde ovulasyonu tetikler. Progesteron luteal evrede yükselir; hCG gebelikte korpus luteumu korur; oksitosin ovulasyonda belirleyici değildir.",
+     "l": 3,
+     "k": "Ovulasyonun hormonal denetimi (Guyton and Hall)"
+    },
+    {
+     "q": "Bir laboratuvar çalışmasında 120 birincil spermatosit ve 120 birincil oosit mayozu normal biçimde tamamlıyor. Oluşan toplam sperm ve yumurta (ovum) sayıları hangisinde doğru verilmiştir?",
+     "o": [
+      "480 sperm ve 120 yumurta",
+      "240 sperm ve 240 yumurta",
+      "480 sperm ve 480 yumurta",
+      "120 sperm ve 120 yumurta",
+      "240 sperm ve 120 yumurta"
+     ],
+     "a": 0,
+     "e": "Her birincil spermatosit mayozla dört spermatit oluşturur ve her biri spermiyogenezle sperme dönüşür: 120 × 4 = 480 sperm. Oogenezde sitoplazma eşit bölünmediğinden her birincil oositten tek bir yumurta ve kutup cisimcikleri oluşur: 120 yumurta (cevap 480 sperm ve 120 yumurta). 480 yumurta kutup cisimciklerini yumurta saymaktan, 240 ise yalnız birinci mayoz bölünmesinin hesaplanmasından doğar.",
+     "l": 2,
+     "k": "Gametogenez (Campbell Biology)"
+    },
+    {
+     "q": "Embriyonik germ tabakaları ve türevleri eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Ektoderm — göz lensi ve diş minesi",
+      "Ektoderm — beyin, omurilik ve epidermis",
+      "Mezoderm — kalp, kan damarları ve böbrekler",
+      "Endoderm — karaciğer, pankreas ve akciğer epiteli",
+      "Endoderm — iskelet kası ve kemik"
+     ],
+     "a": 4,
+     "e": "İskelet kası, kemik, kıkırdak, kalp ve damarlar, kan, böbrek ve eşey bezleri mezoderm kökenlidir; endoderm sindirim ve solunum kanallarının epitelini, karaciğer, pankreas, tiroit gibi bu kanallardan gelişen organları oluşturur. Ektoderm sinir sistemini (nöral tüp), epidermisi, göz lensini ve diş minesini verir. Bu nedenle iskelet kasını endoderme bağlayan eşleştirme yanlıştır.",
+     "l": 1,
+     "k": "Gastrulasyon ve germ tabakaları (Campbell Biology, hayvan gelişimi)"
+    },
+    {
+     "q": "Gebelik testlerinin dayandığı hormonla ilgili hangisi doğrudur?",
+     "o": [
+      "hCG ön hipofizden salgılanır ve ovulasyonu tetikler",
+      "hCG, gebeliğin son aylarında en yüksek düzeye ulaşır ve süt salgısını başlatır",
+      "hCG, gelişen embriyonun trofoblast hücrelerinden salgılanır ve korpus luteumun ilk aylarda progesteron salgılamaya devam etmesini sağlar",
+      "hCG, oksitosin gibi doğumda rahim kasılmalarını başlatır",
+      "hCG yalnız erkeklerde Leydig hücrelerinden salgılanır"
+     ],
+     "a": 2,
+     "e": "İmplantasyondan sonra trofoblast (daha sonra koryon) hücreleri hCG salgılar; hCG LH benzeri etkiyle korpus luteumu korur, böylece progesteron ve östrojen salgısı sürer ve endometriyum dökülmez. hCG idrarda ölçülebildiği için gebelik testlerinin temelidir; düzeyi ilk üç ayın sonuna doğru zirve yapar, sonra plasenta hormon üretimini üstlenir. Ovulasyonu LH, süt salgısını prolaktin başlatır.",
+     "l": 1,
+     "k": "Gebeliğin hormonal desteği (Guyton and Hall)"
+    },
+    {
+     "q": "Antikor sınıfları ve özellikleri eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "IgE — plasentayı geçerek yenidoğanı koruyan başlıca antikordur",
+      "IgG — ikincil yanıtta en bol üretilen antikordur",
+      "IgM — birincil yanıtta ilk üretilen, beşli (pentamer) yapıdaki antikordur",
+      "IgD — olgun naif B hücrelerinin yüzeyinde reseptör olarak bulunur",
+      "IgA — gözyaşı, tükürük ve anne sütü gibi salgılarda bulunur"
+     ],
+     "a": 0,
+     "e": "Plasentayı geçerek fetusa ve yenidoğana edilgin bağışıklık kazandıran antikor IgG’dir. IgE mast hücreleri ve bazofillere bağlanır; alerjik tepkilerde ve parazitlere karşı yanıtta rol oynar. IgM birincil yanıtın ilk antikoru ve beşli yapılıdır; IgA salgılarda ve sütte bulunur; IgG ikincil yanıtta baskındır; IgD naif B hücre yüzeyinde bulunur. Bu eşleştirmeler doğrudur.",
+     "l": 1,
+     "k": "İmmünoglobulin sınıfları (Abbas, Cellular and Molecular Immunology)"
+    },
+    {
+     "q": "Virüsle enfekte olmuş bir vücut hücresinin sitotoksik T hücresince tanınıp öldürülmesiyle ilgili hangisi doğrudur?",
+     "o": [
+      "Sitotoksik T hücreleri antijeni sunum olmaksızın doğrudan çözünmüş hâlde tanır",
+      "Sitotoksik T hücreleri serbest virüsleri antikor salgılayarak nötralleştirir",
+      "Enfekte hücre viral antijeni MHC II ile sunar ve CD4⁺ hücre onu doğrudan öldürür",
+      "Yalnız antijen sunan hücreler MHC I taşıdığından sıradan vücut hücreleri tanınamaz",
+      "Enfekte hücre, viral peptitleri MHC I molekülleriyle yüzeyinde sunar; CD8⁺ T hücresi bunu tanıyıp perforin ve granzimlerle hücreyi öldürür"
+     ],
+     "a": 4,
+     "e": "Çekirdekli tüm hücreler MHC I taşır ve hücre içinde üretilen (ör. viral) proteinlerin peptitlerini bu moleküllerle sunar. CD8⁺ sitotoksik T hücresi MHC I-peptit kompleksini T hücre reseptörüyle tanır, perforin ve granzim salgılayarak apoptozu başlatır. MHC II antijen sunan hücrelerde bulunur ve CD4⁺ yardımcı T hücrelerine sunar; antikor salgılayan hücreler plazma hücreleridir; T hücreleri çözünmüş antijeni tanımaz.",
+     "l": 3,
+     "k": "MHC sınıfları ve T hücre yanıtı (Abbas; Campbell Biology)"
+    },
+    {
+     "q": "Aşağıdaki durumların hangisinde kazanılan bağışıklık \"yapay edilgin\" türdendir?",
+     "o": [
+      "Yılan sokmasından sonra hazır antikor içeren antiserum uygulanması",
+      "Kızamık aşısı yapılması",
+      "Su çiçeği hastalığının geçirilmesi",
+      "Bebeğin anne sütüyle IgA alması",
+      "Fetusun plasentadan IgG alması"
+     ],
+     "a": 0,
+     "e": "Antiserum başka bir canlıda üretilmiş hazır antikorlar içerir; etkisi hızlı başlar ama bellek hücresi oluşmadığı için kısa sürelidir, bu da yapay edilgin bağışıklıktır. Aşı bağışıklık sistemini uyararak bellek oluşturur (yapay etkin); hastalığı geçirmek doğal etkin bağışıklıktır. Anne sütüyle IgA ve plasentadan IgG alınması doğal edilgin bağışıklık örnekleridir.",
+     "l": 1,
+     "k": "Etkin ve edilgin bağışıklık (Campbell Biology)"
+    },
+    {
+     "q": "Bir kişiye aynı antijen 4 hafta arayla iki kez veriliyor ve kandaki antikor düzeyi izleniyor.\nİkinci karşılaşmadaki yanıtın birinciden farkı aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Bellek hücreleri bulunmadığı için ikincil yanıt oluşmaz",
+      "Antikor düzeyi birincil yanıttan daha düşüktür",
+      "Daha geç başlar ve IgM ağırlıklıdır",
+      "Daha kısa gecikmeyle başlar, daha yüksek düzeye ulaşır, daha uzun sürer ve IgG ağırlıklıdır",
+      "İkincil yanıtta antikorların antijene ilgisi azalır"
+     ],
+     "a": 3,
+     "e": "Birincil yanıtta oluşan bellek B ve T hücreleri ikinci karşılaşmada hızla çoğalır; ikincil yanıt kısa gecikmeyle başlar, çok daha yüksek antikor düzeyine ulaşır ve uzun sürer. Sınıf değişimi nedeniyle IgG baskındır ve afinite olgunlaşması sonucu antikorların antijene ilgisi artar. Aşılarda rapel dozlarının mantığı budur; IgM ağırlığı birincil yanıta özgüdür.",
+     "l": 2,
+     "k": "Birincil ve ikincil bağışıklık yanıtı, klonal seçilim (Burnet; Abbas)"
+    },
+    {
+     "q": "Doğal (doğuştan) bağışıklık ile kazanılmış bağışıklık karşılaştırıldığında aşağıdakilerden hangisi doğal bağışıklığa özgüdür?",
+     "o": [
+      "Gen yeniden düzenlemesiyle milyonlarca farklı reseptör üretmesi",
+      "Patojenlerin ortak molekül kalıplarını Toll benzeri reseptörlerle tanıması ve ilk karşılaşmada dakikalar-saatler içinde yanıt vermesi",
+      "Bellek hücreleri oluşturması",
+      "İkinci karşılaşmada çok daha güçlü yanıt vermesi",
+      "Antijene özgü antikorlar üretmesi"
+     ],
+     "a": 1,
+     "e": "Doğal bağışıklıkta makrofaj, nötrofil ve dendritik hücreler bakteri hücre duvarı bileşenleri, viral çift zincirli RNA gibi ortak molekül kalıplarını Toll benzeri reseptörlerle tanır; yanıt hızlıdır ama özgüllüğü sınırlıdır ve klasik anlamda bellek oluşturmaz. Bellek, V(D)J yeniden düzenlemesiyle reseptör çeşitliliği, antijene özgü antikor ve güçlü ikincil yanıt kazanılmış bağışıklığın özellikleridir.",
+     "l": 3,
+     "k": "Doğal ve kazanılmış bağışıklık (Abbas; Campbell Biology)"
+    },
+    {
+     "q": "HIV enfeksiyonunun ilerleyen evrelerinde fırsatçı enfeksiyonların artmasının temel nedeni hangisidir?",
+     "o": [
+      "Virüsün yalnız eritrositleri yıkması",
+      "Virüsün nötrofil sayısını artırması",
+      "Virüsün komplement proteinlerini çoğaltması",
+      "Virüsün B hücrelerini antikor üretimi için aşırı uyarması",
+      "Virüsün CD4⁺ yardımcı T hücrelerini enfekte edip sayılarını azaltması; hem hücresel hem hümoral yanıtın zayıflaması"
+     ],
+     "a": 4,
+     "e": "HIV, CD4 molekülü ve kemokin ko-reseptörleri aracılığıyla yardımcı T hücrelerine, makrofajlara ve dendritik hücrelere girer. Yardımcı T hücreleri B hücrelerinin antikor üretimini ve sitotoksik T hücrelerinin etkinleşmesini sitokinlerle desteklediğinden sayılarının azalması bağışıklığın iki kolunu da zayıflatır; normalde zararsız mikroorganizmalar hastalık yapar. Eritrositler, nötrofil artışı ve komplement HIV patogenezinin temelinde değildir.",
+     "l": 3,
+     "k": "HIV ve edinsel bağışıklık yetmezliği (Campbell Biology; Abbas)"
+    },
+    {
+     "q": "Öğrencilerin \"Toplardamarlar kirli kanı, atardamarlar temiz kanı taşır.\" ifadesindeki kavram yanılgısını ortaya çıkarmak için öğretmenin sorabileceği en etkili soru hangisidir?",
+     "o": [
+      "Kalbin vücuttaki yeri neresidir?",
+      "Damar çeşitlerini sayınız.",
+      "Akciğerden kalbe kan getiren damar hangisidir ve bu damardaki kanın O₂ içeriği nasıldır?",
+      "Kanın rengi neden kırmızıdır?",
+      "Kalbin kaç odacığı vardır?"
+     ],
+     "a": 2,
+     "e": "Akciğer toplardamarları adı \"toplardamar\" olduğu hâlde O₂’ce zengin kanı kalbe getirir; akciğer atardamarı ise O₂’ce fakir kanı akciğere götürür. Bu soru, damar adının kanın içeriğine değil akış yönüne (kalpten çıkan atardamar, kalbe dönen toplardamar) göre verildiğini fark ettirerek yanılgıyı doğrudan sınar. Odacık sayısı, kanın rengi, damar listesi ve kalbin yeri yanılgıyla yüzleştirmez.",
+     "l": 1,
+     "k": "Dolaşım sistemi kavram yanılgıları alanyazını"
+    },
+    {
+     "q": "Bir öğretmen, öğrencilerinin \"Solunum yalnız akciğerde olan nefes alıp vermedir.\" düşüncesini değiştirmek için aşağıdaki etkinlik dizisini planlıyor:\n1. Öğrencilere düşüncelerini yazdırma ve tartıştırma\n2. Mayalı şekerli suyun bağlı olduğu balonun şişmesini gözlemletme\n3. Gözlemin, mevcut düşünceyle açıklanıp açıklanamayacağını sorma\n4. Hücresel solunum kavramını tanıtıp yeni durumlara uygulatma\nBu dizi en çok hangi modele uygundur?",
+     "o": [
+      "Gagné’nin öğretim durumları modeli",
+      "Tam öğrenme modeli",
+      "Programlı öğretim",
+      "Sunuş yoluyla öğretim",
+      "Kavramsal değişim modeli"
+     ],
+     "a": 4,
+     "e": "Dizi, öğrencinin ön kavramını görünür kılma, onunla çelişen bir gözlem sunarak hoşnutsuzluk yaratma, yeni kavramı anlaşılır ve akla yatkın biçimde tanıtma ve verimliliğini yeni durumlarda gösterme basamaklarını izler; bu, Posner ve arkadaşlarının kavramsal değişim modelidir. Gagné dokuz öğretim olayını, tam öğrenme ön koşul-düzeltme döngüsünü, sunuş yolu ön örgütleyiciyi, programlı öğretim küçük adım ve anında dönütü öne çıkarır.",
+     "l": 2,
+     "k": "Kavramsal değişim modeli (Posner, Strike, Hewson ve Gertzog, 1982)"
+    },
+    {
+     "q": "Bir öğretmen bağışıklık konusunda öğrencilerine \"Aşı olmuş biri hiçbir zaman o hastalığa yakalanmaz; aşı ilaçtır.\" ifadesini tartıştırmak istiyor. Bu ifadedeki yanılgıyı en doğru biçimde düzelten açıklama hangisidir?",
+     "o": [
+      "Aşı yapılan kişide bağışıklık sistemi devre dışı kalır",
+      "Aşı yalnız bakterilere karşı etkilidir",
+      "Aşı, antibiyotik gibi mikroorganizmaları doğrudan öldürür",
+      "Aşı, bellek hücreleri oluşturarak bağışıklık sistemini hazırlayan bir korunma yöntemidir; tedavi edici ilaç değildir ve koruma oranı aşıya ve kişiye göre değişebilir",
+      "Aşı, vücuda hazır antikor vererek hastalığı tedavi eder"
+     ],
+     "a": 3,
+     "e": "Aşılar zayıflatılmış ya da öldürülmüş mikroorganizma, alt birim ya da mRNA gibi bileşenlerle bağışıklık sistemini uyarır ve bellek hücreleri oluşturur; bu, yapay etkin bağışıklıktır ve tedavi değil korunma amaçlıdır. Hiçbir aşı yüzde yüz koruma garantisi vermez; ancak hastalığın ağır seyrini önemli ölçüde azaltabilir. Hazır antikor verme serumdur; antibiyotik gibi doğrudan öldürme ve bağışıklığı devre dışı bırakma yanlıştır.",
+     "l": 2,
+     "k": "Bağışıklık kavram yanılgıları; etkin-edilgin bağışıklık"
+    },
+    {
+     "q": "Bir öğretmen kalbin yapısını öğretirken öğrencilerden plastik model ve gerçek bir koyun kalbi diseksiyonu üzerinden kapakçıkları, odacıkları ve damarları karşılaştırmalı olarak incelemelerini istiyor; diseksiyonda güvenlik ve etik kurallarını önceden açıklıyor.\nBu uygulamanın öğretim açısından en güçlü yanı hangisidir?",
+     "o": [
+      "Öğretmenin ders anlatımına gerek bırakmaması",
+      "Yalnız görsel öğrenme stiline sahip öğrencilere hitap etmesi",
+      "Ölçme ve değerlendirmeyi gereksiz kılması",
+      "Soyut bilgiyi somut ve çok duyulu deneyimle desteklemesi; model ile gerçek yapı arasındaki farkları görünür kılması",
+      "Konunun ezberlenmesini hızlandırması"
+     ],
+     "a": 3,
+     "e": "Gerçek organ ve model birlikte kullanıldığında öğrenciler yapıları dokunarak ve görerek inceler; modelin sadeleştirdiği ya da abarttığı yönler (kas kalınlığı farkı, kapakçıkların ince yapısı) gerçek örnekle karşılaştırılarak fark edilir. Bu, kalıcı ve anlamlı öğrenmeyi destekler. Uygulama öğretmen rehberliğini ve değerlendirmeyi ortadan kaldırmaz; tek bir öğrenme stiline indirgemek de bu etkinliğin çok duyulu doğasıyla çelişir.",
+     "l": 3,
+     "k": "Fen öğretiminde model ve diseksiyon kullanımı; çoklu temsiller"
+    },
+    {
+     "q": "Bir öğretmen, \"Böbreklerimiz kanı süzer; süzülen her şey idrar olur.\" diyen bir öğrenciye yanılgısını fark ettirmek için aşağıdaki verilerden hangisini kullanırsa en etkili olur?",
+     "o": [
+      "Böbreğin ağırlığının yaklaşık 150 g olduğu",
+      "Bir böbrekte yaklaşık bir milyon nefron bulunduğu",
+      "Böbreklerin bel bölgesinde bulunduğu",
+      "İdrarın sarı renginin ürobilinden kaynaklandığı",
+      "Günlük yaklaşık 180 L süzüntüye karşılık yalnız yaklaşık 1,5 L idrar oluştuğunu gösteren karşılaştırma"
+     ],
+     "a": 4,
+     "e": "180 L süzüntü ile yaklaşık 1,5 L idrar arasındaki büyük fark, süzülenin yüzde 99’dan fazlasının geri emildiğini sayısal olarak gösterir ve \"süzülen her şey idrar olur\" fikriyle doğrudan çelişir; bu bilişsel çatışma geri emilim kavramına zemin hazırlar. Böbreğin ağırlığı, konumu, nefron sayısı ve idrar rengi doğru bilgiler olsa da yanılgıyla yüzleştirmez.",
+     "l": 3,
+     "k": "Boşaltım sistemi kavram yanılgıları; bilişsel çatışma stratejisi"
+    }
+   ]
+  },
+  {
    "id": "obiy_genetik",
    "title": "Mendel ve Mendel Dışı Kalıtım, Popülasyon Genetiği",
    "minutes": 14,
