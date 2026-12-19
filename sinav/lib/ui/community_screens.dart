@@ -29,7 +29,7 @@ Future<bool> ensureNick(BuildContext context) async {
       content: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
         Text(tr('Ligde, gruplarda ve yorumlarda bu ad görünür. Gerçek adını yazmak zorunda değilsin.'), style: TextStyle(color: ctx.c.sub, height: 1.4)),
         const SizedBox(height: 12),
-        TextField(controller: ctl, autofocus: true, maxLength: 20, decoration: InputDecoration(hintText: tr('Örn. KpssKartalı'))),
+        TextField(controller: ctl, autofocus: true, maxLength: 20, decoration: InputDecoration(hintText: tr('Örn. KpssKartalı'), hintMaxLines: 8)),
       ]),
       actions: [
         TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(tr('Vazgeç'))),
@@ -128,7 +128,7 @@ class CommunityScreen extends StatelessWidget {
       (Icons.slow_motion_video_rounded, tr('Kısa anlatımlar'), tr('60 saniyede "Sınavda çıkar" kartları'), const ShortLessonsScreen()),
     ];
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Topluluk'))),
+      appBar: AppBar(title: FitText(tr('Topluluk'), maxLines: 2)),
       body: PageBody(max: 980, children: [
         SCard(
           gradient: heroGradient(c),
@@ -168,9 +168,9 @@ class CommunityScreen extends StatelessWidget {
                         child: Icon(it.$1, color: c.accInk),
                       ),
                       const Spacer(),
-                      Text(it.$2, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15, height: 1.2)),
+                      Text(it.$2, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15, height: 1.2)),
                       const SizedBox(height: 2),
-                      Text(it.$3, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.3)),
+                      Text(it.$3, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.3)),
                     ]),
                   ),
                 ),
@@ -214,7 +214,7 @@ class _LeagueScreenState extends State<LeagueScreen> with _Loads {
     final down = (d?['down'] as num?)?.toInt() ?? 0;
     final tc = Color(leagueTierColors[tier]);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Haftalık lig'))),
+      appBar: AppBar(title: FitText(tr('Haftalık lig'), maxLines: 2)),
       body: RefreshIndicator(
         onRefresh: load,
         child: PageBody(children: [
@@ -367,7 +367,7 @@ class _NationalMockScreenState extends State<NationalMockScreen> with _Loads {
     final myNet = (mine?['net'] as num?)?.toDouble();
     final myBucket = myNet == null || total == 0 ? -1 : (myNet * 10 / total).floor().clamp(0, 9);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Türkiye geneli deneme'))),
+      appBar: AppBar(title: FitText(tr('Türkiye geneli deneme'), maxLines: 2)),
       body: PageBody(children: [
         SCard(
           gradient: heroGradient(c),
@@ -479,7 +479,7 @@ class GroupsScreen extends StatelessWidget {
               autofocus: true,
               maxLength: 6,
               textCapitalization: TextCapitalization.characters,
-              decoration: InputDecoration(labelText: tr('Grup kodu'), hintText: 'AB12CD'),
+              decoration: InputDecoration(labelText: tr('Grup kodu'), hintText: 'AB12CD', hintMaxLines: 8),
             ),
             SwitchListTile(
               contentPadding: EdgeInsets.zero,
@@ -519,7 +519,7 @@ class GroupsScreen extends StatelessWidget {
             Text(tr('Öğretmen, dershane ya da arkadaş grubu için. Kodu öğrencilerine verirsin; haftalık sıralamayı ve (izin verenlerin) çalışmasını görürsün.'),
                 style: TextStyle(color: ctx.c.sub, height: 1.4)),
             const SizedBox(height: 10),
-            TextField(controller: name, autofocus: true, maxLength: 40, decoration: InputDecoration(labelText: tr('Grup adı'), hintText: tr('Örn. 12-A KPSS Kursu'))),
+            TextField(controller: name, autofocus: true, maxLength: 40, decoration: InputDecoration(labelText: tr('Grup adı'), hintText: tr('Örn. 12-A KPSS Kursu'), hintMaxLines: 8)),
             SwitchListTile(
               contentPadding: EdgeInsets.zero,
               value: join,
@@ -548,7 +548,7 @@ class GroupsScreen extends StatelessWidget {
     final c = context.c;
     final p = ProgressScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Sınıf ve kurs grupları'))),
+      appBar: AppBar(title: FitText(tr('Sınıf ve kurs grupları'), maxLines: 2)),
       body: PageBody(children: [
         Row(children: [
           Expanded(child: FilledButton.icon(onPressed: () => _join(context), icon: const Icon(Icons.login_rounded), label: Text(tr('Gruba katıl')))),
@@ -613,7 +613,7 @@ class _GroupScreenState extends State<GroupScreen> with _Loads {
       context: context,
       builder: (ctx) => AlertDialog(
         title: Text(tr('Haftalık ödev')),
-        content: TextField(controller: ctl, maxLines: 4, maxLength: 400, decoration: InputDecoration(hintText: tr('Örn. Bu hafta Paragraf konusundan 200 soru ve Türkiye geneli deneme'))),
+        content: TextField(controller: ctl, maxLines: 4, maxLength: 400, decoration: InputDecoration(hintText: tr('Örn. Bu hafta Paragraf konusundan 200 soru ve Türkiye geneli deneme'), hintMaxLines: 8)),
         actions: [
           TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(tr('Vazgeç'))),
           FilledButton(onPressed: () => Navigator.pop(ctx, true), child: Text(tr('Kaydet'))),
@@ -648,7 +648,7 @@ class _GroupScreenState extends State<GroupScreen> with _Loads {
     final members = [for (final x in (d?['members'] as List?) ?? const []) x as Map];
     final task = '${d?['task'] ?? ''}';
     return Scaffold(
-      appBar: AppBar(title: Text(g.name), actions: [
+      appBar: AppBar(title: FitText(g.name, maxLines: 2), actions: [
         if (!g.owner || members.any((m) => m['me'] == true))
           IconButton(tooltip: tr('Gruptan çık'), onPressed: _leave, icon: const Icon(Icons.logout_rounded)),
       ]),
@@ -818,7 +818,7 @@ class _InstitutionsScreenState extends State<InstitutionsScreen> with _Loads {
     final list = [for (final x in (data?['groups'] as List?) ?? const []) x as Map];
     final mine = {for (final g in p.groups) g.name};
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Kurum ligi'))),
+      appBar: AppBar(title: FitText(tr('Kurum ligi'), maxLines: 2)),
       body: RefreshIndicator(
         onRefresh: load,
         child: PageBody(children: [
@@ -936,13 +936,13 @@ class _CommentsScreenState extends State<CommentsScreen> with _Loads {
   Widget build(BuildContext context) {
     final c = context.c;
     return Scaffold(
-      appBar: AppBar(title: Text(widget.title)),
+      appBar: AppBar(title: FitText(widget.title, maxLines: 2)),
       body: Column(children: [
         Expanded(
           child: RefreshIndicator(
             onRefresh: load,
             child: PageBody(children: [
-              if (widget.questionText != null) SCard(child: Text(widget.questionText!, maxLines: 4, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.ink, height: 1.4))),
+              if (widget.questionText != null) SCard(child: Text(widget.questionText!, style: TextStyle(color: c.ink, height: 1.4))),
               const SizedBox(height: 8),
               _State(loading: loading, error: error, onRetry: load),
               if (!loading && error == null && items.isEmpty)
@@ -989,7 +989,7 @@ class _CommentsScreenState extends State<CommentsScreen> with _Loads {
                   minLines: 1,
                   maxLines: 4,
                   maxLength: widget.q.startsWith('hikaye:') ? 1200 : 500,
-                  decoration: InputDecoration(hintText: widget.hint, counterText: '', border: InputBorder.none),
+                  decoration: InputDecoration(hintText: widget.hint, hintMaxLines: 8, counterText: '', border: InputBorder.none),
                 ),
               ),
               IconButton.filled(onPressed: sending ? null : _send, icon: const Icon(Icons.send_rounded)),

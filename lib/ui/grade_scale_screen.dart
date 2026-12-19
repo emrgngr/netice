@@ -120,7 +120,7 @@ class _GradeScaleScreenState extends State<GradeScaleScreen> {
     final t = Theme.of(context);
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Not sistemi'))),
+      appBar: AppBar(title: FitText(tr('Not sistemi'), maxLines: 2)),
       bottomNavigationBar: AdBottomBar(page: AdPage.gradeScale, child: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),

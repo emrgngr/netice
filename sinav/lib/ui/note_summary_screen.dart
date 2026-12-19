@@ -161,7 +161,7 @@ class NoteSummaryScreen extends StatelessWidget {
     final haps = [for (var i = 0; i < s.haps.length; i++) Hap('ozet:${note.id}:$i', s.haps[i].$1, s.haps[i].$2)];
     return Scaffold(
       appBar: AppBar(
-        title: Text(s.title),
+        title: FitText(s.title, maxLines: 2),
         actions: [
           PdfButton(onPressed: () => PdfExport.document(context, s.title, ozetPdf(s), subtitle: note.title)),
           IconButton(

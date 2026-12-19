@@ -20,7 +20,7 @@ import 'section_icons.dart';
 import 'service_cards.dart' show RoundedPanel;
 import 'student_bundle_screen.dart' show renderMarkedSheet;
 import 'theme.dart';
-import 'widgets.dart' show SectionTitle, errorText, toast;
+import 'widgets.dart' show FitText, SectionTitle, errorText, toast;
 
 /// Okunan formların toplu çıktısı: sınavdan sonra okutulan (işaretli)
 /// kâğıtları birden çok ders ve sınıf için tek PDF'te verir.
@@ -234,7 +234,7 @@ class _MarkedBatchScreenState extends State<MarkedBatchScreen> {
           padding: const EdgeInsets.only(bottom: 10),
           child: TextField(
             onChanged: (v) => setState(() => _query = v),
-            decoration: InputDecoration(isDense: true, prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Derslerde ara…')),
+            decoration: InputDecoration(isDense: true, prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Derslerde ara…'), hintMaxLines: 8),
           ),
         ),
       PickGrid(children: [
@@ -399,7 +399,7 @@ class _MarkedBatchScreenState extends State<MarkedBatchScreen> {
     );
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Okunan formlar toplu çıktı'))),
+      appBar: AppBar(title: FitText(tr('Okunan formlar toplu çıktı'), maxLines: 2)),
       backgroundColor: t.scaffoldBackgroundColor,
       body: LayoutBuilder(builder: (context, c) {
         if (c.maxWidth >= 900) {

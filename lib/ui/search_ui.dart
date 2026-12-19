@@ -506,8 +506,7 @@ class SearchBox extends StatelessWidget {
                 ),
                 const SizedBox(width: 12),
                 Expanded(
-                  child: Text(tr('Öğrenci, sınav, soru ya da özellik arayın'),
-                      maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: muted, fontSize: 15)),
+                  child: Text(tr('Öğrenci, sınav, soru ya da özellik arayın'), style: TextStyle(color: muted, fontSize: 15)),
                 ),
                 if (desktop) _Key('Ctrl F'),
               ]),
@@ -717,7 +716,7 @@ class _SearchPanelState extends State<SearchPanel> {
         if (_shown.isNotEmpty) Navigator.pop(context, _shown[_sel.clamp(0, _shown.length - 1)]);
       },
       decoration: InputDecoration(
-        hintText: tr('Öğrenci, sınav, soru ya da özellik arayın'),
+        hintText: tr('Öğrenci, sınav, soru ya da özellik arayın'), hintMaxLines: 8,
         hintStyle: TextStyle(fontSize: 17, fontWeight: FontWeight.w500, color: t.colorScheme.onSurface.withValues(alpha: 0.45)),
         border: InputBorder.none,
         enabledBorder: InputBorder.none,
@@ -902,11 +901,9 @@ class _SearchPanelState extends State<SearchPanel> {
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                       _kindIcon(e, size: 38),
                       const SizedBox(height: 10),
-                      Text(e.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800)),
+                      Text(e.title, style: const TextStyle(fontWeight: FontWeight.w800)),
                       const SizedBox(height: 2),
                       Text(e.subtitle,
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
                           style: TextStyle(fontSize: 12, height: 1.25, color: t.colorScheme.onSurfaceVariant)),
                     ]),
                   ),
@@ -942,13 +939,10 @@ class _SearchPanelState extends State<SearchPanel> {
                   Text.rich(
                     _highlight(e.title, words, const TextStyle(fontWeight: FontWeight.w700, fontSize: 15),
                         TextStyle(fontWeight: FontWeight.w800, fontSize: 15, color: t.brightness == Brightness.dark ? NColors.emerald : NColors.deepEmerald)),
-                    maxLines: 2,
-                    overflow: TextOverflow.ellipsis,
                   ),
                   if (e.subtitle.isNotEmpty) ...[
                     const SizedBox(height: 2),
-                    Text(e.subtitle,
-                        maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12.5, color: t.colorScheme.onSurfaceVariant)),
+                    Text(e.subtitle, style: TextStyle(fontSize: 12.5, color: t.colorScheme.onSurfaceVariant)),
                   ],
                 ]),
               ),

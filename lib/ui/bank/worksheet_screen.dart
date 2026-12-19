@@ -6,6 +6,7 @@
 import 'dart:typed_data';
 
 import 'package:material_ui/material_ui.dart';
+import '../widgets.dart' show FitText;
 import 'package:pdf/pdf.dart';
 import 'package:printing/printing.dart';
 
@@ -199,7 +200,7 @@ class _WorksheetScreenState extends State<WorksheetScreen> {
         CheckboxListTile(
           value: sel.isNotEmpty,
           onChanged: (v) => change(() => _sel[n.id] = v == true ? {0} : {}),
-          title: Text(n.displayTitle, maxLines: 2, overflow: TextOverflow.ellipsis),
+          title: Text(n.displayTitle),
           subtitle: Text(tr('≈ {0} sayfa', [estimateWorksheetPages([n], scale: _scale, images: _images)])),
         ),
       ];
@@ -210,7 +211,7 @@ class _WorksheetScreenState extends State<WorksheetScreen> {
         value: all ? true : (sel.isEmpty ? false : null),
         tristate: true,
         onChanged: (_) => change(() => _sel[n.id] = all ? {} : {for (var i = 0; i < parts.length; i++) i}),
-        title: Text(n.displayTitle, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800)),
+        title: Text(n.displayTitle, style: const TextStyle(fontWeight: FontWeight.w800)),
         subtitle: Text(tr('{0} / {1} bölüm seçili', [sel.length, parts.length])),
       ),
       for (var i = 0; i < parts.length; i++)
@@ -220,7 +221,7 @@ class _WorksheetScreenState extends State<WorksheetScreen> {
             dense: true,
             value: sel.contains(i),
             onChanged: (v) => change(() => v == true ? sel.add(i) : sel.remove(i)),
-            title: Text(parts[i].title.isEmpty ? tr('Bölüm {0}', [i + 1]) : parts[i].title, maxLines: 2, overflow: TextOverflow.ellipsis),
+            title: Text(parts[i].title.isEmpty ? tr('Bölüm {0}', [i + 1]) : parts[i].title),
             subtitle: Text(tr('≈ {0} sayfa', [((parts[i].length * _scale * _scale) / 4500).ceil().clamp(1, 1 << 30)]),
                 style: TextStyle(color: muted)),
           ),
@@ -368,7 +369,7 @@ class _WorksheetScreenState extends State<WorksheetScreen> {
       );
     }
     return Scaffold(
-      appBar: AppBar(title: Text(widget.title)),
+      appBar: AppBar(title: FitText(widget.title, maxLines: 2)),
       body: Column(children: [
         _bar(context),
         Expanded(child: body),

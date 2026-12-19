@@ -77,7 +77,7 @@ class _CompareScreenState extends State<CompareScreen> {
     }
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Şube karşılaştırması')), actions: [
+      appBar: AppBar(title: FitText(tr('Şube karşılaştırması'), maxLines: 2), actions: [
         IconButton(
           tooltip: tr('Genel analiz'),
           onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const GeneralStatsScreen())),
@@ -146,7 +146,7 @@ class _CompareScreenState extends State<CompareScreen> {
 
     Widget nameCell(String s, {double width = 76}) => SizedBox(
           width: width,
-          child: Text(s, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
+          child: Text(s, style: const TextStyle(fontWeight: FontWeight.w700)),
         );
     Widget valueCell(String s, {double width = 54, Color? color}) => SizedBox(
           width: width,
@@ -462,8 +462,7 @@ class _CompareScreenState extends State<CompareScreen> {
                   Text(['🥇', '🥈', '🥉'][i]),
                   const SizedBox(width: 8),
                   Expanded(
-                      child: Text(store.studentById[s.result.sheet.studentId]?.fullName ?? tr('Eşleşmeyen kâğıt'),
-                          maxLines: 1, overflow: TextOverflow.ellipsis)),
+                      child: Text(store.studentById[s.result.sheet.studentId]?.fullName ?? tr('Eşleşmeyen kâğıt'))),
                   Text(p(s.pct), style: const TextStyle(fontWeight: FontWeight.w800, fontFeatures: tabular)),
                 ]),
               ),
@@ -484,8 +483,7 @@ class _CompareScreenState extends State<CompareScreen> {
                       style: TextStyle(
                           fontSize: 12, fontWeight: FontWeight.w800, color: i < 3 ? Colors.white : t.colorScheme.onSurface)),
                 ),
-                title: Text(store.studentById[s.result.sheet.studentId]?.fullName ?? tr('Eşleşmeyen kâğıt'),
-                    maxLines: 1, overflow: TextOverflow.ellipsis),
+                title: Text(store.studentById[s.result.sheet.studentId]?.fullName ?? tr('Eşleşmeyen kâğıt')),
                 subtitle: Text(b.name),
                 trailing: Text(p(s.pct), style: const TextStyle(fontWeight: FontWeight.w800, fontFeatures: tabular)),
               ),
@@ -588,16 +586,13 @@ class _CompareScreenState extends State<CompareScreen> {
                       width: 56,
                       child: Text(r.exam.className,
                           textAlign: TextAlign.center,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
                           style: t.textTheme.labelSmall?.copyWith(fontWeight: FontWeight.w700))),
               ]),
               for (final code in {for (final r in rows) ...r.report.outcomes.map((o) => o.code)})
                 Row(children: [
                   SizedBox(
                       width: 150,
-                      child: Text(code,
-                          maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w600))),
+                      child: Text(code, style: const TextStyle(fontWeight: FontWeight.w600))),
                   for (final r in rows)
                     () {
                       final o = r.report.outcomes.where((o) => o.code == code).firstOrNull;

@@ -181,7 +181,7 @@ class _PickerSheetState extends State<_PickerSheet> {
                           iconColor: c.ink,
                           collapsedIconColor: c.sub,
                           title: Text(groupTitle(g, inOthers: true), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
-                          subtitle: Text(g.exams.map((e) => e.name).take(4).join(' · '), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12.5, color: c.sub)),
+                          subtitle: Text(g.exams.map((e) => e.name).take(4).join(' · '), style: TextStyle(fontSize: 12.5, color: c.sub)),
                           childrenPadding: const EdgeInsets.fromLTRB(10, 0, 10, 10),
                           children: [grid(g)],
                         ),

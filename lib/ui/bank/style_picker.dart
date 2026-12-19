@@ -125,7 +125,7 @@ class _QuestionStyleCardState extends State<QuestionStyleCard> {
             Wrap(spacing: 6, runSpacing: 6, children: [
               for (final h in heads.take(40))
                 FilterChip(
-                  label: Text(h, maxLines: 1, overflow: TextOverflow.ellipsis),
+                  label: Text(h),
                   selected: v.sections.contains(h),
                   onSelected: (on) => _set(sections: on ? [...v.sections, h] : [...v.sections.where((x) => x != h)]),
                 ),
@@ -138,7 +138,7 @@ class _QuestionStyleCardState extends State<QuestionStyleCard> {
             maxLines: 3,
             onChanged: (x) => _set(focus: x),
             decoration: InputDecoration(
-              hintText: tr('Örn. yalnız osmoz ve difüzyon; hesaplamalı sorular olsun'),
+              hintText: tr('Örn. yalnız osmoz ve difüzyon; hesaplamalı sorular olsun'), hintMaxLines: 8,
               prefixIcon: const Icon(Icons.center_focus_strong_rounded),
             ),
           ),
@@ -183,7 +183,7 @@ Future<(String, MyStyle?)?> pickQuestionStyle(BuildContext context, {QuestionSty
                 ListTile(
                   leading: Icon(current?.myStyle?.id == m.id ? Icons.radio_button_checked : Icons.brush_rounded, color: NColors.emerald),
                   title: Text(m.label),
-                  subtitle: Text(m.description.isNotEmpty ? m.description : m.examples, maxLines: 1, overflow: TextOverflow.ellipsis),
+                  subtitle: Text(m.description.isNotEmpty ? m.description : m.examples),
                   onTap: () => Navigator.pop(ctx, ('classroom', m)),
                   trailing: IconButton(
                     tooltip: tr('Düzenle'),
@@ -286,7 +286,7 @@ class _MyStyleEditorState extends State<MyStyleEditor> {
                   for (final q in qs.take(200))
                     CheckboxListTile(
                       value: picked.contains(q.id),
-                      title: Text(q.text, maxLines: 2, overflow: TextOverflow.ellipsis),
+                      title: Text(q.text),
                       subtitle: Text([q.subject, q.topicLabel].where((s) => s.isNotEmpty).join(' · '), maxLines: 1),
                       onChanged: (on) => set(() => on == true && picked.length < 6 ? picked.add(q.id) : picked.remove(q.id)),
                     ),
@@ -317,7 +317,7 @@ class _MyStyleEditorState extends State<MyStyleEditor> {
     final t = Theme.of(context);
     return Scaffold(
       appBar: AppBar(
-        title: Text(widget.style == null ? tr('Kendi soru tarzım') : tr('Tarzı düzenle')),
+        title: FitText(widget.style == null ? tr('Kendi soru tarzım') : tr('Tarzı düzenle'), maxLines: 2),
         actions: [
           if (widget.style != null)
             IconButton(
@@ -350,7 +350,7 @@ class _MyStyleEditorState extends State<MyStyleEditor> {
               style: t.textTheme.bodyMedium,
             ),
             const SizedBox(height: 14),
-            TextField(controller: _name, decoration: InputDecoration(labelText: tr('Tarzın adı'), hintText: tr('Örn. 8. sınıf deneme tarzım'))),
+            TextField(controller: _name, decoration: InputDecoration(labelText: tr('Tarzın adı'), hintText: tr('Örn. 8. sınıf deneme tarzım'), hintMaxLines: 8)),
             const SizedBox(height: 12),
             TextField(
               controller: _desc,
@@ -358,7 +358,7 @@ class _MyStyleEditorState extends State<MyStyleEditor> {
               maxLines: 8,
               decoration: InputDecoration(
                 labelText: tr('Tarzınızı anlatın'),
-                hintText: tr('Örn. Kökler 2–3 cümlelik günlük hayat senaryosuyla başlar; şıklar kısa; her testte 2 grafik sorusu; olumsuz kök az.'),
+                hintText: tr('Örn. Kökler 2–3 cümlelik günlük hayat senaryosuyla başlar; şıklar kısa; her testte 2 grafik sorusu; olumsuz kök az.'), hintMaxLines: 8,
                 alignLabelWithHint: true,
               ),
             ),
@@ -369,7 +369,7 @@ class _MyStyleEditorState extends State<MyStyleEditor> {
               maxLines: 16,
               decoration: InputDecoration(
                 labelText: tr('Örnek sorular (yapıştırın)'),
-                hintText: tr('Kendi yazdığınız 2–6 soruyu şıklarıyla yapıştırın.'),
+                hintText: tr('Kendi yazdığınız 2–6 soruyu şıklarıyla yapıştırın.'), hintMaxLines: 8,
                 alignLabelWithHint: true,
               ),
             ),

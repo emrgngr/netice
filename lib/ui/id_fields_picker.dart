@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'widgets.dart';
 
 import '../core/models.dart';
 import '../l10n/l10n.dart';
@@ -141,20 +142,19 @@ class IdFieldsPicker extends StatelessWidget {
               for (final k in IdFields.idKinds)
                 DropdownMenuItem(
                   value: 'k:$k',
-                  child: Text(
+                  child: FitText(
                     switch (k) {
                       IdFields.national => idNumberLabel(school),
                       IdFields.mixed => tr('{0} (yerli ve yabancı öğrenci)', [idKindLabel(value.copyWith(idKind: k, idPreset: ''), school)]),
                       IdFields.passport => tr('Pasaport / belge no (harf ve rakam)'),
                       _ => tr('Başka bir ad ver'),
                     },
-                    overflow: TextOverflow.ellipsis,
                   ),
                 ),
               for (final p in presets)
                 DropdownMenuItem(
                   value: 'p:${p.code}',
-                  child: Text('${tr(p.country)}: ${p.labelFor(L10n.code)}', overflow: TextOverflow.ellipsis),
+                  child: FitText('${tr(p.country)}: ${p.labelFor(L10n.code)}'),
                 ),
             ],
             onChanged: (k) {
@@ -177,7 +177,7 @@ class IdFieldsPicker extends StatelessWidget {
             child: TextFormField(
               initialValue: value.idLabel,
               maxLength: 28,
-              decoration: InputDecoration(labelText: tr('Formda görünecek ad'), hintText: tr('Ör. Öğrenci belge no')),
+              decoration: InputDecoration(labelText: tr('Formda görünecek ad'), hintText: tr('Ör. Öğrenci belge no'), hintMaxLines: 8),
               onChanged: (t) => onChanged(value.copyWith(idLabel: t.trim())),
             ),
           ),

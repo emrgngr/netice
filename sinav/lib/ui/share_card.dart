@@ -100,7 +100,7 @@ class _ShareCardScreenState extends State<ShareCardScreen> {
     final p = ProgressScope.of(context);
     final c = context.c;
     return Scaffold(
-      appBar: AppBar(title: Text(widget.kind == ShareKind.weekly ? tr('Haftalık özet') : tr('Paylaşılabilir kart'))),
+      appBar: AppBar(title: FitText(widget.kind == ShareKind.weekly ? tr('Haftalık özet') : tr('Paylaşılabilir kart'), maxLines: 2)),
       body: Column(children: [
         Expanded(
           child: Center(

@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import '../ui/widgets.dart' show FitText;
 
 import '../core/flavor.dart';
 import 'compat.dart';
@@ -45,7 +46,7 @@ class _AdDevicePreviewScreenState extends State<AdDevicePreviewScreen> {
     final muted = Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.6);
     final files = adDisplayFiles(ad, dark: _dark, variantB: _b);
     return Scaffold(
-      appBar: AppBar(title: const Text('Cihazlarda önizle')),
+      appBar: AppBar(title: FitText('Cihazlarda önizle', maxLines: 2)),
       body: Column(
         children: [
           Padding(

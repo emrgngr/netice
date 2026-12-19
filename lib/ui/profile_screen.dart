@@ -60,19 +60,16 @@ class ProfileScreen extends StatelessWidget {
                 Row(children: [
                   Flexible(
                     child: Text(name,
-                        overflow: TextOverflow.ellipsis,
                         style: const TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w800)),
                   ),
                   if (store.isPro) ...[const SizedBox(width: 8), const ProBadge()],
                 ]),
                 const SizedBox(height: 4),
                 Text(email ?? tr('Google hesabı bağlı değil'),
-                    overflow: TextOverflow.ellipsis,
                     style: TextStyle(color: Colors.white.withValues(alpha: 0.7), fontSize: 13)),
                 if (!school.isEmpty) ...[
                   const SizedBox(height: 2),
                   Text(school.name,
-                      overflow: TextOverflow.ellipsis,
                       style: TextStyle(color: Colors.white.withValues(alpha: 0.55), fontSize: 12.5)),
                 ],
               ]),
@@ -100,7 +97,7 @@ class ProfileScreen extends StatelessWidget {
     // (telefonda iki sütun); ince uzun satır kutuları yok.
     {
       return Scaffold(
-        appBar: AppBar(title: Text(tr('Profil'))),
+        appBar: AppBar(title: FitText(tr('Profil'), maxLines: 2)),
         body: LayoutBuilder(builder: (context, c) {
           final cols = serviceColumns(c.maxWidth - 32);
           return ListView(padding: EdgeInsets.fromLTRB(16, 8, 16, 40 + MediaQuery.paddingOf(context).bottom), children: [

@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import '../widgets.dart' show FitText;
 
 import '../../bank/bank_models.dart';
 import '../../core/models.dart';
@@ -329,7 +330,7 @@ class NoteQuestionsScreen extends StatelessWidget {
           final n = bank.noteById(noteId);
           final qs = bank.questions.where((q) => q.noteId == noteId).toList();
           return Scaffold(
-            appBar: AppBar(title: Text(n?.displayTitle ?? tr('Sorular')), actions: [
+            appBar: AppBar(title: FitText(n?.displayTitle ?? tr('Sorular'), maxLines: 2), actions: [
               if (qs.isNotEmpty)
                 IconButton(
                   tooltip: tr('Yarışma başlat'),

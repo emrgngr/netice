@@ -26,7 +26,7 @@ class StudyScreen extends StatelessWidget {
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.study),
       appBar: AppBar(
-        title: Text(tr('Çalış')),
+        title: FitText(tr('Çalış'), maxLines: 2),
         actions: [
           IconButton(
             tooltip: tr('Kütüphane ve podcast'),

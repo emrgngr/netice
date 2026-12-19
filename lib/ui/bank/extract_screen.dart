@@ -346,12 +346,12 @@ class _ExtractQuestionsScreenState extends State<ExtractQuestionsScreen> {
                   Expanded(
                       child: TextField(
                           controller: _subject,
-                          decoration: InputDecoration(labelText: tr('Ders (isteğe bağlı)'), hintText: tr('ör. Matematik')))),
+                          decoration: InputDecoration(labelText: tr('Ders (isteğe bağlı)'), hintText: tr('ör. Matematik'), hintMaxLines: 8))),
                   const SizedBox(width: 12),
                   Expanded(
                       child: TextField(
                           controller: _grade,
-                          decoration: InputDecoration(labelText: tr('Sınıf / düzey (isteğe bağlı)'), hintText: tr('ör. 8, TYT, KPSS')))),
+                          decoration: InputDecoration(labelText: tr('Sınıf / düzey (isteğe bağlı)'), hintText: tr('ör. 8, TYT, KPSS'), hintMaxLines: 8))),
                 ]),
                 const SizedBox(height: 6),
                 SwitchListTile(
@@ -401,7 +401,7 @@ class _ExtractQuestionsScreenState extends State<ExtractQuestionsScreen> {
           );
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Belgeden soruları ayıkla'))),
+      appBar: AppBar(title: FitText(tr('Belgeden soruları ayıkla'), maxLines: 2)),
       bottomNavigationBar: AdBottomBar(page: AdPage.extract, child: selected == 0 && _addedIds.isEmpty
           ? null
           : SafeArea(
@@ -513,15 +513,13 @@ class _QuestionCard extends StatelessWidget {
                     if (it.added) _Chip(tr('Eklendi'), NColors.deepEmerald),
                   ]),
                   const SizedBox(height: 8),
-                  Text(q.text, maxLines: 6, overflow: TextOverflow.ellipsis, style: const TextStyle(height: 1.35)),
+                  Text(q.text, style: const TextStyle(height: 1.35)),
                   if (q.choices.isNotEmpty) ...[
                     const SizedBox(height: 6),
                     for (var i = 0; i < q.choices.length; i++)
                       Padding(
                         padding: const EdgeInsets.only(top: 2),
                         child: Text('${String.fromCharCode(65 + i)}) ${q.choices[i]}',
-                            maxLines: 2,
-                            overflow: TextOverflow.ellipsis,
                             style: q.correct.contains(i)
                                 ? TextStyle(color: ok, fontWeight: FontWeight.w800)
                                 : TextStyle(color: t.colorScheme.onSurface)),
@@ -536,7 +534,7 @@ class _QuestionCard extends StatelessWidget {
                   if (q.answerText.isNotEmpty)
                     Padding(
                       padding: const EdgeInsets.only(top: 6),
-                      child: Text(q.answerText, maxLines: 3, overflow: TextOverflow.ellipsis, style: TextStyle(color: ok, fontWeight: FontWeight.w700)),
+                      child: Text(q.answerText, style: TextStyle(color: ok, fontWeight: FontWeight.w700)),
                     ),
                 ]),
               ),

@@ -51,7 +51,7 @@ class WordGamesScreen extends StatelessWidget {
     void push(Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
     final known = p.wordsKnown.length;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Kelime oyunları'))),
+      appBar: AppBar(title: FitText(tr('Kelime oyunları'), maxLines: 2)),
       body: PageBody(children: [
         SCard(
           gradient: heroGradient(c),
@@ -114,13 +114,13 @@ class _WordListState extends State<_WordList> {
     final c = context.c;
     final list = Vocab.words.where((w) => q.isEmpty || w.en.contains(q.toLowerCase()) || w.tr.toLowerCase().contains(q.toLowerCase())).toList();
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Kelime listesi'))),
+      appBar: AppBar(title: FitText(tr('Kelime listesi'), maxLines: 2)),
       body: Column(children: [
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
           child: TextField(
             onChanged: (v) => setState(() => q = v.trim()),
-            decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Kelime ara'), border: const OutlineInputBorder()),
+            decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Kelime ara'), hintMaxLines: 8, border: const OutlineInputBorder()),
           ),
         ),
         Expanded(
@@ -221,14 +221,14 @@ class _MatchGameState extends State<_MatchGame> {
                 alignment: Alignment.center,
                 padding: const EdgeInsets.symmetric(horizontal: 8),
                 decoration: BoxDecoration(borderRadius: BorderRadius.circular(14), border: Border.all(color: ok ? c.em : (sel ? c.acc : c.line), width: 1.5)),
-                child: Text(text, textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis,
+                child: FitText(text, textAlign: TextAlign.center,
                     style: TextStyle(fontWeight: FontWeight.w700, color: ok ? c.em : c.ink, fontSize: 14)),
               ),
             ),
           ),
         );
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Eşleştir')), actions: [Center(child: Pill(tr('{0} tur · {1} hata', [rounds, miss]))), const SizedBox(width: 12)]),
+      appBar: AppBar(title: FitText(tr('Eşleştir'), maxLines: 2), actions: [Center(child: Pill(tr('{0} tur · {1} hata', [rounds, miss]))), const SizedBox(width: 12)]),
       body: PageBody(children: [
         Text(tr('Soldan bir kelime, sağdan anlamını seç.'), style: TextStyle(color: c.sub)),
         const SizedBox(height: 12),
@@ -325,7 +325,7 @@ class _SpeedGameState extends State<_SpeedGame> {
     final c = context.c;
     final p = ProgressScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('60 saniye hızlı seçim')), actions: [Center(child: Pill('$left sn', icon: Icons.timer_outlined)), const SizedBox(width: 12)]),
+      appBar: AppBar(title: FitText(tr('60 saniye hızlı seçim'), maxLines: 2), actions: [Center(child: Pill('$left sn', icon: Icons.timer_outlined)), const SizedBox(width: 12)]),
       body: PageBody(children: [
         if (over) ...[
           const SizedBox(height: 30),
@@ -425,7 +425,7 @@ class _ScrambleState extends State<_Scramble> {
   Widget build(BuildContext context) {
     final c = context.c;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Harf karıştır')), actions: [Center(child: Pill(tr('{0} kelime', [solved]))), const SizedBox(width: 12)]),
+      appBar: AppBar(title: FitText(tr('Harf karıştır'), maxLines: 2), actions: [Center(child: Pill(tr('{0} kelime', [solved]))), const SizedBox(width: 12)]),
       body: PageBody(children: [
         const SizedBox(height: 10),
         Center(child: Text(w.tr, textAlign: TextAlign.center, style: TextStyle(fontSize: 22, fontWeight: FontWeight.w800, color: c.ink))),

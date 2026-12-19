@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'widgets.dart' show FitText;
 
 import '../core/font_downloads.dart';
 import '../core/fonts.dart';
@@ -102,7 +103,7 @@ class _FontLibraryScreenState extends State<FontLibraryScreen> {
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.fonts),
       appBar: AppBar(
-        title: Text(tr('Yazı tipi kütüphanesi')),
+        title: FitText(tr('Yazı tipi kütüphanesi'), maxLines: 2),
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(64),
           child: Padding(
@@ -112,7 +113,7 @@ class _FontLibraryScreenState extends State<FontLibraryScreen> {
               onChanged: (_) => setState(() {}),
               decoration: InputDecoration(
                 prefixIcon: const Icon(Icons.search_rounded),
-                hintText: tr('Yazı tipi ara'),
+                hintText: tr('Yazı tipi ara'), hintMaxLines: 8,
                 isDense: true,
                 suffixIcon: _search.text.isEmpty
                     ? null

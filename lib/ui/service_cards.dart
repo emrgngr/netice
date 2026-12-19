@@ -147,16 +147,12 @@ class _ServiceCardState extends State<ServiceCard> {
                         const SizedBox(height: 14),
                         Text(
                           widget.title,
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
                           style: TextStyle(color: fg, fontWeight: FontWeight.w800, fontSize: 15, height: 1.25),
                         ),
                         if (widget.subtitle.isNotEmpty) ...[
                           const SizedBox(height: 4),
                           Text(
                             widget.subtitle,
-                            maxLines: 3,
-                            overflow: TextOverflow.ellipsis,
                             style: TextStyle(color: sub, fontSize: 12.5, height: 1.35),
                           ),
                         ],
@@ -706,9 +702,7 @@ class _ActionTileState extends State<_ActionTile> {
                       icon,
                       SizedBox(height: widget.compact ? 8 : 10),
                       Text(a.label,
-                          maxLines: widget.compact ? 4 : 3,
                           textAlign: widget.compact ? TextAlign.center : TextAlign.start,
-                          overflow: TextOverflow.ellipsis,
                           style: TextStyle(
                               color: fg, fontWeight: FontWeight.w700, fontSize: widget.compact ? 12 : 13.5, height: 1.25)),
                     ]),

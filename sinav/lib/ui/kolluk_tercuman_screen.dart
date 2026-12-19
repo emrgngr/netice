@@ -68,7 +68,7 @@ class _KollukTercumanScreenState extends State<KollukTercumanScreen> {
       initialIndex: widget.sekme,
       child: Scaffold(
         appBar: AppBar(
-          title: Text(tr('Saha tercümanı')),
+          title: FitText(tr('Saha tercümanı'), maxLines: 2),
           bottom: TabBar(tabs: [
             Tab(icon: const Icon(Icons.record_voice_over_outlined), text: tr('Ben söyleyeyim')),
             Tab(icon: const Icon(Icons.touch_app_outlined), text: tr('Karşı taraf cevaplasın')),
@@ -153,7 +153,7 @@ class _GosterSayfasi extends StatelessWidget {
       appBar: AppBar(
         backgroundColor: c.hero2,
         foregroundColor: Colors.white,
-        title: Text(dil.yerelAd, style: const TextStyle(color: Colors.white)),
+        title: FitText(dil.yerelAd, style: const TextStyle(color: Colors.white), maxLines: 2),
       ),
       body: SafeArea(
         child: Padding(

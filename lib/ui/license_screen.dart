@@ -78,7 +78,7 @@ class _LicenseScreenState extends State<LicenseScreen> {
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
     final l = store.license;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Kurum lisansı'))),
+      appBar: AppBar(title: FitText(tr('Kurum lisansı'), maxLines: 2)),
       body: Watermark(
         child: SectionedList(padding: EdgeInsets.fromLTRB(20, 8, 20, 40 + MediaQuery.paddingOf(context).bottom), children: [
           if (l != null)
@@ -121,7 +121,7 @@ class _LicenseScreenState extends State<LicenseScreen> {
             maxLines: 4,
             decoration: InputDecoration(
               labelText: tr('Kurum kodu'),
-              hintText: 'NTC1.…',
+              hintText: 'NTC1.…', hintMaxLines: 8,
               errorText: _error,
               suffixIcon: IconButton(tooltip: tr('Yapıştır'), onPressed: _paste, icon: const Icon(Icons.content_paste_rounded)),
             ),

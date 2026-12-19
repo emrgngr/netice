@@ -38,7 +38,7 @@ class _KollukFonetikScreenState extends State<KollukFonetikScreen> {
       initialIndex: widget.sekme,
       child: Scaffold(
         appBar: AppBar(
-          title: Text(tr('Telsiz ve fonetik alfabe')),
+          title: FitText(tr('Telsiz ve fonetik alfabe'), maxLines: 2),
           bottom: TabBar(tabs: [
             Tab(icon: const Icon(Icons.abc_rounded), text: tr('Alfabe')),
             Tab(icon: const Icon(Icons.spellcheck_rounded), text: tr('Hecele')),
@@ -94,8 +94,6 @@ class _KollukFonetikScreenState extends State<KollukFonetikScreen> {
                     Text(f.harf, style: TextStyle(color: c.accInk, fontWeight: FontWeight.w900, fontSize: 24)),
                     Text(
                       _nato ? (f.nato.isEmpty ? f.tr : f.nato) : f.tr,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
                       style: TextStyle(color: c.ink, fontWeight: FontWeight.w700, fontSize: 13.5),
                     ),
                   ]),

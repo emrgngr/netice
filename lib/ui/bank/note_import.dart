@@ -227,7 +227,7 @@ class _DocImportScreenState extends State<DocImportScreen> {
     final shown = _shown;
     final on = shown.where((d) => d.on).length;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Belgeleri kütüphaneye ekle'))),
+      appBar: AppBar(title: FitText(tr('Belgeleri kütüphaneye ekle'), maxLines: 2)),
       bottomNavigationBar: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
@@ -291,8 +291,7 @@ class _DocImportScreenState extends State<DocImportScreen> {
             if (_folder == _perFile)
               Padding(
                 padding: const EdgeInsets.only(top: 8),
-                child: Text(tr('Klasör adları: {0}', [_files.map(_fileTitle).join(', ')]),
-                    maxLines: 3, overflow: TextOverflow.ellipsis, style: TextStyle(color: muted, fontSize: 12.5)),
+                child: Text(tr('Klasör adları: {0}', [_files.map(_fileTitle).join(', ')]), style: TextStyle(color: muted, fontSize: 12.5)),
               ),
             if (_folder == _newFolder)
               Padding(
@@ -352,7 +351,7 @@ class _DocImportScreenState extends State<DocImportScreen> {
                   child: Row(children: [
                     Icon(originIcon(d.origin), size: 18, color: originColor(d.origin)),
                     const SizedBox(width: 6),
-                    Expanded(child: Text(d.file, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800))),
+                    Expanded(child: Text(d.file, style: const TextStyle(fontWeight: FontWeight.w800))),
                   ]),
                 ),
               Card(
@@ -374,8 +373,6 @@ class _DocImportScreenState extends State<DocImportScreen> {
                           d.body.trim().isEmpty
                               ? tr('Yazı okunamadı (taranmış PDF olabilir). "PDF\'ten kes" ile sayfaları görsel olarak ekleyin.')
                               : d.body.substring(0, d.body.length.clamp(0, 220)).replaceAll('\n', ' '),
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
                           style: TextStyle(color: d.body.trim().isEmpty ? NColors.coral : muted, fontSize: 12.5),
                         ),
                         const SizedBox(height: 2),

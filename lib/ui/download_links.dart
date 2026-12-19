@@ -168,7 +168,7 @@ class DownloadScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Netice\'yi indirin'))),
+      appBar: AppBar(title: FitText(tr('Netice\'yi indirin'), maxLines: 2)),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 40), children: [
         Center(
           child: ConstrainedBox(

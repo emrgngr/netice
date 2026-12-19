@@ -189,7 +189,7 @@ class _PhotoSolveScreenState extends State<PhotoSolveScreen> {
     final a = _a;
     final camera = ImagePicker().supportsImageSource(ImageSource.camera);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Fotoğraftan soru'))),
+      appBar: AppBar(title: FitText(tr('Fotoğraftan soru'), maxLines: 2)),
       body: PageBody(children: [
         Text(tr('Çözemediğin sorunun fotoğrafını çek ya da galeriden seç. Asistan soruyu okur, adım adım çözer ve yöntemi anlatır.'),
             style: TextStyle(color: c.sub, height: 1.45)),
@@ -208,7 +208,7 @@ class _PhotoSolveScreenState extends State<PhotoSolveScreen> {
           TextField(
             controller: _note,
             maxLength: 300,
-            decoration: InputDecoration(labelText: tr('Not (isteğe bağlı)'), hintText: tr('Örn. 3. sorudaki grafiği anlamadım')),
+            decoration: InputDecoration(labelText: tr('Not (isteğe bağlı)'), hintText: tr('Örn. 3. sorudaki grafiği anlamadım'), hintMaxLines: 8),
           ),
           FilledButton.icon(onPressed: _loading ? null : _solve, icon: const Icon(Icons.auto_awesome_rounded), label: Text(tr('Çöz ve anlat'))),
         ],
@@ -274,7 +274,7 @@ class _WeeklyPlanScreenState extends State<WeeklyPlanScreen> {
     final days = (plan?['days'] as List?) ?? const [];
     final made = DateTime.tryParse('${plan?['made'] ?? ''}');
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Haftalık plan'))),
+      appBar: AppBar(title: FitText(tr('Haftalık plan'), maxLines: 2)),
       body: PageBody(children: [
         Text(tr('Sınavına kalan gün, zayıf konuların ve günlük hedefine göre 7 günlük plan hazırlanır.'), style: TextStyle(color: c.sub, height: 1.45)),
         const SizedBox(height: 10),

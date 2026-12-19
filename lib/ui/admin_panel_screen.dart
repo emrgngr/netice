@@ -36,8 +36,8 @@ class AdminPanelScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text(tr('Yönetici paneli')),
-          if (name.isNotEmpty) Text(name, style: t.textTheme.bodySmall, maxLines: 1, overflow: TextOverflow.ellipsis),
+          FitText(tr('Yönetici paneli'), maxLines: 1),
+          if (name.isNotEmpty) FitText(name, style: t.textTheme.bodySmall, maxLines: 1),
         ]),
         actions: [
           IconButton(
@@ -110,7 +110,7 @@ class AdminPanelScreen extends StatelessWidget {
                         Padding(
                           padding: const EdgeInsets.only(bottom: 6),
                           child: Row(children: [
-                            SizedBox(width: 70, child: Text(cl.$1, maxLines: 1, overflow: TextOverflow.ellipsis)),
+                            SizedBox(width: 70, child: Text(cl.$1)),
                             Expanded(
                               child: ClipRRect(
                                 borderRadius: BorderRadius.circular(4),

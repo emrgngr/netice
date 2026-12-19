@@ -84,7 +84,7 @@ class DocBadgesScreen extends StatelessWidget {
 
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.docBadges),
-      appBar: AppBar(title: Text(tr('Belgelerdeki mağaza rozetleri'))),
+      appBar: AppBar(title: FitText(tr('Belgelerdeki mağaza rozetleri'), maxLines: 2)),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 40), children: [
         Padding(
           padding: const EdgeInsets.fromLTRB(4, 4, 4, 12),

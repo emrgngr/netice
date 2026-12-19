@@ -57,7 +57,7 @@ class _QuestionCardState extends State<QuestionCard> {
       if (passage != null && !passage.isEmpty) ...[_passageBox(t, dark, passage), const SizedBox(height: 12)],
       if (widget.compact) ...[
         if (q.text.trim().isNotEmpty)
-          Text(q.text.trim(), maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodyMedium?.copyWith(height: 1.35, fontWeight: FontWeight.w600))
+          Text(q.text.trim(), style: t.textTheme.bodyMedium?.copyWith(height: 1.35, fontWeight: FontWeight.w600))
         else if (q.imageId != null)
           Align(alignment: AlignmentDirectional.centerStart, child: _image(q.imageId, 60)),
       ] else ...[
@@ -123,8 +123,6 @@ class _QuestionCardState extends State<QuestionCard> {
       Expanded(
         child: Text(
           label.isEmpty ? tr('Konu yazılmamış') : label,
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
           style: t.textTheme.labelLarge?.copyWith(color: muted, fontWeight: FontWeight.w700),
         ),
       ),
@@ -152,8 +150,6 @@ class _QuestionCardState extends State<QuestionCard> {
           Expanded(
             child: Text(
               p.title.trim().isEmpty ? tr('Okuma metni') : p.title.trim(),
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
               style: t.textTheme.labelLarge?.copyWith(fontWeight: FontWeight.w800, color: accent),
             ),
           ),
@@ -487,8 +483,6 @@ class _ItemRow extends StatelessWidget {
           if (answerText.isNotEmpty)
             Expanded(
               child: Text(answerText,
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
                   textAlign: TextAlign.end,
                   style: t.textTheme.labelMedium?.copyWith(color: green, fontWeight: FontWeight.w700)),
             ),

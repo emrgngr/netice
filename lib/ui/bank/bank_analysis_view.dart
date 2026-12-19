@@ -110,7 +110,7 @@ class BankAnalysisView extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(bottom: 8),
               child: Row(children: [
-                SizedBox(width: 110, child: Text(e.key, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w600))),
+                SizedBox(width: 110, child: Text(e.key, style: const TextStyle(fontWeight: FontWeight.w600))),
                 Expanded(child: DifficultyBar(counts: e.value, height: 9)),
                 SizedBox(width: 40, child: Text('${e.value.fold(0, (a, b) => a + b)}', textAlign: TextAlign.end, style: const TextStyle(fontFeatures: tabular))),
               ]),
@@ -176,7 +176,7 @@ class BankAnalysisView extends StatelessWidget {
             Row(children: [
               Expanded(
                 child: Text('${e.name} · ${e.className.isEmpty ? '' : e.className}',
-                    style: const TextStyle(fontWeight: FontWeight.w700), maxLines: 1, overflow: TextOverflow.ellipsis),
+                    style: const TextStyle(fontWeight: FontWeight.w700)),
               ),
               TextButton.icon(
                 icon: const Icon(Icons.picture_as_pdf_outlined, size: 18),
@@ -272,7 +272,7 @@ class _CoverageRow extends StatelessWidget {
       child: Padding(
         padding: const EdgeInsets.symmetric(vertical: 5),
         child: Row(children: [
-          Expanded(child: Text(c.topic.isEmpty ? '—' : c.topic, maxLines: 1, overflow: TextOverflow.ellipsis)),
+          Expanded(child: Text(c.topic.isEmpty ? '—' : c.topic)),
           for (final d in Difficulty.values)
             Container(
               width: 28,
@@ -318,8 +318,8 @@ class _QRow extends StatelessWidget {
           child: Row(children: [
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(q.text.trim().isEmpty ? tr('(görselli soru)') : q.text.trim(), maxLines: 1, overflow: TextOverflow.ellipsis),
-                Text(q.topicLabel, maxLines: 1, overflow: TextOverflow.ellipsis, style: Theme.of(context).textTheme.bodySmall),
+                Text(q.text.trim().isEmpty ? tr('(görselli soru)') : q.text.trim()),
+                Text(q.topicLabel, style: Theme.of(context).textTheme.bodySmall),
               ]),
             ),
             const SizedBox(width: 8),

@@ -50,9 +50,8 @@ Future<void> pickNoteForAi(BuildContext context) async {
               for (final x in notes)
                 ListTile(
                   leading: IconBadge(noteIcon(x.kind), color: noteColor(x.kind)),
-                  title: Text(x.displayTitle, maxLines: 1, overflow: TextOverflow.ellipsis),
-                  subtitle: Text([x.subject, x.topicLabel].where((s) => s.isNotEmpty).toSet().join(' · '),
-                      maxLines: 1, overflow: TextOverflow.ellipsis),
+                  title: Text(x.displayTitle),
+                  subtitle: Text([x.subject, x.topicLabel].where((s) => s.isNotEmpty).toSet().join(' · ')),
                   onTap: () => Navigator.pop(ctx, x),
                 ),
             ]),
@@ -367,7 +366,7 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
         }
       },
       child: Scaffold(
-        appBar: AppBar(title: Text(tr('Nottan soru üret'))),
+        appBar: AppBar(title: FitText(tr('Nottan soru üret'), maxLines: 2)),
         bottomNavigationBar: AdBottomBar(page: AdPage.aiQuestions, child: selected == 0 && added.isEmpty
             ? null
             : SafeArea(
@@ -726,7 +725,7 @@ class _NotesHeader extends StatelessWidget {
               avatar: Icon(originIcon(n.type), size: 16, color: originColor(n.type)),
               label: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 220),
-                child: Text(n.displayTitle, maxLines: 1, overflow: TextOverflow.ellipsis),
+                child: Text(n.displayTitle),
               ),
             ),
           if (notes.length > 8) Chip(visualDensity: VisualDensity.compact, label: Text(tr('+{0} not', [notes.length - 8]))),

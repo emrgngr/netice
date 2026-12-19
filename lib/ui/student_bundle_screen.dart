@@ -412,7 +412,7 @@ class _StudentBundleScreenState extends State<StudentBundleScreen> {
         if (!_all) ...[
           const SizedBox(height: 12),
           TextField(
-            decoration: InputDecoration(isDense: true, prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Ad ya da numara ara')),
+            decoration: InputDecoration(isDense: true, prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Ad ya da numara ara'), hintMaxLines: 8),
             onChanged: (v) => setState(() => _query = v),
           ),
           Align(
@@ -577,7 +577,7 @@ class _StudentBundleScreenState extends State<StudentBundleScreen> {
     );
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Toplu belge çıktısı'))),
+      appBar: AppBar(title: FitText(tr('Toplu belge çıktısı'), maxLines: 2)),
       bottomNavigationBar: AdBottomBar(page: AdPage.bundle, child: bar),
       body: Center(
         child: ConstrainedBox(
@@ -744,7 +744,7 @@ class _StudentChip extends StatelessWidget {
             const SizedBox(width: 10),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(student.fullName, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
+                Text(student.fullName, style: const TextStyle(fontWeight: FontWeight.w700)),
                 Text('${tr('No')} ${student.number} · ${student.className}',
                     style: TextStyle(fontSize: 11.5, color: t.colorScheme.onSurface.withValues(alpha: 0.6))),
               ]),

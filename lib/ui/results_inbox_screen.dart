@@ -87,7 +87,7 @@ class _ResultsInboxScreenState extends State<ResultsInboxScreen> {
           controller: c,
           autofocus: true,
           maxLines: 3,
-          decoration: const InputDecoration(hintText: 'https://neticeoptik.com/sonuc#…'),
+          decoration: const InputDecoration(hintText: 'https://neticeoptik.com/sonuc#…', hintMaxLines: 8),
         ),
         actions: [
           TextButton(onPressed: () => Navigator.pop(ctx), child: Text(tr('Vazgeç'))),
@@ -184,7 +184,7 @@ class _ResultsInboxScreenState extends State<ResultsInboxScreen> {
 
   Future<void> _openDetail(SavedResult r) => Navigator.of(context).push(MaterialPageRoute(
       builder: (_) => Scaffold(
-            appBar: AppBar(title: Text(r.exam.isEmpty ? tr('Sonuçlarım') : r.exam)),
+            appBar: AppBar(title: FitText(r.exam.isEmpty ? tr('Sonuçlarım') : r.exam, maxLines: 2)),
             body: SingleChildScrollView(padding: const EdgeInsets.all(16), child: ResultView(data: r.data)),
           )));
 
@@ -239,7 +239,7 @@ class _ResultsInboxScreenState extends State<ResultsInboxScreen> {
     final now = DateTime.now();
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.inbox),
-      appBar: AppBar(title: Text(tr('Sonuçlarım'))),
+      appBar: AppBar(title: FitText(tr('Sonuçlarım'), maxLines: 2)),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: _addMenu,
         icon: const Icon(Icons.qr_code_scanner_rounded),
@@ -272,7 +272,7 @@ class _ResultsInboxScreenState extends State<ResultsInboxScreen> {
                 Card(
                   child: ListTile(
                     leading: _scoreBadge(context, r.data),
-                    title: Text([if (r.name.isNotEmpty) r.name, r.exam].join(' · '), maxLines: 2, overflow: TextOverflow.ellipsis),
+                    title: Text([if (r.name.isNotEmpty) r.name, r.exam].join(' · ')),
                     subtitle: Text([
                       if (r.date != null) L10n.date(r.date!),
                       if (r.expiredAt(now)) tr('Süresi doldu') else if (r.info?.expires != null) tr('Son gün: {0}', [L10n.date(r.info!.expires!)]),

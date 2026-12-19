@@ -39,7 +39,7 @@ class TimeAlertScreen extends StatelessWidget {
         );
     final on = p.timeAlertOn;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Süre uyarıları'))),
+      appBar: AppBar(title: FitText(tr('Süre uyarıları'), maxLines: 2)),
       body: PageBody(max: 900, children: [
         SCard(
           radius: 24,

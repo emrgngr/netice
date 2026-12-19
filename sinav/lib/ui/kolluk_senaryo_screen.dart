@@ -28,7 +28,7 @@ class _KollukSenaryoScreenState extends State<KollukSenaryoScreen> {
     final c = context.c;
     final adim = kollukSenaryolari.fold<int>(0, (a, s) => a + s.adimlar.length);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Saha senaryoları')), actions: [
+      appBar: AppBar(title: FitText(tr('Saha senaryoları'), maxLines: 2), actions: [
         PdfButton(
           onPressed: () => PdfExport.questions(context, tr('Saha senaryoları'), [for (final x in kollukSenaryolari) ...senaryoSorulari(x, olayIle: true)]),
         ),
@@ -163,7 +163,7 @@ class _KollukSenaryoOynaState extends State<KollukSenaryoOyna> {
   Widget build(BuildContext context) {
     final c = context.c;
     return Scaffold(
-      appBar: AppBar(title: Text(tr(s.baslik)), actions: [
+      appBar: AppBar(title: FitText(tr(s.baslik), maxLines: 2), actions: [
         PdfButton(onPressed: () => PdfExport.questions(context, tr(s.baslik), senaryoSorulari(s), subtitle: tr(s.olay))),
       ]),
       body: PageBody(max: 820, children: [

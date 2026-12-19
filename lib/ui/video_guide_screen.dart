@@ -423,7 +423,7 @@ class _VideoGuideScreenState extends State<VideoGuideScreen> {
       appBar: AppBar(
         backgroundColor: NColors.ink,
         foregroundColor: Colors.white,
-        title: Text(widget.title ?? tr('Video rehber')),
+        title: FitText(widget.title ?? tr('Video rehber'), maxLines: 2),
         actions: [
           IconButton(
             tooltip: tr('Videoyu indir'),

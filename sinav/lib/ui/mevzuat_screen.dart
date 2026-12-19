@@ -38,7 +38,7 @@ class _MevzuatScreenState extends State<MevzuatScreen> {
     final ilgili = widget.topicId == null ? const <Kanun>[] : kanunlarOf(widget.topicId!);
     final digerleri = [for (final k in kanunlar) if (!ilgili.contains(k)) k];
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Güncel mevzuat'))),
+      appBar: AppBar(title: FitText(tr('Güncel mevzuat'), maxLines: 2)),
       body: ListenableBuilder(
         listenable: MevzuatIzleme.instance,
         builder: (context, _) {
@@ -117,7 +117,7 @@ class _KanunCard extends StatelessWidget {
           ]),
           if (konular.isNotEmpty) ...[
             const SizedBox(height: 6),
-            Text(konular.join(' · '), maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.3)),
+            Text(konular.join(' · '), style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.3)),
           ],
           if (d != null) ...[
             const SizedBox(height: 6),

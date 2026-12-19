@@ -257,8 +257,6 @@ class SelectionBar<K> extends StatelessWidget {
                   Expanded(
                     child: Text(
                       label?.call(n) ?? tr('{0} seçildi', [n]),
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
                       style: const TextStyle(fontWeight: FontWeight.w800),
                     ),
                   ),
@@ -462,7 +460,7 @@ Future<bool> confirmDelete(
                 if (message != null) Text(message, style: const TextStyle(height: 1.4)),
                 if (preview.isNotEmpty) ...[
                   const SizedBox(height: 10),
-                  for (final p in preview.take(5)) line(Icons.remove_rounded, muted, p.length > 90 ? '${p.substring(0, 88)}…' : p),
+                  for (final p in preview.take(5)) line(Icons.remove_rounded, muted, p),
                   if (preview.length > 5)
                     Padding(
                       padding: const EdgeInsets.only(top: 6, left: 26),

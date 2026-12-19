@@ -131,7 +131,7 @@ class _MusicFindScreenState extends State<MusicFindScreen> {
         final results = _results;
         return Scaffold(
           bottomNavigationBar: const AdBannerBar(AdPage.musicFind),
-          appBar: AppBar(title: Text(tr('Telifsiz müzik bul'))),
+          appBar: AppBar(title: FitText(tr('Telifsiz müzik bul'), maxLines: 2)),
           body: Watermark(
             child: ListView(
               padding: EdgeInsets.fromLTRB(16, 8, 16, 40 + MediaQuery.paddingOf(context).bottom),
@@ -152,7 +152,7 @@ class _MusicFindScreenState extends State<MusicFindScreen> {
                         onSubmitted: (_) => _searchText(),
                         decoration: InputDecoration(
                           prefixIcon: const Icon(Icons.search_rounded),
-                          hintText: tr('Besteci, eser ya da tür yazın (ör. Chopin, vals, ney)'),
+                          hintText: tr('Besteci, eser ya da tür yazın (ör. Chopin, vals, ney)'), hintMaxLines: 8,
                           border: OutlineInputBorder(borderRadius: BorderRadius.circular(18)),
                           suffixIcon: IconButton(
                             tooltip: tr('Ara'),
@@ -306,15 +306,13 @@ class _ResultCard extends StatelessWidget {
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(track.title, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800)),
+              Text(track.title, style: const TextStyle(fontWeight: FontWeight.w800)),
               const SizedBox(height: 2),
               Text(
                 [
                   if (track.composer.isNotEmpty) track.composer,
                   if (track.seconds > 0) formatTrackTime(Duration(seconds: track.seconds)),
                 ].join(' · '),
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
                 style: TextStyle(fontSize: 12.5, color: muted),
               ),
               const SizedBox(height: 4),

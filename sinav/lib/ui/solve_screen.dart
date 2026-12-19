@@ -241,7 +241,7 @@ class _SolveScreenState extends State<SolveScreen> {
     ];
     return Scaffold(
       appBar: AppBar(
-        title: Text(tr('Çözüm yolu')),
+        title: FitText(tr('Çözüm yolu'), maxLines: 2),
         actions: [IconButton(tooltip: tr('Netice Çözüm Yöntemi'), onPressed: _methodInfo, icon: const Icon(Icons.info_outline_rounded))],
       ),
       body: Column(children: [
@@ -1245,7 +1245,7 @@ class SolutionBookScreen extends StatelessWidget {
         final seen = <String>{};
         final entries = [for (final e in book.items) if (seen.add(e.qid)) e];
         return Scaffold(
-          appBar: AppBar(title: Text(tr('Çözüm defteri'))),
+          appBar: AppBar(title: FitText(tr('Çözüm defteri'), maxLines: 2)),
           body: PageBody(max: 900, children: [
             MistakeSummary(progress: p),
             const SizedBox(height: 12),
@@ -1277,7 +1277,7 @@ class SolutionBookScreen extends StatelessWidget {
                           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                             Text(Content.topicOfQuestion(q.id)?.title ?? '', style: TextStyle(fontSize: 12, color: c.accInk, fontWeight: FontWeight.w800)),
                             const SizedBox(height: 4),
-                            Text(q.text, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.ink, height: 1.35)),
+                            Text(q.text, style: TextStyle(color: c.ink, height: 1.35)),
                             if (MistakeKind.byId(p.mistakes[q.id]) case final m?) ...[
                               const SizedBox(height: 6),
                               Pill(m.label, icon: Icons.manage_search_rounded),

@@ -4,6 +4,8 @@
 // Çıktılar build/screenshots/tum/<tema>_<sayfa>[_kaydırma].png
 import 'dart:io';
 
+import 'kesik.dart';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:netice/bank/bank_store.dart';
@@ -239,6 +241,7 @@ void main() {
                 best.position.jumpTo(scroll.clamp(0, best.position.maxScrollExtent));
               }
             });
+            if (const bool.fromEnvironment('KESIK')) kesikTopla(name, problems);
           } catch (e) {
             problems.add('$name: ${'$e'.split('\n').first}');
           } finally {

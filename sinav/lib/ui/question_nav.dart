@@ -197,8 +197,6 @@ class _QuestionStripState extends State<QuestionStrip> {
           Flexible(
             child: Text(
               tr('{0} cevaplı', [answered]),
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
               style: TextStyle(color: c.sub, fontWeight: FontWeight.w700, fontSize: 13),
             ),
           ),
@@ -285,8 +283,6 @@ class _SectionMark extends StatelessWidget {
           decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(10)),
           child: Text(
             name,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
             style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800, fontSize: 12),
           ),
         ),
@@ -413,8 +409,6 @@ class _QuestionGridState extends State<QuestionGrid> {
                     child: Column(children: [
                       Text('$n', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: filter == f ? Colors.white : c.ink)),
                       Text(label,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
                           style: TextStyle(fontWeight: FontWeight.w700, fontSize: 12, color: filter == f ? Colors.white : c.sub)),
                     ]),
                   ),
@@ -432,7 +426,7 @@ class _QuestionGridState extends State<QuestionGrid> {
                 child: Row(children: [
                   Container(width: 4, height: 16, decoration: BoxDecoration(color: c.acc, borderRadius: BorderRadius.circular(2))),
                   const SizedBox(width: 8),
-                  Expanded(child: Text(name, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink))),
+                  Expanded(child: Text(name, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink))),
                   Text(
                     tr('{0}–{1} · {2} cevaplı', [from + 1, to, [for (var k = from; k < to; k++) if (d.answered(k) || d.result(k) != null) k].length]),
                     style: TextStyle(color: c.mute, fontWeight: FontWeight.w700, fontSize: 12),

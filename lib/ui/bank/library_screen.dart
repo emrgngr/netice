@@ -168,12 +168,13 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
           backgroundColor: widget.embedded ? Colors.transparent : null,
           titleSpacing: widget.embedded ? 20 : null,
           title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(tr('Kütüphane'), style: t.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800)),
-            Text(
+            FitText(tr('Kütüphane'), style: t.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800), maxLines: 1),
+            FitText(
               bank.decks.isEmpty
                   ? tr('{0} soru · {1} not · {2} kitapçık', [bank.questions.length, bank.notes.length, bank.booklets.length])
                   : tr('{0} soru · {1} not · {2} kitapçık · {3} sunum', [bank.questions.length, bank.notes.length, bank.booklets.length, bank.decks.length]),
               style: t.textTheme.bodySmall?.copyWith(color: t.colorScheme.onSurface.withValues(alpha: 0.6)),
+              maxLines: 1,
             ),
           ]),
           actions: [
@@ -476,7 +477,7 @@ class _QuestionsTabState extends State<QuestionsTab> with _BankListener {
               onChanged: (v) => setState(() => _f = _f.copyWith(query: v)),
               decoration: InputDecoration(
                 isDense: true,
-                hintText: tr('Soru, konu, etiket ara'),
+                hintText: tr('Soru, konu, etiket ara'), hintMaxLines: 8,
                 prefixIcon: const Icon(Icons.search_rounded),
                 suffixIcon: _search.text.isEmpty
                     ? null
@@ -940,7 +941,7 @@ class _NotesTabState extends State<NotesTab> with _BankListener, SelectableState
           Expanded(
             child: TextField(
               onChanged: (v) => setState(() => _f = _f.copyWith(query: v)),
-              decoration: InputDecoration(isDense: true, hintText: tr('Not ara'), prefixIcon: const Icon(Icons.search_rounded)),
+              decoration: InputDecoration(isDense: true, hintText: tr('Not ara'), hintMaxLines: 8, prefixIcon: const Icon(Icons.search_rounded)),
             ),
           ),
           const SizedBox(width: 8),
@@ -1154,7 +1155,7 @@ class NoteCard extends StatelessWidget {
                     const SizedBox(width: 4),
                   ],
                   Expanded(
-                    child: Text(n.shortTitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15)),
+                    child: Text(n.shortTitle, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15)),
                   ),
                   if (n.favorite) const Icon(Icons.star_rounded, color: NColors.amber, size: 18),
                 ]),
@@ -1166,13 +1167,11 @@ class NoteCard extends StatelessWidget {
                     n.grade,
                     if (n.topicLabel != n.subject && n.topicLabel != n.displayTitle) n.topicLabel,
                   ].where((s) => s.trim().isNotEmpty).join(' · ').ifEmpty(n.kind.label),
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
                   style: TextStyle(color: muted, fontWeight: FontWeight.w600, fontSize: 12.5),
                 ),
                 if (preview.isNotEmpty) ...[
                   const SizedBox(height: 4),
-                  Text(preview.replaceAll('\n', ' '), maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall),
+                  Text(preview.replaceAll('\n', ' '), style: t.textTheme.bodySmall),
                 ],
                 if (preview.isEmpty && n.imageIds.isNotEmpty) ...[
                   const SizedBox(height: 4),
@@ -1183,7 +1182,7 @@ class NoteCard extends StatelessWidget {
                   Row(mainAxisSize: MainAxisSize.min, children: [
                     Icon(Icons.folder_rounded, size: 15, color: folderColor(folder)),
                     const SizedBox(width: 4),
-                    Flexible(child: Text(bank.folderLabel(folder), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12, color: muted))),
+                    Flexible(child: Text(bank.folderLabel(folder), style: TextStyle(fontSize: 12, color: muted))),
                   ]),
                 ],
               ]),
@@ -1441,8 +1440,6 @@ class _NoteSelectHead extends StatelessWidget {
             Expanded(
               child: Text(
                 sel.isEmpty ? tr('Notlara dokunarak seçin') : tr('{0} not seçildi', [sel.count]),
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
                 style: TextStyle(fontWeight: FontWeight.w800, color: t.colorScheme.onSurface),
               ),
             ),

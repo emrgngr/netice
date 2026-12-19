@@ -61,7 +61,7 @@ Future<String?> askFolderName(BuildContext context, {String initial = '', bool r
         controller: c,
         autofocus: true,
         textCapitalization: TextCapitalization.sentences,
-        decoration: InputDecoration(labelText: tr('Klasör adı'), hintText: tr('ör. 1. Hafta · Kuvvet ve Hareket')),
+        decoration: InputDecoration(labelText: tr('Klasör adı'), hintText: tr('ör. 1. Hafta · Kuvvet ve Hareket'), hintMaxLines: 8),
         onSubmitted: (v) => Navigator.pop(ctx, v),
       ),
       actions: [
@@ -111,7 +111,7 @@ Future<void> moveFolderTo(BuildContext context, BankFolder f) async {
                 ListTile(
                   contentPadding: EdgeInsetsDirectional.only(start: 16 + 22.0 * bank.folderDepth(x), end: 16),
                   leading: Icon(Icons.folder_rounded, color: folderColor(x)),
-                  title: Text(x.name, maxLines: 1, overflow: TextOverflow.ellipsis),
+                  title: Text(x.name),
                   trailing: f.parentId == x.id ? const Icon(Icons.check_rounded, color: NColors.emerald) : null,
                   onTap: () => Navigator.pop(ctx, x.id),
                 ),
@@ -230,7 +230,7 @@ Future<bool> moveToFolder(BuildContext context, FolderKind kind, Set<String> ids
               ListTile(
                 contentPadding: EdgeInsetsDirectional.only(start: 16 + 22.0 * bank.folderDepth(f), end: 16),
                 leading: Icon(bank.folderDepth(f) == 0 ? Icons.folder_rounded : Icons.subdirectory_arrow_right_rounded, color: folderColor(f), size: 30),
-                title: Text(f.name, maxLines: 1, overflow: TextOverflow.ellipsis),
+                title: Text(f.name),
                 subtitle: Text(kind == FolderKind.notes ? tr('{0} not', [bank.countIn(f)]) : tr('{0} soru', [bank.countIn(f)])),
                 trailing: current.length == 1 && current.first == f.id ? const Icon(Icons.check_rounded, color: NColors.emerald) : null,
                 onTap: () => Navigator.pop(ctx, f.id),
@@ -417,8 +417,6 @@ class FolderStrip extends StatelessWidget {
             Expanded(
               child: Text(
                 tr('"{0}" klasörü açık. Eklediğiniz yeni içerik bu klasöre girer.', [open.name]),
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
                 style: t.textTheme.bodySmall?.copyWith(color: muted),
               ),
             ),
@@ -520,7 +518,7 @@ class _FolderTile extends StatelessWidget {
               const SizedBox(width: 8),
               ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 180),
-                child: Text(name, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w700, color: on)),
+                child: Text(name, style: TextStyle(fontWeight: FontWeight.w700, color: on)),
               ),
               const SizedBox(width: 6),
               Container(

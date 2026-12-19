@@ -162,8 +162,6 @@ class _PromoCardState extends State<PromoCard> {
                             const SizedBox(height: 8),
                             Text(
                               it.title,
-                              maxLines: 2,
-                              overflow: TextOverflow.ellipsis,
                               style: TextStyle(fontWeight: FontWeight.w700, fontSize: 13, height: 1.25, color: c.ink),
                             ),
                             if (it.price.isNotEmpty)

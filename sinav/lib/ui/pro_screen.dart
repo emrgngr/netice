@@ -21,7 +21,7 @@ class ProScreen extends StatelessWidget {
         final c = context.c;
         final active = pro.plan;
         return Scaffold(
-          appBar: AppBar(title: Text(tr('Netice Sınav Pro'))),
+          appBar: AppBar(title: FitText(tr('Netice Sınav Pro'), maxLines: 2)),
           body: PageBody(max: 1080, children: [
             Container(
               padding: const EdgeInsets.all(18),

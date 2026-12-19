@@ -92,7 +92,7 @@ class _ScoreScreenState extends State<ScoreScreen> {
         initialValue: calc.id,
         isExpanded: true,
         decoration: InputDecoration(labelText: tr('Sınav'), border: const OutlineInputBorder()),
-        items: [for (final x in Scores.all) DropdownMenuItem(value: x.id, child: Text(tr(x.name), overflow: TextOverflow.ellipsis))],
+        items: [for (final x in Scores.all) DropdownMenuItem(value: x.id, child: FitText(tr(x.name)))],
         onChanged: (v) => setState(() => _setCalc(Scores.all.firstWhere((x) => x.id == v))),
       );
 
@@ -296,7 +296,7 @@ class _ScoreScreenState extends State<ScoreScreen> {
       initialIndex: widget.tab,
       child: Scaffold(
         appBar: AppBar(
-          title: Text(tr('Puan hesaplama')),
+          title: FitText(tr('Puan hesaplama'), maxLines: 2),
           bottom: TabBar(
             labelColor: c.accInk,
             indicatorColor: c.acc,

@@ -44,7 +44,7 @@ class SecurityScreen extends StatelessWidget {
     ];
     final secExams = Content.exams.where((e) => e.group == 'Güvenlik').toList();
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Güvenlik ve Askerî'))),
+      appBar: AppBar(title: FitText(tr('Güvenlik ve Askerî'), maxLines: 2)),
       body: PageBody(max: 980, children: [
         SCard(
           gradient: heroGradient(c),
@@ -197,9 +197,9 @@ class _HubCard extends StatelessWidget {
             child: Icon(icon, color: c.accInk),
           ),
           const Spacer(),
-          Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15)),
+          Text(title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15)),
           const SizedBox(height: 2),
-          Text(text, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.3)),
+          Text(text, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.3)),
         ]),
       ),
     );
@@ -286,7 +286,7 @@ class _FitnessScreenState extends State<FitnessScreen> {
             controller: ctl,
             autofocus: true,
             keyboardType: TextInputType.datetime,
-            decoration: InputDecoration(hintText: tr('dk:sn (ör. 1:20)')),
+            decoration: InputDecoration(hintText: tr('dk:sn (ör. 1:20)'), hintMaxLines: 8),
           ),
         ]),
         actions: [
@@ -315,7 +315,7 @@ class _FitnessScreenState extends State<FitnessScreen> {
     final logs = p.security.logs.where((l) => l.kind == kind).toList();
     final best = logs.isEmpty ? null : logs.map((l) => l.ms).reduce(math.min);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Fiziki yeterlilik'))),
+      appBar: AppBar(title: FitText(tr('Fiziki yeterlilik'), maxLines: 2)),
       body: PageBody(children: [
         SegmentedButton<String>(
           segments: [for (final e in kinds.entries) ButtonSegment(value: e.key, label: Text(e.value))],
@@ -612,7 +612,7 @@ class _InterviewScreenState extends State<InterviewScreen> {
     final hist = p.security.ratings;
     final avg = hist.isEmpty ? null : hist.fold(0, (a, r) => a + r.score) / hist.length;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Mülakat provası'))),
+      appBar: AppBar(title: FitText(tr('Mülakat provası'), maxLines: 2)),
       body: PageBody(children: [
         Wrap(spacing: 8, runSpacing: 8, children: [
           for (final g in ['', ...interviewGroups])
@@ -732,7 +732,7 @@ class _InterviewScreenState extends State<InterviewScreen> {
                 child: Row(children: [
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text(interviewQuestion(r.questionId)?.text ?? r.questionId, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.ink, fontWeight: FontWeight.w700)),
+                      Text(interviewQuestion(r.questionId)?.text ?? r.questionId, style: TextStyle(color: c.ink, fontWeight: FontWeight.w700)),
                       Text(fmtDate(r.date), style: TextStyle(color: c.sub, fontSize: 12)),
                     ]),
                   ),
@@ -778,7 +778,7 @@ class ShiftScreen extends StatelessWidget {
     final start = DateTime.tryParse(s.shiftStart);
     final plan = ShiftPlanner.plan(s, DateTime.now());
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Nöbet modu'))),
+      appBar: AppBar(title: FitText(tr('Nöbet modu'), maxLines: 2)),
       body: PageBody(children: [
         SCard(
           color: c.emSoft,
@@ -979,7 +979,7 @@ class PersonalDatesScreen extends StatelessWidget {
     final today = DateTime.now();
     final t0 = DateTime(today.year, today.month, today.day);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Terfi ve sınav takvimi'))),
+      appBar: AppBar(title: FitText(tr('Terfi ve sınav takvimi'), maxLines: 2)),
       floatingActionButton: FloatingActionButton.extended(
         backgroundColor: c.btn,
         foregroundColor: Colors.white,

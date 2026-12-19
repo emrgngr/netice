@@ -161,7 +161,7 @@ class _SectionsScreenState extends State<SectionsScreen> {
       at += c;
     }
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Ders bölümleri')), actions: [
+      appBar: AppBar(title: FitText(tr('Ders bölümleri'), maxLines: 2), actions: [
         if (_exam.sections.isNotEmpty)
           TextButton(onPressed: _clear, child: Text(tr('Kaldır'))),
       ]),
@@ -202,7 +202,7 @@ class _SectionsScreenState extends State<SectionsScreen> {
                         child: TextField(
                           controller: _rows[i].name,
                           textCapitalization: TextCapitalization.sentences,
-                          decoration: InputDecoration(labelText: tr('{0}. ders', [i + 1]), hintText: tr('Örn. Matematik')),
+                          decoration: InputDecoration(labelText: tr('{0}. ders', [i + 1]), hintText: tr('Örn. Matematik'), hintMaxLines: 8),
                         ),
                       ),
                       const SizedBox(width: 10),

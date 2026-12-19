@@ -272,17 +272,15 @@ class _SliderKart extends StatelessWidget {
                   ]),
                   const SizedBox(height: 10),
                   Text(d.baslik,
-                      maxLines: 3,
-                      overflow: TextOverflow.ellipsis,
                       style: TextStyle(color: beyaz, fontWeight: FontWeight.w900, fontSize: 16.5, height: 1.28)),
                   if (d.ozet.isNotEmpty) ...[
                     const SizedBox(height: 6),
-                    Text(d.ozet, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: soluk, height: 1.35, fontSize: 13)),
+                    Text(d.ozet, style: TextStyle(color: soluk, height: 1.35, fontSize: 13)),
                   ],
                   const Spacer(),
                   Row(children: [
                     Expanded(
-                      child: Text(k.ad, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: soluk, fontSize: 12)),
+                      child: Text(k.ad, style: TextStyle(color: soluk, fontSize: 12)),
                     ),
                     Text(tr('Resmî sayfada oku'), style: TextStyle(color: beyaz, fontWeight: FontWeight.w800, fontSize: 13)),
                     const SizedBox(width: 4),
@@ -327,7 +325,7 @@ class KollukDuyuruScreen extends StatelessWidget {
       initialIndex: sekme,
       child: Scaffold(
         appBar: AppBar(
-          title: Text(tr('Resmî duyurular')),
+          title: FitText(tr('Resmî duyurular'), maxLines: 2),
           actions: [
             ListenableBuilder(
               listenable: s,
@@ -483,7 +481,7 @@ class _DuyuruKarti extends StatelessWidget {
             Text(d.baslik, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, height: 1.3)),
             if (d.ozet.isNotEmpty) ...[
               const SizedBox(height: 4),
-              Text(d.ozet, maxLines: 3, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, height: 1.35, fontSize: 13)),
+              Text(d.ozet, style: TextStyle(color: c.sub, height: 1.35, fontSize: 13)),
             ],
             if (sinavlar.isNotEmpty) ...[
               const SizedBox(height: 8),
@@ -676,7 +674,7 @@ class KollukKarsilastirScreen extends StatelessWidget {
     }
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Karşılaştırma tablosu'))),
+      appBar: AppBar(title: FitText(tr('Karşılaştırma tablosu'), maxLines: 2)),
       body: ListView(padding: const EdgeInsets.fromLTRB(12, 8, 12, 32), children: [
         Text(
           tr('Yatay kaydırın. Bir satıra dokununca o sınavın ayrıntılı şartları açılır.'),
@@ -711,7 +709,7 @@ class KollukKarsilastirScreen extends StatelessWidget {
                         for (final e in sutunlar)
                           DataCell(SizedBox(
                             width: e == 'Aşamalar' ? 260 : 200,
-                            child: Text(hucre(s, e), style: TextStyle(color: c.ink, fontSize: 12.5, height: 1.35), maxLines: 7, overflow: TextOverflow.ellipsis),
+                            child: Text(hucre(s, e), style: TextStyle(color: c.ink, fontSize: 12.5, height: 1.35)),
                           )),
                       ],
                     ),
@@ -912,7 +910,7 @@ class KollukSartScreen extends StatelessWidget {
     final exam = Content.exam(sinav);
     final s = KollukDuyurular.instance..load();
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Sınav şartları'))),
+      appBar: AppBar(title: FitText(tr('Sınav şartları'), maxLines: 2)),
       body: ListenableBuilder(
         listenable: s,
         builder: (context, _) {

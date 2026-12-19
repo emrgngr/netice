@@ -153,8 +153,6 @@ class _AppMenuDrawerState extends State<AppMenuDrawer> {
                           Text(tr('Tüm menü'),
                               style: const TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w800, letterSpacing: -0.3)),
                           Text(tr('{0} özellik, tek yerde', [total]),
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
                               style: TextStyle(color: Colors.white.withValues(alpha: 0.78), fontSize: 12.5)),
                         ]),
                       ),
@@ -181,7 +179,7 @@ class _AppMenuDrawerState extends State<AppMenuDrawer> {
                         style: const TextStyle(color: NColors.ink, fontSize: 15),
                         cursorColor: NColors.ink,
                         decoration: InputDecoration(
-                          hintText: tr('Menüde ara'),
+                          hintText: tr('Menüde ara'), hintMaxLines: 8,
                           hintStyle: const TextStyle(color: Color(0xFF6B7391)),
                           prefixIcon: const Icon(Icons.search_rounded, color: Color(0xFF6B7391)),
                           suffixIcon: _q.text.isEmpty
@@ -234,8 +232,6 @@ class _AppMenuDrawerState extends State<AppMenuDrawer> {
                           const SizedBox(width: 8),
                           Expanded(
                             child: Text(g.title.toUpperCase(),
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
                                 style: TextStyle(color: muted, fontSize: 11.5, fontWeight: FontWeight.w800, letterSpacing: 1.1)),
                           ),
                         ]),
@@ -321,9 +317,9 @@ class _Row extends StatelessWidget {
         const SizedBox(width: 14),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(title, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: ink, fontSize: 14.5, fontWeight: FontWeight.w700)),
+            Text(title, style: TextStyle(color: ink, fontSize: 14.5, fontWeight: FontWeight.w700)),
             if (subtitle.isNotEmpty)
-              Text(subtitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: muted, fontSize: 12.5)),
+              Text(subtitle, style: TextStyle(color: muted, fontSize: 12.5)),
           ]),
         ),
         Icon(Icons.chevron_right_rounded, color: muted, size: 20),

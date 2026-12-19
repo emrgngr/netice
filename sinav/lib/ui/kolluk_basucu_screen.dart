@@ -161,7 +161,7 @@ class TeskilatDetayScreen extends StatelessWidget {
           ]),
         );
     return Scaffold(
-      appBar: AppBar(title: Text(t.ad), actions: [
+      appBar: AppBar(title: FitText(t.ad, maxLines: 2), actions: [
         PdfButton(onPressed: () => PdfExport.document(context, t.ad, teskilatPdf(t, hatalar, yanlislar), subtitle: t.bagli)),
       ]),
       body: PageBody(max: 900, children: [
@@ -440,7 +440,7 @@ class _KollukHatalarSekmesiState extends State<KollukHatalarSekmesi> {
       TextField(
         key: const ValueKey('kolluk-hata-ara'),
         onChanged: (v) => setState(() => _q = v),
-        decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Ara: arama, gözaltı, müdafi, disiplin…')),
+        decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Ara: arama, gözaltı, müdafi, disiplin…'), hintMaxLines: 8),
       ),
       const SizedBox(height: 10),
       SingleChildScrollView(
@@ -487,7 +487,7 @@ class KollukHatalarScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        appBar: AppBar(title: Text(tr('Hatalar ve yanlışlar')), actions: [
+        appBar: AppBar(title: FitText(tr('Hatalar ve yanlışlar'), maxLines: 2), actions: [
           PdfButton(
             onPressed: () => PdfExport.document(context, tr('Hatalar ve yanlışlar'), hatalarPdf(
               [for (final h in kollukHatalari) if (h.ilgili(teskilat)) h],

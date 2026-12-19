@@ -406,7 +406,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
       },
       child: Scaffold(
         appBar: AppBar(
-          title: Text(widget.booklet == null ? tr('Yeni soru kitapçığı') : _displayName),
+          title: FitText(widget.booklet == null ? tr('Yeni soru kitapçığı') : _displayName, maxLines: 2),
           actions: [
             TextButton.icon(onPressed: _ids.isEmpty ? null : _save, icon: const Icon(Icons.save_outlined), label: Text(tr('Kaydet'))),
             const SizedBox(width: 6),
@@ -580,10 +580,9 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
               child: Text('${i + 1}', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 13, color: t.colorScheme.onSurface)),
             ),
             title: q.text.trim().isNotEmpty
-                ? Text(q.text.trim(), maxLines: 2, overflow: TextOverflow.ellipsis)
+                ? Text(q.text.trim())
                 : Align(alignment: AlignmentDirectional.centerStart, child: BankImage(q.imageId, height: 44)),
-            subtitle: Text([q.topicLabel, q.type.label, if (q.answerLabel.isNotEmpty) q.answerLabel].where((s) => s.isNotEmpty).join(' · '),
-                maxLines: 1, overflow: TextOverflow.ellipsis),
+            subtitle: Text([q.topicLabel, q.type.label, if (q.answerLabel.isNotEmpty) q.answerLabel].where((s) => s.isNotEmpty).join(' · ')),
             trailing: Row(mainAxisSize: MainAxisSize.min, children: [
               IconButton(
                 tooltip: tr('Çıkar'),
@@ -670,13 +669,13 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
         TextField(
           controller: _title,
           onChanged: (_) => _saved = false,
-          decoration: InputDecoration(labelText: tr('Sınav adı'), hintText: tr('Ör: 1. Dönem 2. Yazılı Sınavı')),
+          decoration: InputDecoration(labelText: tr('Sınav adı'), hintText: tr('Ör: 1. Dönem 2. Yazılı Sınavı'), hintMaxLines: 8),
         ),
         const SizedBox(height: 10),
         TextField(
           controller: _subtitle,
           onChanged: (_) => _saved = false,
-          decoration: InputDecoration(labelText: tr('Alt başlık (isteğe bağlı)'), hintText: tr('Ör: 9. Sınıflar Matematik')),
+          decoration: InputDecoration(labelText: tr('Alt başlık (isteğe bağlı)'), hintText: tr('Ör: 9. Sınıflar Matematik'), hintMaxLines: 8),
         ),
         const SizedBox(height: 10),
         Row(children: [
@@ -792,7 +791,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
         TextField(
           controller: _watermark,
           onChanged: (_) => _saved = false,
-          decoration: InputDecoration(labelText: tr('Filigran (isteğe bağlı)'), hintText: tr('Ör: kurum adı ya da "DENEME"')),
+          decoration: InputDecoration(labelText: tr('Filigran (isteğe bağlı)'), hintText: tr('Ör: kurum adı ya da "DENEME"'), hintMaxLines: 8),
         ),
       ]),
     ]);
@@ -926,7 +925,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
             for (final id in _o.noteIds)
               if (bank.noteById(id) case final n?)
                 InputChip(
-                  label: Text(n.displayTitle, overflow: TextOverflow.ellipsis),
+                  label: Text(n.displayTitle),
                   onDeleted: () => _setO(_o.copyWith(noteIds: [..._o.noteIds]..remove(id))),
                 ),
           ]),
@@ -1112,7 +1111,7 @@ class _QuestionPickerScreenState extends State<QuestionPickerScreen> {
     final allOn = list.isNotEmpty && list.every((q) => _sel.contains(q.id));
     return Scaffold(
       appBar: AppBar(
-        title: Text(tr('{0} soru seçili', [_sel.length])),
+        title: FitText(tr('{0} soru seçili', [_sel.length]), maxLines: 2),
         actions: [
           TextButton(
             onPressed: list.isEmpty
@@ -1139,7 +1138,7 @@ class _QuestionPickerScreenState extends State<QuestionPickerScreen> {
             Expanded(
               child: TextField(
                 onChanged: (v) => setState(() => _f = _f.copyWith(query: v)),
-                decoration: InputDecoration(isDense: true, hintText: tr('Soru, konu, etiket ara'), prefixIcon: const Icon(Icons.search_rounded)),
+                decoration: InputDecoration(isDense: true, hintText: tr('Soru, konu, etiket ara'), hintMaxLines: 8, prefixIcon: const Icon(Icons.search_rounded)),
               ),
             ),
             const SizedBox(width: 8),
@@ -1345,7 +1344,7 @@ class _AutoPickSheetState extends State<AutoPickSheet> {
                   Padding(
                     padding: const EdgeInsets.only(bottom: 6),
                     child: Row(children: [
-                      Expanded(child: Text(s, style: const TextStyle(fontWeight: FontWeight.w700), overflow: TextOverflow.ellipsis)),
+                      Expanded(child: Text(s, style: const TextStyle(fontWeight: FontWeight.w700))),
                       Text(
                         tr('bankada {0}', [have[s] ?? 0]),
                         style: TextStyle(
@@ -1500,7 +1499,7 @@ class _AutoPickSheetState extends State<AutoPickSheet> {
       ),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Row(children: [
-          Expanded(child: Text(s, style: const TextStyle(fontWeight: FontWeight.w800), overflow: TextOverflow.ellipsis)),
+          Expanded(child: Text(s, style: const TextStyle(fontWeight: FontWeight.w800))),
           Text(
             sum == 100 ? tr('{0} kolay, {1} orta, {2} zor', want) : tr('Toplam %{0}', [sum]),
             style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: sum == 100 ? null : NColors.coral, fontFeatures: tabular),
@@ -1639,10 +1638,10 @@ class _CoverCard extends StatelessWidget {
               ),
               const SizedBox(height: 6),
               Row(children: [
-                Expanded(child: Text(design.label, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13))),
+                Expanded(child: Text(design.label, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13))),
                 if (selected) Icon(Icons.check_circle_rounded, size: 16, color: t.colorScheme.primary),
               ]),
-              Text(design.hint, maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall?.copyWith(fontSize: 10.5)),
+              Text(design.hint, style: t.textTheme.bodySmall?.copyWith(fontSize: 10.5)),
             ]),
           ),
         ),

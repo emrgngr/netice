@@ -63,7 +63,7 @@ class ReportPreviewScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = Theme.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(title), actions: [
+      appBar: AppBar(title: FitText(title, maxLines: 2), actions: [
         if (makeDocx != null)
           Padding(
             padding: const EdgeInsetsDirectional.only(end: 12),

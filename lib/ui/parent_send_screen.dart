@@ -587,7 +587,7 @@ class _ParentSendSheetState extends State<_ParentSendSheet> {
                 Expanded(child: Text(tr('Gidecek mesaj'), style: const TextStyle(fontWeight: FontWeight.w700))),
                 TextButton.icon(onPressed: _editOnce, icon: const Icon(Icons.edit_outlined, size: 18), label: Text(tr('Düzenle'))),
               ]),
-              Text(preview, maxLines: 6, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall),
+              Text(preview, style: t.textTheme.bodySmall),
               if (_custom == null && (st.parentLanguage.isNotEmpty && st.parentLanguage != L10n.code))
                 Padding(
                   padding: const EdgeInsets.only(top: 6),
@@ -811,8 +811,8 @@ class _ParentSendScreenState extends State<ParentSendScreen> {
       bottomNavigationBar: const AdBannerBar(AdPage.parentSend),
       appBar: AppBar(
         title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text(tr('Velilere toplu gönder')),
-          Text('${exam.name} · ${exam.className}', style: t.textTheme.bodySmall, maxLines: 1, overflow: TextOverflow.ellipsis),
+          FitText(tr('Velilere toplu gönder'), maxLines: 1),
+          FitText('${exam.name} · ${exam.className}', style: t.textTheme.bodySmall, maxLines: 1),
         ]),
         actions: [
           IconButton(tooltip: tr('Veli mesajı şablonu'), icon: const Icon(Icons.edit_note_rounded), onPressed: _editTemplate),

@@ -435,7 +435,7 @@ class _RadarPainter extends CustomPainter {
     for (var i = 0; i < n; i++) {
       final v = axes[i].$2;
       canvas.drawCircle(at(i, v.clamp(0, 1)), 4, Paint()..color = v >= target ? NColors.emerald : NColors.coral);
-      final label = axes[i].$1.length > 16 ? '${axes[i].$1.substring(0, 15)}…' : axes[i].$1;
+      final label = axes[i].$1;
       final tp = TextPainter(
         text: TextSpan(children: [
           TextSpan(

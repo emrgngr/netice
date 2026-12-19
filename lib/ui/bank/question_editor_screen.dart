@@ -155,9 +155,8 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
                 for (final x in notes)
                   ListTile(
                     leading: const Icon(Icons.menu_book_rounded),
-                    title: Text(x.displayTitle, maxLines: 1, overflow: TextOverflow.ellipsis),
-                    subtitle: Text([x.subject, x.topicLabel].where((s) => s.isNotEmpty).toSet().join(' · '),
-                        maxLines: 1, overflow: TextOverflow.ellipsis),
+                    title: Text(x.displayTitle),
+                    subtitle: Text([x.subject, x.topicLabel].where((s) => s.isNotEmpty).toSet().join(' · ')),
                     onTap: () => Navigator.pop(ctx, x),
                   ),
               ]),
@@ -366,7 +365,7 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
                 QuestionType.wordBank => tr('Yönerge (boşsa: Boşlukları kutudaki sözcüklerle doldurunuz.)'),
                 QuestionType.ordering => tr('Soru kökü. Ör: Bir bitkinin büyüme adımlarının doğru sıralaması hangisidir?'),
                 _ => tr('Soru kökünü yazın (görsel eklediyseniz boş bırakabilirsiniz)'),
-              },
+              }, hintMaxLines: 8,
             ),
           ),
           const SizedBox(height: 12),
@@ -438,7 +437,7 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
           TextField(
             controller: _tags,
             onChanged: (_) => _dirty = true,
-            decoration: InputDecoration(labelText: tr('Etiketler'), hintText: tr('virgülle ayırın: deneme, LGS, tekrar'), prefixIcon: const Icon(Icons.tag_rounded)),
+            decoration: InputDecoration(labelText: tr('Etiketler'), hintText: tr('virgülle ayırın: deneme, LGS, tekrar'), hintMaxLines: 8, prefixIcon: const Icon(Icons.tag_rounded)),
           ),
           const SizedBox(height: 10),
           TextField(
@@ -453,7 +452,7 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
             onChanged: (_) => _dirty = true,
             decoration: InputDecoration(
               labelText: tr('Nottaki bölüm (isteğe bağlı)'),
-              hintText: tr('ör. 2. Newton\'un Yasaları'),
+              hintText: tr('ör. 2. Newton\'un Yasaları'), hintMaxLines: 8,
               prefixIcon: const Icon(Icons.segment_rounded),
             ),
           ),
@@ -501,7 +500,7 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
             maxLines: 10,
             onChanged: (_) => _dirty = true,
             textCapitalization: TextCapitalization.sentences,
-            decoration: InputDecoration(hintText: tr('Çözümlü kitapçıkta sorunun altına basılır')),
+            decoration: InputDecoration(hintText: tr('Çözümlü kitapçıkta sorunun altına basılır'), hintMaxLines: 8),
           ),
           const SizedBox(height: 10),
           _imageRow(_q.solutionImageId,
@@ -522,7 +521,7 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
       child: Scaffold(
         bottomNavigationBar: const AdBannerBar(AdPage.questionEdit),
         appBar: AppBar(
-          title: Text(_isNew ? tr('Yeni soru') : tr('Soruyu düzenle')),
+          title: FitText(_isNew ? tr('Yeni soru') : tr('Soruyu düzenle'), maxLines: 2),
           actions: [
             if (!_isNew)
               IconButton(
@@ -576,7 +575,7 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
                   child: TextField(
                     controller: _choices[i],
                     onChanged: (_) => setState(() => _dirty = true),
-                    decoration: InputDecoration(isDense: true, hintText: wordBank ? tr('Sözcük') : tr('{0} seçeneği', [letter(i)])),
+                    decoration: InputDecoration(isDense: true, hintText: wordBank ? tr('Sözcük') : tr('{0} seçeneği', [letter(i)]), hintMaxLines: 8),
                   ),
                 ),
               ]),
@@ -618,7 +617,7 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
                   controller: _items[i],
                   onChanged: (_) => _dirty = true,
                   textCapitalization: TextCapitalization.sentences,
-                  decoration: InputDecoration(isDense: true, hintText: tr('{0}. madde', [i + 1])),
+                  decoration: InputDecoration(isDense: true, hintText: tr('{0}. madde', [i + 1]), hintMaxLines: 8),
                 ),
               ),
               if (ty == QuestionType.matching || ty == QuestionType.wordBank) ...[
@@ -688,7 +687,7 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
                       textCapitalization: TextCapitalization.sentences,
                       decoration: InputDecoration(
                           isDense: true,
-                          hintText: _q.choiceImage(i) != null ? tr('Görselin altındaki yazı (isteğe bağlı)') : tr('{0} şıkkı', [letter(i)])),
+                          hintText: _q.choiceImage(i) != null ? tr('Görselin altındaki yazı (isteğe bağlı)') : tr('{0} şıkkı', [letter(i)]), hintMaxLines: 8),
                     ),
                   ),
                   if (_q.choiceImage(i) == null)
@@ -728,7 +727,7 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
                     decoration: InputDecoration(
                       isDense: true,
                       prefixIcon: const Icon(Icons.psychology_outlined, size: 18, color: NColors.amber),
-                      hintText: tr('{0} şıkkını seçen hangi yanılgıda? Ör: Paydaları topluyor', [letter(i)]),
+                      hintText: tr('{0} şıkkını seçen hangi yanılgıda? Ör: Paydaları topluyor', [letter(i)]), hintMaxLines: 8,
                     ),
                   ),
                 ),
@@ -776,7 +775,7 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
           child: TextField(
             controller: _answer,
             onChanged: (_) => _dirty = true,
-            decoration: InputDecoration(hintText: tr('Boşluğa gelecek cevap (cevap anahtarında görünür)')),
+            decoration: InputDecoration(hintText: tr('Boşluğa gelecek cevap (cevap anahtarında görünür)'), hintMaxLines: 8),
           ),
         );
       case QuestionType.open:
@@ -789,7 +788,7 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
               minLines: 2,
               maxLines: 8,
               onChanged: (_) => _dirty = true,
-              decoration: InputDecoration(hintText: tr('Örnek cevap / puanlama ölçütü (cevap anahtarında görünür)')),
+              decoration: InputDecoration(hintText: tr('Örnek cevap / puanlama ölçütü (cevap anahtarında görünür)'), hintMaxLines: 8),
             ),
             const SizedBox(height: 14),
             Text(tr('Öğrencinin yazacağı satır sayısı'), style: t.textTheme.labelLarge),

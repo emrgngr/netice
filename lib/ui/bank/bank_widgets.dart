@@ -49,8 +49,6 @@ class Pill extends StatelessWidget {
         if (icon != null) ...[Icon(icon, size: 12, color: dark ? NColors.readable(color, dark: true) : _deep(color)), const SizedBox(width: 4)],
         Flexible(
           child: Text(text,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
               style: TextStyle(fontSize: 11.5, fontWeight: FontWeight.w700, color: dark ? NColors.readable(color, dark: true) : _deep(color))),
         ),
       ]),

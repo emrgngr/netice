@@ -203,7 +203,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(rolAdi(r.id), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
-                    Text(rolAciklama(r.id), maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5)),
+                    Text(rolAciklama(r.id), style: TextStyle(color: c.sub, fontSize: 12.5)),
                   ]),
                 ),
                 Icon(rol == r.id ? Icons.check_circle_rounded : Icons.circle_outlined, color: rol == r.id ? c.accInk : c.line),

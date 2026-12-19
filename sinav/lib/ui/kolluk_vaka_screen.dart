@@ -55,7 +55,7 @@ class _KollukVakaScreenState extends State<KollukVakaScreen> {
     ];
     final adim = kollukVakalari.fold<int>(0, (a, v) => a + v.bolumler.fold<int>(0, (b, x) => b + x.adimlar.length));
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Suç ve vaka rehberi'))),
+      appBar: AppBar(title: FitText(tr('Suç ve vaka rehberi'), maxLines: 2)),
       body: PageBody(
         max: 960,
         children: [
@@ -84,7 +84,7 @@ class _KollukVakaScreenState extends State<KollukVakaScreen> {
           TextField(
             key: const ValueKey('vaka-ara'),
             onChanged: (v) => setState(() => _q = v),
-            decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Suç ara: kavga, kapkaç, IBAN, esrar, kaza…')),
+            decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Suç ara: kavga, kapkaç, IBAN, esrar, kaza…'), hintMaxLines: 8),
           ),
           const SizedBox(height: 10),
           Wrap(
@@ -226,7 +226,7 @@ class _KollukVakaDetayState extends State<KollukVakaDetay> {
     final toplam = bolumler.fold<int>(0, (a, b) => a + b.adimlar.length);
     return Scaffold(
       appBar: AppBar(
-        title: Text(v?.ad ?? tr('Her olayda: temel adımlar')),
+        title: FitText(v?.ad ?? tr('Her olayda: temel adımlar'), maxLines: 2),
         actions: [
           PdfButton(onPressed: () => PdfExport.document(context, v?.ad ?? tr('Her olayda: temel adımlar'), vakaPdf(v, ortak: _ortak), subtitle: v?.kategori ?? '')),
           if (isaret.isNotEmpty) IconButton(tooltip: tr('İşaretleri temizle'), onPressed: () => setState(isaret.clear), icon: const Icon(Icons.restart_alt_rounded))],

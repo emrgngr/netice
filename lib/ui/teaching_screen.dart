@@ -42,8 +42,8 @@ class TeachingScreen extends StatelessWidget {
         bottomNavigationBar: const AdBannerBar(AdPage.teaching),
         appBar: AppBar(
           title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(tr('Öğretim önerileri')),
-            Text('${exam.name} · ${exam.className}', style: Theme.of(context).textTheme.bodySmall, maxLines: 1, overflow: TextOverflow.ellipsis),
+            FitText(tr('Öğretim önerileri'), maxLines: 1),
+            FitText('${exam.name} · ${exam.className}', style: Theme.of(context).textTheme.bodySmall, maxLines: 1),
           ]),
           bottom: TabBar(isScrollable: true, tabs: [
             Tab(text: tr('Kavram yanılgıları')),
@@ -209,7 +209,7 @@ class _MisconceptionEditorState extends State<MisconceptionEditor> {
       },
       child: Scaffold(
         appBar: AppBar(
-          title: Text(tr('Kavram yanılgılarını yaz')),
+          title: FitText(tr('Kavram yanılgılarını yaz'), maxLines: 2),
           actions: [Padding(padding: const EdgeInsets.only(right: 10), child: FilledButton(onPressed: _save, child: Text(tr('Kaydet'))))],
         ),
         body: SafeArea(
@@ -252,7 +252,7 @@ class _MisconceptionEditorState extends State<MisconceptionEditor> {
                                   prefixIcon: SizedBox(
                                       width: 36,
                                       child: Center(child: Text(letter(k), style: const TextStyle(fontWeight: FontWeight.w800)))),
-                                  hintText: tr('{0} şıkkını seçen öğrencinin yanılgısı', [letter(k)]),
+                                  hintText: tr('{0} şıkkını seçen öğrencinin yanılgısı', [letter(k)]), hintMaxLines: 8,
                                 ),
                               ),
                             ),
@@ -345,7 +345,7 @@ class _GroupsTab extends StatelessWidget {
                   Padding(
                     padding: const EdgeInsets.only(bottom: 4),
                     child: Row(children: [
-                      Expanded(flex: 3, child: Text(code, maxLines: 1, overflow: TextOverflow.ellipsis)),
+                      Expanded(flex: 3, child: Text(code)),
                       Expanded(
                         flex: 2,
                         child: ClipRRect(

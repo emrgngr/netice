@@ -84,7 +84,7 @@ class KollukKutuphaneScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: Text(tr('Kolluk kütüphanesi'))),
+    appBar: AppBar(title: FitText(tr('Kolluk kütüphanesi'), maxLines: 2)),
     body: KollukKutuphaneSekmesi(sorgu: sorgu),
   );
 }
@@ -184,7 +184,7 @@ class _KutuphaneState extends State<KollukKutuphaneSekmesi> with AutomaticKeepAl
                 style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
                 decoration: InputDecoration(
                   prefixIcon: const Icon(Icons.manage_search_rounded),
-                  hintText: tr('Bütün mevzuatta ara: kelime, ifade, madde…'),
+                  hintText: tr('Bütün mevzuatta ara: kelime, ifade, madde…'), hintMaxLines: 8,
                   suffixIcon: aramaVar ? IconButton(tooltip: tr('Temizle'), icon: const Icon(Icons.close_rounded), onPressed: () => _sorguYaz('')) : null,
                 ),
               ),
@@ -551,8 +551,6 @@ class _SonucKarti extends StatelessWidget {
               Expanded(
                 child: Text(
                   '${m.gorunenKisa} · ${md.etiket}',
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
                   style: TextStyle(color: c.accInk, fontWeight: FontWeight.w900, fontSize: 13),
                 ),
               ),
@@ -581,8 +579,6 @@ class _SonucKarti extends StatelessWidget {
           const SizedBox(height: 2),
           Text(
             m.ad,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
             style: TextStyle(color: c.mute, fontSize: 11.5),
           ),
         ],
@@ -795,7 +791,7 @@ class _OkuyucuState extends State<KollukMevzuatScreen> {
     );
     return Scaffold(
       appBar: AppBar(
-        title: Text(m.gorunenKisa, maxLines: 1, overflow: TextOverflow.ellipsis),
+        title: FitText(m.gorunenKisa, maxLines: 2),
         actions: [
           const YaziAyariDugmesi(),
           IconButton(
@@ -866,7 +862,7 @@ class _OkuyucuState extends State<KollukMevzuatScreen> {
                           }
                         }),
                         onSubmitted: (_) => _sonraki(1),
-                        decoration: InputDecoration(isDense: true, prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Bu metinde bul')),
+                        decoration: InputDecoration(isDense: true, prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Bu metinde bul'), hintMaxLines: 8),
                       ),
                     ),
                     const SizedBox(width: 8),
@@ -1260,8 +1256,6 @@ class _IcindekilerState extends State<_Icindekiler> {
           ),
           title: Text(
             md.baslik.isEmpty ? (md.metin.length > 70 ? '${md.metin.substring(0, 70)}…' : md.metin) : md.baslik,
-            maxLines: 2,
-            overflow: TextOverflow.ellipsis,
             style: TextStyle(color: md.mulga ? c.mute : c.ink, fontWeight: FontWeight.w600),
           ),
           onTap: () => widget.sec(md.sira),
@@ -1280,7 +1274,7 @@ class _IcindekilerState extends State<_Icindekiler> {
               decoration: InputDecoration(
                 isDense: true,
                 prefixIcon: const Icon(Icons.search_rounded),
-                hintText: tr('Madde numarası ya da başlık: 13, gözaltı…'),
+                hintText: tr('Madde numarası ya da başlık: 13, gözaltı…'), hintMaxLines: 8,
               ),
             ),
           ),

@@ -417,8 +417,8 @@ class _RaceScreenState extends State<RaceScreen> {
           title: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(_solo ? tr('Tek başıma çalış') : tr('Yarışma')),
-              if (s != null) Text(s.exam.name, style: Theme.of(context).textTheme.bodySmall, maxLines: 1, overflow: TextOverflow.ellipsis),
+              FitText(_solo ? tr('Tek başıma çalış') : tr('Yarışma'), maxLines: 1),
+              if (s != null) FitText(s.exam.name, style: Theme.of(context).textTheme.bodySmall, maxLines: 1),
             ],
           ),
         ),
@@ -1247,8 +1247,6 @@ class RaceRow extends StatelessWidget {
                     Flexible(
                       child: Text(
                         score.name,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
                         style: const TextStyle(fontWeight: FontWeight.w800),
                       ),
                     ),
@@ -1414,7 +1412,7 @@ class _RacePlayScreenState extends State<RacePlayScreen> {
     final rem = p['remaining'] as int?;
     return Scaffold(
       appBar: AppBar(
-        title: Text(s.exam.name, maxLines: 1, overflow: TextOverflow.ellipsis),
+        title: FitText(s.exam.name, maxLines: 2),
         actions: [
           if (rem != null && p['submitted'] != true)
             Center(
@@ -1570,7 +1568,6 @@ class _RacePlayScreenState extends State<RacePlayScreen> {
                           Flexible(
                             child: Text(
                               q['section'] as String,
-                              overflow: TextOverflow.ellipsis,
                               style: TextStyle(
                                 fontSize: 12,
                                 fontWeight: FontWeight.w800,
@@ -1620,7 +1617,7 @@ class _RacePlayScreenState extends State<RacePlayScreen> {
                         enabled: !locked,
                         minLines: 2,
                         maxLines: 8,
-                        decoration: InputDecoration(border: const OutlineInputBorder(), hintText: tr('Cevabını buraya yaz')),
+                        decoration: InputDecoration(border: const OutlineInputBorder(), hintText: tr('Cevabını buraya yaz'), hintMaxLines: 8),
                         onChanged: instant ? null : (v) => s.answer(widget.token, _cur, const [], text: v, ms: _spent()),
                       ),
                       if (instant && !locked)
@@ -2061,8 +2058,6 @@ class RaceBoard extends StatelessWidget {
             Expanded(
               child: Text(
                 '${r['name']}${r['done'] == true ? ' · ${tr('bitirdi')}' : ''}',
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
                 style: const TextStyle(fontWeight: FontWeight.w700),
               ),
             ),

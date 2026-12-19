@@ -157,7 +157,7 @@ class _PromoEditorScreenState extends State<PromoEditorScreen> {
     final shown = _count == 0 ? n : _count;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Öneri kartı'),
+        title: FitText('Öneri kartı', maxLines: 2),
         actions: [
           if (_admin.settings.promo != null)
             IconButton(tooltip: 'Hazır listeye dön', onPressed: _reset, icon: const Icon(Icons.restart_alt_rounded)),
@@ -191,7 +191,7 @@ class _PromoEditorScreenState extends State<PromoEditorScreen> {
                     controller: _store,
                     decoration: const InputDecoration(
                       labelText: 'Kartın başlığı (mağaza adı)',
-                      hintText: 'SepetMix',
+                      hintText: 'SepetMix', hintMaxLines: 8,
                       border: OutlineInputBorder(),
                     ),
                     onChanged: (v) => _commit(feed: _feed.copyWith(store: v.trim().isEmpty ? 'SepetMix' : v.trim())),
@@ -202,7 +202,7 @@ class _PromoEditorScreenState extends State<PromoEditorScreen> {
                     keyboardType: TextInputType.url,
                     decoration: const InputDecoration(
                       labelText: 'Mağaza adresi',
-                      hintText: 'https://www.sepetmix.com',
+                      hintText: 'https://www.sepetmix.com', hintMaxLines: 8,
                       helperText: 'Ürün yokken kart bu adrese gider.',
                       border: OutlineInputBorder(),
                     ),
@@ -305,8 +305,6 @@ class _PromoEditorScreenState extends State<PromoEditorScreen> {
                       ),
                       title: Text(
                         '${i + 1}. ${it.title}',
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
                         style: TextStyle(
                           fontWeight: FontWeight.w700,
                           color: _count > 0 && i >= _count && !_shuffle ? muted : null,
@@ -320,8 +318,6 @@ class _PromoEditorScreenState extends State<PromoEditorScreen> {
                               if (it.price.isNotEmpty) it.price,
                               Uri.tryParse(it.url)?.host ?? it.url,
                             ].join(' · '),
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
                             style: sub(),
                           ),
                           if (_count > 0 && i >= _count && !_shuffle)
@@ -464,9 +460,9 @@ class _PromoItemEditorState extends State<PromoItemEditor> {
       image: _PromoEditorScreenState._https(_imageUrl.text).isNotEmpty ? _PromoEditorScreenState._https(_imageUrl.text) : _image,
     );
     InputDecoration deco(String label, {String? hint, String? helper}) =>
-        InputDecoration(labelText: label, hintText: hint, helperText: helper, border: const OutlineInputBorder());
+        InputDecoration(labelText: label, hintText: hint, hintMaxLines: 8, helperText: helper, border: const OutlineInputBorder());
     return Scaffold(
-      appBar: AppBar(title: Text(widget.item == null ? 'Ürün ekle' : 'Ürünü düzenle')),
+      appBar: AppBar(title: FitText(widget.item == null ? 'Ürün ekle' : 'Ürünü düzenle', maxLines: 2)),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [

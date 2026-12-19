@@ -336,8 +336,6 @@ Future<void> startScanFlow(BuildContext context) async {
                             style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800)),
                         subtitle: Text(
                           '${g.map((e) => e.className).join(', ')} · ${tr('{0} sınıf', [g.length])}',
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
                           style: const TextStyle(color: Colors.white),
                         ),
                         trailing: const Icon(Icons.arrow_forward_rounded, color: Colors.white),
@@ -671,7 +669,7 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
                 ],
               ),
               const SizedBox(height: 14),
-              Text(e.name, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15.5)),
+              Text(e.name, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15.5)),
               const SizedBox(height: 4),
               Text(
                 '${dmy(e.date)} · ${tr('{0} soru', [e.questionCount])}\n${tr('{0} okundu', ['$read${total > 0 ? '/$total' : ''}'])}',
@@ -686,8 +684,6 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
                     Flexible(
                       child: Text(
                         tr(' {0} kâğıt kontrol bekliyor', [review]),
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
                         style: t.textTheme.bodySmall?.copyWith(color: NColors.amber, fontWeight: FontWeight.w600),
                       ),
                     ),
@@ -789,9 +785,7 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
           ),
           child: Center(
             widthFactor: 1,
-            child: Text(text,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
+            child: FitText(text,
                 style: TextStyle(
                     fontWeight: FontWeight.w700, fontSize: 12, color: NColors.readable(t.colorScheme.primary, dark: t.brightness == Brightness.dark))),
           ),
@@ -859,8 +853,6 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
               Flexible(
                 child: Text(
                   tr(' {0} kâğıt kontrol bekliyor', [gi.review]),
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
                   style: t.textTheme.bodySmall?.copyWith(color: NColors.amber, fontWeight: FontWeight.w600),
                 ),
               ),
@@ -878,8 +870,7 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
       final ring = gi.mean == null
           ? Icon(Icons.chevron_right, color: t.colorScheme.onSurface.withValues(alpha: 0.4))
           : ScoreRing(value: gi.mean!, size: tile ? 50 : 54);
-      final title = Text(isClass ? tr('{0} sınıfı', [key]) : g.first.name,
-          maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15.5));
+      final title = Text(isClass ? tr('{0} sınıfı', [key]) : g.first.name, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15.5));
       final details = <Widget>[
         title,
         const SizedBox(height: 4),
@@ -1135,7 +1126,7 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
         textInputAction: TextInputAction.search,
         decoration: InputDecoration(
           isDense: true,
-          hintText: tr('Sınav, ders veya sınıf ara'),
+          hintText: tr('Sınav, ders veya sınıf ara'), hintMaxLines: 8,
           prefixIcon: const Icon(Icons.search_rounded, size: 20),
           suffixIcon: _query.text.isEmpty
               ? null
@@ -1228,8 +1219,6 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
               filtersOn ? tr('{0} · {1} sınavdan süzüldü', [count, store.exams.length]) : count,
               if (!wide) sortOpts[sort] ?? '',
             ].join(' · '),
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
             style: t.textTheme.bodySmall?.copyWith(
                 color: t.colorScheme.onSurface.withValues(alpha: 0.65), fontWeight: FontWeight.w600),
           ),
@@ -1294,8 +1283,6 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(view == 'class' ? tr('{0} sınıfı', [openKey!]) : openGroup.first.name,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
                       style: t.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
                   Text(
                     view == 'class' ? tr('{0} ders', [openGroup.length]) : tr('{0} sınıf', [openGroup.length]),
@@ -1846,8 +1833,6 @@ class _MiniAction extends StatelessWidget {
             Text(
               label,
               textAlign: TextAlign.center,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
               style: TextStyle(
                 fontSize: 11,
                 height: 1.2,

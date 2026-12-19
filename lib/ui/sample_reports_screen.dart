@@ -77,7 +77,7 @@ class _SampleReportsScreenState extends State<SampleReportsScreen> {
     final reports = [for (final r in SampleReport.values) if (r.available) r];
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.samples),
-      appBar: AppBar(title: Text(tr('Örnek raporlar'))),
+      appBar: AppBar(title: FitText(tr('Örnek raporlar'), maxLines: 2)),
       body: LayoutBuilder(builder: (context, c) {
         final w = c.maxWidth.clamp(0.0, 1280.0);
         final cols = w >= 1100 ? 4 : w >= 760 ? 3 : 2;

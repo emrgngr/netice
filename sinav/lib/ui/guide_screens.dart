@@ -156,7 +156,7 @@ class PreferenceGuideScreen extends StatelessWidget {
     }
     final target = p.targetScores[p.activeExam];
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Kadro ve tercih rehberi'))),
+      appBar: AppBar(title: FitText(tr('Kadro ve tercih rehberi'), maxLines: 2)),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: info.max != null && p.prefs.length >= info.max! ? null : () => _add(context),
         icon: const Icon(Icons.add_rounded),
@@ -332,7 +332,7 @@ class _ShortLessonsScreenState extends State<ShortLessonsScreen> {
       appBar: AppBar(
         backgroundColor: Colors.transparent,
         foregroundColor: Colors.white,
-        title: Text(tr('Kısa anlatımlar'), style: const TextStyle(color: Colors.white)),
+        title: FitText(tr('Kısa anlatımlar'), style: const TextStyle(color: Colors.white), maxLines: 2),
         actions: [
           IconButton(
             tooltip: voice ? tr('Sesi kapat') : tr('Sesi aç'),
@@ -493,7 +493,7 @@ class QuestionMethodScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.c;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Sorularımız nasıl hazırlanır'))),
+      appBar: AppBar(title: FitText(tr('Sorularımız nasıl hazırlanır'), maxLines: 2)),
       body: PageBody(max: 1080, children: [
         TileGrid(phone: 1, wide: 3, minTile: 260, children: [
           for (final (icon, title, text) in items)
@@ -531,7 +531,7 @@ class OpenSourcesScreen extends StatelessWidget {
           label: Text(label),
         );
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Açık kaynaklar ve lisanslar'))),
+      appBar: AppBar(title: FitText(tr('Açık kaynaklar ve lisanslar'), maxLines: 2)),
       body: PageBody(max: 920, children: [
         Text(
             tr('Netice Sınav\'daki soruların 158.000\'i aşkını bizim yazdığımız özgün sorulardır. Soru sayısını artırmak için ticari kullanıma izin veren açık lisanslı kaynaklardan 108.300\'ü aşkın soru eklendi. Bu sorularda dayanak satırında kaynak ve lisans yazar.'),
@@ -691,7 +691,7 @@ class OfficialPapersScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        appBar: AppBar(title: Text(tr('Resmî çıkmış sorular'))),
+        appBar: AppBar(title: FitText(tr('Resmî çıkmış sorular'), maxLines: 2)),
         body: const PageBody(children: [OfficialPapersCard()]),
       );
 }

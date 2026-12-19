@@ -439,8 +439,7 @@ class SearchBox extends StatelessWidget {
             Icon(Icons.search_rounded, color: c.sub),
             const SizedBox(width: 12),
             Expanded(
-              child: Text(tr('Konu, soru, hap bilgi ya da özellik ara'),
-                  maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.mute, fontSize: 15)),
+              child: Text(tr('Konu, soru, hap bilgi ya da özellik ara'), style: TextStyle(color: c.mute, fontSize: 15)),
             ),
             if (desktop) _Key('Ctrl F'),
           ]),
@@ -570,7 +569,7 @@ class _AppMenuDrawerState extends State<AppMenuDrawer> {
                 onSubmitted: _search,
                 style: TextStyle(color: c.ink),
                 decoration: InputDecoration(
-                  hintText: tr('Menüde ara'),
+                  hintText: tr('Menüde ara'), hintMaxLines: 8,
                   prefixIcon: Icon(Icons.search_rounded, color: c.sub),
                   filled: true,
                   fillColor: c.card,
@@ -607,7 +606,7 @@ class _AppMenuDrawerState extends State<AppMenuDrawer> {
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                       leading: Icon(m.icon, color: c.accInk),
                       title: Text(m.title, style: TextStyle(color: c.ink, fontWeight: FontWeight.w700, fontSize: 14.5)),
-                      subtitle: Text(m.subtitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5)),
+                      subtitle: Text(m.subtitle, style: TextStyle(color: c.sub, fontSize: 12.5)),
                       onTap: () => _go(m),
                     ),
                 ],
@@ -674,15 +673,11 @@ class _Kategoriler extends StatelessWidget {
                       const SizedBox(height: 8),
                       SizedBox(
                         height: 36,
-                        child: Text(it.$3,
-                            maxLines: 2,
-                            overflow: TextOverflow.ellipsis,
+                        child: FitText(it.$3,
                             style: TextStyle(color: i == 2 ? Colors.white : c.ink, fontWeight: FontWeight.w800, fontSize: 12.5, height: 1.25)),
                       ),
                       const SizedBox(height: 2),
                       Text(it.$4,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
                           style: TextStyle(color: i == 2 ? Colors.white.withValues(alpha: .9) : c.sub, fontSize: 11.5)),
                     ]),
                   ),
@@ -961,8 +956,6 @@ class _SearchScreenState extends State<SearchScreen> {
                 TextSpan(text: s.text.substring(0, pre), style: base),
                 TextSpan(text: s.text.substring(pre), style: base.copyWith(fontWeight: FontWeight.w800)),
               ]),
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
             ),
           ),
           Tooltip(
@@ -1041,10 +1034,10 @@ class _SearchScreenState extends State<SearchScreen> {
         selectedTileColor: c.accSoft,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
         leading: Icon(icon, color: c.accInk),
-        title: Text(e.title, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.ink, fontWeight: FontWeight.w700)),
+        title: Text(e.title, style: TextStyle(color: c.ink, fontWeight: FontWeight.w700)),
         subtitle: e.subtitle.isEmpty
             ? null
-            : Text(e.subtitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5)),
+            : Text(e.subtitle, style: TextStyle(color: c.sub, fontSize: 12.5)),
         onTap: () => _pick(e),
       ));
     }
@@ -1083,7 +1076,7 @@ class _SearchScreenState extends State<SearchScreen> {
               },
               style: fieldStyle,
               decoration: InputDecoration(
-                hintText: tr('Konu, soru, hap bilgi ya da özellik ara'),
+                hintText: tr('Konu, soru, hap bilgi ya da özellik ara'), hintMaxLines: 8,
                 border: InputBorder.none,
                 isDense: true,
                 contentPadding: EdgeInsets.zero,
@@ -1177,7 +1170,7 @@ class QuickAnswerCard extends StatelessWidget {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(p.heading, style: TextStyle(color: c.ink, fontWeight: FontWeight.w800, fontSize: main ? 16 : 14)),
             const SizedBox(height: 3),
-            Text(p.text, maxLines: main ? null : 3, overflow: main ? null : TextOverflow.ellipsis, style: TextStyle(color: main ? c.ink : c.sub, fontSize: main ? 14.5 : 13.5, height: 1.4)),
+            Text(p.text, style: TextStyle(color: main ? c.ink : c.sub, fontSize: main ? 14.5 : 13.5, height: 1.4)),
           ]),
         );
     return SCard(
@@ -1188,7 +1181,7 @@ class QuickAnswerCard extends StatelessWidget {
           const SizedBox(width: 6),
           Text(tr('Hızlı cevap'), style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800, fontSize: 13, letterSpacing: .4)),
           const Spacer(),
-          Flexible(child: Text(a.topic.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.mute, fontSize: 12))),
+          Flexible(child: Text(a.topic.title, style: TextStyle(color: c.mute, fontSize: 12))),
         ]),
         part(a.main, main: true),
         for (final p in a.more) part(p),

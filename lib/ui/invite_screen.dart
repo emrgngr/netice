@@ -79,7 +79,7 @@ class _InviteScreenState extends State<InviteScreen> {
     );
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.invite),
-      appBar: AppBar(title: Text(tr('Arkadaşını davet et'))),
+      appBar: AppBar(title: FitText(tr('Arkadaşını davet et'), maxLines: 2)),
       body: Watermark(
         child: SectionedList(
           padding: EdgeInsets.fromLTRB(20, 8, 20, 40 + MediaQuery.paddingOf(context).bottom),
@@ -206,7 +206,7 @@ class _InviteScreenState extends State<InviteScreen> {
                 TextField(
                   controller: _invite,
                   textCapitalization: TextCapitalization.characters,
-                  decoration: InputDecoration(labelText: tr('Davet kodu'), hintText: 'ABCD-EFGH', errorText: _inviteError),
+                  decoration: InputDecoration(labelText: tr('Davet kodu'), hintText: 'ABCD-EFGH', hintMaxLines: 8, errorText: _inviteError),
                   onSubmitted: (_) => _applyInvite(),
                 ),
                 const SizedBox(height: 10),
@@ -227,7 +227,7 @@ class _InviteScreenState extends State<InviteScreen> {
             TextField(
               controller: _thanks,
               textCapitalization: TextCapitalization.characters,
-              decoration: InputDecoration(labelText: tr('Teşekkür kodu'), hintText: 'TSK-…', errorText: _thanksError),
+              decoration: InputDecoration(labelText: tr('Teşekkür kodu'), hintText: 'TSK-…', hintMaxLines: 8, errorText: _thanksError),
               onSubmitted: (_) => _redeemThanks(),
             ),
             const SizedBox(height: 10),

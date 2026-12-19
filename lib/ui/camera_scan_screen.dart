@@ -410,8 +410,6 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
                 Expanded(
                   child: Column(children: [
                     Text('${x.className} · ${x.name}',
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
                         style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 16)),
                     Text(tr('{0} soru · {1} şık', [x.spec.questions, x.spec.choices]),
                         style: const TextStyle(color: Colors.white60, fontSize: 12)),
@@ -494,8 +492,6 @@ class _CameraScanScreenState extends State<CameraScanScreen> with WidgetsBinding
               Expanded(
                 child: Column(children: [
                   Text(group == null ? '${exam.className} · ${exam.name}' : '${exam.name} · ${tr('Tüm sınıflar')}',
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
                       style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 16)),
                   Text(
                       group == null
@@ -638,8 +634,6 @@ class _RemoteCard extends StatelessWidget {
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(reply.student == null ? tr('Öğrenci tespit edilemedi') : '${reply.student} · ${reply.number ?? ''}',
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
                 style: const TextStyle(color: NColors.ink, fontWeight: FontWeight.w700, fontSize: 16)),
             const SizedBox(height: 2),
             Text(
@@ -648,8 +642,6 @@ class _RemoteCard extends StatelessWidget {
                   : unknown
                       ? tr('Bilgisayarda Kontrol listesinden öğrenciyi seçin.')
                       : tr('Bilgisayara kaydedildi'),
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
               style: TextStyle(color: unknown ? const Color(0xFFC2410C) : const Color(0xFF047857), fontWeight: FontWeight.w600),
             ),
           ]),
@@ -704,30 +696,21 @@ class _LastCard extends StatelessWidget {
                         : st == null
                             ? tr('Öğrenci tespit edilemedi')
                             : '${st.fullName} · ${st.number}',
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
                     style: const TextStyle(color: NColors.ink, fontWeight: FontWeight.w700, fontSize: 16)),
               ),
             ]),
             const SizedBox(height: 2),
             if (lost)
               Text(unplacedReason(store, sheet, group!),
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
                   style: const TextStyle(color: Color(0xFFC2410C), fontWeight: FontWeight.w600))
             else if (unknown)
               Text(tr('Okunamayan bölge: {0}', [unmatchedReason(store, sheet)]),
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
                   style: const TextStyle(color: Color(0xFFC2410C), fontWeight: FontWeight.w600))
             else if (note != null)
               Text(note,
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
                   style: const TextStyle(color: Color(0xFF047857), fontWeight: FontWeight.w600))
             else if (warn)
-              Text(bookletIssueText(sheet) ?? tr('Kontrol gerekiyor'),
-                  maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: Color(0xFFB7791F), fontWeight: FontWeight.w600))
+              Text(bookletIssueText(sheet) ?? tr('Kontrol gerekiyor'), style: TextStyle(color: Color(0xFFB7791F), fontWeight: FontWeight.w600))
             else
               Theme(data: NTheme.light(), child: DybText(r.correct, r.wrong, r.blank)),
           ]),

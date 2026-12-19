@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:material_ui/material_ui.dart';
+import 'widgets.dart' show FitText;
 
 import '../l10n/l10n.dart';
 import 'theme.dart';
@@ -53,13 +54,12 @@ class FormImagePage extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(title, maxLines: 1, overflow: TextOverflow.ellipsis),
+            FitText(title, maxLines: 1),
             if (subtitle != null)
-              Text(
+              FitText(
                 subtitle!,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
                 style: t.textTheme.bodySmall?.copyWith(color: muted),
+                maxLines: 1,
               ),
           ],
         ),

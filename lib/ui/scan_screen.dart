@@ -490,13 +490,13 @@ class _ScanScreenState extends State<ScanScreen> {
         backgroundColor: NColors.darkBg,
         foregroundColor: Colors.white,
         title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text(group == null ? '${exam.className} · ${exam.name}' : '${exam.name} · ${tr('Tüm sınıflar')}',
-              style: const TextStyle(color: Colors.white)),
-          Text(
+          FitText(group == null ? '${exam.className} · ${exam.name}' : '${exam.name} · ${tr('Tüm sınıflar')}',
+              style: const TextStyle(color: Colors.white), maxLines: 1),
+          FitText(
               group == null
                   ? tr('{0} soru · {1} şık', [exam.questionCount, exam.choiceCount])
                   : tr('{0} sınıf · {1} soru · {2} şık', [group.length, exam.questionCount, exam.choiceCount]),
-              style: t.textTheme.bodySmall?.copyWith(color: Colors.white70)),
+              style: t.textTheme.bodySmall?.copyWith(color: Colors.white70), maxLines: 1),
         ]),
       ),
       body: SuccessFlash(pulse: _flash, child: Watermark(child: SafeArea(

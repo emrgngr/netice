@@ -44,7 +44,7 @@ class StudentDetailScreen extends StatelessWidget {
     final summary = outcomeSummary(h).entries.toList()..sort((a, b) => b.value.$1.compareTo(a.value.$1));
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Öğrenci')), actions: [
+      appBar: AppBar(title: FitText(tr('Öğrenci'), maxLines: 2), actions: [
         IconButton(
           tooltip: tr('Devir dosyası'),
           icon: const Icon(Icons.drive_file_move_outline),
@@ -370,7 +370,7 @@ class _GoalCard extends StatelessWidget {
             controller: c,
             autofocus: true,
             keyboardType: TextInputType.number,
-            decoration: InputDecoration(labelText: tr('Hedef (%)'), hintText: tr('ör. 75'), prefixIcon: const Icon(Icons.flag_outlined)),
+            decoration: InputDecoration(labelText: tr('Hedef (%)'), hintText: tr('ör. 75'), hintMaxLines: 8, prefixIcon: const Icon(Icons.flag_outlined)),
           ),
         ]),
         actions: [

@@ -31,7 +31,7 @@ class CollectionScreen extends StatelessWidget {
     final shiny = all.where((h) => h.hot && p.seenHaps.contains(h.id)).length;
     final shinyAll = all.where((h) => h.hot).length;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Hap bilgi koleksiyonu')), actions: [
+      appBar: AppBar(title: FitText(tr('Hap bilgi koleksiyonu'), maxLines: 2), actions: [
         if (all.isNotEmpty) IconButton(tooltip: tr('PDF olarak al / paylaş'), onPressed: () => PdfExport.haps(context, tr('{0} hap bilgileri', [p.exam.name]), all), icon: const Icon(Icons.picture_as_pdf_outlined)),
         const SizedBox(width: 4),
       ]),
@@ -124,16 +124,9 @@ class _HapCard extends StatelessWidget {
           if (known) Icon(Icons.check_circle_rounded, color: c.em, size: 16),
         ]),
         const SizedBox(height: 6),
-        // Uzun soru kartın ortasında kesilmesin: sığan satır kadar gösterilir, sonu "…".
+        // Uzun soru kartın ortasında kesilmesin: sığmazsa yazı küçülür, tamamı okunur.
         Expanded(
-          child: LayoutBuilder(
-            builder: (context, box) {
-              final lineH = 12.5 * 1.3 * MediaQuery.textScalerOf(context).scale(1);
-              final lines = (box.maxHeight / lineH).floor().clamp(1, 12);
-              return Text(hap.front, maxLines: lines, overflow: TextOverflow.ellipsis,
-                  style: TextStyle(color: c.ink, fontWeight: FontWeight.w700, fontSize: 12.5, height: 1.3));
-            },
-          ),
+          child: FitText(hap.front, style: TextStyle(color: c.ink, fontWeight: FontWeight.w700, fontSize: 12.5, height: 1.3), minScale: 0.55),
         ),
       ]),
     );
@@ -179,7 +172,7 @@ class ConquerScreen extends StatelessWidget {
     final topics = Content.topicsOf(p.activeExam);
     final done = topics.where((t) => score(p, t) >= .9).length;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Konu haritası'))),
+      appBar: AppBar(title: FitText(tr('Konu haritası'), maxLines: 2)),
       body: topics.isEmpty
           ? EmptyState(icon: Icons.map_outlined, title: tr('Harita yakında'), text: tr('Bu sınavın konuları hazırlanıyor.'))
           : PageBody(max: 980, children: [
@@ -257,8 +250,10 @@ class _Region extends StatelessWidget {
           child: Column(mainAxisSize: MainAxisSize.min, children: [
             Text(won ? '🚩' : '${(value * 100).round()}%', style: TextStyle(color: fg, fontWeight: FontWeight.w800, fontSize: won ? 20 : 15)),
             const SizedBox(height: 4),
-            Text(topic.title, maxLines: 2, textAlign: TextAlign.center, overflow: TextOverflow.ellipsis,
-                style: TextStyle(color: fg, fontWeight: FontWeight.w700, fontSize: 12, height: 1.2)),
+            Flexible(
+              child: FitText(topic.title, textAlign: TextAlign.center, minScale: 0.55,
+                  style: TextStyle(color: fg, fontWeight: FontWeight.w700, fontSize: 12, height: 1.2)),
+            ),
           ]),
         ),
       ),

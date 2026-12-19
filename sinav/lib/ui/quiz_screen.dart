@@ -374,7 +374,7 @@ class _QuizScreenState extends State<QuizScreen> {
     ]);
     return Scaffold(
       appBar: AppBar(
-        title: Text(widget.title, maxLines: 1, overflow: TextOverflow.ellipsis),
+        title: FitText(widget.title, maxLines: 2),
         actions: [
           Center(
             child: Tooltip(
@@ -440,8 +440,7 @@ class _QuizScreenState extends State<QuizScreen> {
             if (subjects != null) ...[
               const SizedBox(width: 8),
               Flexible(
-                child: Text('· ${subjects![k]}',
-                    maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.mute, fontWeight: FontWeight.w700, fontSize: 13)),
+                child: Text('· ${subjects![k]}', style: TextStyle(color: c.mute, fontWeight: FontWeight.w700, fontSize: 13)),
               ),
             ],
             const Spacer(),
@@ -646,7 +645,7 @@ class ResultScreen extends StatelessWidget {
     final target = p.targets[r.examId];
     final penalty = wrongPenalty(r.examId);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Sonuç'))),
+      appBar: AppBar(title: FitText(tr('Sonuç'), maxLines: 2)),
       body: PageBody(children: [
         SCard(
           gradient: heroGradient(c),
@@ -667,7 +666,7 @@ class ResultScreen extends StatelessWidget {
             const SizedBox(width: 20),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(r.title, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: Colors.white.withValues(alpha: .8), fontWeight: FontWeight.w700)),
+                Text(r.title, style: TextStyle(color: Colors.white.withValues(alpha: .8), fontWeight: FontWeight.w700)),
                 const SizedBox(height: 6),
                 Text(tr('%{0} başarı', [r.percent.round()]), style: const TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.w800)),
                 const SizedBox(height: 4),
@@ -776,7 +775,7 @@ class _ReviewTile extends StatelessWidget {
             backgroundColor: color,
             child: Text('${index + 1}', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13)),
           ),
-          title: Text(q.text, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 14, color: c.ink, fontWeight: FontWeight.w600)),
+          title: Text(q.text, style: TextStyle(fontSize: 14, color: c.ink, fontWeight: FontWeight.w600)),
           subtitle: Text(
             answer == null
                 ? tr('Boş · Doğru: {0}', [String.fromCharCode(65 + q.answer)])

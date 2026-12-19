@@ -52,7 +52,7 @@ class _GeneralStatsScreenState extends State<GeneralStatsScreen> {
     }
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Genel analiz')), actions: [
+      appBar: AppBar(title: FitText(tr('Genel analiz'), maxLines: 2), actions: [
         IconButton(
             tooltip: tr('Toplu Excel analiz çıktısı'),
             onPressed: () => BulkResultsXlsxScreen.open(context),
@@ -126,7 +126,7 @@ class _GeneralStatsScreenState extends State<GeneralStatsScreen> {
         Card(child: Padding(padding: padding, child: child));
     Widget nameCell(String s, {double width = 76}) => SizedBox(
           width: width,
-          child: Text(s, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
+          child: Text(s, style: const TextStyle(fontWeight: FontWeight.w700)),
         );
     void openStudent(StudentSummary s) => Navigator.of(context)
         .push(MaterialPageRoute(builder: (_) => StudentDetailScreen(studentId: s.student.id)));
@@ -145,7 +145,7 @@ class _GeneralStatsScreenState extends State<GeneralStatsScreen> {
                       style: TextStyle(
                           fontSize: 12, fontWeight: FontWeight.w800, color: i < 3 ? Colors.white : t.colorScheme.onSurface)),
                 ),
-                title: Text(s.student.fullName, maxLines: 1, overflow: TextOverflow.ellipsis),
+                title: Text(s.student.fullName),
                 subtitle: Text(sub?.call(s) ?? '${s.student.className} · ${tr('{0} sınav', [s.count])}'),
                 trailing: Text(value(s),
                     style: TextStyle(
@@ -512,8 +512,7 @@ class _GeneralStatsScreenState extends State<GeneralStatsScreen> {
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Row(children: [
                     Expanded(
-                        child: Text(o.code,
-                            maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w600))),
+                        child: Text(o.code, style: const TextStyle(fontWeight: FontWeight.w600))),
                     Text('${p(o.rate * 100)} · ${tr('{0} sınav', [o.exams])}',
                         style: const TextStyle(fontWeight: FontWeight.w700, fontFeatures: tabular, fontSize: 12)),
                   ]),

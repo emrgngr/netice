@@ -62,7 +62,7 @@ class _TopicScreenState extends State<TopicScreen> {
     final questions = validQuestions(topic.questions);
     final removed = MevzuatService.instance.removedIn(topic);
     return Scaffold(
-      appBar: AppBar(title: Text(s?.name ?? tr('Konu')), actions: [
+      appBar: AppBar(title: FitText(s?.name ?? tr('Konu'), maxLines: 2), actions: [
         const YaziAyariDugmesi(),
         IconButton(tooltip: tr('PDF olarak al / paylaş'), onPressed: () => PdfExport.topic(context, topic), icon: const Icon(Icons.picture_as_pdf_outlined)),
         IconButton(tooltip: tr('Podcast olarak dinle'), onPressed: () => makePodcast(context, topic: topic), icon: const Icon(Icons.headphones_rounded)),

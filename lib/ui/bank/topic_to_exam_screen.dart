@@ -84,7 +84,7 @@ class _TopicToExamScreenState extends State<TopicToExamScreen> {
                   avatar: Icon(noteIcon(n.kind), size: 16, color: noteColor(n.kind)),
                   label: ConstrainedBox(
                     constraints: const BoxConstraints(maxWidth: 240),
-                    child: Text(n.displayTitle, maxLines: 1, overflow: TextOverflow.ellipsis),
+                    child: Text(n.displayTitle),
                   ),
                   onPressed: () => NoteViewScreen.open(context, n),
                   onDeleted: () => setState(() => _noteIds = [for (final id in _noteIds) if (id != n.id) id]),
@@ -115,7 +115,7 @@ class _TopicToExamScreenState extends State<TopicToExamScreen> {
       Text(tr('Her notun adımları'), style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
       const SizedBox(height: 6),
       for (final n in notes) ...[
-        Text(n.displayTitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
+        Text(n.displayTitle, style: const TextStyle(fontWeight: FontWeight.w700)),
         const SizedBox(height: 4),
         NoteFlowCard(note: n),
         const SizedBox(height: 10),
@@ -132,7 +132,7 @@ class _TopicToExamScreenState extends State<TopicToExamScreen> {
         final notes = [for (final id in _noteIds) ?bank.noteById(id)];
         final note = notes.length == 1 ? notes.first : null;
         return Scaffold(
-          appBar: AppBar(title: Text(tr('Konudan sınava'))),
+          appBar: AppBar(title: FitText(tr('Konudan sınava'), maxLines: 2)),
           body: Center(
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 820),
@@ -257,7 +257,7 @@ class _NoteMultiPickerState extends State<NoteMultiPicker> {
               padding: const EdgeInsets.fromLTRB(16, 4, 16, 6),
               child: TextField(
                 onChanged: (v) => setState(() => _q = v),
-                decoration: InputDecoration(isDense: true, hintText: tr('Not ara'), prefixIcon: const Icon(Icons.search_rounded)),
+                decoration: InputDecoration(isDense: true, hintText: tr('Not ara'), hintMaxLines: 8, prefixIcon: const Icon(Icons.search_rounded)),
               ),
             ),
           Flexible(
@@ -268,7 +268,7 @@ class _NoteMultiPickerState extends State<NoteMultiPicker> {
                   onChanged: (v) => setState(() => v == true ? _sel.add(x.id) : _sel.remove(x.id)),
                   controlAffinity: ListTileControlAffinity.leading,
                   secondary: IconBadge(noteIcon(x.kind), color: noteColor(x.kind)),
-                  title: Text(x.displayTitle, maxLines: 1, overflow: TextOverflow.ellipsis),
+                  title: Text(x.displayTitle),
                   subtitle: Text([x.subject, x.topicLabel, x.author].where((s) => s.isNotEmpty).toSet().join(' · '), maxLines: 1),
                 ),
             ]),

@@ -91,7 +91,7 @@ class ToolsScreen extends StatelessWidget {
       if (!lang) (Icons.spellcheck_rounded, tr('Kelime oyunları'), tr('Dil sınavları için akademik kelimeler'), () => push(const WordGamesScreen())),
     ];
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Araçlar'))),
+      appBar: AppBar(title: FitText(tr('Araçlar'), maxLines: 2)),
       body: PageBody(max: 980, children: [
         LayoutBuilder(builder: (context, box) {
           final cols = box.maxWidth > 700 ? 3 : 2;
@@ -126,10 +126,11 @@ class _ToolCard extends StatelessWidget {
             decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(13)),
             child: Icon(icon, color: c.accInk),
           ),
-          const Spacer(),
-          Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15)),
+          const SizedBox(height: 10),
+          FitText(title, maxLines: 2, minScale: 0.75, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15)),
           const SizedBox(height: 2),
-          Text(text, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.3)),
+          // Açıklama kartın kalan yerine sığar; uzunsa kesilmez, küçülür.
+          Expanded(child: FitText(text, minScale: 0.6, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.3))),
         ]),
       ),
     );
@@ -199,7 +200,7 @@ class ReadingSettingsScreen extends StatelessWidget {
     final p = ProgressScope.of(context);
     final c = context.c;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Okuma ve ses'))),
+      appBar: AppBar(title: FitText(tr('Okuma ve ses'), maxLines: 2)),
       body: PageBody(max: 1080, children: [
         SectionTitle(tr('Yazı boyutu (punto)')),
         const YaziBoyutuAyari(),
