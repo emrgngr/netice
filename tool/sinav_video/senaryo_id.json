@@ -2,8 +2,8 @@
  "_not": "OTOMATİK ÇEVİRİ (Indonesian): python3 tool/sinav_video/senaryo_cevir.py id. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
   "bolum": "BAGIAN {0}",
-  "kapak_alt": "Pengenalan dan panduan penggunaan",
-  "kapak_rozet": "200.000+ SOAL",
+  "kapak_alt": "Panduan pengenalan dan penggunaan",
+  "kapak_rozet": "265.000+ SOAL",
   "slogan": "Baca. Kerjakan. Lihat hasilnya.",
   "maddeler": [
    "Unduh gratis",
@@ -21,15 +21,15 @@
    "sebagian",
    "tidak ada"
   ],
-  "_kaynak": "91694b0a99"
+  "_kaynak": "e0578be2a4"
  },
  "kisa": [
   {
    "id": "k_kanca",
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
-   "manset": "200.000+ SOAL.\nSEMUA UJIAN.",
-   "metin": "Lebih dari dua ratus ribu soal, lebih dari empat ratus sembilan puluh topik; ujian Turki dan dunia dalam satu aplikasi: Netice Sınav.",
+   "manset": "265.000+ SOAL.\nSEMUA UJIAN.",
+   "metin": "Lebih dari dua ratus enam puluh lima ribu soal, lebih dari seribu tiga ratus topik; ujian Turki dan ujian dunia dalam satu aplikasi: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -49,7 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "_kaynak": "eda69deec1"
+   "_kaynak": "09a96176c3"
   },
   {
    "id": "k_ozet",
@@ -194,7 +194,7 @@
    "ekran_pc": "pc_87_uluslararasi",
    "manset": "UJIAN DUNIA\nJUGA ADA DI SINI",
    "rozet": "BARU",
-   "metin": "Ujian bahasa dan ujian universitas internasional juga ada di sini; ujian bahasa pilihanmu tampil paling atas.",
+   "metin": "Ujian bahasa dan ujian universitas internasional juga ada di sini; ujian bahasa pilihanmu tampil paling depan.",
    "isaretler": [
     {
      "kutu": [
@@ -204,7 +204,7 @@
       225
      ],
      "kelime": "internasional",
-     "yazi": "180+ ujian",
+     "yazi": "185 ujian",
      "kutu_pc": [
       241,
       149,
@@ -229,7 +229,7 @@
      ]
     }
    ],
-   "_kaynak": "a5e60ac9d9"
+   "_kaynak": "8456dfa9f3"
   },
   {
    "id": "k_fark",
@@ -268,8 +268,8 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Selamat datang di Netice Sınav. Di video ini kamu akan mengenal aplikasinya dari awal sampai akhir, bagian demi bagian. Dari KPSS, ujian seleksi pegawai negeri, sampai LGS, sistem masuk SMA, dari YDS, tes tingkat kemampuan bahasa asing, sampai ujian polisi dan militer, ujian bahasa internasional dan ujian universitas; dengan lebih dari dua ratus ribu soal, semua yang kamu butuhkan untuk persiapan ada dalam satu aplikasi.",
-     "_kaynak": "dd095af8a8"
+     "metin": "Selamat datang di Netice Sınav. Di video ini kamu akan mengenal aplikasinya dari awal sampai akhir, bagian demi bagian. Mulai dari KPSS, ujian seleksi pegawai negeri Turki, LGS, ujian masuk SMA, YDS, ujian tingkat kemampuan bahasa asing, ujian polisi dan militer, sampai ujian bahasa dan universitas internasional; dengan lebih dari dua ratus enam puluh lima ribu soal, semua yang kamu butuhkan untuk persiapan ada di satu aplikasi.",
+     "_kaynak": "fbb292d324"
     },
     {
      "id": "d_vaat",
@@ -475,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "490+ topik, lebih dari 200.000 soal",
+     "baslik": "1.300+ topik, lebih dari 265.000 soal",
      "maddeler": [
-      "93.800+ soal orisinal dan 108.300+ soal sumber terbuka",
-      "Guru: Ujian Masuk Akademi dan 25 cabang ÖABT",
-      "LGS: IPA, Sejarah Revolusi, Budaya Agama",
+      "158.000+ soal orisinal dan 108.300+ soal sumber terbuka",
+      "Guru: ujian masuk akademi dan 25 cabang bidang",
+      "LGS: IPA, Sejarah Revolusi, Agama dan Budaya",
       "23 bahasa di ujian bahasa asing"
      ],
-     "metin": "Bank soal sudah melewati dua ratus ribu; selain lebih dari sembilan puluh tiga ribu delapan ratus soal orisinal, ada lebih dari seratus delapan ribu tiga ratus soal dari sumber berlisensi terbuka. Untuk LGS ada IPA, Sejarah Revolusi, dan Budaya Agama; untuk calon guru ada ujian masuk akademi dari MEB dan seluruh dua puluh lima cabang ÖABT. Di ujian bahasa asing YDS ada dua puluh tiga bahasa.",
+     "metin": "Bank soal sudah melewati dua ratus enam puluh lima ribu; selain lebih dari seratus lima puluh delapan ribu soal orisinal, ada lebih dari seratus delapan ribu tiga ratus soal dari sumber berlisensi terbuka. Untuk LGS ada IPA, Sejarah Revolusi, dan Agama dan Budaya; untuk calon guru ada ujian masuk akademi MEB dan seluruh dua puluh lima cabang tes pengetahuan bidang guru. Di ujian bahasa asing YDS ada dua puluh tiga bahasa.",
      "isaretler": [
       {
        "kutu": [
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "7cbefe737d"
+     "_kaynak": "1a7b178361"
     },
     {
      "id": "d_ozet",
@@ -556,13 +556,13 @@
      "tur": "ekran",
      "ekran": "tel_80_konu_anlatimi",
      "ekran_pc": "pc_80_konu_anlatimi",
-     "baslik": "Penjelasan materi mendetail",
+     "baslik": "Materi yang terperinci",
      "maddeler": [
-      "Penjelasan akademis tapi sederhana di semua 498 topik",
+      "Semua 1.310 topik dijelaskan akademis tapi sederhana",
       "Banyak contoh berpembahasan, beragam tipe soal",
-      "Tips ujian di akhir setiap bab"
+      "Tips ujian di akhir tiap bagian"
      ],
-     "metin": "Di tab penjelasan materi, setiap topik dijelaskan dari awal sampai akhir, bab demi bab. Dari daftar isi, kamu bisa langsung loncat ke bagian mana pun. Tiap bab punya contoh berikut pembahasannya dan berbagai tipe soal; tips ujian di akhir bab memberi tahu bagaimana topik itu ditanyakan di ujian.",
+     "metin": "Di tab Materi, setiap topik dijelaskan dari awal sampai akhir, bagian demi bagian. Dari daftar isi, kamu bisa langsung lompat ke bagian yang kamu mau. Tiap bagian punya contoh berikut pembahasan dan berbagai tipe soal; tips ujian di akhir bagian memberi tahu bagaimana topik itu ditanyakan di ujian.",
      "isaretler": [
       {
        "kutu": [
@@ -571,7 +571,7 @@
         380,
         830
        ],
-       "kelime": "contoh berikut pembahasannya",
+       "kelime": "pembahasan",
        "yazi": "Contoh berpembahasan",
        "kutu_pc": [
         316,
@@ -581,7 +581,7 @@
        ]
       }
      ],
-     "_kaynak": "d80835c5ac"
+     "_kaynak": "1db385a0e5"
     },
     {
      "id": "d_mebi",
@@ -1020,11 +1020,11 @@
      "ekran": "tel_09_profil_rozetler",
      "baslik": "Semangat lewat lencana",
      "maddeler": [
-      "Lencana seri, soal, dan durasi",
-      "Seri terpanjang dan total belajarmu",
+      "Lencana streak, soal, dan waktu",
+      "Streak terpanjang dan total belajarmu",
       "Profil tanpa akun"
      ],
-     "metin": "Di profil, kamu bisa melihat seri harianmu, seri terpanjangmu, jumlah soal yang sudah kamu kerjakan, dan total waktu belajarmu. Makin rajin belajar, makin banyak lencana baru yang terbuka, dan setiap lencana membawamu ke lencana berikutnya.",
+     "metin": "Di profil kamu bisa melihat streak, streak terpanjang, jumlah soal yang kamu kerjakan, dan total waktu belajarmu. Makin rajin belajar, makin banyak lencana terbuka, dan tiap lencana membawamu ke lencana berikutnya.",
      "isaretler": [
       {
        "kutu": [
@@ -1033,7 +1033,7 @@
         372,
         290
        ],
-       "kelime": "seri harianmu",
+       "kelime": "streak,",
        "yazi": "Statistikmu",
        "kutu_pc": [
         460,
@@ -1050,7 +1050,7 @@
         752
        ],
        "kelime": "lencana",
-       "yazi": "166 lencana",
+       "yazi": "299 lencana",
        "kutu_pc": [
         460,
         344,
@@ -1060,7 +1060,7 @@
       }
      ],
      "ekran_pc": "pc_09_profil_rozetler",
-     "_kaynak": "ce71310c60"
+     "_kaynak": "f3ba5011f3"
     },
     {
      "id": "d_odak",
@@ -1253,13 +1253,13 @@
      "ekran2_pc": "pc_96b_kolluk_mevzuat",
      "baslik": "Netice Kolluk: semua di satu tempat",
      "maddeler": [
-      "Kategori tersendiri di menu",
+      "Kategori terpisah di menu",
       "Jalur belajar sesuai tugasmu",
-      "Mevzuat, materi, hap bilgi, bank soal",
-      "Kamus kolluk, 860+ istilah"
+      "Mevzuat, materi, info singkat, bank soal",
+      "Kamus kolluk dengan 880+ istilah"
      ],
-     "metin": "Di bagian paling atas menu sekarang ada tiga kategori: Ujian nasional, Ujian internasional, dan Netice Kolluk. Netice Kolluk mengumpulkan semua hal yang berkaitan dengan aparat penegak hukum di satu tempat: polisi, jandarma, penjaga pantai, bekçi, satpam swasta, personel militer, penjaga bea cukai, dan petugas pemasyarakatan. Pilih tugasmu, lalu jalur belajar yang sesuai untukmu akan muncul. Di tab Mevzuat ada undang-undang, peraturan, dan petunjuk dengan tautan teks resmi, lalu materi pelajaran, hap bilgi, bank soal yang lebih dari dua puluh satu ribu dan terus bertambah, serta kamus dengan pasal dasar, semuanya berdampingan.",
-     "_kaynak": "fd5ebf13d2"
+     "metin": "Di bagian paling atas menu sekarang ada tiga kategori: Ujian nasional, Ujian internasional, dan Netice Kolluk. Netice Kolluk mengumpulkan semua yang berkaitan dengan aparat penegak hukum di satu tempat: polisi, jandarma, penjaga pantai, penjaga keamanan, keamanan swasta, personel militer, penjaga bea cukai, dan petugas pemasyarakatan. Pilih tugasmu, dan jalur belajar yang cocok akan muncul. Di tab mevzuat, undang-undang, peraturan, dan pedoman hadir dengan tautan teks resmi; materi pelajaran, kartu info singkat, bank soal yang terus berkembang dengan lebih dari tiga puluh tiga ribu delapan ratus soal, dan kamus berdasar pasal ada berdampingan.",
+     "_kaynak": "a81b640a47"
     },
     {
      "id": "d_guv_merkez",
@@ -1836,8 +1836,8 @@
       "Soal kewarganegaraan, teks sastra bebas hak cipta",
       "Sumber dan lisensi di setiap soal"
      ],
-     "metin": "Lebih dari sembilan puluh tiga ribu delapan ratus soal adalah soal orisinal yang kami tulis sendiri. Ditambahkan dari sumber berlisensi terbuka yang mengizinkan penggunaan komersial: soal matematika, kalimat terjemahan dalam dua puluh bahasa, soal kewarganegaraan Amerika, dan teks sastra bebas hak cipta. Setiap soal mencantumkan sumber dan lisensinya.",
-     "_kaynak": "6d205bb558"
+     "metin": "Lebih dari seratus lima puluh delapan ribu soal adalah soal orisinal yang kami tulis sendiri. Ke dalamnya ditambahkan soal matematika, kalimat terjemahan dalam dua puluh bahasa, soal kewarganegaraan Amerika, dan teks sastra bebas hak cipta dari sumber berlisensi terbuka yang mengizinkan penggunaan komersial. Di setiap soal tertulis sumber dan lisensinya.",
+     "_kaynak": "fe8054d23b"
     }
    ]
   },
@@ -1989,508 +1989,6 @@
      "_kaynak": "787d08acf0"
     }
    ]
-  }
- ],
- "kolluk_kisa": [
-  {
-   "id": "klk_kanca",
-   "tur": "ekran",
-   "ekran": "tel_96_netice_kolluk",
-   "ekran_pc": "pc_96_netice_kolluk",
-   "manset": "POLISI, JANDARMA,\nBEKÇI, TENTARA",
-   "rozet": "NETICE KOLLUK",
-   "metin": "Polisi, jandarma, penjaga pantai, bekçi, dan personel militer: semua hal tentang aparat penegak hukum ada di satu tempat, di Netice Kolluk.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      480
-     ],
-     "kelime": "di satu tempat",
-     "yazi": "Semua di satu tempat",
-     "kutu_pc": [
-      210,
-      126,
-      1156,
-      340
-     ]
-    }
-   ],
-   "_kaynak": "26651e9196"
-  },
-  {
-   "id": "klk_mevzuat",
-   "tur": "ekran",
-   "ekran": "tel_96b_kolluk_mevzuat",
-   "ekran_pc": "pc_96b_kolluk_mevzuat",
-   "manset": "SEMUA MEVZUAT\nPASAL DEMI PASAL",
-   "metin": "Undang-undang, peraturan, dan surat edaran; setiap topik terhubung ke teks resmi.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "teks resmi",
-     "yazi": "Terhubung ke teks resmi",
-     "kutu_pc": [
-      208,
-      200,
-      1156,
-      724
-     ]
-    }
-   ],
-   "_kaynak": "acc38e2375"
-  },
-  {
-   "id": "klk_soru",
-   "tur": "ekran",
-   "ekran": "tel_96g_kolluk_soru",
-   "ekran_pc": "pc_96g_kolluk_soru",
-   "manset": "25.000+ SOAL\nJAWABAN BERALASAN",
-   "metin": "Lebih dari dua puluh lima ribu soal; setiap jawaban disertai alasan dan pasal rujukannya.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "alasan",
-     "yazi": "Dengan pasal rujukan",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    }
-   ],
-   "_kaynak": "6274216abd"
-  },
-  {
-   "id": "klk_hata",
-   "tur": "ekran",
-   "ekran": "tel_96d_kolluk_hatalar",
-   "ekran_pc": "pc_96d_kolluk_hatalar",
-   "manset": "JANGAN SALAH\nDI LAPANGAN",
-   "metin": "Kesalahan yang paling sering terjadi di lapangan dan di meja kerja, lengkap dengan yang benar.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      540,
-      374,
-      800
-     ],
-     "kelime": "yang benar",
-     "yazi": "Kesalahan dan yang benar",
-     "kutu_pc": [
-      248,
-      420,
-      1116,
-      590
-     ]
-    }
-   ],
-   "_kaynak": "1d72be7ad3"
-  },
-  {
-   "id": "klk_hap",
-   "tur": "ekran",
-   "ekran": "tel_96f_kolluk_hap",
-   "ekran_pc": "pc_96f_kolluk_hap",
-   "ekran2": "tel_96h_kolluk_sozluk",
-   "ekran2_pc": "pc_96h_kolluk_sozluk",
-   "manset": "HAP BILGI\nDAN KAMUS",
-   "metin": "Lebih dari tujuh ribu tiga ratus hap bilgi dan kamus kolluk dengan pasal dasar.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "hap bilgi",
-     "yazi": "7.300+ kartu",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    },
-    {
-     "kutu": [
-      16,
-      326,
-      374,
-      696
-     ],
-     "kelime": "kamus kolluk",
-     "yazi": "860+ istilah",
-     "kutu_pc": [
-      248,
-      280,
-      1040,
-      432
-     ],
-     "ekran2": true
-    }
-   ],
-   "_kaynak": "749ab782c5"
-  },
-  {
-   "id": "klk_kapanis",
-   "tur": "kapanis",
-   "baslik": "Siap bertugas.",
-   "maddeler": [
-    "Unduh gratis",
-    "Tanpa akun",
-    "Bisa tanpa internet"
-   ],
-   "metin": "Netice Kolluk: di ponsel dan komputer, gratis.",
-   "_kaynak": "31173ebdb5"
-  }
- ],
- "kolluk": [
-  {
-   "id": "kl_kapak",
-   "tur": "kapak",
-   "baslik": "Semua tentang penegak hukum di satu tempat",
-   "rozet": "25.000+ SOAL",
-   "maddeler": [
-    "Polisi",
-    "Jandarma",
-    "Penjaga Pantai",
-    "Bekçi",
-    "Satpam swasta",
-    "Personel militer",
-    "Penjaga bea cukai",
-    "Petugas pemasyarakatan"
-   ],
-   "metin": "Netice Kolluk disiapkan untuk polisi, jandarma, penjaga pantai, bekçi, satpam swasta, personel militer, penjaga bea cukai, dan petugas pemasyarakatan. Calon peserta bersiap untuk ujian, personel yang bertugas bersiap untuk lapangan. Semua yang berkaitan dengan penegak hukum ada di satu tempat.",
-   "_kaynak": "dae19871f2"
-  },
-  {
-   "id": "kl_basla",
-   "tur": "ekran",
-   "ekran": "tel_96_netice_kolluk",
-   "ekran_pc": "pc_96_netice_kolluk",
-   "baslik": "Tab Akademi",
-   "metin": "Netice Kolluk sekarang menjadi aplikasi tersendiri: di ponsel, tablet, dan komputer. Ketuk tab Akademi di bawah. Di bagian Mulai, Netice Kolluk Akademi menyambutmu dan memberi ringkasannya: sembilan puluh dua topik mevzuat, lebih dari dua puluh lima ribu soal, lebih dari tujuh ribu tiga ratus hap bilgi, dan teks resmi. Angkanya naik sendiri seiring konten baru ditambahkan.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      480
-     ],
-     "kelime": "ringkasannya",
-     "yazi": "Ringkasan bagian",
-     "kutu_pc": [
-      210,
-      126,
-      1156,
-      340
-     ]
-    }
-   ],
-   "_kaynak": "a4d992bc96"
-  },
-  {
-   "id": "kl_yol",
-   "tur": "ekran",
-   "ekran": "tel_96k_kolluk_rehberi",
-   "ekran_pc": "pc_96k_kolluk_rehberi",
-   "baslik": "Jalur belajar sesuai tugasmu",
-   "metin": "Pilih tugasmu: polisi, calon Akademi Polisi, jandarma, penjaga pantai, bekçi, satpam swasta, personel militer, penjaga bea cukai, petugas pemasyarakatan, atau kenaikan pangkat. Jalur belajar yang sesuai untukmu pun muncul; mulai dari topik dasar, lalu simulasi ujian lima puluh soal khusus tugasmu.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      486,
-      374,
-      720
-     ],
-     "kelime": "jalur belajar",
-     "yazi": "Jalur khusus untukmu",
-     "kutu_pc": [
-      208,
-      494,
-      1156,
-      600
-     ]
-    }
-   ],
-   "_kaynak": "f7615d35b3"
-  },
-  {
-   "id": "kl_teskilat",
-   "tur": "ekran",
-   "ekran": "tel_96c_kolluk_teskilat",
-   "ekran_pc": "pc_96c_kolluk_teskilat",
-   "ekran2": "tel_96j_teskilat_detay",
-   "ekran2_pc": "pc_96j_teskilat_detay",
-   "baslik": "Teşkilatlar",
-   "metin": "Tab Teşkilatlar mengelompokkan organisasi kolluk dalam enam kategori sesuai kedudukannya dalam undang-undang. Instansi atasan, bidang tugas, kewenangan, dan mevzuat setiap organisasi lengkap dengan nomor pasal, semuanya dalam satu halaman.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      368,
-      374,
-      604
-     ],
-     "kelime": "enam kategori",
-     "yazi": "6 kategori",
-     "kutu_pc": [
-      208,
-      266,
-      1156,
-      450
-     ]
-    }
-   ],
-   "_kaynak": "69499ecbbe"
-  },
-  {
-   "id": "kl_hatalar",
-   "tur": "ekran",
-   "ekran": "tel_96d_kolluk_hatalar",
-   "ekran_pc": "pc_96d_kolluk_hatalar",
-   "baslik": "Kesalahan dan anggapan keliru",
-   "metin": "Kesalahan yang paling sering terjadi dalam tugas dibagi menjadi di lapangan dan di meja kerja. Di setiap kartu tertulis dulu kesalahannya, lalu yang benar dan pasal dasarnya. Coba sendiri anggapan keliru yang dikira benar lewat tes Benar atau salah.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      224,
-      374,
-      320
-     ],
-     "kelime": "di lapangan dan di meja kerja",
-     "yazi": "Lapangan dan meja",
-     "kutu_pc": [
-      248,
-      160,
-      770,
-      200
-     ]
-    },
-    {
-     "kutu": [
-      16,
-      540,
-      374,
-      800
-     ],
-     "kelime": "pasal dasarnya",
-     "yazi": "Yang benar dan dasarnya",
-     "kutu_pc": [
-      248,
-      420,
-      1116,
-      590
-     ]
-    }
-   ],
-   "_kaynak": "810d484edd"
-  },
-  {
-   "id": "kl_mevzuat",
-   "tur": "ekran",
-   "ekran": "tel_96b_kolluk_mevzuat",
-   "ekran_pc": "pc_96b_kolluk_mevzuat",
-   "baslik": "Mevzuat dan teks resmi",
-   "metin": "Undang-undang, peraturan, petunjuk, dan surat edaran Kepresidenan dalam delapan bagian. Nomor dan tanggal setiap teks tertera, dan teks resminya terbuka dengan satu ketukan. Kalau mevzuat berubah, aplikasi memperingatkanmu.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "delapan bagian",
-     "yazi": "8 bagian mevzuat",
-     "kutu_pc": [
-      208,
-      200,
-      1156,
-      724
-     ]
-    }
-   ],
-   "_kaynak": "b8c6ed2956"
-  },
-  {
-   "id": "kl_anlatim",
-   "tur": "ekran",
-   "ekran": "tel_96e_kolluk_anlatim",
-   "ekran_pc": "pc_96e_kolluk_anlatim",
-   "ekran2": "tel_95_kolluk_konu",
-   "ekran2_pc": "pc_95_kolluk_konu",
-   "baslik": "Materi pasal demi pasal",
-   "metin": "Materi pelajaran lengkap dengan nomor pasal dari teks resmi, topik demi topik. Penahanan, penggeledahan, penggunaan kekuatan, disiplin; di akhir setiap topik ada juga kesalahan yang sering terjadi.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      200,
-      374,
-      700
-     ],
-     "kelime": "topik demi topik",
-     "yazi": "Topik pelajaran demi pelajaran",
-     "kutu_pc": [
-      208,
-      186,
-      1156,
-      340
-     ]
-    }
-   ],
-   "_kaynak": "c57fb7ccbe"
-  },
-  {
-   "id": "kl_hap",
-   "tur": "ekran",
-   "ekran": "tel_96f_kolluk_hap",
-   "ekran_pc": "pc_96f_kolluk_hap",
-   "baslik": "Hap bilgi dan kartu lapangan",
-   "metin": "Informasi yang sering keluar, jangka waktu dan angka, kartu setiap pasal, dan kartu lapangan. Balik kartunya, pelajari; yang belum kamu tahu masuk ke daftar ulang.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "jangka waktu dan angka",
-     "yazi": "Semua jangka waktu",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    }
-   ],
-   "_kaynak": "c43335ed75"
-  },
-  {
-   "id": "kl_soru",
-   "tur": "ekran",
-   "ekran": "tel_96g_kolluk_soru",
-   "ekran_pc": "pc_96g_kolluk_soru",
-   "baslik": "Bank soal dan jawaban beralasan",
-   "metin": "Lebih dari dua puluh lima ribu soal berdasarkan kasus fiktif. Setiap jawaban punya alasan dan pasal rujukan. Tes campuran, simulasi ujian lima puluh soal, tes nomor undang-undang, dan simulasi khusus tugasmu menunggumu.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "simulasi ujian",
-     "yazi": "50 soal, 60 menit",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    }
-   ],
-   "_kaynak": "9c9645cebf"
-  },
-  {
-   "id": "kl_sozluk",
-   "tur": "ekran",
-   "ekran": "tel_96h_kolluk_sozluk",
-   "ekran_pc": "pc_96h_kolluk_sozluk",
-   "baslik": "Kamus kolluk",
-   "metin": "Lebih dari delapan ratus enam puluh istilah, dengan definisi singkat dan pasal dasarnya. Pilih bidang, cari, belajar dengan kartu, atau uji dirimu dengan tes kamus.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      326,
-      374,
-      696
-     ],
-     "kelime": "Pilih bidang",
-     "yazi": "11 bidang",
-     "kutu_pc": [
-      248,
-      280,
-      1040,
-      432
-     ]
-    }
-   ],
-   "_kaynak": "7fe2e8cb15"
-  },
-  {
-   "id": "kl_hizli",
-   "tur": "ekran",
-   "ekran": "tel_93_hizli_cevap",
-   "ekran_pc": "pc_93_hizli_cevap",
-   "baslik": "Jawaban cepat",
-   "metin": "Ketik pengambilan keterangan, lama penahanan, atau izin senjata di pencarian; jawaban singkat muncul di paling atas, lengkap dengan pasal dasar dan tautan menuju topiknya. Bisa tanpa internet.",
-   "_kaynak": "de1b005ae0"
-  },
-  {
-   "id": "kl_kariyer",
-   "tur": "ekran",
-   "ekran": "tel_96i_kolluk_kariyer",
-   "ekran_pc": "pc_96i_kolluk_kariyer",
-   "ekran2": "tel_73_mulakat_provasi",
-   "ekran2_pc": "pc_73_mulakat_provasi",
-   "baslik": "Alat karier dan lapangan",
-   "metin": "Stopwatch kemampuan fisik, simulasi wawancara, mode jaga, dan kalender kenaikan pangkat. Akademi Polisi, bekçi, bintara, dan ujian kenaikan pangkat juga ada di sini.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "Stopwatch",
-     "yazi": "Alat karier",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      484
-     ]
-    }
-   ],
-   "_kaynak": "7264caf04c"
-  },
-  {
-   "id": "kl_kapanis",
-   "tur": "kapanis",
-   "baslik": "Siap bertugas.",
-   "maddeler": [
-    "Unduh gratis",
-    "Tanpa akun",
-    "Bisa tanpa internet"
-   ],
-   "metin": "Netice Kolluk gratis; di ponsel, tablet, dan komputer. Informasinya berdasar teks resmi; untuk tindakan pasti, lihat teks terbaru. Semoga sukses dalam tugasmu.",
-   "_kaynak": "fda09b0e7c"
   }
  ]
 }
