@@ -1,9 +1,9 @@
 {
  "_not": "OTOMATİK ÇEVİRİ (English): python3 tool/sinav_video/senaryo_cevir.py en. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
-  "bolum": "CHAPTER {0}",
+  "bolum": "PART {0}",
   "kapak_alt": "Introduction and user guide",
-  "kapak_rozet": "200,000+ QUESTIONS",
+  "kapak_rozet": "265,000+ QUESTIONS",
   "slogan": "Read. Solve. See the result.",
   "maddeler": [
    "Free to download",
@@ -21,15 +21,15 @@
    "partly",
    "no"
   ],
-  "_kaynak": "91694b0a99"
+  "_kaynak": "e0578be2a4"
  },
  "kisa": [
   {
    "id": "k_kanca",
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
-   "manset": "200,000+ QUESTIONS.\nALL EXAMS.",
-   "metin": "More than two hundred thousand questions, over four hundred ninety topics; exams from Turkey and around the world, all in one app: Netice Sınav.",
+   "manset": "265,000+ QUESTIONS.\nALL EXAMS.",
+   "metin": "More than two hundred sixty-five thousand questions, over one thousand three hundred topics; the exams of Turkey and the world, all in one app: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -49,7 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "_kaynak": "eda69deec1"
+   "_kaynak": "09a96176c3"
   },
   {
    "id": "k_ozet",
@@ -192,9 +192,9 @@
    "tur": "ekran",
    "ekran": "tel_87_uluslararasi",
    "ekran_pc": "pc_87_uluslararasi",
-   "manset": "EXAMS FROM AROUND\nTHE WORLD ARE HERE",
+   "manset": "EXAMS FROM AROUND\nTHE WORLD, TOO",
    "rozet": "NEW",
-   "metin": "International language and university exams are here too, with the exams of your chosen language right at the top.",
+   "metin": "International language and university exams are here too, with the exams for the language you choose right at the top.",
    "isaretler": [
     {
      "kutu": [
@@ -204,7 +204,7 @@
       225
      ],
      "kelime": "International",
-     "yazi": "180+ exams",
+     "yazi": "185 exams",
      "kutu_pc": [
       241,
       149,
@@ -219,7 +219,7 @@
       372,
       540
      ],
-     "kelime": "your chosen language",
+     "kelime": "language you choose",
      "yazi": "English proficiency",
      "kutu_pc": [
       241,
@@ -229,7 +229,7 @@
      ]
     }
    ],
-   "_kaynak": "a5e60ac9d9"
+   "_kaynak": "8456dfa9f3"
   },
   {
    "id": "k_fark",
@@ -268,8 +268,8 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Welcome to Netice Sınav. In this video you'll get to know the app from start to finish, section by section. From KPSS, the public personnel selection exam, to LGS, the high school entrance exam, from YDS, the foreign language proficiency exam, to police and military exams, and on to international language and university exams: with more than two hundred thousand questions, everything you need for your prep is in a single app.",
-     "_kaynak": "dd095af8a8"
+     "metin": "Welcome to Netice Sınav. In this video, you'll get to know the app from start to finish, section by section. From KPSS, the public personnel selection exam, to LGS, the high school entrance exam, from YDS, the foreign language proficiency exam, to police and military exams, and international language and university exams; with more than two hundred sixty-five thousand questions, everything you need for your preparation is in one app.",
+     "_kaynak": "fbb292d324"
     },
     {
      "id": "d_vaat",
@@ -475,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "490+ topics, over 200,000 questions",
+     "baslik": "1,300+ topics, over 265,000 questions",
      "maddeler": [
-      "93,800+ original and 108,300+ open-source questions",
+      "158,000+ original and 108,300+ open-source questions",
       "Teaching: Academy Entrance Exam and 25 subject areas",
       "LGS: Science, Revolution History, Religious Culture",
-      "23 languages in the language exam"
+      "23 languages in the foreign language exam"
      ],
-     "metin": "The question bank has passed two hundred thousand: alongside more than ninety-three thousand eight hundred original questions, there are over one hundred eight thousand three hundred questions from openly licensed sources. For LGS, Science, Revolution History and Religious Culture are here; for teacher candidates, the Ministry of Education Academy Entrance Exam and all twenty-five ÖABT subject areas have arrived. And the YDS foreign language exam covers twenty-three languages.",
+     "metin": "The question bank has passed two hundred sixty-five thousand: alongside more than one hundred fifty-eight thousand original questions, there are over one hundred eight thousand three hundred questions from openly licensed sources. For LGS there's Science, Turkish Revolution History and Religious Culture; for teacher candidates, the Ministry of National Education Academy Entrance Exam and all twenty-five ÖABT subject areas have arrived. The YDS has twenty-three languages.",
      "isaretler": [
       {
        "kutu": [
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "7cbefe737d"
+     "_kaynak": "1a7b178361"
     },
     {
      "id": "d_ozet",
@@ -558,11 +558,11 @@
      "ekran_pc": "pc_80_konu_anlatimi",
      "baslik": "Detailed topic lessons",
      "maddeler": [
-      "Academic yet simple explanations for all 498 topics",
+      "Academic yet simple explanations for all 1,310 topics",
       "Plenty of solved examples, different question types",
-      "An exam tip at the end of every section"
+      "Exam tip at the end of every section"
      ],
-     "metin": "In the lessons tab, every topic is explained from start to finish, section by section. Jump to any section from the table of contents. Each section has solved examples and different question types, and the exam tip at the end tells you how that topic shows up in the exam.",
+     "metin": "In the Lessons tab, every topic is explained from start to finish, section by section. You can jump to any section from the contents. Every section has solved examples and different question types; the exam tip at the end of each section tells you how that topic is asked in the exam.",
      "isaretler": [
       {
        "kutu": [
@@ -571,7 +571,7 @@
         380,
         830
        ],
-       "kelime": "solved examples",
+       "kelime": "solved",
        "yazi": "Solved examples",
        "kutu_pc": [
         316,
@@ -581,7 +581,7 @@
        ]
       }
      ],
-     "_kaynak": "d80835c5ac"
+     "_kaynak": "1db385a0e5"
     },
     {
      "id": "d_mebi",
@@ -1022,9 +1022,9 @@
      "maddeler": [
       "Streak, question and time badges",
       "Your longest streak and total study time",
-      "A profile without an account"
+      "Profile without an account"
      ],
-     "metin": "On your profile, you'll see your streak, your longest streak, the number of questions you've solved, and your total study time. As you study, new badges unlock, and each badge carries you toward the next one.",
+     "metin": "On your profile, you see your streak, your longest streak, the number of questions you've solved, and your total study time. As you study, new badges unlock, and each badge carries you to the next one.",
      "isaretler": [
       {
        "kutu": [
@@ -1033,7 +1033,7 @@
         372,
         290
        ],
-       "kelime": "your streak",
+       "kelime": "streak",
        "yazi": "Your stats",
        "kutu_pc": [
         460,
@@ -1050,7 +1050,7 @@
         752
        ],
        "kelime": "badges",
-       "yazi": "166 badges",
+       "yazi": "299 badges",
        "kutu_pc": [
         460,
         344,
@@ -1060,7 +1060,7 @@
       }
      ],
      "ekran_pc": "pc_09_profil_rozetler",
-     "_kaynak": "ce71310c60"
+     "_kaynak": "f3ba5011f3"
     },
     {
      "id": "d_odak",
@@ -1254,12 +1254,12 @@
      "baslik": "Netice Kolluk: everything in one place",
      "maddeler": [
       "A separate category in the menu",
-      "A study path for your role",
-      "Legislation, lessons, key facts, question bank",
-      "Law enforcement glossary of 860+ terms"
+      "A study path for your job",
+      "Mevzuat, lessons, key facts, question bank",
+      "Law enforcement glossary with 880+ terms"
      ],
-     "metin": "At the very top of the menu there are now three categories: National exams, International exams, and Netice Kolluk. Netice Kolluk brings everything related to law enforcement into one place: police, gendarmerie, coast guard, night watchmen, private security, military personnel, customs enforcement, and prison guards. Pick your role and get a study path made for you. In the Legislation tab, laws, regulations and directives come with links to the official text. Lesson notes, bite-sized key facts, a question bank of over twenty-one thousand and growing, and a glossary with legal references sit side by side.",
-     "_kaynak": "fd5ebf13d2"
+     "metin": "At the top of the menu there are now three categories: National exams, International exams and Netice Kolluk. Netice Kolluk brings together everything related to law enforcement in one place: police, gendarmerie, coast guard, night watchmen, private security, military personnel, customs enforcement and prison guards. Pick your job and a study path is built for you. In the mevzuat tab, laws, regulations and directives come with links to the official texts; next to them are lessons, key fact cards, a question bank of over thirty-three thousand eight hundred that keeps growing, and a glossary with legal references.",
+     "_kaynak": "a81b640a47"
     },
     {
      "id": "d_guv_merkez",
@@ -1836,8 +1836,8 @@
       "Citizenship questions, public-domain literary texts",
       "Source and license on every question"
      ],
-     "metin": "More than ninety-three thousand eight hundred questions are originals we wrote ourselves. On top of those, we added math problems, translation sentences in twenty languages, American citizenship questions and public-domain literary texts from openly licensed sources that allow commercial use. Every question shows its source and license.",
-     "_kaynak": "6d205bb558"
+     "metin": "More than one hundred fifty-eight thousand questions are original ones we wrote ourselves. On top of those, we added math problems, translation sentences in twenty languages, American citizenship questions and public-domain literary texts from openly licensed sources that allow commercial use. Every question shows its source and license.",
+     "_kaynak": "fe8054d23b"
     }
    ]
   },
@@ -1989,508 +1989,6 @@
      "_kaynak": "787d08acf0"
     }
    ]
-  }
- ],
- "kolluk_kisa": [
-  {
-   "id": "klk_kanca",
-   "tur": "ekran",
-   "ekran": "tel_96_netice_kolluk",
-   "ekran_pc": "pc_96_netice_kolluk",
-   "manset": "POLICE, GENDARMERIE,\nWATCHMAN, MILITARY",
-   "rozet": "NETICE KOLLUK",
-   "metin": "Police, gendarmerie, coast guard, night watchmen and military personnel: everything related to law enforcement is in one place, in Netice Kolluk.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      480
-     ],
-     "kelime": "in one place",
-     "yazi": "Everything in one place",
-     "kutu_pc": [
-      210,
-      126,
-      1156,
-      340
-     ]
-    }
-   ],
-   "_kaynak": "26651e9196"
-  },
-  {
-   "id": "klk_mevzuat",
-   "tur": "ekran",
-   "ekran": "tel_96b_kolluk_mevzuat",
-   "ekran_pc": "pc_96b_kolluk_mevzuat",
-   "manset": "ALL LEGISLATION\nARTICLE BY ARTICLE",
-   "metin": "Laws, regulations and circulars; every topic is tied to the official text.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "official text",
-     "yazi": "Linked to official text",
-     "kutu_pc": [
-      208,
-      200,
-      1156,
-      724
-     ]
-    }
-   ],
-   "_kaynak": "acc38e2375"
-  },
-  {
-   "id": "klk_soru",
-   "tur": "ekran",
-   "ekran": "tel_96g_kolluk_soru",
-   "ekran_pc": "pc_96g_kolluk_soru",
-   "manset": "25,000+ QUESTIONS\nEXPLAINED ANSWERS",
-   "metin": "More than twenty-five thousand questions, each answer with its rationale and the legal article it's based on.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "rationale",
-     "yazi": "With the legal article",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    }
-   ],
-   "_kaynak": "6274216abd"
-  },
-  {
-   "id": "klk_hata",
-   "tur": "ekran",
-   "ekran": "tel_96d_kolluk_hatalar",
-   "ekran_pc": "pc_96d_kolluk_hatalar",
-   "manset": "DON'T MAKE\nMISTAKES IN THE FIELD",
-   "metin": "The most common mistakes in the field and at the desk, with the right answer.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      540,
-      374,
-      800
-     ],
-     "kelime": "right answer",
-     "yazi": "Mistake and correction",
-     "kutu_pc": [
-      248,
-      420,
-      1116,
-      590
-     ]
-    }
-   ],
-   "_kaynak": "1d72be7ad3"
-  },
-  {
-   "id": "klk_hap",
-   "tur": "ekran",
-   "ekran": "tel_96f_kolluk_hap",
-   "ekran_pc": "pc_96f_kolluk_hap",
-   "ekran2": "tel_96h_kolluk_sozluk",
-   "ekran2_pc": "pc_96h_kolluk_sozluk",
-   "manset": "KEY FACTS\nAND GLOSSARY",
-   "metin": "Over seven thousand three hundred key facts, plus a law enforcement glossary with legal references.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "key facts",
-     "yazi": "7,300+ cards",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    },
-    {
-     "kutu": [
-      16,
-      326,
-      374,
-      696
-     ],
-     "kelime": "glossary",
-     "yazi": "860+ terms",
-     "kutu_pc": [
-      248,
-      280,
-      1040,
-      432
-     ],
-     "ekran2": true
-    }
-   ],
-   "_kaynak": "749ab782c5"
-  },
-  {
-   "id": "klk_kapanis",
-   "tur": "kapanis",
-   "baslik": "Get ready for duty.",
-   "maddeler": [
-    "Free download",
-    "No account needed",
-    "Works offline"
-   ],
-   "metin": "Netice Kolluk: on your phone and your computer, free of charge.",
-   "_kaynak": "31173ebdb5"
-  }
- ],
- "kolluk": [
-  {
-   "id": "kl_kapak",
-   "tur": "kapak",
-   "baslik": "Everything law enforcement, in one place",
-   "rozet": "25,000+ QUESTIONS",
-   "maddeler": [
-    "Police",
-    "Gendarmerie",
-    "Coast Guard",
-    "Night Watchman",
-    "Private Security",
-    "Military Personnel",
-    "Customs Enforcement",
-    "Prison Guards"
-   ],
-   "metin": "Netice Kolluk is made for police, gendarmerie, coast guard, night watchmen, private security, military personnel, customs enforcement and prison guards. Candidates prepare for the exam, and serving personnel prepare for the field. Everything about law enforcement, in one place.",
-   "_kaynak": "dae19871f2"
-  },
-  {
-   "id": "kl_basla",
-   "tur": "ekran",
-   "ekran": "tel_96_netice_kolluk",
-   "ekran_pc": "pc_96_netice_kolluk",
-   "baslik": "The Academy tab",
-   "metin": "Netice Kolluk is now a separate app: on your phone, tablet and computer. Tap the Academy tab at the bottom. In the Start section, Netice Kolluk Academy welcomes you and gives you a summary: ninety-two mevzuat topics, more than twenty-five thousand questions, more than seven thousand three hundred key fact cards, and official texts. The numbers grow on their own as new content is added.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      480
-     ],
-     "kelime": "a summary",
-     "yazi": "Section summary",
-     "kutu_pc": [
-      210,
-      126,
-      1156,
-      340
-     ]
-    }
-   ],
-   "_kaynak": "a4d992bc96"
-  },
-  {
-   "id": "kl_yol",
-   "tur": "ekran",
-   "ekran": "tel_96k_kolluk_rehberi",
-   "ekran_pc": "pc_96k_kolluk_rehberi",
-   "baslik": "A study path for your role",
-   "metin": "Pick your role: police, Police Academy candidate, gendarmerie, coast guard, night watchman, private security, military personnel, customs enforcement, prison guard, or rank promotion. You get a study path made for you: core topics first, then a fifty-question practice exam for your role.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      486,
-      374,
-      720
-     ],
-     "kelime": "study path",
-     "yazi": "Your own path",
-     "kutu_pc": [
-      208,
-      494,
-      1156,
-      600
-     ]
-    }
-   ],
-   "_kaynak": "f7615d35b3"
-  },
-  {
-   "id": "kl_teskilat",
-   "tur": "ekran",
-   "ekran": "tel_96c_kolluk_teskilat",
-   "ekran_pc": "pc_96c_kolluk_teskilat",
-   "ekran2": "tel_96j_teskilat_detay",
-   "ekran2_pc": "pc_96j_teskilat_detay",
-   "baslik": "Organizations",
-   "metin": "The Organizations tab groups law enforcement organizations into six categories, based on their place in the law. For each organization: the authority it reports to, its field of duty, its powers, and its legislation with article numbers, all on one page.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      368,
-      374,
-      604
-     ],
-     "kelime": "six categories",
-     "yazi": "6 categories",
-     "kutu_pc": [
-      208,
-      266,
-      1156,
-      450
-     ]
-    }
-   ],
-   "_kaynak": "69499ecbbe"
-  },
-  {
-   "id": "kl_hatalar",
-   "tur": "ekran",
-   "ekran": "tel_96d_kolluk_hatalar",
-   "ekran_pc": "pc_96d_kolluk_hatalar",
-   "baslik": "Mistakes and common myths",
-   "metin": "The most common mistakes on duty are split into the field and the desk. Each card shows the mistake first, then the right answer and its legal article. Test the commonly believed myths yourself with the True or false quiz.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      224,
-      374,
-      320
-     ],
-     "kelime": "the field and the desk",
-     "yazi": "Field and desk",
-     "kutu_pc": [
-      248,
-      160,
-      770,
-      200
-     ]
-    },
-    {
-     "kutu": [
-      16,
-      540,
-      374,
-      800
-     ],
-     "kelime": "legal article",
-     "yazi": "Correction and reference",
-     "kutu_pc": [
-      248,
-      420,
-      1116,
-      590
-     ]
-    }
-   ],
-   "_kaynak": "810d484edd"
-  },
-  {
-   "id": "kl_mevzuat",
-   "tur": "ekran",
-   "ekran": "tel_96b_kolluk_mevzuat",
-   "ekran_pc": "pc_96b_kolluk_mevzuat",
-   "baslik": "Legislation and official texts",
-   "metin": "Laws, regulations, directives and Presidential circulars, in eight sections. Each text shows its number and date, and the official text opens with one tap. When legislation changes, the app warns you.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "eight sections",
-     "yazi": "8 legislation sections",
-     "kutu_pc": [
-      208,
-      200,
-      1156,
-      724
-     ]
-    }
-   ],
-   "_kaynak": "b8c6ed2956"
-  },
-  {
-   "id": "kl_anlatim",
-   "tur": "ekran",
-   "ekran": "tel_96e_kolluk_anlatim",
-   "ekran_pc": "pc_96e_kolluk_anlatim",
-   "ekran2": "tel_95_kolluk_konu",
-   "ekran2_pc": "pc_95_kolluk_konu",
-   "baslik": "Article-by-article lessons",
-   "metin": "Lesson notes follow the article numbers in the official text, topic by topic. Detention, searches, use of force, discipline; at the end of each topic you'll also find its common mistakes.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      200,
-      374,
-      700
-     ],
-     "kelime": "topic by topic",
-     "yazi": "Topic by topic",
-     "kutu_pc": [
-      208,
-      186,
-      1156,
-      340
-     ]
-    }
-   ],
-   "_kaynak": "c57fb7ccbe"
-  },
-  {
-   "id": "kl_hap",
-   "tur": "ekran",
-   "ekran": "tel_96f_kolluk_hap",
-   "ekran_pc": "pc_96f_kolluk_hap",
-   "baslik": "Key facts and field cards",
-   "metin": "Frequently tested facts, time limits and numbers, a card for every article, and field cards. Flip the card and learn it; the ones you don't know go to your review list.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "time limits and numbers",
-     "yazi": "Time limits together",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    }
-   ],
-   "_kaynak": "c43335ed75"
-  },
-  {
-   "id": "kl_soru",
-   "tur": "ekran",
-   "ekran": "tel_96g_kolluk_soru",
-   "ekran_pc": "pc_96g_kolluk_soru",
-   "baslik": "Question bank and explained answers",
-   "metin": "More than twenty-five thousand questions based on fictional scenarios. Every answer has a rationale and its legal article. A mixed test, a fifty-question exam rehearsal, a law number test and a rehearsal made for your own duty are waiting for you.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "exam rehearsal",
-     "yazi": "50 questions, 60 minutes",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    }
-   ],
-   "_kaynak": "9c9645cebf"
-  },
-  {
-   "id": "kl_sozluk",
-   "tur": "ekran",
-   "ekran": "tel_96h_kolluk_sozluk",
-   "ekran_pc": "pc_96h_kolluk_sozluk",
-   "baslik": "Law enforcement glossary",
-   "metin": "Over eight hundred sixty terms, each with a short definition and its legal article. Pick a field, search, study with cards, or test yourself with the glossary quiz.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      326,
-      374,
-      696
-     ],
-     "kelime": "Pick a field",
-     "yazi": "11 fields",
-     "kutu_pc": [
-      248,
-      280,
-      1040,
-      432
-     ]
-    }
-   ],
-   "_kaynak": "7fe2e8cb15"
-  },
-  {
-   "id": "kl_hizli",
-   "tur": "ekran",
-   "ekran": "tel_93_hizli_cevap",
-   "ekran_pc": "pc_93_hizli_cevap",
-   "baslik": "Quick answer",
-   "metin": "Type taking statements, detention period or firearm licence into search; a short answer appears at the top, with its legal article and a go to topic link. Works offline.",
-   "_kaynak": "de1b005ae0"
-  },
-  {
-   "id": "kl_kariyer",
-   "tur": "ekran",
-   "ekran": "tel_96i_kolluk_kariyer",
-   "ekran_pc": "pc_96i_kolluk_kariyer",
-   "ekran2": "tel_73_mulakat_provasi",
-   "ekran2_pc": "pc_73_mulakat_provasi",
-   "baslik": "Career and field tools",
-   "metin": "A physical fitness stopwatch, interview practice, duty mode and a promotion calendar. Police Academy, night watchman, non-commissioned officer and promotion exams are here too.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "stopwatch",
-     "yazi": "Career tools",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      484
-     ]
-    }
-   ],
-   "_kaynak": "7264caf04c"
-  },
-  {
-   "id": "kl_kapanis",
-   "tur": "kapanis",
-   "baslik": "Get ready for duty.",
-   "maddeler": [
-    "Free download",
-    "No account needed",
-    "Works offline"
-   ],
-   "metin": "Netice Kolluk is free, on your phone, tablet and computer. The information is based on official texts; for any definitive procedure, check the current text. Good luck on duty.",
-   "_kaynak": "fda09b0e7c"
   }
  ]
 }
