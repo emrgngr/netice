@@ -2078,6 +2078,2280 @@
    ]
   },
   {
+   "id": "bes_anatomi",
+   "title": "Hareket Anatomisi ve Kinesiyoloji",
+   "minutes": 25,
+   "kaynak": "ÖSYM ÖABT Beden Eğitimi ve Spor alan bilgisi (hareket anatomisi, kinesiyoloji); Hall, Basic Biomechanics; Neumann, Kinesiology of the Musculoskeletal System; Hamilton-Luttgens, Kinesiology",
+   "summary": [
+    [
+     "Konum terimleri ve anatomik duruş",
+     "Hareket anatomisi, avuç içleri öne bakan anatomik duruşu esas alır. Proksimal-distal uzuv boyunca, medial-lateral orta hatta göre, anterior-posterior ön-arka, superfisyal-derin yüzeye göre konumu anlatır. Radius lateralde (başparmak tarafı), ulna medialdedir; dirsek el bileğine göre proksimaldir."
+    ],
+    [
+     "İskelet: üst ve alt ekstremite",
+     "Elde 8 karpal, 5 metakarpal ve 14 falanks (27 kemik), ayakta 7 tarsal, 5 metatarsal ve 14 falanks (26 kemik) bulunur. Skafoid en sık kırılan karpal kemiktir. Aşil tendonu kalkaneusa yapışır. Medial longitudinal ark ayağın en yüksek arkıdır ve düz tabanlıkta basıklaşır."
+    ],
+    [
+     "Eklemler, artrokinematik ve stabilite",
+     "Sinovyal eklemlerde hareket kemiklerin dönmesi (osteokinematik) ve eklem yüzlerinin yuvarlanma-kayma-dönmesiyle (artrokinematik) gerçekleşir. Konveks yüzey konkav üzerinde hareket ederse kayma yuvarlanmanın tersine, konkav yüzey hareket ederse aynı yönde olur. Kapalı-paket pozisyonda eklem en stabildir; dizde tam ekstansiyon, açık-pakette ise yaklaşık 25° fleksiyon."
+    ],
+    [
+     "Omuz kompleksi",
+     "Omuz; glenohumeral, akromioklavikular, sternoklavikular ve işlevsel skapulotorasik eklemden oluşur. Kol kaldırılırken skapulohumeral ritim yaklaşık 2:1'dir: 180°'nin 120°'si glenohumeral, 60°'si skapulotorasiktir. Yukarı rotasyonu üst-alt trapez ve serratus anterior kuvvet çifti sağlar; rotator manşet humerus başını glenoidde tutar."
+    ],
+    [
+     "Kalça, diz ve ayak bileği",
+     "Kalça küresel eklemdir; derin dış rotatorlar (piriformis vb.) ve gluteal kaslar pelvis stabilitesini sağlar. Dizde ön çapraz bağ tibianın öne, arka çapraz bağ geriye kaymasını önler; iç yan bağ valgus, dış yan bağ varus zorlanmasına karşı koyar. Popliteus kilitli dizin kilidini açar; Q açısı kadınlarda daha büyüktür."
+    ],
+    [
+     "Omurga ve gövde",
+     "Servikal rotasyonun yaklaşık yarısı atlantoaksiyel eklemde gerçekleşir. Lomber faset yüzlerinin sagital yönelimi bel rotasyonunu kısıtlar. Disk fıtığında nucleus pulposus en çok posterolaterale taşar. Dış oblik gövdeyi karşı tarafa, iç oblik aynı tarafa döndürür; transversus abdominis karın içi basıncıyla omurgayı stabilize eder."
+    ],
+    [
+     "Kasların görevleri ve kasılma türleri",
+     "Agonist hareketi yapan, antagonist tersini yapan, sinerjist yardım eden, stabilizatör kemiği sabitleyen, nötralizatör ise istenmeyen ikincil hareketi iptal eden kastır. Yer çekimine karşı inişlerde hareketi, eklemdeki hareketin tersini yapan kas eksantrik kasılarak denetler: şınav inişinde triceps, squat inişinde gluteus maximus ve quadriceps."
+    ],
+    [
+     "İki eklemli kaslar ve kas mimarisi",
+     "İki eklemli kas iki eklemde birden kısalırken yeterli gerim üretemez (aktif yetersizlik), iki eklemde birden uzayamaz (pasif yetersizlik). Kuvvet fizyolojik kesit alanıyla, kısalma hızı ve hareket genişliği lif uzunluğuyla ilişkilidir. Pennat kasta tendona iletilen kuvvet F · cos θ'dır."
+    ],
+    [
+     "Sinirler ve yaralanmalar",
+     "Femoral sinir quadricepsi, siyatik sinir hamstringleri, ortak peroneal sinir ön bölme dorsifleksörlerini innerve eder; peroneal sinir hasarı düşük ayağa yol açar. Mutsuz üçlü ön çapraz bağ, iç yan bağ ve iç menisküsü kapsar; atıcılarda takip evresinde dış rotatorların eksantrik yükü arka omuz yaralanmalarına yol açar."
+    ],
+    [
+     "Temel hareketlerin analizi",
+     "Yürüyüşte duruş fazı yaklaşık %60, salınım %40'tır; çift destek evresi yürüyüşte vardır, koşuda yerini uçuş evresine bırakır. Topuk temasından sonra tibialis anterior eksantrik çalışır. Sıçramada kalça, diz ve ayak bileğinde üçlü ekstansiyon; atışta hızlanma evresinde iç rotatorlar, takipte dış rotatorlar çalışır."
+    ]
+   ],
+   "mustKnow": [
+    "Radius lateral (başparmak), ulna medial; dirsek el bileğine göre proksimaldir.",
+    "El 27 kemik (8 karpal), ayak 26 kemik (7 tarsal); skafoid en sık kırılan karpal kemiktir.",
+    "Konveks hareket eden yüzeyde yuvarlanma ve kayma zıt, konkav hareket eden yüzeyde aynı yöndedir.",
+    "Dizin kapalı-paket pozisyonu tam ekstansiyon; popliteus kilitli dizin kilidini açar.",
+    "Skapulohumeral ritim 2:1 (180° = 120° glenohumeral + 60° skapulotorasik).",
+    "Skapula yukarı rotasyonu: üst trapez + alt trapez + serratus anterior kuvvet çifti.",
+    "İnfraspinatus ve teres minor dış, subscapularis iç rotatordur.",
+    "Yer çekimine karşı inişi tersini yapan kas eksantrik kasılarak frenler (şınav inişinde triceps).",
+    "Aktif yetersizlik iki eklemde birden kısalma, pasif yetersizlik iki eklemde birden uzayamama sorunudur.",
+    "Kuvvet fizyolojik kesit alanına, hız lif uzunluğuna bağlıdır; pennat kasta iletilen kuvvet F · cos θ.",
+    "Femoral sinir quadriceps; ortak peroneal sinir hasarı düşük ayak yapar.",
+    "Yürüyüşte duruş %60, salınım %40; koşuda çift destek yok, uçuş evresi var."
+   ],
+   "haps": [
+    {
+     "f": "Konveks-konkav kuralı?",
+     "b": "Hareket eden yüzey konveksse yuvarlanma ile kayma ZIT yönde; konkavsa AYNI yönde. Açık zincir diz ekstansiyonu: tibia (konkav) öne yuvarlanır, öne kayar.",
+     "hot": true
+    },
+    {
+     "f": "Skapulohumeral ritim?",
+     "b": "Yaklaşık 2:1. 180° abdüksiyon = 120° glenohumeral + 60° skapulotorasik. 150° için skapula payı 50°.",
+     "hot": true
+    },
+    {
+     "f": "Aktif ve pasif yetersizlik farkı?",
+     "b": "Aktif: iki eklemli kas iki eklemde birden kısalınca güç üretemez (kalça ekstansiyonda diz fleksiyonu zayıf). Pasif: iki eklemde birden uzayamaz (diz düz öne eğilme)."
+    },
+    {
+     "f": "Kasların görevleri?",
+     "b": "Agonist yapar, antagonist tersini yapar, sinerjist yardım eder, stabilizatör sabitler, nötralizatör istenmeyen ikincil hareketi iptal eder (pronator teres – biceps supinasyonu)."
+    },
+    {
+     "f": "Diz bağları neye karşı koyar?",
+     "b": "ÖÇB: tibianın öne kayması. AÇB: geriye kayma (gösterge paneli). İç yan bağ: valgus. Dış yan bağ: varus. Mutsuz üçlü: ÖÇB + İYB + iç menisküs."
+    },
+    {
+     "f": "Gövde rotasyonu hangi obliklerle?",
+     "b": "Sola dönüş = sağ dış oblik + sol iç oblik. Dış oblik karşı tarafa, iç oblik aynı tarafa döndürür."
+    },
+    {
+     "f": "Düşük ayak nedeni?",
+     "b": "Fibula boynunda ortak peroneal sinir hasarı; tibialis anterior çalışmaz, salınımda parmak takılır, ayak yere 'şap' diye düşer."
+    },
+    {
+     "f": "Yürüyüş ve koşu farkı?",
+     "b": "Yürüyüş: duruş %60 / salınım %40, çift destek var. Koşu: çift destek yok, uçuş evresi var. Topuk temasından sonra tibialis anterior eksantrik çalışır."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Anatomik duruş esas alındığında dirsek eklemi, el bileğine göre nasıl konumlandırılır?",
+     "o": [
+      "Distal",
+      "Lateral",
+      "Superfisyal",
+      "Proksimal",
+      "Palmar"
+     ],
+     "a": 3,
+     "e": "Proksimal terimi gövdeye ya da uzvun başlangıç noktasına daha yakın olanı anlatır; dirsek, el bileğine göre omza daha yakın olduğundan proksimaldir. Distal tam tersidir (el bileği dirseğe göre distaldir). Lateral orta hatta uzaklığı, superfisyal yüzeye yakınlığı, palmar ise avuç içi yüzünü anlatır; hiçbiri uzuv boyunca konum bildirmez.",
+     "l": 1,
+     "k": "Anatomik konum terimleri (proksimal-distal)"
+    },
+    {
+     "q": "Anatomik duruşta ön kolun başparmak tarafında yer alan ve önkol pronasyonunda ulnanın çevresinde dönen kemik hangisidir?",
+     "o": [
+      "Ulna",
+      "Humerus",
+      "Skafoid",
+      "Olekranon",
+      "Radius"
+     ],
+     "a": 4,
+     "e": "Anatomik duruşta avuç içi öne bakar ve başparmak tarafı (lateral) radiustur. Pronasyonda radius, sabit kalan ulnanın çevresinde dönerek onu çaprazlar. Ulna serçe parmak (medial) tarafındadır; humerus kol kemiğidir. Skafoid bir el bileği kemiği, olekranon ise ulnanın dirsek çıkıntısıdır; ikisi ayrı kemik değil ya da önkol uzun kemiği değildir.",
+     "l": 1,
+     "k": "Üst ekstremite kemikleri; radioulnar eklemler"
+    },
+    {
+     "q": "Hentbol antrenmanında açık eli üzerine düşen öğrencinin el bileğinin başparmak tarafında, anatomik enfiye çukurunda hassasiyet var. Bu bulgu en çok hangi kemiğin kırığını düşündürür?",
+     "o": [
+      "Pisiform",
+      "Hamatum",
+      "Skafoid (navikular)",
+      "Beşinci metakarp",
+      "Olekranon"
+     ],
+     "a": 2,
+     "e": "Skafoid, el bileği kemikleri içinde en sık kırılandır ve açık el üzerine düşmeyle (FOOSH) zedelenir; anatomik enfiye çukuru tam bu kemiğin üzerindedir. Pisiform ve hamatum serçe parmak tarafındadır. Beşinci metakarp kırığı genellikle yumruk atarken olur (boksör kırığı). Olekranon dirsektedir; bulgunun yeri bunlarla uyuşmaz.",
+     "l": 2,
+     "k": "El bileği kemikleri; skafoid kırığı (spor yaralanmaları)"
+    },
+    {
+     "q": "Aşil tendonunun (tendo calcaneus) yapıştığı tarsal kemik aşağıdakilerden hangisidir?",
+     "o": [
+      "Kalkaneus",
+      "Talus",
+      "Küboid",
+      "Naviküler",
+      "Birinci kuneiform"
+     ],
+     "a": 0,
+     "e": "Gastroknemius ve soleusun ortak tendonu olan Aşil tendonu topuk kemiğine, yani kalkaneusa yapışır ve plantar fleksiyonun kuvvet kolunu oluşturur. Talus ayak bileği ekleminde tibia ile eklem yapar ama kas yapışma yeri değildir. Küboid, naviküler ve kuneiformlar orta ayak kemikleridir; tibialis posterior gibi kaslar naviküler çıkıntıya yapışır, Aşil tendonu değil.",
+     "l": 1,
+     "k": "Alt ekstremite kemikleri; triceps surae"
+    },
+    {
+     "q": "Bir yetişkinin tek ayağında bulunan tarsal, metatarsal ve falanks kemiklerinin toplam sayısı kaçtır?",
+     "o": [
+      "27",
+      "28",
+      "24",
+      "26",
+      "30"
+     ],
+     "a": 3,
+     "e": "Ayakta 7 tarsal (talus, kalkaneus, naviküler, küboid, üç kuneiform), 5 metatarsal ve 14 falanks bulunur; toplam 7 + 5 + 14 = 26 kemik eder (cevap 26). Elde ise 8 karpal kemik olduğundan toplam 27'dir; iki sayıyı karıştırmak en yaygın hatadır. Başparmak ve başparmak dışı parmakların iki ve üç falanksı hesaplanmazsa 24 ya da 28 gibi yanlış sonuçlara varılır.",
+     "l": 1,
+     "k": "Ayak iskeleti (7 tarsal + 5 metatarsal + 14 falanks)"
+    },
+    {
+     "q": "I. Akromioklavikular eklem\nII. Sternoklavikular eklem\nIII. Skapulotorasik eklem\nOmuz kompleksini oluşturan yukarıdaki eklemlerden hangileri gerçek (anatomik, sinovyal) eklemdir?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "Akromioklavikular ve sternoklavikular eklemler eklem kapsülü ve sinovyal boşluğu olan gerçek eklemlerdir; sternoklavikular eklem üst ekstremiteyi aksiyal iskelete bağlayan tek eklemdir. Skapulotorasik eklemde ise kürek kemiği kaslar arasında göğüs kafesi üzerinde kayar; kapsül ve kıkırdak yoktur, bu yüzden fizyolojik (işlevsel) eklem sayılır. Bu nedenle üç öncülü birlikte seçen yanıt yanlıştır.",
+     "l": 2,
+     "k": "Omuz kompleksi eklemleri (Hall; Neumann)"
+    },
+    {
+     "q": "Skapulohumeral ritim kabaca 2:1 oranında (glenohumeral : skapulotorasik) kabul edilirse kolunu yana 150° kaldıran bir yüzücüde skapulanın yukarı rotasyonu yaklaşık kaç derecedir?",
+     "o": [
+      "75",
+      "50",
+      "100",
+      "30",
+      "60"
+     ],
+     "a": 1,
+     "e": "2:1 ritimde toplam hareketin üçte ikisi glenohumeral eklemde, üçte biri skapulotorasik eklemde gerçekleşir. 150° toplam abdüksiyonun 150 / 3 = 50° kadarı skapulanın yukarı rotasyonundan gelir (cevap 50); 100° ise glenohumeral paydır. 75° oranı 1:1 sanmaktan, 60° ise tam 180° abdüksiyondaki skapula payını ezberden yazmaktan doğan çeldiricidir.",
+     "l": 3,
+     "k": "Skapulohumeral ritim (Inman, 1944; Hall, Basic Biomechanics)"
+    },
+    {
+     "q": "Açık kinetik zincirde (oturarak bacak uzatma) diz ekstansiyonu sırasında konkav tibia yüzeyi konveks femur kondilleri üzerinde hareket eder. Artrokinematik kurala göre bu harekette aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Tibia öne yuvarlanır ve öne kayar.",
+      "Tibia öne yuvarlanır, geriye kayar.",
+      "Tibia yalnızca kayar, yuvarlanmaz.",
+      "Femur öne yuvarlanır, geriye kayar.",
+      "Tibia geriye yuvarlanır ve geriye kayar."
+     ],
+     "a": 0,
+     "e": "Konveks-konkav kuralına göre hareket eden yüzey konkav ise yuvarlanma ve kayma aynı yönde olur. Açık zincirde hareketli kemik tibiadır ve konkavdır; ekstansiyonda öne yuvarlanıp öne kayar. Zıt yönlü kayma, konveks yüzeyin sabit konkav yüzeyde hareket ettiği durumlar içindir; femurun hareket ettiği kapalı zincir (squattan kalkış) bu duruma örnektir.",
+     "l": 3,
+     "k": "Artrokinematik: konveks-konkav kuralı (Kaltenborn; Neumann)"
+    },
+    {
+     "q": "Diz ekleminin bağların en gergin, eklem yüzlerinin en uyumlu olduğu ve en stabil hâle geldiği kapalı-paket (close-packed) pozisyonu hangisidir?",
+     "o": [
+      "Yaklaşık 25° fleksiyon",
+      "90° fleksiyon",
+      "Tam fleksiyon",
+      "Tam ekstansiyon",
+      "Dış rotasyonla birlikte 45° fleksiyon"
+     ],
+     "a": 3,
+     "e": "Dizin kapalı-paket pozisyonu tam ekstansiyondur: kollateral ve çapraz bağlar gerilir, tibia dış rotasyonla kilitlenir ve eklem en stabil hâle gelir. Yaklaşık 25° fleksiyon ise bağların en gevşek olduğu açık-paket (dinlenme) pozisyonudur; bu yüzden ayakta dururken dizin hafif büküklüğü stabiliteyi azaltır. Diğer açılar ne en gergin ne en uyumlu konumu verir.",
+     "l": 2,
+     "k": "Eklem pozisyonları: kapalı-paket ve açık-paket (Neumann)"
+    },
+    {
+     "q": "Tam ekstansiyonda kilitlenmiş dizin fleksiyona başlayabilmesi için tibiayı femur üzerinde içe döndürerek kilidi açan kas aşağıdakilerden hangisidir?",
+     "o": [
+      "Vastus medialis",
+      "Tensor fasciae latae",
+      "Gastroknemius",
+      "Popliteus",
+      "Biceps femoris"
+     ],
+     "a": 3,
+     "e": "Vida-kilit (screw-home) mekanizmasında ekstansiyonun son derecelerinde tibia dışa dönerek dizi kilitler. Fleksiyona geçerken popliteus açık zincirde tibiayı içe, kapalı zincirde femuru dışa döndürerek kilidi açar. Vastus medialis bir ekstansördür. Biceps femoris tibiayı dışa döndürür, yani kilidi açmaz. Gastroknemius dize fleksiyonda yardım etse de rotasyonla kilit açma görevi yoktur.",
+     "l": 2,
+     "k": "Diz: screw-home mekanizması, popliteus"
+    },
+    {
+     "q": "Hamstring kaslarını kuvvetlendiren öğrenci Efe, yüzüstü yatarken kalçası tam ekstansiyondayken dizini bükmekte zorlanıyor; kasında kramp hissi oluşuyor. Bu durum en iyi hangi kavramla açıklanır?",
+     "o": [
+      "Pasif yetersizlik",
+      "Resiprokal inhibisyon",
+      "Otojenik inhibisyon",
+      "Gerilme refleksi",
+      "Aktif yetersizlik"
+     ],
+     "a": 4,
+     "e": "İki eklemli bir kas, geçtiği iki eklemde aynı anda kısalmak zorunda kaldığında sarkomerleri aşırı kısalır ve yeterli gerim üretemez; buna aktif yetersizlik denir. Hamstringler hem kalça ekstansiyonu hem diz fleksiyonu yaptığından kalça ekstansiyondayken diz fleksiyonu zayıflar. Pasif yetersizlik ise kasın iki eklemde aynı anda yeterince uzayamamasıdır; inhibisyon ve refleks seçenekleri bu tabloyu açıklamaz.",
+     "l": 3,
+     "k": "İki eklemli kaslar: aktif yetersizlik (Hall; Hamilton-Luttgens)"
+    },
+    {
+     "q": "Dizleri düz tutarak öne eğilen ve parmak uçları ayaklarına ulaşamayan bir öğrencide hareketi sınırlayan temel etken, dizler bükülünce ortadan kalkmaktadır. Bu durum aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Quadricepsin aktif yetersizliği",
+      "Iliopsoasın pasif yetersizliği",
+      "Gluteus maximusun aktif yetersizliği",
+      "Hamstringlerin pasif yetersizliği",
+      "Hamstringlerin resiprokal inhibisyonu"
+     ],
+     "a": 3,
+     "e": "Hamstringler kalça ve dizin arkasından geçer; kalça fleksiyonu ve diz ekstansiyonu aynı anda istendiğinde iki eklemde birden yeterince uzayamaz ve hareketi pasif olarak sınırlar. Diz bükülünce kas bir eklemde gevşediği için kısıtlılık kalkar; bu pasif yetersizliğin tipik kanıtıdır. Aktif yetersizlik kasılan kasın gerim kaybıdır; iliopsoas ve gluteus maximus bu pozisyonda germe altında değildir.",
+     "l": 2,
+     "k": "İki eklemli kaslar: pasif yetersizlik"
+    },
+    {
+     "q": "Elinde dambılla önkolu nötral tutarak dirseğini büken öğrencide pronator teres, biceps brachiinin istenmeyen supinasyon etkisini dengeliyor. Pronator teresin bu harekette üstlendiği rol aşağıdakilerden hangisidir?",
+     "o": [
+      "Agonist",
+      "Antagonist",
+      "Stabilizatör",
+      "Asıl hareket ettirici (prime mover)",
+      "Nötralizatör"
+     ],
+     "a": 4,
+     "e": "Nötralizatör kas, agonistin istenmeyen ikincil hareketini karşılayan kastır. Biceps dirseği bükerken önkolu supinasyona da götürmek ister; pronator teres bu etkiyi iptal eder ve saf fleksiyon sağlanır. Stabilizatör bir kemiği sabitler, antagonist ana hareketin tersini yapar. Asıl hareket ettirici ve agonist burada dirsek fleksörleridir; pronator teres yalnız yardımcı bir rol oynar.",
+     "l": 3,
+     "k": "Kasların görevleri: agonist, antagonist, sinerjist, nötralizatör, stabilizatör"
+    },
+    {
+     "q": "Aşağıdaki egzersizlerden hangisi kapalı kinetik zincir egzersizidir?",
+     "o": [
+      "Oturarak bacak uzatma (leg extension)",
+      "Barfiks (pull-up)",
+      "Dambıl ile biceps curl",
+      "Yatarak bacak bükme (leg curl)",
+      "Ayakta yana dambıl kaldırma"
+     ],
+     "a": 1,
+     "e": "Kapalı kinetik zincirde distal segment (el ya da ayak) sabit bir yüzeye dayanır ve proksimal segmentler onun üzerinde hareket eder. Barfikste eller bara sabittir, gövde kollara doğru çekilir. Diğer seçeneklerde el ya da ayak boşlukta serbestçe hareket eder; bu yüzden açık zincir egzersizleridir. Squat, şınav ve barfiks kapalı zincire tipik örneklerdir.",
+     "l": 1,
+     "k": "Açık-kapalı kinetik zincir (Steindler)"
+    },
+    {
+     "q": "Ağırlıkla squat yapan sporcunun aşağı iniş evresinde kalça fleksiyona gelirken gluteus maximus kasının yaptığı iş ve kasılma tipi hangisidir?",
+     "o": [
+      "Kalça fleksiyonunu yapar; konsantrik kasılır.",
+      "Kalçayı sabitler; yalnızca izometrik kasılır.",
+      "Kalça fleksiyonunu frenler; eksantrik kasılır.",
+      "Hareketin dışında kalır; gevşek durur.",
+      "Kalça abdüksiyonu yapar; konsantrik kasılır."
+     ],
+     "a": 2,
+     "e": "İnişte yer çekimi kalçayı fleksiyona götürür; hareketi kontrol eden, fleksiyonun tersini yapan kalça ekstansörleridir. Gluteus maximus uzayarak gerim üretir, yani eksantrik kasılır. Fleksiyonu yapan bir konsantrik kas (iliopsoas) bu evrede aktif değildir; çünkü yük, hareketi zaten aşağı yönde sağlar. Kalça bu sırada sabit durmadığı için izometrik seçenek de yanlıştır.",
+     "l": 2,
+     "k": "Hareket analizi: yer çekimine karşı kontrol ve eksantrik kasılma"
+    },
+    {
+     "q": "Şınavın aşağı iniş evresinde dirsek eklemi fleksiyona gelirken bu hareketi denetleyen kas ve kasılma tipi aşağıdakilerden hangisidir?",
+     "o": [
+      "Biceps brachii – konsantrik",
+      "Brachialis – konsantrik",
+      "Triceps brachii – eksantrik",
+      "Triceps brachii – konsantrik",
+      "Biceps brachii – izometrik"
+     ],
+     "a": 2,
+     "e": "Şınavda dirsek fleksiyonu yer çekiminin etkisiyle olur; inişi frenleyen dirsek ekstansörüdür. Triceps brachii uzayarak gerim üretir (eksantrik); kalkışta ise aynı kas konsantrik kasılarak dirseği açar. Biceps ve brachialis fleksördür ama bu harekette yük onların yerine işi yapar. 'Dirsek bükülüyorsa fleksör çalışır' çıkarımı tipik kavram yanılgısıdır.",
+     "l": 2,
+     "k": "Hareket analizi: şınavda dirsek kasları"
+    },
+    {
+     "q": "Geniş tutuşla öne çekiş (lat pulldown) yapan sporcuda bar göğse indirilirken omuz ekleminde frontal düzlemde gerçekleşen ana hareket ve bu hareketin temel agonisti hangisidir?",
+     "o": [
+      "Abdüksiyon – deltoid orta lifler",
+      "Fleksiyon – pectoralis major klaviküler baş",
+      "Addüksiyon – latissimus dorsi",
+      "Dış rotasyon – infraspinatus",
+      "Elevasyon – üst trapez"
+     ],
+     "a": 2,
+     "e": "Geniş tutuşta kollar yandan yukarıda başlar ve bar indirilirken humerus frontal düzlemde gövdeye yaklaşır; bu addüksiyondur ve temel agonisti latissimus dorsidir (teres major ve pectoralis major sternal baş yardımcıdır). Orta deltoid abdüksiyon yapar, yani hareketin tersidir. Fleksiyon sagital düzlemde, dış rotasyon transvers düzlemdedir. Elevasyon ise skapulanın hareketidir.",
+     "l": 2,
+     "k": "Omuz kasları ve hareket analizi"
+    },
+    {
+     "q": "Rotator manşet kaslarından hangi ikisi omuz eklemine birlikte dış rotasyon yaptırır?",
+     "o": [
+      "Subscapularis ve teres major",
+      "Supraspinatus ve subscapularis",
+      "Teres major ve latissimus dorsi",
+      "İnfraspinatus ve teres minor",
+      "İnfraspinatus ve subscapularis"
+     ],
+     "a": 3,
+     "e": "Rotator manşet dört kastan oluşur: supraspinatus, infraspinatus, teres minor ve subscapularis. Arkada yer alan infraspinatus ve teres minor humerusu dışa döndürür. Subscapularis öndedir ve iç rotasyon yapar; teres major ve latissimus dorsi rotator manşete dahil değildir ve ikisi de iç rotatördür. Subscapularis ile infraspinatus eşleşmesi zıt yönde çalışan iki kası bir araya getirir.",
+     "l": 1,
+     "k": "Rotator manşet işlevleri"
+    },
+    {
+     "q": "I. Biceps brachii dirsek fleksiyonunun yanında önkolu supinasyona götürür.\nII. Brachialis önkolun pronasyon ya da supinasyon konumundan bağımsız olarak dirseği büker.\nIII. Brachioradialis en etkili fleksiyonu önkol tam supinasyondayken yapar.\nYukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Biceps hem dirsek fleksörü hem güçlü bir supinatördür; bu yüzden avuç yukarı bakarken daha etkilidir. Brachialis ulnaya yapıştığından önkol rotasyonundan etkilenmez ve saf dirsek fleksörüdür. Brachioradialis ise önkol nötral (başparmak yukarı, çekiç tutuş) konumdayken en etkilidir; tam supinasyonda etkili olduğunu söyleyen üçüncü ifade yanlıştır.",
+     "l": 3,
+     "k": "Dirsek fleksörleri (Hamilton-Luttgens, Kinesiology)"
+    },
+    {
+     "q": "Bağdaş kurarken kalçanın fleksiyon, abdüksiyon ve dış rotasyonuna, dizin ise fleksiyonuna katkı veren, vücudun en uzun kası aşağıdakilerden hangisidir?",
+     "o": [
+      "Gracilis",
+      "Sartorius",
+      "Rectus femoris",
+      "Adduktor longus",
+      "Semitendinosus"
+     ],
+     "a": 1,
+     "e": "Sartorius (terzi kası) spina iliaka anterior superiordan tibianın iç yüzüne uzanan, iki eklemi geçen en uzun kastır; bağdaş pozisyonundaki kalça fleksiyon-abdüksiyon-dış rotasyon ve diz fleksiyonunu birlikte yapar. Gracilis ve adduktor longus addüktördür, yani abdüksiyonun tersini yapar. Rectus femoris dizi büker değil açar; semitendinosus ise kalça ekstansörüdür.",
+     "l": 1,
+     "k": "Kalça ve diz kasları: sartorius"
+    },
+    {
+     "q": "Kalçanın derin dış rotatorlarından olan ve siyatik sinirle yakın komşuluğu nedeniyle gerginliğinde kalçadan bacağa yayılan ağrıya yol açabilen kas hangisidir?",
+     "o": [
+      "Piriformis",
+      "Iliopsoas",
+      "Tensor fasciae latae",
+      "Gluteus minimus",
+      "Pectineus"
+     ],
+     "a": 0,
+     "e": "Piriformis sakrumdan büyük trokantere uzanan derin bir dış rotatordur; siyatik sinir çoğu kişide kasın hemen altından, bazılarında içinden geçer. Kasın gerginliği siniri sıkıştırarak 'piriformis sendromu' denen yayılan ağrıya yol açabilir. Iliopsoas ve pectineus kalça fleksörüdür; tensor fasciae latae ve gluteus minimus ise abdüksiyon ve iç rotasyona katkı verir, derin dış rotatör değildir.",
+     "l": 2,
+     "k": "Kalça derin dış rotatorları; siyatik sinir"
+    },
+    {
+     "q": "Quadriceps femoris kas grubunu innerve eden sinir aşağıdakilerden hangisidir?",
+     "o": [
+      "Siyatik sinir",
+      "Femoral sinir",
+      "Obturator sinir",
+      "Derin peroneal sinir",
+      "Tibial sinir"
+     ],
+     "a": 1,
+     "e": "Quadricepsin dört başı da lomber pleksustan gelen femoral sinirle innerve edilir; bu sinirin hasarında diz ekstansiyonu zayıflar. Siyatik sinir ve onun tibial dalı hamstringleri ve baldır kaslarını, obturator sinir uyluğun iç yüzündeki addüktörleri, derin peroneal sinir ise bacağın ön bölmesindeki dorsifleksörleri innerve eder.",
+     "l": 1,
+     "k": "Alt ekstremite innervasyonu (lomber-sakral pleksus)"
+    },
+    {
+     "q": "Fibula başı hizasında darbe alan futbolcu Kaan'ın yürürken ayak ucunu kaldıramadığı ve ayağını yere 'tokat atar gibi' bastığı görülüyor. En olası sinir hasarı ve işlevi bozulan kas hangisidir?",
+     "o": [
+      "Ortak peroneal sinir – tibialis anterior",
+      "Femoral sinir – quadriceps",
+      "Tibial sinir – gastroknemius",
+      "Obturator sinir – adduktor magnus",
+      "Superior gluteal sinir – gluteus medius"
+     ],
+     "a": 0,
+     "e": "Ortak peroneal (fibular) sinir fibula boynunu sararak yüzeyden geçer ve darbeye açıktır. Derin dalı tibialis anterior ve diğer dorsifleksörleri innerve ettiğinden hasarında 'düşük ayak' gelişir: ayak ucu kalkmaz, salınımda parmak takılır. Tibial sinir hasarı plantar fleksiyonu, femoral sinir hasarı diz ekstansiyonunu bozar. Superior gluteal sinir hasarı Trendelenburg yürüyüşü yapar.",
+     "l": 3,
+     "k": "Periferik sinir yaralanmaları: düşük ayak"
+    },
+    {
+     "q": "Ayak tabanındaki arklardan en yüksek olanı ve düz tabanlıkta (pes planus) basıklaşan ark hangisidir?",
+     "o": [
+      "Lateral longitudinal ark",
+      "Medial longitudinal ark",
+      "Transvers (enine) ark",
+      "Plantar fasya arkı",
+      "Kalkaneal ark"
+     ],
+     "a": 1,
+     "e": "Ayakta medial ve lateral longitudinal arklar ile transvers ark bulunur. Kalkaneus, talus, naviküler, kuneiformlar ve ilk üç metatarstan oluşan medial longitudinal ark en yüksek ve en esnek olanıdır; düz tabanlıkta asıl basıklaşan bu arktır. Lateral ark alçak olup yere yakındır. Plantar fasya arkı destekleyen bir yapıdır, ayrı bir ark değildir; kalkaneal ark diye bir anatomik ark yoktur.",
+     "l": 1,
+     "k": "Ayak arkları; pes planus"
+    },
+    {
+     "q": "Kas mimarisiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Lif uzunluğu arttıkça kasın en yüksek kuvveti doğrudan artar.",
+      "Fuziform kaslar aynı hacimde pennat kaslardan daha fazla kuvvet üretir.",
+      "Pennasyon açısı arttıkça kasın kısalma hızı artar.",
+      "Bir kasın üretebileceği en büyük kuvvet, fizyolojik kesit alanıyla doğru orantılıdır.",
+      "Kesit alanı yalnız kasın kısalma hızını belirler."
+     ],
+     "a": 3,
+     "e": "Fizyolojik kesit alanı, liflerin dik kesitlerinin toplamıdır ve paralel çalışan sarkomer sayısını, dolayısıyla en yüksek kuvveti belirler. Lif uzunluğu ise seri sarkomer sayısıyla ilgilidir ve daha çok kısalma hızı ile hareket genişliğini belirler. Pennat kaslar aynı hacme daha fazla lif sığdırdığından daha kuvvetlidir. Pennasyon açısının artması hızı değil, kuvveti destekler.",
+     "l": 3,
+     "k": "Kas mimarisi: fizyolojik kesit alanı, lif uzunluğu (Lieber)"
+    },
+    {
+     "q": "Pennasyon açısı 30° olan bir kasta liflerin ürettiği toplam kuvvet 1000 N'dir. Tendon doğrultusunda iletilen kuvvet yaklaşık kaç N'dir? (cos 30° ≈ 0,866)",
+     "o": [
+      "500",
+      "866",
+      "1000",
+      "1155",
+      "577"
+     ],
+     "a": 1,
+     "e": "Pennat kasta lif kuvvetinin yalnızca tendon doğrultusundaki bileşeni iletilir: F_tendon = F_lif · cos θ = 1000 · 0,866 ≈ 866 N (cevap 866). 500 N sinüs bileşenidir ve tendon doğrultusuna dik olan, iletilmeyen kısımdır. 1000 N açının etkisini yok saymaktır. 1155 N ve 577 N ise kosinüsle çarpmak yerine bölme ya da tanjant kullanma hatalarından doğar.",
+     "l": 3,
+     "k": "Pennasyon açısı ve kuvvet iletimi (Hall, Basic Biomechanics)"
+    },
+    {
+     "q": "Aşağıdaki yapı-tanım eşleştirmelerinden hangisi doğrudur?",
+     "o": [
+      "Tendon – kemiği kemiğe bağlar.",
+      "Fasya – kası kemiğe bağlayan kordon biçimli yapıdır.",
+      "Ligament – kemiği kemiğe bağlar.",
+      "Aponevroz – eklem içini dolduran sıvıdır.",
+      "Bursa – kemiği kemiğe bağlar."
+     ],
+     "a": 2,
+     "e": "Ligamentler (bağlar) eklemde kemikleri birbirine bağlayarak pasif stabilite sağlar. Tendon kası kemiğe bağlar; aponevroz ise kası kemiğe ya da başka bir kasa bağlayan yassı, geniş tendon yapısıdır. Fasya kasları saran bağ dokusu kılıfıdır. Bursa sürtünmeyi azaltan sıvı dolu bir kesedir; bağlama işlevi yoktur.",
+     "l": 1,
+     "k": "Bağ dokusu yapıları: tendon, ligament, aponevroz, fasya"
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde fibröz kıkırdak (fibrokartilaj) bulunur?",
+     "o": [
+      "Kulak kepçesi",
+      "Burun kıkırdağı",
+      "Gırtlak epiglotu",
+      "İntervertebral disk",
+      "Büyüme plağının proliferatif zonu"
+     ],
+     "a": 3,
+     "e": "Fibröz kıkırdak yoğun kolajen lifleri içerir ve basıya-çekmeye dirençlidir; intervertebral disklerin annulus fibrosusu, diz menisküsleri ve simfizis pubis tipik örneklerdir. Kulak kepçesi ve epiglot elastik kıkırdaktır. Burun kıkırdağı ve büyüme plağı ise hiyalin kıkırdaktan yapılmıştır. Üç kıkırdak türünü yerleriyle eşleştirmek bu tip soruların anahtarıdır.",
+     "l": 2,
+     "k": "Kıkırdak türleri: hiyalin, elastik, fibröz"
+    },
+    {
+     "q": "Bel fıtığında intervertebral diskin hangi bölümü, en sık hangi yöne doğru taşar?",
+     "o": [
+      "Nucleus pulposus – posterolateral",
+      "Annulus fibrosus – anterior",
+      "Nucleus pulposus – anterior",
+      "Annulus fibrosus – lateral",
+      "Spinöz çıkıntı – posterior"
+     ],
+     "a": 0,
+     "e": "Disk, ortadaki jel kıvamlı nucleus pulposus ile onu saran halka şeklindeki annulus fibrosustan oluşur. Fıtıkta annulus yırtılır ve nucleus, arka uzunlamasına bağın zayıf kaldığı posterolateral yöne taşarak sinir kökünü sıkıştırır. Annulus taşan değil yırtılan yapıdır. Öne taşma nadirdir ve ön uzunlamasına bağ güçlüdür. Spinöz çıkıntı diskin parçası değildir.",
+     "l": 2,
+     "k": "Omurga: intervertebral disk yapısı"
+    },
+    {
+     "q": "Boyun bölgesinde başın sağa-sola döndürülmesinin (rotasyon) yaklaşık yarısı hangi eklemde gerçekleşir?",
+     "o": [
+      "Atlantooksipital eklem",
+      "C7-T1 eklemi",
+      "Kostovertebral eklem",
+      "Sakroiliak eklem",
+      "Atlantoaksiyel eklem"
+     ],
+     "a": 4,
+     "e": "Atlas (C1) ile aksis (C2) arasındaki atlantoaksiyel eklem, aksisin dens çıkıntısı çevresinde dönen pivot tipinde bir eklemdir ve servikal rotasyonun yaklaşık yarısını sağlar. Atlantooksipital eklem daha çok baş sallamayla 'evet' hareketini (fleksiyon-ekstansiyon) yapar. C7-T1 geçiş bölgesidir; kostovertebral ve sakroiliak eklemler baş rotasyonuyla ilgili değildir.",
+     "l": 2,
+     "k": "Servikal omurga kinesiyolojisi"
+    },
+    {
+     "q": "Lomber omurgada gövde fleksiyonu-ekstansiyonu geniş olduğu hâlde rotasyonun çok kısıtlı olmasının temel anatomik nedeni nedir?",
+     "o": [
+      "Bel omurlarına kaburgaların eklem yapması",
+      "Omur gövdelerinin küçük olması",
+      "Disklerin bu bölgede bulunmaması",
+      "Spinöz çıkıntıların yukarı yönelimi",
+      "Faset eklem yüzlerinin sagital düzleme yakın yönelimi"
+     ],
+     "a": 4,
+     "e": "Bel omurlarının faset (zigapofizyal) eklem yüzleri sagital düzleme yakın konumlanmıştır; bu yönelim öne-arkaya bükülmeye izin verirken dönme hareketini kilitler. Torakal bölgede rotasyonu sınırlayan kaburgalardır, ama kaburgalar bel omurlarına eklem yapmaz. Bel omurlarının gövdeleri en büyüktür ve diskleri kalındır. Spinöz çıkıntılar bu bölgede yatay (arkaya) yönelir.",
+     "l": 3,
+     "k": "Lomber omurga: faset yönelimi ve hareket"
+    },
+    {
+     "q": "I. Normal yürüyüşte duruş fazı, döngünün yaklaşık %60'ını oluşturur.\nII. Yürüyüşte iki ayağın da yerde olduğu çift destek evresi bulunur.\nIII. Koşuda çift destek evresi yerine iki ayağın da yerden kesildiği uçuş evresi vardır.\nYukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "I, II ve III",
+      "Yalnız I",
+      "I ve II",
+      "II ve III",
+      "Yalnız III"
+     ],
+     "a": 0,
+     "e": "Yürüme döngüsü bir topuk temasından aynı ayağın bir sonraki topuk temasına kadar sürer; normal hızda duruş fazı yaklaşık %60, salınım fazı %40'tır. Yürüyüşte bir ayak yerden kalkmadan diğeri temas ettiği için çift destek evresi vardır. Koşuda ise çift destek kaybolur ve yerine iki ayağın da havada olduğu uçuş evresi gelir. Üç ifade de doğrudur; yürüyüşü koşudan ayıran ölçüt budur.",
+     "l": 3,
+     "k": "Yürüme ve koşu döngüsü (Perry; Hall)"
+    },
+    {
+     "q": "Yürüyüşte topuk yere değdikten hemen sonra ayağın yere 'şap' diye çarpmasını önleyerek kontrollü plantar fleksiyonu sağlayan kas ve kasılma tipi hangisidir?",
+     "o": [
+      "Gastroknemius – konsantrik",
+      "Soleus – eksantrik",
+      "Tibialis anterior – eksantrik",
+      "Tibialis anterior – konsantrik",
+      "Peroneus longus – izometrik"
+     ],
+     "a": 2,
+     "e": "Topuk temasından sonra yer tepki kuvveti ayağı plantar fleksiyona çevirir; bu hareketi frenleyen dorsifleksör tibialis anteriordur ve uzayarak, yani eksantrik çalışır. Konsantrik tibialis anterior, salınım fazında ayak ucunu kaldırırken görülür. Gastroknemius ve soleus plantar fleksördür; bu evrede hareketi yapan değil, daha sonra itişte devreye giren kaslardır.",
+     "l": 3,
+     "k": "Yürüme analizi: yükleme yanıtı (Perry, Gait Analysis)"
+    },
+    {
+     "q": "Dikey sıçramanın itiş evresinde görülen eklem hareketi ile o hareketin temel agonisti arasındaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Diz ekstansiyonu – hamstringler",
+      "Kalça ekstansiyonu – gluteus maximus",
+      "Ayak bileği plantar fleksiyonu – gastroknemius",
+      "Ayak bileği plantar fleksiyonu – soleus",
+      "Diz ekstansiyonu – vastus lateralis"
+     ],
+     "a": 0,
+     "e": "Sıçramanın itişinde kalça, diz ve ayak bileği birlikte açılır (üçlü ekstansiyon). Diz ekstansiyonunu quadriceps yapar; vastus lateralis bu grubun en büyük başıdır. Hamstringler ise diz fleksörü ve kalça ekstansörüdür; dizi açan kas olarak gösterilmeleri yanlıştır. Gluteus maximus kalçayı, gastroknemius ile soleus ayak bileğini güçlü biçimde plantar fleksiyona götürür.",
+     "l": 2,
+     "k": "Hareket analizi: dikey sıçrama, üçlü ekstansiyon"
+    },
+    {
+     "q": "Beyzbol ya da cirit atışında kolun öne savrulduğu hızlanma evresinde omuz iç rotasyonunu üreten, takip (follow-through) evresinde ise hareketi frenleyen kas grupları sırasıyla hangisinde doğru verilmiştir?",
+     "o": [
+      "İnfraspinatus ve teres minor – subscapularis ve pectoralis major",
+      "Supraspinatus ve deltoid orta lifler – serratus anterior",
+      "Biceps brachii – triceps brachii",
+      "Trapezius – rhomboidler",
+      "Subscapularis, pectoralis major, latissimus dorsi – infraspinatus ve teres minor"
+     ],
+     "a": 4,
+     "e": "Hızlanma evresinde humerus güçlü biçimde içe döner; bunu subscapularis, pectoralis major, latissimus dorsi ve teres major yapar. Takip evresinde kolun hızını kesmek için dış rotatorlar (infraspinatus, teres minor) ve arka deltoid eksantrik çalışır; atıcılarda arka omuz yaralanmalarının nedeni budur. Zıt eşleşme ve rotasyonla doğrudan ilgisi olmayan kasları içeren seçenekler yanlıştır.",
+     "l": 3,
+     "k": "Atış hareketinin kinesiyolojisi (Hall; Neumann)"
+    },
+    {
+     "q": "Gövdesini ayakta sola doğru döndüren (transvers düzlemde sola rotasyon) bir öğrencide hangi karın kasları birlikte çalışır?",
+     "o": [
+      "Sol dış oblik ve sol iç oblik",
+      "Sağ iç oblik ve sağ dış oblik",
+      "Sol dış oblik ve sağ iç oblik",
+      "Sağ ve sol rectus abdominis",
+      "Sağ dış oblik ve sol iç oblik"
+     ],
+     "a": 4,
+     "e": "Dış oblik tek taraflı kasıldığında gövdeyi karşı tarafa, iç oblik ise aynı tarafa döndürür. Sola dönüşte sağ dış oblik ve sol iç oblik birlikte çalışır; liflerinin yönleri bu iki kasta bir çizgi oluşturur. Aynı taraftaki iki obliğin birlikte kasılması rotasyon yerine yana eğilme yapar. Rectus abdominis ise sagital düzlemde gövde fleksiyonu yapar, rotasyona katkısı yoktur.",
+     "l": 3,
+     "k": "Gövde kasları: oblikler ve rotasyon"
+    },
+    {
+     "q": "Omuz silkme (shrug) hareketinde kürek kemiklerini yukarı kaldıran (elevasyon) temel kas hangisidir?",
+     "o": [
+      "Trapezius üst lifleri",
+      "Trapezius alt lifleri",
+      "Serratus anterior",
+      "Pectoralis minor",
+      "Latissimus dorsi"
+     ],
+     "a": 0,
+     "e": "Trapeziusun üst lifleri, levator scapula ile birlikte skapulayı yukarı kaldırır; omuz silkme bu hareketin tipik egzersizidir. Alt trapez lifleri skapulayı aşağı çeker (depresyon). Serratus anterior protraksiyon ve yukarı rotasyon, pectoralis minor depresyon ve öne eğme, latissimus dorsi ise humerusa ekstansiyon-addüksiyon yaptırır ve dolaylı olarak omuzu aşağı çeker.",
+     "l": 1,
+     "k": "Skapula kasları: trapezius"
+    },
+    {
+     "q": "Kürek çekme (rowing) hareketinin sonunda kürek kemiklerini omurgaya doğru yaklaştıran (retraksiyon) kaslar hangileridir?",
+     "o": [
+      "Serratus anterior ve pectoralis minor",
+      "Rhomboidler ve trapezius orta lifleri",
+      "Deltoid ön lifleri ve pectoralis major",
+      "Levator scapula ve sternokleidomastoid",
+      "Supraspinatus ve infraspinatus"
+     ],
+     "a": 1,
+     "e": "Skapula retraksiyonunu omurgadan kürek kemiğinin iç kenarına uzanan rhomboidler (major ve minor) ile trapeziusun orta lifleri yapar. Serratus anterior ve pectoralis minor tam tersine, skapulayı göğüs kafesi üzerinde öne kaydırır (protraksiyon). Ön deltoid ve pectoralis major humerusa etki eder. Rotator manşet kasları glenohumeral ekleme etki eder ve skapulayı hareket ettirmez.",
+     "l": 1,
+     "k": "Skapula kasları: retraksiyon"
+    },
+    {
+     "q": "Kolun baş üstüne kaldırılması sırasında skapulanın yukarı rotasyonunu birlikte sağlayan kuvvet çifti hangi kaslardan oluşur?",
+     "o": [
+      "Rhomboidler ve levator scapula",
+      "Üst trapez, alt trapez ve serratus anterior",
+      "Pectoralis minor ve latissimus dorsi",
+      "Biceps ve triceps uzun başları",
+      "Deltoid ve teres major"
+     ],
+     "a": 1,
+     "e": "Kuvvet çifti, aynı noktayı zıt yönlerde çekerek dönme oluşturan kaslardır. Üst trapez skapulanın dış ucunu yukarı-içe, alt trapez iç kenarını aşağı çeker, serratus anterior ise alt açıyı öne-dışa kaydırır; birlikte glenoid yukarı bakar. Rhomboidler, levator scapula ve pectoralis minor aşağı rotasyon yapan kaslardır; serratus zayıflığında kanatlı skapula ve sıkışma görülür.",
+     "l": 3,
+     "k": "Kuvvet çifti: skapula yukarı rotasyonu (Hall; Neumann)"
+    },
+    {
+     "q": "Kadın sporcularda erkeklere göre ön çapraz bağ yaralanması ve patellofemoral ağrının daha sık görülmesinde payı olduğu düşünülen ve ASIS, patella merkezi ile tibial tüberkül arasında ölçülen açı hangisidir?",
+     "o": [
+      "Q açısı",
+      "Pennasyon açısı",
+      "Taşıma açısı",
+      "Boyun-gövde (kollum) açısı",
+      "Tutunma açısı"
+     ],
+     "a": 0,
+     "e": "Q (quadriceps) açısı, ASIS'ten patella merkezine ve patella merkezinden tibial tüberküle çizilen doğrular arasındaki açıdır. Kadınlarda pelvisin genişliği nedeniyle daha büyüktür ve dizin valgusa yatkınlığıyla ilişkilendirilir. Taşıma açısı dirsekte kol-önkol arasında ölçülür. Kollum açısı femur boynuyla gövdesi arasındadır. Pennasyon ve tutunma açısı kas mekaniğine ait kavramlardır.",
+     "l": 1,
+     "k": "Q açısı; cinsiyet farkları ve diz yaralanmaları"
+    },
+    {
+     "q": "Otomobil kazasında ya da dizin üzerine düşerken tibia üst ucuna önden darbe alan bir sporcuda, tibianın femura göre geriye kaymasını önleyen ve bu mekanizmayla en sık zedelenen bağ hangisidir?",
+     "o": [
+      "Ön çapraz bağ",
+      "İç yan bağ",
+      "Dış yan bağ",
+      "Patellar bağ",
+      "Arka çapraz bağ"
+     ],
+     "a": 4,
+     "e": "Arka çapraz bağ, tibianın femura göre geriye kaymasını önleyen temel yapıdır; tibiaya önden gelen darbe (gösterge paneli yaralanması) ya da diz fleksiyondayken öne düşme bu bağı zorlar. Ön çapraz bağ ise tibianın öne kaymasını ve aşırı rotasyonu sınırlar. Yan bağlar valgus-varus kuvvetlerine karşı koyar. Patellar bağ quadriceps kuvvetini tibiaya iletir.",
+     "l": 1,
+     "k": "Diz bağları: arka çapraz bağ"
+    },
+    {
+     "q": "Futbolcu Can'ın ayağı yere sabitken dizine dış yandan çarpılması ve dizin içe doğru açılması (valgus zorlanması) ile en çok gerilen bağ hangisidir?",
+     "o": [
+      "Dış (lateral) yan bağ",
+      "İç (medial) yan bağ",
+      "Arka çapraz bağ",
+      "Patellar bağ",
+      "Plantar fasya"
+     ],
+     "a": 1,
+     "e": "Dize dış yandan gelen kuvvet eklemi iç tarafta açar (valgus); bu sırada iç taraftaki medial kollateral bağ gerilir ve zedelenir. Dış yan bağ, içten gelen kuvvetle oluşan varus zorlanmasında zarar görür. Arka çapraz bağ tibianın geriye kaymasını önler. Patellar bağ ve plantar fasya bu mekanizmada doğrudan gerilen yapılar değildir.",
+     "l": 1,
+     "k": "Diz bağları: valgus-varus zorlanması"
+    },
+    {
+     "q": "Dize dış yandan gelen güçlü darbe ve rotasyonla oluşan, 'mutsuz üçlü' (O'Donoghue üçlüsü) adıyla bilinen yaralanmada klasik olarak zarar gören yapılar hangileridir?",
+     "o": [
+      "Arka çapraz bağ, dış yan bağ, dış menisküs",
+      "Ön çapraz bağ, arka çapraz bağ, patellar bağ",
+      "Ön çapraz bağ, iç yan bağ, iç menisküs",
+      "İç yan bağ, dış yan bağ, Aşil tendonu",
+      "Ön çapraz bağ, dış yan bağ, patella"
+     ],
+     "a": 2,
+     "e": "Klasik tanımda valgus ve dış rotasyonla gelen darbe önce iç yan bağı, ardından ön çapraz bağı yırtar; iç yan bağa sıkıca bağlı olan iç menisküs de birlikte zedelenir. Arka çapraz bağ, dış yan bağ ve dış menisküs bu mekanizmanın tipik bileşenleri değildir. Bazı güncel çalışmalar dış menisküs yırtığının da sık olduğunu gösterse de sınavlarda klasik üçlü esas alınır.",
+     "l": 3,
+     "k": "Spor yaralanmaları: O'Donoghue üçlüsü"
+    },
+    {
+     "q": "Omuz ekleminde sığ glenoid çukurunu derinleştirerek humerus başının stabilitesine katkı veren fibrokartilaj halka hangisidir?",
+     "o": [
+      "Menisküs",
+      "Korakoakromiyal bağ",
+      "Glenoid labrum",
+      "Subakromiyal bursa",
+      "Akromiyon"
+     ],
+     "a": 2,
+     "e": "Glenoid labrum, glenoid çukurunun kenarını saran fibrokartilaj bir halkadır; çukuru derinleştirir ve eklem kapsülü ile biceps uzun başının tutunmasına zemin hazırlar. Menisküsler dizde bulunur. Korakoakromiyal bağ ve akromiyon omzun çatısını oluşturur ama eklem çukurunu derinleştirmez. Subakromiyal bursa sürtünmeyi azaltan bir kesedir; atıcı sporcularda labrum yırtıkları (SLAP) sık görülür.",
+     "l": 1,
+     "k": "Omuz eklemi: statik stabilizatörler"
+    },
+    {
+     "q": "Ağır kaldırış öncesi karın içi basıncını artırarak omurgayı önden destekleyen ve hareketten hemen önce 'ileri besleme' ile ilk aktive olan derin karın kası hangisidir?",
+     "o": [
+      "Rectus abdominis",
+      "Dış oblik",
+      "Transversus abdominis",
+      "Quadratus lumborum",
+      "Iliopsoas"
+     ],
+     "a": 2,
+     "e": "Transversus abdominis karnı korse gibi saran derin kastır; lifleri yatay uzanır ve karın içi basıncını artırarak lomber omurgayı stabilize eder. Uzuv hareketinden milisaniyeler önce kasıldığı (ileri besleme) gösterilmiştir. Rectus abdominis ve dış oblik yüzeysel hareket ettirici kaslardır. Quadratus lumborum yana eğilme yapar, iliopsoas ise kalça fleksörüdür.",
+     "l": 2,
+     "k": "Gövde stabilizasyonu (core): transversus abdominis"
+    },
+    {
+     "q": "Ortaokul öğretmeni Melis Hanım, öğrencilerinin 'Dirsek bükülürken kolun arkasındaki kas da kasılarak bükülmeye yardım eder' düşüncesinde olduğunu fark ediyor. Bu kavram yanılgısını gidermek için en uygun etkinlik hangisidir?",
+     "o": [
+      "Kas adlarının listesini tahtaya yazıp ezberletmek",
+      "Agonist ve antagonist kavramlarının tanımlarını dikte ettirmek",
+      "Konuyu yalnızca anatomi atlasındaki resimlerden anlatmak",
+      "Öğrencilerin bir elleriyle kollarının önünü ve arkasını yoklayarak dirseklerini yavaşça bükmeleri ve hangi kasın sertleştiğini gözlemlemeleri",
+      "Yanlış düşünen öğrencileri ayrı bir gruba ayırıp uyarmak"
+     ],
+     "a": 3,
+     "e": "Kavram yanılgısı, öğrencinin kendi düşüncesiyle çelişen somut bir kanıtla karşılaşmasıyla en etkili biçimde giderilir (kavramsal değişim). Kendi kaslarını yoklayan öğrenci, bükmede ön kolun kasının sertleştiğini, arkadakinin ise gevşediğini doğrudan hisseder. Tanımı dikte etmek, liste ezberletmek ya da yalnız resim göstermek yanılgıyı yüzeyde bırakır; öğrencileri etiketlemek ise pedagojik olarak uygun değildir.",
+     "l": 2,
+     "k": "Alan eğitimi: kavram yanılgısı ve kavramsal değişim"
+    },
+    {
+     "q": "Beden eğitimi öğretmeni Tarık Bey, 10. sınıf öğrencilerinden çömelme hareketini birbirlerinin videosu üzerinden 'eklem – düzlem – hareket – kas – kasılma tipi' tablosuyla analiz etmelerini istiyor. Bu etkinliğin öğretim açısından temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencilerin maksimal kuvvetini ölçmek",
+      "Hareket öğretiminde yalnızca komut yöntemini kullanmak",
+      "Kas adlarının Latince karşılıklarını ezberletmek",
+      "Öğrencileri yetenek düzeylerine göre sıralamak",
+      "Anatomi bilgisinin hareketin nitel analizine aktarılmasını sağlamak"
+     ],
+     "a": 4,
+     "e": "Kinesiyolojik tabloyla video analizi, öğrencinin bilgiyi hareket üzerinde uygulamasını gerektirir; amaç anatomi bilgisini nitel hareket analizine aktarmak ve üst düzey düşünmeyi geliştirmektir. Etkinlikte kuvvet ölçümü yoktur. Komut yöntemi öğretmen merkezlidir, burada ise öğrenci analiz yapar. Latince ezber ve yetenek sıralaması etkinliğin amacı olarak gösterilemez.",
+     "l": 2,
+     "k": "Alan eğitimi: nitel hareket analizi (Knudson; Hall)"
+    },
+    {
+     "q": "Bilek tam fleksiyondayken yumruğunu sıkı biçimde kapatmakta güçlük çeken bir öğrencinin durumu ile en benzer mekanizmayı açıklayan örnek hangisidir?",
+     "o": [
+      "Kalça ekstansiyondayken hamstringlerin dizi zayıf bükmesi",
+      "Diz bükükken parmak uçlarına uzanabilmesi",
+      "Dirsek fleksiyonunda tricepsin gevşemesi",
+      "Uzun süre oturan birinin kalça fleksörlerinin kısalması",
+      "Hızlı germede kas iğciğinin refleks kasılma başlatması"
+     ],
+     "a": 0,
+     "e": "Bilek fleksiyondayken parmak fleksörleri iki eklemde birden kısalmak zorunda kalır ve yeterli gerim üretemez; bu aktif yetersizliktir. Kalça ekstansiyonda hamstringlerin dizi zayıf bükmesi aynı mekanizmanın alt ekstremitedeki örneğidir. Dizi bükünce uzanabilmek pasif yetersizliğin ortadan kalkmasıdır. Tricepsin gevşemesi resiprokal inhibisyon, kas iğciği tepkisi ise gerilme refleksidir.",
+     "l": 3,
+     "k": "İki eklemli kaslar: aktif yetersizlik"
+    },
+    {
+     "q": "Kolunu yana 120° açan bir öğrencide skapulohumeral ritim 2:1 kabul edilirse, bu hareketin kaç derecesi glenohumeral eklemde gerçekleşir?",
+     "o": [
+      "40",
+      "60",
+      "90",
+      "80",
+      "120"
+     ],
+     "a": 3,
+     "e": "2:1 ritimde glenohumeral eklem toplamın üçte ikisini sağlar: 120 · 2/3 = 80° (cevap 80). Kalan 40° skapulanın göğüs kafesi üzerindeki yukarı rotasyonudur; bu iki payı karıştırmak en sık hatadır. 60° ritmi 1:1 kabul etmekten, 120° ise skapula katkısını tamamen yok saymaktan doğar. Kanatlı skapula ya da omuz sıkışmasında bu ritim bozulabilir.",
+     "l": 2,
+     "k": "Skapulohumeral ritim (Inman)"
+    }
+   ]
+  },
+  {
+   "id": "bes_fizyoloji",
+   "title": "Egzersiz Fizyolojisi",
+   "minutes": 25,
+   "kaynak": "ÖSYM ÖABT Beden Eğitimi ve Spor alan bilgisi (egzersiz fizyolojisi); McArdle, Katch & Katch, Exercise Physiology; Powers & Howley, Exercise Physiology; ACSM Guidelines for Exercise Testing and Prescription",
+   "summary": [
+    [
+     "Enerji sistemleri ve ATP verimi",
+     "ATP-PC sistemi kreatin kinazla birkaç saniyelik maksimal eforu karşılar. Glikolizde net kazanç glikozdan 2, glikojenden 3 ATP'dir; hız sınırlayıcı enzim fosfofruktokinazdır. Glikozun tam oksidasyonu güncel kitaplarda yaklaşık 30-32 ATP verir. Sistemler sırayla değil, süre ve şiddete göre değişen paylarla birlikte çalışır."
+    ],
+    [
+     "Dolaylı kalorimetri ve RER",
+     "Bir litre oksijen yaklaşık 5 kcal'e karşılık gelir. 1 MET = 3,5 mL O₂/kg/dk; kcal/dk = MET × 3,5 × kg / 200. RER yağda 0,70, karbonhidratta 1,00'dir; 0,85 yaklaşık yarı yarıyadır. Maksimale yakın eforda bikarbonat tamponlamasından gelen fazladan CO₂ RER'i 1,00'in üzerine çıkarır."
+    ],
+    [
+     "Kas kasılmasının moleküler temeli",
+     "Aksiyon potansiyeli T-tübüllerle içeri taşınır; dihidropiridin reseptörü riyanodin reseptörünü açar ve Ca²⁺ salınır. ATP güç vuruşuna enerji verir, köprüyü ayırır ve Ca²⁺'u geri pompalar; ATP yokluğu rigor mortise yol açar. Motor üniteler Henneman büyüklük ilkesine göre küçükten büyüğe devreye girer."
+    ],
+    [
+     "Kalp-dolaşım yanıtları",
+     "Kalp debisi = atım hacmi × nabız; ejeksiyon fraksiyonu = atım hacmi / diyastol sonu hacmi. Oksijen nabzı VO₂ / nabızdır. Antrenmansızlarda atım hacmi VO₂maks'ın %40-60'ında platoya ulaşır. Tanaka formülü 208 − 0,7 × yaş; ikili ürün nabız × sistolik basınçtır. Kalp kası uzun refrakter dönem nedeniyle tetanik kasılamaz."
+    ],
+    [
+     "VO₂maks",
+     "VO₂maks, birim zamanda kullanılabilen en yüksek oksijen miktarıdır ve sağlıklı bireylerde büyük ölçüde kalp debisiyle (merkezî) sınırlanır. Gerçek VO₂maks ölçütleri: oksijen tüketiminde plato, RER ≥ 1,10, yaşa göre beklenen maksimal nabza yaklaşma ve kan laktatının yaklaşık 8 mmol/L'yi aşması."
+    ],
+    [
+     "Laktat eşiği ve dayanıklılık performansı",
+     "Laktat eşiği laktatın dinlenik düzeyden belirgin yükseldiği, OBLA ise 4 mmol/L'ye ulaştığı şiddettir. Eşik antrenmansızlarda VO₂maks'ın yaklaşık %50-60'ında, elit dayanıklılık sporcularında %75-80'in üzerindedir. Dayanıklılık performansını VO₂maks, eşikte sürdürülen VO₂maks yüzdesi ve koşu ekonomisi birlikte belirler."
+    ],
+    [
+     "Solunum yanıtları",
+     "Alveoler ventilasyon = (soluk hacmi − ölü boşluk) × solunum sayısı; anatomik ölü boşluk yaklaşık 150 mL'dir ve derin-yavaş soluk daha verimlidir. Egzersizin başında ventilasyon nöral uyarıyla saniyeler içinde artar. Birinci ventilatuar eşikte VE/VO₂ artarken VE/VCO₂ sabit kalır."
+    ],
+    [
+     "Termoregülasyon ve sıvı dengesi",
+     "Isı iletim, konveksiyon, radyasyon ve buharlaşmayla kaybedilir; karada egzersizde buharlaşma, suda iletim-konveksiyon baskındır. WBGT = 0,7 yaş + 0,2 küre + 0,1 kuru termometre. Vücut ağırlığının %2 kaybı performansı bozar; kaybedilen her kg için 1,25-1,5 L sıvı önerilir. Isı çarpmasında hızlı soğutma, aşırı su alımında hiponatremi riski vardır."
+    ],
+    [
+     "Antrenman uyumları ve beslenme",
+     "Plazma hacmi birkaç günde artar ve submaksimal nabzı düşürür; mitokondri ve kapiller uyumları haftalar sürer. Glikojen en hızlı egzersizden hemen sonra yenilenir; karbonhidrat yüklemesi 90 dakikayı aşan etkinliklerde yararlıdır. Kreatin tekrarlı kısa maksimal eforlarda etkilidir. RED-S düşük enerji kullanılabilirliğinden kaynaklanır."
+    ],
+    [
+     "Sınıfta egzersiz şiddetini izleme",
+     "Okulda şiddet nabız, Borg ölçeği (6-20; değer × 10 ≈ nabız) ve konuşma testiyle izlenir. Nabız başparmakla değil, işaret ve orta parmakla sayılır. Enerji sistemleri farklı süreli istasyonlarla deneyimletilerek öğretilebilir; yüksek şiddetten sonra aktif toparlanma laktatı daha hızlı temizler."
+    ]
+   ],
+   "mustKnow": [
+    "Glikoliz net: glikozdan 2, glikojenden 3 ATP; tam oksidasyon ≈ 30-32 ATP.",
+    "Hız sınırlayıcı enzimler: PFK (glikoliz), izositrat dehidrojenaz (Krebs), kreatin kinaz (ATP-PC).",
+    "1 L O₂ ≈ 5 kcal; 1 MET = 3,5 mL/kg/dk; kcal/dk = MET × 3,5 × kg / 200.",
+    "RER 0,70 yağ, 1,00 karbonhidrat; > 1,00 bikarbonat tamponlaması.",
+    "Ejeksiyon fraksiyonu = atım hacmi / diyastol sonu hacmi; O₂ nabzı = VO₂ / nabız.",
+    "Tanaka: 208 − 0,7 × yaş; ikili ürün = nabız × sistolik basınç.",
+    "VO₂maks'ı sağlıklı bireyde merkezî etken (kalp debisi) sınırlar; plato, RER ≥ 1,10 ölçüttür.",
+    "OBLA = 4 mmol/L; laktat eşiği antrenmanla VO₂maks'ın daha yüksek yüzdesine kayar.",
+    "Alveoler ventilasyon = (VT − ölü boşluk) × f; derin-yavaş soluk daha verimli.",
+    "WBGT = 0,7 yaş + 0,2 küre + 0,1 kuru; %2 ağırlık kaybı performansı bozar.",
+    "Isı çarpması: > 40 °C ve bilinç bozukluğu → soğuk suya daldırma, acil yardım.",
+    "Plazma hacmi artışı dayanıklılık antrenmanının en erken uyumudur."
+   ],
+   "haps": [
+    {
+     "f": "MET'ten kalori nasıl hesaplanır?",
+     "b": "kcal/dk = MET × 3,5 × kg / 200. 70 kg, 8 MET, 30 dk → 9,8 × 30 ≈ 294 kcal. Kısayol: 1 L O₂ ≈ 5 kcal.",
+     "hot": true
+    },
+    {
+     "f": "RER değerleri ne anlatır?",
+     "b": "0,70 saf yağ; 0,85 yaklaşık yarı yarıya; 1,00 saf karbonhidrat; > 1,00 bikarbonat tamponlamasından fazladan CO₂ (yakıt göstergesi değil).",
+     "hot": true
+    },
+    {
+     "f": "Alveoler ventilasyon formülü?",
+     "b": "(Soluk hacmi − ölü boşluk ~150 mL) × solunum sayısı. 500 mL, 12/dk → 4,2 L/dk. Hızlı-yüzeysel solukta ölü boşluk payı büyür."
+    },
+    {
+     "f": "WBGT formülü (açık alan)?",
+     "b": "0,7 × yaş termometre + 0,2 × siyah küre + 0,1 × kuru termometre. En büyük katsayı nemi (yaş termometre) yansıtır."
+    },
+    {
+     "f": "VO₂maks ölçütleri?",
+     "b": "Oksijen tüketiminde plato; RER ≥ 1,10; yaşa göre beklenen maksimal nabza yaklaşma; kan laktatı ≈ 8 mmol/L üzeri."
+    },
+    {
+     "f": "Laktat eşiği mi, OBLA mı?",
+     "b": "Laktat eşiği: dinlenik düzeyden belirgin yükselme. OBLA: 4 mmol/L. Antrenmanla ikisi de VO₂maks'ın daha yüksek yüzdesine kayar."
+    },
+    {
+     "f": "ATP'nin kas kasılmasındaki üç görevi?",
+     "b": "Güç vuruşu için enerji (miyozin ATPaz), çapraz köprünün ayrılması, Ca²⁺'un SR'ye geri pompalanması (SERCA). ATP yokluğu = rigor mortis."
+    },
+    {
+     "f": "Sıvı kaybı ve yerine koyma?",
+     "b": "% kayıp = kaybedilen kg / başlangıç kg × 100; %2 performansı bozar. Kaybedilen her kg için 1,25-1,5 L sıvı (sodyumlu)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Kas glikojeninden başlayan anaerobik glikolizde bir glikoz birimi başına net ATP kazancı kaçtır?",
+     "o": [
+      "3",
+      "2",
+      "4",
+      "32",
+      "36"
+     ],
+     "a": 0,
+     "e": "Kan glikozundan başlayan glikolizde heksokinaz basamağında 1 ATP harcanır ve net kazanç 2 ATP'dir. Glikojenden fosforilazla ayrılan glikoz birimi doğrudan glikoz-1-fosfat olarak girer, bu ATP harcanmaz ve net kazanç 3 ATP olur (cevap 3). 4 brüt üretimdir. 32 ve 36 ise glikozun tam aerobik oksidasyonuna ait değerlerdir; anaerobik glikolizle karıştırılmamalıdır.",
+     "l": 2,
+     "k": "Glikoliz enerji verimi (McArdle, Katch & Katch, Exercise Physiology)"
+    },
+    {
+     "q": "Bir glikoz molekülünün oksijen varlığında tamamen CO₂ ve suya yükseltgenmesiyle elde edilen net ATP miktarı güncel ders kitaplarında yaklaşık kaç olarak verilir?",
+     "o": [
+      "32",
+      "2",
+      "3",
+      "12",
+      "129"
+     ],
+     "a": 0,
+     "e": "Güncel ders kitapları, mitokondri zarından proton sızıntısı ve taşıma maliyetlerini hesaba katarak glikozun tam oksidasyonundan yaklaşık 30-32 net ATP elde edildiğini kabul eder (cevap 32); eski kaynaklarda 36-38 yazılıdır. 2 ve 3 yalnız glikolizin net kazancıdır. 129 ve benzeri büyük değerler bir palmitik asit gibi yağ asidinin oksidasyonu için eski kaynaklarda verilen sayılardır.",
+     "l": 2,
+     "k": "Aerobik ATP verimi (McArdle; Powers & Howley)"
+    },
+    {
+     "q": "Enerji yolakları ile hız sınırlayıcı (anahtar) enzimleri arasındaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Glikoliz – fosfofruktokinaz",
+      "ATP-PC sistemi – kreatin kinaz",
+      "Glikojen yıkımı – glikojen fosforilaz",
+      "Krebs döngüsü – laktat dehidrojenaz",
+      "Yağ dokusunda lipoliz – hormona duyarlı lipaz"
+     ],
+     "a": 3,
+     "e": "Krebs döngüsünün hız sınırlayıcı enzimi izositrat dehidrojenazdır; laktat dehidrojenaz ise sitoplazmada piruvatı laktata çeviren enzimdir ve Krebs döngüsünde yer almaz. Glikolizi fosfofruktokinaz, fosfojen sistemini kreatin kinaz, glikojenolizi glikojen fosforilaz, yağ dokusundaki trigliserit yıkımını hormona duyarlı lipaz düzenler. Bu eşleşmeler doğrudur.",
+     "l": 3,
+     "k": "Hız sınırlayıcı enzimler (Powers & Howley, Exercise Physiology)"
+    },
+    {
+     "q": "Oksijen tüketimi 2,0 L/dk olan bir sporcunun 30 dakikalık orta şiddetli koşuda harcadığı enerji yaklaşık kaç kilokaloridir? (1 L O₂ ≈ 5 kcal)",
+     "o": [
+      "60",
+      "300",
+      "150",
+      "600",
+      "1000"
+     ],
+     "a": 1,
+     "e": "Önce toplam oksijen tüketimi bulunur: 2,0 L/dk × 30 dk = 60 L O₂. Her litre oksijen yaklaşık 5 kcal enerjiye karşılık geldiğinden 60 × 5 = 300 kcal harcanır (cevap 300). 60 yalnız oksijen litresidir, kaloriye çevrilmemiştir. 150, 2,5 kcal/L gibi yanlış bir eşdeğerle; 600 ise süreyi iki kez sayarak elde edilir. Kalorik eşdeğer RER'e göre 4,7-5,05 kcal arasında değişir.",
+     "l": 1,
+     "k": "Dolaylı kalorimetri: oksijenin kalorik eşdeğeri"
+    },
+    {
+     "q": "70 kg'lık bir öğretmen 8 MET şiddetindeki bir etkinliği 30 dakika sürdürüyor. 1 MET = 3,5 mL O₂/kg/dk ve kcal/dk = MET × 3,5 × kg / 200 kabul edilirse harcanan toplam enerji yaklaşık kaç kcal'dir?",
+     "o": [
+      "196",
+      "98",
+      "294",
+      "560",
+      "245"
+     ],
+     "a": 2,
+     "e": "Dakikalık harcama: 8 × 3,5 × 70 / 200 = 9,8 kcal/dk. Otuz dakikada 9,8 × 30 = 294 kcal harcanır (cevap 294). Aynı sonuca oksijen üzerinden de varılır: 8 × 3,5 × 70 = 1960 mL/dk ≈ 1,96 L/dk; bunu 5 kcal/L ile çarpıp 30'la çarpmak yine yaklaşık 294 verir. 196 ve 98 süreyi eksik hesaplamaktan, 560 ise MET'i 2 ile çarpmak gibi hatalardan doğar.",
+     "l": 3,
+     "k": "MET ile enerji harcaması (ACSM Guidelines)"
+    },
+    {
+     "q": "Durgun hâlde (steady state) ölçülen solunum değişim oranının (RER) 0,85 olması aşağıdakilerden hangisini gösterir?",
+     "o": [
+      "Enerjinin yaklaşık yarısı karbonhidrattan, yarısı yağdan sağlanmaktadır.",
+      "Enerjinin tamamı yağdan sağlanmaktadır.",
+      "Enerjinin tamamı karbonhidrattan sağlanmaktadır.",
+      "Enerji ağırlıklı olarak proteinden sağlanmaktadır.",
+      "Kişi aşırı hiperventilasyon yapmaktadır."
+     ],
+     "a": 0,
+     "e": "RER, üretilen CO₂'nin tüketilen O₂'ye oranıdır. Saf yağ oksidasyonunda yaklaşık 0,70, saf karbonhidrat oksidasyonunda 1,00'dir. 0,85 değeri bu iki ucun ortasına düşer ve enerji katkısının kabaca yarı yarıya olduğunu gösterir. Proteinin egzersizdeki payı genellikle küçüktür ve 0,82 civarında RER verir. RER yorumu yalnız durgun hâlde geçerlidir; hiperventilasyon RER'i yapay olarak yükseltir.",
+     "l": 2,
+     "k": "Solunum değişim oranı ve yakıt kullanımı (McArdle)"
+    },
+    {
+     "q": "Maksimale yakın bir egzersizde RER değerinin 1,10'un üzerine çıkmasının temel nedeni nedir?",
+     "o": [
+      "Yağ oksidasyonunun aniden artması",
+      "Protein yıkımının karbonhidrat yıkımını geçmesi",
+      "Akciğerlerde oksijen difüzyonunun durması",
+      "Kas glikojeninin tamamen tükenmesi",
+      "Laktik asitten açığa çıkan H⁺ iyonlarının bikarbonatla tamponlanması sonucu fazladan CO₂ oluşması"
+     ],
+     "a": 4,
+     "e": "Yüksek şiddette biriken H⁺ iyonları kanda bikarbonatla tamponlanır; bu tepkime karbonik asit üzerinden metabolik olmayan, fazladan CO₂ üretir. Ayrıca ventilasyon artar ve CO₂ atılımı yükselir; böylece RER 1,00'i aşar. Bu nedenle 1,00 üzerindeki RER, yakıt karışımını göstermez. Yağ oksidasyonunun artması RER'i düşürür; glikojen tükenmesi de yağ kullanımını artıracağından RER'i yükseltmez.",
+     "l": 3,
+     "k": "RER > 1,00 ve bikarbonat tamponlaması (McArdle)"
+    },
+    {
+     "q": "İskelet kasında uyarılma-kasılma eşleşmesinde aksiyon potansiyelinin sarkoplazmik retikulumdan kalsiyum salınımına dönüştürülmesinde rol oynayan yapılar hangi seçenekte doğru sırayla verilmiştir?",
+     "o": [
+      "Riyanodin reseptörü – T-tübül – troponin C",
+      "T-tübül – dihidropiridin reseptörü – riyanodin reseptörü",
+      "Asetilkolinesteraz – tropomiyozin – miyozin",
+      "Troponin – T-tübül – dihidropiridin reseptörü",
+      "Miyelin – Ranvier boğumu – T-tübül"
+     ],
+     "a": 1,
+     "e": "Sarkolemmadaki aksiyon potansiyeli T-tübüller boyunca kas lifinin içine iletilir. T-tübül zarındaki voltaj duyarlı dihidropiridin reseptörleri, sarkoplazmik retikulumdaki riyanodin reseptörleriyle mekanik olarak bağlantılıdır ve bu kanalları açarak Ca²⁺ salınımını başlatır. Troponin C kalsiyumun bağlandığı hedef proteindir, salınımı sağlamaz. Asetilkolinesteraz ve miyelin bu basamakta yer almaz.",
+     "l": 3,
+     "k": "Uyarılma-kasılma eşleşmesi (Powers & Howley)"
+    },
+    {
+     "q": "Ölümden birkaç saat sonra kasların katılaşmasının (rigor mortis) kayan filamentler kuramına göre açıklaması aşağıdakilerden hangisidir?",
+     "o": [
+      "ATP olmadığı için miyozin başları aktinden ayrılamaz.",
+      "Kalsiyum geri alınamadığı için kaslar sürekli tetanik kasılır.",
+      "Asetilkolin birikerek sürekli uyarı oluşturur.",
+      "Miyozin başları aktine hiç bağlanamaz.",
+      "Troponin kalsiyuma duyarsız hâle gelir."
+     ],
+     "a": 0,
+     "e": "Çapraz köprü döngüsünde miyozin başının aktinden ayrılması için ATP'nin miyozin başına bağlanması gerekir. Ölümden sonra ATP üretimi durur, bağlı çapraz köprüler çözülemez ve kas katı kalır. Bu tablo, ATP'nin kasılmanın yanında gevşemede de gerekli olduğunu gösterir. Köprülerin hiç kurulamaması kas gevşekliğine yol açardı; asetilkolin birikimi ise sinir uyarısı olmayınca katılaşmayı açıklamaz.",
+     "l": 2,
+     "k": "Çapraz köprü döngüsü ve ATP"
+    },
+    {
+     "q": "I. Miyozin ATPaz aracılığıyla çapraz köprü döngüsüne enerji sağlamak\nII. Miyozin başının aktinden ayrılmasını sağlamak\nIII. Kalsiyumun sarkoplazmik retikuluma geri pompalanmasını sağlamak\nYukarıdakilerden hangileri kas kasılması ve gevşemesinde ATP'nin görevlerindendir?",
+     "o": [
+      "Yalnız I",
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız III"
+     ],
+     "a": 1,
+     "e": "ATP miyozin başında hidrolize edilerek başı 'kurulu' konuma getirir ve güç vuruşu için enerji sağlar. Yeni bir ATP'nin bağlanması başı aktinden ayırır. Gevşeme sırasında Ca²⁺'u sarkoplazmik retikuluma geri pompalayan SERCA pompası da ATP harcar; ayrıca Na⁺-K⁺ pompası zar potansiyelini korur. Üç öncül de doğrudur; ATP yalnız kasılma enerjisi diye düşünmek gevşemeyi göz ardı eder.",
+     "l": 3,
+     "k": "Kas kasılmasında ATP'nin görevleri"
+    },
+    {
+     "q": "Hafif bir yükü kaldırırken yalnızca küçük motor ünitelerin, yük arttıkça sırasıyla daha büyük ve hızlı motor ünitelerin devreye girmesi hangi ilkeyle açıklanır?",
+     "o": [
+      "Ya hep ya hiç yasası",
+      "Frank-Starling mekanizması",
+      "Fick ilkesi",
+      "Özgüllük ilkesi",
+      "Henneman'ın büyüklük ilkesi"
+     ],
+     "a": 4,
+     "e": "Henneman'ın büyüklük ilkesine göre küçük motor nöronların uyarılma eşiği düşük olduğu için önce onlar, kuvvet gereksinimi arttıkça daha büyük motor nöronlar ve onların hızlı kasılan lifleri devreye girer. Ya hep ya hiç yasası tek motor ünitenin uyarıldığında tüm lifleriyle kasıldığını anlatır, sıralamayı değil. Frank-Starling kalbe, Fick ilkesi oksijen tüketimine aittir; özgüllük bir antrenman ilkesidir.",
+     "l": 1,
+     "k": "Motor ünite kazanımı: büyüklük ilkesi (Henneman, 1957)"
+    },
+    {
+     "q": "Kalp kasının iskelet kası gibi tetanik kasılma yapamamasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Aksiyon potansiyelinin uzun bir mutlak refrakter dönemi olması",
+      "Kalp kasında aktin ve miyozin bulunmaması",
+      "Kalp kasının istemli denetlenmesi",
+      "Kalp kasında kalsiyumun hiç rol oynamaması",
+      "Kalp kasının yalnız anaerobik enerji kullanması"
+     ],
+     "a": 0,
+     "e": "Kalp kası aksiyon potansiyelinde kalsiyum kanalları nedeniyle uzun bir plato evresi ve buna bağlı uzun bir mutlak refrakter dönem bulunur; kasılma bitmeden yeni uyarı yanıt oluşturamaz. Böylece kasılmalar üst üste binmez ve kalbin dolması için gevşeme zamanı korunur. Kalp kasında aktin-miyozin bulunur, kalsiyum kasılmada temel rol oynar, kalp kası istemsiz çalışır ve büyük ölçüde aerobik metabolizmayla beslenir.",
+     "l": 3,
+     "k": "Kalp kası elektrofizyolojisi"
+    },
+    {
+     "q": "Bir sporcunun sol ventrikülünde diyastol sonu hacmi 120 mL, sistol sonu hacmi 50 mL olarak ölçülmüştür. Bu sporcunun ejeksiyon fraksiyonu yaklaşık yüzde kaçtır?",
+     "o": [
+      "58",
+      "42",
+      "70",
+      "50",
+      "240"
+     ],
+     "a": 0,
+     "e": "Atım hacmi diyastol sonu hacmi ile sistol sonu hacmi arasındaki farktır: 120 − 50 = 70 mL. Ejeksiyon fraksiyonu atım hacminin diyastol sonu hacmine oranıdır: 70 / 120 ≈ 0,58, yani yaklaşık %58 (cevap 58). 42, sistol sonu hacmini diyastol sonu hacmine bölmekten; 70 atım hacmini yüzde sanmaktan doğar. Egzersizde kasılma gücü arttığı için ejeksiyon fraksiyonu yükselir.",
+     "l": 2,
+     "k": "Kalp: atım hacmi ve ejeksiyon fraksiyonu"
+    },
+    {
+     "q": "Maksimal egzersizde oksijen tüketimi 3000 mL/dk, kalp atım sayısı 180 atım/dk olan bir sporcunun oksijen nabzı (O₂ pulse) yaklaşık kaç mL/atımdır?",
+     "o": [
+      "60",
+      "5,4",
+      "180",
+      "6,0",
+      "16,7"
+     ],
+     "a": 4,
+     "e": "Oksijen nabzı, her kalp atımıyla dokulara iletilen oksijen miktarının göstergesidir ve VO₂'nin kalp atım sayısına bölünmesiyle bulunur: 3000 / 180 ≈ 16,7 mL/atım (cevap 16,7). Bu değer atım hacmi ile arteriyel-venöz oksijen farkının çarpımına eşittir ve antrenmanla artar. 60 ve 5,4 bölme işleminin ters ya da birim hatalı yapılmasından, 180 ise yalnız nabzın yazılmasından doğan çeldiricidir.",
+     "l": 2,
+     "k": "Oksijen nabzı (O₂ pulse) (McArdle)"
+    },
+    {
+     "q": "Hemoglobin yoğunluğu 15 g/dL olan bir bireyde, her gram hemoglobinin tam doygunlukta 1,34 mL O₂ bağladığı kabul edilirse kanın hemoglobine bağlı oksijen taşıma kapasitesi yaklaşık kaç mL O₂/dL'dir?",
+     "o": [
+      "11,2",
+      "15,0",
+      "1,34",
+      "201",
+      "20,1"
+     ],
+     "a": 4,
+     "e": "Kanın hemoglobine bağlı oksijen kapasitesi, hemoglobin yoğunluğu ile her gramın bağladığı oksijenin çarpımıdır: 15 × 1,34 ≈ 20,1 mL O₂/dL (cevap 20,1); bu yaklaşık 201 mL O₂/L kana eşittir. 11,2, bölme yapmaktan; 15,0 hemoglobinin kendisini oksijen sanmaktan doğar. 201 değeri birimi desilitre yerine litre alır. Plazmada çözünmüş oksijen bu miktarın çok küçük bir bölümüdür.",
+     "l": 2,
+     "k": "Kanda oksijen taşınması (Powers & Howley)"
+    },
+    {
+     "q": "Sağlıklı ve antrenmanlı bireylerde tüm vücut egzersizindeki VO₂maks değerini sınırlayan başlıca etken hangisi olarak kabul edilir?",
+     "o": [
+      "Akciğerlerin oksijeni kana geçirme kapasitesi",
+      "Kas mitokondrilerinin sayısı",
+      "Kas glikojen depoları",
+      "Kandaki laktat düzeyi",
+      "Kalp debisiyle belirlenen merkezî oksijen iletimi"
+     ],
+     "a": 4,
+     "e": "Bassett ve Howley'nin değerlendirmesiyle de desteklenen görüşe göre sağlıklı bireylerde VO₂maks'ı asıl sınırlayan, kalbin çalışan kaslara pompalayabildiği kan miktarıdır (merkezî sınırlama). Kan dopingi ya da plazma hacmi değişiklikleriyle VO₂maks'ın değişmesi bunu destekler. Akciğer difüzyonu yalnız bazı elit sporcularda ve yükseltide sınırlayıcı olabilir. Mitokondri, glikojen ve laktat dayanıklılık performansını etkiler ama VO₂maks'ın ana sınırlayıcısı değildir.",
+     "l": 3,
+     "k": "VO₂maks'ın sınırlayıcıları (Bassett & Howley, 2000)"
+    },
+    {
+     "q": "I. Şiddet artmasına karşın oksijen tüketiminde plato oluşması\nII. RER değerinin 1,10 ya da üzerine çıkması\nIII. Testin sonunda kan laktatının 8 mmol/L ve üzerine ulaşması\nKademeli artan bir testte yukarıdakilerden hangileri, ulaşılan değerin gerçek VO₂maks olduğunu destekleyen ölçütler arasındadır?",
+     "o": [
+      "Yalnız I",
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız II"
+     ],
+     "a": 1,
+     "e": "VO₂maks'ın birincil ölçütü, iş yükü artmasına rağmen oksijen tüketiminin artmayı bırakmasıdır (plato). Plato her bireyde görülmediği için ikincil ölçütler kullanılır: RER'in 1,10 ya da 1,15'i aşması, kalp atım sayısının yaşa göre beklenen maksimuma yaklaşması ve kan laktatının 8 mmol/L civarını aşması. Üç öncül de destekleyici ölçüttür; yalnız birini kabul etmek eksik bir değerlendirme olur.",
+     "l": 3,
+     "k": "VO₂maks ölçüt kriterleri (McArdle; ACSM)"
+    },
+    {
+     "q": "Kan laktatının birikmeye başlamasının standart bir göstergesi olarak kullanılan OBLA (onset of blood lactate accumulation) hangi kan laktat yoğunluğuna karşılık gelir?",
+     "o": [
+      "1 mmol/L",
+      "0,5 mmol/L",
+      "12 mmol/L",
+      "4 mmol/L",
+      "20 mmol/L"
+     ],
+     "a": 3,
+     "e": "OBLA, kan laktatının 4 mmol/L'ye ulaştığı egzersiz şiddeti olarak tanımlanır ve dayanıklılık performansının pratik bir göstergesidir. Laktat eşiği ise laktatın dinlenik düzeyden (yaklaşık 1 mmol/L) belirgin biçimde yükselmeye başladığı noktadır ve daha düşük bir şiddete karşılık gelir. 0,5 mmol/L dinlenik düzeyin bile altındadır; 12 ve 20 mmol/L maksimal anaerobik eforlardan sonra görülen değerlerdir.",
+     "l": 1,
+     "k": "Laktat eşiği ve OBLA (Sjödin & Jacobs, 1981)"
+    },
+    {
+     "q": "Antrenmansız bir bireyin laktat eşiği VO₂maks'ının yaklaşık %55'inde iken iyi antrene bir maratoncunun laktat eşiği %80'e yakındır. Bu fark aşağıdakilerden hangisini gösterir?",
+     "o": [
+      "Maratoncunun VO₂maks'ı mutlaka daha düşüktür.",
+      "Maratoncu, VO₂maks'ının daha yüksek bir yüzdesini laktat birikmeden sürdürebilir.",
+      "Maratoncu enerjisini yalnızca anaerobik glikolizden sağlar.",
+      "Laktat eşiği antrenmanla değişmeyen kalıtsal bir özelliktir.",
+      "Antrenmansız kişi daha fazla yağ oksidasyonu yapar."
+     ],
+     "a": 1,
+     "e": "Laktat eşiğinin VO₂maks yüzdesi olarak yüksek olması, sporcunun kapasitesinin büyük bir bölümünü laktat birikimi olmadan uzun süre kullanabilmesi demektir. Dayanıklılık antrenmanı mitokondri yoğunluğunu, kapilarizasyonu ve laktat temizlenmesini artırarak eşiği yukarı taşır. Bu bilgi VO₂maks hakkında doğrudan sonuç vermez. Antrenmansız birey aynı mutlak hızda daha çok karbonhidrat kullanır.",
+     "l": 2,
+     "k": "Laktat eşiğinin antrenmanla değişimi (McArdle)"
+    },
+    {
+     "q": "VO₂maks değerleri birbirine çok yakın iki koşucudan Ali, 10.000 m'yi Burak'tan belirgin biçimde daha hızlı koşmaktadır. Aşağıdakilerden hangisi bu farkı açıklayan en olası iki fizyolojik etkendir?",
+     "o": [
+      "Ali'nin ATP-PC depolarının daha büyük olması ve tip IIx lif oranının daha yüksek olması",
+      "Ali'nin istirahat kan basıncının daha yüksek olması",
+      "Ali'nin maksimal kalp atım sayısının daha düşük olması",
+      "Ali'nin vital kapasitesinin daha küçük olması",
+      "Ali'nin laktat eşiğinin VO₂maks'a oranla daha yüksek olması ve koşu ekonomisinin daha iyi olması"
+     ],
+     "a": 4,
+     "e": "Dayanıklılık performansı VO₂maks, laktat eşiğinde sürdürülebilen VO₂maks yüzdesi ve koşu ekonomisi (belirli hızda daha az oksijen harcamak) üçlüsüyle açıklanır. VO₂maks eşitse fark diğer iki etkenden gelir. Büyük fosfojen depoları ve tip IIx lifler sürat sporcusunun özelliğidir. Kan basıncı, maksimal nabız ve vital kapasite 10.000 m performansını açıklayan ana etkenler değildir.",
+     "l": 3,
+     "k": "Dayanıklılık performansının belirleyicileri (Joyner & Coyle, 2008)"
+    },
+    {
+     "q": "Bir koşu bandı testinde kademeli artan yüklenmede bir noktadan sonra ventilasyonun oksijen tüketimine oranı (VE/VO₂) artarken ventilasyonun karbondioksit üretimine oranı (VE/VCO₂) değişmeden kalmaktadır. Bu bulgu neyi gösterir?",
+     "o": [
+      "VO₂maks'a ulaşıldığını",
+      "Birinci ventilatuar eşiğe ulaşıldığını",
+      "Ölü boşluğun hızla arttığını",
+      "Yağ oksidasyonunun en yüksek düzeye çıktığını",
+      "Solunum kaslarının yorulduğunu"
+     ],
+     "a": 1,
+     "e": "Birinci ventilatuar eşikte H⁺'nın bikarbonatla tamponlanmasından fazladan CO₂ oluşur; ventilasyon bu CO₂'ye uyum sağlayarak artar. Bu nedenle VE/VCO₂ sabit kalırken VE/VO₂ yükselir; eşiğin tespiti bu farka dayanır. Daha yüksek şiddette VE/VCO₂ de artmaya başlar; bu ikinci eşiktir (solunumsal kompanzasyon). VO₂maks plato ile, yağ oksidasyonu daha düşük şiddetlerle ilgilidir.",
+     "l": 3,
+     "k": "Ventilatuar eşdeğerler ve eşik tespiti (Wasserman)"
+    },
+    {
+     "q": "Dinlenik soluk hacmi 500 mL, anatomik ölü boşluğu 150 mL ve solunum sayısı dakikada 12 olan bir öğrencinin alveoler ventilasyonu kaç L/dk'dır?",
+     "o": [
+      "4,2",
+      "6,0",
+      "1,8",
+      "7,8",
+      "3,5"
+     ],
+     "a": 0,
+     "e": "Her solukta ölü boşluğa giren hava gaz alışverişine katılmaz. Alveoler ventilasyon = (soluk hacmi − ölü boşluk) × solunum sayısı = (500 − 150) × 12 = 4200 mL/dk, yani 4,2 L/dk (cevap 4,2). 6,0 L/dk dakika ventilasyonudur ve ölü boşluğu çıkarmaz. 1,8 L/dk ölü boşluk ventilasyonudur. 7,8 ölü boşluğu eklemekten, 3,5 ise yalnız alveollere giren tek soluğu 10 ile çarpmaktan doğar.",
+     "l": 2,
+     "k": "Alveoler ventilasyon ve ölü boşluk"
+    },
+    {
+     "q": "Dakika ventilasyonları aynı (12 L/dk) olan iki solunum biçimi karşılaştırılıyor: K biçiminde soluk hacmi 0,5 L ve solunum sayısı 24/dk, L biçiminde soluk hacmi 1,0 L ve solunum sayısı 12/dk'dır. Anatomik ölü boşluk 150 mL ise hangi yorum doğrudur?",
+     "o": [
+      "K biçimi daha fazla alveoler ventilasyon sağlar.",
+      "İki biçimin alveoler ventilasyonu eşittir.",
+      "Ölü boşluk solunum sayısından etkilenmez, bu yüzden fark yoktur.",
+      "L biçimi daha fazla alveoler ventilasyon sağlar (10,2 L/dk'ya karşı 8,4 L/dk).",
+      "L biçiminde ölü boşluk ventilasyonu daha fazladır."
+     ],
+     "a": 3,
+     "e": "Alveoler ventilasyon K için (0,5 − 0,15) × 24 = 8,4 L/dk, L için (1,0 − 0,15) × 12 = 10,2 L/dk'dır (cevap 10,2). Hızlı ve yüzeysel solukta her nefeste ölü boşluk tekrar doldurulduğundan boşa giden hava artar. K biçiminde ölü boşluk ventilasyonu 3,6 L/dk, L biçiminde 1,8 L/dk'dır. Bu nedenle derin ve yavaş soluk gaz alışverişi için daha verimlidir.",
+     "l": 3,
+     "k": "Solunum örüntüsü ve alveoler ventilasyon"
+    },
+    {
+     "q": "Egzersizin başlamasıyla birlikte ventilasyonda saniyeler içinde görülen ani artışın temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Motor korteks ve çalışan uzuvlardaki reseptörlerden gelen sinirsel uyarılar",
+      "Kanda laktatın birikmesi",
+      "Arteriyel oksijen basıncının belirgin düşmesi",
+      "Vücut sıcaklığının yükselmesi",
+      "Kan pH'ının belirgin düşmesi"
+     ],
+     "a": 0,
+     "e": "Egzersizin başında ventilasyon, kanda herhangi bir kimyasal değişiklik oluşmadan, motor korteksten gelen merkezî komut ve kaslardaki mekanoreseptörlerden gelen geri bildirimle hemen artar (nöral evre). Ardından daha yavaş bir artış ve durgun hâl izler; bu evrelerde CO₂, H⁺ ve sıcaklık gibi humoral etkenler devreye girer. Laktat, pH düşüşü ve sıcaklık artışı saniyeler içinde oluşmaz.",
+     "l": 2,
+     "k": "Egzersizde solunumun düzenlenmesi (Powers & Howley)"
+    },
+    {
+     "q": "Sıcak bir günde 32 °C kuru termometre, 24 °C doğal yaş termometre ve 40 °C siyah küre sıcaklığı ölçülmüştür. Açık alan için WBGT = 0,7 × yaş + 0,2 × küre + 0,1 × kuru formülüne göre WBGT kaç °C'dir?",
+     "o": [
+      "32,0",
+      "30,4",
+      "28,0",
+      "24,0",
+      "26,8"
+     ],
+     "a": 2,
+     "e": "Değerler formüle yerleştirilir: 0,7 × 24 = 16,8; 0,2 × 40 = 8,0; 0,1 × 32 = 3,2. Toplam 16,8 + 8,0 + 3,2 = 28,0 °C'dir (cevap 28,0). Yaş termometreye en yüksek katsayının verilmesi nemin, yani terin buharlaşma güçlüğünün ısı stresindeki baskın rolünü yansıtır. 32,0 yalnız kuru termometreyi, 24,0 yalnız yaş termometreyi almaktır. 30,4 katsayıları yaş ve küre arasında karıştırmaktan doğar.",
+     "l": 3,
+     "k": "Isı stresi göstergesi WBGT (ACSM, 2007)"
+    },
+    {
+     "q": "Uzun süre suda antrenman yapan yüzücünün vücut ısısını kaybetmesinde en büyük paya sahip yol hangisidir?",
+     "o": [
+      "Terin buharlaşması",
+      "Radyasyon",
+      "Konveksiyon ve iletim (kondüksiyon)",
+      "Solunumla su buharı kaybı",
+      "Titreme"
+     ],
+     "a": 2,
+     "e": "Su, havaya göre ısıyı yaklaşık yirmi beş kat daha iyi iletir ve vücut çevresinde sürekli yer değiştirir; bu nedenle suda ısı kaybının büyük bölümü iletim ve konveksiyonla olur. Karada egzersizde baskın yol buharlaşmadır, ancak suyun içinde ter buharlaşamaz. Radyasyon ve solunum kaybının payı küçüktür. Titreme ısı kaybı değil, ısı üretme yoludur.",
+     "l": 1,
+     "k": "Termoregülasyon: ısı kaybı yolları"
+    },
+    {
+     "q": "Sıcakta koşu yarışında yere yığılan, rektal sıcaklığı 41 °C'nin üzerinde ölçülen, bilinci bulanık ve konuşması anlaşılmaz olan bir sporcu için en uygun ilk yaklaşım hangisidir?",
+     "o": [
+      "Isı krampı kabul edilerek kasların germe ile gevşetilmesi",
+      "Sporcuya bol miktarda tuzlu su içirilip yarışa devam ettirilmesi",
+      "Sporcunun battaniyeye sarılarak ısıtılması",
+      "Isı çarpması kabul edilerek acil sağlık yardımı istenmesi ve vücudun soğuk suya daldırılarak hızla soğutulması",
+      "Durumun olağan yorgunluk sayılarak dinlenmeye bırakılması"
+     ],
+     "a": 3,
+     "e": "Merkezî vücut sıcaklığının 40 °C'yi aşması ve merkezî sinir sistemi bozukluğu (bilinç bulanıklığı, konuşma bozukluğu) ısı çarpmasının belirleyici bulgularıdır; hayatı tehdit eder. En etkili ilk müdahale soğuk suya daldırmayla hızlı soğutma ve acil yardım çağırmaktır. Isı krampı ya da ısı bitkinliğinde bilinç genellikle korunur. Bilinci bulanık birine sıvı içirmek boğulma riski taşır; ısıtmak ise durumu ağırlaştırır.",
+     "l": 1,
+     "k": "Sıcak hastalıkları: ısı çarpması (ACSM)"
+    },
+    {
+     "q": "Antrenmandan önce 60,0 kg, hemen sonra 58,8 kg tartılan sporcu Elif, bu süre içinde sıvı almamış ve tuvalete gitmemiştir. Elif'in vücut ağırlığına göre sıvı kaybı yüzde kaçtır?",
+     "o": [
+      "1,2",
+      "0,2",
+      "2,0",
+      "12,0",
+      "1,8"
+     ],
+     "a": 2,
+     "e": "Kısa sürede kaybedilen ağırlık büyük ölçüde sudur: 60,0 − 58,8 = 1,2 kg. Bunun başlangıç ağırlığına oranı 1,2 / 60,0 = 0,02, yani %2,0'dir (cevap 2,0). Bu düzeydeki kayıp dayanıklılık performansını ve termoregülasyonu belirgin biçimde bozabilir. 1,2 kaybedilen kilogramdır, yüzde değildir. 1,8 ise kaybı yerine koymak için önerilen sıvı miktarıyla (yaklaşık 1,5 L/kg) karıştırılan değerdir.",
+     "l": 2,
+     "k": "Dehidratasyon ve sıvı dengesi (ACSM, 2007)"
+    },
+    {
+     "q": "Antrenmanda 1,2 kg sıvı kaybeden bir sporcuya, toparlanma döneminde kaybın tamamen giderilmesi için kaybedilen her kilogram başına yaklaşık 1,5 L sıvı içmesi önerilmektedir. Bu sporcunun içmesi gereken sıvı yaklaşık kaç litredir?",
+     "o": [
+      "1,2",
+      "1,5",
+      "2,7",
+      "1,8",
+      "0,8"
+     ],
+     "a": 3,
+     "e": "Toparlanmada idrarla atılan kısım da hesaba katılarak, kaybedilen her kilogram için yaklaşık 1,25-1,5 L sıvı alınması önerilir. Üst değerle 1,2 × 1,5 = 1,8 L sıvı gerekir (cevap 1,8). Yalnız 1,2 L içmek idrar kaybını karşılamaz ve kaybı tamamen gidermez. 1,5 L katsayının kendisidir; 2,7 toplama, 0,8 bölme işlemi hatasıdır. Sodyum içeren içecekler sıvının tutulmasını kolaylaştırır.",
+     "l": 1,
+     "k": "Egzersiz sonrası sıvı alımı (ACSM, 2007)"
+    },
+    {
+     "q": "Dört saati aşan bir maraton yürüyüşünde, ter kaybından çok daha fazla düz su içen bir katılımcıda baş ağrısı, bulantı ve bilinç bulanıklığı gelişiyor. En olası durum hangisidir?",
+     "o": [
+      "Isı krampı",
+      "Egzersize bağlı hiponatremi",
+      "Hipoglisemi",
+      "Dehidratasyon",
+      "Hiperkalemi"
+     ],
+     "a": 1,
+     "e": "Uzun süreli etkinliklerde ter kaybını aşan miktarda sodyumsuz sıvı içmek, kandaki sodyumu seyreltir ve egzersize bağlı hiponatremiye yol açar. Beyin ödemine bağlı baş ağrısı, bulantı ve bilinç bulanıklığı tipik bulgulardır. Dehidratasyon tam tersine sıvı eksikliğidir. Isı krampı bilinç bozukluğu yapmaz. Hipoglisemi benzer belirtiler verebilse de öykü aşırı su alımını işaret ettiğinden en olası tablo hiponatremidir.",
+     "l": 1,
+     "k": "Egzersize bağlı hiponatremi"
+    },
+    {
+     "q": "Dayanıklılık antrenmanına başlayan bir öğrencide, ilk bir-iki hafta içinde aynı submaksimal yükteki kalp atım sayısının düşmesinin en erken açıklaması hangisidir?",
+     "o": [
+      "Kalp kası kütlesinin belirgin biçimde büyümesi",
+      "Plazma hacminin artması ve buna bağlı atım hacmi artışı",
+      "Kas lifi tiplerinin tip I'e dönüşmesi",
+      "Akciğer hacimlerinin büyümesi",
+      "Hemoglobin yoğunluğunun belirgin artması"
+     ],
+     "a": 1,
+     "e": "Dayanıklılık antrenmanının en hızlı uyumlarından biri plazma hacminin birkaç gün içinde artmasıdır. Kalbe dönen kan artar, Frank-Starling mekanizmasıyla atım hacmi yükselir ve aynı kalp debisi daha düşük nabızla sağlanır. Kalp kası hipertrofisi ve kapiller-mitokondri uyumları haftalar ister. Akciğer hacimleri antrenmanla belirgin değişmez. Plazma hacmi artınca hemoglobin yoğunluğu artmaz, seyrelmeyle hafifçe azalabilir.",
+     "l": 3,
+     "k": "Dayanıklılık antrenmanına erken uyumlar (McArdle)"
+    },
+    {
+     "q": "Antrenmansız bireylerde kademeli artan egzersizde atım hacminin genellikle VO₂maks'ın yaklaşık yüzde kaçı civarında platoya ulaştığı kabul edilir?",
+     "o": [
+      "%10-20",
+      "%90-100",
+      "Atım hacmi egzersizde hiç artmaz",
+      "%70-80 ve ardından hızla düşer",
+      "%40-60"
+     ],
+     "a": 4,
+     "e": "Klasik bulgulara göre antrenmansız bireylerde atım hacmi VO₂maks'ın yaklaşık %40-60'ında en yüksek değerine ulaşır; bundan sonra kalp debisinin artışı büyük ölçüde nabız artışıyla sağlanır. İyi antrene dayanıklılık sporcularında ise atım hacminin maksimale kadar artmaya devam edebildiği bildirilmiştir. Atım hacminin hiç artmadığı ya da düşük şiddette platoya ulaştığı seçenekler fizyolojik yanıtla uyuşmaz.",
+     "l": 3,
+     "k": "Egzersizde atım hacmi yanıtı (McArdle; Gledhill ve ark.)"
+    },
+    {
+     "q": "Tanaka formülü (maksimal kalp atım sayısı = 208 − 0,7 × yaş) kullanıldığında 40 yaşındaki bir öğretmenin tahmini maksimal kalp atım sayısı kaçtır?",
+     "o": [
+      "180",
+      "172",
+      "168",
+      "188",
+      "196"
+     ],
+     "a": 0,
+     "e": "Formülde yaş 0,7 ile çarpılıp 208'den çıkarılır: 208 − 0,7 × 40 = 208 − 28 = 180 atım/dk (cevap 180). Geleneksel 220 − yaş formülü aynı kişi için de 180 verir; iki formül 40 yaş civarında kesişir, gençlerde ve yaşlılarda ise farklı sonuç üretir. 172 ve 168 katsayıyı yanlış uygulamaktan, 188 ve 196 ise yaşın çıkarılmasını eksik yapmaktan doğar.",
+     "l": 1,
+     "k": "Maksimal kalp atım tahmini (Tanaka ve ark., 2001)"
+    },
+    {
+     "q": "Kalp atım sayısı 150 atım/dk, sistolik kan basıncı 180 mmHg olarak ölçülen bir bireyin miyokardın oksijen gereksiniminin göstergesi olarak kullanılan ikili ürünü (rate-pressure product) kaçtır?",
+     "o": [
+      "330",
+      "1200",
+      "2700",
+      "27.000",
+      "18.000"
+     ],
+     "a": 3,
+     "e": "İkili ürün, kalp atım sayısı ile sistolik kan basıncının çarpımıdır: 150 × 180 = 27.000 (cevap 27.000). Kalbin iş yükünün ve miyokardın oksijen tüketiminin dolaylı göstergesidir; direnç egzersizinde ve kolla yapılan çalışmalarda daha yüksek bulunur. 330 iki değerin toplamıdır. 2700 sıfırın eksik yazılmasıdır. 18.000 ise diyastolik basınç (120 kabul edilerek) kullanılmış gibi hesaplanan yanlış bir değerdir.",
+     "l": 3,
+     "k": "İkili ürün (rate-pressure product) (ACSM)"
+    },
+    {
+     "q": "Yağ dokusunda trigliserit yıkımını (lipoliz) uyararak egzersizde serbest yağ asidi kullanımını artıran hormonlar arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Epinefrin",
+      "Norepinefrin",
+      "İnsülin",
+      "Büyüme hormonu",
+      "Kortizol"
+     ],
+     "a": 2,
+     "e": "Katekolaminler (epinefrin, norepinefrin), büyüme hormonu, kortizol ve glukagon hormona duyarlı lipazı etkinleştirerek lipolizi artırır. İnsülin ise bu enzimi baskılar ve depolamayı destekler; bu yüzden egzersiz sırasında insülin düzeyinin düşmesi yağ mobilizasyonunu kolaylaştırır. Egzersiz öncesi yüksek glisemik indeksli besin almak insülini yükselterek yağ kullanımını azaltabilir.",
+     "l": 1,
+     "k": "Egzersizde yakıt mobilizasyonunun hormonal denetimi"
+    },
+    {
+     "q": "I. Kas içinde inorganik fosfat (Pi) birikimi çapraz köprü kuvvetini azaltır.\nII. H⁺ birikimi troponinin kalsiyum duyarlılığını azaltabilir.\nIII. Laktat molekülü yorgunluğun tek ve doğrudan nedenidir.\nKas yorgunluğuyla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Yoğun egzersizde fosfokreatin yıkımıyla biriken inorganik fosfat, çapraz köprülerin güçlü bağlanma durumuna geçişini ve kalsiyum salınımını bozarak kuvveti düşürür. H⁺ birikimi de troponinin kalsiyuma duyarlılığını ve enzim etkinliğini azaltabilir. Laktat ise tek ve doğrudan yorgunluk nedeni değildir; aksine bir yakıt olarak kullanılabilir. Bu nedenle üçüncü ifadeyi içeren seçenekler yanlıştır.",
+     "l": 3,
+     "k": "Kas yorgunluğunun mekanizmaları (Allen ve ark., 2008)"
+    },
+    {
+     "q": "Saatler süren bir dayanıklılık yarışından sonra ertesi gün yeniden yarışacak bir bisikletçi için kas glikojeninin hızla yenilenmesi açısından en uygun beslenme önerisi hangisidir?",
+     "o": [
+      "Glikojen yenilenmesi için 6-8 saat hiç yemek yememek",
+      "Yalnızca yağ ağırlıklı beslenmek",
+      "Yalnızca su içip karbonhidrattan kaçınmak",
+      "Yarıştan hemen sonra, ilk saatlerde karbonhidrat ağırlıklı beslenmeye başlamak",
+      "Karbonhidratı yalnız bir sonraki yarıştan hemen önce almak"
+     ],
+     "a": 3,
+     "e": "Egzersizden hemen sonra glikojen sentaz enziminin etkinliği ve kas hücrelerinin glikoza duyarlılığı yüksektir; ilk saatlerde karbonhidrat alımı glikojenin en hızlı yenilenmesini sağlar. Alımın geciktirilmesi yenilenmeyi yavaşlatır. Yağ ağırlıklı beslenme kas glikojenini yenilemez. Karbonhidratı yalnız yarış öncesine bırakmak, bir günlük toparlanmayı boşa harcar.",
+     "l": 1,
+     "k": "Toparlanmada glikojen yenilenmesi (Ivy, 1988; ISSN)"
+    },
+    {
+     "q": "Aşağıdaki sporculardan hangisinin yarış öncesinde karbonhidrat yüklemesi (glikojen süperkompansasyonu) yapmasından en çok yarar görmesi beklenir?",
+     "o": [
+      "100 m koşucusu",
+      "Halterci",
+      "Maraton koşucusu",
+      "Gülle atıcı",
+      "50 m serbest stil yüzücüsü"
+     ],
+     "a": 2,
+     "e": "Karbonhidrat yüklemesi kas glikojen depolarını normalin üzerine çıkarır; bu, glikojen tükenmesinin performansı sınırladığı yaklaşık 90 dakikadan uzun dayanıklılık etkinliklerinde yarar sağlar. 100 m koşu, halter, gülle ve 50 m yüzme saniyeler süren, büyük ölçüde fosfojen sistemine dayanan etkinliklerdir; glikojen bu sürelerde tükenmez. Ayrıca glikojenle birlikte depolanan su vücut ağırlığını artırabilir.",
+     "l": 1,
+     "k": "Karbonhidrat yüklemesi (Bergström ve ark., 1967)"
+    },
+    {
+     "q": "Kreatin monohidrat takviyesinin performansa en çok katkı sağlaması beklenen antrenman türü hangisidir?",
+     "o": [
+      "İki saatlik sabit tempolu bisiklet",
+      "Maraton koşusu",
+      "Uzun süreli düşük şiddetli yürüyüş",
+      "Aralarında kısa dinlenme olan tekrarlı, kısa süreli maksimal sprintler",
+      "Yavaş tempolu esneklik çalışması"
+     ],
+     "a": 3,
+     "e": "Kreatin takviyesi kastaki fosfokreatin depolarını artırır ve tekrarlar arasındaki yenilenmeyi hızlandırır. Bu nedenle en çok, ATP-PC sistemine dayanan kısa süreli maksimal ve tekrarlı eforlarda (sprint, kuvvet setleri) etkilidir. Uzun süreli aerobik etkinliklerde enerji büyük ölçüde oksidatif yollardan gelir; bu yüzden kreatinin katkısı sınırlıdır ve ağırlık artışı dezavantaj olabilir.",
+     "l": 2,
+     "k": "Kreatin takviyesi ve fosfojen sistemi (ISSN pozisyon bildirgesi)"
+    },
+    {
+     "q": "Yüksek şiddetli bir antrenmandan sonra kan laktatının daha hızlı temizlenmesi için öğretmenin öğrencilere önerebileceği en uygun toparlanma biçimi hangisidir?",
+     "o": [
+      "Hemen yere uzanıp tamamen hareketsiz kalmak",
+      "Sıcak suyla uzun süreli duş",
+      "Yüksek şiddette ikinci bir sprint serisi",
+      "Nefesi tutarak dinlenmek",
+      "Hafif tempolu koşu ya da yürüyüşle aktif toparlanma"
+     ],
+     "a": 4,
+     "e": "Hafif şiddette (kabaca VO₂maks'ın %30-40'ı) yapılan aktif toparlanma, kas kan akımını yüksek tutar ve laktatın kalp ile tip I liflerde yakıt olarak kullanılmasını hızlandırır; laktat pasif dinlenmeye göre daha çabuk temizlenir. Tamamen hareketsiz kalmak temizlenmeyi yavaşlatır ve kanın bacaklarda göllenmesine yol açabilir. Yüksek şiddetli ek yüklenme laktatı yeniden artırır.",
+     "l": 1,
+     "k": "Aktif toparlanma ve laktat temizlenmesi"
+    },
+    {
+     "q": "'Yüksekte yaşa, alçakta antrene ol' (live high – train low) yaklaşımının temel gerekçesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Yüksekte kas glikojenini artırmak",
+      "Alçakta ventilasyonu kalıcı olarak azaltmak",
+      "Yüksekte yaşayarak alyuvar kütlesini artırırken alçakta antrenman şiddetini ve kalitesini koruyabilmek",
+      "Yüksekte antrenman şiddetini artırabilmek",
+      "Kas lifi tipini tip IIx'e dönüştürmek"
+     ],
+     "a": 2,
+     "e": "Yükseltide hipoksi eritropoetin salınımını uyararak alyuvar ve hemoglobin kütlesini artırır; ancak düşük oksijen basıncında antrenman şiddeti düşer. Yüksekte yaşayıp alçakta çalışmak, hematolojik uyumu kazanırken antrenman kalitesini korumayı amaçlar. Yükseltide antrenman şiddeti artmaz, azalır. Glikojen artışı, kalıcı ventilasyon azalması ve lif tipi dönüşümü bu yaklaşımın amacı değildir.",
+     "l": 2,
+     "k": "Yükselti antrenmanı (Levine & Stray-Gundersen, 1997)"
+    },
+    {
+     "q": "Uluslararası Olimpiyat Komitesinin 2014'te tanımladığı ve kadın sporcu üçlüsünü kapsayıp genişleten 'sporda göreceli enerji yetersizliği' (RED-S) kavramının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Aşırı karbonhidrat tüketimi",
+      "Yetersiz uyku dışında hiçbir etken",
+      "Yalnızca kalıtsal kemik hastalıkları",
+      "Aşırı kreatin kullanımı",
+      "Antrenmanın enerji harcamasına göre yetersiz enerji alımı"
+     ],
+     "a": 4,
+     "e": "RED-S, sporcunun beslenmeyle aldığı enerjinin antrenman harcamasından sonra vücudun temel işlevlerine yetmemesi (düşük enerji kullanılabilirliği) sonucu ortaya çıkar. Kadın sporcu üçlüsündeki menstrüel bozukluk ve kemik yoğunluğu kaybının yanında metabolizma, bağışıklık, kalp-damar ve psikolojik işlevleri de etkiler; erkekleri de kapsar. Diğer seçenekler bu sendromun temel nedeni değildir.",
+     "l": 2,
+     "k": "RED-S (IOC Uzlaşı Bildirgesi, 2014)"
+    },
+    {
+     "q": "Borg'un 6-20 algılanan zorluk ölçeğinde öğrencisinin '13 – biraz zor' dediği bir koşu için öğretmen, ölçeğin 10 ile çarpımının kalp atım sayısına yaklaşık karşılık geldiği kuralını kullanıyor. Öğrencinin kalp atım sayısının yaklaşık kaç olması beklenir?",
+     "o": [
+      "113",
+      "150",
+      "130",
+      "65",
+      "200"
+     ],
+     "a": 2,
+     "e": "Borg'un 6-20 ölçeği, sağlıklı genç yetişkinlerde değerin 10 ile çarpılmasının kalp atım sayısına kabaca karşılık gelmesi amacıyla tasarlanmıştır: 13 × 10 = 130 atım/dk (cevap 130). Bu yaklaşım bireysel farklılıklar ve yaş nedeniyle kesin değildir; öğrencilere şiddeti hissetmeyi öğretmek için yararlıdır. 113 ve 150 kuralın yanlış uygulanmasından, 65 ve 200 ise ölçeğin aralığını yanlış yorumlamaktan doğar.",
+     "l": 1,
+     "k": "Algılanan zorluk derecesi (Borg, 1982)"
+    },
+    {
+     "q": "Beden eğitimi öğretmeni, sınıfta nabız sayımı öğretirken öğrencilerine el bileğindeki nabzı başparmakla değil, işaret ve orta parmakla saymalarını söylüyor. Bu uyarının gerekçesi nedir?",
+     "o": [
+      "Başparmakla ölçülen nabzın her zaman yarısı kadar çıkması",
+      "Başparmağın kendi atımı olduğundan ölçümün karışabilmesi",
+      "Başparmağın kan damarlarını tamamen tıkaması",
+      "İşaret parmağının daha sıcak olması",
+      "Nabzın yalnız sol elde ölçülebilmesi"
+     ],
+     "a": 1,
+     "e": "Başparmağın palmar yüzünde belirgin bir arter atımı hissedilebilir; bu nedenle başparmakla ölçüm yapan kişi kendi nabzını da sayabilir ve sonuç güvenilmez olur. İşaret ve orta parmakla radial arter üzerine hafifçe bastırmak önerilir. Başparmakla ölçülen değerin hep yarı çıkması ya da damarın tamamen tıkanması gibi kesin sonuçlar doğru değildir. Nabız iki elde de ölçülebilir.",
+     "l": 1,
+     "k": "Alan eğitimi: nabız ölçümü öğretimi"
+    },
+    {
+     "q": "Öğretmen Ayla Hanım, 9. sınıf öğrencilerinden koşu sırasında 'konuşabiliyorum ama şarkı söyleyemiyorum' düzeyinde kalmalarını istiyor. Bu yönerge, egzersiz şiddetini hangi düzeyde tutmayı amaçlar?",
+     "o": [
+      "Orta şiddet",
+      "Çok hafif şiddet",
+      "Maksimal şiddet",
+      "Supramaksimal şiddet",
+      "Tamamen dinlenik düzey"
+     ],
+     "a": 0,
+     "e": "Konuşma testi, şiddeti ölçüm aracı olmadan izlemenin pratik yoludur: Rahatça şarkı söylenebiliyorsa şiddet hafif, konuşulabiliyor ama şarkı söylenemiyorsa orta, yalnız birkaç kelime söylenebiliyorsa yüksektir. Bu yönerge ventilatuar eşiğin biraz altındaki orta şiddeti hedefler. Maksimal ve supramaksimal şiddette konuşmak neredeyse olanaksızdır; çok hafif şiddette ise şarkı söylemek de mümkündür.",
+     "l": 1,
+     "k": "Alan eğitimi: konuşma testi (ACSM; Foster ve ark.)"
+    },
+    {
+     "q": "Öğretmen Burak Bey, 'enerji sistemleri' kazanımı için üç istasyon kuruyor: 10 saniyelik maksimal sprint, 60 saniyelik tempolu koşu ve 15 dakikalık hafif koşu. Her istasyondan sonra öğrenciler nabızlarını, nefes durumlarını ve yorgunluk hislerini kaydedip tartışıyor. Bu etkinliğin en güçlü yönü aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencilerin VO₂maks değerlerini doğrudan ölçmesi",
+      "Yalnızca en hızlı öğrencinin ödüllendirilmesi",
+      "Öğretmenin konuyu ders kitabından okuyarak anlatması",
+      "Soyut enerji sistemi kavramlarını öğrencinin bedensel deneyimiyle ilişkilendirmesi",
+      "Öğrencilerin kan laktatını ölçmesi"
+     ],
+     "a": 3,
+     "e": "Etkinlik ATP-PC, anaerobik glikoliz ve aerobik sistemin baskın olduğu sürelere uygun görevleri, öğrencinin hissettiği nabız, soluk ve yorgunlukla ilişkilendirir; bu somut yaşantı soyut kavramların anlamlı öğrenilmesini sağlar. Sınıfta VO₂maks ya da laktat doğrudan ölçülmez. Yalnız en hızlıyı ödüllendirmek ve kitaptan okumak etkinliğin özüne aykırıdır.",
+     "l": 2,
+     "k": "Alan eğitimi: deneyime dayalı öğrenme"
+    }
+   ]
+  },
+  {
+   "id": "bes_biyomekanik",
+   "title": "Biyomekanik",
+   "minutes": 25,
+   "kaynak": "ÖSYM ÖABT Beden Eğitimi ve Spor alan bilgisi (biyomekanik); Hall, Basic Biomechanics; Knudson, Fundamentals of Biomechanics; McGinnis, Biomechanics of Sport and Exercise",
+   "summary": [
+    [
+     "Biyomekaniğin alt alanları",
+     "Biyomekanik, mekanik ilkeleri canlı hareketine uygular. Kinematik hareketin biçimini (konum, hız, ivme, açı) kuvvetlere bakmadan, kinetik ise hareketin nedenlerini (kuvvet, tork, impuls) inceler. Statik dengedeki, dinamik ivmeli sistemleri ele alır. Analiz nitel (gözlem) ya da nicel (ölçüm) olabilir."
+    ],
+    [
+     "Doğrusal kinematik",
+     "Skaler büyüklükler (sürat, mesafe, kütle) yalnız büyüklük, vektörler (hız, yer değiştirme, ivme, kuvvet) yön de içerir. Ortalama hız = yer değiştirme / zaman; ivme = hız değişimi / zaman. Dikey atışta tepe yüksekliği h = v₀² / 2g, uçuş süresi 2v₀ / g'dir."
+    ],
+    [
+     "Eğik atış",
+     "Hava direnci yoksa yatay hız sabit, dikey hız yer çekimiyle değişir. Menzil R = v² · sin 2θ / g; eşit yükseklikte en büyük menzil 45°'dedir ve tümler açılar (30°-60°) aynı menzili verir. Atış noktası iniş noktasından yüksekse ideal açı 45°'nin altına düşer; çıkış hızı menzilin en güçlü belirleyicisidir."
+    ],
+    [
+     "Açısal kinematik",
+     "Çizgisel hız v = r · ω, merkezcil ivme a = v² / r'dir. Uzun kol ya da raket aynı açısal hızda uca daha büyük çizgisel hız verir. Virajda merkezcil kuvveti yerden gelen sürtünme sağlar; koşucu bu yüzden içe eğilir."
+    ],
+    [
+     "Doğrusal kinetik",
+     "Newton yasaları: eylemsizlik, F = m · a, etki-tepki. Momentum p = m · v; impuls F · Δt = m · Δv. İnişte temas süresini uzatmak kuvveti azaltır. Çarpışmada toplam momentum korunur; esneklik katsayısı e = √(sekme / bırakma yüksekliği). Sürtünme F = μ · N; statik katsayı kinetikten büyüktür."
+    ],
+    [
+     "İş, güç ve enerji",
+     "İş W = F · d, güç P = W / t; merdiven testinde P = m · g · h / t. Kinetik enerji ½ · m · v², potansiyel enerji m · g · h. Sırıkla atlamada kinetik enerji sırıkta elastik enerjiye, oradan yer çekimi potansiyel enerjisine dönüşür. Yer tepki kuvveti ağırlığı aştığında ivme yukarı yönlüdür."
+    ],
+    [
+     "Açısal kinetik ve kaldıraçlar",
+     "Tork T = F · d⊥; kasın döndürücü bileşeni F · sin θ'dır. Birinci sınıfta destek, ikinci sınıfta yük, üçüncü sınıfta kuvvet ortadadır; MA ikinci sınıfta hep > 1, üçüncü sınıfta hep < 1'dir. Eylemsizlik momenti I = Σ m r²; açısal momentum H = I · ω dış tork yoksa korunur ve havada bölümler arasında aktarılabilir."
+    ],
+    [
+     "Denge ve ağırlık merkezi",
+     "Ağırlık merkezi kütlelerin ağırlıklı ortalama konumudur ve vücut dışında bulunabilir (Fosbury). Stabilite; geniş destek tabanı (özellikle kuvvet doğrultusunda), alçak ağırlık merkezi, izdüşümün tabanın ortasına yakınlığı, büyük kütle ve sürtünmeyle artar."
+    ],
+    [
+     "Akışkanlar mekaniği",
+     "Direnç yüzey, biçim ve dalga direncinden oluşur ve yaklaşık hızın karesiyle artar. Kaldırma kuvveti hava akımına diktir ve hücum açısına bağlıdır. Magnus etkisi dönen topun sapmasını açıklar: topspin topu aşağı, backspin yukarı yönde etkiler."
+    ],
+    [
+     "Spor hareketlerinin analizi",
+     "Hızlı atış ve vuruşlarda proksimalden distale ardışık segment hareketi, itme hareketlerinde eşzamanlı hareket görülür. Germe-kısalma döngüsü çömelmeli sıçramayı güçlendirir. Knudson modelinde nitel analiz hazırlık, gözlem, değerlendirme/teşhis ve müdahale aşamalarıyla yapılır; önce hareketin temelini bozan kritik hata düzeltilir."
+    ]
+   ],
+   "mustKnow": [
+    "Kinematik hareketin biçimi, kinetik nedenidir; hız-ivme-yer değiştirme vektör, sürat-mesafe skalerdir.",
+    "Dikey atış: h = v₀² / 2g; uçuş süresi = 2v₀ / g.",
+    "Menzil R = v² · sin 2θ / g; eşit yükseklikte en iyi 45°, tümler açılar aynı menzili verir.",
+    "v = r · ω; merkezcil ivme a = v² / r.",
+    "İmpuls F · Δt = m · Δv; temas süresini uzatmak kuvveti azaltır.",
+    "Çarpışmada toplam momentum korunur; e = √(sekme / bırakma).",
+    "KE = ½ m v²; güç = m g h / t; F_sürtünme = μ · N.",
+    "Tork = F · d⊥; döndürücü bileşen F · sin θ.",
+    "MA: ikinci sınıf > 1, üçüncü sınıf < 1, birinci sınıf değişken.",
+    "H = I · ω korunur; toplanınca I azalır, ω artar.",
+    "Stabilite: geniş taban, alçak ağırlık merkezi, izdüşüm tabanın içinde.",
+    "Direnç ∝ v²; Magnus etkisi dönen topun sapması; nitel analiz: hazırlık-gözlem-teşhis-müdahale."
+   ],
+   "haps": [
+    {
+     "f": "Eğik atışta menzil formülü ve tümler açılar?",
+     "b": "R = v² · sin 2θ / g. 45° en uzak (eşit yükseklik). 30° ve 60° aynı menzil; 60° daha yüksek ve uzun uçuş. Atış noktası yüksekse ideal açı < 45°.",
+     "hot": true
+    },
+    {
+     "f": "İmpuls-momentum ve inişte diz bükme?",
+     "b": "F · Δt = m · Δv. Momentum değişimi sabitken temas süresi uzarsa ortalama kuvvet azalır: diz bükerek iniş, kalın minder, kask içi köpük.",
+     "hot": true
+    },
+    {
+     "f": "Kaldıraç sınıfları ve mekanik avantaj?",
+     "b": "1. sınıf: destek ortada (baş dengesi), MA değişken. 2. sınıf: yük ortada (parmak ucunda yükselme), MA > 1. 3. sınıf: kuvvet ortada (dirsek fleksiyonu), MA < 1, hız kazancı."
+    },
+    {
+     "f": "Açısal momentum korunumu?",
+     "b": "H = I · ω. Kollar kapanınca I azalır, ω artar (patende piruet, dalışta toplanma). Havada toplam H değişmez ama bölümler arasında aktarılabilir."
+    },
+    {
+     "f": "Stabiliteyi artıran etkenler?",
+     "b": "Geniş destek tabanı (kuvvet doğrultusunda), alçak ağırlık merkezi, izdüşümün tabanın merkezine yakınlığı, büyük kütle, yüksek sürtünme."
+    },
+    {
+     "f": "Direnç türleri ve hız ilişkisi?",
+     "b": "Yüzey (pürüzlülük → tıraş), biçim (pozisyon → akıcı duruş), dalga (yüzeyde). Direnç ∝ v²; hız 2 kat → direnç 4 kat, güç ~8 kat."
+    },
+    {
+     "f": "Magnus etkisi?",
+     "b": "Dönen top bir tarafta havayı hızlandırır, basınç düşer, top o yöne sapar. Topspin: aşağı kuvvet, dik iniş. Backspin: yukarı kuvvet, uzun uçuş."
+    },
+    {
+     "f": "Knudson nitel analiz modeli?",
+     "b": "Hazırlık → gözlem → değerlendirme/teşhis → müdahale. Önce güvenlik ve hareketin temelini bozan kritik hata düzeltilir."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Aşağıdaki büyüklüklerden hangisi vektörel bir büyüklüktür?",
+     "o": [
+      "Sürat",
+      "Kütle",
+      "Mesafe",
+      "İvme",
+      "Zaman"
+     ],
+     "a": 3,
+     "e": "Vektörel büyüklüklerin hem büyüklüğü hem yönü vardır; ivme, hızdaki değişimin yönünü de içerdiği için vektördür. Hız, yer değiştirme, kuvvet ve momentum da vektörel büyüklüklerdir. Sürat yalnız büyüklük bildiren skaler karşılıktır (yönsüz hız). Kütle, mesafe ve zaman da yalnız sayısal değerle ifade edilen skaler büyüklüklerdir.",
+     "l": 1,
+     "k": "Kinematik: skaler ve vektörel büyüklükler (Hall, Basic Biomechanics)"
+    },
+    {
+     "q": "Bir atlet 400 m'lik pistte tam bir turu 80 saniyede koşup başladığı noktaya dönüyor. Atletin ortalama sürati ve ortalama hızı (velocity) sırasıyla kaçtır?",
+     "o": [
+      "5 m/s ve 5 m/s",
+      "0 m/s ve 5 m/s",
+      "80 m/s ve 0 m/s",
+      "0,2 m/s ve 0 m/s",
+      "5 m/s ve 0 m/s"
+     ],
+     "a": 4,
+     "e": "Ortalama sürat, alınan toplam yolun zamana oranıdır: 400 / 80 = 5 m/s (cevap 5 ve 0). Ortalama hız ise yer değiştirmenin zamana oranıdır; atlet başladığı noktaya döndüğü için yer değiştirme sıfırdır, dolayısıyla ortalama hız da 0 m/s'dir. İki değeri eşit sanmak mesafe ile yer değiştirmeyi karıştırmaktır. 0,2 değeri bölmeyi ters yapmaktan doğar.",
+     "l": 1,
+     "k": "Mesafe-yer değiştirme, sürat-hız ayrımı"
+    },
+    {
+     "q": "100 m'yi 12,5 saniyede koşan bir öğrencinin ortalama sürati kaç m/s'dir?",
+     "o": [
+      "12,5",
+      "1,25",
+      "0,125",
+      "80",
+      "8"
+     ],
+     "a": 4,
+     "e": "Ortalama sürat, alınan yolun geçen süreye bölünmesiyle bulunur: 100 / 12,5 = 8 m/s (cevap 8). 12,5 sürenin kendisidir; 0,125 ve 1,25 ise bölme işlemini ters yapmaktan ya da virgülü yanlış koymaktan doğar. Sprintte anlık hız ortalamadan farklıdır: başlangıçta düşük, orta bölümde en yüksek, bitişe doğru genellikle hafifçe düşen bir hız eğrisi görülür.",
+     "l": 1,
+     "k": "Doğrusal kinematik: ortalama sürat"
+    },
+    {
+     "q": "Start sonrası duran hâlden 4 saniyede 10 m/s hıza ulaşan sprinterin bu süredeki ortalama ivmesi kaç m/s²'dir?",
+     "o": [
+      "2,5",
+      "40",
+      "0,4",
+      "10",
+      "14"
+     ],
+     "a": 0,
+     "e": "Ortalama ivme, hızdaki değişimin geçen süreye oranıdır: a = (10 − 0) / 4 = 2,5 m/s² (cevap 2,5). 40 hız ile sürenin çarpımı, 0,4 ise bölmenin ters yapılmasıdır. 10 son hızın kendisidir ve ivme değildir. 14 toplama hatasıdır. Gerçek sprintte ivme ilk adımlarda en büyüktür ve hız arttıkça azalır; ortalama ivme bu değişimi gizler.",
+     "l": 1,
+     "k": "Doğrusal kinematik: ivme"
+    },
+    {
+     "q": "Dikey sıçramada yerden 3 m/s dikey hızla ayrılan bir voleybolcunun ağırlık merkezi en fazla kaç metre yükselir? (g = 10 m/s², hava direnci ihmal)",
+     "o": [
+      "0,30",
+      "0,90",
+      "0,45",
+      "1,50",
+      "0,15"
+     ],
+     "a": 2,
+     "e": "Yükselen cismin tepe noktasında dikey hızı sıfırdır; v² = v₀² − 2gh bağıntısından h = v₀² / 2g = 3² / (2 × 10) = 9 / 20 = 0,45 m bulunur (cevap 0,45). 0,30 hızı g'ye bölmekten (yükselme süresi), 0,90 ise 2 ile bölmeyi unutmaktan doğar. Yükseklik hızın karesiyle orantılı olduğundan kalkış hızındaki küçük artış sıçrama yüksekliğini belirgin biçimde artırır.",
+     "l": 2,
+     "k": "Dikey atış: v² = v₀² − 2gh"
+    },
+    {
+     "q": "Trampolinden 4 m/s dikey hızla ayrılan bir çocuğun aynı yüksekliğe geri inene kadar havada kaldığı süre kaç saniyedir? (g = 10 m/s², hava direnci ihmal)",
+     "o": [
+      "0,4",
+      "1,6",
+      "2,5",
+      "4,0",
+      "0,8"
+     ],
+     "a": 4,
+     "e": "Yükselme süresi t = v₀ / g = 4 / 10 = 0,4 s'dir. Hava direnci ihmal edildiğinde iniş süresi yükselme süresine eşittir; toplam uçuş süresi 2 × 0,4 = 0,8 s olur (cevap 0,8). 0,4 yalnız çıkış süresidir; iniş unutulmuştur. 2,5 ise g'yi hıza bölmekten doğan bir çeldiricidir. Simetrik eğik atışta bu ilke yatay menzil hesabında da kullanılır.",
+     "l": 2,
+     "k": "Dikey atışta uçuş süresi"
+    },
+    {
+     "q": "Hava direnci ihmal edildiğinde aynı yükseklikten 10 m/s hızla ve yatayla 45° açıyla atılan bir topun yatay menzili kaç metredir? (g = 10 m/s², R = v² · sin 2θ / g)",
+     "o": [
+      "5",
+      "10",
+      "20",
+      "7,1",
+      "14,1"
+     ],
+     "a": 1,
+     "e": "Formülde v² = 100, sin 2θ = sin 90° = 1'dir: R = 100 × 1 / 10 = 10 m (cevap 10). 5 m, sin 2θ yerine sin θ'yı yarım alıp karıştırmaktan, 20 m formüldeki g'yi yarıya indirmekten doğar. 7,1 ve 14,1 değerleri sin 45° ≈ 0,707'yi yanlış yerde kullanmaktan kaynaklanır. Atış ve iniş noktaları aynı yükseklikteyse en büyük menzil 45°'de elde edilir.",
+     "l": 2,
+     "k": "Eğik atış menzili (Hall, Basic Biomechanics)"
+    },
+    {
+     "q": "Hava direnci ihmal edildiğinde, atış ve iniş yükseklikleri eşit olan bir cisim aynı hızla bir kez 30°, bir kez 60° açıyla atılıyor. Bu iki atışla ilgili hangisi doğrudur?",
+     "o": [
+      "30°'lik atış her zaman daha uzağa gider.",
+      "60°'lik atış her zaman daha uzağa gider.",
+      "Yatay menziller eşittir; 60°'lik atışta cisim daha yükseğe çıkar ve havada daha uzun kalır.",
+      "İki atışın uçuş süreleri eşittir.",
+      "İki atışın tepe yükseklikleri eşittir."
+     ],
+     "a": 2,
+     "e": "Menzil sin 2θ ile orantılıdır; sin 60° ile sin 120° eşit olduğundan 30° ve 60° gibi toplamı 90° olan açılar aynı menzili verir. Ancak 60°'lik atışta dikey hız bileşeni daha büyüktür, bu yüzden cisim daha yükseğe çıkar ve havada daha uzun kalır. 30°'lik atışta ise yatay hız daha büyük ama uçuş süresi kısadır. Sürelerin ve tepe yüksekliklerinin eşit olduğunu söyleyen seçenekler yanlıştır.",
+     "l": 3,
+     "k": "Eğik atış: tümler açılar"
+    },
+    {
+     "q": "Golf sopasının başı, omuz dönme ekseninden 1,5 m uzakta ve vuruş anında 30 rad/s açısal hızla dönmektedir. Sopa başının çizgisel hızı kaç m/s'dir?",
+     "o": [
+      "45",
+      "20",
+      "31,5",
+      "0,05",
+      "450"
+     ],
+     "a": 0,
+     "e": "Dönen bir noktanın çizgisel hızı v = r · ω bağıntısıyla bulunur: 1,5 × 30 = 45 m/s (cevap 45). 20 açısal hızın yarıçapa bölünmesinden, 0,05 ise yarıçapın açısal hıza bölünmesinden doğar. 31,5 toplama hatasıdır. Bu ilke, uzun sopa ve raketlerle ya da dirseği uzatarak vurmanın neden daha yüksek uç hızı sağladığını açıklar; ancak uzun kol aynı zamanda eylemsizlik momentini artırır.",
+     "l": 2,
+     "k": "Açısal-çizgisel hız ilişkisi: v = rω"
+    },
+    {
+     "q": "200 m koşusunda yarıçapı 32 m olan virajı 8 m/s hızla koşan bir sprinterin merkezcil ivmesi kaç m/s²'dir?",
+     "o": [
+      "2",
+      "4",
+      "0,25",
+      "256",
+      "40"
+     ],
+     "a": 0,
+     "e": "Dairesel yolda hareket eden cisme merkeze yönelik ivme a = v² / r ile bulunur: 8² / 32 = 64 / 32 = 2 m/s² (cevap 2). 0,25 hızı kare almadan yarıçapa bölmekten, 4 ise karesini alıp 16'ya bölmekten doğar. 256 hız karesini 4 ile çarpmaktır. Merkezcil kuvvet ayaklarla yere uygulanan sürtünmeyle sağlanır; sprinter bu yüzden virajda gövdesini içe doğru eğer.",
+     "l": 3,
+     "k": "Merkezcil ivme ve kuvvet"
+    },
+    {
+     "q": "0,45 kg kütleli bir futbol topu 0,01 s süren bir vuruşla duran hâlden 20 m/s hıza çıkarılıyor. Topa uygulanan ortalama kuvvet kaç newtondur?",
+     "o": [
+      "9",
+      "90",
+      "900",
+      "4500",
+      "2000"
+     ],
+     "a": 2,
+     "e": "İmpuls-momentum ilişkisine göre F · Δt = m · Δv. Momentum değişimi 0,45 × 20 = 9 kg·m/s'dir; bunu temas süresine bölünce F = 9 / 0,01 = 900 N bulunur (cevap 900). 9 momentum değişiminin kendisidir. 90 ve 4500 temas süresini yanlış basamakta almaktan, 2000 ise kütleyi hesaba katmamaktan doğar. Kısa temas süresi, aynı momentum değişimi için büyük kuvvet gerektirir.",
+     "l": 2,
+     "k": "İmpuls-momentum ilişkisi"
+    },
+    {
+     "q": "Kütlesi 80 kg olan bir ragbi oyuncusu 5 m/s hızla koşmaktadır. Oyuncunun doğrusal momentumu kaç kg·m/s'dir?",
+     "o": [
+      "400",
+      "85",
+      "16",
+      "1000",
+      "2000"
+     ],
+     "a": 0,
+     "e": "Doğrusal momentum kütle ile hızın çarpımıdır: p = m · v = 80 × 5 = 400 kg·m/s (cevap 400). 85 toplama, 16 bölme hatasıdır. 1000 kinetik enerjiyi (½ · 80 · 5² = 1000 J) momentumla karıştırmaktan, 2000 ise ½ katsayısını unutup m · v² hesaplamaktan doğar. Momentum vektördür; yönü hız yönüyle aynıdır.",
+     "l": 1,
+     "k": "Doğrusal momentum"
+    },
+    {
+     "q": "4 m/s hızla koşan 90 kg'lık bir oyuncu, duran 60 kg'lık rakibini yakalıyor ve ikisi birlikte hareket ediyor. Yerle sürtünme ihmal edilirse ikilinin çarpışmadan hemen sonraki ortak hızı kaç m/s'dir?",
+     "o": [
+      "4,0",
+      "2,4",
+      "1,6",
+      "6,0",
+      "3,0"
+     ],
+     "a": 1,
+     "e": "Dış kuvvet ihmal edildiğinde toplam momentum korunur: 90 × 4 + 60 × 0 = (90 + 60) · v. Buradan v = 360 / 150 = 2,4 m/s bulunur (cevap 2,4). 4,0 kütle artışını hesaba katmamaktır. 1,6 ise momentumu yanlışlıkla 60 kg'lık oyuncuya göre hesaplamaktan doğar. Hızın azalmasına karşın toplam momentum aynı kalır; kinetik enerjinin bir bölümü ise ısı, ses ve deformasyona dönüşür.",
+     "l": 3,
+     "k": "Momentumun korunumu: esnek olmayan çarpışma"
+    },
+    {
+     "q": "1,0 m yükseklikten sert zemine bırakılan bir basketbol topu 0,64 m'ye kadar sekiyor. Topla zemin arasındaki esneklik (restitüsyon) katsayısı kaçtır?",
+     "o": [
+      "0,8",
+      "0,64",
+      "0,36",
+      "1,56",
+      "0,41"
+     ],
+     "a": 0,
+     "e": "Düşürme testinde esneklik katsayısı e = √(sekme yüksekliği / bırakma yüksekliği) ile bulunur: √(0,64 / 1,0) = 0,8 (cevap 0,8). 0,64 yüksekliklerin oranıdır ama karekökü alınmamıştır. 0,36 kayıp oranıdır. 1,56 oranı ters kurmaktan doğar; e 1'den büyük olamaz. Katsayı top basıncına, zemine ve sıcaklığa bağlıdır; bu nedenle basketbol federasyonları topun sekme yüksekliğini standartlaştırır.",
+     "l": 3,
+     "k": "Esneklik (restitüsyon) katsayısı"
+    },
+    {
+     "q": "Ağırlığı 700 N olan bir hentbolcu ile zemin arasındaki statik sürtünme katsayısı 0,6'dır. Oyuncu ayağı kaymadan yere en fazla kaç N yatay kuvvet uygulayabilir?",
+     "o": [
+      "700",
+      "1167",
+      "116",
+      "420",
+      "0,6"
+     ],
+     "a": 3,
+     "e": "En büyük statik sürtünme kuvveti, statik sürtünme katsayısı ile dik tepki kuvvetinin çarpımıdır: 0,6 × 700 = 420 N (cevap 420). Bu değer aşıldığında ayak kayar. 700 ağırlığın kendisidir. 1167 bölmeyi ters yapmaktan doğar. Kinetik sürtünme katsayısı statik katsayıdan küçüktür; bu yüzden kayma başladıktan sonra hareketi sürdürmek, başlatmaktan daha az kuvvet gerektirir.",
+     "l": 1,
+     "k": "Sürtünme: F = μ · N"
+    },
+    {
+     "q": "Jimnastik salonunda atlama sonrası inişlerde kalın minder kullanılmasının biyomekanik gerekçesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Temas süresini ve alanı artırarak aynı momentum değişiminde etkiyen kuvveti ve basıncı azaltmak",
+      "Sporcunun kütlesini azaltmak",
+      "Yer çekimi ivmesini azaltmak",
+      "Momentum değişimini artırmak",
+      "Sürtünme katsayısını sıfıra indirmek"
+     ],
+     "a": 0,
+     "e": "İnişte sporcunun momentumu sıfırlanmak zorundadır; bu değişim sabittir. Yumuşak minder temas süresini uzatır ve F · Δt = m · Δv bağıntısına göre ortalama kuvveti azaltır. Ayrıca kuvveti daha geniş alana yayarak basıncı (basınç = kuvvet / alan) düşürür. Minder kütleyi ya da yer çekimini değiştirmez; momentum değişimini de artırmaz.",
+     "l": 1,
+     "k": "İmpuls ve basınç: koruyucu ekipman"
+    },
+    {
+     "q": "Kütlesi 70 kg olan bir öğretmen 3 m yükseklikteki merdiveni 2 saniyede koşarak çıkıyor. Yer çekimine karşı yaptığı işin ortalama gücü kaç vattır? (g = 10 m/s²)",
+     "o": [
+      "2100",
+      "1050",
+      "105",
+      "420",
+      "4200"
+     ],
+     "a": 1,
+     "e": "Yapılan iş potansiyel enerjideki artıştır: W = m · g · h = 70 × 10 × 3 = 2100 J. Güç işin süreye oranıdır: P = 2100 / 2 = 1050 W (cevap 1050). 2100 güç değil iştir; süreye bölünmemiştir. 105 g'yi ihmal etmekten, 420 ve 4200 ise yükseklik ve süreyi yanlış yerde kullanmaktan doğar. Margaria-Kalamen basamak testi bu ilkeye dayanır.",
+     "l": 2,
+     "k": "İş-güç: P = mgh / t (Margaria-Kalamen)"
+    },
+    {
+     "q": "Kütlesi 60 kg olan bir sprinter 10 m/s hızla koşmaktadır. Sprinterin kinetik enerjisi kaç joule'dür?",
+     "o": [
+      "3000",
+      "600",
+      "6000",
+      "300",
+      "30"
+     ],
+     "a": 0,
+     "e": "Kinetik enerji KE = ½ · m · v² ile hesaplanır: 0,5 × 60 × 10² = 0,5 × 60 × 100 = 3000 J (cevap 3000). 600 momentumdur (m · v), 6000 ½ katsayısını unutmaktan, 300 ise hızın karesini almamaktan doğar. Hızın karesiyle orantılı olduğu için hız iki katına çıkınca kinetik enerji dört katına çıkar; çarpışma yaralanmalarının hızla hızla artmasının nedeni budur.",
+     "l": 1,
+     "k": "Kinetik enerji"
+    },
+    {
+     "q": "Sırıkla atlamada koşu, sırığın bükülmesi ve çıtanın üstüne yükselme evrelerindeki enerji dönüşümü hangi seçenekte doğru sıralanmıştır?",
+     "o": [
+      "Yer çekimi potansiyel enerjisi → kinetik enerji → ısı enerjisi",
+      "Kinetik enerji → sırıkta elastik potansiyel enerji → yer çekimi potansiyel enerjisi",
+      "Elastik enerji → kinetik enerji → elastik enerji",
+      "Isı enerjisi → kinetik enerji → elastik enerji",
+      "Kinetik enerji → ısı enerjisi → yer çekimi potansiyel enerjisi"
+     ],
+     "a": 1,
+     "e": "Koşuyla kazanılan kinetik enerji, sırık yere takılıp büküldüğünde sırıkta elastik (gerilme) potansiyel enerji olarak depolanır; sırık düzleşirken bu enerji atleti yukarı taşır ve yer çekimi potansiyel enerjisine dönüşür. Bu yüzden yaklaşma hızı sırıkla atlama performansının en güçlü belirleyicisidir. Isının ara evre gösterildiği seçenekler kayıpları ana dönüşüm sanmaktadır.",
+     "l": 2,
+     "k": "Mekanik enerjinin dönüşümü"
+    },
+    {
+     "q": "Kuvvet platformu üzerinde dikey sıçramaya hazırlanan 70 kg'lık bir sporcunun itiş sırasında bir anda yere uyguladığı dikey kuvvet ve buna karşılık gelen yer tepki kuvveti 1400 N'dir. Bu anda sporcunun dikey ivmesi kaç m/s²'dir? (g = 10 m/s²)",
+     "o": [
+      "20 (yukarı)",
+      "10 (yukarı)",
+      "10 (aşağı)",
+      "0",
+      "2 (yukarı)"
+     ],
+     "a": 1,
+     "e": "Sporcuya iki dikey kuvvet etkir: yukarı yönlü yer tepki kuvveti (1400 N) ve aşağı yönlü ağırlık (70 × 10 = 700 N). Net kuvvet 1400 − 700 = 700 N yukarıdır; a = 700 / 70 = 10 m/s² yukarı (cevap 10). 20, ağırlığı çıkarmayı unutmaktan doğar. Sıfır ivme yer tepki kuvvetinin ağırlığa eşit olduğu duruş anına aittir. İvme, yer tepki kuvveti ağırlığı aştıkça yukarı yönlüdür.",
+     "l": 3,
+     "k": "Yer tepki kuvveti ve Newton'un ikinci yasası"
+    },
+    {
+     "q": "Dirsek ekleminden 4 cm uzaklıkta, kemiğe dik açıyla 500 N kuvvet uygulayan bir kasın eklem çevresinde oluşturduğu tork kaç N·m'dir?",
+     "o": [
+      "2000",
+      "20",
+      "125",
+      "504",
+      "12,5"
+     ],
+     "a": 1,
+     "e": "Tork, kuvvetle bu kuvvetin dönme eksenine olan dik uzaklığının (moment kolu) çarpımıdır. Önce birim çevrilir: 4 cm = 0,04 m. T = 500 × 0,04 = 20 N·m (cevap 20). 2000, santimetreyi metreye çevirmeden çarpmaktan doğar. 125 ve 12,5 bölme hatalarıdır. Kas tutunma noktası eklemin yakınında olduğu için büyük kas kuvvetleri görece küçük torklar üretir.",
+     "l": 1,
+     "k": "Tork: T = F · d⊥"
+    },
+    {
+     "q": "Bir kas 800 N kuvvetle ve kemikle 30° açı yaparak çekmektedir. Bu kuvvetin kemiği döndüren (dik) bileşeni kaç N'dir? (sin 30° = 0,5; cos 30° ≈ 0,87)",
+     "o": [
+      "696",
+      "800",
+      "1600",
+      "267",
+      "400"
+     ],
+     "a": 4,
+     "e": "Kas kuvveti iki bileşene ayrılır: kemiğe dik olan döndürücü bileşen F · sin θ = 800 × 0,5 = 400 N (cevap 400), kemik boyunca uzanan bileşen ise F · cos θ ≈ 696 N'dir. Çekme açısı küçükken kuvvetin büyük bölümü eklemi sıkıştırıcı ya da stabilize edici bileşene gider. Çekme açısı 90°'ye yaklaştıkça döndürücü bileşen büyür; kasın en etkili açısı budur.",
+     "l": 3,
+     "k": "Kasın çekme açısı ve kuvvet bileşenleri"
+    },
+    {
+     "q": "Başın atlantooksipital eklem çevresinde öne düşmesine karşı boyun ekstansörlerinin başı dik tutması hangi kaldıraç sınıfına örnektir?",
+     "o": [
+      "İkinci sınıf",
+      "Üçüncü sınıf",
+      "Birinci sınıf",
+      "Dördüncü sınıf",
+      "Kaldıraç değildir"
+     ],
+     "a": 2,
+     "e": "Birinci sınıf kaldıraçta destek noktası kuvvet ile yükün arasındadır. Başın dengelenmesinde destek atlantooksipital eklem, yük başın önde kalan ağırlık merkezi, kuvvet ise eklemin arkasına tutunan boyun ekstansörleridir. İkinci sınıfta yük, üçüncü sınıfta kuvvet ortadadır. Dördüncü sınıf kaldıraç tanımlanmamıştır; vücuttaki eklem-kemik-kas sistemleri kaldıraç ilkesine göre çalışır.",
+     "l": 1,
+     "k": "Kaldıraç sınıfları (Hall, Basic Biomechanics)"
+    },
+    {
+     "q": "I. Üçüncü sınıf kaldıraçlarda mekanik avantaj her zaman 1'den küçüktür.\nII. İkinci sınıf kaldıraçlarda mekanik avantaj her zaman 1'den büyüktür.\nIII. Birinci sınıf kaldıraçlarda mekanik avantaj destek noktasının konumuna göre 1'den büyük, küçük ya da 1'e eşit olabilir.\nYukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I, II ve III",
+      "II ve III",
+      "Yalnız III"
+     ],
+     "a": 2,
+     "e": "Mekanik avantaj, kuvvet kolunun yük koluna oranıdır. Üçüncü sınıfta kuvvet ortada olduğundan kuvvet kolu yük kolundan hep kısadır (MA < 1); kuvvetten kaybedilir, hız ve hareket genişliği kazanılır. İkinci sınıfta yük ortadadır ve kuvvet kolu hep uzundur (MA > 1). Birinci sınıfta destek ortada olduğundan oran destek noktasının konumuna göre değişir. Üç ifade de doğrudur.",
+     "l": 3,
+     "k": "Kaldıraçlar ve mekanik avantaj"
+    },
+    {
+     "q": "Birinci sınıf bir kaldıraçta 100 N'lik yük destek noktasından 0,3 m uzaktadır. Kuvvet kolu 0,05 m ise sistemi dengede tutmak için gereken kas kuvveti kaç N'dir?",
+     "o": [
+      "16,7",
+      "150",
+      "1500",
+      "600",
+      "5"
+     ],
+     "a": 3,
+     "e": "Dengede torklar eşittir: F × kuvvet kolu = yük × yük kolu. F × 0,05 = 100 × 0,3 = 30 N·m; buradan F = 30 / 0,05 = 600 N bulunur (cevap 600). 16,7 oranı ters kurmaktan doğar. Bu örnek, vücuttaki kısa kuvvet kollarının neden kaslardan yükün katları kadar kuvvet istediğini gösterir; buna karşılık kaslar küçük kısalmayla uçta büyük hareket ve hız sağlar.",
+     "l": 2,
+     "k": "Kaldıraçlarda denge: F₁ · d₁ = F₂ · d₂"
+    },
+    {
+     "q": "Sprinterlerin salınım evresinde dizlerini keskin biçimde bükerek topuklarını kalçaya yaklaştırmasının biyomekanik yararı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bacağın kütlesini azaltmak",
+      "Yer tepki kuvvetini artırmak",
+      "Bacağın kalça eksenine göre eylemsizlik momentini azaltarak bacağın daha hızlı öne salınmasını sağlamak",
+      "Hava direncini artırmak",
+      "Ağırlık merkezini yükseltmek"
+     ],
+     "a": 2,
+     "e": "Eylemsizlik momenti kütlenin dönme eksenine uzaklığının karesiyle artar (I = Σ m r²). Dizi bükmek bacağın kütlesini kalça eksenine yaklaştırır ve eylemsizlik momentini azaltır; aynı kas torkuyla bacak daha büyük açısal ivme kazanarak öne daha hızlı salınır. Kütle değişmez; yer tepki kuvveti duruş evresiyle, hava direnci gövde konumuyla ilgilidir.",
+     "l": 2,
+     "k": "Eylemsizlik momenti (Hall)"
+    },
+    {
+     "q": "Buz pateni sporcusu kolları açıkken eylemsizlik momenti 3,0 kg·m² ve açısal hızı 2 rad/s ile dönüyor. Kollarını gövdesine çekince eylemsizlik momenti 1,0 kg·m²'ye düşüyor. Sürtünme ihmal edilirse yeni açısal hızı kaç rad/s olur?",
+     "o": [
+      "2",
+      "6",
+      "0,67",
+      "1,5",
+      "3"
+     ],
+     "a": 1,
+     "e": "Dış tork olmadığında açısal momentum (H = I · ω) korunur: 3,0 × 2 = 1,0 × ω₂, buradan ω₂ = 6 rad/s bulunur (cevap 6). 2 rad/s açısal hızın değişmediğini sanmaktır. 0,67 bağıntıyı ters kurmaktan doğar. Eylemsizlik momenti üçte bire inince açısal hız üç katına çıkar; dalış ve jimnastikte toplanma ile açılma bu ilkeyle dönüş hızını denetler.",
+     "l": 2,
+     "k": "Açısal momentumun korunumu"
+    },
+    {
+     "q": "Havadaki bir dalgıçla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Havada kollarını çevirerek toplam açısal momentumunu artırabilir.",
+      "Havadayken toplam açısal momentumu değişmez, ancak bir eksendeki momentumu vücut bölümleri arasında aktararak vida dönüşü başlatabilir.",
+      "Havada toplanarak açısal momentumunu artırır.",
+      "Tramplenden ayrılırken açısal momentum kazanamaz.",
+      "Ağırlık merkezinin izlediği yol havada vücut hareketleriyle değiştirilebilir."
+     ],
+     "a": 1,
+     "e": "Havada yer çekimi ağırlık merkezinden geçtiği için tork üretmez; toplam açısal momentum korunur. Toplanma momentumu değil eylemsizlik momentini azaltarak dönüş hızını artırır. Ancak kol ve kalça asimetrik hareketleri vücudu eğerek momentumun bir bölümünü uzun eksene aktarabilir ve havada vida dönüşü başlatılabilir. Açısal momentum tramplenden ayrılırken kazanılır. Ağırlık merkezinin parabolik yolu havada değiştirilemez.",
+     "l": 3,
+     "k": "Havada açısal momentumun aktarımı (Hall; Frohlich)"
+    },
+    {
+     "q": "Bir cismin doğrusal hareket yerine dönerek hareket etmesi için ona uygulanan kuvvetin hangi özelliği taşıması gerekir?",
+     "o": [
+      "Ağırlık merkezinden geçmeyen (eksantrik) bir doğrultuda uygulanması",
+      "Ağırlık merkezinden geçmesi",
+      "Yalnızca yer çekimi yönünde olması",
+      "Cismin ağırlığından küçük olması",
+      "Sürtünmesiz bir yüzeyde uygulanması"
+     ],
+     "a": 0,
+     "e": "Ağırlık merkezinden geçen (merkezî) kuvvet yalnız doğrusal ivme oluşturur. Kuvvet ağırlık merkezinden geçmezse bir moment kolu oluşur ve tork meydana gelir; cisim hem öteleme hem dönme yapar. Jimnastikte geriye salto için sıçramada kuvveti ağırlık merkezinin önünden uygulamak bu ilkeye dayanır. Kuvvetin büyüklüğü ve yüzey sürtünmesi dönmenin başlamasını belirlemez.",
+     "l": 1,
+     "k": "Eksantrik kuvvet ve tork"
+    },
+    {
+     "q": "Yüksek atlamada Fosbury tekniğinin geleneksel tekniklere göre üstünlüğü biyomekanik açıdan en iyi nasıl açıklanır?",
+     "o": [
+      "Atletin kütlesini azaltır.",
+      "Atletin havada yer çekiminden etkilenmemesini sağlar.",
+      "Açısal momentumun korunumunu ortadan kaldırır.",
+      "Kalkış hızını gereksiz kılar.",
+      "Gövde çıtanın üstünde yay biçiminde büküldüğü için ağırlık merkezi çıtanın altından ya da çok yakınından geçebilir."
+     ],
+     "a": 4,
+     "e": "Ağırlık merkezi vücudun dışında da bulunabilir. Fosbury tekniğinde sırt çıtanın üstünde yay gibi bükülür; vücut bölümleri sırayla çıtayı geçerken ağırlık merkezi çıtanın altından ya da çok yakınından geçebilir. Böylece aynı kalkış hızıyla daha yüksek çıta aşılabilir. Teknik kütleyi, yer çekimini ya da korunum yasalarını değiştirmez; kalkış hızı yine belirleyicidir.",
+     "l": 2,
+     "k": "Ağırlık merkezi ve yüksek atlama"
+    },
+    {
+     "q": "Güreşçi Efe, rakibi kendisini önden geriye doğru itmeye çalışırken ayaklarından birini geriye alarak ayaklarını ön-arka doğrultuda açıyor ve dizlerini bükerek alçalıyor. Efe'nin bu davranışı hangi denge ilkelerine dayanır?",
+     "o": [
+      "Destek tabanını daraltmak ve ağırlık merkezini yükseltmek",
+      "Kütlesini azaltmak",
+      "Ağırlık merkezinin izdüşümünü destek tabanının dışına çıkarmak",
+      "Sürtünmeyi azaltmak",
+      "Destek tabanını kuvvet doğrultusunda genişletmek ve ağırlık merkezini alçaltmak"
+     ],
+     "a": 4,
+     "e": "Durağan denge; destek tabanının genişliği, ağırlık merkezinin yüksekliği, ağırlık merkezinin izdüşümünün destek tabanı içindeki konumu, kütle ve sürtünmeyle artar. Destek tabanını özellikle gelen kuvvet doğrultusunda genişletmek ve alçalmak devrilmeye karşı direnci artırır. Destek tabanını daraltmak, ağırlık merkezini yükseltmek ya da izdüşümü dışarı taşımak dengeyi bozar.",
+     "l": 2,
+     "k": "Denge ve stabilite ilkeleri (Hall)"
+    },
+    {
+     "q": "Yatay bir çubuk üzerinde 40 kg'lık kütle 0,5 m'de, 20 kg'lık kütle 1,1 m'de bulunmaktadır (uzunluklar aynı başlangıç noktasından ölçülmüştür). Bu iki kütleli sistemin ağırlık merkezi başlangıç noktasından kaç metre uzaktadır?",
+     "o": [
+      "0,8",
+      "0,6",
+      "0,7",
+      "1,6",
+      "0,9"
+     ],
+     "a": 2,
+     "e": "Segment yönteminde ağırlık merkezi, her kütlenin konumunun kütlesiyle ağırlıklandırılmış ortalamasıdır: (40 × 0,5 + 20 × 1,1) / (40 + 20) = (20 + 22) / 60 = 0,7 m (cevap 0,7). 0,8 iki konumun basit ortalamasıdır ve kütle farkını yok sayar. Ağırlık merkezi her zaman ağır kütleye daha yakın düşer. Vücut ağırlık merkezi de aynı yöntemle segment kütleleri ve konumlarından hesaplanır.",
+     "l": 3,
+     "k": "Ağırlık merkezi hesabı: segment yöntemi"
+    },
+    {
+     "q": "Yarışma öncesi yüzücülerin vücut kıllarını tıraş etmesi ve pürüzsüz mayo giymesi, sudaki direnç türlerinden en çok hangisini azaltmayı amaçlar?",
+     "o": [
+      "Biçim (profil) direnci",
+      "Dalga direnci",
+      "Kaldırma kuvveti",
+      "Yer çekimi",
+      "Yüzey (sürtünme) direnci"
+     ],
+     "a": 4,
+     "e": "Yüzey direnci, suyun vücut yüzeyine sürtünmesinden doğar ve yüzeyin pürüzlülüğüne bağlıdır; tıraş ve pürüzsüz kumaş bu direnci azaltır. Biçim direnci vücudun önündeki ve arkasındaki basınç farkından doğar ve gövde konumuyla (yatay, akıcı pozisyon) azaltılır. Dalga direnci su yüzeyinde dalga oluşumundan kaynaklanır. Kaldırma kuvveti ve yer çekimi direnç türü değildir.",
+     "l": 1,
+     "k": "Akışkanlar mekaniği: direnç türleri"
+    },
+    {
+     "q": "Bir bisikletçi hızını 5 m/s'den 10 m/s'ye çıkardığında, diğer koşullar aynı kalırsa karşılaştığı hava direnci (biçim direnci) yaklaşık kaç katına çıkar?",
+     "o": [
+      "2",
+      "8",
+      "1",
+      "4",
+      "16"
+     ],
+     "a": 3,
+     "e": "Hava ve su direnci yaklaşık olarak hızın karesiyle orantılıdır: F ∝ v². Hız 2 katına çıktığında direnç 2² = 4 katına çıkar (cevap 4). 2 katı doğrusal orantı sanmaktan doğar. 8 katı ise direncin değil, direnci yenmek için gereken gücün yaklaşık değişimidir (güç ∝ v³). Bu yüzden bisiklette ve yüzmede aerodinamik pozisyon ve grup içinde rüzgârı kırmak yüksek hızda çok değerlidir.",
+     "l": 2,
+     "k": "Hava direnci ve hız ilişkisi"
+    },
+    {
+     "q": "Futbolcunun topa yandan dönüş vererek attığı falsolu şutta topun havada eğri bir yol izlemesi hangi etkiyle açıklanır?",
+     "o": [
+      "Doppler etkisi",
+      "Arşimet ilkesi",
+      "Hooke yasası",
+      "Pascal ilkesi",
+      "Magnus etkisi"
+     ],
+     "a": 4,
+     "e": "Dönen top, bir yanında havayı dönüş yönünde sürükleyerek o taraftaki hava hızını artırır, diğer yanında azaltır. Bernoulli ilkesine göre hızın yüksek olduğu tarafta basınç düşer ve top bu yöne doğru sapar; buna Magnus etkisi denir. Doppler etkisi ses ve dalga frekansıyla, Arşimet ilkesi sıvıdaki kaldırma kuvvetiyle, Hooke yasası esnek cisimlerle, Pascal ilkesi kapalı kaplardaki basınçla ilgilidir.",
+     "l": 1,
+     "k": "Magnus etkisi"
+    },
+    {
+     "q": "Teniste topa üstten dönüş (topspin) vermenin topun uçuşuna etkisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Top havada yukarı doğru kaldırma kuvveti kazanır ve daha uzun süre havada kalır.",
+      "Magnus kuvveti aşağı yönlü olduğundan top daha dik bir yörüngeyle hızla yere iner ve yerden sekince öne doğru hızlanır.",
+      "Topun yörüngesi dönüşten hiç etkilenmez.",
+      "Top yerden sekince geriye doğru gider.",
+      "Top yalnız yana doğru sapar."
+     ],
+     "a": 1,
+     "e": "Üstten dönüşte topun üst yüzü uçuş yönünde döner; altında hava hızı göreli olarak artar, basınç düşer ve Magnus kuvveti aşağı yönlü olur. Top daha dik bir yörüngeyle düşer; bu yüzden oyuncu topa sert vurup topu yine de saha içine düşürebilir. Sekişte dönüş sürtünmeyle öne doğru hızlanma yaratır. Havada kalmayı uzatan dönüş alttan dönüştür (backspin).",
+     "l": 2,
+     "k": "Topspin ve backspin (Hall)"
+    },
+    {
+     "q": "Cirit ya da disk atışında aletin hava akımına göre açısına (hücum açısı) bağlı olarak oluşan ve aletin daha uzun süre havada kalmasını sağlayabilen kuvvet hangisidir?",
+     "o": [
+      "Merkezcil kuvvet",
+      "Yer tepki kuvveti",
+      "Statik sürtünme kuvveti",
+      "Kaldırma (lift) kuvveti",
+      "Esneklik kuvveti"
+     ],
+     "a": 3,
+     "e": "Kanat benzeri biçime sahip disk ve cirit uygun bir hücum açısıyla atıldığında, aletin üstünden ve altından geçen hava farklı hız ve basınç oluşturur; hava akımına dik yönde kaldırma kuvveti doğar. Kaldırma uçuş süresini ve menzili artırabilir; ancak hücum açısı aşırı büyürse direnç artar ve alet stall'a girer. Merkezcil, yer tepki, sürtünme ve esneklik kuvvetleri uçuştaki bu etkiyi açıklamaz.",
+     "l": 3,
+     "k": "Akışkanlar mekaniği: kaldırma kuvveti, hücum açısı"
+    },
+    {
+     "q": "Beden eğitimi öğretmeni, öğrencilerinin uzun atlama tekniğini yavaş çekim videoyla izleyip kontrol listesiyle değerlendiriyor; aynı okulun spor kulübü ise kuvvet platformuyla sıçrama kuvvetini ölçüyor. Bu iki yaklaşım sırasıyla hangi analiz türlerine örnektir?",
+     "o": [
+      "Nicel – nitel",
+      "Nicel – nicel",
+      "Nitel – nitel",
+      "Nitel – nicel",
+      "Kinetik – kinematik nicel"
+     ],
+     "a": 3,
+     "e": "Nitel analiz, hareketin sayısal ölçüm yapılmadan gözlem ve uzman yargısıyla değerlendirilmesidir; kontrol listesiyle video izlemek bu türdendir. Nicel analiz ise kuvvet platformu, hareket yakalama sistemi gibi araçlarla elde edilen sayısal verilere dayanır. Öğretmenlerin derste en sık kullandığı yöntem nitel analizdir. Videonun varlığı analizi nicel yapmaz; belirleyici olan sayısal ölçümdür.",
+     "l": 1,
+     "k": "Nitel ve nicel biyomekanik analiz"
+    },
+    {
+     "q": "Knudson'un bütünleşik nitel hareket analizi modelinde yer alan dört görev hangi seçenekte doğru sırayla verilmiştir?",
+     "o": [
+      "Gözlem – hazırlık – müdahale – değerlendirme",
+      "Müdahale – gözlem – hazırlık – teşhis",
+      "Teşhis – hazırlık – gözlem – müdahale",
+      "Hazırlık – gözlem – değerlendirme/teşhis – müdahale",
+      "Hazırlık – müdahale – gözlem – teşhis"
+     ],
+     "a": 3,
+     "e": "Knudson ve Morrison'ın modelinde öğretmen önce hareketin kritik özelliklerini ve öğrenciyi tanıyarak hazırlık yapar, ardından sistemli bir gözlem planıyla hareketi izler. Sonra güçlü ve zayıf yönleri değerlendirip düzeltilecek hatayı önceliklendirerek teşhis eder; son olarak geri bildirim ve uygulamayla müdahale eder. Gözlemsiz müdahale ya da hazırlıksız gözlem modelin mantığına aykırıdır.",
+     "l": 3,
+     "k": "Nitel hareket analizi modeli (Knudson & Morrison)"
+    },
+    {
+     "q": "Voleybolda smaç vuruşunda kalçadan başlayıp gövde, omuz, dirsek ve el bileğine doğru her segmentin bir öncekinin hızı en yüksek düzeye yaklaştığında devreye girmesiyle elin çok yüksek hıza ulaşması hangi ilkeyle açıklanır?",
+     "o": [
+      "Eşzamanlı segment hareketi",
+      "Açısal momentumun yok olması",
+      "Proksimalden distale ardışık segment hareketi (kinetik zincir)",
+      "Distalden proksimale hareket sıralaması",
+      "Statik denge ilkesi"
+     ],
+     "a": 2,
+     "e": "Hızlı fırlatma ve vuruş hareketlerinde büyük ve ağır proksimal segmentler (kalça, gövde) önce hızlanır, ardından daha hafif distal segmentler sırayla devreye girer; momentum zincir boyunca aktarılarak en uç segmentte en yüksek hız elde edilir. Tüm eklemlerin aynı anda hareket ettiği eşzamanlı model, kuvvetin önemli olduğu itme hareketlerine (ör. halter) daha uygundur. Ters sıra ve diğerleri bu ilkeyi açıklamaz.",
+     "l": 2,
+     "k": "Kinetik zincir: hız toplamı ilkesi"
+    },
+    {
+     "q": "Gülle atıcılarının atış öncesinde çemberin içinde kayarak ya da dönerek hız kazanmasının temel biyomekanik amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Güllenin kütlesini azaltmak",
+      "Atış açısını 90°'ye yaklaştırmak",
+      "Kuvvetin uygulandığı mesafeyi ve süreyi artırarak gülleye aktarılan impulsu ve çıkış hızını artırmak",
+      "Hava direncini artırmak",
+      "Yer tepki kuvvetini sıfırlamak"
+     ],
+     "a": 2,
+     "e": "Atış hızı, gülleye uygulanan impulsun (F · Δt) ve kuvvetin uygulandığı yolun büyüklüğüne bağlıdır. Kayma (glide) ve dönme teknikleri, atıcının gülleye çemberin içinde daha uzun bir yol boyunca kuvvet uygulamasına ve önceden kazandığı momentumu aktarmasına olanak tanır. Güllenin kütlesi değişmez; atış açısı 90°'ye yaklaşmamalıdır ve hava direnci gülle için ihmal edilebilecek düzeydedir.",
+     "l": 3,
+     "k": "İmpuls ve kuvvet uygulama mesafesi"
+    },
+    {
+     "q": "Sporcuların dikey sıçramada önce hızla çömelip hemen ardından sıçradıkları (çömelmeli sıçrama), çömelik pozisyonda bekleyip sıçradıkları sıçramadan daha yükseğe çıkmalarını sağlayan temel mekanizma nedir?",
+     "o": [
+      "Germe-kısalma döngüsünde elastik enerji depolanması ve germe refleksinin katkısı",
+      "Kütlenin azalması",
+      "Yer çekiminin azalması",
+      "Hava direncinin azalması",
+      "Eksantrik evrenin tamamen ortadan kalkması"
+     ],
+     "a": 0,
+     "e": "Hızlı çömelmede kas-tendon birimi eksantrik olarak gerilir; tendonlarda elastik enerji depolanır, germe refleksi devreye girer ve kas konsantrik evreye daha yüksek aktivasyonla başlar. Eksantrik ve konsantrik evrenin kısa bir geçişle birleştiği bu germe-kısalma döngüsü pliometrik antrenmanın temelidir. Kütle, yer çekimi ve hava direnci değişmez; eksantrik evre ortadan kalkmaz, tersine yararlanılan evredir.",
+     "l": 3,
+     "k": "Germe-kısalma döngüsü (Komi)"
+    },
+    {
+     "q": "Bitiş çizgisini geçen sprinterin birden duramayıp birkaç metre daha koşmak zorunda kalması öncelikle hangi Newton yasasıyla açıklanır?",
+     "o": [
+      "Etki-tepki yasası",
+      "Evrensel çekim yasası",
+      "Hooke yasası",
+      "Momentumun korunumu yasasının çarpışmalara uygulanması",
+      "Eylemsizlik yasası"
+     ],
+     "a": 4,
+     "e": "Newton'un birinci yasasına (eylemsizlik) göre bir cisim, üzerine dış kuvvet etki etmedikçe hareket durumunu korur. Hareket hâlindeki sprinter momentumunu sıfırlamak için yere frenleyici kuvvet uygulamak zorundadır; bu da zaman ve mesafe ister. Etki-tepki yasası iki cisim arasındaki eşit ve zıt kuvvetleri anlatır. Kütle çekimi ve Hooke yasası bu durumu açıklamaz.",
+     "l": 1,
+     "k": "Newton'un hareket yasaları"
+    },
+    {
+     "q": "Öğretmen Kaan Bey, 'açısal momentumun korunumu' konusunda öğrencilerine döner sandalyede otururken elinde hafif dambıllar varken kollarını açıp kapatma etkinliği yaptırıyor. Bu etkinliğin öğretim açısından en güçlü yanı aşağıdakilerden hangisidir?",
+     "o": [
+      "Soyut fizik ilkesini öğrencinin bedeniyle doğrudan deneyimleyip spor hareketlerine aktarmasını sağlaması",
+      "Öğrencilerin kas kuvvetini ölçmesi",
+      "Formüllerin ezberlenmesini sağlaması",
+      "Yalnızca öğretmenin gösteri yapması",
+      "Öğrencilerin yarışmasını sağlaması"
+     ],
+     "a": 0,
+     "e": "Kollar kapandıkça dönüşün hızlanması, eylemsizlik momenti ile açısal hız arasındaki ters ilişkiyi somut biçimde gösterir; öğrenciler bu deneyimi patendeki pirueti, dalıştaki toplanmayı ve jimnastikteki saltoyu anlamada kullanır. Etkinlikte kuvvet ölçümü yoktur ve formül ezberi amaçlanmaz. Öğrencinin kendisi etkin olduğundan yalnız gösteri değildir; rekabet de hedef değildir.",
+     "l": 2,
+     "k": "Alan eğitimi: yaparak öğrenme ve aktarım"
+    },
+    {
+     "q": "Öğretmen Derya Hanım, öğrencisinin basketbol atışında hem dirseğin dışa açıldığını, hem bileğin takip hareketinin eksik olduğunu, hem de dizlerin bükülmediğini gözlüyor. Nitel analiz ilkelerine göre ilk olarak hangi hatanın düzeltilmesi öncelikli olmalıdır?",
+     "o": [
+      "Görsel olarak en dikkat çeken hata",
+      "Öğrencinin en kolay düzeltebileceği küçük bir el hatası",
+      "Hepsinin aynı anda düzeltilmesi",
+      "Kuvvetin kaynağı olan ve sonraki hataları etkileyen dizlerin bükülmemesi",
+      "Hiçbiri; öğrenci kendi kendine düzeltir"
+     ],
+     "a": 3,
+     "e": "Nitel analizde müdahale önceliği; güvenliği, hareketin temelini oluşturan ve diğer hataların nedeni olabilecek kritik özelliği önce ele almaya dayanır. Dizlerin bükülmemesi atışta alt ekstremiteden gelecek kuvveti engeller ve öğrenciyi kolu ve dirseği zorlamaya iter; bu düzeltilince diğer hatalar da azalabilir. Aynı anda birçok düzeltme bilişsel yük oluşturur; görünürlüğe göre seçmek ise nedensel değildir.",
+     "l": 3,
+     "k": "Alan eğitimi: nitel analizde hata önceliklendirme (Knudson)"
+    },
+    {
+     "q": "12 m/s hızla aynı yükseklikten atılan bir topun 30° açıyla atıldığında menzili yaklaşık 12,5 m'dir. Hava direnci ihmal edilirse aynı hızla 60° açıyla atılan topun menzili yaklaşık kaç metre olur? (g = 10 m/s²)",
+     "o": [
+      "25,0",
+      "6,3",
+      "14,4",
+      "12,5",
+      "21,6"
+     ],
+     "a": 3,
+     "e": "Menzil R = v² · sin 2θ / g'dir. 30° için sin 60°, 60° için sin 120° kullanılır ve bu iki değer eşittir (≈ 0,866). Bu nedenle 60°'lik atışın menzili de 144 × 0,866 / 10 ≈ 12,5 m olur (cevap 12,5). Açıyı iki katına çıkarmanın menzili iki katına çıkaracağı düşüncesi 25,0 m'ye götüren bir yanılgıdır. 14,4 ise 45°'deki en büyük menzildir.",
+     "l": 3,
+     "k": "Eğik atış: tümler açılar ve menzil"
+    }
+   ]
+  },
+  {
    "id": "bes_antrenman",
    "title": "Antrenman Bilgisi ve Motor Özellikler",
    "minutes": 9,
