@@ -311,9 +311,12 @@ class _Kisayollar extends StatelessWidget {
                     child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
                       Icon(i, color: _altin, size: 30),
                       const SizedBox(height: 8),
-                      Text(ad,
-                          textAlign: TextAlign.center,
-                          style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13, height: 1.15)),
+                      Flexible(
+                        child: FitText(ad,
+                            textAlign: TextAlign.center,
+                            minScale: 0.6,
+                            style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13, height: 1.15)),
+                      ),
                     ]),
                   ),
                 ),
