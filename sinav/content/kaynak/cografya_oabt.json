@@ -2136,6 +2136,2196 @@
      "k": "Kütle hareketleri"
     }
    ]
+  },
+  {
+   "id": "ocog_hidro_bio",
+   "title": "Hidrografya, Toprak ve Biyocoğrafya",
+   "minutes": 14,
+   "kaynak": "ÖSYM ÖABT Coğrafya Öğretmenliği alan bilgisi kapsamı (fiziki coğrafya: hidrografya, toprak coğrafyası, biyocoğrafya) ve alan eğitimi; lisans hidrografya, toprak coğrafyası ve biyocoğrafya ders kitapları",
+   "summary": [
+    [
+     "Okyanuslar ve deniz suyu",
+     "Yeryüzünün yaklaşık %71'i okyanus ve denizlerle kaplıdır; Pasifik en büyük ve en derin okyanustur. Tuzluluk ortalama binde 35 olup buharlaşma ile artar, yağış ve akarsu girdisiyle azalır: Kızıldeniz çok, Baltık az tuzludur. Gelgitler Ay ve Güneş çekiminin sonucudur; yeni Ay ve dolunayda bileşik, dördün evrelerinde ölü gelgit görülür."
+    ],
+    [
+     "Okyanus akıntıları",
+     "Yüzey akıntıları sürekli rüzgârlar, Coriolis ve kıta kıyılarıyla biçimlenir; subtropikal döngülerin batı kenarında sıcak ve hızlı (Golfstrim, Kuroşio), doğu kenarında soğuk (Kanarya, Kaliforniya, Humboldt, Benguela) akıntılar bulunur. Ekman taşınımıyla yüzey suyu açığa itilince derin su yükselir; bu yükselim balıkçılığı zenginleştirir, kıyı çöllerini (Atacama, Namib) besler. Derin dolaşım sıcaklık ve tuzluluk farkıyla (termohalin) işler."
+    ],
+    [
+     "Akarsular ve havza",
+     "Debi Q = A × v'dir; akım katsayısı akışın yağışa oranıdır. Havzalar su bölümü çizgisiyle ayrılır; denize ulaşan açık, ulaşamayan kapalı (endoreik) havzadır. Strahler düzeninde aynı düzenden iki kol birleşince düzen bir artar; drenaj yoğunluğu toplam akarsu uzunluğunun havza alanına oranıdır. Drenaj desenleri (dendritik, kafes, ışınsal, merkezcil, dikdörtgen) jeolojik yapıyı yansıtır."
+    ],
+    [
+     "Akarsu rejimleri",
+     "Rejim, akımın yıl içindeki değişimidir. Pardé sınıflamasında tek kaynaktan beslenen basit (glasiyal, nival, pluvial), iki kaynaktan beslenen karma ve çok kaynaklı kompleks rejimler ayrılır. Ekvatoral akarsular düzenli, muson akarsuları yazın taşkınlı, Akdeniz akarsuları kışın kabarık ve yazın sığdır. Kar beslenmesi akımın tepe noktasını bahar sonuna kaydırır."
+    ],
+    [
+     "Göller",
+     "Oluşumlarına göre tektonik (Baykal, Tuz), volkanik (krater, kaldera, lav seti: Van), karstik (polye, dolin), buzul, heyelan set (Tortum), alüvyal set ve kıyı set (lagün: Büyükçekmece) gölleri ayrılır. Göllerde yazın epilimniyon-termoklin-hipolimniyon tabakalaşması oluşur; dimiktik göller yılda iki kez karışır. Besin yüküne göre oligotrofik, mezotrofik ve ötrofik göller vardır; fosfor-azot girişi ötrofikasyona yol açar."
+    ],
+    [
+     "Yeraltı suları",
+     "Su, kayaç ve tortulların gözenek ve çatlaklarında bulunur. Porozite boşluk oranı, geçirgenlik su iletme yeteneğidir; kil gözenekli ama geçirimsizdir. Serbest akiferin üst sınırı su tablasıdır; basınçlı akifer geçirimsiz katmanlar arasındadır ve artezyen akış verebilir. Darcy yasası Q = K·A·(Δh/L); kıyı akiferlerinde Ghyben-Herzberg ilişkisine göre su tablasındaki 1 m düşüş ara yüzeyi yaklaşık 40 m yükseltir."
+    ],
+    [
+     "Toprak oluşumu",
+     "Jenny'ye göre toprak iklim, organizmalar, rölyef, ana materyal ve zamanın işlevidir. Profil O, A, E, B, C ve R horizonlarından oluşur. Doku kum, silt ve kil oranlarıyla belirlenir; dengeli karışım tındır. Başlıca süreçler podzolleşme (soğuk-nemli), laterizasyon (sıcak-nemli), kalsifikasyon (yarı kurak), tuzlaşma (kurak, kötü drenaj) ve gleyleşmedir (su doygunluğu)."
+    ],
+    [
+     "Toprak sınıflaması ve erozyon",
+     "Zonal topraklar iklim-bitki örtüsünü (laterit, podzol, çernozyom), intrazonal topraklar ana materyal veya drenajı (terra rossa, rendzina, halomorfik, hidromorfik), azonal topraklar gençliği (alüvyal, kolüvyal, regosol) yansıtır. USDA taksonomisi 12 ordo içerir. Toprak kaybı USLE ile A = R·K·LS·C·P biçiminde tahmin edilir; bitki örtüsü ve koruma önlemleri kaybı en çok azaltan etkenlerdir."
+    ],
+    [
+     "Biyomlar",
+     "Whittaker diyagramı biyomları yıllık sıcaklık ve yağışa göre konumlar. Tropikal yağmur ormanı, savan, çöl, Akdeniz çalılığı (maki, chaparral, matorral, fynbos, mallee), ılıman yaprak döken orman, ılıman çayır (bozkır, prairie, pampa, veld), tayga ve tundra başlıca biyomlardır. Yükseltiyle oluşan dikey kuşaklanma enlem kuşaklarını andırır."
+    ],
+    [
+     "Biyocoğrafya kuramları",
+     "Wallace altı zoocoğrafya bölgesi ayırmış, Bali-Lombok arasındaki çizgi Oryantal ve Avustralya faunasını ayırır. Ada biyocoğrafyası kuramına göre tür sayısı göç ile yok olmanın dengesidir; yakın ve büyük adalar daha zengindir. Tür-alan ilişkisi S = c·A^z'dir. Bergmann, Allen ve Gloger kuralları iklime uyumu açıklar; enerji trofik düzeyler arasında yaklaşık %10 aktarılır. Türkiye üç flora bölgesinin kesişimindedir."
+    ]
+   ],
+   "mustKnow": [
+    "Tuzluluk: buharlaşma artırır, yağış ve akarsu girdisi azaltır; okyanus ortalaması yaklaşık binde 35.",
+    "Batı kenarı akıntıları sıcak ve hızlı (Golfstrim, Kuroşio); doğu kenarı akıntıları soğuk (Kanarya, Kaliforniya, Humboldt, Benguela).",
+    "Ekman taşınımı → kıyı yükselimi → zengin balıkçılık + kıyı çölü (Atacama, Namib).",
+    "Debi Q = A × v; akım katsayısı = akış hacmi / yağış hacmi.",
+    "Strahler: aynı düzen birleşirse düzen +1, farklı düzende büyük olan korunur; çatallanma oranı genellikle 3–5.",
+    "Akdeniz rejiminde akım kışın yüksek, yazın düşük; nival rejimde tepe bahar sonu, glasiyal rejimde yaz ortası.",
+    "Göl tabakalaşması: epilimniyon–termoklin–hipolimniyon; su en yoğun 4 °C'de.",
+    "Porozite ≠ geçirgenlik; kil gözenekli ama geçirimsiz (akitard/akiklüd).",
+    "Darcy: Q = K·A·Δh/L; Ghyben-Herzberg: ara yüzey derinliği ≈ 40 × su tablası yüksekliği.",
+    "Toprak: Jenny etkenleri iklim, organizma, rölyef, ana materyal, zaman; podzol-soğuk nemli, laterit-sıcak nemli, çernozyom-bozkır.",
+    "Terra rossa ve rendzina intrazonal; alüvyal ve regosol azonal; USLE: A = R·K·LS·C·P.",
+    "Ada biyocoğrafyası: yakın + büyük ada en çok tür; S = c·A^z; enerji aktarımı ≈ %10."
+   ],
+   "haps": [
+    {
+     "f": "Bileşik (kabarma) gelgit hangi Ay evrelerinde olur?",
+     "b": "Yeni Ay ve dolunay: Güneş, Ay ve Dünya aynı doğrultuda. Dördün evrelerinde ölü gelgit.",
+     "hot": true
+    },
+    {
+     "f": "Ghyben-Herzberg kuralı?",
+     "b": "Tatlı-tuzlu su ara yüzeyinin derinliği ≈ su tablasının deniz seviyesinden yüksekliği × 40.",
+     "hot": true
+    },
+    {
+     "f": "Kıyı çölü + zengin balıkçılık birlikteyse neden?",
+     "b": "Ekman taşınımıyla kıyı yükselimi: soğuk, besince zengin derin su yüzeye çıkar (Peru-Şili, Namibya)."
+    },
+    {
+     "f": "Podzol ile laterit farkı?",
+     "b": "Podzol: soğuk-nemli, iğne yapraklı, asidik, kül renkli E horizonu. Laterit: sıcak-nemli, silis yıkanır, Fe-Al oksit kalır, kırmızı ve verimsiz."
+    },
+    {
+     "f": "Terra rossa hangi gruba girer?",
+     "b": "İntrazonal: kalker üzerinde, Akdeniz ikliminde oluşan kırmızı toprak."
+    },
+    {
+     "f": "Tür-alan ilişkisi formülü?",
+     "b": "S = c·A^z (z çoğunlukla 0,2–0,35). Alan 16 kat, z = 0,25 → tür 2 kat."
+    },
+    {
+     "f": "Allen ve Bergmann kuralları?",
+     "b": "Allen: soğukta uzantılar kısalır. Bergmann: soğukta vücut büyür. İkisi de yüzey/hacim oranını küçültür."
+    },
+    {
+     "f": "Akdeniz çalılıklarının yerel adları?",
+     "b": "Maki-garig (Akdeniz), chaparral (Kaliforniya), matorral (Şili), fynbos (Cape), mallee (Avustralya)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Kuzey Yarım Küre'de batı rüzgârlarının etkisinde, okyanus havzalarının batı kenarı boyunca kutuplara doğru akan güçlü ve dar akıntılara örnek olarak aşağıdakilerden hangisi verilebilir?",
+     "o": [
+      "Golfstrim ve Kuroşio",
+      "Kanarya ve Kaliforniya",
+      "Humboldt ve Benguela",
+      "Labrador ve Oyaşio",
+      "Batı Avustralya ve Kanarya"
+     ],
+     "a": 0,
+     "e": "Subtropikal döngülerin batı kenarında akıntılar dar, hızlı ve sıcaktır (batı kenarı yoğunlaşması); Kuzey Atlantik'te Golfstrim, Kuzey Pasifik'te Kuroşio bunun örneğidir. Kanarya, Kaliforniya, Humboldt, Benguela ve Batı Avustralya akıntıları döngülerin doğu kenarında Ekvator'a doğru akan soğuk akıntılardır. Labrador ve Oyaşio da kutuptan gelen soğuk akıntılardır.",
+     "l": 3,
+     "k": "Okyanus akıntıları; subtropikal döngü ve batı kenarı yoğunlaşması"
+    },
+    {
+     "q": "Peru ve Şili kıyılarında Atacama Çölü'nün oluşumu ile dünyanın en verimli balıkçılık sahalarından birinin bir arada bulunmasını en iyi açıklayan süreç hangisidir?",
+     "o": [
+      "Sıcak Golfstrim sularının kıyıya yığılarak buharlaşmayı artırması",
+      "Rüzgârın sürüklediği yüzey suyunun Ekman taşınımıyla kıyıdan uzaklaşması ve derinden soğuk, besince zengin suyun yükselmesi",
+      "Gelgit genliğinin büyük olması nedeniyle kıyıda sürekli dalga aşındırması olması",
+      "Termohalin dolaşımla tuzlu ve ılık suyun bölgede batması",
+      "Kıyıya paralel uzanan dağların nemli hava kütlelerini yükselterek orografik yağış bıraktırması"
+     ],
+     "a": 1,
+     "e": "Güneydoğu alizelerinin etkisiyle yüzey suyu Ekman taşınımı sonucu açığa itilir ve yerine derindeki soğuk, besin tuzlarınca zengin su yükselir (kıyı yükselimi). Soğuk su üzerindeki hava alttan soğuyup kararlı hale gelir, yağış oluşmaz ve kıyı çölü doğar; besin bolluğu ise planktonu ve balıkçılığı besler. Golfstrim Atlantik'tedir; orografik yağış çölü değil nemliliği açıklar.",
+     "l": 3,
+     "k": "Ekman taşınımı ve kıyı yükselimi (upwelling)"
+    },
+    {
+     "q": "Bir akarsu kesitinde ıslak kesit alanı 120 m², ortalama akış hızı 1,5 m/s olarak ölçülmüştür. Bu kesitteki akarsu debisi kaç m³/s'dir?",
+     "o": [
+      "80",
+      "121,5",
+      "150",
+      "180",
+      "240"
+     ],
+     "a": 3,
+     "e": "Debi, birim zamanda kesitten geçen su hacmidir: Q = A × v = 120 m² × 1,5 m/s = 180 m³/s (cevap 180). 80 değeri alanın hıza bölünmesinden, 121,5 ise alan ile hızın toplanmasından doğan işlem hatalarıdır. Sahada hız, yüzer cisim ya da muline ile ölçülür ve yüzey hızı genellikle ortalama hızdan büyük olduğu için düzeltme katsayısıyla çarpılır.",
+     "l": 1,
+     "k": "Debi: Q = A × v"
+    },
+    {
+     "q": "Yağış alanı 2000 km² olan bir havzaya yılda ortalama 600 mm yağış düşmektedir. Havzanın çıkışındaki ortalama debi 9,5 m³/s olduğuna göre akım katsayısı yaklaşık yüzde kaçtır? (1 yıl ≈ 31,5 milyon saniye)",
+     "o": [
+      "%10",
+      "%15",
+      "%25",
+      "%40",
+      "%60"
+     ],
+     "a": 2,
+     "e": "Yıllık akış hacmi 9,5 × 31,5 milyon ≈ 300 milyon m³'tür. Yağış hacmi 2000 × 10⁶ m² × 0,6 m = 1,2 milyar m³'tür. Akım katsayısı = 300 milyon / 1,2 milyar ≈ 0,25, yani %25'tir (cevap %25). Kalan yaklaşık %75 buharlaşma-terleme ve havza dışına yeraltı kaçışıyla kaybedilir. Yarı kurak havzalarda katsayının düşük olması bu yüzdendir.",
+     "l": 3,
+     "k": "Akım katsayısı = akış / yağış"
+    },
+    {
+     "q": "Strahler sınıflamasına göre bir havzada iki adet 2. düzen akarsu birleştikten sonra bu kola bir adet 1. düzen akarsu katılıyor. Birleşmenin ardından ana kolun düzeni kaçtır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "e": "Strahler kuralında aynı düzenden iki kol birleşince düzen bir artar; farklı düzenden kollar birleşince yüksek olan düzen korunur. İki 2. düzen birleşince 3. düzen oluşur; ardından katılan 1. düzen kol düzeni değiştirmez, ana kol 3. düzende kalır (cevap 3). Düzenleri toplamak (5) ya da her birleşmede bir artırmak (4) Shreve büyüklüğü ile Strahler düzenini karıştırmaktır.",
+     "l": 2,
+     "k": "Strahler akarsu düzeni"
+    },
+    {
+     "q": "Bir havzada 1. düzenden 64, 2. düzenden 16, 3. düzenden 4 ve 4. düzenden 1 akarsu kolu belirlenmiştir. Bu havzanın ortalama çatallanma oranı kaçtır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "8",
+      "16"
+     ],
+     "a": 2,
+     "e": "Çatallanma oranı bir düzendeki kol sayısının bir üst düzendeki kol sayısına bölümüdür: 64/16 = 4, 16/4 = 4, 4/1 = 4; ortalama 4'tür (cevap 4). Horton'un akarsu sayıları yasasına göre kol sayısı düzen arttıkça geometrik olarak azalır. Çatallanma oranının 3–5 arasında olması jeolojik denetimi zayıf, olağan havzaların özelliğidir; çok yüksek değerler yapısal denetime işaret eder.",
+     "l": 2,
+     "k": "Horton yasaları; çatallanma oranı"
+    },
+    {
+     "q": "Toplam akarsu uzunluğu 360 km, alanı 150 km² olan bir havzanın drenaj yoğunluğu ve bu değeri artıran koşul için hangisi doğrudur?",
+     "o": [
+      "2,4 km/km²; geçirimsiz kayaç ve seyrek bitki örtüsü",
+      "2,4 km/km²; geçirimli kalker ve sık orman",
+      "0,42 km/km²; geçirimsiz kayaç ve seyrek bitki örtüsü",
+      "0,42 km/km²; geçirimli kum ve kalın toprak",
+      "54 km/km²; yüksek sızma kapasitesi"
+     ],
+     "a": 0,
+     "e": "Drenaj yoğunluğu = toplam akarsu uzunluğu / havza alanı = 360/150 = 2,4 km/km² (cevap 2,4 km/km²). Geçirimsiz kil ve şist, seyrek bitki örtüsü ve şiddetli yağış yüzey akışını artırarak drenaj yoğunluğunu yükseltir. Kalker, kum ve sık orman sızmayı artırdığından yoğunluğu düşürür. 0,42 değeri oranın ters çevrilmesinden doğar.",
+     "l": 2,
+     "k": "Drenaj yoğunluğu (Horton)"
+    },
+    {
+     "q": "Bir volkan konisinin çevresinde akarsuların tepeden dışa doğru her yöne dağıldığı drenaj deseni hangisidir?",
+     "o": [
+      "Dendritik",
+      "Kafes",
+      "Işınsal",
+      "Merkezcil",
+      "Dikdörtgen"
+     ],
+     "a": 2,
+     "e": "Işınsal (radyal) desende akarsular volkan konisi ya da kubbe gibi bir yükseltiden her yöne dışa doğru akar. Merkezcil desen tersidir; kollar kapalı bir çanağın ortasına doğru akar. Dendritik desen homojen kayaçta ağaç dalı görünümündedir. Kafes desen kıvrımlı, sırt-oluk dizilişli arazide; dikdörtgen desen ise dik açılı kesişen kırık ve eklem sistemlerinde gelişir.",
+     "l": 1,
+     "k": "Drenaj desenleri"
+    },
+    {
+     "q": "Eğimi fazla olan bir akarsuyun geriye doğru aşındırmayla su bölümü çizgisini aşarak komşu havzadaki bir akarsuyun yukarı çığırını ele geçirmesine ne ad verilir?",
+     "o": [
+      "Menderesleşme",
+      "Kaptaj (akarsu kapması)",
+      "Epijenez",
+      "Antesedans",
+      "Delta ilerlemesi"
+     ],
+     "a": 1,
+     "e": "Kaptaj, taban seviyesine daha yakın ve eğimi fazla olan akarsuyun geriye aşındırmayla komşu havzanın suyunu kendine çevirmesidir; kapma dirseği ve rüzgâr boğazı tipik izleridir. Antesedans, akarsuyun yükselen bir yapıyı yükselmeyle eş zamanlı yararak eski yolunu korumasıdır. Epijenez, akarsuyun örtü tabakasından alttaki farklı yapıya gömülmesidir. Menderesleşme düzlükte kıvrım yapmaktır.",
+     "l": 3,
+     "k": "Kaptaj; akarsu aşındırma süreçleri"
+    },
+    {
+     "q": "Akarsu rejimleriyle ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Akdeniz yağmur rejimi – yaz kuraklığıyla birlikte yaz aylarında en yüksek akım",
+      "Muson rejimi – yaz yağışlarıyla yaz aylarında taşkın",
+      "Nival rejim – ilkbahar sonu ve yaz başında kar erimesiyle en yüksek akım",
+      "Ekvatoral yağmur rejimi – yıl boyu yüksek ve düzenli akım",
+      "Glasiyal rejim – yazın en sıcak aylarında buzul erimesiyle en yüksek akım"
+     ],
+     "a": 0,
+     "e": "Akdeniz yağmur rejiminde yağış kışın düştüğü için akarsular kış ve ilkbaharda kabarır, yazın yağış ve akım en düşük düzeye iner; yaz kuraklığı en yüksek akımla bir arada olamaz. Ekvatoral rejim yıl boyu yağış nedeniyle düzenlidir. Muson akarsuları yaz yağışlarıyla taşar. Nival rejimde kar erimesi, glasiyal rejimde buzul erimesi akımın tepe noktasını belirler.",
+     "l": 1,
+     "k": "Pardé akarsu rejim sınıflaması"
+    },
+    {
+     "q": "Bir dağ akarsuyunun aylık akım grafiğinde en yüksek akım nisan-mayıs aylarında, ikinci küçük bir tepe ise kasımda görülmektedir. Bu akarsuyun rejimi için en uygun yorum hangisidir?",
+     "o": [
+      "Yalnızca buzul eriyik suyuyla beslenen basit glasiyal rejim",
+      "Yıl boyu eşit akımlı ekvatoral rejim",
+      "Yalnızca muson yağmurlarıyla beslenen basit rejim",
+      "Kar erimesi ile sonbahar yağmurlarının birlikte beslediği karma rejim",
+      "Yeraltı suyuyla beslendiği için akım değişmeyen rejim"
+     ],
+     "a": 3,
+     "e": "Bahar sonundaki ana tepe kar erimesini, sonbahardaki ikincil tepe yağmur beslenmesini gösterir; iki farklı beslenme kaynağı birlikte etkili olduğundan rejim karma (nivo-pluvial) rejimdir. Basit glasiyal rejimde tek tepe en sıcak yaz aylarındadır. Muson rejiminin tepesi yaz yağışlarına bağlıdır. Ekvatoral rejim ve yalnız kaynak beslenmesi belirgin tepe üretmez.",
+     "l": 3,
+     "k": "Akarsu rejimleri; basit ve karma rejim (Pardé)"
+    },
+    {
+     "q": "Göllerde termal tabakalaşmayla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Sıcaklığın derinlikle hızla değiştiği ara katmana termoklin (metalimniyon) denir.",
+      "Yaz tabakalaşmasında en sıcak su hipolimniyonda bulunur.",
+      "Su en yoğun hâline 0 °C'de ulaştığı için buz gölün dibinde birikir.",
+      "Dimiktik göller yılda yalnızca bir kez, yaz ortasında karışır.",
+      "Tabakalaşma döneminde hipolimniyonda çözünmüş oksijen artar."
+     ],
+     "a": 0,
+     "e": "Yazın yüzeyde ılık epilimniyon, dipte soğuk hipolimniyon oluşur; aradaki sıcaklığın hızla düştüğü katman termoklindir. Su en yoğun hâline yaklaşık 4 °C'de ulaştığından buz yüzeyde yüzer. Dimiktik göller ilkbahar ve sonbaharda iki kez karışır. Tabakalaşma döneminde dip suyu atmosferle temas edemediği için oksijen azalır; ötrofik göllerde dipte oksijensizlik bu yüzden görülür.",
+     "l": 3,
+     "k": "Limnoloji: epilimniyon, termoklin, hipolimniyon"
+    },
+    {
+     "q": "Aşağıdaki göl–oluşum türü eşleştirmelerinden hangisi doğrudur?",
+     "o": [
+      "Baykal – buzul aşındırma gölü",
+      "Tortum – heyelan set gölü",
+      "Van – karstik polye gölü",
+      "Büyükçekmece – krater gölü",
+      "Nemrut – alüvyal set gölü"
+     ],
+     "a": 1,
+     "e": "Tortum Gölü, vadiyi kapatan büyük bir heyelan kütlesinin arkasında oluşmuş heyelan set gölüdür. Baykal, kıtasal yarılma (rift) çukurunda oluşmuş tektonik göldür. Van Gölü, Nemrut lavlarının bir çanağın çıkışını kapatmasıyla oluşan volkanik set gölüdür. Büyükçekmece, kıyı kordonuyla denizden ayrılmış lagündür. Nemrut ise kaldera içinde yer alan krater (kaldera) gölüdür.",
+     "l": 2,
+     "k": "Göl oluşum türleri"
+    },
+    {
+     "q": "Fosfor ve azotun tarım alanlarından ve atık sulardan aşırı girişi nedeniyle bir gölde algler patlama yapmış, dip suyunda oksijen tükenmiş ve balık ölümleri başlamıştır. Bu süreç ve gölün yeni trofik durumu için hangisi doğrudur?",
+     "o": [
+      "Ötrofikasyon; göl oligotrofik duruma geçmiştir.",
+      "Tuzlanma; göl endoreik duruma geçmiştir.",
+      "Asitlenme; göl distrofik duruma geçmiştir.",
+      "Ötrofikasyon; göl ötrofik duruma geçmiştir.",
+      "Termal kirlenme; göl mezotrofik duruma geçmiştir."
+     ],
+     "a": 3,
+     "e": "Besin tuzlarının (özellikle fosfor ve azot) aşırı birikmesiyle birincil üretimin artması ötrofikasyondur; ölen alglerin dipte ayrışması oksijeni tüketir. Bu durumdaki göl ötrofiktir. Oligotrofik göller besince fakir, berrak ve oksijenlidir; süreç tersi yönde işlemektedir. Distrofik göller humik maddece zengin turbalık gölleridir. Endoreik kavramı drenajla ilgilidir, besinle değil.",
+     "l": 1,
+     "k": "Göl trofik durumu; ötrofikasyon"
+    },
+    {
+     "q": "Aral Gölü'nün 1960'lardan bu yana büyük ölçüde küçülmesinin temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Göl çevresinde buzulların ilerleyerek gölü doldurması",
+      "Bölgede tektonik yükselme nedeniyle göl tabanının kuruması",
+      "Gölün okyanusa açılan bir kanal yoluyla boşalması",
+      "Bölgedeki yağışların iki katına çıkması sonucu tuzluluğun azalması",
+      "Gölü besleyen Amu Derya ve Sir Derya sularının geniş ölçekli pamuk sulamasına aktarılması"
+     ],
+     "a": 4,
+     "e": "Aral kapalı (endoreik) bir havzadır; su dengesi yalnızca akarsu girdisi ile buharlaşma arasındadır. Sovyet döneminde Amu Derya ve Sir Derya sularının pamuk sulamasına aktarılması girdiyi çökertmiş, göl parçalanıp küçülmüş, tuzluluk artmış, kurumuş tabandan tuz ve toz fırtınaları yayılmıştır. Göl okyanusa bağlı değildir; tektonik ya da buzul açıklamaları süreçle ilgisizdir.",
+     "l": 1,
+     "k": "Endoreik havza; insan kaynaklı göl küçülmesi"
+    },
+    {
+     "q": "Akiferlerle ilgili verilen ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Porozitesi yüksek olan her kayaç mutlaka yüksek geçirgenliğe sahiptir.",
+      "Basınçlı akiferde su, üstteki ve alttaki geçirimsiz katmanlar arasında hapsolmuştur.",
+      "Artezyen kuyuda su, basınç yüzeyi yeryüzünün üzerinde olduğunda pompasız fışkırır.",
+      "Serbest akiferin üst sınırı su tablasıdır ve yağışla doğrudan beslenebilir.",
+      "Kil yüksek porozitesine karşın geçirgenliği çok düşük olduğundan iyi bir akifer oluşturmaz."
+     ],
+     "a": 0,
+     "e": "Porozite boşluk oranıdır, geçirgenlik ise boşlukların birbirine bağlanarak su iletebilmesidir. Kil gibi çok ince taneli malzemelerde porozite yüksek olsa da gözenekler çok küçük olduğu için su iletilmez; bu nedenle 'her yüksek porozitede yüksek geçirgenlik' yargısı yanlıştır. Diğer ifadeler doğrudur: basınçlı akifer iki geçirimsiz katman arasındadır, artezyen akış basınç yüzeyine bağlıdır.",
+     "l": 2,
+     "k": "Porozite ve geçirgenlik; akifer türleri"
+    },
+    {
+     "q": "Kesit alanı 500 m², hidrolik iletkenliği 10 m/gün olan bir akiferde 400 m uzaklıktaki iki kuyu arasındaki su seviyesi farkı 2 m'dir. Darcy yasasına göre akiferden geçen debi kaç m³/gün'dür?",
+     "o": [
+      "4",
+      "12,5",
+      "25",
+      "100",
+      "250"
+     ],
+     "a": 2,
+     "e": "Darcy yasası Q = K × A × (Δh / L) biçimindedir. Hidrolik eğim 2/400 = 0,005'tir. Q = 10 × 500 × 0,005 = 25 m³/gün bulunur (cevap 25). 100 değeri eğimin 0,02 alınmasından, 250 değeri ise eğimin 0,05 alınmasından doğar. Yasa, akışın hidrolik eğim ve iletkenlikle doğru orantılı olduğunu gösterir; kumlu çakıllı akiferlerde K büyük, killi ortamda çok küçüktür.",
+     "l": 3,
+     "k": "Darcy yasası"
+    },
+    {
+     "q": "Bir kıyı adasında tatlı su merceğinin su tablası deniz seviyesinden 1,5 m yüksektedir. Ghyben-Herzberg ilişkisine göre tatlı su-tuzlu su ara yüzeyi deniz seviyesinin kaç metre altındadır?",
+     "o": [
+      "1,5",
+      "15",
+      "40",
+      "60",
+      "100"
+     ],
+     "a": 3,
+     "e": "Ghyben-Herzberg ilişkisinde tatlı ve tuzlu suyun yoğunluk farkı nedeniyle ara yüzey derinliği su tablasının deniz seviyesinden yüksekliğinin yaklaşık 40 katıdır: 40 × 1,5 = 60 m (cevap 60). Bu nedenle aşırı pompajla su tablası yalnızca 1 m düşse ara yüzey yaklaşık 40 m yükselir; kıyı akiferlerinde tuzlu su girişiminin hızla büyümesinin nedeni budur.",
+     "l": 3,
+     "k": "Ghyben-Herzberg ilişkisi; tuzlu su girişimi"
+    },
+    {
+     "q": "Kıyıdaki bir turizm kentinde yazın aşırı kuyu çekimi sonrası kuyulardan tuzlu su gelmeye başlamıştır. Bu sorunun önlenmesine yönelik aşağıdakilerden hangisi en az etkilidir?",
+     "o": [
+      "Kıyıya yakın kuyularda çekim miktarını sınırlamak",
+      "Arıtılmış suyla akiferi yapay olarak beslemek",
+      "Yeni kuyuları kıyıdan iç kesime kaydırmak",
+      "Su tasarrufu ve kayıp-kaçak önlemleriyle talebi düşürmek",
+      "Kuyu sayısını artırarak çekimi daha çok kuyuya dağıtmak ama toplam çekimi büyütmek"
+     ],
+     "a": 4,
+     "e": "Tuzlu su girişimi, toplam çekimin beslenmeyi aşması sonucu su tablasının düşmesiyle olur. Kuyu sayısını artırıp toplam çekimi büyütmek su tablasını daha da düşürür; sorunu çözmez, büyütür. Çekimi sınırlamak, yapay besleme, kuyuları iç kesime kaydırmak ve talebi düşürmek ise tatlı su basıncını koruyarak ara yüzeyin ilerlemesini engeller.",
+     "l": 2,
+     "k": "Yeraltı suyu yönetimi; tuzlu su girişimi"
+    },
+    {
+     "q": "Karstik bir arazide geniş tabanlı, kenarları dik, tabanında alüvyon bulunan ve kış aylarında su basabilen kapalı çukurluklar hangisidir?",
+     "o": [
+      "Dolin",
+      "Polye",
+      "Uvala",
+      "Lapya",
+      "Obruk"
+     ],
+     "a": 1,
+     "e": "Polyeler karstik arazide en büyük kapalı çukurluklardır; düz ve alüvyonlu tabanları vardır, tabanlarındaki düdenler tıkandığında ya da yeraltı suyu yükseldiğinde göl hâline gelebilir. Dolin küçük huni biçimli erime çukurudur; uvala birkaç dolinin birleşmesidir. Lapya, yüzeydeki erime oluklarıdır. Obruk, mağara tavanının çökmesiyle oluşan dik kenarlı derin çukurdur.",
+     "l": 2,
+     "k": "Karst hidrografyası"
+    },
+    {
+     "q": "Dünyadaki toplam su varlığının dağılımıyla ilgili hangisi doğrudur?",
+     "o": [
+      "Tatlı suyun en büyük bölümü akarsu ve göllerde bulunur.",
+      "Toplam suyun yaklaşık yarısı tatlı sudur.",
+      "Tatlı suyun en büyük bölümü buzullar ve kalıcı kar örtüsünde, ikinci büyük bölümü yeraltı sularındadır.",
+      "Atmosferdeki su buharı miktarı yeraltı sularından fazladır.",
+      "Okyanuslardaki su tatlı suya göre çok daha hızlı yenilenir."
+     ],
+     "a": 2,
+     "e": "Yeryüzündeki suyun yaklaşık %97'si okyanuslardaki tuzlu sudur; tatlı su yaklaşık %2,5'tir. Tatlı suyun yaklaşık üçte ikisi buzullarda ve kalıcı karda, yaklaşık üçte biri yeraltında bulunur; göl ve akarsuların payı %1'in altındadır. Atmosferdeki su miktarı çok küçüktür ama birkaç günde yenilenir; okyanuslarda kalış süresi binlerce yıldır.",
+     "l": 1,
+     "k": "Su döngüsü; küresel su bütçesi"
+    },
+    {
+     "q": "2 ton (2000 kg) Akdeniz suyunun tuzluluğu binde 38 olduğuna göre bu suda yaklaşık kaç kg çözünmüş tuz vardır?",
+     "o": [
+      "7,6",
+      "38",
+      "52,6",
+      "76",
+      "760"
+     ],
+     "a": 3,
+     "e": "Tuzluluk binde (‰) olarak 1 kg deniz suyundaki gram cinsinden tuz miktarıdır; binde 38, her 1000 kg suda 38 kg tuz demektir. 2000 kg × 38/1000 = 76 kg (cevap 76). 38 kg değeri yalnızca 1 tonluk hesaptır; 760 kg ise binde yerine yüzde 38 almaktan doğan hatadır. Akdeniz'in okyanus ortalamasından (yaklaşık binde 35) tuzlu olması buharlaşmanın yağış ve akarsu girdisini aşmasından kaynaklanır.",
+     "l": 1,
+     "k": "Tuzluluk (‰)"
+    },
+    {
+     "q": "I. Kızıldeniz'in yüksek buharlaşma ve çok az akarsu girdisi\nII. Baltık Denizi'ne çok sayıda akarsuyun dökülmesi ve düşük buharlaşma\nIII. Karadeniz yüzey suyunun Akdeniz'e göre daha az tuzlu olması\nBu durumlardan hangileri tuzluluğun buharlaşma ile tatlı su girdisi arasındaki dengeye bağlı olduğunu gösterir?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Üç örnek de aynı ilkeyi gösterir: buharlaşma tuzluluğu artırır, yağış ve akarsu girdisi azaltır. Kızıldeniz sıcak, kurak ve akarsuyu az olduğu için çok tuzludur. Baltık ve Karadeniz büyük akarsu girdisi alan, kısmen kapalı denizlerdir; yüzey suları okyanus ortalamasından belirgin biçimde az tuzludur. Bu nedenle I, II ve III birlikte doğrudur; yalnız birini seçmek eksik genellemedir.",
+     "l": 2,
+     "k": "Tuzluluğu etkileyen etkenler"
+    },
+    {
+     "q": "Gelgit genliğinin en büyük olduğu bileşik (kabarma) gelgitler ile ilgili hangisi doğrudur?",
+     "o": [
+      "Ay'ın ilk ve son dördün evrelerinde, Güneş ile Ay'ın çekimleri dik açıyla etkilediğinde oluşur.",
+      "Rüzgârın kıyıya doğru estiği günlerde oluşur.",
+      "Yalnızca Dünya günberideyken, yılda bir kez görülür.",
+      "Kapalı denizlerde, açık okyanuslara göre daha belirgindir.",
+      "Yeni Ay ve dolunay evrelerinde Güneş, Ay ve Dünya aynı doğru üzerinde olduğunda oluşur."
+     ],
+     "a": 4,
+     "e": "Bileşik (kabarma) gelgit Güneş, Ay ve Dünya aynı doğrultudayken (yeni Ay ve dolunay) iki çekimin üst üste binmesiyle oluşur; ayda iki kez görülür. Dördün evrelerinde çekimler dik açıyla çalıştığından genlik küçüktür (ölü gelgit). Akdeniz ve Karadeniz gibi kapalı denizlerde gelgit genliği çok küçüktür. Rüzgâr kabarması gelgitle karıştırılmamalıdır.",
+     "l": 2,
+     "k": "Gelgit; bileşik (spring) ve ölü (neap) gelgit"
+    },
+    {
+     "q": "Jenny'nin toprak oluşum denkleminde S = f(cl, o, r, p, t) ifadesindeki etkenler hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Kil, organik madde, kaya, gözenek, tuzluluk",
+      "Sıcaklık, oksijen, yağış, basınç, topografya",
+      "İklim, ozon, rüzgâr, pH, toprak dokusu",
+      "İklim, organizmalar, rölyef, ana materyal, zaman",
+      "Bulut, okyanus, yükselti, nüfus, teknoloji"
+     ],
+     "a": 3,
+     "e": "Hans Jenny (1941) toprağın beş durum etkeninin işlevi olduğunu öne sürmüştür: iklim (cl), organizmalar (o), rölyef (r), ana materyal (p) ve zaman (t). Rölyef eğim ve bakı yoluyla su ve aşınmayı, ana materyal doku ve mineralleri, zaman ise profil gelişim derecesini belirler. pH, kil ve organik madde etkenler değil, bu etkenlerin ürünü olan toprak özellikleridir.",
+     "l": 1,
+     "k": "Jenny (1941) toprak oluşum etkenleri"
+    },
+    {
+     "q": "İğne yapraklı ormanlarla kaplı, soğuk ve nemli bir bölgede asidik humusun etkisiyle demir ve alüminyumun üst katmandan yıkanıp alt katmanda biriktiği, yüzeye yakın kısımda kül renkli bir E horizonunun oluştuğu süreç hangisidir?",
+     "o": [
+      "Laterizasyon",
+      "Kalsifikasyon",
+      "Gleyleşme",
+      "Tuzlaşma",
+      "Podzolleşme"
+     ],
+     "a": 4,
+     "e": "Podzolleşmede iğne yapraklı ağaçların asidik döküntüsü organik asitler üretir; demir, alüminyum ve organik madde üst katmandan yıkanır, geriye kuvarsça zengin kül renkli E horizonu kalır, bunlar B horizonunda birikir. Laterizasyon sıcak-nemli tropiklerde silisin yıkanıp demir-alüminyum oksitlerin kalmasıdır. Kalsifikasyon yarı kurak koşullarda kireç birikimidir. Gleyleşme su doygunluğunda indirgenmedir.",
+     "l": 1,
+     "k": "Toprak oluşum süreçleri: podzolleşme"
+    },
+    {
+     "q": "Laterit topraklar için aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Sıcak ve sürekli nemli koşullarda yoğun kimyasal ayrışmayla oluşurlar.",
+      "Humus birikimi çok yüksek olduğundan dünyanın en verimli tahıl topraklarıdır.",
+      "Besin tuzları hızla yıkandığı için orman kaldırıldıktan sonra verim hızla düşer.",
+      "Silis yıkanırken demir ve alüminyum oksitler birikir, renk kırmızımsıdır.",
+      "Bazı alanlarda boksit yataklarının oluşumuyla ilişkilidir."
+     ],
+     "a": 1,
+     "e": "Tropikal yağmur ormanında ölü organik madde yüksek sıcaklık ve nemde çok hızlı ayrışır; besinler toprakta değil canlı bitki kütlesinde döngüdedir. Bu yüzden laterit humusça fakir ve orman açılınca verimsizdir; en verimli tahıl toprakları humusça zengin çernozyomlardır. Diğer ifadeler doğrudur; alüminyumca zenginleşmiş laterit profilleri boksit yataklarını oluşturabilir.",
+     "l": 2,
+     "k": "Laterit (Oxisol); ferralitleşme"
+    },
+    {
+     "q": "Zonal, intrazonal ve azonal topraklarla ilgili eşleştirmelerden hangisi doğrudur?",
+     "o": [
+      "Terra rossa – azonal",
+      "Alüvyal toprak – zonal",
+      "Çernozyom – intrazonal",
+      "Podzol – azonal",
+      "Rendzina – intrazonal"
+     ],
+     "a": 4,
+     "e": "Rendzina, kalker ya da marn gibi kireçli ana materyalin baskın etkisiyle oluşan koyu renkli, sığ bir topraktır; iklimden çok ana materyal belirleyici olduğu için intrazonaldir. Terra rossa da kalker üzerinde oluşan intrazonal topraktır. Alüvyal topraklar profil geliştirmemiş genç (azonal) topraklardır. Çernozyom ve podzol iklim-bitki örtüsünün belirlediği zonal topraklardır.",
+     "l": 2,
+     "k": "Zonal-intrazonal-azonal toprak sınıflaması"
+    },
+    {
+     "q": "USDA toprak taksonomisindeki ordolar ile özellikleri eşleştirildiğinde hangisi yanlış olur?",
+     "o": [
+      "Mollisol – bozkır altında gelişen, koyu renkli, humusça zengin topraklar",
+      "Oxisol – ileri derecede ayrışmış tropikal topraklar",
+      "Gelisol – permafrost içeren topraklar",
+      "Histosol – çok kurak bölgelerde kireç ve tuz biriktiren topraklar",
+      "Vertisol – ıslanınca şişen, kuruyunca derin çatlaklar oluşturan killi topraklar"
+     ],
+     "a": 3,
+     "e": "Histosol, büyük ölçüde organik maddeden oluşan turba ve bataklık topraklarıdır; su doygunluğu ayrışmayı yavaşlattığı için organik madde birikir. Kurak bölgelerde kireç, jips ve tuz biriktiren topraklar Aridisol ordosundadır. Mollisol çernozyoma, Oxisol laterite, Gelisol permafrostlu tundra topraklarına karşılık gelir; Vertisol şişen-büzülen kilce zengindir.",
+     "l": 3,
+     "k": "USDA toprak taksonomisi (12 ordo)"
+    },
+    {
+     "q": "Laboratuvarda bir toprak örneğinin %40 kum, %40 silt ve %20 kil içerdiği belirlenmiştir. USDA toprak dokusu üçgenine göre bu toprağın doku sınıfı hangisidir?",
+     "o": [
+      "Kum",
+      "Tın",
+      "Kil",
+      "Siltli kil",
+      "Kumlu kil"
+     ],
+     "a": 1,
+     "e": "%40 kum, %40 silt ve %20 kil bileşimi doku üçgeninde tın (balçık, loam) alanına düşer. Tın, kum, silt ve kilin dengeli karışımıdır; hem su tutma hem havalanma bakımından tarıma en elverişli dokulardan biridir. Kil sınıfı için kil oranının yaklaşık %40'ı aşması gerekir; kum sınıfı ise kumun %85'in üzerinde olduğu topraklardır. USDA'da kum 2–0,05 mm, silt 0,05–0,002 mm, kil 0,002 mm'den küçüktür.",
+     "l": 2,
+     "k": "Toprak dokusu; USDA doku üçgeni"
+    },
+    {
+     "q": "Evrensel Toprak Kaybı Eşitliği (A = R · K · LS · C · P) ile hesaplanan bir yamaçta R = 800, K = 0,25, LS = 1,5, C = 0,2 ve P = 0,5'tir. Bitki örtüsü yönetimi iyileştirilerek C değeri 0,05'e düşürülürse yıllık toprak kaybı ton/ha olarak nasıl değişir?",
+     "o": [
+      "30'dan 7,5'e düşer",
+      "30'dan 15'e düşer",
+      "60'tan 15'e düşer",
+      "7,5'ten 30'a çıkar",
+      "30'dan 3'e düşer"
+     ],
+     "a": 0,
+     "e": "İlk durumda A = 800 × 0,25 × 1,5 × 0,2 × 0,5 = 30 ton/ha/yıl'dır. C değeri 0,2'den 0,05'e, yani dörtte birine indiğinde diğer etkenler aynı kaldığı için kayıp da dörtte birine iner: 30 × 0,25 = 7,5 ton/ha/yıl (cevap 7,5). C bitki örtüsü-ürün yönetimi, P ise teraslama ve eş yükselti sürümü gibi koruma önlemleri etkenidir.",
+     "l": 3,
+     "k": "USLE (Wischmeier ve Smith)"
+    },
+    {
+     "q": "Kurak ve yarı kurak bölgelerde yetersiz drenajla yapılan aşırı sulama sonucunda toprak yüzeyinde beyaz bir kabuk oluşmuş ve verim düşmüştür. Bu sorunun adı ve temel nedeni hangisidir?",
+     "o": [
+      "Tuzlaşma; sulama suyunun buharlaşmasıyla tuzların yüzeyde birikmesi",
+      "Podzolleşme; asidik yaprak döküntüsü",
+      "Laterizasyon; silisin yıkanması",
+      "Gleyleşme; oksijenin bol olması",
+      "Kalsifikasyon; şiddetli yağışla kirecin tümüyle yıkanması"
+     ],
+     "a": 0,
+     "e": "Buharlaşmanın yüksek olduğu ortamda yetersiz drenajla aşırı sulama yapılırsa taban suyu yükselir; kılcal yükselen su buharlaşınca çözünmüş tuzlar yüzeyde birikir (sekonder tuzlaşma). Çözüm, drenaj kanalları, yıkama suyu ve damla sulamadır. Gleyleşme oksijen eksikliğinde olur; kalsifikasyon kirecin yıkanması değil birikmesidir. Podzolleşme ve laterizasyon nemli iklimlerin süreçleridir.",
+     "l": 1,
+     "k": "Sekonder tuzlaşma; sulama ve drenaj"
+    },
+    {
+     "q": "Whittaker biyom diyagramında yıllık ortalama sıcaklığı yaklaşık 25 °C, yıllık yağışı yaklaşık 1000 mm olan ve kurak bir mevsim yaşayan bir alan için en olası biyom hangisidir?",
+     "o": [
+      "Tundra",
+      "Tayga",
+      "Savan",
+      "Ilıman yaprak döken orman",
+      "Tropikal yağmur ormanı"
+     ],
+     "a": 2,
+     "e": "Sıcak ama belirgin kurak mevsimi bulunan ve yağışı yağmur ormanı için yetersiz kalan alanlarda ağaçlı çayır, yani savan gelişir; yangın ve otlayıcılar ağaç yoğunluğunu sınırlar. Tropikal yağmur ormanı yıl boyu bol yağış (genellikle 2000 mm'nin üzeri) gerektirir. Tundra ve tayga soğuk biyomlardır; ılıman yaprak döken orman orta enlemlerde ve daha düşük sıcaklıklarda görülür.",
+     "l": 2,
+     "k": "Whittaker biyom diyagramı; savan"
+    },
+    {
+     "q": "Akdeniz tipi iklimin görüldüğü beş bölge ve bu bölgelerdeki sert yapraklı çalı formasyonlarının yerel adları eşleştirildiğinde hangisi yanlış olur?",
+     "o": [
+      "Kaliforniya – chaparral",
+      "Orta Şili – matorral",
+      "Güney Afrika'nın Cape bölgesi – fynbos",
+      "Güneybatı Avustralya – mallee",
+      "Arjantin – pampa"
+     ],
+     "a": 4,
+     "e": "Pampa, Arjantin'deki ılıman çayır (bozkır) formasyonudur; Akdeniz tipi bir çalılık değildir. Akdeniz iklimi beş bölgede görülür: Akdeniz Havzası (maki-garig), Kaliforniya (chaparral), Orta Şili (matorral), Cape bölgesi (fynbos) ve güneybatı Avustralya (mallee, kwongan). Bu formasyonların ortak özelliği yaz kuraklığına uyumlu sert, küçük ve mumsu yapraklar ile yangına uyumdur.",
+     "l": 3,
+     "k": "Akdeniz biyomu; sklerofil formasyonlar"
+    },
+    {
+     "q": "Kuzey Amerika'da prairie, Avrasya'da bozkır, Güney Afrika'da veld adı verilen formasyonun genel özellikleri arasında hangisi yer almaz?",
+     "o": [
+      "Orta enlemlerde yarı kurak, karasal iklim koşullarında gelişmesi",
+      "Kalın, humusça zengin koyu renkli topraklarla ilişkili olması",
+      "Yıl boyu yüksek sıcaklık ve bol yağışla çok katlı orman yapısı göstermesi",
+      "Yaz kuraklığı ve yangınların ağaç gelişimini sınırlaması",
+      "Günümüzde büyük bölümünün tahıl tarımına açılmış olması"
+     ],
+     "a": 2,
+     "e": "Ilıman çayırlar orta enlemlerde, karasal ve yarı kurak koşullarda gelişir; ağaç yerine otsu bitkiler hâkimdir. Kök sistemlerinin bıraktığı bol organik madde çernozyom gibi verimli toprakları oluşturur; bu yüzden büyük bölümü tahıl alanına dönüştürülmüştür. Yıl boyu sıcak ve yağışlı, çok katlı orman yapısı tropikal yağmur ormanına özgüdür; çayır biyomu için söylenemez.",
+     "l": 1,
+     "k": "Ilıman çayır biyomu"
+    },
+    {
+     "q": "Ada biyocoğrafyası kuramına (MacArthur ve Wilson) göre aşağıdaki adalardan hangisinde denge tür sayısının en yüksek olması beklenir?",
+     "o": [
+      "Anakaraya uzak, küçük ada",
+      "Anakaraya yakın, büyük ada",
+      "Anakaraya uzak, büyük ada",
+      "Anakaraya yakın, küçük ada",
+      "Anakaraya uzaklığı ve büyüklüğü fark etmez; tür sayısı yalnızca iklime bağlıdır"
+     ],
+     "a": 1,
+     "e": "Kurama göre adadaki tür sayısı göç (yerleşme) hızı ile yok olma hızının dengesiyle belirlenir. Anakaraya yakınlık göç hızını artırır; büyük alan ise daha geniş popülasyon ve habitat çeşitliliği sağlayarak yok olma hızını düşürür. Bu yüzden yakın ve büyük adada denge tür sayısı en yüksektir; uzak ve küçük adada en düşüktür. Kuram iklimi değil, uzaklık ve alanı temel değişken alır.",
+     "l": 2,
+     "k": "Ada biyocoğrafyası kuramı (MacArthur ve Wilson, 1967)"
+    },
+    {
+     "q": "Tür-alan ilişkisi S = c · A^z biçiminde verilen bir takımadada z = 0,25'tir. Alanı diğerinin 16 katı olan adada tür sayısının kaç kat fazla olması beklenir?",
+     "o": [
+      "1,5",
+      "2",
+      "4",
+      "8",
+      "16"
+     ],
+     "a": 1,
+     "e": "Tür sayıları oranı (A₁/A₂)^z = 16^0,25 biçiminde hesaplanır. 16'nın dördüncü kökü 2'dir; büyük adada yaklaşık 2 kat tür beklenir (cevap 2). Tür sayısının alanla doğru orantılı arttığını düşünmek 16 sonucunu verir; bu en sık yanılgıdır. Alan büyüdükçe tür sayısı artar ama artış hızı yavaşlar. Bu ilişki korunan alanların büyüklüğünün tasarımında da kullanılır.",
+     "l": 3,
+     "k": "Tür-alan ilişkisi (Arrhenius; Preston)"
+    },
+    {
+     "q": "Bir ekosistemde birincil üreticiler yılda 50.000 kcal enerji bağlamaktadır. Trofik düzeyler arasında yaklaşık %10'luk aktarım varsayılırsa ikincil tüketicilere (etçillere) ulaşan enerji yaklaşık kaç kcal'dir?",
+     "o": [
+      "50",
+      "500",
+      "5000",
+      "10.000",
+      "45.000"
+     ],
+     "a": 1,
+     "e": "Lindeman'ın ekolojik verim yaklaşımına göre her trofik düzeye bir alt düzeyin enerjisinin yaklaşık %10'u aktarılır. Birincil tüketiciler 50.000 × 0,1 = 5000 kcal, ikincil tüketiciler 5000 × 0,1 = 500 kcal alır (cevap 500). 5000 değeri birincil tüketicilere aittir. Enerjinin büyük kısmı solunum, ısı ve sindirilmeyen madde olarak kaybedildiği için besin zincirleri genellikle 4–5 halkayı aşmaz.",
+     "l": 2,
+     "k": "Ekolojik piramit; %10 kuralı (Lindeman)"
+    },
+    {
+     "q": "Soğuk iklimlerde yaşayan sıcakkanlı hayvanlarda kulak, kuyruk ve bacak gibi vücut uzantılarının, sıcak iklimdeki akrabalarına göre daha kısa olması hangi kuralla açıklanır?",
+     "o": [
+      "Allen kuralı",
+      "Bergmann kuralı",
+      "Gloger kuralı",
+      "Rapoport kuralı",
+      "Liebig minimum yasası"
+     ],
+     "a": 0,
+     "e": "Allen kuralı, soğuk iklimlerde vücut uzantılarının kısaldığını ve böylece yüzey/hacim oranı küçülerek ısı kaybının azaldığını belirtir; kutup tilkisinin küçük kulakları ile çöl tilkisinin büyük kulakları klasik örnektir. Bergmann kuralı soğukta vücut boyutunun büyümesini, Gloger kuralı sıcak-nemli ortamda pigmentasyonun koyulaşmasını açıklar. Liebig yasası sınırlayıcı etmenle ilgilidir.",
+     "l": 3,
+     "k": "Ekocoğrafik kurallar: Bergmann, Allen, Gloger"
+    },
+    {
+     "q": "Wallace'ın klasik zoocoğrafya bölgeleri dikkate alındığında Bali ile Lombok arasından geçen Wallace çizgisinin önemi nedir?",
+     "o": [
+      "Palearktik ile Nearktik bölgeleri ayıran Bering Boğazı'nı temsil etmesi",
+      "Akdeniz ile Kızıldeniz faunalarının karıştığı kanalı göstermesi",
+      "Oryantal (Hint-Malaya) ve Avustralya faunalarının belirgin biçimde ayrıldığı geçiş sınırı olması",
+      "Neotropikal bölge ile Etiyopya bölgesini ayırması",
+      "Kıtasal kayma kuramını reddeden bir sınır olması"
+     ],
+     "a": 2,
+     "e": "Wallace çizgisi, buzul dönemlerinde bile kara bağlantısının kurulmadığı derin bir deniz boğazını izler; batısında Asya kökenli (Oryantal), doğusunda keseli memeliler gibi Avustralya kökenli faunanın ağırlıkta olduğu bir geçiş sınırıdır. Wallace'ın altı bölgesi Palearktik, Nearktik, Neotropikal, Etiyopya, Oryantal ve Avustralya'dır. Çizgi kıtasal kaymayla çelişmez; tersine levha tarihini yansıtır.",
+     "l": 3,
+     "k": "Wallace çizgisi; zoocoğrafya bölgeleri"
+    },
+    {
+     "q": "Türkiye'nin bitki coğrafyası bölgeleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Türkiye yalnızca Akdeniz flora bölgesine girer.",
+      "Avrupa-Sibirya flora bölgesi İç Anadolu'nun tamamını kapsar.",
+      "Türkiye'de endemik bitki türü bulunmaz.",
+      "İran-Turan flora bölgesi yalnızca Karadeniz kıyılarını kapsar.",
+      "Türkiye Avrupa-Sibirya, Akdeniz ve İran-Turan flora bölgelerinin buluştuğu bir alandadır."
+     ],
+     "a": 4,
+     "e": "Türkiye üç büyük flora bölgesinin (Avrupa-Sibirya, Akdeniz ve İran-Turan) kesiştiği bir konumdadır; bu konum, yükselti ve yer şekli çeşitliliği ile birleşerek yüksek endemizmi doğurur. Endemik bitki türleri toplam floranın yaklaşık üçte biri düzeyindedir. Avrupa-Sibirya bölgesi özellikle Karadeniz kesimini, İran-Turan bölgesi İç ve Doğu Anadolu'nun büyük bölümünü kapsar.",
+     "l": 1,
+     "k": "Türkiye flora bölgeleri; Davis'in Flora of Turkey çalışması"
+    },
+    {
+     "q": "Volkanik bir patlamanın ardından lav örtüsü üzerinde önce likenlerin, sonra yosunların, ardından otsu bitkilerin ve en sonunda çalı ve ağaçların yerleşmesi hangi süreçtir?",
+     "o": [
+      "Birincil süksesyon",
+      "İkincil süksesyon",
+      "Retrogresyon",
+      "Ötrofikasyon",
+      "Biyolojik birikim"
+     ],
+     "a": 0,
+     "e": "Daha önce toprak ve canlı bulunmayan yüzeyde (lav, buzulun açtığı kaya, yeni kumul) başlayan dizi birincil süksesyondur; öncü likenler kayayı ayrıştırarak toprak oluşumunu başlatır. İkincil süksesyon, yangın, terk edilmiş tarla gibi toprağın korunduğu bozulmuş alanlarda başlar ve daha hızlı ilerler. Dizinin sonunda iklimle dengedeki topluluğa klimaks denir.",
+     "l": 1,
+     "k": "Ekolojik süksesyon; öncü tür ve klimaks"
+    },
+    {
+     "q": "I. Tayga biyomunda baskın ağaçlar çoğunlukla iğne yapraklı ve her dem yeşildir.\nII. Tundrada permafrost, kök gelişimini ve drenajı kısıtlar.\nIII. Tropikal yağmur ormanında toprak, besinlerin büyük bölümünü canlı biyokütleye göre daha fazla depolar.\nYukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Tayga (boreal orman) çoğunlukla ladin, çam ve göknar gibi iğne yapraklılardan oluşur; Sibirya'da yaprak döken melez (karaçam) de yaygındır. Tundrada permafrost suyun sızmasını engeller, yazın üst katman çamurlaşır ve kökler sığ kalır. Tropikal yağmur ormanında ise besinlerin büyük bölümü toprakta değil canlı biyokütlede döngüdedir; III bu nedenle yanlıştır. Doğru cevap I ve II'dir.",
+     "l": 3,
+     "k": "Biyomlar: tayga, tundra, tropikal yağmur ormanı"
+    },
+    {
+     "q": "Aynı enlemde yükseltisi 4000 metreyi aşan bir tropikal dağda etekten zirveye doğru gözlenen bitki kuşaklanmasını en iyi açıklayan ilke hangisidir?",
+     "o": [
+      "Yükseltiyle sıcaklığın azalması nedeniyle bitki kuşaklarının ekvatordan kutba doğru enlem kuşaklarını andırır biçimde sıralanması",
+      "Yükseltiyle yağışın sürekli azalması nedeniyle zirvenin her zaman çöl olması",
+      "Yükseldikçe sıcaklığın artması nedeniyle zirvede tropikal orman bulunması",
+      "Bakı etkisinin tropik dağlarda bitki kuşaklarını tamamen ortadan kaldırması",
+      "Toprakların yükseltiyle kalınlaşması nedeniyle zirvede en sık ormanın bulunması"
+     ],
+     "a": 0,
+     "e": "Humboldt'un And dağlarındaki gözlemlerinden beri bilinen ilkeye göre troposferde yükseltiyle sıcaklık azaldığından dağ yamaçlarında bitki kuşakları, Ekvator'dan kutuplara doğru görülen enlem kuşaklarına benzer bir dizilim gösterir: alçakta tropikal orman, yukarıda bulut ormanı, iğne yapraklılar ve en üstte alpin çayır ile kar. Yağış her zaman yükseltiyle azalmaz; orografik yağış çoğu zaman artırır.",
+     "l": 3,
+     "k": "Dikey bitki kuşaklanması (Humboldt)"
+    },
+    {
+     "q": "Bir coğrafya öğretmeni 'Yeraltı suyu yerin altındaki büyük göller ve nehirler hâlinde bulunur.' düşüncesindeki öğrencilere yönelik etkinlik planlamaktadır. Bu kavram yanılgısını gidermek için en uygun etkinlik hangisidir?",
+     "o": [
+      "Dünya akarsularının uzunluklarını ezberletmek",
+      "Yeraltı suyu tanımını deftere beş kez yazdırmak",
+      "Yalnızca mağara fotoğraflarını gösterip yeraltı göllerini anlatmak",
+      "Okyanus akıntıları haritasını boyatmak",
+      "Şeffaf bir kaba çakıl, kum ve kil doldurup su ekleyerek suyun gözenekleri nasıl doldurduğunu ve su tablasını gözlemletmek"
+     ],
+     "a": 4,
+     "e": "Kavramsal değişim için öğrencinin mevcut düşüncesiyle çelişen somut bir gözlem gerekir. Kap içindeki akifer modeli, suyun kayaç ve tortulların gözenek ve çatlaklarında bulunduğunu, su tablasının nasıl oluştuğunu ve farklı malzemelerin geçirgenliğini doğrudan gösterir. Mağara fotoğrafları yalnızca karst istisnasını öne çıkararak yanılgıyı pekiştirebilir; ezber ve tekrar yazma kavramsal değişim sağlamaz.",
+     "l": 1,
+     "k": "Alan eğitimi: kavram yanılgısı ve modelle öğretim"
+    },
+    {
+     "q": "Öğrencilerin okul yakınındaki bir derede debi ölçümü, su sıcaklığı ve bulanıklık gözlemi yaparak verileri mevsimlere göre karşılaştırdığı çalışma, coğrafya öğretiminde öncelikle hangi yaklaşımı yansıtır?",
+     "o": [
+      "Düz anlatım",
+      "Ezbere dayalı tekrar",
+      "Gösterip yaptırma yerine yalnız okuma",
+      "Arazi çalışmasına dayalı sorgulama",
+      "Programlı öğretim"
+     ],
+     "a": 3,
+     "e": "Öğrencilerin soru oluşturup sahada veri toplaması, ölçmesi ve verileri karşılaştırarak sonuç çıkarması arazi çalışmasına dayalı sorgulama (coğrafi sorgulama) yaklaşımıdır. Bu yaklaşım gözlem, ölçme, veri yorumlama ve çevre bilinci becerilerini birlikte geliştirir. Düz anlatım ve ezbere dayalı tekrar öğrencinin aktif veri toplamasını içermez; programlı öğretim küçük adımlı bireysel materyale dayanır.",
+     "l": 1,
+     "k": "Alan eğitimi: arazi çalışması ve coğrafi sorgulama"
+    },
+    {
+     "q": "Bir öğretmen biyomları öğretirken öğrencilere farklı istasyonların aylık sıcaklık-yağış verilerini vererek klimagram çizdiriyor, ardından her klimagramı uygun biyom fotoğrafıyla eşleştirmelerini istiyor. Bu etkinliğin temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Biyom adlarını alfabetik sıraya dizmek",
+      "İklim verisiyle bitki örtüsü arasındaki neden-sonuç ilişkisini veri yorumlayarak kurdurmak",
+      "Öğrencilerin çizim becerisini yalnızca estetik açıdan geliştirmek",
+      "Fotoğrafların hangi kamerayla çekildiğini tartışmak",
+      "Ezberlenen biyom tanımlarını kontrol etmek"
+     ],
+     "a": 1,
+     "e": "Klimagram çizip biyomla eşleştirme, öğrencinin sıcaklık ve yağışın yıl içindeki dağılımından bitki örtüsünü çıkarmasını gerektirir; bu, ilişkisel düşünme ve veri okuryazarlığını geliştiren bir etkinliktir. Amaç tanım ezberi ya da alfabetik sıralama değildir. Çizim yalnızca estetik amaçlı değil, veriyi görselleştirme aracıdır. Etkinlik coğrafi sorgulama ve grafik okuma becerilerini birlikte hedefler.",
+     "l": 2,
+     "k": "Alan eğitimi: klimagram, veri okuryazarlığı"
+    },
+    {
+     "q": "Toprak konusunu işleyen bir öğretmen 'Toprak yalnızca cansız kayaç kırıntılarından oluşur.' yanılgısını fark ediyor. Aşağıdaki etkinliklerden hangisi bu yanılgıyı gidermeye en az katkı sağlar?",
+     "o": [
+      "Bir toprak örneğini büyüteçle inceleyip canlı ve organik kalıntıları belirlemek",
+      "Okul bahçesinde toprak profili açıp horizonları renk ve organik madde bakımından karşılaştırmak",
+      "Kompost yapımıyla organik maddenin toprağa dönüşümünü izlemek",
+      "Toprak tanımını içermeyen bir dünya siyasi haritası boyamak",
+      "Toprak solucanlarının ve mikroorganizmaların toprak oluşumundaki rolünü araştırmak"
+     ],
+     "a": 3,
+     "e": "Siyasi harita boyamak toprakla ilgili hiçbir kavramı ele almaz, yanılgıya da doğrudan dokunmaz. Büyüteçle inceleme, toprak profili açma, kompost gözlemi ve toprak canlılarını araştırma ise toprağın mineral parçacıklar, organik madde, su, hava ve canlılardan oluşan dinamik bir sistem olduğunu somut biçimde gösterir. Bu etkinlikler kavramsal değişimi destekleyen yaşantılardır.",
+     "l": 1,
+     "k": "Alan eğitimi: toprak kavram yanılgıları"
+    }
+   ]
+  },
+  {
+   "id": "ocog_beseri",
+   "title": "Nüfus, Yerleşme ve Kültür Coğrafyası",
+   "minutes": 14,
+   "kaynak": "ÖSYM ÖABT Coğrafya Öğretmenliği alan bilgisi kapsamı (beşerî coğrafya: nüfus, göç, yerleşme ve kültür coğrafyası) ve alan eğitimi; lisans nüfus, yerleşme ve kültür coğrafyası ders kitapları; BM Dünya Nüfus Beklentileri 2024",
+   "summary": [
+    [
+     "Dünya nüfusu",
+     "BM Dünya Nüfus Beklentileri 2024'e göre dünya nüfusu Kasım 2022'de 8 milyarı aşmış, 2024'te yaklaşık 8,2 milyara ulaşmıştır; 2080'lerin ortasında yaklaşık 10,3 milyarla zirve yapması beklenmektedir. Hindistan 2023'te Çin'i geçerek en kalabalık ülke olmuştur. Nüfus; iklim, yer şekilleri, su, verimli toprak gibi doğal ve sanayi, tarih, ulaşım gibi beşerî etkenlere bağlı olarak muson Asya'sı, Avrupa ve Kuzey Amerika'nın doğusunda yoğunlaşır."
+    ],
+    [
+     "Nüfus göstergeleri",
+     "Doğal artış hızı = kaba doğum hızı − kaba ölüm hızı; toplam değişime net göç eklenir. Katlanma süresi ≈ 70 / yüzde artış hızı. Bağımlılık oranı = (0-14 + 65 ve üzeri) / (15-64) × 100. Bebek ölüm hızının paydası canlı doğum sayısıdır. Aritmetik yoğunluk nüfus/toplam alan, fizyolojik yoğunluk nüfus/tarım alanı, tarımsal yoğunluk tarımla geçinen nüfus/tarım alanıdır."
+    ],
+    [
+     "Demografik dönüşüm",
+     "Thompson ve Notestein'a dayanan modelde nüfus yüksek doğum-yüksek ölüm aşamasından ölümün düştüğü hızlı artış aşamasına, doğumun düştüğü yavaşlama aşamasına ve düşük-düşük dengeye geçer; bazı ülkeler doğumun ölümün altına indiği azalma aşamasındadır. Omran'ın epidemiyolojik geçişi ölüm nedenlerinin bulaşıcıdan kronik hastalıklara kaymasını, ikinci demografik dönüşüm ise kalıcı düşük doğurganlığı açıklar. Nüfus ivmesi doğurganlık düştükten sonra da artışın sürmesidir."
+    ],
+    [
+     "Nüfus kuramları",
+     "Malthus (1798) nüfusun geometrik, besinin aritmetik arttığını ve nüfusun önleyici ve pozitif denetimlerle sınırlandığını savunmuştur. Boserup (1965) nüfus baskısının tarımsal yoğunlaşmayı tetiklediğini, yeni Malthusçular (Ehrlich, Roma Kulübü) kaynak sınırlarını vurgulamıştır. Nüfus piramitleri genişleyen, durağan ve daralan tiplere ayrılır."
+    ],
+    [
+     "Göç kuramları",
+     "Ravenstein (1885, 1889) göçün çoğunlukla kısa mesafeli ve basamaklı olduğunu, her akımın karşı akım doğurduğunu ileri sürmüştür. Lee (1966) köken, varış, araya giren engeller ve kişisel etkenleri; Stouffer (1940) araya giren fırsatları; çekim modeli nüfusların çarpımı ve uzaklığı esas alır. Zelinsky (1971) hareketlilik geçişini tanımlamıştır."
+    ],
+    [
+     "Ekonomik ve yapısal göç yaklaşımları",
+     "Neo-klasik yaklaşım ücret farkını (Todaro beklenen gelir), yeni göç ekonomisi (Stark) hanenin risk çeşitlendirmesini ve havaleleri, çifte işgücü piyasası kuramı (Piore) gelişmiş ülkelerdeki yapısal işgücü talebini, dünya sistemleri yaklaşımı merkez-çevre ilişkisini, göç ağları kuramı ise kişisel bağların maliyeti düşürüp göçü kendi kendini besler hâle getirmesini öne çıkarır."
+    ],
+    [
+     "Kentleşme",
+     "Kentleşme, kentte yaşayan nüfusun oranının artmasıdır; dünyada kentli nüfus 21. yüzyılın ilk on yılında kırsal nüfusu geçmiştir. Gelişmekte olan ülkelerde sanayileşmeden hızlı kentleşme (aşırı kentleşme) kayıt dışı yerleşmeleri büyütür. Megakent (10 milyon üzeri), megalopolis (Gottmann), küresel kent (Sassen), banliyöleşme, karşı kentleşme ve soylulaştırma (Glass) temel kavramlardır."
+    ],
+    [
+     "Kent içi modeller ve kent sistemi",
+     "Burgess eşmerkezli halkalar (MİA, geçiş kuşağı, işçi, orta sınıf, banliyö), Hoyt sektörler, Harris-Ullman çok çekirdekli modeli önermiştir. Christaller'in merkezî yer kuramında eşik ve erim kavramları, altıgen pazar alanları ve K = 3 (pazar), K = 4 (ulaşım), K = 7 (yönetim) ilkeleri vardır. Kent büyüklük sıralaması kuralına göre Pn = P1 / n; en büyük kentin orantısız büyüklüğü öncü kent olgusudur."
+    ],
+    [
+     "Kırsal yerleşme",
+     "Kırsal yerleşmeler toplu, dağınık ve çizgisel desen gösterir. Su kıtlığı, savunma ve ortak arazi kullanımı toplu; suyun bol olduğu engebeli ve yağışlı alanlar dağınık; yol, vadi ve kıyılar çizgisel yerleşmeyi teşvik eder. Yerleşme yeri seçiminde su, savunma, ulaşım düğümü ve verimli toprak belirleyicidir."
+    ],
+    [
+     "Kültür coğrafyası",
+     "Sauer (1925) kültürel peyzajı tanımlamış ve Berkeley okulunu kurmuştur. Çevresel determinizm (Ratzel, Semple, Huntington) ile olasılıkçılık (Vidal de la Blache) karşıt yaklaşımlardır. Yayılma türleri bulaşıcı, hiyerarşik, uyarıcı ve yer değiştirmelidir (Hägerstrand). Hint-Avrupa en çok konuşulan dil ailesidir; Hristiyanlık, İslam ve Budizm evrenselci, Hinduizm, Yahudilik ve Şintoizm etnik dinlerdir."
+    ]
+   ],
+   "mustKnow": [
+    "Doğal artış = KDH − KÖH (binde); binde 10 = yüzde 1. Toplam değişim = doğal artış + net göç.",
+    "Katlanma süresi ≈ 70 / yüzde artış hızı.",
+    "Bağımlılık oranı = (0-14 + 65+) / (15-64) × 100; bebek ölüm hızının paydası canlı doğum.",
+    "Fizyolojik yoğunluk = nüfus / tarım alanı.",
+    "Demografik dönüşüm 2. aşama: ölüm düşer, doğum yüksek → hızlı artış.",
+    "Malthus: nüfus geometrik, besin aritmetik; Boserup: nüfus baskısı → tarımsal yenilik.",
+    "Ravenstein: kısa mesafe, basamaklı göç, karşı akım; kırlılar daha çok göçer.",
+    "Lee: köken + varış + araya giren engeller + kişisel etkenler; Stouffer: araya giren fırsatlar.",
+    "Stark: hane riski ve havaleler; Piore: çifte işgücü piyasası; Zelinsky: hareketlilik geçişi.",
+    "Burgess halka, Hoyt sektör, Harris-Ullman çok çekirdek.",
+    "Christaller: eşik = en az talep, erim = en uzak mesafe; K = 3 pazar, K = 4 ulaşım, K = 7 yönetim.",
+    "Sauer: kültürel peyzaj; Vidal de la Blache: olasılıkçılık; Ratzel-Semple: determinizm."
+   ],
+   "haps": [
+    {
+     "f": "Eşik ve erim farkı?",
+     "b": "Eşik: hizmetin ayakta kalması için gereken en az nüfus/talep. Erim: tüketicinin gitmeye razı olduğu en uzak mesafe.",
+     "hot": true
+    },
+    {
+     "f": "Nüfus ivmesi nedir?",
+     "b": "Doğurganlık yenilenme düzeyinin altına inse de genç yaş yapısı nedeniyle nüfusun bir süre daha artması.",
+     "hot": true
+    },
+    {
+     "f": "Fizyolojik ve tarımsal yoğunluk farkı?",
+     "b": "Fizyolojik: tüm nüfus / tarım alanı. Tarımsal: tarımla geçinen nüfus / tarım alanı."
+    },
+    {
+     "f": "Reilly kırılma noktası?",
+     "b": "Küçük kentten uzaklık = D / (1 + √(P_büyük / P_küçük))."
+    },
+    {
+     "f": "Kent büyüklük sıralaması kuralı?",
+     "b": "Pn = P1 / n. En büyük kent bunun çok üzerindeyse öncü (primat) kent."
+    },
+    {
+     "f": "Stark ile Piore'yi ayır.",
+     "b": "Stark (yeni göç ekonomisi): hane, risk çeşitlendirme, havale. Piore: gelişmiş ülkede yapısal ikincil işgücü talebi."
+    },
+    {
+     "f": "Uyarıcı yayılma örneği?",
+     "b": "Fikir benimsenir, biçim yerel koşullara uyarlanır (yerel menülü hızlı yemek zinciri)."
+    },
+    {
+     "f": "Olasılıkçılık kimden?",
+     "b": "Vidal de la Blache (adı Lucien Febvre koydu): doğa olanak sunar, seçimi kültür yapar."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Demografik dönüşüm modelinin ikinci aşamasında görülen hızlı nüfus artışının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Ölüm hızının sağlık, beslenme ve hijyendeki iyileşmeyle hızla düşmesi, doğum hızının ise yüksek kalması",
+      "Doğum hızının hızla düşmesi",
+      "Doğum ve ölüm hızlarının birlikte yükselmesi",
+      "Dış göçün çok artması",
+      "Doğum hızının ölüm hızının altına inmesi"
+     ],
+     "a": 0,
+     "e": "İkinci aşamada aşı, temiz su, hijyen ve beslenmedeki iyileşmeler ölüm hızını, özellikle bebek ve çocuk ölümlerini hızla düşürür; doğurganlık ise kültürel ve ekonomik nedenlerle bir süre yüksek kalır. Aradaki makas nüfusun hızla artmasına yol açar. Doğum hızının düşmesi üçüncü aşamanın, doğumun ölümün altına inmesi ise bazı modellerde eklenen beşinci aşamanın özelliğidir.",
+     "l": 1,
+     "k": "Demografik dönüşüm modeli (Thompson, Notestein)"
+    },
+    {
+     "q": "Kaba doğum hızı binde 18, kaba ölüm hızı binde 8 olan ve göç almayan bir ülkenin yıllık doğal nüfus artış hızı yüzde kaçtır?",
+     "o": [
+      "%0,1",
+      "%1",
+      "%2,6",
+      "%10",
+      "%26"
+     ],
+     "a": 1,
+     "e": "Doğal artış hızı = kaba doğum hızı − kaba ölüm hızı = 18 − 8 = binde 10'dur. Binde 10, yüzde 1'e eşittir (cevap %1). Binde değeri doğrudan yüzde olarak yazmak %10 hatasını, iki hızı toplamak ise binde 26 değerini verir. Göç olmadığından toplam artış doğal artışa eşittir; göçlü nüfusta net göç hızı da eklenir.",
+     "l": 1,
+     "k": "Doğal artış hızı (‰)"
+    },
+    {
+     "q": "Yıllık nüfus artış hızı %1,4 olan bir ülkenin nüfusunun bu hız sabit kalırsa yaklaşık kaç yılda iki katına çıkması beklenir?",
+     "o": [
+      "14",
+      "35",
+      "50",
+      "70",
+      "98"
+     ],
+     "a": 2,
+     "e": "Katlanma süresi, sabit üstel büyümede yaklaşık 70 / (yüzde artış hızı) formülüyle hesaplanır (70 kuralı; ln 2 ≈ 0,693). 70 / 1,4 = 50 yıl bulunur (cevap 50). 35 yıl %2'lik artışa karşılık gelir; 98 ise 70 ile 1,4'ü çarpmaktan doğan işlem hatasıdır. Bu kural, artış hızındaki küçük farkların uzun dönemde çok büyük nüfus farklarına yol açtığını gösterir.",
+     "l": 2,
+     "k": "Nüfusun ikiye katlanma süresi (70 kuralı)"
+    },
+    {
+     "q": "Bir ülkede 0-14 yaş grubunda 24 milyon, 15-64 yaş grubunda 64 milyon, 65 ve üzeri yaş grubunda 8 milyon kişi yaşamaktadır. Bu ülkenin toplam yaş bağımlılık oranı kaçtır?",
+     "o": [
+      "12,5",
+      "33,3",
+      "37,5",
+      "50",
+      "66,7"
+     ],
+     "a": 3,
+     "e": "Toplam bağımlılık oranı = (0-14 + 65 ve üzeri) / (15-64) × 100 = (24 + 8) / 64 × 100 = 50'dir (cevap 50). Bu, her 100 çalışma çağındaki kişiye 50 bağımlı düştüğünü gösterir. 37,5 yalnızca genç bağımlılık oranı, 12,5 yaşlı bağımlılık oranıdır. 33,3 ise bağımlıları toplam nüfusa bölmekten doğan hatadır.",
+     "l": 2,
+     "k": "Yaş bağımlılık oranı"
+    },
+    {
+     "q": "Nüfusu 30 milyon, yüzölçümü 600.000 km², tarım alanı 150.000 km² olan bir ülkenin fizyolojik nüfus yoğunluğu kaç kişi/km²'dir?",
+     "o": [
+      "20",
+      "50",
+      "150",
+      "200",
+      "250"
+     ],
+     "a": 3,
+     "e": "Fizyolojik yoğunluk, toplam nüfusun tarım alanına bölünmesiyle bulunur: 30.000.000 / 150.000 = 200 kişi/km² (cevap 200). Aritmetik yoğunluk ise nüfusun toplam yüzölçümüne bölümüdür (50 kişi/km²). Tarımsal yoğunluk yalnız tarımla geçinen nüfusu tarım alanına böler. Fizyolojik yoğunluk, tarım alanı kısıtlı ülkelerde (Mısır gibi) toprak üzerindeki baskıyı aritmetik yoğunluktan daha iyi yansıtır.",
+     "l": 1,
+     "k": "Aritmetik, fizyolojik ve tarımsal nüfus yoğunluğu"
+    },
+    {
+     "q": "Nüfusu 400.000 olan bir ilde bir yılda il dışından 18.000 kişi göç ederek gelmiş, 12.000 kişi il dışına göç etmiştir. Bu ilin net göç hızı binde kaçtır?",
+     "o": [
+      "Binde 6",
+      "Binde 15",
+      "Binde 30",
+      "Binde 45",
+      "Binde 75"
+     ],
+     "a": 1,
+     "e": "Net göç hızı = (gelen − giden) / nüfus × 1000 = (18.000 − 12.000) / 400.000 × 1000 = binde 15'tir (cevap binde 15). Pozitif değer ilin net göç aldığını gösterir. Binde 45 yalnızca gelenlerin, binde 30 yalnızca gidenlerin hızına karşılık gelir; binde 75 ise toplam göç hareketliliğidir (brüt göç hızı). Binde 6 farkın binlik ile ifade edilmemesinden kaynaklanır.",
+     "l": 3,
+     "k": "Net göç hızı"
+    },
+    {
+     "q": "Nüfus piramidi tabanı dar, orta ve üst yaş gruplarında genişleyen, yaşlı nüfus oranı yüksek bir ülke için aşağıdakilerden hangisi beklenmez?",
+     "o": [
+      "Doğurganlığın yenilenme düzeyinin altında olması",
+      "Ortanca yaşın yüksek olması",
+      "Emeklilik ve sağlık harcamalarının artması",
+      "Bebek ölüm hızının çok yüksek olması",
+      "Ortalama yaşam süresinin uzun olması"
+     ],
+     "a": 3,
+     "e": "Tabanı dar, üst kesimleri geniş (daralan, regresif) piramit düşük doğurganlık ve uzun yaşam süresinin göstergesidir; ortanca yaş yüksektir, emeklilik ve sağlık yükü artar. Yüksek bebek ölüm hızı ise sağlık hizmetlerinin yetersiz olduğu, tabanı geniş ve yukarı doğru hızla daralan genç nüfus yapısındaki ülkelerin özelliğidir; bu piramitle bağdaşmaz.",
+     "l": 1,
+     "k": "Nüfus piramidi türleri"
+    },
+    {
+     "q": "Malthus'un 'Nüfus İlkesi Üzerine Deneme' (1798) adlı eserindeki görüşlerle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Nüfusun aritmetik, besin üretiminin geometrik dizide arttığını savunmuştur.",
+      "Nüfus baskısının tarımsal yoğunlaşmayı ve teknolojik yeniliği tetiklediğini ileri sürmüştür.",
+      "Göçün kısa mesafede yoğunlaştığını gösteren yasalar geliştirmiştir.",
+      "Demografik dönüşümün beş aşamasını ilk kez tanımlamıştır.",
+      "Nüfusun geometrik, besin üretiminin aritmetik dizide arttığını ve nüfusun kıtlık, salgın ve savaş gibi pozitif denetimlerle sınırlandığını öne sürmüştür."
+     ],
+     "a": 4,
+     "e": "Malthus nüfusun geometrik, geçim araçlarının aritmetik dizide arttığını; bu açığın evliliği geciktirme gibi önleyici denetimler ya da kıtlık, salgın ve savaş gibi pozitif denetimlerle kapandığını savunmuştur. Nüfus baskısının tarımsal yenilik doğurduğu görüşü Ester Boserup'a (1965), göç yasaları Ravenstein'a aittir. Demografik dönüşüm modeli Thompson ve Notestein ile ilişkilendirilir.",
+     "l": 1,
+     "k": "Malthus (1798); Boserup (1965)"
+    },
+    {
+     "q": "'Nüfus artışı, toprak üzerindeki baskıyı artırarak nadas süresinin kısalmasına, sulama ve gübreleme gibi yoğun tarım tekniklerinin benimsenmesine yol açar.' görüşü hangi düşünüre aittir?",
+     "o": [
+      "Thomas Malthus",
+      "Wilbur Zelinsky",
+      "Paul Ehrlich",
+      "Ernst Ravenstein",
+      "Ester Boserup"
+     ],
+     "a": 4,
+     "e": "Ester Boserup 'Tarımsal Büyümenin Koşulları' (1965) adlı çalışmasında Malthus'un tersine nüfus baskısının tarımsal yoğunlaşmanın ve yeniliğin itici gücü olduğunu savunmuştur; bu nedenle iyimser (Malthus karşıtı) bir yaklaşım olarak anılır. Malthus nüfusun kaynakları aşacağı uyarısını yapmıştır; Ehrlich 'Nüfus Bombası' ile yeni Malthusçu görüşü temsil eder. Ravenstein göç, Zelinsky hareketlilik geçişiyle tanınır.",
+     "l": 2,
+     "k": "Boserup tarımsal yoğunlaşma kuramı"
+    },
+    {
+     "q": "Bir ülkede doğurganlık yenilenme düzeyinin altına indiği hâlde nüfus birkaç on yıl daha artmaya devam etmektedir. Bu durum en iyi hangi kavramla açıklanır?",
+     "o": [
+      "Nüfus ivmesi (momentumu)",
+      "Beyin göçü",
+      "Epidemiyolojik geçiş",
+      "Fizyolojik yoğunluk",
+      "Kentsel yayılma"
+     ],
+     "a": 0,
+     "e": "Geçmişteki yüksek doğurganlık döneminde doğan kalabalık kuşaklar doğurganlık çağına girdiğinde, kadın başına düşen çocuk sayısı düşük olsa da toplam doğum sayısı yüksek kalır; bu nedenle nüfus bir süre daha artar. Buna nüfus ivmesi (momentumu) denir. Epidemiyolojik geçiş ölüm nedenlerinin bulaşıcı hastalıklardan kronik hastalıklara kaymasıdır; diğer seçenekler bu olguyu açıklamaz.",
+     "l": 3,
+     "k": "Nüfus ivmesi; yenilenme düzeyinde doğurganlık"
+    },
+    {
+     "q": "Omran'ın (1971) epidemiyolojik geçiş kuramına göre toplumlar geliştikçe hangi değişim beklenir?",
+     "o": [
+      "Ölüm nedenlerinin kronik ve dejeneratif hastalıklardan bulaşıcı hastalıklara kayması",
+      "Ölüm nedenlerinin salgın ve bulaşıcı hastalıklardan kalp-damar hastalıkları ve kanser gibi kronik hastalıklara kayması",
+      "Doğum hızının sürekli artması",
+      "Kentleşmenin durması",
+      "Ortalama yaşam süresinin kısalması"
+     ],
+     "a": 1,
+     "e": "Omran'a göre toplumlar salgın ve kıtlık çağından, salgınların gerilediği döneme, ardından dejeneratif ve insan yapımı hastalıklar çağına geçer; ölüm nedenleri bulaşıcı hastalıklardan kalp-damar hastalıkları, kanser ve diyabet gibi kronik hastalıklara kayar. Seçeneklerden ilki süreci ters kurmaktadır. Bu geçişle birlikte ortalama yaşam süresi uzar; dolayısıyla kısalma beklenmez.",
+     "l": 2,
+     "k": "Epidemiyolojik geçiş (Omran, 1971)"
+    },
+    {
+     "q": "Ravenstein'ın göç yasalarıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Kırsal kesimde yaşayanlar kentlilere göre daha az göç eder.",
+      "Göç çoğunlukla basamaklı (adım adım) ilerler.",
+      "Her ana göç akımı bir karşı akım doğurur.",
+      "Uzun mesafeli göçmenler büyük ticaret ve sanayi merkezlerini tercih eder.",
+      "Göçmenlerin çoğu kısa mesafeye göç eder."
+     ],
+     "a": 0,
+     "e": "Ravenstein (1885, 1889) İngiltere nüfus sayımı verilerinden kır doğumluların kentlilerden daha fazla göç ettiğini, göçün çoğunlukla kısa mesafeli ve basamaklı olduğunu, her akımın bir karşı akım doğurduğunu ve uzun mesafeli göçmenlerin büyük ticaret-sanayi merkezlerine yöneldiğini ileri sürmüştür. Bu nedenle 'kırsal kesimde yaşayanlar daha az göç eder' ifadesi yasalarla çelişir.",
+     "l": 2,
+     "k": "Ravenstein göç yasaları (1885, 1889)"
+    },
+    {
+     "q": "Everett Lee'nin (1966) göç kuramında göç kararını etkileyen dört etken grubu hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Mesafe, nüfus, yükselti, iklim",
+      "Arz, talep, fiyat, ücret",
+      "Köken bölgesine ait etkenler, varış bölgesine ait etkenler, araya giren engeller, kişisel etkenler",
+      "Merkez, yarı çevre, çevre, dış alan",
+      "Eşik, erim, hiyerarşi, pazar alanı"
+     ],
+     "a": 2,
+     "e": "Lee, göçü köken ve varış yerlerindeki artı, eksi ve nötr etkenler (itici ve çekici etkenler), aradaki mesafe, maliyet ve yasal kısıtlar gibi araya giren engeller ile yaş, eğitim ve kişilik gibi kişisel etkenlerin etkileşimiyle açıklamıştır. Merkez, yarı çevre ve çevre Wallerstein'ın dünya sistemleri kuramına; eşik ve erim Christaller'in merkezî yer kuramına aittir.",
+     "l": 1,
+     "k": "Lee (1966) itme-çekme kuramı"
+    },
+    {
+     "q": "A kentinin nüfusu 2 milyon, B kentinin 500 bin, C kentinin 1 milyondur. A-B arası 100 km, A-C arası 200 km'dir. Etkileşimin nüfusların çarpımıyla doğru, uzaklığın karesiyle ters orantılı olduğu çekim modeline göre A-B etkileşimi A-C etkileşiminin kaç katıdır?",
+     "o": [
+      "0,5",
+      "1",
+      "2",
+      "4",
+      "8"
+     ],
+     "a": 2,
+     "e": "Çekim modelinde etkileşim P₁ × P₂ / d² ile orantılıdır. A-B için 2.000.000 × 500.000 / 100² = 10¹² / 10⁴ = 10⁸; A-C için 2.000.000 × 1.000.000 / 200² = 2 × 10¹² / 4 × 10⁴ = 5 × 10⁷'dir. Oran 10⁸ / 5 × 10⁷ = 2'dir (cevap 2). Uzaklığın karesi yerine kendisi kullanılırsa oran 1 çıkar; bu sık yapılan hatadır. Model Zipf ve Stewart'ın sosyal fizik yaklaşımına dayanır.",
+     "l": 3,
+     "k": "Çekim (gravite) modeli"
+    },
+    {
+     "q": "Nüfusu 900 bin olan A kenti ile 100 bin olan B kenti arasındaki uzaklık 120 km'dir. Reilly-Converse kırılma noktası formülüne göre iki kentin ticari etki alanlarının sınırı B kentinden kaç km uzaktadır?",
+     "o": [
+      "12",
+      "30",
+      "40",
+      "60",
+      "90"
+     ],
+     "a": 1,
+     "e": "Kırılma noktasının küçük kentten (B) uzaklığı d = D / (1 + √(P_A / P_B)) ile bulunur. √(900.000 / 100.000) = √9 = 3; d = 120 / (1 + 3) = 30 km'dir (cevap 30). Sınır büyük kentten 90 km uzaktadır; 90 değerini seçmek mesafeyi yanlış kentten ölçmektir. Nüfus oranının karekökü yerine kendisi alınırsa 12 km bulunur. Büyük kentin etki alanı daha geniştir.",
+     "l": 3,
+     "k": "Reilly perakende çekim yasası; Converse kırılma noktası"
+    },
+    {
+     "q": "Stouffer'ın (1940) 'araya giren fırsatlar' modelinin temel önermesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Göç miktarı yalnızca iki yer arasındaki ücret farkına bağlıdır.",
+      "Göç, dünya ekonomisinin merkezinden çevresine doğru olur.",
+      "Göçmenler her zaman en büyük kente yönelir.",
+      "Göç, hane halkının riski çeşitlendirme stratejisidir.",
+      "Belirli bir uzaklığa giden göçmen sayısı, o uzaklıktaki fırsatlarla doğru, köken ile varış arasındaki fırsatların sayısıyla ters orantılıdır."
+     ],
+     "a": 4,
+     "e": "Stouffer, göçü salt fiziksel uzaklıkla değil, yol üzerindeki fırsatlarla açıklamıştır: köken ile varış arasında çok sayıda fırsat varsa göçmenlerin bir kısmı yolda kalır, böylece uzak hedefe giden göç azalır. Ücret farkı neo-klasik yaklaşımın, risk çeşitlendirme yeni göç ekonomisinin (Stark) önermesidir. Merkez-çevre vurgusu dünya sistemleri kuramına aittir.",
+     "l": 3,
+     "k": "Stouffer araya giren fırsatlar modeli"
+    },
+    {
+     "q": "Kırsal bir hanenin, gelir kaynaklarını çeşitlendirmek ve tarımsal riskleri azaltmak amacıyla bir üyesini yurt dışına çalışmaya göndermesi ve onun gönderdiği dövizle (havale) yatırım yapması hangi göç kuramıyla en iyi açıklanır?",
+     "o": [
+      "Yeni göç ekonomisi (Stark)",
+      "Neo-klasik makro ekonomi kuramı",
+      "Ravenstein göç yasaları",
+      "Çifte (bölünmüş) işgücü piyasası kuramı",
+      "Zelinsky hareketlilik geçişi hipotezi"
+     ],
+     "a": 0,
+     "e": "Yeni göç ekonomisi (Stark ve Bloom, 1985) göç kararını bireyin değil hanenin verdiğini, amacın yalnızca geliri en üst düzeye çıkarmak değil riskleri çeşitlendirmek ve sermaye piyasası eksikliklerini aşmak olduğunu savunur; havaleler bu stratejinin merkezindedir. Neo-klasik kuram bireysel ücret farkını, çifte işgücü piyasası kuramı gelişmiş ülkelerdeki yapısal işgücü talebini öne çıkarır.",
+     "l": 2,
+     "k": "Yeni göç ekonomisi (NELM)"
+    },
+    {
+     "q": "Michael Piore'un (1979) çifte (bölünmüş) işgücü piyasası kuramına göre uluslararası göçün temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Gönderen ülkelerdeki nüfus artışı",
+      "Göçmen ağlarının göç maliyetini düşürmesi",
+      "Hanelerin risk çeşitlendirme isteği",
+      "Gelişmiş ülkelerin ekonomilerinde yerli işgücünün kabul etmediği düşük statülü, düşük ücretli işlere yönelik yapısal talep",
+      "İklim değişikliği"
+     ],
+     "a": 3,
+     "e": "Piore'a göre gelişmiş ekonomilerde güvenceli ve iyi ücretli birincil sektörün yanında, düşük statülü ve güvencesiz ikincil sektör vardır; yerli işçiler bu işleri istemediği için göçmen işgücüne kalıcı bir talep doğar. Göç gönderen ülkenin itici etkenlerinden değil, alıcı ülkenin çekici talebinden kaynaklanır. Ağ kuramı ve yeni göç ekonomisi farklı mekanizmalara dayanır.",
+     "l": 3,
+     "k": "Çifte işgücü piyasası kuramı (Piore)"
+    },
+    {
+     "q": "I. Daha önce göç etmiş akrabalar ve hemşerilerin yeni göçmenlere iş ve konut bulmada yardım etmesi\nII. Bu yardımın göçün maliyetini ve riskini düşürmesi\nIII. Göçün zamanla kendi kendini besleyen bir sürece dönüşmesi\nYukarıdakilerden hangileri göç ağları kuramıyla tutarlıdır?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Göç ağları kuramına göre göçmenler ile köken bölgesindeki akraba ve tanıdıklar arasındaki kişilerarası bağlar, yeni göçmenlerin iş, konut ve bilgi edinme maliyetini ve riskini düşürür. Maliyet düştükçe göç olasılığı artar ve göç, başlangıçtaki nedenler ortadan kalksa bile kendi kendini besleyen bir süreç hâline gelir (birikimli nedensellik). Üç öncül de kuramla tutarlıdır.",
+     "l": 2,
+     "k": "Göç ağları kuramı (Massey vd.)"
+    },
+    {
+     "q": "Zelinsky'nin (1971) hareketlilik geçişi hipotezinin özünü en iyi ifade eden seçenek hangisidir?",
+     "o": [
+      "Göç biçimleri ve yoğunluğu, toplumların demografik dönüşüm ve modernleşme aşamalarıyla birlikte sistemli olarak değişir.",
+      "Göç yalnızca savaşlar nedeniyle olur.",
+      "Göçmenler en kısa yolu izler.",
+      "Göç miktarı uzaklığın karesiyle doğru orantılıdır.",
+      "Kentleşme oranı arttıkça göç tamamen sona erer."
+     ],
+     "a": 0,
+     "e": "Zelinsky, demografik dönüşüm modeline koşut olarak hareketlilik biçimlerinin de aşamalı değiştiğini ileri sürmüştür: geleneksel toplumda sınırlı hareketlilik, geçiş döneminde yoğun kırdan kente göç ve dış göç, ileri toplumda kentten kente göç, kentlerarası hareketlilik ve günlük yolculuk (commuting) öne çıkar. Hipotez göçün ortadan kalkacağını değil, biçim değiştireceğini söyler.",
+     "l": 3,
+     "k": "Zelinsky hareketlilik geçişi hipotezi"
+    },
+    {
+     "q": "Burgess'in (1925) eşmerkezli halkalar modelinde kent merkezini çevreleyen, eski konutların bozulduğu, yeni göçmenlerin ve hafif sanayinin yer aldığı kuşak hangisidir?",
+     "o": [
+      "Merkezî iş alanı",
+      "Geçiş kuşağı",
+      "İşçi konutları kuşağı",
+      "Orta sınıf konut kuşağı",
+      "Banliyö (yolculuk eden nüfus) kuşağı"
+     ],
+     "a": 1,
+     "e": "Burgess'in Chicago gözlemlerine dayanan modelinde merkezden dışa doğru merkezî iş alanı, geçiş kuşağı, işçi konutları, orta sınıf konutları ve banliyö kuşakları sıralanır. Geçiş kuşağı merkezî iş alanının genişleme baskısıyla bozulan eski konutları, yoksul yeni göçmenleri ve hafif sanayiyi barındırır. İşçi konutları kuşağı geçiş kuşağından kaçan çalışan sınıfın yaşadığı bir sonraki halkadır.",
+     "l": 1,
+     "k": "Burgess eşmerkezli halkalar modeli"
+    },
+    {
+     "q": "Hoyt'un (1939) sektör modelinin Burgess modelinden temel farkı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kentin birden çok merkez etrafında büyüdüğünü öne sürmesi",
+      "Kentlerin altıgen pazar alanları oluşturduğunu öne sürmesi",
+      "Kentin hiç merkezi olmadığını savunması",
+      "Arazi kullanımlarının merkezden dışa ulaşım hatları boyunca uzanan dilimler (sektörler) hâlinde geliştiğini öne sürmesi",
+      "Kent içi arazi kullanımının yalnızca topoğrafyaya bağlı olduğunu savunması"
+     ],
+     "a": 3,
+     "e": "Hoyt, konut kira değerlerini inceleyerek yüksek gelirli konut alanlarının merkezden dışa doğru ulaşım hatları ve çekici alanlar boyunca dilimler hâlinde büyüdüğünü, sanayinin de demiryolu ve su yolları boyunca sektör oluşturduğunu göstermiştir. Birden çok çekirdek görüşü Harris ve Ullman'ın (1945) modeline, altıgen pazar alanları Christaller'in merkezî yer kuramına aittir.",
+     "l": 3,
+     "k": "Hoyt sektör modeli; Harris-Ullman çok çekirdekli model"
+    },
+    {
+     "q": "Christaller'in merkezî yer kuramında 'eşik' ve 'erim' kavramları için hangisi doğrudur?",
+     "o": [
+      "Eşik, tüketicinin bir mal için gitmeye razı olduğu en uzak mesafedir; erim, bir işletmenin ayakta kalması için gereken en az talep ya da nüfustur.",
+      "Eşik, kentin yüzölçümü; erim, kentin nüfusudur.",
+      "Eşik ve erim aynı anlama gelir.",
+      "Eşik, bir mal ya da hizmetin sunulabilmesi için gereken en az nüfus (talep); erim, tüketicinin o mal için gitmeye razı olduğu en uzak mesafedir.",
+      "Eşik yalnızca sanayi, erim yalnızca tarım için kullanılır."
+     ],
+     "a": 3,
+     "e": "Eşik (threshold), bir mal ya da hizmetin kârlı biçimde sunulabilmesi için gereken en az nüfus veya talep düzeyidir. Erim (range), tüketicilerin o mal için gitmeye razı olduğu en uzak mesafedir. Üst düzey mal ve hizmetlerin (uzman hekim, büyük alışveriş merkezi) eşiği ve erimi büyük olduğundan bunlar yalnızca az sayıdaki büyük merkezde bulunur. İlk seçenek tanımları yer değiştirmiştir.",
+     "l": 1,
+     "k": "Christaller merkezî yer kuramı: eşik ve erim"
+    },
+    {
+     "q": "Christaller'in merkezî yer kuramında pazar ilkesi (K = 3), ulaşım ilkesi (K = 4) ve yönetim ilkesi (K = 7) ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "K = 3'te her üst düzey merkez, kendisi dahil üç alt düzey merkezin pazar alanına eşdeğer bir alana hizmet eder; bu ilke merkez sayısını en aza indirir.",
+      "K değeri yükseldikçe hiyerarşideki merkez sayısı azalır.",
+      "K = 7'de alt düzey merkezler iki ya da üç üst merkez arasında paylaşılır.",
+      "Üç ilkede de pazar alanları dairesel ve birbiriyle örtüşmeyen alanlar olarak çizilir.",
+      "K = 4'te alt düzey merkezler üst düzey merkezleri birleştiren ana yollar üzerinde, kenarların orta noktasında yer alır."
+     ],
+     "a": 4,
+     "e": "Ulaşım ilkesinde (K = 4) alt düzey merkezler, üst düzey merkezleri birleştiren yolların üzerinde altıgenin kenar ortalarında yer alır; böylece en çok merkez en az yolla bağlanır. K = 3 pazar ilkesinde amaç tüketicinin en yakın merkeze erişimidir. K = 7'de alt merkezler bölünmeden tek bir üst merkeze bağlanır (yönetsel bütünlük). Pazar alanları boşluk bırakmamak için altıgendir; K büyüdükçe merkez sayısı artar.",
+     "l": 3,
+     "k": "Christaller K = 3, 4, 7 ilkeleri"
+    },
+    {
+     "q": "Bir ülkede en büyük kentin nüfusu 6 milyondur. Kent büyüklük sıralaması kuralı (Zipf) tam olarak geçerliyse bu ülkede dördüncü büyük kentin nüfusu kaç olmalıdır?",
+     "o": [
+      "600 bin",
+      "1,2 milyon",
+      "1,5 milyon",
+      "2 milyon",
+      "3 milyon"
+     ],
+     "a": 2,
+     "e": "Kent büyüklük sıralaması kuralına göre n'inci kentin nüfusu Pn = P1 / n'dir. Dördüncü kent için 6.000.000 / 4 = 1.500.000 bulunur (cevap 1,5 milyon). 2 milyon üçüncü kentin, 3 milyon ikinci kentin, 1,2 milyon beşinci kentin beklenen nüfusudur. En büyük kentin bu kuralın öngördüğünden çok daha büyük olduğu durum 'öncü (primat) kent' olarak adlandırılır (Jefferson, 1939).",
+     "l": 1,
+     "k": "Kent büyüklük sıralaması kuralı (Zipf); öncü kent"
+    },
+    {
+     "q": "Mark Jefferson'ın (1939) 'öncü kent (primate city)' kavramına en uygun örnek durum hangisidir?",
+     "o": [
+      "Bir ülkede ilk üç kentin nüfuslarının birbirine çok yakın olması",
+      "Ülkenin en büyük kentinin, ikinci büyük kentin birkaç katı nüfusa sahip olması ve ekonomik, siyasal, kültürel işlevlerde ezici üstünlük taşıması",
+      "Bir kentin yalnızca turizm işlevi görmesi",
+      "Bir kentin nüfusunun azalması",
+      "Kentlerin altıgen pazar alanlarına göre dağılması"
+     ],
+     "a": 1,
+     "e": "Öncü kent, ülkenin en büyük kentinin ikinci kentten orantısız biçimde büyük olduğu ve ulusal yaşamın merkezini oluşturduğu durumdur; çoğunlukla sömürge geçmişi, merkeziyetçi yönetim ve tek limana dayalı ekonomilerle ilişkilidir. İlk kentlerin nüfuslarının birbirine yakın olması öncü kentin tersini, dengeli ya da çok merkezli kent sistemini gösterir. Altıgen pazar alanı Christaller'e aittir.",
+     "l": 1,
+     "k": "Öncü kent (Jefferson, 1939)"
+    },
+    {
+     "q": "I. Eski işçi mahallelerine orta ve üst gelirli grupların yerleşmesi\nII. Konut fiyatları ve kiraların artmasıyla eski sakinlerin yerinden edilmesi\nIII. Kent çeperinde yeni, düşük yoğunluklu tek aileli konut alanlarının yayılması\nYukarıdakilerden hangileri soylulaştırma (gentrification) sürecinin özellikleridir?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Ruth Glass'ın (1964) Londra için kullandığı soylulaştırma kavramı, kent merkezine yakın eski ve bakımsız işçi mahallelerine orta-üst gelir gruplarının yerleşmesini, konutların yenilenmesini ve artan kira ve fiyatlarla eski sakinlerin yerinden edilmesini anlatır. Kent çeperinde düşük yoğunluklu yeni konut alanlarının yayılması ise kentsel yayılma (sprawl) ya da banliyöleşmedir; III bu nedenle soylulaştırmaya ait değildir.",
+     "l": 2,
+     "k": "Soylulaştırma (Glass, 1964); kentsel yayılma"
+    },
+    {
+     "q": "Kentleşme kavramlarıyla ilgili eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Megalopolis – birbirine bitişen büyük kentlerin oluşturduğu sürekli kentsel kuşak (Gottmann)",
+      "Megakent – nüfusu 10 milyonu aşan kentsel yığılma",
+      "Küresel kent – küresel finans ve üretici hizmetlerinin denetim merkezi (Sassen)",
+      "Karşı kentleşme – nüfusun büyük kentlerden küçük kentlere ve kırsal alanlara yönelmesi",
+      "Banliyöleşme – kent merkezindeki eski mahallelerin üst gelir gruplarınca yenilenmesi"
+     ],
+     "a": 4,
+     "e": "Banliyöleşme, nüfusun ve işlevlerin kent merkezinden çevredeki banliyölere yayılmasıdır; merkezdeki eski mahallelerin üst gelir gruplarınca yenilenmesi soylulaştırmadır. Diğer eşleştirmeler doğrudur: Gottmann (1961) ABD'nin kuzeydoğu kıyısındaki kentsel kuşağı megalopolis olarak adlandırmıştır; Sassen (1991) New York, Londra ve Tokyo'yu küresel kentler olarak incelemiştir; karşı kentleşme ise büyük kentlerden dışa göçü anlatır.",
+     "l": 3,
+     "k": "Kentleşme kavramları"
+    },
+    {
+     "q": "Dünya nüfusuyla ilgili aşağıdaki ifadelerden hangisi Birleşmiş Milletler'in Dünya Nüfus Beklentileri 2024 değerlendirmesiyle tutarlıdır?",
+     "o": [
+      "Dünya nüfusu 2024'te 6 milyar dolayındadır ve hızla artmaktadır.",
+      "Dünyada doğurganlık hızı son 50 yılda artmıştır.",
+      "Dünya nüfusunun 2050'den önce azalmaya başladığı kesinleşmiştir.",
+      "Dünya nüfusunun 8 milyar eşiğini 2022'de aştığı, yüzyılın ikinci yarısında yaklaşık 10,3 milyar dolayında bir zirveye ulaşıp ardından hafifçe azalmaya başlayacağı öngörülmektedir.",
+      "Hindistan'ın nüfusu Çin'in nüfusunun yarısı kadardır."
+     ],
+     "a": 3,
+     "e": "BM'nin 2024 değerlendirmesine göre dünya nüfusu Kasım 2022'de 8 milyarı aşmış, 2024'te yaklaşık 8,2 milyara ulaşmıştır; nüfusun 2080'lerin ortasında yaklaşık 10,3 milyarla zirve yapıp ardından yavaşça azalacağı öngörülmektedir. Küresel doğurganlık son 50 yılda belirgin biçimde düşmüştür. Hindistan 2023'te Çin'i geçerek en kalabalık ülke olmuştur; nüfusları birbirine yakındır.",
+     "l": 2,
+     "k": "BM Dünya Nüfus Beklentileri 2024"
+    },
+    {
+     "q": "Kültür coğrafyasında 'Kültür etkendir, doğal alan araçtır, kültürel peyzaj sonuçtur.' görüşüyle kültürel peyzaj kavramını sistemleştiren ve Berkeley okulunun kurucusu sayılan coğrafyacı kimdir?",
+     "o": [
+      "Carl Sauer",
+      "Friedrich Ratzel",
+      "Ellen Churchill Semple",
+      "Paul Vidal de la Blache",
+      "Walter Christaller"
+     ],
+     "a": 0,
+     "e": "Carl Sauer 'Peyzajın Morfolojisi' (1925) adlı çalışmasında kültürel peyzajı, bir kültür grubunun doğal peyzajı zaman içinde biçimlendirmesinin ürünü olarak tanımlamış ve Berkeley okulunu kurmuştur. Ratzel ve Semple çevresel determinizmle, Vidal de la Blache olasılıkçılık ve 'yaşam tarzı (genre de vie)' kavramıyla, Christaller ise merkezî yer kuramıyla tanınır.",
+     "l": 1,
+     "k": "Sauer (1925) kültürel peyzaj; Berkeley okulu"
+    },
+    {
+     "q": "Aşağıdaki görüşlerden hangisi olasılıkçılık (posibilizm) yaklaşımını yansıtır?",
+     "o": [
+      "İklim, insanların zekâ ve kişilik özelliklerini doğrudan belirler.",
+      "Uygarlıklar yalnızca ılıman iklimlerde gelişebilir.",
+      "Doğal çevre insana belirli olanaklar ve sınırlar sunar; bu olanaklardan hangisinin seçileceğini toplumların kültürü, teknolojisi ve tercihleri belirler.",
+      "Bir ülkenin sınırları, canlı bir organizma gibi zorunlu olarak genişler.",
+      "Dağlık bölgelerde yaşayanlar her zaman tutucudur."
+     ],
+     "a": 2,
+     "e": "Olasılıkçılık, Vidal de la Blache'ın görüşlerine dayanır ve Lucien Febvre tarafından adlandırılmıştır: doğa olanaklar ve sınırlar sunar, insan bu olanaklar arasında kültürü ve teknolojisiyle seçim yapar. İklimin zekâ ve kişiliği doğrudan belirlediği, uygarlığın yalnız ılıman iklimde gelişebileceği ve dağlıların tutucu olduğu yargıları çevresel determinizme (Semple, Huntington) aittir. Organizma benzetmesi Ratzel'in görüşüdür.",
+     "l": 2,
+     "k": "Olasılıkçılık ve çevresel determinizm"
+    },
+    {
+     "q": "Bir yeniliğin önce büyük kentlerde benimsenip oradan daha küçük kentlere, en son kırsal alanlara ulaşması hangi yayılma türüne örnektir?",
+     "o": [
+      "Bulaşıcı (temas yoluyla) yayılma",
+      "Engellenmiş yayılma",
+      "Yer değiştirmeli yayılma",
+      "Uyarıcı yayılma",
+      "Hiyerarşik yayılma"
+     ],
+     "a": 4,
+     "e": "Hiyerarşik yayılmada yenilik mekânsal komşuluğa göre değil, yerleşme ya da toplumsal hiyerarşiye göre yayılır: önce büyük merkezlere, sonra alt kademedeki merkezlere sıçrar. Bulaşıcı yayılma komşudan komşuya kesintisiz yayılmadır. Yer değiştirmeli yayılmada yeniliği taşıyan insanlar göç ederek onu yeni bölgeye götürür. Uyarıcı yayılmada özgün yenilik değil, ardındaki fikir benimsenip yerel biçimde uyarlanır.",
+     "l": 1,
+     "k": "Kültürel yayılma türleri (Hägerstrand)"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi uyarıcı (stimulus) yayılmaya en uygun örnektir?",
+     "o": [
+      "Bir salgın hastalığın komşu köylere yayılması",
+      "Göçmenlerin dinlerini yeni yurtlarına taşıması",
+      "Bir modanın önce başkentte, sonra il merkezlerinde benimsenmesi",
+      "Uluslararası bir hızlı yemek zincirinin bazı ülkelerde menüsünü yerel inanç ve damak tadına göre uyarlayarak benimsenmesi",
+      "Bir dilin fetihle yeni bir bölgeye taşınması"
+     ],
+     "a": 3,
+     "e": "Uyarıcı yayılmada özgün kültür ögesi olduğu gibi benimsenmez; temel fikir alınır ve yerel koşullara göre değiştirilerek uygulanır. Menünün yerel inanç ve damak tadına göre değiştirilmesi bunun tipik örneğidir. Hastalığın komşu köylere geçmesi bulaşıcı yayılmaya, göçmenlerin dinlerini taşıması yer değiştirmeli yayılmaya, modanın başkentten il merkezlerine geçmesi hiyerarşik yayılmaya örnektir.",
+     "l": 3,
+     "k": "Uyarıcı yayılma"
+    },
+    {
+     "q": "Dünyadaki dil aileleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Afrika'daki dillerin tamamı tek bir dil ailesine aittir.",
+      "Ana dili olarak konuşan sayısı bakımından en büyük dil ailesi Hint-Avrupa dil ailesidir.",
+      "Austronezya dil ailesi yalnızca Avrupa'da konuşulur.",
+      "Arapça, Çin-Tibet dil ailesine aittir.",
+      "İngilizce, Latin kökenli Roman dilleri grubuna aittir."
+     ],
+     "a": 1,
+     "e": "Hint-Avrupa dil ailesi; Germen, Roman, Slav, Hint-İran gibi kollarıyla ana dil olarak konuşan sayısı bakımından en büyük dil ailesidir. Afrika'da Nijer-Kongo, Afro-Asyatik, Nil-Sahra gibi birçok aile bulunur. Austronezya ailesi Madagaskar'dan Pasifik adalarına uzanır. Arapça Afro-Asyatik (Sami) ailesindendir. İngilizce Latince'den çok söz almış olsa da Germen koluna aittir.",
+     "l": 1,
+     "k": "Dil aileleri ve dağılışı"
+    },
+    {
+     "q": "Bir liman kentinde farklı dilleri konuşan tüccarlar arasında ortaya çıkan basitleştirilmiş iletişim dili, sonraki kuşaklarda bir topluluğun ana dili hâline gelmiştir. Bu süreç için hangisi doğrudur?",
+     "o": [
+      "Bir pidgin dilin kreolleşmesi",
+      "Bir lingua franca'nın lehçeye dönüşmesi",
+      "Bir dilin ölü dil hâline gelmesi",
+      "Bir resmî dilin standartlaşması",
+      "Bir dilin izolat olması"
+     ],
+     "a": 0,
+     "e": "Ana dili farklı gruplar arasında ticaret gibi sınırlı amaçlarla oluşan, dil bilgisi ve söz varlığı basitleştirilmiş iletişim dili pidgindir; pidginin bir sonraki kuşakta ana dil olarak edinilip zenginleşmesine kreolleşme denir. Lingua franca, farklı dilleri konuşanların ortak iletişim dili olarak kullandığı herhangi bir dildir (bir pidgin olabilir ama ana dil olması gerekmez). İzolat, akrabası bilinmeyen dildir (Baskça).",
+     "l": 3,
+     "k": "Pidgin, kreol ve lingua franca"
+    },
+    {
+     "q": "Dinlerin coğrafi dağılışıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Hristiyanlık, İslam ve Budizm evrenselci (yayılmacı) dinler olarak sınıflanır.",
+      "Hinduizm, mensuplarının büyük çoğunluğu Güney Asya'da yaşayan etnik bir dindir.",
+      "Şintoizm ağırlıklı olarak Hindistan'da yaygın evrenselci bir dindir.",
+      "Theravada Budizmi ağırlıklı olarak Sri Lanka, Myanmar ve Tayland'da yaygındır.",
+      "Müslüman nüfusun en fazla olduğu ülke Endonezya'dır."
+     ],
+     "a": 2,
+     "e": "Şintoizm Japonya'ya özgü etnik bir dindir; Hindistan'la ve evrenselci dinlerle ilişkisi yoktur. Hristiyanlık, İslam ve Budizm farklı etnik grupları kapsayan evrenselci dinlerdir. Hinduizm mensuplarının çok büyük bölümü Hindistan ve Nepal'dedir. Endonezya Müslüman nüfusu en kalabalık ülkedir. Theravada Budizmi Sri Lanka ve Güneydoğu Asya'nın anakara kesiminde, Mahayana Doğu Asya'da yaygındır.",
+     "l": 2,
+     "k": "Evrenselci ve etnik dinler; dinlerin dağılışı"
+    },
+    {
+     "q": "Kırsal yerleşme desenleriyle ilgili hangisi doğrudur?",
+     "o": [
+      "Yerleşme deseninin doğal çevreyle ilişkisi yoktur.",
+      "Dağınık yerleşme, yalnızca su kaynaklarının tek bir noktada toplandığı kurak alanlarda görülür.",
+      "Çizgisel yerleşme, yalnızca dağ zirvelerinde görülür.",
+      "Engebeli ve yağışlı alanlarda yerleşmeler her zaman toplu olur.",
+      "Toplu (çekirdek) yerleşme, su kaynaklarının sınırlı olduğu ya da savunma gereksiniminin yüksek olduğu yerlerde yaygındır."
+     ],
+     "a": 4,
+     "e": "Su kaynaklarının az ve belirli noktalarda olduğu kurak alanlar, ortak savunma ihtiyacı ve ortak arazi kullanımı toplu yerleşmeyi teşvik eder. Dağınık yerleşme ise suyun her yerde bulunabildiği, engebeli ve yağışlı alanlarda (örneğin Doğu Karadeniz) yaygındır. Çizgisel yerleşmeler yol, akarsu, kıyı ya da vadi boyunca uzanır. Yerleşme deseni doğal ve beşerî etkenlerin birlikte ürünüdür.",
+     "l": 2,
+     "k": "Kırsal yerleşme desenleri"
+    },
+    {
+     "q": "Bir ülkede kentsel nüfusun toplam nüfusa oranı yüksek olmasına karşın kentlerde altyapı, istihdam ve konut yetersizliği belirgin; kayıt dışı yerleşmeler hızla büyümektedir. Bu durum en iyi hangi kavramla açıklanır?",
+     "o": [
+      "Aşırı kentleşme (sanayileşmeden hızlı kentleşme)",
+      "Karşı kentleşme",
+      "Soylulaştırma",
+      "Akıllı büyüme",
+      "Kentsel yenileme"
+     ],
+     "a": 0,
+     "e": "Aşırı kentleşme, kent nüfusunun sanayileşme ve istihdam olanaklarından daha hızlı artmasıdır; sonucu işsizlik, enformel sektör, altyapı yetersizliği ve gecekondu ya da kayıt dışı yerleşmelerin yayılmasıdır. Karşı kentleşme nüfusun büyük kentlerden uzaklaşmasıdır. Soylulaştırma ve kentsel yenileme merkezdeki dönüşümü, akıllı büyüme ise yoğun ve planlı kent gelişimini hedefleyen planlama yaklaşımını anlatır.",
+     "l": 3,
+     "k": "Aşırı kentleşme; kayıt dışı yerleşmeler"
+    },
+    {
+     "q": "Bir coğrafya öğretmeni nüfus konusunu işlerken öğrencilere üç farklı ülkenin nüfus piramidini vererek piramitlerden ülkelerin gelişmişlik düzeyi, doğurganlık ve gelecekteki eğitim, sağlık ve istihdam gereksinimleri hakkında çıkarımda bulunmalarını istiyor. Bu etkinlik öncelikle hangi beceriyi geliştirir?",
+     "o": [
+      "Coğrafi verileri grafikten okuyup yorumlama ve geleceğe yönelik çıkarım yapma",
+      "Ülke başkentlerini ezberleme",
+      "Harita projeksiyonu seçme",
+      "Kayaç türlerini tanıma",
+      "Yerel saat hesaplama"
+     ],
+     "a": 0,
+     "e": "Nüfus piramidini yorumlamak öğrencinin grafik okuryazarlığını, veriden neden-sonuç ilişkisi kurmasını ve geleceğe yönelik planlama çıkarımı yapmasını gerektirir; bu, coğrafi sorgulama ve veri analizi becerisidir. Başkent ezberi, harita projeksiyonu, kayaç tanıma ve yerel saat hesaplama nüfus piramidiyle ilgisizdir. Etkinlik ayrıca ülkeler arası karşılaştırma yoluyla analitik düşünmeyi destekler.",
+     "l": 1,
+     "k": "Alan eğitimi: grafik okuryazarlığı ve çıkarım"
+    },
+    {
+     "q": "Göç konusunu işleyen bir öğretmen, öğrencilerden ailelerindeki göç deneyimlerini büyükleriyle görüşerek kaydetmelerini, ardından bu deneyimleri itici-çekici etkenlere göre sınıflandırmalarını istiyor. Bu uygulamanın en belirgin katkısı hangisidir?",
+     "o": [
+      "Öğrencilerin harita çizim becerisini geliştirmesi",
+      "Öğrencilerin yalnızca ders kitabındaki tanımları ezberlemesini sağlaması",
+      "Göçün yalnızca uluslararası bir olgu olduğunu göstermesi",
+      "Sınav süresini kısaltması",
+      "Öğrencilerin yerel ve kişisel deneyimden yola çıkarak kuramsal kavramları anlamlandırmasını sağlaması"
+     ],
+     "a": 4,
+     "e": "Sözlü tarih görüşmesi, öğrencinin yakın çevresindeki somut göç deneyimlerini Lee'nin itici-çekici etkenleri gibi kuramsal kavramlarla ilişkilendirmesini sağlar; bu, anlamlı öğrenme ve yakından uzağa ilkesine uygundur. Etkinlik ezbere değil yorumlamaya dayanır; iç göç deneyimlerini de içerdiği için göçün yalnızca uluslararası olduğu düşüncesini değil, tersini gösterir. Harita çizimi etkinliğin odağında değildir.",
+     "l": 2,
+     "k": "Alan eğitimi: sözlü tarih, yakından uzağa ilkesi"
+    },
+    {
+     "q": "Bir öğrenci 'Bir ülkede kadın başına düşen çocuk sayısı 2'nin altına indiği anda nüfus azalmaya başlar.' demektedir. Öğretmenin bu kavram yanılgısını gidermek için en uygun açıklaması hangisidir?",
+     "o": [
+      "Nüfus artışını yalnızca göç belirler; doğurganlığın etkisi yoktur.",
+      "Doğurganlık düşse bile geçmişte doğmuş kalabalık genç kuşaklar doğurganlık çağında olduğu ve yaşam süresi uzadığı için nüfus bir süre daha artabilir.",
+      "Nüfus yalnızca savaşlar ve salgınlarla azalır.",
+      "Doğurganlık düştüğünde ölüm hızı da aynı anda yükselir.",
+      "Kadın başına düşen çocuk sayısı nüfusla ilgili değildir."
+     ],
+     "a": 1,
+     "e": "Öğrenci nüfus ivmesini (momentum) göz ardı etmektedir. Yaş yapısı genç olan bir nüfusta doğurganlık yenilenme düzeyinin (yaklaşık 2,1) altına inse bile, doğurganlık çağındaki kadınların sayısı fazla olduğu ve yaşam süresi uzadığı için yıllık doğum sayısı ölüm sayısını bir süre aşabilir. Göç de etkilidir ama tek belirleyici değildir. Doğurganlık düşüşüyle ölüm hızının aynı anda yükselmesi zorunlu değildir.",
+     "l": 3,
+     "k": "Alan eğitimi: kavram yanılgısı; nüfus ivmesi"
+    },
+    {
+     "q": "Kent coğrafyası dersinde öğrencilerin yaşadıkları kentin farklı bölümlerinde arazi kullanımını gözlemleyip CBS ortamında haritalamaları ve sonuçları Burgess, Hoyt ve Harris-Ullman modelleriyle karşılaştırmaları istenmektedir. Bu etkinlikle ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Kuramsal modellerin gerçek kentlere uygulanabilirliğini sorgulatır.",
+      "Modellerin her kente birebir uyduğunu kanıtlamayı amaçlar.",
+      "Öğrencilerin modellerin sınırlılıklarını fark etmesine yardım eder.",
+      "Arazi çalışması ile coğrafi teknolojileri bütünleştirir.",
+      "Mekânsal analiz ve karşılaştırma becerilerini geliştirir."
+     ],
+     "a": 1,
+     "e": "Kent modelleri belirli zaman ve yerlerdeki (çoğunlukla Kuzey Amerika) gözlemlere dayanan genellemelerdir; gerçek kentler topoğrafya, tarih ve planlama nedeniyle modellerden sapar. Etkinliğin amacı modellerin birebir uyduğunu kanıtlamak değil, uygunluğunu sorgulamak ve sınırlılıklarını fark ettirmektir. Diğer seçenekler etkinliğin gerçek kazanımlarıdır: arazi çalışması, CBS kullanımı ve karşılaştırmalı analiz.",
+     "l": 2,
+     "k": "Alan eğitimi: kent modelleri ve CBS"
+    },
+    {
+     "q": "Bir ülkede kaba doğum hızı binde 12, kaba ölüm hızı binde 10 iken net göç hızı binde −5'tir. Bu ülkenin nüfusu için hangisi söylenebilir?",
+     "o": [
+      "Nüfus binde 17 hızla artar.",
+      "Nüfus binde 7 hızla artar.",
+      "Nüfus binde 3 hızla azalır.",
+      "Nüfus binde 2 hızla artar.",
+      "Nüfus sabit kalır."
+     ],
+     "a": 2,
+     "e": "Toplam nüfus değişim hızı = doğal artış hızı + net göç hızı'dır. Doğal artış 12 − 10 = binde 2'dir; net göç hızı binde −5 olduğundan toplam değişim 2 + (−5) = binde −3'tür ; yani nüfus binde 3 hızla azalır (cevap binde 3 azalış). Yalnız doğal artışa bakmak 'binde 2 artar' yanılgısına yol açar. Doğal artışı pozitif olduğu hâlde dış göç veren ülkelerde nüfus bu nedenle azalabilir.",
+     "l": 2,
+     "k": "Nüfus değişim bileşenleri"
+    },
+    {
+     "q": "Bir ülkede bir yılda 40.000 canlı doğum olmuş, aynı yıl bir yaşın altındaki 360 bebek ölmüştür. Bu ülkenin bebek ölüm hızı binde kaçtır?",
+     "o": [
+      "Binde 0,9",
+      "Binde 3,6",
+      "Binde 9",
+      "Binde 36",
+      "Binde 90"
+     ],
+     "a": 2,
+     "e": "Bebek ölüm hızı = bir yaş altı ölüm sayısı / canlı doğum sayısı × 1000 = 360 / 40.000 × 1000 = binde 9'dur (cevap binde 9). Payda toplam nüfus değil canlı doğum sayısıdır; bu ayrım sınavda sık ölçülür. Bebek ölüm hızı sağlık hizmetleri, anne eğitimi ve beslenme koşullarına çok duyarlı olduğu için gelişmişliğin en güçlü göstergelerinden biri kabul edilir.",
+     "l": 1,
+     "k": "Bebek ölüm hızı"
+    },
+    {
+     "q": "Lesthaeghe ve van de Kaa'nın tanımladığı 'ikinci demografik dönüşüm' kavramıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Ölüm hızının ilk kez düşmeye başladığı dönemi anlatır.",
+      "Tarım toplumlarına özgü yüksek doğurganlığı anlatır.",
+      "Doğum hızının yeniden çok yükselmesini anlatır.",
+      "Bireyselleşme, evliliğin gecikmesi, evlilik dışı birlikteliklerin ve boşanmaların artması ile doğurganlığın kalıcı olarak yenilenme düzeyinin altında kalmasını anlatır.",
+      "Yalnızca göç hareketlerindeki artışı anlatır."
+     ],
+     "a": 3,
+     "e": "İkinci demografik dönüşüm kavramı (1980'ler), gelişmiş toplumlarda değer değişimine bağlı olarak evlilik yaşının yükselmesi, birlikte yaşamanın ve boşanmanın yaygınlaşması, ebeveynliğin ertelenmesi ve doğurganlığın kalıcı olarak yenilenme düzeyinin altında seyretmesini açıklar. Ölüm hızının ilk düşüşü klasik demografik dönüşümün ikinci aşamasıdır; yüksek doğurganlık geleneksel tarım toplumlarına aittir.",
+     "l": 3,
+     "k": "İkinci demografik dönüşüm"
+    }
+   ]
+  },
+  {
+   "id": "ocog_ekonomik",
+   "title": "Ekonomik Coğrafya",
+   "minutes": 14,
+   "kaynak": "ÖSYM ÖABT Coğrafya Öğretmenliği alan bilgisi kapsamı (ekonomik coğrafya: tarım, madenler ve enerji, sanayi, ulaşım, ticaret, turizm) ve alan eğitimi; lisans ekonomik coğrafya ders kitapları; Von Thünen (1826), Weber (1909) ve ilgili özgün kuramlar",
+   "summary": [
+    [
+     "Ekonomik faaliyet sektörleri",
+     "Ekonomik faaliyetler birincil (tarım, madencilik, ormancılık, balıkçılık), ikincil (imalat), üçüncül (hizmetler) ve bilgiye dayalı dördüncül sektörler olarak sınıflanır. Gelişmişlik arttıkça istihdam birincil sektörden ikincil, sonra hizmet sektörüne kayar. Yerelleşme katsayısı (bölgedeki sektör payı / ülkedeki sektör payı) 1'den büyükse bölge o sektörde uzmanlaşmıştır."
+    ],
+    [
+     "Von Thünen modeli",
+     "Von Thünen (1826) eş verimli düzlükte tek pazar kenti çevresinde ürün dağılışını taşıma maliyetiyle açıklar. Rant R = Y(p − c) − Y·f·d; rant (p − c)/f uzaklıkta sıfırlanır. Halkalar içten dışa süt-sebze, orman, tahıl sistemleri ve yaygın hayvancılıktır; halka sınırı iki rant eğrisinin kesiştiği uzaklıktır."
+    ],
+    [
+     "Tarım sistemleri",
+     "Whittlesey (1936) dünya tarım bölgelerini sınıflamıştır: göçebe (kes-yak) tarım, göçebe ve transhümans hayvancılık, yoğun pirinç tarımı, plantasyon, Akdeniz tarımı, ticari tahıl, karma tarım-hayvancılık, mandıracılık, pazar bahçeciliği ve ranching. Entansif tarımda birim alana yoğun girdi ve yüksek verim, ekstansif tarımda düşük girdi ve düşük verim vardır. Yeşil Devrim yüksek verimli tohum, gübre ve sulamaya dayanır."
+    ],
+    [
+     "Madenler ve enerji",
+     "Rezerv, kaynağın bugünkü teknoloji ve fiyatla ekonomik olarak çıkarılabilen kısmıdır; rezerv/üretim oranı mevcut koşullarda ömrü gösterir. Kömürleşme dizisi turba → linyit → taş kömürü → antrasittir. Hubbert üretimin çan eğrisi izleyeceğini öne sürmüştür. Kapasite faktörü gerçek üretimin kurulu güç × 8760 saate oranıdır; rüzgâr ve güneşte kesiklik nedeniyle düşüktür."
+    ],
+    [
+     "Weber ve sanayi yer seçimi",
+     "Weber (1909) en az maliyetli yeri taşıma, işgücü ve yığılma etkenleriyle açıklar. Malzeme indeksi = lokalize hammadde / ürün ağırlığı; 1'den büyükse hammaddeye, küçükse pazara yakın kurulur. İzodapanlar eşit ek taşıma maliyeti eğrileridir; kritik izodapan ucuz işgücü ya da yığılmanın yer değiştirmeyi haklı kılıp kılmadığını gösterir."
+    ],
+    [
+     "Diğer yer seçimi ve kalkınma kuramları",
+     "Hotelling rakiplerin kümelenmesini, Lösch kâr en çoklamayı, Vernon ürün yaşam döngüsünü, Perroux büyüme kutbunu, Myrdal kümülatif nedenselliği, Hirschman süzülme ve kutuplaşmayı, Friedmann merkez-çevreyi, Rostow kalkınma aşamalarını, Wallerstein dünya sistemlerini açıklar. Fordizm kitlesel üretim, esnek üretim ise tam zamanında üretim ve taşeron ağlarıdır."
+    ],
+    [
+     "Ulaşım",
+     "Ulaşım ağları düğüm ve bağlantılardan oluşur; Kansky'nin beta (e/v), gama ve siklomatik (e − v + p) indeksleri bağlantılılığı ölçer. Merkez-uç (hub-and-spoke) ağlar az hatla çok noktayı bağlar. Konteynerleşme yükleme maliyetini düşürmüş, çok modlu taşımacılığı ve küresel üretim ağlarını kolaylaştırmıştır."
+    ],
+    [
+     "Ticaret",
+     "Ricardo karşılaştırmalı üstünlüğü fırsat maliyetiyle, Heckscher-Ohlin faktör donanımıyla açıklar. İhracatın ithalatı karşılama oranı ihracat/ithalat × 100, dış ticaret hacmi ikisinin toplamı, net takas hadleri ihracat fiyat endeksi/ithalat fiyat endeksi × 100'dür. DTÖ 1995'te GATT'ın yerine kurulmuştur; yeni uluslararası işbölümü emek yoğun üretimin düşük ücretli ülkelere kaymasıdır."
+    ],
+    [
+     "Turizm",
+     "Turist en az bir gece konaklayan, günübirlikçi konaklamayan ziyaretçidir. Butler'ın yaşam döngüsü keşif, katılım, gelişme, sağlamlaşma, durgunluk ve ardından düşüş ya da yenilenme aşamalarını içerir. Doxey'in Irridex modelinde yerel halkın tutumu coşku, kayıtsızlık, rahatsızlık ve düşmanlık sırasıyla değişir. Turizm işlev indeksi yatak sayısı × 100 / nüfustur."
+    ],
+    [
+     "Ekonomik coğrafyanın öğretimi",
+     "Modeller sayısal veriyle somutlaştırılmalı (rant hesabı, malzeme indeksi), vaka analizleriyle kavram yanılgıları giderilmeli (her sanayi hammaddeye kurulmaz) ve arazi çalışmasıyla turizm, sanayi ve tarımın yerel etkileri incelenmelidir. Modellerin varsayımlarını sorgulatmak eleştirel düşünmeyi geliştirir."
+    ]
+   ],
+   "mustKnow": [
+    "Von Thünen rantı: R = Y(p − c) − Y·f·d; sıfır rant uzaklığı (p − c)/f.",
+    "Von Thünen halkaları: süt-sebze → orman → tahıl → hayvancılık (orman ikinci halkadadır).",
+    "Weber malzeme indeksi > 1: hammaddeye yakın (ağırlık kaybı); < 1: pazara yakın (ağırlık kazancı, ubikuite).",
+    "İzodapan: eşit ek taşıma maliyeti eğrisi; kritik izodapan işgücü tasarrufuna eşit olandır.",
+    "Yerelleşme katsayısı > 1: bölge o sektörde uzmanlaşmış.",
+    "Transhümans kalıcı köye bağlı mevsimlik hareket; nomadizmde kalıcı yerleşme yok.",
+    "Kömür: turba → linyit → taş kömürü → antrasit (karbon artar).",
+    "Rezerv/üretim oranı = rezerv / yıllık üretim; kapasite faktörü = üretim / (güç × 8760).",
+    "Kansky: beta = e/v; siklomatik sayı = e − v + p; gama = e / 3(v − 2).",
+    "Ricardo: fırsat maliyeti düşük olan malda uzmanlaş; H-O: bol faktörü yoğun kullanan malı ihraç et.",
+    "Net takas hadleri = ihracat fiyat endeksi / ithalat fiyat endeksi × 100; DTÖ 1995.",
+    "Butler: keşif → katılım → gelişme → sağlamlaşma → durgunluk; Doxey: coşku → kayıtsızlık → rahatsızlık → düşmanlık."
+   ],
+   "haps": [
+    {
+     "f": "Von Thünen'de ikinci halka neden orman?",
+     "b": "Yakacak ve kereste ağır, hacimli ve kentte çok talep gören maldı; taşıma maliyeti yüksekti.",
+     "hot": true
+    },
+    {
+     "f": "Weber malzeme indeksi nasıl yorumlanır?",
+     "b": "Lokalize hammadde / ürün ağırlığı. > 1 hammaddeye, < 1 pazara yakın kuruluş.",
+     "hot": true
+    },
+    {
+     "f": "Halka sınırı nasıl bulunur?",
+     "b": "İki ürünün rant denklemleri eşitlenir: R₁(d) = R₂(d)."
+    },
+    {
+     "f": "Hotelling modeli neyi gösterir?",
+     "b": "Rakip satıcıların pazarın ortasında yan yana kümelenme eğilimi."
+    },
+    {
+     "f": "Yeni uluslararası işbölümü?",
+     "b": "Emek yoğun üretimin düşük ücretli ülkelere, yönetim ve Ar-Ge'nin merkez ülkelerde kalması (Fröbel vd., 1980)."
+    },
+    {
+     "f": "Kansky beta indeksi 1'den büyükse?",
+     "b": "Ağda kapalı devreler vardır; bağlantılılık yüksektir."
+    },
+    {
+     "f": "Butler modelinde durgunluk aşaması?",
+     "b": "Ziyaretçi sayısı taşıma kapasitesinde; çevresel-toplumsal sorunlar belirgin."
+    },
+    {
+     "f": "Turist ile günübirlikçi farkı?",
+     "b": "Turist en az bir gece konaklar; günübirlikçi konaklamaz."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Von Thünen'in 'Yalıtılmış Devlet' (1826) modelinin varsayımları arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Çevresi işlenmemiş yabanıl alanla kuşatılmış tek bir pazar kenti bulunması",
+      "Toprak verimliliğinin ve iklimin her yerde aynı olması",
+      "Taşıma maliyetinin uzaklıkla doğru orantılı artması",
+      "Çiftçilerin kârlarını en çoğa çıkarmaya çalışması",
+      "Kenti çevreleyen düzlüğü gemi taşımacılığına elverişli bir akarsuyun kesmesi"
+     ],
+     "a": 4,
+     "e": "Von Thünen modelinde ürün dağılışını yalnızca pazara uzaklık ve taşıma maliyeti belirlesin diye düzlük eş verimli, ulaşım her yönde eşit ve tek pazar kentli kabul edilir; çiftçiler kâr en çoklayıcıdır. Gemi taşımacılığına elverişli bir akarsu varsayım değildir; Von Thünen bunu yalnızca modelin değiştirilmiş biçiminde, halkaların akarsu boyunca uzayacağını göstermek için tartışmıştır.",
+     "l": 2,
+     "k": "Von Thünen (1826) Der isolierte Staat varsayımları"
+    },
+    {
+     "q": "Von Thünen modelinde bir ürünün verimi 20 ton/ha, pazar fiyatı 100 TL/ton, üretim maliyeti 60 TL/ton ve taşıma maliyeti 0,5 TL/ton/km'dir. Pazardan 30 km uzaktaki bir tarlanın ekonomik rantı kaç TL/ha'dır?",
+     "o": [
+      "300",
+      "500",
+      "800",
+      "1100",
+      "1400"
+     ],
+     "a": 1,
+     "e": "Konum rantı R = Y(p − c) − Y·f·d formülüyle bulunur: 20 × (100 − 60) − 20 × 0,5 × 30 = 800 − 300 = 500 TL/ha (cevap 500). 800 değeri taşıma maliyetini hesaba katmamaktan, 300 ise yalnızca taşıma maliyetini yazmaktan doğar. Rant pazardan uzaklaştıkça doğrusal azalır ve (p − c)/f = 80 km'de sıfıra iner; bu ürün 80 km'nin ötesinde üretilmez.",
+     "l": 2,
+     "k": "Von Thünen konum rantı formülü"
+    },
+    {
+     "q": "Bir pazar kenti çevresinde A ürününün rantı R = 1200 − 20d, B ürününün rantı R = 400 − 4d (d: km) biçimindedir. Von Thünen mantığına göre A ve B ürünlerinin halkaları arasındaki sınır pazardan kaç km uzaktadır?",
+     "o": [
+      "20",
+      "40",
+      "50",
+      "60",
+      "100"
+     ],
+     "a": 2,
+     "e": "Çiftçi her uzaklıkta rantı yüksek olan ürünü seçer; sınır iki rantın eşit olduğu yerdir: 1200 − 20d = 400 − 4d → 800 = 16d → d = 50 km (cevap 50). 0–50 km arasında A, 50–100 km arasında B üretilir; 100 km'nin ötesinde B'nin rantı da negatiftir. 60 km A'nın rantının sıfırlandığı uzaklıktır; ancak 50 km'den sonra B daha kârlı olduğu için A orada zaten üretilmez.",
+     "l": 3,
+     "k": "Von Thünen teklif rant eğrileri ve halka sınırı"
+    },
+    {
+     "q": "Von Thünen'in özgün modelinde pazar kentine en yakın halkadan dışa doğru sıralama aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Süt ve sebze (serbest tarım) – orman – yoğun tahıl ekimi – hayvancılık",
+      "Hayvancılık – tahıl – orman – süt ve sebze",
+      "Orman – süt ve sebze – hayvancılık – tahıl",
+      "Tahıl – süt ve sebze – hayvancılık – orman",
+      "Süt ve sebze – hayvancılık – tahıl – orman"
+     ],
+     "a": 0,
+     "e": "En yakın halkada çabuk bozulan ve hacimli süt ile sebze üretilir. İkinci halkada orman bulunur; çünkü 19. yüzyıl başında yakacak ve kereste ağır, hacimli ve kentte çok talep gören bir maldı. Bunu tahıl ekim sistemleri ve en dışta yaygın (ekstansif) hayvancılık izler. Ormanın kente bu kadar yakın olması modelin tarihsel bağlamını gösterir ve sınavda en sık sorulan ayrıntıdır.",
+     "l": 1,
+     "k": "Von Thünen halkaları"
+    },
+    {
+     "q": "Weber'in sanayi yer seçimi kuramında 6 ton yerel (lokalize) hammaddeden 2 ton ürün elde edilen bir sanayi için malzeme indeksi ve uygun yer hangisidir?",
+     "o": [
+      "0,33; pazara yakın",
+      "1; hammadde ile pazar arasında herhangi bir yer",
+      "3; hammaddeye yakın",
+      "3; pazara yakın",
+      "4; pazara yakın"
+     ],
+     "a": 2,
+     "e": "Malzeme indeksi = lokalize hammadde ağırlığı / ürün ağırlığı = 6 / 2 = 3'tür (cevap 3). İndeks 1'den büyükse üretimde ağırlık kaybı vardır; hammaddeyi taşımak ürünü taşımaktan pahalı olduğundan sanayi hammaddeye yakın kurulur (bakır izabesi, şeker fabrikası, çimento). 4 değeri lokasyonel ağırlıktır: (6 + 2) / 2. İndeksin 1'den küçük olduğu ağırlık kazanan sanayiler pazara yönelir.",
+     "l": 2,
+     "k": "Weber malzeme indeksi"
+    },
+    {
+     "q": "Weber'in kuramına göre aşağıdaki sanayilerden hangisinin pazara yakın kurulması beklenir?",
+     "o": [
+      "Bakır cevherinden bakır elde eden izabe tesisi",
+      "Şeker pancarı işleyen şeker fabrikası",
+      "Kireç taşı işleyen çimento fabrikası",
+      "Kereste fabrikası",
+      "Her yerde bulunan suyu büyük oranda kullanan meşrubat ve bira dolum tesisi"
+     ],
+     "a": 4,
+     "e": "Meşrubat ve bira üretiminde ürün ağırlığının büyük bölümü her yerde bulunan (ubikuite) sudan gelir; lokalize hammaddenin ağırlığı ürüne göre küçüktür ve malzeme indeksi 1'in altındadır. Ürün üretim sırasında ağırlık kazandığı için pazara yakın kurulur. Bakır izabesi, şeker, kereste ve çimento sanayilerinde büyük ağırlık kaybı olduğundan hammaddeye yakın yer seçilir.",
+     "l": 1,
+     "k": "Weber: ubikuite ve ağırlık kazanan sanayi"
+    },
+    {
+     "q": "Weber'in kuramında, en az taşıma maliyetli noktadan uzaklaştıkça artan ek taşıma maliyetinin eşit olduğu noktaları birleştiren eğrilere ne ad verilir ve bu eğriler hangi amaçla kullanılır?",
+     "o": [
+      "İzohips; yükseltiyi göstermek için",
+      "İzodapan; ucuz işgücü ya da yığılma sağlayan bir yerin, taşıma maliyetindeki artışı karşılayıp karşılamadığını değerlendirmek için",
+      "İzoterm; sıcaklık dağılışını göstermek için",
+      "İzobar; basınç farklarını göstermek için",
+      "İzokron; eşit yolculuk sürelerini göstermek için"
+     ],
+     "a": 1,
+     "e": "İzodapanlar, en az taşıma maliyetli noktanın çevresinde eşit toplam taşıma maliyeti eğrileridir. Ucuz işgücü sunan bir yer, sağladığı işgücü tasarrufuna eşit olan 'kritik izodapan'ın içindeyse sanayi oraya kayar; dışındaysa kaymaz. Aynı mantık yığılma ekonomileri için de kullanılır. İzokron eşit süre, izohips eşit yükselti, izoterm ve izobar ise klimatolojik eğrilerdir.",
+     "l": 3,
+     "k": "Weber izodapan ve kritik izodapan"
+    },
+    {
+     "q": "Bir sanayi kuruluşunda 1 ton ürün için 3 ton lokalize hammadde kullanılmaktadır. Hammadde kaynağı ile pazar arasındaki uzaklık 100 km'dir ve ton-km başına taşıma maliyeti hammadde ve ürün için aynıdır. Fabrika hammadde kaynağında, yolun ortasında ve pazarda kurulduğunda ton ürün başına taşıma maliyetleri hangi seçenekte doğru sıralanmıştır? (Değerler ton-km cinsindendir.)",
+     "o": [
+      "100 – 200 – 300",
+      "300 – 200 – 100",
+      "200 – 200 – 200",
+      "100 – 150 – 300",
+      "300 – 150 – 100"
+     ],
+     "a": 0,
+     "e": "Hammadde kaynağında üretimde yalnızca 1 ton ürün 100 km taşınır: 100 ton-km. Ortada 3 ton hammadde 50 km, 1 ton ürün 50 km taşınır: 150 + 50 = 200. Pazarda 3 ton hammadde 100 km taşınır: 300. Sıralama 100 – 200 – 300 olur (cevap 100 – 200 – 300). En ucuz yer hammadde kaynağıdır; bu, ağırlık kaybeden sanayilerin hammaddeye yönelmesini sayısal olarak gösterir.",
+     "l": 3,
+     "k": "Weber en az taşıma maliyeti"
+    },
+    {
+     "q": "Sanayinin yer seçiminde 'yığılma ekonomileri' kavramıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Aynı sektördeki firmaların bir arada bulunması ortak tedarikçi ve nitelikli işgücü havuzu sağlar.",
+      "Yığılma ekonomileri firmaların birbirinden olabildiğince uzak kurulmasını teşvik eder.",
+      "Bilgi ve yeniliklerin yayılması firmaların yakınlığıyla hızlanır.",
+      "Aşırı yığılma; trafik, yüksek kira ve kirlilik gibi yığılma sakıncaları doğurabilir.",
+      "Farklı sektörlerin büyük kentte bir arada bulunması altyapı ve hizmetlerden yararlanmayı kolaylaştırır."
+     ],
+     "a": 1,
+     "e": "Yığılma ekonomileri firmaların bir araya gelmesinden doğan maliyet avantajlarıdır; yerelleşme ekonomileri aynı sektörün, kentleşme ekonomileri farklı sektörlerin bir arada bulunmasından kaynaklanır. Ortak işgücü havuzu, tedarikçiler ve bilgi yayılması (Marshall) bu avantajların özüdür. Dolayısıyla firmaları birbirinden uzaklaştırdığı yargısı yanlıştır. Aşırı yoğunlaşma ise yığılma sakıncaları doğurabilir.",
+     "l": 1,
+     "k": "Yığılma ekonomileri (Marshall; Weber)"
+    },
+    {
+     "q": "Hotelling'in (1929) kumsalda dondurma satan iki satıcı örneğiyle açıkladığı model neyi gösterir?",
+     "o": [
+      "Ulaşım ağlarının aşamalı gelişimini",
+      "Firmaların her zaman hammadde kaynağına yerleşmesini",
+      "Tarım halkalarının pazardan uzaklaştıkça değişmesini",
+      "Merkezî yerlerin altıgen pazar alanı oluşturmasını",
+      "Rakip firmaların pazar paylarını korumak için birbirine yaklaşarak pazarın ortasında kümelenme eğilimini"
+     ],
+     "a": 4,
+     "e": "Hotelling, doğrusal bir pazarda iki rakip satıcının, rakibin pazar payını almak için birbirine yaklaşarak sonunda pazarın ortasında yan yana yerleşeceğini göstermiştir (asgari farklılaşma ilkesi). Bu, rekabetin sanayi ve hizmetlerde kümelenmeye yol açabileceğini açıklar. Hammaddeye yönelme Weber'e, tarım halkaları Von Thünen'e, altıgen pazar alanı Christaller'e aittir.",
+     "l": 3,
+     "k": "Hotelling yer rekabeti modeli"
+    },
+    {
+     "q": "Aşağıdaki kuram-kuramcı eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Ürün yaşam döngüsü – Alfred Weber",
+      "Ekonomik büyümenin aşamaları – Walt Rostow",
+      "Merkez-çevre modeli – John Friedmann",
+      "Kümülatif nedensellik ve geri yansıma etkileri – Gunnar Myrdal",
+      "Büyüme kutbu – François Perroux"
+     ],
+     "a": 0,
+     "e": "Ürün yaşam döngüsü kuramı Raymond Vernon'a (1966) aittir: ürün yeniyken gelişmiş ülkede üretilir, olgunlaştıkça ve standartlaştıkça üretim düşük maliyetli ülkelere kayar. Alfred Weber en az maliyetli sanayi yer seçimi kuramıyla tanınır. Perroux büyüme kutbu, Rostow kalkınma aşamaları, Friedmann merkez-çevre, Myrdal ise bölgesel eşitsizliklerin kendi kendini besleyen kümülatif nedenselliğini açıklamıştır.",
+     "l": 2,
+     "k": "Bölgesel kalkınma ve yer seçimi kuramları"
+    },
+    {
+     "q": "Rostow'un (1960) ekonomik büyümenin aşamaları modelinde 'kalkış (take-off)' aşamasının özelliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Ekonominin geçimlik tarıma dayanması ve teknolojinin sınırlı olması",
+      "Sanayinin tamamen ortadan kalkması",
+      "Hizmet sektörünün baskın olduğu ve dayanıklı tüketim mallarının yaygınlaştığı kitlesel tüketim çağı",
+      "Ekonominin çeşitlenerek ileri teknolojiye yayıldığı olgunluk evresi",
+      "Yatırım oranının belirgin biçimde yükselmesi, birkaç öncü imalat sektörünün hızla büyüyerek ekonominin kendi kendine sürdürülebilir büyümeye geçmesi"
+     ],
+     "a": 4,
+     "e": "Rostow beş aşama tanımlar: geleneksel toplum, kalkış için önkoşullar, kalkış, olgunluğa yürüyüş ve kitlesel tüketim çağı. Kalkışta yatırım oranı belirgin biçimde artar, tekstil ya da demiryolu gibi öncü sektörler hızla büyür ve büyüme kendi kendini sürdürür hâle gelir. Geçimlik tarım geleneksel topluma, çeşitlenme olgunluğa, dayanıklı tüketim malları kitlesel tüketim çağına aittir.",
+     "l": 2,
+     "k": "Rostow kalkınma aşamaları"
+    },
+    {
+     "q": "Wallerstein'ın dünya sistemleri kuramında Güney Kore, Brezilya veya Meksika gibi hem merkezle hem çevreyle ilişkiler kuran, sanayileşmiş ama merkez ülkelerin gerisinde kalan ülkeler hangi kategoride değerlendirilir?",
+     "o": [
+      "Merkez",
+      "Yarı çevre",
+      "Çevre",
+      "Dış alan",
+      "Hinterland"
+     ],
+     "a": 1,
+     "e": "Wallerstein dünya ekonomisini merkez, yarı çevre ve çevre olarak üç katmanlı bir sistem olarak görür. Yarı çevre ülkeler çevreye göre daha sanayileşmiş ve yüksek gelirlidir; merkezle ilişkilerinde çevre gibi, çevreyle ilişkilerinde merkez gibi davranırlar ve sistemi istikrara kavuşturan ara katmandır. Çevre ülkeler hammadde ve düşük ücretli emek sağlar; dış alan sisteme henüz katılmamış bölgelerdir.",
+     "l": 2,
+     "k": "Dünya sistemleri kuramı (Wallerstein)"
+    },
+    {
+     "q": "Bir bölgede imalat sanayiinde çalışanlar bölge istihdamının %30'unu, ülke genelinde ise %20'sini oluşturmaktadır. Bu bölgenin imalat sanayii için yerelleşme katsayısı (konum katsayısı) ve yorumu hangisidir?",
+     "o": [
+      "0,67; bölge imalatta ülke ortalamasının altındadır.",
+      "1; bölge ülke ortalamasıyla aynıdır.",
+      "1,5; bölge imalatta uzmanlaşmıştır.",
+      "10; bölge imalatta uzmanlaşmamıştır.",
+      "50; bölge yalnızca imalat yapmaktadır."
+     ],
+     "a": 2,
+     "e": "Yerelleşme (konum) katsayısı = bölgedeki sektör payı / ülkedeki sektör payı = 0,30 / 0,20 = 1,5'tir (cevap 1,5). Değerin 1'den büyük olması bölgenin bu sektörde ülke ortalamasına göre uzmanlaştığını, sektörün bölge dışına ürün sattığını (temel sektör) gösterir. 0,67 oranın ters çevrilmesinden, 10 ise payların çıkarılmasından doğan hatadır.",
+     "l": 2,
+     "k": "Yerelleşme (konum) katsayısı"
+    },
+    {
+     "q": "Whittlesey'in (1936) dünya tarım bölgeleri sınıflamasıyla ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Göçebe (kes-yak) tarım – tropikal yağmur ormanlarında toprak verimi düşünce tarla değiştirme",
+      "Yoğun pirinç ağırlıklı geçimlik tarım – muson Asya'sının yoğun nüfuslu ovaları",
+      "Plantasyon – tropik ve subtropiklerde ihracata yönelik tek ürün (kahve, kauçuk, palmiye yağı)",
+      "Ticari tahıl tarımı – Kuzey Amerika prerileri, Ukrayna bozkırları ve Arjantin pampaları",
+      "Mandıracılık (süt hayvancılığı) – büyük kent pazarlarından en uzak kurak bölgeler"
+     ],
+     "a": 4,
+     "e": "Süt çabuk bozulduğu ve hacimli olduğu için mandıracılık geleneksel olarak büyük kent pazarlarına yakın, serin ve nemli bölgelerde (Kuzeybatı Avrupa, ABD'nin kuzeydoğusu) gelişmiştir; kurak ve uzak bölgeler yaygın hayvancılığın (ranching) alanıdır. Diğer eşleştirmeler doğrudur: kes-yak tarımı tropik ormanlarda, yoğun pirinç tarımı muson Asya'sında, plantasyon tropiklerde, ticari tahıl ılıman çayırlarda yer alır.",
+     "l": 2,
+     "k": "Whittlesey tarım bölgeleri"
+    },
+    {
+     "q": "Tropikal yağmur ormanlarında uygulanan göçebe (kes-yak) tarımın birkaç yıl sonra yeni bir alana taşınmasının temel nedeni hangisidir?",
+     "o": [
+      "Yağışın aniden kesilmesi",
+      "Devletin bu alanları sürekli olarak kamulaştırması",
+      "Ormanların çok hızlı biçimde çöle dönüşmesi",
+      "Tarlaların buzullarla kaplanması",
+      "Toprağın besince fakir olması nedeniyle yakılan bitki külünün sağladığı besinlerin kısa sürede tükenmesi ve verimin düşmesi"
+     ],
+     "a": 4,
+     "e": "Tropik yağmur ormanı toprakları (laterit) yoğun yıkanma nedeniyle besince fakirdir; besinler canlı bitki kütlesindedir. Orman kesilip yakıldığında kül geçici bir besin sağlar ama birkaç yıl içinde yıkanarak tükenir, yabani ot baskısı da artar. Çiftçi bu nedenle yeni bir alanı açar, eski alanın ormana dönüşmesine (nadas) izin verir. Seçeneklerdeki ani iklim değişikliği ve buzullar konuyla ilgisizdir.",
+     "l": 1,
+     "k": "Göçebe tarım (shifting cultivation)"
+    },
+    {
+     "q": "Yaz aylarında sürülerin yüksek dağ otlaklarına, kışın vadi ve ovalardaki köylere indirildiği, kalıcı bir köy yerleşmesine bağlı hayvancılık biçimi hangisidir?",
+     "o": [
+      "Nomadizm (tam göçebe hayvancılık)",
+      "Mandıracılık",
+      "Ranching (ticari büyükbaş hayvancılık)",
+      "Transhümans (yaylacılık)",
+      "Ahır hayvancılığı"
+     ],
+     "a": 3,
+     "e": "Transhümans, kalıcı bir köy yerleşmesine bağlı kalarak sürülerin mevsimlere göre yaz otlakları (yayla) ile kış otlakları arasında, çoğunlukla dikey olarak hareket ettirilmesidir; Alpler, Akdeniz dağları ve Anadolu'da yaygındır. Nomadizmde kalıcı yerleşme yoktur, bütün topluluk sürüyle göç eder. Ranching büyük ticari çiftliklerde yaygın hayvancılık, mandıracılık ise süt üretimine yönelik hayvancılıktır.",
+     "l": 1,
+     "k": "Transhümans ve nomadizm"
+    },
+    {
+     "q": "1960'lardan itibaren başta Meksika, Hindistan ve Pakistan olmak üzere gelişmekte olan ülkelerde yüksek verimli buğday ve pirinç çeşitleri, kimyasal gübre, sulama ve tarım ilaçlarının yaygınlaşmasıyla tahıl üretiminin hızla artması sürecine ne ad verilir ve bu süreçle ilgili hangisi söylenemez?",
+     "o": [
+      "Yeşil Devrim; Norman Borlaug'un çalışmaları süreçle ilişkilidir.",
+      "Yeşil Devrim; gübre ve su kullanımını artırmıştır.",
+      "Yeşil Devrim; sermayesi olan büyük çiftçiler daha çok yararlanmıştır.",
+      "Yeşil Devrim; girdi kullanımını azaltarak tamamen organik tarıma geçişi sağlamıştır.",
+      "Yeşil Devrim; genetik çeşitliliğin azalması eleştirisini doğurmuştur."
+     ],
+     "a": 3,
+     "e": "Yeşil Devrim yüksek verimli tohumlar, yapay gübre, tarım ilacı ve sulama gibi dış girdilerin yoğun kullanımına dayanır; organik tarımın tam tersidir. Norman Borlaug'un ıslah çalışmaları süreçle özdeşleşmiştir. Girdiler pahalı olduğu için büyük ve sermayeli çiftçiler daha çok yararlanmış, eşitsizlik, su tüketimi, toprak tuzlanması ve genetik çeşitlilik kaybı eleştirileri ortaya çıkmıştır.",
+     "l": 2,
+     "k": "Yeşil Devrim"
+    },
+    {
+     "q": "Tarım sistemlerinde 'entansif (yoğun)' ve 'ekstansif (yaygın)' ayrımı ile ilgili hangisi doğrudur?",
+     "o": [
+      "Entansif tarımda birim alana düşen emek ve sermaye girdisi düşük, verim düşüktür.",
+      "Muson Asya'sındaki pirinç tarımı ekstansif tarımdır.",
+      "Pazar bahçeciliği ekstansif tarımın en tipik örneğidir.",
+      "Avustralya'daki büyük koyun çiftlikleri entansif hayvancılığa örnektir.",
+      "Ekstansif tarım genellikle arazinin bol ve ucuz, pazarın uzak olduğu yerlerde görülür; birim alandan alınan verim düşüktür."
+     ],
+     "a": 4,
+     "e": "Ekstansif tarımda geniş arazide birim alana az emek ve sermaye harcanır, verim düşüktür; arazinin bol ve ucuz olduğu, pazarın uzak olduğu yerlerde (Avustralya koyun çiftlikleri, Kuzey Amerika buğday kuşağı) yaygındır. Entansif tarımda birim alana yoğun emek ya da sermaye girer, verim yüksektir: muson Asya'sındaki pirinç tarımı ve kent çevresindeki pazar bahçeciliği bunun örnekleridir.",
+     "l": 1,
+     "k": "Entansif ve ekstansif tarım"
+    },
+    {
+     "q": "Kanıtlanmış petrol rezervi 240 milyar varil, yıllık üretimi 8 milyar varil olan bir bölgenin rezerv/üretim oranı kaç yıldır ve bu değer için hangisi doğrudur?",
+     "o": [
+      "3 yıl; rezervin kesin olarak tükeneceği tarihi gösterir.",
+      "30 yıl; mevcut üretim hızı ve bilinen rezerv değişmezse rezervin kaç yıl yeteceğini gösterir.",
+      "30 yıl; teknolojik gelişme ve yeni keşiflerden bağımsız sabit bir değerdir.",
+      "32 yıl; ekonomik olmayan kaynakları da içerir.",
+      "1920 yıl; toplam kaynak miktarını gösterir."
+     ],
+     "a": 1,
+     "e": "Rezerv/üretim oranı = 240 / 8 = 30 yıldır (cevap 30). Bu oran, bugünkü üretim hızı ve bilinen rezerv değişmezse rezervin kaç yıl yeteceğini gösteren bir göstergedir; kesin tükenme tarihi değildir. Yeni keşifler, teknoloji ve fiyat artışı ekonomik olmayan kaynakları rezerve dönüştürdükçe oran yükselebilir; üretim arttıkça düşebilir. Rezerv, kaynağın bugünkü teknoloji ve fiyatla çıkarılabilir kısmıdır.",
+     "l": 2,
+     "k": "Rezerv/üretim oranı; McKelvey rezerv-kaynak ayrımı"
+    },
+    {
+     "q": "Kömür türlerinin oluşum sırasına göre (turbadan başlayarak) karbon oranı ve ısı değeri artacak biçimde dizilişi hangisidir?",
+     "o": [
+      "Antrasit – taş kömürü – linyit – turba",
+      "Turba – antrasit – linyit – taş kömürü",
+      "Linyit – turba – antrasit – taş kömürü",
+      "Turba – linyit – taş kömürü (bitümlü) – antrasit",
+      "Taş kömürü – turba – linyit – antrasit"
+     ],
+     "a": 3,
+     "e": "Bitki kalıntılarının gömülüp basınç ve sıcaklıkla dönüşmesi (kömürleşme) sırasında su ve uçucu madde azalır, karbon oranı ve ısı değeri artar: turba → linyit → taş kömürü (bitümlü) → antrasit. Antrasit en yüksek karbon oranlı ve en yaşlı kömürdür. Linyit nem ve kül oranı yüksek, ısı değeri düşük bir kömürdür ve çoğunlukla termik santrallerde kullanılır.",
+     "l": 1,
+     "k": "Kömürleşme dizisi"
+    },
+    {
+     "q": "Kurulu gücü 50 MW olan bir rüzgâr santrali bir yılda 131.400 MWh elektrik üretmiştir. Santralin kapasite faktörü yüzde kaçtır? (1 yıl = 8760 saat)",
+     "o": [
+      "%15",
+      "%26",
+      "%30",
+      "%35",
+      "%50"
+     ],
+     "a": 2,
+     "e": "Kapasite faktörü = gerçek üretim / (kurulu güç × yıllık saat) = 131.400 / (50 × 8760) = 131.400 / 438.000 = 0,30, yani %30'dur (cevap %30). Rüzgâr ve güneş santrallerinin kapasite faktörü kaynağın kesikliği nedeniyle termik ve nükleer santrallere göre düşüktür. Bu yüzden aynı kurulu güçteki yenilenebilir santral yılda daha az enerji üretir; kurulu güç ile üretim birbirine karıştırılmamalıdır.",
+     "l": 3,
+     "k": "Kapasite faktörü"
+    },
+    {
+     "q": "I. Hidroelektrik\nII. Jeotermal\nIII. Doğal gaz\nIV. Rüzgâr\nV. Linyit\nYukarıdaki enerji kaynaklarından hangileri yenilenebilir enerji kaynaklarıdır?",
+     "o": [
+      "I, II ve IV",
+      "I, III ve V",
+      "II, III ve IV",
+      "III ve V",
+      "I, II, III ve IV"
+     ],
+     "a": 0,
+     "e": "Hidroelektrik, jeotermal ve rüzgâr enerjisi insan ölçeğindeki zaman diliminde doğal süreçlerle yenilenen kaynaklardır. Doğal gaz ve linyit ise milyonlarca yılda oluşan fosil yakıtlardır; tüketildikleri hızla yenilenemezler ve yakıldıklarında karbondioksit salarlar. Jeotermal rezervuarlar aşırı çekimle zayıflayabilse de, yeniden basma (reenjeksiyon) uygulamalarıyla yenilenebilir kaynak sayılır.",
+     "l": 1,
+     "k": "Yenilenebilir ve yenilenemez enerji"
+    },
+    {
+     "q": "Hubbert'in (1956) 'petrol zirvesi' kavramıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Petrol rezervlerinin hiçbir zaman azalmayacağını öngörür.",
+      "Petrol fiyatlarının her yıl düzenli olarak düşeceğini öngörür.",
+      "Petrolün yenilenebilir olduğunu savunur.",
+      "Bir bölgede petrol üretiminin zamana göre çan biçimli bir eğri izleyerek bir zirveye ulaşacağını ve ardından düşeceğini öne sürer.",
+      "Petrolün yalnızca deniz tabanında bulunduğunu söyler."
+     ],
+     "a": 3,
+     "e": "M. King Hubbert, bir bölgedeki petrol üretiminin keşiflerin ardından hızla artıp bir zirveye ulaşacağını, sonra kalan rezervin çıkarılması zorlaştıkça çan eğrisine benzer biçimde azalacağını öne sürmüştür; ABD'nin geleneksel petrol üretimi için 1970 civarında zirve öngörüsünde bulunmuştur. Kayaç (şeyl) petrolü gibi alışılmamış kaynaklar ve teknoloji bu eğriyi değiştirebildiği için kavram tartışmalıdır.",
+     "l": 3,
+     "k": "Hubbert petrol zirvesi"
+    },
+    {
+     "q": "Bir ulaşım ağında 8 düğüm (v) ve 10 bağlantı (e) bulunmaktadır. Bu ağın beta indeksi ve devre (siklomatik) sayısı hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "0,8 ve 2",
+      "1,25 ve 3",
+      "1,25 ve 2",
+      "0,56 ve 3",
+      "2 ve 18"
+     ],
+     "a": 1,
+     "e": "Kansky'nin beta indeksi = bağlantı sayısı / düğüm sayısı = 10 / 8 = 1,25'tir; değer 1'den büyükse ağda kapalı devreler vardır. Siklomatik sayı μ = e − v + p (p: ayrık alt ağ sayısı, burada 1) = 10 − 8 + 1 = 3'tür (cevap 1,25 ve 3). 0,56 gama indeksidir: 10 / [3 × (8 − 2)]. Bu indeksler ağın bağlantılılık derecesini karşılaştırmak için kullanılır.",
+     "l": 3,
+     "k": "Kansky ağ indeksleri (beta, gama, siklomatik sayı)"
+    },
+    {
+     "q": "Bir havayolu şirketinin uçuşlarını küçük havalimanlarından büyük bir aktarma merkezine toplayıp oradan diğer noktalara dağıtması hangi ulaşım ağı yapısıdır ve temel avantajı nedir?",
+     "o": [
+      "Noktadan noktaya ağ; her yolcunun aktarmasız gitmesi",
+      "Merkez-uç (hub-and-spoke) ağ; daha az hatla çok sayıda noktayı bağlayıp yolcuları toplayarak ölçek ekonomisi sağlaması",
+      "Halka ağ; tüm noktaların eşit önemde olması",
+      "Doğrusal ağ; yalnızca iki noktanın bağlanması",
+      "Rastgele ağ; hiçbir planlama gerektirmemesi"
+     ],
+     "a": 1,
+     "e": "Merkez-uç ağda n nokta, tümü birbirine bağlanacağına bir aktarma merkezi üzerinden bağlanır; böylece gereken hat sayısı azalır, merkezde toplanan yolcular daha büyük uçaklarla taşınarak ölçek ekonomisi sağlanır. Sakıncası aktarma zorunluluğu ve merkezde yaşanan aksaklıkların tüm ağa yayılmasıdır. Noktadan noktaya ağ aktarmasız ama çok sayıda hat gerektirir; konteyner limancılığında da benzer merkez-uç yapı vardır.",
+     "l": 2,
+     "k": "Merkez-uç (hub-and-spoke) ağlar"
+    },
+    {
+     "q": "Standart boyutlu konteynerlerin 1960'lardan itibaren deniz taşımacılığında yaygınlaşmasının sonuçları arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Yükleme-boşaltma süresinin ve maliyetinin düşmesi",
+      "Liman işçisi gereksiniminin azalması",
+      "Limanların kent merkezinden derin su ve geniş alan sunan çevre alanlara kayması",
+      "Küresel ticaret hacminin azalması ve üretimin yalnızca yerel pazarlara yönelmesi",
+      "Deniz, demiryolu ve karayolu arasında çok modlu (intermodal) taşımacılığın kolaylaşması"
+     ],
+     "a": 3,
+     "e": "Konteynerleşme yükleme-boşaltma süresini ve maliyetini büyük ölçüde düşürmüş, liman işgücü gereksinimini azaltmış ve geniş alan, derin su gerektiren yeni terminallerin kent merkezinden uzaklaşmasına yol açmıştır. Aynı konteynerin gemi, tren ve kamyon arasında aktarılabilmesi çok modlu taşımacılığı kolaylaştırmıştır. Taşıma maliyetinin düşmesi küresel ticareti artırmış, üretimin küresel ölçekte parçalanmasını kolaylaştırmıştır.",
+     "l": 2,
+     "k": "Konteynerleşme ve çok modlu taşımacılık"
+    },
+    {
+     "q": "Bir ülkenin bir yıldaki ihracatı 240 milyar dolar, ithalatı 300 milyar dolardır. Bu ülkenin ihracatın ithalatı karşılama oranı ve dış ticaret hacmi hangisidir?",
+     "o": [
+      "%80 ve 540 milyar dolar",
+      "%125 ve 540 milyar dolar",
+      "%80 ve 60 milyar dolar",
+      "%20 ve 300 milyar dolar",
+      "%125 ve 60 milyar dolar"
+     ],
+     "a": 0,
+     "e": "İhracatın ithalatı karşılama oranı = ihracat / ithalat × 100 = 240 / 300 × 100 = %80'dir; dış ticaret hacmi ihracat ile ithalatın toplamıdır: 240 + 300 = 540 milyar dolar (cevap %80 ve 540 milyar dolar). 60 milyar dolar dış ticaret açığıdır. %125 oranın ters çevrilmesinden doğar. Oranın 100'ün altında olması dış ticaret açığı verildiğini gösterir.",
+     "l": 1,
+     "k": "Dış ticaret göstergeleri"
+    },
+    {
+     "q": "A ülkesi 1 birim kumaşı 10, 1 birim şarabı 20 iş saatinde; B ülkesi 1 birim kumaşı 30, 1 birim şarabı 40 iş saatinde üretmektedir. Ricardo'nun karşılaştırmalı üstünlükler kuramına göre hangisi doğrudur?",
+     "o": [
+      "A her iki malda da mutlak üstün olduğu için ticaret iki ülkeye de yarar sağlamaz.",
+      "A kumaşta, B şarapta karşılaştırmalı üstündür; uzmanlaşma ve ticaret her iki ülkeye de kazanç sağlar.",
+      "A şarapta, B kumaşta karşılaştırmalı üstündür.",
+      "B her iki malda da karşılaştırmalı üstündür.",
+      "Karşılaştırmalı üstünlük yalnızca mutlak üstünlük varsa ortaya çıkar."
+     ],
+     "a": 1,
+     "e": "Fırsat maliyetine bakılır: A'da 1 kumaş 0,5 şaraba, B'de 0,75 şaraba mal olur; kumaşın fırsat maliyeti A'da düşüktür. Şarabın fırsat maliyeti A'da 2, B'de yaklaşık 1,33 kumaştır; B şarapta karşılaştırmalı üstündür. A her iki malda mutlak üstün olsa da her ülke fırsat maliyetinin düşük olduğu malda uzmanlaşırsa toplam üretim ve ticaret kazancı artar. Ricardo'nun temel katkısı budur.",
+     "l": 3,
+     "k": "Ricardo karşılaştırmalı üstünlükler (1817)"
+    },
+    {
+     "q": "Heckscher-Ohlin kuramına göre emeğin bol ve ucuz, sermayenin kıt olduğu bir ülkenin dış ticaret yapısı için hangisi beklenir?",
+     "o": [
+      "Sermaye yoğun malları ihraç edip emek yoğun malları ithal etmesi",
+      "Yalnızca hizmet ihraç etmesi",
+      "Hiç dış ticaret yapmaması",
+      "Yalnızca hammadde ithal etmesi",
+      "Emek yoğun malları (hazır giyim gibi) ihraç edip sermaye yoğun malları ithal etmesi"
+     ],
+     "a": 4,
+     "e": "Heckscher-Ohlin kuramı karşılaştırmalı üstünlüğü üretim faktörü donanımıyla açıklar: ülkeler bol buldukları faktörü yoğun kullanan malları ihraç eder, kıt faktörü yoğun kullanan malları ithal eder. Emeği bol ülke hazır giyim gibi emek yoğun malları ihraç eder. Leontief'in ABD verileriyle bu öngörüyle çelişen bulgusu 'Leontief paradoksu' olarak bilinir.",
+     "l": 3,
+     "k": "Heckscher-Ohlin faktör donanımı kuramı; Leontief paradoksu"
+    },
+    {
+     "q": "Bir ülkenin ihracat fiyat endeksi 110, ithalat fiyat endeksi 125 olduğuna göre net takas hadleri (dış ticaret hadleri) endeksi kaçtır ve bu durum neyi gösterir?",
+     "o": [
+      "113,6; ülke lehine gelişmeyi",
+      "88; bir birim ihracatla öncekinden daha az ithalat yapılabildiğini, yani hadlerin ülke aleyhine olduğunu",
+      "88; ülke lehine gelişmeyi",
+      "15; dış ticaret fazlasını",
+      "235; dış ticaret hacmini"
+     ],
+     "a": 1,
+     "e": "Net takas hadleri = ihracat fiyat endeksi / ithalat fiyat endeksi × 100 = 110 / 125 × 100 = 88'dir (cevap 88). Değerin 100'ün altında olması ihraç mallarının fiyatının ithal mallarına göre görece düştüğünü, aynı miktar ihracatla daha az ithalat yapılabildiğini gösterir. Prebisch-Singer tezi, birincil mal ihraç eden ülkelerin uzun dönemde bu tür bir bozulmayla karşılaştığını ileri sürer.",
+     "l": 3,
+     "k": "Dış ticaret hadleri; Prebisch-Singer tezi"
+    },
+    {
+     "q": "1950-1970 döneminde birçok Latin Amerika ülkesinin yüksek gümrük duvarlarıyla dışarıdan alınan sanayi mallarını yurt içinde üretmeye yönelmesi, 1980'lerden sonra Güney Kore ve Tayvan gibi ülkelerin ise dünya pazarına satış için üretimi öne çıkarması hangi iki sanayileşme stratejisini örnekler?",
+     "o": [
+      "Önce Fordizm, sonra göçebe tarım",
+      "Önce ihracata yönelik sanayileşme, sonra ithal ikameci sanayileşme",
+      "Her ikisi de geçimlik tarım stratejisidir",
+      "Önce ithal ikameci sanayileşme, sonra ihracata yönelik sanayileşme",
+      "Her ikisi de Von Thünen halkalarıdır"
+     ],
+     "a": 3,
+     "e": "İthal ikameci sanayileşme, gümrük duvarları ve kotalarla yerli sanayiyi koruyarak önceden ithal edilen malları yurt içinde üretmeyi hedefler; Latin Amerika'da yaygın biçimde uygulanmıştır. İhracata yönelik sanayileşme ise üretimi dünya pazarına satış için örgütler ve rekabet gücüne dayanır; Doğu Asya'nın yeni sanayileşen ülkeleri bunun örneğidir. Sıralamayı ters kuran seçenek çeldiricidir.",
+     "l": 1,
+     "k": "İthal ikameci ve ihracata yönelik sanayileşme"
+    },
+    {
+     "q": "1970'lerden itibaren emek yoğun imalatın gelişmiş ülkelerden düşük ücretli ülkelere kaydırılması, üretim aşamalarının farklı ülkelere bölünmesi ve ihracata yönelik serbest bölgelerin yaygınlaşması hangi kavramla açıklanır?",
+     "o": [
+      "Von Thünen halkaları",
+      "Merkezî yer kuramı",
+      "Yeni uluslararası işbölümü",
+      "Demografik dönüşüm",
+      "Çevresel determinizm"
+     ],
+     "a": 2,
+     "e": "Fröbel ve arkadaşlarının (1980) adlandırdığı yeni uluslararası işbölümü, çok uluslu şirketlerin ulaşım ve iletişimdeki gelişmelerden yararlanarak emek yoğun üretim aşamalarını düşük ücretli ülkelere taşımasını, yönetim ve araştırma-geliştirmeyi ise merkez ülkelerde tutmasını anlatır. Serbest bölgeler ve Meksika'daki maquiladoralar bunun örnekleridir. Gelişmiş ülkelerdeki sanayisizleşme de bu sürecin diğer yüzüdür.",
+     "l": 3,
+     "k": "Yeni uluslararası işbölümü (Fröbel vd., 1980)"
+    },
+    {
+     "q": "Fordist üretimden esnek (post-Fordist) üretime geçişin özellikleri arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Tek tip ürünlerin standart montaj hattında devasa stoklarla kitlesel üretimi",
+      "Tam zamanında (just-in-time) stok yönetimi",
+      "Taşeronlaşma ve tedarikçi ağlarına dayanma",
+      "Çok becerili, esnek işgücü",
+      "Küçük partiler hâlinde, talebe göre değişen üretim"
+     ],
+     "a": 0,
+     "e": "Tek tip ürünlerin standart montaj hattında büyük stoklarla kitlesel üretimi, Henry Ford'un otomobil fabrikalarıyla simgelenen Fordist üretimin özelliğidir. Esnek üretim ise talebe göre küçük partiler, tam zamanında stok yönetimi (Toyota üretim sistemi), taşeron ve tedarikçi ağları, çok becerili işgücü ve yeni sanayi odakları (sanayi bölgeleri) ile tanımlanır.",
+     "l": 2,
+     "k": "Fordizm ve esnek birikim (post-Fordizm)"
+    },
+    {
+     "q": "Butler'ın (1980) turizm alanı yaşam döngüsü modelinde ziyaretçi sayısının taşıma kapasitesine ulaştığı, çevresel ve toplumsal sorunların belirginleştiği, artık yeni ziyaretçi çekmenin zorlaştığı aşama hangisidir?",
+     "o": [
+      "Keşif",
+      "Katılım",
+      "Gelişme",
+      "Durgunluk",
+      "Yenilenme"
+     ],
+     "a": 3,
+     "e": "Butler'ın modelinde aşamalar keşif, katılım, gelişme, sağlamlaşma ve durgunluk biçiminde ilerler; ardından alan ya düşüşe geçer ya da yeni çekiciliklerle yenilenir. Durgunlukta ziyaretçi sayısı tepe noktasına ve taşıma kapasitesine ulaşır, çevresel ve toplumsal sorunlar belirginleşir, alan modası geçmiş bir görüntü kazanır. Keşifte az sayıda maceraperest gezgin, gelişmede hızlı dış yatırım ve kitle turizmi görülür.",
+     "l": 1,
+     "k": "Butler turizm alanı yaşam döngüsü (1980)"
+    },
+    {
+     "q": "Doxey'in (1975) 'rahatsızlık indeksi (Irridex)' modeline göre turizmin hızla geliştiği bir yerde yerel halkın turistlere tutumunun sırasıyla nasıl değiştiği varsayılır?",
+     "o": [
+      "Coşku – kayıtsızlık – rahatsızlık – düşmanlık",
+      "Düşmanlık – rahatsızlık – kayıtsızlık – coşku",
+      "Kayıtsızlık – coşku – düşmanlık – rahatsızlık",
+      "Coşku – düşmanlık – kayıtsızlık – rahatsızlık",
+      "Rahatsızlık – coşku – kayıtsızlık – düşmanlık"
+     ],
+     "a": 0,
+     "e": "Doxey'e göre turizmin başlangıcında yerel halk turistleri coşkuyla karşılar (öfori); turizm olağanlaşınca ilişki ticari ve kayıtsız bir hâl alır (apati); turist sayısı yerel yaşamı bozmaya başlayınca rahatsızlık, sonunda açık düşmanlık (antagonizm) görülür. Model, turizmin toplumsal taşıma kapasitesini ve aşırı turizm tartışmalarını anlamak için kullanılır; sıralamayı ters kuran seçenekler çeldiricidir.",
+     "l": 1,
+     "k": "Doxey Irridex modeli"
+    },
+    {
+     "q": "Nüfusu 8.000 olan bir kıyı kasabasında 12.000 turistik yatak bulunmaktadır. Defert'in turizm işlev indeksine (yatak sayısı × 100 / yerleşik nüfus) göre bu kasabanın indeks değeri ve yorumu hangisidir?",
+     "o": [
+      "15; turizm önemsizdir.",
+      "66,7; turizm ikincil işlevdir.",
+      "150; turizm baskın işlevdir ve yerel nüfusa göre turistik kapasite çok yüksektir.",
+      "1500; turizm hiç yoktur.",
+      "20.000; kasaba yalnızca sanayi kentidir."
+     ],
+     "a": 2,
+     "e": "Turizm işlev indeksi = 12.000 × 100 / 8.000 = 150'dir (cevap 150). Değerin 100'ü aşması turistik yatak sayısının yerleşik nüfustan fazla olduğunu, turizmin yerleşmenin baskın işlevi olduğunu gösterir. 66,7 oranın ters çevrilmesinden doğar. Yüksek değerler yaz-kış nüfus farkı, altyapı yükü ve toplumsal taşıma kapasitesi sorunlarına işaret eder.",
+     "l": 3,
+     "k": "Defert turizm işlev indeksi"
+    },
+    {
+     "q": "Turizm türleri ve kavramlarıyla ilgili hangisi doğrudur?",
+     "o": [
+      "Ekoturizm, doğal alanlara yönelik, çevreye ve yerel halka duyarlı, koruma ve çevre eğitimini destekleyen sorumlu turizmdir.",
+      "Kitle turizmi, doğal alanlarda küçük gruplarla yapılan düşük etkili turizmdir.",
+      "Günübirlikçi, ziyaret ettiği yerde en az bir gece konaklayan ziyaretçidir.",
+      "Aşırı turizm, ziyaretçi sayısının yerel halkın yaşam kalitesini artırdığı durumdur.",
+      "Taşıma kapasitesi yalnızca otel yatak sayısını ifade eder."
+     ],
+     "a": 0,
+     "e": "Ekoturizm, doğal alanlara yapılan, çevresel etkiyi en aza indiren, yerel halkın refahını gözeten ve çevre eğitimini içeren sorumlu turizmdir. Kitle turizmi standart paketlerle çok sayıda turistin aynı yerlere yönelmesidir. Günübirlikçi konaklamayan ziyaretçidir; en az bir gece konaklayan turisttir. Aşırı turizm yaşam kalitesini düşürür; taşıma kapasitesi fiziksel, çevresel ve toplumsal boyutları kapsar.",
+     "l": 1,
+     "k": "Turizm türleri; UNWTO tanımları; taşıma kapasitesi"
+    },
+    {
+     "q": "Bir coğrafya öğretmeni Von Thünen modelini öğretirken öğrencilere ürün fiyatı, üretim maliyeti ve taşıma maliyeti verilerini içeren bir tablo vererek farklı uzaklıklar için rant hesaplatıyor ve sonuçları grafikle göstermelerini istiyor. Bu etkinlikle ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Soyut bir modeli sayısal veriyle somutlaştırır.",
+      "Matematik ile coğrafya arasında disiplinlerarası ilişki kurar.",
+      "Öğrencilerin halka sınırlarının neden oluştuğunu keşfetmesini sağlar.",
+      "Öğrencilerin halkaların sırasını yalnızca ezberlemesini amaçlar.",
+      "Modelin varsayımlarını sorgulamaya zemin hazırlar."
+     ],
+     "a": 3,
+     "e": "Rant hesabı ve grafik çizimi öğrencinin halka sınırlarının rant eğrilerinin kesişiminden doğduğunu kendisinin keşfetmesini sağlar; bu, ezber değil anlamlı öğrenmedir. Etkinlik soyut modeli somutlaştırır, matematikle bağlantı kurar ve 'gerçek dünyada taşıma maliyeti her yönde eşit mi?' gibi sorularla varsayımların sorgulanmasına zemin hazırlar. Halkaları yalnızca ezberletmek etkinliğin amacına aykırıdır.",
+     "l": 1,
+     "k": "Alan eğitimi: modelle öğretim, disiplinlerarası ilişki"
+    },
+    {
+     "q": "'Sanayi kuruluşları her zaman hammaddenin çıkarıldığı yere kurulur.' düşüncesindeki öğrencilerin kavram yanılgısını gidermek için öğretmenin seçebileceği en uygun etkinlik hangisidir?",
+     "o": [
+      "Sanayi kuruluşlarının adlarını ezberletmek",
+      "Yalnızca maden ocaklarının fotoğraflarını göstermek",
+      "Şeker fabrikası ile meşrubat dolum tesisinin yer seçimini hammadde ve ürün ağırlığı, bozulabilirlik ve pazar ilişkisi açısından karşılaştıran bir vaka analizi yaptırmak",
+      "Sanayi tanımını beş kez yazdırmak",
+      "Türkiye'nin dağlarını haritada göstermek"
+     ],
+     "a": 2,
+     "e": "Ağırlık kaybeden (şeker pancarı) ve ağırlık kazanan (suyu yerinde eklenen meşrubat) iki sanayinin karşılaştırılması, yer seçiminin tek bir etkene değil hammadde-ürün ağırlık ilişkisine, bozulabilirliğe ve pazara bağlı olduğunu somut biçimde gösterir; bu, kavramsal değişimi sağlayan çelişki yaratır. Ad ezberi, tanım tekrarı ve konuyla ilgisiz harita etkinliği yanılgıya dokunmaz; maden fotoğrafları ise yanılgıyı pekiştirebilir.",
+     "l": 2,
+     "k": "Alan eğitimi: vaka analizi ve kavramsal değişim"
+    },
+    {
+     "q": "Turizm konusunu işleyen bir öğretmen, öğrencilerden yakındaki bir turizm merkezinde turist, esnaf ve yerel halkla görüşmeler yaparak turizmin ekonomik, çevresel ve toplumsal etkilerini belirlemelerini ve bunu Butler ile Doxey modelleriyle ilişkilendirmelerini istiyor. Bu etkinlikle öncelikle hangi beceri hedeflenmektedir?",
+     "o": [
+      "Kuramsal modelleri sahadan toplanan nitel verilerle ilişkilendirerek eleştirel değerlendirme yapma",
+      "Yalnızca turistik yerlerin adlarını öğrenme",
+      "Harita ölçeği hesaplama",
+      "Kayaç türlerini sınıflama",
+      "Yerel saat farkı hesaplama"
+     ],
+     "a": 0,
+     "e": "Görüşme ile toplanan nitel veriler, öğrencinin turizmin etkilerini farklı paydaşların gözünden görmesini ve bunları Butler'ın yaşam döngüsü ile Doxey'in tutum modeliyle karşılaştırarak eleştirel biçimde değerlendirmesini sağlar. Bu, coğrafi sorgulama, veri toplama ve çok bakış açılı düşünme becerilerini birlikte geliştirir. Yer adı ezberi, ölçek, kayaç ve yerel saat hesapları etkinlikle ilgisizdir.",
+     "l": 3,
+     "k": "Alan eğitimi: arazi çalışması, nitel veri, çok bakış açısı"
+    },
+    {
+     "q": "Bir bölgede yeni kurulan büyük bir otomotiv fabrikasının çevresine yan sanayi kuruluşları, lojistik firmaları ve hizmet sektörü işletmelerinin yerleşmesiyle bölge ekonomisinin büyümesi hangi kavramla açıklanır?",
+     "o": [
+      "Nüfus ivmesi",
+      "Göçebe tarım",
+      "Büyüme kutbu ve çarpan etkisi",
+      "Karşı kentleşme",
+      "Demografik dönüşüm"
+     ],
+     "a": 2,
+     "e": "Perroux'nun büyüme kutbu kavramına göre güçlü ileri ve geri bağlantılara sahip itici (motor) bir sanayi, yan sanayi ve hizmetlerin çevresinde toplanmasıyla bölgesel büyümeyi tetikler; yeni istihdam ve gelir de çarpan etkisiyle ekonomiyi büyütür. Hirschman bu etkinin çevreye yayılmasını süzülme (yayılma), çevreden kaynak çekmesini kutuplaşma olarak adlandırmıştır. Diğer seçenekler nüfus ve tarım kavramlarıdır.",
+     "l": 3,
+     "k": "Perroux büyüme kutbu; çarpan etkisi; Hirschman"
+    }
+   ]
   }
  ]
 }
