@@ -5887,6 +5887,2196 @@
      "k": "Süperpozisyon, girişim ve duran dalgalar (Serway-Jewett Cilt 1; Young-Freedman, Üniversite Fiziği)"
     }
    ]
+  },
+  {
+   "id": "ofiz_optik",
+   "title": "Geometrik ve Fiziksel Optik",
+   "minutes": 15,
+   "kaynak": "Lisans Genel Fizik II ve Optik ders kitapları: Serway-Jewett, Fen ve Mühendislik için Fizik, Cilt 2 (ışığın doğası ve geometrik optik yasaları, görüntü oluşumu, girişim, kırınım ve polarizasyon); Halliday-Resnick-Walker, Fiziğin Temelleri; Young-Freedman, Üniversite Fiziği; Hecht, Optik; optikte kavram yanılgıları alanyazını (Goldberg ve McDermott 1987; Galili ve Hazan 2000); ÖSYM ÖABT Fizik alan bilgisi kapsamı",
+   "summary": [
+    [
+     "Işığın doğası ve Fermat ilkesi",
+     "Işık hem dalga hem parçacık özelliği gösteren elektromanyetik dalgadır. Ortamdaki sürat v = c/n; ortam değişince frekans korunur, dalga boyu λ/n olur. Huygens ilkesi dalga cephesini ikincil dalgacıkların zarfı olarak, Fermat ilkesi ışığın en kısa sürede alınan yolu izlediğini söyler."
+    ],
+    [
+     "Yansıma ve düzlem aynalar",
+     "Gelme açısı yansıma açısına eşittir. Düzlem ayna sanal, düz, eşit boylu ve simetrik görüntü verir. Ayna α dönerse yansıyan ışın 2α döner; boy aynası en az boyun yarısıdır; açılı aynalarda N = 360°/α − 1."
+    ],
+    [
+     "Kırılma, tam yansıma ve dispersiyon",
+     "Snell yasası n₁sinθ₁ = n₂sinθ₂. Çok yoğundan az yoğuna geçişte sinθc = n₂/n₁ kritik açısı aşılırsa tam yansıma olur; fiberde NA = √(n₁² − n₂²). Görünür derinlik h·n₂/n₁. Prizmada en küçük sapma n = sin((A + δ)/2)/sin(A/2); mor ışık en çok kırılır."
+    ],
+    [
+     "Küresel aynalar",
+     "1/p + 1/q = 1/f, f = R/2, m = −q/p. Çukur ayna f > 0: cisim f'nin dışında gerçek-ters, içinde sanal-düz-büyük görüntü. Tümsek ayna f < 0: daima sanal, düz, küçük görüntü."
+    ],
+    [
+     "İnce mercekler ve optik güç",
+     "Mercek yapıcı denklemi 1/f = (n_m/n_o − 1)(1/R₁ − 1/R₂). Yakınsak mercekte cisim odağın içindeyse büyüteç olur. P = 1/f (diyoptri); bitişik merceklerde güçler toplanır. Ortamın indisi merceğe yaklaştıkça odak uzaklığı büyür."
+    ],
+    [
+     "Optik aletler ve göz",
+     "Miyopi ıraksak, hipermetropi yakınsak mercekle düzeltilir. Büyüteç M = 25/f (göz rahat) ya da 1 + 25/f. Mikroskop M ≈ −(L/f_ob)(25/f_ok); astronomik teleskop M = −f_ob/f_ok, normal ayarda boy f_ob + f_ok."
+    ],
+    [
+     "Girişim ve Young deneyi",
+     "Eş fazlı (koherent) kaynaklarda yol farkı mλ ise aydınlık, (m + ½)λ ise karanlık. Young: Δy = λL/d. Yarık önüne levha konursa desen (n − 1)t/λ saçak kayar; düzenek suya alınırsa saçaklar n kat sıklaşır. Michelson'da 2d = Nλ."
+    ],
+    [
+     "İnce filmler",
+     "Daha yoğun ortamdan yansımada π faz değişimi olur. Havadaki filmde yansımada yapıcı koşul 2nt = (m + ½)λ; iki yüzeyde de faz değişimi olan yansıtmaz kaplamada yıkıcı koşul 2nt = (m + ½)λ, en ince t = λ/4n. Newton halkalarında merkez yansımada karanlıktır."
+    ],
+    [
+     "Kırınım ve çözme gücü",
+     "Tek yarıkta karanlıklar a·sinθ = mλ; merkezî aydınlık 2λL/a ile yan saçakların iki katıdır. Kırınım ağında d·sinθ = mλ, m_max < d/λ; çözme gücü R = λ/Δλ = Nm. Dairesel açıklıkta Rayleigh ölçütü θ = 1,22λ/D."
+    ],
+    [
+     "Polarizasyon",
+     "Polarizasyon enine dalga kanıtıdır. Polarize olmayan ışığın polarizörden yarısı geçer; Malus yasası I = I₀cos²θ. Brewster açısında tanθ_B = n₂/n₁, yansıyan ışın tamamen polarize, yansıyan ve kırılan ışınlar diktir. Saçılma ve çift kırılma da polarize ışık üretir."
+    ]
+   ],
+   "mustKnow": [
+    "Ortam değişince frekans değişmez; v = c/n ve λ_ortam = λ₀/n.",
+    "Snell: n₁sinθ₁ = n₂sinθ₂; kritik açı sinθc = n₂/n₁ (yalnız çok yoğundan az yoğuna).",
+    "Ayna ve mercek denklemi 1/p + 1/q = 1/f; m = −q/p; gerçek görüntü q > 0, sanal q < 0.",
+    "Mercek yapıcı: 1/f = (n_m/n_o − 1)(1/R₁ − 1/R₂); P = 1/f, bitişik merceklerde güçler toplanır.",
+    "Miyopi: uzak nokta yakın, ıraksak mercek (P < 0); hipermetropi: yakınsak mercek (P > 0).",
+    "Young: Δy = λL/d; m. karanlık merkezden (m − ½)Δy uzakta.",
+    "İnce filmde yansıma fazı: az yoğundan yoğuna yansımada π kayma; yansıtmaz kaplama t = λ/4n.",
+    "Tek yarık karanlık: a·sinθ = mλ; merkezî aydınlık genişliği 2λL/a.",
+    "Kırınım ağı: d·sinθ = mλ; çözme gücü R = λ/Δλ = Nm; Rayleigh θ = 1,22λ/D.",
+    "Malus: I = I₀cos²θ; polarize olmayan ışığın ilk polarizörden I₀/2'si geçer.",
+    "Brewster: tanθ_B = n₂/n₁; yansıyan ışın tamamen polarize, yansıyan ⊥ kırılan.",
+    "Görme, cisimden göze gelen ışıkla olur; yarısı kapatılan mercek tam ama sönük görüntü verir."
+   ],
+   "haps": [
+    {
+     "f": "Işık camdan havaya geçerken hangi büyüklüğü değişmez?",
+     "b": "Frekansı (rengi). Sürat ve dalga boyu n oranında artar.",
+     "hot": true
+    },
+    {
+     "f": "Kritik açı formülü ve koşulu?",
+     "b": "sinθc = n₂/n₁; ışık çok yoğundan az yoğuna gidiyorsa tam yansıma olabilir."
+    },
+    {
+     "f": "Çukur aynada cisim odak içindeyse görüntü?",
+     "b": "Sanal, düz, büyük; aynanın arkasında."
+    },
+    {
+     "f": "Young deneyinde saçak aralığı?",
+     "b": "Δy = λL/d; suda λ/n olduğu için saçaklar sıklaşır.",
+     "hot": true
+    },
+    {
+     "f": "Yansıtmaz kaplamanın en ince kalınlığı?",
+     "b": "t = λ/(4n_kaplama); iki yüzeyde de π faz kayması vardır."
+    },
+    {
+     "f": "Tek yarıkta merkezî aydınlık genişliği?",
+     "b": "2λL/a; yan saçakların iki katı."
+    },
+    {
+     "f": "Malus yasası?",
+     "b": "I = I₀cos²θ; çapraz polarizörlerde I = 0, arada 45° polarizör varsa I₀/8 (polarize olmayan girişte)."
+    },
+    {
+     "f": "Brewster açısı?",
+     "b": "tanθ_B = n₂/n₁; yansıyan ışın tamamen polarize, kırılanla 90° yapar."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Havadan kırılma indisi √3 olan saydam bir ortama 60° gelme açısıyla giren ışık ışınının kırılma açısı kaç derecedir?",
+     "o": [
+      "15",
+      "30",
+      "45",
+      "53",
+      "60"
+     ],
+     "a": 1,
+     "e": "Snell yasası n₁·sinθ₁ = n₂·sinθ₂ ile 1·sin60° = √3·sinθ₂ yazılır; sinθ₂ = (√3/2)/√3 = 1/2 ve θ₂ = 30° bulunur (cevap 30). Işık az yoğundan çok yoğun ortama geçtiği için normale yaklaşır; bu yüzden 60° ve 53° gibi gelme açısına eşit ya da ona yakın değerler kırılma yönüyle çelişir. 45°, indis yerine √2 alınmasından doğan bir hatadır.",
+     "l": 1,
+     "k": "Geometrik optik: yansıma ve kırılma (Serway-Jewett, Fen ve Mühendislik için Fizik, Cilt 2; Halliday-Resnick-Walker, Fiziğin Temelleri)"
+    },
+    {
+     "q": "Havadaki dalga boyu 600 nm olan tek renkli ışık, kırılma indisi 1,5 olan cama giriyor. Işığın camdaki dalga boyu kaç nm'dir?",
+     "o": [
+      "240",
+      "400",
+      "600",
+      "900",
+      "1500"
+     ],
+     "a": 1,
+     "e": "Ortam değişince frekans kaynağa bağlı olduğu için korunur; sürat v = c/n olur ve λ = v/f bağıntısından dalga boyu λ_cam = λ_hava/n = 600/1,5 = 400 nm bulunur (cevap 400). 900 nm, indisle çarpmaktan doğan yaygın hatadır. 600 nm ise dalga boyunun ortamla değişmediğini sanmaktır; oysa değişmeyen büyüklük frekanstır, ışığın rengini de frekans belirler.",
+     "l": 1,
+     "k": "Geometrik optik: yansıma ve kırılma (Serway-Jewett, Fen ve Mühendislik için Fizik, Cilt 2; Halliday-Resnick-Walker, Fiziğin Temelleri)"
+    },
+    {
+     "q": "Derinliği 2 m olan su dolu bir havuzun tabanına dik doğrultuda yukarıdan bakan gözlemci tabanı yüzeyden kaç m derinde görür? (n_su = 4/3, n_hava = 1)",
+     "o": [
+      "1",
+      "1,5",
+      "2",
+      "2,67",
+      "3"
+     ],
+     "a": 1,
+     "e": "Dike yakın bakışta görünür derinlik h′ = h·(n_gözlemci/n_cisim) = 2·(1/(4/3)) = 1,5 m'dir (cevap 1,5). Sudan havaya çıkan ışınlar normalden uzaklaştığı için göz, ışınların uzantılarını daha yakında birleştirir ve taban yükselmiş görünür. 2,67 m, oranı ters kurmaktan; 2 m ise kırılmanın görünür konumu değiştirmediğini sanmaktan doğar.",
+     "l": 1,
+     "k": "Geometrik optik: yansıma ve kırılma (Serway-Jewett, Fen ve Mühendislik için Fizik, Cilt 2; Halliday-Resnick-Walker, Fiziğin Temelleri)"
+    },
+    {
+     "q": "Kırılma indisi 1,5 olan cam ile 4/3 olan su arasındaki ara yüzeyde tam yansımanın kritik açısı yaklaşık kaç derecedir? Işık camdan suya gitmektedir.",
+     "o": [
+      "41,8",
+      "48,6",
+      "62,7",
+      "70,5",
+      "90"
+     ],
+     "a": 2,
+     "e": "Tam yansıma yalnız çok yoğundan az yoğun ortama giderken olur ve kritik açı sinθc = n₂/n₁ = (4/3)/1,5 = 0,889 ile verilir; θc ≈ 62,7° bulunur (cevap 62,7). 41,8° cam-hava, 48,6° su-hava ara yüzeyinin kritik açısıdır; ikinci ortam suyken bu değerler geçersizdir. İndisler birbirine yaklaştıkça kritik açı büyür ve tam yansıma zorlaşır.",
+     "l": 3,
+     "k": "Geometrik optik: yansıma ve kırılma (Serway-Jewett, Fen ve Mühendislik için Fizik, Cilt 2; Halliday-Resnick-Walker, Fiziğin Temelleri)"
+    },
+    {
+     "q": "Çekirdek kırılma indisi 1,50, kaplama kırılma indisi 1,40 olan bir optik fiberin havadaki sayısal açıklığı (NA = sinθ_max) yaklaşık kaçtır?",
+     "o": [
+      "0,10",
+      "0,29",
+      "0,54",
+      "0,93",
+      "1,07"
+     ],
+     "a": 2,
+     "e": "Çekirdek-kaplama sınırında tam yansıma koşulu ile giriş yüzeyinde Snell yasası birleştirilirse NA = sinθ_max = √(n₁² − n₂²) = √(2,25 − 1,96) = √0,29 ≈ 0,54 bulunur (cevap 0,54). 0,29 karekökü almayı unutmaktır; 0,10 indis farkıdır. 0,93 kritik açının sinüsüdür (n₂/n₁), kabul açısı değildir. 1'den büyük bir sinüs değeri ise fiziksel olarak anlamsızdır.",
+     "l": 3,
+     "k": "Geometrik optik: yansıma ve kırılma (Serway-Jewett, Fen ve Mühendislik için Fizik, Cilt 2; Halliday-Resnick-Walker, Fiziğin Temelleri)"
+    },
+    {
+     "q": "Havadan kırılma indisi √3 olan cama gelen ışık için Brewster (polarizasyon) açısı kaç derecedir?",
+     "o": [
+      "30",
+      "35",
+      "45",
+      "60",
+      "75"
+     ],
+     "a": 3,
+     "e": "Brewster açısında yansıyan ışın gelme düzlemine dik doğrultuda tamamen polarize olur ve tanθ_B = n₂/n₁ = √3 bağıntısından θ_B = 60° bulunur (cevap 60). Bu açıda yansıyan ve kırılan ışınlar arasındaki açı 90°'dir; kırılma açısı 30° olur. 30° değerini seçen aday kırılma açısıyla Brewster açısını karıştırmıştır; 35° ise kritik açı (sinθ = 1/√3) ile ilgilidir.",
+     "l": 2,
+     "k": "Polarizasyon: Malus ve Brewster yasaları (Serway-Jewett, Cilt 2; Hecht, Optik)"
+    },
+    {
+     "q": "Tepe açısı 60° olan ve kırılma indisi √2 olan bir prizmada en küçük sapma açısı kaç derecedir?",
+     "o": [
+      "15",
+      "30",
+      "45",
+      "60",
+      "90"
+     ],
+     "a": 1,
+     "e": "En küçük sapmada ışın prizma içinde tabana paralel ilerler ve n = sin((A + δ_min)/2)/sin(A/2) bağıntısı geçerlidir. √2 = sin((60° + δ)/2)/sin30° ise sin((60° + δ)/2) = √2/2 olur; (60° + δ)/2 = 45° ve δ_min = 30° bulunur (cevap 30). 45° ara açıyı sapma sanmaktır; 60° tepe açısıdır. İnce prizma yaklaşımı δ ≈ (n − 1)A burada geçerli değildir.",
+     "l": 3,
+     "k": "Geometrik optik: yansıma ve kırılma (Serway-Jewett, Fen ve Mühendislik için Fizik, Cilt 2; Halliday-Resnick-Walker, Fiziğin Temelleri)"
+    },
+    {
+     "q": "Odak uzaklığı 10 cm olan çukur aynanın önüne, aynadan 30 cm uzağa bir cisim konuyor. Görüntünün aynaya uzaklığı kaç cm'dir?",
+     "o": [
+      "5",
+      "7,5",
+      "10",
+      "12",
+      "15"
+     ],
+     "a": 4,
+     "e": "Ayna denklemi 1/p + 1/q = 1/f ile 1/q = 1/10 − 1/30 = 2/30 ve q = 15 cm bulunur (cevap 15). q pozitif olduğundan görüntü gerçektir; büyütme m = −q/p = −0,5 olduğu için ters ve cismin yarısı boyundadır. Cisim 2f'nin ötesinde olduğundan görüntü f ile 2f arasına düşer. 7,5 cm terslerin toplanmasından doğar; 10 cm ise odak uzaklığını görüntü uzaklığı sanmaktır.",
+     "l": 1,
+     "k": "Aynalar ve ince mercekler, görüntü oluşumu (Serway-Jewett, Cilt 2; Young-Freedman, Üniversite Fiziği)"
+    },
+    {
+     "q": "Eğrilik yarıçapı 40 cm olan tümsek aynanın 20 cm önündeki cismin görüntüsünün boyu, cismin boyunun kaç katıdır?",
+     "o": [
+      "0,1",
+      "0,2",
+      "0,25",
+      "0,4",
+      "0,5"
+     ],
+     "a": 4,
+     "e": "Tümsek aynada f = −R/2 = −20 cm'dir. 1/q = 1/f − 1/p = −1/20 − 1/20 = −1/10 olduğundan q = −10 cm (sanal görüntü) bulunur. Büyütme m = −q/p = 10/20 = 0,5 olur (cevap 0,5); görüntü düz ve küçüktür. Tümsek ayna her zaman sanal, düz ve küçük görüntü verir; 1'den büyük bir büyütme bu nedenle olanaksızdır. 0,25, büyütmenin karesini (alan oranını) almaktır.",
+     "l": 2,
+     "k": "Aynalar ve ince mercekler, görüntü oluşumu (Serway-Jewett, Cilt 2; Young-Freedman, Üniversite Fiziği)"
+    },
+    {
+     "q": "Bir çukur aynanın önüne, odak ile merkez (2f) arasına bir cisim konuyor. Oluşan görüntüyle ilgili,\nI. Gerçektir.\nII. Terstir ve cisimden büyüktür.\nIII. Ayna ile odak noktası arasında oluşur.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 0,
+     "e": "Cisim f ile 2f arasındayken ayna denklemi q > 2f verir: görüntü merkezin ötesinde, gerçek, ters ve büyüktür. Bu nedenle I ve II doğrudur. Ayna ile odak arasında görüntü oluşmaz; çukur aynada sanal görüntü ancak cisim odak ile ayna arasındayken elde edilir ve o zaman görüntü aynanın arkasındadır. III'ü doğru sayan aday, cismin ve görüntünün bölgelerini karıştırmıştır.",
+     "l": 1,
+     "k": "Aynalar ve ince mercekler, görüntü oluşumu (Serway-Jewett, Cilt 2; Young-Freedman, Üniversite Fiziği)"
+    },
+    {
+     "q": "Boyu 1,80 m olan bir öğrenci, düşey bir düzlem aynada kendisini baştan ayağa görebilmek istiyor. Aynanın düşey uzunluğu en az kaç m olmalıdır?",
+     "o": [
+      "0,45",
+      "0,60",
+      "0,90",
+      "1,20",
+      "1,80"
+     ],
+     "a": 2,
+     "e": "Gözden çıkıp ayağa ve başa giden ışın yollarında yansıma noktaları, göz ile ayak ve göz ile baş arasındaki düşey uzaklıkların yarısındadır; bu yüzden gereken ayna uzunluğu boyun yarısıdır: 1,80/2 = 0,90 m (cevap 0,90). Bu sonuç kişinin aynaya uzaklığından bağımsızdır. 1,80 m, görüntü cisimle eş boyda olduğu için aynanın da eş boyda olması gerektiği yanılgısından doğar.",
+     "l": 1,
+     "k": "Aynalar ve ince mercekler, görüntü oluşumu (Serway-Jewett, Cilt 2; Young-Freedman, Üniversite Fiziği)"
+    },
+    {
+     "q": "Aralarındaki açı 60° olan iki düzlem aynanın arasına konan noktasal bir cismin kaç görüntüsü oluşur?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "a": 2,
+     "e": "Aynalar arası açı α iken 360°/α bir çift tam sayıysa görüntü sayısı N = 360°/α − 1'dir. 360/60 = 6 olduğundan N = 5 görüntü oluşur (cevap 5). 6, bire eksiltmeyi unutmaktır; çünkü son iki görüntü üst üste çakışarak tek görüntü olur. Aynalar paralel olduğunda α = 0 limitinde sonsuz görüntü oluşur; berber dükkânlarındaki ayna düzenekleri buna örnektir.",
+     "l": 1,
+     "k": "Aynalar ve ince mercekler, görüntü oluşumu (Serway-Jewett, Cilt 2; Young-Freedman, Üniversite Fiziği)"
+    },
+    {
+     "q": "Düzlem bir aynaya gelen ışın sabit tutulurken ayna, gelme düzlemine dik bir eksen çevresinde 15° döndürülüyor. Yansıyan ışın kaç derece döner?",
+     "o": [
+      "7,5",
+      "15",
+      "30",
+      "45",
+      "60"
+     ],
+     "a": 2,
+     "e": "Ayna α kadar dönünce normal de α döner; gelme açısı α değişir ve yansıma açısı da aynı miktarda değişir. Gelen ışınla yansıyan arasındaki açı 2α değiştiğinden yansıyan ışın 2·15° = 30° döner (cevap 30). 15°, normalin dönmesini yansıyan ışınınkiyle karıştırmaktır. Bu ilke galvanometre ve ışık kaldıracı gibi küçük açı ölçen düzeneklerde duyarlılığı iki katına çıkarır.",
+     "l": 1,
+     "k": "Aynalar ve ince mercekler, görüntü oluşumu (Serway-Jewett, Cilt 2; Young-Freedman, Üniversite Fiziği)"
+    },
+    {
+     "q": "Odak uzaklığı 20 cm olan ince kenarlı merceğin 12 cm önüne konan cismin görüntüsü için büyütmenin büyüklüğü kaçtır?",
+     "o": [
+      "0,6",
+      "1,5",
+      "2",
+      "2,5",
+      "5"
+     ],
+     "a": 3,
+     "e": "İnce mercek denklemi 1/p + 1/q = 1/f ile 1/q = 1/20 − 1/12 = −1/30 ve q = −30 cm bulunur; görüntü sanal ve cisimle aynı taraftadır. Büyütme m = −q/p = 30/12 = 2,5 olur (cevap 2,5); görüntü düz ve büyüktür. Bu, büyüteç durumudur. 0,6, oranı ters almaktan; 1,5 ise q'yu 18 cm sanmaktan kaynaklanan bir işlem hatasıdır.",
+     "l": 2,
+     "k": "Aynalar ve ince mercekler, görüntü oluşumu (Serway-Jewett, Cilt 2; Young-Freedman, Üniversite Fiziği)"
+    },
+    {
+     "q": "Kırılma indisi 1,5 olan cam bir merceğin yüzey eğrilik yarıçapları R₁ = +20 cm ve R₂ = −30 cm'dir. Merceğin havadaki odak uzaklığı kaç cm'dir?",
+     "o": [
+      "10",
+      "12",
+      "20",
+      "24",
+      "120"
+     ],
+     "a": 3,
+     "e": "Mercek yapıcı denklemi 1/f = (n − 1)(1/R₁ − 1/R₂) = 0,5·(1/20 + 1/30) = 0,5·(5/60) = 1/24 verir; f = 24 cm bulunur (cevap 24). R₂'nin işaretini yanlış alıp çıkarma yapmak 0,5·(1/60) ile 120 cm'ye; (n − 1) çarpanını unutmak 12 cm'ye götürür. Çift dışbükey merceğin odak uzaklığı pozitif, yani yakınsaktır.",
+     "l": 2,
+     "k": "Aynalar ve ince mercekler, görüntü oluşumu (Serway-Jewett, Cilt 2; Young-Freedman, Üniversite Fiziği)"
+    },
+    {
+     "q": "Havadaki odak uzaklığı 10 cm olan cam (n = 1,5) ince kenarlı mercek suya (n = 4/3) daldırılıyor. Merceğin sudaki odak uzaklığı kaç cm olur?",
+     "o": [
+      "7,5",
+      "10",
+      "13,3",
+      "20",
+      "40"
+     ],
+     "a": 4,
+     "e": "Odak uzaklığı 1/f = (n_mercek/n_ortam − 1)(1/R₁ − 1/R₂) ile verilir; geometri aynı kalır. Havada çarpan 0,5, suda 1,5/(4/3) − 1 = 0,125'tir. Oran 0,5/0,125 = 4 olduğundan f_su = 4·10 = 40 cm bulunur (cevap 40). 13,3 cm, odak uzaklığını yalnız 4/3 ile çarpmaktır. Mercek suda yakınsak kalır, yalnızca yakınsatma gücü azalır.",
+     "l": 3,
+     "k": "Aynalar ve ince mercekler, görüntü oluşumu (Serway-Jewett, Cilt 2; Young-Freedman, Üniversite Fiziği)"
+    },
+    {
+     "q": "Uzak noktası 50 cm olan miyop bir göz için uzaktaki cisimleri net görmeyi sağlayacak gözlüğün optik gücü kaç diyoptridir? (Gözlük göze bitişik kabul edilecek.)",
+     "o": [
+      "−2",
+      "−0,5",
+      "0,5",
+      "2",
+      "50"
+     ],
+     "a": 0,
+     "e": "Düzeltici mercek sonsuzdaki cismin sanal görüntüsünü uzak noktada, yani 50 cm önde oluşturmalıdır: 1/∞ + 1/(−0,5) = 1/f, f = −0,5 m. Optik güç P = 1/f = −2 D olur (cevap −2). Miyopide ince kenarlı değil kalın kenarlı (ıraksak) mercek kullanılır; pozitif şıklar hipermetropi düzeltmesine aittir. −0,5, gücü metre cinsinden odak uzaklığıyla karıştırmaktır.",
+     "l": 2,
+     "k": "Optik aletler: göz, büyüteç, mikroskop, teleskop (Serway-Jewett, Cilt 2; Hecht, Optik)"
+    },
+    {
+     "q": "Odak uzaklıkları 20 cm (yakınsak) ve −30 cm (ıraksak) olan iki ince mercek birbirine bitişik konuyor. Sistemin eşdeğer odak uzaklığı kaç cm'dir?",
+     "o": [
+      "−60",
+      "10",
+      "12",
+      "50",
+      "60"
+     ],
+     "a": 4,
+     "e": "Bitişik ince mercekler için güçler toplanır: 1/f = 1/f₁ + 1/f₂ = 1/20 − 1/30 = 1/60, f = 60 cm bulunur (cevap 60). Sistem yakınsaktır, çünkü yakınsak merceğin gücü daha büyüktür. 12 cm, ıraksak merceğin işaretini pozitif alıp güçleri toplamaktan; 50 cm odak uzaklıklarını doğrudan toplamaktan; −60 cm ise işaret hatasından doğar.",
+     "l": 2,
+     "k": "Aynalar ve ince mercekler, görüntü oluşumu (Serway-Jewett, Cilt 2; Young-Freedman, Üniversite Fiziği)"
+    },
+    {
+     "q": "Odak uzaklığı 10 cm olan iki ince kenarlı mercek aynı eksen üzerinde aralarında 50 cm olacak biçimde yerleştiriliyor. Birinci merceğin 15 cm önüne konan cismin sistemdeki son görüntüsü için toplam büyütme kaçtır?",
+     "o": [
+      "−2",
+      "−1",
+      "1",
+      "2",
+      "4"
+     ],
+     "a": 3,
+     "e": "Birinci mercek: 1/q₁ = 1/10 − 1/15 → q₁ = 30 cm, m₁ = −2. Bu görüntü ikinci merceğin 20 cm önündedir: 1/q₂ = 1/10 − 1/20 → q₂ = 20 cm, m₂ = −1. Toplam büyütme m₁·m₂ = 2 olur (cevap 2); son görüntü gerçek, düz ve iki kat büyüktür. −2 yalnız ilk merceğin büyütmesidir; büyütmeleri toplamak −3, işaretleri göz ardı etmek ise anlamsız sonuçlar verir.",
+     "l": 3,
+     "k": "Aynalar ve ince mercekler, görüntü oluşumu (Serway-Jewett, Cilt 2; Young-Freedman, Üniversite Fiziği)"
+    },
+    {
+     "q": "Odak uzaklığı 5 cm olan bir büyüteçle bakılan cismin görüntüsü yakın noktada (25 cm) oluşturulursa açısal büyütme kaç olur?",
+     "o": [
+      "4",
+      "5",
+      "6",
+      "25",
+      "30"
+     ],
+     "a": 2,
+     "e": "Görüntü yakın noktada (25 cm) oluştuğunda basit büyütecin açısal büyütmesi M = 1 + 25/f = 1 + 25/5 = 6'dır (cevap 6). Görüntü sonsuzda iken göz rahattır ve M = 25/f = 5 olur; bu iki durumun karıştırılması sık görülür. 25 ve 30 gibi değerler yakın noktayı odak uzaklığına bölmeden kullanmaktan doğar. Büyüteç, cismin gözde gördüğü açıyı büyütür.",
+     "l": 2,
+     "k": "Optik aletler: göz, büyüteç, mikroskop, teleskop (Serway-Jewett, Cilt 2; Hecht, Optik)"
+    },
+    {
+     "q": "Objektifinin odak uzaklığı 100 cm, okülerinin odak uzaklığı 4 cm olan astronomik teleskop sonsuza ayarlıyken (normal ayar) tüp uzunluğu kaç cm'dir?",
+     "o": [
+      "25",
+      "96",
+      "100",
+      "104",
+      "400"
+     ],
+     "a": 3,
+     "e": "Normal ayarda objektifin ikinci odağı ile okülerin birinci odağı çakışır; bu yüzden mercekler arası uzaklık f_ob + f_ok = 100 + 4 = 104 cm'dir (cevap 104). Açısal büyütme ise −f_ob/f_ok = −25'tir; 25 şıkkı büyütmeyi uzunlukla karıştırmaktır. 96 cm, odak uzaklıklarını çıkarmaktır; bu Galile tipi (ıraksak okülerli) teleskop için geçerli olur.",
+     "l": 2,
+     "k": "Optik aletler: göz, büyüteç, mikroskop, teleskop (Serway-Jewett, Cilt 2; Hecht, Optik)"
+    },
+    {
+     "q": "Young çift yarık deneyinde yarıklar arası uzaklık 0,2 mm, perde uzaklığı 1 m ve ışığın dalga boyu 600 nm'dir. Ardışık iki aydınlık saçak arasındaki uzaklık kaç mm'dir?",
+     "o": [
+      "0,3",
+      "0,6",
+      "1,5",
+      "3",
+      "6"
+     ],
+     "a": 3,
+     "e": "Küçük açılarda saçak aralığı Δy = λL/d = (600×10⁻⁹·1)/(0,2×10⁻³) = 3×10⁻³ m = 3 mm bulunur (cevap 3). Birimleri çevirmeden işlem yapmak 0,3 mm gibi on kuvveti hatalarına yol açar. 6 mm, merkezi aydınlığın iki yanındaki birinci karanlıklar arasını değil, iki saçak aralığını almaktır. Aynı formül karanlıklar arası uzaklık için de geçerlidir.",
+     "l": 1,
+     "k": "Girişim: Young deneyi ve ince filmler (Serway-Jewett, Cilt 2; Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Young deneyinde d = 0,5 mm, L = 1,5 m ve λ = 500 nm'dir. Merkezî aydınlık saçağın ortasından bir yandaki 3. karanlık saçağa uzaklık kaç mm'dir?",
+     "o": [
+      "1,5",
+      "2,25",
+      "3",
+      "3,75",
+      "5,25"
+     ],
+     "a": 3,
+     "e": "Saçak aralığı Δy = λL/d = 500×10⁻⁹·1,5/0,5×10⁻³ = 1,5 mm'dir. n. karanlık saçak merkezden (n − ½)Δy uzaktadır; 3. karanlık için 2,5·1,5 = 3,75 mm bulunur (cevap 3,75). 3 mm 2. aydınlığın, 2,25 mm 2. karanlığın, 5,25 mm 4. karanlığın konumudur. Karanlıkların sıra numarası ile yol farkı ilişkisi (yol farkı (n − ½)λ) karıştırılınca bu çeldiriciler seçilir.",
+     "l": 2,
+     "k": "Girişim: Young deneyi ve ince filmler (Serway-Jewett, Cilt 2; Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Havada yapılan bir Young deneyinde saçak aralığı 2,4 mm'dir. Düzenek hiçbir şey değiştirilmeden kırılma indisi 4/3 olan suyun içine alınırsa saçak aralığı kaç mm olur?",
+     "o": [
+      "1,2",
+      "1,8",
+      "2,4",
+      "3,2",
+      "4,8"
+     ],
+     "a": 1,
+     "e": "Suda ışığın frekansı değişmez, dalga boyu λ/n olur. Saçak aralığı dalga boyuyla doğru orantılı (Δy = λL/d) olduğundan yeni aralık 2,4/(4/3) = 1,8 mm bulunur (cevap 1,8). 3,2 mm, kırılma indisiyle çarpmaktan doğar. 2,4 mm ise ortamın girişim desenini etkilemediğini sanmaktır. Saçaklar sıklaşır ama merkezî aydınlık yerinde kalır.",
+     "l": 2,
+     "k": "Girişim: Young deneyi ve ince filmler (Serway-Jewett, Cilt 2; Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Young deneyinde yarıklardan birinin önüne kalınlığı 6 μm, kırılma indisi 1,5 olan saydam ince bir levha konuyor. Kullanılan ışığın dalga boyu 600 nm ise merkezî aydınlık saçak kaç saçak aralığı kayar?",
+     "o": [
+      "2,5",
+      "5",
+      "10",
+      "15",
+      "20"
+     ],
+     "a": 1,
+     "e": "Levha o yarıktan gelen ışığın optik yolunu (n − 1)t = 0,5·6 μm = 3 μm artırır. Kayan saçak sayısı ek yolun dalga boyuna oranıdır: 3 μm/0,6 μm = 5 (cevap 5). Desen levhanın bulunduğu yarık tarafına kayar; saçak aralığı değişmez. 15, (n − 1) yerine n kullanmaktan; 10 ise levha kalınlığını doğrudan dalga boyuna bölmekten doğar.",
+     "l": 3,
+     "k": "Girişim: Young deneyi ve ince filmler (Serway-Jewett, Cilt 2; Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Young çift yarık deneyinde saçak aralığını artırmak için,\nI. daha uzun dalga boylu ışık kullanmak,\nII. yarıklar arası uzaklığı artırmak,\nIII. perdeyi yarıklardan uzaklaştırmak\nişlemlerinden hangileri tek başına yapılmalıdır?",
+     "o": [
+      "I ve III",
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+     ],
+     "a": 0,
+     "e": "Saçak aralığı Δy = λL/d bağıntısına göre dalga boyu ve perde uzaklığıyla doğru, yarık aralığıyla ters orantılıdır. Bu nedenle uzun dalga boylu (ör. kırmızı) ışık kullanmak ve perdeyi uzaklaştırmak aralığı artırır; I ve III doğrudur. Yarıkları birbirinden uzaklaştırmak saçakları sıklaştırır. Yarık genişliğini değiştirmek ise saçak aralığını değil kırınım zarfını ve parlaklığı etkiler.",
+     "l": 1,
+     "k": "Girişim: Young deneyi ve ince filmler (Serway-Jewett, Cilt 2; Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Havadaki ince bir sabun filmi (n = 1,33) 532 nm dalga boylu ışıkla dik olarak aydınlatılıyor. Yansıyan ışıkta yapıcı girişim oluşması için filmin en küçük kalınlığı kaç nm olmalıdır?",
+     "o": [
+      "50",
+      "100",
+      "133",
+      "200",
+      "266"
+     ],
+     "a": 1,
+     "e": "Üst yüzeyden yansımada π faz değişimi olur, alt yüzeyde (film-hava) olmaz. Bu yüzden yapıcı girişim koşulu 2nt = (m + ½)λ'dır; m = 0 için t = λ/(4n) = 532/(4·1,33) = 100 nm bulunur (cevap 100). 200 nm, faz değişimini hesaba katmayıp 2nt = λ yazmaktır; 133 nm, kırılma indisini kullanmadan λ/4 almaktır. Film çok inceldiğinde yansıma karanlık görünür.",
+     "l": 2,
+     "k": "Girişim: Young deneyi ve ince filmler (Serway-Jewett, Cilt 2; Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Kırılma indisi 1,5 olan cam mercek, kırılma indisi 1,38 olan ince bir kaplamayla örtülüyor. 690 nm dalga boylu ışığın dik gelişte yansımasını yok edecek en ince kaplama kaç nm'dir?",
+     "o": [
+      "62,5",
+      "125",
+      "172,5",
+      "250",
+      "345"
+     ],
+     "a": 1,
+     "e": "Hava-kaplama ve kaplama-cam yüzeylerinin ikisinde de yansıma daha yoğun ortamdan olduğundan iki yansımada da π faz değişimi vardır; etkiler birbirini götürür. Yıkıcı girişim için 2nt = λ/2 ve t = λ/(4n) = 690/(4·1,38) = 125 nm bulunur (cevap 125). 172,5 nm kaplamanın indisini unutmaktır; 250 nm ise sabun filmindeki gibi tek faz değişimi varsaymaktan doğan 2nt = λ koşuludur.",
+     "l": 3,
+     "k": "Girişim: Young deneyi ve ince filmler (Serway-Jewett, Cilt 2; Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Düz bir cam levha üzerine konan dışbükey bir mercekle elde edilen Newton halkaları yansıyan ışıkta gözleniyor. Buna göre,\nI. Merkezdeki temas noktası karanlık görünür.\nII. Halkalar dışa doğru gittikçe sıklaşır.\nIII. Halkalar eşit kalınlık saçaklarıdır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I, II ve III",
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "Temas noktasında hava kalınlığı sıfırdır; alt yüzeydeki yansımadaki π faz değişimi nedeniyle iki ışın zıt fazda buluşur ve merkez karanlıktır. Halka yarıçapları rₘ ∝ √m olduğundan halkalar dışa doğru sıklaşır. Her halka, hava tabakasının aynı kalınlıkta olduğu noktaların geometrik yeridir; bu yüzden eşit kalınlık saçağıdır. Üç ifade de doğrudur. Merkezi aydınlık sanmak faz değişimini unutmaktır.",
+     "l": 3,
+     "k": "Girişim: Young deneyi ve ince filmler (Serway-Jewett, Cilt 2; Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Genişliği 0,1 mm olan tek bir yarık, 500 nm dalga boylu ışıkla aydınlatılıyor ve kırınım deseni 2 m uzaktaki perdede gözleniyor. Merkezî aydınlık saçağın genişliği kaç mm'dir?",
+     "o": [
+      "1",
+      "5",
+      "10",
+      "20",
+      "40"
+     ],
+     "a": 3,
+     "e": "Tek yarıkta karanlıklar a·sinθ = mλ koşulunda oluşur. Merkezî aydınlığın genişliği iki yandaki birinci karanlıklar arasıdır: 2λL/a = 2·500×10⁻⁹·2/10⁻⁴ = 0,02 m = 20 mm (cevap 20). 10 mm yalnız merkezden birinci karanlığa uzaklıktır. Tek yarıkta merkezî saçak yan saçakların iki katı genişliktedir; çift yarıktaki eşit aralıklı saçaklarla bu fark sık sorulur.",
+     "l": 2,
+     "k": "Kırınım: tek yarık, kırınım ağı, çözme gücü (Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Milimetresinde 500 çizgi bulunan bir kırınım ağı 600 nm dalga boylu ışıkla dik olarak aydınlatılıyor. Perdede gözlenebilecek toplam aydınlık (temel maksimum) sayısı kaçtır? (Merkezî maksimum dâhil)",
+     "o": [
+      "3",
+      "4",
+      "6",
+      "7",
+      "8"
+     ],
+     "a": 3,
+     "e": "Çizgiler arası uzaklık d = 1 mm/500 = 2 μm'dir. Maksimum koşulu d·sinθ = mλ ve sinθ ≤ 1 olduğundan m ≤ d/λ = 2/0,6 = 3,33; en yüksek mertebe 3'tür. Merkezin iki yanında 1, 2, 3. mertebeler ile merkezî maksimum birlikte 2·3 + 1 = 7 aydınlık verir (cevap 7). 3 yalnız en yüksek mertebedir; 6 merkezî maksimumu saymamaktır; 8 ise m = 4'ü olanaklı sayıp merkezî maksimumu unutmaktır.",
+     "l": 3,
+     "k": "Kırınım: tek yarık, kırınım ağı, çözme gücü (Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Göz bebeği çapı 5 mm iken 500 nm dalga boylu ışık için gözün Rayleigh ölçütüne göre en küçük ayırma açısı yaklaşık kaç radyandır? (Göz içindeki kırılma ihmal edilecek.)",
+     "o": [
+      "6,1×10⁻⁵",
+      "1,0×10⁻⁴",
+      "1,22×10⁻⁴",
+      "2,44×10⁻⁴",
+      "1,22×10⁻³"
+     ],
+     "a": 2,
+     "e": "Dairesel açıklıkta kırınım nedeniyle iki noktasal kaynağın ayırt edilebilmesi için Rayleigh ölçütü θ_min = 1,22λ/D'dir: 1,22·500×10⁻⁹/5×10⁻³ = 1,22×10⁻⁴ rad (cevap 1,22×10⁻⁴). 1,0×10⁻⁴, dairesel açıklığa özgü 1,22 çarpanını unutmaktır; 2,44×10⁻⁴ merkezî diskin tam açısal genişliğidir. Açıklık büyüdükçe ve dalga boyu kısaldıkça ayırma gücü artar.",
+     "l": 2,
+     "k": "Kırınım: tek yarık, kırınım ağı, çözme gücü (Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Sodyumun 589,0 nm ve 589,6 nm dalga boylu D çizgilerini bir kırınım ağının birinci mertebesinde ayırt edebilmek için ağda aydınlatılan çizgi sayısı en az yaklaşık kaç olmalıdır?",
+     "o": [
+      "98",
+      "196",
+      "491",
+      "589",
+      "982"
+     ],
+     "a": 4,
+     "e": "Kırınım ağının çözme gücü R = λ/Δλ = N·m'dir. λ ≈ 589,3 nm ve Δλ = 0,6 nm için R ≈ 982 bulunur; birinci mertebede (m = 1) N ≈ 982 çizgi gerekir (cevap 982). 491, ikinci mertebe için gereken sayıdır; 589 ise dalga boyunun nanometre değerini çizgi sayısı sanmaktır. Çözme gücü çizgi aralığına değil, aydınlatılan toplam çizgi sayısı ile mertebeye bağlıdır.",
+     "l": 3,
+     "k": "Kırınım: tek yarık, kırınım ağı, çözme gücü (Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Doğrusal polarize ve şiddeti I₀ olan ışık, geçirme ekseni ışığın polarizasyon doğrultusuyla 30° açı yapan bir analizörden geçiriliyor. Geçen ışığın şiddeti kaçtır?",
+     "o": [
+      "3I₀/4",
+      "I₀/4",
+      "I₀/2",
+      "√3I₀/2",
+      "I₀"
+     ],
+     "a": 0,
+     "e": "Malus yasasına göre doğrusal polarize ışığın analizörden geçen şiddeti I = I₀·cos²θ'dır. θ = 30° için cos²30° = 3/4 olduğundan I = 3I₀/4 bulunur (cevap 3I₀/4). √3I₀/2, kosinüsün karesini almayı unutmaktır; bu değer alan genliğinin oranıdır, şiddetin değil. I₀/4, 60° için geçerli olan değerdir. Gelen ışık polarize olmasaydı ilk süzgeçten I₀/2 geçerdi.",
+     "l": 1,
+     "k": "Polarizasyon: Malus ve Brewster yasaları (Serway-Jewett, Cilt 2; Hecht, Optik)"
+    },
+    {
+     "q": "Polarize olmayan ve şiddeti I₀ olan ışık sırasıyla geçirme eksenleri 0°, 45° ve 90° olan üç polarizörden geçiriliyor. Çıkan ışığın şiddeti kaçtır?",
+     "o": [
+      "I₀/8",
+      "0",
+      "I₀/16",
+      "I₀/4",
+      "I₀/2"
+     ],
+     "a": 0,
+     "e": "Polarize olmayan ışığın ilk polarizörden I₀/2'si geçer. İkinci polarizör 45° açı yaptığından şiddet I₀/2·cos²45° = I₀/4, üçüncüden sonra yine 45° farkla I₀/4·cos²45° = I₀/8 olur (cevap I₀/8). Ortadaki polarizör çıkarılsaydı çapraz polarizörler hiç ışık geçirmezdi (0); araya polarizör eklemek ışığı artırır. I₀/4 ilk adımdaki yarılanmayı unutmaktır.",
+     "l": 3,
+     "k": "Polarizasyon: Malus ve Brewster yasaları (Serway-Jewett, Cilt 2; Hecht, Optik)"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi ışığın enine bir dalga olduğunu doğrudan gösteren bir olgudur?",
+     "o": [
+      "Kırınım",
+      "Girişim",
+      "Kırılma",
+      "Dağılma (dispersiyon)",
+      "Polarizasyon"
+     ],
+     "a": 4,
+     "e": "Polarizasyon, titreşimin yayılma doğrultusuna dik bir düzlemde belirli bir yön seçmesi demektir ve yalnız enine dalgalarda mümkündür; havadaki ses gibi boyuna dalgalar polarize edilemez. Kırınım, girişim ve kırılma hem enine hem boyuna dalgalarda görülür; bunlar ışığın dalga doğasını kanıtlar ama enine olduğunu göstermez. Dispersiyon, kırılma indisinin dalga boyuna bağlı olmasıdır.",
+     "l": 1,
+     "k": "Polarizasyon: Malus ve Brewster yasaları (Serway-Jewett, Cilt 2; Hecht, Optik)"
+    },
+    {
+     "q": "Işık havadan cama Brewster açısıyla geliyor. Buna göre,\nI. Yansıyan ışın, gelme düzlemine dik doğrultuda tamamen polarizedir.\nII. Yansıyan ve kırılan ışınlar birbirine diktir.\nIII. Kırılan ışın tamamen polarizedir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 0,
+     "e": "Brewster açısında gelme düzlemi içindeki (p) bileşen hiç yansımaz; yansıyan ışın yalnız gelme düzlemine dik (s) bileşenden oluşur ve tamamen polarizedir. Bu açıda θ_B + θ_kırılma = 90° olduğundan yansıyan ve kırılan ışınlar diktir. Kırılan ışın ise p bileşeninin tamamını ve s bileşeninin bir kısmını taşıdığından yalnız kısmen polarizedir; III yanlıştır. Güneş gözlükleri bu ilkeden yararlanır.",
+     "l": 2,
+     "k": "Polarizasyon: Malus ve Brewster yasaları (Serway-Jewett, Cilt 2; Hecht, Optik)"
+    },
+    {
+     "q": "Beyaz ışık cam bir prizmadan geçerken renklerine ayrılıyor. Bununla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Mor ışığın camdaki sürati kırmızı ışığınkinden büyüktür.",
+      "Camın kırılma indisi kırmızı ışık için mor ışıktakinden büyüktür.",
+      "Prizmada ışığın frekansı renge göre değişir.",
+      "Renklere ayrılma, ışığın prizmadan yansımasından kaynaklanır.",
+      "Mor ışık prizmada kırmızı ışıktan daha çok sapar."
+     ],
+     "a": 4,
+     "e": "Camın kırılma indisi dalga boyu kısaldıkça artar (normal dispersiyon); mor ışık için indis en büyük olduğundan mor ışık en çok kırılır ve sapar. İndisi büyük olan rengin sürati v = c/n gereği daha küçüktür; bu yüzden mor ışığın hızlı olduğunu söyleyen ifade yanlıştır. Frekans ortam değişince korunur. Renklere ayrılma yansımadan değil, kırılma indisinin dalga boyuna bağlılığından doğar.",
+     "l": 1,
+     "k": "Geometrik optik: yansıma ve kırılma (Serway-Jewett, Fen ve Mühendislik için Fizik, Cilt 2; Halliday-Resnick-Walker, Fiziğin Temelleri)"
+    },
+    {
+     "q": "Atmosferdeki küçük moleküllerden saçılmanın şiddeti dalga boyunun dördüncü kuvvetiyle ters orantılıdır (Rayleigh saçılması). 400 nm dalga boylu mor ışığın saçılma şiddeti, aynı şiddetteki 700 nm dalga boylu kırmızı ışığınkinin yaklaşık kaç katıdır?",
+     "o": [
+      "1,75",
+      "3,1",
+      "5,4",
+      "9,4",
+      "16"
+     ],
+     "a": 3,
+     "e": "Rayleigh saçılmasında I ∝ 1/λ⁴ olduğundan oran (700/400)⁴ = 1,75⁴ ≈ 9,4 bulunur (cevap 9,4). 1,75 dalga boyları oranının kendisi, 3,1 karesi, 5,4 ise küpüdür. Gökyüzünün mavi görünmesi ve gün batımında Güneş'in kızıl görünmesi bu güçlü dalga boyu bağımlılığıyla açıklanır; gökyüzünün mor değil mavi görünmesinde Güneş tayfı ve gözün duyarlılığı da etkilidir.",
+     "l": 2,
+     "k": "Kırınım: tek yarık, kırınım ağı, çözme gücü (Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Bir Michelson interferometresinde hareketli ayna kaydırıldığında 600 nm dalga boylu ışıkla oluşan desende 200 saçağın geçtiği sayılıyor. Ayna kaç μm yer değiştirmiştir?",
+     "o": [
+      "15",
+      "30",
+      "45",
+      "60",
+      "120"
+     ],
+     "a": 3,
+     "e": "Ayna d kadar kayınca ışığın gidiş-dönüş yolu 2d değişir; her saçak geçişi λ'lık yol farkına karşılık gelir. 2d = Nλ ile d = 200·0,6 μm/2 = 60 μm bulunur (cevap 60). 120 μm, ışığın aynaya gidip döndüğünü unutup d = Nλ yazmaktır. Michelson interferometresi bu ilkeyle dalga boyu ölçümünde ve tarihsel olarak esir hipotezini sınayan Michelson-Morley deneyinde kullanılmıştır.",
+     "l": 3,
+     "k": "Girişim: Young deneyi ve ince filmler (Serway-Jewett, Cilt 2; Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Young çift yarık deneyinde yarıklar arası uzaklık yarık genişliğinin 4 katıdır (d = 4a). Tek yarık kırınımının merkezî zarfı içinde kaç aydınlık girişim saçağı gözlenir?",
+     "o": [
+      "3",
+      "4",
+      "7",
+      "8",
+      "9"
+     ],
+     "a": 2,
+     "e": "Girişim maksimumları d·sinθ = mλ, kırınım minimumları a·sinθ = m′λ koşulunda oluşur. d = 4a olduğundan m = 4, 8, ... mertebeleri kırınım minimumuna düşer ve kaybolur (eksik mertebe). Merkezî zarf içinde m = 0, ±1, ±2, ±3 maksimumları kalır; toplam 7 saçak (cevap 7). 9 eksik mertebeleri saymaktır; 8 ise merkezî saçağı unutup m = 4'ü katmaktır.",
+     "l": 3,
+     "k": "Kırınım: tek yarık, kırınım ağı, çözme gücü (Halliday-Resnick-Walker; Hecht, Optik)"
+    },
+    {
+     "q": "Bir öğrenci düzlem aynanın karşısında dururken aynaya doğru 1 m/s süratle yürüyor. Öğrencinin kendi görüntüsüne göre yaklaşma sürati kaç m/s'dir?",
+     "o": [
+      "0,5",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 2,
+     "e": "Düzlem aynada görüntü, aynanın arkasında cisimle simetrik konumdadır. Öğrenci aynaya 1 m/s ile yaklaşırken görüntüsü de aynaya 1 m/s ile yaklaşır; birbirlerine göre bağıl sürat 1 + 1 = 2 m/s olur (cevap 2). 1 m/s, görüntünün aynaya göre süratidir, öğrenciye göre değil. Bu soru, bağıl hareketle düzlem ayna simetrisinin birleştirildiği klasik bir kavramsal sorudur.",
+     "l": 1,
+     "k": "Aynalar ve ince mercekler, görüntü oluşumu (Serway-Jewett, Cilt 2; Young-Freedman, Üniversite Fiziği)"
+    },
+    {
+     "q": "Tümsek aynalarla ilgili,\nI. Gerçek bir cisim için daima sanal görüntü oluşturur.\nII. Görüntü daima cisimden küçüktür.\nIII. Odak uzaklığı negatif alınır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I, II ve III",
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "Tümsek aynada paralel ışınlar ayna arkasındaki sanal odaktan geliyormuş gibi dağılır; bu nedenle işaret kuralında f negatiftir. Gerçek bir cisim nerede olursa olsun ayna denklemi negatif q verir: görüntü sanal, düz ve ayna ile odak arasında, dolayısıyla daha küçüktür. Üç ifade de doğrudur. Geniş görüş alanı sağlaması nedeniyle tümsek aynalar dikiz aynalarında ve mağaza güvenliğinde kullanılır.",
+     "l": 1,
+     "k": "Aynalar ve ince mercekler, görüntü oluşumu (Serway-Jewett, Cilt 2; Young-Freedman, Üniversite Fiziği)"
+    },
+    {
+     "q": "Bir öğretmen, ince kenarlı merceğin üst yarısını opak bir kartonla kapatıp öğrencilere perdedeki görüntünün ne olacağını soruyor. Öğrencilerin çoğu \"görüntünün üst yarısı kaybolur\" diye yanıt veriyor. Bu yanıt hangi kavram yanılgısını yansıtır ve doğru durum nedir?",
+     "o": [
+      "Görüntünün alt yarısı kaybolur; öğrenciler görüntünün ters oluştuğunu unutmuştur.",
+      "Görüntü hiç oluşmaz; öğrenciler ışığın doğrusal yayıldığını bilmemektedir.",
+      "Görüntü bulanıklaşır ve büyür; öğrenciler kırınımı göz ardı etmektedir.",
+      "Görüntü yer değiştirir; öğrenciler mercek eksenini yanlış belirlemiştir.",
+      "Görüntü bütün olarak yine oluşur ama daha sönük olur; öğrenciler görüntünün mercekteki belli bir bölgeden geldiğini düşünmektedir."
+     ],
+     "a": 4,
+     "e": "Cismin her noktasından çıkan ışınlar merceğin tüm yüzeyine dağılır ve aynı görüntü noktasında toplanır. Yarısı kapatılan mercek yine her noktadan ışın alır; görüntü bütün ve aynı yerde, yalnızca daha az ışıkla, sönük oluşur. Öğrenciler görüntüyü merceğin belirli bölgesinden taşınan bir resim gibi düşünür (Goldberg ve McDermott). Alt yarının kaybolacağını söyleyen şık da aynı yanılgıyı ters görüntüyle birleştirir.",
+     "l": 3,
+     "k": "Optikte kavram yanılgıları ve öğretimi (Galili ve Hazan 2000; Goldberg ve McDermott 1987; Posner ve ark. 1982)"
+    },
+    {
+     "q": "Bir fen öğretmeni, öğrencilerinin \"karanlık bir odada gözümüzden çıkan ışınlar sayesinde nesneleri görürüz\" düşüncesine sahip olduğunu belirliyor. Bu yanılgıyı gidermek için en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "Tamamen karanlık bir kutuda, ışık kaynağı yokken içerideki nesnenin görülüp görülmediğini test ettirmek",
+      "Öğrencilere ışığın sürati 3×10⁸ m/s olduğunu ezberletmek",
+      "Düzlem aynada görüntü boyunu ölçtürmek",
+      "Prizmayla beyaz ışığı renklerine ayırmak",
+      "Işık yılı kavramının tanımını yazdırmak"
+     ],
+     "a": 0,
+     "e": "Görmeyi gözden çıkan ışınlarla açıklayan yanılgı (emisyon görüşü), ancak öğrencinin öngörüsüyle çelişen bir deneyle sarsılabilir; bu, Posner ve arkadaşlarının kavramsal değişim modelindeki doyumsuzluk koşuludur. Işık kaynağı olmayan kapalı kutuda nesnenin görülmemesi, görmenin cisimden göze gelen ışıkla olduğunu gösterir. Ezber ve tanım yazdırma yanılgıyı değiştirmez; prizma ve ayna etkinlikleri başka kavramlara yöneliktir.",
+     "l": 2,
+     "k": "Optikte kavram yanılgıları ve öğretimi (Galili ve Hazan 2000; Goldberg ve McDermott 1987; Posner ve ark. 1982)"
+    },
+    {
+     "q": "Huygens ilkesiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Işık, iki nokta arasında her zaman en kısa geometrik yolu izler.",
+      "Bir dalga cephesinin her noktası, yeni küresel dalgacıklar yayan bir kaynak gibi davranır; yeni cephe bu dalgacıkların zarfıdır.",
+      "Işık parçacıklardan oluştuğu için kırılmada süratlenir.",
+      "Dalga cephesi her zaman ışınlara paraleldir.",
+      "İlke yalnız yansımayı açıklar, kırılmayı açıklayamaz."
+     ],
+     "a": 1,
+     "e": "Huygens ilkesine göre dalga cephesinin her noktası ikincil küresel dalgacıklar yayar ve bir sonraki cephe bunların ortak teğet zarfıdır; ilke yansıma, kırılma ve kırınımı açıklar. Işık en kısa geometrik yolu değil, en kısa süreyi gerektiren yolu izler; bu Fermat ilkesidir. Newton'un parçacık modeli kırılmayı yoğun ortamda süratlenmeyle açıklıyordu; Foucault'nun ölçümleri bunun tersini gösterdi. Dalga cephesi ışınlara diktir.",
+     "l": 2,
+     "k": "Geometrik optik: yansıma ve kırılma (Serway-Jewett, Fen ve Mühendislik için Fizik, Cilt 2; Halliday-Resnick-Walker, Fiziğin Temelleri)"
+    }
+   ]
+  },
+  {
+   "id": "ofiz_kuantum",
+   "title": "Özel Görelilik ve Kuantum Fiziğine Giriş",
+   "minutes": 15,
+   "kaynak": "Lisans Modern Fizik ders kitapları: Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik; Beiser, Modern Fiziğin Kavramları (özel görelilik, kara cisim ışıması, fotoelektrik olay, Compton saçılması, madde dalgaları, belirsizlik ilkesi, Schrödinger denklemi ve kare kuyu); Serway-Jewett ve Halliday-Resnick-Walker modern fizik bölümleri; Griffiths, Kuantum Mekaniğine Giriş; modern fizik öğretiminde kavram yanılgıları alanyazını (McKagan ve ark. 2009; Styer 1996); ÖSYM ÖABT Fizik alan bilgisi kapsamı",
+   "summary": [
+    [
+     "Görelilik postulatları",
+     "Fizik yasaları tüm eylemsiz çerçevelerde aynıdır ve ışığın boşluktaki sürati c tüm eylemsiz gözlemciler için aynıdır. Sonuç olarak eşzamanlılık görelidir; Michelson-Morley deneyi esirin varlığına dair beklenen etkiyi bulamamıştır."
+    ],
+    [
+     "Lorentz dönüşümleri",
+     "x′ = γ(x − vt), t′ = γ(t − vx/c²), γ = 1/√(1 − v²/c²). Düşük süratte Galileo dönüşümüne indirgenir. Uzay-zaman aralığı c²Δt² − Δx² değişmezdir. Hız toplama u = (u′ + v)/(1 + u′v/c²) hiçbir zaman c'yi aşmaz."
+    ],
+    [
+     "Zaman genişlemesi ve uzunluk büzülmesi",
+     "Hareketli saat yavaş işler: Δt = γΔt₀ (Δt₀ öz zaman). Hareket doğrultusundaki boy kısalır: L = L₀/γ. Müon gözlemleri ve atom saati deneyleri bu etkileri doğrular; ikizler paradoksunda çerçeve değiştiren ikiz daha az yaşlanır."
+    ],
+    [
+     "Göreli dinamik ve kütle-enerji",
+     "p = γmv, E = γmc², K = (γ − 1)mc², E² = (pc)² + (mc²)². Durgun enerji E₀ = mc²; elektron için 0,511 MeV. Kütlesiz parçacıkta E = pc. Göreli Doppler: uzaklaşan kaynakta f = f₀√((1 − β)/(1 + β))."
+    ],
+    [
+     "Kara cisim ışıması",
+     "Wien: λ_max·T = 2,9×10⁻³ m·K; Stefan-Boltzmann: P/A = σT⁴. Rayleigh-Jeans yasası mor ötesi felaketine yol açar. Planck enerjinin E = nhf biçiminde kuantumlu olduğunu varsayarak deneysel eğriyi açıkladı (1900)."
+    ],
+    [
+     "Fotoelektrik olay",
+     "K_max = hf − φ, eV₀ = K_max, eşik λ₀ = hc/φ. Şiddet akımı artırır, K_max'ı değiştirmez; eşik altı frekansta şiddet ne olursa olsun elektron çıkmaz; gecikme yoktur. K_max-f grafiğinin eğimi h'dir. Einstein 1905'te foton kavramıyla açıkladı."
+    ],
+    [
+     "Compton saçılması ve çift oluşumu",
+     "Δλ = (h/mc)(1 − cosθ), h/mc = 2,43 pm; kayma gelen dalga boyuna bağlı değildir, en büyük kayma 180°'de 4,86 pm. Foton momentumu p = h/λ. Çift oluşumu eşiği 2mc² = 1,022 MeV; yok olmada iki 0,511 MeV'luk foton çıkar."
+    ],
+    [
+     "Madde dalgaları",
+     "de Broglie: λ = h/p; V potansiyeliyle hızlandırılan elektronda λ = h/√(2meV), 150 V için yaklaşık 0,1 nm. Davisson-Germer deneyi elektron kırınımını gösterdi. Aynı kinetik enerjide λ ∝ 1/√m."
+    ],
+    [
+     "Belirsizlik ilkesi",
+     "Δx·Δp ≥ ħ/2 ve ΔE·Δt ≥ ħ/2. Ölçüm kusuru değil, dalga doğasının sonucudur. Kuyudaki parçacığın sıfır noktası enerjisini ve tayf çizgilerinin doğal genişliğini açıklar."
+    ],
+    [
+     "Schrödinger denklemi ve sonsuz kuyu",
+     "∣ψ∣² olasılık yoğunluğu, ∫∣ψ∣²dx = 1. Sonsuz kuyuda ψₙ = √(2/L)·sin(nπx/L), Eₙ = n²h²/(8mL²); n ≥ 1, düzey aralıkları n ile artar, L² ile ters orantılıdır. Sonlu engelde tünelleme olasılığı e^(−2κL) ile azalır; alfa bozunumu ve STM örnektir."
+    ]
+   ],
+   "mustKnow": [
+    "γ = 1/√(1 − v²/c²); 0,6c → 1,25; 0,8c → 5/3; 0,866c → 2.",
+    "Δt = γΔt₀ (hareketli saat yavaş), L = L₀/γ (yalnız hareket doğrultusunda).",
+    "Göreli hız toplama: u = (u′ + v)/(1 + u′v/c²); sonuç c'yi aşmaz.",
+    "E = γmc², K = (γ − 1)mc², E² = (pc)² + (mc²)²; foton için E = pc.",
+    "Wien λ_max·T = 2,9×10⁻³ m·K; Stefan-Boltzmann P ∝ T⁴.",
+    "E_foton = hc/λ; hc = 1240 eV·nm.",
+    "Fotoelektrik: K_max = hf − φ = eV₀; şiddet yalnız akımı değiştirir.",
+    "Compton: Δλ = 2,43 pm·(1 − cosθ); 90° → 2,43 pm, 180° → 4,86 pm.",
+    "de Broglie: λ = h/p = h/√(2mK); Davisson-Germer elektron kırınımı.",
+    "Belirsizlik: Δx·Δp ≥ ħ/2, ΔE·Δt ≥ ħ/2.",
+    "Sonsuz kuyu: Eₙ = n²h²/(8mL²); E₁ ≠ 0; ψ₂'nin ortada düğümü var.",
+    "Tünelleme olasılığı kütle, engel yüksekliği ve genişliği arttıkça üstel azalır."
+   ],
+   "haps": [
+    {
+     "f": "0,8c'de γ kaçtır? Hareketli saatte 6 s, durgun gözlemcide kaç s?",
+     "b": "γ = 5/3; 6·5/3 = 10 s.",
+     "hot": true
+    },
+    {
+     "f": "Kinetik enerji durgun enerjiye eşitse sürat?",
+     "b": "γ = 2 → v ≈ 0,866c."
+    },
+    {
+     "f": "Fotoelektrikte şiddet artarsa ne değişir?",
+     "b": "Yalnız sökülen elektron sayısı (akım); K_max ve kesme potansiyeli değişmez.",
+     "hot": true
+    },
+    {
+     "f": "hc kısa yolu?",
+     "b": "1240 eV·nm: 620 nm → 2 eV, 400 nm → 3,1 eV."
+    },
+    {
+     "f": "Compton kayması en büyük ne zaman?",
+     "b": "180°'de 2h/mc = 4,86 pm; gelen dalga boyundan bağımsız."
+    },
+    {
+     "f": "Aynı kinetik enerjide elektron/proton de Broglie oranı?",
+     "b": "√(m_p/m_e) ≈ 42,8."
+    },
+    {
+     "f": "Sonsuz kuyuda E₃/E₁ ve L iki katına çıkınca E₁?",
+     "b": "9; E₁ dörtte birine iner."
+    },
+    {
+     "f": "Belirsizlik ilkesi neden ölçüm hatası değildir?",
+     "b": "Konumu iyi tanımlı dalga paketi geniş momentum dağılımı gerektirir; dalga doğasının sonucudur."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Kendi durgun çerçevesinde ortalama ömrü 6 μs olan kararsız bir parçacık laboratuvara göre 0,8c süratle hareket ediyor. Laboratuvardaki gözlemciye göre parçacığın ortalama ömrü kaç μs'dir?",
+     "o": [
+      "3,6",
+      "4,8",
+      "6",
+      "7,5",
+      "10"
+     ],
+     "a": 4,
+     "e": "Öz zaman (Δt₀ = 6 μs) parçacığın durgun çerçevesinde ölçülür; hareketli saat laboratuvara göre yavaş işler: Δt = γΔt₀. v = 0,8c için γ = 1/√(1 − 0,64) = 5/3 olduğundan Δt = 10 μs bulunur (cevap 10). 3,6 μs, γ ile bölmekten doğar; bu durumda hareketli saatin hızlı işlediği sonucu çıkar ve zaman genişlemesiyle çelişir. 4,8 μs ise 0,8 ile çarpmaktır.",
+     "l": 1,
+     "k": "Özel görelilik: Einstein postulatları, Lorentz dönüşümleri, göreli dinamik (Serway-Moses-Moyer, Modern Fizik; Krane, Modern Fizik; Halliday-Resnick-Walker)"
+    },
+    {
+     "q": "Durgun uzunluğu 50 m olan bir uzay aracı Dünya'ya göre 0,6c süratle hareket etmektedir. Dünya'daki gözlemci aracın hareket doğrultusundaki boyunu kaç m ölçer?",
+     "o": [
+      "30",
+      "40",
+      "50",
+      "62,5",
+      "80"
+     ],
+     "a": 1,
+     "e": "Uzunluk büzülmesi L = L₀/γ = L₀√(1 − v²/c²) ile verilir; v = 0,6c için √(1 − 0,36) = 0,8 ve L = 50·0,8 = 40 m bulunur (cevap 40). Büzülme yalnız hareket doğrultusunda olur, dik boyutlar değişmez. 62,5 m, γ ile çarpmaktan doğar; bu, uzunluk ile zamanın aynı yönde değiştiği yanılgısıdır. 30 m ise 0,6 ile çarpmaktır.",
+     "l": 1,
+     "k": "Özel görelilik: Einstein postulatları, Lorentz dönüşümleri, göreli dinamik (Serway-Moses-Moyer, Modern Fizik; Krane, Modern Fizik; Halliday-Resnick-Walker)"
+    },
+    {
+     "q": "Bir uzay istasyonuna göre 0,5c süratle uzaklaşan bir roket, kendi hareket yönünde kendisine göre 0,5c süratle bir sonda fırlatıyor. Sondanın istasyona göre sürati kaç c'dir?",
+     "o": [
+      "0,5",
+      "0,6",
+      "0,75",
+      "0,8",
+      "1"
+     ],
+     "a": 3,
+     "e": "Göreli hız toplama formülü u = (u′ + v)/(1 + u′v/c²) = (0,5 + 0,5)/(1 + 0,25) = 0,8c verir (cevap 0,8). Galileo toplaması 1c sonucunu verirdi; bu, ışık süratinin hiçbir maddesel cisim için aşılamayacağı ilkesine aykırıdır. Formül, düşük süratlerde paydadaki terim 1'e yaklaştığı için klasik toplamaya indirgenir; 0,75 gibi ara değerler formülün yanlış uygulanmasından doğar.",
+     "l": 2,
+     "k": "Özel görelilik: Einstein postulatları, Lorentz dönüşümleri, göreli dinamik (Serway-Moses-Moyer, Modern Fizik; Krane, Modern Fizik; Halliday-Resnick-Walker)"
+    },
+    {
+     "q": "Bir parçacığın göreli kinetik enerjisi durgun kütle enerjisine eşitse sürati yaklaşık kaç c'dir?",
+     "o": [
+      "0,5",
+      "0,707",
+      "0,75",
+      "0,866",
+      "0,943"
+     ],
+     "a": 3,
+     "e": "Göreli kinetik enerji K = (γ − 1)mc²'dir. K = mc² ise γ = 2 olur; 1/√(1 − β²) = 2 → β² = 3/4 → β ≈ 0,866 bulunur (cevap 0,866). 0,707, γ'yı √2 almaktan; 0,943 ise γ = 3 almaktan doğar. Göreli sürat ışık süratine yaklaştıkça kinetik enerji sınırsız artar.",
+     "l": 2,
+     "k": "Özel görelilik: Einstein postulatları, Lorentz dönüşümleri, göreli dinamik (Serway-Moses-Moyer, Modern Fizik; Krane, Modern Fizik; Halliday-Resnick-Walker)"
+    },
+    {
+     "q": "Durgun kütle enerjisi 3 GeV olan bir parçacığın toplam enerjisi 5 GeV'tir. Parçacığın momentumu kaç GeV/c'dir?",
+     "o": [
+      "1",
+      "2",
+      "2,5",
+      "3",
+      "4"
+     ],
+     "a": 4,
+     "e": "Göreli enerji-momentum bağıntısı E² = (pc)² + (mc²)² ile (pc)² = 25 − 9 = 16 ve pc = 4 GeV bulunur; momentum 4 GeV/c'dir (cevap 4). 2 GeV/c, enerjileri doğrudan çıkarıp kinetik enerjiyi momentum sanmaktır. Bu parçacık için γ = 5/3 ve β = pc/E = 0,8'dir. Kütlesiz parçacıklarda (foton) bağıntı E = pc'ye indirgenir.",
+     "l": 3,
+     "k": "Özel görelilik: Einstein postulatları, Lorentz dönüşümleri, göreli dinamik (Serway-Moses-Moyer, Modern Fizik; Krane, Modern Fizik; Halliday-Resnick-Walker)"
+    },
+    {
+     "q": "1 g maddenin tamamen enerjiye dönüşmesiyle açığa çıkacak enerji kaç joule'dür? (c = 3×10⁸ m/s)",
+     "o": [
+      "3×10⁸",
+      "9×10¹⁰",
+      "3×10¹¹",
+      "9×10¹³",
+      "9×10¹⁶"
+     ],
+     "a": 3,
+     "e": "Kütle-enerji eşdeğerliği E = mc² ile m = 10⁻³ kg için E = 10⁻³·(3×10⁸)² = 9×10¹³ J bulunur (cevap 9×10¹³). 9×10¹⁶ J, kütleyi gram yerine kilogram almaktır; 3×10¹¹ J ise c'nin karesini almayı unutmaktır. Bu enerji, yaklaşık 20 kiloton TNT'ye denk düşen çok büyük bir değerdir; nükleer tepkimelerde kütlenin ancak küçük bir kesri enerjiye dönüşür.",
+     "l": 1,
+     "k": "Özel görelilik: Einstein postulatları, Lorentz dönüşümleri, göreli dinamik (Serway-Moses-Moyer, Modern Fizik; Krane, Modern Fizik; Halliday-Resnick-Walker)"
+    },
+    {
+     "q": "Einstein'ın özel görelilik kuramının postulatlarıyla ilgili,\nI. Fizik yasaları tüm eylemsiz referans çerçevelerinde aynı biçimdedir.\nII. Işığın boşluktaki sürati, kaynağın ve gözlemcinin hareketinden bağımsız olarak tüm eylemsiz gözlemciler için aynıdır.\nIII. Eşzamanlılık mutlaktır; bir çerçevede eş zamanlı olaylar her çerçevede eş zamanlıdır.\nifadelerinden hangileri postulatlardandır?",
+     "o": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 0,
+     "e": "Özel göreliliğin iki postulatı görelilik ilkesi (I) ve ışık süratinin değişmezliğidir (II). Bu iki postulatın doğal sonucu, eşzamanlılığın göreli olmasıdır: farklı yerlerde gerçekleşen ve bir çerçevede eş zamanlı olan iki olay, ona göre hareket eden çerçevede eş zamanlı değildir. Bu nedenle III, postulat olmadığı gibi kuramın sonucuyla da çelişir; mutlak eşzamanlılık Newton mekaniğinin varsayımıdır.",
+     "l": 1,
+     "k": "Özel görelilik: Einstein postulatları, Lorentz dönüşümleri, göreli dinamik (Serway-Moses-Moyer, Modern Fizik; Krane, Modern Fizik; Halliday-Resnick-Walker)"
+    },
+    {
+     "q": "S′ çerçevesi S'ye göre +x yönünde 0,6c süratle hareket ediyor; t = t′ = 0 anında orijinler çakışıktır. S'de x = 600 m ve t = 2 μs koordinatlarında gerçekleşen bir olayın S′'deki x′ koordinatı kaç m'dir?",
+     "o": [
+      "240",
+      "300",
+      "360",
+      "600",
+      "750"
+     ],
+     "a": 1,
+     "e": "Lorentz dönüşümü x′ = γ(x − vt) ile γ = 1,25, vt = 0,6·3×10⁸·2×10⁻⁶ = 360 m olduğundan x′ = 1,25·(600 − 360) = 300 m bulunur (cevap 300). 240 m, Galileo dönüşümüdür (γ çarpanı unutulmuş); 750 m, vt terimini çıkarmamaktır. Aynı olayın zamanı t′ = γ(t − vx/c²) = 1,25·(2 − 1,2) μs = 1 μs'dir.",
+     "l": 3,
+     "k": "Özel görelilik: Einstein postulatları, Lorentz dönüşümleri, göreli dinamik (Serway-Moses-Moyer, Modern Fizik; Krane, Modern Fizik; Halliday-Resnick-Walker)"
+    },
+    {
+     "q": "S çerçevesinde aralarında 900 m bulunan iki noktada eş zamanlı olarak iki şimşek çakıyor. S'ye göre bu doğrultuda 0,6c süratle hareket eden bir gözlemci, iki olay arasındaki zaman aralığını kaç μs ölçer?",
+     "o": [
+      "0",
+      "1,8",
+      "2,25",
+      "3",
+      "3,75"
+     ],
+     "a": 2,
+     "e": "Lorentz dönüşümünden Δt′ = γ(Δt − vΔx/c²) yazılır. Δt = 0 olduğundan büyüklük γvΔx/c² = 1,25·0,6·900/(3×10⁸) = 2,25×10⁻⁶ s, yani 2,25 μs'dir (cevap 2,25). 0 şıkkı mutlak eşzamanlılık varsayımıdır. 1,8 μs, γ çarpanını unutmaktır; 3,75 μs ise β çarpanını unutmaktır. Önde olan olay hareketli gözlemciye göre önce gerçekleşir.",
+     "l": 3,
+     "k": "Özel görelilik: Einstein postulatları, Lorentz dönüşümleri, göreli dinamik (Serway-Moses-Moyer, Modern Fizik; Krane, Modern Fizik; Halliday-Resnick-Walker)"
+    },
+    {
+     "q": "Bir gökadadan gelen ışığın frekansı, gökadanın Dünya'dan 0,6c süratle uzaklaştığı varsayılırsa yayımlanan frekansın kaç katı olarak ölçülür? (Göreli Doppler olayı)",
+     "o": [
+      "0,25",
+      "0,4",
+      "0,5",
+      "0,8",
+      "2"
+     ],
+     "a": 2,
+     "e": "Uzaklaşan kaynak için göreli Doppler bağıntısı f = f₀√((1 − β)/(1 + β))'dir. β = 0,6 için √(0,4/1,6) = √0,25 = 0,5 bulunur (cevap 0,5); ışık kırmızıya kayar. 0,25, karekökü almayı unutmaktır; 0,8 yalnız zaman genişlemesini (1/γ) hesaba katıp yayılma etkisini yok saymaktır. 2 ise yaklaşan kaynak için geçerli olan değerdir. Hubble yasası bu kırmızıya kaymaya dayanır.",
+     "l": 3,
+     "k": "Özel görelilik: Einstein postulatları, Lorentz dönüşümleri, göreli dinamik (Serway-Moses-Moyer, Modern Fizik; Krane, Modern Fizik; Halliday-Resnick-Walker)"
+    },
+    {
+     "q": "Dünya'dan 0,8c süratle uzak bir yıldıza gidip dönen bir uzay aracının yolculuğu Dünya saatine göre 10 yıl sürüyor. Araçtaki astronotun saatine göre yolculuk kaç yıl sürmüştür? (Dönüş anındaki hızlanma süresi ihmal edilecek.)",
+     "o": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "16,7"
+     ],
+     "a": 1,
+     "e": "Aracın saati her iki yolda da öz zamanı ölçer: Δt₀ = Δt/γ = 10·√(1 − 0,64) = 10·0,6 = 6 yıl (cevap 6). İkizler paradoksunda simetri bozuktur; çünkü yalnız astronot dönüşte çerçeve değiştirir ve bu yüzden daha az yaşlanır. 16,7 yıl, γ ile çarpmaktan doğar; 8 yıl ise 0,8 ile çarpmaktır. Bu sonuç atom saatleriyle yapılan uçak deneyleriyle doğrulanmıştır.",
+     "l": 1,
+     "k": "Özel görelilik: Einstein postulatları, Lorentz dönüşümleri, göreli dinamik (Serway-Moses-Moyer, Modern Fizik; Krane, Modern Fizik; Halliday-Resnick-Walker)"
+    },
+    {
+     "q": "Özel görelilikte aşağıdaki büyüklüklerden hangisi tüm eylemsiz gözlemciler için aynı (değişmez) değildir?",
+     "o": [
+      "İki olay arasındaki uzaysal uzaklık",
+      "İki olay arasındaki uzay-zaman aralığı (c²Δt² − Δx²)",
+      "Parçacığın durgun kütlesi",
+      "Işığın boşluktaki sürati",
+      "Parçacığın kendi saatiyle ölçülen öz zaman aralığı"
+     ],
+     "a": 0,
+     "e": "Uzaysal uzaklık çerçeveden çerçeveye değişir; uzunluk büzülmesi ve eşzamanlılığın göreliliği bunun sonucudur. Uzay-zaman aralığı Lorentz dönüşümleri altında değişmezdir; durgun kütle ve öz zaman da tanım gereği değişmezdir. Işık sürati ise ikinci postulat gereği tüm eylemsiz gözlemciler için aynıdır. Değişmezleri tanımak, göreli problemlerde hangi çerçevede hesap yapılacağını seçmeyi kolaylaştırır.",
+     "l": 2,
+     "k": "Özel görelilik: Einstein postulatları, Lorentz dönüşümleri, göreli dinamik (Serway-Moses-Moyer, Modern Fizik; Krane, Modern Fizik; Halliday-Resnick-Walker)"
+    },
+    {
+     "q": "Durgun hâldeki bir elektron 1 MV'luk potansiyel farkında hızlandırılıyor. Elektronun Lorentz çarpanı γ yaklaşık kaçtır? (Elektronun durgun enerjisi 0,511 MeV)",
+     "o": [
+      "1,51",
+      "1,96",
+      "2,96",
+      "3,91",
+      "4,47"
+     ],
+     "a": 2,
+     "e": "Elektronun kazandığı kinetik enerji K = eV = 1 MeV'dir. K = (γ − 1)mc² olduğundan γ = 1 + K/mc² = 1 + 1/0,511 ≈ 2,96 bulunur (cevap 2,96). 1,96, kinetik enerjiyi toplam enerji sanıp γ = K/mc² almaktır. Bu elektronun sürati yaklaşık 0,94c'dir; klasik ½mv² = 1 MeV hesabı ışıktan hızlı (yaklaşık 2c) bir sonuç verir ve göreli hesabın zorunluluğunu gösterir.",
+     "l": 3,
+     "k": "Özel görelilik: Einstein postulatları, Lorentz dönüşümleri, göreli dinamik (Serway-Moses-Moyer, Modern Fizik; Krane, Modern Fizik; Halliday-Resnick-Walker)"
+    },
+    {
+     "q": "Bir parçacık 0,6c süratle hareket ediyor. Parçacığın göreli kinetik enerjisi durgun enerjisinin kaç katıdır?",
+     "o": [
+      "0,18",
+      "0,25",
+      "0,36",
+      "0,6",
+      "1,25"
+     ],
+     "a": 1,
+     "e": "γ = 1/√(1 − 0,36) = 1,25 olduğundan K = (γ − 1)mc² = 0,25mc² bulunur (cevap 0,25). 0,18, klasik ½mv² = ½·0,36mc² hesabıdır; göreli değerin klasik değerden büyük olması beklenir. 1,25 ise toplam enerjinin durgun enerjiye oranıdır (γ); kinetik enerji bundan durgun enerji çıkarılarak bulunur. Klasik ve göreli sonuçlar arasındaki fark sürat arttıkça büyür.",
+     "l": 2,
+     "k": "Özel görelilik: Einstein postulatları, Lorentz dönüşümleri, göreli dinamik (Serway-Moses-Moyer, Modern Fizik; Krane, Modern Fizik; Halliday-Resnick-Walker)"
+    },
+    {
+     "q": "Yüzey sıcaklığı 5800 K olan bir yıldızın ışımasının en şiddetli olduğu dalga boyu yaklaşık kaç nm'dir? (Wien sabiti 2,9×10⁻³ m·K)",
+     "o": [
+      "290",
+      "500",
+      "580",
+      "725",
+      "1000"
+     ],
+     "a": 1,
+     "e": "Wien yer değiştirme yasası λ_max·T = 2,9×10⁻³ m·K ile λ_max = 2,9×10⁻³/5800 = 5×10⁻⁷ m = 500 nm bulunur (cevap 500). Bu, Güneş'in tayfının görünür bölgenin ortasında (yeşil) tepe yapmasının nedenidir. 1000 nm, sıcaklık yarıya inseydi elde edilecek değerdir; 290 nm ise on kuvveti hatasıdır. Sıcaklık arttıkça tepe dalga boyu kısalır; sıcak yıldızlar mavimsi görünür.",
+     "l": 1,
+     "k": "Kara cisim ışıması ve Planck hipotezi (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Bir kara cismin mutlak sıcaklığı iki katına çıkarılırsa birim yüzeyden yayımlanan toplam ışıma gücü kaç katına çıkar?",
+     "o": [
+      "2",
+      "4",
+      "8",
+      "16",
+      "32"
+     ],
+     "a": 3,
+     "e": "Stefan-Boltzmann yasasına göre kara cismin birim yüzeyden yayımladığı güç P/A = σT⁴'tür. Sıcaklık 2 katına çıkınca güç 2⁴ = 16 katına çıkar (cevap 16). 4, Wien yasasını ya da karesel bağıntıyı uygulamaktır. Aynı anda tepe dalga boyu Wien yasası gereği yarıya iner. Bu güçlü sıcaklık bağımlılığı, yıldız parlaklıklarının ve akkor lambaların veriminin açıklanmasında kullanılır.",
+     "l": 1,
+     "k": "Kara cisim ışıması ve Planck hipotezi (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Kara cisim ışımasıyla ilgili,\nI. Klasik Rayleigh-Jeans yasası kısa dalga boylarında sonsuz enerji yoğunluğu öngörür (mor ötesi felaketi).\nII. Planck, osilatörlerin enerjisinin yalnız hf'nin tam katları olabileceğini varsayarak deneysel eğriyi açıklamıştır.\nIII. Kara cismin tayf dağılımı yüzey malzemesine bağlıdır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I, II ve III",
+      "I ve II"
+     ],
+     "a": 4,
+     "e": "Rayleigh-Jeans yasası uzun dalga boylarında deneyle uyuşur, ancak kısa dalga boylarında enerji yoğunluğunun sınırsız artmasını öngörür; buna mor ötesi felaketi denir. Planck 1900'de enerjinin E = nhf biçiminde kuantumlu olduğunu varsayarak deneysel eğriyi tam olarak elde etmiştir. İdeal kara cismin tayfı yalnız sıcaklığa bağlıdır, malzemeye bağlı değildir; bu yüzden III yanlıştır.",
+     "l": 2,
+     "k": "Kara cisim ışıması ve Planck hipotezi (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Dalga boyu 620 nm olan bir fotonun enerjisi kaç eV'tur? (hc = 1240 eV·nm)",
+     "o": [
+      "1",
+      "1,24",
+      "1,5",
+      "2",
+      "3,1"
+     ],
+     "a": 3,
+     "e": "Foton enerjisi E = hf = hc/λ = 1240 eV·nm/620 nm = 2 eV'tur (cevap 2). Kısa yol hc = 1240 eV·nm değerini kullanmaktır; joule ile çalışmak gerekirse E = 2·1,6×10⁻¹⁹ = 3,2×10⁻¹⁹ J olur. 3,1 eV, 400 nm'lik mor ışığa aittir; dalga boyu kısaldıkça foton enerjisi artar. Kırmızı ışığın fotonları mavi ışığınkilerden daha düşük enerjilidir.",
+     "l": 1,
+     "k": "Fotoelektrik olay ve foton (Einstein 1905; Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "İş fonksiyonu 2,3 eV olan bir metal 400 nm dalga boylu ışıkla aydınlatılıyor. Kesme (durdurma) potansiyeli kaç V'tur? (hc = 1240 eV·nm)",
+     "o": [
+      "0,4",
+      "0,8",
+      "1,6",
+      "2,3",
+      "3,1"
+     ],
+     "a": 1,
+     "e": "Foton enerjisi E = 1240/400 = 3,1 eV'tur. Einstein'ın fotoelektrik denklemi K_max = hf − φ = 3,1 − 2,3 = 0,8 eV verir. Kesme potansiyeli eV₀ = K_max ilişkisinden V₀ = 0,8 V bulunur (cevap 0,8). 3,1 V, iş fonksiyonunu çıkarmayı unutmaktır; 2,3 ise iş fonksiyonunun kendisidir. Işık şiddeti artırılsa bile kesme potansiyeli değişmez; yalnız akım artar.",
+     "l": 2,
+     "k": "Fotoelektrik olay ve foton (Einstein 1905; Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "İş fonksiyonu 2,48 eV olan bir metal için fotoelektrik olayın gerçekleşebileceği en uzun dalga boyu (eşik dalga boyu) kaç nm'dir? (hc = 1240 eV·nm)",
+     "o": [
+      "250",
+      "400",
+      "500",
+      "620",
+      "800"
+     ],
+     "a": 2,
+     "e": "Eşikte foton enerjisi iş fonksiyonuna eşittir: hc/λ₀ = φ → λ₀ = 1240/2,48 = 500 nm (cevap 500). Bu dalga boyundan uzun (enerjisi düşük) ışık, şiddeti ne kadar büyük olursa olsun elektron sökemez. 250 nm iki kat enerjili foton içindir; 620 nm ve 800 nm ise eşiğin altında kalan kırmızı ve kızılötesi ışıklardır. Eşik dalga boyu metale özgüdür.",
+     "l": 2,
+     "k": "Fotoelektrik olay ve foton (Einstein 1905; Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "Fotoelektrik olayın deneysel sonuçlarıyla ilgili,\nI. Işığın şiddeti artırıldığında fotoelektronların en büyük kinetik enerjisi değişmez.\nII. Eşik frekansın altındaki ışık, şiddeti ne olursa olsun elektron söküp çıkaramaz.\nIII. Elektron yayımlanması, çok düşük şiddette bile ölçülebilir bir gecikme olmadan başlar.\nifadelerinden hangileri ışığın klasik dalga modeliyle açıklanamaz?",
+     "o": [
+      "I, II ve III",
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "Klasik dalga modeline göre enerji şiddetle orantılı ve sürekli dağıldığından şiddet artınca kinetik enerji artmalı, yeterince şiddetli her ışık elektron sökmeli ve düşük şiddette enerji birikimi için gecikme olmalıydı. Deneyler üçünün de tersini gösterir. Einstein'ın foton modeli, enerjinin hf paketleri hâlinde tek tek elektronlara aktarıldığını öne sürerek üç gözlemi birlikte açıklar.",
+     "l": 2,
+     "k": "Fotoelektrik olay ve foton (Einstein 1905; Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "Bir metal yüzeye frekansı 1,0×10¹⁵ Hz olan ışık düşürüldüğünde fotoelektronların en büyük kinetik enerjisi 1,6 eV ölçülüyor. Metalin iş fonksiyonu yaklaşık kaç eV'tur? (h = 4,14×10⁻¹⁵ eV·s)",
+     "o": [
+      "0,95",
+      "1,6",
+      "2,54",
+      "4,14",
+      "5,74"
+     ],
+     "a": 2,
+     "e": "Foton enerjisi hf = 4,14×10⁻¹⁵·10¹⁵ = 4,14 eV'tur. φ = hf − K_max = 4,14 − 1,6 = 2,54 eV bulunur (cevap 2,54). 5,74 eV, kinetik enerjiyi foton enerjisine eklemektir; 4,14 eV ise foton enerjisinin kendisidir. K_max-frekans grafiği eğimi h olan bir doğrudur; doğrunun frekans eksenini kestiği nokta eşik frekansı, düşey eksendeki uzantısı −φ'dir.",
+     "l": 2,
+     "k": "Fotoelektrik olay ve foton (Einstein 1905; Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "Bir fotoelektrik deneyinde frekansı 6×10¹⁴ Hz olan ışık için kesme potansiyeli 0,50 V, frekansı 8×10¹⁴ Hz olan ışık için 1,33 V ölçülüyor. Bu verilere göre Planck sabiti yaklaşık kaç J·s'dir? (e = 1,6×10⁻¹⁹ C)",
+     "o": [
+      "3,3×10⁻³⁴",
+      "6,6×10⁻³⁴",
+      "1,3×10⁻³³",
+      "6,6×10⁻³³",
+      "4,1×10⁻¹⁵"
+     ],
+     "a": 1,
+     "e": "eV₀ = hf − φ bağıntısında iki ölçüm çıkarılırsa iş fonksiyonu yok olur: h = eΔV₀/Δf = 1,6×10⁻¹⁹·0,83/(2×10¹⁴) ≈ 6,6×10⁻³⁴ J·s (cevap 6,6×10⁻³⁴). Bu, Millikan'ın 1916'da yaptığı ölçümün özüdür. 4,1×10⁻¹⁵, h'nin eV·s cinsinden değeridir ve istenen birimle uyuşmaz. 3,3×10⁻³⁴, frekans farkını 4×10¹⁴ almaktan doğar.",
+     "l": 3,
+     "k": "Fotoelektrik olay ve foton (Einstein 1905; Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "Dalga boyu 663 nm olan bir fotonun momentumu kaç kg·m/s'dir? (h = 6,63×10⁻³⁴ J·s)",
+     "o": [
+      "1×10⁻²⁷",
+      "3×10⁻²⁷",
+      "1×10⁻²⁵",
+      "3×10⁻¹⁹",
+      "1×10⁻⁹"
+     ],
+     "a": 0,
+     "e": "Fotonun durgun kütlesi sıfır olsa da momentumu vardır: p = E/c = h/λ = 6,63×10⁻³⁴/6,63×10⁻⁷ = 1×10⁻²⁷ kg·m/s (cevap 1×10⁻²⁷). 3×10⁻¹⁹ değeri fotonun joule cinsinden enerjisidir (yaklaşık 3×10⁻¹⁹ J) ve momentumla karıştırılmamalıdır. Işık basıncı, güneş yelkenleri ve Compton saçılması foton momentumunun deneysel sonuçlarıdır.",
+     "l": 1,
+     "k": "Fotoelektrik olay ve foton (Einstein 1905; Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "Bir X ışını fotonu serbest bir elektrondan 90° açıyla saçılıyor. Dalga boyundaki artış kaç pm'dir? (Elektronun Compton dalga boyu h/mc = 2,43 pm)",
+     "o": [
+      "0,61",
+      "1,21",
+      "1,72",
+      "2,43",
+      "4,86"
+     ],
+     "a": 3,
+     "e": "Compton bağıntısı Δλ = (h/mc)(1 − cosθ) ile θ = 90° için cos90° = 0 ve Δλ = 2,43 pm bulunur (cevap 2,43). 4,86 pm, 180°'lik geri saçılmada elde edilen en büyük kaymadır; 1,21 pm ise 60°'ye karşılık gelir. Kayma gelen ışının dalga boyuna bağlı değildir; yalnız saçılma açısına ve saçıcı parçacığın kütlesine bağlıdır.",
+     "l": 1,
+     "k": "Compton saçılması ve çift oluşumu (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Dalga boyu 10 pm olan X ışınları serbest elektronlardan geri yönde (180°) saçılıyor. Saçılan fotonların dalga boyu kaç pm'dir? (h/mc = 2,43 pm)",
+     "o": [
+      "7,57",
+      "10",
+      "12,43",
+      "14,86",
+      "17,29"
+     ],
+     "a": 3,
+     "e": "θ = 180° için 1 − cosθ = 2 olduğundan Δλ = 2·2,43 = 4,86 pm ve λ′ = 10 + 4,86 = 14,86 pm bulunur (cevap 14,86). 12,43 pm, 90°'lik saçılmanın sonucudur. 7,57 pm, 90°'lik kaymayı eklemek yerine çıkarmaktır; saçılan foton enerji kaybettiği için dalga boyu daima uzar. Fotonun kaybettiği enerji, geri tepen elektronun kinetik enerjisi olarak görünür.",
+     "l": 2,
+     "k": "Compton saçılması ve çift oluşumu (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Compton saçılmasıyla ilgili,\nI. Dalga boyundaki kayma, gelen ışının dalga boyundan bağımsızdır.\nII. Saçılma açısı arttıkça dalga boyundaki kayma artar.\nIII. Görünür ışıkta bu etki kolayca gözlenir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III",
+      "I ve II"
+     ],
+     "a": 4,
+     "e": "Δλ = (h/mc)(1 − cosθ) bağıntısında gelen dalga boyu yer almaz; I doğrudur. 1 − cosθ, 0° ile 180° arasında arttığından kayma açıyla artar; II doğrudur. En büyük kayma yaklaşık 4,86 pm'dir; yüzlerce nanometrelik görünür ışıkta bu oran milyonda birler mertebesinde kalır ve gözlenmesi çok güçtür. Bu nedenle Compton deneyi X ışınlarıyla yapılmıştır; III yanlıştır.",
+     "l": 3,
+     "k": "Compton saçılması ve çift oluşumu (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Bir fotonun boşlukta elektron-pozitron çifti oluşturabilmesi için (bir çekirdeğin yakınında) sahip olması gereken en küçük enerji kaç MeV'tur? (Elektronun durgun enerjisi 0,511 MeV)",
+     "o": [
+      "0,128",
+      "0,256",
+      "0,511",
+      "0,767",
+      "1,022"
+     ],
+     "a": 4,
+     "e": "Çift oluşumunda foton enerjisi en az iki parçacığın durgun enerjileri toplamına eşit olmalıdır: 2·0,511 = 1,022 MeV (cevap 1,022). Çekirdeğin varlığı momentum korunumunu sağlamak için gereklidir; boş uzayda tek foton çift oluşturamaz. 0,511 MeV yalnız bir parçacığın enerjisidir. Ters süreçte, yok olan bir elektron-pozitron çifti genellikle zıt yönlü 0,511 MeV'luk iki foton verir.",
+     "l": 2,
+     "k": "Compton saçılması ve çift oluşumu (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Durgun hâldeki bir elektron 150 V'luk potansiyel farkında hızlandırılıyor. Elektronun de Broglie dalga boyu yaklaşık kaç nm'dir? (h = 6,63×10⁻³⁴ J·s, m = 9,11×10⁻³¹ kg, e = 1,6×10⁻¹⁹ C)",
+     "o": [
+      "0,01",
+      "0,05",
+      "0,1",
+      "0,2",
+      "1"
+     ],
+     "a": 2,
+     "e": "Göreli olmayan durumda p = √(2meV) ve λ = h/p'dir. p = √(2·9,11×10⁻³¹·1,6×10⁻¹⁹·150) ≈ 6,6×10⁻²⁴ kg·m/s, λ ≈ 1,0×10⁻¹⁰ m = 0,1 nm (cevap 0,1). Bu değer kristallerdeki atomlar arası uzaklık mertebesindedir; Davisson-Germer deneyinde elektron kırınımının gözlenmesi bu yüzden mümkündür. 1 nm ve 0,01 nm on kat kuvvet hatalarıdır; 0,05 ve 0,2 nm ise momentum hesabındaki çarpanların yanlış alınmasından doğar.",
+     "l": 2,
+     "k": "Madde dalgaları ve belirsizlik ilkesi (de Broglie; Davisson-Germer; Heisenberg; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Aynı kinetik enerjiye sahip bir elektron ve bir protonun de Broglie dalga boyları oranı λ_elektron/λ_proton yaklaşık kaçtır? (m_p ≈ 1836m_e, hızlar göreli değil)",
+     "o": [
+      "0,023",
+      "1",
+      "6,5",
+      "42,8",
+      "1836"
+     ],
+     "a": 3,
+     "e": "Göreli olmayan durumda p = √(2mK) olduğundan aynı K için λ = h/√(2mK) ∝ 1/√m'dir. Oran √(m_p/m_e) = √1836 ≈ 42,8 bulunur (cevap 42,8). 1836, dalga boyunu kütleyle ters orantılı sanmaktır; bu ancak süratler eşit olsaydı geçerli olurdu. 0,023 oranın tersidir. Hafif parçacıkların dalga boyunun daha büyük olması, elektron mikroskobu ile nötron kırınımının farklı ölçeklerde kullanılmasını açıklar.",
+     "l": 3,
+     "k": "Madde dalgaları ve belirsizlik ilkesi (de Broglie; Davisson-Germer; Heisenberg; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Aşağıdaki deney-sonuç eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Young çift yarık deneyi — Işığın parçacık özelliği gösterdiği",
+      "Davisson-Germer deneyi — Elektronların dalga özelliği gösterdiği",
+      "Compton saçılması — Fotonun momentum taşıdığı",
+      "Fotoelektrik olay — Işığın enerjisinin kuantumlu olduğu",
+      "Michelson-Morley deneyi — Esirin varlığına dair beklenen etkinin bulunamaması"
+     ],
+     "a": 0,
+     "e": "Young çift yarık deneyi girişim saçakları üreterek ışığın dalga doğasını göstermiştir; parçacık özelliğinin kanıtı değildir. Davisson-Germer deneyi nikel kristalinden elektron kırınımını, Compton saçılması fotonların momentumla çarpıştığını, fotoelektrik olay enerjinin hf paketleri hâlinde aktarıldığını göstermiştir. Michelson-Morley deneyinde esir rüzgârına bağlı saçak kayması gözlenmemiş, bu sonuç özel görelilik için deneysel zemin olmuştur.",
+     "l": 1,
+     "k": "Madde dalgaları ve belirsizlik ilkesi (de Broglie; Davisson-Germer; Heisenberg; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Konumu 0,1 nm'lik bir aralıkta belirlenen bir elektronun momentumundaki belirsizliğin en küçük değeri yaklaşık kaç kg·m/s'dir? (ħ = 1,055×10⁻³⁴ J·s, Δx·Δp ≥ ħ/2)",
+     "o": [
+      "1,1×10⁻³⁴",
+      "2,6×10⁻²⁵",
+      "5,3×10⁻²⁵",
+      "1,1×10⁻²⁴",
+      "6,6×10⁻²⁴"
+     ],
+     "a": 2,
+     "e": "Heisenberg belirsizlik ilkesi Δx·Δp ≥ ħ/2 ile Δp_min = ħ/(2Δx) = 1,055×10⁻³⁴/(2×10⁻¹⁰) ≈ 5,3×10⁻²⁵ kg·m/s bulunur (cevap 5,3×10⁻²⁵). 1,1×10⁻²⁴, ½ çarpanını unutmaktır (Δp ≈ ħ/Δx kaba tahmini); 6,6×10⁻²⁴ ise h/Δx kullanmaktır. Bu momentum belirsizliği elektron için yaklaşık 580 km/s'lik bir sürat belirsizliğine karşılık gelir.",
+     "l": 2,
+     "k": "Madde dalgaları ve belirsizlik ilkesi (de Broglie; Davisson-Germer; Heisenberg; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Bir atomun uyarılmış bir enerji düzeyinin ortalama ömrü 1×10⁻⁸ s'dir. Bu düzeyin enerjisindeki belirsizliğin en küçük değeri yaklaşık kaç eV'tur? (ħ = 1,055×10⁻³⁴ J·s, ΔE·Δt ≥ ħ/2)",
+     "o": [
+      "5,3×10⁻²⁷",
+      "1,6×10⁻¹¹",
+      "3,3×10⁻⁸",
+      "6,6×10⁻⁸",
+      "4,1×10⁻⁷"
+     ],
+     "a": 2,
+     "e": "Enerji-zaman belirsizliği ΔE ≥ ħ/(2Δt) = 1,055×10⁻³⁴/(2×10⁻⁸) ≈ 5,3×10⁻²⁷ J'dür. eV'a çevirmek için 1,6×10⁻¹⁹'a bölünür: ≈ 3,3×10⁻⁸ eV (cevap 3,3×10⁻⁸). 5,3×10⁻²⁷ joule cinsinden değerdir ve birim dönüşümü unutulmuştur; 6,6×10⁻⁸ ise ½ çarpanını atlamaktır. Bu belirsizlik tayf çizgilerinin doğal genişliğinin kaynağıdır.",
+     "l": 3,
+     "k": "Madde dalgaları ve belirsizlik ilkesi (de Broglie; Davisson-Germer; Heisenberg; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Heisenberg belirsizlik ilkesiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Belirsizlik, ölçüm aletlerinin yetersizliğinden kaynaklanır; daha duyarlı aletlerle ortadan kaldırılabilir.",
+      "İlke yalnız ışık için geçerlidir, maddesel parçacıklar için geçerli değildir.",
+      "Konum belirsizliği azaldıkça momentum belirsizliği de azalır.",
+      "İlke makroskobik cisimlerde gözlenebilir büyük etkiler doğurur.",
+      "Bir parçacığın konumu ve aynı doğrultudaki momentumu aynı anda keyfî bir kesinlikle belirlenemez; bu, dalga doğasının sonucudur."
+     ],
+     "a": 4,
+     "e": "Belirsizlik ilkesi kuantum nesnelerinin dalga doğasından gelir: konumu iyi tanımlı bir dalga paketi geniş bir dalga boyu (momentum) dağılımı gerektirir. Bu, ölçüm tekniğinin değil doğanın temel bir sınırıdır. Konum belirsizliği azaldıkça momentum belirsizliği artar. ħ çok küçük olduğundan makroskobik cisimlerde etki ihmal edilebilir; ilke elektron, proton ve foton gibi tüm kuantum nesneleri için geçerlidir.",
+     "l": 1,
+     "k": "Madde dalgaları ve belirsizlik ilkesi (de Broglie; Davisson-Germer; Heisenberg; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Genişliği 1 nm olan sonsuz derin bir potansiyel kuyusundaki elektronun temel durum enerjisi yaklaşık 0,38 eV'tur. Elektronun üçüncü enerji düzeyinin (n = 3) enerjisi yaklaşık kaç eV'tur?",
+     "o": [
+      "0,38",
+      "1,13",
+      "1,5",
+      "3,39",
+      "4,5"
+     ],
+     "a": 3,
+     "e": "Sonsuz kuyuda Eₙ = n²h²/(8mL²) = n²E₁'dir. n = 3 için E₃ = 9·0,377 ≈ 3,39 eV bulunur (cevap 3,39). 1,13 eV, enerjiyi n ile doğrusal artırmaktır (3E₁); 1,5 eV ise n = 2 düzeyidir (4E₁). Enerji düzeyleri arasındaki aralık n büyüdükçe artar; bu durum, aralıkların giderek daraldığı hidrojen atomunun tersidir ve sık karıştırılır.",
+     "l": 2,
+     "k": "Schrödinger denklemi, sonsuz kare kuyu ve tünelleme (Krane, Modern Fizik; Griffiths, Kuantum Mekaniğine Giriş)"
+    },
+    {
+     "q": "Genişliği 1 nm olan sonsuz kuyudaki bir elektron (E₁ ≈ 0,377 eV) n = 2 düzeyinden n = 1 düzeyine geçerken yayımlanan fotonun dalga boyu yaklaşık kaç nm'dir? (hc = 1240 eV·nm)",
+     "o": [
+      "367",
+      "550",
+      "825",
+      "1100",
+      "3300"
+     ],
+     "a": 3,
+     "e": "Geçiş enerjisi ΔE = E₂ − E₁ = (4 − 1)E₁ = 3·0,377 ≈ 1,13 eV'tur. λ = hc/ΔE = 1240/1,13 ≈ 1100 nm bulunur (cevap 1100); foton yakın kızılötesi bölgededir. 3300 nm, ΔE yerine yalnız E₁'i kullanmaktır; 825 nm, E₂'nin enerjisini (1,51 eV) doğrudan foton enerjisi saymaktır. Kuyu daraldıkça düzeyler açılır ve yayımlanan ışık maviye kayar; kuantum noktalarının rengi buna dayanır.",
+     "l": 3,
+     "k": "Schrödinger denklemi, sonsuz kare kuyu ve tünelleme (Krane, Modern Fizik; Griffiths, Kuantum Mekaniğine Giriş)"
+    },
+    {
+     "q": "Sonsuz derin kare kuyudaki bir parçacıkla ilgili,\nI. Kuyunun genişliği iki katına çıkarılırsa temel durum enerjisi dörtte birine iner.\nII. Parçacığın en düşük enerjisi sıfır olamaz.\nIII. n = 2 durumunda parçacığı kuyunun tam ortasında bulma olasılık yoğunluğu sıfırdır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I, II ve III",
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "Eₙ = n²h²/(8mL²) olduğundan L iki katına çıkınca enerji dörtte birine iner; I doğrudur. n = 0 durumu dalga fonksiyonunu her yerde sıfır yapacağından fiziksel değildir; en düşük enerji sıfırdan büyüktür (sıfır noktası enerjisi) ve bu, belirsizlik ilkesiyle uyumludur; II doğrudur. ψ₂ = √(2/L)·sin(2πx/L) fonksiyonunun x = L/2'de düğümü vardır; III de doğrudur.",
+     "l": 2,
+     "k": "Schrödinger denklemi, sonsuz kare kuyu ve tünelleme (Krane, Modern Fizik; Griffiths, Kuantum Mekaniğine Giriş)"
+    },
+    {
+     "q": "Genişliği L olan sonsuz kuyudaki bir parçacık temel durumdadır (ψ₁ = √(2/L)·sin(πx/L)). Parçacığın 0 ile L/4 arasında bulunma olasılığı yaklaşık kaçtır?",
+     "o": [
+      "0,09",
+      "0,16",
+      "0,25",
+      "0,41",
+      "0,5"
+     ],
+     "a": 0,
+     "e": "Olasılık P = ∫(2/L)sin²(πx/L)dx (0 → L/4) = [x/L − sin(2πx/L)/(2π)] = 1/4 − 1/(2π) ≈ 0,25 − 0,159 = 0,09 bulunur (cevap 0,09). 0,25, olasılık yoğunluğunun düzgün dağıldığını varsaymak, yani klasik sonucu almaktır. Temel durumda parçacık en çok kuyunun ortasında bulunur; duvar yakınlarında olasılık yoğunluğu sıfıra iner. 0,16 ise yalnız 1/(2π) terimidir.",
+     "l": 3,
+     "k": "Schrödinger denklemi, sonsuz kare kuyu ve tünelleme (Krane, Modern Fizik; Griffiths, Kuantum Mekaniğine Giriş)"
+    },
+    {
+     "q": "Kuantum mekaniğinde dalga fonksiyonu ψ(x) ile ilgili,\nI. ∣ψ(x)∣² olasılık yoğunluğudur.\nII. Tüm uzay üzerinden ∫∣ψ∣²dx = 1 olmalıdır (normalleşme).\nIII. ψ'nin kendisi doğrudan ölçülebilen fiziksel bir büyüklüktür.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I, II ve III",
+      "I ve II"
+     ],
+     "a": 4,
+     "e": "Born yorumuna göre ∣ψ∣² parçacığı belirli bir konumda bulma olasılık yoğunluğudur; parçacık bir yerde mutlaka bulunacağı için toplam olasılık 1'e normalleştirilir. ψ genel olarak karmaşık değerlidir ve doğrudan ölçülemez; ölçülebilen nicelikler ∣ψ∣² ve beklenen değerlerdir. Bu yüzden III yanlıştır. Kuantum mekaniğinde öngörüler tek tek olaylar için değil, olasılık dağılımları için yapılır.",
+     "l": 2,
+     "k": "Schrödinger denklemi, sonsuz kare kuyu ve tünelleme (Krane, Modern Fizik; Griffiths, Kuantum Mekaniğine Giriş)"
+    },
+    {
+     "q": "Kuantum tünellemeyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Parçacığın kütlesi arttıkça tünelleme olasılığı artar.",
+      "Parçacık, enerjisinden yüksek sonlu bir potansiyel engelini belirli bir olasılıkla geçebilir.",
+      "Engel genişliği arttıkça geçme olasılığı üstel olarak azalır.",
+      "Alfa bozunumu tünelleme ile açıklanır.",
+      "Taramalı tünelleme mikroskobu (STM) bu olaydan yararlanır."
+     ],
+     "a": 0,
+     "e": "Tünellemede geçme olasılığı yaklaşık T ≈ e^(−2κL) ile verilir; κ = √(2m(U − E))/ħ olduğundan kütle, engel yüksekliği ve engel genişliği arttıkça olasılık üstel biçimde azalır. Bu yüzden kütle arttıkça olasılığın arttığını söyleyen ifade yanlıştır; makroskobik cisimlerin duvardan geçmemesi bununla açıklanır. Alfa bozunumu, STM ve tünel diyotu tünellemenin bilinen örnekleridir.",
+     "l": 3,
+     "k": "Schrödinger denklemi, sonsuz kare kuyu ve tünelleme (Krane, Modern Fizik; Griffiths, Kuantum Mekaniğine Giriş)"
+    },
+    {
+     "q": "Aşağıdaki bilim insanı-katkı eşleştirmelerinden hangisi doğrudur?",
+     "o": [
+      "Planck — Elektron kırınımı",
+      "de Broglie — Maddesel parçacıklara dalga boyu atfedilmesi",
+      "Compton — Kara cisim ışıması yasası",
+      "Heisenberg — Fotoelektrik olayın açıklanması",
+      "Davisson — Belirsizlik ilkesi"
+     ],
+     "a": 1,
+     "e": "de Broglie 1924'te maddesel parçacıklara λ = h/p dalga boyu atfetmiştir. Diğer eşleştirmeler karışıktır: Planck enerji kuantumuyla kara cisim ışımasını, Compton X ışınlarının elektronlardan saçılmasını, Einstein fotoelektrik olayı, Heisenberg belirsizlik ilkesini ortaya koymuştur. Davisson ve Germer ise elektron kırınımını deneysel olarak göstermiştir. Kuram-kuramcı eşleştirme ÖABT'de sık rastlanan bir soru tipidir.",
+     "l": 1,
+     "k": "Madde dalgaları ve belirsizlik ilkesi (de Broglie; Davisson-Germer; Heisenberg; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Fotoelektrik olayı bir simülasyonla inceleyen öğrencilerden biri \"Işığın şiddetini artırırsak sökülen elektronlar daha hızlı çıkar\" tahmininde bulunuyor. Öğretmenin bu yanılgıyı gidermek için yapacağı en uygun düzenleme aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrenciye Einstein denklemini ezberletmek",
+      "Şiddet ve frekansı aynı anda artırarak sonucu gözletmek",
+      "Fotoelektrik olayın tarihçesini okutmak",
+      "Konuyu atlayıp Compton saçılmasına geçmek",
+      "Frekansı sabit tutup yalnız şiddeti değiştirerek kesme potansiyelini ve akımı ölçtürmek"
+     ],
+     "a": 4,
+     "e": "Öğrencinin tahmini, enerjinin şiddetle taşındığını varsayan klasik dalga modelinden kaynaklanır. Değişken kontrolü yapılarak yalnız şiddet değiştirildiğinde akımın arttığı, kesme potansiyelinin ise değişmediği gözlenir; bu tahmin-gözlem çelişkisi kavramsal değişimi başlatır. İki değişkeni birlikte değiştirmek etkiyi ayırt etmeyi engeller. Ezber ve okuma etkinlikleri yanılgıyla yüzleşme fırsatı sunmaz.",
+     "l": 2,
+     "k": "Modern fizik öğretimi ve kavram yanılgıları (McKagan ve ark. 2009; Styer 1996; Posner ve ark. 1982)"
+    },
+    {
+     "q": "Bir öğretmen adayı, fotonun \"durgun kütlesi sıfır olduğu için momentumu da sıfırdır\" diye düşünmektedir. Bu yanılgıyı en doğrudan çürüten bilgi ya da olgu aşağıdakilerden hangisidir?",
+     "o": [
+      "E² = (pc)² + (mc²)² bağıntısında m = 0 için p = E/c olur; Compton saçılması ve ışık basıncı foton momentumunu gösterir.",
+      "Fotonun sürati ortamdan ortama değişir.",
+      "Fotonların sayısı ışık şiddetiyle orantılıdır.",
+      "Foton enerjisi frekansla doğru orantılıdır.",
+      "Fotonlar elektrik yükü taşımaz."
+     ],
+     "a": 0,
+     "e": "Göreli enerji-momentum bağıntısı kütlesiz parçacıklar için p = E/c = h/λ verir; yani momentum sıfır değildir. Compton saçılmasında fotonun elektrona momentum aktarması ve ışık basıncı bunun deneysel kanıtlarıdır. Diğer ifadeler doğru olsa bile momentumla ilgili yanılgıyı doğrudan ele almaz. Klasik p = mv tanımını kütlesiz parçacıklara taşımak bu yanılgının kaynağıdır.",
+     "l": 3,
+     "k": "Modern fizik öğretimi ve kavram yanılgıları (McKagan ve ark. 2009; Styer 1996; Posner ve ark. 1982)"
+    }
+   ]
+  },
+  {
+   "id": "ofiz_atom_cekirdek",
+   "title": "Atom, Çekirdek, Parçacık ve Katıhal Fiziği",
+   "minutes": 15,
+   "kaynak": "Lisans Modern Fizik ve Nükleer Fizik ders kitapları: Krane, Modern Fizik ve Nükleer Fiziğe Giriş; Serway-Moses-Moyer, Modern Fizik; Beiser, Modern Fiziğin Kavramları (atom modelleri, Bohr kuramı, kuantum sayıları, X ışınları, çekirdek yapısı, radyoaktivite, fisyon-füzyon, temel parçacıklar); Kittel, Katıhal Fiziğine Giriş (bant kuramı, yarı iletkenler); Griffiths, Temel Parçacıklara Giriş; bilimin doğası ve kavram yanılgıları alanyazını (Lederman ve ark. 2002; Prather 2005); ÖSYM ÖABT Fizik alan bilgisi kapsamı",
+   "summary": [
+    [
+     "Atom modelleri",
+     "Thomson'un üzümlü kek modeli, Rutherford saçılmasıyla (1911) yerini çekirdekli modele bıraktı. Rutherford modeli atomun kararlılığını ve çizgi tayfını açıklayamadı. Bohr (1913) kararlı yörüngeler ve L = nħ koşuluyla hidrojeni açıkladı; kuantum mekaniksel model yörünge yerine olasılık bulutunu koydu."
+    ],
+    [
+     "Bohr kuramı ve hidrojen tayfı",
+     "Eₙ = −13,6·Z²/n² eV, rₙ = n²a₀/Z, a₀ = 0,053 nm. Geçişte foton enerjisi ΔE = hf. Lyman (n → 1, morötesi), Balmer (n → 2, görünür), Paschen (n → 3, kızılötesi). n düzeyinden n(n − 1)/2 çizgi. Franck-Hertz deneyi kesikli düzeyleri doğrudan gösterir."
+    ],
+    [
+     "Kuantum sayıları ve periyodik tablo",
+     "n, l (0 … n − 1), m_l (−l … +l), m_s (±½). L = √(l(l + 1))ħ. Kabuk kapasitesi 2n², alt kabuk 2(2l + 1). Pauli ilkesi, Hund kuralı ve Aufbau dizilimi periyodik tabloyu açıklar. Stern-Gerlach spini, Zeeman olayı m_l'yi gösterir."
+    ],
+    [
+     "X ışınları",
+     "Sürekli tayf frenleme ışımasıdır; λ_min = hc/eV yalnız gerilime bağlıdır. Karakteristik çizgiler iç kabuk geçişleridir, hedefe özgüdür. Moseley: √f ∝ (Z − 1), Kα ≈ 10,2 eV·(Z − 1)². Bragg kırınımı 2d·sinθ = mλ."
+    ],
+    [
+     "Çekirdek yapısı",
+     "N = A − Z; izotop, izoton, izobar. R ≈ 1,2·A^(1/3) fm; çekirdek yoğunluğu sabit. Çekirdek kuvveti kısa menzilli, yükten bağımsız, doyumlu. Bağlanma enerjisi Δm·c², 1 u = 931,5 MeV; nükleon başına en büyük değer Fe-Ni bölgesinde yaklaşık 8,8 MeV."
+    ],
+    [
+     "Radyoaktivite",
+     "Alfa: A − 4, Z − 2; β⁻: n → p + e⁻ + ν̄; β⁺: p → n + e⁺ + ν; elektron yakalama Z − 1; gama Z ve A değişmez. N = N₀e^(−λt), T½ = ln2/λ, ortalama ömür τ = 1/λ, aktivite A = λN (Bq). Karbon-14 yöntemi T½ = 5730 yıl."
+    ],
+    [
+     "Nükleer tepkimeler, fisyon ve füzyon",
+     "Tepkimelerde A, Z, enerji ve momentum korunur; Q = (Δm)c². U-235 fisyonu yaklaşık 200 MeV ve 2–3 nötron verir; moderatör, kontrol çubukları ve k = 1 kararlı reaktördür. Füzyon (D + T → ⁴He + n + 17,6 MeV) yüksek sıcaklık ister; Güneş'te p-p zinciri."
+    ],
+    [
+     "Temel parçacıklar ve standart model",
+     "Altı kuark (u, d, c, s, t, b) ve altı lepton (e, μ, τ ve nötrinoları). Baryonlar üç kuark (p = uud, n = udd), mezonlar kuark-antikuark (π⁺ = ud̄). Taşıyıcılar: foton, gluon, W±/Z⁰; Higgs bozonu kütle mekanizması. Baryon, lepton sayısı ve yük korunur."
+    ],
+    [
+     "Bant kuramı ve yarı iletkenler",
+     "İletkende bantlar örtüşür; yalıtkanda yasak bant büyük; yarı iletkende küçük (Si 1,1 eV). Sıcaklık artınca yarı iletkenin direnci azalır, metalinki artar. 5 değerlikli katkı n-tipi, 3 değerlikli p-tipi. p-n eklem doğrultur; LED'de λ ≈ hc/E_g."
+    ],
+    [
+     "Öğretim ve bilimin doğası",
+     "Atom modellerinin tarihsel değişimi bilimsel bilginin kanıta dayalı ve değişebilir olduğunu gösterir. Yaygın yanılgılar: yarı ömrün iki katında maddenin biteceği, ışınlanan cismin radyoaktif olacağı, elektronun gezegen gibi yörüngede döndüğü. Zar modeli ve simülasyonlar önerilir."
+    ]
+   ],
+   "mustKnow": [
+    "Hidrojen: Eₙ = −13,6/n² eV; iyonlaşma 13,6 eV; Hα (3 → 2) 656 nm.",
+    "Tek elektronlu iyon: Eₙ ∝ Z²/n², rₙ ∝ n²/Z.",
+    "n düzeyinden en çok n(n − 1)/2 farklı çizgi; Balmer sınırı ≈ 365 nm, Lyman sınırı ≈ 91 nm.",
+    "Kabuk kapasitesi 2n²; alt kabuk 2(2l + 1); L = √(l(l + 1))ħ.",
+    "λ_min = hc/eV (Duane-Hunt); karakteristik çizgiler hedefe bağlı; Moseley (Z − 1)².",
+    "R = 1,2·A^(1/3) fm; çekirdek yoğunluğu sabit.",
+    "Bağlanma enerjisi = Δm·931,5 MeV/u; nükleon başına en büyük Fe-56 civarı.",
+    "Alfa: A − 4, Z − 2; β⁻: Z + 1; β⁺ ve elektron yakalama: Z − 1; gama: değişiklik yok.",
+    "N = N₀(1/2)^(t/T½); A = λN; T½ = 0,693/λ.",
+    "U-235 fisyonu ≈ 200 MeV; D-T füzyonu 17,6 MeV.",
+    "Proton uud, nötron udd, π⁺ ud̄; baryon ve lepton sayısı korunur.",
+    "n-tipi: 5 değerlikli katkı (P, As); p-tipi: 3 değerlikli katkı (B, Ga); LED λ = 1240/E_g nm."
+   ],
+   "haps": [
+    {
+     "f": "Hidrojende n = 4'ten temel duruma kaç farklı çizgi?",
+     "b": "n(n − 1)/2 = 6.",
+     "hot": true
+    },
+    {
+     "f": "He⁺ iyonunun iyonlaşma enerjisi?",
+     "b": "13,6·Z² = 54,4 eV."
+    },
+    {
+     "f": "X ışını tüpünde λ_min neye bağlıdır?",
+     "b": "Yalnız gerilime: λ_min = 1240/V(volt) nm; hedef malzemeye bağlı değil."
+    },
+    {
+     "f": "²³⁸U → ²⁰⁶Pb kaç α, kaç β⁻?",
+     "b": "8 α (A farkı 32/4), 6 β⁻ (92 − 16 = 76 → 82).",
+     "hot": true
+    },
+    {
+     "f": "Aktivite 1/8'e indiyse kaç yarı ömür geçmiştir?",
+     "b": "3 yarı ömür."
+    },
+    {
+     "f": "Nükleon başına bağlanma enerjisi en büyük hangi bölgede?",
+     "b": "Demir-nikel (A ≈ 56–62), yaklaşık 8,8 MeV."
+    },
+    {
+     "f": "Proton, nötron ve π⁺'nın kuark bileşimi?",
+     "b": "uud, udd, ud̄."
+    },
+    {
+     "f": "Si'ye fosfor katılırsa?",
+     "b": "n-tipi; çoğunluk taşıyıcısı elektron, malzeme yine nötr."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bohr modeline göre hidrojen atomunda elektron n = 3 düzeyinden n = 2 düzeyine geçerken yayımlanan fotonun dalga boyu yaklaşık kaç nm'dir? (Eₙ = −13,6/n² eV, hc = 1240 eV·nm)",
+     "o": [
+      "122",
+      "365",
+      "486",
+      "656",
+      "1875"
+     ],
+     "a": 3,
+     "e": "Geçiş enerjisi ΔE = 13,6·(1/4 − 1/9) = 13,6·5/36 ≈ 1,89 eV'tur. λ = 1240/1,89 ≈ 656 nm bulunur (cevap 656); bu, Balmer serisinin kırmızı Hα çizgisidir. 486 nm, 4 → 2 geçişine (Hβ); 122 nm, 2 → 1 Lyman-α çizgisine; 1875 nm ise 4 → 3 Paschen çizgisine aittir. 365 nm Balmer serisinin sınır dalga boyudur.",
+     "l": 1,
+     "k": "Atom modelleri, Bohr kuramı ve hidrojen tayfı (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Hidrojen atomu n = 2 uyarılmış durumundayken elektronu atomdan koparmak için gereken en küçük enerji kaç eV'tur? (Eₙ = −13,6/n² eV)",
+     "o": [
+      "1,51",
+      "3,4",
+      "10,2",
+      "13,6",
+      "54,4"
+     ],
+     "a": 1,
+     "e": "İyonlaşma, elektronun bulunduğu düzeyden E = 0'a çıkarılmasıdır. n = 2 düzeyinin enerjisi −13,6/4 = −3,4 eV olduğundan gereken enerji 3,4 eV'tur (cevap 3,4). 13,6 eV temel durumdan iyonlaşma enerjisidir; 10,2 eV ise 1 → 2 uyarılma enerjisidir ve iki büyüklük sıkça karıştırılır. 1,51 eV, n = 3 düzeyinden iyonlaşma için gerekir.",
+     "l": 1,
+     "k": "Atom modelleri, Bohr kuramı ve hidrojen tayfı (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Bohr modeli tek elektronlu iyonlara da uygulanabilir (Eₙ = −13,6·Z²/n² eV). Temel durumdaki He⁺ iyonundan elektronu koparmak için gereken enerji kaç eV'tur?",
+     "o": [
+      "13,6",
+      "27,2",
+      "40,8",
+      "54,4",
+      "122,4"
+     ],
+     "a": 3,
+     "e": "Tek elektronlu iyonda enerji Z² ile ölçeklenir. He⁺ için Z = 2 olduğundan E₁ = −13,6·4 = −54,4 eV ve iyonlaşma enerjisi 54,4 eV'tur (cevap 54,4). 27,2 eV, enerjiyi Z ile (Z² yerine) çarpmaktır; 122,4 eV ise Z = 3 için (Li²⁺) geçerlidir. 40,8 eV, He⁺'nın 1 → 2 uyarılma enerjisidir. Bohr modeli iki elektronlu nötr helyumu açıklayamaz.",
+     "l": 3,
+     "k": "Atom modelleri, Bohr kuramı ve hidrojen tayfı (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Hidrojen atomunda Bohr yarıçapı a₀ = 0,053 nm'dir. Elektronun n = 3 yörüngesinin yarıçapı kaç nm'dir?",
+     "o": [
+      "0,053",
+      "0,159",
+      "0,212",
+      "0,477",
+      "0,848"
+     ],
+     "a": 3,
+     "e": "Bohr modelinde yörünge yarıçapları rₙ = n²a₀ ile artar. n = 3 için r₃ = 9·0,053 ≈ 0,477 nm bulunur (cevap 0,477). 0,159 nm, yarıçapın n ile doğrusal arttığını sanmaktır; 0,212 nm n = 2, 0,848 nm ise n = 4 yörüngesidir. Yarıçap n² ile büyürken enerji 1/n² ile sıfıra yaklaşır ve elektronun sürati 1/n ile azalır.",
+     "l": 2,
+     "k": "Atom modelleri, Bohr kuramı ve hidrojen tayfı (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Hidrojen atomları n = 4 düzeyine uyarılıyor. Atomlar temel duruma dönerken yayımlanabilecek farklı dalga boylu çizgilerin sayısı en çok kaçtır?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "10"
+     ],
+     "a": 3,
+     "e": "n düzeyinden aşağıya olanaklı tüm geçişlerin sayısı n(n − 1)/2'dir. n = 4 için 4·3/2 = 6 farklı çizgi oluşur (cevap 6): 4→3, 4→2, 4→1, 3→2, 3→1 ve 2→1. Bunlardan üçü Lyman, ikisi Balmer, biri Paschen serisindedir. 3 yalnız doğrudan temel duruma inen geçişleri saymaktır; tek bir atom ise en çok 3 foton yayımlayabilir, ama çok sayıda atom 6 çizgi üretir.",
+     "l": 1,
+     "k": "Atom modelleri, Bohr kuramı ve hidrojen tayfı (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Hidrojen tayfında Balmer serisinin en kısa dalga boyu (seri sınırı) yaklaşık kaç nm'dir? (E₁ = −13,6 eV, hc = 1240 eV·nm)",
+     "o": [
+      "91",
+      "122",
+      "365",
+      "656",
+      "820"
+     ],
+     "a": 2,
+     "e": "Balmer serisi n = 2'ye inen geçişlerdir. En kısa dalga boyu, en büyük enerjili geçişe, yani n = ∞'dan n = 2'ye geçişe aittir: ΔE = 13,6/4 = 3,4 eV ve λ = 1240/3,4 ≈ 365 nm (cevap 365). 656 nm serinin en uzun dalga boyudur (3 → 2). 91 nm Lyman serisinin sınırıdır; 820 nm ise Paschen serisinin sınırına karşılık gelir.",
+     "l": 3,
+     "k": "Atom modelleri, Bohr kuramı ve hidrojen tayfı (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Franck-Hertz deneyinde cıva buharından geçen elektronların oluşturduğu akım, hızlandırma gerilimi yaklaşık 4,9 V arttıkça düzenli olarak düşüş gösterir. Bu deneyle ilgili,\nI. Atomların kesikli enerji düzeylerine sahip olduğunu doğrudan gösterir.\nII. Elektronlar cıva atomlarıyla esnek olmayan çarpışmada 4,9 eV enerji kaybeder.\nIII. Uyarılan cıva atomları yaklaşık 253 nm dalga boylu morötesi ışık yayımlar.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I, II ve III",
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "Elektronlar 4,9 eV'luk kinetik enerjiye ulaşınca cıva atomlarını uyararak bu enerjiyi kaybeder; akımdaki periyodik düşüşler bu esnek olmayan çarpışmalardan doğar ve atom enerji düzeylerinin kesikli olduğunu tayftan bağımsız olarak kanıtlar. Uyarılan atomlar temel duruma dönerken λ = 1240/4,9 ≈ 253 nm'lik morötesi foton yayımlar. Üç ifade de doğrudur.",
+     "l": 3,
+     "k": "Atom modelleri, Bohr kuramı ve hidrojen tayfı (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Baş kuantum sayısı n = 3 olan kabukta bulunabilecek en fazla elektron sayısı kaçtır?",
+     "o": [
+      "3",
+      "9",
+      "10",
+      "18",
+      "32"
+     ],
+     "a": 3,
+     "e": "n kabuğunda l = 0, 1, ..., n − 1 alt kabukları vardır; her l için 2l + 1 tane m_l ve her biri için iki spin yönelimi bulunur. Toplam durum sayısı 2n² olduğundan n = 3 için 18 elektron bulunabilir (cevap 18): 3s'de 2, 3p'de 6, 3d'de 10. 9, spini unutup yalnız n² orbitalini saymaktır; 32 ise n = 4 kabuğunun kapasitesidir.",
+     "l": 1,
+     "k": "Kuantum sayıları, spin, Pauli ilkesi ve periyodik tablo (Krane, Modern Fizik; Beiser, Modern Fiziğin Kavramları)"
+    },
+    {
+     "q": "Bir atomda n = 4 ve l = 2 kuantum sayılarıyla tanımlanan alt kabukta en çok kaç elektron bulunabilir?",
+     "o": [
+      "2",
+      "6",
+      "10",
+      "14",
+      "32"
+     ],
+     "a": 2,
+     "e": "l = 2 alt kabuğu (d alt kabuğu) için manyetik kuantum sayısı m_l = −2, −1, 0, 1, 2 olmak üzere 5 değer alır. Pauli dışarlama ilkesine göre her orbitalde zıt spinli en çok iki elektron bulunur; bu yüzden alt kabukta 2(2l + 1) = 10 elektron bulunabilir (cevap 10). 14, l = 3 (f) alt kabuğunun kapasitesidir; 32 ise n = 4 kabuğunun tamamına aittir. Alt kabuk kapasitesi n'ye bağlı değildir.",
+     "l": 2,
+     "k": "Kuantum sayıları, spin, Pauli ilkesi ve periyodik tablo (Krane, Modern Fizik; Beiser, Modern Fiziğin Kavramları)"
+    },
+    {
+     "q": "Hidrojen atomunda l = 2 olan bir durumdaki elektronun yörünge açısal momentumunun büyüklüğü kaçtır?",
+     "o": [
+      "√6ħ",
+      "ħ",
+      "√2ħ",
+      "2ħ",
+      "6ħ"
+     ],
+     "a": 0,
+     "e": "Kuantum mekaniğinde yörünge açısal momentumunun büyüklüğü L = √(l(l + 1))·ħ'dir; l = 2 için √6ħ bulunur (cevap √6ħ). 2ħ, Bohr modelindeki L = nħ biçimini l'ye uygulamaktır; bu değer aslında açısal momentumun z bileşeninin alabileceği en büyük değerdir (m_l·ħ). 6ħ ise karekökü almayı unutmaktır. L'nin büyüklüğü hiçbir zaman z bileşeninin en büyük değerine eşit olamaz.",
+     "l": 3,
+     "k": "Kuantum sayıları, spin, Pauli ilkesi ve periyodik tablo (Krane, Modern Fizik; Beiser, Modern Fiziğin Kavramları)"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi elektron spininin varlığını doğrudan ortaya koyan deneydir?",
+     "o": [
+      "Stern-Gerlach deneyi",
+      "Rutherford saçılma deneyi",
+      "Millikan yağ damlası deneyi",
+      "Michelson-Morley deneyi",
+      "Davisson-Germer deneyi"
+     ],
+     "a": 0,
+     "e": "Stern ve Gerlach (1922), düzgün olmayan manyetik alandan geçirdikleri gümüş atomu demetinin sürekli bir dağılım yerine iki ayrı demete ayrıldığını gözlemiştir; bu, iki değerli (±½) spin açısal momentumunun kanıtıdır. Rutherford deneyi çekirdeği, Millikan deneyi temel yükü, Davisson-Germer deneyi elektronun dalga özelliğini ortaya koymuştur. Michelson-Morley deneyi göreliliğin deneysel temelidir.",
+     "l": 1,
+     "k": "Kuantum sayıları, spin, Pauli ilkesi ve periyodik tablo (Krane, Modern Fizik; Beiser, Modern Fiziğin Kavramları)"
+    },
+    {
+     "q": "Atomların elektron dizilimiyle ilgili,\nI. Pauli dışarlama ilkesine göre bir atomda dört kuantum sayısı da aynı olan iki elektron bulunamaz.\nII. Hund kuralına göre eş enerjili orbitallere elektronlar önce tek tek ve paralel spinle yerleşir.\nIII. Periyodik tablodaki dikey gruplar benzer dış kabuk elektron dizilimine sahiptir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Pauli ilkesi elektronların kabuklara dağılımını sınırlar ve periyodik tablonun yapısını açıklar. Hund kuralı, eş enerjili orbitallerde paralel spinli tek tek yerleşmenin toplam enerjiyi azalttığını söyler. Aynı gruptaki elementler benzer dış kabuk dizilimine (değerlik elektronlarına) sahip olduğundan benzer kimyasal özellik gösterir. Üç ifade de doğrudur; periyodik tablo kuantum sayılarının doğal sonucudur.",
+     "l": 2,
+     "k": "Kuantum sayıları, spin, Pauli ilkesi ve periyodik tablo (Krane, Modern Fizik; Beiser, Modern Fiziğin Kavramları)"
+    },
+    {
+     "q": "Bir X ışını tüpü 40 kV gerilimle çalıştırılıyor. Üretilen sürekli X ışını tayfının en kısa dalga boyu kaç nm'dir? (hc = 1240 eV·nm)",
+     "o": [
+      "0,0155",
+      "0,031",
+      "0,062",
+      "0,31",
+      "3,1"
+     ],
+     "a": 1,
+     "e": "Hızlandırılan bir elektron tüm kinetik enerjisini (eV = 40 keV) tek bir fotona verdiğinde en kısa dalga boylu foton oluşur (Duane-Hunt yasası): λ_min = hc/eV = 1240/40 000 = 0,031 nm (cevap 0,031). Bu sınır hedef malzemeden bağımsızdır, yalnız gerilime bağlıdır. 0,31 nm, kV'u 4000 V gibi okumaktır; 0,0155 nm ise iki katı gerilime karşılık gelir.",
+     "l": 2,
+     "k": "X ışınları: sürekli ve karakteristik tayf, Moseley yasası, Bragg kırınımı (Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "Moseley yasasına göre Kα çizgisinin enerjisi yaklaşık E ≈ 10,2 eV·(Z − 1)² ile verilir. Bakırın (Z = 29) Kα X ışını fotonunun enerjisi yaklaşık kaç keV'tur?",
+     "o": [
+      "5,9",
+      "7,2",
+      "8,0",
+      "8,6",
+      "10,9"
+     ],
+     "a": 2,
+     "e": "Kα çizgisi, K kabuğundaki bir boşluğa L kabuğundan elektron düşmesiyle oluşur. Kalan bir K elektronu çekirdek yükünü yaklaşık bir birim perdeler ve etkin yük Z − 1 olur. E ≈ 10,2·(28)² = 10,2·784 ≈ 8000 eV = 8,0 keV bulunur (cevap 8,0). Perdelemeyi unutup Z² almak yaklaşık 8,6 keV verir. Moseley bu bağıntıyla elementlerin atom numarasına göre sıralanması gerektiğini göstermiştir.",
+     "l": 3,
+     "k": "X ışınları: sürekli ve karakteristik tayf, Moseley yasası, Bragg kırınımı (Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "X ışını tüplerinde elde edilen tayfla ilgili,\nI. Sürekli tayf, elektronların hedef çekirdeklerin alanında yavaşlarken yayımladığı frenleme ışımasından (Bremsstrahlung) doğar.\nII. Karakteristik çizgilerin dalga boyları hedef malzemeye bağlıdır.\nIII. Tüp gerilimi artırılırsa karakteristik çizgilerin dalga boyları kısalır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "Yalnız I",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 0,
+     "e": "Sürekli tayf, ivmelenen yüklerin ışıma yapmasıyla oluşan frenleme ışımasıdır ve en kısa dalga boyu tüp gerilimiyle belirlenir. Karakteristik çizgiler ise hedef atomun iç kabuklarındaki geçişlerden doğar; dalga boyları atomun enerji düzeylerine, yani hedef malzemeye bağlıdır. Gerilim artınca sürekli tayfın sınırı kısa dalga boyuna kayar ve çizgilerin şiddeti artar, ama çizgilerin yeri değişmez; III yanlıştır.",
+     "l": 2,
+     "k": "X ışınları: sürekli ve karakteristik tayf, Moseley yasası, Bragg kırınımı (Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "Düzlemler arası uzaklığı 0,2 nm olan bir kristale 0,1 nm dalga boylu X ışınları gönderiliyor. İkinci mertebe Bragg yansımasının gözlendiği yüzeyle ölçülen açı kaç derecedir?",
+     "o": [
+      "7,5",
+      "14,5",
+      "30",
+      "45",
+      "60"
+     ],
+     "a": 2,
+     "e": "Bragg koşulu 2d·sinθ = mλ'dır ve θ düzlem yüzeyiyle ölçülür. m = 2 için sinθ = 2·0,1/(2·0,2) = 0,5 ve θ = 30° bulunur (cevap 30). 14,5°, birinci mertebe açısıdır (sinθ = 0,25). 60°, açıyı normalden ölçmektir. Bragg yansıması kristal yapı çözümlemesinin temelidir; aynı bağıntı elektron ve nötron kırınımında da kullanılır.",
+     "l": 2,
+     "k": "X ışınları: sürekli ve karakteristik tayf, Moseley yasası, Bragg kırınımı (Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "²³⁵₉₂U çekirdeğindeki nötron sayısı kaçtır?",
+     "o": [
+      "46",
+      "51",
+      "92",
+      "143",
+      "235"
+     ],
+     "a": 3,
+     "e": "Kütle numarası A, proton ve nötron sayılarının toplamıdır; atom numarası Z proton sayısıdır. Nötron sayısı N = A − Z = 235 − 92 = 143 bulunur (cevap 143). 92 proton sayısı, 235 nükleon sayısıdır. 51 ise nötron sayısı ile proton sayısı arasındaki farktır. Ağır çekirdeklerde nötron sayısı proton sayısından belirgin biçimde büyüktür; artan Coulomb itmesini dengelemek için fazladan nötron gerekir.",
+     "l": 1,
+     "k": "Çekirdek yapısı ve bağlanma enerjisi (Krane, Nükleer Fizik; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Çekirdek yarıçapı yaklaşık R = 1,2·A^(1/3) fm bağıntısıyla verilir. Kütle numarası 216 olan bir çekirdeğin yarıçapı yaklaşık kaç fm'dir?",
+     "o": [
+      "1,2",
+      "2,4",
+      "3,6",
+      "7,2",
+      "14,4"
+     ],
+     "a": 3,
+     "e": "216'nın küp kökü 6'dır; R = 1,2·6 = 7,2 fm bulunur (cevap 7,2). 1,2 fm, r₀ katsayısının kendisidir. Yarıçapın A^(1/3) ile değişmesi çekirdek hacminin nükleon sayısıyla orantılı olduğunu, dolayısıyla çekirdek yoğunluğunun bütün çekirdeklerde yaklaşık sabit (yaklaşık 2×10¹⁷ kg/m³) olduğunu gösterir. 14,4 fm ise çekirdek çapıdır.",
+     "l": 1,
+     "k": "Çekirdek yapısı ve bağlanma enerjisi (Krane, Nükleer Fizik; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Çekirdek kuvvetiyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Kısa menzillidir; etkisi birkaç femtometre ötesinde hızla kaybolur.",
+      "Uzun menzilli olduğu için çekirdek büyüdükçe nükleon başına bağlanma enerjisi sürekli artar.",
+      "Proton-proton, proton-nötron ve nötron-nötron arasında yaklaşık aynı büyüklüktedir.",
+      "Doyum özelliği gösterir; bir nükleon yalnız yakın komşularıyla etkileşir.",
+      "Çok kısa uzaklıklarda iticidir."
+     ],
+     "a": 1,
+     "e": "Çekirdek kuvveti kısa menzilli, yükten bağımsız, doyumlu ve çok kısa uzaklıklarda iticidir. Kısa menzil nedeniyle bir nükleon yalnız komşularıyla etkileşir; uzun menzilli Coulomb itmesi ise tüm protonlar arasında etkilidir. Bu yüzden nükleon başına bağlanma enerjisi demir-nikel bölgesinde en büyük değere ulaşır, sonra azalır. Uzun menzilli olduğunu ve bağlanma enerjisinin sürekli arttığını söyleyen ifade yanlıştır.",
+     "l": 2,
+     "k": "Çekirdek yapısı ve bağlanma enerjisi (Krane, Nükleer Fizik; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Helyum-4 atomunun kütlesi 4,002603 u, hidrojen atomunun kütlesi 1,007825 u ve nötronun kütlesi 1,008665 u'dur. ⁴He çekirdeğinin toplam bağlanma enerjisi yaklaşık kaç MeV'tur? (1 u = 931,5 MeV/c²)",
+     "o": [
+      "3,5",
+      "7,07",
+      "14,1",
+      "21,2",
+      "28,3"
+     ],
+     "a": 4,
+     "e": "Kütle eksikliği Δm = 2·1,007825 + 2·1,008665 − 4,002603 = 0,030377 u'dur; hidrojen atomu kütleleri elektron kütlelerini dengeler. Bağlanma enerjisi 0,030377·931,5 ≈ 28,3 MeV bulunur (cevap 28,3). 7,07 MeV nükleon başına bağlanma enerjisidir. 14,1 MeV, sonucu yanlışlıkla ikiye bölmektir. Helyum-4'ün yüksek bağlanma enerjisi, alfa parçacığının kararlılığını ve alfa bozunumunu açıklar.",
+     "l": 3,
+     "k": "Çekirdek yapısı ve bağlanma enerjisi (Krane, Nükleer Fizik; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Nükleon başına bağlanma enerjisinin kütle numarasına göre değişimiyle ilgili,\nI. En büyük değer demir-nikel bölgesinde, yaklaşık 8,8 MeV'tur.\nII. Ağır bir çekirdeğin bölünmesi, ürünlerin nükleon başına bağlanma enerjisi daha büyük olduğu için enerji açığa çıkarır.\nIII. Hafif çekirdeklerin birleşmesi enerji soğurur.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I, II ve III",
+      "I ve II"
+     ],
+     "a": 4,
+     "e": "Nükleon başına bağlanma enerjisi eğrisi A ≈ 56–62 civarında yaklaşık 8,8 MeV ile en büyük değere ulaşır. Uranyum gibi ağır çekirdekler (yaklaşık 7,6 MeV) bölününce daha sıkı bağlı ürünler oluşur ve fark enerji olarak açığa çıkar. Hafif çekirdeklerin birleşmesi de daha sıkı bağlı ürünler verdiğinden enerji açığa çıkarır; III yanlıştır. Füzyon ve fisyonun enerji kaynağı aynı eğridir.",
+     "l": 2,
+     "k": "Çekirdek yapısı ve bağlanma enerjisi (Krane, Nükleer Fizik; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Yarı ömrü 5 gün olan radyoaktif bir örneğin başlangıç kütlesi 80 g'dır. 20 gün sonra bozunmadan kalan miktar kaç g'dır?",
+     "o": [
+      "2,5",
+      "5",
+      "10",
+      "20",
+      "40"
+     ],
+     "a": 1,
+     "e": "20 gün 20/5 = 4 yarı ömre karşılık gelir. Her yarı ömürde kalan miktar yarıya indiğinden 80·(1/2)⁴ = 80/16 = 5 g kalır (cevap 5). 40 g bir, 10 g ise üç yarı ömür sonrasıdır. Her yarı ömürde sabit miktar (20 g) azaldığını sanan aday örneğin 20 günde tükendiğini düşünür; oysa bozunma üsteldir.",
+     "l": 1,
+     "k": "Radyoaktivite ve bozunma yasası (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Yarı ömrü 6930 s olan bir radyoaktif örnekte 1×10²⁰ bozunmamış çekirdek bulunuyor. Örneğin aktivitesi kaç becquerel'dir? (ln2 ≈ 0,693)",
+     "o": [
+      "1×10¹²",
+      "1×10¹⁴",
+      "1×10¹⁶",
+      "6,9×10¹⁶",
+      "1×10²⁴"
+     ],
+     "a": 2,
+     "e": "Bozunma sabiti λ = ln2/T½ = 0,693/6930 = 1×10⁻⁴ s⁻¹'dir. Aktivite A = λN = 10⁻⁴·10²⁰ = 1×10¹⁶ Bq bulunur (cevap 1×10¹⁶). 6,9×10¹⁶, λ'yı ln2'ye bölmek yerine çarpmaktan doğar. 1×10²⁴, N'yi λ ile çarpmak yerine bölmektir. Aktivite, birim zamandaki bozunma sayısıdır ve kalan çekirdek sayısıyla birlikte üstel olarak azalır.",
+     "l": 3,
+     "k": "Radyoaktivite ve bozunma yasası (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "²³⁸₉₂U çekirdeği bir dizi alfa ve beta eksi bozunumu sonucunda kararlı ²⁰⁶₈₂Pb çekirdeğine dönüşüyor. Bu dönüşümde kaç alfa ve kaç β⁻ bozunumu gerçekleşir?",
+     "o": [
+      "8 alfa, 6 β⁻",
+      "6 alfa, 8 β⁻",
+      "8 alfa, 10 β⁻",
+      "10 alfa, 6 β⁻",
+      "8 alfa, 16 β⁻"
+     ],
+     "a": 0,
+     "e": "Kütle numarası yalnız alfa bozunumunda (4 birim) değiştiğinden alfa sayısı (238 − 206)/4 = 8'dir. 8 alfa bozunumu atom numarasını 16 azaltarak 76'ya indirir; 82'ye ulaşmak için atom numarasını birer artıran 6 β⁻ bozunumu gerekir (cevap 8 alfa, 6 β⁻). 16 β⁻ yazan aday alfaların Z üzerindeki etkisini β⁻ ile karıştırmıştır. Beta bozunumu kütle numarasını değiştirmez.",
+     "l": 3,
+     "k": "Radyoaktivite ve bozunma yasası (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Radyoaktif bozunma türleriyle ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Alfa bozunumu — Z 2 azalır, A 4 azalır",
+      "Gama bozunumu — Z 1 artar, A değişmez",
+      "β⁻ bozunumu — Bir nötron protona dönüşür; elektron ve antinötrino yayımlanır",
+      "β⁺ bozunumu — Bir proton nötrona dönüşür; pozitron ve nötrino yayımlanır",
+      "Elektron yakalama — Z 1 azalır, A değişmez"
+     ],
+     "a": 1,
+     "e": "Gama bozunumu uyarılmış çekirdeğin enerji fazlasını yüksek enerjili foton olarak vermesidir; ne Z ne A değişir. Bu yüzden Z'nin bir arttığını söyleyen eşleştirme yanlıştır; Z'yi bir artıran bozunum β⁻'dir. Alfa bozunumunda ⁴He çekirdeği yayımlanır. β⁺ bozunumu ve elektron yakalama, proton fazlası olan çekirdeklerde görülür ve ikisi de Z'yi bir azaltır.",
+     "l": 1,
+     "k": "Radyoaktivite ve bozunma yasası (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Bir arkeolojik kazıda bulunan ahşap örnekte birim kütle başına karbon-14 aktivitesi, canlı ağaçtakinin 1/8'i ölçülüyor. Karbon-14'ün yarı ömrü 5730 yıl olduğuna göre örnek yaklaşık kaç yıllıktır?",
+     "o": [
+      "2865",
+      "5730",
+      "11 460",
+      "17 190",
+      "45 840"
+     ],
+     "a": 3,
+     "e": "Aktivite 1/8 = (1/2)³ oranına indiğinden üç yarı ömür geçmiştir: 3·5730 = 17 190 yıl (cevap 17 190). 45 840 yıl, 8 yarı ömür saymaktır; 1/8 oranı 8 kez yarılanma değil, 3 kez yarılanmadır. Radyokarbon yöntemi, canlının ölümünden sonra karbon-14 alımının durduğu ve atmosferdeki ¹⁴C/¹²C oranının yaklaşık sabit kaldığı varsayımına dayanır.",
+     "l": 2,
+     "k": "Radyoaktivite ve bozunma yasası (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Alfa, beta ve gama ışımalarıyla ilgili,\nI. Nüfuz etme gücü en düşük olan alfa ışımasıdır.\nII. Gama ışınları manyetik alanda sapmaz.\nIII. Beta ışınları manyetik alanda alfa ışınlarıyla aynı yöne sapar.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve III",
+      "II ve III",
+      "I, II ve III",
+      "I ve II"
+     ],
+     "a": 4,
+     "e": "Alfa parçacıkları büyük kütleli ve iki kat yüklü olduğundan çok iyonlaştırır, bir kâğıt yaprağıyla durdurulur; nüfuz gücü en düşüktür. Gama ışınları yüksüz foton olduğundan manyetik alanda sapmaz. β⁻ parçacıkları negatif yüklüdür ve pozitif yüklü alfa parçacıklarının ters yönüne sapar; ayrıca kütleleri küçük olduğu için çok daha fazla sapar. III yanlıştır.",
+     "l": 1,
+     "k": "Radyoaktivite ve bozunma yasası (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "²²⁶Ra çekirdeğinin alfa bozunumuyla ²²²Rn'ye dönüşmesinde açığa çıkan enerji (Q değeri) yaklaşık kaç MeV'tur? (Atom kütleleri: ²²⁶Ra 226,025410 u; ²²²Rn 222,017578 u; ⁴He 4,002603 u; 1 u = 931,5 MeV/c²)",
+     "o": [
+      "2,44",
+      "4,78",
+      "4,87",
+      "5,23",
+      "9,74"
+     ],
+     "a": 2,
+     "e": "Q = (m_Ra − m_Rn − m_He)·931,5 = (226,025410 − 222,017578 − 4,002603)·931,5 = 0,005229·931,5 ≈ 4,87 MeV (cevap 4,87). Bu enerjinin büyük kısmı alfa parçacığına gider: momentum korunumu gereği K_α ≈ Q·(A − 4)/A ≈ 4,78 MeV olur ve kalan küçük pay geri tepen radon çekirdeğinindir. 4,78 MeV değerini seçen aday Q ile alfa kinetik enerjisini karıştırmıştır.",
+     "l": 3,
+     "k": "Radyoaktivite ve bozunma yasası (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Her fisyon tepkimesinde yaklaşık 200 MeV enerji açığa çıktığı varsayılırsa 1 kg uranyum-235'in tamamen fisyona uğramasıyla açığa çıkan enerji yaklaşık kaç joule'dür? (Avogadro sayısı 6,02×10²³, 1 MeV = 1,6×10⁻¹³ J)",
+     "o": [
+      "8,2×10⁷",
+      "8,2×10¹⁰",
+      "3,3×10¹¹",
+      "2,6×10¹²",
+      "8,2×10¹³"
+     ],
+     "a": 4,
+     "e": "1 kg U-235'teki çekirdek sayısı (1000/235)·6,02×10²³ ≈ 2,56×10²⁴'tür. Toplam enerji 2,56×10²⁴·200 MeV ≈ 5,1×10²⁶ MeV ≈ 5,1×10²⁶·1,6×10⁻¹³ ≈ 8,2×10¹³ J (cevap 8,2×10¹³). 8,2×10¹⁰, kütleyi gram almaktır; MeV'u joule'e çevirmeyi unutmak ise anlamsız büyüklükte bir sayı verir. Bu enerji, aynı kütledeki kömürün yanmasından milyonlarca kat büyüktür.",
+     "l": 3,
+     "k": "Fisyon, füzyon ve nükleer tepkimeler (Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "Bir nükleer fisyon reaktörüyle ilgili,\nI. Moderatör (ör. su, grafit) hızlı nötronları yavaşlatarak U-235 fisyon olasılığını artırır.\nII. Kontrol çubukları (ör. kadmiyum, bor) nötron soğurarak tepkime hızını denetler.\nIII. Kararlı çalışmada çoğaltma çarpanı k = 1'dir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I, II ve III",
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "U-235'in fisyon kesit alanı yavaş (ısıl) nötronlarla çok büyüktür; moderatör hızlı fisyon nötronlarını esnek çarpışmalarla yavaşlatır. Kontrol çubukları nötron soğurarak her kuşaktaki nötron sayısını ayarlar. Her fisyondan bir sonraki fisyonu başlatan ortalama nötron sayısı k = 1 iken tepkime kararlıdır; k > 1 olursa güç üstel artar, k < 1 olursa söner. Üç ifade de doğrudur.",
+     "l": 2,
+     "k": "Fisyon, füzyon ve nükleer tepkimeler (Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "Nükleer füzyonla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Hafif çekirdeklerin birleşmesi için Coulomb itmesini aşacak çok yüksek sıcaklıklar gerekir.",
+      "Füzyon, ağır çekirdeklerin nötron soğurarak bölünmesidir.",
+      "Güneş'in enerjisi büyük ölçüde proton-proton zincirinden gelir.",
+      "Döteryum-trityum tepkimesi bir helyum-4 çekirdeği ve bir nötron üretir.",
+      "Birim kütle başına açığa çıkan enerji fisyondakinden genellikle büyüktür."
+     ],
+     "a": 1,
+     "e": "Füzyon, hafif çekirdeklerin birleşerek daha sıkı bağlı bir çekirdek oluşturmasıdır; ağır çekirdeklerin nötron soğurarak bölünmesi fisyondur. Bu yüzden son ifade yanlıştır. Füzyon için çekirdeklerin Coulomb engelini (tünellemeyle birlikte) aşması gerekir; bu da milyonlarca kelvinlik sıcaklık ister. D + T → ⁴He + n tepkimesi yaklaşık 17,6 MeV verir ve birim kütle başına enerji fisyondan büyüktür.",
+     "l": 1,
+     "k": "Fisyon, füzyon ve nükleer tepkimeler (Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + x·¹₀n fisyon tepkimesinde x kaçtır?",
+     "o": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 3,
+     "e": "Tepkimede kütle numarası korunur: 235 + 1 = 141 + 92 + x eşitliğinden x = 3 bulunur (cevap 3). Atom numarası da korunur: 92 = 56 + 36 olduğundan nötronlar yük taşımaz ve denklem tutarlıdır. 2, gelen nötronu sol tarafta hesaba katmamaktır. Fisyon başına ortalama 2–3 nötron yayımlanması, zincirleme tepkimenin olanaklı olmasının nedenidir.",
+     "l": 1,
+     "k": "Fisyon, füzyon ve nükleer tepkimeler (Krane, Modern Fizik; Serway-Jewett, Cilt 2)"
+    },
+    {
+     "q": "Standart modele göre protonun kuark bileşimi aşağıdakilerden hangisidir?",
+     "o": [
+      "udd",
+      "uds",
+      "uuu",
+      "ud̄",
+      "uud"
+     ],
+     "a": 4,
+     "e": "Proton üç kuarktan oluşan bir baryondur: iki yukarı (u, yük +2/3) ve bir aşağı (d, yük −1/3) kuark, toplam yük +2/3 + 2/3 − 1/3 = +1. udd nötronun bileşimidir (yük 0). uuu, Δ⁺⁺ baryonuna aittir. uds içeren parçacıklar tuhaf kuark taşır (ör. Λ⁰). ud̄ bir kuark-antikuark çiftidir ve π⁺ mezonunu oluşturur; mezonlar baryon değildir.",
+     "l": 1,
+     "k": "Temel parçacıklar ve standart model (Griffiths, Temel Parçacıklara Giriş; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Temel etkileşmeler ve bunları taşıyan parçacıklarla ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Güçlü etkileşme — Higgs bozonu",
+      "Elektromanyetik etkileşme — Foton",
+      "Güçlü etkileşme — Gluon",
+      "Zayıf etkileşme — W⁺, W⁻ ve Z⁰ bozonları",
+      "Kütle çekimi — Graviton (henüz gözlenmemiş)"
+     ],
+     "a": 0,
+     "e": "Güçlü etkileşmeyi kuarklar arasında gluonlar taşır. Higgs bozonu bir kuvvet taşıyıcısı değildir; Higgs alanıyla etkileşme yoluyla temel parçacıkların kütle kazanma mekanizmasıyla ilişkilidir ve 2012'de CERN'de gözlenmiştir. Foton elektromanyetik, W ve Z bozonları zayıf etkileşmeyi taşır. Graviton kuramsal olarak öngörülür, ancak deneysel olarak gözlenmemiştir.",
+     "l": 2,
+     "k": "Temel parçacıklar ve standart model (Griffiths, Temel Parçacıklara Giriş; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Aşağıdaki tepkimelerden hangisi baryon sayısının korunumu ilkesini ihlal ettiği için gözlenmez?",
+     "o": [
+      "n → p + e⁻ + ν̄ₑ",
+      "p → e⁺ + γ",
+      "π⁺ → μ⁺ + ν_μ",
+      "γ → e⁻ + e⁺ (çekirdek yakınında)",
+      "p + p̄ → γ + γ"
+     ],
+     "a": 1,
+     "e": "Protonun baryon sayısı +1'dir; pozitron ve foton baryon değildir (B = 0). Bu nedenle p → e⁺ + γ tepkimesinde baryon sayısı 1'den 0'a düşer; protonun bu biçimde bozunduğu gözlenmemiştir. Nötron bozunumunda baryon (1 → 1) ve lepton sayıları (0 → 1 − 1) korunur. Pion bozunumunda baryon yoktur. Çift oluşumu ve proton-antiproton yok olması da B'yi korur (p̄ için B = −1).",
+     "l": 3,
+     "k": "Temel parçacıklar ve standart model (Griffiths, Temel Parçacıklara Giriş; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Serbest nötronun beta bozunumunda (n → p + e⁻ + ν̄ₑ) bir antinötrinonun da yayımlanması gerektiğine ilişkin,\nI. Antinötrino olmasaydı elektron hep aynı enerjiyle çıkardı; oysa gözlenen elektron enerji tayfı süreklidir.\nII. Lepton sayısının korunumu, elektronla birlikte bir antilepton yayımlanmasını gerektirir.\nIII. Açısal momentumun korunumu da üçüncü bir parçacığı gerektirir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "İki cisimli bozunmada enerji ve momentum korunumu ürünlere sabit enerjiler verir; beta tayfının sürekli olması Pauli'yi 1930'da görünmeyen üçüncü bir parçacık önermeye götürmüştür. Elektronun lepton sayısı +1 olduğundan toplamın sıfır kalması için lepton sayısı −1 olan antinötrino gerekir. Nötron, proton ve elektronun hepsi ½ spinlidir; spinlerin uyumu için ½ spinli üçüncü parçacık gerekir. Üçü de doğrudur.",
+     "l": 3,
+     "k": "Temel parçacıklar ve standart model (Griffiths, Temel Parçacıklara Giriş; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Kuark bileşimi ud̄ (yukarı kuark ve aşağı antikuark) olan mezonun elektrik yükü kaçtır? (e birimiyle)",
+     "o": [
+      "+1",
+      "−1",
+      "−1/3",
+      "0",
+      "+1/3"
+     ],
+     "a": 0,
+     "e": "Yukarı kuarkın yükü +2/3'tür. Aşağı kuarkın yükü −1/3 olduğundan aşağı antikuarkın yükü +1/3'tür. Toplam yük +2/3 + 1/3 = +1 bulunur (cevap +1); bu parçacık π⁺ mezonudur. 1/3 sonucunu bulan aday antikuarkın yükünü işaret değiştirmeden almıştır (+2/3 − 1/3). Mezonlar bir kuark ve bir antikuarktan oluşur, baryon sayıları sıfırdır.",
+     "l": 2,
+     "k": "Temel parçacıklar ve standart model (Griffiths, Temel Parçacıklara Giriş; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Katılarda enerji bantlarıyla ilgili,\nI. İletkenlerde değerlik bandı ile iletim bandı örtüşür ya da iletim bandı kısmen doludur.\nII. Yalıtkanlarda yasak enerji aralığı büyüktür (ör. elmasta yaklaşık 5,5 eV).\nIII. Saf silisyumun yasak enerji aralığı yaklaşık 1,1 eV'tur.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I, II ve III",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 1,
+     "e": "Bant kuramına göre metallerde kısmen dolu bant ya da örtüşen bantlar sayesinde elektronlar küçük enerjilerle boş durumlara geçebilir. Yalıtkanlarda yasak bant birkaç eV düzeyindedir ve oda sıcaklığında ısıl uyarılma yetersiz kalır; elmasta yaklaşık 5,5 eV'tur. Yarı iletkenlerde yasak bant küçüktür; silisyumda yaklaşık 1,1 eV, germanyumda yaklaşık 0,7 eV'tur. Üç ifade de doğrudur.",
+     "l": 1,
+     "k": "Katıhal fiziği: bant kuramı ve yarı iletkenler (Kittel, Katıhal Fiziğine Giriş; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Saf silisyuma az miktarda fosfor (5 değerlikli) katkılanıyor. Elde edilen yarı iletkenle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "p-tipi olur; çoğunluk yük taşıyıcıları deliklerdir.",
+      "Yalıtkan olur; yasak bant genişler.",
+      "n-tipi olur; çoğunluk yük taşıyıcıları elektronlardır.",
+      "Katkı yük taşıyıcı sayısını değiştirmez.",
+      "Malzeme net olarak negatif yüklenir."
+     ],
+     "a": 2,
+     "e": "Fosfor beş değerlik elektronundan dördünü silisyumla bağ kurmakta kullanır, beşincisi zayıf bağlı kalır ve iletim bandına kolayca geçer; fosfor verici (donör) katkıdır ve n-tipi yarı iletken oluşur. Çoğunluk taşıyıcıları elektronlar, azınlık taşıyıcıları deliklerdir. Malzeme bütün olarak nötrdür, çünkü serbest kalan her elektrona karşılık bir pozitif iyon vardır. Bor gibi 3 değerlikli katkı p-tipi verir.",
+     "l": 1,
+     "k": "Katıhal fiziği: bant kuramı ve yarı iletkenler (Kittel, Katıhal Fiziğine Giriş; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Bir p-n eklem diyoduyla ilgili,\nI. İleri beslemede tükenim bölgesi daralır ve akım kolayca geçer.\nII. Ters beslemede yalnız azınlık taşıyıcılarından doğan çok küçük bir akım geçer.\nIII. Bu özelliği nedeniyle diyot alternatif akımı doğrultmada kullanılır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "İleri beslemede (p ucu pozitif) dış gerilim engel potansiyelini azaltır, tükenim bölgesi daralır ve çoğunluk taşıyıcıları eklemden geçer. Ters beslemede engel büyür, tükenim bölgesi genişler; yalnız azınlık taşıyıcılarının oluşturduğu küçük doyma akımı geçer. Akımın tek yönde kolayca geçmesi diyodu doğrultucu yapar. Üç ifade de doğrudur; kırılma gerilimine ulaşılırsa ters yönde de büyük akım geçer.",
+     "l": 3,
+     "k": "Katıhal fiziği: bant kuramı ve yarı iletkenler (Kittel, Katıhal Fiziğine Giriş; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Yasak enerji aralığı 1,9 eV olan bir yarı iletkenden yapılmış LED'in yaydığı ışığın dalga boyu yaklaşık kaç nm'dir? (hc = 1240 eV·nm)",
+     "o": [
+      "413",
+      "563",
+      "653",
+      "827",
+      "1240"
+     ],
+     "a": 2,
+     "e": "LED'de iletim bandındaki elektronlar değerlik bandındaki deliklerle birleşirken yaklaşık yasak bant enerjisinde foton yayımlar. λ = hc/E_g = 1240/1,9 ≈ 653 nm bulunur (cevap 653); bu, kırmızı ışıktır. Yasak bant büyüdükçe yayımlanan ışık maviye kayar; mavi LED'ler için yaklaşık 2,7 eV ve üzeri bant aralığı gerekir. 413 nm yaklaşık 3 eV'a, 827 nm 1,5 eV'a karşılık gelir.",
+     "l": 2,
+     "k": "Katıhal fiziği: bant kuramı ve yarı iletkenler (Kittel, Katıhal Fiziğine Giriş; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Sıcaklık arttırıldığında bir metal ile saf bir yarı iletkenin elektriksel dirençlerinin nasıl değiştiğine ilişkin aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Metalin direnci artar, yarı iletkeninki azalır.",
+      "İkisinin de direnci artar.",
+      "İkisinin de direnci azalır.",
+      "Metalin direnci azalır, yarı iletkeninki artar.",
+      "İkisinin de direnci değişmez."
+     ],
+     "a": 0,
+     "e": "Metallerde taşıyıcı sayısı sıcaklıkla neredeyse değişmez, ancak örgü titreşimleri arttığından elektronların saçılması artar ve direnç büyür. Saf yarı iletkende ise sıcaklık arttıkça yasak bandı aşarak iletim bandına geçen elektron ve geride kalan delik sayısı üstel olarak artar; bu etki saçılmadaki artışı fazlasıyla bastırır ve direnç azalır. Termistörler bu özellikten yararlanır.",
+     "l": 2,
+     "k": "Katıhal fiziği: bant kuramı ve yarı iletkenler (Kittel, Katıhal Fiziğine Giriş; Krane, Modern Fizik)"
+    },
+    {
+     "q": "Geiger ve Marsden'in altın levhaya gönderdiği alfa parçacıklarının çoğu sapmadan geçerken çok azı büyük açılarla geri saçıldı. Rutherford bu gözlemden aşağıdaki sonuçlardan hangisini çıkarmıştır?",
+     "o": [
+      "Pozitif yük atom hacmine düzgün dağılmıştır.",
+      "Atomun pozitif yükü ve kütlesinin neredeyse tamamı çok küçük bir çekirdekte toplanmıştır.",
+      "Elektronlar belirli enerji düzeylerinde bulunur.",
+      "Alfa parçacıkları dalga özelliği gösterir.",
+      "Atom bölünemez ve içi doludur."
+     ],
+     "a": 1,
+     "e": "Parçacıkların çoğunun sapmadan geçmesi atomun büyük ölçüde boş olduğunu, az sayıdakinin büyük açılarla geri saçılması ise pozitif yük ve kütlenin çok küçük bir bölgede yoğunlaştığını gösterir. Düzgün yük dağılımı Thomson modeline aittir ve büyük açılı saçılmayı açıklayamaz. Kesikli enerji düzeyleri Bohr modelinin katkısıdır; Rutherford deneyi bunu göstermez.",
+     "l": 1,
+     "k": "Atom modelleri, Bohr kuramı ve hidrojen tayfı (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Kinetik enerjisi 5 MeV olan bir alfa parçacığı altın çekirdeğine (Z = 79) doğrudan yöneliyor. Parçacığın çekirdeğe yaklaşabileceği en küçük uzaklık yaklaşık kaç fm'dir? (ke² = 1,44 MeV·fm; çekirdeğin geri tepmesi ihmal edilecek)",
+     "o": [
+      "9,1",
+      "11,4",
+      "22,8",
+      "45,5",
+      "91"
+     ],
+     "a": 3,
+     "e": "En yakın noktada kinetik enerjinin tamamı elektriksel potansiyel enerjiye dönüşür: K = k(2e)(Ze)/d. d = 2·79·1,44/5 ≈ 45,5 fm bulunur (cevap 45,5). 22,8 fm, alfa parçacığının yükünü 2e yerine e almaktır. Bu uzaklık altın çekirdeğinin yarıçapından (yaklaşık 7 fm) büyüktür; bu yüzden parçacık çekirdek kuvvetinin etkisine girmez ve saçılma yalnız Coulomb kuvvetiyle açıklanır.",
+     "l": 3,
+     "k": "Atom modelleri, Bohr kuramı ve hidrojen tayfı (Krane, Modern Fizik; Serway-Moses-Moyer, Modern Fizik)"
+    },
+    {
+     "q": "Bir öğretmen, atom modellerinin Thomson'dan Rutherford'a, Bohr'dan kuantum mekaniksel modele değişimini tarihsel deneylerle birlikte işliyor ve öğrencilerden her modelin hangi kanıtla terk edildiğini tartışmalarını istiyor. Bu etkinlik en çok bilimin doğasının hangi özelliğini vurgular?",
+     "o": [
+      "Bilimsel bilgi kesin ve değişmezdir.",
+      "Bilim yalnız gözlemden oluşur, yaratıcılık içermez.",
+      "Bilimsel bilgi kanıta dayalıdır ve yeni kanıtlar karşısında değişebilir.",
+      "Modeller gerçeğin birebir kopyasıdır.",
+      "Bilim insanlarının kişisel görüşleri sonuçları belirler."
+     ],
+     "a": 2,
+     "e": "Atom modellerinin tarihsel sırası, her modelin yeni deneysel kanıtlar (Rutherford saçılması, hidrojen tayfı, elektron kırınımı) karşısında yetersiz kalınca revize edildiğini gösterir; bu, bilimsel bilginin kanıta dayalı ve değişebilir (geçici) olduğunu vurgular. Modeller gerçeğin birebir kopyası değil, açıklayıcı ve öngörücü araçlardır. Bilimsel bilgi gözlemin yanında çıkarım ve yaratıcılık da içerir.",
+     "l": 2,
+     "k": "Atom ve çekirdek fiziği öğretimi, bilimin doğası ve kavram yanılgıları (Lederman ve ark. 2002; Prather 2005; Posner ve ark. 1982)"
+    },
+    {
+     "q": "Bir öğrenci \"Yarı ömrü 10 gün olan bir maddenin tamamı 20 günde bozunur\" diyor. Öğretmenin bu kavram yanılgısını gidermek için yapacağı en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "Yarı ömür tanımını tahtaya yazdırmak",
+      "Radyoaktivitenin tarihçesini anlatmak",
+      "Öğrencilere yarı ömür formülünü ezberletmek",
+      "Alfa, beta ve gama ışımalarını sınıflandırmak",
+      "Çok sayıda zarın her atışta belirli bir yüzü gelenleri ayıklayarak kalan zar sayısını grafiğe dökmek"
+     ],
+     "a": 4,
+     "e": "Yanılgı, bozunmanın doğrusal (sabit miktarda) olduğu düşüncesinden doğar. Zar modelinde her atışta kalan zarların sabit bir kesri ayıklanır; kalan sayının üstel azaldığı ve her yarı ömürde kalanın yarıya indiği, hiçbir zaman tam sıfıra ulaşmadığı grafikte somut olarak görülür. Bu etkinlik rastlantısal sürecin istatistiksel doğasını da gösterir. Tanım yazdırma, ezber ve tarihçe yanılgıyla yüzleştirmez.",
+     "l": 3,
+     "k": "Atom ve çekirdek fiziği öğretimi, bilimin doğası ve kavram yanılgıları (Lederman ve ark. 2002; Prather 2005; Posner ve ark. 1982)"
+    }
+   ]
   }
  ]
 }
