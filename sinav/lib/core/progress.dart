@@ -10,6 +10,7 @@ import 'badges.dart';
 import 'content.dart';
 import 'flavor.dart';
 import 'official_calendar.dart';
+import 'hap_calisma.dart';
 import 'home_widget.dart';
 import 'models.dart';
 import 'security.dart';
@@ -181,6 +182,9 @@ class Progress extends ChangeNotifier {
   final Set<String> readTopics = {};
   final Set<String> seenHaps = {};
   final Set<String> knownHaps = {};
+
+  /// Hap kart çalışması: aralıklı tekrar kutuları ve ayarları (hap_calisma.dart).
+  final HapCalisma hapCalisma = HapCalisma();
   final Map<String, List<int>> topicStats = {}; // konu → [doğru, yanlış]
   final Map<String, int> wrongBook = {}; // soru → yanlış sayısı
 
@@ -624,6 +628,25 @@ class Progress extends ChangeNotifier {
     _activity();
   }
 
+  /// Hap kart çalışmasında bir kart çalışıldı (aralıklı tekrar + günlük sayaç).
+  void kartCalis(CalismaKarti k, Sonuc s, {bool tekrarlandi = false}) {
+    hapCalisma.isle(k.id, s, tekrarlandi: tekrarlandi);
+    if (k.tur == KartTur.hap || k.tur == KartTur.terim) {
+      if (seenHaps.add(k.id)) today.hapsSeen++;
+      if (s == Sonuc.tekrar) {
+        knownHaps.remove(k.id);
+      } else {
+        knownHaps.add(k.id);
+      }
+    } else {
+      today.hapsSeen++;
+    }
+    _activity();
+  }
+
+  /// Hap kart çalışması ayarı değişti.
+  void hapAyarDegisti() => _changed();
+
   /// Bir soru cevaplandı (boş bırakılanlar için çağrılmaz).
   void answer(Question q, bool correct) {
     final t = Content.topicOfQuestion(q.id);
@@ -953,6 +976,7 @@ class Progress extends ChangeNotifier {
         'read': readTopics.toList(),
         'seen': seenHaps.toList(),
         'known': knownHaps.toList(),
+        'hapCalisma': hapCalisma.toJson(),
         'topicStats': topicStats,
         'wrong': wrongBook,
         'last': {for (final e in lastAnswers.entries) e.key: e.value ? 1 : 0},
@@ -1061,6 +1085,7 @@ class Progress extends ChangeNotifier {
     knownHaps
       ..clear()
       ..addAll(strs(m['known']));
+    hapCalisma.fromJson(m['hapCalisma'] as Map?);
     topicStats
       ..clear()
       ..addAll({
