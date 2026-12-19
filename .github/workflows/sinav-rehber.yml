@@ -159,8 +159,10 @@ jobs:
           k=$?
           set -e
           if [ $k = 3 ]; then
-            echo "::warning::$DIL: ElevenLabs kredisi yetmedi; sesi önbellekte olmayan sahneler müzikli ve altyazılı (anlatımsız) üretiliyor. Kredi eklenince iş yeniden çalıştırılırsa sesli sürümler bunların yerine geçer."
-            echo "tamam=sessiz" >> "$GITHUB_OUTPUT"
+            # Kullanıcı kuralı (2026-12-19): tüm videolar profesyonel sesle anlatımlı olmalı.
+            # Kredi yetmezse video üretilmez; sürümdeki eski (sesli) videolar yerinde kalır.
+            echo "::error::$DIL: ElevenLabs kredisi yetmedi; anlatımsız video üretilmedi. Kredi ekleyip işi yeniden çalıştırın."
+            exit 3
           elif [ $k != 0 ]; then
             exit $k
           else

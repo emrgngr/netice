@@ -59,7 +59,9 @@ def google_tts(text, lang):
 
 
 def google_var():
-    return bool(os.environ.get('GOOGLE_TTS_KEY'))
+    # Kullanıcı kararı (2026-12-19): videolarda yalnız profesyonel ElevenLabs sesi; Google yedeği kapalı.
+    # Bilerek açmak için SES_GOOGLE_YEDEK=evet (yalnız deneme/önizleme).
+    return os.environ.get('SES_GOOGLE_YEDEK') == 'evet' and bool(os.environ.get('GOOGLE_TTS_KEY'))
 
 
 def api(path, body=None):
