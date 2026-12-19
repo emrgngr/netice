@@ -86,10 +86,10 @@ void main() {
         });
         await _shot(tester, app(p, night, KartOturumuScreen(baslik: 'Bugünün kartları', deste: deste)), size, '${d}_4_kaydir_$g', then: () async {
           final gesture = await tester.startGesture(tester.getCenter(find.byKey(const ValueKey('kart-alan'))));
-          await gesture.moveBy(const Offset(90, -10));
-          await tester.pump();
-          await gesture.moveBy(const Offset(40, 0));
-          await tester.pump();
+          for (var i = 0; i < 7; i++) {
+            await gesture.moveBy(const Offset(20, -1));
+            await tester.pump();
+          }
         });
         p = _demo();
         await _shot(tester, app(p, night, KartOturumuScreen(baslik: 'Keşfet', deste: HapDeste.kesfet(p, 30), sonsuz: true)), size, '${d}_5_kesfet_$g');
