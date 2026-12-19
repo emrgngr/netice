@@ -16,6 +16,7 @@ import '../core/content.dart';
 import '../core/library.dart';
 import '../core/mevzuat.dart';
 import '../core/models.dart';
+import '../core/pro.dart';
 import '../core/quick_answer.dart';
 import '../core/kolluk_kutuphane.dart';
 import '../core/kolluk_sozluk.dart';
@@ -59,6 +60,7 @@ import 'netice_kolluk_screen.dart';
 import 'security_screen.dart';
 import 'share_card.dart';
 import 'shell.dart';
+import 'other_sites.dart';
 import 'social_links.dart';
 import 'pdf_export_sheet.dart';
 import 'theme.dart';
@@ -616,6 +618,8 @@ class _AppMenuDrawerState extends State<AppMenuDrawer> {
                     padding: const EdgeInsets.all(20),
                     child: Text(tr('Menüde bulunamadı. Yukarıdan konu ve sorularda ara.'), style: TextStyle(color: c.sub)),
                   ),
+                // Diğer sitelerimiz (Çook Tatlı Hayat, SepetMix); Pro'da yok.
+                if (_q.text.trim().isEmpty) OtherSitesMenu(hidden: SinavPro.instance.adFree),
                 const SizedBox(height: 12),
                 const SocialLinks(showTitle: false, size: 30),
               ]),
