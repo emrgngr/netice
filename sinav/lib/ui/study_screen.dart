@@ -34,7 +34,9 @@ class StudyScreen extends StatelessWidget {
             icon: const Icon(Icons.headphones_rounded),
           ),
           if (subjects.isNotEmpty) IconButton(tooltip: tr('PDF olarak al / paylaş'), onPressed: () => PdfExport.exam(context, p.activeExam), icon: const Icon(Icons.picture_as_pdf_outlined)),
-          TextButton.icon(onPressed: () => ExamPicker.open(context), icon: const Icon(Icons.swap_horiz_rounded), label: Text(p.exam.name)),
+          TextButton.icon(onPressed: () => ExamPicker.open(context), icon: const Icon(Icons.swap_horiz_rounded), label: ConstrainedBox(
+                  constraints: BoxConstraints(maxWidth: MediaQuery.sizeOf(context).width * .36),
+                  child: FitText(p.exam.name, maxLines: 2, minScale: 0.7))),
           const SizedBox(width: 8),
         ],
       ),

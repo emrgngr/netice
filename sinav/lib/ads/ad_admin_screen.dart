@@ -772,7 +772,8 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                   initialValue: s.whatsapp,
                   keyboardType: TextInputType.phone,
                   decoration: const InputDecoration(
-                    labelText: 'WhatsApp numarası (isteğe bağlı)',
+                    labelText: 'WhatsApp numarası',
+                    helperText: 'İsteğe bağlı',
                     hintText: '905xxxxxxxxx', hintMaxLines: 8,
                     prefixIcon: Icon(Icons.chat_rounded),
                     border: OutlineInputBorder(),
@@ -2152,7 +2153,8 @@ class _AdEditScreenState extends State<AdEditScreen> {
               TextField(
                 controller: _name,
                 decoration: const InputDecoration(
-                  labelText: 'Reklam / firma adı (yalnızca siz görürsünüz)',
+                  labelText: 'Reklam / firma adı',
+                  helperText: 'Yalnızca siz görürsünüz',
                   border: OutlineInputBorder(),
                 ),
               ),

@@ -95,7 +95,7 @@ class SecurityScreen extends StatelessWidget {
         Wrap(spacing: 8, runSpacing: 8, children: [
           for (final e in secExams)
             ChoiceChip(
-              label: Text(e.name),
+              label: Text(e.name, softWrap: true, maxLines: 3, overflow: TextOverflow.visible),
               selected: p.activeExam == e.id,
               showCheckmark: false,
               selectedColor: c.btn,
