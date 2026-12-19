@@ -2,10 +2,12 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/kolluk_vaka.dart';
 import '../core/kolluk_tutanak.dart' show kollukTutanakAdi;
+import '../core/lesson.dart';
 import '../core/search.dart' show foldSearch, searchWords;
 import '../l10n/l10n.dart';
 import 'kolluk_araclar.dart' show kollukTutanakAc;
 import 'kolluk_kutuphane_screen.dart';
+import 'pdf_export_sheet.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -171,6 +173,35 @@ IconData _simge(String kategori) => switch (kategori) {
 
 /// Bir suçun (ya da [id] null ise "her olayda" ortak adımlarının) ayrıntısı.
 /// Satırlar işaretlenebilir kontrol listesidir (yalnız bu oturumda).
+/// Vaka rehberinin PDF'i: özet, suçlar ve maddeleri, soruşturma koşulu,
+/// uzlaştırma, bölüm bölüm işaretlenecek adımlar ve dayanakları.
+List<LessonBlock> vakaPdf(KollukVaka? v, {bool ortak = false}) {
+  final bolumler = v == null ? vakaOrtakAdimlar : v.bolumler;
+  List<String> satir(VakaAdim a) => ['☐', a.metin, a.dayanak == null ? '' : '*${vakaDayanakAdi(a.dayanak!)}*'];
+  return [
+    LPara(v?.ozet ?? tr('Hangi suç olursa olsun ilk müdahaleden savcılığa bildirime kadar geçerli adımlar.')),
+    if (v != null) ...[
+      if (v.suclar.isNotEmpty) LList([for (final s in v.suclar) '**${s.ad}** · ${vakaDayanakAdi(s.madde)}'], false),
+      LBox(BoxKind.bilgi, tr('Soruşturma koşulu'), [LPara(v.sikayet)], const []),
+      LBox(BoxKind.akilda, tr('Uzlaştırma (CMK m. 253)'), [LPara(v.uzlasma)], const []),
+    ],
+    for (final (i, b) in bolumler.indexed) ...[
+      LHeading('${i + 1}. ${tr(b.baslik)}', 2),
+      LTable(['☐', tr('Adım'), tr('Dayanak')], [
+        if (ortak && v != null)
+          for (final o in vakaOrtakAdimlar.where((o) => o.baslik == b.baslik))
+            for (final a in o.adimlar) satir(a),
+        for (final a in b.adimlar) satir(a),
+      ]),
+    ],
+    if (v != null && v.tutanaklar.isNotEmpty) ...[
+      LHeading(tr('İlgili tutanak taslakları'), 2),
+      LList([for (final id in v.tutanaklar) ?kollukTutanakAdi(id)], false),
+    ],
+    LBox(BoxKind.dikkat, '', [LPara(tr('Bilgilendirme amaçlıdır. Kesin işlem için güncel resmî metin, Cumhuriyet savcısının ve amirinin talimatı esastır.'))], const []),
+  ];
+}
+
 class KollukVakaDetay extends StatefulWidget {
   final String? id;
   const KollukVakaDetay({super.key, required this.id});
@@ -196,7 +227,9 @@ class _KollukVakaDetayState extends State<KollukVakaDetay> {
     return Scaffold(
       appBar: AppBar(
         title: Text(v?.ad ?? tr('Her olayda: temel adımlar')),
-        actions: [if (isaret.isNotEmpty) IconButton(tooltip: tr('İşaretleri temizle'), onPressed: () => setState(isaret.clear), icon: const Icon(Icons.restart_alt_rounded))],
+        actions: [
+          PdfButton(onPressed: () => PdfExport.document(context, v?.ad ?? tr('Her olayda: temel adımlar'), vakaPdf(v, ortak: _ortak), subtitle: v?.kategori ?? '')),
+          if (isaret.isNotEmpty) IconButton(tooltip: tr('İşaretleri temizle'), onPressed: () => setState(isaret.clear), icon: const Icon(Icons.restart_alt_rounded))],
       ),
       body: PageBody(
         max: 900,

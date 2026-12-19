@@ -7,6 +7,7 @@
 library;
 
 import '../l10n/l10n.dart';
+import 'lesson.dart';
 
 class KollukTutanakSablon {
   final String id;
@@ -70,6 +71,23 @@ class KollukTutanakSablon {
       '',
       for (final r in imza) '$r: ${_imzaAlani(r) == null ? '……………' : a(_imzaAlani(r)!)}    ${tr('İmza')}: ……………',
     ].join('\n');
+  }
+
+  /// PDF çıktısı: alanlar kalın etiketli, metin paragraf paragraf, sonda
+  /// imza tablosu (Görevi · Ad soyad · İmza). Boş alanlar doldurulacak çizgi.
+  List<LessonBlock> pdfBloklari(Map<String, String> v, {String birim = ''}) {
+    String a(String k) => (v[k] ?? '').trim().isEmpty ? '……………………………' : v[k]!.trim();
+    return [
+      if (birim.trim().isNotEmpty) LPara('**${tr('Düzenleyen birim')}:** ${birim.trim()}'),
+      LBox(BoxKind.dayanak, '', [LPara(dayanak)], const []),
+      for (final k in alanlar) LPara('**$k:** ${a(k)}'),
+      for (final p in govde) LPara(p),
+      LPara(kapanis ?? tr('İşbu tutanak olay yerinde/birimde düzenlenmiş, birlikte okunarak imza altına alınmıştır.')),
+      if (imza.isNotEmpty)
+        LTable([tr('Görevi'), tr('Ad soyad'), tr('İmza')], [
+          for (final r in imza) [r, _imzaAlani(r) == null ? '' : (v[_imzaAlani(r)!] ?? '').trim(), '\n\n'],
+        ]),
+    ];
   }
 }
 

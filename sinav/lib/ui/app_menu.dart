@@ -300,7 +300,7 @@ List<MenuGroup> _kollukMenu(BuildContext context) {
       MenuEntry(Icons.headphones_rounded, tr('Notlarım ve podcast'), tr('Kendi notların, özetler, dinlediğin konular'), _to(const LibraryScreen()),
           keywords: 'podcast dinle ses not özet pdf'),
       MenuEntry(Icons.picture_as_pdf_outlined, tr('PDF çıktısı al'), tr('Konu, test ve hap bilgileri PDF olarak yazdır ya da paylaş'),
-          (c) => PdfExport.exam(c, ProgressScope.read(c).activeExam), keywords: 'pdf yazdır çıktı paylaş'),
+          (c) => PdfExport.exam(c, ProgressScope.read(c).activeExam), keywords: 'pdf yazdır çıktı paylaş indir kaydet önizle'),
     ]),
     MenuGroup(Icons.military_tech_rounded, tr('Sınav, terfi ve kariyer'), [
       MenuEntry(Icons.inventory_2_outlined, tr('Kolluk soru bankası'), tr('Karma test, 50 soruluk prova, kanun numarası testi'), sekme(KollukSekme.soru),

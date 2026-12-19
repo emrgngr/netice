@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:printing/printing.dart';
 
 import '../core/content.dart';
+import '../core/lesson.dart';
 import '../core/mevzuat.dart';
 import '../core/models.dart';
 import '../core/pdf_export.dart';
@@ -14,14 +15,18 @@ import '../l10n/l10n.dart';
 import 'pro_deger_ui.dart';
 import 'pro_screen.dart';
 import 'theme.dart';
+import 'zoom_view.dart';
 
 /// Neyin PDF'i alınıyor: sheet buna göre seçenek gösterir.
-enum PdfMode { topic, exam, haps, questions, result }
+enum PdfMode { topic, topics, exam, haps, questions, result, doc }
 
-/// "PDF olarak al / paylaş" penceresi: içerik seçimi, sonra Paylaş, Yazdır ya da Kaydet.
+/// "PDF olarak al / paylaş" penceresi: içerik seçimi, sonra Paylaş, Önizle,
+/// Yazdır ya da İndir (Netice'deki gibi).
 ///
 /// Her yerden tek satırla açılır:
 ///   PdfExport.topic(context, topic)
+///   PdfExport.topics(context, title, topics)   (bir bölüm, ders ya da görev yolu)
+///   PdfExport.document(context, title, blocks) (tutanak, kontrol listesi, resmî metin…)
 ///   PdfExport.exam(context, examId)
 ///   PdfExport.haps(context, title, haps)
 ///   PdfExport.questions(context, title, questions)
@@ -34,6 +39,20 @@ class PdfExport {
         subtitle: Content.subjectOfTopic(t.id)?.name ?? '',
         topics: [t],
       );
+
+  /// Birden çok konu (ders, bölüm, görev yolu, arama sonucu): her konunun
+  /// anlatımı, hap bilgileri ve soruları; başta içindekiler.
+  static Future<void> topics(BuildContext context, String title, List<Topic> topics, {String subtitle = ''}) => _open(
+        context,
+        topics.length == 1 ? PdfMode.topic : PdfMode.topics,
+        title: title,
+        subtitle: subtitle,
+        topics: topics,
+      );
+
+  /// Serbest belge: başlık, paragraf, madde, tablo ve kutulardan oluşan metin.
+  static Future<void> document(BuildContext context, String title, List<LessonBlock> blocks, {String subtitle = ''}) =>
+      _open(context, PdfMode.doc, title: title, subtitle: subtitle, blocks: blocks);
 
   static Future<void> exam(BuildContext context, String examId) {
     final e = Content.exam(examId);
@@ -59,6 +78,7 @@ class PdfExport {
     List<Question> questions = const [],
     List<int?>? answers,
     String? examId,
+    List<LessonBlock> blocks = const [],
   }) =>
       showModalBottomSheet(
         context: context,
@@ -75,6 +95,7 @@ class PdfExport {
           questions: questions,
           answers: answers,
           examId: examId,
+          blocks: blocks,
         ),
       );
 }
@@ -87,6 +108,7 @@ class _PdfSheet extends StatefulWidget {
   final List<Question> questions;
   final List<int?>? answers;
   final String? examId;
+  final List<LessonBlock> blocks;
   const _PdfSheet({
     required this.mode,
     required this.title,
@@ -96,6 +118,7 @@ class _PdfSheet extends StatefulWidget {
     required this.questions,
     required this.answers,
     required this.examId,
+    required this.blocks,
   });
 
   @override
@@ -112,7 +135,8 @@ class _PdfSheetState extends State<_PdfSheet> {
 
   PdfMode get mode => widget.mode;
   bool get isExam => mode == PdfMode.exam;
-  bool get isTopic => mode == PdfMode.topic;
+  bool get isTopic => mode == PdfMode.topic || mode == PdfMode.topics;
+  bool get isDoc => mode == PdfMode.doc;
   bool get isList => mode == PdfMode.questions || mode == PdfMode.result;
 
   List<Subject> get _examSubjects => widget.examId == null ? const [] : Content.subjectsOf(widget.examId!);
@@ -124,6 +148,9 @@ class _PdfSheetState extends State<_PdfSheet> {
       // Sınavın tamamı: anlatım çok uzun olur; varsayılan özet + hap + konu başına 10 soru.
       PdfMode.exam => PdfOptions(lesson: false, summary: true, questionLimit: 10),
       PdfMode.topic => PdfOptions(questionLimit: 20),
+      // Birden çok konu: anlatım uzun olabilir ama istenen budur; konu başına 10 soru.
+      PdfMode.topics => PdfOptions(questionLimit: widget.topics.length > 30 ? 5 : 10),
+      PdfMode.doc => PdfOptions(questions: false, haps: false, answerKey: false, explanations: false),
       PdfMode.haps => PdfOptions(questions: false),
       PdfMode.questions => PdfOptions(),
       PdfMode.result => PdfOptions(answerKey: false),
@@ -179,6 +206,7 @@ class _PdfSheetState extends State<_PdfSheet> {
         haps: mode == PdfMode.haps ? widget.haps : const [],
         questions: isList ? _listQuestions : const [],
         answers: mode == PdfMode.result ? widget.answers : null,
+        blocks: isDoc ? widget.blocks : const [],
       );
       final bytes = await buildStudyPdf(req, opt);
       await kota.kullan();
@@ -240,13 +268,16 @@ class _PdfSheetState extends State<_PdfSheet> {
 
   Future<void> _save() async {
     final b = await _build();
-    if (b == null) return;
-    try {
-      final path = await FilePicker.saveFile(fileName: '$_fileName.pdf', bytes: b, mimeType: 'application/pdf');
-      if (path != null && mounted) _toast(tr('Kaydedildi.'));
-    } catch (_) {
-      if (mounted) _toast(tr('Kaydedilemedi.'));
-    }
+    if (b == null || !mounted) return;
+    await pdfIndir(context, b, '$_fileName.pdf');
+  }
+
+  /// Uygulama içinde sayfa sayfa, yakınlaştırılabilir önizleme; oradan da
+  /// Paylaş, Yazdır ve İndir.
+  Future<void> _preview() async {
+    final b = await _build();
+    if (b == null || !mounted) return;
+    await Navigator.of(context).push(MaterialPageRoute(builder: (_) => PdfOnizlemeScreen(title: widget.title, fileName: '$_fileName.pdf', bytes: b)));
   }
 
   @override
@@ -292,7 +323,7 @@ class _PdfSheetState extends State<_PdfSheet> {
     ].join(' · ');
     // Çok büyük belge cihazı yorar: en çok 5.000 soru / 400 konu.
     final tooBig = qCount > 5000 || topics.length > 400;
-    final none = topics.isEmpty && !isList && mode != PdfMode.haps;
+    final none = topics.isEmpty && !isList && mode != PdfMode.haps && !(isDoc && widget.blocks.isNotEmpty);
 
     return Padding(
       padding: EdgeInsets.only(bottom: MediaQuery.viewInsetsOf(context).bottom),
@@ -340,7 +371,7 @@ class _PdfSheetState extends State<_PdfSheet> {
             sw(tr('Hap bilgiler'), opt.haps, (x) => opt.haps = x),
             sw(tr('Sorular'), opt.questions, (x) => opt.questions = x),
             if (opt.questions) ...[
-              label(isExam ? tr('KONU BAŞINA SORU') : tr('SORU SAYISI')),
+              label(isExam || mode == PdfMode.topics ? tr('KONU BAŞINA SORU') : tr('SORU SAYISI')),
               Wrap(spacing: 8, runSpacing: 8, children: [
                 for (final n in const [5, 10, 20, 50, 100, 0])
                   chip(n == 0 ? tr('Tümü') : '$n', opt.questionLimit == n, () => opt.questionLimit = n),
@@ -357,6 +388,10 @@ class _PdfSheetState extends State<_PdfSheet> {
               for (final n in const [20, 40, 100, 200, 500, 0])
                 if (n == 0 || n < widget.questions.length) chip(n == 0 ? tr('Tümü ({0})', [widget.questions.length]) : '$n', limit == n, () => limit = n),
             ]),
+          ],
+          if (isDoc) ...[
+            const SizedBox(height: 10),
+            Text(tr('Metnin tamamı, başlıkları ve dayanaklarıyla A4 sayfalara dizilir.'), style: TextStyle(color: c.sub, height: 1.35)),
           ],
           if (qCount > 0 && mode != PdfMode.haps) ...[
             label(tr('CEVAPLAR')),
@@ -428,19 +463,30 @@ class _PdfSheetState extends State<_PdfSheet> {
             Row(children: [
               Expanded(
                 child: OutlinedButton.icon(
+                  key: const ValueKey('pdf-onizle'),
+                  onPressed: none || tooBig ? null : _preview,
+                  style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(48), foregroundColor: c.ink),
+                  icon: const Icon(Icons.visibility_outlined),
+                  label: Text(tr('Önizle')),
+                ),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: OutlinedButton.icon(
                   onPressed: none || tooBig ? null : _print,
                   style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(48), foregroundColor: c.ink),
                   icon: const Icon(Icons.print_rounded),
                   label: Text(tr('Yazdır')),
                 ),
               ),
-              const SizedBox(width: 10),
+              const SizedBox(width: 8),
               Expanded(
                 child: OutlinedButton.icon(
+                  key: const ValueKey('pdf-indir'),
                   onPressed: none || tooBig ? null : _save,
                   style: OutlinedButton.styleFrom(minimumSize: const Size.fromHeight(48), foregroundColor: c.ink),
                   icon: const Icon(Icons.download_rounded),
-                  label: Text(tr('Kaydet')),
+                  label: Text(tr('İndir')),
                 ),
               ),
             ]),
@@ -462,5 +508,78 @@ extension on Topic {
         haps: haps,
         questions: validQuestions(questions),
         source: source,
+      );
+}
+
+/// PDF'i cihaza indirir (Android/iOS'ta konum seçilir, bilgisayarda
+/// "Farklı kaydet" penceresi açılır).
+Future<void> pdfIndir(BuildContext context, Uint8List bytes, String fileName) async {
+  final m = ScaffoldMessenger.of(context);
+  try {
+    final path = await FilePicker.saveFile(fileName: fileName, bytes: bytes, mimeType: 'application/pdf');
+    if (path != null) m.showSnackBar(SnackBar(content: Text(tr('PDF indirildi.'))));
+  } catch (_) {
+    m.showSnackBar(SnackBar(content: Text(tr('PDF indirilemedi.'))));
+  }
+}
+
+/// Hazır PDF'in uygulama içi önizlemesi: sayfalar ekrana geldikçe çizilir
+/// (yüzlerce sayfalık belgede de bellek dolmaz); iki parmakla, Ctrl + tekerlek
+/// ya da köşedeki düğmelerle yakınlaştırılır. Altta Yazdır, Paylaş, İndir.
+class PdfOnizlemeScreen extends StatelessWidget {
+  final String title;
+  final String fileName;
+  final Uint8List bytes;
+  const PdfOnizlemeScreen({super.key, required this.title, required this.fileName, required this.bytes});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(title, maxLines: 1, overflow: TextOverflow.ellipsis),
+        actions: [
+          Builder(
+            builder: (btn) => IconButton(
+              tooltip: tr('Paylaş'),
+              icon: const Icon(Icons.ios_share_rounded),
+              onPressed: () {
+                final box = btn.findRenderObject() as RenderBox?;
+                Printing.sharePdf(bytes: bytes, filename: fileName, subject: title, bounds: box == null ? null : box.localToGlobal(Offset.zero) & box.size);
+              },
+            ),
+          ),
+          IconButton(tooltip: tr('İndir'), icon: const Icon(Icons.download_rounded), onPressed: () => pdfIndir(context, bytes, fileName)),
+          const SizedBox(width: 4),
+        ],
+      ),
+      body: ZoomPdfPreview(
+        makePdf: (_) async => bytes,
+        pdfFileName: fileName,
+        maxPageWidth: 820,
+        onDownload: () => pdfIndir(context, bytes, fileName),
+        scrollViewDecoration: BoxDecoration(color: c.bg),
+        pageDecoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(6),
+          boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: .18), blurRadius: 18, offset: const Offset(0, 6))],
+        ),
+        actionBarTheme: PdfActionBarTheme(backgroundColor: c.dark ? c.card : const Color(0xFF0F1B3D), iconColor: Colors.white),
+      ),
+    );
+  }
+}
+
+/// Üst çubukta "PDF olarak al / paylaş" düğmesi (her ekranda aynı simge).
+class PdfButton extends StatelessWidget {
+  final VoidCallback onPressed;
+  const PdfButton({super.key, required this.onPressed});
+
+  @override
+  Widget build(BuildContext context) => IconButton(
+        key: key ?? const ValueKey('pdf-al'),
+        tooltip: tr('PDF olarak al / paylaş'),
+        onPressed: onPressed,
+        icon: const Icon(Icons.picture_as_pdf_outlined),
       );
 }

@@ -12,7 +12,9 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../core/content.dart';
 import '../core/kolluk_kutuphane.dart';
+import '../core/lesson.dart';
 import '../l10n/l10n.dart';
+import 'pdf_export_sheet.dart';
 import 'theme.dart';
 import 'topic_screen.dart';
 import 'widgets.dart';
@@ -633,6 +635,33 @@ class _MevzuatKarti extends StatelessWidget {
 // ---------------------------------------------------------------------------
 
 /// Bir mevzuatın tam metni: künye, içindekiler, metinde bul, madde madde.
+/// Resmî metnin PDF'i: giriş, bölüm başlıkları, madde madde tam metin ve
+/// kaynak bilgisi (yürürlükteki metin, alındığı gün).
+List<LessonBlock> mevzuatPdf(KMevzuat m, List<KMadde> maddeler) {
+  final out = <LessonBlock>[
+    LBox(BoxKind.dayanak, '', [
+      LPara([
+        if (m.rg != null) '${tr('Resmî Gazete')}: ${fmtDate(m.rg!)}${m.rgSayi.isNotEmpty ? ' · ${m.rgSayi}' : ''}',
+        if (m.gun != null) '${tr('Metnin alındığı gün')}: ${fmtDate(m.gun!)}',
+        if (m.url.isNotEmpty) m.url,
+      ].join('\n')),
+    ], const []),
+    for (final g in m.giris) LPara(g),
+  ];
+  var bolum = -1;
+  for (final x in maddeler) {
+    if (x.bolum != bolum && x.bolum >= 0 && x.bolum < m.bolumler.length) {
+      bolum = x.bolum;
+      final b = m.bolumler[bolum];
+      out.add(LHeading(b.ad, b.duzey == 0 ? 1 : 2));
+    }
+    final baslik = x.baslik.trim();
+    out.add(LHeading(baslik.isEmpty ? x.etiket : '${x.etiket} – $baslik', 3));
+    out.add(LPara(x.mulga ? '*${x.metin}*' : x.metin));
+  }
+  return out;
+}
+
 class KollukMevzuatScreen extends StatefulWidget {
   final KMevzuat mevzuat;
   final int? madde;
@@ -776,6 +805,10 @@ class _OkuyucuState extends State<KollukMevzuatScreen> {
             onPressed: () => setState(() => _bulAcik = !_bulAcik),
           ),
           IconButton(key: const ValueKey('okuyucu-icindekiler'), tooltip: tr('İçindekiler'), icon: const Icon(Icons.toc_rounded), onPressed: _icindekiler),
+          PdfButton(
+            key: const ValueKey('okuyucu-pdf'),
+            onPressed: () => PdfExport.document(context, m.ad, mevzuatPdf(m, _maddeler), subtitle: [m.turAdi, if (m.no.isNotEmpty) m.no].join(' · ')),
+          ),
           PopupMenuButton<String>(
             onSelected: (v) {
               switch (v) {

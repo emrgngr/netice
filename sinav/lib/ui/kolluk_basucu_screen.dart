@@ -8,11 +8,13 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/content.dart';
 import '../core/kolluk_basucu.dart';
+import '../core/lesson.dart';
 import '../core/models.dart';
 import '../core/search.dart';
 import '../l10n/l10n.dart';
 import 'hap_screen.dart';
 import 'kolluk_rehber_screen.dart';
+import 'pdf_export_sheet.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'topic_screen.dart';
@@ -111,6 +113,33 @@ class KollukTeskilatlarSekmesi extends StatelessWidget {
   }
 }
 
+/// "Sık yapılan hatalar" ve "Doğru bilinen yanlışlar" PDF bölümleri.
+List<LessonBlock> hatalarPdf(List<KollukHata> hatalar, List<YanlisBilinen> yanlislar) => [
+      if (hatalar.isNotEmpty) ...[
+        LHeading(tr('Sık yapılan hatalar'), 2),
+        for (final h in hatalar)
+          LBox(BoxKind.dikkat, h.baslik, [LPara('**${tr('Hata')}:** ${h.hata}'), LPara('**${tr('Doğrusu')}:** ${h.dogru}'), LPara('*${h.dayanak}*')], const []),
+      ],
+      if (yanlislar.isNotEmpty) ...[
+        LHeading(tr('Doğru bilinen yanlışlar'), 2),
+        LTable([tr('Yanlış'), tr('Doğru'), tr('Dayanak')], [for (final y in yanlislar) [y.yanlis, y.dogru, '*${y.dayanak}*']]),
+      ],
+    ];
+
+/// Teşkilat kartının PDF'i.
+List<LessonBlock> teskilatPdf(KollukTeskilat t, List<KollukHata> hatalar, List<YanlisBilinen> yanlislar) => [
+      LPara(t.ozet),
+      LBox(BoxKind.bilgi, tr('Bağlı olduğu makam'), [LPara(t.bagli)], const []),
+      LHeading(tr('Görev alanı'), 2),
+      LPara(t.gorevAlani),
+      LHeading(tr('Temel görev ve yetkiler'), 2),
+      LList(t.yetkiler, false),
+      LHeading(tr('Temel mevzuat'), 2),
+      LList(t.mevzuat, false),
+      if (t.konuListesi.isNotEmpty) ...[LHeading(tr('İlgili konular'), 2), LList([for (final k in t.konuListesi) k.title], false)],
+      ...hatalarPdf(hatalar, yanlislar),
+    ];
+
 class TeskilatDetayScreen extends StatelessWidget {
   final KollukTeskilat teskilat;
   const TeskilatDetayScreen({super.key, required this.teskilat});
@@ -132,7 +161,9 @@ class TeskilatDetayScreen extends StatelessWidget {
           ]),
         );
     return Scaffold(
-      appBar: AppBar(title: Text(t.ad)),
+      appBar: AppBar(title: Text(t.ad), actions: [
+        PdfButton(onPressed: () => PdfExport.document(context, t.ad, teskilatPdf(t, hatalar, yanlislar), subtitle: t.bagli)),
+      ]),
       body: PageBody(max: 900, children: [
         SCard(
           gradient: heroGradient(c),
@@ -456,7 +487,14 @@ class KollukHatalarScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        appBar: AppBar(title: Text(tr('Hatalar ve yanlışlar'))),
+        appBar: AppBar(title: Text(tr('Hatalar ve yanlışlar')), actions: [
+          PdfButton(
+            onPressed: () => PdfExport.document(context, tr('Hatalar ve yanlışlar'), hatalarPdf(
+              [for (final h in kollukHatalari) if (h.ilgili(teskilat)) h],
+              [for (final y in yanlisBilinenler) if (y.ilgili(teskilat)) y],
+            )),
+          ),
+        ]),
         body: KollukHatalarSekmesi(teskilat: teskilat, bolum: bolum),
       );
 }

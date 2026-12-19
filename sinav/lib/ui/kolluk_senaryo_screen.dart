@@ -1,8 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../core/kolluk_senaryo.dart';
+import '../core/models.dart';
 import '../l10n/l10n.dart';
 import 'kolluk_kutuphane_screen.dart';
+import 'pdf_export_sheet.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -26,7 +28,11 @@ class _KollukSenaryoScreenState extends State<KollukSenaryoScreen> {
     final c = context.c;
     final adim = kollukSenaryolari.fold<int>(0, (a, s) => a + s.adimlar.length);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Saha senaryoları'))),
+      appBar: AppBar(title: Text(tr('Saha senaryoları')), actions: [
+        PdfButton(
+          onPressed: () => PdfExport.questions(context, tr('Saha senaryoları'), [for (final x in kollukSenaryolari) ...senaryoSorulari(x, olayIle: true)]),
+        ),
+      ]),
       body: PageBody(max: 900, children: [
         SCard(
           key: const ValueKey('senaryo-ust'),
@@ -92,6 +98,24 @@ class _KollukSenaryoScreenState extends State<KollukSenaryoScreen> {
 }
 
 /// Tek senaryo: olay, adım adım karar, açıklama ve dayanak.
+/// Senaryonun adımları PDF'te soru olur: doğru seçenek cevap anahtarında,
+/// açıklama ve dayanak madde çözümlerde. [olayIle]: ilk sorunun başında olay
+/// metni (birden çok senaryo tek belgede).
+List<Question> senaryoSorulari(KollukSenaryo s, {bool olayIle = false}) => [
+      for (final (i, a) in s.adimlar.indexed)
+        Question(
+          'senaryo_${s.id}_$i',
+          [
+            if (olayIle && i == 0) '**${tr(s.baslik)}** · *${tr(s.olay)}*\n\n',
+            tr(a.soru),
+          ].join(),
+          [for (final x in a.secenekler) tr(x.metin)],
+          a.secenekler.indexWhere((x) => x.dogru).clamp(0, a.secenekler.length - 1),
+          [for (final x in a.secenekler) if (x.dogru) tr(x.aciklama)].join(' '),
+          source: '${senaryoKaynakAdlari[a.kanun] ?? a.kanun} ${a.madde}',
+        ),
+    ];
+
 class KollukSenaryoOyna extends StatefulWidget {
   final KollukSenaryo senaryo;
   const KollukSenaryoOyna({super.key, required this.senaryo});
@@ -139,7 +163,9 @@ class _KollukSenaryoOynaState extends State<KollukSenaryoOyna> {
   Widget build(BuildContext context) {
     final c = context.c;
     return Scaffold(
-      appBar: AppBar(title: Text(tr(s.baslik))),
+      appBar: AppBar(title: Text(tr(s.baslik)), actions: [
+        PdfButton(onPressed: () => PdfExport.questions(context, tr(s.baslik), senaryoSorulari(s), subtitle: tr(s.olay))),
+      ]),
       body: PageBody(max: 820, children: [
         SCard(
           gradient: heroGradient(c),
