@@ -752,29 +752,16 @@ class _SearchScreenState extends State<SearchScreen> {
     }
   }
 
-  /// Netice Kolluk: sorgunun geçtiği en ilgili mevzuat maddeleri (en çok 6), milisaniyeler içinde.
-  List<SearchEntry> _maddeler(String text) {
-    if (!AppFlavor.kolluk || text.trim().length < 3) return const [];
+  /// Netice Kolluk: sorgunun geçtiği BÜTÜN mevzuat maddeleri (milisaniyeler içinde).
+  KAramaSonucu? _mevzuat;
+  int _ustSayi = 0;
+
+  KAramaSonucu? _mevzuatAra(String text) {
+    if (!AppFlavor.kolluk || text.trim().length < 2) return null;
     final k = KollukKutuphane.instance;
-    if (!k.hazir) return const [];
+    if (!k.hazir) return null;
     final r = k.ara(text);
-    return [
-      for (final h in r.isabetler.take(6))
-        () {
-          final m = k.mevzuat[h.madde.mevzuat];
-          final md = h.madde;
-          final baslik = '${m.gorunenKisa} m. ${md.no}${md.baslik.isEmpty ? '' : ' · ${md.baslik}'}';
-          final metin = md.metin;
-          var bas = h.yerler.isEmpty ? 0 : (h.yerler.first - 40).clamp(0, metin.length);
-          if (bas > 0) {
-            final sp = metin.indexOf(' ', bas);
-            if (sp > 0 && sp - bas < 20) bas = sp + 1;
-          }
-          final ozet = '${bas > 0 ? '…' : ''}${metin.substring(bas, (bas + 180).clamp(0, metin.length))}'.replaceAll(RegExp(r'\s+'), ' ');
-          return SearchEntry(SearchKind.madde, baslik, subtitle: ozet,
-              ref: MenuEntry(Icons.gavel_rounded, baslik, ozet, (c) => KollukMevzuatScreen.open(c, m, madde: md.sira, sorgu: text)));
-        }(),
-    ];
+    return r.isabetler.isEmpty ? null : r;
   }
 
   @override
@@ -814,12 +801,13 @@ class _SearchScreenState extends State<SearchScreen> {
     final local = [for (final e in runSearch(_index!, text, perKind: 8, limit: 48)) (e, e.score(words) ?? 0)];
     final sugs = _s.suggest(text, limit: 8);
     final worker = SearchWorker.instance;
-    final maddeler = _maddeler(text);
+    final mevzuat = _mevzuatAra(text);
     void show(List<(SearchEntry, double)> hits, QuickAnswer? quick) {
       final all = [...local, ...hits]..sort((a, b) => b.$2.compareTo(a.$2));
       // Netice Kolluk: önce en iyi özellik/vaka eşleşmeleri, hemen ardından resmî metindeki maddeler.
       final ust = [for (final (e, sc) in all.take(3)) if (e.kind == SearchKind.feature && sc >= 10) e];
-      _results = [...ust, ...maddeler, for (final (e, _) in all.take(48)) if (!ust.contains(e)) e];
+      _results = [...ust, for (final (e, _) in all.take(48)) if (!ust.contains(e)) e];
+      _ustSayi = ust.length;
       _quick = quick;
       _sugs = sugs;
       _ghost = SearchSuggest.completionOf(text, sugs);
@@ -830,6 +818,7 @@ class _SearchScreenState extends State<SearchScreen> {
       setState(() {
         _waiting = false;
         show(const [], null);
+        _mevzuat = null;
       });
       return;
     }
@@ -839,11 +828,15 @@ class _SearchScreenState extends State<SearchScreen> {
       setState(() {
         _waiting = true;
         show(const [], null);
+        _mevzuat = mevzuat;
       });
     } else {
       setState(() {
         _sugs = sugs;
         _ghost = SearchSuggest.completionOf(text, sugs);
+        // Mevzuat sonuçları soru bankasını beklemez: harf yazılır yazılmaz görünür.
+        _mevzuat = mevzuat;
+        if (_ustSayi > _results.length) _ustSayi = _results.length;
       });
     }
     worker.search(text, perKind: 8, limit: 48).then((r) {
@@ -851,6 +844,7 @@ class _SearchScreenState extends State<SearchScreen> {
       setState(() {
         _waiting = false;
         show(r.hits, r.quick);
+        _mevzuat = mevzuat;
       });
     });
   }
@@ -1026,7 +1020,14 @@ class _SearchScreenState extends State<SearchScreen> {
     final fieldStyle = TextStyle(color: c.ink, fontSize: 17);
     final rows = <Widget>[];
     SearchKind? last;
-    for (var i = 0; i < _results.length; i++) {
+    // Netice Kolluk: güçlü özellik eşleşmelerinden hemen sonra, yazılan ifadenin geçtiği bütün mevzuat.
+    final mevzuatYeri = _mevzuat == null ? -1 : math.min(_ustSayi, _results.length);
+    for (var i = 0; i <= _results.length; i++) {
+      if (i == mevzuatYeri) {
+        rows.add(KollukAramaPaneli(sonuc: _mevzuat!, git: _go));
+        last = null;
+      }
+      if (i == _results.length) break;
       final e = _results[i];
       if (e.kind != last) {
         last = e.kind;
@@ -1112,7 +1113,7 @@ class _SearchScreenState extends State<SearchScreen> {
       ),
       body: empty
           ? _start()
-          : _results.isEmpty && _quick == null && _sugs.isEmpty && !_waiting
+          : _results.isEmpty && _quick == null && _sugs.isEmpty && _mevzuat == null && !_waiting
               ? Center(
                   child: Padding(
                     padding: const EdgeInsets.all(24),
