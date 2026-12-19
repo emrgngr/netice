@@ -523,6 +523,820 @@
    ]
   },
   {
+   "id": "ude_fs_vorfahrt_technik",
+   "title": "Vorfahrt, Überholen, Abstand, Geschwindigkeit, Fahrzeugtechnik, Beleuchtung, Ladung und Anhänger",
+   "minutes": 12,
+   "kaynak": "Straßenverkehrs-Ordnung (StVO) §§ 1–10, 16, 17, 18, 20, 22, 26, 37; Fahrerlaubnis-Verordnung (FeV) § 6; Straßenverkehrs-Zulassungs-Ordnung (StVZO); Rahmenplan Fahrschulausbildung Klasse B (Sachgebiete Vorfahrt, Verkehrsregelungen, Geschwindigkeit, Abstand, Überholen, Technik, Beleuchtung, Ladung und Anhänger)",
+   "summary": [
+    [
+     "Rangfolge der Regelungen",
+     "Was gilt, wenn sich Regeln widersprechen? Weisungen von Polizeibeamten gehen vor, danach Lichtzeichen (Ampel), danach Verkehrszeichen, zuletzt die allgemeinen Vorfahrtregeln wie „rechts vor links“. Fällt die Ampel aus oder blinkt sie gelb, gelten die Verkehrszeichen (§ 37 StVO)."
+    ],
+    [
+     "Vorfahrt und Vorrang",
+     "Vorfahrt regelt, wer an Kreuzungen und Einmündungen zuerst fahren darf (§ 8 StVO); wer warten muss, zeigt das durch mäßige Geschwindigkeit. Vorrang regelt andere Situationen: Abbiegen (§ 9), Engstellen (§ 6), Fußgängerüberwege (§ 26), Linienbusse (§ 20). Bei abknickender Vorfahrt muss blinken, wer dem Verlauf der Vorfahrtstraße folgt."
+    ],
+    [
+     "Abbiegen",
+     "Linksabbieger lassen entgegenkommende Rechtsabbieger und Geradeausfahrer durch. Einander entgegenkommende Linksabbieger biegen in der Regel voreinander ab. Fußgängern muss man beim Abbiegen besondere Rücksicht nehmen und notfalls warten; Rad Fahrende auf Radwegen in gleicher Richtung haben Vorrang."
+    ],
+    [
+     "Überholen",
+     "Überholt wird links; nur wer ausreichend Sicht hat, deutlich schneller ist und andere nicht gefährdet, darf überholen. Seitenabstand zu Fußgängern, Rad- und E-Scooter-Fahrenden innerorts mindestens 1,5 m, außerorts 2 m. Schienenfahrzeuge und eingeordnete Linksabbieger werden rechts überholt; an Fußgängerüberwegen ist Überholen verboten."
+    ],
+    [
+     "Abstand",
+     "Der Abstand muss so groß sein, dass man auch bei plötzlichem Bremsen des Vordermanns anhalten kann (§ 4 StVO). Faustregeln außerorts: „halber Tacho“ in Metern oder mindestens zwei Sekunden. Bei Nässe, Glätte, Dunkelheit oder schlechter Sicht muss der Abstand größer sein."
+    ],
+    [
+     "Geschwindigkeit und Anhalteweg",
+     "Man darf nur so schnell fahren, dass man innerhalb der übersehbaren Strecke halten kann, auf schmalen Straßen innerhalb der Hälfte. Faustformeln: Reaktionsweg (v : 10) · 3, Bremsweg (v : 10)², Gefahrbremsung (v : 10)² : 2; Anhalteweg = Reaktionsweg + Bremsweg. Der Bremsweg wächst mit dem Quadrat der Geschwindigkeit."
+    ],
+    [
+     "Fahrzeugtechnik",
+     "Rote Warnleuchten (z. B. Öldruck, Bremse) bedeuten: sofort anhalten. Bremsflüssigkeit nimmt Wasser auf und muss regelmäßig gewechselt werden; lange Bergabfahrten mit Dauerbremsung führen zu Fading. ABS hält das Fahrzeug lenkbar, ESP bremst einzelne Räder gezielt, um Schleudern zu verhindern. Reifendruck richtet sich nach Beladung und Herstellerangabe."
+    ],
+    [
+     "Beleuchtung",
+     "Bei Dämmerung, Dunkelheit und schlechter Sicht ist die vorgeschriebene Beleuchtung einzuschalten; Tagfahrlicht reicht dann nicht. Fernlicht muss bei Gegenverkehr und dichtem Hinterherfahren abgeblendet werden. Die Nebelschlussleuchte ist nur bei Sichtweite unter 50 m durch Nebel erlaubt; Leuchtzeichen nur außerorts zum Ankündigen des Überholens oder bei Gefahr."
+    ],
+    [
+     "Ladung",
+     "Ladung ist so zu sichern, dass sie auch bei Vollbremsung oder plötzlichem Ausweichen nicht verrutscht, herabfällt oder vermeidbaren Lärm erzeugt (§ 22 StVO). Nach hinten darf sie bis 1,5 m hinausragen (auf Strecken bis 100 km bis 3 m); ragt sie mehr als 1 m über die Rückstrahler hinaus, ist sie kenntlich zu machen."
+    ],
+    [
+     "Anhänger und Klasse B",
+     "Mit Klasse B darf man Kfz bis 3500 kg zulässiger Gesamtmasse mit höchstens acht Sitzplätzen außer dem Fahrersitz führen, dazu Anhänger bis 750 kg oder schwerere Anhänger, wenn der Zug höchstens 3500 kg wiegt. Mit Schlüsselzahl 96 sind Züge bis 4250 kg erlaubt, mit Klasse BE Anhänger bis 3500 kg. Pkw mit Anhänger: höchstens 80 km/h außerorts und auf der Autobahn (mit Tempo-100-Zulassung 100 km/h)."
+    ]
+   ],
+   "mustKnow": [
+    "Rangfolge: Polizeibeamte > Ampel > Verkehrszeichen > allgemeine Regeln (rechts vor links).",
+    "Abknickende Vorfahrt: Wer ihr folgt, blinkt; gegenüber Wartepflichtigen gilt trotzdem Vorfahrt.",
+    "Linksabbieger warten auf Gegenverkehr; entgegenkommende Linksabbieger biegen voreinander ab (§ 9 Abs. 4 StVO).",
+    "Seitenabstand beim Überholen von Rad Fahrenden: innerorts 1,5 m, außerorts 2 m; an Fußgängerüberwegen nie überholen.",
+    "Schienenfahrzeuge und eingeordnete Linksabbieger werden rechts überholt.",
+    "Abstand außerorts: halber Tacho in Metern bzw. mindestens 2 Sekunden; 1 Sekunde entspricht v : 3,6 Metern.",
+    "Reaktionsweg (v:10)·3; Bremsweg (v:10)²; Gefahrbremsung halbiert den Bremsweg; 70 km/h → 70 m Anhalteweg.",
+    "Schmale Straße: Anhalten innerhalb der halben übersehbaren Strecke; Schneeketten höchstens 50 km/h.",
+    "Rote Kontrollleuchte = sofort anhalten; Fading bei Dauerbremsung bergab – kleinen Gang und Motorbremse nutzen.",
+    "Nebelschlussleuchte nur bei Sicht unter 50 m durch Nebel; Lichthupe nur außerorts zum Überholen oder bei Gefahr.",
+    "Ladung hinten: bis 1,5 m (≤ 100 km: 3 m); ab mehr als 1 m Überstand hellrote Fahne/Schild mind. 30 × 30 cm.",
+    "Klasse B: ≤ 3500 kg; Anhänger ≤ 750 kg oder Zug ≤ 3500 kg; B96 bis 4250 kg; BE Anhänger bis 3500 kg; Pkw mit Anhänger 80 km/h."
+   ],
+   "haps": [
+    {
+     "f": "Anhalteweg bei 70 km/h (normale Bremsung)?",
+     "b": "Reaktionsweg 21 m + Bremsweg 49 m = 70 m",
+     "hot": true
+    },
+    {
+     "f": "Welche Gespanne darf man mit Klasse B fahren?",
+     "b": "Anhänger bis 750 kg zGM immer; schwerer, wenn Zug-zGM ≤ 3500 kg; mit B96 bis 4250 kg; darüber BE.",
+     "hot": true
+    },
+    {
+     "f": "Rangfolge der Verkehrsregelungen?",
+     "b": "Polizei – Ampel – Verkehrszeichen – allgemeine Regeln"
+    },
+    {
+     "f": "Zwei Linksabbieger kommen sich entgegen?",
+     "b": "Voreinander (tangential) abbiegen, wenn Verkehrslage und Kreuzung es nicht anders erfordern."
+    },
+    {
+     "f": "Wann Nebelschlussleuchte?",
+     "b": "Nur bei Sichtweite unter 50 m durch Nebel – dann höchstens 50 km/h."
+    },
+    {
+     "f": "2-Sekunden-Regel in Metern?",
+     "b": "v : 3,6 · 2; bei 90 km/h also 50 m."
+    },
+    {
+     "f": "Ladung ragt 1,2 m nach hinten?",
+     "b": "Erlaubt (bis 1,5 m), aber mit hellroter Fahne/Schild mind. 30 × 30 cm kennzeichnen."
+    },
+    {
+     "f": "Anhänger pendelt – was tun?",
+     "b": "Gas weg, Lenkrad gerade halten, bei gerader Fahrt vorsichtig bremsen; nicht gegenlenken, nicht beschleunigen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Eine Ampel an einer Kreuzung zeigt Grün für Sie. Unter der Ampel steht Zeichen 205 „Vorfahrt gewähren“. Was gilt?",
+     "o": [
+      "Zeichen 205 geht vor; Sie müssen trotz Grün allen Querverkehr durchlassen.",
+      "Es gilt rechts vor links.",
+      "Sie müssen anhalten und dürfen erst nach einer Wartezeit fahren.",
+      "Sie müssen hupen, um den Querverkehr zu warnen.",
+      "Die Ampel geht vor; bei Grün dürfen Sie fahren, Zeichen 205 gilt nur, wenn die Ampel ausgeschaltet ist oder gelb blinkt."
+     ],
+     "a": 4,
+     "e": "Nach § 37 Abs. 1 StVO gehen Lichtzeichen den Vorrangregeln und Vorrang regelnden Verkehrszeichen vor. Das Schild unter der Ampel gilt erst, wenn die Ampel aus ist oder gelbes Blinklicht zeigt. Rechts vor links gilt nur ohne andere Regelung. Eine Pflicht zum Anhalten oder Hupen gibt es bei Grün nicht – Vorsicht gegenüber Fußgängern beim Abbiegen bleibt trotzdem nötig.",
+     "l": 1,
+     "k": "StVO § 37 Abs. 1"
+    },
+    {
+     "q": "Sie fahren auf einer Vorfahrtstraße, die an der Kreuzung nach links abknickt (Zusatzzeichen zeigt den Verlauf). Sie folgen dem Verlauf der Vorfahrtstraße. Was müssen Sie tun?",
+     "o": [
+      "links blinken und Ihre Vorfahrt gegenüber den Wartepflichtigen nutzen, dabei Gegenverkehr auf der Vorfahrtstraße beachten",
+      "nicht blinken, weil Sie ja nicht abbiegen",
+      "anhalten und allen Fahrzeugen von rechts Vorfahrt gewähren",
+      "rechts blinken",
+      "mit Warnblinklicht über die Kreuzung fahren"
+     ],
+     "a": 0,
+     "e": "Wer dem Verlauf der abknickenden Vorfahrtstraße folgt, muss die Fahrtrichtungsänderung anzeigen, also blinken (§ 9 Abs. 1, § 42 StVO). An den Wartepflichtigen der einmündenden Straßen behält man Vorfahrt; untereinander gelten für Fahrzeuge auf der Vorfahrtstraße die Abbiegeregeln. Ohne Blinker rechnen andere mit Geradeausfahrt. Anhalten für Verkehr von rechts oder Warnblinklicht wären falsch.",
+     "l": 2,
+     "k": "StVO § 9 Abs. 1; Anlage 3 Zeichen 306 mit Zusatzzeichen"
+    },
+    {
+     "q": "An einer Kreuzung ohne Verkehrszeichen kommen gleichzeitig aus allen vier Richtungen Fahrzeuge an, die alle geradeaus fahren wollen. Was ist richtig?",
+     "o": [
+      "Wer das größte Fahrzeug hat, fährt zuerst.",
+      "Wer zuerst hupt, darf fahren.",
+      "Die Fahrer müssen sich verständigen; einer verzichtet auf seine Vorfahrt und gibt das deutlich zu erkennen.",
+      "Alle fahren gleichzeitig langsam los.",
+      "Es gilt links vor rechts, bis die Kreuzung frei ist."
+     ],
+     "a": 2,
+     "e": "Bei „rechts vor links“ hat jeder jemanden von rechts – eine Blockade entsteht. § 11 Abs. 3 und § 1 StVO verlangen dann Verständigung: Einer verzichtet erkennbar (z. B. Handzeichen) auf sein Recht. Fahrzeuggröße, Hupen oder gleichzeitiges Losfahren regeln nichts und erhöhen die Unfallgefahr. Eine Regel „links vor rechts“ gibt es nicht.",
+     "l": 2,
+     "k": "StVO § 1, § 8 Abs. 1, § 11 Abs. 3"
+    },
+    {
+     "q": "Ein entgegenkommender Pkw blinkt rechts und will in dieselbe Straße einbiegen, in die Sie nach links abbiegen möchten. Wer hat Vorrang?",
+     "o": [
+      "das entgegenkommende, nach rechts abbiegende Fahrzeug",
+      "Sie, weil Sie zuerst an der Kreuzung waren",
+      "Sie, weil Rechtsabbieger immer warten müssen",
+      "wer zuerst blinkt",
+      "beide gleichzeitig, weil sich die Wege nicht kreuzen"
+     ],
+     "a": 0,
+     "e": "Nach § 9 Abs. 4 StVO muss, wer nach links abbiegen will, entgegenkommende Fahrzeuge, die nach rechts abbiegen wollen, durchfahren lassen. Beide Fahrzeuge wollen in dieselbe Straße – deshalb kreuzen oder berühren sich ihre Wege sehr wohl. Wer zuerst ankommt oder blinkt, spielt keine Rolle; Rechtsabbieger sind gegenüber dem Gegenverkehr gerade nicht wartepflichtig.",
+     "l": 3,
+     "k": "StVO § 9 Abs. 4"
+    },
+    {
+     "q": "Zwei Fahrzeuge kommen sich an einer Kreuzung entgegen und wollen beide nach links abbiegen. Die Kreuzung ist normal gestaltet, keine Markierung regelt etwas anderes. Wie biegen sie ab?",
+     "o": [
+      "hintereinander: erst das eine, dann das andere Fahrzeug",
+      "umeinander herum, sodass sie aneinander rechts vorbeifahren",
+      "voreinander (tangential), also ohne sich zu umfahren",
+      "das Fahrzeug von der breiteren Straße zuerst",
+      "beide warten, bis kein Querverkehr mehr kommt, und fahren dann nach rechts vor links"
+     ],
+     "a": 2,
+     "e": "§ 9 Abs. 4 Satz 2 StVO: Einander entgegenkommende Linksabbieger biegen voreinander ab, es sei denn, die Verkehrslage oder die Gestaltung der Kreuzung erfordern, erst nach dem Vorbeifahren abzubiegen. Das Umfahren (umeinander herum) ist also nur die Ausnahme, etwa bei Markierungen. Straßenbreite oder rechts vor links regeln diese Situation nicht, und hintereinander zu fahren ist unnötig.",
+     "l": 3,
+     "k": "StVO § 9 Abs. 4"
+    },
+    {
+     "q": "Sie biegen bei Grün nach rechts ab. Ein Fußgänger überquert die Straße, in die Sie einbiegen. Wie verhalten Sie sich?",
+     "o": [
+      "Ich fahre weiter, weil ich Grün habe.",
+      "Ich hupe, damit er schneller geht.",
+      "Ich fahre knapp hinter ihm vorbei.",
+      "Ich nehme besondere Rücksicht und warte, bis er die Fahrbahn verlassen hat, wenn es nötig ist.",
+      "Ich blende auf, um ihn zu warnen."
+     ],
+     "a": 3,
+     "e": "Beim Abbiegen muss man nach § 9 Abs. 3 StVO auf Fußgänger besondere Rücksicht nehmen und wenn nötig warten. Grün für den Autofahrer bedeutet nicht Vorrang vor Fußgängern, die parallel ebenfalls Grün haben. Hupen, Aufblenden oder dichtes Vorbeifahren gefährden und erschrecken den Fußgänger und sind deshalb falsch.",
+     "l": 1,
+     "k": "StVO § 9 Abs. 3"
+    },
+    {
+     "q": "Innerorts möchte ein Linienbus von einer gekennzeichneten Haltestelle abfahren und blinkt links. Sie nähern sich von hinten. Was müssen Sie tun?",
+     "o": [
+      "Ich darf zügig vorbeifahren, weil der fließende Verkehr Vorrang hat.",
+      "Ich muss hupen, damit er wartet.",
+      "Ich muss rechts am Bus vorbeifahren.",
+      "Ich muss sofort eine Vollbremsung machen, auch wenn der Bus noch steht.",
+      "Ich muss ihm das Abfahren ermöglichen und wenn nötig warten."
+     ],
+     "a": 4,
+     "e": "§ 20 Abs. 5 StVO: Omnibussen des Linienverkehrs und gekennzeichneten Schulbussen muss das Abfahren von gekennzeichneten Haltestellen ermöglicht werden; wenn nötig, müssen andere Fahrzeuge warten. Der Busfahrer darf andere dabei aber nicht gefährden. Vorbeirasen oder Hupen widerspricht dieser Regel, rechts am Bus vorbei ginge über die Haltestelle, und eine Vollbremsung ist bei frühzeitigem Reagieren unnötig.",
+     "l": 2,
+     "k": "StVO § 20 Abs. 5"
+    },
+    {
+     "q": "Auf Ihrer Fahrbahnseite parkt ein Lieferwagen, die Straße ist dadurch verengt. Ein Fahrzeug kommt Ihnen entgegen. Wer muss warten?",
+     "o": [
+      "Ich, denn das Hindernis ist auf meiner Seite.",
+      "Der Gegenverkehr, weil ich von rechts komme.",
+      "Wer schneller fährt, darf zuerst.",
+      "Beide fahren gleichzeitig am Hindernis vorbei.",
+      "Der Gegenverkehr, weil ich das größere Fahrzeug fahre."
+     ],
+     "a": 0,
+     "e": "Nach § 6 StVO muss, wer an einem haltenden Fahrzeug, einer Absperrung oder einem Hindernis auf seiner Fahrbahnseite vorbeifahren will, entgegenkommende Fahrzeuge durchfahren lassen. Das ist eine Vorrangregel, keine Vorfahrtregel – rechts vor links gilt hier nicht. Geschwindigkeit oder Fahrzeuggröße sind ohne Bedeutung, und ein gleichzeitiges Vorbeifahren wäre an der Engstelle gefährlich.",
+     "l": 2,
+     "k": "StVO § 6"
+    },
+    {
+     "q": "Sie verlassen einen verkehrsberuhigten Bereich (Zeichen 325.2 „Ende“) und fahren auf eine normale Straße. Von links kommt ein Pkw. Was gilt?",
+     "o": [
+      "Ich muss mich so verhalten, dass eine Gefährdung anderer ausgeschlossen ist, und den Pkw vorlassen – wie bei einer Grundstücksausfahrt.",
+      "Es gilt rechts vor links, weil der Pkw von links kommt.",
+      "Der Pkw muss warten, weil ich aus einem Wohngebiet komme.",
+      "Ich darf fahren, wenn ich vorher blinke.",
+      "Ich darf Schrittgeschwindigkeit weiterfahren, weil diese im Bereich galt."
+     ],
+     "a": 0,
+     "e": "Wer aus einem verkehrsberuhigten Bereich auf die Fahrbahn einfährt, muss sich nach § 10 StVO so verhalten, dass eine Gefährdung anderer ausgeschlossen ist – er hat gegenüber dem fließenden Verkehr keine Vorfahrt, auch nicht gegenüber Fahrzeugen von links. Rechts vor links gilt hier nicht. Blinken oder Schrittgeschwindigkeit ändern nichts an der Wartepflicht.",
+     "l": 3,
+     "k": "StVO § 10"
+    },
+    {
+     "q": "Welche Reihenfolge der Verkehrsregelungen ist richtig, wenn sie sich widersprechen (höchster Rang zuerst)?",
+     "o": [
+      "Ampel – Polizeibeamte – Verkehrszeichen – allgemeine Regeln",
+      "Verkehrszeichen – Ampel – Polizeibeamte – allgemeine Regeln",
+      "allgemeine Regeln – Verkehrszeichen – Ampel – Polizeibeamte",
+      "Polizeibeamte – Verkehrszeichen – Ampel – allgemeine Regeln",
+      "Polizeibeamte – Ampel – Verkehrszeichen – allgemeine Verkehrsregeln"
+     ],
+     "a": 4,
+     "e": "Nach § 36 Abs. 1 und § 37 Abs. 1 StVO gehen Zeichen und Weisungen der Polizeibeamten allen anderen Anordnungen vor; Lichtzeichen gehen Vorrangregeln und Vorrang regelnden Verkehrszeichen vor. Verkehrszeichen wiederum gehen den allgemeinen Regeln wie „rechts vor links“ vor. Die anderen Reihenfolgen vertauschen mindestens eine dieser Stufen.",
+     "l": 1,
+     "k": "StVO § 36 Abs. 1; § 37 Abs. 1; § 39"
+    },
+    {
+     "q": "Auf einer Landstraße wollen Sie eine Gruppe Rennradfahrer überholen. Wie viel Abstand zur Seite schreibt die StVO mindestens vor?",
+     "o": [
+      "0,5 m",
+      "1 m",
+      "1,5 m",
+      "3 m",
+      "2 m"
+     ],
+     "a": 4,
+     "e": "§ 5 Abs. 4 StVO schreibt beim Überholen von zu Fuß Gehenden, Rad Fahrenden und Elektrokleinstfahrzeugen innerorts mindestens 1,5 m, außerorts mindestens 2 m Seitenabstand vor (Ergebnis 2 m). 0,5 m und 1 m sind zu wenig, 1,5 m gilt nur innerorts. 3 m ist nicht vorgeschrieben, kann aber z. B. bei Seitenwind oder Kindern sinnvoll sein. Reicht der Platz nicht, muss man hinter dem Radfahrer bleiben.",
+     "l": 1,
+     "k": "StVO § 5 Abs. 4"
+    },
+    {
+     "q": "Vor einem Fußgängerüberweg (Zebrastreifen) fährt ein langsamer Traktor. Es ist kein Fußgänger zu sehen. Dürfen Sie den Traktor dort überholen?",
+     "o": [
+      "Ja, wenn kein Fußgänger zu sehen ist.",
+      "Ja, wenn der Traktor langsamer als 25 km/h fährt.",
+      "Ja, wenn ich vorher hupe.",
+      "Nein, an Fußgängerüberwegen ist das Überholen verboten.",
+      "Ja, wenn ich die zulässige Geschwindigkeit nicht überschreite."
+     ],
+     "a": 3,
+     "e": "§ 26 Abs. 3 StVO: An Fußgängerüberwegen dürfen Fahrzeuge nicht überholen. Der Grund: Der Traktor kann einen Fußgänger verdecken, der gerade die Fahrbahn betritt. Ob gerade jemand zu sehen ist, ob der Traktor sehr langsam ist oder ob man hupt, spielt keine Rolle. Auch eine eingehaltene Höchstgeschwindigkeit hebt das Verbot nicht auf.",
+     "l": 2,
+     "k": "StVO § 26 Abs. 3"
+    },
+    {
+     "q": "Auf welcher Seite überholen Sie eine Straßenbahn, deren Schienen in der Fahrbahnmitte liegen?",
+     "o": [
+      "links, wie jedes andere Fahrzeug",
+      "gar nicht, Straßenbahnen dürfen nie überholt werden",
+      "nur auf dem Gehweg",
+      "nur wenn die Straßenbahn an einer Haltestelle steht",
+      "rechts"
+     ],
+     "a": 4,
+     "e": "§ 5 Abs. 7 StVO: Schienenfahrzeuge sind rechts zu überholen. Links darf man nur überholen, wenn die Schienen zu weit rechts liegen, oder in Einbahnstraßen. Das Überholen ist also nicht grundsätzlich verboten. Der Gehweg ist für Fahrzeuge tabu, und an Haltestellen gelten besondere Regeln: Dort darf man an einer haltenden Straßenbahn nur mit Schrittgeschwindigkeit vorbeifahren, wenn Fahrgäste nicht behindert werden.",
+     "l": 3,
+     "k": "StVO § 5 Abs. 7; § 20 Abs. 2"
+    },
+    {
+     "q": "Ein Fahrzeug vor Ihnen hat sich zum Linksabbiegen eingeordnet und links geblinkt. Wie dürfen Sie es überholen?",
+     "o": [
+      "links über die Gegenfahrbahn",
+      "rechts",
+      "gar nicht",
+      "über den Radweg",
+      "nur nach Hupen"
+     ],
+     "a": 1,
+     "e": "Nach § 5 Abs. 7 StVO muss, wer ein Fahrzeug überholt, das die Absicht, nach links abzubiegen, angekündigt und sich eingeordnet hat, rechts überholen. Links vorbeizufahren wäre gefährlich, weil der Abbieger gleich nach links zieht. Radwege sind keine Überholspur, Hupen ändert nichts, und ein generelles Überholverbot besteht hier nicht.",
+     "l": 1,
+     "k": "StVO § 5 Abs. 7"
+    },
+    {
+     "q": "Auf einer Landstraße gilt Zeichen 276 „Überholverbot für Kraftfahrzeuge aller Art“. Vor Ihnen fährt ein Radfahrer. Was gilt?",
+     "o": [
+      "Ich darf den Radfahrer nicht überholen, weil jedes Überholen verboten ist.",
+      "Ich darf ihn nur überholen, wenn er absteigt.",
+      "Ich darf ihn überholen, ohne auf Seitenabstand zu achten.",
+      "Ich darf den Radfahrer überholen, denn das Zeichen verbietet nur das Überholen mehrspuriger Kraftfahrzeuge und von Krafträdern mit Beiwagen – mit 2 m Seitenabstand.",
+      "Ich darf ihn nur rechts überholen."
+     ],
+     "a": 3,
+     "e": "Zeichen 276 untersagt Kraftfahrzeugen das Überholen von mehrspurigen Kraftfahrzeugen und Krafträdern mit Beiwagen. Einspurige Fahrzeuge wie Fahrräder, Mofas oder Motorräder ohne Beiwagen dürfen überholt werden – aber nur, wenn die allgemeinen Regeln (Sicht, Gegenverkehr, 2 m Seitenabstand außerorts) eingehalten sind. Ein Totalverbot, ein Abstandsverzicht oder Rechtsüberholen wären falsch.",
+     "l": 3,
+     "k": "StVO Anlage 2 Zeichen 276; § 5 Abs. 4"
+    },
+    {
+     "q": "Sie fahren 100 km/h und wollen auf der Landstraße einen Lkw überholen, der 80 km/h fährt. Sie müssen relativ zum Lkw 100 m gewinnen (Abstand vorher, Lkw-Länge, eigene Länge, Abstand nachher). Wie lang ist der Überholweg ungefähr?",
+     "o": [
+      "500 m",
+      "100 m",
+      "200 m",
+      "250 m",
+      "1000 m"
+     ],
+     "a": 0,
+     "e": "Die Differenzgeschwindigkeit beträgt 20 km/h, also etwa 5,56 m/s. Für 100 m relativen Weg braucht man 100 : 5,56 = 18 s. In 18 s legt man bei 100 km/h (27,8 m/s) etwa 500 m zurück (Ergebnis 500 m). 100 m wäre nur der relative Weg, 200 m und 250 m unterschätzen die Dauer. Dazu kommt der Weg des Gegenverkehrs – die freie Sicht muss also deutlich mehr als 500 m betragen.",
+     "l": 3,
+     "k": "StVO § 5 Abs. 2; Fahrschullehrplan (Überholweg)"
+    },
+    {
+     "q": "Sie fahren außerorts mit 100 km/h. Wie groß sollte der Abstand zum Vorausfahrenden nach der Faustregel „halber Tacho“ mindestens sein?",
+     "o": [
+      "10 m",
+      "50 m",
+      "25 m",
+      "100 m",
+      "150 m"
+     ],
+     "a": 1,
+     "e": "Die Faustregel „halber Tacho“ bedeutet: Abstand in Metern = Geschwindigkeit in km/h geteilt durch 2. Bei 100 km/h sind das 50 m (Ergebnis 50 m), was etwa 1,8 Sekunden entspricht. 10 m und 25 m sind viel zu wenig, 100 m und 150 m sind möglich, aber nicht das, was die Faustregel als Mindestwert angibt. Bei Nässe oder Glätte muss der Abstand größer sein.",
+     "l": 1,
+     "k": "StVO § 4 Abs. 1; Fahrschullehrplan (Abstand)"
+    },
+    {
+     "q": "Sie fahren 90 km/h und halten die 2-Sekunden-Regel ein. Wie groß ist Ihr Abstand zum Vorausfahrenden ungefähr?",
+     "o": [
+      "50 m",
+      "18 m",
+      "25 m",
+      "45 m",
+      "90 m"
+     ],
+     "a": 0,
+     "e": "90 km/h entsprechen 90 : 3,6 = 25 m pro Sekunde. In zwei Sekunden legt man 2 · 25 = 50 m zurück (Ergebnis 50 m). 25 m wäre nur eine Sekunde, 45 m ist der „halbe Tacho“, der etwas weniger als zwei Sekunden entspricht. 18 m und 90 m ergeben sich aus falschen Rechnungen. Die Sekundenregel lässt sich gut mit Leitpfosten (meist 50 m Abstand) überprüfen.",
+     "l": 2,
+     "k": "StVO § 4 Abs. 1; Fahrschullehrplan (Abstand)"
+    },
+    {
+     "q": "Ein Fahrer fährt mit 108 km/h nur 30 m hinter einem anderen Fahrzeug. Wie viele Sekunden Abstand hat er, und wie ist das zu bewerten?",
+     "o": [
+      "1 Sekunde – viel zu wenig, nach „halbem Tacho“ wären etwa 54 m nötig",
+      "3 Sekunden – ausreichend",
+      "2 Sekunden – genau richtig",
+      "0,5 Sekunden – aber erlaubt, weil kein Unfall droht",
+      "1 Sekunde – ausreichend, weil der Reaktionsweg nur 1 Sekunde dauert"
+     ],
+     "a": 0,
+     "e": "108 km/h sind 108 : 3,6 = 30 m/s. 30 m Abstand entsprechen daher 1 Sekunde (Ergebnis 1 s). Das reicht nicht, denn bremst der Vordermann stark, verbraucht man die Sekunde schon als Reaktionszeit. „Halber Tacho“ verlangt 54 m. Die Antwort mit „ausreichend wegen Reaktionszeit“ übersieht, dass dann kein Raum für Bremswegunterschiede bleibt; dichtes Auffahren wird mit Bußgeld und Punkten geahndet.",
+     "l": 3,
+     "k": "StVO § 4 Abs. 1; Fahrschullehrplan (Abstand)"
+    },
+    {
+     "q": "Ein Fahrzeug hinter Ihnen fährt sehr dicht auf. Wie verhalten Sie sich richtig?",
+     "o": [
+      "Ich bremse kurz und stark, um den Drängler zu erziehen.",
+      "Ich vergrößere meinen eigenen Abstand nach vorn und bremse frühzeitig und sanft.",
+      "Ich beschleunige deutlich über das Tempolimit.",
+      "Ich schalte die Nebelschlussleuchte ein.",
+      "Ich fahre in die Mitte der Fahrbahn, damit er nicht überholen kann."
+     ],
+     "a": 1,
+     "e": "Wer bedrängt wird, schafft sich Reserven nach vorn: Größerer Abstand zum Vordermann ermöglicht sanfteres, früheres Bremsen, sodass der Hintermann nicht auffährt. Grundloses starkes Bremsen ist nach § 4 Abs. 1 StVO verboten und gefährlich. Schneller fahren, die Nebelschlussleuchte ohne Nebel einschalten oder das Überholen blockieren ist unzulässig und erhöht die Gefahr.",
+     "l": 2,
+     "k": "StVO § 4 Abs. 1; § 17 Abs. 3"
+    },
+    {
+     "q": "Ein Pkw fährt 70 km/h, als der Fahrer ein Hindernis bemerkt und normal bremst. Welche Strecke legt er nach den Faustformeln vom Erkennen bis zum Stillstand zurück?",
+     "o": [
+      "21 m",
+      "49 m",
+      "70 m",
+      "45,5 m",
+      "91 m"
+     ],
+     "a": 2,
+     "e": "Reaktionsweg: (70 : 10) · 3 = 21 m. Bremsweg: (70 : 10)² = 49 m. Anhalteweg: 21 + 49 = 70 m (Ergebnis 70 m). 21 m ist nur der Reaktionsweg, 49 m nur der Bremsweg. 45,5 m wäre der Anhalteweg bei Gefahrbremsung (21 + 24,5). 91 m entsteht, wenn man falsch addiert. Merkhilfe: Bei 70 km/h entspricht der Anhalteweg in Metern zufällig genau der Geschwindigkeitszahl.",
+     "l": 1,
+     "k": "Fahrschullehrplan (Faustformeln Anhalteweg)"
+    },
+    {
+     "q": "Bei 80 km/h tritt plötzlich ein Fußgänger auf die Fahrbahn, und die Fahrerin macht eine Gefahrbremsung. Wie lang ist ihr Anhalteweg nach den Faustformeln?",
+     "o": [
+      "24 m",
+      "32 m",
+      "56 m",
+      "64 m",
+      "88 m"
+     ],
+     "a": 2,
+     "e": "Reaktionsweg: (80 : 10) · 3 = 24 m. Bremsweg bei Gefahrbremsung: (80 : 10)² : 2 = 64 : 2 = 32 m. Anhalteweg: 24 + 32 = 56 m (Ergebnis 56 m). 24 m und 32 m sind nur Teilwege, 64 m ist der normale Bremsweg ohne Reaktionsweg, 88 m wäre der Anhalteweg bei normaler Bremsung (24 + 64). Achten Sie in der Frage immer auf das Wort „Gefahrbremsung“.",
+     "l": 2,
+     "k": "Fahrschullehrplan (Faustformeln Anhalteweg)"
+    },
+    {
+     "q": "Wie lang ist nach der Faustformel der Reaktionsweg bei 120 km/h?",
+     "o": [
+      "12 m",
+      "36 m",
+      "24 m",
+      "60 m",
+      "144 m"
+     ],
+     "a": 1,
+     "e": "Reaktionsweg = (v : 10) · 3 = (120 : 10) · 3 = 12 · 3 = 36 m (Ergebnis 36 m). 12 m ist nur der Zwischenschritt v : 10, 60 m entspräche dem „halben Tacho“, und 144 m ist der normale Bremsweg (12²). 24 m wäre richtig bei 80 km/h. Der Reaktionsweg wird ungebremst zurückgelegt – Ablenkung durch das Handy verlängert ihn erheblich.",
+     "l": 2,
+     "k": "Fahrschullehrplan (Faustformeln Anhalteweg)"
+    },
+    {
+     "q": "Bei 50 km/h käme ein Pkw nach normaler Bremsung genau vor einem 40 m entfernten Kind zum Stehen. Ein anderer Pkw fährt an derselben Stelle 60 km/h. Mit welcher Geschwindigkeit erreicht er nach den Faustformeln ungefähr das Kind?",
+     "o": [
+      "etwa 10 km/h",
+      "etwa 37 km/h",
+      "etwa 20 km/h",
+      "etwa 50 km/h",
+      "er kommt ebenfalls rechtzeitig zum Stehen"
+     ],
+     "a": 1,
+     "e": "Bei 60 km/h: Reaktionsweg 18 m, es bleiben 40 − 18 = 22 m zum Bremsen. Nötig wären 36 m Bremsweg; es fehlen 14 m. Die Geschwindigkeit, die diesen 14 m Bremsweg entspricht, folgt aus (v : 10)² = 14, also v = 10 · √14 ≈ 37 km/h (Ergebnis 37 km/h). Wer 10 oder 20 km/h schätzt, unterschätzt die quadratische Wirkung – 10 km/h mehr reichen für einen schweren Aufprall.",
+     "l": 3,
+     "k": "Fahrschullehrplan (Faustformeln); StVO § 3 Abs. 1"
+    },
+    {
+     "q": "Um wie viel Prozent wird der Bremsweg nach der Faustformel länger, wenn man 60 statt 50 km/h fährt?",
+     "o": [
+      "um 10 %",
+      "um 20 %",
+      "um 36 %",
+      "um 44 %",
+      "um 100 %"
+     ],
+     "a": 3,
+     "e": "Bremsweg bei 50 km/h: 5² = 25 m; bei 60 km/h: 6² = 36 m. 36 : 25 = 1,44, also 44 % länger (Ergebnis 44 %). Die Geschwindigkeit steigt nur um 20 %, der Bremsweg aber wegen des Quadrats deutlich stärker – genau das ist der Lerneffekt. 36 % verwechselt den Bremsweg in Metern mit dem Prozentwert, 100 % gälte erst bei etwa 71 km/h.",
+     "l": 3,
+     "k": "Fahrschullehrplan (Faustformeln)"
+    },
+    {
+     "q": "Sie fahren auf einer schmalen Straße, auf der Gegenverkehr nicht gefahrlos aneinander vorbeikommen könnte. Die Sicht reicht wegen einer Kurve nur 60 m weit. Innerhalb welcher Strecke müssen Sie anhalten können?",
+     "o": [
+      "innerhalb von 30 m, der Hälfte der übersehbaren Strecke",
+      "innerhalb von 60 m, der ganzen übersehbaren Strecke",
+      "innerhalb von 120 m",
+      "innerhalb des Reaktionswegs",
+      "die Sicht spielt keine Rolle, maßgeblich ist das Tempolimit"
+     ],
+     "a": 0,
+     "e": "§ 3 Abs. 1 StVO: Man darf nur so schnell fahren, dass man innerhalb der übersehbaren Strecke halten kann. Auf Fahrbahnen, die so schmal sind, dass entgegenkommende Fahrzeuge gefährdet werden könnten, muss man jedoch innerhalb der Hälfte der übersehbaren Strecke halten können – hier also 30 m (Ergebnis 30 m). Denn der Gegenverkehr braucht die andere Hälfte. Das Tempolimit ist nur eine Obergrenze.",
+     "l": 3,
+     "k": "StVO § 3 Abs. 1"
+    },
+    {
+     "q": "Welche Höchstgeschwindigkeit gilt, wenn Sie mit Schneeketten fahren?",
+     "o": [
+      "30 km/h",
+      "50 km/h",
+      "60 km/h",
+      "80 km/h",
+      "100 km/h"
+     ],
+     "a": 1,
+     "e": "Nach § 3 Abs. 4 StVO beträgt die zulässige Höchstgeschwindigkeit bei Benutzung von Schneeketten auch unter günstigsten Umständen 50 km/h (Ergebnis 50 km/h). Die Ketten und das Fahrwerk sind für höhere Geschwindigkeiten nicht ausgelegt. 30 km/h ist kein allgemeines Limit für Ketten, 60, 80 und 100 km/h sind zu hoch. Schneeketten dürfen nur auf geschlossener Schnee- oder Eisdecke verwendet werden.",
+     "l": 1,
+     "k": "StVO § 3 Abs. 4"
+    },
+    {
+     "q": "Welche Höchstgeschwindigkeit gilt für einen Pkw mit Anhänger außerhalb geschlossener Ortschaften (ohne besondere Zulassung und ohne Schilder)?",
+     "o": [
+      "60 km/h",
+      "80 km/h",
+      "100 km/h",
+      "120 km/h",
+      "130 km/h"
+     ],
+     "a": 1,
+     "e": "Für Pkw mit Anhänger gilt außerorts und auf Autobahnen eine Höchstgeschwindigkeit von 80 km/h (Ergebnis 80 km/h; § 3 Abs. 3 und § 18 Abs. 5 StVO). Auf Autobahnen und Kraftfahrstraßen sind 100 km/h nur zulässig, wenn das Gespann dafür besonders zugelassen und gekennzeichnet ist (Tempo-100-Plakette). 60 km/h ist zu niedrig, 120 und 130 km/h gelten für Gespanne nie.",
+     "l": 1,
+     "k": "StVO § 3 Abs. 3; § 18 Abs. 5"
+    },
+    {
+     "q": "Sie fahren ohne triftigen Grund auf einer Landstraße deutlich langsamer als nötig, und hinter Ihnen bildet sich eine lange Schlange. Was gilt?",
+     "o": [
+      "Langsam fahren ist immer erlaubt, weil es sicher ist.",
+      "Man muss mindestens 100 km/h fahren.",
+      "Man muss sofort anhalten und alle vorbeilassen.",
+      "Ohne triftigen Grund darf man nicht so langsam fahren, dass der Verkehrsfluss behindert wird.",
+      "Langsames Fahren ist nur auf Autobahnen verboten."
+     ],
+     "a": 3,
+     "e": "§ 3 Abs. 2 StVO: Ohne triftigen Grund dürfen Kraftfahrzeuge nicht so langsam fahren, dass sie den Verkehrsfluss behindern. Dazu gehört auch, bei einer Kolonne gegebenenfalls an geeigneter Stelle Überholen zu ermöglichen. Eine Mindestgeschwindigkeit von 100 km/h gibt es nicht, und ein sofortiges Anhalten wäre gefährlich. Die Regel gilt auf allen Straßen.",
+     "l": 2,
+     "k": "StVO § 3 Abs. 2"
+    },
+    {
+     "q": "Während der Fahrt leuchtet die rote Öldruck-Kontrollleuchte auf. Was tun Sie?",
+     "o": [
+      "sofort an geeigneter Stelle anhalten und den Motor abstellen",
+      "bis zur nächsten Inspektion weiterfahren",
+      "schneller fahren, damit mehr Öl gefördert wird",
+      "die Leuchte ignorieren, wenn der Motor normal klingt",
+      "den Motor im Leerlauf weiterlaufen lassen"
+     ],
+     "a": 0,
+     "e": "Rote Kontrollleuchten melden eine Störung, die sofortiges Handeln erfordert. Fehlender Öldruck kann den Motor innerhalb kurzer Zeit zerstören, weil die Schmierung ausfällt. Deshalb sicher anhalten, Motor aus, Ölstand prüfen und Hilfe holen. Weiterfahren, Gas geben oder Leerlauf schaden dem Motor weiter. Gelbe Leuchten bedeuten meist: bald prüfen lassen.",
+     "l": 1,
+     "k": "Fahrschullehrplan (Fahrzeugtechnik, Kontrollleuchten)"
+    },
+    {
+     "q": "Sie fahren eine lange, steile Passstraße bergab und bremsen dauernd mit der Fußbremse. Plötzlich lässt die Bremswirkung nach. Was ist die wahrscheinlichste Ursache und wie hätten Sie es vermieden?",
+     "o": [
+      "Zu niedriger Reifendruck; Reifen vorher aufpumpen",
+      "Überhitzte Bremsen (Fading); einen kleineren Gang einlegen und die Motorbremse nutzen",
+      "Leerer Tank; vorher tanken",
+      "Defekte Scheinwerfer; Licht einschalten",
+      "Zu hohe Motordrehzahl; im höchsten Gang rollen lassen"
+     ],
+     "a": 1,
+     "e": "Dauerbremsen erhitzt Scheiben und Beläge so stark, dass die Reibung abnimmt (Fading); bei alter Bremsflüssigkeit können sich zusätzlich Dampfblasen bilden. Richtig ist, bergab den Gang zu wählen, den man auch bergauf bräuchte, und die Motorbremse zu nutzen. Reifendruck, Tankinhalt und Licht haben mit der Bremswirkung nichts zu tun, und im höchsten Gang rollen lässt das Fahrzeug noch schneller werden.",
+     "l": 3,
+     "k": "Fahrschullehrplan (Fahrzeugtechnik, Bremsanlage)"
+    },
+    {
+     "q": "Warum muss die Bremsflüssigkeit regelmäßig (nach Herstellerangabe) gewechselt werden?",
+     "o": [
+      "Sie verdunstet vollständig nach einem Jahr.",
+      "Sie wird durch Benzin verunreinigt.",
+      "Sie wird bei Kälte zu Eis und muss deshalb jeden Winter ersetzt werden.",
+      "Sie nimmt mit der Zeit Wasser auf; dadurch sinkt ihr Siedepunkt, und bei starker Erwärmung können Dampfblasen entstehen.",
+      "Sie verbraucht sich wie Motoröl beim Fahren."
+     ],
+     "a": 3,
+     "e": "Bremsflüssigkeit ist hygroskopisch, das heißt, sie zieht Feuchtigkeit an. Mit steigendem Wassergehalt sinkt der Siedepunkt; bei starker Belastung können Dampfblasen entstehen, die sich zusammendrücken lassen – das Pedal geht dann ins Leere. Sie verdunstet nicht vollständig, kommt nicht mit Benzin in Berührung, gefriert nicht im normalen Winter und wird nicht wie Motoröl verbrannt.",
+     "l": 2,
+     "k": "Fahrschullehrplan (Fahrzeugtechnik, Bremsanlage)"
+    },
+    {
+     "q": "Welche Aufgabe hat das elektronische Stabilitätsprogramm (ESP)?",
+     "o": [
+      "Es verkürzt den Bremsweg auf Eis auf null.",
+      "Es verhindert Schleudern, indem es gezielt einzelne Räder abbremst und gegebenenfalls die Motorleistung verringert.",
+      "Es ersetzt den Sicherheitsgurt.",
+      "Es schaltet bei Dunkelheit automatisch das Fernlicht ein.",
+      "Es macht zu schnelles Kurvenfahren gefahrlos."
+     ],
+     "a": 1,
+     "e": "ESP vergleicht Lenkwinkel und tatsächliche Fahrzeugbewegung. Droht das Fahrzeug über- oder unterzusteuern, bremst es einzelne Räder gezielt ab und reduziert die Motorleistung. Die physikalischen Grenzen hebt es aber nicht auf: Wer zu schnell in die Kurve fährt, kann trotzdem verunglücken. Mit Bremsweg null, Gurt oder Fernlicht hat ESP nichts zu tun.",
+     "l": 1,
+     "k": "Fahrschullehrplan (Fahrzeugtechnik, Fahrassistenzsysteme)"
+    },
+    {
+     "q": "Sie wollen mit voll beladenem Pkw (fünf Personen und Gepäck) in den Urlaub fahren. Was ist beim Reifendruck richtig?",
+     "o": [
+      "Ich verringere den Druck, damit der Reifen mehr Haftung hat.",
+      "Der Reifendruck ist unabhängig von der Beladung.",
+      "Ich erhöhe den Reifendruck auf den Wert, den der Hersteller für volle Beladung angibt, und messe bei kalten Reifen.",
+      "Ich messe nach langer Autobahnfahrt und lasse Luft ab, bis der Wert für leere Fahrzeuge erreicht ist.",
+      "Ich pumpe alle Reifen auf den höchsten Wert, der auf der Reifenflanke steht."
+     ],
+     "a": 2,
+     "e": "Bei höherer Beladung verlangt der Hersteller meist einen höheren Reifendruck (Angabe im Tankdeckel, an der Türsäule oder im Handbuch). Gemessen wird bei kalten Reifen, weil warme Reifen höheren Druck zeigen. Zu niedriger Druck erhöht Verbrauch, Verschleiß und die Gefahr, dass der Reifen überhitzt. Der Maximalwert auf der Reifenflanke ist kein Empfehlungswert für das Fahrzeug.",
+     "l": 2,
+     "k": "Fahrschullehrplan (Fahrzeugtechnik, Reifen); Betriebsanleitung des Herstellers"
+    },
+    {
+     "q": "Sie geben einem Fahrzeug mit leerer Batterie Starthilfe. In welcher Reihenfolge schließen Sie die Kabel richtig an?",
+     "o": [
+      "schwarz zuerst an beide Minuspole, dann rot an beide Pluspole",
+      "rot: Pluspol volle Batterie, dann Minuspol leere Batterie",
+      "beide Kabel gleichzeitig an die leere Batterie, dann an die volle",
+      "rot an Minuspole, schwarz an Pluspole",
+      "rot: Pluspol leere Batterie, dann Pluspol volle Batterie; schwarz: Minuspol volle Batterie, dann Masse (blankes Metall) am Pannenfahrzeug entfernt von der Batterie"
+     ],
+     "a": 4,
+     "e": "Empfohlen wird: Rotes Kabel zuerst an den Pluspol der leeren, dann an den Pluspol der vollen Batterie; schwarzes Kabel an den Minuspol der vollen Batterie und zuletzt an einen Massepunkt des Pannenfahrzeugs, der von der Batterie entfernt ist. So entstehen Funken nicht direkt an der Batterie, wo Knallgas austreten kann. Vertauschte Pole können die Elektronik zerstören; die übrigen Reihenfolgen sind falsch oder gefährlich.",
+     "l": 3,
+     "k": "Fahrschullehrplan (Fahrzeugtechnik, Elektrik); Betriebsanleitung des Herstellers"
+    },
+    {
+     "q": "Der Kühlmittel-Warnhinweis erscheint, der Motor ist heiß. Was dürfen Sie NICHT tun?",
+     "o": [
+      "an geeigneter Stelle anhalten",
+      "den Motor abstellen",
+      "den Motor abkühlen lassen",
+      "eine Werkstatt oder einen Pannendienst verständigen",
+      "den Deckel des Kühlmittelbehälters sofort öffnen"
+     ],
+     "a": 4,
+     "e": "Das Kühlsystem steht bei heißem Motor unter Druck. Wer den Deckel sofort öffnet, riskiert, dass heißes Kühlmittel oder Dampf herausspritzt und schwere Verbrühungen verursacht. Richtig ist: anhalten, Motor abstellen, abkühlen lassen, erst dann den Stand prüfen oder Hilfe holen. Alle anderen genannten Schritte sind deshalb sinnvoll und gerade nicht verboten.",
+     "l": 1,
+     "k": "Fahrschullehrplan (Fahrzeugtechnik, Kühlung)"
+    },
+    {
+     "q": "Wann dürfen Sie die Nebelschlussleuchte einschalten?",
+     "o": [
+      "nur wenn die Sichtweite durch Nebel weniger als 50 m beträgt",
+      "bei jedem Regen",
+      "nachts auf der Autobahn",
+      "wenn jemand zu dicht auffährt",
+      "bei Dämmerung innerorts"
+     ],
+     "a": 0,
+     "e": "§ 17 Abs. 3 StVO: Nebelschlussleuchten dürfen nur dann benutzt werden, wenn durch Nebel die Sichtweite weniger als 50 m beträgt. Dann gilt zugleich höchstens 50 km/h. Bei Regen, nachts oder in der Dämmerung blendet die helle Leuchte den Hintermann und kann wie ein Bremslicht wirken. Als „Erziehungsmittel“ gegen Drängler ist sie ebenfalls verboten.",
+     "l": 1,
+     "k": "StVO § 17 Abs. 3; § 3 Abs. 1"
+    },
+    {
+     "q": "Sie fahren bei Tag in einen beleuchteten Tunnel. Ihr Fahrzeug hat Tagfahrlicht. Was ist richtig?",
+     "o": [
+      "Das Tagfahrlicht reicht, weil der Tunnel beleuchtet ist.",
+      "Ich schalte das Fernlicht ein.",
+      "Ich schalte die Nebelschlussleuchte ein.",
+      "Ich schalte das Abblendlicht ein, weil Tagfahrlicht nicht ausreicht und auch hinten Licht nötig ist.",
+      "Ich fahre ohne Licht, weil es Tag ist."
+     ],
+     "a": 3,
+     "e": "Nach § 17 Abs. 1 StVO ist die vorgeschriebene Beleuchtung einzuschalten, wenn die Sichtverhältnisse es erfordern; in Tunneln gilt das auch bei Tag, und mit Zeichen 327 ist Abblendlicht ausdrücklich gefordert. Tagfahrlicht beleuchtet in der Regel nur vorne, die Rückleuchten bleiben aus. Fernlicht würde blenden, die Nebelschlussleuchte ist nur bei dichtem Nebel erlaubt.",
+     "l": 2,
+     "k": "StVO § 17 Abs. 1 und 4a; Anlage 3 Zeichen 327"
+    },
+    {
+     "q": "In welchen Fällen dürfen Sie nach der StVO Leuchtzeichen (Lichthupe) geben?",
+     "o": [
+      "immer, wenn jemand zu langsam fährt",
+      "um einem anderen die Vorfahrt zu überlassen",
+      "außerhalb geschlossener Ortschaften zum Ankündigen des Überholens und wenn Sie sich oder andere gefährdet sehen",
+      "innerorts zum Grüßen von Bekannten",
+      "um vor Geschwindigkeitskontrollen zu warnen"
+     ],
+     "a": 2,
+     "e": "§ 16 Abs. 1 StVO erlaubt Schall- und Leuchtzeichen nur, wenn man außerorts überholt (Ankündigung, § 5 Abs. 5) oder sich oder andere gefährdet sieht. Drängeln mit der Lichthupe ist Nötigung und kann strafbar sein. Lichthupe als „Bitte fahren“ ist kein offizielles Zeichen und führt zu Missverständnissen. Grüßen oder Warnen vor Kontrollen ist keine zulässige Verwendung.",
+     "l": 3,
+     "k": "StVO § 16 Abs. 1; § 5 Abs. 5"
+    },
+    {
+     "q": "Sie nähern sich auf der Autobahn einem Stauende. Was ist zulässig und sinnvoll?",
+     "o": [
+      "auf den Seitenstreifen ausweichen und weiterfahren",
+      "die Nebelschlussleuchte einschalten",
+      "Warnblinklicht einschalten, um den nachfolgenden Verkehr zu warnen",
+      "stark bremsen, ohne in den Spiegel zu schauen",
+      "mit Fernlicht auf das Stauende zufahren"
+     ],
+     "a": 2,
+     "e": "Nach § 16 Abs. 2 StVO darf Warnblinklicht eingeschaltet werden, um andere auf eine Gefahr hinzuweisen, z. B. bei Annäherung an einen Stau. So wird der Hintermann früh gewarnt, und Auffahrunfälle werden vermieden. Der Seitenstreifen ist kein Fahrstreifen, die Nebelschlussleuchte ist ohne Nebel verboten, starkes Bremsen ohne Spiegelblick ist gefährlich, und Fernlicht blendet.",
+     "l": 1,
+     "k": "StVO § 16 Abs. 2"
+    },
+    {
+     "q": "Sie fahren nachts mit Fernlicht auf einer Landstraße. Wann müssen Sie abblenden?",
+     "o": [
+      "nie, Fernlicht ist außerorts immer erlaubt",
+      "nur innerorts",
+      "nur wenn der Gegenverkehr Lichthupe gibt",
+      "bei Gegenverkehr und wenn Sie dicht hinter einem anderen Fahrzeug fahren",
+      "nur bei Regen"
+     ],
+     "a": 3,
+     "e": "§ 17 Abs. 2 StVO: Es ist rechtzeitig abzublenden, wenn ein Fahrzeug entgegenkommt oder mit geringem Abstand vorausfährt, oder wenn es sonst die Sicherheit erfordert. Fernlicht blendet über den Spiegel auch den Vorausfahrenden. Man wartet nicht auf die Lichthupe des Gegenverkehrs. Die Regel gilt unabhängig vom Wetter und auch außerorts.",
+     "l": 1,
+     "k": "StVO § 17 Abs. 2"
+    },
+    {
+     "q": "Wie muss Ladung im Pkw oder auf dem Anhänger gesichert sein?",
+     "o": [
+      "nur so, dass sie bei normaler Fahrt nicht herunterfällt",
+      "nur bei Fahrten über 100 km",
+      "so, dass sie auch bei Vollbremsung oder plötzlicher Ausweichbewegung nicht verrutscht, umfällt, herabfällt oder vermeidbaren Lärm erzeugt",
+      "gar nicht, wenn sie schwer genug ist",
+      "nur, wenn die Polizei es verlangt"
+     ],
+     "a": 2,
+     "e": "§ 22 Abs. 1 StVO verlangt, Ladung so zu verstauen und zu sichern, dass sie selbst bei Vollbremsung oder plötzlicher Ausweichbewegung nicht verrutschen, umfallen, hin- und herrollen, herabfallen oder vermeidbaren Lärm erzeugen kann. „Normale Fahrt“ reicht als Maßstab nicht. Gerade schwere Gegenstände werden bei einem Aufprall zu Geschossen. Die Pflicht gilt immer, unabhängig von Streckenlänge oder Kontrolle.",
+     "l": 1,
+     "k": "StVO § 22 Abs. 1"
+    },
+    {
+     "q": "Auf dem Dachträger transportieren Sie Bretter, die 1,2 m über die Rückstrahler Ihres Pkw hinausragen. Was müssen Sie beachten?",
+     "o": [
+      "Das ist verboten, Ladung darf nie hinausragen.",
+      "Das ist ohne jede Kennzeichnung erlaubt.",
+      "Ich muss nur das Warnblinklicht einschalten.",
+      "Das ist erlaubt, aber das Ende muss mit einer hellroten Fahne oder einem hellroten Schild von mindestens 30 × 30 cm kenntlich gemacht werden.",
+      "Ich darf höchstens 30 km/h fahren."
+     ],
+     "a": 3,
+     "e": "Nach § 22 Abs. 4 StVO darf Ladung nach hinten bis 1,5 m hinausragen. Ragt das Ende mehr als 1 m über die Rückstrahler hinaus, ist es kenntlich zu machen – durch eine hellrote Fahne oder ein hellrotes Schild von mindestens 30 × 30 cm (bzw. einen zylindrischen Körper); bei Dunkelheit sind Leuchte und Rückstrahler nötig. Ein generelles Verbot, Warnblinklicht oder 30 km/h sind nicht vorgeschrieben.",
+     "l": 2,
+     "k": "StVO § 22 Abs. 4"
+    },
+    {
+     "q": "Wie weit darf Ladung nach hinten höchstens hinausragen, wenn Sie nur 40 km weit fahren?",
+     "o": [
+      "bis zu 0,5 m",
+      "bis zu 1 m",
+      "bis zu 1,5 m",
+      "unbegrenzt, wenn sie gekennzeichnet ist",
+      "bis zu 3 m"
+     ],
+     "a": 4,
+     "e": "§ 22 Abs. 4 StVO: Nach hinten darf die Ladung grundsätzlich bis 1,5 m hinausragen, bei einer Beförderung über eine Wegstrecke bis zu 100 km jedoch bis zu 3 m (Ergebnis 3 m). Bei 40 km ist also ein Überstand bis 3 m zulässig, mit Kennzeichnung ab mehr als 1 m. 1,5 m ist die Grenze für längere Strecken; eine unbegrenzte Länge gibt es auch mit Kennzeichnung nicht.",
+     "l": 3,
+     "k": "StVO § 22 Abs. 4"
+    },
+    {
+     "q": "Ihr Pkw hat laut Zulassungsbescheinigung eine zulässige Gesamtmasse von 1950 kg. Das leere Fahrzeug wiegt (ohne Personen, vollgetankt) 1480 kg. Wie viel dürfen Insassen und Gepäck zusammen höchstens wiegen?",
+     "o": [
+      "1480 kg",
+      "1950 kg",
+      "470 kg",
+      "3430 kg",
+      "530 kg"
+     ],
+     "a": 2,
+     "e": "Die zulässige Gesamtmasse ist das Höchstgewicht des beladenen Fahrzeugs. Für Personen und Gepäck bleiben 1950 − 1480 = 470 kg (Ergebnis 470 kg). Fünf Erwachsene mit je etwa 80 kg wiegen schon 400 kg – für Gepäck bleibt dann wenig. 3430 kg entsteht durch falsche Addition, 1480 und 1950 kg sind die Ausgangswerte. Überladung verlängert den Bremsweg und kann mit Bußgeld geahndet werden.",
+     "l": 2,
+     "k": "StVZO § 34; Fahrschullehrplan (Ladung)"
+    },
+    {
+     "q": "Ihr Pkw hat eine zulässige Gesamtmasse von 2000 kg, der Anhänger eine zulässige Gesamtmasse von 1400 kg. Dürfen Sie dieses Gespann mit Klasse B fahren?",
+     "o": [
+      "Nein, weil der Anhänger schwerer als 750 kg ist.",
+      "Nein, dafür braucht man immer Klasse C1.",
+      "Ja, aber nur mit Schlüsselzahl 96.",
+      "Nein, weil der Anhänger mehr als die Hälfte des Pkw wiegt.",
+      "Ja, weil die zulässige Gesamtmasse des Zuges 3400 kg beträgt und damit 3500 kg nicht übersteigt."
+     ],
+     "a": 4,
+     "e": "Nach § 6 FeV darf man mit Klasse B Anhänger über 750 kg ziehen, wenn die zulässige Gesamtmasse der Kombination 3500 kg nicht übersteigt. 2000 + 1400 = 3400 kg (Ergebnis 3400 kg) – das passt. Die 750-kg-Grenze ist nur eine von zwei Möglichkeiten. B96 braucht man erst ab mehr als 3500 kg Zuggesamtmasse, C1 ist eine Lkw-Klasse. Die zulässige Anhängelast des Pkw muss aber zusätzlich eingehalten sein.",
+     "l": 2,
+     "k": "Fahrerlaubnis-Verordnung § 6 Abs. 1 (Klasse B)"
+    },
+    {
+     "q": "Ein Pkw mit 2300 kg zulässiger Gesamtmasse soll einen Anhänger mit 1500 kg zulässiger Gesamtmasse ziehen. Welche Fahrerlaubnis ist mindestens nötig?",
+     "o": [
+      "Klasse B reicht ohne Zusatz.",
+      "Klasse C",
+      "Klasse B mit Schlüsselzahl 96 (Zuggesamtmasse bis 4250 kg) oder Klasse BE",
+      "Klasse A2",
+      "Klasse AM"
+     ],
+     "a": 2,
+     "e": "Zuggesamtmasse: 2300 + 1500 = 3800 kg (Ergebnis 3800 kg). Das ist mehr als 3500 kg, also reicht Klasse B allein nicht, und der Anhänger ist schwerer als 750 kg. Bis 4250 kg Zuggesamtmasse genügt Klasse B mit Schlüsselzahl 96 (nach einer Fahrerschulung ohne Prüfung); alternativ Klasse BE (Anhänger bis 3500 kg). Klasse C ist für Lkw, A2 und AM für Zweiräder.",
+     "l": 3,
+     "k": "Fahrerlaubnis-Verordnung § 6 Abs. 1 und 2; Anlage 9 (Schlüsselzahl 96)"
+    },
+    {
+     "q": "Welche Fahrzeuge dürfen Sie mit der Fahrerlaubnis Klasse B führen?",
+     "o": [
+      "Kraftfahrzeuge bis 7500 kg zulässiger Gesamtmasse",
+      "Kraftfahrzeuge bis 3500 kg zulässiger Gesamtmasse mit höchstens acht Sitzplätzen außer dem Fahrersitz",
+      "Busse mit 20 Sitzplätzen",
+      "alle Motorräder ohne Leistungsgrenze",
+      "Kraftfahrzeuge bis 3500 kg mit beliebig vielen Sitzplätzen"
+     ],
+     "a": 1,
+     "e": "§ 6 Abs. 1 FeV: Klasse B umfasst Kraftfahrzeuge mit einer zulässigen Gesamtmasse von nicht mehr als 3500 kg, die zur Beförderung von nicht mehr als acht Personen außer dem Fahrzeugführer ausgelegt sind. 7500 kg ist die Grenze der Klasse C1, Busse fallen unter D1 oder D, Motorräder unter A1, A2 oder A. Die Sitzplatzgrenze ist Teil der Definition.",
+     "l": 1,
+     "k": "Fahrerlaubnis-Verordnung § 6 Abs. 1"
+    },
+    {
+     "q": "Ihr Wohnwagen-Gespann beginnt auf der Autobahn zu pendeln (schlingern). Was ist richtig?",
+     "o": [
+      "Gas wegnehmen, Lenkrad möglichst gerade halten und – bei gerader Fahrt – vorsichtig bremsen",
+      "kräftig Gas geben, damit sich das Gespann streckt",
+      "stark gegenlenken, um das Pendeln auszugleichen",
+      "sofort auf den Seitenstreifen ausweichen",
+      "die Kupplung treten und mit hoher Geschwindigkeit rollen lassen"
+     ],
+     "a": 0,
+     "e": "Pendeln entsteht vor allem durch zu hohe Geschwindigkeit, falsche Beladung oder Seitenwind. Richtig ist, Geschwindigkeit abzubauen: vom Gas gehen, das Lenkrad ruhig und gerade halten, in gerader Fahrt vorsichtig bremsen, bis sich das Gespann beruhigt. Gegenlenken schaukelt das Pendeln weiter auf, Beschleunigen ist riskant und erhöht das Tempo, und ein abruptes Ausweichen kann zum Umkippen führen.",
+     "l": 3,
+     "k": "Fahrschullehrplan (Anhänger, Fahrphysik)"
+    },
+    {
+     "q": "Wie beladen Sie einen Anhänger richtig?",
+     "o": [
+      "Schwere Gegenstände ganz hinten, damit die Kupplung entlastet wird",
+      "Schwere Gegenstände oben, damit sie nicht verrutschen",
+      "Die Beladung ist egal, wenn die Plane geschlossen ist",
+      "Schwere Gegenstände unten und möglichst über der Achse, die zulässige Stützlast einhalten",
+      "Möglichst ungleichmäßig, damit der Anhänger besser lenkt"
+     ],
+     "a": 3,
+     "e": "Ein tiefer Schwerpunkt und eine Lastverteilung über der Achse machen das Gespann stabil. Die Stützlast (Last auf der Anhängekupplung) soll im zulässigen Bereich liegen und nicht unterschritten werden; zu viel Last hinten führt zu Pendeln. Schwere Teile oben erhöhen die Kippgefahr. Die Plane sichert keine Ladung, und eine ungleiche Verteilung verschlechtert das Fahrverhalten.",
+     "l": 2,
+     "k": "StVO § 22 Abs. 1; Fahrschullehrplan (Anhänger)"
+    },
+    {
+     "q": "Sie fahren mit einem Anhänger rückwärts und wollen, dass der Anhänger nach links schwenkt. Wie lenken Sie zu Beginn?",
+     "o": [
+      "nach links, wie ohne Anhänger",
+      "gar nicht, der Anhänger folgt von selbst",
+      "abwechselnd voll links und voll rechts",
+      "nur mit Hilfe der Handbremse",
+      "nach rechts, also entgegengesetzt zur gewünschten Anhängerrichtung"
+     ],
+     "a": 4,
+     "e": "Beim Rückwärtsfahren mit Anhänger muss man zunächst entgegengesetzt einlenken: Das Heck des Zugfahrzeugs schiebt die Deichsel zur einen Seite, wodurch der Anhänger in die andere Richtung einknickt. Für „Anhänger nach links“ lenkt man also zuerst nach rechts und fängt dann rechtzeitig ab. Ohne Lenken oder mit wildem Hin- und Herlenken lässt sich das Gespann nicht kontrolliert rangieren.",
+     "l": 3,
+     "k": "Fahrschullehrplan (Anhänger, Rangieren)"
+    }
+   ]
+  },
+  {
    "id": "ude_fs_zeichen",
    "title": "Verkehrszeichen und Verkehrseinrichtungen",
    "minutes": 8,
@@ -1551,6 +2365,764 @@
      "e": "§ 142 StGB (Unerlaubtes Entfernen vom Unfallort): Ein Unfallbeteiligter muss am Unfallort eine angemessene Zeit warten, um Feststellungen zu ermöglichen. Erscheint niemand, muss er die Feststellungen unverzüglich nachträglich ermöglichen, z. B. über die Polizei. Ein Zettel an der Windschutzscheibe reicht nicht und schützt nicht vor Strafbarkeit wegen 'Unfallflucht'.",
      "l": 3,
      "k": "StGB § 142; StVO § 34"
+    }
+   ]
+  },
+  {
+   "id": "ude_fs_umwelt_recht",
+   "title": "Persönliche Voraussetzungen, Alkohol und Drogen, Punkte und Probezeit, umweltbewusstes Fahren, Unfall und Erste Hilfe",
+   "minutes": 12,
+   "kaynak": "Straßenverkehrsgesetz (StVG) §§ 2a, 4, 24a, 24c; Fahrerlaubnis-Verordnung (FeV) §§ 2, 10, 13, 19, 48a, Anlage 12; Bußgeldkatalog-Verordnung (BKatV); StVO §§ 30, 34; StGB §§ 142, 316, 323c; Rahmenplan Fahrschulausbildung Klasse B (Sachgebiete Persönliche Voraussetzungen, Umweltschutz, Verhalten nach Unfällen)",
+   "summary": [
+    [
+     "Voraussetzungen für Klasse B",
+     "Mindestalter 18 Jahre, beim begleiteten Fahren ab 17 (BF17). Für den Antrag sind u. a. ein Sehtest und eine Erste-Hilfe-Schulung nachzuweisen. Wer eine Sehhilfe braucht, erhält eine Auflage (Schlüsselzahl 01) und muss sie beim Fahren tragen. Nach § 2 FeV darf, wer wegen körperlicher oder geistiger Mängel nicht sicher fahren kann, nur teilnehmen, wenn er Vorsorge getroffen hat."
+    ],
+    [
+     "Begleitetes Fahren ab 17",
+     "Beim BF17 darf nur mit einer namentlich eingetragenen Begleitperson gefahren werden. Diese muss mindestens 30 Jahre alt sein, seit mindestens fünf Jahren Klasse B besitzen, darf höchstens einen Punkt im Fahreignungsregister haben und muss selbst die Alkohol- und Drogengrenzen einhalten. Sie berät, greift aber nicht ins Steuer."
+    ],
+    [
+     "Alkohol",
+     "Für Fahranfänger in der Probezeit und unter 21 gilt ein absolutes Alkoholverbot (§ 24c StVG). Ab 0,5 ‰ bzw. 0,25 mg/l Atemalkohol handelt jeder ordnungswidrig (§ 24a StVG; erstmals Regelsatz 500 €, 2 Punkte, 1 Monat Fahrverbot). Ab 0,3 ‰ mit Ausfallerscheinungen und ab 1,1 ‰ immer ist es eine Straftat; ab 1,6 ‰ wird in der Regel eine MPU angeordnet. Der Körper baut nur etwa 0,1 ‰ pro Stunde ab."
+    ],
+    [
+     "Cannabis und andere Drogen",
+     "Für THC gilt seit 2024 ein Grenzwert von 3,5 ng/ml Blutserum; Fahranfänger und unter 21-Jährige dürfen nicht unter Cannabiseinfluss fahren. Für andere Drogen wie Amphetamin oder Kokain genügt der Nachweis im Blut für eine Ordnungswidrigkeit (§ 24a Abs. 2 StVG); die Fahrerlaubnisbehörde prüft zusätzlich die Eignung. Medikamente können die Fahrtüchtigkeit erheblich beeinträchtigen."
+    ],
+    [
+     "Fahreignungsregister",
+     "Das Kraftfahrt-Bundesamt in Flensburg speichert verkehrsrelevante Verstöße mit 1 bis 3 Punkten: 1 Punkt für Ordnungswidrigkeiten (in der Regel ab 60 € Geldbuße), 2 Punkte für grobe Ordnungswidrigkeiten mit Regelfahrverbot oder Straftaten ohne Entziehung, 3 Punkte für Straftaten mit Entziehung. Tilgung nach 2,5, 5 oder 10 Jahren."
+    ],
+    [
+     "Fahreignungs-Bewertungssystem",
+     "1–3 Punkte: Vormerkung; 4–5 Punkte: Ermahnung mit Hinweis auf das freiwillige Fahreignungsseminar; 6–7 Punkte: Verwarnung; ab 8 Punkten: Entziehung der Fahrerlaubnis. Ein Fahreignungsseminar bringt bei einem Stand von 1 bis 5 Punkten einen Punkt Abzug, höchstens einmal in fünf Jahren."
+    ],
+    [
+     "Probezeit",
+     "Die Probezeit dauert zwei Jahre. Ein schwerwiegender A-Verstoß oder zwei B-Verstöße führen zu einem Aufbauseminar und zur Verlängerung auf vier Jahre. Ein weiterer Verstoß danach bringt eine schriftliche Verwarnung mit Empfehlung einer verkehrspsychologischen Beratung; ein nochmaliger Verstoß führt zur Entziehung der Fahrerlaubnis."
+    ],
+    [
+     "Umweltbewusst fahren",
+     "Früh hochschalten, niedertourig und vorausschauend fahren, Schwung nutzen und im eingelegten Gang rollen lassen (Schubabschaltung). Motor bei längerem Halt abstellen, nicht im Stand warmlaufen lassen, Kurzstrecken vermeiden, unnötige Lasten und Dachaufbauten entfernen, Reifendruck prüfen. Der Luftwiderstand steigt mit dem Quadrat der Geschwindigkeit."
+    ],
+    [
+     "Verhalten nach einem Unfall",
+     "Sofort anhalten, Warnblinklicht, Warnweste, Unfallstelle mit Warndreieck sichern, Verletzten helfen, Notruf 112. Unfallbeteiligt ist jeder, dessen Verhalten zum Unfall beigetragen haben kann; er muss Feststellungen ermöglichen und warten (§ 34 StVO, § 142 StGB). Wer nicht hilft, obwohl es zumutbar ist, macht sich strafbar (§ 323c StGB)."
+    ],
+    [
+     "Erste Hilfe",
+     "Notruf mit den W-Fragen: Wo? Was ist geschehen? Wie viele Verletzte? Welche Verletzungen? Warten auf Rückfragen. Bewusstlos mit normaler Atmung: stabile Seitenlage; ohne normale Atmung: Herzdruckmassage 30 : 2, Frequenz 100–120 pro Minute, Tiefe 5–6 cm, Defibrillator nutzen. Bei starker Blutung Druckverband; bei Bewusstlosen mit Motorradhelm den Helm vorsichtig abnehmen."
+    ]
+   ],
+   "mustKnow": [
+    "Klasse B ab 18; BF17 ab 17 mit eingetragener Begleitperson (mind. 30 Jahre, 5 Jahre Klasse B, höchstens 1 Punkt).",
+    "Vor dem Antrag: Sehtest und Erste-Hilfe-Schulung; Schlüsselzahl 01 = Sehhilfe beim Fahren tragen.",
+    "Probezeit und unter 21: 0,0 ‰ und kein Cannabis (§ 24c StVG); Verstoß ist ein A-Verstoß.",
+    "0,5 ‰ = 0,25 mg/l Atemalkohol; erstmals Regelsatz 500 €, 2 Punkte, 1 Monat Fahrverbot.",
+    "0,3 ‰ + Ausfallerscheinung oder 1,1 ‰ = Straftat; ab 1,6 ‰ in der Regel MPU.",
+    "Abbau nur etwa 0,1 ‰ pro Stunde – Restalkohol am nächsten Morgen beachten.",
+    "Punkte: 1 (OWi), 2 (grobe OWi/Straftat ohne Entziehung), 3 (Straftat mit Entziehung); Tilgung 2,5 / 5 / 10 Jahre.",
+    "Maßnahmen: 4–5 Ermahnung, 6–7 Verwarnung, ab 8 Entziehung; Seminar −1 Punkt nur bei 1–5 Punkten, einmal in 5 Jahren.",
+    "Probezeit 2 Jahre; 1 A- oder 2 B-Verstöße → Aufbauseminar + 4 Jahre; danach Verwarnung, dann Entziehung.",
+    "Umwelt: früh hochschalten, Schubabschaltung nutzen, Motor bei Halt aus, Dachbox ab; Luftwiderstand ∝ v².",
+    "Unfall: absichern – Notruf 112 – helfen – warten; unerlaubtes Entfernen ist strafbar (§ 142 StGB).",
+    "Erste Hilfe: stabile Seitenlage bei Bewusstlosigkeit mit Atmung; sonst 30 : 2, 100–120/min, 5–6 cm, AED."
+   ],
+   "haps": [
+    {
+     "f": "Probezeit-Maßnahmen in der richtigen Reihenfolge?",
+     "b": "1. A-Verstoß (oder 2 B): Aufbauseminar + Verlängerung auf 4 Jahre → 2. Verwarnung + Empfehlung verkehrspsychologische Beratung → 3. Entziehung",
+     "hot": true
+    },
+    {
+     "f": "Fahreignungs-Bewertungssystem?",
+     "b": "1–3 Vormerkung, 4–5 Ermahnung, 6–7 Verwarnung, 8 Entziehung; Seminar −1 Punkt (bei 1–5 Punkten)",
+     "hot": true
+    },
+    {
+     "f": "Begleitperson BF17?",
+     "b": "mind. 30 Jahre, mind. 5 Jahre Klasse B, höchstens 1 Punkt, selbst unter 0,5 ‰ und drogenfrei"
+    },
+    {
+     "f": "Wie viel Promille baut der Körper pro Stunde ab?",
+     "b": "Nur etwa 0,1 ‰ – Kaffee, Schlaf oder frische Luft beschleunigen nichts."
+    },
+    {
+     "f": "Tilgungsfristen im Fahreignungsregister?",
+     "b": "1 Punkt: 2,5 Jahre; 2 Punkte: 5 Jahre; 3 Punkte: 10 Jahre"
+    },
+    {
+     "f": "Die W-Fragen beim Notruf?",
+     "b": "Wo? Was? Wie viele? Welche Verletzungen? Warten auf Rückfragen!"
+    },
+    {
+     "f": "Herz-Lungen-Wiederbelebung?",
+     "b": "30 Kompressionen : 2 Beatmungen; 100–120/min; 5–6 cm tief; AED einsetzen"
+    },
+    {
+     "f": "Luftwiderstand 130 statt 100 km/h?",
+     "b": "(130 : 100)² = 1,69 – rund 69 % mehr Luftwiderstand"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ab welchem Alter darf man mit einer Fahrerlaubnis der Klasse B ohne Begleitperson fahren?",
+     "o": [
+      "ab 16 Jahren",
+      "ab 17 Jahren",
+      "ab 19 Jahren",
+      "ab 18 Jahren",
+      "ab 21 Jahren"
+     ],
+     "a": 3,
+     "e": "Das Mindestalter für Klasse B beträgt 18 Jahre (Antwort 18). Beim begleiteten Fahren (BF17) darf man schon mit 17 fahren, aber nur mit einer eingetragenen Begleitperson; ab dem 18. Geburtstag fällt diese Pflicht weg. 16 Jahre gilt z. B. für Klasse A1, 21 Jahre ist im Zusammenhang mit Klasse B nur die Altersgrenze für das Alkoholverbot (§ 24c StVG), kein Mindestalter.",
+     "l": 1,
+     "k": "Fahrerlaubnis-Verordnung § 10 Abs. 1; § 48a"
+    },
+    {
+     "q": "Welche Voraussetzungen muss eine Begleitperson beim begleiteten Fahren ab 17 erfüllen?",
+     "o": [
+      "mindestens 30 Jahre alt, seit mindestens fünf Jahren Klasse B und höchstens ein Punkt im Fahreignungsregister",
+      "mindestens 18 Jahre alt und im Besitz eines Führerscheins",
+      "Fahrlehrerin oder Fahrlehrer",
+      "mindestens 25 Jahre alt, beliebig viele Punkte",
+      "ein Elternteil, unabhängig vom Führerschein"
+     ],
+     "a": 0,
+     "e": "§ 48a Abs. 5 FeV verlangt für die Begleitperson: mindestens 30 Jahre, seit mindestens fünf Jahren Fahrerlaubnis der Klasse B, im Fahreignungsregister mit nicht mehr als einem Punkt belastet; sie muss namentlich eingetragen sein und selbst die Alkohol- und Drogengrenzen einhalten. Ein Fahrlehrer ist nicht nötig, und Eltern ohne diese Voraussetzungen dürfen nicht begleiten.",
+     "l": 2,
+     "k": "Fahrerlaubnis-Verordnung § 48a Abs. 5"
+    },
+    {
+     "q": "Welche Nachweise sind für den Erwerb der Fahrerlaubnis Klasse B unter anderem erforderlich?",
+     "o": [
+      "ein Gesundheitszeugnis vom Facharzt und ein Lebenslauf",
+      "ein Schulabschlusszeugnis",
+      "eine bestandene Sprachprüfung",
+      "eine Bescheinigung über den Besitz eines eigenen Autos",
+      "ein Sehtest und eine Schulung in Erster Hilfe"
+     ],
+     "a": 4,
+     "e": "Für Klasse B müssen Bewerber u. a. nachweisen, dass sie ausreichend sehen (Sehtest, § 12 FeV) und an einer Schulung in Erster Hilfe teilgenommen haben (§ 19 FeV). Ein Facharztzeugnis ist nur bei Zweifeln an der Eignung nötig. Schulabschluss, Sprachprüfung oder ein eigenes Fahrzeug sind keine Voraussetzungen; die Theorieprüfung kann in mehreren Sprachen abgelegt werden.",
+     "l": 1,
+     "k": "Fahrerlaubnis-Verordnung §§ 12, 19, 21"
+    },
+    {
+     "q": "In Ihrem Führerschein steht bei Klasse B die Schlüsselzahl 01. Was bedeutet das?",
+     "o": [
+      "Sie müssen beim Fahren eine Sehhilfe (Brille oder Kontaktlinsen) tragen.",
+      "Sie dürfen nur Fahrzeuge mit Automatikgetriebe fahren.",
+      "Sie dürfen nur tagsüber fahren.",
+      "Sie befinden sich in der Probezeit.",
+      "Sie dürfen nur innerorts fahren."
+     ],
+     "a": 0,
+     "e": "Die Schlüsselzahl 01 ist eine Auflage zur Korrektur des Sehvermögens: Beim Führen eines Kraftfahrzeugs muss eine Brille oder Kontaktlinsen getragen werden. Eine Beschränkung auf Automatik wird mit der Schlüsselzahl 78 vermerkt. Tageszeit- oder Ortsbeschränkungen sind nicht gemeint, und die Probezeit steht nicht als Schlüsselzahl im Führerschein.",
+     "l": 1,
+     "k": "Fahrerlaubnis-Verordnung Anlage 9 (Schlüsselzahlen)"
+    },
+    {
+     "q": "Ein Fahrer hat sich den rechten Fuß verletzt und kann das Bremspedal nur unter Schmerzen treten. Was gilt nach § 2 FeV?",
+     "o": [
+      "Er darf fahren, solange seine Fahrerlaubnis gültig ist.",
+      "Er darf fahren, wenn er langsamer als 50 km/h fährt.",
+      "Er darf nur fahren, wenn er Vorsorge getroffen hat, dass andere nicht gefährdet werden – sonst muss er auf das Fahren verzichten.",
+      "Er muss nur den Beifahrer informieren.",
+      "Er darf fahren, wenn er die Warnblinkanlage einschaltet."
+     ],
+     "a": 2,
+     "e": "§ 2 Abs. 1 FeV: Wer sich infolge körperlicher oder geistiger Beeinträchtigungen nicht sicher im Verkehr bewegen kann, darf nur teilnehmen, wenn er Vorsorge getroffen hat, dass er andere nicht gefährdet. Jeder Fahrer ist also selbst verantwortlich. Eine gültige Fahrerlaubnis, langsames Fahren, Hinweise an Mitfahrer oder Warnblinklicht ersetzen diese Vorsorge nicht.",
+     "l": 2,
+     "k": "Fahrerlaubnis-Verordnung § 2 Abs. 1"
+    },
+    {
+     "q": "Der Beipackzettel Ihres neuen Medikaments warnt, dass es die Reaktionsfähigkeit beeinträchtigen kann. Was tun Sie?",
+     "o": [
+      "Ich fahre, weil Medikamente im Straßenverkehr erlaubt sind.",
+      "Ich trinke vor der Fahrt einen Kaffee, dann ist alles in Ordnung.",
+      "Ich fahre nur Kurzstrecken unter 10 km.",
+      "Ich nehme die doppelte Dosis, damit die Wirkung schneller vorbei ist.",
+      "Ich fahre nicht, bis ich mit Ärztin oder Apotheker geklärt habe, ob und wann ich wieder sicher fahren kann."
+     ],
+     "a": 4,
+     "e": "Viele Medikamente (z. B. Schlaf-, Beruhigungs-, Schmerz- oder Allergiemittel) können die Fahrtüchtigkeit beeinträchtigen. Wer trotzdem fährt und dabei unsicher fährt, riskiert Straftatbestände wie § 315c oder § 316 StGB. Richtig ist, Rücksprache zu halten und im Zweifel nicht zu fahren. Kaffee, kurze Strecken oder eine erhöhte Dosis helfen nicht – die doppelte Dosis ist sogar gefährlich.",
+     "l": 1,
+     "k": "StVG § 24a Abs. 2; StGB § 316; Fahrerlaubnis-Verordnung § 2"
+    },
+    {
+     "q": "Welcher Atemalkoholwert entspricht der Grenze von 0,5 Promille nach § 24a StVG?",
+     "o": [
+      "0,05 mg/l",
+      "0,25 mg/l",
+      "0,5 mg/l",
+      "0,8 mg/l",
+      "1,1 mg/l"
+     ],
+     "a": 1,
+     "e": "§ 24a Abs. 1 StVG nennt zwei gleichwertige Grenzwerte: 0,25 mg/l Alkohol in der Atemluft oder 0,5 ‰ im Blut (Ergebnis 0,25 mg/l). Der Atemwert ist also zahlenmäßig etwa die Hälfte des Blutwerts. 0,5 mg/l wäre doppelt so hoch, 0,05 mg/l zu niedrig. 0,8 ‰ war eine frühere Grenze, und 1,1 ‰ ist der Blutwert für absolute Fahruntüchtigkeit, nicht ein Atemwert.",
+     "l": 3,
+     "k": "Straßenverkehrsgesetz § 24a Abs. 1"
+    },
+    {
+     "q": "Ein 35-jähriger Autofahrer wird erstmals mit 0,6 ‰ ohne Ausfallerscheinungen kontrolliert. Welche Regelfolge sieht der Bußgeldkatalog vor?",
+     "o": [
+      "nur eine Verwarnung ohne Geldbuße",
+      "Geldbuße von 50 € ohne Punkte",
+      "Geldbuße von 500 €, 2 Punkte und 1 Monat Fahrverbot",
+      "sofortige Entziehung der Fahrerlaubnis und Freiheitsstrafe",
+      "keine Folge, weil er keine Ausfallerscheinungen hat"
+     ],
+     "a": 2,
+     "e": "Ab 0,5 ‰ handelt jeder Kraftfahrer ordnungswidrig (§ 24a StVG), auch ohne Fahrfehler. Beim ersten Verstoß sieht die Bußgeldkatalog-Verordnung im Regelfall 500 € Geldbuße, ein Monat Fahrverbot und 2 Punkte vor; bei Wiederholung steigen Buße und Fahrverbot. Eine Straftat mit Entziehung läge erst ab 1,1 ‰ oder bei alkoholbedingten Ausfallerscheinungen ab 0,3 ‰ vor.",
+     "l": 2,
+     "k": "StVG § 24a; Bußgeldkatalog-Verordnung Anlage, lfd. Nr. 241"
+    },
+    {
+     "q": "Eine 22-jährige Fahrerin, die seit einem Jahr ihren Führerschein hat, fährt nach einem Glas Sekt mit 0,2 ‰ ohne Fahrfehler. Was gilt?",
+     "o": [
+      "Nichts, weil sie über 21 ist.",
+      "Nichts, weil der Wert unter 0,5 ‰ liegt.",
+      "Es ist nur eine Straftat, wenn sie einen Unfall verursacht.",
+      "Sie erhält nur einen mündlichen Hinweis der Polizei.",
+      "Sie begeht eine Ordnungswidrigkeit nach § 24c StVG; das ist ein A-Verstoß, der zu Aufbauseminar und Verlängerung der Probezeit führt."
+     ],
+     "a": 4,
+     "e": "Das Alkoholverbot des § 24c StVG gilt für alle, die unter 21 sind ODER sich in der Probezeit befinden. Die Fahrerin ist zwar 22, aber erst ein Jahr im Besitz der Fahrerlaubnis, also in der Probezeit. Der Verstoß kostet in der Regel 250 € und 1 Punkt und ist ein A-Verstoß: Aufbauseminar (besonderes Aufbauseminar bei Alkohol) und Verlängerung der Probezeit auf vier Jahre. Die 0,5-‰-Grenze gilt für sie nicht.",
+     "l": 2,
+     "k": "Straßenverkehrsgesetz §§ 2a, 24c; FeV Anlage 12"
+    },
+    {
+     "q": "Ein Mann (80 kg) trinkt einen Liter Bier mit 5 Vol.-% Alkohol. Nach der Widmark-Formel (Alkohol in g = ml · Vol.-% · 0,8; Promille = Alkohol in g : (Körpergewicht · 0,7)) ergibt sich ungefähr welcher theoretische Höchstwert?",
+     "o": [
+      "etwa 0,7 ‰",
+      "etwa 0,2 ‰",
+      "etwa 0,4 ‰",
+      "etwa 1,1 ‰",
+      "etwa 1,6 ‰"
+     ],
+     "a": 0,
+     "e": "Alkoholmenge: 1000 ml · 0,05 · 0,8 g/ml = 40 g. Verteilung: 80 kg · 0,7 = 56. 40 : 56 ≈ 0,71, also etwa 0,7 ‰ (Ergebnis 0,7 ‰). Wegen des Resorptionsdefizits liegt der tatsächliche Wert meist etwas darunter, schwankt aber individuell stark. Schon ein Liter Bier kann also über die 0,5-‰-Grenze führen. 0,2 und 0,4 ‰ unterschätzen, 1,1 und 1,6 ‰ überschätzen die Menge.",
+     "l": 3,
+     "k": "Rechtsmedizinische Widmark-Formel (Näherung); StVG § 24a"
+    },
+    {
+     "q": "Ein Fahrer hat um 2 Uhr nachts 1,2 ‰. Rechnen Sie mit einem Abbau von 0,1 ‰ pro Stunde. Wie hoch ist sein Wert um 8 Uhr morgens ungefähr, und darf er dann fahren (keine Probezeit, über 21)?",
+     "o": [
+      "etwa 0,0 ‰ – er darf fahren",
+      "etwa 0,2 ‰ – er darf fahren",
+      "etwa 0,6 ‰ – er darf nicht fahren, weil er noch über 0,5 ‰ liegt",
+      "etwa 1,2 ‰ – Alkohol wird im Schlaf nicht abgebaut",
+      "etwa 0,4 ‰ – er darf fahren, wenn er gefrühstückt hat"
+     ],
+     "a": 2,
+     "e": "Zwischen 2 und 8 Uhr liegen 6 Stunden; 6 · 0,1 ‰ = 0,6 ‰ Abbau. 1,2 − 0,6 = 0,6 ‰ (Ergebnis 0,6 ‰). Damit liegt er noch über der 0,5-‰-Grenze und begeht eine Ordnungswidrigkeit; bei Ausfallerscheinungen sogar eine Straftat. Restalkohol am Morgen wird oft unterschätzt. Schlaf baut Alkohol nicht schneller, aber auch nicht gar nicht ab; ein Frühstück beschleunigt nichts.",
+     "l": 3,
+     "k": "StVG § 24a; Fahrschullehrplan (Alkoholabbau)"
+    },
+    {
+     "q": "Ab welcher Blutalkoholkonzentration ordnet die Fahrerlaubnisbehörde nach einer Trunkenheitsfahrt in der Regel eine medizinisch-psychologische Untersuchung (MPU) an?",
+     "o": [
+      "ab 1,6 ‰",
+      "ab 0,3 ‰",
+      "ab 0,5 ‰",
+      "ab 0,8 ‰",
+      "ab 3,0 ‰"
+     ],
+     "a": 0,
+     "e": "§ 13 Satz 1 Nr. 2 Buchst. c FeV: Ein medizinisch-psychologisches Gutachten ist beizubringen, wenn ein Fahrzeug mit 1,6 ‰ oder mehr bzw. 0,8 mg/l Atemalkohol geführt wurde (Ergebnis 1,6 ‰). Eine MPU kann auch bei wiederholten Alkoholverstößen oder Anzeichen für Alkoholmissbrauch angeordnet werden. 0,3 ‰, 0,5 ‰ und 0,8 ‰ sind andere bzw. frühere Grenzwerte; 3,0 ‰ ist viel zu hoch.",
+     "l": 2,
+     "k": "Fahrerlaubnis-Verordnung § 13 Satz 1 Nr. 2"
+    },
+    {
+     "q": "Ein 19-jähriger Fahranfänger hat am Abend Cannabis konsumiert und will am nächsten Morgen fahren. Was gilt für ihn?",
+     "o": [
+      "Für ihn gilt der THC-Grenzwert von 3,5 ng/ml wie für alle.",
+      "Für Fahranfänger und unter 21-Jährige gilt ein Cannabisverbot beim Fahren; er darf nicht unter Cannabiswirkung fahren.",
+      "Cannabis ist seit 2024 legal, also darf er immer fahren.",
+      "Er darf fahren, wenn er zusätzlich kein Bier getrunken hat.",
+      "Er darf fahren, wenn ein Beifahrer über 30 dabei ist."
+     ],
+     "a": 1,
+     "e": "Seit der Gesetzesänderung von 2024 gilt neben dem Grenzwert von 3,5 ng/ml THC für erfahrene Fahrer ein Cannabisverbot für Fahranfänger in der Probezeit und für Personen unter 21 (§ 24c StVG). Die Teillegalisierung des Besitzes erlaubt kein Fahren unter Cannabiseinfluss. THC kann lange nachweisbar sein; ein Beifahrer oder der Verzicht auf Alkohol ändert daran nichts.",
+     "l": 1,
+     "k": "Straßenverkehrsgesetz §§ 24a, 24c (Fassung 2024)"
+    },
+    {
+     "q": "Bei einer Verkehrskontrolle wird im Blut eines Fahrers Amphetamin nachgewiesen. Er ist völlig unauffällig gefahren. Was trifft zu?",
+     "o": [
+      "Er handelt ordnungswidrig nach § 24a Abs. 2 StVG; zusätzlich prüft die Fahrerlaubnisbehörde seine Eignung, was bei harten Drogen in der Regel zur Entziehung führt.",
+      "Ohne Fahrfehler ist das folgenlos.",
+      "Es kommt nur darauf an, ob er mehr als 0,5 ‰ Alkohol hatte.",
+      "Er erhält nur eine Verwarnung ohne Punkte.",
+      "Er muss lediglich ein Fahreignungsseminar besuchen."
+     ],
+     "a": 0,
+     "e": "Für die in der Anlage zu § 24a StVG genannten Drogen (z. B. Amphetamin, Kokain, Heroin) genügt der Nachweis der Substanz im Blut; Fahrfehler sind nicht erforderlich. Unabhängig vom Bußgeldverfahren gilt die Einnahme harter Drogen nach der FeV in der Regel als Ausschluss der Fahreignung, die Behörde entzieht dann die Fahrerlaubnis. Alkoholgrenzen, Verwarnung oder Seminar treffen den Fall nicht.",
+     "l": 3,
+     "k": "StVG § 24a Abs. 2 und Anlage; FeV § 46, Anlage 4 Nr. 9"
+    },
+    {
+     "q": "Welche Behörde führt das Fahreignungsregister (umgangssprachlich „Punkte in Flensburg“)?",
+     "o": [
+      "das Bundeskriminalamt",
+      "die örtliche Polizei",
+      "der TÜV",
+      "das Kraftfahrt-Bundesamt",
+      "die Kfz-Versicherung"
+     ],
+     "a": 3,
+     "e": "Das Fahreignungsregister wird vom Kraftfahrt-Bundesamt (KBA) mit Sitz in Flensburg geführt (§ 28 StVG). Dort werden rechtskräftige verkehrsrelevante Entscheidungen gespeichert. Die Polizei meldet Verstöße nur an die Bußgeldstelle, der TÜV prüft Fahrzeuge und führt Prüfungen durch, und Versicherungen haben kein eigenes Punkteregister. Das BKA ist für Kriminalpolizei-Aufgaben zuständig.",
+     "l": 1,
+     "k": "Straßenverkehrsgesetz § 28"
+    },
+    {
+     "q": "Ein Fahrer erreicht 4 Punkte im Fahreignungsregister. Welche Maßnahme ergreift die Fahrerlaubnisbehörde?",
+     "o": [
+      "schriftliche Ermahnung mit Hinweis auf das freiwillige Fahreignungsseminar",
+      "sofortige Entziehung der Fahrerlaubnis",
+      "Anordnung einer MPU",
+      "keine Maßnahme bis 8 Punkte",
+      "Fahrverbot von drei Monaten"
+     ],
+     "a": 0,
+     "e": "Nach § 4 Abs. 5 StVG wird bei 4 oder 5 Punkten die Person schriftlich ermahnt und auf die Möglichkeit eines freiwilligen Fahreignungsseminars hingewiesen. Bei 6 oder 7 Punkten folgt eine Verwarnung, ab 8 Punkten die Entziehung. Eine MPU wird nicht wegen 4 Punkten angeordnet, und ein Fahrverbot ist eine Nebenfolge einzelner Verstöße, keine Maßnahme des Punktesystems.",
+     "l": 2,
+     "k": "Straßenverkehrsgesetz § 4 Abs. 5"
+    },
+    {
+     "q": "Ab welchem Punktestand erhält man eine Verwarnung (zweite Stufe des Fahreignungs-Bewertungssystems)?",
+     "o": [
+      "ab 1 Punkt",
+      "ab 6 Punkten",
+      "ab 3 Punkten",
+      "ab 8 Punkten",
+      "ab 10 Punkten"
+     ],
+     "a": 1,
+     "e": "Das Fahreignungs-Bewertungssystem hat drei Maßnahmenstufen: 4–5 Punkte Ermahnung, 6–7 Punkte Verwarnung (Ergebnis 6 Punkte), ab 8 Punkten gilt man als ungeeignet, und die Fahrerlaubnis wird entzogen. Bei 1 bis 3 Punkten erfolgt nur eine Vormerkung. 10 Punkte gibt es im aktuellen System nicht als Grenze; sie stammen eher aus dem alten System mit bis zu 18 Punkten.",
+     "l": 2,
+     "k": "Straßenverkehrsgesetz § 4 Abs. 5"
+    },
+    {
+     "q": "Unter welchen Bedingungen bringt die Teilnahme an einem Fahreignungsseminar einen Punktabzug?",
+     "o": [
+      "bei einem Stand von 1 bis 5 Punkten; Abzug von 1 Punkt, höchstens einmal innerhalb von fünf Jahren",
+      "bei jedem Punktestand; Abzug von 2 Punkten",
+      "nur bei 6 oder 7 Punkten; Abzug von 3 Punkten",
+      "nur in der Probezeit",
+      "bei 8 Punkten, um die Entziehung zu verhindern"
+     ],
+     "a": 0,
+     "e": "§ 4 Abs. 7 StVG: Wer bei einem Stand von 1 bis 5 Punkten freiwillig ein Fahreignungsseminar besucht, erhält einen Punkt Abzug – das ist nur einmal innerhalb von fünf Jahren möglich. Bei 6 oder mehr Punkten bringt das Seminar keinen Abzug mehr; bei 8 Punkten kann es die Entziehung nicht verhindern. In der Probezeit gibt es stattdessen das verpflichtende Aufbauseminar.",
+     "l": 3,
+     "k": "Straßenverkehrsgesetz § 4 Abs. 7"
+    },
+    {
+     "q": "Wie viele Punkte werden für eine Straftat im Straßenverkehr eingetragen, bei der das Gericht die Fahrerlaubnis entzieht (z. B. Trunkenheitsfahrt mit 1,2 ‰)?",
+     "o": [
+      "1 Punkt",
+      "3 Punkte",
+      "2 Punkte",
+      "4 Punkte",
+      "8 Punkte"
+     ],
+     "a": 1,
+     "e": "Nach § 4 Abs. 2 StVG gibt es 3 Punkte für Straftaten mit Entziehung der Fahrerlaubnis oder isolierter Sperre (Ergebnis 3 Punkte), 2 Punkte für Straftaten ohne Entziehung und für besonders verkehrssicherheitsbeeinträchtigende Ordnungswidrigkeiten (meist mit Fahrverbot), 1 Punkt für andere verkehrssicherheitsrelevante Ordnungswidrigkeiten. 4 oder 8 Punkte für eine einzelne Tat gibt es nicht.",
+     "l": 3,
+     "k": "Straßenverkehrsgesetz § 4 Abs. 2"
+    },
+    {
+     "q": "Nach welcher Frist wird eine Ordnungswidrigkeit, die mit 1 Punkt bewertet wurde, im Fahreignungsregister getilgt?",
+     "o": [
+      "nach sechs Monaten",
+      "nach zweieinhalb Jahren",
+      "nach einem Jahr",
+      "nach zehn Jahren",
+      "nie"
+     ],
+     "a": 1,
+     "e": "§ 29 Abs. 1 StVG: Die Tilgungsfrist beträgt zweieinhalb Jahre bei Ordnungswidrigkeiten mit 1 Punkt, fünf Jahre bei Entscheidungen mit 2 Punkten und zehn Jahre bei Straftaten mit Entziehung (3 Punkte). Die Frist beginnt in der Regel mit der Rechtskraft. Sechs Monate oder ein Jahr sind zu kurz; nach Ablauf der Tilgungsfrist bleibt der Eintrag noch ein Jahr in einer Überliegefrist gespeichert.",
+     "l": 3,
+     "k": "Straßenverkehrsgesetz § 29 Abs. 1"
+    },
+    {
+     "q": "Sie parken im eingeschränkten Halteverbot und erhalten ein Verwarnungsgeld von 25 €. Bekommen Sie dafür einen Punkt?",
+     "o": [
+      "Ja, jeder Verstoß gibt einen Punkt.",
+      "Nein, Punkte werden nur für verkehrssicherheitsrelevante Verstöße eingetragen, in der Regel ab einer Geldbuße von 60 €.",
+      "Ja, aber nur in der Probezeit.",
+      "Ja, zwei Punkte, weil Parken die Sicherheit gefährdet.",
+      "Nein, Punkte gibt es nur für Straftaten."
+     ],
+     "a": 1,
+     "e": "Ins Fahreignungsregister werden nur Ordnungswidrigkeiten eingetragen, die in der Anlage 13 zur FeV als verkehrssicherheitsrelevant aufgeführt sind – in der Regel mit einer Geldbuße von mindestens 60 €. Ein einfacher Parkverstoß mit Verwarnungsgeld bleibt punktefrei. Auch in der Probezeit zählt er nicht als A- oder B-Verstoß. Punkte gibt es aber nicht nur für Straftaten, sondern auch für viele Ordnungswidrigkeiten.",
+     "l": 2,
+     "k": "Straßenverkehrsgesetz §§ 4, 28; FeV Anlage 13"
+    },
+    {
+     "q": "Eine Fahrerin hat 5 Punkte, besucht freiwillig ein Fahreignungsseminar und erhält später für einen groben Verstoß 2 weitere Punkte. Wie viele Punkte hat sie dann, und welche Maßnahme folgt?",
+     "o": [
+      "7 Punkte – Ermahnung",
+      "5 Punkte – keine Maßnahme",
+      "8 Punkte – Entziehung",
+      "4 Punkte – Ermahnung",
+      "6 Punkte – Verwarnung"
+     ],
+     "a": 4,
+     "e": "Durch das Seminar sinkt der Stand von 5 auf 4 Punkte (Abzug 1 Punkt, da Stand 1–5). Mit 2 neuen Punkten ergibt sich 4 + 2 = 6 Punkte (Ergebnis 6 Punkte). Bei 6 oder 7 Punkten wird sie verwarnt und erneut auf das Seminar hingewiesen, das dann aber keinen Abzug mehr bringt. 7 Punkte entstünden ohne Seminar; 8 Punkte erreicht sie nicht.",
+     "l": 3,
+     "k": "Straßenverkehrsgesetz § 4 Abs. 5 und 7"
+    },
+    {
+     "q": "Was geschieht in der Regel, wenn ein Fahranfänger in der Probezeit einen schwerwiegenden Verstoß (A-Verstoß) begeht?",
+     "o": [
+      "Die Fahrerlaubnis wird sofort für immer entzogen.",
+      "Es passiert nichts außer einem Bußgeld.",
+      "Er muss an einem Aufbauseminar teilnehmen, und die Probezeit verlängert sich auf vier Jahre.",
+      "Die Probezeit beginnt von vorne mit zwei Jahren.",
+      "Er muss die praktische Prüfung wiederholen."
+     ],
+     "a": 2,
+     "e": "§ 2a Abs. 2 Nr. 1 StVG: Nach einem A-Verstoß (oder zwei B-Verstößen) ordnet die Behörde die Teilnahme an einem Aufbauseminar an; nach § 2a Abs. 2a verlängert sich die Probezeit um zwei Jahre auf insgesamt vier Jahre. Eine sofortige dauerhafte Entziehung, ein Neustart der Probezeit oder eine erneute Prüfung sind beim ersten A-Verstoß nicht vorgesehen. Bußgeld und ggf. Punkte kommen hinzu.",
+     "l": 1,
+     "k": "Straßenverkehrsgesetz § 2a Abs. 2 und 2a"
+    },
+    {
+     "q": "Welcher der folgenden Verstöße ist in der Probezeit ein A-Verstoß?",
+     "o": [
+      "Parken im eingeschränkten Halteverbot ohne Behinderung",
+      "Fahrzeugschein zu Hause vergessen",
+      "Überschreitung der zulässigen Höchstgeschwindigkeit um 21 km/h oder mehr",
+      "unnötiges Laufenlassen des Motors im Stand",
+      "Benutzung der Hupe ohne Grund innerorts"
+     ],
+     "a": 2,
+     "e": "Die Anlage 12 zur FeV teilt Verstöße in schwerwiegende A-Verstöße und weniger schwerwiegende B-Verstöße ein. Geschwindigkeitsüberschreitungen ab 21 km/h gehören zu den A-Verstößen, ebenso z. B. Rotlichtverstöße, Alkohol (§ 24c) und Handy am Steuer. Die übrigen Verstöße werden nur mit Verwarnungsgeld geahndet, sind nicht punktebewehrt und haben deshalb für die Probezeit keine Folge.",
+     "l": 2,
+     "k": "FeV Anlage 12; StVG § 2a"
+    },
+    {
+     "q": "Ein Fahranfänger begeht in der Probezeit zwei weniger schwerwiegende Verstöße (B-Verstöße), z. B. zweimal Fahren mit abgefahrenen Reifen. Was folgt daraus?",
+     "o": [
+      "nichts, B-Verstöße zählen nie",
+      "sofortige Entziehung der Fahrerlaubnis",
+      "nur eine Verlängerung um sechs Monate",
+      "dieselben Maßnahmen wie bei einem A-Verstoß: Aufbauseminar und Verlängerung der Probezeit auf vier Jahre",
+      "nur eine Verwarnung ohne weitere Folgen"
+     ],
+     "a": 3,
+     "e": "Nach § 2a Abs. 2 StVG lösen ein schwerwiegender oder zwei weniger schwerwiegende Verstöße die erste Stufe aus: Aufbauseminar und Verlängerung der Probezeit auf vier Jahre. Ein einzelner B-Verstoß hat für die Probezeit noch keine Folge, zwei aber schon. Eine sofortige Entziehung, eine Verlängerung um sechs Monate oder eine bloße Verwarnung sind für diese Stufe nicht vorgesehen.",
+     "l": 2,
+     "k": "Straßenverkehrsgesetz § 2a Abs. 2; FeV Anlage 12"
+    },
+    {
+     "q": "Eine Fahranfängerin hat nach einem A-Verstoß bereits ein Aufbauseminar besucht. In der verlängerten Probezeit begeht sie erneut einen A-Verstoß. Welche Maßnahme folgt?",
+     "o": [
+      "sofortige Entziehung der Fahrerlaubnis",
+      "schriftliche Verwarnung mit der Empfehlung, innerhalb von zwei Monaten an einer verkehrspsychologischen Beratung teilzunehmen",
+      "ein zweites Aufbauseminar",
+      "eine weitere Verlängerung der Probezeit um vier Jahre",
+      "keine Maßnahme, da sie das Seminar schon besucht hat"
+     ],
+     "a": 1,
+     "e": "§ 2a Abs. 2 Nr. 2 StVG: Nach einem weiteren schwerwiegenden oder zwei weiteren weniger schwerwiegenden Verstößen nach dem Aufbauseminar wird schriftlich verwarnt und die Teilnahme an einer verkehrspsychologischen Beratung innerhalb von zwei Monaten empfohlen. Erst bei einem nochmaligen Verstoß nach Ablauf dieser zwei Monate wird die Fahrerlaubnis entzogen (Nr. 3). Ein zweites Seminar oder eine erneute Verlängerung sind nicht vorgesehen.",
+     "l": 3,
+     "k": "Straßenverkehrsgesetz § 2a Abs. 2 Nr. 2 und 3"
+    },
+    {
+     "q": "Jonas hat mit 17 im Rahmen von BF17 die Fahrerlaubnis bekommen. Wann beginnt seine Probezeit?",
+     "o": [
+      "erst an seinem 18. Geburtstag",
+      "mit der Erteilung der Fahrerlaubnis mit 17",
+      "erst mit 21 Jahren",
+      "mit dem Kauf des ersten eigenen Autos",
+      "erst, wenn er zum ersten Mal allein fährt"
+     ],
+     "a": 1,
+     "e": "Die Probezeit beginnt mit der Erteilung der Fahrerlaubnis (§ 2a Abs. 1 StVG) – beim BF17 also schon mit 17. Dadurch kann sie bei Jonas ohne Verstöße bereits mit 19 enden. Der 18. Geburtstag ändert nur, dass keine Begleitperson mehr nötig ist. Alter 21, Autokauf oder die erste Alleinfahrt sind für den Beginn ohne Bedeutung; das Alkoholverbot bis 21 gilt aber unabhängig davon.",
+     "l": 3,
+     "k": "Straßenverkehrsgesetz § 2a Abs. 1; FeV § 48a"
+    },
+    {
+     "q": "Wie lange dauert die Probezeit nach einem ersten A-Verstoß insgesamt?",
+     "o": [
+      "zwei Jahre",
+      "vier Jahre",
+      "drei Jahre",
+      "fünf Jahre",
+      "zehn Jahre"
+     ],
+     "a": 1,
+     "e": "Die reguläre Probezeit beträgt zwei Jahre. Wird wegen eines A-Verstoßes oder zweier B-Verstöße die Teilnahme an einem Aufbauseminar angeordnet, verlängert sie sich um zwei Jahre, insgesamt also auf vier Jahre (Ergebnis 4 Jahre; § 2a Abs. 2a StVG). Drei, fünf oder zehn Jahre sind nicht vorgesehen. Die Verlängerung tritt auch ein, wenn der Fahranfänger das Seminar sofort besucht.",
+     "l": 1,
+     "k": "Straßenverkehrsgesetz § 2a Abs. 2a"
+    },
+    {
+     "q": "Bei welcher Fahrweise verbraucht ein Pkw mit Verbrennungsmotor in der Regel weniger Kraftstoff?",
+     "o": [
+      "früh hochschalten und mit niedriger Drehzahl gleichmäßig fahren",
+      "in jedem Gang bis zur Höchstdrehzahl beschleunigen",
+      "häufig stark bremsen und wieder beschleunigen",
+      "im Leerlauf bergab rollen lassen",
+      "den Motor vor der Fahrt warmlaufen lassen"
+     ],
+     "a": 0,
+     "e": "Niedrige Drehzahlen, frühes Hochschalten und gleichmäßiges, vorausschauendes Fahren senken Verbrauch, Lärm und Abgase. Hohe Drehzahlen sowie ständiges Bremsen und Beschleunigen erhöhen ihn deutlich. Im Leerlauf rollen verbraucht Kraftstoff, während im eingelegten Gang die Schubabschaltung greift. Warmlaufen im Stand ist unnötig, schädlich für den Motor und nach § 30 StVO unzulässig.",
+     "l": 1,
+     "k": "StVO § 30 Abs. 1; Fahrschullehrplan (Umweltschutz)"
+    },
+    {
+     "q": "Sie fahren auf eine Ampel zu, die gerade auf Rot gesprungen ist. Was ist am umweltbewusstesten?",
+     "o": [
+      "auskuppeln und im Leerlauf ausrollen",
+      "bis kurz vor die Ampel beschleunigen und dann stark bremsen",
+      "zurückschalten und hochtourig heranfahren",
+      "den Motor schon während der Fahrt abstellen",
+      "Gas wegnehmen und im eingelegten Gang rollen lassen, sodass die Schubabschaltung wirkt"
+     ],
+     "a": 4,
+     "e": "Rollt man im eingelegten Gang ohne Gas, unterbricht die Motorsteuerung die Kraftstoffzufuhr (Schubabschaltung) – der Verbrauch ist dann nahezu null. Im Leerlauf muss der Motor dagegen Kraftstoff verbrauchen, um nicht auszugehen. Spätes starkes Bremsen vernichtet Bewegungsenergie, hohe Drehzahl erhöht den Verbrauch. Den Motor während der Fahrt abzustellen ist gefährlich, weil Lenk- und Bremskraftunterstützung ausfallen können.",
+     "l": 2,
+     "k": "Fahrschullehrplan (Umweltschutz, Schubabschaltung)"
+    },
+    {
+     "q": "Sie warten an einer geschlossenen Bahnschranke. Was tun Sie aus Umweltgründen?",
+     "o": [
+      "den Motor laufen lassen, damit die Heizung warm bleibt",
+      "immer wieder Gas geben, damit der Motor nicht ausgeht",
+      "das Fernlicht einschalten",
+      "mit erhöhter Drehzahl warten",
+      "den Motor abstellen"
+     ],
+     "a": 4,
+     "e": "Bei längeren Wartezeiten – etwa an Bahnschranken oder im Stau – sollte man den Motor abstellen; moderne Start-Stopp-Systeme tun das automatisch. § 30 Abs. 1 StVO verbietet unnötiges Laufenlassen von Motoren und vermeidbare Abgas- und Lärmbelästigung. Laufenlassen für die Heizung, Gasgeben oder hohe Drehzahl verschwenden Kraftstoff, und Fernlicht würde andere blenden.",
+     "l": 1,
+     "k": "StVO § 30 Abs. 1"
+    },
+    {
+     "q": "Ihr Dachgepäckträger mit Fahrradhalter bleibt nach dem Urlaub montiert, obwohl Sie ihn wochenlang nicht brauchen. Welche Folge hat das?",
+     "o": [
+      "Der Verbrauch sinkt, weil das Auto stabiler liegt.",
+      "Er hat keinerlei Auswirkung auf den Verbrauch.",
+      "Der Kraftstoffverbrauch steigt vor allem durch den höheren Luftwiderstand.",
+      "Er verringert den Bremsweg.",
+      "Er ist verboten und muss sofort entfernt werden."
+     ],
+     "a": 2,
+     "e": "Dachaufbauten wie Gepäckträger, Fahrradhalter oder Dachboxen erhöhen den Luftwiderstand und damit den Verbrauch, besonders bei höherem Tempo; zusätzlich steigt der Schwerpunkt. Deshalb sollte man sie abbauen, wenn man sie nicht braucht. Sie verbessern weder Fahrstabilität noch Bremsweg. Verboten sind sie nicht – das Abbauen ist eine Empfehlung für umweltbewusstes Fahren.",
+     "l": 2,
+     "k": "Fahrschullehrplan (Umweltschutz)"
+    },
+    {
+     "q": "Der Luftwiderstand eines Fahrzeugs wächst ungefähr mit dem Quadrat der Geschwindigkeit. Um wie viel Prozent ist er bei 130 km/h größer als bei 100 km/h?",
+     "o": [
+      "um etwa 30 %",
+      "um etwa 13 %",
+      "um etwa 100 %",
+      "um etwa 169 %",
+      "um etwa 69 %"
+     ],
+     "a": 4,
+     "e": "Verhältnis der Geschwindigkeiten: 130 : 100 = 1,3. Quadriert: 1,3² = 1,69. Der Luftwiderstand ist also etwa 1,69-mal so groß, das heißt um etwa 69 % größer (Ergebnis 69 %). 30 % wäre der lineare Anstieg der Geschwindigkeit, 169 % verwechselt „1,69-mal so groß“ mit „um 169 % größer“. Deshalb steigt der Verbrauch bei hohem Autobahntempo besonders stark.",
+     "l": 3,
+     "k": "Fahrphysik (Luftwiderstand); Fahrschullehrplan (Umweltschutz)"
+    },
+    {
+     "q": "Ein Pkw verbraucht 7 Liter auf 100 km und fährt im Jahr 12 000 km. Durch spritsparende Fahrweise sinkt der Verbrauch um 15 %. Wie viele Liter werden im Jahr gespart?",
+     "o": [
+      "84 Liter",
+      "105 Liter",
+      "840 Liter",
+      "126 Liter",
+      "180 Liter"
+     ],
+     "a": 3,
+     "e": "Jahresverbrauch: 12 000 km : 100 · 7 l = 840 l. 15 % davon: 840 · 0,15 = 126 l (Ergebnis 126 Liter). 840 l ist der gesamte Verbrauch, 84 l wären nur 10 %, 105 l etwa 12,5 %, und 180 l entstehen, wenn man 15 % von 12 000 km falsch weiterrechnet. Solche Rechnungen zeigen, dass vorausschauendes Fahren sich spürbar auf Kosten und CO2-Ausstoß auswirkt.",
+     "l": 2,
+     "k": "Fahrschullehrplan (Umweltschutz)"
+    },
+    {
+     "q": "Was zeigt eine Umweltzone (Zeichen 270.1) an?",
+     "o": [
+      "Dort gilt Tempo 30.",
+      "Dort dürfen nur Elektroautos fahren.",
+      "Dort ist das Parken grundsätzlich verboten.",
+      "Dort darf nicht gehupt werden.",
+      "Dort dürfen Kraftfahrzeuge nur fahren, wenn sie die vorgeschriebene Plakette haben (in der Regel grün) oder eine Ausnahme gilt."
+     ],
+     "a": 4,
+     "e": "Zeichen 270.1 kennzeichnet den Beginn einer Verkehrsverbotszone zur Verminderung schädlicher Luftverunreinigungen (Umweltzone). Fahren dürfen nur Kraftfahrzeuge mit der durch Zusatzzeichen freigegebenen Plakette – meist grün – oder mit Ausnahmegenehmigung. Ein Tempolimit, ein reines Elektroauto-Gebot, ein Parkverbot oder ein Hupverbot sind mit dem Zeichen nicht verbunden. Einige Städte haben ihre Zonen inzwischen aufgehoben.",
+     "l": 1,
+     "k": "StVO Anlage 2 Zeichen 270.1; 35. BImSchV"
+    },
+    {
+     "q": "Warum ist der Kraftstoffverbrauch auf Kurzstrecken mit kaltem Motor besonders hoch?",
+     "o": [
+      "Weil man auf Kurzstrecken immer im höchsten Gang fährt.",
+      "Der kalte Motor braucht ein fetteres Gemisch und hat höhere Reibung; der Katalysator arbeitet erst nach dem Aufwärmen richtig.",
+      "Weil der Tank bei Kälte undicht wird.",
+      "Weil Kurzstrecken immer bergauf führen.",
+      "Kurzstrecken haben keinen Einfluss auf den Verbrauch."
+     ],
+     "a": 1,
+     "e": "Nach dem Kaltstart ist das Motoröl zähflüssig, die Reibung hoch, und die Motorsteuerung reichert das Gemisch an. Zudem erreicht der Katalysator erst nach einigen Minuten seine Betriebstemperatur, sodass mehr Schadstoffe austreten. Deshalb lohnt es sich, Kurzstrecken zu Fuß, mit dem Rad oder dem ÖPNV zurückzulegen. Gänge, Tankdichtheit und Steigungen erklären den Effekt nicht.",
+     "l": 3,
+     "k": "Fahrschullehrplan (Umweltschutz, Kaltstart)"
+    },
+    {
+     "q": "Wer ist nach § 34 StVO „Unfallbeteiligter“?",
+     "o": [
+      "nur die Person, die den Unfall eindeutig verschuldet hat",
+      "nur Personen, die verletzt wurden",
+      "nur Halter der beteiligten Fahrzeuge",
+      "jede Person, deren Verhalten nach den Umständen zur Verursachung des Unfalls beigetragen haben kann",
+      "nur Zeugen, die den Unfall gesehen haben"
+     ],
+     "a": 3,
+     "e": "§ 34 Abs. 2 StVO: Beteiligt an einem Verkehrsunfall ist jede Person, deren Verhalten nach den Umständen zum Unfall beigetragen haben kann – auf Schuld kommt es dabei nicht an. Beteiligte müssen anhalten, sichern, helfen, ihre Beteiligung angeben und Feststellungen ermöglichen. Wer nur Verletzter, Halter oder Zeuge ist, ist nicht automatisch beteiligt; Zeugen sind aber zur Hilfe verpflichtet, wenn sie erforderlich und zumutbar ist.",
+     "l": 3,
+     "k": "StVO § 34 Abs. 2; StGB § 142"
+    },
+    {
+     "q": "Was gehört bei einem Notruf über 112 an erster Stelle zu den wichtigsten Angaben?",
+     "o": [
+      "Welche Automarke ist beteiligt?",
+      "Wer hat Schuld?",
+      "Wie hoch ist der Sachschaden?",
+      "Wo ist der Unfall passiert?",
+      "Welche Versicherung hat der Unfallgegner?"
+     ],
+     "a": 3,
+     "e": "Die Rettungsleitstelle braucht zuerst den Unfallort, um Kräfte zu schicken; dann folgen: Was ist geschehen? Wie viele Verletzte? Welche Verletzungen? Und dann auf Rückfragen warten, statt sofort aufzulegen. Automarke, Schuldfrage, Sachschaden und Versicherung spielen für die Rettung keine Rolle und kosten wertvolle Zeit. Auf Autobahnen helfen Kilometerangaben auf den Leitpfosten bei der Ortsbeschreibung.",
+     "l": 1,
+     "k": "Erste-Hilfe-Ausbildung (W-Fragen); FeV § 19"
+    },
+    {
+     "q": "Sie kommen als Unbeteiligter an einen Unfall, bei dem eine Person verletzt im Auto sitzt. Es ist niemand sonst da. Was gilt?",
+     "o": [
+      "Ich darf weiterfahren, weil ich nicht beteiligt bin.",
+      "Ich darf nur helfen, wenn ich Ärztin oder Arzt bin.",
+      "Ich muss nur dann helfen, wenn ich die Person kenne.",
+      "Ich muss Hilfe leisten, soweit sie erforderlich und mir zumutbar ist – mindestens den Notruf absetzen.",
+      "Ich muss warten, bis die Polizei mich zum Helfen auffordert."
+     ],
+     "a": 3,
+     "e": "Nach § 323c StGB macht sich strafbar, wer bei Unglücksfällen nicht hilft, obwohl Hilfe erforderlich und zumutbar ist, insbesondere ohne erhebliche eigene Gefahr. Das gilt für alle, nicht nur für Beteiligte oder medizinisches Personal. Notruf, Absichern und Erste Hilfe sind jedem zumutbar. Wer in gutem Glauben hilft, muss keine Haftung für ungewollte Fehler befürchten.",
+     "l": 1,
+     "k": "StGB § 323c"
+    },
+    {
+     "q": "In welcher Reihenfolge handeln Sie, wenn Sie auf einer Landstraße als Erster an einen Unfall kommen?",
+     "o": [
+      "Erste Hilfe leisten, danach anhalten und das Warnblinklicht einschalten",
+      "Fotos von den Fahrzeugen machen, dann Notruf",
+      "Warnblinklicht einschalten und anhalten, Warnweste anziehen, Unfallstelle mit Warndreieck absichern, Notruf, Erste Hilfe",
+      "die Verletzten sofort aus dem Auto ziehen, ohne sich um den Verkehr zu kümmern",
+      "zuerst die Personalien aller Beteiligten aufschreiben"
+     ],
+     "a": 2,
+     "e": "Eigenschutz und Absicherung kommen zuerst, damit keine Folgeunfälle entstehen und Helfer nicht selbst verletzt werden: Warnblinklicht, sicher anhalten, Warnweste, Warndreieck in ausreichendem Abstand (außerorts etwa 100 m). Dann Notruf und Erste Hilfe – beides möglichst parallel, wenn mehrere Helfer da sind. Fotos oder Personalien sind zweitrangig. Aus dem Fahrzeug retten muss man nur bei akuter Gefahr wie Feuer.",
+     "l": 2,
+     "k": "StVO §§ 15, 34; Erste-Hilfe-Ausbildung"
+    },
+    {
+     "q": "Eine verletzte Person ist bewusstlos, atmet aber normal. Was tun Sie?",
+     "o": [
+      "auf den Rücken legen und die Beine hochlagern",
+      "aufsetzen und etwas zu trinken geben",
+      "in die stabile Seitenlage bringen, Notruf absetzen und die Atmung regelmäßig kontrollieren",
+      "sofort mit der Herzdruckmassage beginnen",
+      "allein lassen, bis der Rettungsdienst kommt"
+     ],
+     "a": 2,
+     "e": "Bei Bewusstlosigkeit mit normaler Atmung droht, dass Zunge oder Erbrochenes die Atemwege verlegen. Die stabile Seitenlage hält die Atemwege frei. Danach Notruf und regelmäßige Kontrolle der Atmung, bis der Rettungsdienst eintrifft. Rückenlage ist gefährlich, Trinken bei Bewusstlosen lebensgefährlich, und Herzdruckmassage ist nur bei fehlender oder nicht normaler Atmung nötig.",
+     "l": 1,
+     "k": "Erste-Hilfe-Ausbildung nach den Leitlinien des Europäischen Wiederbelebungsrats"
+    },
+    {
+     "q": "Eine Person reagiert nicht und atmet nicht normal. Der Notruf ist abgesetzt. In welchem Verhältnis führen ausgebildete Ersthelfer Herzdruckmassage und Beatmung durch?",
+     "o": [
+      "30 Kompressionen zu 2 Beatmungen",
+      "15 Kompressionen zu 2 Beatmungen",
+      "5 Kompressionen zu 1 Beatmung",
+      "2 Kompressionen zu 30 Beatmungen",
+      "10 Kompressionen zu 10 Beatmungen"
+     ],
+     "a": 0,
+     "e": "Für Erwachsene gilt in der Laienreanimation das Verhältnis 30 : 2 (Ergebnis 30 : 2). Wer nicht beatmen kann oder will, führt eine durchgehende Herzdruckmassage ohne Beatmung durch – das ist viel besser als nichts. 15 : 2 und 5 : 1 sind veraltete oder andere Schemata, 2 : 30 und 10 : 10 sind falsch. Sobald ein automatisierter externer Defibrillator (AED) verfügbar ist, wird er eingesetzt.",
+     "l": 2,
+     "k": "Leitlinien des Europäischen Wiederbelebungsrats (ERC); Erste-Hilfe-Ausbildung"
+    },
+    {
+     "q": "Wie führen Sie bei einem Erwachsenen die Herzdruckmassage richtig durch?",
+     "o": [
+      "am Bauch, 2 cm tief, 60 pro Minute",
+      "auf der linken Brustseite, so fest wie möglich, 200 pro Minute",
+      "in der Mitte des Brustkorbs, 5–6 cm tief, mit einer Frequenz von 100–120 pro Minute",
+      "am Hals, 1 cm tief, 30 pro Minute",
+      "in der Mitte des Brustkorbs, 1–2 cm tief, 40 pro Minute"
+     ],
+     "a": 2,
+     "e": "Der Druckpunkt liegt in der Mitte des Brustkorbs (untere Hälfte des Brustbeins). Gedrückt wird mit gestreckten Armen 5–6 cm tief und 100–120-mal pro Minute; nach jedem Druck den Brustkorb vollständig entlasten. Zu flaches oder zu langsames Drücken erzeugt keinen ausreichenden Kreislauf; zu schnell (200/min) verringert die Füllung des Herzens. Bauch, linke Brustseite und Hals sind falsche Druckpunkte.",
+     "l": 3,
+     "k": "Leitlinien des Europäischen Wiederbelebungsrats (ERC)"
+    },
+    {
+     "q": "Ein Motorradfahrer liegt nach einem Sturz bewusstlos auf der Straße. Was tun Sie mit dem Helm?",
+     "o": [
+      "Ich lasse den Helm immer auf, egal was passiert.",
+      "Ich ziehe den Helm ruckartig allein nach hinten ab.",
+      "Ich öffne nur das Visier und lege den Fahrer auf den Rücken.",
+      "Ich warte, bis die Polizei den Helm abnimmt.",
+      "Ich nehme den Helm vorsichtig ab – möglichst zu zweit, wobei einer den Kopf stabilisiert –, damit ich die Atemwege freimachen und die Atmung prüfen kann."
+     ],
+     "a": 4,
+     "e": "Bei Bewusstlosigkeit hat das Freihalten der Atemwege Vorrang. Mit Helm sind Atemkontrolle, stabile Seitenlage und Wiederbelebung kaum möglich. Deshalb wird der Helm vorsichtig abgenommen, idealerweise zu zweit: Einer hält den Kopf, der andere zieht den Helm ab. Ruckartiges Abziehen kann die Halswirbelsäule verletzen; nur das Visier zu öffnen reicht nicht. Auf die Polizei zu warten kostet lebenswichtige Zeit.",
+     "l": 2,
+     "k": "Erste-Hilfe-Ausbildung (Helmabnahme)"
+    },
+    {
+     "q": "Ein Verletzter blutet stark aus einer Wunde am Unterarm. Was ist die richtige Erstmaßnahme?",
+     "o": [
+      "den Arm hochhalten, die Wunde abdrücken und einen Druckverband anlegen; Notruf absetzen",
+      "die Wunde mit Wasser auswaschen und offen lassen",
+      "den Verletzten herumlaufen lassen, damit der Kreislauf in Schwung bleibt",
+      "Salbe auftragen und abwarten",
+      "den Verletzten sofort allein ins Krankenhaus fahren lassen"
+     ],
+     "a": 0,
+     "e": "Bei starker Blutung gilt: Betroffenen hinsetzen oder hinlegen, Arm hochhalten, die Blutung durch direkten Druck stoppen und einen Druckverband anlegen (dabei Einmalhandschuhe aus dem Verbandkasten benutzen). Parallel den Notruf absetzen und auf Schockzeichen achten. Auswaschen, Salbe oder Bewegung verstärken die Gefahr, und ein Verletzter mit starkem Blutverlust darf nicht selbst fahren.",
+     "l": 2,
+     "k": "Erste-Hilfe-Ausbildung (Blutstillung)"
+    },
+    {
+     "q": "Ein Unfallopfer ist blass, kaltschweißig, zittert und hat einen schnellen, schwachen Puls. Worauf deuten diese Zeichen hin, und wie helfen Sie?",
+     "o": [
+      "auf Müdigkeit; die Person schlafen lassen",
+      "auf Unterzuckerung; viel Alkohol zu trinken geben",
+      "auf eine leichte Erkältung; nach Hause schicken",
+      "auf einen Schock; Notruf, flach lagern, zudecken, beruhigen und nichts zu trinken geben",
+      "auf Hitzschlag; mit kaltem Wasser übergießen"
+     ],
+     "a": 3,
+     "e": "Blässe, kalter Schweiß, Zittern, Unruhe und ein schneller, schwacher Puls sind typische Schockzeichen – der Kreislauf kann lebensbedrohlich versagen. Erste Hilfe: Notruf 112, Person flach lagern, vor Wärmeverlust schützen (Rettungsdecke), beruhigen und betreuen. Nichts zu trinken geben, falls eine Operation nötig ist. Alkohol ist gefährlich, und die übrigen Erklärungen verkennen den Notfall.",
+     "l": 3,
+     "k": "Erste-Hilfe-Ausbildung (Schock)"
+    },
+    {
+     "q": "Ein öffentlich zugänglicher Defibrillator (AED) hängt in der Nähe einer bewusstlosen Person ohne normale Atmung. Wer darf ihn benutzen?",
+     "o": [
+      "nur Notärztinnen und Notärzte",
+      "nur Polizeibeamte",
+      "nur Personen mit Medizinstudium",
+      "jede Person – das Gerät gibt Sprachanweisungen und löst nur bei Bedarf einen Schock aus",
+      "niemand ohne schriftliche Erlaubnis des Patienten"
+     ],
+     "a": 3,
+     "e": "Automatisierte externe Defibrillatoren sind für Laien gebaut: Nach dem Einschalten erklärt das Gerät jeden Schritt, analysiert den Herzrhythmus und gibt nur dann einen Schock frei, wenn er nötig ist. Jede Person darf und soll ihn in einem Notfall einsetzen, ohne die Herzdruckmassage länger als nötig zu unterbrechen. Eine medizinische Ausbildung oder Einwilligung des Bewusstlosen ist nicht erforderlich.",
+     "l": 1,
+     "k": "Leitlinien des Europäischen Wiederbelebungsrats (ERC); Erste-Hilfe-Ausbildung"
     }
    ]
   }
