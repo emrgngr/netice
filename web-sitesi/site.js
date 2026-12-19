@@ -261,15 +261,15 @@
   });
 })();
 
-// Ekranlar sayfası: uygulama (Netice / Netice Sınav), cihaz (telefon / bilgisayar) ve görünüm (gündüz / gece) seçimi,
+// Ekranlar sayfası: uygulama (Netice / Netice Sınav / Netice Kolluk), cihaz (telefon / bilgisayar) ve görünüm (gündüz / gece) seçimi,
 // görsele dokununca büyük görünüm (önceki / sonraki, ok tuşları). Seçim adreste kalır (?urun=sinav&cihaz=pc&tema=gece).
 (function () {
   var main = document.querySelector('[data-urun]') && document.querySelector('main');
   if (!main || !document.querySelector('.ek-grid')) return;
   var q = new URLSearchParams(location.search);
   var durum = { urun: q.get('urun') || 'netice', cihaz: q.get('cihaz') || 'tel', tema: q.get('tema') || 'gunduz' };
-  if (/^#sinav-/.test(location.hash)) durum.urun = 'sinav';
-  if (/^#netice-/.test(location.hash)) durum.urun = 'netice';
+  var hashUrun = /^#(netice|sinav|kolluk)-/.exec(location.hash);
+  if (hashUrun) durum.urun = hashUrun[1];
   function dosya(u) { return u.replace(/_(tel|pc)_(gunduz|gece)_/, '_' + durum.cihaz + '_' + durum.tema + '_'); }
   function uygula(kaydet) {
     main.setAttribute('data-ek-cihaz', durum.cihaz);

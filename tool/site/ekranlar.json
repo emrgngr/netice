@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Sitenin Ekranlar sayfası (web-sitesi/ekranlar.html) görsel listesi. tel/pc: ekran aracındaki adı (yoksa o cihazda gösterilmez). Netice: tool/masaustu_tum_sayfalar_test.dart sayfa adı; Netice Sınav: sinav/tool/ekranlar_test.dart dosya adının ortası (tel_<ad>_gunduz). Değiştirince: python3 tool/site/ekranlar.py html",
+  "_aciklama": "Sitenin Ekranlar sayfası (web-sitesi/ekranlar.html) görsel listesi. tel/pc: ekran aracındaki adı (yoksa o cihazda gösterilmez). Netice: tool/masaustu_tum_sayfalar_test.dart sayfa adı; Netice Sınav: sinav/tool/ekranlar_test.dart dosya adının ortası (tel_<ad>_gunduz); Netice Kolluk: sinav/tool/kolluk/site_ekranlar_test.dart adı. Değiştirince: python3 tool/site/ekranlar.py html",
   "urunler": [
     {"id": "netice", "ad": "Netice", "gruplar": [
       {"id": "okuma", "baslik": "Kâğıt okuma ve sonuçlar", "aciklama": "Optik formu telefonla ya da tarayıcıyla okutun; sonuçlar saniyeler içinde hazır.", "ekranlar": [
@@ -61,6 +61,32 @@
         {"ad": "duello", "tel": "11_duello", "pc": "11_duello", "baslik": "Düello", "aciklama": "Kodu paylaş, aynı 10 soruyu çözün; çok doğru yapan kazanır."},
         {"ad": "lig", "tel": "61_lig", "pc": "61_lig", "baslik": "Haftalık lig", "aciklama": "Bronzdan elmasa: her hafta puanınla yüksel."},
         {"ad": "profil", "tel": "09_profil_rozetler", "pc": "09_profil_rozetler", "baslik": "Profil ve rozetler", "aciklama": "Seri, çözülen soru, çalışma saati ve rozetler."}
+      ]}
+    ]},
+    {"id": "kolluk", "ad": "Netice Kolluk", "gruplar": [
+      {"id": "mevzuat", "vitrin": true, "baslik": "Sahada kaynaklı cevap: mevzuat ve kütüphane", "aciklama": "Polis, jandarma ve askerî personel için 266 resmî metin ve 15.695 madde tam metin, internetsiz; aramaya yazın, kısa cevap, dayanak maddesi ve resmî metin bağlantısı en üstte.", "ekranlar": [
+        {"ad": "ana", "tel": "ana", "pc": "ana", "baslik": "Ana sayfa: Görevim", "aciklama": "Görevinize göre özet, resmî duyurular ve saha araçlarına hızlı erişim."},
+        {"ad": "mevzuat", "tel": "mevzuat", "pc": "mevzuat", "baslik": "Mevzuat", "aciklama": "Kanun, yönetmelik ve yönergeler konu konu; madde madde anlatım ve hap bilgi."},
+        {"ad": "kutuphane_ara", "tel": "kutuphane_ara", "pc": "kutuphane_ara", "baslik": "Kütüphanede arama", "aciklama": "\"Gözaltı süresi\" yazın; tüm resmî metinlerde ilgili maddeler anında listelenir."},
+        {"ad": "okuyucu", "tel": "okuyucu", "pc": "okuyucu", "baslik": "Resmî metin okuyucu", "aciklama": "Aradığınız kelime vurgulu açılır; eşleşmeler arasında gezinin, yazı boyutunu ayarlayın."},
+        {"ad": "kutuphane", "tel": "kutuphane", "pc": "kutuphane", "baslik": "Kolluk kütüphanesi", "aciklama": "Kanun, yönetmelik ve yönergeler cebinizde; yazdığınız her harfte bütün metinler taranır."}
+      ]},
+      {"id": "saha", "baslik": "Saha araçları", "aciklama": "Olay yerinde adım adım: suç ve vaka rehberi, süre hesabı, kontrol listesi, tutanak ve tercüman.", "ekranlar": [
+        {"ad": "saha", "tel": "saha", "pc": "saha", "baslik": "Saha", "aciklama": "Sahada sık yapılan hatalar ve doğrusu, hap bilgiler ve teşkilat bilgisi."},
+        {"ad": "vaka", "tel": "vaka", "pc": "vaka", "baslik": "Suç ve vaka rehberi", "aciklama": "Suç türüne göre olay yerinde dikkat edilecekler ve delil toplama adımları."},
+        {"ad": "vaka_detay", "tel": "vaka_detay", "pc": "vaka_detay", "baslik": "Vaka adımları", "aciklama": "Olay yerinden ifadeye kadar adım adım; her adımda dayanak maddesi."},
+        {"ad": "sure", "tel": "sure", "pc": "sure", "baslik": "Süre hesaplayıcı", "aciklama": "Gözaltı, şikâyet ve itiraz süreleri; yakalama anına göre otomatik, dayanağıyla."},
+        {"ad": "kontrol", "tel": "kontrol", "pc": "kontrol", "baslik": "Kontrol listeleri", "aciklama": "Yakalama, arama, el koyma: hiçbir adımı atlamayın."},
+        {"ad": "tutanak", "tel": "tutanak", "pc": "tutanak", "baslik": "Tutanak taslakları", "aciklama": "62 tutanak, 11 kategori; elle ya da sesle doldurun, Word ya da PDF olarak alın."},
+        {"ad": "senaryo", "tel": "senaryo", "pc": "senaryo", "baslik": "Saha senaryoları", "aciklama": "12 olay, 26 karar anı; her seçimin gerekçesi resmî metindeki maddeye bağlı."},
+        {"ad": "tercuman", "tel": "tercuman", "pc": "tercuman", "baslik": "Saha tercümanı", "aciklama": "24 hazır cümle, 9 dil; dokunun, büyük yazıyla gösterin ya da sesli okutun."}
+      ]},
+      {"id": "sinav", "baslik": "Sınav ve kariyer", "aciklama": "Polis, jandarma ve askerî okul sınavlarına hazırlık; resmî duyurular ve başvuru şartları.", "ekranlar": [
+        {"ad": "sinav", "tel": "sinav", "pc": "sinav", "baslik": "Sınavım", "aciklama": "Seçtiğiniz kolluk sınavına göre dersler, sorular ve hap bilgi; sınav provası ve karma test."},
+        {"ad": "duyuru", "tel": "duyuru", "pc": "duyuru", "baslik": "Resmî duyurular", "aciklama": "Kurumların sınav ve alım duyuruları tek akışta, kaynağıyla."},
+        {"ad": "sartlar", "tel": "sartlar", "pc": "sartlar", "baslik": "Başvuru şartları", "aciklama": "17 kolluk sınavı, 190 şart maddesi; her şart resmî metindeki maddesine bağlı."},
+        {"ad": "uygun", "tel": "uygun", "pc": "uygun", "baslik": "Bana uygun sınavlar", "aciklama": "Doğum tarihi ve öğrenim durumunuzu girin; başvurabileceğiniz sınavları görün."},
+        {"ad": "profil", "tel": "profil", "pc": "profil", "baslik": "Profil", "aciklama": "Çalışma serisi, çözülen soru ve rozetler."}
       ]}
     ]}
   ]
