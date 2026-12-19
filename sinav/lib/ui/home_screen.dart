@@ -34,6 +34,7 @@ import 'kolluk_rehber_screen.dart';
 import 'netice_kolluk_screen.dart';
 import 'security_screen.dart';
 import 'shell.dart';
+import 'soru_sayisi.dart';
 import 'theme.dart';
 import 'topic_screen.dart';
 import 'update_ui.dart';
@@ -159,8 +160,11 @@ class HomeScreen extends StatelessWidget {
     );
   }
 
-  static void _weakTest(BuildContext context, Progress p, List<Topic> weak) {
-    final qs = validQuestions([for (final t in weak) ...t.questions]);
+  static Future<void> _weakTest(BuildContext context, Progress p, List<Topic> weak) async {
+    final havuz = validQuestions([for (final t in weak) ...t.questions])..shuffle();
+    final n = await soruSayisiSor(context, title: tr('Zayıf konular testi'), enFazla: havuz.length, varsayilan: 20);
+    if (n == null || !context.mounted) return;
+    final qs = havuz.take(n).toList();
     Navigator.of(context).push(MaterialPageRoute(
       builder: (_) => QuizScreen(title: tr('Zayıf konular testi'), examId: p.activeExam, questions: qs, mode: QuizMode.practice),
     ));

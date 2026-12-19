@@ -21,15 +21,16 @@ import 'kolluk_rehber_screen.dart';
 import 'netice_kolluk_screen.dart';
 import 'security_screen.dart';
 import 'share_card.dart';
+import 'soru_sayisi.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'yazi_ayari.dart';
 import 'word_games_screen.dart';
 import '../l10n/l10n.dart';
 
-/// "Benim sınavım": yalnız yanlış yaptığın ve zayıf olduğun konulardan en çok
-/// 20 soruluk deneme.
-List<Question> myExamQuestions(BuildContext context) {
+/// "Benim sınavım": yalnız yanlış yaptığın ve zayıf olduğun konulardan deneme;
+/// soru sayısını kullanıcı seçer (varsayılan 20). [max] verilmezse havuzun tamamı.
+List<Question> myExamQuestions(BuildContext context, {int? max}) {
   final p = ProgressScope.read(context);
   final out = <Question>[];
   for (final id in p.wrongBook.keys) {
@@ -43,15 +44,18 @@ List<Question> myExamQuestions(BuildContext context) {
     }
   }
   out.shuffle();
-  return out.take(20).toList();
+  return max == null ? out : out.take(max).toList();
 }
 
-void openMyExam(BuildContext context) {
-  final qs = myExamQuestions(context);
-  if (qs.isEmpty) {
+Future<void> openMyExam(BuildContext context) async {
+  final havuz = myExamQuestions(context);
+  if (havuz.isEmpty) {
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('Önce birkaç test çöz; yanlış yaptığın konulardan sana özel deneme hazırlayalım.'))));
     return;
   }
+  final n = await soruSayisiSor(context, title: tr('Benim sınavım'), enFazla: havuz.length, varsayilan: 20, dakikaSoruBasi: 1.25);
+  if (n == null || !context.mounted) return;
+  final qs = havuz.take(n).toList();
   Navigator.of(context).push(MaterialPageRoute(
     builder: (_) => QuizScreen(title: tr('Benim sınavım'), examId: ProgressScope.read(context).activeExam, questions: qs, mode: QuizMode.exam, timeLimit: qs.length * 75),
   ));
@@ -81,7 +85,7 @@ class ToolsScreen extends StatelessWidget {
       (Icons.calculate_outlined, tr('Puan hesaplama'), tr('Netlerini yaz, tahmini puanını gör'), () => push(const ScoreScreen())),
       (Icons.fact_check_outlined, tr('Cevap kontrolü'), tr('Sınav sonrası anahtarla karşılaştır'), () => push(const ScoreScreen(tab: 1))),
       (Icons.event_note_outlined, tr('Sınav takvimi'), tr('Sınav, başvuru ve hatırlatıcılar'), () => push(const CalendarScreen())),
-      (Icons.person_search_outlined, tr('Benim sınavım'), tr('Yalnız yanlış yaptığın konulardan 20 soru'), () => openMyExam(context)),
+      (Icons.person_search_outlined, tr('Benim sınavım'), tr('Yalnız yanlış yaptığın konulardan; soru sayısını sen seç'), () => openMyExam(context)),
       (Icons.hexagon_outlined, tr('Konu haritası'), tr('Konuları tek tek fethet'), () => push(const ConquerScreen())),
       (Icons.collections_bookmark_outlined, tr('Hap koleksiyonu'), tr('Kartları topla, parlakları bul'), () => push(const CollectionScreen())),
       if (lang) (Icons.spellcheck_rounded, tr('Kelime oyunları'), tr('Eşleştir, hızlı seçim, okunuş'), () => push(const WordGamesScreen())),

@@ -15,6 +15,7 @@ import 'mevzuat_screen.dart';
 import 'pdf_export_sheet.dart';
 import 'quiz_screen.dart';
 import 'scope.dart';
+import 'soru_sayisi.dart';
 import 'theme.dart';
 import 'topic_screen.dart';
 import 'widgets.dart';
@@ -29,6 +30,39 @@ void kollukQuiz(BuildContext context, String title, List<Question> qs, {QuizMode
     return;
   }
   _push(context, QuizScreen(title: title, examId: ProgressScope.read(context).activeExam, questions: qs, mode: mode, timeLimit: timeLimit));
+}
+
+/// Soru sayısını kullanıcı seçer (soru_sayisi.dart). [uret] seçilen sayıda soruyu üretir; [enFazla] o bölümdeki soru sayısı.
+/// [dakikaSoruBasi] verilirse test süreli açılır (süre soru sayısıyla orantılı).
+Future<void> kollukTestSec(
+  BuildContext context, {
+  required String title,
+  required int enFazla,
+  required List<Question> Function(int n) uret,
+  int varsayilan = 20,
+  double? dakikaSoruBasi,
+}) async {
+  if (enFazla <= 0) {
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('Bu bölümde henüz soru yok.'))));
+    return;
+  }
+  final n = await soruSayisiSor(context, title: title, enFazla: enFazla, varsayilan: varsayilan, dakikaSoruBasi: dakikaSoruBasi);
+  if (n == null || !context.mounted) return;
+  final sure = dakikaSoruBasi == null ? null : (n * dakikaSoruBasi * 60).round().clamp(60, 24 * 3600);
+  kollukQuiz(context, title, uret(n), mode: sure == null ? QuizMode.practice : QuizMode.exam, timeLimit: sure);
+}
+
+/// Konulardan karma test; soru sayısını kullanıcı seçer.
+Future<void> kollukKarmaSec(BuildContext context, String title, Iterable<Topic> topics, {int varsayilan = 20, double? dakikaSoruBasi}) {
+  final liste = topics.toList();
+  return kollukTestSec(
+    context,
+    title: title,
+    enFazla: validQuestions([for (final t in liste) ...t.questions]).length,
+    uret: (n) => kollukKarma(liste, n),
+    varsayilan: varsayilan,
+    dakikaSoruBasi: dakikaSoruBasi,
+  );
 }
 
 // ---------------------------------------------------------------------------
@@ -275,14 +309,14 @@ class _KollukRehberiScreenState extends State<KollukRehberiScreen> {
             FeatureTile(
               icon: Icons.shuffle_rounded,
               title: tr('Karma kolluk testi'),
-              text: tr('Tüm mevzuattan 20 soru; her sorudan sonra açıklama'),
-              onTap: () => kollukQuiz(context, tr('Karma kolluk testi'), kollukKarma(kollukMevzuatKonulari, 20)),
+              text: tr('Tüm mevzuattan; soru sayısını sen seç, her sorudan sonra açıklama'),
+              onTap: () => kollukKarmaSec(context, tr('Karma kolluk testi'), kollukMevzuatKonulari),
             ),
             FeatureTile(
               icon: Icons.timer_outlined,
               title: tr('Kolluk sınav provası'),
               text: tr('50 soru, 60 dakika; sonuçta net ve konu konu analiz'),
-              onTap: () => kollukQuiz(context, tr('Kolluk sınav provası'), kollukKarma(kollukMevzuatKonulari, 50), mode: QuizMode.exam, timeLimit: 60 * 60),
+              onTap: () => kollukKarmaSec(context, tr('Kolluk sınav provası'), kollukMevzuatKonulari, varsayilan: 50, dakikaSoruBasi: 1.2),
             ),
             FeatureTile(
               icon: Icons.local_fire_department_outlined,
@@ -646,12 +680,12 @@ class KollukRolScreen extends StatelessWidget {
               label: Text(tr('Sıradaki konu: {0}', [kisaKonu(sonraki)])),
             ),
           OutlinedButton.icon(
-            onPressed: () => kollukQuiz(context, tr('{0}: karma test', [rolAdi(rol.id)]), kollukKarma(hepsi, 20)),
+            onPressed: () => kollukKarmaSec(context, tr('{0}: karma test', [rolAdi(rol.id)]), hepsi),
             icon: const Icon(Icons.shuffle_rounded),
-            label: Text(tr('Bu yoldan 20 soru')),
+            label: Text(tr('Bu yoldan test çöz')),
           ),
           OutlinedButton.icon(
-            onPressed: () => kollukQuiz(context, tr('{0}: sınav provası', [rolAdi(rol.id)]), kollukKarma(hepsi, 50), mode: QuizMode.exam, timeLimit: 60 * 60),
+            onPressed: () => kollukKarmaSec(context, tr('{0}: sınav provası', [rolAdi(rol.id)]), hepsi, varsayilan: 50, dakikaSoruBasi: 1.2),
             icon: const Icon(Icons.timer_outlined),
             label: Text(tr('50 soruluk prova')),
           ),
@@ -719,9 +753,9 @@ class KollukDersScreen extends StatelessWidget {
         Wrap(spacing: 8, runSpacing: 8, children: [
           FilledButton.icon(
             style: FilledButton.styleFrom(backgroundColor: c.btn, foregroundColor: Colors.white),
-            onPressed: () => kollukQuiz(context, dersKisaAdi(s), kollukKarma(s.topics, 20)),
+            onPressed: () => kollukKarmaSec(context, dersKisaAdi(s), s.topics),
             icon: const Icon(Icons.shuffle_rounded),
-            label: Text(tr('Bu bölümden 20 soru')),
+            label: Text(tr('Bu bölümden test çöz')),
           ),
           OutlinedButton.icon(
             onPressed: () => _push(context, HapScreen(title: dersKisaAdi(s), haps: [for (final t in s.topics) ...t.haps])),
@@ -818,7 +852,7 @@ class SahaKartiScreen extends StatelessWidget {
             const SizedBox(height: 10),
             FilledButton.icon(
               style: FilledButton.styleFrom(backgroundColor: c.btn, foregroundColor: Colors.white),
-              onPressed: () => kollukQuiz(context, sahaAdi(kart.id), kollukKarma(konular, 15)),
+              onPressed: () => kollukKarmaSec(context, sahaAdi(kart.id), konular, varsayilan: 15),
               icon: const Icon(Icons.quiz_outlined),
               label: Text(tr('15 soru çöz')),
             ),

@@ -9,6 +9,7 @@ import '../l10n/l10n.dart';
 import 'quiz_screen.dart';
 import 'scope.dart';
 import 'pdf_export_sheet.dart';
+import 'soru_sayisi.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -279,6 +280,18 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
               label(tr('SORU SAYISI')),
               Wrap(spacing: 8, runSpacing: 8, children: [
                 for (final k in _counts) chip(k == 0 ? tr('Tümü ({0})', [fmtInt(pool.length)]) : '$k', count == k, () => count = k),
+                if (pool.isNotEmpty)
+                  ActionChip(
+                    key: const ValueKey('banka-soru-elle'),
+                    avatar: const Icon(Icons.edit_outlined, size: 16),
+                    label: Text(_counts.contains(count) ? tr('İstediğin sayı') : tr('{0} soru', [fmtInt(count)])),
+                    onPressed: () async {
+                      final n = await soruSayisiSor(context, title: tr('Soru bankası'), enFazla: pool.length, varsayilan: count == 0 ? pool.length : count);
+                      if (n == null || !mounted) return;
+                      setState(() => count = n >= pool.length ? 0 : n);
+                      _start(pool);
+                    },
+                  ),
               ]),
               label(tr('ÇÖZME BİÇİMİ')),
               Wrap(spacing: 8, runSpacing: 8, children: [

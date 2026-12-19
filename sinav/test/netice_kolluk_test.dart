@@ -82,7 +82,13 @@ void main() {
     await _sekme(tester, KollukSekme.soru);
     await tester.tap(find.byKey(const ValueKey('kanun-no-testi')));
     await tester.pumpAndSettle();
+    // Önce soru sayısı sorulur; 10 seçilip başlatılır.
+    await tester.tap(find.byKey(const ValueKey('soru-sayisi-10')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('soru-sayisi-basla')));
+    await tester.pumpAndSettle();
     expect(find.byType(QuizScreen), findsOneWidget);
+    expect(tester.widget<QuizScreen>(find.byType(QuizScreen)).questions.length, 10);
   });
 
   testWidgets('Netice Kolluk gece görünümünde ve dar ekranda taşmadan açılır', (tester) async {
@@ -162,5 +168,17 @@ void _sinavimTesti() {
     expect(find.byKey(const ValueKey('ksinav-paket')), findsOneWidget);
     expect(find.byKey(const ValueKey('ksinav-ders-kmev_askeri'), skipOffstage: false), findsOneWidget);
     expect(tester.takeException(), isNull);
+
+    // Ders testi: soru sayısını kullanıcı seçer (elle 37).
+    final dersTesti = find.descendant(of: find.byKey(const ValueKey('ksinav-ders-kmev_askeri')), matching: find.byType(TextButton));
+    await tester.ensureVisible(dersTesti);
+    await tester.pumpAndSettle();
+    await tester.tap(dersTesti);
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byKey(const ValueKey('soru-sayisi-elle')), '37');
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('soru-sayisi-basla')));
+    await tester.pumpAndSettle();
+    expect(tester.widget<QuizScreen>(find.byType(QuizScreen)).questions.length, 37);
   });
 }

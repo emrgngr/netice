@@ -13,6 +13,7 @@ import 'score_screen.dart';
 import 'tools_screen.dart';
 import 'scope.dart';
 import 'pdf_export_sheet.dart';
+import 'soru_sayisi.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
@@ -71,6 +72,28 @@ class TestsScreen extends StatelessWidget {
                     icon: const Icon(Icons.play_arrow_rounded),
                     label: Text(tr('Denemeyi başlat')),
                   ),
+                  const SizedBox(height: 4),
+                  TextButton.icon(
+                    key: const ValueKey('deneme-soru-sayisi'),
+                    onPressed: () async {
+                      final title = tr('{0} karma deneme', [exam.name]);
+                      final perQ = exam.minutes / math.max(1, exam.questionCount);
+                      final n = await soruSayisiSor(context, title: title, enFazla: all.length, varsayilan: count, dakikaSoruBasi: perQ);
+                      if (n == null || !context.mounted) return;
+                      Navigator.of(context).push(MaterialPageRoute(
+                        builder: (_) => QuizScreen(
+                          title: title,
+                          examId: exam.id,
+                          questions: mixedMock(exam.id, n),
+                          mode: QuizMode.exam,
+                          timeLimit: math.max(60, (n * perQ * 60).round()),
+                        ),
+                      ));
+                    },
+                    style: TextButton.styleFrom(foregroundColor: Colors.white),
+                    icon: const Icon(Icons.tune_rounded),
+                    label: Text(tr('Soru sayısını kendin seç')),
+                  ),
                   const SizedBox(height: 8),
                   TextButton.icon(
                     onPressed: () => PdfExport.questions(
@@ -97,7 +120,7 @@ class TestsScreen extends StatelessWidget {
                 FeatureTile(
                   icon: Icons.person_search_outlined,
                   title: tr('Benim sınavım'),
-                  text: tr('Yalnız yanlış yaptığın ve zayıf olduğun konulardan 20 soruluk deneme'),
+                  text: tr('Yalnız yanlış yaptığın ve zayıf olduğun konulardan deneme; soru sayısını sen seç'),
                   onTap: () => openMyExam(context),
                 ),
                 FeatureTile(

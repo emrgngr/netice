@@ -10,6 +10,7 @@ import '../l10n/l10n.dart';
 import 'pro_screen.dart';
 import 'quiz_screen.dart';
 import 'scope.dart';
+import 'soru_sayisi.dart';
 import 'theme.dart';
 import 'topic_screen.dart';
 import 'widgets.dart';
@@ -689,15 +690,18 @@ class _SolveScreenState extends State<SolveScreen> {
           Align(
             alignment: AlignmentDirectional.centerStart,
             child: FilledButton.icon(
-              onPressed: () {
+              onPressed: () async {
                 final p = ProgressScope.read(context);
                 final list = [...topic.questions]..shuffle();
-                Navigator.of(context).push(MaterialPageRoute(
-                  builder: (_) => QuizScreen(title: topic.title, examId: p.activeExam, questions: list.take(10).toList(), mode: QuizMode.practice),
+                final nav = Navigator.of(context);
+                final n = await soruSayisiSor(context, title: topic.title, enFazla: list.length, varsayilan: 10);
+                if (n == null || !nav.mounted) return;
+                nav.push(MaterialPageRoute(
+                  builder: (_) => QuizScreen(title: topic.title, examId: p.activeExam, questions: list.take(n).toList(), mode: QuizMode.practice),
                 ));
               },
               icon: const Icon(Icons.play_arrow_rounded),
-              label: Text(tr('Bu konudan {0} soru çöz', [topic.questions.length < 10 ? topic.questions.length : 10])),
+              label: Text(tr('Bu konudan test çöz')),
             ),
           ),
       ]),
