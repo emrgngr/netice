@@ -3,12 +3,12 @@
  "_ui": {
   "bolum": "KAPITEL {0}",
   "kapak_alt": "Vorstellung und Anleitung",
-  "kapak_rozet": "200.000+ FRAGEN",
+  "kapak_rozet": "265.000+ FRAGEN",
   "slogan": "Lesen. Lösen. Ergebnis sehen.",
   "maddeler": [
-   "Kostenlos laden",
+   "Kostenlos herunterladen",
    "Kein Konto nötig",
-   "Daten auf deinem Gerät"
+   "Deine Daten auf deinem Gerät"
   ],
   "kars_sutunlar": [
    "Netice Sınav",
@@ -21,15 +21,15 @@
    "teilweise",
    "nein"
   ],
-  "_kaynak": "91694b0a99"
+  "_kaynak": "e0578be2a4"
  },
  "kisa": [
   {
    "id": "k_kanca",
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
-   "manset": "200.000+ FRAGEN.\nALLE PRÜFUNGEN.",
-   "metin": "Über zweihunderttausend Fragen, über vierhundertneunzig Themen; die Prüfungen der Türkei und der Welt in einer einzigen App: Netice Sınav.",
+   "manset": "265.000+ FRAGEN.\nALLE PRÜFUNGEN.",
+   "metin": "Über zweihundertfünfundsechzigtausend Fragen, über eintausenddreihundert Themen; die Prüfungen der Türkei und der ganzen Welt in einer einzigen App: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -39,7 +39,7 @@
       570
      ],
      "kelime": "einzigen",
-     "yazi": "Alles in einem",
+     "yazi": "Alles in einer App",
      "kutu_pc": [
       396,
       340,
@@ -49,7 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "_kaynak": "eda69deec1"
+   "_kaynak": "09a96176c3"
   },
   {
    "id": "k_ozet",
@@ -192,9 +192,9 @@
    "tur": "ekran",
    "ekran": "tel_87_uluslararasi",
    "ekran_pc": "pc_87_uluslararasi",
-   "manset": "AUCH DIE PRÜFUNGEN\nDER WELT SIND HIER",
+   "manset": "AUCH DIE PRÜFUNGEN\nDER WELT SIND DA",
    "rozet": "NEU",
-   "metin": "Auch internationale Sprach- und Hochschulprüfungen sind hier; die Prüfungen deiner gewählten Sprache stehen ganz oben.",
+   "metin": "Internationale Sprach- und Hochschulprüfungen sind auch dabei; die Prüfungen deiner gewählten Sprache stehen ganz oben.",
    "isaretler": [
     {
      "kutu": [
@@ -203,8 +203,8 @@
       372,
       225
      ],
-     "kelime": "internationale",
-     "yazi": "180+ Prüfungen",
+     "kelime": "Internationale",
+     "yazi": "185 Prüfungen",
      "kutu_pc": [
       241,
       149,
@@ -229,7 +229,7 @@
      ]
     }
    ],
-   "_kaynak": "a5e60ac9d9"
+   "_kaynak": "8456dfa9f3"
   },
   {
    "id": "k_fark",
@@ -268,8 +268,8 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Willkommen bei Netice Sınav. In diesem Video lernst du die App Schritt für Schritt kennen, Bereich für Bereich. Von der KPSS, der Auswahlprüfung für den öffentlichen Dienst, über die LGS, die Aufnahmeprüfung für weiterführende Schulen, und die YDS, die Fremdsprachenprüfung, bis zu Polizei- und Militärprüfungen, internationalen Sprach- und Hochschulprüfungen: Mit über zweihunderttausend Fragen bekommst du alles, was du für deine Vorbereitung brauchst, in einer einzigen App.",
-     "_kaynak": "dd095af8a8"
+     "metin": "Willkommen bei Netice Sınav. In diesem Video lernst du die App Schritt für Schritt kennen, Kapitel für Kapitel. Von der KPSS, der Prüfung für den öffentlichen Dienst, über die LGS, die Aufnahmeprüfung für weiterführende Schulen, und die YDS, den Fremdsprachentest, bis zu Polizei- und Militärprüfungen sowie internationalen Sprach- und Hochschulprüfungen: Mit über zweihundertfünfundsechzigtausend Fragen hast du alles für deine Vorbereitung in einer einzigen App.",
+     "_kaynak": "fbb292d324"
     },
     {
      "id": "d_vaat",
@@ -475,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "490+ Themen, über 200.000 Fragen",
+     "baslik": "Über 1.300 Themen, mehr als 265.000 Fragen",
      "maddeler": [
-      "93.800+ eigene und 108.300+ Fragen aus offenen Quellen",
-      "Lehramt: Akademie-Aufnahmeprüfung und 25 Fachwissen-Fächer",
-      "LGS: Naturwissenschaften, Revolutionsgeschichte, Religionskultur",
-      "23 Sprachen in der Fremdsprachenprüfung"
+      "158.000+ Originalfragen und 108.300+ aus offenen Quellen",
+      "Lehramt: Akademie-Eingangsprüfung und 25 Fachwissen-Fächer",
+      "LGS: Naturwissenschaften, Revolutionsgeschichte, Religionskunde",
+      "23 Sprachen im Fremdsprachentest"
      ],
-     "metin": "Die Fragendatenbank hat zweihunderttausend Fragen überschritten: neben über dreiundneunzigtausendachthundert eigenen Fragen gibt es über hundertachttausenddreihundert Fragen aus offen lizenzierten Quellen. Für die LGS kamen Naturwissenschaften, Revolutionsgeschichte und Religionskultur dazu; für angehende Lehrkräfte die Akademie-Aufnahmeprüfung des Bildungsministeriums und alle fünfundzwanzig Fächer des ÖABT, des Fachwissenstests für Lehrkräfte. In der YDS gibt es dreiundzwanzig Sprachen.",
+     "metin": "Der Fragenpool hat zweihundertfünfundsechzigtausend überschritten; neben über einhundertachtundfünfzigtausend Originalfragen gibt es über einhundertachttausenddreihundert Fragen aus offen lizenzierten Quellen. Für die LGS, die Aufnahmeprüfung für weiterführende Schulen, kamen Naturwissenschaften, Revolutionsgeschichte und Religionskunde dazu; für angehende Lehrkräfte die Akademie-Eingangsprüfung des Bildungsministeriums und alle fünfundzwanzig Fächer des ÖABT fürs Fachwissen. Bei der YDS, dem Fremdsprachentest, gibt es dreiundzwanzig Sprachen.",
      "isaretler": [
       {
        "kutu": [
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "7cbefe737d"
+     "_kaynak": "1a7b178361"
     },
     {
      "id": "d_ozet",
@@ -558,11 +558,11 @@
      "ekran_pc": "pc_80_konu_anlatimi",
      "baslik": "Ausführliche Themenerklärung",
      "maddeler": [
-      "Bei allen 498 Themen akademisch, aber einfach erklärt",
+      "Bei allen 1.310 Themen: fundiert, aber einfach erklärt",
       "Viele gelöste Beispiele, verschiedene Fragetypen",
       "Prüfungstipp am Ende jedes Abschnitts"
      ],
-     "metin": "Im Reiter Themenerklärung wird jedes Thema von Anfang bis Ende, Abschnitt für Abschnitt erklärt. Über das Inhaltsverzeichnis springst du zu jedem beliebigen Abschnitt. In jedem Abschnitt gibt es gelöste Beispiele und verschiedene Fragetypen; der Prüfungstipp am Ende zeigt dir, wie das Thema in der Prüfung gefragt wird.",
+     "metin": "Im Tab „Themenerklärung“ wird jedes Thema von Anfang bis Ende erklärt, Abschnitt für Abschnitt. Über das Inhaltsverzeichnis springst du zu jedem Abschnitt. In jedem Abschnitt findest du gelöste Beispiele und verschiedene Fragetypen; der Prüfungstipp am Ende sagt dir, wie das Thema in der Prüfung gefragt wird.",
      "isaretler": [
       {
        "kutu": [
@@ -581,7 +581,7 @@
        ]
       }
      ],
-     "_kaynak": "d80835c5ac"
+     "_kaynak": "1db385a0e5"
     },
     {
      "id": "d_mebi",
@@ -1021,10 +1021,10 @@
      "baslik": "Motivation durch Abzeichen",
      "maddeler": [
       "Abzeichen für Serie, Fragen und Zeit",
-      "Deine längste Serie und deine Gesamtlernzeit",
+      "Deine längste Serie und Gesamtlernzeit",
       "Profil ohne Konto"
      ],
-     "metin": "Im Profil siehst du deine Serie, deine längste Serie, die Zahl der gelösten Fragen und deine gesamte Lernzeit. Je mehr du lernst, desto mehr neue Abzeichen schaltest du frei, und jedes Abzeichen bringt dich zum nächsten.",
+     "metin": "Im Profil siehst du deine Serie, deine längste Serie, die Zahl der gelösten Fragen und deine gesamte Lernzeit. Beim Lernen schaltest du neue Abzeichen frei, und jedes bringt dich zum nächsten.",
      "isaretler": [
       {
        "kutu": [
@@ -1049,8 +1049,8 @@
         376,
         752
        ],
-       "kelime": "Abzeichen",
-       "yazi": "166 Abzeichen",
+       "kelime": "neue Abzeichen",
+       "yazi": "299 Abzeichen",
        "kutu_pc": [
         460,
         344,
@@ -1060,7 +1060,7 @@
       }
      ],
      "ekran_pc": "pc_09_profil_rozetler",
-     "_kaynak": "ce71310c60"
+     "_kaynak": "f3ba5011f3"
     },
     {
      "id": "d_odak",
@@ -1254,12 +1254,12 @@
      "baslik": "Netice Kolluk: alles an einem Ort",
      "maddeler": [
       "Eigene Kategorie im Menü",
-      "Lernweg nach deiner Aufgabe",
-      "Mevzuat, Lektionen, Kurzwissen, Fragenpool",
-      "Wörterbuch mit über 860 Begriffen"
+      "Lernweg passend zu deiner Aufgabe",
+      "Mevzuat, Lektionen, Hap-Bilgi, Fragenpool",
+      "Fachwörterbuch mit über 880 Begriffen"
      ],
-     "metin": "Ganz oben im Menü gibt es jetzt drei Kategorien: Nationale Prüfungen, Internationale Prüfungen und Netice Kolluk. Netice Kolluk bündelt alles rund um den Polizei- und Sicherheitsdienst an einem Ort: Polizei, Gendarmerie, Küstenwache, Nachtwächter, private Sicherheit, Militärpersonal, Zollschutz und Strafvollzug. Wähle deine Aufgabe, und du bekommst einen passenden Lernweg. Im Reiter Mevzuat findest du Gesetze, Verordnungen und Richtlinien mit Link zum amtlichen Text. Daneben stehen Lektionen, Hap-Bilgi-Karten, ein Fragenpool mit über einundzwanzigtausend Fragen, der ständig wächst, und ein Wörterbuch mit Rechtsgrundlage.",
-     "_kaynak": "fd5ebf13d2"
+     "metin": "Ganz oben im Menü gibt es jetzt drei Kategorien: Nationale Prüfungen, Internationale Prüfungen und Netice Kolluk. Netice Kolluk bündelt alles rund um den Vollzugsdienst an einem Ort: Polizei, Gendarmerie, Küstenwache, Wächter, privater Sicherheitsdienst, Militärpersonal, Zollschutz und Strafvollzug. Wähle deine Aufgabe, und du bekommst einen passenden Lernweg. Im Tab „Mevzuat“ findest du Gesetze, Verordnungen und Richtlinien mit Link zum amtlichen Text; dazu Lektionen, Hap-Bilgi-Karten, einen ständig wachsenden Fragenpool mit über dreiunddreißigtausendachthundert Fragen und ein Wörterbuch mit Rechtsgrundlagen.",
+     "_kaynak": "a81b640a47"
     },
     {
      "id": "d_guv_merkez",
@@ -1833,11 +1833,11 @@
      "baslik": "Offene Quellen und Lizenzen",
      "maddeler": [
       "Matheaufgaben, Übersetzungssätze",
-      "Einbürgerungsfragen, gemeinfreie Literatur",
+      "Einbürgerungsfragen, gemeinfreie literarische Texte",
       "Quelle und Lizenz bei jeder Frage"
      ],
-     "metin": "Über dreiundneunzigtausendachthundert Fragen sind eigene Fragen von uns. Dazu kamen Matheaufgaben, Übersetzungssätze in zwanzig Sprachen, US-Einbürgerungsfragen und gemeinfreie literarische Texte aus offen lizenzierten Quellen, die kommerzielle Nutzung erlauben. Bei jeder Frage stehen Quelle und Lizenz.",
-     "_kaynak": "6d205bb558"
+     "metin": "Über einhundertachtundfünfzigtausend Fragen sind unsere selbst geschriebenen Originalfragen. Dazu kamen aus offen lizenzierten Quellen, die kommerzielle Nutzung erlauben, Matheaufgaben, Übersetzungssätze in zwanzig Sprachen, US-Einbürgerungsfragen und gemeinfreie literarische Texte. Bei jeder Frage stehen Quelle und Lizenz.",
+     "_kaynak": "fe8054d23b"
     }
    ]
   },
@@ -1989,508 +1989,6 @@
      "_kaynak": "787d08acf0"
     }
    ]
-  }
- ],
- "kolluk_kisa": [
-  {
-   "id": "klk_kanca",
-   "tur": "ekran",
-   "ekran": "tel_96_netice_kolluk",
-   "ekran_pc": "pc_96_netice_kolluk",
-   "manset": "POLIZEI, GENDARMERIE,\nWACHDIENST, MILITÄR",
-   "rozet": "NETICE KOLLUK",
-   "metin": "Polizei, Gendarmerie, Küstenwache, Nachtwächter und Militärpersonal: Alles rund um den Sicherheitsdienst an einem Ort, in Netice Kolluk.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      480
-     ],
-     "kelime": "an einem Ort",
-     "yazi": "Alles an einem Ort",
-     "kutu_pc": [
-      210,
-      126,
-      1156,
-      340
-     ]
-    }
-   ],
-   "_kaynak": "26651e9196"
-  },
-  {
-   "id": "klk_mevzuat",
-   "tur": "ekran",
-   "ekran": "tel_96b_kolluk_mevzuat",
-   "ekran_pc": "pc_96b_kolluk_mevzuat",
-   "manset": "ALLE MEVZUAT\nPARAGRAF FÜR PARAGRAF",
-   "metin": "Gesetze, Verordnungen und Rundschreiben; jedes Thema ist mit dem amtlichen Text verknüpft.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "amtlichen Text",
-     "yazi": "Mit Link zum amtlichen Text",
-     "kutu_pc": [
-      208,
-      200,
-      1156,
-      724
-     ]
-    }
-   ],
-   "_kaynak": "acc38e2375"
-  },
-  {
-   "id": "klk_soru",
-   "tur": "ekran",
-   "ekran": "tel_96g_kolluk_soru",
-   "ekran_pc": "pc_96g_kolluk_soru",
-   "manset": "25.000+ FRAGEN\nBEGRÜNDETE ANTWORTEN",
-   "metin": "Über fünfundzwanzigtausend Fragen, und zu jeder Antwort gibt es die Begründung und die Rechtsgrundlage dazu.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "die Begründung",
-     "yazi": "Mit Rechtsgrundlage",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    }
-   ],
-   "_kaynak": "6274216abd"
-  },
-  {
-   "id": "klk_hata",
-   "tur": "ekran",
-   "ekran": "tel_96d_kolluk_hatalar",
-   "ekran_pc": "pc_96d_kolluk_hatalar",
-   "manset": "KEINE FEHLER\nIM EINSATZ",
-   "metin": "Die häufigsten Fehler im Einsatz und im Büro, samt richtiger Lösung.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      540,
-      374,
-      800
-     ],
-     "kelime": "richtiger Lösung",
-     "yazi": "Fehler und Lösung",
-     "kutu_pc": [
-      248,
-      420,
-      1116,
-      590
-     ]
-    }
-   ],
-   "_kaynak": "1d72be7ad3"
-  },
-  {
-   "id": "klk_hap",
-   "tur": "ekran",
-   "ekran": "tel_96f_kolluk_hap",
-   "ekran_pc": "pc_96f_kolluk_hap",
-   "ekran2": "tel_96h_kolluk_sozluk",
-   "ekran2_pc": "pc_96h_kolluk_sozluk",
-   "manset": "KURZWISSEN\nUND WÖRTERBUCH",
-   "metin": "Über siebentausenddreihundert Hap-Bilgi-Karten und ein Wörterbuch mit Rechtsgrundlage.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "Hap-Bilgi-Karten",
-     "yazi": "7.300+ Karten",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    },
-    {
-     "kutu": [
-      16,
-      326,
-      374,
-      696
-     ],
-     "kelime": "Wörterbuch",
-     "yazi": "860+ Begriffe",
-     "kutu_pc": [
-      248,
-      280,
-      1040,
-      432
-     ],
-     "ekran2": true
-    }
-   ],
-   "_kaynak": "749ab782c5"
-  },
-  {
-   "id": "klk_kapanis",
-   "tur": "kapanis",
-   "baslik": "Sei bereit für deinen Dienst.",
-   "maddeler": [
-    "Kostenlos laden",
-    "Kein Konto nötig",
-    "Funktioniert offline"
-   ],
-   "metin": "Netice Kolluk: kostenlos, auf dem Handy und am Computer.",
-   "_kaynak": "31173ebdb5"
-  }
- ],
- "kolluk": [
-  {
-   "id": "kl_kapak",
-   "tur": "kapak",
-   "baslik": "Alles rund um die Strafverfolgung an einem Ort",
-   "rozet": "25.000+ FRAGEN",
-   "maddeler": [
-    "Polizei",
-    "Gendarmerie",
-    "Küstenwache",
-    "Nachtwächter",
-    "Privater Sicherheitsdienst",
-    "Militärpersonal",
-    "Zollschutz",
-    "Justizvollzug"
-   ],
-   "metin": "Netice Kolluk wurde für Polizei, Gendarmerie, Küstenwache, Nachtwächter, privaten Sicherheitsdienst, Militärpersonal, Zollschutz und Justizvollzug entwickelt. Bewerber bereiten sich auf die Prüfung vor, Personen im Dienst auf den Einsatz. Alles rund um die Strafverfolgung an einem Ort.",
-   "_kaynak": "dae19871f2"
-  },
-  {
-   "id": "kl_basla",
-   "tur": "ekran",
-   "ekran": "tel_96_netice_kolluk",
-   "ekran_pc": "pc_96_netice_kolluk",
-   "baslik": "Tab Akademie",
-   "metin": "Netice Kolluk ist jetzt eine eigene App: auf dem Handy, dem Tablet und am Computer. Tippe unten auf den Tab Akademie. Im Bereich Start begrüßt dich Netice Kolluk Akademie und zeigt dir eine Übersicht: zweiundneunzig mevzuat-Themen, über fünfundzwanzigtausend Fragen, über siebentausenddreihundert Hap-Infos und amtliche Texte. Die Zahlen wachsen von selbst, sobald neue Inhalte dazukommen.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      480
-     ],
-     "kelime": "eine Übersicht",
-     "yazi": "Bereichsübersicht",
-     "kutu_pc": [
-      210,
-      126,
-      1156,
-      340
-     ]
-    }
-   ],
-   "_kaynak": "a4d992bc96"
-  },
-  {
-   "id": "kl_yol",
-   "tur": "ekran",
-   "ekran": "tel_96k_kolluk_rehberi",
-   "ekran_pc": "pc_96k_kolluk_rehberi",
-   "baslik": "Lernweg nach deiner Aufgabe",
-   "metin": "Wähle deine Aufgabe: Polizei, Bewerber für die Polizeiakademie, Gendarmerie, Küstenwache, Nachtwächter, private Sicherheit, Militärpersonal, Zollschutz, Strafvollzug oder Rangbeförderung. Du bekommst einen passenden Lernweg: erst die Grundthemen, dann eine Probeprüfung mit fünfzig Fragen speziell für deine Aufgabe.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      486,
-      374,
-      720
-     ],
-     "kelime": "Lernweg",
-     "yazi": "Dein eigener Weg",
-     "kutu_pc": [
-      208,
-      494,
-      1156,
-      600
-     ]
-    }
-   ],
-   "_kaynak": "f7615d35b3"
-  },
-  {
-   "id": "kl_teskilat",
-   "tur": "ekran",
-   "ekran": "tel_96c_kolluk_teskilat",
-   "ekran_pc": "pc_96c_kolluk_teskilat",
-   "ekran2": "tel_96j_teskilat_detay",
-   "ekran2_pc": "pc_96j_teskilat_detay",
-   "baslik": "Organisationen",
-   "metin": "Der Reiter Organisationen ordnet die Sicherheitsorganisationen nach ihrer Stellung im Gesetz in sechs Kategorien. Zu jeder Organisation findest du auf einer Seite die vorgesetzte Stelle, das Aufgabengebiet, die Befugnisse und die Rechtsgrundlage mit Artikelnummer.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      368,
-      374,
-      604
-     ],
-     "kelime": "sechs Kategorien",
-     "yazi": "6 Kategorien",
-     "kutu_pc": [
-      208,
-      266,
-      1156,
-      450
-     ]
-    }
-   ],
-   "_kaynak": "69499ecbbe"
-  },
-  {
-   "id": "kl_hatalar",
-   "tur": "ekran",
-   "ekran": "tel_96d_kolluk_hatalar",
-   "ekran_pc": "pc_96d_kolluk_hatalar",
-   "baslik": "Fehler und gefährliche Irrtümer",
-   "metin": "Die häufigsten Fehler im Dienst sind getrennt nach Einsatz und Büro. Auf jeder Karte steht erst der Fehler, dann die richtige Lösung und die Rechtsgrundlage. Teste dich mit dem Wahr-oder-falsch-Test an vermeintlich richtigem Halbwissen.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      224,
-      374,
-      320
-     ],
-     "kelime": "Einsatz und Büro",
-     "yazi": "Einsatz und Büro",
-     "kutu_pc": [
-      248,
-      160,
-      770,
-      200
-     ]
-    },
-    {
-     "kutu": [
-      16,
-      540,
-      374,
-      800
-     ],
-     "kelime": "Rechtsgrundlage",
-     "yazi": "Lösung und Grundlage",
-     "kutu_pc": [
-      248,
-      420,
-      1116,
-      590
-     ]
-    }
-   ],
-   "_kaynak": "810d484edd"
-  },
-  {
-   "id": "kl_mevzuat",
-   "tur": "ekran",
-   "ekran": "tel_96b_kolluk_mevzuat",
-   "ekran_pc": "pc_96b_kolluk_mevzuat",
-   "baslik": "Mevzuat und amtliche Texte",
-   "metin": "Gesetze, Verordnungen, Richtlinien und Rundschreiben des Präsidenten in acht Abschnitten. Bei jedem Text stehen Nummer und Datum, und der amtliche Text öffnet sich mit einem Tipp. Ändert sich die Mevzuat, warnt dich die App.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "acht Abschnitten",
-     "yazi": "8 Mevzuat-Abschnitte",
-     "kutu_pc": [
-      208,
-      200,
-      1156,
-      724
-     ]
-    }
-   ],
-   "_kaynak": "b8c6ed2956"
-  },
-  {
-   "id": "kl_anlatim",
-   "tur": "ekran",
-   "ekran": "tel_96e_kolluk_anlatim",
-   "ekran_pc": "pc_96e_kolluk_anlatim",
-   "ekran2": "tel_95_kolluk_konu",
-   "ekran2_pc": "pc_95_kolluk_konu",
-   "baslik": "Lektionen Artikel für Artikel",
-   "metin": "Lektionen mit den Artikelnummern aus dem amtlichen Text, Thema für Thema. Festnahme, Durchsuchung, Zwangsanwendung, Disziplin; am Ende jedes Themas stehen auch die häufigsten Fehler dazu.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      200,
-      374,
-      700
-     ],
-     "kelime": "Thema für Thema",
-     "yazi": "Thema für Thema",
-     "kutu_pc": [
-      208,
-      186,
-      1156,
-      340
-     ]
-    }
-   ],
-   "_kaynak": "c57fb7ccbe"
-  },
-  {
-   "id": "kl_hap",
-   "tur": "ekran",
-   "ekran": "tel_96f_kolluk_hap",
-   "ekran_pc": "pc_96f_kolluk_hap",
-   "baslik": "Kurzwissen und Einsatzkarten",
-   "metin": "Häufig geprüftes Wissen, Fristen und Zahlen, eine Karte für jeden Artikel und Einsatzkarten. Dreh die Karte um und lerne; was du nicht weißt, landet in deiner Wiederholungsliste.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "Fristen und Zahlen",
-     "yazi": "Fristen auf einen Blick",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    }
-   ],
-   "_kaynak": "c43335ed75"
-  },
-  {
-   "id": "kl_soru",
-   "tur": "ekran",
-   "ekran": "tel_96g_kolluk_soru",
-   "ekran_pc": "pc_96g_kolluk_soru",
-   "baslik": "Fragenbank und begründete Antworten",
-   "metin": "Über fünfundzwanzigtausend Fragen, die auf fiktiven Fällen beruhen. Zu jeder Antwort gibt es Begründung und Rechtsgrundlage. Gemischte Tests, eine Prüfungssimulation mit fünfzig Fragen, ein Gesetzesnummern-Test und eine Simulation für deinen Dienstbereich warten auf dich.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "Prüfungssimulation",
-     "yazi": "50 Fragen, 60 Minuten",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    }
-   ],
-   "_kaynak": "9c9645cebf"
-  },
-  {
-   "id": "kl_sozluk",
-   "tur": "ekran",
-   "ekran": "tel_96h_kolluk_sozluk",
-   "ekran_pc": "pc_96h_kolluk_sozluk",
-   "baslik": "Kolluk-Wörterbuch",
-   "metin": "Über achthundertsechzig Begriffe, mit kurzer Definition und Rechtsgrundlage. Wähle ein Gebiet, suche, lerne mit Karten oder teste dich mit dem Wörterbuch-Test.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      326,
-      374,
-      696
-     ],
-     "kelime": "Wähle ein Gebiet",
-     "yazi": "11 Gebiete",
-     "kutu_pc": [
-      248,
-      280,
-      1040,
-      432
-     ]
-    }
-   ],
-   "_kaynak": "7fe2e8cb15"
-  },
-  {
-   "id": "kl_hizli",
-   "tur": "ekran",
-   "ekran": "tel_93_hizli_cevap",
-   "ekran_pc": "pc_93_hizli_cevap",
-   "baslik": "Schnelle Antwort",
-   "metin": "Gib in die Suche Vernehmung, Dauer des Gewahrsams oder Waffenschein ein; ganz oben erscheinen die kurze Antwort, die Rechtsgrundlage und ein Link zum Thema. Funktioniert offline.",
-   "_kaynak": "de1b005ae0"
-  },
-  {
-   "id": "kl_kariyer",
-   "tur": "ekran",
-   "ekran": "tel_96i_kolluk_kariyer",
-   "ekran_pc": "pc_96i_kolluk_kariyer",
-   "ekran2": "tel_73_mulakat_provasi",
-   "ekran2_pc": "pc_73_mulakat_provasi",
-   "baslik": "Karriere- und Einsatztools",
-   "metin": "Stoppuhr für die körperliche Eignung, Vorstellungsgespräch-Probe, Dienstmodus und Beförderungskalender. Auch Polizeiakademie, Nachtwächter, Unteroffizier und Beförderungsprüfungen sind hier.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "Stoppuhr",
-     "yazi": "Karrieretools",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      484
-     ]
-    }
-   ],
-   "_kaynak": "7264caf04c"
-  },
-  {
-   "id": "kl_kapanis",
-   "tur": "kapanis",
-   "baslik": "Sei bereit für deinen Dienst.",
-   "maddeler": [
-    "Kostenlos laden",
-    "Kein Konto nötig",
-    "Funktioniert offline"
-   ],
-   "metin": "Netice Kolluk ist kostenlos: auf dem Handy, dem Tablet und am Computer. Die Infos beruhen auf amtlichen Texten; für verbindliche Maßnahmen schau in den aktuellen Text. Viel Erfolg im Dienst.",
-   "_kaynak": "fda09b0e7c"
   }
  ]
 }

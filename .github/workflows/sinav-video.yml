@@ -68,12 +68,12 @@ jobs:
           B=https://d8j0ntlcm91z4.cloudfront.net/user_3HBbhHFwxHnCS5yFDPNhwCMiEXw
           mkdir -p build/video
           curl -sSf --retry 3 -o build/video/muzik.mp3 "$B/$(python3 -c "import json;print(json.load(open('tool/video/muzik.json'))['muzik'])")" || echo "müzik indirilemedi, müziksiz"
-          # Kredi bitince (çıkış 3) önbellekteki seslerle devam edilir; sesi olmayan sahneler altyazılı kalır.
           set +e
           if [ "$TUR" = kolluk ]; then python3 tool/video/seslendir.py tr --sinav --yalniz-kolluk; else python3 tool/video/seslendir.py tr --sinav; fi
           k=$?
           set -e
-          if [ $k = 3 ]; then echo "::warning::ElevenLabs kredisi yetmedi; yeni sahneler anlatımsız (altyazılı)."; elif [ $k != 0 ]; then exit $k; fi
+          # Kullanıcı kuralı (2026-12-19): anlatımsız video üretilmez; kredi yetmezse iş durur, eski videolar kalır.
+          if [ $k = 3 ]; then echo "::error::ElevenLabs kredisi yetmedi; anlatımsız video üretilmedi."; exit 3; elif [ $k != 0 ]; then exit $k; fi
       - name: Videolar
         run: |
           tur="$TUR"
