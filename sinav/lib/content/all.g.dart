@@ -165,6 +165,7 @@ import 'sat_rw.g.dart';
 import 'sinif_alan.g.dart';
 import 'sinif_ogretmenligi.g.dart';
 import 'sirpca.g.dart';
+import 'sosyal_bilimler.g.dart';
 import 'tarih_oabt.g.dart';
 import 'tatoeba_cmn.g.dart';
 import 'tatoeba_deu.g.dart';
@@ -417,6 +418,7 @@ const allSubjects = <Subject>[
   subject_sinif_alan,
   subject_sinif_ogretmenligi,
   subject_sirpca,
+  subject_sosyal_bilimler,
   subject_tarih_oabt,
   subject_tatoeba_cmn,
   subject_tatoeba_deu,
