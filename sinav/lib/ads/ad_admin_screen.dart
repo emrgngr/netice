@@ -308,7 +308,7 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
                     SizedBox(width: 10),
                     // Her uygulamanın listesi ayrı: başlıkta hangisi olduğu yazar.
                     Flexible(
-                      child: Text('Reklam Yönetimi · ${AppFlavor.name}', style: TextStyle(fontWeight: FontWeight.w900)),
+                      child: FitText('Reklam Yönetimi · ${AppFlavor.name}', maxLines: 2, minScale: 0.75, style: TextStyle(fontWeight: FontWeight.w900)),
                     ),
                   ],
                 ),
