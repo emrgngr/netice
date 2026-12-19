@@ -33,6 +33,19 @@ void main() {
       await shot(tester, app(p, night, body()), const Size(390, 1250), 'diger_siteler_tel_$m', then: wait);
       await shot(tester, app(p, night, body()), const Size(1280, 860), 'diger_siteler_pc_$m', then: wait);
     }
+    // Menünün en altı: telefon menüsü (açık/koyu) ve koyu bilgisayar yan menüsü.
+    Widget menu({bool onDark = false}) => Scaffold(
+      body: Container(
+        width: 330,
+        color: onDark ? const Color(0xFF0B1430) : null,
+        padding: const EdgeInsets.fromLTRB(12, 60, 12, 20),
+        child: SingleChildScrollView(child: OtherSitesMenu(onDark: onDark)),
+      ),
+    );
+    for (final night in [false, true]) {
+      await shot(tester, app(p, night, menu()), const Size(330, 560), 'diger_siteler_menu_${night ? 'gece' : 'gunduz'}', then: wait);
+    }
+    await shot(tester, app(p, false, menu(onDark: true)), const Size(330, 560), 'diger_siteler_menu_yan', then: wait);
     debugDisableShadows = true;
   });
 }

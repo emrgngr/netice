@@ -247,6 +247,162 @@ class _OtherSitesSectionState extends State<OtherSitesSection> {
   }
 }
 
+/// Menünün en altı için küçük tanıtım: başlık + her site için şerit slider
+/// ve logo/adres satırı. Telefon menüsü, "Tüm menü" ve bilgisayar yan menüsü.
+class OtherSitesMenu extends StatefulWidget {
+  final bool hidden;
+
+  /// Koyu zeminli yan menü (bilgisayar): yazılar açık.
+  final bool onDark;
+  final EdgeInsetsGeometry padding;
+  const OtherSitesMenu({
+    super.key,
+    this.hidden = false,
+    this.onDark = false,
+    this.padding = const EdgeInsets.fromLTRB(4, 14, 4, 4),
+  });
+
+  @override
+  State<OtherSitesMenu> createState() => _OtherSitesMenuState();
+}
+
+class _OtherSitesMenuState extends State<OtherSitesMenu> {
+  @override
+  void initState() {
+    super.initState();
+    OtherSitesService.instance.ensureLoaded();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (widget.hidden) return const SizedBox.shrink();
+    return ListenableBuilder(
+      listenable: OtherSitesService.instance,
+      builder: (context, _) {
+        final sites = OtherSitesService.instance.sites;
+        if (sites.isEmpty) return const SizedBox.shrink();
+        final t = Theme.of(context);
+        final dark = widget.onDark || t.brightness == Brightness.dark;
+        final fg = widget.onDark ? Colors.white : t.colorScheme.onSurface;
+        final muted = widget.onDark ? Colors.white70 : t.colorScheme.onSurfaceVariant;
+        return Padding(
+          padding: widget.padding,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Padding(
+                padding: const EdgeInsetsDirectional.only(start: 8, bottom: 8),
+                child: Text(
+                  tr('Diğer sitelerimiz').toUpperCase(),
+                  style: TextStyle(color: muted, fontSize: 11.5, fontWeight: FontWeight.w800, letterSpacing: 1.1),
+                ),
+              ),
+              for (final s in sites)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: _MenuSiteCard(site: s, dark: dark, onDark: widget.onDark, fg: fg, muted: muted),
+                ),
+            ],
+          ),
+        );
+      },
+    );
+  }
+}
+
+class _MenuSiteCard extends StatelessWidget {
+  final OtherSite site;
+  final bool dark, onDark;
+  final Color fg, muted;
+  const _MenuSiteCard({
+    required this.site,
+    required this.dark,
+    required this.onDark,
+    required this.fg,
+    required this.muted,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final accent = Color(site.color);
+    final t = Theme.of(context);
+    final domainColor = dark ? Color.lerp(accent, Colors.white, .45)! : Color.lerp(accent, Colors.black, .12)!;
+    return Material(
+      color: onDark
+          ? Colors.white.withValues(alpha: .06)
+          : t.colorScheme.surfaceContainerHighest.withValues(alpha: dark ? .45 : .6),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+        side: BorderSide(color: accent.withValues(alpha: .45)),
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(8, 8, 8, 0),
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(10),
+              child: AspectRatio(
+                aspectRatio: site.aspect,
+                child: OtherSiteSlider(site: site, showDots: false),
+              ),
+            ),
+          ),
+          InkWell(
+            onTap: () => _open(site.visitUri()),
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(8, 8, 10, 8),
+              child: Row(
+                children: [
+                  Container(
+                    height: 30,
+                    padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 4),
+                    decoration: BoxDecoration(
+                      color: Colors.white,
+                      borderRadius: BorderRadius.circular(8),
+                      border: dark ? null : Border.all(color: const Color(0x14000000)),
+                    ),
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(maxWidth: 78),
+                      child: _SiteImage(
+                        site.logo,
+                        fit: BoxFit.contain,
+                        fallback: Center(child: Text(site.name)),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          site.name,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(color: fg, fontSize: 13.5, fontWeight: FontWeight.w800),
+                        ),
+                        Text(
+                          site.domain,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(color: domainColor, fontSize: 11.5, fontWeight: FontWeight.w600),
+                        ),
+                      ],
+                    ),
+                  ),
+                  Icon(Icons.open_in_new_rounded, size: 17, color: muted),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 Future<void> _open(Uri u) async {
   try {
     await launchUrl(u, mode: LaunchMode.externalApplication);
@@ -413,11 +569,15 @@ class OtherSiteSlider extends StatefulWidget {
   /// true: kendi köşe yuvarlaması/oranıyla çizilir, noktalar görselin altında
   /// (telefonda ince şerit görselin üstüne nokta binmesin).
   final bool dotsBelow;
+
+  /// false: nokta yok (menüdeki küçük şerit).
+  final bool showDots;
   const OtherSiteSlider({
     super.key,
     required this.site,
     this.interval = const Duration(seconds: 5),
     this.dotsBelow = false,
+    this.showDots = true,
   });
 
   @override
@@ -511,7 +671,7 @@ class _OtherSiteSliderState extends State<OtherSiteSlider> {
             },
           ),
         ),
-        if (_count > 1 && !widget.dotsBelow)
+        if (_count > 1 && widget.showDots && !widget.dotsBelow)
           Positioned.directional(
             textDirection: Directionality.of(context),
             start: s.wideBanner ? null : 0,

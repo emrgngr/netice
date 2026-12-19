@@ -8,9 +8,11 @@ library;
 import 'package:material_ui/material_ui.dart';
 
 import '../core/search.dart';
+import '../main.dart' show StoreScope;
 import '../l10n/l10n.dart';
 import 'search_ui.dart';
 import 'section_icons.dart' show GlossyIcon;
+import 'other_sites.dart';
 import 'social_links.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -257,6 +259,8 @@ class _AppMenuDrawerState extends State<AppMenuDrawer> {
                         padding: const EdgeInsets.fromLTRB(12, 20, 12, 0),
                         child: Text(tr('Menüde bulunamadı. Yukarıdaki satırla her yerde arayın.'), style: TextStyle(color: muted)),
                       ),
+                    // Diğer sitelerimiz (Çook Tatlı Hayat, SepetMix); Pro'da yok.
+                    if (_q.text.trim().isEmpty) OtherSitesMenu(hidden: StoreScope.of(context).adFree),
                     const SizedBox(height: 16),
                     const SocialLinks(showTitle: false, size: 30),
                   ],

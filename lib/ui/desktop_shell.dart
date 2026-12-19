@@ -14,6 +14,7 @@ import 'illustrations.dart';
 import 'new_exam_screen.dart';
 import 'pro_screen.dart';
 import 'section_icons.dart';
+import 'other_sites.dart';
 import 'social_links.dart';
 import 'bulk_delete.dart';
 import 'select_delete.dart';
@@ -126,6 +127,8 @@ class DesktopSidebar extends StatelessWidget {
                       const SizedBox(height: 10),
                     for (final it in g.items) _Tile(item: it, compact: compact),
                   ],
+                  // Diğer sitelerimiz (Çook Tatlı Hayat, SepetMix) menünün en altında; Pro'da yok.
+                  if (!compact) OtherSitesMenu(hidden: store.adFree, onDark: !_light(context)),
                 ],
               ),
             ),
