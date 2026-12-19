@@ -540,6 +540,750 @@
    ]
   },
   {
+   "id": "ues_matematico_avanzado",
+   "title": "Matemáticas avanzadas: álgebra, funciones, cálculo y probabilidad",
+   "minutes": 12,
+   "kaynak": "CENEVAL, Guía para el sustentante del EXANI-II (módulos de matemáticas, cálculo y probabilidad y estadística, edición vigente); SEP, programas de Matemáticas de educación media superior",
+   "summary": [
+    [
+     "Para qué sirve este tema",
+     "Además de Pensamiento matemático, el EXANI-II incluye módulos disciplinares que cada institución elige según la carrera; en las áreas de ingeniería, ciencias exactas, económico-administrativas y salud suelen pedirse módulos de matemáticas, cálculo o probabilidad y estadística. Esta lección profundiza en los temas de bachillerato que van más allá del examen general."
+    ],
+    [
+     "Álgebra avanzada",
+     "Exponentes racionales y negativos, logaritmos y sus propiedades (producto, cociente, potencia, cambio de base), ecuaciones exponenciales y logarítmicas, ecuación cuadrática con discriminante y relaciones de Vieta, y simplificación de expresiones racionales factorizando. En las ecuaciones logarítmicas siempre se verifica el dominio."
+    ],
+    [
+     "Funciones",
+     "Dominio (raíces pares exigen radicando ≥ 0, denominadores ≠ 0, logaritmos con argumento > 0), composición (f ∘ g)(x) = f(g(x)), función inversa (intercambiar x e y y despejar) y modelos exponenciales N(t) = N₀·b^(t/T)."
+    ],
+    [
+     "Geometría analítica: recta",
+     "Distancia d = √(Δx^2 + Δy^2), punto medio, pendiente m = Δy/Δx, forma punto-pendiente y general. Rectas paralelas tienen la misma pendiente; perpendiculares cumplen m₁·m₂ = −1."
+    ],
+    [
+     "Cónicas",
+     "Circunferencia (x − h)^2 + (y − k)^2 = r^2 (completar cuadrados); parábola x^2 = 4py con foco (0, p) y directriz y = −p; elipse con c^2 = a^2 − b^2 y 0 < e < 1; hipérbola con c^2 = a^2 + b^2 y asíntotas y = ±(b/a)x. Los signos de los coeficientes cuadráticos identifican la cónica."
+    ],
+    [
+     "Trigonometría",
+     "Conversión grados-radianes (π rad = 180°), valores exactos de 30°, 45° y 60°, signos por cuadrante, identidad sen^2 x + cos^2 x = 1, ecuaciones trigonométricas con todas sus soluciones en el intervalo, ley de senos y ley de cosenos para triángulos no rectángulos."
+    ],
+    [
+     "Límites y derivadas",
+     "Las indeterminaciones 0/0 se resuelven factorizando; al infinito se comparan grados. Derivadas: potencia, producto, cociente y cadena. La derivada es la pendiente de la tangente y la razón de cambio instantánea (velocidad = derivada de la posición)."
+    ],
+    [
+     "Aplicaciones de la derivada",
+     "Puntos críticos donde f′(x) = 0; el criterio de la segunda derivada distingue máximos (f″ < 0) de mínimos (f″ > 0). En optimización se plantea la función a maximizar con una sola variable usando la restricción."
+    ],
+    [
+     "Integrales",
+     "La integral indefinida es la antiderivada más C; la definida se calcula con F(b) − F(a) y representa área bajo la curva (o entre curvas, restando la de arriba menos la de abajo entre los puntos de corte)."
+    ],
+    [
+     "Probabilidad y estadística avanzada",
+     "Probabilidad condicional P(A ∣ B) = P(A ∩ B)/P(B), regla de la suma, independencia, binomial C(n, k)p^k(1 − p)^(n−k), permutaciones con repetición, puntaje z y regla empírica 68-95-99.7, efecto de transformaciones lineales y correlación."
+    ]
+   ],
+   "mustKnow": [
+    "log_b (MN) = log_b M + log_b N; log_b (M/N) = log_b M − log_b N; log_b M^n = n·log_b M.",
+    "Discriminante Δ = b^2 − 4ac: Δ > 0 dos raíces reales, Δ = 0 una doble, Δ < 0 ninguna real.",
+    "Vieta: suma de raíces = −b/a; producto = c/a.",
+    "(f ∘ g)(x) = f(g(x)): primero se aplica g; la composición no es conmutativa.",
+    "Rectas perpendiculares: m₁·m₂ = −1; paralelas: misma pendiente.",
+    "Elipse: c^2 = a^2 − b^2; hipérbola: c^2 = a^2 + b^2; excentricidad e = c/a.",
+    "π rad = 180°; sen 30° = 1/2, cos 60° = 1/2, tan 45° = 1.",
+    "Ley de cosenos: c^2 = a^2 + b^2 − 2ab·cos C; ley de senos: a/sen A = b/sen B.",
+    "Derivadas: (x^n)′ = n·x^(n−1); (uv)′ = u′v + uv′; [f(g(x))]′ = f′(g(x))·g′(x); (e^x)′ = e^x.",
+    "Máximo local si f′ = 0 y f″ < 0; mínimo local si f′ = 0 y f″ > 0.",
+    "Área entre curvas = ∫ (curva superior − curva inferior) dx entre los puntos de corte.",
+    "Binomial: P(X = k) = C(n, k)·p^k·(1 − p)^(n − k); z = (x − μ)/σ."
+   ],
+   "haps": [
+    {
+     "f": "log x + log (x − 3) = 1: ¿x = 5 y x = −2?",
+     "b": "Solo x = 5. El argumento de cada logaritmo debe ser positivo; siempre verifica el dominio.",
+     "hot": true
+    },
+    {
+     "f": "Indeterminación 0/0 en un límite",
+     "b": "No significa que no exista: factoriza, simplifica y vuelve a evaluar.",
+     "hot": true
+    },
+    {
+     "f": "Asíntotas de x^2/a^2 − y^2/b^2 = 1",
+     "b": "y = ±(b/a)x"
+    },
+    {
+     "f": "Circunferencia x^2 + y^2 + Dx + Ey + F = 0",
+     "b": "Centro (−D/2, −E/2); completa cuadrados para hallar el radio."
+    },
+    {
+     "f": "Derivada de (ax + b)^n",
+     "b": "n·a·(ax + b)^(n − 1) (regla de la cadena: multiplica por la derivada interna)."
+    },
+    {
+     "f": "∫ x^n dx",
+     "b": "x^(n+1)/(n + 1) + C, para n ≠ −1."
+    },
+    {
+     "f": "P(A ∣ B)",
+     "b": "P(A ∩ B)/P(B): la condición va en el denominador."
+    },
+    {
+     "f": "Si cada dato se multiplica por k y se suma c",
+     "b": "Media: k·μ + c; desviación estándar: ∣k∣·σ (la constante c no cambia la dispersión)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "¿Cuál es el valor de log₂ 32 + log₃ (1/9)?",
+     "o": [
+      "3",
+      "7",
+      "5",
+      "−3",
+      "1"
+     ],
+     "a": 0,
+     "e": "Se pregunta a qué exponente hay que elevar cada base: 2^5 = 32, así que log₂ 32 = 5; 3^(−2) = 1/9, así que log₃ (1/9) = −2. La suma es 5 + (−2) (respuesta 3). El valor 7 aparece al tomar el segundo logaritmo como +2, olvidando que el argumento es una fracción menor que 1; el 5 ignora el segundo término y el −3 cambia el signo del total.",
+     "l": 1,
+     "k": "Álgebra de bachillerato (SEP, Matemáticas en media superior); EXANI-II, módulos de matemáticas"
+    },
+    {
+     "q": "¿Cuántas soluciones reales tiene la ecuación 2x^2 − 3x + 5 = 0?",
+     "o": [
+      "Dos distintas, porque el discriminante vale 49",
+      "Una solución doble, porque el discriminante vale 0",
+      "Ninguna, porque el discriminante vale −31",
+      "Dos, porque los coeficientes a y c son positivos",
+      "Una sola, porque el término lineal es negativo"
+     ],
+     "a": 2,
+     "e": "El discriminante es Δ = b^2 − 4ac = (−3)^2 − 4·2·5 = 9 − 40 = −31. Como Δ < 0, la parábola y = 2x^2 − 3x + 5 no corta al eje x y no hay raíces reales. El valor 49 sale de sumar 9 + 40 en lugar de restar. El signo de a, c o b por sí solo no decide el número de raíces: lo decide el signo de Δ.",
+     "l": 1,
+     "k": "Álgebra de bachillerato (SEP, Matemáticas en media superior); EXANI-II, módulos de matemáticas"
+    },
+    {
+     "q": "En la ecuación 3x^2 − 12x + k = 0, una de las raíces es x = 1. ¿Cuánto valen k y la otra raíz?",
+     "o": [
+      "k = 9 y la otra raíz es −3",
+      "k = 15 y la otra raíz es 5",
+      "k = −9 y la otra raíz es 4",
+      "k = 3 y la otra raíz es 1",
+      "k = 9 y la otra raíz es 3"
+     ],
+     "a": 4,
+     "e": "Al sustituir x = 1: 3 − 12 + k = 0, de donde k = 9. Por las relaciones de Vieta, la suma de raíces es −b/a = 12/3 = 4, así que la otra raíz es 4 − 1 = 3; comprobación: el producto 1·3 = 3 = c/a = 9/3. La opción con −3 toma la suma como −4 (signo de −b/a mal aplicado), y la que propone 4 confunde la suma de raíces con la otra raíz.",
+     "l": 3,
+     "k": "Álgebra de bachillerato (SEP, Matemáticas en media superior); EXANI-II, módulos de matemáticas"
+    },
+    {
+     "q": "¿Qué valor de x satisface la ecuación 4^(x + 1) = 8^(x − 1)?",
+     "o": [
+      "1",
+      "−5",
+      "3",
+      "5",
+      "7"
+     ],
+     "a": 3,
+     "e": "Se escriben ambos lados en base 2: 4^(x+1) = 2^(2x+2) y 8^(x−1) = 2^(3x−3). Al igualar exponentes, 2x + 2 = 3x − 3, de donde x = 5 (respuesta 5). Comprobación: 4^6 = 4096 y 8^4 = 4096. El −5 aparece al pasar mal los términos de un lado a otro; el 1 resulta de igualar x + 1 con x − 1 multiplicados de forma incorrecta.",
+     "l": 2,
+     "k": "Álgebra de bachillerato (SEP, Matemáticas en media superior); EXANI-II, módulos de matemáticas"
+    },
+    {
+     "q": "¿Cuál es el conjunto solución de log x + log (x − 3) = 1, donde log es el logaritmo base 10?",
+     "o": [
+      "{5, −2}",
+      "{−2}",
+      "{10}",
+      "{13/2}",
+      "{5}"
+     ],
+     "a": 4,
+     "e": "Por la propiedad del producto, log [x(x − 3)] = 1, es decir, x(x − 3) = 10, o x^2 − 3x − 10 = 0, que se factoriza (x − 5)(x + 2) = 0. Pero el argumento de un logaritmo debe ser positivo: x > 0 y x − 3 > 0, así que x > 3. Se descarta −2 y queda solo x = 5 (respuesta 5). El conjunto {5, −2} es la trampa: no verifica el dominio. El 10 sale de igualar x = 10^1 ignorando el segundo logaritmo.",
+     "l": 3,
+     "k": "Álgebra de bachillerato (SEP, Matemáticas en media superior); EXANI-II, módulos de matemáticas"
+    },
+    {
+     "q": "¿Cuál es el dominio de la función f(x) = √(x − 4) / (x − 7)?",
+     "o": [
+      "[4, ∞) excepto x = 7",
+      "(4, ∞)",
+      "Todos los reales excepto x = 7",
+      "[4, 7)",
+      "[7, ∞)"
+     ],
+     "a": 0,
+     "e": "Hay dos condiciones. La raíz cuadrada exige x − 4 ≥ 0, o sea x ≥ 4 (el 4 sí se incluye porque √0 = 0). El denominador no puede ser cero: x ≠ 7. Por eso el dominio es [4, ∞) sin el 7. El intervalo (4, ∞) excluye el 4 sin razón y además incluye el 7; \"todos los reales excepto 7\" olvida la raíz, y [4, 7) elimina todos los valores mayores que 7, que sí son válidos.",
+     "l": 1,
+     "k": "Funciones: dominio, composición, inversa, exponencial y logarítmica (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "Si f(x) = 2x − 1 y g(x) = x^2 + 3, ¿cuál es el valor de (f ∘ g)(2)?",
+     "o": [
+      "12",
+      "10",
+      "13",
+      "7",
+      "9"
+     ],
+     "a": 2,
+     "e": "(f ∘ g)(2) significa f(g(2)): primero se evalúa g(2) = 4 + 3 = 7 y luego f(7) = 2·7 − 1 = 13 (respuesta 13). El 12 corresponde a la composición en orden inverso, g(f(2)) = g(3) = 9 + 3 = 12; la composición no es conmutativa. El 7 es solo el resultado intermedio g(2), y el 9 surge de elevar al cuadrado f(2) = 3 sin sumar 3.",
+     "l": 1,
+     "k": "Funciones: dominio, composición, inversa, exponencial y logarítmica (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "¿Cuál es la función inversa de f(x) = (3x − 2)/5?",
+     "o": [
+      "f⁻¹(x) = (5x + 2)/3",
+      "f⁻¹(x) = (5x − 2)/3",
+      "f⁻¹(x) = 5/(3x − 2)",
+      "f⁻¹(x) = (3x + 2)/5",
+      "f⁻¹(x) = (2 − 5x)/3"
+     ],
+     "a": 0,
+     "e": "Se escribe y = (3x − 2)/5, se intercambian x e y, x = (3y − 2)/5, y se despeja: 5x = 3y − 2, 3y = 5x + 2, y = (5x + 2)/3. Comprobación: f(4) = 2 y f⁻¹(2) = 12/3 = 4. La expresión 5/(3x − 2) es el recíproco 1/f(x), que no es la inversa; (5x − 2)/3 olvida cambiar el signo al pasar el −2 al otro lado.",
+     "l": 2,
+     "k": "Funciones: dominio, composición, inversa, exponencial y logarítmica (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "Un cultivo tiene 500 bacterias y su número se duplica cada 3 horas. ¿Después de cuántas horas habrá 16 000 bacterias?",
+     "o": [
+      "10 h",
+      "32 h",
+      "15 h",
+      "5 h",
+      "96 h"
+     ],
+     "a": 2,
+     "e": "El modelo es N(t) = 500 · 2^(t/3). Se plantea 500 · 2^(t/3) = 16 000, de modo que 2^(t/3) = 32 = 2^5. Entonces t/3 = 5 y t = 15 horas (respuesta 15). El 5 es el número de duplicaciones, no el tiempo; el 32 es el factor de crecimiento; el 96 sale de multiplicar 32 por 3 y el 10 de suponer un crecimiento lineal mal planteado.",
+     "l": 3,
+     "k": "Funciones: dominio, composición, inversa, exponencial y logarítmica (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "¿Cuál es la distancia entre los puntos P(−2, 3) y Q(4, −5)?",
+     "o": [
+      "10",
+      "14",
+      "2√5",
+      "100",
+      "6"
+     ],
+     "a": 0,
+     "e": "Con la fórmula d = √[(x₂ − x₁)^2 + (y₂ − y₁)^2]: Δx = 4 − (−2) = 6 y Δy = −5 − 3 = −8. Entonces d = √(36 + 64) = √100 = 10 (respuesta 10). El 14 suma las diferencias 6 + 8 sin usar el teorema de Pitágoras; el 100 olvida sacar la raíz, y 2√5 = √20 sale de diferencias mal calculadas por descuidar los signos negativos de las coordenadas: con dos signos negativos, restar equivale a sumar.",
+     "l": 1,
+     "k": "Geometría analítica: recta, circunferencia y cónicas (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "¿Cuál es la ecuación de la recta que pasa por (2, 1) y es perpendicular a 2x − 3y + 6 = 0?",
+     "o": [
+      "2x − 3y − 1 = 0",
+      "3x − 2y − 4 = 0",
+      "3x + 2y + 8 = 0",
+      "3x + 2y − 8 = 0",
+      "2x + 3y − 7 = 0"
+     ],
+     "a": 3,
+     "e": "La recta dada tiene pendiente m = 2/3 (se despeja y = (2/3)x + 2). Una perpendicular tiene pendiente −3/2, el recíproco con signo cambiado. Con el punto: y − 1 = −(3/2)(x − 2), que da 3x + 2y − 8 = 0; comprobación: 3·2 + 2·1 − 8 = 0. La ecuación 2x − 3y − 1 = 0 pasa por el punto pero es paralela; 2x + 3y − 7 = 0 pasa por el punto con pendiente −2/3, que no es la perpendicular.",
+     "l": 3,
+     "k": "Geometría analítica: recta, circunferencia y cónicas (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "¿Cuáles son el centro y el radio de la circunferencia x^2 + y^2 − 6x + 4y − 12 = 0?",
+     "o": [
+      "Centro (−3, 2) y radio 5",
+      "Centro (3, −2) y radio 25",
+      "Centro (3, −2) y radio √12",
+      "Centro (3, −2) y radio 5",
+      "Centro (−6, 4) y radio 5"
+     ],
+     "a": 3,
+     "e": "Se completan cuadrados: (x^2 − 6x + 9) + (y^2 + 4y + 4) = 12 + 9 + 4, es decir, (x − 3)^2 + (y + 2)^2 = 25. El centro es (3, −2) y el radio es √25 = 5 (respuesta 5). El centro (−3, 2) invierte los signos (error típico: en (x − h)^2 el centro tiene +h); el radio 25 olvida la raíz, y √12 olvida sumar los términos que se agregaron al completar cuadrados.",
+     "l": 2,
+     "k": "Geometría analítica: recta, circunferencia y cónicas (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "Para la parábola x^2 = 12y, ¿cuáles son su foco y su directriz?",
+     "o": [
+      "Foco (3, 0) y directriz x = −3",
+      "Foco (0, 12) y directriz y = −12",
+      "Foco (0, 3) y directriz y = −3",
+      "Foco (0, −3) y directriz y = 3",
+      "Foco (0, 6) y directriz y = −6"
+     ],
+     "a": 2,
+     "e": "La forma x^2 = 4py corresponde a una parábola con vértice en el origen que abre hacia arriba (el eje es vertical porque x está al cuadrado). Aquí 4p = 12, así que p = 3: el foco está en (0, 3) y la directriz es y = −3. El foco (3, 0) correspondería a y^2 = 12x; (0, 12) usa 4p como si fuera p, y (0, 6) usa p = 12/2. El foco siempre queda dentro de la curva, del lado hacia el que abre.",
+     "l": 2,
+     "k": "Geometría analítica: recta, circunferencia y cónicas (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "¿Cuál es la excentricidad de la elipse x^2/25 + y^2/9 = 1?",
+     "o": [
+      "0.6",
+      "1.25",
+      "5/3",
+      "0.36",
+      "0.8"
+     ],
+     "a": 4,
+     "e": "Aquí a^2 = 25 (a = 5, semieje mayor, sobre el eje x) y b^2 = 9 (b = 3). En la elipse c^2 = a^2 − b^2 = 16, de modo que c = 4 y e = c/a = 4/5 (respuesta 0.8). El 0.6 es b/a, no c/a; el 1.25 es a/c y el 5/3 es a/b, ambos mayores que 1, imposibles para una elipse (0 < e < 1). El 0.36 compara b^2/a^2.",
+     "l": 2,
+     "k": "Geometría analítica: recta, circunferencia y cónicas (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "¿Cuáles son las asíntotas de la hipérbola x^2/16 − y^2/9 = 1?",
+     "o": [
+      "y = ±(3/4)x",
+      "y = ±(4/3)x",
+      "y = ±(9/16)x",
+      "y = ±(5/4)x",
+      "y = ±(3/5)x"
+     ],
+     "a": 0,
+     "e": "En x^2/a^2 − y^2/b^2 = 1 (eje transversal horizontal) las asíntotas son y = ±(b/a)x. Con a = 4 y b = 3, quedan y = ±(3/4)x. La pendiente 4/3 invierte el cociente, lo que correspondería a una hipérbola de eje vertical; 9/16 usa los cuadrados sin sacar raíz; 5/4 = c/a es la excentricidad (c^2 = 16 + 9 = 25), y 3/5 = b/c no tiene relación con las asíntotas.",
+     "l": 3,
+     "k": "Geometría analítica: recta, circunferencia y cónicas (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "¿Qué tipo de curva representa la ecuación 3x^2 − 5y^2 + 2x − 7 = 0?",
+     "o": [
+      "Una elipse",
+      "Una parábola",
+      "Una hipérbola",
+      "Una circunferencia",
+      "Un par de rectas paralelas"
+     ],
+     "a": 2,
+     "e": "En la forma general Ax^2 + Cy^2 + Dx + Ey + F = 0 (sin término xy), el tipo de cónica se reconoce por los coeficientes de los cuadrados. Aquí A = 3 y C = −5 tienen signos opuestos, lo que indica una hipérbola. Si tuvieran el mismo signo y fueran distintos sería una elipse; si fueran iguales, una circunferencia; si uno fuera cero, una parábola. El término lineal 2x solo traslada el centro.",
+     "l": 1,
+     "k": "Geometría analítica: recta, circunferencia y cónicas (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "¿A cuántos radianes equivale un ángulo de 150°?",
+     "o": [
+      "3π/4",
+      "5π/3",
+      "2π/3",
+      "5π/6",
+      "6π/5"
+     ],
+     "a": 3,
+     "e": "Se multiplica por el factor π/180: 150 · π/180 = 15π/18 = 5π/6 (respuesta 5π/6). Una forma rápida: 30° = π/6, y 150° son cinco veces 30°, así que 5π/6. El 3π/4 equivale a 135°, el 2π/3 a 120° y el 5π/3 a 300°. La fracción 6π/5 resulta de invertir el factor de conversión (multiplicar por 180/π y luego simplificar mal).",
+     "l": 1,
+     "k": "Trigonometría: radianes, identidades, leyes de senos y cosenos (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "Para los valores de x en que está definida, ¿a qué es igual la expresión (1 − cos^2 x) / (sen x · cos x)?",
+     "o": [
+      "cot x",
+      "sen x",
+      "sec x",
+      "1",
+      "tan x"
+     ],
+     "a": 4,
+     "e": "Por la identidad pitagórica sen^2 x + cos^2 x = 1, el numerador 1 − cos^2 x es sen^2 x. Entonces la expresión queda sen^2 x / (sen x · cos x) = sen x / cos x = tan x. La cotangente es el cociente al revés (cos x / sen x); sen x aparecería si se olvidara dividir entre cos x, y el 1 surge al creer que 1 − cos^2 x vale cero o que se cancela todo.",
+     "l": 2,
+     "k": "Trigonometría: radianes, identidades, leyes de senos y cosenos (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "Dos lados de un terreno triangular miden 5 m y 8 m, y el ángulo entre ellos mide 60°. ¿Cuánto mide el tercer lado?",
+     "o": [
+      "7 m",
+      "√89 m",
+      "13 m",
+      "√129 m",
+      "9 m"
+     ],
+     "a": 0,
+     "e": "Se aplica la ley de cosenos: c^2 = a^2 + b^2 − 2ab·cos C = 25 + 64 − 2·5·8·(1/2) = 89 − 40 = 49, así que c = 7 m (respuesta 7). √89 omite el término −2ab cos C, como si el ángulo fuera recto; √129 suma ese término en lugar de restarlo, y 13 es la simple suma de los lados, que viola la desigualdad del triángulo.",
+     "l": 2,
+     "k": "Trigonometría: radianes, identidades, leyes de senos y cosenos (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "En un triángulo, el ángulo A mide 30°, el ángulo B mide 45° y el lado a, opuesto a A, mide 10 cm. ¿Cuánto mide el lado b, opuesto a B?",
+     "o": [
+      "10√2 cm",
+      "5√2 cm",
+      "20 cm",
+      "10√3 cm",
+      "5√6 cm"
+     ],
+     "a": 0,
+     "e": "Por la ley de senos, a/sen A = b/sen B, así que b = a·sen B / sen A = 10·(√2/2) / (1/2) = 10√2 ≈ 14.14 cm (respuesta 10√2). El 5√2 multiplica por sen B sin dividir entre sen A; el 20 es a/sen A, el diámetro del círculo circunscrito, y 10√3 usa sen 60° en lugar de sen 45°. Recuerda que al lado mayor se opone el ángulo mayor: b > a porque 45° > 30°.",
+     "l": 3,
+     "k": "Trigonometría: radianes, identidades, leyes de senos y cosenos (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "¿Cuál es el valor exacto de sen 210°?",
+     "o": [
+      "1/2",
+      "−√3/2",
+      "√3/2",
+      "−1/2",
+      "−1"
+     ],
+     "a": 3,
+     "e": "210° está en el tercer cuadrante (entre 180° y 270°), donde el seno es negativo. Su ángulo de referencia es 210° − 180° = 30°, y sen 30° = 1/2. Por lo tanto, sen 210° = −1/2 (respuesta −1/2). El 1/2 olvida el signo del cuadrante; −√3/2 es cos 210° (o sen 240°), y √3/2 combina ambos errores. El −1 solo corresponde a sen 270°.",
+     "l": 1,
+     "k": "Trigonometría: radianes, identidades, leyes de senos y cosenos (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "¿Cuáles son las soluciones de 2 sen x − 1 = 0 en el intervalo 0° ≤ x < 360°?",
+     "o": [
+      "30° y 150°",
+      "30° y 330°",
+      "60° y 120°",
+      "Solo 30°",
+      "150° y 210°"
+     ],
+     "a": 0,
+     "e": "Se despeja sen x = 1/2. El seno es positivo en el primer y el segundo cuadrantes, así que las soluciones son x = 30° y x = 180° − 30° = 150°. La pareja 30° y 330° corresponde a cos x = √3/2 (el coseno es positivo en I y IV); 60° y 120° resuelven sen x = √3/2. \"Solo 30°\" olvida la segunda solución del intervalo, error típico al usar la calculadora.",
+     "l": 2,
+     "k": "Trigonometría: radianes, identidades, leyes de senos y cosenos (bachillerato SEP; EXANI-II)"
+    },
+    {
+     "q": "¿Cuál es el valor de lim (x → 3) de (x^2 − 9)/(x − 3)?",
+     "o": [
+      "0",
+      "6",
+      "3",
+      "9",
+      "El límite no existe"
+     ],
+     "a": 1,
+     "e": "Al sustituir x = 3 se obtiene 0/0, una indeterminación que no significa que el límite no exista. Se factoriza x^2 − 9 = (x − 3)(x + 3), se simplifica con x ≠ 3 y queda lim (x → 3) (x + 3) = 6 (respuesta 6). El 0 se obtiene al evaluar solo el numerador; \"no existe\" confunde la indeterminación con ausencia de límite, y el 9 es el valor de x^2 en el punto.",
+     "l": 1,
+     "k": "Cálculo diferencial e integral básico (bachillerato SEP; módulo de cálculo del EXANI-II)"
+    },
+    {
+     "q": "¿Cuál es el valor de lim (x → ∞) de (4x^2 − x)/(2x^2 + 5)?",
+     "o": [
+      "4",
+      "2",
+      "0",
+      "∞",
+      "−1/5"
+     ],
+     "a": 1,
+     "e": "Cuando numerador y denominador tienen el mismo grado, el límite al infinito es el cociente de los coeficientes principales: 4/2 = 2 (respuesta 2). Formalmente, se dividen ambos entre x^2: (4 − 1/x)/(2 + 5/x^2) → 4/2. El 0 sería correcto si el grado del denominador fuera mayor, y ∞ si lo fuera el del numerador. El −1/5 resulta de evaluar en x = 0, que no es lo pedido.",
+     "l": 2,
+     "k": "Cálculo diferencial e integral básico (bachillerato SEP; módulo de cálculo del EXANI-II)"
+    },
+    {
+     "q": "Si f(x) = 3x^4 − 5x^2 + 7x − 2, ¿cuánto vale f′(1)?",
+     "o": [
+      "3",
+      "7",
+      "9",
+      "12",
+      "19"
+     ],
+     "a": 2,
+     "e": "Por la regla de la potencia, f′(x) = 12x^3 − 10x + 7. Al evaluar en x = 1: 12 − 10 + 7 = 9 (respuesta 9). El 3 es f(1) = 3 − 5 + 7 − 2, el valor de la función y no de su derivada. El 7 conserva solo el coeficiente lineal, y el 19 suma 12 + 7 olvidando el término −10x. Recuerda que la derivada de una constante (−2) es cero.",
+     "l": 1,
+     "k": "Cálculo diferencial e integral básico (bachillerato SEP; módulo de cálculo del EXANI-II)"
+    },
+    {
+     "q": "¿Cuál es la derivada de f(x) = x^2 · e^x?",
+     "o": [
+      "f′(x) = 2x · e^x",
+      "f′(x) = x^2 · e^x",
+      "f′(x) = 2x · e^(x − 1)",
+      "f′(x) = e^x (x^2 − 2x)",
+      "f′(x) = e^x (x^2 + 2x)"
+     ],
+     "a": 4,
+     "e": "Es un producto, así que se usa (uv)′ = u′v + uv′ con u = x^2 y v = e^x: f′(x) = 2x·e^x + x^2·e^x = e^x (x^2 + 2x). La opción 2x·e^x deriva cada factor y los multiplica, un error frecuente (la derivada de un producto no es el producto de derivadas). La expresión x^2·e^x solo deriva el exponencial, y e^x (x^2 − 2x) tiene un signo que no corresponde a la regla del producto.",
+     "l": 3,
+     "k": "Cálculo diferencial e integral básico (bachillerato SEP; módulo de cálculo del EXANI-II)"
+    },
+    {
+     "q": "Si f(x) = (2x + 1)^5, ¿cuánto vale f′(0)?",
+     "o": [
+      "5",
+      "2",
+      "1",
+      "32",
+      "10"
+     ],
+     "a": 4,
+     "e": "Por la regla de la cadena, f′(x) = 5(2x + 1)^4 · 2 = 10(2x + 1)^4. En x = 0: 10 · 1^4 = 10 (respuesta 10). El 5 olvida multiplicar por la derivada interna (2); el 1 es f(0), y el 2 es solo la derivada de 2x + 1. El 32 aparece al evaluar (2·0 + 1)^5 multiplicado por algún factor por error; nunca se debe confundir el valor de la función con su razón de cambio.",
+     "l": 2,
+     "k": "Cálculo diferencial e integral básico (bachillerato SEP; módulo de cálculo del EXANI-II)"
+    },
+    {
+     "q": "¿Cuál es la ecuación de la recta tangente a la curva y = x^2 − 4x + 1 en el punto donde x = 3?",
+     "o": [
+      "y = 2x − 2",
+      "y = 2x − 8",
+      "y = −2x + 4",
+      "y = 2x + 4",
+      "y = 6x − 20"
+     ],
+     "a": 1,
+     "e": "Primero el punto: y(3) = 9 − 12 + 1 = −2, es decir (3, −2). La pendiente es y′ = 2x − 4, que en x = 3 vale 2. La tangente es y + 2 = 2(x − 3), o y = 2x − 8. La recta y = 2x − 2 tiene la pendiente correcta pero no pasa por (3, −2); y = 6x − 20 usa la derivada de x^2 sin restar el 4. La pendiente siempre se evalúa en el punto de tangencia.",
+     "l": 3,
+     "k": "Cálculo diferencial e integral básico (bachillerato SEP; módulo de cálculo del EXANI-II)"
+    },
+    {
+     "q": "Con 60 m de malla se cercará un corral rectangular junto a un muro recto; el lado del muro no lleva malla. ¿Cuál es el área máxima del corral?",
+     "o": [
+      "225 m²",
+      "900 m²",
+      "400 m²",
+      "450 m²",
+      "600 m²"
+     ],
+     "a": 3,
+     "e": "Sean x los dos lados perpendiculares al muro e y el lado paralelo: 2x + y = 60, así que A(x) = x(60 − 2x) = 60x − 2x^2. Al derivar, A′(x) = 60 − 4x = 0, de donde x = 15 m e y = 30 m. El área máxima es 15·30 = 450 m² (respuesta 450). El 225 corresponde al cuadrado de 15 × 15 que se obtiene si se cercan los cuatro lados; 900 supone que los 60 m cubren solo dos lados.",
+     "l": 3,
+     "k": "Cálculo diferencial e integral básico (bachillerato SEP; módulo de cálculo del EXANI-II)"
+    },
+    {
+     "q": "¿Cuál es el valor máximo local de f(x) = x^3 − 3x^2 − 9x + 2?",
+     "o": [
+      "7",
+      "−25",
+      "−1",
+      "3",
+      "2"
+     ],
+     "a": 0,
+     "e": "f′(x) = 3x^2 − 6x − 9 = 3(x − 3)(x + 1), con puntos críticos en x = −1 y x = 3. f″(x) = 6x − 6 es negativa en x = −1 (máximo) y positiva en x = 3 (mínimo). El máximo local vale f(−1) = −1 − 3 + 9 + 2 = 7 (respuesta 7). El −25 es el mínimo local f(3); el −1 y el 3 son abscisas de los puntos críticos, no valores de la función, y el 2 es f(0).",
+     "l": 3,
+     "k": "Cálculo diferencial e integral básico (bachillerato SEP; módulo de cálculo del EXANI-II)"
+    },
+    {
+     "q": "La posición de un móvil está dada por s(t) = t^3 − 6t^2 + 9t (s en metros, t en segundos). ¿En qué instante su velocidad es cero por primera vez?",
+     "o": [
+      "t = 3 s",
+      "t = 1 s",
+      "t = 2 s",
+      "t = 0 s",
+      "t = 9 s"
+     ],
+     "a": 1,
+     "e": "La velocidad es la derivada de la posición: v(t) = 3t^2 − 12t + 9 = 3(t − 1)(t − 3). Se anula en t = 1 s y en t = 3 s; la primera vez es t = 1 s. El 3 es el segundo instante; el 2 es donde se anula la aceleración (a = 6t − 12), y el 0 es donde la posición vale cero, no la velocidad. No confundas s(t) = 0 con v(t) = 0.",
+     "l": 2,
+     "k": "Cálculo diferencial e integral básico (bachillerato SEP; módulo de cálculo del EXANI-II)"
+    },
+    {
+     "q": "¿Cuál es la integral indefinida de 6x^2 − 4x + 3?",
+     "o": [
+      "12x − 4 + C",
+      "6x^3 − 4x^2 + 3x + C",
+      "2x^3 − 2x^2 + 3x + C",
+      "2x^3 − 4x^2 + 3 + C",
+      "3x^3 − 2x^2 + 3x + C"
+     ],
+     "a": 2,
+     "e": "Se integra término a término con ∫x^n dx = x^(n+1)/(n+1): ∫6x^2 dx = 2x^3, ∫−4x dx = −2x^2 y ∫3 dx = 3x. Resultado: 2x^3 − 2x^2 + 3x + C. La expresión 12x − 4 es la derivada, no la integral; 6x^3 − 4x^2 + 3x olvida dividir entre el nuevo exponente, y 3x^3 divide entre 2 en lugar de 3. Comprueba siempre derivando el resultado.",
+     "l": 1,
+     "k": "Cálculo diferencial e integral básico (bachillerato SEP; módulo de cálculo del EXANI-II)"
+    },
+    {
+     "q": "¿Cuál es el valor de la integral definida de (3x^2 + 1) entre x = 0 y x = 2?",
+     "o": [
+      "14",
+      "8",
+      "13",
+      "12",
+      "10"
+     ],
+     "a": 4,
+     "e": "Una antiderivada es F(x) = x^3 + x. Por el teorema fundamental del cálculo, el valor es F(2) − F(0) = (8 + 2) − 0 = 10 (respuesta 10). El 8 olvida integrar la constante 1; el 14 evalúa el integrando en x = 2 (3·4 + 1 = 13) y suma 1, y el 13 es simplemente f(2). Integral definida no es evaluar la función en el extremo.",
+     "l": 2,
+     "k": "Cálculo diferencial e integral básico (bachillerato SEP; módulo de cálculo del EXANI-II)"
+    },
+    {
+     "q": "¿Cuál es el área de la región limitada por la parábola y = x^2 y la recta y = 2x?",
+     "o": [
+      "8/3",
+      "4/3",
+      "4",
+      "2/3",
+      "16/3"
+     ],
+     "a": 1,
+     "e": "Las curvas se cortan donde x^2 = 2x, es decir, en x = 0 y x = 2. Entre ellas la recta está arriba (en x = 1: 2 > 1). El área es ∫(2x − x^2) dx de 0 a 2 = [x^2 − x^3/3] = 4 − 8/3 = 4/3 (respuesta 4/3). El 4 es solo el área bajo la recta y el 8/3 solo el área bajo la parábola; restar en orden inverso daría −4/3, que como área se corrige con valor absoluto.",
+     "l": 3,
+     "k": "Cálculo diferencial e integral básico (bachillerato SEP; módulo de cálculo del EXANI-II)"
+    },
+    {
+     "q": "En una preparatoria con 200 alumnos, 120 son mujeres y 80 hombres. Aprobaron un examen 90 mujeres y 50 hombres. Si se elige al azar a un alumno que aprobó, ¿cuál es la probabilidad de que sea mujer?",
+     "o": [
+      "3/4",
+      "9/20",
+      "5/8",
+      "9/14",
+      "7/10"
+     ],
+     "a": 3,
+     "e": "Es una probabilidad condicional: el espacio se reduce a los 90 + 50 = 140 alumnos que aprobaron. P(mujer | aprobó) = 90/140 = 9/14 (respuesta 9/14 ≈ 0.64). El 3/4 es P(aprobó | mujer) = 90/120, la condicional al revés; el 9/20 = 90/200 es P(mujer y aprobó) sobre el total, y el 7/10 es la proporción de aprobados. Identifica siempre cuál es la condición, que va en el denominador.",
+     "l": 2,
+     "k": "Probabilidad y estadística (bachillerato SEP; módulo de probabilidad y estadística del EXANI-II)"
+    },
+    {
+     "q": "Se lanza una moneda equilibrada 4 veces. ¿Cuál es la probabilidad de obtener exactamente 2 águilas?",
+     "o": [
+      "1/2",
+      "3/8",
+      "1/4",
+      "1/16",
+      "3/4"
+     ],
+     "a": 1,
+     "e": "Hay 2^4 = 16 resultados igualmente probables. Las secuencias con exactamente dos águilas son C(4, 2) = 6 (AASS, ASAS, ASSA, SAAS, SASA, SSAA). La probabilidad es 6/16 = 3/8 (respuesta 0.375). El 1/2 es la intuición errónea de que \"la mitad de las veces\" sale lo esperado; el 1/16 es la probabilidad de una sola secuencia, y el 1/4 multiplica (1/2)^2 sin contar los órdenes.",
+     "l": 2,
+     "k": "Probabilidad y estadística (bachillerato SEP; módulo de probabilidad y estadística del EXANI-II)"
+    },
+    {
+     "q": "Un examen tiene 5 preguntas de opción múltiple con 5 opciones cada una. Si un estudiante contesta todas al azar, ¿cuál es la probabilidad de que acierte exactamente una?",
+     "o": [
+      "0.2",
+      "0.32768",
+      "0.0064",
+      "0.4096",
+      "0.8"
+     ],
+     "a": 3,
+     "e": "Es una distribución binomial con n = 5 y p = 1/5 = 0.2. P(X = 1) = C(5, 1) · 0.2 · 0.8^4 = 5 · 0.2 · 0.4096 = 0.4096 (respuesta 0.4096). El 0.32768 = 0.8^5 es la probabilidad de no acertar ninguna; el 0.2 es la probabilidad de acertar una pregunta concreta, y el 0.0064 omite el coeficiente y usa potencias equivocadas. No olvides multiplicar por C(n, k).",
+     "l": 3,
+     "k": "Probabilidad y estadística (bachillerato SEP; módulo de probabilidad y estadística del EXANI-II)"
+    },
+    {
+     "q": "¿Cuántas palabras distintas (con o sin sentido) se pueden formar reordenando todas las letras de la palabra PAPAYA?",
+     "o": [
+      "720",
+      "60",
+      "120",
+      "360",
+      "30"
+     ],
+     "a": 1,
+     "e": "Son 6 letras con repeticiones: la P aparece 2 veces, la A 3 veces y la Y una vez. Se usan permutaciones con repetición: 6!/(2!·3!·1!) = 720/12 = 60 (respuesta 60). El 720 trata todas las letras como distintas; el 360 solo divide entre 2!, y el 120 solo entre 3!. Cada letra repetida produce arreglos idénticos que deben descontarse dividiendo entre el factorial de su frecuencia.",
+     "l": 2,
+     "k": "Probabilidad y estadística (bachillerato SEP; módulo de probabilidad y estadística del EXANI-II)"
+    },
+    {
+     "q": "Para dos eventos A y B se sabe que P(A) = 0.5, P(B) = 0.4 y P(A ∩ B) = 0.2. ¿Cuál es la probabilidad de que no ocurra ninguno de los dos?",
+     "o": [
+      "0.1",
+      "0.7",
+      "0.3",
+      "0.9",
+      "0.2"
+     ],
+     "a": 2,
+     "e": "Primero la unión: P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 0.5 + 0.4 − 0.2 = 0.7. \"Ninguno\" es el complemento de la unión: 1 − 0.7 = 0.3 (respuesta 0.3). El 0.7 es la unión misma; el 0.1 resta 0.9 sin descontar la intersección (1 − 0.5 − 0.4), y el 0.9 suma probabilidades como si los eventos fueran excluyentes.",
+     "l": 2,
+     "k": "Probabilidad y estadística (bachillerato SEP; módulo de probabilidad y estadística del EXANI-II)"
+    },
+    {
+     "q": "Para dos eventos A y B se sabe que P(A) = 0.3, P(B) = 0.5 y P(A ∩ B) = 0.15. ¿Cuáles afirmaciones son verdaderas? I. A y B son independientes. II. A y B son mutuamente excluyentes. III. P(A | B) = 0.3.",
+     "o": [
+      "Solo I",
+      "Solo I y III",
+      "Solo II",
+      "Solo II y III",
+      "I, II y III"
+     ],
+     "a": 1,
+     "e": "Independencia: P(A)·P(B) = 0.3·0.5 = 0.15 = P(A ∩ B), así que I es verdadera. Mutuamente excluyentes exige P(A ∩ B) = 0, y aquí vale 0.15: II es falsa. P(A | B) = P(A ∩ B)/P(B) = 0.15/0.5 = 0.3, igual a P(A), lo que confirma la independencia: III es verdadera. Confundir \"independientes\" con \"excluyentes\" es el error clásico; dos eventos con probabilidad positiva no pueden ser ambas cosas a la vez.",
+     "l": 3,
+     "k": "Probabilidad y estadística (bachillerato SEP; módulo de probabilidad y estadística del EXANI-II)"
+    },
+    {
+     "q": "Las calificaciones de un examen de admisión tienen distribución aproximadamente normal con media 70 y desviación estándar 8. Según la regla empírica, ¿qué porcentaje aproximado de los aspirantes obtuvo más de 86 puntos?",
+     "o": [
+      "5%",
+      "16%",
+      "34%",
+      "0.15%",
+      "2.5%"
+     ],
+     "a": 4,
+     "e": "El puntaje estandarizado es z = (86 − 70)/8 = 2. Por la regla empírica, cerca del 95% de los datos está entre z = −2 y z = 2; el 5% restante se reparte por igual en ambas colas, así que por encima de z = 2 queda aproximadamente 2.5% (respuesta 2.5). El 5% olvida dividir entre las dos colas; el 16% corresponde a z > 1, y el 0.15% a z > 3.",
+     "l": 3,
+     "k": "Probabilidad y estadística (bachillerato SEP; módulo de probabilidad y estadística del EXANI-II)"
+    },
+    {
+     "q": "Un conjunto de datos tiene varianza 9. Si cada dato se multiplica por 2 y después se le suma 3, ¿cuál es la nueva desviación estándar?",
+     "o": [
+      "9",
+      "36",
+      "21",
+      "6",
+      "3"
+     ],
+     "a": 3,
+     "e": "Sumar una constante desplaza los datos pero no cambia su dispersión. Multiplicar por 2 multiplica la desviación estándar por 2 y la varianza por 4. La desviación original es √9 = 3, y la nueva es 2·3 = 6 (respuesta 6); la nueva varianza es 36. El 36 es la varianza, no la desviación; el 21 aplica la transformación 2·9 + 3 a la varianza, y el 3 olvida el efecto del factor 2.",
+     "l": 3,
+     "k": "Probabilidad y estadística (bachillerato SEP; módulo de probabilidad y estadística del EXANI-II)"
+    },
+    {
+     "q": "En un estudio con 50 estudiantes se obtiene un coeficiente de correlación r = −0.92 entre las horas semanales frente a videojuegos y el promedio escolar. ¿Qué interpretación es correcta?",
+     "o": [
+      "No existe relación porque el coeficiente es negativo",
+      "Jugar videojuegos causa que baje el promedio",
+      "La relación es débil porque r es menor que 1",
+      "El 92% de los estudiantes que juegan más tiene menor promedio",
+      "Existe una relación lineal fuerte y negativa: a más horas de juego, tiende a haber menor promedio"
+     ],
+     "a": 4,
+     "e": "El valor de r va de −1 a 1: el signo indica el sentido de la relación y el valor absoluto, su fuerza. Con ∣r∣ = 0.92, la relación lineal es fuerte; el signo negativo indica que, cuando una variable crece, la otra tiende a disminuir. Correlación no implica causalidad: el dato no prueba que jugar cause el descenso. Un r negativo sí indica relación, y r no es un porcentaje de individuos.",
+     "l": 1,
+     "k": "Probabilidad y estadística (bachillerato SEP; módulo de probabilidad y estadística del EXANI-II)"
+    },
+    {
+     "q": "¿Cuál es la forma simplificada de (x^2 − 4)/(x^2 + x − 6), para x ≠ 2 y x ≠ −3?",
+     "o": [
+      "(x + 2)/(x + 3)",
+      "(x − 2)/(x − 3)",
+      "(x + 2)/(x − 3)",
+      "−4/(x − 6)",
+      "(x − 2)/(x + 3)"
+     ],
+     "a": 0,
+     "e": "Se factorizan numerador y denominador: x^2 − 4 = (x − 2)(x + 2) (diferencia de cuadrados) y x^2 + x − 6 = (x + 3)(x − 2) (dos números que multiplicados dan −6 y sumados 1). Al cancelar el factor común (x − 2) queda (x + 2)/(x + 3). La opción −4/(x − 6) \"cancela\" términos que se suman, lo cual nunca es válido: solo se cancelan factores.",
+     "l": 1,
+     "k": "Álgebra de bachillerato (SEP, Matemáticas en media superior); EXANI-II, módulos de matemáticas"
+    },
+    {
+     "q": "¿Cuál es el valor de 27^(2/3) · 16^(−1/4)?",
+     "o": [
+      "18",
+      "9/2",
+      "9/4",
+      "3/2",
+      "−18"
+     ],
+     "a": 1,
+     "e": "Un exponente fraccionario m/n significa raíz n-ésima elevada a la m: 27^(2/3) = (∛27)^2 = 3^2 = 9. Un exponente negativo indica recíproco: 16^(−1/4) = 1/(⁴√16) = 1/2. El producto es 9 · 1/2 = 9/2 (respuesta 4.5). El 18 multiplica por 2 en lugar de dividir (ignora el signo negativo del exponente), y el −18 interpreta el exponente negativo como un número negativo.",
+     "l": 1,
+     "k": "Álgebra de bachillerato (SEP, Matemáticas en media superior); EXANI-II, módulos de matemáticas"
+    },
+    {
+     "q": "Si log 2 ≈ 0.301 y log 3 ≈ 0.477 (logaritmos base 10), ¿cuál es el valor aproximado de log 12?",
+     "o": [
+      "0.778",
+      "1.431",
+      "1.079",
+      "0.144",
+      "0.903"
+     ],
+     "a": 2,
+     "e": "Como 12 = 2^2 · 3, por las propiedades log (ab) = log a + log b y log a^n = n·log a: log 12 = 2·log 2 + log 3 = 0.602 + 0.477 = 1.079 (respuesta 1.079). El 0.778 = log 6 olvida un factor 2; el 0.144 multiplica los logaritmos entre sí (log 2 · log 3), lo cual no es una propiedad válida, y el 0.903 corresponde a 3·log 2 = log 8.",
+     "l": 2,
+     "k": "Álgebra de bachillerato (SEP, Matemáticas en media superior); EXANI-II, módulos de matemáticas"
+    }
+   ]
+  },
+  {
    "id": "ues_lectora",
    "title": "Comprensión lectora",
    "minutes": 8,
@@ -1582,6 +2326,792 @@
      "a": 2,
      "e": "«Sino» (una palabra) es una conjunción adversativa que contrapone un elemento a otro negado antes: no Pedro, sino su hermano. «Si no» (dos palabras) es la conjunción condicional «si» seguida de la negación: «si no vienes, me voy». «Sino que» se usa cuando lo que sigue es un verbo conjugado («no vino, sino que llamó»). «Sí no» y «si bien» no expresan esta corrección.",
      "l": 3
+    }
+   ]
+  },
+  {
+   "id": "ues_ciencias_modulos",
+   "title": "Módulos de ciencias: física, química y biología",
+   "minutes": 12,
+   "kaynak": "CENEVAL, Guía para el sustentante del EXANI-II (módulos disciplinares de física, química, biología y ciencias de la salud, edición vigente); SEP, programas de Física, Química y Biología de educación media superior",
+   "summary": [
+    [
+     "Qué son los módulos de ciencias",
+     "Además de la parte común de admisión, el EXANI-II incluye módulos disciplinares que cada institución elige según la carrera. Para ingeniería y ciencias exactas suelen pedirse física y química; para ciencias de la salud y biológicas, biología y química. Los reactivos combinan conceptos con problemas numéricos de bachillerato."
+    ],
+    [
+     "Cinemática",
+     "MRU: d = v·t. MRUA: v = v₀ + at, d = v₀t + (1/2)at^2, v^2 = v₀^2 + 2ad. La caída libre es un MRUA con a = g. En el tiro horizontal, el movimiento horizontal es uniforme y el vertical es caída libre; el tiempo de vuelo depende solo de la altura."
+    ],
+    [
+     "Dinámica",
+     "Las leyes de Newton: inercia, F_neta = m·a y acción-reacción. La fricción cinética vale μ·N y se opone al movimiento; en un plano inclinado sin fricción a = g·sen θ. En el movimiento circular uniforme hay aceleración centrípeta a = v^2/r."
+    ],
+    [
+     "Trabajo, energía y momento",
+     "W = F·d·cos θ; E_c = (1/2)mv^2; E_p = mgh; P = W/t. Sin fricción, la energía mecánica se conserva. En todo choque se conserva la cantidad de movimiento p = mv, aunque la energía cinética se conserva solo en los choques elásticos."
+    ],
+    [
+     "Fluidos, calor, electricidad, ondas y óptica",
+     "P = ρgh; empuje E = ρ_líquido·V·g; Q = mcΔT y equilibrio térmico; ΔU = Q − W; ley de Ohm V = IR, resistencias en serie y paralelo, energía en kWh; ley de Coulomb de cuadrado inverso; eco (ida y vuelta) y lentes con 1/f = 1/d_o + 1/d_i."
+    ],
+    [
+     "Estructura de la materia",
+     "Configuración electrónica y ubicación en la tabla periódica, tendencias periódicas (la electronegatividad aumenta hacia arriba y a la derecha), enlace iónico entre metal y no metal, covalente entre no metales, y números de oxidación cuya suma es cero en un compuesto neutro."
+    ],
+    [
+     "Estequiometría",
+     "Mol, masa molar y número de Avogadro; balanceo de ecuaciones; relaciones molares a partir de los coeficientes; reactivo limitante (el que se agota primero y determina el producto) y composición porcentual."
+    ],
+    [
+     "Disoluciones, ácido-base, redox y orgánica",
+     "Molaridad M = mol/L y dilución C₁V₁ = C₂V₂; pH = −log [H₃O⁺]; gases ideales PV = nRT con T en kelvin. En redox, quien se oxida pierde electrones y es el agente reductor. Grupos funcionales: alcohol, aldehído, cetona, ácido carboxílico, éter, éster, amina."
+    ],
+    [
+     "Biología celular y genética",
+     "Organelos y sus funciones, mitosis frente a meiosis, complementariedad de bases (A = T, G = C), transcripción y traducción, leyes de Mendel (9:3:3:1), grupos sanguíneos, herencia ligada al X y equilibrio de Hardy-Weinberg (p^2 + 2pq + q^2 = 1)."
+    ],
+    [
+     "Fisiología, ecología y evolución",
+     "Regulación de la glucosa (insulina y glucagón), inmunidad activa y pasiva, circulación mayor y menor, ósmosis, flujo de energía (≈10% por nivel trófico) y selección natural sobre variación preexistente."
+    ]
+   ],
+   "mustKnow": [
+    "MRUA desde el reposo: d = (1/2)at^2 y v = at; caída libre: t = √(2h/g).",
+    "Fricción cinética f = μN; fuerza neta = fuerza aplicada − fricción.",
+    "Conservación de la energía sin fricción: v = √(2gh), independiente de la masa.",
+    "Choque inelástico: m₁v₁ + m₂v₂ = (m₁ + m₂)v.",
+    "Paralelo: 1/R = 1/R₁ + 1/R₂; serie: R = R₁ + R₂; E (kWh) = P (kW)·t (h).",
+    "Primera ley: ΔU = Q − W (Q > 0 absorbido, W > 0 hecho por el sistema).",
+    "n = m/M; las relaciones molares salen de los coeficientes balanceados.",
+    "Reactivo limitante: el que produce menos producto; determina el rendimiento máximo.",
+    "C₁V₁ = C₂V₂: el volumen final no es el volumen de agua agregada.",
+    "pH = −log [H₃O⁺]; pH < 7 ácido; cada unidad es un factor de 10.",
+    "Mitosis: 2 células diploides idénticas; meiosis: 4 haploides con entrecruzamiento.",
+    "Hardy-Weinberg: q^2 = frecuencia de recesivos; heterocigotos = 2pq."
+   ],
+   "haps": [
+    {
+     "f": "Eco a los 2 s con sonido a 340 m/s",
+     "b": "Distancia = 340 m: el sonido va y regresa, así que se divide entre 2.",
+     "hot": true
+    },
+    {
+     "f": "Dilución de 50 mL a 200 mL",
+     "b": "Se agregan 150 mL de agua; 200 mL es el volumen final.",
+     "hot": true
+    },
+    {
+     "f": "Plano inclinado sin fricción",
+     "b": "a = g·sen θ; con 30° y g = 10 m/s², a = 5 m/s²."
+    },
+    {
+     "f": "Agente reductor",
+     "b": "La especie que se oxida (pierde electrones), como el Zn frente a Cu²⁺."
+    },
+    {
+     "f": "Lente convergente con objeto más allá de 2f",
+     "b": "Imagen real, invertida y menor, entre f y 2f."
+    },
+    {
+     "f": "ADN con 30% de adenina",
+     "b": "T = 30%, G = C = 20%."
+    },
+    {
+     "f": "Varón hijo de madre portadora de un rasgo ligado al X",
+     "b": "Probabilidad 1/2 de heredar el rasgo."
+    },
+    {
+     "f": "Vacuna",
+     "b": "Inmunidad activa artificial; un suero con anticuerpos da inmunidad pasiva artificial."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Un automóvil parte del reposo y acelera de manera uniforme a 3 m/s² durante 6 s. ¿Qué distancia recorre en ese tiempo?",
+     "o": [
+      "54 m",
+      "18 m",
+      "108 m",
+      "36 m",
+      "9 m"
+     ],
+     "a": 0,
+     "e": "En el movimiento rectilíneo uniformemente acelerado que parte del reposo, d = (1/2)at^2 = 0.5·3·36 = 54 m (respuesta 54). El 18 es la velocidad final v = at = 18 m/s, una magnitud distinta; el 108 olvida el factor 1/2 (multiplica a·t^2), y el 9 usa t en lugar de t^2. Revisa siempre las unidades: metros para distancia, m/s para velocidad.",
+     "l": 1,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Se deja caer una piedra desde una altura de 45 m. Si se desprecia la resistencia del aire y g = 10 m/s², ¿cuánto tarda en llegar al suelo?",
+     "o": [
+      "4.5 s",
+      "9 s",
+      "3 s",
+      "2 s",
+      "6.7 s"
+     ],
+     "a": 2,
+     "e": "En caída libre desde el reposo, h = (1/2)g·t^2, así que t = √(2h/g) = √(90/10) = √9 = 3 s (respuesta 3). El 4.5 divide la altura entre g sin el factor 2 ni la raíz; el 9 olvida sacar la raíz cuadrada, y el 6.7 es √45, que omite g. En caída libre el tiempo no depende de la masa de la piedra.",
+     "l": 1,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Desde la azotea de un edificio de 20 m se lanza horizontalmente una pelota a 15 m/s. Con g = 10 m/s² y sin resistencia del aire, ¿a qué distancia horizontal del edificio cae?",
+     "o": [
+      "15 m",
+      "20 m",
+      "30 m",
+      "60 m",
+      "40 m"
+     ],
+     "a": 2,
+     "e": "Los movimientos horizontal y vertical son independientes. En la vertical, la pelota cae desde el reposo: t = √(2·20/10) = 2 s. En la horizontal la velocidad es constante, de modo que x = 15·2 = 30 m (respuesta 30). El 15 supone que el vuelo dura 1 s; el 20 confunde altura con alcance, y el 60 multiplica 15 por 4, usando t^2 en lugar de t.",
+     "l": 3,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Una caja de 10 kg se empuja sobre el piso con una fuerza horizontal de 50 N. El coeficiente de fricción cinética es 0.3 y g = 10 m/s². ¿Cuál es la aceleración de la caja?",
+     "o": [
+      "5 m/s²",
+      "3 m/s²",
+      "8 m/s²",
+      "0.5 m/s²",
+      "2 m/s²"
+     ],
+     "a": 4,
+     "e": "La fuerza de fricción es f = μ·N = 0.3·(10·10) = 30 N. La fuerza neta es 50 − 30 = 20 N, y por la segunda ley de Newton a = F/m = 20/10 = 2 m/s² (respuesta 2). El 5 ignora la fricción (50/10); el 8 suma la fricción en lugar de restarla (80/10), y el 3 divide la fricción entre la masa. La fricción cinética siempre se opone al movimiento.",
+     "l": 3,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Un bloque se desliza sin fricción por un plano inclinado 30° respecto a la horizontal. Con g = 10 m/s², ¿cuál es su aceleración?",
+     "o": [
+      "10 m/s²",
+      "8.7 m/s²",
+      "2.5 m/s²",
+      "5 m/s²",
+      "20 m/s²"
+     ],
+     "a": 3,
+     "e": "La componente del peso paralela al plano es m·g·sen θ; sin fricción, esa es la fuerza neta, así que a = g·sen 30° = 10·0.5 = 5 m/s² (respuesta 5). El 8.7 usa cos 30° (≈ 0.87), que corresponde a la componente perpendicular, equilibrada por la normal; el 10 trata el movimiento como caída libre. La masa no influye en el resultado porque se cancela.",
+     "l": 2,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Una persona jala una maleta con una fuerza de 20 N que forma un ángulo de 60° con la horizontal y la desplaza 5 m sobre el piso. ¿Qué trabajo realiza esa fuerza?",
+     "o": [
+      "50 J",
+      "100 J",
+      "86.6 J",
+      "4 J",
+      "25 J"
+     ],
+     "a": 0,
+     "e": "El trabajo de una fuerza constante es W = F·d·cos θ, donde θ es el ángulo entre la fuerza y el desplazamiento: W = 20·5·cos 60° = 100·0.5 = 50 J (respuesta 50). El 100 supone que toda la fuerza actúa en la dirección del movimiento; el 86.6 usa sen 60°, y el 4 divide F entre d. Solo la componente horizontal de la fuerza realiza trabajo en este desplazamiento.",
+     "l": 1,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Un niño se deja caer desde el reposo por una resbaladilla sin fricción cuyo punto más alto está 5 m por encima del final. Con g = 10 m/s², ¿con qué rapidez llega abajo?",
+     "o": [
+      "50 m/s",
+      "100 m/s",
+      "10 m/s",
+      "5 m/s",
+      "7.1 m/s"
+     ],
+     "a": 2,
+     "e": "Por conservación de la energía mecánica, m·g·h = (1/2)m·v^2, así que v = √(2gh) = √(2·10·5) = √100 = 10 m/s (respuesta 10). El 100 olvida la raíz cuadrada; el 50 multiplica g·h sin el factor 2 ni la raíz, y el 7.1 (√50) olvida el factor 2. La rapidez final no depende de la masa del niño ni de la forma de la resbaladilla, solo de la altura.",
+     "l": 1,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Un montacargas eleva una carga de 200 kg a una altura de 15 m en 20 s con rapidez constante. Con g = 10 m/s², ¿qué potencia media desarrolla?",
+     "o": [
+      "30 000 W",
+      "1500 W",
+      "150 W",
+      "3000 W",
+      "600 W"
+     ],
+     "a": 1,
+     "e": "El trabajo contra el peso es W = m·g·h = 200·10·15 = 30 000 J. La potencia es el trabajo por unidad de tiempo: P = 30 000/20 = 1500 W (respuesta 1500). El 30 000 es el trabajo, no la potencia; el 150 usa la masa sin multiplicar por g (200·15/20), y el 3000 corresponde a hacer el trabajo en 10 s. Recuerda que 1 W = 1 J/s.",
+     "l": 2,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Un carrito de 2 kg que se mueve a 6 m/s choca con otro de 4 kg que está en reposo, y ambos quedan unidos. ¿Con qué velocidad se mueven juntos después del choque?",
+     "o": [
+      "2 m/s",
+      "3 m/s",
+      "6 m/s",
+      "4 m/s",
+      "1.5 m/s"
+     ],
+     "a": 0,
+     "e": "En un choque se conserva la cantidad de movimiento: 2·6 + 4·0 = (2 + 4)·v, así que 12 = 6v y v = 2 m/s (respuesta 2). El 3 divide la velocidad entre 2 como si las masas fueran iguales; el 6 supone que no cambia la velocidad, y el 4 divide 12 entre la masa en reposo. En un choque perfectamente inelástico la energía cinética no se conserva, pero el momento sí.",
+     "l": 2,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Un automóvil toma una curva de 20 m de radio con rapidez constante de 10 m/s. ¿Cuál es la magnitud de su aceleración?",
+     "o": [
+      "0 m/s²",
+      "2 m/s²",
+      "0.5 m/s²",
+      "200 m/s²",
+      "5 m/s²"
+     ],
+     "a": 4,
+     "e": "Aunque la rapidez sea constante, la dirección de la velocidad cambia, por lo que hay aceleración centrípeta dirigida al centro: a = v^2/r = 100/20 = 5 m/s² (respuesta 5). El 0 es el error conceptual de pensar que sin cambio de rapidez no hay aceleración; el 0.5 divide v entre r, y el 200 multiplica v·r. La fuerza que produce esta aceleración es la fricción entre llantas y pavimento.",
+     "l": 2,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Un buzo está a 3 m de profundidad en una alberca. Con densidad del agua 1000 kg/m³ y g = 10 m/s², ¿cuál es la presión hidrostática del agua sobre él, sin contar la presión atmosférica?",
+     "o": [
+      "3000 Pa",
+      "30 000 Pa",
+      "300 Pa",
+      "10 000 Pa",
+      "300 000 Pa"
+     ],
+     "a": 1,
+     "e": "La presión hidrostática es P = ρ·g·h = 1000·10·3 = 30 000 Pa (respuesta 30 000). El 3000 olvida multiplicar por g; el 10 000 es la presión a 1 m de profundidad, y el 300 000 agrega un cero de más. La presión en un líquido depende de la profundidad y de la densidad, no de la forma del recipiente ni de la cantidad total de agua.",
+     "l": 1,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Un bloque de 0.002 m³ se sumerge por completo en agua (densidad 1000 kg/m³). Con g = 10 m/s², ¿cuál es la fuerza de empuje que recibe?",
+     "o": [
+      "2 N",
+      "200 N",
+      "0.02 N",
+      "20 N",
+      "2000 N"
+     ],
+     "a": 3,
+     "e": "Por el principio de Arquímedes, el empuje es igual al peso del líquido desalojado: E = ρ_líquido·V_sumergido·g = 1000·0.002·10 = 20 N (respuesta 20). El 2 olvida g y da la masa del agua desalojada en kg; el 200 y el 2000 son errores de potencias de diez. El empuje no depende de la densidad del bloque: si el bloque pesa más de 20 N, se hunde; si pesa menos, flota.",
+     "l": 2,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Dos resistencias de 6 Ω y 3 Ω se conectan en paralelo a una fuente de 12 V. ¿Qué corriente total entrega la fuente?",
+     "o": [
+      "1.33 A",
+      "6 A",
+      "4 A",
+      "2 A",
+      "9 A"
+     ],
+     "a": 1,
+     "e": "En paralelo, 1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6, así que R = 2 Ω. Por la ley de Ohm, I = V/R = 12/2 = 6 A (respuesta 6); también: 12/6 = 2 A y 12/3 = 4 A, que sumadas dan 6 A. El 1.33 trata las resistencias como si estuvieran en serie (12/9); el 4 y el 2 son solo las corrientes de cada rama, y el 9 son los ohms de la conexión en serie.",
+     "l": 3,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Un calentador eléctrico de 1500 W se usa 2 horas diarias durante 30 días. ¿Cuánta energía consume en ese periodo?",
+     "o": [
+      "90 000 kWh",
+      "3000 kWh",
+      "45 kWh",
+      "1.5 kWh",
+      "90 kWh"
+     ],
+     "a": 4,
+     "e": "La energía es potencia por tiempo: 1500 W = 1.5 kW, y el tiempo total es 2·30 = 60 h. E = 1.5·60 = 90 kWh (respuesta 90). El 90 000 olvida convertir watts a kilowatts; el 3000 multiplica 1500 por 2 (un solo día en Wh), y el 45 usa solo 30 horas. El kilowatt-hora es unidad de energía, no de potencia; es la que aparece en el recibo de luz.",
+     "l": 2,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Dos cargas puntuales se atraen con una fuerza F. Si la distancia entre ellas se duplica y las cargas no cambian, ¿cuál es la nueva fuerza?",
+     "o": [
+      "F/2",
+      "2F",
+      "4F",
+      "F/4",
+      "F"
+     ],
+     "a": 3,
+     "e": "Según la ley de Coulomb, F = k·q₁·q₂/r^2: la fuerza es inversamente proporcional al cuadrado de la distancia. Si r se duplica, r^2 se multiplica por 4 y la fuerza se divide entre 4. El F/2 aplica una proporcionalidad inversa simple (olvida el cuadrado); 2F y 4F suponen que la fuerza crece con la distancia. La misma relación de cuadrado inverso aparece en la gravitación de Newton.",
+     "l": 1,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Una persona grita frente a un acantilado y escucha el eco 2 s después. Si la rapidez del sonido en el aire es 340 m/s, ¿a qué distancia está el acantilado?",
+     "o": [
+      "680 m",
+      "170 m",
+      "340 m",
+      "1360 m",
+      "85 m"
+     ],
+     "a": 2,
+     "e": "En 2 s el sonido recorre 340·2 = 680 m, pero ese es el camino de ida y vuelta. La distancia al acantilado es la mitad: 340 m (respuesta 340). El 680 es la trampa más común, olvidar que el eco viaja dos veces la distancia; el 170 divide entre 2 dos veces, y el 1360 multiplica en lugar de dividir. El mismo razonamiento se usa en el sonar y en la ecografía.",
+     "l": 2,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Se mezclan 200 g de agua a 80 °C con 300 g de agua a 20 °C en un recipiente aislado. ¿Cuál es la temperatura final de equilibrio?",
+     "o": [
+      "50 °C",
+      "44 °C",
+      "56 °C",
+      "40 °C",
+      "60 °C"
+     ],
+     "a": 1,
+     "e": "En un sistema aislado, el calor que cede el agua caliente es igual al que gana la fría: 200·c·(80 − T) = 300·c·(T − 20). El calor específico se cancela: 16 000 − 200T = 300T − 6000, así que 500T = 22 000 y T = 44 °C (respuesta 44). El 50 es el promedio simple, válido solo con masas iguales; el 56 invierte las masas. La temperatura final queda más cerca de la del agua con mayor masa.",
+     "l": 3,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Un gas absorbe 500 J de calor y, al expandirse, realiza un trabajo de 200 J sobre el entorno. ¿Cuál es el cambio en su energía interna?",
+     "o": [
+      "700 J",
+      "300 J",
+      "−300 J",
+      "200 J",
+      "500 J"
+     ],
+     "a": 1,
+     "e": "La primera ley de la termodinámica dice que ΔU = Q − W, con Q positivo si el sistema absorbe calor y W positivo si el sistema realiza trabajo. ΔU = 500 − 200 = 300 J (respuesta 300). El 700 suma el trabajo, error de convención de signos; el −300 invierte el signo del resultado, y el 500 ignora el trabajo. La energía absorbida se reparte entre aumentar la energía interna y hacer trabajo.",
+     "l": 2,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "Un objeto se coloca a 30 cm de una lente convergente de distancia focal 10 cm. ¿Qué características tiene la imagen?",
+     "o": [
+      "Virtual, derecha y del doble del tamaño, a 15 cm de la lente",
+      "Real, invertida y del doble del tamaño, a 30 cm de la lente",
+      "Virtual, derecha y de la mitad del tamaño, a 7.5 cm de la lente",
+      "Real, derecha y del mismo tamaño, a 20 cm de la lente",
+      "Real, invertida y de la mitad del tamaño, a 15 cm de la lente"
+     ],
+     "a": 4,
+     "e": "Con la ecuación de lentes, 1/f = 1/d_o + 1/d_i: 1/d_i = 1/10 − 1/30 = 2/30, de modo que d_i = 15 cm, positiva, lo que indica imagen real. El aumento es M = −d_i/d_o = −15/30 = −0.5: el signo negativo indica imagen invertida y el valor, la mitad del tamaño. Cuando el objeto está más allá de 2f (20 cm), la imagen siempre es real, invertida y menor. Las imágenes virtuales y derechas solo aparecen con el objeto dentro de f.",
+     "l": 3,
+     "k": "Física de bachillerato (SEP): mecánica, energía, fluidos, electricidad, ondas, calor y óptica; EXANI-II, módulo de física"
+    },
+    {
+     "q": "¿Cuántos moles de agua (H₂O) hay en 36 g de agua? Usa masas atómicas H = 1 y O = 16.",
+     "o": [
+      "0.5 mol",
+      "36 mol",
+      "648 mol",
+      "2 mol",
+      "1 mol"
+     ],
+     "a": 3,
+     "e": "La masa molar del agua es 2·1 + 16 = 18 g/mol. Los moles son n = m/M = 36/18 = 2 mol (respuesta 2). El 0.5 invierte la división (18/36); el 648 multiplica masa por masa molar (36·18), y el 36 confunde gramos con moles. Un mol contiene alrededor de 6.022 × 10^23 partículas, de modo que en 36 g hay aproximadamente 1.2 × 10^24 moléculas.",
+     "l": 1,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "Al balancear la ecuación de combustión del propano, C₃H₈ + O₂ → CO₂ + H₂O, con los coeficientes enteros más pequeños, ¿cuál es el coeficiente del O₂?",
+     "o": [
+      "3",
+      "4",
+      "10",
+      "7",
+      "5"
+     ],
+     "a": 4,
+     "e": "Se balancea primero el carbono (3 CO₂), luego el hidrógeno (8 H forman 4 H₂O) y al final el oxígeno: a la derecha hay 3·2 + 4·1 = 10 átomos de O, que requieren 5 O₂. La ecuación queda C₃H₈ + 5O₂ → 3CO₂ + 4H₂O (respuesta 5). El 10 cuenta átomos de oxígeno en lugar de moléculas de O₂; el 3 y el 4 son los coeficientes de CO₂ y H₂O. El oxígeno conviene balancearlo al final porque aparece en dos productos.",
+     "l": 2,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "En la combustión completa del propano (C₃H₈ + 5O₂ → 3CO₂ + 4H₂O), ¿cuántos gramos de CO₂ se producen al quemar 22 g de propano? Masas molares: C₃H₈ = 44 g/mol, CO₂ = 44 g/mol.",
+     "o": [
+      "22 g",
+      "132 g",
+      "66 g",
+      "44 g",
+      "7.3 g"
+     ],
+     "a": 2,
+     "e": "Moles de propano: 22/44 = 0.5 mol. Por la ecuación, 1 mol de propano produce 3 mol de CO₂, así que se forman 0.5·3 = 1.5 mol de CO₂, es decir, 1.5·44 = 66 g (respuesta 66). El 22 supone una relación 1:1 en masa; el 132 corresponde a 1 mol de propano (44 g), y el 7.3 divide entre 3 en lugar de multiplicar. La relación molar se lee en los coeficientes, nunca en las masas.",
+     "l": 3,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "Para la reacción N₂ + 3H₂ → 2NH₃ se mezclan 28 g de N₂ y 9 g de H₂ (masas molares: N₂ = 28, H₂ = 2, NH₃ = 17 g/mol). ¿Cuál es el reactivo limitante y cuántos gramos de NH₃ pueden formarse como máximo?",
+     "o": [
+      "N₂; 34 g",
+      "H₂; 51 g",
+      "N₂; 17 g",
+      "H₂; 34 g",
+      "N₂; 37 g"
+     ],
+     "a": 0,
+     "e": "Hay 28/28 = 1 mol de N₂ y 9/2 = 4.5 mol de H₂. Un mol de N₂ necesita 3 mol de H₂ y hay 4.5, así que sobra hidrógeno: el limitante es el N₂. Se forman 2 mol de NH₃ = 2·17 = 34 g (respuesta 34). El 51 calcula con el H₂ (4.5·2/3 = 3 mol), que no se consume por completo; el 37 suma las masas de los reactivos sin considerar el exceso, y el 17 olvida el coeficiente 2.",
+     "l": 3,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "Se disuelven 8 g de hidróxido de sodio (NaOH, masa molar 40 g/mol) en agua hasta obtener 500 mL de disolución. ¿Cuál es su molaridad?",
+     "o": [
+      "0.4 M",
+      "0.2 M",
+      "16 M",
+      "4 M",
+      "0.016 M"
+     ],
+     "a": 0,
+     "e": "Moles de soluto: 8/40 = 0.2 mol. La molaridad es moles por litro de disolución: 0.2/0.5 L = 0.4 M (respuesta 0.4). El 0.2 son los moles, olvidando dividir entre el volumen; el 16 divide los gramos entre los litros (8/0.5) sin pasar a moles, y el 0.016 usa 500 en lugar de 0.5 L. Convierte siempre los mililitros a litros antes de calcular.",
+     "l": 1,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "Se tienen 50 mL de una disolución de HCl 2 M. ¿Qué volumen de agua hay que agregar para que su concentración baje a 0.5 M?",
+     "o": [
+      "200 mL",
+      "150 mL",
+      "100 mL",
+      "12.5 mL",
+      "25 mL"
+     ],
+     "a": 1,
+     "e": "En una dilución los moles de soluto no cambian: C₁V₁ = C₂V₂, así que 2·50 = 0.5·V₂ y V₂ = 200 mL. Ese es el volumen final; el agua que se agrega es 200 − 50 = 150 mL (respuesta 150). El 200 es la trampa más común: confundir volumen final con volumen añadido. El 12.5 invierte la relación (concentra en lugar de diluir), y el 100 duplica en lugar de cuadruplicar el volumen.",
+     "l": 3,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "Una disolución de ácido clorhídrico tiene una concentración de iones hidronio [H₃O⁺] = 1 × 10^−3 M. ¿Cuál es su pH y cómo se clasifica?",
+     "o": [
+      "pH 11, básica",
+      "pH 3, ácida",
+      "pH −3, ácida",
+      "pH 3, básica",
+      "pH 7, neutra"
+     ],
+     "a": 1,
+     "e": "El pH se define como pH = −log [H₃O⁺] = −log (10^−3) = 3 (respuesta 3). A 25 °C, un pH menor que 7 es ácido. El 11 corresponde al pOH (14 − 3), y el −3 olvida el signo negativo de la definición. Cada unidad de pH equivale a un factor de 10 en la concentración de H₃O⁺: una disolución de pH 3 es diez veces más ácida que una de pH 4.",
+     "l": 1,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "¿Cuál es la configuración electrónica del cloro (Z = 17) y qué posición ocupa en la tabla periódica?",
+     "o": [
+      "1s² 2s² 2p⁶ 3s² 3p⁵; periodo 3, grupo 17",
+      "1s² 2s² 2p⁶ 3s² 3p⁵; periodo 5, grupo 3",
+      "1s² 2s² 2p⁶ 3s² 3p⁶; periodo 3, grupo 18",
+      "1s² 2s² 2p⁶ 3s² 3d⁵; periodo 3, grupo 7",
+      "1s² 2s² 2p⁷ 3s² 3p⁴; periodo 2, grupo 16"
+     ],
+     "a": 0,
+     "e": "Se llenan los orbitales en orden de energía hasta sumar 17 electrones: 2 + 2 + 6 + 2 + 5. El nivel más alto ocupado es n = 3 (periodo 3) y hay 7 electrones de valencia en 3s y 3p, lo que lo ubica en el grupo 17, el de los halógenos. La opción con 3p⁶ es la del argón (Z = 18); la que escribe 2p⁷ viola el máximo de 6 electrones en un subnivel p, y el 3d no se llena antes que el 3p.",
+     "l": 1,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "¿Cuál de los siguientes elementos tiene la mayor electronegatividad?",
+     "o": [
+      "Cloro (Cl)",
+      "Oxígeno (O)",
+      "Sodio (Na)",
+      "Cesio (Cs)",
+      "Flúor (F)"
+     ],
+     "a": 4,
+     "e": "En la tabla periódica la electronegatividad aumenta de izquierda a derecha en un periodo y de abajo hacia arriba en un grupo, porque los electrones de valencia están más cerca del núcleo y más atraídos. El flúor, arriba y a la derecha (sin contar gases nobles), es el más electronegativo. El oxígeno y el cloro tienen valores altos, pero menores. El sodio y el cesio, metales alcalinos, están entre los menos electronegativos.",
+     "l": 1,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "¿Cuál de las siguientes sustancias presenta enlace iónico?",
+     "o": [
+      "Metano (CH₄)",
+      "Cloruro de hidrógeno (HCl)",
+      "Bromuro de potasio (KBr)",
+      "Oxígeno molecular (O₂)",
+      "Amoniaco (NH₃)"
+     ],
+     "a": 2,
+     "e": "El enlace iónico se forma entre un metal que cede electrones y un no metal que los acepta, cuando la diferencia de electronegatividad es grande. El potasio (grupo 1) cede un electrón al bromo (grupo 17) y se forman K⁺ y Br⁻. El metano, el HCl y el amoniaco tienen enlaces covalentes entre no metales (polares en HCl y NH₃); el O₂ tiene un enlace covalente no polar entre átomos iguales.",
+     "l": 1,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "¿Cuál es el número de oxidación del manganeso en el permanganato de potasio, KMnO₄?",
+     "o": [
+      "+4",
+      "+2",
+      "−1",
+      "+6",
+      "+7"
+     ],
+     "a": 4,
+     "e": "En un compuesto neutro la suma de los números de oxidación es cero. El potasio tiene +1 y cada oxígeno −2: +1 + x + 4(−2) = 0, así que x = +7 (respuesta 7). El +4 corresponde al MnO₂, el +2 al Mn²⁺ y el +6 al manganato (MnO₄²⁻). El −1 es la carga del ion permanganato completo, no el número de oxidación del manganeso. El Mn en estado +7 es un oxidante fuerte.",
+     "l": 3,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "En la reacción Zn + Cu²⁺ → Zn²⁺ + Cu, ¿qué afirmación es correcta?",
+     "o": [
+      "El zinc se reduce y actúa como agente oxidante",
+      "El cobre se oxida porque pierde dos electrones",
+      "El Cu²⁺ actúa como agente reductor",
+      "No hay transferencia de electrones; es una reacción de neutralización",
+      "El zinc se oxida y actúa como agente reductor"
+     ],
+     "a": 4,
+     "e": "El zinc pasa de 0 a +2: pierde electrones, se oxida. La especie que se oxida cede electrones a otra, por eso es el agente reductor. El Cu²⁺ pasa de +2 a 0: gana electrones, se reduce y es el agente oxidante. La opción que dice que el zinc se reduce invierte los conceptos, y la que niega la transferencia de electrones confunde la redox con una neutralización ácido-base.",
+     "l": 2,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "Un gas ideal ocupa 24.6 L a una presión de 2 atm y una temperatura de 300 K. ¿Cuántos moles de gas hay? Usa R = 0.082 atm·L/(mol·K).",
+     "o": [
+      "1 mol",
+      "2 mol",
+      "4 mol",
+      "0.5 mol",
+      "24.6 mol"
+     ],
+     "a": 1,
+     "e": "Con la ecuación del gas ideal PV = nRT: n = PV/(RT) = (2·24.6)/(0.082·300) = 49.2/24.6 = 2 mol (respuesta 2). El 1 olvida multiplicar por la presión; el 0.5 invierte el cociente, y el 4 multiplica por 2 dos veces. La temperatura siempre debe estar en kelvin: si se usaran grados Celsius el resultado sería absurdo.",
+     "l": 2,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "¿Qué compuesto es una cetona?",
+     "o": [
+      "CH₃–CO–CH₃ (propanona)",
+      "CH₃–CH₂–OH (etanol)",
+      "CH₃–COOH (ácido acético)",
+      "CH₃–CHO (etanal)",
+      "CH₃–O–CH₃ (éter dimetílico)"
+     ],
+     "a": 0,
+     "e": "Una cetona tiene el grupo carbonilo (C=O) unido a dos átomos de carbono, en medio de la cadena; la propanona (acetona) es la más sencilla. El etanal también tiene carbonilo, pero en el extremo de la cadena unido a un hidrógeno: es un aldehído. El etanol tiene un grupo hidroxilo (alcohol), el ácido acético un grupo carboxilo y el éter dimetílico un oxígeno entre dos carbonos sin doble enlace.",
+     "l": 1,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "¿Cuál es el porcentaje en masa de nitrógeno en el nitrato de amonio, NH₄NO₃? Usa masas atómicas N = 14, H = 1 y O = 16.",
+     "o": [
+      "17.5%",
+      "28%",
+      "35%",
+      "60%",
+      "50%"
+     ],
+     "a": 2,
+     "e": "La masa molar es 2·14 + 4·1 + 3·16 = 28 + 4 + 48 = 80 g/mol. El compuesto tiene dos átomos de nitrógeno (uno en NH₄⁺ y otro en NO₃⁻), con 28 g en total: 28/80 = 0.35, es decir, 35% (respuesta 35). El 17.5 cuenta solo un nitrógeno; el 60 es el porcentaje de oxígeno (48/80), y el 28 confunde gramos con porcentaje.",
+     "l": 2,
+     "k": "Química de bachillerato (SEP): estructura atómica, enlace, estequiometría, disoluciones, ácido-base, redox y química orgánica; EXANI-II, módulo de química"
+    },
+    {
+     "q": "¿En qué estructura celular se lleva a cabo la síntesis de proteínas?",
+     "o": [
+      "En los ribosomas",
+      "En las mitocondrias",
+      "En los lisosomas",
+      "En el aparato de Golgi",
+      "En las vacuolas"
+     ],
+     "a": 0,
+     "e": "Los ribosomas traducen la información del ARN mensajero y unen aminoácidos para formar proteínas; pueden estar libres en el citoplasma o unidos al retículo endoplásmico rugoso. Las mitocondrias producen ATP mediante la respiración celular; los lisosomas digieren materiales con enzimas; el aparato de Golgi modifica, empaca y distribuye proteínas ya formadas, y las vacuolas almacenan agua y sustancias.",
+     "l": 1,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
+    },
+    {
+     "q": "Sobre una célula humana con 46 cromosomas, ¿cuáles afirmaciones son correctas? I. Al final de la mitosis se obtienen dos células con 46 cromosomas cada una. II. Al final de la meiosis se obtienen cuatro células con 23 cromosomas cada una. III. El entrecruzamiento ocurre durante la mitosis.",
+     "o": [
+      "Solo I",
+      "Solo II y III",
+      "Solo III",
+      "Solo I y II",
+      "I, II y III"
+     ],
+     "a": 3,
+     "e": "La mitosis produce dos células hijas idénticas a la madre, diploides (46 cromosomas): I es correcta. La meiosis incluye dos divisiones y produce cuatro células haploides (23 cromosomas), los gametos: II es correcta. El entrecruzamiento, intercambio de segmentos entre cromosomas homólogos, ocurre en la profase I de la meiosis, no en la mitosis; por eso III es falsa y genera variabilidad genética.",
+     "l": 2,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
+    },
+    {
+     "q": "En una muestra de ADN de doble cadena, el 30% de las bases nitrogenadas son adenina. ¿Qué porcentaje corresponde a citosina?",
+     "o": [
+      "30%",
+      "40%",
+      "20%",
+      "70%",
+      "60%"
+     ],
+     "a": 2,
+     "e": "Por la complementariedad de bases, A se aparea con T y G con C, de modo que A = T y G = C. Si A = 30%, T = 30%, y juntas suman 60%. El 40% restante se reparte por igual entre G y C: citosina = 20% (respuesta 20). El 30 iguala citosina con adenina; el 40 olvida dividir entre las dos bases, y el 70 resta solo la adenina. Esta regla (de Chargaff) no se aplica al ARN de una sola cadena.",
+     "l": 2,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
+    },
+    {
+     "q": "La cadena molde de un fragmento de ADN, leída de 3′ a 5′, es TAC GGA CTT. ¿Cuál es el ARN mensajero que se transcribe, leído de 5′ a 3′?",
+     "o": [
+      "ATG CCT GAA",
+      "UAC GGA CUU",
+      "AUG GGA CUU",
+      "AUG CCU GAA",
+      "TAC CCU GAA"
+     ],
+     "a": 3,
+     "e": "En la transcripción, la ARN polimerasa forma una cadena complementaria y antiparalela a la cadena molde: A se aparea con U (no hay timina en el ARN), T con A, G con C y C con G. Así, TAC → AUG, GGA → CCU y CTT → GAA. La opción ATG CCT GAA es complementaria pero contiene timina, que no existe en el ARN; UAC GGA CUU solo cambia T por U sin aparear. El primer codón, AUG, es el de inicio.",
+     "l": 3,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
+    },
+    {
+     "q": "Se cruzan dos plantas dihíbridas AaBb, donde A y B son alelos dominantes que se heredan de forma independiente. ¿Qué fracción de la descendencia mostrará ambos rasgos dominantes?",
+     "o": [
+      "3/16",
+      "1/16",
+      "3/4",
+      "9/16",
+      "1/4"
+     ],
+     "a": 3,
+     "e": "Cada gen se analiza por separado: Aa × Aa da 3/4 con el rasgo dominante, y lo mismo para Bb × Bb. Como se heredan de manera independiente (segunda ley de Mendel), se multiplican: 3/4 · 3/4 = 9/16 (respuesta 9/16). El 3/16 corresponde a un rasgo dominante y otro recesivo; el 1/16 a ambos recesivos (aabb), y el 3/4 solo considera un gen. La proporción fenotípica clásica es 9:3:3:1.",
+     "l": 2,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
+    },
+    {
+     "q": "Una mujer con sangre tipo A (genotipo IᴬI) y un hombre con sangre tipo B (genotipo IᴮI) tienen un hijo. ¿Cuál es la probabilidad de que el hijo tenga sangre tipo O?",
+     "o": [
+      "0",
+      "1/2",
+      "1/4",
+      "3/4",
+      "1"
+     ],
+     "a": 2,
+     "e": "Cada progenitor es heterocigoto y puede transmitir su alelo i recesivo con probabilidad 1/2. El grupo O requiere el genotipo ii, así que P = 1/2 · 1/2 = 1/4 (respuesta 1/4). El cuadro de Punnett da cuatro genotipos igualmente probables: IᴬIᴮ (AB), Iᴬi (A), Iᴮi (B) e ii (O). La respuesta 0 supone que dos padres A y B no pueden tener un hijo O, idea errónea cuando ambos portan el alelo i.",
+     "l": 3,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
+    },
+    {
+     "q": "La hemofilia es un rasgo recesivo ligado al cromosoma X. Una mujer portadora (XᴴXʰ) tiene hijos con un hombre sano (XᴴY). ¿Cuál es la probabilidad de que un hijo varón de la pareja sea hemofílico?",
+     "o": [
+      "1/4",
+      "0",
+      "1",
+      "1/2",
+      "3/4"
+     ],
+     "a": 3,
+     "e": "Un hijo varón recibe el cromosoma Y del padre y uno de los dos X de la madre, cada uno con probabilidad 1/2. Si recibe Xʰ, al no tener otro X que lo compense, será hemofílico: P = 1/2 (respuesta 1/2). El 1/4 es la probabilidad calculada sobre todos los hijos (hombres y mujeres) y no solo sobre los varones, que es lo que se pregunta. Las hijas de esta pareja no serán hemofílicas, aunque la mitad será portadora.",
+     "l": 3,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
+    },
+    {
+     "q": "Después de una comida rica en carbohidratos, la glucosa en la sangre aumenta. ¿Qué hormona y qué órgano participan principalmente en regresarla a su nivel normal?",
+     "o": [
+      "La insulina, secretada por el páncreas",
+      "El glucagón, secretado por el páncreas",
+      "La adrenalina, secretada por las glándulas suprarrenales",
+      "La tiroxina, secretada por la tiroides",
+      "La insulina, secretada por el hígado"
+     ],
+     "a": 0,
+     "e": "Las células beta de los islotes del páncreas liberan insulina cuando la glucosa sube; la insulina facilita la entrada de glucosa a las células y su almacenamiento como glucógeno en hígado y músculo. El glucagón, también pancreático, tiene el efecto contrario: eleva la glucosa en ayunas. El hígado almacena glucógeno, pero no secreta insulina. La adrenalina eleva la glucosa ante el estrés.",
+     "l": 1,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
+    },
+    {
+     "q": "En una población en equilibrio de Hardy-Weinberg, el 16% de los individuos presenta un rasgo recesivo (aa). ¿Qué porcentaje de la población es heterocigota (Aa)?",
+     "o": [
+      "16%",
+      "36%",
+      "24%",
+      "48%",
+      "84%"
+     ],
+     "a": 3,
+     "e": "En equilibrio, la frecuencia de aa es q^2 = 0.16, así que q = 0.4 y p = 1 − 0.4 = 0.6. La frecuencia de heterocigotos es 2pq = 2·0.6·0.4 = 0.48, es decir, 48% (respuesta 48). El 36% es p^2 (homocigotos dominantes); el 24% olvida el factor 2 (p·q), y el 84% es el total de individuos con el fenotipo dominante (p^2 + 2pq). Primero se obtiene q a partir de q^2.",
+     "l": 3,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
+    },
+    {
+     "q": "¿Cuál es la ecuación global de la fotosíntesis?",
+     "o": [
+      "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energía",
+      "6O₂ + 6H₂O + luz → C₆H₁₂O₆ + 6CO₂",
+      "6CO₂ + 6H₂O + luz → C₆H₁₂O₆ + 6O₂",
+      "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
+      "6CO₂ + 6O₂ → C₆H₁₂O₆ + 6H₂O"
+     ],
+     "a": 2,
+     "e": "En la fotosíntesis, las plantas usan la energía luminosa para convertir dióxido de carbono y agua en glucosa, liberando oxígeno como subproducto; ocurre en los cloroplastos. La ecuación inversa, glucosa más oxígeno que producen CO₂, agua y energía, es la respiración celular aerobia. La transformación de glucosa en etanol y CO₂ es la fermentación alcohólica, y las demás opciones intercambian reactivos y productos.",
+     "l": 1,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
+    },
+    {
+     "q": "Una persona recibe la vacuna contra el sarampión y, meses después, su organismo responde con rapidez al exponerse al virus. ¿Qué tipo de inmunidad adquirió con la vacuna?",
+     "o": [
+      "Pasiva artificial",
+      "Activa artificial",
+      "Activa natural",
+      "Pasiva natural",
+      "Innata, presente desde el nacimiento"
+     ],
+     "a": 1,
+     "e": "La vacuna introduce antígenos atenuados o inactivados que estimulan al propio sistema inmune a producir anticuerpos y células de memoria: es inmunidad activa (la genera el individuo) y artificial (inducida por intervención médica). La pasiva artificial consiste en recibir anticuerpos ya formados, como un suero antiveneno; la activa natural se adquiere al padecer la enfermedad, y la pasiva natural se recibe de la madre por la placenta o la leche.",
+     "l": 2,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
+    },
+    {
+     "q": "En la circulación pulmonar, ¿cuál es el recorrido correcto de la sangre?",
+     "o": [
+      "Ventrículo derecho → arteria pulmonar → pulmones → venas pulmonares → aurícula izquierda",
+      "Ventrículo izquierdo → arteria aorta → pulmones → vena cava → aurícula derecha",
+      "Aurícula derecha → venas pulmonares → pulmones → arteria pulmonar → ventrículo izquierdo",
+      "Ventrículo derecho → venas pulmonares → pulmones → arteria pulmonar → aurícula derecha",
+      "Aurícula izquierda → arteria pulmonar → pulmones → aorta → ventrículo derecho"
+     ],
+     "a": 0,
+     "e": "La sangre pobre en oxígeno llega a la aurícula derecha, pasa al ventrículo derecho y sale por la arteria pulmonar hacia los pulmones; allí se oxigena y regresa por las venas pulmonares a la aurícula izquierda. Las arterias salen del corazón y las venas llegan a él, sin importar el contenido de oxígeno: la arteria pulmonar lleva sangre desoxigenada. La aorta y las venas cavas pertenecen a la circulación mayor.",
+     "l": 3,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
+    },
+    {
+     "q": "En un estudio, una población de mariposas claras vive en troncos de árboles cubiertos de líquenes. Cuando la contaminación ennegrece los troncos, en pocas generaciones aumenta la proporción de mariposas oscuras. ¿Cuál es la explicación más adecuada?",
+     "o": [
+      "Las mariposas claras se oscurecen al posarse en troncos negros y heredan ese color a sus crías",
+      "Las mariposas oscuras, menos visibles para los depredadores, sobreviven y se reproducen más, de modo que su alelo se vuelve más frecuente",
+      "La contaminación provoca mutaciones dirigidas que producen mariposas oscuras cuando la población las necesita",
+      "Las mariposas oscuras deciden reproducirse más para ocupar el nuevo ambiente",
+      "Los depredadores prefieren a las mariposas oscuras porque son más grandes"
+     ],
+     "a": 1,
+     "e": "Es un caso de selección natural: la variación en el color ya existía; en el nuevo ambiente, las mariposas oscuras pasan inadvertidas, sobreviven más y dejan más descendencia, y el alelo del color oscuro aumenta su frecuencia. Que el color adquirido en vida se herede es una idea lamarckiana sin sustento. Las mutaciones ocurren al azar, no \"por necesidad\", y la evolución no depende de decisiones de los organismos.",
+     "l": 3,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
+    },
+    {
+     "q": "Una cadena alimentaria de un lago es: fitoplancton → zooplancton → peces pequeños → garza. Si el fitoplancton fija 100 000 kJ de energía y entre niveles se transfiere aproximadamente el 10%, ¿cuánta energía llega a la garza?",
+     "o": [
+      "1000 kJ",
+      "10 000 kJ",
+      "10 kJ",
+      "25 000 kJ",
+      "100 kJ"
+     ],
+     "a": 4,
+     "e": "Con la regla aproximada del 10%: el zooplancton recibe 10 000 kJ, los peces pequeños 1000 kJ y la garza, tercer consumidor desde el productor, 100 kJ (respuesta 100). El 1000 corresponde al nivel de los peces; el 10 000 al zooplancton, y el 25 000 reparte la energía en partes iguales entre los cuatro niveles. La energía restante se pierde sobre todo como calor en la respiración, por eso las cadenas son cortas.",
+     "l": 2,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
+    },
+    {
+     "q": "Un estudiante coloca rebanadas de papa de igual masa en disoluciones de sal de distinta concentración durante una hora. En agua destilada la masa aumenta; en una disolución muy salada, disminuye. ¿Qué proceso explica mejor estos resultados?",
+     "o": [
+      "El transporte activo de sal hacia el interior de las células de la papa",
+      "La difusión de almidón desde la papa hacia la disolución",
+      "La fotosíntesis, que aumenta la masa en agua destilada",
+      "La ósmosis: el agua se mueve a través de la membrana hacia donde hay mayor concentración de solutos",
+      "La endocitosis de moléculas de agua en la disolución salada"
+     ],
+     "a": 3,
+     "e": "La membrana celular es semipermeable y el agua se mueve por ósmosis del medio con menos solutos al de más solutos. En agua destilada (medio hipotónico) el agua entra en las células y la masa aumenta; en la disolución salada (hipertónica) el agua sale y la masa disminuye. No se trata de transporte activo de sal ni de pérdida de almidón, y la papa sin luz ni hojas no realiza fotosíntesis.",
+     "l": 3,
+     "k": "Biología de bachillerato (SEP): célula, genética, fisiología humana, ecología y evolución; EXANI-II, módulos de biología y ciencias de la salud"
     }
    ]
   }
