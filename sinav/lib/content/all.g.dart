@@ -107,6 +107,7 @@ import 'ae_turkce.g.dart';
 import 'arnavutca.g.dart';
 import 'beden_egitimi.g.dart';
 import 'bilisim.g.dart';
+import 'biyoloji_oabt.g.dart';
 import 'bosnakca.g.dart';
 import 'ceviri_almanca.g.dart';
 import 'ceviri_arapca.g.dart';
@@ -357,6 +358,7 @@ const allSubjects = <Subject>[
   subject_arnavutca,
   subject_beden_egitimi,
   subject_bilisim,
+  subject_biyoloji_oabt,
   subject_bosnakca,
   subject_ceviri_almanca,
   subject_ceviri_arapca,

@@ -1,0 +1,2239 @@
+{
+ "id": "biyoloji_oabt",
+ "name": "Biyoloji (ÖABT)",
+ "color": "0xFF15803D",
+ "topics": [
+  {
+   "id": "obiy_sistematik",
+   "title": "Canlıların Sınıflandırılması, Mikroorganizmalar ve Hayvan Sistematiği",
+   "minutes": 14,
+   "kaynak": "Lisans genel biyoloji, mikrobiyoloji ve sistematik ders kitapları: Urry ve ark., Campbell Biology (bakteri ve arkeler, protistler, bitki çeşitliliği, mantarlar, hayvan çeşitliliğine giriş, omurgasızlar ve omurgalılar, virüsler bölümleri); Madigan ve ark., Brock Biology of Microorganisms; Woese, Kandler ve Wheelis (1990) üç domain önerisi; biyoloji eğitiminde sınıflandırma kavram yanılgıları alanyazını; ÖSYM ÖABT Biyoloji alan bilgisi ve alan eğitimi kapsamı",
+   "summary": [
+    [
+     "Üç domain sistemi",
+     "Woese, ribozomal RNA (16S/18S rRNA) dizilerini karşılaştırarak canlıları Bacteria, Archaea ve Eukarya domainlerine ayırmıştır. Arkeler prokaryot hücre yapısına sahip olsa da bazı moleküler özelliklerde (birden çok RNA polimeraz tipi, histon benzeri proteinler, translasyonun metiyoninle başlaması) ökaryotlara daha yakındır. Ökaryotlar, arke soyuyla ortak bir atadan türemiş ve mitokondriyi endosimbiyozla kazanmıştır."
+    ],
+    [
+     "Bakterilerin yapısı",
+     "Bakterilerin hücre çeperi peptidoglikan içerir; Gram pozitiflerde kalın tek katman, Gram negatiflerde ince peptidoglikan ve lipopolisakkarit içeren dış zar bulunur. Kapsül yapışmayı ve bağışıklıktan kaçışı, fimbriya tutunmayı, pilus konjugasyonu sağlar. Bacillus ve Clostridium gibi bazı bakteriler olumsuz koşullarda endospor oluşturur; endospor üreme değil dayanma yapısıdır."
+    ],
+    [
+     "Prokaryotlarda çeşitlilik",
+     "Prokaryotlar ikiye bölünmeyle hızla çoğalır; N = N₀·2ⁿ ile hücre sayısı hesaplanır. Transformasyon, transdüksiyon ve konjugasyon yatay gen aktarımı sağlar; R plazmitleri antibiyotik direncini yayar. Beslenme bakımından fotoototrof, kemoototrof, fotoheterotrof ve kemoheterotrof tipler vardır; oksijen gereksinimine göre zorunlu aerob, zorunlu anaerob ve fakültatif anaerob olarak ayrılırlar."
+    ],
+    [
+     "Arkeler",
+     "Arkelerin zar lipitleri eter bağlı ve dallanmış izopren zincirlidir; hücre çeperlerinde peptidoglikan yoktur. Aşırı tuzlu ortamları seven halofiller, sıcak kaynaklardaki termofiller ve oksijensiz ortamda metan üreten metanojenler bilinen örneklerdir; ancak arkeler okyanus ve topraklarda da yaygındır. Bilinen bir arke patojeni yoktur."
+    ],
+    [
+     "Virüsler ve hücre altı etkenler",
+     "Virüsler, nükleik asit (DNA ya da RNA) ve protein kapsitten oluşan, yalnız konak hücrede çoğalabilen zorunlu hücre içi parazitlerdir; bazıları zarf taşır. Bakteriyofajlar litik döngüde konağı parçalar, lizojenik döngüde profaj olarak konak kromozomuna katılır. Retrovirüsler ters transkriptazla RNA’dan DNA yapar. Viroitler kapsitsiz halkasal RNA, prionlar ise yanlış katlanmış ve normal proteini dönüştüren proteinlerdir."
+    ],
+    [
+     "Protistler",
+     "Protistler tek bir doğal grup değil, bitki, hayvan ya da mantar olmayan ökaryotların parafiletik bir toplamıdır. Modern sınıflandırmada Excavata (Giardia, Trypanosoma, öglena), SAR (diatomlar, kahverengi algler, dinoflagellatlar, Plasmodium, foraminiferler), Archaeplastida (kırmızı ve yeşil algler, kara bitkileri) ve Unikonta (amipler, mantarlar, hayvanlar) süpergrupları kullanılır."
+    ],
+    [
+     "Mantarlar",
+     "Mantarlar kitin içeren hücre çeperine sahip, besinlerini dışarıda sindirip emen heterotroflardır; glikojen depolar. Ayrışma, mikoriza ve liken ortaklıkları ekosistemlerde kritik rol oynar. Kitridler flagellalı spor üretir; zigomisetler zigosporangium, askomisetler askus içinde askospor, bazidiomisetler bazidyum üzerinde bazidiospor oluşturur. Mantarlar hayvanlarla birlikte Opisthokonta grubundadır."
+    ],
+    [
+     "Bitki grupları",
+     "Kara bitkileri yeşil alglerin charophyte soyundan türemiştir; kütikula, stoma, sporopolleninli spor duvarı, çok hücreli gametangium ve korunan embriyo karaya uyumlarıdır. Kara yosunlarında gametofit, eğreltilerde ve tohumlu bitkilerde sporofit baskındır. Açık tohumlularda tohum kozalak pullarında açıkta, kapalı tohumlularda meyve içinde gelişir; kapalı tohumlularda çift döllenme ile triploit endosperm oluşur."
+    ],
+    [
+     "Hayvan gövde planı ve omurgasızlar",
+     "Hayvanlar simetri (radyal-bilateral), embriyonik tabaka (diploblastik-triploblastik), vücut boşluğu (aselomat, psödoselomat, selomat) ve embriyonik gelişim (protostom-deuterostom) ölçütleriyle sınıflandırılır. Süngerlerde gerçek doku yoktur; sölenterlerde knidosit, yassı solucanlarda alev hücreleri, halkalı solucanlarda segmentasyon ve kapalı dolaşım, yumuşakçalarda manto ve radula, eklembacaklılarda kitin dış iskelet ve eklemli üyeler, derisidikenlilerde su damar sistemi bulunur."
+    ],
+    [
+     "Kordalılar ve alan eğitimi",
+     "Kordalıların dört temel özelliği notokord, dorsal içi boş sinir kordonu, yutak yarıkları ve anüs sonrası kuyruktur. Omurgalılarda çene, akciğer ya da akciğer türevleri, dört üye (tetrapodlar) ve amniyotik yumurta (sürüngenler, kuşlar, memeliler) önemli evrimsel yeniliklerdir. Sınıflandırma öğretiminde \"mantar bitkidir\", \"balina balıktır\", \"bütün bakteriler zararlıdır\" gibi yanılgılar yaygındır; dikotom anahtar ve kladogram etkinlikleri önerilir."
+    ]
+   ],
+   "mustKnow": [
+    "Üç domain Woese’nin rRNA dizi karşılaştırmasına dayanır: Bacteria, Archaea, Eukarya.",
+    "Arke zar lipitleri eter bağlıdır, çeperde peptidoglikan yoktur; translasyon metiyoninle (bakteride formil-metiyonin) başlar.",
+    "Gram pozitif: kalın peptidoglikan, mor boyanır; Gram negatif: ince peptidoglikan + LPS’li dış zar, pembe boyanır.",
+    "Transformasyon: çevreden DNA; transdüksiyon: faj aracılı; konjugasyon: pilus ve F plazmidi ile doğrudan aktarım.",
+    "Bakteri sayısı N = N₀·2ⁿ; n = toplam süre / bölünme (kuşak) süresi.",
+    "Litik döngü konağı parçalar; lizojenik döngüde profaj konak DNA’sına katılır ve hücreyle birlikte eşlenir.",
+    "Protistler parafiletiktir; Plasmodium (sıtma) Apicomplexa’dan, Anopheles sivrisineğiyle taşınır.",
+    "Mantar çeperi kitin, depo glikojen; askomiset askospor, bazidiomiset bazidiospor üretir.",
+    "Kara yosununda gametofit baskın; eğreltide sporofit baskın ve damarlı ama tohumsuz.",
+    "Kapalı tohumlularda çift döllenme: embriyo 2n, endosperm 3n.",
+    "Protostom: blastopor ağız, spiral-determinat yarılma; deuterostom: blastopor anüs, radyal-indeterminat yarılma (derisidikenliler ve kordalılar).",
+    "Kordalıların dört özelliği: notokord, dorsal içi boş sinir kordonu, yutak yarıkları, anüs sonrası kuyruk."
+   ],
+   "haps": [
+    {
+     "f": "Arkeleri bakterilerden ayıran özellikler",
+     "b": "Eter bağlı, dallanmış (izoprenoid) zar lipitleri; çeperde peptidoglikan yok; birden çok RNA polimeraz tipi; bazı genlerde intron; histon benzeri proteinler; streptomisin ve kloramfenikole duyarsız ribozom.",
+     "hot": true
+    },
+    {
+     "f": "Protostom ve deuterostom farkı",
+     "b": "Protostom: spiral ve determinat yarılma, şizoselom, blastopor ağız olur (yumuşakça, halkalı, eklembacaklı). Deuterostom: radyal ve indeterminat yarılma, enteroselom, blastopor anüs olur (derisidikenli, kordalı).",
+     "hot": true
+    },
+    {
+     "f": "Gen aktarım yolları",
+     "b": "Transformasyon: ortamdaki çıplak DNA (Griffith). Transdüksiyon: bakteriyofaj taşır. Konjugasyon: F⁺ hücre pilusla F⁻ hücreye plazmit aktarır."
+    },
+    {
+     "f": "Bitkilerde baskın döl",
+     "b": "Kara yosunu: gametofit baskın, sporofit ona bağımlı. Eğrelti: sporofit baskın, gametofit (protallus) bağımsız ve küçük. Tohumlu bitkiler: gametofit mikroskobik, sporofite bağımlı."
+    },
+    {
+     "f": "Mantar şubelerini spor türüyle eşleştir",
+     "b": "Kitridler: flagellalı zoospor. Zigomisetler: zigosporangium (Rhizopus). Askomisetler: askus içinde askospor (maya, Penicillium). Bazidiomisetler: bazidyum üzerinde bazidiospor (şapkalı mantarlar)."
+    },
+    {
+     "f": "Viroit ve prion farkı",
+     "b": "Viroit: protein kılıfı olmayan, protein kodlamayan küçük halkasal RNA; bitki hastalığı. Prion: nükleik asidi olmayan, normal proteini yanlış katlanmaya iten protein (deli dana, Creutzfeldt-Jakob)."
+    },
+    {
+     "f": "Omurgasız şubelerinin ayırt edici yapıları",
+     "b": "Sünger: hoanosit. Sölenter: knidosit. Yassı solucan: alev hücresi. Halkalı: segment + metanefridyum. Yumuşakça: manto + radula. Eklembacaklı: kitin dış iskelet. Derisidikenli: su damar sistemi."
+    },
+    {
+     "f": "Amniyotik yumurtanın zarları",
+     "b": "Amniyon (sıvı ortam), koryon (gaz alışverişi), allantois (atık depolama, gaz alışverişi), vitellus kesesi (besin). Sürüngenler (kuşlar dahil) ve memeliler amniyottur; amfibiler değildir."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Canlıların Bacteria, Archaea ve Eukarya olmak üzere üç domaine ayrılmasını öneren Carl Woese’nin sınıflandırmasında temel ölçüt olarak hangisi kullanılmıştır?",
+     "o": [
+      "Küçük alt birim ribozomal RNA dizilerinin karşılaştırılması",
+      "Hücre çeperinin kimyasal yapısı",
+      "Beslenme biçimi",
+      "Hücre şekli ve boyutu",
+      "Hareket organelleri"
+     ],
+     "a": 0,
+     "e": "Woese, tüm canlılarda bulunan ve yavaş değişen küçük alt birim rRNA genlerinin dizilerini karşılaştırarak prokaryotların iki derin soydan oluştuğunu göstermiş ve üç domain sistemini önermiştir. Çeper yapısı, beslenme, şekil ve hareket organelleri sınıflandırmada yardımcı olsa da evrimsel olarak farklı soylarda bağımsız gelişebildiği için bu ayrımı ortaya koyamamıştır.",
+     "l": 1,
+     "k": "Üç domain sistemi (Woese, Kandler ve Wheelis 1990; Campbell Biology)"
+    },
+    {
+     "q": "Arkelerle ilgili;\nI. Zar lipitlerinde gliserol ile yağ zincirleri arasında eter bağı bulunur.\nII. Hücre çeperlerinde peptidoglikan bulunur.\nIII. Protein sentezi bakterilerdeki gibi formil-metiyoninle başlar.\nIV. Ribozomları streptomisin gibi bakteri ribozomlarını hedefleyen antibiyotiklere genellikle duyarsızdır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "II ve III",
+      "I ve IV",
+      "I, III ve IV",
+      "II, III ve IV"
+     ],
+     "a": 2,
+     "e": "Arke zar lipitleri eter bağlı, dallanmış izopren zincirlerinden oluşur (I doğru); bu yapı aşırı koşullarda zar kararlılığını artırır. Arke çeperlerinde peptidoglikan yoktur, bazılarında benzer bir polimer bulunur (II yanlış). Arkelerde translasyon ökaryotlardaki gibi metiyoninle başlar; formil-metiyonin bakterilere özgüdür (III yanlış). Ribozomları bakteri ribozomunu hedefleyen antibiyotiklerden genellikle etkilenmez (IV doğru).",
+     "l": 3,
+     "k": "Bacteria, Archaea ve Eukarya karşılaştırması (Campbell Biology, prokaryotlar)"
+    },
+    {
+     "q": "Aşağıdaki özelliklerden hangisi arkelerin bakterilerden çok ökaryotlarla paylaştığı bir özelliktir?",
+     "o": [
+      "Zarla çevrili çekirdek bulunması",
+      "Mitokondri taşıması",
+      "80S ribozom taşıması",
+      "Peptidoglikan çeper taşıması",
+      "Birden fazla tipte RNA polimeraz bulundurması"
+     ],
+     "a": 4,
+     "e": "Arkeler ve ökaryotlar birden fazla RNA polimeraz tipine, histon benzeri proteinlere ve metiyoninle başlayan translasyona sahiptir; bakterilerde tek tip RNA polimeraz vardır. Arkelerde zarlı çekirdek ve mitokondri bulunmaz, ribozomları prokaryotik boyuttadır (70S). Peptidoglikan bakterilere özgüdür; arkeler ve ökaryotlar bu çeperi taşımaz.",
+     "l": 2,
+     "k": "Arke-ökaryot moleküler benzerlikleri (Campbell Biology)"
+    },
+    {
+     "q": "Gram boyama sonucunda mor renkte görülen bakterilerle ilgili hangisi doğrudur?",
+     "o": [
+      "Peptidoglikan tabakaları incedir ve dışında lipopolisakkarit içeren bir zar bulunur.",
+      "Kalın peptidoglikan tabakası kristal viyole-iyot kompleksini alkolle yıkamaya karşı tutar.",
+      "Hücre çeperleri yoktur.",
+      "Hepsi hastalık etkenidir.",
+      "Çeperlerinde kitin bulunur."
+     ],
+     "a": 1,
+     "e": "Gram pozitif bakterilerin kalın peptidoglikan çeperi kristal viyole-iyot kompleksini hücre içinde tutar ve bakteri mor görünür. Gram negatiflerde peptidoglikan ince, dışında lipopolisakkarit içeren bir dış zar vardır; boya alkolle kaybolur ve safraninle pembe boyanırlar. Gram pozitifler arasında zararsız ve yararlı birçok tür bulunur; kitin mantar çeperine özgüdür.",
+     "l": 1,
+     "k": "Gram boyama ve prokaryot çeperi (Campbell Biology)"
+    },
+    {
+     "q": "Bacillus ve Clostridium cinslerindeki bazı türlerin oluşturduğu endosporlarla ilgili hangisi yanlıştır?",
+     "o": [
+      "Kaynatma, kuruma ve kimyasallara karşı çok dayanıklıdır.",
+      "Uygun koşullarda çimlenerek yeniden aktif hücre oluşturur.",
+      "Kromozomun bir kopyasını kalın bir kılıf içinde korur.",
+      "Bir hücreden çok sayıda endospor oluşarak bakterinin çoğalmasını sağlar.",
+      "Yüzyıllarca canlı kalabildiği bildirilmiştir."
+     ],
+     "a": 3,
+     "e": "Bir bakteri hücresi genellikle tek bir endospor oluşturur ve bu endospor çimlendiğinde yine tek bir hücre verir; bu nedenle endospor bir üreme değil dayanma yapısıdır ve yanlış ifade budur. Endospor kromozom kopyasını kalın kılıfla korur, kaynatma ve kurumaya dayanır, koşullar uygunlaşınca çimlenir. Bu dayanıklılık sterilizasyonda basınçlı buhar (otoklav) kullanılmasının nedenidir.",
+     "l": 2,
+     "k": "Endospor (Campbell Biology; Brock Biology of Microorganisms)"
+    },
+    {
+     "q": "Bakterilerde gerçekleşen gen aktarım yollarıyla bunların tanımları hangisinde doğru eşleştirilmiştir?",
+     "o": [
+      "Konjugasyon – iki hücre arasında geçici bağlantıyla DNA’nın doğrudan aktarılması",
+      "Transformasyon – bakteriyofajın bir hücreden aldığı DNA’yı başka hücreye taşıması",
+      "Transdüksiyon – hücrenin ortamdaki çıplak DNA’yı alması",
+      "Transformasyon – F plazmidinin pilus ile aktarılması",
+      "Transdüksiyon – mayoz sırasında homolog kromozomların parça değişimi"
+     ],
+     "a": 0,
+     "e": "Konjugasyonda F faktörü taşıyan hücre pilus ile alıcıya tutunur ve aralarında kurulan geçici köprüden DNA’yı doğrudan aktarır. Transformasyon ortamdaki çıplak DNA’nın alınması (Griffith deneyi), transdüksiyon ise DNA’nın bakteriyofaj aracılığıyla taşınmasıdır; bu iki tanım çeldiricilerde yer değiştirmiştir. Prokaryotlarda mayoz ve homolog kromozom yoktur.",
+     "l": 3,
+     "k": "Prokaryotlarda yatay gen aktarımı (Campbell Biology)"
+    },
+    {
+     "q": "Uygun koşullarda bölünme süresi 30 dakika olan bir bakteri türünden 1000 hücre besiyerine ekiliyor. Bölünmelerin kesintisiz sürdüğü varsayıldığında 3 saat sonra besiyerinde kaç bakteri bulunur?",
+     "o": [
+      "6000",
+      "8000",
+      "32 000",
+      "64 000",
+      "128 000"
+     ],
+     "a": 3,
+     "e": "3 saatte 30 dakikalık 6 kuşak geçer. Her kuşakta hücre sayısı ikiye katlandığından N = N₀·2ⁿ = 1000 × 2⁶ = 1000 × 64 = 64 000 hücre olur (cevap 64 000). 6000 değeri doğrusal artış varsayımından, 8000 ise kuşak sayısının saat olarak (2³) alınmasından doğar. Gerçek kültürlerde besin tükendiğinde durağan evreye geçilir; üstel artış yalnız log evresinde görülür.",
+     "l": 2,
+     "k": "Bakteri büyümesi ve kuşak süresi (Brock Biology of Microorganisms)"
+    },
+    {
+     "q": "Logaritmik evredeki bir bakteri kültüründe hücre sayısı 2 saatte 1 × 10⁴’ten 1,6 × 10⁵’e çıkmıştır. Bu bakterinin kuşak (bölünme) süresi kaç dakikadır?",
+     "o": [
+      "15",
+      "20",
+      "30",
+      "40",
+      "60"
+     ],
+     "a": 2,
+     "e": "Hücre sayısı 1,6 × 10⁵ / 1 × 10⁴ = 16 kat artmıştır; 16 = 2⁴ olduğundan 4 kuşak geçmiştir. 120 dakikada 4 kuşak olduğuna göre kuşak süresi 120/4 = 30 dakikadır (cevap 30). 15 değeri 8 kuşak varsayımından, 60 değeri artışın 2² sanılmasından doğar. Kuşak sayısı n = log₂(N/N₀) ile bulunur.",
+     "l": 3,
+     "k": "Kuşak süresi hesaplama (Brock Biology of Microorganisms)"
+    },
+    {
+     "q": "Enerjisini inorganik maddelerin (NH₃, H₂S, Fe²⁺) yükseltgenmesinden, karbonunu ise CO₂’den sağlayan prokaryotlar hangi beslenme tipindedir?",
+     "o": [
+      "Fotoototrof",
+      "Kemoototrof",
+      "Fotoheterotrof",
+      "Kemoheterotrof",
+      "Saprofit"
+     ],
+     "a": 1,
+     "e": "Beslenme tipleri enerji kaynağı (ışık: foto, kimyasal: kemo) ve karbon kaynağı (CO₂: ototrof, organik bileşik: heterotrof) birlikte değerlendirilerek adlandırılır. İnorganik maddelerin yükseltgenmesinden enerji alıp CO₂ bağlayan Nitrosomonas, kükürt bakterileri ve demir bakterileri kemoototroftur. Fotoototroflar ışık kullanır; heterotroflar karbonu organik bileşiklerden alır; saprofitler ölü organik maddeyle beslenen kemoheterotroflardır.",
+     "l": 2,
+     "k": "Prokaryotlarda beslenme tipleri (Campbell Biology)"
+    },
+    {
+     "q": "Siyanobakterilerle ilgili hangisi yanlıştır?",
+     "o": [
+      "Oksijen açığa çıkaran fotosentez yaparlar.",
+      "Bazıları heterosist adı verilen özel hücrelerde azot bağlar.",
+      "Kloroplastların endosimbiyotik kökeniyle ilişkilendirilirler.",
+      "Yerkürede atmosferik oksijenin birikmesine büyük katkı yapmışlardır.",
+      "Zarla çevrili çekirdek ve kloroplast taşırlar."
+     ],
+     "a": 4,
+     "e": "Siyanobakteriler prokaryottur; zarla çevrili çekirdekleri ve kloroplastları yoktur, fotosentez tilakoid zarlarında gerçekleşir. Bu nedenle verilen ifade yanlıştır. Oksijenli fotosentez yaparlar; bazı filamentli türler heterosistlerde oksijenden korunan nitrogenazla azot bağlar. Kloroplastın atası olarak kabul edilirler ve yaklaşık 2,4 milyar yıl önce başlayan oksijen birikimine katkıları büyüktür.",
+     "l": 1,
+     "k": "Siyanobakteriler (Campbell Biology)"
+    },
+    {
+     "q": "Oksijen varken oksijenli solunum, oksijen yokken fermantasyon ya da oksijensiz solunum yaparak yaşamını sürdürebilen bakteriler hangi grupta yer alır?",
+     "o": [
+      "Fakültatif anaerob",
+      "Zorunlu aerob",
+      "Zorunlu anaerob",
+      "Mikroaerofil",
+      "Kemoototrof"
+     ],
+     "a": 0,
+     "e": "Fakültatif anaeroblar ortamda oksijen varsa daha verimli olan oksijenli solunumu kullanır, oksijen yoksa fermantasyon ya da oksijensiz solunuma geçer; Escherichia coli bu gruba örnektir. Zorunlu aeroblar oksijen olmadan yaşayamaz, zorunlu anaeroblar ise oksijenden zarar görür. Mikroaerofiller düşük oksijen derişimini tercih eder; kemoototrof bir beslenme tipidir, oksijen gereksinimi sınıfı değildir.",
+     "l": 1,
+     "k": "Prokaryotlarda oksijen gereksinimi (Campbell Biology)"
+    },
+    {
+     "q": "Virüslerle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Genetik materyalleri DNA ya da RNA olabilir, tek ya da çift iplikli olabilir.",
+      "Kendi ATP’lerini üretemez ve konak hücre dışında çoğalamazlar.",
+      "Ribozomları sayesinde kendi proteinlerini konaktan bağımsız sentezlerler.",
+      "Bazıları konak hücre zarından türeyen bir zarf taşır.",
+      "Konak aralıkları yüzey proteinleri ile konak reseptörlerinin uyumuyla belirlenir."
+     ],
+     "a": 2,
+     "e": "Virüslerde ribozom bulunmaz; protein sentezini konak hücrenin ribozomları, enzimleri ve ATP’siyle yaptırırlar. Bu nedenle verilen ifade yanlıştır. Genomları DNA ya da RNA, tek ya da çift iplikli olabilir; bazıları (influenza, HIV) konak zarından türeyen zarf taşır. Virüsün hangi hücreyi enfekte edeceğini, kapsit ya da zarf proteinleriyle konak reseptörleri arasındaki uyum belirler.",
+     "l": 1,
+     "k": "Virüslerin yapısı (Campbell Biology, virüsler)"
+    },
+    {
+     "q": "Bir bakteriyofajın DNA’sı konak bakteri kromozomuna katılmış ve bakteri her bölündüğünde bu DNA da kopyalanarak yavru hücrelere geçmektedir. Daha sonra UV ışınlarına maruz kalınca faj DNA’sı kromozomdan ayrılarak yeni fajlar üretilmiş ve bakteri parçalanmıştır. Bu süreç için hangisi doğrudur?",
+     "o": [
+      "Yalnız litik döngü gerçekleşmiştir.",
+      "Önce lizojenik döngüde profaj evresi, ardından uyarıyla litik döngü gerçekleşmiştir.",
+      "Faj, retrovirüs gibi ters transkriptaz kullanmıştır.",
+      "Bakteri faja karşı restriksiyon enzimleriyle başarıyla korunmuştur.",
+      "Faj DNA’sı transformasyonla aktarılmıştır."
+     ],
+     "a": 1,
+     "e": "Lizojenik döngüde faj DNA’sı konak kromozomuna profaj olarak katılır ve hücre bölündükçe kopyalanır; konak zarar görmeden çoğalır. UV gibi çevresel uyaranlar profajın kromozomdan ayrılmasını ve litik döngüye geçişi tetikler; yeni fajlar üretilip hücre parçalanır. Ters transkriptaz RNA virüslerine özgüdür; restriksiyon enzimleri başarılı olsaydı faj çoğalamazdı.",
+     "l": 2,
+     "k": "Litik ve lizojenik döngü, lambda fajı (Campbell Biology)"
+    },
+    {
+     "q": "HIV gibi retrovirüslerin çoğalma döngüsünü diğer RNA virüslerinden ayıran temel özellik hangisidir?",
+     "o": [
+      "Kapsitlerinin protein yapıda olması",
+      "Konak hücreye reseptör aracılığıyla girmeleri",
+      "Konak ribozomlarını kullanmaları",
+      "Zarf taşımaları",
+      "Ters transkriptaz ile RNA genomlarından DNA oluşturup bu DNA’yı konak genomuna (provirüs olarak) yerleştirmeleri"
+     ],
+     "a": 4,
+     "e": "Retrovirüsler, genetik bilginin RNA’dan DNA’ya aktığı ters transkripsiyonu yaparak moleküler biyolojinin merkezî dogmasına bir istisna oluşturur; oluşan DNA integraz enzimiyle konak kromozomuna katılır ve provirüs olarak kalır. Protein kapsit, reseptörle giriş, konak ribozomu kullanımı ve zarf birçok başka virüste de bulunduğundan ayırt edici değildir.",
+     "l": 2,
+     "k": "Retrovirüsler ve ters transkriptaz (Campbell Biology)"
+    },
+    {
+     "q": "Viroitler ve prionlarla ilgili;\nI. Viroitler protein kılıfı bulunmayan küçük halkasal RNA molekülleridir.\nII. Prionlar nükleik asit taşımaz; normal proteinlerin yanlış katlanmasını tetikler.\nIII. Viroitler kendi proteinlerini kodlayarak bitki hücrelerinde çoğalır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Viroitler birkaç yüz nükleotitlik, kapsitsiz halkasal RNA’lardır ve bitki hastalıklarına yol açar (I doğru). Ancak protein kodlamazlar; konak enzimleriyle eşlenip gelişimi düzenleyen mekanizmaları bozarlar (III yanlış). Prionlar nükleik asitsiz enfeksiyöz proteinlerdir; normal formdaki proteini yanlış katlanmış forma dönüştürerek deli dana ve Creutzfeldt-Jakob hastalığına neden olur (II doğru).",
+     "l": 3,
+     "k": "Viroitler ve prionlar (Campbell Biology)"
+    },
+    {
+     "q": "Modern ökaryot sınıflandırmasında \"Protista\" âleminin geçerli bir taksonomik grup olarak kullanılmamasının temel nedeni hangisidir?",
+     "o": [
+      "Protistlerin hepsinin fotosentetik olması",
+      "Protistlerin prokaryot olması",
+      "Protistlerin tek bir ortak atadan gelip tüm soylarını içermesi",
+      "Protistlerin bazı soylarının bitkilere, hayvanlara ve mantarlara diğer protistlerden daha yakın akraba olması; yani grubun parafiletik olması",
+      "Protistlerin çok hücreli formlarının bulunmaması"
+     ],
+     "a": 3,
+     "e": "Moleküler filogeniler, örneğin choanoflagellatların hayvanlara, yeşil alglerin kara bitkilerine diğer protistlerden daha yakın olduğunu göstermiştir; bu nedenle protistler ortak atanın bazı soylarını dışarıda bırakan parafiletik bir topluluktur. Protistler ökaryottur, aralarında ototrof, heterotrof ve miksotroflar bulunur; kahverengi algler gibi çok hücreli formlar da vardır.",
+     "l": 3,
+     "k": "Protist çeşitliliği ve süpergruplar (Campbell Biology, protistler)"
+    },
+    {
+     "q": "Sıtma etkeni Plasmodium ile ilgili hangisi doğrudur?",
+     "o": [
+      "Apicomplexa grubundan bir protisttir; insana Anopheles sivrisineğinin sokmasıyla sporozoit olarak geçer, karaciğer ve alyuvarlarda çoğalır.",
+      "Bir bakteri türüdür ve antibiyotiklerle kolayca tedavi edilir.",
+      "Yaşam döngüsünün tamamını insan vücudunda tamamlar.",
+      "Kamçılı bir protisttir ve uyku hastalığına yol açar.",
+      "Mantar olduğu için kitin çeperi vardır."
+     ],
+     "a": 0,
+     "e": "Plasmodium, ucundaki apikal kompleksle konak hücreye giren Apicomplexa grubundan bir parazit protisttir. Sporozoitler sivrisinek tükürüğüyle kana geçer, önce karaciğerde sonra alyuvarlarda çoğalır; eşeyli evreler sivrisinekte tamamlanır, yani yaşam döngüsü iki konaklıdır. Uyku hastalığı kamçılı Trypanosoma’nın etkisidir; Plasmodium bakteri ya da mantar değildir.",
+     "l": 2,
+     "k": "Apicomplexa ve sıtma döngüsü (Campbell Biology)"
+    },
+    {
+     "q": "Aşağıdaki protist grupları ve ayırt edici özellikleri hangisinde doğru eşleştirilmiştir?",
+     "o": [
+      "Diatomlar – kalsiyum karbonat iskelet ve yalancı ayak",
+      "Kahverengi algler – fikoeritrin pigmenti ve kamçısız gametler",
+      "Foraminiferler – silika içeren iki parçalı kabuk",
+      "Kırmızı algler – kitin çeper ve emilimle beslenme",
+      "Dinoflagellatlar – iki kamçı ve selüloz plakalar; bazıları kırmızı gelgit oluşturur"
+     ],
+     "a": 4,
+     "e": "Dinoflagellatlar iki kamçıyla döner hareket eder, çoğunun hücre zarı altında selüloz plakalar bulunur; aşırı çoğalmaları zehirli kırmızı gelgitlere yol açar. Diatomların iki parçalı kabuğu silikadır; foraminiferlerin kabuğu kalsiyum karbonattır. Fikoeritrin kırmızı alglerin pigmentidir; kahverengi alglerin rengi fukoksantinden gelir. Kitin çeper ve emilim mantarlara özgüdür.",
+     "l": 3,
+     "k": "Protist süpergrupları: SAR ve Archaeplastida (Campbell Biology)"
+    },
+    {
+     "q": "Kara bitkilerinin en yakın yaşayan akrabası olarak kabul edilen alg grubu ve bu akrabalığı destekleyen özelliklerden biri hangisinde birlikte doğru verilmiştir?",
+     "o": [
+      "Kırmızı algler – fikoeritrin pigmenti",
+      "Charophyte yeşil algler – selüloz sentezleyen halka biçimli protein kompleksleri ve benzer peroksizom enzimleri",
+      "Kahverengi algler – algin içeren çeper",
+      "Diatomlar – silika kabuk",
+      "Dinoflagellatlar – selüloz plakalar"
+     ],
+     "a": 1,
+     "e": "Kara bitkileri ve charophyte yeşil algler selülozu halka biçimli protein kompleksleriyle sentezler, benzer peroksizom enzimlerine, kamçılı sperm yapısına ve hücre bölünmesinde fragmoplast oluşumuna sahiptir; moleküler veriler de bu akrabalığı destekler. Kırmızı algler Archaeplastida içinde daha uzak bir soydur; kahverengi algler ve diatomlar SAR, dinoflagellatlar alveolata grubundadır.",
+     "l": 3,
+     "k": "Kara bitkilerinin kökeni (Campbell Biology, bitki çeşitliliği)"
+    },
+    {
+     "q": "Mantarlarla ilgili hangisi doğrudur?",
+     "o": [
+      "Hücre çeperleri selülozdan oluşur ve nişasta depolarlar.",
+      "Fotosentez yapan ototroflardır.",
+      "Hepsi çok hücreli olup tek hücreli mantar bulunmaz.",
+      "Besinlerini dışarıya salgıladıkları enzimlerle sindirip emerek beslenirler ve hücre çeperlerinde kitin bulunur.",
+      "Hayvanlardan çok bitkilerle yakın akrabadır."
+     ],
+     "a": 3,
+     "e": "Mantarlar emilimle beslenen heterotroflardır: hidrolitik enzimleri ortama salgılayıp oluşan küçük molekülleri emerler; çeperleri kitin içerir ve depo polisakkaritleri glikojendir. Selüloz çeper ve nişasta bitkilere özgüdür. Mayalar tek hücreli mantarlardır. Moleküler veriler mantarların hayvanlarla birlikte Opisthokonta grubunda yer aldığını gösterir.",
+     "l": 1,
+     "k": "Mantarların genel özellikleri (Campbell Biology, mantarlar)"
+    },
+    {
+     "q": "Aşağıdaki mantar gruplarından hangisi eşleşmiş spor yapısıyla doğru verilmiştir?",
+     "o": [
+      "Zigomisetler – kalın çeperli zigosporangium",
+      "Bazidiomisetler – askus içinde gelişen sekiz askospor",
+      "Askomisetler – bazidyum üzerinde gelişen dört bazidiospor",
+      "Kitridler – kamçısız konidiyumlar ve bazidiospor",
+      "Askomisetler – kamçılı zoosporlar"
+     ],
+     "a": 0,
+     "e": "Zigomisetlerde (ekmek küfü Rhizopus) iki uyumlu hif birleşerek dayanıklı, kalın çeperli zigosporangiumu oluşturur. Askus ve askospor askomisetlere (maya, Penicillium, kuzu mantarı), bazidyum ve bazidiospor bazidiomisetlere (şapkalı mantarlar, pas mantarları) aittir; çeldiricilerde bu iki grup yer değiştirmiştir. Kamçılı zoospor yalnız kitridlerde bulunur.",
+     "l": 2,
+     "k": "Mantar şubeleri ve spor yapıları (Campbell Biology)"
+    },
+    {
+     "q": "Mantarların yaşam döngüsündeki dikaryotik evreyle ilgili hangisi doğrudur?",
+     "o": [
+      "Hücrede iki çekirdeğin hemen kaynaşmasıyla oluşan diploit evredir.",
+      "Yalnız kitridlerde görülen kamçılı evredir.",
+      "Plazmogamiden sonra karyogami gerçekleşene kadar her hücrede iki ebeveynden gelen birer haploit çekirdeğin ayrı ayrı bulunduğu evredir.",
+      "Mayozla oluşan sporların çimlenme evresidir.",
+      "Bitkilerdeki sporofit evresinin aynısıdır."
+     ],
+     "a": 2,
+     "e": "Mantarlarda eşeyli üremede önce sitoplazmalar kaynaşır (plazmogami), çekirdekler ise hemen kaynaşmaz; her hücrede iki farklı haploit çekirdeğin (n + n) bulunduğu bu evre dikaryotiktir ve özellikle bazidiomisetlerde uzun sürer, şapkalı mantarın gövdesi bu yapıdadır. Karyogamiden sonra kısa diploit evre ve mayoz gelir. Dikaryon diploit değildir; bitki sporofitiyle eşdeğer tutulamaz.",
+     "l": 3,
+     "k": "Mantar yaşam döngüleri: plazmogami ve karyogami (Campbell Biology)"
+    },
+    {
+     "q": "Bir liken ile bir mikoriza ortaklığının ortak özelliği hangisidir?",
+     "o": [
+      "İkisinde de mantar ortak bir hayvandır.",
+      "İkisi de parazitlik örneğidir.",
+      "İkisi de yalnız bakterilerden oluşur.",
+      "İkisinde de mantar fotosentez yapar.",
+      "İkisi de mantarın fotosentetik ya da bitkisel bir ortakla kurduğu karşılıklı yararlı (mutualist) ilişkidir."
+     ],
+     "a": 4,
+     "e": "Likende mantar, alg ya da siyanobakteri ortağına koruma ve su-mineral sağlar, fotosentetik ortaktan organik madde alır. Mikorizada mantar hifleri bitki köklerinin su ve mineral (özellikle fosfat) alımını artırır, bitkiden şeker alır. İki ilişki de mutualisttir; parazitlik değildir. Mantar her iki ortaklıkta da heterotroftur ve hayvan ya da bakteri ortak yoktur.",
+     "l": 1,
+     "k": "Mantar ortaklıkları: liken ve mikoriza (Campbell Biology)"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kara bitkilerinin karasal yaşama uyumu olarak geliştirdiği türemiş özelliklerden biri değildir?",
+     "o": [
+      "Su kaybını azaltan kütikula",
+      "Kamçılı yüzücü spermlerin tüm kara bitkilerinde korunması",
+      "Sporları kuraklığa karşı koruyan sporopollenin",
+      "Embriyonun ana bitki dokusunda korunması (embriyofit)",
+      "Gaz alışverişini düzenleyen stomalar"
+     ],
+     "a": 1,
+     "e": "Kamçılı spermler atasal bir özelliktir ve döllenme için su gerektirdiğinden karaya uyumu sınırlar; tohumlu bitkilerin çoğunda polen tüpü ile bu bağımlılık ortadan kalkmıştır. Bu nedenle verilen özellik karasal uyum değildir. Kütikula su kaybını, sporopollenin sporların kurumasını önler, embriyonun ana bitkide beslenmesi kara bitkilerine adını verir, stomalar gaz alışverişini düzenler.",
+     "l": 2,
+     "k": "Kara bitkilerinin türemiş özellikleri (Campbell Biology)"
+    },
+    {
+     "q": "Kara yosunlarının (Bryophyta) yaşam döngüsüyle ilgili hangisi doğrudur?",
+     "o": [
+      "Sporofit baskın ve bağımsızdır; gametofit mikroskobiktir.",
+      "Döllenme için suya gerek yoktur; polen tüpü oluşur.",
+      "Gerçek iletim demetleri ve tohum bulunur.",
+      "Gametofit baskın ve fotosentetiktir; sporofit gametofit üzerinde gelişir ve beslenme bakımından ona bağımlıdır.",
+      "Spor oluşumu mitozla gerçekleşir."
+     ],
+     "a": 3,
+     "e": "Kara yosunlarında gözle görülen yeşil bitki haploit gametofittir; sporofit (sap ve kapsül) gametofit üzerinde gelişir ve ondan beslenir. Spermler kamçılı olduğu için döllenme suya bağımlıdır; damar dokuları ve tohum yoktur. Sporlar sporangiumda mayozla oluşur. Sporofitin baskın olması eğreltilere ve tohumlu bitkilere özgüdür.",
+     "l": 1,
+     "k": "Damarsız bitkiler: kara yosunları (Campbell Biology)"
+    },
+    {
+     "q": "Eğreltilerle ilgili;\nI. Sporofit baskın evredir ve iletim dokusu bulunur.\nII. Gametofit (protallus) küçük, fotosentetik ve bağımsızdır.\nIII. Tohum oluştururlar ve döllenme için suya ihtiyaç duymazlar.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Eğreltiler damarlı ama tohumsuz bitkilerdir; büyük yapraklı bitki diploit sporofittir ve ksilem-floem içerir (I doğru). Sporlar çimlenince küçük, kalp biçimli, fotosentetik ve bağımsız yaşayan gametofit (protallus) oluşur (II doğru). Tohum oluşturmazlar ve kamçılı spermler yumurtaya ulaşmak için su filmine gereksinim duyar; bu nedenle III yanlıştır.",
+     "l": 2,
+     "k": "Damarlı tohumsuz bitkiler (Campbell Biology)"
+    },
+    {
+     "q": "Açık tohumlu ve kapalı tohumlu bitkiler karşılaştırıldığında yalnız kapalı tohumlulara özgü olan özellik hangisidir?",
+     "o": [
+      "Çiçek ve meyve oluşturma ile çift döllenme",
+      "Tohum oluşturma",
+      "Polen ile tozlaşma",
+      "Sporofitin baskın olması",
+      "İletim dokusuna sahip olma"
+     ],
+     "a": 0,
+     "e": "Çiçek, tohumları örten ve dağılmasına yardım eden meyve ve triploit endospermi oluşturan çift döllenme kapalı tohumlulara özgüdür. Tohum, polen, baskın sporofit ve iletim dokusu her iki grupta da bulunur; açık tohumlularda tohumlar kozalak pullarının üzerinde açıkta gelişir. Gnetofitlerde benzer bir çift döllenme bildirilse de endosperm oluşmaz.",
+     "l": 1,
+     "k": "Tohumlu bitkiler (Campbell Biology)"
+    },
+    {
+     "q": "Diploit kromozom sayısı 2n = 24 olan bir kapalı tohumlu bitkide endosperm hücreleri, embriyo hücreleri ve polen tüpündeki sperm çekirdekleri kaç kromozom taşır?",
+     "o": [
+      "12 – 24 – 12",
+      "24 – 24 – 12",
+      "36 – 12 – 24",
+      "48 – 24 – 12",
+      "36 – 24 – 12"
+     ],
+     "a": 4,
+     "e": "Çift döllenmede bir sperm çekirdeği yumurtayla birleşerek diploit zigotu (2n = 24) oluşturur ve embriyo bu zigottan gelişir. Diğer sperm iki kutup çekirdeğiyle birleşerek triploit endospermi (3n = 36) oluşturur. Sperm çekirdekleri haploittir (n = 12) (cevap 36 – 24 – 12). Endospermin diploit sanılması en sık hatadır; iki kutup çekirdeği ve bir sperm toplam üç haploit set verir.",
+     "l": 2,
+     "k": "Çift döllenme ve endosperm (Campbell Biology)"
+    },
+    {
+     "q": "Bir öğrenciye verilen bitkide yapraklar paralel damarlı, çiçek parçaları üç ve katları sayıda, kök sistemi saçak köktür. Bu bitkinin gövdesinde ve tohumunda beklenen özellikler hangisidir?",
+     "o": [
+      "İletim demetleri halka biçiminde dizilmiş; tohumda iki çenek",
+      "İletim demetleri gövdeye dağınık yerleşmiş; tohumda tek çenek",
+      "İletim demetleri yok; tohum yok",
+      "İletim demetleri halka biçiminde; tohum kozalakta açıkta",
+      "İletim demetleri dağınık; tohumda iki çenek"
+     ],
+     "a": 1,
+     "e": "Paralel damarlı yaprak, üçün katı çiçek parçaları ve saçak kök tek çenekli (monokot) bitkilerin özellikleridir; bunlarda gövdede iletim demetleri dağınık yerleşir ve tohumda tek çenek bulunur. Halka biçimli demetler ve iki çenek çift çenekli (eudikot) bitkilerin, kozalakta açık tohum ise açık tohumluların özelliğidir; iletim demetinin olmaması damarsız bitkileri gösterir.",
+     "l": 1,
+     "k": "Tek çenekli ve çift çenekli bitkiler (Campbell Biology)"
+    },
+    {
+     "q": "Bitkilerin döl almaşı yaşam döngüsüyle ilgili hangisi doğrudur?",
+     "o": [
+      "Gametler mayozla, sporlar mitozla oluşur.",
+      "Gametofit diploit, sporofit haploittir.",
+      "Zigot mayozla bölünerek doğrudan gametofiti oluşturur.",
+      "Sporofit mayozla haploit sporlar oluşturur; gametofit gametleri mitozla oluşturur.",
+      "Döl almaşı yalnız kapalı tohumlularda görülür."
+     ],
+     "a": 3,
+     "e": "Bitkilerde sporik mayoz görülür: diploit sporofit sporangiumlarda mayozla haploit sporlar üretir, spor mitozla haploit gametofite gelişir, gametofit gametleri mitozla oluşturur. Gametlerin mayozla oluşması hayvanlara (gametik mayoz), zigotun mayozla bölünmesi birçok alg ve mantara (zigotik mayoz) özgüdür. Döl almaşı tüm kara bitkilerinde görülür.",
+     "l": 3,
+     "k": "Döl almaşı ve mayoz tipleri (Campbell Biology)"
+    },
+    {
+     "q": "Hayvanların gövde planlarıyla ilgili;\nI. Sölenterler (Cnidaria) diploblastiktir; ektoderm ve endoderm arasında mezoglea bulunur.\nII. Yassı solucanlar triploblastik ve aselomattır.\nIII. Nematodlarda mezoderm ile endoderm arasında yalancı vücut boşluğu (psödoselom) bulunur.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Sölenterler iki embriyonik tabakadan gelişir; iki tabaka arasında jelimsi mezoglea vardır (I doğru). Yassı solucanlarda üç embriyonik tabaka bulunur ancak vücut boşluğu yoktur; mezoderm boşluğu doldurur (II doğru). Nematodlarda boşluk mezoderm ile endoderm arasında yer alır ve tamamen mezodermle çevrili olmadığı için psödoselomdur (III doğru). Üç ifade de doğrudur.",
+     "l": 3,
+     "k": "Hayvan gövde planları (Campbell Biology, hayvan çeşitliliğine giriş)"
+    },
+    {
+     "q": "Protostom ve deuterostom gelişimle ilgili hangisi doğrudur?",
+     "o": [
+      "Protostomlarda blastopor anüse, deuterostomlarda ağza dönüşür.",
+      "Derisidikenliler protostom, eklembacaklılar deuterostom gelişim gösterir.",
+      "Deuterostomlarda yarılma genellikle radyal ve belirsizdir (indeterminat); erken blastomerlerden biri ayrılsa da tam embriyo gelişebilir.",
+      "Protostomlarda sölom mezodermin arkenteron çeperinden keseler hâlinde ayrılmasıyla (enteroselom) oluşur.",
+      "Kordalılar protostom gelişim gösterir."
+     ],
+     "a": 2,
+     "e": "Deuterostomlarda radyal ve indeterminat yarılma görülür; erken blastomerler tam embriyo oluşturma yeteneğini korur, tek yumurta ikizleri bu nedenle mümkündür. Blastopor protostomlarda ağza, deuterostomlarda anüse dönüşür; çeldiricide yerleri değiştirilmiştir. Enteroselom deuterostomlara, şizoselom protostomlara özgüdür. Derisidikenliler ve kordalılar deuterostom, eklembacaklılar protostomdur.",
+     "l": 3,
+     "k": "Protostom ve deuterostom gelişim (Campbell Biology)"
+    },
+    {
+     "q": "Moleküler filogenilere göre protostomlar Lophotrochozoa ve Ecdysozoa olmak üzere iki büyük kladda toplanır. Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+     "o": [
+      "Ecdysozoa – kütikulasını gömlek değiştirerek yenileyen nematodlar ve eklembacaklılar",
+      "Ecdysozoa – yassı solucanlar, halkalı solucanlar ve yumuşakçalar",
+      "Lophotrochozoa – nematodlar ve eklembacaklılar",
+      "Lophotrochozoa – derisidikenliler ve kordalılar",
+      "Ecdysozoa – süngerler ve sölenterler"
+     ],
+     "a": 0,
+     "e": "Ecdysozoa adını dış kütikulanın gömlek değiştirme (ekdizis) ile yenilenmesinden alır; nematodlar ve eklembacaklılar bu kladdadır. Lophotrochozoa, lofofor ya da trokofor larvası taşıyan grupları (yassı solucanlar, halkalı solucanlar, yumuşakçalar, rotiferler) içerir. Derisidikenliler ve kordalılar deuterostomdur; süngerler ve sölenterler bilateral simetri kazanılmadan önce ayrılmış soylardır.",
+     "l": 3,
+     "k": "Bilateria filogenisi: Lophotrochozoa ve Ecdysozoa (Campbell Biology)"
+    },
+    {
+     "q": "Süngerlerle (Porifera) ilgili hangisi yanlıştır?",
+     "o": [
+      "Gerçek dokuları yoktur.",
+      "Sinir ağı ve knidositlerle av yakalarlar.",
+      "Yakalı hücreler (hoanositler) kamçı hareketiyle su akımı oluşturup besin yakalar.",
+      "Amebositler besin taşır ve iskelet elemanları üretebilir.",
+      "Çoğu hermafrodittir ve filtreyle beslenir."
+     ],
+     "a": 1,
+     "e": "Süngerlerde sinir ve kas dokusu yoktur; knidositler ve sinir ağı sölenterlere (Cnidaria) özgüdür, bu nedenle verilen ifade yanlıştır. Süngerler gerçek doku taşımayan, hoanositlerin kamçılarıyla oluşturduğu su akımından besin süzen hayvanlardır. Amebositler besin dağıtır ve spikül üretebilir; çoğu tür hermafrodittir. Hoanositlerin choanoflagellatlara benzerliği hayvanların kökenine işaret eder.",
+     "l": 1,
+     "k": "Porifera (Campbell Biology, omurgasızlar)"
+    },
+    {
+     "q": "Aşağıdaki özelliklerden hangisi sölenterlere (Cnidaria) özgüdür?",
+     "o": [
+      "Su damar sistemi ve tüp ayaklar",
+      "Manto ve radula",
+      "Kitin dış iskelet ve eklemli üyeler",
+      "Avı felç eden nematosist içeren knidositler",
+      "Alev hücreli boşaltım sistemi"
+     ],
+     "a": 3,
+     "e": "Sölenterler (hidra, denizanası, mercan, deniz şakayığı) dokunaçlarındaki knidositlerin içindeki nematosistlerle avlarını yakalayıp felç eder; şube adını bu hücrelerden alır. Su damar sistemi derisidikenlilere, manto ve radula yumuşakçalara, kitin dış iskelet ve eklemli üyeler eklembacaklılara, alev hücreli boşaltım ise yassı solucanlara aittir.",
+     "l": 1,
+     "k": "Cnidaria (Campbell Biology)"
+    },
+    {
+     "q": "Halkalı solucanlarla (Annelida) ilgili;\nI. Vücut segmentlere ayrılmıştır ve gerçek sölom bulunur.\nII. Dolaşım sistemi kapalıdır.\nIII. Boşaltım her segmentte bulunan metanefridyumlarla sağlanır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Halkalı solucanlarda vücut ve iç organlar segmentlere tekrarlanarak dizilmiştir ve gerçek sölom bulunur (I). Toprak solucanında kan, kalp işlevi gören kasılabilir damarlar ve kılcallardan oluşan kapalı bir sistemde dolaşır (II). Her segmentte bir çift metanefridyum, sölom sıvısından atıkları süzerek dışarı atar (III). Üç ifade de doğrudur; alev hücreleri ise yassı solucanlara özgüdür.",
+     "l": 3,
+     "k": "Annelida (Campbell Biology)"
+    },
+    {
+     "q": "Yumuşakçaların (Mollusca) dolaşım sistemiyle ilgili hangisi doğrudur?",
+     "o": [
+      "Tüm yumuşakçalarda dolaşım sistemi kapalıdır.",
+      "Yumuşakçalarda dolaşım sistemi yoktur.",
+      "Yumuşakçaların çoğunda açık dolaşım görülür; aktif avcı kafadanbacaklılarda (ahtapot, kalamar) dolaşım kapalıdır.",
+      "Yalnız salyangozlarda kapalı dolaşım vardır.",
+      "Kafadanbacaklılarda açık, midyelerde kapalı dolaşım vardır."
+     ],
+     "a": 2,
+     "e": "Yumuşakçaların çoğunda hemolenf, iç organları çevreleyen boşluklara (hemosöl) açılır; dolaşım açıktır. Hızlı hareket eden ve yüksek metabolizmalı kafadanbacaklılarda ise kan damarlar içinde dolaşır; bu kapalı sistem daha verimli oksijen taşınmasını sağlar. Midye ve salyangozlarda dolaşım açıktır; çeldiriciler bu iki grubu ters eşleştirmektedir.",
+     "l": 2,
+     "k": "Mollusca (Campbell Biology)"
+    },
+    {
+     "q": "Böceklerde boşaltım ve solunumu sağlayan yapılar sırasıyla hangisinde doğru verilmiştir?",
+     "o": [
+      "Malpighi tüpleri – trake sistemi",
+      "Nefridyum – solungaç",
+      "Alev hücreleri – deri",
+      "Böbrek – akciğer",
+      "Yeşil bez – kitapsı akciğer"
+     ],
+     "a": 0,
+     "e": "Böceklerde boşaltım, hemolenften atıkları alıp sindirim kanalına aktaran Malpighi tüpleriyle; solunum ise havayı stigmalardan doğrudan dokulara ileten dallanmış trake sistemiyle gerçekleşir. Bu nedenle böceklerde kan oksijen taşımada önemli rol oynamaz. Nefridyum halkalılara, alev hücreleri yassı solucanlara özgüdür; kitapsı akciğer örümceklerde, yeşil bez kabuklularda bulunur.",
+     "l": 1,
+     "k": "Arthropoda: böcekler (Campbell Biology)"
+    },
+    {
+     "q": "Derisidikenlilerle (Echinodermata) ilgili hangisi yanlıştır?",
+     "o": [
+      "Tüp ayaklarla çalışan su damar sistemleri vardır.",
+      "Kordalılardan çok eklembacaklılarla yakın akrabadırlar.",
+      "Erişkinleri çoğunlukla beşli radyal simetri gösterir, larvaları bilateraldir.",
+      "Deuterostom gelişim gösterirler.",
+      "Deri altında kalkerli plakalardan oluşan bir iç iskelet bulunur."
+     ],
+     "a": 1,
+     "e": "Derisidikenliler deuterostom gelişim gösterir ve kordalılarla birlikte Deuterostomia kladında yer alır; eklembacaklılar ise protostomdur. Bu nedenle verilen ifade yanlıştır. Su damar sistemi ve tüp ayaklar hareket, beslenme ve gaz alışverişini sağlar; erişkin beşli radyal simetri sonradan kazanılmıştır, larva bilateraldir. Kalkerli plakalar mezodermden kökenli bir iç iskelettir.",
+     "l": 3,
+     "k": "Echinodermata (Campbell Biology)"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kordalıların (Chordata) dört temel özelliğinden biri değildir?",
+     "o": [
+      "Notokord",
+      "Dorsal ve içi boş sinir kordonu",
+      "Yutak yarıkları ya da yarıkları",
+      "Kemikten yapılmış omurga",
+      "Anüs sonrası kas yapılı kuyruk"
+     ],
+     "a": 3,
+     "e": "Kordalıların dört temel özelliği notokord, dorsal içi boş sinir kordonu, yutak yarıkları ve anüs sonrası kuyruktur; bu özellikler en azından embriyonik dönemde bulunur. Omurga yalnız omurgalılara özgüdür; kordalılar arasında omurgası bulunmayan neşterbalığı (Cephalochordata) ve tulumlular (Urochordata) da vardır. Köpek balıklarında omurga kıkırdaktandır, dolayısıyla kemikten omurga ölçütü omurgalılar için bile geneldir.",
+     "l": 1,
+     "k": "Chordata (Campbell Biology, omurgalılar)"
+    },
+    {
+     "q": "Amniyotik yumurtayla ilgili hangisi doğrudur?",
+     "o": [
+      "Amniyon, koryon, allantois ve vitellus kesesi zarları embriyonun karada suya bağımlı olmadan gelişmesini sağlar.",
+      "Kurbağalar ve semenderler amniyottur.",
+      "Amniyotik yumurta yalnız kuşlarda bulunur.",
+      "Memelilerde amniyon zarı bulunmaz.",
+      "Allantois yalnız besin depolar."
+     ],
+     "a": 0,
+     "e": "Amniyotik yumurta sürüngenler (kuşlar dahil) ve memelilerden oluşan amniyot kladının sinapomorfisidir; amniyon embriyoyu sıvı içinde korur, koryon gaz alışverişini, allantois atık depolamayı ve gaz alışverişini, vitellus kesesi besin sağlamayı üstlenir. Amfibiler amniyot değildir ve yumurtalarını suya bırakır. Plasentalı memelilerde de bu zarlar bulunur ve plasenta oluşumuna katılır.",
+     "l": 2,
+     "k": "Amniyotlar ve amniyotik yumurta (Campbell Biology)"
+    },
+    {
+     "q": "Bir öğretmen öğrencilerinin \"Mantarlar yerden çıktığı ve hareket etmediği için bitkidir.\" dediğini belirliyor. Bu kavram yanılgısını gidermeye en uygun yaklaşım hangisidir?",
+     "o": [
+      "Mantarların yenebilir türlerini ezberletmek",
+      "Mantarları bitkilerle aynı ünitede, aynı başlık altında anlatmak",
+      "Mantar ve bitki hücrelerinin çeper bileşimi (kitin-selüloz), beslenme biçimi (emilim-fotosentez) ve depo maddesi (glikojen-nişasta) karşılaştırmasını içeren bir tablo ve mikroskop incelemesi yaptırmak",
+      "Konuyu yalnız resimlerle geçmek",
+      "Öğrencilere mantarların bitki olduğunu onaylamak"
+     ],
+     "a": 2,
+     "e": "Öğrencinin yanılgısı, sınıflandırmada görünüş ve hareketsizlik gibi yüzeysel ölçütlere dayanmasından kaynaklanır. Hücre çeperi, beslenme ve depo maddesi karşılaştırması ile mikroskop gözlemi bilişsel çatışma yaratarak ölçütü yapısal ve evrimsel özelliklere kaydırır. Ezber, yalnız resim kullanımı ya da mantarları bitkilerle aynı başlıkta anlatmak yanılgıyı pekiştirir.",
+     "l": 1,
+     "k": "Sınıflandırma öğretiminde kavram yanılgıları; kavramsal değişim (Posner ve ark. 1982)"
+    },
+    {
+     "q": "Bir fen öğretmeni öğrencilerden, sınıfta getirilen yaprak örneklerini \"Yaprak kenarı dişli mi? Evet/Hayır\" gibi ardışık iki seçenekli sorularla ayıracakları bir araç hazırlamalarını istiyor. Bu etkinlikte öğrencilerin hazırladığı araç ve geliştirmesi hedeflenen beceri hangisidir?",
+     "o": [
+      "Kavram haritası – ilişkilendirme",
+      "Venn şeması – karşılaştırma",
+      "Zaman çizelgesi – kronolojik düşünme",
+      "Yapılandırılmış grid – ölçme ve değerlendirme",
+      "Dikotom (ikili) tanı anahtarı – sınıflama ve gözlem becerisi"
+     ],
+     "a": 4,
+     "e": "Ardışık ve birbirini dışlayan iki seçenekli sorularla örnekleri adım adım ayıran araç dikotom tanı anahtarıdır; öğrencilerin gözlenebilir özellikleri seçip ölçüt belirlemesini gerektirdiği için sınıflama ve gözlem becerilerini geliştirir. Kavram haritası kavramlar arası ilişkiyi, Venn şeması ortak ve farklı özellikleri, zaman çizelgesi kronolojiyi gösterir; yapılandırılmış grid ise bir ölçme aracıdır.",
+     "l": 2,
+     "k": "Dikotom anahtar ve bilimsel süreç becerileri (fen öğretimi alanyazını)"
+    },
+    {
+     "q": "Bir öğrenci \"Bakteriler mikroptur; hepsi hastalık yapar, bu yüzden hepsini yok etmeliyiz.\" demektedir. Öğretmenin bu yanılgıyı gidermek için kullanabileceği en güçlü örnek grubu hangisidir?",
+     "o": [
+      "Tetanoz, kolera ve verem etkenleri",
+      "Bağırsak florasının vitamin üretimi ve patojenlere karşı koruması, baklagil köklerindeki azot bağlayan bakteriler ve yoğurt yapımında kullanılan laktik asit bakterileri",
+      "Grip, kızamık ve suçiçeği virüsleri",
+      "Sıtma ve uyku hastalığı etkenleri",
+      "Mantar enfeksiyonları"
+     ],
+     "a": 1,
+     "e": "Yanılgıyı gidermek için öğrencinin genellemesiyle çelişen, günlük yaşamdan tanıdık örnekler gerekir: bağırsak bakterileri vitamin üretir ve patojenlerle rekabet eder, Rhizobium azot döngüsünü sürdürür, laktik asit bakterileri gıda üretiminde kullanılır. Patojen bakteri örnekleri yanılgıyı pekiştirir; virüs, protist ve mantar örnekleri ise bakterilerle ilgili değildir.",
+     "l": 2,
+     "k": "Mikroorganizmalar öğretiminde kavram yanılgıları alanyazını"
+    },
+    {
+     "q": "Bir öğrenci \"Balina suda yaşadığı ve yüzgeçleri olduğu için balıktır; yarasa uçtuğu için kuştur.\" demektedir. Öğretmenin bu yanılgıya yönelik açıklamasında vurgulaması gereken temel ilke hangisidir?",
+     "o": [
+      "Sınıflandırmada yaşam ortamı ve hareket biçimi belirleyicidir.",
+      "Büyük hayvanlar balık, uçan hayvanlar kuştur.",
+      "Sınıflandırma tamamen keyfîdir.",
+      "Modern sınıflandırma ortak atadan kalıtılan yapısal ve moleküler özelliklere dayanır; balina ve yarasa kıl, süt bezleri ve diğer memeli özelliklerini taşır, benzer işlevli yapılar ise analogdur.",
+      "Balina ve yarasa sınıflandırılamaz."
+     ],
+     "a": 3,
+     "e": "Öğrenci, yaşam ortamı ve hareket biçimi gibi yakınsak evrimle benzeşebilen işlevsel özellikleri sınıflandırma ölçütü olarak kullanmaktadır. Balina ve yarasa süt bezleri, kıl, akciğer ve diğer memeli sinapomorfilerine sahiptir; balina yüzgeci ile balık yüzgeci, yarasa kanadı ile kuş kanadı analog yapılardır. Bu açıklama homoloji-analoji ayrımını öğretmek için de fırsat sunar.",
+     "l": 1,
+     "k": "Sınıflandırma ölçütleri ve homoloji-analoji; sınıflandırma kavram yanılgıları"
+    }
+   ]
+  },
+  {
+   "id": "obiy_genetik",
+   "title": "Mendel ve Mendel Dışı Kalıtım, Popülasyon Genetiği",
+   "minutes": 14,
+   "kaynak": "Lisans genel biyoloji ve genetik ders kitapları: Urry ve ark., Campbell Biology (Mendel ve gen kavramı, kalıtımın kromozomal temeli, evrim ve popülasyonlar bölümleri); Klug, Cummings, Spencer ve Palladino, Concepts of Genetics (Mendel genetiği, Mendel genetiğinin genişletilmesi, bağlantı ve kromozom haritalama, popülasyon genetiği); biyoloji eğitiminde kalıtım kavram yanılgıları alanyazını; ÖSYM ÖABT Biyoloji alan bilgisi ve alan eğitimi kapsamı",
+   "summary": [
+    [
+     "Mendel yasaları ve kromozomal temeli",
+     "Ayrılma yasasına göre her bireyin bir karakter için taşıdığı iki alel gamet oluşumunda birbirinden ayrılır; bağımsız dağılım yasasına göre farklı kromozomlardaki gen çiftleri gametlere birbirinden bağımsız dağılır. Ayrılma anafaz I’de homolog kromozomların kutuplara çekilmesine, bağımsız dağılım metafaz I’de homolog çiftlerin rastgele dizilişine karşılık gelir (Sutton-Boveri kromozom kuramı)."
+    ],
+    [
+     "Olasılık kuralları ve çaprazlama",
+     "Bağımsız olayların birlikte gerçekleşme olasılığı çarpılır, ayrık olaylardan birinin gerçekleşme olasılığı toplanır. Çok hibrit çaprazlamada her gen çifti ayrı Punnett karesi gibi ele alınır: n heterozigot gen çifti 2ⁿ gamet, 3ⁿ genotip ve tam baskınlıkta 2ⁿ fenotip verir. Test çaprazlaması bilinmeyen genotipi homozigot çekinikle eşleyerek ortaya koyar; ki-kare testi gözlenen oranın beklenene uyumunu sınar."
+    ],
+    [
+     "Alel etkileşimleri",
+     "Eksik baskınlıkta heterozigot ara fenotip gösterir (F₂ 1:2:1); eş baskınlıkta iki alelin ürünü birlikte görülür (MN, AB kan grubu). Çok alellilikte popülasyonda bir gen için ikiden fazla alel bulunur ama birey en çok iki alel taşır; n alel n(n+1)/2 genotip verir. Homozigot öldürücü alel 2:1 oranı doğurur; penetrans ve ekspresivite genotipin fenotipe yansıma derecesini anlatır."
+    ],
+    [
+     "Gen etkileşimleri",
+     "Epistazide bir genin ürünü başka bir genin fenotipe yansımasını engeller; 9:3:4 (çekinik epistazi), 12:3:1 (baskın epistazi), 9:7 (tamamlayıcı gen) ve 15:1 (eş görevli gen) dihibrit oranlarını değiştirir. Poligenik kalıtımda birçok gen eklemeli etki yapar, fenotip sürekli dağılım gösterir ve n gen çiftinde 2n+1 fenotip sınıfı oluşur. Pleiotropide tek gen birden çok özelliği etkiler."
+    ],
+    [
+     "Bağlı genler ve krossing over",
+     "Aynı kromozomdaki genler birlikte kalıtılma eğilimindedir; tam bağlantıda dihibrit test çaprazlaması yalnız atasal tipleri verir. Profaz I’de homolog kromatitler arasında krossing over rekombinant gametler oluşturur; rekombinant oranı genler arası uzaklıkla artar ama %50’yi geçemez. Cis (AB/ab) ve trans (Ab/aB) dizilim hangi sınıfların atasal olduğunu belirler."
+    ],
+    [
+     "Gen haritalama",
+     "Rekombinasyon frekansının %1’i bir harita birimi ya da santimorgandır (cM); ilk bağlantı haritasını Sturtevant Drosophila’da çıkarmıştır. Üç noktalı test çaprazlamasında en kalabalık iki sınıf atasal, en az iki sınıf çift krossing over sınıfıdır; atasal tiple karşılaştırıldığında yeri değişen gen ortadaki gendir. Gözlenen çift krossing over beklenenden azsa interferans vardır: I = 1 − çakışma katsayısı."
+    ],
+    [
+     "Eşeye bağlı kalıtım",
+     "X’e bağlı çekinik özellik erkeklerde daha sık görülür, hasta erkek alelini tüm kızlarına verir, oğullarına vermez; çapraz kalıtım gösterir. X’e bağlı baskın özellikte hasta babanın tüm kızları hastadır. Y’ye bağlı (holandrik) özellik yalnız babadan oğula geçer. Memeli dişilerde bir X inaktive olarak Barr cisimciğine dönüşür; Barr cisimciği sayısı X sayısının bir eksiğidir."
+    ],
+    [
+     "Soy ağacı analizi",
+     "Fenotipi normal iki ebeveynden hasta çocuk doğuyorsa özellik çekiniktir; hasta bir kız ve normal babası varsa X’e bağlı çekinik olamaz, otozomal çekiniktir. Her kuşakta görülen, hasta çocuğun en az bir ebeveyni hasta olan özellik baskın olma eğilimindedir. Mitokondriyal özellik hasta annenin tüm çocuklarına geçer, hasta babadan geçmez. Eşeye etkili ve eşeye sınırlı özellikler otozomaldir."
+    ],
+    [
+     "Hardy-Weinberg dengesi",
+     "Büyük, rastgele çiftleşen, mutasyon, göç ve seçilimin olmadığı bir popülasyonda alel frekansları kuşaklar boyunca sabit kalır ve genotip frekansları p², 2pq, q² olur (p + q = 1). Çekinik fenotip frekansından q = √(q²) bulunur; X’e bağlı genlerde erkeklerdeki fenotip frekansı doğrudan q’yu verir. Akraba çiftleşmesi alel frekansını değiştirmez, homozigotluğu artırır."
+    ],
+    [
+     "Alan eğitimi",
+     "Kalıtımda en yaygın kavram yanılgıları; gen-alel-özellik karışıklığı, baskın alelin popülasyonda daha sık olduğu ya da daha \"güçlü\" olduğu inancı, Punnett karesindeki oranın kesin sayı sanılması ve kalıtımın kan karışması gibi düşünülmesidir. Mayoz modelleri, boncuk-çorap olasılık etkinlikleri, gerçek soy ağaçları ve simülasyonlar kavramsal değişimi destekler."
+    ]
+   ],
+   "mustKnow": [
+    "n heterozigot gen çifti: 2ⁿ gamet, 3ⁿ genotip, tam baskınlıkta 2ⁿ fenotip; gamet birleşim sayısı 4ⁿ.",
+    "Monohibrit F₂: tam baskınlık 3:1, eksik/eş baskınlık 1:2:1, homozigot letal 2:1.",
+    "n alel için genotip sayısı n(n+1)/2; bunun n tanesi homozigot.",
+    "Epistazi oranları: 9:3:4 çekinik, 12:3:1 baskın, 9:7 tamamlayıcı, 15:1 eş görevli genler.",
+    "Poligenik kalıtımda n gen çifti için 2n+1 fenotip sınıfı; uç fenotip olasılığı (1/4)ⁿ.",
+    "Rekombinasyon frekansı = rekombinant yavru / toplam yavru; %1 = 1 cM; en çok %50.",
+    "Üç noktalı çaprazlamada çift krossing over sınıfında yeri değişen gen ortadadır; I = 1 − (gözlenen ÇKO / beklenen ÇKO).",
+    "X’e bağlı çekinik: hasta baba → tüm kızlar taşıyıcı; taşıyıcı anne → oğulların yarısı hasta.",
+    "Barr cisimciği sayısı = X sayısı − 1 (XXY: 1, XXX: 2, XO: 0).",
+    "Hardy-Weinberg: p² + 2pq + q² = 1; seyrek çekinik hastalıkta taşıyıcı oranı ≈ 2q.",
+    "Normal iki ebeveynin normal çocuğunun taşıyıcı olma olasılığı 2/3’tür (1/2 değil).",
+    "Ki-kare: χ² = Σ(G − B)²/B; serbestlik derecesi sınıf sayısı − 1; 1 sd için kritik değer 3,84."
+   ],
+   "haps": [
+    {
+     "f": "Üç noktalı test çaprazlamasında gen sırası nasıl bulunur?",
+     "b": "En kalabalık iki sınıf atasal, en az iki sınıf çift krossing over (ÇKO). ÇKO sınıfını atasal tiple karşılaştır: yeri değişen tek gen ortadaki gendir.",
+     "hot": true
+    },
+    {
+     "f": "Hardy-Weinberg’de taşıyıcı sıklığını hızlı bulma",
+     "b": "Hasta (aa) oranı q² → q = √(q²), p = 1 − q, taşıyıcı = 2pq. Seyrek hastalıkta 2pq ≈ 2q (1/10 000 → q = 0,01 → yaklaşık 1/50).",
+     "hot": true
+    },
+    {
+     "f": "Epistazi oranlarını nasıl ayırt ederim?",
+     "b": "9:3:4 çekinik epistazi (Labrador), 12:3:1 baskın epistazi (kabak rengi), 9:7 tamamlayıcı gen (iki baskın alel birlikte gerekli), 15:1 eş görevli gen (bir baskın alel yeter)."
+    },
+    {
+     "f": "Eksik baskınlık mı, eş baskınlık mı?",
+     "b": "Eksik: heterozigot ara fenotip (kırmızı × beyaz → pembe aslanağzı). Eş: iki ürün ayrı ayrı görülür (AB kan grubu, MN, kırçıl sığır). İkisinde de F₂ 1:2:1."
+    },
+    {
+     "f": "Soy ağacında X’e bağlı çekinikliği dışlayan durum?",
+     "b": "Hasta bir kızın babası normalse ya da hasta annenin oğlu normalse özellik X’e bağlı çekinik olamaz."
+    },
+    {
+     "f": "Rekombinasyon frekansı neden %50’yi geçmez?",
+     "b": "Uzak genler arasında çok sayıda krossing over olsa da çift sayıdaki olaylar atasal dizilimi geri getirir; çok uzak genler bağımsız dağılan genler gibi %50 rekombinant verir."
+    },
+    {
+     "f": "Barr cisimciği sayısı?",
+     "b": "X sayısı − 1. Normal kadın 1, normal erkek 0, Klinefelter (XXY) 1, Turner (XO) 0, XXX 2."
+    },
+    {
+     "f": "Hardy-Weinberg dengesinin beş koşulu",
+     "b": "Çok büyük popülasyon (sürüklenme yok), rastgele çiftleşme, mutasyon yok, göç (gen akışı) yok, doğal seçilim yok."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Genotipi AaBbCc olan iki birey çaprazlanıyor. Genlerin bağımsız dağıldığı ve tam baskınlık gösterdiği bilindiğine göre yavrulardan aabbcc genotipli olanların beklenen oranı nedir?",
+     "o": [
+      "1/8",
+      "1/16",
+      "1/27",
+      "1/32",
+      "1/64"
+     ],
+     "a": 4,
+     "e": "Her gen çifti ayrı bir monohibrit çaprazlama gibi ele alınır: Aa × Aa çaprazlamasında aa olasılığı 1/4’tür; bağımsız üç olay için olasılıklar çarpılır: (1/4)³ = 1/64 (cevap 1/64). 1/8 değeri gamet olasılığını (1/2)³, 1/32 ise üs hatasını yansıtır; 1/27 hiçbir Mendel oranına karşılık gelmez. Önce her gen çiftini ayrı çözüp sonra çarpmak en güvenli yoldur.",
+     "l": 1,
+     "k": "Mendel’in bağımsız dağılım yasası ve çarpma kuralı (Klug, Concepts of Genetics)"
+    },
+    {
+     "q": "AaBbCcDd genotipli iki birey kendi aralarında çaprazlanırsa dört gen çifti bakımından da heterozigot yavru oluşma olasılığı nedir? (Genler bağımsız dağılmaktadır.)",
+     "o": [
+      "1/4",
+      "1/8",
+      "1/16",
+      "1/256",
+      "81/256"
+     ],
+     "a": 2,
+     "e": "Aa × Aa çaprazlamasında heterozigot (Aa) yavru olasılığı 1/2’dir. Dört bağımsız gen çifti için (1/2)⁴ = 1/16 bulunur (cevap 1/16). 1/256 değeri dört gen bakımından tek bir homozigot genotipin, 81/256 ise dört özellikte de baskın fenotipin (3/4)⁴ olasılığıdır; heterozigot genotip ile baskın fenotip karıştırılmamalıdır.",
+     "l": 2,
+     "k": "Çok hibrit çaprazlama, çarpma kuralı (Klug)"
+    },
+    {
+     "q": "AaBbCc genotipli bir bitki kendileştiriliyor. Genler bağımsız dağılıp tam baskınlık gösterdiğine göre üç özellik bakımından da baskın fenotip gösteren yavruların oranı nedir?",
+     "o": [
+      "1/64",
+      "9/64",
+      "27/64",
+      "37/64",
+      "3/4"
+     ],
+     "a": 2,
+     "e": "Her gen çifti için baskın fenotip olasılığı (AA veya Aa) 3/4’tür. Üç bağımsız özellik için (3/4)³ = 27/64 bulunur (cevap 27/64). 9/64 iki baskın bir çekinik fenotipin tek bir düzenidir; 37/64 ise en az bir çekinik özellik gösterenlerin oranıdır (1 − 27/64). Tamamlayıcı olayla doğrudan olayı karıştırmamak gerekir.",
+     "l": 1,
+     "k": "Çarpma kuralı, tam baskınlık (Campbell Biology, Mendel ve gen kavramı)"
+    },
+    {
+     "q": "Genotipi AaBbCCDdEE olan bir bireyin bu genler bakımından oluşturabileceği farklı gamet çeşidi sayısı kaçtır? (Genler farklı kromozomlardadır.)",
+     "o": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "32"
+     ],
+     "a": 3,
+     "e": "Gamet çeşidi sayısı 2ⁿ ile bulunur; burada n yalnız heterozigot gen çifti sayısıdır. Aa, Bb ve Dd heterozigottur; CC ve EE homozigot olduğundan gamet çeşitliliğine katkı yapmaz. 2³ = 8 (cevap 8). Beş gen çiftinin tümünü saymak 32, yalnız iki çift saymak 4 sonucunu verir; homozigot çiftlerin her gamette aynı aleli taşıdığı unutulmamalıdır.",
+     "l": 1,
+     "k": "Gamet çeşitliliği, bağımsız dağılım (Klug)"
+    },
+    {
+     "q": "Aslanağzı bitkisinde çiçek rengi eksik baskınlık gösterir: kırmızı ve beyaz homozigotların melezi pembedir. İki pembe çiçekli bitkinin çaprazlanmasından 80 yavru elde edildiğine göre beklenen pembe çiçekli yavru sayısı kaçtır?",
+     "o": [
+      "20",
+      "30",
+      "40",
+      "60",
+      "80"
+     ],
+     "a": 2,
+     "e": "Eksik baskınlıkta heterozigot ara fenotip gösterir; pembe × pembe (KB × KB) çaprazlamasında genotip ve fenotip oranı aynıdır: 1 kırmızı : 2 pembe : 1 beyaz. 80 yavrunun yarısı pembe beklenir (cevap 40). 60 değeri tam baskınlıktaki 3:1 oranının yanlışlıkla uygulanmasından, 20 ise tek bir homozigot sınıfın hesaplanmasından doğar.",
+     "l": 1,
+     "k": "Eksik baskınlık (Campbell Biology; Klug, Mendel genetiğinin genişletilmesi)"
+    },
+    {
+     "q": "Aşağıdaki örneklerden hangisi eş baskınlığa (kodominans) örnektir?",
+     "o": [
+      "MN kan grubunda MN bireyin alyuvarlarında hem M hem N antijeninin bulunması",
+      "Pembe çiçekli aslanağzı bitkisi",
+      "Labrador köpeklerinde ee genotipinin sarı renk oluşturması",
+      "Sarı farelerde homozigot bireylerin embriyoda ölmesi",
+      "İnsanda deri renginin çok sayıda genle belirlenmesi"
+     ],
+     "a": 0,
+     "e": "Eş baskınlıkta heterozigot bireyde iki alelin ürünü de ayrı ayrı ve tam olarak görülür; MN bireyde her iki glikoprotein antijeni yüzeyde bulunur. Pembe aslanağzı ara fenotip olduğu için eksik baskınlıktır. Labrador örneği epistazi, sarı fare letal alel, deri rengi ise poligenik kalıtım örneğidir; bunlar başka Mendel dışı kalıtım türleridir.",
+     "l": 1,
+     "k": "Eş baskınlık, MN kan grubu (Klug)"
+    },
+    {
+     "q": "A kan gruplu bir kadın ile B kan gruplu bir erkeğin ilk çocukları 0 kan grubundandır. Bu çiftin doğacak ikinci çocuğunun AB kan gruplu olma olasılığı nedir?",
+     "o": [
+      "0",
+      "1/8",
+      "1/4",
+      "1/2",
+      "3/4"
+     ],
+     "a": 2,
+     "e": "0 kan gruplu çocuk (ii) her iki ebeveynden de i aleli almıştır; bu nedenle anne IAi, baba IBi genotiplidir. IAi × IBi çaprazlamasında IAIB, IAi, IBi ve ii eşit olasılıklıdır; AB çocuk olasılığı 1/4’tür (cevap 1/4). Ebeveynlerin homozigot sanılması yanlışlıkla 0 ya da 1 olasılığına götürür; ilk çocuk ikinci çocuğun olasılığını değiştirmez, yalnız ebeveyn genotipini aydınlatır.",
+     "l": 2,
+     "k": "ABO çok alelliliği ve eş baskınlık (Campbell Biology)"
+    },
+    {
+     "q": "Tavşanlarda kürk rengini belirleyen gen için popülasyonda dört alel (C, cᶜʰ, cʰ, c) bulunmaktadır. Bu gen bakımından popülasyonda kaç farklı genotip ve bunlardan kaç tanesi heterozigot olabilir?",
+     "o": [
+      "4 genotip, 0 heterozigot",
+      "10 genotip, 6 heterozigot",
+      "8 genotip, 4 heterozigot",
+      "10 genotip, 4 heterozigot",
+      "16 genotip, 12 heterozigot"
+     ],
+     "a": 1,
+     "e": "n alelli bir gende genotip sayısı n(n+1)/2’dir: 4·5/2 = 10 genotip (cevap 10 genotip, 6 heterozigot). Bunların n = 4 tanesi homozigot, kalan n(n−1)/2 = 6 tanesi heterozigottur. 16 sonucu Punnett karesindeki tüm kutuların sayılmasından doğar; Ccʰ ile cʰC aynı genotip olduğundan sıralı eşleşmeler ikişer kez sayılmamalıdır.",
+     "l": 3,
+     "k": "Çok alellilik, genotip sayısı (Klug)"
+    },
+    {
+     "q": "Farelerde sarı kürk rengini sağlayan Aʸ aleli, renk bakımından yabani tip alele baskındır ancak homozigot olduğunda embriyonik ölüme yol açar. İki sarı farenin çaprazlanmasından doğan canlı yavruların ne kadarının sarı olması beklenir?",
+     "o": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "2/3",
+      "3/4"
+     ],
+     "a": 3,
+     "e": "Sarı fareler zorunlu olarak AʸA heterozigottur. AʸA × AʸA çaprazlamasında 1 AʸAʸ : 2 AʸA : 1 AA beklenir; AʸAʸ embriyolar öldüğünden canlı yavrular 2 sarı : 1 yabani tiptir ve sarıların oranı 2/3’tür (cevap 2/3). 3/4 değeri ölümcül etkiyi hesaba katmayan klasik 3:1 oranıdır; Aʸ alelinin renk için baskın, öldürücülük için çekinik davrandığı unutulmamalıdır.",
+     "l": 2,
+     "k": "Letal aleller (Cuénot’nun sarı fare çalışmaları; Klug)"
+    },
+    {
+     "q": "Labrador köpeklerinde B (siyah) aleli b (kahverengi) alele baskındır; ancak E geninin çekinik homozigotu (ee) pigmentin kıla birikmesini engelleyerek B genotipinden bağımsız olarak sarı renk oluşturur. BbEe × BbEe çaprazlamasında sarı yavruların beklenen oranı nedir?",
+     "o": [
+      "1/16",
+      "3/16",
+      "1/4",
+      "9/16",
+      "3/4"
+     ],
+     "a": 2,
+     "e": "Çekinik epistazide ee genotipi B geninin etkisini maskeler. Dihibrit oranı 9 B_E_ (siyah) : 3 bbE_ (kahverengi) : 3 B_ee + 1 bbee (sarı) biçimine döner; sarılar 4/16 = 1/4’tür (cevap 1/4). 3/16 yalnız B_ee sınıfını, 1/16 yalnız bbee sınıfını sayar; epistatik gen homozigot çekinik olduğunda alttaki genin genotipi fenotipi değiştirmez.",
+     "l": 2,
+     "k": "Çekinik epistazi 9:3:4 (Campbell Biology; Klug)"
+    },
+    {
+     "q": "Dihibrit çaprazlamada F₂ fenotip oranlarıyla gen etkileşimi türleri aşağıdakilerden hangisinde doğru eşleştirilmiştir?",
+     "o": [
+      "9:7 – Tamamlayıcı gen etkileşimi",
+      "9:7 – Baskın epistazi",
+      "12:3:1 – Tamamlayıcı gen etkileşimi",
+      "15:1 – Çekinik epistazi",
+      "9:3:4 – Eş görevli (duplikat) genler"
+     ],
+     "a": 0,
+     "e": "Tamamlayıcı gen etkileşiminde fenotip için iki genin de en az bir baskın aleli gereklidir; yalnız 9/16 A_B_ bireyler özelliği gösterir, kalan 7/16 göstermez. 12:3:1 baskın epistazi, 9:3:4 çekinik epistazi, 15:1 ise genlerden herhangi birinde tek baskın alelin yettiği eş görevli genler oranıdır. Diğer eşleştirmelerin hepsi bu oranları birbirine karıştırmaktadır.",
+     "l": 3,
+     "k": "Epistazi ve gen etkileşimleri (Bateson ve Punnett, tatlı bezelye; Klug)"
+    },
+    {
+     "q": "Buğday tanesinin rengi, eşit ve eklemeli etki gösteren üç gen çifti tarafından belirlenmektedir. AaBbCc genotipli iki bitki çaprazlandığında yavrularda kaç farklı fenotip sınıfı ortaya çıkar?",
+     "o": [
+      "3",
+      "6",
+      "7",
+      "8",
+      "27"
+     ],
+     "a": 2,
+     "e": "Eklemeli poligenik kalıtımda fenotipi belirleyen, genotipteki etkili (renk veren) alel sayısıdır. Üç gen çiftinde 0’dan 6’ya kadar etkili alel bulunabilir; bu da 2n+1 = 7 fenotip sınıfı demektir (cevap 7). 27 genotip sayısı (3³), 8 ise tam baskınlıktaki fenotip sayısıdır (2³). Poligenik kalıtımda farklı genotipler aynı alel sayısını taşıyorsa aynı fenotipi verir.",
+     "l": 2,
+     "k": "Poligenik (kantitatif) kalıtım, Nilsson-Ehle buğday deneyleri (Klug)"
+    },
+    {
+     "q": "Bir kalıtsal hastalığa ait genotipi taşıyan bireylerin yalnızca %70’inde hastalık belirtileri görülmekte, belirti görülenlerde ise hastalığın şiddeti hafiften ağıra değişmektedir. Bu iki gözlem sırasıyla hangi kavramlarla açıklanır?",
+     "o": [
+      "Pleiotropi – epistazi",
+      "Değişken ekspresivite – eksik penetrans",
+      "Eksik baskınlık – eş baskınlık",
+      "Genomik damgalanma – pleiotropi",
+      "Eksik penetrans – değişken ekspresivite"
+     ],
+     "a": 4,
+     "e": "Penetrans, genotipi taşıyanlardan fenotipi gösterenlerin yüzdesidir; %70 değeri eksik penetransı gösterir. Ekspresivite ise fenotipi gösteren bireylerde özelliğin derecesidir; şiddetin değişmesi değişken ekspresivitedir. Sıranın ters verilmesi en güçlü çeldiricidir. Pleiotropi tek genin çok özelliği etkilemesi, epistazi genler arası maskelenmedir; bunlar gözlemleri açıklamaz.",
+     "l": 2,
+     "k": "Penetrans ve ekspresivite (Klug)"
+    },
+    {
+     "q": "Genotipi AaBb olan bir bireyin aabb ile test çaprazlamasından 410 AaBb, 390 aabb, 95 Aabb ve 105 aaBb yavru elde edilmiştir. Bu sonuca göre A ve B genleri arasındaki uzaklık kaç harita birimidir?",
+     "o": [
+      "10",
+      "20",
+      "25",
+      "40",
+      "50"
+     ],
+     "a": 1,
+     "e": "Atasal sınıflar en kalabalık olanlardır (AaBb ve aabb); dolayısıyla dihibrit birey AB/ab (cis) dizilimlidir. Rekombinant sınıflar Aabb ve aaBb olup toplam 95 + 105 = 200 yavrudur. Rekombinasyon frekansı 200/1000 = 0,20, yani 20 harita birimidir (cevap 20). Bağımsız dağılım olsaydı dört sınıf eşit (%50 rekombinant) olurdu; 10 değeri tek bir rekombinant sınıfın sayılmasından doğar.",
+     "l": 2,
+     "k": "Bağlantı ve rekombinasyon frekansı, Morgan (Klug, bağlantı ve kromozom haritalama)"
+    },
+    {
+     "q": "Üç noktalı test çaprazlamasında 1000 yavru sayılmıştır: ABC 362, abc 356, AbC 10, aBc 8, Abc 52, aBC 50, ABc 84, abC 78. Buna göre gen sırası ile A–B ve B–C arasındaki uzaklıklar hangisinde doğru verilmiştir?",
+     "o": [
+      "A–C–B; 12 ve 18 cM",
+      "B–A–C; 10,2 ve 16,2 cM",
+      "A–B–C; 10,2 ve 16,2 cM",
+      "A–B–C; 12 ve 18 cM",
+      "A–B–C; 13,8 ve 19,8 cM"
+     ],
+     "a": 3,
+     "e": "En kalabalık sınıflar (ABC, abc) atasal, en az olanlar (AbC, aBc) çift krossing overdır; atasala göre yeri değişen B olduğundan B ortadadır. A–B uzaklığı (52 + 50 + 10 + 8)/1000 = 0,12 yani 12 cM; B–C uzaklığı (84 + 78 + 18)/1000 = 0,18 yani 18 cM bulunur (cevap A–B–C; 12 ve 18 cM). Çift krossing over sınıfını eklememek 10,2 ve 16,2 değerlerini verir; ÇKO her iki aralığa da katkı yapar.",
+     "l": 3,
+     "k": "Üç noktalı test çaprazlaması ve haritalama (Klug)"
+    },
+    {
+     "q": "Bir üç noktalı test çaprazlamasında komşu iki aralığın uzaklıkları 12 cM ve 18 cM bulunmuş, 1000 yavrudan 18’inin çift krossing over sınıfında olduğu görülmüştür. Bu bölgedeki interferans değeri yaklaşık kaçtır?",
+     "o": [
+      "0,17",
+      "0,22",
+      "0,50",
+      "0,83",
+      "1,00"
+     ],
+     "a": 0,
+     "e": "Beklenen çift krossing over oranı iki aralığın frekanslarının çarpımıdır: 0,12 × 0,18 = 0,0216; 1000 yavruda 21,6 beklenir. Çakışma katsayısı gözlenen/beklenen = 18/21,6 ≈ 0,83; interferans I = 1 − 0,83 ≈ 0,17’dir (cevap 0,17). 0,83 değeri çakışma katsayısıdır, interferans değildir; ikisinin toplamının 1 olduğu akılda tutulmalıdır.",
+     "l": 3,
+     "k": "Çakışma katsayısı ve interferans (Klug)"
+    },
+    {
+     "q": "Aynı kromozom üzerindeki üç gen arasındaki rekombinasyon frekansları şöyledir: K–L %8, L–M %5, K–M %3. Bu genlerin kromozom üzerindeki sırası hangisidir?",
+     "o": [
+      "K–L–M",
+      "K–M–L",
+      "L–K–M",
+      "M–K–L",
+      "L–M–K ile K–L–M eşdeğerdir"
+     ],
+     "a": 1,
+     "e": "Harita uzaklıkları kısa aralıklarda toplanabilir: en büyük uzaklık (K–L, %8) iki uç geni gösterir ve diğer iki uzaklığın toplamına eşittir (3 + 5 = 8). Buna göre M, K ile L arasındadır ve sıra K–M–L’dir (L–M–K ile aynı dizilim). K–L–M sırası L’yi ortaya koyar; bu durumda K–M uzaklığı 13 olmalıydı. Uzun aralıklarda çift krossing over nedeniyle toplam tam tutmayabilir.",
+     "l": 2,
+     "k": "Bağlantı haritası, Sturtevant (Klug)"
+    },
+    {
+     "q": "Aynı kromozomdaki iki gen arasında gözlenen rekombinant gamet oranının %50’yi geçmemesinin nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Krossing overın yalnızca kardeş kromatitler arasında gerçekleşmesi",
+      "Her mayoz bölünmede genler arasında en fazla bir krossing over olabilmesi",
+      "Bağlı genlerin mayozda hiç ayrılmaması",
+      "Rekombinant gametlerin döllenme yeteneğinin düşük olması",
+      "Bir krossing overın dört kromatitten yalnız ikisini etkilemesi ve çok sayıda olayın atasal dizilimleri de yeniden oluşturması"
+     ],
+     "a": 4,
+     "e": "Krossing over dört kromatit evresinde gerçekleşir ve tek bir olay yalnız iki kardeş olmayan kromatiti etkiler; böylece tek olayda bile gametlerin yarısı atasal kalır. Çok uzak genlerde çift ve daha çok sayıda olay atasal dizilimi geri getirebildiğinden oran %50’de sınırlanır. Kardeş kromatitler arası değişim rekombinant oluşturmaz; bir aralıkta birden çok krossing over olabilir.",
+     "l": 3,
+     "k": "Krossing over mekanizması, dört kromatit evresi (Klug)"
+    },
+    {
+     "q": "Renk körlüğü bakımından taşıyıcı bir kadın ile renkleri normal gören bir erkeğin doğacak bir çocuğunun renk körü bir erkek olma olasılığı nedir?",
+     "o": [
+      "0",
+      "1/8",
+      "1/4",
+      "1/2",
+      "3/4"
+     ],
+     "a": 2,
+     "e": "Anne XᴿXʳ, baba XᴿY genotiplidir. Çocukların cinsiyeti 1/2 olasılıkla erkektir; erkek çocuğun anneden Xʳ alma olasılığı 1/2’dir. \"Renk körü bir erkek çocuk\" iki olayın birlikteliği olduğundan 1/2 × 1/2 = 1/4 bulunur (cevap 1/4). 1/2 değeri \"doğacak oğlun renk körü olma olasılığı\" sorusunun cevabıdır; soru kökündeki koşulu dikkatle okumak gerekir.",
+     "l": 2,
+     "k": "X’e bağlı çekinik kalıtım (Campbell Biology, kalıtımın kromozomal temeli)"
+    },
+    {
+     "q": "Hemofili hastası bir erkek ile hemofili aleli taşımayan bir kadının çocuklarıyla ilgili;\nI. Kızlarının tamamı taşıyıcı olur.\nII. Oğullarının yarısı hemofili hastası olur.\nIII. Kızlarından olacak torunlardan erkeklerin hasta olma olasılığı 1/2’dir.\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Baba Xʰ alelini tüm kızlarına verir, oğullarına ise Y kromozomunu verir; bu nedenle kızların hepsi taşıyıcı, oğulların hepsi sağlıklıdır (II yanlış). Taşıyıcı kızın sağlıklı bir erkekle evliliğinden doğan oğulların yarısı hastadır (III doğru). X’e bağlı çekinik özelliğin kuşak atlayıp dededen toruna geçmesi çapraz kalıtım olarak adlandırılır.",
+     "l": 3,
+     "k": "X’e bağlı çekinik kalıtım, çapraz kalıtım (Klug)"
+    },
+    {
+     "q": "Fenotipi normal bir anne ve babanın kalıtsal bir hastalık gösteren bir kızı ile fenotipi normal bir oğlu vardır. Bu hastalığın kalıtım biçimi için en olası yorum hangisidir?",
+     "o": [
+      "Otozomal çekinik",
+      "Otozomal baskın",
+      "X’e bağlı baskın",
+      "X’e bağlı çekinik",
+      "Y’ye bağlı"
+     ],
+     "a": 0,
+     "e": "Normal ebeveynlerden hasta çocuk doğması özelliğin çekinik olduğunu gösterir; baskın olsaydı ebeveynlerden en az biri hasta olurdu. X’e bağlı çekinik olsaydı hasta kızın babası da Xᵃ taşıyıp hasta olurdu; babası normal olduğundan bu seçenek dışlanır. Y’ye bağlı özellik kızlarda görülmez. Bu nedenle özellik otozomal çekiniktir.",
+     "l": 1,
+     "k": "Soy ağacı analizi (Campbell Biology; Klug)"
+    },
+    {
+     "q": "Bir soy ağacında hastalık her kuşakta görülmekte; hasta babaların bütün kızları hasta, bütün oğulları sağlıklı olmakta; hasta heterozigot annelerin ise çocuklarının yaklaşık yarısı cinsiyet farkı gözetmeksizin hasta olmaktadır. Bu özellik için en uygun kalıtım biçimi hangisidir?",
+     "o": [
+      "Otozomal baskın",
+      "Otozomal çekinik",
+      "X’e bağlı çekinik",
+      "X’e bağlı baskın",
+      "Mitokondriyal"
+     ],
+     "a": 3,
+     "e": "Hasta babanın X kromozomunu tüm kızlarına verip hiçbir oğluna vermemesi X’e bağlı baskın kalıtımın tanı ölçütüdür; her kuşakta görülmesi baskın olduğunu gösterir. Otozomal baskın kalıtımda hasta babanın oğullarının da yarısı hasta olurdu. Mitokondriyal özellik babadan geçmez; X’e bağlı çekinik özellik ise hasta babanın kızlarında yalnız taşıyıcılık oluşturur.",
+     "l": 2,
+     "k": "X’e bağlı baskın kalıtım, soy ağacı (Klug)"
+    },
+    {
+     "q": "Otozomal çekinik bir hastalık bakımından fenotipi normal iki taşıyıcının fenotipi normal kızı, taşıyıcı olduğu bilinen bir erkekle evleniyor. Bu evlilikten doğacak ilk çocuğun hasta olma olasılığı nedir?",
+     "o": [
+      "1/4",
+      "1/6",
+      "1/8",
+      "1/3",
+      "1/12"
+     ],
+     "a": 1,
+     "e": "Aa × Aa çaprazlamasında normal fenotipli çocuklar AA ve Aa’dır (1:2); bu nedenle kızın taşıyıcı olma olasılığı 2/3’tür. Kız Aa ise taşıyıcı eşiyle hasta çocuk olasılığı 1/4’tür. Toplam olasılık 2/3 × 1/4 = 1/6 bulunur (cevap 1/6). 1/8 değeri taşıyıcılık olasılığının yanlışlıkla 1/2 alınmasından doğar; fenotipin normal olduğu bilgisi aa ihtimalini dışarıda bırakır.",
+     "l": 3,
+     "k": "Koşullu olasılık, soy ağacı riski (Klug)"
+    },
+    {
+     "q": "Y kromozomu üzerinde X’te karşılığı bulunmayan bölgede yer alan bir genin kalıtımıyla ilgili hangisi yanlıştır?",
+     "o": [
+      "Özellik yalnızca erkeklerde görülür.",
+      "Hasta bir erkeğin bütün oğulları hastadır.",
+      "Özellik bakımından erkekler hemizigottur.",
+      "Soy ağacında babadan oğula kesintisiz bir aktarım görülür.",
+      "Taşıyıcı dişiler özelliği oğullarının yarısına aktarır."
+     ],
+     "a": 4,
+     "e": "Y’ye bağlı (holandrik) genler yalnız Y kromozomunda bulunduğundan dişilerde hiç bulunmaz; dolayısıyla taşıyıcı dişi kavramı bu kalıtım için geçersizdir ve yanlış ifade budur. Erkekler bu genler bakımından tek kopya taşır (hemizigot); hasta babanın Y’sini alan tüm oğullar özelliği gösterir. Taşıyıcı anne ve oğulların yarısı ifadesi X’e bağlı çekinik kalıtıma aittir.",
+     "l": 1,
+     "k": "Y’ye bağlı kalıtım (Campbell Biology)"
+    },
+    {
+     "q": "İnsanda kalıtsal kelliğe ilişkin alel heterozigot erkeklerde kelliğe yol açtığı hâlde heterozigot kadınlarda kellik oluşturmaz. Bu kalıtım biçimi ve genin konumu için hangisi doğrudur?",
+     "o": [
+      "Eşeye bağlı; gen X kromozomundadır.",
+      "Eşeye sınırlı; gen Y kromozomundadır.",
+      "Mitokondriyal; gen anneden aktarılır.",
+      "Eşeye etkili; gen otozomdadır ve ifadesi hormon ortamından etkilenir.",
+      "Genomik damgalanma; alelin hangi ebeveynden geldiği belirleyicidir."
+     ],
+     "a": 3,
+     "e": "Eşeye etkili (sex-influenced) özelliklerde gen otozomdadır; heterozigotta baskınlık ilişkisi cinsiyete göre değişir, erkekte testosteron ortamında baskın, kadında çekinik davranır. Eşeye sınırlı özellik yalnız bir cinsiyette ortaya çıkar (süt verimi gibi). X’e bağlı genlerin otozomal genlerden farkı hemizigotluktur; burada her iki cinsiyet iki kopya taşımaktadır.",
+     "l": 2,
+     "k": "Eşeye etkili ve eşeye sınırlı özellikler (Klug)"
+    },
+    {
+     "q": "Mitokondriyal DNA’daki bir mutasyondan kaynaklanan kalıtsal bir hastalıkla ilgili aşağıdakilerden hangisi beklenir?",
+     "o": [
+      "Hasta annenin bütün çocukları mutant mitokondri taşır.",
+      "Hasta babanın bütün çocukları hastadır.",
+      "Hastalık yalnızca erkeklerde görülür.",
+      "Hasta erkeklerin kızları taşıyıcı olur.",
+      "Hastalık Mendel’in 3:1 oranına uyar."
+     ],
+     "a": 0,
+     "e": "Zigottaki mitokondrilerin neredeyse tamamı yumurta sitoplazmasından gelir; bu nedenle mitokondriyal özellikler anneden tüm çocuklara geçer, babadan geçmez. Heteroplazmi nedeniyle belirti şiddeti çocuklar arasında değişebilir. Babadan geçiş, tek cinsiyette görülme ve kızların taşıyıcı olması ise çekirdek genlerine özgü kalıtım biçimleridir; sitoplazmik kalıtım Mendel oranlarına uymaz.",
+     "l": 2,
+     "k": "Sitoplazmik (mitokondriyal) kalıtım (Klug)"
+    },
+    {
+     "q": "Kromozom yapısı 48,XXXY olan bir bireyin vücut hücrelerinin çekirdeklerinde kaç Barr cisimciği gözlenmesi beklenir?",
+     "o": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 2,
+     "e": "Memelilerde X kromozomu doz telafisi için bir X dışındaki tüm X kromozomları inaktive edilerek yoğunlaşır ve Barr cisimciği oluşturur; sayı X sayısının bir eksiğidir. Üç X kromozomu bulunduğundan 3 − 1 = 2 Barr cisimciği gözlenir (cevap 2). Y kromozomu bu sayıya katılmaz; 3 değeri tüm X kromozomlarının inaktive olduğu yanılgısından doğar.",
+     "l": 2,
+     "k": "X inaktivasyonu, Lyon hipotezi (Campbell Biology)"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir popülasyonun Hardy-Weinberg dengesinde kalması için gerekli koşullardan biri değildir?",
+     "o": [
+      "Popülasyonun çok büyük olması",
+      "Bireylerin rastgele çiftleşmesi",
+      "Popülasyonlar arası gen akışının olmaması",
+      "Doğal seçilimin olmaması",
+      "Baskın alelin frekansının çekinik alelden yüksek olması"
+     ],
+     "a": 4,
+     "e": "Hardy-Weinberg dengesi alel frekanslarının değeri hakkında hiçbir koşul öne sürmez; çekinik alel de baskın alelden sık olabilir ve denge yine korunur. Dengenin koşulları büyük popülasyon (sürüklenme olmaması), rastgele çiftleşme, mutasyon ve göç olmaması ile seçilim olmamasıdır. Baskınlığın frekans artışı anlamına geldiği düşüncesi yaygın bir kavram yanılgısıdır.",
+     "l": 1,
+     "k": "Hardy-Weinberg ilkesi (Campbell Biology, popülasyonların evrimi)"
+    },
+    {
+     "q": "Hardy-Weinberg dengesindeki bir popülasyonda çekinik fenotip gösteren bireylerin oranı 0,09’dur. Bu popülasyonda heterozigot bireylerin oranı nedir?",
+     "o": [
+      "0,09",
+      "0,21",
+      "0,30",
+      "0,42",
+      "0,49"
+     ],
+     "a": 3,
+     "e": "Çekinik fenotip yalnız aa bireylerde görülür: q² = 0,09 olduğundan q = 0,3, p = 1 − 0,3 = 0,7 olur. Heterozigot oranı 2pq = 2 × 0,7 × 0,3 = 0,42’dir (cevap 0,42). 0,21 değeri 2 çarpanının unutulmasından, 0,49 ise AA oranının (p²) heterozigotla karıştırılmasından doğar; 0,30 bir genotip değil alel frekansıdır.",
+     "l": 1,
+     "k": "Hardy-Weinberg hesaplaması (Klug, popülasyon genetiği)"
+    },
+    {
+     "q": "Otozomal çekinik bir hastalık, Hardy-Weinberg dengesindeki bir popülasyonda her 10 000 doğumda bir görülmektedir. Bu popülasyonda taşıyıcı (heterozigot) bireylerin oranı yaklaşık olarak hangisidir?",
+     "o": [
+      "1/10 000",
+      "1/5 000",
+      "1/100",
+      "1/50",
+      "1/2"
+     ],
+     "a": 3,
+     "e": "Hasta oranı q² = 1/10 000 olduğundan q = 0,01, p = 0,99 olur. Taşıyıcı oranı 2pq = 2 × 0,99 × 0,01 ≈ 0,0198, yani yaklaşık 1/50’dir (cevap 1/50). 1/100 değeri alel frekansıdır; seyrek hastalıklarda taşıyıcıların hastalardan yaklaşık 200 kat fazla olması, çekinik alellerin büyük kısmının heterozigotlarda saklandığını gösterir.",
+     "l": 2,
+     "k": "Hardy-Weinberg, seyrek çekinik hastalıklarda taşıyıcı sıklığı (Klug)"
+    },
+    {
+     "q": "1000 bireylik bir popülasyonda genotip sayıları AA 400, Aa 400, aa 200 olarak belirlenmiştir. Bu popülasyonla ilgili hangisi doğrudur?",
+     "o": [
+      "A alelinin frekansı 0,4’tür ve popülasyon dengededir.",
+      "A alelinin frekansı 0,6’dır; heterozigotlar beklenenden azdır, popülasyon Hardy-Weinberg dengesinde değildir.",
+      "A alelinin frekansı 0,6’dır ve popülasyon dengededir.",
+      "A alelinin frekansı 0,5’tir; heterozigotlar beklenenden fazladır.",
+      "Alel frekansı genotip sayılarından hesaplanamaz."
+     ],
+     "a": 1,
+     "e": "Alel sayımıyla p = (2·400 + 400)/2000 = 0,6 ve q = 0,4 bulunur. Dengede beklenen sayılar p² = 360 AA, 2pq = 480 Aa, q² = 160 aa olmalıdır. Gözlenen 400 heterozigot beklenen 480’den azdır; bu durum akraba çiftleşmesi ya da alt popülasyonlara bölünme gibi rastgele olmayan çiftleşmeyi düşündürür. Alel frekansının 0,4 sanılması AA oranının doğrudan p alınmasından kaynaklanır.",
+     "l": 3,
+     "k": "Hardy-Weinberg beklenenleri ve heterozigot eksikliği (Klug)"
+    },
+    {
+     "q": "Dengedeki bir insan popülasyonunda X’e bağlı çekinik renk körlüğü erkeklerin %8’inde görülmektedir. Bu popülasyonda kadınlarda renk körlüğü ve taşıyıcılık oranları sırasıyla nedir?",
+     "o": [
+      "0,0064 ve 0,1472",
+      "0,08 ve 0,92",
+      "0,0064 ve 0,0736",
+      "0,04 ve 0,16",
+      "0,16 ve 0,0064"
+     ],
+     "a": 0,
+     "e": "Erkekler X’e bağlı genler için hemizigot olduğundan erkeklerdeki fenotip frekansı doğrudan alel frekansını verir: q = 0,08, p = 0,92. Kadınlar iki X taşıdığından renk körü kadın oranı q² = 0,0064, taşıyıcı oranı 2pq = 2 × 0,92 × 0,08 = 0,1472’dir (cevap 0,0064 ve 0,1472). Erkek oranının karekökünü almak X’e bağlı genlerde yapılan tipik hatadır.",
+     "l": 3,
+     "k": "X’e bağlı genlerde Hardy-Weinberg (Klug)"
+    },
+    {
+     "q": "500 kişilik bir toplulukta MN kan grubu dağılımı şöyledir: MM 180, MN 240, NN 80. M alelinin frekansı nedir?",
+     "o": [
+      "0,36",
+      "0,48",
+      "0,50",
+      "0,60",
+      "0,64"
+     ],
+     "a": 3,
+     "e": "Eş baskın alellerde fenotip genotipi doğrudan gösterdiği için alel sayımı yapılır: M alel sayısı 2·180 + 240 = 600, toplam alel 1000; p = 0,60 olur (cevap 0,60). 0,36 değeri MM oranıdır (180/500), 0,48 ise MN oranıdır. Hesaplanan p ile beklenen dağılım (180, 240, 80) gözlenenle aynı olduğundan topluluk bu gen bakımından dengededir.",
+     "l": 1,
+     "k": "Eş baskın alellerde alel frekansı (Klug)"
+    },
+    {
+     "q": "ABO kan grubu bakımından dengedeki bir popülasyonda alel frekansları Iᴬ = 0,3, Iᴮ = 0,1 ve i = 0,6’dır. Bu popülasyonda A kan gruplu bireylerin beklenen oranı nedir?",
+     "o": [
+      "0,09",
+      "0,30",
+      "0,36",
+      "0,45",
+      "0,54"
+     ],
+     "a": 3,
+     "e": "Üç alelli sistemde (p + q + r)² açılımı kullanılır. A kan grubu IᴬIᴬ ve Iᴬi genotiplerini kapsar: p² + 2pr = 0,09 + 2 × 0,3 × 0,6 = 0,09 + 0,36 = 0,45 (cevap 0,45). 0,09 yalnız homozigot A’yı, 0,36 yalnız heterozigot A’yı (aynı zamanda 0 grubu r² değerini) verir. Bu dağılımda B = 0,13, AB = 0,06, 0 = 0,36’dır; toplam 1 eder.",
+     "l": 3,
+     "k": "Çok alelli genlerde Hardy-Weinberg (Klug)"
+    },
+    {
+     "q": "Bir yetiştirici, q = 0,5 olan bir hayvan popülasyonunda her kuşak doğan bütün aa bireyleri üremeden uzaklaştırıyor. Kalan bireyler rastgele çiftleştiğinde bir sonraki kuşakta aa bireylerin beklenen oranı nedir?",
+     "o": [
+      "1/4",
+      "1/6",
+      "1/9",
+      "1/16",
+      "0"
+     ],
+     "a": 2,
+     "e": "Çekinik homozigotlara karşı tam seçilimde yeni alel frekansı q₁ = q₀/(1 + q₀) formülüyle bulunur: 0,5/1,5 = 1/3. Rastgele çiftleşmede aa oranı q₁² = 1/9 olur (cevap 1/9). Sonucun 0 sanılması, çekinik alelin heterozigotlarda saklanmaya devam ettiğinin gözden kaçmasıdır; bu nedenle çekinik alele karşı seçilim frekans azaldıkça yavaşlar.",
+     "l": 3,
+     "k": "Seçilim altında alel frekansı değişimi (Klug, popülasyon genetiği)"
+    },
+    {
+     "q": "Akraba çiftleşmesinin yoğun olduğu bir popülasyonda kuşaklar boyunca beklenen değişim hangisidir?",
+     "o": [
+      "Alel frekansları değişir, homozigotluk azalır.",
+      "Alel frekansları değişmez, homozigot genotiplerin oranı artar.",
+      "Heterozigot oranı artar, alel frekansları sabit kalır.",
+      "Yeni aleller ortaya çıkar.",
+      "Çekinik alel popülasyondan hızla silinir."
+     ],
+     "a": 1,
+     "e": "Akraba çiftleşmesi, ortak atadan gelen aynı alellerin bir araya gelme olasılığını artırarak homozigot genotiplerin oranını yükseltir, heterozigotları azaltır; ancak kendi başına alel frekanslarını değiştirmez. Bu nedenle çekinik hastalıkların görülme sıklığı artar. Yeni alel yalnız mutasyonla oluşur; çekinik alelin silinmesi için ayrıca seçilim gerekir.",
+     "l": 2,
+     "k": "Rastgele olmayan çiftleşme, akraba çiftleşmesi (Klug)"
+    },
+    {
+     "q": "Mendel’in bağımsız dağılım ilkesinin hücresel temeli, mayozun hangi olayı ile açıklanır?",
+     "o": [
+      "Profaz I’de sinapsis oluşması",
+      "Anafaz II’de kardeş kromatitlerin ayrılması",
+      "İnterfazda DNA eşlenmesi",
+      "Telofaz II’de sitokinez",
+      "Metafaz I’de homolog çiftlerin ekvatorda birbirinden bağımsız yönelimde dizilmesi"
+     ],
+     "a": 4,
+     "e": "Farklı homolog çiftlerin metafaz I’de ekvator düzlemine hangi yönelimle dizileceği birbirinden bağımsızdır; bu durum farklı kromozomlardaki genlerin gametlere bağımsız dağılmasını sağlar. Alellerin ayrılması (ayrılma yasası) ise anafaz I’de homologların ayrılmasıyla gerçekleşir. Kardeş kromatitlerin ayrılması ve DNA eşlenmesi gen kombinasyonu oluşturmaz.",
+     "l": 1,
+     "k": "Kalıtımın kromozomal temeli, Sutton-Boveri (Campbell Biology)"
+    },
+    {
+     "q": "Bir öğrenci F₂’de 400 bitki sayıp 290 uzun ve 110 kısa boylu bitki bulmuş ve sonucun 3:1 oranına uyup uymadığını ki-kare testi ile sınamak istemiştir. Hesaplanan ki-kare değeri ve yorumu hangisidir? (1 serbestlik derecesi için 0,05 düzeyinde kritik değer 3,84’tür.)",
+     "o": [
+      "0,33; hipotez reddedilir",
+      "1,33; sapma anlamlıdır, hipotez reddedilir",
+      "4,00; hipotez reddedilir",
+      "20,00; hipotez reddedilmez",
+      "1,33; sapma şansla açıklanabilir, 3:1 hipotezi reddedilmez"
+     ],
+     "a": 4,
+     "e": "Beklenen sayılar 300 uzun ve 100 kısadır. χ² = (290 − 300)²/300 + (110 − 100)²/100 = 0,33 + 1,00 ≈ 1,33 bulunur (cevap 1,33). Bu değer 3,84’ten küçük olduğundan gözlenen sapma şansla açıklanabilir ve 3:1 hipotezi reddedilmez. 0,33 yalnız birinci terimdir; 20 ise farkların kare alınmadan toplanmasından doğar.",
+     "l": 3,
+     "k": "Ki-kare uygunluk testi (Klug)"
+    },
+    {
+     "q": "Morgan’ın Drosophila ile yaptığı çalışmalarda beyaz göz mutasyonunun yalnız erkeklerde ortaya çıkan özel dağılımı, aşağıdakilerden hangisinin ilk deneysel kanıtlarından biri olmuştur?",
+     "o": [
+      "DNA’nın kalıtım materyali olduğu",
+      "Genlerin belirli kromozomlar üzerinde yer aldığı",
+      "Genetik kodun üçlü olduğu",
+      "Mitokondrinin kendi DNA’sına sahip olduğu",
+      "Kazanılmış özelliklerin kalıtıldığı"
+     ],
+     "a": 1,
+     "e": "Morgan, beyaz göz alelinin kalıtımının X kromozomunun kalıtımıyla birebir örtüştüğünü göstererek belirli bir genin belirli bir kromozomda bulunduğunu ilk kez deneysel olarak ortaya koydu ve kromozom kuramını destekledi. DNA’nın kalıtım materyali olduğu Avery ve Hershey-Chase deneyleriyle, kodun üçlü yapısı Crick ve arkadaşlarının çalışmalarıyla gösterilmiştir.",
+     "l": 1,
+     "k": "Morgan ve X’e bağlı kalıtım (Campbell Biology)"
+    },
+    {
+     "q": "Rh⁻ bir anne ile Rh⁺ heterozigot bir babanın doğacak çocuğunun Rh⁺ olma olasılığı nedir?",
+     "o": [
+      "0",
+      "1/4",
+      "1/2",
+      "3/4",
+      "1"
+     ],
+     "a": 2,
+     "e": "Rh⁺ özelliği basit baskın kalıtılır. Anne rr, baba Rr olduğundan çaprazlama Rr × rr biçiminde bir test çaprazlamasıdır; çocukların yarısı Rr (Rh⁺), yarısı rr (Rh⁻) olur (cevap 1/2). 3/4 değeri iki heterozigotun çaprazlamasına aittir. Rh⁺ çocuk taşıyan Rh⁻ annede ikinci gebeliklerde yenidoğanın hemolitik hastalığı riski bu nedenle önemlidir.",
+     "l": 1,
+     "k": "Rh sistemi ve test çaprazlaması (Campbell Biology)"
+    },
+    {
+     "q": "Bir öğretmen kalıtım ünitesinde öğrencilerine \"Baskın aleller zamanla popülasyonda yayılır, çekinik aleller ise kaybolur.\" görüşünün doğru olup olmadığını soruyor. Bu görüşü kavramsal değişimle düzeltmek için en uygun etkinlik hangisidir?",
+     "o": [
+      "Polidaktili gibi baskın ama seyrek, O kan grubu gibi çekinik ama yaygın örnekleri verip Hardy-Weinberg simülasyonunda kuşaklar boyunca frekans değişmediğini göstermek",
+      "Baskınlık kavramının tanımını tahtaya yazdırmak",
+      "Öğrencilere Mendel’in yaşam öyküsünü okutmak",
+      "Monohibrit çaprazlama alıştırmalarının sayısını artırmak",
+      "Konuyu bir sonraki üniteye ertelemek"
+     ],
+     "a": 0,
+     "e": "Kavramsal değişim için öğrencinin mevcut fikriyle çelişen, akla yatkın ve verimli kanıtlar sunulmalıdır (Posner ve ark.). Baskın ama nadir, çekinik ama yaygın örnekler ve simülasyonda frekansın değişmemesi bilişsel çatışma yaratır. Tanım yazdırmak ya da aynı tür alıştırmaları çoğaltmak yanılgıyı sorgulatmaz; ertelemek ise yanılgının kalıcılaşmasına yol açar.",
+     "l": 2,
+     "k": "Kalıtımda kavram yanılgıları ve kavramsal değişim modeli (Posner, Strike, Hewson ve Gertzog 1982)"
+    },
+    {
+     "q": "Bir öğrenci \"Gen ve alel aynı şeydir; göz rengi geni mavi ya da kahverengi olur.\" demektedir. Bu ifadedeki kavram yanılgısını gidermeye en çok hizmet eden açıklama hangisidir?",
+     "o": [
+      "Gen bir özelliği belirleyen kalıtım birimidir ve kromozomda belirli bir lokusta bulunur; aleller aynı genin bu lokustaki farklı biçimleridir.",
+      "Alel, DNA’nın tamamına verilen addır.",
+      "Gen yalnız baskın alele, alel yalnız çekinik alele verilen addır.",
+      "Gen proteinle, alel karbonhidratla ilgilidir.",
+      "Alel yalnızca gametlerde, gen yalnızca vücut hücrelerinde bulunur."
+     ],
+     "a": 0,
+     "e": "Gen-alel ayrımı lokus kavramı üzerinden kurulmalıdır: gen belirli bir lokustaki kalıtım birimi, aleller ise o lokustaki farklı DNA dizisi biçimleridir. Baskın-çekinik ayrımı alellerin ilişkisini anlatır, gen-alel ayrımını değil. Gametlerde de vücut hücrelerinde de hem gen hem alel vardır; gametlerde her genin yalnız bir aleli bulunur.",
+     "l": 1,
+     "k": "Gen ve alel kavramları; kalıtım öğretiminde kavram yanılgıları alanyazını"
+    },
+    {
+     "q": "Bir öğretmen mayoz ve kalıtım arasındaki ilişkiyi somutlaştırmak için öğrencilere farklı renkte boncuklarla homolog kromozom modelleri yaptırıyor, alelleri etiketletip modeli mayoz evrelerinde hareket ettirtiyor ve elde edilen gametleri Punnett karesine yerleştirtiyor. Bu etkinliğin öncelikli olarak giderdiği güçlük hangisidir?",
+     "o": [
+      "Öğrencilerin mikroskop kullanamaması",
+      "Öğrencilerin DNA’nın kimyasal yapısını bilmemesi",
+      "Hücre zarındaki taşıma çeşitlerinin karıştırılması",
+      "Ekosistemdeki madde döngülerinin bilinmemesi",
+      "Punnett karesindeki harflerin kromozomlar ve mayozla ilişkilendirilememesi"
+     ],
+     "a": 4,
+     "e": "Alanyazında öğrencilerin Punnett karesini mekanik bir harf oyunu olarak çözdüğü, harflerin kromozom üzerindeki aleller olduğunu ve ayrılmanın mayozda gerçekleştiğini ilişkilendiremediği bildirilir. Boncuk modeliyle alellerin mayozda nasıl ayrıldığını görünür kılmak bu bağlantıyı kurar. Mikroskop, DNA kimyası, zar taşıması ve madde döngüleri bu etkinliğin hedefi değildir.",
+     "l": 2,
+     "k": "Kalıtım öğretiminde modelleme; mayoz-kalıtım ilişkisi kavram yanılgıları"
+    },
+    {
+     "q": "Bir öğrenci \"Aa × Aa çaprazlamasından dört yavru doğarsa kesinlikle üçü baskın, biri çekinik fenotipli olur.\" demektedir. Öğretmenin bu yanılgıya verebileceği en doğru açıklama hangisidir?",
+     "o": [
+      "Öğrenci haklıdır; Mendel oranları her ailede kesin olarak gerçekleşir.",
+      "3:1 oranı her döllenmenin bağımsız bir olasılık olayı olduğunu gösteren beklenen orandır; küçük örneklemde sapma doğaldır ve dört çocuğun hepsi çekinik bile olabilir.",
+      "Oran yalnız bitkiler için geçerlidir, hayvanlarda uygulanmaz.",
+      "Çekinik yavru ancak dördüncü doğumda ortaya çıkar.",
+      "Oran yalnız tek yumurta ikizlerinde geçerlidir."
+     ],
+     "a": 1,
+     "e": "Punnett karesindeki oranlar olasılıktır; her döllenme bağımsız olduğundan önceki doğumlar sonrakini etkilemez ve küçük örneklemlerde gözlenen oran beklenenden sapabilir (dört çocuğun hepsinin çekinik olma olasılığı (1/4)⁴’tür). Büyük örneklemlerde gözlenen oran beklenene yaklaşır. Oranların bitki-hayvan ayrımı ya da doğum sırasıyla ilgisi yoktur.",
+     "l": 2,
+     "k": "Olasılık ve kalıtım; kalıtım kavram yanılgıları alanyazını"
+    },
+    {
+     "q": "Küçük bir adaya yerleşen birkaç bireyden türeyen bir insan topluluğunda, ana popülasyonda çok seyrek olan bir çekinik hastalığın yüksek sıklıkta görülmesi en iyi hangi kavramla açıklanır?",
+     "o": [
+      "Doğal seçilim",
+      "Kurucu etkisi",
+      "Gen akışı",
+      "Heterozigot üstünlüğü",
+      "Mutasyon baskısı"
+     ],
+     "a": 1,
+     "e": "Kurucu etkisi, az sayıda bireyin yeni bir popülasyon kurması sonucu bu bireylerin taşıdığı alellerin rastlantısal olarak ana popülasyondan farklı frekanslarda temsil edilmesidir; genetik sürüklenmenin bir türüdür. Zararlı bir alelin artması seçilimle açıklanamaz. Gen akışı popülasyonları birbirine benzetir; heterozigot üstünlüğü ise orak hücre-sıtma gibi belirli çevresel baskı gerektirir.",
+     "l": 1,
+     "k": "Genetik sürüklenme, kurucu etkisi (Campbell Biology)"
+    },
+    {
+     "q": "Bir kalıtsal özellikle ilgili;\nI. Pleiotropide tek bir gen birden fazla fenotipik özelliği etkiler.\nII. Epistazide aynı genin iki aleli birbirini maskeler.\nIII. Genomik damgalanmada alelin ifadesi hangi ebeveynden geldiğine bağlıdır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Pleiotropi tek genin birçok özelliği etkilemesidir (orak hücre aleli gibi) ve I doğrudur. Genomik damgalanmada bazı genlerin yalnız anneden ya da yalnız babadan gelen kopyası ifade edilir; III doğrudur. Epistazi aynı genin alelleri arasında değil farklı genler arasındaki maskeleme ilişkisidir; aynı genin alelleri arasındaki ilişki baskınlıktır, bu yüzden II yanlıştır.",
+     "l": 3,
+     "k": "Pleiotropi, epistazi, genomik damgalanma (Klug)"
+    },
+    {
+     "q": "Dihibrit bir bireyin (AaBb) test çaprazlamasından elde edilen yavruların %46’sı Aabb, %44’ü aaBb, %5’i AaBb ve %5’i aabb’dir. Bu sonuca göre bireyin alel dizilimi ve genler arası uzaklık hangisidir?",
+     "o": [
+      "Trans (Ab/aB); 10 cM",
+      "Cis (AB/ab); 10 cM",
+      "Trans (Ab/aB); 90 cM",
+      "Cis (AB/ab); 90 cM",
+      "Genler bağımsızdır; 50 cM"
+     ],
+     "a": 0,
+     "e": "En kalabalık sınıflar atasal sınıflardır: Aabb ve aaBb test bireyinden ab aldığına göre dihibrit birey Ab ve aB gametlerini atasal olarak üretmiştir, yani trans (Ab/aB) dizilimlidir. Rekombinantlar AaBb ve aabb olup toplam %10’dur; uzaklık 10 cM’dir (cevap 10). 90 değeri atasal sınıfların rekombinant sanılmasından doğar; rekombinant oranı %50’yi geçemez.",
+     "l": 3,
+     "k": "Cis-trans dizilim ve bağlantı analizi (Klug)"
+    }
+   ]
+  },
+  {
+   "id": "obiy_evrim",
+   "title": "Ekoloji, Evrim ve Canlıların Sınıflandırılması",
+   "minutes": 14,
+   "kaynak": "Lisans genel biyoloji ve ekoloji-evrim ders kitapları: Urry ve ark., Campbell Biology (ekoloji, popülasyon ve topluluk ekolojisi, ekosistemler; evrim mekanizmaları, türleşme, filogeni ve yaşam ağacı bölümleri); Futuyma, Evolution; Begon, Townsend ve Harper, Ecology; evrim ve ekoloji öğretiminde kavram yanılgıları alanyazını; ÖSYM ÖABT Biyoloji ve Fen Bilimleri alan bilgisi ve alan eğitimi kapsamı",
+   "summary": [
+    [
+     "Popülasyon ekolojisi",
+     "Popülasyon büyüklüğü doğum, ölüm, göç ve göçle ayrılmalarla değişir. Kaynak sınırsızken büyüme üsseldir (dN/dt = rN, J eğrisi); taşıma kapasitesi K olan ortamda lojistik büyüme (dN/dt = rN(K − N)/K, S eğrisi) görülür ve en hızlı artış N = K/2’de olur. Yoğunluk işaretle-yeniden yakala yöntemiyle N = M·C/R formülüyle tahmin edilir."
+    ],
+    [
+     "Yaşam öyküsü stratejileri",
+     "r-seçilimli türler kısa ömürlü, çok yavrulu, yavru bakımı az ve değişken ortamlara uyumludur; K-seçilimli türler uzun ömürlü, az yavrulu, yavru bakımı yüksek ve K’ye yakın yoğunlukta yaşar. Tip I hayatta kalma eğrisinde ölüm yaşlılıkta, tip II’de her yaşta sabit, tip III’te erken yaşta yoğundur. Net üreme oranı R₀ = Σlₓmₓ değerinin 1’den büyük olması popülasyonun büyüdüğünü gösterir."
+    ],
+    [
+     "Topluluk ekolojisi",
+     "Temel niş bir türün kullanabileceği tüm koşulları, gerçekleşmiş niş rekabet gibi etkileşimler altında kullandığı bölümü anlatır. Gause’un rekabetçi dışlama ilkesine göre aynı sınırlı kaynağı aynı biçimde kullanan iki tür sürekli bir arada yaşayamaz; kaynak paylaşımı ve karakter ayrışması bir arada yaşamayı sağlar. Anahtar türler sayılarına oranla toplulukta çok büyük etki yapar."
+    ],
+    [
+     "Türler arası etkileşimler ve süksesyon",
+     "Rekabet (−/−), predasyon ve parazitlik (+/−), mutualizm (+/+) ve kommensalizm (+/0) temel etkileşimlerdir. Birincil süksesyon toprağı olmayan çıplak yüzeyde öncü liken ve yosunlarla, ikincil süksesyon toprağı korunmuş bozulmuş alanda başlar. Tür çeşitliliği tür zenginliği ve göreli bolluk (eşitlik) ile ölçülür; Simpson indeksi 1 − Σpᵢ² ile hesaplanır."
+    ],
+    [
+     "Ekosistemde enerji akışı",
+     "Enerji ekosistemde tek yönlü akar, madde döngüsel olarak kullanılır. Brüt birincil üretimden üreticilerin solunumu çıkarılınca net birincil üretim bulunur. Bir trofik düzeyden ötekine aktarılan enerji ortalama %10 kadardır; bu nedenle besin zincirleri kısadır ve enerji piramidi hiçbir zaman ters dönmez. Kalıcı zehirler ise üst trofik düzeylerde birikerek yoğunlaşır (biyolojik büyütme)."
+    ],
+    [
+     "Madde döngüleri",
+     "Karbon fotosentezle organik maddeye bağlanır, solunum, ayrışma ve yanmayla CO₂ olarak atmosfere döner. Azot döngüsünde azot bağlama (N₂ → NH₃), amonifikasyon, nitrifikasyon (NH₄⁺ → NO₂⁻ → NO₃⁻) ve denitrifikasyon (NO₃⁻ → N₂) bakteri ve arkeler tarafından yürütülür. Fosfor döngüsünün belirgin bir atmosferik evresi yoktur; kayaçların aşınmasıyla ekosisteme girer."
+    ],
+    [
+     "Evrimin mekanizmaları",
+     "Doğal seçilim, genetik sürüklenme, gen akışı ve mutasyon popülasyonun alel frekanslarını değiştirir; yalnız doğal seçilim tutarlı biçimde uyumu artırır. Seçilim yönlendirici, dengeleyici ya da bölücü olabilir; cinsel seçilim eşey içi rekabet ve eş seçimiyle ikincil eşey özelliklerini biçimlendirir. Heterozigot üstünlüğü ve frekansa bağlı seçilim genetik çeşitliliği korur."
+    ],
+    [
+     "Türleşme",
+     "Biyolojik tür kavramına göre tür, birbiriyle çiftleşip verimli döl verebilen ve diğer gruplardan üreme bakımından yalıtılmış popülasyonlardır. Zigot öncesi (habitat, zamansal, davranışsal, mekanik, gametik) ve zigot sonrası (melez canlılığının ve verimliliğinin azalması, melez çöküşü) engeller türleri ayırır. Allopatrik türleşme coğrafi yalıtımla, simpatrik türleşme aynı alanda çoğunlukla poliploidi, habitat farklılaşması ya da cinsel seçilimle gerçekleşir."
+    ],
+    [
+     "Makroevrim ve kanıtlar",
+     "Fosil kaydı, homolog yapılar, embriyolojik benzerlikler, körelmiş yapılar, biyocoğrafya ve moleküler diziler ortak atadan türeyişi destekler. Benzer çevrelerde ilgisiz soyların benzer yapılar geliştirmesi yakınsak (konverjan) evrim, tek atadan birçok türün hızla çeşitlenmesi adaptif radyasyondur. Noktalı denge modelinde uzun durağanlık dönemlerini kısa hızlı değişim dönemleri izler."
+    ],
+    [
+     "Filogenetik sınıflandırma ve alan eğitimi",
+     "Kladistik, grupları ortak türemiş karakterlerle (sinapomorfi) tanımlar; monofiletik grup bir ata ve onun tüm soyundan gelenleri kapsar, parafiletik grup bazı soyları dışarıda bırakır. Moleküler saat, nötr değişimlerin yaklaşık sabit hızla birikmesine dayanarak ayrılma zamanını tahmin eder. Evrim öğretiminde ihtiyaçtan doğan değişim, bireyin evrimleşmesi ve kuramın \"tahmin\" olduğu yanılgıları yaygındır."
+    ]
+   ],
+   "mustKnow": [
+    "Üssel büyüme dN/dt = rN; lojistik büyüme dN/dt = rN(K − N)/K; en hızlı artış N = K/2.",
+    "İşaretle-yeniden yakala: N = (ilk işaretlenen × ikinci yakalanan) / ikinci yakalamadaki işaretli.",
+    "R₀ = Σlₓmₓ; R₀ > 1 büyüyen, R₀ = 1 durağan, R₀ < 1 küçülen popülasyon.",
+    "Gause: aynı sınırlı kaynağı aynı biçimde kullanan iki tür sürekli bir arada yaşayamaz; gerçekleşmiş niş temel nişten dardır.",
+    "NPP = GPP − üreticilerin solunumu; trofik düzeyler arası aktarım ortalama %10.",
+    "Enerji piramidi asla ters dönmez; biyokütle (sucul) ve sayı piramidi ters olabilir.",
+    "Nitrifikasyon: NH₄⁺ → NO₂⁻ → NO₃⁻; denitrifikasyon: NO₃⁻ → N₂; azot bağlama: N₂ → NH₃.",
+    "Seçilim türleri: yönlendirici (ortalama kayar), dengeleyici (uçlar elenir), bölücü (iki uç kayırılır).",
+    "Zigot öncesi engeller: habitat, zamansal, davranışsal, mekanik, gametik; zigot sonrası: melez canlılığı/verimliliği düşüklüğü, melez çöküşü.",
+    "Allotetraploit türün kromozom sayısı iki atasal türün diploit sayılarının toplamıdır (2n = 14 ve 2n = 18 → 32).",
+    "Monofiletik: ata + tüm soyu; parafiletik: ata + soyun bir kısmı (ör. geleneksel sürüngenler); polifiletik: farklı atalardan gelenler.",
+    "Homolog yapılar ıraksak, analog yapılar yakınsak evrimin kanıtıdır."
+   ],
+   "haps": [
+    {
+     "f": "Lojistik büyümede popülasyon en hızlı ne zaman artar?",
+     "b": "N = K/2 olduğunda. dN/dt = rN(K − N)/K ifadesi bu noktada en büyük değeri (rK/4) alır; N, K’ye yaklaştıkça artış sıfıra iner.",
+     "hot": true
+    },
+    {
+     "f": "Monofiletik, parafiletik, polifiletik?",
+     "b": "Monofiletik: ortak ata ve tüm soyu (klad). Parafiletik: ortak ata ama bazı soylar dışarıda (kuşlar çıkarılmış sürüngenler). Polifiletik: ortak ata gruba dahil değil (sıcakkanlılar olarak kuş + memeli).",
+     "hot": true
+    },
+    {
+     "f": "İşaretle-yeniden yakala formülü",
+     "b": "N = M·C/R. M: ilk yakalanıp işaretlenen, C: ikinci yakalanan toplam, R: ikinci yakalamadaki işaretli birey sayısı."
+    },
+    {
+     "f": "Azot döngüsünde kim ne yapar?",
+     "b": "Rhizobium, Azotobacter ve siyanobakteriler N₂ bağlar; Nitrosomonas NH₄⁺ → NO₂⁻, Nitrobacter NO₂⁻ → NO₃⁻; Pseudomonas gibi denitrifikasyon bakterileri NO₃⁻ → N₂."
+    },
+    {
+     "f": "Seçilim türlerini grafikte tanıma",
+     "b": "Yönlendirici: eğri bir yöne kayar. Dengeleyici: eğri daralır, ortalama aynı. Bölücü: iki tepe oluşur, ara fenotip azalır."
+    },
+    {
+     "f": "Temel niş ve gerçekleşmiş niş",
+     "b": "Temel niş: türün fizyolojik olarak yaşayabildiği tüm koşullar. Gerçekleşmiş niş: rekabet, predasyon gibi etkileşimler altında fiilen kullandığı bölüm (Connell’in kaya midyesi deneyi)."
+    },
+    {
+     "f": "Allopatrik ve simpatrik türleşme farkı",
+     "b": "Allopatrik: coğrafi engel gen akışını keser. Simpatrik: aynı alanda; bitkilerde poliploidi, hayvanlarda habitat ya da eş seçimi farklılaşması."
+    },
+    {
+     "f": "Moleküler saat nasıl kullanılır?",
+     "b": "Fosille tarihlenmiş bir ayrılma noktası ile fark sayısı kalibre edilir; diğer çiftin fark sayısı orantıyla zamana çevrilir (sabit nötr değişim hızı varsayımı)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir göldeki sazan popülasyonunu tahmin etmek için 60 balık yakalanıp işaretlenerek göle bırakılmıştır. Bir hafta sonra yakalanan 80 balıktan 12’sinin işaretli olduğu görülmüştür. Bu göldeki sazan popülasyonunun tahmini büyüklüğü kaçtır?",
+     "o": [
+      "152",
+      "240",
+      "400",
+      "480",
+      "960"
+     ],
+     "a": 2,
+     "e": "İşaretle-yeniden yakala (Lincoln-Petersen) yönteminde işaretlilerin ikinci örneklemdeki oranının popülasyondaki oranına eşit olduğu varsayılır: 12/80 = 60/N, buradan N = 60 × 80 / 12 = 400 bulunur (cevap 400). 480 değeri 60 × 80 / 10 gibi hatalı bölmeden, 152 ise sayıların toplanmasından doğar. Yöntem işaretin kaybolmaması ve bireylerin rastgele karışması varsayımına dayanır.",
+     "l": 1,
+     "k": "İşaretle-yeniden yakala yöntemi (Campbell Biology, popülasyon ekolojisi)"
+    },
+    {
+     "q": "Lojistik büyüme gösteren bir popülasyonda kişi başına artış hızı r = 0,4/yıl ve taşıma kapasitesi K = 1000 bireydir. Popülasyon 250 birey iken anlık büyüme hızı (dN/dt) yılda kaç bireydir?",
+     "o": [
+      "25",
+      "75",
+      "100",
+      "150",
+      "250"
+     ],
+     "a": 1,
+     "e": "Lojistik modelde dN/dt = rN(K − N)/K’dir: 0,4 × 250 × (1000 − 250)/1000 = 100 × 0,75 = 75 birey/yıl (cevap 75). 100 değeri üssel modelin (rN) uygulanmasından doğar ve ortam direncini yok sayar. Popülasyon K/2 = 500 olduğunda büyüme hızı en yüksek değere (100) ulaşır; N, K’ye yaklaştıkça sıfıra iner.",
+     "l": 3,
+     "k": "Lojistik büyüme modeli (Campbell Biology; Begon ve ark., Ecology)"
+    },
+    {
+     "q": "Taşıma kapasitesi 800 olan bir ortamda lojistik büyüme gösteren bir balık popülasyonundan sürdürülebilir en yüksek ürünün alınabilmesi için popülasyonun yaklaşık hangi büyüklükte tutulması gerekir?",
+     "o": [
+      "80",
+      "200",
+      "400",
+      "600",
+      "800"
+     ],
+     "a": 2,
+     "e": "Lojistik büyümede popülasyonun mutlak artışı K/2 noktasında en yüksektir; bu nedenle balıkçılık yönetiminde popülasyonu K/2 civarında tutup artışı hasat etmek en yüksek sürdürülebilir ürünü verir (cevap 400). Popülasyon K’ye (800) yakın tutulursa artış sıfıra yaklaşır; çok düşük düzeyde (80) tutulursa birey sayısı az olduğu için artış yine küçük kalır.",
+     "l": 2,
+     "k": "Lojistik büyüme ve en yüksek sürdürülebilir ürün (Begon ve ark.)"
+    },
+    {
+     "q": "Aşağıdaki özelliklerden hangisi K-seçilimli türlerin yaşam öyküsü stratejisine uygundur?",
+     "o": [
+      "Kısa yaşam süresi ve erken eşeysel olgunluk",
+      "Çok sayıda küçük yavru üretme",
+      "Değişken ve öngörülemeyen ortamlarda hızlı kolonileşme",
+      "Tip III hayatta kalma eğrisi gösterme",
+      "Yavru bakımının yüksek, yavru sayısının az olması"
+     ],
+     "a": 4,
+     "e": "K-seçilimli türler taşıma kapasitesine yakın yoğunlukta, rekabetin yüksek olduğu kararlı ortamlarda yaşar; az sayıda yavruya büyük yatırım yapar, yavru bakımı yüksektir ve genellikle tip I hayatta kalma eğrisi gösterir. Kısa ömür, erken olgunluk, çok sayıda küçük yavru, hızlı kolonileşme ve erken yaşta yoğun ölüm (tip III) ise r-seçilimli türlerin özellikleridir.",
+     "l": 1,
+     "k": "r ve K seçilimi (MacArthur ve Wilson; Campbell Biology)"
+    },
+    {
+     "q": "Bir kurbağa türünde binlerce yumurtadan yalnızca çok azı erişkinliğe ulaşmakta, erişkinliğe ulaşanların ölüm oranı ise düşük seyretmektedir. Bu türün hayatta kalma eğrisi hangi tiptir ve hangi canlı grubu bu tipe tipik örnektir?",
+     "o": [
+      "Tip I; büyük memeliler",
+      "Tip II; birçok kuş ve küçük memeli",
+      "Tip I; birçok balık ve omurgasız",
+      "Tip III; birçok balık, omurgasız ve bitki",
+      "Tip II; insan"
+     ],
+     "a": 3,
+     "e": "Tip III eğride ölüm oranı yaşamın başında çok yüksektir, erken evreyi atlatan az sayıdaki birey uzun yaşar; çok sayıda yavru üretip bakım yapmayan balıklar, birçok omurgasız ve bitkiler bu tiptedir. Tip I eğride ölüm yaşlılıkta yoğunlaşır (insan, büyük memeliler); tip II eğride ölüm olasılığı yaşamın her döneminde yaklaşık sabittir (birçok kuş, kemirgenler).",
+     "l": 2,
+     "k": "Hayatta kalma eğrileri (Campbell Biology)"
+    },
+    {
+     "q": "Bir böcek türünün yaşam tablosunda 0. yaş sınıfında hayatta kalma oranı (lₓ) 1, 1. yaş sınıfında 0,5, 2. yaş sınıfında 0,2; bu yaş sınıflarında dişi başına doğan dişi yavru sayısı (mₓ) sırasıyla 0, 2 ve 5’tir. Bu popülasyonun net üreme oranı (R₀) ve yorumu hangisidir?",
+     "o": [
+      "2; popülasyon her kuşakta yaklaşık iki katına çıkar",
+      "1; popülasyon durağandır",
+      "3,5; popülasyon küçülmektedir",
+      "7; popülasyon durağandır",
+      "0,7; popülasyon küçülmektedir"
+     ],
+     "a": 0,
+     "e": "Net üreme oranı her yaş sınıfında lₓ ile mₓ çarpılıp toplanarak bulunur: 1 × 0 + 0,5 × 2 + 0,2 × 5 = 0 + 1 + 1 = 2 (cevap 2). R₀ > 1 olduğundan her dişi ömrü boyunca ortalama iki dişi yavru bırakır ve popülasyon kuşak başına yaklaşık iki katına çıkar. 7 değeri mₓ’lerin hayatta kalma oranıyla çarpılmadan toplanmasından doğar.",
+     "l": 3,
+     "k": "Yaşam tablosu ve net üreme oranı (Begon ve ark., Ecology)"
+    },
+    {
+     "q": "Popülasyon büyüklüğünü sınırlayan etkenlerle ilgili;\nI. Bulaşıcı hastalıkların etkisi popülasyon yoğunluğu arttıkça artar.\nII. Ani bir don olayı yoğunluktan bağımsız sınırlayıcı etkendir.\nIII. Besin için iç türsel rekabet yoğunluğa bağlı bir etkendir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Hastalık yayılımı ve iç türsel rekabet bireyler arası temas ve kaynak paylaşımı arttıkça şiddetlenir; bu nedenle yoğunluğa bağlı etkenlerdir ve popülasyonu K çevresinde düzenler. Don, yangın, sel gibi iklimsel ve fiziksel olaylar ise popülasyonun yoğunluğundan bağımsız olarak bireylerin belirli bir oranını öldürür. Üç ifade de doğru olduğundan yalnız bir ya da iki öncülü seçmek eksik kalır.",
+     "l": 2,
+     "k": "Yoğunluğa bağlı ve bağımsız düzenleme (Campbell Biology)"
+    },
+    {
+     "q": "Gause’un iki Paramecium türüyle yaptığı deneylerde türler ayrı kültürlerde iyi büyümüş, aynı kültürde ise bir tür zamanla tamamen yok olmuştur. Bu sonuç en iyi hangi ilkeyle açıklanır?",
+     "o": [
+      "Rekabetçi dışlama ilkesi",
+      "Liebig’in minimum yasası",
+      "Shelford’un tolerans yasası",
+      "Ekolojik süksesyon",
+      "Biyolojik büyütme"
+     ],
+     "a": 0,
+     "e": "Rekabetçi dışlama ilkesine göre aynı sınırlı kaynağı aynı biçimde kullanan iki tür sürekli bir arada yaşayamaz; kaynağı daha verimli kullanan tür diğerini yerel olarak yok eder. Minimum yasası büyümeyi en kıt kaynağın sınırladığını, tolerans yasası her etken için alt ve üst sınır bulunduğunu anlatır; bunlar tek türün çevreyle ilişkisidir. Süksesyon ve biyolojik büyütme bu deneyle ilgili değildir.",
+     "l": 1,
+     "k": "Gause ve rekabetçi dışlama (Campbell Biology)"
+    },
+    {
+     "q": "Connell’in deneyinde Chthamalus kaya midyesi, Balanus’un bulunmadığı kayalarda gelgit bölgesinin alt kısımlarına da yerleşebilmiş; Balanus bulunduğunda yalnız üst kısımlarda yaşamıştır. Bu bulgu hangi kavram çifti ile açıklanır?",
+     "o": [
+      "Ekolojik verim – biyolojik birikim",
+      "Temel niş – gerçekleşmiş niş",
+      "Birincil süksesyon – ikincil süksesyon",
+      "Mutualizm – kommensalizm",
+      "Taşıma kapasitesi – biyotik potansiyel"
+     ],
+     "a": 1,
+     "e": "Chthamalus’un fizyolojik olarak yaşayabildiği tüm alan temel nişini, rakip Balanus varken fiilen kullandığı daha dar alan ise gerçekleşmiş nişini gösterir; rekabet gerçekleşmiş nişi temel nişe göre daraltmıştır. Ekolojik verim ve biyolojik birikim enerji ve madde akışıyla, süksesyon zamanla topluluk değişimiyle ilgilidir; mutualizm ve kommensalizm ise rekabet içermeyen etkileşimlerdir.",
+     "l": 2,
+     "k": "Temel ve gerçekleşmiş niş, Connell deneyi (Campbell Biology)"
+    },
+    {
+     "q": "Paine’in kayalık kıyı çalışmalarında yıldız denizi Pisaster’in deney alanlarından uzaklaştırılmasından sonra midyeler alanı kaplamış ve topluluktaki tür sayısı belirgin biçimde azalmıştır. Pisaster bu toplulukta hangi rolü üstlenmektedir?",
+     "o": [
+      "Öncü tür",
+      "Baskın tür",
+      "İstilacı tür",
+      "Anahtar tür",
+      "Gösterge tür"
+     ],
+     "a": 3,
+     "e": "Anahtar tür, sayıca az olmasına karşın topluluk yapısı üzerinde orantısız büyük etkisi olan türdür; Pisaster rekabette üstün olan midyeleri avlayarak diğer türlere yer açar ve çeşitliliği korur. Baskın tür sayıca ya da biyokütlece en bol türdür (burada midyeler olurdu). Öncü tür süksesyonu başlatan, istilacı tür dışarıdan gelip yayılan, gösterge tür ise çevresel koşulları yansıtan türdür.",
+     "l": 2,
+     "k": "Anahtar tür ve üstten kontrol (Paine 1966; Campbell Biology)"
+    },
+    {
+     "q": "Volkanik bir patlamadan sonra soğumuş lav üzerinde ve terk edilmiş bir tarım arazisinde gerçekleşen süksesyonla ilgili hangisi doğrudur?",
+     "o": [
+      "Lav üzerinde birincil süksesyon liken ve yosunlarla başlar; tarım arazisinde toprak bulunduğu için ikincil süksesyon daha hızlı ilerler.",
+      "Her ikisi de birincil süksesyondur.",
+      "Lav üzerinde ikincil, tarım arazisinde birincil süksesyon gerçekleşir.",
+      "Tarım arazisinde süksesyon toprak oluşumuyla başlamak zorundadır.",
+      "Süksesyon yalnız karasal ekosistemlerde gerçekleşir."
+     ],
+     "a": 0,
+     "e": "Birincil süksesyon daha önce canlı ve toprak bulunmayan yüzeyde başlar; öncü likenler ve yosunlar kayayı aşındırıp toprak oluşumunu başlatır. İkincil süksesyon, topluluğu bozulmuş ama toprağı korunmuş alanlarda gerçekleşir; tohum bankası ve toprak bulunduğundan çok daha hızlıdır. Toprak oluşumuyla başlama koşulu birincil süksesyona aittir; süksesyon sucul ortamlarda da görülür.",
+     "l": 1,
+     "k": "Ekolojik süksesyon (Campbell Biology)"
+    },
+    {
+     "q": "İki toplulukta üçer tür bulunmaktadır. I. toplulukta türlerin göreli bollukları 0,5; 0,3; 0,2, II. toplulukta 0,9; 0,05; 0,05’tir. Simpson çeşitlilik indeksine (1 − Σpᵢ²) göre hangisi doğrudur?",
+     "o": [
+      "I: 0,38; II: 0,82; II. topluluk daha çeşitlidir",
+      "I ve II eşit çeşitliliktedir; çünkü tür sayıları aynıdır",
+      "I: 0,62; II: 0,19; I. topluluk daha çeşitlidir",
+      "I: 0,62; II: 0,82; II. topluluk daha çeşitlidir",
+      "I: 0,19; II: 0,62; II. topluluk daha çeşitlidir"
+     ],
+     "a": 2,
+     "e": "I. toplulukta Σpᵢ² = 0,25 + 0,09 + 0,04 = 0,38, indeks 1 − 0,38 = 0,62’dir; II. toplulukta Σpᵢ² = 0,81 + 0,0025 + 0,0025 ≈ 0,815, indeks ≈ 0,19’dur (cevap I: 0,62; II: 0,19). Tür zenginliği eşit olsa da I. toplulukta bolluklar daha eşit dağıldığından çeşitlilik yüksektir. Σpᵢ² değerini indeksin kendisi sanmak sonucu ters çevirir.",
+     "l": 3,
+     "k": "Tür çeşitliliği ve Simpson indeksi (Begon ve ark.)"
+    },
+    {
+     "q": "Bir ekosistemde üreticilerin net birincil üretimi 20 000 kJ/m²’dir. Trofik düzeyler arasında %10’luk aktarım varsayıldığında ikincil tüketicilere (üçüncü trofik düzey) ulaşan enerji kaç kJ/m² olur?",
+     "o": [
+      "20",
+      "200",
+      "2000",
+      "6000",
+      "18 000"
+     ],
+     "a": 1,
+     "e": "Enerjinin yaklaşık %10’u bir sonraki trofik düzeye aktarılır: birincil tüketiciler 20 000 × 0,1 = 2000, ikincil tüketiciler 2000 × 0,1 = 200 kJ/m² alır (cevap 200). 2000 değeri birincil tüketicilere aittir; 20 değeri üçüncül tüketicilere ulaşan enerjidir. Kalan enerji solunumla ısı olarak kaybolur, sindirilemeyen kısım ayrıştırıcılara gider; enerji geri dönmez.",
+     "l": 1,
+     "k": "Ekolojik verim ve %10 kuralı (Lindeman; Campbell Biology)"
+    },
+    {
+     "q": "Bir orman ekosisteminde brüt birincil üretim 1200 g C/m²·yıl, üreticilerin solunumla harcadığı miktar 500 g C/m²·yıl’dır. Bu ekosistemin net birincil üretimi kaç g C/m²·yıl’dır?",
+     "o": [
+      "500",
+      "700",
+      "1200",
+      "1700",
+      "2400"
+     ],
+     "a": 1,
+     "e": "Net birincil üretim (NPP), brüt birincil üretimden (GPP) üreticilerin kendi solunumunda harcadığı miktarın çıkarılmasıyla bulunur: 1200 − 500 = 700 g C/m²·yıl (cevap 700). NPP, tüketicilerin ve ayrıştırıcıların kullanabileceği organik madde miktarını gösterir. 1700 değeri solunumun eklenmesinden doğar; brüt üretim zaten solunuma harcanan kısmı da içerir.",
+     "l": 1,
+     "k": "Birincil üretim (Campbell Biology, ekosistemler)"
+    },
+    {
+     "q": "Açık okyanusta herhangi bir anda ölçülen fitoplankton biyokütlesinin zooplankton biyokütlesinden az olmasına rağmen ekosistemin sürmesinin nedeni hangisidir?",
+     "o": [
+      "Zooplanktonun fotosentez yapması",
+      "Enerjinin üst trofik düzeylerden alt düzeylere geri akması",
+      "Okyanusta enerji piramidinin ters olması",
+      "Fitoplanktonun çok hızlı çoğalıp tüketilmesi; yani biyokütle az olsa da üretim hızının yüksek olması",
+      "Zooplanktonun yalnız ayrıştırıcılarla beslenmesi"
+     ],
+     "a": 3,
+     "e": "Biyokütle piramidi bir andaki stoku gösterir; fitoplankton çok hızlı bölündüğü ve hızla tüketildiği için anlık biyokütlesi küçük, birim zamandaki üretimi ise büyüktür. Bu yüzden sucul ekosistemlerde biyokütle piramidi ters olabilir. Enerji piramidi birim zamandaki akışı gösterdiği için asla ters dönmez; enerji geri akmaz ve zooplankton fotosentez yapmaz.",
+     "l": 2,
+     "k": "Ekolojik piramitler (Campbell Biology)"
+    },
+    {
+     "q": "Azot döngüsünde yer alan süreçler ve bu süreçleri gerçekleştiren canlılar aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+     "o": [
+      "Azot bağlama – Nitrobacter",
+      "Denitrifikasyon – Rhizobium",
+      "Amonifikasyon – Baklagil kök hücreleri",
+      "Nitrifikasyon (NO₂⁻ → NO₃⁻) – Azotobacter",
+      "Nitrifikasyon (NH₄⁺ → NO₂⁻) – Nitrosomonas"
+     ],
+     "a": 4,
+     "e": "Nitrosomonas kemoototrof bir bakteri olarak amonyumu nitrite yükseltger; Nitrobacter ise nitriti nitrata çevirir. Rhizobium ve serbest yaşayan Azotobacter azot bağlar; denitrifikasyonu Pseudomonas gibi anaerobik koşullarda nitratı solunumda kullanan bakteriler yapar. Amonifikasyonu ayrıştırıcı bakteri ve mantarlar gerçekleştirir, bitki kök hücreleri değil.",
+     "l": 2,
+     "k": "Azot döngüsü (Campbell Biology; Begon ve ark.)"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi fosfor döngüsünü karbon ve azot döngülerinden ayıran temel özelliktir?",
+     "o": [
+      "Canlılara hiç girmemesi",
+      "Yalnız bakteriler tarafından gerçekleştirilmesi",
+      "Belirgin bir gaz evresinin (atmosferik deposunun) bulunmaması",
+      "Fotosentezle doğrudan atmosferden alınması",
+      "Denitrifikasyon benzeri bir basamak içermesi"
+     ],
+     "a": 2,
+     "e": "Fosforun ana deposu kayaçlar ve tortullardır; aşınma ile toprağa ve suya fosfat olarak geçer, bitkiler tarafından alınır ve besin zinciriyle aktarılır. Karbon (CO₂) ve azottan (N₂) farklı olarak önemli bir atmosferik evresi yoktur; bu yüzden döngüsü yavaştır ve tatlı sularda sıklıkla sınırlayıcı besindir. Fosfor ATP, nükleik asit ve fosfolipitlerin yapısına girer.",
+     "l": 1,
+     "k": "Fosfor döngüsü (Campbell Biology)"
+    },
+    {
+     "q": "Karbon döngüsüyle ilgili;\nI. Fosil yakıtların yanması uzun süre döngü dışında kalmış karbonu atmosfere geri kazandırır.\nII. Okyanuslar atmosferdeki CO₂’nin bir kısmını çözerek büyük bir karbon deposu oluşturur.\nIII. Ayrıştırıcılar ölü organizmalardaki karbonu yalnız metan olarak atmosfere verir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Fosil yakıtlar milyonlarca yıl önce bağlanmış ve döngü dışında kalmış karbon içerir; yanma bu karbonu CO₂ olarak hızla atmosfere verir (I doğru). Okyanuslar CO₂’yi çözerek bikarbonat ve karbonat biçiminde depolar (II doğru). Ayrıştırıcılar oksijenli ortamda organik karbonu çoğunlukla CO₂ olarak verir; metan yalnız oksijensiz ortamlarda metanojen arkelerce üretilir, bu nedenle III yanlıştır.",
+     "l": 3,
+     "k": "Karbon döngüsü (Campbell Biology)"
+    },
+    {
+     "q": "Bir göl ekosisteminde sudaki kalıcı bir böcek ilacının derişimi çok düşük olduğu hâlde balıkçıl kuşların dokularında bu maddenin binlerce kat yoğunlaştığı saptanmıştır. Bu durumun temel nedeni hangisidir?",
+     "o": [
+      "Maddenin enerji gibi trofik düzeyler boyunca azalarak aktarılması",
+      "Balıkçılların maddeyi kendi metabolizmasında sentezlemesi",
+      "Maddenin suda çözünüp idrarla hızla atılması",
+      "Üreticilerin maddeyi fotosentezle parçalaması",
+      "Maddenin yağda çözünüp kolay yıkılmaması ve her trofik düzeyde çok miktarda besinin tüketilmesiyle birikmesi"
+     ],
+     "a": 4,
+     "e": "Biyolojik büyütme, yağda çözünen ve metabolizmayla kolay yıkılamayan maddelerin (DDT, PCB, metil cıva) dokularda tutulmasıyla gerçekleşir; her tüketici yaşamı boyunca kendi kütlesinin çok katı kadar besin yediği için madde üst düzeylerde yoğunlaşır. Suda çözünen ve hızla atılan maddeler birikmez. Enerji yukarı doğru azalırken kalıcı zehirlerin derişimi artar.",
+     "l": 1,
+     "k": "Biyolojik büyütme (Carson, Silent Spring; Campbell Biology)"
+    },
+    {
+     "q": "Türler arası etkileşimler ve etkilerinin işaretleri (+ yararlanır, − zarar görür, 0 etkilenmez) hangisinde doğru eşleştirilmiştir?",
+     "o": [
+      "Kommensalizm: +/+",
+      "Mutualizm: +/0",
+      "Rekabet: +/−",
+      "Parazitlik: +/−",
+      "Amensalizm: +/+"
+     ],
+     "a": 3,
+     "e": "Parazitlikte parazit konaktan yararlanır, konak zarar görür (+/−); predasyon ve otçulluk da aynı işarete sahiptir. Mutualizm iki taraf için yararlıdır (+/+), kommensalizmde bir taraf yararlanır, diğeri etkilenmez (+/0). Rekabette iki tür de sınırlı kaynağı paylaştığı için zarar görür (−/−); amensalizmde bir tür zarar görürken diğeri etkilenmez (−/0).",
+     "l": 1,
+     "k": "Türler arası etkileşimler (Campbell Biology)"
+    },
+    {
+     "q": "Darwin’in doğal seçilim kuramının temel çıkarımlarıyla ilgili hangisi yanlıştır?",
+     "o": [
+      "Bireyler yaşamları boyunca ihtiyaç duydukları özellikleri kazanıp yavrularına aktarır.",
+      "Popülasyonlar kaynakların destekleyebileceğinden fazla yavru üretir.",
+      "Bireyler arasında kalıtsal varyasyon vardır.",
+      "Çevreye daha uygun kalıtsal özelliklere sahip bireyler daha çok yavru bırakır.",
+      "Uygun özellikler kuşaklar boyunca popülasyonda birikir."
+     ],
+     "a": 0,
+     "e": "Kazanılmış özelliklerin kalıtımı ve ihtiyaçtan doğan değişim Lamarck’ın görüşüdür; Darwin’in kuramına göre varyasyon seçilimden bağımsız olarak zaten vardır ve çevre bu varyasyon arasından seçim yapar. Aşırı üreme (Malthus’tan etkilenen gözlem), kalıtsal varyasyon, farklı üreme başarısı ve uygun özelliklerin birikmesi Darwin’in çıkarımlarıdır.",
+     "l": 1,
+     "k": "Darwin’in doğal seçilim kuramı (Campbell Biology, Darwin ve evrim)"
+    },
+    {
+     "q": "İnsanda doğum ağırlığı çok düşük ve çok yüksek olan bebeklerde ölüm oranının, ortalama ağırlıktaki bebeklere göre yüksek olduğu tarihsel verilerle gösterilmiştir. Bu durum hangi seçilim türüne örnektir?",
+     "o": [
+      "Dengeleyici seçilim",
+      "Yönlendirici seçilim",
+      "Bölücü seçilim",
+      "Cinsel seçilim",
+      "Frekansa bağlı seçilim"
+     ],
+     "a": 0,
+     "e": "Dengeleyici seçilimde iki uç fenotip dezavantajlıdır ve ortalama fenotip kayırılır; dağılım daralır, ortalama değişmez. Yönlendirici seçilimde ortalama tek bir yöne kayar; bölücü seçilimde iki uç da kayırılıp ara fenotip elenir. Cinsel seçilim eş bulma başarısıyla, frekansa bağlı seçilim ise fenotipin popülasyondaki sıklığıyla ilgilidir; burada ölçüt hayatta kalmadır.",
+     "l": 2,
+     "k": "Seçilim türleri (Campbell Biology)"
+    },
+    {
+     "q": "Bir kuş popülasyonunda ortamda yalnız çok küçük ve çok büyük tohumlar bulunduğu için küçük gagalı ve büyük gagalı bireyler yüksek, orta gagalı bireyler düşük üreme başarısı göstermektedir. Bu seçilim baskısı uzun süre devam ederse popülasyonda beklenen değişim hangisidir?",
+     "o": [
+      "Gaga boyu dağılımı daralır, ortalama değişmez.",
+      "Ortalama gaga boyu küçük gagalılar yönünde kayar.",
+      "Gaga boyu varyasyonu tamamen ortadan kalkar.",
+      "Gaga boyu kalıtsal olmadığı için değişim olmaz.",
+      "Gaga boyu dağılımı iki tepeli hâle gelir; ara fenotip azalır."
+     ],
+     "a": 4,
+     "e": "İki uç fenotipin kayırılıp ara fenotipin elendiği durum bölücü (çeşitlendirici) seçilimdir; uzun vadede dağılım iki tepeli hâle gelir ve uygun koşullarda simpatrik türleşmeye zemin hazırlayabilir. Dağılımın daralması dengeleyici, ortalamanın tek yöne kayması yönlendirici seçilimdir. Bölücü seçilim varyasyonu ortadan kaldırmaz, tersine artırır.",
+     "l": 2,
+     "k": "Bölücü seçilim (Campbell Biology)"
+    },
+    {
+     "q": "Erkek geyiklerin boynuzlarıyla dişilere erişim için birbirleriyle dövüşmesi ve dişi tavus kuşlarının gösterişli kuyruk tüyü olan erkekleri seçmesi, sırasıyla cinsel seçilimin hangi türlerine örnektir?",
+     "o": [
+      "Eşeyler arası seçilim – eşey içi seçilim",
+      "Eşey içi seçilim – eşeyler arası seçilim",
+      "Dengeleyici seçilim – yönlendirici seçilim",
+      "Akraba seçilimi – grup seçilimi",
+      "Yapay seçilim – doğal seçilim"
+     ],
+     "a": 1,
+     "e": "Eşey içi (intraseksüel) seçilimde aynı eşeyin bireyleri, genellikle erkekler, karşı eşeye erişmek için doğrudan rekabet eder; boynuz ve iri gövde bu yolla gelişir. Eşeyler arası (interseksüel) seçilimde bir eşeyin bireyleri, genellikle dişiler, eşlerini belirli özelliklerine göre seçer. Sıranın ters verilmesi en güçlü çeldiricidir; akraba ve grup seçilimi özgecil davranışlarla ilgilidir.",
+     "l": 2,
+     "k": "Cinsel seçilim ve eşeysel dimorfizm (Campbell Biology)"
+    },
+    {
+     "q": "Aşağıdaki yapı çiftlerinden hangisi homolog yapılara örnektir?",
+     "o": [
+      "Kuş kanadı – böcek kanadı",
+      "Balina yüzgeci – köpek balığı yüzgeci",
+      "Kaktüs dikeni – gül dikeni",
+      "İnsan kolu – yarasa kanadı",
+      "Ahtapot gözü – insan gözü"
+     ],
+     "a": 3,
+     "e": "Homolog yapılar ortak atadan kalıtılmış, temel yapı planı aynı olan ama farklı işlevlere uyum sağlamış yapılardır; insan kolu ve yarasa kanadı aynı kemik düzenini (üst kol, ön kol, el kemikleri) taşır ve ıraksak evrimi gösterir. Kuş-böcek kanadı, balina-köpek balığı yüzgeci, ahtapot-insan gözü ve kaktüs (yaprak kökenli) ile gül (epidermis kökenli) dikeni analog yapılardır; yakınsak evrimin ürünüdür.",
+     "l": 1,
+     "k": "Homoloji ve analoji (Campbell Biology)"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi zigot sonrası (postzigotik) üreme engeline örnektir?",
+     "o": [
+      "At ve eşek çiftleşmesinden doğan katırın kısır olması",
+      "İki kurbağa türünün farklı mevsimlerde çiftleşmesi",
+      "İki kuş türünün kur şarkılarının farklı olması",
+      "İki salyangoz türünün üreme organlarının uyumsuz olması",
+      "Deniz kestanesi türlerinin gametlerinin birbirini tanımaması"
+     ],
+     "a": 0,
+     "e": "Zigot sonrası engeller melez zigot oluştuktan sonra devreye girer: melezin canlılığının azalması, melezin kısırlığı ve melez kuşaklarında çöküş. Katır canlıdır ama kısırdır; bu melez verimsizliğidir. Farklı çiftleşme zamanları (zamansal), farklı kur davranışı (davranışsal), uyumsuz üreme organları (mekanik) ve gametlerin birbirini tanımaması (gametik) zigot oluşumundan önce etkili engellerdir.",
+     "l": 2,
+     "k": "Üreme yalıtım mekanizmaları (Campbell Biology, türlerin kökeni)"
+    },
+    {
+     "q": "Diploit kromozom sayısı 2n = 14 olan bir bitki türü ile 2n = 18 olan yakın akraba bir türün melezinde kromozom sayısı katlanarak verimli yeni bir tür oluşmuştur. Bu yeni türün vücut hücrelerindeki kromozom sayısı kaçtır?",
+     "o": [
+      "16",
+      "28",
+      "32",
+      "36",
+      "64"
+     ],
+     "a": 2,
+     "e": "Melez her iki türden birer gamet alır: n = 7 ve n = 9; melez 16 kromozomlu olur ve homologları eşleşemediği için kısırdır. Kromozom sayısının katlanmasıyla (allopoliploidi) her kromozomun bir eşi oluşur ve 2 × 16 = 32 kromozomlu verimli allotetraploit tür ortaya çıkar (cevap 32). 16 kısır melezin sayısıdır; 28 ve 36 türlerden yalnız birinin katlanmasını varsayar.",
+     "l": 3,
+     "k": "Allopoliploidi ve simpatrik türleşme (Campbell Biology)"
+    },
+    {
+     "q": "Bir kara salyangozu popülasyonu yükselen deniz seviyesiyle iki adaya bölünmüş ve binlerce yıl sonra iki grup bir araya getirildiğinde verimli döl veremedikleri görülmüştür. Bu süreç hangi türleşme biçimine örnektir?",
+     "o": [
+      "Simpatrik türleşme",
+      "Poliploidi ile anlık türleşme",
+      "Melezleşme bölgesi oluşumu",
+      "Adaptif olmayan ortak evrim",
+      "Allopatrik türleşme"
+     ],
+     "a": 4,
+     "e": "Allopatrik türleşmede coğrafi bir engel popülasyonları ayırır ve gen akışını keser; ayrı kalan popülasyonlarda mutasyon, sürüklenme ve farklı seçilim baskıları birikir, sonunda üreme yalıtımı gelişir. Simpatrik türleşme aynı coğrafi alanda gerçekleşir; poliploidi ise genellikle bitkilerde tek kuşakta yalıtım sağlar. Melezleşme bölgesi farklılaşmış popülasyonların temas ettiği alandır.",
+     "l": 1,
+     "k": "Allopatrik türleşme (Campbell Biology)"
+    },
+    {
+     "q": "Fosil kayıtlarında bir soyun milyonlarca yıl boyunca çok az değiştiği, ardından jeolojik ölçekte kısa sayılan bir sürede yeni türlerin ortaya çıktığı görülüyorsa bu örüntü hangi modelle açıklanır?",
+     "o": [
+      "Aşamalı (filetik) değişim modeli",
+      "Noktalı denge modeli",
+      "Kazanılmış özelliklerin kalıtımı",
+      "Felaket kuramı",
+      "Hardy-Weinberg dengesi"
+     ],
+     "a": 1,
+     "e": "Eldredge ve Gould’un önerdiği noktalı denge modeline göre türler uzun süre durağan kalır (staz), değişim çoğunlukla türleşmeyle ilişkili kısa dönemlerde yoğunlaşır. Aşamalı model değişimin yavaş ve sürekli biriktiğini öne sürer. Lamarck’ın kazanılmış özellikler görüşü ve Cuvier’nin felaket kuramı modern evrim anlayışının parçası değildir; Hardy-Weinberg ise değişimin olmadığı durumu tanımlar.",
+     "l": 2,
+     "k": "Noktalı denge (Eldredge ve Gould 1972; Futuyma, Evolution)"
+    },
+    {
+     "q": "Fosil verilerine göre A ve B türlerinin ortak atası 20 milyon yıl önce yaşamıştır ve iki tür arasında belirli bir gende 40 nükleotit farkı vardır. Aynı gende A ve C türleri arasında 60 fark bulunduğuna ve değişim hızının sabit olduğu varsayıldığına göre A ile C kaç milyon yıl önce ayrılmıştır?",
+     "o": [
+      "10",
+      "13",
+      "20",
+      "30",
+      "60"
+     ],
+     "a": 3,
+     "e": "Moleküler saat, nötr değişimlerin yaklaşık sabit hızla biriktiği varsayımına dayanır. Kalibrasyon: 40 fark 20 milyon yıla karşılık gelir, yani 2 fark/milyon yıl. A ile C arasındaki 60 fark 60/2 = 30 milyon yıla karşılık gelir (cevap 30). 13 değeri oranın ters kurulmasından doğar. Yöntemin doğruluğu fosil kalibrasyonuna ve hızın soylar arasında sabit kalmasına bağlıdır.",
+     "l": 3,
+     "k": "Moleküler saat (Campbell Biology, filogeni)"
+    },
+    {
+     "q": "Sıtmanın yaygın olduğu bölgelerde orak hücre alelinin yüksek frekansta korunmasının nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Heterozigot bireylerin sıtmaya karşı dirençli olup hastalığa yakalanmamaları nedeniyle her iki homozigottan daha yüksek uyum göstermesi",
+      "Homozigot orak hücre hastalarının üreme başarısının en yüksek olması",
+      "Orak hücre alelinin her kuşakta yeniden mutasyonla oluşması",
+      "Bu bölgelere sürekli göç olması",
+      "Alelin genetik sürüklenmeyle sabitlenmiş olması"
+     ],
+     "a": 0,
+     "e": "Heterozigot üstünlüğünde (dengeleyici polimorfizm) heterozigot birey hem orak hücre hastalığından (homozigot mutantın sorunu) hem de ağır sıtmadan (homozigot normalin sorunu) daha az etkilenir; böylece iki alel de popülasyonda korunur. Homozigot hastaların uyumu düşüktür; mutasyon hızı bu kadar yüksek frekansı açıklayamaz. Sürüklenme rastlantısaldır ve sıtma bölgeleriyle tutarlı örüntü oluşturmaz.",
+     "l": 3,
+     "k": "Heterozigot üstünlüğü (Campbell Biology; Futuyma)"
+    },
+    {
+     "q": "Doğal seçilimin kusursuz organizmalar oluşturamamasının nedenleriyle ilgili;\nI. Seçilim yalnız mevcut varyasyon üzerinde etkili olur.\nII. Evrim, atasal yapıların sınırlamalarıyla çalışır.\nIII. Uyumlar çoğu zaman birbiriyle çelişen gereksinimler arasında bir uzlaşmadır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Seçilim yeni alel yaratmaz, yalnız var olan kalıtsal varyasyonu süzer (I). Evrim sıfırdan tasarım yapamaz; atasal yapıları değiştirir, bu nedenle insan omurgasının dik duruşa tam uymaması gibi sınırlamalar görülür (II). Fok yüzgeçlerinin hem karada hem suda kullanılması gibi uyumlar çelişen gereksinimlerin uzlaşmasıdır (III). Rastlantı ve çevre değişimi de mükemmelliği engeller.",
+     "l": 3,
+     "k": "Doğal seçilimin sınırlılıkları (Campbell Biology)"
+    },
+    {
+     "q": "Avustralya’daki keseli memelilerden keseli kurt, keseli köstebek ve keseli uçan sincabın, başka kıtalardaki plasentalı kurt, köstebek ve uçan sincaba şaşırtıcı biçimde benzemesi hangi evrimsel süreçle açıklanır?",
+     "o": [
+      "Iraksak evrim",
+      "Ortak evrim (koevolüsyon)",
+      "Yakınsak (konverjan) evrim",
+      "Genetik sürüklenme",
+      "Kurucu etkisi"
+     ],
+     "a": 2,
+     "e": "Keseliler ve plasentalılar uzun süre önce ayrılmış farklı soylardır; benzer ekolojik nişlerde benzer seçilim baskılarına maruz kaldıkları için bağımsız olarak benzer biçimler geliştirmişlerdir. Bu yakınsak evrimdir ve benzer yapılar analogdur. Keselilerin kendi içinde çeşitlenmesi ise adaptif radyasyon ve ıraksak evrimdir; ortak evrim iki türün karşılıklı etkileşimle evrimleşmesidir.",
+     "l": 2,
+     "k": "Yakınsak evrim ve adaptif radyasyon (Campbell Biology)"
+    },
+    {
+     "q": "Biyolojik tür kavramının uygulanamadığı ya da güçlükle uygulandığı durumlarla ilgili hangisi doğru değildir?",
+     "o": [
+      "Eşeysiz üreyen bakterilere uygulanamaz.",
+      "Eşeyli üreyen ve aynı alanda yaşayan iki hayvan türünü ayırmada kullanılamaz.",
+      "Yalnız fosilleriyle bilinen soyu tükenmiş canlılara uygulanamaz.",
+      "Doğada sık melezleşen bazı bitki türlerinde sınırları belirsizleşir.",
+      "Coğrafi olarak hiç karşılaşmayan popülasyonlarda doğrudan sınanması güçtür."
+     ],
+     "a": 1,
+     "e": "Biyolojik tür kavramı üreme yalıtımına dayanır; eşeyli üreyen ve aynı alanda yaşayan hayvanlar bu kavramın en kolay uygulandığı durumdur, dolayısıyla yanlış ifade budur. Eşeysiz üreyen canlılarda, fosillerde ve hiç karşılaşmayan popülasyonlarda üreme yalıtımı sınanamaz; sık melezleşen bitkilerde tür sınırı belirsizleşir. Bu durumlarda morfolojik, ekolojik ve filogenetik tür kavramları kullanılır.",
+     "l": 3,
+     "k": "Tür kavramları (Campbell Biology; Futuyma)"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi evrimin biyocoğrafik kanıtına örnektir?",
+     "o": [
+      "Omurgalı embriyolarının erken evrede yutak keselerine sahip olması",
+      "İnsanda apandisitin körelmiş olması",
+      "Tüm canlıların aynı genetik kodu kullanması",
+      "Galápagos adalarındaki türlerin dünyanın başka bölgelerindeki benzer ortamlardaki türlerden çok, en yakın anakara olan Güney Amerika’daki türlere benzemesi",
+      "Kaya katmanlarında alttan üste doğru fosillerin değişmesi"
+     ],
+     "a": 3,
+     "e": "Biyocoğrafya canlıların coğrafi dağılımını inceler; ada türlerinin benzer iklimli uzak bölgelerdeki türlere değil yakındaki anakara türlerine benzemesi, bu türlerin anakaradan gelen atalardan türediğini gösterir. Yutak keseleri embriyolojik, apandisit körelmiş yapı, ortak genetik kod moleküler, katmanlardaki fosil dizisi ise paleontolojik kanıttır.",
+     "l": 1,
+     "k": "Evrimin kanıtları, biyocoğrafya (Campbell Biology)"
+    },
+    {
+     "q": "Mitokondri ve kloroplastların endosimbiyotik kökenini destekleyen kanıtlarla ilgili;\nI. Kendi halkasal DNA’larını taşımaları\nII. Bakteri ribozomlarına benzer 70S ribozomlara sahip olmaları\nIII. İkiye bölünmeye benzer bir süreçle çoğalmaları\nIV. Hücre için gerekli proteinlerin tamamını kendi DNA’larında kodlamaları\nifadelerinden hangileri bu kuramı destekler?",
+     "o": [
+      "I, II ve III",
+      "I ve II",
+      "I, III ve IV",
+      "II, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 0,
+     "e": "Halkasal DNA, 70S ribozomlar, ikiye bölünmeye benzer çoğalma ve çift zar bu organellerin serbest yaşayan bakterilerden türediğini destekler (Margulis). Ancak bu organellerin proteinlerinin büyük çoğunluğu çekirdek DNA’sında kodlanır; endosimbiyont genlerinin önemli bir kısmı zamanla çekirdeğe aktarılmıştır. Bu nedenle IV gerçeği yansıtmaz ve kuram için kanıt olamaz.",
+     "l": 3,
+     "k": "Endosimbiyoz kuramı (Margulis; Campbell Biology)"
+    },
+    {
+     "q": "Geleneksel sınıflandırmada \"Sürüngenler\" sınıfı kaplumbağa, kertenkele, yılan ve timsahları kapsayıp kuşları dışarıda bırakır. Filogenetik analizler kuşların timsahlarla en yakın akraba olduğunu gösterdiğine göre bu geleneksel \"Sürüngenler\" grubu nasıl nitelendirilir?",
+     "o": [
+      "Monofiletik",
+      "Polifiletik",
+      "Parafiletik",
+      "Kardeş grup",
+      "Dış grup"
+     ],
+     "a": 2,
+     "e": "Parafiletik grup ortak atayı ve onun soyundan gelenlerin yalnız bir kısmını kapsar; kuşların dışarıda bırakılmasıyla geleneksel sürüngenler bu niteliği taşır. Monofiletik grup (klad) ortak ata ile tüm soyunu içerir; sürüngenler kuşlarla birlikte ele alındığında monofiletik olur. Polifiletik grup farklı atalardan gelen ve ortak atayı içermeyen gruplardır; kardeş ve dış grup başka kavramlardır.",
+     "l": 3,
+     "k": "Kladistik: monofiletik ve parafiletik gruplar (Campbell Biology, filogeni)"
+    },
+    {
+     "q": "Omurgalıların filogenetik analizinde \"omurga\" karakteri tüm omurgalıları ayırt etmek için yararlıyken memelileri kendi içinde gruplandırmada işe yaramaz. Bunun nedeni hangisidir?",
+     "o": [
+      "Omurga memelilerde homoplazi olduğu için",
+      "Omurga memelilerde körelmiş bir yapı olduğu için",
+      "Omurga yalnız moleküler verilerle tanımlanabildiği için",
+      "Omurga analog bir yapı olduğu için",
+      "Omurga, memeliler düzeyinde atasal ortak karakter (simplesiomorfi) olduğu ve tüm memelilerde bulunduğu için"
+     ],
+     "a": 4,
+     "e": "Bir karakter, ortaya çıktığı düğümden türeyen klad için ortak türemiş karakterdir (sinapomorfi) ve o kladı tanımlar. Omurga omurgalıların sinapomorfisidir; memelilerin hepsi onu atadan kalıtmıştır, bu nedenle memeliler içinde ayırt edici değildir ve bu düzeyde simplesiomorfidir. Omurga memelilerde körelmiş, analog ya da bağımsız kazanılmış (homoplazi) değildir.",
+     "l": 3,
+     "k": "Sinapomorfi ve simplesiomorfi (Hennig; Campbell Biology)"
+    },
+    {
+     "q": "Bir filogenetik ağaçta ((A, B), (C, D)) ve E dış grup olarak verilmiştir. Bu ağaca göre aşağıdaki yargılardan hangisi doğrudur?",
+     "o": [
+      "A, C ile B’den daha yakın akrabadır.",
+      "A ve B birbirinin kardeş grubudur; A’nın B ile ortak atası, A’nın C ile ortak atasından daha yenidir.",
+      "A ve B, C ve D ile aynı derecede akrabadır.",
+      "E, A–D arasındaki tüm türlerin atasıdır.",
+      "Ağaçtaki dalların sırası değiştirilirse akrabalık ilişkileri de değişir."
+     ],
+     "a": 1,
+     "e": "Kardeş gruplar en yakın ortak atayı paylaşan soylardır; A ve B kendi düğümlerini paylaştığından kardeştir ve A ile B’yi birleştiren düğüm, A ile C’yi birleştiren kök tarafındaki düğümden daha yenidir. Bu yüzden A, B ile C’den daha yakın akrabadır. Dış grup karşılaştırma için kullanılan uzak akraba soydur, iç grubun atası değildir; dalların düğüm etrafında döndürülmesi akrabalık ilişkisini değiştirmez.",
+     "l": 2,
+     "k": "Filogenetik ağaç okuma (Campbell Biology)"
+    },
+    {
+     "q": "Filogenetik ağaç kurarken aynı veri setinden elde edilen birden fazla ağaçtan en az sayıda evrimsel değişim gerektirenin tercih edilmesi hangi ilkeye dayanır?",
+     "o": [
+      "En büyük olabilirlik",
+      "Moleküler saat",
+      "Biyolojik tür kavramı",
+      "Maksimum parsimoni",
+      "Rekabetçi dışlama"
+     ],
+     "a": 3,
+     "e": "Maksimum parsimoni ilkesi, veriyi en az sayıda karakter değişimiyle açıklayan ağacın tercih edilmesini öngörür; Ockham’ın usturası ilkesinin filogenetikteki uygulamasıdır. En büyük olabilirlik yöntemi belirli bir değişim modeli altında veriyi en olası kılan ağacı seçer. Moleküler saat ayrılma zamanını tahmin eder; tür kavramı ve rekabetçi dışlama ağaç seçimiyle ilgili değildir.",
+     "l": 2,
+     "k": "Parsimoni ve en büyük olabilirlik (Campbell Biology, filogeni)"
+    },
+    {
+     "q": "Linnaeus’un sınıflandırma sistemiyle ilgili hangisi doğrudur?",
+     "o": [
+      "İkili adlandırmada ilk kelime cins, ikinci kelime tür niteleyicisidir ve cins adı büyük harfle başlar.",
+      "Tür adı tek kelimeden oluşur.",
+      "Familya, takımdan daha kapsayıcı bir basamaktır.",
+      "Sınıflandırma yalnız evrimsel akrabalığa dayanacak biçimde tasarlanmıştır.",
+      "Bilimsel adlar yerel dillere göre değişir."
+     ],
+     "a": 0,
+     "e": "Linnaeus’un ikili adlandırmasında bilimsel ad cins ve tür niteleyicisinden oluşur (Homo sapiens); cins büyük, niteleyici küçük harfle yazılır ve eğik yazılır. Hiyerarşi tür, cins, familya, takım, sınıf, şube, âlem biçiminde genişler; takım familyadan kapsayıcıdır. Linnaeus evrim kuramından önce yaşamış, sistemi benzerliklere dayandırmıştır; bilimsel adlar evrenseldir.",
+     "l": 1,
+     "k": "Linnaeus ve ikili adlandırma (Campbell Biology)"
+    },
+    {
+     "q": "Bir öğrenci \"Zürafaların boynu, yüksek dallara ulaşmaya ihtiyaç duydukları için uzamıştır.\" diyor. Öğretmenin bu kavram yanılgısını gidermek için vurgulaması gereken temel fikir hangisidir?",
+     "o": [
+      "Zürafalar boyunlarını germeye çalıştıkça boyunları uzamış ve bu özellik yavrulara geçmiştir.",
+      "Evrim, canlının bilinçli çabasıyla gerçekleşir.",
+      "Popülasyonda boyun uzunluğu bakımından kalıtsal varyasyon zaten vardı; uzun boyunlu bireyler daha çok yavru bıraktığı için bu özellik kuşaklar içinde popülasyonda yaygınlaştı.",
+      "Zürafalar ihtiyaç duyduğunda uygun mutasyonu kendileri oluşturur.",
+      "Boyun uzunluğu kalıtsal değildir."
+     ],
+     "a": 2,
+     "e": "Öğrencinin ifadesi teleolojik ve Lamarkçı bir yanılgıdır: değişim ihtiyaçtan doğmuş gibi sunulmaktadır. Darwinci açıklamada varyasyon ihtiyaçtan bağımsız olarak rastlantısal mutasyon ve rekombinasyonla oluşur; seçilim bu varyasyon arasından üreme başarısına göre süzme yapar. Germe ile uzama ve kazanılmış özelliklerin aktarımı Lamarck’ın görüşüdür; mutasyon ihtiyaca göre yönlendirilmez.",
+     "l": 1,
+     "k": "Evrim öğretiminde kavram yanılgıları (teleolojik ve Lamarkçı düşünce)"
+    },
+    {
+     "q": "Bir öğretmen öğrencilerinin \"Bir böcek, yaşamı boyunca böcek ilacına karşı direnç geliştirir ve evrimleşir.\" ifadesini sık kullandığını fark ediyor. Bu yanılgıyı gidermeye yönelik en uygun açıklama ve etkinlik hangisidir?",
+     "o": [
+      "Direnç kavramının sözlük tanımını yazdırmak",
+      "Böceklerin anatomisini ezberletmek",
+      "Öğrencilere yalnız böcek ilacı reklamlarını incelettirmek",
+      "Konuyu sınavda sorulmayacağı gerekçesiyle geçmek",
+      "Evrimin bireyler değil popülasyonlar düzeyinde, kuşaklar boyunca alel frekanslarının değişimi olduğunu; farklı renkli boncuklarla kuşak kuşak seçilim simülasyonu yaparak göstermek"
+     ],
+     "a": 4,
+     "e": "Bireyler evrimleşmez; dirençli alelleri önceden taşıyan bireyler ilaç uygulandığında hayatta kalır ve üreyerek bu alellerin popülasyondaki frekansını artırır. Boncuklarla yapılan kuşak simülasyonu, seçilimin popülasyon düzeyinde ve kuşaklar boyunca etkili olduğunu somutlaştırır ve kavramsal değişim için bilişsel çatışma yaratır. Tanım yazdırmak ve ezber anatomi yanılgıyı sorgulatmaz.",
+     "l": 2,
+     "k": "Evrim öğretimi, popülasyon düşüncesi; kavramsal değişim (Posner ve ark. 1982)"
+    },
+    {
+     "q": "Bir öğrencinin \"Evrim sadece bir kuramdır, yani kanıtlanmamış bir tahmindir.\" görüşünü ele alan öğretmen, bilimin doğası açısından hangi açıklamayı yapmalıdır?",
+     "o": [
+      "Bilimde kuram, yeterince kanıtlanınca yasaya dönüşen bir tahmindir.",
+      "Bilimsel kuram, çok sayıda gözlem ve deneyle sınanmış, geniş bir olgular kümesini açıklayan ve öngörüde bulunabilen açıklama çerçevesidir; günlük dildeki \"tahmin\" anlamında değildir.",
+      "Kuramlar kesin ve hiçbir zaman değişmez bilgilerdir.",
+      "Bilimsel kuramlar kanıta değil kişisel inanca dayanır.",
+      "Yasalar kuramlardan daha değerli olduğu için evrim önemsizdir."
+     ],
+     "a": 1,
+     "e": "Bilimin doğası alanyazınında kuram ile yasanın farklı türde bilgiler olduğu vurgulanır: yasa bir düzenliliği betimler, kuram ise bu düzenliliğin nedenini açıklar; kuram yasaya dönüşmez. Bilimsel bilgi sağlam kanıta dayanır ama yeni kanıtlarla değişebilir (geçici doğası). Kuramın kesin ve değişmez olduğu ya da inanca dayandığı ifadeleri bilimin doğasına aykırıdır.",
+     "l": 2,
+     "k": "Bilimin doğası: kuram ve yasa (Lederman ve ark.)"
+    },
+    {
+     "q": "Bir öğretmen ekoloji ünitesinde öğrencilerin \"Besin zincirinde yukarı çıktıkça enerji birikir, bu yüzden en üstteki avcı en çok enerjiye sahiptir.\" dediğini fark ediyor. Bu yanılgıya en uygun yanıt hangisidir?",
+     "o": [
+      "Enerji, besin zincirinde ayrıştırıcılardan üreticilere doğru akar.",
+      "Üst düzey avcılar enerjilerini doğrudan güneşten alır.",
+      "Enerji ve madde ekosistemde aynı biçimde döngüsel olarak hareket eder.",
+      "Enerji her trofik düzeyde büyük ölçüde ısı olarak kaybolduğundan üst düzeylere giderek azalan enerji ulaşır; zincir boyunca biriken şey enerji değil kalıcı zehirli maddelerdir.",
+      "En üst düzeydeki avcıların sayısı en fazladır."
+     ],
+     "a": 3,
+     "e": "Öğrenci enerji akışını biyolojik büyütmeyle karıştırmaktadır. Her trofik düzeyde enerjinin yaklaşık %90’ı solunumla ısıya dönüşür ya da kullanılamaz; bu nedenle üst düzeylere giderek azalan enerji ulaşır. Kalıcı zehirlerin derişimi ise yukarı doğru artar. Enerji tek yönlü akar, madde döngüseldir; üst düzey avcılar sayıca en azdır.",
+     "l": 3,
+     "k": "Ekoloji öğretiminde kavram yanılgıları: enerji akışı ve madde döngüsü"
+    },
+    {
+     "q": "Galápagos’taki bir adada kuraklık yılında küçük tohumlar azalıp iri ve sert tohumlar baskın hâle gelince, izleyen kuşakta ispinoz popülasyonunda ortalama gaga derinliğinin arttığı gözlenmiştir. Bu bulgunun doğal seçilimle açıklanabilmesi için hangi koşulun mutlaka sağlanmış olması gerekir?",
+     "o": [
+      "Gaga derinliğinin kalıtsal olması ve iri gagalı bireylerin daha çok yavru bırakması",
+      "Kuşların gagalarını kullanarak kalınlaştırmış olması",
+      "Popülasyona dışarıdan iri gagalı kuşların göç etmiş olması",
+      "Tüm bireylerin aynı gaga derinliğine sahip olması",
+      "Gaga derinliğinin yalnız çevreyle belirlenmesi"
+     ],
+     "a": 0,
+     "e": "Doğal seçilim için fenotipte varyasyon bulunmalı, bu varyasyon kalıtsal olmalı ve varyasyonla üreme başarısı arasında ilişki olmalıdır. Grant çiftinin Daphne Major çalışmalarında gaga derinliğinin yüksek kalıtsallığı ve kuraklıkta iri gagalıların daha çok hayatta kalıp ürediği gösterilmiştir. Kullanımla kalınlaşma Lamarkçı, göç ise gen akışıdır; varyasyon yoksa ya da özellik yalnız çevresel ise seçilim evrim oluşturmaz.",
+     "l": 3,
+     "k": "Doğal seçilimin koşulları; Grant ve Grant, Galápagos ispinozları (Campbell Biology)"
+    }
+   ]
+  }
+ ]
+}
