@@ -43,7 +43,7 @@ List<String> get proKarsilastirmaBasliklari => [
 List<String> get proKarsilastirmaKisa => [tr('Netice'), tr('Uygulama'), tr('Kitap'), tr('Kurs')];
 
 List<ProKarsilastirma> proKarsilastirma() => [
-      ProKarsilastirma(tr('180\'i aşkın sınav tek abonelikte'), const [Var.evet, Var.yok, Var.yok, Var.kismen]),
+      ProKarsilastirma(tr('185 sınav tek abonelikte'), const [Var.evet, Var.yok, Var.yok, Var.kismen]),
       ProKarsilastirma(tr('Kolluk mevzuatı madde dayanaklı, resmî metne bağlantılı'), const [Var.evet, Var.kismen, Var.kismen, Var.kismen]),
       ProKarsilastirma(tr('Mevzuat değişince bilgi kartı, eskiyen soru kalkar'), const [Var.evet, Var.yok, Var.yok, Var.kismen]),
       ProKarsilastirma(tr('Teşkilatlar, sahada ve masada hatalar, doğru bilinen yanlışlar'), const [Var.evet, Var.yok, Var.yok, Var.yok]),
@@ -69,7 +69,7 @@ class ProFiyatGrubu {
 
 List<ProFiyatGrubu> proFiyatGruplari(String yillikFiyat) => [
       ProFiyatGrubu(tr('Netice Sınav Pro'), yillikFiyat, yillikFiyat.contains('/') ? '' : tr('/ yıl'),
-          tr('Günde 1 TL\'den az. 180\'i aşkın sınav, Netice Kolluk Akademi dahil her şey tek Pro\'da; ayrı kolluk paketi yok.'),
+          tr('Günde 1 TL\'den az. 185 sınav, Netice Kolluk Akademi dahil her şey tek Pro\'da; ayrı kolluk paketi yok.'),
           netice: true),
       ProFiyatGrubu(tr('Basılı kitap setleri'), tr('1.000–1.900 TL'), tr('/ set'),
           tr('Tek sınav, tek baskı. Mevzuat değişince kitap eskir; soru bankası ayrıca 300–850 TL.')),

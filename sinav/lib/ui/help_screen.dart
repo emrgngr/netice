@@ -310,6 +310,8 @@ class _HelpScreenState extends State<HelpScreen> {
           (GuideVideo.promo, Icons.movie_rounded, tr('30 saniyelik tanıtım'), tr('Instagram, TikTok, YouTube Shorts ve WhatsApp için')),
           (GuideVideo.full, Icons.ondemand_video_rounded, tr('Netice Sınav video rehberi'), tr('Uygulamanın tamamı baştan sona, bölüm bölüm')),
           ('neden', Icons.compare_arrows_rounded, tr('Neden Netice Sınav?'), tr('Benzer uygulamalarla karşılaştırma: onlarda olan bizde de var, fazlası da')),
+          if (!guideKolluk)
+            (GuideVideo.kollukTanitim, Icons.local_police_rounded, tr('Netice Kolluk tanıtımı'), tr('Polis, jandarma ve tüm kolluk personeli için ayrı uygulamamız (Türkçe)')),
           for (final s in _sections)
             if (s.video != null) (s.video!, guideIcon(s.icon), s.title, s.intro),
         ];

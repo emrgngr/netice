@@ -76,7 +76,13 @@ class GuideVideo {
   /// Netice Kolluk'ta tanıtım ve baştan sona rehber Netice Kolluk'un kendi videolarıdır
   /// (`kolluk_<dil>_...`); ortak özelliklerin bölüm videoları Netice Sınav'la aynıdır.
   static String fileName(String lang, String id, [bool? wide]) =>
-      '${guideKolluk && (id == full || id == promo) ? 'kolluk' : 'sinav'}_${lang}_${id}_${(wide ?? desktop) ? 'yatay' : 'dikey'}.mp4';
+      '${guideKolluk && (id == full || id == promo) ? 'kolluk' : 'sinav'}_${turkishOnly.contains(id) ? 'tr' : lang}_${id}_${(wide ?? desktop) ? 'yatay' : 'dikey'}.mp4';
+
+  /// Netice Sınav'daki Netice Kolluk tanıtımı: yalnız Türkçe üretilir (sinav-rehber.yml).
+  static const kollukTanitim = 'kolluk_tanitim';
+
+  /// Yalnız Türkçe sürümü olan videolar; her dilde Türkçesi açılır.
+  static const turkishOnly = {kollukTanitim};
 
   static String urlFor(String lang, String id, [bool? wide]) => '$base/${fileName(lang, id, wide)}';
 
