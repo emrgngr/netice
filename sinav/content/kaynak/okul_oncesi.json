@@ -3623,6 +3623,820 @@
    ]
   },
   {
+   "id": "oo_saglik_beslenme",
+   "title": "Çocuk Sağlığı, İlk Yardım ve Beslenme",
+   "minutes": 15,
+   "kaynak": "ÖSYM ÖABT Okul Öncesi Öğretmenliği alan bilgisi kapsamı (çocuk sağlığı, ilk yardım, anne-çocuk beslenmesi); Sağlık Bakanlığı Genişletilmiş Bağışıklama Programı ve İlk Yardım Yönetmeliği; DSÖ büyüme standartları ve DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; lisans çocuk sağlığı ve beslenme ders kitapları",
+   "summary": [
+    [
+     "Büyümenin izlenmesi",
+     "Büyüme ağırlık, boy ve baş çevresi ölçümleriyle izlenir ve yaşa-cinsiyete özgü persentil ya da z-skor eğrileriyle yorumlanır. 50. persentil ortancadır; tek ölçümden çok gidiş önemlidir: iki ana persentil çizgisini aşağı kesen eğri değerlendirme gerektirir. Ağırlık 1 yaşta yaklaşık üç kat, boy 1,5 kat (50 → 75 cm) artar; boy yaklaşık 4 yaşta iki katına çıkar."
+    ],
+    [
+     "Antropometrik göstergeler",
+     "Yaşa göre boy düşüklüğü bodurluk (kronik), boya göre ağırlık düşüklüğü zayıflık (akut), yaşa göre ağırlık düşüklüğü düşük kilodur. BKİ = kg/m²; çocuklarda persentille yorumlanır (CDC: 85–95 fazla kilolu, ≥95 obez). Kwashiorkor protein yetersizliği ve ödemle, marasmus ağır enerji-protein yetersizliği ve ödemsiz erimeyle seyreder."
+    ],
+    [
+     "Bağışıklık türleri",
+     "Aktif bağışıklık kalıcıdır: hastalık geçirme doğal, aşı yapay aktif. Pasif bağışıklık geçicidir: plasenta ve anne sütüyle geçiş doğal, immünglobulin yapay pasif. Toplum (sürü) bağışıklığı, yüksek aşılama oranının aşı olamayanları da korumasıdır."
+    ],
+    [
+     "Aşılar",
+     "Canlı zayıflatılmış aşılar: KKK, su çiçeği, BCG, oral çocuk felci. Cansız aşılar: inaktive, toksoid (tetanoz, difteri), rekombinant (hepatit B), konjuge. Aşılar +2 / +8 °C'de donmadan saklanır (soğuk zincir). Hepatit B ilk dozu doğumda yapılır. Hafif hastalık aşıyı ertelemek için yeterli neden değildir; geciken dozda şemaya baştan başlanmaz."
+    ],
+    [
+     "Döküntülü ve bulaşıcı hastalıklar",
+     "Kızamık: ateş, öksürük, burun akıntısı, konjonktivit, Koplik lekeleri, yüzden aşağı yayılan döküntü. Su çiçeği: farklı evrelerde birlikte lezyonlar; tüm lezyonlar kabuklanınca kuruma dönüş. Kabakulak: parotis şişliği. Boğmaca: nöbet tarzı öksürük ve horoz ötüşü sesi. Kızıl: streptokok, çilek dil, zımpara kâğıdı döküntü, antibiyotik."
+    ],
+    [
+     "Bulaşma ve korunma",
+     "Hepatit A ve rotavirüs fekal-oral, hepatit B kan ve vücut sıvıları, kızamık solunum yoluyla bulaşır; tetanoz kirli yaradan girer. Kuluçka süresi etkenin girişiyle belirtiler arasındaki süredir; bazı hastalıklar belirtilerden önce bulaşır ve taşıyıcılar da bulaştırabilir. Bit ve uyuz temasla yayılır; damgalamadan aileyle iş birliği yapılır."
+    ],
+    [
+     "Temel yaşam desteği ve tıkanma",
+     "Çocukta göğüs basısı göğüs çapının yaklaşık üçte biri derinlikte ve dakikada 100–120 hızında yapılır; tek ilk yardımcı için 30:2 oranı kullanılır. Bir yaş altı bebekte yabancı cisimde 5 sırt vuruşu + 5 göğüs basısı uygulanır, karına bası yapılmaz; körlemesine parmak sokulmaz."
+    ],
+    [
+     "Kazalar",
+     "Zehirlenmede kusturulmaz; 112 ya da 114 Ulusal Zehir Danışma Merkezi aranır, ambalaj saklanır. Elektrik çarpmasında önce akım kesilir. Yanıkta birinci derece kızarıklık, ikinci derece bül, üçüncü derece tüm deri katmanları (ağrı az olabilir); avuç içi ≈ %1. Kırıkta bir üst ve bir alt eklem tespit edilir. Isırıkta yara su ve sabunla uzun süre yıkanır; anafilakside 112."
+    ],
+    [
+     "Anne beslenmesi ve emzirme",
+     "Gebelik öncesinden folik asit nöral tüp defektlerini, yeterli iyot kretenizmi önler. Kolostrum antikordan zengindir. Emzirme ilk saatte başlar, ilk altı ay yalnız anne sütü verilir, altıncı aydan itibaren tamamlayıcı besinlerle birlikte iki yaş ve sonrasına kadar sürer. Bir yaş altında içecek olarak inek sütü ve bal verilmez; tuz-şeker eklenmez."
+    ],
+    [
+     "Çocuk beslenmesi",
+     "D vitamini raşitizmi önler, başlıca kaynağı güneştir; C vitamini bitkisel demirin emilimini artırır, çay ve fazla süt azaltır. Yağda eriyen vitaminler A, D, E, K. Tahıl ve baklagil proteinleri birbirini tamamlar. Neofobi normaldir; besin baskısız ve tekrar tekrar sunulur. Besin alerjisi bağışıklık aracılıklı, laktoz intoleransı enzim eksikliğidir; çölyakta buğday, arpa, çavdar çıkarılır."
+    ]
+   ],
+   "mustKnow": [
+    "50. persentil ortancadır; iki ana persentil çizgisini kesen gidiş değerlendirme gerektirir.",
+    "Bodurluk = yaşa göre boy düşük (kronik); zayıflık = boya göre ağırlık düşük (akut).",
+    "BKİ = kg/m²; çocukta persentille yorumlanır (≥95. persentil obez, CDC).",
+    "Anne sütündeki antikor doğal pasif, aşı yapay aktif bağışıklıktır.",
+    "Canlı aşılar: KKK, su çiçeği, BCG, oral polio; aşılar +2/+8 °C'de, donmadan saklanır.",
+    "Su çiçeğinde kuruma dönüş tüm lezyonlar kabuklanınca; kızamığa özgü bulgu Koplik lekeleri.",
+    "Hepatit A fekal-oral, hepatit B kan yoluyla bulaşır.",
+    "Çocukta göğüs basısı: göğüs çapının 1/3'ü, dakikada 100–120; bebekte yabancı cisim: 5 sırt + 5 göğüs.",
+    "Zehirlenmede kusturma yok; 114 Ulusal Zehir Danışma Merkezi ya da 112.",
+    "Üçüncü derece yanıkta ağrı az olabilir; avuç içi ≈ vücut yüzeyinin %1'i.",
+    "Folik asit nöral tüp, iyot kretenizm, D vitamini raşitizm, C vitamini skorbüt ile ilişkilidir.",
+    "Bir yaş altında inek sütü (içecek olarak) ve bal verilmez."
+   ],
+   "haps": [
+    {
+     "f": "Bodurluk ile zayıflık farkı?",
+     "b": "Bodurluk: yaşa göre boy düşük (kronik). Zayıflık: boya göre ağırlık düşük (akut).",
+     "hot": true
+    },
+    {
+     "f": "Bebekte yabancı cisim tıkanması?",
+     "b": "5 sırt vuruşu + 5 göğüs basısı; karına bası ve körlemesine parmak yok.",
+     "hot": true
+    },
+    {
+     "f": "Anne sütündeki antikorlar hangi bağışıklık?",
+     "b": "Doğal pasif (geçici). Aşı yapay aktif, hastalık geçirmek doğal aktif."
+    },
+    {
+     "f": "Kızamığa özgü bulgu?",
+     "b": "Koplik lekeleri; döküntü yüzden başlayıp aşağı iner."
+    },
+    {
+     "f": "Su çiçeğinde kuruma dönüş?",
+     "b": "Tüm lezyonlar kabuklandığında."
+    },
+    {
+     "f": "Çocukta göğüs basısı?",
+     "b": "Göğüs çapının yaklaşık 1/3'ü derinlik, dakikada 100–120; tek ilk yardımcıda 30:2."
+    },
+    {
+     "f": "Zehirlenmede ilk yardım?",
+     "b": "Kusturma yok; 112 / 114 aranır, ambalaj saklanır."
+    },
+    {
+     "f": "Bir yaş altında verilmeyenler?",
+     "b": "İçecek olarak inek sütü, bal (botulizm), tuz ve şeker, bütün kuruyemiş."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Dört yaşındaki bir kız çocuğunun büyüme eğrisinde ağırlığı 50. persentilde bulunmaktadır. Bu bulgu en doğru biçimde nasıl yorumlanır?",
+     "o": [
+      "Çocuk, olması gereken ağırlığın yarısına sahiptir.",
+      "Çocuk zayıftır ve beslenme desteğine ihtiyaç duyar.",
+      "Çocuğun ağırlığı yetişkin ağırlığının yarısına ulaşmıştır.",
+      "Çocuk aynı yaştaki çocukların %50 fazlası kadar ağırdır.",
+      "Aynı yaş ve cinsiyetteki çocukların yaklaşık yarısı bu çocuktan daha hafif, yarısı daha ağırdır."
+     ],
+     "a": 4,
+     "e": "Persentil, bir ölçümün referans topluluktaki sıralamasını gösterir: 50. persentil ortanca değerdir; aynı yaş ve cinsiyetteki çocukların yaklaşık %50'si bu değerin altında, %50'si üstündedir. Bu, çocuğun ortalama sınırlar içinde olduğunu gösterir; zayıflık anlamına gelmez. Persentil bir yüzde miktarı değil sıralama göstergesidir; \"olması gerekenin yarısı\" yorumu bu nedenle yanlıştır.",
+     "l": 1,
+     "k": "Büyüme ve gelişmenin izlenmesi (DSÖ Çocuk Büyüme Standartları; Neyzi ve Ertuğrul, Pediatri; çocuk sağlığı lisans ders kitapları); persentil eğrileri"
+    },
+    {
+     "q": "Bir çocuğun ağırlığı 2 yaşında 50., 3 yaşında 25., 4 yaşında 5. persentil eğrisi üzerinde ölçülmüştür. Boyu ise aynı dönemde 50. persentil çevresinde kalmıştır. Bu durumla ilgili en uygun değerlendirme hangisidir?",
+     "o": [
+      "Tek bir ölçüm normal sınırlarda olsa da ana persentil eğrilerini aşağı doğru kesen bu gidiş bir büyüme sorununa işaret edebileceğinden çocuk sağlık kuruluşuna yönlendirilmelidir.",
+      "Son ölçüm 3. persentilin üzerinde olduğu için durum tamamen normaldir.",
+      "Boy normal olduğuna göre ağırlıktaki değişim önemsizdir.",
+      "Çocuğun ağırlık kaybı yaşa bağlı olarak beklenen bir durumdur.",
+      "Persentil değerleri yalnız bebeklik döneminde anlamlıdır."
+     ],
+     "a": 0,
+     "e": "Büyüme izleminde tek bir ölçümden çok ölçümlerin zaman içindeki gidişi önemlidir. Sağlıklı bir çocuk genellikle kendi persentil kanalını izler; iki ya da daha fazla ana persentil çizgisini aşağı doğru kesen bir gidiş, değer henüz normal sınırlar içinde olsa da yetersiz beslenme ya da kronik bir hastalığın erken göstergesi olabilir. Boyun korunup ağırlığın düşmesi akut yetersizliği düşündürür.",
+     "l": 3,
+     "k": "Büyüme ve gelişmenin izlenmesi (DSÖ Çocuk Büyüme Standartları; Neyzi ve Ertuğrul, Pediatri; çocuk sağlığı lisans ders kitapları); büyüme izlemi"
+    },
+    {
+     "q": "Beş yaşındaki bir çocuğun ağırlığı 20 kg, boyu 110 cm'dir. Bu çocuğun beden kütle indeksi (BKİ) yaklaşık kaç kg/m²'dir?",
+     "o": [
+      "12,4",
+      "15,2",
+      "18,2",
+      "16,5",
+      "22,0"
+     ],
+     "a": 3,
+     "e": "BKİ = ağırlık (kg) / boy² (m²). Boy 1,10 m olduğundan boy² = 1,21 m²'dir. 20 / 1,21 ≈ 16,5 (cevap 16,5). Boyu metreye çevirmeden ya da karesini almadan hesap yapmak 18,2 (20/1,10) gibi değerlere götürür. Çocuklarda BKİ değeri tek başına yetişkin sınırlarıyla değil, yaşa ve cinsiyete göre BKİ persentil ya da z-skor eğrileriyle yorumlanır.",
+     "l": 2,
+     "k": "Büyüme ve gelişmenin izlenmesi (DSÖ Çocuk Büyüme Standartları; Neyzi ve Ertuğrul, Pediatri; çocuk sağlığı lisans ders kitapları); beden kütle indeksi"
+    },
+    {
+     "q": "Çocuklarda BKİ'nin yorumlanmasıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Çocuklarda da yetişkinlerdeki gibi BKİ 25 ve üzeri fazla kilo, 30 ve üzeri obezite kabul edilir.",
+      "Çocuklarda BKİ yaş ve cinsiyete özgü persentil ya da z-skor eğrileriyle değerlendirilir; CDC ölçütlerine göre 95. persentil ve üzeri obezite olarak kabul edilir.",
+      "BKİ çocuklarda kullanılamaz, çünkü boy sürekli değişir.",
+      "Okul öncesi dönemde BKİ yaşla birlikte sürekli ve düzenli olarak artar.",
+      "BKİ 50. persentilin altında olan çocuklar zayıf sayılır."
+     ],
+     "a": 1,
+     "e": "Çocukluk döneminde vücut yağ oranı yaşla ve cinsiyete göre değiştiğinden BKİ sabit eşiklerle değil referans eğrileriyle yorumlanır. CDC ölçütlerinde 85–95. persentil fazla kilolu, 95. persentil ve üzeri obez kabul edilir; DSÖ ise z-skorlarını kullanır. Okul öncesinde BKİ önce düşer, yaklaşık 5–6 yaş civarında yeniden yükselmeye başlar (adipozite geri dönüşü). 50. persentilin altı zayıflık anlamına gelmez.",
+     "l": 3,
+     "k": "Büyüme ve gelişmenin izlenmesi (DSÖ Çocuk Büyüme Standartları; Neyzi ve Ertuğrul, Pediatri; çocuk sağlığı lisans ders kitapları); BKİ persentilleri"
+    },
+    {
+     "q": "Doğum boyu 50 cm olan sağlıklı bir bebeğin, genel büyüme kuralına göre birinci yaşını doldurduğunda boyunun yaklaşık kaç cm olması beklenir?",
+     "o": [
+      "60",
+      "65",
+      "75",
+      "85",
+      "100"
+     ],
+     "a": 2,
+     "e": "Sağlıklı bir bebeğin boyu ilk yılda yaklaşık %50 artar; 1 yaşında doğum boyunun yaklaşık 1,5 katına ulaşır: 50 × 1,5 = 75 cm (cevap 75). Boyun iki katına (100 cm) ulaşması yaklaşık 4 yaşında beklenir. Ağırlık ise ilk yılda daha hızlı artar ve 1 yaşında doğum ağırlığının yaklaşık üç katına ulaşır. Boy ve ağırlık kurallarını karıştırmak en sık hatadır.",
+     "l": 1,
+     "k": "Büyüme ve gelişmenin izlenmesi (DSÖ Çocuk Büyüme Standartları; Neyzi ve Ertuğrul, Pediatri; çocuk sağlığı lisans ders kitapları); büyüme hızları"
+    },
+    {
+     "q": "Doğum sonrası yaşamda fiziksel büyüme hızının en yüksek olduğu iki dönem aşağıdakilerin hangisinde birlikte verilmiştir?",
+     "o": [
+      "Bebeklik (özellikle ilk yıl) ve ergenlik",
+      "Okul öncesi dönem ve orta çocukluk",
+      "Orta çocukluk ve yetişkinlik",
+      "Bebeklik ve okul öncesi dönem sonu (5–6 yaş)",
+      "Okul öncesi dönem ve yetişkinlik"
+     ],
+     "a": 0,
+     "e": "Doğum sonrası büyüme iki hızlanma dönemi gösterir: yaşamın ilk yılı (ve daha az ölçüde ikinci yıl) ile ergenlikteki büyüme atılımı. Okul öncesi ve orta çocukluk dönemlerinde büyüme daha yavaş ve düzenlidir; bu nedenle okul öncesi çocukların iştahı bebekliğe göre azalabilir. Bu durum ailelere \"çocuğum yemek yemiyor\" kaygısıyla ilgili danışmanlıkta açıklanmalıdır.",
+     "l": 1,
+     "k": "Büyüme ve gelişmenin izlenmesi (DSÖ Çocuk Büyüme Standartları; Neyzi ve Ertuğrul, Pediatri; çocuk sağlığı lisans ders kitapları); büyüme dönemleri"
+    },
+    {
+     "q": "DSÖ'nün antropometrik sınıflamasında aşağıdaki gösterge – yorum eşleştirmelerinden hangisi doğrudur?",
+     "o": [
+      "Yaşa göre boyun düşük olması – akut zayıflık",
+      "Boya göre ağırlığın düşük olması – bodurluk",
+      "Yaşa göre ağırlığın yüksek olması – kronik yetersiz beslenme",
+      "Boya göre ağırlığın düşük olması – genetik kısa boy",
+      "Yaşa göre boyun düşük olması – bodurluk (kronik yetersiz beslenme)"
+     ],
+     "a": 4,
+     "e": "Yaşa göre boy düşüklüğü (bodurluk) uzun süreli yetersiz beslenme ve tekrarlayan enfeksiyonların sonucudur ve kronik durumu gösterir. Boya göre ağırlık düşüklüğü (zayıflık, wasting) yakın dönemde yaşanan akut ağırlık kaybını gösterir. Yaşa göre ağırlık düşüklüğü ise hem akut hem kronik durumu yansıtan bileşik bir göstergedir. Genetik kısa boyda boya göre ağırlık normaldir.",
+     "l": 3,
+     "k": "Büyüme ve gelişmenin izlenmesi (DSÖ Çocuk Büyüme Standartları; Neyzi ve Ertuğrul, Pediatri; çocuk sağlığı lisans ders kitapları); DSÖ antropometrik göstergeleri"
+    },
+    {
+     "q": "Yetersiz beslenen bir çocukta yaygın ödem, şiş karın, saç renginde açılma ve deri döküntüleri gözlenmektedir; çocuğun enerji alımı kısmen yeterli, protein alımı ise çok düşüktür. Bu tablo aşağıdakilerden hangisidir?",
+     "o": [
+      "Marasmus",
+      "Kwashiorkor",
+      "Raşitizm",
+      "Skorbüt",
+      "Gelişme geriliği olmayan obezite"
+     ],
+     "a": 1,
+     "e": "Kwashiorkor, özellikle protein yetersizliğinin ön planda olduğu ağır malnütrisyon tablosudur; ödem (kan proteinlerinin düşmesine bağlı), şiş karın, yağlı karaciğer, saç ve deri değişiklikleri tipiktir. Marasmus ise enerji ve protein birlikte yetersiz olduğunda görülür; ödem yoktur, kas ve yağ dokusu erimiş, yüz \"yaşlı\" görünümdedir. Raşitizm D vitamini, skorbüt C vitamini eksikliğidir.",
+     "l": 2,
+     "k": "Anne ve çocuk beslenmesi (DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; Baysal, Beslenme); protein-enerji malnütrisyonu"
+    },
+    {
+     "q": "Bir bebekte ön fontanel (bıngıldak) ile ilgili gözlemler ve olası anlamları eşleştirilmiştir. Bu eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Belirgin biçimde çökük bıngıldak – sıvı kaybı (dehidratasyon) belirtisi olabilir",
+      "Gergin ve kabarık bıngıldak – kafa içi basınç artışı belirtisi olabilir",
+      "Bıngıldağın beklenenden çok erken kapanması – kafatası dikişlerinin erken kapanması açısından değerlendirilmelidir",
+      "Bıngıldağın hafif nabız atışıyla inip kalkması – acil müdahale gerektiren kafa içi kanama",
+      "Bıngıldağın kapanmasının çok gecikmesi – raşitizm ya da hipotiroidi açısından değerlendirilmelidir"
+     ],
+     "a": 3,
+     "e": "Ön fontanelin yumuşak dokusunun altındaki damar atımına bağlı hafif inip kalkması normal bir bulgudur ve tek başına kanama göstergesi değildir. Çökük fontanel sıvı kaybının, gergin-kabarık fontanel (bebek ağlamıyorken) kafa içi basınç artışının işareti olabilir. Erken kapanma kafatası gelişimini etkileyebileceğinden, geç kapanma ise raşitizm veya hipotiroidi gibi durumlar açısından değerlendirilir.",
+     "l": 3,
+     "k": "Büyüme ve gelişmenin izlenmesi (DSÖ Çocuk Büyüme Standartları; Neyzi ve Ertuğrul, Pediatri; çocuk sağlığı lisans ders kitapları); fontanel değerlendirmesi"
+    },
+    {
+     "q": "Aşağıdaki bağışıklık türü – örnek eşleştirmelerinden hangisi doğrudur?",
+     "o": [
+      "Kızamık geçirdikten sonra oluşan bağışıklık – yapay aktif bağışıklık",
+      "Kızamık aşısıyla oluşan bağışıklık – doğal aktif bağışıklık",
+      "Anne sütüyle bebeğe geçen antikorlar – doğal pasif bağışıklık",
+      "Tetanoz immünglobulini (serum) uygulanması – yapay aktif bağışıklık",
+      "Plasentadan bebeğe geçen antikorlar – yapay pasif bağışıklık"
+     ],
+     "a": 2,
+     "e": "Aktif bağışıklıkta vücut antikoru kendisi üretir: hastalığı geçirmek doğal aktif, aşı yapay aktif bağışıklıktır ve kalıcıdır. Pasif bağışıklıkta hazır antikor dışarıdan gelir ve geçicidir: plasenta ve anne sütüyle geçiş doğal pasif, immünglobulin (serum) uygulaması yapay pasif bağışıklıktır. Bu nedenle anne sütündeki antikorlar doğal pasif bağışıklık sağlar.",
+     "l": 3,
+     "k": "Bağışıklama ve aşılar (Sağlık Bakanlığı Genişletilmiş Bağışıklama Programı; DSÖ bağışıklama ilkeleri; pediatri ders kitapları); bağışıklık türleri"
+    },
+    {
+     "q": "Bir toplulukta aşılanmış bireylerin oranı yeterince yüksek olduğunda, aşı olamayan yenidoğanlar ve bağışıklığı baskılanmış çocuklar da hastalıktan dolaylı olarak korunur. Bu durum aşağıdaki kavramlardan hangisiyle açıklanır?",
+     "o": [
+      "Pasif bağışıklık",
+      "Kuluçka dönemi",
+      "Antijenik kayma",
+      "Toplum (sürü) bağışıklığı",
+      "Taşıyıcılık"
+     ],
+     "a": 3,
+     "e": "Toplum bağışıklığı, bağışık bireylerin oranı belli bir eşiğin üzerine çıktığında etkenin kişiden kişiye yayılma zincirinin kırılmasıdır; böylece aşı olamayanlar da korunur. Bu eşik hastalığın bulaştırıcılığına göre değişir; kızamık gibi çok bulaşıcı hastalıklarda çok yüksek aşılama oranı gerekir. Pasif bağışıklık hazır antikorla, kuluçka dönemi enfeksiyonla belirtiler arasındaki süreyle ilgilidir.",
+     "l": 1,
+     "k": "Bağışıklama ve aşılar (Sağlık Bakanlığı Genişletilmiş Bağışıklama Programı; DSÖ bağışıklama ilkeleri; pediatri ders kitapları); toplum bağışıklığı"
+    },
+    {
+     "q": "Aşağıdaki aşılardan hangisi canlı zayıflatılmış (atenüe) aşıdır?",
+     "o": [
+      "Hepatit B aşısı",
+      "Tetanoz toksoidi",
+      "Kızamık-kızamıkçık-kabakulak (KKK) aşısı",
+      "İnaktive çocuk felci aşısı (İPA)",
+      "Konjuge pnömokok aşısı"
+     ],
+     "a": 2,
+     "e": "KKK, hastalık yapma gücü zayıflatılmış canlı virüsler içerir; su çiçeği aşısı, BCG ve oral çocuk felci aşısı da canlı aşılardır. Canlı aşılar bağışıklığı ileri derecede baskılanmış kişilere genellikle uygulanmaz. Hepatit B aşısı rekombinant protein, tetanoz aşısı toksoid, İPA öldürülmüş virüs, konjuge pnömokok aşısı ise polisakkarit-protein konjugatı içeren cansız aşılardır.",
+     "l": 2,
+     "k": "Bağışıklama ve aşılar (Sağlık Bakanlığı Genişletilmiş Bağışıklama Programı; DSÖ bağışıklama ilkeleri; pediatri ders kitapları); aşı türleri"
+    },
+    {
+     "q": "Aşıların üretimden uygulamaya kadar etkinliğini korumak için uyulması gereken \"soğuk zincir\" kuralına göre aşıların çoğu hangi sıcaklık aralığında saklanmalıdır?",
+     "o": [
+      "+2 °C ile +8 °C arasında, dondurulmadan",
+      "−20 °C'nin altında, dondurularak",
+      "0 °C ile −5 °C arasında",
+      "+10 °C ile +15 °C arasında",
+      "Oda sıcaklığında, ışıktan korunarak"
+     ],
+     "a": 0,
+     "e": "Rutin aşıların büyük çoğunluğu buzdolabı sıcaklığında, +2 °C ile +8 °C arasında saklanır; dondurulmamalıdır, çünkü özellikle toksoid ve adjuvanlı aşılar donmayla etkinliğini yitirir. Soğuk zincirin herhangi bir halkasında kırılma, aşının görünüşü değişmese de koruyuculuğunu azaltabilir. Oda sıcaklığı ve +10 °C üzeri sıcaklıklar aşı etkinliğini bozar.",
+     "l": 1,
+     "k": "Bağışıklama ve aşılar (Sağlık Bakanlığı Genişletilmiş Bağışıklama Programı; DSÖ bağışıklama ilkeleri; pediatri ders kitapları); soğuk zincir"
+    },
+    {
+     "q": "Türkiye'deki rutin çocukluk dönemi aşı takviminde bebeğe doğumdan sonraki ilk saatler içinde, hastanede yapılan aşı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kızamık-kızamıkçık-kabakulak aşısı",
+      "Hepatit B aşısının ilk dozu",
+      "Su çiçeği aşısı",
+      "Hepatit A aşısı",
+      "Tetanoz-difteri (Td) aşısı"
+     ],
+     "a": 1,
+     "e": "Hepatit B aşısının ilk dozu doğumdan hemen sonra yapılır; amaç özellikle doğum sırasında anneden bebeğe bulaşmayı önlemektir. KKK ve su çiçeği gibi canlı aşılar, anneden geçen antikorların etkisi azaldıktan sonra yaklaşık bir yaşında uygulanır. Hepatit A aşısı ikinci yaş içinde, Td aşısı ise ergenlikte yapılır. Takvimdeki güncel dozlar için Sağlık Bakanlığı takvimi esas alınır.",
+     "l": 1,
+     "k": "Bağışıklama ve aşılar (Sağlık Bakanlığı Genişletilmiş Bağışıklama Programı; DSÖ bağışıklama ilkeleri; pediatri ders kitapları); Genişletilmiş Bağışıklama Programı"
+    },
+    {
+     "q": "Okul öncesi öğretmeni, sabah aşı olduğunu öğrendiği bir çocukta öğleden sonra aşı yerinde hafif kızarıklık ve 37,8 °C ateş gözlemlemiştir. Çocuğun genel durumu iyidir. Öğretmenin yapması en uygun olan davranış hangisidir?",
+     "o": [
+      "Çocuğa reçetesiz ateş düşürücü ilaç vermek",
+      "Aşı yerine sıcak kompres uygulamak",
+      "Hemen 112'yi arayarak ambulans çağırmak",
+      "Aileyi aşının yan etkisi nedeniyle bir sonraki dozu yaptırmamaları konusunda uyarmak",
+      "Bunun aşıya bağlı sık görülen hafif bir tepki olabileceğini bilerek çocuğu izlemek, aileyi bilgilendirmek ve durum ağırlaşırsa sağlık kuruluşuna yönlendirmek"
+     ],
+     "a": 4,
+     "e": "Aşı yerinde hafif kızarıklık, şişlik ve hafif ateş sık görülen, kendiliğinden geçen tepkilerdir. Öğretmen çocuğu izler, aileye bilgi verir; solunum güçlüğü, yaygın döküntü, bilinç değişikliği gibi ağır belirtiler olursa acil yardım ister. Öğretmen ailenin yazılı izni ve hekim önerisi olmadan ilaç veremez. Hafif tepki sonraki dozları ertelemek için gerekçe değildir; bu karar hekime aittir.",
+     "l": 1,
+     "k": "Bağışıklama ve aşılar (Sağlık Bakanlığı Genişletilmiş Bağışıklama Programı; DSÖ bağışıklama ilkeleri; pediatri ders kitapları); aşı sonrası istenmeyen etkiler"
+    },
+    {
+     "q": "Aşılarla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Hafif soğuk algınlığı ya da düşük ateşli hafif bir hastalık tek başına aşıyı ertelemek için yeterli bir neden değildir.\nII. Canlı aşılar, bağışıklığı ileri derecede baskılanmış çocuklara genellikle uygulanmaz.\nIII. Bir aşının dozları arasındaki süre uzarsa aşı şemasına baştan başlanması gerekir.",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "Yalnız III",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 1,
+     "e": "I doğrudur: DSÖ ve ulusal rehberler, hafif üst solunum yolu enfeksiyonunun ya da düşük ateşli hafif hastalığın aşılamaya engel olmadığını belirtir; gereksiz ertelemeler aşısız kalma riskini artırır. II doğrudur: canlı aşılar ağır bağışıklık yetmezliğinde hastalık oluşturabilir. III yanlıştır: dozlar arası süre uzasa da şemaya baştan başlanmaz, kalan dozlarla tamamlanır.",
+     "l": 3,
+     "k": "Bağışıklama ve aşılar (Sağlık Bakanlığı Genişletilmiş Bağışıklama Programı; DSÖ bağışıklama ilkeleri; pediatri ders kitapları); aşı uygulama ilkeleri"
+    },
+    {
+     "q": "Yüksek ateş, öksürük, burun akıntısı ve gözlerde kızarıklıkla başlayan; ağız içinde yanak mukozasında beyaz noktacıklar görülen ve birkaç gün sonra yüzden başlayıp aşağı doğru yayılan döküntünün eklendiği hastalık aşağıdakilerden hangisidir?",
+     "o": [
+      "Su çiçeği",
+      "Kızamıkçık",
+      "Kızamık",
+      "Kızıl",
+      "Altıncı hastalık (roseola)"
+     ],
+     "a": 2,
+     "e": "Kızamığın öncül döneminde ateş, öksürük, burun akıntısı ve konjonktivit görülür; yanak mukozasındaki beyaz-gri noktalar Koplik lekeleridir ve kızamığa özgüdür. Döküntü saç çizgisi ve yüzden başlayıp gövde ve bacaklara iner. Su çiçeğinde içi sıvı dolu kabarcıklar farklı evrelerde birlikte bulunur. Kızıl zımpara kâğıdı gibi döküntü ve çilek dil ile, roseola ise ateş düştükten sonra çıkan döküntüyle tanınır.",
+     "l": 2,
+     "k": "Çocukluk çağı bulaşıcı hastalıkları (Neyzi ve Ertuğrul, Pediatri; Nelson Textbook of Pediatrics; okul öncesinde sağlık lisans dersleri); kızamık"
+    },
+    {
+     "q": "Bir çocuğun gövdesinde aynı anda kırmızı lekeler, kabarcıklar, içi sıvı dolu veziküller ve kabuklanmış lezyonların birlikte bulunduğu, şiddetli kaşıntılı döküntü gözlenmektedir. Bu hastalık ve çocuğun kuruma dönebilmesi için genel ölçüt aşağıdakilerin hangisinde birlikte doğru verilmiştir?",
+     "o": [
+      "Su çiçeği – tüm lezyonlar kabuklanınca",
+      "Kızamık – döküntü başladığı gün",
+      "Su çiçeği – ateş düşer düşmez, lezyonlara bakılmaksızın",
+      "Kızıl – kaşıntı geçtiğinde",
+      "Uyuz – ilk kabarcık görüldüğü anda"
+     ],
+     "a": 0,
+     "e": "Su çiçeğinde döküntüler dalgalar hâlinde çıktığından farklı evrelerdeki lezyonlar (leke, kabarcık, vezikül, kabuk) aynı anda görülür. Veziküllerin içindeki sıvı virüs içerir; bu nedenle çocuk tüm lezyonlar kabuklanana kadar bulaştırıcı kabul edilir ve kuruma ancak bundan sonra döner. Ateşin düşmesi tek başına yeterli değildir. Kızamık ve kızılda döküntü yapısı farklıdır.",
+     "l": 2,
+     "k": "Çocukluk çağı bulaşıcı hastalıkları (Neyzi ve Ertuğrul, Pediatri; Nelson Textbook of Pediatrics; okul öncesinde sağlık lisans dersleri); su çiçeği"
+    },
+    {
+     "q": "Kulak önünde ve çene açısında tükürük bezlerinin (özellikle parotis) ağrılı şişmesiyle seyreden, aşıyla önlenebilen ve erkeklerde ergenlik sonrası testis iltihabına yol açabilen hastalık aşağıdakilerden hangisidir?",
+     "o": [
+      "Kızamıkçık",
+      "Boğmaca",
+      "Difteri",
+      "Hepatit A",
+      "Kabakulak"
+     ],
+     "a": 4,
+     "e": "Kabakulak, tükürük bezlerinin, en sık parotis bezinin şişmesiyle seyreden viral bir hastalıktır; KKK aşısıyla önlenir. Komplikasyonları arasında ergenlik sonrası erkeklerde orşit (testis iltihabı), menenjit ve pankreatit sayılır. Kızamıkçık hafif döküntülüdür ama gebelikte bebeğe zarar verir. Boğmaca nöbet tarzı öksürük, difteri boğazda zar, hepatit A sarılık ile tanınır.",
+     "l": 1,
+     "k": "Çocukluk çağı bulaşıcı hastalıkları (Neyzi ve Ertuğrul, Pediatri; Nelson Textbook of Pediatrics; okul öncesinde sağlık lisans dersleri); kabakulak"
+    },
+    {
+     "q": "Ardı ardına gelen, çocuğun soluk alamayacak kadar uzun süren öksürük nöbetlerinin derin bir soluk alırken çıkan \"horoz ötüşü\" benzeri sesle sonlandığı ve küçük bebeklerde ağır seyredebilen hastalık aşağıdakilerden hangisidir?",
+     "o": [
+      "Kızamık",
+      "Kabakulak",
+      "Su çiçeği",
+      "Boğmaca",
+      "Kızamıkçık"
+     ],
+     "a": 3,
+     "e": "Boğmaca (pertusis) Bordetella pertussis bakterisinin yol açtığı, nöbet tarzı öksürük ve ardından gelen karakteristik inspiratuvar sesle tanınan bir hastalıktır; küçük bebeklerde soluk durması ve beslenme güçlüğüyle ağır seyredebilir. Difteri-boğmaca-tetanoz içeren karma aşılarla önlenir. Kızamıkta öksürük vardır ama tablo döküntüyle sürer; kabakulak, su çiçeği ve kızamıkçıkta nöbet tarzı öksürük beklenmez.",
+     "l": 1,
+     "k": "Çocukluk çağı bulaşıcı hastalıkları (Neyzi ve Ertuğrul, Pediatri; Nelson Textbook of Pediatrics; okul öncesinde sağlık lisans dersleri); boğmaca"
+    },
+    {
+     "q": "Boğaz ağrısı ve ateşle başlayan, dilin kırmızı ve kabarık (çilek dil) görüldüğü, gövdede dokunulduğunda zımpara kâğıdı hissi veren ince döküntünün geliştiği bir çocuk için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Bu tablo viral bir hastalık olan kızamığı düşündürür; tedavi gerekmez.",
+      "Bu tablo A grubu streptokokların yol açtığı kızılı düşündürür; antibiyotik tedavisi akut romatizmal ateş gibi komplikasyonları önlemek için önemlidir.",
+      "Bu tablo aşıyla önlenen su çiçeğini düşündürür; çocuk lezyonlar kabuklanana kadar bekletilir.",
+      "Bu tablo besin alerjisidir; bulaşıcı değildir.",
+      "Bu tablo kabakulağın deri belirtisidir."
+     ],
+     "a": 1,
+     "e": "Kızıl, A grubu beta hemolitik streptokokların toksinine bağlı bir tablodur: boğaz enfeksiyonu, çilek dil, zımpara kâğıdı gibi döküntü ve deri kıvrımlarında belirginleşen kızarıklık tipiktir. Bakteriyel olduğundan hekim tarafından antibiyotikle tedavi edilir; tedavi akut romatizmal ateş ve böbrek iltihabı gibi komplikasyon riskini azaltır. Kızamık ve su çiçeği viral, döküntüleri farklı yapıdadır.",
+     "l": 2,
+     "k": "Çocukluk çağı bulaşıcı hastalıkları (Neyzi ve Ertuğrul, Pediatri; Nelson Textbook of Pediatrics; okul öncesinde sağlık lisans dersleri); kızıl"
+    },
+    {
+     "q": "Okul öncesi bir sınıfta birkaç çocuğun saçında bit ve sirke saptanmıştır. Öğretmenin yapması gerekenlerle ilgili aşağıdakilerden hangisi uygun değildir?",
+     "o": [
+      "Tüm ailelere damgalamadan, gizliliği koruyarak bilgilendirme yazısı göndermek",
+      "Ortak kullanılan tarak, şapka, yastık gibi eşyaların paylaşılmamasını sağlamak",
+      "Bitin kişisel temizlik eksikliğinden kaynaklandığını vurgulayarak bit saptanan çocukları sınıf önünde uyarmak",
+      "Ailelere uygun tedavi ve sirkelerin taranarak temizlenmesi konusunda sağlık kuruluşuna başvurmalarını önermek",
+      "Tedavinin ailedeki diğer bireylerin de kontrolünü içermesi gerektiğini belirtmek"
+     ],
+     "a": 2,
+     "e": "Baş biti yakın baş teması ve ortak eşyalarla yayılır; temiz saçlı çocuklarda da sık görülür ve tek başına hijyen eksikliğinin göstergesi değildir. Çocukları sınıf önünde teşhir etmek damgalamaya ve çocuğun duygusal zarar görmesine yol açar; çocuk hakları ve gizlilik ilkesine aykırıdır. Ailelerin bilgilendirilmesi, ortak eşyaların paylaşılmaması ve ailece kontrol önerilen uygulamalardır.",
+     "l": 2,
+     "k": "Çocukluk çağı bulaşıcı hastalıkları (Neyzi ve Ertuğrul, Pediatri; Nelson Textbook of Pediatrics; okul öncesinde sağlık lisans dersleri); pedikülozis"
+    },
+    {
+     "q": "Özellikle geceleri artan şiddetli kaşıntı, parmak aralarında, el bileklerinde ve bel çevresinde ince kabarık çizgiler ve küçük kabarcıklarla seyreden, aile bireylerine de kolayca bulaşan deri hastalığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mantar enfeksiyonu (saçkıran)",
+      "Egzama",
+      "Su çiçeği",
+      "Kızamıkçık",
+      "Uyuz"
+     ],
+     "a": 4,
+     "e": "Uyuz, deriye tüneller açan bir akarın (Sarcoptes scabiei) yol açtığı, gece artan kaşıntıyla tanınan bulaşıcı bir hastalıktır; parmak araları, bilekler, koltuk altı ve bel çevresi tipik yerleşim alanlarıdır. Yakın temasla bulaştığından tedavide tüm aile bireyleri birlikte ele alınır, giysi ve yatak takımları sıcak yıkanır. Egzama bulaşıcı değildir; saçkıran ise yuvarlak, kepekli lekelerle seyreder.",
+     "l": 2,
+     "k": "Çocukluk çağı bulaşıcı hastalıkları (Neyzi ve Ertuğrul, Pediatri; Nelson Textbook of Pediatrics; okul öncesinde sağlık lisans dersleri); uyuz"
+    },
+    {
+     "q": "Aşağıdaki hastalık – başlıca bulaşma yolu eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Hepatit B – kan ve vücut sıvılarıyla",
+      "Kızamık – solunum yoluyla (damlacık ve havada asılı parçacıklar)",
+      "Rotavirüs ishali – fekal-oral yolla",
+      "Hepatit A – kan ve kan ürünleri yoluyla",
+      "Tetanoz – toprak ya da hayvan dışkısıyla kirlenmiş yaralar yoluyla"
+     ],
+     "a": 3,
+     "e": "Hepatit A, dışkıyla kirlenmiş su ve besinlerle, yani fekal-oral yolla bulaşır; el hijyeni ve güvenli su bu nedenle temel korunma yollarıdır. Kan ve vücut sıvılarıyla bulaşan Hepatit B'dir. Kızamık solunum yoluyla bulaşır ve en bulaşıcı hastalıklardandır. Rotavirüs fekal-oral yolla yayılır. Tetanoz kişiden kişiye bulaşmaz; sporlar kirli yaralardan girer.",
+     "l": 3,
+     "k": "Çocukluk çağı bulaşıcı hastalıkları (Neyzi ve Ertuğrul, Pediatri; Nelson Textbook of Pediatrics; okul öncesinde sağlık lisans dersleri); bulaşma yolları"
+    },
+    {
+     "q": "Bulaşıcı hastalıklarla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Kuluçka süresi, etkenin vücuda girmesiyle ilk belirtilerin ortaya çıkması arasında geçen süredir.\nII. Bazı hastalıklarda kişi belirtiler başlamadan önce de hastalığı bulaştırabilir.\nIII. Belirti göstermeyen taşıyıcılar hastalığı bulaştıramaz.",
+     "o": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "I doğru bir tanımdır. II doğrudur: örneğin kızamık ve su çiçeği döküntü çıkmadan önceki günlerde de bulaştırıcıdır; bu nedenle tanı konduktan sonra sınıftaki temaslılar izlenir. III yanlıştır: taşıyıcılar belirti göstermeden etkeni taşıyıp yayabilir (ör. bazı bağırsak enfeksiyonları, hepatit B). Bu nedenle hijyen kuralları belirti olup olmamasına bakılmaksızın herkese uygulanır.",
+     "l": 3,
+     "k": "Çocukluk çağı bulaşıcı hastalıkları (Neyzi ve Ertuğrul, Pediatri; Nelson Textbook of Pediatrics; okul öncesinde sağlık lisans dersleri); kuluçka süresi ve taşıyıcılık"
+    },
+    {
+     "q": "İshal ve kusması olan üç yaşındaki bir çocukta aşağıdaki bulgulardan hangisi sıvı kaybının (dehidratasyonun) ağırlaştığını en çok düşündürür?",
+     "o": [
+      "Günde bir kez yumuşak dışkılama",
+      "Yemek sonrası hafif hıçkırık",
+      "Oyun sırasında yanaklarının kızarması",
+      "Ağız içinin kuru olması, gözyaşı olmadan ağlaması ve saatlerdir idrar yapmaması",
+      "Su içmek istemesi ve idrar renginin açık olması"
+     ],
+     "a": 3,
+     "e": "Dehidratasyonun belirtileri arasında ağız ve dil kuruluğu, gözyaşsız ağlama, idrar miktarının azalması ya da hiç olmaması, çökük gözler, halsizlik ve uykuya eğilim sayılır. Bu bulgular varsa çocuk gecikmeden sağlık kuruluşuna götürülür. Hafif sıvı kaybında ağızdan sıvı-tuz (oral rehidratasyon) çözeltisi kullanılır. Açık renkli idrar ve normal dışkılama yeterli sıvı alımını gösterir.",
+     "l": 2,
+     "k": "Çocukluk çağı bulaşıcı hastalıkları (Neyzi ve Ertuğrul, Pediatri; Nelson Textbook of Pediatrics; okul öncesinde sağlık lisans dersleri); ishal ve dehidratasyon"
+    },
+    {
+     "q": "Temel yaşam desteği uygulanan bir çocukta göğüs basısının derinliği ve hızı aşağıdakilerin hangisinde doğru verilmiştir?",
+     "o": [
+      "Göğüs ön-arka çapının yarısı kadar; dakikada 60–80 bası",
+      "Yaklaşık 1 cm; dakikada 140–160 bası",
+      "Göğüs ön-arka çapının yaklaşık üçte biri kadar; dakikada 60 bası",
+      "Göğsün tamamen çökeceği kadar; dakikada 200 bası",
+      "Göğüs ön-arka çapının yaklaşık üçte biri kadar; dakikada 100–120 bası"
+     ],
+     "a": 4,
+     "e": "Çocuk ve bebeklerde göğüs basısı, göğüs ön-arka çapının yaklaşık üçte biri kadar derinlikte yapılır (çocukta yaklaşık 5 cm, bebekte yaklaşık 4 cm) ve hız dakikada 100–120'dir; her basıdan sonra göğsün eski hâline dönmesine izin verilir. Çok yüzeysel bası etkili dolaşım sağlamaz; aşırı derin bası yaralanmaya yol açar. Dakikada 60 bası yetersiz, 140 üzeri ise etkisiz dolum demektir.",
+     "l": 3,
+     "k": "Kazalar ve ilk yardım (Sağlık Bakanlığı İlk Yardım Yönetmeliği ve temel ilk yardım eğitim içerikleri; Avrupa Resüsitasyon Konseyi çocuk temel yaşam desteği ilkeleri); çocukta temel yaşam desteği"
+    },
+    {
+     "q": "Bir yaşından küçük, bilinci açık olan bir bebek yabancı cisim nedeniyle etkili biçimde öksüremiyor ve solunum yapamıyorsa ilk yardımcının uygulaması gereken yöntem aşağıdakilerden hangisidir?",
+     "o": [
+      "Bebeği ayakta tutup karın bölgesine Heimlich manevrası uygulamak",
+      "Parmakla ağız içini körlemesine yoklayarak cismi çıkarmaya çalışmak",
+      "Bebeği yüzüstü önkola yatırıp başı aşağıda olacak biçimde kürek kemikleri arasına 5 kez vurmak, ardından sırtüstü çevirip göğüs kemiği üzerine 5 kez bası uygulamak",
+      "Bebeği ayaklarından tutup baş aşağı sallamak",
+      "Bebeğe su içirerek cismin aşağı inmesini sağlamak"
+     ],
+     "a": 2,
+     "e": "Bir yaşından küçük bebeklerde karın organları yaralanmaya çok açık olduğundan karına bası (Heimlich) uygulanmaz. Bebek önkol üzerinde yüzüstü, başı gövdeden aşağıda tutularak kürek kemikleri arasına 5 sırt vuruşu yapılır; cisim çıkmazsa sırtüstü çevrilip göğüs ortasına 5 göğüs basısı uygulanır ve döngü sürdürülür. Körlemesine parmak sokmak cismi daha derine itebilir; sallamak ve su içirmek tehlikelidir.",
+     "l": 2,
+     "k": "Kazalar ve ilk yardım (Sağlık Bakanlığı İlk Yardım Yönetmeliği ve temel ilk yardım eğitim içerikleri; Avrupa Resüsitasyon Konseyi çocuk temel yaşam desteği ilkeleri); bebekte yabancı cisim tıkanması"
+    },
+    {
+     "q": "Okul öncesi öğretmeni, dört yaşındaki bir çocuğun temizlik dolabını açıp çamaşır suyu içtiğini görmüştür. Çocuğun bilinci açıktır. Öğretmenin yapması gerekenlerle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Çocuğu kusturmaya çalışmadan 112 Acil Çağrı Merkezi'ni ya da 114 Ulusal Zehir Danışma Merkezi'ni aramak ve ürünün ambalajını sağlık ekibine göstermek üzere saklamak",
+      "Parmağını boğazına sokarak çocuğu kusturmak",
+      "Zehri nötrleştirmesi için çocuğa sirke ya da limon suyu içirmek",
+      "Çocuğa yoğurt yedirip durumun geçmesini beklemek",
+      "Çocuğu hemen uyutup dinlendirmek"
+     ],
+     "a": 0,
+     "e": "Yakıcı (koroziv) maddelerle zehirlenmelerde kusturmak, maddenin yemek borusu ve ağızdan ikinci kez geçerek hasarı artırmasına ve solunum yoluna kaçmasına neden olabilir; kusturma yapılmaz. Ulusal Zehir Danışma Merkezi 114'ten ya da 112'den yönlendirme alınır; ürünün ambalajı ve etiketi sağlık ekibine gösterilir. Asit ya da başka bir madde içirerek nötrleştirmeye çalışmak tehlikelidir.",
+     "l": 1,
+     "k": "Kazalar ve ilk yardım (Sağlık Bakanlığı İlk Yardım Yönetmeliği ve temel ilk yardım eğitim içerikleri; Avrupa Resüsitasyon Konseyi çocuk temel yaşam desteği ilkeleri); zehirlenmelerde ilk yardım"
+    },
+    {
+     "q": "Yanık derinliğiyle ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+     "o": [
+      "Birinci derece yanık – içi sıvı dolu büllerle (kabarcıklarla) seyreder.",
+      "Derinin tüm katmanlarının hasar gördüğü yanıkta sinir uçları da zarar gördüğü için yanık alanında ağrı az olabilir.",
+      "İkinci derece yanık – deride yalnız kızarıklık vardır, kabarcık oluşmaz.",
+      "Üçüncü derece yanık – yalnız deri yüzeyini etkiler ve izsiz iyileşir.",
+      "Yanığın derinliği ne olursa olsun ağrı şiddeti her zaman en fazladır."
+     ],
+     "a": 1,
+     "e": "Birinci derece yanık yalnız üst deriyi etkiler; kızarıklık ve ağrı vardır, kabarcık yoktur. İkinci derece yanıkta içi sıvı dolu büller oluşur ve çok ağrılıdır. Üçüncü derece yanık derinin tüm katmanlarını ve sinir uçlarını etkiler; bu nedenle yanık alanı beyaz, kahverengi ya da kömürleşmiş görünebilir ve ağrı az olabilir. Ağrının azlığı yanığın hafif olduğu anlamına gelmez.",
+     "l": 3,
+     "k": "Kazalar ve ilk yardım (Sağlık Bakanlığı İlk Yardım Yönetmeliği ve temel ilk yardım eğitim içerikleri; Avrupa Resüsitasyon Konseyi çocuk temel yaşam desteği ilkeleri); yanık dereceleri"
+    },
+    {
+     "q": "Bir çocukta yanık yüzeyinin genişliğini kabaca tahmin etmek için kullanılan \"avuç içi kuralı\"na göre, çocuğun kendi parmakları dâhil avuç içi büyüklüğündeki alan vücut yüzeyinin yaklaşık yüzde kaçına karşılık gelir?",
+     "o": [
+      "%5",
+      "%9",
+      "%18",
+      "%1",
+      "%0,1"
+     ],
+     "a": 3,
+     "e": "Yaralının kendi avuç içi (parmaklar dâhil) vücut yüzeyinin yaklaşık %1'i kabul edilir; dağınık ya da düzensiz yanıkların yüzölçümünü tahmin etmede pratik bir yöntemdir (cevap %1). %9 ve %18 değerleri yetişkinlerde kullanılan dokuzlar kuralının bölümleridir; çocuklarda başın vücuda oranı daha büyük olduğundan dokuzlar kuralı yaşa göre uyarlanır. Geniş yanıklarda sıvı kaybı riski nedeniyle hızla 112 aranır.",
+     "l": 3,
+     "k": "Kazalar ve ilk yardım (Sağlık Bakanlığı İlk Yardım Yönetmeliği ve temel ilk yardım eğitim içerikleri; Avrupa Resüsitasyon Konseyi çocuk temel yaşam desteği ilkeleri); yanık yüzeyinin hesaplanması"
+    },
+    {
+     "q": "Okul bahçesinde elektrik kablosuna dokunduğu için elektrik çarpan bir çocuğa ilk yardım yapılırken atılması gereken ilk adım aşağıdakilerden hangisidir?",
+     "o": [
+      "Çocuğu hemen elleriyle tutarak kablodan çekmek",
+      "Çocuğun üzerine su dökerek yanıkları soğutmak",
+      "Elektrik akımını sigortadan ya da şalterden kesmek veya kesilemiyorsa kuru, yalıtkan bir cisimle çocuğu kaynaktan ayırmak",
+      "Önce çocuğun yanıklarına krem sürmek",
+      "Çocuğu sarsarak bilincini kontrol etmek"
+     ],
+     "a": 2,
+     "e": "Elektrik çarpmasında ilk öncelik ilk yardımcının kendi güvenliğidir: akım kesilmeden çocuğa çıplak elle dokunmak akımın ilk yardımcıya da geçmesine yol açar. Akım ana şalterden kesilir; kesilemiyorsa kuru tahta ya da plastik gibi yalıtkan bir cisimle temas sonlandırılır. Ardından bilinç ve solunum değerlendirilir, 112 aranır. Su iletkendir; krem sürmek ve sarsmak yanlıştır.",
+     "l": 1,
+     "k": "Kazalar ve ilk yardım (Sağlık Bakanlığı İlk Yardım Yönetmeliği ve temel ilk yardım eğitim içerikleri; Avrupa Resüsitasyon Konseyi çocuk temel yaşam desteği ilkeleri); elektrik çarpması"
+    },
+    {
+     "q": "Okul öncesi çocukların suda boğulmasıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Boğulan çocuk her zaman bağırarak ve çırpınarak dikkat çeker.",
+      "Yalnız derin havuz ve denizlerde boğulma riski vardır.",
+      "Yüzme bilen çocuk için gözetim gerekmez.",
+      "Su dolu kovalar okul öncesi ortamlarda risk oluşturmaz.",
+      "Küçük çocuk birkaç santimetre derinlikteki suda, örneğin kova ya da küvette bile kısa sürede ve çoğu zaman sessizce boğulabilir."
+     ],
+     "a": 4,
+     "e": "Küçük çocukların başı vücutlarına göre ağırdır; öne düştüklerinde sığ sudan başlarını kaldıramayabilirler. Boğulma çoğunlukla sessiz olur ve kısa sürede gerçekleşir. Bu nedenle su dolu kova, leğen, küvet ve süs havuzları okul öncesi ortamda risk oluşturur; su etkinliklerinde çocuklar sürekli ve yakından gözetilir, kaplar kullanım sonrası boşaltılır. Yüzme bilmek gözetimi gereksiz kılmaz.",
+     "l": 2,
+     "k": "Kazalar ve ilk yardım (Sağlık Bakanlığı İlk Yardım Yönetmeliği ve temel ilk yardım eğitim içerikleri; Avrupa Resüsitasyon Konseyi çocuk temel yaşam desteği ilkeleri); boğulmaların önlenmesi"
+    },
+    {
+     "q": "Bahçede düşen bir çocuğun ön kolunda şekil bozukluğu, şişlik ve hareketle artan ağrı vardır; kırık olduğundan şüphelenilmektedir. Aşağıdaki uygulamalardan hangisi doğrudur?",
+     "o": [
+      "Kemiği eski yerine oturtmak için kolu çekerek düzeltmek",
+      "Kolu bulunduğu konumda, kırık bölgenin bir üst ve bir alt eklemini içine alacak biçimde tespit edip sağlık kuruluşuna ulaştırmak",
+      "Çocuğu kolunu hareket ettirmeye ve ağrının geçip geçmediğini görmeye teşvik etmek",
+      "Şişliği azaltmak için bölgeye sıcak uygulama yapmak",
+      "Tespit yapmadan çocuğun koluna bandaj sarmadan yürüterek eve göndermek"
+     ],
+     "a": 1,
+     "e": "Kırık şüphesinde amaç, hareketi engelleyerek ağrıyı ve ek doku hasarını önlemektir. Kol bulunduğu konumda, kırığın bir üstündeki ve bir altındaki eklemi içine alan atel ya da sert bir malzemeyle tespit edilir; ardından dolaşım kontrol edilip çocuk sağlık kuruluşuna götürülür. Kemiği düzeltmeye çalışmak damar ve sinir yaralanmasına yol açabilir. İlk saatlerde sıcak değil soğuk uygulanır.",
+     "l": 2,
+     "k": "Kazalar ve ilk yardım (Sağlık Bakanlığı İlk Yardım Yönetmeliği ve temel ilk yardım eğitim içerikleri; Avrupa Resüsitasyon Konseyi çocuk temel yaşam desteği ilkeleri); kırıklarda tespit"
+    },
+    {
+     "q": "Bir köpek tarafından elinden ısırılan çocuğa yapılacak ilk yardımla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Yara bol su ve sabunla uzun süre yıkanmalı, kanama kontrol edilmeli ve kuduz yönünden değerlendirme için çocuk gecikmeden sağlık kuruluşuna götürülmelidir.",
+      "Yara yalnız kuru bir bezle silinmeli, hayvan sahipli ise sağlık kuruluşuna gerek yoktur.",
+      "Yaranın üzerine kahve ya da salça gibi maddeler konarak kanama durdurulmalıdır.",
+      "Yara sıkıca dikilmesi için hemen kapatılmalı, yıkama yapılmamalıdır.",
+      "Yalnız derin yaralarda sağlık kuruluşuna başvurmak gerekir."
+     ],
+     "a": 0,
+     "e": "Hayvan ısırıklarında yaranın bol su ve sabunla uzun süre (yaklaşık 15 dakika) yıkanması, kuduz virüsü ve diğer mikropların yükünü azaltan en önemli ilk yardım uygulamasıdır. Ardından kanama kontrol edilir, yara temiz bir örtüyle kapatılır ve kuduz ile tetanoz profilaksisinin değerlendirilmesi için çocuk gecikmeden sağlık kuruluşuna götürülür. Hayvanın sahipli olması değerlendirmeyi gereksiz kılmaz.",
+     "l": 2,
+     "k": "Kazalar ve ilk yardım (Sağlık Bakanlığı İlk Yardım Yönetmeliği ve temel ilk yardım eğitim içerikleri; Avrupa Resüsitasyon Konseyi çocuk temel yaşam desteği ilkeleri); hayvan ısırıkları"
+    },
+    {
+     "q": "Bahçede arı sokan bir çocukta kısa süre içinde yüzde ve dudaklarda şişme, yaygın kaşıntılı döküntü ve hırıltılı solunum başlamıştır. Bu durumla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Arı sokmasının olağan yerel tepkisidir; soğuk uygulama yeterlidir.",
+      "Tablo hayatı tehdit eden ağır alerjik tepkiyi (anafilaksi) düşündürür; hemen 112 aranmalı, çocuğun hekim tarafından önerilmiş adrenalin oto-enjektörü varsa talimatına göre kullanılmalıdır.",
+      "Çocuğa ılık süt içirilerek tepkinin geçmesi beklenmelidir.",
+      "Önce iğne parmaklarla sıkılarak çıkarılmalı, başka bir şey yapılmamalıdır.",
+      "Çocuk koşturularak dolaşımın hızlanması sağlanmalıdır."
+     ],
+     "a": 1,
+     "e": "Yerel tepki sokma bölgesinde ağrı, kızarıklık ve şişlikle sınırlıdır; yüz-dudak şişmesi, yaygın döküntü, solunum güçlüğü ve hırıltı ise anafilaksi belirtisidir ve dakikalar içinde ağırlaşabilir. 112 aranır; ağır alerjisi bilinen çocuğun yanında hekimce önerilmiş adrenalin oto-enjektörü varsa kullanılır. İğne sıkılmadan kazınarak çıkarılır; ancak bu tabloda öncelik acil yardımdır.",
+     "l": 3,
+     "k": "Kazalar ve ilk yardım (Sağlık Bakanlığı İlk Yardım Yönetmeliği ve temel ilk yardım eğitim içerikleri; Avrupa Resüsitasyon Konseyi çocuk temel yaşam desteği ilkeleri); anafilaksi"
+    },
+    {
+     "q": "Bir ile üç yaş arasındaki çocukların ev ve kurum ortamında karşılaştığı kazalarla ilgili aşağıdakilerden hangisi gelişimsel özelliklerle en doğrudan ilişkilidir?",
+     "o": [
+      "Soyut düşünme becerilerinin gelişmesiyle trafik kazalarına karışmalarının artması",
+      "Akran baskısı nedeniyle riskli sporlara yönelmeleri",
+      "Sürücü olarak trafik kazalarına karışmaları",
+      "Mesleki kazalara maruz kalmaları",
+      "Çevreyi ağız yoluyla keşfetme eğilimleri nedeniyle zehirlenme ve küçük nesnelerin solunum yoluna kaçması riskinin yüksek olması"
+     ],
+     "a": 4,
+     "e": "Bir-üç yaş arasındaki çocuklar yürümeyi yeni öğrenmiş, merakları yüksek ve tehlike algıları sınırlıdır; nesneleri ağızlarına götürerek tanırlar. Bu nedenle ilaç, temizlik ürünü gibi maddelerle zehirlenme ve boncuk, bozuk para, kuruyemiş gibi küçük nesnelerin solunum yoluna kaçması bu yaşta öne çıkar. Riskli sporlar ve akran baskısı ergenliğe, sürücülük ise yetişkinliğe özgüdür.",
+     "l": 1,
+     "k": "Kazalar ve ilk yardım (Sağlık Bakanlığı İlk Yardım Yönetmeliği ve temel ilk yardım eğitim içerikleri; Avrupa Resüsitasyon Konseyi çocuk temel yaşam desteği ilkeleri); yaşa göre kaza riskleri"
+    },
+    {
+     "q": "Gebelikten önce başlanıp gebeliğin ilk aylarında sürdürülmesi önerilen folik asit desteğinin temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bebekte nöral tüp defektlerinin (ör. spina bifida) riskini azaltmak",
+      "Bebekte diş çürüklerini önlemek",
+      "Annenin kilo almasını engellemek",
+      "Bebeğin doğum boyunu artırmak",
+      "Annede gebelik bulantısını tamamen ortadan kaldırmak"
+     ],
+     "a": 0,
+     "e": "Nöral tüp, beyin ve omuriliğin öncülüdür ve gebeliğin ilk haftalarında, çoğu zaman kadın gebe olduğunu fark etmeden kapanır. Yeterli folat bu kapanmanın sağlıklı olmasını destekler; bu nedenle folik asit desteğine gebelik planlanırken başlanması önerilir. Yetersizlik spina bifida ve anensefali gibi nöral tüp defekti riskini artırır. Folik asidin diş çürüğü, boy ya da bulantıyla doğrudan ilişkisi yoktur.",
+     "l": 1,
+     "k": "Anne ve çocuk beslenmesi (DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; Baysal, Beslenme); gebelikte folik asit"
+    },
+    {
+     "q": "Gebelikte ağır iyot yetersizliği bebekte aşağıdaki sorunlardan hangisine yol açabilir?",
+     "o": [
+      "Gece körlüğü",
+      "Skorbüt",
+      "Raşitizm",
+      "Doğumsal hipotiroidiye bağlı büyüme geriliği ve zihinsel yetersizlik (kretenizm)",
+      "Pellegra"
+     ],
+     "a": 3,
+     "e": "İyot, tiroit hormonlarının yapısına girer; tiroit hormonları ise fetüsün beyin gelişimi için zorunludur. Gebelikte ağır iyot yetersizliği bebekte zihinsel yetersizlik, büyüme geriliği ve işitme sorunlarıyla seyreden kretenizme yol açabilir; iyotlu tuz kullanımı bu nedenle önemli bir halk sağlığı önlemidir. Gece körlüğü A, skorbüt C, raşitizm D vitamini, pellegra niasin eksikliğiyle ilişkilidir.",
+     "l": 2,
+     "k": "Anne ve çocuk beslenmesi (DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; Baysal, Beslenme); iyot yetersizliği"
+    },
+    {
+     "q": "Doğumdan sonraki ilk günlerde salgılanan, sarımsı renkte, miktarı az ancak antikorlar (özellikle IgA) ve bağışıklık hücreleri bakımından çok zengin olan anne sütüne ne ad verilir?",
+     "o": [
+      "Olgun süt",
+      "Geçiş sütü",
+      "Kolostrum (ağız sütü)",
+      "Son süt",
+      "Formül süt"
+     ],
+     "a": 2,
+     "e": "Kolostrum doğumu izleyen ilk günlerde salgılanır; miktarı az olsa da yenidoğanın ihtiyacını karşılar, antikorlar ve bağışıklık hücreleri bakımından zengin olduğundan bebeğin ilk aşısı olarak nitelendirilir ve bağırsakların olgunlaşmasını destekler. Ardından geçiş sütü, yaklaşık iki hafta sonra da olgun süt gelir. Son süt, bir emzirmenin sonunda gelen yağdan zengin süttür; formül süt ise endüstriyel üründür.",
+     "l": 1,
+     "k": "Anne ve çocuk beslenmesi (DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; Baysal, Beslenme); kolostrum"
+    },
+    {
+     "q": "DSÖ ve UNICEF'in bebek beslenmesine ilişkin önerileriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Emzirme doğumdan sonraki ilk bir saat içinde başlatılmalıdır.\nII. Altıncı aydan itibaren yeterli ve güvenli tamamlayıcı besinlere başlanmalıdır.\nIII. Tamamlayıcı besinlere başlanınca emzirme bırakılmalıdır.",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "Yalnız II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 1,
+     "e": "DSÖ ve UNICEF emzirmenin doğumdan sonraki ilk saat içinde başlatılmasını, ilk altı ay yalnız anne sütü verilmesini ve altıncı aydan itibaren uygun tamamlayıcı besinlere geçilmesini önerir; I ve II doğrudur. III yanlıştır: tamamlayıcı besinlerle birlikte emzirmenin iki yaş ve sonrasına kadar sürdürülmesi önerilir. Erken emzirme kolostrumun alınmasını ve süt salgısının başlamasını kolaylaştırır.",
+     "l": 2,
+     "k": "Anne ve çocuk beslenmesi (DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; Baysal, Beslenme); DSÖ/UNICEF emzirme önerileri"
+    },
+    {
+     "q": "Bir yaşından küçük bebeklerin beslenmesinde aşağıdakilerden hangisi önerilen bir uygulamadır?",
+     "o": [
+      "Altıncı aydan sonra tamamlayıcı besinlere tek tek ve az miktarlarda başlayıp yeni besini birkaç gün izleyerek eklemek",
+      "Bebeğe ilk aylardan itibaren içecek olarak inek sütü vermek",
+      "Ağız temizliği ya da öksürük için bebeğe bal vermek",
+      "Tamamlayıcı besinlere tuz ve şeker ekleyerek lezzetlendirmek",
+      "Bebeğe bütün fındık, fıstık gibi kuruyemişler vermek"
+     ],
+     "a": 0,
+     "e": "Tamamlayıcı besinlere başlarken yeni besinlerin tek tek eklenmesi olası alerji ya da hazımsızlığın fark edilmesini kolaylaştırır. İnek sütü bir yaşından önce içecek olarak önerilmez: demirden fakirdir, bağırsakta gizli kanamaya ve böbreklere yük olabilir. Bal bir yaş altında botulizm riski taşır. Bebek besinlerine tuz ve şeker eklenmez. Bütün kuruyemişler solunum yoluna kaçma riski nedeniyle verilmez.",
+     "l": 2,
+     "k": "Anne ve çocuk beslenmesi (DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; Baysal, Beslenme); tamamlayıcı beslenme"
+    },
+    {
+     "q": "Bebeklik döneminde D vitamini desteğinin temel amacı ve D vitamininin başlıca doğal kaynağı aşağıdakilerin hangisinde birlikte doğru verilmiştir?",
+     "o": [
+      "Skorbütü önlemek – turunçgiller",
+      "Kansızlığı önlemek – kırmızı et",
+      "Gece körlüğünü önlemek – havuç",
+      "Raşitizmi önlemek – deride güneş ışığının morötesi ışınlarıyla sentez",
+      "Pıhtılaşma bozukluğunu önlemek – yeşil yapraklı sebzeler"
+     ],
+     "a": 3,
+     "e": "D vitamini kalsiyum ve fosforun bağırsaktan emilimi ve kemiklere yerleşmesi için gereklidir; eksikliğinde çocuklarda raşitizm (kemiklerde yumuşama, bacaklarda eğrilik, fontanelin geç kapanması) görülür. Başlıca kaynak, deride güneşin UVB ışınlarıyla yapılan sentezdir; besinlerdeki miktarı sınırlıdır. Bu nedenle Türkiye'de bebeklere ilk yıl D vitamini desteği verilir. Skorbüt C, gece körlüğü A, pıhtılaşma bozukluğu K vitaminiyle ilgilidir.",
+     "l": 1,
+     "k": "Anne ve çocuk beslenmesi (DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; Baysal, Beslenme); D vitamini ve raşitizm"
+    },
+    {
+     "q": "Demir eksikliği anemisi olan dört yaşındaki bir çocuğun ailesine öğretmen beslenme önerisinde bulunacaktır. Aşağıdaki önerilerden hangisi demirin emilimini artırmaya yöneliktir?",
+     "o": [
+      "Öğünlerle birlikte bol çay içilmesi",
+      "Demirden zengin besinlerin her zaman büyük miktarda süt ile birlikte verilmesi",
+      "Demirden zengin kurubaklagil ya da et yemeklerinin yanında C vitamininden zengin salata, meyve veya limon tüketilmesi",
+      "Yemeklerin yanında kepekli ürünlerin aşırı miktarda tüketilmesi",
+      "Öğün sayısının azaltılması"
+     ],
+     "a": 2,
+     "e": "Bitkisel kaynaklı (hem olmayan) demirin emilimi düşüktür; C vitamini bu demiri daha kolay emilen biçime dönüştürerek emilimi artırır. Hayvansal (hem) demir daha iyi emilir. Çaydaki tanenler, sütteki kalsiyum ve kepekteki fitatlar demir emilimini azaltır; bu nedenle çay ve büyük miktarda süt demirden zengin öğünle birlikte değil, öğün aralarında tüketilmelidir.",
+     "l": 3,
+     "k": "Anne ve çocuk beslenmesi (DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; Baysal, Beslenme); demir emilimi"
+    },
+    {
+     "q": "Aşağıdaki vitamin – eksikliğinde görülen tablo eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "A vitamini – gece körlüğü",
+      "C vitamini – diş eti kanaması ve skorbüt",
+      "D vitamini – raşitizm",
+      "Niasin – pellegra",
+      "B₁ vitamini (tiamin) – skorbüt"
+     ],
+     "a": 4,
+     "e": "Skorbüt C vitamini eksikliğidir; diş eti kanaması, yara iyileşmesinde gecikme ve kemik ağrılarıyla seyreder. B₁ vitamini (tiamin) eksikliği beriberiye yol açar. A vitamini eksikliği gece körlüğü ve göz kuruluğu, D vitamini eksikliği raşitizm, niasin eksikliği ise deri, sindirim ve sinir sistemi belirtileriyle seyreden pellegraya neden olur.",
+     "l": 3,
+     "k": "Anne ve çocuk beslenmesi (DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; Baysal, Beslenme); vitamin eksiklikleri"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi yağda eriyen vitaminlerin tamamını içerir?",
+     "o": [
+      "A, C, D, E",
+      "B₁, B₂, C, K",
+      "A, D, E, K",
+      "C, D, E, K",
+      "B₁₂, D, E, K"
+     ],
+     "a": 2,
+     "e": "Yağda eriyen vitaminler A, D, E ve K'dir; yağ dokusu ve karaciğerde depolanabildiklerinden aşırı alındıklarında birikerek zehirlenmeye yol açabilirler. B grubu vitaminler ve C vitamini suda erir; vücutta sınırlı depolanır ve fazlası idrarla atılır. Çok düşük yağlı diyetler yağda eriyen vitaminlerin emilimini azaltabileceğinden çocuk beslenmesinde yağ tümüyle kısıtlanmaz.",
+     "l": 1,
+     "k": "Anne ve çocuk beslenmesi (DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; Baysal, Beslenme); vitaminlerin sınıflandırılması"
+    },
+    {
+     "q": "Et ve hayvansal ürün tüketimi sınırlı olan bir ailede çocuğun öğününde mercimek çorbası ile bulgur pilavının birlikte verilmesi, protein kalitesi bakımından nasıl değerlendirilir?",
+     "o": [
+      "Bitkisel proteinler birlikte tüketildiğinde birbirinin emilimini engeller.",
+      "Bu öğün yalnız karbonhidrat içerdiği için protein açısından değersizdir.",
+      "Baklagil ve tahıl birlikte verildiğinde protein miktarı azalır.",
+      "Bitkisel proteinler esansiyel amino asit içermez.",
+      "Tahıllarda ve baklagillerde eksik olan farklı esansiyel amino asitler birbirini tamamladığından öğünün protein kalitesi yükselir."
+     ],
+     "a": 4,
+     "e": "Tahıllarda lizin, baklagillerde ise kükürtlü amino asitler (metiyonin) sınırlayıcıdır. İki grup birlikte tüketildiğinde birinin eksik olduğu amino asidi öteki sağlar; buna protein tamamlayıcılığı denir ve öğünün biyolojik değeri hayvansal proteine yaklaşır. Mercimek ve bulgur karbonhidratın yanında önemli miktarda protein içerir. Bitkisel proteinler esansiyel amino asit içerir, ancak oranları dengesizdir.",
+     "l": 3,
+     "k": "Anne ve çocuk beslenmesi (DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; Baysal, Beslenme); protein tamamlayıcılığı"
+    },
+    {
+     "q": "Okul öncesi dönemdeki çocukların yeni ve tanımadıkları besinleri tatmaktan kaçınması aşağıdaki kavramlardan hangisiyle açıklanır ve bu durumda önerilen yaklaşım nedir?",
+     "o": [
+      "Pika – besini tamamen menüden çıkarmak",
+      "Anoreksiya nervoza – çocuğu psikiyatriste yönlendirmek",
+      "Besin alerjisi – besini ödül olarak kullanmak",
+      "Besin neofobisi – besini zorlamadan, olumlu bir ortamda ve yetişkin model olarak defalarca sunmak",
+      "Laktoz intoleransı – besini cezalandırma aracı olarak kullanmak"
+     ],
+     "a": 3,
+     "e": "Besin neofobisi, yeni besinlere karşı gelişimsel olarak beklenen çekingenliktir ve okul öncesinde sıktır. Bir besinin kabul edilmesi için çocuğun onunla birçok kez, baskı olmadan karşılaşması gerekir; yetişkinin ve akranların aynı besini keyifle yemesi model oluşturur. Zorlamak, ödül ya da ceza olarak kullanmak besine olumsuz duygular yükler. Pika yenmeyen maddeleri yeme, anoreksiya ise ergenlikte görülen yeme bozukluğudur.",
+     "l": 2,
+     "k": "Anne ve çocuk beslenmesi (DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; Baysal, Beslenme); besin neofobisi"
+    },
+    {
+     "q": "Besin alerjisi ile besin intoleransı arasındaki farkla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Laktoz intoleransı süt proteinine karşı gelişen bağışıklık tepkisidir.",
+      "Besin alerjisi bağışıklık sisteminin tepkisidir ve çok az miktarla bile anafilaksiye varabilir; laktoz intoleransı ise enzim eksikliğine bağlı bir sindirim sorunudur.",
+      "Besin alerjisi yalnız büyük miktarda besin yenince ortaya çıkar.",
+      "Besin intoleransı hayatı tehdit eden anafilaksiye yol açan en sık nedendir.",
+      "Alerji ve intolerans aynı kavramlardır; yalnız yaşa göre ad değiştirir."
+     ],
+     "a": 1,
+     "e": "Besin alerjisi (ör. yer fıstığı, yumurta, inek sütü proteini alerjisi) bağışıklık sistemi aracılıklıdır; çok küçük miktarlar bile kurdeşen, dudak şişmesi, solunum güçlüğü ve anafilaksiye yol açabilir. Laktoz intoleransı ise süt şekerini sindiren laktaz enziminin yetersizliğidir; şişkinlik, gaz ve ishal yapar, miktarla ilişkilidir ve anafilaksi yapmaz. Süt proteini alerjisi ile laktoz intoleransı farklı durumlardır.",
+     "l": 3,
+     "k": "Anne ve çocuk beslenmesi (DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; Baysal, Beslenme); besin alerjisi ve intoleransı"
+    },
+    {
+     "q": "Çölyak hastalığı tanısı almış beş yaşındaki bir çocuğun kurumdaki öğle yemeği menüsü planlanırken aşağıdaki besinlerden hangisi güvenle verilebilir?",
+     "o": [
+      "Pirinç pilavı",
+      "Bulgur pilavı",
+      "Buğday ekmeği",
+      "Arpa şehriyeli çorba",
+      "Çavdar ekmeği"
+     ],
+     "a": 0,
+     "e": "Çölyak, buğday, arpa ve çavdardaki gluten proteinlerine karşı ince bağırsakta gelişen bağışıklık aracılı bir hastalıktır; tedavisi yaşam boyu glutensiz beslenmedir. Bulgur buğdaydan, şehriye çoğunlukla buğday unundan elde edilir; arpa ve çavdar da gluten içerir. Pirinç ve mısır doğal olarak glutensizdir; ancak hazırlanırken glutenli ürünlerle bulaşma olmamasına dikkat edilmelidir.",
+     "l": 2,
+     "k": "Anne ve çocuk beslenmesi (DSÖ/UNICEF bebek ve küçük çocuk beslenmesi önerileri; Türkiye Beslenme Rehberi; Baysal, Beslenme); çölyak hastalığı"
+    },
+    {
+     "q": "Okul öncesi öğretmeni \"Sağlıklı besinler\" konulu bir etkinlikte çocuklarla birlikte farklı renklerdeki meyve ve sebzeleri incelemiş, tatmış, ardından bunları tabaklarına renk renk yerleştirerek \"gökkuşağı tabağı\" oluşturmalarını sağlamıştır. Bu etkinlikle ilgili en doğru değerlendirme hangisidir?",
+     "o": [
+      "Çocukların besin gruplarının kalori değerlerini ezberlemesini amaçlar.",
+      "Somut yaşantı, duyu organlarının kullanımı ve olumlu deneyim yoluyla besin çeşitliliğine ilişkin sağlıklı beslenme alışkanlığı kazandırmaya yöneliktir.",
+      "Okul öncesi dönem için fazla soyut bir etkinliktir.",
+      "Yalnız ince motor becerilerini geliştirmeye yöneliktir.",
+      "Çocuklara belirli besinleri yememeleri gerektiğini öğretir."
+     ],
+     "a": 1,
+     "e": "Okul öncesi çocuklar somut yaşantılar ve duyuları aracılığıyla öğrenir. Görme, dokunma, koklama ve tatma yoluyla meyve ve sebzelerle olumlu deneyim yaşamak, neofobiyi azaltır ve renk çeşitliliği üzerinden besin çeşitliliği kavramını somutlaştırır. Etkinlik kalori ezberine dayanmaz; ince motor becerileri de destekler ama asıl amacı sağlıklı beslenme alışkanlığıdır. Yasaklayıcı değil özendirici bir yaklaşımdır.",
+     "l": 1,
+     "k": "Okul öncesinde sağlık eğitimi (MEB Okul Öncesi Eğitim Programı motor gelişim ve öz bakım becerileri; okul öncesinde sağlık ve güvenlik lisans dersleri); sağlıklı beslenme etkinlikleri"
+    }
+   ]
+  },
+  {
    "id": "oo_yaklasimlar",
    "title": "Okul Öncesi Eğitim Yaklaşımları ve Tarihçe",
    "minutes": 8,
