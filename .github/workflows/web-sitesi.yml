@@ -114,7 +114,7 @@ jobs:
           if [ ! -f build/site/video/netice_yarisma.mp4 ]; then
             python3 - <<'PY'
           import re
-          p = 'web-sitesi/index.html'
+          p = 'web-sitesi/netice.html'
           s = open(p, encoding='utf-8').read()
           s = re.sub(r'\n\s*<button[^>]*data-video="yarisma"[^>]*>.*?</button>', '', s)
           s = re.sub(r'\n\s*<video data-video-panel="yarisma".*?</video>', '', s)
@@ -258,6 +258,10 @@ jobs:
         run: python3 tool/site/cevir.py web-sitesi build/site
 
       # Google AdSense kodu her sayfanın <head> bölümünde olmalı (çeviriler dahil).
+      # Arama motorları: her sayfanın 15 dildeki adresi (hreflang) ile site haritası ve robots.txt.
+      - name: Site haritası ve robots.txt
+        run: python3 tool/site/site_haritasi.py build/site
+
       - name: AdSense kodu her sayfada
         run: python3 tool/site/adsense.py build/site
 

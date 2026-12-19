@@ -3,7 +3,7 @@ Kullanım: python3 tool/site/menu.py web-sitesi
 Yeni sayfa eklenince ya da menü değişince çalıştırın; aria-current sayfaya göre konur."""
 import re, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-import marka
+import marka, magazalar
 KOK = pathlib.Path(sys.argv[1])
 CHEV = '<svg class="m-ok" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 def ik(d):
@@ -32,19 +32,21 @@ def grup(gid, ad, ic, sinif, aktif):
     return (f'<div class="m-grup{a}"><button type="button" class="m-ac" aria-expanded="false" aria-controls="m-{gid}">{ad}</button>'
             f'<div class="m-panel {sinif}" id="m-{gid}">{ic}</div></div>')
 def header(sayfa, indir_href):
-    uyg = [('index.html','img/simge.png','Netice','Öğretmenler için optik okuma, soru bankası ve sınav analizi','u-netice'),
+    uyg = [('netice.html','img/simge.png','Netice','Öğretmenler için optik okuma, soru bankası ve sınav analizi','u-netice'),
            ('sinav.html','img/sinav/simge.png','Netice Sınav','Öğrenciler için konu anlatımı, deneme ve sınav hazırlığı','u-sinav'),
-           ('netice-kolluk.html','img/sinav/kolluk_simge.png','Netice Kolluk','Polis, jandarma ve askerî personel için mevzuat ve sınav','u-kolluk')]
+           ('netice-kolluk.html','img/sinav/kolluk_simge.png','Netice Kolluk','Polis, jandarma ve askerî personel için mevzuat, saha ve sınav','u-kolluk'),
+           ('masaustu.html','img/canva/devices.webp','Masaüstü programlar','Üç uygulamanın Windows ve Mac programları','u-masa')]
     u = '<div class="m-urunler">' + ''.join(urun(*x, sayfa) for x in uyg) + '</div>'
-    u += ('<ul class="m-serit"><li><a href="ozellikler.html">Tüm özellikler</a></li><li><a href="ekranlar.html">Ekran görüntüleri</a></li>'
-          '<li><a href="ornek-raporlar.html">Örnek raporlar</a></li></ul>')
+    u += ('<ul class="m-serit"><li><a href="index.html#cihazlar">Hangi uygulama hangi cihazda?</a></li><li><a href="ozellikler.html">Netice özellikleri</a></li>'
+          '<li><a href="ekranlar.html">Ekran görüntüleri</a></li><li><a href="ornek-raporlar.html">Örnek raporlar</a></li></ul>')
     ogr = [('kilavuzlar.html','kilavuz','Kullanım kılavuzları','Üç uygulamanın kılavuzu, 15 dilde PDF'),
            ('akademi.html','akademi','Netice Akademi','Baştan sona eğitim videoları'),
            ('ornek-raporlar.html','rapor','Örnek raporlar','Karne, analiz ve sınav belgeleri'),
            ('ekranlar.html','ekran','Ekranlar','Telefon ve bilgisayar ekran görüntüleri')]
     o = ''.join(kalem(*x, sayfa) for x in ogr)
-    des = [('indir.html#sss','sss','Sık sorulan sorular','Kurulum, okuma ve Pro hakkında'),
-           ('indir.html#satin-alma','satin','Pro satın alma','Mağazadan güvenli ödeme'),
+    des = [('indir.html','satin','İndirme merkezi','Üç uygulama, her cihaz için mağaza bağlantıları'),
+           ('indir.html#sss','sss','Sık sorulan sorular','Kurulum, uygulamalar ve Pro hakkında'),
+           ('fiyatlar.html','satin','Fiyatlar ve Pro','Üç uygulamanın fiyatları, okul ve kurum paketleri'),
            ('sonuc.html','sonuc','Sonuçlarım','Öğrenciler sınav sonucunu görür'),
            ('yorumlar.html','yorum','Kullanıcı yorumları','Dünyadan görüşler; siz de yazın'),
            ('indir.html#iletisim','ileti','İletişim','E-posta ve WhatsApp')]
@@ -60,15 +62,47 @@ def header(sayfa, indir_href):
     <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menü"><span class="m-btn-yazi">Menü</span></button>
     <nav class="menu" id="menu" aria-label="Ana menü">
       <a class="m-duz m-ana" href="index.html"{cur('index.html')}>Ana Sayfa</a>
-      {grup('uygulamalar', 'Uygulamalar', u, 'm-mega', sayfa in ('sinav.html', 'netice-kolluk.html', 'ozellikler.html'))}
+      {grup('uygulamalar', 'Uygulamalar', u, 'm-mega', sayfa in ('netice.html', 'sinav.html', 'netice-kolluk.html', 'masaustu.html', 'ozellikler.html'))}
       {grup('ogren', 'Öğren', o, 'm-liste', akt(ogr))}
-      <a class="m-duz" href="ozellikler.html#fiyatlar"{cur('ozellikler.html')}>Fiyatlar</a>
+      <a class="m-duz" href="fiyatlar.html"{cur('fiyatlar.html')}>Fiyatlar</a>
       <a class="m-duz" href="neden-netice.html"{cur('neden-netice.html')}>Neden Netice?</a>
       {grup('destek', 'Destek', d, 'm-liste', akt(des) or sayfa == 'indir.html')}
       <a class="btn primary m-cta" href="{indir_href}">Ücretsiz indir</a>
     </nav>
   </div>
 </header>'''
+FOOT_GRUP = [
+    ('Uygulamalar', [('netice.html', 'Netice'), ('sinav.html', 'Netice Sınav'), ('netice-kolluk.html', 'Netice Kolluk'),
+                     ('masaustu.html', 'Masaüstü programlar'), ('indir.html', 'İndirme merkezi'), ('fiyatlar.html', 'Fiyatlar')]),
+    ('Öğren', [('kilavuzlar.html', 'Kullanım kılavuzları'), ('akademi.html', 'Netice Akademi'), ('ekranlar.html', 'Ekranlar'),
+               ('ornek-raporlar.html', 'Örnek belgeler'), ('ozellikler.html', 'Netice özellikleri'), ('neden-netice.html', 'Neden Netice?')]),
+    ('Destek', [('indir.html#sss', 'Sık sorulan sorular'), ('sonuc.html', 'Sonuçlarım'), ('yorumlar.html', 'Kullanıcı yorumları'),
+                ('reklam-ver.html', 'Reklam verin'), ('indir.html#iletisim', 'İletişim')]),
+    ('Yasal', [('gizlilik.html', 'Gizlilik ve KVKK'), ('sinav-gizlilik.html', 'Netice Sınav ve Kolluk gizlilik'),
+               ('kullanim-sartlari.html', 'Kullanım şartları'), ('gizlilik.html#cerez', 'Çerez tercihleri')]),
+]
+TAGLINE = ('Öğretmenler için Netice, öğrenciler için Netice Sınav, kolluk personeli için Netice Kolluk. '
+           'Telefon, tablet ve bilgisayarda; kayıt gerekmez, verileriniz cihazınızda.')
+def footer_ust(s, sayfa):
+    """Altbilginin üst kısmı (logo, sayfa grupları, iletişim) ve mağaza bandı."""
+    sosyal = re.search(r'<div class="sosyal" data-sosyal>.*?</div>', s, re.S)
+    ilet = re.search(r'<div class="stack f-ilet"[^>]*>.*?</address></div>', s, re.S)
+    if not (sosyal and ilet): return None
+    gr = ''
+    for baslik, ls in FOOT_GRUP:
+        ic = ''
+        for h, ad in ls:
+            if h == 'reklam-ver.html' and not (KOK / h).exists(): continue
+            ek = ' data-cerez-ayar' if h == 'gizlilik.html#cerez' else ''
+            cur = ' aria-current="page"' if h == sayfa else ''
+            ic += f'<a href="{h}"{ek}{cur}>{ad}</a>'
+        gr += f'<div class="f-grup"><span class="f-baslik">{baslik}</span>{ic}</div>'
+    return ('<footer>\n  <div class="wrap f-ust">\n'
+            '    <div class="stack f-marka-kol" style="gap:10px">\n'
+            '      <a class="brand" href="index.html" aria-label="Netice ana sayfa"><img class="logo" src="img/logo_beyaz.png" alt="Netice"></a>\n'
+            f'      <p>{TAGLINE}</p>\n      {sosyal.group(0)}\n    </div>\n'
+            f'    <nav class="f-gruplar" aria-label="Sayfalar">{gr}</nav>\n'
+            f'    {ilet.group(0)}\n  </div>\n  {magazalar.indir_bandi()}\n  ')
 ERKEN = "<script>(function(){var d=document.documentElement;if(innerWidth<=1060)d.classList.add('nav-cekmece')})()</script>"
 for p in sorted(KOK.glob('*.html')):
     s = p.read_text(encoding='utf-8')
@@ -76,6 +110,14 @@ for p in sorted(KOK.glob('*.html')):
     if not m: continue
     cta = re.search(r'<a class="btn primary" href="([^"]+)">Ücretsiz indir</a>', m.group(0))
     s = s[:m.start()] + header(p.name, cta.group(1) if cta else 'indir.html') + s[m.end():]
+    # Altbilgi: <footer> başından "diğer sitelerimiz" bandına (yoksa telif satırına) kadar yeniden yazılır.
+    f0 = s.find('<footer>')
+    if f0 >= 0:
+        f1 = s.find('<!-- diger-siteler -->', f0)
+        if f1 < 0: f1 = s.find('<div class="wrap f-alt">', f0)
+        yeni = footer_ust(s[f0:f1], p.name) if f1 > 0 else None
+        if yeni: s = s[:f0] + yeni + s[f1:]
+    s = magazalar.isaretleri_doldur(s)
     if 'nav-cekmece' not in s.split('</head>')[0]:
         s = s.replace('</head>', ERKEN + '\n</head>', 1)
     s = marka.uygula(s)  # NETİCE marka işareti (™/®), bkz. marka.py
