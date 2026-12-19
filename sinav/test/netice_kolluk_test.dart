@@ -22,6 +22,7 @@ Future<void> _sekme(WidgetTester tester, KollukSekme s) async {
 }
 
 void main() {
+  _sinavimTesti();
   test('sözlük: tekil terimler, geçerli alan ve dayanak', () {
     final terimler = kollukSozluk.map((t) => '${t.alan}|${t.terim.toLowerCase()}').toList();
     expect(terimler.toSet().length, terimler.length, reason: 'aynı alanda aynı terim iki kez');
@@ -128,5 +129,37 @@ void main() {
     // Soru bankası ve ders anlatımları iki uygulamada da var.
     expect(find.byKey(const ValueKey('ksekme-soru')), findsOneWidget);
     expect(find.byKey(const ValueKey('ksekme-anlatim')), findsOneWidget);
+  });
+}
+
+void _sinavimTesti() {
+  testWidgets('Sınavım: tüm kolluk sınavları listelenir, seçince içerik otomatik gelir', (tester) async {
+    tester.view.physicalSize = const Size(390 * 3, 2400 * 3);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    final p = demoProgress();
+    await tester.pumpWidget(_app(p, const NeticeKollukScreen(sekme: KollukSekme.sinav, sekmeler: [KollukSekme.sinav])));
+    await tester.pumpAndSettle();
+    // Bütün kolluk sınavları bir kümede görünür.
+    final kumedekiler = [for (final (_, _, l) in kollukSinavKumeleri()) ...l.map((e) => e.id)];
+    expect(kumedekiler.toSet(), kollukSinavlari.map((e) => e.id).toSet());
+    for (final e in kollukSinavlari) {
+      expect(find.byKey(ValueKey('ksinav-${e.id}'), skipOffstage: false), findsOneWidget, reason: e.id);
+    }
+    // Her sınavın paketi boş değil: dersi, konusu ve sorusu var.
+    for (final e in kollukSinavlari) {
+      final n = KollukSinavPaketi(e.id);
+      expect(n.dersler, isNotEmpty, reason: e.id);
+      expect(n.soru, greaterThan(0), reason: e.id);
+    }
+    // Seçince etkin sınav olur, görev yolu eşleşir ve paket açılır.
+    await tester.ensureVisible(find.byKey(const ValueKey('ksinav-guv_jsga')));
+    await tester.tap(find.byKey(const ValueKey('ksinav-guv_jsga')));
+    await tester.pumpAndSettle();
+    expect(p.activeExam, 'guv_jsga');
+    expect(p.kollukRol, 'jandarma');
+    expect(find.byKey(const ValueKey('ksinav-paket')), findsOneWidget);
+    expect(find.byKey(const ValueKey('ksinav-ders-kmev_askeri'), skipOffstage: false), findsOneWidget);
+    expect(tester.takeException(), isNull);
   });
 }
