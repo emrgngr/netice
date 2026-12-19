@@ -1,0 +1,2337 @@
+{
+ "id": "tarih_oabt",
+ "name": "Tarih (ÖABT)",
+ "color": "0xFFBE123C",
+ "topics": [
+  {
+   "id": "otar_ilk_cag",
+   "title": "Tarih Bilimi, Tarih Öncesi ve İlk Çağ Uygarlıkları",
+   "minutes": 14,
+   "kaynak": "Lisans düzeyi Tarih Metodolojisi, Tarih Felsefesi, Prehistorya ve Eski Çağ Tarihi kaynakları (Mezopotamya, Mısır, İran, Hint, Çin, Anadolu, Yunan ve Roma); ÖSYM ÖABT Tarih Öğretmenliği alan bilgisi kapsamı",
+   "summary": [
+    [
+     "Tarih bilimi ve yöntem",
+     "Tarih, geçmişteki insan faaliyetlerini yer ve zaman göstererek, neden-sonuç ilişkisi içinde ve kaynaklara dayanarak inceler. Yöntem; kaynakların tespiti (heuristik), dış tenkit (belgenin sahiciliği: malzeme, yazı, mühür), iç tenkit (içeriğin güvenilirliği: yazarın tanıklığı, tarafgirliği, tutarlılık), tasnif ve terkip (sentez) aşamalarından oluşur. Göreli tarihlendirme (stratigrafi) ile mutlak tarihlendirme (C-14, dendrokronoloji) ayrılmalıdır."
+    ],
+    [
+     "Tarih felsefesi ve tarih yazımı",
+     "Augustinus tarihi ilahi plana bağlı doğrusal bir süreç, Vico tanrılar-kahramanlar-insanlar çağlarından oluşan döngü, Hegel Tin'in özgürlük bilincindeki ilerleyişi, Marx üretim ilişkileri ve sınıf mücadelesi olarak görür. Spengler uygarlıkları doğup ölen organizmalara, Toynbee meydan okuma-karşılık modeline dayandırır. İbn Haldun asabiyet kavramıyla devletlerin yükseliş-çöküşünü açıklar. Ranke belgeye dayalı nesnellik, Annales Okulu (Bloch, Febvre, Braudel) uzun süre ve toplumsal-ekonomik yapı, Collingwood ve Carr tarihçinin yorumunu öne çıkarır."
+    ],
+    [
+     "Yardımcı bilimler",
+     "Paleografya eski yazıları, epigrafi kitabeleri, diplomatik resmî belgeleri, nümizmatik sikkeleri, sigilografi mühürleri, heraldik armaları, genealoji soy kütüklerini, kronoloji takvimleri, toponimi yer adlarını, onomastik kişi adlarını inceler. Arkeoloji, antropoloji, filoloji ve arkeometri (C-14, dendrokronoloji, termolüminesans) tarihçiye maddi ve dilsel kanıt sağlar."
+    ],
+    [
+     "Tarih öncesi Anadolu",
+     "Paleolitik: Karain, Yarımburgaz; Mezolitik: Beldibi, Sarklimağara; Neolitik: Göbeklitepe ve Karahantepe (anıtsal yapılar, Çanak Çömleksiz Neolitik), Çatalhöyük (damdan girişli bitişik evler, duvar resimleri), Çayönü (ızgara planlı yapılar, erken bakır), Hacılar; Kalkolitik: Hacılar'ın geç evreleri, Canhasan; Tunç Çağı: Alacahöyük (kral mezarları, güneş kursları), Troya, Kültepe. Neolitik devrim yerleşik hayat, tarım, artı ürün ve iş bölümünü getirmiştir."
+    ],
+    [
+     "Mezopotamya",
+     "Sümerler çivi yazısı (yaklaşık MÖ 3200), site devletleri, ziggurat ve altmışlık sistemi geliştirdi; Lagaş'ta Urukagina reformları, Ur'da Ur-Nammu Kanunları (bilinen en eski kanun metni) görülür. Akad Sargon ilk merkezî imparatorluğu kurdu. Hammurabi (yaklaşık MÖ 1792–1750, orta kronoloji) kısas ve sınıf ayrımına dayalı kanunlarıyla tanınır. Asur'da III. Tiglat-Pileser sürgün politikasını sistemleştirdi; Ninova MÖ 612'de Med-Babil ittifakıyla düştü. Yeni Babil'i II. Kiros MÖ 539'da aldı."
+    ],
+    [
+     "Mısır, İran, Hint ve Çin",
+     "Mısır Narmer (Menes) ile birleşti; Eski Krallık piramitler, Hiksoslar at-savaş arabası, Yeni Krallık II. Ramses ve Kadeş ile anılır. Ahameniş İran'ı II. Kiros kurdu; I. Darius satraplık, Kral Yolu ve Behistun Yazıtı ile tanınır; Sasaniler (224–651) Zerdüştlüğü devlet dini yaptı. Hint'te İndus uygarlığı, Vedalar, varna sistemi, Budizm ve Caynizm; Çin'de Şang kemik yazıtları, Zhou'nun Gök'ün buyruğu anlayışı, Konfüçyüsçülük, Taoizm ve Legalizm; Qin Shi Huang MÖ 221'de birliği sağladı."
+    ],
+    [
+     "Anadolu uygarlıkları",
+     "Hattiler yerli halk; Asur ticaret kolonileri (karum) dönemiyle Anadolu yazılı tarihe girer. Hititler: Hattuşaş, Pankuş, Tavananna, Telipinu Fermanı, I. Murşili'nin Babil seferi, Kadeş ve antlaşma, Yazılıkaya; dilleri Hrozný tarafından 1915'te Hint-Avrupa dili olarak tanımlandı. Frigler (Gordion, Midas, tümülüs), Urartular (Tuşpa, Menua kanalı, Erebuni), Lidyalılar (Sard, para, Kral Yolu), İyonya (doğa felsefesi), Karia (Mausoleion), Likya (Ksanthos, Letoon, birlik)."
+    ],
+    [
+     "Yunan dünyası",
+     "Minos (Knossos, Linear A) ve Miken (Linear B, Ventris 1952) ardından polis düzeni doğdu. Atina'da Drakon, Solon (borç köleliğinin kaldırılması), Peisistratos, Kleisthenes (ostrakismos, Beşyüzler Meclisi) ve Perikles dönemleri; Sparta'da iki kral, gerusia, eforlar ve helotlar. Pers Savaşları (Maraton 490, Salamis 480), Delos Birliği, Peloponnesos Savaşı (431–404) ve Makedonya egemenliği; İskender'in seferleriyle Helenistik Çağ (İskenderiye, Bergama, Antakya) başladı."
+    ],
+    [
+     "Roma",
+     "Krallık (efsaneye göre 753), Cumhuriyet (509): konsüller, senato, tribünler, On İki Levha, Licinius-Sextius yasaları ve Lex Hortensia. Pön Savaşları (264–146), Gracchus reformları, Marius'un profesyonel ordusu, triumviralar, Caesar ve Actium (31) sonrası Augustus'un principatus'u (27). Pax Romana, Constitutio Antoniniana (212), III. yüzyıl bunalımı, Diocletianus'un tetrarşisi, Konstantin'in Milano Fermanı (313) ve yeni başkenti (330), I. Theodosius'tan sonra bölünme (395), Batı Roma'nın sonu (476)."
+    ],
+    [
+     "Tarih öğretimi boyutu",
+     "ÖABT alan eğitimi soruları kronolojik düşünme (MÖ-MS hesabı, zaman şeridi), kanıt kullanımı (birinci el kaynak analizi), tarihsel empati ve bağlam içinde değerlendirme, değişim-süreklilik ve neden-sonuç becerilerini yoklar. Anakronizm ve bugünün değerleriyle yargılama en tipik yanılgıdır."
+    ]
+   ],
+   "mustKnow": [
+    "Dış tenkit belgenin sahiciliğini (kâğıt, mürekkep, mühür, yazı türü), iç tenkit içeriğin güvenilirliğini (tanıklık, taraf, tutarlılık) sınar.",
+    "Stratigrafi göreli; C-14 (yarı ömür yaklaşık 5730 yıl) ve dendrokronoloji mutlak tarihlendirme yöntemidir.",
+    "Toynbee: meydan okuma-karşılık; Spengler: uygarlık-organizma; Vico: üç çağ; Hegel: Tin ve özgürlük; Marx: tarihsel materyalizm; İbn Haldun: asabiyet; Annales: uzun süre (Braudel).",
+    "Göbeklitepe yaklaşık MÖ 10. binyıl, Çanak Çömleksiz Neolitik; Klaus Schmidt 1995'ten itibaren kazdı.",
+    "Ur-Nammu Kanunları bilinen en eski kanun metnidir ve çoğunlukla para cezası öngörür; Hammurabi'de kısas ve statüye göre ceza vardır, stel Susa'da bulunmuş, Louvre'dadır.",
+    "Ninova MÖ 612'de Med ve Yeni Babil ittifakıyla düştü; Babil MÖ 539'da II. Kiros'a geçti.",
+    "Behistun Yazıtı (I. Darius; Eski Farsça, Elamca, Babilce) çivi yazısının, Rosetta Taşı hiyeroglifin çözülmesinde anahtardır.",
+    "Hititler: I. Murşili Babil'i yağmaladı; Telipinu Fermanı veraseti düzenledi; Kadeş Savaşı yaklaşık MÖ 1274, antlaşma yaklaşık MÖ 1259; Hrozný 1915.",
+    "Lidya-Med sınırı Kızılırmak (Halys); ilk sikke Lidya'da elektrondan, yaklaşık MÖ 7. yüzyıl sonunda basıldı.",
+    "Solon borç köleliğini kaldırdı; Kleisthenes (MÖ 508/507) ostrakismos ve Beşyüzler Meclisini getirdi.",
+    "Lex Hortensia (MÖ 287) pleb kararlarını tüm yurttaşlar için bağlayıcı yaptı; Constitutio Antoniniana (MS 212) yurttaşlığı genelleştirdi.",
+    "MÖ ile MS arasında sıfır yılı yoktur: MÖ a ile MS b arasındaki süre a + b − 1 yıldır."
+   ],
+   "haps": [
+    {
+     "f": "Dış tenkit mi iç tenkit mi: mührün dönem örnekleriyle karşılaştırılması?",
+     "b": "Dış tenkit: belgenin maddi özellikleriyle sahiciliği sınanır. Yazarın tarafgirliğinin sorgulanması ise iç tenkittir.",
+     "hot": true
+    },
+    {
+     "f": "MÖ ile MS arası süre nasıl hesaplanır?",
+     "b": "Sıfır yılı olmadığından MÖ a – MS b arası a + b − 1 yıldır (ör. MÖ 334 – MS 330 = 663 yıl).",
+     "hot": true
+    },
+    {
+     "f": "Toynbee ile Spengler farkı?",
+     "b": "Spengler: uygarlık organizma gibi doğar, ölür (kaderci). Toynbee: uygarlık meydan okumaya verdiği yaratıcı karşılıkla doğar, karşılık veremeyince çöker."
+    },
+    {
+     "f": "Bilinen en eski kanun metni?",
+     "b": "Ur-Nammu Kanunları (Ur III, yaklaşık MÖ 2100); para cezaları ağırlıklıdır. Hammurabi daha geçtir ve kısasa dayanır."
+    },
+    {
+     "f": "Çivi yazısının ve hiyeroglifin çözülmesinde anahtar belgeler?",
+     "b": "Çivi yazısı: Behistun (Bisutun) Yazıtı, Rawlinson. Hiyeroglif: Rosetta Taşı, Champollion (1822). Linear B: Ventris (1952). Hititçe: Hrozný (1915)."
+    },
+    {
+     "f": "Hitit unvanları: Labarna, Tavananna, Tuhkanti, Pankuş?",
+     "b": "Labarna kral unvanı, Tavananna kraliçe unvanı, Tuhkanti veliaht, Pankuş soylular meclisi."
+    },
+    {
+     "f": "Atina'da Solon ve Kleisthenes?",
+     "b": "Solon: borç köleliğini kaldırdı, yurttaşları gelire göre sınıflandırdı (timokrasi). Kleisthenes: 10 phyle, Beşyüzler Meclisi, ostrakismos; demokrasinin kurucusu sayılır."
+    },
+    {
+     "f": "Roma'da pleb mücadelesinin hukuki dönüm noktaları?",
+     "b": "On İki Levha (yaklaşık MÖ 451–450), Licinius-Sextius yasaları (MÖ 367, konsüllüğün plebe açılması), Lex Hortensia (MÖ 287, pleb kararları herkesi bağlar)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Uygarlıkların doğuşunu, coğrafi ya da toplumsal bir zorluğa (meydan okumaya) yaratıcı bir azınlığın önderliğinde verilen başarılı karşılıkla; çöküşünü ise bu karşılığın verilememesiyle açıklayan tarihçi aşağıdakilerden hangisidir?",
+     "o": [
+      "Arnold J. Toynbee",
+      "Oswald Spengler",
+      "Leopold von Ranke",
+      "Fernand Braudel",
+      "Giambattista Vico"
+     ],
+     "a": 0,
+     "e": "Meydan okuma-karşılık modeli Toynbee'nin A Study of History adlı eserinin temel kavramıdır. Spengler uygarlıkları doğan, olgunlaşan ve kaçınılmaz olarak ölen organizmalara benzeterek kaderci bir model kurar; Ranke belgeye dayalı nesnel tarihçiliği, Braudel uzun süre kavramını, Vico ise tanrılar-kahramanlar-insanlar çağlarından oluşan döngüyü temsil eder.",
+     "l": 1,
+     "k": "Tarih felsefesi; Toynbee, meydan okuma-karşılık"
+    },
+    {
+     "q": "Siyasi olay ve büyük kişi merkezli anlatıyı eleştiren; coğrafya, ekonomi, demografi ve zihniyet tarihini birleştirerek toplumsal yapıları uzun zaman dilimlerinde inceleyen, Marc Bloch ile Lucien Febvre'nin 1929'da çıkardığı dergiyle anılan tarih yazımı akımı hangisidir?",
+     "o": [
+      "Pozitivist tarihçilik",
+      "Annales Okulu",
+      "Rankeci tarihselcilik",
+      "Hikâyeci tarihçilik",
+      "Öğretici (pragmatik) tarihçilik"
+     ],
+     "a": 1,
+     "e": "Annales Okulu toplumsal ve ekonomik yapıları, zihniyetleri ve coğrafyayı birlikte ele alır; Braudel'in uzun süre (longue durée) kavramı bu okulla özdeşleşmiştir. Rankeci tarihselcilik belgeye dayalı siyasi-diplomatik tarihe, hikâyeci tarihçilik olayları anlatmaya, öğretici tarihçilik tarihten ders çıkarmaya odaklanır; pozitivizm ise genel yasalar arar.",
+     "l": 1,
+     "k": "Annales Okulu; Bloch, Febvre, Braudel"
+    },
+    {
+     "q": "\"Tarih, tarihçi ile olguları arasında sürekli bir etkileşim süreci, bugün ile geçmiş arasında bitmeyen bir diyalogdur.\" görüşü aşağıdaki düşünür ve eserlerden hangisiyle ilişkilidir?",
+     "o": [
+      "Leopold von Ranke — Latin ve Germen Kavimlerinin Tarihi",
+      "Oswald Spengler — Batı'nın Çöküşü",
+      "E. H. Carr — Tarih Nedir?",
+      "İbn Haldun — Mukaddime",
+      "Augustinus — Tanrı Devleti"
+     ],
+     "a": 2,
+     "e": "Carr, 1961'de yayımlanan Tarih Nedir? adlı eserinde olguların kendiliğinden konuşmadığını, tarihçinin seçimi ve yorumuyla anlam kazandığını savunur. Ranke olguların \"gerçekte nasıl olduğunu\" belgelerle ortaya koymayı amaçlar; Spengler uygarlık döngülerini, İbn Haldun asabiyeti, Augustinus ise tarihin ilahi bir plana göre ilerlediğini anlatır.",
+     "l": 2,
+     "k": "Tarih felsefesi; E. H. Carr"
+    },
+    {
+     "q": "Tarih felsefesine ilişkin aşağıdaki eşleştirmelerden hangileri doğrudur?\nI. Hegel — Tarih, Tin'in (Geist) özgürlük bilincinde ilerlemesidir.\nII. Marx — Tarihin itici gücü üretim ilişkileri ve sınıf mücadelesidir.\nIII. Augustinus — Tarih, başı ve sonu olan, ilahi plana bağlı doğrusal bir süreçtir.\nIV. Spengler — Tarih, kesintisiz ilerleyen tek bir insanlık uygarlığının öyküsüdür.",
+     "o": [
+      "I ve II",
+      "I, II ve III",
+      "II ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 1,
+     "e": "Hegel tarihi Tin'in kendini gerçekleştirmesi ve özgürlük bilincinin gelişimi, Marx tarihsel materyalizm çerçevesinde üretim ilişkileri ve sınıf mücadelesi, Augustinus ise Tanrı Devleti'nde yaratılıştan kıyamete doğrusal bir ilahi plan olarak görür. Spengler tek bir doğrusal insanlık tarihini reddeder; birbirinden bağımsız, doğup ölen kültürlerden söz eder. Bu yüzden yalnız dördüncü eşleştirme yanlıştır.",
+     "l": 3,
+     "k": "Tarih felsefesi; Hegel, Marx, Augustinus, Spengler"
+    },
+    {
+     "q": "Bedevi topluluklardaki güçlü dayanışma duygusunun devlet kurmayı mümkün kıldığını, yerleşik hayatın refahı içinde bu duygunun zayıflamasının ise devletleri birkaç kuşak içinde çöküşe götürdüğünü öne süren düşünürün temel kavramı aşağıdakilerden hangisidir?",
+     "o": [
+      "Meydan okuma-karşılık",
+      "Tarihsel materyalizm",
+      "Uzun süre (longue durée)",
+      "Asabiyet",
+      "Kutsal tarih"
+     ],
+     "a": 3,
+     "e": "İbn Haldun Mukaddime'de devletlerin doğuşunu kan bağı ve ortak çıkardan doğan dayanışma duygusu olan asabiyete bağlar; refah ve lüks asabiyeti zayıflatır, devlet de çöker. Meydan okuma-karşılık Toynbee'ye, tarihsel materyalizm Marx'a, uzun süre Braudel'e aittir; kutsal tarih ise olayları ilahi plan içinde okuyan Orta Çağ anlayışıdır.",
+     "l": 2,
+     "k": "İbn Haldun, Mukaddime; asabiyet"
+    },
+    {
+     "q": "Bir tarihçinin bir belge üzerinde yaptığı aşağıdaki incelemelerden hangileri dış tenkit kapsamındadır?\nI. Kâğıttaki filigranın dönemin kâğıt üretimiyle uyumunun araştırılması\nII. Yazarın olayları kendi çıkarına göre çarpıtıp çarpıtmadığının sorgulanması\nIII. Belgedeki mührün aynı döneme ait mühür örnekleriyle karşılaştırılması",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 3,
+     "e": "Dış tenkit belgenin sahiciliğini maddi ve biçimsel özelliklerden (kâğıt, filigran, mürekkep, mühür, yazı türü) hareketle sınar; filigran ve mühür incelemesi bu nedenle dış tenkittir. Yazarın tarafgirliğini, tanıklığını ve anlattıklarının tutarlılığını sorgulamak ise içeriğe yönelik olduğundan iç tenkittir.",
+     "l": 2,
+     "k": "Tarih metodolojisi; dış tenkit-iç tenkit"
+    },
+    {
+     "q": "Bir kazıda bulunan ahşap kalıntıdaki karbon-14 oranının canlı dokulardaki orana göre 1/4'e indiği belirlenmiştir. C-14'ün yarı ömrü yaklaşık 5730 yıl kabul edilirse kalıntının yaşı yaklaşık kaç yıldır?",
+     "o": [
+      "5730",
+      "17.190",
+      "22.920",
+      "2865",
+      "11.460"
+     ],
+     "a": 4,
+     "e": "Oranın 1/4'e inmesi, 1'den 1/2'ye ve 1/2'den 1/4'e olmak üzere iki yarı ömür geçtiğini gösterir: 2 × 5730 = 11.460 yıl (cevap 11.460). 5730 bir yarı ömre (oran 1/2), 17.190 üç yarı ömre (oran 1/8), 22.920 dört yarı ömre (oran 1/16) karşılık gelir; 2865 ise yarım yarı ömürdür. Yöntem Willard Libby tarafından geliştirilmiştir.",
+     "l": 2,
+     "k": "Arkeometri; radyokarbon (C-14) tarihlendirme"
+    },
+    {
+     "q": "Ağaç gövdesindeki yıllık büyüme halkalarının genişlik dizilerinin karşılaştırılmasıyla ahşap buluntulara ve yapılara yıl düzeyinde tarih verilmesini sağlayan yöntem aşağıdakilerden hangisidir?",
+     "o": [
+      "Dendrokronoloji",
+      "Stratigrafi",
+      "Paleografya",
+      "Termolüminesans",
+      "Nümizmatik"
+     ],
+     "a": 0,
+     "e": "Dendrokronoloji ağaç halkalarının iklimle değişen kalınlık dizilerini referans dizilerle eşleştirerek mutlak tarih verir. Stratigrafi katmanların sırasına göre göreli tarih verir; termolüminesans pişmiş toprak ve seramikte ısınmadan bu yana geçen süreyi ölçer; paleografya eski yazıları, nümizmatik sikkeleri inceler.",
+     "l": 1,
+     "k": "Arkeometri; dendrokronoloji"
+    },
+    {
+     "q": "Hanedanların ve soylu ailelerin armalarını, bu armalardaki simge, renk ve düzenlemelerin anlamını inceleyen tarihe yardımcı bilim aşağıdakilerden hangisidir?",
+     "o": [
+      "Genealoji",
+      "Heraldik",
+      "Sigilografi",
+      "Onomastik",
+      "Diplomatik"
+     ],
+     "a": 1,
+     "e": "Heraldik armaları ve arma kurallarını inceler; özellikle Orta Çağ Avrupa soyluluğunu çalışan tarihçi için önemlidir. Genealoji soy kütüklerini (şecere), sigilografi mühürleri, onomastik kişi adlarını, diplomatik ise resmî belgelerin biçim ve sahiciliğini inceler. Arma ile mühür üzerindeki simgeler benzeşebilir ama inceleme nesnesi farklıdır.",
+     "l": 1,
+     "k": "Tarihe yardımcı bilimler; heraldik"
+    },
+    {
+     "q": "Bir höyükte üst üste yığılmış yerleşim katlarında, bozulmamış bir dizide alttaki katın üsttekinden daha eski olduğu ilkesine dayanılarak buluntular arasında önce-sonra ilişkisi kurulmaktadır. Bu yöntemle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Mutlak tarihlendirme yöntemidir ve yıl düzeyinde kesin tarih verir.",
+      "Yalnızca yazılı belgelerin tarihlendirilmesinde kullanılır.",
+      "Göreli tarihlendirme sağlar; buluntunun kaç yıl önceye ait olduğunu tek başına vermez.",
+      "Radyoaktif bozunmaya dayalı bir fiziksel ölçümdür.",
+      "Kullanılabilmesi için buluntuda organik madde bulunması zorunludur."
+     ],
+     "a": 2,
+     "e": "Stratigrafi (katmanbilim) üst üste binme ilkesine dayanır ve buluntuları birbirine göre sıralar; bu nedenle göreli tarihlendirmedir. Yıl düzeyinde tarih için C-14, dendrokronoloji gibi mutlak yöntemler ya da tarihli buluntular (sikke, yazıt) gerekir. Organik madde ve radyoaktif bozunma C-14'ün özellikleridir; yöntem yazılı belgeye değil maddi katmanlara uygulanır.",
+     "l": 2,
+     "k": "Arkeoloji; stratigrafi, göreli-mutlak tarihlendirme"
+    },
+    {
+     "q": "Antalya yakınlarında bulunan, kaya yüzeylerine yapılmış hayvan ve insan figürleriyle tanınan ve Anadolu'da Orta Taş (Mezolitik) Çağı'nın önemli merkezlerinden sayılan kaya sığınağı aşağıdakilerden hangisidir?",
+     "o": [
+      "Çatalhöyük",
+      "Alacahöyük",
+      "Kültepe",
+      "Beldibi",
+      "Hacılar"
+     ],
+     "a": 3,
+     "e": "Beldibi kaya sığınağı, Antalya'da Mezolitik dönem kaya resimleriyle bilinir ve Kılıç Kökten tarafından araştırılmıştır. Çatalhöyük ve Hacılar Neolitik-Kalkolitik yerleşimlerdir; Alacahöyük Eski Tunç Çağı kral mezarlarıyla, Kültepe Asur ticaret kolonileri ve tabletleriyle tanınır. Mezolitik sorulara Beldibi ve Sarklimağara cevaptır.",
+     "l": 1,
+     "k": "Prehistorya; Anadolu Mezolitiği"
+    },
+    {
+     "q": "Şanlıurfa'da Klaus Schmidt başkanlığında 1995'ten itibaren kazılan, T biçimli dikilitaşlarıyla tanınan Göbeklitepe ile ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Yapılar yaklaşık MÖ 10. binyıla, Çanak Çömleksiz Neolitik döneme tarihlenir.",
+      "T biçimli dikilitaşların bir bölümü kol ve el kabartmalarıyla stilize insan figürü olarak yorumlanır.",
+      "Karahantepe gibi çağdaş merkezlerle birlikte bölgedeki erken Neolitik yerleşim ağının parçası olarak incelenir.",
+      "Anıtsal yapıların tarıma tam geçişten önce inşa edilmesi, toplumsal örgütlenmenin tarımdan önce de karmaşıklaşabildiğini düşündürür.",
+      "Yapıları, tarımsal artı ürünle geçinen kentli ve yazı kullanan bir toplum inşa etmiştir."
+     ],
+     "a": 4,
+     "e": "Göbeklitepe'yi inşa eden topluluklar avcı-toplayıcı ya da tarıma geçiş aşamasındaki topluluklardı; kentli bir toplumdan veya yazıdan söz edilemez, bu nedenle söylenemeyecek yargı budur. Dönem yaklaşık MÖ 10. binyıl, Çanak Çömleksiz Neolitik'tir; dikilitaşlar stilize insan figürü olarak yorumlanır ve Karahantepe gibi merkezlerle birlikte \"Taş Tepeler\" bağlamında ele alınır.",
+     "l": 3,
+     "k": "Prehistorya; Göbeklitepe (Klaus Schmidt)"
+    },
+    {
+     "q": "Konya Ovası'nda yer alan; evlere damdan merdivenle girilmesi, bitişik konutlar arasında sokak bulunmaması, duvar resimleri ve ölülerin konut tabanlarının altına gömülmesiyle tanınan Neolitik yerleşim hangisidir?",
+     "o": [
+      "Çatalhöyük",
+      "Çayönü",
+      "Troya",
+      "Alişar",
+      "Göbeklitepe"
+     ],
+     "a": 0,
+     "e": "Çatalhöyük, James Mellaart'ın 1960'lardaki ve Ian Hodder'ın 1990'lardan itibaren yürüttüğü kazılarla bilinir; damdan girişli bitişik evler, duvar resimleri ve taban altı gömüler belirleyicidir. Çayönü ızgara planlı yapılarıyla, Göbeklitepe anıtsal dikilitaşlarıyla, Troya Tunç Çağı katmanlarıyla, Alişar ise Tunç Çağı ve Hitit dönemi buluntularıyla tanınır.",
+     "l": 1,
+     "k": "Prehistorya; Çatalhöyük"
+    },
+    {
+     "q": "Taş aletlerin kullanılmaya devam ettiği, bakırın dövülerek ve giderek dökülerek işlendiği; Anadolu'da Hacılar'ın geç evreleri ve Canhasan gibi yerleşimlerde boyalı çanak çömleğin geliştiği dönem aşağıdakilerden hangisidir?",
+     "o": [
+      "Mezolitik (Orta Taş) Çağ",
+      "Kalkolitik (Bakır-Taş) Çağ",
+      "Paleolitik (Eski Taş) Çağ",
+      "Demir Çağı",
+      "Tunç Çağı"
+     ],
+     "a": 1,
+     "e": "Kalkolitik Çağ, Neolitik ile Tunç Çağı arasında taş ve bakırın birlikte kullanıldığı geçiş dönemidir; boyalı seramik ve köy yerleşimleri öne çıkar. Tunç Çağı bakır ile kalayın alaşımı tuncu, Demir Çağı demiri esas alır; Paleolitik ve Mezolitik ise metalin henüz kullanılmadığı avcı-toplayıcı dönemlerdir.",
+     "l": 1,
+     "k": "Prehistorya; Kalkolitik Çağ"
+    },
+    {
+     "q": "Çorum'da 1935'te Türk arkeologlarca başlatılan kazılarla ortaya çıkarılan; güneş kursları, geyik heykelcikleri ve zengin kral mezarlarıyla tanınan Eski Tunç Çağı merkezi aşağıdakilerden hangisidir?",
+     "o": [
+      "Kültepe",
+      "Beycesultan",
+      "Alacahöyük",
+      "Karain",
+      "Hacılar"
+     ],
+     "a": 2,
+     "e": "Alacahöyük kazıları Türk Tarih Kurumu adına Remzi Oğuz Arık ve Hamit Zübeyr Koşay tarafından başlatılmış; Eski Tunç Çağı kral mezarlarındaki güneş kursları ve geyik heykelcikleri ortaya çıkmıştır. Kültepe Asur ticaret kolonileriyle, Karain Paleolitik buluntularla, Hacılar Neolitik-Kalkolitik evrelerle, Beycesultan ise Batı Anadolu Tunç Çağı saray yapılarıyla bilinir.",
+     "l": 2,
+     "k": "Anadolu arkeolojisi; Alacahöyük"
+    },
+    {
+     "q": "Lagaş'ta din adamlarının ve güçlü kesimlerin halktan keyfî biçimde vergi almasını, dul ve yetimlerin ezilmesini sınırlayan düzenlemeleri nedeniyle tarihteki ilk toplumsal reform girişimlerinden birinin sahibi sayılan Sümer hükümdarı kimdir?",
+     "o": [
+      "Ur-Nammu",
+      "Akadlı Sargon",
+      "Gılgamış",
+      "Urukagina",
+      "II. Nabukadnezar"
+     ],
+     "a": 3,
+     "e": "Urukagina (Uruinimgina) yaklaşık MÖ 24. yüzyılda Lagaş'ta yolsuzluk ve keyfî vergileri sınırlayan düzenlemeler yapmıştır; bu metinlerde \"özgürlük\" anlamına gelen amargi kelimesinin bilinen en eski kullanımlarından biri geçer. Ur-Nammu yazılı kanun derlemesiyle, Sargon ilk merkezî imparatorlukla, Gılgamış Uruk destanıyla, Nabukadnezar Yeni Babil ile anılır.",
+     "l": 2,
+     "k": "Sümerler; Urukagina reformları"
+    },
+    {
+     "q": "Günümüze ulaşan en eski yazılı kanun metni kabul edilen ve pek çok suçta bedensel ceza yerine gümüş cinsinden para cezası öngörmesiyle sonraki Babil kanunlarından ayrılan derleme aşağıdakilerden hangisidir?",
+     "o": [
+      "Hammurabi Kanunları",
+      "Hitit Kanunları",
+      "On İki Levha Kanunları",
+      "Drakon Yasaları",
+      "Ur-Nammu Kanunları"
+     ],
+     "a": 4,
+     "e": "Ur'un III. hanedan dönemine (yaklaşık MÖ 2100) ait Ur-Nammu Kanunları bilinen en eski kanun metnidir ve birçok yaralama suçunda para cezası öngörür. Hammurabi Kanunları daha geç tarihlidir ve kısas ilkesini öne çıkarır; Hitit kanunları da tazminatçıdır ama çok daha geçtir. On İki Levha Roma'ya, Drakon Yasaları Atina'ya aittir.",
+     "l": 2,
+     "k": "Mezopotamya hukuku; Ur-Nammu Kanunları"
+    },
+    {
+     "q": "Hammurabi Kanunları ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Bazalt bir stel üzerine Akadca ve çivi yazısıyla yazılmıştır.\nII. Cezalar suçlunun ve mağdurun toplumsal statüsüne göre farklılaşır.\nIII. Stel Babil'de bulunmuş ve günümüzde İstanbul Arkeoloji Müzelerinde sergilenmektedir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Hammurabi Kanunları Akadca ve çivi yazısıyla bazalt bir stele yazılmıştır; cezalar soylu, özgür halk ve köle ayrımına göre değişir. Ancak stel Elamlılar tarafından ganimet olarak götürüldüğü Susa'da 1901'de bulunmuş ve Louvre Müzesine konmuştur; bu nedenle üçüncü yargı yanlıştır. Doğru cevap yalnız ilk iki yargıdır.",
+     "l": 3,
+     "k": "Babil; Hammurabi Kanunları"
+    },
+    {
+     "q": "Fethettiği bölgelerin halklarını kitlesel sürgünlerle başka bölgelere yerleştirerek isyanları önlemeyi sistemli bir devlet politikası hâline getiren ve eyalet yönetimini yeniden düzenleyen Asur hükümdarı aşağıdakilerden hangisidir?",
+     "o": [
+      "III. Tiglat-Pileser",
+      "Asurbanipal",
+      "Akadlı Sargon",
+      "Hammurabi",
+      "II. Nabukadnezar"
+     ],
+     "a": 0,
+     "e": "III. Tiglat-Pileser (yaklaşık MÖ 745–727) eyaletleri küçülterek doğrudan merkeze bağlamış, toplu sürgünü düzenli bir yönetim aracına dönüştürmüştür. Asurbanipal Ninova kütüphanesiyle, Sargon Akad İmparatorluğu'yla, Hammurabi Babil kanunlarıyla bilinir; Nabukadnezar da sürgün uygulamıştır ama Asur değil Yeni Babil hükümdarıdır.",
+     "l": 3,
+     "k": "Asur; III. Tiglat-Pileser"
+    },
+    {
+     "q": "Asur İmparatorluğu'nun başkenti Ninova MÖ 612'de aşağıdaki güçlerden hangilerinin ortak saldırısıyla düşmüştür?",
+     "o": [
+      "Persler ve Lidyalılar",
+      "Medler ve Yeni Babil (Kalde) Krallığı",
+      "Hititler ve Mitanniler",
+      "Akadlar ve Gutiler",
+      "Urartular ve Frigler"
+     ],
+     "a": 1,
+     "e": "Ninova, Med kralı Kyaksares ile Yeni Babil kralı Nabopolassar'ın ittifakı sonucu MÖ 612'de yıkılmıştır. Persler o dönemde Medlere bağlıydı; Lidya batıda Medlerin rakibiydi. Hititler ve Mitanniler Geç Tunç Çağı'nda yıkılmıştı; Akadlar ve Gutiler MÖ 3. binyıla aittir; Urartu ve Frigler ise Asur'un çevresindeki rakip devletlerdi.",
+     "l": 2,
+     "k": "Asur'un yıkılışı; Ninova MÖ 612"
+    },
+    {
+     "q": "Orta Krallık'ın sonunda Aşağı Mısır'a egemen olan ve Mısır'a atlı savaş arabası ile bileşik yay gibi askerî yenilikleri getirdiği kabul edilen yabancı topluluk aşağıdakilerden hangisidir?",
+     "o": [
+      "Deniz Kavimleri",
+      "Hititler",
+      "Hiksoslar",
+      "Persler",
+      "Nubyalılar"
+     ],
+     "a": 2,
+     "e": "Hiksoslar Batı Asya kökenli topluluklardır ve yaklaşık MÖ 17.–16. yüzyıllarda Aşağı Mısır'a egemen olmuşlardır; at ve savaş arabasını Mısır'da yaygınlaştırdıkları kabul edilir. Ahmose'nin onları kovmasıyla Yeni Krallık başlar. Deniz Kavimleri MÖ 12. yüzyılda, Persler MÖ 525'te Mısır'a saldırmış; Hititler Mısır'la Suriye'de çatışmıştır.",
+     "l": 1,
+     "k": "Mısır; Hiksoslar"
+    },
+    {
+     "q": "Mısır tarihindeki dönem ve gelişme eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Erken Hanedan Dönemi — Narmer (Menes) ile Yukarı ve Aşağı Mısır'ın birleşmesi",
+      "Eski Krallık — Giza piramitlerinin inşası",
+      "Yeni Krallık — II. Ramses'in Hititlerle Kadeş'te savaşması",
+      "Eski Krallık — Hiksosların kovulması ve Thebai merkezli imparatorluğun kurulması",
+      "Yeni Krallık — Akhenaton'un Aton inancını öne çıkarması"
+     ],
+     "a": 3,
+     "e": "Hiksoslar Orta Krallık sonrasında Mısır'a girmiş, Ahmose tarafından kovulmuş ve böylece Yeni Krallık başlamıştır; bu nedenle gelişmeyi Eski Krallık'a bağlamak yanlıştır. Narmer ile birleşme Erken Hanedan'a, Giza piramitleri Eski Krallık'ın IV. hanedanına, Kadeş Savaşı ve Akhenaton'un dinî reformu ise Yeni Krallık'a aittir.",
+     "l": 3,
+     "k": "Mısır kronolojisi; krallık dönemleri"
+    },
+    {
+     "q": "Çivi yazısının çözülmesinde Rosetta Taşı'nın hiyeroglifin çözülmesindeki rolüne benzer bir işlev gören; I. Darius'un tahta çıkışını Eski Farsça, Elamca ve Babilce olarak anlatan yazıt aşağıdakilerden hangisidir?",
+     "o": [
+      "Kiros Silindiri",
+      "Letoon Yazıtı",
+      "Anitta Metni",
+      "Orhun Yazıtları",
+      "Behistun (Bisutun) Yazıtı"
+     ],
+     "a": 4,
+     "e": "Behistun Yazıtı I. Darius'un iktidara gelişini üç dilde anlatır; Henry Rawlinson'ın çalışmalarıyla Eski Farsça üzerinden Akadca (Babilce) çivi yazısının çözülmesine yol açmıştır. Kiros Silindiri Babil'in alınmasını Akadca anlatır; Letoon Yazıtı Likçe, Yunanca ve Aramice üç dillidir; Anitta Metni Hititçedir; Orhun Yazıtları Göktürklere aittir.",
+     "l": 3,
+     "k": "Pers yazıtları; Behistun, çivi yazısının çözülmesi"
+    },
+    {
+     "q": "Medleri, Lidya'yı ve Babil'i ele geçirerek Ahameniş İmparatorluğu'nu kuran; Babil'deki sürgün topluluklarının, bu arada İbranilerin, yurtlarına dönmesine izin vermesiyle tanınan hükümdar aşağıdakilerden hangisidir?",
+     "o": [
+      "II. Kiros",
+      "I. Darius",
+      "Kserkses",
+      "Kambyses",
+      "III. Darius"
+     ],
+     "a": 0,
+     "e": "II. Kiros (Büyük Kiros) yaklaşık MÖ 550'de Medleri, MÖ 547/546'da (kaynaklara göre) Lidya'yı, MÖ 539'da Babil'i almıştır; sürgünlerin dönüşüne izin vermesi Kiros Silindiri ve Kitab-ı Mukaddes geleneğinde yer alır. Kambyses Mısır'ı, I. Darius satraplık düzenini, Kserkses Salamis yenilgisini, III. Darius ise İskender karşısındaki çöküşü temsil eder.",
+     "l": 1,
+     "k": "Ahameniş İran'ı; II. Kiros"
+    },
+    {
+     "q": "Aşağıdaki gelişmelerin kronolojik sıralaması hangisidir?\nI. Babil'in Persler tarafından alınması\nII. Maraton Savaşı\nIII. Lidya'nın Pers egemenliğine girmesi\nIV. İyon isyanının bastırılması ve Milet'in yıkılması",
+     "o": [
+      "III, I, IV, II",
+      "I, III, II, IV",
+      "III, IV, I, II",
+      "I, III, IV, II",
+      "III, I, II, IV"
+     ],
+     "a": 0,
+     "e": "Lidya yaklaşık MÖ 547/546'da, Babil MÖ 539'da Pers egemenliğine girmiştir. İyon isyanı MÖ 499'da başlamış, MÖ 494'te Milet'in yıkılmasıyla bastırılmıştır; Pers ordusu MÖ 490'da Maraton'da Atinalılara yenilmiştir. Bu nedenle doğru sıra Lidya, Babil, Milet, Maraton biçimindedir; İyon isyanını Maraton'dan sonraya koyan sıralamalar hatalıdır.",
+     "l": 3,
+     "k": "Pers Savaşları kronolojisi"
+    },
+    {
+     "q": "Edessa (Urfa) yakınlarında Roma İmparatoru Valerianus'u esir alan ve bu zaferi Nakş-ı Rüstem'deki kaya kabartmalarında tasvir ettiren Sasani hükümdarı aşağıdakilerden hangisidir?",
+     "o": [
+      "I. Ardeşir",
+      "I. Şapur",
+      "I. Hüsrev Nuşirevan",
+      "II. Hüsrev Perviz",
+      "III. Yezdicerd"
+     ],
+     "a": 1,
+     "e": "I. Şapur MS 260'ta Valerianus'u esir almış, bu olay Roma tarihinde bir imparatorun düşmana esir düştüğü ender olaylardandır. I. Ardeşir Sasani Devleti'nin kurucusudur; Hüsrev Nuşirevan Bizans'la 6. yüzyılda mücadele etmiş, II. Hüsrev Herakleios'a yenilmiş, III. Yezdicerd ise Arap fetihleri sırasında devletin son hükümdarı olmuştur.",
+     "l": 3,
+     "k": "Sasaniler; I. Şapur"
+    },
+    {
+     "q": "Mahavira'nın öğretisine dayanan, ahimsa (hiçbir canlıya zarar vermeme) ilkesini en katı biçimde uygulayan ve Budizmle aynı dönemde Brahmanizme tepki olarak gelişen Hint dini aşağıdakilerden hangisidir?",
+     "o": [
+      "Budizm",
+      "Sihizm",
+      "Caynizm",
+      "Zerdüştlük",
+      "Taoizm"
+     ],
+     "a": 2,
+     "e": "Caynizm Mahavira'nın öğretisine dayanır; ahimsa, çilecilik ve ruhun karmadan arınması temel ilkeleridir. Budizm aynı dönemde Siddhartha Gautama'nın öğretisiyle doğmuş, orta yolu önermiştir. Sihizm 15.-16. yüzyılda Guru Nanak ile ortaya çıkar; Zerdüştlük İran'a, Taoizm Çin'e aittir.",
+     "l": 2,
+     "k": "Hint dinleri; Caynizm"
+    },
+    {
+     "q": "İnsanın doğası gereği çıkarcı olduğunu, toplumsal düzenin ancak açık yasalar, ödüller ve ağır cezalarla sağlanabileceğini savunan ve Qin hanedanının Çin'i birleştirmesinde devlet ideolojisi olarak benimsenen düşünce okulu aşağıdakilerden hangisidir?",
+     "o": [
+      "Konfüçyüsçülük",
+      "Taoizm",
+      "Mohizm",
+      "Legalizm (Fajia)",
+      "Budizm"
+     ],
+     "a": 3,
+     "e": "Legalizm, Shang Yang ve Han Fei gibi düşünürlerle şekillenmiş, Qin devletinin merkezîleşmesine ve Qin Shi Huang'ın MÖ 221'deki birleştirmesine ideolojik zemin hazırlamıştır. Konfüçyüsçülük ahlak, erdem ve hiyerarşik ilişkileri; Taoizm doğaya uyumu; Mohizm evrensel sevgiyi vurgular. Budizm Çin'e daha sonra, Han döneminde ulaşmıştır.",
+     "l": 2,
+     "k": "Çin düşünce okulları; Legalizm"
+    },
+    {
+     "q": "Çin'de yazının bilinen en eski örnekleri sayılan, kaplumbağa kabuklarına ve sığır kürek kemiklerine kazınmış kehanet metinleri hangi hanedan dönemine aittir?",
+     "o": [
+      "Zhou",
+      "Qin",
+      "Han",
+      "Tang",
+      "Şang"
+     ],
+     "a": 4,
+     "e": "Kehanet kemikleri (oracle bones) Şang hanedanının son başkenti Anyang çevresinde bulunmuştur ve hükümdarın tanrılara ve atalara sorduğu soruları içerir. Zhou döneminde Gök'ün buyruğu anlayışı, Qin döneminde yazının standartlaştırılması, Han döneminde kâğıdın geliştirilmesi öne çıkar; Tang ise Orta Çağ'a ait bir hanedandır.",
+     "l": 1,
+     "k": "Çin; Şang hanedanı, kehanet kemikleri"
+    },
+    {
+     "q": "Halep'i ele geçiren ve Babil'i yağmalayarak Hammurabi'nin hanedanına son veren Hitit kralı aşağıdakilerden hangisidir?",
+     "o": [
+      "I. Murşili",
+      "Anitta",
+      "Telipinu",
+      "I. Şuppiluliuma",
+      "II. Muvattalli"
+     ],
+     "a": 0,
+     "e": "I. Murşili orta kronolojiye göre yaklaşık MÖ 1595'te Babil'i yağmalamış, ancak dönüşünde suikasta kurban gitmiştir. Anitta Kuşşara-Neşa krallığıyla Hitit öncesi döneme, Telipinu veraset fermanına, I. Şuppiluliuma Mitanni'yi çökerterek imparatorluk dönemine, II. Muvattalli ise Kadeş Savaşı'na bağlanır.",
+     "l": 3,
+     "k": "Hititler; I. Murşili"
+    },
+    {
+     "q": "Hitit Devleti'nde kral öldükten sonra da unvanını koruyabilen, dinî ve siyasi yetkileri bulunan kraliçeye verilen unvan aşağıdakilerden hangisidir?",
+     "o": [
+      "Labarna",
+      "Tavananna",
+      "Tuhkanti",
+      "Pankuş",
+      "Karum"
+     ],
+     "a": 1,
+     "e": "Tavananna Hitit kraliçesinin unvanıdır; kraliçe, kocası ölse de bu unvanı ve rahibelik yetkilerini sürdürebilirdi. Labarna kralın unvanı, Tuhkanti veliahdın unvanıdır. Pankuş soylulardan oluşan meclis, karum ise Asurlu tüccarların Anadolu'daki ticaret merkezleridir; bu nedenle ikisi unvan değil kurum adıdır.",
+     "l": 1,
+     "k": "Hitit yönetimi; Tavananna"
+    },
+    {
+     "q": "Boğazköy'de bulunan tabletlerdeki dilin Hint-Avrupa dil ailesine ait olduğunu 1915'te ortaya koyarak Hititçenin çözülmesini sağlayan bilim insanı aşağıdakilerden hangisidir?",
+     "o": [
+      "Jean-François Champollion",
+      "Michael Ventris",
+      "Bedřich Hrozný",
+      "Henry Rawlinson",
+      "Hugo Winckler"
+     ],
+     "a": 2,
+     "e": "Çek dilbilimci Bedřich Hrozný, Hititçe metinlerdeki çekim eklerini ve kelimeleri Hint-Avrupa dilleriyle karşılaştırarak 1915'te dilin bu aileye ait olduğunu göstermiştir. Hugo Winckler 1906'dan itibaren Boğazköy kazılarını yürütüp arşivi bulmuş, ama dili çözememiştir. Champollion hiyeroglifi, Ventris Linear B'yi, Rawlinson çivi yazısını çözümleriyle anılır.",
+     "l": 3,
+     "k": "Hititoloji; Hrozný"
+    },
+    {
+     "q": "Frigler ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Başkentleri Gordion'dur.",
+      "Eskişehir'deki Midas Anıtı Frig kaya anıtlarındandır.",
+      "Ölülerini tümülüs adı verilen toprak yığma mezarlara gömmüşlerdir.",
+      "Tarihte ilk madenî parayı basan Anadolu uygarlığıdır.",
+      "Siyasi egemenliklerine büyük ölçüde Kimmer akınları son vermiştir."
+     ],
+     "a": 3,
+     "e": "Madenî parayı ilk kez Lidyalılar basmıştır; bu nedenle Friglere atfedilen bu bilgi yanlıştır. Frigler Gordion'u başkent yapmış, Midas Şehri'ndeki (Yazılıkaya) anıt gibi kaya anıtları ve büyük tümülüsler bırakmıştır. Frig siyasi gücü kaynaklara göre MÖ 7. yüzyılın başlarında Kimmer akınlarıyla çökmüştür; kültürleri ise sonraki yüzyıllarda sürmüştür.",
+     "l": 2,
+     "k": "Frigler; Gordion, tümülüs"
+    },
+    {
+     "q": "Urartularla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Başkentleri Tuşpa, bugünkü Van Kalesi ve çevresindedir.\nII. I. Argişti döneminde bugünkü Erivan'ın temelini oluşturan Erebuni kalesi kurulmuştur.\nIII. Asur kökenli çivi yazısını hiç kullanmamış, yalnızca kendilerine özgü bir resim yazısı geliştirmişlerdir.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Urartu Krallığı'nın merkezi Van Gölü kıyısındaki Tuşpa'dır; I. Argişti yaklaşık MÖ 782'de Erebuni'yi kurdurmuştur. Urartular yazıtlarında Asur'dan aldıkları çivi yazısını yoğun biçimde kullanmış, yerel bir hiyeroglif sistem ise sınırlı kalmıştır. Bu nedenle üçüncü yargı yanlış, ilk ikisi doğrudur.",
+     "l": 3,
+     "k": "Urartular; Tuşpa, Erebuni"
+    },
+    {
+     "q": "Herodot'a göre Medler ile Lidyalılar arasındaki savaş, savaş sırasında gerçekleşen bir güneş tutulmasının ardından barışla sonuçlanmış ve iki devlet arasında sınır olarak bir akarsu kabul edilmiştir. Bu akarsu aşağıdakilerden hangisidir?",
+     "o": [
+      "Sakarya (Sangarios)",
+      "Gediz (Hermos)",
+      "Büyük Menderes (Maiandros)",
+      "Fırat (Euphrates)",
+      "Kızılırmak (Halys)"
+     ],
+     "a": 4,
+     "e": "Geleneksel olarak MÖ 585'e tarihlenen Halys Savaşı'ndaki güneş tutulmasını, rivayete göre Miletli Thales önceden bildirmiştir; barışla Kızılırmak Med-Lidya sınırı olmuştur. Krezüs'ün daha sonra bu ırmağı geçerek Persler üzerine yürümesi Lidya'nın sonunu getirmiştir. Gediz ve Menderes Batı Anadolu'da, Sakarya Frig yurdunda, Fırat ise Mezopotamya'dadır.",
+     "l": 2,
+     "k": "Lidya-Med ilişkileri; Halys sınırı (Herodot)"
+    },
+    {
+     "q": "Miletli olduğu bildirilen ve kentlerin birbirini dik açıyla kesen caddelerle düzenli bloklara ayrıldığı ızgara planın sistemleştiricisi sayılan Antik Çağ şehir plancısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hippodamos",
+      "Thales",
+      "Hekataios",
+      "Anaksimandros",
+      "Vitruvius"
+     ],
+     "a": 0,
+     "e": "Hippodamos, MÖ 5. yüzyılda Pire limanı gibi kentlerin planlanmasıyla anılır; ızgara plana onun adıyla Hippodamik plan denir. Thales ve Anaksimandros Miletli doğa filozoflarıdır; Hekataios Miletli coğrafyacı-tarihçidir. Vitruvius ise mimarlık üzerine yazdığı eserle tanınan Romalı bir mimardır.",
+     "l": 1,
+     "k": "İyonya; Hippodamos, ızgara plan"
+    },
+    {
+     "q": "Fethiye yakınlarındaki bir kutsal alanda bulunan ve Likçe, Yunanca ve Aramice yazılmış olmasıyla Likçenin anlaşılmasına önemli katkı sağlayan üç dilli yazıt aşağıdaki merkezlerin hangisindedir?",
+     "o": [
+      "Bergama",
+      "Letoon",
+      "Gordion",
+      "Hattuşaş",
+      "Sardes"
+     ],
+     "a": 1,
+     "e": "Letoon, Likya'nın dinî merkezi olan ve Ksanthos'a yakın kutsal alandır; burada bulunan üç dilli stel MÖ 4. yüzyıla tarihlenir. Bergama Helenistik Attalos krallığının, Gordion Friglerin, Hattuşaş Hititlerin, Sardes Lidyalıların başkentidir. Likya, Letoon ve Ksanthos ile birlikte UNESCO Dünya Mirası Listesi'ndedir.",
+     "l": 3,
+     "k": "Likya; Letoon üç dilli yazıtı"
+    },
+    {
+     "q": "Atina'da borcunu ödeyemeyen yurttaşların köleleştirilmesini yasaklayan (seisakhtheia) ve yurttaşları gelir düzeylerine göre sınıflara ayırarak siyasi hakları servete bağlayan yasa koyucu aşağıdakilerden hangisidir?",
+     "o": [
+      "Drakon",
+      "Kleisthenes",
+      "Solon",
+      "Perikles",
+      "Peisistratos"
+     ],
+     "a": 2,
+     "e": "Solon yaklaşık MÖ 594/593'te borç köleliğini kaldırmış ve yurttaşları gelirlerine göre dört sınıfa ayırmıştır; bu düzen timokrasi olarak nitelendirilir. Drakon sert yazılı yasalarıyla, Kleisthenes phyle düzeni ve ostrakismosla, Perikles demokrasinin olgunluk dönemiyle, Peisistratos ise tiranlık yönetimiyle anılır.",
+     "l": 1,
+     "k": "Atina; Solon reformları"
+    },
+    {
+     "q": "Sparta'nın siyasi yapısıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Aynı anda iki kral görev yapar.\nII. Her yıl seçilen beş kişilik eforlar kurulu kralları denetler.\nIII. Helotlar yurttaş sayılır ve halk meclisinde oy kullanır.\nIV. Yaşlılar meclisi (gerusia) önemli yargı ve yasama yetkilerine sahiptir.",
+     "o": [
+      "I ve II",
+      "I, II ve IV",
+      "II ve III",
+      "I, III ve IV",
+      "II, III ve IV"
+     ],
+     "a": 1,
+     "e": "Sparta'da iki hanedandan gelen iki kral, her yıl seçilen beş efor, iki kral dâhil otuz üyeli gerusia ve yurttaşların meclisi (apella) bulunur. Helotlar devlete ait bağımlı köylülerdir; yurttaşlık ve oy hakları yoktur. Bu nedenle helotlara ilişkin yargı yanlış, diğer üç yargı doğrudur.",
+     "l": 3,
+     "k": "Sparta; karma anayasa, helotlar"
+    },
+    {
+     "q": "Helenistik Çağ'da Museion ve büyük kütüphanesiyle bilim merkezi hâline gelen; Eratosthenes'in Dünya'nın çevresini hesapladığı ve Ptolemaios hanedanının başkenti olan kent aşağıdakilerden hangisidir?",
+     "o": [
+      "Atina",
+      "Bergama",
+      "Antakya",
+      "İskenderiye",
+      "Babil"
+     ],
+     "a": 3,
+     "e": "İskenderiye'de Ptolemaioslar Museion'u ve büyük kütüphaneyi kurmuş; kütüphanenin yöneticisi olan Eratosthenes, gölge açısı farkından Dünya'nın çevresini hesaplamıştır. Bergama da büyük bir kütüphaneye ve parşömen üretimine sahiptir ama Attalos krallığının merkezidir. Antakya Selevkosların başkentidir; Atina ise felsefe okullarıyla öne çıkar.",
+     "l": 1,
+     "k": "Helenistik Çağ; İskenderiye Museion'u"
+    },
+    {
+     "q": "Roma'da pleb meclisinin aldığı kararların (plebiscita) senato onayı aranmaksızın bütün yurttaşlar için bağlayıcı olmasını sağlayan ve patrisyen-pleb mücadelesini hukuken büyük ölçüde sona erdiren düzenleme aşağıdakilerden hangisidir?",
+     "o": [
+      "On İki Levha Kanunları",
+      "Licinius-Sextius Yasaları",
+      "Constitutio Antoniniana",
+      "Milano Fermanı",
+      "Lex Hortensia"
+     ],
+     "a": 4,
+     "e": "MÖ 287'deki Lex Hortensia pleb kararlarını tüm Roma yurttaşları için yasa hükmüne getirmiştir. On İki Levha hukuku yazılı hâle getirmiş, Licinius-Sextius yasaları (MÖ 367) konsüllüğü pleblere açmıştır; ama pleb kararlarının genel bağlayıcılığı bunlarla sağlanmamıştır. Constitutio Antoniniana yurttaşlığı genişletmiş, Milano Fermanı ise din özgürlüğüyle ilgilidir.",
+     "l": 3,
+     "k": "Roma Cumhuriyeti; Lex Hortensia"
+    },
+    {
+     "q": "MS 212'de imparatorluk sınırları içinde yaşayan özgür insanların büyük çoğunluğuna Roma yurttaşlığı tanıyan düzenleme aşağıdakilerden hangisidir?",
+     "o": [
+      "Constitutio Antoniniana",
+      "Lex Hortensia",
+      "Fiyat Fermanı",
+      "Selanik Fermanı",
+      "Corpus Juris Civilis"
+     ],
+     "a": 0,
+     "e": "İmparator Caracalla'nın çıkardığı Constitutio Antoniniana, yurttaşlığı imparatorluğun özgür halkına genişleterek eyaletlilerle Romalılar arasındaki hukuki ayrımı büyük ölçüde kaldırmıştır. Lex Hortensia Cumhuriyet dönemine aittir; Fiyat Fermanı Diocletianus'un ekonomik önlemidir; Selanik Fermanı Hristiyanlığı resmî din yapar; Corpus Juris Civilis Justinianus'un derlemesidir.",
+     "l": 1,
+     "k": "Roma İmparatorluğu; Constitutio Antoniniana"
+    },
+    {
+     "q": "MÖ 2. yüzyılın ikinci yarısında kamu topraklarının (ager publicus) büyük toprak sahiplerinin elinde toplanmasını sınırlayıp topraksız yurttaşlara dağıtmayı amaçlayan ve bu nedenle senatodaki soylu çevrelerle çatışan halk tribünleri aşağıdakilerden hangisidir?",
+     "o": [
+      "Marius ve Sulla",
+      "Tiberius ve Gaius Gracchus",
+      "Pompeius ve Crassus",
+      "Brutus ve Cassius",
+      "Scipio Africanus ve Cato"
+     ],
+     "a": 1,
+     "e": "Tiberius Gracchus MÖ 133'te, kardeşi Gaius MÖ 123–122'de tribün olarak toprak reformu yasalarını savunmuş; ikisi de soylu çevrelerin tepkisiyle can vermiştir. Marius ve Sulla iç savaş dönemi komutanları, Pompeius ve Crassus Caesar'la birlikte I. triumviranın üyeleri, Brutus ve Cassius Caesar suikastının önderleridir; Scipio ve Cato ise Pön Savaşları kuşağına aittir.",
+     "l": 3,
+     "k": "Roma Cumhuriyeti; Gracchus reformları"
+    },
+    {
+     "q": "Büyük İskender'in Granikos Savaşı'nı kazandığı MÖ 334 ile Konstantinopolis'in yeni başkent olarak törenle açıldığı MS 330 arasında kaç yıl vardır? (Takvimde sıfır yılı bulunmadığını dikkate alınız.)",
+     "o": [
+      "664",
+      "662",
+      "663",
+      "4",
+      "665"
+     ],
+     "a": 2,
+     "e": "MÖ 334'ten MÖ 1'e 333 yıl, MÖ 1'den MS 1'e 1 yıl, MS 1'den MS 330'a 329 yıl geçer; toplam 333 + 1 + 329 = 663 yıl (cevap 663). Kısaca a + b − 1 kuralı uygulanır. 664 sıfır yılını varmış gibi sayan, 4 ise iki sayıyı çıkaran tipik hatadır; 662 ve 665 de ara aralıkları yanlış sayan sonuçlardır.",
+     "l": 3,
+     "k": "Kronoloji; MÖ-MS hesaplama"
+    },
+    {
+     "q": "Roma tarihine ait aşağıdaki olayların kronolojik sıralaması hangisidir?\nI. Actium Deniz Savaşı\nII. Tiberius Gracchus'un tribünlüğü\nIII. Zama Savaşı\nIV. Caesar'ın Rubicon'u geçmesi",
+     "o": [
+      "II, III, IV, I",
+      "III, IV, II, I",
+      "III, II, I, IV",
+      "II, III, I, IV",
+      "III, II, IV, I"
+     ],
+     "a": 4,
+     "e": "Zama Savaşı MÖ 202'de II. Pön Savaşı'nı bitirmiştir; Tiberius Gracchus MÖ 133'te tribün olmuştur; Caesar MÖ 49'da Rubicon'u geçerek iç savaşı başlatmış; Actium'da MÖ 31'de Octavianus, Antonius ve Kleopatra'yı yenmiştir. MÖ tarihlerde büyük sayının daha eski olduğu unutulmamalıdır; doğru sıra Zama, Gracchus, Rubicon, Actium'dur.",
+     "l": 2,
+     "k": "Roma kronolojisi"
+    },
+    {
+     "q": "İmparatorluğu iki Augustus ve iki Caesar arasında paylaştıran dörtlü yönetim (tetrarşi) sistemini kuran ve imparatorluk otoritesini dominatus anlayışıyla mutlaklaştıran imparator aşağıdakilerden hangisidir?",
+     "o": [
+      "I. Konstantin",
+      "Augustus",
+      "I. Theodosius",
+      "Diocletianus",
+      "Hadrianus"
+     ],
+     "a": 3,
+     "e": "Diocletianus (284–305) III. yüzyıl bunalımına karşı MS 293'te tetrarşiyi kurmuş, eyaletleri küçültmüş, Fiyat Fermanı'nı çıkarmış ve sarayda doğu tarzı törenlerle dominatus dönemini başlatmıştır. Augustus principatus'un kurucusudur; Konstantin tetrarşiyi tasfiye ederek tek başına hükümdar olmuştur; Theodosius'tan sonra imparatorluk bölünmüş; Hadrianus ise sınır tahkimatıyla tanınır.",
+     "l": 2,
+     "k": "Geç Roma; Diocletianus, tetrarşi"
+    },
+    {
+     "q": "Bir tarih öğretmeni, öğrencilerinden Hammurabi Kanunları'ndan seçilmiş maddeleri inceleyip \"Bu kanunlar bugünün değerlerine göre adaletsizdir.\" diye yargılamak yerine maddelerin yazıldığı toplumun koşullarını, inançlarını ve ihtiyaçlarını dikkate alarak değerlendirme yapmalarını istiyor. Öğretmen öncelikle hangi tarihsel düşünme becerisini geliştirmeyi amaçlamaktadır?",
+     "o": [
+      "Kronolojik sıralama",
+      "Harita okuma",
+      "Değişim ve sürekliliği belirleme",
+      "Neden-sonuç ilişkisi kurma",
+      "Tarihsel empati (bağlam içinde değerlendirme)"
+     ],
+     "a": 4,
+     "e": "Geçmişteki insanların kararlarını ve kurumlarını kendi dönemlerinin koşulları içinde anlamaya çalışmak tarihsel empati ya da tarihsel perspektif becerisidir; bugünün değerleriyle yargılamak ise anakronizm riskidir. Etkinlikte olayları sıraya koyma, mekân okuma, iki dönem arasındaki farkı karşılaştırma veya olayların nedenlerini çözümleme öne çıkmamaktadır.",
+     "l": 1,
+     "k": "Tarih öğretimi; tarihsel empati, anakronizm"
+    },
+    {
+     "q": "Bir öğretmen Kültepe tabletlerinden birinin çevirisini sınıfa getiriyor ve öğrencilere \"Mektubu kim, kime, ne amaçla yazmış? Metin Asurlu tüccarların Anadolu'daki yaşamı hakkında neyi kanıtlar, neyi kanıtlayamaz?\" sorularını yöneltiyor. Bu etkinlikle ilgili aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Öğrencilerin birinci el kaynağı kanıt olarak sorgulama becerisi geliştirilmektedir.",
+      "Etkinlik yalnızca olgu ezberine yöneliktir.",
+      "Öğrenciler ikinci el bir ders kitabı anlatısını özetlemektedir.",
+      "Etkinliğin temel amacı tarih şeridi hazırlamaktır.",
+      "Etkinlik tarihsel bilginin kesin ve tartışmasız olduğu düşüncesini pekiştirmektedir."
+     ],
+     "a": 0,
+     "e": "Döneme ait özgün belgenin yazarı, alıcısı, amacı ve kanıt değeri üzerine soru sormak birinci el kaynak analizi ve kanıt kullanma becerisidir; \"neyi kanıtlayamaz\" sorusu bilginin sınırlarını da düşündürür. Etkinlik ezbere, ikinci el anlatı özetine ya da zaman şeridine dayanmaz ve tarihsel bilginin yoruma açık olduğunu gösterir.",
+     "l": 2,
+     "k": "Tarih öğretimi; birinci el kaynak kullanımı"
+    }
+   ]
+  },
+  {
+   "id": "otar_ortacag_avrupa",
+   "title": "Orta Çağ Avrupası ve Bizans",
+   "minutes": 14,
+   "kaynak": "Lisans düzeyi Orta Çağ Avrupa Tarihi ve Bizans Tarihi kaynakları (Kavimler Göçü, Frank Krallığı, feodalite, kilise ve papalık, Haçlı Seferleri, Bizans kurumları, geç Orta Çağ bunalımı); ÖSYM ÖABT Tarih Öğretmenliği alan bilgisi kapsamı",
+   "summary": [
+    [
+     "Kavimler Göçü ve Batı Roma'nın çöküşü",
+     "Hunların 375'te Karadeniz'in kuzeyinde Ostrogotları ve ardından Vizigotları yerinden etmesiyle Germen kavimleri Roma sınırına yığıldı. Vizigotlar 378'de Edirne'de İmparator Valens'i öldürdü, Alarik 410'da Roma'yı yağmaladı, Vandallar 455'te Roma'yı yağmaladı; Attila 451'de Katalaun'da durduruldu. 476'da Odoakr'ın Romulus Augustulus'u indirmesiyle Batı Roma sona erdi; yerine Germen krallıkları kuruldu."
+    ],
+    [
+     "Frank Krallığı",
+     "Merovenj hükümdarı I. Clovis Frankları birleştirip Katolikliği benimsedi. Saray nazırı Charles Martel 732'de Poitiers'de Endülüs ordusunu durdurdu. Kısa Pepin 751'de papa onayıyla kral oldu ve 756'da Ravenna çevresini papaya bıraktı. Şarlman 800'de imparator taç giydi; kontluklar, missi dominici ve Karolenj Rönesansı (Alcuin, minüskül yazı) ile tanınır. 843 Verdun Antlaşması imparatorluğu üçe böldü."
+    ],
+    [
+     "Feodalite",
+     "Merkezî otoritenin zayıflığı, Viking, Macar ve Arap akınları ve ticaretin daralması feodaliteyi doğurdu. Senyör vasalına fief verir; vasal homage ve sadakat yemini (fealty) eder, askerî hizmet ve yardımla yükümlüdür. İmmunite kral memurlarını feodal toprağın dışında tutar. Malikânede serfler toprağa bağlıdır; angarya (corvée), taille, banalite ve kiliseye ondalık öder. Toplum dua edenler, savaşanlar ve çalışanlar olarak üç zümreli düşünülür."
+    ],
+    [
+     "Kilise ve papalık",
+     "Benedictus'un kuralı (Monte Cassino) Batı keşişliğinin temelidir. 910'da kurulan Cluny reform hareketine öncülük etti. Atama (investitür) kavgasında VII. Gregorius ile IV. Heinrich çatıştı; Canossa (1077) ve Worms Konkordatosu (1122). III. Innocentius ve IV. Lateran (1215) papalığın doruğudur; VIII. Bonifacius'un Unam Sanctam'ı (1302) ve IV. Philippe çatışması, Avignon dönemi (1309–1377) ve Büyük Batı Şizmi (1378–1417; Konstanz Konsili) gerilemeyi gösterir. Fransiskenler ve Dominikenler dilenci tarikatlardır."
+    ],
+    [
+     "Haçlı Seferleri",
+     "Aleksios Komnenos'un yardım isteği üzerine II. Urbanus 1095'te Clermont'ta çağrı yaptı. Halk seferi I. Kılıç Arslan'a yenildi; I. Haçlı Seferi İznik'i (1097) ve Kudüs'ü (1099) aldı, ilk Haçlı devleti Urfa Kontluğu oldu. Urfa'nın Zengi'ce alınması (1144) II. seferi, Hıttin ve Kudüs (1187) III. seferi doğurdu; Barbarossa Göksu'da boğuldu. IV. sefer 1204'te İstanbul'u yağmaladı; II. Friedrich 1229'da Kudüs'ü antlaşmayla aldı; Akka 1291'de düştü. Askerî tarikatlar: Templier, Hospitalier, Töton."
+    ],
+    [
+     "Haçlı Seferlerinin sonuçları",
+     "İtalyan şehir devletleri (Venedik, Ceneviz, Piza) Doğu Akdeniz ticaretinde güçlendi; para ekonomisi ve kentler gelişti. Pek çok feodal bey öldü ya da borçlandı, krallık otoritesi güçlendi. Seferlerin başarısızlığı ve IV. Sefer papalığın itibarını sarstı, Doğu ve Batı Hristiyanları arasındaki uçurumu derinleştirdi. Doğu ile kültürel temaslar Avrupa'da yeni ürün, bilgi ve tekniklerin yayılmasını hızlandırdı."
+    ],
+    [
+     "Bizans: siyasi gelişim",
+     "Justinianus (527–565) Nika Ayaklanması'nı bastırdı, Ayasofya'yı yaptırdı, Corpus Juris Civilis'i derletti, Belisarius ile Vandal ve Ostrogot topraklarını aldı. Herakleios Sasanileri yendi (627); Arap fetihleriyle Suriye ve Mısır kaybedildi; İstanbul Arap kuşatmalarına Rum ateşiyle direndi. İkonoklazma III. Leon ile başladı, 843'te Theodora döneminde sona erdi. II. Basileios Bulgarları yendi; 1071 Malazgirt ve 1176 Miryokefalon Anadolu'yu Türklere bıraktı; 1204–1261 Latin işgali, 1453 fetih."
+    ],
+    [
+     "Bizans kurumları",
+     "Basileus hem dünyevi hükümdar hem kilisenin koruyucusudur (sezaropapist eğilim); patrikle ilişkisi bu çerçevede kurulur. Thema sisteminde strategos askerî ve sivil yetkiyi birleştirir, stratiotai toprak karşılığı askerlik yapar; kökeni kaynaklara göre tartışmalıdır. 11.-12. yüzyılda yaygınlaşan pronoia, gelir kaynağının hizmet karşılığı kişiye bırakılmasıdır. Eparkhos başkentin yönetimini ve loncaları denetler; altın solidus (nomisma) uzun süre uluslararası para olmuştur."
+    ],
+    [
+     "Geç Orta Çağ bunalımı ve merkezîleşme",
+     "İngiltere'de Magna Carta (1215), Simon de Montfort meclisi (1265) ve parlamentonun gelişmesi; Fransa'da Etats-Généraux (1302). Yüz Yıl Savaşları (1337–1453): Crécy, Poitiers, Azincourt İngiliz zaferleri; Jeanne d'Arc ve Orléans (1429). Kara Veba (1347–1351) nüfusu azalttı, Jacquerie (1358) ve Wat Tyler (1381) isyanları çıktı. Ateşli silahlar, kentler, ulusal diller ve ordular feodaliteyi zayıflatıp merkezî krallıkları güçlendirdi; Reconquista 1492'de Gırnata ile tamamlandı."
+    ],
+    [
+     "Düşünce ve sanat",
+     "Manastır ve katedral okullarından üniversiteler (Bologna, Paris, Oxford) doğdu. Skolastik düşünce Anselmus, Abelard ve Thomas Aquinas (Summa Theologica) ile inancı akılla temellendirmeye çalıştı; Aristoteles İslam dünyası ve Endülüs üzerinden yeniden tanındı. Mimaride kalın duvarlı, yuvarlak kemerli Romanesk üslubu sivri kemer, kaburgalı tonoz, payanda ve vitraylı Gotik üslup izledi."
+    ]
+   ],
+   "mustKnow": [
+    "375 Kavimler Göçü; 378 Edirne (Valens öldü); 410 Alarik Roma'yı yağmaladı; 451 Katalaun; 476 Batı Roma'nın sonu.",
+    "Clovis Katolikliği benimsedi; Charles Martel 732 Poitiers; Kısa Pepin 751 krallık, 756 papaya toprak bağışı; Şarlman 800 taç.",
+    "843 Verdun: Batı Frank, Doğu Frank ve Orta Krallık; 962 I. Otto imparator.",
+    "Fief = feodal toprak; homage + fealty = bağlılık töreni ve yemini; immunite = kral memurlarına kapalı toprak; corvée = angarya.",
+    "Cluny (910) reformun merkezi; Canossa 1077, Worms Konkordatosu 1122; IV. Lateran 1215; Unam Sanctam 1302; Avignon 1309–1377; Büyük Şizm 1378–1417 (Konstanz).",
+    "Clermont 1095 (II. Urbanus); ilk Haçlı devleti Urfa Kontluğu (1098); Kudüs 1099; Hıttin 1187; Latin İmparatorluğu 1204–1261; Akka 1291.",
+    "Barbarossa III. Seferde Göksu'da boğuldu; II. Friedrich 1229'da Kudüs'ü antlaşmayla aldı.",
+    "Justinianus: Nika (532), Ayasofya, Corpus Juris Civilis, Belisarius.",
+    "Herakleios Sasanileri yendi; Yunanca resmî dil oldu; thema sistemi 7. yüzyıldan itibaren gelişti (kökeni tartışmalı).",
+    "İkonoklazma III. Leon ile başladı, 843'te Theodora ile kesin olarak sona erdi; II. Basileios 'Bulgar Katili'.",
+    "I. Aleksios Venedik'e ticari ayrıcalık verdi (kaynaklara göre 1082); Miryokefalon 1176'da I. Manuel yenildi.",
+    "Yüz Yıl Savaşları 1337–1453; Kara Veba 1347–1351; Wat Tyler 1381; Gırnata 1492."
+   ],
+   "haps": [
+    {
+     "f": "Canossa ve Worms Konkordatosu?",
+     "b": "Canossa (1077): aforoz edilen IV. Heinrich'in VII. Gregorius'tan af dilemesi. Worms (1122): dinî atamayı kilise, dünyevi yetkiyi imparator verir; atama kavgası uzlaşmayla biter.",
+     "hot": true
+    },
+    {
+     "f": "Haçlı Seferleri kronolojisinin çıpa tarihleri?",
+     "b": "1095 Clermont, 1099 Kudüs, 1144 Urfa'nın düşüşü, 1187 Hıttin, 1190 Barbarossa'nın ölümü, 1204 İstanbul'un yağması, 1229 Kudüs antlaşması, 1291 Akka.",
+     "hot": true
+    },
+    {
+     "f": "Thema ile pronoia farkı?",
+     "b": "Thema: strategosun askerî-sivil yetkiyi birleştirdiği eyalet ve toprak karşılığı asker-çiftçiler. Pronoia: bir gelir kaynağının hizmet karşılığı kişiye bırakılması (11.-12. yy)."
+    },
+    {
+     "f": "Verdun Antlaşması (843)?",
+     "b": "Dindar Louis'nin oğulları Lothar, Germen Louis ve Kel Charles imparatorluğu Orta Krallık, Doğu Frank ve Batı Frank olarak böldü; Fransa ve Almanya'nın siyasi temeli."
+    },
+    {
+     "f": "Unam Sanctam ve Avignon?",
+     "b": "VIII. Bonifacius (1302) papanın dünyevi üstünlüğünü ilan etti; IV. Philippe ile çatışmayı kaybetti. 1309–1377 papalar Avignon'da, Fransız etkisinde kaldı."
+    },
+    {
+     "f": "Feodal yükümlülükler: corvée, taille, banalite, ondalık?",
+     "b": "Corvée: senyör toprağında angarya; taille: doğrudan vergi; banalite: değirmen-fırın-mengene kullanım bedeli; ondalık: kiliseye ürünün onda biri."
+    },
+    {
+     "f": "Yüz Yıl Savaşları muharebeleri?",
+     "b": "İngiliz zaferleri: Sluys (1340, deniz), Crécy (1346), Poitiers (1356), Azincourt (1415). Fransız dönüşü: Orléans (1429, Jeanne d'Arc), Castillon (1453)."
+    },
+    {
+     "f": "İkonoklazma kronolojisi?",
+     "b": "726/730 civarı III. Leon başlattı; 787 II. İznik Konsili (Irene) ikonaları geri getirdi; 815'te ikinci dönem; 843 Theodora ile kesin son (Ortodoksluk Bayramı)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Hunların baskısıyla Roma topraklarına sığınan Vizigotların 378'de Edirne (Hadrianopolis) yakınlarında büyük bir zafer kazandığı ve savaşta hayatını kaybeden Roma imparatoru aşağıdakilerden hangisidir?",
+     "o": [
+      "Valens",
+      "I. Theodosius",
+      "Romulus Augustulus",
+      "I. Justinianus",
+      "Diocletianus"
+     ],
+     "a": 0,
+     "e": "Doğu Roma İmparatoru Valens, ağır vergiler ve kötü muamele nedeniyle ayaklanan Vizigotlara karşı 378'de Edirne'de yenilerek ölmüştür; bu savaş Roma piyadesinin üstünlüğünün sarsıldığı dönüm noktası sayılır. I. Theodosius Valens'ten sonra Gotlarla anlaşma yapmış, Romulus Augustulus 476'da tahttan indirilmiş, Justinianus 6. yüzyılda, Diocletianus ise 3. yüzyıl sonunda hüküm sürmüştür.",
+     "l": 1,
+     "k": "Kavimler Göçü; Edirne Savaşı (378)"
+    },
+    {
+     "q": "410'da Roma şehrini yağmalayarak \"ebedî şehir\" inancını derinden sarsan ve bu olayın Augustinus'un Tanrı Devleti'ni yazmasına zemin hazırladığı kabul edilen Germen önder aşağıdakilerden hangisidir?",
+     "o": [
+      "Vandal kralı Geiserich",
+      "Vizigot kralı Alarik",
+      "Odoakr",
+      "Ostrogot kralı Theoderik",
+      "Hun hükümdarı Attila"
+     ],
+     "a": 1,
+     "e": "Alarik komutasındaki Vizigotlar 410'da Roma'yı yağmalamıştır; Hristiyanlığın Roma'yı zayıflattığı suçlamalarına karşı Augustinus Tanrı Devleti'ni kaleme almıştır. Geiserich Vandallarla 455'te Roma'yı yağmalamış, Odoakr 476'da Batı Roma'ya son vermiş, Theoderik İtalya'da Ostrogot Krallığı'nı kurmuş, Attila ise Roma'ya girmeden geri dönmüştür.",
+     "l": 2,
+     "k": "Kavimler Göçü; Alarik, Roma'nın yağması (410)"
+    },
+    {
+     "q": "Frank kabilelerini birleştiren ve öteki Germen krallarının çoğu Ariusçu iken doğrudan Katolik Hristiyanlığı benimseyerek Galya-Roma halkının ve kilisenin desteğini kazanan Merovenj hükümdarı aşağıdakilerden hangisidir?",
+     "o": [
+      "Charles Martel",
+      "Kısa Pepin",
+      "I. Clovis",
+      "Şarlman",
+      "Dindar Louis"
+     ],
+     "a": 2,
+     "e": "I. Clovis'in Katolikliği seçmesi (kaynaklara göre 496 ile 508 arasında), Frankları Roma kilisesiyle ittifaka sokmuş ve Galya'daki Katolik nüfusun desteğini sağlamıştır. Charles Martel Merovenj döneminin saray nazırıdır; Kısa Pepin Karolenj hanedanını kral yapmıştır; Şarlman ve Dindar Louis ise Karolenj imparatorlarıdır.",
+     "l": 2,
+     "k": "Frank Krallığı; Clovis"
+    },
+    {
+     "q": "732'de Poitiers (Tours) yakınlarında Endülüs Emevî ordusunu durduran ve ağır süvari birliklerini beslemek için kilise topraklarının bir bölümünü vasallarına dağıtması feodalitenin gelişimiyle ilişkilendirilen Frank saray nazırı (majordomus) aşağıdakilerden hangisidir?",
+     "o": [
+      "I. Clovis",
+      "Kısa Pepin",
+      "Şarlman",
+      "Charles Martel",
+      "Kel Charles"
+     ],
+     "a": 3,
+     "e": "Charles Martel 732'de Abdurrahman Gafiki komutasındaki orduyu durdurmuş; atlı ordu için vasallarına toprak dağıtması feodal bağın askerî temeliyle ilişkilendirilir. Clovis Merovenj krallığının kurucusu, Kısa Pepin onun oğlu ve ilk Karolenj kralı, Şarlman torunu, Kel Charles ise Verdun ile Batı Frank Krallığı'nı alan hükümdardır.",
+     "l": 1,
+     "k": "Frank Krallığı; Charles Martel, Poitiers (732)"
+    },
+    {
+     "q": "751'de papanın onayıyla Merovenj hanedanını tahttan indirerek kral olan, ardından Lombardlardan aldığı Ravenna çevresindeki toprakları papaya bırakarak Papalık Devleti'nin toprak temelini oluşturan Frank hükümdarı aşağıdakilerden hangisidir?",
+     "o": [
+      "Charles Martel",
+      "Şarlman",
+      "I. Otto",
+      "I. Clovis",
+      "Kısa Pepin"
+     ],
+     "a": 4,
+     "e": "Kısa (III.) Pepin papa onayıyla krallığını meşrulaştırmış ve karşılığında 756'da Lombardlardan aldığı toprakları papaya bırakmıştır; Pepin Bağışı olarak anılan bu düzenleme Papalık Devleti'nin başlangıcı sayılır. Charles Martel kral değil saray nazırıdır; Şarlman 800'de imparator olmuş, I. Otto 962'de taç giymiş, Clovis ise 6. yüzyıl başında yaşamıştır.",
+     "l": 3,
+     "k": "Frank-papalık ittifakı; Pepin Bağışı"
+    },
+    {
+     "q": "Şarlman'ın imparatorluk genelinde kontların yönetimini, yargı işlerini ve fermanların uygulanmasını denetlemek için genellikle biri din adamı, biri laik olmak üzere ikişerli gruplar hâlinde gönderdiği görevliler aşağıdakilerden hangisidir?",
+     "o": [
+      "Missi dominici",
+      "Majordomus",
+      "Strategos",
+      "Eparkhos",
+      "Vasallar"
+     ],
+     "a": 0,
+     "e": "Missi dominici (efendinin elçileri), Şarlman'ın merkezî denetimi sağlamak için kullandığı gezici müfettişlerdir. Majordomus Merovenj sarayındaki saray nazırı, strategos Bizans thema valisi, eparkhos Bizans başkentinin şehir yöneticisidir. Vasallar ise senyöre bağlılık yemini eden feodal soylulardır; denetleyici değil denetlenen konumdadırlar.",
+     "l": 2,
+     "k": "Karolenj yönetimi; missi dominici"
+    },
+    {
+     "q": "Karolenj Rönesansı ile ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Manastır ve katedral okullarının desteklenmesi",
+      "Matbaanın kullanılmasıyla kitapların ucuzlaması ve okuryazarlığın halka yayılması",
+      "Okunaklı Karolenj minüsküllerinin geliştirilmesi",
+      "Alcuin gibi bilginlerin Aachen sarayında çalışması",
+      "Klasik ve dinî Latince metinlerin manastırlarda kopyalanarak korunması"
+     ],
+     "a": 1,
+     "e": "Karolenj Rönesansı 8.-9. yüzyıllarda din adamı ve yönetici kadronun eğitimine yönelik dar bir kültür canlanmasıdır; matbaa ise 15. yüzyılda Gutenberg ile Avrupa'da yaygınlaşmıştır. Okulların desteklenmesi, minüskül yazı, Yorklu Alcuin'in saray okulundaki rolü ve Latince metinlerin kopyalanması bu canlanmanın gerçek özellikleridir.",
+     "l": 1,
+     "k": "Karolenj Rönesansı; Alcuin"
+    },
+    {
+     "q": "843 Verdun Antlaşması ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Papa ile imparator arasındaki piskopos atama kavgasını sona erdirmiştir.",
+      "Normandiya'nın Viking önderlerine bırakılmasını sağlamıştır.",
+      "Dindar Louis'nin oğulları arasında imparatorluğu üçe bölerek bugünkü Fransa ve Almanya'nın siyasi temelini hazırlamıştır.",
+      "Katolik ve Ortodoks kiliselerinin ayrılığını resmîleştirmiştir.",
+      "Şarlman'ın imparatorluk tacını giymesine yol açmıştır."
+     ],
+     "a": 2,
+     "e": "Verdun'da Lothar Orta Krallığı, Germen Louis Doğu Frank, Kel Charles Batı Frank topraklarını almıştır; Doğu ve Batı Frank krallıkları Almanya ile Fransa'nın çekirdeğidir. Atama kavgası 1122 Worms Konkordatosu ile, Normandiya'nın verilmesi 911 civarında, kiliselerin ayrılığı 1054'te gerçekleşmiş; Şarlman'ın taç giymesi ise 800'de, Verdun'dan önce olmuştur.",
+     "l": 3,
+     "k": "Verdun Antlaşması (843)"
+    },
+    {
+     "q": "955'te Lechfeld'de Macarları yenen ve 962'de Roma'da papa tarafından imparator olarak taçlandırılarak Kutsal Roma(-Germen) İmparatorluğu geleneğini başlatan hükümdar aşağıdakilerden hangisidir?",
+     "o": [
+      "Friedrich Barbarossa",
+      "IV. Heinrich",
+      "II. Friedrich",
+      "I. Otto",
+      "Şarlman"
+     ],
+     "a": 3,
+     "e": "Saksonya hanedanından I. Otto, Lechfeld zaferiyle Macar akınlarını durdurmuş ve 962'de imparator olmuştur; bu, Alman kralları ile imparatorluk unvanının birleşmesinin başlangıcıdır. Şarlman 800'de taç giymiştir ama Frank hükümdarıdır. Barbarossa ve II. Friedrich Hohenstaufen, IV. Heinrich Salier hanedanındandır ve daha sonraki yüzyıllarda yaşamıştır.",
+     "l": 1,
+     "k": "Kutsal Roma İmparatorluğu; I. Otto (962)"
+    },
+    {
+     "q": "Normandiya Dükü Guillaume'un 1066'da Hastings'te Anglo-Sakson kralı II. Harold'u yenmesinin İngiltere açısından sonuçlarından biri aşağıdakilerden hangisidir?",
+     "o": [
+      "Kralın yetkilerini sınırlayan Magna Carta'nın hemen kabul edilmesi",
+      "Yüz Yıl Savaşları'nın sona ermesi",
+      "Anglikan Kilisesi'nin Roma'dan ayrılması",
+      "İngiltere'nin ilk kez Hristiyanlaşması",
+      "Fransızca konuşan Norman aristokrasisinin yerleşmesi ve krala sıkı bağlı bir feodal düzenin kurulması"
+     ],
+     "a": 4,
+     "e": "Fatih Guillaume topraklarını Norman soylularına dağıtmış, bütün toprak sahiplerini doğrudan krala bağlamış ve 1086'da Domesday Book ile ülkenin toprak ve mülk sayımını yaptırmıştır. Magna Carta 1215'te, Yüz Yıl Savaşları 1337–1453'te, Anglikan ayrılığı 16. yüzyılda gerçekleşmiştir; İngiltere ise 6.-7. yüzyıllarda Hristiyanlaşmıştı.",
+     "l": 2,
+     "k": "Norman fethi; Hastings (1066), Domesday Book"
+    },
+    {
+     "q": "Feodal düzende senyörün, sadakat ve askerî hizmet karşılığında vasalına kullanım hakkını bıraktığı toprağa ya da gelir kaynağına ne ad verilir?",
+     "o": [
+      "Fief (feodum)",
+      "Corvée",
+      "Taille",
+      "Ondalık",
+      "Banalite"
+     ],
+     "a": 0,
+     "e": "Fief, feodalite kavramına adını veren ve hizmet karşılığı verilen toprak ya da gelir kaynağıdır; ilk dönemde benefis olarak anılır, zamanla babadan oğula geçer. Corvée serfin senyör toprağında karşılıksız çalışması, taille doğrudan vergi, ondalık kiliseye verilen ürün payı, banalite ise değirmen, fırın gibi tesislerin kullanım bedelidir.",
+     "l": 1,
+     "k": "Feodalite; fief"
+    },
+    {
+     "q": "Bir vasalın ellerini senyörünün elleri arasına koyarak onun \"adamı\" olduğunu bildirdiği ve ardından kutsal emanetler üzerine sadakat yemini ettiği törene ne ad verilir?",
+     "o": [
+      "Aforoz",
+      "Homage",
+      "Enterdi",
+      "İmmunite",
+      "Corvée"
+     ],
+     "a": 1,
+     "e": "Homage, vasal ile senyör arasında karşılıklı yükümlülük doğuran bağlılık törenidir; ardından sadakat yemini (fealty) ve fiefin teslimi (investitür) gelir. Aforoz bir kişinin kilise topluluğundan dışlanması, enterdi bir bölgenin dinî hizmetlerden mahrum bırakılması, immunite kral memurlarının feodal toprağa girememesi, corvée ise angaryadır.",
+     "l": 1,
+     "k": "Feodalite; homage ve fealty"
+    },
+    {
+     "q": "Bir malikânede (manor) yaşayan serfin yükümlülükleriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Senyöre ait toprakta belirli günlerde karşılıksız çalışır.\nII. Senyörün değirmeni, fırını ve şarap mengenesini bedel ödeyerek kullanır.\nIII. Ürününün onda birini kiliseye verir.\nIV. Senyörün izni olmadan malikâneyi istediği zaman terk edebilir.",
+     "o": [
+      "I ve II",
+      "I, II ve III",
+      "II ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 1,
+     "e": "Serf angarya (corvée), banalite ve kiliseye ondalık ödeme yükümlülükleri altındadır; ayrıca taille ve evlilik, miras gibi durumlarda çeşitli harçlar öder. Serf köle değildir ama toprağa bağlıdır; senyörün izni olmadan malikâneyi terk edemez ve toprak el değiştirdiğinde onunla birlikte geçer. Bu nedenle dördüncü ifade yanlıştır.",
+     "l": 2,
+     "k": "Malikâne düzeni; serflik"
+    },
+    {
+     "q": "11. yüzyılda Laon Piskoposu Adalbero gibi yazarların dile getirdiği \"dua edenler, savaşanlar ve çalışanlar\" şeması aşağıdakilerden hangisini yansıtır?",
+     "o": [
+      "Hint toplumundaki varna sistemini",
+      "Roma Cumhuriyeti'ndeki patrisyen-pleb ayrımını",
+      "Orta Çağ toplumunun işlevlere göre üç zümreye ayrılan ideal düzenini",
+      "Sanayi toplumundaki burjuva-işçi ayrımını",
+      "Bizans'taki thema düzenini"
+     ],
+     "a": 2,
+     "e": "Oratores (din adamları), bellatores (soylu savaşçılar) ve laboratores (köylüler) şeması, her zümrenin Tanrı'nın verdiği bir işlevi yerine getirdiği ideal feodal toplumu anlatır; kentlileri ve tüccarları dışarıda bırakması şemanın sınırlılığıdır. Varna Hint'e, patrisyen-pleb Roma'ya, burjuva-işçi ayrımı modern sanayi toplumuna, thema ise Bizans eyalet düzenine aittir.",
+     "l": 2,
+     "k": "Feodal toplum; üç zümre (Adalbero)"
+    },
+    {
+     "q": "Feodal beylere tanınan ve kral memurlarının bu beylerin topraklarına girerek vergi toplamasını ve yargı yetkisi kullanmasını engelleyen ayrıcalık aşağıdakilerden hangisidir?",
+     "o": [
+      "Benefis",
+      "Homage",
+      "Simoni",
+      "İmmunite (immunitas)",
+      "Taille"
+     ],
+     "a": 3,
+     "e": "İmmunite, kralın memurlarını feodal toprağın dışında bırakır; bey kendi toprağında vergi, yargı ve asayiş yetkisini kullanır, bu da merkezî otoriteyi zayıflatır. Benefis hizmet karşılığı verilen toprak, homage bağlılık töreni, simoni kilise görevlerinin parayla alınıp satılması, taille ise serften alınan doğrudan vergidir.",
+     "l": 2,
+     "k": "Feodalite; immunite"
+    },
+    {
+     "q": "Yaklaşık 529'da Monte Cassino'da manastır kuran ve \"dua et ve çalış\" ilkesini öne çıkaran manastır kuralı Batı keşişliğinin temeli olan kişi aşağıdakilerden hangisidir?",
+     "o": [
+      "Assisili Franciscus",
+      "Dominicus",
+      "Ignatius Loyola",
+      "Clairvaux'lu Bernardus",
+      "Nursialı Benedictus"
+     ],
+     "a": 4,
+     "e": "Benedictus'un kuralı manastır yaşamını dua, el emeği ve okuma arasında düzenlemiş, Batı'daki manastırların çoğunun örnek aldığı model olmuştur. Franciscus ve Dominicus 13. yüzyılda dilenci tarikatları kurmuş, Ignatius Loyola 16. yüzyılda Cizvitleri kurmuş, Bernardus ise 12. yüzyılda Cistercian hareketinin önderi ve II. Haçlı Seferi'nin vaizi olmuştur.",
+     "l": 1,
+     "k": "Manastır hareketi; Benedictus kuralı"
+    },
+    {
+     "q": "910'da kurulan, yerel senyörlerin müdahalesinden kurtulmak amacıyla doğrudan papaya bağlanan ve simoniye, rahiplerin evlenmesine karşı kilise reformunun merkezi hâline gelen manastır aşağıdakilerden hangisidir?",
+     "o": [
+      "Cluny",
+      "Monte Cassino",
+      "Cîteaux",
+      "Canossa",
+      "Avignon"
+     ],
+     "a": 0,
+     "e": "Burgonya'daki Cluny Manastırı bağlı manastırlardan oluşan bir ağ kurmuş ve 11. yüzyılın Gregoryen reformunu besleyen hareketin merkezi olmuştur. Monte Cassino Benedictus'un manastırı, Cîteaux 1098'de kurulan Cistercian merkezi, Canossa IV. Heinrich'in af dilediği kale, Avignon ise 14. yüzyılda papalık merkezidir.",
+     "l": 1,
+     "k": "Kilise reformu; Cluny"
+    },
+    {
+     "q": "1122 Worms Konkordatosu ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Katolik ve Ortodoks kiliselerini yeniden birleştirmiştir.",
+      "Piskoposların dinî yetki simgelerini kilisenin, dünyevi yetkilerini imparatorun vermesi biçiminde bir uzlaşma sağlamıştır.",
+      "Papalık merkezinin Avignon'a taşınmasına karar vermiştir.",
+      "Büyük Batı Şizmi'ni sona erdirmiştir.",
+      "İngiltere kralının vergi koyma yetkisini sınırlandırmıştır."
+     ],
+     "a": 1,
+     "e": "Worms Konkordatosu, VII. Gregorius ile IV. Heinrich döneminde başlayan atama (investitür) kavgasını V. Heinrich ile II. Callixtus arasında uzlaşmayla bitirmiştir: Yüzük ve asa gibi dinî simgeleri kilise, dünyevi yetkiyi imparator verir. Kiliselerin birleşmesi sağlanamamış, Avignon dönemi 1309'da başlamış, Büyük Şizm Konstanz'da sona ermiş, kralın vergi yetkisini Magna Carta sınırlamıştır.",
+     "l": 3,
+     "k": "Atama kavgası; Worms Konkordatosu (1122)"
+    },
+    {
+     "q": "Papalık gücünün doruğa ulaştığı dönemde İngiltere Kralı John'u papalığa tabi olmaya zorlayan, IV. Haçlı Seferi'ni başlatan ve 1215'te IV. Lateran Konsili'ni toplayan papa aşağıdakilerden hangisidir?",
+     "o": [
+      "VII. Gregorius",
+      "VIII. Bonifacius",
+      "III. Innocentius",
+      "II. Urbanus",
+      "I. Gregorius"
+     ],
+     "a": 2,
+     "e": "III. Innocentius (1198–1216) papalığın siyasi gücünün en yüksek olduğu dönemi temsil eder; IV. Lateran Konsili inanç ve kilise disiplinine ilişkin önemli kararlar almıştır. VII. Gregorius atama kavgasıyla, VIII. Bonifacius Unam Sanctam ve Fransız kralıyla çatışmasıyla, II. Urbanus Clermont çağrısıyla, I. Gregorius ise 6. yüzyıl sonundaki papalık otoritesinin kurucusu olarak anılır.",
+     "l": 2,
+     "k": "Papalık; III. Innocentius, IV. Lateran (1215)"
+    },
+    {
+     "q": "1302'de yayımladığı Unam Sanctam bildirisiyle papanın dünyevi otorite üzerindeki üstünlüğünü en keskin biçimde ileri süren, ancak Fransa Kralı IV. (Güzel) Philippe ile çatışmasında yenik düşen papa aşağıdakilerden hangisidir?",
+     "o": [
+      "III. Innocentius",
+      "VII. Gregorius",
+      "V. Clemens",
+      "VIII. Bonifacius",
+      "II. Urbanus"
+     ],
+     "a": 3,
+     "e": "VIII. Bonifacius'un Fransız din adamlarından vergi alınmasına karşı çıkması krizi başlatmış; Unam Sanctam'dan sonra Anagni'de Fransız kralının adamlarınca baskına uğramış ve kısa süre sonra ölmüştür. Kısa bir aradan sonra seçilen V. Clemens papalığı Avignon'a taşımıştır. III. Innocentius ve VII. Gregorius güçlü papalık dönemlerinin, II. Urbanus ise Haçlı çağrısının papasıdır.",
+     "l": 3,
+     "k": "Papalık-krallık çatışması; Unam Sanctam (1302)"
+    },
+    {
+     "q": "1378–1417 arasında aynı anda iki, bir süre de üç papanın meşruiyet iddia ettiği bölünmeyi sona erdiren ve Çek reformcu Jan Hus'un yakılmasına karar veren konsil aşağıdakilerden hangisidir?",
+     "o": [
+      "Trento Konsili",
+      "IV. Lateran Konsili",
+      "Clermont Konsili",
+      "İznik Konsili",
+      "Konstanz Konsili"
+     ],
+     "a": 4,
+     "e": "Konstanz Konsili (1414–1418) rakip papaları tasfiye edip V. Martinus'u seçerek Büyük Batı Şizmi'ni bitirmiş, Jan Hus'u ise 1415'te heretik olarak yakmıştır. Trento Konsili 16. yüzyılda Karşı Reform'u, IV. Lateran 1215'te papalığın doruğunu, Clermont 1095'te Haçlı çağrısını, İznik ise 325'te ve 787'de toplanan ekümenik konsilleri temsil eder.",
+     "l": 3,
+     "k": "Büyük Batı Şizmi; Konstanz Konsili"
+    },
+    {
+     "q": "13. yüzyılda kurulan, mülkiyetten feragat ederek kent halkı arasında vaaz ve yoksulluk idealini öne çıkaran, biri heretiklere karşı vaaz ve Engizisyonla da yakından ilişkilendirilen dilenci tarikatlar aşağıdakilerden hangisidir?",
+     "o": [
+      "Fransiskenler ve Dominikenler",
+      "Benediktinler ve Klunililer",
+      "Tapınak Şövalyeleri ve Hospitalierler",
+      "Cizvitler ve Kapuçinler",
+      "Töton Şövalyeleri ve Kılıç Kardeşler"
+     ],
+     "a": 0,
+     "e": "Assisili Franciscus'un ve Dominicus'un kurduğu tarikatlar manastıra kapanmak yerine kentlerde vaaz verir; Dominikenler heretiklere karşı vaaz ve Engizisyonla öne çıkar. Benediktin ve Cluny keşişliği daha eskidir; Templier, Hospitalier, Töton ve Kılıç Kardeşler askerî tarikatlardır; Cizvitler ve Kapuçinler ise 16. yüzyıl Katolik yenilenmesinin ürünüdür.",
+     "l": 2,
+     "k": "Dilenci tarikatlar; Fransiskenler, Dominikenler"
+    },
+    {
+     "q": "Bizans İmparatoru I. Aleksios Komnenos'un paralı asker isteği üzerine 1095'te Clermont Konsili'nde Haçlı Seferi çağrısı yapan papa aşağıdakilerden hangisidir?",
+     "o": [
+      "VII. Gregorius",
+      "II. Urbanus",
+      "III. Innocentius",
+      "III. Eugenius",
+      "VIII. Bonifacius"
+     ],
+     "a": 1,
+     "e": "II. Urbanus Clermont'ta Doğu Hristiyanlarına yardım ve Kudüs'ün kurtarılması çağrısı yapmış, katılanlara günah bağışı vaat etmiştir. III. Eugenius II. Haçlı Seferi'ni, III. Innocentius IV. Haçlı Seferi'ni ilan etmiştir. VII. Gregorius Doğu'ya yardım fikrini dile getirmiş ama sefer düzenleyememiş, VIII. Bonifacius ise 14. yüzyıl başının papasıdır.",
+     "l": 1,
+     "k": "Haçlı Seferleri; Clermont (1095)"
+    },
+    {
+     "q": "Pierre l'Ermite gibi vaizlerin önderliğindeki düzensiz kalabalıkların 1096'da Anadolu'ya geçtikten sonra büyük ölçüde yok edildiği Haçlı hareketi ile onları yenen hükümdar hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "II. Haçlı Seferi — Nureddin Zengi",
+      "III. Haçlı Seferi — Selahaddin Eyyubi",
+      "Halk (Köylü) Haçlı Seferi — I. Kılıç Arslan",
+      "Halk (Köylü) Haçlı Seferi — Melikşah",
+      "I. Haçlı Seferi — Alparslan"
+     ],
+     "a": 2,
+     "e": "Disiplinsiz halk kalabalıkları 1096'da İznik çevresinde Türkiye Selçuklu Sultanı I. Kılıç Arslan tarafından yok edilmiştir; bu kolay zafer Selçukluların asıl şövalye ordusunu küçümsemesine yol açmıştır. Melikşah 1092'de, Alparslan 1072'de ölmüştür; Nureddin ve Selahaddin ise daha sonraki seferlerin karşısındaki hükümdarlardır.",
+     "l": 2,
+     "k": "Halk Haçlı Seferi; I. Kılıç Arslan"
+    },
+    {
+     "q": "I. Haçlı Seferi sırasında Ortadoğu'da kurulan ilk Haçlı devleti aşağıdakilerden hangisidir?",
+     "o": [
+      "Antakya Prinkepsliği",
+      "Kudüs Krallığı",
+      "Trablus Kontluğu",
+      "Urfa Kontluğu",
+      "Kıbrıs Krallığı"
+     ],
+     "a": 3,
+     "e": "Boulogne'lu Baudouin 1098'in başında Urfa'da kontluk kurmuş; Antakya aynı yıl daha sonra, Kudüs 1099'da alınmış, Trablus Kontluğu ise 1109'da tamamlanmıştır. Kıbrıs Krallığı III. Haçlı Seferi sonrasında kurulmuştur. Urfa'nın 1144'te Zengi tarafından alınması da II. Haçlı Seferi'ne yol açmıştır.",
+     "l": 3,
+     "k": "I. Haçlı Seferi; Urfa Kontluğu"
+    },
+    {
+     "q": "I. Urfa'nın İmadeddin Zengi tarafından alınması\nII. Hıttin Savaşı\nIII. İstanbul'da Latin İmparatorluğu'nun kurulması\nIV. Akka'nın Memlükler tarafından alınması\nBu olayların kronolojik sıralaması aşağıdakilerden hangisidir?",
+     "o": [
+      "II, I, III, IV",
+      "I, III, II, IV",
+      "I, II, III, IV",
+      "I, II, IV, III",
+      "II, III, I, IV"
+     ],
+     "a": 2,
+     "e": "Urfa 1144'te Zengi'nin eline geçmiş, Selahaddin 1187'de Hıttin'de Haçlıları yenmiş, IV. Haçlı Seferi 1204'te İstanbul'da Latin İmparatorluğu'nu kurmuş, Akka ise 1291'de Memlüklerce alınarak Haçlıların Suriye kıyısındaki son büyük üssü düşmüştür. Bu çıpa tarihler Haçlı kronolojisinin iskeletidir.",
+     "l": 3,
+     "k": "Haçlı Seferleri kronolojisi"
+    },
+    {
+     "q": "Selahaddin Eyyubi'nin Kudüs'ü almasının ardından düzenlenen ve Alman İmparatoru Friedrich Barbarossa'nın Anadolu'da Göksu (Salef) Nehri'nde boğularak öldüğü sefer aşağıdakilerden hangisidir?",
+     "o": [
+      "I. Haçlı Seferi",
+      "II. Haçlı Seferi",
+      "IV. Haçlı Seferi",
+      "VI. Haçlı Seferi",
+      "III. Haçlı Seferi"
+     ],
+     "a": 4,
+     "e": "III. Haçlı Seferi'ne (1189–1192) Barbarossa, Arslan Yürekli Richard ve II. Philippe Auguste katılmıştır; Barbarossa 1190'da Göksu'da boğulmuş, Akka geri alınmış ama Kudüs alınamamıştır. II. Sefer Urfa'nın düşmesi üzerine, IV. Sefer İstanbul'un yağmasıyla, VI. Sefer II. Friedrich'in diplomatik başarısıyla anılır.",
+     "l": 1,
+     "k": "III. Haçlı Seferi; Barbarossa"
+    },
+    {
+     "q": "1204'te İstanbul'un yağmalanmasıyla sonuçlanan IV. Haçlı Seferi'nin sonuçlarıyla ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Katolik ve Ortodoks kiliselerinin kalıcı biçimde birleşmesini sağlamıştır.",
+      "İstanbul merkezli bir Latin İmparatorluğu kurulmuştur.",
+      "İznik, Trabzon ve Epir'de Bizans kökenli devletler ortaya çıkmıştır.",
+      "Venedik Ege'de ve Doğu Akdeniz'de önemli ticaret üsleri kazanmıştır.",
+      "Doğu ve Batı Hristiyanları arasındaki düşmanlık derinleşmiştir."
+     ],
+     "a": 0,
+     "e": "Yağma Ortodoks dünyasında Latinlere karşı derin bir tepki doğurmuş, kiliselerin birleşmesi bir yana ayrılık kalıcılaşmıştır. Latin İmparatorluğu 1204–1261 arasında sürmüş; İznik, Trabzon ve Epir'de Bizans kökenli devletler kurulmuş, Venedik Doge Dandolo'nun yönlendirmesiyle seferden en kârlı çıkan güç olmuştur.",
+     "l": 2,
+     "k": "IV. Haçlı Seferi (1204)"
+    },
+    {
+     "q": "Aforozlu olduğu hâlde bir Haçlı seferine çıkan ve savaşmadan, Eyyubi Sultanı el-Kâmil ile yaptığı antlaşmayla 1229'da Kudüs'ü geçici olarak Hristiyanlara kazandıran hükümdar aşağıdakilerden hangisidir?",
+     "o": [
+      "Friedrich Barbarossa",
+      "II. Friedrich",
+      "IX. Louis",
+      "Arslan Yürekli Richard",
+      "IV. Heinrich"
+     ],
+     "a": 1,
+     "e": "Hohenstaufen hanedanından II. Friedrich, Sicilya'daki çok kültürlü sarayıyla da tanınır; Yafa Antlaşması ile Kudüs'ü on yıllık bir süre için almıştır. Barbarossa III. Seferde ölmüş, IX. Louis VII. ve VIII. Seferleri yönetmiş, Richard III. Seferde Kudüs'ü alamamış, IV. Heinrich ise 11. yüzyılda papayla atama kavgası yaşamıştır.",
+     "l": 3,
+     "k": "VI. Haçlı Seferi; II. Friedrich (1229)"
+    },
+    {
+     "q": "Kudüs'teki karargâhlarından adını alan, hacılara koruma sağlarken zamanla Avrupa'da geniş mülkler ve para havalesi ağı oluşturan, 14. yüzyıl başında Fransa Kralı IV. Philippe'in baskısıyla papalık tarafından lağvedilen askerî tarikat aşağıdakilerden hangisidir?",
+     "o": [
+      "Hospitalierler (Saint-Jean Şövalyeleri)",
+      "Töton Şövalyeleri",
+      "Tapınak Şövalyeleri (Templierler)",
+      "Fransiskenler",
+      "Cizvitler"
+     ],
+     "a": 2,
+     "e": "Templierler 1307'de Fransa'da tutuklanmış ve 1312'de V. Clemens tarafından lağvedilmiştir; malvarlıklarının önemli bir bölümü Hospitalierlere aktarılmıştır. Hospitalierler daha sonra Rodos ve Malta'da varlığını sürdürmüş, Töton Şövalyeleri Baltık'ta etkili olmuştur. Fransiskenler dilenci tarikat, Cizvitler ise 16. yüzyıl tarikatıdır.",
+     "l": 3,
+     "k": "Askerî tarikatlar; Templierler"
+    },
+    {
+     "q": "Haçlı Seferlerinin Avrupa'ya etkileriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Venedik, Ceneviz ve Piza Doğu Akdeniz ticaretinde güçlenmiştir.\nII. Pek çok feodal beyin ölmesi ya da borçlanması krallık otoritesinin güçlenmesine katkı sağlamıştır.\nIII. Seferlerin başarısızlığı uzun vadede papalığın itibarını sarsmıştır.\nIV. Türkler Anadolu'dan tamamen çıkarılmıştır.",
+     "o": [
+      "I ve II",
+      "I, II ve III",
+      "II ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 1,
+     "e": "Haçlı Seferleri İtalyan şehir devletlerine ticari üstünlük sağlamış, para ekonomisini ve kentleri canlandırmış, feodal soyluluğu zayıflatıp kralları güçlendirmiş, sonuçsuz kalınca kiliseye duyulan güveni sarsmıştır. Türkler ise Anadolu'dan çıkarılamamış; I. Seferde batı Anadolu'daki bazı toprakları Bizans'a bırakmakla birlikte Türkiye Selçuklu Devleti varlığını sürdürmüştür.",
+     "l": 3,
+     "k": "Haçlı Seferlerinin sonuçları"
+    },
+    {
+     "q": "532'de hipodromdaki Maviler ve Yeşiller gruplarının ortak ayaklanmasıyla İstanbul'un büyük bölümünün yandığı ve bastırılmasının ardından Ayasofya'nın yeniden inşasına başlanan olay aşağıdakilerden hangisidir?",
+     "o": [
+      "İkonoklazma",
+      "Latin Katliamı",
+      "Zealotlar Ayaklanması",
+      "Nika Ayaklanması",
+      "Pavlikanlar Hareketi"
+     ],
+     "a": 3,
+     "e": "Nika Ayaklanması Justinianus'a karşı başlamış; Theodora'nın kararlılığı ve Belisarius ile Narses'in müdahalesiyle hipodromda kanlı biçimde bastırılmıştır. Yanan Ayasofya yeniden yaptırılmış ve 537'de açılmıştır. İkonoklazma 8. yüzyıl dinî tartışmasıdır; Latin Katliamı 1182'de, Zealotlar hareketi 14. yüzyılda Selanik'te yaşanmıştır; Pavlikanlar düalist bir dinî topluluktur.",
+     "l": 1,
+     "k": "Justinianus dönemi; Nika Ayaklanması (532)"
+    },
+    {
+     "q": "Justinianus döneminde Kuzey Afrika'daki Vandal Krallığı'nı yıkan ve İtalya'da Ostrogotlara karşı savaşan Bizans komutanı aşağıdakilerden hangisidir?",
+     "o": [
+      "Herakleios",
+      "Aetius",
+      "Stilicho",
+      "Nikephoros Phokas",
+      "Belisarius"
+     ],
+     "a": 4,
+     "e": "Belisarius 533–534'te Vandal Krallığı'nı yıkmış, ardından İtalya'da Ostrogotlarla savaşmıştır; Justinianus'un Batı'yı geri alma (renovatio imperii) siyasetinin başlıca komutanıdır. Aetius 451'de Attila'ya karşı savaşan Batı Roma komutanı, Stilicho 5. yüzyıl başının Batı Roma komutanıdır. Herakleios 7. yüzyıl imparatoru, Nikephoros Phokas ise 10. yüzyılda Girit'i alan imparatordur.",
+     "l": 2,
+     "k": "Justinianus'un fetihleri; Belisarius"
+    },
+    {
+     "q": "Sasani ordularını 627'de Ninova yakınlarında yenerek Kudüs'ten götürülen Kutsal Haç'ı geri getiren ve döneminde Yunancanın devletin resmî dili olarak Latincenin yerini aldığı kabul edilen Bizans imparatoru aşağıdakilerden hangisidir?",
+     "o": [
+      "Herakleios",
+      "I. Justinianus",
+      "III. Leon",
+      "II. Basileios",
+      "I. Aleksios Komnenos"
+     ],
+     "a": 0,
+     "e": "Herakleios (610–641) Sasanilere karşı zafer kazanmış, ancak kısa süre sonra Suriye, Filistin ve Mısır Arap fetihleriyle kaybedilmiştir; basileus unvanının resmîleşmesi ve Yunancanın devlet dili olması onun dönemine bağlanır. Justinianus Latin kültürlü son büyük imparatordur; III. Leon ikonoklazmayı, II. Basileios Bulgar zaferini, Aleksios Haçlı dönemini temsil eder.",
+     "l": 3,
+     "k": "Bizans; Herakleios"
+    },
+    {
+     "q": "Bizans'ta 7. yüzyıldan itibaren gelişen ve eyaletlerin hem askerî hem sivil yetkiyi elinde tutan bir strategos tarafından yönetilmesini, askerlerin (stratiotai) kendilerine bırakılan toprak karşılığında askerlik yapmasını öngören düzen aşağıdakilerden hangisidir?",
+     "o": [
+      "Pronoia",
+      "Thema sistemi",
+      "Tetrarşi",
+      "Satraplık",
+      "Missi dominici"
+     ],
+     "a": 1,
+     "e": "Thema sistemi Arap ve Slav baskısı altındaki Bizans'ın savunma ihtiyacıyla gelişmiştir; kökeni ve Herakleios'a atfedilmesi kaynaklara göre tartışmalıdır. Pronoia ise 11.-12. yüzyılda yaygınlaşan, bir gelir kaynağının hizmet karşılığı kişiye bırakılmasıdır. Tetrarşi Diocletianus'un dörtlü yönetimi, satraplık Pers eyalet düzeni, missi dominici Karolenj müfettişleridir.",
+     "l": 3,
+     "k": "Bizans kurumları; thema sistemi"
+    },
+    {
+     "q": "Bizans'ta ikonaların kullanımını yasaklayan politikayı başlatan imparator ile ikona saygısını kesin olarak yeniden kuran (843) yönetici hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "I. Justinianus — İmparatoriçe Irene",
+      "Herakleios — II. Basileios",
+      "III. Leon — İmparatoriçe Theodora",
+      "I. Konstantin — I. Theodosius",
+      "I. Aleksios — I. Manuel"
+     ],
+     "a": 2,
+     "e": "İkonoklazma 8. yüzyıl başında III. Leon ile başlamış; 787'de Irene döneminde II. İznik Konsili ikonaları geri getirmiş, 815'te ikinci ikonoklazma dönemi açılmış ve 843'te naip Theodora döneminde kesin olarak sona ermiştir. Irene'nin adı geçse de onun eşi Justinianus değildir ve ikonoklazma onun döneminde kesin bitmemiştir; diğer eşleştirmeler konuyla ilgisizdir.",
+     "l": 3,
+     "k": "İkonoklazma; III. Leon, Theodora (843)"
+    },
+    {
+     "q": "1014'te Kleidion'da Bulgar ordusunu yenen, rivayete göre esirlerin gözlerini kör ettirdiği için \"Bulgar Katili\" lakabıyla anılan ve döneminde Bizans'ın Balkanlarda en geniş sınırlara ulaştığı imparator aşağıdakilerden hangisidir?",
+     "o": [
+      "IV. Romanos Diogenes",
+      "I. Aleksios Komnenos",
+      "VIII. Mihail Palaiologos",
+      "II. Basileios",
+      "Herakleios"
+     ],
+     "a": 3,
+     "e": "Makedonya hanedanından II. Basileios (976–1025) uzun mücadeleler sonunda Bulgar devletini ortadan kaldırmıştır. IV. Romanos Diogenes 1071'de Malazgirt'te Alparslan'a esir düşmüş, I. Aleksios Haçlı Seferleri döneminde hüküm sürmüş, VIII. Mihail 1261'de İstanbul'u Latinlerden geri almış, Herakleios ise Sasanileri yenmiştir.",
+     "l": 1,
+     "k": "Makedonya hanedanı; II. Basileios"
+    },
+    {
+     "q": "Normanlara karşı Venedik donanmasının desteğini almak için Venedikli tüccarlara imparatorluk limanlarında gümrüksüz ticaret ve İstanbul'da ticaret mahallesi veren ferman (kaynaklara göre 1082) hangi Bizans imparatoruna aittir?",
+     "o": [
+      "II. Basileios",
+      "I. Manuel Komnenos",
+      "IV. Romanos Diogenes",
+      "I. Justinianus",
+      "I. Aleksios Komnenos"
+     ],
+     "a": 4,
+     "e": "I. Aleksios Komnenos'un Venedik'e tanıdığı ayrıcalıklar İtalyan şehir devletlerinin Bizans ekonomisine nüfuzunun başlangıcı sayılır; ferman çoğu kaynakta 1082'ye, bazılarında 1092'ye tarihlenir. Manuel Komnenos 1171'de Venediklilere karşı sert önlemler almış, Romanos Diogenes Malazgirt'le, Basileios Bulgar zaferiyle, Justinianus hukuk derlemesiyle anılır.",
+     "l": 3,
+     "k": "Bizans-Venedik ilişkileri; I. Aleksios (1082)"
+    },
+    {
+     "q": "Bizans kurumlarıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. İmparator (basileus) devletin başı olmanın yanında kilisenin koruyucusu sayılır ve konsilleri toplayabilirdi.\nII. Başkentte esnaf loncalarını ve kent düzenini eparkhos denetlerdi.\nIII. Tahta geçişi kesin kurala bağlayan ve yüzyıllar boyunca aksamadan uygulanan bir veraset yasası vardı.",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Basileus kiliseyi koruyan ve konsilleri toplayan bir otoritedir; bu eğilim sezaropapizm olarak adlandırılır. 10. yüzyıla ait Eparkhos'un Kitabı başkentteki loncaların eparkhos tarafından sıkı biçimde denetlendiğini gösterir. Bizans'ta ise kesin bir veraset kanunu bulunmamış; ortak imparatorluk, darbeler ve tahttan indirmeler sık görülmüştür.",
+     "l": 3,
+     "k": "Bizans kurumları; basileus, eparkhos"
+    },
+    {
+     "q": "Bizans'ın Anadolu'yu Türklerden geri alma umudunu büyük ölçüde sona erdiren 1176 Miryokefalon Savaşı'nda Türkiye Selçuklu Sultanı II. Kılıç Arslan'a yenilen Bizans imparatoru aşağıdakilerden hangisidir?",
+     "o": [
+      "I. Manuel Komnenos",
+      "IV. Romanos Diogenes",
+      "I. Aleksios Komnenos",
+      "VIII. Mihail Palaiologos",
+      "II. Basileios"
+     ],
+     "a": 0,
+     "e": "I. Manuel Komnenos Konya'ya yürürken Miryokefalon'da ağır bir yenilgi almıştır; bu savaş Anadolu'nun Türk yurdu olduğunu kesinleştiren ikinci büyük kırılma sayılır. 1071 Malazgirt'te yenilen IV. Romanos Diogenes'tir. Aleksios Haçlılardan yararlanarak Batı Anadolu'nun bir kısmını almış, Mihail Palaiologos ve II. Basileios ise farklı dönemlere aittir.",
+     "l": 1,
+     "k": "Bizans-Selçuklu ilişkileri; Miryokefalon (1176)"
+    },
+    {
+     "q": "Aristoteles felsefesini Hristiyan teolojisiyle uzlaştırmaya çalışan ve Summa Theologica adlı eseriyle skolastik düşüncenin doruğu sayılan düşünür aşağıdakilerden hangisidir?",
+     "o": [
+      "Canterburyli Anselmus",
+      "Thomas Aquinas",
+      "Pierre Abelard",
+      "Roger Bacon",
+      "Ockhamlı William"
+     ],
+     "a": 1,
+     "e": "Thomas Aquinas, İbn Rüşd şerhleri aracılığıyla da tanınan Aristoteles'i Hristiyan inancıyla bütünleştirmiş; akıl ile vahyin çelişmediğini savunmuştur. Anselmus Tanrı'nın varlığına dair ontolojik kanıtla, Abelard Sic et Non adlı eseri ve diyalektik yöntemiyle, Roger Bacon deneye verdiği önemle, Ockhamlı William ise nominalizm ve tutumluluk ilkesiyle tanınır.",
+     "l": 2,
+     "k": "Skolastik; Thomas Aquinas"
+    },
+    {
+     "q": "Sivri kemer, kaburgalı tonoz, dış payandalar ve geniş vitraylı pencerelerle yükselen, Paris Notre-Dame ve Chartres katedralleriyle temsil edilen Orta Çağ mimari üslubu aşağıdakilerden hangisidir?",
+     "o": [
+      "Romanesk",
+      "Bizans",
+      "Gotik",
+      "Barok",
+      "Rönesans"
+     ],
+     "a": 2,
+     "e": "Gotik üslup 12. yüzyılda Fransa'da doğmuş; sivri kemer ve payandalar yükü dışarı aktararak duvarları inceltmiş, büyük vitraylı pencerelere olanak vermiştir. Romanesk kalın duvarlar ve yuvarlak kemerlerle, Bizans mimarisi kubbe ve mozaikle, Rönesans klasik düzenlerle, Barok ise 17. yüzyılın hareketli ve gösterişli üslubuyla tanınır.",
+     "l": 1,
+     "k": "Orta Çağ sanatı; Gotik mimari"
+    },
+    {
+     "q": "İngiltere'de 1265'te Simon de Montfort'un, soylular ve üst düzey din adamlarının yanı sıra kontluklardan şövalyeleri ve kasabalardan temsilcileri de çağırdığı meclis aşağıdakilerden hangisinin öncülü sayılır?",
+     "o": [
+      "Magna Carta'nın",
+      "Fransız Etats-Généraux'sunun",
+      "Hansa Birliği'nin",
+      "İngiliz Parlamentosu'nda Avam Kamarası'nın",
+      "Kutsal Roma İmparatorluğu seçici prenslerinin"
+     ],
+     "a": 3,
+     "e": "Montfort'un meclisi kent ve kontluk temsilcilerini ilk kez soylularla birlikte çağırarak sonradan Avam Kamarası'na dönüşecek temsil geleneğini başlatmıştır; I. Edward'ın 1295 meclisi bu düzeni kalıcılaştırmıştır. Magna Carta 1215'te bir belgedir, meclis değildir. Etats-Généraux Fransa'ya, Hansa ticaret birliğine, seçici prensler ise Alman imparator seçimine ilişkindir.",
+     "l": 2,
+     "k": "İngiliz parlamentarizmi; Simon de Montfort (1265)"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Yüz Yıl Savaşları'nda İngiliz zaferiyle sonuçlanan muharebelerden biri değildir?",
+     "o": [
+      "Crécy",
+      "Poitiers",
+      "Azincourt",
+      "Sluys deniz savaşı",
+      "Orléans kuşatmasının kaldırılması"
+     ],
+     "a": 4,
+     "e": "1429'da Jeanne d'Arc'ın katılımıyla Orléans kuşatmasının kaldırılması Fransız zaferidir ve savaşın Fransa lehine dönmesini başlatmıştır. Sluys (1340) deniz savaşı, Crécy (1346), Poitiers (1356) ve Azincourt (1415) ise İngiliz zaferleridir; bu muharebelerde uzun yaylı piyadenin ağır süvari karşısındaki üstünlüğü belirgindir.",
+     "l": 3,
+     "k": "Yüz Yıl Savaşları; muharebeler"
+    },
+    {
+     "q": "Kara Veba'nın ardından iş gücü azalınca ücretleri veba öncesi düzeyde dondurmaya çalışan düzenlemeler ve ağır kelle vergisi İngiltere'de hangi isyana zemin hazırlamıştır?",
+     "o": [
+      "Wat Tyler (Köylü) İsyanı",
+      "Jacquerie",
+      "Ciompi İsyanı",
+      "Hus Savaşları",
+      "Gül Savaşları"
+     ],
+     "a": 0,
+     "e": "Veba sonrası emeğin değerlenmesine karşı 1351 İşçi Yasası ile ücretlerin sınırlanması ve 1381 kelle vergisi Wat Tyler önderliğindeki Köylü İsyanı'nı doğurmuştur. Jacquerie 1358'de Fransa'da, Ciompi 1378'de Floransa'da yün işçileri arasında çıkmıştır. Hus Savaşları Bohemya'da dinî-ulusal karakterlidir; Gül Savaşları ise İngiliz hanedan mücadelesidir.",
+     "l": 2,
+     "k": "Geç Orta Çağ bunalımı; Wat Tyler İsyanı (1381)"
+    },
+    {
+     "q": "İber Yarımadası'nda Hristiyan krallıklarının Müslümanlardan toprak geri alma süreci (Reconquista) aşağıdaki olaylardan hangisiyle tamamlanmıştır?",
+     "o": [
+      "1085'te Toledo'nun alınması",
+      "1212'de Las Navas de Tolosa Savaşı",
+      "1236'da Kurtuba'nın alınması",
+      "1492'de Gırnata Emirliği'nin düşmesi",
+      "732'de Poitiers Savaşı"
+     ],
+     "a": 3,
+     "e": "Kastilya Kraliçesi Isabel ile Aragon Kralı Ferdinand'ın evliliğiyle birleşen İspanya, 1492'de Nasrîlerin son kalesi Gırnata'yı alarak Reconquista'yı tamamlamıştır. Toledo'nun alınması, Las Navas de Tolosa zaferi ve Kurtuba'nın düşmesi sürecin önemli aşamalarıdır; Poitiers ise Reconquista değil Frankların Endülüs ilerleyişini durdurduğu savaştır.",
+     "l": 1,
+     "k": "Reconquista; Gırnata (1492)"
+    },
+    {
+     "q": "Bir öğretmen feodal toplum yapısını bir piramit şemasıyla anlattıktan sonra öğrencilerden şemanın neleri gizlediğini tartışmalarını istiyor; öğrenciler bir şövalyenin birden fazla senyöre bağlı olabildiğini ve kentlilerin şemada hiç yer almadığını fark ediyor. Bu etkinliğin öncelikli amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Şemadaki bilgilerin ezberlenmesini kolaylaştırmak",
+      "Feodal düzenin her bölgede aynı biçimde uygulandığını göstermek",
+      "Öğrencilere tarih şeridi hazırlatmak",
+      "Ders kitabındaki bilginin tek doğru olduğunu pekiştirmek",
+      "Tarihsel modellerin sınırlılıklarını fark ettirerek eleştirel düşünmeyi geliştirmek"
+     ],
+     "a": 4,
+     "e": "Şemaları ve genellemeleri sorgulamak, öğrencinin tarihsel modellerin gerçekliği sadeleştirdiğini görmesini ve kanıtla karşılaştırma yapmasını sağlar; bu eleştirel tarihsel düşünmedir. Etkinlik ezbere ya da kronolojik sıralamaya dayanmaz; aksine feodalitenin bölgeden bölgeye farklılaştığını ve tek bir doğrunun bulunmadığını göstermeyi amaçlar.",
+     "l": 2,
+     "k": "Tarih öğretimi; model ve genellemelerin sorgulanması"
+    },
+    {
+     "q": "Bir öğretmen, Canossa olayını öğrencilere VII. Gregorius'un olayı anlatan mektubu ile IV. Heinrich yanlısı bir kronikçinin anlatımını karşılaştırarak işletiyor ve öğrencilerden iki anlatının neden farklılaştığını açıklamalarını istiyor. Öğretmenin kullandığı yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Çoklu perspektif ve kaynak karşılaştırması",
+      "Düz anlatım",
+      "Kronolojik ezber",
+      "Soyuttan somuta tümdengelim",
+      "Yalnızca ikinci el kaynak kullanımı"
+     ],
+     "a": 0,
+     "e": "Aynı olayın karşıt tarafların birinci el anlatılarından okunması, öğrencilerin yazarın konumunun anlatıyı nasıl biçimlendirdiğini görmesini sağlar; bu çoklu perspektif ve iç tenkit becerisidir. Etkinlikte öğretmen anlatıcı değildir, ezber hedeflenmez; kullanılan metinler döneme ait olduğundan ikinci el kaynak kullanımı da söz konusu değildir.",
+     "l": 1,
+     "k": "Tarih öğretimi; çoklu perspektif, birinci el kaynak"
+    }
+   ]
+  },
+  {
+   "id": "otar_avrupa_yeni",
+   "title": "Yeni ve Yakın Çağ Avrupa Tarihi",
+   "minutes": 15,
+   "kaynak": "Lisans düzeyi Yeni Çağ ve Yakın Çağ Avrupa Tarihi kaynakları (Rönesans, Reform, Coğrafi Keşifler, mutlakiyet, Aydınlanma, Amerikan ve Fransız devrimleri, Sanayi Devrimi, ulusçuluk ve emperyalizm); ÖSYM ÖABT Tarih Öğretmenliği alan bilgisi kapsamı",
+   "summary": [
+    [
+     "Rönesans ve hümanizm",
+     "14. yüzyıldan itibaren İtalya'da ticaretle zenginleşen kentler, mesenlik (Medici ailesi), Antik Roma mirası ve Bizanslı bilginlerin taşıdığı Yunanca metinlerle başlayan Rönesans, insanı ve dünyevi hayatı merkeze alan hümanizmle birlikte gelişti. Petrarca, Dante, Boccaccio; Leonardo, Michelangelo, Raffaello; Machiavelli (Prens), Erasmus (Deliliğe Övgü) ve Thomas More (Ütopya) öne çıkar. Matbaa, Kopernik'ten Newton'a uzanan Bilim Devrimi'ni ve yeni fikirlerin yayılmasını hızlandırdı."
+    ],
+    [
+     "Reform ve Karşı Reform",
+     "Luther 1517'de 95 Tez ile endülüjans satışını eleştirdi; sola fide ve sola scriptura ilkelerini savundu; 1521'de Worms'ta görüşlerinden dönmedi. 1555 Augsburg Barışı prenslere Katoliklik ile Lutheranizm arasında seçim hakkı tanıdı (cuius regio, eius religio). Calvin Cenevre'de predestinasyonu, VIII. Henry 1534 Üstünlük Yasası ile Anglikan Kilisesi'ni kurdu. Katolik kilisesi Trento Konsili (1545–1563), Cizvitler ve Yasak Kitaplar Listesi ile karşılık verdi; Osmanlı baskısı V. Karl'ı Protestanlarla uzlaşmaya zorladı."
+    ],
+    [
+     "Din savaşları ve Vestfalya",
+     "Fransa'da Huguenot savaşları Saint-Barthélemy katliamı (1572) ve IV. Henri'nin Nantes Fermanı (1598) ile tanınır; XIV. Louis fermanı 1685'te kaldırdı. Prag'da 1618'de başlayan Otuz Yıl Savaşları 1648 Vestfalya Barışı ile bitti: Kalvinizm tanındı, İsviçre ve Hollanda'nın bağımsızlığı kabul edildi, imparatorun otoritesi zayıfladı ve egemen devletler düzeni doğdu."
+    ],
+    [
+     "Coğrafi Keşifler",
+     "Pusula, gelişmiş haritacılık ve karavela gemisiyle Portekiz ve İspanya öncülük etti: Dias 1488'de Ümit Burnu, Kolomb 1492'de Amerika, Vasco da Gama 1498'de Hindistan, Macellan-Elcano seferi 1519–1522'de dünya turu. 1494 Tordesillas Antlaşması dünyayı İspanya ile Portekiz arasında paylaştırdı. Cortés Aztek, Pizarro İnka devletini yıktı. Sonuçlar: ticaretin Atlantik'e kayması, Fiyat Devrimi, merkantilizm, sömürgecilik ve Atlantik köle ticareti."
+    ],
+    [
+     "Mutlakiyet ve İngiltere'de anayasal gelişme",
+     "Bodin bölünmez egemenliği, Hobbes Leviathan'da mutlak egemeni, Bossuet krallığın ilahi hakkını savundu. XIV. Louis (Güneş Kral) Versailles ile soyluları denetledi, Colbert merkantilizmi uyguladı. İngiltere'de Hak Dilekçesi (1628), İç Savaş ve I. Charles'ın idamı (1649), Cromwell, Restorasyon (1660), Habeas Corpus (1679), Şanlı Devrim (1688) ve Haklar Bildirgesi (1689) parlamentonun üstünlüğünü kurdu."
+    ],
+    [
+     "Aydınlanma",
+     "Akıl, doğal haklar, ilerleme ve eleştiri düşüncesi: Locke yaşam, özgürlük, mülkiyet ve direnme hakkı; Montesquieu Kanunların Ruhu'nda (1748) kuvvetler ayrılığı; Rousseau Toplum Sözleşmesi'nde (1762) genel irade ve halk egemenliği; Voltaire dinî hoşgörü; Diderot ve d'Alembert Ansiklopedi; Kant 'Aklını kullanma cesaretini göster'. Fizyokratlar ve Adam Smith (1776) serbest piyasayı savundu. Aydınlanmış despotlar reformları mutlakiyet içinde yaptı."
+    ],
+    [
+     "Amerikan Devrimi",
+     "Yedi Yıl Savaşı borçları üzerine konan Damga Yasası (1765) 'temsilsiz vergi olmaz' tepkisini doğurdu. Boston Çay Partisi (1773), Bağımsızlık Bildirgesi (4 Temmuz 1776, Jefferson), Saratoga (1777) ve Fransız ittifakı (1778), Yorktown (1781), Paris Antlaşması (1783). 1787 Anayasası federal yapı, başkanlık sistemi, iki meclisli Kongre ve denge-denetim mekanizmasını getirdi; Haklar Bildirgesi 1791'de eklendi."
+    ],
+    [
+     "Fransız İhtilali ve Napolyon",
+     "Eski Rejim'in zümre yapısı, mali iflas ve Aydınlanma fikirleri ihtilali hazırladı. 1789: Etats-Généraux, Tenis Kortu Yemini, Bastille (14 Temmuz), feodal hakların kaldırılması, İnsan ve Yurttaş Hakları Bildirgesi (26 Ağustos). 1791 Anayasası, Cumhuriyet (1792), XVI. Louis'nin idamı (1793), Terör ve Thermidor (1794), Direktuar, 18 Brumaire (1799). Napolyon Medeni Kanunu (1804), Kıta Ablukası (1806), Rusya seferi (1812), Waterloo (1815). Viyana Kongresi meşruiyet ve güç dengesi ilkeleriyle eski düzeni kurmaya çalıştı."
+    ],
+    [
+     "Sanayi Devrimi",
+     "İngiltere'de kömür-demir yatakları, ticaret ve sömürgelerden birikmiş sermaye, çitlemelerle açığa çıkan iş gücü, deniz gücü ve geniş pazar; dokumada Kay, Hargreaves, Arkwright, Crompton, Cartwright; enerjide Newcomen ve Watt; ulaşımda Stephenson. Sonuçlar: fabrika sistemi, kentleşme, burjuvazi-işçi sınıfı, Luddizm, Çartizm, sendikalar, liberalizm ve sosyalizm (Marx-Engels, 1848), ham madde ve pazar arayışıyla emperyalizm."
+    ],
+    [
+     "Ulusçuluk ve emperyalizm",
+     "Fransız İhtilali'nin yaydığı ulus egemenliği fikri 1830 ve 1848 devrimlerini besledi. İtalyan birliği Mazzini, Cavour, Garibaldi ve II. Vittorio Emanuele ile 1861'de krallık, 1870'te Roma ile tamamlandı; Alman birliği Zollverein, Bismarck'ın 'kan ve demir' politikası ve 1864, 1866, 1870–71 savaşlarıyla 18 Ocak 1871'de Versailles'da ilan edildi. Emperyalizm: Berlin Konferansı (1884–1885) ile Afrika'nın paylaşımı, Afyon Savaşları ve Nanking (1842), Hindistan'ın İngiliz tacına bağlanması (1858); Hobson ve Lenin'in emperyalizm kuramları."
+    ]
+   ],
+   "mustKnow": [
+    "Rönesans İtalya'da başladı: zengin kentler, mesenler, Antik Roma mirası, Bizanslı bilginler; İtalya siyasi olarak bölünmüştü.",
+    "Luther 1517 95 Tez, 1521 Worms; Augsburg 1555 (cuius regio, eius religio; Kalvinizm tanınmadı); Vestfalya 1648 Kalvinizmi tanıdı.",
+    "Anglikan Kilisesi 1534 Üstünlük Yasası; Trento Konsili 1545–1563; Cizvitler 1540'ta papalık onayı.",
+    "Nantes Fermanı 1598 IV. Henri; XIV. Louis 1685'te kaldırdı.",
+    "Dias 1488, Kolomb 1492, Tordesillas 1494, Vasco da Gama 1498, Macellan-Elcano 1519–1522.",
+    "Hobbes Leviathan (mutlak egemen), Locke doğal haklar ve direnme, Montesquieu kuvvetler ayrılığı, Rousseau genel irade.",
+    "İngiltere: 1628 Hak Dilekçesi, 1649 I. Charles idam, 1679 Habeas Corpus, 1688 Şanlı Devrim, 1689 Haklar Bildirgesi.",
+    "ABD: 1765 Damga Yasası, 1773 Boston, 4 Temmuz 1776 Bildirge, 1781 Yorktown, 1783 Paris, 1787 Anayasa.",
+    "Fransa: 14 Temmuz 1789 Bastille, 26 Ağustos 1789 Bildirge, 1792 Cumhuriyet, 1793 kralın idamı, 1794 Thermidor, 1799 Brumaire, 1804 Medeni Kanun.",
+    "Viyana Kongresi: meşruiyet, güç dengesi, Avrupa Uyumu; ulusların kendi kaderini tayin hakkı yok.",
+    "Watt buhar makinesini verimli kıldı; Cartwright mekanik dokuma tezgâhı; Stephenson Rocket lokomotifi; Çartizm genel erkek oy hakkı istedi.",
+    "İtalya 1861 krallık-1870 Roma; Almanya 18 Ocak 1871 Versailles; Berlin Konferansı 1884–1885 (Afrika), Berlin Kongresi 1878 (Balkanlar)."
+   ],
+   "haps": [
+    {
+     "f": "Augsburg (1555) ile Vestfalya (1648) farkı?",
+     "b": "Augsburg: prens Katoliklik ile Lutheranizm arasında seçer, Kalvinizm dışarıda. Vestfalya: Kalvinizm de tanınır, İsviçre ve Hollanda bağımsız, egemen devletler sistemi.",
+     "hot": true
+    },
+    {
+     "f": "Berlin Konferansı mı, Berlin Kongresi mi?",
+     "b": "Berlin Kongresi 1878: Osmanlı-Rus Savaşı sonrası Balkanlar. Berlin Konferansı 1884–1885: Afrika'nın paylaşımı, etkin işgal ilkesi, Kongo.",
+     "hot": true
+    },
+    {
+     "f": "Hobbes, Locke, Rousseau sözleşme kuramları?",
+     "b": "Hobbes: güvenlik için haklar mutlak egemene devredilir. Locke: doğal hakları korumayan yönetime direnme hakkı. Rousseau: egemenlik halkındır, genel irade."
+    },
+    {
+     "f": "Haklar Bildirgesi (1689) neyi getirdi?",
+     "b": "Parlamento onayı olmadan vergi ve barışta sürekli ordu yok; kanunları askıya alma yasak; parlamentoda söz özgürlüğü. Genel oy hakkı getirmedi."
+    },
+    {
+     "f": "Fransız İhtilali 1789 çıpaları?",
+     "b": "5 Mayıs Etats-Généraux, 20 Haziran Tenis Kortu Yemini, 14 Temmuz Bastille, 4 Ağustos feodal hakların kaldırılması, 26 Ağustos İnsan ve Yurttaş Hakları Bildirgesi."
+    },
+    {
+     "f": "Sanayi Devrimi buluşları?",
+     "b": "Kay uçan mekik, Hargreaves eğirme makinesi (jenny), Arkwright su çerçevesi, Crompton mule, Cartwright mekanik dokuma, Watt verimli buhar makinesi, Stephenson Rocket."
+    },
+    {
+     "f": "İtalyan birliğinin üç kişisi?",
+     "b": "Mazzini: Genç İtalya, cumhuriyetçi fikir önderi. Cavour: Piyemonte başbakanı, diplomasi. Garibaldi: Bin Kişilik Kırmızı Gömlekliler, Sicilya-Napoli."
+    },
+    {
+     "f": "Keşiflerin ekonomik sonuçları?",
+     "b": "Ticaret Akdeniz'den Atlantik'e kaydı; Amerikan gümüşüyle Fiyat Devrimi; merkantilizm; sömürgecilik ve Atlantik köle ticareti; burjuvazinin güçlenmesi."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Siyaseti ahlak ve din kurallarından ayırarak hükümdarın devleti korumak ve güçlendirmek için gerektiğinde her türlü aracı kullanabileceğini savunan Prens adlı eserin yazarı aşağıdakilerden hangisidir?",
+     "o": [
+      "Niccolò Machiavelli",
+      "Erasmus",
+      "Thomas More",
+      "Jean Bodin",
+      "Thomas Hobbes"
+     ],
+     "a": 0,
+     "e": "Machiavelli 1513'te yazdığı, ölümünden sonra 1532'de basılan Prens'te siyasi başarıyı ahlaki değerlendirmeden ayırır; bu yüzden modern siyaset biliminin öncülerinden sayılır. Erasmus Deliliğe Övgü'de kilise yozlaşmasını hicveder, More Ütopya'da ideal toplumu anlatır, Bodin egemenliğin bölünmezliğini, Hobbes ise toplum sözleşmesiyle mutlak egemeni savunur.",
+     "l": 1,
+     "k": "Rönesans siyasi düşüncesi; Machiavelli"
+    },
+    {
+     "q": "Rönesans hümanizmi ile ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "İnsanı ve dünyevi yaşamı düşüncenin merkezine yerleştirmiştir.",
+      "Antik Yunan ve Latin metinlerini reddederek yalnızca skolastik teolojiyi esas almıştır.",
+      "Petrarca gibi şair ve bilginler bu akımın öncüleri arasında sayılır.",
+      "Dil bilgisi, retorik, tarih, şiir ve ahlak felsefesi gibi alanları öne çıkarmıştır.",
+      "Bizanslı bilginlerin İtalya'ya getirdiği Yunanca metinlerden beslenmiştir."
+     ],
+     "a": 1,
+     "e": "Hümanizm Antik Çağ metinlerine dönüşü (ad fontes) ve klasik dillerin incelenmesini temel alır; skolastik yöntemin dar kalıplarını eleştirir. Bu nedenle Antik metinleri reddettiği yargısı yanlıştır. İnsanı merkeze alma, Petrarca'nın öncülüğü, studia humanitatis denen dil-edebiyat-tarih-ahlak alanları ve Bizanslı bilginlerin katkısı hümanizmin gerçek özellikleridir.",
+     "l": 1,
+     "k": "Rönesans; hümanizm"
+    },
+    {
+     "q": "Rönesans'ın İtalya'da başlamasının nedenleri arasında aşağıdakilerden hangileri gösterilebilir?\nI. Akdeniz ticaretiyle zenginleşen kentler ve sanatçıları koruyan mesenler\nII. Antik Roma'dan kalan eserlerin ve geleneğin yoğun olarak bulunması\nIII. Bizans'tan gelen bilginlerin Yunanca metinleri taşıması\nIV. İtalya'nın güçlü bir merkezî krallık altında birleşik olması",
+     "o": [
+      "I ve II",
+      "I, II ve III",
+      "II ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 1,
+     "e": "Venedik, Floransa ve Cenova gibi kentlerin ticari zenginliği, Medici gibi mesen aileleri, Antik Roma kalıntıları ve Bizanslı bilginlerin getirdiği metinler Rönesans'ı İtalya'da başlatmıştır. Ancak İtalya bu dönemde şehir devletleri, Papalık ve krallıklar arasında bölünmüştü; birlik ancak 1861'de sağlandı. Bu nedenle dördüncü öncül yanlıştır.",
+     "l": 2,
+     "k": "Rönesans'ın nedenleri"
+    },
+    {
+     "q": "Bilim Devrimi'ne ilişkin aşağıdaki bilim insanı-katkı eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Kopernik — Güneş merkezli evren modelini sistemleştirmesi",
+      "Galileo — Teleskopla Jüpiter'in uydularını gözlemlemesi",
+      "Kepler — Gezegen yörüngelerinin tam daire olduğunu kanıtlaması",
+      "Newton — Evrensel çekim yasasını ortaya koyması",
+      "Francis Bacon — Tümevarıma dayalı deneysel yöntemi savunması"
+     ],
+     "a": 2,
+     "e": "Kepler gezegenlerin güneş etrafında elips yörüngelerde döndüğünü göstermiş, daire varsayımını yıkmıştır; bu nedenle eşleştirme yanlıştır. Kopernik 1543'te güneş merkezli modeli yayımlamış, Galileo teleskopla Jüpiter'in uydularını keşfetmiş, Newton 1687'de Principia'da evrensel çekimi açıklamış, Bacon ise gözlem ve deneye dayalı tümevarımı savunmuştur.",
+     "l": 2,
+     "k": "Bilim Devrimi; Kopernik, Kepler, Galileo, Newton"
+    },
+    {
+     "q": "Gutenberg'in hareketli metal harflerle baskı tekniğini geliştirmesinin Reform hareketine en doğrudan etkisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Katolik kilisesinin endülüjans satışını tamamen bırakması",
+      "Latincenin bilim dili olmaktan hemen çıkması",
+      "Coğrafi Keşiflerin başlaması",
+      "Luther'in yazılarının ve Almanca Kutsal Kitap çevirisinin kısa sürede geniş kitlelere ulaşması",
+      "Okuryazarlığın yalnızca din adamlarıyla sınırlı kalması"
+     ],
+     "a": 3,
+     "e": "Matbaa, broşürlerin ve kutsal metinlerin ucuz ve hızlı çoğaltılmasını sağlamış; Luther'in tezleri ve İncil çevirisi kısa sürede Almanya'ya yayılmıştır. Endülüjans uygulaması Trento'dan sonra düzenlenmiş, Latince uzun süre bilim dili olarak kalmış, keşifler matbaayla doğrudan ilişkili değildir; matbaa ise okuryazarlığı daraltmamış, yaygınlaştırmıştır.",
+     "l": 1,
+     "k": "Matbaa ve Reform"
+    },
+    {
+     "q": "1517'de endülüjans satışını eleştiren 95 Tez'i yayımlayarak Reform hareketini başlatan kişi aşağıdakilerden hangisidir?",
+     "o": [
+      "Jean Calvin",
+      "Ulrich Zwingli",
+      "Jan Hus",
+      "Erasmus",
+      "Martin Luther"
+     ],
+     "a": 4,
+     "e": "Augustinusçu keşiş ve Wittenberg Üniversitesi hocası Martin Luther, endülüjansın günahları bağışlayamayacağını savunarak Reform'u başlatmıştır. Calvin Cenevre'de predestinasyon öğretisiyle, Zwingli Zürih'te, Jan Hus ise 15. yüzyıl başında Bohemya'da kilise eleştirisiyle tanınır. Erasmus kiliseyi eleştirse de Katolik kilisesinden ayrılmamıştır.",
+     "l": 1,
+     "k": "Reform; Martin Luther"
+    },
+    {
+     "q": "Martin Luther'in öğretileri arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Papanın Kutsal Kitab'ı yorumlamada yanılmaz otorite olduğu",
+      "Kurtuluşun yalnızca imanla gerçekleşeceği",
+      "Kutsal Kitab'ın inancın tek temel kaynağı olduğu",
+      "Her müminin Kutsal Kitab'ı kendi dilinde okuyabilmesi gerektiği",
+      "Din adamlarının evlenebileceği"
+     ],
+     "a": 0,
+     "e": "Luther sola fide (yalnızca iman) ve sola scriptura (yalnızca Kutsal Kitap) ilkelerini savunmuş, İncil'i Almancaya çevirmiş, rahip evliliğini kabul etmiş ve kendisi de evlenmiştir. Papanın yorum tekeli ve yanılmazlığı ise Luther'in tam olarak reddettiği Katolik kilise otoritesidir; bu nedenle onun öğretisi olamaz.",
+     "l": 2,
+     "k": "Lutheranizm; sola fide, sola scriptura"
+    },
+    {
+     "q": "Luther'in görüşlerinden vazgeçmeyi reddettiği ve ardından imparatorluk tarafından kanun dışı ilan edildiği 1521 toplantısı ile o dönemin imparatoru hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Augsburg Meclisi — I. Maximilian",
+      "Worms İmparatorluk Meclisi — V. Karl",
+      "Trento Konsili — V. Karl",
+      "Konstanz Konsili — Sigismund",
+      "Speyer Meclisi — II. Rudolf"
+     ],
+     "a": 1,
+     "e": "Luther 1521'de V. Karl'ın başkanlık ettiği Worms Meclisi'nde görüşlerini geri almamış, Worms Fermanı ile kanun dışı ilan edilmiş, Saksonya Prensi Friedrich'in korumasında Wartburg'da İncil'i çevirmiştir. Trento Karşı Reform konsilidir; Konstanz 1415'te Jan Hus'u yakmıştır; Maximilian 1519'da ölmüş, Rudolf ise daha sonraki bir imparatordur.",
+     "l": 3,
+     "k": "Reform; Worms Meclisi (1521)"
+    },
+    {
+     "q": "1555 Augsburg Din Barışı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kalvinizmi resmî bir mezhep olarak tanımıştır.",
+      "Otuz Yıl Savaşları'nı sona erdirmiştir.",
+      "Alman prenslerine kendi topraklarında Katoliklik ile Lutheranizm arasında seçim yapma hakkı tanımıştır.",
+      "Fransa'daki Protestanlara ibadet özgürlüğü vermiştir.",
+      "İngiliz kilisesini Roma'dan ayırmıştır."
+     ],
+     "a": 2,
+     "e": "Augsburg Barışı \"bölge kimin ise din onundur\" (cuius regio, eius religio) ilkesiyle prenslere iki mezhep arasında seçim hakkı vermiş, ama Kalvinizmi dışarıda bırakmıştır; Kalvinizm 1648 Vestfalya'da tanınmıştır. Otuz Yıl Savaşları 1618–1648 arasıdır; Fransız Protestanlarının hakları Nantes Fermanı'yla, İngiliz kilisesinin ayrılığı 1534 Üstünlük Yasası'yla düzenlenmiştir.",
+     "l": 3,
+     "k": "Augsburg Din Barışı (1555)"
+    },
+    {
+     "q": "Kanuni Sultan Süleyman döneminde Osmanlı Devleti'nin Orta Avrupa'daki ilerleyişinin Reform hareketi açısından sonucu aşağıdakilerden hangisidir?",
+     "o": [
+      "Protestanlığın Avrupa'da tamamen ortadan kalkması",
+      "Papalığın Osmanlı Devleti ile ittifak kurması",
+      "Kutsal Roma İmparatorluğu'nun Katolik mezhebini bırakması",
+      "V. Karl'ın Osmanlı tehdidi karşısında Protestan prenslerle uzlaşmak zorunda kalması ve Protestanlığın güçlenmesi",
+      "Fransa'nın Protestanlığı resmî din kabul etmesi"
+     ],
+     "a": 3,
+     "e": "Mohaç (1526) ve Viyana kuşatması (1529) sonrasında V. Karl Osmanlı'ya karşı Alman prenslerinin askerî desteğine muhtaç kalmış, Protestanlara karşı kesin bir mücadele yürütememiştir; bu durum Protestanlığın yerleşmesini kolaylaştırmıştır. Protestanlık ortadan kalkmamış, papalık Osmanlı ile ittifak yapmamış, imparatorluk ve Fransa da Katolik kalmıştır.",
+     "l": 3,
+     "k": "Reform ve Osmanlı Devleti; V. Karl"
+    },
+    {
+     "q": "Kurtuluşun Tanrı tarafından önceden belirlendiğini savunan, çalışkanlık, tutumluluk ve disiplinli yaşamı dinî erdem sayan, Cenevre'de sıkı bir dinî-toplumsal düzen kuran reformcu aşağıdakilerden hangisidir?",
+     "o": [
+      "Martin Luther",
+      "Ulrich Zwingli",
+      "VIII. Henry",
+      "Ignatius Loyola",
+      "Jean Calvin"
+     ],
+     "a": 4,
+     "e": "Calvin'in predestinasyon öğretisi ve çalışma ahlakı, Max Weber'in Protestan Ahlakı ve Kapitalizmin Ruhu adlı eserinde kapitalizmle ilişkilendirilmiştir; Kalvinizm Fransa (Huguenotlar), Hollanda, İskoçya ve İngiltere'de (Püritenler) yayılmıştır. Luther imanla aklanmayı, Zwingli Zürih reformunu, VIII. Henry Anglikanlığı, Loyola ise Katolik Cizvit tarikatını temsil eder.",
+     "l": 1,
+     "k": "Kalvinizm; predestinasyon"
+    },
+    {
+     "q": "VIII. Henry'nin evliliğinin iptaline papanın onay vermemesi üzerine çıkarılan ve kralı İngiltere Kilisesi'nin en yüksek başı ilan eden 1534 tarihli düzenleme aşağıdakilerden hangisidir?",
+     "o": [
+      "Üstünlük Yasası (Act of Supremacy)",
+      "Haklar Bildirgesi",
+      "Habeas Corpus",
+      "Hak Dilekçesi",
+      "Magna Carta"
+     ],
+     "a": 0,
+     "e": "1534 Üstünlük Yasası İngiliz kilisesini papalıktan koparıp krala bağlamış, Anglikan Kilisesi'nin temelini oluşturmuş; manastır mallarına el konulması da kraliyet hazinesini güçlendirmiştir. Haklar Bildirgesi 1689'da, Habeas Corpus 1679'da, Hak Dilekçesi 1628'de, Magna Carta ise 1215'te kabul edilmiş ve kral-parlamento ya da kral-soylular ilişkisini düzenlemiştir.",
+     "l": 1,
+     "k": "Anglikan Kilisesi; Üstünlük Yasası (1534)"
+    },
+    {
+     "q": "Katolik kilisesinin Reform'a karşı tepkisi (Karşı Reform) kapsamında aşağıdakilerden hangileri yer alır?\nI. Trento Konsili'nin Katolik inanç esaslarını yeniden teyit etmesi\nII. Cizvit tarikatının eğitim ve misyonerlik faaliyetleri\nIII. Yasak Kitaplar Listesi'nin (Index) oluşturulması\nIV. Endülüjans satışının artırılarak yaygınlaştırılması",
+     "o": [
+      "I ve II",
+      "I, II ve III",
+      "II ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 1,
+     "e": "Trento Konsili (1545–1563) Katolik dogmalarını ve yedi kutsal ayini yeniden teyit etmiş, din adamı eğitimini düzenlemiş ve endülüjans istismarlarına karşı önlemler almıştır. 1540'ta papalık onayı alan Cizvitler okullar ve misyonerlikle, Yasak Kitaplar Listesi ise sansürle Katolikliği savunmuştur. Endülüjans satışının artırılması Karşı Reform'un değil, Reform'u tetikleyen sorunun parçasıdır.",
+     "l": 3,
+     "k": "Karşı Reform; Trento Konsili, Cizvitler"
+    },
+    {
+     "q": "Huguenotlara belirli bölgelerde ibadet özgürlüğü ve güvenlik kaleleri tanıyarak Fransız din savaşlarını sona erdiren 1598 tarihli düzenleme ile onu ilan eden kral hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Nantes Fermanı — XIV. Louis",
+      "Nantes Fermanı — IV. Henri",
+      "Fontainebleau Fermanı — IV. Henri",
+      "Augsburg Barışı — I. François",
+      "Vestfalya Barışı — XIII. Louis"
+     ],
+     "a": 1,
+     "e": "Protestanlıktan Katolikliğe geçerek tahta çıkan IV. Henri, 1598'de Nantes Fermanı ile Huguenotlara sınırlı dinî ve siyasi haklar tanımıştır. XIV. Louis bu fermanı 1685'te Fontainebleau Fermanı ile kaldırmış, pek çok Huguenot ülkeyi terk etmiştir. Augsburg Alman prenslerine, Vestfalya ise Otuz Yıl Savaşları'na ilişkindir.",
+     "l": 2,
+     "k": "Fransız din savaşları; Nantes Fermanı (1598)"
+    },
+    {
+     "q": "1648 Vestfalya Barışı'nın sonuçlarıyla ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Kalvinizm tanınmıştır.",
+      "İsviçre ve Hollanda'nın bağımsızlığı uluslararası düzeyde kabul edilmiştir.",
+      "Kutsal Roma İmparatorluğu'nda imparatorun prensler üzerindeki merkezî otoritesini güçlendirmiştir.",
+      "Fransa ve İsveç toprak kazanmıştır.",
+      "Egemen devletlerin eşitliğine dayanan modern devletler sisteminin başlangıcı sayılmıştır."
+     ],
+     "a": 2,
+     "e": "Vestfalya'da Alman prenslerinin egemenlik hakları genişletilmiş, imparatorun otoritesi büyük ölçüde sembolik hâle gelmiştir; merkezî otoritenin güçlendiğini söylemek yanlıştır. Kalvinizmin tanınması, İsviçre ve Hollanda'nın bağımsızlığı, Fransa'nın Alsace'ta ve İsveç'in Baltık kıyısında toprak kazanması ile egemen devletler düzeni barışın bilinen sonuçlarıdır.",
+     "l": 3,
+     "k": "Otuz Yıl Savaşları; Vestfalya Barışı (1648)"
+    },
+    {
+     "q": "Vasco da Gama'nın 1498'de Ümit Burnu'nu dolaşarak Hindistan'a ulaşmasının uzun vadeli sonuçlarından biri aşağıdakilerden hangisidir?",
+     "o": [
+      "Osmanlı Devleti'nin Akdeniz'deki bütün limanlarını kaybetmesi",
+      "Portekiz'in Amerika kıtasını keşfetmesi",
+      "Venedik'in hemen Avrupa'nın en güçlü devleti hâline gelmesi",
+      "Baharat ticaretinin önemli bir bölümünün okyanus yoluna kayması ve Akdeniz-Orta Doğu ticaret yollarının göreli olarak önem yitirmesi",
+      "Hint Okyanusu'nda ticaretin tamamen durması"
+     ],
+     "a": 3,
+     "e": "Portekizlilerin doğrudan deniz yolu açması, Mısır, Kızıldeniz ve Basra üzerinden Akdeniz'e ulaşan baharat ticaretini zamanla zayıflatmış; Osmanlı ve Venedik gelirlerini etkilemiştir. Osmanlı Akdeniz limanlarını kaybetmemiş, Amerika'yı İspanya adına Kolomb keşfetmiş, Venedik ticari üstünlüğünü yitirmeye başlamış, Hint Okyanusu ticareti ise Portekiz denetiminde sürmüştür.",
+     "l": 2,
+     "k": "Coğrafi Keşifler; Vasco da Gama (1498)"
+    },
+    {
+     "q": "Yeni keşfedilen toprakları Atlantik'te çizilen bir meridyen hattı üzerinden İspanya ile Portekiz arasında paylaştıran 1494 tarihli antlaşma aşağıdakilerden hangisidir?",
+     "o": [
+      "Utrecht Antlaşması",
+      "Vestfalya Barışı",
+      "Paris Antlaşması",
+      "Cateau-Cambrésis Antlaşması",
+      "Tordesillas Antlaşması"
+     ],
+     "a": 4,
+     "e": "Papa VI. Alexander'ın 1493 kararını değiştiren Tordesillas Antlaşması, Cape Verde Adaları'nın batısındaki bir hattın batısını İspanya'ya, doğusunu Portekiz'e bırakmıştır; Brezilya'nın Portekiz'e düşmesi bu hattın sonucudur. Utrecht 1713'te İspanya Veraset Savaşı'nı, Vestfalya 1648'de Otuz Yıl Savaşları'nı bitirmiş; Paris ve Cateau-Cambrésis ise farklı savaşların antlaşmalarıdır.",
+     "l": 1,
+     "k": "Coğrafi Keşifler; Tordesillas (1494)"
+    },
+    {
+     "q": "İlk dünya turu ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Macellan Filipinler'de öldürülmüş, sefer Elcano komutasında 1522'de İspanya'ya dönmüştür.",
+      "Sefer Portekiz kralı adına ve Portekiz bayrağıyla tamamlanmıştır.",
+      "Macellan seferi bizzat tamamlayarak Avrupa'ya dönmüştür.",
+      "Sefer Kolomb komutasında 1492'de tamamlanmıştır.",
+      "Sefer Ümit Burnu'na ulaşılamadan sona ermiştir."
+     ],
+     "a": 0,
+     "e": "Portekizli olan Macellan İspanya hizmetinde 1519'da yola çıkmış, Güney Amerika'nın güneyindeki boğazı geçmiş, 1521'de Filipinler'de (Mactan) öldürülmüştür; Juan Sebastián Elcano kalan tek gemiyle 1522'de İspanya'ya dönerek turu tamamlamıştır. Kolomb 1492'de Amerika'ya ulaşmış, dünya turu yapmamıştır; sefer dönüşte Ümit Burnu'nu dolaşmıştır.",
+     "l": 3,
+     "k": "Coğrafi Keşifler; Macellan-Elcano seferi"
+    },
+    {
+     "q": "Amerika'daki yerli devletlerle bunları yıkan İspanyol fatihler (konkistadorlar) hangi seçenekte doğru eşleştirilmiştir?",
+     "o": [
+      "Aztek — Francisco Pizarro; İnka — Hernán Cortés",
+      "Aztek — Hernán Cortés; İnka — Francisco Pizarro",
+      "Maya — Vasco da Gama; İnka — Kolomb",
+      "Aztek — Macellan; İnka — Elcano",
+      "İnka — Hernán Cortés; Maya — Bartolomeu Dias"
+     ],
+     "a": 1,
+     "e": "Cortés 1519–1521 arasında Aztek başkenti Tenochtitlan'ı ele geçirmiş; Pizarro 1532'de İnka hükümdarı Atahualpa'yı esir almış ve kısa sürede İnka Devleti'ni yıkmıştır. Vasco da Gama ve Dias Portekizli kâşiflerdir; Kolomb, Macellan ve Elcano ise fetihçi değil kâşif olarak anılır.",
+     "l": 2,
+     "k": "Amerika'nın fethi; Cortés, Pizarro"
+    },
+    {
+     "q": "16. yüzyılda Amerika'dan Avrupa'ya büyük miktarda gümüş ve altın akmasının ekonomik sonucu aşağıdakilerden hangisidir?",
+     "o": [
+      "Avrupa'da para ekonomisinin tamamen ortadan kalkması",
+      "Tarım ürünleri fiyatlarının sürekli düşmesi",
+      "Fiyatların genel olarak uzun süre yükselmesi (Fiyat Devrimi) ve sabit gelirli kesimlerin zarar görmesi",
+      "Ticaretin yeniden takas ekonomisine dönmesi",
+      "Feodal beylerin gelirlerinin hızla artması"
+     ],
+     "a": 2,
+     "e": "Değerli maden bolluğu para arzını artırarak Avrupa'da ve dolaylı olarak Osmanlı'da uzun süreli bir fiyat artışına yol açmıştır; bu süreç Fiyat Devrimi olarak adlandırılır. Sabit rant ve maaşla geçinen soylular ve memurlar zarar görürken tüccar burjuvazi güçlenmiştir. Para ekonomisi zayıflamamış, aksine genişlemiş; fiyatlar düşmemiş, yükselmiştir.",
+     "l": 1,
+     "k": "Keşiflerin sonuçları; Fiyat Devrimi"
+    },
+    {
+     "q": "Doğa durumunda \"herkesin herkese karşı savaşı\" bulunduğunu, insanların güvenlik uğruna haklarını mutlak bir egemene devrettiğini savunan düşünür ve eseri aşağıdakilerden hangisidir?",
+     "o": [
+      "John Locke — Yönetim Üzerine İki İnceleme",
+      "Jean-Jacques Rousseau — Toplum Sözleşmesi",
+      "Montesquieu — Kanunların Ruhu",
+      "Thomas Hobbes — Leviathan",
+      "Jean Bodin — Devlet Üzerine Altı Kitap"
+     ],
+     "a": 3,
+     "e": "Hobbes 1651'de yayımlanan Leviathan'da, İngiliz İç Savaşı'nın etkisiyle düzen ve güvenliği mutlak egemenliğe bağlamıştır. Locke doğal haklar ve direnme hakkını, Rousseau genel irade ve halk egemenliğini, Montesquieu kuvvetler ayrılığını savunur. Bodin de mutlakiyetçidir ama görüşünü toplum sözleşmesine değil egemenliğin bölünmezliğine dayandırır.",
+     "l": 2,
+     "k": "Toplum sözleşmesi kuramları; Hobbes"
+    },
+    {
+     "q": "Versailles Sarayı'nı soyluları denetim altında tutmanın aracı olarak kullanan, Nantes Fermanı'nı 1685'te kaldıran ve \"Güneş Kral\" olarak anılan Fransız hükümdarı aşağıdakilerden hangisidir?",
+     "o": [
+      "XVI. Louis",
+      "IV. Henri",
+      "XIII. Louis",
+      "XV. Louis",
+      "XIV. Louis"
+     ],
+     "a": 4,
+     "e": "XIV. Louis (1643–1715) mutlak monarşinin simgesidir; maliye bakanı Colbert merkantilist politikaları uygulamış, sürekli savaşlar ve saray masrafları ise hazineyi zorlamıştır. XIII. Louis Kardinal Richelieu ile merkezîleşmeyi başlatmış, IV. Henri Nantes Fermanı'nı çıkarmış, XV. Louis Yedi Yıl Savaşı'nı yaşamış, XVI. Louis ise ihtilalde idam edilmiştir.",
+     "l": 1,
+     "k": "Fransız mutlakiyeti; XIV. Louis"
+    },
+    {
+     "q": "İngiltere'de yaşanan aşağıdaki gelişmelerin kronolojik sıralaması hangisidir?\nI. Hak Dilekçesi'nin (Petition of Right) krala kabul ettirilmesi\nII. I. Charles'ın idam edilmesi\nIII. Habeas Corpus Yasası'nın çıkarılması\nIV. Haklar Bildirgesi'nin (Bill of Rights) kabulü",
+     "o": [
+      "II, I, III, IV",
+      "I, III, II, IV",
+      "I, II, IV, III",
+      "I, II, III, IV",
+      "III, I, II, IV"
+     ],
+     "a": 3,
+     "e": "Hak Dilekçesi 1628'de, I. Charles'ın idamı İç Savaş sonunda 1649'da, keyfî tutuklamayı sınırlayan Habeas Corpus 1679'da, Şanlı Devrim'in ardından Haklar Bildirgesi 1689'da kabul edilmiştir. Bu zincir, 17. yüzyıl İngiltere'sinde parlamentonun kral karşısında adım adım üstünlük kazanmasını gösterir.",
+     "l": 2,
+     "k": "İngiliz anayasal gelişmesi kronolojisi"
+    },
+    {
+     "q": "1689 Haklar Bildirgesi (Bill of Rights) ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Kral, parlamento onayı olmadan vergi koyamaz.\nII. Barış zamanında parlamentonun onayı olmadan sürekli ordu bulundurulamaz.\nIII. Bütün yetişkin erkeklere genel oy hakkı tanınmıştır.",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Şanlı Devrim sonrasında III. William ve II. Mary'ye kabul ettirilen Haklar Bildirgesi vergi ve sürekli ordu için parlamento onayını şart koşmuş, kanunları askıya alma yetkisini yasaklamış, parlamentoda söz özgürlüğünü güvenceye almıştır. Ancak oy hakkı mülkiyete bağlı kalmış; genel erkek oy hakkı 19. yüzyıldan itibaren Çartist talepler ve reform yasalarıyla aşamalı olarak genişlemiştir.",
+     "l": 3,
+     "k": "Şanlı Devrim; Haklar Bildirgesi (1689)"
+    },
+    {
+     "q": "Yaşam, özgürlük ve mülkiyetin doğal haklar olduğunu, bu hakları korumak için kurulan yönetimin hakları çiğnemesi hâlinde halkın direnme hakkı bulunduğunu savunan düşünür aşağıdakilerden hangisidir?",
+     "o": [
+      "John Locke",
+      "Thomas Hobbes",
+      "Jacques-Bénigne Bossuet",
+      "Niccolò Machiavelli",
+      "Jean Bodin"
+     ],
+     "a": 0,
+     "e": "Locke, Yönetim Üzerine İki İnceleme'de yönetimin meşruiyetini yönetilenlerin rızasına bağlamış ve direnme hakkını savunmuştur; bu düşünceler Şanlı Devrim'i meşrulaştırmış ve Amerikan Bağımsızlık Bildirgesi'ni etkilemiştir. Hobbes mutlak egemeni, Bossuet krallığın ilahi hakkını, Bodin bölünmez egemenliği savunur; Machiavelli ise siyaseti ahlaktan ayıran düşünürdür.",
+     "l": 1,
+     "k": "Aydınlanma; John Locke, doğal haklar"
+    },
+    {
+     "q": "Özgürlüğün korunması için yasama, yürütme ve yargı güçlerinin farklı organlara verilmesi ve bu güçlerin birbirini dengelemesi gerektiğini savunan eser ve yazarı aşağıdakilerden hangisidir?",
+     "o": [
+      "Toplum Sözleşmesi — Rousseau",
+      "Kanunların Ruhu — Montesquieu",
+      "Leviathan — Hobbes",
+      "Ulusların Zenginliği — Adam Smith",
+      "Candide — Voltaire"
+     ],
+     "a": 1,
+     "e": "Montesquieu 1748'de yayımlanan Kanunların Ruhu'nda İngiliz anayasal düzeninden de esinlenerek kuvvetler ayrılığını sistemleştirmiş, bu düşünce 1787 ABD Anayasası'nı derinden etkilemiştir. Toplum Sözleşmesi genel iradeyi, Leviathan mutlak egemeni, Ulusların Zenginliği serbest piyasayı, Candide ise iyimser felsefeye yönelik hicvi işler.",
+     "l": 1,
+     "k": "Aydınlanma; Montesquieu, kuvvetler ayrılığı"
+    },
+    {
+     "q": "Egemenliğin devredilemez ve bölünemez biçimde halka ait olduğunu, yasaların \"genel irade\"nin ifadesi olması gerektiğini savunan ve Jakobenleri derinden etkileyen düşünür aşağıdakilerden hangisidir?",
+     "o": [
+      "Voltaire",
+      "Montesquieu",
+      "Jean-Jacques Rousseau",
+      "Denis Diderot",
+      "John Locke"
+     ],
+     "a": 2,
+     "e": "Rousseau 1762'de yayımlanan Toplum Sözleşmesi'nde genel irade ve halk egemenliği kavramlarını geliştirmiş; bu fikirler Fransız İhtilali'nin radikal evresinde, özellikle Robespierre üzerinde etkili olmuştur. Voltaire dinî hoşgörü ve kilise eleştirisiyle, Montesquieu kuvvetler ayrılığıyla, Diderot Ansiklopedi ile, Locke ise doğal haklar ve temsilî yönetimle anılır.",
+     "l": 2,
+     "k": "Aydınlanma; Rousseau, genel irade"
+    },
+    {
+     "q": "\"Aydınlanma, insanın kendi suçu olan ergin olmayış durumundan kurtulmasıdır.\" tanımını yapan ve \"Aklını kullanma cesaretini göster!\" (Sapere aude) çağrısında bulunan düşünür aşağıdakilerden hangisidir?",
+     "o": [
+      "Voltaire",
+      "David Hume",
+      "Jean-Jacques Rousseau",
+      "Immanuel Kant",
+      "Denis Diderot"
+     ],
+     "a": 3,
+     "e": "Kant 1784'te yazdığı \"Aydınlanma Nedir?\" sorusuna yanıt makalesinde aydınlanmayı bireyin aklını başkasının yönlendirmesi olmadan kullanabilmesi olarak tanımlamıştır. Voltaire hoşgörü ve kilise eleştirisi, Hume deneycilik ve şüphecilik, Rousseau genel irade, Diderot ise Ansiklopedi'nin yayımlanmasıyla anılır.",
+     "l": 2,
+     "k": "Aydınlanma; Kant"
+    },
+    {
+     "q": "Zenginliğin asıl kaynağını toprak ve tarımda gören, ekonomide doğal bir düzen bulunduğunu ve devletin müdahale etmemesi gerektiğini savunan, François Quesnay'nin öncülük ettiği 18. yüzyıl Fransız iktisat okulu aşağıdakilerden hangisidir?",
+     "o": [
+      "Merkantilistler",
+      "Ütopik sosyalistler",
+      "Tarihçi okul",
+      "Marksistler",
+      "Fizyokratlar"
+     ],
+     "a": 4,
+     "e": "Fizyokratlar, Quesnay'nin İktisadi Tablo'sundan hareketle yalnızca tarımın net ürün yarattığını savunmuş ve \"bırakınız yapsınlar, bırakınız geçsinler\" anlayışıyla serbest ticareti desteklemiştir. Merkantilistler zenginliği değerli maden birikiminde görüp devlet müdahalesini savunur; ütopik sosyalistler, tarihçi okul ve Marksistler ise 19. yüzyılın farklı akımlarıdır.",
+     "l": 3,
+     "k": "Aydınlanma iktisadı; fizyokratlar"
+    },
+    {
+     "q": "Amerikan Bağımsızlık Savaşı'na giden süreçte sömürgecilerin \"temsilsiz vergi olmaz\" sloganıyla tepki gösterdiği gelişme aşağıdakilerden hangisidir?",
+     "o": [
+      "İngiliz Parlamentosu'nun 1765'te çıkardığı Damga Yasası",
+      "1689 Haklar Bildirgesi",
+      "Napolyon'un Kıta Ablukası",
+      "Ruhban Sivil Anayasası",
+      "Tahıl Yasaları'nın kaldırılması"
+     ],
+     "a": 0,
+     "e": "Yedi Yıl Savaşı'nın borçlarını karşılamak için gazete, belge ve kâğıt ürünlerinden vergi alınmasını öngören Damga Yasası, İngiliz Parlamentosu'nda temsil edilmeyen sömürgecilerin tepkisine yol açmıştır. Haklar Bildirgesi İngiltere'ye, Kıta Ablukası Napolyon dönemine, Ruhban Sivil Anayasası Fransız İhtilali'ne, Tahıl Yasaları'nın kaldırılması ise 1846'ya aittir.",
+     "l": 1,
+     "k": "Amerikan Devrimi; Damga Yasası (1765)"
+    },
+    {
+     "q": "Amerikan Bağımsızlık sürecine ait aşağıdaki gelişmelerin kronolojik sıralaması hangisidir?\nI. Bağımsızlık Bildirgesi'nin ilanı\nII. Boston Çay Partisi\nIII. Paris Antlaşması ile bağımsızlığın tanınması\nIV. Yorktown'da İngiliz ordusunun teslim olması",
+     "o": [
+      "II, IV, I, III",
+      "I, II, IV, III",
+      "II, I, III, IV",
+      "II, I, IV, III",
+      "I, IV, II, III"
+     ],
+     "a": 3,
+     "e": "Boston Çay Partisi 1773'te, Bağımsızlık Bildirgesi 4 Temmuz 1776'da ilan edilmiş; Fransız desteğinin de etkisiyle İngiliz ordusu 1781'de Yorktown'da teslim olmuş ve 1783 Paris Antlaşması ile İngiltere ABD'nin bağımsızlığını tanımıştır. Yorktown ile Paris Antlaşması'nın sırası en sık karıştırılan noktadır: Antlaşma, askerî sonucu izler.",
+     "l": 3,
+     "k": "Amerikan Devrimi kronolojisi"
+    },
+    {
+     "q": "4 Temmuz 1776 Amerikan Bağımsızlık Bildirgesi ile ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Taslağı büyük ölçüde Thomas Jefferson tarafından hazırlanmıştır.",
+      "Köleliği bütün eyaletlerde kaldırmıştır.",
+      "İnsanların yaşam, özgürlük ve mutluluğu arama gibi devredilemez haklara sahip olduğunu ilan etmiştir.",
+      "Yönetimin meşruiyetini yönetilenlerin rızasına dayandırmıştır.",
+      "İngiliz kralının sömürgelere yönelik uygulamalarına ilişkin şikâyetleri sıralamıştır."
+     ],
+     "a": 1,
+     "e": "Bildirge evrensel haklardan söz etmesine karşın köleliği kaldırmamıştır; ABD'de kölelik ancak İç Savaş sonrasında 1865'te 13. Değişiklik ile anayasal olarak kaldırılmıştır. Jefferson'ın taslağı, Locke'tan etkilenen doğal haklar anlayışı, yönetilenlerin rızası ilkesi ve III. George'a yöneltilen şikâyetler Bildirge'nin bilinen özellikleridir.",
+     "l": 2,
+     "k": "Amerikan Bağımsızlık Bildirgesi (1776)"
+    },
+    {
+     "q": "1789'da Etats-Généraux toplandığında Üçüncü Zümre temsilcilerinin oylamanın zümre başına değil kişi başına yapılmasında ısrar etmesinin temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Üçüncü Zümre'nin meclise hiç temsilci gönderememiş olması",
+      "Kralın kişi başına oylamayı zaten zorunlu kılmış olması",
+      "Zümre başına oylamada ayrıcalıklı iki zümrenin her zaman Üçüncü Zümre'ye üstün gelecek olması",
+      "Din adamlarının vergi ayrıcalıklarından kendiliğinden vazgeçmiş olması",
+      "Soyluların meclisi boykot etmiş olması"
+     ],
+     "a": 2,
+     "e": "Zümre başına oylamada din adamları ve soylular iki oyla Üçüncü Zümre'nin tek oyunu her zaman yenebilirdi; nüfusun büyük çoğunluğunu temsil eden ve iki katına çıkarılmış temsilci sayısına sahip olan Üçüncü Zümre ancak kişi başına oylamayla etkili olabilirdi. Bu çatışma 17 Haziran'da Ulusal Meclis'in ilanına ve 20 Haziran'da Tenis Kortu Yemini'ne yol açmıştır.",
+     "l": 3,
+     "k": "Fransız İhtilali; Etats-Généraux, zümreler"
+    },
+    {
+     "q": "Fransız İhtilali sürecindeki aşağıdaki olayların kronolojik sıralaması hangisidir?\nI. Kral ailesinin Varennes'e kaçma girişimi\nII. Bastille'in alınması\nIII. XVI. Louis'nin idam edilmesi\nIV. İnsan ve Yurttaş Hakları Bildirgesi'nin kabulü",
+     "o": [
+      "II, I, IV, III",
+      "IV, II, I, III",
+      "II, IV, III, I",
+      "II, IV, I, III",
+      "I, II, IV, III"
+     ],
+     "a": 3,
+     "e": "Bastille 14 Temmuz 1789'da alınmış, İnsan ve Yurttaş Hakları Bildirgesi 26 Ağustos 1789'da kabul edilmiş, kral ailesi Haziran 1791'de Varennes'te yakalanmış, XVI. Louis ise Cumhuriyet'in ilanından sonra Ocak 1793'te idam edilmiştir. Varennes kaçışı kralın anayasal monarşiye güvenini sarsmış ve cumhuriyetçi eğilimi güçlendirmiştir.",
+     "l": 3,
+     "k": "Fransız İhtilali kronolojisi"
+    },
+    {
+     "q": "1793–1794'te Kamu Selameti Komitesi aracılığıyla olağanüstü bir yönetim kuran ve Terör Dönemi'nin simgesi olan, Thermidor darbesiyle (Temmuz 1794) devrilerek idam edilen Jakoben önder aşağıdakilerden hangisidir?",
+     "o": [
+      "Georges Danton",
+      "Napolyon Bonapart",
+      "Marquis de Lafayette",
+      "Maximilien Robespierre",
+      "Comte de Mirabeau"
+     ],
+     "a": 3,
+     "e": "Robespierre, savaş ve iç isyanlar karşısında devrimi koruma gerekçesiyle Terör yönetimini yürütmüş; 9 Thermidor'da tutuklanıp ertesi gün idam edilmiştir. Danton da Jakoben önderlerdendir ama Robespierre döneminde, Nisan 1794'te idam edilmiştir. Lafayette ılımlı monarşist, Mirabeau ihtilalin ilk evresinin hatibi, Napolyon ise sonraki dönemin önderidir.",
+     "l": 1,
+     "k": "Fransız İhtilali; Terör Dönemi, Robespierre"
+    },
+    {
+     "q": "1804'te yürürlüğe giren ve kanun önünde eşitlik, mülkiyet hakkı ve sözleşme özgürlüğü gibi ilkeleri hukuka yerleştirerek Avrupa ve Latin Amerika'da pek çok ülkenin medeni hukukunu etkileyen düzenleme aşağıdakilerden hangisidir?",
+     "o": [
+      "İnsan ve Yurttaş Hakları Bildirgesi",
+      "Ruhban Sivil Anayasası",
+      "1801 Konkordatosu",
+      "Kıta Ablukası Kararnamesi",
+      "Napolyon Medeni Kanunu (Code civil)"
+     ],
+     "a": 4,
+     "e": "Code civil, ihtilalin eşitlik ve mülkiyet anlayışını sistemli bir kanunlaştırmayla kalıcılaştırmış; fethedilen ülkelerde ve sonraki yüzyılda pek çok medeni kanunda örnek alınmıştır. İnsan Hakları Bildirgesi 1789 tarihli bir ilkeler bildirisidir; Ruhban Sivil Anayasası 1790'da kiliseyi devlete bağlamış, 1801 Konkordatosu papalıkla uzlaşma, Kıta Ablukası ise ekonomik savaş kararıdır.",
+     "l": 2,
+     "k": "Napolyon dönemi; Medeni Kanun (1804)"
+    },
+    {
+     "q": "1814–1815 Viyana Kongresi'nin temel ilkeleri arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Ulusların kendi kaderini tayin hakkının tanınması",
+      "Devrim öncesi meşru hanedanların tahtlarına iade edilmesi",
+      "Büyük devletler arasında güç dengesinin korunması",
+      "Fransa'nın çevresinde onu sınırlayacak güçlü devletlerin oluşturulması",
+      "Büyük devletlerin düzenli toplantılarla sorunları çözmesi (Avrupa Uyumu)"
+     ],
+     "a": 0,
+     "e": "Metternich'in yönlendirdiği Viyana Kongresi meşruiyet, güç dengesi ve Fransa'nın kuşatılması ilkelerine dayanmış; Avrupa Uyumu adı verilen kongre sistemi kurulmuştur. Kongre ulusçuluğu ve liberalizmi tehdit olarak görmüş, sınırları ulusların iradesine bakmadan çizmiştir. Kendi kaderini tayin ilkesi ancak I. Dünya Savaşı sonunda Wilson ilkeleriyle öne çıkmıştır.",
+     "l": 3,
+     "k": "Viyana Kongresi (1814–1815)"
+    },
+    {
+     "q": "Sanayi Devrimi'nin İngiltere'de başlamasının nedenleri arasında aşağıdakilerden hangileri gösterilebilir?\nI. Zengin kömür ve demir yataklarının bulunması\nII. Ticaret ve sömürgelerden birikmiş sermaye\nIII. Çitleme hareketleriyle kırdan kente göç eden iş gücü\nIV. Üretimi sıkı biçimde denetleyen ve yeniliklere kapalı güçlü bir lonca sistemi",
+     "o": [
+      "I ve II",
+      "I, II ve III",
+      "II ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 1,
+     "e": "Kömür ve demir yatakları, ticaret ve sömürge kazançlarından gelen sermaye, çitlemelerle topraksız kalarak fabrikalara iş gücü sağlayan köylüler, güçlü deniz ticareti ve görece serbest piyasa İngiltere'yi öne çıkarmıştır. Güçlü ve yeniliğe kapalı bir lonca düzeni ise sanayileşmenin nedeni değil engelidir; İngiltere'de loncaların zayıflığı sanayileşmeyi kolaylaştırmıştır.",
+     "l": 2,
+     "k": "Sanayi Devrimi'nin nedenleri"
+    },
+    {
+     "q": "Sanayi Devrimi'ne ilişkin aşağıdaki mucit-buluş eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "John Kay — Uçan mekik",
+      "Edmund Cartwright — Buhar makinesinin verimini artıran ayrı yoğunlaştırıcı",
+      "James Hargreaves — Çok iğli eğirme makinesi (spinning jenny)",
+      "Richard Arkwright — Su gücüyle çalışan eğirme makinesi (water frame)",
+      "George Stephenson — Rocket lokomotifi"
+     ],
+     "a": 1,
+     "e": "Buhar makinesine ayrı yoğunlaştırıcı ekleyerek verimini büyük ölçüde artıran James Watt'tır; Cartwright ise mekanik dokuma tezgâhını (power loom) geliştirmiştir. Kay'in uçan mekiği dokumayı hızlandırmış, Hargreaves ve Arkwright'ın makineleri iplik üretimini artırmış, Stephenson'ın Rocket lokomotifi demiryolu çağını başlatmıştır.",
+     "l": 3,
+     "k": "Sanayi Devrimi; buluşlar"
+    },
+    {
+     "q": "İngiltere'de 1830'ların sonu ve 1840'larda işçilerin genel erkek oy hakkı, gizli oy ve milletvekillerine maaş ödenmesi gibi taleplerle büyük imza kampanyaları düzenledikleri siyasi hareket aşağıdakilerden hangisidir?",
+     "o": [
+      "Luddizm",
+      "Ütopik sosyalizm",
+      "Çartizm",
+      "Anarşizm",
+      "Fizyokrasi"
+     ],
+     "a": 2,
+     "e": "Çartistler 1838'de yayımlanan Halk Şartı'ndaki altı talebi parlamentoya imza dilekçeleriyle sunmuş; talepler o dönemde reddedilse de büyük bölümü sonraki reformlarla gerçekleşmiştir. Luddizm makineleri kırarak tepki gösteren işçi hareketi, ütopik sosyalizm Owen ve Fourier'nin ideal toplum tasarıları, anarşizm devlet karşıtı akım, fizyokrasi ise 18. yüzyıl iktisat okuludur.",
+     "l": 2,
+     "k": "Sanayi toplumu; Çartizm"
+    },
+    {
+     "q": "1848'de Paris'te başlayıp kısa sürede Viyana, Berlin, Milano ve Budapeşte'ye yayılan, liberal ve ulusçu talepler içeren devrim dalgasına verilen ad aşağıdakilerden hangisidir?",
+     "o": [
+      "Şanlı Devrim",
+      "Restorasyon",
+      "Kutsal İttifak",
+      "Avrupa Uyumu",
+      "Halkların Baharı"
+     ],
+     "a": 4,
+     "e": "1848 Devrimleri anayasa, basın özgürlüğü, serfliğin kaldırılması ve ulusal birlik ya da bağımsızlık talepleri nedeniyle Halkların Baharı olarak anılır; Metternich istifa etmek zorunda kalmıştır. Şanlı Devrim 1688 İngiltere'sine, Restorasyon devrim öncesi hanedanların iadesine, Kutsal İttifak ve Avrupa Uyumu ise Viyana düzenini koruma girişimlerine aittir.",
+     "l": 1,
+     "k": "1848 Devrimleri; Halkların Baharı"
+    },
+    {
+     "q": "İtalyan birliğinin kuruluşuna ilişkin aşağıdaki kişi-rol eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Garibaldi — Genç İtalya derneğinin kurucusu ve hareketin cumhuriyetçi fikir önderi",
+      "Cavour — Piyemonte-Sardinya Krallığı'nın diplomasiyi ustalıkla kullanan başbakanı",
+      "II. Vittorio Emanuele — 1861'de ilan edilen İtalya Krallığı'nın kralı",
+      "Mazzini — Ulusal birliği halk egemenliğine dayalı bir cumhuriyet olarak tasarlayan düşünür",
+      "Garibaldi — Kırmızı Gömlekliler ile Sicilya ve Napoli'yi ele geçiren önder"
+     ],
+     "a": 0,
+     "e": "Genç İtalya derneğini 1831'de kuran ve hareketin cumhuriyetçi fikir önderi olan Mazzini'dir; bu nedenle Garibaldi'ye atfedilen bu rol yanlıştır. Garibaldi 1860'ta Bin Kişilik gönüllü kuvvetiyle Sicilya ve Napoli'yi almış, Cavour Kırım Savaşı'na katılım ve Fransa ittifakıyla diplomatik zemini hazırlamış, II. Vittorio Emanuele 1861'de İtalya kralı ilan edilmiştir.",
+     "l": 3,
+     "k": "İtalyan birliği; Mazzini, Cavour, Garibaldi"
+    },
+    {
+     "q": "Alman birliğine giden süreçteki aşağıdaki gelişmelerin kronolojik sıralaması hangisidir?\nI. Gümrük Birliği'nin (Zollverein) kurulması\nII. Avusturya-Prusya Savaşı\nIII. Alman İmparatorluğu'nun Versailles'da ilanı\nIV. Prusya ve Avusturya'nın Danimarka ile savaşması",
+     "o": [
+      "I, II, IV, III",
+      "IV, I, II, III",
+      "I, IV, III, II",
+      "I, IV, II, III",
+      "IV, II, I, III"
+     ],
+     "a": 3,
+     "e": "Prusya öncülüğündeki Zollverein 1834'te ekonomik birliği başlatmış; 1864'te Danimarka Savaşı, 1866'da Avusturya'nın Sadova'da yenildiği Avusturya-Prusya Savaşı, 1870–71'de Fransa'ya karşı savaş yapılmış ve Alman İmparatorluğu 18 Ocak 1871'de Versailles Aynalı Salonu'nda ilan edilmiştir. Bismarck'ın üç savaşı sırasıyla Danimarka, Avusturya ve Fransa'ya karşıdır.",
+     "l": 3,
+     "k": "Alman birliği kronolojisi"
+    },
+    {
+     "q": "Alman birliğinin konuşmalar ve çoğunluk kararlarıyla değil \"kan ve demir\" ile sağlanacağını söyleyen Prusya başbakanı aşağıdakilerden hangisidir?",
+     "o": [
+      "Klemens von Metternich",
+      "Camillo Cavour",
+      "Otto von Bismarck",
+      "I. Wilhelm",
+      "Helmuth von Moltke"
+     ],
+     "a": 2,
+     "e": "Bismarck 1862'de Prusya meclisinin bütçe komisyonunda yaptığı konuşmada büyük sorunların 1848'deki gibi konuşmalarla değil kan ve demirle çözüleceğini söylemiş, birliği reelpolitik ve savaşlarla gerçekleştirmiştir. Metternich Avusturya'nın muhafazakâr devlet adamı, Cavour İtalyan birliğinin mimarı, I. Wilhelm Prusya kralı ve Alman imparatoru, Moltke ise genelkurmay başkanıdır.",
+     "l": 1,
+     "k": "Alman birliği; Bismarck"
+    },
+    {
+     "q": "Afrika'nın paylaşımında bir bölge üzerinde hak iddia etmek için \"etkin işgal\" ilkesini kabul eden ve Kongo Havzası'nda Belçika Kralı II. Leopold'ün denetimindeki devleti tanıyan uluslararası toplantı aşağıdakilerden hangisidir?",
+     "o": [
+      "Berlin Kongresi (1878)",
+      "Viyana Kongresi (1814–1815)",
+      "Paris Konferansı (1856)",
+      "Cezayir (Algeciras) Konferansı (1906)",
+      "Berlin Konferansı (1884–1885)"
+     ],
+     "a": 4,
+     "e": "Bismarck'ın ev sahipliğindeki Berlin Konferansı, Afrika'da sömürge kurmanın kurallarını belirlemiş ve kıtanın hızla paylaşılmasını hızlandırmıştır. Berlin Kongresi 1878'de Osmanlı-Rus Savaşı sonrasında Balkanları düzenlemiştir; Viyana Kongresi Napolyon sonrası Avrupa'yı, 1856 Paris Kırım Savaşı'nı, Cezayir Konferansı ise Fas bunalımını konu almıştır.",
+     "l": 3,
+     "k": "Emperyalizm; Berlin Konferansı (1884–1885)"
+    },
+    {
+     "q": "Emperyalizmi kapitalizmin tekelci aşaması olarak tanımlayan, sermaye ihracını ve büyük devletler arasındaki paylaşım rekabetini savaşların temel nedeni sayan eser ve yazarı aşağıdakilerden hangisidir?",
+     "o": [
+      "Lenin — Emperyalizm, Kapitalizmin En Yüksek Aşaması",
+      "Hobson — Emperyalizm: Bir İnceleme",
+      "Marx — Kapital",
+      "Adam Smith — Ulusların Zenginliği",
+      "Toynbee — Tarih Bir İnceleme"
+     ],
+     "a": 0,
+     "e": "Lenin 1916'da yazıp 1917'de yayımladığı eserinde emperyalizmi tekeller, finans kapital ve sermaye ihracıyla açıklamış, I. Dünya Savaşı'nı emperyalist bir paylaşım savaşı olarak yorumlamıştır. Hobson 1902'de emperyalizmi eksik tüketim ve aşırı tasarruf üzerinden eleştirmiştir; Marx emperyalizm çağından önce ölmüş, Smith serbest piyasayı, Toynbee uygarlıkları incelemiştir.",
+     "l": 2,
+     "k": "Emperyalizm kuramları; Lenin, Hobson"
+    },
+    {
+     "q": "İngiltere'nin afyon ticaretini engellemeye çalışan Çin'e karşı yürüttüğü savaş sonunda imzalanan ve Hong Kong'un İngiltere'ye bırakılmasıyla birlikte beş limanın yabancı ticarete açılmasını öngören antlaşma aşağıdakilerden hangisidir?",
+     "o": [
+      "Shimonoseki Antlaşması (1895)",
+      "Portsmouth Antlaşması (1905)",
+      "Nanking Antlaşması (1842)",
+      "Paris Antlaşması (1856)",
+      "Tordesillas Antlaşması (1494)"
+     ],
+     "a": 2,
+     "e": "I. Afyon Savaşı'nı (1839–1842) bitiren Nanking Antlaşması, Çin'e dayatılan eşit olmayan antlaşmaların ilki sayılır; Çin'in yarı sömürgeleşme sürecini başlatmıştır. Shimonoseki Çin-Japon Savaşı'nı, Portsmouth Rus-Japon Savaşı'nı, 1856 Paris Kırım Savaşı'nı bitirmiş; Tordesillas ise keşifler döneminde İspanya ile Portekiz arasındadır.",
+     "l": 2,
+     "k": "Emperyalizm; Afyon Savaşları, Nanking (1842)"
+    },
+    {
+     "q": "Bir öğretmen, öğrencilerinden 1750 ve 1850 yıllarında İngiltere'de yaşayan bir dokuma işçisinin gününü karşılaştıran bir tablo hazırlamalarını, tabloda neyin köklü biçimde değiştiğini ve neyin sürdüğünü ayrı sütunlarda göstermelerini istiyor. Bu etkinlikte öncelikli olarak geliştirilen tarihsel düşünme becerisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Haritada konum belirleme",
+      "Tarihsel olayları ezberleme",
+      "Tek nedenli açıklama yapma",
+      "Bugünün değerleriyle geçmişi yargılama",
+      "Değişim ve sürekliliği belirleme"
+     ],
+     "a": 4,
+     "e": "İki farklı zaman kesitini karşılaştırıp dönüşen (fabrika, saat disiplini, kentsel yaşam) ve süren (uzun çalışma saatleri, yoksulluk) öğeleri ayırmak, değişim ve süreklilik becerisinin tipik etkinliğidir. Haritada konum ve ezber etkinliğin amacı değildir; tek nedenli açıklama ve bugünün değerleriyle yargılama ise tarih öğretiminde kaçınılması gereken yaklaşımlardır.",
+     "l": 1,
+     "k": "Tarih öğretimi; değişim ve süreklilik"
+    },
+    {
+     "q": "Bir öğretmen Fransız İhtilali'nin nedenlerini öğrencilere uzun vadeli (yapısal) ve kısa vadeli (tetikleyici) nedenler olarak sınıflandırtıyor; öğrenciler zümre düzenini ve Aydınlanma fikirlerini birinci gruba, 1788 kötü hasadını ve mali iflası ikinci gruba yerleştiriyor. Bu etkinlikle ilgili aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Öğrencilerin çok nedenli ve nedenler arasında hiyerarşi kuran bir açıklama geliştirmesi amaçlanmaktadır.",
+      "Etkinlik olayları tek bir nedene bağlamayı amaçlamaktadır.",
+      "Etkinlikte yalnızca tarihlerin sıralanması hedeflenmektedir.",
+      "Etkinlik birinci el kaynak analizi üzerine kuruludur.",
+      "Etkinlik öğrencilerin olaylara duygusal tepki vermesini hedeflemektedir."
+     ],
+     "a": 0,
+     "e": "Nedenleri zaman ölçeğine ve ağırlığına göre sınıflandırmak, öğrencilerin tarihsel olayları çok nedenli düşünmesini ve nedenler arasında ilişki kurmasını sağlar; bu neden-sonuç becerisinin ileri düzeyidir. Etkinlik tek nedenli açıklamaya, yalnızca tarih sıralamaya ya da duygusal tepkiye dayanmaz; metinde belge incelemesinden de söz edilmemektedir.",
+     "l": 2,
+     "k": "Tarih öğretimi; neden-sonuç, çok nedenlilik"
+    }
+   ]
+  }
+ ]
+}

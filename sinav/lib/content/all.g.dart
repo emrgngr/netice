@@ -107,6 +107,7 @@ import 'ae_turkce.g.dart';
 import 'arnavutca.g.dart';
 import 'beden_egitimi.g.dart';
 import 'bilisim.g.dart';
+import 'biyoloji_oabt.g.dart';
 import 'bosnakca.g.dart';
 import 'ceviri_almanca.g.dart';
 import 'ceviri_arapca.g.dart';
@@ -149,6 +150,7 @@ import 'ielts.g.dart';
 import 'ihl_meslek.g.dart';
 import 'ileri_matematik.g.dart';
 import 'ingilizce_alan.g.dart';
+import 'kimya_oabt.g.dart';
 import 'lehce.g.dart';
 import 'macarca.g.dart';
 import 'meb_mevzuat.g.dart';
@@ -163,6 +165,7 @@ import 'sat_rw.g.dart';
 import 'sinif_alan.g.dart';
 import 'sinif_ogretmenligi.g.dart';
 import 'sirpca.g.dart';
+import 'tarih_oabt.g.dart';
 import 'tatoeba_cmn.g.dart';
 import 'tatoeba_deu.g.dart';
 import 'tatoeba_fra.g.dart';
@@ -356,6 +359,7 @@ const allSubjects = <Subject>[
   subject_arnavutca,
   subject_beden_egitimi,
   subject_bilisim,
+  subject_biyoloji_oabt,
   subject_bosnakca,
   subject_ceviri_almanca,
   subject_ceviri_arapca,
@@ -398,6 +402,7 @@ const allSubjects = <Subject>[
   subject_ihl_meslek,
   subject_ileri_matematik,
   subject_ingilizce_alan,
+  subject_kimya_oabt,
   subject_lehce,
   subject_macarca,
   subject_meb_mevzuat,
@@ -412,6 +417,7 @@ const allSubjects = <Subject>[
   subject_sinif_alan,
   subject_sinif_ogretmenligi,
   subject_sirpca,
+  subject_tarih_oabt,
   subject_tatoeba_cmn,
   subject_tatoeba_deu,
   subject_tatoeba_fra,
