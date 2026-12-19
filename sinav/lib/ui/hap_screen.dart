@@ -84,7 +84,9 @@ class _HapScreenState extends State<HapScreen> {
                         if (sponsor)
                           Expanded(child: Center(child: AdNativeCard(AdPage.hap, onContinue: () => setState(() => sponsor = false))))
                         else
-                          Expanded(child: _FlipCard(hap: widget.haps[i], flipped: flipped, onTap: () => setState(() => flipped = !flipped))),
+                          // Her kart kendi anahtarıyla yeni çizilir: önceki kartın "çevrili"
+                          // hâlinden geri dönüş animasyonu sıradaki kartın cevabını göstermesin.
+                          Expanded(child: _FlipCard(key: ValueKey('hap-$i'), hap: widget.haps[i], flipped: flipped, onTap: () => setState(() => flipped = !flipped))),
                         const SizedBox(height: 20),
                         if (sponsor)
                           SizedBox(
@@ -117,7 +119,7 @@ class _FlipCard extends StatelessWidget {
   final Hap hap;
   final bool flipped;
   final VoidCallback onTap;
-  const _FlipCard({required this.hap, required this.flipped, required this.onTap});
+  const _FlipCard({super.key, required this.hap, required this.flipped, required this.onTap});
 
   @override
   Widget build(BuildContext context) {
