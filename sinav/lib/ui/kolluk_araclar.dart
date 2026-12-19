@@ -17,12 +17,14 @@ import 'package:share_plus/share_plus.dart';
 
 import '../core/kolluk_vaka.dart' show kollukVakalari;
 import '../core/kolluk_tutanak.dart';
+import '../core/lesson.dart';
 import '../core/search.dart' show foldSearch, searchWords;
 import '../l10n/l10n.dart';
 import 'kolluk_vaka_screen.dart';
 import 'kolluk_saha_screen.dart';
 import 'kolluk_senaryo_screen.dart';
 import 'kolluk_tercuman_screen.dart';
+import 'pdf_export_sheet.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -282,6 +284,14 @@ List<KollukKontrol> kollukKontrolleri() => [
       ]),
     ];
 
+/// Kontrol listesinin PDF'i: işaretlenecek kutulu adımlar ve dayanakları.
+List<LessonBlock> kontrolPdf(KollukKontrol k) => [
+      LTable(['☐', tr('Adım'), tr('Dayanak')], [
+        for (final (i, (adim, dayanak)) in k.adimlar.indexed) ['${i + 1}', adim, '*$dayanak*'],
+      ]),
+      LBox(BoxKind.dikkat, '', [LPara(tr('Bilgilendirme amaçlıdır. Kesin işlem için güncel resmî metin, Cumhuriyet savcısının ve amirinin talimatı esastır.'))], const []),
+    ];
+
 class KollukKontrolScreen extends StatelessWidget {
   const KollukKontrolScreen({super.key});
 
@@ -291,7 +301,14 @@ class KollukKontrolScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.c;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Adım adım kontrol listeleri'))),
+      appBar: AppBar(title: Text(tr('Adım adım kontrol listeleri')), actions: [
+        PdfButton(
+          onPressed: () => PdfExport.document(context, tr('Adım adım kontrol listeleri'), [
+            for (final k in kollukKontrolleri()) ...[LHeading(k.ad, 2), LPara('*${k.ozet}*'), ...kontrolPdf(k).take(1)],
+            ...kontrolPdf(kollukKontrolleri().first).skip(1),
+          ]),
+        ),
+      ]),
       body: PageBody(max: 900, children: [
         Text(tr('Sahada adım atlamamak için: her adım dayanak maddesiyle. İşaretle, sonra baştan başla.'), style: TextStyle(color: c.sub, height: 1.4)),
         const SizedBox(height: 12),
@@ -329,6 +346,7 @@ class _KontrolDetayState extends State<_KontrolDetay> {
     final k = widget.k;
     return Scaffold(
       appBar: AppBar(title: Text(k.ad), actions: [
+        PdfButton(onPressed: () => PdfExport.document(context, k.ad, kontrolPdf(k), subtitle: k.ozet)),
         IconButton(tooltip: tr('Baştan başla'), onPressed: () => setState(tamam.clear), icon: const Icon(Icons.restart_alt_rounded)),
       ]),
       body: PageBody(max: 820, children: [
@@ -538,6 +556,14 @@ class _TutanakDetayState extends State<_TutanakDetay> {
           icon: const Icon(Icons.copy_rounded),
         ),
         IconButton(tooltip: tr('Paylaş'), onPressed: () => SharePlus.instance.share(ShareParams(text: metin)), icon: const Icon(Icons.ios_share_rounded)),
+        PdfButton(
+          onPressed: () => PdfExport.document(
+            context,
+            KollukTutanakSablon.buyuk(widget.t.ad),
+            widget.t.pdfBloklari({for (final e in ctrl.entries) e.key: e.value.text}, birim: ProgressScope.read(context).kollukKimlik['birim'] ?? ''),
+            subtitle: widget.t.kategori,
+          ),
+        ),
       ]),
       body: PageBody(max: 900, children: [
         Row(children: [

@@ -17,6 +17,7 @@ import 'package:pdf/widgets.dart' as pw;
 
 import '../l10n/l10n.dart';
 import 'dayanak.dart';
+import 'flavor.dart';
 import 'lesson.dart';
 import 'models.dart';
 import 'pdf_kota.dart' show SinavMagaza;
@@ -71,6 +72,10 @@ class PdfRequest {
   /// Çözülmüş testte kullanıcının cevapları (sonuç çıktısı).
   final List<int?>? answers;
 
+  /// Serbest belge gövdesi (tutanak, kontrol listesi, vaka rehberi, resmî
+  /// metin…): başlık, paragraf, madde listesi, tablo ve kutular.
+  final List<LessonBlock> blocks;
+
   const PdfRequest({
     required this.title,
     this.subtitle = '',
@@ -79,6 +84,7 @@ class PdfRequest {
     this.haps = const [],
     this.questions = const [],
     this.answers,
+    this.blocks = const [],
   });
 
   bool get isTopics => topics.isNotEmpty;
@@ -98,7 +104,8 @@ class _Words {
         ])
           k: tr(k),
         'made': tr('Netice Sınav ile hazırlandı'),
-        'indir': tr('Netice Sınav\'ı indir'),
+        'Konular': tr('Konular'),
+        'indir': AppFlavor.kolluk ? tr("Netice Kolluk'u indir") : tr('Netice Sınav\'ı indir'),
         'yakinda': tr('Mağazalarda çok yakında'),
         'cihaz': tr('Telefon, tablet, Windows ve Mac'),
       });
@@ -178,7 +185,7 @@ class _Rozetler {
       final x = await b('assets/badges/${m.id}_$lang.png') ?? await b('assets/badges/${m.id}_en.png');
       if (x != null) png[m.id] = x;
     }
-    return _cache[lang] = _Rozetler(png, await b('assets/brand/sinav_simge_pdf.png'));
+    return _cache[lang] = _Rozetler(png, await b(AppFlavor.kolluk ? 'assets/brand/kolluk_simge_pdf.png' : 'assets/brand/sinav_simge_pdf.png'));
   }
 }
 
@@ -220,9 +227,17 @@ const _warnSoft = PdfColor.fromInt(0xFFFDF3E2);
 const _blueSoft = PdfColor.fromInt(0xFFEAF1FB);
 const _white = PdfColors.white;
 
+// Uygulamaya göre marka: Netice Kolluk belgeleri lacivert-altın kapaklı.
+const _kolluk = AppFlavor.kolluk;
+const _brandWord = _kolluk ? 'Kolluk' : 'Sınav';
+const _brandUpper = _kolluk ? 'KOLLUK' : 'SINAV';
+const _coverA = _kolluk ? PdfColor.fromInt(0xFF1B2B52) : PdfColor.fromInt(0xFF0F6B52);
+const _coverB = _kolluk ? PdfColor.fromInt(0xFF0A1430) : _emDark;
+const _accent = _kolluk ? PdfColor.fromInt(0xFF1B2B52) : _em;
+
 Future<Uint8List> _build(PdfRequest req, PdfOptions opt, _FontBytes fonts, _Words w, String lang,
     Map<String, String> sources, DateTime date, _Rozetler rozet) async {
-  final doc = pw.Document(title: req.title, author: 'Netice Sınav', creator: 'Netice Sınav', subject: req.subtitle);
+  final doc = pw.Document(title: req.title, author: AppFlavor.name, creator: AppFlavor.name, subject: req.subtitle);
   final theme = fonts.theme(lang);
   // Görseller belgeye bir kez gömülür, her sayfada yeniden kullanılır.
   final rozetler = <(SinavMagaza, pw.MemoryImage)>[
@@ -237,6 +252,15 @@ Future<Uint8List> _build(PdfRequest req, PdfOptions opt, _FontBytes fonts, _Word
   final body = <pw.Widget>[];
 
   body.add(_cover(req, w, dateText));
+
+  // Birden çok konuda kapak altında içindekiler listesi.
+  if (req.topics.length > 1 && req.topics.length <= 400) {
+    body.add(_h2('${w['Konular']} (${req.topics.length})'));
+    body.add(_bullets([for (final t in req.topics) t.subject.isEmpty ? t.topic.title : '${t.topic.title} · *${t.subject}*'], numbered: true));
+    body.add(pw.NewPage());
+  }
+
+  if (req.blocks.isNotEmpty) body.addAll(_lessonBlocks(req.blocks, w));
 
   if (req.isTopics) {
     for (var ti = 0; ti < req.topics.length; ti++) {
@@ -322,7 +346,7 @@ Future<Uint8List> _build(PdfRequest req, PdfOptions opt, _FontBytes fonts, _Word
             padding: const pw.EdgeInsets.only(bottom: 5),
             decoration: const pw.BoxDecoration(border: pw.Border(bottom: pw.BorderSide(color: _gold, width: .8))),
             child: pw.Row(children: [
-              pw.Text('Netice$kBrandMark Sınav', style: pw.TextStyle(color: _em, fontWeight: pw.FontWeight.bold, fontSize: 9)),
+              pw.Text('Netice$kBrandMark $_brandWord', style: pw.TextStyle(color: _accent, fontWeight: pw.FontWeight.bold, fontSize: 9)),
               pw.SizedBox(width: 8),
               pw.Expanded(
                 child: pw.Text(_x(req.title), maxLines: 1, overflow: pw.TextOverflow.clip, textAlign: pw.TextAlign.right,
@@ -389,13 +413,13 @@ pw.Widget _cover(PdfRequest req, _Words w, String date) => pw.Container(
       margin: const pw.EdgeInsets.only(bottom: 18),
       padding: const pw.EdgeInsets.fromLTRB(20, 18, 20, 18),
       decoration: pw.BoxDecoration(
-        gradient: const pw.LinearGradient(colors: [PdfColor.fromInt(0xFF0F6B52), _emDark]),
+        gradient: const pw.LinearGradient(colors: [_coverA, _coverB]),
         borderRadius: pw.BorderRadius.circular(14),
       ),
       // Yeşil zemin üzerinde yazı daima beyaz (kullanıcı kuralı).
       child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
         pw.Row(children: [
-          pw.Text('NETİCE$kBrandMark SINAV', style: pw.TextStyle(color: const PdfColor.fromInt(0xFFE9C46A), fontWeight: pw.FontWeight.bold, fontSize: 10, letterSpacing: 1.5)),
+          pw.Text('NETİCE$kBrandMark $_brandUpper', style: pw.TextStyle(color: const PdfColor.fromInt(0xFFE9C46A), fontWeight: pw.FontWeight.bold, fontSize: 10, letterSpacing: 1.5)),
           pw.Spacer(),
           pw.Text(date, style: const pw.TextStyle(color: _white, fontSize: 9.5)),
         ]),
@@ -425,7 +449,7 @@ pw.Widget _topicHeader(String title, String subject, String? source) => pw.Conta
 
 pw.Widget _h2(String t) => pw.Padding(
       padding: const pw.EdgeInsets.only(top: 12, bottom: 6),
-      child: pw.Text(_x(t), style: pw.TextStyle(color: _em, fontWeight: pw.FontWeight.bold, fontSize: 14)),
+      child: pw.Text(_x(t), style: pw.TextStyle(color: _accent, fontWeight: pw.FontWeight.bold, fontSize: 14)),
     );
 
 pw.Widget _h3(String t) => pw.Padding(
@@ -486,13 +510,20 @@ pw.Widget _bullets(List<String> items, {bool numbered = false}) => pw.Padding(
 pw.Widget _table(List<String> header, List<List<String>> rows) {
   final n = [header.length, for (final r in rows) r.length].reduce((a, b) => a > b ? a : b);
   List<String> pad(List<String> r) => [...r, for (var i = r.length; i < n; i++) ''];
+  // Kısa ilk sütun (sıra no, ☐) dar; üç sütunlu tabloda orta sütun (metin) geniş.
+  final narrow = n > 1 && [header.first, for (final r in rows) if (r.isNotEmpty) r.first].every((x) => x.length <= 3);
+  final widths = <int, pw.TableColumnWidth>{
+    if (narrow) 0: const pw.FixedColumnWidth(24),
+    if (narrow && n == 3) ...{1: const pw.FlexColumnWidth(2.4), 2: const pw.FlexColumnWidth(1)},
+  };
   return pw.Padding(
     padding: const pw.EdgeInsets.only(bottom: 8),
     child: pw.Table(
       border: pw.TableBorder.all(color: _line, width: .7),
+      columnWidths: widths,
       children: [
         pw.TableRow(
-          decoration: const pw.BoxDecoration(color: _em),
+          decoration: const pw.BoxDecoration(color: _accent),
           repeat: true,
           children: [
             for (final h in pad(header))
@@ -734,5 +765,6 @@ pw.Widget _solution(int n, Question q, String? source, _Words w) {
 String pdfFileName(String s) {
   final t = s.replaceAll(RegExp(r'[\\/:*?"<>|·•,;]+'), ' ').trim().replaceAll(RegExp(r'\s+'), '_');
   final cut = t.length > 70 ? t.substring(0, 70) : t;
-  return cut.isEmpty ? 'Netice_Sinav' : 'Netice_Sinav_$cut';
+  const pre = _kolluk ? 'Netice_Kolluk' : 'Netice_Sinav';
+  return cut.isEmpty ? pre : '${pre}_$cut';
 }
