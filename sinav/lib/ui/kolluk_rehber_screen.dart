@@ -36,8 +36,10 @@ void kollukQuiz(BuildContext context, String title, List<Question> qs, {QuizMode
 // ---------------------------------------------------------------------------
 
 String rolAdi(String id) => switch (id) {
-      'polis' => tr('Polis (Emniyet)'),
-      'pa_aday' => tr('Polis Akademisi adayı'),
+      'polis' => tr('Polis'),
+      'pa_aday' => tr('Polis Akademisi öğrenci adayı'),
+      'po_aday' => tr('Polis okulu öğrenci adayı'),
+      'pomem_aday' => tr('POMEM öğrenci adayı'),
       'jandarma' => tr('Jandarma'),
       'sahil' => tr('Sahil Güvenlik'),
       'bekci' => tr('Çarşı ve mahalle bekçisi'),
@@ -52,6 +54,8 @@ String rolAdi(String id) => switch (id) {
 String rolAciklama(String id) => switch (id) {
       'polis' => tr('PVSK, gözaltı, arama, adli kolluk; sahada en çok kullanılan yetkiler'),
       'pa_aday' => tr('Polis Akademisi mevzuatı ve temel kolluk yetkileri'),
+      'po_aday' => tr('Polis meslek yüksekokulu sınavı, Polis Akademisi mevzuatı, temel yetkiler'),
+      'pomem_aday' => tr('Polis meslek eğitim merkezi sınavı, mülakat ve temel kolluk yetkileri'),
       'jandarma' => tr('Jandarma kanunu ve yönetmeliği, köy ve il idaresi, kaçakçılık'),
       'sahil' => tr('Sahil Güvenlik kanunu, kaçakçılık, yabancılar ve insan ticareti'),
       'bekci' => tr('Bekçi kanunu ve yönetmeliği, durdurma, kimlik sorma, yakalama'),
@@ -66,6 +70,8 @@ String rolAciklama(String id) => switch (id) {
 IconData rolSimge(String id) => switch (id) {
       'polis' => Icons.local_police_outlined,
       'pa_aday' => Icons.school_outlined,
+      'po_aday' => Icons.menu_book_outlined,
+      'pomem_aday' => Icons.how_to_reg_outlined,
       'jandarma' => Icons.shield_outlined,
       'sahil' => Icons.sailing_outlined,
       'bekci' => Icons.nightlight_outlined,

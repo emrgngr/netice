@@ -1,6 +1,13 @@
+import 'dart:io';
+
+import 'package:archive/archive.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:netice_sinav/core/kolluk_ses.dart';
 import 'package:netice_sinav/core/kolluk_tutanak.dart';
+import 'package:pdf/widgets.dart' as pw;
+import 'package:xml/xml.dart';
+import 'dart:convert' show utf8;
 import 'package:netice_sinav/ui/kolluk_araclar.dart';
 import 'package:netice_sinav/ui/scope.dart';
 import 'package:netice_sinav/ui/theme.dart';
@@ -33,6 +40,77 @@ void main() {
     final m = yak.metin({yak.alanlar[2]: 'Ali Kaya 123', yak.alanlar[3]: 'Veli Can'});
     expect(m, contains(': Ali Kaya 123    '));
     expect(m, contains(': Veli Can    '));
+  });
+
+  test('resmî formlar: ilk kategori, yönetmelik metni, yer tutucular', () {
+    final l = kollukTutanaklari();
+    final kat = kollukTutanakKategorileri();
+    final resmi = l.where((t) => t.kategori == kat.first).toList();
+    expect(resmi.map((t) => t.id), containsAll(['resmi_ek_a', 'resmi_ek_c', 'resmi_ek_d', 'resmi_trafik_savci_sevk', 'resmi_trafik_men', 'resmi_trafik_belge_geri']));
+    for (final t in resmi) {
+      expect(t.resmi, isTrue, reason: t.id);
+      expect(t.kaynak, isNotNull, reason: t.id);
+      // Bölümlerdeki her alan tutanakta var.
+      for (final (_, al) in t.bolumler) {
+        expect(t.alanlar.toSet().containsAll(al), isTrue, reason: '${t.id}: bölümde olmayan alan');
+      }
+      // Yer tutucular gerçek alan adı.
+      for (final p in [...t.govde, t.kapanisMetni]) {
+        for (final m in RegExp(r'«([^»]+)»').allMatches(p)) {
+          expect(t.alanlar, contains(m[1]), reason: '${t.id}: ${m[1]}');
+        }
+      }
+    }
+    final a = resmi.firstWhere((t) => t.id == 'resmi_ek_a');
+    final m = a.metin({'Olay': 'Kızılay hırsızlık', 'Yakalamaya neden olan suç': 'hırsızlık'});
+    expect(m, contains('Kızılay hırsızlık olayı ile ilgili olarak hırsızlık suçu şüphesi'));
+    expect(m, contains('II- İsnat edilen suç hakkında açıklamada bulunmama, yani susma hakkına sahipsiniz.'));
+    expect(m, contains('ŞAHSIN KİMLİK BİLGİLERİ'));
+    final b = a.belge({'Soyadı': 'KAYA'}, kimlik: {'kurum': 'Ankara İl Emniyet Müdürlüğü', 'birim': 'Merkez Karakolu'});
+    expect(b.ust, ['T.C.', 'İÇİŞLERİ BAKANLIĞI']);
+    expect(b.ek, 'EK-A');
+    expect(b.baslik, 'YAKALAMA VE GÖZALTINA ALMA TUTANAĞI');
+    expect(b.not, 'Düzenleyen birim: Merkez Karakolu');
+    expect(b.bolumler.first.satirlar.first.deger, 'KAYA');
+    // Resmî olmayan tutanak: başlıkta görevlinin kurumu ve birimi.
+    final ust = l.firstWhere((t) => t.id == 'ust').belge({}, kimlik: {'kurum': 'Ankara İl Emniyet Müdürlüğü', 'birim': 'Merkez Karakolu'});
+    expect(ust.ust, ['T.C.', 'ANKARA İL EMNİYET MÜDÜRLÜĞÜ', 'MERKEZ KARAKOLU']);
+    expect(ust.dosyaAdi, 'Ust_ve_esya_aramasi_tutanagi');
+  });
+
+  test('Word (.docx) ve PDF: geçerli dosya, içerik yerinde', () async {
+    final t = kollukTutanaklari().firstWhere((t) => t.id == 'resmi_ek_d');
+    final b = t.belge({'Adı ve soyadı': 'Ali <Veli> & Can', 'Soruldu / cevaben (ifade)': 'Birinci satır\nİkinci satır'});
+    final arc = ZipDecoder().decodeBytes(b.docx());
+    final names = arc.files.map((f) => f.name).toSet();
+    expect(names, containsAll(['[Content_Types].xml', '_rels/.rels', 'word/document.xml', 'word/styles.xml', 'word/footer1.xml', 'word/_rels/document.xml.rels']));
+    for (final f in arc.files.where((f) => f.name.endsWith('.xml') || f.name.endsWith('.rels'))) {
+      XmlDocument.parse(String.fromCharCodes(f.content)); // bozuk XML'de hata atar
+    }
+    final doc = XmlDocument.parse(utf8.decode(arc.findFile('word/document.xml')!.content));
+    final metin = doc.findAllElements('w:t').map((e) => e.innerText).join('|');
+    expect(metin, contains('İFADE TUTANAĞI'));
+    expect(metin, contains('Ali <Veli> & Can'));
+    expect(metin, contains('Birinci satır|İkinci satır'));
+    expect(metin, contains('İfade veren'));
+    final font = pw.Font.ttf(File('assets/fonts/extra/PTSerif-Regular.ttf').readAsBytesSync().buffer.asByteData());
+    final bold = pw.Font.ttf(File('assets/fonts/extra/PTSerif-Bold.ttf').readAsBytesSync().buffer.asByteData());
+    final pdf = await b.pdfFontlarla(font, bold);
+    expect(String.fromCharCodes(pdf.sublist(0, 5)), '%PDF-');
+    // Uzun tutanak birden çok sayfaya taşar, hata vermez.
+    final uzun = t.belge({'Soruldu / cevaben (ifade)': List.filled(400, 'Uzun ifade cümlesi.').join(' ')});
+    expect((await uzun.pdfFontlarla(font, bold)).length, greaterThan(1000));
+  });
+
+  test('sesle tutanak: söylenen noktalama, numara gizleme', () {
+    expect(sesNoktalama('saat on dörtte virgül Kızılay meydanında nokta yeni satır şahıs durduruldu'), 'saat on dörtte, Kızılay meydanında.\nşahıs durduruldu');
+    expect(sesNoktalama('adres iki nokta Atatürk caddesi'), 'adres: Atatürk caddesi');
+    expect(sesNoktalama('arama noktası'), 'arama noktası');
+    final h = <String, String>{};
+    final g = tutanakGizle('TC 12345678901 tel 0532 123 45 67, yine 12345678901', h);
+    expect(g, 'TC [TC1] tel [TEL1], yine [TC1]');
+    expect(tutanakGizle('ikinci 23456789012', h), 'ikinci [TC2]');
+    expect(tutanakGeriKoy('[TC1] ve [TEL1]', h), '12345678901 ve 0532 123 45 67');
   });
 
   testWidgets('tutanak ekranı: arama, kategori ve taslak dar ekranda taşmadan', (tester) async {
@@ -76,6 +154,43 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('tutanak-tasinan')), findsOneWidget);
     expect(find.text('Atatürk Cad. No 5'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('resmî form ekranı: bölümler, çıktı penceresi, sesle doldur Pro', (tester) async {
+    tester.view.physicalSize = const Size(400 * 3, 860 * 3);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    final p = demoProgress()..setKollukKimlik({'ad': 'Ali Kaya', 'rutbe': 'Komiser Yardımcısı', 'sicil': '123', 'birim': 'Merkez Karakolu'});
+    await tester.pumpWidget(ProgressScope(
+      progress: p,
+      child: MaterialApp(theme: buildTheme(SinavColors.day), home: const KollukTutanakScreen()),
+    ));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byKey(const ValueKey('tutanak-ara')), 'EK-A');
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.byKey(const ValueKey('tutanak-resmi_ek_a')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('tutanak-resmi_ek_a')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('tutanak-resmi')), findsOneWidget);
+    expect(find.text('Şahsın kimlik bilgileri'), findsOneWidget);
+    // Görevli satırı kendiliğinden.
+    expect(find.text('Komiser Yardımcısı Ali Kaya (sicil 123)'), findsWidgets);
+    // Alanlarda mikrofon.
+    expect(find.byIcon(Icons.mic_none_rounded), findsWidgets);
+    // Sesle doldur Pro'ya özel.
+    await tester.tap(find.byKey(const ValueKey('sesle-doldur')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('sesle-pro')), findsOneWidget);
+    await tester.tap(find.text('Kapat'));
+    await tester.pumpAndSettle();
+    // Çıktı penceresi: Word ve PDF için Paylaş ve Kaydet.
+    await tester.tap(find.byKey(const ValueKey('tutanak-cikti')));
+    await tester.pumpAndSettle();
+    for (final k in ['cikti-word-paylas', 'cikti-word-kaydet', 'cikti-pdf-paylas', 'cikti-pdf-yazdir', 'cikti-pdf-kaydet', 'cikti-metin-kopyala']) {
+      expect(find.byKey(ValueKey(k)), findsOneWidget, reason: k);
+    }
     expect(tester.takeException(), isNull);
   });
 }

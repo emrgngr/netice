@@ -24,7 +24,7 @@ import {
 import { cleanNote, noteCost, parseNoteRequest, writeNote } from "./note.js";
 import { SLIDES_PROMPT, buildSlidesContent, cleanSlides, slidesSchema } from "./slides.js";
 import { SesError, handleSesOrnek, handleSesRequest, parseSesRequest } from "./sinav_ses.js";
-import { SINAV_SYSTEM, SinavError, cleanSinav, parseSinavRequest, sinavCost, sinavModel, sinavPrompt, sinavSchema } from "./sinav.js";
+import { SINAV_SYSTEM, SinavError, TUTANAK_SYSTEM, cleanSinav, parseSinavRequest, sinavCost, sinavModel, sinavPrompt, sinavSchema } from "./sinav.js";
 
 const DEFAULT_APP_KEY = "netice-app-1";
 
@@ -308,6 +308,7 @@ export async function handleSinav(request, env) {
   // Çözüm yolu da uygulamadaki sorularda (shared) herkes için aynıdır: bir kez yazılır, 180 gün saklanır.
   const plan = request.headers.get("x-netice-plan") || "free";
   if (req.kind === "solve" && req.mode === "deep" && plan === "free") return fail("pro_only", "Deep solution is a Pro feature", 403);
+  if (req.kind === "tutanak" && plan === "free") return fail("pro_only", "Voice report is a Pro feature", 403);
   const shareKey = !kv
     ? null
     : req.kind === "podcast" && req.shared
@@ -334,7 +335,7 @@ export async function handleSinav(request, env) {
       .stream({
         model,
         max_tokens: req.kind === "podcast" ? 16000 : 4000,
-        system: SINAV_SYSTEM,
+        system: req.kind === "tutanak" ? TUTANAK_SYSTEM : SINAV_SYSTEM,
         messages: [{ role: "user", content: sinavPrompt(req) }],
         output_config: { effort: "low", format: { type: "json_schema", schema: sinavSchema(req.kind) } },
       })

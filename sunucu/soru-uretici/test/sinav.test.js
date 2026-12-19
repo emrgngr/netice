@@ -171,3 +171,25 @@ test("çözüm yolu: derin çözüm ücretsiz planda reddedilir, paylaşılan so
   assert.equal(j.cost, 0);
   assert.equal(j.cached, true);
 });
+
+test("sesle tutanak: ayrıştırma, istem, temizleme, Pro", async () => {
+  const body = { kind: "tutanak", title: "Üst araması tutanağı", text: "saat on dörtte Kızılay'da [TC1] kimlik nolu şahsın üstü arandı", fields: ["Tarih ve saat", "Yer (adres)", "Olayın özeti", 5], long: ["Olayın özeti", "Yok"], current: { "Tarih ve saat": "19.12.2026 14:00", Baska: "x" } };
+  const r = parseSinavRequest(body);
+  assert.equal(r.kind, "tutanak");
+  assert.deepEqual(r.fields, ["Tarih ve saat", "Yer (adres)", "Olayın özeti"]);
+  assert.deepEqual(r.long, ["Olayın özeti"]);
+  assert.deepEqual(r.filled, { "Tarih ve saat": "19.12.2026 14:00" });
+  const p = sinavPrompt(r)[0].text;
+  assert.match(p, /- Olayın özeti \(uzun/);
+  assert.match(p, /\[TC1\]/);
+  assert.match(p, /Tarih ve saat: 19\.12\.2026 14:00/);
+  assert.throws(() => parseSinavRequest({ ...body, text: "kısa" }), /short/);
+  assert.throws(() => parseSinavRequest({ ...body, fields: [] }), /fields/);
+  const c = cleanSinav("tutanak", { fields: [{ name: "Yer (adres)", value: " Kızılay " }, { name: "", value: "x" }, { name: "Olayın özeti", value: "" }], missing: ["Sonuç"], note: "" });
+  assert.deepEqual(c, { fields: [{ name: "Yer (adres)", value: "Kızılay" }], missing: ["Sonuç"], note: "" });
+  assert.equal(sinavCost("tutanak", r), 1);
+  const env = { ANTHROPIC_API_KEY: "x", KOTA: fakeKv() };
+  const res = await worker.fetch(post(body), env);
+  assert.equal(res.status, 403);
+  assert.equal((await res.json()).error, "pro_only");
+});

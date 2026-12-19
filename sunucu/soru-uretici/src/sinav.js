@@ -10,6 +10,9 @@
 //            şık şık inceleme → tuzak ve sınav taktiği → benzer soru. mode: full | simple | deep
 //            (deep: Pro, daha güçlü model). Uygulamadaki sorularda (shared) sonuç herkes için aynıdır,
 //            sunucuda saklanır ve tekrar istenince kotadan düşülmez.
+//   tutanak  Netice Kolluk "Sesle tutanak" (Pro): görevlinin sesle anlattığı metin → tutanak alanlarına
+//            yerleştirilmiş, resmî tutanak diliyle düzenlenmiş değerler. Bilgi uydurulmaz; metin saklanmaz.
+//            Uygulama T.C. kimlik ve telefon numaralarını göndermeden önce [TC1] gibi işaretlerle gizler.
 //
 // Soru ve fotoğraflar saklanmaz; yalnız kota sayaçları tutulur (cihaz kimliği, ay, adet).
 // Maliyet: anlatım ve plan en ucuz modelle (MODEL_LIGHT), fotoğraf çözümü orta modelle (MODEL).
@@ -27,6 +30,8 @@ export const SINAV_LIMITS = {
   maxImageChars: 4_000_000, // ~3 MB görsel (base64)
   maxTopics: 20,
   maxPodcastText: 24000,
+  maxTutanakText: 12000,
+  maxTutanakFields: 40,
 };
 
 /** Podcast süresi (dakika) → hedef kelime (Türkçe ~130 kelime/dk). */
@@ -105,7 +110,17 @@ export function parseSinavRequest(body) {
     const depth = ["kisa", "orta", "detayli"].includes(body.depth) ? body.depth : "orta";
     return { kind, lang, exam, title: str(body.title, 160), text, depth, questions: Math.max(0, Math.min(10, Math.round(Number(body.questions) || 0))) };
   }
-  throw new SinavError("bad_kind", "kind must be explain, solve, photo, plan, podcast or summary");
+  if (kind === "tutanak") {
+    const text = str(body.text, SINAV_LIMITS.maxTutanakText);
+    if (text.length < 10) throw new SinavError("too_short", "Text is too short");
+    const fields = (Array.isArray(body.fields) ? body.fields : []).map((f) => str(f, 120)).filter(Boolean).slice(0, SINAV_LIMITS.maxTutanakFields);
+    if (!fields.length) throw new SinavError("bad_request", "fields are required");
+    const long = (Array.isArray(body.long) ? body.long : []).map((f) => str(f, 120)).filter((f) => fields.includes(f));
+    const current = body.current && typeof body.current === "object" ? body.current : {};
+    const filled = Object.fromEntries(fields.map((f) => [f, str(current[f], 1500)]).filter(([, v]) => v));
+    return { kind, lang: "tr", exam, title: str(body.title, 160), text, fields, long, filled };
+  }
+  throw new SinavError("bad_kind", "kind must be explain, solve, photo, plan, podcast, summary or tutanak");
 }
 
 const LANG_RULE = (lang) =>
@@ -117,7 +132,33 @@ export const SINAV_SYSTEM = `You are the study assistant inside "Netice Sınav",
 You teach; you never just hand over an answer. Be accurate, short and encouraging, like a good private tutor. Use plain text (no Markdown headings, no tables); short numbered steps are fine.
 Never invent facts. If the question is ambiguous or the given answer key looks wrong, say so politely in "note".`;
 
+/** "Sesle tutanak" için ayrı sistem metni (öğrenci asistanı değil, tutanak kâtibi). */
+export const TUTANAK_SYSTEM = `Sen Türkiye'deki kolluk personeli (polis, jandarma, sahil güvenlik, bekçi) için çalışan "Netice Kolluk" uygulamasında tutanak kâtibisin.
+Görevli olayı sesle anlatır; konuşma yazıya çevrilmiştir (noktalama eksik, yazım hatalı olabilir). Senin işin bu anlatımı tutanağın alanlarına doğru yerleştirmek ve resmî tutanak diliyle düzgün yazmaktır.
+Kurallar: Anlatımda olmayan hiçbir bilgiyi uydurma, tahmin etme, tamamlama. Ad, numara, plaka, adres, saat ve miktarları aynen koru. [TC1], [TEL1] gibi işaretleri aynen bırak.
+Resmî tutanak dili: geçmiş zaman, sade ve nesnel anlatım ("… olduğu görüldü", "… beyan etti", "… el konuldu"); duygu ve yorum katma. Yazım ve noktalamayı düzelt, Türkçe karakterleri doğru kullan.`;
+
 export function sinavPrompt(req) {
+  if (req.kind === "tutanak") {
+    const filled = Object.entries(req.filled || {});
+    return [
+      {
+        type: "text",
+        text: `Tutanak: ${req.title || "tutanak"}
+Alanlar (adlarını aynen kullan):
+${req.fields.map((f) => `- ${f}${req.long.includes(f) ? " (uzun, paragraf olabilir)" : ""}`).join("\n")}
+${filled.length ? `\nŞu an dolu olan alanlar (anlatımda daha doğrusu yoksa koru):\n${filled.map(([k, v]) => `- ${k}: ${v}`).join("\n")}\n` : ""}
+Görevlinin sesle anlattığı metin:
+"""
+${req.text}
+"""
+
+Her alan için anlatımdaki bilgiyi "fields" listesine yaz (name: alanın adı aynen, value: düzenlenmiş değer). Anlatımda bilgisi olmayan alanı listeye koyma, adını "missing" listesine yaz.
+Uzun alanlarda (olayın özeti, beyan, sonuç gibi) anlatımı resmî tutanak diliyle, olay sırasına göre, kısa paragraflar halinde yaz. Kısa alanlarda yalnız değeri yaz (etiket tekrarı yok).
+Tarih ve saati 19.12.2026 14:30 biçiminde yaz. Anlatımda çelişki ya da eksik kritik bilgi (ör. kanuni hakların bildirilmediği) varsa "note" alanında bir cümleyle uyar; yoksa note boş kalsın.`,
+      },
+    ];
+  }
   if (req.kind === "explain") {
     const q = req.question;
     const L = (i) => String.fromCharCode(65 + i);
@@ -298,6 +339,21 @@ const SOLVE_SCHEMA = (() => {
 
 export function sinavSchema(kind) {
   if (kind === "solve") return SOLVE_SCHEMA;
+  if (kind === "tutanak") {
+    return {
+      type: "object",
+      additionalProperties: false,
+      required: ["fields", "missing", "note"],
+      properties: {
+        fields: {
+          type: "array",
+          items: { type: "object", additionalProperties: false, required: ["name", "value"], properties: { name: { type: "string" }, value: { type: "string" } } },
+        },
+        missing: { type: "array", items: { type: "string" } },
+        note: { type: "string" },
+      },
+    };
+  }
   if (kind === "explain") {
     return {
       type: "object",
@@ -415,6 +471,13 @@ export function sinavSchema(kind) {
 export function cleanSinav(kind, o) {
   const s = (v, n = 2000) => (typeof v === "string" ? v.trim().slice(0, n) : "");
   const arr = (v, n, m = 800) => (Array.isArray(v) ? v.map((x) => s(x, m)).filter(Boolean).slice(0, n) : []);
+  if (kind === "tutanak") {
+    const fields = (Array.isArray(o.fields) ? o.fields : [])
+      .slice(0, SINAV_LIMITS.maxTutanakFields)
+      .map((f) => ({ name: s(f?.name, 120), value: s(f?.value, 4000) }))
+      .filter((f) => f.name && f.value);
+    return { fields, missing: arr(o.missing, SINAV_LIMITS.maxTutanakFields, 120), note: s(o.note, 400) };
+  }
   if (kind === "explain") {
     return { steps: arr(o.steps, 8), why_wrong: s(o.why_wrong), remember: s(o.remember, 400), practice_question: s(o.practice_question, 800), practice_answer: s(o.practice_answer, 600), note: s(o.note, 400) };
   }
