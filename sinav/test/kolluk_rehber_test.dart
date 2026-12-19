@@ -54,7 +54,8 @@ void main() {
     expect(find.text('Kolluk rehberi'), findsWidgets);
     expect(find.text('Saha kartları'), findsOneWidget);
     expect(find.text('Mevzuat bölümleri'), findsOneWidget);
-    expect(find.textContaining('POMEM'), findsNothing);
+    // POMEM yalnız aday görevinin adında geçer (kullanıcı kararı 2026-12-19).
+    expect(find.textContaining('POMEM').evaluate().every((e) => (e.widget as Text).data == 'POMEM öğrenci adayı'), isTrue);
     // Sınava göre varsayılan rol: Jandarma.
     expect(find.text('Jandarma'), findsWidgets);
 
@@ -115,6 +116,6 @@ void main() {
     await tester.pumpWidget(_app(p, const KollukRehberiScreen(), dark: true));
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
-    expect(find.text('Polis Akademisi adayı'), findsWidgets);
+    expect(find.text('Polis Akademisi öğrenci adayı'), findsWidgets);
   });
 }

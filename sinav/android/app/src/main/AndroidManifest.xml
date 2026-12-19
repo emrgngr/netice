@@ -6,6 +6,8 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <!-- Netice Kolluk sesle tutanak: konuşmayı yazıya çevirme (yalnız kullanıcı mikrofon düğmesine basınca). -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
     <application
         android:label="Netice Sınav"
         android:name="${applicationName}"
@@ -83,6 +85,10 @@
         <!-- Podcast seslendirme: cihazdaki konuşma motoru (Android 11+). -->
         <intent>
             <action android:name="android.intent.action.TTS_SERVICE"/>
+        </intent>
+        <!-- Sesle tutanak: cihazdaki konuşma tanıma hizmeti (Android 11+). -->
+        <intent>
+            <action android:name="android.speech.RecognitionService"/>
         </intent>
         <intent>
             <action android:name="android.intent.action.PROCESS_TEXT"/>

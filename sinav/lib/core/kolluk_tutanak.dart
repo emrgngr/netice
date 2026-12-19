@@ -7,7 +7,9 @@
 library;
 
 import '../l10n/l10n.dart';
+import 'kolluk_resmi_formlar.dart';
 import 'lesson.dart';
+import 'tutanak_belge.dart';
 
 class KollukTutanakSablon {
   final String id;
@@ -24,6 +26,28 @@ class KollukTutanakSablon {
   final List<String> imza;
   final String? kapanis;
 
+  /// Resmî form ise mevzuattaki ek numarası (EK-A, Ek-7…); matbu düzen buna göre çizilir.
+  final String? ek;
+
+  /// "T.C."nin altındaki sabit üst başlık (ör. İÇİŞLERİ BAKANLIĞI). Boşsa
+  /// görevlinin kurum ve birim bilgisi yazılır.
+  final List<String> ust;
+
+  /// Başlığın altındaki ikinci satır (ör. ŞÜPHELİ VE SANIK HAKLARI FORMU).
+  final String? altBaslik;
+
+  /// Alanların bölümleri (resmî formdaki gibi). Boşsa tek tablo.
+  final List<(String, List<String>)> bolumler;
+
+  /// Formun altındaki açıklamalar (resmî formdaki yıldızlı notlar).
+  final List<String> dipnot;
+
+  /// Resmî formun kaynağı: yönetmelik, ek no, Resmî Gazete.
+  final String? kaynak;
+
+  /// Seri numaralı matbu evrak (çıktı, resmî seri numaralı evrakın yerine geçmez).
+  final bool seriNolu;
+
   const KollukTutanakSablon({
     required this.id,
     required this.kategori,
@@ -34,7 +58,56 @@ class KollukTutanakSablon {
     this.govde = const [],
     this.imza = const [],
     this.kapanis,
+    this.ek,
+    this.ust = const [],
+    this.altBaslik,
+    this.bolumler = const [],
+    this.dipnot = const [],
+    this.kaynak,
+    this.seriNolu = false,
   });
+
+  bool get resmi => ek != null;
+
+  /// Metindeki «Alan adı» yer tutucularını değerle (boşsa noktalı yerle) değiştirir.
+  static String yerlestir(String p, Map<String, String> v, {String bos = '……………'}) =>
+      p.replaceAllMapped(RegExp(r'«([^»]+)»'), (m) => (v[m[1]] ?? '').trim().isEmpty ? bos : v[m[1]]!.trim());
+
+  /// Alanlar bölüm bölüm (bölüm yoksa adsız tek bölüm).
+  List<(String, List<String>)> get gruplar {
+    if (bolumler.isEmpty) return [('', alanlar)];
+    final kalan = [for (final a in alanlar) if (!bolumler.any((b) => b.$2.contains(a))) a];
+    return [...bolumler, if (kalan.isNotEmpty) ('', kalan)];
+  }
+
+  /// Alanın değerini alacağı imza satırı adı (bkz. [_imzaAlani]).
+  String? imzaAlani(String rol) => _imzaAlani(rol);
+
+  /// Varsayılan kapanış cümlesi.
+  String get kapanisMetni => kapanis ?? tr('İşbu tutanak olay yerinde/birimde düzenlenmiş, birlikte okunarak imza altına alınmıştır.');
+
+  /// Word ve PDF çıktısının ortak, matbu düzenli belge modeli.
+  /// [kimlik]: görevli bilgileri (kurum, birim).
+  TutanakBelge belge(Map<String, String> v, {Map<String, String> kimlik = const {}}) {
+    final kurum = (kimlik['kurum'] ?? '').trim(), birim = (kimlik['birim'] ?? '').trim();
+    return TutanakBelge(
+      ust: ['T.C.', if (ust.isNotEmpty) ...ust else ...[if (kurum.isNotEmpty) buyuk(kurum), if (birim.isNotEmpty) buyuk(birim)]],
+      ek: ek,
+      baslik: buyuk(ad.replaceAll(RegExp(r'\s*\((?:EK|Ek)[^)]*\)\s*$'), '').split(' – ').first),
+      altBaslik: altBaslik,
+      dayanak: dayanak,
+      bolumler: [
+        for (final (b, al) in gruplar)
+          TBolum(b, [for (final a in al) TSatir(a, (v[a] ?? '').trim(), uzun: uzun.contains(a))]),
+      ],
+      govde: [for (final p in govde) yerlestir(p, v)],
+      kapanis: yerlestir(kapanisMetni, v),
+      imza: [for (final r in imza) (r, _imzaAlani(r) == null ? '' : (v[_imzaAlani(r)!] ?? '').trim())],
+      dipnot: dipnot,
+      kaynak: kaynak,
+      not: ust.isNotEmpty && birim.isNotEmpty ? '${tr('Düzenleyen birim')}: $birim' : null,
+    );
+  }
 
   /// Türkçe büyük harf (i → İ, ı → I).
   static String buyuk(String s) => s.replaceAll('i', 'İ').replaceAll('ı', 'I').toUpperCase();
@@ -63,13 +136,19 @@ class KollukTutanakSablon {
       buyuk(ad),
       if (birim.trim().isNotEmpty) '${tr('Düzenleyen birim')}: ${birim.trim()}',
       '',
-      for (final k in alanlar) '$k: ${a(k)}',
+      if (altBaslik != null) buyuk(altBaslik!),
+      for (final (b, al) in gruplar) ...[
+        if (b.isNotEmpty) ...['', buyuk(b)],
+        for (final k in al) '$k: ${a(k)}',
+      ],
       if (govde.isNotEmpty) '',
-      for (final p in govde) ...[p, ''],
+      for (final p in govde) ...[yerlestir(p, v), ''],
       if (govde.isEmpty) '',
-      kapanis ?? tr('İşbu tutanak olay yerinde/birimde düzenlenmiş, birlikte okunarak imza altına alınmıştır.'),
+      yerlestir(kapanisMetni, v),
       '',
       for (final r in imza) '$r: ${_imzaAlani(r) == null ? '……………' : a(_imzaAlani(r)!)}    ${tr('İmza')}: ……………',
+      if (dipnot.isNotEmpty) '──────────',
+      ...dipnot,
     ].join('\n');
   }
 
@@ -81,8 +160,8 @@ class KollukTutanakSablon {
       if (birim.trim().isNotEmpty) LPara('**${tr('Düzenleyen birim')}:** ${birim.trim()}'),
       LBox(BoxKind.dayanak, '', [LPara(dayanak)], const []),
       for (final k in alanlar) LPara('**$k:** ${a(k)}'),
-      for (final p in govde) LPara(p),
-      LPara(kapanis ?? tr('İşbu tutanak olay yerinde/birimde düzenlenmiş, birlikte okunarak imza altına alınmıştır.')),
+      for (final p in govde) LPara(yerlestir(p, v)),
+      LPara(yerlestir(kapanisMetni, v)),
       if (imza.isNotEmpty)
         LTable([tr('Görevi'), tr('Ad soyad'), tr('İmza')], [
           for (final r in imza) [r, _imzaAlani(r) == null ? '' : (v[_imzaAlani(r)!] ?? '').trim(), '\n\n'],
@@ -107,6 +186,7 @@ String kollukTarihSaat(DateTime d) {
 }
 
 List<String> kollukTutanakKategorileri() => [
+      kollukResmiFormKategorisi(),
       tr('Yakalama ve gözaltı'),
       tr('Arama ve el koyma'),
       tr('Olay yeri ve delil'),
@@ -126,11 +206,12 @@ List<KollukTutanakSablon> kollukTutanaklari() {
   final s = tr('Sonuç ve yapılan işlem'), sv = tr('Bilgi verilen Cumhuriyet savcısı'), hb = tr('Hazır bulunanlar / tanıklar');
   final arac = tr('Araç (plaka, marka, model, renk)'), sur = tr('Sürücü (ad soyad, T.C. kimlik no, belge no)');
   final gorevli = tr('Görevliler'), sahis = tr('İlgili kişi');
-  final kat = kollukTutanakKategorileri();
+  final kat = kollukTutanakKategorileri().sublist(1);
   final gozalti = kat[0], arama = kat[1], olayYeri = kat[2], ifade = kat[3], trafik = kat[4], kamu = kat[5], aile = kat[6], kayip = kat[7], yabanci = kat[8], birim = kat[9];
   final hakBildirimi = tr('Kişiye yakalama nedeni ve kanuni hakları (susma hakkı, müdafi seçme ve yardımından yararlanma, yakınına haber verilmesini isteme, yakalamaya itiraz) derhâl bildirilmiş; şüpheli ve sanık hakları formu verilmiştir.');
   final savciyaBilgi = tr('Olay hakkında Cumhuriyet savcısına bilgi verilmiş, alınan talimat doğrultusunda işlem yapılmıştır.');
   return [
+    ...kollukResmiFormlar(),
     // ----------------------------------------------------------------- Yakalama ve gözaltı
     KollukTutanakSablon(
       id: 'yakalama',

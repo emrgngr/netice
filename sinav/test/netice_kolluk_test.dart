@@ -63,7 +63,8 @@ void main() {
     await tester.pumpWidget(_app(p, const NeticeKollukScreen()));
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('netice-kolluk-hero')), findsOneWidget);
-    expect(find.textContaining('POMEM'), findsNothing);
+    // POMEM yalnız aday görevinin adında geçer (kullanıcı kararı 2026-12-19).
+    expect(find.textContaining('POMEM').evaluate().every((e) => (e.widget as Text).data == 'POMEM öğrenci adayı'), isTrue);
 
     for (final s in kollukGorunenSekmeler) {
       await _sekme(tester, s);

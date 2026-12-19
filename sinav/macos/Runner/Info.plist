@@ -28,5 +28,9 @@
 	<string>MainMenu</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Sesle tutanak: anlattığınızı yazıya çevirmek için mikrofon kullanılır. Ses kaydedilmez.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Sesle tutanak: konuşmanız cihazdaki konuşma tanıma ile yazıya çevrilir.</string>
 </dict>
 </plist>

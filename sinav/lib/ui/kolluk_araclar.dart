@@ -13,9 +13,9 @@ library;
 
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:share_plus/share_plus.dart';
 
 import '../core/kolluk_vaka.dart' show kollukVakalari;
+import '../core/kolluk_ses.dart';
 import '../core/kolluk_tutanak.dart';
 import '../core/lesson.dart';
 import '../core/search.dart' show foldSearch, searchWords;
@@ -23,7 +23,9 @@ import '../l10n/l10n.dart';
 import 'kolluk_vaka_screen.dart';
 import 'kolluk_saha_screen.dart';
 import 'kolluk_senaryo_screen.dart';
+import 'kolluk_sesle_tutanak.dart';
 import 'kolluk_tercuman_screen.dart';
+import 'kolluk_tutanak_cikti.dart';
 import 'pdf_export_sheet.dart';
 import 'scope.dart';
 import 'theme.dart';
@@ -410,7 +412,7 @@ class _KollukTutanakScreenState extends State<KollukTutanakScreen> {
     return Scaffold(
       appBar: AppBar(title: Text(tr('Tutanak taslakları'))),
       body: PageBody(max: 900, children: [
-        Text(tr('{0} tutanak, {1} kategoride. Alanları doldur; taslak kendiliğinden yazılır. Kopyala ya da paylaş; birimindeki resmî şablona aktar.',
+        Text(tr('{0} tutanak, {1} kategoride; mevzuat eklerindeki resmî formlar dahil. Alanları elle ya da sesle doldur; Word (düzenlenebilir) ya da PDF olarak al, paylaş.',
                 [hepsi.length, kollukTutanakKategorileri().length]),
             style: TextStyle(color: c.sub, height: 1.4)),
         const SizedBox(height: 12),
@@ -510,20 +512,70 @@ class _TutanakDetayState extends State<_TutanakDetay> {
     super.initState();
     final kimlik = ProgressScope.read(context).kollukKimlik;
     final gorevli = kollukGorevliSatiri(kimlik);
+    final kurum = [kimlik['kurum'] ?? '', kimlik['birim'] ?? ''].where((x) => x.trim().isNotEmpty).join(' / ');
     for (final a in widget.t.alanlar) {
-      if (a == tr('Tarih ve saat')) {
+      if (a == tr('Tarih ve saat') || a == tr('Tarih/saat')) {
         ctrl[a]!.text = kollukTarihSaat(DateTime.now());
-      } else if (gorevli.isNotEmpty && (a.startsWith(tr('Görevliler')) || a == tr('Devreden') || a == tr('Zimmet veren') || a == tr('Teslim eden'))) {
+      } else if (a == tr('Tarih')) {
+        ctrl[a]!.text = kollukTarihSaat(DateTime.now()).split(' ').first;
+      } else if (kurum.isNotEmpty && (a == tr('Tanzim eden kuruluş') || a == tr('Belgeyi geri alan kuruluş'))) {
+        ctrl[a]!.text = kurum;
+      } else if (gorevli.isNotEmpty &&
+          (a.startsWith(tr('Görevliler')) || a.startsWith(tr('Görevli (')) || a.startsWith(tr('Tutanağı düzenleyen')) || a.startsWith(tr('Düzenleyen görevli')) || a == tr('Devreden') || a == tr('Zimmet veren') || a == tr('Teslim eden'))) {
         ctrl[a]!.text = gorevli;
       } else if (_sonOlay[a] case final v? when v.isNotEmpty) {
         ctrl[a]!.text = v;
         _alinan.add(a);
       }
     }
+    SesliYazim.instance.addListener(_sesDinle);
+  }
+
+  /// Alan mikrofonu: dinleme başlarken alandaki metin; konuşulan bunun sonuna eklenir.
+  String _taban = '';
+
+  void _sesDinle() {
+    final y = SesliYazim.instance;
+    final c = ctrl[y.hedef];
+    if (c == null || !mounted) return;
+    c.text = [_taban, y.metin].where((x) => x.trim().isNotEmpty).join(' ');
+    setState(() {});
+  }
+
+  Future<void> _alanMik(String a) async {
+    final y = SesliYazim.instance;
+    if (y.aktif && y.hedef == a) {
+      await y.bitir();
+      return;
+    }
+    if (y.aktif) await y.bitir();
+    _taban = ctrl[a]!.text.trim();
+    if (!await y.basla(a) && mounted) sesHatasiGoster(context);
+  }
+
+  Future<void> _sesleDoldur() async {
+    if (SesliYazim.instance.aktif) await SesliYazim.instance.bitir();
+    if (!mounted) return;
+    final r = await sesleTutanakDoldur(context, widget.t, {for (final e in ctrl.entries) e.key: e.value.text});
+    if (r == null || !mounted) return;
+    for (final e in r.entries) {
+      ctrl[e.key]?.text = e.value;
+    }
+    setState(() {});
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('{0} alan dolduruldu. İmzadan önce kontrol et.', [r.length]))));
+  }
+
+  Map<String, String> get _degerler => {for (final e in ctrl.entries) e.key: e.value.text};
+
+  void _cikti() {
+    final kimlik = ProgressScope.read(context).kollukKimlik;
+    tutanakCiktiAl(context, widget.t.belge(_degerler, kimlik: kimlik), widget.t.metin(_degerler, birim: kimlik['birim'] ?? ''));
   }
 
   @override
   void dispose() {
+    SesliYazim.instance.removeListener(_sesDinle);
+    if (ctrl.containsKey(SesliYazim.instance.hedef)) SesliYazim.instance.bitir();
     for (final e in ctrl.entries) {
       if (_tasinanAlanlar().contains(e.key) && e.value.text.trim().isNotEmpty) _sonOlay[e.key] = e.value.text.trim();
     }
@@ -555,15 +607,7 @@ class _TutanakDetayState extends State<_TutanakDetay> {
           },
           icon: const Icon(Icons.copy_rounded),
         ),
-        IconButton(tooltip: tr('Paylaş'), onPressed: () => SharePlus.instance.share(ShareParams(text: metin)), icon: const Icon(Icons.ios_share_rounded)),
-        PdfButton(
-          onPressed: () => PdfExport.document(
-            context,
-            KollukTutanakSablon.buyuk(widget.t.ad),
-            widget.t.pdfBloklari({for (final e in ctrl.entries) e.key: e.value.text}, birim: ProgressScope.read(context).kollukKimlik['birim'] ?? ''),
-            subtitle: widget.t.kategori,
-          ),
-        ),
+        IconButton(key: const ValueKey('tutanak-cikti'), tooltip: tr('Çıktı al ve paylaş (Word, PDF)'), onPressed: _cikti, icon: const Icon(Icons.ios_share_rounded)),
       ]),
       body: PageBody(max: 900, children: [
         Row(children: [
@@ -571,6 +615,30 @@ class _TutanakDetayState extends State<_TutanakDetay> {
           const SizedBox(width: 6),
           Expanded(child: Text(widget.t.dayanak, style: TextStyle(color: c.accInk, fontWeight: FontWeight.w700, fontSize: 13))),
         ]),
+        if (widget.t.resmi) ...[
+          const SizedBox(height: 10),
+          SCard(
+            key: const ValueKey('tutanak-resmi'),
+            padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
+            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Icon(Icons.verified_outlined, color: c.accInk, size: 20),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(tr('Resmî form: {0}', [widget.t.ek!]), style: TextStyle(color: c.ink, fontWeight: FontWeight.w900)),
+                  if (widget.t.kaynak != null) Text(widget.t.kaynak!, style: TextStyle(color: c.sub, fontSize: 12, height: 1.35)),
+                  if (widget.t.seriNolu)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 4),
+                      child: Text(tr('Seri numaralı matbu evraktır; çıktı taslak ve kontrol içindir.'), style: TextStyle(color: c.bad, fontSize: 12, fontWeight: FontWeight.w700, height: 1.35)),
+                    ),
+                ]),
+              ),
+            ]),
+          ),
+        ],
+        const SizedBox(height: 12),
+        SesleDoldurKarti(onTap: _sesleDoldur),
         const SizedBox(height: 12),
         if (_alinan.isNotEmpty)
           Padding(
@@ -590,19 +658,35 @@ class _TutanakDetayState extends State<_TutanakDetay> {
               ]),
             ),
           ),
-        for (final a in widget.t.alanlar)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: TextField(
-              controller: ctrl[a],
-              onChanged: (_) => setState(() {}),
-              minLines: 1,
-              maxLines: widget.t.uzun.contains(a) ? 5 : 1,
-              decoration: InputDecoration(labelText: a),
+        for (final (b, al) in widget.t.gruplar) ...[
+          if (b.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4, bottom: 8), child: Text(b, style: TextStyle(color: c.accInk, fontWeight: FontWeight.w900, fontSize: 13.5))),
+          for (final a in al)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 10),
+              child: TextField(
+                key: ValueKey('alan-$a'),
+                controller: ctrl[a],
+                onChanged: (_) => setState(() {}),
+                minLines: widget.t.uzun.contains(a) ? 2 : 1,
+                maxLines: widget.t.uzun.contains(a) ? 8 : 2,
+                decoration: InputDecoration(labelText: a, suffixIcon: AlanMikrofonu(alan: a, onTap: () => _alanMik(a))),
+              ),
             ),
-          ),
+        ],
+        const SizedBox(height: 4),
+        FilledButton.icon(
+          key: const ValueKey('tutanak-cikti-alt'),
+          style: FilledButton.styleFrom(backgroundColor: c.btn, foregroundColor: Colors.white, padding: const EdgeInsets.symmetric(vertical: 14)),
+          onPressed: _cikti,
+          icon: const Icon(Icons.description_rounded),
+          label: Text(tr('Word / PDF çıktı al ve paylaş'), style: const TextStyle(fontWeight: FontWeight.w800)),
+        ),
         SectionTitle(tr('Taslak')),
-        SCard(child: SelectableText(metin, style: TextStyle(color: c.ink, height: 1.5, fontSize: 13.5))),
+        Container(
+          padding: const EdgeInsets.all(16),
+          decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(8), border: Border.all(color: c.line)),
+          child: SelectableText(metin, style: const TextStyle(color: Color(0xFF111111), height: 1.5, fontSize: 13.5, fontFamily: 'PTSerif')),
+        ),
       ]),
     );
   }
@@ -645,7 +729,13 @@ class KollukKimlikKarti extends StatelessWidget {
 /// Görevli bilgilerini düzenleme penceresi (yalnız cihazda kalır).
 Future<void> kollukKimlikDuzenle(BuildContext context) async {
   final p = ProgressScope.read(context);
-  final alanlar = [('ad', tr('Ad soyad')), ('rutbe', tr('Rütbe / unvan')), ('sicil', tr('Sicil no')), ('birim', tr('Birim (şube, karakol, komutanlık)'))];
+  final alanlar = [
+    ('ad', tr('Ad soyad')),
+    ('rutbe', tr('Rütbe / unvan')),
+    ('sicil', tr('Sicil no')),
+    ('kurum', tr('Kurum (ör. Ankara İl Emniyet Müdürlüğü, İl Jandarma Komutanlığı)')),
+    ('birim', tr('Birim (şube, karakol, komutanlık)')),
+  ];
   final ctrl = {for (final (k, _) in alanlar) k: TextEditingController(text: p.kollukKimlik[k] ?? '')};
   final ok = await showDialog<bool>(
     context: context,
@@ -658,7 +748,7 @@ Future<void> kollukKimlikDuzenle(BuildContext context) async {
               padding: const EdgeInsets.only(bottom: 8),
               child: TextField(key: ValueKey('kimlik-$k'), controller: ctrl[k], decoration: InputDecoration(labelText: ad)),
             ),
-          Text(tr('Bu bilgiler yalnız cihazında kalır; tutanaklarda görevli ve birim satırlarına yazılır.'),
+          Text(tr('Bu bilgiler yalnız cihazında kalır; tutanaklarda görevli satırına, Word ve PDF çıktısında T.C.\'nin altındaki kurum başlığına yazılır.'),
               style: TextStyle(color: ctx.c.sub, fontSize: 12, height: 1.35)),
         ]),
       ),
