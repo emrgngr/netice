@@ -36,7 +36,6 @@ import 'pdf_export_sheet.dart';
 import 'pro_deger_ui.dart';
 import 'pro_screen.dart';
 import 'question_bank_screen.dart';
-import 'quiz_screen.dart';
 import 'scope.dart';
 import 'security_screen.dart';
 import 'theme.dart';
@@ -758,14 +757,14 @@ class _SinavimState extends State<_Sinavim> {
           key: const ValueKey('ksinav-prova'),
           icon: Icons.timer_outlined,
           title: tr('Sınav provası'),
-          text: tr('{0} soru, {1} dakika; bu sınavın bütün derslerinden', [e.questionCount, e.minutes]),
-          onTap: () => kollukQuiz(context, tr('{0}: sınav provası', [tr(e.name)]), kollukKarma(n.konular, e.questionCount), mode: QuizMode.exam, timeLimit: e.minutes * 60),
+          text: tr('{0} soru, {1} dakika (soru sayısını değiştirebilirsin); bu sınavın bütün derslerinden', [e.questionCount, e.minutes]),
+          onTap: () => kollukKarmaSec(context, tr('{0}: sınav provası', [tr(e.name)]), n.konular, varsayilan: e.questionCount, dakikaSoruBasi: e.minutes / e.questionCount),
         ),
         FeatureTile(
           icon: Icons.shuffle_rounded,
           title: tr('Karma test'),
-          text: tr('20 soru; her sorudan sonra açıklama'),
-          onTap: () => kollukQuiz(context, tr('{0}: karma test', [tr(e.name)]), kollukKarma(n.konular, 20)),
+          text: tr('Soru sayısını sen seç; her sorudan sonra açıklama'),
+          onTap: () => kollukKarmaSec(context, tr('{0}: karma test', [tr(e.name)]), n.konular),
         ),
         FeatureTile(
           key: const ValueKey('ksinav-banka'),
@@ -825,8 +824,8 @@ class _SinavimState extends State<_Sinavim> {
                 style: TextStyle(color: c.sub, fontSize: 12.5)),
             onTap: () => _push(context, KollukDersScreen(subject: s)),
             trailing: TextButton(
-              onPressed: () => kollukQuiz(context, dersKisaAdi(s), kollukKarma(s.topics, 20)),
-              child: Text(tr('20 soru')),
+              onPressed: () => kollukKarmaSec(context, dersKisaAdi(s), s.topics),
+              child: Text(tr('Test çöz')),
             ),
           ),
         ),
@@ -866,34 +865,34 @@ class _Soru extends StatelessWidget {
         FeatureTile(
           icon: Icons.shuffle_rounded,
           title: tr('Karma kolluk testi'),
-          text: tr('Tüm mevzuattan 20 soru; her sorudan sonra açıklama'),
-          onTap: () => kollukQuiz(context, tr('Karma kolluk testi'), kollukKarma(kollukMevzuatKonulari, 20)),
+          text: tr('Tüm mevzuattan; soru sayısını sen seç, her sorudan sonra açıklama'),
+          onTap: () => kollukKarmaSec(context, tr('Karma kolluk testi'), kollukMevzuatKonulari),
         ),
         FeatureTile(
           icon: Icons.timer_outlined,
           title: tr('Kolluk sınav provası'),
-          text: tr('50 soru, 60 dakika; sonuçta net ve konu konu analiz'),
-          onTap: () => kollukQuiz(context, tr('Kolluk sınav provası'), kollukKarma(kollukMevzuatKonulari, 50), mode: QuizMode.exam, timeLimit: 60 * 60),
+          text: tr('Varsayılan 50 soru, 60 dakika; soru sayısını sen seç, sonuçta net ve konu konu analiz'),
+          onTap: () => kollukKarmaSec(context, tr('Kolluk sınav provası'), kollukMevzuatKonulari, varsayilan: 50, dakikaSoruBasi: 1.2),
         ),
         FeatureTile(
           icon: rolSimge(rol.id),
           title: tr('{0}: prova', [rolAdi(rol.id)]),
           text: tr('Görev yolundaki konulardan 50 soru, 60 dakika'),
-          onTap: () => kollukQuiz(context, tr('{0}: sınav provası', [rolAdi(rol.id)]), kollukKarma(rol.tumKonular, 50), mode: QuizMode.exam, timeLimit: 60 * 60),
+          onTap: () => kollukKarmaSec(context, tr('{0}: sınav provası', [rolAdi(rol.id)]), rol.tumKonular, varsayilan: 50, dakikaSoruBasi: 1.2),
         ),
         FeatureTile(
           key: const ValueKey('kanun-no-testi'),
           icon: Icons.pin_outlined,
           title: tr('Kanun numarası testi'),
           text: tr('Sayıdan kanunu, kanundan sayıyı bul: {0} kanun', [numarali.length]),
-          onTap: () => kollukQuiz(context, tr('Kanun numarası testi'), kanunNumarasiTesti(numarali, 20)),
+          onTap: () => kollukTestSec(context, title: tr('Kanun numarası testi'), enFazla: numarali.length < 4 ? 0 : numarali.length, uret: (n) => kanunNumarasiTesti(numarali, n)),
         ),
         FeatureTile(
           key: const ValueKey('sozluk-testi'),
           icon: Icons.translate_rounded,
           title: tr('Sözlük testi'),
-          text: tr('Tanımı oku, kavramı bul: 20 soru'),
-          onTap: () => kollukQuiz(context, tr('Sözlük testi'), kollukSozlukTesti(20)),
+          text: tr('Tanımı oku, kavramı bul; soru sayısını sen seç'),
+          onTap: () => kollukTestSec(context, title: tr('Sözlük testi'), enFazla: kollukSozluk.length, uret: kollukSozlukTesti),
         ),
         FeatureTile(
           key: const ValueKey('kolluk-soru-pdf'),
@@ -930,8 +929,8 @@ class _Soru extends StatelessWidget {
                   icon: Icon(Icons.picture_as_pdf_outlined, color: c.accInk),
                 ),
                 TextButton(
-                  onPressed: () => kollukQuiz(context, dersKisaAdi(s), kollukKarma(s.topics, 20)),
-                  child: Text(tr('20 soru')),
+                  onPressed: () => kollukKarmaSec(context, dersKisaAdi(s), s.topics),
+                  child: Text(tr('Test çöz')),
                 ),
               ]),
             ),
@@ -979,7 +978,7 @@ class _SozlukState extends State<_Sozluk> {
         const SizedBox(width: 10),
         Expanded(
           child: OutlinedButton.icon(
-            onPressed: () => kollukQuiz(context, tr('Sözlük testi'), kollukSozlukTesti(20, alan: _alan)),
+            onPressed: () => kollukTestSec(context, title: tr('Sözlük testi'), enFazla: kollukSozluk.where((t) => _alan == null || t.alan == _alan).length, uret: (n) => kollukSozlukTesti(n, alan: _alan)),
             icon: const Icon(Icons.quiz_outlined),
             label: Text(tr('Sözlük testi')),
           ),

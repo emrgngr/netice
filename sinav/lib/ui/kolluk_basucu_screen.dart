@@ -222,7 +222,7 @@ class TeskilatDetayScreen extends StatelessWidget {
             ),
           if (yanlislar.length >= 4)
             OutlinedButton.icon(
-              onPressed: () => kollukQuiz(context, tr('Doğru mu, yanlış mı?'), yanlisTesti(min(20, yanlislar.length), teskilat: t.id)),
+              onPressed: () => kollukTestSec(context, title: tr('Doğru mu, yanlış mı?'), enFazla: yanlislar.length, uret: (n) => yanlisTesti(n, teskilat: t.id)),
               icon: const Icon(Icons.quiz_outlined),
               label: Text(tr('Doğru mu, yanlış mı? testi')),
             ),
@@ -430,7 +430,7 @@ class _KollukHatalarSekmesiState extends State<KollukHatalarSekmesi> {
         const SizedBox(width: 10),
         Expanded(
           child: OutlinedButton.icon(
-            onPressed: () => kollukQuiz(context, tr('Doğru mu, yanlış mı?'), yanlisTesti(20, teskilat: _teskilat)),
+            onPressed: () => kollukTestSec(context, title: tr('Doğru mu, yanlış mı?'), enFazla: yanlisBilinenler.where((y) => y.ilgili(_teskilat)).length, uret: (n) => yanlisTesti(n, teskilat: _teskilat)),
             icon: const Icon(Icons.quiz_outlined),
             label: Text(tr('Doğru mu, yanlış mı?')),
           ),
