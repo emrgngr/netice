@@ -17,8 +17,8 @@ Bulgarca	885	d
 Sırpça	884	d
 Boşnakça	883	d
 Arnavutça	883	d
+Fizik	882	d
 Coğrafya	881	d
-Fizik	881	d
 İstatistik	880	d
 Ukraynaca	880	d
 Almanca	874	d
@@ -42,7 +42,7 @@ Biyoloji	820	d
 Fen Bilimleri	795	d
 Rusça	777	d
 Çocuk Edebiyatı	773	d
-Basınç	753	k
+Basınç	755	k
 Uluslararası İlişkiler	725	d
 Paragraf	716	k
 Analiz	710	k
@@ -290,13 +290,13 @@ Yer ve Gök Bilimleri	600	d
 Grupla Psikolojik Danışma	597	k
 III	592	i
 sayılı	589	i
+Basit Harmonik Hareket	589	k
 Türk Müziği	584	k
 Rehberlik ve Psikolojik Danışma	583	k
 Karayolları Trafik Yönetmeliği	582	k
 Yazım ve noktalama	579	k
 Kesirler	578	k
 Trafik kuralları	576	k
-Basit Harmonik Hareket	576	k
 Elektriklenme	574	k
 Danimarkaca ↔ Türkçe çeviri cümleleri	572	k
 Doğal Sayılar	570	k
@@ -328,12 +328,12 @@ polis	532	i
 verilir	529	i
 kolluk	529	i
 para	529	i
-Tazminat	527	h
 olması	527	i
+Tazminat	527	h
 güvenlik	526	i
 karar	526	i
+kaç	525	i
 Kimyasal Denge	525	k
-kaç	524	i
 uygun	524	i
 Kuvvet ve Hareket	523	k
 Öğrenme Psikolojisi	522	k
@@ -378,8 +378,8 @@ suç	502	i
 jandarma	501	i
 kişi	501	i
 Türk Ceza Kanunu: kolluğu ilgilendiren hükümler (5237)	501	k
-kamu	501	i
 birlikte	501	i
+kamu	501	i
 Ceza Muhakemesi Kanunu: soruşturma ve koruma tedbirleri (5271)	501	k
 Kabahatler Kanunu (5326)	500	k
 Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun (5275)	500	k
@@ -476,17 +476,17 @@ Halkla İlişkiler, İletişim ve Stres Yönetimi	475	k
 yol	475	i
 Özel Güvenlik Hizmetleri Kanunu (5188)	475	k
 Uyuşturucu Maddelerin Murakabesi Hakkında Kanun (2313)	475	k
+küçük	475	i
 Kişilik Kuramları	475	k
 kendiliğinden	474	i
-küçük	474	i
 Üslü Sayılar	474	k
 fiil	474	i
 Karmaşık Sayılar	474	k
 Limit ve Süreklilik	474	k
 Türevin Uygulamaları	474	k
+dört	474	i
 istemektedir	474	i
 sayılı Kanun’a	474	i
-dört	474	i
 Türkiye'nin Coğrafi Konumu	474	k
 Temel hak ve ödevler	474	k
 Askeralma Kanunu (7179)	473	k
@@ -497,8 +497,8 @@ dışında	473	i
 Türk Silahlı Kuvvetleri Personel Kanunu (926)	472	k
 Askerî Ceza Kanunu (1632)	472	k
 altı	472	i
-Uygulamalı Davranış Analizi	472	k
 vardır	472	i
+Uygulamalı Davranış Analizi	472	k
 Elektrik ve Manyetizma	472	k
 olay	472	i
 İçişleri	472	i
@@ -513,7 +513,7 @@ vermek	470	i
 Çarşı ve Mahalle Bekçileri Kanunu (7245)	470	k
 Felsefe Tarihi	469	k
 alır	469	i
-not	468	i
+not	469	i
 kimlik	468	i
 İnsan Ticaretiyle Mücadele Yönetmeliği	468	k
 Yargılama	468	h
@@ -524,21 +524,21 @@ Kimlik Bildirme Kanunu (1774)	468	k
 silah	468	i
 devlet	467	i
 aile	467	i
+arasındaki	467	i
 yardım	467	i
 hizmet	467	i
 teslim	467	i
 devam	467	i
 koruma	467	i
 KBRN, Yangın-Afet Güvenliği ve Sahada İlk Yardım	467	k
-arasındaki	467	i
 kez	467	i
 Çocuklar	467	h
 Sivil Savunma Kanunu (7126) ve AFAD (5902)	467	k
 Jandarma ve Sahil Güvenlik Akademisi Eğitim-Öğretim Yönetmeliği	467	k
 yapılabilir	467	i
 cümlesinin	466	i
-Sahil Güvenlik Komutanlığı Kanunu (2692)	466	k
 ağır	466	i
+Sahil Güvenlik Komutanlığı Kanunu (2692)	466	k
 Afet, Kriz ve Olay Yeri Yönetimi	466	k
 ifade	466	i
 üzerine	465	i
@@ -557,9 +557,9 @@ amiri	462	i
 yapan	462	i
 Bilgi Edinme Hakkı Kanunu (4982)	462	k
 hakkı	462	i
+hemen	462	i
 Modals	462	k
 durum	462	i
-hemen	461	i
 Tütün Ürünlerinin Zararlarının Önlenmesi Kanunu (4207)	461	k
 hâlinde	461	i
 sınır	461	i
@@ -585,8 +585,8 @@ Soruşturma izni	457	h
 Taşınmaz Mal Zilyetliğine Tecavüzün Önlenmesi (3091)	457	k
 fark	457	i
 hiçbir şekilde	457	i
-uygulama	457	i
 istiyor	457	i
+uygulama	457	i
 almak	457	i
 ayrı	456	i
 Nüfus Hizmetleri Kanunu (5490)	456	k
@@ -596,12 +596,12 @@ Dilekçe Hakkının Kullanılmasına Dair Kanun (3071)	456	k
 Reading Comprehension	456	k
 kontrol	455	i
 mahkeme	455	i
+hava	455	i
 hâkim	455	i
-hava	454	i
 Karayolu Taşıma Kanunu (4925)	454	k
+serbest	454	i
 savunma	454	i
 Polis Yüksek Öğretim Kanunu (4652)	454	k
-serbest	454	i
 üye	454	i
 Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanun (6222)	454	k
 Emniyet Hizmetleri Sınıfı Rütbe Terfileri Yönetmeliği	453	k
@@ -653,20 +653,20 @@ Polinomlar	450	k
 Üstel ve Logaritmik Fonksiyonlar	450	k
 Diziler ve Seriler	450	k
 Maliyet Muhasebesi	450	k
-yok	449	i
+yok	450	i
 Nakdi Tazminat ve Aylık Bağlanması Kanunu (2330)	449	k
 Pasaport Kanunu (5682)	449	k
+toplam	449	i
 Küçükleri Muzır Neşriyattan Koruma Kanunu (1117) ve Müstehcenlik	449	k
 idare	449	i
 yıl hapis	449	i
 Kollukla İlgili Cumhurbaşkanlığı Genelgeleri	449	k
-toplam	449	i
 Terörizmin Finansmanının Önlenmesi Hakkında Kanun (6415)	449	k
 Emniyet Teşkilatı Sağlık Şartları Yönetmeliği	449	k
 Polis Memuru ve Komiser Yardımcısı Atama Sınavı Yönetmeliği	448	k
 başına	448	i
-Olağanüstü Hal Kanunu (2935)	448	k
 üzerinde	448	i
+Olağanüstü Hal Kanunu (2935)	448	k
 Kaçakçılıkla Mücadele Kanunu (5607)	448	k
 Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik	448	k
 bulunduğu	448	i
@@ -674,16 +674,16 @@ oluşur	448	i
 alt	448	i
 zorundadır	448	i
 yapmak	448	i
-geç	447	i
+geç	448	i
 yeri	447	i
 itiraz	447	i
 kim	447	i
 kurum	447	i
 ortak	447	i
+var	447	i
 Kişisel Verilerin Korunması Kanunu (6698) ve kişisel veri suçları	447	k
 Türk Silahlı Kuvvetleri İç Hizmet Yönetmeliği	447	k
 yapılması	447	i
-var	447	i
 üzere	447	i
 belgesi	447	i
 Polis Akademisi İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği	447	k
@@ -694,8 +694,8 @@ Jandarma Teşkilat, Görev ve Yetkileri Yönetmeliği	447	k
 cümlelerin	447	i
 Memurların Yargılanması: Soruşturma İzni (4483)	446	k
 Kolluk Gözetim Komisyonu Kanununun Uygulanmasına Dair Yönetmelik	446	k
-Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelik	446	k
 yapar	446	i
+Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelik	446	k
 dil	446	i
 çalışma	446	i
 Askerî Disiplin, Değerler ve Etik	446	k
@@ -711,8 +711,8 @@ belge	445	i
 Türk Silahlı Kuvvetleri Disiplin Kanunu (6413)	445	k
 Suç Gelirlerinin Aklanmasının Önlenmesi (5549) ve aklama suçu	445	k
 yapması	445	i
-madde	445	i
 birinci	445	i
+madde	445	i
 dava	444	i
 you	444	i
 Uzman Erbaş Kanunu (3269)	444	k
@@ -721,8 +721,8 @@ kesin	444	i
 personel	444	i
 Rütbeler ve Askerî Hiyerarşi	444	k
 zorunlu	444	i
-EBOB ve EKOK	444	k
 ders	444	i
+EBOB ve EKOK	444	k
 Hanım	443	i
 Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Yönetmeliği	443	k
 Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu (2565)	443	k
@@ -738,11 +738,12 @@ has	441	i
 uzman	441	i
 les	441	i
 die	441	i
+dış	441	i
 derece	440	i
 Cumhurbaşkanı	440	i
 emniyet müdürü	440	i
-dış	440	i
 düşük	440	i
+yaklaşık	440	i
 sulh	440	i
 okuma	440	i
 kendisine	440	i
@@ -750,13 +751,12 @@ hapis cezası	440	i
 der	440	i
 etmiştir	439	i
 Gizlilik	439	h
-yaklaşık	439	i
 hâlde	439	i
+eşit	439	i
 amacıyla	439	i
 sınav	439	i
 nedeni	438	i
 Sahil	438	i
-eşit	438	i
 gösterir	438	i
 cümlesinin Türkçe karşılığı	438	i
 askerlik	438	i
@@ -771,15 +771,15 @@ emir	437	i
 uluslararası	437	i
 cezası verilir	436	i
 sahibi	436	i
-vergi	436	i
 değeri	436	i
+vergi	436	i
+hareket	436	i
 yaş	436	i
 komutanı	436	i
 Türkiye'nin İklimi ve Bitki Örtüsü	436	k
 Yürütme (Cumhurbaşkanı)	436	k
 karar verir	436	i
 aykırı	436	i
-hareket	435	i
 kapsamında	435	i
 veren	435	i
 edilmiştir	435	i
@@ -789,14 +789,15 @@ cevap	435	i
 ilan	435	i
 iptal	435	i
 657 sayılı	435	i
+boyunca	435	i
 sayılı Kanuna	435	i
 ses	435	i
-ardından	434	i
+yaptığı	435	i
+ardından	435	i
 only	434	i
-boyunca	434	i
 önemli	434	i
+sabit	434	i
 Anayasa	434	i
-yaptığı	434	i
 verilebilir	434	i
 tedavi	434	i
 davranış	434	i
@@ -805,14 +806,13 @@ mal	433	i
 sivil	433	i
 Korece ↔ Türkçe çeviri cümleleri	433	k
 çalışan	433	i
-sabit	433	i
 infaz	433	i
 Emniyet Genel	433	i
 adli para cezası	433	i
 yeterlidir	433	i
 zarar	433	i
-siyasi	433	i
 alınan	433	i
+siyasi	433	i
 one	433	i
 adli para	432	i
 kullanılan	432	i
@@ -849,50 +849,50 @@ Sağlık, Güvenlik, Çocuk Hakları, Kaynaştırma ve Çocuk Edebiyatı	431	k
 Özel Eğitimin Temelleri	431	k
 Özel Eğitimde Öğretim Yöntemleri	431	k
 sağlamak	431	i
-Çalgı Bilgisi, Orkestra-Koro ve Müzik Formları	430	k
 diyor	430	i
+Çalgı Bilgisi, Orkestra-Koro ve Müzik Formları	430	k
 etkisi	430	i
-grup	430	i
 elde	430	i
+grup	430	i
 oluşan	430	i
+kuvvet	430	i
 Sanatın Elemanları, Tasarım İlkeleri ve Renk Kuramı	430	k
 Batı Sanatı Tarihi: Tarih Öncesinden Çağdaş Sanata	430	k
 Türk ve İslam Sanatları ile Türk Resim Sanatı	430	k
 Sanat Teknikleri, Malzemeler ve Sanat Felsefesi	430	k
 Görsel Sanatlar Eğitimi ve Öğretimi	430	k
 Görev alanı	430	h
-ana	430	i
 olabilir	430	i
+ana	430	i
 than	430	i
-İslam Tarihi ve Medeniyeti	429	k
 yaklaşım	429	i
+İslam Tarihi ve Medeniyeti	429	k
 amir	429	i
 sol	429	i
 boşluğa	429	i
-kuvvet	429	i
+bağımsız	429	i
 about	429	i
 Kaynaştırma, Erken Eğitim ve Aile	429	k
 sürücü	429	i
 ikamet	429	i
-bağımsız	429	i
+doğal	429	i
 ticaret	429	i
 Tarih Bilimine Giriş ve İlk Çağ Uygarlıkları	429	k
-doğal	429	i
+normal	428	i
 Atatürk Dönemi İç Politika: Çok Partili Hayat Denemeleri ve İsyanlar	428	k
 Çağdaş Türk ve Dünya Tarihi	428	k
-normal	428	i
 memur	428	i
 Osmanlı	428	i
 seçim	428	i
 alınması	428	i
 olmadan	428	i
+içi	428	i
 Felsefe Disiplinleri	428	k
 Kolluğa teslim	428	h
 Sınav komisyonu	428	h
 yönetim	427	i
-içi	427	i
-Astsubay	427	i
 ettiği	427	i
+Astsubay	427	i
 esas	427	i
 para cezası verilir	427	i
 cümle	427	i
@@ -942,14 +942,14 @@ Anlatım bozuklukları	425	k
 Sözcükte Anlam	425	k
 Sözcük türleri ve yapı	425	k
 bildirilir	425	i
+üçüncü	425	i
 düzenleme	425	i
 kural	425	i
-üçüncü	425	i
 ilçe emniyet	425	i
+birim	425	i
 talebi	425	i
 Cumhuriyet savcısı	424	i
 uygulanmaz	424	i
-birim	424	i
 IELTS Writing Task 2: essays and assessment criteria	424	k
 IELTS Speaking: Parts 1–3, strategies and model answers	424	k
 Vocabulary and grammar for IELTS: collocations, word families, complex sentences	424	k
@@ -968,28 +968,28 @@ Speaking: Listen and Repeat, interviews and pronunciation	424	k
 Structure and Written Expression: grammar for TOEFL	424	k
 giriş	424	i
 bulunması	424	i
+hızlı	424	i
 İdare (merkezî ve yerel yönetim)	424	k
 gizli	424	i
 verdiği	424	i
-hızlı	423	i
 şiddet	423	i
 sağ	423	i
-sık	423	i
 aldığı	423	i
+sık	423	i
 yönelik	423	i
+artar	423	i
 erken	423	i
+yapılamaz	423	i
 Sosyal Bilgiler Programı, Beceri-Değer Öğretimi ve Yöntemler	423	k
 Tarih, Coğrafya ve Vatandaşlık Öğretimi; Harita, Grafik ve Ölçme	423	k
 Türkçe Öğretim Programı, Yaklaşımlar ve Ölçme	423	k
 Dil Becerilerinin Öğretimi ve Çocuk Edebiyatı	423	k
 gösteren	423	i
-yapılamaz	423	i
 şartı	423	i
-artar	423	i
 kara	423	i
 türü	422	i
-yarı	422	i
 yüzde	422	i
+yarı	422	i
 kitap	422	i
 Matematik Eğitimi Kuramları ve Yaklaşımları (Lise)	422	k
 Lise Matematiğinde Kavram Yanılgıları ve Öğretimi	422	k
@@ -1024,6 +1024,7 @@ Kimya Öğretiminde Yaklaşımlar, Laboratuvar ve Modeller	421	k
 Kimyada Kavram Yanılgıları ve Giderme Yolları	421	k
 Kelime ve kalıp ifadeler	421	k
 Müzik Eğitimi ve Öğretimi	421	k
+yere	421	i
 Almanca Dil Bilimi: Ses, Biçim, Söz Dizimi, Anlam ve Tarih	421	k
 Alman Edebiyatı: Dönemler, Akımlar, Yazar-Eser ve Metin Çözümleme	421	k
 Yabancı Dil Olarak Almanca Öğretimi: Yöntemler, Beceriler, GER ve Ölçme	421	k
@@ -1036,13 +1037,13 @@ Gramer: partiküller, fiil biçimleri, sıfatlar	421	k
 Kelime bilgisi, kanji ve kalıp ifadeler	421	k
 Kelime bilgisi: Nomen-Verb-Verbindungen, Präpositionalverben, akademik kelimeler	421	k
 Kelime Bilgisi: Akademik Sözcükler, Deyimler, Fiil + Edat ve Faux Amis	421	k
-yere	421	i
 alma	421	i
 Ortaokul Fen Konularında Kavram Yanılgıları ve Kavramsal Değişim	421	k
 İlgi zamiri, bağlaçlar, kelime ve çeviri	421	k
 Artikeller, edatlar ve zamirler	421	k
 Fen Bilimleri: Akademik Terim ve Alan Metinleri (YÖKDİL Fen)	421	k
 Sağlık Bilimleri: Tıbbi Terminoloji ve Klinik Metinler (YÖKDİL Sağlık)	421	k
+hızla	421	i
 Adalet	420	i
 sayı	420	i
 Fiil: mâzî, muzâri, nasb, cezm, edilgen	420	k
@@ -1053,6 +1054,7 @@ PTE Speaking & Writing: all task types, scoring and strategies	420	k
 Cloze, cümle tamamlama, paragraf ve okuma parçaları	420	k
 Prepositions and Prepositional Phrases (Edatlar ve Edat Öbekleri)	420	k
 Sosyal Bilimler: Kavramlar ve Alan Metinleri (YÖKDİL Sosyal)	420	k
+olduğuna	420	i
 yapabilir	420	i
 kaydı	420	i
 Artikel, haller ve edatlar	420	k
@@ -1078,7 +1080,7 @@ Cloze, cümle tamamlama, paragraf ve okuma (YDS Gürcüce)	420	k
 YDS Sırpça: ileri dil bilgisi ve akademik kelime	420	k
 YDS Ukraynaca: cloze, cümle tamamlama, paragraf ve okuma	420	k
 many	420	i
-olduğuna	420	i
+hangisinin	420	i
 öğrenme	420	i
 Biyoloji Öğretiminde Yaklaşımlar, Arazi, Mikroskop ve Biyoetik	420	k
 Biyolojide Kavram Yanılgıları ve Öğretim Stratejileri	420	k
@@ -1129,8 +1131,6 @@ YDS Ukraynaca: ileri dil bilgisi ve akademik kelime	420	k
 词汇与语法：量词、了／过／着、把字句、被字句、补语、关联词	420	k
 阅读：选句匹配、选词填空、排列顺序、阅读理解（HSK 3–6）	420	k
 orta	420	i
-hangisinin	420	i
-hızla	420	i
 Cümle çevirisi (Çince ⇄ Türkçe)	420	k
 DET Listening: Listen and Type and Interactive Listening	420	k
 読解：内容理解（短文・中文・長文）・統合理解・主張理解・情報検索（N5〜N1・EJU）	420	k
@@ -1159,6 +1159,7 @@ Compreensão oral e interação face a face	420	k
 Produção escrita: tarefas integradas e gêneros	420	k
 听力：对话、判断、长对话与短文（附录音文本）	420	k
 acil	420	i
+Dünya	419	i
 DET Writing and Speaking: photo tasks, Interactive Writing and Speaking, samples	419	k
 聴解：課題理解・ポイント理解・概要理解・発話表現・即時応答・統合理解（N5〜N1・EJU）	419	k
 Ünite 1–2: Friendship ve Teen Life	419	k
@@ -1169,10 +1170,9 @@ kolluğun	419	i
 Bilişim Teknolojileri Öğretimi	419	k
 Grammatik B1–C1: Konnektoren, Passiv, Konjunktiv, Nominalstil	419	k
 Wortschatz: Nomen-Verb-Verbindungen, Präpositionen, Wortbildung	419	k
-Dünya	419	i
+olmadığı	419	i
 des	419	i
 Zamanaşımı	419	h
-olmadığı	419	i
 durdurma	419	i
 TCK	419	i
 Leseverstehen: Strategien und Aufgabentypen	418	k
@@ -1223,8 +1223,8 @@ devam eder	418	i
 hak	418	i
 iki yıl	417	i
 Müsadere	417	h
-spor	417	i
 anda	417	i
+spor	417	i
 taşıma	417	i
 but	417	i
 beş yıl	417	i
@@ -1279,10 +1279,11 @@ Demokratikleşme Çabaları	415	k
 Atatürk'ün Ölümü ve Sonrası	415	k
 bulunur	415	i
 mülki amirin	415	i
+pozitif	415	i
 Sentence Equivalence: two words, one meaning	415	k
 yakalama	415	i
-pozitif	415	i
 gümrük	415	i
+enerji	415	i
 değerlendirilir	415	i
 verilmez	415	i
 Critical Reasoning	415	k
@@ -1302,10 +1303,10 @@ Standard English Conventions	414	k
 kırmızı	414	i
 Data Insights: MSR, Tables, Graphs and Two-Part Analysis	414	k
 Expression of Ideas	414	k
+çıkar	414	i
 tekrar	414	i
 Millî Savunma	414	i
 kolluk amiri	414	i
-çıkar	414	i
 Çeviri: Türkçe ↔ Farsça	414	k
 Information and Ideas	414	k
 Çeviri: Türkçe ↔ Yunanca	414	k
@@ -1324,21 +1325,20 @@ Cümle çevirisi (Hollandaca ⇄ Türkçe)	414	k
 Çeviri: Türkçe ↔ Ukraynaca	414	k
 American Government: principles, system, rights and responsibilities	414	k
 3201 sayılı	414	i
-aracı	413	i
+kavram	414	i
+aracı	414	i
+merkezi	413	i
 their	413	i
 sabah	413	i
 ikamet izni	413	i
-kavram	413	i
 rağmen	413	i
 oranında	413	i
 hüküm	413	i
-enerji	413	i
-merkezi	413	i
 Barış	413	i
 kabul edilir	413	i
+etkinlik	413	i
 kadın	413	i
 sevk	413	i
-etkinlik	413	i
 Komutanlığı	413	i
 erkek	412	i
 savcı	412	i
@@ -1347,8 +1347,8 @@ ekip	412	i
 Temel dil bilgisi: fiil, edat, kip	412	k
 Temel dil bilgisi: tanımlık, hâl, fiil	412	k
 kalır	412	i
-kaymakam	412	i
 oranı	412	i
+kaymakam	412	i
 İçişleri Bakanlığı	412	i
 Temel dil bilgisi: tanımlık, hâller, fiil	412	k
 Temel dil bilgisi: hâller, fiil görünüşü, zamanlar	412	k
@@ -1368,8 +1368,8 @@ Temel dil bilgisi: tanımlık, hâl, fiil ve kipler	412	k
 Temel dil bilgisi: hâl, fiil, zamir	412	k
 Avrupa	412	i
 mülki amir	412	i
+sistemi	412	i
 sırasıyla	411	i
-sistemi	411	i
 kullanma	411	i
 7068 sayılı Kanun'a	411	i
 yasağı	411	i
@@ -1377,10 +1377,10 @@ Suç Eşyası Yönetmeliği: el koyma, ambalaj ve emanet	411	k
 American History, symbols and holidays	411	k
 yedi	411	i
 all	411	i
+aşırı	411	i
 cümlesinin en uygun	411	i
 raporu	411	i
 Din Felsefesi, Din Psikolojisi, Din Sosyolojisi ve İslam Felsefesi	411	k
-aşırı	411	i
 bekçi	411	i
 satış	411	i
 est	411	i
@@ -1407,6 +1407,7 @@ Geometri: Doğruda ve Üçgende Açılar, Üçgenler	410	k
 Motor ve araç tekniği	410	k
 Trafik işaretleri ve ışıklar	410	k
 Kardiyovasküler ve solunum sistemi patolojisi	410	k
+katı	410	i
 ateş	410	i
 ödeme	410	i
 toplu	410	i
@@ -1418,7 +1419,6 @@ Evimiz Dünya	410	k
 İmmünoloji II: Klinik immünoloji	410	k
 örnektir	410	i
 müdahale	410	i
-katı	410	i
 Bakanı	410	i
 Yahudilik, Hristiyanlık, Hint ve Çin Dinleri	410	k
 İslam ve Bilim; Anadolu'da İslam; Tasavvufi Yorumlar	410	k
@@ -1430,6 +1430,7 @@ Medeni Usul Hukuku II: Yargılama, İspat, Geçici Korumalar, Kanun Yolları	410
 Zihin Yetersizliği ve Otizm Spektrum Bozukluğu	410	k
 Özel Eğitimde Türkçe, Okuma-Yazma ve Matematik Öğretimi	410	k
 Metni Anlama ve Paragraf	410	k
+ediyor	409	i
 Baş-boyun ve ağız-çene anatomisi (DUS odaklı)	409	k
 Divan Edebiyatı: Nazım Şekilleri, Türler ve Belagat	409	k
 Cumhuriyet Dönemi (1960 Sonrası) ve Çağdaş Türk Edebiyatı	409	k
@@ -1447,6 +1448,7 @@ Kültür Bölgeleri, Jeopolitik Konum ve Çatışma Bölgeleri	409	k
 Gelişim Psikolojisi I: Temel Kavramlar, Bilişsel ve Dil Gelişimi	409	k
 Sosyoloji: Birey, Toplum, Kültür ve Toplumsal Kurumlar	409	k
 Çembersel Hareket ve Dönme	409	k
+İş-Enerji, Momentum ve Çarpışmalar	409	k
 İcra Hukuku: Takip Yolları	409	k
 Temel Matematik: Mantık, Kümeler, Bağıntı-Fonksiyon, Karmaşık Sayılar	409	k
 Diziler, Seriler ve Reel Sayılar	409	k
@@ -1456,7 +1458,6 @@ Diziler, Seriler ve Reel Sayılar	409	k
 Araştırma Yöntemleri ve İstatistik	409	k
 Ses Bilgisi ve Ses Olayları	409	k
 Biçim Bilgisi: Kök, Ek, Türetme ve Çekim	409	k
-ediyor	409	i
 saptanıyor	409	i
 Söz Sanatları	409	k
 Halk Edebiyatı (Anonim, Âşık, Tekke-Dinî)	409	k
@@ -1474,12 +1475,15 @@ Fen Bilimleri Öğretimi (İlkokul)	409	k
 İki Savaş Arası Dönem ve II. Dünya Savaşı	409	k
 Böbrek, alt üriner sistem ve erkek genital patolojisi	409	k
 ışık	409	i
+sahip	409	i
 Endokrin Sistem ve Duyu Organları	409	k
 Dünyada Ekonomik Faaliyetler ve Doğal Kaynaklar	409	k
 Divan Edebiyatı: Yüzyıllara Göre Şair-Eser ve Mensur Eserler	409	k
 Özel Eğitim ve Kapsayıcı Eğitim	409	k
 Newton'un Hareket Yasaları ve Sabit İvmeli Hareket	409	k
 Kütle Çekim ve Kepler Yasaları	409	k
+Dönme Dinamiği, Kütle Çekimi ve Basit Harmonik Hareket	409	k
+Akışkanlar, Isı ve Termodinamik	409	k
 Doğrusal Denklemler ve Eğim	409	k
 Temel Kavramlar ve Sayı Kümeleri	409	k
 Problemler I: Sayı, Kesir ve Yaş Problemleri	409	k
@@ -1492,7 +1496,6 @@ Soğuk Savaş Dönemi Türkiye ve Dünya	409	k
 Yumuşama Dönemi ve Küreselleşen Dünya	409	k
 Paragraf ve Metin Çözümleme (Metin Dil Bilimi)	409	k
 Yer Bilimi: Yerin Yapısı, Kayaçlar, Levha Tektoniği, Atmosfer	409	k
-sahip	409	i
 yaptırım	409	i
 Dolaşım, Bağışıklık ve Solunum Sistemi	409	k
 Üriner Sistem, Üreme ve Gelişme	409	k
@@ -1770,7 +1773,7 @@ tanı	408	i
 following	408	i
 şirket	408	i
 7068 sayılı	408	i
-oluşturur	407	i
+oluşturur	408	i
 Orman Kanunu (6831): ağaç kesme, işgal, kaçak emval ve orman yangını	407	k
 kullanılır	407	i
 when	407	i
@@ -1917,9 +1920,9 @@ bulunmayan	406	i
 Çevre Kanunu (2872): çevre kirliliği, atık, gürültü ve anız yakma	405	k
 girer	405	i
 edip	405	i
+alıp	405	i
 sınır dışı	405	i
 Kara Avcılığı Kanunu (4915): yasak avlanma ve yaban hayatı	405	k
-alıp	405	i
 zor	405	i
 657 sayılı Kanun'a	405	i
 başlar	405	i
@@ -1937,10 +1940,10 @@ Su Ürünleri Kanunu (1380): yasak balıkçılık, trol, dinamit	405	k
 2918 sayılı	405	i
 yapı	405	i
 Choose	405	i
+artması	404	i
 Antlaşması	404	i
 delil	404	i
 Elektronik Haberleşme Kanunu (5809): IMEI, sahte abonelik, izinsiz telsiz	404	k
-artması	404	i
 had	404	i
 Emniyet Genel Müdürlüğü	404	i
 içeren	404	i
@@ -1959,10 +1962,12 @@ Harp	403	i
 görülüyor	403	i
 tehdit	402	i
 been	402	i
+boş	402	i
 Millî güvenlik	402	h
 Etkin pişmanlık	402	h
 Doğu	402	i
 olumsuz	402	i
+kaybı	402	i
 edebilir	402	i
 Bölünebilme ve bölme	402	k
 Rasyonel ve ondalık sayılar	402	k
@@ -1972,20 +1977,19 @@ Kümeler, sayma ve olasılık	402	k
 akşam	402	i
 terfi	402	i
 yeterli	402	i
-kaybı	402	i
-boş	402	i
-tabi	402	i
 kullandığı	402	i
+tabi	402	i
+hızı	402	i
 başlayan	401	i
 tebliğ	401	i
 Kabahatler	401	i
 güvenlik görevlisi	401	i
 two	401	i
-mit	401	i
-kas	401	i
 uzun süre	401	i
+mit	401	i
 gerektirir	401	i
-hızı	401	i
+kas	401	i
+basit	401	i
 araştırma	401	i
 time	401	i
 una	401	i
@@ -1994,14 +1998,13 @@ yarı oranında	401	i
 how	401	i
 getirilmelidir	401	i
 tip	401	i
-bildirir	401	i
 negatif	401	i
+bildirir	401	i
 öngörülen	400	i
 sözleşme	400	i
 başvurabilir	400	i
 asit	400	i
 etkili	400	i
-basit	400	i
 hiçbir işlem	400	i
 tespit edilmiştir	400	i
 passage	400	i
@@ -2011,23 +2014,24 @@ görüş	400	i
 koşulda	399	i
 first	399	i
 sicil	399	i
+düz	399	i
 bireysel	399	i
 eşya	399	i
 evde	399	i
-düz	399	i
 diyerek	399	i
 anlam	398	i
 kullanılabilir	398	i
-Bağlılık	398	h
 arası	398	i
+Bağlılık	398	h
 kendini	398	i
+sıcak	398	i
 bilimsel	398	i
 gönderilir	398	i
-sıcak	398	i
 some	398	i
+hafif	398	i
 otuz	398	i
+ara	398	i
 hayır	397	i
-ara	397	i
 alacak	397	i
 5188 sayılı Kanun'a	397	i
 yöntemi	397	i
@@ -2040,32 +2044,32 @@ ben	397	i
 halk	397	i
 olumlu	397	i
 engel	397	i
-hafif	397	i
 din	397	i
 kınama	396	i
 yaz	396	i
+dik	396	i
 olamaz	396	i
 saat içinde	396	i
 rapor	396	i
 Bakan	396	i
 süresi	396	i
-dik	396	i
 correct	396	i
 çevre	396	i
 yoğun	396	i
 ekibi	396	i
 emniyet müdürlüğü	396	i
 şey	396	i
+ince	396	i
+istemek	396	i
 its	396	i
 ihlal	396	i
 mutlaka	396	i
 kullanan	396	i
-istemek	396	i
 evet	395	i
 com	395	i
 211 sayılı	395	i
 herkes	395	i
-ince	395	i
+azalır	395	i
 göç	395	i
 ölüm	395	i
 istemiştir	395	i
@@ -2073,33 +2077,32 @@ should	395	i
 per	395	i
 karşılığı	395	i
 yan	395	i
-read	395	i
-yurt dışında	395	i
 kat	395	i
+read	395	i
+aynı anda	395	i
+yurt dışında	395	i
 grubu	395	i
-azalır	395	i
-aynı anda	394	i
 görev yapan	394	i
 öne	394	i
 model	394	i
+hız	394	i
 5188 sayılı	394	i
 olağanüstü	394	i
 oluşmaz	394	i
+değişmez	394	i
 amaç	394	i
-İçişleri Bakanı	394	i
-yirmi	394	i
 gerek	394	i
 ayrı ayrı	394	i
+İçişleri Bakanı	394	i
+yirmi	394	i
 aylıktan kesme	394	i
 kesme	394	i
-hız	394	i
+göstermek	394	i
+yüz	394	i
 yürürlüğe	394	i
 rızası	394	i
 sigara	394	i
 isteyen	394	i
-göstermek	394	i
-değişmez	394	i
-yüz	394	i
 elektronik	394	i
 çok sayıda	393	i
 güçlü	393	i
@@ -2124,12 +2127,12 @@ ilişki	392	i
 avukat	392	i
 kullanılması	392	i
 taşıyan	392	i
-takip	392	i
 üçte	392	i
-kullanılmıştır	392	i
+takip	392	i
 edilebilir	392	i
+den	392	i
+kullanılmıştır	392	i
 mahkeme kararıyla	391	i
-den	391	i
 plan	391	i
 would	391	i
 ceza verilir	391	i
@@ -2138,12 +2141,13 @@ kolluk amirinin	391	i
 kalp	391	i
 2692 sayılı Kanun'a	391	i
 birbirine	391	i
+etki	391	i
 Kur'an	391	i
 park	391	i
 alınmaz	391	i
 numaralı boşluğa	390	i
-ister	390	i
 hata	390	i
+ister	390	i
 Ahmet	390	i
 subay	390	i
 yedek	390	i
@@ -2157,7 +2161,6 @@ kitabı	390	i
 tutanak	390	i
 bozukluğu	390	i
 cümlesinin en uygun Türkçe	390	i
-etki	389	i
 muhafaza	389	i
 und	389	i
 beklemek	389	i
@@ -2166,12 +2169,12 @@ Kuzey	389	i
 PVSK	389	i
 ağır ceza	389	i
 sözcüğü	389	i
+düşer	389	i
 sanat	389	i
 them	389	i
 kabul edilen	389	i
 2803 sayılı	389	i
 con	389	i
-düşer	389	i
 tarım	389	i
 erişim	389	i
 hangisiyle	389	i
@@ -2197,8 +2200,8 @@ uyarma	388	i
 Türk vatandaşı	388	i
 Ankara	387	i
 dayalı	387	i
-internet	387	i
 bölümü	387	i
+internet	387	i
 gelişim	387	i
 satın	387	i
 tahsil	387	i
@@ -2211,10 +2214,10 @@ disiplin kurulu	387	i
 kamu görevlisi	387	i
 sayılır	387	i
 olmuştur	387	i
+yaygın	387	i
 kısa süreli durdurma	387	i
 2803 sayılı Kanun'a	387	i
 öğrencinin	387	i
-yaygın	387	i
 dair	387	i
 Mavi Kart	387	h
 saatlerinde	386	i
@@ -2224,10 +2227,10 @@ istemektedir Yönetmeliğe	386	i
 adlî kolluk	386	i
 teşkilatı	386	i
 rütbe	386	i
+yöntem	386	i
 eşleştirmelerinden	386	i
 olma	386	i
 before	386	i
-yöntem	386	i
 serum	386	i
 kullanımı	386	i
 ülke	386	i
@@ -2237,14 +2240,14 @@ Qué	386	i
 926 sayılı	386	i
 ceza infaz	386	i
 beş gün	386	i
+boyu	385	i
 temel nedeni	385	i
 genel kolluk	385	i
 temsil	385	i
 şehir	385	i
-boyu	385	i
-2692 sayılı	385	i
 anlatım	385	i
 dakika	385	i
+2692 sayılı	385	i
 ters	385	i
 bekleme	385	i
 belirlemek	385	i
@@ -2258,10 +2261,12 @@ part	384	i
 2918 sayılı Kanun	384	i
 Mahkeme kararı	384	h
 birlik	384	i
+Ocak	384	i
 yabancı uyruklu	384	i
 eki	384	i
 hükmü	384	i
-Ocak	384	i
+noktası	384	i
+suyun	384	i
 üretim	384	i
 yağmur	384	i
 alınabilir	384	i
@@ -2269,14 +2274,13 @@ mağdur	384	i
 best completes	384	i
 students	384	i
 after	384	i
+iki katına	383	i
 7179 sayılı	383	i
 mülki idare	383	i
 7245 sayılı	383	i
-noktası	383	i
 gelişiyor	383	i
 bugün	383	i
 ertesi	383	i
-iki katına	383	i
 olası tanı	383	i
 6713 sayılı	383	i
 ist	383	i
@@ -2284,24 +2288,23 @@ sendromu	383	i
 dans	383	i
 she	383	i
 alarak	383	i
-suyun	383	i
 Yönetmelik	383	i
 Cumhurbaşkanlığı	383	i
 che	383	i
 Kanunu	383	i
+soğuk	383	i
 mahalle	383	i
 Jandarma Genel Komutanlığı	383	i
 aya kadar hapis	383	i
 Uzman Çavuş	382	i
 kaynak	382	i
+sıvı	382	i
 mais	382	i
 banka	382	i
+arka	382	i
 mümkündür	382	i
 6713 sayılı Kanun'a	382	i
 sivil savunma	382	i
-arka	382	i
-soğuk	382	i
-sıvı	382	i
 standart	382	i
 biçiminde	382	i
 bilim	382	i
@@ -2310,14 +2313,16 @@ hâl	381	i
 problem	381	i
 over	381	i
 iade edilir	381	i
-ceza mahkemesi	381	i
 başında	381	i
+ceza mahkemesi	381	i
 gelecek	381	i
 renk	381	i
 HSK	381	i
 meclis	381	i
+ısı	381	i
 görülen	381	i
 ihbar	381	i
+net	381	i
 mücadele	381	i
 sin	381	i
 şart	381	i
@@ -2329,7 +2334,6 @@ değişikliği	381	i
 does	381	i
 yazılı emriyle	381	i
 İçişleri Bakanının	381	i
-net	381	i
 such	381	i
 5442 sayılı	380	i
 mümkün	380	i
@@ -2339,17 +2343,18 @@ option	380	i
 Teşebbüs	380	h
 Boşluğa uygun sözcüğü seçiniz	380	i
 dosya	380	i
+ikinci	380	i
 ceza yarı oranında	380	i
 Murat	380	i
+hedef	380	i
 belirlenen	380	i
 beklenir	380	i
-ikinci	380	i
 Kanun'a göre doğru değerlendirme	380	i
+mutlak	380	i
 yurt dışına	380	i
+yukarı	380	i
 tepki	380	i
 Qual	380	i
-yukarı	379	i
-hedef	379	i
 kapsar	379	i
 pas	379	i
 plus	379	i
@@ -2357,36 +2362,36 @@ Devamsızlık	379	h
 biçimi	379	i
 uzak	379	i
 Mustafa	379	i
+nokta	379	i
 zamanında	379	i
 nöbet	379	i
 cezalandırılır	379	i
 Belediye başkanı	379	i
 nasıl değerlendirilir	379	i
+metre	379	i
 aynı gün	379	i
 öğrencilerin	379	i
 görüyor	379	i
-mutlak	379	i
-nokta	379	i
+yatay	379	i
 makam	379	i
 4652 sayılı Kanun'a	379	i
+kaçtır	379	i
 güzel	379	i
 akut	379	i
-kaçtır	379	i
 orman	379	i
 olursa	379	i
 eşi	379	i
-metre	378	i
 iptal edilir	378	i
+sırası	378	i
 nedenle	378	i
+iddia	378	i
 risk	378	i
 yükümlü	378	i
 5442 sayılı Kanun'a	378	i
-sırası	378	i
-iddia	378	i
 nesne	378	i
-ısı	378	i
 koyma	378	i
 neyi	378	i
+gaz	378	i
 uygulanabilir	378	i
 güvenliği	378	i
 los	378	i
@@ -2394,16 +2399,16 @@ adres	378	i
 elle	378	i
 Millî Eğitim	378	i
 korunması	378	i
+bulunmaktadır	378	i
+kısa sürede	377	i
 Yıllık izin	377	h
 926 sayılı Kanun’a	377	i
+diyor Öğretmenin	377	i
 yerleşim yeri	377	i
 teslim edilir	377	i
 sırayla	377	i
-bulunmaktadır	377	i
 Şikâyet aranmaz	377	h
 yaralama	377	i
-diyor Öğretmenin	377	i
-kısa sürede	377	i
 yönetim kurulu	377	i
 uzun süreli durdurma	377	i
 söylenebilir	377	i
@@ -2411,23 +2416,21 @@ tercih	377	i
 van	377	i
 giren	377	i
 tutumu	377	i
+fiziksel	376	i
 Selim	376	i
 emekli	376	i
 yapılmalıdır	376	i
 uma	376	i
-adlı	376	i
-mazeret	376	i
 ayırt	376	i
-gaz	376	i
+adlı	376	i
 yük	376	i
+mazeret	376	i
 Öğretmenin	376	i
 program	376	i
-yatay	376	i
 rıza	376	i
 kıdemli	376	i
 men	376	i
 elde edilen	376	i
-fiziksel	376	i
 uyum	376	i
 kapsamı	376	i
 korunan	375	i
@@ -2443,16 +2446,16 @@ klasik	375	i
 form	375	i
 miktarı	375	i
 yapamaz	375	i
+ayda	375	i
 mahkûm	375	i
-ayda	374	i
+kaynağı	374	i
 hesap	374	i
 hafta sonu	374	i
 ceza hâkimi	374	i
-kaynağı	374	i
+tahmin	374	i
 kalın	374	i
 much	374	i
 kuramı	374	i
-tahmin	374	i
 temel amacı	374	i
 adli sicil	374	i
 kültür	374	i
@@ -2464,6 +2467,7 @@ anlatan	374	i
 terk	373	i
 numarası	373	i
 hâkim kararı	373	i
+güç	373	i
 sanayi	373	i
 Resmî Gazete'de	373	i
 işaret	373	i
@@ -2482,7 +2486,6 @@ dördüncü	373	i
 metin	372	i
 alınarak	372	i
 koruyucu	372	i
-güç	372	i
 Sulhname	372	h
 demir	372	i
 CMK	372	i
@@ -2492,31 +2495,32 @@ kötü	372	i
 bulunuyor	372	i
 kaldırılması	372	i
 did	372	i
+kök	372	i
 ölçüde	372	i
 artırmak	372	i
+işe	372	i
 ilaç	372	i
 tutar	372	i
 yapılmıştır	372	i
-işe	372	i
+uygun yaklaşım	372	i
 devriye	372	i
 tespit etmiştir	372	i
-uygun yaklaşım	372	i
 mülki amire	372	i
-kök	371	i
 kâğıt	371	i
 usul	371	i
 Emre	371	i
+performans	371	i
 asgari	371	i
 gece saatlerinde	371	i
 sayılı Kanun bakımından	371	i
 şiir	371	i
 dün	371	i
-performans	371	i
 sakınca	371	i
 onay	371	i
 von	371	i
 1632 sayılı	371	i
 ihtiyaç	371	i
+giden	371	i
 ikinci derece	371	i
 ölçme	370	i
 parmak	370	i
@@ -2531,20 +2535,21 @@ azalması	370	i
 niteliği	370	i
 uygun Türkçe karşılığı	370	i
 best fills blank	370	i
+dar	370	i
 kız	370	i
 kelime	370	i
 Divan	370	i
 lisans	370	i
 het	370	i
 günü	370	i
-dar	370	i
 lise	370	i
 Ece	370	i
 out	370	i
+yapacağı	370	i
 Arda	370	i
 Haziran	370	i
 askerî yasak	370	i
-yapacağı	370	i
+yavaş	370	i
 böbrek	370	i
 değişiklik	369	i
 etmiş	369	i
@@ -2552,19 +2557,17 @@ gerek yoktur	369	i
 işlem yapılmaz	369	i
 anlamca en yakın cümle	369	i
 kolay	369	i
-sayılı Kanunun	369	i
-giden	369	i
-sıra	369	i
-yavaş	369	i
-kartı	369	i
 motor	369	i
+sayılı Kanunun	369	i
+sıra	369	i
+kartı	369	i
+gereği	369	i
 kabahat	369	i
 Millî Savunma Bakanlığı	369	i
 2937 sayılı Kanuna	369	i
 kapsam	369	i
 telefon	369	i
 maddi	369	i
-gereği	369	i
 work	369	i
 geri alınır	369	i
 somut	369	i
@@ -2579,33 +2582,35 @@ hat	368	i
 asıl	368	i
 yasal	368	i
 Sahil Güvenlik Komutanlığı	368	i
+yayın	368	i
 artırır	368	i
 TL'dir	368	i
 must	368	i
 sie	368	i
 yapmalıdır	368	i
-yayın	368	i
 dayanır	368	i
 düzenleyen	368	i
 ağrısı	368	i
 uygulanması	367	i
+dir	367	i
 düşünme	367	i
 göndermek	367	i
 Teğmen	367	i
 erer	367	i
+değiştirme	367	i
 hediye	367	i
+yapmıştır	367	i
 toprak	367	i
 sulh ceza hâkiminin	367	i
 alamaz	367	i
 kovuşturma	367	i
 tutanağı	367	i
 there	367	i
-yapmıştır	367	i
+yasa	367	i
 maç	367	i
 zabıta	367	i
 hukuka uygundur	367	i
 best fills	367	i
-değiştirme	367	i
 resim	367	i
 işleri	367	i
 Mehmet	367	i
@@ -2617,26 +2622,24 @@ muhtar	366	i
 use	366	i
 İnsan Hakları	366	i
 art	366	i
-yasa	366	i
 bedeli	366	i
 meaning	366	i
-dir	366	i
+oksijen	366	i
 düşünce	366	i
 seçenek	366	i
 other	366	i
 başkanı	366	i
+edilemez	366	i
 kısmı	366	i
-oksijen	366	i
 basın	366	i
 uyruklu	366	i
 sermaye	366	i
 Organlar	366	h
 yıllık	366	i
+söylemek	366	i
+kış	366	i
 Cumhurbaşkanı kararıyla	365	i
-edilemez	365	i
 değişir	365	i
-söylemek	365	i
-kış	365	i
 kaza	365	i
 bırakılır	365	i
 tutanağa	365	i
@@ -2654,6 +2657,7 @@ yıla	365	i
 icra	365	i
 like	365	i
 emniyet amiri	365	i
+aşağı	365	i
 taşır	365	i
 eser	365	i
 işlediği	365	i
@@ -2672,15 +2676,15 @@ could	364	i
 Mezuniyet	364	h
 genel kolluğa	364	i
 yaşındaki bir hastada	364	i
-aşağı	364	i
 yön	364	i
+işi	364	i
 düzenlenir	364	i
 kaç TL'dir	364	i
 Polis Akademisi	364	i
 karar verebilir	364	i
 uluslararası koruma	364	i
-işi	364	i
 çözüm	364	i
+açı	364	i
 mezunu	364	i
 order	364	i
 gelmelidir	363	i
@@ -2697,14 +2701,13 @@ görevli polis memuru	363	i
 yetişkin	363	i
 bilinen	363	i
 çoğunlukla	363	i
+yapmadan	363	i
 deprem	363	i
 başlamıştır	363	i
 these	363	i
 fark ediyor	363	i
 Tanık Koruma	363	i
-yapmadan	363	i
 yapma	363	i
-açı	363	i
 bulundurma	363	i
 İçişleri Bakanlığına	363	i
 Genel Komutanlığı	363	i
@@ -2718,12 +2721,14 @@ oluşturan	362	i
 isteyebilir	362	i
 sur	362	i
 söylüyor	362	i
+kare	362	i
 İslam	362	i
 Nisan	362	i
 kademe	362	i
 Kabahatler Kanunu'na	362	i
 Burak	362	i
 izleme	362	i
+gücü	362	i
 faiz	362	i
 Danıştay	362	i
 olay yerinde	362	i
@@ -2732,12 +2737,11 @@ kamu görevlileri	362	i
 dolaylı	362	i
 ihtiyacı	362	i
 zıt	362	i
+sistem	362	i
 ayında	362	i
 vous	362	i
-kare	361	i
 fiyat	361	i
 tehlike	361	i
-gücü	361	i
 istihbarat	361	i
 asliye	361	i
 any	361	i
@@ -2747,14 +2751,13 @@ idrar	361	i
 par	361	i
 sosyal medyada	361	i
 işlenen	361	i
+yine	361	i
 suyu	361	i
-sistem	361	i
 edilmez	361	i
 irrelevant to the overall	361	i
 esas alınır	361	i
 ceza verilmez	361	i
 gelmesi	361	i
-yine	361	i
 uygulanan	361	i
 olağan	361	i
 tutuklama	361	i
@@ -2793,6 +2796,7 @@ beş yıla	360	i
 Kabahatler Kanunu	360	i
 bölüm	360	i
 teşvik	360	i
+gerekçesiyle	360	i
 azaltmak	360	i
 uygulanacak	360	i
 liman	360	i
@@ -2803,7 +2807,6 @@ uygun biçimde	359	i
 Anayasa Mahkemesi	359	i
 polis memurunun	359	i
 insan ticareti	359	i
-gerekçesiyle	359	i
 kar	359	i
 bakım	359	i
 anlaşılmıştır	359	i
@@ -2822,8 +2825,8 @@ edildiği	359	i
 Yükseköğretim	359	i
 Teşkilat	359	i
 never	359	i
-Cumhuriyet başsavcısı	359	i
 sonunda	359	i
+Cumhuriyet başsavcısı	359	i
 Ozan	359	i
 sunulur	359	i
 tescil	359	i
@@ -2834,6 +2837,7 @@ closest in meaning	359	i
 ilişiği	359	i
 now	359	i
 language	358	i
+değişim	358	i
 otomatik	358	i
 eve	358	i
 kayda	358	i
@@ -2841,7 +2845,6 @@ sonuç	358	i
 hiçbir şey	358	i
 Adalet Bakanlığı	358	i
 emniyet müdürlüğünde	358	i
-değişim	358	i
 danışmanın	358	i
 Anlam bütünlüğünü bozan cümle	358	h
 oranında indirilir	358	i
@@ -2849,6 +2852,7 @@ uzun dönem	358	i
 ünlü	358	i
 birbirinden	358	i
 Ayşe	358	i
+ezberletmek	358	i
 koşullu	358	i
 several	358	i
 7126 sayılı Kanun'a	358	i
@@ -2856,7 +2860,6 @@ sert	358	i
 işlem yapılır	358	i
 cümlesine anlamca en yakın	357	i
 Zeynep	357	i
-ezberletmek	357	i
 isim	357	i
 ağrı	357	i
 imza	357	i
@@ -2871,10 +2874,12 @@ yirmi dört	357	i
 birleşik	357	i
 bireyin	357	i
 harf	357	i
+cisim	357	i
 zarf	357	i
 çoğu	357	i
 seçme	357	i
 çıkış	357	i
+bırakılan	357	i
 erbaş	357	i
 teklifi	357	i
 phrase	357	i
@@ -2885,6 +2890,7 @@ Tekerrür	357	h
 option best fills blank	357	i
 ani	357	i
 düzenlenen	357	i
+oda	357	i
 kendisini	357	i
 JSGA	357	i
 ret	357	i
@@ -2901,10 +2907,8 @@ option best fills	356	i
 ayrıca	356	i
 kabul eden	356	i
 have been	356	i
-oda	356	i
 ciddi	356	i
 protein	356	i
-bırakılan	356	i
 yetersizliği	356	i
 bulunmamaktadır	356	i
 Mahallin en büyük mülki	356	i
@@ -2921,6 +2925,7 @@ dikkate alınmaz	356	i
 Polis meslek	356	i
 dönem ikamet	356	i
 cümleye anlamca en yakın	356	i
+giderek	356	i
 büyüme	356	i
 fiziki	356	i
 kapıyı	356	i
@@ -2928,20 +2933,19 @@ Eylül	356	i
 müdafi	356	i
 otuz gün içinde	356	i
 düşmesi	355	i
-giderek	355	i
 hayvan	355	i
 bitki	355	i
 izleyen	355	i
 take	355	i
 into	355	i
 then	355	i
+sürekli	355	i
 nicht	355	i
 ölçüt	355	i
 ilke	355	i
 meşru	355	i
 kaydedilir	355	i
 Dördüncü sınıf emniyet	355	i
-sürekli	355	i
 iki yıla kadar hapis	355	i
 İdari para cezaları	355	h
 Mülkiye müfettişi	355	h
@@ -2959,19 +2963,18 @@ Okan	355	i
 idare mahkemesi	355	i
 rastgele	354	i
 asker	354	i
+değişken	354	i
 barınma	354	i
 kaldığı	354	i
-cisim	354	i
 İlçe emniyet müdürü	354	i
 metni	354	i
 proje	354	i
 toplanır	354	i
-Türkiye	354	i
 sona	354	i
+Türkiye	354	i
 karşılaştırma	354	i
 listesi	354	i
 gider	354	i
-değişken	354	i
 atanır	354	i
 uygulanamaz	354	i
 bahis	354	i
@@ -2981,16 +2984,17 @@ nasıl belirlenir	354	i
 fazla kaç	354	i
 görevli polis	354	i
 güvenlik soruşturması	354	i
+etken	354	i
 kapı	354	i
+siyah	354	i
 pay	354	i
 mekanizması	354	i
 yazılı emri	354	i
 yarı oranında artırılır	353	i
 Kolluk Gözetim Komisyonu	353	i
-etken	353	i
+sıfır	353	i
 Selin	353	i
 ulusal	353	i
-siyah	353	i
 sen	353	i
 gösteri	353	i
 önleyici	353	i
@@ -3002,23 +3006,24 @@ suçu oluşur	353	i
 5275 sayılı	353	i
 Elif	353	i
 bilerek	353	i
-sıfır	353	i
 vereceği	353	i
 kira	353	i
 dos	353	i
+sonraki	353	i
 Savunma Bakanlığı	353	i
 hastada	353	i
-sonraki	353	i
+alanı	353	i
 çizgi	353	i
 saldırı	353	i
 bölük	353	i
 kıdem	353	i
-alanı	353	i
 000 TL idari para	353	i
 best completes the sentence	353	i
 yıl önce	353	i
 5275 sayılı Kanun	353	i
 gelişen	352	i
+kenar	352	i
+mol	352	i
 same	352	i
 süreli	352	i
 büyük ölçüde	352	i
@@ -3029,20 +3034,21 @@ evine	352	i
 taraf	352	i
 kıyı	352	i
 ziyaret	352	i
-kenar	352	i
 sandık	352	i
 ikisi	352	i
-uzun dönem ikamet	352	i
 geçen	352	i
+uzun dönem ikamet	352	i
 bağımlı	352	i
 alınamaz	352	i
 görevlisi	352	i
 kullanılamaz	352	i
 şekil	352	i
+cismin	352	i
 Volkan	352	i
 yararlanır	352	i
 too	352	i
 beş gün içinde	352	i
+katına çıkar	352	i
 yapılması gereken	352	i
 Cumhuriyet savcısına	352	i
 Meslekten çıkarma	352	i
@@ -3050,22 +3056,20 @@ bin	352	i
 als	352	i
 ihtiyar	352	i
 beceri	351	i
-mol	351	i
 nitelikli	351	i
 Boş bırakılan yere	351	i
 Choose the correct	351	i
 water	351	i
 rüzgâr	351	i
-katına çıkar	351	i
 Sosyal Güvenlik	351	i
 dem	351	i
+biridir	351	i
 güne kadar adli para	351	i
 Altı aydan	351	i
 oranında artırılır	351	i
 tahsil edilir	351	i
 düzenleme kurulu	351	i
 kalması	351	i
-biridir	351	i
 aranmaksızın	351	i
 always	351	i
 işler	350	i
@@ -3078,6 +3082,7 @@ fills blank	350	i
 yasaktır	350	i
 film	350	i
 sıfat	350	i
+nereye	350	i
 medya	350	i
 online	350	i
 point	350	i
@@ -3086,7 +3091,6 @@ fills	350	i
 Ceza yarı oranında indirilir	350	i
 sınırı	350	i
 kavramla açıklanır	350	i
-nereye	350	i
 bırakılması	350	i
 kalmıştır	350	i
 tapu	350	i
@@ -3096,7 +3100,6 @@ gün adli para	350	i
 yıldan beş yıla	350	i
 belirlenmesi	350	i
 tablo	350	i
-cismin	350	i
 olsun	350	i
 ispat	350	i
 large	350	i
@@ -3105,6 +3108,7 @@ kapsamı dışındadır	350	i
 man	349	i
 sanık	349	i
 rehberlik	349	i
+belli	349	i
 hesabına	349	i
 his	349	i
 evinde	349	i
@@ -3115,7 +3119,6 @@ Gümrük muhafaza	349	i
 rather than	349	i
 baba	349	i
 Akdeniz	349	i
-belli	349	i
 Gölü	349	i
 dolandırıcılık	349	i
 1774 sayılı	349	i
@@ -3132,6 +3135,7 @@ ceza yarı oranında artırılır	349	i
 derece kara askerî yasak	349	i
 yoluyla	349	i
 özne	349	i
+dönüş	349	i
 çalışır	349	i
 Milletler	349	i
 tabanca	349	i
@@ -3155,7 +3159,6 @@ idari para cezası gerektirir	348	i
 meaning to the sentence	348	i
 Para nakline aracılık	348	h
 hep	348	i
-dönüş	348	i
 yürütme	348	i
 oluşması	348	i
 döneminde	348	i
@@ -3215,14 +3218,15 @@ Kanunu'na	346	i
 hafta içinde	346	i
 sınırları içinde	346	i
 taşıma ruhsatı	346	i
+öğrenciler	346	i
 akım	346	i
 veli	346	i
 çerçevesinde	346	i
 oldu	346	i
 miktar	346	i
+top	346	i
 cerrahi	346	i
 Teftiş	346	i
-öğrenciler	346	i
 sınır dışı etme	346	i
 3269 sayılı Kanun’a	346	i
 kim karar verir	346	i
@@ -3245,6 +3249,9 @@ hece	346	i
 anlatır	346	i
 savunan	346	i
 belirleme	346	i
+ayı	346	i
+tepe	346	i
+kayıp	346	i
 Konseyi	346	i
 altı ay içinde	346	i
 Cumhuriyet başsavcılığı	346	i
@@ -3252,11 +3259,8 @@ Türkiye'de	346	i
 kullanır	345	i
 birine	345	i
 vererek	345	i
-ayı	345	i
 saygı	345	i
-kayıp	345	i
 görür	345	i
-top	345	i
 salı	345	i
 devam etmek	345	i
 sakınca bulunan	345	i
@@ -3265,7 +3269,9 @@ tutum	345	i
 muayene	345	i
 Choose the word	345	i
 işlevi	345	i
+dolu	345	i
 kısmi	345	i
+yapmış	345	i
 ertelenir	345	i
 Sultan	345	i
 rather	345	i
@@ -3273,9 +3279,11 @@ hükümleri uygulanır	345	i
 asliye ceza	345	i
 altında	345	i
 zorunludur	345	i
+çekim	345	i
+doğrusal	345	i
+biraz	345	i
 tatil	345	i
 writing	345	i
-tepe	345	i
 girebilir	345	i
 298 sayılı Kanuna	345	i
 Boşluğa uygun	345	i
@@ -3284,22 +3292,21 @@ genel kurul	345	i
 İçişleri Bakanlığının	345	i
 kişiyi	344	i
 bağ	344	i
-biraz	344	i
 sebep	344	i
 kapatmak	344	i
-yapmış	344	i
+üçgen	344	i
 ser	344	i
 sahte	344	i
 für	344	i
 kumar	344	i
+ihmal	344	i
 fotoğraf	344	i
 kurucu	344	i
-üçgen	344	i
 faktör	344	i
 Göç İdaresi	344	i
-doğrusal	344	i
 indirim	344	i
 été	344	i
+iki kat	344	i
 Yazılı izin	344	h
 best completes the dialogue	344	i
 Hâkimler ve Savcılar	344	i
@@ -3311,7 +3318,6 @@ görüntü	344	i
 izi	344	i
 vitamini	344	i
 kâr	344	i
-iki kat	343	i
 hapis cezasına	343	i
 6191 sayılı	343	i
 spor güvenlik	343	i
@@ -3319,31 +3325,34 @@ spor güvenlik	343	i
 Dördüncü sınıf	343	i
 sözü	343	i
 geliştirme	343	i
+ediliyor	343	i
 yürütür	343	i
+kütle	343	i
+metal	343	i
 kuru	343	i
 zekâ	343	i
 hapis cezasına mahkûm	343	i
 4207 sayılı Kanun'a	343	i
 akademik	343	i
+verilmelidir	343	i
+korunur	343	i
 primer	343	i
 I'm	343	i
+öğrencilere	343	i
 iki gün	343	i
 Köy Kanunu'na	343	i
-öğrencilere	343	i
 Koşullu salıverilme	343	h
 Silah taşıma	343	h
 657 sayılı Devlet Memurları	343	i
 alanı kaç cm dir	343	i
 option that best completes	343	i
+zayıf	343	i
 zamanı	343	i
 sich	343	i
-ediliyor	343	i
 geldi	343	i
 hariç	343	i
 hayatını	343	i
 seçilir	343	i
-verilmelidir	343	i
-metal	343	i
 Ağustos	343	i
 yürütülür	343	i
 between	343	i
@@ -3352,16 +3361,14 @@ alanı kaç	343	i
 kaç cm'dir	343	i
 parmak izi	343	i
 bildiren	343	i
-zayıf	343	i
-dolu	343	i
 nakil	343	i
 aşamasında	343	i
 Temmuz	343	i
 TSK	343	i
 tümör	343	i
 without	343	i
-çekim	342	i
 way	342	i
+edilerek	342	i
 tahliye	342	i
 çıkması	342	i
 det	342	i
@@ -3369,9 +3376,8 @@ number	342	i
 anti	342	i
 idari para cezası uygulanır	342	i
 4925 sayılı Kanun'a	342	i
+alıyor	342	i
 konaklama	342	i
-edilerek	342	i
-ihmal	342	i
 bol	342	i
 meydana	342	i
 bildirmiştir	342	i
@@ -3383,7 +3389,6 @@ karar vermek	342	i
 3269 sayılı	342	i
 has been	342	i
 edici	342	i
-alıyor	342	i
 total	342	i
 çekirdek	342	i
 inanç	342	i
@@ -3392,11 +3397,11 @@ need	342	i
 sulh ceza hâkimine	341	i
 Kanuna aykırı	341	i
 eklenir	341	i
-korunur	341	i
 işbirliği	341	i
+cos	341	i
 while	341	i
-valilik	341	i
 bağlıdır	341	i
+valilik	341	i
 davet	341	i
 doktor	341	i
 yerlerde	341	i
@@ -3423,7 +3428,6 @@ Hizmet yerini terk etmeme	341	i
 altı aya kadar hapis	341	i
 hukuka	341	i
 ağız	341	i
-cos	341	i
 kriz	341	i
 günlük	340	i
 Öğretmenin bu yanılgıyı	340	i
@@ -3435,6 +3439,7 @@ yasa dışı bahis	340	i
 5651 sayılı Kanun'a	340	i
 anlam bütünlüğünü bozan	340	i
 gönderir	340	i
+zamanda	340	i
 çıktı	340	i
 English	340	i
 gördüğü	340	i
@@ -3445,6 +3450,7 @@ kaynaştırma	340	i
 next	340	i
 garnizon	340	i
 hâle gelir	340	i
+yaklaşık kaç	340	i
 suçu oluşturur	340	i
 öngörülen ceza	340	i
 uygun sözcüğü	340	i
@@ -3453,6 +3459,7 @@ sözcüğü seçiniz	340	i
 sağlanması	340	i
 çağrı	340	i
 Başarı puanı	340	h
+gidermek için en uygun	340	i
 Fill in the Blanks	340	i
 word or phrase best	340	i
 phrase best fills blank	340	i
@@ -3463,9 +3470,9 @@ yirmi dört saat	340	i
 5682 sayılı Kanun'a	340	i
 alınmıştır	340	i
 werden	340	i
-zamanda	340	i
 getiren	340	i
 alışveriş	340	i
+hacmi	340	i
 yararlanamaz	340	i
 ortaya çıkan	339	i
 devam eden	339	i
@@ -3479,6 +3486,7 @@ işleyen	339	i
 kronolojik	339	i
 kalıp	339	i
 bildirme	339	i
+otomobil	339	i
 taşınmaz	339	i
 görevlendirilen	339	i
 through	339	i
@@ -3492,7 +3500,6 @@ saf	339	i
 müşterek	339	i
 teklif	339	i
 bien	339	i
-gidermek için en uygun	339	i
 onayına sunulur	339	i
 Sosyal Hizmetler	339	i
 şube müdürü	339	i
@@ -3515,7 +3522,6 @@ one of the following	338	i
 tarama	338	i
 laboratuvar	338	i
 besin	338	i
-otomobil	338	i
 nem	338	i
 true	338	i
 yüksek olması	338	i
@@ -3525,8 +3531,8 @@ tedbir kararı	338	i
 option best	338	i
 bütünlüğünü bozan cümle	338	i
 anonim	338	i
+azaltır	338	i
 çalıştığı	338	i
-hacmi	338	i
 sokakta	338	i
 mahsus	338	i
 taşıt	338	i
@@ -3539,7 +3545,6 @@ kabul edip	338	i
 Askerlik şubesi	338	i
 Emniyet Hizmetleri	338	i
 sonrası	338	i
-azaltır	338	i
 bulunmak	338	i
 Atatürk	338	i
 girmesi	338	i
@@ -3553,14 +3558,13 @@ Polis Vazife ve Salahiyet	337	i
 Öğretmen Zeynep	337	i
 saat önce	337	i
 para cezasına	337	i
+orada	337	i
 bayram	337	i
 geçerli	337	i
 silahlı	337	i
 mai	337	i
 uzatma	337	i
-orada	337	i
 çıkmıştır	337	i
-kütle	337	i
 oran	337	i
 tamamlayan	337	i
 Hazine	337	i
@@ -3583,8 +3587,8 @@ rutin	337	i
 kullanamaz	337	i
 numaralanmış	337	i
 pode	337	i
-Dördüncü Sınıf Emniyet Müdürü	337	i
 öğretmeni	337	i
+Dördüncü Sınıf Emniyet Müdürü	337	i
 olursa olsun	336	i
 kararı gerekir	336	i
 ceza mahkemesine	336	i
@@ -3599,6 +3603,7 @@ completes the sentence	336	i
 completes the passage	336	i
 aykırıdır	336	i
 tümüyle	336	i
+gelip	336	i
 dâhil	336	i
 göğüs	336	i
 coğrafi	336	i
@@ -3607,13 +3612,14 @@ girip	336	i
 ordu	336	i
 hekim	336	i
 open	336	i
+uygun etkinlik	336	i
 6413 sayılı	336	i
 Yüksek Disiplin	336	i
 Bakan onayıyla	336	i
 Terörle mücadele	336	i
 fiziki yeterlilik	336	i
 komisyonu	336	i
-gelip	336	i
+cevabı	336	i
 demektedir	336	i
 nie	336	i
 avec	336	i
@@ -3626,27 +3632,25 @@ mülki idare amiri	336	i
 Çocuk Koruma Kanunu'na	336	i
 6284 sayılı Kanun'a	336	i
 işleminin sonucu kaçtır	336	i
-uygun etkinlik	336	i
+öncesi	336	i
 sayısı kaçtır	336	i
 Güvenlik Kurulu	336	i
-öncesi	336	i
 çocukların	336	i
 amirin	335	i
 öğretmek	335	i
-cevabı	335	i
 göstermesi	335	i
 arz	335	i
 foi	335	i
 sınıfta	335	i
 yerinde	335	i
 serbesttir	335	i
-yaklaşık kaç	335	i
 100 000	335	i
 okul aile	335	i
 Boş bırakılan	335	i
 verilecek ceza	335	i
 terör örgütünün	335	i
 alınmış	335	i
+etrafında	335	i
 zengin	335	i
 alındığında	335	i
 bellek	335	i
@@ -3680,6 +3684,7 @@ baskı	335	i
 kaldırmak	335	i
 mahallî	335	i
 data	335	i
+Ay'ın	335	i
 taş	335	i
 antlaşma	335	i
 başvuramaz	335	i
@@ -3692,12 +3697,12 @@ Teftiş Kurulu	334	i
 Türkiye'nin	334	i
 tartışma	334	i
 açan	334	i
-Ay'ın	334	i
+kadardır	334	i
 yerler	334	i
 öngörülmüştür	334	i
 başvurmuştur	334	i
-Dikey geçiş	334	h
 farkı	334	i
+Dikey geçiş	334	h
 tedbiri	334	i
 savaş hâlinde	334	i
 yaş sınırı	334	i
@@ -3705,10 +3710,10 @@ yaş sınırı	334	i
 298 sayılı	334	i
 edilgen	334	i
 müşteri	334	i
+suya	334	i
 uygulayan	334	i
 grafik	334	i
 çay	334	i
-kadardır	334	i
 ölçek	334	i
 gönderme	334	i
 iken	334	i
@@ -3725,8 +3730,8 @@ iki katına çıkar	334	i
 5490 sayılı Kanun'a	334	i
 valinin	334	i
 müdürlüğüne	334	i
-sorumluluk	334	i
 önceki	334	i
+sorumluluk	334	i
 Yukarıdakilerden	334	i
 modern	334	i
 tuz	334	i
@@ -3749,10 +3754,10 @@ Sulh ceza hâkimliği	333	i
 belirsiz	333	i
 koşul	333	i
 getirir	333	i
+biçimli	333	i
 birbirini	333	i
 yaptırmak	333	i
 seçilen	333	i
-suya	333	i
 turizm	333	i
 say	333	i
 çarşamba	333	i
@@ -3774,8 +3779,6 @@ amirinin yazılı	333	i
 tespit edilir	333	i
 olduğundan hiçbir	333	i
 kasten yaralama	333	i
-biçimli	333	i
-etrafında	333	i
 köprü	333	i
 bulgu	333	i
 olmuş	333	i
@@ -3803,6 +3806,7 @@ Tüzel kişi	332	h
 yapması gereken en uygun	332	i
 Öğretmenin bu yanılgıyı gidermek	332	i
 amirinin	332	i
+olacak	332	i
 etti	332	i
 getirilen	332	i
 sayılmadığından	332	i
@@ -3816,9 +3820,9 @@ imha edilir	332	i
 Siyasi parti	332	i
 İçişleri Bakanının onayıyla	332	i
 3091 sayılı Kanun'a	332	i
-olacak	332	i
 belirlediği	332	i
 oluşturduğu	332	i
+gösterdiği	332	i
 bebek	332	i
 basamak	332	i
 bilirkişi	332	i
@@ -3835,7 +3839,6 @@ nüfus müdürlüğüne	332	i
 getirilir	332	i
 gösterme	332	i
 anlatmak	332	i
-gösterdiği	332	i
 kalsiyum	332	i
 til	332	i
 tebligat	332	i
@@ -3867,6 +3870,7 @@ zamana	331	i
 söyler	331	i
 mesafe	331	i
 otel	331	i
+zemin	331	i
 alınmadan	331	i
 ömür	331	i
 final	331	i
@@ -3878,8 +3882,9 @@ testi	330	i
 kurulunun	330	i
 transfer	330	i
 düzenlenmiştir	330	i
-zemin	330	i
+eğik	330	i
 Orhan	330	i
+dalga	330	i
 oğlu	330	i
 devir	330	i
 place	330	i
@@ -3900,7 +3905,7 @@ dijital	330	i
 seçer	330	i
 mide	330	i
 düşünür	330	i
-dalga	330	i
+yaya	330	i
 eklem	330	i
 home	330	i
 işlendiği	330	i
@@ -3950,6 +3955,7 @@ geçici koruma	329	i
 iki yıla	329	i
 reklam	329	i
 nefes	329	i
+eğrisi	329	i
 hikâye	329	i
 götürmek	329	i
 uzar	329	i
@@ -3961,11 +3967,9 @@ müstehcen	329	i
 azami	329	i
 aklama	329	i
 gruba	329	i
-eğik	329	i
 taklit	329	i
 görülmesi	329	i
 Tarık	329	i
-eğrisi	329	i
 evre	329	i
 bağlanması	329	i
 yöneticisi	329	i
@@ -4030,11 +4034,11 @@ hususi damgalı pasaport	328	i
 insan ticareti mağduru	328	i
 belirlenmiştir	328	i
 keşif	328	i
+korur	328	i
 takdir	328	i
 study	328	i
 komuta	328	i
 Konya	328	i
-yaya	328	i
 multiple	328	i
 açıklanır	328	i
 zıt anlamlısı	328	i
@@ -4049,7 +4053,6 @@ yıla kadar hapis cezası	328	i
 yardımcısı	328	i
 Gül	327	i
 Kutup	327	i
-korur	327	i
 set	327	i
 being	327	i
 fiili	327	i
@@ -4063,6 +4066,7 @@ büyük mülki	327	i
 silah kullanma	327	i
 bulunabilir	327	i
 enzim	327	i
+aylarında	327	i
 çekmek	327	i
 Onbaşı	327	i
 işveren	327	i
@@ -4076,7 +4080,7 @@ How many	327	i
 Multiple Choice	327	i
 anında	327	i
 belirleyen	327	i
-aylarında	327	i
+grafiği	327	i
 öğle	327	i
 alay	327	i
 gitmek	327	i
@@ -4099,7 +4103,6 @@ tutma	326	i
 yararı	326	i
 gelme	326	i
 organ	326	i
-grafiği	326	i
 Konferansı	326	i
 miras	326	i
 girmiştir	326	i
@@ -4161,19 +4164,21 @@ sorgulama	325	i
 biyolojik	325	i
 şöyledir	325	i
 başlanması	325	i
+kinetik	325	i
 general	325	i
 Balkan	325	i
 gap	325	i
 00'de	325	i
 müebbet	325	i
 below	325	i
+geçer	325	i
 ayırt etme	325	i
+yüzde kaçtır	325	i
 Uzun süredir	325	i
 uzman erbaş	325	i
 dört saat	325	i
 yıldan fazla	325	i
 altı aya	325	i
-geçer	325	i
 yaşını	325	i
 aydan 1 yıla	325	i
 işlemi	325	i
@@ -4189,7 +4194,7 @@ children	325	i
 personeli	325	i
 sorumluluğu	325	i
 adına	325	i
-yüzde kaçtır	325	i
+Güneş	325	i
 Osmanlı Devleti'nin	325	i
 Genelkurmay Başkanı	325	i
 Türk Ceza	325	i
@@ -4198,7 +4203,8 @@ alt sınırı	325	i
 öğretim elemanı	325	i
 Hazine ve Maliye Bakanlığı	325	i
 Vazife ve Salahiyet Kanunu	325	i
-Güneş	325	i
+ortalama	325	i
+destek	325	i
 tıbbi	325	i
 kırık	325	i
 balık	325	i
@@ -4213,13 +4219,11 @@ called	325	i
 city	325	i
 century	325	i
 meeting	325	i
-destek	324	i
-word or phrase	324	i
 ederek	324	i
+word or phrase	324	i
 sorumluluğu yoktur	324	i
 yükümlülüğü yoktur	324	i
 kimlik numarası	324	i
-ortalama	324	i
 girdi	324	i
 mevcut	324	i
 hayat	324	i
@@ -4255,6 +4259,7 @@ yapan polis	324	i
 Görev alabilir	324	i
 Kanun kapsamı	324	i
 gecikmesinde sakınca bulunan hâlde	324	i
+saniye	323	i
 gerçeğe	323	i
 ABD	323	i
 şeker	323	i
@@ -4278,10 +4283,12 @@ Millî Güvenlik Kurulu	323	i
 sayılı Devlet Memurları	323	i
 Görevi kötüye kullanma	323	i
 option that best	323	i
+birimi	323	i
 yerel	323	i
-saniye	323	i
+sayıda	323	i
 seçtiği	323	i
 edilip	323	i
+duran	323	i
 söylenemez	323	i
 atanan	323	i
 1921 Teşkilat ı Esasiye	323	i
@@ -4294,9 +4301,7 @@ gözaltı süresi	323	i
 Kamu Denetçiliği	323	i
 vali yardımcısı	323	i
 yaşında erkekte	323	i
-birimi	323	i
 altına	323	i
-sayıda	322	i
 cloze	322	i
 pek	322	i
 huzurunda	322	i
@@ -4389,6 +4394,7 @@ type	321	i
 effect	321	i
 defa	321	i
 said	321	i
+açıklama	321	i
 iki farklı	321	i
 kaç yıl	321	i
 geçen yıl	321	i
@@ -4398,13 +4404,13 @@ süresi kaç	321	i
 görev yaptığı	321	i
 serbest bırakılır	321	i
 başvuru sahibi	321	i
-açıklama	321	i
 vor	321	i
 yönlendirme	321	i
-duran	321	i
 adlarını	321	i
 kilo	321	i
+levha	321	i
 tefsir	321	i
+hacim	321	i
 düşman	321	i
 unvanı	321	i
 doğmaz	321	i
@@ -4418,6 +4424,7 @@ adli para cezası verilir	320	i
 Choose the most accurate	320	i
 varsa	320	i
 sorumludur	320	i
+Öğretmenin kullandığı	320	i
 elde edilir	320	i
 bilgisi bakımından	320	i
 hizmet süresi	320	i
@@ -4454,7 +4461,6 @@ phrase best fills	320	i
 adam	320	i
 fikir	320	i
 aldı	320	i
-levha	320	i
 yalan	320	i
 kamera	320	i
 sodyum	320	i
@@ -4466,7 +4472,6 @@ kaldırılır	320	i
 cette	320	i
 konsolosluk	320	i
 się	320	i
-Öğretmenin kullandığı	320	i
 Çoktan seçmeli	320	i
 yedek subay	320	i
 görev yapar	320	i
@@ -4487,7 +4492,7 @@ geliyor	319	i
 elinde	319	i
 kapatma	319	i
 pil	319	i
-hacim	319	i
+iner	319	i
 yatırım	319	i
 öngörülmemiştir	319	i
 bilişim	319	i
@@ -4507,15 +4512,14 @@ sorumlu tutulamaz	319	i
 olay yerindeki	319	i
 zorlama hapsi	319	i
 Diplomatik pasaport	319	i
+yarısı	319	i
 yılı	319	i
 gözaltına	319	i
-yarısı	319	i
 konuda	319	i
 Okul psikolojik danışmanı	319	i
 adli para cezasına	319	i
 Yüksek Disiplin Kurulu	319	i
 öyküsü	319	i
-iner	319	i
 duyarlı	319	i
 mevzuatına	319	i
 intravenöz	319	i
@@ -4556,6 +4560,7 @@ sayılan	319	i
 emriyle	318	i
 sınırları	318	i
 genellikle	318	i
+kaç m s'dir	318	i
 Gençlik ve Spor	318	i
 üçte bir oranında	318	i
 görülüyor En olası tanı	318	i
@@ -4563,6 +4568,7 @@ yirmi dört saat içinde	318	i
 Kişiyi hürriyetinden yoksun kılma	318	i
 2559 sayılı Polis Vazife	318	i
 istiyor 5188 sayılı Kanun'a	318	i
+dönen	318	i
 edebiyat	318	i
 ritim	318	i
 Leyla	318	i
@@ -4570,6 +4576,7 @@ Aslı	318	i
 sayılmıştır	318	i
 Recep	318	i
 bırakma	318	i
+potansiyel	318	i
 limit	318	i
 bütünlüğünü	318	i
 sözleşmeli	318	i
@@ -4581,14 +4588,15 @@ tespit etmek	318	i
 sayılı Genelgeye	318	i
 dışına	318	i
 dışındaki	318	i
-dönen	318	i
 içe	318	i
 bilinç	318	i
 Mısır	318	i
 size	318	i
 zaten	318	i
 bitince	318	i
+dikdörtgen	318	i
 Erdem	318	i
+blok	318	i
 dur	318	i
 bei	318	i
 firma	318	i
@@ -4602,6 +4610,7 @@ better	318	i
 written	318	i
 hükümlü	318	i
 doğum	318	i
+gözlem	318	i
 sınıf öğretmeni	317	i
 etmek istemektedir	317	i
 ikinci kez	317	i
@@ -4611,15 +4620,14 @@ valinin onayıyla	317	i
 sandık kurulu	317	i
 Dolaylı tümleç	317	i
 sentence below	317	i
-gözlem	317	i
 dışı etme kararı	317	i
 Vazife ve Salahiyet	317	i
 6136 sayılı Kanun'a	317	i
 nach	317	i
 yumuşak	317	i
 kendisinden	317	i
+uyguladığı	317	i
 fen	317	i
-dikdörtgen	317	i
 plastik	317	i
 ödevini	317	i
 bitene	317	i
@@ -4631,6 +4639,7 @@ scientists	317	i
 dönemde	317	i
 dernek	317	i
 Hükmün açıklanmasının geri bırakılması	317	i
+sağlayan	317	i
 sunmak	317	i
 verdi	317	i
 tesis	317	i
@@ -4656,7 +4665,6 @@ itiraz süresi	317	i
 terör örgütü	317	i
 terör suçu	317	i
 derece kara	317	i
-sağlayan	317	i
 davası	317	i
 ilçede	317	i
 Seferberlik ilanı	317	h
@@ -4668,7 +4676,6 @@ ceza infaz kurumuna	317	i
 5490 sayılı Kanun’a	317	i
 kalıtsal	316	i
 bozukluk	316	i
-kinetik	316	i
 işlenmiş	316	i
 Çelebi	316	i
 alfa	316	i
@@ -4690,7 +4697,7 @@ Quelle phrase	316	i
 dönemi	316	i
 süresini	316	i
 cezayı	316	i
-uyguladığı	316	i
+ten	316	i
 zinciri	316	i
 Gizem	316	i
 vakıf	316	i
@@ -4701,6 +4708,7 @@ merak	316	i
 Halil	316	i
 ödenen	316	i
 Han	316	i
+yapacak	316	i
 televizyon	316	i
 dat	316	i
 NATO	316	i
@@ -4719,6 +4727,7 @@ mieux pour le blanc	316	i
 ruhsatı	316	i
 hiçbir suç oluşmaz	316	i
 4483 sayılı Kanun'a	316	i
+sürede	316	i
 sorun yoktur	316	i
 verme yetkisi	316	i
 kendiliğinden kalkar	316	i
@@ -4728,31 +4737,27 @@ most likely	316	i
 Genel Müdür	316	i
 Kimlik Bildirme	316	i
 Mahallî mülki	316	i
-ten	316	i
+aşaması	316	i
 empati	316	i
 şarkı	316	i
 amaca	316	i
 doğrusu	316	i
 teknoloji	316	i
-yapacak	316	i
 Çanakkale	316	i
 lehine	316	i
 According	316	i
 evidence	316	i
 leave	316	i
 kişilerin	316	i
+içindeki	316	i
 toplumsal	316	i
 tamamı	316	i
-içindeki	316	i
 kurulan	315	i
-sürede	315	i
 kararını	315	i
-aşaması	315	i
 önlem	315	i
 aktarılır	315	i
 Boğazlar	315	i
 bulunuz	315	i
-blok	315	i
 Tanzimat	315	i
 Albay	315	i
 four	315	i
@@ -4812,7 +4817,9 @@ eğlence	314	i
 kutu	314	i
 bileşik	314	i
 kullanıldığı	314	i
+zar	314	i
 sormak	314	i
+tutan	314	i
 1'den	314	i
 site	314	i
 mieux	314	i
@@ -4830,15 +4837,14 @@ bilgiler	314	i
 şair	314	i
 yerleştirme	314	i
 sana	314	i
-zar	314	i
+çalışıyor	314	i
 kâğıdı	314	i
 duvarı	314	i
 ithal	314	i
-tutan	314	i
+ekseni	314	i
 yürüyüş	314	i
 şehrin	314	i
 Ferhat	314	i
-potansiyel	314	i
 bisiklet	314	i
 esnaf	314	i
 propaganda	314	i
@@ -4874,12 +4880,13 @@ Kanun'a göre bu durum	314	i
 dört ay uzun süreli	314	i
 İnceleme komisyonu	313	h
 başkalarının	313	i
-çalışıyor	313	i
 tutup	313	i
 belirlenmiş	313	i
 uyku	313	i
+üçlü	313	i
 Oğuz	313	i
 Taner	313	i
+esneklik	313	i
 hun	313	i
 lütfen	313	i
 pulmoner	313	i
@@ -4890,6 +4897,8 @@ another	313	i
 yerini	313	i
 düzeyi	313	i
 izinsiz	313	i
+bölgede	313	i
+katına	313	i
 kabul edilmesi	313	i
 Genel Komutanı	313	i
 adli kolluk	313	i
@@ -4905,27 +4914,24 @@ amirinin yazılı emriyle	313	i
 Olay yerine gelen	313	i
 amirin yazılı emriyle	313	i
 olmadığını	313	i
-bölgede	313	i
 savcının	313	i
 gözaltı	313	i
 tarihi	313	i
 okula	313	i
 komutanının	313	i
+ulaşan	313	i
 liste	313	i
 oysa	313	i
 aritmetik	313	i
 alacağı	313	i
-üçlü	313	i
 sönme	313	i
 biz	313	i
-esneklik	313	i
 dönmek	313	i
 seyirci	313	i
 real	313	i
 statement	313	i
 staff	313	i
 kanunda	313	i
-katına	313	i
 dikkat	313	i
 500 000	313	i
 çok iyi	313	i
@@ -4941,10 +4947,11 @@ Gözetim Komisyonunun	313	i
 puanı	313	i
 ünsüz	313	i
 Seda	313	i
-ulaşan	313	i
+tahtaya	313	i
 hesaba	313	i
 öğrenmiştir	313	i
 kaldırır	313	i
+yay	313	i
 nükleer	313	i
 Roma	313	i
 gerekmektedir	313	i
@@ -4958,14 +4965,14 @@ Güveni kötüye kullanma	312	i
 Choose the best	312	i
 İkinci derece kara askerî	312	i
 cümlesinin en uygun Korece	312	i
+yoksa	312	i
 kuruluna	312	i
-tahtaya	312	i
 kuş	312	i
 klinik	312	i
 epitel	312	i
 yakıt	312	i
-ekseni	312	i
 belirterek	312	i
+dönme	312	i
 temas	312	i
 Lale	312	i
 Sakarya	312	i
@@ -4977,7 +4984,6 @@ John	312	i
 avant	312	i
 casa	312	i
 conclusion	312	i
-yoksa	312	i
 arasındaki temel	312	i
 Osmanlı Devleti'nde	312	i
 biçimde tamamlayan	312	i
@@ -4999,6 +5005,7 @@ Irak	312	i
 elma	312	i
 değilse	312	i
 adet	312	i
+tahta	312	i
 tasarruf	312	i
 Asya	312	i
 şimdi	312	i
@@ -5035,12 +5042,14 @@ ilçe seçim	311	i
 başkanının	311	i
 verilemez	311	i
 getirdiği	311	i
+mekanik	311	i
 onları	311	i
 alçak	311	i
 kopya	311	i
 oturan	311	i
 güvenilir	311	i
 dağılımı	311	i
+sürtünme	311	i
 gönderilmesi	311	i
 edilmektedir	311	i
 Ziya	311	i
@@ -5064,6 +5073,7 @@ yardım toplama	311	i
 birinde	311	i
 bırakır	311	i
 diğeri	311	i
+s'dir	311	i
 evi	311	i
 sandalye	311	i
 kavga	311	i
@@ -5074,11 +5084,10 @@ bırakılmıştır	311	i
 İran	311	i
 duyu	311	i
 vekâlet	311	i
+öğrencilerden	311	i
 sahibinin	311	i
 Bakanlık	311	i
-öğrencilerden	311	i
 sağlar	311	i
-kaç m s'dir	310	i
 Eğitim ve Öğretim	310	i
 Devlet Memurları Kanunu	310	i
 beş iş günü	310	i
@@ -5092,6 +5101,7 @@ veriyor	310	i
 kişiler	310	i
 oluşmuştur	310	i
 weil	310	i
+neye	310	i
 oluşturmak	310	i
 Defne	310	i
 become	310	i
@@ -5127,7 +5137,7 @@ Altı aydan üç yıla	310	i
 Dördüncü sınıf emniyet müdürlüğü	310	i
 Kur	310	i
 öğrenen	310	i
-tahta	310	i
+değiştirir	310	i
 düşünüyor	310	i
 giremez	310	i
 duvar	310	i
@@ -5171,10 +5181,10 @@ yazılı rızası	309	i
 yol kontrolünde	309	i
 aile ikamet	309	i
 kara askerî	309	i
-neye	309	i
-değiştirir	309	i
 bulunma	309	i
 kütüphane	309	i
+kaldırma	309	i
+makine	309	i
 elli	309	i
 tamsayısının	309	i
 kaldırılmıştır	309	i
@@ -5203,6 +5213,7 @@ accurate	309	i
 apenas	309	i
 tidak	309	i
 nasıl adlandırılır	309	i
+hava direnci	309	i
 Genel Kurulu	309	i
 kamu görevlilerinin	309	i
 karakol komutanı	309	i
@@ -5217,6 +5228,7 @@ Kanun uygulanır	309	i
 Kademe ilerlemesinin	309	i
 Ticaret Kanunu'na	309	i
 Jandarma Yönetmeliğine	309	i
+sınırlı	309	i
 kesinlikle	309	i
 Millî Savunma Bakanlığına	309	i
 Kara Harp Okulu	309	i
@@ -5226,25 +5238,25 @@ koruyucu ve destekleyici	309	i
 Mahallî mülki amir	309	i
 günlüğe kadar aylıktan	309	i
 parçada anlam bütünlüğünü	309	i
-sınırlı	308	i
 Kurullar	308	h
 geç ne kadar sürede	308	i
 idari para cezası gerektiren	308	i
 birinci derece kara askerî	308	i
 tahsis	308	i
+uyar	308	i
 küresel	308	i
 Birleşmiş	308	i
 dağ	308	i
 güven	308	i
 bölme	308	i
-sürtünme	308	i
-makine	308	i
 devri	308	i
 özlük	308	i
 virüsü	308	i
 yakalayıp	308	i
 late	308	i
 dias	308	i
+öğrenciye	308	i
+hareket eden	308	i
 açık hava	308	i
 Köy muhtarı	308	i
 Savunma Bakanı	308	i
@@ -5260,15 +5272,12 @@ kınama cezası	308	i
 üst sınır	308	i
 sefer görev	308	i
 ticareti mağduru	308	i
-öğrenciye	308	i
 çevresinde	308	i
 yolcu	308	i
 bus	308	i
 ilerlemesi	308	i
-mekanik	308	i
 oynayan	308	i
 ilerleyen	308	i
-uyar	308	i
 Pınar	308	i
 akarsu	308	i
 Muhakemesi	308	i
@@ -5311,7 +5320,6 @@ fizyolojik	307	i
 kent	307	i
 bez	307	i
 bakır	307	i
-dönme	307	i
 ödünç	307	i
 Ufuk	307	i
 tercüman	307	i
@@ -5335,11 +5343,12 @@ Bakanının	307	i
 cezanın	307	i
 hakaret	307	i
 Anadolu	307	i
+verilecek	307	i
 belirleyici	307	i
+başlayarak	307	i
 Fikret	307	i
 çözme	307	i
 fabrika	307	i
-kaldırma	307	i
 ada	307	i
 toplanması	307	i
 aydır	307	i
@@ -5352,7 +5361,6 @@ superior	307	i
 00'te	307	i
 nezarethanede	307	i
 popular	307	i
-verilecek	307	i
 toplantıya	307	i
 Büyük Millet Meclisi	307	i
 kovuşturmaya yer olmadığı	307	i
@@ -5363,7 +5371,6 @@ Read the text	307	i
 sona ermiştir	307	i
 aksi hâlde	307	i
 düşük olması	307	i
-hareket eden	307	i
 olma olasılığı	307	i
 iki saat	307	i
 sayılı Devlet	307	i
@@ -5387,6 +5394,7 @@ alternatif	306	i
 atıf	306	i
 rengi	306	i
 market	306	i
+buz	306	i
 vadeli	306	i
 Mahmut	306	i
 kıyafet	306	i
@@ -5403,6 +5411,7 @@ başkan	306	i
 kuruma	306	i
 amire	306	i
 arasındaki uzaklık	306	i
+iki nokta	306	i
 kelimesinin anlamı	306	i
 yardım eden	306	i
 Bakanlığına bağlı	306	i
@@ -5422,11 +5431,11 @@ anlattığı	306	i
 âşık	306	i
 anılan	306	i
 kıta	306	i
-başlayarak	306	i
 seçici	306	i
 kısmen	306	i
 döngüsü	306	i
 Onur	306	i
+diyen	306	i
 söylemiştir	306	i
 burun	306	i
 Yavuz	306	i
@@ -5452,8 +5461,10 @@ beyaz	305	i
 hizmeti	305	i
 yazma	305	i
 nötr	305	i
+esnek	305	i
 işlevsel	305	i
 aort	305	i
+hidrojen	305	i
 kesir	305	i
 dedem	305	i
 kapatılır	305	i
@@ -5466,6 +5477,7 @@ argue	305	i
 Subject	305	i
 sua	305	i
 ortaya çıkar	305	i
+etki eden	305	i
 izin alınması	305	i
 Dünya Savaşı	305	i
 vermek istemektedir	305	i
@@ -5480,22 +5492,21 @@ görevleri	305	i
 mağdurun	305	i
 başarılı	305	i
 kimliği	305	i
+elektrik	305	i
 aus	305	i
 anlatıcı	305	i
 okuyan	305	i
+çıkıyor	305	i
 kod	305	i
 ela	305	i
 göstererek	305	i
 glikoz	305	i
 satan	305	i
-diyen	305	i
 salonunda	305	i
 dal	305	i
-hidrojen	305	i
 ibadet	305	i
 eşlik	305	i
 olsaydı	305	i
-yay	305	i
 çarpma	305	i
 zincir	305	i
 gönderen	305	i
@@ -5505,7 +5516,6 @@ re'sen	305	i
 great	305	i
 você	305	i
 pelo	305	i
-elektrik	305	i
 Astsubay Kıdemli Çavuş	305	i
 hiçbir işlem yapmamak	305	i
 uygun Çince karşılığı	305	i
@@ -5516,11 +5526,11 @@ yıldan 3 yıla	305	i
 4925 sayılı Kanun’a	305	i
 önlemek	305	i
 kimse	305	i
+ilişkisi	304	i
 Dışişleri	304	i
 olması nedeniyle	304	i
 ortadan kalkar	304	i
-iki nokta	304	i
-hava direnci	304	i
+Yarım Küre'de	304	i
 Norm dayanaklı	304	i
 şikâyet edilen	304	i
 trafik kazası	304	i
@@ -5530,7 +5540,6 @@ yaptırım uygulanmaz	304	i
 ceza verilemez	304	i
 Ceza üçte	304	i
 etmiştir Yönetmeliğe	304	i
-ilişkisi	304	i
 anlamca en yakın seçenek	304	i
 Teşkilat ı Esasiye Kanunu	304	i
 üçte bir oranında indirilir	304	i
@@ -5539,7 +5548,9 @@ Yönetmeliğe göre bu uygulama	304	i
 ifadesinin	304	i
 eşleştirilmiştir	304	i
 nitelik	304	i
+kritik	304	i
 söyleyen	304	i
+ulaşır	304	i
 bilgilendirme	304	i
 gerçekleşmiştir	304	i
 dönük	304	i
@@ -5564,7 +5575,7 @@ noter	304	i
 süreç	304	i
 bilgiyi	304	i
 denetimi	304	i
-Yarım Küre'de	304	i
+Düz anlatım	304	i
 açık uçlu	304	i
 üçte iki	304	i
 bedelli askerlik	304	i
@@ -5586,6 +5597,7 @@ did not	304	i
 polis merkezine	304	i
 zihin yetersizliği	304	i
 Ich	304	i
+hal	304	i
 bekler	304	i
 gitti	304	i
 bahçe	304	i
@@ -5619,11 +5631,9 @@ tiyatro	303	i
 Haçlı	303	i
 natural	303	i
 error	303	i
-çıkıyor	303	i
 eşleştirme	303	i
 ödev	303	i
 dizi	303	i
-buz	303	i
 edildi	303	i
 AFAD	303	i
 kırığı	303	i
@@ -5631,12 +5641,10 @@ learners	303	i
 até	303	i
 türlü	303	i
 amirine	303	i
-Düz anlatım	303	i
 uygulamanın temel	303	i
 Programlı öğretim	303	i
 elde ettiği	303	i
 Olumsuz pekiştirme	303	i
-etki eden	303	i
 Adalet Bakanı	303	i
 Meydan Muharebesi	303	i
 geri alınması	303	i
@@ -5675,6 +5683,7 @@ Cenevre	303	i
 ilacın	303	i
 class	303	i
 foramen	303	i
+kavşakta	303	i
 Denetçiliği	303	i
 ibraz	303	i
 face	303	i
@@ -5693,6 +5702,7 @@ aranır	302	i
 ayırt edici	302	i
 neyi ifade	302	i
 nasıl olmalıdır	302	i
+hareket eder	302	i
 kaç metredir	302	i
 sahip olması	302	i
 izniyle yapılabilir	302	i
@@ -5715,9 +5725,7 @@ Thomas	302	i
 anı	302	i
 korku	302	i
 noch	302	i
-hal	302	i
 doğruluk	302	i
-kritik	302	i
 alınıp	302	i
 gönderilen	302	i
 pahalı	302	i
@@ -5734,16 +5742,15 @@ Yunanistan	302	i
 tugay	302	i
 ekran	302	i
 bekletilir	302	i
-kavşakta	302	i
 ödenmez	302	i
 difficult	302	i
 horas	302	i
 disease	302	i
 gerektiğini	302	i
+yarım	302	i
 sınava	302	i
 tarihten	302	i
 mali	302	i
-yarım	302	i
 kurulması	302	i
 aylıktan	302	i
 soruyor	302	i
@@ -5767,7 +5774,6 @@ yazar	302	i
 işlev	301	i
 wenn	301	i
 über	301	i
-esnek	301	i
 yaratıcı	301	i
 üçü	301	i
 mahalli	301	i
@@ -5775,10 +5781,11 @@ Hikmet	301	i
 Fransız	301	i
 satır	301	i
 doğrulama	301	i
-ulaşır	301	i
 bekleyen	301	i
+anlık	301	i
 azot	301	i
 gelmiş	301	i
+eksen	301	i
 ısrar	301	i
 mor	301	i
 liderlik	301	i
@@ -5795,7 +5802,7 @@ moins	301	i
 Turkish	301	i
 ask	301	i
 message	301	i
-hareket eder	301	i
+Kuzey Yarım	301	i
 toplu taşıma	301	i
 bakış açısı	301	i
 kaç metre	301	i
@@ -5812,6 +5819,7 @@ Bölge adliye	301	i
 Serbest Cumhuriyet	301	i
 Hizmet yerini	301	i
 6415 sayılı	301	i
+hızı kaç m s'dir	301	i
 türüne ne ad verilir	301	i
 cümlesinin en uygun Hollandaca	301	i
 yıl hapis cezasına mahkûm	301	i
@@ -5819,14 +5827,15 @@ yıl hapis cezasına mahkûm	301	i
 fiili hangi suçu oluşturur	301	i
 sayılı Kanun'a göre verilecek	301	i
 According to the passage	301	i
+eşittir	301	i
 Aralık	301	i
 tedavisi	301	i
 however	301	i
+öğrencilerine	301	i
 suçun	301	i
 Quelle	301	i
 tümleci	301	i
 são	301	i
-anlık	301	i
 gösterilmiştir	301	i
 back	301	i
 İnönü	301	i
@@ -5838,10 +5847,8 @@ anemi	301	i
 Fırkası	301	i
 due	301	i
 lei	301	i
-öğrencilerine	301	i
-eşittir	301	i
+serbestçe	301	i
 karakol	301	i
-Kuzey Yarım	301	i
 neyi gösterir	301	i
 iki kişi	301	i
 hâle gelen	301	i
@@ -5861,7 +5868,6 @@ Parçada anlam	301	i
 olayın	301	i
 bölgesi	301	i
 şirketin	301	i
-serbestçe	300	i
 görev ve yetkileri	300	i
 Sahil Güvenlik Komutanlığının	300	i
 Jandarma Genel Komutanının	300	i
@@ -5884,6 +5890,7 @@ kafiye	300	i
 biter	300	i
 bitişik	300	i
 çekilen	300	i
+düşey	300	i
 doğrultusunda	300	i
 dondurma	300	i
 mesaj	300	i
@@ -5905,7 +5912,9 @@ fiilin	300	i
 maddesine	300	i
 üzerindeki	300	i
 zorunda	300	i
+olmaksızın	300	i
 kabul eder	300	i
+yaz aylarında	300	i
 haber vermeden	300	i
 kelimesinin zıt	300	i
 Hava Harp	300	i
@@ -5945,9 +5954,9 @@ doldurmamış	300	i
 building	300	i
 fetal	300	i
 süren	300	i
-olmaksızın	300	i
-cezasına	300	i
 sonuçları	300	i
+cezasına	300	i
+denge	299	i
 olmasının temel nedeni	299	i
 seferberlik ve savaş	299	i
 hürriyetinden yoksun kılma	299	i
@@ -5960,12 +5969,13 @@ hapis veya adli	299	i
 sulh ceza hâkiminden	299	i
 convient le mieux	299	i
 yayımlanan	299	i
+çember	299	i
 gök	299	i
+söyleyip	299	i
 ayna	299	i
 oluşturması	299	i
 mutasyon	299	i
 üretir	299	i
-s'dir	299	i
 şeridi	299	i
 denkleminin	299	i
 acele	299	i
@@ -5978,11 +5988,12 @@ receive	299	i
 library	299	i
 closed	299	i
 species	299	i
+merkezî	299	i
 kimliğini	299	i
 vurgulaması gereken	299	i
+Kavram haritası	299	i
 temel fark	299	i
 hafta boyunca	299	i
-yaz aylarında	299	i
 internet sitesinde	299	i
 Kıdemli Çavuş	299	i
 kolluk personelinin	299	i
@@ -6006,12 +6017,9 @@ Zarar tespit	299	i
 yanıt	299	i
 öğrencileri	299	i
 yılın	299	i
-merkezî	299	i
 oluşumu	299	i
 Zafer	299	i
-söyleyip	299	i
 grid	299	i
-eksen	299	i
 kafa	299	i
 geometrik	299	i
 Kağan	299	i
@@ -6032,14 +6040,13 @@ verileri	298	i
 Askerî yardım	298	h
 geçmiş	298	i
 görüşme	298	i
-hızı kaç m s'dir	298	i
 kırk sekiz saat içinde	298	i
 koruyucu ve destekleyici tedbir	298	i
 Multiple Choice Single Answer	298	i
 olmadığı hâlde	298	i
 yaklaşık kaçtır	298	i
-Kavram haritası	298	i
 vermesi gereken	298	i
+çok kaç	298	i
 sosyal bilgiler	298	i
 aynı yıl	298	i
 Birleşmiş Milletler	298	i
@@ -6092,18 +6099,20 @@ possible	298	i
 lower	298	i
 dekanın	298	i
 planı	298	i
-denge	298	i
 almadan	298	i
 benzer	298	i
 Türkiye'ye	298	i
+bölgesinde	298	i
 yapıldığı	298	i
 mehr	297	i
 Yunan	297	i
+okunur	297	i
 karbondioksit	297	i
 ekmek	297	i
 geliş	297	i
 koyar	297	i
 görünen	297	i
+teğet	297	i
 gelerek	297	i
 Misak	297	i
 iğne	297	i
@@ -6111,7 +6120,6 @@ cins	297	i
 très	297	i
 d'un	297	i
 line	297	i
-bölgesinde	297	i
 çocukta	297	i
 soruşturmasında	297	i
 kavramlardan hangisiyle	297	i
@@ -6130,6 +6138,7 @@ you have	297	i
 aylıksız izin	297	i
 suç oluşur	297	i
 Yüksek Değerlendirme	297	i
+türleri	297	i
 etkin	297	i
 hiçbir fark yoktur	297	i
 Jandarma Genel Komutanlığının	297	i
@@ -6142,16 +6151,13 @@ hâkim onayına sunulur	297	i
 silah kullanma yetkisi	297	i
 sefer görev emri	297	i
 Mülkiye Teftiş Kurulu	297	i
-türleri	297	i
 kullanılmaz	297	i
 bilmesi	297	i
-okunur	297	i
 Tuna	297	i
 iskelet	297	i
 sorma	297	i
 çekme	297	i
 doğduğu	297	i
-teğet	297	i
 ondalık	297	i
 ilacı	297	i
 açıklanması	297	i
@@ -6161,6 +6167,7 @@ viral	297	i
 biyopsisinde	297	i
 gri	297	i
 edilmek	297	i
+mermi	297	i
 ces	297	i
 experts	297	i
 görevlendirilmesi	297	i
@@ -6179,6 +6186,7 @@ Toplantı ve Gösteri Yürüyüşleri	297	i
 Uluslararası koruma başvuru sahibi	297	i
 yapılmış	297	i
 çok düşük	297	i
+hızı kaç	297	i
 Kenar uzunlukları	297	i
 Millet Meclisi	297	i
 Seçim günü	297	i
@@ -6202,6 +6210,7 @@ köyde	296	i
 kurulun	296	i
 süresince	296	i
 Berlin	296	i
+değiştirerek	296	i
 çerçeve	296	i
 dev	296	i
 saklamak	296	i
@@ -6209,13 +6218,14 @@ buluyor	296	i
 kalma	296	i
 ezber	296	i
 bakarak	296	i
+inen	296	i
 arkadaşlarına	296	i
 adil	296	i
 kâğıda	296	i
 değişen	296	i
 Kaya	296	i
 içki	296	i
-düşey	296	i
+özdeş	296	i
 uymayan	296	i
 mektubu	296	i
 Bülent	296	i
@@ -6239,6 +6249,9 @@ hakkındaki	296	i
 alanda	296	i
 solunum	296	i
 derin	296	i
+paralel	296	i
+sıcaklık	296	i
+korumak	296	i
 ifadesinin Türkçe karşılığı	296	i
 süresi ne kadardır	296	i
 Sosyal Hizmetler Bakanlığı	296	i
@@ -6256,11 +6269,10 @@ Uluslararası koruma başvuru	296	i
 Quelle option convient	296	i
 pour le blanc	296	i
 anlama	296	i
-korumak	296	i
+yazmalarını istiyor	296	i
 yol açabilir	296	i
 sık görülen	296	i
 hiçbir etkisi	296	i
-çok kaç	296	i
 hastalığı nedeniyle	296	i
 İlçe belediye	296	i
 Disiplin cezaları	296	i
@@ -6279,13 +6291,12 @@ Gece saat	296	i
 edilmiştir Yönetmeliğe	296	i
 Sağlık komisyonu	296	i
 düşüncenin akışını	296	i
-değiştirerek	296	i
 itaat	296	i
-çember	296	i
 ertelenmiş	296	i
 ölen	296	i
 tamamlanır	296	i
 felsefi	296	i
+disk	296	i
 bozulması	296	i
 edilecek	296	i
 çıkarılmıştır	296	i
@@ -6311,11 +6322,11 @@ saatte	296	i
 mahkûmiyet	296	i
 çocuklara	296	i
 dereceli	296	i
-paralel	296	i
 sinir	296	i
 mahkemesinde	295	i
 words	295	i
 Bursa	295	i
+ulaştığı	295	i
 Fırat	295	i
 Yüce	295	i
 padişah	295	i
@@ -6336,17 +6347,16 @@ low	295	i
 move	295	i
 I've	295	i
 todo	295	i
+kimyasal	295	i
 hükmün açıklanmasının geri bırakılmasına	295	i
 Çalışma ve Sosyal Güvenlik	295	i
 Kolluk amirinin yazılı emri	295	i
 Kanun'a göre verilecek ceza	295	i
 İnsan Hakları ve Eşitlik	295	i
 derece deniz askerî yasak	295	i
-kimyasal	295	i
 hükümler	295	i
 arasındaki farkı	295	i
 yıllık süre	295	i
-yazmalarını istiyor	295	i
 Kış aylarında	295	i
 izin gerekmez	295	i
 hafta önce	295	i
@@ -6381,18 +6391,16 @@ görevine	295	i
 mecaz	294	i
 akışı	294	i
 maruz	294	i
-inen	294	i
 duyduğu	294	i
 belirleyip	294	i
 bakteri	294	i
-ulaştığı	294	i
+kaynama	294	i
 atmak	294	i
 çarpımı	294	i
 göndermiştir	294	i
 kömür	294	i
 enfeksiyonu	294	i
 rücu	294	i
-mermi	294	i
 transport	294	i
 centre	294	i
 konulabilir	294	i
@@ -6405,7 +6413,6 @@ günden	294	i
 tespiti	294	i
 yapısı	294	i
 ifadesini	294	i
-sıcaklık	294	i
 savcıya	294	i
 cezasını	294	i
 ücreti	294	i
@@ -6447,6 +6454,7 @@ oluşturma	294	i
 çeken	294	i
 oylama	294	i
 bakmak	294	i
+oluyor	294	i
 DKAB	294	i
 Yunus	294	i
 Sait	294	i
@@ -6512,12 +6520,12 @@ patlayıcı	293	i
 içsel	293	i
 dua	293	i
 şapka	293	i
-oluyor	293	i
 sürmesi	293	i
 Engin	293	i
-kaynama	293	i
+çubuk	293	i
 eklenmesi	293	i
-disk	293	i
+azalan	293	i
+C'de	293	i
 evlenme	293	i
 edecek	293	i
 getirilmiştir	293	i
@@ -6542,7 +6550,6 @@ expected	293	i
 istediği	293	i
 karşılanır	293	i
 üst düzey	293	i
-hızı kaç	293	i
 aile içi	293	i
 Savcılar Kurulu	293	i
 Kâzım Karabekir	293	i
@@ -6566,8 +6573,8 @@ vali onayıyla	293	i
 olağanüstü hal	293	i
 silah ruhsatı	293	i
 had been	293	i
-riski	293	i
 özelliği	293	i
+riski	293	i
 ortalaması	293	i
 kullanılmalıdır	293	i
 okuyor	293	i
@@ -6576,10 +6583,9 @@ okuyor	293	i
 baz	293	i
 sapma	293	i
 kılar	293	i
+kapak	293	i
 basamağı	293	i
 seçeneği	293	i
-özdeş	293	i
-azalan	293	i
 öngören	293	i
 kümesi	293	i
 sokak	293	i
@@ -6655,11 +6661,9 @@ düşünerek	292	i
 düşürür	292	i
 satılan	292	i
 göstergesidir	292	i
-kapak	292	i
 marka	292	i
 oyla	292	i
 kapsayan	292	i
-C'de	292	i
 see	292	i
 festival	292	i
 bakaya	292	i
@@ -6678,12 +6682,16 @@ salıverilme	292	i
 instead	292	i
 prazo	292	i
 sınıfa	292	i
+sırada	292	i
 yaşlı	292	i
+geçmek	292	i
+yolda	292	i
 ilçe emniyet müdürlüğünde görevli	292	i
 altı ay uzun süreli	292	i
 Cümleyi en uygun biçimde	292	i
 uygun biçimde tamamlayan seçeneği	292	i
 biçimde tamamlayan seçeneği bulunuz	292	i
+başlangıç	292	i
 müdürlüğünün	292	i
 Yönetmelikteki	292	i
 dönem sonu	291	i
@@ -6715,9 +6723,6 @@ polis memurları	291	i
 suçundan mahkûm	291	i
 gizli tutulur	291	i
 gizliliğini ihlal	291	i
-başlangıç	291	i
-sırada	291	i
-geçmek	291	i
 dışındadır	291	i
 faaliyeti	291	i
 kötüye	291	i
@@ -6754,7 +6759,6 @@ hear	291	i
 purpose	291	i
 available	291	i
 müdürlüğünde	291	i
-yolda	291	i
 tabidir	291	i
 Çoktan seçmeli test	291	i
 Kara Kuvvetleri Komutanlığı	291	i
@@ -6775,7 +6779,9 @@ birinci derece kara	291	i
 askerî yasak bölgesi	291	i
 Kolluk Gözetim Yönetmeliğine	291	i
 ilkesine	291	i
+basıncı	291	i
 sesli	291	i
+hatası	291	i
 ederse	291	i
 başkanlık	291	i
 adayın	291	i
@@ -6786,15 +6792,13 @@ materyal	291	i
 enfeksiyon	291	i
 kedi	291	i
 siz	291	i
-çubuk	291	i
+atılan	291	i
 çekilme	291	i
 bant	291	i
 Bekir	291	i
 proksimal	291	i
 görevlendirilir	291	i
 Musul	291	i
-hatası	291	i
-basıncı	291	i
 Kurula	291	i
 kabul ettiği	290	i
 yazılı sınav	290	i
@@ -6818,6 +6822,7 @@ savcısının yazılı	290	i
 Kanun kapsamındaki	290	i
 long term	290	i
 cümleyi bulunuz	290	i
+uzunluğu	290	i
 temsilcisi	290	i
 Hakan	290	i
 seçenekte	290	i
@@ -6829,6 +6834,7 @@ Avusturya	290	i
 dudak	290	i
 adları	290	i
 biten	290	i
+aktarım	290	i
 ünite	290	i
 zamir	290	i
 Peygamber'in	290	i
@@ -6837,7 +6843,6 @@ birebir	290	i
 explain	290	i
 yazılmalıdır	290	i
 suyla	290	i
-atılan	290	i
 onda	290	i
 kaybeder	290	i
 afiş	290	i
@@ -6861,6 +6866,7 @@ Bilgi Edinme Değerlendirme Kuruluna	290	i
 Consider the following statements	290	i
 işlemler	290	i
 tarihte	290	i
+Kuzey Yarım Küre'de	290	i
 olma olasılığı kaçtır	290	i
 ağır bir suç	290	i
 Sened i İttifak	290	i
@@ -6868,7 +6874,6 @@ Yerleşim yeri dışında	290	i
 Teftiş Kurulu Başkanı	290	i
 sınıf emniyet müdürlüğü	290	i
 3201 sayılı Kanun'un	290	i
-uzunluğu	290	i
 notu	290	i
 fark eden	290	i
 olası nedeni	290	i
@@ -6896,12 +6901,12 @@ kim yetkilidir	290	i
 Lisans mezunu	290	i
 özel harekât	290	i
 polis disiplin	290	i
+yola	289	i
 kayıtları	289	i
 yükümlüdür	289	i
 edat	289	i
 kahraman	289	i
 çeviri	289	i
-aktarım	289	i
 çıkıp	289	i
 kesici	289	i
 İmam	289	i
@@ -6927,7 +6932,6 @@ based	289	i
 built	289	i
 dei	289	i
 olayları	289	i
-yola	289	i
 düzey	289	i
 öncesinde	289	i
 başvuruyu	289	i
@@ -6940,9 +6944,9 @@ Kaybettirme	289	h
 hâline	289	i
 toplum	289	i
 derneğin	289	i
+kontrolü	289	i
 sayısını	289	i
 hastane	289	i
-kontrolü	289	i
 düşünmektedir	289	i
 annem	289	i
 durumun	289	i
@@ -6977,6 +6981,7 @@ yaklaşmama	289	i
 policy	289	i
 price	289	i
 konusunu işlerken	289	i
+Beyin fırtınası	289	i
 ilgisi yoktur	289	i
 ileri sürerek	289	i
 250 000	289	i
@@ -7007,7 +7012,6 @@ Değerlendirme Komisyonu	289	i
 deney	288	i
 Cumhurbaşkanının	288	i
 kaymakamın	288	i
-Kuzey Yarım Küre'de	288	i
 Tevhid i Tedrisat	288	i
 yıl hapis cezasına	288	i
 gün içinde karar	288	i
@@ -7063,16 +7067,15 @@ sayılı Kanun'a göre nasıl	288	i
 2021 22 sayılı Genelgeye	288	i
 Çarşı ve Mahalle Bekçileri	288	i
 görevini	288	i
+çıkarmak	288	i
 dikey	288	i
 kayıtlar	288	i
 açılır	288	i
 pazartesi	288	i
-çıkarmak	288	i
 kadında	288	i
 kabul edilemez	288	i
 cep telefonu	288	i
 ortadan kalkması	288	i
-Beyin fırtınası	288	i
 göz ardı	288	i
 Okul müdürünün	288	i
 TBMM Genel	288	i
@@ -7100,6 +7103,7 @@ mesai dışında	288	i
 Yönetmelik bakımından	288	i
 mal bildirimini	288	i
 sınıfında	287	i
+beyin	287	i
 bilinmeyen	287	i
 okuyup	287	i
 ulaşması	287	i
@@ -7110,6 +7114,9 @@ kulübü	287	i
 öğreniyor	287	i
 hiyerarşik	287	i
 Ramazan	287	i
+kapta	287	i
+tur	287	i
+sürat	287	i
 birliğe	287	i
 komutanlıkları	287	i
 kaldırılabilir	287	i
@@ -7122,7 +7129,7 @@ tiene	287	i
 Cuál	287	i
 olasılığı	287	i
 gereksiz	287	i
-beyin	287	i
+etmektedir	287	i
 kayıtlı	287	i
 kurumuna	287	i
 Öğretmenin en uygun	287	i
@@ -7144,8 +7151,9 @@ uygulamanın	287	i
 başarısız	287	i
 belediyeye	287	i
 Karadeniz	287	i
-etmektedir	287	i
+amaçla	287	i
 Komisyonunun	287	i
+Gösterip yaptırma	287	i
 görmezden gelmek	287	i
 kapsamında değerlendirilir	287	i
 mümkün olduğunca	287	i
@@ -7187,7 +7195,6 @@ istiyor Yönetmeliğe	287	i
 yaşında hastada	287	i
 Bey'in	287	i
 Güney	287	i
-amaçla	287	i
 gösterge	287	i
 Doruk	287	i
 bulan	287	i
@@ -7201,8 +7208,6 @@ mekân	287	i
 ermiştir	287	i
 seçilebilir	287	i
 yaklaşan	287	i
-tur	287	i
-sürat	287	i
 üzeri	287	i
 tırnak	287	i
 sormuştur	287	i
@@ -7247,6 +7252,7 @@ Passage 2 e mail	286	i
 kuralları	286	i
 üyelerin	286	i
 üstü	286	i
+enerjisi	286	i
 years	286	i
 Jean	286	i
 adla	286	i
@@ -7258,6 +7264,7 @@ ağı	286	i
 döngü	286	i
 ulaşmak	286	i
 yasaklanması	286	i
+çanta	286	i
 çizilen	286	i
 yürütülmesi	286	i
 Antalya	286	i
@@ -7273,6 +7280,7 @@ bitiminde	286	i
 friends	286	i
 decision	286	i
 lecture	286	i
+sıralama	286	i
 vermelidir	286	i
 ülkede	286	i
 parçada	286	i
@@ -7296,8 +7304,8 @@ Yasaklanmış hakların geri	286	i
 Müsabaka güvenlik amiri	286	i
 2860 sayılı Kanuna	286	i
 Altı ay kısa	286	i
+ders kitabındaki	286	i
 tekrar tekrar	286	i
-Gösterip yaptırma	286	i
 150 000	286	i
 ortaya çıkmıştır	286	i
 X'e bağlı	286	i
@@ -7325,17 +7333,16 @@ görev bölgesinde	286	i
 infaz hâkimi	286	i
 het best	286	i
 olmaması	286	i
-sıralama	286	i
 Devleti	286	i
 hukuku	286	i
 Hanım'ın	285	i
+altındaki	285	i
+yarıya	285	i
 hâllerde	285	i
 memurları	285	i
 danışman	285	i
 sonrasında	285	i
-altındaki	285	i
 sınırsız	285	i
-yarıya	285	i
 programı	285	i
 polisin	285	i
 Başkanlığına	285	i
@@ -7348,15 +7355,15 @@ gerektirdiği	285	i
 Latin	285	i
 rivayet	285	i
 sunulması	285	i
+büyür	285	i
 Taylan	285	i
 kahvaltı	285	i
 gıda	285	i
 asla	285	i
+neler	285	i
 A'ya	285	i
 cüzdanı	285	i
 bitiş	285	i
-çanta	285	i
-kapta	285	i
 ham	285	i
 garanti	285	i
 iletilir	285	i
@@ -7369,6 +7376,7 @@ Reis	285	i
 İsmet	285	i
 Amasya	285	i
 müfettişi	285	i
+statik	285	i
 vekil	285	i
 view	285	i
 evlat	285	i
@@ -7388,7 +7396,6 @@ haftada	285	i
 çıkarılır	285	i
 nöbetçi	285	i
 öğretmen öğrencilerin	285	i
-ders kitabındaki	285	i
 çok büyük	285	i
 bekleme süresini	285	i
 kavramla ifade	285	i
@@ -7434,11 +7441,11 @@ akış	284	i
 sunum	284	i
 hazırlanması	284	i
 vurgulaması	284	i
-büyür	284	i
 azdır	284	i
-neler	284	i
 kapasitesi	284	i
+Küre'de	284	i
 Nihat	284	i
+uzay	284	i
 açtı	284	i
 2'ye	284	i
 nihai	284	i
@@ -7514,13 +7521,12 @@ kılması	284	i
 yakalanması	284	i
 köpek	284	i
 elini	284	i
+küre	284	i
 oku	284	i
-Küre'de	284	i
 bakar	284	i
 uyma	284	i
 Kerim	284	i
 birleştiren	284	i
-uzay	284	i
 okudum	284	i
 düşme	284	i
 bölünmüş	284	i
@@ -7532,7 +7538,6 @@ belki	284	i
 Ulaştırma	284	i
 döviz	284	i
 lojistik	284	i
-statik	284	i
 trafiğe	284	i
 zati	284	i
 soit	284	i
@@ -7549,6 +7554,7 @@ etkilemez	284	i
 sistemine	284	i
 hizmet eder	284	i
 soldan sağa	284	i
+uzunluğu kaç	284	i
 yavaş yavaş	284	i
 bilim insanı	284	i
 kısa vadeli	284	i
@@ -7582,13 +7588,13 @@ tanısı alan	284	i
 Listening Part	284	i
 dayanarak	283	i
 kendisinin	283	i
+gerçekleşir	283	i
 gündür	283	i
 adım	283	i
 istenen	283	i
 makama	283	i
 sürer	283	i
 geçmesi	283	i
-gerçekleşir	283	i
 öğrenmek	283	i
 tanıma	283	i
 haksız	283	i
@@ -7626,6 +7632,7 @@ visitors	283	i
 çıkarılan	283	i
 yansıtır	283	i
 geleneksel	283	i
+verilmiş	283	i
 Millî Güvenlik Kurulunun	283	i
 Millî Savunma Bakanının	283	i
 Güney Yarım Küre'de	283	i
@@ -7642,11 +7649,10 @@ Kanun'a göre verilecek	283	i
 YUKK Uygulama Yönetmeliğine	283	i
 cümlesinin Yunanca karşılığı	283	i
 herkese	283	i
-verilmiş	283	i
+büyüktür	283	i
 memurunun	283	i
 ayıran temel	283	i
 dersinde öğretmen	283	i
-uzunluğu kaç	283	i
 kabul etmesi	283	i
 olmasının temel	283	i
 alması gereken	283	i
@@ -7698,8 +7704,7 @@ merkezine	282	i
 fiilen	282	i
 yardımcı	282	i
 sınavda	282	i
-büyüktür	282	i
-enerjisi	282	i
+istenir	282	i
 adayı	282	i
 görevlisinin	282	i
 sei	282	i
@@ -7710,8 +7715,10 @@ post	282	i
 koro	282	i
 ağzı	282	i
 Nehir	282	i
+m'dir	282	i
 çıkmış	282	i
 gövde	282	i
+homojen	282	i
 götürüp	282	i
 edilemeyen	282	i
 çağı	282	i
@@ -7754,7 +7761,6 @@ genel kolluğa teslim etmek	282	i
 Multiple Choice Multiple Answers	282	i
 III IV V Parçada	282	i
 dayanan	282	i
-istenir	282	i
 kimseye	282	i
 kurulur	282	i
 gerekçesi	282	i
@@ -7805,6 +7811,7 @@ TBMM Dilekçe	282	i
 polis amiri	282	i
 Yabancılara mahsus	282	i
 Hasan	281	i
+bölgedeki	281	i
 jandarmanın	281	i
 şartları	281	i
 hükümlerine	281	i
@@ -7845,6 +7852,7 @@ drug	281	i
 hour	281	i
 residents	281	i
 might	281	i
+yapacağı en uygun	281	i
 Askerî Ceza Kanunu	281	i
 polis ve jandarma	281	i
 Misak ı Millî	281	i
@@ -7873,21 +7881,22 @@ cümlesinin Macarca karşılığı	281	i
 Listen and Respond	281	i
 fills the blank	281	i
 gerektiği	281	i
-bölgedeki	281	i
 yangın	281	i
 sürece	281	i
 izinli	281	i
 Mayıs	281	i
 talebiyle	281	i
+arttıkça	281	i
 düzeyde	281	i
 Anayasa'ya	281	i
 even	281	i
 danışanın	281	i
 kurmak	281	i
 etkinliği	281	i
+yönünde	281	i
 rızasıyla	281	i
 katkı	281	i
-arttıkça	281	i
+artan	281	i
 evresinde	281	i
 Hizmetler	281	i
 bırakan	281	i
@@ -7902,6 +7911,7 @@ otorite	281	i
 şehre	281	i
 indeksi	281	i
 sokma	281	i
+iletim	281	i
 aldosteron	281	i
 2026'da	281	i
 imar	281	i
@@ -7915,7 +7925,6 @@ dehidrogenaz	281	i
 birds	281	i
 ilgilidir	280	i
 metinde	280	i
-artan	280	i
 ilkeleri	280	i
 kaçakçılık	280	i
 hiçbir fark	280	i
@@ -7966,7 +7975,6 @@ pode ser	280	i
 will not	280	i
 çevresi	280	i
 çalışmak	280	i
-yönünde	280	i
 belgeleri	280	i
 karaciğer	280	i
 geçersizdir	280	i
@@ -7995,6 +8003,7 @@ most accurate Turkish translation	280	i
 most accurate English translation	280	i
 sentence that best completes	280	i
 best completes the paragraph	280	i
+yapıyor	280	i
 isteği	280	i
 silahı	280	i
 completa	280	i
@@ -8004,12 +8013,10 @@ aruz	280	i
 Ehl	280	i
 bakılır	280	i
 ölçer	280	i
-m'dir	280	i
 kirliliği	280	i
 Ayla	280	i
 verilmemesi	280	i
 tuttuğu	280	i
-homojen	280	i
 Peygamber	280	i
 dede	280	i
 düğüm	280	i
@@ -8036,7 +8043,6 @@ nada	280	i
 nunca	280	i
 growing	280	i
 expensive	280	i
-yapacağı en uygun	280	i
 ifade eden kavram	280	i
 hiçbir etkisi yoktur	280	i
 İçişleri Bakanlığına bağlı	280	i
@@ -8079,6 +8085,7 @@ yeterlilik	279	i
 temsil eden	279	i
 öğrenme güçlüğü	279	i
 hep birlikte	279	i
+kinetik enerji	279	i
 Genel Müdürlük	279	i
 Büyükşehir belediye	279	i
 sivil kıyafetle	279	i
@@ -8119,15 +8126,17 @@ alanına	279	i
 hükmün	279	i
 artışı	279	i
 kurumunda	279	i
-yapıyor	279	i
 tanısı	279	i
 como	279	i
 abartma	279	i
 oluştuğu	279	i
 kum	279	i
+fırtınası	279	i
 bulur	279	i
 damla	279	i
+uydu	279	i
 çekip	279	i
+cisme	279	i
 gösterilebilir	279	i
 Aydın	279	i
 bis	279	i
@@ -8155,11 +8164,11 @@ remains	279	i
 remain	279	i
 recent	279	i
 nel	279	i
+konum	279	i
 olaylar	279	i
 istifa	279	i
 başvuruyor	279	i
 está	279	i
-konum	279	i
 karşısında	279	i
 öğrenciyi	279	i
 ailesinin	279	i
@@ -8201,14 +8210,12 @@ Choice Single Answer	278	i
 Diyalogda	278	i
 kip	278	i
 Melek	278	i
-fırtınası	278	i
 gerçekleştiği	278	i
 bıraktığı	278	i
 satıcı	278	i
 emin	278	i
 ürettiği	278	i
 Yasin	278	i
-uydu	278	i
 bulunamaz	278	i
 fikri	278	i
 yerleştirilmesi	278	i
@@ -8223,7 +8230,6 @@ celp	278	i
 Kırım	278	i
 ihale	278	i
 ajan	278	i
-iletim	278	i
 kısıtlayıcı	278	i
 age	278	i
 author	278	i
@@ -8243,6 +8249,8 @@ lise öğrencisi	278	i
 hâle gelmesi	278	i
 aynı biçimde	278	i
 Türk İslam	278	i
+büyük bölümü	278	i
+başka hiçbir	278	i
 ceza verir	278	i
 temel işlevi	278	i
 ince kenarlı	278	i
@@ -8310,6 +8318,7 @@ sulh ceza hâkiminin kararı	278	i
 600 Yurt İçi Satışlar	278	i
 Ukraynaca kelimesinin Türkçe karşılığı	278	i
 yerin	278	i
+yüzey	278	i
 babası	278	i
 belediyenin	278	i
 yapılmadan	278	i
@@ -8331,6 +8340,7 @@ verebileceği	277	i
 Ebru	277	i
 seçilmiş	277	i
 unsur	277	i
+erime	277	i
 gümüş	277	i
 1'e	277	i
 perspektif	277	i
@@ -8343,6 +8353,7 @@ sis	277	i
 yara	277	i
 kıkırdak	277	i
 teorisi	277	i
+izlenen	277	i
 onarım	277	i
 Marshall	277	i
 rules	277	i
@@ -8367,10 +8378,10 @@ istihdam	277	i
 yani	277	i
 işlemin	277	i
 üyeliği	277	i
+öğretmen öğrencilerine	277	i
 Aşırı genelleme	277	i
 Bey öğrencilerine	277	i
 Bilim insanları	277	i
-büyük bölümü	277	i
 izin almak	277	i
 yüksek puan	277	i
 fark eder	277	i
@@ -8411,7 +8422,7 @@ liman sınırları	277	i
 anlamında kullanılmıştır	277	i
 yüksektir	277	i
 koymak	277	i
-yüzey	277	i
+Dünya'nın	277	i
 üyelerinin	277	i
 tarihinde	277	i
 süreci	277	i
@@ -8451,9 +8462,9 @@ keskin	277	i
 ikame	277	i
 bütünlüğü	277	i
 ilişkilendirme	277	i
-küre	277	i
 Afrika	277	i
 görece	277	i
+Ekvator	277	i
 informal	277	i
 görülmektedir	277	i
 cm'lik	277	i
@@ -8467,7 +8478,6 @@ aştığı	277	i
 reşit	277	i
 kaydedilmez	277	i
 state	277	i
-izlenen	277	i
 TSH	277	i
 ödenek	277	i
 damga	277	i
@@ -8492,10 +8502,10 @@ halka	276	i
 öğretimi	276	i
 dışarı	276	i
 yönde	276	i
-Dünya'nın	276	i
 başvurmak	276	i
 annesi	276	i
 usulü	276	i
+kuvveti	276	i
 belgeler	276	i
 kararlar	276	i
 yabancılar	276	i
@@ -8504,15 +8514,14 @@ Sinan	276	i
 eşitlik	276	i
 tamamını	276	i
 maliyet	276	i
-öğretmen öğrencilerine	276	i
 önce gelir	276	i
 gereken temel	276	i
 görmezden gelip	276	i
-başka hiçbir	276	i
 ilan etmek	276	i
 uygun yaklaşımı	276	i
 kullanılmak üzere	276	i
 tespit ediyor	276	i
+kinetik enerjisi	276	i
 ifadesinin anlamı	276	i
 Arnavutça karşılığı	276	i
 müdahale edemez	276	i
@@ -8564,15 +8573,16 @@ konan	276	i
 mitokondri	276	i
 şans	276	i
 olgun	276	i
+yürüyerek	276	i
 koyduğu	276	i
 yiyecek	276	i
 olanı	276	i
-Ekvator	276	i
 kolaylaştırma	276	i
 hazırlamıştır	276	i
 fıkra	276	i
 tasavvufi	276	i
 silinmesi	276	i
+ivmesi	276	i
 ayrılabilir	276	i
 çevirme	276	i
 2'dir	276	i
@@ -8601,6 +8611,8 @@ blanc	276	i
 ettiğini	276	i
 sahiptir	276	i
 ayrılır	276	i
+yaparak	276	i
+ağırlık	276	i
 yaşına	276	i
 özellikleri	276	i
 verilerin	276	i
@@ -8634,10 +8646,9 @@ optie vult open plek	275	i
 insanın	275	i
 öğrencilerinin	275	i
 yana	275	i
-ağırlık	275	i
 öneri	275	i
 hücreli	275	i
-yaparak	275	i
+gidermek	275	i
 çıkarılması	275	i
 bağlar	275	i
 Dairesi	275	i
@@ -8675,6 +8686,7 @@ idari gözetim kararı	275	i
 derece deniz askerî	275	i
 Öğretmen Zeynep Hanım'ın	275	i
 Would you like	275	i
+max	275	i
 koku	275	i
 öğrenilen	275	i
 teşbih	275	i
@@ -8684,14 +8696,11 @@ oynama	275	i
 üretmek	275	i
 mıdır	275	i
 omurilik	275	i
-yürüyerek	275	i
 azalmıştır	275	i
 bardak	275	i
 kullanılacak	275	i
 olacağı	275	i
 Hilal	275	i
-cisme	275	i
-erime	275	i
 KDV	275	i
 kaldırmıştır	275	i
 olunca	275	i
@@ -8702,7 +8711,9 @@ sözler	275	i
 bilinmektedir	275	i
 list	275	i
 apikal	275	i
+faz	275	i
 görevlendireceği	275	i
+teoremi	275	i
 suis	275	i
 donc	275	i
 bıçağı	275	i
@@ -8783,10 +8794,10 @@ not only	275	i
 Welke optie	275	i
 isteğiyle	275	i
 sonucunda	275	i
-gidermek	275	i
 miktarda	275	i
 TBMM'nin	275	i
 tutanakla	275	i
+değişimi	274	i
 yükümlülük	274	i
 seçimi	274	i
 sayıları	274	i
@@ -8805,6 +8816,7 @@ Oya	274	i
 namaz	274	i
 aktarılması	274	i
 boru	274	i
+cismi	274	i
 tüp	274	i
 bildirilen	274	i
 Kore	274	i
@@ -8816,7 +8828,6 @@ nije	274	i
 Montessori	274	i
 Rize	274	i
 transit	274	i
-faz	274	i
 ganglion	274	i
 encore	274	i
 bij	274	i
@@ -8833,6 +8844,8 @@ duygusal	274	i
 iznine	274	i
 yolla	274	i
 medyada	274	i
+büyüklüğü	274	i
+kütlesi	274	i
 olmasına	274	i
 yerinin	274	i
 kullanması	274	i
@@ -8851,6 +8864,7 @@ komutanının yazılı	274	i
 yasak bölge	274	i
 Milletler Cemiyeti'ne	274	i
 sicil numarası	274	i
+kaç katıdır	274	i
 faaliyet gösteren	274	i
 Staphylococcus aureus	274	i
 bilgi verilmesi	274	i
@@ -8939,7 +8953,6 @@ Consider the following	273	i
 cümlesinin Ukraynaca karşılığı	273	i
 çıkarılabilecek	273	i
 hier	273	i
-max	273	i
 onunla	273	i
 Keşke	273	i
 konak	273	i
@@ -8947,12 +8960,13 @@ konak	273	i
 azaldığı	273	i
 sivri	273	i
 inancı	273	i
+izler	273	i
 Nail	273	i
 öfke	273	i
 dedi	273	i
 stok	273	i
-cismi	273	i
 kaplı	273	i
+öteleme	273	i
 treatment	273	i
 Islahat	273	i
 edilmemiş	273	i
@@ -9004,24 +9018,23 @@ kara askerî yasak bölgesi	273	i
 ikinci derece deniz askerî	273	i
 Talim ve Terbiye Kurulu	273	i
 flow of the paragraph	273	i
-değişimi	273	i
 yazısı	273	i
 yaşı	273	i
 less	273	i
 tarihsel	273	i
 müdürüne	273	i
 ölçmek	273	i
-büyüklüğü	273	i
+hızını	273	i
+noktasında	273	i
 soruşturmayı	273	i
 Yönetmeliğin	273	i
 ruhsatlı	273	i
 geldiği	273	i
 artırması	273	i
-hızını	273	i
 artış	273	i
 tanığın	273	i
 gelişimi	272	i
-noktasında	272	i
+yanılgıyı	272	i
 talimatı	272	i
 arter	272	i
 kapsamındaki	272	i
@@ -9033,9 +9046,7 @@ soy	272	i
 pusula	272	i
 koordinat	272	i
 uzatılması	272	i
-izler	272	i
 bilgilendirici	272	i
-öteleme	272	i
 kullanıcı	272	i
 winter	272	i
 können	272	i
@@ -9051,7 +9062,6 @@ basketbol	272	i
 sekonder	272	i
 bar	272	i
 kist	272	i
-teoremi	272	i
 j'ai	272	i
 feragat	272	i
 Street	272	i
@@ -9071,9 +9081,11 @@ transcrição	272	i
 ölçme aracı	272	i
 ortadan kaldırması	272	i
 etik ilkeler	272	i
+yanılgısını gidermek	272	i
+ekseni etrafında	272	i
 çok fazla	272	i
 olacak biçimde	272	i
-kinetik enerji	272	i
+dalga boyu	272	i
 Yoklama kaçağı	272	i
 görev yeri	272	i
 Dair Kanun	272	i
@@ -9135,17 +9147,15 @@ türüne	272	i
 deri	272	i
 tehlikeli	272	i
 cezaları	272	i
-kuvveti	272	i
+süreleri	272	i
 engelli	272	i
 tarihli	272	i
 işitme	272	i
 yazarın	272	i
 kardeşi	272	i
 soruyu	272	i
-yanılgıyı	272	i
 yağış	272	i
 birimine	272	i
-süreleri	272	i
 belgenin	272	i
 Komutanlığına	272	i
 şikâyeti	272	i
@@ -9203,6 +9213,7 @@ bulup	271	i
 keşfetme	271	i
 iyot	271	i
 Yiğit	271	i
+çukur	271	i
 çıplak	271	i
 gidiyor	271	i
 bölünür	271	i
@@ -9238,6 +9249,7 @@ ihbarı	271	i
 kapsamındadır	271	i
 uygulamak	271	i
 veriler	271	i
+seri	271	i
 ekibin	271	i
 TBMM'ye	271	i
 Orta Çağ	271	i
@@ -9247,7 +9259,6 @@ geri dönüşüm	271	i
 etmesi gereken	271	i
 aynı konuda	271	i
 hızla giden	271	i
-dalga boyu	271	i
 öğrenci vardır	271	i
 seçme hakkı	271	i
 edilmesi gereken	271	i
@@ -9348,6 +9359,7 @@ söylenen	270	i
 ilerler	270	i
 ılık	270	i
 eşleştirildiğinde	270	i
+birbirleriyle	270	i
 yapılmaması	270	i
 düşündürür	270	i
 redif	270	i
@@ -9392,7 +9404,7 @@ ilişkili	270	i
 başlıca	270	i
 hücresi	270	i
 zorlama	270	i
-seri	270	i
+yasası	270	i
 şartıyla	270	i
 dersi	270	i
 sağlanır	270	i
@@ -9406,7 +9418,6 @@ yetkilidir	270	i
 sentences	270	i
 yazım	270	i
 örneğin	270	i
-yasası	270	i
 karın	270	i
 aynı anlama gelir	270	i
 ayıran temel özellik	270	i
@@ -9444,11 +9455,10 @@ etkili olmuştur	270	i
 öne çıkaran	270	i
 uzun süren	270	i
 büyük olasılıkla	270	i
-yanılgısını gidermek	270	i
 hemen ardından	270	i
-ekseni etrafında	270	i
 cevap vermek	270	i
 çevrim içi	270	i
+potansiyel enerjisi	270	i
 eşkenar dörtgen	270	i
 izin verilmesi	270	i
 standart sapma	270	i
@@ -9510,14 +9520,13 @@ Ebü'l	270	i
 sınıflandırma	270	i
 kader	270	i
 esir	270	i
+önde	270	i
 olana	270	i
 hipotez	270	i
 çevrili	270	i
 yassı	270	i
-çukur	270	i
 ili	270	i
 kazanmıştır	270	i
-birbirleriyle	270	i
 Rus	270	i
 makale	270	i
 değerlendirilen	270	i
@@ -9559,7 +9568,9 @@ temperature	270	i
 pollution	270	i
 dönüşür	269	i
 gösteriyor	269	i
+haritası	269	i
 birimleri	269	i
+sisteminin	269	i
 kadının	269	i
 eşyanın	269	i
 partinin	269	i
@@ -9567,24 +9578,22 @@ partinin	269	i
 hükümlünün	269	i
 gazete	269	i
 boşluk	269	i
-haritası	269	i
 hâlâ	269	i
-kütlesi	269	i
+direnci	269	i
 hiçbiri	269	i
 Bakanlığa	269	i
 Komutanlığının	269	i
 rütbesi	269	i
 üyenin	269	i
+hareketi	269	i
 becerileri	269	i
 metnin	269	i
 benzetme	269	i
-sisteminin	269	i
 alanları	269	i
 yapmamak	269	i
 ayırma	269	i
 sendika	269	i
 yazılmış	269	i
-hareketi	269	i
 toplamak	269	i
 birliğine	269	i
 hizmete	269	i
@@ -9595,15 +9604,14 @@ ekler	269	i
 diyaloğu	269	i
 Merve	269	i
 koruyan	269	i
-önde	269	i
 kaybolur	269	i
 anlatılır	269	i
 Melike	269	i
+akan	269	i
 mum	269	i
 boğaz	269	i
 sağlayarak	269	i
 değiştirilebilir	269	i
-ivmesi	269	i
 keser	269	i
 oluşmuş	269	i
 dolduğu	269	i
@@ -9634,6 +9642,7 @@ uygun olması	268	i
 izlemesi gereken	268	i
 öne çıkar	268	i
 çok uzun	268	i
+yatay düzlemde	268	i
 Hale etkisi	268	i
 Van Hiele	268	i
 Yarın yağmur	268	i
@@ -9651,7 +9660,6 @@ Hediye alma	268	i
 birim amiri	268	i
 sona erdikten	268	i
 süresi dolmadan	268	i
-kaç katıdır	268	i
 Yarın sabah	268	i
 yetkisine sahiptir	268	i
 Siyasi haklar	268	i
@@ -9773,10 +9781,10 @@ atölyesinde	268	i
 koyan	268	i
 vida	268	i
 anket	268	i
+kabın	268	i
 science	268	i
 eğilimi	268	i
 izleyip	268	i
-akan	268	i
 birikmesi	268	i
 Muhammed'in	268	i
 kullanılmış	268	i
@@ -9816,13 +9824,14 @@ eine	268	i
 dönemin	268	i
 ikili	268	i
 benzeri	268	i
+yoldan	268	i
 etkiler	268	i
 kaynakları	268	i
+düzgün	268	i
 kanama	268	i
 şirkete	268	i
 kurulmuştur	267	i
 kurallarına	267	i
-direnci	267	i
 tanımı	267	i
 yıldız	267	i
 süresine	267	i
@@ -9926,6 +9935,8 @@ Ceren	267	i
 oturum	267	i
 koymuştur	267	i
 iletken	267	i
+momentum	267	i
+çelik	267	i
 0'dır	267	i
 Ayhan	267	i
 verilmemiştir	267	i
@@ -9940,6 +9951,7 @@ bileği	267	i
 egzersiz	267	i
 üre	267	i
 götürür	267	i
+kaybolan	267	i
 kesesi	267	i
 uterus	267	i
 restaurant	267	i
@@ -9960,8 +9972,8 @@ invented	267	i
 mejor	267	i
 kuramına	267	i
 üyeler	267	i
+sonucunu	267	i
 yönü	267	i
-yoldan	267	i
 taşıdığı	267	i
 imkânı	267	i
 gerekirse	267	i
@@ -9969,7 +9981,6 @@ eşyayı	267	i
 arkadaşı	267	i
 mağduru	267	i
 derecesi	266	i
-sonucunu	266	i
 eleştiri	266	i
 sorusu	266	i
 cumartesi	266	i
@@ -9991,6 +10002,7 @@ adlı eserin yazarı	266	i
 istiyor Bu uygulama	266	i
 istiyor Bu etkinliğin	266	i
 Tanılayıcı dallanmış ağaç	266	i
+Sürtünmesiz yatay düzlemde	266	i
 Jandarma Uzman Çavuş	266	i
 ceza infaz kurumunun	266	i
 askerî yasak bölge	266	i
@@ -10045,6 +10057,7 @@ ilkesine aykırıdır	266	i
 büyük bölümünü	266	i
 yapması gerekir	266	i
 temel özellik	266	i
+Sürtünmesiz yatay	266	i
 Mülkiyet hakkı	266	i
 ilan edilmiştir	266	i
 Kuvvet Komutanlıkları	266	i
@@ -10057,6 +10070,7 @@ yıllar önce	266	i
 savaş ilan	266	i
 Emir yazılı	266	i
 etkisiz hâle	266	i
+oranı kaçtır	266	i
 altına alma	266	i
 hangisinin görülmesi	266	i
 düz kas	266	i
@@ -10108,11 +10122,12 @@ salonda	266	i
 özerklik	266	i
 virgül	266	i
 inkâr	266	i
+frekansı	266	i
 bekletmek	266	i
 hızlandırmak	266	i
-kabın	266	i
 görüldüğü	266	i
 sürdürülebilir	266	i
+bırakılmalıdır	266	i
 muhtemel	266	i
 psikanalitik	266	i
 biyografi	266	i
@@ -10154,7 +10169,9 @@ became	266	i
 thousands	266	i
 içerir	266	i
 sessiz	266	i
+sıcaklığı	266	i
 bağlayıcı	266	i
+yarıçapı	266	i
 Elektronik kelepçe	265	h
 Cinsel saldırı	265	h
 yanılgıyı gidermek için kullanabileceği	265	i
@@ -10191,21 +10208,21 @@ programın	265	i
 bağı	265	i
 kuruluşu	265	i
 altın	265	i
-düzgün	265	i
 yasama	265	i
 sind	265	i
 Kasım	265	i
 vatandaşın	265	i
 paragraph	265	i
+aynıdır	265	i
+veriliyor	265	i
+yapıp	265	i
 değerini	265	i
 olaya	265	i
 toplantıda	265	i
 personele	265	i
 Kolluğun yetkisi	265	h
 Silah yasağı	265	h
-aynıdır	265	i
 güçlüğü	265	i
-yapıp	265	i
 ekibinin	265	i
 kayıtlarını	265	i
 sınavına	265	i
@@ -10214,15 +10231,12 @@ kommt	265	i
 ezgi	265	i
 sorar	265	i
 Nil	265	i
-frekansı	265	i
 vaka	265	i
 çınar	265	i
 enlem	265	i
-bırakılmalıdır	265	i
 inceleyerek	265	i
 köşe	265	i
 bacak	265	i
-çelik	265	i
 göndererek	265	i
 3'ü	265	i
 litre	265	i
@@ -10232,7 +10246,6 @@ Mekteb	265	i
 uğradığı	265	i
 penisilin	265	i
 gecikmiş	265	i
-kaybolan	265	i
 attention	265	i
 ihracat	265	i
 som	265	i
@@ -10242,6 +10255,7 @@ tutulumu	265	i
 innerve	265	i
 aureus	265	i
 anlaşılıyor	265	i
+ray	265	i
 velayet	265	i
 It's	265	i
 shift	265	i
@@ -10256,6 +10270,7 @@ lot	265	i
 rain	265	i
 Satz	265	i
 Summarize	265	i
+baştan	264	i
 ürünleri	264	i
 sağlama	264	i
 parayı	264	i
@@ -10272,6 +10287,7 @@ bitki örtüsünün	264	i
 önceden belirlenmiş	264	i
 Anekdot kaydı	264	i
 çok kısa	264	i
+kavram yanılgısını	264	i
 Eylem Planı	264	i
 uzaklık kaç	264	i
 Van Gölü	264	i
@@ -10298,7 +10314,6 @@ beş yıldır	264	i
 Mondros Ateşkes	264	i
 Türkiye Selçuklu	264	i
 Eski kamu	264	i
-oranı kaçtır	264	i
 ince motor	264	i
 hücre içi	264	i
 uzun dönemde	264	i
@@ -10361,8 +10376,8 @@ des Textes	264	i
 seçeneği bulunuz	264	i
 yıllar	264	i
 yerleri	264	i
-baştan	264	i
 paylaşmak	264	i
+araçlar	264	i
 olayda	264	i
 katılması	264	i
 köyün	264	i
@@ -10418,9 +10433,7 @@ saatleri	264	i
 insanlar	264	i
 ildeki	264	i
 aralığı	264	i
-araçlar	264	i
 ilişkiler	264	i
-yarıçapı	264	i
 bakanlığın	264	i
 muhtarın	264	i
 yetkisini	264	i
@@ -10429,23 +10442,29 @@ kurumları	264	i
 öğrencilerle	264	i
 sayının	264	i
 varlığı	264	i
+sayısal	264	i
 bugünkü	264	i
 gerektiğinde	264	i
 kesintisiz	264	i
+odada	264	i
+katıdır	264	i
 avukatı	264	i
 onaylı	264	i
 bütünüyle	264	i
 tümdengelim	264	i
+bilye	264	i
 mürsel	264	i
 Hint	264	i
 hay	264	i
 anlatılan	264	i
 örtüsünün	264	i
+aktarılan	264	i
 örüntü	264	i
 ekolojik	264	i
 geliştirdiği	264	i
 ozon	264	i
 örgün	264	i
+yaklaşır	264	i
 4'tür	264	i
 eğitsel	264	i
 teaching	264	i
@@ -10468,7 +10487,6 @@ lökosit	264	i
 Garip	264	i
 sarhoş	264	i
 aşarsa	264	i
-ray	264	i
 avoir	264	i
 qu'elle	264	i
 zin	264	i
@@ -10487,11 +10505,8 @@ feira	264	i
 began	264	i
 curso	264	i
 ayrımı	263	i
-veriliyor	263	i
 planlama	263	i
 arkadaşının	263	i
-sayısal	263	i
-odada	263	i
 üçgenin	263	i
 safra	263	i
 düzeyinin	263	i
@@ -10545,6 +10560,7 @@ nasıl hesaplanır	263	i
 fazla çalışma	263	i
 Güvenlik Kurumu	263	i
 Gümrük Birliği	263	i
+büyüklüğü kaç	263	i
 akıl hastalığı	263	i
 önlemek amacıyla	263	i
 onayına bağlıdır	263	i
@@ -10599,9 +10615,10 @@ periferik yaymada	263	i
 cümlesinin Yunanca	263	i
 düzeltme	263	i
 konusunu	263	i
-sıcaklığı	263	i
 babanın	263	i
+yanılgısı	263	i
 başlamak	263	i
+merkezinin	263	i
 yoksun	263	i
 alana	263	i
 Binbaşı	263	i
@@ -10649,14 +10666,12 @@ moment	263	i
 özet	263	i
 bilinir	263	i
 silme	263	i
-bilye	263	i
 Muhammed	263	i
 sanki	263	i
 midir	263	i
 kroki	263	i
 ortaöğretim	263	i
 başlayacak	263	i
-yaklaşır	263	i
 üçer	263	i
 yürüyen	263	i
 Mimar	263	i
@@ -10710,13 +10725,12 @@ konsolosluğuna	263	i
 cidade	263	i
 under	263	i
 yüksekliği	263	i
-yanılgısı	263	i
 hasar	263	i
-katıdır	263	i
 yaparken	263	i
 Denetleme	263	i
 harç	263	i
 sicile	263	i
+parçası	262	i
 bölümünde	262	i
 hazırlanan	262	i
 değerleri	262	i
@@ -10775,12 +10789,11 @@ Multiple Choice Multiple	262	i
 Choice Multiple Answers	262	i
 complète le mieux	262	i
 merkezli	262	i
-parçası	262	i
 puanlama	262	i
 desteği	262	i
 geliri	262	i
 ederken	262	i
-merkezinin	262	i
+sisteme	262	i
 içeriği	262	i
 kurulunda	262	i
 örgütünün	262	i
@@ -10811,7 +10824,6 @@ heykel	262	i
 kaydetmek	262	i
 dağıtılması	262	i
 anekdot	262	i
-aktarılan	262	i
 Golgi	262	i
 hacer	262	i
 km'dir	262	i
@@ -10819,6 +10831,7 @@ Erol	262	i
 Aylin	262	i
 sadaka	262	i
 görebilir	262	i
+patlama	262	i
 görünmeyen	262	i
 HCl	262	i
 anlatmıştır	262	i
@@ -10863,10 +10876,10 @@ può	262	i
 çoğul	261	i
 inceleyen	261	i
 formu	261	i
+havada	261	i
 tehlikeye	261	i
 sıfatıyla	261	i
 demiştir	261	i
-sisteme	261	i
 kaymakamlığa	261	i
 beyanı	261	i
 evet hayır	261	i
@@ -10874,18 +10887,15 @@ Düzey belirleyici	261	i
 bilimsel süreç	261	i
 nasıl etkiler	261	i
 yoluyla öğretim	261	i
+kavram yanılgısı	261	i
 kontrol edilir	261	i
 İskelet kası	261	i
 ayak izi	261	i
 İklim Değişikliği	261	i
-kavram yanılgısını	261	i
 Doğrudan öğretim	261	i
 eğitim merkezi	261	i
 öğrenci aynı	261	i
-yatay düzlemde	261	i
 büyükten küçüğe	261	i
-potansiyel enerjisi	261	i
-kinetik enerjisi	261	i
 onayı olmadan	261	i
 iki kişinin	261	i
 izin verdiği	261	i
@@ -10914,6 +10924,7 @@ eğitim müdürlüğü	261	i
 sayılı KHK	261	i
 Ermenice karşılığı	261	i
 verilmeden önce	261	i
+sabit sıcaklıkta	261	i
 uygun Hollandaca	261	i
 içinde sulh	261	i
 olması hâlinde	261	i
@@ -10973,10 +10984,10 @@ yaşanan	261	i
 yönetici	261	i
 soruları	261	i
 dışından	261	i
-havada	261	i
 yolları	261	i
 delilleri	261	i
 bölgeye	261	i
+katsayısı	261	i
 hesaplanır	261	i
 sorumlusu	261	i
 yenileme	261	i
@@ -10994,6 +11005,8 @@ Anadolu'da	261	i
 değerler	261	i
 ilçedeki	261	i
 sembolik	261	i
+evrensel	261	i
+yolun	261	i
 tutarı	261	i
 eğitime	261	i
 devlete	261	i
@@ -11007,7 +11020,6 @@ yapılmasını	261	i
 anahtar	261	i
 sayılar	261	i
 düzenini	261	i
-yolun	261	i
 dörtte	261	i
 belgesini	261	i
 katılmak	261	i
@@ -11033,7 +11045,7 @@ yerleşme	260	i
 değilim	260	i
 Gönül	260	i
 muhtaç	260	i
-patlama	260	i
+yörünge	260	i
 alüminyum	260	i
 Batuhan	260	i
 tamamlanması	260	i
@@ -11088,7 +11100,6 @@ kaynaklı	260	i
 kanıt	260	i
 taşımak	260	i
 denize	260	i
-evrensel	260	i
 süreler	260	i
 Öğretmen Hakan Bey	260	i
 soruyor Doğru cevap	260	i
@@ -11174,7 +11185,7 @@ uzun boylu	260	i
 büyük bölümünün	260	i
 temel yararı	260	i
 gereken nokta	260	i
-kavram yanılgısı	260	i
+yapmak istiyor	260	i
 eden kavram	260	i
 uygun tutumu	260	i
 hep aynı	260	i
@@ -11268,6 +11279,8 @@ Güvenlik Hizmetlerine Dair Kanun	260	i
 seferberlik ve savaş hâlinde	260	i
 Radyo ve Televizyon Üst	260	i
 bulunuyor En olası tanı	260	i
+kaç m s dir	260	i
+sin37 0 6 cos37	260	i
 hapis cezasına mahkûm edilmiştir	260	i
 Tebliğden itibaren 15 gün	260	i
 tarihinden itibaren bir yıl	260	i
@@ -11318,6 +11331,7 @@ görünmez	259	i
 toz	259	i
 Melih	259	i
 oruç	259	i
+izleyeceği	259	i
 değerlendirilebilir	259	i
 dönüt	259	i
 bekletme	259	i
@@ -11377,18 +11391,18 @@ büyükşehir	259	i
 yardımı	259	i
 hepatit	259	i
 gösterilen	259	i
+açıklamak	259	i
 dile	259	i
 kaçan	259	i
 boyun	259	i
 sonuçlarını	259	i
 elektron	259	i
+direnç	259	i
 zararı	259	i
 haklıdır	259	i
-katsayısı	259	i
 astsubayı	259	i
 ateşli	259	i
 müdürlüğünden	259	i
-açıklamak	259	i
 anahtarı	259	i
 izlemek	259	i
 tabloda	259	i
@@ -11397,7 +11411,9 @@ isterse	259	i
 maddeler	259	i
 sınırlıdır	259	i
 düzensiz	258	i
+ortasında	258	i
 riskini	258	i
+yapmaz	258	i
 varlık	258	i
 eğitimin	258	i
 tekrarlayan	258	i
@@ -11409,13 +11425,13 @@ temel ilke	258	i
 uygun uygulama	258	i
 tekrar ettirmek	258	i
 kanıta dayalı	258	i
-yapmak istiyor	258	i
 Öğretmenin vurgulaması	258	i
 sınıftaki öğrencilerin	258	i
 nüfus yoğunluğu	258	i
 ilişkisi yoktur	258	i
 kendine özgü	258	i
 gereksiz yere	258	i
+aynı odada	258	i
 gelme olasılığı	258	i
 yüzey alanı	258	i
 gücüne sahip	258	i
@@ -11435,6 +11451,7 @@ bildiriminde bulunma	258	i
 ifadesini almak	258	i
 doğum tarihi	258	i
 kabul edilirse	258	i
+olacak şekilde	258	i
 192 168	258	i
 bilgi işlem	258	i
 İnce bağırsak	258	i
@@ -11444,14 +11461,13 @@ kayıt dışı	258	i
 sokağa çıkma	258	i
 Türk vatandaşlarının	258	i
 dış ticaret	258	i
-büyüklüğü kaç	258	i
 yıl hizmet	258	i
 iki basamaklı	258	i
 ağır basan	258	i
 altına alınır	258	i
 ilçe millî	258	i
 aynı cins	258	i
-sabit sıcaklıkta	258	i
+kaç N'dur	258	i
 Elle est	258	i
 toutes les	258	i
 Gürcüce karşılığı	258	i
@@ -11514,18 +11530,21 @@ Single Answer	258	i
 soran	258	i
 deyim	258	i
 rahat	258	i
+uyguluyor	258	i
 sunuyor	258	i
 fahren	258	i
+ayrıldıktan	258	i
 eklenerek	258	i
 uygulandığı	258	i
+çapı	258	i
 Sevda	258	i
 lamba	258	i
 kaydetme	258	i
 buçuk	258	i
 Amerika	258	i
 görülebilir	258	i
+düşüyor	258	i
 oluşturuyor	258	i
-izleyeceği	258	i
 uzatır	258	i
 yürür	258	i
 ünlem	258	i
@@ -11538,6 +11557,7 @@ görüp	258	i
 hangisinden	258	i
 pratik	258	i
 bileşke	258	i
+maksimum	258	i
 esse	258	i
 müfettişleri	258	i
 enkaz	258	i
@@ -11591,12 +11611,9 @@ kitchen	258	i
 mañana	258	i
 fiilinin	258	i
 gözden	258	i
-ortasında	258	i
 ilişkileri	258	i
 başlama	258	i
 yaşta	258	i
-direnç	258	i
-yapmaz	258	i
 başladı	258	i
 nüfusu	258	i
 aramak	258	i
@@ -11620,11 +11637,13 @@ verilmesini	258	i
 Anayasası	258	i
 malın	258	i
 suçlardan	258	i
+Öğretmenin kullandığı yöntem	258	i
 tamamen ortadan kaldırması	258	i
 tamamen ortadan kaldırmak	258	i
 Kelime ilişkilendirme testi	258	i
 Gece ve gündüz	258	i
 diyor Bu yanılgının	258	i
+iki nokta arasındaki	258	i
 hiçbir şey yapmamak	258	i
 uygulama en çok	258	i
 Divan ı Hümayun	258	i
@@ -11706,25 +11725,20 @@ overall	257	i
 Auto	257	i
 Friedrich	257	i
 pre	257	i
-uyguluyor	257	i
 kullanılmamıştır	257	i
 Tevfik	257	i
-ayrıldıktan	257	i
 ahiret	257	i
 kör	257	i
 rubrik	257	i
 bilir	257	i
-çapı	257	i
 vücudun	257	i
 çelişki	257	i
 sağlayacak	257	i
-düşüyor	257	i
 Nesrin	257	i
 çizelgesi	257	i
 bak	257	i
 düştü	257	i
 çarpan	257	i
-maksimum	257	i
 kadı	257	i
 mühür	257	i
 Cihan	257	i
@@ -11793,7 +11807,6 @@ diyor Öğretmenin bu düşünceyi	257	i
 1632 sayılı Askerî Ceza	257	i
 çıkarılabilecek en uygun sonuç	257	i
 sayılı Kanun'a göre yukarıdakilerden	257	i
-sin37 0 6 cos37	257	i
 yıl ve her hâlde	257	i
 Ağır ceza mahkemesi başkanı	257	i
 5237 sayılı Türk Ceza	257	i
@@ -11834,6 +11847,7 @@ besten in die Lücke	257	i
 die Lücke des Textes	257	i
 phrase complète le mieux	257	i
 ders sırasında	257	i
+kullandığı yöntem	257	i
 olması gerektiğini	257	i
 auf die	257	i
 mit dem	257	i
@@ -11845,6 +11859,7 @@ dönem boyunca	257	i
 teşvik etmek	257	i
 ders kitabı	257	i
 uzun olması	257	i
+baştan sona	257	i
 Selim Bey	257	i
 Yapılandırılmış grid	257	i
 Hücre zarı	257	i
@@ -11859,7 +11874,6 @@ sahibine teslim	257	i
 bilgi vermeden	257	i
 olduğuna karar	257	i
 internet üzerinden	257	i
-aynı odada	257	i
 sütun grafiğinde	257	i
 yağmur yağarsa	257	i
 hangisiyle ifade	257	i
@@ -11882,7 +11896,6 @@ sona ermiş	257	i
 Sultan Mehmet	257	i
 şikâyet dilekçesi	257	i
 Yüksek güvenlikli	257	i
-olacak şekilde	257	i
 sol ventrikül	257	i
 sorumluluk alanı	257	i
 İşbirliği Teşkilatı	257	i
@@ -11952,8 +11965,10 @@ yazmıştır	257	i
 etmesini	257	i
 yazıyla	257	i
 sayma	257	i
+yoğunluğu	257	i
 satışı	257	i
 Türkiye'deki	257	i
+yerden	257	i
 kuvvetlerinin	257	i
 dışıdır	257	i
 öğretmenler	257	i
@@ -11974,7 +11989,6 @@ seçmeli	256	i
 olduğunda	256	i
 öncelikli	256	i
 kardeş	256	i
-yerden	256	i
 babam	256	i
 tarafların	256	i
 Almanya	256	i
@@ -12024,6 +12038,7 @@ ertelenebilir	256	i
 asetil	256	i
 gitmesi	256	i
 travma	256	i
+takas	256	i
 dag	256	i
 hemoliz	256	i
 fatura	256	i
@@ -12063,6 +12078,8 @@ bağış	256	i
 bebekte	256	i
 gerekçeli	256	i
 çözümü	256	i
+yüzü	256	i
+üstünde	256	i
 aileye	256	i
 infazı	256	i
 konulur	256	i
@@ -12072,7 +12089,6 @@ insanların	256	i
 yüzünden	256	i
 engeller	256	i
 öğrencilerinden	256	i
-yoğunluğu	256	i
 organik	256	i
 destekler	256	i
 dinin	256	i
@@ -12080,12 +12096,9 @@ gelmek	256	i
 doğumdan	256	i
 görevidir	256	i
 anlamlısı	256	i
-yüzü	256	i
-üstünde	256	i
 yolunda	256	i
 başvurusunu	256	i
 silahsız	256	i
-Öğretmenin kullandığı yöntem	255	i
 durumu en iyi	255	i
 tamamen ortadan kalkması	255	i
 Analitik dereceli puanlama	255	i
@@ -12095,10 +12108,8 @@ Analitik dereceli puanlama	255	i
 gidermek için kullanabileceği	255	i
 vurgulaması gereken nokta	255	i
 diyor Öğretmenin vurgulaması	255	i
-iki nokta arasındaki	255	i
 arasındaki uzaklık kaç	255	i
 Türkiye İstatistik Kurumu	255	i
-Sürtünmesiz yatay düzlemde	255	i
 Astsubay Meslek Yüksekokulu	255	i
 TSK Disiplin Kanunu	255	i
 Türk Silahlı Kuvvetlerinin	255	i
@@ -12153,7 +12164,6 @@ amirleri	255	i
 komisyona	255	i
 ücretin	255	i
 giderler	255	i
-kullandığı yöntem	255	i
 yanı sıra	255	i
 öne çıkarır	255	i
 adlı eserinde	255	i
@@ -12161,7 +12171,6 @@ anlamına gelir	255	i
 ele alan	255	i
 olmasının nedeni	255	i
 doğu batı	255	i
-baştan sona	255	i
 Kemal Bey	255	i
 aynı anlama	255	i
 etmek istiyor	255	i
@@ -12170,6 +12179,7 @@ Tanılayıcı değerlendirme	255	i
 Yakından uzağa	255	i
 içinde kalan	255	i
 sağlamak amacıyla	255	i
+geri dönüş	255	i
 güvenliğini tehlikeye	255	i
 aritmetik ortalaması	255	i
 pozitif tam	255	i
@@ -12207,6 +12217,7 @@ nefes darlığı	255	i
 avuç içi	255	i
 hacmi kaç	255	i
 kaç santimetredir	255	i
+Kenar uzunluğu	255	i
 kırmızı ışık	255	i
 Ekonomik İşbirliği	255	i
 başkanı kimdir	255	i
@@ -12289,6 +12300,7 @@ Arap	255	i
 emrini	255	i
 ifadeyi	255	i
 niteliğindedir	255	i
+kışın	255	i
 kaydını	255	i
 taşımaz	255	i
 Osmanlı'nın	255	i
@@ -12318,7 +12330,9 @@ fıkıh	255	i
 Furkan	255	i
 duman	255	i
 mutfak	255	i
+korunumu	255	i
 giriyor	255	i
+silindir	255	i
 NaOH	255	i
 duyan	255	i
 doing	255	i
@@ -12335,9 +12349,9 @@ oluşturabilir	255	i
 biriken	255	i
 flow	255	i
 fair	255	i
-takas	255	i
 varsayılırsa	255	i
 break	255	i
+uygulanıyor	255	i
 scale	255	i
 prostat	255	i
 prolaktin	255	i
@@ -12367,6 +12381,7 @@ reunião	255	i
 biblioteca	255	i
 soient	255	i
 yüzyılda	255	i
+konumu	255	i
 tanım	255	i
 saatinde	255	i
 etkinliğin	255	i
@@ -12375,7 +12390,6 @@ failin	255	i
 fiiller	255	i
 derse	255	i
 kapsamına	255	i
-kışın	255	i
 öncelik	255	i
 kısmını	255	i
 araçların	255	i
@@ -12399,9 +12413,10 @@ hakların	254	i
 hakkına	254	i
 muaftır	254	i
 valiliğin	254	i
-konumu	254	i
 çalışmaları	254	i
+etmez	254	i
 kavramları	254	i
+bağlama	254	i
 ürünlerin	254	i
 kavramlar	254	i
 hızının	254	i
@@ -12411,12 +12426,12 @@ formal	254	i
 birliğin	254	i
 texte	254	i
 beceriyi	254	i
-bağlama	254	i
 dirençli	254	i
 etmeye	254	i
 kurallar	254	i
 aralıklı	254	i
 yüklü	254	i
+sürenin	254	i
 yerindedir	254	i
 haklarını	254	i
 özgürlüğü	254	i
@@ -12443,7 +12458,7 @@ Piaget	254	i
 vicdan	254	i
 desteklenmesi	254	i
 kıraat	254	i
-yörünge	254	i
+uyan	254	i
 pizza	254	i
 kayma	254	i
 ishte	254	i
@@ -12575,12 +12590,11 @@ yaklaşık iki	253	i
 düşünceyi geliştirme	253	i
 Sayısal verilerden	253	i
 soru hazırlama	253	i
-geri dönüş	253	i
 dakika içinde	253	i
-Sürtünmesiz yatay	253	i
 girmeden önce	253	i
 sınav kaygısı	253	i
 gün saat	253	i
+tamamen yok	253	i
 Cumhuriyet döneminde	253	i
 başarısız olmuştur	253	i
 yoluna devam	253	i
@@ -12596,12 +12610,12 @@ Kül Tigin	253	i
 karşı taraf	253	i
 Erzurum Kongresi	253	i
 kabul edebilir	253	i
+saat yönünde	253	i
 açı kaç	253	i
 göz önünde	253	i
 bilinci açık	253	i
 spektrum bozukluğu	253	i
 olması beklenir	253	i
-Kenar uzunluğu	253	i
 ürik asit	253	i
 kenarlı mercek	253	i
 saat kaçta	253	i
@@ -12704,8 +12718,8 @@ odaklı	253	i
 uygunluk	253	i
 ayrılmış	253	i
 yıllardır	253	i
+problemi	253	i
 zorunluluğu	253	i
-sürenin	253	i
 kazanç	253	i
 sebebiyle	253	i
 karsinom	253	i
@@ -12718,6 +12732,7 @@ Bütüncül dereceli puanlama	253	i
 soruyor Doğru yanıt	253	i
 Test tekrar test	253	i
 can ve mal	253	i
+kavram yanılgısını gidermek	253	i
 dikkat etmesi gereken	253	i
 gereken en önemli	253	i
 farkı en iyi	253	i
@@ -12804,7 +12819,6 @@ yazılması	253	i
 estetik	253	i
 nedenleri	253	i
 bilinçli	253	i
-etmez	253	i
 sayfa	253	i
 gruplar	253	i
 üste	253	i
@@ -12813,7 +12827,6 @@ koyup	253	i
 parlak	253	i
 incelemesi	253	i
 açığa	253	i
-problemi	253	i
 süredir	253	i
 cezaya	253	i
 idarenin	253	i
@@ -12825,6 +12838,7 @@ amaçlar	253	i
 basamaklı	253	i
 düşünceyi	253	i
 masa	253	i
+parçaya	253	i
 haklı	253	i
 kurumların	253	i
 katılma	253	i
@@ -12851,14 +12865,17 @@ sunulan	252	i
 belirliyor	252	i
 ribozom	252	i
 toplandığı	252	i
+çelişir	252	i
 veda	252	i
-uyan	252	i
+davranan	252	i
 çözelti	252	i
 yeme	252	i
+yapılmamıştır	252	i
 çaba	252	i
 magnezyum	252	i
 hilesiz	252	i
 integralinin	252	i
+dır	252	i
 kam	252	i
 hemşire	252	i
 Çakmak	252	i
@@ -12911,7 +12928,6 @@ gençlik	252	i
 bilgiye	252	i
 kavramını	252	i
 alanlarda	252	i
-parçaya	252	i
 dinlenme	252	i
 manevi	252	i
 Kars	252	i
@@ -12942,8 +12958,8 @@ farklı biçimde	252	i
 basamak değeri	252	i
 asal sayı	252	i
 muaf tutmak	252	i
+Aynı sıcaklıkta	252	i
 hâle getirilmesi	252	i
-tamamen yok	252	i
 hâle getirir	252	i
 okuma güçlüğü	252	i
 hikâye edici	252	i
@@ -12965,13 +12981,13 @@ medyada paylaşmak	252	i
 medya hesabında	252	i
 hukuki durumu	252	i
 itiraz hakkı	252	i
-saat yönünde	252	i
 takip etmek	252	i
 maruz kalan	252	i
 bilinci kapalı	252	i
 devriye sırasında	252	i
 yaşam boyu	252	i
 hafta içi	252	i
+kabul ederek	252	i
 Kırk beş	252	i
 cümlesinin Boşnakça	252	i
 hukuk devleti	252	i
@@ -12991,7 +13007,7 @@ partili hayata	252	i
 bulunan kişi	252	i
 hakkına sahip	252	i
 öğretim üyeleri	252	i
-kaç N'dur	252	i
+kaç J'dür	252	i
 sur les	252	i
 par les	252	i
 hüküm yoksa	252	i
@@ -13089,7 +13105,9 @@ others	251	i
 cosa	251	i
 karşılar	251	i
 istek	251	i
+gösterip	251	i
 uygulamaya	251	i
+etmeden	251	i
 düzeyini	251	i
 önemlidir	251	i
 biriminin	251	i
@@ -13118,11 +13136,9 @@ uçları	251	i
 kesit	251	i
 Gamze	251	i
 fidye	251	i
-davranan	251	i
 sebze	251	i
 olabilmesi	251	i
-korunumu	251	i
-yapılmamıştır	251	i
+0'dan	251	i
 4'ü	251	i
 yapabilmesi	251	i
 tutularak	251	i
@@ -13133,7 +13149,6 @@ Nevzat	251	i
 Macaristan	251	i
 Hümayun	251	i
 azaltılması	251	i
-dır	251	i
 viel	251	i
 döndü	251	i
 bıraktı	251	i
@@ -13180,10 +13195,9 @@ screen	251	i
 yeterlik	251	i
 becerisi	251	i
 testin	251	i
-gösterip	251	i
 değerlendirmek	251	i
 açıdan	251	i
-etmeden	251	i
+sıcaklıkta	251	i
 Savaşı'nda	251	i
 Bakanın	251	i
 taraftar	251	i
@@ -13289,8 +13303,10 @@ metindeki	250	i
 noktaları	250	i
 çevresindeki	250	i
 tanımlama	250	i
+yazın	250	i
 verimli	250	i
 tablonun	250	i
+kuvvetler	250	i
 durur	250	i
 Güvenliğin	250	i
 paylaşım	250	i
@@ -13306,13 +13322,11 @@ etkinlikleri	250	i
 ortam	250	i
 girişi	250	i
 alanındaki	250	i
-yazın	250	i
 odasında	250	i
 sütun	250	i
 bilgilerin	250	i
 doğurur	250	i
 evden	250	i
-kuvvetler	250	i
 girdiği	250	i
 artmıştır	250	i
 işlemini	250	i
@@ -13328,7 +13342,6 @@ Deniz Harp Okulu öğrencisi	250	i
 anlamca en yakın Türkçe	250	i
 yok En olası tanı	250	i
 görülüyor En olası etken	250	i
-kaç m s dir	250	i
 Üye tamsayısının beşte üçü	250	i
 özel hukuk tüzel kişisi	250	i
 hâkim onayına sunulur hâkim	250	i
@@ -13403,6 +13416,7 @@ aynı miktarda	250	i
 Kavram karikatürü	250	i
 gece gündüz	250	i
 Tarihsel empati	250	i
+değeri kaç	250	i
 600 000	250	i
 not ediyor	250	i
 tamamen aynı	250	i
@@ -13411,7 +13425,6 @@ iyi hangisiyle	250	i
 dikkate almadan	250	i
 küçük olması	250	i
 içinde iki	250	i
-Aynı sıcaklıkta	250	i
 yeniden başlar	250	i
 Doğal afet	250	i
 devam etmesi	250	i
@@ -13439,7 +13452,6 @@ Dünya Sağlık	250	i
 sayısının artması	250	i
 100 metre	250	i
 Sosyal kaytarma	250	i
-kabul ederek	250	i
 kalmaya devam	250	i
 izlenecek yol	250	i
 ele geçirme	250	i
@@ -13547,16 +13559,13 @@ sunma	250	i
 agar	250	i
 rejimi	250	i
 görebileceği	250	i
-çelişir	250	i
 yayımladığı	250	i
 uygulanmıştır	250	i
 küçüğe	250	i
 ivme	250	i
 zil	250	i
 düzenleyerek	250	i
-0'dan	250	i
 sürmüştür	250	i
-silindir	250	i
 salon	250	i
 paylaşılır	250	i
 etil	250	i
@@ -13583,7 +13592,6 @@ sıçrama	250	i
 nor	250	i
 wait	250	i
 try	250	i
-uygulanıyor	250	i
 head	250	i
 green	250	i
 required	250	i
@@ -13631,6 +13639,7 @@ ifadeler	250	i
 yaptığını	250	i
 taşınır	250	i
 yansıtma	250	i
+noktasının	250	i
 Kaan'ın	250	i
 polisi	250	i
 düzenlediği	250	i
@@ -13641,13 +13650,11 @@ soruşturmanın	250	i
 aldığını	249	i
 dilin	249	i
 hücrelerinin	249	i
-sıcaklıkta	249	i
 merkeze	249	i
 ayakta	249	i
 maddesinde	249	i
 noktada	249	i
 önemsiz	249	i
-noktasının	249	i
 yılının	249	i
 adliye	249	i
 Başkanlığının	249	i
@@ -13792,7 +13799,6 @@ muhtara	248	i
 grubunda yer alır	248	i
 Öğretmen Burcu Hanım	248	i
 yönelik en uygun	248	i
-kavram yanılgısını gidermek	248	i
 Hava çok soğuk	248	i
 emniyet ve asayiş	248	i
 5188 sayılı Özel	248	i
@@ -13879,13 +13885,14 @@ besin zincirinde	248	i
 konuyu kapatmak	248	i
 Kullanılan teknik	248	i
 yaygın olması	248	i
-değeri kaç	248	i
 din eğitimi	248	i
 sınava girer	248	i
 Gezi yazısı	248	i
 gözden geçirme	248	i
 performans değerlendirme	248	i
+Sürtünme kuvveti	248	i
 gerek kalmadan	248	i
+serbest bırakılan	248	i
 elde ediliyor	248	i
 Dikkat eksikliği	248	i
 tekrar eden	248	i
@@ -13942,6 +13949,7 @@ Kanun önünde	248	i
 ileri sürüyor	248	i
 devam ediyor	248	i
 Kanun hükmünde	248	i
+kabul edilerek	248	i
 iptal edilebilir	248	i
 Hukuk fakültesi	248	i
 hiçbir surette	248	i
@@ -14044,6 +14052,7 @@ senin	248	i
 sağlam	248	i
 geçmiştir	248	i
 tanıklık	248	i
+serbestlik	248	i
 Bankası	248	i
 hükmüne	248	i
 aylığının	248	i
@@ -14068,7 +14077,6 @@ emekliye	247	i
 silahını	247	i
 edilirse	247	i
 harcama	247	i
-serbestlik	247	i
 dairesine	247	i
 temsilci	247	i
 yetkisinin	247	i
@@ -14088,17 +14096,22 @@ edin	247	i
 görünüyor	247	i
 öbür	247	i
 yakalanıp	247	i
+değiştirip	247	i
 değerlendirildiğinde	247	i
+kesilip	247	i
 kısıtlı	247	i
 olabileceğini	247	i
 atlayarak	247	i
+çubuğun	247	i
 kul	247	i
 otobiyografi	247	i
 planlanmaktadır	247	i
+itme	247	i
 tamamlayıp	247	i
 5'i	247	i
 simetri	247	i
 pembe	247	i
+2'de	247	i
 yamaç	247	i
 Japonya	247	i
 gezgin	247	i
@@ -14175,12 +14188,15 @@ réforme	247	i
 kültürü	247	i
 neredeyse	247	i
 kuram	247	i
+olmalı	247	i
 dosyada	247	i
 açıp	247	i
 etkisiz	247	i
 ateşi	247	i
 önerisi	247	i
+ideal	247	i
 birliğinin	247	i
+kütleli	247	i
 Arda'nın	247	i
 sınavdan	247	i
 molekül	247	i
@@ -14203,7 +14219,6 @@ fiilden	247	i
 açıklar	247	i
 kişilerden	247	i
 durumlarda	247	i
-olmalı	247	i
 maddeleri	247	i
 destekleyici	247	i
 ürünler	247	i
@@ -14212,7 +14227,9 @@ hazırlamak	247	i
 nereden	247	i
 kararlarının	247	i
 ikiye	247	i
+düzlem	247	i
 sayılması	247	i
+düzlemde	247	i
 çoğunluk	247	i
 forma	247	i
 askerliğini	247	i
@@ -14234,6 +14251,7 @@ Türk Silahlı Kuvvetleri Disiplin	246	i
 İnsan Hakları Evrensel Beyannamesi	246	i
 çıkarılabilecek en doğru sonuç	246	i
 gelişiyor En olası tanı	246	i
+ipteki gerilme kuvveti kaç	246	i
 Ceza iki katına çıkar	246	i
 açıklanmasının geri bırakılması kararı	246	i
 tarihten itibaren bir yıl	246	i
@@ -14317,10 +14335,10 @@ sonuçlar	246	i
 alanlar	246	i
 çıkmak	246	i
 orantılı	246	i
-düzlem	246	i
 hadis	246	i
 defteri	246	i
 tanımına	246	i
+olmadığına	246	i
 alınmasını	246	i
 kura	246	i
 çoğunluğu	246	i
@@ -14352,12 +14370,12 @@ Yeni kavramın	246	i
 aynı oranda	246	i
 bakış açısını	246	i
 amaç sonuç	246	i
+aynı sürede	246	i
 uygun yol	246	i
 kısa olması	246	i
 hiçbir açıklama	246	i
 Güneş tutulması	246	i
 bulunan iki	246	i
-serbest bırakılan	246	i
 çarpımı kaçtır	246	i
 tehlikeli madde	246	i
 tarih öğretmeni	246	i
@@ -14451,7 +14469,6 @@ süre şartı	246	i
 İnsani ikamet	246	i
 Bakanlığının onayıyla	246	i
 5237 sayılı	246	i
-kabul edilerek	246	i
 could not	246	i
 statement best	246	i
 açık sayım	246	i
@@ -14526,12 +14543,12 @@ analitik	246	i
 işlerken	246	i
 çoklu	246	i
 sistematik	246	i
+sisteminde	246	i
 antikor	246	i
 almaya	246	i
 eğitimini	246	i
 içindir	246	i
 açının	246	i
-olmadığına	246	i
 kararlarını	246	i
 Kerem'in	246	i
 görevlerini	246	i
@@ -14553,19 +14570,16 @@ tevriye	246	i
 akraba	246	i
 giyim	246	i
 atılması	246	i
-değiştirip	246	i
 anestezi	246	i
 kaydedilmesi	246	i
 okuryazarlık	246	i
 büyüdükçe	246	i
 sağlanmıştır	246	i
-kesilip	246	i
 bulaşıcı	246	i
 ölçülebilir	246	i
 yükseldikçe	246	i
 atmosfer	246	i
 gezegen	246	i
-çubuğun	246	i
 bırakıyor	246	i
 Tülay	246	i
 geleceğini	246	i
@@ -14577,7 +14591,6 @@ olabildiğince	246	i
 ömrü	246	i
 ayrıntıları	246	i
 atm	246	i
-2'de	246	i
 istenmeyen	246	i
 gerekmediğini	246	i
 forum	246	i
@@ -14645,6 +14658,7 @@ hiçbir ilgisi yoktur	245	i
 etkinliğin temel amacı	245	i
 Kanun ve düzen	245	i
 durum en çok	245	i
+cisme etki eden	245	i
 kaç farklı biçimde	245	i
 aynı gün içinde	245	i
 1929 Dünya Ekonomik	245	i
@@ -14744,8 +14758,8 @@ miktarını	245	i
 kavramsal	245	i
 malzeme	245	i
 geçirmek	245	i
-sisteminde	245	i
 yolunu	245	i
+başlangıçta	245	i
 sitesinde	245	i
 ederim	245	i
 binanın	245	i
@@ -14759,6 +14773,7 @@ davranışlar	245	i
 tebliğinden	245	i
 MASAK	245	i
 yazımı	245	i
+ölçüm	245	i
 türüdür	245	i
 kası	245	i
 kolu	245	i
@@ -14783,10 +14798,10 @@ kısmının	245	i
 grubunun	245	i
 ülkesinin	245	i
 yöne	245	i
-ölçüm	245	i
 zekât	245	i
 özelliklerinden	245	i
 durdurup	245	i
+kuvvetin	245	i
 basıncının	245	i
 raporunu	245	i
 kenarlı	245	i
@@ -14838,7 +14853,9 @@ Patent	244	i
 gergin	244	i
 oynanması	244	i
 Olimpiyat	244	i
+uzamış	244	i
 platform	244	i
+bloğu	244	i
 gizleme	244	i
 salgısının	244	i
 polimeraz	244	i
@@ -14860,6 +14877,7 @@ resesif	244	i
 antikoagülan	244	i
 atipik	244	i
 liyakat	244	i
+N'dur	244	i
 kWh	244	i
 court	244	i
 kooperatif	244	i
@@ -14900,7 +14918,6 @@ firmanın	244	i
 oranda	244	i
 açması	244	i
 aniden	244	i
-başlangıçta	244	i
 Kurtuluş	244	i
 partiye	244	i
 Müdürlük	244	i
@@ -14922,6 +14939,7 @@ karar verdi	244	i
 hava durumu	244	i
 veriyor öğrenciler	244	i
 Ali Bey	244	i
+artar III	244	i
 fark edip	244	i
 bilişsel çatışma	244	i
 temel sorun	244	i
@@ -14931,7 +14949,6 @@ bitki örtüsü	244	i
 geliştirmeye yöneliktir	244	i
 iki grup	244	i
 Değer açıklama	244	i
-aynı sürede	244	i
 sonunda toplu	244	i
 düşük not	244	i
 verilerden yararlanma	244	i
@@ -14940,8 +14957,8 @@ açık alanda	244	i
 üstün yetenekli	244	i
 elde edilmesi	244	i
 zemin üzerinde	244	i
-Sürtünme kuvveti	244	i
 meyve suyu	244	i
+ağırlık merkezi	244	i
 büyük değer	244	i
 işaret eder	244	i
 olması yeterlidir	244	i
@@ -15123,14 +15140,15 @@ best fits	244	i
 has already	244	i
 todos los	244	i
 que los	244	i
+yazıp	244	i
 kademeli	244	i
+deneyi	244	i
 Serkan	244	i
 ölçekli	244	i
 karşın	244	i
 dayanışma	244	i
 seferde	244	i
 olmaları	244	i
-düzlemde	244	i
 kullanmaya	244	i
 sıralı	244	i
 kimler	244	i
@@ -15143,14 +15161,14 @@ binası	244	i
 emeklilik	244	i
 adaylar	244	i
 effects	244	i
+sonucuna	243	i
 etkileyen	243	i
-yazıp	243	i
 hatalı	243	i
 çıktığı	243	i
-deneyi	243	i
 rolü	243	i
 tepkime	243	i
 değerinin	243	i
+ölçülen	243	i
 kökü	243	i
 sabahı	243	i
 denizde	243	i
@@ -15164,8 +15182,8 @@ soruşturmacı	243	i
 üçgeninde	243	i
 company	243	i
 cost	243	i
-sonucuna	243	i
 artırarak	243	i
+durumla	243	i
 bağlaç	243	i
 istisna	243	i
 bölümünün	243	i
@@ -15175,7 +15193,7 @@ tamamının	243	i
 içen	243	i
 bölgeleri	243	i
 eğitimine	243	i
-ölçülen	243	i
+Güneş'in	243	i
 dersten	243	i
 iddiası	243	i
 hazırlanır	243	i
@@ -15190,6 +15208,7 @@ duruşma	243	i
 kaymakama	243	i
 tedbire	243	i
 Tag	243	i
+rad	243	i
 betimleyici	243	i
 özü	243	i
 eşli	243	i
@@ -15204,6 +15223,7 @@ seçilim	243	i
 kullanılmamalıdır	243	i
 uğramış	243	i
 vitamin	243	i
+ulaşma	243	i
 çözülür	243	i
 bütünlük	243	i
 zeytin	243	i
@@ -15221,6 +15241,7 @@ aktarır	243	i
 kırarak	243	i
 çözülmesi	243	i
 20'ye	243	i
+çarpışma	243	i
 kaynağa	243	i
 bütünleştirme	243	i
 A'dan	243	i
@@ -15238,8 +15259,6 @@ dönebilir	243	i
 ölmüş	243	i
 fosfor	243	i
 interval	243	i
-uzamış	243	i
-bloğu	243	i
 uyuşmazlığı	243	i
 atılımını	243	i
 pada	243	i
@@ -15280,7 +15299,6 @@ lavoro	243	i
 diyor Bu ifade	243	i
 Öğretmenin bu düşünceyi	243	i
 anne ve babanın	243	i
-cisme etki eden	243	i
 Açık hava basıncı	243	i
 kısa sürede çok	243	i
 Cumhuriyet'in ilk yıllarında	243	i
@@ -15389,7 +15407,9 @@ tamamlayan ifadeyi bulunuz	243	i
 Qual alternativa preenche	243	i
 alternativa preenche corretamente	243	i
 corretamente a lacuna	243	i
+çekimi	242	i
 çıkaran	242	i
+gerçekten	242	i
 dayandığı	242	i
 desteklemek	242	i
 esasına	242	i
@@ -15430,7 +15450,7 @@ Diyaloğu en uygun biçimde	242	i
 ağır basan söz sanatı	242	i
 özel eğitim değerlendirme kurulu	242	i
 hacmi kaç cm tür	242	i
-ipteki gerilme kuvveti kaç	242	i
+Basit harmonik hareket yapan	242	i
 Üye tamsayısının üçte ikisi	242	i
 İzin vermeye yetkili merci	242	i
 görevi sebebiyle suç işlediği	242	i
@@ -15501,14 +15521,12 @@ konuşan	242	i
 hedefi	242	i
 Hande	242	i
 bağlantılı	242	i
-gerçekten	242	i
 geçirme	242	i
 arasına	242	i
 işini	242	i
 örnekleme	242	i
 okuldan	242	i
 gerçekçi	242	i
-Güneş'in	242	i
 konuşmak	242	i
 çocuklarla	242	i
 ayın	242	i
@@ -15525,6 +15543,7 @@ limited	242	i
 listen	242	i
 diyor Öğretmen	242	i
 Sesli okuma	242	i
+tahtaya yazıp	242	i
 Akran değerlendirmesi	242	i
 etkinliğin temel	242	i
 selam verir	242	i
@@ -15532,8 +15551,8 @@ görevi yoktur	242	i
 Hasan Bey	242	i
 sözünü ettiği	242	i
 New York	242	i
-artar III	242	i
 hazırlamalarını istiyor	242	i
+oda sıcaklığında	242	i
 Altı şapkalı	242	i
 sabit kalır	242	i
 iyi yansıtır	242	i
@@ -15550,8 +15569,8 @@ yoğun biçimde	242	i
 tamamen bağımsız	242	i
 şey yapmamak	242	i
 birbirine bağlayan	242	i
+sürtünme katsayısı	242	i
 uygun yöntem	242	i
-ağırlık merkezi	242	i
 sonraki yıla	242	i
 eşit miktarda	242	i
 yol açtığı	242	i
@@ -15580,6 +15599,7 @@ açısından nasıl	242	i
 deniz seviyesinde	242	i
 ilan ettiği	242	i
 sona erdiğini	242	i
+kuvvet kaç	242	i
 hiçbir sorumluluk	242	i
 süre kaydı	242	i
 Türkiye Cumhuriyeti	242	i
@@ -15613,6 +15633,7 @@ gereken yol	242	i
 pazar yerinde	242	i
 karar verilemez	242	i
 Türkçe cümleye	242	i
+yay sabiti	242	i
 ont été	242	i
 idare amirliğine	242	i
 işlemeye başlar	242	i
@@ -15722,7 +15743,6 @@ order Paragraphs	242	i
 karmaşık	242	i
 yapılar	242	i
 sayesinde	242	i
-durumla	242	i
 cümlesine	242	i
 değiştirmez	242	i
 alanının	242	i
@@ -15731,7 +15751,6 @@ alanının	242	i
 göstermektedir	242	i
 Anayasa'nın	242	i
 uyarmak	242	i
-kuvvetin	242	i
 elden	242	i
 idaresine	242	i
 görevlilerine	242	i
@@ -15748,7 +15767,6 @@ izleyici	241	i
 başlanıyor	241	i
 kloroplast	241	i
 gösterebilir	241	i
-ulaşma	241	i
 utanç	241	i
 yakmak	241	i
 kirli	241	i
@@ -15777,6 +15795,7 @@ referans	241	i
 uzaklaştırılması	241	i
 dolana	241	i
 sabun	241	i
+vuruş	241	i
 antrenörü	241	i
 sit	241	i
 santimetredir	241	i
@@ -15838,11 +15857,13 @@ yüzyılın	241	i
 boyutu	241	i
 vermesini	241	i
 tanımını	241	i
+arttığı	241	i
 yollarla	241	i
 sınırlar	241	i
 yaşama	241	i
 yapısal	241	i
 tamamlama	241	i
+araca	241	i
 kapısı	241	i
 disiplinsizlik	241	i
 haberleşme	241	i
@@ -15865,7 +15886,7 @@ eksiklik	241	i
 vermeyi	241	i
 pasif	241	i
 çalışmaktadır	241	i
-araca	241	i
+kıyıya	241	i
 yılını	241	i
 davayı	241	i
 kardeşinin	241	i
@@ -15876,14 +15897,12 @@ Bankalar	241	i
 savcılığına	241	i
 memura	241	i
 transcription	241	i
-çekimi	240	i
 masal	240	i
+yazmalarını	240	i
 puanları	240	i
 grafiğinde	240	i
-arttığı	240	i
 çocuklarda	240	i
 yaşar	240	i
-ideal	240	i
 Selçuk	240	i
 inceler	240	i
 şartlı	240	i
@@ -15899,14 +15918,12 @@ hâkimliği	240	i
 ilan etmiştir	240	i
 otuz yıl	240	i
 Öğrenci Defne	240	i
-tahtaya yazıp	240	i
 Öğretmen Burcu	240	i
 amaca hizmet	240	i
 gerektiğini savunan	240	i
 önde gelen	240	i
 okuduğunu anlama	240	i
 Kelime ilişkilendirme	240	i
-oda sıcaklığında	240	i
 güvenli biçimde	240	i
 şapkalı düşünme	240	i
 ilişki yoktur	240	i
@@ -15914,6 +15931,7 @@ ilişki yoktur	240	i
 Örnek olay	240	i
 ilişki kurma	240	i
 ortaya çıkarmak	240	i
+nokta arasındaki	240	i
 çok geniş	240	i
 orman yangını	240	i
 öğretirken önce	240	i
@@ -15924,6 +15942,8 @@ gerçek kişiler	240	i
 devam etmelidir	240	i
 Divan şiirinde	240	i
 Nermin Hanım	240	i
+katına çıkarılırsa	240	i
+birlikte hareket	240	i
 zorunlu olması	240	i
 Matematik öğretmeni	240	i
 uzun kenarı	240	i
@@ -15969,7 +15989,6 @@ etmesine izin	240	i
 çok sıcak	240	i
 tamamen sona	240	i
 ayak bileği	240	i
-kuvvet kaç	240	i
 izin almalıdır	240	i
 Değişken oranlı	240	i
 eksikliği nedeniyle	240	i
@@ -16005,6 +16024,7 @@ haziran ayında	240	i
 pozitif yüklü	240	i
 açısı kaç	240	i
 direnci önemsiz	240	i
+kuvveti kaç	240	i
 n'a pas	240	i
 les deux	240	i
 Medeni Kanunu'na	240	i
@@ -16132,19 +16152,18 @@ accurate Turkish	240	i
 accurate English	240	i
 sıkı	240	i
 demiryolu	240	i
-yazmalarını	240	i
 açıklık	240	i
 adıyla	240	i
 dalı	240	i
 kuran	240	i
 farkındalık	240	i
+uyumludur	240	i
 aracının	240	i
 bitkiler	240	i
 kaldığını	240	i
 biçimindeki	240	i
 iklimi	240	i
 çocukluk	240	i
-kıyıya	240	i
 tarafın	240	i
 ayrık	240	i
 hatalıdır	240	i
@@ -16184,6 +16203,7 @@ gözlenebilir	240	i
 beklenmedik	240	i
 alınmaması	240	i
 indüksiyon	240	i
+kap	240	i
 çamaşır	240	i
 bozulan	240	i
 öğreten	240	i
@@ -16193,6 +16213,7 @@ müfettiş	240	i
 inkılap	240	i
 oynarken	240	i
 wegen	240	i
+iniş	240	i
 sordu	240	i
 hırsız	240	i
 gjatë	240	i
@@ -16200,8 +16221,8 @@ oluşmaktadır	240	i
 getirebilir	240	i
 sığınak	240	i
 dolmuştur	240	i
+donmuş	240	i
 eldiven	240	i
-vuruş	240	i
 bilateral	240	i
 oluşturulabilir	240	i
 MAC	240	i
@@ -16224,11 +16245,13 @@ radyografide	240	i
 mukozasında	240	i
 inaktive	240	i
 copy	240	i
+cal	240	i
 HBV	240	i
 G6PD	240	i
 koştu	240	i
 Erdal	240	i
 Prof	240	i
+cop	240	i
 vite	240	i
 laquelle	240	i
 June	240	i
@@ -16412,13 +16435,14 @@ planlıyor	239	i
 temyiz	239	i
 dayanak	239	i
 karşısındaki	239	i
-uyumludur	239	i
+dışarıda	239	i
 paragrafta	239	i
 yapmayı	239	i
 görmesi	239	i
 maddeyi	239	i
 saate	239	i
 başlık	239	i
+eğimi	239	i
 düzenleyici	239	i
 fonksiyon	239	i
 geçerek	239	i
@@ -16426,6 +16450,7 @@ faaliyetleri	239	i
 worden	239	i
 half	239	i
 doğurmaz	239	i
+geçtikten	239	i
 açığı	239	i
 amirinden	239	i
 iddianame	239	i
@@ -16439,7 +16464,7 @@ gelişimini	239	i
 stratejisi	239	i
 sorusuna	239	i
 toplanma	239	i
-eğimi	239	i
+uzaklığı	239	i
 vermemek	239	i
 Selin'in	239	i
 yolcunun	239	i
@@ -16447,7 +16472,6 @@ işlemlerin	239	i
 kasıtlı	239	i
 başlamış	239	i
 ayrılmıştır	239	i
-geçtikten	239	i
 mola	239	i
 servikal	239	i
 yakalamak	239	i
@@ -16466,18 +16490,18 @@ değerin	238	i
 benzeyen	238	i
 göçmen	238	i
 konular	238	i
-dışarıda	238	i
 öğretmeninin	238	i
+maddelerin	238	i
 paylaşımı	238	i
 karbon	238	i
 tabanı	238	i
 sorunları	238	i
-uzaklığı	238	i
 koşulu	238	i
 Denizi	238	i
 bağımlılık	238	i
 köye	238	i
 etkisiyle	238	i
+yüzüne	238	i
 ortanca	238	i
 velinin	238	i
 gününe	238	i
@@ -16518,6 +16542,7 @@ Kişisel Verilerin Korunması Kanunu	238	i
 Ekonomik ve Sosyal Konsey	238	i
 ifadesi hangi durumda söylenir	238	i
 Türkiye Yüzyılı Maarif Modeli	238	i
+sürati kaç m s'dir	238	i
 arasındaki statik sürtünme katsayısı	238	i
 Hava direnci önemsiz iken	238	i
 hukuki anlam ve sonuçlarını	238	i
@@ -16637,18 +16662,18 @@ zümre	238	i
 tez	238	i
 sürdürme	238	i
 oynar	238	i
-itme	238	i
+sarkaç	238	i
 Sibel	238	i
+kesri	238	i
 oluşturulması	238	i
-kap	238	i
 İlhan	238	i
+kristal	238	i
 geçirilmiş	238	i
 başlattığı	238	i
 oturup	238	i
 yaygınlaşması	238	i
 zenginleştirme	238	i
 itiraf	238	i
-iniş	238	i
 anlattı	238	i
 uyudu	238	i
 ilgilendirir	238	i
@@ -16657,7 +16682,6 @@ ihtisas	238	i
 Tuğrul	238	i
 başlayınca	238	i
 koğuşta	238	i
-donmuş	238	i
 arı	238	i
 birikmiş	238	i
 difüzyon	238	i
@@ -16678,11 +16702,10 @@ pansiyon	238	i
 aldrig	238	i
 musluğu	238	i
 döküm	238	i
-cal	238	i
 bradikardi	238	i
 bipolar	238	i
 L'nin	238	i
-N'dur	238	i
+N'luk	238	i
 dolan	238	i
 Lyon	238	i
 nuit	238	i
@@ -16735,15 +16758,12 @@ benzerlik	238	i
 sonucun	238	i
 hazırlayan	238	i
 insanları	238	i
-maddelerin	238	i
 aralıklarla	238	i
 önemsizdir	238	i
 merkezindeki	238	i
 raporun	238	i
 örneklem	238	i
 dinamik	238	i
-yüzüne	238	i
-kütleli	238	i
 yapılmasına	238	i
 dışa	238	i
 beşinci	238	i
@@ -16779,8 +16799,8 @@ Hücre duvarı	238	i
 hücre dışına	238	i
 enerji kaynağı	238	i
 görev alır	238	i
+yanılgıyı sorgulatmak	238	i
 Recep Bey	238	i
-nokta arasındaki	238	i
 çok sever	238	i
 düzeyine uygun	238	i
 Hanım sınıfında	238	i
@@ -16788,13 +16808,11 @@ sayısını artırmak	238	i
 gereksiz kılmak	238	i
 son durum	238	i
 Kırmızı çerçeveli	238	i
+Suyun kaynama	238	i
 Yakınsak gelişim	238	i
 uygun açıklaması	238	i
-katına çıkarılırsa	238	i
 kullanması gereken	238	i
-sürtünme katsayısı	238	i
 hava basıncı	238	i
-birlikte hareket	238	i
 Ardışık iki	238	i
 tutarlı biçimde	238	i
 bilgi işleme	238	i
@@ -16838,6 +16856,7 @@ barış döneminde	238	i
 nedeniyle hiçbir	238	i
 evinde arama	238	i
 devam edip	238	i
+içi dolu	238	i
 yüksekliği kaç	238	i
 temel yaşam	238	i
 kapalı alanda	238	i
@@ -16881,6 +16900,7 @@ eğitim öğretmeni	238	i
 kitap ödünç	238	i
 alanına giren	238	i
 Güneş Dünya	238	i
+sabit süratle	238	i
 que vous	238	i
 les résultats	238	i
 Cumhuriyet savcısınca	238	i
@@ -17023,7 +17043,9 @@ les jeunes	238	i
 Ukraynaca kelimesinin	238	i
 sözcüğünün	238	i
 kabulü	238	i
+değiştirmesi	238	i
 görevin	238	i
+yükselir	238	i
 toplumda	238	i
 denir	238	i
 dengesi	238	i
@@ -17031,12 +17053,14 @@ suyunun	238	i
 kullanmaktadır	238	i
 okulunda	238	i
 ölçümü	238	i
+Güneş'e	238	i
 kahverengi	238	i
 öğretmenlerin	238	i
 insani	238	i
 dönmesi	238	i
 yürüyüşü	238	i
 aksine	238	i
+eksenine	238	i
 çalışanı	238	i
 Osmanlı'ya	238	i
 Devleti'nde	238	i
@@ -17058,7 +17082,6 @@ working	238	i
 alanını	237	i
 başkasının	237	i
 olaydan	237	i
-yükselir	237	i
 eşyaları	237	i
 işin	237	i
 görüşlerini	237	i
@@ -17079,7 +17102,6 @@ yapıldığını	237	i
 fotoğrafını	237	i
 küçüktür	237	i
 yerdeki	237	i
-eksenine	237	i
 istem	237	i
 yıllarında	237	i
 sıfatı	237	i
@@ -17098,7 +17120,10 @@ memurların	237	i
 completely	237	i
 izinden	237	i
 Community Language Learning	237	i
+Tahmin Gözlem Açıklama	237	i
 Öğretmen Engin Bey	237	i
+Dünya'nın kendi ekseni	237	i
+çekim potansiyel enerjisi	237	i
 Sosyal bilgiler dersinde	237	i
 000 ölçekli haritada	237	i
 Tapu ve Kadastro	237	i
@@ -17130,6 +17155,7 @@ Teşbih i beliğ	237	i
 Orhan Veli Kanık	237	i
 Koşulsuz olumlu kabul	237	i
 Açık hava basıncının	237	i
+açı yapacak biçimde	237	i
 gerektiren bir suç	237	i
 idari para cezalarına	237	i
 hâkimin onayına sunulur	237	i
@@ -17280,7 +17306,6 @@ santimetre	237	i
 geometri	237	i
 çözünürlüğü	237	i
 kükürt	237	i
-kristal	237	i
 doymuş	237	i
 Brown	237	i
 birleşim	237	i
@@ -17308,6 +17333,7 @@ seviyesi	237	i
 kese	237	i
 lob	237	i
 edilmeyen	237	i
+yükseliyor	237	i
 sürüklenen	237	i
 amca	237	i
 rafting	237	i
@@ -17387,7 +17413,7 @@ Zehirle avlanma	237	h
 İzin makamı	237	h
 İçki yasağı	237	h
 sesleri	237	i
-değiştirmesi	237	i
+durumuna	237	i
 sözünü	237	i
 listesini	237	i
 karşılaştırmak	237	i
@@ -17411,21 +17437,21 @@ kişiliği	237	i
 yasağına	237	i
 kiraya	237	i
 görevlisine	237	i
-durumuna	236	i
 kurumsal	236	i
 savaşın	236	i
 bağımsızlık	236	i
+parçanın	236	i
 varlığını	236	i
 kaygısı	236	i
 yeterince	236	i
 etkileşim	236	i
-Güneş'e	236	i
 testinde	236	i
 gerçekte	236	i
 hayatın	236	i
 dağınık	236	i
 odak	236	i
 ikisinde	236	i
+araba	236	i
 dağılma	236	i
 demirbaş	236	i
 makamın	236	i
@@ -17442,9 +17468,9 @@ beceriler	236	i
 sinyal	236	i
 öğrenciden	236	i
 defterine	236	i
-parçanın	236	i
 topluluğu	236	i
 uygulanmasına	236	i
+oldukları	236	i
 sınıflama	236	i
 oranları	236	i
 ilçenin	236	i
@@ -17453,6 +17479,7 @@ yazının	236	i
 bulunmalıdır	236	i
 matematiksel	236	i
 tarafta	236	i
+durgun	236	i
 bağlamak	236	i
 dörtlü	236	i
 krizi	236	i
@@ -17481,7 +17508,6 @@ sol üst	235	i
 veri toplama	235	i
 Bey öğrencilere	235	i
 öğrenci Kaan	235	i
-yanılgıyı sorgulatmak	235	i
 tamamen aynıdır	235	i
 öğrenmek istiyor	235	i
 Mutlak konum	235	i
@@ -17500,6 +17526,7 @@ buluş yoluyla	235	i
 İkisi birlikte	235	i
 net kuvvet	235	i
 başa çıkma	235	i
+yol boyunca	235	i
 geri döner	235	i
 genel kural	235	i
 iki tarafın	235	i
@@ -17737,6 +17764,7 @@ yere getirilebilecek	235	i
 optie vult	235	i
 vult open	235	i
 open plek	235	i
+noktasından	235	i
 sıralanışı	235	i
 ortada	235	i
 hazırlıyor	235	i
@@ -17746,14 +17774,13 @@ kaynağını	235	i
 hareketli	235	i
 tekrarı	235	i
 kitaplar	235	i
-oldukları	235	i
 kenarında	235	i
 yararlı	235	i
 yükselti	235	i
 riskli	235	i
+saniyede	235	i
 etmeyi	235	i
 sözleşmenin	235	i
-araba	235	i
 fotoğrafı	235	i
 dengede	235	i
 geçebilir	235	i
@@ -17794,9 +17821,8 @@ bilmek	235	i
 korunum	235	i
 yün	235	i
 çizilmiş	235	i
-çarpışma	235	i
 eksi	235	i
-kesri	235	i
+atılıyor	235	i
 şekle	235	i
 bölen	235	i
 sürülen	235	i
@@ -17829,7 +17855,6 @@ relative	235	i
 style	235	i
 mRNA	235	i
 GnRH	235	i
-yükseliyor	235	i
 zato	235	i
 buraya	235	i
 emeğin	235	i
@@ -17856,6 +17881,7 @@ pikniğe	235	i
 burs	235	i
 pense	235	i
 N'dir	235	i
+J'dür	235	i
 alors	235	i
 grâce	235	i
 reddedilemez	235	i
@@ -17878,13 +17904,11 @@ aidat	235	i
 mukavemet	235	i
 INTERPOL	235	i
 ŞÖNİM	235	i
-cop	235	i
 atrofi	235	i
 kadans	235	i
 advogado	235	i
 próxima	235	i
 dacă	235	i
-radius	235	i
 protect	235	i
 technology	235	i
 bicicleta	235	i
@@ -17898,16 +17922,19 @@ kepada	235	i
 communities	235	i
 yakınlık	235	i
 sayısına	235	i
+maden	235	i
 amaçlayan	235	i
 etkinlikler	235	i
 gelişir	235	i
 aldım	235	i
 tabanlı	235	i
+açarak	235	i
 yaklaşımına	235	i
 hastanenin	235	i
 Tamer	235	i
 makinesi	235	i
 kenarları	235	i
+çemberin	235	i
 öğrenmeden	235	i
 bilgilerinin	235	i
 Anadolu'nun	235	i
@@ -17920,24 +17947,20 @@ sağlamıştır	234	i
 türünü	234	i
 einen	234	i
 dönemine	234	i
-noktasından	234	i
-maden	234	i
+konuya	234	i
 yolculuk	234	i
 ilkesiyle	234	i
-açarak	234	i
 yönünü	234	i
 davranıştır	234	i
 tüketimi	234	i
 kaynaklar	234	i
 toplantısı	234	i
 bahçesinde	234	i
-saniyede	234	i
 eylemin	234	i
 topu	234	i
 akımı	234	i
 başladıktan	234	i
 süreye	234	i
-çemberin	234	i
 kuvvetli	234	i
 anlatmaktadır	234	i
 başarıyla	234	i
@@ -17968,7 +17991,6 @@ hastada en olası tanı	234	i
 Ortalaması 50 standart sapması	234	i
 aynı anda birden fazla	234	i
 kaç metre yol alır	234	i
-Basit harmonik hareket yapan	234	i
 Hiçbir izne gerek yoktur	234	i
 anlam ve sonuçlarını algılama	234	i
 sınırı iki yıl hapis	234	i
@@ -18084,7 +18106,6 @@ isteniyor	234	i
 şairi	234	i
 güvenirlik	234	i
 sıraya	234	i
-konuya	234	i
 seferinde	234	i
 sanal	234	i
 dağıtmak	234	i
@@ -18099,6 +18120,7 @@ vermektedir	234	i
 seçimleri	234	i
 vardı	234	i
 sırasını	234	i
+edildiğinde	234	i
 işlemine	234	i
 kayar	234	i
 bildirimin	234	i
@@ -18115,11 +18137,9 @@ hâkimliğine	234	i
 Thank	234	i
 Öğretmen Ozan Bey	233	i
 Öğretmen Pınar Hanım	233	i
-Tahmin Gözlem Açıklama	233	i
 Düzey belirleyici değerlendirme	233	i
 önce yapması gereken	233	i
 tamamen ortadan kalkar	233	i
-Dünya'nın kendi ekseni	233	i
 kavramı neyi ifade	233	i
 yürütme ve yargı	233	i
 Yarın yağmur yağarsa	233	i
@@ -18151,7 +18171,6 @@ Ahmed b Hanbel	233	i
 yaşındaki bir hasta	233	i
 Tip IV kollajen	233	i
 kelimesinin Farsça karşılığı	233	i
-açı yapacak biçimde	233	i
 park etmek yasaktır	233	i
 örf ve âdet	233	i
 hiçbir şekilde müdahale	233	i
@@ -18328,6 +18347,7 @@ edilmemesi	233	i
 icat	233	i
 çözer	233	i
 çözünür	233	i
+C'ye	233	i
 algoritma	233	i
 B'ye	233	i
 durduruyor	233	i
@@ -18341,6 +18361,7 @@ foto	233	i
 donanmasının	233	i
 muharebe	233	i
 getirilmez	233	i
+artmaktadır	233	i
 sığ	233	i
 koşan	233	i
 oturtmak	233	i
@@ -18379,7 +18400,6 @@ ilgilendiren	233	i
 Kadri	233	i
 kılık	233	i
 American	233	i
-N'luk	233	i
 matin	233	i
 Volgens	233	i
 Nederland	233	i
@@ -18454,6 +18474,7 @@ Ezbere dayalı	233	i
 metilen mavisi	233	i
 başarı testi	233	i
 İki değişken	233	i
+etki etmez	233	i
 dersinde öğrenci	233	i
 yüksek düzeyde	233	i
 birbirine çok	233	i
@@ -18474,10 +18495,10 @@ ilişkin bilgileri	233	i
 Türk edebiyatında	233	i
 türüne girer	233	i
 nasıl hareket	233	i
-Suyun kaynama	233	i
 aynı yerde	233	i
 tamamen kaldırılması	233	i
-yol boyunca	233	i
+cisme etki	233	i
+çekim potansiyel	233	i
 sayının toplamı	233	i
 kısa kenarı	233	i
 gelişim alanı	233	i
@@ -18544,6 +18565,7 @@ Annemle babam	233	i
 haftalık çalışma	233	i
 gün prim	233	i
 mesleki eğitim	233	i
+dört temel	233	i
 korunmasına ilişkin	233	i
 sağlık müdürlüğüne	233	i
 süresinden sayılır	233	i
@@ -18568,9 +18590,7 @@ haftalık ders	233	i
 Bölüm başkanı	233	i
 zekâ testi	233	i
 yapılmış olması	233	i
-sabit süratle	233	i
 180 000	233	i
-kuvveti kaç	233	i
 nüfus müdürü	233	i
 Tüzel kişinin	233	i
 şartı aranmaksızın	233	i
@@ -18748,7 +18768,6 @@ asılsız	233	i
 dergi	233	i
 istemiş	233	i
 terimi	233	i
-edildiğinde	233	i
 Ahmet'in	233	i
 kaydının	233	i
 kaçmaya	233	i
@@ -18779,6 +18798,7 @@ katılımı	233	i
 başlatmak	233	i
 yararlanma	233	i
 tablosunda	233	i
+sıfırdır	233	i
 aranması	233	i
 yöneten	233	i
 eskiden	233	i
@@ -18845,18 +18865,16 @@ gerektirmesi	232	i
 sönük	232	i
 aktarıldığı	232	i
 rich	232	i
-radyasyon	232	i
+uzama	232	i
 doğrulayan	232	i
 ekleniyor	232	i
 uzamsal	232	i
 yamuk	232	i
 kullanılabilecek	232	i
 kazanılması	232	i
-atılıyor	232	i
 hizasında	232	i
 biyokimyasal	232	i
 klor	232	i
-C'ye	232	i
 değerlendirilmelidir	232	i
 girecek	232	i
 ekli	232	i
@@ -18872,7 +18890,6 @@ Yakup	232	i
 değiştirilir	232	i
 rehin	232	i
 Musa	232	i
-artmaktadır	232	i
 çığ	232	i
 dolmuş	232	i
 koma	232	i
@@ -18988,6 +19005,7 @@ roots	232	i
 maakt	232	i
 dlatego	232	i
 tarihindeki	231	i
+geçiyor	231	i
 oyunları	231	i
 hazırlama	231	i
 hayatta	231	i
@@ -19025,7 +19043,6 @@ mazereti	231	i
 Kanun’da	231	i
 kuruluşları	231	i
 hand	231	i
-geçiyor	231	i
 kullanımına	231	i
 döneminin	231	i
 kahramanın	231	i
@@ -19037,6 +19054,7 @@ türünün	231	i
 bölümleri	231	i
 konur	231	i
 sayım	231	i
+yanılgısını	231	i
 sistemini	231	i
 duygusu	231	i
 çıkışı	231	i
@@ -19101,7 +19119,7 @@ ortaya çıktığı	231	i
 kesinlikle yasaktır	231	i
 Altı hafta	231	i
 olası açıklaması	231	i
-cisme etki	231	i
+hareket yapan	231	i
 yüksek şiddetli	231	i
 erkek öğrenci	231	i
 kaç günde	231	i
@@ -19177,7 +19195,6 @@ dosya üzerinden	231	i
 öncesi dönemde	231	i
 Laktik asit	231	i
 ikame etkisi	231	i
-dört temel	231	i
 maç ertelendi	231	i
 Çok çalıştı	231	i
 iki temel	231	i
@@ -19217,6 +19234,8 @@ yol alır	231	i
 İbn Rüşd	231	i
 son günü	231	i
 sıfırdan farklı	231	i
+açı yapacak	231	i
+yapacak biçimde	231	i
 şikâyette bulunmak	231	i
 Şema öncesi	231	i
 yabancı ülke	231	i
@@ -19413,6 +19432,7 @@ harfleri	230	i
 karşılıklılık	230	i
 anlamındaki	230	i
 faili	230	i
+kaynaklanır	230	i
 tanılayıcı	230	i
 soldan	230	i
 boyut	230	i
@@ -19424,7 +19444,9 @@ hale	230	i
 Emre'nin	230	i
 yüklemi	230	i
 mani	230	i
+yükseklik	230	i
 yarısına	230	i
+işlemle	230	i
 boya	230	i
 girerek	230	i
 ordusunun	230	i
@@ -19450,13 +19472,13 @@ eserin yazarı kimdir	230	i
 kurucusu kabul edilen	230	i
 sade bir dille	230	i
 gidermek için öğretmenin	230	i
+öncesi ve sonrası	230	i
 İkisi arasında hiçbir	230	i
 Öğretmenin bu genellemeyi	230	i
 beceriyi geliştirmeye yöneliktir	230	i
 Öğretmen Selim Bey	230	i
 sırasıyla nasıl adlandırılır	230	i
 uygulamanın en önemli	230	i
-çekim potansiyel enerjisi	230	i
 anlayışına en uygundur	230	i
 kısa süre önce	230	i
 sayılı İç Hizmet	230	i
@@ -19484,6 +19506,8 @@ Satuk Buğra Han	230	i
 İslamiyet öncesi Türklerde	230	i
 Yakınsak gelişim alanı	230	i
 Hava direnci önemsiz	230	i
+ipteki gerilme kuvveti	230	i
+gerilme kuvveti kaç	230	i
 Görsel sanatlar öğretmeni	230	i
 izne gerek yoktur	230	i
 yaşındaki bir çocuğu	230	i
@@ -19670,18 +19694,16 @@ düzeyleri	230	i
 konuları	230	i
 Avrupa'da	230	i
 seçiminde	230	i
-kaynaklanır	230	i
 bitkilerin	230	i
-yanılgısını	230	i
 bağışıklık	230	i
 katlı	230	i
 Serdar	230	i
 başını	230	i
 planını	230	i
 köydeki	230	i
+sıvının	230	i
 ayırmak	230	i
-yükseklik	230	i
-işlemle	230	i
+dairesel	230	i
 denetlemek	230	i
 binasının	230	i
 devletler	230	i
@@ -19714,6 +19736,7 @@ i'r	230	i
 âlim	230	i
 nın	230	i
 bütünün	230	i
+bırakılıyor	230	i
 birleştirerek	230	i
 derinleştirme	230	i
 inmesi	230	i
@@ -19725,7 +19748,6 @@ araştırılması	230	i
 Stem	230	i
 uçağın	230	i
 kaydedip	230	i
-uzama	230	i
 Ceyda	230	i
 görselleştirme	230	i
 söndürücü	230	i
@@ -19751,6 +19773,7 @@ Tahsin	230	i
 verebilmesi	230	i
 tayin	230	i
 azimut	230	i
+kıvrımlı	230	i
 cebinde	230	i
 enine	230	i
 teçhizat	230	i
@@ -19770,7 +19793,6 @@ korpus	230	i
 değerlendirilemez	230	i
 star	230	i
 ödenmemiş	230	i
-radikal	230	i
 çalışkan	230	i
 Dicle	230	i
 maar	230	i
@@ -19872,8 +19894,9 @@ ekleme	229	i
 sahiplerine	229	i
 Ayşe'nin	229	i
 yüzeyinde	229	i
-sıvının	229	i
 taşı	229	i
+topun	229	i
+sürtünmesiz	229	i
 alırsa	229	i
 yüzeyi	229	i
 işçilerin	229	i
@@ -19899,6 +19922,7 @@ kullanabileceği en uygun örnek	229	i
 Dünya'nın kendi ekseni etrafında	229	i
 sorgulatmak için en uygun	229	i
 Öğretmenin vurgulaması gereken nokta	229	i
+Öğretmenin bu kavram yanılgısını	229	i
 yağmur yağarsa evde kalacağız	229	i
 2803 sayılı Jandarma Kanunu	229	i
 Sahil Güvenlik Komutanlığı Kanunu	229	i
@@ -20076,6 +20100,7 @@ kapalıdır	229	i
 gözü	229	i
 kontrollü	229	i
 elindeki	229	i
+kararlı	229	i
 kararların	229	i
 Anayasanın	229	i
 görüşmesi	229	i
@@ -20109,7 +20134,6 @@ farklı görüşleri	228	i
 Bey öğrencilerin	228	i
 karşı örnek	228	i
 tanımını ezberletmek	228	i
-etki etmez	228	i
 alma sırasında	228	i
 kabul ediyor	228	i
 tarım alanlarının	228	i
@@ -20136,8 +20160,8 @@ gün boyu	228	i
 günlük yaşam	228	i
 eşit büyüklükte	228	i
 ortadan kalkmıştır	228	i
-çekim potansiyel	228	i
 parlak yanar	228	i
+kaldırma kuvveti	228	i
 informal çıkarım	228	i
 öğretmen sınıfta	228	i
 Birebir eşleme	228	i
@@ -20234,6 +20258,7 @@ etmek yasaktır	228	i
 beş yaşında	228	i
 yılında kabul	228	i
 altı aydır	228	i
+katsayısı kaçtır	228	i
 1924 Anayasası	228	i
 gruba girer	228	i
 karşı karşıya	228	i
@@ -20266,6 +20291,7 @@ ileri sürer	228	i
 dil gelişimi	228	i
 çalışma saatleri	228	i
 devam etmiştir	228	i
+Sıvı basıncı	228	i
 adı altında	228	i
 Maarif Modeli'nde	228	i
 Koşulsuz olumlu	228	i
@@ -20273,10 +20299,8 @@ okula devam	228	i
 Mutlak monarşi	228	i
 Grup düşüncesi	228	i
 hapis cezasıyla	228	i
-açı yapacak	228	i
 süresinin uzatılması	228	i
 yarıçapı kaç	228	i
-yapacak biçimde	228	i
 hesaba katılır	228	i
 yol kenarında	228	i
 rendez vous	228	i
@@ -20492,7 +20516,8 @@ arazide	228	i
 bağlantısı	228	i
 esastır	228	i
 gittik	228	i
-topun	228	i
+sistemin	228	i
+merkezden	228	i
 Tolga'nın	228	i
 üstüne	228	i
 ihtiyaçları	228	i
@@ -20533,6 +20558,8 @@ mürekkep	228	i
 gördü	228	i
 azı	228	i
 Kadastro	228	i
+kullanılabilmesi	228	i
+dördü	228	i
 başlatılması	228	i
 cezalandırılması	228	i
 kaybolması	228	i
@@ -20542,9 +20569,11 @@ birbirlerinin	228	i
 gerektirmektedir	228	i
 başvurulmuştur	228	i
 ima	228	i
+kaşık	228	i
 kelebek	228	i
 iter	228	i
 frekans	228	i
+doğrultuda	228	i
 özkütlesi	228	i
 tall	228	i
 küp	228	i
@@ -20717,7 +20746,6 @@ sakıncası	228	i
 kazanma	228	i
 lastik	228	i
 yüze	228	i
-merkezden	228	i
 ölçüleri	228	i
 hizmetinin	228	i
 deshalb	228	i
@@ -20742,18 +20770,20 @@ başvuranın	228	i
 pencereyi	227	i
 şimdiki	227	i
 ilişkisini	227	i
+teması	227	i
 sürecinin	227	i
 annesine	227	i
 anlatırken	227	i
 sayıların	227	i
+boyutlu	227	i
 askerler	227	i
 alanlarının	227	i
 sırt	227	i
+noktanın	227	i
 arkadaş	227	i
 destan	227	i
 yönden	227	i
-sıfırdır	227	i
-durgun	227	i
+noktadan	227	i
 hakkın	227	i
 Malazgirt	227	i
 einer	227	i
@@ -20790,7 +20820,6 @@ başka bir şey	226	i
 Öğretmen Ali Bey	226	i
 vurgulaması gereken temel	226	i
 hiçbir ilişki yoktur	226	i
-öncesi ve sonrası	226	i
 Öğretmen Kadir Bey	226	i
 Açık uçlu soru	226	i
 düşünceyi geliştirme yollarından	226	i
@@ -20850,10 +20879,10 @@ grupta yer alır	226	i
 Rehberlik ve Psikolojik	226	i
 BEP geliştirme birimi	226	i
 sağlık kurulu raporunda	226	i
+kuvvet kaç N'dur	226	i
+Esneklik potansiyel enerjisi	226	i
 kaç cm tür	226	i
 dikdörtgenler prizması biçimindeki	226	i
-ipteki gerilme kuvveti	226	i
-gerilme kuvveti kaç	226	i
 s'il vous plaît	226	i
 plus en plus	226	i
 tout le monde	226	i
@@ -21069,7 +21098,6 @@ sens du paragraphe	226	i
 fiildir	226	i
 başlatan	226	i
 romanı	226	i
-teması	226	i
 ödülü	226	i
 adımı	226	i
 bağlam	226	i
@@ -21077,15 +21105,15 @@ kaldırıp	226	i
 içeriğini	226	i
 bağımsızdır	226	i
 modelin	226	i
-boyutlu	226	i
+enerjinin	226	i
 tanımlar	226	i
 fabrikada	226	i
 haritanın	226	i
-noktanın	226	i
+çevresine	226	i
 yolcuların	226	i
+cevabını	226	i
 sistemleri	226	i
 ağaçlar	226	i
-noktadan	226	i
 düzenlemesi	226	i
 sayıdır	226	i
 birliğiyle	226	i
@@ -21108,13 +21136,13 @@ Fakülteye	226	i
 başpolis	226	i
 depois	226	i
 projet	226	i
-rad	226	i
 kral	226	i
 Yahudi	226	i
 yönlendirir	226	i
 ayn	226	i
 Zeyd	226	i
 düşürmesi	226	i
+bırakılıp	226	i
 karşılaştırıp	226	i
 birler	226	i
 mikro	226	i
@@ -21122,17 +21150,15 @@ alın	226	i
 kesilmiş	226	i
 uygulanabilmesi	226	i
 salgılanan	226	i
-kullanılabilmesi	226	i
-dördü	226	i
 tövbe	226	i
 eleştirmek	226	i
 vacip	226	i
 eklenmelidir	226	i
-kaşık	226	i
 buldu	226	i
 erir	226	i
+makara	226	i
 nitel	226	i
-doğrultuda	226	i
+ipin	226	i
 yerleştirilen	226	i
 Zeki	226	i
 birleşerek	226	i
@@ -21158,7 +21184,7 @@ isabet	226	i
 bayrağı	226	i
 göstermiş	226	i
 attığı	226	i
-kıvrımlı	226	i
+uca	226	i
 zone	226	i
 saran	226	i
 oturarak	226	i
@@ -21182,6 +21208,7 @@ aşındırması	226	i
 dökülür	226	i
 kom	226	i
 Divriği	226	i
+ulaşılamaz	226	i
 euro	226	i
 taler	226	i
 aşçı	226	i
@@ -21192,6 +21219,7 @@ zon	226	i
 kavite	226	i
 angle	226	i
 histolojik	226	i
+rezonans	226	i
 Bildirisi	226	i
 Muallim	226	i
 Freud'un	226	i
@@ -21275,11 +21303,8 @@ tutması	226	i
 renkleri	226	i
 bölgelerde	226	i
 soruların	226	i
-cevabını	226	i
 rüzgârın	226	i
 görüşüyle	226	i
-sistemin	226	i
-dairesel	226	i
 görüşmek	226	i
 miktarının	226	i
 gerekiyor	226	i
@@ -21296,6 +21321,7 @@ hukukuna	226	i
 kolektif	226	i
 aykırılığı	226	i
 cihazı	226	i
+minimum	226	i
 geninde	226	i
 işlerde	226	i
 bürosu	226	i
@@ -21334,12 +21360,14 @@ Akciğer atardamarı	225	i
 yukarıdan aşağıya	225	i
 önce öğrencilerin	225	i
 yeşil ışık	225	i
+dakika boyunca	225	i
 Sürdürülebilir kalkınma	225	i
 organize sanayi	225	i
 iki gruba	225	i
 hiçbir biçimde	225	i
 eksen eğikliği	225	i
 kar yağdı	225	i
+Ocak ayı	225	i
 Akdeniz iklimi	225	i
 Güneş ışınları	225	i
 geçerliliğini korur	225	i
@@ -21360,8 +21388,9 @@ Sarmal program	225	i
 işe yarar	225	i
 temel ilkesi	225	i
 yardım etmesi	225	i
+verilmesi gereken	225	i
 çalışan öğretmen	225	i
-hareket yapan	225	i
+Potansiyel enerji	225	i
 sürede çok	225	i
 kabul etmeyen	225	i
 toplamı 180	225	i
@@ -21420,7 +21449,6 @@ kullanılamaz hâle	225	i
 kural ihlali	225	i
 kaç dakika	225	i
 saat yönünün	225	i
-içi dolu	225	i
 serbest bırakılmalıdır	225	i
 baş dönmesi	225	i
 Afet sonrası	225	i
@@ -21446,7 +21474,6 @@ görme kaybı	225	i
 izleyen iki	225	i
 üzerindeki etkisi	225	i
 Hakları Evrensel	225	i
-katsayısı kaçtır	225	i
 trafik kurallarına	225	i
 dikkate alınarak	225	i
 demir çelik	225	i
@@ -21475,7 +21502,6 @@ iki aylık	225	i
 Paralel oyun	225	i
 Geriye ket	225	i
 resim yapmayı	225	i
-Sıvı basıncı	225	i
 ihmal edilen	225	i
 sanat eğitimi	225	i
 Normal dağılım	225	i
@@ -21488,8 +21514,11 @@ doğruluk değeri	225	i
 Seyirci etkisi	225	i
 Sağlık hizmeti	225	i
 sayı vardır	225	i
+ısı kaybı	225	i
 tur döner	225	i
-yay sabiti	225	i
+ivmesi kaç	225	i
+periyodu kaç	225	i
+basit harmonik	225	i
 teslim etmiştir	225	i
 etme gücüne	225	i
 dikkate alınamaz	225	i
@@ -21751,6 +21780,7 @@ sein	225	i
 amacını	225	i
 kurması	225	i
 koşullarda	225	i
+geldiğinde	225	i
 demektir	225	i
 Bence	225	i
 düşüncesini	225	i
@@ -21760,7 +21790,6 @@ beşte	225	i
 Protokolü	225	i
 notları	225	i
 yapmasına	225	i
-çevresine	225	i
 kurumlarında	225	i
 yardımlaşma	225	i
 yaşa	225	i
@@ -21772,6 +21801,7 @@ Cansu	225	i
 olduğunun	225	i
 radyoaktif	225	i
 stratejik	225	i
+yakınında	225	i
 belgeye	225	i
 sorumluluğunu	225	i
 lesson	225	i
@@ -21784,7 +21814,6 @@ eğitimde	225	i
 Üstçavuş	225	i
 terleme	225	i
 velisi	225	i
-minimum	225	i
 ülkesinde	225	i
 kast	225	i
 tümörü	225	i
@@ -21804,12 +21833,14 @@ dize	225	i
 davranışlarını	225	i
 ülkeler	225	i
 temeli	225	i
+hareketin	225	i
 üyelerinden	225	i
 çıkarması	225	i
-geldiğinde	225	i
 toplayıp	225	i
+yaptırma	225	i
 meclisine	225	i
 yakından	225	i
+kavramının	225	i
 tepkisi	225	i
 gerekirdi	225	i
 gördüğünü	225	i
@@ -21818,7 +21849,6 @@ etmeyen	225	i
 öznel	225	i
 Deniz'in	225	i
 seçilmesi	225	i
-yakınında	225	i
 havalimanı	225	i
 yararlanmak	225	i
 hükmündedir	225	i
@@ -21846,6 +21876,7 @@ yasaklamıştır	224	i
 besser	224	i
 brief	224	i
 Nobel	224	i
+korunmuş	224	i
 şunları	224	i
 yönlendirilmiş	224	i
 panosuna	224	i
@@ -21856,11 +21887,12 @@ bih	224	i
 TEF	224	i
 Kâmil	224	i
 York	224	i
-bırakılıp	224	i
 edimsel	224	i
+çarpıyor	224	i
 heterozigot	224	i
 polen	224	i
 öğretme	224	i
+C'dir	224	i
 değişmiştir	224	i
 vadi	224	i
 siyer	224	i
@@ -21870,9 +21902,6 @@ Freud	224	i
 yayımlanmış	224	i
 seçip	224	i
 sürdü	224	i
-sarkaç	224	i
-makara	224	i
-ipin	224	i
 emme	224	i
 silgi	224	i
 sürdürür	224	i
@@ -21894,7 +21923,6 @@ devredilmesi	224	i
 iltizam	224	i
 Atina	224	i
 GABA	224	i
-uca	224	i
 onlarca	224	i
 triyaj	224	i
 doldurup	224	i
@@ -21910,6 +21938,7 @@ sürdürülmesi	224	i
 stil	224	i
 engebeli	224	i
 edebileceği	224	i
+düşüp	224	i
 object	224	i
 saklanan	224	i
 kullanılacağını	224	i
@@ -21918,6 +21947,7 @@ vas	224	i
 liberal	224	i
 mera	224	i
 kaçınılması	224	i
+kg'lık	224	i
 børn	224	i
 mucize	224	i
 bildirildiği	224	i
@@ -22008,17 +22038,15 @@ cümleler	224	i
 cümlesidir	224	i
 ailesinden	224	i
 alırken	224	i
-hareketin	224	i
 birliğini	224	i
 hayalî	224	i
 olduktan	224	i
-yaptırma	224	i
 sıcaklığın	224	i
 görüntüsü	224	i
-kavramının	224	i
 kazanılmış	224	i
 hücrelerin	224	i
 bağlanan	224	i
+süreçte	224	i
 ülkelerin	224	i
 bölgeler	224	i
 kilometre	224	i
@@ -22027,7 +22055,6 @@ görüntüleri	224	i
 fayda	224	i
 binlerce	224	i
 yayılması	224	i
-kararlı	224	i
 tanıdığı	224	i
 Osmanlı'da	224	i
 kararnamesi	224	i
@@ -22054,10 +22081,10 @@ hazırlamalarını istiyor Bu etkinlik	224	i
 çok hangi beceriyi geliştirir	224	i
 yanılgıyı gidermek için vurgulaması	224	i
 Değişim ve sürekliliği algılama	224	i
+yapacağı en uygun etkinlik	224	i
 durumun en olası nedeni	224	i
 cisme etki eden net	224	i
 sürecine ne ad verilir	224	i
-Öğretmenin bu kavram yanılgısını	224	i
 uygun biçimde tamamlayan seçenek	224	i
 anlamca en yakın kelime	224	i
 Yarın yağmur yağarsa evde	224	i
@@ -22085,6 +22112,7 @@ tanı için en uygun	224	i
 Çok partili hayata geçiş	224	i
 Erdem Değer Eylem Çerçevesi	224	i
 ilçe millî eğitim müdürlüğü	224	i
+arasındaki kinetik sürtünme katsayısı	224	i
 anlamca en yakın sözcük	224	i
 Ağırlaştırılmış müebbet hapis cezası	224	i
 tarihten itibaren on beş	224	i
@@ -22310,6 +22338,7 @@ frase quebra a unidade	224	i
 natural processes rather than	224	i
 completes the passage Many	224	i
 karşıtlık	223	i
+kavramına	223	i
 hatayı	223	i
 ilkelerine	223	i
 deneyim	223	i
@@ -22320,7 +22349,6 @@ yöntemine	223	i
 almayan	223	i
 tamamlamak	223	i
 örnekler	223	i
-enerjinin	223	i
 yönüne	223	i
 büyümesi	223	i
 toprağa	223	i
@@ -22328,14 +22356,16 @@ koroner	223	i
 insana	223	i
 hareketler	223	i
 oranını	223	i
-süreçte	223	i
 yollarını	223	i
 izlemesi	223	i
 hizmetlerinin	223	i
+merkezde	223	i
 dini	223	i
 ileride	223	i
 mesajı	223	i
 sınıftan	223	i
+sıfıra	223	i
+ortama	223	i
 engellemesi	223	i
 başa	223	i
 tesisi	223	i
@@ -22400,13 +22430,12 @@ sorular soruyor	223	i
 uygun soru	223	i
 Öğrenci Kerem	223	i
 birbirine eşit	223	i
-dakika boyunca	223	i
 insana özgü	223	i
 yok etmek	223	i
+kaç katı	223	i
 meclisi üyeleri	223	i
 yetersiz kalması	223	i
 açıklayan kavram	223	i
-Ocak ayı	223	i
 Ege Denizi	223	i
 kullandığı strateji	223	i
 sayısal veri	223	i
@@ -22431,11 +22460,12 @@ aynı anlamdadır	223	i
 uzaktan eğitim	223	i
 Osman Bey	223	i
 Güneş Sistemi	223	i
+kuvvet etki	223	i
 baş aşağı	223	i
 Kesin hesap	223	i
-verilmesi gereken	223	i
 eğik düzlemde	223	i
 kabul etme	223	i
+durgun hâlden	223	i
 eşitlik ilkesi	223	i
 eşitlik ilkesine	223	i
 Sabit sıra	223	i
@@ -22563,9 +22593,9 @@ program geliştirme	223	i
 özel yetenekli	223	i
 iptal edip	223	i
 Metinde sözü	223	i
-ısı kaybı	223	i
 tam gölge	223	i
 gelme açısı	223	i
+Esneklik potansiyel	223	i
 kaç olmalıdır	223	i
 par une	223	i
 sanatçı kimdir	223	i
@@ -22815,7 +22845,6 @@ het aantal	223	i
 alternativa preenche	223	i
 preenche corretamente	223	i
 however have	223	i
-kavramına	223	i
 biçimleri	223	i
 örneğidir	223	i
 askerin	223	i
@@ -22831,25 +22860,28 @@ getirmesi	223	i
 seçmek	223	i
 deftere	223	i
 yöntemle	223	i
+laboratuvarda	223	i
 tasarımı	223	i
 yerlerden	223	i
 Tarık'ın	223	i
 ürünlerinin	223	i
-merkezde	223	i
+kuzeye	223	i
 gelenek	223	i
 davranışlardan	223	i
 kuramında	223	i
 gizlice	223	i
 okuluna	223	i
 Peygamberimizin	223	i
-ortama	223	i
 yüzeye	223	i
+geçerken	223	i
 kapının	223	i
 işlemden	223	i
 üyelerini	223	i
 evinin	223	i
 Yıldırım	223	i
+doğuya	223	i
 emirle	223	i
+sürati	223	i
 sitenin	223	i
 bahçeye	223	i
 volkanik	223	i
@@ -22872,6 +22904,7 @@ hiçbir ilişkisi yoktur	222	i
 başlangıç ve bitiş	222	i
 hiçbir açıklama yapmadan	222	i
 Öğretmen Pelin Hanım	222	i
+hava direnci ihmal	222	i
 Anlam çözümleme tablosu	222	i
 Soyut ve genel	222	i
 dikkat edilmesi gereken	222	i
@@ -22914,9 +22947,9 @@ eğitim değerlendirme kurulu	222	i
 destek eğitim odasında	222	i
 son on yılda	222	i
 bakımından bu durum	222	i
-kuvvet kaç N'dur	222	i
-Esneklik potansiyel enerjisi	222	i
+kinetik sürtünme katsayısı	222	i
 statik sürtünme katsayısı	222	i
+harmonik hareket yapan	222	i
 suç olan emir	222	i
 ayrı ayrı ceza	222	i
 Gizli soruşturmacı görevlendirilmesi	222	i
@@ -23141,7 +23174,6 @@ Parçada anlam akışını	222	i
 anlam akışını bozan	222	i
 laut	222	i
 tot	222	i
-korunmuş	222	i
 bebeğe	222	i
 George	222	i
 wind	222	i
@@ -23161,7 +23193,6 @@ etmiyor	222	i
 Ilgaz	222	i
 etiği	222	i
 meteoroloji	222	i
-C'dir	222	i
 izlenim	222	i
 gerekçeleriyle	222	i
 sağlandığı	222	i
@@ -23179,8 +23210,10 @@ yalnızlık	222	i
 Jacques	222	i
 nutuk	222	i
 sallayarak	222	i
+sarkacın	222	i
 işlendikten	222	i
 gerektirmeyen	222	i
+asansör	222	i
 götüren	222	i
 merceğin	222	i
 bulunulan	222	i
@@ -23220,11 +23253,11 @@ hendek	222	i
 oturur	222	i
 düşünülmektedir	222	i
 reçete	222	i
+pompası	222	i
 albümin	222	i
 gevşeme	222	i
 NAD	222	i
 koni	222	i
-düşüp	222	i
 1924'te	222	i
 hiponatremi	222	i
 dolması	222	i
@@ -23251,7 +23284,6 @@ salih	222	i
 uzaklaştırılır	222	i
 Black	222	i
 aspirasyonu	222	i
-rezonans	222	i
 granüler	222	i
 maternal	222	i
 pKa	222	i
@@ -23347,12 +23379,10 @@ okumaya	222	i
 yazması	222	i
 yazılmaz	222	i
 Hasan'ın	222	i
-laboratuvarda	222	i
 ölçülür	222	i
 projesi	222	i
 koşullar	222	i
 tahmini	222	i
-kuzeye	222	i
 altındadır	222	i
 eğimli	222	i
 uygulamalı	222	i
@@ -23409,6 +23439,7 @@ romanın	221	i
 oyuncak	221	i
 kullanmayı	221	i
 ezberleme	221	i
+istasyon	221	i
 harflerin	221	i
 sürerek	221	i
 dairenin	221	i
@@ -23424,12 +23455,13 @@ almayı	221	i
 diğerlerinden	221	i
 uzmanı	221	i
 almamak	221	i
+durumdaki	221	i
 otobüsü	221	i
-geçerken	221	i
 kâğıdın	221	i
 sayıyı	221	i
 açılar	221	i
 gelmesini	221	i
+periyodik	221	i
 durumunun	221	i
 etmediği	221	i
 ayrımcılık	221	i
@@ -23439,7 +23471,6 @@ komutanlık	221	i
 Bakanına	221	i
 onaylar	221	i
 saldırısı	221	i
-doğuya	221	i
 devretmek	221	i
 gözetleme	221	i
 geçidi	221	i
@@ -23468,8 +23499,8 @@ Hans	221	i
 anılır	221	i
 seit	221	i
 hareketle	221	i
-istasyon	221	i
 aralarındaki	221	i
+uzundur	221	i
 eserlerin	221	i
 Suriye	221	i
 Bizans	221	i
@@ -23492,10 +23523,8 @@ kapısına	221	i
 görevinin	221	i
 hayatına	221	i
 gelirse	221	i
-durumdaki	221	i
 uzmanlık	221	i
 şeyin	221	i
-periyodik	221	i
 kolon	221	i
 mirası	221	i
 mitingde	221	i
@@ -23538,7 +23567,6 @@ ilerledikçe	220	i
 birbirlerine	220	i
 tekrarlanması	220	i
 önleyen	220	i
-bırakılıyor	220	i
 yordama	220	i
 öğretiyor	220	i
 düşürülür	220	i
@@ -23556,6 +23584,7 @@ hangilerini	220	i
 yaşadıkları	220	i
 yöresel	220	i
 göründüğünü	220	i
+akması	220	i
 onlarla	220	i
 yaşadıklarını	220	i
 kendimi	220	i
@@ -23564,7 +23593,6 @@ başlanmalıdır	220	i
 yalıtkan	220	i
 köpeğin	220	i
 instruction	220	i
-asansör	220	i
 eter	220	i
 bırakılarak	220	i
 cıva	220	i
@@ -23607,7 +23635,6 @@ sopa	220	i
 horizontal	220	i
 epifiz	220	i
 rectus	220	i
-pompası	220	i
 tetanoz	220	i
 sitoplazma	220	i
 tidal	220	i
@@ -23628,7 +23655,6 @@ nam	220	i
 Lee	220	i
 jeolojik	220	i
 Kongo	220	i
-kg'lık	220	i
 Afganistan	220	i
 Asr	220	i
 vahyin	220	i
@@ -23751,7 +23777,6 @@ hataları	220	i
 durumları	220	i
 hedefler	220	i
 kolaylaştırmak	220	i
-uzundur	220	i
 okuduğunu	220	i
 durumlar	220	i
 yavaşça	220	i
@@ -23822,15 +23847,16 @@ kez yazdırmak	220	i
 bağımlı değişken	220	i
 kullandığı beceri	220	i
 ediyor Öğretmenin	220	i
+Tahmin Gözlem	220	i
 sağ sol	220	i
 izin verip	220	i
 koruma altındaki	220	i
 hiçbir ilişki	220	i
 Biyolojik birikim	220	i
-kaç katı	220	i
 Gezi gözlem	220	i
 öğretmeni öğrencilerinin	220	i
 Öğretmen Kadir	220	i
+Dünya'nın Güneş'e	220	i
 Hava soğuk	220	i
 davet etmek	220	i
 iki kişiyi	220	i
@@ -23846,7 +23872,9 @@ hiçbir sorun	220	i
 iyi nasıl	220	i
 nasıl yorumlanır	220	i
 uygun etkinliği	220	i
+ipteki gerilme	220	i
 hiçbir müdahalede	220	i
+kinetik sürtünme	220	i
 Ayten Hanım	220	i
 Dik üçgen	220	i
 ciddi tehlike	220	i
@@ -23855,6 +23883,7 @@ bulunması yeterlidir	220	i
 Mesleki gelişim	220	i
 Limit yoktur	220	i
 fonksiyonunun grafiği	220	i
+iki eşit	220	i
 Ders dışı	220	i
 Mimar Sinan	220	i
 sandık başında	220	i
@@ -24006,8 +24035,7 @@ eğitim merkezinde	220	i
 Devlet okullarında	220	i
 ünlem işareti	220	i
 dikdörtgenler prizması	220	i
-Esneklik potansiyel	220	i
-kaç J'dür	220	i
+harmonik hareket	220	i
 orta noktası	220	i
 serbestlik derecesi	220	i
 week end	220	i
@@ -24345,6 +24373,7 @@ becerinin	219	i
 becerilerini	219	i
 emrinde	219	i
 tanınmış	219	i
+sağlıyor	219	i
 yönerge	219	i
 içerdiği	219	i
 hastalıkları	219	i
@@ -24398,9 +24427,9 @@ Weber	219	i
 gruplara	219	i
 contra	219	i
 harfi	219	i
-sağlıyor	219	i
 pazarlık	219	i
 programının	219	i
+öğrencisine	219	i
 işlemsel	219	i
 çevirmek	219	i
 sindirim	219	i
@@ -24414,12 +24443,11 @@ yükünü	219	i
 babaya	219	i
 gelmez	219	i
 yöntemleri	219	i
+günler	219	i
 ihtiyacını	219	i
-sıfıra	219	i
 koşulsuz	219	i
 yakınsak	219	i
 ışığını	219	i
-sürtünmesiz	219	i
 kurşun	219	i
 otomobilin	219	i
 eleman	219	i
@@ -24452,6 +24480,7 @@ sentezi	219	i
 ülkeden	219	i
 emanete	219	i
 vermemiştir	219	i
+süratle	219	i
 documents	219	i
 ettiğinden	219	i
 bedelsiz	219	i
@@ -24479,6 +24508,7 @@ dünyanın en büyük	218	i
 diyor Bu görüş	218	i
 Öğretmen Hasan Bey	218	i
 iyi açıklayan kavram	218	i
+Güneş'e en yakın	218	i
 birbirine çok yakın	218	i
 öğretmeni Murat Bey	218	i
 Öğretmen Hülya Hanım	218	i
@@ -24559,7 +24589,6 @@ kendine zarar verme	218	i
 mal ve hizmet	218	i
 Aynı maddeden yapılmış	218	i
 pil 1 ampul	218	i
-kinetik sürtünme katsayısı	218	i
 atılan bir cismin	218	i
 yolda hareket eden	218	i
 arasındaki statik sürtünme	218	i
@@ -24848,7 +24877,6 @@ yapacağı en uygun açıklama	218	i
 yanılgının en olası kaynağı	218	i
 Öğretmenin bu genellemeyi sorgulatmak	218	i
 tartışmalarını istiyor Bu etkinlik	218	i
-yapacağı en uygun etkinlik	218	i
 istiyor Bu etkinliğin temel	218	i
 çok hangi ilkeye aykırıdır	218	i
 Kanun ve düzen yönelimi	218	i
@@ -24889,7 +24917,6 @@ Rehberlik ve araştırma merkezi	218	i
 öğretmenin ilk yapması gereken	218	i
 Önce artar sonra azalır	218	i
 hareket eden bir cismin	218	i
-arasındaki kinetik sürtünme katsayısı	218	i
 işlediği fiilin hukuki anlam	218	i
 Cezası iki katına çıkarılır	218	i
 ayrı ayrı ceza verilir	218	i
@@ -25223,7 +25250,6 @@ sorunlarını	218	i
 kaldırması	218	i
 çalıştırmak	218	i
 tartışmaya	218	i
-öğrencisine	218	i
 kapsama	218	i
 hücreye	218	i
 canlılar	218	i
@@ -25231,7 +25257,6 @@ nemli	218	i
 tasarrufu	218	i
 eksiktir	218	i
 önemini	218	i
-günler	218	i
 uyarısı	218	i
 açısının	218	i
 gücünün	218	i
@@ -25301,7 +25326,6 @@ Tiflis	218	i
 rejim	218	i
 poligon	218	i
 dökülen	218	i
-akması	218	i
 lafzi	218	i
 somutlaştırma	218	i
 gözetilerek	218	i
@@ -25368,13 +25392,13 @@ Platosu	218	i
 veteriner	218	i
 fuel	218	i
 entegre	218	i
-ulaşılamaz	218	i
 torun	218	i
 nesil	218	i
 giymek	218	i
 çevrilen	218	i
 bulunarak	218	i
 kron	218	i
+tork	218	i
 sublingual	218	i
 septal	218	i
 pterygoideus	218	i
@@ -25515,6 +25539,7 @@ sonsuz	217	i
 kurallı	217	i
 ileriye	217	i
 unsuru	217	i
+uzakta	217	i
 geceleri	217	i
 yanan	217	i
 araçlara	217	i
@@ -25581,7 +25606,7 @@ zarar vermeme	217	i
 dile getiren	217	i
 Işık şiddeti	217	i
 Pınar Hanım	217	i
-Tahmin Gözlem	217	i
+Gözlem Açıklama	217	i
 tabanlı öğrenme	217	i
 ele almak	217	i
 sık görülür	217	i
@@ -25596,8 +25621,8 @@ ailesiyle birlikte	217	i
 gözlem formu	217	i
 Soyuttan somuta	217	i
 Kadir Bey	217	i
-Dünya'nın Güneş'e	217	i
 Karasal iklim	217	i
+Güneş etrafında	217	i
 var diyor	217	i
 Öğretmen Selim	217	i
 merkezli yaklaşım	217	i
@@ -25624,12 +25649,11 @@ derin nefes	217	i
 ayırt etmek	217	i
 gerçek yaşam	217	i
 geriye bakma	217	i
-ipteki gerilme	217	i
 temel görevi	217	i
+kütle çekim	217	i
 manyetik alan	217	i
 düşey yukarı	217	i
 yukarı atılan	217	i
-kaldırma kuvveti	217	i
 zıt yönde	217	i
 üzere iki	217	i
 iki öğrencinin	217	i
@@ -25645,9 +25669,9 @@ kavramı neyi	217	i
 çok yavaş	217	i
 ikinci dereceden	217	i
 sınıf yönetimi	217	i
+hareket ediyor	217	i
 denkleminin çözümü	217	i
 testi pozitif	217	i
-iki eşit	217	i
 hiçbir şeyi	217	i
 öğreten öğretmen	217	i
 bilgiler dersinde	217	i
@@ -25748,6 +25772,7 @@ Eğitim Temel	217	i
 rehber öğretmeni	217	i
 ekran başında	217	i
 Çevre kirliliği	217	i
+enerji kaç	217	i
 idrar kesesi	217	i
 katkıda bulunan	217	i
 pozitif yüklenir	217	i
@@ -25831,6 +25856,9 @@ kaygı bozukluğu	217	i
 aynı maddeden	217	i
 gelen ışın	217	i
 uzaklığı kaç	217	i
+kütleli cisim	217	i
+statik sürtünme	217	i
+gerilme kuvveti	217	i
 düzgün manyetik	217	i
 plus que	217	i
 que j'ai	217	i
@@ -26193,6 +26221,7 @@ geliştirmesi	216	i
 derslerinde	216	i
 araçlarının	216	i
 belirtiyor	216	i
+kararsız	216	i
 sözleri	216	i
 hatta	216	i
 konuşuyor	216	i
@@ -26213,6 +26242,8 @@ yüklenir	216	i
 dörtgen	216	i
 hafifçe	216	i
 geçmektedir	216	i
+ortamı	216	i
+boşlukta	216	i
 kaynaktan	216	i
 görüşüne	216	i
 dikdörtgenin	216	i
@@ -26254,6 +26285,7 @@ kökleri	216	i
 okunması	216	i
 sorununu	216	i
 yazıldığı	216	i
+sabittir	216	i
 dere	216	i
 yapılarak	216	i
 zincirinde	216	i
@@ -26269,13 +26301,15 @@ yağışın	216	i
 serin	216	i
 sözleşmeyle	216	i
 benlik	216	i
+duvara	216	i
+asılı	216	i
 olmasıyla	216	i
 öğrenmenin	216	i
-ortamı	216	i
-uzakta	216	i
 müdahalesi	216	i
 iletişimi	216	i
+eşitliği	216	i
 kendilerine	216	i
+sabiti	216	i
 sinüs	216	i
 uygulanmasında	216	i
 Meşrutiyet	216	i
@@ -26333,9 +26367,11 @@ karşılaştırtmak	215	i
 Bandura'nın	215	i
 Bloom	215	i
 düşün	215	i
+tanımlanması	215	i
 Hoca	215	i
 düzenlenecek	215	i
 yetiştirilmesi	215	i
+sekme	215	i
 mıknatıs	215	i
 yoğuşma	215	i
 mezar	215	i
@@ -26521,24 +26557,25 @@ derslerin	215	i
 yanı	215	i
 ayırıyor	215	i
 yöntemin	215	i
+kitabındaki	215	i
 malların	215	i
-sabittir	215	i
 anlamsız	215	i
 yoğunluk	215	i
 işlevini	215	i
 olacağını	215	i
+sorgulatmak	215	i
 tanılama	215	i
 babadan	215	i
 yaklaşımında	215	i
 dersleri	215	i
 Zeynep'in	215	i
-duvara	215	i
 eşyalarını	215	i
+hareketsiz	215	i
 getirip	215	i
-boşlukta	215	i
+yanma	215	i
 paralar	215	i
+kuvvetle	215	i
 taşınan	215	i
-eşitliği	215	i
 odaya	215	i
 parası	215	i
 tanığı	215	i
@@ -26576,25 +26613,22 @@ tanımlayan	214	i
 engelleyen	214	i
 konuyla	214	i
 community	214	i
-kitabındaki	214	i
 kipi	214	i
 parçasıdır	214	i
 yetinmek	214	i
 testte	214	i
 kimseyle	214	i
-sorgulatmak	214	i
 mineral	214	i
 bütçesi	214	i
 puanla	214	i
 başarısını	214	i
 tabii	214	i
-asılı	214	i
 uygulamayı	214	i
-hareketsiz	214	i
 araştırmada	214	i
-yanma	214	i
 notunun	214	i
+geçmez	214	i
 diğerine	214	i
+giderken	214	i
 yaratır	214	i
 görüşmeyi	214	i
 çantayı	214	i
@@ -26602,6 +26636,7 @@ odadan	214	i
 misiniz	214	i
 üçgende	214	i
 raporuna	214	i
+gazın	214	i
 başlatır	214	i
 cinsinden	214	i
 ilanından	214	i
@@ -26659,6 +26694,7 @@ açık uçlu sorular	214	i
 anlayışına en uygun	214	i
 Kapalı bir kapta	214	i
 istiyor En uygun	214	i
+aynı anda iki	214	i
 aynı anda aynı	214	i
 çok hangi kavramla	214	i
 öğle vakti Güneş	214	i
@@ -26763,7 +26799,6 @@ eşit olan iki	214	i
 büyükten küçüğe sıralanışı	214	i
 kaç metre yol	214	i
 metre yol alır	214	i
-harmonik hareket yapan	214	i
 Qu'est ce qui	214	i
 Bugün hava çok	214	i
 suç duyurusunda bulunmak	214	i
@@ -27152,7 +27187,6 @@ cevabı yoktur	213	i
 Rastgele seçilen	213	i
 adlarını ezberletmek	213	i
 aynı şeydir	213	i
-Gözlem Açıklama	213	i
 Selda Hanım	213	i
 belirleyici değerlendirme	213	i
 diyor Öğrencinin	213	i
@@ -27168,7 +27202,6 @@ eğitimi dersinde	213	i
 çözüm önerileri	213	i
 Dünya etrafında	213	i
 Ozon tabakasının	213	i
-Güneş etrafında	213	i
 deniz seviyesinin	213	i
 Örnek olma	213	i
 öğrencisi Elif	213	i
@@ -27190,7 +27223,8 @@ kişiler arası	213	i
 Öğretmen Pelin	213	i
 Daire grafiği	213	i
 gerek olmadığını	213	i
-kuvvet etki	213	i
+hareket yönünde	213	i
+direnci ihmal	213	i
 temel farkı	213	i
 fotoğrafını çekmek	213	i
 kimyasal enerji	213	i
@@ -27200,15 +27234,12 @@ yeni durumlara	213	i
 hizmet eden	213	i
 araç gereç	213	i
 ileri düzey	213	i
-kinetik sürtünme	213	i
 etmesini istemek	213	i
 dört hafta	213	i
 azaltmaya yönelik	213	i
 Hava direncinin	213	i
-Potansiyel enerji	213	i
 Kumarbaz yanılgısı	213	i
 aşağı yukarı	213	i
-Durgun hâlden	213	i
 yarı ömrü	213	i
 Öğrencinin kullandığı	213	i
 sonuç doğurur	213	i
@@ -27217,8 +27248,8 @@ problem kurma	213	i
 öğrencisi Barış	213	i
 mavi top	213	i
 risk değerlendirmesi	213	i
+eşittir III	213	i
 arası uzaklık	213	i
-hareket ediyor	213	i
 derecesi kaçtır	213	i
 öğrencisi Mert	213	i
 ilişki vardır	213	i
@@ -27392,15 +27423,13 @@ nasıl sağlanır	213	i
 Kişilik Envanteri	213	i
 taban alanı	213	i
 Pil sayısı	213	i
+sürati kaç	213	i
 içinde yok	213	i
 hızla hareket	213	i
 geri gönderir	213	i
-ivmesi kaç	213	i
-kütleli cisim	213	i
-statik sürtünme	213	i
-gerilme kuvveti	213	i
-basit harmonik	213	i
+kütle merkezi	213	i
 eşkenar üçgenin	213	i
+yapmış olması	213	i
 Selon les	213	i
 kaçış noktalı	213	i
 elde edilmiş	213	i
@@ -27838,7 +27867,6 @@ bilgisine	213	i
 konuşurken	213	i
 günümüzde	213	i
 Medrese	213	i
-kararsız	213	i
 maddeye	213	i
 yaptırıyor	213	i
 çıkardığı	213	i
@@ -27862,11 +27890,10 @@ ilahi	213	i
 sürecine	213	i
 sıkıca	213	i
 topladığı	213	i
-geçmez	213	i
 denklem	213	i
 olduğunca	213	i
-kuvvetle	213	i
 yükün	213	i
+noktaya	213	i
 numarasını	213	i
 vatandaşlar	213	i
 finansal	213	i
@@ -27931,9 +27958,9 @@ cezalandırma	213	i
 bed	213	i
 paylaşıyor	213	i
 dayanmayan	213	i
-tanımlanması	213	i
 bul	213	i
 koruyup	213	i
+çarpıp	213	i
 farklılaştırılmış	213	i
 kesişim	213	i
 yavru	213	i
@@ -27946,6 +27973,7 @@ Feyza	213	i
 yönlendirilmesi	213	i
 revize	213	i
 çöker	213	i
+titreşim	213	i
 atlama	213	i
 ekstremum	213	i
 matris	213	i
@@ -27968,6 +27996,7 @@ pano	213	i
 bekletilmesi	213	i
 Ersoy	213	i
 bağdaşmayan	213	i
+m'ye	213	i
 antihistaminik	213	i
 yiyen	213	i
 tıkanması	213	i
@@ -28151,6 +28180,7 @@ sorusunda	213	i
 yapılıp	213	i
 tamamlamıştır	213	i
 yüzeyine	213	i
+kaçta	213	i
 tepkimenin	213	i
 kaynaklarının	213	i
 tanıtım	213	i
@@ -28167,6 +28197,7 @@ kıyısında	213	i
 Boğazların	213	i
 korunmasını	213	i
 bulundurmak	213	i
+Kuvvetlerden	213	i
 sentezinin	213	i
 işçiler	213	i
 barajı	213	i
@@ -28256,6 +28287,7 @@ bireysel yetenekleri fark ettirme	212	i
 Okul aile birliği başkanı	212	i
 kaç g cm tür	212	i
 büyüklüğü kaç m s'dir	212	i
+rad s açısal hızla	212	i
 hareket yapan bir cismin	212	i
 belgeye ne ad verilir	212	i
 haklı bir sebep olmaksızın	212	i
@@ -28704,9 +28736,11 @@ tanıyan	212	i
 düzeyindeki	212	i
 ilişkilerini	212	i
 işlemek	212	i
+tartışmak	212	i
 fiyatları	212	i
 kullanmasını	212	i
 sonuçların	212	i
+okutmak	212	i
 kelimesi	212	i
 solunumu	212	i
 denklemi	212	i
@@ -28721,16 +28755,18 @@ cisimler	212	i
 ampulün	212	i
 sabahları	212	i
 yayma	212	i
+geçip	212	i
+tersi	212	i
 katılmayan	212	i
-giderken	212	i
+geçmeden	212	i
 devreden	212	i
-noktaya	212	i
 kullanılmasına	212	i
 etkinliklere	212	i
 altıncı	212	i
 faktörü	212	i
 diğerinin	212	i
 Seda'nın	212	i
+çantasını	212	i
 Yusuf'un	212	i
 zorlamak	212	i
 Üniversitesi	212	i
@@ -28742,8 +28778,8 @@ bırakmalıdır	212	i
 yardımın	212	i
 bulgulardan	212	i
 hekimi	212	i
+kaçış	212	i
 UNESCO	212	i
-Kuvvetlerden	212	i
 aylarda	212	i
 milliyetçilik	212	i
 çalıştırma	212	i
@@ -28773,13 +28809,11 @@ karena	212	i
 tartışmada	211	i
 programını	211	i
 telkin	211	i
-tartışmak	211	i
 hazırlanmış	211	i
 akımının	211	i
 minimal	211	i
 taraması	211	i
 alanlarını	211	i
-okutmak	211	i
 kullanımıyla	211	i
 yayılır	211	i
 kanın	211	i
@@ -28796,11 +28830,7 @@ gazetede	211	i
 yanıcı	211	i
 korumayı	211	i
 hepsinin	211	i
-geçip	211	i
-tersi	211	i
-geçmeden	211	i
 olaylarda	211	i
-çantasını	211	i
 Savaşları	211	i
 Sarayı	211	i
 fakültesine	211	i
@@ -28865,20 +28895,18 @@ pişman	211	i
 kapatılmalıdır	211	i
 nazik	211	i
 amaçlamaktadır	211	i
-çarpıp	211	i
 şunu	211	i
 keşfi	211	i
-sarkacın	211	i
 bil	211	i
 Ay'da	211	i
 aktarılarak	211	i
 hipotetik	211	i
 V'luk	211	i
+egzoz	211	i
 kurulmalıdır	211	i
 eşitsizliği	211	i
 oluşturarak	211	i
 uzaklaştırıp	211	i
-titreşim	211	i
 yükselmiştir	211	i
 hissettiğini	211	i
 taht	211	i
@@ -28897,7 +28925,6 @@ Kaynarca	211	i
 gür	211	i
 görünmektedir	211	i
 ölçmüştür	211	i
-m'ye	211	i
 asfalt	211	i
 cebine	211	i
 mili	211	i
@@ -28934,7 +28961,6 @@ kuzeni	211	i
 zulüm	211	i
 Ahi	211	i
 gönderilmek	211	i
-tork	211	i
 metastatik	211	i
 kesişen	211	i
 skar	211	i
@@ -29065,16 +29091,19 @@ aylar	210	i
 vermeme	210	i
 kanıta	210	i
 bilimin	210	i
+ucuna	210	i
 tarafında	210	i
 yaprakları	210	i
 internette	210	i
 yayılma	210	i
 rengini	210	i
+ucunda	210	i
 enerjisini	210	i
 gölün	210	i
 hesaplama	210	i
 yağdı	210	i
 arttığını	210	i
+evreleri	210	i
 uygulamalar	210	i
 sürecin	210	i
 Tanrı	210	i
@@ -29086,11 +29115,11 @@ değerlendirmenin	210	i
 ettim	210	i
 görevleriyle	210	i
 içermesi	210	i
+periyodu	210	i
 çizgileri	210	i
 tarafına	210	i
 verildiğinde	210	i
 eşik	210	i
-kaçta	210	i
 Burcu'nun	210	i
 planının	210	i
 Yüzyılı	210	i
@@ -29225,10 +29254,11 @@ yanıt veren	210	i
 edimsel koşullanma	210	i
 kutusuna atmak	210	i
 öğrencilere farklı	210	i
-hareket yönünde	210	i
 iyi ifade	210	i
+çok ağır	210	i
 yanılgının kaynağı	210	i
 Güneş ışığını	210	i
+fizik öğretmeni	210	i
 olduğundan iki	210	i
 uygun adım	210	i
 Öğrencilerin ders	210	i
@@ -29250,7 +29280,6 @@ dikdörtgenin alanı	210	i
 Sıcaklık arttıkça	210	i
 almadan önce	210	i
 geri dönüşsüz	210	i
-eşittir III	210	i
 elektron sayısı	210	i
 kütle numarası	210	i
 sürekli artar	210	i
@@ -29271,6 +29300,7 @@ bilgileri gizli	210	i
 Bey'in kullandığı	210	i
 gereğinden fazla	210	i
 ileri sürdüğü	210	i
+sınırlı olması	210	i
 çok soğuktu	210	i
 saat yedide	210	i
 istifa etmek	210	i
@@ -29364,6 +29394,7 @@ kan şekerini	210	i
 yarım daire	210	i
 yüksek düzeye	210	i
 toplam süresi	210	i
+katına çıkarmak	210	i
 Yerkes Dodson	210	i
 yüksek puanı	210	i
 buluş stili	210	i
@@ -29486,9 +29517,11 @@ ailesinin yanında	210	i
 otobüs durağında	210	i
 Dünya Güneş	210	i
 zıt cins	210	i
+aynı süratle	210	i
 orijinden geçen	210	i
 yarı ömür	210	i
-periyodu kaç	210	i
+yörüngede dolanan	210	i
+yay kütle	210	i
 Paralel iki	210	i
 olmaktan çıkar	210	i
 sais pas	210	i
@@ -29970,18 +30003,15 @@ varlıklar	209	i
 çalışmanın	209	i
 incelemeye	209	i
 fotoğraflarını	209	i
-ucuna	209	i
 hücrenin	209	i
 olanak	209	i
 geçirir	209	i
-ucunda	209	i
 hücrede	209	i
 konumunu	209	i
 ülkelere	209	i
 hazırlanmıştır	209	i
 okulları	209	i
 okulların	209	i
-evreleri	209	i
 güneşin	209	i
 olmaya	209	i
 tarihinin	209	i
@@ -29992,7 +30022,9 @@ ayrılık	209	i
 duygusunu	209	i
 verilere	209	i
 açıkta	209	i
+buzun	209	i
 kardeşine	209	i
+periyot	209	i
 Kuvvetlerin	209	i
 arkadaşları	209	i
 çıkarsa	209	i
@@ -30000,7 +30032,6 @@ ilişkisel	209	i
 olanlara	209	i
 talebinin	209	i
 tarımda	209	i
-sabiti	209	i
 element	209	i
 aramaya	209	i
 köyden	209	i
@@ -30019,14 +30050,13 @@ rütbedeki	209	i
 başkent	209	i
 Avrupa'ya	209	i
 bölgelere	209	i
-kaçış	209	i
 çantasında	209	i
 enzimi	209	i
 kalmaya	209	i
 sorunlar	209	i
 şiddete	209	i
+açısal	209	i
 yüklenme	209	i
-sürati	209	i
 mesafesi	209	i
 analysis	209	i
 topluluğa	209	i
@@ -30070,7 +30100,6 @@ Kullanılan ölçme aracı	209	i
 Öğretmen Serkan Bey	209	i
 vurgulaması gereken bilgi	209	i
 kullanacağı en uygun	209	i
-Güneş'e en yakın	209	i
 100 000 ölçekli	209	i
 etkinlik hangi beceriyi	209	i
 çok hangi ilkeye	209	i
@@ -30080,15 +30109,17 @@ uzun ve ayrıntılı	209	i
 geri bildirim veriyor	209	i
 Fıkra köşe yazısı	209	i
 Öğretmen Banu Hanım	209	i
-aynı anda iki	209	i
 açık ve anlaşılır	209	i
 Öğretmen Nermin Hanım	209	i
 Gece ile gündüzün	209	i
 iyi ifade eden	209	i
+tahtaya yazıp ezberletmek	209	i
 sabit hızla giden	209	i
+arasındaki kinetik sürtünme	209	i
 iki katına çıkarılırsa	209	i
 Öğretmen Funda Hanım	209	i
 öğrencilerin en sevdiği	209	i
+Öğretmenin bu kavram	209	i
 yapılması en uygun	209	i
 Hava çok soğuktu	209	i
 soğuk olmasına rağmen	209	i
@@ -30179,6 +30210,7 @@ devam ettiği sürece	209	i
 pil 2 ampul	209	i
 arasındaki açı kaç	209	i
 atılan bir cisim	209	i
+enerji kaç J'dür	209	i
 akım kaç A'dir	209	i
 periyodu kaç saniyedir	209	i
 düzgün manyetik alana	209	i
@@ -30657,6 +30689,7 @@ kazanımı	208	i
 artıyor	208	i
 ilkelerden	208	i
 paketi	208	i
+dönüştürmek	208	i
 verilerle	208	i
 kanda	208	i
 çevrede	208	i
@@ -30676,7 +30709,10 @@ yazmaya	208	i
 kurarak	208	i
 şekeri	208	i
 uygulamada	208	i
+Newton	208	i
+yorgunluk	208	i
 normale	208	i
+yükselen	208	i
 toplamının	208	i
 değişiklikleri	208	i
 edilmesine	208	i
@@ -30710,6 +30746,7 @@ kuruluşların	208	i
 izleri	208	i
 sınavından	208	i
 ertelemesi	208	i
+yapmamış	208	i
 varfarin	208	i
 saatler	208	i
 indirimli	208	i
@@ -30748,11 +30785,11 @@ edemediği	208	i
 Abbâsî	208	i
 ağlayan	208	i
 silinip	208	i
+aktardığı	208	i
 aldatıcı	208	i
 başlatıyor	208	i
 ikram	208	i
 bırak	208	i
-çarpıyor	208	i
 birleştirilmiş	208	i
 yapılandırılmamış	208	i
 kaynaklandığı	208	i
@@ -30773,13 +30810,11 @@ Yeliz	208	i
 seyreltik	208	i
 birleştirilerek	208	i
 söyle	208	i
-sekme	208	i
 nikel	208	i
 Yasemin	208	i
 batar	208	i
 pürüzlü	208	i
 koridor	208	i
-egzoz	208	i
 kombinasyon	208	i
 kullanılıp	208	i
 düzeltilmesi	208	i
@@ -30791,6 +30826,7 @@ gerçekleştirdiği	208	i
 küçüğün	208	i
 öğretir	208	i
 kullanılmadığı	208	i
+çıkacak	208	i
 kervansaray	208	i
 m'nin	208	i
 ken	208	i
@@ -31007,8 +31043,8 @@ duyguyu	207	i
 hızda	207	i
 renkte	207	i
 açıklamaya	207	i
+farkın	207	i
 üretiminde	207	i
-dönüştürmek	207	i
 kazanılan	207	i
 bağırsakta	207	i
 kuraklık	207	i
@@ -31029,10 +31065,8 @@ planında	207	i
 araştırmak	207	i
 düzeydedir	207	i
 kalemi	207	i
-buzun	207	i
 ayrılarak	207	i
 yürütmenin	207	i
-yükselen	207	i
 haftanın	207	i
 olmaktan	207	i
 tanımlara	207	i
@@ -31068,7 +31102,6 @@ komşumuz	207	i
 tedbirlerine	207	i
 Türkiye'yi	207	i
 sorulur	207	i
-yapmamış	207	i
 sebepleri	207	i
 sendrom	207	i
 karalama	207	i
@@ -31097,14 +31130,17 @@ medida	207	i
 significa	207	i
 sesinin	207	i
 fiillerin	207	i
+açıklamayı	207	i
 şiirinde	207	i
 gerçeklik	207	i
 şiirinin	207	i
 dönemindeki	207	i
 kokusu	207	i
+cümleyle	207	i
 cümlelerle	207	i
 öğrenimi	207	i
 göstermeden	207	i
+çekerek	207	i
 zamiri	207	i
 bitirdi	207	i
 tekrarlı	207	i
@@ -31116,7 +31152,6 @@ alta	207	i
 katılmasını	207	i
 tartışmayı	207	i
 şekerli	207	i
-farkın	207	i
 tarafı	207	i
 bakteriler	207	i
 çalışmasına	207	i
@@ -31127,6 +31162,8 @@ tanıtan	207	i
 dönüşümü	207	i
 kısmında	207	i
 geçtiğini	207	i
+sıfırdan	207	i
+gözlüyor	207	i
 planlamak	207	i
 nitelikleri	207	i
 vakıflar	207	i
@@ -31135,11 +31172,8 @@ araştırmayı	207	i
 gölgesi	207	i
 maddeden	207	i
 devreye	207	i
-periyot	207	i
-Newton	207	i
 projenin	207	i
 ağzına	207	i
-yorgunluk	207	i
 temsilcilik	207	i
 maddesinin	207	i
 payları	207	i
@@ -31244,6 +31278,7 @@ açıklamalarını istiyor	206	i
 görüşü savunan	206	i
 kalan kısmı	206	i
 müdahale etmemek	206	i
+kaç m'dir	206	i
 Altı şapka	206	i
 okul kantininde	206	i
 öğrencinin yazdığı	206	i
@@ -31251,6 +31286,7 @@ tutum ölçeği	206	i
 özetleyici değerlendirme	206	i
 akıl yürütmeyle	206	i
 satın alıp	206	i
+iki boyutlu	206	i
 öğrencinin yanılgısını	206	i
 bilgi eksikliği	206	i
 yeşil ışıkta	206	i
@@ -31293,13 +31329,13 @@ hızı artar	206	i
 ışık altında	206	i
 anda aynı	206	i
 güvenliği nedeniyle	206	i
+çekim kuvveti	206	i
 öğrencinin okuma	206	i
-çok ağır	206	i
+içi boş	206	i
 kütlesi kaç	206	i
 anlama geldiğini	206	i
 Hata yoktur	206	i
 uzun sürmesi	206	i
-kütle çekim	206	i
 sınıf öğrencilerinin	206	i
 aynı ortamda	206	i
 eden net	206	i
@@ -31335,7 +31371,6 @@ amaca uygun	206	i
 uygun seçenek	206	i
 bilgi vermez	206	i
 Bilgilendirici metin	206	i
-sınırlı olması	206	i
 Die neue	206	i
 dilek kipi	206	i
 evde kalacağız	206	i
@@ -31429,7 +31464,6 @@ aort kapağı	206	i
 hızının artması	206	i
 ardından gelen	206	i
 400 metre	206	i
-katına çıkarmak	206	i
 haftada iki	206	i
 Sonuç bilgisi	206	i
 iyi performans	206	i
@@ -31571,9 +31605,9 @@ farklı zamanlarda	206	i
 hacmi artar	206	i
 farklı değer	206	i
 hiçbir aşamada	206	i
+mekanik enerjisi	206	i
 prizması biçimindeki	206	i
 oluşmaz çünkü	206	i
-harmonik hareket	206	i
 s'il vous	206	i
 vous plaît	206	i
 que subjonctif	206	i
@@ -31625,7 +31659,6 @@ Valiliğe dilekçe	206	i
 açmak isteyen	206	i
 aykırılık oluşturur	206	i
 Hakları Mahkemesine	206	i
-yapmış olması	206	i
 yürürlükten kalkar	206	i
 cevap verme	206	i
 içinde yapılacak	206	i
@@ -32138,10 +32171,8 @@ Cloze'da 5 adım	206	h
 Anlamı bozan cümlenin imzası	206	h
 einem	206	i
 çekmesi	206	i
-açıklamayı	206	i
 bireyi	206	i
 ölçülülük	206	i
-cümleyle	206	i
 dinlenen	206	i
 okuması	206	i
 sağlamaz	206	i
@@ -32165,8 +32196,6 @@ projeksiyon	206	i
 zararlar	206	i
 köyünde	206	i
 yangını	206	i
-sıfırdan	206	i
-gözlüyor	206	i
 keserek	206	i
 öğrenmesi	206	i
 dikkatli	206	i
@@ -32179,7 +32208,6 @@ sınırlamak	206	i
 grupların	206	i
 pencereden	206	i
 çalışmalarına	206	i
-momentum	206	i
 kazancı	206	i
 worked	206	i
 kalmadan	206	i
@@ -32189,6 +32217,7 @@ koruması	206	i
 Gökay	206	i
 Defne'nin	206	i
 doğrusunda	206	i
+duruyor	206	i
 tehlikeyi	206	i
 kaybını	206	i
 elektriği	206	i
@@ -32229,7 +32258,6 @@ metastaz	206	i
 desen	206	i
 fosfataz	206	i
 yapılmak	206	i
-süratle	206	i
 pourtant	206	i
 cezalarına	206	i
 esnafın	206	i
@@ -32282,6 +32310,7 @@ doğdu	205	i
 çoban	205	i
 Arya	205	i
 gereç	205	i
+ipteki	205	i
 Seçil	205	i
 yükseltmesi	205	i
 filtre	205	i
@@ -32297,6 +32326,7 @@ tektir	205	i
 tamamlayarak	205	i
 polinomunun	205	i
 yansıtılıyor	205	i
+dönüm	205	i
 öldüğü	205	i
 yayımlanabilir	205	i
 mich	205	i
@@ -32360,6 +32390,7 @@ kuzen	205	i
 yeğen	205	i
 Hicks	205	i
 vazgeçtiğini	205	i
+mil	205	i
 tektonik	205	i
 önünü	205	i
 mağara	205	i
@@ -32632,10 +32663,14 @@ işlemine ne ad verilir	205	i
 önermesine denk olan önerme	205	i
 diyor Bu akıl yürütmedeki	205	i
 Kendine hizmet eden yanlılık	205	i
+kuvvetin yaptığı iş kaç	205	i
 cos37 0 8 hava	205	i
+yaptığı iş kaç J'dür	205	i
 geçen akım kaç A'dir	205	i
 Doğrusal yolda hareket eden	205	i
+giden 2 kg kütleli	205	i
 gerilme kuvveti kaç N'dir	205	i
+yörüngede dolanan bir uydunun	205	i
 dans les grandes villes	205	i
 Yağmur yağmasına rağmen maç	205	i
 kaldığı yerden devam eder	205	i
@@ -33263,12 +33298,13 @@ planlaması	205	i
 alfabetik	205	i
 kitabında	205	i
 yapıyı	205	i
-çekerek	205	i
+aradaki	205	i
 çağdaş	205	i
 dünyada	205	i
 hızına	205	i
 türlerinin	205	i
 karanlıkta	205	i
+hareketini	205	i
 fotoğrafları	205	i
 kelimeyi	205	i
 hedefleri	205	i
@@ -33284,6 +33320,7 @@ servisi	205	i
 tamamına	205	i
 uygulamadır	205	i
 kelimeleri	205	i
+denemede	205	i
 uydurma	205	i
 ikisini	205	i
 mühendislik	205	i
@@ -33293,9 +33330,11 @@ belirtilmesi	205	i
 sınırlarının	205	i
 değiştirmeden	205	i
 formül	205	i
+çıkarılırsa	205	i
+yüzeyde	205	i
 üçgeni	205	i
 listeye	205	i
-duruyor	205	i
+açılı	205	i
 ayakkabı	205	i
 doğrulamak	205	i
 kazanım	205	i
@@ -33385,10 +33424,7 @@ vereceği doğru cevap	204	i
 Öğretmen Sevgi Hanım	204	i
 erkenden yola çıktık	204	i
 Öğretmen Nazlı Hanım	204	i
-hava direnci ihmal	204	i
 diyor Bu yanılgı	204	i
-tahtaya yazıp ezberletmek	204	i
-arasındaki kinetik sürtünme	204	i
 gereken doğru bilgi	204	i
 açısından doğru değerlendirme	204	i
 Van Hiele öğretim	204	i
@@ -33402,7 +33438,6 @@ terk etmek zorunda	204	i
 etmek zorunda kalan	204	i
 sosyal bilgiler öğretmeni	204	i
 iki şehir arasındaki	204	i
-Öğretmenin bu kavram	204	i
 ilkesiyle en çok	204	i
 somut olmayan kültürel	204	i
 başka bir şehre	204	i
@@ -33489,6 +33524,7 @@ doğal bitki örtüsü	204	i
 Türkiye ile Avrupa	204	i
 Camii ve Darüşşifası	204	i
 Egemenlik ve Çocuk	204	i
+kaç katına çıkar	204	i
 Bab ül Mendeb	204	i
 Avrupa Ekonomik Topluluğu	204	i
 5902 sayılı Kanun'la	204	i
@@ -33532,6 +33568,7 @@ aynı cins yükle	204	i
 enerjisi elektrik enerjisi	204	i
 sosyal medya paylaşımları	204	i
 kuvveti kaç N'dir	204	i
+dairesel yörüngede dolanan	204	i
 serbestlik derecesi kaçtır	204	i
 yüksekliği kaç cm'dir	204	i
 Qu'est ce que	204	i
@@ -34158,14 +34195,12 @@ başladığını	204	i
 sınavını	204	i
 nesneleri	204	i
 becerisinin	204	i
-aradaki	204	i
 ayeti	204	i
 girişini	204	i
 ayırarak	204	i
 ilgisini	204	i
 içeriğin	204	i
 türden	204	i
-hareketini	204	i
 çocuklarına	204	i
 çeker	204	i
 sürelerle	204	i
@@ -34177,18 +34212,16 @@ katılımını	204	i
 çemberi	204	i
 incelemede	204	i
 seçimde	204	i
+bağıl	204	i
 paragrafın	204	i
 devrik	204	i
-denemede	204	i
 noktasındaki	204	i
 gövdesi	204	i
 tablosuna	204	i
 kaldıran	204	i
-çıkarılırsa	204	i
 telin	204	i
 köşegen	204	i
 sayılarının	204	i
-açılı	204	i
 kaptan	204	i
 tercihi	204	i
 olaylarının	204	i
@@ -34282,8 +34315,10 @@ harflerle	203	i
 kişilerle	203	i
 noktalar	203	i
 sıklık	203	i
+kısalır	203	i
 ölçüyor	203	i
 işaretli	203	i
+kütlesinin	203	i
 gelmektedir	203	i
 yapraklar	203	i
 böbrekte	203	i
@@ -34297,7 +34332,6 @@ davranışlarından	203	i
 ailede	203	i
 farz	203	i
 gösterimi	203	i
-bağıl	203	i
 etkisine	203	i
 metnine	203	i
 geçirip	203	i
@@ -34305,10 +34339,11 @@ semai	203	i
 konuşturma	203	i
 uyarlama	203	i
 arkasına	203	i
+altta	203	i
 eksenini	203	i
 işlemlere	203	i
+kaçı	203	i
 kolları	203	i
-gazın	203	i
 etmemiştir	203	i
 potansiyeli	203	i
 üretimin	203	i
@@ -34325,6 +34360,8 @@ komutanlığın	203	i
 manga	203	i
 Cemiyeti'ne	203	i
 Karadeniz'de	203	i
+geride	203	i
+batıya	203	i
 Karahanlı	203	i
 girişimci	203	i
 kanunlara	203	i
@@ -34349,6 +34386,7 @@ hall	203	i
 Candida	203	i
 öğretmenlik	203	i
 denetime	203	i
+kamyonun	203	i
 elles	203	i
 hükümsüzdür	203	i
 malvarlığının	203	i
@@ -34382,7 +34420,6 @@ hemze	203	i
 Sâbit	203	i
 abartılı	203	i
 belirtmeden	203	i
-aktardığı	203	i
 kaydedilip	203	i
 izletmek	203	i
 soğan	203	i
@@ -34403,15 +34440,17 @@ sorulabilir	203	i
 ölçtüğü	203	i
 yaptırılması	203	i
 okuyabilir	203	i
+yerleştirilmiştir	203	i
 tasarlama	203	i
 bozulduğu	203	i
 kabı	203	i
 söner	203	i
 kuyruğu	203	i
-ipteki	203	i
 ipi	203	i
+vektörü	203	i
 uzaklaştıkça	203	i
 istenmelidir	203	i
+akı	203	i
 atıldığında	203	i
 TL'den	203	i
 sirke	203	i
@@ -34421,7 +34460,6 @@ Emel	203	i
 pH'ı	203	i
 yerleşir	203	i
 konması	203	i
-çıkacak	203	i
 inmiştir	203	i
 ikta	203	i
 töre	203	i
@@ -34489,7 +34527,6 @@ Iako	203	i
 endüstriyel	203	i
 devamsızlığı	203	i
 yetkilendirilmiş	203	i
-mil	203	i
 Polye	203	i
 Boksit	203	i
 tsunami	203	i
@@ -34710,6 +34747,7 @@ becerisini ölçmek	202	i
 kırmızı mavi	202	i
 hafta arayla	202	i
 ifade etmek	202	i
+suyun sıcaklığı	202	i
 değerlendirme formu	202	i
 soğan zarı	202	i
 öğrencilerin büyük	202	i
@@ -34721,7 +34759,6 @@ taklit eden	202	i
 Öğretmen Serkan	202	i
 solunum yapar	202	i
 listesini ezberletmek	202	i
-iki boyutlu	202	i
 soluk alıp	202	i
 temsil ettiği	202	i
 temel bilgi	202	i
@@ -34753,6 +34790,7 @@ yerel saati	202	i
 dünya haritası	202	i
 Din kültürü	202	i
 Dinde zorlama	202	i
+istiyor ardından	202	i
 ardı edilmesi	202	i
 gelenek sonrası	202	i
 açıklama yapmak	202	i
@@ -34782,7 +34820,6 @@ Ay'ın Dünya	202	i
 eden seçenek	202	i
 Anlam çözümleme	202	i
 çözümleme tablosu	202	i
-fizik öğretmeni	202	i
 uygulama değerlendirme	202	i
 oranı yaklaşık	202	i
 geçmeden önce	202	i
@@ -34791,6 +34828,7 @@ araç kullanma	202	i
 zorunlu kılması	202	i
 ters orantılıdır	202	i
 etki tepki	202	i
+tepe noktasında	202	i
 bağlı iki	202	i
 boyunca sabit	202	i
 birbirine dik	202	i
@@ -34925,6 +34963,7 @@ hava yolunu	202	i
 hayatta kalma	202	i
 yapması gerekenler	202	i
 hiçbir müdahale	202	i
+çıkar III	202	i
 işlev kaybı	202	i
 araç içinde	202	i
 Golgi tendon	202	i
@@ -34932,6 +34971,7 @@ amino asitler	202	i
 Görsel algı	202	i
 çok miktarda	202	i
 yağ dokusu	202	i
+açısal hızla	202	i
 Geçiş dönemi	202	i
 açık kapalı	202	i
 Olumsuz transfer	202	i
@@ -34964,7 +35004,6 @@ diş eti	202	i
 insanı kimdir	202	i
 aktif taşımayla	202	i
 kromozom sayısı	202	i
-enerji kaç	202	i
 Doğum sırasında	202	i
 dışına çıkması	202	i
 oynar eklem	202	i
@@ -35115,15 +35154,19 @@ Kolektif bilinç	202	i
 geri çekilme	202	i
 Gündem belirleme	202	i
 maddeden yapılmış	202	i
+Özdeş iki	202	i
 ışık ışını	202	i
 yayılma hızı	202	i
 girmesine izin	202	i
 ettiği sürece	202	i
 ampul sayısı	202	i
 fırçalarken musluğu	202	i
-aynı süratle	202	i
+yol alıyor	202	i
 askıda kalır	202	i
+serbest bırakılıyor	202	i
 kaç litre	202	i
+enerjisi kaç	202	i
+iki noktasal	202	i
 ekseni üzerinde	202	i
 durumu fark	202	i
 plus vite	202	i
@@ -35750,6 +35793,7 @@ opt out	202	i
 örnekle	202	i
 Türkçenin	202	i
 kullanmalıdır	202	i
+konumda	202	i
 bağlanmış	202	i
 günümüz	202	i
 özelliklerden	202	i
@@ -35767,7 +35811,6 @@ geçişte	202	i
 sayılarla	202	i
 yapıya	202	i
 deneyin	202	i
-kısalır	202	i
 hastalıklar	202	i
 kantin	202	i
 öğrencide	202	i
@@ -35776,31 +35819,33 @@ kıyıda	202	i
 oluşumunu	202	i
 ifadeye	202	i
 denizden	202	i
+olmasaydı	202	i
 plana	202	i
 sentetik	202	i
 ilkelere	202	i
 kötülük	202	i
 sorularla	202	i
 ayetin	202	i
+kollarını	202	i
 öznesi	202	i
 yapacağını	202	i
 araçlarını	202	i
 bitirip	202	i
 devrede	202	i
-altta	202	i
-periyodu	202	i
 deneyinde	202	i
 sesler	202	i
-kaçı	202	i
+olanın	202	i
 Taylan'ın	202	i
 aralıkta	202	i
 köşesine	202	i
 yollarının	202	i
 kapıya	202	i
 duyurmak	202	i
+eğrisinin	202	i
 öğretmenimiz	202	i
 yürürken	202	i
 Halil'in	202	i
+arkadaşım	202	i
 nedenler	202	i
 taşıdığını	202	i
 yapıldı	202	i
@@ -35816,8 +35861,6 @@ rütbesinin	202	i
 üstüdür	202	i
 vekili	202	i
 uzmanın	202	i
-geride	202	i
-batıya	202	i
 orantılılık	202	i
 sözleşmeleri	202	i
 sınırda	202	i
@@ -35826,7 +35869,6 @@ bulanık	202	i
 yürüyüşe	202	i
 Recep'in	202	i
 kitlesel	202	i
-açısal	202	i
 yerlerine	202	i
 görevlendirmek	202	i
 bozuklukları	202	i
@@ -35850,7 +35892,6 @@ heparin	202	i
 duyunca	202	i
 açılarak	202	i
 velisinin	202	i
-kamyonun	202	i
 reste	202	i
 odaları	202	i
 growth	202	i
@@ -35883,7 +35924,6 @@ Supporters	202	i
 treated	202	i
 gösterim	201	i
 başındaki	201	i
-konumda	201	i
 Kant	201	i
 aydınlanma	201	i
 türler	201	i
@@ -35899,12 +35939,12 @@ değerlendirirken	201	i
 eserinde	201	i
 alandan	201	i
 metinle	201	i
+gözlemle	201	i
 yakındaki	201	i
 formülünü	201	i
 Selda	201	i
 dikkati	201	i
 piyasada	201	i
-kütlesinin	201	i
 kanı	201	i
 sudan	201	i
 etkisizdir	201	i
@@ -35914,8 +35954,8 @@ konulardan	201	i
 verisi	201	i
 mevsimlerin	201	i
 üniversitede	201	i
-olmasaydı	201	i
 kaynaklarını	201	i
+değerine	201	i
 akılla	201	i
 demesi	201	i
 çizgiler	201	i
@@ -35932,7 +35972,6 @@ Sena	201	i
 varlığına	201	i
 kaynağın	201	i
 içermez	201	i
-yüzeyde	201	i
 açıları	201	i
 yaptıran	201	i
 sağda	201	i
@@ -35942,9 +35981,7 @@ bölümün	201	i
 yönetimini	201	i
 dereceden	201	i
 ikizkenar	201	i
-eğrisinin	201	i
 doğaçlama	201	i
-arkadaşım	201	i
 telsizle	201	i
 Cumhuriyet'in	201	i
 okudu	201	i
@@ -36031,7 +36068,6 @@ tercüme	200	i
 sayarak	200	i
 istiare	200	i
 pairs	200	i
-gözlemle	200	i
 karaya	200	i
 geçişini	200	i
 kaynaklardan	200	i
@@ -36039,6 +36075,7 @@ kutuya	200	i
 kasaba	200	i
 izinleri	200	i
 çalışmada	200	i
+kısmına	200	i
 zarın	200	i
 Mete	200	i
 görevdir	200	i
@@ -36052,14 +36089,13 @@ deneyimi	200	i
 teknolojinin	200	i
 Karadeniz'e	200	i
 akarsuyun	200	i
-değerine	200	i
 Mektebi	200	i
 derslerden	200	i
 kuralların	200	i
-kollarını	200	i
 ürünlerini	200	i
 ayrılıp	200	i
 yazmayı	200	i
+enerjisinin	200	i
 grupla	200	i
 gözle	200	i
 katılacak	200	i
@@ -36067,7 +36103,6 @@ belirtilir	200	i
 context	200	i
 kuramları	200	i
 oyuyla	200	i
-olanın	200	i
 merkezini	200	i
 paketin	200	i
 uyması	200	i
@@ -36085,10 +36120,13 @@ gündem	200	i
 görüşülür	200	i
 yapılırken	200	i
 Nihat'ın	200	i
+temelini	200	i
 Baskını	200	i
 sadakat	200	i
 yükünün	200	i
+açıyla	200	i
 yangının	200	i
+noktasal	200	i
 duyusu	200	i
 germe	200	i
 asetilkolin	200	i
@@ -36174,17 +36212,15 @@ Nihan	200	i
 Seyfettin	200	i
 almamalıdır	200	i
 rubai	200	i
-yerleştirilmiştir	200	i
 göründüğü	200	i
 eğilir	200	i
 düşürme	200	i
 edilmediği	200	i
+ipe	200	i
 git	200	i
 ölçtürmek	200	i
 edilebilecek	200	i
-vektörü	200	i
 Sarp	200	i
-akı	200	i
 zorlanmaktadır	200	i
 benmerkezcilik	200	i
 100'e	200	i
@@ -36220,11 +36256,13 @@ incelenmektedir	200	i
 yıkmak	200	i
 yerleştiren	200	i
 Beyliği'nin	200	i
+batan	200	i
 fethedilen	200	i
 tedarik	200	i
 amblemi	200	i
 USB	200	i
 kavşağı	200	i
+m'de	200	i
 efor	200	i
 sıtma	200	i
 ekstansiyon	200	i
@@ -36319,9 +36357,10 @@ Rogers'ın	200	i
 70'tir	200	i
 Auguste	200	i
 güce	200	i
+joule	200	i
+karıştırılıyor	200	i
 açacağı	200	i
 işlenip	200	i
-J'dür	200	i
 Japon	200	i
 tribunal	200	i
 pont	200	i
@@ -36493,7 +36532,6 @@ mitokondriyal	199	i
 çeşitlilik	199	i
 hücrelerde	199	i
 türe	199	i
-kısmına	199	i
 tanımları	199	i
 önlemeye	199	i
 saatine	199	i
@@ -36514,6 +36552,8 @@ kaynaklarla	199	i
 kelimeler	199	i
 suresinin	199	i
 oldukça	199	i
+sorusunun	199	i
+üstlenir	199	i
 yasağın	199	i
 yazısını	199	i
 etkenler	199	i
@@ -36536,6 +36576,7 @@ eklenirse	199	i
 tanesi	199	i
 tepkimesi	199	i
 çıktığında	199	i
+uzaklıktaki	199	i
 dönüşümlü	199	i
 seçenekleri	199	i
 yapmakta	199	i
@@ -36555,7 +36596,6 @@ kaldırılmış	199	i
 üyeliğinden	199	i
 Rıza'nın	199	i
 yetkisiyle	199	i
-temelini	199	i
 tamamlanmıştır	199	i
 gelirini	199	i
 kurulmasına	199	i
@@ -36567,7 +36607,6 @@ adresine	199	i
 sularının	199	i
 dereceye	199	i
 kızamık	199	i
-noktasal	199	i
 dokunulmaz	199	i
 salınan	199	i
 evrede	199	i
@@ -36662,6 +36701,7 @@ benzetme edatı	198	i
 adlı eserlerin	198	i
 sorusuna cevap	198	i
 kalıcı hâle	198	i
+yazıp ezberletmek	198	i
 alıştırması yaptırmak	198	i
 fiil cümlesi	198	i
 okuma sonrası	198	i
@@ -36669,9 +36709,7 @@ kök hücre	198	i
 vardır III	198	i
 ışık kaynağının	198	i
 bilimin doğası	198	i
-suyun sıcaklığı	198	i
 çok önemli	198	i
-kaç m'dir	198	i
 Gözlem yapma	198	i
 herkese eşit	198	i
 Sevda Hanım	198	i
@@ -36688,6 +36726,7 @@ ilgi çekici	198	i
 şey yoktur	198	i
 büyük bölümünde	198	i
 çok enerji	198	i
+konuya geçmek	198	i
 Öğrenci Selim	198	i
 çok benzeyen	198	i
 yoktur diyor	198	i
@@ -36714,7 +36753,6 @@ hızını ölçmek	198	i
 küçük yaşta	198	i
 zorunlu dersler	198	i
 Değer aşılama	198	i
-istiyor ardından	198	i
 Hatice Hanım	198	i
 Çevreyi korumak	198	i
 alay eden	198	i
@@ -36774,18 +36812,17 @@ aynı yükseklikten	198	i
 evine götürüp	198	i
 geri kalan	198	i
 Öğretmen Nermin	198	i
-çekim kuvveti	198	i
 matematik dersinde	198	i
-içi boş	198	i
 vakti Güneş	198	i
 kesik kesik	198	i
 Planı uygulama	198	i
 Grup çalışmasında	198	i
 cismin ivmesi	198	i
+basit sarkaç	198	i
 öğretmen davranışı	198	i
+arka yüzüne	198	i
 stresle başa	198	i
 tamamen uzak	198	i
-tepe noktasında	198	i
 Hızını artırarak	198	i
 Yüzey gerilimi	198	i
 yarıya indirir	198	i
@@ -36963,7 +37000,6 @@ Sıcak çarpması	198	i
 son kullanma	198	i
 yapılmasının temel	198	i
 sarı yeşil	198	i
-çıkar III	198	i
 uyarı yazısı	198	i
 sert biçimde	198	i
 Kılcal damar	198	i
@@ -36973,6 +37009,7 @@ Kas iğciği	198	i
 tendon organı	198	i
 sayısının azalması	198	i
 katına çıkması	198	i
+eylemsizlik momenti	198	i
 elektron taşıma	198	i
 Üre döngüsü	198	i
 yapmaya başlamıştır	198	i
@@ -37000,6 +37037,7 @@ Telif hakkı	198	i
 kural yoktur	198	i
 erken uyarı	198	i
 mavi mor	198	i
+basıncı artar	198	i
 yapı bakımından	198	i
 almaya devam	198	i
 sahip olmaları	198	i
@@ -37014,6 +37052,7 @@ hâline getirmek	198	i
 katına çıkarılarak	198	i
 basıncının artması	198	i
 karaciğer hastalığı	198	i
+basınç farkı	198	i
 kök ucu	198	i
 hemen altında	198	i
 kelimesinin Bulgarca	198	i
@@ -37053,6 +37092,7 @@ Cumhuriyet Bayramı	198	i
 programı kapsamında	198	i
 düzeyi düşük	198	i
 kapalı alan	198	i
+kaç katına	198	i
 aldığı yol	198	i
 Mart Pazartesi	198	i
 ilçede belediye	198	i
@@ -37145,22 +37185,23 @@ olayı gören	198	i
 çok pahalı	198	i
 kâr amacı	198	i
 Katı basıncı	198	i
+basınç kaç	198	i
 geniş tabanlı	198	i
+sıcaklığı kaç	198	i
 Sabit makara	198	i
 cins yükle	198	i
 negatif yüklenir	198	i
 zımpara kâğıdı	198	i
 korumaya yönelik	198	i
-yol alıyor	198	i
 yansıma açısı	198	i
 Öndeki araç	198	i
 beş katı	198	i
 sabit ivmeyle	198	i
 hızının büyüklüğü	198	i
 akıntı hızı	198	i
+açı yapan	198	i
 artar yargılarından	198	i
 akım kaç	198	i
-iki noktasal	198	i
 yolda hareket	198	i
 dört katı	198	i
 arasındaki statik	198	i
@@ -37944,6 +37985,7 @@ Leff ü neşr	198	i
 öğretmeni Esra Hanım	198	i
 Öğretmenin bu durumu	198	i
 küçük gruplar hâlinde	198	i
+gidermek için yapacağı	198	i
 soluk alıp verme	198	i
 diyor Öğretmenin düzeltmesi	198	i
 Ekolojik ayak izi	198	i
@@ -37966,6 +38008,7 @@ Değişkenleri kontrol etme	198	i
 çalışma en çok	198	i
 Öğretmen Tarık Bey	198	i
 Tam öğrenme modeli	198	i
+kuvvet etki etmez	198	i
 Kuzey yarım kürede	198	i
 Ay'ın Dünya etrafında	198	i
 Kuzey ve Güney	198	i
@@ -37973,6 +38016,7 @@ Kuzey ve Güney	198	i
 öğretmeni Selin Hanım	198	i
 uygun öğretmen davranışı	198	i
 Ters yüz sınıf	198	i
+Isı ve sıcaklık	198	i
 ampul daha parlak	198	i
 eden net kuvvet	198	i
 günde bir kez	198	i
@@ -38090,7 +38134,6 @@ Organize sanayi bölgesi	198	i
 net sıfır emisyon	198	i
 Birinci Beş Yıllık	198	i
 Tabiat Varlıklarını Koruma	198	i
-kaç katına çıkar	198	i
 Gece ve gündüzün	198	i
 Dörtte birine iner	198	i
 yerden yere değişir	198	i
@@ -38161,6 +38204,7 @@ Durumu görmezden gelip	198	i
 Güneş Ay Dünya	198	i
 eden bir cismin	198	i
 hızının büyüklüğü kaç	198	i
+yatayla 37 açı	198	i
 yarıçapı kaç cm'dir	198	i
 tous les jours	198	i
 que la situation	198	i
@@ -39028,6 +39072,7 @@ salt çoğunluğu 301	198	i
 Anayasaya göre TBMM	198	i
 ayırır	198	i
 derecesini	198	i
+aktarımı	198	i
 geçişli	198	i
 yazısında	198	i
 dünyası	198	i
@@ -39061,8 +39106,6 @@ hükümlerini	198	i
 gerilimi	198	i
 kalıcılık	198	i
 yapılmaktadır	198	i
-sorusunun	198	i
-üstlenir	198	i
 etkinliğinin	198	i
 sevgili	198	i
 samimi	198	i
@@ -39108,7 +39151,6 @@ Tuncay'ın	198	i
 talepleri	198	i
 kolaylık	198	i
 yöneltme	198	i
-açıyla	198	i
 basısı	198	i
 arkaya	198	i
 Hüseyin'in	198	i
@@ -39165,6 +39207,7 @@ Ebü'l Ferec el İsfahânî	197	i
 Bedr Şâkir es Seyyâb	197	i
 Değişkenleri belirleme ve kontrol	197	i
 belirleme ve kontrol etme	197	i
+Tahmin Gözlem Açıklama TGA	197	i
 öğrenciler için en uygun	197	i
 gidermek için öğretmenin vurgulaması	197	i
 diyor Öğretmenin düzeltmesi gereken	197	i
@@ -39331,7 +39374,6 @@ pil ve 1 ampul	197	i
 Merkür Venüs Dünya Mars	197	i
 Jüpiter Satürn Uranüs Neptün	197	i
 etki eden bileşke kuvvet	197	i
-sürati kaç m s'dir	197	i
 Doğrusal bir yolda hareket	197	i
 jusqu à ce que	197	i
 cümlesinin en uygun Fransızca	197	i
@@ -39956,45 +39998,3 @@ istemektedir 2918 sayılı Kanun	197	i
 sayılı Kanun m 75'e	197	i
 Trafik polisinin görev alanı	197	i
 iki nokta arasında taşıma	197	i
-4925 sayılı Kanun'daki tanıma	197	i
-duraklamak yasak olduğundan kurala	197	i
-Yönetmelik'e göre bu durum	197	i
-Belgesi 2 ay geri	197	i
-Hususi damgalı pasaport hakkı	197	i
-hizmet damgalı pasaport alabilir	197	i
-hususi damgalı pasaport alabilir	197	i
-aydan az olmamak üzere	197	i
-yurt dışındaki terörle irtibatlı	197	i
-hususi damgalı pasaport verilir	197	i
-hususi damgalı pasaport yönetmeliğine	197	i
-gönderme merkezinde idari gözetim	197	i
-Sınır dışı kararına karşı	197	i
-İdari gözetim kararına karşı	197	i
-istemektedir 6458 sayılı Kanun'a	197	i
-aile ikamet izni verilir	197	i
-dönem ikamet izni almak	197	i
-geri gönderme merkezinde tutulur	197	i
-ikamet izni iptal edilir	197	i
-ikamet izni alması gerekir	197	i
-ikamet izni alması zorunludur	197	i
-mülteci ve ikincil koruma	197	i
-uluslararası koruma statüsü sahibi	197	i
-göç idaresi müdürlüğüne sevk	197	i
-Gönüllü ve güvenli geri	197	i
-kara askerî yasak bölgeleri	197	i
-birinci derece hava askerî	197	i
-deniz askerî yasak bölgesinde	197	i
-Güvenlik bölgesinin dış sınırından	197	i
-Hava askerî yasak bölgelerinin	197	i
-istemektedir 97 9707 sayılı	197	i
-seçme hakkını kullanarak Türk	197	i
-beş yıl ikamet ettiğini	197	i
-yıl ikamet ettiğini gösteren	197	i
-Adlî kolluğun öncelikli görevi	197	i
-başsavcılığına ve en üst	197	i
-kaçakçılık ve istihbarat müdürü	197	i
-birimin bulunduğu yerlerde görevlendirilir	197	i
-Hukuka aykırı delil elde	197	i
-emniyet bölgesinde meydana gelen	197	i
-birlikte işlediği bir yağma	197	i
-sulh ceza hâkimine başvurabilir	197	i
