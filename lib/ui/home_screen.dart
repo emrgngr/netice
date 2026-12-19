@@ -1249,7 +1249,8 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           if (wide)
             Row(children: [
-              toggle,
+              // Uzun çevirilerde (ör. Endonezce) düğmeler küçülür, taşmaz.
+              Flexible(child: FittedBox(fit: BoxFit.scaleDown, alignment: AlignmentDirectional.centerStart, child: toggle)),
               const SizedBox(width: 12),
               Expanded(child: Align(alignment: AlignmentDirectional.centerEnd, child: SizedBox(width: 300, child: search))),
             ])
