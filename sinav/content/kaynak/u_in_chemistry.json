@@ -4,6 +4,708 @@
  "color": "0xFF6A1B9A",
  "topics": [
   {
+   "id": "uin_chem_atomic_bonding",
+   "title": "Atomic Structure, Periodicity and Chemical Bonding",
+   "minutes": 14,
+   "kaynak": "NTA JEE (Main) Chemistry syllabus: Atomic Structure; Classification of Elements and Periodicity; Chemical Bonding and Molecular Structure. NEET-UG (NMC) Chemistry syllabus. NCERT Chemistry Class XI.",
+   "summary": [
+    [
+     "Bohr model and hydrogen spectrum",
+     "For one-electron species (H, He+, Li2+) E_n = −13.6 Z^2/n^2 eV, r_n = 0.529 n^2/Z Å and v_n = 2.18 × 10^6 Z/n m s^-1. The Rydberg relation 1/λ = R_H Z^2 (1/n1^2 − 1/n2^2) gives every line; n1 = 1 is Lyman (UV), n1 = 2 is Balmer (visible), n1 = 3 Paschen (IR). A sample falling from level n gives n(n − 1)/2 lines, but a single atom gives at most n − 1."
+    ],
+    [
+     "Dual nature and uncertainty",
+     "de Broglie: λ = h/mv = h/√(2m·KE) = h/√(2meV) for a charge accelerated through V volts. Heisenberg: Δx·Δp ≥ h/4π, so the lighter the particle, the larger the uncertainty in velocity. Photoelectric effect: hν = hν0 + KE_max; below the threshold frequency no electron is emitted, whatever the intensity."
+    ],
+    [
+     "Quantum numbers and nodes",
+     "n = 1, 2, 3…; l = 0 to n − 1; m_l = −l to +l; m_s = ±½. A subshell holds 2(2l + 1) electrons, a shell n^2 orbitals and 2n^2 electrons. Radial nodes = n − l − 1, angular nodes = l, total nodes = n − 1. Orbital angular momentum = √(l(l + 1)) h/2π, so it is zero for every s orbital."
+    ],
+    [
+     "Filling rules and configurations",
+     "Aufbau (n + l) rule: lower n + l fills first; for equal n + l, lower n first. Pauli: no two electrons share all four quantum numbers. Hund: electrons occupy degenerate orbitals singly with parallel spins before pairing. Exceptions from extra stability of half-filled and filled d subshells: Cr 3d5 4s1, Cu 3d10 4s1. Transition-metal cations lose 4s electrons before 3d."
+    ],
+    [
+     "Periodic trends",
+     "Across a period atomic radius falls and ionisation enthalpy, electronegativity and non-metallic character rise; down a group the reverse. Exceptions: IE1 of Be > B and N > O (stable 2s2 and half-filled 2p3); electron gain enthalpy of Cl more negative than F; Ga is slightly smaller than Al because 3d electrons shield poorly. Oxides become more acidic across a period."
+    ],
+    [
+     "Ionic and covalent bonding",
+     "Lattice enthalpy rises with charge and falls with size. Fajans' rules: covalent character increases with small, highly charged cations and large, polarisable anions (LiI more covalent than LiF). Formal charge = V − L − B/2 identifies the best Lewis structure. Percent ionic character = (μ_observed/μ_ionic) × 100."
+    ],
+    [
+     "VSEPR and hybridisation",
+     "Steric number = bond pairs (σ only) + lone pairs on the central atom. 2 sp linear, 3 sp2 trigonal planar, 4 sp3 tetrahedral, 5 sp3d trigonal bipyramidal, 6 sp3d2 octahedral, 7 sp3d3 pentagonal bipyramidal. Repulsion order lp–lp > lp–bp > bp–bp; in trigonal bipyramidal geometry lone pairs take equatorial positions, giving see-saw, T-shaped and linear shapes."
+    ],
+    [
+     "Dipole moment and hydrogen bonding",
+     "Dipole moment is a vector: CO2, BF3, CCl4, PCl5, SF6, XeF4 are non-polar. NH3 is more polar than NF3 because the lone-pair moment adds to bond moments in NH3 but opposes them in NF3. Intramolecular H-bonding (o-nitrophenol, salicylaldehyde) lowers boiling point and raises volatility; intermolecular H-bonding raises it."
+    ],
+    [
+     "Molecular orbital theory",
+     "Bond order = (Nb − Na)/2; higher bond order means shorter, stronger bonds; zero bond order means the molecule does not exist (He2). Up to N2, s–p mixing puts σ2p above π2p; from O2 onward σ2p lies below π2p. O2, B2 and species with unpaired electrons are paramagnetic; C2 and N2 are diamagnetic."
+    ],
+    [
+     "JEE Advanced angle",
+     "Advanced questions combine ideas: counting lone pairs over several xenon fluorides, nodes plus angular momentum, multiplicity 2S + 1, comparing bond angles using electronegativity and size, or MOT plus magnetism. Work statement by statement and draw the structure every time."
+    ]
+   ],
+   "mustKnow": [
+    "E_n = −13.6 Z^2/n^2 eV; r_n = 0.529 n^2/Z Å; v_n ∝ Z/n.",
+    "Lines from level n in a sample: n(n − 1)/2; for a single atom: n − 1.",
+    "λ = h/√(2m·KE); for an electron accelerated through V volts, λ ≈ 12.27/√V Å.",
+    "Radial nodes n − l − 1, angular nodes l, total n − 1.",
+    "A subshell holds 2(2l + 1) electrons; a shell has n^2 orbitals.",
+    "Cr = [Ar] 3d5 4s1 and Cu = [Ar] 3d10 4s1; cations lose 4s electrons first.",
+    "IE1: Be > B and N > O; electron gain enthalpy: Cl > F > Br > I (most negative first).",
+    "Steric number = σ bonds + lone pairs; lone pairs go equatorial in sp3d.",
+    "XeF2 linear, XeF4 square planar, XeF6 distorted octahedral; ClF3 T-shaped; SF4 see-saw; BrF5 square pyramidal.",
+    "Bond order = (Nb − Na)/2; O2 has two unpaired π* electrons; B2 is paramagnetic, C2 diamagnetic.",
+    "Fajans: small highly charged cation + large anion = more covalent character.",
+    "Dipole: NH3 (1.47 D) > NF3 (0.23 D); symmetric molecules have μ = 0."
+   ],
+   "haps": [
+    {
+     "f": "Radial and angular nodes of a 4d orbital?",
+     "b": "Radial n − l − 1 = 1; angular l = 2; total 3.",
+     "hot": true
+    },
+    {
+     "f": "Spectral lines when electrons fall from n = 5 (sample vs single atom)?",
+     "b": "Sample: 5 × 4/2 = 10 lines; single atom: at most 4.",
+     "hot": true
+    },
+    {
+     "f": "Bohr velocity in H (n = 1) vs He+ (n = 2)?",
+     "b": "Equal, because v ∝ Z/n gives 1/1 and 2/2."
+    },
+    {
+     "f": "Shape of ClF3 and why?",
+     "b": "T-shaped: steric number 5, two lone pairs occupy equatorial positions."
+    },
+    {
+     "f": "Which second-period homonuclear molecule is diamagnetic despite an even count like B2?",
+     "b": "C2: π2p^4 is fully paired (s–p mixing), bond order 2."
+    },
+    {
+     "f": "Why is the dipole moment of NF3 much smaller than that of NH3?",
+     "b": "In NF3 the lone-pair moment opposes the N–F bond moments; in NH3 it adds to them."
+    },
+    {
+     "f": "Formal charge on the central O of ozone?",
+     "b": "+1 (6 valence − 2 non-bonding − 6/2 shared)."
+    },
+    {
+     "f": "Why is Ga smaller than Al?",
+     "b": "Ten 3d electrons shield poorly, so Ga feels a higher effective nuclear charge."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many radial nodes does a 4d orbital possess?",
+     "o": [
+      "2",
+      "3",
+      "0",
+      "1",
+      "4"
+     ],
+     "a": 3,
+     "e": "Radial nodes = n − l − 1. For 4d, n = 4 and l = 2, so 4 − 2 − 1 = 1 (answer 1). The value 2 is the number of angular nodes (equal to l), and 3 is the total number of nodes (n − 1). Zero would be true only for orbitals such as 1s, 2p or 3d, where n − l − 1 vanishes. Keep the two node formulas separate.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "What is the maximum number of electrons in an atom that can have n = 3 together with m_s = +½?",
+     "o": [
+      "9",
+      "18",
+      "3",
+      "6",
+      "5"
+     ],
+     "a": 0,
+     "e": "The shell n = 3 contains n^2 = 9 orbitals (one 3s, three 3p, five 3d). Each orbital can hold only one electron with m_s = +½, so the maximum is 9 (answer 9). The value 18 counts both spins (2n^2), 3 counts the subshells, 6 is the capacity of the 3p subshell alone, and 5 counts only the 3d orbitals.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "What is the energy of the electron in the second Bohr orbit of He+ ion?",
+     "o": [
+      "−3.4 eV",
+      "−13.6 eV",
+      "−54.4 eV",
+      "−6.8 eV",
+      "−27.2 eV"
+     ],
+     "a": 1,
+     "e": "E_n = −13.6 Z^2/n^2 eV. For He+, Z = 2 and n = 2, so E = −13.6 × 4/4 = −13.6 eV (answer −13.6 eV). The value −3.4 eV is the hydrogen n = 2 level (Z ignored), −54.4 eV is the He+ ground state, and −6.8 eV or −27.2 eV come from using Z instead of Z^2 or n instead of n^2.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "What is the ratio of the wavelength of the first line of the Balmer series to that of the first line of the Lyman series in the hydrogen spectrum?",
+     "o": [
+      "5/27",
+      "4/3",
+      "27/5",
+      "9/4",
+      "36/5"
+     ],
+     "a": 2,
+     "e": "1/λ ∝ (1/n1^2 − 1/n2^2). Lyman first line (2→1): 1 − 1/4 = 3/4. Balmer first line (3→2): 1/4 − 1/9 = 5/36. λ_B/λ_L = (3/4)/(5/36) = 27/5 = 5.4 (answer 27/5). The inverse 5/27 compares wave numbers, not wavelengths; Balmer lines are visible and must be longer than the ultraviolet Lyman line, so any ratio below 1 is impossible.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "An electron and a proton have the same kinetic energy. Approximately what is the ratio of the de Broglie wavelength of the electron to that of the proton (m_p/m_e ≈ 1836)?",
+     "o": [
+      "about 1836",
+      "about 1/43",
+      "1",
+      "about 43",
+      "about 1/1836"
+     ],
+     "a": 3,
+     "e": "λ = h/√(2m·KE). With equal kinetic energy, λ ∝ 1/√m, so λe/λp = √(m_p/m_e) = √1836 ≈ 42.8, i.e. about 43 (answer 43). The value 1836 would apply only at equal velocity (λ ∝ 1/m). The inverted ratios put the heavier particle at the longer wavelength, which contradicts λ = h/p.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "The electron of a single hydrogen atom is in the n = 4 level. What is the maximum number of spectral lines this one atom can emit as it returns to the ground state?",
+     "o": [
+      "6",
+      "4",
+      "10",
+      "1",
+      "3"
+     ],
+     "a": 4,
+     "e": "A single atom can follow only one path; the longest path is 4→3→2→1, which gives n − 1 = 3 photons (answer 3). The value 6 = n(n − 1)/2 applies to a large sample of atoms where every possible transition occurs somewhere. 1 is the minimum (direct jump 4→1), and 10 belongs to n = 5 in a sample. Read 'single atom' versus 'sample' carefully.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "Which set of quantum numbers (n, l, m_l, m_s) is allowed for an electron in an atom?",
+     "o": [
+      "2, 2, 0, −½",
+      "3, 2, −2, +½",
+      "3, 1, −2, +½",
+      "4, 0, +1, −½",
+      "1, 0, 0, 0"
+     ],
+     "a": 1,
+     "e": "For n = 3, l may be 0, 1 or 2, and for l = 2 m_l may be −2 to +2, so (3, 2, −2, +½) is allowed. In (2, 2, 0) l equals n, which is forbidden; in (3, 1, −2) |m_l| exceeds l; in (4, 0, +1) an s orbital can only have m_l = 0; and m_s can never be 0. Check l < n, |m_l| ≤ l and m_s = ±½ in that order.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "The position of an electron is known within 1.0 nm. What is the minimum uncertainty in its velocity (h = 6.626 × 10^-34 J s, m_e = 9.11 × 10^-31 kg)?",
+     "o": [
+      "5.8 × 10^5 m s^-1",
+      "5.8 × 10^3 m s^-1",
+      "1.16 × 10^5 m s^-1",
+      "2.9 × 10^4 m s^-1",
+      "5.8 × 10^4 m s^-1"
+     ],
+     "a": 4,
+     "e": "Δv = h/(4π m Δx) = 6.626 × 10^-34 / (4 × 3.1416 × 9.11 × 10^-31 × 1.0 × 10^-9) ≈ 5.8 × 10^4 m s^-1 (answer 5.8 × 10^4). Using h/2π instead of h/4π doubles the value to 1.16 × 10^5, and the powers-of-ten options come from writing 1 nm as 10^-8 or 10^-10 m. Always convert nm to m (1 nm = 10^-9 m).",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "Radiation of photon energy 4.0 eV falls on a metal whose work function is 2.5 eV. What is the maximum kinetic energy of the emitted photoelectrons in joules (1 eV = 1.602 × 10^-19 J)?",
+     "o": [
+      "6.4 × 10^-19 J",
+      "4.0 × 10^-19 J",
+      "2.4 × 10^-19 J",
+      "1.5 × 10^-19 J",
+      "1.04 × 10^-18 J"
+     ],
+     "a": 2,
+     "e": "Einstein: KE_max = hν − W0 = 4.0 − 2.5 = 1.5 eV = 1.5 × 1.602 × 10^-19 ≈ 2.4 × 10^-19 J (answer 2.4 × 10^-19). The value 6.4 × 10^-19 J is the photon energy itself, 4.0 × 10^-19 J is the work function in joules, 1.5 × 10^-19 J forgets to convert eV to J, and 1.04 × 10^-18 J adds the two energies instead of subtracting.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "What is the ground-state electronic configuration of copper (Z = 29)?",
+     "o": [
+      "[Ar] 3d9 4s2",
+      "[Ar] 3d10 4s2",
+      "[Ar] 4s2 3d8 4p1",
+      "[Ar] 3d10 4s1",
+      "[Ar] 3d8 4s2 4p1"
+     ],
+     "a": 3,
+     "e": "Copper is an exception to the simple Aufbau order: a completely filled 3d10 subshell has extra exchange-energy stability, so one 4s electron moves into 3d, giving [Ar] 3d10 4s1. [Ar] 3d9 4s2 is the 'expected' order but is not the ground state; [Ar] 3d10 4s2 contains 30 electrons (zinc); the options with 4p electrons violate the filling order.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "How many unpaired electrons are present in a gaseous Co2+ ion (Co, Z = 27)?",
+     "o": [
+      "1",
+      "5",
+      "7",
+      "2",
+      "3"
+     ],
+     "a": 4,
+     "e": "Co is [Ar] 3d7 4s2. On ionisation the 4s electrons leave first, so Co2+ is [Ar] 3d7. Seven electrons in five d orbitals: five singly filled, then two paired, leaving 3 unpaired (answer 3). Removing 3d electrons first would give 3d5 4s2 with 5 unpaired, a common error. Seven would count all d electrons as unpaired, which violates Pauli.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "What is the spin multiplicity (2S + 1) of a ground-state nitrogen atom?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "1",
+      "6"
+     ],
+     "a": 2,
+     "e": "Nitrogen is 1s2 2s2 2p3. By Hund's rule the three 2p electrons occupy separate orbitals with parallel spins, so S = 3 × ½ = 3/2 and 2S + 1 = 4 (answer 4). A multiplicity of 2 would require only one unpaired electron, 3 belongs to carbon or oxygen (two unpaired), and 1 to a fully paired atom. Multiplicity counts unpaired electrons + 1.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "According to the (n + l) rule, which of the following orbitals is filled first: 4p, 5s, 3d, 4d or 4f?",
+     "o": [
+      "4p",
+      "5s",
+      "3d",
+      "4d",
+      "4f"
+     ],
+     "a": 2,
+     "e": "Values of n + l: 4p = 4 + 1 = 5, 5s = 5 + 0 = 5, 3d = 3 + 2 = 5, 4d = 6 and 4f = 7. Three orbitals tie at 5; the tie is broken by the lower n, so 3d fills before 4p, which fills before 5s. 4d and 4f have larger n + l and come later. Students who apply only 'lower n first' wrongly choose 4p.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "Among Na, Mg, Al, Si and P, which element has the highest second ionisation enthalpy?",
+     "o": [
+      "Mg",
+      "Na",
+      "Al",
+      "Si",
+      "P"
+     ],
+     "a": 1,
+     "e": "After losing one electron, Na+ has the neon configuration 1s2 2s2 2p6. Removing a second electron means breaking into a stable noble-gas core held close to the nucleus, so IE2 of Na (about 4560 kJ mol^-1) is far higher than for the others. Mg+ still has a 3s electron to lose, so IE2 of Mg is modest. Look for the element whose first ion is isoelectronic with a noble gas.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Classification of Elements and Periodicity in Properties'"
+    },
+    {
+     "q": "Which arrangement shows the correct order of electron gain enthalpy (most negative first) for O, S, F and Cl?",
+     "o": [
+      "F > Cl > O > S",
+      "F > Cl > S > O",
+      "Cl > F > O > S",
+      "Cl > F > S > O",
+      "O > S > F > Cl"
+     ],
+     "a": 3,
+     "e": "Within each group, the second-period element is anomalous: its small, compact 2p shell repels the incoming electron, so Cl is more negative than F and S more negative than O. Halogens gain an electron more readily than chalcogens. Hence Cl > F > S > O. Orders placing F before Cl or O before S ignore the small-size repulsion effect.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Classification of Elements and Periodicity in Properties'"
+    },
+    {
+     "q": "Why is the atomic radius of gallium (about 135 pm) slightly smaller than that of aluminium (about 143 pm)?",
+     "o": [
+      "The ten 3d electrons in gallium shield the nuclear charge poorly, so the effective nuclear charge on the outer electrons is higher",
+      "Gallium has fewer shells than aluminium",
+      "Gallium uses its 4f electrons for shielding",
+      "Aluminium is a metalloid while gallium is a non-metal",
+      "Gallium shows the inert pair effect, which contracts the atom"
+     ],
+     "a": 0,
+     "e": "Ga follows the first transition series, so it carries ten extra protons balanced by ten 3d electrons that shield poorly. The outer 4s2 4p1 electrons therefore experience a larger effective nuclear charge and are pulled inward. Ga actually has one more shell than Al; it has no 4f electrons; both elements are metals; and the inert pair effect concerns oxidation states, not radius.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Classification of Elements and Periodicity in Properties'"
+    },
+    {
+     "q": "After fluorine, which element has the highest electronegativity on the Pauling scale?",
+     "o": [
+      "Chlorine",
+      "Oxygen",
+      "Nitrogen",
+      "Sulphur",
+      "Bromine"
+     ],
+     "a": 1,
+     "e": "Pauling values: F 4.0, O 3.5, Cl 3.0, N 3.0, Br 2.8, S 2.5. Oxygen is therefore second. Chlorine is a common wrong guess because its electron gain enthalpy is the most negative, but electron gain enthalpy and electronegativity are different properties: electronegativity describes attraction for a shared pair in a bond.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Classification of Elements and Periodicity in Properties'"
+    },
+    {
+     "q": "Which of the following oxides is the most acidic?",
+     "o": [
+      "SO3",
+      "P4O10",
+      "Al2O3",
+      "Cl2O7",
+      "Na2O"
+     ],
+     "a": 3,
+     "e": "Across period 3 the oxides change from basic (Na2O) through amphoteric (Al2O3) to increasingly acidic (P4O10, SO3, Cl2O7). Acidic strength also rises with the oxidation state of the element: Cl in Cl2O7 is +7, the highest here, and it gives perchloric acid, HClO4, one of the strongest acids. SO3 gives H2SO4, strong but weaker than HClO4.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Classification of Elements and Periodicity in Properties'"
+    },
+    {
+     "q": "What is the shape of the ClF3 molecule?",
+     "o": [
+      "Trigonal planar",
+      "T-shaped",
+      "Trigonal pyramidal",
+      "See-saw",
+      "Trigonal bipyramidal"
+     ],
+     "a": 1,
+     "e": "Cl has 7 valence electrons: 3 form bonds with F and 4 remain as 2 lone pairs. Steric number 5 gives sp3d hybridisation and a trigonal bipyramidal electron geometry; both lone pairs sit in equatorial positions, leaving a T-shaped molecule. Trigonal planar ignores the lone pairs, see-saw has only one lone pair (SF4), and trigonal pyramidal belongs to sp3 molecules such as NH3.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "Which of the following molecules has a square pyramidal shape?",
+     "o": [
+      "XeF4",
+      "PCl5",
+      "SF4",
+      "BrF5",
+      "IF7"
+     ],
+     "a": 3,
+     "e": "In BrF5, Br uses 5 electrons for bonds and keeps 1 lone pair: steric number 6, sp3d2, octahedral electron geometry with one vertex occupied by the lone pair, i.e. square pyramidal. XeF4 has two lone pairs trans to each other (square planar), PCl5 is trigonal bipyramidal, SF4 is see-saw and IF7 is pentagonal bipyramidal.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "What are the hybridisation of the central iodine and the shape of the triiodide ion, I3−?",
+     "o": [
+      "sp3d, linear",
+      "sp3, bent",
+      "sp, linear",
+      "sp3d2, square planar",
+      "sp2, bent"
+     ],
+     "a": 0,
+     "e": "The central I has 7 valence electrons + 1 (negative charge) = 8; two form bonds and six form three lone pairs. Steric number 2 + 3 = 5 gives sp3d; the three lone pairs occupy equatorial positions, leaving the two bonded atoms axial: linear, like XeF2. 'sp, linear' gets the shape right but ignores lone pairs; the bent options assume fewer lone pairs.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "Consider the pairs: I. XeF4 and ICl4−; II. NH3 and BF3; III. SF4 and XeO2F2. Which pairs consist of species with the same shape?",
+     "o": [
+      "I and II only",
+      "II and III only",
+      "I only",
+      "I, II and III",
+      "I and III only"
+     ],
+     "a": 4,
+     "e": "I: both have steric number 6 with two lone pairs, so both are square planar. II: NH3 is trigonal pyramidal (one lone pair) while BF3 is trigonal planar. III: SF4 and XeO2F2 both have four σ bonds and one lone pair on the central atom (steric number 5), so both are see-saw. Count only σ bonds and lone pairs; double bonds to O do not add to the steric number.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "Which of the following hydrides has the smallest bond angle?",
+     "o": [
+      "SbH3",
+      "NH3",
+      "PH3",
+      "AsH3",
+      "CH4"
+     ],
+     "a": 0,
+     "e": "Down group 15 the central atom becomes larger and less electronegative, bond pairs move away from it and repel each other less, and the bonds use almost pure p orbitals. Angles: NH3 about 107°, PH3 about 93.6°, AsH3 about 91.8°, SbH3 about 91.7°. CH4 has no lone pair and the ideal 109.5°. Hence SbH3 has the smallest angle.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "Nitrogen trifluoride has a much smaller dipole moment (about 0.23 D) than ammonia (about 1.47 D), although F is more electronegative than H. What is the best explanation?",
+     "o": [
+      "NF3 is planar while NH3 is pyramidal",
+      "NF3 has no lone pair on nitrogen",
+      "N–F bonds are non-polar",
+      "NH3 forms hydrogen bonds, which increase the molecular dipole moment",
+      "In NF3 the lone-pair moment opposes the resultant of the N–F bond moments, whereas in NH3 it reinforces the N–H bond moments"
+     ],
+     "a": 4,
+     "e": "Both molecules are trigonal pyramidal with one lone pair on N. In NH3, N is the negative end of each N–H bond, so bond moments point toward N and add to the lone-pair moment. In NF3 the bond moments point toward F, opposite to the lone pair, and largely cancel it. Hydrogen bonding affects boiling point, not the dipole moment of a single molecule; NF3 is not planar.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "What is the formal charge on the central oxygen atom in the Lewis structure of ozone, O3?",
+     "o": [
+      "0",
+      "−1",
+      "+1",
+      "+2",
+      "−2"
+     ],
+     "a": 2,
+     "e": "Formal charge = valence electrons − non-bonding electrons − ½ bonding electrons. The central O has one double and one single bond (4 bonding pairs = 8 bonding electrons) and one lone pair: 6 − 2 − 8/2 = +1 (answer +1). The singly bonded terminal O carries −1 and the doubly bonded terminal O carries 0, so the overall charge is 0.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "How many σ bonds and π bonds are present in acrylonitrile, CH2=CH–C≡N?",
+     "o": [
+      "5 σ and 3 π",
+      "6 σ and 2 π",
+      "6 σ and 3 π",
+      "9 σ and 0 π",
+      "4 σ and 4 π"
+     ],
+     "a": 2,
+     "e": "σ bonds: three C–H, one in C=C, one C–C and one in C≡N, i.e. 6 σ. π bonds: one in C=C and two in C≡N, i.e. 3 π (answer 6 σ and 3 π). Every single bond is σ; a double bond has 1 σ + 1 π and a triple bond 1 σ + 2 π. Forgetting the C–C single bond gives 5 σ, and ignoring one π of the triple bond gives 2 π.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "According to Fajans' rules, which compound has the greatest covalent character?",
+     "o": [
+      "LiF",
+      "NaCl",
+      "KF",
+      "LiI",
+      "NaF"
+     ],
+     "a": 3,
+     "e": "Covalent character increases when a small cation polarises a large, easily deformed anion. Li+ is the smallest cation here and I− the largest, most polarisable anion, so LiI is the most covalent. LiF has the same small cation but a tiny, hard anion; NaF, KF and NaCl combine larger cations with small anions and are mainly ionic.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "o-Nitrophenol can be separated from p-nitrophenol by steam distillation. Why is the ortho isomer more volatile?",
+     "o": [
+      "o-Nitrophenol has a higher molar mass",
+      "p-Nitrophenol cannot form hydrogen bonds at all",
+      "o-Nitrophenol is ionic",
+      "p-Nitrophenol has a zero dipole moment",
+      "o-Nitrophenol forms intramolecular hydrogen bonds, whereas p-nitrophenol forms intermolecular hydrogen bonds that associate its molecules"
+     ],
+     "a": 4,
+     "e": "In the ortho isomer the OH and NO2 groups are adjacent, so the H-bond forms inside one molecule (chelation). No intermolecular association remains, so the boiling point is lower and the compound distils with steam. In the para isomer the groups are too far apart, so H-bonds link different molecules. Both isomers have the same molar mass, and the para isomer is clearly polar.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "What is the bond order of the N2+ ion?",
+     "o": [
+      "3",
+      "2",
+      "2.5",
+      "3.5",
+      "1.5"
+     ],
+     "a": 2,
+     "e": "N2 has 10 valence electrons with bond order (8 − 2)/2 = 3. N2+ loses one electron from the bonding σ2p orbital (the HOMO of N2), so Nb = 7 and Na = 2: bond order (7 − 2)/2 = 2.5 (answer 2.5). A value of 3.5 would follow if the electron were removed from an antibonding orbital, which is the case for O2 → O2+, not for N2.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "Using molecular orbital theory with s–p mixing for second-period molecules up to N2, which of the following species is diamagnetic?",
+     "o": [
+      "O2",
+      "O2−",
+      "C2",
+      "B2",
+      "NO"
+     ],
+     "a": 2,
+     "e": "With s–p mixing, the order is σ1s σ*1s σ2s σ*2s (π2px = π2py) σ2pz. C2 has 12 electrons, filling π2p completely (4 electrons, all paired): diamagnetic with bond order 2. B2 has its two π electrons in separate degenerate orbitals (paramagnetic). O2 has two unpaired π* electrons, O2− one, and NO has 15 electrons, an odd number, so it must be paramagnetic.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "Which of the following species has the longest oxygen–oxygen bond?",
+     "o": [
+      "O2−",
+      "O2 2−",
+      "O2",
+      "O2+",
+      "O3"
+     ],
+     "a": 1,
+     "e": "Bond orders: O2+ 2.5, O2 2, O3 1.5 (resonance), O2− 1.5 and O2 2− 1. Bond length increases as bond order decreases, so the peroxide ion O2 2− with bond order 1 has the longest O–O bond (about 149 pm). Superoxide and ozone both have bond order 1.5, and O2+ has the shortest bond of the set.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "How many unpaired electrons are present in the B2 molecule according to molecular orbital theory?",
+     "o": [
+      "0",
+      "1",
+      "3",
+      "2",
+      "4"
+     ],
+     "a": 3,
+     "e": "B2 has 10 electrons in total (6 valence). With s–p mixing the π2px and π2py orbitals lie below σ2pz, so after σ1s2 σ*1s2 σ2s2 σ*2s2 the last two electrons enter the two degenerate π orbitals singly (Hund's rule): 2 unpaired electrons (answer 2). Without s–p mixing they would pair in σ2pz and B2 would wrongly appear diamagnetic; experiment shows it is paramagnetic.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "Which molecular orbital is the highest occupied molecular orbital (HOMO) of N2?",
+     "o": [
+      "π2px",
+      "π*2px",
+      "σ*2s",
+      "σ*2pz",
+      "σ2pz"
+     ],
+     "a": 4,
+     "e": "For N2 (14 electrons), s–p mixing raises σ2pz above the π2p pair. The filling is σ1s2 σ*1s2 σ2s2 σ*2s2 π2px2 π2py2 σ2pz2, so the last electrons occupy σ2pz, the HOMO. The π2p orbitals are filled but lower in energy; π* and σ*2pz are empty. This is why N2+ is formed by loss of a bonding σ electron.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "In which of the following molecules does the central atom show sp3d2 hybridisation?",
+     "o": [
+      "SF6",
+      "PCl5",
+      "XeF2",
+      "BrF3",
+      "IF7"
+     ],
+     "a": 0,
+     "e": "SF6 has six σ bonds and no lone pair: steric number 6, sp3d2, octahedral. PCl5 (5 bond pairs), XeF2 (2 bonds + 3 lone pairs) and BrF3 (3 bonds + 2 lone pairs) all have steric number 5 and sp3d hybridisation; IF7 has steric number 7 and sp3d3 hybridisation. Always add lone pairs to the number of σ bonds before naming the hybridisation.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "What is the total number of lone pairs on the xenon atoms in one molecule each of XeF2, XeF4 and XeF6?",
+     "o": [
+      "5",
+      "6",
+      "3",
+      "9",
+      "4"
+     ],
+     "a": 1,
+     "e": "Xe has 8 valence electrons. In XeF2 two are used for bonds, leaving 6 electrons = 3 lone pairs; in XeF4 four are used, leaving 2 lone pairs; in XeF6 six are used, leaving 1 lone pair. Total = 3 + 2 + 1 = 6 (answer 6). Counting lone pairs on fluorine as well, or forgetting the single lone pair of XeF6, gives the other options.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "What is the ratio of the speed of the electron in the first Bohr orbit of a hydrogen atom to that in the second Bohr orbit of He+?",
+     "o": [
+      "1 : 1",
+      "1 : 2",
+      "2 : 1",
+      "1 : 4",
+      "4 : 1"
+     ],
+     "a": 0,
+     "e": "In the Bohr model v_n = 2.18 × 10^6 × Z/n m s^-1. For H (Z = 1, n = 1): Z/n = 1. For He+ (Z = 2, n = 2): Z/n = 1. The speeds are therefore equal, ratio 1 : 1. Students who remember r ∝ n^2/Z or E ∝ Z^2/n^2 often apply the wrong power here and obtain 1 : 2 or 1 : 4. Speed depends on the first power of Z/n.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "What is the ionisation energy of a ground-state Li2+ ion according to the Bohr model?",
+     "o": [
+      "122.4 eV",
+      "13.6 eV",
+      "40.8 eV",
+      "54.4 eV",
+      "30.6 eV"
+     ],
+     "a": 0,
+     "e": "Li2+ is a one-electron species with Z = 3. Ionisation energy = 13.6 Z^2/n^2 = 13.6 × 9/1 = 122.4 eV (answer 122.4). 13.6 eV is the hydrogen value, 54.4 eV belongs to He+ (Z = 2), 40.8 eV uses Z instead of Z^2 (13.6 × 3), and 30.6 eV is 13.6 × 9/4, the energy needed from n = 2. The Z^2 dependence makes Li2+ nine times harder to ionise than H.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "Hydrogen atoms in a sample are excited to n = 5. How many lines that belong to the Balmer series can appear in the emission spectrum?",
+     "o": [
+      "4",
+      "3",
+      "10",
+      "6",
+      "2"
+     ],
+     "a": 1,
+     "e": "Balmer lines end at n = 2. Starting levels above 2 available up to n = 5 are 3, 4 and 5, giving the transitions 3→2, 4→2 and 5→2: 3 lines (answer 3). 10 is the total number of lines of all series from n = 5, 4 would be the number of Lyman lines (ending at n = 1), and 6 the total from n = 4. Fix the lower level first, then count the possible upper levels.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "A student writes the ground state of carbon as 1s2 2s2 2px2 2py0 2pz0. Which rule does this violate?",
+     "o": [
+      "Pauli exclusion principle",
+      "Aufbau principle",
+      "Hund's rule of maximum multiplicity",
+      "Heisenberg uncertainty principle",
+      "de Broglie relation"
+     ],
+     "a": 2,
+     "e": "Both 2p electrons are placed in the same orbital although two empty degenerate 2p orbitals are available. Hund's rule requires them to occupy 2px and 2py singly with parallel spins (2px1 2py1). Pauli is not broken because the two electrons in 2px have opposite spins; Aufbau is respected since 2s is full before 2p. The other two principles are not rules for filling orbitals.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    },
+    {
+     "q": "Assertion (A): The first ionisation enthalpy of nitrogen is higher than that of oxygen. Reason (R): Nitrogen has a stable half-filled 2p3 configuration, while in oxygen one 2p orbital holds a paired electron. Choose the correct option.",
+     "o": [
+      "Both A and R are true, but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true",
+      "Both A and R are false",
+      "Both A and R are true, and R is the correct explanation of A"
+     ],
+     "a": 4,
+     "e": "IE1 of N (about 1402 kJ mol^-1) exceeds that of O (about 1314 kJ mol^-1), so A is true. In O the fourth 2p electron is paired, and inter-electron repulsion makes it easier to remove; in N the 2p3 set is half-filled with exchange stabilisation. R is true and is precisely the reason for A, so the explanation link holds.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Classification of Elements and Periodicity in Properties'"
+    },
+    {
+     "q": "The observed dipole moment of HCl is 1.03 D and its bond length is 127 pm. What is the approximate percentage ionic character of the H–Cl bond (e = 1.602 × 10^-19 C, 1 D = 3.336 × 10^-30 C m)?",
+     "o": [
+      "about 17%",
+      "about 6%",
+      "about 83%",
+      "about 34%",
+      "about 50%"
+     ],
+     "a": 0,
+     "e": "For a fully ionic bond μ = e × d = 1.602 × 10^-19 × 1.27 × 10^-10 = 2.03 × 10^-29 C m = 6.10 D. Percent ionic character = 1.03/6.10 × 100 ≈ 17 (answer 17%). About 83% is the covalent fraction, 6% confuses 6.10 D with a percentage, and 34% doubles the charge. Convert C m to debye before dividing.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "What is the shape of the sulphur trioxide (SO3) molecule in the gas phase?",
+     "o": [
+      "Trigonal planar",
+      "Trigonal pyramidal",
+      "T-shaped",
+      "Tetrahedral",
+      "Bent"
+     ],
+     "a": 0,
+     "e": "S forms three σ bonds to O and has no lone pair (all six valence electrons are used in S=O bonding). Steric number 3 gives sp2 hybridisation and a trigonal planar shape with 120° angles, which is why SO3 has zero dipole moment. Trigonal pyramidal would need a lone pair (as in SO3 2− ion), and T-shaped requires steric number 5.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Chemical Bonding and Molecular Structure'"
+    },
+    {
+     "q": "Which of the following statements is INCORRECT?",
+     "o": [
+      "A 3p orbital has one radial node",
+      "The orbital angular momentum of a 2s electron is √2 h/2π",
+      "A 4f subshell can hold 14 electrons",
+      "Total number of nodes in a 5s orbital is 4",
+      "The 3d subshell has five orbitals with l = 2"
+     ],
+     "a": 1,
+     "e": "Orbital angular momentum = √(l(l + 1)) h/2π. For any s electron l = 0, so the value is zero, not √2 h/2π (that is the value for p electrons). The other statements are correct: 3p has 3 − 1 − 1 = 1 radial node; 4f holds 2(2 × 3 + 1) = 14 electrons; 5s has n − 1 = 4 nodes (all radial); and d orbitals have l = 2 with five m_l values.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Structure of Atom'"
+    }
+   ]
+  },
+  {
    "id": "uin_chem_physical",
    "title": "Physical Chemistry: Mole Concept to Solutions",
    "minutes": 10,
@@ -540,6 +1242,1961 @@
    ]
   },
   {
+   "id": "uin_chem_equilibrium_electro",
+   "title": "Thermodynamics, Equilibrium, Electrochemistry and Kinetics",
+   "minutes": 15,
+   "kaynak": "NTA JEE (Main) Chemistry syllabus: Chemical Thermodynamics; Equilibrium; Redox Reactions and Electrochemistry; Chemical Kinetics. NEET-UG (NMC) Chemistry syllabus. NCERT Chemistry Class XI and XII.",
+   "summary": [
+    [
+     "First law and enthalpy",
+     "ΔU = q + w with the IUPAC convention (work done on the system positive). Irreversible expansion against constant external pressure: w = −p_ext ΔV; reversible isothermal: w = −2.303 nRT log(V2/V1). ΔH = ΔU + Δn_g RT, counting only gaseous moles. Free expansion of an ideal gas into vacuum gives w = 0, q = 0, ΔU = 0 and ΔH = 0."
+    ],
+    [
+     "Hess's law and bond enthalpies",
+     "Enthalpy is a state function, so equations and their ΔH values can be added, reversed (change sign) and multiplied. ΔrH° = Σ ΔfH°(products) − Σ ΔfH°(reactants) = Σ combustion enthalpies of reactants − Σ of products = Σ bond enthalpies broken − Σ bond enthalpies formed (gas phase only)."
+    ],
+    [
+     "Entropy and Gibbs energy",
+     "ΔS = q_rev/T; for a phase change ΔS = ΔH/T at the transition temperature. ΔG = ΔH − TΔS: negative ΔG means spontaneous at constant T and p. When ΔH and ΔS have the same sign, T = ΔH/ΔS is the crossover temperature. ΔG° = −RT ln K = −2.303RT log K."
+    ],
+    [
+     "Chemical equilibrium",
+     "Kp = Kc(RT)^Δn_g. Reversing an equation inverts K; multiplying the equation by n raises K to the power n; adding equations multiplies K values. Q < K: forward shift; Q > K: backward shift. Only temperature changes K. Inert gas at constant volume causes no shift; at constant pressure it shifts toward more gaseous moles."
+    ],
+    [
+     "Acids, bases and pH",
+     "pH + pOH = 14 at 298 K. For very dilute strong acids include water's own H+ (10^-8 M HCl has pH ≈ 6.98, not 8). Weak acid: [H+] = √(Ka C), α = √(Ka/C) (Ostwald). Salt of a weak base and strong acid: pH = 7 − ½pKb − ½ log C; weak acid–strong base salt: pH = 7 + ½pKa + ½ log C."
+    ],
+    [
+     "Buffers, Ksp and common ion",
+     "Acidic buffer pH = pKa + log([salt]/[acid]); basic buffer pOH = pKb + log([salt]/[base]). Adding a little strong acid converts salt to acid, so recompute the ratio. Ksp = 4s^3 for AB2 or A2B, 27s^4 for AB3, 108s^5 for A2B3. Precipitation occurs when the ionic product Q exceeds Ksp; a common ion lowers s."
+    ],
+    [
+     "Electrochemical cells",
+     "E°cell = E°cathode − E°anode (reduction potentials). Nernst at 298 K: E = E° − (0.059/n) log Q. ΔG° = −nFE°cell and log K = nE°cell/0.059. The hydrogen electrode has E = −0.059 pH. A concentration cell has E° = 0 and E = (0.059/n) log(C_cathode/C_anode)."
+    ],
+    [
+     "Conductance and electrolysis",
+     "Λm = κ × 1000/C (S cm^2 mol^-1 with C in mol L^-1). Strong electrolytes: Λm = Λ°m − A√C. Weak electrolytes: α = Λm/Λ°m, with Λ°m obtained from Kohlrausch's law. Faraday: moles deposited = Q/(nF); in aqueous NaCl, H2 forms at the cathode and Cl2 at the anode (overpotential of O2)."
+    ],
+    [
+     "Rate laws and order",
+     "Order is found experimentally from initial-rate data; molecularity is defined only for elementary steps. Units of k: (mol L^-1)^(1−n) s^-1. Zero order: [A] = [A]0 − kt, t1/2 = [A]0/2k. First order: k = (2.303/t) log([A]0/[A]), t1/2 = 0.693/k; 75% completion takes 2 half-lives, 87.5% takes 3."
+    ],
+    [
+     "Arrhenius and catalysis",
+     "k = A e^(−Ea/RT); log(k2/k1) = Ea/(2.303R) × (T2 − T1)/(T1T2). A plot of ln k versus 1/T has slope −Ea/R. A catalyst lowers Ea equally for forward and backward reactions, so it changes neither ΔH, ΔG nor K, only the time to reach equilibrium."
+    ]
+   ],
+   "mustKnow": [
+    "ΔH − ΔU = Δn_g RT; count gaseous moles only.",
+    "w(irreversible) = −p_ext ΔV; 1 L bar = 100 J; 1 L atm = 101.3 J.",
+    "Spontaneity crossover T = ΔH/ΔS (same signs); ΔG° = −2.303RT log K.",
+    "Kp = Kc(RT)^Δn_g; reversing an equation gives 1/K; halving it gives √K.",
+    "Only temperature changes K; a catalyst never changes K.",
+    "pH of 10^-8 M HCl ≈ 6.98; a strong acid cannot make water basic.",
+    "Buffer: pH = pKa + log(salt/acid); maximum capacity when pH = pKa.",
+    "Ksp: AB s^2, AB2 4s^3, AB3 27s^4; precipitation if ionic product > Ksp.",
+    "E = E° − (0.059/n) log Q; log K = nE°/0.059; ΔG° = −nFE°.",
+    "Λm = 1000κ/C; α = Λm/Λ°m for weak electrolytes (Kohlrausch).",
+    "First order: t1/2 = 0.693/k; 75% in 2 t1/2, 87.5% in 3 t1/2, 99.9% in about 10 t1/2.",
+    "Catalyst lowers Ea for both directions; rate ratio = e^(ΔEa/RT)."
+   ],
+   "haps": [
+    {
+     "f": "pH of 10^-8 M HCl?",
+     "b": "About 6.98: add water's own H+ (total ≈ 1.05 × 10^-7 M).",
+     "hot": true
+    },
+    {
+     "f": "First-order reaction: time for 87.5% completion?",
+     "b": "Three half-lives (100 → 50 → 25 → 12.5% left).",
+     "hot": true
+    },
+    {
+     "f": "Inert gas added at constant volume: effect on equilibrium?",
+     "b": "None; partial pressures of reactants and products do not change."
+    },
+    {
+     "f": "E of a hydrogen electrode at pH 4 (298 K, 1 bar H2)?",
+     "b": "E = −0.059 × 4 = −0.236 V."
+    },
+    {
+     "f": "log K from E°cell?",
+     "b": "log K = nE°cell/0.059 at 298 K."
+    },
+    {
+     "f": "Free expansion of an ideal gas: q, w, ΔU, ΔH?",
+     "b": "All zero."
+    },
+    {
+     "f": "Molar solubility s for Ag2CrO4 in terms of Ksp?",
+     "b": "s = (Ksp/4)^(1/3)."
+    },
+    {
+     "f": "Products of electrolysis of aqueous NaCl (inert electrodes)?",
+     "b": "Cathode H2 (and NaOH in solution); anode Cl2."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which of the following is an intensive property?",
+     "o": [
+      "Molar heat capacity",
+      "Heat capacity",
+      "Enthalpy",
+      "Volume",
+      "Gibbs energy"
+     ],
+     "a": 0,
+     "e": "An intensive property does not depend on the amount of substance. Molar heat capacity is heat capacity divided by the number of moles, so it is the same for 1 g or 1 kg of a substance. Heat capacity, enthalpy, volume and Gibbs energy all double when the amount of substance doubles, so they are extensive. Ratios of two extensive properties are always intensive.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Thermodynamics'"
+    },
+    {
+     "q": "For the combustion C3H8(g) + 5O2(g) → 3CO2(g) + 4H2O(l) at 298 K, what is ΔH − ΔU (R = 8.314 J K^-1 mol^-1)?",
+     "o": [
+      "−7.43 kJ mol^-1",
+      "+7.43 kJ mol^-1",
+      "−9.91 kJ mol^-1",
+      "−2.48 kJ mol^-1",
+      "0"
+     ],
+     "a": 0,
+     "e": "ΔH − ΔU = Δn_g RT. Gaseous moles: products 3 (CO2 only, water is liquid), reactants 1 + 5 = 6, so Δn_g = −3. ΔH − ΔU = −3 × 8.314 × 298 J = −7433 J ≈ −7.43 kJ mol^-1 (answer −7.43). Counting water as gas gives Δn_g = +1 and a wrong sign; −9.91 kJ uses Δn_g = −4, and −2.48 kJ uses Δn_g = −1.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Thermodynamics'"
+    },
+    {
+     "q": "One mole of an ideal gas expands freely into an evacuated vessel under adiabatic conditions. Which statement is correct?",
+     "o": [
+      "q = 0, w < 0, ΔU < 0",
+      "q > 0, w = 0, ΔU > 0",
+      "q = 0, w = 0, ΔU = 0 and ΔH = 0",
+      "q = 0, w = 0, ΔU = 0 but ΔH > 0",
+      "ΔU = 0 but the temperature falls"
+     ],
+     "a": 2,
+     "e": "With p_ext = 0 the gas does no work (w = 0), and the adiabatic wall gives q = 0, so ΔU = 0. For an ideal gas U and H depend only on temperature; since ΔU = 0 the temperature is unchanged and ΔH = 0. A temperature fall (Joule–Thomson cooling) happens only for real gases, and w < 0 would require expansion against a pressure.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Thermodynamics'"
+    },
+    {
+     "q": "An ideal gas expands isothermally from 10 L to 20 L against a constant external pressure of 1 bar. What is the work done on the gas (1 L bar = 100 J)?",
+     "o": [
+      "−1000 J",
+      "+1000 J",
+      "−1013 J",
+      "−1.0 J",
+      "−693 J"
+     ],
+     "a": 0,
+     "e": "For an irreversible expansion against constant external pressure, w = −p_ext ΔV = −1 bar × (20 − 10) L = −10 L bar = −10 × 100 J = −1000 J (answer −1000). The sign is negative because the system does work on the surroundings. −1013 J uses 1 L atm (101.3 J) instead of L bar; −693 J looks like a reversible-type logarithmic result, which does not apply here.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Thermodynamics'"
+    },
+    {
+     "q": "For the decomposition CaCO3(s) → CaO(s) + CO2(g), ΔH° = +178 kJ mol^-1 and ΔS° = +160 J K^-1 mol^-1. Above what temperature does the reaction become spontaneous (assume ΔH° and ΔS° are constant)?",
+     "o": [
+      "1.11 K",
+      "898 K",
+      "1780 K",
+      "1112.5 K",
+      "556 K"
+     ],
+     "a": 3,
+     "e": "At the crossover ΔG° = 0, so T = ΔH°/ΔS° = 178000 J/160 J K^-1 = 1112.5 K (answer 1112.5). Above this temperature TΔS° exceeds ΔH° and ΔG° becomes negative. 1.11 K forgets to convert kJ to J; 1780 K divides by 100; 556 K halves the value. Both ΔH and ΔS positive means 'spontaneous only at high temperature'.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Thermodynamics'"
+    },
+    {
+     "q": "The enthalpy of fusion of ice is 6.0 kJ mol^-1 at 273 K. What is the molar entropy change when ice melts at this temperature?",
+     "o": [
+      "0.022 J K^-1 mol^-1",
+      "45.5 J K^-1 mol^-1",
+      "22.0 J K^-1 mol^-1",
+      "−22.0 J K^-1 mol^-1",
+      "1638 J K^-1 mol^-1"
+     ],
+     "a": 2,
+     "e": "At the normal melting point the process is reversible, so ΔS = ΔfusH/T = 6000/273 ≈ 22.0 J K^-1 mol^-1 (answer 22.0). Melting increases disorder, so the sign is positive. 0.022 forgets to convert kJ to J, 1638 multiplies instead of dividing, and 45.5 inverts the ratio. Entropy of fusion is always positive.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Thermodynamics'"
+    },
+    {
+     "q": "Using the bond enthalpies H–H = 435, Cl–Cl = 243 and H–Cl = 431 kJ mol^-1, what is ΔH for H2(g) + Cl2(g) → 2HCl(g)?",
+     "o": [
+      "+184 kJ",
+      "−247 kJ",
+      "−431 kJ",
+      "−184 kJ",
+      "+247 kJ"
+     ],
+     "a": 3,
+     "e": "ΔH = Σ bonds broken − Σ bonds formed = (435 + 243) − 2 × 431 = 678 − 862 = −184 kJ (answer −184). The reaction is exothermic because the two H–Cl bonds formed release more energy than the H–H and Cl–Cl bonds absorb. −247 kJ counts only one H–Cl bond, and the positive values reverse the order of subtraction.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Thermodynamics'"
+    },
+    {
+     "q": "At constant temperature and pressure, which condition is sufficient for a process to be spontaneous?",
+     "o": [
+      "ΔH < 0",
+      "ΔS(system) > 0",
+      "ΔG < 0",
+      "ΔU = 0",
+      "ΔG > 0"
+     ],
+     "a": 2,
+     "e": "At constant T and p the criterion is the Gibbs energy: ΔG = ΔH − TΔS must be negative. A negative ΔH alone is not enough because a large decrease in entropy can make ΔG positive (e.g. freezing of water above 0 °C). An increase in the entropy of the system alone is not enough either; it is the total entropy (system + surroundings) that must increase.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Thermodynamics'"
+    },
+    {
+     "q": "The standard enthalpies of combustion of C(graphite), H2(g) and C2H4(g) are −393.5, −285.8 and −1411.0 kJ mol^-1 respectively. What is the standard enthalpy of formation of ethene?",
+     "o": [
+      "+52.4 kJ mol^-1",
+      "−52.4 kJ mol^-1",
+      "−731.7 kJ mol^-1",
+      "+731.7 kJ mol^-1",
+      "−2090.3 kJ mol^-1"
+     ],
+     "a": 0,
+     "e": "2C + 2H2 → C2H4. ΔfH = Σ ΔcH(reactants) − ΔcH(product) = [2(−393.5) + 2(−285.8)] − (−1411.0) = −1358.6 + 1411.0 = +52.4 kJ mol^-1 (answer 52.4). The value −52.4 reverses the subtraction, ±731.7 uses only one mole of C and H2, and −2090.3 adds all values. Ethene is endothermic with respect to its elements.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Thermodynamics'"
+    },
+    {
+     "q": "For a reaction at 298 K, ΔG° = −5.70 kJ mol^-1. What is the approximate value of its equilibrium constant (R = 8.314 J K^-1 mol^-1)?",
+     "o": [
+      "1",
+      "0.1",
+      "100",
+      "10",
+      "2.3"
+     ],
+     "a": 3,
+     "e": "log K = −ΔG°/(2.303RT) = 5700/(2.303 × 8.314 × 298) = 5700/5706 ≈ 1.0, so K ≈ 10 (answer 10). The value 2.3 confuses ln K with K; 0.1 comes from a sign error (positive ΔG° gives K < 1); 100 doubles log K. Remember the handy number 2.303RT ≈ 5.7 kJ mol^-1 at 298 K: every −5.7 kJ multiplies K by 10.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Thermodynamics'"
+    },
+    {
+     "q": "What are the units of Kc for the equilibrium PCl5(g) ⇌ PCl3(g) + Cl2(g)?",
+     "o": [
+      "L mol^-1",
+      "mol^2 L^-2",
+      "It is dimensionless in mol L^-1 units",
+      "L^2 mol^-2",
+      "mol L^-1"
+     ],
+     "a": 4,
+     "e": "Kc = [PCl3][Cl2]/[PCl5] has units (mol L^-1)^Δn with Δn = 2 − 1 = +1, i.e. mol L^-1. L mol^-1 would apply for Δn = −1 (the reverse reaction), and mol^2 L^-2 for Δn = +2. Kc is unit-free only when Δn = 0, as in H2 + I2 ⇌ 2HI. (Thermodynamic K using activities is dimensionless, but the question asks for Kc in concentration units.)",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Equilibrium'"
+    },
+    {
+     "q": "N2O4(g) ⇌ 2NO2(g). At a certain temperature N2O4 is 20% dissociated when the total pressure is 1.0 atm. What is Kp?",
+     "o": [
+      "0.040 atm",
+      "0.20 atm",
+      "0.167 atm",
+      "0.16 atm",
+      "0.333 atm"
+     ],
+     "a": 2,
+     "e": "Start with 1 mol N2O4: at equilibrium 0.8 mol N2O4 and 0.4 mol NO2, total 1.2 mol. Partial pressures: p(NO2) = 0.4/1.2 = 1/3 atm, p(N2O4) = 0.8/1.2 = 2/3 atm. Kp = (1/3)^2/(2/3) = 1/6 ≈ 0.167 atm (answer 0.167). Equivalent formula: 4α^2P/(1 − α^2). 0.16 forgets the (1 − α^2) term, and 0.040 uses α^2 alone.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Equilibrium'"
+    },
+    {
+     "q": "For A(g) + B(g) ⇌ 2C(g) the equilibrium constant is 16 at a given temperature. What is the equilibrium constant for C(g) ⇌ ½A(g) + ½B(g) at the same temperature?",
+     "o": [
+      "4",
+      "0.25",
+      "−16",
+      "0.0625",
+      "8"
+     ],
+     "a": 1,
+     "e": "Reversing the equation gives K = 1/16; halving all coefficients raises K to the power ½: (1/16)^(1/2) = 1/4 = 0.25 (answer 0.25). 0.0625 = 1/16 reverses without halving, 4 halves without reversing, and 8 divides by 2 instead of taking the square root. K can never be negative.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Equilibrium'"
+    },
+    {
+     "q": "For the equilibrium N2(g) + 3H2(g) ⇌ 2NH3(g), argon is added (I) at constant volume and (II) at constant total pressure. What happens in each case?",
+     "o": [
+      "I: shifts forward; II: no shift",
+      "I: no shift; II: shifts backward toward N2 and H2",
+      "I: shifts backward; II: shifts forward",
+      "Both: no shift",
+      "Both: shift forward"
+     ],
+     "a": 1,
+     "e": "At constant volume the partial pressures of the reacting gases are unchanged, so Q = K and nothing shifts. At constant pressure the volume increases, the partial pressures of all reacting gases fall, and the system moves toward the side with more gaseous moles: 4 mol on the left versus 2 on the right, so the shift is backward. K itself is unchanged in both cases.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Equilibrium'"
+    },
+    {
+     "q": "For H2(g) + I2(g) ⇌ 2HI(g), Kc = 50 at a given temperature. A mixture contains [H2] = 0.10 M, [I2] = 0.10 M and [HI] = 1.0 M. Which statement is correct?",
+     "o": [
+      "Q = 10 < Kc, so the reaction proceeds forward",
+      "Q = 100 > Kc, so the reaction proceeds forward",
+      "Q = Kc, so the mixture is at equilibrium",
+      "Q = 100 > Kc, so the reaction proceeds backward",
+      "Q = 0.01, so HI decomposes completely"
+     ],
+     "a": 3,
+     "e": "Q = [HI]^2/([H2][I2]) = 1.0^2/(0.10 × 0.10) = 100. Since Q (100) is larger than Kc (50), there is too much product, and HI decomposes until Q falls to 50: the net reaction is backward. Q = 10 forgets to square [HI]. The direction rule is simple: Q > K backward, Q < K forward, Q = K equilibrium.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Equilibrium'"
+    },
+    {
+     "q": "What is the pH of a 1.0 × 10^-8 M aqueous solution of HCl at 298 K?",
+     "o": [
+      "8.0",
+      "7.0",
+      "6.0",
+      "about 6.98",
+      "about 7.02"
+     ],
+     "a": 3,
+     "e": "The acid supplies only 10^-8 M H+, less than the 10^-7 M from water, so water's contribution cannot be ignored. Solving [H+]^2 − 10^-8[H+] − 10^-14 = 0 gives [H+] ≈ 1.05 × 10^-7 M and pH ≈ 6.98 (answer 6.98). A pH of 8 would mean an acid made water basic, which is impossible; 7.0 ignores the acid completely, and 7.02 has the right size but the wrong side of neutral.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Equilibrium'"
+    },
+    {
+     "q": "50 mL of 0.10 M HCl is mixed with 50 mL of 0.08 M NaOH. What is the pH of the resulting solution at 298 K?",
+     "o": [
+      "1.0",
+      "1.3",
+      "2.0",
+      "7.0",
+      "12.0"
+     ],
+     "a": 2,
+     "e": "Moles H+ = 50 × 0.10 = 5.0 mmol; moles OH− = 50 × 0.08 = 4.0 mmol. Excess H+ = 1.0 mmol in a total volume of 100 mL, so [H+] = 0.010 M and pH = 2.0 (answer 2.0). 1.3 forgets that the volumes add to 100 mL (using 50 mL). 1.0 uses the original acid concentration, 7 assumes complete neutralisation, and 12 puts the excess on the wrong side.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Equilibrium'"
+    },
+    {
+     "q": "What is the pH of a 0.010 M NH4Cl solution at 298 K (Kb of NH3 = 1.8 × 10^-5, log 1.8 = 0.255)?",
+     "o": [
+      "about 8.37",
+      "2.0",
+      "about 3.37",
+      "about 5.63",
+      "7.0"
+     ],
+     "a": 3,
+     "e": "NH4Cl is a salt of a weak base and a strong acid, so it hydrolyses to give an acidic solution. pKb = 4.745. pH = 7 − ½pKb − ½ log C = 7 − 2.372 − ½(−2) = 7 − 2.372 + 1 ≈ 5.63 (answer 5.63). 8.37 uses the formula for a basic salt, 2.0 treats NH4Cl as a strong acid, and 7.0 ignores hydrolysis completely.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Equilibrium'"
+    },
+    {
+     "q": "What is the molar solubility of AgCl in 0.10 M NaCl solution at 298 K (Ksp of AgCl = 1.8 × 10^-10)?",
+     "o": [
+      "1.34 × 10^-5 M",
+      "1.8 × 10^-9 M",
+      "1.8 × 10^-10 M",
+      "1.8 × 10^-11 M",
+      "1.34 × 10^-6 M"
+     ],
+     "a": 1,
+     "e": "In 0.10 M Cl−, [Ag+] × 0.10 = 1.8 × 10^-10, because the tiny amount of Cl− from AgCl is negligible. So s = 1.8 × 10^-9 M (answer 1.8 × 10^-9). The value 1.34 × 10^-5 M is the solubility in pure water (√Ksp), which is about 7400 times higher: this is the common ion effect. 1.8 × 10^-11 multiplies by 0.10 instead of dividing.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Equilibrium'"
+    },
+    {
+     "q": "The Ksp of Ag2CrO4 at 298 K is 1.1 × 10^-12. What is its molar solubility in pure water?",
+     "o": [
+      "1.05 × 10^-6 M",
+      "1.0 × 10^-4 M",
+      "5.2 × 10^-7 M",
+      "6.5 × 10^-5 M",
+      "2.75 × 10^-13 M"
+     ],
+     "a": 3,
+     "e": "Ag2CrO4 ⇌ 2Ag+ + CrO4 2−: [Ag+] = 2s, [CrO4 2−] = s, so Ksp = (2s)^2 × s = 4s^3. s = (1.1 × 10^-12/4)^(1/3) = (2.75 × 10^-13)^(1/3) ≈ 6.5 × 10^-5 M (answer 6.5 × 10^-5). 1.05 × 10^-6 treats the salt as AB (√Ksp), and 2.75 × 10^-13 stops before the cube root.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Equilibrium'"
+    },
+    {
+     "q": "Equal volumes of 2.0 × 10^-4 M BaCl2 and 2.0 × 10^-4 M Na2SO4 are mixed at 298 K. Ksp of BaSO4 is 1.1 × 10^-10. Which statement is correct?",
+     "o": [
+      "No precipitate forms because the ionic product is 4.0 × 10^-8 but each ion is below Ksp",
+      "BaSO4 precipitates because the ionic product, 1.0 × 10^-8, exceeds Ksp",
+      "No precipitate forms because the ionic product equals Ksp",
+      "BaSO4 precipitates because the ionic product is 4.0 × 10^-8",
+      "Precipitation cannot be predicted without the volume of each solution"
+     ],
+     "a": 1,
+     "e": "Mixing equal volumes halves each concentration: [Ba2+] = [SO4 2−] = 1.0 × 10^-4 M. Ionic product Q = (1.0 × 10^-4)^2 = 1.0 × 10^-8, which is larger than Ksp = 1.1 × 10^-10, so BaSO4 precipitates. The value 4.0 × 10^-8 forgets the dilution on mixing. Only the ratio of volumes matters, and 'equal volumes' fixes it.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Equilibrium'"
+    },
+    {
+     "q": "A solution is 0.20 M in NH3 and 0.10 M in NH4Cl. What is its pH at 298 K (pKb of NH3 = 4.74, log 2 = 0.30)?",
+     "o": [
+      "9.56",
+      "9.26",
+      "4.44",
+      "8.96",
+      "4.74"
+     ],
+     "a": 0,
+     "e": "For a basic buffer pOH = pKb + log([salt]/[base]) = 4.74 + log(0.10/0.20) = 4.74 − 0.30 = 4.44. pH = 14 − 4.44 = 9.56 (answer 9.56). 4.44 is the pOH, reported by mistake as pH; 9.26 is the pH of an equimolar buffer; 8.96 uses the ratio upside down. More base than salt must make the solution more basic than 9.26.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XI: 'Equilibrium'"
+    },
+    {
+     "q": "A 1.0 L buffer contains 0.10 mol CH3COOH and 0.10 mol CH3COONa (pKa = 4.74). What is the pH after 0.010 mol HCl is added (volume change negligible, log(9/11) = −0.087)?",
+     "o": [
+      "4.65",
+      "4.74",
+      "4.83",
+      "2.00",
+      "3.74"
+     ],
+     "a": 0,
+     "e": "H+ from HCl converts acetate into acetic acid: acetate 0.10 − 0.01 = 0.09 mol, acid 0.10 + 0.01 = 0.11 mol. pH = 4.74 + log(0.09/0.11) = 4.74 − 0.087 ≈ 4.65 (answer 4.65). 4.83 adds the correction with the wrong sign, 4.74 ignores the added acid, and 2.00 treats the HCl as if no buffer were present. A buffer changes pH by only about 0.1 unit here.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XI: 'Equilibrium'"
+    },
+    {
+     "q": "What is the conjugate base of the HPO4 2− ion?",
+     "o": [
+      "H2PO4−",
+      "H3PO4",
+      "HPO4 3−",
+      "PO4 3−",
+      "H2PO4 2−"
+     ],
+     "a": 3,
+     "e": "A conjugate base is formed when an acid loses one proton (H+). Removing H+ from HPO4 2− gives PO4 3−; the charge becomes one unit more negative. H2PO4− is the conjugate acid (one proton added). HPO4 3− and H2PO4 2− have impossible charges for the given formula, and H3PO4 differs by two protons.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XI: 'Equilibrium'"
+    },
+    {
+     "q": "The standard reduction potentials (V) are K+/K −2.93, Mg2+/Mg −2.37, Al3+/Al −1.66, Zn2+/Zn −0.76 and Ag+/Ag +0.80. Which is the strongest reducing agent?",
+     "o": [
+      "Ag",
+      "Zn",
+      "K",
+      "Al",
+      "K+"
+     ],
+     "a": 2,
+     "e": "A strong reducing agent is easily oxidised, which means its reduced form belongs to the couple with the most negative reduction potential. K+/K has E° = −2.93 V, the lowest, so metallic K is the strongest reducing agent. Ag has the most positive potential and is the weakest reducing agent (Ag+ is the best oxidising agent here). K+ is the oxidised form and cannot reduce anything.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Electrochemistry'"
+    },
+    {
+     "q": "What is the potential of a hydrogen electrode in a solution of pH 3 at 298 K, with H2 gas at 1 bar?",
+     "o": [
+      "−0.177 V",
+      "+0.177 V",
+      "0 V",
+      "−0.059 V",
+      "−0.354 V"
+     ],
+     "a": 0,
+     "e": "For 2H+ + 2e− → H2, E = 0 − (0.059/2) log(p(H2)/[H+]^2) = −0.059 pH. At pH 3, E = −0.059 × 3 = −0.177 V (answer −0.177). Zero applies only at pH 0 (the SHE). The positive value has the sign reversed, −0.059 V ignores the pH factor, and −0.354 V uses 0.118 per pH unit.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Electrochemistry'"
+    },
+    {
+     "q": "What is the emf at 298 K of the concentration cell Cu | Cu2+ (0.010 M) || Cu2+ (0.10 M) | Cu?",
+     "o": [
+      "0.059 V",
+      "0 V",
+      "0.118 V",
+      "−0.0295 V",
+      "0.0295 V"
+     ],
+     "a": 4,
+     "e": "In a concentration cell E° = 0. The cell reaction transfers Cu2+ from the concentrated to the dilute side, with n = 2: E = (0.059/2) log(0.10/0.010) = 0.0295 × 1 = 0.0295 V (answer 0.0295). 0.059 V forgets n = 2; 0 V forgets that the concentrations differ; the negative value inverts the ratio. A working concentration cell always has a positive emf.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Electrochemistry'"
+    },
+    {
+     "q": "A one-electron cell reaction has E°cell = 0.59 V at 298 K. What is its equilibrium constant?",
+     "o": [
+      "1 × 10^20",
+      "1 × 10^5",
+      "10",
+      "1 × 10^-10",
+      "1 × 10^10"
+     ],
+     "a": 4,
+     "e": "log K = nE°cell/0.059 = 1 × 0.59/0.059 = 10, so K = 10^10 (answer 10^10). 10^20 would apply for n = 2, and 10^5 halves the exponent. A positive E°cell always gives K > 1, so 10^-10 is impossible. This relation follows from ΔG° = −nFE° = −2.303RT log K.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Electrochemistry'"
+    },
+    {
+     "q": "The conductivity of a 0.020 M KCl solution at 298 K is 2.77 × 10^-3 S cm^-1. What is its molar conductivity?",
+     "o": [
+      "0.1385 S cm^2 mol^-1",
+      "138.5 S cm^2 mol^-1",
+      "5.54 × 10^-5 S cm^2 mol^-1",
+      "13.85 S cm^2 mol^-1",
+      "277 S cm^2 mol^-1"
+     ],
+     "a": 1,
+     "e": "Λm = κ × 1000/C = 2.77 × 10^-3 × 1000/0.020 = 2.77/0.020 = 138.5 S cm^2 mol^-1 (answer 138.5). The factor 1000 converts litres to cm^3 when C is in mol L^-1. 0.1385 forgets the 1000, 5.54 × 10^-5 multiplies by C, 13.85 misplaces the decimal, and 277 divides by 0.010.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Electrochemistry'"
+    },
+    {
+     "q": "The molar conductivity of 0.0010 M acetic acid is 39.05 S cm^2 mol^-1 and its limiting molar conductivity is 390.5 S cm^2 mol^-1. What is the dissociation constant Ka?",
+     "o": [
+      "1.0 × 10^-5",
+      "1.0 × 10^-4",
+      "1.11 × 10^-5",
+      "1.11 × 10^-4",
+      "0.10"
+     ],
+     "a": 2,
+     "e": "α = Λm/Λ°m = 39.05/390.5 = 0.10. Ka = Cα^2/(1 − α) = 0.0010 × 0.010/0.90 = 1.11 × 10^-5 (answer 1.11 × 10^-5). The approximation Ka = Cα^2 gives 1.0 × 10^-5, which is not accurate enough when α is as large as 10%. 0.10 is α itself; the ×10 options misplace C.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Electrochemistry'"
+    },
+    {
+     "q": "Given limiting molar conductivities (S cm^2 mol^-1): CH3COONa 91.0, HCl 425.9, NaCl 126.4. What is Λ°m of CH3COOH?",
+     "o": [
+      "643.3",
+      "461.3",
+      "390.5",
+      "209.5",
+      "517.3"
+     ],
+     "a": 2,
+     "e": "Kohlrausch's law: Λ°(CH3COOH) = Λ°(CH3COONa) + Λ°(HCl) − Λ°(NaCl) = 91.0 + 425.9 − 126.4 = 390.5 S cm^2 mol^-1 (answer 390.5). The combination removes the Na+ and Cl− contributions and leaves H+ + CH3COO−. 643.3 adds all three, and 517.3 subtracts CH3COONa instead of NaCl. Λ° of a weak electrolyte cannot be found by extrapolation.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Electrochemistry'"
+    },
+    {
+     "q": "An aqueous solution of NaCl is electrolysed using platinum electrodes. Which products are formed at the cathode and the anode respectively?",
+     "o": [
+      "Na at the cathode and Cl2 at the anode",
+      "H2 at the cathode and O2 at the anode only",
+      "Na at the cathode and O2 at the anode",
+      "O2 at the cathode and H2 at the anode",
+      "H2 at the cathode and Cl2 at the anode"
+     ],
+     "a": 4,
+     "e": "At the cathode water (E° = −0.83 V) is reduced far more easily than Na+ (E° = −2.71 V), so H2 forms and OH− accumulates. At the anode O2 evolution is thermodynamically favoured, but its large overpotential makes Cl− oxidation faster in concentrated NaCl, so Cl2 is liberated. Sodium metal forms only in electrolysis of molten NaCl. Oxidation never occurs at the cathode.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Electrochemistry'"
+    },
+    {
+     "q": "How much charge is needed to deposit 9.0 g of aluminium from molten Al2O3 dissolved in cryolite (Al = 27, F = 96500 C mol^-1)?",
+     "o": [
+      "96500 C",
+      "32167 C",
+      "289500 C",
+      "193000 C",
+      "48250 C"
+     ],
+     "a": 0,
+     "e": "Al3+ + 3e− → Al. Moles of Al = 9.0/27 = 1/3 mol, so electrons needed = 3 × 1/3 = 1 mol = 1 F = 96500 C (answer 96500). 32167 C forgets the factor 3, 289500 C uses 1 mol of Al instead of 1/3, and 193000 C assumes a 2+ ion. Always write the electrode half-reaction first to get n.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Electrochemistry'"
+    },
+    {
+     "q": "Iron sheets are coated with zinc (galvanising). Why does the iron stay protected even when the zinc coating is scratched?",
+     "o": [
+      "Zinc has a more positive reduction potential and forms a barrier only",
+      "Zinc reduces Fe3+ back to Fe in rust",
+      "Zinc has a more negative reduction potential than iron, so it is oxidised preferentially and acts as a sacrificial anode",
+      "Zinc makes iron a cathode by raising its reduction potential permanently",
+      "Zinc reacts with oxygen to form ZnO, which is a conductor"
+     ],
+     "a": 2,
+     "e": "E°(Zn2+/Zn) = −0.76 V is lower than E°(Fe2+/Fe) = −0.44 V, so in a galvanic couple zinc becomes the anode and corrodes instead of iron (cathodic protection). A pure barrier would fail at the scratch. Tin plating, by contrast, is only a barrier: once scratched, the iron corrodes faster because tin is the cathode. Zinc does not change iron's own potential.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Electrochemistry'"
+    },
+    {
+     "q": "For the cell reaction Cu(s) + 2Ag+(aq) → Cu2+(aq) + 2Ag(s), E°(Ag+/Ag) = +0.80 V and E°(Cu2+/Cu) = +0.34 V. What is ΔG° (F = 96500 C mol^-1)?",
+     "o": [
+      "−44.4 kJ mol^-1",
+      "−88.8 kJ mol^-1",
+      "−220.0 kJ mol^-1",
+      "+88.8 kJ mol^-1",
+      "−177.6 kJ mol^-1"
+     ],
+     "a": 1,
+     "e": "E°cell = E°cathode − E°anode = 0.80 − 0.34 = 0.46 V. Two electrons are transferred, so ΔG° = −nFE° = −2 × 96500 × 0.46 J = −88780 J ≈ −88.8 kJ mol^-1 (answer −88.8). −44.4 uses n = 1; −220.0 adds the potentials (1.14 V); −177.6 multiplies E°(Ag) by 2, a common mistake, since E° is intensive and is never multiplied by coefficients.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Electrochemistry'"
+    },
+    {
+     "q": "What are the units of the rate constant of a second-order reaction?",
+     "o": [
+      "s^-1",
+      "mol L^-1 s^-1",
+      "L^2 mol^-2 s^-1",
+      "mol^-1 s^-1",
+      "L mol^-1 s^-1"
+     ],
+     "a": 4,
+     "e": "Units of k = (mol L^-1)^(1−n) s^-1. For n = 2 this is (mol L^-1)^-1 s^-1 = L mol^-1 s^-1. s^-1 belongs to first order, mol L^-1 s^-1 to zero order and L^2 mol^-2 s^-1 to third order. mol^-1 s^-1 omits the volume term. You can also deduce the order from the units of k, a common reverse question.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Chemical Kinetics'"
+    },
+    {
+     "q": "A zero-order reaction has k = 0.020 mol L^-1 s^-1 and an initial reactant concentration of 0.40 mol L^-1. What is its half-life?",
+     "o": [
+      "20 s",
+      "10 s",
+      "34.7 s",
+      "5 s",
+      "0.025 s"
+     ],
+     "a": 1,
+     "e": "For zero order [A] = [A]0 − kt, so t1/2 = [A]0/(2k) = 0.40/(2 × 0.020) = 10 s (answer 10). 20 s is the time for complete reaction ([A]0/k), 34.7 s applies the first-order formula 0.693/k, and 5 s halves again. Unlike first order, the zero-order half-life is proportional to the initial concentration.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Chemical Kinetics'"
+    },
+    {
+     "q": "A first-order reaction is 75% complete in 60 min. How long will it take to be 87.5% complete?",
+     "o": [
+      "80 min",
+      "120 min",
+      "70 min",
+      "105 min",
+      "90 min"
+     ],
+     "a": 4,
+     "e": "75% completion means 25% remains, which is two half-lives, so t1/2 = 30 min. 87.5% completion leaves 12.5% = 1/8, which takes three half-lives = 90 min (answer 90). 120 min assumes four half-lives, and 80 min or 70 min assume proportional (zero-order) behaviour. Use half-life counting whenever the remaining fraction is a power of ½.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Chemical Kinetics'"
+    },
+    {
+     "q": "For the reaction A + B → products, initial rates at 298 K were: [A] = 0.1, [B] = 0.1 M, rate 2.0 × 10^-3; [A] = 0.2, [B] = 0.1 M, rate 8.0 × 10^-3; [A] = 0.1, [B] = 0.2 M, rate 2.0 × 10^-3 mol L^-1 s^-1. By what factor does the rate change if both concentrations are tripled?",
+     "o": [
+      "9",
+      "27",
+      "3",
+      "6",
+      "1"
+     ],
+     "a": 0,
+     "e": "Doubling [A] with [B] fixed multiplies the rate by 4 = 2^2, so the order in A is 2. Doubling [B] with [A] fixed leaves the rate unchanged, so the order in B is 0. Rate = k[A]^2. Tripling both multiplies the rate by 3^2 × 3^0 = 9 (answer 9). 27 assumes the order in B is 1, 6 adds factors, and 3 assumes first order. Order comes from data, not stoichiometry.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Chemical Kinetics'"
+    },
+    {
+     "q": "The rate constant of a reaction triples when the temperature rises from 300 K to 320 K. What is the activation energy (R = 8.314 J K^-1 mol^-1, log 3 = 0.477)?",
+     "o": [
+      "about 53.6 kJ mol^-1",
+      "about 43.9 kJ mol^-1",
+      "about 19.0 kJ mol^-1",
+      "about 4.39 kJ mol^-1",
+      "about 87.7 kJ mol^-1"
+     ],
+     "a": 1,
+     "e": "log(k2/k1) = Ea/(2.303R) × (T2 − T1)/(T1T2). Ea = 2.303 × 8.314 × 0.477 × (300 × 320)/20 = 2.303 × 8.314 × 0.477 × 4800 ≈ 43850 J ≈ 43.9 kJ mol^-1 (answer 43.9). 53.6 kJ is the value for doubling over 10 K, 19.0 kJ omits 2.303, and 87.7 kJ doubles the result. Keep the temperatures in kelvin.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Chemical Kinetics'"
+    },
+    {
+     "q": "Which statement about a catalyst in a reversible reaction is correct?",
+     "o": [
+      "It increases the equilibrium constant",
+      "It makes ΔG of the reaction more negative",
+      "It lowers only the activation energy of the forward reaction",
+      "It lowers the activation energy of the forward and backward reactions by the same amount",
+      "It changes the enthalpy of reaction"
+     ],
+     "a": 3,
+     "e": "A catalyst provides an alternative pathway with a lower energy barrier. Because the reactant and product energies are unchanged, the barrier falls equally in both directions, so both rates rise by the same factor and the equilibrium constant, ΔG and ΔH remain unchanged. The only effect is that equilibrium is reached sooner. Lowering only the forward barrier would violate thermodynamics.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Chemical Kinetics'"
+    },
+    {
+     "q": "Which of the following reactions is an example of a pseudo-first-order reaction?",
+     "o": [
+      "Radioactive decay of 14C",
+      "Acid-catalysed hydrolysis of ethyl acetate in a large excess of water",
+      "Decomposition of NH3 on a hot platinum surface at high pressure",
+      "Reaction of H2 with Cl2 in sunlight",
+      "Thermal decomposition of N2O5"
+     ],
+     "a": 1,
+     "e": "In the hydrolysis CH3COOC2H5 + H2O → CH3COOH + C2H5OH (H+ catalysed), water is present in such large excess that its concentration stays practically constant, so the observed rate depends only on the ester: rate = k'[ester]. Radioactive decay and N2O5 decomposition are truly first order; NH3 on hot Pt at high pressure is zero order; H2 + Cl2 is a photochemical chain.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Chemical Kinetics'"
+    },
+    {
+     "q": "A catalyst lowers the activation energy of a reaction by 20 kJ mol^-1 at 300 K without changing the pre-exponential factor. By roughly what factor does the rate constant increase (R = 8.314 J K^-1 mol^-1)?",
+     "o": [
+      "about 8",
+      "about 20",
+      "about 3.0 × 10^8",
+      "about 1.1 × 10^2",
+      "about 3.0 × 10^3"
+     ],
+     "a": 4,
+     "e": "k_cat/k = e^(ΔEa/RT) = e^(20000/(8.314 × 300)) = e^8.02 ≈ 3.0 × 10^3 (answer 3.0 × 10^3). The value 8 is the exponent itself, not e^8; 20 simply repeats the energy number; 1.1 × 10^2 uses 10^(8.02/4) by mistake. Since the factor is exponential in ΔEa, even a modest decrease in barrier speeds a reaction enormously.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Chemical Kinetics'"
+    },
+    {
+     "q": "A plot of ln k against 1/T for a reaction is a straight line with slope −6000 K. What is the activation energy (R = 8.314 J K^-1 mol^-1)?",
+     "o": [
+      "about 21.7 kJ mol^-1",
+      "about 6.0 kJ mol^-1",
+      "about 115 kJ mol^-1",
+      "about 0.72 kJ mol^-1",
+      "about 49.9 kJ mol^-1"
+     ],
+     "a": 4,
+     "e": "From ln k = ln A − Ea/RT, the slope of ln k against 1/T is −Ea/R. So Ea = 6000 × 8.314 = 49884 J ≈ 49.9 kJ mol^-1 (answer 49.9). 115 kJ multiplies by 2.303, which is correct only for a log10 plot; 21.7 kJ divides by 2.303; 6.0 kJ ignores R. Note carefully whether the graph uses ln or log.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Chemical Kinetics'"
+    }
+   ]
+  },
+  {
+   "id": "uin_chem_inorganic",
+   "title": "Inorganic Chemistry: Periodicity, Blocks and Complexes",
+   "minutes": 10,
+   "summary": [
+    [
+     "Periodic trends",
+     "Across a period atomic radius decreases and ionisation enthalpy, electronegativity and non-metallic character increase because effective nuclear charge rises; down a group the reverse happens. Exceptions matter: first ionisation enthalpy of Be > B and N > O (stable 2s^2 and half-filled 2p^3), and chlorine has a more negative electron gain enthalpy than fluorine because the small 2p shell of F is crowded. Among isoelectronic ions, radius decreases as nuclear charge increases."
+    ],
+    [
+     "s-block elements",
+     "Alkali metals (ns^1) are strong reducing agents; lithium is the strongest in water because Li+ has the highest hydration enthalpy. Flame colours: Li crimson red, Na golden yellow, K lilac (violet), Ca brick red, Sr crimson, Ba apple green. Lithium shows a diagonal relationship with magnesium and beryllium with aluminium. Solubility of alkaline earth sulphates decreases and that of hydroxides increases down the group."
+    ],
+    [
+     "p-block: groups 13 to 15",
+     "The inert pair effect makes the lower oxidation state more stable down groups 13 to 15 (Tl+, Pb2+, Bi3+). Diborane has two 3-centre-2-electron B–H–B bridges. Al2O3 is amphoteric. Nitrogen forms pπ–pπ multiple bonds; NH3 is the most basic group 15 hydride. Oxoacids of phosphorus: basicity equals the number of P–OH groups (H3PO4 3, H3PO3 2, H3PO2 1); P–H bonds make H3PO3 and H3PO2 reducing agents."
+    ],
+    [
+     "p-block: groups 16 to 18",
+     "Acid strength of hydrides increases down group 16 (H2O < H2S < H2Se < H2Te) and group 17 (HF < HCl < HBr < HI), while thermal stability decreases. HF has the highest boiling point of the hydrogen halides because of hydrogen bonding. Fluorine is the strongest oxidising agent. Interhalogens and xenon fluorides follow VSEPR: XeF2 linear, XeF4 square planar, XeF6 distorted octahedral."
+    ],
+    [
+     "d-block (transition) elements",
+     "Transition metals show variable oxidation states, coloured ions (d–d transitions), paramagnetism, catalytic activity and complex formation. Spin-only magnetic moment μ = √(n(n + 2)) BM. Ions with d^0 or d^10 configurations (Sc3+, Ti4+, Cu+, Zn2+) are colourless. Mn shows the most oxidation states in the 3d series (+2 to +7). KMnO4 and K2Cr2O7 are important oxidising agents; dichromate (orange) and chromate (yellow) interconvert with pH."
+    ],
+    [
+     "f-block elements",
+     "Lanthanoids show mainly the +3 oxidation state; Ce4+ is an oxidant and Eu2+ a reductant. Lanthanoid contraction, the steady decrease in size from La to Lu caused by poor shielding by 4f electrons, makes Zr and Hf almost the same size and lowers the basicity of Ln(OH)3 along the series. Actinoids show a wider range of oxidation states and a larger contraction, because 5f electrons shield even less effectively."
+    ],
+    [
+     "Coordination compounds",
+     "Werner's theory distinguishes primary (ionisable) and secondary (coordination) valencies. Name the cation first, ligands alphabetically, then the metal with its oxidation state; anionic complexes end in -ate. Isomerism: ionisation, linkage, hydrate, coordination, geometrical and optical. VBT: inner orbital d2sp3 (low spin) versus outer orbital sp3d2 (high spin). In CFT strong-field ligands (CO, CN−, en, NH3) cause pairing; CFSE of octahedral complexes is (−0.4x + 0.6y)Δo."
+    ],
+    [
+     "Qualitative analysis ideas",
+     "Cations are separated by group reagents: dilute HCl (group I: Pb2+, Ag+, Hg2^2+), H2S in dilute HCl (group II), NH4OH with NH4Cl (group III), H2S in ammoniacal medium (group IV), (NH4)2CO3 (group V). The brown ring test for nitrate forms [Fe(H2O)5(NO)]2+ with iron in the +1 state. Prussian blue confirms Fe3+, and borax bead and flame tests are dry tests for metal ions."
+    ]
+   ],
+   "mustKnow": [
+    "First ionisation enthalpy, period 2: Li < B < Be < C < O < N < F < Ne.",
+    "Electron gain enthalpy is most negative for Cl, not F.",
+    "Isoelectronic ions: N3− > O2− > F− > Na+ > Mg2+ > Al3+ (radius).",
+    "Inert pair effect: Tl+, Pb2+, Bi3+ more stable than Tl3+, Pb4+, Bi5+.",
+    "Basicity of oxoacids of P: H3PO4 = 3, H3PO3 = 2, H3PO2 = 1.",
+    "Spin-only μ = √(n(n + 2)) BM: 1 → 1.73, 2 → 2.83, 3 → 3.87, 4 → 4.90, 5 → 5.92.",
+    "Acidified KMnO4: Mn +7 → +2 (5 e−); acidified K2Cr2O7: 2Cr +6 → +3 (6 e−).",
+    "Lanthanoid contraction: Zr and Hf have almost identical radii and are hard to separate.",
+    "Spectrochemical series (NCERT): I− < Br− < SCN− < Cl− < S2− < F− < OH− < C2O4^2− < H2O < NCS− < EDTA4− < NH3 < en < CN− < CO.",
+    "[M(AA)2X2] octahedral complexes have 3 stereoisomers: trans plus a pair of cis enantiomers."
+   ],
+   "haps": [
+    {
+     "f": "Why is Cl's electron gain enthalpy more negative than F's?",
+     "b": "F is small; strong electron–electron repulsion in its compact 2p shell.",
+     "hot": true
+    },
+    {
+     "f": "Basicity of H3PO3?",
+     "b": "2: only two P–OH groups; the third H is bonded to P."
+    },
+    {
+     "f": "Spin-only μ of Fe2+ (high spin)?",
+     "b": "d6, 4 unpaired: √24 = 4.90 BM."
+    },
+    {
+     "f": "Moles of Fe2+ oxidised by 1 mol of acidified KMnO4?",
+     "b": "5 (Mn +7 to +2 gains 5 electrons).",
+     "hot": true
+    },
+    {
+     "f": "[NiCl4]2− versus [Ni(CN)4]2−?",
+     "b": "sp3 tetrahedral, paramagnetic versus dsp2 square planar, diamagnetic."
+    },
+    {
+     "f": "Oxidation state of Fe in the brown ring complex?",
+     "b": "+1 in [Fe(H2O)5(NO)]2+ (NO bound as NO+)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which element has the most negative electron gain enthalpy?",
+     "o": [
+      "Bromine",
+      "Fluorine",
+      "Chlorine",
+      "Sulphur",
+      "Oxygen"
+     ],
+     "a": 2,
+     "e": "Electron gain enthalpy generally becomes more negative across a period and less negative down a group, which would suggest fluorine. However, fluorine is very small, and the incoming electron is strongly repelled by the electrons already present in its compact 2p subshell. Chlorine's larger 3p subshell accommodates the electron more easily, so Cl has the most negative value of all elements. O and S are less negative than the halogens.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following atoms has the largest atomic radius?",
+     "o": [
+      "Si",
+      "Al",
+      "Mg",
+      "Na",
+      "Cl"
+     ],
+     "a": 3,
+     "e": "All five elements are in period 3. Moving from left to right the number of shells stays the same but the nuclear charge and effective nuclear charge increase, pulling the electrons closer, so atomic radius decreases from sodium to chlorine. Sodium, the first element of the period, therefore has the largest radius. Noble gases are usually excluded from such comparisons because their radii are van der Waals radii.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following oxides is amphoteric?",
+     "o": [
+      "P4O10",
+      "MgO",
+      "SO3",
+      "Na2O",
+      "Al2O3"
+     ],
+     "a": 4,
+     "e": "An amphoteric oxide reacts with both acids and bases. Al2O3 dissolves in HCl to form AlCl3 and in NaOH to form sodium aluminate (Na[Al(OH)4]). Across period 3 the oxides change from basic (Na2O, MgO) through amphoteric (Al2O3) to acidic (SiO2, P4O10, SO3, Cl2O7). Other common amphoteric oxides are ZnO, BeO, PbO and SnO2, which also appear often in NEET and JEE questions.",
+     "l": 1
+    },
+    {
+     "q": "Which alkali metal ion has the highest hydration enthalpy?",
+     "o": [
+      "Cs+",
+      "Li+",
+      "Na+",
+      "K+",
+      "Rb+"
+     ],
+     "a": 1,
+     "e": "Hydration enthalpy depends on charge density. Li+ is the smallest alkali metal ion, so it attracts water molecules most strongly and has the highest (most negative) hydration enthalpy. This is why lithium, despite having the highest ionisation enthalpy, is the strongest reducing agent in aqueous solution. Because Li+ is heavily hydrated, it moves most slowly in water and has the lowest ionic mobility of the group.",
+     "l": 1
+    },
+    {
+     "q": "What colour does potassium impart to a non-luminous flame?",
+     "o": [
+      "Golden yellow",
+      "Lilac (violet)",
+      "Crimson red",
+      "Brick red",
+      "Apple green"
+     ],
+     "a": 1,
+     "e": "In the flame, electrons of the metal are excited to higher levels and emit visible light when they return. Potassium gives a lilac or violet flame. Sodium gives golden yellow, lithium and strontium crimson red, barium apple green and calcium brick red. Beryllium and magnesium give no flame colour because their electrons are held too strongly to be excited by the flame energy.",
+     "l": 1
+    },
+    {
+     "q": "Which oxidation state of thallium is the most stable?",
+     "o": [
+      "+1",
+      "+3",
+      "−3",
+      "+4",
+      "+2"
+     ],
+     "a": 0,
+     "e": "Down group 13 the ns^2 electrons become increasingly reluctant to take part in bonding (inert pair effect), because of poor shielding by d and f electrons. As a result, thallium is more stable in the +1 state than in the group oxidation state +3; Tl3+ is a good oxidising agent. Boron and aluminium are stable in +3. The same effect makes Pb2+ more stable than Pb4+ and Bi3+ more stable than Bi5+.",
+     "l": 1
+    },
+    {
+     "q": "What is the shape of the XeF4 molecule?",
+     "o": [
+      "Tetrahedral",
+      "Octahedral",
+      "Square planar",
+      "See-saw",
+      "Square pyramidal"
+     ],
+     "a": 2,
+     "e": "Xenon has 8 valence electrons; four bond with fluorine atoms and four remain as two lone pairs. The six electron pairs give sp3d2 hybridisation and octahedral electron geometry. The two lone pairs occupy opposite (trans) positions to minimise repulsion, leaving the four fluorine atoms in a square plane. Tetrahedral and see-saw shapes belong to molecules with four bonds and zero or one lone pair, such as CH4 and SF4.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following ions is colourless in aqueous solution?",
+     "o": [
+      "Zn2+",
+      "Fe3+",
+      "Ni2+",
+      "Cu2+",
+      "Ti3+"
+     ],
+     "a": 0,
+     "e": "Colour in transition metal ions arises from d–d transitions, which need a partly filled d subshell. Zn2+ has the configuration 3d10, so no d–d transition is possible and its salts are white or colourless. Cu2+ (3d9) is blue, Fe3+ (3d5) is yellow, Ti3+ (3d1) is purple and Ni2+ (3d8) is green. Sc3+ (3d0) and Cu+ (3d10) are other colourless examples.",
+     "l": 1
+    },
+    {
+     "q": "What is the coordination number of cobalt in [Co(en)3]3+ (en = ethane-1,2-diamine)?",
+     "o": [
+      "2",
+      "9",
+      "4",
+      "3",
+      "6"
+     ],
+     "a": 4,
+     "e": "Ethane-1,2-diamine is a bidentate ligand: each molecule binds the metal through two nitrogen atoms. Three en ligands therefore provide 3 × 2 = 6 donor atoms, so the coordination number is 6 and the complex is octahedral. The value 3 counts ligands instead of donor atoms, and 9 assumes three donor atoms per ligand. Coordination number counts sigma bonds from donor atoms to the central atom.",
+     "l": 1
+    },
+    {
+     "q": "What is the IUPAC name of K4[Fe(CN)6]?",
+     "o": [
+      "Potassium ferrocyanide(VI)",
+      "Potassium hexacyanidoferrate(II)",
+      "Potassium hexacyanidoferrate(III)",
+      "Tetrapotassium hexacyanoiron(IV)",
+      "Potassium hexacyanidoiron(II)"
+     ],
+     "a": 1,
+     "e": "Four K+ ions balance a 4− complex ion. With six CN− ligands, iron must be +2 (x − 6 = −4). Since the complex is an anion, the metal name takes the suffix -ate and the Latin root, giving ferrate. The 2004 IUPAC recommendations name the CN− ligand cyanido. So the name is potassium hexacyanidoferrate(II). 'Iron' is used only in cationic or neutral complexes, and +3 is the oxidation state in K3[Fe(CN)6].",
+     "l": 1
+    },
+    {
+     "q": "In the classical scheme of cation analysis, which group reagent precipitates group II cations such as Cu2+ and Pb2+?",
+     "o": [
+      "NH4OH in the presence of NH4Cl",
+      "(NH4)2CO3 in the presence of NH4OH",
+      "H2S gas in the presence of dilute HCl",
+      "H2S in ammoniacal medium",
+      "Dilute HCl alone"
+     ],
+     "a": 2,
+     "e": "Group II cations (for example Cu2+, Pb2+, Cd2+, Bi3+, As3+, Sn2+) form sulphides with very low Ksp. In acidic medium H+ suppresses the ionisation of H2S by the common ion effect, so the sulphide ion concentration stays low and only these least soluble sulphides precipitate. Dilute HCl alone precipitates group I chlorides, NH4OH/NH4Cl gives group III hydroxides, ammoniacal H2S gives group IV sulphides, and (NH4)2CO3 gives group V carbonates.",
+     "l": 1
+    },
+    {
+     "q": "What is the most common oxidation state shown by the lanthanoids?",
+     "o": [
+      "+3",
+      "+2",
+      "+6",
+      "+1",
+      "+4"
+     ],
+     "a": 0,
+     "e": "All lanthanoids show the +3 state, the one that is most stable for nearly every member of the series. Some also show +2 or +4 when this gives an empty, half-filled or completely filled 4f subshell: Ce4+ (4f0) is a good oxidising agent, while Eu2+ (4f7) and Yb2+ (4f14) are reducing agents. +1 and +6 are not typical of lanthanoids; actinoids show a wider range of states, up to +7.",
+     "l": 1
+    },
+    {
+     "q": "Which is the correct order of first ionisation enthalpy for the period 2 elements Be, B, C, N and O?",
+     "o": [
+      "Be < B < C < O < N",
+      "B < C < Be < O < N",
+      "B < Be < C < N < O",
+      "Be < B < C < N < O",
+      "B < Be < C < O < N"
+     ],
+     "a": 4,
+     "e": "Ionisation enthalpy generally increases across a period, with two exceptions. Boron is lower than beryllium because its electron is removed from a 2p orbital, which is higher in energy than the filled 2s of beryllium. Oxygen is lower than nitrogen because removing one electron from a paired 2p orbital relieves repulsion, while nitrogen has a stable half-filled 2p^3. Hence B < Be < C < O < N.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following isoelectronic ions has the largest radius?",
+     "o": [
+      "Al3+",
+      "F−",
+      "N3−",
+      "Mg2+",
+      "O2−"
+     ],
+     "a": 2,
+     "e": "All five ions have 10 electrons (the neon configuration). In an isoelectronic series the radius depends only on nuclear charge: the fewer protons, the weaker the pull on the same number of electrons and the larger the ion. Nitrogen has 7 protons, the smallest number here, so N3− is the largest. The order is N3− > O2− > F− > Na+ > Mg2+ > Al3+, and Al3+ (13 protons) is the smallest.",
+     "l": 2
+    },
+    {
+     "q": "What is the basicity of phosphorous acid, H3PO3?",
+     "o": [
+      "1",
+      "4",
+      "3",
+      "2",
+      "0"
+     ],
+     "a": 3,
+     "e": "Basicity equals the number of ionisable hydrogen atoms, which are those attached to oxygen in P–OH groups. H3PO3 has the structure HPO(OH)2: one hydrogen is bonded directly to phosphorus and does not ionise. Therefore it is dibasic, with basicity 2, and forms salts such as Na2HPO3. The P–H bond also makes H3PO3 a reducing agent. H3PO4 has basicity 3 and H3PO2 (hypophosphorous acid) has 1.",
+     "l": 2
+    },
+    {
+     "q": "Which hydrogen halide has the highest boiling point?",
+     "o": [
+      "HF",
+      "HBr",
+      "All have the same boiling point",
+      "HI",
+      "HCl"
+     ],
+     "a": 0,
+     "e": "Boiling points of HCl, HBr and HI increase with molar mass because van der Waals forces grow stronger. HF is an exception: fluorine is small and highly electronegative, so HF molecules are strongly associated through hydrogen bonds, and HF boils at about 293 K, far above HCl. The order is HF > HI > HBr > HCl. In contrast, acid strength in water increases from HF (weak) to HI (strongest).",
+     "l": 2
+    },
+    {
+     "q": "What is the spin-only magnetic moment of the Fe2+ ion in a high-spin complex (Fe, Z = 26)?",
+     "o": [
+      "3.87 BM",
+      "2.83 BM",
+      "1.73 BM",
+      "5.92 BM",
+      "4.90 BM"
+     ],
+     "a": 4,
+     "e": "Fe is [Ar] 3d6 4s2, so Fe2+ is 3d6. In a high-spin arrangement, five electrons occupy the five d orbitals singly and the sixth pairs, leaving 4 unpaired electrons. μ = √(n(n + 2)) = √(4 × 6) = √24 ≈ 4.90 BM. 5.92 BM corresponds to 5 unpaired electrons (Fe3+ or Mn2+), 3.87 BM to 3, 2.83 BM to 2 and 1.73 BM to 1 unpaired electron.",
+     "l": 2
+    },
+    {
+     "q": "How many moles of Fe2+ ions are oxidised to Fe3+ by one mole of KMnO4 in acidic medium?",
+     "o": [
+      "2",
+      "1",
+      "6",
+      "3",
+      "5"
+     ],
+     "a": 4,
+     "e": "In acidic medium MnO4− is reduced to Mn2+: the oxidation state of manganese falls from +7 to +2, a gain of 5 electrons. Each Fe2+ loses one electron when it becomes Fe3+. Electron balance gives MnO4− + 5Fe2+ + 8H+ → Mn2+ + 5Fe3+ + 4H2O, so one mole of permanganate oxidises 5 mol of Fe2+. One mole of dichromate, gaining 6 electrons, oxidises 6 mol of Fe2+.",
+     "l": 2
+    },
+    {
+     "q": "An orange solution of potassium dichromate turns yellow on adding NaOH. What is the reason?",
+     "o": [
+      "Dichromate decomposes to give oxygen gas",
+      "Dichromate is converted into chromate, with no change in the oxidation state of chromium",
+      "Chromium is reduced from +6 to +3",
+      "Chromium is oxidised from +6 to +7",
+      "Chromium(VI) oxide precipitates"
+     ],
+     "a": 1,
+     "e": "Dichromate and chromate are in a pH-dependent equilibrium: Cr2O7^2− + 2OH− ⇌ 2CrO4^2− + H2O. Adding base shifts it towards yellow chromate, and adding acid shifts it back to orange dichromate. Chromium is +6 in both ions, so this is not a redox change. Reduction to Cr3+ would give a green solution, and chromium does not show +7. No gas is evolved in this acid–base interconversion.",
+     "l": 2
+    },
+    {
+     "q": "Which description of the complex ion [CoF6]3− is correct according to valence bond theory?",
+     "o": [
+      "d2sp3 hybridised, inner orbital, diamagnetic",
+      "dsp2 hybridised, square planar, diamagnetic",
+      "sp3d2 hybridised, outer orbital, paramagnetic with 4 unpaired electrons",
+      "sp3d2 hybridised, outer orbital, diamagnetic",
+      "sp3 hybridised, tetrahedral, paramagnetic"
+     ],
+     "a": 2,
+     "e": "Co3+ is 3d6. F− is a weak-field ligand and does not force pairing, so the 3d electrons stay as 4 unpaired electrons and the metal uses its 4s, 4p and 4d orbitals: sp3d2, an outer-orbital, high-spin octahedral complex that is paramagnetic. In [Co(NH3)6]3+ the stronger ammine ligands cause pairing, giving d2sp3, an inner-orbital diamagnetic complex. Tetrahedral and square planar options do not suit six ligands.",
+     "l": 2
+    },
+    {
+     "q": "[Co(NH3)5Br]SO4 and [Co(NH3)5SO4]Br are examples of which type of isomerism?",
+     "o": [
+      "Coordination isomerism",
+      "Hydrate isomerism",
+      "Linkage isomerism",
+      "Optical isomerism",
+      "Ionisation isomerism"
+     ],
+     "a": 4,
+     "e": "Ionisation isomers have the same formula but exchange a ligand inside the coordination sphere with a counter-ion outside it, so they give different ions in solution. The first compound releases SO4^2− (white precipitate with BaCl2), and the second releases Br− (pale yellow precipitate with AgNO3). Linkage isomerism needs an ambidentate ligand such as NO2−/ONO−, hydrate isomerism involves water, and coordination isomerism needs two complex ions.",
+     "l": 2
+    },
+    {
+     "q": "An aqueous solution of 1 mol of [Co(NH3)5Cl]Cl2 is treated with excess AgNO3. How many moles of AgCl precipitate?",
+     "o": [
+      "3",
+      "5",
+      "0",
+      "2",
+      "1"
+     ],
+     "a": 3,
+     "e": "Only chloride ions outside the coordination sphere (the primary valency in Werner's terms) are free in solution. [Co(NH3)5Cl]Cl2 ionises as [Co(NH3)5Cl]2+ + 2Cl−; the chloride bonded to cobalt is not released. So 2 mol of AgCl precipitate per mole of complex. Three would be expected for [Co(NH3)6]Cl3 and one for [Co(NH3)4Cl2]Cl. The solution also contains three ions, which affects its molar conductivity.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following is the strongest-field ligand in the spectrochemical series?",
+     "o": [
+      "H2O",
+      "CO",
+      "Cl−",
+      "F−",
+      "NH3"
+     ],
+     "a": 1,
+     "e": "The spectrochemical series arranges ligands by the size of the crystal field splitting they cause. Halides are weak-field ligands (I− < Br− < Cl− < F−), water is intermediate, and NH3 is stronger. CO lies at the top of the series because, besides donating a lone pair, it accepts electron density from the metal into its empty π* orbitals (synergic bonding), which greatly increases Δo. Strong-field ligands give low-spin complexes.",
+     "l": 2
+    },
+    {
+     "q": "Which element of the 3d series shows the largest number of oxidation states?",
+     "o": [
+      "Copper",
+      "Scandium",
+      "Manganese",
+      "Zinc",
+      "Titanium"
+     ],
+     "a": 2,
+     "e": "The number of oxidation states depends on how many 4s and 3d electrons can be used for bonding. Manganese (3d5 4s2) can use all seven, showing every state from +2 to +7 (as in MnO4−). Elements at the ends of the series show few states: scandium is almost always +3 and zinc +2, because Zn has a full 3d10 subshell. Copper shows +1 and +2, and titanium +2, +3 and +4.",
+     "l": 2
+    },
+    {
+     "q": "How many stereoisomers (geometrical and optical) does the octahedral complex ion [Co(en)2Cl2]+ have?",
+     "o": [
+      "3",
+      "4",
+      "1",
+      "2",
+      "6"
+     ],
+     "a": 0,
+     "e": "The two chloride ligands can be trans or cis. The trans isomer has a mirror plane and is optically inactive. In the cis isomer the two chelating en rings make the ion chiral, so it exists as a pair of non-superimposable mirror images (d and l). Total stereoisomers = 1 trans + 2 cis enantiomers = 3. The answer 2 counts only geometrical isomers. This pattern holds for any [M(AA)2X2] complex.",
+     "l": 3
+    },
+    {
+     "q": "What is the spin-only magnetic moment of the complex ion [Fe(CN)6]3−?",
+     "o": [
+      "0 BM",
+      "2.83 BM",
+      "4.90 BM",
+      "1.73 BM",
+      "5.92 BM"
+     ],
+     "a": 3,
+     "e": "Iron is +3 here (x − 6 = −3), so the ion is 3d5. CN− is a strong-field ligand: the crystal field splitting is larger than the pairing energy, so all five electrons go into the t2g set as t2g^5, leaving 1 unpaired electron. μ = √(1 × 3) = √3 ≈ 1.73 BM. 5.92 BM would be correct for high-spin d5, such as [FeF6]3−. A value of 0 BM fits [Fe(CN)6]4− (low-spin d6).",
+     "l": 3
+    },
+    {
+     "q": "How many P–O–P linkages are present in a molecule of P4O10?",
+     "o": [
+      "12",
+      "5",
+      "6",
+      "4",
+      "10"
+     ],
+     "a": 2,
+     "e": "P4O10 is built on a P4 tetrahedron in which each of the six P–P edges is bridged by an oxygen atom, giving 6 P–O–P linkages. In addition, each phosphorus atom carries one terminal P=O oxygen, accounting for the remaining 4 oxygen atoms (6 + 4 = 10). P4O6 has the same 6 bridging oxygens but no terminal ones. The answer 4 counts terminal oxygens, and 10 and 12 count all oxygen atoms or all P–O bonds wrongly.",
+     "l": 3
+    },
+    {
+     "q": "What is the average oxidation state of sulphur in sodium tetrathionate, Na2S4O6?",
+     "o": [
+      "+6",
+      "+4",
+      "+3.5",
+      "+2.5",
+      "+2"
+     ],
+     "a": 3,
+     "e": "Let the average oxidation state of S be x: 2(+1) + 4x + 6(−2) = 0, so 4x = 10 and x = +2.5. The fractional value is an average: structurally, the two terminal sulphur atoms are +5 and the two central (S–S bonded) sulphur atoms are 0, and (5 + 5 + 0 + 0)/4 = 2.5. Tetrathionate forms when thiosulphate (S average +2) is oxidised by iodine, the basis of iodometric titrations.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following oxoanions of chlorine cannot undergo disproportionation?",
+     "o": [
+      "ClO4−",
+      "ClO3−",
+      "ClO2−",
+      "ClO−",
+      "All of them can disproportionate"
+     ],
+     "a": 0,
+     "e": "Disproportionation requires an element in an intermediate oxidation state, so that it can be both oxidised and reduced. In ClO4− chlorine is +7, its highest possible oxidation state; it can only be reduced, never oxidised, so perchlorate cannot disproportionate. ClO− (+1), ClO2− (+3) and ClO3− (+5) are intermediate states; for example, 3ClO− → 2Cl− + ClO3− on heating. Hence the statement that all can disproportionate is false.",
+     "l": 3
+    },
+    {
+     "q": "How many three-centre two-electron (3c–2e) bonds are present in a molecule of diborane, B2H6?",
+     "o": [
+      "2",
+      "0",
+      "4",
+      "6",
+      "1"
+     ],
+     "a": 0,
+     "e": "Diborane is electron deficient: it has only 12 valence electrons. Four terminal hydrogens form ordinary two-centre two-electron B–H bonds that lie in one plane. The remaining two hydrogens bridge the boron atoms above and below this plane; each B–H–B bridge holds one electron pair shared over three atoms, a 3c–2e (banana) bond. So there are 2 such bonds. Each boron is roughly sp3 hybridised.",
+     "l": 3
+    },
+    {
+     "q": "Which statement about [NiCl4]2− and [Ni(CN)4]2− is correct?",
+     "o": [
+      "Both are tetrahedral and paramagnetic",
+      "[NiCl4]2− is square planar and [Ni(CN)4]2− is tetrahedral",
+      "[NiCl4]2− is tetrahedral and paramagnetic, while [Ni(CN)4]2− is square planar and diamagnetic",
+      "[Ni(CN)4]2− has two unpaired electrons",
+      "Both are square planar and diamagnetic"
+     ],
+     "a": 2,
+     "e": "Both contain Ni2+ (3d8). Cl− is a weak-field ligand, so the two unpaired 3d electrons remain; nickel uses 4s and 4p orbitals (sp3), giving a tetrahedral paramagnetic complex with μ ≈ 2.83 BM. CN− is a strong-field ligand that pairs the electrons, freeing one 3d orbital; dsp2 hybridisation gives a square planar diamagnetic complex. So the two complexes differ in geometry and in magnetism.",
+     "l": 3
+    },
+    {
+     "q": "What is the crystal field stabilisation energy (ignoring pairing energy) of a low-spin d6 ion in an octahedral field?",
+     "o": [
+      "−2.0 Δo",
+      "−2.4 Δo",
+      "−1.6 Δo",
+      "−0.4 Δo",
+      "0"
+     ],
+     "a": 1,
+     "e": "In an octahedral field each t2g electron contributes −0.4 Δo and each eg electron +0.6 Δo. Low-spin d6 is t2g^6 eg^0, so CFSE = 6 × (−0.4 Δo) = −2.4 Δo (if pairing energy is included, add 2P for the two extra electron pairs compared with the free ion). High-spin d6 (t2g^4 eg^2) gives 4(−0.4) + 2(0.6) = −0.4 Δo. Zero CFSE applies to high-spin d5 and to d0 and d10 ions.",
+     "l": 3
+    },
+    {
+     "q": "In the brown ring test for nitrate ions, what is the oxidation state of iron in the brown complex [Fe(H2O)5(NO)]2+?",
+     "o": [
+      "0",
+      "+3",
+      "+4",
+      "+2",
+      "+1"
+     ],
+     "a": 4,
+     "e": "In the brown ring test, Fe2+ reduces nitrate to NO, which then binds to iron. In the complex NO is treated as the nitrosonium ion NO+, so with five neutral water ligands: x + 1 = +2, giving x = +1 for iron. This is the value given in NCERT. The answer +2 forgets the charge on NO+, and +3 confuses iron here with the Fe3+ formed during the reduction of nitrate.",
+     "l": 3
+    },
+    {
+     "q": "Consider the statements: I. Zr and Hf have nearly the same atomic radii. II. Basicity of Ln(OH)3 increases from La(OH)3 to Lu(OH)3. III. The actinoid contraction is greater from element to element than the lanthanoid contraction. Which are correct?",
+     "o": [
+      "I and II only",
+      "I only",
+      "I, II and III",
+      "I and III only",
+      "II and III only"
+     ],
+     "a": 3,
+     "e": "I is correct: lanthanoid contraction cancels the expected increase in size from the 4d to the 5d series, so Zr and Hf have almost identical radii and similar chemistry. II is wrong: as the Ln3+ ion becomes smaller, its covalent character increases and Ln(OH)3 becomes less basic from La to Lu. III is correct: 5f electrons shield the nuclear charge even more poorly than 4f electrons, so the contraction per element is larger in the actinoids.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uin_chem_coordination_dblock",
+   "title": "Coordination Compounds and d- and f-Block Elements",
+   "minutes": 14,
+   "kaynak": "NTA JEE (Main) Chemistry syllabus: d- and f-Block Elements; Co-ordination Compounds. NEET-UG (NMC) Chemistry syllabus. NCERT Chemistry Class XII.",
+   "summary": [
+    [
+     "Werner's theory",
+     "A metal shows a primary valency (ionisable, equal to the oxidation state, satisfied by anions) and a secondary valency (non-ionisable, equal to the coordination number, directed in space). Ligands inside the square bracket are not precipitated by AgNO3, so the number of moles of AgCl and the molar conductivity reveal the formula: CoCl3·6NH3 gives 3 AgCl, CoCl3·5NH3 gives 2, CoCl3·4NH3 gives 1."
+    ],
+    [
+     "Ligands and coordination number",
+     "Ligands are unidentate (NH3, H2O, Cl−), bidentate (en, ox2−) or polydentate (EDTA4−, hexadentate). Chelating ligands form rings and give extra stability (chelate effect). Ambidentate ligands bind through two different atoms: NO2− (N or O), SCN− (S or N), CN−. Coordination number = number of donor atoms bonded to the metal."
+    ],
+    [
+     "IUPAC nomenclature",
+     "Cation first, then anion. Inside the sphere ligands are listed alphabetically (ignoring di-, tri-, bis-), then the metal with its oxidation state in Roman numerals. Anionic ligands end in -ido (chlorido, cyanido, hydroxido), neutral ligands keep names except aqua, ammine, carbonyl, nitrosyl. In anionic complexes the metal takes -ate: ferrate, cuprate, argentate, aurate, plumbate, stannate."
+    ],
+    [
+     "Isomerism",
+     "Structural: ionisation, linkage, coordination and solvate (hydrate) isomerism. Stereo: geometrical (cis/trans in square planar Ma2b2 and octahedral Ma4b2; fac/mer in Ma3b3) and optical (non-superimposable mirror images, e.g. [Co(en)3]3+ and cis-[Co(en)2Cl2]+). Tetrahedral complexes do not show geometrical isomerism."
+    ],
+    [
+     "Valence bond theory",
+     "Inner-orbital d2sp3 complexes (strong-field ligands, pairing) versus outer-orbital sp3d2 complexes (weak-field ligands). Four-coordinate: dsp2 square planar ([Ni(CN)4]2−, diamagnetic) or sp3 tetrahedral ([NiCl4]2−, [Ni(CO)4]). VBT explains magnetism but not colour, nor the strength of ligands quantitatively."
+    ],
+    [
+     "Crystal field theory",
+     "In an octahedral field d orbitals split into t2g (lower, −0.4Δo each electron) and eg (higher, +0.6Δo). In a tetrahedral field the order reverses and Δt ≈ 4/9 Δo, so tetrahedral complexes are almost always high spin. If Δo > P (pairing energy), electrons pair in t2g (low spin). Colour comes from d–d transitions; the observed colour is the complement of the absorbed light."
+    ],
+    [
+     "Spectrochemical series and bonding in carbonyls",
+     "I− < Br− < SCN− < Cl− < S2− < F− < OH− < C2O4 2− < H2O < NCS− < edta4− < NH3 < en < CN− < CO. Metal carbonyls have σ donation from CO to the metal and π back-donation from filled metal d orbitals into empty π* of CO (synergic bonding): the M–C bond strengthens and the C–O bond weakens."
+    ],
+    [
+     "General features of the d-block",
+     "Partly filled d orbitals give variable oxidation states, coloured ions, paramagnetism, complex formation, catalytic activity, interstitial compounds and alloys. Mn shows the widest range (+2 to +7). Zn, Cd and Hg (d10 in atom and common ions) are not regarded as typical transition elements. Spin-only magnetic moment μ = √(n(n + 2)) BM."
+    ],
+    [
+     "KMnO4 and K2Cr2O7",
+     "In acid MnO4− gains 5 electrons (→ Mn2+), in neutral or faintly alkaline medium 3 electrons (→ MnO2). Cr2O7 2− gains 6 electrons per ion (→ 2Cr3+). Dichromate ⇌ chromate depends on pH (orange in acid, yellow in base). Manganate MnO4 2− disproportionates in acid into MnO4− and MnO2."
+    ],
+    [
+     "Lanthanoids and actinoids",
+     "Lanthanoid contraction is the steady decrease in atomic and ionic radii from La to Lu, caused by poor shielding by 4f electrons; consequences include Zr ≈ Hf in size and decreasing basicity of Ln(OH)3. The common state is +3; Ce4+ is an oxidant, Eu2+ and Yb2+ are reductants. Actinoids show more oxidation states (5f, 6d, 7s similar in energy), are radioactive and contract more from element to element."
+    ]
+   ],
+   "mustKnow": [
+    "Primary valency = oxidation state (ionisable); secondary valency = coordination number.",
+    "Moles of AgCl precipitated = number of Cl− outside the square bracket.",
+    "Ambidentate: NO2−, SCN−, CN−; EDTA4− is hexadentate.",
+    "Ligands named alphabetically; anionic complexes end in -ate (ferrate, cuprate, argentate).",
+    "Ma3b3 shows fac/mer; [M(AA)3] is optically active; tetrahedral complexes show no geometrical isomerism.",
+    "Octahedral: t2g −0.4Δo, eg +0.6Δo; tetrahedral Δt = 4/9 Δo.",
+    "Strong-field ligands (CN−, CO, en, NH3 with Co3+) give low-spin inner-orbital complexes.",
+    "μ = √(n(n + 2)) BM: 1 → 1.73, 2 → 2.83, 3 → 3.87, 4 → 4.90, 5 → 5.92.",
+    "Synergic bonding: M–C stronger, C–O weaker in metal carbonyls.",
+    "KMnO4: 5e− in acid, 3e− in neutral/weakly alkaline; K2Cr2O7: 6e− per formula unit.",
+    "Lanthanoid contraction: poor 4f shielding; Zr ≈ Hf; basicity La(OH)3 > Lu(OH)3.",
+    "Ce4+ oxidising; Eu2+, Yb2+ reducing; Mn2+ (d5) and Fe3+ (d5) extra stable."
+   ],
+   "haps": [
+    {
+     "f": "Moles of AgCl from 1 mol CoCl3·4NH3 with excess AgNO3?",
+     "b": "1 mol: the formula is [Co(NH3)4Cl2]Cl.",
+     "hot": true
+    },
+    {
+     "f": "Spin-only moment of [Mn(CN)6]3−?",
+     "b": "Mn3+ d4, low spin t2g4: 2 unpaired, √8 = 2.83 BM.",
+     "hot": true
+    },
+    {
+     "f": "Isomers of [Co(NH3)3Cl3]?",
+     "b": "Two geometrical isomers, fac and mer; neither is optically active."
+    },
+    {
+     "f": "CFSE of high-spin d4 octahedral?",
+     "b": "t2g3 eg1: 3(−0.4) + 1(0.6) = −0.6Δo."
+    },
+    {
+     "f": "Why does CO lower the C–O stretching frequency on binding to a metal?",
+     "b": "Back-donation of metal d electrons into CO π* weakens the C–O bond."
+    },
+    {
+     "f": "Moles of KMnO4 to oxidise 1 mol C2O4 2− in acid?",
+     "b": "2/5 = 0.4 mol (Mn gains 5 e−; oxalate loses 2 e−)."
+    },
+    {
+     "f": "Cause of lanthanoid contraction?",
+     "b": "Imperfect shielding of one 4f electron by another as nuclear charge rises."
+    },
+    {
+     "f": "Why is E°(Mn3+/Mn2+) so positive?",
+     "b": "Mn2+ is d5, extra stable, so Mn3+ is readily reduced to it."
+    }
+   ],
+   "questions": [
+    {
+     "q": "According to Werner's theory, what are the primary and secondary valencies of cobalt in [Co(NH3)5Cl]Cl2?",
+     "o": [
+      "Primary 2, secondary 6",
+      "Primary 6, secondary 3",
+      "Primary 3, secondary 5",
+      "Primary 3, secondary 6",
+      "Primary 2, secondary 5"
+     ],
+     "a": 3,
+     "e": "The primary valency is the oxidation state: x + 5(0) + (−1) = +2 for the complex ion, and the complex carries +2 balanced by two Cl−, so x = +3. The secondary valency is the coordination number: five NH3 and one Cl− inside the bracket give 6. 'Primary 2' confuses the charge of the complex ion with the oxidation state, and 'secondary 5' forgets the coordinated chloride.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "One mole of the compound CoCl3·4NH3 (a cobalt(III) complex with coordination number 6) is treated with excess AgNO3 solution. How many moles of AgCl are precipitated?",
+     "o": [
+      "3",
+      "1",
+      "2",
+      "0",
+      "4"
+     ],
+     "a": 1,
+     "e": "Coordination number 6 requires six ligands: four NH3 and two Cl− inside the sphere, so the formula is [Co(NH3)4Cl2]Cl. Only the one chloride outside the bracket is ionisable and precipitates as AgCl: 1 mol (answer 1). Three moles would require all Cl− to be ionic ([Co(NH3)6]Cl3 type), and two would be correct for CoCl3·5NH3. Coordinated chloride is not precipitated.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "Equimolar aqueous solutions of the following are prepared. Which one has the highest molar conductivity?",
+     "o": [
+      "[Co(NH3)6]Cl3",
+      "[Co(NH3)5Cl]Cl2",
+      "K4[Fe(CN)6]",
+      "[Pt(NH3)4]Cl2",
+      "[Co(NH3)3Cl3]"
+     ],
+     "a": 2,
+     "e": "Molar conductivity increases with the number of ions produced per formula unit. K4[Fe(CN)6] gives 4K+ + [Fe(CN)6]4− = 5 ions; [Co(NH3)6]Cl3 gives 4 ions; [Co(NH3)5Cl]Cl2 and [Pt(NH3)4]Cl2 give 3 ions; [Co(NH3)3Cl3] is a non-electrolyte. Both total ion count and ionic charges are highest for the hexacyanidoferrate(II).",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "Which of the following is an ambidentate ligand?",
+     "o": [
+      "NH3",
+      "H2O",
+      "en",
+      "NO2−",
+      "C2O4 2−"
+     ],
+     "a": 3,
+     "e": "An ambidentate ligand has two different donor atoms but uses only one at a time: NO2− binds through N (nitrito-N) or through O (nitrito-O). SCN− and CN− are other examples. NH3 and H2O are unidentate with a single donor atom; en (ethane-1,2-diamine) and oxalate are bidentate, binding through both donor atoms simultaneously, which makes them chelating, not ambidentate.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "What is the coordination number of iron in the complex ion [Fe(C2O4)3]3−?",
+     "o": [
+      "6",
+      "3",
+      "4",
+      "9",
+      "2"
+     ],
+     "a": 0,
+     "e": "Each oxalate ion is a bidentate ligand, binding through two oxygen atoms. Three oxalates therefore supply 3 × 2 = 6 donor atoms (answer 6) and the complex is octahedral. The value 3 counts ligands rather than donor atoms, which is the usual trap with chelating ligands. 9 counts all three charges or atoms incorrectly; 4 and 2 have no basis in this formula.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "What is the oxidation state of chromium in the complex ion [Cr(H2O)4Cl2]+?",
+     "o": [
+      "+1",
+      "+2",
+      "+4",
+      "+6",
+      "+3"
+     ],
+     "a": 4,
+     "e": "Water is neutral and each chloride is −1. Let the oxidation state be x: x + 4(0) + 2(−1) = +1, so x = +3 (answer +3). The value +1 simply copies the charge of the ion, and +2 ignores one chloride. +6 is the oxidation state of Cr in dichromate, not in this aqua complex. Always add the ligand charges and equate the sum to the overall charge of the complex ion.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "What is the IUPAC name of [Co(NH3)4(H2O)Cl]Cl2?",
+     "o": [
+      "Tetraamminechloridoaquacobalt(III) chloride",
+      "Aquatetraamminechloridocobalt(II) chloride",
+      "Tetraammineaquachloridocobaltate(III) chloride",
+      "Tetraammineaquachloridocobalt(III) chloride",
+      "Tetraammineaquachlorocobalt(II) dichloride"
+     ],
+     "a": 3,
+     "e": "Ligands are listed alphabetically ignoring prefixes: ammine (a-m) before aqua (a-q) before chlorido (c). Oxidation state: x + 0 + 0 − 1 = +2 for the ion, which is balanced by 2Cl−, so x = +3. The cation keeps the name cobalt, not cobaltate (used only for anionic complexes). The 2013 IUPAC form uses 'chlorido', and the counter-ion is simply 'chloride'.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "What is the formula of potassium tetrahydroxidozincate(II)?",
+     "o": [
+      "K[Zn(OH)4]",
+      "K2[Zn(OH)4]",
+      "K2[Zn(OH)2]",
+      "K4[Zn(OH)4]",
+      "[Zn(OH)4]K"
+     ],
+     "a": 1,
+     "e": "Zn is +2 and four OH− ligands contribute −4, so the complex ion is [Zn(OH)4]2−. Two K+ ions balance the charge: K2[Zn(OH)4]. K[Zn(OH)4] would need Zn(III), K4[Zn(OH)4] would need Zn(0), and K2[Zn(OH)2] has only two hydroxido ligands, contradicting 'tetra'. The suffix -ate tells you the complex is an anion.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "What is the IUPAC name of the square planar complex [Pt(NH3)2Cl(NO2)], in which the nitrite ligand binds through nitrogen?",
+     "o": [
+      "Diamminechloridonitrito-N-platinum(II)",
+      "Diamminenitrito-N-chloridoplatinum(II)",
+      "Diamminechloridonitrito-O-platinum(II)",
+      "Chloridodiamminenitrito-N-platinate(II)",
+      "Diamminechloridonitrito-N-platinum(IV)"
+     ],
+     "a": 0,
+     "e": "Alphabetical order: ammine (a), chlorido (c), nitrito-N (n). Oxidation state: x + 0 − 1 − 1 = 0, so Pt is +2. The complex is neutral, so the metal keeps its name 'platinum'; '-ate' is used only for anionic complexes. 'nitrito-O' would describe O-bonded ONO−. Writing nitrito before chlorido breaks the alphabetical rule.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "In the IUPAC name of an anionic complex of silver, such as [Ag(CN)2]−, how is the metal named?",
+     "o": [
+      "Silverate",
+      "Argentium",
+      "Argentate",
+      "Silver",
+      "Argentide"
+     ],
+     "a": 2,
+     "e": "For anionic complexes the Latin root of certain metals is used with the suffix -ate: Fe ferrate, Cu cuprate, Ag argentate, Au aurate, Pb plumbate, Sn stannate. So [Ag(CN)2]− is dicyanidoargentate(I). 'Silver' is used only in cationic or neutral complexes; 'silverate' is not used; 'argentium' and 'argentide' are not IUPAC forms.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "How many geometrical isomers are possible for the octahedral complex [Co(NH3)3Cl3]?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "0"
+     ],
+     "a": 1,
+     "e": "For Ma3b3 there are two arrangements: facial (fac), where the three identical ligands occupy one face of the octahedron, and meridional (mer), where they lie in a plane containing the metal. Hence 2 geometrical isomers (answer 2). Neither has a non-superimposable mirror image, so there are no optical isomers. 3 or 4 confuse Ma3b3 with Ma2b2c2-type complexes.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "How many stereoisomers does the complex ion [Co(ox)3]3− (ox = oxalate) have?",
+     "o": [
+      "1",
+      "3",
+      "2",
+      "4",
+      "0"
+     ],
+     "a": 2,
+     "e": "In [M(AA)3] the three bidentate ligands wrap around the metal like a three-bladed propeller, which can be left-handed (Λ) or right-handed (Δ). These two forms are non-superimposable mirror images, i.e. a pair of enantiomers (answer 2). There is no geometrical isomerism because all ligands are identical. Saying 1 misses optical activity, the key point of this complex type.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "[Co(NH3)5(NO2)]Cl2 and [Co(NH3)5(ONO)]Cl2 are examples of which type of isomerism?",
+     "o": [
+      "Ionisation isomerism",
+      "Coordination isomerism",
+      "Geometrical isomerism",
+      "Hydrate isomerism",
+      "Linkage isomerism"
+     ],
+     "a": 4,
+     "e": "The two compounds differ only in which atom of the ambidentate nitrite ligand is bonded to cobalt: N in the nitrito-N complex (yellow-brown) and O in the nitrito-O complex (red). That is linkage isomerism. Ionisation isomers exchange a ligand with a counter-ion, coordination isomers exchange ligands between cationic and anionic complex ions, and geometrical isomers differ in spatial arrangement.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "[Co(NH3)6][Cr(CN)6] and [Cr(NH3)6][Co(CN)6] are related as which type of isomers?",
+     "o": [
+      "Linkage isomers",
+      "Ionisation isomers",
+      "Optical isomers",
+      "Solvate isomers",
+      "Coordination isomers"
+     ],
+     "a": 4,
+     "e": "Both salts consist of a complex cation and a complex anion, and the ligands are interchanged between the two metal centres. This is coordination isomerism. Linkage isomerism needs an ambidentate ligand changing its donor atom; ionisation isomerism exchanges a ligand with a simple counter-ion; solvate isomerism involves solvent molecules inside and outside the sphere; optical isomers are mirror images.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "Which of the following complexes is optically active?",
+     "o": [
+      "cis-[CrCl2(ox)2]3−",
+      "trans-[CrCl2(ox)2]3−",
+      "[Pt(NH3)2Cl2]",
+      "[Co(NH3)3Cl3]",
+      "[Zn(NH3)2Cl2]"
+     ],
+     "a": 0,
+     "e": "The cis isomer of an [M(AA)2b2] complex has no plane of symmetry and exists as two non-superimposable mirror images, so it is optically active. The trans isomer has a mirror plane containing the two oxalates and is achiral. Square planar [Pt(NH3)2Cl2] and tetrahedral [Zn(NH3)2Cl2] lie in or have symmetry planes, and fac/mer [Co(NH3)3Cl3] both contain mirror planes.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "[Cr(H2O)6]Cl3 (violet) and [Cr(H2O)5Cl]Cl2·H2O (grey-green) are examples of which isomerism?",
+     "o": [
+      "Solvate (hydrate) isomerism",
+      "Linkage isomerism",
+      "Coordination isomerism",
+      "Geometrical isomerism",
+      "Optical isomerism"
+     ],
+     "a": 0,
+     "e": "The two compounds have the same composition, CrCl3·6H2O, but differ in whether water is a ligand or water of crystallisation; this is solvate isomerism, called hydrate isomerism when the solvent is water. A related ionisation effect also changes the number of free Cl− ions (3 versus 2), which can be shown by AgNO3. No ambidentate ligand or second complex ion is involved.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "What are the hybridisation, shape and magnetic behaviour of [Ni(CO)4]?",
+     "o": [
+      "dsp2, square planar, diamagnetic",
+      "sp3, tetrahedral, paramagnetic",
+      "dsp2, square planar, paramagnetic",
+      "sp3, tetrahedral, diamagnetic",
+      "sp3d2, octahedral, diamagnetic"
+     ],
+     "a": 3,
+     "e": "Ni in [Ni(CO)4] is in the 0 oxidation state (3d8 4s2). The strong-field CO ligands push the 4s electrons into 3d, giving 3d10 with no unpaired electrons; the empty 4s and 4p orbitals form sp3 hybrids: tetrahedral and diamagnetic. dsp2 requires an empty 3d orbital, which is available only for Ni2+ (d8), as in [Ni(CN)4]2−.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "According to valence bond theory, how is [Co(NH3)6]3+ described?",
+     "o": [
+      "Outer-orbital sp3d2 complex, paramagnetic with 4 unpaired electrons",
+      "Inner-orbital d2sp3 complex, paramagnetic with 4 unpaired electrons",
+      "Outer-orbital sp3d2 complex, diamagnetic",
+      "sp3 tetrahedral complex, diamagnetic",
+      "Inner-orbital d2sp3 complex, diamagnetic"
+     ],
+     "a": 4,
+     "e": "Co3+ is 3d6. With NH3, the six d electrons pair up in three 3d orbitals, leaving two 3d orbitals empty for d2sp3 hybridisation with 4s and 4p: an inner-orbital, low-spin, diamagnetic octahedral complex. The outer-orbital, high-spin description with 4 unpaired electrons fits [CoF6]3−, where F− is a weak-field ligand. Six ligands rule out sp3.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "What is the spin-only magnetic moment of the low-spin complex ion [Mn(CN)6]3−?",
+     "o": [
+      "4.90 BM",
+      "1.73 BM",
+      "3.87 BM",
+      "2.83 BM",
+      "0 BM"
+     ],
+     "a": 3,
+     "e": "Mn3+ is 3d4. Cyanide is a strong-field ligand, so all four electrons enter t2g (t2g4): one t2g orbital holds a pair and the other two hold one electron each, leaving 2 unpaired electrons. μ = √(2 × 4) = √8 ≈ 2.83 BM (answer 2.83). 4.90 BM is the high-spin d4 value (4 unpaired), as with weak-field ligands; 3.87 BM corresponds to Cr3+ (3 unpaired).",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "What is the spin-only magnetic moment of [Cr(NH3)6]3+?",
+     "o": [
+      "3.87 BM",
+      "2.83 BM",
+      "4.90 BM",
+      "1.73 BM",
+      "5.92 BM"
+     ],
+     "a": 0,
+     "e": "Cr3+ is 3d3. Whatever the ligand, three electrons occupy the three t2g orbitals singly, giving 3 unpaired electrons (two 3d orbitals remain free for d2sp3 hybridisation). μ = √(3 × 5) = √15 ≈ 3.87 BM (answer 3.87). 2.83 BM and 4.90 BM correspond to 2 and 4 unpaired electrons, and 5.92 BM to a d5 high-spin ion such as Mn2+ or Fe3+.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "Which statement about [Ni(H2O)6]2+ is correct according to valence bond theory?",
+     "o": [
+      "It is an inner-orbital d2sp3 complex and is diamagnetic",
+      "It is a square planar dsp2 complex",
+      "It is an inner-orbital d2sp3 complex with two unpaired electrons",
+      "It is tetrahedral and diamagnetic",
+      "It is an outer-orbital sp3d2 complex with two unpaired electrons"
+     ],
+     "a": 4,
+     "e": "Ni2+ is 3d8. In an octahedral complex only one 3d orbital could be emptied by pairing, but d2sp3 needs two; therefore Ni2+ always uses 4s, 4p and 4d orbitals (sp3d2), an outer-orbital complex. Eight d electrons in five orbitals leave 2 unpaired, so it is paramagnetic (green colour, μ ≈ 2.83 BM). dsp2 square planar applies to [Ni(CN)4]2−.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "In an octahedral crystal field, which set of d orbitals is raised in energy relative to the barycentre?",
+     "o": [
+      "t2g: dxy, dyz and dxz",
+      "dxy and dz2",
+      "All five orbitals equally",
+      "eg: dx2−y2 and dz2",
+      "dxz and dyz only"
+     ],
+     "a": 3,
+     "e": "In an octahedral complex the ligands approach along the x, y and z axes. The dx2−y2 and dz2 orbitals point directly at them and are repelled more strongly; they form the eg set, raised by +0.6Δo. The dxy, dyz and dxz orbitals point between the axes and form the lower t2g set (−0.4Δo). In a tetrahedral field this order is reversed.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "What is the crystal field stabilisation energy of a high-spin d4 ion in an octahedral field?",
+     "o": [
+      "−1.6Δo",
+      "−0.6Δo",
+      "−1.2Δo",
+      "0",
+      "−0.4Δo"
+     ],
+     "a": 1,
+     "e": "High spin means Δo < P, so the fourth electron enters eg rather than pairing: t2g3 eg1. CFSE = 3(−0.4Δo) + 1(+0.6Δo) = −1.2Δo + 0.6Δo = −0.6Δo (answer −0.6Δo). The low-spin configuration t2g4 would give −1.6Δo (plus one pairing energy); −1.2Δo counts only the t2g electrons; zero applies to d0, d5 high spin and d10.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "Which relation between the crystal field splittings of tetrahedral (Δt) and octahedral (Δo) complexes with the same metal, ligands and metal–ligand distance is correct?",
+     "o": [
+      "Δt ≈ (4/9)Δo",
+      "Δt ≈ (9/4)Δo",
+      "Δt = Δo",
+      "Δt ≈ 2Δo",
+      "Δt ≈ (1/2)Δo exactly"
+     ],
+     "a": 0,
+     "e": "With only four ligands, none of which points directly at any d orbital, the tetrahedral splitting is smaller: Δt ≈ 4/9 Δo. Because Δt is usually smaller than the pairing energy, tetrahedral complexes are almost always high spin. Δt > Δo is impossible under the same conditions, and ½Δo is only a rough mental estimate, not the theoretical ratio.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "What is the origin of the violet colour of [Ti(H2O)6]3+ in aqueous solution?",
+     "o": [
+      "Charge transfer from water to Ti3+",
+      "Emission of light by the d electron returning to t2g",
+      "Promotion of the single d electron from t2g to eg by absorption of visible light",
+      "Presence of unpaired electrons, which are coloured",
+      "Transition of an electron from 3d to 4s"
+     ],
+     "a": 2,
+     "e": "Ti3+ is d1 (t2g1). It absorbs light of energy Δo (in the blue-green region, around 500 nm), promoting the electron to eg; the transmitted complementary colour appears violet. This d–d transition is the CFT explanation of colour. Colour is seen in transmission, not emission; unpaired electrons explain magnetism, not colour; and charge transfer is not the main cause here.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "The crystal field splitting Δo of [Ti(H2O)6]3+ corresponds to 20300 cm^-1. At approximately what wavelength does the complex absorb most strongly?",
+     "o": [
+      "about 203 nm",
+      "about 4930 nm",
+      "about 49.3 nm",
+      "about 300 nm",
+      "about 493 nm"
+     ],
+     "a": 4,
+     "e": "Wavelength is the reciprocal of wave number: λ = 1/20300 cm = 4.93 × 10^-5 cm = 4.93 × 10^-7 m ≈ 493 nm (answer 493). This lies in the visible blue-green region, consistent with the violet colour observed. 4930 nm and 49.3 nm misplace the conversion from cm to nm (1 cm = 10^7 nm), and 203 nm simply divides the wave number by 100.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "Which of the following cobalt(III) complexes absorbs light of the shortest wavelength?",
+     "o": [
+      "[CoF6]3−",
+      "[Co(H2O)6]3+",
+      "[Co(NH3)6]3+",
+      "[Co(CN)6]3−",
+      "[Co(en)3]3+"
+     ],
+     "a": 3,
+     "e": "Shortest wavelength means highest energy, i.e. the largest Δo. In the spectrochemical series F− < H2O < NH3 < en < CN−, so the cyanido complex has the largest splitting and absorbs at the shortest wavelength. [CoF6]3− has the smallest splitting (it is even high spin) and absorbs at the longest wavelength. The metal is the same, so the ligand alone decides.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "What is the effective atomic number (EAN) of iron in [Fe(CN)6]4− (Fe, Z = 26)?",
+     "o": [
+      "36",
+      "38",
+      "35",
+      "32",
+      "26"
+     ],
+     "a": 0,
+     "e": "EAN = Z − oxidation state + 2 × coordination number. Fe is +2 here: 26 − 2 + 2 × 6 = 36 (answer 36). This equals the atomic number of krypton, which is why this complex is very stable. 35 uses Fe(III), 38 forgets to subtract the oxidation state, and 32 counts only one electron per ligand. In [Fe(CN)6]3− the EAN is 35.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "Which statement about bonding in metal carbonyls such as [Cr(CO)6] is correct?",
+     "o": [
+      "π back-donation from filled metal d orbitals into empty π* orbitals of CO strengthens the M–C bond and weakens the C–O bond",
+      "CO donates electrons from its π* orbitals to the metal",
+      "The C–O bond becomes stronger because the metal donates into σ orbitals of CO",
+      "Only ionic interaction holds CO to the metal",
+      "Back-donation increases the C–O stretching frequency"
+     ],
+     "a": 0,
+     "e": "CO donates a lone pair from carbon into an empty metal orbital (σ bond), and the metal returns electron density from filled d orbitals into the empty antibonding π* orbitals of CO (π bond). Each effect reinforces the other (synergic bonding). Electrons in π* lower the C–O bond order, so the C–O bond lengthens and its stretching frequency falls, not rises.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "For which purpose is cis-[Pt(NH3)2Cl2] (cisplatin) mainly used?",
+     "o": [
+      "Estimation of hardness of water",
+      "Hydrogenation of alkenes",
+      "Treatment of certain cancers",
+      "Extraction of gold",
+      "Photographic developing"
+     ],
+     "a": 2,
+     "e": "Cisplatin binds to DNA in cancer cells and inhibits their division, so it is used as an anticancer drug. Hardness of water is estimated by titration with EDTA; hydrogenation of alkenes uses Wilkinson's catalyst, [RhCl(PPh3)3]; gold and silver are extracted as cyanido complexes; and photographic fixing dissolves AgBr as a thiosulphato complex. Only the cis isomer is biologically active.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'Coordination Compounds'"
+    },
+    {
+     "q": "Why are zinc, cadmium and mercury not regarded as typical transition elements?",
+     "o": [
+      "They do not form any complexes",
+      "They have completely filled d orbitals (d10) both in the ground state and in their common oxidation states",
+      "They have no electrons in d orbitals",
+      "They are liquids at room temperature",
+      "They show oxidation states higher than +4"
+     ],
+     "a": 1,
+     "e": "A transition element has an incompletely filled d subshell in the atom or in a common ion. Zn, Cd and Hg have (n − 1)d10 ns2 configurations and their usual ions (Zn2+, Cd2+, Hg2+) are also d10, so they lack typical properties such as coloured ions and variable oxidation states. They do form complexes, have filled d subshells, and only Hg is a liquid.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'The d- and f-Block Elements'"
+    },
+    {
+     "q": "Which metal in the middle of the 3d series has an unusually low enthalpy of atomisation and melting point?",
+     "o": [
+      "Manganese",
+      "Chromium",
+      "Iron",
+      "Vanadium",
+      "Titanium"
+     ],
+     "a": 0,
+     "e": "Metallic bond strength depends on the number of unpaired electrons that can take part in delocalised bonding. Manganese has the stable 3d5 4s2 configuration, whose electrons are held more tightly and contribute less to metallic bonding, so its enthalpy of atomisation and melting point dip below those of neighbouring Cr and Fe. V and Cr, with more participating electrons, lie near the maximum.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'The d- and f-Block Elements'"
+    },
+    {
+     "q": "Why is E°(Mn3+/Mn2+) (about +1.57 V) much more positive than E°(Fe3+/Fe2+) (about +0.77 V)?",
+     "o": [
+      "Mn3+ has a d5 configuration",
+      "Fe2+ is a d10 ion",
+      "Mn2+ has the extra-stable d5 configuration, whereas in iron it is Fe3+ that is d5",
+      "Iron has a higher atomic number than manganese only",
+      "Mn2+ has no unpaired electrons"
+     ],
+     "a": 2,
+     "e": "Mn3+ is d4 and gains an electron to become the half-filled d5 Mn2+, so the reduction is strongly favoured. For iron the situation is reversed: Fe3+ is already d5 and reluctant to accept an electron, so E° is much lower. Mn3+ is d4, not d5; Fe2+ is d6, not d10; and Mn2+ has five unpaired electrons. Configuration stability explains many E° trends in the 3d series.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'The d- and f-Block Elements'"
+    },
+    {
+     "q": "Which oxide of manganese is the most acidic?",
+     "o": [
+      "MnO",
+      "Mn2O7",
+      "Mn3O4",
+      "Mn2O3",
+      "MnO2"
+     ],
+     "a": 1,
+     "e": "For a given transition metal the acidic character of oxides increases with oxidation state: MnO (+2) is basic, Mn2O3 (+3) basic, MnO2 (+4) amphoteric, while Mn2O7 (+7) is strongly acidic and dissolves in water to give permanganic acid, HMnO4. Mn3O4 is a mixed oxide of Mn(II) and Mn(III). High oxidation states make the metal behave like a non-metal.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'The d- and f-Block Elements'"
+    },
+    {
+     "q": "How many moles of KMnO4 are required to oxidise 1.0 mol of oxalate ions completely in acidic medium?",
+     "o": [
+      "2.5 mol",
+      "0.2 mol",
+      "5.0 mol",
+      "1.0 mol",
+      "0.4 mol"
+     ],
+     "a": 4,
+     "e": "In acid MnO4− → Mn2+ (gain of 5 e−) and C2O4 2− → 2CO2 (loss of 2 e−). Balancing electrons: 2MnO4− + 5C2O4 2− + 16H+ → 2Mn2+ + 10CO2 + 8H2O. So 5 mol oxalate needs 2 mol MnO4−, and 1.0 mol needs 2/5 = 0.4 mol (answer 0.4). 2.5 mol inverts the ratio, and 0.2 mol uses 1 e− per oxalate.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'The d- and f-Block Elements'"
+    },
+    {
+     "q": "Acidified potassium dichromate oxidises hydrogen sulphide to sulphur. How many moles of H2S are oxidised by one mole of K2Cr2O7?",
+     "o": [
+      "6",
+      "3",
+      "1",
+      "2",
+      "1.5"
+     ],
+     "a": 1,
+     "e": "Cr2O7 2− + 14H+ + 6e− → 2Cr3+ + 7H2O: one mole accepts 6 mol electrons. H2S → S + 2H+ + 2e−: each mole gives 2 electrons. Moles of H2S = 6/2 = 3 (answer 3). The full equation is Cr2O7 2− + 3H2S + 8H+ → 2Cr3+ + 3S + 7H2O. 6 assumes one electron per H2S, and 1 or 2 ignore the six-electron change of dichromate.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'The d- and f-Block Elements'"
+    },
+    {
+     "q": "When green manganate ion, MnO4 2−, is placed in acidic solution it disproportionates. What are the oxidation states of manganese in the two manganese-containing products?",
+     "o": [
+      "+7 and +2",
+      "+6 and +4",
+      "+7 and +4",
+      "+7 and +3",
+      "+4 and +2"
+     ],
+     "a": 2,
+     "e": "3MnO4 2− + 4H+ → 2MnO4− + MnO2 + 2H2O. Manganese starts at +6; part is oxidised to +7 (permanganate, purple) and part reduced to +4 (MnO2, brown precipitate). Disproportionation requires one product above and one below the starting state, which rules out +6 and +4 together. Mn2+ forms only when a reducing agent is present to reduce permanganate.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'The d- and f-Block Elements'"
+    },
+    {
+     "q": "Which statement about interstitial compounds of transition metals (such as TiC, Mn4N, Fe3H) is INCORRECT?",
+     "o": [
+      "They have high melting points, higher than those of the pure metals",
+      "They retain metallic conductivity",
+      "They are much softer than the pure metals",
+      "They are chemically fairly inert",
+      "Their formulas are often non-stoichiometric"
+     ],
+     "a": 2,
+     "e": "Small atoms such as H, C and N occupy holes in the metal lattice. This makes the compounds very hard (some approach diamond), not softer, so that statement is incorrect. The other statements are true: they have high melting points, keep metallic conductivity, are chemically inert, and are usually non-stoichiometric because the holes are filled irregularly.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'The d- and f-Block Elements'"
+    },
+    {
+     "q": "Which transition-metal compound is used as a catalyst in the contact process for manufacturing sulphuric acid?",
+     "o": [
+      "Finely divided Fe",
+      "TiCl4 with Al(CH3)3",
+      "Ni",
+      "V2O5",
+      "PdCl2"
+     ],
+     "a": 3,
+     "e": "In the contact process SO2 is oxidised to SO3 over vanadium(V) oxide, which works through the ability of vanadium to change oxidation state (V5+/V4+). Finely divided iron catalyses the Haber process; TiCl4 with trialkylaluminium is the Ziegler–Natta polymerisation catalyst; nickel is used for hydrogenation; and PdCl2 is used in the Wacker process for ethanal.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'The d- and f-Block Elements'"
+    },
+    {
+     "q": "What is the main cause of lanthanoid contraction?",
+     "o": [
+      "Increase in the number of shells from La to Lu",
+      "Strong shielding by 4f electrons",
+      "Imperfect shielding of one 4f electron by another, so the effective nuclear charge rises across the series",
+      "Loss of 6s electrons in every lanthanoid",
+      "Relativistic expansion of 5d orbitals"
+     ],
+     "a": 2,
+     "e": "From La to Lu, electrons are added to the 4f subshell while the nuclear charge increases by one at each step. The diffuse shape of f orbitals makes them very poor at shielding one another, so the outer electrons feel a steadily larger effective nuclear charge and the atoms and Ln3+ ions shrink. The number of shells stays the same, and 4f shielding is weak, not strong.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'The d- and f-Block Elements'"
+    },
+    {
+     "q": "Which lanthanoid ion is a good reducing agent because it readily changes to the common +3 state?",
+     "o": [
+      "Ce4+",
+      "La3+",
+      "Lu3+",
+      "Eu2+",
+      "Tb4+"
+     ],
+     "a": 3,
+     "e": "The usual oxidation state of the lanthanoids is +3. Eu2+ (4f7), formed by losing only the two 6s electrons, readily loses one more electron to reach Eu3+, so it acts as a strong reducing agent (Yb2+ behaves similarly). Ce4+ and Tb4+ are oxidising agents that tend to gain an electron to reach +3. La3+ and Lu3+ are already in the stable +3 state.",
+     "l": 2,
+     "k": "NCERT Chemistry Class XII: 'The d- and f-Block Elements'"
+    },
+    {
+     "q": "Which statement explains why actinoids show a greater range of oxidation states than lanthanoids?",
+     "o": [
+      "Actinoids have no f electrons",
+      "The 5f, 6d and 7s orbitals are close in energy, so more electrons can take part in bonding",
+      "5f orbitals are more strongly shielded and deeper than 4f orbitals",
+      "All actinoids are non-radioactive",
+      "Actinoids are much larger than the lanthanoids"
+     ],
+     "a": 1,
+     "e": "The 5f orbitals are less buried than 4f and lie close in energy to 6d and 7s, so early actinoids (U, Np, Pu) can use many electrons and show states up to +6 or +7. 5f electrons are actually less, not more, shielded and penetrating than 4f. All actinoids are radioactive, and actinoids do contain f electrons. Size alone does not explain variable oxidation states.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'The d- and f-Block Elements'"
+    },
+    {
+     "q": "What is the spin-only magnetic moment of the Gd3+ ion (Gd, Z = 64, [Xe] 4f7 5d1 6s2)?",
+     "o": [
+      "8.94 BM",
+      "6.93 BM",
+      "5.92 BM",
+      "0 BM",
+      "7.94 BM"
+     ],
+     "a": 4,
+     "e": "Gd3+ loses the 6s2 and 5d1 electrons, leaving 4f7 with seven unpaired electrons. μ = √(n(n + 2)) = √(7 × 9) = √63 ≈ 7.94 BM (answer 7.94). 8.94 BM corresponds to 8 unpaired electrons, 6.93 BM to 6, and 5.92 BM to 5 (like Mn2+). For lanthanoids the spin-only value works well only for f7 ions such as Gd3+, where orbital contribution is zero.",
+     "l": 3,
+     "k": "NCERT Chemistry Class XII: 'The d- and f-Block Elements'"
+    },
+    {
+     "q": "What is mischmetal and what is one of its common uses?",
+     "o": [
+      "An alloy of uranium and plutonium used as nuclear fuel",
+      "An alloy of about 95% lanthanoid metals with about 5% iron and traces of other elements, used in lighter flints",
+      "An amalgam of mercury used in dental fillings",
+      "Pure cerium used as a catalyst in the Haber process",
+      "An alloy of copper and zinc used for coins"
+     ],
+     "a": 1,
+     "e": "Mischmetal is a lanthanoid-based alloy (roughly 95% lanthanoid metals and 5% iron, with traces of S, C, Ca and Al). Because it sparks easily, it is used in lighter flints and, alloyed with magnesium, in bullets and shells. The other options describe nuclear fuel, dental amalgam and brass. Haber-process catalysis uses iron, not cerium.",
+     "l": 1,
+     "k": "NCERT Chemistry Class XII: 'The d- and f-Block Elements'"
+    }
+   ]
+  },
+  {
    "id": "uin_chem_organic",
    "title": "Organic Chemistry: GOC to Biomolecules",
    "minutes": 10,
@@ -1071,529 +3728,6 @@
      ],
      "a": 3,
      "e": "Hydroboration–oxidation adds H and OH across the double bond in an anti-Markovnikov sense: boron attaches to the less substituted carbon, and oxidation replaces it with OH, giving propan-1-ol. Acid-catalysed hydration follows Markovnikov's rule and gives propan-2-ol, as does HBr followed by hydrolysis. Cl2 in CCl4 gives 1,2-dichloropropane (a diol after hydrolysis), and ozonolysis cleaves the chain into ethanal and methanal.",
-     "l": 3
-    }
-   ]
-  },
-  {
-   "id": "uin_chem_inorganic",
-   "title": "Inorganic Chemistry: Periodicity, Blocks and Complexes",
-   "minutes": 10,
-   "summary": [
-    [
-     "Periodic trends",
-     "Across a period atomic radius decreases and ionisation enthalpy, electronegativity and non-metallic character increase because effective nuclear charge rises; down a group the reverse happens. Exceptions matter: first ionisation enthalpy of Be > B and N > O (stable 2s^2 and half-filled 2p^3), and chlorine has a more negative electron gain enthalpy than fluorine because the small 2p shell of F is crowded. Among isoelectronic ions, radius decreases as nuclear charge increases."
-    ],
-    [
-     "s-block elements",
-     "Alkali metals (ns^1) are strong reducing agents; lithium is the strongest in water because Li+ has the highest hydration enthalpy. Flame colours: Li crimson red, Na golden yellow, K lilac (violet), Ca brick red, Sr crimson, Ba apple green. Lithium shows a diagonal relationship with magnesium and beryllium with aluminium. Solubility of alkaline earth sulphates decreases and that of hydroxides increases down the group."
-    ],
-    [
-     "p-block: groups 13 to 15",
-     "The inert pair effect makes the lower oxidation state more stable down groups 13 to 15 (Tl+, Pb2+, Bi3+). Diborane has two 3-centre-2-electron B–H–B bridges. Al2O3 is amphoteric. Nitrogen forms pπ–pπ multiple bonds; NH3 is the most basic group 15 hydride. Oxoacids of phosphorus: basicity equals the number of P–OH groups (H3PO4 3, H3PO3 2, H3PO2 1); P–H bonds make H3PO3 and H3PO2 reducing agents."
-    ],
-    [
-     "p-block: groups 16 to 18",
-     "Acid strength of hydrides increases down group 16 (H2O < H2S < H2Se < H2Te) and group 17 (HF < HCl < HBr < HI), while thermal stability decreases. HF has the highest boiling point of the hydrogen halides because of hydrogen bonding. Fluorine is the strongest oxidising agent. Interhalogens and xenon fluorides follow VSEPR: XeF2 linear, XeF4 square planar, XeF6 distorted octahedral."
-    ],
-    [
-     "d-block (transition) elements",
-     "Transition metals show variable oxidation states, coloured ions (d–d transitions), paramagnetism, catalytic activity and complex formation. Spin-only magnetic moment μ = √(n(n + 2)) BM. Ions with d^0 or d^10 configurations (Sc3+, Ti4+, Cu+, Zn2+) are colourless. Mn shows the most oxidation states in the 3d series (+2 to +7). KMnO4 and K2Cr2O7 are important oxidising agents; dichromate (orange) and chromate (yellow) interconvert with pH."
-    ],
-    [
-     "f-block elements",
-     "Lanthanoids show mainly the +3 oxidation state; Ce4+ is an oxidant and Eu2+ a reductant. Lanthanoid contraction, the steady decrease in size from La to Lu caused by poor shielding by 4f electrons, makes Zr and Hf almost the same size and lowers the basicity of Ln(OH)3 along the series. Actinoids show a wider range of oxidation states and a larger contraction, because 5f electrons shield even less effectively."
-    ],
-    [
-     "Coordination compounds",
-     "Werner's theory distinguishes primary (ionisable) and secondary (coordination) valencies. Name the cation first, ligands alphabetically, then the metal with its oxidation state; anionic complexes end in -ate. Isomerism: ionisation, linkage, hydrate, coordination, geometrical and optical. VBT: inner orbital d2sp3 (low spin) versus outer orbital sp3d2 (high spin). In CFT strong-field ligands (CO, CN−, en, NH3) cause pairing; CFSE of octahedral complexes is (−0.4x + 0.6y)Δo."
-    ],
-    [
-     "Qualitative analysis ideas",
-     "Cations are separated by group reagents: dilute HCl (group I: Pb2+, Ag+, Hg2^2+), H2S in dilute HCl (group II), NH4OH with NH4Cl (group III), H2S in ammoniacal medium (group IV), (NH4)2CO3 (group V). The brown ring test for nitrate forms [Fe(H2O)5(NO)]2+ with iron in the +1 state. Prussian blue confirms Fe3+, and borax bead and flame tests are dry tests for metal ions."
-    ]
-   ],
-   "mustKnow": [
-    "First ionisation enthalpy, period 2: Li < B < Be < C < O < N < F < Ne.",
-    "Electron gain enthalpy is most negative for Cl, not F.",
-    "Isoelectronic ions: N3− > O2− > F− > Na+ > Mg2+ > Al3+ (radius).",
-    "Inert pair effect: Tl+, Pb2+, Bi3+ more stable than Tl3+, Pb4+, Bi5+.",
-    "Basicity of oxoacids of P: H3PO4 = 3, H3PO3 = 2, H3PO2 = 1.",
-    "Spin-only μ = √(n(n + 2)) BM: 1 → 1.73, 2 → 2.83, 3 → 3.87, 4 → 4.90, 5 → 5.92.",
-    "Acidified KMnO4: Mn +7 → +2 (5 e−); acidified K2Cr2O7: 2Cr +6 → +3 (6 e−).",
-    "Lanthanoid contraction: Zr and Hf have almost identical radii and are hard to separate.",
-    "Spectrochemical series (NCERT): I− < Br− < SCN− < Cl− < S2− < F− < OH− < C2O4^2− < H2O < NCS− < EDTA4− < NH3 < en < CN− < CO.",
-    "[M(AA)2X2] octahedral complexes have 3 stereoisomers: trans plus a pair of cis enantiomers."
-   ],
-   "haps": [
-    {
-     "f": "Why is Cl's electron gain enthalpy more negative than F's?",
-     "b": "F is small; strong electron–electron repulsion in its compact 2p shell.",
-     "hot": true
-    },
-    {
-     "f": "Basicity of H3PO3?",
-     "b": "2: only two P–OH groups; the third H is bonded to P."
-    },
-    {
-     "f": "Spin-only μ of Fe2+ (high spin)?",
-     "b": "d6, 4 unpaired: √24 = 4.90 BM."
-    },
-    {
-     "f": "Moles of Fe2+ oxidised by 1 mol of acidified KMnO4?",
-     "b": "5 (Mn +7 to +2 gains 5 electrons).",
-     "hot": true
-    },
-    {
-     "f": "[NiCl4]2− versus [Ni(CN)4]2−?",
-     "b": "sp3 tetrahedral, paramagnetic versus dsp2 square planar, diamagnetic."
-    },
-    {
-     "f": "Oxidation state of Fe in the brown ring complex?",
-     "b": "+1 in [Fe(H2O)5(NO)]2+ (NO bound as NO+)."
-    }
-   ],
-   "questions": [
-    {
-     "q": "Which element has the most negative electron gain enthalpy?",
-     "o": [
-      "Bromine",
-      "Fluorine",
-      "Chlorine",
-      "Sulphur",
-      "Oxygen"
-     ],
-     "a": 2,
-     "e": "Electron gain enthalpy generally becomes more negative across a period and less negative down a group, which would suggest fluorine. However, fluorine is very small, and the incoming electron is strongly repelled by the electrons already present in its compact 2p subshell. Chlorine's larger 3p subshell accommodates the electron more easily, so Cl has the most negative value of all elements. O and S are less negative than the halogens.",
-     "l": 1
-    },
-    {
-     "q": "Which of the following atoms has the largest atomic radius?",
-     "o": [
-      "Si",
-      "Al",
-      "Mg",
-      "Na",
-      "Cl"
-     ],
-     "a": 3,
-     "e": "All five elements are in period 3. Moving from left to right the number of shells stays the same but the nuclear charge and effective nuclear charge increase, pulling the electrons closer, so atomic radius decreases from sodium to chlorine. Sodium, the first element of the period, therefore has the largest radius. Noble gases are usually excluded from such comparisons because their radii are van der Waals radii.",
-     "l": 1
-    },
-    {
-     "q": "Which of the following oxides is amphoteric?",
-     "o": [
-      "P4O10",
-      "MgO",
-      "SO3",
-      "Na2O",
-      "Al2O3"
-     ],
-     "a": 4,
-     "e": "An amphoteric oxide reacts with both acids and bases. Al2O3 dissolves in HCl to form AlCl3 and in NaOH to form sodium aluminate (Na[Al(OH)4]). Across period 3 the oxides change from basic (Na2O, MgO) through amphoteric (Al2O3) to acidic (SiO2, P4O10, SO3, Cl2O7). Other common amphoteric oxides are ZnO, BeO, PbO and SnO2, which also appear often in NEET and JEE questions.",
-     "l": 1
-    },
-    {
-     "q": "Which alkali metal ion has the highest hydration enthalpy?",
-     "o": [
-      "Cs+",
-      "Li+",
-      "Na+",
-      "K+",
-      "Rb+"
-     ],
-     "a": 1,
-     "e": "Hydration enthalpy depends on charge density. Li+ is the smallest alkali metal ion, so it attracts water molecules most strongly and has the highest (most negative) hydration enthalpy. This is why lithium, despite having the highest ionisation enthalpy, is the strongest reducing agent in aqueous solution. Because Li+ is heavily hydrated, it moves most slowly in water and has the lowest ionic mobility of the group.",
-     "l": 1
-    },
-    {
-     "q": "What colour does potassium impart to a non-luminous flame?",
-     "o": [
-      "Golden yellow",
-      "Lilac (violet)",
-      "Crimson red",
-      "Brick red",
-      "Apple green"
-     ],
-     "a": 1,
-     "e": "In the flame, electrons of the metal are excited to higher levels and emit visible light when they return. Potassium gives a lilac or violet flame. Sodium gives golden yellow, lithium and strontium crimson red, barium apple green and calcium brick red. Beryllium and magnesium give no flame colour because their electrons are held too strongly to be excited by the flame energy.",
-     "l": 1
-    },
-    {
-     "q": "Which oxidation state of thallium is the most stable?",
-     "o": [
-      "+1",
-      "+3",
-      "−3",
-      "+4",
-      "+2"
-     ],
-     "a": 0,
-     "e": "Down group 13 the ns^2 electrons become increasingly reluctant to take part in bonding (inert pair effect), because of poor shielding by d and f electrons. As a result, thallium is more stable in the +1 state than in the group oxidation state +3; Tl3+ is a good oxidising agent. Boron and aluminium are stable in +3. The same effect makes Pb2+ more stable than Pb4+ and Bi3+ more stable than Bi5+.",
-     "l": 1
-    },
-    {
-     "q": "What is the shape of the XeF4 molecule?",
-     "o": [
-      "Tetrahedral",
-      "Octahedral",
-      "Square planar",
-      "See-saw",
-      "Square pyramidal"
-     ],
-     "a": 2,
-     "e": "Xenon has 8 valence electrons; four bond with fluorine atoms and four remain as two lone pairs. The six electron pairs give sp3d2 hybridisation and octahedral electron geometry. The two lone pairs occupy opposite (trans) positions to minimise repulsion, leaving the four fluorine atoms in a square plane. Tetrahedral and see-saw shapes belong to molecules with four bonds and zero or one lone pair, such as CH4 and SF4.",
-     "l": 1
-    },
-    {
-     "q": "Which of the following ions is colourless in aqueous solution?",
-     "o": [
-      "Zn2+",
-      "Fe3+",
-      "Ni2+",
-      "Cu2+",
-      "Ti3+"
-     ],
-     "a": 0,
-     "e": "Colour in transition metal ions arises from d–d transitions, which need a partly filled d subshell. Zn2+ has the configuration 3d10, so no d–d transition is possible and its salts are white or colourless. Cu2+ (3d9) is blue, Fe3+ (3d5) is yellow, Ti3+ (3d1) is purple and Ni2+ (3d8) is green. Sc3+ (3d0) and Cu+ (3d10) are other colourless examples.",
-     "l": 1
-    },
-    {
-     "q": "What is the coordination number of cobalt in [Co(en)3]3+ (en = ethane-1,2-diamine)?",
-     "o": [
-      "2",
-      "9",
-      "4",
-      "3",
-      "6"
-     ],
-     "a": 4,
-     "e": "Ethane-1,2-diamine is a bidentate ligand: each molecule binds the metal through two nitrogen atoms. Three en ligands therefore provide 3 × 2 = 6 donor atoms, so the coordination number is 6 and the complex is octahedral. The value 3 counts ligands instead of donor atoms, and 9 assumes three donor atoms per ligand. Coordination number counts sigma bonds from donor atoms to the central atom.",
-     "l": 1
-    },
-    {
-     "q": "What is the IUPAC name of K4[Fe(CN)6]?",
-     "o": [
-      "Potassium ferrocyanide(VI)",
-      "Potassium hexacyanidoferrate(II)",
-      "Potassium hexacyanidoferrate(III)",
-      "Tetrapotassium hexacyanoiron(IV)",
-      "Potassium hexacyanidoiron(II)"
-     ],
-     "a": 1,
-     "e": "Four K+ ions balance a 4− complex ion. With six CN− ligands, iron must be +2 (x − 6 = −4). Since the complex is an anion, the metal name takes the suffix -ate and the Latin root, giving ferrate. The 2004 IUPAC recommendations name the CN− ligand cyanido. So the name is potassium hexacyanidoferrate(II). 'Iron' is used only in cationic or neutral complexes, and +3 is the oxidation state in K3[Fe(CN)6].",
-     "l": 1
-    },
-    {
-     "q": "In the classical scheme of cation analysis, which group reagent precipitates group II cations such as Cu2+ and Pb2+?",
-     "o": [
-      "NH4OH in the presence of NH4Cl",
-      "(NH4)2CO3 in the presence of NH4OH",
-      "H2S gas in the presence of dilute HCl",
-      "H2S in ammoniacal medium",
-      "Dilute HCl alone"
-     ],
-     "a": 2,
-     "e": "Group II cations (for example Cu2+, Pb2+, Cd2+, Bi3+, As3+, Sn2+) form sulphides with very low Ksp. In acidic medium H+ suppresses the ionisation of H2S by the common ion effect, so the sulphide ion concentration stays low and only these least soluble sulphides precipitate. Dilute HCl alone precipitates group I chlorides, NH4OH/NH4Cl gives group III hydroxides, ammoniacal H2S gives group IV sulphides, and (NH4)2CO3 gives group V carbonates.",
-     "l": 1
-    },
-    {
-     "q": "What is the most common oxidation state shown by the lanthanoids?",
-     "o": [
-      "+3",
-      "+2",
-      "+6",
-      "+1",
-      "+4"
-     ],
-     "a": 0,
-     "e": "All lanthanoids show the +3 state, the one that is most stable for nearly every member of the series. Some also show +2 or +4 when this gives an empty, half-filled or completely filled 4f subshell: Ce4+ (4f0) is a good oxidising agent, while Eu2+ (4f7) and Yb2+ (4f14) are reducing agents. +1 and +6 are not typical of lanthanoids; actinoids show a wider range of states, up to +7.",
-     "l": 1
-    },
-    {
-     "q": "Which is the correct order of first ionisation enthalpy for the period 2 elements Be, B, C, N and O?",
-     "o": [
-      "Be < B < C < O < N",
-      "B < C < Be < O < N",
-      "B < Be < C < N < O",
-      "Be < B < C < N < O",
-      "B < Be < C < O < N"
-     ],
-     "a": 4,
-     "e": "Ionisation enthalpy generally increases across a period, with two exceptions. Boron is lower than beryllium because its electron is removed from a 2p orbital, which is higher in energy than the filled 2s of beryllium. Oxygen is lower than nitrogen because removing one electron from a paired 2p orbital relieves repulsion, while nitrogen has a stable half-filled 2p^3. Hence B < Be < C < O < N.",
-     "l": 2
-    },
-    {
-     "q": "Which of the following isoelectronic ions has the largest radius?",
-     "o": [
-      "Al3+",
-      "F−",
-      "N3−",
-      "Mg2+",
-      "O2−"
-     ],
-     "a": 2,
-     "e": "All five ions have 10 electrons (the neon configuration). In an isoelectronic series the radius depends only on nuclear charge: the fewer protons, the weaker the pull on the same number of electrons and the larger the ion. Nitrogen has 7 protons, the smallest number here, so N3− is the largest. The order is N3− > O2− > F− > Na+ > Mg2+ > Al3+, and Al3+ (13 protons) is the smallest.",
-     "l": 2
-    },
-    {
-     "q": "What is the basicity of phosphorous acid, H3PO3?",
-     "o": [
-      "1",
-      "4",
-      "3",
-      "2",
-      "0"
-     ],
-     "a": 3,
-     "e": "Basicity equals the number of ionisable hydrogen atoms, which are those attached to oxygen in P–OH groups. H3PO3 has the structure HPO(OH)2: one hydrogen is bonded directly to phosphorus and does not ionise. Therefore it is dibasic, with basicity 2, and forms salts such as Na2HPO3. The P–H bond also makes H3PO3 a reducing agent. H3PO4 has basicity 3 and H3PO2 (hypophosphorous acid) has 1.",
-     "l": 2
-    },
-    {
-     "q": "Which hydrogen halide has the highest boiling point?",
-     "o": [
-      "HF",
-      "HBr",
-      "All have the same boiling point",
-      "HI",
-      "HCl"
-     ],
-     "a": 0,
-     "e": "Boiling points of HCl, HBr and HI increase with molar mass because van der Waals forces grow stronger. HF is an exception: fluorine is small and highly electronegative, so HF molecules are strongly associated through hydrogen bonds, and HF boils at about 293 K, far above HCl. The order is HF > HI > HBr > HCl. In contrast, acid strength in water increases from HF (weak) to HI (strongest).",
-     "l": 2
-    },
-    {
-     "q": "What is the spin-only magnetic moment of the Fe2+ ion in a high-spin complex (Fe, Z = 26)?",
-     "o": [
-      "3.87 BM",
-      "2.83 BM",
-      "1.73 BM",
-      "5.92 BM",
-      "4.90 BM"
-     ],
-     "a": 4,
-     "e": "Fe is [Ar] 3d6 4s2, so Fe2+ is 3d6. In a high-spin arrangement, five electrons occupy the five d orbitals singly and the sixth pairs, leaving 4 unpaired electrons. μ = √(n(n + 2)) = √(4 × 6) = √24 ≈ 4.90 BM. 5.92 BM corresponds to 5 unpaired electrons (Fe3+ or Mn2+), 3.87 BM to 3, 2.83 BM to 2 and 1.73 BM to 1 unpaired electron.",
-     "l": 2
-    },
-    {
-     "q": "How many moles of Fe2+ ions are oxidised to Fe3+ by one mole of KMnO4 in acidic medium?",
-     "o": [
-      "2",
-      "1",
-      "6",
-      "3",
-      "5"
-     ],
-     "a": 4,
-     "e": "In acidic medium MnO4− is reduced to Mn2+: the oxidation state of manganese falls from +7 to +2, a gain of 5 electrons. Each Fe2+ loses one electron when it becomes Fe3+. Electron balance gives MnO4− + 5Fe2+ + 8H+ → Mn2+ + 5Fe3+ + 4H2O, so one mole of permanganate oxidises 5 mol of Fe2+. One mole of dichromate, gaining 6 electrons, oxidises 6 mol of Fe2+.",
-     "l": 2
-    },
-    {
-     "q": "An orange solution of potassium dichromate turns yellow on adding NaOH. What is the reason?",
-     "o": [
-      "Dichromate decomposes to give oxygen gas",
-      "Dichromate is converted into chromate, with no change in the oxidation state of chromium",
-      "Chromium is reduced from +6 to +3",
-      "Chromium is oxidised from +6 to +7",
-      "Chromium(VI) oxide precipitates"
-     ],
-     "a": 1,
-     "e": "Dichromate and chromate are in a pH-dependent equilibrium: Cr2O7^2− + 2OH− ⇌ 2CrO4^2− + H2O. Adding base shifts it towards yellow chromate, and adding acid shifts it back to orange dichromate. Chromium is +6 in both ions, so this is not a redox change. Reduction to Cr3+ would give a green solution, and chromium does not show +7. No gas is evolved in this acid–base interconversion.",
-     "l": 2
-    },
-    {
-     "q": "Which description of the complex ion [CoF6]3− is correct according to valence bond theory?",
-     "o": [
-      "d2sp3 hybridised, inner orbital, diamagnetic",
-      "dsp2 hybridised, square planar, diamagnetic",
-      "sp3d2 hybridised, outer orbital, paramagnetic with 4 unpaired electrons",
-      "sp3d2 hybridised, outer orbital, diamagnetic",
-      "sp3 hybridised, tetrahedral, paramagnetic"
-     ],
-     "a": 2,
-     "e": "Co3+ is 3d6. F− is a weak-field ligand and does not force pairing, so the 3d electrons stay as 4 unpaired electrons and the metal uses its 4s, 4p and 4d orbitals: sp3d2, an outer-orbital, high-spin octahedral complex that is paramagnetic. In [Co(NH3)6]3+ the stronger ammine ligands cause pairing, giving d2sp3, an inner-orbital diamagnetic complex. Tetrahedral and square planar options do not suit six ligands.",
-     "l": 2
-    },
-    {
-     "q": "[Co(NH3)5Br]SO4 and [Co(NH3)5SO4]Br are examples of which type of isomerism?",
-     "o": [
-      "Coordination isomerism",
-      "Hydrate isomerism",
-      "Linkage isomerism",
-      "Optical isomerism",
-      "Ionisation isomerism"
-     ],
-     "a": 4,
-     "e": "Ionisation isomers have the same formula but exchange a ligand inside the coordination sphere with a counter-ion outside it, so they give different ions in solution. The first compound releases SO4^2− (white precipitate with BaCl2), and the second releases Br− (pale yellow precipitate with AgNO3). Linkage isomerism needs an ambidentate ligand such as NO2−/ONO−, hydrate isomerism involves water, and coordination isomerism needs two complex ions.",
-     "l": 2
-    },
-    {
-     "q": "An aqueous solution of 1 mol of [Co(NH3)5Cl]Cl2 is treated with excess AgNO3. How many moles of AgCl precipitate?",
-     "o": [
-      "3",
-      "5",
-      "0",
-      "2",
-      "1"
-     ],
-     "a": 3,
-     "e": "Only chloride ions outside the coordination sphere (the primary valency in Werner's terms) are free in solution. [Co(NH3)5Cl]Cl2 ionises as [Co(NH3)5Cl]2+ + 2Cl−; the chloride bonded to cobalt is not released. So 2 mol of AgCl precipitate per mole of complex. Three would be expected for [Co(NH3)6]Cl3 and one for [Co(NH3)4Cl2]Cl. The solution also contains three ions, which affects its molar conductivity.",
-     "l": 2
-    },
-    {
-     "q": "Which of the following is the strongest-field ligand in the spectrochemical series?",
-     "o": [
-      "H2O",
-      "CO",
-      "Cl−",
-      "F−",
-      "NH3"
-     ],
-     "a": 1,
-     "e": "The spectrochemical series arranges ligands by the size of the crystal field splitting they cause. Halides are weak-field ligands (I− < Br− < Cl− < F−), water is intermediate, and NH3 is stronger. CO lies at the top of the series because, besides donating a lone pair, it accepts electron density from the metal into its empty π* orbitals (synergic bonding), which greatly increases Δo. Strong-field ligands give low-spin complexes.",
-     "l": 2
-    },
-    {
-     "q": "Which element of the 3d series shows the largest number of oxidation states?",
-     "o": [
-      "Copper",
-      "Scandium",
-      "Manganese",
-      "Zinc",
-      "Titanium"
-     ],
-     "a": 2,
-     "e": "The number of oxidation states depends on how many 4s and 3d electrons can be used for bonding. Manganese (3d5 4s2) can use all seven, showing every state from +2 to +7 (as in MnO4−). Elements at the ends of the series show few states: scandium is almost always +3 and zinc +2, because Zn has a full 3d10 subshell. Copper shows +1 and +2, and titanium +2, +3 and +4.",
-     "l": 2
-    },
-    {
-     "q": "How many stereoisomers (geometrical and optical) does the octahedral complex ion [Co(en)2Cl2]+ have?",
-     "o": [
-      "3",
-      "4",
-      "1",
-      "2",
-      "6"
-     ],
-     "a": 0,
-     "e": "The two chloride ligands can be trans or cis. The trans isomer has a mirror plane and is optically inactive. In the cis isomer the two chelating en rings make the ion chiral, so it exists as a pair of non-superimposable mirror images (d and l). Total stereoisomers = 1 trans + 2 cis enantiomers = 3. The answer 2 counts only geometrical isomers. This pattern holds for any [M(AA)2X2] complex.",
-     "l": 3
-    },
-    {
-     "q": "What is the spin-only magnetic moment of the complex ion [Fe(CN)6]3−?",
-     "o": [
-      "0 BM",
-      "2.83 BM",
-      "4.90 BM",
-      "1.73 BM",
-      "5.92 BM"
-     ],
-     "a": 3,
-     "e": "Iron is +3 here (x − 6 = −3), so the ion is 3d5. CN− is a strong-field ligand: the crystal field splitting is larger than the pairing energy, so all five electrons go into the t2g set as t2g^5, leaving 1 unpaired electron. μ = √(1 × 3) = √3 ≈ 1.73 BM. 5.92 BM would be correct for high-spin d5, such as [FeF6]3−. A value of 0 BM fits [Fe(CN)6]4− (low-spin d6).",
-     "l": 3
-    },
-    {
-     "q": "How many P–O–P linkages are present in a molecule of P4O10?",
-     "o": [
-      "12",
-      "5",
-      "6",
-      "4",
-      "10"
-     ],
-     "a": 2,
-     "e": "P4O10 is built on a P4 tetrahedron in which each of the six P–P edges is bridged by an oxygen atom, giving 6 P–O–P linkages. In addition, each phosphorus atom carries one terminal P=O oxygen, accounting for the remaining 4 oxygen atoms (6 + 4 = 10). P4O6 has the same 6 bridging oxygens but no terminal ones. The answer 4 counts terminal oxygens, and 10 and 12 count all oxygen atoms or all P–O bonds wrongly.",
-     "l": 3
-    },
-    {
-     "q": "What is the average oxidation state of sulphur in sodium tetrathionate, Na2S4O6?",
-     "o": [
-      "+6",
-      "+4",
-      "+3.5",
-      "+2.5",
-      "+2"
-     ],
-     "a": 3,
-     "e": "Let the average oxidation state of S be x: 2(+1) + 4x + 6(−2) = 0, so 4x = 10 and x = +2.5. The fractional value is an average: structurally, the two terminal sulphur atoms are +5 and the two central (S–S bonded) sulphur atoms are 0, and (5 + 5 + 0 + 0)/4 = 2.5. Tetrathionate forms when thiosulphate (S average +2) is oxidised by iodine, the basis of iodometric titrations.",
-     "l": 3
-    },
-    {
-     "q": "Which of the following oxoanions of chlorine cannot undergo disproportionation?",
-     "o": [
-      "ClO4−",
-      "ClO3−",
-      "ClO2−",
-      "ClO−",
-      "All of them can disproportionate"
-     ],
-     "a": 0,
-     "e": "Disproportionation requires an element in an intermediate oxidation state, so that it can be both oxidised and reduced. In ClO4− chlorine is +7, its highest possible oxidation state; it can only be reduced, never oxidised, so perchlorate cannot disproportionate. ClO− (+1), ClO2− (+3) and ClO3− (+5) are intermediate states; for example, 3ClO− → 2Cl− + ClO3− on heating. Hence the statement that all can disproportionate is false.",
-     "l": 3
-    },
-    {
-     "q": "How many three-centre two-electron (3c–2e) bonds are present in a molecule of diborane, B2H6?",
-     "o": [
-      "2",
-      "0",
-      "4",
-      "6",
-      "1"
-     ],
-     "a": 0,
-     "e": "Diborane is electron deficient: it has only 12 valence electrons. Four terminal hydrogens form ordinary two-centre two-electron B–H bonds that lie in one plane. The remaining two hydrogens bridge the boron atoms above and below this plane; each B–H–B bridge holds one electron pair shared over three atoms, a 3c–2e (banana) bond. So there are 2 such bonds. Each boron is roughly sp3 hybridised.",
-     "l": 3
-    },
-    {
-     "q": "Which statement about [NiCl4]2− and [Ni(CN)4]2− is correct?",
-     "o": [
-      "Both are tetrahedral and paramagnetic",
-      "[NiCl4]2− is square planar and [Ni(CN)4]2− is tetrahedral",
-      "[NiCl4]2− is tetrahedral and paramagnetic, while [Ni(CN)4]2− is square planar and diamagnetic",
-      "[Ni(CN)4]2− has two unpaired electrons",
-      "Both are square planar and diamagnetic"
-     ],
-     "a": 2,
-     "e": "Both contain Ni2+ (3d8). Cl− is a weak-field ligand, so the two unpaired 3d electrons remain; nickel uses 4s and 4p orbitals (sp3), giving a tetrahedral paramagnetic complex with μ ≈ 2.83 BM. CN− is a strong-field ligand that pairs the electrons, freeing one 3d orbital; dsp2 hybridisation gives a square planar diamagnetic complex. So the two complexes differ in geometry and in magnetism.",
-     "l": 3
-    },
-    {
-     "q": "What is the crystal field stabilisation energy (ignoring pairing energy) of a low-spin d6 ion in an octahedral field?",
-     "o": [
-      "−2.0 Δo",
-      "−2.4 Δo",
-      "−1.6 Δo",
-      "−0.4 Δo",
-      "0"
-     ],
-     "a": 1,
-     "e": "In an octahedral field each t2g electron contributes −0.4 Δo and each eg electron +0.6 Δo. Low-spin d6 is t2g^6 eg^0, so CFSE = 6 × (−0.4 Δo) = −2.4 Δo (if pairing energy is included, add 2P for the two extra electron pairs compared with the free ion). High-spin d6 (t2g^4 eg^2) gives 4(−0.4) + 2(0.6) = −0.4 Δo. Zero CFSE applies to high-spin d5 and to d0 and d10 ions.",
-     "l": 3
-    },
-    {
-     "q": "In the brown ring test for nitrate ions, what is the oxidation state of iron in the brown complex [Fe(H2O)5(NO)]2+?",
-     "o": [
-      "0",
-      "+3",
-      "+4",
-      "+2",
-      "+1"
-     ],
-     "a": 4,
-     "e": "In the brown ring test, Fe2+ reduces nitrate to NO, which then binds to iron. In the complex NO is treated as the nitrosonium ion NO+, so with five neutral water ligands: x + 1 = +2, giving x = +1 for iron. This is the value given in NCERT. The answer +2 forgets the charge on NO+, and +3 confuses iron here with the Fe3+ formed during the reduction of nitrate.",
-     "l": 3
-    },
-    {
-     "q": "Consider the statements: I. Zr and Hf have nearly the same atomic radii. II. Basicity of Ln(OH)3 increases from La(OH)3 to Lu(OH)3. III. The actinoid contraction is greater from element to element than the lanthanoid contraction. Which are correct?",
-     "o": [
-      "I and II only",
-      "I only",
-      "I, II and III",
-      "I and III only",
-      "II and III only"
-     ],
-     "a": 3,
-     "e": "I is correct: lanthanoid contraction cancels the expected increase in size from the 4d to the 5d series, so Zr and Hf have almost identical radii and similar chemistry. II is wrong: as the Ln3+ ion becomes smaller, its covalent character increases and Ln(OH)3 becomes less basic from La to Lu. III is correct: 5f electrons shield the nuclear charge even more poorly than 4f electrons, so the contraction per element is larger in the actinoids.",
      "l": 3
     }
    ]
