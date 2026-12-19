@@ -1024,6 +1024,665 @@
    ]
   },
   {
+   "id": "ulsat_lr_advanced",
+   "title": "Logical Reasoning III: Advanced Assumption, Strengthen/Weaken, Parallel, Principle, Paradox and Method",
+   "minutes": 12,
+   "kaynak": "LSAC: Specifications of the LSAT; Types of LSAT Questions (Logical Reasoning); LSAT format after the removal of Analytical Reasoning (August 2024)",
+   "summary": [
+    [
+     "Why an advanced lesson",
+     "Since August 2024 the scored LSAT has contained two Logical Reasoning sections and one Reading Comprehension section, so LR makes up roughly two thirds of the scored questions. Moving from a mid-150s to a high-160s score depends largely on the hardest LR families covered here."
+    ],
+    [
+     "Necessary assumptions",
+     "A necessary assumption is a statement the argument cannot survive without. Test candidates with the negation test: if the negated statement destroys the argument, it is required. Correct answers are often modest, defensive statements that rule out an alternative or confirm a sample is representative."
+    ],
+    [
+     "Sufficient assumptions",
+     "A sufficient assumption makes the conclusion follow with certainty. Find the term that appears in the conclusion but not in the premises and connect it in the right direction. Conditional chains, contrapositives and strong language are typical of correct answers."
+    ],
+    [
+     "Strengthen and weaken",
+     "Classify the argument first: causal, sampling, analogy, plan or prediction, numbers versus percentages. Each pattern has standard weak points: alternative causes, reverse causation, unrepresentative samples, disanalogies, obstacles to a plan, and confusions between totals and rates."
+    ],
+    [
+     "Principle questions",
+     "Some principle questions ask for a rule that justifies the argument; others give a rule and ask which situation conforms to it. In both cases translate the principle into conditional form, check every condition, and watch for answers that use a necessary condition as if it were sufficient."
+    ],
+    [
+     "Parallel reasoning",
+     "Compare structure, not subject matter: the form of each premise, the type and strength of the conclusion, and quantifiers such as all, most and some. Abstract the stimulus into letters, then eliminate choices whose conclusion differs in type or certainty."
+    ],
+    [
+     "Parallel flaw",
+     "Name the flaw first (confusing necessary and sufficient conditions, composition, division, sampling errors), then find the choice that commits the same flaw. Valid arguments and arguments with different flaws are the usual wrong choices."
+    ],
+    [
+     "Resolve the paradox",
+     "Accept both facts as true and find the statement that explains how they coexist. A correct answer often introduces a difference between groups or times, or a third factor. In EXCEPT questions, four choices explain and one does not."
+    ],
+    [
+     "Method of reasoning",
+     "Describe what the author does in your own words before reading the abstract choices: counterexample, elimination of alternatives, reduction to absurdity, analogy, or conceding a point and raising an overlooked cost. Every part of the correct description must match the stimulus."
+    ],
+    [
+     "Timing and accuracy",
+     "With about 84 seconds per scored LR question, strong test takers move quickly through early questions and invest time in the harder families. There is no penalty for wrong answers, so never leave a question blank."
+    ]
+   ],
+   "mustKnow": [
+    "Negation test: a necessary assumption, when negated, makes the argument fall apart.",
+    "Sufficient assumption: bridge the new term in the conclusion to the premises in the correct direction (premise term → conclusion term).",
+    "'Only X may Y' means Y → X; 'A unless B' means not B → A.",
+    "Causal weakeners: alternative cause, reverse causation, coincidence, cause without effect, effect without cause.",
+    "Causal strengtheners: rule out alternatives, show correct time order, show a dose–response pattern, use a control group.",
+    "Sampling arguments are weakened by unrepresentative samples and strengthened by evidence that the sample matches the population.",
+    "A rise in an amount does not prove a rise in a proportion; always compare numerator and denominator.",
+    "Principle conformity: a principle that states necessary conditions never tells you to act when they are met.",
+    "Parallel reasoning: match conclusion type and strength first ('probably', 'must', 'should', conditional).",
+    "Paradox answers must reconcile both facts; answers that deepen the puzzle are classic traps.",
+    "Method answers are wrong if any single element (such as 'experts' or 'statistics') is absent from the stimulus."
+   ],
+   "haps": [
+    {
+     "f": "Necessary vs sufficient assumption in one line",
+     "b": "Necessary: the argument needs it (negate → argument collapses). Sufficient: it proves the conclusion (add → conclusion guaranteed).",
+     "hot": true
+    },
+    {
+     "f": "Five ways to weaken a causal argument",
+     "b": "Alternative cause, reverse causation, coincidence, cause present without effect, effect present without cause.",
+     "hot": true
+    },
+    {
+     "f": "Composition vs division",
+     "b": "Composition: parts have a property, so the whole does. Division: the whole has it, so each part does. Both are flaws."
+    },
+    {
+     "f": "Quantifier check for parallel questions",
+     "b": "All / most / some / none and must / probably / could must match the stimulus exactly."
+    },
+    {
+     "f": "Paradox EXCEPT strategy",
+     "b": "Four choices reconcile both facts; the credited answer is irrelevant or deepens the conflict."
+    },
+    {
+     "f": "Principle with 'unless'",
+     "b": "'Not liable unless created it' = written report + did not create → not liable; created it → principle gives no protection."
+    },
+    {
+     "f": "Typical method descriptions",
+     "b": "Counterexample, eliminating alternatives, reduction to absurdity, analogy, conceding and outweighing, questioning evidence."
+    },
+    {
+     "f": "Percentage vs number trap",
+     "b": "More tons recycled ≠ larger share recycled; more cases diagnosed ≠ more disease."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Columnist: The bike lanes on Harbor Street have not reduced car traffic there. After all, the number of cars counted on Harbor Street during the morning rush hour is the same as before the lanes were built.\n\nThe columnist's argument depends on assuming which one of the following?",
+     "o": [
+      "Morning rush-hour counts are not unrepresentative of car traffic on Harbor Street at other times of day.",
+      "Bike lanes never reduce car traffic in any city.",
+      "Most of the city's residents do not own bicycles.",
+      "The bike lanes on Harbor Street were built in response to complaints about traffic.",
+      "Car traffic on streets near Harbor Street has increased since the lanes were built."
+     ],
+     "a": 0,
+     "e": "The conclusion is about car traffic in general, but the evidence covers only the morning rush hour, so the argument needs that sample to be representative. Negate it (rush-hour counts are unrepresentative) and the conclusion collapses. The claim that bike lanes never reduce traffic anywhere is far stronger than required, and the remaining choices concern bicycle ownership, motives and other streets.",
+     "l": 1,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — necessary assumption"
+    },
+    {
+     "q": "Biologist: In the northern valley the pale form of the peppered beetle is now much rarer than the dark form. Birds spot pale beetles more easily on the soot-darkened bark there, so bird predation must be what caused the pale form to decline.\n\nThe argument relies on which one of the following assumptions?",
+     "o": [
+      "Birds in the northern valley eat no insects other than beetles.",
+      "Birds never eat beetles of the dark form.",
+      "The pale form will eventually disappear from the northern valley.",
+      "The decline of the pale form is not entirely explained by some factor unrelated to bird predation.",
+      "Soot levels in the northern valley have risen every year."
+     ],
+     "a": 3,
+     "e": "The biologist moves from a plausible mechanism to the claim that predation is the cause, so the argument must assume no unrelated factor (such as a disease striking only pale beetles) fully accounts for the decline. Negating this leaves predation with no causal role. Saying birds never eat dark beetles is too strong: predators may take some of both forms. The other choices are not required.",
+     "l": 2,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — necessary assumption"
+    },
+    {
+     "q": "Museum director: Our attendance fell last year because we raised ticket prices. Every other museum in the region that kept its prices unchanged saw its attendance rise.\n\nWhich one of the following is an assumption required by the director's argument?",
+     "o": [
+      "Visitors to museums in the region regard ticket price as the most important factor in choosing a museum.",
+      "The museum did not undergo some other change last year, such as closing its most popular exhibit, that would by itself account for the drop.",
+      "All museums in the region charge similar ticket prices.",
+      "The other museums in the region attracted visitors who used to attend the director's museum.",
+      "Attendance will recover if ticket prices are lowered again."
+     ],
+     "a": 1,
+     "e": "A causal conclusion assumes that no alternative cause explains the effect. If another change at the museum fully explained the drop, the price increase would not be the cause. Treating price as the most important factor is stronger than needed: price only has to be a cause of this decline. Visitors moving to other museums would help but is not required, and recovery after a price cut concerns the future.",
+     "l": 2,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — necessary assumption"
+    },
+    {
+     "q": "Ethicist: A rule is fair only if everyone who must obey it could reasonably accept it. Some residents of Arlow could not reasonably accept the town's new curfew. Therefore, the curfew is unfair.\n\nThe ethicist's argument requires assuming which one of the following?",
+     "o": [
+      "No rule that anyone rejects can be fair.",
+      "Most residents of Arlow object to the curfew.",
+      "A rule that everyone could reasonably accept is fair.",
+      "The curfew was adopted without consulting the residents.",
+      "Some of the residents who could not reasonably accept the curfew are among those who must obey it."
+     ],
+     "a": 4,
+     "e": "Fair → everyone who must obey could accept. To deny fairness, the argument needs someone who must obey the curfew and could not accept it. If no resident who could not accept it is bound by it (for example, it applies only to visitors), the conclusion fails. The claim that a universally acceptable rule is fair reverses the conditional, and rejection by anyone is a different, stronger standard.",
+     "l": 3,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — necessary assumption"
+    },
+    {
+     "q": "Economist: Since 2015, Corvania's minimum wage has risen faster than its average wage, yet the share of Corvanian teenagers with jobs has stayed constant. Therefore, the minimum-wage increases have not reduced employment among Corvanian teenagers.\n\nThe argument relies on which one of the following assumptions?",
+     "o": [
+      "Had the minimum wage not been raised, the share of employed teenagers would not have been substantially higher than it actually was.",
+      "Teenagers make up the majority of minimum-wage workers in Corvania.",
+      "Raising the minimum wage never reduces employment in any economy.",
+      "The average wage in Corvania has risen since 2015.",
+      "Most employed Corvanian teenagers earn more than the minimum wage."
+     ],
+     "a": 0,
+     "e": "A constant employment share shows no reduction only if employment would not otherwise have risen. If a booming economy would have lifted teen employment much higher without the wage increases, the increases did reduce it relative to that baseline. The claim about every economy is far broader than this conclusion, and the remaining choices are background facts that the argument does not need.",
+     "l": 3,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — necessary assumption"
+    },
+    {
+     "q": "Office manager: Installing motion sensors on our office lights will reduce our electricity bill. The sensors switch off the lights in empty rooms, and our lights are often left on in empty rooms.\n\nThe manager's argument assumes which one of the following?",
+     "o": [
+      "Employees deliberately leave lights on to annoy the manager.",
+      "Lighting is the largest single item in the office's electricity bill.",
+      "The sensors themselves will not use enough electricity to cancel out the savings from switching off the lights.",
+      "Motion sensors are the cheapest way to cut electricity use.",
+      "Every room in the office is empty for most of the day."
+     ],
+     "a": 2,
+     "e": "If the sensors consumed as much power as they save, the bill would not fall, so this must be true for the conclusion to hold. Lighting need not be the largest item; it only has to be reduced. Being the cheapest method concerns cost-effectiveness, not whether the bill falls, and rooms need not be empty most of the day for some savings to occur. Employee motives are irrelevant.",
+     "l": 1,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — necessary assumption"
+    },
+    {
+     "q": "Every licensed pilot at the flying club has passed a vision test. Mira has not passed a vision test. Therefore, Mira is not allowed to fly the club's aircraft.\n\nThe conclusion follows logically if which one of the following is assumed?",
+     "o": [
+      "All licensed pilots are allowed to fly the club's aircraft.",
+      "Anyone who passes a vision test is a licensed pilot.",
+      "Some people who fly the club's aircraft have not passed a vision test.",
+      "Mira has applied for a pilot's license.",
+      "Only licensed pilots are allowed to fly the club's aircraft."
+     ],
+     "a": 4,
+     "e": "Premise: licensed → passed test; by contraposition Mira is not licensed. The conclusion introduces 'allowed to fly', so we need allowed → licensed, which is what 'only licensed pilots are allowed' says. The statement that all licensed pilots are allowed reverses that link and leaves open that unlicensed people may fly. The vision-test-to-license statement is also reversed, and the claim about some flyers contradicts the conclusion.",
+     "l": 1,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — sufficient assumption"
+    },
+    {
+     "q": "Every proposal that requires new borrowing increases the city's deficit. The finance committee opposes every proposal that increases the deficit. The library expansion requires new borrowing. Hence, the library expansion will not be approved.\n\nThe conclusion follows logically if which one of the following is assumed?",
+     "o": [
+      "No proposal that the finance committee opposes is approved.",
+      "Some proposals that increase the deficit are approved.",
+      "Every proposal that is not approved was opposed by the finance committee.",
+      "The library expansion would not increase the deficit if it were scaled back.",
+      "The finance committee itself votes only on proposals that require new borrowing."
+     ],
+     "a": 0,
+     "e": "The chain gives borrowing → deficit → committee opposes, so the library is opposed. The conclusion is about approval, so we need opposed → not approved, exactly the correct statement. The claim that unapproved proposals were all opposed reverses that link. A statement that some deficit-increasing proposals pass undermines the conclusion, and a scaled-back version is not the proposal under discussion.",
+     "l": 2,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — sufficient assumption"
+    },
+    {
+     "q": "Critic: Pell's new novel uses an unreliable narrator, and any novel with an unreliable narrator invites readers to question what they are told. Hence Pell's novel has genuine literary merit.\n\nWhich one of the following, if assumed, enables the critic's conclusion to be properly drawn?",
+     "o": [
+      "Any novel that invites readers to question what they are told has genuine literary merit.",
+      "Every novel with genuine literary merit uses an unreliable narrator.",
+      "Most novels with unreliable narrators are praised by critics.",
+      "Readers enjoy being invited to question what they are told.",
+      "Pell's earlier novels lacked genuine literary merit."
+     ],
+     "a": 0,
+     "e": "The premises establish that the novel invites questioning; 'genuine literary merit' appears only in the conclusion. Linking the last premise term to the new conclusion term (invites questioning → merit) guarantees the conclusion. The statement that every meritorious novel uses an unreliable narrator runs in the wrong direction, critical praise is not merit, and readers' enjoyment and earlier novels do not establish this one's merit.",
+     "l": 2,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — sufficient assumption"
+    },
+    {
+     "q": "Herbalist: A tea can relieve insomnia only if it contains valerian root. The label on Sleepwell tea lists only chamomile and mint. Therefore, Sleepwell tea cannot relieve insomnia.\n\nWhich one of the following, if assumed, allows the herbalist's conclusion to be properly inferred?",
+     "o": [
+      "Chamomile and mint do not relieve insomnia.",
+      "Any tea that contains valerian root relieves insomnia.",
+      "Valerian root is the only herb known to relieve insomnia.",
+      "Most herbal teas list all of their ingredients on their labels.",
+      "Sleepwell tea contains no ingredients other than those listed on its label."
+     ],
+     "a": 4,
+     "e": "Relieves insomnia → contains valerian. To conclude the tea cannot relieve insomnia, we must know it lacks valerian, and the label alone does not show that unless the label is complete. The statement about chamomile and mint leaves open an unlisted valerian ingredient. The valerian-relieves statement reverses the conditional, and 'most teas' is too weak to settle this particular tea.",
+     "l": 3,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — sufficient assumption"
+    },
+    {
+     "q": "Historian: The unsigned letter could not have been written by Governor Asante. It mentions the railway bridge at Elton, and that bridge was not completed until after the governor's death.\n\nThe historian's conclusion follows logically if which one of the following is assumed?",
+     "o": [
+      "The governor never visited Elton.",
+      "Letters written by the governor always bear a date.",
+      "The bridge at Elton was being planned during the governor's lifetime.",
+      "People writing after the governor's death had reasons to imitate the governor's style.",
+      "No one wrote about the railway bridge at Elton before the bridge was completed."
+     ],
+     "a": 4,
+     "e": "The gap is between 'mentions the bridge' and 'written after the bridge existed'; the letter might discuss a planned bridge. If nobody wrote about the bridge before completion, the letter postdates the governor's death, so the governor could not have written it. The planning statement actually weakens the argument, and the dating habit and the visit tell us nothing about this undated letter.",
+     "l": 2,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — sufficient assumption"
+    },
+    {
+     "q": "Everyone who qualifies for the Harlow grant is a resident who owns a small business. No one who owns a small business is eligible for the regional tax rebate. So no one who qualifies for the Harlow grant is a first-time homeowner.\n\nThe conclusion follows logically if which one of the following is assumed?",
+     "o": [
+      "Every person eligible for the regional tax rebate is a first-time homeowner.",
+      "Every first-time homeowner is eligible for the regional tax rebate.",
+      "Some first-time homeowners own small businesses.",
+      "No resident who owns a small business qualifies for the Harlow grant.",
+      "Everyone who is eligible for the regional tax rebate qualifies for the Harlow grant."
+     ],
+     "a": 1,
+     "e": "Chain: grant → small business → not eligible for rebate. Adding first-time homeowner → eligible gives, by contraposition, not eligible → not first-time homeowner, completing grant → not first-time homeowner. The reverse statement (eligible → homeowner) does not connect. The claim that some homeowners own businesses would undercut the conclusion, and the other two choices contradict the premises.",
+     "l": 3,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — sufficient assumption"
+    },
+    {
+     "q": "Researchers found that people who drink green tea daily report fewer colds than people who do not. The researchers concluded that a compound in green tea increases resistance to colds.\n\nWhich one of the following, if true, most strengthens the researchers' conclusion?",
+     "o": [
+      "Many people who drink green tea daily also take vitamin supplements.",
+      "Green tea is more popular in some countries than in others.",
+      "Among people of similar age, diet and exercise habits, daily green tea drinkers still reported fewer colds.",
+      "Some people who never drink green tea rarely get colds.",
+      "People who drink coffee daily report more colds than people who drink green tea daily."
+     ],
+     "a": 2,
+     "e": "The weak point of a correlation is the possibility of a third factor. Showing that the difference persists when age, diet and exercise are held constant rules out several alternative causes and supports a causal role for the tea. Vitamin supplements introduce an alternative cause and weaken the argument; individual exceptions do not affect a group trend; and coffee drinkers are a different comparison group.",
+     "l": 1,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — strengthen"
+    },
+    {
+     "q": "A survey of subscribers to Garden Monthly found that 80 percent favor banning chemical pesticides in city parks. The parks board concludes that most city residents favor such a ban.\n\nWhich one of the following, if true, most strengthens the parks board's conclusion?",
+     "o": [
+      "Garden Monthly regularly publishes articles critical of pesticides.",
+      "Most Garden Monthly subscribers live outside the city.",
+      "On questions of park policy, the views of Garden Monthly subscribers closely match those of a randomly selected sample of city residents.",
+      "The ban would cost the parks board little to implement.",
+      "Eighty percent of the survey respondents also favor adding benches to city parks."
+     ],
+     "a": 2,
+     "e": "The argument generalizes from a possibly biased sample (gardening enthusiasts) to all residents. Evidence that the sample's views on park policy match those of a random sample shows that it is representative. The magazine's anti-pesticide articles and subscribers living outside the city both weaken the generalization, while cost and benches are irrelevant to residents' opinions.",
+     "l": 1,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — strengthen"
+    },
+    {
+     "q": "City official: To reduce downtown congestion, we will charge drivers a fee to enter downtown on weekdays. This will cut congestion because many drivers will switch to the commuter train.\n\nWhich one of the following, if true, most strengthens the official's argument?",
+     "o": [
+      "Weekend congestion downtown is worse than weekday congestion.",
+      "Many people who drive downtown live in areas that the commuter train does not serve.",
+      "A similar fee in another city was repealed after public protests.",
+      "The commuter train currently runs well below its capacity during weekday rush hours.",
+      "Revenue from the fee will be used to repave downtown streets."
+     ],
+     "a": 3,
+     "e": "The plan works only if drivers can actually switch. Spare train capacity at rush hour means the train can absorb the new riders, making the predicted shift realistic. Drivers living outside the train's service area weakens the plan. Weekend congestion is outside the scope of a weekday fee, repeal elsewhere concerns politics, not effectiveness, and repaving does not affect traffic volume.",
+     "l": 2,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — strengthen"
+    },
+    {
+     "q": "Sociologist: Neighborhoods with more public libraries have lower rates of juvenile crime. Thus, building libraries helps to reduce juvenile crime.\n\nWhich one of the following, if true, provides the most support for the sociologist's argument?",
+     "o": [
+      "Libraries have tended to be built in neighborhoods that already had low crime rates.",
+      "Juveniles who use libraries also tend to play after-school sports.",
+      "Some neighborhoods with many libraries have high rates of adult crime.",
+      "Library hours have been reduced in several neighborhoods.",
+      "In neighborhoods where new libraries opened, juvenile crime fell afterward, while it did not change in comparable neighborhoods without new libraries."
+     ],
+     "a": 4,
+     "e": "A before-and-after comparison with a control group establishes the right time order and rules out the idea that low-crime areas simply attract libraries. The statement that libraries were built in already low-crime areas raises reverse causation and weakens the argument. After-school sports introduces a confounding factor, adult crime is outside the scope, and reduced hours say nothing about the effect of building libraries.",
+     "l": 2,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — strengthen"
+    },
+    {
+     "q": "Restaurant owner: Our new menu has made our customers happier. Since we introduced it, the number of complaints we receive has dropped by half.\n\nWhich one of the following, if true, most seriously weakens the owner's argument?",
+     "o": [
+      "The new menu includes more vegetarian dishes than the old menu.",
+      "When the new menu was introduced, the restaurant stopped handing out comment cards, which had been the main way customers submitted complaints.",
+      "Prices on the new menu are slightly higher than on the old one.",
+      "The chef who designed the new menu trained abroad.",
+      "A few customers miss some desserts that appeared on the old menu."
+     ],
+     "a": 1,
+     "e": "The owner uses complaint numbers as a measure of satisfaction. If the main channel for complaints disappeared at the same time, the drop could reflect fewer opportunities to complain rather than happier customers, an alternative explanation. Higher prices might reduce satisfaction slightly but cannot explain a halving of complaints, and a few missed desserts is too minor; the other details are irrelevant.",
+     "l": 1,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — weaken"
+    },
+    {
+     "q": "Mayor: Our recycling program has been a success. Residents are now recycling a larger proportion of their household waste, since the number of tons of material recycled in the city rose 20 percent last year.\n\nWhich one of the following, if true, most seriously weakens the mayor's argument?",
+     "o": [
+      "The city added new recycling bins in its parks last year.",
+      "Recycled material sells for a lower price than it did a year ago.",
+      "The total weight of household waste collected in the city rose by 40 percent last year.",
+      "Some residents put items in recycling bins that the program does not accept.",
+      "Neighboring cities recycled less material last year than the year before."
+     ],
+     "a": 2,
+     "e": "The conclusion is about a proportion, but the evidence is an absolute amount. If total waste rose 40 percent while recycling rose only 20 percent, the recycled share actually fell. Lower resale prices affect revenue, not the share recycled; new park bins could explain the rise but do not undermine the claim; and neighboring cities are outside the scope of the argument.",
+     "l": 2,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — weaken"
+    },
+    {
+     "q": "Hospital report: Patients who listened to music while recovering from surgery needed 30 percent less pain medication than patients who did not. Hence listening to music reduces postoperative pain.\n\nEach of the following, if true, weakens the argument EXCEPT:",
+     "o": [
+      "Patients chose whether to listen to music, and those who did had generally undergone less invasive procedures.",
+      "The music group was much younger on average, and younger patients typically need less pain medication.",
+      "The music group recovered in a newer wing where a more effective pain medication was standard.",
+      "Patients who listened to music for longer periods needed even less medication than those who listened only briefly.",
+      "Staff asked patients wearing headphones less often whether they were in pain."
+     ],
+     "a": 3,
+     "e": "In an EXCEPT question, four choices weaken and the credited one does not. A dose–response pattern (more music, less medication) actually strengthens a causal claim. The other four each offer an alternative explanation: less invasive surgery, younger patients, a better drug, or fewer pain checks could all lower medication use without music reducing pain.",
+     "l": 3,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — weaken"
+    },
+    {
+     "q": "Lawyer: Requiring jurors to take notes during trials will improve the accuracy of verdicts. After all, students who take notes during lectures perform better on exams than students who do not.\n\nWhich one of the following, if true, most weakens the lawyer's argument?",
+     "o": [
+      "Students who choose to take notes tend to be more motivated than those who do not, whereas jurors would be required to take notes regardless of motivation.",
+      "Some jurors already take notes voluntarily.",
+      "Jurors in some countries are not permitted to take notes.",
+      "Note-taking materials are inexpensive to provide.",
+      "Many exams test material that also appears in textbooks."
+     ],
+     "a": 0,
+     "e": "The argument relies on an analogy and a correlation among students who choose to take notes. If motivation explains their better results, forcing note-taking on jurors may not produce the same benefit, so the analogy breaks down. Voluntary note-taking by some jurors, practices abroad and cost do not address whether notes improve accuracy, and textbook overlap does not target the inference.",
+     "l": 1,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — weaken"
+    },
+    {
+     "q": "Agronomist: Farmers in the Lowland region should switch from corn to sorghum. Sorghum needs 30 percent less water than corn, and the region's reservoirs are expected to run increasingly short of water.\n\nWhich one of the following, if true, most seriously weakens the agronomist's argument?",
+     "o": [
+      "Sorghum is less familiar to consumers in the region than corn.",
+      "The region's reservoirs have run short of water in the past.",
+      "Corn in the Lowland region is watered mainly by rainfall rather than by irrigation from the region's reservoirs.",
+      "Sorghum can be harvested with the same machinery used for corn.",
+      "Several neighboring regions also face water shortages."
+     ],
+     "a": 2,
+     "e": "The recommendation assumes that switching crops would relieve pressure on the scarce reservoir water. If corn draws mainly on rainfall, its lower-water substitute saves little reservoir water, so the reason for switching largely disappears. Consumer familiarity raises a marketing issue without attacking the water rationale, shared machinery supports the switch, and past or neighboring shortages are irrelevant.",
+     "l": 3,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — weaken"
+    },
+    {
+     "q": "Ana's neighbor was away when a cat became trapped on Ana's roof. Ana took the neighbor's ladder from an unlocked shed without asking, rescued the cat, and returned the ladder undamaged an hour later. Ana acted acceptably.\n\nWhich one of the following principles, if valid, most helps to justify the conclusion above?",
+     "o": [
+      "Borrowing another person's property without permission is never acceptable.",
+      "One should ask permission before borrowing property, even in an emergency.",
+      "A person who damages borrowed property must pay for its repair.",
+      "Using another person's property without permission is acceptable if it prevents harm, the owner cannot be asked in time, and the property is promptly returned undamaged.",
+      "Borrowing property without permission is acceptable only if the owner has lent that property before."
+     ],
+     "a": 3,
+     "e": "A justifying principle must cover the facts and yield the conclusion. Every condition in the correct principle is met: harm was prevented, the owner was away, and the ladder came back promptly and undamaged, so the action is acceptable. Two choices condemn the action, the repair rule does not apply, and the 'lent before' condition cannot be confirmed from the facts.",
+     "l": 1,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — principle"
+    },
+    {
+     "q": "Principle: A journalist should not publish information obtained from a confidential source unless the information concerns a matter of significant public interest and has been confirmed by an independent source.\n\nWhich one of the following judgments most closely conforms to the principle above?",
+     "o": [
+      "Reporter Ortiz may publish a confidential source's confirmed account of a senator's private vacation plans, because it has been independently confirmed.",
+      "Reporter Lin should not publish a confidential source's claim that a city contractor overbilled the city, because no independent source has confirmed it.",
+      "Reporter Kaye should publish a confirmed report from a confidential source about hospital fraud, because the matter is of significant public interest.",
+      "Reporter Webb should not publish a confirmed report about a mayor's bribery, because it came from a confidential source.",
+      "Reporter Amin may publish an unconfirmed report from a confidential source about the school budget, because budgets concern the public."
+     ],
+     "a": 1,
+     "e": "The principle gives two necessary conditions for publishing. When one is missing (no confirmation), the journalist should not publish, which is the reasoning about the contractor. The principle never says a journalist should publish when both conditions hold, so the hospital judgment goes beyond it. The vacation plans lack public interest, and the budget report lacks confirmation.",
+     "l": 2,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — principle"
+    },
+    {
+     "q": "Commentator: The festival committee was wrong to cancel the riverside fireworks merely because a few residents complained about the noise. The display has been held for fifty years, is enjoyed by thousands of people, and lasts only twenty minutes.\n\nThe commentator's reasoning most closely conforms to which one of the following principles?",
+     "o": [
+      "A long-standing public event that benefits many people should not be cancelled because of a brief inconvenience to a few.",
+      "Public events should be cancelled whenever a majority of residents object to them.",
+      "Events enjoyed by thousands of people should be expanded rather than shortened.",
+      "Noise complaints should be investigated before any action is taken on them.",
+      "Committees should consult all residents before scheduling any public event."
+     ],
+     "a": 0,
+     "e": "The commentator weighs tradition, a large benefit and a short duration against the complaints of a few, which is what the correct principle expresses. The majority-objection principle concerns a situation not described, expansion goes beyond the conclusion, and the commentator never argues about investigating complaints or consulting residents in advance.",
+     "l": 3,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — principle"
+    },
+    {
+     "q": "Principle: A tenant who reports a hazard to the landlord in writing is not liable for damage the hazard later causes, unless the tenant created the hazard.\n\nWhich one of the following applications of the principle is most justified?",
+     "o": [
+      "Ellis reported in writing a frayed lamp cord that Ellis had damaged; the cord later started a fire, so Ellis is not liable.",
+      "Rao reported a leaking pipe to the landlord in writing; the pipe later burst and flooded the unit below. Rao did not cause the leak, so Rao is not liable for the flood damage.",
+      "Fox told the landlord by phone about a broken step, so Fox is not liable for an injury the step later caused.",
+      "Gill never reported a cracked window, so Gill is liable for the damage the window later caused.",
+      "Hu reported a faulty heater in writing, so the landlord is liable for any damage the heater causes."
+     ],
+     "a": 1,
+     "e": "The principle states that a written report, by a tenant who did not create the hazard, is sufficient for non-liability. Rao meets both conditions. Ellis created the hazard, which triggers the exception; Fox's report was not written, so the principle is silent; concluding liability for Gill wrongly negates the sufficient condition; and the principle says nothing about the landlord's liability.",
+     "l": 3,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — principle"
+    },
+    {
+     "q": "Every member of the Westfield choir can read music. Tomas cannot read music. Therefore, Tomas is not a member of the Westfield choir.\n\nWhich one of the following arguments is most similar in its pattern of reasoning to the argument above?",
+     "o": [
+      "All certified divers at the resort have completed a rescue course. Lena has completed a rescue course. So Lena is a certified diver at the resort.",
+      "Most certified divers at the resort have completed a rescue course. Lena has not, so Lena is probably not a certified diver there.",
+      "All certified divers at the resort have completed a rescue course. Lena has not completed a rescue course. So Lena is not a certified diver at the resort.",
+      "Some certified divers at the resort have completed a rescue course. Lena is a certified diver, so Lena has completed the course.",
+      "Every apple in this basket is ripe. This apple is ripe, so it came from this basket."
+     ],
+     "a": 2,
+     "e": "The original is a valid contrapositive: all A are B; x is not B; so x is not A. The diver argument has exactly this form. The version in which Lena completed the course affirms the necessary condition, and so does the apple argument, both invalid. The 'most… probably' version changes the strength of both premise and conclusion, and the 'some' version draws an unsupported conclusion.",
+     "l": 1,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — parallel reasoning"
+    },
+    {
+     "q": "Most of the apartments in the Larch Building have balconies. The apartment that Kim rented is in the Larch Building. So Kim's apartment probably has a balcony.\n\nThe reasoning in which one of the following is most similar to that in the argument above?",
+     "o": [
+      "Most of the bakeries on Fifth Street open before seven. The bakery that sells the best rye bread is on Fifth Street, so it probably opens before seven.",
+      "Most of the bakeries on Fifth Street open before seven. The bakery that sells the best rye bread is on Fifth Street, so it certainly opens before seven.",
+      "Most bakeries that open before seven are on Fifth Street. The rye bakery opens before seven, so it is probably on Fifth Street.",
+      "Every bakery on Fifth Street opens before seven. The rye bakery is on Fifth Street, so it opens before seven.",
+      "Most of the bakeries on Fifth Street open before seven. The rye bakery does not, so it is probably not on Fifth Street."
+     ],
+     "a": 0,
+     "e": "The original moves from 'most A are B' and 'x is A' to 'x is probably B'. The rye-bakery argument with 'probably' copies each element, including the hedged conclusion. The 'certainly' version overstates the conclusion, one version reverses the group relationship, one uses 'every' instead of 'most', and the last argues from not-B to not-A, a different structure.",
+     "l": 2,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — parallel reasoning"
+    },
+    {
+     "q": "If the river bridge is closed, traffic will be diverted through Milltown. If traffic is diverted through Milltown, Milltown's shops will gain customers. Thus, if the river bridge is closed, Milltown's shops will gain customers.\n\nWhich one of the following arguments is most similar in its logical features to the argument above?",
+     "o": [
+      "If the coach changes the lineup, the team will play more defensively. If attendance drops, the team will play more defensively. So if the coach changes the lineup, attendance will drop.",
+      "If the coach changes the lineup, the team will play more defensively, and if it plays more defensively, attendance will drop. Attendance has dropped, so the coach changed the lineup.",
+      "If the coach changes the lineup, the team will play more defensively, and if it plays more defensively, attendance will drop. So if the coach does not change the lineup, attendance will not drop.",
+      "If the coach changes the lineup, the team will play more defensively, and if it plays more defensively, attendance will drop. So if attendance drops, the coach must have changed the lineup.",
+      "Attendance will drop if the team plays more defensively, and the team will play more defensively if the coach changes the lineup. Therefore, a lineup change by the coach would lead to a drop in attendance."
+     ],
+     "a": 4,
+     "e": "The original chains A → B and B → C into A → C. The correct argument states the same two conditionals in reversed order but still concludes lineup change → attendance drop, the same valid chain. The other versions share a middle term incorrectly, affirm the consequent, deny the antecedent, or reverse the conclusion; similar wording can hide a different structure.",
+     "l": 3,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — parallel reasoning"
+    },
+    {
+     "q": "The missing file was either deleted by the system or moved by a user. The system log shows that no files were deleted that day. So the file was moved by a user.\n\nWhich one of the following exhibits a pattern of reasoning most similar to that in the argument above?",
+     "o": [
+      "The rattling noise comes either from the furnace or from the water heater. The furnace is rattling, so the water heater must be silent.",
+      "The rattling noise comes either from the furnace or from the water heater. The technician confirmed that the furnace runs silently, so the noise comes from the water heater.",
+      "If the furnace is broken, it rattles. The furnace is rattling, so it is broken.",
+      "The noise comes from the furnace or the water heater. The furnace is new, and new furnaces seldom rattle, so the noise probably comes from the water heater.",
+      "Neither the furnace nor the water heater is rattling, so the noise must come from the pipes."
+     ],
+     "a": 1,
+     "e": "The original is a disjunctive argument: A or B; not A; so B. The furnace-silent version matches exactly. Concluding that the heater is silent because the furnace rattles wrongly treats 'or' as excluding both; the broken-furnace argument affirms the consequent; the 'seldom rattle' version is probabilistic; and the pipes argument introduces a third option not found in the premises.",
+     "l": 1,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — parallel reasoning"
+    },
+    {
+     "q": "Every successful restaurant on Elm Street advertises online. The Corner Bistro advertises online. Therefore, the Corner Bistro is successful.\n\nThe flawed reasoning in which one of the following is most similar to that in the argument above?",
+     "o": [
+      "All the winning entries used original data. Priya's entry did not use original data. Therefore, Priya's entry did not win.",
+      "All the winning entries in the science fair used original data. Priya's entry used original data. Therefore, Priya's entry is a winning entry.",
+      "No winning entry used copied data. Priya's entry used copied data. Therefore, Priya's entry did not win.",
+      "Most winning entries used original data. Priya's entry used original data. So Priya's entry probably won.",
+      "Some winning entries used original data. Priya's entry won. So Priya's entry used original data."
+     ],
+     "a": 1,
+     "e": "The original affirms the necessary condition: successful → advertises; the bistro advertises; so it is successful. The science-fair argument commits the identical error with 'winning entry' and 'original data'. The arguments about entries that did not use original data or used copied data are valid. The 'most… probably' version is a different and weaker inference, and the 'some' version is flawed in a different way.",
+     "l": 2,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — parallel flaw"
+    },
+    {
+     "q": "Each player on the Falcons is among the best individual athletes in the league. Therefore, the Falcons must be the best team in the league.\n\nWhich one of the following contains a flaw most similar to the flaw in the argument above?",
+     "o": [
+      "Chef Ruiz's stew is the best dish in the region, so each of its ingredients must be of the highest quality.",
+      "Most of the ingredients in Chef Ruiz's stew are of high quality, so the stew is probably good.",
+      "Chef Ruiz has won several cooking awards, so the stew must be excellent.",
+      "Every ingredient in Chef Ruiz's stew is of the highest quality, so the stew must be the best dish served in the region.",
+      "Chef Ruiz's stew sold out every night this week, so it must be popular with diners."
+     ],
+     "a": 3,
+     "e": "The original assumes that a whole has a property because each of its parts does (composition). The stew argument reasons the same way from excellent ingredients to the best dish. Reasoning from the best dish to its ingredients is the reverse error (division). The 'most… probably' argument is moderate and reasonable, the awards argument relies on reputation, and selling out does indicate popularity.",
+     "l": 3,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — parallel flaw"
+    },
+    {
+     "q": "Only students who complete the summer reading may join the honors seminar. Jae completed the summer reading. So Jae will join the honors seminar.\n\nWhich one of the following arguments is flawed in the most similar way?",
+     "o": [
+      "Only travelers with a valid passport can board the international flight. Mo lacks a valid passport. Therefore, Mo cannot board.",
+      "Any traveler with a valid passport can board the international flight. Mo has a valid passport. Therefore, Mo can board.",
+      "Only travelers with a valid passport can board the international flight. Mo boarded it. Therefore, Mo has a valid passport.",
+      "Only travelers with a valid passport can board the international flight. Mo has a valid passport. Therefore, Mo can board the international flight.",
+      "Only travelers with a valid passport can board the international flight. Most travelers have passports. Therefore, most travelers can board."
+     ],
+     "a": 3,
+     "e": "'Only X may Y' makes X necessary, not sufficient. The original treats completing the reading as enough to join, and the passport argument treats having a passport as enough to board: the same confusion. The arguments in which Mo lacks a passport or boarded are valid uses of the rule, the 'any traveler' argument is valid because the premise states sufficiency, and the 'most travelers' version makes a different quantity error.",
+     "l": 2,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — parallel flaw"
+    },
+    {
+     "q": "After the town of Bexley installed brighter streetlights, the number of nighttime car accidents in the town rose, even though brighter lighting generally makes it easier for drivers to see.\n\nWhich one of the following, if true, most helps to resolve the apparent discrepancy?",
+     "o": [
+      "Brighter streetlights cost more to operate than the old ones.",
+      "Most accidents in Bexley occur during the daytime.",
+      "At about the time the lights were installed, a new highway exit opened that sharply increased nighttime traffic through Bexley.",
+      "Towns with brighter streetlights generally have fewer nighttime accidents.",
+      "Some residents complained that the new lights made it hard to sleep."
+     ],
+     "a": 2,
+     "e": "A good resolution lets both facts be true. If nighttime traffic rose sharply, accidents could rise in total even if each driver sees better. Operating costs and sleep complaints do not affect accident counts. Daytime accidents are outside the discrepancy, and the claim that brighter towns have fewer accidents only deepens the puzzle.",
+     "l": 1,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — resolve a discrepancy"
+    },
+    {
+     "q": "Health officials report that the number of diagnosed cases of a slow-developing thyroid condition tripled over the past decade. Yet the death rate from the condition has not changed.\n\nWhich one of the following, if true, most helps to explain the facts described?",
+     "o": [
+      "The condition is more common in older adults than in younger adults.",
+      "The number of physicians specializing in thyroid disease has fallen.",
+      "Treatments for the condition have not changed in the past decade.",
+      "A newly widespread imaging technique detects small, harmless forms of the condition that previously went unnoticed.",
+      "Diagnosed cases of several unrelated conditions have also increased."
+     ],
+     "a": 3,
+     "e": "If the extra diagnoses are mostly harmless cases found by better imaging, the number of cases can triple while the number of deaths stays the same. Unchanged treatment and fewer specialists make the stable death rate more puzzling, not less. Age distribution and trends in unrelated conditions do not connect the two facts.",
+     "l": 2,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — resolve a discrepancy"
+    },
+    {
+     "q": "Sales of Brand Q's electric bicycles doubled last year, but Brand Q's total profit from bicycles fell.\n\nEach of the following, if true, helps to resolve the apparent discrepancy EXCEPT:",
+     "o": [
+      "Brand Q cut the price of its electric bicycles below production cost to win market share.",
+      "Sales of Brand Q's much more profitable racing bicycles collapsed last year.",
+      "A battery recall cost Brand Q more than its electric bicycles earned.",
+      "Brand Q's large factory-expansion costs were counted against its bicycle profits.",
+      "Industry-wide sales of electric bicycles also doubled last year."
+     ],
+     "a": 4,
+     "e": "Each explaining choice shows how more electric-bike sales could coexist with lower bicycle profit: money-losing prices, collapse of a more profitable line, recall costs or expansion costs. That industry sales also doubled tells us nothing about Brand Q's costs or margins, so it leaves the discrepancy unexplained. In EXCEPT questions, test each choice against both facts.",
+     "l": 3,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — resolve a discrepancy"
+    },
+    {
+     "q": "The city's new crosstown bus line has carried more passengers each month than the transit agency projected. Nevertheless, the agency reports that the line has increased its total operating deficit by more than expected.\n\nWhich one of the following, if true, most helps to resolve the apparent conflict?",
+     "o": [
+      "The new line runs through densely populated neighborhoods.",
+      "Ridership on the new line is highest during rush hours.",
+      "Most of the new line's riders previously took other city bus lines with the same fare, so the agency's total fare revenue barely changed while its costs rose.",
+      "The agency projected ridership using data from similar lines in other cities.",
+      "The buses on the new line use less fuel than the agency's older buses."
+     ],
+     "a": 2,
+     "e": "High ridership on one line would be expected to cover more of its costs. If the riders were simply diverted from other lines at the same fare, the agency gained little new revenue while paying to run extra buses, so the deficit grew. Fuel-efficient buses deepen the puzzle, and population density, rush-hour peaks and the projection method do not explain the higher deficit.",
+     "l": 3,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — resolve a discrepancy"
+    },
+    {
+     "q": "Philosopher: Some people say a law is just simply because a majority voted for it. But a majority once voted to deny a group of citizens the right to own property, and that law was plainly unjust. So majority approval cannot be what makes a law just.\n\nThe philosopher's argument proceeds by",
+     "o": [
+      "appealing to the authority of legal experts",
+      "arguing that a claim must be true because it has not been proven false",
+      "showing that two claims made by opponents contradict each other",
+      "inferring a general rule from a single example of a just law",
+      "presenting a case that meets a proposed condition but lacks the property the condition is claimed to guarantee"
+     ],
+     "a": 4,
+     "e": "The view under attack says majority approval is sufficient for justice. The philosopher offers a counterexample: a law that had majority approval and yet was unjust. Describing this abstractly gives the correct choice. No experts are cited, there is no appeal to ignorance, the opponents' claims are not shown to conflict with one another, and the example is of an unjust law, not a just one.",
+     "l": 1,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — method of reasoning"
+    },
+    {
+     "q": "Detective: The thief must have known the alarm code. The alarm did not sound, the door was not forced, and the security company has no record of a system malfunction. Disabling the alarm without one of these signs requires knowing the code.\n\nThe detective's reasoning proceeds by",
+     "o": [
+      "generalizing from a sample of similar burglaries",
+      "ruling out alternative explanations for how the alarm was prevented from sounding",
+      "undermining the credibility of a witness",
+      "drawing an analogy between two crimes",
+      "showing that an opposing view leads to a contradiction"
+     ],
+     "a": 1,
+     "e": "The detective eliminates the other ways the alarm could have been defeated (forced entry, malfunction) and concludes that the remaining explanation, knowledge of the code, must be correct. No other burglaries are discussed, no witness is mentioned, there is no analogy, and no opposing view is reduced to a contradiction.",
+     "l": 1,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — method of reasoning"
+    },
+    {
+     "q": "Kai: Requiring adult cyclists to wear helmets would reduce head injuries, so the city should adopt the requirement.\nLee: Cities that adopted such requirements saw cycling decline sharply, and fewer cyclists means less of the health benefit that cycling provides. The injuries prevented were outweighed by that loss.\n\nLee responds to Kai's argument by",
+     "o": [
+      "granting that the requirement may prevent some injuries while arguing that a consequence Kai overlooks makes the policy undesirable overall",
+      "disputing Kai's claim that helmets reduce head injuries",
+      "questioning Kai's motives for proposing the requirement",
+      "arguing that the city lacks the legal authority to impose the requirement",
+      "drawing an analogy between helmet rules for cyclists and for motorcyclists"
+     ],
+     "a": 0,
+     "e": "Lee speaks of 'the injuries prevented', implicitly accepting Kai's premise, and then introduces an overlooked cost, the drop in cycling and its health benefits, that outweighs the gain. Lee therefore does not dispute the safety claim. Nothing in Lee's reply concerns Kai's motives, legal authority or motorcycles.",
+     "l": 3,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — method of reasoning"
+    },
+    {
+     "q": "Critic: The council claims that any building more than a century old deserves protection from demolition. But if that were true, the crumbling shed behind the old mill, built in 1890, would have to be preserved at public expense, and no one would seriously propose that.\n\nThe critic's argument proceeds by",
+     "o": [
+      "pointing out that the council has applied its principle inconsistently",
+      "providing evidence that most old buildings lack historical value",
+      "arguing that the principle is supported by too few examples",
+      "showing that accepting the council's principle would lead to a consequence that is clearly unacceptable",
+      "questioning the motives of the council members"
+     ],
+     "a": 3,
+     "e": "This is a reduction to absurdity: the critic applies the council's general principle to a case where its result is plainly unacceptable, which undermines the principle. The critic does not claim the council has been inconsistent, offers no statistics about old buildings, does not discuss the evidence behind the principle and makes no remarks about motives.",
+     "l": 2,
+     "k": "LSAC, Types of LSAT Questions: Logical Reasoning — method of reasoning"
+    }
+   ]
+  },
+  {
    "id": "ulsat_rc",
    "title": "Reading Comprehension: Main Point, Attitude, Structure, Inference, Comparative Passages",
    "minutes": 10,

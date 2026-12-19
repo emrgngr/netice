@@ -1639,6 +1639,680 @@
      "k": "Sécurité routière (perception et vitesse)"
     }
    ]
+  },
+  {
+   "id": "ufr_code_conducteur",
+   "title": "Le conducteur, les autres usagers, le véhicule, les premiers secours et le permis à points",
+   "minutes": 14,
+   "kaynak": "Code de la route (partie législative et réglementaire) ; programme de l'épreuve théorique générale (ETG) du permis B, thèmes : le conducteur, la route, les autres usagers, réglementation générale, porter secours, précautions en quittant le véhicule, éléments mécaniques et équipements de sécurité, environnement",
+   "summary": [
+    [
+     "L'épreuve théorique",
+     "L'examen du code porte sur des thèmes officiels : le conducteur, la route, les autres usagers, la réglementation, porter secours, les précautions en quittant le véhicule, la mécanique et les équipements, l'environnement. Ce chapitre approfondit les thèmes humains, techniques et réglementaires qui ne relèvent pas de la circulation pure."
+    ],
+    [
+     "Perception et temps de réaction",
+     "Le temps de réaction d'un conducteur attentif est d'environ une seconde ; à 72 km/h on parcourt déjà 20 m sans freiner. Fatigue, alcool, téléphone ou émotions allongent ce délai. La nuit, en cas d'éblouissement, on regarde le bord droit de la chaussée et on ralentit."
+    ],
+    [
+     "Alcool, drogues, somnolence",
+     "Un verre « standard » servi au bar contient environ 10 g d'alcool pur, quelle que soit la boisson. L'élimination est lente (de l'ordre de 0,10 à 0,15 g/l par heure) et rien ne l'accélère. Les associations alcool-cannabis multiplient le risque. La somnolence est plus fréquente la nuit et en début d'après-midi."
+    ],
+    [
+     "Permis probatoire",
+     "Le permis B peut être obtenu dès 17 ans. Le permis probatoire commence avec 6 points : sans infraction, +2 points par an pendant 3 ans (filière classique) ou +3 points par an pendant 2 ans (AAC), jusqu'à 12. Disque « A » obligatoire à l'arrière, taux d'alcool limité à 0,2 g/l. Une infraction entraînant un retrait d'au moins 3 points impose un stage de sensibilisation."
+    ],
+    [
+     "Points et amendes",
+     "La perte de points est une sanction administrative distincte de l'amende. Exemples : téléphone tenu en main 3 points et 135 € ; feu rouge ou stop non respecté 4 points ; refus de priorité à un piéton 6 points ; alcoolémie de 0,5 à 0,8 g/l 6 points. Depuis 2024, un excès de vitesse de moins de 5 km/h ne retire plus de point. À zéro point, le permis est invalidé."
+    ],
+    [
+     "Les autres usagers",
+     "Tramway, transports en commun, cars scolaires, cyclistes, piétons et engins de déplacement personnel ont des règles propres. En agglomération, on facilite le départ d'un bus qui quitte son arrêt. Les trottinettes électriques : 14 ans minimum, 25 km/h maximum, interdites sur les trottoirs. Les sas vélos sont interdits aux voitures."
+    ],
+    [
+     "Éclairage et équipements",
+     "Feux de croisement ≈ 30 m, feux de route ≈ 100 m. Le feu de brouillard arrière s'utilise seulement par brouillard ou neige. En zone de montagne désignée, du 1er novembre au 31 mars, il faut des pneus hiver ou des équipements amovibles. Le permis B autorise une remorque légère (PTAC ≤ 750 kg) ; au-delà, des conditions de masse s'appliquent."
+    ],
+    [
+     "Mécanique et conduite",
+     "Aquaplaning : ne pas freiner, lever le pied, tenir le volant droit. Un niveau de liquide de frein qui baisse signale l'usure des plaquettes ou une fuite. Les objets non arrimés deviennent des projectiles en cas de choc. Une galerie de toit augmente la résistance de l'air et la consommation."
+    ],
+    [
+     "Accident et constat",
+     "Le constat amiable est rempli et signé par les deux conducteurs et transmis à l'assureur dans les 5 jours ouvrés. Quitter les lieux d'un accident sans s'identifier est un délit de fuite. Fumée sous le capot : arrêter, couper le contact, faire sortir les passagers, s'éloigner, alerter."
+    ],
+    [
+     "Premiers secours et environnement",
+     "Le défibrillateur automatisé externe peut être utilisé par toute personne : il guide vocalement. Obstruction totale des voies aériennes : 5 claques dans le dos puis 5 compressions abdominales. On ne donne ni à boire ni à manger à un blessé. La vignette Crit'Air classe les véhicules selon leurs émissions et conditionne l'accès aux zones à faibles émissions."
+    ]
+   ],
+   "mustKnow": [
+    "Temps de réaction ≈ 1 s : distance parcourue = vitesse en m/s (km/h ÷ 3,6).",
+    "Un verre standard ≈ 10 g d'alcool pur ; rien n'accélère l'élimination.",
+    "Permis B dès 17 ans ; probatoire : 6 points au départ, +2/an (3 ans) ou +3/an avec l'AAC (2 ans).",
+    "Disque « A » obligatoire pendant la période probatoire ; alcool limité à 0,2 g/l.",
+    "Retrait d'au moins 3 points en période probatoire : stage de sensibilisation obligatoire.",
+    "Téléphone tenu en main : 135 € et 3 points ; feu rouge ou stop : 4 points ; piéton non respecté : 6 points.",
+    "Excès de vitesse < 5 km/h : plus de retrait de point depuis le 1er janvier 2024 (amende maintenue).",
+    "Solde de points nul : permis invalidé, nouveau permis après un délai (6 mois au minimum).",
+    "Trottinette électrique : 14 ans minimum, 25 km/h maximum, pas sur le trottoir.",
+    "Feux de croisement ≈ 30 m ; feux de route ≈ 100 m ; antibrouillard arrière : brouillard ou neige uniquement.",
+    "Aquaplaning : pas de freinage, lever le pied, volant droit.",
+    "Constat amiable : à l'assureur dans les 5 jours ouvrés ; défibrillateur utilisable par tous."
+   ],
+   "haps": [
+    {
+     "f": "Gain de points annuel en permis probatoire avec l'AAC ?",
+     "b": "+3 points par an (6 → 9 → 12 en deux ans), sans infraction",
+     "hot": true
+    },
+    {
+     "f": "Que faire en cas d'aquaplaning ?",
+     "b": "Ne pas freiner, lever le pied de l'accélérateur, tenir le volant droit jusqu'à retrouver l'adhérence",
+     "hot": true
+    },
+    {
+     "f": "Combien de mètres parcourus pendant 1 s de réaction à 90 km/h ?",
+     "b": "Environ 25 m (90 ÷ 3,6)"
+    },
+    {
+     "f": "Sanction pour un téléphone tenu en main au volant ?",
+     "b": "Amende de 135 € (4e classe) et retrait de 3 points"
+    },
+    {
+     "f": "Trottinette électrique : âge et vitesse ?",
+     "b": "14 ans minimum, 25 km/h maximum, circulation interdite sur le trottoir"
+    },
+    {
+     "f": "Feu de brouillard arrière : quand ?",
+     "b": "Seulement par brouillard ou chute de neige, jamais par simple pluie"
+    },
+    {
+     "f": "Victime qui s'étouffe et ne peut plus parler ni tousser ?",
+     "b": "5 claques vigoureuses dans le dos, puis 5 compressions abdominales, en alternance"
+    },
+    {
+     "f": "Délai pour envoyer le constat amiable ?",
+     "b": "5 jours ouvrés à son assureur"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Un conducteur attentif roule à 72 km/h. Un obstacle apparaît. Quelle distance parcourt-il pendant sa seconde de temps de réaction, avant même de toucher la pédale de frein ?",
+     "o": [
+      "Environ 7 m",
+      "Environ 20 m",
+      "Environ 40 m",
+      "Environ 2 m",
+      "Environ 72 m"
+     ],
+     "a": 1,
+     "e": "Pendant le temps de réaction (environ une seconde), la voiture continue à la même vitesse. 72 km/h correspondent à 72 ÷ 3,6 = 20 m/s : en une seconde, le véhicule parcourt donc environ 20 m (réponse 20 m). 72 m confond km/h et mètres ; 7 m divise par 10 ; 40 m correspond à deux secondes, cas d'un conducteur fatigué ou distrait.",
+     "l": 1,
+     "k": "Programme de l'ETG — le conducteur : temps de réaction, distance parcourue"
+    },
+    {
+     "q": "La nuit, sur une route sans éclairage, vous êtes ébloui par les feux d'un véhicule qui arrive en face. Quel est le bon comportement ?",
+     "o": [
+      "Fermer les yeux un court instant",
+      "Fixer les phares de l'autre véhicule pour estimer sa distance",
+      "Allumer vos feux de route pour signaler la gêne",
+      "Accélérer pour réduire la durée de l'éblouissement",
+      "Ralentir et porter le regard vers le bord droit de la chaussée"
+     ],
+     "a": 4,
+     "e": "L'éblouissement réduit fortement la vision pendant plusieurs secondes. Il faut diminuer la vitesse et regarder le bord droit de la route pour garder sa trajectoire. Répondre en allumant les feux de route éblouit l'autre conducteur et double le danger ; fixer les phares aggrave l'éblouissement ; accélérer ou fermer les yeux revient à rouler à l'aveugle.",
+     "l": 1,
+     "k": "Programme de l'ETG — le conducteur : perception, conduite de nuit"
+    },
+    {
+     "q": "Un demi de bière (25 cl), un verre de vin (10 cl) et un verre de whisky (3 cl), servis dans un bar, contiennent :",
+     "o": [
+      "Aucun alcool pour la bière servie pression",
+      "Environ 1 g d'alcool chacun",
+      "À peu près la même quantité d'alcool pur, environ 10 g",
+      "Beaucoup plus d'alcool pour la bière, car le volume est le plus grand",
+      "Beaucoup plus d'alcool pour le whisky, car il est plus fort"
+     ],
+     "a": 2,
+     "e": "Les doses servies dans les bars sont adaptées au degré de la boisson : plus la boisson est forte, plus le verre est petit. Chacun de ces verres « standard » contient environ 10 g d'alcool pur et fait monter l'alcoolémie de façon comparable. Croire qu'une bière est moins dangereuse qu'un whisky est un piège classique ; une bière pression contient bien de l'alcool.",
+     "l": 2,
+     "k": "Programme de l'ETG — le conducteur : alcool, unité d'alcool"
+    },
+    {
+     "q": "Un jeune conducteur en période probatoire a un taux de 0,5 g/l de sang à 1 h du matin. L'alcoolémie baisse d'environ 0,10 à 0,15 g/l par heure selon les personnes. À partir de quand, au plus tôt, peut-il espérer être sous sa limite de 0,2 g/l ?",
+     "o": [
+      "Après un café fort et une courte sieste",
+      "Pas avant 3 h du matin environ, et peut-être seulement vers 4 h",
+      "Immédiatement, car 0,5 g/l est la limite légale",
+      "Vers 2 h du matin dans tous les cas",
+      "Dès 1 h 30 s'il boit beaucoup d'eau"
+     ],
+     "a": 1,
+     "e": "Il doit perdre 0,5 − 0,2 = 0,3 g/l. Au rythme le plus rapide (0,15 g/l par heure), cela prend 2 heures, soit 3 h du matin ; au rythme de 0,10 g/l par heure, 3 heures, soit 4 h. Rien n'accélère l'élimination (eau, café, sommeil). La limite de 0,5 g/l ne vaut pas pour un permis probatoire : sa limite est de 0,2 g/l, soit en pratique zéro verre.",
+     "l": 3,
+     "k": "Code de la route, art. R234-1 (taux d'alcool, permis probatoire)"
+    },
+    {
+     "q": "À quels moments de la journée le risque d'endormissement au volant est-il le plus élevé ?",
+     "o": [
+      "En fin d'après-midi uniquement",
+      "En milieu de matinée uniquement",
+      "Jamais pour un conducteur qui a moins de 25 ans",
+      "La nuit, surtout en fin de nuit, et en début d'après-midi",
+      "Seulement après un repas léger"
+     ],
+     "a": 3,
+     "e": "L'horloge biologique provoque une baisse naturelle de vigilance la nuit (en particulier entre 2 h et 5 h) et en début d'après-midi, effet accentué par un repas copieux. Les jeunes conducteurs, souvent en manque de sommeil, sont particulièrement concernés. Seule une pause, voire une courte sieste, est efficace ; ouvrir la fenêtre ou monter le son ne suffit pas.",
+     "l": 2,
+     "k": "Programme de l'ETG — le conducteur : fatigue et somnolence"
+    },
+    {
+     "q": "Un conducteur a consommé de l'alcool et du cannabis au cours d'une soirée. Quelle affirmation est exacte ?",
+     "o": [
+      "Le cannabis annule les effets de l'alcool",
+      "Seul l'alcool est sanctionné au volant",
+      "Le risque disparaît après une heure de sommeil",
+      "Le cannabis améliore les réflexes",
+      "Les effets se cumulent et le risque d'accident mortel est bien plus élevé qu'avec un seul de ces produits"
+     ],
+     "a": 4,
+     "e": "L'alcool et le cannabis perturbent tous deux la perception, la coordination et le jugement ; associés, leurs effets s'ajoutent et se renforcent, multipliant le risque d'accident mortel. La conduite après usage de stupéfiants est un délit, sanctionné indépendamment de l'alcool, et les deux infractions peuvent être cumulées. Aucun produit n'en annule un autre.",
+     "l": 3,
+     "k": "Code de la route, art. L235-1 (stupéfiants) et L234-1 (alcool)"
+    },
+    {
+     "q": "Depuis le 1er janvier 2024, à partir de quel âge peut-on obtenir le permis B en France ?",
+     "o": [
+      "15 ans",
+      "18 ans",
+      "16 ans",
+      "17 ans",
+      "21 ans"
+     ],
+     "a": 3,
+     "e": "Depuis le 1er janvier 2024, l'âge minimal pour obtenir le permis B est abaissé à 17 ans (auparavant 18 ans). Un titulaire de 17 ans peut conduire seul. L'apprentissage anticipé de la conduite peut commencer dès 15 ans ; 16 ans concerne d'autres catégories ou l'ancien seuil de la conduite supervisée ; 21 ans n'est pas l'âge du permis B.",
+     "l": 1,
+     "k": "Code de la route : âge minimal du permis B abaissé à 17 ans (réforme applicable au 1er janvier 2024)"
+    },
+    {
+     "q": "Une jeune conductrice a suivi l'apprentissage anticipé de la conduite (AAC) et ne commet aucune infraction. Comment évolue son capital de points ?",
+     "o": [
+      "Il passe de 6 à 9 points après un an, puis à 12 points après deux ans",
+      "Il augmente d'un point par an pendant six ans",
+      "Il passe de 6 à 12 points après six mois",
+      "Il passe de 6 à 8, 10 puis 12 points en trois ans",
+      "Il est de 12 points dès l'obtention du permis"
+     ],
+     "a": 0,
+     "e": "Le permis probatoire commence avec 6 points. Avec l'AAC, la période probatoire dure deux ans et le capital augmente de 3 points à chaque date anniversaire sans infraction : 9 puis 12 points. La progression 8, 10, 12 sur trois ans correspond à la filière classique (+2 par an). Personne n'obtient 12 points dès le premier jour.",
+     "l": 2,
+     "k": "Code de la route, art. L223-1 (permis probatoire)"
+    },
+    {
+     "q": "Que signale le disque portant la lettre « A » apposé à l'arrière d'une voiture ?",
+     "o": [
+      "Que le véhicule transporte des matières dangereuses",
+      "Que le véhicule est une voiture d'auto-école",
+      "Que le conducteur est titulaire d'un permis étranger",
+      "Que le conducteur est âgé de plus de 70 ans",
+      "Que le conducteur est en période probatoire"
+     ],
+     "a": 4,
+     "e": "Le disque « A » (pour « apprenti ») est obligatoire à l'arrière du véhicule pendant toute la période probatoire, ainsi qu'en conduite accompagnée. Il informe les autres usagers de l'inexpérience du conducteur. Les véhicules d'auto-école portent une signalisation propre ; les matières dangereuses ont des plaques orange ; aucun disque ne signale l'âge du conducteur.",
+     "l": 1,
+     "k": "Code de la route : signe distinctif « A » des conducteurs en période probatoire"
+    },
+    {
+     "q": "En période probatoire, Inès commet une infraction sanctionnée par un retrait de 3 points. Quelle conséquence spécifique en découle ?",
+     "o": [
+      "Aucune, les règles sont les mêmes que pour un permis définitif",
+      "Elle doit suivre un stage de sensibilisation à la sécurité routière dans un délai de 4 mois",
+      "Son permis est immédiatement annulé",
+      "Elle récupère automatiquement ses 3 points le mois suivant",
+      "Elle doit repasser l'épreuve du code"
+     ],
+     "a": 1,
+     "e": "En période probatoire, une infraction entraînant un retrait d'au moins 3 points rend obligatoire un stage de sensibilisation, à suivre dans les 4 mois après réception de la lettre recommandée ; ne pas le faire expose à des sanctions (amende, suspension). Le permis n'est pas annulé tant qu'il reste des points ; aucune récupération automatique n'a lieu en un mois.",
+     "l": 3,
+     "k": "Code de la route : stage de sensibilisation obligatoire en période probatoire (retrait d'au moins 3 points)"
+    },
+    {
+     "q": "Un conducteur est contrôlé en train de lire un message sur son téléphone tenu en main. Quelle sanction encourt-il, en l'absence d'autre infraction ?",
+     "o": [
+      "Un retrait de 6 points et l'annulation du permis",
+      "Une amende de 1 500 € et un retrait de 1 point",
+      "Une amende forfaitaire de 135 € et un retrait de 3 points",
+      "Une amende de 35 € sans retrait de point",
+      "Un simple avertissement sans amende"
+     ],
+     "a": 2,
+     "e": "L'usage d'un téléphone tenu en main par le conducteur d'un véhicule en circulation est une contravention de 4e classe : amende forfaitaire de 135 € et retrait de 3 points. En cas d'infraction simultanée (excès de vitesse, franchissement de ligne…), une rétention et une suspension du permis sont possibles. Pour un jeune conducteur à 6 points, cela représente la moitié du capital.",
+     "l": 2,
+     "k": "Code de la route, art. R412-6-1 (téléphone tenu en main)"
+    },
+    {
+     "q": "Combien de points retire le franchissement d'un feu rouge fixe ?",
+     "o": [
+      "1 point",
+      "4 points",
+      "2 points",
+      "6 points",
+      "Aucun point, seulement une amende"
+     ],
+     "a": 1,
+     "e": "Le non-respect de l'arrêt imposé par un feu rouge fixe (ou par un panneau stop) est sanctionné par une amende de 4e classe (135 €) et un retrait de 4 points (réponse 4 points) ; une suspension du permis est possible. Pour un permis probatoire de 6 points, une seule infraction de ce type laisse 2 points et impose le stage. 6 points concerne notamment le refus de priorité à un piéton ou l'alcoolémie.",
+     "l": 2,
+     "k": "Code de la route, art. R412-30 (feux de signalisation)"
+    },
+    {
+     "q": "Une conductrice n'a pas cédé le passage à un piéton qui s'engageait régulièrement sur un passage piéton. Combien de points perd-elle ?",
+     "o": [
+      "2 points",
+      "6 points",
+      "4 points",
+      "1 point",
+      "3 points"
+     ],
+     "a": 1,
+     "e": "Le conducteur doit céder le passage au piéton qui s'engage régulièrement ou manifeste clairement l'intention de traverser. Depuis 2018, ce refus de priorité est puni d'un retrait de 6 points et d'une amende de 135 €, avec possible suspension du permis. Cette sévérité reflète la vulnérabilité des piétons, notamment des enfants et des personnes âgées.",
+     "l": 3,
+     "k": "Code de la route, art. R415-11 (priorité aux piétons)"
+    },
+    {
+     "q": "Un conducteur titulaire d'un permis définitif est contrôlé avec un taux d'alcool de 0,6 g/l de sang. Quelle est la sanction en points ?",
+     "o": [
+      "Un retrait de 1 point",
+      "L'annulation immédiate de tous les points",
+      "Un retrait de 6 points",
+      "Un retrait de 3 points",
+      "Aucun retrait, le taux étant inférieur à 0,8 g/l"
+     ],
+     "a": 2,
+     "e": "Entre 0,5 et 0,8 g/l de sang, la conduite constitue une contravention de 4e classe : amende de 135 € et retrait de 6 points (réponse 6 points) ; immobilisation du véhicule et suspension du permis sont possibles. Au-delà de 0,8 g/l, c'est un délit, également sanctionné par 6 points et des peines plus lourdes. Penser qu'aucun point n'est retiré sous 0,8 g/l confond contravention et délit.",
+     "l": 3,
+     "k": "Code de la route, art. R234-1 et L234-1 (alcoolémie)"
+    },
+    {
+     "q": "Depuis le 1er janvier 2024, quelle est la sanction d'un excès de vitesse inférieur à 5 km/h ?",
+     "o": [
+      "Une amende, mais plus aucun retrait de point",
+      "Une suspension automatique du permis",
+      "Un retrait de 2 points sans amende",
+      "Un retrait de 1 point et une amende",
+      "Aucune sanction"
+     ],
+     "a": 0,
+     "e": "La réforme entrée en vigueur au 1er janvier 2024 a supprimé le retrait de point pour les excès de vitesse de moins de 5 km/h ; l'amende reste due. Un excès compris entre 5 et 20 km/h reste sanctionné d'un point. Il ne s'agit donc pas d'une tolérance : rouler au-dessus de la limite demeure une infraction verbalisée.",
+     "l": 1,
+     "k": "Réforme des petits excès de vitesse applicable au 1er janvier 2024 (info.gouv.fr)"
+    },
+    {
+     "q": "Le solde de points d'un conducteur tombe à zéro. Que se passe-t-il ?",
+     "o": [
+      "Il doit seulement payer une amende",
+      "Il récupère automatiquement 6 points",
+      "Le permis est invalidé : il doit le restituer et ne pourra repasser le permis qu'après un délai d'au moins 6 mois",
+      "Il conserve le droit de conduire en agglomération",
+      "Il peut continuer à conduire jusqu'à la fin de l'année"
+     ],
+     "a": 2,
+     "e": "Lorsque le nombre de points devient nul, le permis perd sa validité (invalidation, notifiée par lettre recommandée). Le conducteur doit restituer son titre et ne peut solliciter un nouveau permis qu'après un délai minimal de 6 mois (délai plus long dans certains cas), en repassant les examens et les tests médicaux et psychotechniques exigés. Conduire malgré l'invalidation est un délit.",
+     "l": 3,
+     "k": "Code de la route, art. L223-1 et L223-5 (invalidation du permis pour solde nul)"
+    },
+    {
+     "q": "En règle générale, quelle priorité a un tramway par rapport aux autres véhicules ?",
+     "o": [
+      "Il doit céder le passage aux voitures venant de droite",
+      "Il est prioritaire : on doit lui laisser le passage",
+      "Il n'a jamais de priorité",
+      "Il doit céder le passage aux voitures à chaque intersection",
+      "Il n'a priorité qu'aux heures de pointe"
+     ],
+     "a": 1,
+     "e": "Le tramway circule sur des rails et ne peut ni dévier ni s'arrêter rapidement : sa distance de freinage est très longue. Les conducteurs doivent donc lui céder le passage, sauf signalisation contraire. Il est aussi silencieux : prudence aux traversées de voies. Penser qu'il obéit à la priorité à droite est une erreur dangereuse.",
+     "l": 1,
+     "k": "Code de la route : priorité des véhicules circulant sur voies ferrées (tramways)"
+    },
+    {
+     "q": "En agglomération, un autobus arrêté à un arrêt signale qu'il va repartir avec son clignotant. Que devez-vous faire ?",
+     "o": [
+      "Le dépasser par la droite",
+      "Continuer, car vous êtes prioritaire sur la chaussée",
+      "Klaxonner pour l'avertir de votre présence",
+      "Ralentir et, si nécessaire, vous arrêter pour lui permettre de quitter l'arrêt",
+      "Accélérer pour le dépasser avant qu'il ne déboîte"
+     ],
+     "a": 3,
+     "e": "En agglomération, les conducteurs doivent ralentir et au besoin s'arrêter pour permettre aux véhicules de transport en commun de quitter les points d'arrêt signalés. Accélérer pour passer avant ou klaxonner crée un risque de collision ; dépasser par la droite est interdit et dangereux pour les passagers qui descendent ou traversent.",
+     "l": 2,
+     "k": "Code de la route : facilitation du départ des transports en commun en agglomération"
+    },
+    {
+     "q": "Un car de ramassage scolaire est arrêté sur le bord d'une route, feux de détresse allumés. Comment adapter votre conduite ?",
+     "o": [
+      "Ralentir fortement et vous préparer à l'arrêt, car des enfants peuvent traverser",
+      "Rouler sur l'accotement opposé",
+      "Dépasser rapidement pour ne pas gêner",
+      "Maintenir votre vitesse, car le car est à l'arrêt",
+      "Avertir avec les feux de route pour que les enfants attendent"
+     ],
+     "a": 0,
+     "e": "Les feux de détresse d'un car scolaire signalent la montée ou la descente d'enfants. Les enfants ont un champ visuel plus réduit, évaluent mal les vitesses et peuvent surgir devant ou derrière le car. La seule attitude sûre est de ralentir fortement, d'élargir l'écart latéral et de se tenir prêt à s'arrêter. Les signaux lumineux ou sonores ne remplacent pas la prudence.",
+     "l": 1,
+     "k": "Programme de l'ETG — les autres usagers : enfants, car scolaire"
+    },
+    {
+     "q": "À un feu rouge, une zone matérialisée devant la ligne d'arrêt porte un pictogramme de vélo. Que pouvez-vous faire en voiture ?",
+     "o": [
+      "Vous arrêter avant la première ligne : ce sas est réservé aux cyclistes",
+      "Y entrer si vous êtes pressé",
+      "Y stationner brièvement",
+      "L'utiliser pour tourner à droite",
+      "Vous arrêter dans la zone si elle est libre"
+     ],
+     "a": 0,
+     "e": "Le sas vélo, délimité par deux lignes d'arrêt, permet aux cyclistes de se placer devant les véhicules à moteur au feu rouge, d'être vus et de démarrer en sécurité. Les autres véhicules doivent s'arrêter à la première ligne. S'y arrêter ou y stationner est une infraction sanctionnée, même si l'espace est libre au moment où l'on arrive.",
+     "l": 2,
+     "k": "Code de la route : sas cyclistes aux feux"
+    },
+    {
+     "q": "Dans une rue en sens unique en zone 30, un panneau indique un double sens cyclable. Que devez-vous prévoir ?",
+     "o": [
+      "Les voitures peuvent aussi circuler dans les deux sens",
+      "Des cyclistes peuvent circuler en sens inverse de votre sens de circulation",
+      "Les cyclistes ne peuvent circuler que dans votre sens",
+      "Les cyclistes doivent rouler sur le trottoir",
+      "Les vélos y sont interdits"
+     ],
+     "a": 1,
+     "e": "Le double sens cyclable autorise les cyclistes à emprunter une voie à sens unique dans les deux sens ; il est très répandu dans les zones 30. Le conducteur doit s'attendre à croiser des vélos, garder sa droite et réduire sa vitesse dans les rues étroites. Les voitures restent soumises au sens unique ; le trottoir est réservé aux piétons.",
+     "l": 2,
+     "k": "Code de la route : zones 30 et double sens cyclable"
+    },
+    {
+     "q": "Quelles règles s'appliquent à l'utilisateur d'une trottinette électrique ?",
+     "o": [
+      "Aucun âge minimal, vitesse libre",
+      "Avoir au moins 12 ans et rouler jusqu'à 45 km/h",
+      "Rouler obligatoirement sur le trottoir",
+      "Avoir 18 ans et le permis B",
+      "Avoir au moins 14 ans, ne pas dépasser 25 km/h et ne pas circuler sur le trottoir"
+     ],
+     "a": 4,
+     "e": "Depuis le décret du 31 août 2023, l'âge minimal pour conduire une trottinette électrique est de 14 ans (12 ans auparavant). L'engin doit être bridé à 25 km/h et la circulation sur le trottoir est interdite, sauf autorisation locale à allure du pas. Le transport d'un passager est interdit. Pour l'automobiliste, ces engins sont rapides, silencieux et peu visibles.",
+     "l": 2,
+     "k": "Code de la route, règles des engins de déplacement personnel motorisés (décret n° 2023-848)"
+    },
+    {
+     "q": "Quelle distance éclairent, en principe, les feux de croisement et les feux de route ?",
+     "o": [
+      "Environ 10 m pour les deux",
+      "Environ 30 m pour les feux de route et 300 m pour les feux de croisement",
+      "Environ 100 m pour les feux de croisement et 30 m pour les feux de route",
+      "Environ 50 m pour les deux",
+      "Environ 30 m pour les feux de croisement et 100 m pour les feux de route"
+     ],
+     "a": 4,
+     "e": "Les feux de croisement doivent éclairer efficacement la route sur au moins 30 m sans éblouir ; les feux de route éclairent sur au moins 100 m. De nuit, en feux de croisement, la distance d'arrêt dépasse rapidement la zone éclairée : il faut adapter sa vitesse. On repasse en croisement dès qu'on croise ou suit un autre usager.",
+     "l": 1,
+     "k": "Programme de l'ETG — équipements : éclairage et signalisation des véhicules"
+    },
+    {
+     "q": "Il pleut abondamment et la visibilité diminue. Pouvez-vous allumer votre feu de brouillard arrière ?",
+     "o": [
+      "Oui, dès qu'il pleut",
+      "Oui, uniquement sur autoroute",
+      "Oui, la nuit seulement",
+      "Non, il est réservé au brouillard et à la chute de neige",
+      "Non, il est réservé aux poids lourds"
+     ],
+     "a": 3,
+     "e": "Le feu de brouillard arrière, très puissant, est autorisé seulement par brouillard ou chute de neige. Par pluie, même forte, il éblouit les conducteurs qui suivent et masque les feux stop. Par pluie, on utilise les feux de croisement et on augmente les distances de sécurité. Les feux de brouillard avant, eux, peuvent aussi être utilisés en cas de forte pluie.",
+     "l": 2,
+     "k": "Programme de l'ETG — équipements : feux de brouillard"
+    },
+    {
+     "q": "Vous traversez en janvier une commune de montagne soumise à l'obligation d'équipement hivernal. Que devez-vous avoir ?",
+     "o": [
+      "Des pneus hiver ou quatre saisons homologués, ou des chaînes ou chaussettes dans le coffre",
+      "Un gilet supplémentaire et un extincteur",
+      "Une autorisation de la préfecture",
+      "Uniquement des pneus cloutés",
+      "Rien, l'obligation ne concerne que les poids lourds"
+     ],
+     "a": 0,
+     "e": "Dans les communes de montagne désignées par arrêté préfectoral, du 1er novembre au 31 mars, les véhicules doivent être équipés de pneus hiver ou quatre saisons portant le marquage requis, ou détenir des chaînes ou chaussettes à neige. L'obligation vise les véhicules légers comme les poids lourds. Les pneus cloutés sont un autre équipement, soumis à des règles propres.",
+     "l": 2,
+     "k": "Décret n° 2020-1264 du 16 octobre 2020 relatif aux équipements en période hivernale (loi Montagne II)"
+    },
+    {
+     "q": "Sur une chaussée inondée, votre voiture perd soudain le contact avec la route (aquaplaning). Que faites-vous ?",
+     "o": [
+      "Serrer le frein à main",
+      "Freiner fortement pour s'arrêter au plus vite",
+      "Tourner vivement le volant pour regagner l'accotement",
+      "Accélérer pour traverser la zone d'eau",
+      "Lever le pied de l'accélérateur sans freiner, en tenant le volant droit"
+     ],
+     "a": 4,
+     "e": "En aquaplaning, un film d'eau sépare les pneus de la chaussée : freiner ou tourner le volant brusquement provoque une perte de contrôle quand l'adhérence revient. Il faut lever le pied progressivement et garder les roues droites jusqu'à retrouver le contact. La prévention passe par la réduction de la vitesse sous la pluie et des pneus bien sculptés et gonflés.",
+     "l": 3,
+     "k": "Programme de l'ETG — la route : adhérence et conditions météorologiques"
+    },
+    {
+     "q": "Lors d'une vérification, vous constatez que le niveau du liquide de frein a nettement baissé. Que peut-il signifier ?",
+     "o": [
+      "Une usure avancée des plaquettes ou une fuite du circuit de freinage",
+      "Une batterie déchargée",
+      "Un manque d'huile moteur",
+      "Une surconsommation de carburant",
+      "Un pneu sous-gonflé"
+     ],
+     "a": 0,
+     "e": "Le niveau du liquide de frein baisse lentement à mesure que les plaquettes s'usent ; une baisse marquée ou rapide signale une usure importante ou une fuite, ce qui peut rendre le freinage inefficace. Il faut faire contrôler rapidement le véhicule. L'huile moteur, la batterie, le carburant ou les pneus sont des éléments distincts, contrôlés autrement.",
+     "l": 3,
+     "k": "Programme de l'ETG — mécanique : vérifications du freinage"
+    },
+    {
+     "q": "Avec le seul permis B, quelle remorque pouvez-vous toujours atteler à votre voiture, sans formation ni condition de masse supplémentaire ?",
+     "o": [
+      "Aucune remorque : il faut toujours le permis BE",
+      "Une remorque de n'importe quelle masse",
+      "Une remorque dont le PTAC ne dépasse pas 750 kg",
+      "Une remorque dont le PTAC atteint 3 500 kg",
+      "Uniquement une caravane"
+     ],
+     "a": 2,
+     "e": "Le permis B autorise toujours une remorque légère, d'un PTAC inférieur ou égal à 750 kg. Une remorque plus lourde est possible si la somme des PTAC du véhicule et de la remorque ne dépasse pas 3 500 kg ; entre 3 500 et 4 250 kg, une formation (B96) est exigée, et au-delà le permis BE. Le PTAC de 3 500 kg est la limite du véhicule tracteur lui-même, pas de la remorque.",
+     "l": 3,
+     "k": "Code de la route : catégorie B, remorques et formation B96"
+    },
+    {
+     "q": "Pourquoi faut-il ranger dans le coffre les objets lourds posés sur la plage arrière ou les sièges ?",
+     "o": [
+      "Pour améliorer le fonctionnement de l'ABS",
+      "Pour réduire la consommation de carburant",
+      "Parce que la loi interdit tout objet dans l'habitacle",
+      "Lors d'un choc ou d'un freinage brusque, ils sont projetés avec une force considérable",
+      "Pour protéger les objets du soleil"
+     ],
+     "a": 3,
+     "e": "En cas de choc, un objet non arrimé continue sa course à la vitesse du véhicule : son effet est équivalent à une masse bien plus grande que son poids réel, ce qui peut blesser gravement les occupants. Il faut donc ranger les objets lourds dans le coffre, contre le dossier de la banquette. Ce n'est ni une question de consommation ni de freinage ABS.",
+     "l": 1,
+     "k": "Programme de l'ETG — précautions : chargement du véhicule"
+    },
+    {
+     "q": "Après un accrochage matériel sans blessé, vous remplissez un constat amiable avec l'autre conducteur. Que devez-vous faire ensuite ?",
+     "o": [
+      "Le garder chez vous et attendre que l'assureur le réclame",
+      "L'envoyer à la police dans les 24 heures",
+      "Le signer seul si l'autre conducteur refuse",
+      "Le signer tous les deux et l'envoyer à votre assureur dans les 5 jours ouvrés",
+      "Le modifier seul après coup pour préciser les faits"
+     ],
+     "a": 3,
+     "e": "Le constat amiable décrit les circonstances : chaque conducteur le signe, en garde un exemplaire, et ne doit plus rien y ajouter après la séparation. Il doit être transmis à son assureur dans les 5 jours ouvrés. La police n'intervient pas pour un simple accident matériel. Si l'autre conducteur refuse de signer, on relève ses coordonnées et on prévient son assureur.",
+     "l": 2,
+     "k": "Code des assurances, art. L113-2 (déclaration du sinistre) ; constat amiable"
+    },
+    {
+     "q": "Un conducteur heurte un véhicule en stationnement et repart sans laisser ses coordonnées. Comment qualifier ce comportement ?",
+     "o": [
+      "Un délit de fuite, sévèrement sanctionné",
+      "Un comportement autorisé si les dégâts sont légers",
+      "Une simple contravention sans retrait de point",
+      "Une faute civile sans sanction pénale",
+      "Une infraction seulement s'il y a un blessé"
+     ],
+     "a": 0,
+     "e": "Le conducteur qui, sachant qu'il vient de causer un accident, ne s'arrête pas pour tenter d'échapper à sa responsabilité commet un délit de fuite, même si l'accident n'a causé que des dégâts matériels. Il encourt notamment de lourdes peines d'amende et d'emprisonnement et un retrait de 6 points. S'arrêter et laisser ses coordonnées est obligatoire.",
+     "l": 3,
+     "k": "Code de la route, art. L231-1 (délit de fuite)"
+    },
+    {
+     "q": "Vous apercevez de la fumée sortir du capot de votre voiture. Que faites-vous en priorité ?",
+     "o": [
+      "Ouvrir immédiatement le capot en grand",
+      "Rester dans la voiture en attendant les pompiers",
+      "Continuer jusqu'au prochain garage",
+      "Vous arrêter, couper le contact, faire sortir les passagers et vous éloigner avant d'alerter les secours",
+      "Verser de l'eau sur le moteur en marche"
+     ],
+     "a": 3,
+     "e": "Un début d'incendie peut se développer en quelques minutes. Il faut s'arrêter en lieu sûr, couper le contact (ce qui arrête l'alimentation en carburant et en électricité), évacuer tous les passagers, s'éloigner et appeler le 18 ou le 112. Ouvrir le capot apporte de l'air et attise les flammes ; verser de l'eau sur un moteur en marche est dangereux.",
+     "l": 2,
+     "k": "Programme de l'ETG — porter secours : incendie du véhicule"
+    },
+    {
+     "q": "Une personne sans formation peut-elle utiliser un défibrillateur automatisé externe (DAE) sur une victime en arrêt cardiaque ?",
+     "o": [
+      "Non, seuls les médecins y sont autorisés",
+      "Non, seuls les pompiers peuvent l'utiliser",
+      "Oui, mais seulement après l'accord écrit de la famille",
+      "Oui, mais uniquement sur un enfant",
+      "Oui, tout le monde peut l'utiliser : l'appareil guide l'utilisateur par la voix"
+     ],
+     "a": 4,
+     "e": "Depuis 2007, toute personne, même non médecin, est habilitée à utiliser un défibrillateur automatisé externe. L'appareil analyse le rythme cardiaque et ne délivre un choc que s'il est nécessaire, en donnant des consignes vocales. Il complète le massage cardiaque et l'alerte. Attendre des professionnels fait perdre de précieuses minutes.",
+     "l": 1,
+     "k": "Décret n° 2007-705 du 4 mai 2007 relatif à l'utilisation des défibrillateurs automatisés externes"
+    },
+    {
+     "q": "Un passager s'étouffe avec un aliment : il ne peut plus parler, ni crier, ni tousser. Quel geste effectuer ?",
+     "o": [
+      "L'encourager à tousser et ne rien faire d'autre",
+      "Lui donner un verre d'eau pour faire passer l'aliment",
+      "Le mettre en position latérale de sécurité",
+      "Donner jusqu'à 5 claques vigoureuses dans le dos, puis, si besoin, 5 compressions abdominales",
+      "L'allonger sur le dos et attendre"
+     ],
+     "a": 3,
+     "e": "L'impossibilité de parler ou de tousser indique une obstruction totale des voies aériennes. On donne jusqu'à cinq claques dans le dos, la victime penchée en avant ; en cas d'échec, cinq compressions abdominales, en alternant. Faire boire aggrave l'obstruction. Encourager à tousser convient seulement si l'obstruction est partielle (la victime tousse et respire).",
+     "l": 3,
+     "k": "Programme de l'ETG — porter secours : obstruction des voies aériennes"
+    },
+    {
+     "q": "Un blessé conscient vous demande à boire en attendant les secours. Que faites-vous ?",
+     "o": [
+      "Lui donner du café pour qu'il reste éveillé",
+      "Lui donner de l'eau fraîche",
+      "Ne rien lui donner à boire, le rassurer et le couvrir",
+      "Lui donner un verre d'alcool pour le réconforter",
+      "Lui donner un médicament contre la douleur"
+     ],
+     "a": 2,
+     "e": "Un blessé peut devoir être opéré ou présenter des lésions internes : on ne lui donne ni à boire ni à manger, ni médicament. On le rassure, on le protège du froid ou de la chaleur et on surveille sa respiration jusqu'à l'arrivée des secours, à qui l'on signale tout changement. Alcool et café sont particulièrement à proscrire.",
+     "l": 1,
+     "k": "Programme de l'ETG — porter secours : surveiller la victime"
+    },
+    {
+     "q": "À quoi sert le certificat qualité de l'air (vignette Crit'Air) ?",
+     "o": [
+      "À classer les véhicules selon leurs émissions polluantes, notamment pour l'accès aux zones à faibles émissions",
+      "À indiquer la vitesse maximale du véhicule",
+      "À payer les péages autoroutiers",
+      "À prouver que le véhicule est assuré",
+      "À attester que le contrôle technique est valide"
+     ],
+     "a": 0,
+     "e": "La vignette Crit'Air classe les véhicules en catégories selon leurs émissions de polluants. Dans les zones à faibles émissions mobilité (ZFE-m) et lors des pics de pollution, les autorités peuvent restreindre la circulation des véhicules les plus polluants. Elle n'a rien à voir avec l'assurance, le contrôle technique ou les péages.",
+     "l": 1,
+     "k": "Code de la route : certificat qualité de l'air (Crit'Air) et zones à faibles émissions"
+    },
+    {
+     "q": "Une galerie de toit restée vide sur la voiture pendant tout l'été a-t-elle un effet sur la consommation ?",
+     "o": [
+      "Non, seule la masse compte",
+      "Elle n'a d'effet que si elle est chargée",
+      "Oui, elle augmente la résistance de l'air et donc la consommation, surtout à vitesse élevée",
+      "Elle n'a d'effet qu'en ville",
+      "Elle réduit la consommation en améliorant l'aérodynamisme"
+     ],
+     "a": 2,
+     "e": "La résistance de l'air augmente très vite avec la vitesse. Tout élément qui dépasse de la carrosserie (galerie, coffre de toit, vélos) accroît cette résistance et la consommation, même à vide, surtout sur route et autoroute. L'éco-conduite recommande de retirer ces équipements dès qu'ils ne servent plus. Ce n'est pas qu'une question de masse.",
+     "l": 2,
+     "k": "Programme de l'ETG — environnement : consommation et éco-mobilité"
+    },
+    {
+     "q": "Parmi ces affirmations sur la climatisation, laquelle est exacte ?",
+     "o": [
+      "Elle doit être réglée au plus froid pour être efficace",
+      "Elle n'a aucun effet sur la consommation",
+      "Elle augmente la consommation de carburant et doit être utilisée avec modération",
+      "Elle ne fonctionne qu'à l'arrêt",
+      "Elle diminue la consommation en refroidissant le moteur"
+     ],
+     "a": 2,
+     "e": "La climatisation est entraînée par le moteur ou consomme de l'énergie électrique : elle augmente la consommation, surtout en ville. On recommande un écart modéré (quelques degrés) avec la température extérieure, ce qui améliore aussi le confort et évite les chocs thermiques. Elle ne refroidit pas le moteur et fonctionne en roulant.",
+     "l": 3,
+     "k": "Programme de l'ETG — environnement : éco-conduite"
+    },
+    {
+     "q": "Quel numéro d'urgence permet aux personnes sourdes, malentendantes ou ne pouvant pas parler d'alerter les secours par SMS ?",
+     "o": [
+      "Le 115",
+      "Le 114",
+      "Le 18",
+      "Le 15",
+      "Le 17"
+     ],
+     "a": 1,
+     "e": "Le 114 est le numéro national d'urgence accessible par SMS, fax ou application aux personnes sourdes, malentendantes ou aphasiques ; il transmet l'alerte au service compétent. Le 15 joint le SAMU, le 17 la police ou la gendarmerie, le 18 les sapeurs-pompiers ; le 115 est le numéro du SAMU social (hébergement d'urgence), qui ne traite pas les accidents.",
+     "l": 1,
+     "k": "Programme de l'ETG — porter secours : numéros d'urgence"
+    },
+    {
+     "q": "Sur autoroute à 108 km/h, un conducteur lit un message : son temps de réaction passe d'environ 1 s à 2,5 s. Quelle distance supplémentaire parcourt-il avant de commencer à freiner ?",
+     "o": [
+      "Environ 45 m",
+      "Environ 75 m",
+      "Environ 162 m",
+      "Environ 30 m",
+      "Environ 15 m"
+     ],
+     "a": 0,
+     "e": "108 km/h correspondent à 108 ÷ 3,6 = 30 m/s. Le temps de réaction augmente de 2,5 − 1 = 1,5 s, soit une distance supplémentaire de 30 × 1,5 = 45 m (réponse 45 m). 75 m est la distance totale parcourue en 2,5 s ; 30 m correspond à une seule seconde ; 162 m multiplie des km/h par 1,5 sans conversion ; 15 m sous-estime l'effet de la distraction.",
+     "l": 3,
+     "k": "Programme de l'ETG — le conducteur : distractions, temps de réaction"
+    },
+    {
+     "q": "Un conducteur titulaire d'un permis définitif dispose de 7 points. Il suit volontairement un stage de sensibilisation à la sécurité routière. Quel sera son capital après le stage ?",
+     "o": [
+      "12 points",
+      "7 points",
+      "13 points",
+      "9 points",
+      "11 points"
+     ],
+     "a": 4,
+     "e": "Un stage de sensibilisation permet de récupérer jusqu'à 4 points, dans la limite du capital maximal du permis (12 points pour un permis définitif) : 7 + 4 = 11 (réponse 11 points). 13 points dépasserait le plafond ; 12 points supposerait une remise à niveau complète, ce que le stage ne fait pas ; le stage volontaire n'est possible qu'une fois par an.",
+     "l": 3,
+     "k": "Code de la route : stage de sensibilisation à la sécurité routière et récupération de points"
+    }
+   ]
   }
  ]
 }

@@ -544,6 +544,680 @@
    ]
   },
   {
+   "id": "umcat_biochem_metabolism",
+   "title": "Biochemistry Deep Dive: Amino Acids, Enzyme Kinetics, Metabolism and Lab Techniques",
+   "minutes": 12,
+   "kaynak": "AAMC, What's on the MCAT Exam? content outline: Biological and Biochemical Foundations of Living Systems (content categories 1A and 1D) and Chemical and Physical Foundations (5C, 5D, 5E)",
+   "summary": [
+    [
+     "Why this topic matters",
+     "First-semester biochemistry makes up about a quarter of both the Bio/Biochem and the Chem/Phys sections, according to the AAMC outline. Amino acids, enzymes and metabolism are tested mostly inside experimental passages, so you need content knowledge plus the ability to read kinetic data, gels and pathway diagrams."
+    ],
+    [
+     "Amino acids",
+     "Learn the 20 amino acids by side-chain class: nonpolar, polar uncharged, acidic and basic. Approximate pKa values (alpha-carboxyl about 2, alpha-amino about 9–10, Asp/Glu about 4, His about 6, Cys about 8, Tyr about 10, Lys about 10.5, Arg about 12.5) let you predict charge at any pH and calculate pI."
+    ],
+    [
+     "Protein structure",
+     "Primary structure is held by peptide bonds; secondary by backbone hydrogen bonds; tertiary by the hydrophobic effect, salt bridges, hydrogen bonds and disulfides; quaternary by contacts between subunits. Heat, extreme pH, urea and detergents denature proteins without breaking peptide bonds."
+    ],
+    [
+     "Michaelis–Menten kinetics",
+     "v = Vmax[S]/(Km + [S]). Km is the substrate concentration at half Vmax; kcat = Vmax/[E]total is the turnover number; kcat/Km measures catalytic efficiency at low substrate. Lineweaver–Burk plots: y-intercept 1/Vmax, x-intercept −1/Km, slope Km/Vmax."
+    ],
+    [
+     "Inhibition and regulation",
+     "Competitive inhibitors raise apparent Km; pure noncompetitive inhibitors lower Vmax; uncompetitive inhibitors lower both by the same factor; mixed inhibitors lower Vmax and shift Km. Enzymes are also regulated by allostery, covalent modification (phosphorylation), zymogen cleavage and feedback inhibition."
+    ],
+    [
+     "Bioenergetics",
+     "ΔG°' = −RT ln K'eq and ΔG = ΔG°' + RT ln Q. Coupled reactions add their free energies; ATP hydrolysis (about −30.5 kJ/mol) drives unfavorable steps. NAD+, FAD and NADP+ carry electrons; NADH feeds the electron transport chain and NADPH feeds biosynthesis."
+    ],
+    [
+     "Carbohydrate metabolism",
+     "Glycolysis (cytosol) makes 2 ATP and 2 NADH per glucose; PFK-1 is its key control point. Gluconeogenesis bypasses three irreversible steps. The pentose phosphate pathway makes NADPH and ribose-5-phosphate. Glycogen metabolism is controlled reciprocally by insulin, glucagon and epinephrine."
+    ],
+    [
+     "Aerobic respiration",
+     "Pyruvate dehydrogenase links glycolysis to the citric acid cycle, which yields 3 NADH, 1 FADH2, 1 GTP and 2 CO2 per acetyl-CoA. The electron transport chain pumps protons; ATP synthase uses the gradient. Modern yields: 2.5 ATP per NADH, 1.5 per FADH2, about 30–32 ATP per glucose."
+    ],
+    [
+     "Lipid and protein metabolism",
+     "Fatty acids are activated, carried into mitochondria by the carnitine shuttle and oxidized two carbons at a time; malonyl-CoA blocks entry during synthesis. The liver makes ketone bodies in fasting. Amino nitrogen leaves as urea; carbon skeletons are glucogenic or ketogenic."
+    ],
+    [
+     "Laboratory techniques",
+     "SDS-PAGE separates by mass, native PAGE by size and charge, isoelectric focusing by pI. Ion-exchange, size-exclusion and affinity chromatography purify proteins; absorbance at 280 nm or the Bradford assay measures concentration. Predict results from the physical basis of each method."
+    ]
+   ],
+   "mustKnow": [
+    "v = Vmax[S]/(Km + [S]); [S] = Km gives Vmax/2, [S] = 3Km gives 0.75 Vmax, [S] = 9Km gives 0.9 Vmax.",
+    "Catalytic efficiency = kcat/Km; it governs the rate when [S] is far below Km.",
+    "Competitive: Km up, Vmax same (lines cross on the y-axis). Pure noncompetitive: Vmax down, Km same (cross on the x-axis). Uncompetitive: both down, parallel lines.",
+    "Below its pI a protein is positive; above its pI it is negative. For a diprotic amino acid, pI = (pKa1 + pKa2)/2.",
+    "Glycolysis irreversible enzymes: hexokinase/glucokinase, PFK-1, pyruvate kinase. Gluconeogenesis bypasses: pyruvate carboxylase + PEPCK, fructose-1,6-bisphosphatase, glucose-6-phosphatase.",
+    "Fructose-2,6-bisphosphate activates PFK-1 and inhibits fructose-1,6-bisphosphatase; glucagon lowers it in liver.",
+    "Per acetyl-CoA, the citric acid cycle gives 3 NADH, 1 FADH2, 1 GTP and 2 CO2 (10 ATP equivalents).",
+    "ETC inhibitors: rotenone (complex I), antimycin A (complex III), cyanide, CO and azide (complex IV), oligomycin (ATP synthase).",
+    "Uncouplers (DNP, thermogenin/UCP1) raise O2 consumption and heat while lowering ATP synthesis.",
+    "Malonyl-CoA inhibits carnitine acyltransferase I, so fatty acid synthesis and oxidation do not run together.",
+    "The liver makes ketone bodies but cannot use them (it lacks thiophorase); red blood cells cannot use them (no mitochondria).",
+    "Size-exclusion: large proteins elute first. SDS-PAGE: small proteins migrate farthest. Isoelectric focusing: protein stops where pH = pI."
+   ],
+   "haps": [
+    {
+     "f": "Inhibitor type from kinetic parameters",
+     "b": "Km↑ Vmax same = competitive; Vmax↓ Km same = pure noncompetitive; both ↓ same factor = uncompetitive; Vmax↓ and Km changed = mixed.",
+     "hot": true
+    },
+    {
+     "f": "ATP yield per carrier (current values)",
+     "b": "NADH ≈ 2.5 ATP, FADH2 ≈ 1.5 ATP, acetyl-CoA ≈ 10 ATP, glucose ≈ 30–32 ATP, palmitate ≈ 106 ATP.",
+     "hot": true
+    },
+    {
+     "f": "What does kcat/Km tell you?",
+     "b": "Catalytic efficiency: the apparent second-order rate constant when [S] is far below Km. Upper limit is set by diffusion (about 10^8–10^9 per M per s)."
+    },
+    {
+     "f": "Three gluconeogenic bypasses",
+     "b": "Pyruvate → oxaloacetate → PEP (pyruvate carboxylase, PEPCK); F-1,6-BP → F6P (fructose-1,6-bisphosphatase); G6P → glucose (glucose-6-phosphatase, liver and kidney)."
+    },
+    {
+     "f": "Glucagon vs insulin on liver enzymes",
+     "b": "Glucagon → cAMP → PKA → phosphorylation: glycogen phosphorylase ON, glycogen synthase OFF, liver pyruvate kinase OFF, F-2,6-BP down. Insulin promotes dephosphorylation: the reverse."
+    },
+    {
+     "f": "Oligomycin vs DNP",
+     "b": "Oligomycin blocks ATP synthase: O2 use falls, ATP falls. DNP uncouples: O2 use rises, ATP falls, heat rises. DNP after oligomycin restores O2 use, not ATP."
+    },
+    {
+     "f": "Separation methods in one line each",
+     "b": "SDS-PAGE: mass. Native PAGE: size + charge + shape. IEF: pI. Ion exchange: charge. Gel filtration: size (big first). Affinity: specific binding."
+    },
+    {
+     "f": "Purely ketogenic amino acids",
+     "b": "Leucine and lysine. Acetyl-CoA gives no net glucose because both carbons are lost as CO2 in the citric acid cycle."
+    }
+   ],
+   "questions": [
+    {
+     "q": "An enzyme's catalytic mechanism requires a side chain that can donate a proton in one step and accept one in the next while the protein sits at pH 7.2. Which amino acid is best suited for this role?",
+     "o": [
+      "Lysine",
+      "Histidine",
+      "Aspartate",
+      "Serine",
+      "Leucine"
+     ],
+     "a": 1,
+     "e": "Histidine's imidazole side chain has a pKa near 6, so at pH 7.2 meaningful fractions exist in both protonated and neutral forms and it can shuttle protons. Lysine (pKa about 10.5) stays protonated and aspartate (about 3.9) stays deprotonated near neutral pH. Serine's hydroxyl is a nucleophile, not a general acid-base, and leucine is a nonpolar side chain with no ionizable group.",
+     "l": 1,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "Which description correctly states how a disulfide bridge forms between two residues of a folded protein?",
+     "o": [
+      "Two methionine thioethers are oxidized to form a covalent S–S bond",
+      "Two cysteine thiol groups are reduced to form a covalent S–S bond",
+      "Two serine hydroxyl groups condense with loss of water",
+      "Two cysteine thiol groups are oxidized to form a covalent S–S bond",
+      "A cysteine and a methionine are joined by hydrolysis"
+     ],
+     "a": 3,
+     "e": "A disulfide is formed when two cysteine –SH groups lose two hydrogens and two electrons, which is an oxidation; the product is called cystine. Reducing agents such as β-mercaptoethanol or dithiothreitol reverse it. Methionine's sulfur is already bonded to two carbons, serine has no sulfur, and hydrolysis breaks bonds rather than forming them.",
+     "l": 1,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "An amino acid has pKa values of 2.2 (alpha-carboxyl), 4.1 (side-chain carboxyl) and 9.1 (alpha-amino). What is its isoelectric point?",
+     "o": [
+      "5.13",
+      "5.65",
+      "3.15",
+      "6.6",
+      "2.2"
+     ],
+     "a": 2,
+     "e": "For an acidic amino acid, the neutral zwitterion exists between the two carboxyl pKa values, so pI is their average: (2.2 + 4.1)/2 = 3.15 (answer 3.15). Averaging all three pKa values gives 5.13, which has no chemical meaning. Averaging the alpha pKa values gives 5.65, the method for an amino acid without an ionizable side chain, and 6.6 uses the wrong pair.",
+     "l": 2,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "A histidine residue whose side-chain pKa is 6.0 sits in a buffer at pH 7.0. Approximately what percentage of these side chains carry a positive charge?",
+     "o": [
+      "About 1%",
+      "About 9%",
+      "About 50%",
+      "About 91%",
+      "About 99%"
+     ],
+     "a": 1,
+     "e": "By Henderson–Hasselbalch, pH − pKa = 1, so the ratio of neutral to protonated forms is 10:1. The protonated (positive) fraction is 1/11, about 9% (answer about 9%). Half would be protonated only at pH = pKa; 91% is the neutral fraction, a classic reversal. 1% and 99% would require a two-unit difference between pH and pKa.",
+     "l": 2,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "Which level of protein structure is stabilized chiefly by hydrogen bonds between backbone carbonyl oxygens and amide hydrogens, independent of side-chain identity?",
+     "o": [
+      "Primary structure",
+      "Tertiary structure",
+      "Quaternary structure",
+      "Secondary structure",
+      "None; all levels rely equally on these bonds"
+     ],
+     "a": 3,
+     "e": "Alpha-helices and beta-sheets are held together by regular hydrogen bonds between backbone C=O and N–H groups, which defines secondary structure. Primary structure is the covalent sequence linked by peptide bonds. Tertiary structure depends on side-chain interactions such as the hydrophobic effect, salt bridges and disulfides, and quaternary structure concerns contacts between separate subunits.",
+     "l": 1,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "A protein consists of two identical 40 kDa polypeptides linked by a single interchain disulfide bond. It is run on SDS-PAGE once without and once with beta-mercaptoethanol. Which band pattern is expected?",
+     "o": [
+      "One band near 80 kDa without the reducing agent and one band near 40 kDa with it",
+      "One band near 40 kDa in both lanes",
+      "One band near 80 kDa in both lanes",
+      "One band near 40 kDa without the reducing agent and one near 80 kDa with it",
+      "A band at the protein's isoelectric point in both lanes"
+     ],
+     "a": 0,
+     "e": "SDS disrupts noncovalent interactions but cannot break covalent disulfides, so without a reducing agent the dimer stays intact and migrates at about 80 kDa. Beta-mercaptoethanol reduces the S–S bond, releasing two 40 kDa chains. The reversed pattern confuses the two conditions, and pI-based separation belongs to isoelectric focusing, not SDS-PAGE.",
+     "l": 2,
+     "k": "AAMC MCAT content outline, content category 5C: separation and purification methods"
+    },
+    {
+     "q": "Transition-state analogs are often extremely potent enzyme inhibitors. What is the best explanation?",
+     "o": [
+      "They bind covalently to every amino acid in the active site",
+      "They raise the free energy of the products",
+      "The active site is complementary to, and binds most tightly, the transition state rather than the substrate",
+      "They shift the equilibrium constant of the reaction",
+      "They denature the enzyme by breaking peptide bonds"
+     ],
+     "a": 2,
+     "e": "Enzymes accelerate reactions largely by stabilizing the transition state, so their active sites bind it more tightly than the ground-state substrate. A stable molecule that mimics that geometry therefore binds with very high affinity. Such analogs are usually noncovalent, enzymes and their inhibitors do not change product free energy or Keq, and they do not hydrolyze peptide bonds.",
+     "l": 1,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "An enzyme has Km = 0.5 mM and Vmax = 80 µmol/min. What is the initial velocity when the substrate concentration is 1.5 mM?",
+     "o": [
+      "60 µmol/min",
+      "20 µmol/min",
+      "40 µmol/min",
+      "80 µmol/min",
+      "120 µmol/min"
+     ],
+     "a": 0,
+     "e": "Using v = Vmax[S]/(Km + [S]) = 80 × 1.5/(0.5 + 1.5) = 120/2 = 60 µmol/min (answer 60). The value 40 is Vmax/2, true only when [S] equals Km. Vmax itself is approached only at saturating substrate. The value 20 comes from swapping Km and [S] in the numerator, and 120 forgets to divide by the denominator.",
+     "l": 2,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "For an enzyme with Km = 4 µM, at what substrate concentration will the initial velocity equal 75% of Vmax?",
+     "o": [
+      "3 µM",
+      "12 µM",
+      "4 µM",
+      "8 µM",
+      "16 µM"
+     ],
+     "a": 1,
+     "e": "Set 0.75 = [S]/(4 + [S]). Then 0.75 × 4 + 0.75[S] = [S], so 3 = 0.25[S] and [S] = 12 µM (answer 12). A useful shortcut: v = 0.75 Vmax whenever [S] = 3Km. At 4 µM the velocity is only half-maximal, 8 µM gives two thirds of Vmax, and 16 µM gives 80%.",
+     "l": 2,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "Enzyme X has kcat = 500 s^-1 and Km = 50 µM; enzyme Y has kcat = 100 s^-1 and Km = 2 µM. At very low substrate concentrations, which enzyme converts substrate faster, and by about what factor?",
+     "o": [
+      "Enzyme X, by a factor of 5",
+      "Enzyme X, by a factor of 25",
+      "Enzyme Y, by a factor of 25",
+      "Enzyme Y, by a factor of 5",
+      "Neither; they work equally fast at low substrate"
+     ],
+     "a": 3,
+     "e": "When [S] is much lower than Km, the rate is (kcat/Km)[E][S], so catalytic efficiency decides. X: 500/50 = 10 per µM per s; Y: 100/2 = 50 per µM per s. Y is 5 times more efficient. Choosing X relies on the higher turnover number alone, which matters only at saturation; the factor 25 compares Km values only.",
+     "l": 3,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "A reversible inhibitor competes with the substrate for the active site. Which change in conditions can restore the reaction velocity to nearly the uninhibited Vmax?",
+     "o": [
+      "Adding more of the inhibitor",
+      "Lowering the substrate concentration",
+      "Lowering the temperature",
+      "Removing the enzyme's cofactor",
+      "Raising the substrate concentration to a very high level"
+     ],
+     "a": 4,
+     "e": "Because substrate and competitive inhibitor bind the same site, a large excess of substrate outcompetes the inhibitor, and Vmax is still reachable; only the apparent Km rises. More inhibitor makes things worse, less substrate lowers velocity further, cooling slows all reactions, and removing a needed cofactor disables catalysis entirely.",
+     "l": 1,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "On a double-reciprocal plot, the line for an inhibited enzyme is steeper than the control line but meets it at the same point on the y-axis. Which type of inhibitor was used?",
+     "o": [
+      "Pure noncompetitive",
+      "Uncompetitive",
+      "Mixed, binding the ES complex preferentially",
+      "Competitive",
+      "Irreversible, covalent"
+     ],
+     "a": 3,
+     "e": "A shared y-intercept means 1/Vmax is unchanged, while the steeper slope (Km/Vmax) means the apparent Km increased; this is the signature of competitive inhibition. Pure noncompetitive inhibition shares the x-intercept instead, uncompetitive inhibition gives parallel lines, mixed inhibition changes both intercepts and irreversible inhibition behaves like a loss of enzyme, lowering Vmax.",
+     "l": 2,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "An inhibitor binds only to the enzyme–substrate complex. Which set of observations would confirm this mechanism?",
+     "o": [
+      "Apparent Km rises while Vmax is unchanged",
+      "Vmax falls while Km is unchanged",
+      "Apparent Vmax and apparent Km both fall by the same factor, giving parallel double-reciprocal lines",
+      "Vmax falls and Km rises, so the lines cross left of the y-axis",
+      "Neither parameter changes, but the curve becomes sigmoidal"
+     ],
+     "a": 2,
+     "e": "An uncompetitive inhibitor binds ES only. It removes active complex (lower Vmax) and, by pulling the E + S ⇌ ES equilibrium toward ES, lowers apparent Km by the same factor, so the slope Km/Vmax is unchanged and the lines are parallel. Rising Km with fixed Vmax is competitive; falling Vmax with fixed Km is pure noncompetitive; the crossing pattern is mixed inhibition.",
+     "l": 3,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "An enzyme has Km = 5 µM. A competitive inhibitor with Ki = 2 µM is present at 6 µM, and the substrate concentration is 20 µM. The velocity is what percentage of Vmax?",
+     "o": [
+      "20%",
+      "25%",
+      "50%",
+      "67%",
+      "80%"
+     ],
+     "a": 2,
+     "e": "The factor α = 1 + [I]/Ki = 1 + 6/2 = 4, so the apparent Km is 4 × 5 = 20 µM. Then v/Vmax = 20/(20 + 20) = 0.5, which is 50% (answer 50). Without inhibitor the value would be 20/25 = 80%, the most common trap. The value 25% comes from dividing Vmax by α, which applies to a noncompetitive inhibitor, not a competitive one.",
+     "l": 3,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "An enzyme with Vmax = 200 nmol/min is exposed to a pure noncompetitive inhibitor at a concentration equal to its Ki. What velocity is expected when [S] equals Km?",
+     "o": [
+      "50 nmol/min",
+      "25 nmol/min",
+      "67 nmol/min",
+      "100 nmol/min",
+      "150 nmol/min"
+     ],
+     "a": 0,
+     "e": "A pure noncompetitive inhibitor divides Vmax by α = 1 + [I]/Ki = 2, giving 100 nmol/min, and leaves Km unchanged. At [S] = Km the velocity is half of that apparent Vmax, so v = 50 nmol/min (answer 50). The value 100 is the new Vmax, not the rate at [S] = Km, and 25 halves the result twice by also treating Km as doubled.",
+     "l": 3,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "Which observation most clearly shows that an inhibitor acts irreversibly?",
+     "o": [
+      "Adding excess substrate restores full activity",
+      "Enzyme activity does not return after the inhibitor-treated enzyme is extensively dialyzed",
+      "The inhibitor raises the apparent Km only",
+      "The inhibitor binds only at an allosteric site through hydrogen bonds",
+      "The inhibitor increases the apparent Vmax"
+     ],
+     "a": 1,
+     "e": "Irreversible inhibitors usually form covalent bonds with the enzyme, so removing free inhibitor by dialysis does not restore activity; the enzyme must be resynthesized. Being overcome by substrate and raising only Km describes competitive reversible inhibition, noncovalent allosteric binding is reversible, and no inhibitor raises Vmax.",
+     "l": 1,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "A plot of initial velocity versus substrate concentration for a multisubunit enzyme is sigmoidal rather than hyperbolic. What does this shape indicate?",
+     "o": [
+      "The enzyme follows simple Michaelis–Menten kinetics",
+      "A competitive inhibitor is contaminating the sample",
+      "Substrate binding at one site increases the affinity of the other sites (positive cooperativity)",
+      "The enzyme has a single active site and no regulatory sites",
+      "The enzyme was denatured at high substrate concentrations"
+     ],
+     "a": 2,
+     "e": "Sigmoidal kinetics are typical of allosteric enzymes with positive cooperativity, comparable to oxygen binding by hemoglobin, and a Hill coefficient above 1. Michaelis–Menten kinetics give a hyperbola, a competitive inhibitor shifts a hyperbola to the right without making it sigmoidal, cooperativity requires more than one site, and denaturation would lower velocity at high [S].",
+     "l": 2,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "How is the pancreatic zymogen trypsinogen converted into active trypsin?",
+     "o": [
+      "By phosphorylation by protein kinase A in the pancreas",
+      "By binding of cyclic AMP to a regulatory subunit",
+      "By acidification by hydrochloric acid in the stomach",
+      "By reduction of all its disulfide bonds",
+      "By proteolytic cleavage by enteropeptidase in the small intestine"
+     ],
+     "a": 4,
+     "e": "Trypsinogen is activated in the duodenum when the brush-border enzyme enteropeptidase (enterokinase) removes a short peptide; trypsin then activates other pancreatic zymogens. Keeping proteases inactive until they reach the gut protects the pancreas. Phosphorylation and cAMP binding regulate other enzymes, stomach acid activates pepsinogen, and breaking disulfides would destabilize the enzyme.",
+     "l": 1,
+     "k": "AAMC MCAT content outline, content category 1A: structure and function of proteins and their constituent amino acids"
+    },
+    {
+     "q": "A reaction has K'eq = 0.1 at 25 °C. Using 2.303RT ≈ 5.7 kJ/mol at this temperature, what is ΔG°'?",
+     "o": [
+      "+5.7 kJ/mol",
+      "−5.7 kJ/mol",
+      "0 kJ/mol",
+      "+11.4 kJ/mol",
+      "−11.4 kJ/mol"
+     ],
+     "a": 0,
+     "e": "ΔG°' = −2.303RT log K'eq = −5.7 × log(0.1) = −5.7 × (−1) = +5.7 kJ/mol (answer +5.7). A K'eq below 1 always gives a positive standard free energy change. The negative value would correspond to K'eq = 10, the zero value to K'eq = 1, and the 11.4 values to a hundredfold equilibrium constant.",
+     "l": 2,
+     "k": "AAMC MCAT content outline, content category 5E: principles of chemical thermodynamics and kinetics"
+    },
+    {
+     "q": "Phosphorylation of glucose by free phosphate has ΔG°' = +13.8 kJ/mol, and ATP hydrolysis has ΔG°' = −30.5 kJ/mol. What is ΔG°' for the coupled hexokinase reaction (glucose + ATP → glucose-6-phosphate + ADP)?",
+     "o": [
+      "+16.7 kJ/mol",
+      "−30.5 kJ/mol",
+      "+44.3 kJ/mol",
+      "−44.3 kJ/mol",
+      "−16.7 kJ/mol"
+     ],
+     "a": 4,
+     "e": "Standard free energies of coupled reactions add: +13.8 + (−30.5) = −16.7 kJ/mol (answer −16.7), so the coupled reaction is favorable. The positive value reverses the signs, −30.5 ignores the unfavorable half, and the 44.3 values subtract instead of adding. This additivity is why ATP hydrolysis can drive otherwise unfavorable steps.",
+     "l": 2,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "Muscle glycogen is broken down by glycogen phosphorylase, and the resulting glucose-1-phosphate is converted to pyruvate by glycolysis. What is the net ATP yield per glucose residue, counting substrate-level phosphorylation only?",
+     "o": [
+      "1 ATP",
+      "2 ATP",
+      "3 ATP",
+      "4 ATP",
+      "5 ATP"
+     ],
+     "a": 2,
+     "e": "Phosphorolysis yields glucose-1-phosphate, which phosphoglucomutase converts to glucose-6-phosphate without spending ATP, so the hexokinase step is skipped. Glycolysis makes 4 ATP and spends only 1 (at PFK-1), giving 3 ATP net (answer 3). Two ATP is the net from free glucose, and 4 ignores the PFK-1 investment entirely.",
+     "l": 3,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "Which metabolite inhibits phosphofructokinase-1, signaling that the citric acid cycle already has an ample supply of fuel?",
+     "o": [
+      "AMP",
+      "Fructose-2,6-bisphosphate",
+      "ADP",
+      "Inorganic phosphate",
+      "Citrate"
+     ],
+     "a": 4,
+     "e": "When citrate accumulates in the mitochondria it is exported to the cytosol, where it enhances the inhibitory effect of ATP on PFK-1 and slows glycolysis; it also activates acetyl-CoA carboxylase for fatty acid synthesis. AMP, ADP and phosphate signal low energy charge and relieve PFK-1 inhibition, while fructose-2,6-bisphosphate is its most potent activator in liver.",
+     "l": 2,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "Passage excerpt: Hepatocytes are incubated with glucagon. Within minutes, cAMP rises and protein kinase A phosphorylates the bifunctional enzyme PFK-2/FBPase-2. Which change in hepatic glucose metabolism follows?",
+     "o": [
+      "Fructose-2,6-bisphosphate falls, slowing PFK-1 and relieving inhibition of fructose-1,6-bisphosphatase",
+      "Fructose-2,6-bisphosphate rises, accelerating glycolysis",
+      "Fructose-2,6-bisphosphate falls, accelerating glycolysis",
+      "Glycogen synthase is activated by dephosphorylation",
+      "Pyruvate kinase is activated, increasing lactate output"
+     ],
+     "a": 0,
+     "e": "Phosphorylation by PKA activates the FBPase-2 domain and inhibits PFK-2, so fructose-2,6-bisphosphate drops. Since this molecule activates PFK-1 and inhibits fructose-1,6-bisphosphatase, the liver shifts from glycolysis to gluconeogenesis. Glucagon also inactivates glycogen synthase and liver pyruvate kinase through phosphorylation, so those choices predict the opposite effect.",
+     "l": 3,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "During intense exercise, skeletal muscle converts pyruvate to lactate. What is the main metabolic purpose of this reaction?",
+     "o": [
+      "To produce additional ATP directly from pyruvate",
+      "To store carbon as glycogen in the muscle",
+      "To deliver electrons to the electron transport chain",
+      "To produce NADPH for fatty acid synthesis",
+      "To regenerate NAD+ so that glyceraldehyde-3-phosphate dehydrogenase can keep working"
+     ],
+     "a": 4,
+     "e": "Lactate dehydrogenase oxidizes NADH back to NAD+, which the glyceraldehyde-3-phosphate dehydrogenase step of glycolysis requires; without it glycolysis would stop when oxygen supply is limited. The reaction itself yields no ATP, does not make glycogen, bypasses rather than feeds the electron transport chain, and NADPH comes from the pentose phosphate pathway.",
+     "l": 1,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "Which pair of enzymes together bypasses the irreversible pyruvate kinase step during gluconeogenesis?",
+     "o": [
+      "Glucose-6-phosphatase and fructose-1,6-bisphosphatase",
+      "Pyruvate carboxylase and phosphoenolpyruvate carboxykinase",
+      "Hexokinase and glucokinase",
+      "Pyruvate dehydrogenase and citrate synthase",
+      "Glycogen phosphorylase and debranching enzyme"
+     ],
+     "a": 1,
+     "e": "Pyruvate carboxylase (mitochondrial, biotin-dependent, activated by acetyl-CoA) makes oxaloacetate, and PEPCK converts it to phosphoenolpyruvate using GTP. Glucose-6-phosphatase and fructose-1,6-bisphosphatase bypass the hexokinase and PFK-1 steps instead. Hexokinase and glucokinase are glycolytic, PDH and citrate synthase feed the TCA cycle, and the last pair degrades glycogen.",
+     "l": 1,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "A rapidly dividing tumor cell needs much more ribose-5-phosphate for nucleotide synthesis than NADPH. Which route best meets this demand?",
+     "o": [
+      "Only the oxidative phase runs, producing NADPH and ribose in fixed proportion",
+      "Ribose-5-phosphate is made from acetyl-CoA in the mitochondria",
+      "Glycogen is converted directly to ribose by phosphorylase",
+      "Ribose is made by the irreversible glucose-6-phosphate dehydrogenase reaction run in reverse",
+      "Fructose-6-phosphate and glyceraldehyde-3-phosphate are converted to ribose-5-phosphate by the reversible non-oxidative reactions"
+     ],
+     "a": 4,
+     "e": "The non-oxidative pentose phosphate reactions, catalyzed by transketolase and transaldolase, are reversible, so glycolytic intermediates can be drawn into pentose synthesis without making NADPH. The oxidative phase makes NADPH and pentose together, which would overproduce NADPH here. Acetyl-CoA cannot be converted into sugars, and an irreversible step cannot be run backward.",
+     "l": 3,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "How many high-energy phosphate bonds (ATP plus GTP) are consumed to make one glucose from two pyruvate molecules by gluconeogenesis?",
+     "o": [
+      "2",
+      "3",
+      "6",
+      "4",
+      "8"
+     ],
+     "a": 2,
+     "e": "Per glucose, pyruvate carboxylase uses 2 ATP, PEPCK uses 2 GTP and phosphoglycerate kinase uses 2 ATP, for 6 phosphoanhydride bonds (answer 6); 2 NADH are also consumed. The value 2 is the net ATP gain of glycolysis, so the comparison shows that gluconeogenesis is not simply glycolysis reversed. The value 4 counts only ATP and ignores the two GTP.",
+     "l": 3,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "In the mitochondrial matrix, the pyruvate dehydrogenase complex converts each pyruvate into which products?",
+     "o": [
+      "Lactate and NAD+",
+      "Oxaloacetate, with consumption of ATP",
+      "Acetyl-CoA, CO2 and NADH",
+      "Acetyl-CoA, CO2 and FADH2 only",
+      "Glucose-6-phosphate"
+     ],
+     "a": 2,
+     "e": "Pyruvate dehydrogenase performs an oxidative decarboxylation: the carboxyl leaves as CO2, the acetyl group is attached to coenzyme A, and NAD+ is reduced to NADH (FAD is a bound intermediate carrier, not a released product). Lactate comes from lactate dehydrogenase, oxaloacetate from pyruvate carboxylase, and glucose-6-phosphate requires gluconeogenesis.",
+     "l": 1,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "For each acetyl-CoA that enters and is fully oxidized in the citric acid cycle, which set of products is formed directly by the cycle?",
+     "o": [
+      "3 NADH, 1 FADH2, 1 GTP (or ATP) and 2 CO2",
+      "2 NADH, 2 FADH2, 2 ATP and 2 CO2",
+      "3 NADH, 1 FADH2, 1 GTP and 3 CO2",
+      "4 NADH, 1 FADH2, 1 ATP and 2 CO2",
+      "1 NADH, 1 FADH2, 3 ATP and 1 CO2"
+     ],
+     "a": 0,
+     "e": "Isocitrate dehydrogenase, alpha-ketoglutarate dehydrogenase and malate dehydrogenase each make NADH (3 in total), succinate dehydrogenase makes FADH2, succinyl-CoA synthetase makes GTP or ATP, and two decarboxylations release 2 CO2. Three CO2 per turn would include the pyruvate dehydrogenase step, and 4 NADH also adds that step's NADH.",
+     "l": 2,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "Which citric acid cycle enzyme is embedded in the inner mitochondrial membrane and also serves as complex II of the electron transport chain?",
+     "o": [
+      "Succinate dehydrogenase",
+      "Citrate synthase",
+      "Isocitrate dehydrogenase",
+      "Malate dehydrogenase",
+      "Aconitase"
+     ],
+     "a": 0,
+     "e": "Succinate dehydrogenase oxidizes succinate to fumarate and passes electrons through its bound FAD to ubiquinone; it is the only cycle enzyme in the inner membrane. Because complex II pumps no protons, electrons entering here support less ATP synthesis than electrons from NADH. The other four enzymes are soluble in the matrix.",
+     "l": 1,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "Passage excerpt: Isolated mitochondria oxidizing succinate consume oxygen steadily. Adding oligomycin sharply reduces oxygen consumption; then adding 2,4-dinitrophenol (DNP) restores rapid oxygen consumption, while ATP synthesis stays low. What best explains the effect of DNP?",
+     "o": [
+      "DNP reactivates ATP synthase by removing oligomycin from it",
+      "DNP carries protons back into the matrix, dissipating the gradient so electron transport resumes without ATP synthesis",
+      "DNP directly donates electrons to complex IV",
+      "DNP inhibits complex III, forcing electrons through an alternative pathway",
+      "DNP increases the proton gradient, which drives faster electron flow"
+     ],
+     "a": 1,
+     "e": "Oligomycin blocks the proton channel of ATP synthase, so the gradient builds up and slows the pumps. DNP, a protonophore, collapses the gradient, removing that back-pressure: electron flow and oxygen use rise while ATP synthesis remains blocked, and the energy is released as heat. DNP does not displace oligomycin, donate electrons or inhibit complex III, and it lowers, not raises, the gradient.",
+     "l": 3,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "Immediately after cells are exposed to cyanide, which change in the mitochondrial electron transport chain is expected?",
+     "o": [
+      "Carriers upstream of complex IV become more reduced, and the NADH/NAD+ ratio rises",
+      "All carriers become more oxidized because electrons leave faster",
+      "The proton gradient increases because pumping continues",
+      "Oxygen consumption rises to compensate for lost ATP",
+      "Only complex I is affected, so FADH2 oxidation continues normally"
+     ],
+     "a": 0,
+     "e": "Cyanide binds the heme a3–CuB center of cytochrome c oxidase and prevents electron transfer to oxygen. Electrons pile up, so cytochrome c, ubiquinone and NADH stay reduced, NAD+ becomes scarce and cells turn to lactate production. Pumping stops, so the gradient decays; oxygen consumption falls; and electrons from FADH2 are blocked too, since they also exit through complex IV.",
+     "l": 3,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "Using 2.5 ATP per NADH and 1.5 ATP per FADH2, how many ATP are obtained from the complete oxidation of one pyruvate that is already inside the mitochondrion?",
+     "o": [
+      "10",
+      "11.5",
+      "14",
+      "12.5",
+      "15"
+     ],
+     "a": 3,
+     "e": "Pyruvate dehydrogenase gives 1 NADH; the cycle gives 3 NADH, 1 FADH2 and 1 GTP. That is 4 NADH × 2.5 = 10, plus 1.5 from FADH2, plus 1 GTP, for 12.5 ATP (answer 12.5). The value 10 is the yield of one acetyl-CoA, which leaves out the PDH NADH. The value 15 uses the older ratios of 3 and 2 ATP per carrier.",
+     "l": 3,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "Using current P/O ratios (2.5 per NADH, 1.5 per FADH2, 10 ATP per acetyl-CoA), what is the net ATP yield from complete oxidation of one palmitate (C16), including the activation cost?",
+     "o": [
+      "96",
+      "108",
+      "112",
+      "129",
+      "106"
+     ],
+     "a": 4,
+     "e": "Seven rounds of beta-oxidation give 7 FADH2 (10.5 ATP), 7 NADH (17.5 ATP) and 8 acetyl-CoA (80 ATP), a total of 108. Activation to palmitoyl-CoA costs two phosphoanhydride bonds (ATP → AMP + PPi), so the net is 106 (answer 106). The value 108 forgets activation, and 129 is the older textbook figure based on 3 and 2 ATP per carrier.",
+     "l": 3,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "In a fed hepatocyte, fatty acid synthesis is active and newly made fatty acids are not immediately oxidized. Which mechanism prevents this futile cycle?",
+     "o": [
+      "Palmitoyl-CoA activates carnitine acyltransferase I",
+      "Insulin directly inhibits all beta-oxidation enzymes in the matrix",
+      "NADPH binds to and inhibits acyl-CoA dehydrogenase",
+      "Citrate inhibits fatty acid synthase",
+      "Malonyl-CoA, made by acetyl-CoA carboxylase, inhibits carnitine acyltransferase I"
+     ],
+     "a": 4,
+     "e": "The first committed intermediate of fatty acid synthesis, malonyl-CoA, blocks carnitine acyltransferase I (CPT-I) on the outer mitochondrial membrane, so long-chain acyl groups cannot enter the matrix for oxidation. Palmitoyl-CoA instead inhibits acetyl-CoA carboxylase, insulin acts mainly by activating that carboxylase, NADPH is a synthesis cofactor, and citrate activates rather than inhibits synthesis.",
+     "l": 3,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "During prolonged fasting, which organ produces ketone bodies but cannot use them as fuel?",
+     "o": [
+      "Brain",
+      "Heart",
+      "Skeletal muscle",
+      "Liver",
+      "Renal cortex"
+     ],
+     "a": 3,
+     "e": "Hepatocytes make acetoacetate and beta-hydroxybutyrate from excess acetyl-CoA, but they lack succinyl-CoA:3-ketoacid CoA transferase (thiophorase), the enzyme needed to activate acetoacetate. This keeps ketone bodies available for export. The brain adapts to use them after several days of fasting, and the heart, skeletal muscle and kidney use them readily.",
+     "l": 1,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "Which pair of amino acids is purely ketogenic, meaning their carbon skeletons cannot be used for net glucose synthesis?",
+     "o": [
+      "Alanine and serine",
+      "Leucine and lysine",
+      "Glutamate and aspartate",
+      "Glycine and proline",
+      "Methionine and valine"
+     ],
+     "a": 1,
+     "e": "Leucine and lysine are degraded only to acetyl-CoA or acetoacetyl-CoA, and acetyl-CoA cannot give net glucose because both of its carbons are lost as CO2 in the citric acid cycle. Alanine and serine give pyruvate, glutamate and aspartate give citric acid cycle intermediates, glycine and proline are glucogenic, and methionine and valine enter through succinyl-CoA.",
+     "l": 1,
+     "k": "AAMC MCAT content outline, content category 1D: principles of bioenergetics and fuel molecule metabolism"
+    },
+    {
+     "q": "A protein with pI = 8.5 is loaded onto a cation-exchange column (negatively charged beads) in a buffer at pH 6.5. What happens to the protein?",
+     "o": [
+      "It carries a net positive charge and binds to the column",
+      "It carries a net negative charge and binds to the column",
+      "It carries a net negative charge and flows straight through",
+      "It has no net charge and binds by size",
+      "It is denatured by the beads and precipitates"
+     ],
+     "a": 0,
+     "e": "Below its pI a protein is net positive, so at pH 6.5 this protein is attracted to the negative resin; it can later be eluted by raising salt concentration or pH. A net negative charge would occur only above pH 8.5, and then it would pass through a cation exchanger. Ion exchange separates by charge, not size, and is a gentle, non-denaturing method.",
+     "l": 2,
+     "k": "AAMC MCAT content outline, content category 5C: separation and purification methods"
+    },
+    {
+     "q": "Three globular proteins of 15 kDa, 60 kDa and 150 kDa are separated by size-exclusion (gel filtration) chromatography. In what order do they leave the column?",
+     "o": [
+      "15 kDa, then 60 kDa, then 150 kDa",
+      "150 kDa, then 60 kDa, then 15 kDa",
+      "60 kDa, then 150 kDa, then 15 kDa",
+      "All three elute together",
+      "15 kDa, then 150 kDa, then 60 kDa"
+     ],
+     "a": 1,
+     "e": "Small proteins enter the pores of the beads and travel a longer path, while large proteins are excluded and pass quickly through the space between beads. So the 150 kDa protein elutes first and the 15 kDa protein last. The reversed order is the pattern on SDS-PAGE, where small polypeptides move farthest; it is the classic confusion between the two methods.",
+     "l": 1,
+     "k": "AAMC MCAT content outline, content category 5C: separation and purification methods"
+    },
+    {
+     "q": "Passage excerpt: A purified protein is diluted 10-fold, and the diluted sample has an absorbance of 0.60 at 280 nm in a 1 cm cuvette. The protein's absorptivity is 1.5 mL·mg^-1·cm^-1. What is the protein concentration of the original, undiluted sample?",
+     "o": [
+      "0.04 mg/mL",
+      "0.4 mg/mL",
+      "9.0 mg/mL",
+      "4.0 mg/mL",
+      "40 mg/mL"
+     ],
+     "a": 3,
+     "e": "By Beer–Lambert, c = A/(εl) = 0.60/(1.5 × 1) = 0.40 mg/mL in the diluted sample. Multiplying by the dilution factor gives 4.0 mg/mL (answer 4.0) in the original. The value 0.4 forgets the dilution, 9.0 multiplies A by ε instead of dividing, and 40 applies the dilution factor twice. Absorbance at 280 nm comes mainly from tryptophan and tyrosine.",
+     "l": 3,
+     "k": "AAMC MCAT content outline, content category 5C: separation and purification methods"
+    },
+    {
+     "q": "During isoelectric focusing, a protein migrates through a stable pH gradient in an electric field. Where does it stop?",
+     "o": [
+      "Where its molecular mass matches the gel pore size",
+      "At the cathode, regardless of charge",
+      "Where the local pH is one unit below its pI",
+      "Where the local pH equals the protein's isoelectric point",
+      "At the anode if it is a large protein"
+     ],
+     "a": 3,
+     "e": "A protein moves while it carries a net charge; when it reaches the position where pH = pI its net charge is zero and it stops. One pH unit below the pI it would still be positive and keep moving toward the cathode. Separation by mass and pore size describes SDS-PAGE, and isoelectric focusing does not depend on size. In 2D gels, isoelectric focusing is followed by SDS-PAGE.",
+     "l": 2,
+     "k": "AAMC MCAT content outline, content category 5C: separation and purification methods"
+    }
+   ]
+  },
+  {
    "id": "umcat_chemphys",
    "title": "Chemical and Physical Foundations of Biological Systems",
    "minutes": 9,

@@ -544,6 +544,666 @@
    ]
   },
   {
+   "id": "uid_utbk_ppu_pbm",
+   "title": "Pengetahuan dan Pemahaman Umum serta Pemahaman Bacaan dan Menulis: Makna Kata, Ejaan, Kalimat Efektif, dan Penalaran Teks",
+   "minutes": 14,
+   "kaynak": "SNPMB: kerangka UTBK-SNBT 2026, Tes Potensi Skolastik subtes Pengetahuan dan Pemahaman Umum (20 soal) serta Pemahaman Bacaan dan Menulis (20 soal); Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V (Badan Bahasa, 2022); KBBI daring",
+   "summary": [
+    [
+     "Dua subtes kebahasaan dalam TPS",
+     "Pengetahuan dan Pemahaman Umum (PPU) menguji penguasaan makna kata, hubungan makna, imbuhan, ungkapan, dan pemahaman isi teks pendek. Pemahaman Bacaan dan Menulis (PBM) menguji kemampuan menyunting dan menata teks: ejaan, kalimat efektif, kepaduan paragraf, serta hubungan antarkalimat dan antarparagraf. Menurut informasi SNPMB untuk 2026, masing-masing berisi 20 soal."
+    ],
+    [
+     "Makna kontekstual",
+     "Satu kata dapat memiliki banyak makna (polisemi). Makna yang diminta soal ditentukan oleh kata-kata di sekitarnya: harga jatuh berarti turun tajam, menekan gejala berarti mengurangi. Uji pilihan dengan menggantikan kata dalam kalimat aslinya."
+    ],
+    [
+     "Relasi makna",
+     "Sinonim (sama makna), antonim (lawan makna), homonim (bentuk sama, makna tidak berhubungan), polisemi (makna berkaitan), hipernim–hiponim (umum–khusus). Dalam analogi, rumuskan dahulu hubungan pasangan soal: sebab-akibat, alat-fungsi, bagian-keseluruhan."
+    ],
+    [
+     "Imbuhan, ungkapan, dan peribahasa",
+     "Imbuhan ke-an dapat bermakna terkena (kehujanan), agak (kemerahan), hal abstrak (kebersihan), atau tempat (kelurahan). Ungkapan dan peribahasa dipahami sebagai satu kesatuan makna kiasan, bukan makna kata per kata."
+    ],
+    [
+     "Ejaan EYD Edisi V",
+     "Awalan di- ditulis serangkai (diselenggarakan), kata depan di dan ke ditulis terpisah (di kalangan, ke kantin). Ke- bilangan tingkat serangkai dengan huruf (kedua) dan memakai tanda hubung dengan angka (ke-2). Bentuk ulang gabungan kata mengulang unsur pertama (surat-surat kabar). Titik dua dipakai setelah pernyataan lengkap yang diikuti rincian."
+    ],
+    [
+     "Kata baku dan serapan",
+     "Kata dasar menentukan bentuk berimbuhan: ubah menjadi mengubah, bukan merubah. Serapan -itas mempertahankan v: efektivitas, kreativitas. Utamakan padanan Indonesia: unduh, unggah, tautan, daring, luring, gawai."
+    ],
+    [
+     "Kalimat efektif",
+     "Ciri utamanya: subjek dan predikat jelas, hemat (tanpa pleonasme seperti para siswa-siswa), sejajar (rincian berbentuk sama), logis, padu, dan tidak ambigu. Kata depan di awal kalimat (bagi, kepada) sering menghilangkan subjek."
+    ],
+    [
+     "Konjungsi",
+     "Konjungsi intrakalimat (sehingga, karena, meskipun) menghubungkan klausa dalam satu kalimat. Konjungsi antarkalimat (Oleh karena itu, Akibatnya, Meskipun demikian) membuka kalimat baru dan diikuti koma. Konjungsi korelatif berpasangan tetap: tidak hanya ... tetapi juga, baik ... maupun, bukan ... melainkan."
+    ],
+    [
+     "Ide pokok, kepaduan, dan simpulan",
+     "Paragraf deduktif menaruh gagasan utama di awal, induktif di akhir, campuran di awal dan akhir. Kalimat yang tidak mendukung gagasan utama merusak kepaduan. Simpulan yang sahih tidak memuat informasi baru atau kata mutlak yang tidak didukung teks."
+    ],
+    [
+     "Hubungan antarkalimat dan antarparagraf",
+     "Pola yang sering muncul: masalah–solusi, sebab–akibat, umum–khusus, klaim–bantahan, dan kronologis. Penanda hubungan biasanya berada di awal kalimat atau paragraf berikutnya, misalnya Meskipun demikian atau Akibatnya. Kata rujukan seperti tersebut, itu, dan -nya selalu menunjuk unsur yang disebut sebelumnya."
+    ]
+   ],
+   "mustKnow": [
+    "Makna kontekstual ditentukan kata di sekitarnya; uji dengan substitusi ke kalimat asli.",
+    "Homonim: bentuk sama, makna tidak berhubungan (bisa = racun / dapat); polisemi: makna masih berkaitan (kepala sekolah / kepala manusia).",
+    "Hiponim tercakup dalam hipernim: lada, pala, cengkih adalah hiponim rempah.",
+    "Awalan di- serangkai (diselenggarakan); kata depan di/ke terpisah (di kalangan, ke kantin).",
+    "Keluar (verba, lawan masuk) serangkai; ke luar (arah, lawan ke dalam) terpisah.",
+    "Ke- bilangan tingkat: kedua (huruf, serangkai), ke-2 (angka, tanda hubung).",
+    "Bentuk ulang gabungan kata: ulang unsur pertama saja (surat-surat kabar, rumah-rumah sakit).",
+    "Kata dasar ubah → mengubah (bukan merubah); jadwal baku, jadual tidak baku.",
+    "Serapan -itas: efektivitas, produktivitas, kreativitas (huruf v).",
+    "Pleonasme: para + kata ulang (para siswa-siswa) tidak efektif.",
+    "Sehingga hanya di dalam kalimat; Oleh karena itu membuka kalimat baru dan diikuti koma.",
+    "Paragraf induktif: gagasan utama di akhir, biasanya ditandai Jadi, Karena itu, Dengan demikian."
+   ],
+   "haps": [
+    {
+     "f": "Bagaimana menentukan makna kata dalam konteks?",
+     "b": "Ganti kata itu dengan setiap pilihan di kalimat aslinya. Pilihan yang mempertahankan makna kalimat adalah jawabannya.",
+     "hot": true
+    },
+    {
+     "f": "di- awalan atau di kata depan?",
+     "b": "Jika dapat dibentuk aktif dengan me- (diselenggarakan → menyelenggarakan), serangkai. Jika menunjukkan tempat (di kalangan), terpisah.",
+     "hot": true
+    },
+    {
+     "f": "Sehingga vs Oleh karena itu",
+     "b": "Sehingga: di dalam kalimat, tanpa koma sesudahnya. Oleh karena itu: di awal kalimat baru, diikuti koma."
+    },
+    {
+     "f": "Ciri kalimat tidak efektif yang paling sering diuji",
+     "b": "Subjek hilang karena kata depan, pleonasme, rincian tidak sejajar, konjungsi ganda (karena ... sehingga), dan ambigu."
+    },
+    {
+     "f": "Homonim vs polisemi",
+     "b": "Homonim: makna tidak berhubungan (bisa ular / bisa membaca). Polisemi: makna berkaitan (kaki manusia / kaki meja)."
+    },
+    {
+     "f": "Paragraf deduktif vs induktif",
+     "b": "Deduktif: gagasan utama di kalimat pertama. Induktif: di kalimat terakhir, sering diawali Jadi atau Karena itu."
+    },
+    {
+     "f": "Simpulan yang salah biasanya ...",
+     "b": "memuat kata mutlak (pasti, semua, selalu), informasi baru di luar teks, atau membalik sebab-akibat."
+    },
+    {
+     "f": "Pasangan konjungsi korelatif",
+     "b": "tidak hanya ... tetapi juga; baik ... maupun; bukan ... melainkan; entah ... entah; jangankan ... pun."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bacalah teks berikut. '(1) Suhu udara di pusat kota sering beberapa derajat lebih tinggi daripada di pinggiran. (2) Gejala yang disebut pulau panas perkotaan ini muncul karena aspal dan beton menyerap panas pada siang hari, lalu melepaskannya pada malam hari. (3) Pohon peneduh dapat menekan gejala tersebut karena daunnya menghalangi sinar matahari dan menguapkan air. (4) Sayangnya, penanaman pohon kerap dianggap sekadar urusan keindahan. (5) Akibatnya, anggaran perawatan taman sering menjadi pos pertama yang dipotong ketika keuangan daerah menipis.' Gagasan utama teks tersebut adalah ...",
+     "o": [
+      "Aspal dan beton menyerap panas pada siang hari.",
+      "Anggaran daerah selalu menipis setiap tahun.",
+      "Suhu di pinggiran kota lebih rendah karena penduduknya sedikit.",
+      "Pohon peneduh dapat meredam pulau panas perkotaan, tetapi perannya sering diremehkan.",
+      "Penanaman pohon kota bertujuan memperindah taman."
+     ],
+     "a": 3,
+     "e": "Gagasan utama harus mencakup keseluruhan teks: masalah pulau panas, peran pohon peneduh sebagai penekan gejala itu, dan kenyataan bahwa pohon dianggap sekadar keindahan sehingga anggarannya dipotong. Pernyataan tentang aspal dan beton hanya penjelas sebab dalam kalimat (2). Klaim bahwa anggaran selalu menipis dan penduduk pinggiran sedikit tidak dinyatakan teks, sedangkan pohon sebagai urusan keindahan adalah anggapan yang justru dikritik penulis.",
+     "l": 1,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT: ide pokok, hubungan antarkalimat, simpulan"
+    },
+    {
+     "q": "Bacalah teks berikut. '(1) Suhu udara di pusat kota sering beberapa derajat lebih tinggi daripada di pinggiran. (2) Gejala yang disebut pulau panas perkotaan ini muncul karena aspal dan beton menyerap panas pada siang hari, lalu melepaskannya pada malam hari. (3) Pohon peneduh dapat menekan gejala tersebut karena daunnya menghalangi sinar matahari dan menguapkan air. (4) Sayangnya, penanaman pohon kerap dianggap sekadar urusan keindahan. (5) Akibatnya, anggaran perawatan taman sering menjadi pos pertama yang dipotong ketika keuangan daerah menipis.' Makna kata menekan dalam kalimat (3) adalah ...",
+     "o": [
+      "mengurangi",
+      "memaksa",
+      "mendorong",
+      "menindas",
+      "menyentuh"
+     ],
+     "a": 0,
+     "e": "Kata menekan bersifat polisemi. Dalam kalimat (3), objeknya adalah gejala pulau panas, dan alasannya adalah pohon menghalangi sinar matahari serta menguapkan air. Artinya, pohon membuat gejala itu berkurang, sehingga makna kontekstualnya mengurangi. Makna memaksa dan menindas berlaku jika objeknya orang, misalnya menekan lawan politik, sedangkan menyentuh dan mendorong adalah makna fisik seperti menekan tombol.",
+     "l": 1,
+     "k": "SNPMB, subtes Pengetahuan dan Pemahaman Umum UTBK-SNBT; KBBI daring (Badan Bahasa): makna kata"
+    },
+    {
+     "q": "Bacalah teks berikut. '(1) Suhu udara di pusat kota sering beberapa derajat lebih tinggi daripada di pinggiran. (2) Gejala yang disebut pulau panas perkotaan ini muncul karena aspal dan beton menyerap panas pada siang hari, lalu melepaskannya pada malam hari. (3) Pohon peneduh dapat menekan gejala tersebut karena daunnya menghalangi sinar matahari dan menguapkan air. (4) Sayangnya, penanaman pohon kerap dianggap sekadar urusan keindahan. (5) Akibatnya, anggaran perawatan taman sering menjadi pos pertama yang dipotong ketika keuangan daerah menipis.' Frasa gejala tersebut dalam kalimat (3) merujuk pada ...",
+     "o": [
+      "sinar matahari yang dihalangi daun pohon peneduh",
+      "suhu pusat kota yang lebih tinggi daripada pinggiran akibat panas dari aspal dan beton",
+      "penguapan air oleh daun pohon",
+      "pemotongan anggaran perawatan taman",
+      "anggapan bahwa pohon hanya urusan keindahan"
+     ],
+     "a": 1,
+     "e": "Kata rujukan tersebut menunjuk sesuatu yang telah disebut sebelumnya. Kalimat (2) memperkenalkan gejala yang disebut pulau panas perkotaan, yaitu suhu pusat kota yang lebih tinggi karena aspal dan beton menyimpan lalu melepaskan panas. Sinar matahari dan penguapan air adalah cara pohon bekerja, bukan gejala yang ditekan, sedangkan pemotongan anggaran dan anggapan keindahan baru muncul pada kalimat (4) dan (5), sesudah frasa itu.",
+     "l": 2,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT: ide pokok, hubungan antarkalimat, simpulan"
+    },
+    {
+     "q": "Bacalah teks berikut. '(1) Suhu udara di pusat kota sering beberapa derajat lebih tinggi daripada di pinggiran. (2) Gejala yang disebut pulau panas perkotaan ini muncul karena aspal dan beton menyerap panas pada siang hari, lalu melepaskannya pada malam hari. (3) Pohon peneduh dapat menekan gejala tersebut karena daunnya menghalangi sinar matahari dan menguapkan air. (4) Sayangnya, penanaman pohon kerap dianggap sekadar urusan keindahan. (5) Akibatnya, anggaran perawatan taman sering menjadi pos pertama yang dipotong ketika keuangan daerah menipis.' Hubungan isi kalimat (4) dan kalimat (5) adalah ...",
+     "o": [
+      "pertentangan",
+      "penegasan ulang",
+      "perbandingan",
+      "sebab-akibat",
+      "urutan waktu"
+     ],
+     "a": 3,
+     "e": "Kalimat (4) menyatakan bahwa penanaman pohon dianggap sekadar urusan keindahan, dan kalimat (5) diawali konjungsi antarkalimat Akibatnya, yang menyatakan dampak dari anggapan itu: anggaran perawatan taman paling dulu dipotong. Jadi hubungannya sebab-akibat. Kata Sayangnya pada kalimat (4) memang mengandung pertentangan, tetapi pertentangannya dengan kalimat (3), bukan dengan kalimat (5).",
+     "l": 2,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT: ide pokok, hubungan antarkalimat, simpulan"
+    },
+    {
+     "q": "Bacalah teks berikut. '(1) Suhu udara di pusat kota sering beberapa derajat lebih tinggi daripada di pinggiran. (2) Gejala yang disebut pulau panas perkotaan ini muncul karena aspal dan beton menyerap panas pada siang hari, lalu melepaskannya pada malam hari. (3) Pohon peneduh dapat menekan gejala tersebut karena daunnya menghalangi sinar matahari dan menguapkan air. (4) Sayangnya, penanaman pohon kerap dianggap sekadar urusan keindahan. (5) Akibatnya, anggaran perawatan taman sering menjadi pos pertama yang dipotong ketika keuangan daerah menipis.' Simpulan yang paling tepat berdasarkan teks tersebut adalah ...",
+     "o": [
+      "Pulau panas perkotaan hanya terjadi pada malam hari.",
+      "Kota yang memiliki banyak taman pasti tidak mengalami pulau panas.",
+      "Pemerintah daerah tidak memiliki dana untuk menanam pohon.",
+      "Aspal sebaiknya diganti seluruhnya dengan beton.",
+      "Memangkas anggaran perawatan pohon kota berisiko memperparah panas di pusat kota."
+     ],
+     "a": 4,
+     "e": "Simpulan yang sahih harus mengikuti premis teks: pohon menekan pulau panas, tetapi anggaran perawatannya mudah dipotong; maka pemotongan itu berisiko memperburuk panas. Pernyataan \"hanya pada malam hari\" bertentangan dengan kalimat (2) yang menyebut penyerapan siang hari. Kata pasti dalam pernyataan tentang taman terlalu mutlak, klaim ketiadaan dana tidak didukung teks, dan beton justru ikut menyerap panas.",
+     "l": 3,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT: ide pokok, hubungan antarkalimat, simpulan"
+    },
+    {
+     "q": "Bacalah teks berikut. 'Paragraf 1: Di banyak daerah, anak-anak kini lebih sering mendengar bahasa Indonesia daripada bahasa ibu orang tuanya. Ketika sebuah bahasa tidak lagi diwariskan kepada anak, bahasa itu perlahan kehilangan penutur. Para ahli menyebut keadaan ini pergeseran bahasa. Paragraf 2: Meskipun demikian, keadaan itu tidak mustahil dibalik. Di beberapa tempat, komunitas mengadakan kelas bahasa ibu pada akhir pekan, sementara pemuda setempat membuat video pendek berbahasa daerah. Upaya semacam ini membuat bahasa daerah kembali hadir dalam keseharian anak muda.' Hubungan paragraf 1 dan paragraf 2 adalah ...",
+     "o": [
+      "Paragraf 2 mengulang isi paragraf 1 dengan contoh lain.",
+      "Paragraf 1 berisi pendapat, sedangkan paragraf 2 berisi fakta yang membantahnya.",
+      "Paragraf 2 menjelaskan penyebab masalah dalam paragraf 1.",
+      "Paragraf 1 memaparkan masalah, sedangkan paragraf 2 menunjukkan upaya mengatasinya.",
+      "Kedua paragraf membandingkan dua bahasa daerah."
+     ],
+     "a": 3,
+     "e": "Paragraf 1 menggambarkan pergeseran bahasa, yakni bahasa ibu kehilangan penutur karena tidak diwariskan. Paragraf 2 dibuka dengan Meskipun demikian dan menyatakan keadaan itu dapat dibalik melalui kelas bahasa ibu dan video berbahasa daerah. Jadi polanya masalah dan solusi. Paragraf 2 tidak menjelaskan penyebab, karena penyebabnya sudah ada di paragraf 1, dan tidak ada dua bahasa tertentu yang dibandingkan.",
+     "l": 3,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT: ide pokok, hubungan antarkalimat, simpulan"
+    },
+    {
+     "q": "Bacalah teks berikut. 'Paragraf 1: Di banyak daerah, anak-anak kini lebih sering mendengar bahasa Indonesia daripada bahasa ibu orang tuanya. Ketika sebuah bahasa tidak lagi diwariskan kepada anak, bahasa itu perlahan kehilangan penutur. Para ahli menyebut keadaan ini pergeseran bahasa. Paragraf 2: Meskipun demikian, keadaan itu tidak mustahil dibalik. Di beberapa tempat, komunitas mengadakan kelas bahasa ibu pada akhir pekan, sementara pemuda setempat membuat video pendek berbahasa daerah. Upaya semacam ini membuat bahasa daerah kembali hadir dalam keseharian anak muda.' Yang dimaksud dengan pergeseran bahasa dalam teks tersebut adalah ...",
+     "o": [
+      "berkurangnya penutur suatu bahasa karena bahasa itu tidak lagi diwariskan kepada anak",
+      "perubahan ejaan bahasa daerah menjadi ejaan bahasa Indonesia",
+      "perpindahan penduduk dari desa ke kota",
+      "masuknya kosakata asing ke dalam bahasa Indonesia",
+      "penerjemahan buku bahasa daerah ke bahasa Indonesia"
+     ],
+     "a": 0,
+     "e": "Makna istilah dalam soal bacaan dicari dari konteks. Kalimat sebelum istilah itu menyatakan bahwa bahasa yang tidak diwariskan kepada anak perlahan kehilangan penutur, lalu keadaan ini disebut pergeseran bahasa. Perubahan ejaan, penyerapan kosakata asing, dan penerjemahan buku adalah peristiwa kebahasaan yang lain. Perpindahan penduduk mungkin menjadi salah satu pemicu di dunia nyata, tetapi tidak disebut dan bukan definisi dalam teks.",
+     "l": 1,
+     "k": "SNPMB, subtes Pengetahuan dan Pemahaman Umum UTBK-SNBT; KBBI daring (Badan Bahasa): makna kata"
+    },
+    {
+     "q": "Bacalah teks berikut. 'Paragraf 1: Di banyak daerah, anak-anak kini lebih sering mendengar bahasa Indonesia daripada bahasa ibu orang tuanya. Ketika sebuah bahasa tidak lagi diwariskan kepada anak, bahasa itu perlahan kehilangan penutur. Para ahli menyebut keadaan ini pergeseran bahasa. Paragraf 2: Meskipun demikian, keadaan itu tidak mustahil dibalik. Di beberapa tempat, komunitas mengadakan kelas bahasa ibu pada akhir pekan, sementara pemuda setempat membuat video pendek berbahasa daerah. Upaya semacam ini membuat bahasa daerah kembali hadir dalam keseharian anak muda.' Sikap penulis terhadap masa depan bahasa daerah yang paling tepat adalah ...",
+     "o": [
+      "pesimistis karena pergeseran bahasa tidak dapat dihentikan",
+      "acuh tak acuh karena hanya menyajikan fakta",
+      "prihatin, tetapi tetap optimistis karena ada upaya yang berhasil",
+      "marah kepada orang tua yang tidak mengajarkan bahasa ibu",
+      "gembira karena bahasa Indonesia makin banyak dipakai anak-anak"
+     ],
+     "a": 2,
+     "e": "Paragraf 1 menunjukkan keprihatinan melalui frasa kehilangan penutur, sedangkan paragraf 2 menyatakan keadaan itu tidak mustahil dibalik dan memberi contoh upaya nyata. Gabungan keduanya adalah prihatin tetapi optimistis. Sikap pesimistis bertentangan dengan kalimat pembuka paragraf 2. Teks tidak menyalahkan orang tua secara emosional, dan penulis tidak merayakan berkurangnya pemakaian bahasa daerah.",
+     "l": 3,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT: ide pokok, hubungan antarkalimat, simpulan"
+    },
+    {
+     "q": "Bacalah teks berikut. 'Paragraf 1: Di banyak daerah, anak-anak kini lebih sering mendengar bahasa Indonesia daripada bahasa ibu orang tuanya. Ketika sebuah bahasa tidak lagi diwariskan kepada anak, bahasa itu perlahan kehilangan penutur. Para ahli menyebut keadaan ini pergeseran bahasa. Paragraf 2: Meskipun demikian, keadaan itu tidak mustahil dibalik. Di beberapa tempat, komunitas mengadakan kelas bahasa ibu pada akhir pekan, sementara pemuda setempat membuat video pendek berbahasa daerah. Upaya semacam ini membuat bahasa daerah kembali hadir dalam keseharian anak muda.' Pernyataan yang sesuai dengan isi teks adalah ...",
+     "o": [
+      "Kelas bahasa ibu diadakan setiap hari di sekolah.",
+      "Semua bahasa daerah di Indonesia sudah punah.",
+      "Anak-anak dilarang memakai bahasa Indonesia di rumah.",
+      "Pergeseran bahasa hanya terjadi di kota besar.",
+      "Konten digital dapat menjadi sarana menghadirkan kembali bahasa daerah bagi anak muda."
+     ],
+     "a": 4,
+     "e": "Paragraf 2 menyebut pemuda membuat video pendek berbahasa daerah dan upaya itu membuat bahasa daerah kembali hadir dalam keseharian anak muda; video pendek adalah contoh konten digital. Kelas bahasa ibu diadakan pada akhir pekan, bukan setiap hari di sekolah. Klaim semua bahasa sudah punah, larangan berbahasa Indonesia, dan pembatasan pada kota besar sama sekali tidak terdapat dalam teks.",
+     "l": 2,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT: ide pokok, hubungan antarkalimat, simpulan"
+    },
+    {
+     "q": "Bacalah teks berikut. '(1) Para siswa-siswa kelas XI mengikuti lomba karya tulis ilmiah tingkat provinsi. (2) Lomba itu di selenggarakan untuk menumbuhkan budaya meneliti di kalangan pelajar. (3) Mereka meneliti cara mengurangi sampah plastik di kantin sekolah. (4) Hasilnya, karya mereka meraih juara ke dua.' Perbaikan yang tepat untuk kalimat (1) adalah ...",
+     "o": [
+      "Para siswa-siswi kelas XI mengikuti lomba karya tulis ilmiah tingkat provinsi.",
+      "Siswa-siswa-siswa kelas XI mengikuti lomba karya tulis ilmiah tingkat provinsi.",
+      "Para-para siswa kelas XI mengikuti lomba karya tulis ilmiah tingkat provinsi.",
+      "Para siswa kelas XI mengikuti lomba karya tulis ilmiah tingkat provinsi.",
+      "Para siswa-siswa kelas XI mengikuti lomba-lomba karya tulis ilmiah tingkat provinsi."
+     ],
+     "a": 3,
+     "e": "Kata para sudah menyatakan makna jamak, sehingga tidak perlu digabung dengan kata ulang siswa-siswa. Gabungan keduanya adalah pleonasme, yakni pemakaian kata berlebihan. Bentuk yang efektif adalah para siswa atau siswa-siswa saja. Para siswa-siswi tetap memuat para bersama kata ulang, para-para bukan bentuk baku, dan menambah lomba-lomba justru menambah kesalahan baru.",
+     "l": 1,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT; tata bahasa baku: kalimat efektif"
+    },
+    {
+     "q": "Bacalah teks berikut. '(1) Para siswa-siswa kelas XI mengikuti lomba karya tulis ilmiah tingkat provinsi. (2) Lomba itu di selenggarakan untuk menumbuhkan budaya meneliti di kalangan pelajar. (3) Mereka meneliti cara mengurangi sampah plastik di kantin sekolah. (4) Hasilnya, karya mereka meraih juara ke dua.' Kesalahan penulisan dalam kalimat (2) terdapat pada ...",
+     "o": [
+      "di selenggarakan, yang seharusnya ditulis serangkai menjadi diselenggarakan",
+      "budaya meneliti, yang seharusnya ditulis budaya-meneliti",
+      "di kalangan, yang seharusnya ditulis dikalangan",
+      "pelajar, yang seharusnya diawali huruf kapital",
+      "Lomba itu, yang seharusnya diikuti tanda koma"
+     ],
+     "a": 0,
+     "e": "Menurut EYD Edisi V, di sebagai awalan pembentuk verba pasif ditulis serangkai dengan kata dasarnya, misalnya diselenggarakan. Sebaliknya, di sebagai kata depan yang menunjukkan tempat ditulis terpisah, sehingga di kalangan sudah benar dan tidak boleh dirangkai. Budaya meneliti adalah frasa biasa tanpa tanda hubung, pelajar adalah kata umum yang tidak dikapitalkan, dan subjek Lomba itu tidak perlu diikuti koma.",
+     "l": 1,
+     "k": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Badan Pengembangan dan Pembinaan Bahasa (2022)"
+    },
+    {
+     "q": "Bacalah teks berikut. '(1) Para siswa-siswa kelas XI mengikuti lomba karya tulis ilmiah tingkat provinsi. (2) Lomba itu di selenggarakan untuk menumbuhkan budaya meneliti di kalangan pelajar. (3) Mereka meneliti cara mengurangi sampah plastik di kantin sekolah. (4) Hasilnya, karya mereka meraih juara ke dua.' Perbaikan yang tepat untuk kalimat (4) adalah ...",
+     "o": [
+      "Hasilnya, karya mereka meraih juara kedua.",
+      "Hasilnya, karya mereka meraih juara ke-dua.",
+      "Hasilnya karya mereka meraih juara ke dua.",
+      "Hasilnya, karya mereka meraih juara ke 2.",
+      "Hasilnya, karya mereka meraih juara 2-nya."
+     ],
+     "a": 0,
+     "e": "Ke- pada bilangan tingkat adalah awalan, sehingga ditulis serangkai bila bilangannya berupa huruf: kedua, ketiga. Tanda hubung dipakai bila bilangannya berupa angka, misalnya ke-2. Jadi bentuk ke-dua salah karena memakai tanda hubung pada huruf, ke 2 salah karena tidak memakai tanda hubung pada angka, dan juara 2-nya tidak baku. Koma setelah Hasilnya sebagai ungkapan penghubung antarkalimat juga perlu dipertahankan.",
+     "l": 2,
+     "k": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Badan Pengembangan dan Pembinaan Bahasa (2022)"
+    },
+    {
+     "q": "Bacalah teks berikut. '(1) Para siswa-siswa kelas XI mengikuti lomba karya tulis ilmiah tingkat provinsi. (2) Lomba itu di selenggarakan untuk menumbuhkan budaya meneliti di kalangan pelajar. (3) Mereka meneliti cara mengurangi sampah plastik di kantin sekolah. (4) Hasilnya, karya mereka meraih juara ke dua.' Kalimat yang paling tepat untuk melanjutkan teks tersebut sebagai kalimat (5) adalah ...",
+     "o": [
+      "Sampah plastik membutuhkan waktu sangat lama untuk terurai.",
+      "Panitia menilai solusi mereka sederhana, murah, dan dapat diterapkan di sekolah lain.",
+      "Lomba karya tulis ilmiah memiliki banyak jenis.",
+      "Kelas XI di sekolah itu memiliki empat rombongan belajar.",
+      "Oleh karena itu, para siswa meneliti sampah plastik di kantin."
+     ],
+     "a": 1,
+     "e": "Kalimat (4) menyampaikan hasil lomba, sehingga lanjutan yang padu adalah penjelasan atas hasil itu, misalnya alasan panitia menilai karya tersebut layak juara. Pernyataan tentang lama terurainya plastik bergeser ke topik lingkungan umum, jenis lomba dan jumlah rombongan belajar keluar dari fokus, sedangkan Oleh karena itu menyatakan akibat yang tidak logis karena penelitian terjadi sebelum hasil diumumkan.",
+     "l": 3,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT: ide pokok, hubungan antarkalimat, simpulan"
+    },
+    {
+     "q": "Bacalah paragraf berikut. '(1) Sarapan memberi energi bagi otak setelah berjam-jam tidak makan. (2) Siswa yang sarapan cenderung lebih mudah berkonsentrasi pada jam pelajaran pertama. (3) Menu sarapan sebaiknya mengandung karbohidrat, protein, dan serat. (4) Kantin sekolah biasanya mulai buka pukul tujuh pagi. (5) Karena itu, membiasakan sarapan merupakan investasi kecil bagi prestasi belajar.' Kalimat yang tidak padu dengan paragraf tersebut adalah kalimat ...",
+     "o": [
+      "(4)",
+      "(1)",
+      "(2)",
+      "(3)",
+      "(5)"
+     ],
+     "a": 0,
+     "e": "Paragraf membahas manfaat sarapan bagi kemampuan belajar: energi bagi otak, konsentrasi, komposisi menu, lalu simpulan tentang prestasi. Kalimat (4) membicarakan jam buka kantin, informasi yang tidak mendukung gagasan utama, sehingga merusak kepaduan. Kalimat (3) masih relevan karena menjelaskan sarapan yang baik, dan kalimat (5) adalah simpulan yang diikat konjungsi Karena itu.",
+     "l": 1,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT: ide pokok, hubungan antarkalimat, simpulan"
+    },
+    {
+     "q": "Bacalah paragraf berikut. '(1) Sarapan memberi energi bagi otak setelah berjam-jam tidak makan. (2) Siswa yang sarapan cenderung lebih mudah berkonsentrasi pada jam pelajaran pertama. (3) Menu sarapan sebaiknya mengandung karbohidrat, protein, dan serat. (4) Kantin sekolah biasanya mulai buka pukul tujuh pagi. (5) Karena itu, membiasakan sarapan merupakan investasi kecil bagi prestasi belajar.' Berdasarkan letak gagasan utamanya, paragraf tersebut termasuk paragraf ...",
+     "o": [
+      "deduktif, karena gagasan utama berada pada kalimat pertama",
+      "campuran, karena gagasan utama berada di awal dan akhir",
+      "induktif, karena gagasan utama berada pada kalimat terakhir",
+      "deskriptif, karena tidak memiliki gagasan utama",
+      "naratif, karena gagasan utama tersebar di semua kalimat"
+     ],
+     "a": 2,
+     "e": "Kalimat (1) sampai (3) adalah rincian tentang manfaat dan isi sarapan, sedangkan kalimat (5) yang diawali Karena itu merangkum semuanya menjadi gagasan umum: sarapan adalah investasi bagi prestasi belajar. Paragraf yang gagasan utamanya di akhir disebut induktif. Kalimat (1) hanya salah satu rincian, bukan gagasan umum, sehingga paragraf ini bukan deduktif maupun campuran. Deskriptif dan naratif adalah jenis karangan, bukan letak gagasan utama.",
+     "l": 2,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT: ide pokok, hubungan antarkalimat, simpulan"
+    },
+    {
+     "q": "Bacalah paragraf berikut. '(1) Sarapan memberi energi bagi otak setelah berjam-jam tidak makan. (2) Siswa yang sarapan cenderung lebih mudah berkonsentrasi pada jam pelajaran pertama. (3) Menu sarapan sebaiknya mengandung karbohidrat, protein, dan serat. (4) Kantin sekolah biasanya mulai buka pukul tujuh pagi. (5) Karena itu, membiasakan sarapan merupakan investasi kecil bagi prestasi belajar.' Jika kalimat (3) diubah menjadi \"Menu sarapan sebaiknya mengandung karbohidrat, protein, dan mengonsumsi serat.\", kalimat itu menjadi tidak efektif karena ...",
+     "o": [
+      "subjeknya hilang",
+      "unsur yang dirinci tidak sejajar bentuknya",
+      "memakai kata tidak baku",
+      "terdapat kata yang bermakna ganda",
+      "konjungsinya tidak tepat"
+     ],
+     "a": 1,
+     "e": "Rincian dalam satu kalimat harus sejajar. Karbohidrat dan protein berbentuk nomina, sedangkan mengonsumsi serat berbentuk frasa verbal, sehingga kesejajaran (paralelisme) rusak. Subjek Menu sarapan masih ada, semua kata baku, dan tidak ada kata yang bermakna ganda. Konjungsi dan sebelum unsur terakhir sudah tepat; yang salah adalah bentuk unsurnya. Perbaikannya cukup menghapus kata mengonsumsi.",
+     "l": 3,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT; tata bahasa baku: kalimat efektif"
+    },
+    {
+     "q": "Hasil survei menunjukkan perbedaan yang signifikan antara kelompok yang berolahraga dan yang tidak. Sinonim kata signifikan adalah ...",
+     "o": [
+      "berarti",
+      "sedikit",
+      "sementara",
+      "terselubung",
+      "merata"
+     ],
+     "a": 0,
+     "e": "Dalam KBBI, signifikan bermakna penting atau berarti. Dalam konteks hasil penelitian, perbedaan yang signifikan adalah perbedaan yang cukup besar sehingga patut diperhitungkan. Kata sedikit justru mendekati lawan maknanya, sementara berkaitan dengan waktu, terselubung bermakna tersembunyi, dan merata bermakna tersebar sama banyak. Tak satu pun dapat menggantikan signifikan tanpa mengubah makna kalimat.",
+     "l": 1,
+     "k": "SNPMB, subtes Pengetahuan dan Pemahaman Umum UTBK-SNBT; KBBI daring (Badan Bahasa): makna kata"
+    },
+    {
+     "q": "Aturan itu tidak tertulis secara eksplisit dalam tata tertib sekolah. Antonim kata eksplisit adalah ...",
+     "o": [
+      "tersurat",
+      "terang",
+      "tersirat",
+      "lengkap",
+      "resmi"
+     ],
+     "a": 2,
+     "e": "Eksplisit berarti gamblang atau dinyatakan secara terang-terangan; lawannya implisit atau tersirat, yaitu terkandung tetapi tidak dinyatakan langsung. Tersurat dan terang justru sinonim eksplisit, sehingga menjadi pengecoh bagi peserta yang tergesa-gesa. Lengkap dan resmi tidak berhubungan dengan cara penyampaian makna, melainkan dengan kelengkapan dan status aturan.",
+     "l": 1,
+     "k": "SNPMB, subtes Pengetahuan dan Pemahaman Umum UTBK-SNBT; KBBI daring (Badan Bahasa): makna kata"
+    },
+    {
+     "q": "Kendati hujan turun sejak pagi, upacara peringatan hari jadi kota tetap dilaksanakan. Kata kendati dalam kalimat tersebut dapat diganti dengan ...",
+     "o": [
+      "meskipun",
+      "karena",
+      "sehingga",
+      "apabila",
+      "sebelum"
+     ],
+     "a": 0,
+     "e": "Kendati adalah konjungsi yang menyatakan hubungan konsesif atau pertentangan: suatu peristiwa tetap terjadi walaupun ada keadaan yang menghalanginya. Padanannya meskipun, walaupun, atau biarpun. Karena menyatakan sebab, sehingga menyatakan akibat, apabila menyatakan syarat, dan sebelum menyatakan waktu. Jika diganti dengan karena, kalimat menjadi tidak logis karena hujan bukan alasan upacara dilaksanakan.",
+     "l": 2,
+     "k": "SNPMB, subtes Pengetahuan dan Pemahaman Umum UTBK-SNBT; KBBI daring (Badan Bahasa): makna kata"
+    },
+    {
+     "q": "Pemerintah daerah menyusun rencana mitigasi untuk wilayah yang rawan longsor. Makna kata mitigasi dalam kalimat tersebut adalah ...",
+     "o": [
+      "pemindahan seluruh penduduk ke tempat lain",
+      "perbaikan bangunan setelah bencana terjadi",
+      "upaya mengurangi risiko dan dampak bencana",
+      "penghitungan kerugian akibat bencana",
+      "pemberian bantuan pangan kepada korban"
+     ],
+     "a": 2,
+     "e": "Mitigasi adalah serangkaian upaya untuk mengurangi risiko bencana, baik melalui pembangunan fisik seperti terasering dan tanggul maupun peningkatan kemampuan menghadapi bencana. Mitigasi dilakukan sebelum bencana. Perbaikan bangunan pascabencana termasuk rehabilitasi dan rekonstruksi, bantuan pangan termasuk tanggap darurat, dan penghitungan kerugian adalah kajian dampak, sedangkan pemindahan penduduk hanya salah satu kemungkinan tindakan.",
+     "l": 2,
+     "k": "SNPMB, subtes Pengetahuan dan Pemahaman Umum UTBK-SNBT; KBBI daring (Badan Bahasa): makna kata"
+    },
+    {
+     "q": "Harga cabai jatuh setelah panen raya di beberapa sentra produksi. Makna kata jatuh dalam kalimat tersebut adalah ...",
+     "o": [
+      "terlepas dari tempat tinggi",
+      "turun dengan tajam",
+      "kalah dalam pemilihan",
+      "tiba pada waktunya",
+      "menjadi rusak"
+     ],
+     "a": 1,
+     "e": "Kata jatuh memiliki banyak makna (polisemi). Jika dikaitkan dengan harga, jatuh berarti turun dengan tajam atau merosot. Makna terlepas dari tempat tinggi adalah makna dasar, seperti buah jatuh. Kalah dalam pemilihan muncul pada kalimat seperti pemerintah itu jatuh, sedangkan tiba pada waktunya muncul pada jatuh tempo. Panen raya meningkatkan pasokan, sehingga turunnya harga juga logis secara konteks.",
+     "l": 1,
+     "k": "SNPMB, subtes Pengetahuan dan Pemahaman Umum UTBK-SNBT; KBBI daring (Badan Bahasa): makna kata"
+    },
+    {
+     "q": "Pasangan kalimat berikut yang memuat kata berhomonimi adalah ...",
+     "o": [
+      "Kepala sekolah membuka rapat. / Kepala kakek terbentur pintu.",
+      "Kaki meja itu patah. / Kaki adik terluka saat bermain.",
+      "Ayah membeli koran pagi. / Kakak membaca koran di teras.",
+      "Ia menanam bunga di halaman. / Bunga mawar itu harum.",
+      "Ular itu memiliki bisa yang mematikan. / Adik sudah bisa membaca."
+     ],
+     "a": 4,
+     "e": "Homonim adalah kata yang bentuknya sama, tetapi maknanya sama sekali tidak berhubungan. Bisa bermakna racun ular dan bisa bermakna dapat atau mampu adalah dua kata berbeda yang kebetulan sama bentuk. Kepala dan kaki pada dua pasangan lain adalah polisemi karena maknanya masih berkaitan, yaitu bagian atas atau bagian bawah yang menopang. Koran dan bunga dalam dua pasangan terakhir dipakai dengan makna yang sama.",
+     "l": 3,
+     "k": "SNPMB, subtes Pengetahuan dan Pemahaman Umum UTBK-SNBT: hubungan makna dan bentuk kata"
+    },
+    {
+     "q": "Kelompok kata berikut yang seluruhnya merupakan hiponim dari kata rempah adalah ...",
+     "o": [
+      "lada, garam, gula",
+      "pala, cengkih, tomat",
+      "kunyit, lada, tepung",
+      "lada, pala, cengkih",
+      "cengkih, kayu, beras"
+     ],
+     "a": 3,
+     "e": "Hiponim adalah kata yang maknanya tercakup dalam makna kata lain yang lebih umum, yaitu hipernim. Lada, pala, dan cengkih semuanya termasuk rempah. Garam dan gula adalah bumbu atau pemanis, tetapi bukan rempah; tomat adalah sayur atau buah; tepung dan beras adalah bahan makanan pokok, dan kayu bukan bahan makanan. Satu anggota yang tidak sesuai sudah cukup untuk menggugurkan kelompok tersebut.",
+     "l": 2,
+     "k": "SNPMB, subtes Pengetahuan dan Pemahaman Umum UTBK-SNBT: hubungan makna dan bentuk kata"
+    },
+    {
+     "q": "Imbuhan ke-an yang bermakna terkena atau mengalami sesuatu yang tidak diinginkan terdapat pada kata ...",
+     "o": [
+      "kebersihan",
+      "kehujanan",
+      "kelurahan",
+      "kemerahan",
+      "kepemimpinan"
+     ],
+     "a": 1,
+     "e": "Imbuhan ke-an memiliki beberapa makna. Pada kehujanan, maknanya terkena atau mengalami hujan, seperti juga kedinginan dan kecurian. Kebersihan dan kepemimpinan membentuk nomina abstrak yang menyatakan hal atau keadaan. Kelurahan menyatakan wilayah atau kantor seorang lurah. Kemerahan bermakna agak merah. Menentukan makna imbuhan selalu harus dilihat dari kata dasar dan konteks pemakaiannya.",
+     "l": 2,
+     "k": "SNPMB, subtes Pengetahuan dan Pemahaman Umum UTBK-SNBT: hubungan makna dan bentuk kata"
+    },
+    {
+     "q": "KEMARAU PANJANG : KEKERINGAN = ... : ...",
+     "o": [
+      "musim hujan : payung",
+      "petani : sawah",
+      "sungai : air",
+      "matahari : siang",
+      "hujan deras : banjir"
+     ],
+     "a": 4,
+     "e": "Hubungan pasangan soal adalah sebab-akibat: kemarau panjang menyebabkan kekeringan. Pasangan yang sejajar adalah hujan deras yang menyebabkan banjir. Musim hujan dan payung berhubungan dengan kebutuhan atau alat, petani dan sawah adalah pelaku dan tempat kerja, sungai dan air adalah wadah dan isi, sedangkan matahari dan siang menyatakan penanda waktu. Rumuskan hubungan pasangan soal dalam satu kalimat sebelum menguji pilihan.",
+     "l": 3,
+     "k": "SNPMB, subtes Pengetahuan dan Pemahaman Umum UTBK-SNBT: hubungan makna dan bentuk kata"
+    },
+    {
+     "q": "Pak Darto dikenal bertangan dingin; hampir semua bibit yang ia rawat tumbuh subur. Ungkapan bertangan dingin bermakna ...",
+     "o": [
+      "tidak peduli pada orang lain",
+      "pemalas dan lamban",
+      "suka menghukum dengan keras",
+      "mudah sakit pada musim hujan",
+      "selalu berhasil dalam mengerjakan sesuatu"
+     ],
+     "a": 4,
+     "e": "Ungkapan bertangan dingin atau tangan dingin bermakna mudah atau selalu berhasil dalam mengerjakan sesuatu, misalnya merawat tanaman, mendidik, atau memimpin. Konteks kalimat menguatkannya karena hampir semua bibit tumbuh subur. Tidak peduli dekat dengan ungkapan berhati dingin, sedangkan suka menghukum dekat dengan bertangan besi. Pemalas dan mudah sakit tidak berhubungan dengan ungkapan ini.",
+     "l": 1,
+     "k": "SNPMB, subtes Pengetahuan dan Pemahaman Umum UTBK-SNBT; KBBI daring (Badan Bahasa): makna kata"
+    },
+    {
+     "q": "Peribahasa yang tepat untuk menggambarkan seseorang yang banyak bicara tetapi sebenarnya kurang pengetahuannya adalah ...",
+     "o": [
+      "Air tenang menghanyutkan.",
+      "Bagai air di daun talas.",
+      "Air beriak tanda tak dalam.",
+      "Sedikit demi sedikit, lama-lama menjadi bukit.",
+      "Air susu dibalas dengan air tuba."
+     ],
+     "a": 2,
+     "e": "Air beriak tanda tak dalam bermakna orang yang banyak cakap biasanya kurang ilmunya. Air tenang menghanyutkan justru kebalikannya: orang pendiam sering berilmu atau berbahaya. Bagai air di daun talas menggambarkan pendirian yang tidak tetap. Sedikit demi sedikit, lama-lama menjadi bukit menasihati agar tekun mengumpulkan, dan air susu dibalas dengan air tuba berarti kebaikan dibalas kejahatan.",
+     "l": 2,
+     "k": "SNPMB, subtes Pengetahuan dan Pemahaman Umum UTBK-SNBT; KBBI daring (Badan Bahasa): makna kata"
+    },
+    {
+     "q": "Penulisan kata serapan berikut yang seluruhnya sesuai dengan kaidah adalah ...",
+     "o": [
+      "efektifitas, produktifitas, kreatifitas",
+      "efektivitas, produktifitas, kreativitas",
+      "efektivitas, produktivitas, kreativitas",
+      "efektifitas, produktivitas, kreatifitas",
+      "efektivitas, produktivitas, kreatifitas"
+     ],
+     "a": 2,
+     "e": "Kata serapan berakhiran -itas diserap dari bentuk asing berakhiran -ivity, seperti effectivity, productivity, dan creativity, sehingga huruf v dipertahankan: efektivitas, produktivitas, kreativitas. Kata dasarnya efektif, produktif, dan kreatif tetap ditulis dengan f. Kesalahan umum adalah menurunkan huruf f dari kata dasar ke bentuk -itas. Pilihan lain mengandung paling sedikit satu bentuk dengan f yang salah.",
+     "l": 3,
+     "k": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Badan Pengembangan dan Pembinaan Bahasa (2022)"
+    },
+    {
+     "q": "Padanan bahasa Indonesia yang tepat untuk kata asing dalam kalimat \"Peserta dapat men-download formulir melalui link yang dikirim panitia secara online.\" adalah ...",
+     "o": [
+      "mengunggah, tautan, luring",
+      "mengunduh, pranala, luring",
+      "mengunggah, laman, daring",
+      "mengunduh, gawai, daring",
+      "mengunduh, tautan, daring"
+     ],
+     "a": 4,
+     "e": "Padanan resmi download adalah unduh atau mengunduh, link adalah tautan, dan online adalah daring (dalam jaringan). Mengunggah adalah padanan upload, luring (luar jaringan) adalah padanan offline, laman adalah padanan web page, dan gawai adalah padanan gadget. Pranala memang kadang dipakai untuk hyperlink, tetapi pilihan yang memuatnya memasangkan online dengan luring sehingga keseluruhannya salah.",
+     "l": 1,
+     "k": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Badan Pengembangan dan Pembinaan Bahasa (2022)"
+    },
+    {
+     "q": "Kalimat berikut yang memiliki unsur sejajar adalah ...",
+     "o": [
+      "Program itu meliputi pendataan warga, penyuluhan kesehatan, dan memberikan bantuan.",
+      "Program itu meliputi mendata warga, penyuluhan kesehatan, dan pemberian bantuan.",
+      "Program itu meliputi pendataan warga, menyuluh kesehatan, dan bantuan diberikan.",
+      "Program itu meliputi pendataan warga, penyuluhan kesehatan, dan pemberian bantuan.",
+      "Program itu meliputi didatanya warga, penyuluhan kesehatan, dan pemberian bantuan."
+     ],
+     "a": 3,
+     "e": "Kesejajaran menuntut unsur-unsur yang dirinci berbentuk sama. Pendataan, penyuluhan, dan pemberian sama-sama nomina berimbuhan pe-an, sehingga kalimatnya sejajar. Pilihan lain mencampur nomina dengan verba (memberikan, mendata, menyuluh), dengan klausa pasif (bantuan diberikan), atau dengan bentuk tidak baku (didatanya). Setelah kata meliputi, rincian lazimnya berupa nomina.",
+     "l": 2,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT; tata bahasa baku: kalimat efektif"
+    },
+    {
+     "q": "Kalimat berikut yang bermakna ganda (ambigu) adalah ...",
+     "o": [
+      "Mahasiswa jurusan sejarah yang baru masuk itu sedang mencari arsip kolonial.",
+      "Mahasiswa baru jurusan sejarah itu sedang mencari arsip kolonial.",
+      "Mahasiswa jurusan sejarah itu, yang baru pindah, sedang mencari arsip kolonial.",
+      "Mahasiswa jurusan sejarah itu sedang mencari arsip baru dari masa kolonial.",
+      "Mahasiswa itu sedang mencari arsip kolonial untuk tugas sejarah."
+     ],
+     "a": 1,
+     "e": "Pada frasa mahasiswa baru jurusan sejarah, kata baru dapat menerangkan mahasiswa (mahasiswa yang baru masuk) atau, jika dibaca berbeda, jurusan sejarah yang baru dibuka. Ketaksaan struktural seperti ini muncul karena penjelas dapat melekat pada lebih dari satu kata. Pilihan lain sudah memperjelas apa yang diterangkan, misalnya melalui klausa yang baru masuk, keterangan yang diapit koma, atau penempatan baru langsung setelah arsip.",
+     "l": 3,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT; tata bahasa baku: kalimat efektif"
+    },
+    {
+     "q": "Kalimat berikut yang subjeknya jelas sehingga efektif adalah ...",
+     "o": [
+      "Bagi peserta yang terlambat tidak diperkenankan masuk ruang ujian.",
+      "Kepada peserta yang terlambat tidak diperkenankan masuk ruang ujian.",
+      "Untuk peserta yang terlambat tidak diperkenankan masuk ruang ujian.",
+      "Peserta yang terlambat tidak diperkenankan masuk ruang ujian.",
+      "Dengan peserta yang terlambat tidak diperkenankan masuk ruang ujian."
+     ],
+     "a": 3,
+     "e": "Kata depan seperti bagi, kepada, untuk, dan dengan di awal kalimat mengubah peserta yang terlambat menjadi keterangan, sehingga kalimat kehilangan subjek. Dengan menghapus kata depan itu, peserta yang terlambat kembali menjadi subjek dan tidak diperkenankan masuk menjadi predikat. Cara cepat mengujinya adalah bertanya \"siapa yang tidak diperkenankan masuk\"; jawabannya harus berupa kata tanpa kata depan.",
+     "l": 1,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT; tata bahasa baku: kalimat efektif"
+    },
+    {
+     "q": "Penggunaan konjungsi yang tepat terdapat dalam kalimat ...",
+     "o": [
+      "Jalan desa itu rusak berat. Sehingga hasil panen sulit diangkut ke pasar.",
+      "Jalan desa itu rusak berat, oleh karena itu hasil panen sulit diangkut ke pasar.",
+      "Jalan desa itu rusak berat. Sehingga, hasil panen sulit diangkut ke pasar.",
+      "Karena jalan desa itu rusak berat, sehingga hasil panen sulit diangkut ke pasar.",
+      "Jalan desa itu rusak berat. Oleh karena itu, hasil panen sulit diangkut ke pasar."
+     ],
+     "a": 4,
+     "e": "Oleh karena itu adalah konjungsi antarkalimat: diletakkan di awal kalimat baru dan diikuti koma. Sehingga adalah konjungsi intrakalimat yang menghubungkan klausa dalam satu kalimat, jadi tidak boleh membuka kalimat baru. Oleh karena itu yang diletakkan setelah koma di tengah kalimat juga tidak tepat. Pemakaian karena bersama sehingga dalam satu kalimat membuat kedua klausa menjadi anak kalimat tanpa induk kalimat.",
+     "l": 3,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT; tata bahasa baku: kalimat efektif"
+    },
+    {
+     "q": "Kalimat yang penulisan kata ke-nya tepat adalah ...",
+     "o": [
+      "Setelah rapat selesai, para peserta ke luar dari aula dan pergi kekantin.",
+      "Setelah rapat selesai, para peserta keluar dari aula dan pergi kekantin.",
+      "Setelah rapat selesai, para peserta ke luar dari aula dan pergi ke kantin.",
+      "Setelah rapat selesai, para peserta keluar dari aula dan pergi ke-kantin.",
+      "Setelah rapat selesai, para peserta keluar dari aula dan pergi ke kantin."
+     ],
+     "a": 4,
+     "e": "Keluar adalah verba yang berarti bergerak dari dalam ke luar, sehingga ditulis serangkai; lawannya masuk. Ke luar ditulis terpisah jika menunjukkan arah tempat dan berlawanan dengan ke dalam, misalnya pergi ke luar kota. Ke sebagai kata depan sebelum nama tempat ditulis terpisah tanpa tanda hubung, sehingga ke kantin benar, sedangkan kekantin dan ke-kantin salah.",
+     "l": 3,
+     "k": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Badan Pengembangan dan Pembinaan Bahasa (2022)"
+    },
+    {
+     "q": "Bentuk ulang gabungan kata yang penulisannya tepat terdapat dalam kalimat ...",
+     "o": [
+      "Surat kabar-surat kabar daerah memberitakan festival itu secara luas.",
+      "Surat-surat kabar daerah memberitakan festival itu secara luas.",
+      "Surat kabar-kabar daerah memberitakan festival itu secara luas.",
+      "Suratkabar-suratkabar daerah memberitakan festival itu secara luas.",
+      "Surat-surat kabar-kabar daerah memberitakan festival itu secara luas."
+     ],
+     "a": 1,
+     "e": "Menurut kaidah ejaan, bentuk ulang gabungan kata ditulis dengan mengulang unsur pertamanya saja, sehingga surat kabar menjadi surat-surat kabar, seperti rumah sakit menjadi rumah-rumah sakit. Mengulang seluruh gabungan kata tidak lazim dalam ragam baku, mengulang unsur kedua mengubah makna inti, dan menulis suratkabar serangkai salah karena surat kabar adalah gabungan kata yang ditulis terpisah.",
+     "l": 3,
+     "k": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Badan Pengembangan dan Pembinaan Bahasa (2022)"
+    },
+    {
+     "q": "Kalimat yang penggunaan tanda titik duanya tepat adalah ...",
+     "o": [
+      "Peserta wajib membawa tiga dokumen: kartu ujian, kartu identitas, dan alat tulis.",
+      "Peserta wajib membawa: kartu ujian, kartu identitas, dan alat tulis.",
+      "Dokumen yang wajib dibawa peserta adalah: kartu ujian, kartu identitas, dan alat tulis.",
+      "Peserta wajib: membawa kartu ujian, kartu identitas, dan alat tulis.",
+      "Peserta: wajib membawa kartu ujian, kartu identitas, dan alat tulis."
+     ],
+     "a": 0,
+     "e": "Tanda titik dua dipakai pada akhir pernyataan lengkap yang diikuti rincian. Peserta wajib membawa tiga dokumen sudah lengkap, sehingga titik dua sebelum rincian tepat. Sebaliknya, titik dua tidak dipakai jika rincian merupakan pelengkap atau objek yang mengakhiri pernyataan, seperti setelah membawa, setelah adalah, atau setelah wajib. Titik dua setelah subjek Peserta juga memutus kalimat secara keliru.",
+     "l": 1,
+     "k": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Badan Pengembangan dan Pembinaan Bahasa (2022)"
+    },
+    {
+     "q": "Kalimat berikut yang menggunakan kata baku dan bentuk kata yang tepat adalah ...",
+     "o": [
+      "Panitia merubah jadwal pertandingan karena lapangan masih basah.",
+      "Panitia merubah jadual pertandingan karena lapangan masih basah.",
+      "Panitia mengubah jadwal pertandingan karena lapangan masih basah.",
+      "Panitia mengubah jadual pertandingan karena lapangan masih basah.",
+      "Panitia rubah jadwal pertandingan karena lapangan masih basah."
+     ],
+     "a": 2,
+     "e": "Kata dasarnya ubah, sehingga bentuk berimbuhan meN- yang benar adalah mengubah, bukan merubah. Rubah adalah nama hewan. Bentuk baku untuk susunan waktu kegiatan adalah jadwal, sedangkan jadual tidak baku. Kalimat tanpa imbuhan, yaitu Panitia rubah jadwal, juga tidak baku karena predikat aktif transitif memerlukan awalan meN-. Hanya satu kalimat yang memenuhi kedua syarat itu.",
+     "l": 2,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT; tata bahasa baku: kalimat efektif"
+    },
+    {
+     "q": "Pasangan konjungsi korelatif yang digunakan secara tepat terdapat dalam kalimat ...",
+     "o": [
+      "Program beasiswa itu tidak hanya menanggung biaya kuliah, melainkan juga memberikan uang saku.",
+      "Baik mahasiswa negeri dan swasta dapat mendaftar program beasiswa itu.",
+      "Program beasiswa itu bukan menanggung biaya kuliah, tetapi uang saku.",
+      "Program beasiswa itu tidak hanya menanggung biaya kuliah, tetapi juga memberikan uang saku.",
+      "Entah mahasiswa negeri maupun swasta dapat mendaftar program beasiswa itu."
+     ],
+     "a": 3,
+     "e": "Konjungsi korelatif memiliki pasangan tetap: tidak hanya ... tetapi juga, baik ... maupun, bukan ... melainkan, entah ... entah. Pasangan tidak hanya dengan melainkan juga salah, baik dengan dan salah, dan entah dengan maupun salah. Bukan semestinya berpasangan dengan melainkan dan menghubungkan unsur yang setara, sedangkan pilihan itu memadukannya dengan tetapi.",
+     "l": 3,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT; tata bahasa baku: kalimat efektif"
+    },
+    {
+     "q": "Bacalah paragraf berikut. 'Banyak orang mengira bahwa membaca cepat berarti memahami lebih sedikit. Penelitian tentang strategi membaca menunjukkan hal yang berbeda. Pembaca yang terlatih menyesuaikan kecepatan dengan tujuan: mereka membaca sekilas untuk menangkap gambaran umum, lalu memperlambat ketika menemukan bagian yang penting.' Pernyataan yang paling tepat untuk melengkapi paragraf tersebut sebagai kalimat penutup adalah ...",
+     "o": [
+      "Jadi, semakin cepat seseorang membaca, semakin tinggi pemahamannya.",
+      "Jadi, membaca sebaiknya selalu dilakukan dengan lambat.",
+      "Jadi, kemampuan mengatur kecepatan, bukan kecepatan itu sendiri, yang menentukan pemahaman.",
+      "Jadi, penelitian tentang membaca perlu dilakukan di semua sekolah.",
+      "Jadi, pembaca yang terlatih tidak pernah membaca sekilas."
+     ],
+     "a": 2,
+     "e": "Paragraf membantah anggapan bahwa membaca cepat mengurangi pemahaman dan menjelaskan bahwa pembaca terlatih menyesuaikan kecepatan dengan tujuan. Penutup yang logis menegaskan bahwa kunci pemahaman adalah kemampuan mengatur kecepatan. Pernyataan semakin cepat semakin paham melebih-lebihkan isi paragraf, selalu lambat bertentangan dengan strategi membaca sekilas, dan pernyataan terakhir bertentangan langsung dengan kalimat ketiga.",
+     "l": 2,
+     "k": "SNPMB, subtes Pemahaman Bacaan dan Menulis UTBK-SNBT: ide pokok, hubungan antarkalimat, simpulan"
+    },
+    {
+     "q": "Kalimat yang penulisan huruf kapital pada kata penunjuk hubungan kekerabatan sudah tepat adalah ...",
+     "o": [
+      "Saya mengunjungi Paman saya di Medan.",
+      "Adik bertanya, \"Kapan Ibu pulang dari pasar?\"",
+      "Kita semua wajib menghormati Bapak dan Ibu kita.",
+      "Adik bertanya, \"kapan ibu pulang dari pasar?\"",
+      "Semua Kakak kelas hadir dalam rapat OSIS."
+     ],
+     "a": 1,
+     "e": "Kata penunjuk kekerabatan seperti ibu, bapak, paman, dan kakak ditulis dengan huruf kapital bila dipakai sebagai sapaan atau pengganti nama orang yang diajak bicara, seperti Ibu dalam pertanyaan Adik. Jika tidak dipakai sebagai sapaan, misalnya paman saya, bapak dan ibu kita, atau kakak kelas, kata itu ditulis kecil. Pada petikan langsung, huruf pertama kalimat petikan juga wajib kapital.",
+     "l": 3,
+     "k": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V, Badan Pengembangan dan Pembinaan Bahasa (2022)"
+    }
+   ]
+  },
+  {
    "id": "uid_utbk_kuantitatif",
    "title": "Pengetahuan Kuantitatif dan Penalaran Matematika",
    "minutes": 10,
@@ -1067,6 +1727,666 @@
      "a": 3,
      "e": "Polanya barisan aritmetika dengan suku pertama 4 dan beda 2, sehingga n meja memuat 2n + 2 kursi. Dari 2n + 2 = 30 diperoleh n = 14. Jawaban 15 muncul jika rumus dianggap 2n; 13 memakai 2n + 4; 7 membagi 28 dengan 4 (setiap meja dianggap 4 kursi); 28 adalah 30 − 2 tanpa dibagi 2.",
      "l": 2
+    }
+   ]
+  },
+  {
+   "id": "uid_utbk_pm",
+   "title": "Penalaran Matematika: Aljabar, Fungsi, Geometri, Statistika, dan Peluang dalam Konteks",
+   "minutes": 14,
+   "kaynak": "SNPMB: kerangka UTBK-SNBT 2026, Tes Literasi subtes Penalaran Matematika (20 soal); Capaian Pembelajaran Matematika Kurikulum Merdeka Fase E–F (Bilangan, Aljabar dan Fungsi, Pengukuran, Geometri, Analisis Data dan Peluang)",
+   "summary": [
+    [
+     "Ciri subtes Penalaran Matematika",
+     "Penalaran Matematika (PM) adalah bagian Tes Literasi UTBK-SNBT. Soalnya tidak menguji rumus secara langsung, tetapi kemampuan memakai matematika dalam situasi nyata: tarif, tabungan, denah, data penjualan, atau peluang produk cacat. Satu stimulus sering dipakai untuk dua sampai empat soal bertingkat."
+    ],
+    [
+     "Empat langkah pemodelan",
+     "Pahami situasi dan catat besaran yang diketahui; terjemahkan menjadi model (persamaan, fungsi, tabel, atau diagram); hitung dengan teliti; lalu tafsirkan kembali hasilnya dalam konteks, termasuk satuan, pembulatan, dan batas yang masuk akal."
+    ],
+    [
+     "Model linear",
+     "Situasi dengan biaya tetap dan laju tetap dimodelkan y = mx + c: c adalah nilai awal (biaya buka pintu, tinggi awal), m adalah laju per satuan. Perbandingan dua tarif diselesaikan dengan pertidaksamaan, dan titik impas adalah saat kedua model sama."
+    ],
+    [
+     "Fungsi kuadrat dan optimasi",
+     "Fungsi f(x) = ax^2 + bx + c dengan a < 0 memiliki nilai maksimum di x = −b/(2a). Soal pagar, lintasan bola, dan pendapatan sering memakai ide ini. Selang waktu ketika nilai fungsi melebihi batas tertentu diperoleh dari pertidaksamaan kuadrat."
+    ],
+    [
+     "Pertumbuhan dan peluruhan eksponensial",
+     "Perubahan persentase dari nilai sebelumnya menghasilkan model N = N0 · (1 ± r)^t: bunga majemuk, pertumbuhan pengguna, penyusutan barang. Bedakan dengan model linear yang menambah jumlah tetap setiap periode."
+    ],
+    [
+     "Barisan dan deret dalam konteks",
+     "Tabungan yang naik tetap dan kursi bertingkat adalah barisan aritmetika: Un = a + (n − 1)b dan Sn = n/2 · (a + Un). Soal \"minimal berapa\" diselesaikan dengan menguji nilai n di sekitar perkiraan."
+    ],
+    [
+     "Geometri dan pengukuran",
+     "Skala panjang 1 : n berarti luas berskala 1 : n^2. Pythagoras, kesebangunan bayangan, luas lantai, dan volume tangki muncul dalam bentuk cerita. Konversi penting: 1 m³ = 1.000 liter, 1 dm³ = 1 liter, 1.000 cm³ = 1 liter."
+    ],
+    [
+     "Statistika data",
+     "Rata-rata gabungan adalah rata-rata berbobot. Median adalah data tengah setelah diurutkan; modus adalah data paling sering. Mengeluarkan atau menambah data mengubah jumlah, bukan hanya banyak data. Baca tabel dan diagram lingkaran dengan memperhatikan total."
+    ],
+    [
+     "Kaidah pencacahan dan peluang",
+     "Aturan perkalian untuk pilihan bertahap; kombinasi bila urutan tidak penting; permutasi bila urutan penting. Peluang = banyak kejadian : ruang sampel, P(bukan A) = 1 − P(A), dan frekuensi harapan = peluang · banyak percobaan."
+    ],
+    [
+     "Strategi waktu",
+     "Bacalah pertanyaan sebelum menghitung seluruh stimulus, karena tidak semua data diperlukan. Periksa jawaban dengan substitusi balik, perkiraan kasar, dan logika konteks: jarak tidak negatif, banyak orang harus bulat, dan dus tidak dapat dibeli setengah."
+    ]
+   ],
+   "mustKnow": [
+    "Model linear y = mx + c: c nilai awal, m laju per satuan; titik impas saat dua model bernilai sama.",
+    "Persentase perubahan = (akhir − awal) : awal · 100%.",
+    "Perubahan persen berurutan dikalikan: diskon 25% lalu biaya 10% berarti faktor 0,75 · 1,10.",
+    "Bunga majemuk/pertumbuhan: N = N0 · (1 + r)^t; penyusutan: N = N0 · (1 − r)^t.",
+    "Puncak fungsi kuadrat ax^2 + bx + c ada di x = −b/(2a).",
+    "Aritmetika: Un = a + (n − 1)b; Sn = n/2 · (a + Un).",
+    "Skala 1 : n untuk panjang berarti 1 : n^2 untuk luas; 1 m³ = 1.000 liter.",
+    "Rata-rata gabungan = (n1 · x1 + n2 · x2) : (n1 + n2), bukan rata-rata sederhana.",
+    "Aturan perkalian untuk pilihan bertahap; C(n, r) bila urutan tidak penting.",
+    "Frekuensi harapan = P(A) · banyak percobaan; P(bukan A) = 1 − P(A).",
+    "Pekerjaan bersama: jumlahkan laju (1/waktu); laju yang mengurangi (bocor) dikurangkan.",
+    "Selalu tafsirkan hasil dalam konteks: pembulatan ke atas untuk kebutuhan, ke bawah untuk batas anggaran."
+   ],
+   "haps": [
+    {
+     "f": "Tarif = biaya awal + laju · jarak. Kapan tarif A lebih murah daripada B?",
+     "b": "Tulis A(x) < B(x), selesaikan pertidaksamaan, lalu ambil nilai bulat pertama yang benar-benar memenuhi (bukan titik impas).",
+     "hot": true
+    },
+    {
+     "f": "Diskon 30% lalu diskon tambahan 20%: berapa total diskon?",
+     "b": "0,7 · 0,8 = 0,56, jadi total diskon 44%, bukan 50%."
+    },
+    {
+     "f": "Puncak lintasan h(t) = −5t^2 + bt?",
+     "b": "t = b/10, lalu substitusi ke h(t). Nilai maksimum = h di titik puncak.",
+     "hot": true
+    },
+    {
+     "f": "Linear vs eksponensial",
+     "b": "Linear: bertambah jumlah tetap (+1.000/bulan). Eksponensial: bertambah persen tetap (×1,5/bulan)."
+    },
+    {
+     "f": "Skala peta/denah dan luas",
+     "b": "Ubah setiap sisi ke ukuran sebenarnya dulu, baru hitung luas. Skala luas = kuadrat skala panjang."
+    },
+    {
+     "f": "Rata-rata gabungan dua kelompok",
+     "b": "Jumlah total : banyak total. Hasilnya lebih dekat ke rata-rata kelompok yang lebih besar."
+    },
+    {
+     "f": "Pembulatan dalam soal cerita",
+     "b": "Kebutuhan (ubin, bus, dus) dibulatkan ke atas; batas anggaran atau kapasitas dibulatkan ke bawah."
+    },
+    {
+     "f": "Pengambilan \"sekaligus\"",
+     "b": "Berarti tanpa pengembalian: pakai kombinasi C(n, r), bukan perkalian peluang yang sama."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Sebuah layanan ojek mobil daring menetapkan tarif Rp8.000 saat perjalanan dimulai ditambah Rp3.500 untuk setiap kilometer. Biaya perjalanan sejauh 12 km adalah ...",
+     "o": [
+      "Rp42.000",
+      "Rp50.000",
+      "Rp138.000",
+      "Rp46.500",
+      "Rp44.000"
+     ],
+     "a": 1,
+     "e": "Modelnya linear: B(x) = 8.000 + 3.500x, dengan 8.000 sebagai biaya tetap dan 3.500 sebagai laju per kilometer. Untuk x = 12 diperoleh 8.000 + 42.000 = 50.000 (jawaban Rp50.000). Rp42.000 lupa biaya awal, Rp138.000 mengalikan biaya awal dengan jarak, dan Rp46.500 menghitung hanya 11 km seolah kilometer pertama sudah termasuk biaya awal.",
+     "l": 1,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Aljabar dan Fungsi"
+    },
+    {
+     "q": "Sebuah layanan ojek mobil daring menetapkan tarif Rp8.000 saat perjalanan dimulai ditambah Rp3.500 untuk setiap kilometer. Seorang penumpang hanya memiliki Rp75.000. Jarak terjauh dalam kilometer bulat yang dapat ia tempuh adalah ...",
+     "o": [
+      "21 km",
+      "20 km",
+      "18 km",
+      "22 km",
+      "19 km"
+     ],
+     "a": 4,
+     "e": "Syaratnya 8.000 + 3.500x ≤ 75.000, sehingga 3.500x ≤ 67.000 dan x ≤ 19,14. Karena jarak harus kilometer bulat dan biaya tidak boleh melebihi uangnya, nilai terbesar adalah 19 (jawaban 19 km). 21 km muncul jika 75.000 dibagi 3.500 tanpa mengurangi biaya awal; 20 km adalah hasil pembulatan ke atas yang membuat biaya Rp78.000, melebihi uang yang ada.",
+     "l": 2,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Aljabar dan Fungsi"
+    },
+    {
+     "q": "Sebuah layanan ojek mobil daring menetapkan tarif Rp8.000 saat perjalanan dimulai ditambah Rp3.500 untuk setiap kilometer. Layanan pesaing menetapkan Rp5.000 di awal ditambah Rp4.000 per kilometer. Jarak bulat terkecil agar layanan pertama lebih murah daripada layanan pesaing adalah ...",
+     "o": [
+      "7 km",
+      "6 km",
+      "5 km",
+      "8 km",
+      "12 km"
+     ],
+     "a": 0,
+     "e": "Bandingkan 8.000 + 3.500x < 5.000 + 4.000x. Pindahkan suku: 3.000 < 500x, jadi x > 6. Pada x = 6 kedua biaya sama, yaitu Rp29.000, sehingga layanan pertama belum lebih murah; jarak bulat terkecil adalah 7 (jawaban 7 km). 6 km adalah titik impas, bukan saat lebih murah; 5 km justru membuat layanan pesaing lebih murah, dan 12 km bukan nilai terkecil.",
+     "l": 3,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Aljabar dan Fungsi"
+    },
+    {
+     "q": "Sebuah kedai kopi mencatat banyak gelas terjual dalam satu minggu: Senin 45, Selasa 52, Rabu 38, Kamis 61, Jumat 74, Sabtu 90, Minggu 81. Rata-rata banyak gelas yang terjual per hari adalah ...",
+     "o": [
+      "63 gelas",
+      "61 gelas",
+      "67 gelas",
+      "65 gelas",
+      "59 gelas"
+     ],
+     "a": 0,
+     "e": "Jumlahkan seluruh data: 45 + 52 + 38 + 61 + 74 + 90 + 81 = 441. Rata-rata = 441 : 7 = 63 (jawaban 63 gelas). Nilai 61 adalah median, yaitu data ke-4 setelah diurutkan (38, 45, 52, 61, 74, 81, 90), bukan rata-rata. Nilai 67 adalah rata-rata data terkecil dan terbesar, sedangkan 65 dan 59 berasal dari kesalahan penjumlahan.",
+     "l": 1,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Analisis Data dan Peluang"
+    },
+    {
+     "q": "Sebuah kedai kopi mencatat banyak gelas terjual dalam satu minggu: Senin 45, Selasa 52, Rabu 38, Kamis 61, Jumat 74, Sabtu 90, Minggu 81. Kenaikan penjualan terbesar dibandingkan hari sebelumnya terjadi pada hari ...",
+     "o": [
+      "Sabtu",
+      "Kamis",
+      "Jumat",
+      "Selasa",
+      "Minggu"
+     ],
+     "a": 1,
+     "e": "Hitung selisih setiap hari terhadap hari sebelumnya: Selasa +7, Rabu −14, Kamis +23, Jumat +13, Sabtu +16, Minggu −9. Kenaikan terbesar adalah +23 pada Kamis. Sabtu memang memiliki penjualan tertinggi (90 gelas), tetapi soal menanyakan kenaikan, bukan nilai tertinggi. Minggu justru turun 9 gelas, dan Selasa hanya naik 7 gelas.",
+     "l": 2,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Analisis Data dan Peluang"
+    },
+    {
+     "q": "Sebuah kedai kopi mencatat banyak gelas terjual dalam satu minggu: Senin 45, Selasa 52, Rabu 38, Kamis 61, Jumat 74, Sabtu 90, Minggu 81. Harga jual Rp18.000 per gelas, biaya bahan Rp7.000 per gelas, dan biaya tetap mingguan (sewa dan gaji) Rp3.000.000. Laba kedai pada minggu itu adalah ...",
+     "o": [
+      "Rp4.851.000",
+      "Rp4.938.000",
+      "Rp1.851.000",
+      "Rp7.938.000",
+      "Rp1.587.000"
+     ],
+     "a": 2,
+     "e": "Total gelas 441. Pendapatan 441 · 18.000 = 7.938.000, biaya bahan 441 · 7.000 = 3.087.000, dan biaya tetap 3.000.000. Laba = 7.938.000 − 3.087.000 − 3.000.000 = 1.851.000 (jawaban Rp1.851.000). Rp4.851.000 lupa biaya tetap, Rp4.938.000 lupa biaya bahan, dan Rp7.938.000 hanyalah pendapatan kotor, bukan laba.",
+     "l": 3,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Analisis Data dan Peluang"
+    },
+    {
+     "q": "Maket sebuah gedung dibuat dengan skala 1 : 200. Tinggi maket 18 cm. Tinggi gedung sebenarnya adalah ...",
+     "o": [
+      "3,6 m",
+      "36 m",
+      "360 m",
+      "18 m",
+      "9 m"
+     ],
+     "a": 1,
+     "e": "Skala 1 : 200 berarti setiap 1 cm pada maket mewakili 200 cm pada gedung. Tinggi sebenarnya 18 · 200 = 3.600 cm = 36 m (jawaban 36 m). Kesalahan yang sering terjadi adalah konversi satuan: 3,6 m muncul jika 3.600 cm dibagi 1.000, sedangkan 360 m muncul jika dibagi 10. Nilai 9 m berasal dari membagi 18 dengan 2, bukan mengalikan dengan 200.",
+     "l": 1,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Geometri dan Pengukuran"
+    },
+    {
+     "q": "Pada denah berskala 1 : 200, sebuah ruang kelas digambar berukuran 4 cm × 3 cm. Luas ruang kelas sebenarnya adalah ...",
+     "o": [
+      "24 m²",
+      "12 m²",
+      "96 m²",
+      "48 m²",
+      "480 m²"
+     ],
+     "a": 3,
+     "e": "Ubah setiap ukuran terlebih dahulu: 4 cm · 200 = 800 cm = 8 m dan 3 cm · 200 = 600 cm = 6 m. Luasnya 8 · 6 = 48 (jawaban 48 m²). Perhatikan bahwa skala luas adalah kuadrat skala panjang, yaitu 1 : 40.000. Nilai 24 m² muncul jika luas denah 12 cm² dikalikan 200 lalu dikonversi seperti panjang, sedangkan 12 m² hanya mengubah satu sisi.",
+     "l": 2,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Geometri dan Pengukuran"
+    },
+    {
+     "q": "Lantai berukuran 6 m × 4,8 m akan dipasangi ubin persegi berukuran 40 cm × 40 cm. Kontraktor menambahkan cadangan 5% dari banyak ubin yang dibutuhkan. Ubin dijual per dus berisi 10 buah seharga Rp150.000 dan tidak dapat dibeli eceran. Biaya pembelian ubin adalah ...",
+     "o": [
+      "Rp2.850.000",
+      "Rp2.700.000",
+      "Rp2.835.000",
+      "Rp3.000.000",
+      "Rp2.550.000"
+     ],
+     "a": 0,
+     "e": "Satu sisi muat 600 : 40 = 15 ubin dan sisi lain 480 : 40 = 12 ubin, jadi perlu 180 ubin. Cadangan 5% menjadi 180 · 1,05 = 189 ubin, sehingga perlu 19 dus karena 18 dus hanya berisi 180. Biayanya 19 · 150.000 = 2.850.000 (jawaban Rp2.850.000). Rp2.700.000 lupa cadangan, sedangkan Rp2.835.000 membeli 18,9 dus, padahal dus tidak dapat dipecah.",
+     "l": 3,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Geometri dan Pengukuran"
+    },
+    {
+     "q": "Sebuah tangga sepanjang 6,5 m disandarkan pada dinding tegak. Kaki tangga berada 2,5 m dari dinding. Tinggi ujung atas tangga dari lantai adalah ...",
+     "o": [
+      "4 m",
+      "7 m",
+      "5,5 m",
+      "9 m",
+      "6 m"
+     ],
+     "a": 4,
+     "e": "Tangga, dinding, dan lantai membentuk segitiga siku-siku dengan tangga sebagai sisi miring. Tinggi = √(6,5^2 − 2,5^2) = √(42,25 − 6,25) = √36 = 6 (jawaban 6 m). Ini tripel 5-12-13 yang diperkecil setengahnya. Nilai 7 m muncul jika kedua panjang dijumlahkan di bawah akar, sedangkan 4 m sekadar selisih 6,5 dan 2,5.",
+     "l": 1,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Geometri dan Pengukuran"
+    },
+    {
+     "q": "Tangki air berbentuk tabung dengan jari-jari alas 70 cm dan tinggi 1 m. Saat ini tangki terisi 1/4 bagian. Dengan π = 22/7, banyak air yang masih diperlukan agar tangki penuh adalah ...",
+     "o": [
+      "1.540 liter",
+      "385 liter",
+      "1.155 liter",
+      "11.550 liter",
+      "770 liter"
+     ],
+     "a": 2,
+     "e": "Volume tabung = π r^2 t = 22/7 · 70 · 70 · 100 = 1.540.000 cm³ = 1.540 liter. Yang masih kosong adalah 3/4 bagian: 3/4 · 1.540 = 1.155 (jawaban 1.155 liter). 1.540 liter adalah volume penuh, 385 liter adalah isi yang sudah ada, dan 11.550 liter muncul jika 1 liter dianggap 100 cm³.",
+     "l": 2,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Geometri dan Pengukuran"
+    },
+    {
+     "q": "Kolam berbentuk balok berukuran panjang 8 m, lebar 5 m, dan dalam 1,2 m sedang terisi 75% dari kapasitasnya. Kolam dikuras dengan pompa berdebit tetap 40 liter per menit. Waktu yang diperlukan hingga kolam kosong adalah ...",
+     "o": [
+      "20 jam",
+      "5 jam",
+      "12 jam",
+      "18 jam",
+      "15 jam"
+     ],
+     "a": 4,
+     "e": "Kapasitas kolam 8 · 5 · 1,2 = 48 m³ = 48.000 liter. Isi saat ini 75% · 48.000 = 36.000 liter. Waktu = 36.000 : 40 = 900 menit = 15 jam (jawaban 15 jam). 20 jam adalah waktu menguras kolam penuh, 5 jam hanya untuk 25% isi, dan 12 jam muncul jika 900 menit dibagi 75, bukan 60.",
+     "l": 3,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Geometri dan Pengukuran"
+    },
+    {
+     "q": "Harga satu kilogram bawang merah naik dari Rp32.000 menjadi Rp40.000. Persentase kenaikan harganya adalah ...",
+     "o": [
+      "20%",
+      "8%",
+      "80%",
+      "25%",
+      "30%"
+     ],
+     "a": 3,
+     "e": "Persentase perubahan selalu dihitung terhadap nilai awal: (40.000 − 32.000) : 32.000 · 100% = 8.000 : 32.000 · 100% = 25% (jawaban 25%). Nilai 20% muncul jika selisih dibagi harga akhir 40.000; itu persentase penurunan bila harga kembali dari 40.000 ke 32.000. Nilai 8% keliru menganggap selisih ribuan rupiah sebagai persen.",
+     "l": 1,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Bilangan (rasio, persen, barisan)"
+    },
+    {
+     "q": "Sebuah restoran memberi diskon 25% untuk tagihan Rp400.000, kemudian menambahkan biaya layanan 10% dari harga setelah diskon. Jumlah yang dibayar adalah ...",
+     "o": [
+      "Rp330.000",
+      "Rp340.000",
+      "Rp300.000",
+      "Rp310.000",
+      "Rp315.000"
+     ],
+     "a": 0,
+     "e": "Gunakan faktor pengali berurutan: 400.000 · 0,75 = 300.000, lalu 300.000 · 1,10 = 330.000 (jawaban Rp330.000). Rp340.000 berasal dari menggabungkan persen menjadi potongan 15% (25% − 10%), padahal biaya layanan dihitung dari harga setelah diskon. Rp300.000 lupa biaya layanan, sedangkan Rp310.000 menambahkan 10.000 secara keliru.",
+     "l": 2,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Bilangan (rasio, persen, barisan)"
+    },
+    {
+     "q": "Uang hadiah lomba dibagi kepada Andi, Bayu, dan Citra dengan perbandingan 2 : 3 : 5. Bagian Citra Rp360.000 lebih banyak daripada bagian Andi. Total uang hadiah adalah ...",
+     "o": [
+      "Rp720.000",
+      "Rp900.000",
+      "Rp1.200.000",
+      "Rp1.800.000",
+      "Rp600.000"
+     ],
+     "a": 2,
+     "e": "Selisih bagian Citra dan Andi setara dengan 5 − 2 = 3 bagian, jadi 1 bagian = 360.000 : 3 = 120.000. Total ada 2 + 3 + 5 = 10 bagian, sehingga hadiahnya 10 · 120.000 = 1.200.000 (jawaban Rp1.200.000). Rp600.000 adalah bagian Citra saja, Rp720.000 menganggap selisih 5 bagian, dan Rp1.800.000 mengalikan 360.000 dengan 5.",
+     "l": 3,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Bilangan (rasio, persen, barisan)"
+    },
+    {
+     "q": "Sebuah lilin setinggi 24 cm menyala dan tingginya berkurang tetap 1,5 cm setiap jam. Tinggi lilin setelah menyala selama 6 jam adalah ...",
+     "o": [
+      "9 cm",
+      "16,5 cm",
+      "18 cm",
+      "15 cm",
+      "12 cm"
+     ],
+     "a": 3,
+     "e": "Modelnya h(t) = 24 − 1,5t karena tinggi awal 24 cm dan berkurang 1,5 cm setiap jam. Untuk t = 6 diperoleh 24 − 9 = 15 (jawaban 15 cm). Nilai 9 cm adalah besar pengurangan, bukan tinggi sisa; 18 cm menganggap pengurangan hanya 1 cm per jam, dan 16,5 cm menghitung pengurangan selama 5 jam.",
+     "l": 1,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Aljabar dan Fungsi"
+    },
+    {
+     "q": "Sebuah lilin setinggi 24 cm menyala dan tingginya berkurang tetap 1,5 cm setiap jam. Lilin dinyalakan pukul 18.00 dan dibiarkan menyala sampai habis. Lilin habis pada pukul ...",
+     "o": [
+      "10.00 keesokan harinya",
+      "08.00 keesokan harinya",
+      "12.00 keesokan harinya",
+      "06.00 keesokan harinya",
+      "04.00 keesokan harinya"
+     ],
+     "a": 0,
+     "e": "Lilin habis ketika h(t) = 0, yaitu 24 − 1,5t = 0, sehingga t = 16 jam. Enam belas jam setelah pukul 18.00 adalah pukul 10.00 keesokan harinya (jawaban 10.00). Pukul 06.00 keesokan harinya hanya menambahkan 12 jam, sedangkan pukul 08.00 dan 12.00 berasal dari salah menghitung t, misalnya 14 atau 18 jam.",
+     "l": 2,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Aljabar dan Fungsi"
+    },
+    {
+     "q": "Seorang peternak memiliki 60 m kawat untuk memagari kandang berbentuk persegi panjang. Salah satu sisi panjang kandang menempel pada tembok sehingga tidak perlu dipagari. Luas maksimum kandang yang dapat dibuat adalah ...",
+     "o": [
+      "225 m²",
+      "900 m²",
+      "400 m²",
+      "450 m²",
+      "300 m²"
+     ],
+     "a": 3,
+     "e": "Misalkan lebar x (dua sisi yang dipagari), maka sisi sejajar tembok 60 − 2x. Luas L(x) = x(60 − 2x) = 60x − 2x^2, fungsi kuadrat dengan puncak di x = −60/(2 · (−2)) = 15. Luasnya 15 · 30 = 450 (jawaban 450 m²). 225 m² adalah luas persegi jika keempat sisi dipagari (15 · 15), sedangkan 900 m² menganggap sisi 30 m pada kedua arah.",
+     "l": 3,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Aljabar dan Fungsi"
+    },
+    {
+     "q": "Ketinggian sebuah bola yang dilempar vertikal ke atas dinyatakan oleh h(t) = 20t − 5t^2, dengan h dalam meter dan t dalam detik. Ketinggian maksimum yang dicapai bola adalah ...",
+     "o": [
+      "40 m",
+      "15 m",
+      "20 m",
+      "25 m",
+      "10 m"
+     ],
+     "a": 2,
+     "e": "Puncak fungsi kuadrat h(t) = −5t^2 + 20t terjadi pada t = −b/(2a) = −20/(−10) = 2 detik. Ketinggiannya h(2) = 40 − 20 = 20 (jawaban 20 m). Nilai 40 m hanya menghitung 20t tanpa mengurangi 5t^2, sedangkan 15 m adalah ketinggian pada t = 1 atau t = 3, bukan puncaknya.",
+     "l": 2,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Aljabar dan Fungsi"
+    },
+    {
+     "q": "Ketinggian sebuah bola yang dilempar vertikal ke atas dinyatakan oleh h(t) = 20t − 5t^2, dengan h dalam meter dan t dalam detik. Lamanya bola berada pada ketinggian lebih dari 15 m adalah ...",
+     "o": [
+      "1 detik",
+      "3 detik",
+      "4 detik",
+      "2 detik",
+      "1,5 detik"
+     ],
+     "a": 3,
+     "e": "Selesaikan 20t − 5t^2 > 15. Bagi dengan −5 dan balik tanda: t^2 − 4t + 3 < 0, atau (t − 1)(t − 3) < 0, sehingga 1 < t < 3. Lama waktunya 3 − 1 = 2 (jawaban 2 detik). Nilai 3 detik adalah saat bola turun melewati 15 m, bukan lamanya, sedangkan 4 detik adalah seluruh waktu sampai bola kembali ke tanah.",
+     "l": 3,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Aljabar dan Fungsi"
+    },
+    {
+     "q": "Nilai sebuah laptop yang dibeli seharga Rp10.000.000 menyusut 20% per tahun dari nilai tahun sebelumnya. Nilai laptop setelah 2 tahun adalah ...",
+     "o": [
+      "Rp6.000.000",
+      "Rp6.400.000",
+      "Rp8.000.000",
+      "Rp6.600.000",
+      "Rp7.200.000"
+     ],
+     "a": 1,
+     "e": "Penyusutan persentase dari nilai tahun sebelumnya bersifat eksponensial: N(t) = 10.000.000 · 0,8^t. Untuk t = 2, N = 10.000.000 · 0,64 = 6.400.000 (jawaban Rp6.400.000). Rp6.000.000 menganggap penyusutan linear 20% dari harga awal tiap tahun (total 40%), sedangkan Rp8.000.000 adalah nilai setelah 1 tahun saja.",
+     "l": 1,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Aljabar dan Fungsi"
+    },
+    {
+     "q": "Sebuah koperasi memberikan bunga majemuk 10% per tahun. Dana Rp5.000.000 disimpan tanpa penarikan selama 3 tahun. Saldo akhir tahun ketiga adalah ...",
+     "o": [
+      "Rp6.500.000",
+      "Rp6.655.000",
+      "Rp6.050.000",
+      "Rp7.320.500",
+      "Rp6.600.000"
+     ],
+     "a": 1,
+     "e": "Bunga majemuk berarti bunga ikut berbunga: M = 5.000.000 · 1,1^3 = 5.000.000 · 1,331 = 6.655.000 (jawaban Rp6.655.000). Rp6.500.000 adalah hasil bunga tunggal (3 · 500.000 ditambahkan pada modal), Rp6.050.000 adalah saldo setelah 2 tahun, dan Rp7.320.500 adalah saldo setelah 4 tahun.",
+     "l": 2,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Aljabar dan Fungsi"
+    },
+    {
+     "q": "Banyak pengguna sebuah aplikasi belajar adalah 2.000 orang dan bertambah 50% setiap bulan dari jumlah bulan sebelumnya. Setelah berapa bulan banyak pengguna pertama kali melebihi 20.000 orang?",
+     "o": [
+      "5 bulan",
+      "7 bulan",
+      "10 bulan",
+      "6 bulan",
+      "19 bulan"
+     ],
+     "a": 3,
+     "e": "Model eksponensial P(n) = 2.000 · 1,5^n. Syaratnya 1,5^n > 10. Hitung bertahap: 1,5^4 ≈ 5,06; 1,5^5 ≈ 7,59; 1,5^6 ≈ 11,39. Jadi pertama kali melebihi 20.000 setelah 6 bulan (jawaban 6 bulan) dengan sekitar 22.781 pengguna. 5 bulan baru sekitar 15.188 pengguna, dan 19 bulan berasal dari model linear yang menambah 1.000 orang setiap bulan.",
+     "l": 3,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Aljabar dan Fungsi"
+    },
+    {
+     "q": "Nadia menabung setiap minggu. Pada minggu pertama ia menabung Rp10.000, dan setiap minggu berikutnya setorannya Rp2.000 lebih besar daripada minggu sebelumnya. Besar setoran Nadia pada minggu ke-12 adalah ...",
+     "o": [
+      "Rp34.000",
+      "Rp24.000",
+      "Rp22.000",
+      "Rp32.000",
+      "Rp30.000"
+     ],
+     "a": 3,
+     "e": "Setoran membentuk barisan aritmetika dengan a = 10.000 dan b = 2.000. Un = a + (n − 1)b, sehingga U12 = 10.000 + 11 · 2.000 = 32.000 (jawaban Rp32.000). Rp34.000 memakai n · b alih-alih (n − 1) · b, sedangkan Rp24.000 hanya menghitung 12 · 2.000 tanpa setoran awal.",
+     "l": 1,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Bilangan (rasio, persen, barisan)"
+    },
+    {
+     "q": "Nadia menabung setiap minggu. Pada minggu pertama ia menabung Rp10.000, dan setiap minggu berikutnya setorannya Rp2.000 lebih besar daripada minggu sebelumnya. Jumlah seluruh tabungan Nadia selama 12 minggu pertama adalah ...",
+     "o": [
+      "Rp264.000",
+      "Rp252.000",
+      "Rp384.000",
+      "Rp120.000",
+      "Rp240.000"
+     ],
+     "a": 1,
+     "e": "Jumlah n suku aritmetika Sn = n/2 · (U1 + Un). Dengan U1 = 10.000 dan U12 = 32.000, S12 = 6 · 42.000 = 252.000 (jawaban Rp252.000). Rp384.000 menganggap setiap minggu menabung Rp32.000, Rp120.000 menganggap setoran tidak naik, dan Rp264.000 memakai suku ke-12 yang salah, yaitu Rp34.000.",
+     "l": 2,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Bilangan (rasio, persen, barisan)"
+    },
+    {
+     "q": "Baris pertama sebuah gedung pertunjukan berisi 20 kursi, dan setiap baris berikutnya berisi 4 kursi lebih banyak daripada baris di depannya. Panitia membutuhkan sedikitnya 700 kursi. Banyak baris minimum yang diperlukan adalah ...",
+     "o": [
+      "14 baris",
+      "16 baris",
+      "18 baris",
+      "35 baris",
+      "15 baris"
+     ],
+     "a": 4,
+     "e": "Sn = n/2 · (2 · 20 + (n − 1) · 4) = 2n^2 + 18n. Untuk n = 14: 392 + 252 = 644 kursi, belum cukup. Untuk n = 15: 450 + 270 = 720 kursi, sudah memenuhi (jawaban 15 baris). 14 baris kurang 56 kursi, 16 baris cukup tetapi bukan minimum, dan 35 baris berasal dari 700 : 20 yang mengabaikan pertambahan kursi.",
+     "l": 3,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Bilangan (rasio, persen, barisan)"
+    },
+    {
+     "q": "Sebuah kantong berisi 5 kelereng merah, 3 kuning, dan 2 hijau. Satu kelereng diambil secara acak. Peluang terambil kelereng yang bukan merah adalah ...",
+     "o": [
+      "1/2",
+      "3/10",
+      "1/5",
+      "3/5",
+      "2/5"
+     ],
+     "a": 0,
+     "e": "Banyak kelereng seluruhnya 5 + 3 + 2 = 10, dan yang bukan merah adalah 3 + 2 = 5. Peluangnya 5/10 = 1/2 (jawaban 1/2). Cara lain memakai komplemen: 1 − P(merah) = 1 − 5/10 = 1/2. Nilai 3/10 hanya menghitung kuning, 1/5 hanya menghitung hijau, sedangkan 3/5 dan 2/5 berasal dari ruang sampel yang salah.",
+     "l": 1,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Analisis Data dan Peluang"
+    },
+    {
+     "q": "Sebuah mesin pengemas menghasilkan produk cacat dengan peluang 0,02. Dalam satu hari mesin menghasilkan 1.500 kemasan. Banyak kemasan cacat yang diharapkan adalah ...",
+     "o": [
+      "15 kemasan",
+      "300 kemasan",
+      "3 kemasan",
+      "20 kemasan",
+      "30 kemasan"
+     ],
+     "a": 4,
+     "e": "Frekuensi harapan = peluang · banyak percobaan = 0,02 · 1.500 = 30 (jawaban 30 kemasan). Nilai 300 muncul jika 0,02 dianggap 20%, sedangkan 3 muncul jika dianggap 0,2%. Frekuensi harapan adalah perkiraan rata-rata jangka panjang, jadi angka sebenarnya pada satu hari tertentu dapat sedikit berbeda.",
+     "l": 1,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Analisis Data dan Peluang"
+    },
+    {
+     "q": "Dari 10 lampu dalam sebuah kotak, 3 lampu rusak. Seorang teknisi mengambil 2 lampu sekaligus secara acak. Peluang tepat satu lampu yang terambil rusak adalah ...",
+     "o": [
+      "21/50",
+      "7/30",
+      "7/15",
+      "1/15",
+      "2/15"
+     ],
+     "a": 2,
+     "e": "Pengambilan sekaligus berarti tanpa pengembalian. Ruang sampel C(10, 2) = 45. Tepat satu rusak: pilih 1 dari 3 rusak dan 1 dari 7 baik, yaitu 3 · 7 = 21. Peluangnya 21/45 = 7/15 (jawaban 7/15). Nilai 21/50 muncul jika pengambilan dianggap dengan pengembalian (2 · 0,3 · 0,7), dan 1/15 adalah peluang keduanya rusak (3/45).",
+     "l": 3,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Analisis Data dan Peluang"
+    },
+    {
+     "q": "Kata sandi brankas terdiri atas 4 angka dari 0–9. Angka pertama tidak boleh 0 dan tidak ada angka yang dipakai lebih dari sekali. Banyak kata sandi yang mungkin adalah ...",
+     "o": [
+      "5.040",
+      "4.536",
+      "3.024",
+      "9.000",
+      "4.320"
+     ],
+     "a": 1,
+     "e": "Gunakan aturan perkalian posisi demi posisi. Posisi pertama: 9 pilihan (1–9). Posisi kedua: 9 pilihan (0 sekarang boleh, tetapi angka pertama tidak boleh dipakai lagi). Posisi ketiga 8 dan keempat 7. Totalnya 9 · 9 · 8 · 7 = 4.536 (jawaban 4.536). 5.040 = 10 · 9 · 8 · 7 mengabaikan larangan 0 di depan, dan 9.000 mengizinkan angka berulang.",
+     "l": 3,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Analisis Data dan Peluang"
+    },
+    {
+     "q": "Raka memiliki 3 kemeja, 4 celana, dan 2 pasang sepatu. Banyak cara ia memilih satu kemeja, satu celana, dan satu pasang sepatu untuk dipakai adalah ...",
+     "o": [
+      "9 cara",
+      "24 cara",
+      "12 cara",
+      "18 cara",
+      "36 cara"
+     ],
+     "a": 1,
+     "e": "Ketiga pilihan dilakukan bersama-sama sehingga dipakai aturan perkalian: 3 · 4 · 2 = 24 (jawaban 24 cara). Nilai 9 berasal dari menjumlahkan 3 + 4 + 2, yang hanya tepat jika Raka memilih salah satu jenis benda saja. Nilai 12 lupa memperhitungkan sepatu, sedangkan 36 mengalikan dengan bilangan yang salah.",
+     "l": 1,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Analisis Data dan Peluang"
+    },
+    {
+     "q": "Kelas A terdiri atas 30 siswa dengan rata-rata nilai 72, dan kelas B terdiri atas 20 siswa dengan rata-rata nilai 82. Rata-rata nilai gabungan kedua kelas adalah ...",
+     "o": [
+      "76",
+      "77",
+      "78",
+      "75",
+      "80"
+     ],
+     "a": 0,
+     "e": "Rata-rata gabungan adalah rata-rata berbobot: (30 · 72 + 20 · 82) : 50 = (2.160 + 1.640) : 50 = 3.800 : 50 = 76 (jawaban 76). Nilai 77 adalah rata-rata sederhana (72 + 82) : 2 yang mengabaikan perbedaan banyak siswa. Karena kelas A lebih besar, rata-rata gabungan harus lebih dekat ke 72 daripada ke 82.",
+     "l": 1,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Analisis Data dan Peluang"
+    },
+    {
+     "q": "Rata-rata nilai 10 peserta seleksi adalah 70. Nilai tertinggi 92 dan nilai terendah 32 kemudian dikeluarkan dari perhitungan. Rata-rata nilai 8 peserta yang tersisa adalah ...",
+     "o": [
+      "70",
+      "71",
+      "72",
+      "73",
+      "74"
+     ],
+     "a": 2,
+     "e": "Jumlah awal 10 · 70 = 700. Setelah dua nilai dikeluarkan, jumlahnya 700 − 92 − 32 = 576. Rata-rata baru 576 : 8 = 72 (jawaban 72). Rata-rata naik karena nilai yang dibuang rata-ratanya (92 + 32) : 2 = 62, lebih kecil daripada 70. Menjawab 70 dengan alasan \"satu tinggi dan satu rendah saling meniadakan\" adalah kesalahan konsep.",
+     "l": 2,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Analisis Data dan Peluang"
+    },
+    {
+     "q": "Tabel nilai ulangan 30 siswa: nilai 5 diperoleh 3 siswa, nilai 6 diperoleh 7 siswa, nilai 7 diperoleh 10 siswa, nilai 8 diperoleh 6 siswa, dan nilai 9 diperoleh 4 siswa. Banyak siswa yang nilainya di atas rata-rata kelas adalah ...",
+     "o": [
+      "20 siswa",
+      "6 siswa",
+      "4 siswa",
+      "16 siswa",
+      "10 siswa"
+     ],
+     "a": 4,
+     "e": "Rata-rata = (5 · 3 + 6 · 7 + 7 · 10 + 8 · 6 + 9 · 4) : 30 = 211 : 30 ≈ 7,03. Nilai yang lebih besar dari 7,03 hanya 8 dan 9, sehingga banyaknya 6 + 4 = 10 (jawaban 10 siswa). Nilai 20 siswa keliru memasukkan nilai 7, padahal 7 sedikit di bawah rata-rata; 6 dan 4 hanya menghitung salah satu kelompok nilai.",
+     "l": 3,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Analisis Data dan Peluang"
+    },
+    {
+     "q": "Diagram lingkaran menunjukkan pilihan ekstrakurikuler 360 siswa. Sektor futsal bersudut 120° dan sektor pramuka bersudut 90°. Selisih banyak siswa peminat futsal dan pramuka adalah ...",
+     "o": [
+      "120 siswa",
+      "90 siswa",
+      "60 siswa",
+      "30 siswa",
+      "40 siswa"
+     ],
+     "a": 3,
+     "e": "Setiap sektor mewakili sudut/360° dari seluruh siswa. Futsal = 120/360 · 360 = 120 siswa dan pramuka = 90/360 · 360 = 90 siswa, sehingga selisihnya 30 (jawaban 30 siswa). Pada data ini satu derajat kebetulan setara satu siswa. Nilai 120 dan 90 adalah banyak peminat masing-masing, bukan selisihnya, dan 60 menggandakan selisih secara keliru.",
+     "l": 2,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Analisis Data dan Peluang"
+    },
+    {
+     "q": "Bus berangkat dari kota P pukul 07.15 menuju kota Q yang berjarak 180 km dengan kecepatan rata-rata 60 km/jam. Di tengah perjalanan bus berhenti 30 menit di rumah makan. Bus tiba di kota Q pukul ...",
+     "o": [
+      "10.15",
+      "11.15",
+      "10.30",
+      "09.45",
+      "10.45"
+     ],
+     "a": 4,
+     "e": "Waktu tempuh saat bergerak = 180 : 60 = 3 jam. Ditambah istirahat 30 menit, total 3 jam 30 menit. Jadi bus tiba pukul 07.15 + 3.30 = 10.45 (jawaban 10.45). Pukul 10.15 lupa waktu istirahat, sedangkan 11.15 menghitung istirahat dua kali. Selalu pisahkan waktu bergerak dan waktu berhenti dalam soal perjalanan.",
+     "l": 2,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Bilangan (rasio, persen, barisan)"
+    },
+    {
+     "q": "Keran A dapat mengisi penuh sebuah bak dalam 6 jam dan keran B dalam 3 jam. Ternyata dasar bak bocor sehingga bak penuh akan kosong dalam 12 jam jika tidak diisi. Jika kedua keran dibuka bersamaan pada bak kosong, bak penuh dalam waktu ...",
+     "o": [
+      "2 jam",
+      "1 jam 48 menit",
+      "2 jam 24 menit",
+      "2 jam 40 menit",
+      "4 jam 30 menit"
+     ],
+     "a": 2,
+     "e": "Laju dalam bak per jam: 1/6 + 1/3 − 1/12 = 2/12 + 4/12 − 1/12 = 5/12. Waktu = 1 : 5/12 = 12/5 jam = 2,4 jam = 2 jam 24 menit (jawaban 2 jam 24 menit). 2 jam adalah waktu tanpa kebocoran, 1 jam 48 menit muncul jika laju kebocoran justru ditambahkan, dan 2 jam 40 menit berasal dari salah mengubah 0,4 jam menjadi 40 menit.",
+     "l": 3,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Bilangan (rasio, persen, barisan)"
+    },
+    {
+     "q": "Pada saat yang sama, sebuah tiang setinggi 3 m memiliki bayangan 2 m, sedangkan sebuah pohon memiliki bayangan 8 m. Tinggi pohon tersebut adalah ...",
+     "o": [
+      "9 m",
+      "13 m",
+      "12 m",
+      "16/3 m",
+      "5 m"
+     ],
+     "a": 2,
+     "e": "Sinar matahari pada saat yang sama membentuk segitiga-segitiga sebangun, sehingga tinggi : bayangan sama. 3/2 = t/8, maka t = 3 · 8 : 2 = 12 (jawaban 12 m). Nilai 16/3 m berasal dari perbandingan yang terbalik (2/3 = t/8), sedangkan 9 m dan 13 m menambahkan selisih 1 m atau 5 m seolah perubahannya tetap, bukan sebanding.",
+     "l": 1,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Geometri dan Pengukuran"
+    },
+    {
+     "q": "Panitia pentas seni menjual tiket dewasa Rp25.000 dan tiket anak Rp15.000. Terjual 40 tiket dengan total penerimaan Rp840.000. Banyak tiket dewasa yang terjual adalah ...",
+     "o": [
+      "16 tiket",
+      "20 tiket",
+      "28 tiket",
+      "30 tiket",
+      "24 tiket"
+     ],
+     "a": 4,
+     "e": "Misalkan d tiket dewasa, maka tiket anak 40 − d. Persamaannya 25.000d + 15.000(40 − d) = 840.000, sehingga 10.000d = 240.000 dan d = 24 (jawaban 24 tiket). Periksa: 24 · 25.000 + 16 · 15.000 = 600.000 + 240.000 = 840.000. Nilai 16 adalah banyak tiket anak, sedangkan 20 menganggap jumlahnya dibagi rata.",
+     "l": 2,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Aljabar dan Fungsi"
+    },
+    {
+     "q": "Biaya produksi sebuah usaha roti bertambah linear terhadap banyak roti. Membuat 100 roti menghabiskan Rp3.500.000 dan membuat 250 roti menghabiskan Rp6.500.000. Jika setiap roti dijual Rp35.000, banyak roti minimum yang harus dibuat dan terjual agar tidak rugi adalah ...",
+     "o": [
+      "100 roti",
+      "43 roti",
+      "75 roti",
+      "150 roti",
+      "200 roti"
+     ],
+     "a": 0,
+     "e": "Biaya variabel per roti = (6.500.000 − 3.500.000) : (250 − 100) = 20.000. Biaya tetap = 3.500.000 − 100 · 20.000 = 1.500.000. Impas: 35.000x ≥ 1.500.000 + 20.000x, jadi 15.000x ≥ 1.500.000 dan x ≥ 100 (jawaban 100 roti). Nilai 43 membagi biaya tetap dengan harga jual tanpa mengurangi biaya variabel, dan 75 membagi dengan biaya variabel.",
+     "l": 3,
+     "k": "SNPMB, subtes Penalaran Matematika UTBK-SNBT; Capaian Pembelajaran Matematika Fase E–F: Aljabar dan Fungsi"
     }
    ]
   },

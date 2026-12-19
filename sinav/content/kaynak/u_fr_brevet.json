@@ -1583,6 +1583,694 @@
      "l": 2
     }
    ]
+  },
+  {
+   "id": "ufr_brevet_sciences",
+   "title": "Sciences au brevet : physique-chimie, SVT, technologie et EMC",
+   "minutes": 14,
+   "kaynak": "Programmes du cycle 4 (physique-chimie, sciences de la vie et de la Terre, technologie, enseignement moral et civique) publiés au Bulletin officiel de l'Éducation nationale ; définition des épreuves du diplôme national du brevet (épreuve de sciences)",
+   "summary": [
+    [
+     "L'épreuve de sciences",
+     "L'épreuve écrite de sciences du brevet dure une heure et porte sur deux des trois disciplines scientifiques (physique-chimie, SVT, technologie) ; pour la session 2026, physique-chimie et SVT ont été retenues. Les sujets partent de documents (textes, tableaux, graphiques, schémas) et valorisent la démarche : extraire, raisonner, calculer, rédiger. L'EMC est évalué avec l'histoire-géographie."
+    ],
+    [
+     "Organisation de la matière",
+     "La matière existe à l'état solide, liquide ou gazeux ; lors d'un changement d'état la masse se conserve mais le volume change. Masse volumique ρ = m/V ; un objet flotte sur l'eau si ρ < 1 g/cm³. L'atome est formé d'un noyau (protons, neutrons) et d'électrons ; un ion a gagné ou perdu des électrons."
+    ],
+    [
+     "Transformations chimiques",
+     "Dans une transformation chimique des réactifs disparaissent et des produits apparaissent ; les atomes se conservent, donc la masse totale aussi. Tests : eau de chaux troublée (CO2), sulfate de cuivre anhydre bleu (eau). pH < 7 acide, = 7 neutre, > 7 basique ; diluer un acide rapproche son pH de 7."
+    ],
+    [
+     "Mouvement et interactions",
+     "Un mouvement se décrit par rapport à un référentiel (trajectoire, vitesse). v = d/t ; 1 m/s = 3,6 km/h. Le poids P = m × g s'exprime en newtons (g ≈ 9,8 N/kg sur Terre, 1,6 N/kg sur la Lune) ; la masse, en kg, ne dépend pas du lieu. Une force se représente par une flèche (point d'application, direction, sens, valeur)."
+    ],
+    [
+     "Énergie",
+     "L'énergie se conserve et se convertit (cinétique, potentielle, thermique, électrique, chimique, lumineuse). Ec = ½ × m × v² : doubler la vitesse multiplie l'énergie cinétique par 4. E = P × t (J si W et s ; kWh si kW et h). Rendement = énergie utile / énergie reçue."
+    ],
+    [
+     "Électricité",
+     "En série, l'intensité est la même partout et les tensions s'additionnent ; en dérivation, la tension est la même aux bornes des branches et les intensités s'additionnent (loi des nœuds). Loi d'Ohm U = R × I ; puissance P = U × I."
+    ],
+    [
+     "Signaux",
+     "Le son a besoin d'un milieu matériel (environ 340 m/s dans l'air) et ne se propage pas dans le vide ; l'oreille humaine perçoit environ de 20 Hz à 20 000 Hz. La lumière se propage dans le vide à environ 300 000 km/s. Distance = vitesse × durée."
+    ],
+    [
+     "Le corps humain",
+     "Les nutriments sont absorbés dans l'intestin grêle ; les muscles consomment dioxygène et glucose et rejettent du CO2. Pendant l'effort, rythmes cardiaque et respiratoire augmentent. Message nerveux : récepteur → nerf sensitif → centre nerveux → nerf moteur → muscle. Antibiotiques contre les bactéries, pas contre les virus ; vaccination = mémoire immunitaire."
+    ],
+    [
+     "Génétique, évolution, écologie, planète",
+     "46 chromosomes (23 paires) dans les cellules humaines, 23 dans les gamètes ; les allèles sont des versions d'un même gène. La sélection naturelle trie des variations existantes. Réseaux trophiques : les producteurs sont les végétaux chlorophylliens. Séismes et volcans s'expliquent par la tectonique des plaques ; la combustion d'énergies fossiles renforce l'effet de serre."
+    ],
+    [
+     "Technologie et EMC",
+     "Chaîne d'information : acquérir (capteur), traiter, communiquer ; chaîne d'énergie : alimenter, distribuer, convertir (moteur), transmettre. Algorithmes : boucles, conditions, variables. EMC : DDHC de 1789, CIDE de 1989, liberté d'expression encadrée par la loi, lutte contre les discriminations, Défenseur des droits, engagement (service civique)."
+    ]
+   ],
+   "mustKnow": [
+    "Changement d'état : la masse se conserve, le volume change.",
+    "ρ = m/V ; un objet de masse volumique inférieure à 1 g/cm³ flotte sur l'eau.",
+    "Transformation chimique : conservation des atomes et de la masse totale.",
+    "Eau de chaux troublée = dioxyde de carbone ; sulfate de cuivre anhydre bleu = eau.",
+    "Poids P = m × g en newtons ; la masse en kilogrammes ne change pas d'un astre à l'autre.",
+    "Ec = ½ × m × v² ; E = P × t ; 1 m/s = 3,6 km/h.",
+    "Série : même intensité, tensions additives ; dérivation : même tension, intensités additives.",
+    "Son ≈ 340 m/s dans l'air, pas dans le vide ; lumière ≈ 300 000 km/s.",
+    "46 chromosomes par cellule humaine, 23 dans les gamètes ; la fécondation rétablit 46.",
+    "Les antibiotiques n'agissent pas sur les virus.",
+    "Capteur = acquérir l'information ; actionneur (moteur) = convertir l'énergie.",
+    "DDHC (1789), CIDE (ONU, 1989) ; une discrimination est un traitement défavorable fondé sur un critère interdit par la loi."
+   ],
+   "haps": [
+    {
+     "f": "Masse volumique d'un objet de 120 g et 150 cm³ ?",
+     "b": "0,8 g/cm³ : il flotte sur l'eau",
+     "hot": true
+    },
+    {
+     "f": "Loi des nœuds ?",
+     "b": "L'intensité qui arrive à un nœud est égale à la somme des intensités qui en repartent",
+     "hot": true
+    },
+    {
+     "f": "Que devient l'énergie cinétique si la vitesse double ?",
+     "b": "Elle est multipliée par 4 (Ec = ½ × m × v²)"
+    },
+    {
+     "f": "Test du dioxyde de carbone ?",
+     "b": "L'eau de chaux se trouble"
+    },
+    {
+     "f": "Délai de 3 s entre l'éclair et le tonnerre : distance de l'orage ?",
+     "b": "Environ 340 × 3 ≈ 1 000 m"
+    },
+    {
+     "f": "Où les nutriments passent-ils dans le sang ?",
+     "b": "Au niveau des villosités de l'intestin grêle"
+    },
+    {
+     "f": "Rôle d'un capteur dans un système automatisé ?",
+     "b": "Acquérir une information (lumière, présence, température…) pour la chaîne d'information"
+    },
+    {
+     "f": "Autorité indépendante saisie gratuitement en cas de discrimination ?",
+     "b": "Le Défenseur des droits (article 71-1 de la Constitution)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Un objet de 120 g occupe un volume de 150 cm³. Quelle est sa masse volumique, et que se passe-t-il si on le pose sur l'eau (1 g/cm³) ?",
+     "o": [
+      "1,25 g/cm³ : il flotte",
+      "1,25 g/cm³ : il coule",
+      "0,8 g/cm³ : il flotte",
+      "18 000 g/cm³ : il coule",
+      "0,8 g/cm³ : il coule"
+     ],
+     "a": 2,
+     "e": "La masse volumique se calcule par ρ = m/V = 120/150 = 0,8 (réponse 0,8 g/cm³). Elle est inférieure à celle de l'eau, donc l'objet flotte. La valeur 1,25 g/cm³ inverse le quotient (V/m) ; 18 000 multiplie la masse par le volume ; associer 0,8 g/cm³ au fait de couler oublie la comparaison avec l'eau.",
+     "l": 1,
+     "k": "Programme de physique-chimie du cycle 4 — organisation et transformations de la matière : masse volumique"
+    },
+    {
+     "q": "On place 500 g d'eau liquide au congélateur jusqu'à ce qu'elle soit entièrement solidifiée. Que peut-on dire de la glace obtenue ?",
+     "o": [
+      "Sa masse est plus petite, car une partie de l'eau a disparu",
+      "Son volume est identique, seule sa masse change",
+      "Sa masse et son volume sont plus petits",
+      "Sa masse est plus grande, car la glace est plus lourde",
+      "Sa masse est de 500 g, mais son volume est plus grand que celui de l'eau liquide"
+     ],
+     "a": 4,
+     "e": "Lors d'un changement d'état, les molécules d'eau ne sont ni créées ni détruites : la masse se conserve (500 g). En revanche, l'eau a la particularité d'augmenter de volume en se solidifiant, ce qui explique que la glace flotte et que les bouteilles pleines éclatent au congélateur. Les réponses qui modifient la masse confondent masse et volume.",
+     "l": 1,
+     "k": "Programme de physique-chimie du cycle 4 — changements d'état, conservation de la masse"
+    },
+    {
+     "q": "L'atome de sodium possède 11 protons. Combien d'électrons possède l'ion sodium Na⁺ ?",
+     "o": [
+      "12",
+      "10",
+      "11",
+      "1",
+      "22"
+     ],
+     "a": 1,
+     "e": "Un atome est électriquement neutre : 11 protons et 11 électrons. Le signe + indique que l'ion a perdu un électron ; il lui en reste 11 − 1 = 10 (réponse 10). La valeur 12 correspondrait à un gain d'électron (ion négatif) ; 11 est l'atome neutre ; 1 confond la charge avec le nombre d'électrons ; 22 additionne protons et électrons.",
+     "l": 2,
+     "k": "Programme de physique-chimie du cycle 4 — constitution de l'atome et des ions"
+    },
+    {
+     "q": "Lors de la combustion d'une bougie sous un bocal, on recueille un gaz qui trouble l'eau de chaux. Quel est ce gaz ?",
+     "o": [
+      "Le dioxygène",
+      "Le dioxyde de carbone",
+      "Le diazote",
+      "Le dihydrogène",
+      "La vapeur d'eau"
+     ],
+     "a": 1,
+     "e": "L'eau de chaux est le réactif caractéristique du dioxyde de carbone (CO2) : elle se trouble en sa présence. La combustion de la paraffine (qui contient du carbone et de l'hydrogène) produit du CO2 et de l'eau. L'eau se détecte avec le sulfate de cuivre anhydre qui bleuit ; le dioxygène est un réactif consommé, il ravive une bûchette incandescente ; le dihydrogène produit une petite détonation.",
+     "l": 1,
+     "k": "Programme de physique-chimie du cycle 4 — transformations chimiques, tests d'identification"
+    },
+    {
+     "q": "On ajoute progressivement de l'eau à une solution de pH 3. Comment évolue son pH ?",
+     "o": [
+      "Il devient immédiatement égal à 7",
+      "Il diminue vers 0",
+      "Il reste égal à 3",
+      "Il augmente jusqu'à dépasser 7",
+      "Il augmente et se rapproche de 7 sans le dépasser"
+     ],
+     "a": 4,
+     "e": "Une solution de pH 3 est acide. En la diluant, on diminue la concentration en ions hydrogène : le pH augmente et se rapproche de 7, la valeur de l'eau pure, sans jamais la dépasser, puisqu'on n'ajoute aucune base. Le pH ne baisse pas (la solution ne devient pas plus acide) et il ne passe pas brutalement à 7 : la dilution est progressive.",
+     "l": 2,
+     "k": "Programme de physique-chimie du cycle 4 — solutions acides et basiques, pH, dilution"
+    },
+    {
+     "q": "On fait brûler complètement 6 g de carbone dans 16 g de dioxygène ; les deux réactifs sont entièrement consommés et le seul produit est du dioxyde de carbone. Quelle masse de dioxyde de carbone obtient-on ?",
+     "o": [
+      "22 g",
+      "96 g",
+      "6 g",
+      "16 g",
+      "10 g"
+     ],
+     "a": 0,
+     "e": "Au cours d'une transformation chimique les atomes se conservent, donc la masse totale aussi : masse des produits = masse des réactifs consommés = 6 + 16 = 22 (réponse 22 g). 10 g résulte d'une soustraction sans fondement ; 6 g et 16 g ne tiennent compte que d'un réactif ; 96 g multiplie les masses, ce qui n'a aucun sens physique.",
+     "l": 3,
+     "k": "Programme de physique-chimie du cycle 4 — conservation de la masse lors d'une transformation chimique"
+    },
+    {
+     "q": "Une coureuse parcourt 150 m en 30 s à vitesse constante. Quelle est sa vitesse en km/h ?",
+     "o": [
+      "18 km/h",
+      "5 km/h",
+      "0,2 km/h",
+      "50 km/h",
+      "4 500 km/h"
+     ],
+     "a": 0,
+     "e": "La vitesse vaut v = d/t = 150/30 = 5 m/s. Pour convertir en km/h, on multiplie par 3,6 : 5 × 3,6 = 18 (réponse 18 km/h). 5 km/h oublie la conversion ; 0,2 inverse le quotient (t/d) ; 4 500 multiplie distance et durée ; 50 km/h divise au lieu de multiplier quelque part dans le calcul.",
+     "l": 1,
+     "k": "Programme de physique-chimie du cycle 4 — mouvement : vitesse, conversion d'unités"
+    },
+    {
+     "q": "Un astronaute a une masse de 60 kg. Sur la Lune, l'intensité de pesanteur vaut 1,6 N/kg. Quelles sont sa masse et son poids sur la Lune ?",
+     "o": [
+      "Masse 96 kg, poids 60 N",
+      "Masse 9,6 kg, poids 96 N",
+      "Masse 60 kg, poids 37,5 N",
+      "Masse 60 kg, poids 96 N",
+      "Masse 60 kg, poids 588 N"
+     ],
+     "a": 3,
+     "e": "La masse mesure la quantité de matière et ne dépend pas du lieu : elle reste 60 kg. Le poids est une force : P = m × g = 60 × 1,6 = 96 (réponse 96 N). 588 N est le poids sur Terre (g ≈ 9,8 N/kg) ; 37,5 N divise la masse par g ; inverser masse et poids confond les deux grandeurs et leurs unités.",
+     "l": 3,
+     "k": "Programme de physique-chimie du cycle 4 — interactions : poids et masse"
+    },
+    {
+     "q": "Une chronophotographie montre une bille qui se déplace en ligne droite ; les images sont prises à intervalles de temps égaux et l'écart entre deux positions successives augmente. Comment qualifier ce mouvement ?",
+     "o": [
+      "Rectiligne accéléré",
+      "Circulaire uniforme",
+      "Curviligne ralenti",
+      "Rectiligne ralenti",
+      "Rectiligne uniforme"
+     ],
+     "a": 0,
+     "e": "La trajectoire est une droite : le mouvement est rectiligne. Pendant des durées égales, la bille parcourt des distances de plus en plus grandes : sa vitesse augmente, le mouvement est accéléré. Des écarts constants caractériseraient un mouvement uniforme et des écarts décroissants un mouvement ralenti ; « circulaire » ou « curviligne » contredisent la trajectoire rectiligne.",
+     "l": 1,
+     "k": "Programme de physique-chimie du cycle 4 — mouvement : description, chronophotographie"
+    },
+    {
+     "q": "Une voiture de 1 000 kg roule à 20 m/s. Quelle est son énergie cinétique ?",
+     "o": [
+      "20 kJ",
+      "200 kJ",
+      "400 kJ",
+      "20 000 kJ",
+      "10 kJ"
+     ],
+     "a": 1,
+     "e": "Ec = ½ × m × v² = 0,5 × 1 000 × 20² = 0,5 × 1 000 × 400 = 200 000 J (réponse 200 kJ). 400 kJ oublie le facteur ½ ; 10 kJ et 20 kJ oublient d'élever la vitesse au carré ; 20 000 kJ est une erreur d'unité. À retenir : la vitesse est au carré, donc rouler deux fois plus vite multiplie l'énergie cinétique, et la distance de freinage, par 4.",
+     "l": 3,
+     "k": "Programme de physique-chimie du cycle 4 — énergie cinétique"
+    },
+    {
+     "q": "Une bouilloire de 2 000 W fonctionne pendant 3 minutes. Quelle énergie électrique consomme-t-elle, en kilowattheures ?",
+     "o": [
+      "6 000 kWh",
+      "6 kWh",
+      "0,1 kWh",
+      "0,01 kWh",
+      "1 kWh"
+     ],
+     "a": 2,
+     "e": "On convertit : 2 000 W = 2 kW et 3 min = 3/60 h = 0,05 h. E = P × t = 2 × 0,05 = 0,1 (réponse 0,1 kWh), soit 360 000 J. 6 kWh multiplie des kilowatts par des minutes ; 6 000 kWh multiplie des watts par des minutes ; 1 kWh et 0,01 kWh sont des erreurs de puissance de dix dans la conversion du temps.",
+     "l": 2,
+     "k": "Programme de physique-chimie du cycle 4 — énergie et puissance électriques"
+    },
+    {
+     "q": "Un conducteur ohmique de résistance 40 Ω est soumis à une tension de 12 V. Quelle est l'intensité du courant qui le traverse ?",
+     "o": [
+      "0,3 A",
+      "0,03 A",
+      "3,3 A",
+      "480 A",
+      "52 A"
+     ],
+     "a": 0,
+     "e": "D'après la loi d'Ohm U = R × I, on a I = U/R = 12/40 = 0,3 (réponse 0,3 A). 480 A multiplie tension et résistance ; 3,3 A calcule R/U ; 0,03 A est une erreur de virgule ; 52 A additionne volts et ohms, deux grandeurs différentes qu'on ne peut pas additionner.",
+     "l": 3,
+     "k": "Programme de physique-chimie du cycle 4 — loi d'Ohm"
+    },
+    {
+     "q": "Dans un circuit en dérivation, le générateur débite 0,5 A. La première branche est traversée par 0,2 A. Quelle est l'intensité dans la seconde branche ?",
+     "o": [
+      "0,2 A",
+      "0,3 A",
+      "0,7 A",
+      "0,25 A",
+      "0,5 A"
+     ],
+     "a": 1,
+     "e": "Selon la loi des nœuds, l'intensité du courant principal est égale à la somme des intensités des branches : 0,5 = 0,2 + I2, donc I2 = 0,3 (réponse 0,3 A). 0,7 A additionne au lieu de soustraire ; 0,5 A et 0,2 A appliquent la règle du circuit en série (même intensité partout) ; 0,25 A partage le courant en deux parts égales sans raison.",
+     "l": 2,
+     "k": "Programme de physique-chimie du cycle 4 — circuits électriques : loi des nœuds"
+    },
+    {
+     "q": "Pendant un orage, on compte 3 secondes entre l'éclair et le tonnerre. Le son se propage à environ 340 m/s dans l'air. À quelle distance environ se trouve l'orage ?",
+     "o": [
+      "Environ 340 m",
+      "Environ 1 000 m",
+      "Environ 3 km",
+      "Environ 113 m",
+      "Environ 900 000 km"
+     ],
+     "a": 1,
+     "e": "La lumière de l'éclair arrive quasi instantanément ; le retard correspond à la durée de propagation du son. d = v × t = 340 × 3 = 1 020 m : l'orage se trouve à environ 1 000 m (réponse 1 000 m). 113 m divise la vitesse par la durée ; 340 m correspond à une seule seconde ; 900 000 km utilise la vitesse de la lumière, qui ne concerne pas le tonnerre.",
+     "l": 2,
+     "k": "Programme de physique-chimie du cycle 4 — signaux sonores, vitesse de propagation"
+    },
+    {
+     "q": "La lumière du Soleil parcourt environ 150 millions de kilomètres pour atteindre la Terre, à environ 300 000 km/s. Quelle est la durée de ce trajet ?",
+     "o": [
+      "Environ 500 s, soit un peu plus de 8 minutes",
+      "Environ 45 × 10¹² s",
+      "Environ 50 s",
+      "Environ 5 heures",
+      "Environ 0,002 s"
+     ],
+     "a": 0,
+     "e": "t = d/v = 150 000 000 / 300 000 = 500 (réponse 500 s), soit 8 min 20 s. 0,002 s inverse le quotient (v/d) ; 50 s est une erreur d'un facteur 10 ; 45 × 10¹² multiplie distance et vitesse. Conséquence : nous voyons le Soleil tel qu'il était il y a environ 8 minutes.",
+     "l": 3,
+     "k": "Programme de physique-chimie du cycle 4 — signaux lumineux, vitesse de la lumière"
+    },
+    {
+     "q": "Pourquoi des astronautes en sortie extravéhiculaire ne peuvent-ils pas s'entendre directement, sans radio ?",
+     "o": [
+      "Le son va trop vite dans l'espace pour être perçu",
+      "Les fréquences de la voix deviennent ultrasonores dans l'espace",
+      "La lumière du Soleil couvre les sons",
+      "Le casque bloque toutes les ondes, y compris les ondes radio",
+      "Le son a besoin d'un milieu matériel pour se propager et il n'y en a pas dans le vide spatial"
+     ],
+     "a": 4,
+     "e": "Le son est une vibration qui se transmet de proche en proche dans un milieu matériel (air, eau, solide). Dans le vide il n'y a pas de matière à faire vibrer : le son ne se propage pas. La radio fonctionne car elle utilise des ondes électromagnétiques, qui, comme la lumière, se propagent dans le vide. La fréquence de la voix ne change pas.",
+     "l": 1,
+     "k": "Programme de physique-chimie du cycle 4 — signaux : propagation du son"
+    },
+    {
+     "q": "Où les nutriments issus de la digestion passent-ils principalement dans le sang ?",
+     "o": [
+      "Dans l'estomac",
+      "Dans l'œsophage",
+      "Dans la bouche",
+      "Dans le gros intestin",
+      "Au niveau des villosités de l'intestin grêle"
+     ],
+     "a": 4,
+     "e": "La digestion transforme les aliments en nutriments grâce aux enzymes digestives. Ces nutriments traversent la paroi de l'intestin grêle, dont les villosités forment une très grande surface d'échange bien irriguée par des vaisseaux sanguins. L'estomac et la bouche commencent la digestion mais absorbent très peu ; l'œsophage ne fait que transporter ; le gros intestin réabsorbe surtout de l'eau.",
+     "l": 1,
+     "k": "Programme de SVT du cycle 4 — le corps humain : nutrition et digestion"
+    },
+    {
+     "q": "Pourquoi le rythme cardiaque augmente-t-il pendant un effort physique ?",
+     "o": [
+      "Pour transporter plus de nutriments vers l'intestin",
+      "Parce que le cœur produit lui-même l'énergie des muscles",
+      "Pour augmenter l'apport de dioxygène et de glucose aux muscles et évacuer plus de CO2",
+      "Pour diminuer la consommation de dioxygène",
+      "Pour refroidir les muscles grâce au sang"
+     ],
+     "a": 2,
+     "e": "Les muscles en activité consomment davantage de dioxygène et de glucose pour produire l'énergie nécessaire, et rejettent plus de dioxyde de carbone. L'augmentation des rythmes cardiaque et respiratoire accroît le débit sanguin et les échanges gazeux. Le cœur est une pompe : il ne fournit pas l'énergie aux muscles ; la consommation de dioxygène augmente au lieu de diminuer.",
+     "l": 2,
+     "k": "Programme de SVT du cycle 4 — le corps humain : effort physique, respiration, circulation"
+    },
+    {
+     "q": "Vous touchez un objet brûlant et retirez la main. Quel trajet suit le message nerveux qui commande ce mouvement volontaire après la sensation ?",
+     "o": [
+      "Cerveau → récepteurs de la peau → muscles",
+      "Muscles → nerf moteur → cerveau → nerf sensitif → peau",
+      "Nerf moteur → récepteurs de la peau → nerf sensitif",
+      "Récepteurs de la peau → nerf sensitif → centres nerveux → nerf moteur → muscles",
+      "Récepteurs de la peau → muscles directement, sans centre nerveux"
+     ],
+     "a": 3,
+     "e": "Le message nerveux naît dans un organe sensoriel (récepteurs de la peau), est transmis par un nerf sensitif aux centres nerveux (moelle épinière, cerveau) qui l'analysent et élaborent une réponse, puis un nerf moteur la conduit jusqu'aux muscles effecteurs. Les autres trajets inversent le sens de circulation ou suppriment le centre nerveux.",
+     "l": 2,
+     "k": "Programme de SVT du cycle 4 — le corps humain : système nerveux"
+    },
+    {
+     "q": "Un élève a la grippe, maladie due à un virus. Pourquoi le médecin ne lui prescrit-il pas d'antibiotique ?",
+     "o": [
+      "Les antibiotiques ne servent qu'à la vaccination",
+      "Les antibiotiques sont réservés aux adultes",
+      "Les antibiotiques empêchent la production d'anticorps",
+      "La grippe est causée par une bactérie résistante",
+      "Les antibiotiques agissent sur les bactéries, pas sur les virus"
+     ],
+     "a": 4,
+     "e": "Les antibiotiques sont des molécules qui tuent les bactéries ou bloquent leur multiplication ; ils sont sans effet sur les virus. Les prescrire inutilement favorise l'apparition de bactéries résistantes. Contre la grippe, la prévention repose sur la vaccination et les gestes barrières. Les autres propositions sont fausses : la grippe est virale et un antibiotique n'est pas un vaccin.",
+     "l": 1,
+     "k": "Programme de SVT du cycle 4 — le corps humain et la santé : micro-organismes, immunité"
+    },
+    {
+     "q": "Combien de chromosomes contient une cellule de peau humaine, et combien un spermatozoïde ?",
+     "o": [
+      "46 et 46",
+      "23 et 23",
+      "23 et 46",
+      "92 et 46",
+      "46 et 23"
+     ],
+     "a": 4,
+     "e": "Les cellules humaines, hors gamètes, contiennent 23 paires de chromosomes, soit 46. Les gamètes (spermatozoïdes, ovules) n'en ont qu'un exemplaire de chaque paire, soit 23. La fécondation réunit 23 + 23 et rétablit 46 chromosomes dans la cellule-œuf. Inverser les valeurs ou donner 46 aux gamètes conduirait à doubler le nombre de chromosomes à chaque génération.",
+     "l": 1,
+     "k": "Programme de SVT du cycle 4 — génétique : chromosomes, reproduction sexuée"
+    },
+    {
+     "q": "Parmi ces affirmations sur les allèles, laquelle est exacte ?",
+     "o": [
+      "Ce sont des gènes différents situés sur des chromosomes différents",
+      "Chaque individu possède tous les allèles existants d'un gène",
+      "Un allèle est un chromosome entier",
+      "Ce sont des versions différentes d'un même gène, situées au même emplacement sur les chromosomes d'une paire",
+      "Les allèles sont transmis uniquement par la mère"
+     ],
+     "a": 3,
+     "e": "Un gène occupe un emplacement précis sur un chromosome ; il peut exister sous plusieurs versions, les allèles (par exemple pour le groupe sanguin : A, B, O). Chaque individu possède deux allèles par gène, un sur chaque chromosome de la paire, reçus l'un du père, l'autre de la mère. Il ne possède donc pas tous les allèles existants, et un allèle n'est qu'une petite portion d'ADN.",
+     "l": 3,
+     "k": "Programme de SVT du cycle 4 — génétique : gènes et allèles"
+    },
+    {
+     "q": "Dans un hôpital, l'usage massif d'un antibiotique s'accompagne au fil des années d'une augmentation de la proportion de bactéries résistantes à cet antibiotique. Quelle explication est conforme à la théorie de l'évolution ?",
+     "o": [
+      "La résistance est transmise par les patients guéris aux bactéries",
+      "Les bactéries résistantes apparaissent seulement après l'arrêt du traitement",
+      "Les bactéries décident de devenir résistantes pour survivre",
+      "Des bactéries déjà porteuses d'une mutation de résistance survivent et se multiplient davantage : c'est la sélection naturelle",
+      "L'antibiotique transforme chaque bactérie en bactérie résistante"
+     ],
+     "a": 3,
+     "e": "La variabilité génétique préexiste : des mutations aléatoires rendent certaines bactéries résistantes. En présence d'antibiotique, les bactéries sensibles meurent tandis que les résistantes survivent et transmettent leur résistance à leurs descendantes : leur proportion augmente. Le milieu trie des variations existantes ; il ne les crée pas sur commande, et aucun organisme ne « décide » d'évoluer.",
+     "l": 3,
+     "k": "Programme de SVT du cycle 4 — évolution : sélection naturelle"
+    },
+    {
+     "q": "Quelle affirmation sur la parenté entre l'être humain et le chimpanzé est correcte ?",
+     "o": [
+      "Ils partagent un ancêtre commun dont ils ont hérité des caractères",
+      "Le chimpanzé descend de l'être humain",
+      "Ils n'ont aucun caractère en commun",
+      "Ils appartiennent à deux règnes différents",
+      "L'être humain descend du chimpanzé actuel"
+     ],
+     "a": 0,
+     "e": "En classification, on regroupe les espèces qui partagent des caractères hérités d'un ancêtre commun. L'être humain et le chimpanzé partagent de nombreux caractères (pouce opposable, absence de queue…) : ils ont un ancêtre commun, ce qui ne signifie pas que l'un descend de l'autre, puisque les deux espèces actuelles ont évolué chacune de leur côté depuis cet ancêtre.",
+     "l": 3,
+     "k": "Programme de SVT du cycle 4 — évolution : parenté et classification"
+    },
+    {
+     "q": "Dans un écosystème, quels êtres vivants sont qualifiés de producteurs primaires ?",
+     "o": [
+      "Les carnivores au sommet des chaînes alimentaires",
+      "Les herbivores",
+      "Les végétaux chlorophylliens, qui fabriquent leur matière organique grâce à la lumière",
+      "Les décomposeurs du sol",
+      "Les animaux qui produisent des œufs"
+     ],
+     "a": 2,
+     "e": "Les végétaux chlorophylliens réalisent la photosynthèse : à partir de lumière, d'eau, de sels minéraux et de dioxyde de carbone, ils produisent leur propre matière organique. Ils sont donc au début de tous les réseaux trophiques. Herbivores et carnivores sont des consommateurs ; les décomposeurs recyclent la matière organique morte en matière minérale.",
+     "l": 1,
+     "k": "Programme de SVT du cycle 4 — écologie : réseaux trophiques"
+    },
+    {
+     "q": "Dans une prairie, on observe la chaîne alimentaire : herbe → criquets → grenouilles → couleuvres. Une maladie fait disparaître les grenouilles. Quelle conséquence est la plus probable à court terme ?",
+     "o": [
+      "Les criquets deviennent plus nombreux et les couleuvres moins nombreuses",
+      "Les couleuvres se nourrissent d'herbe à la place des grenouilles",
+      "Les criquets et les couleuvres deviennent plus nombreux",
+      "L'herbe devient plus abondante et les criquets disparaissent",
+      "Rien ne change pour les autres espèces"
+     ],
+     "a": 0,
+     "e": "Sans les grenouilles, leurs proies (criquets) sont moins consommées et leur population augmente, ce qui risque de diminuer la quantité d'herbe. Les couleuvres, privées d'une source de nourriture, voient leur population diminuer. Une couleuvre carnivore ne devient pas herbivore. Cette question illustre l'interdépendance des êtres vivants dans un écosystème.",
+     "l": 2,
+     "k": "Programme de SVT du cycle 4 — écologie : interdépendances dans un écosystème"
+    },
+    {
+     "q": "Comment appelle-t-on le point en profondeur où se produit la rupture des roches à l'origine d'un séisme ?",
+     "o": [
+      "Le cratère",
+      "La faille transformante",
+      "L'épicentre",
+      "Le foyer",
+      "La dorsale"
+     ],
+     "a": 3,
+     "e": "Le séisme naît d'une rupture brutale des roches en profondeur, au foyer (ou hypocentre). L'épicentre est le point de la surface situé à la verticale du foyer, là où les dégâts sont souvent les plus importants. Le cratère concerne les volcans ; la dorsale est une zone d'écartement de plaques ; une faille est la cassure elle-même, pas le point d'origine.",
+     "l": 2,
+     "k": "Programme de SVT du cycle 4 — la planète Terre : séismes et tectonique des plaques"
+    },
+    {
+     "q": "On considère trois affirmations : I. la combustion du charbon, du pétrole et du gaz libère du CO2 ; II. le CO2 est un gaz à effet de serre ; III. sans aucun effet de serre naturel, la Terre serait plus chaude. Lesquelles sont exactes ?",
+     "o": [
+      "I, II et III",
+      "III seulement",
+      "I et II seulement",
+      "II seulement",
+      "I et III seulement"
+     ],
+     "a": 2,
+     "e": "Les combustibles fossiles contiennent du carbone : leur combustion rejette du CO2 (I exacte), un gaz qui retient une partie du rayonnement infrarouge émis par la Terre (II exacte). L'affirmation III est fausse : l'effet de serre naturel rend la Terre habitable ; sans lui, la température moyenne serait bien plus basse. Le problème actuel est son renforcement par les activités humaines.",
+     "l": 3,
+     "k": "Programme de SVT du cycle 4 — la planète Terre : climat et activités humaines"
+    },
+    {
+     "q": "Dans un éclairage automatique de couloir, quel élément assure la fonction « acquérir l'information » ?",
+     "o": [
+      "La lampe",
+      "Le détecteur de présence",
+      "Le câble d'alimentation",
+      "L'interrupteur différentiel du tableau électrique",
+      "Le microcontrôleur"
+     ],
+     "a": 1,
+     "e": "La chaîne d'information comprend trois fonctions : acquérir (capteurs), traiter (microcontrôleur, programme) et communiquer (envoi d'un ordre). Le détecteur de présence est le capteur qui acquiert l'information. Le microcontrôleur traite ; la lampe appartient à la chaîne d'énergie (elle convertit l'énergie électrique en lumière) ; câble et protection distribuent ou sécurisent l'énergie.",
+     "l": 1,
+     "k": "Programme de technologie du cycle 4 — chaîne d'information et chaîne d'énergie"
+    },
+    {
+     "q": "Dans un portail automatique, quel composant réalise la fonction « convertir » de la chaîne d'énergie ?",
+     "o": [
+      "La batterie, qui stocke l'énergie",
+      "Le moteur électrique, qui transforme l'énergie électrique en énergie mécanique",
+      "La télécommande, qui envoie un signal",
+      "Le relais, qui distribue le courant",
+      "Le capteur de fin de course"
+     ],
+     "a": 1,
+     "e": "La chaîne d'énergie se décompose en alimenter (batterie, secteur), distribuer (relais, variateur), convertir (moteur) et transmettre (engrenages, bras). Le moteur convertit l'énergie électrique en énergie mécanique de rotation. La télécommande et le capteur de fin de course relèvent de la chaîne d'information ; la batterie alimente ; le relais distribue.",
+     "l": 2,
+     "k": "Programme de technologie du cycle 4 — chaîne d'énergie, actionneurs"
+    },
+    {
+     "q": "Un lutin exécute le programme : « répéter 4 fois : avancer de 50 pas, tourner de 90° à droite », stylo baissé. Quelle figure trace-t-il ?",
+     "o": [
+      "Un segment de 200 pas",
+      "Un rectangle de 50 pas sur 100 pas",
+      "Un carré de 200 pas de côté",
+      "Un carré de 50 pas de côté",
+      "Un triangle équilatéral"
+     ],
+     "a": 3,
+     "e": "À chaque tour de boucle, le lutin trace un segment de 50 pas puis tourne d'un angle droit ; après 4 répétitions il a tourné de 4 × 90° = 360° et revient à son point de départ : il a tracé un carré de 50 pas de côté. Le périmètre est de 200 pas, ce qui explique le piège « 200 pas de côté ». Un triangle équilatéral exigerait 3 répétitions avec des rotations de 120°.",
+     "l": 2,
+     "k": "Programme de technologie du cycle 4 — programmation : boucles"
+    },
+    {
+     "q": "On exécute l'algorithme : « score ← 0 ; répéter 5 fois : score ← score + 3 ; si score > 10 alors afficher score ». Quelle valeur de score est affichée en dernier ?",
+     "o": [
+      "18",
+      "15",
+      "12",
+      "3",
+      "10"
+     ],
+     "a": 1,
+     "e": "La variable prend successivement les valeurs 3, 6, 9, 12 et 15. La condition score > 10 n'est vraie qu'à partir de 12 : le programme affiche 12 puis 15 ; la dernière valeur affichée est donc 15 (réponse 15). 3 est la première valeur, 12 la première affichée ; 10 confond le seuil avec la variable ; 18 compte une répétition de trop.",
+     "l": 3,
+     "k": "Programme de technologie du cycle 4 — programmation : variables, conditions"
+    },
+    {
+     "q": "Sur un réseau informatique, à quoi sert l'adresse IP d'un ordinateur ?",
+     "o": [
+      "À identifier la machine sur le réseau pour que les données lui parviennent",
+      "À indiquer la capacité du disque dur",
+      "À stocker les mots de passe de l'utilisateur",
+      "À protéger l'ordinateur contre les virus",
+      "À mesurer la vitesse du processeur"
+     ],
+     "a": 0,
+     "e": "Chaque appareil connecté à un réseau reçoit une adresse IP qui l'identifie, un peu comme une adresse postale : les paquets de données circulent de routeur en routeur jusqu'à cette adresse. Elle ne mesure pas les performances de la machine et n'assure pas sa sécurité (rôle de l'antivirus, du pare-feu et des mises à jour). Les mots de passe ne doivent jamais lui être associés.",
+     "l": 1,
+     "k": "Programme de technologie du cycle 4 — informatique : réseaux et communication"
+    },
+    {
+     "q": "Un moteur électrique reçoit 200 J d'énergie électrique et fournit 150 J d'énergie mécanique. Quel est son rendement et que devient le reste ?",
+     "o": [
+      "75 % ; 50 J disparaissent",
+      "150 % ; 50 J sont stockés dans le moteur",
+      "75 % ; 50 J sont dissipés principalement sous forme de chaleur",
+      "25 % ; 150 J sont perdus",
+      "133 % ; le moteur crée 50 J"
+     ],
+     "a": 2,
+     "e": "Le rendement est le rapport énergie utile / énergie reçue = 150/200 = 0,75 (réponse 75 %). Les 200 − 150 = 50 J restants ne disparaissent pas : l'énergie se conserve et elle est surtout dissipée en énergie thermique (échauffement, frottements). Un rendement supérieur à 100 % est impossible ; 133 % inverse le rapport et 25 % calcule la part perdue.",
+     "l": 3,
+     "k": "Programme de technologie du cycle 4 — énergie : conversion et rendement"
+    },
+    {
+     "q": "Quel texte proclame que « les hommes naissent et demeurent libres et égaux en droits » ?",
+     "o": [
+      "La loi de séparation des Églises et de l'État de 1905",
+      "Le traité de Rome de 1957",
+      "Le Code civil de 1804",
+      "La Déclaration des droits de l'homme et du citoyen de 1789",
+      "La Convention internationale des droits de l'enfant"
+     ],
+     "a": 3,
+     "e": "Cette phrase ouvre l'article 1er de la Déclaration des droits de l'homme et du citoyen adoptée en août 1789, texte auquel renvoie le préambule de la Constitution de 1958. La loi de 1905 organise la laïcité ; le traité de Rome crée la CEE ; la CIDE, adoptée en 1989, protège les droits des enfants ; le Code civil réglemente les relations entre personnes.",
+     "l": 1,
+     "k": "Programme d'EMC du cycle 4 — Déclaration des droits de l'homme et du citoyen (1789), article 1er"
+    },
+    {
+     "q": "Quel texte international, adopté par l'ONU en 1989, reconnaît aux mineurs des droits comme le droit à l'éducation, à la protection contre la violence et à être entendu ?",
+     "o": [
+      "La Déclaration universelle des droits de l'homme",
+      "La Déclaration des droits de l'homme et du citoyen",
+      "La Constitution de la Ve République",
+      "La Charte de la laïcité à l'école",
+      "La Convention internationale des droits de l'enfant"
+     ],
+     "a": 4,
+     "e": "La Convention internationale des droits de l'enfant (CIDE) a été adoptée par l'Assemblée générale des Nations unies le 20 novembre 1989 ; la France l'a ratifiée. La Déclaration universelle date de 1948 et concerne tous les êtres humains ; la DDHC de 1789 et la Constitution de 1958 sont des textes français ; la Charte de la laïcité est affichée dans les écoles publiques.",
+     "l": 2,
+     "k": "Programme d'EMC du cycle 4 — Convention internationale des droits de l'enfant (ONU, 1989)"
+    },
+    {
+     "q": "Un collégien publie sur un réseau social un message accusant faussement un professeur nommé d'avoir commis un vol. Quelle affirmation est exacte ?",
+     "o": [
+      "La liberté d'expression a des limites : la diffamation peut être sanctionnée par la loi",
+      "Le message est autorisé s'il est supprimé ensuite",
+      "Sur Internet, la liberté d'expression est totale",
+      "Seuls les journalistes doivent respecter la loi sur la presse",
+      "Un mineur ne peut jamais être poursuivi pour ses propos"
+     ],
+     "a": 0,
+     "e": "La DDHC (article 11) garantit la libre communication des pensées, « sauf à répondre de l'abus de cette liberté dans les cas déterminés par la loi ». Accuser faussement une personne identifiable d'un fait portant atteinte à son honneur constitue une diffamation, réprimée par la loi du 29 juillet 1881, y compris en ligne. Supprimer le message n'efface pas l'infraction ; les mineurs sont responsables selon des règles adaptées.",
+     "l": 3,
+     "k": "Programme d'EMC du cycle 4 — DDHC art. 11 ; loi du 29 juillet 1881 sur la liberté de la presse"
+    },
+    {
+     "q": "Léo, recensé à 16 ans, vient d'avoir 18 ans. Que se passe-t-il pour son inscription sur les listes électorales ?",
+     "o": [
+      "Il ne pourra voter qu'aux élections municipales",
+      "Il doit obligatoirement passer un examen civique",
+      "Il doit attendre 21 ans pour voter",
+      "Il doit payer un impôt pour être électeur",
+      "Il est inscrit d'office sur les listes électorales de sa commune"
+     ],
+     "a": 4,
+     "e": "Grâce au recensement citoyen effectué à 16 ans, le jeune Français est inscrit automatiquement sur les listes électorales à sa majorité. À 18 ans il peut voter à toutes les élections. Le suffrage est universel : aucun impôt ni examen n'est exigé (le suffrage censitaire a disparu depuis longtemps). La majorité électorale est de 18 ans depuis 1974.",
+     "l": 2,
+     "k": "Programme d'EMC du cycle 4 — parcours de citoyenneté : recensement, droit de vote"
+    },
+    {
+     "q": "Une agence immobilière refuse de louer un appartement à un candidat solvable en raison de son nom à consonance étrangère. Comment qualifier ce comportement ?",
+     "o": [
+      "Une infraction seulement si le candidat est mineur",
+      "Un acte de diffamation",
+      "Une discrimination, interdite et punie par le Code pénal",
+      "Un simple choix commercial autorisé",
+      "Une atteinte à la laïcité"
+     ],
+     "a": 2,
+     "e": "Une discrimination est une différence de traitement fondée sur un critère interdit par la loi (origine, sexe, handicap, religion, nom de famille…) dans un domaine comme le logement ou l'emploi. Le Code pénal (articles 225-1 et 225-2) la définit et la sanctionne. Ce n'est pas une diffamation (aucun propos mensonger) ni une question de laïcité, qui concerne la neutralité de l'État.",
+     "l": 3,
+     "k": "Programme d'EMC du cycle 4 — lutte contre les discriminations, Code pénal art. 225-1 et 225-2"
+    },
+    {
+     "q": "Une victime de discrimination souhaite être aidée gratuitement par une autorité indépendante. À qui peut-elle s'adresser ?",
+     "o": [
+      "Au maire de n'importe quelle commune, qui juge l'affaire",
+      "Au Défenseur des droits",
+      "Au Conseil constitutionnel",
+      "Au président de l'Assemblée nationale",
+      "Au Conseil de l'Union européenne"
+     ],
+     "a": 1,
+     "e": "Le Défenseur des droits, autorité constitutionnelle indépendante (article 71-1 de la Constitution), peut être saisi gratuitement par toute personne s'estimant victime d'une discrimination ; il veille aussi aux droits de l'enfant. Le Conseil constitutionnel contrôle la conformité des lois à la Constitution ; un maire ne juge pas ; le Conseil de l'UE est une institution européenne législative.",
+     "l": 3,
+     "k": "Programme d'EMC du cycle 4 — Constitution, art. 71-1 : le Défenseur des droits"
+    },
+    {
+     "q": "Quel dispositif permet à des jeunes de 16 à 25 ans de s'engager plusieurs mois dans une mission d'intérêt général indemnisée ?",
+     "o": [
+      "La journée défense et citoyenneté",
+      "Le recensement citoyen",
+      "Le conseil municipal",
+      "Le service civique",
+      "Le délégué de classe"
+     ],
+     "a": 3,
+     "e": "Le service civique permet aux 16-25 ans (jusqu'à 30 ans pour les jeunes en situation de handicap) de réaliser une mission de plusieurs mois dans une association, une collectivité ou un service public, avec une indemnité. La JDC est une journée obligatoire d'information ; le recensement est une démarche administrative à 16 ans ; le délégué de classe représente ses camarades au collège.",
+     "l": 2,
+     "k": "Programme d'EMC du cycle 4 — engagement des jeunes : service civique"
+    },
+    {
+     "q": "Avant de partager une information choquante vue sur un réseau social, quelle démarche est la plus fiable ?",
+     "o": [
+      "La croire si elle est accompagnée d'une photo",
+      "La partager si un ami l'a déjà partagée",
+      "Identifier la source et vérifier l'information auprès de plusieurs médias fiables",
+      "La partager vite si elle a beaucoup de « j'aime »",
+      "La vérifier uniquement dans les commentaires"
+     ],
+     "a": 2,
+     "e": "L'éducation aux médias et à l'information apprend à identifier l'auteur et la date d'une information, à croiser plusieurs sources fiables (médias reconnus, sites officiels) et à se méfier des images sorties de leur contexte. Le nombre de « j'aime », le partage par un proche ou les commentaires ne garantissent pas la véracité ; une photo peut être retouchée ou ancienne.",
+     "l": 1,
+     "k": "Programme d'EMC du cycle 4 — éducation aux médias et à l'information, esprit critique"
+    }
+   ]
   }
  ]
 }
