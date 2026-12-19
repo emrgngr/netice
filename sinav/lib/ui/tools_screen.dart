@@ -121,8 +121,9 @@ class _ToolCard extends StatelessWidget {
     return SCard(
       onTap: onTap,
       padding: const EdgeInsets.all(14),
-      child: SizedBox(
-        height: 116,
+      child: ConstrainedBox(
+        // En az 116 yükseklik; uzun açıklamada kart uzar, yazı kesilmez.
+        constraints: const BoxConstraints(minHeight: 116),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Container(
             width: 42,
@@ -133,8 +134,7 @@ class _ToolCard extends StatelessWidget {
           const SizedBox(height: 10),
           FitText(title, maxLines: 2, minScale: 0.75, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15)),
           const SizedBox(height: 2),
-          // Açıklama kartın kalan yerine sığar; uzunsa kesilmez, küçülür.
-          Expanded(child: FitText(text, minScale: 0.6, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.3))),
+          Text(text, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.3)),
         ]),
       ),
     );
