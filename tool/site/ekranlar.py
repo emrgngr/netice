@@ -9,8 +9,10 @@ Liste tek yerde: tool/site/ekranlar.json (ürün > grup > ekran; telefon ve bilg
       Uygulamaların kendi ekran araçlarının PNG'lerini sitenin JPG'lerine çevirir:
         Netice:       build/screenshots/tel_<dil>/ ve tum[_<dil>]/   (tool/masaustu_tum_sayfalar_test.dart)
         Netice Sınav: sinav/build/ekranlar[/<dil>]/                  (sinav/tool/ekranlar_test.dart)
+        Netice Kolluk: sinav/build/ekranlar_kolluk[/<dil>]/          (sinav/tool/kolluk/site_ekranlar_test.dart, NETICE_APP=kolluk)
       Türkçe: <kök>/img/ekranlar/<ürün>_<cihaz>_<tema>_<ad>.jpg; diğer diller img/ekranlar/<dil>/.
       cevir.py o dilin klasörü varsa sayfada onu gösterir. Tema: gunduz / gece.
+      URUNLER=kolluk (virgüllü) yalnız o ürünlerin görsellerini yazar.
 
   python3 tool/site/ekranlar.py adlar
       Ekran araçlarına verilecek ONLY listesini yazar (Netice sayfa adları).
@@ -39,7 +41,8 @@ def kaynak(urun, cihaz, tema, ad, dil):
         klasor = f'tel_{dil}' if cihaz == 'tel' else ('tum' if dil == 'tr' else f'tum_{dil}')
         return os.path.join(KOK, 'build', 'screenshots', klasor, f'{aydinlik}_{ad}.png')
     alt = '' if dil == 'tr' else dil
-    return os.path.join(KOK, 'sinav', 'build', 'ekranlar', alt, f'{cihaz}_{ad}_{gunduz}.png')
+    klasor = 'ekranlar_kolluk' if urun == 'kolluk' else 'ekranlar'
+    return os.path.join(KOK, 'sinav', 'build', klasor, alt, f'{cihaz}_{ad}_{gunduz}.png')
 
 
 def dosya_adi(urun, cihaz, tema, ad):
@@ -53,7 +56,10 @@ def gorsel(cikti, diller):
         hedef = os.path.join(cikti, 'img', 'ekranlar', '' if dil == 'tr' else dil)
         os.makedirs(hedef, exist_ok=True)
         n = 0
+        urunler = [x for x in os.environ.get('URUNLER', '').split(',') if x]
         for u in liste():
+            if urunler and u['id'] not in urunler:
+                continue
             for g in u['gruplar']:
                 for e in g['ekranlar']:
                     for cihaz in ('tel', 'pc'):
@@ -67,7 +73,7 @@ def gorsel(cikti, diller):
                                 continue
                             im = Image.open(k).convert('RGB')
                             w, h = BOYUT[cihaz]
-                            # Genişliğe göre küçült; oran farkı (Netice Sınav bilgisayar 1366×820) üstten kırpılmadan alttan tamamlanır.
+                            # Genişliğe göre küçült; oran farkı (Netice Sınav/Kolluk bilgisayar 1366×820) üstten kırpılmadan alttan tamamlanır.
                             im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
                             if im.height != h:
                                 tuval = Image.new('RGB', (w, h), im.getpixel((w // 2, im.height - 1)))

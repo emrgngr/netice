@@ -1,9 +1,10 @@
-# Sitenin "Ekranlar" sayfası (web-sitesi/ekranlar.html) için iki uygulamanın ekran görüntüleri, 15 dilde.
+# Sitenin "Ekranlar" sayfası (web-sitesi/ekranlar.html) için üç uygulamanın ekran görüntüleri, 15 dilde.
 # Görseller uygulamaların kendi ekran araçlarıyla alınır, böylece her sürümde günceldir:
 #   Netice:       tool/masaustu_tum_sayfalar_test.dart (telefon + bilgisayar, gündüz + gece)
 #   Netice Sınav: sinav/tool/ekranlar_test.dart (ekranlar, araçlar, yenilikler, topluluk, güvenlik, dunya ve serit, kolluk)
+#   Netice Kolluk: sinav/tool/kolluk/site_ekranlar_test.dart (NETICE_APP=kolluk)
 # Liste: tool/site/ekranlar.json; JPG'ye çevirme: tool/site/ekranlar.py.
-# Çıktı: 'site-ekranlar' sürümünde ekranlar_<dil>.zip; bitince web-sitesi.yml aynı dalda yeniden çalışır.
+# Çıktı: 'site-ekranlar' sürümünde ekranlar_<dil>.zip ve ekrankolluk_<dil>.zip; bitince web-sitesi.yml aynı dalda yeniden çalışır.
 name: Site ekranları
 
 on:
@@ -17,6 +18,7 @@ on:
       - 'tool/site/ekranlar.py'
       - 'tool/masaustu_tum_sayfalar_test.dart'
       - 'sinav/tool/ekranlar_test.dart'
+      - 'sinav/tool/kolluk/site_ekranlar_test.dart'
       - '.github/workflows/site-ekranlar.yml'
 
 permissions:
@@ -63,7 +65,7 @@ jobs:
             || echo "::warning::Netice Sınav ekranlarında sorun; eksikler aşağıda listelenir."
       - name: Site görselleri
         run: |
-          EKSIK_OLUR=1 python3 tool/site/ekranlar.py gorsel build/ekranlar_site ${{ matrix.dil }}
+          EKSIK_OLUR=1 URUNLER=netice,sinav python3 tool/site/ekranlar.py gorsel build/ekranlar_site ${{ matrix.dil }}
           cd build/ekranlar_site/img/ekranlar
           [ "${{ matrix.dil }}" = tr ] || cd ${{ matrix.dil }}
           zip -q -9 "$GITHUB_WORKSPACE/ekranlar_${{ matrix.dil }}.zip" *.jpg
@@ -74,8 +76,47 @@ jobs:
           path: ekranlar_${{ matrix.dil }}.zip
           retention-days: 3
 
+  # Netice Kolluk (aynı sinav/ kodu, NETICE_APP=kolluk) ayrı işte: 72 ekran uzun sürer, Netice/Sınav işinin süresine eklenmesin.
+  # Çıktı ekrankolluk_<dil>.zip; web-sitesi.yml bunu da img/ekranlar/<dil>/ içine açar.
+  kolluk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        dil: [tr, en, de, fr, es, it, pt, ru, ar, az, zh, ja, ko, hi, id]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: |
+          for i in 1 2 3; do sudo apt-get update -qq && sudo apt-get install -y -qq -o Acquire::Retries=5 fonts-noto-color-emoji >/dev/null && break; sleep 15; done
+          pip install --quiet pillow
+      - name: Netice Kolluk ekranları
+        working-directory: sinav
+        run: |
+          flutter pub get
+          flutter test tool/kolluk/site_ekranlar_test.dart --dart-define=NETICE_APP=kolluk --dart-define=DIL=${{ matrix.dil }} \
+            || echo "::warning::Netice Kolluk ekranlarında sorun; eksikler aşağıda listelenir."
+      - name: Site görselleri
+        run: |
+          EKSIK_OLUR=1 URUNLER=kolluk python3 tool/site/ekranlar.py gorsel build/ekranlar_site ${{ matrix.dil }}
+          cd build/ekranlar_site/img/ekranlar
+          [ "${{ matrix.dil }}" = tr ] || cd ${{ matrix.dil }}
+          zip -q -9 "$GITHUB_WORKSPACE/ekrankolluk_${{ matrix.dil }}.zip" kolluk_*.jpg
+          ls kolluk_*.jpg | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ekrankolluk_${{ matrix.dil }}
+          path: ekrankolluk_${{ matrix.dil }}.zip
+          retention-days: 3
+
   yukle:
-    needs: ekran
+    needs: [ekran, kolluk]
     if: always() && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     env:

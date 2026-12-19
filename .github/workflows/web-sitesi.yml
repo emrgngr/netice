@@ -204,7 +204,7 @@ jobs:
           (cd sinav && flutter pub get && flutter test tool/site_ornek_pdf_test.dart --dart-define=LANGS=tr,en,de,fr,es,it,pt,ru,ar,az,zh,ja,ko,hi,id)
           KAYNAK=sinav/build/site_ornek tool/site/ornek_raporlar.sh site build/site
 
-      # Ekranlar sayfası (ekranlar.html): iki uygulamanın ekranları 15 dilde (site-ekranlar.yml üretir).
+      # Ekranlar sayfası (ekranlar.html): üç uygulamanın ekranları 15 dilde (site-ekranlar.yml üretir; Netice Kolluk ekrankolluk_<dil>.zip).
       # Sürüm yoksa sayfa depodaki Türkçe görsellerle (web-sitesi/img/ekranlar) yayınlanır.
       - name: Ekranlar sayfası görselleri (site-ekranlar sürümü, 15 dil)
         env:
@@ -212,10 +212,10 @@ jobs:
         run: |
           set -uo pipefail
           mkdir -p build/_ek
-          gh release download site-ekranlar -p 'ekranlar_*.zip' -D build/_ek --clobber || echo "::warning::Ekran görselleri henüz yok (site-ekranlar.yml çalıştırılmalı); Türkçe görseller kalır."
-          for z in build/_ek/ekranlar_*.zip; do
+          gh release download site-ekranlar -p 'ekranlar_*.zip' -p 'ekrankolluk_*.zip' -D build/_ek --clobber || echo "::warning::Ekran görselleri henüz yok (site-ekranlar.yml çalıştırılmalı); Türkçe görseller kalır."
+          for z in build/_ek/ekranlar_*.zip build/_ek/ekrankolluk_*.zip; do
             [ -e "$z" ] || continue
-            dil=$(basename "$z" .zip); dil=${dil#ekranlar_}
+            dil=$(basename "$z" .zip); dil=${dil#ekranlar_}; dil=${dil#ekrankolluk_}
             case "$dil" in *[!a-z]*|"") continue ;; esac
             mkdir -p "build/site/img/ekranlar/$dil" && unzip -q -o "$z" -d "build/site/img/ekranlar/$dil"
           done
