@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:material_ui/material_ui.dart';
 
 import '../core/content.dart';
+import '../core/flavor.dart';
 import '../ui/daily_pack_screen.dart';
 import '../ui/duel_screen.dart';
 import '../ui/exam_day_screen.dart';
@@ -631,7 +632,7 @@ class _AdApplicationsTabState extends State<AdApplicationsTab> {
                                     Uri(
                                       scheme: 'mailto',
                                       path: a.email,
-                                      query: 'subject=${Uri.encodeComponent('Netice Sınav reklam başvurunuz')}',
+                                      query: 'subject=${Uri.encodeComponent('${AppFlavor.name} reklam başvurunuz')}',
                                     ),
                                   ),
                                   icon: const Icon(Icons.mail_outline_rounded, size: 17),

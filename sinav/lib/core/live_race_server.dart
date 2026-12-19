@@ -8,6 +8,7 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
+import 'flavor.dart';
 import 'live_race.dart';
 import 'live_race_page.dart';
 
@@ -100,7 +101,8 @@ class LiveRaceServer {
           'Content-Security-Policy',
           "default-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none'",
         );
-        res.write(liveRacePage);
+        // Netice Kolluk derlemesinde oyuncu sayfası da kendi adını gösterir.
+        res.write(AppFlavor.kolluk ? liveRacePage.replaceAll('Netice Sınav', AppFlavor.name) : liveRacePage);
       } else if (req.method == 'GET' && path == '/api/hello') {
         _json(res, {'app': 'netice-sinav-yarisma', 'title': race.title, 'phase': race.phase.name, 'players': race.players.length});
       } else if (req.method == 'GET' && path == '/api/state') {
