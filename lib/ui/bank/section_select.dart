@@ -71,7 +71,7 @@ class _SectionSelectorState extends State<SectionSelector> {
           borderRadius: BorderRadius.circular(14),
           items: [
             for (var i = 0; i < _n; i++)
-              DropdownMenuItem(value: i, child: FitText(_label(i))),
+              DropdownMenuItem(value: i, child: FitText(_label(i), maxLines: 1)),
           ],
           onChanged: (v) => v == null ? null : on(v),
         );

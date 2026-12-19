@@ -252,7 +252,7 @@ class _ClassroomExportScreenState extends State<ClassroomExportScreen> {
           initialValue: _course?.id,
           isExpanded: true,
           hint: Text(tr('Ders seçin')),
-          items: [for (final c in _courses!) DropdownMenuItem(value: c.id, child: FitText(c.label))],
+          items: [for (final c in _courses!) DropdownMenuItem(value: c.id, child: FitText(c.label, maxLines: 1))],
           onChanged: _busy ? null : (id) => _choose(_courses!.firstWhere((c) => c.id == id)),
         ),
         if (_error != null) ...[

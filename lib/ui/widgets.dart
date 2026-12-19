@@ -693,7 +693,24 @@ class FitText extends StatelessWidget {
   const FitText(this.text, {super.key, this.style, this.textAlign = TextAlign.start, this.minScale = 0.6, this.maxLines});
 
   @override
-  Widget build(BuildContext context) => LayoutBuilder(builder: (context, box) {
+  Widget build(BuildContext context) {
+    // Tek satır: FittedBox ile küçülür (çip ve açılır liste gibi ölçüyü önceden
+    // isteyen yerlerde LayoutBuilder çalışmaz, FittedBox çalışır).
+    if (maxLines == 1) {
+      return FittedBox(
+        fit: BoxFit.scaleDown,
+        alignment: switch (textAlign) {
+          TextAlign.center => Alignment.center,
+          TextAlign.right || TextAlign.end => AlignmentDirectional.centerEnd,
+          _ => AlignmentDirectional.centerStart,
+        },
+        child: Text(text, style: style, textAlign: textAlign, maxLines: 1, softWrap: false, overflow: TextOverflow.visible),
+      );
+    }
+    return _fit();
+  }
+
+  Widget _fit() => LayoutBuilder(builder: (context, box) {
         // Üstteki DefaultTextStyle (ör. AppBar) "…" ve tek satır dayatabilir; burada kapatılır.
         Widget plain() => Text(text, style: style, textAlign: textAlign, softWrap: true, overflow: TextOverflow.clip);
         if (!box.hasBoundedWidth || (maxLines == null && !box.hasBoundedHeight)) return plain();

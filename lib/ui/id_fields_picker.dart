@@ -149,12 +149,13 @@ class IdFieldsPicker extends StatelessWidget {
                       IdFields.passport => tr('Pasaport / belge no (harf ve rakam)'),
                       _ => tr('Başka bir ad ver'),
                     },
+                    maxLines: 1,
                   ),
                 ),
               for (final p in presets)
                 DropdownMenuItem(
                   value: 'p:${p.code}',
-                  child: FitText('${tr(p.country)}: ${p.labelFor(L10n.code)}'),
+                  child: FitText('${tr(p.country)}: ${p.labelFor(L10n.code)}', maxLines: 1),
                 ),
             ],
             onChanged: (k) {

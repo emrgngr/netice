@@ -1730,12 +1730,12 @@ class _ManualEntryScreenState extends State<ManualEntryScreen> {
         isExpanded: true,
         decoration: InputDecoration(isDense: true, hintText: tr('Öğrenci seçin'), hintMaxLines: 8),
         items: [
-          for (final s in missing) DropdownMenuItem(value: s.id, child: FitText('${s.number} · ${s.fullName} · ${s.className}')),
+          for (final s in missing) DropdownMenuItem(value: s.id, child: FitText('${s.number} · ${s.fullName} · ${s.className}', maxLines: 1)),
           for (final s in all)
             if (!missing.contains(s))
               DropdownMenuItem(
                 value: s.id,
-                child: FitText('${s.number} · ${s.fullName} · ${s.className} (${tr('okundu')})', style: TextStyle(color: t.colorScheme.onSurface.withValues(alpha: 0.6))),
+                child: FitText('${s.number} · ${s.fullName} · ${s.className} (${tr('okundu')})', style: TextStyle(color: t.colorScheme.onSurface.withValues(alpha: 0.6)), maxLines: 1),
               ),
         ],
         onChanged: (v) => setState(() => _student = v),

@@ -669,7 +669,7 @@ class _TemplateEditorScreenState extends State<TemplateEditorScreen> {
                     items: [
                       for (final a in {for (final a in NameBlock.alphabets) a.$2})
                         if (a.length == _t.nameGrid!.rows || a == _t.nameGrid!.letters)
-                          DropdownMenuItem(value: a, child: FitText(alphabetLabel(a))),
+                          DropdownMenuItem(value: a, child: FitText(alphabetLabel(a), maxLines: 1)),
                     ],
                     onChanged: (v) {
                       if (v == null) return;
