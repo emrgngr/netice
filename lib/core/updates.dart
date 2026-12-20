@@ -50,6 +50,10 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.32', [
+        ReleaseItem(tr('Telefonda menü artık üstte: premium üst şerit; bilgisayarda Tüm menü en üstte.')),
+        ReleaseItem(tr('Bilgisayarda açılış animasyonu melodiyle eş zamanlı.')),
+      ]),
       ReleaseNote('1.0.31', [
         ReleaseItem(tr('NETİCE™ marka işareti: uygulamada, belgelerde ve kullanım kılavuzunda.')),
         ReleaseItem(tr('Menünün en altında "Diğer sitelerimiz" bölümü: görselli şerit.')),
