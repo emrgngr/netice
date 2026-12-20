@@ -20,7 +20,7 @@ import 'pro.dart';
 ///   ("Sınav sürümünü duyur" iş akışı yazar); internet yoksa sessizce atlanır.
 
 /// Uygulamanın sürümü: pubspec.yaml'daki `version` ile aynı tutulur.
-const appVersion = '1.0.10';
+const appVersion = '1.0.11';
 
 /// Mağaza ve indirme sayfaları.
 const playStoreUrl = 'https://play.google.com/store/apps/details?id=${AppFlavor.storeId}';
@@ -56,6 +56,10 @@ String get currentPlatform => kIsWeb
 /// Yeni sürüm çıkarken buraya en üste bir giriş eklenir ve [appVersion] ile
 /// pubspec.yaml'daki sürüm birlikte artırılır. Metinler Türkçe yazılır, tr() ile çevrilir.
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.11', [
+        ReleaseItem(tr('Bilgisayarda program penceresi açılışta hemen görünür.')),
+        ReleaseItem(tr('Küçük düzeltmeler.')),
+      ]),
       ReleaseNote('1.0.10', [
         ReleaseItem(tr('Hap kart çalışması: her gün yeni kartlar, aralıklı tekrar ve ana ekran widget\'ı.')),
         ReleaseItem(tr('Testlerde soru sayısını sen seçersin.')),
