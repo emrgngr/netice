@@ -1671,6 +1671,44 @@
     "zh": "修复主页溢出；小修正。"
    }
   ],
+  "1.0.32": [
+   {
+    "ar": "على الهاتف أصبحت القائمة في الأعلى: شريط علوي مميز؛ وعلى الحاسوب \"كل القوائم\" في أعلى الشاشة.",
+    "az": "Telefonda menyu artıq yuxarıdadır: premium üst zolaq; kompüterdə Bütün menyu ən yuxarıda.",
+    "de": "Auf dem Handy ist das Menü jetzt oben: eine Premium-Leiste; am Computer steht Alle Menüs ganz oben.",
+    "en": "On phones the menu is now at the top: a premium top bar; on computers All menu is at the very top.",
+    "es": "En el teléfono el menú ahora está arriba: una barra superior premium; en el ordenador, Todo el menú está arriba del todo.",
+    "fr": "Sur téléphone, le menu est désormais en haut : une barre supérieure premium ; sur ordinateur, Tout le menu est tout en haut.",
+    "hi": "फ़ोन पर मेनू अब ऊपर है: प्रीमियम ऊपरी पट्टी; कंप्यूटर पर पूरा मेनू सबसे ऊपर।",
+    "id": "Di ponsel menu kini di atas: bilah atas premium; di komputer Semua menu ada paling atas.",
+    "it": "Sul telefono il menu ora è in alto: una barra superiore premium; sul computer Tutto il menu è in cima.",
+    "ja": "スマホではメニューが上に：プレミアムな上部バー。パソコンでは「すべてのメニュー」が一番上に。",
+    "ko": "휴대폰에서 메뉴가 위로: 프리미엄 상단 바; 컴퓨터에서는 전체 메뉴가 맨 위에.",
+    "p": [],
+    "pt": "No telefone o menu agora fica no topo: uma barra superior premium; no computador, Todo o menu fica bem no topo.",
+    "ru": "На телефоне меню теперь вверху: премиальная верхняя панель; на компьютере «Всё меню» в самом верху.",
+    "tr": "Telefonda menü artık üstte: premium üst şerit; bilgisayarda Tüm menü en üstte.",
+    "zh": "手机上菜单移到顶部：高级顶部栏；电脑上“全部菜单”位于最上方。"
+   },
+   {
+    "ar": "على الحاسوب تتزامن حركة الافتتاح مع اللحن.",
+    "az": "Kompüterdə açılış animasiyası melodiya ilə sinxrondur.",
+    "de": "Am Computer läuft die Startanimation synchron zur Melodie.",
+    "en": "On computers the opening animation is in sync with the melody.",
+    "es": "En el ordenador, la animación de inicio va sincronizada con la melodía.",
+    "fr": "Sur ordinateur, l'animation d'ouverture est synchronisée avec la mélodie.",
+    "hi": "कंप्यूटर पर शुरुआती एनिमेशन धुन के साथ तालमेल में है।",
+    "id": "Di komputer animasi pembuka selaras dengan melodi.",
+    "it": "Sul computer l'animazione di apertura è sincronizzata con la melodia.",
+    "ja": "パソコンでは起動アニメーションがメロディと同期。",
+    "ko": "컴퓨터에서 시작 애니메이션이 멜로디와 맞춰집니다.",
+    "p": [],
+    "pt": "No computador, a animação de abertura acompanha a melodia.",
+    "ru": "На компьютере анимация запуска синхронизирована с мелодией.",
+    "tr": "Bilgisayarda açılış animasyonu melodiyle eş zamanlı.",
+    "zh": "电脑上开场动画与旋律同步。"
+   }
+  ],
   "1.0.4": [
    {
     "ar": "عند صدور إصدار جديد يُعلمك التطبيق تلقائيًا ويعرض الميزات الجديدة.",
@@ -2082,5 +2120,5 @@
    }
   ]
  },
- "windows": "1.0.30"
+ "windows": "1.0.32"
 }
