@@ -20,7 +20,7 @@ import 'pro.dart';
 ///   ("Sınav sürümünü duyur" iş akışı yazar); internet yoksa sessizce atlanır.
 
 /// Uygulamanın sürümü: pubspec.yaml'daki `version` ile aynı tutulur.
-const appVersion = '1.0.9';
+const appVersion = '1.0.10';
 
 /// Mağaza ve indirme sayfaları.
 const playStoreUrl = 'https://play.google.com/store/apps/details?id=${AppFlavor.storeId}';
@@ -56,6 +56,14 @@ String get currentPlatform => kIsWeb
 /// Yeni sürüm çıkarken buraya en üste bir giriş eklenir ve [appVersion] ile
 /// pubspec.yaml'daki sürüm birlikte artırılır. Metinler Türkçe yazılır, tr() ile çevrilir.
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.10', [
+        ReleaseItem(tr('Hap kart çalışması: her gün yeni kartlar, aralıklı tekrar ve ana ekran widget\'ı.')),
+        ReleaseItem(tr('Testlerde soru sayısını sen seçersin.')),
+        ReleaseItem(tr('Sınavlarımı düzenle: sürükle, kaldır, arayarak ekle; ilk açılışta sınav tercihi (zorunlu değil).')),
+        ReleaseItem(tr('Her içerik PDF olarak paylaşılır ve yazdırılır; aramada otomatik tamamlama.')),
+        ReleaseItem(tr('Canlı yarışma (Wi-Fi, karekod ya da PIN) ve süre uyarı melodileri.')),
+        ReleaseItem(tr('Yarım kalan (…) yazılar ve geri tuşu düzeltildi; küçük düzeltmeler.')),
+      ]),
       ReleaseNote('1.0.9', [
         ReleaseItem(tr('Kolluk ve askerî mevzuat: polis, jandarma ve askerî okul sınavları için kanun ve yönetmelik konuları, anlatımları ve soruları.')),
         ReleaseItem(tr('Ulusal ve uluslararası sınavlar: seçtiğin dile göre ülke sınavları listesi.')),
