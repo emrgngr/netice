@@ -50,6 +50,13 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.31', [
+        ReleaseItem(tr('NETİCE™ marka işareti: uygulamada, belgelerde ve kullanım kılavuzunda.')),
+        ReleaseItem(tr('Menünün en altında "Diğer sitelerimiz" bölümü: görselli şerit.')),
+        ReleaseItem(tr('Yarım kalan (…) yazılar düzeltildi: uzun başlıklar ve düğmeler artık tam okunur, küçük ekranlarda da.')),
+        ReleaseItem(tr('Kullanım kılavuzunda kitapçık anahtarı ve kitapçık harfi anlatımı eklendi (15 dil).')),
+        ReleaseItem(tr('Ana sayfadaki taşma düzeltildi; küçük düzeltmeler.')),
+      ]),
       ReleaseNote('1.0.30', [
         ReleaseItem(tr('Yeni görünüm: Zümrüt Saray renkleri (zümrüt ve altın), telefonda ve bilgisayarda, gündüz ve gece.')),
         ReleaseItem(tr('Ana sayfa › Son sınavlar: Tümü, Sınıflar ya da Dersler görünümü; arama, sıralama ve süzgeçler (durum, zaman, sınıf, ders).')),
