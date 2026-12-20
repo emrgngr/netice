@@ -1,7 +1,7 @@
 /// Netice Kolluk › Kolluk kütüphanesi: Netice Kolluk'ta kullanılan bütün resmî
 /// mevzuat metinleri (kanun, yönetmelik, genelge) madde madde, internetsiz.
 ///
-/// Veri: assets/kolluk_kutuphane/kutuphane.json.gz
+/// Veri: assets/kolluk_kutuphane/kutuphane.bin (gzip'li JSON)
 /// (python3 tool/mevzuat/kutuphane.py ile resmî metinlerden üretilir).
 ///
 /// Arama: veri ilk açılışta ayrı bir isolate'te açılır, her madde katlanır
@@ -22,7 +22,10 @@ import 'package:flutter/services.dart' show rootBundle;
 
 import 'search.dart' show foldUnit, isFoldSpace;
 
-const kollukKutuphaneAsset = 'assets/kolluk_kutuphane/kutuphane.json.gz';
+/// Uzantı bilerek .gz DEĞİL: Android derleyicisi (aapt) .gz dosyalarını açıp
+/// uzantısını siler; APK'da "kutuphane.json" olur ve .gz adıyla bulunamaz
+/// (telefonda "Kütüphane açılamadı"). Okurken gzip mi düz JSON mu bakılır.
+const kollukKutuphaneAsset = 'assets/kolluk_kutuphane/kutuphane.bin';
 
 /// Madde türü.
 enum KMaddeTur { madde, ek, gecici, paragraf }
@@ -267,7 +270,9 @@ List<(int, String)> _dip(Object? v) => [
 ];
 
 _Veri _kur(Uint8List gz) {
-  final j = jsonDecode(utf8.decode(GZipCodec().decode(gz))) as Map<String, dynamic>;
+  // gzip imzası 1f 8b; değilse (bir derleyici açmışsa) düz JSON'dur.
+  final gzipli = gz.length > 2 && gz[0] == 0x1f && gz[1] == 0x8b;
+  final j = jsonDecode(utf8.decode(gzipli ? GZipCodec().decode(gz) : gz)) as Map<String, dynamic>;
   final mevzuat = <KMevzuat>[];
   final maddeler = <KMadde>[];
   final dizin = <String, List<int>>{};

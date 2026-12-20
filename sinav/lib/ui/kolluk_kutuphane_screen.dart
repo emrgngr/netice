@@ -252,8 +252,12 @@ class _KutuphaneState extends State<KollukKutuphaneSekmesi> with AutomaticKeepAl
               ),
               if (!_k.hazir) ...[
                 const SizedBox(height: 24),
-                if (_k.hata != null)
-                  Text(tr('Kütüphane açılamadı. Uygulamayı yeniden başlatın.'), style: TextStyle(color: c.bad))
+                if (_k.hata != null) ...[
+                  Text(tr('Kütüphane açılamadı. Uygulamayı yeniden başlatın.'), style: TextStyle(color: c.bad)),
+                  const SizedBox(height: 4),
+                  // Sorunu bildirmek için ayrıntı (ilk satır).
+                  SelectableText('${_k.hata}'.split('\n').first, style: TextStyle(color: c.mute, fontSize: 11.5)),
+                ]
                 else
                   Row(
                     mainAxisAlignment: MainAxisAlignment.center,

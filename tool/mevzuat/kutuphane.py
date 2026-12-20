@@ -6,7 +6,7 @@
 
 --ek: resmî veritabanında olmayan metinler (ör. genelge OCR'ları, <id>.txt).
 
-Çıktı: sinav/assets/kolluk_kutuphane/kutuphane.json.gz (elle değiştirme; yeniden üret).
+Çıktı: sinav/assets/kolluk_kutuphane/kutuphane.bin (elle değiştirme; yeniden üret).
 Her mevzuat: künye (ad, sayı, tür, grup, kabul, Resmî Gazete tarihi/sayısı, metnin
 alındığı gün, resmî bağlantı), bölüm başlıkları ve maddeler (no, başlık, metin,
 değişiklik dipnotları). Metin resmî metnin kendisidir; yalnız satır kırılmaları
@@ -24,7 +24,7 @@ import sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 LISTE = os.path.join(ROOT, 'tool', 'mevzuat', 'kolluk_liste.json')
 KANUNLAR = os.path.join(ROOT, 'tool', 'mevzuat', 'kanunlar.json')
-CIKTI = os.path.join(ROOT, 'sinav', 'assets', 'kolluk_kutuphane', 'kutuphane.json.gz')
+CIKTI = os.path.join(ROOT, 'sinav', 'assets', 'kolluk_kutuphane', 'kutuphane.bin')
 
 MADDE = re.compile(
     r'^(?:(EK|Ek|ek)\s+)?(?:(GEÇİCİ|Geçici|geçici)\s+)?(?:MADDE|Madde|madde)\s+'

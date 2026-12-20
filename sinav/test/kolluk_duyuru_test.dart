@@ -156,7 +156,7 @@ void main() {
   });
 
   test('sınav şartları: her kolluk sınavında var, her dayanak kütüphanede gerçek bir madde, POMEM yok', () {
-    final mev = (jsonDecode(utf8.decode(gzip.decode(File('assets/kolluk_kutuphane/kutuphane.json.gz').readAsBytesSync())))['mevzuat'] as List);
+    final mev = (jsonDecode(utf8.decode(gzip.decode(File('assets/kolluk_kutuphane/kutuphane.bin').readAsBytesSync())))['mevzuat'] as List);
     final maddeler = {for (final m in mev) m['id'] as String: {for (final x in m['m'] as List) x['n'] as String}};
     final kolluk = [for (final e in Content.exams) if (e.group == 'Güvenlik') e.id];
     for (final id in kolluk) {
