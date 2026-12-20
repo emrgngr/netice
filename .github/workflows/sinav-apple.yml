@@ -43,7 +43,7 @@ jobs:
   ios:
     name: iPhone (App Store)
     needs: hazir
-    if: needs.hazir.outputs.uyg != 'bekle'
+    if: needs.hazir.outputs.uyg != 'bekle' && !contains(github.event.head_commit.message, '[yalniz-sayfa]')
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v5
@@ -137,7 +137,7 @@ jobs:
   mac:
     name: Mac (Mac App Store)
     needs: [hazir, ios]
-    if: always() && needs.hazir.outputs.uyg != 'bekle'
+    if: always() && needs.hazir.outputs.uyg != 'bekle' && !contains(github.event.head_commit.message, '[yalniz-sayfa]')
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v5
@@ -236,3 +236,47 @@ jobs:
       - name: Geçici sertifika ve profili sil
         if: always()
         run: python3 ../tool/mac_imza.py temizle || true
+
+  sayfa:
+    # Mağaza sayfası: metinler, ekran görüntüleri, inceleme bilgileri, derlemeyi bağlama.
+    # Commit mesajında [yalniz-sayfa] varsa yalnız bu iş çalışır (derleme yapılmaz).
+    name: App Store sayfası
+    needs: [hazir, ios, mac]
+    if: always() && needs.hazir.outputs.uyg == 'sinav'
+    runs-on: ubuntu-latest
+    env:
+      BUNDLE: com.netice.sinav
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - name: Ekran görüntüleri
+        run: |
+          flutter pub get
+          flutter test tool/ekranlar_test.dart --plain-name ekranlar || true
+          flutter test tool/ekranlar_test.dart --plain-name güvenlik || true
+          flutter test tool/ekranlar_test.dart --plain-name ekranlar --dart-define=DIL=en || true
+          flutter test tool/ekranlar_test.dart --plain-name güvenlik --dart-define=DIL=en || true
+          ls build/ekranlar | head -50
+      - name: Mağaza görselleri
+        run: |
+          pip3 install --quiet pillow pyjwt cryptography 2>/dev/null || pip3 install --quiet --break-system-packages pillow pyjwt cryptography
+          APPLE=1 python3 tool/magaza/magaza_gorselleri.py build/magaza
+      - uses: actions/upload-artifact@v5
+        with:
+          name: Netice-Sinav-Apple-Gorselleri
+          path: |
+            build/magaza/app-store
+            build/magaza/mac-app-store
+      - name: API anahtarı
+        run: |
+          mkdir -p ~/.appstoreconnect/private_keys
+          KID=$(printf '%s' "$ASC_KEY_ID" | tr -d '[:space:]')
+          KEY=~/.appstoreconnect/private_keys/AuthKey_$KID.p8
+          printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$KEY"
+          echo "ASC_KEY_PATH=$KEY" >> "$GITHUB_ENV"
+      - name: Sayfayı doldur ve derlemeleri bağla
+        run: python3 tool/apple/sayfa.py build/magaza

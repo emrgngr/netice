@@ -55,6 +55,11 @@ DESKTOP = [
 ]
 
 
+if os.environ.get('APPLE') == '1':
+    # Apple mağazalarında başka platform adı geçmez (inceleme kuralı 2.3.10).
+    DESKTOP[0] = ('pc_01_ana_gunduz', 'Geniş ekranda çalış', 'iPad ve Mac için Netice Sınav', 'Study on a big screen', 'Netice Sınav for iPad and Mac')
+
+
 def font(weight, size):
     return ImageFont.truetype(FONT.format(weight), int(size))
 
