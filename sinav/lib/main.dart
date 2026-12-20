@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/services.dart' show SystemNavigator;
 import 'package:material_ui/material_ui.dart';
 
@@ -34,10 +36,15 @@ Future<void> main() async {
   Library.instance.load();
   // Reklamlar (Netice'deki sistemin aynısı, ayrı liste): yönetici ayarları ve yayın listesi.
   AdAdmin.instance.load();
-  AdService.instance.refresh();
-  // Yeni sürüm ve mevzuat güncellemeleri: beklenmez, internet yoksa sessizce atlanır.
+  // Reklam listesi ve yeni sürüm denetimi açılış animasyonu bitince istenir
+  // (Netice'deki gibi): açılış sırasında ağ ve çözümleme işi animasyonu
+  // takmasın. En geç 6 sn sonra yine de başlar; internet yoksa sessizce atlanır.
+  unawaited(SplashScreen.finished.timeout(const Duration(seconds: 6), onTimeout: () {}).then((_) {
+    AdService.instance.refresh();
+    UpdateService.instance.check();
+  }));
+  // Mevzuat güncellemeleri: önce kayıtlı kopya, sonra internet (beklenmez).
   MevzuatService.instance.load();
-  UpdateService.instance.check();
   // ÖSYM resmî sınav takvimi: geri sayım ve başvuru tarihleri buradan güncellenir.
   OfficialCalendar.instance.addListener(p.externalChanged);
   OfficialCalendar.instance.load();

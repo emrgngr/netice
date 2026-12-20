@@ -113,6 +113,18 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
     _start();
   }
 
+  /// Melodinin ikinci güçlü notası (dosyada ~0,50 sn) sahnede onay işaretinin
+  /// konduğu ana (~1,48 sn) denk gelsin diye melodi animasyonun bu
+  /// saniyesinde başlar. Böylece ilk nota tarama ışığı daireleri doldururken,
+  /// ikinci güçlü nota onayda, sonraki notalar "Netice" yazısı ve logo
+  /// belirirken çalar (melodi ölçülerek ayarlandı, 2026-12-20).
+  static const melodyStart = 0.98;
+
+  /// Önceden yüklenen melodi (yoksa ya da ses kapalıysa null).
+  AudioPlayer? _player;
+  bool _melodyPlaying = false;
+  StreamSubscription<Duration>? _posSub;
+
   /// Animasyon, pencere ilk kez çizildikten ve uygulama verisi yüklendikten
   /// sonra başlar. Önceden süre, program daha açılırken işlemeye başlıyordu;
   /// ilk ağır kareler atlanınca logo kesik kesik görünüyordu.
@@ -122,18 +134,30 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
     await SchedulerBinding.instance.endOfFrame;
     if (!mounted) return;
     setState(() => _warm = true);
+    final store = StoreScope.of(context);
     await SchedulerBinding.instance.endOfFrame;
     await SchedulerBinding.instance.endOfFrame;
     if (!mounted) return;
     // Açılışın sonunda beliren logo görüntüsü önceden çözülür (geç belirmesin).
     unawaited(precacheImage(const AssetImage('assets/icon/netice_icon_1024.png'), context).catchError((_) {}));
-    final store = StoreScope.of(context);
     for (var i = 0; i < 40 && !store.loaded; i++) {
       await Future<void>.delayed(const Duration(milliseconds: 25));
       if (!mounted) return;
     }
-    await _playSound(store).timeout(const Duration(milliseconds: 150), onTimeout: () {});
-    if (!mounted) return;
+    // Melodi önceden yüklenir (ilk çalmadaki gecikme sesi geciktirmesin) ve
+    // hazır olunca animasyona bağlanır; animasyon onu beklemez
+    // (melodi animasyonun ~1. saniyesinde girer, o zamana kadar hazır olur;
+    // geç kalırsa animasyonun o anki yerinden çalar).
+    unawaited(_prepareMelody(store).then((player) {
+      if (player == null) return;
+      if (!mounted || _opened) {
+        player.dispose();
+        return;
+      }
+      _player = player;
+      _c.addListener(_melodyCue);
+      _melodyCue();
+    }));
     setState(() => _warm = false);
     await SchedulerBinding.instance.endOfFrame;
     if (!mounted) return;
@@ -141,6 +165,52 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
       if (!mounted || _c.value < 1) return;
       _open();
     });
+  }
+
+  static bool _soundStarted = false;
+
+  /// Açılış melodisini çalmadan önce yükler (Ayarlar'dan kapatılabilir).
+  /// Ses dosyası yoksa, çalınamazsa ya da yüklenmesi uzarsa null: açılış
+  /// sessiz oynar.
+  Future<AudioPlayer?> _prepareMelody(AppStore store) async {
+    if (!store.splashSound || _soundStarted) return null;
+    final p = AudioPlayer();
+    try {
+      await p.setReleaseMode(ReleaseMode.release);
+      await p.setVolume(0.8);
+      await p.setSource(AssetSource('sounds/acilis.mp3')).timeout(const Duration(milliseconds: 900));
+      return p;
+    } catch (_) {
+      p.dispose();
+      return null;
+    }
+  }
+
+  /// Animasyon [melodyStart] saniyesine gelince melodiyi başlatır; çalarken
+  /// animasyonu sesin saatine bağlı tutar (kayma 70 ms'yi geçerse düzeltilir).
+  void _melodyCue() {
+    final p = _player;
+    if (p == null || _melodyPlaying || _opened || !_c.isAnimating) return;
+    final at = _c.value * total.inMicroseconds / 1e6;
+    if (at < melodyStart) return;
+    _melodyPlaying = true;
+    _soundStarted = true;
+    _c.removeListener(_melodyCue);
+    // Melodi ana sayfaya geçince de bitene kadar çalar, sonra oynatıcı bırakılır.
+    p.onPlayerComplete.first.then((_) => p.dispose()).catchError((_) {});
+    _posSub = p.onPositionChanged.listen((pos) {
+      if (!mounted || !_c.isAnimating) return;
+      final v = (pos.inMicroseconds / 1e6 + melodyStart) / (total.inMicroseconds / 1e6);
+      if (v < 1 && (v - _c.value).abs() * total.inMilliseconds > 70) _c.forward(from: v);
+    }, onError: (_) {});
+    // Animasyon kaldığı yerden sürüyorsa melodi de o noktadan çalar.
+    final ileri = at - melodyStart;
+    () async {
+      try {
+        if (ileri > 0.05) await p.seek(Duration(microseconds: (ileri * 1e6).round()));
+        await p.resume();
+      } catch (_) {}
+    }();
   }
 
   bool _opened = false;
@@ -172,26 +242,12 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
     _open();
   }
 
-  static bool _soundStarted = false;
-
-  /// Açılış melodisi (Ayarlar'dan kapatılabilir). Ses dosyası yoksa ya da
-  /// çalınamazsa sessizce geçer.
-  Future<void> _playSound(AppStore store) async {
-    if (!mounted || !store.splashSound || _soundStarted) return;
-    _soundStarted = true;
-    try {
-      // Melodi ana sayfaya geçince de bitene kadar çalar, sonra oynatıcı bırakılır.
-      final p = AudioPlayer();
-      p.onPlayerComplete.first.then((_) => p.dispose()).catchError((_) {});
-      await p.setReleaseMode(ReleaseMode.release);
-      await p.setVolume(0.8);
-      await p.play(AssetSource('sounds/acilis.mp3'), mode: PlayerMode.lowLatency);
-    } catch (_) {}
-  }
-
   @override
   void dispose() {
     if (!SplashScreen.played && _c.value > 0) SplashScreen._resumeAt = _c.value;
+    _posSub?.cancel();
+    // Hiç çalmadıysa (ör. açılış atlandı) oynatıcı burada bırakılır.
+    if (!_melodyPlaying) _player?.dispose();
     _c.dispose();
     super.dispose();
   }

@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/scheduler.dart';
+import 'package:flutter/services.dart' show KeyDownEvent;
 import 'package:material_ui/material_ui.dart';
 
 import '../core/progress.dart' show splashTuneAsset;
@@ -20,6 +21,17 @@ import '../core/flavor.dart';
 class SplashScreen extends StatefulWidget {
   /// Uygulama açık kaldıkça bir kez oynar.
   static bool played = false;
+
+  static final Completer<void> _finished = Completer<void>();
+
+  /// Açılış bitince (ya da hiç oynamayınca) tamamlanır. İnternetten gelen
+  /// güncellemeler (takvim, mevzuat, reklam, yeni sürüm) bunu bekler; böylece
+  /// açılış sırasında ana sayfa yeniden kurulmaz, animasyon takılmaz.
+  static Future<void> get finished => _finished.future;
+
+  static void _markFinished() {
+    if (!_finished.isCompleted) _finished.complete();
+  }
 
   static const styles = ['sinav', 'tarama', 'kapali'];
 
@@ -68,6 +80,7 @@ class _SplashScreenState extends State<SplashScreen> with TickerProviderStateMix
     super.initState();
     if (widget.next != null && widget.freezeAt == null && (SplashScreen.played || ProgressScope.read(context).splashStyle == 'kapali')) {
       _done = true;
+      SplashScreen._markFinished();
       return;
     }
     if (widget.freezeAt != null) {
@@ -89,6 +102,7 @@ class _SplashScreenState extends State<SplashScreen> with TickerProviderStateMix
         return;
       }
       SplashScreen.played = true;
+      SplashScreen._markFinished();
       setState(() => _done = true);
     });
     // Netice Kolluk açılışında tek ses: orkestral vuruş (kullanıcı kararı
@@ -154,9 +168,27 @@ class _SplashScreenState extends State<SplashScreen> with TickerProviderStateMix
       // Kayma 70 ms'yi geçerse animasyon sesin konumuna çekilir.
       if (v < 1 && _c.isAnimating && (v - _c.value).abs() * _total.inMilliseconds > 70) _c.forward(from: v);
     }, onError: (_) {});
+    if (_running) {
+      // Ses geç hazırlandı, animasyon sessiz başlamıştı: ses animasyonun o
+      // anki yerinden çalar (animasyon geri sıçramaz, notalar yine oturur).
+      final at = Duration(microseconds: (_c.value * _total.inMicroseconds).round());
+      () async {
+        try {
+          if (at > const Duration(milliseconds: 50)) await player.seek(at);
+          await player.resume();
+        } catch (_) {}
+      }();
+      return;
+    }
     player.resume().catchError((_) {
       if (!_running) _run(0);
     });
+  }
+
+  /// Bilgisayarda tıklayınca ya da bir tuşa basınca açılış geçilir (Netice'deki gibi).
+  void _skip() {
+    if (widget.freezeAt != null || widget.next == null || !_running || _c.isCompleted) return;
+    _c.value = 1;
   }
 
   void _detach() {
@@ -189,13 +221,25 @@ class _SplashScreenState extends State<SplashScreen> with TickerProviderStateMix
 
   Widget _splash(BuildContext context) {
     final style = widget.style ?? ProgressScope.of(context).splashStyle;
-    return Scaffold(
+    return Focus(
+      autofocus: true,
+      onKeyEvent: (_, e) {
+        if (e is! KeyDownEvent) return KeyEventResult.ignored;
+        _skip();
+        return KeyEventResult.handled;
+      },
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: _skip,
+        child: Scaffold(
       backgroundColor: _night ? const Color(0xFF0B1026) : const Color(0xFFF4F6FB),
       body: AnimatedBuilder(
         animation: _c,
         builder: (context, _) => AppFlavor.kolluk
             ? KollukSplashScene(t: _c.value, night: _night)
             : style == 'tarama' ? SinavSplashScene(t: _c.value, night: _night) : SinavHeroScene(t: _c.value, night: _night),
+      ),
+    ),
       ),
     );
   }
