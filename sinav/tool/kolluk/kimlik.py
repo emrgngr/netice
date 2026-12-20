@@ -131,7 +131,7 @@ def main():
     degistir('windows/runner/win32_window.cpp', 'RGB(0x0B, 0x10, 0x26) : RGB(0xF4, 0xF6, 0xFB)', 'RGB(0x06, 0x0C, 0x22) : RGB(0xF4, 0xF0, 0xE6)', 1)
     # Microsoft Store (MSIX)
     degistir('pubspec.yaml', 'display_name: Netice Sınav', f'display_name: {AD}', 1)
-    degistir('pubspec.yaml', 'identity_name: EmineEbruGNGR.NeticeSinav', f'identity_name: {MSIX_KIMLIK}', 1)
+    degistir('pubspec.yaml', 'identity_name: EmineEbruGNGR.NeticeSnav', f'identity_name: {MSIX_KIMLIK}', 1)
     degistir('pubspec.yaml', 'logo_path: assets/brand/sinav_simge_1024.png', f'logo_path: {SIMGE}', 1)
     icerik()
     simgeler()

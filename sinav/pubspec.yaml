@@ -264,7 +264,7 @@ flutter:
 # ayrıldıktan sonra Product identity sayfasındaki değerle değiştirilmelidir.
 msix_config:
   display_name: Netice Sınav
-  identity_name: EmineEbruGNGR.NeticeSinav
+  identity_name: EmineEbruGNGR.NeticeSnav  # Partner Center > Ürün kimliği (ad "NeticeSnav" yazımıyla ayrıldı)
   publisher: "CN=24886F96-74DD-4160-8580-4BED93BD0503"
   publisher_display_name: "Emine Ebru GÜNGÖR"
   logo_path: assets/brand/sinav_simge_1024.png
