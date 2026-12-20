@@ -452,11 +452,11 @@
  "hmk": {
   "ad": "Hukuk Muhakemeleri Kanunu",
   "hash": "768509d74469599f574fbeb2763d5410527ee2023eef401010a655f437e6f3e8",
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "kaynak": "mevzuat.gov.tr",
   "son_degisim": null,
   "son_kontrol": "2026-12-20",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
  },
  "ic_hizmet": {
   "ad": "Türk Silahlı Kuvvetleri İç Hizmet Kanunu",
@@ -515,11 +515,11 @@
  "iyuk": {
   "ad": "İdari Yargılama Usulü Kanunu",
   "hash": "8dd3a0720a426ab21c75bb444bc4b509927647202a77c538d79b62144942bffb",
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "kaynak": "mevzuat.gov.tr",
   "son_degisim": null,
   "son_kontrol": "2026-12-20",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2577&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
  },
  "jandarma": {
   "ad": "Jandarma Teşkilat, Görev ve Yetkileri Kanunu",
@@ -947,11 +947,11 @@
  "tbk": {
   "ad": "Türk Borçlar Kanunu",
   "hash": "023ea3068c38ca0733307221b8ef5a1cfc69485a6cefe94e98df7b05cdf47ac9",
-  "hata": "URLError: <urlopen error timed out>",
+  "kaynak": "mevzuat.gov.tr",
   "son_degisim": null,
   "son_kontrol": "2026-12-20",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
  },
  "tck": {
   "ad": "Türk Ceza Kanunu",
@@ -1055,11 +1055,11 @@
  "ttk": {
   "ad": "Türk Ticaret Kanunu",
   "hash": "4a03cf5d6cb58cfd3cc99462d725c6b1d90dae58f505d6588abc990795839ef6",
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "kaynak": "mevzuat.gov.tr",
   "son_degisim": null,
   "son_kontrol": "2026-12-20",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
  },
  "tutun": {
   "ad": "Tütün Ürünlerinin Zararlarının Önlenmesi ve Kontrolü Hakkında Kanun",
