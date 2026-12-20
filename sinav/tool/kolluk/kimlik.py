@@ -127,6 +127,8 @@ def main():
     degistir('windows/runner/Runner.rc', 'netice_sinav', DOSYA)
     degistir('windows/runner/main.cpp', 'L"Netice S\\u0131nav"', 'L"' + AD.replace('ı', '\\u0131').replace('Ü', '\\u00dc').replace('ö', '\\u00f6') + '"', 1)
     degistir('windows/CMakeLists.txt', 'set(BINARY_NAME "netice_sinav")', f'set(BINARY_NAME "{DOSYA}")', 1)
+    # Pencere ilk karede açılış sahnesinin zemin rengiyle görünür (Kolluk: gece lacivert, gündüz fildişi).
+    degistir('windows/runner/win32_window.cpp', 'RGB(0x0B, 0x10, 0x26) : RGB(0xF4, 0xF6, 0xFB)', 'RGB(0x06, 0x0C, 0x22) : RGB(0xF4, 0xF0, 0xE6)', 1)
     # Microsoft Store (MSIX)
     degistir('pubspec.yaml', 'display_name: Netice Sınav', f'display_name: {AD}', 1)
     degistir('pubspec.yaml', 'identity_name: EmineEbruGNGR.NeticeSinav', f'identity_name: {MSIX_KIMLIK}', 1)

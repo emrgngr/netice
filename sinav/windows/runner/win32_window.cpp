@@ -97,7 +97,16 @@ const wchar_t* WindowClassRegistrar::GetWindowClass() {
     window_class.hInstance = GetModuleHandle(nullptr);
     window_class.hIcon =
         LoadIcon(window_class.hInstance, MAKEINTRESOURCE(IDI_APP_ICON));
-    window_class.hbrBackground = 0;
+    // Pencere, Flutter'ın ilk karesi hazır olmadan gösterilir (bkz.
+    // FlutterWindow::OnCreate). Arada boş/siyah görünmesin diye zemin,
+    // açılış animasyonunun zemin rengiyle boyanır: gece (19:00–07:00) koyu
+    // lacivert, gündüz açık zemin. Netice Kolluk derlemesinde renkleri
+    // tool/kolluk/kimlik.py değiştirir.
+    SYSTEMTIME now;
+    GetLocalTime(&now);
+    const bool night = now.wHour < 7 || now.wHour >= 19;
+    window_class.hbrBackground = CreateSolidBrush(
+        night ? RGB(0x0B, 0x10, 0x26) : RGB(0xF4, 0xF6, 0xFB));
     window_class.lpszMenuName = nullptr;
     window_class.lpfnWndProc = Win32Window::WndProc;
     RegisterClass(&window_class);
