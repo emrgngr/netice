@@ -1709,6 +1709,26 @@
     "zh": "电脑上开场动画与旋律同步。"
    }
   ],
+  "1.0.33": [
+   {
+    "ar": "تم إصلاح التوقف عند الفتح ووميض الرسوم المتحركة على الهواتف؛ يفتح التطبيق فورًا مرة أخرى.",
+    "az": "Telefonda açılışda ilişmə və animasiyadakı titrəmə düzəldildi; tətbiq yenə dərhal açılır.",
+    "de": "Hängenbleiben beim Start und Flackern der Animation auf Handys behoben; die App öffnet sich wieder sofort.",
+    "en": "Fixed the opening freeze and animation flicker on phones; the app opens right away again.",
+    "es": "Corregido el bloqueo al abrir y el parpadeo de la animación en teléfonos; la app vuelve a abrirse al instante.",
+    "fr": "Correction du blocage au démarrage et du scintillement de l'animation sur téléphone ; l'app s'ouvre de nouveau immédiatement.",
+    "hi": "फ़ोन पर खुलते समय अटकना और एनिमेशन की झिलमिलाहट ठीक की गई; ऐप फिर से तुरंत खुलता है।",
+    "id": "Macet saat membuka dan kedipan animasi di ponsel diperbaiki; aplikasi kembali langsung terbuka.",
+    "it": "Corretti il blocco all'avvio e lo sfarfallio dell'animazione sui telefoni; l'app si apre di nuovo subito.",
+    "ja": "スマートフォンでの起動時の停止とアニメーションのちらつきを修正しました。アプリはすぐに開きます。",
+    "ko": "휴대폰에서 시작 시 멈춤과 애니메이션 깜박임을 수정했습니다. 앱이 다시 바로 열립니다.",
+    "p": [],
+    "pt": "Corrigidos o travamento na abertura e a cintilação da animação em celulares; o app volta a abrir na hora.",
+    "ru": "Исправлены зависание при запуске и мерцание анимации на телефонах; приложение снова открывается сразу.",
+    "tr": "Telefonda açılışta takılma ve animasyondaki titreme düzeltildi; uygulama yine hemen açılır.",
+    "zh": "修复了手机上启动卡住和动画闪烁的问题；应用重新可以立即打开。"
+   }
+  ],
   "1.0.4": [
    {
     "ar": "عند صدور إصدار جديد يُعلمك التطبيق تلقائيًا ويعرض الميزات الجديدة.",
@@ -2120,5 +2140,5 @@
    }
   ]
  },
- "windows": "1.0.32"
+ "windows": "1.0.33"
 }
