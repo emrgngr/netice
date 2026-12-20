@@ -43,8 +43,17 @@ void main() {
     expect(shown(t), Brightness.dark);
   });
 
+  testWidgets('Ana sayfa: üst menü şeridi koyu, simgeler her temada açık', (t) async {
+    await pumpApp(t, 'light', Brightness.light);
+    expect(SystemChrome.latestStyle?.statusBarIconBrightness, Brightness.light, reason: 'koyu üst şeritte açık simge');
+  });
+
   testWidgets('Sistem: üst çubuk simgeleri temaya uyar', (t) async {
     await pumpApp(t, 'system', Brightness.dark);
+    // Ana sayfanın üstü her temada koyu şerit; temaya uyma iç sayfada denetlenir.
+    Navigator.of(t.element(find.byType(Scaffold).first))
+        .push(MaterialPageRoute<void>(builder: (_) => Scaffold(appBar: AppBar(title: const Text('İç sayfa')))));
+    await t.pumpAndSettle();
     expect(SystemChrome.latestStyle?.statusBarIconBrightness, Brightness.light, reason: 'koyu zeminde açık simge');
     t.platformDispatcher.platformBrightnessTestValue = Brightness.light;
     await t.pumpAndSettle();

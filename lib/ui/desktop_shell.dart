@@ -56,7 +56,10 @@ class DesktopSidebar extends StatelessWidget {
   final List<DesktopNavGroup> groups;
   final List<DesktopNavItem> footer;
   final bool compact;
-  const DesktopSidebar({super.key, required this.groups, this.footer = const [], this.compact = false});
+
+  /// Verilirse logonun hemen altında premium "Tüm menü" düğmesi çıkar.
+  final VoidCallback? onMenu;
+  const DesktopSidebar({super.key, required this.groups, this.footer = const [], this.compact = false, this.onMenu});
 
   static const wideWidth = 264.0;
   static const compactWidth = 92.0;
@@ -105,6 +108,7 @@ class DesktopSidebar extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             _brand(context),
+            if (onMenu != null) _MenuButton(onTap: onMenu!, compact: compact),
             Expanded(
               child: ListView(
                 padding: EdgeInsets.symmetric(horizontal: compact ? 8 : 14),
@@ -186,6 +190,59 @@ class DesktopSidebar extends StatelessWidget {
             ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// Yan menünün en üstündeki "Tüm menü" düğmesi: zümrüt gradyan, beyaz yazı.
+class _MenuButton extends StatelessWidget {
+  final VoidCallback onTap;
+  final bool compact;
+  const _MenuButton({required this.onTap, required this.compact});
+
+  @override
+  Widget build(BuildContext context) {
+    final deco = BoxDecoration(
+      gradient: const LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [Color(0xFF34D399), Color(0xFF059669)]),
+      borderRadius: BorderRadius.circular(18),
+      border: Border.all(color: Colors.white.withValues(alpha: 0.18)),
+      boxShadow: [BoxShadow(color: NColors.emerald.withValues(alpha: 0.35), blurRadius: 18, offset: const Offset(0, 6))],
+    );
+    final child = compact
+        ? const SizedBox(height: 52, child: Center(child: Icon(Icons.apps_rounded, color: Colors.white, size: 26)))
+        : Padding(
+            padding: const EdgeInsetsDirectional.fromSTEB(14, 12, 12, 12),
+            child: Row(children: [
+              Container(
+                width: 34,
+                height: 34,
+                decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.2), borderRadius: BorderRadius.circular(11)),
+                child: const Icon(Icons.apps_rounded, color: Colors.white, size: 21),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(tr('Tüm menü'), style: const TextStyle(color: Colors.white, fontSize: 14.5, fontWeight: FontWeight.w800)),
+                  Text(tr('Her özellik tek yerde'),
+                      maxLines: 1, overflow: TextOverflow.ellipsis,
+                      style: TextStyle(color: Colors.white.withValues(alpha: 0.85), fontSize: 11.5)),
+                ]),
+              ),
+              Icon(Icons.chevron_right_rounded, color: Colors.white.withValues(alpha: 0.9)),
+            ]),
+          );
+    return Padding(
+      padding: EdgeInsets.fromLTRB(compact ? 10 : 16, 10, compact ? 10 : 16, 4),
+      child: Tooltip(
+        message: tr('Tüm menü'),
+        child: Material(
+          type: MaterialType.transparency,
+          child: Ink(
+            decoration: deco,
+            child: InkWell(borderRadius: BorderRadius.circular(18), onTap: onTap, child: child),
+          ),
+        ),
       ),
     );
   }

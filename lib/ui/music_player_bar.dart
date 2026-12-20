@@ -55,7 +55,7 @@ class _MusicOverlayState extends State<MusicOverlay> {
     final phone = area.width < 600;
     final w = collapsed ? 56.0 : (phone ? area.width - 24 : 400.0).clamp(0.0, 420.0);
     final h = collapsed ? 56.0 : (_volume ? 104.0 : 60.0);
-    // Varsayılan: telefonda alt menünün hemen üstü, geniş ekranda sağ alt köşe.
+    // Varsayılan: telefonda alt kenarın (reklam alanının) hemen üstü, geniş ekranda sağ alt köşe.
     final def = phone
         ? Offset(12, area.height - mq.padding.bottom - 96 - h)
         : Offset(area.width - w - 24, area.height - h - 24);
