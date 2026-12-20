@@ -25,12 +25,12 @@ void main() {
     AdService.instance.debugSet(const [], const {}, settings: const AdSettings(promoCard: false));
 
     Future<void> open() async {
-      await tester.tap(find.byType(MenuButton).first);
+      await tester.tap(find.byTooltip('Tüm menü').first);
       await tester.pumpAndSettle();
     }
 
     Future<void> openDesktop() async {
-      await tester.tap(find.text('Tüm menü').first);
+      await tester.tap(find.byTooltip('Tüm menü').first);
       await tester.pumpAndSettle();
     }
 
