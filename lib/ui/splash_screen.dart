@@ -161,11 +161,20 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
     setState(() => _warm = false);
     await SchedulerBinding.instance.endOfFrame;
     if (!mounted) return;
-    _c.forward(from: SplashScreen._resumeAt).whenComplete(() {
-      if (!mounted || _c.value < 1) return;
-      _open();
+    // Bitiş durum dinleyicisiyle yakalanır: melodiye eşitlerken animasyon
+    // yeniden başlatıldığında ilk forward()'ın Future'ı hiç tamamlanmaz; 1.0.32'de
+    // bu yüzden açılış telefonda ana sayfaya geçmiyordu.
+    _c.addStatusListener((st) {
+      if (st == AnimationStatus.completed && mounted) _open();
+    });
+    _c.forward(from: SplashScreen._resumeAt);
+    // Güvenlik: ne olursa olsun açılış en geç süresinin 1,5 sn fazlasında biter.
+    _watchdog = Timer(total * (1 - SplashScreen._resumeAt) + const Duration(milliseconds: 1500), () {
+      if (mounted && !_opened) _open();
     });
   }
+
+  Timer? _watchdog;
 
   static bool _soundStarted = false;
 
@@ -201,7 +210,9 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
     _posSub = p.onPositionChanged.listen((pos) {
       if (!mounted || !_c.isAnimating) return;
       final v = (pos.inMicroseconds / 1e6 + melodyStart) / (total.inMicroseconds / 1e6);
-      if (v < 1 && (v - _c.value).abs() * total.inMilliseconds > 70) _c.forward(from: v);
+      // Yalnız ses öndeyse animasyon ileri alınır. Geri çekilmez: telefonlarda
+      // çalma konumu geç bildirilir, geri çekmek titreme yapıyordu.
+      if (v < 1 && (v - _c.value) * total.inMilliseconds > 70) _c.forward(from: v);
     }, onError: (_) {});
     // Animasyon kaldığı yerden sürüyorsa melodi de o noktadan çalar.
     final ileri = at - melodyStart;
@@ -246,6 +257,7 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
   void dispose() {
     if (!SplashScreen.played && _c.value > 0) SplashScreen._resumeAt = _c.value;
     _posSub?.cancel();
+    _watchdog?.cancel();
     // Hiç çalmadıysa (ör. açılış atlandı) oynatıcı burada bırakılır.
     if (!_melodyPlaying) _player?.dispose();
     _c.dispose();
