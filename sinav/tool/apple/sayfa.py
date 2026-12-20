@@ -12,7 +12,7 @@ python3 tool/apple/sayfa.py <görsel klasörü>
 Metinler tool/magaza/metinler_tr.txt ve metinler_en.txt'den okunur; Apple
 kuralı gereği başka platform adları (Windows vb.) çıkarılır. İncelemeye
 gönderme düğmesine kullanıcı basar. Tekrar çalıştırmak güvenlidir.
-Ortam: BUNDLE (com.netice.sinav), ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_PATH.
+Ortam: BUNDLE (com.netice.sinav), UYG=kolluk (Netice Kolluk, yalnız Türkçe), ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_PATH.
 """
 import glob
 import os
@@ -26,7 +26,9 @@ sys.path.insert(0, os.path.join(os.path.dirname(SINAV), 'tool'))
 from mac_imza import BUNDLE, call, summary  # noqa: E402
 from mac_magaza import upload_shot  # noqa: E402
 
-SITE = 'https://www.neticeoptik.com/sinav'
+KOLLUK = os.environ.get('UYG') == 'kolluk'
+AD = 'Netice Kolluk: Polis, Jandarma' if KOLLUK else 'Netice Sınav'
+SITE = 'https://www.neticeoptik.com/netice-kolluk.html' if KOLLUK else 'https://www.neticeoptik.com/sinav'
 PRIVACY = 'https://www.neticeoptik.com/sinav-gizlilik'
 EDITABLE = ('PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED', 'METADATA_REJECTED', 'INVALID_BINARY')
 REVIEW_NOTE = (
@@ -36,10 +38,26 @@ REVIEW_NOTE = (
     'comment can be reported and removed. Questions are original or come from openly licensed sources (credited in '
     'each question and on the Open sources and licenses page). The app is not affiliated with ÖSYM, the Ministry of '
     'Education or any government agency. In-app purchases are not offered in this version.')
+REVIEW_NOTE_KOLLUK = (
+    'No account or login is required. All data stays on the device. Netice Kolluk is an independent study and '
+    'reference app for law enforcement candidates and personnel in Turkey (legislation, report templates, '
+    'deadline calculator, exam practice). It is NOT affiliated with the police, gendarmerie, coast guard or any '
+    'government agency and uses no official emblems. Legal texts come from publicly available official sources '
+    '(mevzuat.gov.tr) and every topic links to the official text. Community features (duel, live quiz) use a '
+    'nickname only. In-app purchases are not offered in this version.')
 
 
 def read(name):
     return open(os.path.join(SINAV, 'tool', 'magaza', name), encoding='utf-8').read()
+
+
+def texts_kolluk():
+    tr = open(os.path.join(SINAV, 'tool', 'kolluk', 'magaza', 'metinler_tr.txt'), encoding='utf-8').read()
+    desc = re.search(r'Tam açıklama \(4000\):\n(.*?)\n\n═', tr, re.S).group(1)
+    store = tr[tr.index('APP STORE (iPhone'):]
+    field = lambda label: re.search(re.escape(label) + r'.*?:[ \n](.+)', store).group(1).strip()
+    return {'tr': {'subtitle': field('Alt başlık'), 'keywords': field('Anahtar kelimeler'),
+                   'promotionalText': field('Tanıtım metni'), 'description': apple_clean(desc)}}
 
 
 def apple_clean(s):
@@ -78,12 +96,12 @@ def lang(locale):
 def ensure_locales(kind, parent_rel, parent_id, existing):
     """Türkçe ve İngilizce (ABD) yerelleştirme yoksa açar; {locale: id} döner."""
     have = {l['attributes']['locale']: l['id'] for l in existing}
-    for loc in ('tr', 'en-US'):
+    for loc in (('tr',) if KOLLUK else ('tr', 'en-US')):
         if loc in have or any(k.startswith(loc.split('-')[0]) for k in have):
             continue
         attrs = {'locale': loc}
         if kind == 'appInfoLocalizations':
-            attrs['name'] = 'Netice Sınav'
+            attrs['name'] = AD
         r = call('POST', f'/{kind}', {'data': {'type': kind, 'attributes': attrs,
                  'relationships': {parent_rel: {'data': {'type': parent_rel + 's', 'id': parent_id}}}}}, fatal=False)
         if r:
@@ -99,7 +117,7 @@ def app_info(aid, t):
     locs = call('GET', f'/appInfos/{info["id"]}/appInfoLocalizations')['data']
     have = ensure_locales('appInfoLocalizations', 'appInfo', info['id'], locs)
     for loc, lid in have.items():
-        a = {'name': 'Netice Sınav', 'subtitle': t[lang(loc)]['subtitle'], 'privacyPolicyUrl': PRIVACY}
+        a = {'name': AD, 'subtitle': t[lang(loc)]['subtitle'], 'privacyPolicyUrl': PRIVACY}
         r = call('PATCH', f'/appInfoLocalizations/{lid}', {'data': {'type': 'appInfoLocalizations', 'id': lid,
                  'attributes': a}}, fatal=False)
         summary(f'- Uygulama bilgisi {loc}: {"tamam" if r is not None else "HATA"}')
@@ -174,7 +192,7 @@ def fill_version(vid, platform, t, root):
 
 def review(vid):
     """İletişim bilgilerini Netice uygulamasının inceleme bilgilerinden alır."""
-    a = {'demoAccountRequired': False, 'notes': REVIEW_NOTE}
+    a = {'demoAccountRequired': False, 'notes': REVIEW_NOTE_KOLLUK if KOLLUK else REVIEW_NOTE}
     src = call('GET', '/apps?filter[bundleId]=com.netice.netice', fatal=False)
     if src and src.get('data'):
         for v in call('GET', f'/apps/{src["data"][0]["id"]}/appStoreVersions?limit=5')['data']:
@@ -214,11 +232,13 @@ def link_build(aid, vid, platform, want):
 
 def main(root):
     want = re.search(r'^version:\s*([\d.]+)', open(os.path.join(SINAV, 'pubspec.yaml')).read(), re.M).group(1)
+    if KOLLUK:
+        want = open(os.path.join(SINAV, 'tool', 'kolluk', 'surum.txt')).read().strip()
     apps = call('GET', f'/apps?filter[bundleId]={BUNDLE}')['data']
     if not apps:
         sys.exit(f'App Store kaydı yok: {BUNDLE}')
     aid = apps[0]['id']
-    t = texts()
+    t = texts_kolluk() if KOLLUK else texts()
     summary(f'## App Store sayfası ({BUNDLE})')
     app_info(aid, t)
     for platform in ('IOS', 'MAC_OS'):
