@@ -21,7 +21,7 @@ import urllib.request
 
 import jwt
 
-BUNDLE = 'com.netice.netice'
+BUNDLE = os.environ.get('BUNDLE', 'com.netice.netice')  # Netice Sınav/Kolluk: BUNDLE ortam değişkeni
 API = 'https://api.appstoreconnect.apple.com/v1'
 OUT = 'build/imza'
 STATE = os.path.join(OUT, 'durum.json')

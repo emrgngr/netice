@@ -28,6 +28,10 @@
 	<string>MainMenu</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.education</string>
 	<key>NSMicrophoneUsageDescription</key>
 	<string>Sesle tutanak: anlattığınızı yazıya çevirmek için mikrofon kullanılır. Ses kaydedilmez.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>
