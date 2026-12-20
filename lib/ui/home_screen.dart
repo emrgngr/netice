@@ -1,4 +1,3 @@
-import 'dart:ui' show ImageFilter;
 
 import 'package:flutter/services.dart';
 import 'package:flutter/foundation.dart' show defaultTargetPlatform;
@@ -53,6 +52,7 @@ import 'ad_slot.dart';
 import 'sample_reports_screen.dart';
 import 'music_screen.dart';
 import 'app_menu.dart';
+import 'top_menu.dart';
 import 'search_ui.dart';
 import 'sheet.dart';
 import 'brand_mark.dart';
@@ -229,8 +229,8 @@ class _HomeScreenState extends State<HomeScreen> {
             DesktopNavItem(section: Section.music, onTap: () => push(const MusicScreen())),
           ]),
         ],
-        // Her şey tek yerde: aramadaki özelliklerin gruplu listesi.
-        footer: [DesktopNavItem(section: Section.menu, onTap: () => AppMenuDrawer.open(context, onTab: go))],
+        // Her şey tek yerde: aramadaki özelliklerin gruplu listesi; en üstte.
+        onMenu: () => AppMenuDrawer.open(context, onTab: go),
       );
       // Masaüstü kısayolları: Ctrl+F arama, Ctrl+N yeni sınav, Ctrl+K şube karşılaştırması.
       return _backScope(CallbackShortcuts(
@@ -259,14 +259,18 @@ class _HomeScreenState extends State<HomeScreen> {
         ),
       ));
     }
+    // Menü üstte (2026-12-20): sekmeler ve tüm menü koyu premium şeritte;
+    // altta yalnız reklam alanı kalır.
     return _backScope(Scaffold(
-      body: Watermark(child: body),
-      bottomNavigationBar: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          AdSlot.banner(page, padding: const EdgeInsets.fromLTRB(14, 6, 14, 6)),
-          _Dock(tabs: tabs, index: tab, onSelect: _go),
-        ],
+      body: Column(children: [
+        TopMenuBar(tabs: tabs, index: tab, onSelect: _go),
+        Expanded(
+          child: MediaQuery.removePadding(context: context, removeTop: true, child: Watermark(child: body)),
+        ),
+      ]),
+      bottomNavigationBar: SafeArea(
+        top: false,
+        child: AdSlot.banner(page, padding: const EdgeInsets.fromLTRB(14, 6, 14, 6)),
       ),
     ));
   }
@@ -1548,16 +1552,10 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
               ),
             ),
           ] else ...[
-            // Sol üstte tüm menü, yanında her zaman açık arama kutusu.
+            // Tüm menü üst şeritte; burada her zaman açık arama kutusu.
             SliverPadding(
-              padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
-              sliver: SliverToBoxAdapter(
-                child: Row(children: [
-                  MenuButton(onTab: (i) => homeGoTab(context, i)),
-                  const SizedBox(width: 10),
-                  Expanded(child: SearchBox(onTab: (i) => homeGoTab(context, i))),
-                ]),
-              ),
+              padding: const EdgeInsets.fromLTRB(16, 14, 16, 0),
+              sliver: SliverToBoxAdapter(child: SearchBox(onTab: (i) => homeGoTab(context, i))),
             ),
             SliverPadding(
               padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
@@ -2086,163 +2084,6 @@ class _ThemeToggle extends StatelessWidget {
       tooltip: tip,
       onPressed: toggle,
       icon: icon,
-    );
-  }
-}
-
-/// Alt menü: yüzen cam görünümlü şerit. Seçili sekmenin arkasında kayan
-/// zümrüt bir hap durur; tüm sekmelerin adı her zaman görünür.
-class _Dock extends StatelessWidget {
-  final List<(IconData, IconData, String)> tabs;
-  final int index;
-  final ValueChanged<int> onSelect;
-  const _Dock({required this.tabs, required this.index, required this.onSelect});
-
-  static const _dur = Duration(milliseconds: 320);
-  static const _curve = Curves.easeOutBack;
-
-  @override
-  Widget build(BuildContext context) {
-    final t = Theme.of(context);
-    final dark = t.brightness == Brightness.dark;
-    final muted = t.colorScheme.onSurface.withValues(alpha: dark ? 0.62 : 0.5);
-    final active = dark ? const Color(0xFF6EE7B7) : const Color(0xFF047857);
-    final scale = MediaQuery.textScalerOf(context).clamp(maxScaleFactor: 1.15);
-    return SafeArea(
-      minimum: const EdgeInsets.only(bottom: 10),
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(12, 0, 12, 0),
-        child: DecoratedBox(
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(30),
-            boxShadow: [
-              BoxShadow(
-                color: NColors.ink.withValues(alpha: dark ? 0.55 : 0.16),
-                blurRadius: 30,
-                offset: const Offset(0, 12),
-              ),
-              BoxShadow(color: NColors.emerald.withValues(alpha: dark ? 0.10 : 0.06), blurRadius: 40, spreadRadius: -8),
-            ],
-          ),
-          child: ClipRRect(
-            borderRadius: BorderRadius.circular(30),
-            child: BackdropFilter(
-              filter: ImageFilter.blur(sigmaX: 18, sigmaY: 18),
-              child: Container(
-                height: 74,
-                padding: const EdgeInsets.symmetric(horizontal: 6),
-                decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(30),
-                  gradient: LinearGradient(
-                    begin: Alignment.topCenter,
-                    end: Alignment.bottomCenter,
-                    colors: dark
-                        ? [NDesign.current.containerDark.withValues(alpha: 0.94), NDesign.current.surfaceDark.withValues(alpha: 0.94)]
-                        : [Colors.white.withValues(alpha: 0.96), const Color(0xFFF7F8FB).withValues(alpha: 0.94)],
-                  ),
-                  border: Border.all(
-                    color: dark ? Colors.white.withValues(alpha: 0.08) : NColors.ink.withValues(alpha: 0.07),
-                  ),
-                ),
-                child: LayoutBuilder(
-                  builder: (context, c) {
-                    final w = c.maxWidth / tabs.length;
-                    const pillW = 52.0, pillH = 32.0;
-                    return Stack(
-                      children: [
-                        // Kayan zümrüt hap.
-                        AnimatedPositioned(
-                          duration: _dur,
-                          curve: _curve,
-                          left: w * index + (w - pillW) / 2,
-                          top: 9,
-                          width: pillW,
-                          height: pillH,
-                          child: DecoratedBox(
-                            decoration: BoxDecoration(
-                              gradient: emeraldGradient,
-                              borderRadius: BorderRadius.circular(16),
-                              boxShadow: [
-                                BoxShadow(
-                                  color: NColors.emerald.withValues(alpha: dark ? 0.45 : 0.38),
-                                  blurRadius: 14,
-                                  offset: const Offset(0, 4),
-                                ),
-                              ],
-                            ),
-                          ),
-                        ),
-                        Row(
-                          children: [
-                            for (final (i, (icon, sel, label)) in tabs.indexed)
-                              Expanded(
-                                child: Semantics(
-                                  button: true,
-                                  selected: i == index,
-                                  label: label,
-                                  excludeSemantics: true,
-                                  child: InkWell(
-                                    borderRadius: BorderRadius.circular(22),
-                                    splashColor: NColors.emerald.withValues(alpha: 0.12),
-                                    highlightColor: Colors.transparent,
-                                    onTap: () {
-                                      HapticFeedback.selectionClick();
-                                      onSelect(i);
-                                    },
-                                    child: Column(
-                                      mainAxisAlignment: MainAxisAlignment.start,
-                                      children: [
-                                        const SizedBox(height: 9),
-                                        SizedBox(
-                                          height: pillH,
-                                          child: Center(
-                                            child: AnimatedScale(
-                                              duration: _dur,
-                                              curve: _curve,
-                                              scale: i == index ? 1.08 : 1,
-                                              child: Icon(
-                                                i == index ? sel : icon,
-                                                size: 23,
-                                                color: i == index ? NColors.onGreen : muted,
-                                              ),
-                                            ),
-                                          ),
-                                        ),
-                                        const SizedBox(height: 5),
-                                        Padding(
-                                          padding: const EdgeInsets.symmetric(horizontal: 2),
-                                          child: FittedBox(
-                                            fit: BoxFit.scaleDown,
-                                            child: AnimatedDefaultTextStyle(
-                                              duration: _dur,
-                                              style: TextStyle(
-                                                fontFamily: t.textTheme.labelSmall?.fontFamily,
-                                                fontSize: 11.5,
-                                                height: 1.1,
-                                                letterSpacing: 0.1,
-                                                fontWeight: i == index ? FontWeight.w800 : FontWeight.w600,
-                                                color: i == index ? active : muted,
-                                              ),
-                                              child: Text(label, maxLines: 1, softWrap: false, textScaler: scale),
-                                            ),
-                                          ),
-                                        ),
-                                      ],
-                                    ),
-                                  ),
-                                ),
-                              ),
-                          ],
-                        ),
-                      ],
-                    );
-                  },
-                ),
-              ),
-            ),
-          ),
-        ),
-      ),
     );
   }
 }
