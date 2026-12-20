@@ -43,16 +43,16 @@ void main() {
     await tester.enterText(find.byType(TextField).first, 'ifade alma');
     await tester.pump(const Duration(milliseconds: 200));
     await tester.pumpAndSettle();
-    // ignore: avoid_print
-    print('ekran: ${find.byType(Text).evaluate().map((e) => (e.widget as Text).data ?? '').where((x) => x.isNotEmpty).take(40).join(' | ')}');
+    // Panel öneri ve hızlı cevabın altında: liste tembel kurulur, görünene kadar kaydır.
+    final liste = find.descendant(of: find.byType(SearchScreen), matching: find.byType(Scrollable)).first;
+    await tester.scrollUntilVisible(find.byKey(const ValueKey('arama-mevzuat-kutuphane')), 300, scrollable: liste);
+    await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('arama-mevzuat'), skipOffstage: false), findsOneWidget);
     final r = k.ara('ifade alma');
     final metin = {for (final i in r.isabetler) i.madde.mevzuat}.length;
     // ignore: avoid_print
     print('"ifade alma": $metin metin, ${r.isabetler.length} madde');
     expect(metin, greaterThan(3));
-    await tester.ensureVisible(find.byKey(const ValueKey('arama-mevzuat-kutuphane'), skipOffstage: false));
-    await tester.pumpAndSettle();
     expect(find.textContaining('$metin metinde ${r.isabetler.length} madde', findRichText: true), findsOneWidget);
     expect(find.textContaining('Kolluk kütüphanesi › ', skipOffstage: false), findsWidgets);
     // Bütün metinler gösterilebilir.
