@@ -20,7 +20,7 @@ import 'pro.dart';
 ///   ("Sınav sürümünü duyur" iş akışı yazar); internet yoksa sessizce atlanır.
 
 /// Uygulamanın sürümü: pubspec.yaml'daki `version` ile aynı tutulur.
-const appVersion = '1.0.11';
+const appVersion = '1.0.12';
 
 /// Mağaza ve indirme sayfaları.
 const playStoreUrl = 'https://play.google.com/store/apps/details?id=${AppFlavor.storeId}';
@@ -56,6 +56,9 @@ String get currentPlatform => kIsWeb
 /// Yeni sürüm çıkarken buraya en üste bir giriş eklenir ve [appVersion] ile
 /// pubspec.yaml'daki sürüm birlikte artırılır. Metinler Türkçe yazılır, tr() ile çevrilir.
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.12', [
+        ReleaseItem(tr('Kolluk kütüphanesi telefonda açılmıyordu, düzeltildi.')),
+      ]),
       ReleaseNote('1.0.11', [
         ReleaseItem(tr('Bilgisayarda program penceresi açılışta hemen görünür.')),
         ReleaseItem(tr('Küçük düzeltmeler.')),
