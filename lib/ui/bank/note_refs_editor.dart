@@ -32,7 +32,7 @@ class RefsEditor extends StatelessWidget {
         decoration: InputDecoration(labelText: tr('Atıf biçimi'), prefixIcon: const Icon(Icons.format_quote_rounded)),
         items: [
           for (final s in CitationStyle.values)
-            DropdownMenuItem(value: s, child: FitText('${s.label} · ${s.hint}')),
+            DropdownMenuItem(value: s, child: FitText('${s.label} · ${s.hint}', maxLines: 1)),
         ],
         onChanged: (s) => s == null ? null : onChanged(refs, s),
       ),

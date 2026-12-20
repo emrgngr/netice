@@ -158,8 +158,8 @@ class CommunityScreen extends StatelessWidget {
                 child: SCard(
                   onTap: () => _push(context, it.$4),
                   padding: const EdgeInsets.all(14),
-                  child: SizedBox(
-                    height: 132,
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(minHeight: 132),
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                       Container(
                         width: 42,
@@ -167,8 +167,8 @@ class CommunityScreen extends StatelessWidget {
                         decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(13)),
                         child: Icon(it.$1, color: c.accInk),
                       ),
-                      const Spacer(),
-                      Text(it.$2, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15, height: 1.2)),
+                      const SizedBox(height: 10),
+                      FitText(it.$2, maxLines: 2, minScale: 0.75, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15, height: 1.2)),
                       const SizedBox(height: 2),
                       Text(it.$3, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.3)),
                     ]),

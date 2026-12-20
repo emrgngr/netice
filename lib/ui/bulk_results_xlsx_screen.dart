@@ -453,7 +453,7 @@ class _BulkResultsXlsxScreenState extends State<BulkResultsXlsxScreen> {
               isDense: true,
             ),
             items: [
-              for (final (i, f) in files.indexed.take(500)) DropdownMenuItem(value: i, child: FitText(f.path)),
+              for (final (i, f) in files.indexed.take(500)) DropdownMenuItem(value: i, child: FitText(f.path, maxLines: 1)),
             ],
             onChanged: (v) => setState(() {
               _file = v ?? 0;

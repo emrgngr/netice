@@ -237,7 +237,7 @@ class _SchoolScreenState extends State<SchoolScreen> {
             decoration: InputDecoration(labelText: tr('Kurum türü'), prefixIcon: const Icon(Icons.category_outlined)),
             items: [
               for (final k in InstitutionType.values)
-                DropdownMenuItem(value: k, child: FitText(k.label)),
+                DropdownMenuItem(value: k, child: FitText(k.label, maxLines: 1)),
             ],
             onChanged: (v) => setState(() {
               _type = v ?? _type;
@@ -266,7 +266,7 @@ class _SchoolScreenState extends State<SchoolScreen> {
             ),
             items: [
               for (final ts in TitleSystem.all)
-                DropdownMenuItem(value: ts.code, child: FitText(ts.countryName)),
+                DropdownMenuItem(value: ts.code, child: FitText(ts.countryName, maxLines: 1)),
             ],
             onChanged: (v) => setState(() => _system = v ?? _system),
           ),

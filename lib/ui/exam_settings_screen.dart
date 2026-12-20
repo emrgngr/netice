@@ -465,9 +465,9 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
                       initialValue: StoreScope.of(context).templateById(_template)?.id,
                       decoration: InputDecoration(labelText: tr('Öğrencilerin dolduracağı form')),
                       items: [
-                        DropdownMenuItem(value: null, child: FitText(tr('Netice formu (önerilen)'))),
+                        DropdownMenuItem(value: null, child: FitText(tr('Netice formu (önerilen)'), maxLines: 1)),
                         for (final tp in StoreScope.of(context).templates)
-                          DropdownMenuItem(value: tp.id, child: FitText(tp.name)),
+                          DropdownMenuItem(value: tp.id, child: FitText(tp.name, maxLines: 1)),
                       ],
                       onChanged: (v) => setState(() => _template = v),
                     ),

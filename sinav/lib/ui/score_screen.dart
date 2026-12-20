@@ -92,7 +92,7 @@ class _ScoreScreenState extends State<ScoreScreen> {
         initialValue: calc.id,
         isExpanded: true,
         decoration: InputDecoration(labelText: tr('Sınav'), border: const OutlineInputBorder()),
-        items: [for (final x in Scores.all) DropdownMenuItem(value: x.id, child: FitText(tr(x.name)))],
+        items: [for (final x in Scores.all) DropdownMenuItem(value: x.id, child: FitText(tr(x.name), maxLines: 1))],
         onChanged: (v) => setState(() => _setCalc(Scores.all.firstWhere((x) => x.id == v))),
       );
 

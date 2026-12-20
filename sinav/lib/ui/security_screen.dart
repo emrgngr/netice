@@ -95,7 +95,7 @@ class SecurityScreen extends StatelessWidget {
         Wrap(spacing: 8, runSpacing: 8, children: [
           for (final e in secExams)
             ChoiceChip(
-              label: Text(e.name, softWrap: true, maxLines: 3, overflow: TextOverflow.visible),
+              label: FitText(e.name, maxLines: 1, minScale: 0.65),
               selected: p.activeExam == e.id,
               showCheckmark: false,
               selectedColor: c.btn,
@@ -187,8 +187,9 @@ class _HubCard extends StatelessWidget {
     return SCard(
       onTap: onTap,
       padding: const EdgeInsets.all(14),
-      child: SizedBox(
-        height: 124,
+      child: ConstrainedBox(
+        // En az 124 yükseklik; uzun açıklamada kart uzar, yazı kesilmez.
+        constraints: const BoxConstraints(minHeight: 124),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Container(
             width: 42,
@@ -196,8 +197,8 @@ class _HubCard extends StatelessWidget {
             decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(13)),
             child: Icon(icon, color: c.accInk),
           ),
-          const Spacer(),
-          Text(title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15)),
+          const SizedBox(height: 10),
+          FitText(title, maxLines: 2, minScale: 0.75, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15)),
           const SizedBox(height: 2),
           Text(text, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.3)),
         ]),
