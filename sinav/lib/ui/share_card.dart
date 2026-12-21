@@ -165,14 +165,14 @@ class _Card extends StatelessWidget {
   Widget build(BuildContext context) {
     const c = _night;
     return Theme(
-      data: buildTheme(c, font: p.font),
+      data: buildTheme(c, font: p.fontFamily),
       child: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(colors: [Color(0xFF0B1636), Color(0xFF08102A), Color(0xFF0D3B3A)], begin: Alignment.topLeft, end: Alignment.bottomRight),
         ),
         padding: const EdgeInsets.fromLTRB(26, 34, 26, 26),
         child: DefaultTextStyle(
-          style: TextStyle(fontFamily: p.font, color: Colors.white, fontFamilyFallback: const ['Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji']),
+          style: TextStyle(fontFamily: p.fontFamily, color: Colors.white, fontFamilyFallback: const ['Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji']),
           child: Builder(builder: (context) {
             return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               const BrandLockup(height: 34),

@@ -9,6 +9,8 @@ import 'package:path_provider/path_provider.dart';
 import 'badges.dart';
 import 'content.dart';
 import 'flavor.dart';
+import 'font_downloads.dart';
+import 'fonts.dart';
 import 'official_calendar.dart';
 import 'hap_calisma.dart';
 import 'home_widget.dart';
@@ -442,6 +444,9 @@ class Progress extends ChangeNotifier {
     font = v;
     _changed();
   }
+
+  /// Seçili yazı tipinin Flutter ailesi (kütüphaneden indirilenler "GF Ad").
+  String get fontFamily => AppFonts.family(font);
 
   void setLineHeight(double v) {
     lineHeight = v.clamp(1.2, 2.0);
@@ -904,6 +909,15 @@ class Progress extends ChangeNotifier {
         if (await f.exists()) fromJson(jsonDecode(await f.readAsString()) as Map);
       } catch (e) {
         debugPrint('Netice Sınav verisi okunamadı: $e');
+      }
+      // Kütüphaneden indirilmiş yazı tipi seçiliyse açılışta yüklenir; dosyası
+      // silinmişse varsayılana dönülür.
+      if (font.startsWith('g:')) {
+        try {
+          if (!await FontDownloads.register(AppFonts.of(font))) font = AppFonts.defaultKey;
+        } catch (_) {
+          font = AppFonts.defaultKey;
+        }
       }
     }
     loaded = true;
