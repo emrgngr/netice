@@ -1,7 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../core/font_downloads.dart';
+import '../core/fonts.dart';
 import '../core/progress.dart';
 import '../l10n/l10n.dart';
+import 'font_library_screen.dart' show openFontLibrary;
 import 'scope.dart';
 import 'theme.dart';
 import 'tools_screen.dart' show ReadingSettingsScreen;
@@ -93,16 +96,22 @@ Future<void> yaziAyariAc(BuildContext context) => showModalBottomSheet<void>(
               SizedBox(
                 height: 44,
                 child: ListView(scrollDirection: Axis.horizontal, children: [
-                  // Seçili yazı tipi başta görünsün.
-                  for (final f in [...ReadingSettingsScreen.fonts.where((f) => f.$1 == p.font), ...ReadingSettingsScreen.fonts.where((f) => f.$1 != p.font)])
+                  // Seçili yazı tipi başta görünsün (kütüphaneden seçilen dahil).
+                  for (final f in [AppFonts.of(p.font), ...AppFonts.bundled.where((f) => f.key != AppFonts.of(p.font).key)])
                     Padding(
                       padding: const EdgeInsets.only(right: 8),
                       child: ChoiceChip(
-                        label: Text(f.$2, style: TextStyle(fontFamily: f.$1)),
-                        selected: p.font == f.$1,
-                        onSelected: (_) => p.setFont(f.$1),
+                        label: Text(f.name, style: TextStyle(fontFamily: FontDownloads.isRegistered(f) ? f.family : null)),
+                        selected: p.font == f.key,
+                        onSelected: (_) => p.setFont(f.key),
                       ),
                     ),
+                  ActionChip(
+                    key: const ValueKey('yazi-kutuphane'),
+                    avatar: const Icon(Icons.font_download_outlined, size: 18),
+                    label: Text(tr('Daha fazla: kütüphane')),
+                    onPressed: () => openFontLibrary(ctx, p.font, p.setFont),
+                  ),
                 ]),
               ),
               const SizedBox(height: 10),

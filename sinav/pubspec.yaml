@@ -55,6 +55,7 @@ flutter:
     - assets/kolluk_duyuru/
     - assets/kolluk_kutuphane/
     - assets/diger_siteler/
+    - assets/fonts/google_fonts.txt
   fonts:
     - family: PlusJakartaSans
       fonts:
@@ -248,6 +249,162 @@ flutter:
       fonts:
         - asset: assets/fonts/extra/CourierPrime-Regular.ttf
         - asset: assets/fonts/extra/CourierPrime-Bold.ttf
+          weight: 700
+    # Netice ile aynı geniş yazı tipi yelpazesi (Okuma ve ses › Yazı tipi); daha fazlası kütüphaneden indirilir.
+    - family: OpenSans
+      fonts:
+        - asset: assets/fonts/extra/OpenSans-Regular.ttf
+        - asset: assets/fonts/extra/OpenSans-Bold.ttf
+          weight: 700
+    - family: NotoSansUI
+      fonts:
+        - asset: assets/pdf_fonts/NotoSans-Regular.ttf
+        - asset: assets/pdf_fonts/NotoSans-Bold.ttf
+          weight: 700
+    - family: ArialBenzeri
+      fonts:
+        - asset: assets/fonts/extra/LiberationSans-Regular.ttf
+        - asset: assets/fonts/extra/LiberationSans-Bold.ttf
+          weight: 700
+    - family: TimesBenzeri
+      fonts:
+        - asset: assets/fonts/extra/LiberationSerif-Regular.ttf
+        - asset: assets/fonts/extra/LiberationSerif-Bold.ttf
+          weight: 700
+    - family: Lora
+      fonts:
+        - asset: assets/fonts/extra/Lora-Regular.ttf
+        - asset: assets/fonts/extra/Lora-Bold.ttf
+          weight: 700
+    - family: AbrilFatface
+      fonts:
+        - asset: assets/fonts/extra/AbrilFatface-Regular.ttf
+        - asset: assets/fonts/extra/AbrilFatface-Bold.ttf
+          weight: 700
+    - family: AmaticSC
+      fonts:
+        - asset: assets/fonts/extra/AmaticSC-Regular.ttf
+        - asset: assets/fonts/extra/AmaticSC-Bold.ttf
+          weight: 700
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/extra/Amiri-Regular.ttf
+        - asset: assets/fonts/extra/Amiri-Bold.ttf
+          weight: 700
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/extra/Cairo-Regular.ttf
+        - asset: assets/fonts/extra/Cairo-Bold.ttf
+          weight: 700
+    - family: Caveat
+      fonts:
+        - asset: assets/fonts/extra/Caveat-Regular.ttf
+        - asset: assets/fonts/extra/Caveat-Bold.ttf
+          weight: 700
+    - family: Cinzel
+      fonts:
+        - asset: assets/fonts/extra/Cinzel-Regular.ttf
+        - asset: assets/fonts/extra/Cinzel-Bold.ttf
+          weight: 700
+    - family: DancingScript
+      fonts:
+        - asset: assets/fonts/extra/DancingScript-Regular.ttf
+        - asset: assets/fonts/extra/DancingScript-Bold.ttf
+          weight: 700
+    - family: Exo2
+      fonts:
+        - asset: assets/fonts/extra/Exo2-Regular.ttf
+        - asset: assets/fonts/extra/Exo2-Bold.ttf
+          weight: 700
+    - family: IBMPlexMono
+      fonts:
+        - asset: assets/fonts/extra/IBMPlexMono-Regular.ttf
+        - asset: assets/fonts/extra/IBMPlexMono-Bold.ttf
+          weight: 700
+    - family: Itim
+      fonts:
+        - asset: assets/fonts/extra/Itim-Regular.ttf
+        - asset: assets/fonts/extra/Itim-Bold.ttf
+          weight: 700
+    - family: JosefinSans
+      fonts:
+        - asset: assets/fonts/extra/JosefinSans-Regular.ttf
+        - asset: assets/fonts/extra/JosefinSans-Bold.ttf
+          weight: 700
+    - family: Kalam
+      fonts:
+        - asset: assets/fonts/extra/Kalam-Regular.ttf
+        - asset: assets/fonts/extra/Kalam-Bold.ttf
+          weight: 700
+    - family: KaushanScript
+      fonts:
+        - asset: assets/fonts/extra/KaushanScript-Regular.ttf
+        - asset: assets/fonts/extra/KaushanScript-Bold.ttf
+          weight: 700
+    - family: Lobster
+      fonts:
+        - asset: assets/fonts/extra/Lobster-Regular.ttf
+        - asset: assets/fonts/extra/Lobster-Bold.ttf
+          weight: 700
+    - family: Mali
+      fonts:
+        - asset: assets/fonts/extra/Mali-Regular.ttf
+        - asset: assets/fonts/extra/Mali-Bold.ttf
+          weight: 700
+    - family: Mukta
+      fonts:
+        - asset: assets/fonts/extra/Mukta-Regular.ttf
+        - asset: assets/fonts/extra/Mukta-Bold.ttf
+          weight: 700
+    - family: NotoKufiArabic
+      fonts:
+        - asset: assets/fonts/extra/NotoKufiArabic-Regular.ttf
+        - asset: assets/fonts/extra/NotoKufiArabic-Bold.ttf
+          weight: 700
+    - family: NotoNaskhArabic
+      fonts:
+        - asset: assets/fonts/extra/NotoNaskhArabic-Regular.ttf
+        - asset: assets/fonts/extra/NotoNaskhArabic-Bold.ttf
+          weight: 700
+    - family: Oswald
+      fonts:
+        - asset: assets/fonts/extra/Oswald-Regular.ttf
+        - asset: assets/fonts/extra/Oswald-Bold.ttf
+          weight: 700
+    - family: Pacifico
+      fonts:
+        - asset: assets/fonts/extra/Pacifico-Regular.ttf
+        - asset: assets/fonts/extra/Pacifico-Bold.ttf
+          weight: 700
+    - family: PlayfairDisplay
+      fonts:
+        - asset: assets/fonts/extra/PlayfairDisplay-Regular.ttf
+        - asset: assets/fonts/extra/PlayfairDisplay-Bold.ttf
+          weight: 700
+    - family: ReemKufi
+      fonts:
+        - asset: assets/fonts/extra/ReemKufi-Regular.ttf
+        - asset: assets/fonts/extra/ReemKufi-Bold.ttf
+          weight: 700
+    - family: Righteous
+      fonts:
+        - asset: assets/fonts/extra/Righteous-Regular.ttf
+        - asset: assets/fonts/extra/Righteous-Bold.ttf
+          weight: 700
+    - family: SourceCodePro
+      fonts:
+        - asset: assets/fonts/extra/SourceCodePro-Regular.ttf
+        - asset: assets/fonts/extra/SourceCodePro-Bold.ttf
+          weight: 700
+    - family: SpaceMono
+      fonts:
+        - asset: assets/fonts/extra/SpaceMono-Regular.ttf
+        - asset: assets/fonts/extra/SpaceMono-Bold.ttf
+          weight: 700
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/extra/Tajawal-Regular.ttf
+        - asset: assets/fonts/extra/Tajawal-Bold.ttf
           weight: 700
     # Açılış ekranındaki büyük "SINAV" yazısı.
     - family: Anton

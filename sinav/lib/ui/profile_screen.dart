@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import '../core/fonts.dart';
 import '../core/flavor.dart';
 import '../core/kolluk_rehber.dart' show varsayilanRol;
 import '../core/kolluk_tutanak.dart' show kollukGorevliSatiri;
@@ -184,7 +185,7 @@ class ProfileScreen extends StatelessWidget {
         _Setting(
           icon: Icons.text_fields_rounded,
           title: tr('Okuma ve ses'),
-          value: ReadingSettingsScreen.fonts.firstWhere((f) => f.$1 == p.font, orElse: () => ReadingSettingsScreen.fonts.first).$2,
+          value: AppFonts.of(p.font).name,
           onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ReadingSettingsScreen())),
         ),
         _Setting(

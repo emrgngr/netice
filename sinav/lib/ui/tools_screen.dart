@@ -1,14 +1,18 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../core/flavor.dart';
+import '../core/font_downloads.dart';
+import '../core/fonts.dart';
 
 import '../core/content.dart';
 import '../core/mevzuat.dart';
 import '../core/models.dart';
+import '../core/progress.dart';
 import '../core/vocab.dart';
 import 'ai_screens.dart';
 import 'solve_screen.dart';
 import 'calendar_screen.dart';
+import 'font_library_screen.dart' show openFontLibrary;
 import 'community_screens.dart';
 import 'guide_screens.dart';
 import 'mevzuat_screen.dart';
@@ -146,58 +150,26 @@ class _ToolCard extends StatelessWidget {
 class ReadingSettingsScreen extends StatelessWidget {
   const ReadingSettingsScreen({super.key});
 
-  /// Yazı tipi grupları: (başlık, [(aile, görünen ad, açıklama)]).
-  static const fontGroups = [
-    ('Okuma kolaylığı', [
-      ('PlusJakartaSans', 'Plus Jakarta Sans', 'Varsayılan'),
-      ('AtkinsonHyperlegible', 'Atkinson Hyperlegible', 'Az gören okurlar için, harfler kolay ayırt edilir'),
-      ('Lexend', 'Lexend', 'Akıcı okuma için geniş aralıklı'),
-      ('Andika', 'Andika', 'Disleksi dostu, sade harf biçimleri'),
-    ]),
-    ('Modern', [
-      ('Inter', 'Inter', 'Ekranda net, çok kullanılan'),
-      ('Roboto', 'Roboto', 'Android\'in tanıdık yazısı'),
-      ('Lato', 'Lato', 'Sıcak ve dengeli'),
-      ('Nunito', 'Nunito', 'Yumuşak köşeli'),
-      ('Montserrat', 'Montserrat', 'Geniş ve güçlü'),
-      ('Poppins', 'Poppins', 'Geometrik, ferah'),
-      ('Manrope', 'Manrope', 'Sade ve modern'),
-      ('Mulish', 'Mulish', 'İnce ve okunaklı'),
-      ('WorkSans', 'Work Sans', 'Uzun metinde rahat'),
-      ('PTSans', 'PT Sans', 'Resmî belgelerde rahat okunur'),
-      ('IBMPlexSans', 'IBM Plex Sans', 'Teknik ve düzenli'),
-      ('DMSans', 'DM Sans', 'Kompakt ve temiz'),
-      ('Figtree', 'Figtree', 'Dostça ve açık'),
-      ('Raleway', 'Raleway', 'Zarif başlıklar'),
-      ('TitilliumWeb', 'Titillium Web', 'Dar, çok metin sığar'),
-      ('Barlow', 'Barlow', 'Hafif yuvarlak, dar'),
-      ('Hind', 'Hind', 'Sade ve düz'),
-    ]),
-    ('Yuvarlak', [
-      ('Quicksand', 'Quicksand', 'Yuvarlak uçlu'),
-      ('VarelaRound', 'Varela Round', 'Yumuşak ve sakin'),
-      ('Comfortaa', 'Comfortaa', 'Yuvarlak, geniş'),
-    ]),
-    ('Klasik (tırnaklı)', [
-      ('NotoSerif', 'Noto Serif', 'Kitap gibi, her harfi var'),
-      ('Literata', 'Literata', 'E-kitap okuma yazısı'),
-      ('PTSerif', 'PT Serif', 'Mevzuat ve resmî metin havası'),
-      ('LibreBaskerville', 'Libre Baskerville', 'Klasik kitap yazısı'),
-      ('Bitter', 'Bitter', 'Ekran için tırnaklı'),
-      ('RobotoSlab', 'Roboto Slab', 'Kalın tırnaklı, net'),
-      ('ZillaSlab', 'Zilla Slab', 'Gazete havası'),
-      ('CrimsonPro', 'Crimson Pro', 'Zarif, ince'),
-      ('Alegreya', 'Alegreya', 'Edebî metinler için'),
-    ]),
-    ('El yazısı ve eşit aralıklı', [
-      ('PatrickHand', 'Patrick Hand', 'El yazısı, not havası'),
-      ('RobotoMono', 'Roboto Mono', 'Eşit aralıklı'),
-      ('JetBrainsMono', 'JetBrains Mono', 'Eşit aralıklı, net'),
-      ('CourierPrime', 'Courier Prime', 'Daktilo yazısı'),
-    ]),
-  ];
+  /// Uygulamayla gelen yazı tipleri, gruplarıyla (Netice ile aynı geniş yelpaze;
+  /// 1.750'yi aşkın yazı tipi daha kütüphaneden indirilir).
+  static List<(FontCat, List<SFont>)> get fontGroups => [
+        for (final g in FontCat.values)
+          if (AppFonts.bundled.any((f) => f.cat == g)) (g, [for (final f in AppFonts.bundled) if (f.cat == g) f]),
+      ];
 
-  static final fonts = [for (final g in fontGroups) ...g.$2];
+  static Widget _fontTile(BuildContext context, SFont f, Progress p) {
+    final c = context.c;
+    // Kütüphaneden gelen yazı tipi henüz yüklenmediyse varsayılan yazıyla görünür.
+    final fam = FontDownloads.isRegistered(f) ? f.family : null;
+    return ChoiceTile(
+      key: ValueKey('font-${f.key}'),
+      selected: p.font == f.key,
+      onTap: () => p.setFont(f.key),
+      title: Text(f.name, style: TextStyle(fontFamily: fam, fontWeight: FontWeight.w700, fontSize: 16, color: c.ink)),
+      subtitle: Text('${fontSample()} · Iı lI1 0O · ${f.online ? tr('Kütüphaneden') : tr(f.hint)}',
+          style: TextStyle(fontFamily: fam, color: c.sub, fontSize: 12.5)),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -209,21 +181,17 @@ class ReadingSettingsScreen extends StatelessWidget {
         SectionTitle(tr('Yazı boyutu (punto)')),
         const YaziBoyutuAyari(),
         SectionTitle(tr('Yazı tipi')),
+        _FontLibraryCard(selected: p.font, onSelected: p.setFont),
+        if (AppFonts.of(p.font).online) ...[
+          const SizedBox(height: 10),
+          TileGrid(phone: 2, wide: 4, minTile: 150, children: [_fontTile(context, AppFonts.of(p.font), p)]),
+        ],
         for (final g in fontGroups) ...[
           Padding(
             padding: const EdgeInsets.only(top: 10, bottom: 6),
-            child: Text(tr(g.$1), style: TextStyle(fontWeight: FontWeight.w800, fontSize: 13.5, color: c.accInk)),
+            child: Text(g.$1.label, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 13.5, color: c.accInk)),
           ),
-          TileGrid(phone: 2, wide: 4, minTile: 150, children: [
-            for (final f in g.$2)
-              ChoiceTile(
-                key: ValueKey('font-${f.$1}'),
-                selected: p.font == f.$1,
-                onTap: () => p.setFont(f.$1),
-                title: Text(f.$2, style: TextStyle(fontFamily: f.$1, fontWeight: FontWeight.w700, fontSize: 16, color: c.ink)),
-                subtitle: Text('Iı İi lI1 0O · ${tr(f.$3)}', style: TextStyle(fontFamily: f.$1, color: c.sub, fontSize: 12.5)),
-              ),
-          ]),
+          TileGrid(phone: 2, wide: 4, minTile: 150, children: [for (final f in g.$2) _fontTile(context, f, p)]),
         ],
         SectionTitle(tr('Satır aralığı')),
         Slider(value: p.lineHeight, min: 1.2, max: 2.0, divisions: 8, activeColor: c.btn, label: p.lineHeight.toStringAsFixed(1), onChanged: p.setLineHeight),
@@ -301,3 +269,42 @@ class ReadingSettingsScreen extends StatelessWidget {
   }
 }
 
+
+
+/// Okuma ve ses › Yazı tipi: 1.750'yi aşkın Google Fonts yazı tipinin
+/// bulunduğu kütüphaneyi açan kart.
+class _FontLibraryCard extends StatelessWidget {
+  const _FontLibraryCard({required this.selected, required this.onSelected});
+  final String selected;
+  final void Function(String key) onSelected;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return SCard(
+      key: const ValueKey('font-kutuphane'),
+      onTap: () => openFontLibrary(context, selected, onSelected),
+      child: Row(children: [
+        Container(
+          width: 46,
+          height: 46,
+          decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(14)),
+          child: Icon(Icons.font_download_outlined, color: c.accInk),
+        ),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            FitText(tr('Yazı tipi kütüphanesi'), maxLines: 2, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5, color: c.ink)),
+            const SizedBox(height: 2),
+            Text(
+              tr('{0} yazı tipi uygulamada hazır; 1.700\'ü aşkın yazı tipi daha internetten bir kez indirilir. Arama, grup ve dil süzgeci var.',
+                  [AppFonts.bundled.length]),
+              style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.3),
+            ),
+          ]),
+        ),
+        Icon(Icons.chevron_right_rounded, color: c.sub),
+      ]),
+    );
+  }
+}
