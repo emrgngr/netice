@@ -207,7 +207,7 @@
 // E-posta / WhatsApp tıklaması: GA4'te "iletisim", Meta'da "Contact". Video açma: GA4'te "video_izle".
 // Kimlik boşsa o araç kapalıdır; ikisi de boşsa kutu görünmez.
 (function () {
-  var GA_OLCUM = '';                      // Google Analytics 4 ölçüm kimliği (G-XXXXXXX); boşken kapalı
+  var GA_OLCUM = 'G-XDLKK0RT3X';                    // Google Analytics 4 ölçüm kimliği (G-XXXXXXX); boşken kapalı
   var META_PIKSEL = '2096436494340054';   // Meta pikseli
   var ANAHTAR = 'netice_cerez';           // 'evet' | 'hayir' (Analytics + Meta birlikte)
   var ESKI = 'netice_cerez_meta';         // yalnız Meta'yı soran eski kutu: yeni kapsam için yeniden sorulur
