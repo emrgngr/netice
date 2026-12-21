@@ -43,7 +43,7 @@ jobs:
   ios:
     name: iPhone (App Store)
     needs: hazir
-    if: needs.hazir.outputs.uyg != 'bekle' && !contains(github.event.head_commit.message, '[yalniz-sayfa]')
+    if: needs.hazir.outputs.uyg != 'bekle' && !contains(github.event.head_commit.message, '[yalniz-sayfa]') && !contains(github.event.head_commit.message, '[yalniz-mac]')
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v5
@@ -240,9 +240,10 @@ jobs:
   sayfa:
     # Mağaza sayfası: metinler, ekran görüntüleri, inceleme bilgileri, derlemeyi bağlama.
     # Commit mesajında [yalniz-sayfa] varsa yalnız bu iş çalışır (derleme yapılmaz).
+    # [yalniz-mac]: yalnız Mac derlenip yüklenir; iPhone ve sayfa işleri atlanır (derleme elle bağlanır).
     name: App Store sayfası
     needs: [hazir, ios, mac]
-    if: always() && needs.hazir.outputs.uyg != 'bekle'
+    if: always() && needs.hazir.outputs.uyg != 'bekle' && !contains(github.event.head_commit.message, '[yalniz-mac]')
     runs-on: ubuntu-latest
     env:
       UYG: ${{ needs.hazir.outputs.uyg }}

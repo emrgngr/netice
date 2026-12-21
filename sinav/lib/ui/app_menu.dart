@@ -339,8 +339,9 @@ List<MenuGroup> _kollukMenu(BuildContext context) {
           keywords: 'duyuru haber ilan alım başvuru sonuç'),
     ]),
     MenuGroup(Icons.groups_rounded, tr('Meslektaşlarla'), [
-      MenuEntry(Icons.sports_esports_rounded, tr('Birim içi yarışma'), tr('Eğitimde, kursta aynı anda yarışın: karekodla katıl, sıralama'),
-          _to(const LiveRaceSetupScreen()), keywords: 'yarışma canlı eğitim kurs karekod'),
+      if (AppFlavor.canliYarismaKurabilir)
+        MenuEntry(Icons.sports_esports_rounded, tr('Birim içi yarışma'), tr('Eğitimde, kursta aynı anda yarışın: karekodla katıl, sıralama'),
+            _to(const LiveRaceSetupScreen()), keywords: 'yarışma canlı eğitim kurs karekod'),
       MenuEntry(Icons.sports_kabaddi_outlined, tr('Düello'), tr('Meslektaşınla aynı soruları çöz'), _to(const DuelScreen()), keywords: 'kod arkadaş'),
       MenuEntry(Icons.local_fire_department_outlined, tr('Seri kartı'), tr('Serini paylaş'), (c) => ShareCardScreen.open(c, ShareKind.streak)),
     ]),

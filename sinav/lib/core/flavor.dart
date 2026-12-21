@@ -6,6 +6,8 @@
 /// simgesi derlemeden önce `tool/kolluk/kimlik.py` ile değiştirilir.
 library;
 
+import 'package:flutter/foundation.dart';
+
 class AppFlavor {
   AppFlavor._();
 
@@ -13,6 +15,11 @@ class AppFlavor {
 
   /// Netice Kolluk derlemesi mi?
   static const bool kolluk = id == 'kolluk';
+
+  /// Canlı yarışmayı bu cihaz kurabilir mi (yerel ağ sunucusu açar)?
+  /// Netice Kolluk Mac derlemesinde sunucu izni yok (App Store otomatik
+  /// denetimi kabul etmedi); orada yarışma kurma girişleri gizlenir.
+  static bool get canliYarismaKurabilir => !(kolluk && defaultTargetPlatform == TargetPlatform.macOS);
 
   /// Uygulamanın görünen adı.
   static const String name = kolluk ? 'Netice Kolluk' : 'Netice Sınav';

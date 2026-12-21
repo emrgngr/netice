@@ -122,6 +122,9 @@ def main():
     # macOS
     degistir('macos/Runner/Configs/AppInfo.xcconfig', 'PRODUCT_NAME = Netice Sınav', f'PRODUCT_NAME = {AD}', 1)
     degistir('macos/Runner/Configs/AppInfo.xcconfig', 'PRODUCT_BUNDLE_IDENTIFIER = com.netice.sinav', f'PRODUCT_BUNDLE_IDENTIFIER = {KIMLIK}', 1)
+    # Mac App Store otomatik denetimi Kolluk'ta yerel sunucu iznini kabul etmedi; canlı yarışma kurma Mac'te gizli.
+    for ent in ('macos/Runner/Release.entitlements', 'macos/Runner/DebugProfile.entitlements'):
+        degistir(ent, '\t<key>com.apple.security.network.server</key>\n\t<true/>\n', '', 1)
     # Windows
     degistir('windows/runner/Runner.rc', '"Netice Sinav"', f'"{AD_ASCII}"')
     degistir('windows/runner/Runner.rc', 'netice_sinav', DOSYA)

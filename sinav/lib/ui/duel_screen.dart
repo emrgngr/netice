@@ -4,6 +4,7 @@ import '../ads/ads.dart';
 import 'package:qr/qr.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../core/flavor.dart';
 import '../core/content.dart';
 import '../core/duel.dart';
 import 'live_race_screen.dart';
@@ -132,6 +133,7 @@ class _DuelScreenState extends State<DuelScreen> {
             ),
           ]),
         ),
+        if (AppFlavor.canliYarismaKurabilir) ...[
         const SizedBox(height: 12),
         SCard(
           onTap: () => LiveRaceSetupScreen.open(context),
@@ -147,6 +149,7 @@ class _DuelScreenState extends State<DuelScreen> {
             Icon(Icons.chevron_right_rounded, color: c.mute),
           ]),
         ),
+        ],
         SectionTitle(tr('Koda katıl')),
         SCard(
           child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
