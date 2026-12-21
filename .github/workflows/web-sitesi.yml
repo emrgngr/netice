@@ -93,6 +93,24 @@ jobs:
           done
           ls -la build/site/video/netice_egitim.* build/site/video/*/egitim.mp4 2>/dev/null | head -40 || true
 
+      # 30 saniyelik dikey tanıtım videosu (egitim-video.yml üretir; Meta reklamındaki video): ana sayfa,
+      # Netice sayfası ve açılış sayfalarındaki "30 saniyede izleyin" penceresi. Küçük olduğu için yeniden sıkıştırılmaz.
+      - name: 30 saniyelik tanıtım videoları (egitim-videolari sürümü, 15 dil)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          mkdir -p build/_r
+          gh release download egitim-videolari -p 'egitim_*_reklam30_dikey.mp4' -D build/_r --clobber || echo "::warning::30 sn tanıtım videosu indirilemedi."
+          for f in build/_r/egitim_*_reklam30_dikey.mp4; do
+            [ -e "$f" ] || continue
+            dil=$(basename "$f" _reklam30_dikey.mp4); dil=${dil#egitim_}
+            case "$dil" in *[!a-z]*|"") continue ;; esac
+            if [ "$dil" = tr ]; then hedef=build/site/video/netice_reklam30; else mkdir -p "build/site/video/$dil"; hedef="build/site/video/$dil/reklam30"; fi
+            cp "$f" "$hedef.mp4" && ffmpeg -v error -y -ss 2 -i "$f" -frames:v 1 -vf scale=-2:960 -q:v 4 "$hedef.jpg" || echo "::warning::$dil 30 sn video kapağı hazırlanamadı"
+          done
+          ls -la build/site/video/netice_reklam30.* build/site/video/*/reklam30.mp4 2>/dev/null | head -20 || true
+
       # Yarışma başlat videosu: Netice Akademi'nin 14. bölümü (akademi.yml üretir), 15 dil.
       # Site için 720p'ye sıkıştırılır. Türkçesi henüz yoksa sekme ve video sayfadan kaldırılır.
       - name: Yarışma başlat videoları (netice-akademi sürümü, 15 dil)
