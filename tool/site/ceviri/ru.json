@@ -3,6 +3,18 @@
   "c": "Подробнее о Netice Kolluk",
   "tr": "Netice Kolluk'u incele"
  },
+ "00baf7db3706cfe9": {
+  "c": "<b class=\"ic-uyg\">Приложения Netice</b><span>Бесплатно · Без регистрации</span>",
+  "tr": "<b class=\"ic-uyg\">Netice uygulamaları</b><span>Ücretsiz · Kayıt gerekmez</span>"
+ },
+ "011bd7cc78ebd254": {
+  "c": "Снимают ли неверные ответы верные на YDS?",
+  "tr": "YDS'de yanlış doğruyu götürür mü?"
+ },
+ "01802b8153ce1fc7": {
+  "c": "Анализ по вопросам и темам в программе для компьютера.",
+  "tr": "Bilgisayar programında soru ve konu analizi."
+ },
  "019e4c18846665a2": {
   "c": "Три приложения, ссылки на магазины для каждого устройства",
   "tr": "Üç uygulama, her cihaz için mağaza bağlantıları"
@@ -19,17 +31,53 @@
   "c": "Главный экран Netice Sınav на телефоне",
   "tr": "Netice Sınav telefon ana sayfası"
  },
+ "0313c4cbeef7de4a": {
+  "c": "Как подготовить варианты A и B? Перемешивание вопросов и ответов, свой ключ для каждого варианта, вариант на бланке ответов и считывание. Предотвратите списывание с помощью восьми вариантов от A до H.",
+  "tr": "A ve B kitapçık türü nasıl hazırlanır? Soruları ve şıkları karıştırma, her kitapçığa cevap anahtarı, optik formda kitapçık türü ve okuma. A'dan H'ye sekiz kitapçık türüyle kopyayı önleyin."
+ },
+ "03a27faf45a325dc": {
+  "c": "Руководство · Измерение и оценивание",
+  "tr": "Rehber · Ölçme ve değerlendirme"
+ },
  "03d8fecc411914a7": {
   "c": "Имена учащихся, учреждений и пользователей на экранах приведены для примера. Netice, Netice Sınav и Netice Kolluk бесплатны; аккаунт не нужен, ваши данные остаются на вашем устройстве.",
   "tr": "Ekranlardaki öğrenci, kurum ve kullanıcı adları örnektir. Netice, Netice Sınav ve Netice Kolluk ücretsiz indirilir; hesap gerekmez, verileriniz cihazınızda kalır."
+ },
+ "03dd9111b316baae": {
+  "c": "Затенённые, перекошенные и мятые листы исправляются; на камере появляются подсказки вроде «Чуть ближе» и «Свет отражается».",
+  "tr": "Gölgeli, eğik, buruşuk kâğıtlar düzeltilir; kamerada \"Biraz yaklaşın\", \"Işık yansıyor\" gibi canlı ipuçları çıkar."
+ },
+ "0433e177adad13ea": {
+  "c": "Оптический бланк ответов",
+  "tr": "Optik cevap kâğıdı"
+ },
+ "0440c846f2c4a741": {
+  "c": "Без штрафа за ошибки (в общем случае)",
+  "tr": "Yanlış götürmez (genel)"
+ },
+ "044823867f510d7d": {
+  "c": "Средняя трудность; диапазон, лучше всего подходящий для дискриминации.",
+  "tr": "Orta güçlükte; ayırt etmeye en elverişli aralık."
  },
  "04572836c9585b77": {
   "c": "<span class=\"f-baslik\">Обучение</span><a aria-current=\"page\" href=\"kilavuzlar.html\">Руководства</a><a href=\"akademi.html\">Академия Netice</a><a href=\"ekranlar.html\">Экраны</a><a href=\"ornek-raporlar.html\">Образцы документов</a><a href=\"ozellikler.html\">Возможности Netice</a><a href=\"neden-netice.html\">Почему Netice?</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a aria-current=\"page\" href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
  },
+ "04911dbfe1bcb4a9": {
+  "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Скачать бесплатно</a><a class=\"btn ghost btn-video\" data-video-pencere=\"\" href=\"#video-pencere\">Смотреть за 30 секунд</a>",
+  "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost btn-video\" data-video-pencere=\"\" href=\"#video-pencere\">30 saniyede izleyin</a>"
+ },
+ "04af175ace49a81d": {
+  "c": "<b>Закрой пробелы.</b> Тетрадь решений показывает твой самый частый тип ошибок; рекомендации по учёбе подбираются лично для тебя. Мало времени? Сохраняй серию с ежедневным пакетом на 5 минут.",
+  "tr": "<b>Eksiğini kapat.</b> Çözüm defteri en sık yaptığın hata türünü gösterir; çalışma önerisi sana özel gelir. Vaktin yoksa her gün 5 dakikalık paketle serini koru."
+ },
  "04afe672e7017651": {
   "c": "<strong>Поиск в библиотеке</strong><span>Введите «срок задержания» — нужные статьи всех официальных текстов появятся сразу.</span>",
   "tr": "<strong>Kütüphanede arama</strong><span>\"Gözaltı süresi\" yazın; tüm resmî metinlerde ilgili maddeler anında listelenir.</span>"
+ },
+ "04f489411bad73ff": {
+  "c": "Педагогические науки, нормативы MEB, а также предметные знания и методика по 25 специальностям ÖABT — для будущих учителей.",
+  "tr": "Öğretmen adayları için eğitim bilimleri, MEB mevzuatı ve 25 ÖABT branşının alan bilgisi ile alan eğitimi."
  },
  "0524bbada745a61e": {
   "c": "<button aria-pressed=\"true\" data-urun=\"netice\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/simge.png\" width=\"28\"><span>Netice<small>Оптическое считывание и анализ</small></span></button> <button aria-pressed=\"false\" data-urun=\"sinav\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/sinav/simge.png\" width=\"28\"><span>Netice Sınav<small>Подготовка к экзаменам</small></span></button> <button aria-pressed=\"false\" data-urun=\"kolluk\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/sinav/kolluk_simge.png\" width=\"28\"><span>Netice Kolluk<small>Полиция, жандармерия, армия</small></span></button>",
@@ -43,6 +91,10 @@
   "c": "Установка",
   "tr": "Kurulum"
  },
+ "0620bc0b38c27ffb": {
+  "c": "Четыре бланка на одном листе A4; экономия бумаги для классных тестов на 10–20 вопросов.",
+  "tr": "Bir A4'e dört form; 10–20 soruluk sınıf içi quizler için kâğıt tasarrufu."
+ },
  "06ba62875b8d7448": {
   "c": "Темы, вопросы и пробные тесты бесплатны; Pro — 349 TL в год.",
   "tr": "Konular, sorular ve denemeler ücretsiz; Pro yıllık 349 TL."
@@ -55,6 +107,22 @@
   "c": "«Объясни мою ошибку», вопрос по фото, план на неделю",
   "tr": "Yanlışımı açıkla, fotoğraftan soru, haftalık plan"
  },
+ "075b1302d59e9cd1": {
+  "c": "Руководство для учителя · Netice",
+  "tr": "Öğretmen rehberi · Netice"
+ },
+ "075feda4329f6570": {
+  "c": "KR-20 (Кьюдер — Ричардсон 20) показывает, насколько согласованно измеряет тест с оценкой «верно/неверно» в целом; принимает значения от 0 до 1. Для классных контрольных обычно достаточно <b>0,70 и выше</b>. Частые причины низкого значения: мало вопросов, вопросы с низкой дискриминативностью и вопросы по очень разным темам вместе.",
+  "tr": "KR-20 (Kuder-Richardson 20), doğru-yanlış puanlanan bir testin bütün olarak ne kadar tutarlı ölçtüğünü gösterir; 0 ile 1 arası değer alır. Sınıf sınavlarında <b>0,70 ve üstü</b> genellikle yeterlidir. Düşük çıkmasının yaygın nedenleri: soru sayısının az olması, ayırt ediciliği düşük sorular ve konuları çok farklı soruların bir arada olması."
+ },
+ "076334ecb95d5ce4": {
+  "c": "Как рассчитывается нетто на YKS (TYT и AYT)?",
+  "tr": "YKS'de (TYT ve AYT) net nasıl hesaplanır?"
+ },
+ "079ef0e2468767ec": {
+  "c": "Готовьте буклет и бланк ответов вместе",
+  "tr": "Kitapçığı ve optik formu birlikte hazırlayın"
+ },
  "080fb5132d8b3d3e": {
   "c": "<a href=\"ozellikler.html\">Возможности Netice</a>",
   "tr": "<a href=\"ozellikler.html\">Netice özellikleri</a>"
@@ -62,6 +130,10 @@
  "085f18d205da0788": {
   "c": "Netice Kolluk · Законодательство, теория и банк вопросов для полиции, жандармерии, ночной охраны и военнослужащих",
   "tr": "Netice Kolluk · Polis, jandarma, bekçi ve askerî personel için mevzuat, ders ve soru bankası"
+ },
+ "086ff7eb83637b10": {
+  "c": "<b>Коротко</b>Перемешайте вопросы и варианты ответов, дайте каждому буклету свой ключ, убедитесь, что на бланке есть поле варианта, и напомните ученикам отметить свой вариант. Перед экзаменом проверьте, что ключи двух вариантов не совпадают.",
+  "tr": "<b>Kısaca</b>Soruları ve şıkları karıştırın, her kitapçığın kendi cevap anahtarı olsun, optik formda kitapçık alanı bulunsun ve öğrencilere kitapçık türünü işaretlemeyi hatırlatın. Sınavdan önce iki kitapçığın anahtarının birbirinin aynısı olmadığını kontrol edin."
  },
  "08e2199f4d837fcf": {
   "c": "600 запросов к ИИ в месяц",
@@ -71,9 +143,17 @@
   "c": "Законодательство, служба и экзамены для полиции, жандармерии и военнослужащих",
   "tr": "Polis, jandarma ve askerî personel için mevzuat, saha ve sınav"
  },
+ "0992ef2070e5d987": {
+  "c": "Образцы отчётов и табелей",
+  "tr": "Örnek raporlar ve karneler"
+ },
  "09a28bf8e4d31c40": {
   "c": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/scan.png\" width=\"44\">Считывайте телефоном",
   "tr": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/scan.png\" width=\"44\"/>Telefonla okutun"
+ },
+ "09aa9c042cc4098d": {
+  "c": "Варианты буклета A–H входят в Netice Pro; открыты первые 14 дней без данных карты. <a href=\"fiyatlar.html#netice\">Цены</a>",
+  "tr": "A–H kitapçık türleri Netice Pro'dadır; ilk 14 gün kart bilgisi istenmeden açıktır. <a href=\"fiyatlar.html#netice\">Fiyatlar</a>"
  },
  "09f052ad3443e38c": {
   "c": "<a class=\"btn primary\" href=\"masaustu.html\">Посмотреть программы для компьютера</a><a class=\"btn ghost\" href=\"indir.html#masaustu\">Загрузить для Windows и Mac</a>",
@@ -87,21 +167,49 @@
   "c": "На компьютере Netice пакетно считывает листы из PDF со сканера. Если хотите считывать камерой, считайте телефоном и отправьте результаты на компьютер кнопкой «Отправить на компьютер».",
   "tr": "Netice bilgisayarda kâğıtları tarayıcıdan gelen PDF'lerden toplu okur. Kamerayla okumak isterseniz telefonla okutup \"Bilgisayara okut\" ile sonuçları bilgisayara gönderebilirsiniz."
  },
+ "0b0100c696cba6f4": {
+  "c": "Мы используем сервис Google Analytics компании Google LLC, чтобы измерять, какие страницы нашего сайта читают, по какому каналу приходят посетители (поисковик, соцсети, реклама) и сколько людей нажимают на значок магазина. Google Analytics тоже загружается, только если вы нажмёте «Принять» в окне внизу сайта; если нажмёте «Отклонить», он не загрузится никогда. Если вы согласитесь, Google получит посещённую страницу, ваше примерное местоположение (страна/город), сведения об устройстве и браузере, а также нажатия на значки магазинов, кнопки загрузки, контактные ссылки и вводное видео; ваш IP-адрес обрабатывается в сокращённом виде. Мы видим эти данные только как сводную статистику и не используем их, чтобы установить вашу личность. Google Analytics никогда не работает на странице результатов (neticeoptik.com/sonuc); данные учеников, экзаменов и занятий из приложения в Google Analytics не отправляются. Данные обрабатываются Google за пределами Турции; нажатие «Принять» считается вашим явным согласием на трансграничную передачу по ст. 9 KVKK, и вы можете отозвать согласие по ссылке <a data-cerez-ayar=\"\" href=\"#cerez\">Настройки cookie</a> внизу страницы. Подробнее — в <a href=\"https://policies.google.com/privacy\">Политике конфиденциальности Google</a>.",
+  "tr": "Sitemizin hangi sayfalarının okunduğunu, ziyaretçilerin bize hangi kanaldan (arama motoru, sosyal medya, reklam) geldiğini ve kaç kişinin mağaza rozetine tıkladığını ölçmek için Google LLC'nin Google Analytics hizmetini kullanırız. Google Analytics de yalnızca sitenin altındaki kutuda \"Kabul et\" dediğinizde yüklenir; \"Reddet\" derseniz hiç yüklenmez. Kabul ederseniz Google'a ziyaret ettiğiniz sayfa, yaklaşık konum (ülke/şehir), cihaz ve tarayıcı bilgileri ile mağaza rozeti, indirme düğmesi, iletişim bağlantısı ve tanıtım videosu tıklamaları gönderilir; IP adresiniz kısaltılarak işlenir. Bu bilgileri yalnız toplu istatistik olarak görürüz, sizi kişi olarak tanımlamak için kullanmayız. Sonuç sayfasında (neticeoptik.com/sonuc) Google Analytics hiçbir zaman çalışmaz; uygulamadaki öğrenci, sınav ve çalışma bilgileri Google Analytics'e gönderilmez. Veriler Google tarafından yurt dışında işlenir; \"Kabul et\" demeniz KVKK m. 9 kapsamında yurt dışına aktarım için açık rızanız sayılır ve rızanızı sayfa altındaki <a data-cerez-ayar=\"\" href=\"#cerez\">Çerez tercihleri</a> bağlantısından geri alabilirsiniz. Ayrıntılar için <a href=\"https://policies.google.com/privacy\">Google Gizlilik Politikası</a>."
+ },
+ "0b52a68e53de0560": {
+  "c": "Число вопросов: 1–160; число вариантов ответа: 2–5 (от A–B до A–E).",
+  "tr": "Soru sayısı: 1–160; şık sayısı: 2–5 (A–B'den A–E'ye)."
+ },
  "0b65a1c1864bf668": {
   "c": "У каждого приложения есть руководство на 15 языках и видео по главам; они открываются и внутри приложения.",
   "tr": "Her uygulamanın 15 dilde kullanım kılavuzu ve bölüm bölüm videoları var; uygulamanın içinden de açılır."
+ },
+ "0ba690426a557883": {
+  "c": "Страница буклета, подготовленная в Netice.",
+  "tr": "Netice ile hazırlanmış kitapçık sayfası."
  },
  "0bfe826e6ea2c621": {
   "c": "Apple Silicon (M1 и новее) или Intel",
   "tr": "Apple Silicon (M1 ve üzeri) ya da Intel"
  },
+ "0c10f249dd462a2e": {
+  "c": "В примерах использованы вымышленные экзамен и ученик. Бланк, который будете считывать, создайте в приложении для своего экзамена; машинный код отнесёт лист к нужному экзамену и ученику.",
+  "tr": "Örneklerde uydurma bir sınav ve öğrenci kullanıldı. Okutacağınız formu kendi sınavınız için uygulamada oluşturun; makine kodu kâğıdı doğru sınava ve öğrenciye yerleştirir."
+ },
  "0c30584faa5bbb49": {
   "c": "Ссылки App Store и Google Play для трёх приложений — в центре загрузок.",
   "tr": "Üç uygulamanın App Store ve Google Play bağlantıları indirme merkezinde."
  },
+ "0c336cc351fb3ebb": {
+  "c": "Нет. Для каждого считанного экзамена Netice сам рассчитывает трудность заданий, дискриминативность, надёжность KR-20, стандартную ошибку измерения и анализ дистракторов.",
+  "tr": "Hayır. Netice okuttuğunuz her sınav için madde güçlüğünü, ayırt ediciliği, KR-20 güvenilirliği, ölçme hatasını ve çeldirici analizini kendisi hesaplar."
+ },
+ "0c403519b611b65a": {
+  "c": "Можно ли напечатать имя ученика на бланке?",
+  "tr": "Formda öğrencinin adı yazılı olabilir mi?"
+ },
  "0df7d03b3c127447": {
   "c": "<strong>Чек-листы</strong><span>Задержание, обыск, изъятие: не пропустите ни одного шага.</span>",
   "tr": "<strong>Kontrol listeleri</strong><span>Yakalama, arama, el koyma: hiçbir adımı atlamayın.</span>"
+ },
+ "0e3a21a5610ce0c1": {
+  "c": "Образцы показывают, как выглядят бланки, подготовленные Netice. У каждого бланка Netice есть машинный код вашего экзамена; создавайте бланки для своего экзамена в приложении, чтобы листы сами попадали к нужному экзамену и ученику.",
+  "tr": "Örnek formlar, Netice'nin hazırladığı formların nasıl göründüğünü gösterir. Her Netice formunda sınavınıza özel bir makine kodu vardır; okutacağınız formları kendi sınavınız için uygulamada oluşturun ki kâğıtlar doğru sınava ve öğrenciye kendiliğinden yerleşsin."
  },
  "0ea001eee103fcbb": {
   "c": "Подкасты студийным голосом",
@@ -123,9 +231,17 @@
   "c": "Считывайте телефоном, отчёты — на компьютере",
   "tr": "Telefonla okut, bilgisayarda raporla"
  },
+ "0f2d58c95214ad5f": {
+  "c": "Отметьте хорошо работающие вопросы (r ≥ 0,30) в своём банке; используйте их снова.",
+  "tr": "İyi çalışan soruları (r ≥ 0,30) soru bankanızda işaretleyin; yeniden kullanın."
+ },
  "0f8cf7059a6a827d": {
   "c": "<img alt=\"Netice Sınav logosu\" class=\"ikon lg\" height=\"64\" src=\"img/sinav/simge.png\" width=\"64\"><span class=\"eyebrow hub-mavi\">Netice Sınav · для учащихся и абитуриентов</span>",
   "tr": "<img alt=\"Netice Sınav logosu\" class=\"ikon lg\" height=\"64\" src=\"img/sinav/simge.png\" width=\"64\"/><span class=\"eyebrow hub-mavi\">Netice Sınav · öğrenci ve adaylar için</span>"
+ },
+ "106081b60df61d26": {
+  "c": "Анализ по темам и результатам обучения, сравнение классов, список раннего предупреждения.",
+  "tr": "Konu ve kazanım analizi, şube karşılaştırması, erken uyarı listesi."
  },
  "10752b2d880f26f7": {
   "c": "Netice Kolluk: Подходящие мне экзамены",
@@ -135,9 +251,25 @@
   "c": "Горизонтальные видео (для компьютера) по главам, подкаст студийным голосом.",
   "tr": "Bölüm bölüm yatay (bilgisayar) videolar, stüdyo sesli podcast."
  },
+ "1108444506be5cd4": {
+  "c": "Netice Sınav рассчитывает нетто по правилам каждого экзамена в пробных тестах KPSS, YKS, LGS и 185 экзаменов и показывает его по предметам. <a href=\"sinav-hazirlik.html\">Бесплатная подготовка к экзаменам</a>",
+  "tr": "Netice Sınav, KPSS, YKS, LGS ve 185 sınavın denemelerinde neti sınavın kuralıyla hesaplar ve ders ders gösterir. <a href=\"sinav-hazirlik.html\">Ücretsiz sınav hazırlık</a>"
+ },
  "11cc2385f76eb542": {
   "c": "Темы законодательства и полный текст 266 официальных документов",
   "tr": "Mevzuat konuları ve 266 resmî metnin tam metni"
+ },
+ "11d865d9ed9b6bf4": {
+  "c": "Банк вопросов, буклеты A–H, экспорт в Word",
+  "tr": "Soru bankası, A–H kitapçık, Word çıktısı"
+ },
+ "121dc81f8bb7f051": {
+  "c": "Неверно<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"yanlis\" type=\"number\" value=\"8\">",
+  "tr": "Yanlış<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"yanlis\" type=\"number\" value=\"8\"/>"
+ },
+ "1235b30538135687": {
+  "c": "Как подготовить варианты A и B? Защита от списывания с помощью вариантов · Netice",
+  "tr": "A ve B kitapçık nasıl hazırlanır? Kitapçık türleriyle kopyayı önleme · Netice"
  },
  "12d07d12345f0d2e": {
   "c": "Нет. Магазины не делят подписки между приложениями; Pro каждого приложения покупается в нём самом. Цены см. на странице <a href=\"fiyatlar.html\">Цены</a>.",
@@ -146,6 +278,10 @@
  "12dd7e8bcdaa6035": {
   "c": "Сначала ты решаешь 10 вопросов, потом отправляешь другу код или QR-код. Он решает те же вопросы; побеждает тот, у кого больше верных ответов, при равенстве — кто быстрее. Ни аккаунт, ни сервер не нужны.",
   "tr": "Önce sen 10 soruyu çöz, sonra kodu ya da karekodu arkadaşına gönder. O da aynı soruları çözer; en çok doğru yapan kazanır, eşitlikte hızlı olan. Hesap ya da sunucu gerekmez."
+ },
+ "133c7b6eb71f391d": {
+  "c": "Да. Если импортировать список класса из Excel, e-Okul или PDF, бланк каждого ученика печатается с его именем и номером; бланки нескольких предметов и классов можно напечатать пакетом в одном PDF.",
+  "tr": "Evet. Sınıf listesini Excel'den, e-Okul listesinden ya da PDF'ten aktarırsanız her öğrencinin formu adı ve numarası basılı çıkar; birden çok ders ve sınıfın formlarını tek PDF'te toplu yazdırabilirsiniz."
  },
  "14c182fde408313e": {
   "c": "<strong>Справочник по преступлениям и делам</strong><span>На что обратить внимание на месте происшествия и как собирать доказательства — по видам преступлений.</span>",
@@ -171,6 +307,22 @@
   "c": "<span class=\"f-baslik\">Поддержка</span><a href=\"indir.html#sss\">Частые вопросы</a><a href=\"sonuc.html\">Мои результаты</a><a href=\"yorumlar.html\">Отзывы пользователей</a><a aria-current=\"page\" href=\"reklam-ver.html\">Реклама у нас</a><a href=\"indir.html#iletisim\">Контакты</a>",
   "tr": "<span class=\"f-baslik\">Destek</span><a href=\"indir.html#sss\">Sık sorulan sorular</a><a href=\"sonuc.html\">Sonuçlarım</a><a href=\"yorumlar.html\">Kullanıcı yorumları</a><a aria-current=\"page\" href=\"reklam-ver.html\">Reklam verin</a><a href=\"indir.html#iletisim\">İletişim</a>"
  },
+ "165901b026ad8755": {
+  "c": "На KPSS, YKS, ALES и DGS четыре неверных снимают один верный, на LGS — три неверных один верный; на YDS неверные не снимают верные. Чтобы сразу посчитать своё нетто, воспользуйся <a href=\"rehber-net-hesaplama.html\">калькулятором нетто</a>. В пробных тестах Netice Sınav сам применяет это правило для твоего экзамена.",
+  "tr": "KPSS, YKS, ALES ve DGS'de dört yanlış bir doğruyu, LGS'de üç yanlış bir doğruyu götürür; YDS'de yanlış doğruyu götürmez. Kendi netini hemen hesaplamak için <a href=\"rehber-net-hesaplama.html\">net hesaplama aracını</a> kullan. Netice Sınav denemelerde bu kuralı sınavına göre kendisi uygular."
+ },
+ "1667d92bede343c5": {
+  "c": "<span>Без регистрации</span><span>Считывание бесплатно и без ограничений</span><span>Работает без интернета</span><span>14 дней Pro бесплатно</span>",
+  "tr": "<span>Kayıt gerekmez</span><span>Okuma ücretsiz ve sınırsız</span><span>İnternetsiz çalışır</span><span>14 gün Pro ücretsiz</span>"
+ },
+ "16c142cbe2df62ab": {
+  "c": "Учебный день с Netice Sınav",
+  "tr": "Netice Sınav ile bir çalışma günü"
+ },
+ "173a5e4dc62c3262": {
+  "c": "0,40 и выше",
+  "tr": "0,40 ve üstü"
+ },
  "176e646c230b606b": {
   "c": "<span class=\"f-baslik\">Приложения</span><a href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Программы для компьютера</a><a aria-current=\"page\" href=\"indir.html\">Центр загрузок</a><a href=\"fiyatlar.html\">Цены</a>",
   "tr": "<span class=\"f-baslik\">Uygulamalar</span><a href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Masaüstü programlar</a><a aria-current=\"page\" href=\"indir.html\">İndirme merkezi</a><a href=\"fiyatlar.html\">Fiyatlar</a>"
@@ -183,9 +335,29 @@
   "c": "<a href=\"index.html#cihazlar\">Какое приложение на каком устройстве?</a>",
   "tr": "<a href=\"index.html#cihazlar\">Hangi uygulama hangi cihazda?</a>"
  },
+ "182ee491412067bc": {
+  "c": "Есть вопросы с отрицательной дискриминативностью? Сначала проверьте ключ ответов.",
+  "tr": "Negatif ayırt edicilikli soru var mı? Önce cevap anahtarını kontrol edin."
+ },
+ "184d8bc7a459980c": {
+  "c": "<b>Коротко</b>Трудность (p) показывает, насколько вопрос лёгкий, дискриминативность (r) — насколько хорошо он отделяет знающих от незнающих, а KR-20 — насколько согласованно измеряет тест в целом. Пересмотрите вопросы с дискриминативностью ниже 0,20, а отрицательные обязательно изучите.",
+  "tr": "<b>Kısaca</b>Güçlük (p) sorunun ne kadar kolay olduğunu, ayırt edicilik (r) sorunun bilenle bilmeyeni ne kadar ayırdığını, KR-20 ise testin bütün olarak ne kadar tutarlı ölçtüğünü gösterir. Ayırt ediciliği 0,20'nin altındaki soruları gözden geçirin, negatif olanları mutlaka inceleyin."
+ },
  "18d16bfcfe89ea3e": {
   "c": "Подробнее о Netice Sınav",
   "tr": "Netice Sınav'ı incele"
+ },
+ "18d73645a4b6dc16": {
+  "c": "Откройте экзамен и нажмите <b>Считать</b>.",
+  "tr": "Sınavı açın ve <b>Okut</b>'a dokunun."
+ },
+ "194d91e2d126cd57": {
+  "c": "Точные и гуманитарные разделы; лента вопросов и панель «Все вопросы» в пробных тестах на время.",
+  "tr": "Sayısal ve sözel bölümler; süreli denemede soru şeridi ve Tüm sorular paneli."
+ },
+ "196be1c45faf2812": {
+  "c": "<span class=\"f-baslik\">Обучение</span><a href=\"rehber.html\">Руководство для учителя</a><a href=\"optik-form.html\">Бесплатный бланк ответов</a><a href=\"kilavuzlar.html\">Руководства пользователя</a><a href=\"akademi.html\">Академия Netice</a><a href=\"ekranlar.html\">Экраны</a><a href=\"ornek-raporlar.html\">Образцы документов</a><a href=\"ozellikler.html\">Возможности Netice</a><a href=\"neden-netice.html\">Почему Netice?</a>",
+  "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
  },
  "19ff9ee48683af38": {
   "c": "Действует ли подписка Pro во всех приложениях?",
@@ -194,6 +366,14 @@
  "1a2c7043228c9b99": {
   "c": "<img alt=\"Netice logosu\" class=\"ikon lg\" height=\"64\" src=\"img/simge.png\" width=\"64\"><span class=\"eyebrow\">Netice на компьютере</span>",
   "tr": "<img alt=\"Netice logosu\" class=\"ikon lg\" height=\"64\" src=\"img/simge.png\" width=\"64\"/><span class=\"eyebrow\">Netice bilgisayarda</span>"
+ },
+ "1a38e3dfa5d5d3b3": {
+  "c": "Варианты буклета не дают ученикам, сидящим рядом, видеть один и тот же вопрос на одном месте. При правильной подготовке они уменьшают списывание; при неправильной (чаще всего — неверный ключ) портят весь экзамен. В этом руководстве — и то, и другое.",
+  "tr": "Kitapçık türleri, yan yana oturan öğrencilerin aynı sırada aynı soruyu görmesini engeller. Doğru hazırlanırsa kopyayı azaltır; yanlış hazırlanırsa (en sık: yanlış cevap anahtarı) bütün sınavı bozar. Bu rehberde ikisini de anlatıyoruz."
+ },
+ "1a826e853c2822a8": {
+  "c": "Нет. Пустые вопросы не прибавляются к нетто и не снимают верные ответы.",
+  "tr": "Hayır. Boş sorular nete eklenmez ve doğruyu götürmez."
  },
  "1a92b9b16ca00c3d": {
   "c": "Теорию, пробные тесты и тетрадь ошибок удобно читать на большом экране. Ночной режим бережёт глаза; режим фокуса считает время.",
@@ -207,17 +387,49 @@
   "c": "Загрузить Netice Kolluk в Google Play",
   "tr": "Netice Kolluk'u Google Play'den indirin"
  },
+ "1b4816facbd7bdb4": {
+  "c": "<b>Бланки других издательств</b>: один раз задайте шаблон и считывайте и этот бланк.",
+  "tr": "<b>Başka yayınevlerinin formları</b>: bir kez şablon tanımlayın, o formu da okuyun."
+ },
+ "1b616056aa660789": {
+  "c": "Для сотен листов используйте сканер копира: отсканируйте листы одним PDF (достаточно 150–300 dpi) и откройте его в программе Netice для Windows или Mac. Все страницы считываются пакетом; отсканированные боком страницы поворачиваются и тоже считываются. При желании считывайте телефоном и отправляйте результаты на компьютер в той же сети Wi-Fi.",
+  "tr": "Yüzlerce kâğıt için fotokopi makinesinin tarayıcısını kullanın: kâğıtları tek PDF olarak tarayın (150–300 dpi yeterli), Netice'nin Windows ya da Mac programında açın. Bütün sayfalar toplu okunur; yan taranmış sayfalar da çevrilip okunur. İsterseniz telefonla okutup sonuçları aynı Wi-Fi'daki bilgisayara gönderebilirsiniz."
+ },
+ "1b65d0b937d4288a": {
+  "c": "5. Пятиминутный чек-лист после экзамена",
+  "tr": "5. Sınavdan sonra beş dakikalık kontrol listesi"
+ },
  "1b7d24695f048438": {
   "c": "<b>599 TL</b><span>/ год</span>",
   "tr": "<b>599 TL</b><span>/ yıl</span>"
+ },
+ "1b9229757f5136af": {
+  "c": "<b>Задайте экзамен.</b> Выберите число вопросов, вариантов ответа и варианты буклета; введите ключ ответов или считайте его с фото.",
+  "tr": "<b>Sınavı tanımlayın.</b> Soru sayısını, şık sayısını ve kitapçık türlerini seçin; cevap anahtarını girin ya da fotoğrafından okutun."
  },
  "1b97ba5ca8e946cb": {
   "c": "<a class=\"btn ghost\" href=\"masaustu.html\">Программа для Windows и Mac</a><a class=\"btn ghost\" href=\"fiyatlar.html#sinav\">Цены</a><a class=\"btn ghost\" href=\"sinav-gizlilik.html\">Конфиденциальность</a>",
   "tr": "<a class=\"btn ghost\" href=\"masaustu.html\">Windows ve Mac programı</a><a class=\"btn ghost\" href=\"fiyatlar.html#sinav\">Fiyatlar</a><a class=\"btn ghost\" href=\"sinav-gizlilik.html\">Gizlilik</a>"
  },
+ "1c123e6289d295b4": {
+  "c": "Бумага",
+  "tr": "Kâğıt"
+ },
+ "1c41e385433335d4": {
+  "c": "До 160 вопросов на одном бланке; от 2 до 5 вариантов ответа, варианты буклета от A до H, 6- или 10-значный номер ученика. TYT, KPSS и весь AYT помещаются на одном листе. Для коротких тестов на одном A4 печатаются четыре бланка.",
+  "tr": "Tek formda 160 soruya kadar; 2 ile 5 arası şık, A'dan H'ye kitapçık türü, 6 ya da 10 haneli öğrenci numarası. TYT, KPSS ve tüm AYT tek kâğıda sığar. Kısa quizler için bir A4'e dört form basılır."
+ },
+ "1cbdde1102a02258": {
+  "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Скачать бесплатно</a><a class=\"btn ghost\" href=\"ozellikler.html\">Все возможности</a>",
+  "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"ozellikler.html\">Bütün özellikler</a>"
+ },
  "1cea599e9782184f": {
   "c": "<span><b>Netice Kolluk:</b> законодательство и полнотекстовая библиотека рядом; заполняйте протоколы на компьютере и печатайте в Word или PDF.</span>",
   "tr": "<span><b>Netice Kolluk:</b> mevzuat ve tam metin kütüphanesi yan yana; tutanakları bilgisayarda doldurup Word ya da PDF olarak yazdırın.</span>"
+ },
+ "1d734b850ffe31b6": {
+  "c": "<b>Пример:</b> если из 32 учеников правильно ответили 24, p = 24 ÷ 32 = 0,75: лёгкий вопрос.",
+  "tr": "<b>Örnek:</b> 32 öğrenciden 24'ü doğru yaptıysa p = 24 ÷ 32 = 0,75: kolay bir soru."
  },
  "1dd5dfd7a3ece42f": {
   "c": "<a class=\"btn primary\" href=\"#programlar\">Выберите программу</a><a class=\"btn ghost\" href=\"#kurulum\">Как установить?</a>",
@@ -231,9 +443,21 @@
   "c": "Твой справочник и при подготовке к экзаменам, и на службе",
   "tr": "Sınava hazırlıkta da görevde de başvuracağın rehber"
  },
+ "1e7654cabe236638": {
+  "c": "Netice рассчитывает эти числа за вас",
+  "tr": "Netice bu sayıları sizin yerinize hesaplar"
+ },
+ "1e9123f3aebe6231": {
+  "c": "Для ваших учеников",
+  "tr": "Öğrencileriniz için"
+ },
  "1e9fc0154df45472": {
   "c": "Netice Kolluk — отдельное приложение; магазины не делят подписки между приложениями, поэтому и Pro у него отдельный. Netice Sınav Pro охватывает раздел Kolluk в Netice Sınav.",
   "tr": "Netice Kolluk ayrı bir uygulamadır; mağazalar aboneliği uygulamalar arasında paylaştırmadığı için Pro'su da ayrıdır. Netice Sınav Pro, Netice Sınav'daki Kolluk bölümünü kapsar."
+ },
+ "1fa6d4680d21fb52": {
+  "c": "Учителям: не считайте нетто класса вручную",
+  "tr": "Öğretmenler için: sınıfın netini elle hesaplamayın"
  },
  "1faf0b4fec0d9186": {
   "c": "У Apple одна подписка действует на iPhone, iPad и Mac. Android и Windows — разные магазины, поэтому подписка покупается отдельно. В Netice Pro одновременно активен на одном телефоне или планшете и одном компьютере.",
@@ -247,13 +471,29 @@
   "c": "<span class=\"f-baslik\">Поддержка</span><a href=\"indir.html#sss\">Частые вопросы</a><a href=\"sonuc.html\">Мои результаты</a><a aria-current=\"page\" href=\"yorumlar.html\">Отзывы пользователей</a><a href=\"reklam-ver.html\">Реклама у нас</a><a href=\"indir.html#iletisim\">Контакты</a>",
   "tr": "<span class=\"f-baslik\">Destek</span><a href=\"indir.html#sss\">Sık sorulan sorular</a><a href=\"sonuc.html\">Sonuçlarım</a><a aria-current=\"page\" href=\"yorumlar.html\">Kullanıcı yorumları</a><a href=\"reklam-ver.html\">Reklam verin</a><a href=\"indir.html#iletisim\">İletişim</a>"
  },
+ "208a896d6fe78d24": {
+  "c": "30 нетто",
+  "tr": "30 net"
+ },
  "20c62c8e05030a77": {
   "c": "Загрузить Netice в Microsoft Store",
   "tr": "Netice'yi Microsoft Store'dan indirin"
  },
+ "20cd29e78765f98c": {
+  "c": "В какой теме собираются вопросы с p &lt; 0,30? Пройдите эту тему заново.",
+  "tr": "p &lt; 0,30 olan sorular hangi konuda toplanıyor? O konuyu yeniden işleyin."
+ },
  "212468934029a412": {
   "c": "<strong>Шаблоны протоколов</strong><span>62 протокола в 11 категориях; заполняйте вручную или голосом, сохраняйте в Word или PDF.</span>",
   "tr": "<strong>Tutanak taslakları</strong><span>62 tutanak, 11 kategori; elle ya da sesle doldurun, Word ya da PDF olarak alın.</span>"
+ },
+ "21563af2f37e571c": {
+  "c": "Анализ экзамена в программе Netice для компьютера: доля правильных ответов по вопросам и анализ по темам",
+  "tr": "Netice bilgisayar programında sınav analizi: soru bazında doğru oranları ve konu analizi"
+ },
+ "2174602dd08ed3cc": {
+  "c": "На экзаменах с выбором ответа неверные ответы в определённой пропорции снимают верные. Узнайте, сколько неверных снимает один верный на каждом экзамене, и мгновенно рассчитайте нетто инструментом ниже.",
+  "tr": "Çoktan seçmeli sınavlarda yanlış cevaplar doğruları belli oranda götürür. Hangi sınavda kaç yanlışın bir doğruyu götürdüğünü öğrenin, aşağıdaki araçla netinizi anında hesaplayın."
  },
  "21996ba0a4c40b9f": {
   "c": "Установи Netice Sınav на своё устройство",
@@ -267,9 +507,21 @@
   "c": "Android 7.0 и новее; телефон и планшет.",
   "tr": "Android 7.0 ve üzeri; telefon ve tablet."
  },
+ "238f6b2681b17b71": {
+  "c": "<a href=\"#neden\">Зачем это нужно?</a>",
+  "tr": "<a href=\"#neden\">Ne işe yarar?</a>"
+ },
+ "23ace5da56fa7f47": {
+  "c": "Формула нетто",
+  "tr": "Net formülü"
+ },
  "23bccae1c12bf27c": {
   "c": "Netice, Netice Sınav и Netice Kolluk — экран за экраном",
   "tr": "Netice, Netice Sınav ve Netice Kolluk, ekran ekran"
+ },
+ "23f31d620d267cdf": {
+  "c": "В том же приложении, сразу после считывания",
+  "tr": "Okuma biter bitmez aynı uygulamada"
  },
  "2418ab9dff535b28": {
   "c": "Три приложения, понятные и простые цены",
@@ -279,17 +531,49 @@
   "c": "Без аккаунта и без карты. Если есть вопросы, пишите на info@neticeoptik.com или в WhatsApp.",
   "tr": "Hesap açmadan, kart bilgisi vermeden. Sorunuz olursa info@neticeoptik.com adresine ya da WhatsApp'tan yazın."
  },
+ "24930f6f851f285c": {
+  "c": "Руководство",
+  "tr": "Kılavuz"
+ },
+ "24a04d3bcf1decce": {
+  "c": "<b>Остерегайтесь бликов.</b> Блестящий стол или отражение лампы дневного света могут «засветить» кружки. Netice предупредит: «Свет отражается»; просто немного поверните лист.",
+  "tr": "<b>Parlamaya dikkat.</b> Parlak masa ya da floresan yansıması daireleri silebilir. Netice böyle durumda \"Işık yansıyor\" diye uyarır; kâğıdı biraz çevirmeniz yeter."
+ },
  "24a8d011b03474e9": {
   "c": "Netice Kolluk: Мой экзамен",
   "tr": "Netice Kolluk: Sınavım"
+ },
+ "25274a7aee43c591": {
+  "c": "Подробнее",
+  "tr": "İncele"
+ },
+ "2535b7c7e1dbf36f": {
+  "c": "Бесплатная подготовка к KPSS, YKS, LGS · Netice Sınav",
+  "tr": "Ücretsiz KPSS, YKS, LGS hazırlık · Netice Sınav"
  },
  "255b2cbeed9b99bd": {
   "c": "Выберите свой Netice и установите бесплатно",
   "tr": "Size uygun Netice'yi seçin, ücretsiz kurun"
  },
+ "257dcfb28348ecab": {
+  "c": "Бесплатный бланк ответов: создайте, распечатайте и считайте телефоном · Netice",
+  "tr": "Ücretsiz optik form: oluşturun, yazdırın, telefonla okutun · Netice"
+ },
  "26422f48888ec1ce": {
   "c": "Пакетно считывает PDF со сканера: листы всего класса за один раз.",
   "tr": "Tarayıcıdan gelen PDF'leri toplu okur: bütün sınıfın kâğıtları tek seferde."
+ },
+ "26608c6c536ee6dd": {
+  "c": "Попросите учеников <b>полностью закрашивать</b> кружок, не выходя за край, а при исправлении тщательно стирать прежнюю отметку.",
+  "tr": "Öğrencilere daireyi taşırmadan <b>tamamen karartmalarını</b>, değiştirirken eskisini iyice silmelerini söyleyin."
+ },
+ "26acacb985b8da2f": {
+  "c": "<b class=\"nh-net\">28</b><span>нетто</span>",
+  "tr": "<b class=\"nh-net\">28</b><span>net</span>"
+ },
+ "26bd4ea5154e83b5": {
+  "c": "Да. Добавь в список «Мои экзамены» сколько угодно экзаменов; карта тем, расчёт нетто и обратный отсчёт настраиваются для каждого экзамена отдельно.",
+  "tr": "Evet. Sınavlarım listesine istediğin kadar sınav ekle; konu haritası, net hesabı ve geri sayım her sınava göre ayrı kurulur."
  },
  "27a4ca2ac6c0b214": {
   "c": "<span>Windows 10 и 11</span><span>macOS 12 и новее</span><span>Из официальных магазинов, с подписью</span><span>Аккаунт не нужен</span>",
@@ -303,13 +587,37 @@
   "c": "Семейство Netice: оптический считыватель Netice для учителей, Netice Sınav для учащихся, Netice Kolluk для полиции, жандармерии и военнослужащих. Android, iPhone, iPad, Windows и Mac; без регистрации, ваши данные остаются на устройстве.",
   "tr": "Netice ailesi: öğretmenler için optik okuyucu Netice, öğrenciler için Netice Sınav, polis, jandarma ve askerî personel için Netice Kolluk. Android, iPhone, iPad, Windows ve Mac; kayıt gerekmez, verileriniz cihazınızda."
  },
+ "28a20cb74d6f258a": {
+  "c": "Бесплатное приложение для подготовки к KPSS, YKS, LGS и ALES · Netice Sınav",
+  "tr": "Ücretsiz KPSS, YKS, LGS ve ALES hazırlık uygulaması · Netice Sınav"
+ },
  "28ba33c8b608d755": {
   "c": "Программы для Windows и Mac всех трёх приложений",
   "tr": "Üç uygulamanın Windows ve Mac programları"
  },
+ "29040b4bd0a0eecb": {
+  "c": "Сортировать листы не нужно: машинный код относит лист к нужному экзамену и ученику. На общем экзамене листы смешанных классов попадают в свой класс.",
+  "tr": "Kâğıtları ayırmanıza gerek yok: formdaki makine kodu kâğıdı doğru sınava ve öğrenciye yerleştirir. Ortak sınavda karışık şubelerin kâğıtları kendi sınıfına düşer."
+ },
  "29923b99f5080650": {
   "c": "На Android: Google Play › Платежи и подписки; на iPhone и Mac: Настройки › Apple ID › Подписки; на Windows: учётная запись Microsoft › Службы и подписки. Отменённая подписка действует до конца периода, ваши данные не удаляются.",
   "tr": "Android'de Google Play › Ödemeler ve abonelikler, iPhone ve Mac'te Ayarlar › Apple Kimliği › Abonelikler, Windows'ta Microsoft hesabı › Hizmetler ve abonelikler. İptal edilen abonelik dönem sonuna kadar geçerlidir, verileriniz silinmez."
+ },
+ "29a37c6588c4867b": {
+  "c": "Да. В детском шаблоне буклета крупный шрифт и цветные номера; маленькое поле ответов в углу страницы считывается телефоном. Можно также печатать именные карточки ответов.",
+  "tr": "Evet. Çocuk dostu kitapçık şablonunda büyük yazı ve renkli numaralar vardır; sayfanın köşesindeki küçük cevap kutusu telefonla okunur. Ayrıca isimli cevap kartları basabilirsiniz."
+ },
+ "29bbbe8318615049": {
+  "c": "Для учреждений, которые считывают сотни листов за раз, версия для компьютера пакетно считывает отсканированные PDF. Так копир со сканером выполняет работу оптического считывателя.",
+  "tr": "Yüzlerce kâğıdı tek seferde okutan kurumlar için bilgisayar sürümü taranmış PDF'leri toplu okur. Böylece tarayıcılı bir fotokopi makinesi, optik okuyucu cihazın işini görür."
+ },
+ "29dafde250d38c66": {
+  "c": "Google Analytics, пиксель Meta и настройки cookie",
+  "tr": "Google Analytics, Meta pikseli ve çerez tercihleri"
+ },
+ "2a57ced4ac9fd6ba": {
+  "c": "Вы здесь",
+  "tr": "Bulunduğunuz yer"
  },
  "2badbcb0d970deb2": {
   "c": "Сколько стоит за рубежом?",
@@ -319,6 +627,14 @@
   "c": "Мгновенный полнотекстовый поиск по 266 официальным текстам.",
   "tr": "266 resmî metinde anında tam metin arama."
  },
+ "2bd8479c00a51c56": {
+  "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Скачать бесплатно</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Приложение оптического считывания</a>",
+  "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Optik okuyucu uygulaması</a>"
+ },
+ "2c164913e39dfe76": {
+  "c": "<b>Избегайте теней.</b> Свет должен падать сбоку или сверху, а не из-за спины; тень телефона не должна падать на лист.",
+  "tr": "<b>Gölge yapmayın.</b> Işık arkanızdan değil, yandan ya da üstten gelsin; telefonun gölgesi kâğıda düşmesin."
+ },
  "2ce078c7234ef6fc": {
   "c": "Законодательство с правовым основанием, 266 официальных текстов, инструменты, протоколы и служебные экзамены. Бесплатно, без аккаунта.",
   "tr": "Kolluk mevzuatı madde dayanağıyla, 266 resmî metin, saha araçları, tutanaklar ve kolluk sınavları. Ücretsiz iner, hesap istemez."
@@ -327,9 +643,25 @@
   "c": "Netice Sınav — приложение для подготовки к 185 экзаменам Турции и мира с подробной теорией, карточками-выжимками, более чем 265 000 вопросов и пробными тестами. Твои ошибки сами попадают в список повторения; обратный отсчёт и ежедневный 5-минутный пакет заставляют заниматься каждый день.",
   "tr": "Netice Sınav, ayrıntılı konu anlatımı, hap bilgi kartları, 265.000'i aşkın soru ve denemelerle Türkiye'nin ve dünyanın 185 sınavına hazırlandığın uygulama. Yanlışların kendiliğinden tekrar listene düşer; sınav geri sayımı ve günlük 5 dakikalık paket seni her gün çalıştırır."
  },
+ "2d8d2ad873756664": {
+  "c": "3 неверных снимают 1 верный",
+  "tr": "3 yanlış 1 doğruyu götürür"
+ },
+ "2ddecbbcab10ee9c": {
+  "c": "Не заказывайте бланки в типографии. Netice за секунды готовит оптический бланк ответов именно для вашего экзамена; вы печатаете его на обычном A4 на любом принтере и считываете телефоном после экзамена. Посмотрите примеры ниже.",
+  "tr": "Matbaadan optik form sipariş etmeyin. Netice sınavınıza özel optik cevap kâğıdını saniyeler içinde hazırlar; her yazıcıdan normal A4'e basarsınız ve sınavdan sonra telefonla okutursunuz. Aşağıdaki örnekleri inceleyin."
+ },
+ "2e1b40454f6db36e": {
+  "c": "Приложение оптического считывания",
+  "tr": "Optik okuyucu uygulaması"
+ },
  "2e98a1ef62e3fff1": {
   "c": "Цены и Pro",
   "tr": "Fiyatlar ve Pro"
+ },
+ "2ebf076b30f02c7f": {
+  "c": "Страница с ключом ответов",
+  "tr": "Cevap anahtarı sayfası"
  },
  "2ed800c6e58f184f": {
   "c": "Загрузить Netice Kolluk в App Store",
@@ -339,6 +671,10 @@
   "c": "Netice Kolluk: Переводчик для службы",
   "tr": "Netice Kolluk: Saha tercümanı"
  },
+ "3077ca2276a501f6": {
+  "c": "<a href=\"#secenekler\">Параметры бланка</a>",
+  "tr": "<a href=\"#secenekler\">Form seçenekleri</a>"
+ },
  "30f7edecf62160fa": {
   "c": "Нет. Все три программы бесплатны. Pro — по желанию и покупается в программе через магазин.",
   "tr": "Hayır. Üç program da ücretsiz iner. Pro isteğe bağlıdır ve programın içinden mağaza üzerinden alınır."
@@ -347,9 +683,21 @@
   "c": "Экраны телефона и компьютера Netice (оптическое считывание и анализ), Netice Sınav (подготовка к экзаменам) и Netice Kolluk (полиция, жандармерия и военнослужащие): считывание бланков, анализ, банк вопросов, теория, пробные тесты и быстрые ответы со ссылкой на источник по законодательству.",
   "tr": "Netice (optik okuma ve analiz), Netice Sınav (sınava hazırlık) ve Netice Kolluk (polis, jandarma ve askerî personel) uygulamalarının telefon ve bilgisayar ekranları: kâğıt okuma, analiz, soru bankası, konu anlatımı, deneme ve kolluk mevzuatı için kaynaklı Hızlı cevap."
  },
+ "311f00bb467834f6": {
+  "c": "Решение",
+  "tr": "Karar"
+ },
  "318df4373564dc43": {
   "c": "Для школ, курсов, подразделений и управлений",
   "tr": "Okullar, dershaneler, birlikler ve müdürlükler için"
+ },
+ "319099e1dfaa3716": {
+  "c": "Команда Netice · 21 декабря 2026 г. · 6 мин чтения",
+  "tr": "Netice ekibi · 21 Aralık 2026 · 6 dakikalık okuma"
+ },
+ "3191696f8b936fc9": {
+  "c": "3. Серийное считывание: целый класс за несколько минут",
+  "tr": "3. Seri okuma: bir sınıf birkaç dakikada"
  },
  "31a1c8961876470d": {
   "c": "Ежедневный пакет на 5 минут, серии, значки и обратный отсчёт до экзамена.",
@@ -363,9 +711,25 @@
   "c": "Программы для компьютера: вся работа на большом экране как на ладони",
   "tr": "Masaüstü programlar: büyük ekranda bütün iş tek bakışta"
  },
+ "3256c463cfb9dcc9": {
+  "c": "Бланки, подготовленные Netice",
+  "tr": "Netice'nin hazırladığı formlar"
+ },
+ "32e05590b5850d72": {
+  "c": "<a href=\"rehber-net-hesaplama.html\">Как рассчитывается нетто? (калькулятор)</a>",
+  "tr": "<a href=\"rehber-net-hesaplama.html\">Net nasıl hesaplanır? (hesaplayıcı)</a>"
+ },
+ "32e9b8cebd46c6da": {
+  "c": "Бланка ещё нет?",
+  "tr": "Formunuz hazır değil mi?"
+ },
  "32eb9af3d84bb53b": {
   "c": "Загрузить Netice Sınav в Google Play",
   "tr": "Netice Sınav'ı Google Play'den indirin"
+ },
+ "3395f4b4c774eae7": {
+  "c": "Скачай Netice Sınav бесплатно",
+  "tr": "Netice Sınav'ı ücretsiz indir"
  },
  "33b2ce8ba2822952": {
   "c": "Школы и учреждения",
@@ -375,13 +739,49 @@
   "c": "<span class=\"f-baslik\">Приложения</span><a href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Программы для компьютера</a><a href=\"indir.html\">Центр загрузок</a><a aria-current=\"page\" href=\"fiyatlar.html\">Цены</a>",
   "tr": "<span class=\"f-baslik\">Uygulamalar</span><a href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Masaüstü programlar</a><a href=\"indir.html\">İndirme merkezi</a><a aria-current=\"page\" href=\"fiyatlar.html\">Fiyatlar</a>"
  },
+ "3475ae62a1fea1f6": {
+  "c": "4. Если лист не считывается",
+  "tr": "4. Okunamayan kâğıt olursa"
+ },
+ "34d9931c0e7c42f5": {
+  "c": "<a href=\"#olustur\">Создание бланка</a>",
+  "tr": "<a href=\"#olustur\">Formu oluşturma</a>"
+ },
+ "34df934f15998f47": {
+  "c": "<b>Варианты буклета от A до H</b>: каждый вариант проверяется своим ключом.",
+  "tr": "<b>A'dan H'ye kitapçık türü</b>: her kitapçık kendi cevap anahtarıyla puanlanır."
+ },
+ "34f342cfcd25823a": {
+  "c": "Измерение и оценивание · 7 мин",
+  "tr": "Ölçme ve değerlendirme · 7 dk"
+ },
+ "34f8988a4a6f7f47": {
+  "c": "Показывает, насколько хорошо вопрос отделяет учеников, знающих тему, от тех, кто её не знает. В классе удобнее всего метод верхней и нижней групп:",
+  "tr": "Sorunun konuyu bilen öğrenciyle bilmeyeni ne kadar iyi ayırdığını gösterir. Sınıf içinde en pratik yöntem üst-alt grup yöntemidir:"
+ },
  "35098b22c19b659e": {
   "c": "Netice Kolluk: Шаги по делу",
   "tr": "Netice Kolluk: Vaka adımları"
  },
+ "35627ec2d9c61903": {
+  "c": "<a href=\"index.html\">Главная</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Руководство для учителя</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Варианты буклета</span>",
+  "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Öğretmen rehberi</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Kitapçık türleri</span>"
+ },
+ "36481c55d23e0259": {
+  "c": "Нужно исключить или переписать.",
+  "tr": "Atılmalı ya da baştan yazılmalı."
+ },
  "366efb2e9b583e35": {
   "c": "<span class=\"f-baslik\">Правовая информация</span><a href=\"gizlilik.html\">Конфиденциальность и KVKK</a><a aria-current=\"page\" href=\"sinav-gizlilik.html\">Конфиденциальность Netice Sınav и Kolluk</a><a href=\"kullanim-sartlari.html\">Условия использования</a><a data-cerez-ayar=\"\" href=\"gizlilik.html#cerez\">Настройки cookie</a>",
   "tr": "<span class=\"f-baslik\">Yasal</span><a href=\"gizlilik.html\">Gizlilik ve KVKK</a><a aria-current=\"page\" href=\"sinav-gizlilik.html\">Netice Sınav ve Kolluk gizlilik</a><a href=\"kullanim-sartlari.html\">Kullanım şartları</a><a data-cerez-ayar=\"\" href=\"gizlilik.html#cerez\">Çerez tercihleri</a>"
+ },
+ "367cbd0970b0cb93": {
+  "c": "Скачайте Netice бесплатно, создайте экзамен и нажмите «Печать бланка». Бланк готовится под число вопросов, вариантов ответа и варианты буклета вашего экзамена и печатается на обычной бумаге A4 на любом принтере. Печать и считывание бланков бесплатны.",
+  "tr": "Netice'yi ücretsiz indirin, sınavınızı oluşturun ve \"Form yazdır\"a dokunun. Form, sınavınızın soru sayısına, şık sayısına ve kitapçık türlerine göre hazırlanır; herhangi bir yazıcıdan normal A4 kâğıda basılır. Formu basmak ve okutmak ücretsizdir."
+ },
+ "36f8a092853a35bb": {
+  "c": "Что можно выбрать на бланке?",
+  "tr": "Formda neleri seçebilirsiniz?"
  },
  "373d1a7c34ff4927": {
   "c": "Отдельный раздел (и отдельное приложение) для полиции, жандармерии, береговой охраны, ночной охраны и военнослужащих: законодательство, теория, выжимки, банк вопросов, словарь из более чем 880 терминов и инструменты для карьеры в одном месте. <a href=\"#guvenlik\">Смотреть раздел</a>",
@@ -390,6 +790,10 @@
  "377cbe5b58114324": {
   "c": "Работает на телефонах и планшетах Android, iPhone и iPad, компьютерах Windows и Mac. Интерфейс доступен на 15 языках. Ссылки для загрузки — внизу страницы и в <a href=\"indir.html#sinav\">центре загрузок</a>.",
   "tr": "Android telefon ve tabletlerde, iPhone ve iPad'de, Windows ve Mac bilgisayarlarda çalışır. Arayüz 15 dilde kullanılabilir. İndirme bağlantıları sayfanın sonunda ve <a href=\"indir.html#sinav\">indirme merkezinde</a>."
+ },
+ "37d608c52b1181fa": {
+  "c": "Руководство для учителя",
+  "tr": "Öğretmen rehberi"
  },
  "37e2e532329cdf54": {
   "c": "Об установке, приложениях и Pro",
@@ -415,6 +819,10 @@
   "c": "Сканер (Netice)",
   "tr": "Tarayıcı (Netice)"
  },
+ "394dbf7e01493aa5": {
+  "c": "Ученикам: в пробных тестах нетто считается автоматически",
+  "tr": "Öğrenciler için: denemede net kendiliğinden"
+ },
  "39b53dc71b9e80ee": {
   "c": "Купите Pro в программе. Оплата списывается с вашего Apple ID; подписка действует и на iPhone и iPad.",
   "tr": "Pro'yu programın içinden alın. Ödeme Apple Kimliğinizden alınır; iPhone ve iPad'de de geçerlidir."
@@ -423,25 +831,69 @@
   "c": "<span class=\"f-baslik\">Обучение</span><a href=\"kilavuzlar.html\">Руководства</a><a href=\"akademi.html\">Академия Netice</a><a aria-current=\"page\" href=\"ekranlar.html\">Экраны</a><a href=\"ornek-raporlar.html\">Образцы документов</a><a href=\"ozellikler.html\">Возможности Netice</a><a href=\"neden-netice.html\">Почему Netice?</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a aria-current=\"page\" href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
  },
+ "39f710dfec46ad48": {
+  "c": "Калькулятор нетто",
+  "tr": "Net hesaplayıcı"
+ },
+ "3a152b425fc74d11": {
+  "c": "Инструмент считает только нетто. Баллы рассчитываются с коэффициентами, которые зависят от экзамена, теста и года; официальные баллы смотрите в результатах ÖSYM или MEB.",
+  "tr": "Araç yalnız neti hesaplar. Puan hesabı sınava, teste ve yıla göre değişen katsayılarla yapılır; resmî puan için ÖSYM ya da MEB'in açıkladığı sonuçlara bakın."
+ },
  "3a7542a28f7f323e": {
   "c": "Полнотекстовая библиотека из 266 официальных текстов с мгновенным поиском.",
   "tr": "266 resmî metnin tam metin kütüphanesi ve anında arama."
+ },
+ "3b2d262ded116366": {
+  "c": "Результаты класса появляются на телефоне сразу после считывания.",
+  "tr": "Okuma biter bitmez sınıfın sonuçları telefonda."
+ },
+ "3b620fda50325f24": {
+  "c": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">Скачать бесплатно</a><a class=\"btn ghost\" href=\"sinav.html\">Узнать о Netice Sınav</a>",
+  "tr": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav.html\">Netice Sınav'ı incele</a>"
+ },
+ "3c2f563afeb067c6": {
+  "c": "Открыть образец (PDF)",
+  "tr": "Örneği aç (PDF)"
+ },
+ "3c36d3a8e9624d5e": {
+  "c": "<b>Перемешайте варианты ответа.</b> Оставьте на месте те, порядок которых важен: «Все перечисленные», «Ни один» или варианты, упорядоченные по числу.",
+  "tr": "<b>Şıkları karıştırın.</b> \"Hepsi\", \"Hiçbiri\", sayısal sıralı şıklar gibi sırası anlamlı olanları sabit bırakın."
  },
  "3c61d42291ad08bd": {
   "c": "<strong>Мой экзамен</strong><span>Предметы, вопросы и выжимки по выбранному экзамену; репетиция экзамена и смешанный тест.</span>",
   "tr": "<strong>Sınavım</strong><span>Seçtiğiniz kolluk sınavına göre dersler, sorular ve hap bilgi; sınav provası ve karma test.</span>"
  },
+ "3cacd80054d58470": {
+  "c": "Если номер на листе не совпадает со списком, предлагаются наиболее похожие ученики; сопоставление — одним касанием.",
+  "tr": "Numarası listedekiyle tutmayan kâğıtta en yakın öğrenciler önerilir; tek dokunuşla eşleştirirsiniz."
+ },
  "3cd93cb7a68da750": {
   "c": "Netice Kolluk: Требования к кандидатам",
   "tr": "Netice Kolluk: Başvuru şartları"
+ },
+ "3dc590c3a74167b0": {
+  "c": "Не покупайте оптический считыватель: <span class=\"mint\">достаточно телефона.</span>",
+  "tr": "Optik okuyucu cihaz almayın: <span class=\"mint\">telefonunuz yeter.</span>"
  },
  "3de7762f49759658": {
   "c": "Память",
   "tr": "Bellek"
  },
+ "3e5a507591cf8798": {
+  "c": "Бланк ответов · Оптический бланк · Бланк теста",
+  "tr": "Optik form · Cevap kâğıdı · Quiz formu"
+ },
+ "3e92ccf1d2b5231a": {
+  "c": "<a href=\"#karar\">Чек-лист</a>",
+  "tr": "<a href=\"#karar\">Kontrol listesi</a>"
+ },
  "3eb5c8b2276c45fe": {
   "c": "Загрузить Netice в App Store",
   "tr": "Netice'yi App Store'dan indirin"
+ },
+ "3ee20967bc8d9b13": {
+  "c": "Трудный вопрос. Возможно, тема пройдена недостаточно или вопрос сбивает с толку.",
+  "tr": "Zor soru. Konu yeterince işlenmemiş ya da soru kafa karıştırıcı olabilir."
  },
  "3f203cfc61d456e8": {
   "c": "Пошаговое решение для каждого вопроса",
@@ -455,6 +907,10 @@
   "c": "Да. Каждое — отдельное приложение в магазине и загружается отдельно. В Netice Sınav есть и раздел экзаменов и теории Netice Kolluk; инструменты для службы, протоколы и полнотекстовая библиотека есть только в Netice Kolluk.",
   "tr": "Evet. Her biri mağazada ayrı bir uygulamadır ve ayrı iner. Netice Sınav'da Netice Kolluk'un sınav ve konu anlatımı bölümü de vardır; saha araçları, tutanaklar ve tam metin kütüphanesi yalnız Netice Kolluk'tadır."
  },
+ "400120f1a40ceb29": {
+  "c": "<a href=\"#karsilastirma\">Устройство или приложение?</a>",
+  "tr": "<a href=\"#karsilastirma\">Cihaz mı, uygulama mı?</a>"
+ },
  "40a834b72f23f5f1": {
   "c": "Откройте приложение Netice Sınav (если оно не установлено, загрузите его бесплатно ниже).",
   "tr": "Netice Sınav uygulamasını aç (yüklü değilse aşağıdan ücretsiz indir)."
@@ -463,21 +919,77 @@
   "c": "Загрузить Netice в Google Play",
   "tr": "Netice'yi Google Play'den indirin"
  },
+ "41a8634054b919d8": {
+  "c": "Одни и те же вопросы печатаются в другом порядке и с другим расположением ответов. Сосед под тем же номером видит совсем другой вопрос; подглядывать бесполезно. Чтобы оценивание было справедливым, вопросы во всех буклетах должны быть одинаковыми; меняется только их порядок.",
+  "tr": "Aynı sorular, farklı sırada ve farklı şık düzeninde basılır. Yan sıradaki öğrenci aynı numaralı soruda bambaşka bir soru görür; bakarak işaretlemek işe yaramaz. Ölçmenin adil olması için bütün kitapçıklarda soruların aynı olması, yalnız sıralarının değişmesi gerekir."
+ },
  "43633d95c4294e2a": {
   "c": "Загрузить Netice Sınav в Microsoft Store",
   "tr": "Netice Sınav'ı Microsoft Store'dan indirin"
+ },
+ "43d1ec84a80e8f13": {
+  "c": "Нужно ли делать анализ заданий вручную?",
+  "tr": "Madde analizini elle yapmak zorunda mıyım?"
  },
  "43eb0ed13e6b93fa": {
   "c": "<a class=\"chip\" href=\"#okuma\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/scan.png\" width=\"44\">Считывание</a> <a class=\"chip\" href=\"#banka\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/library.png\" width=\"44\">Банк вопросов</a> <a class=\"chip\" href=\"#analiz\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/report.png\" width=\"44\">Анализ</a> <a class=\"chip\" href=\"#yarisma\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/race.png\" width=\"44\">Викторина</a> <a class=\"chip\" href=\"#sunum\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/slides.png\" width=\"44\">Презентация урока</a> <a class=\"chip\" href=\"#veli\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/parents.png\" width=\"44\">Родители</a> <a class=\"chip\" href=\"#fiyatlar\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/pro.png\" width=\"44\">Цены</a>",
   "tr": "<a class=\"chip\" href=\"#okuma\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/scan.png\" width=\"44\"/>Okuma</a> <a class=\"chip\" href=\"#banka\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/library.png\" width=\"44\"/>Soru bankası</a> <a class=\"chip\" href=\"#analiz\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/report.png\" width=\"44\"/>Analiz</a> <a class=\"chip\" href=\"#yarisma\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/race.png\" width=\"44\"/>Yarışma</a> <a class=\"chip\" href=\"#sunum\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/slides.png\" width=\"44\"/>Ders sunumu</a> <a class=\"chip\" href=\"#veli\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/parents.png\" width=\"44\"/>Veliler</a> <a class=\"chip\" href=\"#fiyatlar\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/pro.png\" width=\"44\"/>Fiyatlar</a>"
  },
+ "44bab3f2e0095d3a": {
+  "c": "Чёрные квадраты по краям отмечают четыре угла бланка; не пишите на них и не скрепляйте степлером.",
+  "tr": "Kenardaki siyah kareler formun dört köşesini gösterir; üzerlerine yazı yazılmasın, zımba gelmesin."
+ },
+ "44e6721e47bc2182": {
+  "c": "<b class=\"nh-kayip\">2</b><span>верных снято неверными</span>",
+  "tr": "<b class=\"nh-kayip\">2</b><span>yanlışların götürdüğü doğru</span>"
+ },
+ "44f10847cd137fb1": {
+  "c": "Netice бесплатен?",
+  "tr": "Netice ücretsiz mi?"
+ },
+ "4596304a69deef20": {
+  "c": "<a href=\"#ogretmen\">Учителям</a>",
+  "tr": "<a href=\"#ogretmen\">Öğretmenler için</a>"
+ },
  "45f58b9a5bf3fbfc": {
   "c": "Программы для Windows и Mac",
   "tr": "Windows ve Mac programları"
  },
+ "45f9f1bcfc738895": {
+  "c": "Работает ли без интернета?",
+  "tr": "İnternetsiz çalışır mı?"
+ },
  "468f48ab42f87d6e": {
   "c": "Netice, Netice Sınav и Netice Kolluk загружаются бесплатно; основные функции всегда бесплатны. Pro — по желанию, покупается в каждом приложении через официальный магазин. Данные вашей карты до нас не доходят.",
   "tr": "Netice, Netice Sınav ve Netice Kolluk ücretsiz iner; temel özellikler hep ücretsizdir. Pro isteğe bağlıdır, her uygulamanın içinden resmî mağaza üzerinden alınır. Kart bilgileriniz bize ulaşmaz."
+ },
+ "470fc062f2635a3c": {
+  "c": "Нет. Ни почта, ни номер телефона не нужны; ты начинаешь заниматься сразу, как откроешь приложение. Прогресс хранится на твоём устройстве.",
+  "tr": "Hayır. E-posta ya da telefon numarası istenmez; uygulamayı açtığın an çalışmaya başlarsın. İlerlemen cihazında saklanır."
+ },
+ "47508887dab19f31": {
+  "c": "<b class=\"nh-top\">40</b><span>всего вопросов</span>",
+  "tr": "<b class=\"nh-top\">40</b><span>toplam soru</span>"
+ },
+ "4772f9405d59c7c8": {
+  "c": "<a href=\"#okur\">Какие бланки читает</a>",
+  "tr": "<a href=\"#okur\">Okunan formlar</a>"
+ },
+ "47756bd5090a87a8": {
+  "c": "Нужно ли перемешивать и варианты ответа?",
+  "tr": "Şıkları da karıştırmalı mıyım?"
+ },
+ "477db024d2f8d2f8": {
+  "c": "Образец оптического бланка ответов, короткий бланк теста и именные карточки ответов; как создать свой бланк.",
+  "tr": "Örnek optik cevap kâğıdı, kısa quiz formu ve isimli cevap kartları; kendi formunuzu oluşturma."
+ },
+ "480643738b88230a": {
+  "c": "Обычно с отдельной программой",
+  "tr": "Genellikle ayrı programla"
+ },
+ "48bcafc4a30df640": {
+  "c": "Каким должен быть индекс трудности?",
+  "tr": "Madde güçlük indeksi kaç olmalı?"
  },
  "48c2f81ebe7c2a5c": {
   "c": "105 тем законодательства, более 33 800 вопросов, и их число растёт (у каждого обоснованный ответ), более 8 500 выжимок и словарь правоохранителя из более чем 880 терминов со статьями-основаниями.",
@@ -487,9 +999,25 @@
   "c": "iOS 15 и новее. Подписка Pro общая для iPhone, iPad и Mac.",
   "tr": "iOS 15 ve üzeri. Pro aboneliğiniz iPhone, iPad ve Mac'te ortak."
  },
+ "48f681c31e54da57": {
+  "c": "<b>Пройди пробный тест на время.</b> Время, нетто и результаты по предметам — как на настоящем экзамене. Короткая мелодия напомнит о времени за 10, 5 и 1 минуту до конца.",
+  "tr": "<b>Süreli deneme yap.</b> Gerçek sınav gibi süre, net ve ders ders sonuç. 10, 5 ve 1 dakika kala kısa bir melodi süreyi hatırlatır."
+ },
  "49434eb88c4e7506": {
   "c": "Загрузить Netice Kolluk в Google Play",
   "tr": "Netice Kolluk'u Google Play'den indir"
+ },
+ "495059d60356f37f": {
+  "c": "Оставить пустым или отметить?",
+  "tr": "Boş mu bırakmalı, işaretlemeli mi?"
+ },
+ "498bc4c4d5920955": {
+  "c": "Стандартная ошибка измерения показывает, насколько может колебаться балл ученика. На экзамене с ошибкой 4 балла «истинный» балл ученика, набравшего 68, скорее всего лежит между 64 и 72; помните об этом, принимая решения об учениках чуть ниже проходного балла.",
+  "tr": "Ölçme hatası ise bir öğrencinin puanının ne kadar oynayabileceğini söyler. Ölçme hatası 4 puan olan bir sınavda 68 alan öğrencinin \"gerçek\" puanı büyük olasılıkla 64–72 arasındadır; sınır puanının hemen altında kalan öğrenciler hakkında karar verirken bunu hatırlayın."
+ },
+ "49c3f0279cfcd298": {
+  "c": "<a href=\"#sonra\">После считывания</a>",
+  "tr": "<a href=\"#sonra\">Okuduktan sonra</a>"
  },
  "49dbf698cc6ebb4e": {
   "c": "Считывание бесплатно, Pro — 399 TL в год; первые 14 дней Pro открыт.",
@@ -499,9 +1027,37 @@
   "c": "Netice Kolluk: Шаблоны протоколов",
   "tr": "Netice Kolluk: Tutanak taslakları"
  },
+ "4a43e17196585628": {
+  "c": "На KPSS четыре неверных ответа снимают один верный. Нетто = верные − неверные ÷ 4.",
+  "tr": "KPSS'de dört yanlış bir doğruyu götürür. Net = doğru sayısı − yanlış sayısı ÷ 4."
+ },
  "4a4e87d73c4b8a2b": {
   "c": "Прослушивание законодательства студийным голосом",
   "tr": "Mevzuatı stüdyo sesiyle dinleme"
+ },
+ "4a764b1034771159": {
+  "c": "Netice Sınav правда бесплатный?",
+  "tr": "Netice Sınav gerçekten ücretsiz mi?"
+ },
+ "4abc79022044e785": {
+  "c": "Никуда. Списки учеников и результаты хранятся только на вашем устройстве; Netice не требует аккаунта и не отправляет данные учеников на свой сервер.",
+  "tr": "Hiçbir yere. Öğrenci listeleri ve sonuçlar yalnız sizin cihazınızda saklanır; Netice hesap istemez ve öğrenci bilgilerini kendi sunucusuna göndermez."
+ },
+ "4bbf17523bd71a7f": {
+  "c": "Нет. Бланк Netice печатается на обычной бумаге A4 на любом принтере; камера телефона становится считывателем. На компьютере вы пакетно считываете PDF со сканера.",
+  "tr": "Hayır. Netice'nin optik formunu herhangi bir yazıcıdan normal A4 kâğıda basarsınız; telefonun kamerası okuyucu olur. Bilgisayarda tarayıcıdan gelen PDF'leri toplu okursunuz."
+ },
+ "4c26d8e5fae654ab": {
+  "c": "Пять советов для безупречного считывания",
+  "tr": "Formun kusursuz okunması için beş ipucu"
+ },
+ "4c6fe421baf62b14": {
+  "c": "<span class=\"f-baslik\">Обучение</span><a href=\"rehber.html\">Руководство для учителя</a><a href=\"optik-form.html\">Бесплатный бланк ответов</a><a href=\"kilavuzlar.html\">Руководства пользователя</a><a href=\"akademi.html\">Академия Netice</a><a href=\"ekranlar.html\">Экраны</a><a aria-current=\"page\" href=\"ornek-raporlar.html\">Образцы документов</a><a href=\"ozellikler.html\">Возможности Netice</a><a href=\"neden-netice.html\">Почему Netice?</a>",
+  "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a aria-current=\"page\" href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
+ },
+ "4d414605af4ddc52": {
+  "c": "В этой статье",
+  "tr": "Bu yazıda"
  },
  "4d8fc96e60618cce": {
   "c": "<span class=\"f-baslik\">Поддержка</span><a href=\"indir.html#sss\">Частые вопросы</a><a href=\"sonuc.html\">Мои результаты</a><a href=\"yorumlar.html\">Отзывы пользователей</a><a href=\"reklam-ver.html\">Реклама у нас</a><a href=\"indir.html#iletisim\">Контакты</a>",
@@ -511,9 +1067,17 @@
   "c": "<img alt=\"\" aria-hidden=\"true\" height=\"40\" src=\"img/sinav/simge.png\" width=\"40\"><span><b>Netice Sınav</b><small>Для учащихся и абитуриентов</small></span>",
   "tr": "<img alt=\"\" aria-hidden=\"true\" height=\"40\" src=\"img/sinav/simge.png\" width=\"40\"/><span><b>Netice Sınav</b><small>Öğrenci ve adaylar için</small></span>"
  },
+ "4df03e3e82e50848": {
+  "c": "<span class=\"f-baslik\">Обучение</span><a href=\"rehber.html\">Руководство для учителя</a><a aria-current=\"page\" href=\"optik-form.html\">Бесплатный бланк ответов</a><a href=\"kilavuzlar.html\">Руководства пользователя</a><a href=\"akademi.html\">Академия Netice</a><a href=\"ekranlar.html\">Экраны</a><a href=\"ornek-raporlar.html\">Образцы документов</a><a href=\"ozellikler.html\">Возможности Netice</a><a href=\"neden-netice.html\">Почему Netice?</a>",
+  "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"rehber.html\">Öğretmen rehberi</a><a aria-current=\"page\" href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
+ },
  "4e0032d9d5eda5ed": {
   "c": "Программы для компьютера · Windows и Mac для Netice, Netice Sınav и Netice Kolluk",
   "tr": "Masaüstü programlar · Netice, Netice Sınav ve Netice Kolluk için Windows ve Mac"
+ },
+ "4e28fd7a62edda9e": {
+  "c": "<a href=\"ornek-raporlar.html\">Посмотрите образцы отчётов</a> или узнайте, <a href=\"optik-okuyucu.html\">как работает считывание телефоном</a>.",
+  "tr": "<a href=\"ornek-raporlar.html\">Örnek raporları inceleyin</a> ya da <a href=\"optik-okuyucu.html\">telefonla optik okumanın nasıl çalıştığına</a> bakın."
  },
  "4e492c4141054c65": {
   "c": "Устанавливается за две минуты",
@@ -527,9 +1091,17 @@
   "c": "Netice Kolluk: Поиск в библиотеке",
   "tr": "Netice Kolluk: Kütüphanede arama"
  },
+ "4ebe9661d5c85ee7": {
+  "c": "Чёрно-белой печати достаточно; бледные кружки от принтера с заканчивающимся тонером затрудняют считывание.",
+  "tr": "Siyah-beyaz baskı yeterlidir; toneri azalmış yazıcıda soluk çıkan daireler okunmayı zorlaştırır."
+ },
  "4ed6283c207e11b7": {
   "c": "Нет. Вопросы составляются самостоятельно в соответствии с темами и стилем каждого экзамена. Для официально опубликованных вопросов ссылки в приложении ведут прямо на страницы ÖSYM и MEB (экзаменационный центр и Министерство образования Турции).",
   "tr": "Hayır. Sorular sınavların konu ve soru tarzına uygun olarak özgün hazırlanır. Resmî çıkmış sorular için uygulamadaki bağlantılar sizi doğrudan ÖSYM ve MEB'in sayfalarına götürür."
+ },
+ "4ed8374e81a35bee": {
+  "c": "Пригодится, даже если вы не пользуетесь Netice: считывание бланков ответов телефоном, расчёт нетто, толкование анализа заданий и подготовка вариантов.",
+  "tr": "Netice'yi kullanmasanız da işinize yarar: optik formu telefonla okumak, neti hesaplamak, madde analizini yorumlamak ve kitapçık türlerini hazırlamak."
  },
  "4f08bed1e2e2eaf9": {
   "c": "<a class=\"hub-kart hk-netice\" href=\"netice.html\" role=\"listitem\"> <img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/simge.png\" width=\"64\"> <span class=\"hub-kim\">Я учитель</span> <b class=\"hub-ad\">Netice</b> <span class=\"hub-acik\">Оптическое считывание, банк вопросов, буклеты и анализ экзаменов</span> <span class=\"hub-alt\"><span class=\"hub-d hub-y\">Доступно</span><span class=\"hub-git\">Подробнее</span></span> </a> <a class=\"hub-kart hk-sinav\" href=\"sinav.html\" role=\"listitem\"> <img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/sinav/simge.png\" width=\"64\"> <span class=\"hub-kim\">Я учащийся или абитуриент</span> <b class=\"hub-ad\">Netice Sınav</b> <span class=\"hub-acik\">Теория, выжимки, вопросы и пробные тесты для 185 экзаменов</span> <span class=\"hub-alt\"><span class=\"hub-d hub-y\">Доступно</span><span class=\"hub-git\">Подробнее</span></span> </a> <a class=\"hub-kart hk-kolluk\" href=\"netice-kolluk.html\" role=\"listitem\"> <img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/sinav/kolluk_simge.png\" width=\"64\"> <span class=\"hub-kim\">Я служу в правоохранительных органах</span> <b class=\"hub-ad\">Netice Kolluk</b> <span class=\"hub-acik\">Законодательство, инструменты, протоколы и служебные экзамены</span> <span class=\"hub-alt\"><span class=\"hub-d hub-y\">Доступно</span><span class=\"hub-git\">Подробнее</span></span> </a>",
@@ -547,6 +1119,10 @@
   "c": "<a class=\"btn primary\" href=\"indir.html\">Центр загрузок</a><a class=\"btn ghost\" href=\"indir.html#sss\">Частые вопросы</a>",
   "tr": "<a class=\"btn primary\" href=\"indir.html\">İndirme merkezi</a><a class=\"btn ghost\" href=\"indir.html#sss\">Sık sorulanlar</a>"
  },
+ "4ff5817fb98ed010": {
+  "c": "Бесплатный бланк ответов: <span class=\"mint\">создайте, распечатайте, считайте.</span>",
+  "tr": "Ücretsiz optik form: <span class=\"mint\">oluşturun, yazdırın, okutun.</span>"
+ },
  "501a51f77fc8435b": {
   "c": "<a class=\"fy-s fy-netice\" href=\"#netice\"><img alt=\"\" height=\"36\" src=\"img/simge.png\" width=\"36\"><span><b>Netice</b><small>Учителя и учреждения</small></span></a> <a class=\"fy-s fy-sinav\" href=\"#sinav\"><img alt=\"\" height=\"36\" src=\"img/sinav/simge.png\" width=\"36\"><span><b>Netice Sınav</b><small>Учащиеся и абитуриенты</small></span></a> <a class=\"fy-s fy-kolluk\" href=\"#kolluk\"><img alt=\"\" height=\"36\" src=\"img/sinav/kolluk_simge.png\" width=\"36\"><span><b>Netice Kolluk</b><small>Правоохранители и военнослужащие</small></span></a> <a class=\"fy-s fy-kurum\" href=\"#masaustu\"><img alt=\"\" height=\"36\" src=\"img/canva/devices.webp\" width=\"36\"><span><b>Программы для компьютера</b><small>Windows и Mac</small></span></a>",
   "tr": "<a class=\"fy-s fy-netice\" href=\"#netice\"><img alt=\"\" height=\"36\" src=\"img/simge.png\" width=\"36\"/><span><b>Netice</b><small>Öğretmen ve kurumlar</small></span></a> <a class=\"fy-s fy-sinav\" href=\"#sinav\"><img alt=\"\" height=\"36\" src=\"img/sinav/simge.png\" width=\"36\"/><span><b>Netice Sınav</b><small>Öğrenci ve adaylar</small></span></a> <a class=\"fy-s fy-kolluk\" href=\"#kolluk\"><img alt=\"\" height=\"36\" src=\"img/sinav/kolluk_simge.png\" width=\"36\"/><span><b>Netice Kolluk</b><small>Kolluk ve askerî personel</small></span></a> <a class=\"fy-s fy-kurum\" href=\"#masaustu\"><img alt=\"\" height=\"36\" src=\"img/canva/devices.webp\" width=\"36\"/><span><b>Masaüstü programlar</b><small>Windows ve Mac</small></span></a>"
@@ -559,21 +1135,49 @@
   "c": "Перенеси прогресс с телефона на компьютер с помощью файла резервной копии.",
   "tr": "Telefondaki ilerlemeni yedek dosyasıyla bilgisayara taşı."
  },
+ "513e544e63091f6f": {
+  "c": "В Netice выберите вопросы из своего банка (или пусть они подберутся автоматически по теме и сложности) и задайте число вариантов. <b>До восьми буклетов от A до H</b> с перемешанными вопросами и ответами, каждый со своим ключом, экземпляр учителя и ключ с решениями готовятся вместе; сохраняйте в PDF или редактируемом Word.",
+  "tr": "Netice'de soruları soru bankanızdan seçin (ya da konu ve zorluğa göre otomatik seçtirin), kitapçık türü sayısını belirleyin. Sorular ve şıklar karıştırılmış <b>A'dan H'ye sekize kadar</b> kitapçık, her birinin cevap anahtarı, öğretmen nüshası ve çözümlü cevap anahtarı birlikte hazırlanır; PDF ya da düzenlenebilir Word olarak kaydedersiniz."
+ },
  "5151b2bb0816180b": {
   "c": "Экраны телефона и компьютера, днём и ночью.",
   "tr": "Telefon ve bilgisayar ekranları, gündüz ve gece."
+ },
+ "518c32345ae863e4": {
+  "c": "Вариант буклета: один буклет или до восьми вариантов от A до H (буклеты A–H — функция Pro; открыта первые 14 дней). <a href=\"rehber-kitapcik-turleri.html\">Как готовить варианты буклета?</a>",
+  "tr": "Kitapçık türü: tek kitapçık ya da A'dan H'ye sekize kadar tür (A–H kitapçık Pro özelliğidir; ilk 14 gün açık). <a href=\"rehber-kitapcik-turleri.html\">Kitapçık türleri nasıl hazırlanır?</a>"
+ },
+ "52600860d8db929f": {
+  "c": "Оптическое считывание",
+  "tr": "Optik okuma"
  },
  "52f47d72c327c168": {
   "c": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/library.png\" width=\"44\">Банк вопросов",
   "tr": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/library.png\" width=\"44\"/>Soru bankası"
  },
+ "534ea1a832a89fad": {
+  "c": "Напечатаны имя ученика, класс, номер и данные экзамена; 20 вопросов, 5 вариантов. Netice готовит бланки до 160 вопросов.",
+  "tr": "Öğrenci adı, sınıf, numara ve sınav bilgisi basılı; 20 soru, 5 şık. Netice 160 soruya kadar form hazırlar."
+ },
  "539d1079b5f283fb": {
   "c": "Netice: оптический считыватель, банк вопросов и анализ экзаменов для учителей",
   "tr": "Netice: öğretmenler için optik okuyucu, soru bankası ve sınav analizi"
  },
+ "53a4f2cbcbfe2625": {
+  "c": "Бесплатно для телефона, планшета и компьютера. Без аккаунта, без данных карты.",
+  "tr": "Telefon, tablet ve bilgisayar için ücretsiz. Hesap açmadan, kart bilgisi vermeden."
+ },
  "540c28c5e499ba50": {
   "c": "Три программы",
   "tr": "Üç program"
+ },
+ "54b1e2b43cddc038": {
+  "c": "При считывании положите лист на ровную поверхность и избегайте бликов; при необходимости Netice предупредит: «Свет отражается».",
+  "tr": "Okuturken kâğıdı düz bir zemine koyun, ışığın parlamamasına dikkat edin; Netice gerekirse \"Işık yansıyor\" diye uyarır."
+ },
+ "54b8aef280b383b9": {
+  "c": "Нужна ли специальная оптическая бумага или цветная печать?",
+  "tr": "Özel optik kâğıt ya da renkli baskı gerekir mi?"
  },
  "54bc8cfa55a5f28b": {
   "c": "Цены · Netice, Netice Sınav и Netice Kolluk Pro",
@@ -587,6 +1191,10 @@
   "c": "Всё, что нужно для службы, в одном месте",
   "tr": "Görevin için ne gerekiyorsa tek yerde"
  },
+ "562e4b94f83e6269": {
+  "c": "Netice Sınav предлагает подробные объяснения тем, карточки с ключевыми фактами, более 265 000 вопросов и пробные тесты на время для 185 экзаменов, включая KPSS, YKS, LGS, ALES, DGS, YDS и ÖABT. Твои ошибки автоматически попадают в список повторения; пошаговое решение учит, а не заставляет зубрить.",
+  "tr": "Netice Sınav; KPSS, YKS, LGS, ALES, DGS, YDS ve ÖABT dahil 185 sınav için ayrıntılı konu anlatımı, hap bilgi kartları, 265.000'i aşkın soru ve süreli denemeler sunar. Yanlışların kendiliğinden tekrar listene düşer; adım adım çözüm yolu ezberletmeden öğretir."
+ },
  "56498e07401de000": {
   "c": "Да. С пакетом для учреждений учебный отдел создаёт группу, сотрудники присоединяются по коду; ни аккаунт, ни личные данные не нужны. Для предложения напишите на info@neticeoptik.com.",
   "tr": "Evet. Kurum paketiyle eğitim şubesi bir grup kurar, personel kodla katılır; hesap ya da kişisel bilgi istenmez. Teklif için info@neticeoptik.com adresine yazın."
@@ -595,6 +1203,10 @@
   "c": "<a class=\"chip vitrin\" href=\"#kolluk-mevzuat\">Ответ с источником на службе</a> <a class=\"chip\" href=\"#kolluk-saha\">Инструменты для службы</a> <a class=\"chip\" href=\"#kolluk-sinav\">Экзамен и карьера</a>",
   "tr": "<a class=\"chip vitrin\" href=\"#kolluk-mevzuat\">Sahada kaynaklı cevap</a> <a class=\"chip\" href=\"#kolluk-saha\">Saha araçları</a> <a class=\"chip\" href=\"#kolluk-sinav\">Sınav ve kariyer</a>"
  },
+ "569d63b0a3fdab88": {
+  "c": "Телефоны и планшеты Android, iPhone и iPad, Windows и Mac. На компьютере в пробных тестах можно пользоваться клавишами ← → и A–E.",
+  "tr": "Android telefon ve tablet, iPhone ve iPad, Windows ve Mac. Bilgisayarda deneme çözerken ← → ve A–E tuşlarını kullanabilirsin."
+ },
  "56a64ce2591c4f2d": {
   "c": "Семейство Netice <span class=\"mint\">на вашем компьютере.</span>",
   "tr": "Netice ailesi <span class=\"mint\">bilgisayarınızda.</span>"
@@ -602,6 +1214,14 @@
  "56ebfe3f614458af": {
   "c": "Купите Pro в программе, в разделе Профиль › Pro. Оплата списывается с вашей учётной записи Microsoft.",
   "tr": "Pro'yu programın içinden, Profil › Pro bölümünden alın. Ödeme Microsoft hesabınızdan alınır."
+ },
+ "5741ca5a40cc94ba": {
+  "c": "Бланк ответов, расчёт нетто, анализ заданий.",
+  "tr": "Optik form, net hesaplama, madde analizi."
+ },
+ "57c4bd5e96f9c20e": {
+  "c": "Считайте лист повторно или поверните его.",
+  "tr": "Kâğıdı yeniden okutun ya da döndürün."
  },
  "5855a679fa509b11": {
   "c": "Телефон, планшет и компьютер",
@@ -615,6 +1235,18 @@
   "c": "Официальна ли информация в Netice Kolluk?",
   "tr": "Netice Kolluk'taki bilgiler resmî mi?"
  },
+ "5931d5b6381cba89": {
+  "c": "4 неверных снимают 1 верный",
+  "tr": "4 yanlış 1 doğruyu götürür"
+ },
+ "5a021980f02910bd": {
+  "c": "<a href=\"index.html\">Главная</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Руководство для учителя</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Расчёт нетто</span>",
+  "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Öğretmen rehberi</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Net hesaplama</span>"
+ },
+ "5a473339daacbfcd": {
+  "c": "Хватит считать нетто вручную",
+  "tr": "Netleri elle hesaplamaya son"
+ },
  "5a48046b275134ef": {
   "c": "Ни аккаунта, ни регистрации",
   "tr": "Hesap yok, kayıt yok"
@@ -623,13 +1255,37 @@
   "c": "Windows 10 или 11, 64 бит",
   "tr": "Windows 10 ya da 11, 64 bit"
  },
+ "5a9e355a5ab05a91": {
+  "c": "Можно ли распечатать и использовать образец PDF с этой страницы?",
+  "tr": "Sayfadaki örnek PDF'i basıp kullanabilir miyim?"
+ },
  "5ad3bc5e3cae25e3": {
   "c": "<span class=\"f-baslik\">Приложения</span><a href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a aria-current=\"page\" href=\"masaustu.html\">Программы для компьютера</a><a href=\"indir.html\">Центр загрузок</a><a href=\"fiyatlar.html\">Цены</a>",
   "tr": "<span class=\"f-baslik\">Uygulamalar</span><a href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a aria-current=\"page\" href=\"masaustu.html\">Masaüstü programlar</a><a href=\"indir.html\">İndirme merkezi</a><a href=\"fiyatlar.html\">Fiyatlar</a>"
  },
+ "5adedbc0e5acf940": {
+  "c": "Три самые частые ошибки",
+  "tr": "En sık yapılan üç hata"
+ },
  "5aff7368fd670980": {
   "c": "<img alt=\"Netice Kolluk logosu\" class=\"ikon lg\" height=\"64\" src=\"img/sinav/kolluk_simge.png\" width=\"64\"><span class=\"eyebrow\">Для полиции, жандармерии и военнослужащих · Netice Kolluk</span>",
   "tr": "<img alt=\"Netice Kolluk logosu\" class=\"ikon lg\" height=\"64\" src=\"img/sinav/kolluk_simge.png\" width=\"64\"/><span class=\"eyebrow\">Polis, jandarma ve askerî personel için · Netice Kolluk</span>"
+ },
+ "5b25bcef8e80bc74": {
+  "c": "<b>Вопрос, исправленный позже, меняют только в одном буклете.</b> В двух вариантах оказываются разные вопросы.",
+  "tr": "<b>Sonradan düzeltilen soru tek kitapçığa işlenir.</b> İki kitapçıkta farklı soru sorulmuş olur."
+ },
+ "5b35acda6b8833a8": {
+  "c": "Анализ экзамена в Netice.",
+  "tr": "Netice'de sınav analizi."
+ },
+ "5b8c6f4a71786e2c": {
+  "c": "YKS: TYT и AYT",
+  "tr": "YKS: TYT ve AYT"
+ },
+ "5b8ec51a5f4d7c51": {
+  "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Скачать бесплатно</a><a class=\"btn ghost\" href=\"ornek-raporlar.html\">Образцы отчётов</a>",
+  "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"ornek-raporlar.html\">Örnek raporlar</a>"
  },
  "5bd5fcaaa83d031c": {
   "c": "От бумаги до результата за секунды",
@@ -659,6 +1315,14 @@
   "c": "<img alt=\"Netice logosu\" class=\"ikon lg\" height=\"64\" src=\"img/simge.png\" width=\"64\"><span class=\"eyebrow\">Для учителей и учреждений · Netice</span>",
   "tr": "<img alt=\"Netice logosu\" class=\"ikon lg\" height=\"64\" src=\"img/simge.png\" width=\"64\"/><span class=\"eyebrow\">Öğretmen ve kurumlar için · Netice</span>"
  },
+ "5e3dd0fdbcae821d": {
+  "c": "Каким должен быть KR-20?",
+  "tr": "KR-20 kaç olmalı?"
+ },
+ "5e6c651b217eab68": {
+  "c": "<b>Перемешайте порядок вопросов.</b> Держите вместе вопросы к одному тексту или вопросы, опирающиеся на предыдущий («Исходя из этого…»).",
+  "tr": "<b>Soru sırasını karıştırın.</b> Okuma parçasına bağlı soruları ya da \"Buna göre…\" diye önceki soruya dayanan soruları birlikte tutun."
+ },
  "5e7a3cf0f70e6f88": {
   "c": "Для правоохранительных органов и военнослужащих",
   "tr": "Kolluk ve askerî personel için"
@@ -667,13 +1331,33 @@
   "c": "<strong>Официальные объявления</strong><span>Объявления учреждений об экзаменах и наборе в одной ленте, с указанием источника.</span>",
   "tr": "<strong>Resmî duyurular</strong><span>Kurumların sınav ve alım duyuruları tek akışta, kaynağıyla.</span>"
  },
+ "5eb31d16a1f324f3": {
+  "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Скачать бесплатно</a>",
+  "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a>"
+ },
  "5f15eb86b268949d": {
   "c": "Все классы и все экзамены на одном экране",
   "tr": "Bütün sınıflar, bütün sınavlar tek ekranda"
  },
+ "5f658f1e4a1c347c": {
+  "c": "Пример: 30 верных, 8 неверных",
+  "tr": "Örnek: 30 doğru, 8 yanlış"
+ },
  "5f91ac1ef114cd60": {
   "c": "Pro покупается в программе через Microsoft Store или Apple.",
   "tr": "Pro'yu programın içinden Microsoft Store ya da Apple ile alırsınız."
+ },
+ "5ffd296c20d81543": {
+  "c": "<b>Поделитесь отчётом.</b> Баллы, нетто, рейтинг, анализ по вопросам и темам готовы. Распечатайте отчёт с официальной шапкой, выгрузите в Excel и отправьте табели родителям.",
+  "tr": "<b>Raporu paylaşın.</b> Puan, net, sıralama, soru ve konu analizi hazır. Resmî başlıklı raporu yazdırın, Excel'e aktarın, karneleri velilere gönderin."
+ },
+ "6040101f4202a8a3": {
+  "c": "Двухколоночная страница экзаменационного буклета, подготовленная в Netice",
+  "tr": "Netice ile hazırlanmış iki sütunlu sınav kitapçığı sayfası"
+ },
+ "606a854a73886037": {
+  "c": "Попробуйте бесплатно с Netice",
+  "tr": "Netice ile ücretsiz deneyin"
  },
  "606d11da754c0486": {
   "c": "Бесплатно для телефона, планшета и компьютера; каждое приложение загружается из официального магазина устройства.",
@@ -687,9 +1371,21 @@
   "c": "Одинаково во всех трёх",
   "tr": "Üçünde de aynı"
  },
+ "616202dd2e958fdd": {
+  "c": "Мы хотим использовать файлы cookie Google Analytics и Meta (Facebook, Instagram), чтобы измерять, как используется наш сайт и работает ли наша реклама. Данные учеников и экзаменов из приложения никогда не попадают в эти cookie. <a href=\"gizlilik.html#cerez\">Подробнее</a>",
+  "tr": "Sitemizin nasıl kullanıldığını ve reklamlarımızın işe yarayıp yaramadığını ölçmek için Google Analytics ve Meta (Facebook, Instagram) çerezlerini kullanmak istiyoruz. Uygulamadaki öğrenci ve sınav bilgileriniz bu çerezlere hiç girmez. <a href=\"gizlilik.html#cerez\">Ayrıntılar</a>"
+ },
  "61722142f5aff94b": {
   "c": "Не нужны ни e-mail, ни номер телефона, ни пароль. Вы начинаете работать сразу после открытия приложения.",
   "tr": "E-posta, telefon numarası ya da şifre istenmez. Uygulamayı açtığınız an kullanmaya başlarsınız."
+ },
+ "61c91e855ac2f791": {
+  "c": "Netice считывает бланки ответов телефоном; анализ заданий, KR-20 и анализ по темам за секунды. Бесплатно, без регистрации.",
+  "tr": "Netice optik formları telefonla okur; madde analizi, KR-20 ve konu analizi saniyeler içinde. Ücretsiz, kayıt gerekmez."
+ },
+ "61ca627a0f95d82b": {
+  "c": "Мобильность",
+  "tr": "Taşınabilirlik"
  },
  "61d9ad1eb9884eb6": {
   "c": "Широкое боковое меню, ярлыки панели и экран «Экзамены» в две колонки.",
@@ -702,6 +1398,10 @@
  "6261700408d9add0": {
   "c": "Да. Программа не требует аккаунта и личных данных, данные остаются на этом компьютере. Для лицензии учреждения напишите на info@neticeoptik.com.",
   "tr": "Evet. Program hesap ya da kişisel bilgi istemez, veriler o bilgisayarda kalır. Kurum lisansı için info@neticeoptik.com adresine yazabilirsiniz."
+ },
+ "62781d64b47e3c16": {
+  "c": "<b>Ученик не отмечает вариант буклета.</b> Лист проверяется не тем ключом.",
+  "tr": "<b>Öğrenci kitapçık türünü işaretlemez.</b> Kâğıt yanlış anahtarla puanlanır."
  },
  "63fd4b1e96d3539c": {
   "c": "В пробном тесте панель «Все вопросы» всегда открыта справа; решайте клавишами ← → и A–E.",
@@ -723,25 +1423,117 @@
   "c": "Первые 14 дней открыты все функции Pro, данные карты не нужны. Покупка через Google Play на Android, Apple на iPhone, iPad и Mac и Microsoft Store на Windows.",
   "tr": "İlk 14 gün bütün Pro özellikleri açık, kart bilgisi istenmez. Android'de Google Play, iPhone, iPad ve Mac'te Apple, Windows'ta Microsoft Store üzerinden alınır."
  },
+ "668ef959adaf5d62": {
+  "c": "Название и логотип вашего учреждения; заголовки для школ, курсов, вузов, Полицейской академии, военных училищ и школ жандармерии.",
+  "tr": "Kurumunuzun adı ve logosu; okul, dershane, üniversite, Polis Akademisi, Askeri Okullar ve Jandarma Okulları için başlıklar."
+ },
+ "670b91b15b2c5e78": {
+  "c": "Команда Netice · 21 декабря 2026 г. · 7 мин чтения",
+  "tr": "Netice ekibi · 21 Aralık 2026 · 7 dakikalık okuma"
+ },
  "670f31c4df607c29": {
   "c": "Перетащите PDF, отсканированные школьным сканером, — Netice считает их все.",
   "tr": "Okul tarayıcısıyla taradığınız PDF'leri sürükleyip bırakın, Netice hepsini okusun."
+ },
+ "6733e581a9871706": {
+  "c": "Приложение оптического считывания: считывайте бланки ответов телефоном · Netice",
+  "tr": "Optik okuyucu uygulaması: telefonla optik form okuma · Netice"
  },
  "673bef9235315a23": {
   "c": "Считывает бланки ответов камерой или со сканера; баллы, нетто, анализ по темам и табель готовы сразу. Первые 14 дней функции Pro открыты.",
   "tr": "Optik formları kamerayla ya da tarayıcıdan okur; puan, net, konu analizi ve karne anında hazır. İlk 14 gün Pro özellikleri açık."
  },
+ "67e57190596b21e9": {
+  "c": "Нужен ли оптический считыватель или специальная бумага?",
+  "tr": "Optik okuyucu cihaz ya da özel kâğıt gerekir mi?"
+ },
+ "67f2f65c98a2f753": {
+  "c": "<a href=\"#ipuclari\">Советы по считыванию</a>",
+  "tr": "<a href=\"#ipuclari\">Okuma ipuçları</a>"
+ },
+ "6806b6d582eb56db": {
+  "c": "Обычный A4 с любого принтера",
+  "tr": "Her yazıcıdan normal A4"
+ },
  "69154ead99755a1a": {
   "c": "Цены указаны для Турции; приложение и магазин показывают цену для вашей страны. Групповые лицензии для школ и учреждений: <a href=\"fiyatlar.html#kurum\">пакеты для учреждений</a>.",
   "tr": "Fiyatlar Türkiye içindir; uygulama ve mağaza sizin ülkenizin fiyatını gösterir. Okullar ve kurumlar için toplu lisans: <a href=\"fiyatlar.html#kurum\">kurum paketleri</a>."
+ },
+ "6980f067986afd6d": {
+  "c": "0,70 и выше",
+  "tr": "0,70 ve üstü"
+ },
+ "699779db8dc38a18": {
+  "c": "Правила KPSS, YKS, LGS, ALES, DGS и YDS; бесплатный инструмент, который мгновенно считает нетто.",
+  "tr": "KPSS, YKS, LGS, ALES, DGS ve YDS kuralları; netinizi anında bulan ücretsiz araç."
+ },
+ "6a1e9c098bc16147": {
+  "c": "<b>Коротко</b>Напечатайте бланк в масштабе 100 % на обычном A4, положите на ровную, хорошо освещённую поверхность и держите камеру так, чтобы были видны все четыре угловых квадрата. Netice сам находит, выравнивает и считывает лист, а если не может, называет причину.",
+  "tr": "<b>Kısaca</b>Formu %100 ölçekle normal A4'e basın, kâğıdı düz ve aydınlık bir zemine koyun, kamerayı dört köşe karesi görünecek şekilde tutun. Netice kâğıdı kendisi bulur, düzeltir ve okur; okuyamadığı kâğıdın nedenini de söyler."
+ },
+ "6a9b1fe81324c980": {
+  "c": "Держите телефон неподвижно и кладите листы под камеру по одному. Каждое считывание подтверждается звуком, вибрацией и зелёным светом.",
+  "tr": "Telefonu sabit tutun, kâğıtları sırayla kameranın altına koyun. Her okumada ses, titreşim ve yeşil ışık haber verir."
+ },
+ "6af8e97697abc4a9": {
+  "c": "<b>Прочитай тему.</b> Каждая тема объясняется академическим, но понятным языком, с разобранными примерами и советами к экзамену. Мало времени? Переходи к краткому конспекту и карточкам.",
+  "tr": "<b>Konuyu oku.</b> Her konu akademik ama anlaşılır bir dille, çözümlü örneklerle ve sınav ipuçlarıyla anlatılır. Vaktin azsa kısa özete ve hap bilgi kartlarına geç."
+ },
+ "6b19f0c8d838f4f2": {
+  "c": "YKS (TYT, AYT, YDT)",
+  "tr": "YKS (TYT, AYT, YDT)"
+ },
+ "6b9c686724c67735": {
+  "c": "Правила со временем могут меняться; перед экзаменом сверьтесь с руководством ÖSYM или MEB на текущий год.",
+  "tr": "Kurallar yıllar içinde değişebilir; sınava girmeden önce ÖSYM ya da MEB'in o yılki kılavuzuna bakın."
+ },
+ "6bab6a4efc65f4d3": {
+  "c": "Вводное видео Netice",
+  "tr": "Netice tanıtım videosu"
+ },
+ "6bcf6a3c9f4dcba2": {
+  "c": "KPSS",
+  "tr": "KPSS"
+ },
+ "6c2b585622ddd730": {
+  "c": "При печати выберите <b>«Фактический размер» или «100 %»</b>; «По размеру страницы» уменьшает бланк.",
+  "tr": "Yazdırırken <b>\"Gerçek boyut\" ya da \"%100\"</b> seçin; \"Sayfaya sığdır\" formu küçültür."
+ },
+ "6d536b6e47015639": {
+  "c": "Напечатайте бланк на обычном A4 и считайте телефоном; отчёт готов за секунды. Без регистрации, данные остаются на вашем устройстве.",
+  "tr": "Formu normal A4'e basın, telefonla okutun; rapor saniyeler içinde hazır. Kayıt gerekmez, verileriniz cihazınızda."
+ },
+ "6d780fd2052d74f3": {
+  "c": "Сколько вариантов буклета использовать?",
+  "tr": "Kaç kitapçık türü kullanmalıyım?"
+ },
+ "6da3d2147735e062": {
+  "c": "<a href=\"rehber-madde-analizi.html\">Как толковать анализ заданий?</a>",
+  "tr": "<a href=\"rehber-madde-analizi.html\">Madde analizi nasıl yorumlanır?</a>"
  },
  "6e8085fb21137fbc": {
   "c": "Анализ класса и школы, отчёт за период, табели и массовая рассылка родителям.",
   "tr": "Sınıf ve okul analizi, dönem sonu raporu, karneler ve velilere toplu gönderim."
  },
+ "6eabc1ee51493f92": {
+  "c": "1. Перед считыванием: правильный бланк, правильная печать",
+  "tr": "1. Okumadan önce: doğru form, doğru baskı"
+ },
+ "6edeeadde39863c8": {
+  "c": "<span>Без регистрации</span><span>Все три скачиваются бесплатно</span><span>Работает без интернета</span><span>15 языков</span><span>Android, iPhone, iPad, Windows, Mac</span>",
+  "tr": "<span>Kayıt gerekmez</span><span>Üçü de ücretsiz iner</span><span>İnternetsiz çalışır</span><span>15 dil</span><span>Android, iPhone, iPad, Windows, Mac</span>"
+ },
  "6f1d7f8e58ddd0a2": {
   "c": "<span class=\"f-baslik\">Поддержка</span><a href=\"indir.html#sss\">Частые вопросы</a><a aria-current=\"page\" href=\"sonuc.html\">Мои результаты</a><a href=\"yorumlar.html\">Отзывы пользователей</a><a href=\"reklam-ver.html\">Реклама у нас</a><a href=\"indir.html#iletisim\">Контакты</a>",
   "tr": "<span class=\"f-baslik\">Destek</span><a href=\"indir.html#sss\">Sık sorulan sorular</a><a aria-current=\"page\" href=\"sonuc.html\">Sonuçlarım</a><a href=\"yorumlar.html\">Kullanıcı yorumları</a><a href=\"reklam-ver.html\">Reklam verin</a><a href=\"indir.html#iletisim\">İletişim</a>"
+ },
+ "6f4a71e2b898eef9": {
+  "c": "<a href=\"#pdf\">Пакетное считывание PDF</a>",
+  "tr": "<a href=\"#pdf\">PDF ile toplu okuma</a>"
+ },
+ "6f8b360830461e9d": {
+  "c": "Да. Для бланков других издательств вы один раз задаёте шаблон; затем Netice считывает и их.",
+  "tr": "Evet. Başka yayınevlerinin formları için bir kez şablon tanımlarsınız; Netice o formu da okur."
  },
  "6fc635205241b010": {
   "c": "Экзамен и карьера",
@@ -755,13 +1547,41 @@
   "c": "Загрузить Netice Kolluk в Mac App Store",
   "tr": "Netice Kolluk'u Mac App Store'dan indirin"
  },
+ "7185bf99daa88fc6": {
+  "c": "<b>Распечатайте бланк.</b> Создайте экзамен и введите ключ или считайте его фото. Напечатайте бланк через «Печать бланка»; при желании на нём будет имя каждого ученика.",
+  "tr": "<b>Formu yazdırın.</b> Sınavı oluşturun, cevap anahtarını girin ya da anahtarın fotoğrafını okutun. \"Form yazdır\" ile optik formu basın; isterseniz her öğrencinin adı formda yazılı gelir."
+ },
+ "71b66e2ad2a4a53a": {
+  "c": "Посмотрите образцы и создайте свой бланк в приложении.",
+  "tr": "Örnek formları inceleyin, kendinizinkini uygulamada oluşturun."
+ },
  "71e003ae53871d2b": {
   "c": "Бесплатно для телефона, планшета и компьютера. Аккаунт не нужен; прогресс остаётся на твоём устройстве.",
   "tr": "Telefon, tablet ve bilgisayar için ücretsiz. Hesap istemez; ilerlemen cihazında kalır."
  },
+ "7229db98b9332509": {
+  "c": "Трудность (p), дискриминативность (r), анализ дистракторов и KR-20: какой вопрос оставить, а какой убрать?",
+  "tr": "Güçlük (p), ayırt edicilik (r), çeldirici analizi ve KR-20: hangi soru kalmalı, hangisi gitmeli?"
+ },
+ "72c624cc00c630bd": {
+  "c": "6- или 10-значный номер ученика; машинный код на бланке сам относит его к нужному экзамену и ученику.",
+  "tr": "6 ya da 10 haneli öğrenci numarası; formdaki makine kodu kâğıdı doğru sınava ve öğrenciye kendiliğinden yerleştirir."
+ },
  "73c435690f2d779b": {
   "c": "Нажмите значок «Microsoft Store» выше или найдите название программы в Microsoft Store.",
   "tr": "Yukarıdaki \"Microsoft Store'dan\" rozetine tıklayın ya da Microsoft Store'da programın adını aratın."
+ },
+ "742baf49d5d0234a": {
+  "c": "<b>Нетто = Верные − (Неверные ÷ k)</b>. Здесь k — сколько неверных снимают один верный. Пустые вопросы не учитываются.",
+  "tr": "<b>Net = Doğru − (Yanlış ÷ k)</b>. Burada k, kaç yanlışın bir doğruyu götürdüğüdür. Boş bırakılan sorular hesaba girmez."
+ },
+ "743a9d03dfac7808": {
+  "c": "Нужно ли регистрироваться?",
+  "tr": "Üye olmam gerekiyor mu?"
+ },
+ "750e8cf2bd94281e": {
+  "c": "Да. Объяснения тем, ключевые факты, вопросы и пробные тесты на время бесплатны. Необязательный Pro убирает рекламу и открывает пошаговое решение и подкаст со студийным голосом: 59 TL в месяц, 349 TL в год.",
+  "tr": "Evet. Konu anlatımları, hap bilgiler, sorular ve süreli denemeler ücretsizdir. İsteğe bağlı Pro reklamları kaldırır, adım adım çözüm yolunu ve stüdyo sesli podcast'i açar: aylık 59 TL, yıllık 349 TL."
  },
  "7510147da6b7da7e": {
   "c": "<span class=\"aile-durum\">Android, iPhone, Windows, Mac</span><span class=\"aile-git\">Подробнее о Netice</span>",
@@ -787,6 +1607,10 @@
   "c": "Для Pro откройте в приложении <b>Профиль › Pro</b>. Оплата списывается с вашего аккаунта Google Play.",
   "tr": "Pro için uygulamada <b>Profil › Pro</b>'ya girin. Ödeme Google Play hesabınızdan alınır."
  },
+ "760551e81ab1e2c8": {
+  "c": "Бесплатный бланк ответов",
+  "tr": "Ücretsiz optik form"
+ },
  "760a840c421a1c06": {
   "c": "Загрузить Netice Kolluk в Mac App Store",
   "tr": "Netice Kolluk'u Mac App Store'dan indir"
@@ -799,13 +1623,57 @@
   "c": "Руководства трёх приложений в PDF на 15 языках.",
   "tr": "Üç uygulamanın kılavuzu, 15 dilde PDF."
  },
+ "76bb23db36d42ccf": {
+  "c": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">Скачать бесплатно</a><a class=\"btn ghost\" href=\"sinav.html\">Все возможности</a>",
+  "tr": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav.html\">Bütün özellikler</a>"
+ },
+ "76c861d5fbb25225": {
+  "c": "<span class=\"f-baslik\">Обучение</span><a href=\"rehber.html\">Руководство для учителя</a><a href=\"optik-form.html\">Бесплатный бланк ответов</a><a href=\"kilavuzlar.html\">Руководства пользователя</a><a href=\"akademi.html\">Академия Netice</a><a href=\"ekranlar.html\">Экраны</a><a href=\"ornek-raporlar.html\">Образцы документов</a><a aria-current=\"page\" href=\"ozellikler.html\">Возможности Netice</a><a href=\"neden-netice.html\">Почему Netice?</a>",
+  "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a aria-current=\"page\" href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
+ },
  "76e065e20933ea77": {
   "c": "<a class=\"btn primary\" href=\"indir.html\">Загрузить Netice</a><a class=\"btn ghost\" href=\"sinav.html\">Netice Sınav</a><a class=\"btn ghost\" href=\"netice-kolluk.html\">Netice Kolluk</a><a class=\"btn ghost\" href=\"ornek-raporlar.html\">Образцы отчётов</a>",
   "tr": "<a class=\"btn primary\" href=\"indir.html\">Netice'yi indir</a><a class=\"btn ghost\" href=\"sinav.html\">Netice Sınav</a><a class=\"btn ghost\" href=\"netice-kolluk.html\">Netice Kolluk</a><a class=\"btn ghost\" href=\"ornek-raporlar.html\">Örnek raporlar</a>"
  },
+ "770f62753ab4e29c": {
+  "c": "Начни сегодня",
+  "tr": "Bugün başla"
+ },
+ "775cd4d47c8eab6f": {
+  "c": "Доля правильных ответов, трудность и дискриминативность по вопросам в программе Netice для компьютера",
+  "tr": "Netice bilgisayar programında soru bazında doğru oranları, güçlük ve ayırt edicilik"
+ },
+ "777052f0eba5c5c2": {
+  "c": "Может ли он считывать бланки издательств или других компаний?",
+  "tr": "Yayınevlerinin ya da başka firmaların formlarını okuyabilir mi?"
+ },
+ "778bb90f5f1278d6": {
+  "c": "Рассчитать",
+  "tr": "Hesapla"
+ },
  "77b45b540dc53fb2": {
   "c": "<strong>Калькулятор сроков</strong><span>Сроки задержания, жалобы и обжалования; автоматически от момента задержания, с правовым основанием.</span>",
   "tr": "<strong>Süre hesaplayıcı</strong><span>Gözaltı, şikâyet ve itiraz süreleri; yakalama anına göre otomatik, dayanağıyla.</span>"
+ },
+ "7801ebe4246a4489": {
+  "c": "Любой учитель без оптического считывателя может за секунды считать экзаменационные листы телефоном из кармана. В этом руководстве — каждый шаг, от печати бланка до нечитаемого листа.",
+  "tr": "Optik okuyucu cihazı olmayan her öğretmen, cebindeki telefonla sınav kâğıtlarını saniyeler içinde okuyabilir. Bu rehberde formu yazdırmaktan okunamayan kâğıda kadar her adımı anlatıyoruz."
+ },
+ "783ad669c564187c": {
+  "c": "Статьи руководства",
+  "tr": "Rehber yazıları"
+ },
+ "787cfc64f7cf2d66": {
+  "c": "Пошагово при подготовке вручную",
+  "tr": "Elle hazırlarken adım adım"
+ },
+ "7898be0acec81907": {
+  "c": "Сколько вопросов может быть на бланке?",
+  "tr": "Kaç soruluk form hazırlanabilir?"
+ },
+ "7908578e958d47b1": {
+  "c": "Если лист сильно повреждён, введите ответы вручную; при ручном вводе обязательно выбрать вариант буклета, чтобы лист не проверялся не тем ключом.",
+  "tr": "Kâğıt çok yıpranmışsa cevapları elle girin; elle girişte kitapçık türünü seçmek zorunludur, böylece yanlış anahtarla puanlanmaz."
  },
  "798c3e1e998206aa": {
   "c": "Процессор x64",
@@ -815,9 +1683,17 @@
   "c": "Действует ли одна подписка на телефоне и компьютере?",
   "tr": "Telefon ve bilgisayarda aynı abonelik geçerli mi?"
  },
+ "7a5c61c2010a6eef": {
+  "c": "30 − 8 ÷ 4 = 28 нетто",
+  "tr": "30 − 8 ÷ 4 = 28 net"
+ },
  "7a7f9812ecdbb28f": {
   "c": "<span class=\"f-baslik\">Правовая информация</span><a aria-current=\"page\" href=\"gizlilik.html\">Конфиденциальность и KVKK</a><a href=\"sinav-gizlilik.html\">Конфиденциальность Netice Sınav и Kolluk</a><a href=\"kullanim-sartlari.html\">Условия использования</a><a data-cerez-ayar=\"\" href=\"gizlilik.html#cerez\">Настройки cookie</a>",
   "tr": "<span class=\"f-baslik\">Yasal</span><a aria-current=\"page\" href=\"gizlilik.html\">Gizlilik ve KVKK</a><a href=\"sinav-gizlilik.html\">Netice Sınav ve Kolluk gizlilik</a><a href=\"kullanim-sartlari.html\">Kullanım şartları</a><a data-cerez-ayar=\"\" href=\"gizlilik.html#cerez\">Çerez tercihleri</a>"
+ },
+ "7adbc20c7b25cf75": {
+  "c": "Объяснение темы на экране телефона Netice Sınav",
+  "tr": "Netice Sınav telefon ekranında konu anlatımı"
  },
  "7ae2a53994139096": {
   "c": "Программы для Windows всех трёх приложений загружаются из Microsoft Store, для Mac — из Mac App Store. На большом экране: пакетное считывание PDF, широкая теория, законодательство и печать протоколов.",
@@ -826,6 +1702,10 @@
  "7aed55e7f5c64d0e": {
   "c": "Действует ли моя подписка Pro с телефона на компьютере?",
   "tr": "Telefondaki Pro aboneliğim bilgisayarda geçerli mi?"
+ },
+ "7b145ea582ef8287": {
+  "c": "Бесплатный бланк ответов: создайте, распечатайте, считайте · Netice",
+  "tr": "Ücretsiz optik form: oluşturun, yazdırın, okutun · Netice"
  },
  "7b38f0ec56428361": {
   "c": "<a class=\"btn primary\" href=\"#indir\">Загрузить бесплатно</a> <a class=\"btn ghost\" href=\"#videolar\">Смотреть видео</a> <a class=\"btn ghost\" href=\"#ozellikler\">Что внутри?</a>",
@@ -839,9 +1719,45 @@
   "c": "Управляй с компьютера викториной в реальном времени с друзьями в одной сети Wi-Fi.",
   "tr": "Aynı Wi-Fi'daki arkadaşlarınla canlı yarışmayı bilgisayardan yönet."
  },
+ "7d02fce2fa1c2968": {
+  "c": "В Netice бланк печатается прямо из экзамена: число вопросов, вариантов ответа, варианты буклета и имена учеников готовятся для этого экзамена. <a href=\"optik-form.html\">Посмотреть образцы бланков.</a>",
+  "tr": "Netice'de formu sınavın kendisinden yazdırırsınız: soru sayısı, şık sayısı, kitapçık türleri ve öğrenci adları sınava göre hazırlanır. <a href=\"optik-form.html\">Örnek formları görün.</a>"
+ },
+ "7d8af1c32755eac0": {
+  "c": "Значение p",
+  "tr": "p değeri"
+ },
+ "7da04ae68c4a1b77": {
+  "c": "Никаких скрепок, записей или подписей на угловых квадратах.",
+  "tr": "Köşe karelerine zımba, not ya da imza gelmesin."
+ },
  "7e15381d92f830fa": {
   "c": "О программах для компьютера",
   "tr": "Masaüstü programlar hakkında"
+ },
+ "7e1888c32e0b5896": {
+  "c": "Ниже 0,20",
+  "tr": "0,20 altı"
+ },
+ "7e664d0c908a0de6": {
+  "c": "Введи число верных и неверных ответов и сразу увидишь своё нетто.",
+  "tr": "Doğru ve yanlış sayını gir, netini anında gör."
+ },
+ "7e924610ade1ff39": {
+  "c": "Готовы шаблоны пробных экзаменов LGS, TYT, AYT и KPSS в Турции.",
+  "tr": "Türkiye'de LGS, TYT, AYT ve KPSS deneme düzenleri hazır."
+ },
+ "7ef8d2cfd32804e4": {
+  "c": "Считай нетто правильно",
+  "tr": "Netini doğru hesapla"
+ },
+ "7f5de31695aaeeb1": {
+  "c": "<b>Окончательно утвердите вариант A.</b> Не готовьте B, пока не закончены все исправления; иначе позднюю правку придётся вносить в оба варианта по отдельности.",
+  "tr": "<b>A kitapçığını kesinleştirin.</b> Bütün düzeltmeleri bitirmeden B'yi hazırlamayın; sonradan yapılan düzeltme iki kitapçığa ayrı ayrı işlenmek zorunda kalır."
+ },
+ "7fcd19adf5afc592": {
+  "c": "Ниже 0,30",
+  "tr": "0,30 altı"
  },
  "80394dff36a51bb5": {
   "c": "Да. У всех трёх приложений есть программа для Windows (Microsoft Store) и Mac (Mac App Store). Подробнее на странице <a href=\"masaustu.html\">Программы для компьютера</a>.",
@@ -850,6 +1766,18 @@
  "81e8cc2824ad5774": {
   "c": "<a class=\"btn primary\" href=\"indir.html\">Центр загрузок</a><a class=\"btn ghost\" href=\"masaustu.html\">Программы для компьютера</a>",
   "tr": "<a class=\"btn primary\" href=\"indir.html\">İndirme merkezi</a><a class=\"btn ghost\" href=\"masaustu.html\">Masaüstü programlar</a>"
+ },
+ "82145c69c19453c7": {
+  "c": "Сколько неверных снимают один верный на KPSS?",
+  "tr": "KPSS'de kaç yanlış bir doğruyu götürür?"
+ },
+ "82dddb60467d26a3": {
+  "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Скачать бесплатно</a><a class=\"btn ghost\" href=\"#ornekler\">Образцы бланков</a>",
+  "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"#ornekler\">Örnek formlar</a>"
+ },
+ "82f44dd6a3033615": {
+  "c": "Объяснения тем на телефоне; на широком экране компьютера.",
+  "tr": "Konu anlatımı telefonda; bilgisayarda geniş ekranda."
  },
  "831891abac43ac5f": {
   "c": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/report.png\" width=\"44\">Поделитесь отчётом",
@@ -867,9 +1795,29 @@
   "c": "Не нужны ни считывающее устройство, ни специальная бумага; перекошенные и затенённые листы выравниваются.",
   "tr": "Okuyucu cihaz ya da özel kâğıt gerekmez; eğik, gölgeli kâğıtlar düzeltilir."
  },
+ "83ecb7b1002b2a05": {
+  "c": "Архивная страница с закрашенными правильными ответами; для проверки и апелляций.",
+  "tr": "Doğru şıkları karartılmış arşiv sayfası; kontrol ve itirazlar için."
+ },
+ "84836ad957bed6c2": {
+  "c": "<a href=\"#seri\">Серийное считывание</a>",
+  "tr": "<a href=\"#seri\">Seri okuma</a>"
+ },
+ "84d2a6df82ed9856": {
+  "c": "Читайте, применяйте, делитесь",
+  "tr": "Okuyun, uygulayın, paylaşın"
+ },
+ "84e1b8e491999d2b": {
+  "c": "Пусто<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"bos\" type=\"number\" value=\"2\">",
+  "tr": "Boş<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"bos\" type=\"number\" value=\"2\"/>"
+ },
  "850209a05e79cf21": {
   "c": "Используйте вместе, делите работу",
   "tr": "İkisini birlikte kullanın, işi bölüşün"
+ },
+ "853b507b7ed03099": {
+  "c": "Бланк ответов, расчёт нетто, анализ заданий, варианты",
+  "tr": "Optik form, net hesaplama, madde analizi, kitapçık"
  },
  "853f77d6eccaa7b0": {
   "c": "<b>181</b><span>экзамен</span>",
@@ -879,21 +1827,89 @@
   "c": "Кто принимает оплату?",
   "tr": "Ödemeyi kim alıyor?"
  },
+ "85be5ec15007a8c9": {
+  "c": "Если нужно аннулировать вопрос, засчитайте его всем как верный или исключите из подсчёта; объясните решение ученикам.",
+  "tr": "Soru iptal etmeniz gerekirse, iptal edilen soruyu herkese doğru sayın ya da puanlamadan çıkarın; kararı öğrencilere açıklayın."
+ },
  "85ee551a6c6a29f4": {
   "c": "<span class=\"f-baslik\">Обучение</span><a href=\"kilavuzlar.html\">Руководства</a><a href=\"akademi.html\">Академия Netice</a><a href=\"ekranlar.html\">Экраны</a><a href=\"ornek-raporlar.html\">Образцы документов</a><a href=\"ozellikler.html\">Возможности Netice</a><a href=\"neden-netice.html\">Почему Netice?</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
+ },
+ "8687743cb2a4ff71": {
+  "c": "На этой странице",
+  "tr": "Bu sayfada"
  },
  "86b60fa2aba91883": {
   "c": "Windows 10 и 11; законодательство и протоколы на большом экране.",
   "tr": "Windows 10 ve 11; mevzuat ve tutanaklar büyük ekranda."
  },
+ "86d616048f9d9642": {
+  "c": "До <b>160 вопросов</b> на одном бланке, от 2 до 5 вариантов; TYT, KPSS и весь AYT на одном листе.",
+  "tr": "Tek formda <b>160 soruya kadar</b>, 2 ile 5 arası şık; TYT, KPSS ve tüm AYT tek kâğıtta."
+ },
+ "8727949b7a0bd5a5": {
+  "c": "ALES, DGS",
+  "tr": "ALES, DGS"
+ },
+ "87302bed0ebec7a3": {
+  "c": "Очень хороший вопрос; используйте как есть.",
+  "tr": "Çok iyi soru; olduğu gibi kullanın."
+ },
+ "873081a972b7c8ad": {
+  "c": "<span class=\"f-baslik\">Обучение</span><a href=\"rehber.html\">Руководство для учителя</a><a href=\"optik-form.html\">Бесплатный бланк ответов</a><a aria-current=\"page\" href=\"kilavuzlar.html\">Руководства пользователя</a><a href=\"akademi.html\">Академия Netice</a><a href=\"ekranlar.html\">Экраны</a><a href=\"ornek-raporlar.html\">Образцы документов</a><a href=\"ozellikler.html\">Возможности Netice</a><a href=\"neden-netice.html\">Почему Netice?</a>",
+  "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a aria-current=\"page\" href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
+ },
+ "87552cedeb8e68af": {
+  "c": "Если вам кажется, что лист считан неверно, проведите вправо, вернитесь и считайте его снова.",
+  "tr": "Yanlış okunduğunu düşündüğünüz bir kâğıt olursa sağa kaydırıp geri dönebilir, yeniden okutabilirsiniz."
+ },
+ "87df811c2da09e4a": {
+  "c": "Посчитать моё нетто",
+  "tr": "Netimi hesapla"
+ },
+ "8826499e9e0e11ba": {
+  "c": "<a href=\"#isik\">Свет и угол</a>",
+  "tr": "<a href=\"#isik\">Işık ve açı</a>"
+ },
+ "8851b71a9dcb1cff": {
+  "c": "Выберите тип экзамена, введите число верных и неверных ответов.",
+  "tr": "Sınav türünü seçin, doğru ve yanlış sayısını girin."
+ },
+ "89347d11464f0fa1": {
+  "c": "Другие статьи руководства",
+  "tr": "Diğer rehber yazıları"
+ },
+ "895d0b9084dc2c65": {
+  "c": "Расчёт нетто: на KPSS, YKS (TYT-AYT), ALES и DGS 4 неверных снимают 1 верный, на LGS — 3 неверных 1 верный; на YDS штрафа нет. Мгновенно узнайте своё нетто бесплатным калькулятором.",
+  "tr": "Net hesaplama: KPSS, YKS (TYT-AYT), ALES ve DGS'de 4 yanlış 1 doğruyu, LGS'de 3 yanlış 1 doğruyu götürür; YDS'de yanlış götürmez. Ücretsiz net hesaplayıcıyla netini anında bul."
+ },
  "8978e0aeee014898": {
   "c": "Информация основана на официальных текстах, под каждой темой есть ссылка на официальный источник. Для окончательных действий сверяйтесь с действующим текстом по ссылке. Netice Kolluk — не приложение государственного органа.",
   "tr": "Bilgiler resmî metne dayanır ve her konunun altında resmî kaynak bağlantısı vardır. Kesin işlem için bağlantıdaki güncel metne bakın. Netice Kolluk bir kamu kurumu uygulaması değildir."
  },
+ "8993c58f266b6b62": {
+  "c": "<a href=\"index.html\">Главная</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Руководство для учителя</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Анализ заданий</span>",
+  "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Öğretmen rehberi</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Madde analizi</span>"
+ },
+ "89cbc6c1c264bf95": {
+  "c": "Команда Netice · 21 декабря 2026 г. · 4 мин чтения",
+  "tr": "Netice ekibi · 21 Aralık 2026 · 4 dakikalık okuma"
+ },
+ "89d5b0b6a6fad70a": {
+  "c": "Большинству устройств нужны специальные бланки из типографии",
+  "tr": "Çoğu cihaz matbaada basılmış özel form ister"
+ },
+ "89db4d66ae6901d9": {
+  "c": "Влияют ли пустые вопросы на нетто?",
+  "tr": "Boş bırakılan sorular neti etkiler mi?"
+ },
  "89db7534ad86a763": {
   "c": "Тетрадь ошибок, дуэль и викторина в реальном времени",
   "tr": "Yanlış defteri, düello ve canlı yarışma"
+ },
+ "8a46e021e3893620": {
+  "c": "<a href=\"#adimlar\">Пошагово</a>",
+  "tr": "<a href=\"#adimlar\">Adım adım</a>"
  },
  "8a602a8564711f91": {
   "c": "<span class=\"ek-rozet\">Новинка · Netice Kolluk</span> <strong>Карманное приложение для полиции, жандармерии и военнослужащих</strong> <span>266 официальных текстов офлайн, быстрые ответы с источником, справочник по преступлениям и делам, расчёт сроков, протоколы и подготовка к экзаменам. Ваш справочник и при подготовке к экзаменам, и на службе.</span> <span class=\"ek-git\">Смотреть экраны →</span>",
@@ -903,9 +1919,17 @@
   "c": "<span class=\"f-baslik\">Обучение</span><a href=\"kilavuzlar.html\">Руководства</a><a aria-current=\"page\" href=\"akademi.html\">Академия Netice</a><a href=\"ekranlar.html\">Экраны</a><a href=\"ornek-raporlar.html\">Образцы документов</a><a href=\"ozellikler.html\">Возможности Netice</a><a href=\"neden-netice.html\">Почему Netice?</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a aria-current=\"page\" href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
  },
+ "8ad040e31c2897ca": {
+  "c": "Какие бланки и какую бумагу читает Netice?",
+  "tr": "Netice hangi formları ve kâğıtları okur?"
+ },
  "8b0a7d3b19ae1951": {
   "c": "Загрузка бесплатна; Netice Kolluk Pro — 349 TL в год.",
   "tr": "Ücretsiz iner; Netice Kolluk Pro yıllık 349 TL."
+ },
+ "8b1dd21ce6874c24": {
+  "c": "Напечатайте свой первый бланк сегодня",
+  "tr": "İlk formunuzu bugün basın"
  },
  "8b4b7e24cde218b5": {
   "c": "Турецкий, английский, немецкий, арабский, китайский, японский и ещё девять языков. Магазин показывает цену для вашей страны.",
@@ -923,6 +1947,26 @@
   "c": "Программы Netice, Netice Sınav и Netice Kolluk для Windows и Mac: пакетное считывание PDF, теория и законодательство на большом экране, печать протоколов. Бесплатно в Microsoft Store и Mac App Store.",
   "tr": "Netice, Netice Sınav ve Netice Kolluk Windows ve Mac programları: PDF toplu okuma, büyük ekranda konu anlatımı ve mevzuat, tutanak yazdırma. Microsoft Store ve Mac App Store'dan ücretsiz."
  },
+ "8c729e347bccf9b3": {
+  "c": "5. Много листов? Пакетное считывание отсканированных PDF",
+  "tr": "5. Çok kâğıt mı var? Taranmış PDF ile toplu okuma"
+ },
+ "8c81b10f6e127000": {
+  "c": "Выбери свой экзамен",
+  "tr": "Sınavını seç"
+ },
+ "8c93271054c4aa40": {
+  "c": "Бесплатная подготовка к экзаменам",
+  "tr": "Ücretsiz sınav hazırlık"
+ },
+ "8d9497d09b9757d8": {
+  "c": "Бланк ответов печатается с полем варианта; при считывании каждый лист проверяется ключом своего варианта.",
+  "tr": "Optik form kitapçık alanıyla birlikte basılır; okurken her kâğıt kendi kitapçığının anahtarıyla puanlanır."
+ },
+ "8dd10ce8754d3a43": {
+  "c": "<span class=\"f-baslik\">Обучение</span><a href=\"rehber.html\">Руководство для учителя</a><a href=\"optik-form.html\">Бесплатный бланк ответов</a><a href=\"kilavuzlar.html\">Руководства пользователя</a><a href=\"akademi.html\">Академия Netice</a><a href=\"ekranlar.html\">Экраны</a><a href=\"ornek-raporlar.html\">Образцы документов</a><a href=\"ozellikler.html\">Возможности Netice</a><a aria-current=\"page\" href=\"neden-netice.html\">Почему Netice?</a>",
+  "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a aria-current=\"page\" href=\"neden-netice.html\">Neden Netice?</a>"
+ },
  "8e47492a4c600a4f": {
   "c": "Центр загрузок",
   "tr": "İndirme merkezi"
@@ -931,9 +1975,17 @@
   "c": "Для установки, необязательного ИИ и резервного копирования; всё остальное работает офлайн",
   "tr": "Kurulum ve isteğe bağlı yapay zekâ ile yedekleme için; geri kalan her şey internetsiz çalışır"
  },
+ "8eaf47c5638af254": {
+  "c": "Нет. Считывание, анализ и отчёты работают без интернета. Интернет нужен только для генерации вопросов с ИИ и необязательной резервной копии в Google Drive.",
+  "tr": "Hayır. Okuma, analiz ve raporlar internetsiz çalışır. Yalnızca yapay zekâ ile soru üretme ve isteğe bağlı Google Drive yedeği internet ister."
+ },
  "8ebeb8db73197d84": {
   "c": "Дуэль из 10 вопросов с другом, викторина в реальном времени с классом.",
   "tr": "Arkadaşınla 10 soruluk düello, sınıfınla canlı yarışma."
+ },
+ "8f542d620f0320e6": {
+  "c": "Замените на следующем экзамене дистракторы, которые никто не выбрал.",
+  "tr": "Hiç işaretlenmeyen çeldiricileri bir sonraki sınavda değiştirin."
  },
  "8fc78d804a2b3b8b": {
   "c": "Оплата и подписка",
@@ -942,6 +1994,10 @@
  "9003838d2da03d0c": {
   "c": "<strong>Требования к кандидатам</strong><span>17 экзаменов, 190 требований; каждое связано со своей статьёй в официальном тексте.</span>",
   "tr": "<strong>Başvuru şartları</strong><span>17 kolluk sınavı, 190 şart maddesi; her şart resmî metindeki maddesine bağlı.</span>"
+ },
+ "905dade0cf8a94c1": {
+  "c": "Netice рассчитывает дискриминативность именно так — по разнице между верхними 27 % и нижними 27 %, — а также даёт скорректированную корреляцию задания с общим баллом; рядом с каждым вопросом пишет вывод, например «Очень хороший» или «Нужно доработать».",
+  "tr": "Netice ayırt ediciliği tam bu yöntemle, üst %27 ile alt %27 grubun farkından hesaplar, ayrıca düzeltilmiş madde-toplam korelasyonunu verir; her sorunun yanına \"Çok iyi\", \"Düzeltilmeli\" gibi karşılığını yazar."
  },
  "909014e677407d81": {
   "c": "<strong>Подходящие мне экзамены</strong><span>Укажите дату рождения и образование — увидите экзамены, на которые можно подать заявление.</span>",
@@ -963,17 +2019,41 @@
   "c": "<img alt=\"\" aria-hidden=\"true\" height=\"40\" src=\"img/simge.png\" width=\"40\"><span><b>Netice</b><small>Для учителей и учреждений</small></span>",
   "tr": "<img alt=\"\" aria-hidden=\"true\" height=\"40\" src=\"img/simge.png\" width=\"40\"/><span><b>Netice</b><small>Öğretmen ve kurumlar için</small></span>"
  },
+ "91d162eec8ab8815": {
+  "c": "Netice Sınav для KPSS, YKS, LGS и 185 экзаменов.",
+  "tr": "KPSS, YKS, LGS ve 185 sınav için Netice Sınav."
+ },
+ "91d40593b5b8f523": {
+  "c": "Перемешивание вопросов и ответов, ключ, три самые частые ошибки и защита от списывания.",
+  "tr": "Soruları ve şıkları karıştırma, cevap anahtarı, sık yapılan üç hata ve kopyayı önleme."
+ },
+ "92504b988747a40e": {
+  "c": "<b>r = (доля верных ответов в верхней группе) − (доля верных ответов в нижней группе)</b>.",
+  "tr": "<b>r = (üst grupta doğru yapanların oranı) − (alt grupta doğru yapanların oranı)</b>."
+ },
  "926fa0bcab6d26d6": {
   "c": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/parents.png\" width=\"44\">Родители и коллеги",
   "tr": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/parents.png\" width=\"44\"/>Veliler ve meslektaşlar"
+ },
+ "92c491b59d05b302": {
+  "c": "KPSS · YKS · LGS · ALES · DGS · YDS · ÖABT",
+  "tr": "KPSS · YKS · LGS · ALES · DGS · YDS · ÖABT"
  },
  "92f0b7283cfdc030": {
   "c": "Windows 10 и 11; темы и пробные тесты на широком экране.",
   "tr": "Windows 10 ve 11; geniş ekranda konu ve deneme."
  },
+ "932dd1daea89711f": {
+  "c": "Что вы получаете после считывания?",
+  "tr": "Okuduktan sonra elinize ne geçer?"
+ },
  "947992076e94a4bd": {
   "c": "Netice Kolluk: Служебные сценарии",
   "tr": "Netice Kolluk: Saha senaryoları"
+ },
+ "94b49c84d408b336": {
+  "c": "Установи Netice Sınav и пройди первый пробный тест уже сегодня",
+  "tr": "Netice Sınav'ı cihazına kur, ilk denemeni bugün çöz"
  },
  "957640d2ccae2f63": {
   "c": "<span><b>Netice:</b> пакетно считывает PDF со сканера и принимает листы с телефона по Wi-Fi; отчёты, табели и Excel в один клик.</span>",
@@ -987,6 +2067,38 @@
   "c": "Пакет для учреждений Netice Kolluk",
   "tr": "Netice Kolluk kurum paketi"
  },
+ "965556e156f0ebb0": {
+  "c": "<a href=\"index.html\">Главная</a><span aria-hidden=\"true\">›</span><a href=\"sinav.html\">Netice Sınav</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Бесплатная подготовка к экзаменам</span>",
+  "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"sinav.html\">Netice Sınav</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Ücretsiz sınav hazırlık</span>"
+ },
+ "969953de6c5ad0b7": {
+  "c": "Для классных контрольных обычно хватает A и B, чтобы соседи получили разные варианты. В переполненных залах или при близко стоящих партах четыре варианта (A–D) ещё сильнее затрудняют списывание. Netice готовит до восьми вариантов от A до H.",
+  "tr": "Sınıf sınavlarında yan yana oturan öğrencilerin farklı kitapçık alması için genellikle A ve B yeterlidir. Kalabalık salonlarda ya da sıralar yakınsa dört kitapçık (A–D) kopyayı daha da zorlaştırır. Netice A'dan H'ye sekize kadar tür hazırlar."
+ },
+ "9699c4c2285d8e56": {
+  "c": "Да. Netice скачивается бесплатно; считывание бланков всегда бесплатно и без ограничений. Баллы, нетто, рейтинг, отчёт по экзамену и Excel тоже бесплатны. Такие функции, как отчёт за период, табели и массовая рассылка родителям, входят в Pro и открыты первые 14 дней без данных карты.",
+  "tr": "Evet. Netice ücretsiz iner; optik form okuma her zaman ücretsiz ve sınırsızdır. Puan, net, sıralama, sınav raporu ve Excel de ücretsizdir. Dönem sonu raporu, karneler ve velilere toplu gönderim gibi özellikler Pro'dadır ve ilk 14 gün kart bilgisi istenmeden açıktır."
+ },
+ "977a66eb0bcd12e7": {
+  "c": "Если отметка варианта пустая, двойная или бледная, предлагается вариант, лучше всего совпадающий с ответами, и выносится на ваше подтверждение при проверке.",
+  "tr": "Kitapçık işareti boş, çift ya da silikse cevaplara en uyan kitapçık önerilir ve kontrolde onayınıza sunulur."
+ },
+ "97bb8d694f3c33a7": {
+  "c": "Распечатайте бланк, считайте пять листов и посмотрите, как быстро готов отчёт. Без аккаунта, без данных карты.",
+  "tr": "Formu yazdırın, beş kâğıt okutun, raporun ne kadar hızlı hazırlandığını görün. Hesap açmadan, kart bilgisi vermeden."
+ },
+ "97e4e5b85d2ad32b": {
+  "c": "<a href=\"#netice\">С Netice</a>",
+  "tr": "<a href=\"#netice\">Netice ile</a>"
+ },
+ "97f8ec073ffac579": {
+  "c": "На экзамене с пятью вариантами, где четыре неверных снимают один верный, случайные отметки без знаний в долгосрочной перспективе не повышают и не понижают нетто: ожидаемое значение близко к нулю. Но если вы уверенно исключили два варианта, отметка одного из трёх оставшихся в среднем даёт прибавку. Коротко: <b>если понятия не имеете — оставьте пустым; если можете исключить варианты — отмечайте.</b>",
+  "tr": "Dört yanlışın bir doğruyu götürdüğü beş şıklı bir sınavda, hiçbir bilgi olmadan rastgele işaretlemek uzun vadede neti ne artırır ne azaltır: beklenen değer sıfıra yakındır. Ama iki şıkkı kesin eleyebildiyseniz, kalan üç şıktan birini işaretlemek ortalamada net kazandırır. Kısacası: <b>hiç fikriniz yoksa boş bırakın, şık eleyebildiyseniz işaretleyin.</b>"
+ },
+ "988822869748f72a": {
+  "c": "Как считать бланк ответов телефоном? Пошаговое руководство · Netice",
+  "tr": "Telefonla optik form nasıl okunur? Adım adım rehber · Netice"
+ },
  "99423b450fee249a": {
   "c": "Можно ли считывать листы веб-камерой компьютера?",
   "tr": "Bilgisayarda web kamerasıyla kâğıt okunur mu?"
@@ -994,6 +2106,10 @@
  "997ecaa0f21583ca": {
   "c": "<a href=\"sinav.html\"><img alt=\"\" height=\"32\" src=\"img/sinav/simge.png\" width=\"32\">Netice Sınav</a>",
   "tr": "<a href=\"sinav.html\"><img alt=\"\" height=\"32\" src=\"img/sinav/simge.png\" width=\"32\"/>Netice Sınav</a>"
+ },
+ "9a327f9ffe54ac5b": {
+  "c": "Общие способности и общая эрудиция (бакалавриат, колледж, средняя школа), группа A, EKPSS и HMGS; объяснения, ключевые факты и пробные тесты по всем предметам.",
+  "tr": "Genel Yetenek ve Genel Kültür (lisans, ön lisans, ortaöğretim), A Grubu, EKPSS ve HMGS; tüm dersler için anlatım, hap bilgi ve deneme."
  },
  "9a3a04794127eb25": {
   "c": "<a class=\"btn primary\" href=\"masaustu.html\">Программы для компьютера</a><a class=\"btn ghost\" href=\"sinav.html#guvenlik\">Раздел Kolluk в Netice Sınav</a>",
@@ -1011,9 +2127,61 @@
   "c": "200 запросов к ИИ в месяц",
   "tr": "Ayda 200 yapay zekâ hakkı"
  },
+ "9ae439162d3e01c7": {
+  "c": "Готовься к экзамену бесплатно: <span class=\"mint\">объяснения, вопросы и пробные тесты в одном месте.</span>",
+  "tr": "Sınavına ücretsiz hazırlan: <span class=\"mint\">anlatım, soru, deneme tek yerde.</span>"
+ },
+ "9b20a6ce07dbdf4a": {
+  "c": "Одна минута с Netice",
+  "tr": "Netice ile bir dakikada"
+ },
  "9ba53882c3e24e3a": {
   "c": "Netice Kolluk: Правоохранительная библиотека",
   "tr": "Netice Kolluk: Kolluk kütüphanesi"
+ },
+ "9bbbb3662bc849a0": {
+  "c": "Как провести анализ заданий? Трудность, дискриминативность и KR-20 · Netice",
+  "tr": "Madde analizi nasıl yapılır? Güçlük, ayırt edicilik ve KR-20 · Netice"
+ },
+ "9bc09d45f67e9144": {
+  "c": "<a href=\"#ayirt\">Дискриминативность (r)</a>",
+  "tr": "<a href=\"#ayirt\">Ayırt edicilik (r)</a>"
+ },
+ "9c3d3ebccd091554": {
+  "c": "Получите готовый анализ следующего экзамена",
+  "tr": "Bir sonraki sınavın analizi hazır gelsin"
+ },
+ "9c6f4b54878c9794": {
+  "c": "Оценивание · Калькулятор",
+  "tr": "Ölçme · Hesaplayıcı"
+ },
+ "9c7f90941b896cc3": {
+  "c": "Создайте свой бланк ответов за две минуты",
+  "tr": "Kendi optik formunuzu iki dakikada oluşturun"
+ },
+ "9c9d0867857c65e2": {
+  "c": "Оптическое считывание · 6 мин",
+  "tr": "Optik okuma · 6 dk"
+ },
+ "9cccee5c540724f2": {
+  "c": "<a href=\"index.html\">Главная</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Руководство для учителя</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Бесплатный бланк ответов</span>",
+  "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Öğretmen rehberi</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Ücretsiz optik form</span>"
+ },
+ "9d396ff65094c932": {
+  "c": "На каких устройствах можно пользоваться?",
+  "tr": "Hangi cihazlarda kullanabilirim?"
+ },
+ "9dab397f24afb45a": {
+  "c": "6. После считывания",
+  "tr": "6. Okuduktan sonra"
+ },
+ "9e12bfb3fbe315d9": {
+  "c": "Считать",
+  "tr": "Oku"
+ },
+ "9e38e7e9057a9834": {
+  "c": "Трудность заданий, дискриминативность, надёжность KR-20 и анализ дистракторов. <a href=\"rehber-madde-analizi.html\">Как толковать анализ заданий?</a>",
+  "tr": "Madde güçlüğü, ayırt edicilik, KR-20 güvenilirlik ve çeldirici analizi. <a href=\"rehber-madde-analizi.html\">Madde analizi nasıl yorumlanır?</a>"
  },
  "9f2ef1c6384c5811": {
   "c": "<strong>Главная: Моя служба</strong><span>Сводка по вашей должности, официальные объявления и быстрый доступ к инструментам.</span>",
@@ -1023,9 +2191,53 @@
   "c": "Считывание бесплатно. Pro: отчёт за период, табели, буклеты A–H, 50 вопросов ИИ в месяц. Первые 14 дней Pro открыт.",
   "tr": "Okuma ücretsiz. Pro: dönem sonu raporu, karneler, A–H kitapçık, ayda 50 yapay zekâ sorusu. İlk 14 gün Pro açık."
  },
+ "a02db0434c4690ca": {
+  "c": "Бесплатные инструменты",
+  "tr": "Ücretsiz araçlar"
+ },
  "a0b770e628d0d61f": {
   "c": "Инструменты для службы, чек-листы и 56 протоколов (экспорт в Word и PDF).",
   "tr": "Saha araçları, kontrol listeleri ve 56 tutanak (Word ve PDF çıktısı)."
+ },
+ "a10fc551358e8770": {
+  "c": "Зачем нужны варианты буклета?",
+  "tr": "Kitapçık türü ne işe yarar?"
+ },
+ "a116160413cac634": {
+  "c": "2. Свет и угол: три простых правила",
+  "tr": "2. Işık ve açı: üç basit kural"
+ },
+ "a11dc0741c13300a": {
+  "c": "Для классных контрольных обычно достаточным считается 0,70 и выше. Для коротких тестов низкое значение естественно; с ростом числа вопросов надёжность растёт.",
+  "tr": "Sınıf içi sınavlarda 0,70 ve üstü genellikle yeterli kabul edilir. Kısa quizlerde düşük çıkması doğaldır; soru sayısı arttıkça güvenilirlik artar."
+ },
+ "a1564a38537f909d": {
+  "c": "<a href=\"#sonra\">Отчёты</a>",
+  "tr": "<a href=\"#sonra\">Raporlar</a>"
+ },
+ "a1693c8cd1005804": {
+  "c": "Команда Netice · 21 декабря 2026 г. · 5 мин чтения",
+  "tr": "Netice ekibi · 21 Aralık 2026 · 5 dakikalık okuma"
+ },
+ "a240333836dee875": {
+  "c": "<a href=\"#strateji\">Пусто или отметить?</a>",
+  "tr": "<a href=\"#strateji\">Boş mu, işaret mi?</a>"
+ },
+ "a2525b0246483a99": {
+  "c": "30 − 8 ÷ 3 ≈ 27,33 нетто",
+  "tr": "30 − 8 ÷ 3 ≈ 27,33 net"
+ },
+ "a2ccfb161c05360c": {
+  "c": "Как рассчитывается нетто? Калькулятор нетто KPSS, YKS, LGS · Netice",
+  "tr": "Net nasıl hesaplanır? KPSS, YKS, LGS net hesaplama aracı · Netice"
+ },
+ "a2efac887e86b034": {
+  "c": "Инструмент",
+  "tr": "Araç"
+ },
+ "a341975e51759238": {
+  "c": "<a href=\"#hatalar\">Частые ошибки</a>",
+  "tr": "<a href=\"#hatalar\">Sık yapılan hatalar</a>"
  },
  "a3445e93e77e6970": {
   "c": "Распечатайте бланк ответов на обычной бумаге A4 на любом принтере и считайте камерой телефона или сканером. Баллы, нетто, анализ по темам, табель и отчёт для родителей готовы сразу.",
@@ -1034,6 +2246,18 @@
  "a37e26d437c478cc": {
   "c": "Netice от начала до конца — в видео по главам.",
   "tr": "Netice'yi baştan sona, bölüm bölüm videolarla."
+ },
+ "a3b70bd3e87c3b8f": {
+  "c": "Толкование",
+  "tr": "Yorum"
+ },
+ "a4976f3e3909744b": {
+  "c": "Netice — бесплатное приложение оптического считывания: напечатайте бланк на обычном A4 и считайте камерой телефона или как отсканированный PDF. Баллы, нетто, анализ заданий и табель за секунды. Без регистрации.",
+  "tr": "Ücretsiz optik okuyucu uygulaması Netice: optik formu normal A4'e basın, telefon kamerasıyla ya da taranmış PDF ile okutun. Puan, net, madde analizi ve karne saniyeler içinde. Kayıt gerekmez."
+ },
+ "a4e62273785aca0c": {
+  "c": "1. Индекс трудности задания (p)",
+  "tr": "1. Madde güçlük indeksi (p)"
  },
  "a61a62257b5d9e00": {
   "c": "Начните прямо сейчас",
@@ -1059,6 +2283,18 @@
   "c": "<a class=\"btn primary\" href=\"sinav.html\">Подробнее о Netice Sınav</a><a class=\"btn ghost\" href=\"indir.html#sinav\">Загрузить</a>",
   "tr": "<a class=\"btn primary\" href=\"sinav.html\">Netice Sınav'ı incele</a><a class=\"btn ghost\" href=\"indir.html#sinav\">İndir</a>"
  },
+ "a874911e3df330cb": {
+  "c": "<b>Нажмите «Печать бланка».</b> Бланк с именем каждого ученика или четыре бланка теста на странице; несколько предметов и классов пакетом в одном PDF.",
+  "tr": "<b>\"Form yazdır\"a dokunun.</b> Her öğrenciye adı basılı form ya da bir sayfaya dört quiz formu; birden çok ders ve sınıfı tek PDF'te toplu basın."
+ },
+ "a87f00501a23f8ab": {
+  "c": "Оптический считыватель или приложение?",
+  "tr": "Optik okuyucu cihaz mı, uygulama mı?"
+ },
+ "a88ec8838bd4f6a0": {
+  "c": "Это доля учеников, правильно ответивших на вопрос: <b>p = число верно ответивших ÷ число участников</b>. Принимает значения от 0 до 1; хотя он называется «трудностью», чем он больше, тем вопрос <i>легче</i>.",
+  "tr": "Soruyu doğru cevaplayanların oranıdır: <b>p = doğru cevaplayan sayısı ÷ sınava giren sayısı</b>. 0 ile 1 arasında değer alır; adı \"güçlük\" olsa da büyüdükçe soru <i>kolaylaşır</i>."
+ },
  "a8bbc1d6174b7ec6": {
   "c": "Загрузить Netice Kolluk в App Store",
   "tr": "Netice Kolluk'u App Store'dan indir"
@@ -1071,6 +2307,10 @@
   "c": "Более 265 000 вопросов и пробные тесты на время",
   "tr": "265.000'i aşkın soru ve süreli denemeler"
  },
+ "aa6dfb50021bcd7c": {
+  "c": "Четыре неверных снимают один верный.",
+  "tr": "Dört yanlış bir doğruyu götürür."
+ },
  "aa818ec2810015a3": {
   "c": "Семейство Netice · Учитель · Учащийся · Правоохранительные органы",
   "tr": "Netice ailesi · Öğretmen · Öğrenci · Kolluk"
@@ -1079,17 +2319,49 @@
   "c": "Загрузите наши приложения",
   "tr": "Uygulamalarımızı indirin"
  },
+ "ac0c61e2c5e6ee18": {
+  "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Скачать бесплатно</a> <a class=\"btn ghost btn-video\" data-video-pencere=\"\" href=\"#video-pencere\">Смотреть за 30 секунд</a>",
+  "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a> <a class=\"btn ghost btn-video\" data-video-pencere=\"\" href=\"#video-pencere\">30 saniyede izleyin</a>"
+ },
+ "ac214f878dce5781": {
+  "c": "Нечитаемый лист не теряется: Netice называет причину (размыто, бледно, угловые квадраты не видны…) и что делать. При желании вы вводите ответы вручную.",
+  "tr": "Okunamayan kâğıt kaybolmaz: Netice nedenini (bulanık, soluk, köşe kareleri görünmüyor…) ve ne yapmanız gerektiğini yazar. İsterseniz cevapları elle girersiniz."
+ },
  "acc00eba4ceed37c": {
   "c": "Netice Kolluk: Калькулятор сроков",
   "tr": "Netice Kolluk: Süre hesaplayıcı"
+ },
+ "acd52d74c7486976": {
+  "c": "Отрицательная",
+  "tr": "Negatif"
+ },
+ "ad1e0d1fa7507f03": {
+  "c": "<b>Короткий бланк теста</b>: четыре бланка на одном A4, до 20 вопросов.",
+  "tr": "<b>Kısa quiz formu</b>: bir A4'e dört form, 20 soruya kadar."
  },
  "ad2fa6be52f30a00": {
   "c": "Интернет",
   "tr": "İnternet"
  },
+ "ae1367b5a5148d06": {
+  "c": "Бесплатный бланк ответов: до 160 вопросов, буклеты A–H, оптические бланки с напечатанным именем ученика и короткий бланк теста. Скачайте образцы PDF, создайте свой бланк в Netice, напечатайте на обычном A4 и считайте телефоном.",
+  "tr": "Ücretsiz optik form: 160 soruya kadar, A–H kitapçık, öğrenci adı basılı optik cevap kâğıdı ve kısa quiz formu. Örnek PDF'leri indirin, kendi formunuzu Netice'de oluşturup normal A4'e basın, telefonla okutun."
+ },
  "ae50ed5dab28f1b3": {
   "c": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/privacy.png\" width=\"44\">Конфиденциальность прежде всего",
   "tr": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/privacy.png\" width=\"44\"/>Gizlilik önce gelir"
+ },
+ "ae91782ec47a1adc": {
+  "c": "Результаты экзамена на экране телефона Netice: средний балл класса и распределение баллов",
+  "tr": "Netice telefon ekranında sınav sonuçları: sınıf ortalaması ve puan dağılımı"
+ },
+ "aebcd01117a83e55": {
+  "c": "Каждый шаг руководства в Netice — пара касаний",
+  "tr": "Rehberdeki her adım Netice'de birkaç dokunuş"
+ },
+ "aeefe9ea9290ad22": {
+  "c": "<a href=\"index.html\">Главная</a><span aria-hidden=\"true\">›</span><a href=\"netice.html\">Netice</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Приложение оптического считывания</span>",
+  "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"netice.html\">Netice</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Optik okuyucu uygulaması</span>"
  },
  "af08b25cfc90987f": {
   "c": "Все три приложения загружаются отдельно для Android, iPhone, iPad, Windows и Mac. Каждое приходит из официального магазина устройства; оплату принимает магазин, данные вашей карты до нас не доходят.",
@@ -1103,6 +2375,14 @@
   "c": "Образцы документов",
   "tr": "Örnek belgeler"
  },
+ "afff1e3d7505f485": {
+  "c": "<b>Все четыре угла должны быть видны.</b> Держите лист достаточно близко, чтобы он заполнял экран, и достаточно далеко, чтобы были видны четыре угловых квадрата. Лёгкий наклон и складки не проблема; приложение их исправит.",
+  "tr": "<b>Dört köşe görünsün.</b> Kâğıdı ekranı dolduracak kadar yakın, dört köşe karesi görünecek kadar uzak tutun. Hafif eğiklik ve buruşukluk sorun değildir; uygulama düzeltir."
+ },
+ "b018ed92fc462e76": {
+  "c": "Калькулятор",
+  "tr": "Hesaplayıcı"
+ },
  "b0e367594149e95f": {
   "c": "Действует ли Pro одного приложения в других?",
   "tr": "Bir uygulamanın Pro'su diğerlerinde de geçerli mi?"
@@ -1111,17 +2391,61 @@
   "c": "Нечитаемые листы попадают в отдельный раздел с причиной и подсказкой, что делать.",
   "tr": "Okunamayan kâğıtlar ayrı bölümde; nedeni ve ne yapmanız gerektiği yazar."
  },
+ "b12213dd51598c2d": {
+  "c": "<a href=\"index.html\">Главная</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Руководство для учителя</span>",
+  "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Öğretmen rehberi</span>"
+ },
+ "b1c39f535d3bbfbb": {
+  "c": "Считывание бланков телефоном, без покупки устройства.",
+  "tr": "Cihaz almadan, telefonla optik form okuma."
+ },
+ "b2375a178b9db0ce": {
+  "c": "Возьмите верхние 27 % как верхнюю группу и нижние 27 % как нижнюю.",
+  "tr": "En yüksek %27'yi üst grup, en düşük %27'yi alt grup alın."
+ },
+ "b276af7bcca74c63": {
+  "c": "<a href=\"#hesapla\">Калькулятор нетто</a>",
+  "tr": "<a href=\"#hesapla\">Net hesaplayıcı</a>"
+ },
+ "b27d27b099c89bf3": {
+  "c": "Бланк ответов: создайте, распечатайте, считайте",
+  "tr": "Optik form: oluşturun, yazdırın, okutun"
+ },
  "b28a1926179486ba": {
   "c": "Операционная система",
   "tr": "İşletim sistemi"
+ },
+ "b3252f6c89975743": {
+  "c": "Бесплатные руководства для учителей: считывание бланков телефоном, калькулятор нетто, анализ заданий (трудность, дискриминативность, KR-20) и подготовка вариантов A–B.",
+  "tr": "Öğretmenler için ücretsiz rehberler: telefonla optik form okuma, net hesaplama aracı, madde analizi (güçlük, ayırt edicilik, KR-20) ve A–B kitapçık hazırlama."
+ },
+ "b46dfdcec94c807d": {
+  "c": "<b>Пишите букву варианта на обложке и на каждой странице;</b> убедитесь, что на бланке ответов есть поле варианта.",
+  "tr": "<b>Kapakta ve her sayfada kitapçık harfini yazın;</b> optik formda kitapçık alanı olduğundan emin olun."
+ },
+ "b4ce9a6e602ca1e7": {
+  "c": "Практичные бесплатные руководства для каждого этапа экзамена — от считывания бланков телефоном до толкования анализа заданий. Все их можно применять и без Netice; с Netice это занимает минуты.",
+  "tr": "Optik formu telefonla okumaktan madde analizini yorumlamaya kadar, sınav sürecinin her adımı için pratik ve ücretsiz rehberler. Hepsini Netice'yi kullanmadan da uygulayabilirsiniz; Netice ile dakikalar sürer."
+ },
+ "b51753dc79ea2712": {
+  "c": "Как считать бланк ответов телефоном?",
+  "tr": "Telefonla optik form nasıl okunur?"
  },
  "b5684f573ae12dd7": {
   "c": "Цены на три приложения, пакеты для школ и учреждений",
   "tr": "Üç uygulamanın fiyatları, okul ve kurum paketleri"
  },
+ "b5b450b563fd1629": {
+  "c": "Для отсканированных PDF достаточно 150–300 dpi; страницы, отсканированные боком, тоже считываются.",
+  "tr": "Taranmış PDF'lerde 150–300 dpi yeterli; yan taranmış sayfalar da okunur."
+ },
  "b600b331f1a9ad5f": {
   "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20teklifi\">Запросить предложение</a><a class=\"btn ghost\" href=\"indir.html#iletisim\">Контакты</a>",
   "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20teklifi\">Teklif isteyin</a><a class=\"btn ghost\" href=\"indir.html#iletisim\">İletişim</a>"
+ },
+ "b67e6b848fa0a293": {
+  "c": "<a href=\"index.html\">Главная</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Руководство для учителя</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Считывание бланков телефоном</span>",
+  "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Öğretmen rehberi</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Telefonla optik form okuma</span>"
  },
  "b67f814c8b557d06": {
   "c": "Законодательство для правоохранительных органов с правовым основанием; краткие ответы на вопросы о допросе, сроке задержания, разрешении на оружие и т. п. — со статьёй и ссылкой на официальный текст. Рядом с вами и на службе, и на экзамене.",
@@ -1131,9 +2455,25 @@
   "c": "Процессор",
   "tr": "İşlemci"
  },
+ "b71929a1121791c9": {
+  "c": "Руководство по считыванию бланков ответов телефоном: правильная печать, свет и угол, серийное считывание, нечитаемые листы и пакетное считывание отсканированных PDF. Пошагово с бесплатным приложением Netice.",
+  "tr": "Telefonla optik form okuma rehberi: formu doğru yazdırma, ışık ve açı, seri okuma, okunamayan kâğıtlar ve taranmış PDF ile toplu okuma. Ücretsiz Netice uygulamasıyla adım adım."
+ },
  "b72ee53fe9ac1d1c": {
   "c": "Списки учеников, результаты и история занятий остаются на вашем устройстве. При желании сохраните резервную копию в своём Google Drive.",
   "tr": "Öğrenci listeleri, sonuçlar ve çalışma geçmişi sizin cihazınızda kalır. İsterseniz kendi Google Drive hesabınıza yedeklersiniz."
+ },
+ "b7320d0bbadf8ae5": {
+  "c": "<b>Раздавайте по очереди</b> (A, B, A, B…) и в начале экзамена напомните ученикам отметить свой вариант.",
+  "tr": "<b>Dağıtırken sırayla verin</b> (A, B, A, B…) ve öğrencilere kitapçık türünü işaretlemelerini sınav başında hatırlatın."
+ },
+ "b7536bbe60f4b989": {
+  "c": "Netice Sınav — бесплатное приложение для подготовки к экзаменам: объяснения тем, ключевые факты, более 265 000 вопросов и пробные тесты на время для KPSS, YKS (TYT-AYT), LGS, ALES, DGS, YDS, ÖABT и 185 экзаменов. Без регистрации.",
+  "tr": "Netice Sınav ücretsiz sınav hazırlık uygulaması: KPSS, YKS (TYT-AYT), LGS, ALES, DGS, YDS, ÖABT ve 185 sınav için konu anlatımı, hap bilgi, 265.000'i aşkın soru ve süreli deneme. Kayıt gerekmez."
+ },
+ "b764a57dbe6521f2": {
+  "c": "<a href=\"#ornekler\">Образцы бланков</a>",
+  "tr": "<a href=\"#ornekler\">Örnek formlar</a>"
  },
  "b7e3ab321d425c48": {
   "c": "Netice Kolluk: Официальные объявления",
@@ -1147,6 +2487,26 @@
   "c": "Windows и Mac",
   "tr": "Windows ve Mac"
  },
+ "b8de4c7d7b7d805b": {
+  "c": "Номер ученика: 6 или 10 цифр; поля для имени и фамилии, класса/параллели и номера удостоверения.",
+  "tr": "Öğrenci numarası: 6 ya da 10 hane; ad soyad, sınıf/şube ve kimlik numarası alanları."
+ },
+ "b8de8f29e61fa57d": {
+  "c": "<a href=\"#guclik\">Трудность задания (p)</a>",
+  "tr": "<a href=\"#guclik\">Madde güçlüğü (p)</a>"
+ },
+ "b903cbcffdc5ec9c": {
+  "c": "Три неверных снимают один верный (в общем случае)",
+  "tr": "Üç yanlış bir doğru (genel)"
+ },
+ "b941d46628e11225": {
+  "c": "Крупные кружки и имя ученика для начальной школы; считывается телефоном.",
+  "tr": "İlkokul için büyük daireler ve öğrencinin adı; telefonla okunur."
+ },
+ "b9a2b4ffb6bec29f": {
+  "c": "<b>Ключи остаются одинаковыми.</b> Вариант B перемешан, но ключ не обновлён; все, кому достался B, получают низкий балл.",
+  "tr": "<b>Anahtarlar aynı kalır.</b> B kitapçığı karıştırılır ama anahtar güncellenmez; B alan herkes düşük puan alır."
+ },
  "b9b3cb3647755d5e": {
   "c": "<span class=\"aile-durum\">Android, iPhone, Windows, Mac</span><span class=\"aile-git\">Подробнее о Netice Kolluk</span>",
   "tr": "<span class=\"aile-durum\">Android, iPhone, Windows, Mac</span><span class=\"aile-git\">Netice Kolluk'u incele</span>"
@@ -1155,9 +2515,33 @@
   "c": "Создано для долгой работы за столом",
   "tr": "Masada uzun çalışma için tasarlandı"
  },
+ "b9ff9bfa0757e644": {
+  "c": "Что будет, если ученик забудет отметить вариант буклета?",
+  "tr": "Öğrenci kitapçık türünü işaretlemeyi unutursa ne olur?"
+ },
  "ba6f471fb403e14b": {
   "c": "Нажмите <b>Загрузить</b>; приложение загрузится бесплатно.",
   "tr": "<b>Al</b>'a dokunun; uygulama ücretsiz iner."
+ },
+ "babbe12bdc7fce2d": {
+  "c": "Попросите учеников полностью закрашивать кружок, не выходя за край, а при исправлении тщательно стирать прежнюю отметку.",
+  "tr": "Öğrencilere daireyi taşırmadan tamamen karartmalarını, değiştirirken eskisini iyice silmelerini söyleyin."
+ },
+ "bb74f69d7abc8761": {
+  "c": "Отсортируйте листы по общему баллу.",
+  "tr": "Kâğıtları toplam puana göre sıralayın."
+ },
+ "bbd0fe5200d686ef": {
+  "c": "На TYT и AYT четыре неверных ответа снимают один верный; нетто = верные − неверные ÷ 4 считается отдельно для каждого теста.",
+  "tr": "TYT ve AYT'de dört yanlış bir doğruyu götürür; her test için ayrı ayrı net = doğru − yanlış ÷ 4 hesaplanır."
+ },
+ "bca0ebc4fabac590": {
+  "c": "<a class=\"btn primary\" href=\"indir.html\">Скачать бесплатно</a><a class=\"btn ghost btn-video\" data-video-pencere=\"\" href=\"#video-pencere\">Netice за 30 секунд</a>",
+  "tr": "<a class=\"btn primary\" href=\"indir.html\">Ücretsiz indir</a><a class=\"btn ghost btn-video\" data-video-pencere=\"\" href=\"#video-pencere\">Netice'yi 30 saniyede izleyin</a>"
+ },
+ "bcefba084ec598b6": {
+  "c": "Ни один лист не теряется. Netice сохраняет нечитаемую страницу с изображением и пишет причину отдельной строкой: размыто, бледно, темно, низкое разрешение, угловые квадраты не видны или пустая страница. К каждой причине прилагается подсказка «Что делать?».",
+  "tr": "Hiçbir kâğıt kaybolmaz. Netice okuyamadığı sayfayı görüntüsüyle saklar ve nedenini ayrı satırda yazar: bulanık, soluk, karanlık, düşük çözünürlük, köşe kareleri görünmüyor ya da sayfa boş. Her nedenin yanında \"Ne yapmalı?\" önerisi vardır."
  },
  "bd3938818b23446c": {
   "c": "5–9 учителей — скидка 25%, 10–24 — 35%, 25–49 — 45%. От 50 учителей — лицензия учреждения и панель администратора.",
@@ -1171,6 +2555,10 @@
   "c": "Групповое предложение Pro для ваших учеников. Ученики участвуют в учебных группах и общенациональных пробных тестах под псевдонимом, без аккаунта.",
   "tr": "Öğrencileriniz için toplu Pro teklifi. Öğrenciler çalışma gruplarına ve Türkiye geneli denemelere takma adla katılır, hesap açmaz."
  },
+ "bd8e09a5053e3b90": {
+  "c": "Считайте следующий экзамен телефоном",
+  "tr": "Bir sonraki sınavı telefonla okutun"
+ },
  "bdab83d1b1514300": {
   "c": "Установите семейство Netice на своё устройство",
   "tr": "Netice ailesini cihazınıza kurun"
@@ -1178,6 +2566,18 @@
  "bdd0e142c49d4810": {
   "c": "Всё из бесплатной версии, без рекламы",
   "tr": "Ücretsiz sürümdeki her şey, reklamsız"
+ },
+ "bec3df2b221837d2": {
+  "c": "Нет. На YDS и e-YDS неверные ответы не снимают верные; нетто равно числу верных ответов.",
+  "tr": "Hayır. YDS ve e-YDS'de yanlış cevaplar doğruları götürmez; net, doğru sayısına eşittir."
+ },
+ "bf9125b3d1a515fb": {
+  "c": "<a href=\"#celdirici\">Анализ дистракторов</a>",
+  "tr": "<a href=\"#celdirici\">Çeldirici analizi</a>"
+ },
+ "bfa0fa9aea14f794": {
+  "c": "Если у двух вариантов одинаковый ключ, появляется карточка с предупреждением.",
+  "tr": "İki kitapçığın cevap anahtarı aynıysa uyarı kartı çıkar."
  },
  "bfae0bfa30512aaf": {
   "c": "Если вы учитель или учреждение и хотите считывать бланки, готовить экзамены, делать анализы и табели — <a href=\"netice.html\">Netice</a>. Если вы учащийся или абитуриент и готовитесь к экзамену — <a href=\"sinav.html\">Netice Sınav</a>. Если вы служите в полиции, жандармерии, ночной охране, береговой охране или армии и ищете источник по законодательству, службе и экзаменам — <a href=\"netice-kolluk.html\">Netice Kolluk</a>.",
@@ -1207,9 +2607,33 @@
   "c": "Как приходят обновления программы?",
   "tr": "Program güncellemeleri nasıl gelir?"
  },
+ "c3edca882692532c": {
+  "c": "Каждый неверный вариант должен кого-то привлекать. Вариант, который никто не отмечает, не работает как дистрактор. Неверный вариант, который отметили многие ученики из верхней группы, указывает либо на неоднозначность вопроса, либо на распространённое в классе заблуждение. Это очень ценно для выбора темы следующего урока.",
+  "tr": "Yanlış şıkların her biri birilerini çekmelidir. Hiç kimsenin işaretlemediği şık, çeldirici olarak işe yaramıyordur. Üst gruptan çok öğrencinin işaretlediği yanlış şık ise ya soruda bir belirsizlik ya da sınıfta yaygın bir kavram yanılgısı olduğunu gösterir. Bu bilgi, bir sonraki dersin konusunu belirlemek için çok değerlidir."
+ },
  "c3fef802f6a22c31": {
   "c": "<a class=\"btn primary\" href=\"masaustu.html\">Посмотреть программы для компьютера</a>",
   "tr": "<a class=\"btn primary\" href=\"masaustu.html\">Masaüstü programları incele</a>"
+ },
+ "c5237c5e76c64c34": {
+  "c": "В Netice трудность (p), дискриминативность (r), надёжность KR-20, ошибка измерения и анализ дистракторов готовы в отчёте каждого считанного экзамена. К ним прилагаются анализ по темам и результатам обучения, тепловая карта тем и подсказки «Что делать?». Вопрос аннулируется одним касанием; все баллы пересчитываются.",
+  "tr": "Netice'de okuttuğunuz her sınavın raporunda madde güçlüğü (p), ayırt edicilik (r), KR-20 güvenilirlik, ölçme hatası ve çeldirici analizi hazırdır. Konu ve kazanım analizi, konu ısı haritası ve \"Ne yapmalı?\" önerileri de yanında gelir. İptal etmek istediğiniz soruyu tek dokunuşla iptal edersiniz; bütün puanlar yeniden hesaplanır."
+ },
+ "c549af82252429dd": {
+  "c": "Экзамен",
+  "tr": "Sınav"
+ },
+ "c56dd4b8f5d98307": {
+  "c": "Как рассчитывается нетто?",
+  "tr": "Net nasıl hesaplanır?"
+ },
+ "c574a2feeb071cc1": {
+  "c": "Когда экзамен закончен, главный вопрос: какие задания сработали, а какие нет? Ответ дают трудность заданий, дискриминативность и надёжность KR-20. В этом руководстве объясняем, что показывает каждый показатель и как принимать решения.",
+  "tr": "Sınav bittiğinde asıl soru şudur: hangi sorular işini yaptı, hangileri yapmadı? Madde güçlüğü, ayırt edicilik ve KR-20 güvenilirlik bu sorunun cevabıdır. Bu rehberde her birinin ne anlattığını ve nasıl karar vereceğinizi anlatıyoruz."
+ },
+ "c5e37c3efb208774": {
+  "c": "Бесплатная загрузка, считывание бесплатно",
+  "tr": "Ücretsiz iner, okuma ücretsiz"
  },
  "c60a3fd1884383cd": {
   "c": "macOS 12 и новее; то же, что на телефоне, на компьютере.",
@@ -1219,6 +2643,14 @@
   "c": "Считай. Реши. Узнай результат.",
   "tr": "Oku. Çöz. Neticeyi gör."
  },
+ "c65ec6fa18c6a4a4": {
+  "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Скачать бесплатно</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Как считать телефоном?</a>",
+  "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Telefonla nasıl okunur?</a>"
+ },
+ "c6624c8713dfeae8": {
+  "c": "По распространённому критерию 0,40 и выше — очень хороший вопрос, 0,30–0,39 — хороший, 0,20–0,29 — требует доработки, ниже 0,20 — нужно исключить или переписать. Отрицательное значение означает, что сильные ученики ошибались в этом вопросе чаще.",
+  "tr": "Yaygın kullanılan ölçüte göre 0,40 ve üstü çok iyi, 0,30–0,39 iyi, 0,20–0,29 düzeltilmesi gereken, 0,20 altı ise atılması ya da baştan yazılması gereken sorudur. Negatif değer, soruyu iyi öğrencilerin daha çok yanlış yaptığını gösterir."
+ },
  "c6766367cd16587f": {
   "c": "Какое приложение подходит мне?",
   "tr": "Hangi uygulama bana göre?"
@@ -1227,9 +2659,17 @@
   "c": "Одна подписка — два устройства",
   "tr": "Bir abonelik, iki cihaz"
  },
+ "c7229f3f9ed7ed37": {
+  "c": "Для каждого считанного бланка Netice сам считает верные, неверные, пустые и нетто; сколько неверных снимают верный, вы выбираете для каждого экзамена. В многопредметных пробных тестах готовы также нетто по предметам, общее нетто, взвешенный балл и рейтинг. <a href=\"optik-okuyucu.html\">Считывание бланков телефоном</a>",
+  "tr": "Netice, okuttuğunuz her optik formda doğru, yanlış, boş ve neti kendisi hesaplar; sınava göre kaç yanlışın bir doğruyu götüreceğini siz seçersiniz. Çok dersli denemelerde ders ders net, toplam net, katsayılı puan ve sıralama da hazırdır. <a href=\"optik-okuyucu.html\">Telefonla optik okuma</a>"
+ },
  "c76136341c0ac24e": {
   "c": "Экран законодательства Netice Kolluk",
   "tr": "Netice Kolluk mevzuat ekranı"
+ },
+ "c77050d52ffea1f7": {
+  "c": "Сколько неверных снимают один верный на LGS?",
+  "tr": "LGS'de kaç yanlış bir doğruyu götürür?"
  },
  "c88b9155ecacf21f": {
   "c": "<a href=\"netice-kolluk.html\"><img alt=\"\" height=\"32\" src=\"img/sinav/kolluk_simge.png\" width=\"32\">Netice Kolluk</a>",
@@ -1239,9 +2679,21 @@
   "c": "<span class=\"f-baslik\">Обучение</span><a href=\"kilavuzlar.html\">Руководства</a><a href=\"akademi.html\">Академия Netice</a><a href=\"ekranlar.html\">Экраны</a><a href=\"ornek-raporlar.html\">Образцы документов</a><a aria-current=\"page\" href=\"ozellikler.html\">Возможности Netice</a><a href=\"neden-netice.html\">Почему Netice?</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a aria-current=\"page\" href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
  },
+ "c937d9f4c477430a": {
+  "c": "Руководство · Оценивание",
+  "tr": "Rehber · Ölçme"
+ },
+ "c99dc90d9387ee20": {
+  "c": "Подробно о считывании телефоном: <a href=\"rehber-telefonla-optik-okuma.html\">Как считать бланк ответов телефоном?</a>",
+  "tr": "Telefonla okuma adımlarının ayrıntısı için: <a href=\"rehber-telefonla-optik-okuma.html\">Telefonla optik form nasıl okunur?</a>"
+ },
  "c9a4dd14069cacdc": {
   "c": "В Netice считывайте листы в классе телефоном; кнопкой «Отправить на компьютер» результаты уходят на компьютер в той же сети Wi-Fi.",
   "tr": "Netice'de kâğıtları sınıfta telefonla okutun; \"Bilgisayara okut\" ile sonuçlar aynı Wi-Fi'daki bilgisayara gelir."
+ },
+ "c9a59b11b44be87e": {
+  "c": "Банк вопросов, буклеты A–H, ключ ответов и бланк в одном приложении. Скачайте бесплатно и попробуйте Pro 14 дней.",
+  "tr": "Soru bankası, A–H kitapçık, cevap anahtarı ve optik form tek uygulamada. Ücretsiz indirin, 14 gün Pro'yu deneyin."
  },
  "c9e0a9587c2cad08": {
   "c": "Netice Kolluk: Чек-листы",
@@ -1267,6 +2719,18 @@
   "c": "<span class=\"f-baslik\">Приложения</span><a href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a aria-current=\"page\" href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Программы для компьютера</a><a href=\"indir.html\">Центр загрузок</a><a href=\"fiyatlar.html\">Цены</a>",
   "tr": "<span class=\"f-baslik\">Uygulamalar</span><a href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a aria-current=\"page\" href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Masaüstü programlar</a><a href=\"indir.html\">İndirme merkezi</a><a href=\"fiyatlar.html\">Fiyatlar</a>"
  },
+ "cbabb7d8b0595180": {
+  "c": "Нет",
+  "tr": "Yok"
+ },
+ "cbc5a9beaf835d4c": {
+  "c": "Буклеты и банк вопросов",
+  "tr": "Kitapçık ve soru bankası"
+ },
+ "cc19728222f9381b": {
+  "c": "Оценивание",
+  "tr": "Ölçme"
+ },
  "cc3307579785a3cd": {
   "c": "Академия Netice Kolluk: структуры, частые ошибки, распространённые заблуждения",
   "tr": "Netice Kolluk Akademi: teşkilatlar, sık hatalar, doğru bilinen yanlışlar"
@@ -1274,6 +2738,10 @@
  "cd93708085c18865": {
   "c": "Netice Kolluk: Законодательство",
   "tr": "Netice Kolluk: Mevzuat"
+ },
+ "cd9fea32b621b48c": {
+  "c": "Приложение Netice",
+  "tr": "Netice uygulaması"
  },
  "cdb493dac37624cd": {
   "c": "Netice Pro 399 TL, Netice Sınav Pro 349 TL, Netice Kolluk Pro 349 TL в год. Основные функции бесплатны; пакеты для школ и учреждений. Оплата через Google Play, Apple и Microsoft Store.",
@@ -1291,9 +2759,21 @@
   "c": "Путь обучения по должности: полиция, ночной сторож, жандармерия, береговая охрана, военнослужащие.",
   "tr": "Görevine göre çalışma yolu: polis, bekçi, jandarma, sahil güvenlik, askerî personel."
  },
+ "ce9330aa8e2c642f": {
+  "c": "Анализ и табель",
+  "tr": "Analiz ve karne"
+ },
  "ce968f8da45e5adf": {
   "c": "Основные функции бесплатны во всех приложениях. Подписка Pro покупается на странице каждого приложения в магазине; магазины не делят подписки между приложениями.",
   "tr": "Temel özellikler her uygulamada ücretsizdir. Pro aboneliği her uygulamanın kendi mağaza sayfasından alınır; mağazalar aboneliği uygulamalar arasında paylaştırmaz."
+ },
+ "cf2b36cd0c56b205": {
+  "c": "<span>Без регистрации</span><span>Темы и вопросы бесплатно</span><span>Работает без интернета</span><span>Телефон и компьютер</span>",
+  "tr": "<span>Kayıt gerekmez</span><span>Konular ve sorular ücretsiz</span><span>İnternetsiz çalışır</span><span>Telefon ve bilgisayar</span>"
+ },
+ "cf4d4fa191a13a70": {
+  "c": "Значение r",
+  "tr": "r değeri"
  },
  "cf55887330310fcc": {
   "c": "60 запросов к ИИ в месяц",
@@ -1307,9 +2787,17 @@
   "c": "Теория, выжимки и вопросы с обоснованными ответами",
   "tr": "Ders anlatımı, hap bilgi ve gerekçeli cevaplı sorular"
  },
+ "d0744984bd630023": {
+  "c": "<b>Решай вопросы.</b> После каждого вопроса — решение; если застрял, двигайся дальше с «Дай подсказку», не видя ответа. Ошибки попадают в тетрадь ошибок и сами исчезают, когда ты дважды ответишь верно.",
+  "tr": "<b>Soruları çöz.</b> Her sorudan sonra çözüm; takılırsan \"İpucu ver\" ile cevabı görmeden ilerle. Yanlışların yanlış defterine düşer, iki kez doğru yaptığında kendiliğinden çıkar."
+ },
  "d11007ba8130c81e": {
   "c": "Шаг за шагом на месте происшествия: справочник по преступлениям, расчёт сроков, чек-лист, протоколы и переводчик.",
   "tr": "Olay yerinde adım adım: suç ve vaka rehberi, süre hesabı, kontrol listesi, tutanak ve tercüman."
+ },
+ "d1444e3293fa5f09": {
+  "c": "YDS и YÖKDİL",
+  "tr": "YDS ve YÖKDİL"
  },
  "d14cc655ceb74354": {
   "c": "<span class=\"f-baslik\">Приложения</span><a href=\"netice.html\">Netice</a><a aria-current=\"page\" href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Программы для компьютера</a><a href=\"indir.html\">Центр загрузок</a><a href=\"fiyatlar.html\">Цены</a>",
@@ -1323,13 +2811,61 @@
   "c": "Нажмите «Загрузить»; программа установится в папку «Программы».",
   "tr": "\"Al\"a tıklayın; program Uygulamalar klasörüne kurulur."
  },
+ "d1be426a50c36895": {
+  "c": "<b>Добавьте класс.</b> Импортируйте список учеников за один раз из Excel, e-Okul или PDF.",
+  "tr": "<b>Sınıfınızı ekleyin.</b> Öğrenci listesini Excel'den, e-Okul listesinden ya da PDF'ten tek seferde aktarın."
+ },
+ "d1e64c01d99ee730": {
+  "c": "Можно ли готовиться к нескольким экзаменам одновременно?",
+  "tr": "Birden fazla sınava aynı anda hazırlanabilir miyim?"
+ },
  "d2084974f8fdc44e": {
   "c": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/report.png\" width=\"44\">Глубокий анализ",
   "tr": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/report.png\" width=\"44\"/>Derin analiz"
  },
+ "d2737c2413e3fd38": {
+  "c": "YDS, e-YDS",
+  "tr": "YDS, e-YDS"
+ },
+ "d2a84865fa33322b": {
+  "c": "Хороший вопрос; возможны небольшие правки.",
+  "tr": "İyi soru; küçük düzeltmeler yapılabilir."
+ },
+ "d325fde024006f96": {
+  "c": "Как толковать анализ заданий?",
+  "tr": "Madde analizi nasıl yorumlanır?"
+ },
+ "d334e5ff38184a97": {
+  "c": "На каких телефонах и компьютерах работает?",
+  "tr": "Hangi telefonlarda ve bilgisayarlarda çalışır?"
+ },
+ "d33542f8b31c3808": {
+  "c": "При пустой, двойной или бледной отметке варианта Netice предлагает вариант, лучше всего совпадающий с ответами ученика, и выносит его на ваше подтверждение при проверке. При ручном вводе ответов выбор варианта тоже обязателен.",
+  "tr": "Netice boş, çift ya da silik kitapçık işaretinde öğrencinin cevaplarına en uyan kitapçığı önerir ve kontrolde onayınıza sunar. Elle cevap girerken de kitapçık türü seçmek zorunludur."
+ },
+ "d3594f4870df041b": {
+  "c": "Правильная печать, свет и угол, серийное считывание, нечитаемые листы и пакетное считывание отсканированных PDF.",
+  "tr": "Doğru baskı, ışık ve açı, seri okuma, okunamayan kâğıtlar ve taranmış PDF ile toplu okuma."
+ },
  "d3b41af0f4002559": {
   "c": "Программы для компьютера",
   "tr": "Masaüstü programlar"
+ },
+ "d3ff402b1867d50f": {
+  "c": "Руководство для учителя: бланк ответов, расчёт нетто, анализ заданий · Netice",
+  "tr": "Öğretmen rehberi: optik form, net hesaplama, madde analizi · Netice"
+ },
+ "d4782e48391532d1": {
+  "c": "3. Анализ дистракторов",
+  "tr": "3. Çeldirici analizi"
+ },
+ "d6211daf41a78bb0": {
+  "c": "Естествознание, история Турецкой революции и религиозная культура для 8 класса: конспекты тем, ключевые факты и вопросы.",
+  "tr": "8. sınıf için Fen Bilimleri, T.C. İnkılap Tarihi ve Din Kültürü: konu özeti, hap bilgi ve soru."
+ },
+ "d6968d8d11ca60f3": {
+  "c": "Сколько вопросов может быть на бланке?",
+  "tr": "Bir formda kaç soru olabilir?"
  },
  "d7144aebaccc9a26": {
   "c": "Подготовка к экзаменам с теорией, выжимками и вопросами с обоснованными ответами.",
@@ -1343,9 +2879,37 @@
   "c": "<span><b>Выходит и как отдельное приложение:</b> Netice Kolluk получает собственное приложение и руководство для телефона, планшета, Windows и Mac. Раздел в Netice Sınav остаётся на месте.</span>",
   "tr": "<span><b>Ayrı uygulama olarak da geliyor:</b> Netice Kolluk telefon, tablet, Windows ve Mac için kendi uygulaması ve kendi kılavuzuyla çıkıyor. Netice Sınav'daki bölüm de yerinde kalır.</span>"
  },
+ "d7d05e966f0d96f8": {
+  "c": "Правило",
+  "tr": "Kural"
+ },
  "d7dc685f877fb136": {
   "c": "Теория, выжимки и вопросы с обоснованными ответами для экзаменов в полицию и армию.",
   "tr": "Kolluk ve askerî sınavlar için ders anlatımı, hap bilgi ve gerekçeli cevaplı sorular."
+ },
+ "d7dd9421fc0f6845": {
+  "c": "<span class=\"f-baslik\">Обучение</span><a aria-current=\"page\" href=\"rehber.html\">Руководство для учителя</a><a href=\"optik-form.html\">Бесплатный бланк ответов</a><a href=\"kilavuzlar.html\">Руководства пользователя</a><a href=\"akademi.html\">Академия Netice</a><a href=\"ekranlar.html\">Экраны</a><a href=\"ornek-raporlar.html\">Образцы документов</a><a href=\"ozellikler.html\">Возможности Netice</a><a href=\"neden-netice.html\">Почему Netice?</a>",
+  "tr": "<span class=\"f-baslik\">Öğren</span><a aria-current=\"page\" href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
+ },
+ "d81f8b2ad3b11858": {
+  "c": "<b>Считайте после экзамена.</b> Считывайте серией камерой телефона или пакетно считайте отсканированный PDF в программе для компьютера.",
+  "tr": "<b>Sınavdan sonra okutun.</b> Telefonun kamerasıyla seri okuyun ya da taranmış PDF'i bilgisayar programında toplu okutun."
+ },
+ "d824a36b8025b568": {
+  "c": "Есть ли бланк для учеников начальной школы?",
+  "tr": "İlkokul öğrencileri için uygun form var mı?"
+ },
+ "d85eecc054c11781": {
+  "c": "От экзамена до табеля: <span class=\"mint\">короткие руководства для учителей.</span>",
+  "tr": "Sınavdan karneye: <span class=\"mint\">öğretmenler için kısa rehberler.</span>"
+ },
+ "d865b0368ad59a34": {
+  "c": "Нужно доработать: пересмотрите формулировку и дистракторы.",
+  "tr": "Düzeltilmeli: kökü ve çeldiricileri gözden geçirin."
+ },
+ "d87dc2dd3f77ea07": {
+  "c": "Образцы PDF",
+  "tr": "Örnek PDF'ler"
  },
  "d88bd304fc45ebd5": {
   "c": "Работает офлайн на компьютере подразделения и не требует личных данных.",
@@ -1359,6 +2923,18 @@
   "c": "Все три приложения бесплатны; каждое загружается из официального магазина устройства для телефона, планшета и компьютера. Создавать аккаунт и вводить данные карты не нужно.",
   "tr": "Üç uygulama da ücretsiz iner; her biri telefon, tablet ve bilgisayar için o cihazın resmî mağazasından gelir. Hesap açmanız ya da kart bilgisi vermeniz gerekmez."
  },
+ "d98a5f43bdf06828": {
+  "c": "<a href=\"#nasil\">Считывание в три шага</a>",
+  "tr": "<a href=\"#nasil\">Üç adımda okuma</a>"
+ },
+ "d99900e32795f714": {
+  "c": "Тест базовой компетентности, тесты профильной компетентности и YDT; объяснения тем, банк вопросов и пробные тесты на время по каждому предмету.",
+  "tr": "Temel Yeterlilik Testi, Alan Yeterlilik Testleri ve YDT; derslerin konu anlatımı, soru bankası ve süreli denemeler."
+ },
+ "d9a48e64bd810edd": {
+  "c": "<span>Без регистрации</span><span>Считывание бесплатно и без ограничений</span><span>Работает без интернета</span><span>Данные остаются на вашем устройстве</span>",
+  "tr": "<span>Kayıt gerekmez</span><span>Okuma ücretsiz ve sınırsız</span><span>İnternetsiz çalışır</span><span>Verileriniz cihazınızda</span>"
+ },
  "da84d66e2596a1a6": {
   "c": "Один Pro — все экзамены правоохранительных органов",
   "tr": "Tek Pro, bütün kolluk sınavları dahil"
@@ -1371,6 +2947,10 @@
   "c": "Темы, вопросы и пробные тесты бесплатны. Pro: без рекламы, пошаговое решение, подкаст студийным голосом, больше ИИ. 59 TL в месяц.",
   "tr": "Konular, sorular ve denemeler ücretsiz. Pro: reklamsız, çözüm yolu, stüdyo sesli podcast, daha çok yapay zekâ. Aylık 59 TL."
  },
+ "dae23dc2607de8f9": {
+  "c": "На LGS три неверных ответа снимают один верный. Нетто = верные − неверные ÷ 3.",
+  "tr": "LGS'de üç yanlış bir doğruyu götürür. Net = doğru sayısı − yanlış sayısı ÷ 3."
+ },
  "db17574c5c2b0b29": {
   "c": "<strong>Просмотр официальных текстов</strong><span>Открывается с выделенным искомым словом; переходите между совпадениями и меняйте размер шрифта.</span>",
   "tr": "<strong>Resmî metin okuyucu</strong><span>Aradığınız kelime vurgulu açılır; eşleşmeler arasında gezinin, yazı boyutunu ayarlayın.</span>"
@@ -1378,6 +2958,14 @@
  "db7917cc8aa61996": {
   "c": "Экзаменационные вопросы и теория Netice Kolluk есть и в виде раздела в приложении Netice Sınav; инструменты для службы, протоколы и полнотекстовая библиотека — только в Netice Kolluk.",
   "tr": "Netice Kolluk'un sınav soruları ve konu anlatımları Netice Sınav uygulamasında da bir bölüm olarak var; saha araçları, tutanaklar ve tam metin kütüphanesi yalnız Netice Kolluk'ta."
+ },
+ "db9ef72d7cc63819": {
+  "c": "Грамматика, лексика, чтение и перевод для английского, немецкого, французского, арабского, русского и ещё 18 языков.",
+  "tr": "İngilizce, Almanca, Fransızca, Arapça, Rusça ve 18 dil daha için dil bilgisi, kelime, okuma ve çeviri."
+ },
+ "dc76e1a834514ec5": {
+  "c": "Нет. Достаточно обычной белой бумаги A4 и чёрно-белой печати. Ученики полностью закрашивают кружок карандашом или тёмной шариковой ручкой.",
+  "tr": "Hayır. Normal beyaz A4 kâğıt ve siyah-beyaz baskı yeterli. Öğrenciler kurşun kalemle ya da koyu tükenmez kalemle daireyi tamamen karartır."
  },
  "dcb4a06a80270321": {
   "c": "Можно установить на компьютер школы или подразделения?",
@@ -1399,6 +2987,14 @@
   "c": "Самое выгодное",
   "tr": "En avantajlı"
  },
+ "dd46c42c5ff7c24a": {
+  "c": "Темы, вопросы и пробные тесты бесплатно. Аккаунт не нужен; прогресс остаётся на твоём устройстве.",
+  "tr": "Konular, sorular ve denemeler ücretsiz. Hesap istemez; ilerlemen cihazında kalır."
+ },
+ "de03670d74c9c209": {
+  "c": "Пригодится сразу",
+  "tr": "Hemen işinize yarayacaklar"
+ },
  "de0f028eeb0612ad": {
   "c": "Банк вопросов, буклеты от A до H, экспорт в Word и с ИИ — от темы до экзамена.",
   "tr": "Soru bankası, A'dan H'ye kitapçık, Word çıktısı ve yapay zekâ ile konudan sınava."
@@ -1415,13 +3011,33 @@
   "c": "macOS 12 Monterey и новее",
   "tr": "macOS 12 Monterey ve üzeri"
  },
+ "e141cabd6ac62011": {
+  "c": "Лёгкий вопрос. Нормально, если он проверяет базовый результат обучения.",
+  "tr": "Kolay soru. Temel kazanımı yokluyorsa sorun değil."
+ },
  "e192907b1668301c": {
   "c": "Netice Kolluk: Главная: Моя служба",
   "tr": "Netice Kolluk: Ana sayfa: Görevim"
  },
+ "e1b0e826cc5a1850": {
+  "c": "Привязан к столу",
+  "tr": "Masaya bağlı"
+ },
  "e241da378a4a012a": {
   "c": "15 языков, любая страна",
   "tr": "15 dil, her ülke"
+ },
+ "e2f44549c7676e8f": {
+  "c": "Неверные не снимают верные",
+  "tr": "Yanlış doğruyu götürmez"
+ },
+ "e2fec0bbaecc8c75": {
+  "c": "Сразу после считывания готовы баллы, нетто, рейтинг, анализ по вопросам и темам. На изображении проверенного листа верные и неверные ответы видны прямо на бланке; это доказательство при апелляциях. Как толковать анализ: <a href=\"rehber-madde-analizi.html\">Руководство по анализу заданий</a>.",
+  "tr": "Okuma biter bitmez puan, net, sıralama, soru ve konu analizi hazırdır. İşaretli kâğıt görüntüsünde doğru ve yanlışlar kâğıdın üstünde görünür; öğrenci itirazlarında kanıt olur. Analizi nasıl yorumlayacağınız için: <a href=\"rehber-madde-analizi.html\">Madde analizi rehberi</a>."
+ },
+ "e324f9f163940cee": {
+  "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Скачать бесплатно</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">Если ты ученик: Netice Sınav</a>",
+  "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">Öğrenciysen: Netice Sınav</a>"
  },
  "e3927f6a9b9c2dd0": {
   "c": "Microsoft Store и Mac App Store устанавливают обновления автоматически. При выходе новой версии на главном экране программы появляется карточка «Что нового».",
@@ -1439,6 +3055,10 @@
   "c": "Инструменты для службы",
   "tr": "Saha araçları"
  },
+ "e44babd70513971e": {
+  "c": "Объяснения тем, ключевые факты, вопросы и пробные тесты работают без интернета. Такие разделы, как ИИ-учитель и онлайн-лига, требуют интернета.",
+  "tr": "Konu anlatımları, hap bilgiler, sorular ve denemeler internetsiz çalışır. Yapay zekâ öğretmen ve çevrim içi lig gibi bölümler internet ister."
+ },
  "e465ec80f231fc06": {
   "c": "Выберите приложение",
   "tr": "Uygulamanızı seçin"
@@ -1447,17 +3067,53 @@
   "c": "Возможности и цены Netice · оптический считыватель для учителей",
   "tr": "Netice özellikleri ve fiyatları · öğretmenler için optik okuyucu"
  },
+ "e4d510ca1f5e49ce": {
+  "c": "Работает на телефонах и планшетах с Android 7.0 и новее, на iPhone и iPad с iOS 15 и новее, в Windows 10 и 11 и на Mac с macOS 12 и новее. Каждая версия скачивается из официального магазина устройства.",
+  "tr": "Android 7.0 ve üzeri telefon ve tabletlerde, iOS 15 ve üzeri iPhone ve iPad'de, Windows 10 ve 11'de, macOS 12 ve üzeri Mac'lerde çalışır. Her biri o cihazın resmî mağazasından iner."
+ },
  "e4e4e393c1d22958": {
   "c": "<b>Гарантия цены:</b> подпишись сегодня — и цена не изменится, пока действует подписка. Новые вопросы, экзамены и функции без доплаты. Годовой Pro стоит меньше 1 TL в день.",
   "tr": "<b>Fiyat güvencesi:</b> bugün abone olursan aboneliğin sürdükçe fiyatın değişmez. Yeni sorular, sınavlar ve özellikler ek ücret olmadan gelir. Yıllık Pro günde 1 TL'den az."
+ },
+ "e51ee7c0134df220": {
+  "c": "<a href=\"rehber-kitapcik-turleri.html\">Как подготовить варианты A и B?</a>",
+  "tr": "<a href=\"rehber-kitapcik-turleri.html\">A ve B kitapçık nasıl hazırlanır?</a>"
+ },
+ "e5e0c2cd9a68169b": {
+  "c": "Последнее обновление: 21 декабря 2026 г. Коротко: Netice не требует аккаунта, не отправляет данные учеников на свой сервер, всё остаётся на вашем устройстве.",
+  "tr": "Son güncelleme: 21 Aralık 2026. Kısaca: Netice hesap istemez, öğrenci bilgilerini kendi sunucusuna göndermez, her şey cihazınızda kalır."
+ },
+ "e62b684242ba568a": {
+  "c": "<a href=\"#formul\">Формула нетто</a>",
+  "tr": "<a href=\"#formul\">Net formülü</a>"
+ },
+ "e640cdf43a94518f": {
+  "c": "Половина успеха считывания телефоном решается при печати. Чёрные квадраты в четырёх углах бланка — ориентиры, по которым приложение находит и выравнивает лист. Поэтому:",
+  "tr": "Telefonla okumanın yarısı baskıda biter. Optik formun dört köşesindeki siyah kareler, uygulamanın kâğıdı bulması ve düzeltmesi için referanstır. Bu yüzden:"
+ },
+ "e68b46e1a66ba508": {
+  "c": "<a href=\"rehber-telefonla-optik-okuma.html\">Как считать бланк ответов телефоном?</a>",
+  "tr": "<a href=\"rehber-telefonla-optik-okuma.html\">Telefonla optik form nasıl okunur?</a>"
+ },
+ "e6cf8ac431ae8ba7": {
+  "c": "<span class=\"f-baslik\">Обучение</span><a href=\"rehber.html\">Руководство для учителя</a><a href=\"optik-form.html\">Бесплатный бланк ответов</a><a href=\"kilavuzlar.html\">Руководства пользователя</a><a aria-current=\"page\" href=\"akademi.html\">Академия Netice</a><a href=\"ekranlar.html\">Экраны</a><a href=\"ornek-raporlar.html\">Образцы документов</a><a href=\"ozellikler.html\">Возможности Netice</a><a href=\"neden-netice.html\">Почему Netice?</a>",
+  "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a aria-current=\"page\" href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
  },
  "e76c1816ba0462e5": {
   "c": "Предварительный экзамен для судей и прокуроров",
   "tr": "Hâkimlik ve savcılık ön sınavı"
  },
+ "e79c638476dcd733": {
+  "c": "К какому экзамену ты готовишься?",
+  "tr": "Hangi sınava hazırlanıyorsun?"
+ },
  "e7b8a631d0444c6f": {
   "c": "<img alt=\"Netice logosu\" class=\"ikon lg\" height=\"64\" src=\"img/simge.png\" width=\"64\"><span class=\"eyebrow\">Netice · для учителей и учреждений</span>",
   "tr": "<img alt=\"Netice logosu\" class=\"ikon lg\" height=\"64\" src=\"img/simge.png\" width=\"64\"/><span class=\"eyebrow\">Netice · öğretmen ve kurumlar için</span>"
+ },
+ "e7c48086595f2b62": {
+  "c": "Руководство по анализу заданий: как рассчитывать и толковать индекс трудности (p), дискриминативность (r), надёжность KR-20 и анализ дистракторов? Какой вопрос доработать, а какой исключить?",
+  "tr": "Madde analizi rehberi: madde güçlük indeksi (p), ayırt edicilik (r), KR-20 güvenilirlik ve çeldirici analizi nasıl hesaplanır ve yorumlanır? Hangi soru düzeltilmeli, hangisi atılmalı?"
  },
  "e7d3b3e05464547e": {
   "c": "Версии одного приложения для телефона и компьютера работают вместе. Подписка Pro активна на одном телефоне или планшете и одном компьютере.",
@@ -1467,6 +3123,14 @@
   "c": "Условия использования · Netice, Netice Sınav и Netice Kolluk",
   "tr": "Kullanım şartları · Netice, Netice Sınav ve Netice Kolluk"
  },
+ "e80e0befe90bbfd0": {
+  "c": "Netice скачивается бесплатно; считывание всегда бесплатно и без ограничений. Начните без аккаунта.",
+  "tr": "Netice ücretsiz iner; okuma her zaman ücretsiz ve sınırsız. Hesap açmadan başlayın."
+ },
+ "e83ca4ffd5cc1e75": {
+  "c": "Отключите масштабирование: при печати выберите «Фактический размер» или «100 %».",
+  "tr": "Ölçeklendirmeyi kapatın: yazdırırken \"Gerçek boyut\" ya da \"%100\" seçin."
+ },
  "e867b11c5292e85f": {
   "c": "Руководства и видео",
   "tr": "Kılavuz ve videolar"
@@ -1474,6 +3138,14 @@
  "e886b96f6dea1a39": {
   "c": "Учебный отдел создаёт группу, сотрудники присоединяются по коду; задания выдаются через учебную панель, прогресс отслеживается. Личные данные не нужны.",
   "tr": "Eğitim şubesi grup kurar, personel kodla katılır; eğitim panosundan ödev verilir, ilerleme izlenir. Kişisel bilgi istenmez."
+ },
+ "e89581938d9b100f": {
+  "c": "До 160 вопросов на одном бланке. Свыше 100 вопросов используются 5 колонок с мелкими кружками; TYT, KPSS и весь AYT помещаются на одном листе. Для коротких тестов на одном A4 печатаются четыре бланка (до 20 вопросов).",
+  "tr": "Tek formda 160 soruya kadar. 100'den çok soruda küçük daireli 5 sütun kullanılır; TYT, KPSS ve tüm AYT tek kâğıda sığar. Kısa quizler için bir A4'e dört form (20 soruya kadar) basılır."
+ },
+ "e8e042e29fd54e8e": {
+  "c": "Руководство · Подготовка экзамена",
+  "tr": "Rehber · Sınav hazırlama"
  },
  "e931b9e513d66e41": {
   "c": "macOS 12 и новее; Apple Silicon и Intel.",
@@ -1483,17 +3155,57 @@
   "c": "Для телефона и планшета.",
   "tr": "Telefon ve tablet için."
  },
+ "e9d43ddc8301b2f7": {
+  "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Скачать бесплатно</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Как это работает?</a>",
+  "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Nasıl çalışır?</a>"
+ },
+ "eb61a40958815b6a": {
+  "c": "<a href=\"netice-kolluk.html\">Netice Kolluk</a> — для экзаменов в полицию, жандармерию, армию и другие силовые структуры; <a href=\"sinav.html#sinavlar\">полный список экзаменов</a> — для IELTS, TOEFL, SAT и других экзаменов мира.",
+  "tr": "Polis, jandarma, askerî ve diğer güvenlik sınavları için <a href=\"netice-kolluk.html\">Netice Kolluk</a>; IELTS, TOEFL, SAT ve dünyanın diğer sınavları için <a href=\"sinav.html#sinavlar\">tam sınav listesi</a>."
+ },
+ "ec76798f21e99709": {
+  "c": "Netice считывает бланки ответов телефоном; нетто, баллы и рейтинг за секунды. Бесплатно, без регистрации.",
+  "tr": "Netice optik formları telefonla okur; net, puan ve sıralama saniyeler içinde hazır. Ücretsiz, kayıt gerekmez."
+ },
+ "ed031121d5e97e4d": {
+  "c": "Начальные затраты",
+  "tr": "Başlangıç maliyeti"
+ },
+ "ed464748080cbd19": {
+  "c": "<b>Наведите камеру на бланк.</b> Netice находит лист, выравнивает и считывает его. При серийном считывании просто меняйте листы один за другим; каждое считывание подтверждается звуком, вибрацией и зелёным светом.",
+  "tr": "<b>Kamerayı forma tutun.</b> Netice kâğıdı bulur, düzeltir ve okur. Seri okumada kâğıtları art arda değiştirmeniz yeterli; her okumada ses, titreşim ve yeşil ışıkla haber verir."
+ },
  "ed6d3140c06fbb9a": {
   "c": "<strong>Правоохранительная библиотека</strong><span>Законы, положения и инструкции у вас в кармане; поиск по всем текстам с каждой введённой буквой.</span>",
   "tr": "<strong>Kolluk kütüphanesi</strong><span>Kanun, yönetmelik ve yönergeler cebinizde; yazdığınız her harfte bütün metinler taranır.</span>"
+ },
+ "ee0005c061dac7a4": {
+  "c": "Куда попадают данные учеников?",
+  "tr": "Öğrenci bilgileri nereye gider?"
  },
  "ee0cc6dae23b745f": {
   "c": "Теория, конспекты и выжимки по 185 экзаменам",
   "tr": "185 sınavın konu anlatımı, özet ve hap bilgisi"
  },
+ "ee8a087bab5a264d": {
+  "c": "<span class=\"f-baslik\">Обучение</span><a href=\"rehber.html\">Руководство для учителя</a><a href=\"optik-form.html\">Бесплатный бланк ответов</a><a href=\"kilavuzlar.html\">Руководства пользователя</a><a href=\"akademi.html\">Академия Netice</a><a aria-current=\"page\" href=\"ekranlar.html\">Экраны</a><a href=\"ornek-raporlar.html\">Образцы документов</a><a href=\"ozellikler.html\">Возможности Netice</a><a href=\"neden-netice.html\">Почему Netice?</a>",
+  "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a aria-current=\"page\" href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
+ },
+ "ee934a82a3944b4e": {
+  "c": "Бланк ответов",
+  "tr": "Optik form"
+ },
+ "eeb02191a4968b80": {
+  "c": "<a href=\"#sss\">Частые вопросы</a>",
+  "tr": "<a href=\"#sss\">Sık sorulanlar</a>"
+ },
  "ef0e678a27f01e02": {
   "c": "Netice: оптический считыватель, подготовка к экзаменам и приложения для правоохранителей · телефон и компьютер",
   "tr": "Netice: optik okuyucu, sınav hazırlık ve kolluk uygulamaları · telefon ve bilgisayar"
+ },
+ "ef82c0dfa0f3cb26": {
+  "c": "Тревога: возможно, ключ неверен, или вопрос вводит в заблуждение сильных учеников.",
+  "tr": "Alarm: cevap anahtarı yanlış olabilir ya da soru iyi öğrencileri yanıltıyor."
  },
  "ef87f0a57cc5605e": {
   "c": "Какая программа вам нужна?",
@@ -1507,9 +3219,21 @@
   "c": "<b>90</b><span>национальных экзаменов</span>",
   "tr": "<b>90</b><span>yerli sınav</span>"
  },
+ "eff58c617950f57f": {
+  "c": "Верно<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\">",
+  "tr": "Doğru<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\"/>"
+ },
  "f001a4764d42cd46": {
   "c": "Теория, выжимки, более 265 000 вопросов и пробные тесты на время для 185 экзаменов. Темы, вопросы и пробные тесты бесплатны.",
   "tr": "185 sınav için konu anlatımı, hap bilgi, 265.000'i aşkın soru ve süreli deneme. Konular, sorular ve denemeler ücretsiz."
+ },
+ "f0067647c64f8067": {
+  "c": "<a href=\"#hazirlik\">Правильная печать</a>",
+  "tr": "<a href=\"#hazirlik\">Doğru baskı</a>"
+ },
+ "f04b97380426560f": {
+  "c": "Когда ты выбираешь экзамен, карта тем, расчёт нетто (включая правило о том, что неверные снимают верные) и обратный отсчёт до дня экзамена настраиваются под этот экзамен.",
+  "tr": "Sınavını seçtiğinde konu haritası, net hesabı (yanlışın doğruyu götürme kuralı dahil) ve sınav günü geri sayımı o sınava göre kurulur."
  },
  "f0a9cc4044c18c06": {
   "c": "Нажмите значок «Mac App Store» или найдите название программы в Mac App Store.",
@@ -1527,33 +3251,77 @@
   "c": "У каждого из Netice, Netice Sınav и Netice Kolluk есть программа для Windows и Mac. Всё, что есть на телефоне, открывается и на компьютере; с большим экраном, клавиатурой, мышью и принтером дело идёт быстрее.",
   "tr": "Netice, Netice Sınav ve Netice Kolluk'un her birinin Windows ve Mac programı var. Telefondaki her şey bilgisayarda da açılır; büyük ekran, klavye, fare ve yazıcıyla işiniz daha hızlı biter."
  },
+ "f176f77e2f011291": {
+  "c": "Четыре неверных снимают один верный (в общем случае)",
+  "tr": "Dört yanlış bir doğru (genel)"
+ },
  "f1b7b59408eb8350": {
   "c": "Ctrl+F — поиск везде, Esc — на предыдущую страницу.",
   "tr": "Ctrl+F ile her yerde arama, Esc ile bir önceki sayfa."
+ },
+ "f28820a1c25b1685": {
+  "c": "Скачайте Netice, задайте экзамен, распечатайте бланк. Считывание всегда бесплатно и без ограничений.",
+  "tr": "Netice'yi indirin, sınavınızı tanımlayın, formu yazdırın. Okuma her zaman ücretsiz ve sınırsız."
+ },
+ "f29ac2da738e5b83": {
+  "c": "<b>Пакетное считывание</b> отсканированных PDF на компьютере; считывайте телефоном и отправляйте результаты на компьютер в той же сети Wi-Fi.",
+  "tr": "Bilgisayarda taranmış PDF'lerden <b>toplu okuma</b>; telefonla okutup sonuçları aynı Wi-Fi'daki bilgisayara gönderme."
+ },
+ "f2ed63cfdaa4b5ef": {
+  "c": "<a href=\"#okunamayan\">Нечитаемые листы</a>",
+  "tr": "<a href=\"#okunamayan\">Okunamayan kâğıt</a>"
  },
  "f31c078f0493aac2": {
   "c": "<a class=\"btn primary\" href=\"#indir\">Загрузить бесплатно</a> <a class=\"btn ghost\" href=\"#kilavuz\">Руководство</a> <a class=\"btn ghost\" href=\"#sinavlar\">Какие экзамены?</a> <a class=\"btn ghost\" href=\"#videolar\">Смотреть видео</a> <a class=\"btn ghost\" href=\"ekranlar.html?urun=kolluk#kolluk-mevzuat\">Снимки экрана</a>",
   "tr": "<a class=\"btn primary\" href=\"#indir\">Ücretsiz indir</a> <a class=\"btn ghost\" href=\"#kilavuz\">Kullanım kılavuzu</a> <a class=\"btn ghost\" href=\"#sinavlar\">Hangi sınavlar?</a> <a class=\"btn ghost\" href=\"#videolar\">Videoları izle</a> <a class=\"btn ghost\" href=\"ekranlar.html?urun=kolluk#kolluk-mevzuat\">Ekran görüntüleri</a>"
  },
+ "f32ae020020b2a4b": {
+  "c": "Каким должен быть индекс дискриминативности?",
+  "tr": "Ayırt edicilik indeksi kaç olmalı?"
+ },
  "f330384926660849": {
   "c": "Если пользоваться будут несколько человек, групповая лицензия выгоднее и удобнее. Для предложения достаточно указать название учреждения и число пользователей.",
   "tr": "Birden çok kişi kullanacaksa toplu lisans hem daha uygun hem daha kolaydır. Teklif için kurum adını ve kişi sayısını yazmanız yeterli."
+ },
+ "f35ce2987ac2f73c": {
+  "c": "2. Индекс дискриминативности (r)",
+  "tr": "2. Ayırt edicilik indeksi (r)"
  },
  "f3c0fa3b5393fef8": {
   "c": "Теория на широком экране; конспект и выжимки рядом.",
   "tr": "Konu anlatımı geniş ekranda; özet ve hap bilgi yan yana."
  },
+ "f3d21515a83ec90a": {
+  "c": "Настольный оптический считыватель",
+  "tr": "Masaüstü optik okuyucu cihaz"
+ },
  "f465aa2641ddd5db": {
   "c": "<img alt=\"Netice Sınav logosu\" class=\"ikon lg\" height=\"64\" src=\"img/sinav/simge.png\" width=\"64\"><span class=\"eyebrow hub-mavi\">Для учащихся и абитуриентов · Netice Sınav</span>",
   "tr": "<img alt=\"Netice Sınav logosu\" class=\"ikon lg\" height=\"64\" src=\"img/sinav/simge.png\" width=\"64\"/><span class=\"eyebrow hub-mavi\">Öğrenci ve adaylar için · Netice Sınav</span>"
+ },
+ "f4dea6501233c003": {
+  "c": "В кармане; в классе, дома, в автобусе",
+  "tr": "Cebinizde; sınıfta, evde, serviste"
  },
  "f4fb1089c84205f6": {
   "c": "Есть ли программы для компьютера?",
   "tr": "Bilgisayar programları var mı?"
  },
+ "f5059ec0d16f8c5f": {
+  "c": "Распечатайте бланк, считайте телефоном, поделитесь анализом и табелями. Бесплатно, без регистрации.",
+  "tr": "Formu yazdırın, telefonla okutun, analizi ve karneyi paylaşın. Ücretsiz, kayıt gerekmez."
+ },
  "f589605b6ed007e7": {
   "c": "У программ есть и приложения для телефона и планшета",
   "tr": "Programların telefon ve tablet uygulamaları da var"
+ },
+ "f5acfcab09e9f105": {
+  "c": "Покупается устройство и часто лицензия на ПО",
+  "tr": "Cihaz ve çoğu zaman yazılım lisansı satın alınır"
+ },
+ "f62eb22846a98d32": {
+  "c": "Отчёт по экзамену, табели, сравнение классов и многое другое; в PDF.",
+  "tr": "Sınav raporu, karne, şube karşılaştırması ve daha fazlası; PDF olarak."
  },
  "f6bfbee806f11682": {
   "c": "<a class=\"btn primary\" href=\"netice.html\">Подробнее о Netice</a><a class=\"btn ghost\" href=\"indir.html#netice\">Загрузить</a>",
@@ -1567,6 +3335,14 @@
   "c": "Вопросы появляются у всех одновременно; верный и быстрый ответ приносит больше баллов, а серия верных ответов — бонус.",
   "tr": "Sorular herkesin ekranına aynı anda gelir; doğru ve hızlı cevap daha çok puan alır, üst üste doğru seriye ek puan kazandırır."
  },
+ "f75053eff56ef6cf": {
+  "c": "Приложение оптического считывания: достаточно телефона · Netice",
+  "tr": "Optik okuyucu uygulaması: telefonunuz yeter · Netice"
+ },
+ "f769836e3ae5cbbf": {
+  "c": "<a href=\"#kr20\">KR-20 и ошибка измерения</a>",
+  "tr": "<a href=\"#kr20\">KR-20 ve ölçme hatası</a>"
+ },
  "f7cffb3fe20e4510": {
   "c": "Сохраняйте темы, выжимки и тесты в PDF и печатайте.",
   "tr": "Konu, hap bilgi ve testleri PDF olarak kaydedip yazdırın."
@@ -1575,9 +3351,25 @@
   "c": "Netice, Netice Sınav и Netice Kolluk загружаются на каждое устройство из его официального магазина. Оплату принимает магазин; данные вашей карты до нас не доходят. Шаги одинаковы для всех трёх приложений; ниже пример для Netice.",
   "tr": "Netice, Netice Sınav ve Netice Kolluk her cihazda o cihazın resmî mağazasından iner. Ödemeyi mağaza alır; kart bilgileriniz bize hiç ulaşmaz. Adımlar üç uygulamada da aynıdır; aşağıda Netice örnek verilmiştir."
  },
+ "f8303848948a356b": {
+  "c": "Оптический считыватель · Телефон и компьютер",
+  "tr": "Optik okuyucu · Telefon ve bilgisayar"
+ },
+ "f850fb39629d43f7": {
+  "c": "Нет. Вопросы пишутся заново в соответствии с темами и стилем вопросов каждого экзамена. Для официально опубликованных вопросов прошлых лет ссылки в приложении открывают страницы с буклетами ÖSYM и MEB напрямую.",
+  "tr": "Hayır. Sorular sınavların konu ve soru tarzına uygun olarak özgün hazırlanır. Resmî çıkmış sorular için uygulamadaki bağlantılar doğrudan ÖSYM ve MEB'in soru kitapçığı sayfalarını açar."
+ },
+ "f87175368d6d90d3": {
+  "c": "Да; одной перестановки вопросов может не хватить для ученика, который запоминает ответы. Если есть варианты, порядок которых важен, например «Все перечисленные» или «Ни один», оставьте их на месте.",
+  "tr": "Evet; yalnız soru sırasını değiştirmek, şıkları ezberleyen öğrenci için yeterli olmayabilir. \"Hepsi\", \"Hiçbiri\" gibi sırası anlamlı şıklar varsa onları sabit tutun."
+ },
  "f87f1957913b06ea": {
   "c": "<a class=\"btn primary\" href=\"netice-kolluk.html\">Подробнее о Netice Kolluk</a><a class=\"btn ghost\" href=\"indir.html#kolluk\">Загрузить</a>",
   "tr": "<a class=\"btn primary\" href=\"netice-kolluk.html\">Netice Kolluk'u incele</a><a class=\"btn ghost\" href=\"indir.html#kolluk\">İndir</a>"
+ },
+ "f93786ffa94bb49b": {
+  "c": "Как подготовить варианты A и B?",
+  "tr": "A ve B kitapçık nasıl hazırlanır?"
  },
  "f948f1396e545c66": {
   "c": "Программы загружаются только из официальных магазинов; они проверены и подписаны Microsoft и Apple. Искать установочный файл не нужно.",
@@ -1591,6 +3383,14 @@
   "c": "Логотип Netice",
   "tr": "Netice logosu"
  },
+ "fa074d81ce40c9c9": {
+  "c": "Считывание бланков ответов телефоном в три шага",
+  "tr": "Telefonla optik form okuma üç adımda"
+ },
+ "fa387acaef11a52a": {
+  "c": "Короткие руководства для каждого этапа экзамена",
+  "tr": "Sınav sürecinin her adımı için kısa rehberler"
+ },
  "fab1d5ac18b9c672": {
   "c": "Все три бесплатны, Pro — по желанию",
   "tr": "Üçü de ücretsiz iner, Pro isteğe bağlı"
@@ -1599,17 +3399,37 @@
   "c": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/booklet.png\" width=\"44\">Конструктор буклетов",
   "tr": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/booklet.png\" width=\"44\"/>Kitapçık oluşturucu"
  },
+ "fafb97501892e742": {
+  "c": "Где взять бланки ответов бесплатно?",
+  "tr": "Optik formu nereden ücretsiz alabilirim?"
+ },
+ "fb1f7b8f1ffd3669": {
+  "c": "4. Надёжность KR-20 и стандартная ошибка измерения",
+  "tr": "4. KR-20 güvenilirlik ve ölçme hatası"
+ },
  "fb4be762182b5c38": {
   "c": "<strong>Служебные сценарии</strong><span>12 ситуаций, 26 точек принятия решений; обоснование каждого выбора связано со статьёй официального текста.</span>",
   "tr": "<strong>Saha senaryoları</strong><span>12 olay, 26 karar anı; her seçimin gerekçesi resmî metindeki maddeye bağlı.</span>"
+ },
+ "fb72d84334dbc4d8": {
+  "c": "Netice — бесплатное приложение оптического считывания. Вы печатаете бланк на обычном A4 на любом принтере, а после экзамена считываете его камерой телефона или как PDF со сканера. Баллы, нетто, анализ заданий и табели готовы за секунды.",
+  "tr": "Netice, ücretsiz bir optik okuyucu uygulamasıdır. Optik formu her yazıcıdan normal A4'e basarsınız, sınavdan sonra telefonun kamerasıyla ya da tarayıcıdan gelen PDF ile okutursunuz. Puan, net, madde analizi ve karne saniyeler içinde hazırdır."
  },
  "fba86a5060e0152a": {
   "c": "Главный экран программы Netice Sınav для компьютера",
   "tr": "Netice Sınav bilgisayar programı ana sayfası"
  },
+ "fc902b7079ea0ab5": {
+  "c": "ALES и DGS",
+  "tr": "ALES ve DGS"
+ },
  "fc91ed57d53b2f5b": {
   "c": "Три приложения загружаются отдельно?",
   "tr": "Üç uygulama ayrı mı iner?"
+ },
+ "fcf69fe00835495d": {
+  "c": "Подготовка экзамена · 5 мин",
+  "tr": "Sınav hazırlama · 5 dk"
  },
  "fd18d3aea4c4c30f": {
   "c": "<span class=\"aile-durum\">Android, iPhone, Windows, Mac</span><span class=\"aile-git\">Подробнее о Netice Sınav</span>",
@@ -1627,6 +3447,10 @@
   "c": "Ты создаёшь викторину; друзья сканируют QR-код камерой телефона и подключаются через браузер, без установки приложения. Вопросы появляются у всех одновременно, верный и быстрый ответ приносит больше баллов, рейтинг виден после каждого вопроса. В одной сети Wi-Fi, без интернета. <a href=\"#canli-yarisma\">Как это работает?</a>",
   "tr": "Yarışmayı sen kur; arkadaşların karekodu telefon kamerasıyla okutup tarayıcıdan katılır, uygulama yüklemeleri gerekmez. Sorular herkesin ekranına aynı anda gelir, doğru ve hızlı cevap daha çok puan alır, sıralama her sorudan sonra görünür. Aynı Wi-Fi'da, internetsiz. <a href=\"#canli-yarisma\">Nasıl çalışır?</a>"
  },
+ "fdc57bea3dc10b5c": {
+  "c": "В обычной классной контрольной средней трудностью считается 0,30–0,70. Выше 0,70 — лёгкий вопрос, ниже 0,30 — трудный. Если цель — отбор, средняя трудность около 0,50 повышает дискриминативность.",
+  "tr": "Genel bir sınıf sınavında 0,30 ile 0,70 arası orta güçlükte kabul edilir. 0,70 üstü kolay, 0,30 altı zor sorudur. Amaç seçme ise ortalama güçlüğün 0,50 civarında olması ayırt ediciliği artırır."
+ },
  "fe8182231a4b57cc": {
   "c": "Инструменты для службы, чек-листы и протоколы",
   "tr": "Saha araçları, kontrol listeleri ve tutanaklar"
@@ -1634,6 +3458,14 @@
  "fedc91d9f9651076": {
   "c": "Считывание, анализ, теория, решение вопросов и законодательство работают без интернета. Интернет нужен только для ИИ и резервного копирования.",
   "tr": "Okuma, analiz, konu anlatımı, soru çözme ve mevzuat internet olmadan çalışır. Yalnız yapay zekâ ve yedekleme internet ister."
+ },
+ "ff2dd7340310c00e": {
+  "c": "<b>Составьте ключ для каждого варианта.</b> Здесь случается большинство ошибок: ключ B принимают за ключ A.",
+  "tr": "<b>Her kitapçığın cevap anahtarını çıkarın.</b> Hataların çoğu burada olur: B'nin anahtarı A'nın anahtarı sanılır."
+ },
+ "ff4aa5773139c38c": {
+  "c": "Руководство · Оптическое считывание",
+  "tr": "Rehber · Optik okuma"
  },
  "ff6f900b9c62cc9e": {
   "c": "<span><b>Netice Sınav:</b> теория на широком экране, в пробном тесте панель «Все вопросы» всегда открыта; решайте клавишами ← → и A–E.</span>",
