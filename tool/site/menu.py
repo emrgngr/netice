@@ -19,6 +19,7 @@ IK = {
  'ileti': '<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/>',
  'reklam': '<path d="M3 10v4a1 1 0 0 0 1 1h2l5 4V5L6 9H4a1 1 0 0 0-1 1z"/><path d="M15 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/>',
  'yorum': '<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/>',
+ 'rehber': '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
  'sonuc': '<path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/>',
 }
 def kalem(href, ikon, ad, acik, sayfa):
@@ -40,6 +41,7 @@ def header(sayfa, indir_href):
     u += ('<ul class="m-serit"><li><a href="index.html#cihazlar">Hangi uygulama hangi cihazda?</a></li><li><a href="ozellikler.html">Netice özellikleri</a></li>'
           '<li><a href="ekranlar.html">Ekran görüntüleri</a></li><li><a href="ornek-raporlar.html">Örnek raporlar</a></li></ul>')
     ogr = [('kilavuzlar.html','kilavuz','Kullanım kılavuzları','Üç uygulamanın kılavuzu, 15 dilde PDF'),
+           ('rehber.html','rehber','Öğretmen rehberi','Optik form, net hesaplama, madde analizi, kitapçık'),
            ('akademi.html','akademi','Netice Akademi','Baştan sona eğitim videoları'),
            ('ornek-raporlar.html','rapor','Örnek raporlar','Karne, analiz ve sınav belgeleri'),
            ('ekranlar.html','ekran','Ekranlar','Telefon ve bilgisayar ekran görüntüleri')]
@@ -74,7 +76,7 @@ def header(sayfa, indir_href):
 FOOT_GRUP = [
     ('Uygulamalar', [('netice.html', 'Netice'), ('sinav.html', 'Netice Sınav'), ('netice-kolluk.html', 'Netice Kolluk'),
                      ('masaustu.html', 'Masaüstü programlar'), ('indir.html', 'İndirme merkezi'), ('fiyatlar.html', 'Fiyatlar')]),
-    ('Öğren', [('kilavuzlar.html', 'Kullanım kılavuzları'), ('akademi.html', 'Netice Akademi'), ('ekranlar.html', 'Ekranlar'),
+    ('Öğren', [('rehber.html', 'Öğretmen rehberi'), ('optik-form.html', 'Ücretsiz optik form'), ('kilavuzlar.html', 'Kullanım kılavuzları'), ('akademi.html', 'Netice Akademi'), ('ekranlar.html', 'Ekranlar'),
                ('ornek-raporlar.html', 'Örnek belgeler'), ('ozellikler.html', 'Netice özellikleri'), ('neden-netice.html', 'Neden Netice?')]),
     ('Destek', [('indir.html#sss', 'Sık sorulan sorular'), ('sonuc.html', 'Sonuçlarım'), ('yorumlar.html', 'Kullanıcı yorumları'),
                 ('reklam-ver.html', 'Reklam verin'), ('indir.html#iletisim', 'İletişim')]),
@@ -103,6 +105,15 @@ def footer_ust(s, sayfa):
             f'      <p>{TAGLINE}</p>\n      {sosyal.group(0)}\n    </div>\n'
             f'    <nav class="f-gruplar" aria-label="Sayfalar">{gr}</nav>\n'
             f'    {ilet.group(0)}\n  </div>\n  {magazalar.indir_bandi()}\n  ')
+# Çerez kutusu (Analytics + Meta, site.js) ve telefonda sabit "Ücretsiz indir" çubuğu: her sayfada aynı.
+CEREZ = ('<div class="cerez" id="cerez" role="dialog" aria-label="Çerez izni" hidden>\n'
+         '  <p>Sitemizin nasıl kullanıldığını ve reklamlarımızın işe yarayıp yaramadığını ölçmek için Google Analytics ve Meta (Facebook, Instagram) çerezlerini kullanmak istiyoruz. '
+         'Uygulamadaki öğrenci ve sınav bilgileriniz bu çerezlere hiç girmez. <a href="gizlilik.html#cerez">Ayrıntılar</a></p>\n'
+         '  <div class="cerez-dugme"><button type="button" data-cerez="hayir">Reddet</button><button type="button" data-cerez="evet">Kabul et</button></div>\n'
+         '</div>')
+CUBUK = ('<div class="indir-cubuk" hidden><img class="ic-simge" src="img/simge.png" alt="" width="40" height="40" aria-hidden="true">'
+         '<div class="ic-yazi"><b class="ic-uyg">Netice uygulamaları</b><span>Ücretsiz · Kayıt gerekmez</span></div>'
+         '<a class="btn primary ic-dugme" href="indir.html">Ücretsiz indir</a></div>')
 ERKEN = "<script>(function(){var d=document.documentElement;if(innerWidth<=1060)d.classList.add('nav-cekmece')})()</script>"
 for p in sorted(KOK.glob('*.html')):
     s = p.read_text(encoding='utf-8')
@@ -117,6 +128,12 @@ for p in sorted(KOK.glob('*.html')):
         if f1 < 0: f1 = s.find('<div class="wrap f-alt">', f0)
         yeni = footer_ust(s[f0:f1], p.name) if f1 > 0 else None
         if yeni: s = s[:f0] + yeni + s[f1:]
+    s = re.sub(r'<div class="indir-cubuk"[^>]*>.*?</a></div>\n?', '', s, flags=re.S)
+    c = re.search(r'<div class="cerez" id="cerez".*?</div>\s*</div>', s, re.S)
+    if c and p.name != 'sonuc.html':
+        s = s[:c.start()] + CUBUK + '\n' + CEREZ + s[c.end():]
+    elif c:
+        s = s[:c.start()] + CEREZ + s[c.end():]
     s = magazalar.isaretleri_doldur(s)
     if 'nav-cekmece' not in s.split('</head>')[0]:
         s = s.replace('</head>', ERKEN + '\n</head>', 1)
