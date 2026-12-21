@@ -11,7 +11,8 @@ from xml.sax.saxutils import escape
 SITE = 'https://www.neticeoptik.com'
 DISLA = {'sonuc.html', 'duello.html'}
 ONCELIK = {'index.html': '1.0', 'netice.html': '0.9', 'sinav.html': '0.9', 'netice-kolluk.html': '0.9',
-           'indir.html': '0.8', 'masaustu.html': '0.8', 'fiyatlar.html': '0.8'}
+           'indir.html': '0.8', 'masaustu.html': '0.8', 'fiyatlar.html': '0.8',
+           'optik-okuyucu.html': '0.9', 'optik-form.html': '0.9', 'sinav-hazirlik.html': '0.9', 'rehber.html': '0.8'}
 
 
 def adres(dil, sayfa):

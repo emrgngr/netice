@@ -201,32 +201,55 @@
   }).catch(function () {});
 })();
 
-// Meta (Facebook/Instagram) pikseli: reklamların ölçümü için. Ziyaretçi alttaki
-// çerez kutusunda "Kabul et" demeden piksel hiç yüklenmez (KVKK ve AB kuralları).
-// Mağaza rozetine tıklama "Lead", e-posta/WhatsApp tıklaması "Contact" olarak sayılır.
-// META_PIKSEL boşsa hiçbir şey yapılmaz ve kutu görünmez.
+// Ölçüm: Google Analytics 4 (ziyaret, kanal, indirme tıklaması) ve Meta pikseli (reklam ölçümü).
+// İkisi de ziyaretçi alttaki çerez kutusunda "Kabul et" demeden HİÇ yüklenmez (KVKK ve AB kuralları).
+// Mağaza rozetine / indirme düğmesine tıklama: GA4'te "magaza_tiklama" (anahtar olay yapın), Meta'da "Lead".
+// E-posta / WhatsApp tıklaması: GA4'te "iletisim", Meta'da "Contact". Video açma: GA4'te "video_izle".
+// Kimlik boşsa o araç kapalıdır; ikisi de boşsa kutu görünmez.
 (function () {
-  var META_PIKSEL = '2096436494340054';
-  var ANAHTAR = 'netice_cerez_meta';
+  var GA_OLCUM = '';                      // Google Analytics 4 ölçüm kimliği (G-XXXXXXX); boşken kapalı
+  var META_PIKSEL = '2096436494340054';   // Meta pikseli
+  var ANAHTAR = 'netice_cerez';           // 'evet' | 'hayir' (Analytics + Meta birlikte)
+  var ESKI = 'netice_cerez_meta';         // yalnız Meta'yı soran eski kutu: yeni kapsam için yeniden sorulur
   var kutu = document.getElementById('cerez');
-  if (!META_PIKSEL) return;
-  // Sonuç sayfasının adresinde (# sonrası) şifreli öğrenci sonucu var: orada piksel asla çalışmaz.
+  if (!GA_OLCUM && !META_PIKSEL) return;
+  // Sonuç sayfasının adresinde (# sonrası) şifreli öğrenci sonucu var: orada ölçüm asla çalışmaz.
   if (/\/sonuc(\.html)?$/.test(location.pathname)) return;
   var yuklendi = false;
+  var yol = location.pathname.replace(/^\/[a-z]{2}\//, '/');
+  function uygulamaOf(a) {
+    var k = a.closest && a.closest('[data-uygulama]');
+    if (k) return k.getAttribute('data-uygulama');
+    if (/sinav/i.test(a.href)) return 'sinav';
+    if (/kolluk/i.test(a.href)) return 'kolluk';
+    return /netice/i.test(a.href) ? 'netice' : '';
+  }
   function yukle() {
     if (yuklendi) return; yuklendi = true;
-    /* Meta'nın resmî piksel yükleyicisi */
-    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
-    document,'script','https://connect.facebook.net/en_US/fbevents.js');
-    window.fbq('init', META_PIKSEL);
-    window.fbq('track', 'PageView');
-    var yol = location.pathname.replace(/^\/[a-z]{2}\//, '/');
-    if (/ozellikler/.test(yol)) window.fbq('track', 'ViewContent', { content_name: 'Netice Pro fiyatlar', content_category: 'netice' });
-    else if (/sinav(\.html)?$/.test(yol)) window.fbq('track', 'ViewContent', { content_name: 'Netice Sınav', content_category: 'sinav' });
-    else if (/indir/.test(yol)) window.fbq('track', 'ViewContent', { content_name: 'İndir', content_category: 'netice' });
+    if (GA_OLCUM) {
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_OLCUM;
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', GA_OLCUM, { anonymize_ip: true, page_path: location.pathname });
+    }
+    if (META_PIKSEL) {
+      /* Meta'nın resmî piksel yükleyicisi */
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+      document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      window.fbq('init', META_PIKSEL);
+      window.fbq('track', 'PageView');
+      if (/ozellikler|fiyatlar/.test(yol)) window.fbq('track', 'ViewContent', { content_name: 'Fiyatlar ve özellikler', content_category: 'netice' });
+      else if (/sinav(\.html)?$/.test(yol)) window.fbq('track', 'ViewContent', { content_name: 'Netice Sınav', content_category: 'sinav' });
+      else if (/kolluk/.test(yol)) window.fbq('track', 'ViewContent', { content_name: 'Netice Kolluk', content_category: 'kolluk' });
+      else if (/indir/.test(yol)) window.fbq('track', 'ViewContent', { content_name: 'İndir', content_category: 'netice' });
+      else if (/optik|rehber/.test(yol)) window.fbq('track', 'ViewContent', { content_name: yol, content_category: 'netice' });
+    }
   }
   function magaza(h) {
     if (/apps\.apple\.com/.test(h)) return 'App Store';
@@ -234,16 +257,29 @@
     if (/apps\.microsoft\.com|microsoft\.com\/store/.test(h)) return 'Microsoft Store';
     return '';
   }
+  // Başka betikler (video, sabit indir çubuğu) olay göndermek için bunu kullanır.
+  window.neticeOlay = function (ad, veri) {
+    if (!yuklendi) return;
+    if (window.gtag) window.gtag('event', ad, veri || {});
+  };
   document.addEventListener('click', function (e) {
-    if (!yuklendi || !window.fbq) return;
+    if (!yuklendi) return;
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var h = a.href, m = magaza(h);
-    if (m) window.fbq('track', 'Lead', { content_name: m });
-    else if (/^mailto:|wa\.me\//.test(h)) window.fbq('track', 'Contact');
+    var konum = a.closest('.indir-cubuk') ? 'sabit_cubuk' : a.closest('footer') ? 'altbilgi' : a.closest('.hero') ? 'ilk_ekran' : 'sayfa';
+    if (m) {
+      if (window.gtag) window.gtag('event', 'magaza_tiklama', { magaza: m, uygulama: uygulamaOf(a), konum: konum, sayfa: yol });
+      if (window.fbq) window.fbq('track', 'Lead', { content_name: m });
+    } else if (/^mailto:|wa\.me\//.test(h)) {
+      if (window.gtag) window.gtag('event', 'iletisim', { yontem: /^mailto:/.test(h) ? 'e-posta' : 'whatsapp', sayfa: yol });
+      if (window.fbq) window.fbq('track', 'Contact');
+    } else if (/\/indir(\.html)?(#|$)/.test(a.pathname || '')) {
+      if (window.gtag) window.gtag('event', 'indir_dugmesi', { konum: konum, sayfa: yol });
+    }
   }, true);
   var secim = null;
-  try { secim = localStorage.getItem(ANAHTAR); } catch (e) {}
+  try { secim = localStorage.getItem(ANAHTAR); localStorage.removeItem(ESKI); } catch (e) {}
   if (secim === 'evet') yukle();
   function goster() { if (kutu) kutu.hidden = false; }
   if (!secim) goster();
@@ -253,12 +289,103 @@
     if (ok) ok.addEventListener('click', function () { sakla('evet'); yukle(); });
     if (no) no.addEventListener('click', function () {
       sakla('hayir');
-      if (yuklendi) location.reload(); // önceden kabul edilmişse pikseli bu sayfada da durdur
+      if (yuklendi) location.reload(); // önceden kabul edilmişse bu sayfada da durdur
     });
   }
   document.querySelectorAll('[data-cerez-ayar]').forEach(function (b) {
     b.addEventListener('click', function (e) { e.preventDefault(); goster(); });
   });
+})();
+
+// Sabit "Ücretsiz indir" çubuğu (telefonda, ilk ekran geçilince) ve akıllı indirme bağlantısı:
+// ziyaretçinin cihazına göre doğrudan doğru mağazayı açar (Android → Google Play, iPhone/iPad/Mac → App Store,
+// Windows → Microsoft Store). Mağaza adresleri altbilgideki resmî rozetlerden okunur (tek kaynak: magazalar.py).
+// [data-akilli-indir="netice|sinav|kolluk"] olan her bağlantı da aynı şekilde doğrudan mağazaya gider.
+(function () {
+  var ua = navigator.userAgent || '';
+  var cihaz = /android/i.test(ua) ? 'android'
+    : (/iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1)) ? 'ios'
+    : /windows/i.test(ua) ? 'windows' : /macintosh/i.test(ua) ? 'mac' : '';
+  function adres(uyg) {
+    if (!cihaz || !uyg) return '';
+    var desen = { android: /play\.google\.com/, ios: /apps\.apple\.com/, mac: /apps\.apple\.com/, windows: /apps\.microsoft\.com/ }[cihaz];
+    var ls = document.querySelectorAll('[data-uygulama="' + uyg + '"] a[href]');
+    for (var i = 0; i < ls.length; i++) if (desen.test(ls[i].href)) return ls[i].href;
+    return '';
+  }
+  document.querySelectorAll('[data-akilli-indir]').forEach(function (a) {
+    var h = adres(a.getAttribute('data-akilli-indir'));
+    if (h) { a.href = h; a.target = '_blank'; a.rel = 'noopener'; }
+  });
+  var cubuk = document.querySelector('.indir-cubuk');
+  if (!cubuk) return;
+  var yol = location.pathname.replace(/^\/[a-z]{2}\//, '/');
+  var uyg = document.body.getAttribute('data-sayfa-uygulama') ||
+    (/netice-kolluk/.test(yol) ? 'kolluk' : /\/sinav(\.html)?$/.test(yol) ? 'sinav' : /\/netice(\.html)?$|ozellikler|neden-netice|akademi|ornek-raporlar|optik|rehber/.test(yol) ? 'netice' : '');
+  var a = cubuk.querySelector('a.ic-dugme');
+  var h = adres(uyg);
+  if (h && a) { a.href = h; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('data-uygulama-ad', uyg); }
+  if (uyg) {
+    var kart = document.querySelector('footer .f-' + uyg);
+    var ad = kart && kart.querySelector('.f-uyg-ad b'), im = kart && kart.querySelector('.f-uyg-ad img');
+    var yer = cubuk.querySelector('.ic-uyg');
+    if (yer && ad) { yer.textContent = ad.textContent; }
+    var gim = cubuk.querySelector('.ic-simge');
+    if (gim && im) gim.src = im.getAttribute('src');
+    cubuk.classList.add('ic-' + uyg);
+  }
+  // İlk ekran (hero) görünür durdukça çubuk gizli; cerez kutusu açıkken de gizli.
+  var hero = document.querySelector('main .hero');
+  var cerez = document.getElementById('cerez');
+  var gecti = !hero;
+  function guncelle() { cubuk.classList.toggle('gor', gecti && (!cerez || cerez.hidden)); }
+  if (hero && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { gecti = !es[0].isIntersecting; guncelle(); }, { threshold: 0 }).observe(hero);
+  } else gecti = true;
+  if (cerez && 'MutationObserver' in window) new MutationObserver(guncelle).observe(cerez, { attributes: true, attributeFilter: ['hidden'] });
+  cubuk.hidden = false;
+  guncelle();
+})();
+
+// Kısa tanıtım videosu penceresi: [data-video-pencere] düğmesi <dialog id="video-pencere"> açar.
+(function () {
+  var dlg = document.getElementById('video-pencere');
+  if (!dlg || !dlg.showModal) return;
+  var v = dlg.querySelector('video');
+  document.querySelectorAll('[data-video-pencere]').forEach(function (b) {
+    b.addEventListener('click', function (e) {
+      e.preventDefault();
+      dlg.showModal();
+      if (v) { try { v.currentTime = 0; v.play(); } catch (x) {} }
+      if (window.neticeOlay) window.neticeOlay('video_izle', { video: 'tanitim_30sn' });
+    });
+  });
+  function kapat() { if (v) v.pause(); if (dlg.open) dlg.close(); }
+  var k = dlg.querySelector('.kapat'); if (k) k.addEventListener('click', kapat);
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) kapat(); });
+  dlg.addEventListener('close', function () { if (v) v.pause(); });
+})();
+
+// Net hesaplayıcı (rehber-net-hesaplama.html): sınav türüne göre kaç yanlışın bir doğruyu götürdüğü.
+(function () {
+  var f = document.getElementById('net-hesap');
+  if (!f) return;
+  var tur = f.querySelector('[name=tur]'), d = f.querySelector('[name=dogru]'), y = f.querySelector('[name=yanlis]'), b = f.querySelector('[name=bos]');
+  var cikti = f.querySelector('.nh-net'), kural = f.querySelector('.nh-kural'), kayip = f.querySelector('.nh-kayip');
+  function sayi(i) { var n = parseInt(i.value, 10); return isNaN(n) || n < 0 ? 0 : n; }
+  function hesap() {
+    var k = parseInt(tur.value, 10); // 0 = yanlış doğruyu götürmez
+    var D = sayi(d), Y = sayi(y);
+    var net = k ? D - Y / k : D;
+    var dil = document.documentElement.lang || 'tr';
+    cikti.textContent = net.toLocaleString(dil, { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+    kural.textContent = tur.options[tur.selectedIndex].getAttribute('data-kural') || '';
+    kayip.textContent = (k ? Y / k : 0).toLocaleString(dil, { maximumFractionDigits: 2 });
+    var top = D + Y + sayi(b);
+    var sn = f.querySelector('.nh-top'); if (sn) sn.textContent = top.toLocaleString(dil);
+  }
+  f.addEventListener('input', hesap); f.addEventListener('change', hesap);
+  hesap();
 })();
 
 // Ekranlar sayfası: uygulama (Netice / Netice Sınav / Netice Kolluk), cihaz (telefon / bilgisayar) ve görünüm (gündüz / gece) seçimi,
