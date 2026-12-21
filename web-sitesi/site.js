@@ -209,6 +209,8 @@
 (function () {
   var GA_OLCUM = 'G-XDLKK0RT3X';                    // Google Analytics 4 ölçüm kimliği (G-XXXXXXX); boşken kapalı
   var META_PIKSEL = '2096436494340054';   // Meta pikseli
+  // Önizleme/deneme adreslerinden (pages.dev, localhost) Meta'ya olay gitmez; yalnız neticeoptik.com sayılır.
+  if (!/(^|\.)neticeoptik\.com$/.test(location.hostname)) META_PIKSEL = '';
   var ANAHTAR = 'netice_cerez';           // 'evet' | 'hayir' (Analytics + Meta birlikte)
   var ESKI = 'netice_cerez_meta';         // yalnız Meta'yı soran eski kutu: yeni kapsam için yeniden sorulur
   var kutu = document.getElementById('cerez');
