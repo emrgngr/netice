@@ -242,10 +242,11 @@ jobs:
     # Commit mesajında [yalniz-sayfa] varsa yalnız bu iş çalışır (derleme yapılmaz).
     name: App Store sayfası
     needs: [hazir, ios, mac]
-    if: always() && needs.hazir.outputs.uyg == 'sinav'
+    if: always() && needs.hazir.outputs.uyg != 'bekle'
     runs-on: ubuntu-latest
     env:
-      BUNDLE: com.netice.sinav
+      UYG: ${{ needs.hazir.outputs.uyg }}
+      BUNDLE: ${{ needs.hazir.outputs.uyg == 'kolluk' && 'com.netice.kolluk' || 'com.netice.sinav' }}
     steps:
       - uses: actions/checkout@v5
       - uses: subosito/flutter-action@v2
@@ -253,7 +254,14 @@ jobs:
           flutter-version: 3.50.0
           channel: stable
           cache: true
+      - name: Ekran görüntüleri (Netice Kolluk)
+        if: env.UYG == 'kolluk'
+        run: |
+          flutter pub get
+          flutter test tool/kolluk/onizleme_test.dart --dart-define=NETICE_APP=kolluk || true
+          ls build/kolluk_uygulama | head -80
       - name: Ekran görüntüleri
+        if: env.UYG == 'sinav'
         run: |
           flutter pub get
           flutter test tool/ekranlar_test.dart --plain-name ekranlar || true
@@ -264,13 +272,17 @@ jobs:
       - name: Mağaza görselleri
         run: |
           pip3 install --quiet pillow pyjwt cryptography 2>/dev/null || pip3 install --quiet --break-system-packages pillow pyjwt cryptography
-          APPLE=1 python3 tool/magaza/magaza_gorselleri.py build/magaza
+          if [ "$UYG" = "kolluk" ]; then
+            APPLE=1 python3 tool/kolluk/magaza_gorselleri.py build/magaza
+          else
+            APPLE=1 python3 tool/magaza/magaza_gorselleri.py build/magaza
+          fi
       - uses: actions/upload-artifact@v5
         with:
-          name: Netice-Sinav-Apple-Gorselleri
+          name: Apple-Gorselleri-${{ env.UYG }}
           path: |
-            build/magaza/app-store
-            build/magaza/mac-app-store
+            sinav/build/magaza/app-store
+            sinav/build/magaza/mac-app-store
       - name: API anahtarı
         run: |
           mkdir -p ~/.appstoreconnect/private_keys
