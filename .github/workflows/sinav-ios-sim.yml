@@ -1,0 +1,79 @@
+name: Netice Sınav iOS simülatör açılış denetimi
+
+# Uygulamayı iPhone ve iPad simülatöründe (en yeni iOS, İngilizce ve Türkçe)
+# açar, 120 sn çalışır kalıp kalmadığını denetler, çökme raporlarını toplar.
+
+on:
+  push:
+    branches: ['claude/ios-cokme-*']
+  workflow_dispatch:
+
+defaults:
+  run:
+    working-directory: sinav
+
+jobs:
+  sim:
+    name: Simülatör (${{ matrix.uyg }})
+    runs-on: macos-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        uyg: [sinav, kolluk]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - name: Kolluk kimliği
+        if: matrix.uyg == 'kolluk'
+        run: python3 tool/kolluk/kimlik.py
+      - name: Derle (simülatör)
+        run: |
+          flutter pub get
+          F=""; [ "${{ matrix.uyg }}" = kolluk ] && F="--dart-define=NETICE_APP=kolluk"
+          flutter build ios --simulator --debug $F 2>&1 | tail -20
+          ls build/ios/iphonesimulator
+      - name: Aç ve izle
+        run: |
+          set +e
+          xcrun simctl list runtimes
+          RT=$(xcrun simctl list runtimes -j | python3 -c "import json,sys;r=[x for x in json.load(sys.stdin)['runtimes'] if x['platform']=='iOS' and x['isAvailable']];print(r[-1]['identifier'])")
+          APP=$(ls -d build/ios/iphonesimulator/*.app | head -1)
+          BID=$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$APP/Info.plist")
+          echo "runtime=$RT app=$APP bid=$BID"
+          mkdir -p ../rapor
+          for DEV in "iPad Air 11-inch (M3)" "iPad (A16)" "iPhone 16e" "iPhone 17 Pro"; do
+            DT=$(xcrun simctl list devicetypes -j | python3 -c "import json,sys;d=[x for x in json.load(sys.stdin)['devicetypes'] if x['name']==sys.argv[1]];print(d[0]['identifier'] if d else '')" "$DEV")
+            [ -z "$DT" ] && { echo "yok: $DEV"; continue; }
+            for LOC in en_US tr_TR; do
+              U=$(xcrun simctl create "t" "$DT" "$RT")
+              L=${LOC%_*}
+              xcrun simctl boot $U; xcrun simctl bootstatus $U -b >/dev/null
+              xcrun simctl spawn $U defaults write -g AppleLanguages -array $L
+              xcrun simctl spawn $U defaults write -g AppleLocale $LOC
+              xcrun simctl install $U "$APP"
+              xcrun simctl launch --console-pty $U $BID > ../rapor/konsol_${DEV// /_}_$LOC.txt 2>&1 &
+              LP=$!
+              sleep 120
+              PID=$(xcrun simctl spawn $U launchctl list | grep "$BID" | awk '{print $1}')
+              xcrun simctl io $U screenshot ../rapor/ekran_${DEV// /_}_$LOC.png
+              if [ -n "$PID" ] && [ "$PID" != "-" ]; then S=CALISIYOR; else S=COKTU; fi
+              echo "$DEV $LOC: $S (pid=$PID)" | tee -a ../rapor/ozet.txt
+              echo "- $DEV $LOC: **$S**" >> "$GITHUB_STEP_SUMMARY"
+              kill $LP 2>/dev/null
+              xcrun simctl spawn $U log show --last 3m --predicate 'process == "Runner" OR eventMessage CONTAINS "Runner" OR eventMessage CONTAINS[c] "jetsam"' --style compact 2>/dev/null | tail -300 > ../rapor/log_${DEV// /_}_$LOC.txt
+              xcrun simctl shutdown $U; xcrun simctl delete $U
+            done
+          done
+          cp ~/Library/Logs/DiagnosticReports/*.ips ../rapor/ 2>/dev/null
+          ls ../rapor
+          grep -h -A60 "Exception\|exception\|termination" ../rapor/*.ips 2>/dev/null | head -200
+          for f in ../rapor/konsol_*; do echo "== $f"; tail -40 "$f"; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapor-${{ matrix.uyg }}
+          path: rapor
