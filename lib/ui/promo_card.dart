@@ -65,7 +65,8 @@ class _PromoCardState extends State<PromoCard> {
   Widget build(BuildContext context) {
     final set = AdService.instance.activeSettings;
     final preview = widget.feed != null;
-    if (!preview && !set.promoCard) return const SizedBox.shrink();
+    // Mağaza Türkçe ve Türkiye içi satış yapar; yabancı dildeki kullanıcıya gösterilmez.
+    if (!preview && (!set.promoCard || L10n.code != 'tr')) return const SizedBox.shrink();
     final t = Theme.of(context);
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.55);
     // Reklam yönetiminden girilen liste varsa o, yoksa uygulamayla gelen liste.

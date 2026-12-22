@@ -20,7 +20,8 @@ import '../l10n/l10n.dart';
 /// https://www.neticeoptik.com/diger-siteler.json dosyasından okunur (günde en çok
 /// bir kez, istekte kullanıcıya ait bilgi yok); internet yoksa son indirilen ya da
 /// uygulamaya gömülü kopya (assets/diger_siteler/) kullanılır. Her sitenin görsel
-/// havuzundan her açılışta rastgele 10 tanesi slider'da döner.
+/// havuzundan her açılışta rastgele 10 tanesi slider'da döner. Siteler ve
+/// görselleri Türkçe olduğundan yalnız Türkçe arayüzde gösterilir.
 class OtherSite {
   final String id, name, url, logo, description;
   final int color;
@@ -200,7 +201,7 @@ class _OtherSitesSectionState extends State<OtherSitesSection> {
 
   @override
   Widget build(BuildContext context) {
-    if (widget.hidden) return const SizedBox.shrink();
+    if (widget.hidden || L10n.code != 'tr') return const SizedBox.shrink();
     return ListenableBuilder(
       listenable: OtherSitesService.instance,
       builder: (context, _) {
@@ -274,7 +275,7 @@ class _OtherSitesMenuState extends State<OtherSitesMenu> {
 
   @override
   Widget build(BuildContext context) {
-    if (widget.hidden) return const SizedBox.shrink();
+    if (widget.hidden || L10n.code != 'tr') return const SizedBox.shrink();
     return ListenableBuilder(
       listenable: OtherSitesService.instance,
       builder: (context, _) {

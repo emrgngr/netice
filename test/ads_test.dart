@@ -133,6 +133,18 @@ void main() {
     expect(SlideStyle.values.length, 5);
   });
 
+  test('yabancı dil tanıtımları: dil hedefi ve uygulama içi bağlantılar', () {
+    const de = Ad(id: 'yd_kart_de', type: AdType.image, media: 'https://x/de.webp', languages: ['de']);
+    expect(de.speaks('de'), isTrue);
+    expect(de.speaks('tr'), isFalse);
+    expect(const Ad(id: 'h', type: AdType.image, media: 'https://x/h.webp').speaks('ko'), isTrue);
+    expect(AdInApp.of('https://www.neticeoptik.com/de/ozellikler#pro'), AdInApp.pro);
+    expect(AdInApp.of('https://www.neticeoptik.com/de/reklam-ver'), AdInApp.advertise);
+    expect(AdInApp.of('https://www.neticeoptik.com/de/ozellikler#konudan-sinava'), isNull);
+    expect(AdInApp.of('https://baska.com/reklam-ver'), isNull);
+    expect(AdInApp.of(''), isNull);
+  });
+
   test('tarih ve açık/kapalı süzgeci', () {
     final a = Ad(
       id: 'a',

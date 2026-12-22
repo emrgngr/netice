@@ -13,6 +13,7 @@ import '../core/ads.dart';
 import '../core/store.dart';
 import '../l10n/l10n.dart';
 import '../main.dart';
+import 'pro_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'sheet.dart';
@@ -31,6 +32,25 @@ String deviceCountry() {
     }
   } catch (_) {}
   return '';
+}
+
+/// Tanıtım bağlantılarının uygulama içindeki karşılığı. Eski sürümler aynı
+/// bağlantıyı web sitesinde açar.
+enum AdInApp {
+  /// …/ozellikler#pro → Pro ekranı
+  pro,
+
+  /// …/reklam-ver → reklam başvuru formu
+  advertise;
+
+  static AdInApp? of(String link) {
+    final u = Uri.tryParse(link);
+    if (u == null || !(u.host == 'neticeoptik.com' || u.host.endsWith('.neticeoptik.com'))) return null;
+    final page = (u.pathSegments.lastOrNull ?? '').replaceFirst('.html', '');
+    if (page == 'reklam-ver') return AdInApp.advertise;
+    if (page == 'ozellikler' && u.fragment == 'pro') return AdInApp.pro;
+    return null;
+  }
 }
 
 /// Ağırlığa (öncelik 1–5) göre dönüş sırası: 3,2,1 → A B C A B A.
@@ -388,6 +408,18 @@ class _AdViewState extends State<AdView> {
     final link = _link;
     if (link.isEmpty) return;
     widget.onOpen?.call();
+    // Netice'nin kendi sayfalarından uygulamada karşılığı olanlar burada açılır.
+    switch (AdInApp.of(link)) {
+      case AdInApp.pro:
+        await Navigator.of(context).push<void>(MaterialPageRoute(builder: (_) => const ProScreen()));
+        return;
+      case AdInApp.advertise:
+        final s = AdService.instance.activeSettings;
+        await showAdApplicationForm(context, email: s.contactEmail, whatsapp: s.whatsapp);
+        return;
+      case null:
+        break;
+    }
     try {
       await launchUrl(Uri.parse(link), mode: LaunchMode.externalApplication);
     } catch (_) {}
