@@ -29,7 +29,7 @@ void main() {
       for (final e in Content.exams) {
         for (final s in e.subjectIds) {
           // Yazımı süren dersler (kolluk, askeri...) içerik gelene kadar atlanır.
-          expect(Content.subjects.any((x) => x.id == s) || Content.pendingSubjectIds.contains(s), isTrue, reason: '${e.id}: $s');
+          expect(Content.ders(s) != null || Content.pendingSubjectIds.contains(s), isTrue, reason: '${e.id}: $s');
         }
         expect(() => Content.subjectsOf(e.id), returnsNormally);
       }
