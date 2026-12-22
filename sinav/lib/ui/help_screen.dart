@@ -264,6 +264,17 @@ class _HelpScreenState extends State<HelpScreen> {
                           Expanded(child: Text(tp.tip!, style: TextStyle(height: 1.4, color: c.ink))),
                         ]),
                       ),
+                    if (tp.video != null)
+                      Align(
+                        alignment: AlignmentDirectional.centerStart,
+                        child: TextButton.icon(
+                          key: ValueKey('konu-video-${tp.video}'),
+                          style: TextButton.styleFrom(foregroundColor: c.em),
+                          onPressed: () => GuideVideoScreen.open(context, id: tp.video!, title: tp.title),
+                          icon: const Icon(Icons.play_circle_fill_rounded, size: 20),
+                          label: Text(tr('Videoyu izle')),
+                        ),
+                      ),
                   ],
                 ),
               ),
@@ -309,11 +320,15 @@ class _HelpScreenState extends State<HelpScreen> {
         final items = [
           (GuideVideo.promo, Icons.movie_rounded, tr('30 saniyelik tanıtım'), tr('Instagram, TikTok, YouTube Shorts ve WhatsApp için')),
           (GuideVideo.full, Icons.ondemand_video_rounded, tr('Netice Sınav video rehberi'), tr('Uygulamanın tamamı baştan sona, bölüm bölüm')),
-          ('neden', Icons.compare_arrows_rounded, tr('Neden Netice Sınav?'), tr('Benzer uygulamalarla karşılaştırma: onlarda olan bizde de var, fazlası da')),
-          if (!guideKolluk)
+          if (guideKolluk) ...[
+            (GuideVideo.intro, Icons.local_police_rounded, tr('Netice Kolluk tanıtımı'), tr('Uygulamanın öne çıkanları iki buçuk dakikada')),
+            for (final (i, v) in kollukGuideClips().indexed) (v.id, guideIcon(v.icon), '${i + 1}. ${v.title}', v.about),
+          ] else ...[
+            ('neden', Icons.compare_arrows_rounded, tr('Neden Netice Sınav?'), tr('Benzer uygulamalarla karşılaştırma: onlarda olan bizde de var, fazlası da')),
             (GuideVideo.kollukTanitim, Icons.local_police_rounded, tr('Netice Kolluk tanıtımı'), tr('Polis, jandarma ve tüm kolluk personeli için ayrı uygulamamız (Türkçe)')),
-          for (final s in _sections)
-            if (s.video != null) (s.video!, guideIcon(s.icon), s.title, s.intro),
+            for (final s in _sections)
+              if (s.video != null) (s.video!, guideIcon(s.icon), s.title, s.intro),
+          ],
         ];
         return Wrap(spacing: 12, runSpacing: 12, children: [
           for (final (id, icon, title, sub) in items)

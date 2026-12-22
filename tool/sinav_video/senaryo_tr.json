@@ -1,5 +1,5 @@
 {
- "_not": "Netice Sınav tanıtım videoları (tool/sinav_video/tanitim.py). 'kisa' 30 saniyelik tanıtım, 'bolumler' bölüm bölüm detaylı video; ikisi de mobil (9:16, telefon ekranı 'ekran'/'kutu') ve masaüstü (16:9, bilgisayar ekranı 'ekran_pc'/'kutu_pc') için ayrı üretilir. Kutular uygulamanın 390x844 (telefon) ya da 1366x820 (bilgisayar) mantıksal ekran noktalarıdır. 'kelime' işaretin anlatımdaki hangi sözcükte çıkacağını söyler. Ekranlar: cd sinav && flutter test tool/ekranlar_test.dart (build/ekranlar/*_gece.png). Anlatımda (metin) sınav kısaltması kullanılmaz; sınavlar tam adıyla okunur (kullanıcı kuralı).",
+ "_not": "Netice Sınav tanıtım videoları (tool/sinav_video/tanitim.py). 'kisa' 30 saniyelik tanıtım, 'bolumler' bölüm bölüm detaylı video; ikisi de mobil (9:16, telefon ekranı 'ekran'/'kutu') ve masaüstü (16:9, bilgisayar ekranı 'ekran_pc'/'kutu_pc') için ayrı üretilir. Kutular uygulamanın 390x844 (telefon) ya da 1366x820 (bilgisayar) mantıksal ekran noktalarıdır. 'kelime' işaretin anlatımdaki hangi sözcükte çıkacağını söyler. Ekranlar: cd sinav && flutter test tool/ekranlar_test.dart (build/ekranlar/*_gece.png). Anlatımda (metin) sınav kısaltması kullanılmaz; sınavlar tam adıyla okunur (kullanıcı kuralı). 'kolluk_bolumler' Netice Kolluk'un bölüm bölüm videolarıdır (tanitim.py kolluk_detay; yalnız Türkçe); işaretlerde 'bul' ekrandaki yazı ya da '#anahtar'dır, yeri sinav/tool/kolluk/bolum_ekranlar_test.dart'ın yazdığı .json'dan okunur.",
  "kisa": [
   {
    "id": "k_kanca",
@@ -2082,5 +2082,965 @@
    ],
    "metin": "Netice Kolluk ücretsiz; telefonda, tablette ve bilgisayarda. Bilgiler resmî metne dayanır; kesin işlem için güncel metne bak. Görevinde başarılar."
   }
- ]
+ ],
+ "kolluk_bolumler": [
+  {
+   "id": "baslarken",
+   "baslik": "Başlarken",
+   "sahneler": [
+    {
+     "id": "kb_gorev",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_gorev",
+     "ekran_pc": "kolluk:pc_b_gorev",
+     "baslik": "Görevini seç",
+     "metin": "Netice Kolluk'u ilk açtığında görevini seç: polis, jandarma, sahil güvenlik, bekçi ya da öğrenci adayı. Listede on iki görev var. Hesap açman gerekmez; bilgilerin yalnız senin cihazında kalır.",
+     "isaretler": [
+      {
+       "kelime": "polis",
+       "bul": "#ilk-gorev-polis",
+       "yazi": "Görevin"
+      }
+     ]
+    },
+    {
+     "id": "kb_ana",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_ana",
+     "ekran_pc": "kolluk:pc_b_ana",
+     "baslik": "Ana sayfa ve beş sekme",
+     "metin": "Ana sayfa seçtiğin göreve göre düzenlenir. En üstte görevin yazar; Değiştir'e dokunarak istediğin zaman değiştirirsin. Beş ana sekme her sayfada elinin altındadır: telefonda altta, bilgisayarda solda.",
+     "isaretler": [
+      {
+       "kelime": "Değiştir",
+       "bul": "Değiştir",
+       "yazi": "Görevi değiştir"
+      },
+      {
+       "kelime": "Beş ana",
+       "yazi": "Beş sekme",
+       "kutu": [
+        4,
+        758,
+        386,
+        822
+       ],
+       "kutu_pc": [
+        8,
+        90,
+        240,
+        350
+       ]
+      }
+     ]
+    },
+    {
+     "id": "kb_menu",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_menu",
+     "ekran_pc": "kolluk:pc_b_menu",
+     "baslik": "Tüm menü",
+     "metin": "Menü düğmesi uygulamadaki her şeyi listeler: sahada, mevzuat, sınav ve duyurular. Aradığını bulmak için Menüde ara kutusuna bir kelime yazman yeterli.",
+     "isaretler": [
+      {
+       "kelime": "Menüde ara",
+       "bul": "Menüde ara",
+       "yazi": "Menüde ara"
+      }
+     ]
+    },
+    {
+     "id": "kb_arama",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_arama",
+     "ekran_pc": "kolluk:pc_b_arama",
+     "baslik": "Her şeyi ara",
+     "metin": "Büyüteç bütün uygulamada arar. Örneğin ifade alma yaz: kısa cevap ve dayanak maddesi anında gelir; altında o ifadenin geçtiği mevzuat sıralanır.",
+     "isaretler": [
+      {
+       "kelime": "kısa cevap",
+       "bul": "Hızlı cevap",
+       "yazi": "Kısa cevap"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "duyuru",
+   "baslik": "Duyurular ve hızlı cevap",
+   "sahneler": [
+    {
+     "id": "kb_kaydirici",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_ana",
+     "ekran_pc": "kolluk:pc_b_ana",
+     "baslik": "Resmî duyurular ana sayfada",
+     "metin": "Ana sayfa resmî duyurularla açılır. Emniyet, jandarma, sahil güvenlik, Polis Akademisi ve sınav kurumlarının duyuruları kendiliğinden yenilenir.",
+     "isaretler": [
+      {
+       "kelime": "duyurularla",
+       "bul": "#kolluk-duyuru-slider",
+       "yazi": "Duyurular"
+      }
+     ]
+    },
+    {
+     "id": "kb_duyuru",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_duyuru",
+     "ekran_pc": "kolluk:pc_b_duyuru",
+     "baslik": "Kurum kurum süz",
+     "metin": "Tümü'ne dokununca bütün duyurular listelenir. Alım ilanlarını, sınav haberlerini ya da sonuçları ayrı ayrı görebilir, kurum kurum süzebilirsin. Bir duyuruya dokununca kurumun kendi sayfası açılır.",
+     "isaretler": [
+      {
+       "kelime": "Alım ilanlarını",
+       "bul": "Alım ilanları",
+       "yazi": "Yalnız alımlar"
+      },
+      {
+       "kelime": "kurum kurum",
+       "bul": "Tüm kurumlar",
+       "yazi": "Kuruma göre"
+      }
+     ]
+    },
+    {
+     "id": "kb_hizli",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_hizli",
+     "ekran_pc": "kolluk:pc_b_hizli",
+     "baslik": "Sor, dayanağıyla öğren",
+     "metin": "Hızlı cevap kutusuna sorunu yaz. Gözaltı süresi yazdığında kısa cevap ve dayanak maddesi hemen çıkar. İnternet gerekmez; çekmeyen yerde de çalışır.",
+     "isaretler": [
+      {
+       "kelime": "kısa cevap",
+       "bul": "Yakalamadan itibaren 24 saat",
+       "yazi": "Kısa cevap"
+      },
+      {
+       "kelime": "dayanak maddesi",
+       "bul": "Gözaltı süresi · Gözaltı Yön. m. 13",
+       "yazi": "Dayanağı"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vaka",
+   "baslik": "Suç ve vaka rehberi",
+   "sahneler": [
+    {
+     "id": "kb_vaka",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_vaka_liste",
+     "ekran_pc": "kolluk:pc_b_vaka_liste",
+     "baslik": "Olay yerinde neye dikkat etmeliyim?",
+     "metin": "Olay yerinde neye dikkat etmeliyim? Suç ve vaka rehberi, en sık karşılaşılanlardan başlayarak yirmi üç suçu adım adım anlatır. Kavga, kapkaç, esrar gibi günlük kelimelerle de arayabilirsin.",
+     "isaretler": [
+      {
+       "kelime": "günlük",
+       "bul": "#vaka-ara",
+       "yazi": "Günlük dille ara"
+      }
+     ]
+    },
+    {
+     "id": "kb_vaka_detay",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_vaka_detay",
+     "ekran_pc": "kolluk:pc_b_vaka_detay",
+     "baslik": "Suçun künyesi",
+     "metin": "Hırsızlığı açalım. Üstte kanun maddeleri durur. Soruşturma koşulu, suçun şikâyete bağlı olup olmadığını; uzlaştırma kartı, kapsama girip girmediğini söyler.",
+     "isaretler": [
+      {
+       "kelime": "kanun maddeleri",
+       "bul": "Hırsızlık · TCK m. 141",
+       "yazi": "Maddeyi aç"
+      },
+      {
+       "kelime": "Soruşturma koşulu",
+       "bul": "#vaka-sikayet",
+       "yazi": "Şikâyet"
+      },
+      {
+       "kelime": "uzlaştırma",
+       "bul": "#vaka-uzlasma",
+       "yazi": "Uzlaştırma"
+      }
+     ]
+    },
+    {
+     "id": "kb_vaka_adim",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_vaka_adim",
+     "ekran_pc": "kolluk:pc_b_vaka_adim",
+     "baslik": "Adım adım, maddesiyle",
+     "metin": "Adımlar sırayla gelir: ilk müdahale, olay yeri ve deliller, ifade, arama ve el koyma, savcılığa bilgi. Yaptığını işaretle; hiçbir adımı atlama. Dayanak satırına dokununca resmî metin o maddede açılır.",
+     "isaretler": [
+      {
+       "kelime": "Dayanak",
+       "bul": "Dayanak: TCK m. 142/2",
+       "yazi": "Resmî metni aç"
+      }
+     ]
+    },
+    {
+     "id": "kb_vaka_tutanak",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_vaka_tutanak",
+     "ekran_pc": "kolluk:pc_b_vaka_tutanak",
+     "baslik": "Hatalar ve hazır tutanaklar",
+     "metin": "En altta sık yapılan hatalar ve o suçla ilgili tutanaklar var. Dokun, tutanak hazır açılsın. Rehber bir hatırlatmadır; her olayda Cumhuriyet savcısının talimatı esastır.",
+     "isaretler": [
+      {
+       "kelime": "hatalar",
+       "bul": "Sık yapılan hatalar",
+       "yazi": "Sık hatalar"
+      },
+      {
+       "kelime": "Dokun",
+       "bul": "Olay yeri tespit tutanağı",
+       "yazi": "Tutanağı aç"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kutuphane",
+   "baslik": "Mevzuat kütüphanesi",
+   "sahneler": [
+    {
+     "id": "kb_kutuphane",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_kutuphane",
+     "ekran_pc": "kolluk:pc_b_kutuphane",
+     "baslik": "Bütün mevzuat cihazında",
+     "metin": "Kolluk kütüphanesinde iki yüz altmış altı resmî metin ve on beş bini aşkın madde var. Kanunlar, yönetmelikler ve genelgeler tam metin olarak cihazında; internet gerekmez.",
+     "isaretler": [
+      {
+       "kelime": "iki yüz",
+       "bul": "#kutuphane-ust",
+       "yazi": "266 resmî metin"
+      }
+     ]
+    },
+    {
+     "id": "kb_kutuphane_ara",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_kutuphane_ara",
+     "ekran_pc": "kolluk:pc_b_kutuphane_ara",
+     "baslik": "Yazarken bulur",
+     "metin": "Bir ifade yaz; sonuçlar yazarken gelir. Bütün kelimeler, tam ifade ya da herhangi biri diye arayabilirsin. Her sonuçta metnin adı, madde numarası ve aradığın kelime işaretlidir.",
+     "isaretler": [
+      {
+       "kelime": "tam ifade",
+       "bul": "Tam ifade",
+       "yazi": "Arama biçimi"
+      },
+      {
+       "kelime": "madde numarası",
+       "bul": "Gözaltı Yön. · Madde 13",
+       "yazi": "Metin ve madde"
+      }
+     ]
+    },
+    {
+     "id": "kb_okuyucu",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_okuyucu",
+     "ekran_pc": "kolluk:pc_b_okuyucu",
+     "baslik": "Tam o maddede açılır",
+     "metin": "Sonuca dokununca okuyucu tam o maddede açılır. Oklarla aradığın kelimenin geçtiği diğer yerlere geçersin. Üstteki harf simgesi yazı tipini ve boyutunu ayarlar.",
+     "isaretler": [
+      {
+       "kelime": "Oklarla",
+       "bul": "#okuyucu-sonraki",
+       "yazi": "Sonraki yer"
+      },
+      {
+       "kelime": "harf simgesi",
+       "yazi": "Yazı ayarı",
+       "kutu": [
+        156,
+        34,
+        194,
+        72
+       ],
+       "kutu_pc": [
+        1132,
+        8,
+        1168,
+        48
+       ]
+      }
+     ]
+    },
+    {
+     "id": "kb_icindekiler",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_icindekiler",
+     "ekran_pc": "kolluk:pc_b_icindekiler",
+     "baslik": "İçindekiler",
+     "metin": "İçindekiler düğmesi bütün bölümleri ve maddeleri listeler. Madde numarasını yaz, doğrudan oraya git.",
+     "isaretler": [
+      {
+       "kelime": "numarasını",
+       "bul": "#icindekiler-ara",
+       "yazi": "Madde numarası"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mevzuat",
+   "baslik": "Ders anlatımları ve sözlük",
+   "sahneler": [
+    {
+     "id": "kb_mevzuat",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_mevzuat",
+     "ekran_pc": "kolluk:pc_b_mevzuat",
+     "baslik": "Sekiz bölümde mevzuat",
+     "metin": "Mevzuat sekmesi konuları sekiz bölümde toplar: teşkilat, ceza, kamu düzeni, yabancılar, trafik ve diğerleri. Her bölümün konu ve soru sayısı üzerinde yazar.",
+     "isaretler": [
+      {
+       "kelime": "ceza",
+       "bul": "Ceza ve Ceza Muhakemesi",
+       "yazi": "Bölümü aç"
+      }
+     ]
+    },
+    {
+     "id": "kb_anlatim",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_anlatim",
+     "ekran_pc": "kolluk:pc_b_anlatim",
+     "baslik": "Konu konu ders",
+     "metin": "Ders anlatımlarında yüz yirmi iki konu var. Konuyu ara ya da bölümüne göre süz. İstersen konuları PDF olarak al, yazdır.",
+     "isaretler": [
+      {
+       "kelime": "ara",
+       "bul": "#kolluk-anlatim-ara",
+       "yazi": "Konu ara"
+      },
+      {
+       "kelime": "PDF",
+       "bul": "#kolluk-anlatim-pdf",
+       "yazi": "PDF al"
+      }
+     ]
+    },
+    {
+     "id": "kb_konu",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_konu",
+     "ekran_pc": "kolluk:pc_b_konu",
+     "baslik": "Uzun anlatım, kısa özet",
+     "metin": "Bir konuyu aç: içindekilerden istediğin bölüme atla ya da kısa özete geç. Konunun resmî metne göre ne zaman güncellendiği de yazar.",
+     "isaretler": [
+      {
+       "kelime": "kısa özete",
+       "bul": "Kısa özet",
+       "yazi": "Kısa özet"
+      },
+      {
+       "kelime": "güncellendiği",
+       "bul": "Resmî metne göre güncellendi",
+       "yazi": "Güncel mi?"
+      }
+     ]
+    },
+    {
+     "id": "kb_sozluk",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_sozluk",
+     "ekran_pc": "kolluk:pc_b_sozluk",
+     "baslik": "Kolluk sözlüğü",
+     "metin": "Kolluk sözlüğünde sekiz yüz altmışı aşkın terim var; her birinin kısa tanımı ve dayanağı yazar. Önce kartlarla çalış, sonra sözlük testiyle kendini dene.",
+     "isaretler": [
+      {
+       "kelime": "kartlarla",
+       "bul": "Kartlarla çalış",
+       "yazi": "Kartlar"
+      },
+      {
+       "kelime": "testiyle",
+       "bul": "Sözlük testi",
+       "yazi": "Test"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tutanak",
+   "baslik": "Tutanaklar",
+   "sahneler": [
+    {
+     "id": "kb_tutanak",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_tutanak_liste",
+     "ekran_pc": "kolluk:pc_b_tutanak_liste",
+     "baslik": "62 tutanak hazır",
+     "metin": "Altmış iki tutanak on bir kategoride hazır. Tutanak bilgilerim kartına adını, rütbeni, sicilini ve birimini bir kez yaz; her tutanağa kendiliğinden gelir. Yönetmelik eklerindeki resmî formlar da listede.",
+     "isaretler": [
+      {
+       "kelime": "bilgilerim",
+       "bul": "#kolluk-kimlik-karti",
+       "yazi": "Bir kez yaz"
+      },
+      {
+       "kelime": "resmî formlar",
+       "bul": "Resmî formlar (mevzuat ekleri)",
+       "yazi": "Resmî formlar"
+      }
+     ]
+    },
+    {
+     "id": "kb_tutanak_form",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_tutanak_form",
+     "ekran_pc": "kolluk:pc_b_tutanak_form",
+     "baslik": "Elle yaz ya da söyle",
+     "metin": "Yakalama ve gözaltına alma tutanağında alanlar resmî formdaki gibidir. Elle yaz ya da alanın yanındaki mikrofona dokunup söyle. Pro üyelikte olayı baştan sona anlatırsın; yapay zekâ alanlara yerleştirir.",
+     "isaretler": [
+      {
+       "kelime": "alanın yanındaki",
+       "bul": "#alan-Soyadı",
+       "yazi": "Yaz ya da söyle"
+      },
+      {
+       "kelime": "Pro üyelikte",
+       "bul": "Sesle doldur",
+       "yazi": "Sesle doldur"
+      }
+     ]
+    },
+    {
+     "id": "kb_tutanak_cikti",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_tutanak_cikti",
+     "ekran_pc": "kolluk:pc_b_tutanak_cikti",
+     "baslik": "Word ya da PDF al",
+     "metin": "Bitince çıktıyı al. Word belgesini düzenleyebilir, PDF'i yazdırabilir ya da metni kopyalayabilirsin. Taslaklar yardımcıdır; imzadan önce mutlaka kontrol et.",
+     "isaretler": [
+      {
+       "kelime": "Word",
+       "bul": "Word (.docx): düzenlenebilir",
+       "yazi": "Düzenlenir"
+      },
+      {
+       "kelime": "PDF",
+       "bul": "PDF: yazdırmaya hazır",
+       "yazi": "Yazdırılır"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "araclar",
+   "baslik": "Kontrol listeleri ve süreler",
+   "sahneler": [
+    {
+     "id": "kb_kontrol",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_kontrol",
+     "ekran_pc": "kolluk:pc_b_kontrol",
+     "baslik": "Hiçbir adımı atlama",
+     "metin": "Kontrol listeleri yakalama, ifade alma ya da aile içi şiddet gibi işlemleri adım adım sıralar. Yaptığını işaretle; adımın altında dayandığı madde yazar.",
+     "isaretler": [
+      {
+       "kelime": "dayandığı",
+       "bul": "CMK m. 90/4; Yön. m. 6",
+       "yazi": "Dayanağı"
+      }
+     ]
+    },
+    {
+     "id": "kb_sure",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_sure",
+     "ekran_pc": "kolluk:pc_b_sure",
+     "baslik": "Süre hesaplayıcı",
+     "metin": "Süre hesaplayıcıya yakalama anını gir; gözaltının son anını ve kalan süreyi gösterir. Şikâyet, itiraz ve indirimli ödeme sürelerini de hesaplar.",
+     "isaretler": [
+      {
+       "kelime": "yakalama anını",
+       "bul": "Yakalama anı",
+       "yazi": "Yakalama anı"
+      },
+      {
+       "kelime": "son anını",
+       "bul": "#sure-sonuc",
+       "yazi": "Son an ve kalan süre"
+      }
+     ]
+    },
+    {
+     "id": "kb_saha_karti",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_saha_kartlari",
+     "ekran_pc": "kolluk:pc_b_saha_kartlari",
+     "ekran2": "kolluk:tel_b_saha_karti",
+     "ekran2_pc": "kolluk:pc_b_saha_karti",
+     "baslik": "Saha kartları",
+     "metin": "Saha kartları durdurma, gözaltı, arama ve zor kullanma gibi on bir durumda kısa bilgi verir. Kartı aç; altından konunun tamamına ya da resmî metne geç.",
+     "isaretler": [
+      {
+       "kelime": "gözaltı",
+       "bul": "Yakalama ve gözaltı",
+       "yazi": "Kartı seç"
+      },
+      {
+       "kelime": "resmî metne",
+       "bul": "Resmî metin",
+       "yazi": "Resmî metin",
+       "ekran2": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "senaryo",
+   "baslik": "Senaryolar ve saha becerileri",
+   "sahneler": [
+    {
+     "id": "kb_senaryo",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_senaryo",
+     "ekran_pc": "kolluk:pc_b_senaryo",
+     "ekran2": "kolluk:tel_b_senaryo_cevap",
+     "ekran2_pc": "kolluk:pc_b_senaryo_cevap",
+     "baslik": "Olay yerinde ne yapardın?",
+     "metin": "Olay yerinde ne yapardın? Saha senaryolarında on iki olay ve yirmi altı karar anı var. Bir seçenek işaretle; doğrusu, nedeni ve dayanak maddesi hemen görünür.",
+     "isaretler": [
+      {
+       "kelime": "on iki olay",
+       "bul": "Gece devriyesinde durdurma",
+       "yazi": "Bir olay seç"
+      },
+      {
+       "kelime": "dayanak maddesi",
+       "bul": "Dayanak: 2559",
+       "yazi": "Dayanağı",
+       "ekran2": true
+      }
+     ]
+    },
+    {
+     "id": "kb_tercuman",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_tercuman",
+     "ekran_pc": "kolluk:pc_b_tercuman",
+     "baslik": "Saha tercümanı",
+     "metin": "Saha tercümanı, yabancıyla ilk iletişim için dokuz dilde hazır cümle sunar. Cümleyi büyük yazıyla göster ya da sesli okut. İfade alırken tercüman zorunluluğu sürer.",
+     "isaretler": [
+      {
+       "kelime": "Cümleyi",
+       "bul": "Merhaba, ben polis",
+       "yazi": "Dokun, göster"
+      }
+     ]
+    },
+    {
+     "id": "kb_fonetik",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_fonetik",
+     "ekran_pc": "kolluk:pc_b_fonetik",
+     "baslik": "Telsizde hecele",
+     "metin": "Telsizde plaka ya da ad hecelemen gerektiğinde yaz; uygulama söyleyeceğin kodları sırayla versin, istersen sesli okusun.",
+     "isaretler": [
+      {
+       "kelime": "kodları",
+       "bul": "Telsizde söyleyeceğin",
+       "yazi": "Böyle söyle"
+      }
+     ]
+    },
+    {
+     "id": "kb_eskal",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_eskal",
+     "ekran_pc": "kolluk:pc_b_eskal",
+     "baslik": "Gözlem ve eşkâl",
+     "metin": "Gözlem ve eşkâl çalışmasında kişiye birkaç saniye bakarsın. Sonra kıyafeti, kaçış yönü ve plakası sorulur; hafızan güçlenir.",
+     "isaretler": [
+      {
+       "kelime": "kaçış yönü",
+       "bul": "Kaçış: kuzeye",
+       "yazi": "Kaçış yönü"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hatalar",
+   "baslik": "Sık hatalar ve hap bilgiler",
+   "sahneler": [
+    {
+     "id": "kb_hatalar",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_hatalar",
+     "ekran_pc": "kolluk:pc_b_hatalar",
+     "baslik": "Hata ve doğrusu",
+     "metin": "Saha sekmesinde görevde en sık yapılan hatalar doğrusuyla birlikte durur: otuz yedisi sahada, otuzu masada. Elli bir doğru bilinen yanlış da ayrı listede.",
+     "isaretler": [
+      {
+       "kelime": "otuz yedisi",
+       "bul": "Sahada · 37",
+       "yazi": "Sahada"
+      },
+      {
+       "kelime": "Elli bir",
+       "bul": "Doğru bilinen yanlışlar",
+       "yazi": "Doğru bilinen yanlışlar"
+      }
+     ]
+    },
+    {
+     "id": "kb_hap",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_hap",
+     "ekran_pc": "kolluk:pc_b_hap",
+     "baslik": "Hap bilgiler",
+     "metin": "Hap bilgiler bölümünde sık çıkanlar, süreler ve sayılar, madde kartları ve sözlük kartları ayrı ayrı durur.",
+     "isaretler": [
+      {
+       "kelime": "süreler",
+       "bul": "Süreler ve sayılar",
+       "yazi": "Süreler"
+      },
+      {
+       "kelime": "madde kartları",
+       "bul": "Madde kartları",
+       "yazi": "Madde kartları"
+      }
+     ]
+    },
+    {
+     "id": "kb_hap_calisma",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_hap_calisma",
+     "ekran_pc": "kolluk:pc_b_hap_calisma",
+     "baslik": "Her gün 20 kart",
+     "metin": "Hap kart çalışması her gün yirmi kart hazırlar ve unutmak üzere olduklarını yeniden önüne getirir. Keşfet'e dokun, istediğin kadar kaydır.",
+     "isaretler": [
+      {
+       "kelime": "yirmi kart",
+       "bul": "20 kart seni bekliyor",
+       "yazi": "Bugünün kartları"
+      },
+      {
+       "kelime": "Keşfet",
+       "bul": "Keşfet",
+       "yazi": "Sonsuz akış"
+      }
+     ]
+    },
+    {
+     "id": "kb_teskilat",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_teskilat",
+     "ekran_pc": "kolluk:pc_b_teskilat",
+     "baslik": "Kolluk teşkilatları",
+     "metin": "Teşkilatlar bölümü her kolluk teşkilatını bağlı olduğu makam, görev alanı ve yetkileriyle anlatır.",
+     "isaretler": [
+      {
+       "kelime": "bağlı olduğu",
+       "bul": "Jandarma Genel Komutanlığı",
+       "yazi": "Teşkilatı aç"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sinav",
+   "baslik": "Sınava hazırlık",
+   "sahneler": [
+    {
+     "id": "kb_sinavim",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_sinavim",
+     "ekran_pc": "kolluk:pc_b_sinavim",
+     "baslik": "Sınavını seç, paketin hazır",
+     "metin": "Sınav sekmesinde hazırlandığın sınavı seç; on yedi kolluk sınavı var. Dersleri, konuları, soruları ve mevzuatı senin için bir pakette toplanır.",
+     "isaretler": [
+      {
+       "kelime": "pakette",
+       "bul": "Sınavına özel hazırlık paketi",
+       "yazi": "Sana özel paket"
+      }
+     ]
+    },
+    {
+     "id": "kb_soru_bankasi",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_soru_bankasi",
+     "ekran_pc": "kolluk:pc_b_soru_bankasi",
+     "baslik": "Soru bankası ve prova",
+     "metin": "Soru bankasında karma test, süreli prova ve kanun numarası testi var. Kaç soru çözeceğini kendin seçersin.",
+     "isaretler": [
+      {
+       "kelime": "süreli prova",
+       "bul": "Kolluk sınav provası",
+       "yazi": "Süreli prova"
+      },
+      {
+       "kelime": "kanun numarası",
+       "bul": "Kanun numarası testi",
+       "yazi": "Kanun numarası"
+      }
+     ]
+    },
+    {
+     "id": "kb_soru",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_soru",
+     "ekran_pc": "kolluk:pc_b_soru",
+     "baslik": "Her cevabın dayanağı var",
+     "metin": "Cevabını işaretlediğinde gerekçesi ve dayanak maddesi hemen altında çıkar. Anlamadığın soruda Çözüm yolu'na dokun; soru adım adım çözülsün.",
+     "isaretler": [
+      {
+       "kelime": "dayanak maddesi",
+       "bul": "Dayanak: Arama Yön. m. 4",
+       "yazi": "Dayanağı"
+      },
+      {
+       "kelime": "Çözüm yolu",
+       "bul": "Çözüm yolu",
+       "yazi": "Adım adım"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sartlar",
+   "baslik": "Başvuru şartları",
+   "sahneler": [
+    {
+     "id": "kb_sartlar",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_sartlar",
+     "ekran_pc": "kolluk:pc_b_sartlar",
+     "ekran2": "kolluk:tel_b_sart",
+     "ekran2_pc": "kolluk:pc_b_sart",
+     "baslik": "17 sınavın şartları",
+     "metin": "Sınavdan önce şartları gör. On yedi sınavın yaş, öğrenim ve sağlık şartları resmî metindeki maddesiyle yazılı. Bir sınavı aç: bir bakışta bilgiler, başvuru yolları ve süreç adım adım.",
+     "isaretler": [
+      {
+       "kelime": "On yedi",
+       "bul": "Polis okulları (polis memurluğu)",
+       "yazi": "Sınavı seç"
+      },
+      {
+       "kelime": "bir bakışta",
+       "bul": "Bir bakışta",
+       "yazi": "Bir bakışta",
+       "ekran2": true
+      }
+     ]
+    },
+    {
+     "id": "kb_uygun",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_uygun",
+     "ekran_pc": "kolluk:pc_b_uygun",
+     "baslik": "Uygun muyum?",
+     "metin": "Uygun muyum aracına doğum tarihini ve öğrenimini gir; hangi sınavlara başvurabileceğini hemen öğren. Bilgilerin cihazından çıkmaz.",
+     "isaretler": [
+      {
+       "kelime": "doğum tarihini",
+       "bul": "12 Mayıs 2004",
+       "yazi": "Doğum tarihin"
+      },
+      {
+       "kelime": "öğrenimini",
+       "bul": "Lise ve dengi",
+       "yazi": "Öğrenimin"
+      }
+     ]
+    },
+    {
+     "id": "kb_aday",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_karsilastir",
+     "ekran_pc": "kolluk:pc_b_karsilastir",
+     "ekran2": "kolluk:tel_b_aday",
+     "ekran2_pc": "kolluk:pc_b_aday",
+     "baslik": "Karşılaştır, ön kontrol yap",
+     "metin": "Karşılaştırma tablosu sınavları yan yana koyar. Aday ön kontrolünde boy ve kilo hesabı ile renk görme ön testi var. Kesin bilgi için her zaman kurumun resmî ilanını oku.",
+     "isaretler": [
+      {
+       "kelime": "yan yana",
+       "bul": "Polis Akademisi girişi",
+       "yazi": "Sınavlar"
+      },
+      {
+       "kelime": "kilo hesabı",
+       "bul": "23,9",
+       "yazi": "Hesabın",
+       "ekran2": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kariyer",
+   "baslik": "Parkur, mülakat ve kariyer",
+   "sahneler": [
+    {
+     "id": "kb_fiziki",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_fiziki",
+     "ekran_pc": "kolluk:pc_b_fiziki",
+     "baslik": "Fiziki yeterlilik",
+     "metin": "Fiziki yeterlilik bölümünde parkur ve koşu süreni kronometreyle tut, hedefini yaz, gelişimini izle. Haftalık antrenman planı da hazır.",
+     "isaretler": [
+      {
+       "kelime": "kronometreyle",
+       "bul": "Başlat",
+       "yazi": "Kronometre"
+      },
+      {
+       "kelime": "Haftalık",
+       "bul": "Haftalık antrenman planı",
+       "yazi": "Plan"
+      }
+     ]
+    },
+    {
+     "id": "kb_mulakat",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_mulakat",
+     "ekran_pc": "kolluk:pc_b_mulakat",
+     "baslik": "Mülakat provası",
+     "metin": "Mülakat provası sana soru sorar, düşünme ve cevap süreni tutar. Kurum, etik ve olay sorularını ayrı ayrı çalışırsın.",
+     "isaretler": [
+      {
+       "kelime": "süreni tutar",
+       "bul": "Provaya başla",
+       "yazi": "Provaya başla"
+      }
+     ]
+    },
+    {
+     "id": "kb_nobet",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_nobet",
+     "ekran_pc": "kolluk:pc_b_nobet",
+     "baslik": "Nöbet modu",
+     "metin": "Nöbet düzenini seç; uygulama izinli günlerine göre çalışma saati önersin. Nöbette beş dakikan varsa mini test çöz.",
+     "isaretler": [
+      {
+       "kelime": "düzenini",
+       "bul": "12/24 (12 saat",
+       "yazi": "Düzenini seç"
+      },
+      {
+       "kelime": "mini test",
+       "bul": "5 dakikalık mini test",
+       "yazi": "Mini test"
+      }
+     ]
+    },
+    {
+     "id": "kb_terfi",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_terfi",
+     "ekran_pc": "kolluk:pc_b_terfi",
+     "baslik": "Terfi takvimi",
+     "metin": "Terfi, kurs ve başvuru tarihlerini ekle; hatırlatıcılarını takvimine aktar.",
+     "isaretler": [
+      {
+       "kelime": "ekle",
+       "bul": "Tarih ekle",
+       "yazi": "Tarih ekle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ayarlar",
+   "baslik": "Profil, ayarlar ve yardım",
+   "sahneler": [
+    {
+     "id": "kb_profil",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_profil",
+     "ekran_pc": "kolluk:pc_b_profil",
+     "baslik": "Profil",
+     "metin": "Profil sekmesinde serin, rozetlerin, hazırlandığın sınavlar ve ayarlar durur. Görevini ve tutanak bilgilerini buradan da değiştirirsin.",
+     "isaretler": [
+      {
+       "kelime": "Görevini",
+       "bul": "Görevim",
+       "yazi": "Görevin"
+      },
+      {
+       "kelime": "tutanak",
+       "bul": "Tutanak bilgilerim",
+       "yazi": "Bilgilerin"
+      }
+     ]
+    },
+    {
+     "id": "kb_okuma",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_okuma",
+     "ekran_pc": "kolluk:pc_b_okuma",
+     "baslik": "Rahat oku",
+     "metin": "Okuma ve ses sayfasında yazıyı büyüt, gözüne rahat gelen yazı tipini seç.",
+     "isaretler": [
+      {
+       "kelime": "büyüt",
+       "bul": "Yazı boyutu (punto)",
+       "yazi": "Yazı boyutu"
+      },
+      {
+       "kelime": "yazı tipini",
+       "bul": "Yazı tipi kütüphanesi",
+       "yazi": "Yazı tipi"
+      }
+     ]
+    },
+    {
+     "id": "kb_yardim",
+     "tur": "ekran",
+     "ekran": "kolluk:tel_b_yardim",
+     "ekran_pc": "kolluk:pc_b_yardim",
+     "baslik": "Yardım hep yanında",
+     "metin": "Takıldığında Yardım'ı aç: bölüm bölüm kılavuz, sık sorulanlar ve bu videoların hepsi orada.",
+     "isaretler": [
+      {
+       "kelime": "videoların",
+       "bul": "Videolar",
+       "yazi": "Videolar"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "kolluk_son": {
+  "id": "kb_son",
+  "tur": "kapanis",
+  "baslik": "Görevine hazır ol.",
+  "maddeler": [
+   "Ücretsiz indir",
+   "Hesap gerekmez",
+   "İnternetsiz çalışır"
+  ],
+  "metin": "Netice Kolluk. Görevine hazır ol."
+ }
 }

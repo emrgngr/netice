@@ -26,7 +26,11 @@ import '../../test/demo.dart';
 import '../ekranlar_test.dart' show app, loadFonts, shot;
 import '../kolluk_duyuru_onizleme_test.dart' show ornekDuyurular;
 
-Progress _p() {
+/// demoProgress() binlerce cevabı işler (~45 sn): bütün ekranlar aynı örnek kullanıcıyı paylaşır.
+Progress? _ortak;
+Progress _p() => _ortak ??= _kur();
+
+Progress _kur() {
   final p = demoProgress();
   p.exams
     ..clear()

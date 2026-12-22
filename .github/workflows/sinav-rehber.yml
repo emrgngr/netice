@@ -9,7 +9,8 @@ name: Netice Sınav kılavuzu ve rehber videoları (15 dil)
 # Çıktılar 'sinav-rehber' sürümünde; uygulamanın Yardım ekranı buradan oynatır (sinav/lib/core/guide.dart):
 #   sinav_<dil>_<bölüm>_<dikey|yatay>.mp4   (bölüm: 30sn, rehber, giris, baslarken, calis, ...)
 #   Netice_Sinav_Kilavuzu_<dil>.pdf, Netice_Kolluk_Kilavuzu_tr.pdf (üçüncü uygulama, --kolluk; yalnız Türkçe)
-#   kolluk_tr_<rehber|30sn>_<dikey|yatay>.mp4 (Netice Kolluk uygulamasının Yardım ekranı; yalnız Türkçe)
+#   kolluk_tr_<bölüm>_<dikey|yatay>.mp4 (Netice Kolluk uygulamasının Yardım ekranı; yalnız Türkçe;
+#     bölüm: 30sn, tanitim, rehber (13 bölümün tamamı), baslarken, duyuru, vaka, kutuphane, ... senaryo_tr.json 'kolluk_bolumler')
 # Çevrilen senaryolar ve arayüz çevirileri sonda aynı dala işlenir.
 # Gerekenler: ANTHROPIC_API_KEY, ELEVENLABS_API_KEY (isteğe bağlı ELEVENLABS_VOICE_ID değişkeni).
 on:
@@ -129,6 +130,8 @@ jobs:
           # Diğer dillerde kılavuz o dilin Netice Sınav ekranlarını kullanır.
           if [ "$DIL" = tr ] && [ -f tool/kolluk/onizleme_test.dart ]; then
             flutter test tool/kolluk/onizleme_test.dart --dart-define=NETICE_APP=kolluk || echo "::warning::Netice Kolluk ekranları alınamadı; Netice Sınav ekranları kullanılır."
+            # Bölüm bölüm Kolluk rehberinin ekranları (yazı ve düğme yerleriyle); eksikse video üretilemez, iş durur.
+            flutter test tool/kolluk/bolum_ekranlar_test.dart --dart-define=NETICE_APP=kolluk
           fi
       - name: Kılavuz PDF
         run: |
@@ -184,6 +187,8 @@ jobs:
             if [ "$DIL" = tr ]; then
               python3 tool/sinav_video/tanitim.py kolluk --dil=$DIL --cihaz=$c --ekranlar=$E $S
               python3 tool/sinav_video/tanitim.py kolluk_kisa --dil=$DIL --cihaz=$c --ekranlar=$E $S
+              # Bölüm bölüm Netice Kolluk rehberi: 13 bölüm + hepsi tek videoda.
+              python3 tool/sinav_video/tanitim.py kolluk_detay --dil=$DIL --cihaz=$c --ekranlar=$E $S
             fi
           done
       - name: Sürüme yükle
@@ -204,8 +209,14 @@ jobs:
             if [ "$DIL" = tr ]; then
               cp $d/$c/netice_kolluk_tanitim_$yon.mp4 $o/sinav_${DIL}_kolluk_tanitim_$yon.mp4
               cp $d/$c/netice_kolluk_30sn_$yon.mp4 $o/sinav_${DIL}_kolluk_30sn_$yon.mp4
-              # Netice Kolluk uygulamasının Yardım ekranı: kolluk_tr_<rehber|30sn>_<yön>.mp4 (sinav/lib/core/guide.dart).
-              cp $d/$c/netice_kolluk_tanitim_$yon.mp4 $o/kolluk_${DIL}_rehber_$yon.mp4
+              # Netice Kolluk uygulamasının Yardım ekranı: kolluk_tr_<bölüm>_<yön>.mp4 (sinav/lib/core/guide.dart).
+              cp $d/$c/netice_kolluk_tanitim_$yon.mp4 $o/kolluk_${DIL}_tanitim_$yon.mp4
+              cp $d/$c/netice_kolluk_rehber_$yon.mp4 $o/kolluk_${DIL}_rehber_$yon.mp4
+              cp $d/$c/kolluk_youtube_bolum_zamanlari.txt $o/kolluk_${DIL}_youtube_bolumleri_$yon.txt
+              for f in $d/$c/bolumler/netice_kolluk_*_$yon.mp4; do
+                b=$(basename "$f" _$yon.mp4); b=${b#netice_kolluk_}; id=${b#*_}
+                cp "$f" "$o/kolluk_${DIL}_${id}_$yon.mp4"
+              done
               cp $d/$c/netice_kolluk_30sn_$yon.mp4 $o/kolluk_${DIL}_30sn_$yon.mp4
             fi
           done

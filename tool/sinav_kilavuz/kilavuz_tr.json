@@ -873,7 +873,7 @@
     "id": "k_baslarken",
     "simge": "rocket",
     "baslik": "Başlarken",
-    "video": "rehber",
+    "video": "baslarken",
     "giris": "Netice Kolluk'u kur, görevini seç; ana sayfa her gün sahada ve sınavda işine yarayanlarla açılır.",
     "konular": [
      {
@@ -942,7 +942,8 @@
        "Maddeyi kart olarak çalışabilir ya da konunun tamamını açabilirsin."
       ]
      }
-    ]
+    ],
+    "video": "duyuru"
    },
    {
     "id": "k_vaka",
@@ -979,7 +980,8 @@
       ],
       "ekran": "kolluk:tel_15b_vaka_adimlar"
      }
-    ]
+    ],
+    "video": "vaka"
    },
    {
     "id": "k_mevzuat",
@@ -1028,10 +1030,12 @@
       "baslik": "Ders anlatımları ve kolluk sözlüğü",
       "adimlar": [
        "Ders anlatımları resmî metindeki madde numaralarıyla, konu konu yazılmıştır: gözaltı, arama, zor kullanma, disiplin ve diğerleri. Konunun sonunda sık yapılan hatalar da vardır.",
-       "Kolluk sözlüğünde sekiz yüz sekseni aşkın terim kısa tanımı ve dayanak maddesiyle durur; alan seçip arayabilir, kartlarla çalışabilirsin."
-      ]
+       "Kolluk sözlüğünde sekiz yüz altmışı aşkın terim kısa tanımı ve dayanak maddesiyle durur; alan seçip arayabilir, kartlarla çalışabilirsin."
+      ],
+      "video": "mevzuat"
      }
-    ]
+    ],
+    "video": "kutuphane"
    },
    {
     "id": "k_saha",
@@ -1042,7 +1046,7 @@
      {
       "baslik": "Tutanak taslakları",
       "adimlar": [
-       "Ana sayfada Saha araçları › Tutanak taslakları'nı aç. Elli altı tutanak on kategoride durur: yakalama ve gözaltı, arama ve el koyma, olay yeri, ifade ve teşhis, trafik, aile ve çocuk, yabancılar ve diğerleri.",
+       "Ana sayfada Saha araçları › Tutanak taslakları'nı aç. Altmış iki tutanak on bir kategoride durur: yakalama ve gözaltı, arama ve el koyma, olay yeri, ifade ve teşhis, trafik, aile ve çocuk, yabancılar ve diğerleri.",
        "Tutanak bilgilerim kartına adını, rütbeni, sicilini ve birimini bir kez yaz; her tutanağa kendiliğinden gelir. Tarih ve saat de kendiliğinden dolar.",
        "Aynı olayın sonraki tutanağına yer ve olay bilgileri taşınır. Bitince kopyala ya da paylaş."
       ],
@@ -1055,7 +1059,8 @@
        "Adım adım kontrol listeleri yakalama, ifade alma, aile içi şiddet ve önleme araması gibi işlemlerde hiçbir adımı atlamamanı sağlar.",
        "Süre hesaplayıcı gözaltı, şikâyet, itiraz ve indirimli ödeme sürelerini başlangıç tarihine göre hesaplar ve son günü gösterir."
       ],
-      "ekran": "kolluk:tel_11_kontrol"
+      "ekran": "kolluk:tel_11_kontrol",
+      "video": "araclar"
      },
      {
       "baslik": "Saha senaryoları",
@@ -1063,7 +1068,8 @@
        "Olay yerinde ne yapardın? Her senaryo gerçekçi bir olayla başlar; her adımda bir karar verirsin.",
        "Seçiminin doğru olup olmadığı ve nedeni, dayanak maddesiyle hemen görünür."
       ],
-      "ekran": "kolluk:tel_16_senaryo"
+      "ekran": "kolluk:tel_16_senaryo",
+      "video": "senaryo"
      },
      {
       "baslik": "Saha tercümanı ve saha becerileri",
@@ -1081,9 +1087,11 @@
        "Hap bilgiler ve saha kartları süreleri, sayıları ve sık başvurulan durumları kısa kartlarla verir.",
        "Teşkilatlar bölümü kolluk teşkilatlarını bağlı oldukları makam, görev alanı ve yetkileriyle anlatır."
       ],
-      "ekran": "kolluk:tel_04_saha|tel_96d_kolluk_hatalar"
+      "ekran": "kolluk:tel_04_saha|tel_96d_kolluk_hatalar",
+      "video": "hatalar"
      }
-    ]
+    ],
+    "video": "tutanak"
    },
    {
     "id": "k_sinav",
@@ -1108,7 +1116,8 @@
        "Karşılaştır ile sınavları tablo hâlinde yan yana görürsün."
       ],
       "ipucu": "Şartlar resmî metinden alınmıştır; başvurudan önce o yılın resmî ilanını mutlaka oku.",
-      "ekran": "kolluk:tel_06_sartlar"
+      "ekran": "kolluk:tel_06_sartlar",
+      "video": "sartlar"
      },
      {
       "baslik": "Uygun muyum?",
@@ -1125,9 +1134,11 @@
        "Fiziki yeterlilik kronometresi parkur ve koşu sürelerini tutar.",
        "Mülakat provası kurum ve olay sorularıyla sözlü sınava hazırlar.",
        "Nöbet modu ve terfi takvimi görevdeki personel için çalışma düzeni ve rütbe terfi tarihlerini izler."
-      ]
+      ],
+      "video": "kariyer"
      }
-    ]
+    ],
+    "video": "sinav"
    },
    {
     "id": "k_profil",
@@ -1149,7 +1160,8 @@
      {
       "ref": "Okuma ve ses"
      }
-    ]
+    ],
+    "video": "ayarlar"
    }
   ],
   "sss": [
@@ -1224,6 +1236,86 @@
    },
    {
     "ref": "Size nasıl ulaşırım?"
+   }
+  ],
+  "videolar": [
+   {
+    "id": "baslarken",
+    "simge": "rocket",
+    "baslik": "Başlarken",
+    "aciklama": "Görevini seç, beş sekmeyi tanı, her şeyi tek kutudan ara"
+   },
+   {
+    "id": "duyuru",
+    "simge": "public",
+    "baslik": "Duyurular ve hızlı cevap",
+    "aciklama": "Kurumların resmî duyuruları ve dayanağıyla kısa cevap"
+   },
+   {
+    "id": "vaka",
+    "simge": "shield",
+    "baslik": "Suç ve vaka rehberi",
+    "aciklama": "Suçun künyesi, adım adım soruşturma ve hazır tutanaklar"
+   },
+   {
+    "id": "kutuphane",
+    "simge": "gavel",
+    "baslik": "Mevzuat kütüphanesi",
+    "aciklama": "Bütün kolluk mevzuatı tam metin; yazarken bulur, tam o maddede açar"
+   },
+   {
+    "id": "mevzuat",
+    "simge": "book",
+    "baslik": "Ders anlatımları ve sözlük",
+    "aciklama": "Konu konu ders, kısa özet ve kolluk sözlüğü"
+   },
+   {
+    "id": "tutanak",
+    "simge": "badge",
+    "baslik": "Tutanaklar",
+    "aciklama": "Bilgilerin bir kez yazılır, tutanak kendiliğinden dolar"
+   },
+   {
+    "id": "araclar",
+    "simge": "calculate",
+    "baslik": "Kontrol listeleri ve süreler",
+    "aciklama": "Kontrol listeleri, süre hesaplayıcı ve saha kartları"
+   },
+   {
+    "id": "senaryo",
+    "simge": "route",
+    "baslik": "Senaryolar ve saha becerileri",
+    "aciklama": "Olay yerinde karar ver; saha tercümanı, telsiz alfabesi ve eşkâl çalışması"
+   },
+   {
+    "id": "hatalar",
+    "simge": "notebook",
+    "baslik": "Sık hatalar ve hap bilgiler",
+    "aciklama": "En sık hatalar ve doğrusu, hap kartlar ve teşkilatlar"
+   },
+   {
+    "id": "sinav",
+    "simge": "quiz",
+    "baslik": "Sınava hazırlık",
+    "aciklama": "Sınavını seç, sana özel paketle soru çöz ve prova yap"
+   },
+   {
+    "id": "sartlar",
+    "simge": "menu",
+    "baslik": "Başvuru şartları",
+    "aciklama": "Sınavların başvuru şartları, karşılaştırma ve Uygun muyum?"
+   },
+   {
+    "id": "kariyer",
+    "simge": "groups",
+    "baslik": "Parkur, mülakat ve kariyer",
+    "aciklama": "Parkur, mülakat provası, nöbet modu ve terfi takvimi"
+   },
+   {
+    "id": "ayarlar",
+    "simge": "settings",
+    "baslik": "Profil, ayarlar ve yardım",
+    "aciklama": "Tutanak bilgilerin, görünüm, ses ve yardım"
    }
   ]
  }

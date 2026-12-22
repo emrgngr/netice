@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Netice Sınav tanıtım videoları.
 
-  python3 tool/sinav_video/tanitim.py kisa|detay|kolluk|kolluk_kisa [--cihaz=mobil|masaustu] [--sessiz]
+  python3 tool/sinav_video/tanitim.py kisa|detay|kolluk|kolluk_kisa|kolluk_detay [--cihaz=mobil|masaustu] [--sessiz]
       kisa  = 30 sn tanıtım, detay = bölüm bölüm rehber,
       kolluk = Netice Kolluk tanıtımı (~2,5 dk), kolluk_kisa = Netice Kolluk 30 sn
+      kolluk_detay = Netice Kolluk bölüm bölüm (senaryoda 'kolluk_bolumler') ve hepsi bir arada
       mobil = dikey 1080x1920, telefon ekranları ('ekran', 'kutu')
       masaustu = yatay 1920x1080, bilgisayar ekranları ('ekran_pc', 'kutu_pc')
   python3 tool/sinav_video/tanitim.py kisa --cihaz=masaustu --kare=k_ozet:2.5   tek kare (PNG) deneme
@@ -17,6 +18,8 @@ Girdi
 Çıktı (build/sinav_video/<cihaz>/; yön = dikey | yatay)
   kisa:  netice_sinav_30sn_<yön>.mp4
   kolluk: netice_kolluk_tanitim_<yön>.mp4, kolluk_kisa: netice_kolluk_30sn_<yön>.mp4
+  kolluk_detay: netice_kolluk_rehber_<yön>.mp4, bolumler/netice_kolluk_NN_<bölüm>_<yön>.mp4,
+         kolluk_youtube_bolum_zamanlari.txt
   detay: netice_sinav_tanitim_detayli_<yön>.mp4, bolumler/netice_sinav_NN_<bölüm>_<yön>.mp4,
          youtube_bolum_zamanlari.txt
 """
@@ -48,6 +51,7 @@ PC = not VERT
 W, H, FPS = (1080, 1920, 30) if VERT else (1920, 1080, 30)
 KISA = MODE in ('kisa', 'kolluk_kisa')   # 30 sn'lik videolar
 KOLLUK = MODE.startswith('kolluk')   # Netice Kolluk tanıtımı: kalkan logolu
+DETAY_KOLLUK = MODE == 'kolluk_detay'   # Netice Kolluk bölüm bölüm
 TEK = MODE in ('kisa', 'kolluk_kisa', 'kolluk')   # bölümsüz, tek parça videolar (senaryodaki aynı adlı liste)
 LEAD = 0.25 if KISA else 0.35   # sahne başında sesten önceki boşluk
 TAIL = 0.3 if KISA else 0.75
@@ -399,6 +403,8 @@ def ring(frame, box, t, label=None):
     d.rounded_rectangle([x1, y1, x2, y2], 22, outline=TEAL + (round(150 * a),), width=16)
     lay = lay.filter(ImageFilter.GaussianBlur(10 + 4 * pulse))
     d = ImageDraw.Draw(lay)
+    # Parlama yalnız dışarıda kalır; halkanın içindeki yazı soluklaşmaz.
+    d.rounded_rectangle([x1, y1, x2, y2], 20, fill=(0, 0, 0, 0))
     d.rounded_rectangle([x1, y1, x2, y2], 20, outline=TEAL2 + (round(255 * a),), width=6)
     frame.alpha_composite(lay)
     if label:
@@ -529,12 +535,38 @@ def subtitle(frame, seg, t):
         frame.alpha_composite(lay)
 
 
+_yer = {}
+
+
+def isaret_yeri(ekran, bul):
+    """'bul' yazısının ya da '#anahtar'ın ekrandaki kutusu (bolum_ekranlar_test.dart'ın yazdığı .json)."""
+    if ekran not in _yer:
+        _yer[ekran] = json.load(open(shot_path(ekran)[:-4] + '.json', encoding='utf-8'))
+    v = _yer[ekran]
+    if bul.startswith('#'):
+        uyan = [x['r'] for x in v if x.get('k') == bul[1:]]
+    else:
+        # Tam eşleşen yazı, yoksa onunla başlayan, yoksa içinde geçen.
+        uyan = ([x['r'] for x in v if x.get('t', '').strip() == bul] or [x['r'] for x in v if x.get('t', '').strip().startswith(bul)]
+                or [x['r'] for x in v if bul in x.get('t', '')])
+    if not uyan:
+        raise SystemExit(f'işaret bulunamadı: {ekran}: {bul}')
+    x1, y1, x2, y2 = uyan[0]
+    ew, eh = (390, 844) if ':tel_' in ekran else (1366, 820)
+    return max(4, x1 - 4), max(4, y1 - 4), min(ew - 4, x2 + 4), min(eh - 4, y2 + 4)
+
+
 def marks(frame, seg, t, to_frame, second=False):
     for m in seg.sc.get('isaretler', []):
         if bool(m.get('ekran2')) != second:
             continue
         st = seg.at(m['kelime'])
-        kutu = m['kutu_pc'] if PC else m['kutu']
+        if DETAY_KOLLUK and any(st < seg.at(x['kelime']) <= t for x in seg.sc['isaretler'] if bool(x.get('ekran2')) == second):
+            continue    # sonraki işaret gelince önceki kalkar: etiketler üst üste binmez
+        if m.get('bul'):
+            kutu = isaret_yeri(screen(seg.sc, 'ekran2' if second else 'ekran'), m['bul'])
+        else:
+            kutu = m['kutu_pc'] if PC else m['kutu']
         x1, y1 = to_frame(kutu[0], kutu[1])
         x2, y2 = to_frame(kutu[2], kutu[3])
         ring(frame, (x1, y1, x2, y2), t - st, m.get('yazi'))
@@ -722,16 +754,19 @@ def scene_title(frame, seg, t):
     k = ease_out(t / 0.5)
     text(frame, (W / 2, H / 2 - 110 + 30 * (1 - k)), f'{seg.chapter_no:02d}', F('anton', 190), TEAL2, a=k, anchor='mm')
     k2 = ease_out((t - 0.2) / 0.5)
-    text(frame, (W / 2, H / 2 + 60), ch['baslik'], F('xbold', 76), INK, a=k2, anchor='mm')
+    satir = wrap(ImageDraw.Draw(frame), ch['baslik'], F('xbold', 76), W - 120)
+    for i, ln in enumerate(satir):
+        text(frame, (W / 2, H / 2 + 60 + i * 92), ln, F('xbold', 76), INK, a=k2, anchor='mm')
+    ek = 92 * (len(satir) - 1)
     w = 320 * ease_out((t - 0.4) / 0.6)
     if w > 0:
-        ImageDraw.Draw(frame).rounded_rectangle([W / 2 - w / 2, H / 2 + 130, W / 2 + w / 2, H / 2 + 138], 4, fill=EM)
+        ImageDraw.Draw(frame).rounded_rectangle([W / 2 - w / 2, H / 2 + 130 + ek, W / 2 + w / 2, H / 2 + 138 + ek], 4, fill=EM)
     names = [s.get('baslik') for s in ch['sahneler'] if s.get('baslik')]
     k3 = ease_out((t - 0.7) / 0.5)
     if names:
         d = ImageDraw.Draw(frame)
         for i, ln in enumerate(wrap(d, ' · '.join(names), F('semi', 34), W - 160)):
-            text(frame, (W / 2, H / 2 + 200 + i * 50), ln, F('semi', 34), SUB, a=k3, anchor='mm')
+            text(frame, (W / 2, H / 2 + 200 + ek + i * 50), ln, F('semi', 34), SUB, a=k3, anchor='mm')
 
 
 def scene_end(frame, seg, t):
@@ -939,6 +974,17 @@ def build_segments(data):
             segs.append(Seg(sc, i))
         return segs, []
     chapters = []
+    if DETAY_KOLLUK:
+        # Kapak + bölümler + kapanış; kapanış her bölüm videosunun da sonuna eklenir.
+        segs.append(Seg(data['kolluk'][0], 0))
+        for ci, ch in enumerate(data['kolluk_bolumler'], 1):
+            start = len(segs)
+            segs.append(Seg({'id': f'kb_baslik_{ch["id"]}', 'tur': 'bolum', 'metin': ''}, len(segs), ch, ci, title_card=True))
+            for sc in ch['sahneler']:
+                segs.append(Seg(sc, len(segs), ch, ci))
+            chapters.append((ci, ch, start, len(segs)))
+        segs.append(Seg(data['kolluk_son'], len(segs)))
+        return segs, chapters
     for ci, ch in enumerate(data['bolumler']):
         start = len(segs)
         if ci > 0:
@@ -1030,20 +1076,38 @@ def main():
     for s in segs:
         starts.append(acc)
         acc += s.dur
+    toplam = [total] * len(segs)
+    cubuk = list(starts)
+    if DETAY_KOLLUK:
+        # Bölüm videoları tek başına da izlenir: ilerleme çubuğu bölümün kendisini gösterir.
+        for _, _, a, b in chapters:
+            for i in range(a, b):
+                cubuk[i], toplam[i] = starts[i] - starts[a], starts[b] - starts[a]
+        cubuk[-1], toplam[-1] = 1, 1
+        if not SILENT:
+            eksik = [s.sc['id'] for s in segs if not s.title_card and not s.audio]
+            if eksik and not KARE:
+                raise SystemExit(f'sesi olmayan sahneler: {eksik}')
+        for s in segs:      # işaretler çizimden önce denetlenir
+            for m in s.sc.get('isaretler', []):
+                if m['kelime'].lower() not in s.sc['metin'].lower():
+                    raise SystemExit(f'{s.sc["id"]}: "{m["kelime"]}" anlatımda yok')
+                if m.get('bul'):
+                    isaret_yeri(screen(s.sc, 'ekran2' if m.get('ekran2') else 'ekran'), m['bul'])
     if KARE:
         BG = make_bg()
         sid, sec = KARE.split(':')
         i = next(i for i, s in enumerate(segs) if s.sc['id'] == sid)
         os.makedirs(OUT, exist_ok=True)
         p = f'{OUT}/kare_{sid}_{sec}.png'
-        frame_at(segs[i], float(sec), starts[i], total).save(p)
+        frame_at(segs[i], float(sec), cubuk[i], toplam[i]).save(p)
         print(p)
         return
     tmp = f'{OUT}/parca_{MODE}'
     os.makedirs(OUT, exist_ok=True)
     shutil.rmtree(tmp, ignore_errors=True)
     os.makedirs(tmp, exist_ok=True)
-    jobs = [(s, starts[i], total, f'{tmp}/{i:03d}.mp4') for i, s in enumerate(segs)]
+    jobs = [(s, cubuk[i], toplam[i], f'{tmp}/{i:03d}.mp4') for i, s in enumerate(segs)]
     with Pool(max(1, (os.cpu_count() or 2)), initializer=init_worker) as pool:
         parts = pool.map(render_segment, jobs, chunksize=1)
     music = f'{ROOT}/build/video/muzik.mp3'
@@ -1054,17 +1118,18 @@ def main():
         concat(parts, out, music)
         print(out, round(duration(out), 1), 'sn')
     else:
-        out = f'{OUT}/netice_sinav_tanitim_detayli_{yon}.mp4'
+        ad = 'netice_kolluk' if DETAY_KOLLUK else 'netice_sinav'
+        out = f'{OUT}/netice_kolluk_rehber_{yon}.mp4' if DETAY_KOLLUK else f'{OUT}/netice_sinav_tanitim_detayli_{yon}.mp4'
         concat(parts, out, music)
         print(out, round(duration(out), 1), 'sn')
         os.makedirs(f'{OUT}/bolumler', exist_ok=True)
-        lines = []
+        lines = ['0:00 Giriş'] if DETAY_KOLLUK else []
         for ci, ch, a, b in chapters:
             lines.append(f'{fmt(starts[a])} {ch["baslik"]}')
-            co = f'{OUT}/bolumler/netice_sinav_{ci:02d}_{ch["id"]}_{yon}.mp4'
-            concat(parts[a:b], co, music)
+            co = f'{OUT}/bolumler/{ad}_{ci:02d}_{ch["id"]}_{yon}.mp4'
+            concat(parts[a:b] + (parts[-1:] if DETAY_KOLLUK else []), co, music)
             print(co, round(duration(co), 1), 'sn')
-        with open(f'{OUT}/youtube_bolum_zamanlari.txt', 'w', encoding='utf-8') as f:
+        with open(f'{OUT}/{"kolluk_" if DETAY_KOLLUK else ""}youtube_bolum_zamanlari.txt', 'w', encoding='utf-8') as f:
             f.write('\n'.join(lines) + '\n')
     shutil.rmtree(tmp, ignore_errors=True)
 
