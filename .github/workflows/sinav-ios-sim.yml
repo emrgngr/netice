@@ -30,7 +30,9 @@ jobs:
           cache: true
       - name: Kolluk kimliği
         if: matrix.uyg == 'kolluk'
-        run: python3 tool/kolluk/kimlik.py
+        run: |
+          pip3 install --quiet --break-system-packages pillow 2>/dev/null || pip3 install --quiet pillow
+          python3 tool/kolluk/kimlik.py
       - name: Derle (simülatör)
         run: |
           flutter pub get
@@ -69,9 +71,9 @@ jobs:
             done
             xcrun simctl shutdown $U; xcrun simctl delete $U
           }
-          denetle "iPad Air 11-inch" en_US
-          denetle "iPhone 16e" en_US
-          denetle "iPhone 17 Pro" tr_TR
+          denetle "iPad Pro 13-inch" en_US
+          denetle "iPad mini" en_US
+          denetle "iPad (A16)" en_US
           ls ~/Library/Logs/DiagnosticReports/ 2>/dev/null
           cp ~/Library/Logs/DiagnosticReports/*.ips ../rapor/ 2>/dev/null
           for f in ../rapor/*.ips; do [ -f "$f" ] || continue; echo "== $f"; head -c 6000 "$f"; echo; done
