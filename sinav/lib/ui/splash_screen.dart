@@ -138,13 +138,19 @@ class _SplashScreenState extends State<SplashScreen> with TickerProviderStateMix
   /// sesin önüne geçirmesin). Yüklenemezse ya da çok uzun sürerse null.
   static Future<AudioPlayer?> _prepare(String tune) async {
     final player = AudioPlayer();
-    try {
+    final load = () async {
       await player.setReleaseMode(ReleaseMode.release);
       await player.setVolume(0.9);
-      await player.setSource(AssetSource(splashTuneAsset(tune))).timeout(const Duration(milliseconds: 900));
+      await player.setSource(AssetSource(splashTuneAsset(tune)));
+    }();
+    try {
+      await load.timeout(const Duration(milliseconds: 900));
       return player;
     } catch (_) {
-      player.dispose();
+      // Yükleme sürerken oynatıcı bırakılmaz: iPhone/iPad'de yarım kalan
+      // yüklemeyi bırakmak yerel oynatıcıda çökmeye yol açabiliyor. Yükleme
+      // bitince (ya da hata verince) oynatıcı sessizce bırakılır.
+      load.then((_) => player.dispose(), onError: (_) => player.dispose());
       return null;
     }
   }
