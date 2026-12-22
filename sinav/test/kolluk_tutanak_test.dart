@@ -5,9 +5,10 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:netice_sinav/core/kolluk_ses.dart';
 import 'package:netice_sinav/core/kolluk_tutanak.dart';
+import 'package:netice_sinav/l10n/l10n.dart';
 import 'package:pdf/widgets.dart' as pw;
 import 'package:xml/xml.dart';
-import 'dart:convert' show utf8;
+import 'dart:convert' show jsonDecode, utf8;
 import 'package:netice_sinav/ui/kolluk_araclar.dart';
 import 'package:netice_sinav/ui/scope.dart';
 import 'package:netice_sinav/ui/theme.dart';
@@ -15,6 +16,29 @@ import 'package:netice_sinav/ui/theme.dart';
 import 'demo.dart';
 
 void main() {
+  // Alan adı aynı zamanda alanın anahtarıdır: çeviride iki alan aynı ada düşerse
+  // birine yazılan diğerine de geçer. Görevli satırı da adın başından tanınır.
+  test('tutanaklar her dilde: alan adları tekil, görevli alanları tanınır', () {
+    addTearDown(() => L10n.debugSet('tr', const {}));
+    for (final l in AppLanguage.all.where((l) => l.code != 'tr')) {
+      final m = (jsonDecode(File('assets/l10n/${l.code}.json').readAsStringSync()) as Map).cast<String, String>();
+      L10n.debugSet(l.code, m);
+      for (final t in kollukTutanaklari()) {
+        final gorulen = <String>{};
+        final cift = [for (final a in t.alanlar) if (!gorulen.add(a)) a];
+        expect(cift, isEmpty, reason: '${l.code} ${t.id}: aynı alan iki kez');
+      }
+      for (final (bas, tam) in [
+        ('Görevli (', 'Görevli (ad soyad, sicil, birim)'),
+        ('Tutanağı düzenleyen', 'Tutanağı düzenleyen (adı soyadı, sicil, rütbe)'),
+        ('Düzenleyen görevli', 'Düzenleyen görevli/görevliler (adı soyadı, sicil no)'),
+      ]) {
+        expect(m, contains(tam));
+        expect(tr(tam), startsWith(tr(bas)), reason: '${l.code}: $tam');
+      }
+    }
+  });
+
   test('tutanak şablonları: tekil kimlik, geçerli kategori ve alanlar', () {
     final l = kollukTutanaklari();
     expect(l.length, greaterThanOrEqualTo(50));
