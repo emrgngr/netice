@@ -7,6 +7,7 @@ import '../core/mevzuat.dart';
 import 'exam_picker.dart';
 import 'library_screen.dart';
 import 'scope.dart';
+import 'sinav_bilgi_screen.dart';
 import 'pdf_export_sheet.dart';
 import 'theme.dart';
 import 'topic_screen.dart';
@@ -51,6 +52,9 @@ class StudyScreen extends StatelessWidget {
               // Geniş ekranda konular yan yana kart ızgarası; telefonda tek sütun kart.
               final wide = box.maxWidth >= 700;
               return PageBody(max: wide ? 1180 : 760, children: [
+              const SizedBox(height: 4),
+              SinavBilgiKarti(examId: p.activeExam),
+              const SizedBox(height: 10),
               const _PodcastBanner(),
               for (final s in subjects) ...[
                 SectionTitle(s.name, action: tr('PDF'), onAction: () => PdfExport.topics(context, s.name, s.topics, subtitle: p.exam.name)),

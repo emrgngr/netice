@@ -227,6 +227,8 @@ const kaynakAdlari = <String, String>{
   'km_ic_hizmet': '211 s. TSK İç Hizmet K.',
   'km_infaz': '5275 s. İnfaz K.',
   'km_sivil_savunma': '7126 s. Sivil Savunma K.',
+  'km_x107551': 'Dış Temsilcilik Koruma (Emniyet) Yön.',
+  'km_x106172': 'Dış Temsilcilik Koruma (Jandarma) Yön.',
   'km_afet': '5902 s. K.',
   'km_tsk_disiplin': '6413 s. TSK Disiplin K.',
 };
@@ -1147,7 +1149,7 @@ const kollukSartlari = <SinavSartlari>[
       SinavBilgi('Dil', 'Görev bölgesine göre İngilizce, Fransızca, Arapça veya Rusça (duyuruda)'),
       SinavBilgi('Rütbe sınavı', 'Misyon koruma nedeniyle terfi sınavına giremeyen, mazereti bitince açılan ilk sınava alınır', 'km_emniyet_rutbe', 'm. 33/1'),
     ],
-    mevzuat: ['km_emniyet_rutbe', 'km_emniyet_teskilat', 'km_pasaport'],
-    not: 'Misyon koruma ve barış gücü görevlerine seçme şartları resmî mevzuat veritabanında yayımlanmadığından burada madde yazılmadı; kurumun iç duyurusunu esas alın.',
+    mevzuat: ['km_x107551', 'km_x106172', 'km_emniyet_rutbe', 'km_emniyet_teskilat', 'km_pasaport'],
+    not: 'Yurt dışı temsilcilik koruma görevinin seçme esasları iki yönetmelikte (Emniyet ve Jandarma) yazılıdır. BM ve NATO barış gücü görevleri için yayımlanmış yönetmelik bulunamadı; kurumun iç duyurusunu esas alın.',
   ),
 ];

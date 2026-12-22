@@ -1,0 +1,1327 @@
+{
+ "id": "itfaiye",
+ "name": "İtfaiye ve Mahalli İdareler Mevzuatı",
+ "color": "0xFFB91C1C",
+ "topics": [
+  {
+   "id": "itf_mahalli_idareler",
+   "title": "Mahalli İdareler Temel Mevzuatı (5393, 5216, 5302)",
+   "minutes": 9,
+   "kaynak": "Belediye İtfaiye Yönetmeliği m. 15/D; 5393, 5216, 5302, 5355 sayılı kanunlar; Anayasa m. 127",
+   "summary": [
+    [
+     "Mahalli idare nedir?",
+     "Anayasa m. 127 mahalli idareleri il, belediye ve köy halkının ortak yerel ihtiyaçlarını karşılamak üzere kurulan, karar organları seçimle oluşan kamu tüzel kişileri olarak tanımlar. Yerinden yönetim ilkesine dayanırlar; merkezî idarenin taşra teşkilatı değildirler. Merkezî idare onlar üzerinde kanunla belirlenen idari vesayet yetkisi kullanır."
+    ],
+    [
+     "Belediyenin kuruluşu",
+     "Nüfusu 5.000 ve üzerindeki yerleşim birimlerinde belediye kurulabilir; il ve ilçe merkezlerinde kurulması zorunludur. İçme suyu havzası, sit ve koruma alanlarında ve kurulu bir belediyenin sınırına 5.000 metreden yakın yerlerde kurulamaz (5393 m. 4)."
+    ],
+    [
+     "Belediyenin organları",
+     "Belediye meclisi karar organıdır; belediye encümeni ve belediye başkanı diğer iki organdır (5393 m. 3). Başkan belediye idaresinin başı ve tüzel kişiliğin temsilcisidir (m. 37). Encümen seçilmiş üyelerle birim amirlerinden oluşan karma bir organdır (m. 33)."
+    ],
+    [
+     "Belediyenin görevleri",
+     "İmar, su ve kanalizasyon, ulaşım, çevre ve temizlik, zabıta, itfaiye, acil yardım, kurtarma ve ambulans, şehir içi trafik, mezarlıklar, parklar, sosyal hizmet gibi yerel ortak işler belediyenin görev alanındadır (5393 m. 14). İtfaiye hizmetleri kesintisiz yürütülür (m. 52)."
+    ],
+    [
+     "Meclisin çalışması",
+     "Meclis her ayın ilk haftası toplanır, üye tam sayısının salt çoğunluğuyla açılır ve katılanların salt çoğunluğuyla karar verir. Karar yeter sayısı üye tam sayısının dörtte birinden az olamaz (5393 m. 20, 22). Bütçe görüşmesi en çok yirmi gün, diğer toplantılar en çok beş gün sürer."
+    ],
+    [
+     "Kararların kesinleşmesi",
+     "Başkan hukuka aykırı gördüğü kararı beş gün içinde gerekçesiyle iade edebilir. Meclis üye tam sayısının salt çoğunluğuyla ısrar ederse karar kesinleşir; başkan on gün içinde idari yargıya gidebilir. Kesinleşen kararlar en geç yedi günde mülki idare amirine gönderilir (5393 m. 23)."
+    ],
+    [
+     "Büyükşehir belediyesi",
+     "Toplam nüfusu 750.000'den fazla olan illerin il belediyeleri kanunla büyükşehir belediyesine dönüştürülebilir (5216 m. 4). Sınırı il mülki sınırıdır (m. 5). İlçe belediye başkanları büyükşehir meclisinin doğal üyesidir (m. 12). Meclis her ayın ikinci haftası toplanır (m. 13)."
+    ],
+    [
+     "İl özel idaresi",
+     "İl halkının yerel ortak ihtiyaçları için kurulan kamu tüzel kişisidir. Organları il genel meclisi, il encümeni ve validir (5302 m. 3). Tüzel kişiliğin başı ve temsilcisi validir (m. 29). Karar organı seçilmiş üyelerden oluşan il genel meclisidir (m. 9)."
+    ],
+    [
+     "Köy, mahalle ve birlikler",
+     "Köy bir mahalli idaredir ve tüzel kişiliği vardır; organları köy derneği, ihtiyar meclisi ve muhtardır. Mahalle ise belediye içinde bir idari birimdir, tüzel kişiliği yoktur. Mahalli idareler ortak hizmet için birlik kurabilir; birlik Cumhurbaşkanının izniyle kurulur (5355 m. 4)."
+    ],
+    [
+     "Denetim",
+     "Belediyelerde iç ve dış denetim yapılır; hukuka uygunluk, mali ve performans denetimini kapsar (5393 m. 55). Mali işlemler dışındaki idari işlemler İçişleri Bakanlığınca da denetlenir. Meclisin denetim araçlarından biri ocak toplantısında kurulan denetim komisyonudur (m. 25)."
+    ]
+   ],
+   "mustKnow": [
+    "Belediye kurulması için nüfus eşiği 5.000'dir; il ve ilçe merkezinde belediye zorunludur (5393 m. 4).",
+    "Belediyenin karar organı belediye meclisidir (5393 m. 17).",
+    "Belediye başkanı meclis kararını 5 gün içinde iade edebilir, ısrar edilirse 10 gün içinde dava açabilir (m. 23).",
+    "Kesinleşen meclis kararı 7 gün içinde mülki idare amirine gönderilmezse yürürlüğe girmez (m. 23).",
+    "Belediye meclisi her ayın ilk, büyükşehir belediye meclisi ikinci haftası toplanır.",
+    "Büyükşehir için il nüfusu 750.000'den fazla olmalı ve kanun çıkarılmalıdır (5216 m. 4).",
+    "Büyükşehir belediyesinin sınırı il mülki sınırıdır (5216 m. 5).",
+    "İl özel idaresinin başı validir; belediyenin başı belediye başkanıdır.",
+    "Meclisin feshine ve seçilme yeterliğini kaybeden üyenin düşürülmesine Danıştay karar verir (5393 m. 29, 30).",
+    "Mahallenin tüzel kişiliği yoktur; nüfusu 500'ün altında mahalle kurulamaz (5393 m. 9).",
+    "Mahalli idare birliği Cumhurbaşkanının izniyle kurulur (5355 m. 4).",
+    "İtfaiye hizmetleri kesintisiz yürütülür; dayanağı 5393 m. 52'dir."
+   ],
+   "haps": [
+    {
+     "f": "Belediyenin üç organı nedir?",
+     "b": "Belediye meclisi, belediye encümeni, belediye başkanı (5393 m. 3).",
+     "hot": true
+    },
+    {
+     "f": "Belediye kurulabilmesi için nüfus en az kaç olmalıdır?",
+     "b": "5.000 (5393 m. 4).",
+     "hot": true
+    },
+    {
+     "f": "İl özel idaresinin organları nelerdir?",
+     "b": "İl genel meclisi, il encümeni ve vali (5302 m. 3)."
+    },
+    {
+     "f": "Büyükşehir belediyesi için aranan il nüfusu?",
+     "b": "750.000'den fazla (5216 m. 4)."
+    },
+    {
+     "f": "Meclis kararını başkan kaç günde iade edebilir?",
+     "b": "5 gün içinde, gerekçesiyle (5393 m. 23)."
+    },
+    {
+     "f": "Belediye meclisi ne zaman toplanır?",
+     "b": "Her ayın ilk haftası (5393 m. 20)."
+    },
+    {
+     "f": "Belediye meclisini kim fesheder?",
+     "b": "İçişleri Bakanlığının bildirimi üzerine Danıştay (5393 m. 30)."
+    },
+    {
+     "f": "Mahallenin tüzel kişiliği var mıdır?",
+     "b": "Yoktur; belediye sınırları içinde bir idari birimdir (5393 m. 3)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "5393 sayılı Kanuna göre bir yerleşim biriminde belediye kurulabilmesi için nüfusun en az kaç olması gerekir?",
+     "o": [
+      "2.000",
+      "10.000",
+      "5.000",
+      "20.000",
+      "50.000"
+     ],
+     "a": 2,
+     "e": "Kanun eşiği 5.000 ve üzeri olarak belirler. 2.000 sayısı, tüzel kişiliğin sona ermesiyle ilgili 11. maddede geçer ve kuruluş şartıyla karıştırılır.",
+     "l": 1,
+     "k": "5393 s. Belediye Kanunu m. 4"
+    },
+    {
+     "q": "Aşağıdaki yerlerin hangisinde belediye kurulması kanunen zorunludur?",
+     "o": [
+      "İl ve ilçe merkezlerinde",
+      "Nüfusu 5.000'i aşan her köyde",
+      "Sit alanlarında",
+      "Turizm bölgelerinde",
+      "Organize sanayi bölgelerinde"
+     ],
+     "a": 0,
+     "e": "5.000 nüfus \"kurulabilir\" sonucunu doğurur; zorunluluk yalnız il ve ilçe merkezleri içindir. Sit ve koruma alanlarında ise belediye kurulamaz.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 4"
+    },
+    {
+     "q": "Belediyenin karar organı aşağıdakilerden hangisidir?",
+     "o": [
+      "Belediye encümeni",
+      "Belediye başkanı",
+      "İhtisas komisyonu",
+      "Belediye meclisi",
+      "İl genel meclisi"
+     ],
+     "a": 3,
+     "e": "17. madde meclisi açıkça karar organı sayar. Encümen ve başkan da organdır ama genel karar organı değildir; il genel meclisi il özel idaresine aittir.",
+     "l": 1,
+     "k": "5393 s. Belediye Kanunu m. 17"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi belediyenin organlarından biri değildir?",
+     "o": [
+      "Meclis",
+      "Denetim komisyonu",
+      "Encümen",
+      "Belediye başkanı",
+      "Belediye idaresinin karar organı"
+     ],
+     "a": 1,
+     "e": "Organlar meclis, encümen ve başkandır. Denetim komisyonu meclisin kendi üyeleri arasından kurduğu bir çalışma birimidir.",
+     "l": 1,
+     "k": "5393 s. Belediye Kanunu m. 3, 25"
+    },
+    {
+     "q": "Belediye tüzel kişiliğini kim temsil eder?",
+     "o": [
+      "Vali",
+      "Belediye meclis başkan vekili",
+      "Encümenin en yaşlı üyesi",
+      "Yazı işleri müdürü",
+      "Belediye başkanı"
+     ],
+     "a": 4,
+     "e": "Belediye başkanı belediye idaresinin başı ve tüzel kişiliğin temsilcisidir. Vali, il özel idaresinin temsilcisidir.",
+     "l": 1,
+     "k": "5393 s. Belediye Kanunu m. 37"
+    },
+    {
+     "q": "Belediye meclisi olağan olarak ne zaman toplanır?",
+     "o": [
+      "Her ayın ikinci haftası",
+      "Her ayın ilk haftası",
+      "Yılda üç kez",
+      "Her hafta pazartesi günü",
+      "Yalnız bütçe döneminde"
+     ],
+     "a": 1,
+     "e": "Belediye meclisi ayın ilk haftası, büyükşehir belediye meclisi ise ikinci haftası toplanır. Bu iki süre sık karıştırılır.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 20"
+    },
+    {
+     "q": "Belediye meclisinde bütçe görüşmesine rastlayan toplantı en çok kaç gün sürebilir?",
+     "o": [
+      "5",
+      "10",
+      "15",
+      "20",
+      "30"
+     ],
+     "a": 3,
+     "e": "Bütçe toplantısı en çok yirmi gün, diğer toplantılar en çok beş gündür.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 20"
+    },
+    {
+     "q": "Üye tam sayısı 31 olan bir belediye meclisi en az kaç üyeyle toplanabilir?",
+     "o": [
+      "16",
+      "8",
+      "11",
+      "21",
+      "31"
+     ],
+     "a": 0,
+     "e": "Toplantı yeter sayısı üye tam sayısının salt çoğunluğudur: 31'in yarısı 15,5 olduğundan 16 üye gerekir. 8, karar yeter sayısının alt sınırıyla ilgilidir.",
+     "l": 3,
+     "k": "5393 s. Belediye Kanunu m. 22"
+    },
+    {
+     "q": "Üye tam sayısı 45 olan bir belediye meclisine 23 üye katılmıştır. Bir önerinin kabulü için en az kaç oy gerekir?",
+     "o": [
+      "8",
+      "11",
+      "23",
+      "30",
+      "12"
+     ],
+     "a": 4,
+     "e": "Katılanların salt çoğunluğu gerekir: 23'ün salt çoğunluğu 12'dir. Bu sayı üye tam sayısının dörtte birinin (11,25) altında da değildir, yani her iki koşul sağlanır.",
+     "l": 3,
+     "k": "5393 s. Belediye Kanunu m. 22"
+    },
+    {
+     "q": "Belediye meclisindeki açık oylamada oylar eşit çıkarsa ne olur?",
+     "o": [
+      "Öneri reddedilmiş sayılır",
+      "Karar valiye bırakılır",
+      "Meclis başkanının bulunduğu taraf çoğunluk sayılır",
+      "Oylama bir ay ertelenir",
+      "En yaşlı üyenin oyu iki sayılır"
+     ],
+     "a": 2,
+     "e": "Açık oylamada başkanın bulunduğu taraf üstün sayılır. Gizli oylamada ise oylama yenilenir, eşitlik sürerse başkan kura çeker.",
+     "l": 3,
+     "k": "5393 s. Belediye Kanunu m. 22"
+    },
+    {
+     "q": "Belediye başkanı hukuka aykırı gördüğü meclis kararını kaç gün içinde yeniden görüşülmek üzere iade edebilir?",
+     "o": [
+      "5",
+      "3",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 0,
+     "e": "İade süresi beş gündür. Yedi gün kesinleşen kararın mülki amire gönderilme, on gün ise başkanın idari yargıya başvurma süresidir.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 23"
+    },
+    {
+     "q": "Meclisin üye tam sayısının salt çoğunluğuyla ısrar ettiği bir karara karşı belediye başkanı ne yapabilir?",
+     "o": [
+      "Kararı ikinci kez iade edebilir",
+      "Kararı tek başına iptal edebilir",
+      "Kararı encümene değiştirtebilir",
+      "Kararı valinin veto etmesini sağlayabilir",
+      "On gün içinde idari yargıya başvurabilir"
+     ],
+     "a": 4,
+     "e": "Israr edilen karar kesinleşir; başkanın elindeki yol yargıdır ve süre on gündür. Başkanın ya da encümenin meclis kararını kaldırma yetkisi yoktur.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 23"
+    },
+    {
+     "q": "Kesinleştiği hâlde mülki idare amirine gönderilmeyen belediye meclisi kararının durumu nedir?",
+     "o": [
+      "Kendiliğinden iptal olur",
+      "Yürürlüğe girmez",
+      "Otuz gün sonra yürürlüğe girer",
+      "Başkanın onayıyla yürürlüğe girer",
+      "Yalnız belediye personelini bağlar"
+     ],
+     "a": 1,
+     "e": "Kanun, gönderilmeyen kararların yürürlüğe girmeyeceğini söyler. Gönderme süresi kesinleşmeden itibaren en geç yedi gündür. Karar iptal edilmiş olmaz, yalnız yürürlük kazanmaz.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 23"
+    },
+    {
+     "q": "Belediye meclisi üyeliğinden istifa eden üyenin üyeliği nasıl sona erer?",
+     "o": [
+      "Danıştay kararıyla",
+      "Valinin onayıyla",
+      "Kendiliğinden",
+      "Meclisin üçte iki oyuyla",
+      "İçişleri Bakanının onayıyla"
+     ],
+     "a": 2,
+     "e": "Ölüm ve istifa üyeliği kendiliğinden sona erdirir. Danıştay kararı, seçilme yeterliğinin kaybı hâlinde aranır.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 29"
+    },
+    {
+     "q": "Meclis toplantılarına özürsüz ve izinsiz arka arkaya üç birleşim günü katılmayan üyenin üyeliğinin düşmesine kim karar verir?",
+     "o": [
+      "Danıştay",
+      "Vali",
+      "Belediye encümeni",
+      "Belediye meclisi",
+      "İlçe seçim kurulu"
+     ],
+     "a": 3,
+     "e": "Devamsızlıkta kararı, üyenin savunmasını aldıktan sonra üye tam sayısının salt çoğunluğuyla meclisin kendisi verir. Danıştay, seçilme yeterliğinin kaybında devreye girer.",
+     "l": 3,
+     "k": "5393 s. Belediye Kanunu m. 29"
+    },
+    {
+     "q": "Belediye meclisinin feshine karar vermeye yetkili makam hangisidir?",
+     "o": [
+      "İçişleri Bakanlığı",
+      "Valilik",
+      "Danıştay",
+      "Anayasa Mahkemesi",
+      "Yüksek Seçim Kurulu"
+     ],
+     "a": 2,
+     "e": "İçişleri Bakanlığı yalnız bildirimde bulunur; fesih kararını Danıştay verir. Bu, seçilmiş organı yargı güvencesi altına alır.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 30"
+    },
+    {
+     "q": "Aşağıdaki durumlardan hangisi belediye meclisinin feshine yol açabilir?",
+     "o": [
+      "Belediyenin görevleriyle ilgisi olmayan siyasi konularda karar alması",
+      "Bütçeyi değiştirerek kabul etmesi",
+      "Başkanın iade ettiği kararda ısrar etmesi",
+      "Tatil kararı alması",
+      "İmar planını onaylaması"
+     ],
+     "a": 0,
+     "e": "Fesih nedenleri görevleri süresinde yapmayı ihmal ederek işleri aksatmak ve görevle ilgisiz siyasi konularda karar almaktır. Diğerleri meclisin olağan yetkileridir.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 30"
+    },
+    {
+     "q": "Nüfusu 140.000 olan bir belediyede encümen kaç kişiden oluşur?",
+     "o": [
+      "3",
+      "5",
+      "9",
+      "7",
+      "11"
+     ],
+     "a": 3,
+     "e": "İl belediyelerinde ve nüfusu 100.000'i aşan belediyelerde encümen yedi kişidir: başkan, üç meclis üyesi, mali hizmetler birim amiri ve iki birim amiri. Diğer belediyelerde beş kişidir.",
+     "l": 3,
+     "k": "5393 s. Belediye Kanunu m. 33"
+    },
+    {
+     "q": "Belediye encümeninin yapısıyla ilgili hangisi doğrudur?",
+     "o": [
+      "Yalnız meclis üyelerinden oluşur",
+      "Seçilmiş meclis üyeleri ile birim amirlerinden oluşan karma bir organdır",
+      "Yalnız belediye memurlarından oluşur",
+      "Üyelerini vali atar",
+      "Üyeleri beş yıl için seçilir"
+     ],
+     "a": 1,
+     "e": "Encümende hem meclisin gizli oyla seçtiği üyeler hem de birim amirleri bulunur; görev süreleri bir yıldır. Atamada valinin rolü yoktur.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 33"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi belediye encümeninin görevlerindendir?",
+     "o": [
+      "Bütçeyi kabul etmek",
+      "İmar planını onaylamak",
+      "Belediyeyi törenlerde temsil etmek",
+      "Norm kadroyu belirlemek",
+      "Kanunlarda öngörülen cezaları vermek"
+     ],
+     "a": 4,
+     "e": "Ceza vermek 34. maddede encümene verilmiştir. Bütçe, imar planı ve norm kadro meclisin; temsil ise başkanın yetkisidir.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 34"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi belediye meclisinin yetkileri arasındadır?",
+     "o": [
+      "Belediye personelini atamak",
+      "Bütçe ve kesin hesabı kabul etmek",
+      "Belediye teşkilatını sevk ve idare etmek",
+      "Kamulaştırma kararını uygulamak",
+      "Belediyeyi mahkemede temsil etmek"
+     ],
+     "a": 1,
+     "e": "Bütçe ve kesin hesabın kabulü meclise aittir. Personeli başkan atar, teşkilatı başkan yönetir; kamulaştırma kararını encümen alır ve uygular.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 18"
+    },
+    {
+     "q": "Belediye personelini atama yetkisi kime aittir?",
+     "o": [
+      "Belediye meclisine",
+      "Belediye encümenine",
+      "Valiye",
+      "Belediye başkanına",
+      "Cumhurbaşkanına"
+     ],
+     "a": 3,
+     "e": "Atamayı başkan yapar. Birim müdürlüğü ve üstü yönetici atamaları ilk toplantıda meclisin bilgisine sunulur; bu bir onay değildir.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 49"
+    },
+    {
+     "q": "Belediye itfaiyesinin çalışma esaslarının yönetmelikle düzenleneceğini öngören hüküm hangisidir?",
+     "o": [
+      "5393 sayılı Kanun m. 52",
+      "5302 sayılı Kanun m. 9",
+      "442 sayılı Kanun m. 1",
+      "5355 sayılı Kanun m. 4",
+      "657 sayılı Kanun m. 48"
+     ],
+     "a": 0,
+     "e": "52. madde itfaiye teşkilatının çalışma, eğitim, görevde yükselme ve kıyafet esaslarını yönetmeliğe bırakır. 5302 il özel idaresini, 5355 birlikleri, 657 memurları düzenler.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 52"
+    },
+    {
+     "q": "Belediyenin görev ve sorumlulukları hangi ölçütle sınırlıdır?",
+     "o": [
+      "Gelir getirici olmak",
+      "Ülke çapında yararlı olmak",
+      "Bakanlıkça istenmiş olmak",
+      "İl sınırını aşmak",
+      "Mahallî müşterek nitelikte olmak"
+     ],
+     "a": 4,
+     "e": "14. madde görevleri \"mahallî müşterek nitelikte olmak şartıyla\" sayar; yani yerel halkın ortak ihtiyacı olmalıdır.",
+     "l": 1,
+     "k": "5393 s. Belediye Kanunu m. 14"
+    },
+    {
+     "q": "Aşağıdaki hizmetlerden hangisi 5393 sayılı Kanunun 14. maddesinde belediyenin görevleri arasında sayılmaz?",
+     "o": [
+      "İtfaiye",
+      "Şehir içi trafik",
+      "Millî savunma",
+      "Defin ve mezarlıklar",
+      "Zabıta"
+     ],
+     "a": 2,
+     "e": "Millî savunma ülke geneline yönelik bir merkezî idare görevidir. Diğerleri yerel ortak ihtiyaçtır ve maddede sayılır.",
+     "l": 1,
+     "k": "5393 s. Belediye Kanunu m. 14"
+    },
+    {
+     "q": "Mahalle ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Kamu tüzel kişiliğine sahip bir mahalli idaredir",
+      "Belediye sınırları içinde bir idari birimdir",
+      "Muhtar ve ihtiyar heyeti tarafından yönetilir",
+      "Nüfusu 500'ün altında olanı kurulamaz",
+      "Kurulmasında valinin onayı aranır"
+     ],
+     "a": 0,
+     "e": "Mahalli idareler il özel idaresi, belediye ve köydür. Mahalle belediyenin içinde bir birimdir ve tüzel kişiliği yoktur; adı benzediği için sık yanıltır.",
+     "l": 2,
+     "k": "5393 s. Belediye Kanunu m. 3, 9"
+    },
+    {
+     "q": "Belediye sınırları içinde yeni bir mahalle kurulması hangi sırayla gerçekleşir?",
+     "o": [
+      "Vali kararı, meclisin görüşü, bakan onayı",
+      "Encümen kararı, başkanın onayı",
+      "Muhtar talebi, encümen onayı",
+      "Halk oylaması, Danıştay kararı",
+      "Belediye meclisi kararı, kaymakamın görüşü, valinin onayı"
+     ],
+     "a": 4,
+     "e": "9. madde meclis kararını, kaymakamın görüşünü ve valinin onayını arar. Encümen ya da Danıştay bu süreçte yer almaz.",
+     "l": 3,
+     "k": "5393 s. Belediye Kanunu m. 9"
+    },
+    {
+     "q": "5216 sayılı Kanuna göre bir il belediyesinin büyükşehir belediyesine dönüştürülebilmesi için hangi iki koşul birlikte aranır?",
+     "o": [
+      "İl merkezi nüfusunun 500.000 olması ve valilik onayı",
+      "İl toplam nüfusunun 750.000'den fazla olması ve kanun çıkarılması",
+      "En az on ilçe bulunması ve Cumhurbaşkanı kararı",
+      "İl nüfusunun 1.000.000 olması ve halk oylaması",
+      "Belediye meclisi kararı ve bakan onayı"
+     ],
+     "a": 1,
+     "e": "4. madde nüfus ölçütünü toplam il nüfusu üzerinden 750.000'den fazla olarak koyar ve dönüşümün kanunla yapılacağını söyler.",
+     "l": 2,
+     "k": "5216 s. Büyükşehir Belediyesi Kanunu m. 4"
+    },
+    {
+     "q": "Büyükşehir belediyesinin sınırları nasıl belirlenmiştir?",
+     "o": [
+      "İl merkezinden 50 km yarıçaptır",
+      "Merkez ilçelerin sınırlarıdır",
+      "İl mülki sınırlarıdır",
+      "Belediye meclisince çizilir",
+      "Nüfus yoğunluğuna göre her yıl değişir"
+     ],
+     "a": 2,
+     "e": "2012'de yapılan değişiklikle büyükşehir belediyelerinin sınırları il mülki sınırları olmuştur. İlçe belediyelerinin sınırı da ilçenin mülki sınırıdır.",
+     "l": 2,
+     "k": "5216 s. Büyükşehir Belediyesi Kanunu m. 5"
+    },
+    {
+     "q": "Büyükşehir belediye meclisinin başkanı kimdir?",
+     "o": [
+      "Vali",
+      "En çok oy alan meclis üyesi",
+      "Genel sekreter",
+      "Büyükşehir belediye başkanı",
+      "En kalabalık ilçenin belediye başkanı"
+     ],
+     "a": 3,
+     "e": "12. madde başkanlığı büyükşehir belediye başkanına verir. İlçe belediye başkanları meclisin doğal üyesidir, başkanı değildir.",
+     "l": 1,
+     "k": "5216 s. Büyükşehir Belediyesi Kanunu m. 12"
+    },
+    {
+     "q": "Büyükşehir sınırları içindeki ilçe belediye başkanlarının büyükşehir belediye meclisindeki konumu nedir?",
+     "o": [
+      "Oy hakkı olmayan gözlemcidirler",
+      "Yalnız bütçe toplantısına katılırlar",
+      "Doğal üyedirler",
+      "Meclise üye olamazlar",
+      "Sırayla başkanlık ederler"
+     ],
+     "a": 2,
+     "e": "İlçe belediye başkanları seçime gerek olmadan görevleri gereği meclis üyesidir. Buna karşılık büyükşehir belediye başkan vekili olamazlar.",
+     "l": 2,
+     "k": "5216 s. Büyükşehir Belediyesi Kanunu m. 12, 17"
+    },
+    {
+     "q": "İl özel idaresinin organları aşağıdakilerin hangisinde doğru verilmiştir?",
+     "o": [
+      "İl genel meclisi, il encümeni, vali",
+      "İl genel meclisi, belediye başkanı, vali",
+      "İl idare kurulu, il müdürleri, vali",
+      "Köy derneği, ihtiyar meclisi, muhtar",
+      "Belediye meclisi, encümen, başkan"
+     ],
+     "a": 0,
+     "e": "5302 sayılı Kanun bu üç organı sayar. İl idare kurulu merkezî idarenin taşra birimidir ve il özel idaresinin organı değildir.",
+     "l": 1,
+     "k": "5302 s. İl Özel İdaresi Kanunu m. 3"
+    },
+    {
+     "q": "Bir il özel idaresinin davada temsil edilmesi gerekiyor. 5302 sayılı Kanuna göre idarenin başı ve temsilcisi olarak kim hareket eder?",
+     "o": [
+      "İl genel meclisi başkanı",
+      "Genel sekreter",
+      "İl belediye başkanı",
+      "Vali",
+      "İçişleri Bakanı"
+     ],
+     "a": 3,
+     "e": "Vali hem ilde Cumhurbaşkanının temsilcisi ve merkezî idarenin ajanı hem de il özel idaresinin başıdır. Bu çift nitelik sınavda sık sorulur.",
+     "l": 2,
+     "k": "5302 s. İl Özel İdaresi Kanunu m. 29"
+    },
+    {
+     "q": "İl özel idaresinin tüzel kişiliği nasıl sona erer?",
+     "o": [
+      "İl genel meclisi kararıyla",
+      "İlin kaldırılmasıyla",
+      "Valinin onayıyla",
+      "Belediyeyle birleşme kararıyla",
+      "Beş yılda bir kendiliğinden"
+     ],
+     "a": 1,
+     "e": "İl özel idaresi ilin kurulmasına dair kanunla kurulur, ilin kaldırılmasıyla sona erer. Kendi organlarının bunu sona erdirme yetkisi yoktur.",
+     "l": 3,
+     "k": "5302 s. İl Özel İdaresi Kanunu m. 4"
+    },
+    {
+     "q": "5355 sayılı Kanuna göre aşağıdakilerden hangisi \"mahallî idare\" sayılmaz?",
+     "o": [
+      "İl özel idaresi",
+      "Belediye",
+      "Köy",
+      "Büyükşehir belediyesi",
+      "Mahalle"
+     ],
+     "a": 4,
+     "e": "Kanun mahallî idareyi il özel idaresi, belediye ve köy olarak tanımlar; büyükşehir belediyesi de bir belediyedir. Mahalle bu tanımda yoktur.",
+     "l": 2,
+     "k": "5355 s. Mahalli İdare Birlikleri Kanunu m. 3"
+    },
+    {
+     "q": "Mahallî idare birliği hangi izinle tüzel kişilik kazanır?",
+     "o": [
+      "Valinin izniyle",
+      "Cumhurbaşkanının izniyle",
+      "Danıştayın onayıyla",
+      "Türkiye Belediyeler Birliğinin kararıyla",
+      "Sayıştayın görüşüyle"
+     ],
+     "a": 1,
+     "e": "Birlik, tüzüğü kesinleştikten sonra Cumhurbaşkanının izniyle kurulur. Kurulmuş birliğe sonradan üye olmak için bu izin aranmaz.",
+     "l": 2,
+     "k": "5355 s. Mahalli İdare Birlikleri Kanunu m. 4"
+    },
+    {
+     "q": "Merkezî idarenin, kanunla belirlenen sınırlar içinde mahallî idareler üzerinde kullandığı denetim yetkisine ne ad verilir?",
+     "o": [
+      "Hiyerarşi",
+      "Yetki genişliği",
+      "Yargısal denetim",
+      "İdari vesayet",
+      "Siyasi denetim"
+     ],
+     "a": 3,
+     "e": "Vesayet, ayrı tüzel kişiler arasında ve kanunla tanınan istisnai bir yetkidir. Hiyerarşi aynı tüzel kişilik içindeki ast üst ilişkisidir; yetki genişliği ise taşra teşkilatının merkez adına karar almasıdır.",
+     "l": 2,
+     "k": "Anayasa m. 127"
+    },
+    {
+     "q": "Belediye başkanı ile ilgili ifadeler:\nI. Görevi süresince siyasi partilerin yönetim organlarında görev alamaz.\nII. Belediye meclisinin başkanlığını yapar.\nIII. Profesyonel spor kulüplerinin başkanlığını yapabilir.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "I ve II doğrudur. III yanlıştır: 37. madde profesyonel spor kulüplerinin başkanlığını ve yönetiminde bulunmayı yasaklar.",
+     "l": 3,
+     "k": "5393 s. Belediye Kanunu m. 37, 38"
+    },
+    {
+     "q": "Belediyelerin denetimi ile ilgili ifadeler:\nI. İç ve dış denetim yapılır.\nII. Denetim yalnız mali işlemleri kapsar.\nIII. Mali işlemler dışındaki idari işlemleri İçişleri Bakanlığı da denetler.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "I ve III doğrudur. II yanlıştır çünkü denetim hukuka uygunluk, mali ve performans denetiminin üçünü de kapsar.",
+     "l": 3,
+     "k": "5393 s. Belediye Kanunu m. 55"
+    },
+    {
+     "q": "Bir köy ile ilçe belediyesi arasında su hattı yapımı için ortak bir kamu tüzel kişisi kurulmak isteniyor. Bu ihtiyaca uygun hukuki yapı hangisidir?",
+     "o": [
+      "Büyükşehir belediyesi",
+      "İl özel idaresi",
+      "Mahallî idare birliği",
+      "Mahalle birliği",
+      "İl idare kurulu"
+     ],
+     "a": 2,
+     "e": "Birden çok mahallî idarenin bazı hizmetleri birlikte görmek için kurduğu kamu tüzel kişisi birliktir. Köy ve belediye birer mahallî idare olduğundan üye olabilir.",
+     "l": 3,
+     "k": "5355 s. Mahalli İdare Birlikleri Kanunu m. 3"
+    }
+   ]
+  },
+  {
+   "id": "itf_itfaiye_mevzuati",
+   "title": "İtfaiye Teşkilatı ve Yangın Güvenliği Mevzuatı",
+   "minutes": 9,
+   "kaynak": "Belediye İtfaiye Yönetmeliği; Binaların Yangından Korunması Hakkında Yönetmelik; 5393 s. Kanun m. 52",
+   "summary": [
+    [
+     "Yönetmeliğin yeri",
+     "Belediye itfaiye teşkilatının kuruluşu, görevleri, personelin nitelikleri, eğitimi ve kıyafeti Belediye İtfaiye Yönetmeliğinde düzenlenir. Yönetmeliğin kanuni dayanağı 5393 sayılı Belediye Kanununun 52. maddesidir. Birim, belediye meclisi kararıyla norm kadro esaslarına uygun kurulur (m. 5)."
+    ],
+    [
+     "Teşkilatın görevleri",
+     "Görev yalnız yangın söndürmek değildir. Teknik kurtarma, ilk yardım, su üstü ve su altı arama kurtarma, su baskını, afetler, baca temizliği ve denetimi, iş yeri ve sanayi kuruluşlarının yangın önlemleri yönünden denetimi ile halk eğitimi de görevler arasındadır (m. 6)."
+    ],
+    [
+     "Çalışma düzeni",
+     "Hizmet günün 24 saati kesintisiz sürer. Kesintisiz çalışmada 24 saat iş, 48 saat istirahat esastır; ihtiyaca göre 12/24 veya 12/12 düzeni uygulanabilir. İtfaiye hizmetinin gereği yerine getirilmeden iş bırakılamaz (m. 7)."
+    ],
+    [
+     "Unvanlar",
+     "Kadrolar itfaiye daire başkanı, itfaiye müdürü, itfaiye şube müdürü, itfaiye amiri, itfaiye çavuşu ve itfaiye eridir (m. 8). İtfaiye eri yangın söndürme, araç kullanma, arama kurtarma, bakım, haberleşme, denetim ve eğitim işlerini yapar (m. 13)."
+    ],
+    [
+     "İtfaiye eri olma şartları",
+     "657 sayılı Kanunun 48. maddesindeki genel şartlar, en az lise mezuniyeti, erkeklerde 1,67 ve kadınlarda 1,60 metre boy, boy ile kilo dengesinde en fazla 10 kg fark, 30 yaşını doldurmamış olmak, geçerli KPSS puanı ve uygun sürücü belgesi aranır (m. 15/A)."
+    ],
+    [
+     "Sınav ve puanlama",
+     "Yazılı veya sözlü bölümde Anayasa, inkılap tarihi, 657 sayılı Kanun ve mahalli idareler mevzuatı 25'er puandır. Sınav puanının yüzde 40'ı bu bölümden, yüzde 60'ı uygulamalı bölümden gelir ve en az 60 gerekir (m. 15/D, 15/F)."
+    ],
+    [
+     "Yangın sınıfları",
+     "A sınıfı katı, B sınıfı yanıcı sıvı, C sınıfı yanıcı gaz, D sınıfı yanabilen hafif metal yangınlarıdır. Söndürücünün türü bu sınıfa göre seçilir: suyla söndürme yalnız A sınıfı için uygundur, D sınıfında kuru metal tozu kullanılır."
+    ],
+    [
+     "Taşınabilir söndürücüler",
+     "Her bağımsız bölüm için düşük tehlikede her 500, orta ve yüksek tehlikede her 250 metrekareye bir adet 6 kilogramlık kuru kimyevi tozlu veya eş değeri söndürücü bulundurulur. En yakın cihaza ulaşma mesafesi en fazla 25 metredir (BYKHY m. 99)."
+    ],
+    [
+     "Acil durum ekipleri",
+     "Yapı yüksekliği 30,50 metreyi geçen konutlarda, 50 kişiden fazla insan bulunan konut dışı yapılarda ve belirli büyüklükteki sitelerde söndürme, kurtarma, koruma ve ilk yardım ekipleri kurulur (BYKHY m. 126). Ekipler ve bina yönetimi yılda en az bir tatbikat yapar (m. 129)."
+    ],
+    [
+     "Görevde yükselme",
+     "İtfaiye çavuşu, amiri ve şube müdürlüğü kadrolarına atanmak için öğrenim ve hizmet süresi şartı ile görevde yükselme sınavında başarı aranır (m. 19). Daire başkanı ve itfaiye müdürü kadroları bu sınavın dışındadır."
+    ]
+   ],
+   "mustKnow": [
+    "Belediye itfaiyesinin kanuni dayanağı 5393 sayılı Kanun m. 52'dir.",
+    "İtfaiye birimi belediye meclisi kararıyla kurulur (m. 5).",
+    "Kesintisiz çalışmada esas düzen 24 saat iş, 48 saat istirahattir (m. 7).",
+    "İtfaiye eri için boy şartı erkeklerde en az 1,67 m, kadınlarda en az 1,60 m'dir (m. 15/A).",
+    "İtfaiye eri adayı sınav tarihinde 30 yaşını doldurmamış olmalıdır (m. 15/A).",
+    "Yazılı veya sözlü bölümün etkisi yüzde 40, uygulamalı bölümün etkisi yüzde 60'tır (m. 15/F).",
+    "Sınavda başarılı sayılmak için en az 60 puan gerekir (m. 15/F).",
+    "İtfaiye personeli yılda bir kez sağlık taramasından geçirilir (m. 40).",
+    "A katı, B sıvı, C gaz, D metal yangınıdır.",
+    "En yakın yangın söndürücüye ulaşma mesafesi en fazla 25 metredir (BYKHY m. 99).",
+    "Söndürme ve kurtarma ekipleri en az 3'er, koruma ve ilk yardım ekipleri en az 2'şer kişiliktir (BYKHY m. 126).",
+    "Tahliye ve yangın tatbikatı yılda en az bir kez yapılır (BYKHY m. 129)."
+   ],
+   "haps": [
+    {
+     "f": "İtfaiye eri sınavında puanın ağırlıkları nedir?",
+     "b": "Yazılı veya sözlü yüzde 40, uygulamalı yüzde 60; en az 60 puan (m. 15/F).",
+     "hot": true
+    },
+    {
+     "f": "Yangın sınıfları nelerdir?",
+     "b": "A katı, B sıvı, C gaz, D hafif metal (BYKHY).",
+     "hot": true
+    },
+    {
+     "f": "İtfaiye unvanları üstten alta nasıl sıralanır?",
+     "b": "Daire başkanı, müdür, şube müdürü, amir, çavuş, er (m. 8)."
+    },
+    {
+     "f": "Kesintisiz çalışmada vardiya düzeni?",
+     "b": "24 saat iş, 48 saat istirahat (m. 7)."
+    },
+    {
+     "f": "İtfaiye eri için boy şartı?",
+     "b": "Erkek 1,67 m, kadın 1,60 m (m. 15/A)."
+    },
+    {
+     "f": "Söndürücüye en fazla ulaşma mesafesi?",
+     "b": "25 metre (BYKHY m. 99)."
+    },
+    {
+     "f": "Elektrikli cihaz yangınında ilk iş?",
+     "b": "Güvenliyse enerjiyi kesmek; enerji altında su kullanılmaz."
+    },
+    {
+     "f": "Yangın ihbar numarası?",
+     "b": "112 Acil Çağrı Merkezi."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Belediye itfaiye biriminin kurulması hangi organın kararıyla olur?",
+     "o": [
+      "Belediye encümeni",
+      "Vali",
+      "Belediye meclisi",
+      "İçişleri Bakanlığı",
+      "İtfaiye müdürü"
+     ],
+     "a": 2,
+     "e": "Birim, norm kadro esaslarına uygun olarak belediye meclisi kararıyla kurulur. Teşkilat kurmak karar organının işidir; encümen ya da valiye bırakılmamıştır.",
+     "l": 1,
+     "k": "Belediye İtfaiye Yönetmeliği m. 5"
+    },
+    {
+     "q": "Belediye itfaiyesinin çalışma, eğitim ve kıyafet esaslarının yönetmelikle düzenlenmesini öngören kanun hangisidir?",
+     "o": [
+      "5393 sayılı Belediye Kanunu",
+      "657 sayılı Devlet Memurları Kanunu",
+      "5902 sayılı Kanun",
+      "7126 sayılı Sivil Savunma Kanunu",
+      "442 sayılı Köy Kanunu"
+     ],
+     "a": 0,
+     "e": "Belediye Kanununun 52. maddesi yönetmeliğin dayanağıdır. 5902 ve 7126 afet ve sivil savunma alanını, 657 genel memurluk rejimini düzenler.",
+     "l": 2,
+     "k": "5393 s. Kanun m. 52"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi belediye itfaiyesinin görevleri arasında yer almaz?",
+     "o": [
+      "Su altında arama kurtarma yapmak",
+      "Bacaları yangın önlemleri yönünden denetlemek",
+      "Halkı yangın konusunda eğitmek",
+      "Suç soruşturması yürütmek",
+      "Su baskınlarına müdahale etmek"
+     ],
+     "a": 3,
+     "e": "Soruşturmayı Cumhuriyet savcısı ve emrindeki adli kolluk yürütür. Diğer dört iş 6. maddede itfaiyenin görevi olarak yazılıdır.",
+     "l": 1,
+     "k": "Belediye İtfaiye Yönetmeliği m. 6"
+    },
+    {
+     "q": "İtfaiyenin belediye sınırları dışındaki olaylarla ilgisi nasıldır?",
+     "o": [
+      "Sınır dışına hiçbir durumda çıkamaz",
+      "Belediye sınırları dışındaki olaylara müdahale de görevleri arasındadır",
+      "Yalnız orman yangınında çıkabilir",
+      "Yalnız Cumhurbaşkanı kararıyla çıkabilir",
+      "Yalnız ücret karşılığında çıkabilir"
+     ],
+     "a": 1,
+     "e": "6. madde, belediye sınırları dışındaki olaylara müdahale etmeyi açıkça görev sayar. Orman yangınlarına katılma ayrı bir bentte, talep şartıyla düzenlenir.",
+     "l": 2,
+     "k": "Belediye İtfaiye Yönetmeliği m. 6"
+    },
+    {
+     "q": "Orman yangınlarını söndürme çalışmalarına itfaiyenin katılması hangi koşula bağlanmıştır?",
+     "o": [
+      "Belediye meclisinin üçte iki kararına",
+      "Yangının beş günü aşmasına",
+      "Yangının belediye sınırında olmasına",
+      "Ücretin önceden ödenmesine",
+      "Talep edilmesine"
+     ],
+     "a": 4,
+     "e": "Yönetmelik \"talep edilmesi hâlinde\" der. Orman yangınlarında asıl sorumluluk orman idaresinindir; itfaiye destek verir.",
+     "l": 2,
+     "k": "Belediye İtfaiye Yönetmeliği m. 6"
+    },
+    {
+     "q": "24 saat kesintisiz hizmetin gerektirdiği çalışmada esas alınan düzen hangisidir?",
+     "o": [
+      "8 saat iş, 16 saat istirahat",
+      "24 saat iş, 48 saat istirahat",
+      "12 saat iş, 48 saat istirahat",
+      "24 saat iş, 24 saat istirahat",
+      "48 saat iş, 24 saat istirahat"
+     ],
+     "a": 1,
+     "e": "Esas düzen 24/48'dir. İhtiyaca göre 12 saat iş, 24 saat istirahat veya 12 saat iş, 12 saat istirahat da uygulanabilir.",
+     "l": 1,
+     "k": "Belediye İtfaiye Yönetmeliği m. 7"
+    },
+    {
+     "q": "Vardiyası sona eren bir itfaiye eri, süren bir yangında çalışmaktadır. Yönetmeliğe göre doğru davranış hangisidir?",
+     "o": [
+      "Süre dolduğu için hemen ayrılır",
+      "Yalnız ücret ödenirse devam eder",
+      "Yazılı emir gelene kadar bekler",
+      "Hizmetin gereği tamamlanmadan işi bırakmaz",
+      "Kendi yerine gönüllü bularak ayrılır"
+     ],
+     "a": 3,
+     "e": "7. madde, yürütülmekte olan itfaiye hizmetinin gereği yerine getirilmeden işin bırakılamayacağını söyler. Mesai saati bu durumda ölçü değildir.",
+     "l": 2,
+     "k": "Belediye İtfaiye Yönetmeliği m. 7"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi itfaiye teşkilatının kadro unvanlarından biri değildir?",
+     "o": [
+      "İtfaiye komiseri",
+      "İtfaiye amiri",
+      "İtfaiye çavuşu",
+      "İtfaiye eri",
+      "İtfaiye şube müdürü"
+     ],
+     "a": 0,
+     "e": "Komiser, emniyet teşkilatının rütbesidir. İtfaiye unvanları daire başkanı, müdür, şube müdürü, amir, çavuş ve erdir.",
+     "l": 1,
+     "k": "Belediye İtfaiye Yönetmeliği m. 8"
+    },
+    {
+     "q": "İtfaiye unvanları en üstten en alta hangi sıradadır?",
+     "o": [
+      "Müdür, daire başkanı, amir, şube müdürü, er, çavuş",
+      "Daire başkanı, şube müdürü, müdür, çavuş, amir, er",
+      "Müdür, amir, daire başkanı, çavuş, şube müdürü, er",
+      "Amir, daire başkanı, müdür, şube müdürü, çavuş, er",
+      "Daire başkanı, müdür, şube müdürü, amir, çavuş, er"
+     ],
+     "a": 4,
+     "e": "8. madde kadroları bu sırayla sayar. Amir ile çavuşun yeri en çok karıştırılan kısımdır: çavuş, amirin altındadır.",
+     "l": 2,
+     "k": "Belediye İtfaiye Yönetmeliği m. 8"
+    },
+    {
+     "q": "İtfaiye eri alımında erkek adaylar için aranan en az boy kaç metredir?",
+     "o": [
+      "1,60",
+      "1,65",
+      "1,67",
+      "1,70",
+      "1,72"
+     ],
+     "a": 2,
+     "e": "Erkek adayda sınır 1,67 metredir; kadın adayda ise 1,60 metredir. Ölçüm çıplak ayakla yapılır.",
+     "l": 1,
+     "k": "Belediye İtfaiye Yönetmeliği m. 15/A"
+    },
+    {
+     "q": "Boyu 1,75 metre olan bir itfaiye eri adayının kilosu hangi aralıkta olmalıdır?",
+     "o": [
+      "65 ile 85 kg",
+      "60 ile 80 kg",
+      "70 ile 90 kg",
+      "75 ile 95 kg",
+      "55 ile 75 kg"
+     ],
+     "a": 0,
+     "e": "Boyun 1 metreden fazla olan kısmı 75 santimetredir. Kilo ile bu sayı arasında en fazla 10 fark olabilir: 75 - 10 = 65 ve 75 + 10 = 85.",
+     "l": 2,
+     "k": "Belediye İtfaiye Yönetmeliği m. 15/A"
+    },
+    {
+     "q": "Boyu 1,68 metre, kilosu 80 kg olan bir erkek aday için hangisi doğrudur?",
+     "o": [
+      "Her iki şartı da sağlar",
+      "Boy şartını sağlamaz",
+      "İki şartı da sağlamaz",
+      "Yalnız KPSS puanı yüksekse kabul edilir",
+      "Boy şartını sağlar, kilo şartını sağlamaz"
+     ],
+     "a": 4,
+     "e": "Boy 1,67'nin üstündedir. Kilo için üst sınır 68 + 10 = 78 kg'dır; 80 kg bu sınırı aşar. KPSS puanı fiziki şartın yerini tutmaz.",
+     "l": 3,
+     "k": "Belediye İtfaiye Yönetmeliği m. 15/A"
+    },
+    {
+     "q": "İtfaiye eri alımında yaş şartı nasıldır?",
+     "o": [
+      "Başvuruda 35 yaşından gün almamış olmak",
+      "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+      "18 ile 27 yaş arasında olmak",
+      "Atamada 40 yaşını doldurmamış olmak",
+      "Yaş şartı aranmaz"
+     ],
+     "a": 1,
+     "e": "Kural 30 yaşını doldurmamış olmaktır. 35 yaş, naklen atama ile ilgili 18. maddede geçer ve bu yüzden çeldirici olarak kullanılır.",
+     "l": 2,
+     "k": "Belediye İtfaiye Yönetmeliği m. 15/A"
+    },
+    {
+     "q": "İtfaiye eri olmak için en az hangi öğrenim düzeyi aranır?",
+     "o": [
+      "İlkokul",
+      "Ortaokul",
+      "Lise veya dengi okul",
+      "Ön lisans",
+      "Lisans"
+     ],
+     "a": 2,
+     "e": "En az lise veya dengi okul mezuniyeti gerekir. Ön lisans ve lisans, görevde yükselmede hizmet süresini kısaltır ama erlik için şart değildir.",
+     "l": 1,
+     "k": "Belediye İtfaiye Yönetmeliği m. 15/A"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi itfaiye eri alımında aranan sağlık koşuluyla doğrudan ilgilidir?",
+     "o": [
+      "Gözlük kullanmamak",
+      "Sol elini kullanmamak",
+      "Kan grubunun belirli olması",
+      "Yükseklik ve kapalı alan fobisi bulunmaması",
+      "Daha önce ameliyat geçirmemiş olmak"
+     ],
+     "a": 3,
+     "e": "Yönetmelik kapalı mekân, dar alan ve yükseklik gibi fobilerin bulunmamasını açıkça arar. Diğer seçenekler metinde yer almaz.",
+     "l": 2,
+     "k": "Belediye İtfaiye Yönetmeliği m. 15/A"
+    },
+    {
+     "q": "İtfaiye eri sınavının yazılı veya sözlü bölümünde aşağıdaki konulardan hangisi yer almaz?",
+     "o": [
+      "Anayasa",
+      "657 sayılı Devlet Memurları Kanunu",
+      "Yabancı dil",
+      "Mahalli idarelerle ilgili temel mevzuat",
+      "Atatürk ilkeleri ve inkılap tarihi"
+     ],
+     "a": 2,
+     "e": "15/D dört konu sayar ve yabancı dil bunların arasında değildir. Bu dört konunun her biri 25 puandır.",
+     "l": 1,
+     "k": "Belediye İtfaiye Yönetmeliği m. 15/D, 15/F"
+    },
+    {
+     "q": "Yazılı bölümden 80, uygulamalı bölümden 70 alan bir adayın sınav puanı kaçtır?",
+     "o": [
+      "74",
+      "72",
+      "75",
+      "76",
+      "78"
+     ],
+     "a": 0,
+     "e": "80 × 0,40 = 32 ve 70 × 0,60 = 42; toplam 74'tür. 75, iki puanın düz ortalamasıdır ve ağırlık unutulduğunda çıkar.",
+     "l": 2,
+     "k": "Belediye İtfaiye Yönetmeliği m. 15/F"
+    },
+    {
+     "q": "Yazılı bölümden 90 alan bir aday, sınavda başarılı sayılmak için uygulamalı bölümden en az kaç almalıdır?",
+     "o": [
+      "30",
+      "35",
+      "45",
+      "40",
+      "60"
+     ],
+     "a": 3,
+     "e": "90 × 0,40 = 36 puan gelir. 60 için 24 puan daha gerekir: 24 / 0,60 = 40. Hesap, yalnız toplamda aranan 60 puan koşuluna göredir.",
+     "l": 3,
+     "k": "Belediye İtfaiye Yönetmeliği m. 15/F"
+    },
+    {
+     "q": "Sınav puanı 78, KPSS puanı 72 olan adayın atanmaya esas puanı kaçtır?",
+     "o": [
+      "72",
+      "75",
+      "74,4",
+      "75,6",
+      "78"
+     ],
+     "a": 1,
+     "e": "Atamaya esas puan, sınav puanı ile KPSS puanının aritmetik ortalamasıdır: (78 + 72) / 2 = 75. Yüzde 40 ve 60 ağırlıkları yalnız sınavın iki bölümü arasında uygulanır.",
+     "l": 3,
+     "k": "Belediye İtfaiye Yönetmeliği m. 15/F"
+    },
+    {
+     "q": "6 itfaiye eri kadrosu için ilan veren bir belediye sınava en fazla kaç aday çağırır?",
+     "o": [
+      "12",
+      "18",
+      "24",
+      "60",
+      "30"
+     ],
+     "a": 4,
+     "e": "Atama yapılacak kadro sayısının beş katı kadar aday çağrılır: 6 × 5 = 30. Sıralama KPSS puanına göre yapılır.",
+     "l": 2,
+     "k": "Belediye İtfaiye Yönetmeliği m. 15/C"
+    },
+    {
+     "q": "Sınav sonucuna itiraz süresi kaç gündür?",
+     "o": [
+      "3",
+      "7",
+      "5",
+      "10",
+      "15"
+     ],
+     "a": 1,
+     "e": "Aday, sonuçların ilanından itibaren yedi gün içinde yazılı olarak itiraz edebilir.",
+     "l": 2,
+     "k": "Belediye İtfaiye Yönetmeliği m. 15/G"
+    },
+    {
+     "q": "İtfaiye eri olarak görev yapan birinin itfaiye çavuşluğuna atanabilmesi için hangisi zorunludur?",
+     "o": [
+      "Belediye meclisi üyesi olmak",
+      "40 yaşını doldurmuş olmak",
+      "Lisans mezunu olmak",
+      "Görevde yükselme sınavında başarılı olmak",
+      "Valinin yazılı önerisi"
+     ],
+     "a": 3,
+     "e": "Çavuşluk için en az lise mezuniyeti, öğrenime göre değişen hizmet süresi ve görevde yükselme sınavında başarı aranır. Lisans şart değil, süreyi kısaltan bir özelliktir.",
+     "l": 2,
+     "k": "Belediye İtfaiye Yönetmeliği m. 19"
+    },
+    {
+     "q": "Lise mezunu bir itfaiye erinin çavuşluk için en az kaç yıl itfaiye eri olarak çalışmış olması gerekir?",
+     "o": [
+      "4",
+      "2",
+      "3",
+      "5",
+      "6"
+     ],
+     "a": 0,
+     "e": "Dört yıllık yükseköğrenim mezunları için iki, iki yıllık mezunlar için üç, lise mezunları için dört yıldır.",
+     "l": 3,
+     "k": "Belediye İtfaiye Yönetmeliği m. 19"
+    },
+    {
+     "q": "İtfaiye personeli hangi sıklıkta sağlık taramasından geçirilir?",
+     "o": [
+      "Altı ayda bir",
+      "İki yılda bir",
+      "Üç yılda bir",
+      "Yalnız işe girişte",
+      "Yılda bir kez"
+     ],
+     "a": 4,
+     "e": "40. madde yılda bir kez sağlık taraması öngörür. Duman, ısı ve ağır fiziksel yük nedeniyle düzenli izlem gerekir.",
+     "l": 1,
+     "k": "Belediye İtfaiye Yönetmeliği m. 40"
+    },
+    {
+     "q": "Ahşap, kâğıt ve kumaş gibi katı maddelerin yanması hangi yangın sınıfına girer?",
+     "o": [
+      "B sınıfı",
+      "C sınıfı",
+      "A sınıfı",
+      "D sınıfı",
+      "Hiçbirine"
+     ],
+     "a": 2,
+     "e": "A sınıfı katı madde yangınlarıdır ve kor oluşturarak yanar. B sıvı, C gaz, D metal yangınlarıdır.",
+     "l": 1,
+     "k": "Binaların Yangından Korunması Hakkında Yönetmelik yangın türleri"
+    },
+    {
+     "q": "Benzin dökülmesi sonucu başlayan bir yangın hangi sınıftandır ve su neden uygun değildir?",
+     "o": [
+      "B sınıfı; benzin suyun üstünde yayılıp yangını büyütebilir",
+      "A sınıfı; su benzini dondurur",
+      "C sınıfı; su gaza dönüşür",
+      "D sınıfı; su metali eritir",
+      "B sınıfı; su benzini tamamen çözer"
+     ],
+     "a": 0,
+     "e": "Benzin yanıcı sıvıdır. Yoğunluğu sudan düşük olduğundan su yüzeyinde yüzer ve alevi taşır. Köpük, kuru kimyevi toz veya karbondioksit tercih edilir.",
+     "l": 2,
+     "k": "Binaların Yangından Korunması Hakkında Yönetmelik m. 99"
+    },
+    {
+     "q": "Magnezyum tozunun yandığı bir atölyede hangi söndürücü kullanılmalıdır?",
+     "o": [
+      "Sulu",
+      "Karbondioksitli",
+      "Köpüklü",
+      "ABC tozlu",
+      "Kuru metal tozlu"
+     ],
+     "a": 4,
+     "e": "Hafif metal yangınları D sınıfıdır ve kuru metal tozu gerekir. Su, yanan metalle tepkimeye girip hidrojen açığa çıkarabilir.",
+     "l": 2,
+     "k": "Binaların Yangından Korunması Hakkında Yönetmelik m. 99"
+    },
+    {
+     "q": "LPG tüpünde kaçak nedeniyle oluşan alev hangi yangın sınıfına girer ve öncelikli işlem nedir?",
+     "o": [
+      "B sınıfı; üzerine su dökmek",
+      "C sınıfı; güvenliyse gaz akışını kesmek",
+      "A sınıfı; kumla örtmek",
+      "D sınıfı; metal tozu atmak",
+      "C sınıfı; alevi söndürüp gazı açık bırakmak"
+     ],
+     "a": 1,
+     "e": "Yanan şey gazdır. Akış kesilmeden alev söndürülürse gaz ortamda birikir ve patlama tehlikesi doğar. Bu nedenle önce kaynak kapatılır.",
+     "l": 3,
+     "k": "Binaların Yangından Korunması Hakkında Yönetmelik yangın türleri"
+    },
+    {
+     "q": "Taşınabilir söndürme cihazlarına ulaşma mesafesi en fazla kaç metre olabilir?",
+     "o": [
+      "10",
+      "15",
+      "25",
+      "30",
+      "50"
+     ],
+     "a": 2,
+     "e": "Cihazlar, en yakın olana en fazla 25 metrede ulaşılacak biçimde yerleştirilir. 50 metre gibi uzaklıklar, başlangıç yangınında kaybedilen süreyi artırır.",
+     "l": 2,
+     "k": "Binaların Yangından Korunması Hakkında Yönetmelik m. 99"
+    },
+    {
+     "q": "Orta tehlike sınıfındaki 1.000 metrekarelik bir alan için en az kaç adet 6 kg'lık söndürücü gerekir?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "8"
+     ],
+     "a": 3,
+     "e": "Orta ve yüksek tehlikede her 250 metrekare için bir adet gerekir: 1.000 / 250 = 4. Düşük tehlikede ölçü 500 metrekare olduğu için sonuç 2 olurdu.",
+     "l": 3,
+     "k": "Binaların Yangından Korunması Hakkında Yönetmelik m. 99"
+    },
+    {
+     "q": "Düşük tehlike sınıfındaki 1.500 metrekarelik bir ofis katında en az kaç adet 6 kg'lık söndürücü bulundurulur?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6"
+     ],
+     "a": 2,
+     "e": "Düşük tehlikede her 500 metrekare için bir adet gerekir: 1.500 / 500 = 3. 6 sonucu, orta tehlike ölçüsü yanlışlıkla kullanıldığında çıkar.",
+     "l": 2,
+     "k": "Binaların Yangından Korunması Hakkında Yönetmelik m. 99"
+    },
+    {
+     "q": "Yangın söndürme ekibi en az kaç kişiden oluşur?",
+     "o": [
+      "3",
+      "1",
+      "2",
+      "5",
+      "10"
+     ],
+     "a": 0,
+     "e": "Söndürme ve kurtarma ekipleri en az üçer, koruma ve ilk yardım ekipleri en az ikişer kişidir.",
+     "l": 2,
+     "k": "Binaların Yangından Korunması Hakkında Yönetmelik m. 126"
+    },
+    {
+     "q": "Binada kurulan acil durum ekipleri aşağıdakilerin hangisinde tam ve doğru verilmiştir?",
+     "o": [
+      "Söndürme, güvenlik, temizlik, taşıma",
+      "Kurtarma, haberleşme, ulaşım, yemek",
+      "İlk yardım, trafik, zabıta, söndürme",
+      "Söndürme, kurtarma, koruma, ilk yardım",
+      "Koruma, soruşturma, arama, söndürme"
+     ],
+     "a": 3,
+     "e": "126. madde bu dört ekibi sayar. Trafik, zabıta ve soruşturma kamu görevlilerinin işidir, bina ekiplerinin değil.",
+     "l": 2,
+     "k": "Binaların Yangından Korunması Hakkında Yönetmelik m. 126"
+    },
+    {
+     "q": "Yangından kurtarılan eşyayı ve evrakı muhafaza altına alan, panik ve kargaşayı önleyen ekip hangisidir?",
+     "o": [
+      "Söndürme ekibi",
+      "Koruma ekibi",
+      "Kurtarma ekibi",
+      "İlk yardım ekibi",
+      "Teknik onarım ekibi"
+     ],
+     "a": 1,
+     "e": "Kurtarma ekibi canı ve malı çıkarır; koruma ekibi çıkarılanı güvenceye alır ve kargaşayı önler. Bu iki görev sık karıştırılır.",
+     "l": 3,
+     "k": "Binaların Yangından Korunması Hakkında Yönetmelik m. 127"
+    },
+    {
+     "q": "Acil durum ekipleri olan bir binada tahliye ve yangın tatbikatı en az hangi sıklıkta yapılır?",
+     "o": [
+      "Her ay",
+      "Altı ayda bir",
+      "İki yılda bir",
+      "Beş yılda bir",
+      "Yılda bir kez"
+     ],
+     "a": 4,
+     "e": "129. madde yılda en az bir kez söndürme ve tahliye tatbikatı yapılmasını ister. Daha sık yapmak serbesttir.",
+     "l": 1,
+     "k": "Binaların Yangından Korunması Hakkında Yönetmelik m. 129"
+    },
+    {
+     "q": "Enerjisi kesilmemiş bir elektrik panosunda yangın çıktığını gören kişi için en doğru davranış hangisidir?",
+     "o": [
+      "Panoya kovayla su dökmek",
+      "Güvenliyse enerjiyi kesmek, su kullanmamak ve 112'yi aramak",
+      "Panonun kapağını elle açmak",
+      "Islak bezle panoyu örtmek",
+      "Yangının kendiliğinden sönmesini beklemek"
+     ],
+     "a": 1,
+     "e": "Su elektriği ilettiği için çarpılma tehlikesi doğar. Enerji kesilir; karbondioksit gibi iletken olmayan söndürücü tercih edilir.",
+     "l": 1,
+     "k": "Yangın güvenliği genel ilkeleri; Binaların Yangından Korunması Hakkında Yönetmelik m. 99"
+    },
+    {
+     "q": "Yanma olayının gerçekleşmesi için birlikte bulunması gereken üç öge hangisidir?",
+     "o": [
+      "Yanıcı madde, azot, ışık",
+      "Su, oksijen, ısı",
+      "Duman, ısı, basınç",
+      "Yanıcı madde, oksijen, ısı",
+      "Yanıcı madde, karbondioksit, ısı"
+     ],
+     "a": 3,
+     "e": "Bu üçlüye yangın üçgeni denir. Söndürme, ögelerden en az birinin ortadan kaldırılmasıdır. Azot ve karbondioksit yanmayı desteklemez.",
+     "l": 1,
+     "k": "Yangın bilgisi temel ilkeleri"
+    },
+    {
+     "q": "Karbondioksitli söndürücünün alevi söndürmesindeki temel etki hangisidir?",
+     "o": [
+      "Oksijeni uzaklaştırarak boğma",
+      "Yanıcı maddeyi yok etme",
+      "Isıyı artırma",
+      "Yanıcıyı suyla seyreltme",
+      "Dumanı emme"
+     ],
+     "a": 0,
+     "e": "Karbondioksit havadan ağırdır ve alevin çevresindeki oksijen oranını düşürür. Kapalı alanda kullanan kişi için de boğulma tehlikesi oluşturabilir.",
+     "l": 2,
+     "k": "Yangın bilgisi temel ilkeleri"
+    },
+    {
+     "q": "İtfaiye ile ilgili ifadeler:\nI. Baca temizliği ücret karşılığı yapılabilir.\nII. Gönüllü itfaiye personelinin eğitimine yardım edilir.\nIII. Sanayi kuruluşları yangın önlemleri yönünden denetlenemez.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "I ve II doğrudur. III yanlıştır: iş yeri, eğlence yeri, fabrika ve sanayi kuruluşlarını yangına karşı önlemler yönünden denetlemek 6. maddede görev olarak sayılır.",
+     "l": 3,
+     "k": "Belediye İtfaiye Yönetmeliği m. 6"
+    },
+    {
+     "q": "Yangın güvenliği ile ilgili ifadeler:\nI. Kapalı kapı sıcaksa açılmaz.\nII. Tahliyede asansör kullanılır.\nIII. Dumanlı ortamda yere yakın hareket edilir.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Sıcak kapı arkasında yangın olduğunu gösterir; sıcak duman yukarıda toplandığından aşağıda solunabilir hava daha fazladır. Asansör elektrik kesilince mahsur bırakabileceği için kullanılmaz.",
+     "l": 2,
+     "k": "Yangın güvenliği genel ilkeleri"
+    }
+   ]
+  }
+ ]
+}

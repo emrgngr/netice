@@ -159,6 +159,9 @@ IconData dersSimge(String id) => switch (id) {
       'kolluk' => Icons.local_police_outlined,
       'askeri' => Icons.flag_outlined,
       'mulakat' => Icons.record_voice_over_outlined,
+      'guvenlik_meslek' => Icons.security_outlined,
+      'silah' => Icons.gps_fixed_rounded,
+      'itfaiye' => Icons.local_fire_department_outlined,
       _ => Icons.menu_book_outlined,
     };
 

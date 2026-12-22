@@ -7545,6 +7545,666 @@
      "l": 1
     }
    ]
+  },
+  {
+   "id": "mis_protokol",
+   "title": "Protokol, Tören ve Bayrak Kuralları",
+   "minutes": 9,
+   "kaynak": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği (2012/3073); 2893 s. Türk Bayrağı Kanunu; Türk Bayrağı Tüzüğü",
+   "summary": [
+    [
+     "Protokol nedir?",
+     "Protokol, resmî ilişkilerde kimin nerede duracağını, kimin önce konuşacağını ve törenlerin nasıl yürüyeceğini gösteren kurallar bütünüdür. Amacı kişileri üstün tutmak değil, temsil ettikleri makama saygı göstermek ve karışıklığı önlemektir."
+    ],
+    [
+     "Kim yürütür?",
+     "Başkentteki Cumhuriyet Bayramı ve Zafer Bayramı törenlerini Dışişleri Bakanlığı Protokol Genel Müdürlüğü yürütür. Dış temsilciliklerdeki törenler de bu birimin talimatına göre yapılır (Tören Yönetmeliği m. 2, 3)."
+    ],
+    [
+     "Ulusal bayram",
+     "Ulusal bayram yalnız 29 Ekim Cumhuriyet Bayramıdır. Türkiye içinde ve dışında devlet adına yalnız bu gün tören yapılır. 28 Ekim 13.00'te 21 pare top atışıyla başlar, 29 Ekim 24.00'te biter (m. 4)."
+    ],
+    [
+     "Resmî bayramlar",
+     "23 Nisan saat 08.00'de, 19 Mayıs ve 30 Ağustos saat 07.00'de başlar; üçü de 24.00'te biter. 23 Nisan ve 19 Mayıs programlarında tören geçişine ve tebrikata yer verilmez (m. 5, 6, 7)."
+    ],
+    [
+     "Çelenk düzeni",
+     "Başkent dışında mülki idare amirliğinin çelengi anıt kaidesinin tam ortasına, belediyenin çelengi soluna konur. Bayram dışında anıta çelenk koymak isteyenler 48 saat önce mülki idare amirinden izin alır (m. 2, 4)."
+    ],
+    [
+     "Bayrak çekme",
+     "Kamu kurumlarında Türk Bayrağı sürekli çekili kalır (2893 m. 3). Bayrak çabuk çekilir, yavaş indirilir (Tüzük m. 23). Çekilirken ve indirilirken yüz bayrağa dönülerek selamlanır (2893 m. 5)."
+    ],
+    [
+     "Yarıya çekme",
+     "Türk Bayrağı 10 Kasım'da yas alameti olarak yarıya çekilir. Diğer hâlleri ve zamanı Cumhurbaşkanlığı ilan eder (2893 m. 4). Sürekli çekilmeyen yerde bayrak önce tepeye çekilir, sonra yarıya indirilir (Tüzük m. 24)."
+    ],
+    [
+     "Yabancı bayraklar",
+     "Uluslararası toplantılarda yabancı devlet bayrakları ancak Türk Bayrağı ile birlikte çekilir. Türk Bayrağı bina ön yüzüne göre sağdaki ilk direğe çekilir; yabancı bayraklar ondan büyük, direkleri ondan yüksek olamaz (Tüzük m. 16)."
+    ],
+    [
+     "Makam aracı ve oturma",
+     "Makam aracında en saygın yer genellikle sürücünün çaprazındaki sağ arka koltuktur. Toplantıda başkanın sağı ilk, solu ikinci onur yeridir. Koruma görevlisi kapıyı önce kendisi güvene alır, protokol akışını bozmaz."
+    ],
+    [
+     "Tanıştırma ve selamlaşma",
+     "Küçük büyüğe, ast üste, erkek kadına, tek kişi topluluğa tanıtılır. Resmî ortamda makam önceliklidir. El sıkışmak için eli büyük olan veya üst olan uzatır. Hitapta makam adı veya sayın sözcüğü kullanılır."
+    ]
+   ],
+   "mustKnow": [
+    "Ulusal bayram yalnız 29 Ekim'dir; 28 Ekim 13.00'te başlar (Tören Yön. m. 4).",
+    "30 Ağustos'ta Başkentte 12.00'de 21 pare top atılır (m. 7).",
+    "23 Nisan ve 19 Mayıs'ta tören geçişi ve tebrikat yoktur (m. 5, 6).",
+    "Dış temsilciliklerdeki törenler Dışişleri Bakanlığı Protokol Genel Müdürlüğünün talimatına göre yapılır (m. 2).",
+    "Bayramlar dışında anıta çelenk için 48 saat önce izin gerekir (m. 2).",
+    "Mülki amirliğin çelengi ortaya, belediyeninki soluna konur (m. 4).",
+    "Türk Bayrağı 10 Kasım'da yarıya çekilir (2893 m. 4).",
+    "Bayrak çabuk çekilir, yavaş indirilir (Tüzük m. 23).",
+    "Yabancı bayraklarla birlikte Türk Bayrağı sağdaki ilk direktedir (Tüzük m. 16).",
+    "Bayrak resmî yemin töreni dışında masaya örtü olarak serilemez (2893 m. 7).",
+    "Bayrağın boyu eninin bir buçuk katıdır (Tüzük m. 4).",
+    "Ev sahibinin sağı ilk onur yeridir."
+   ],
+   "haps": [
+    {
+     "f": "Türkiye'nin ulusal bayramı hangisidir?",
+     "b": "Yalnız 29 Ekim Cumhuriyet Bayramı (Tören Yön. m. 4).",
+     "hot": true
+    },
+    {
+     "f": "Bayrak hangi gün yarıya çekilir?",
+     "b": "10 Kasım; diğer hâlleri Cumhurbaşkanlığı ilan eder (2893 m. 4).",
+     "hot": true
+    },
+    {
+     "f": "Dış temsilcilik törenlerinde talimatı kim verir?",
+     "b": "Dışişleri Bakanlığı Protokol Genel Müdürlüğü."
+    },
+    {
+     "f": "Cumhuriyet Bayramı ne zaman başlar?",
+     "b": "28 Ekim saat 13.00, 21 pare top atışıyla."
+    },
+    {
+     "f": "Uluslararası toplantıda Türk Bayrağı nereye çekilir?",
+     "b": "Bina ön yüzüne göre sağdaki ilk direğe (Tüzük m. 16)."
+    },
+    {
+     "f": "Bayrağın en ve boy oranı nedir?",
+     "b": "Boy, enin bir buçuk katı (Tüzük m. 4)."
+    },
+    {
+     "f": "Toplantıda ilk onur yeri neresidir?",
+     "b": "Başkanın veya ev sahibinin sağı."
+    },
+    {
+     "f": "Tanıştırmada kim kime tanıtılır?",
+     "b": "Ast üste, küçük büyüğe tanıtılır."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Protokol kurallarının temel amacı hangisidir?",
+     "o": [
+      "Kişileri servetlerine göre sıralamak",
+      "Töreni uzatmak",
+      "Temsil edilen makama saygı göstermek ve düzeni sağlamak",
+      "Yabancı konukları dışarıda bırakmak",
+      "Yalnız askerî birlikleri yönetmek"
+     ],
+     "a": 2,
+     "e": "Protokolde öncelik kişiye değil temsil edilen makama verilir. Kurallar önceden belli olduğu için sıra tartışması çıkmaz.",
+     "l": 1,
+     "k": "Protokol ve nezaketin genel kuralları"
+    },
+    {
+     "q": "Başkentteki Cumhuriyet Bayramı törenlerinin programını hangi birim hazırlar ve yürütür?",
+     "o": [
+      "Dışişleri Bakanlığı Protokol Genel Müdürlüğü",
+      "Ankara Büyükşehir Belediyesi",
+      "Millî Eğitim Bakanlığı",
+      "Kültür ve Turizm Bakanlığı",
+      "Ankara İl Genel Meclisi"
+     ],
+     "a": 0,
+     "e": "Program İçişleri Bakanlığıyla koordine edilerek Dışişleri Bakanlığı Protokol Genel Müdürlüğünce yürütülür. İllerde ise mülki idare amirinin başkanlığındaki komite görevlidir.",
+     "l": 2,
+     "k": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği m. 3"
+    },
+    {
+     "q": "Bir büyükelçilikte yapılacak 29 Ekim töreni kimin talimatına göre düzenlenir?",
+     "o": [
+      "İçişleri Bakanlığının",
+      "Bulunulan ülkenin belediyesinin",
+      "Emniyet Genel Müdürlüğünün",
+      "Dışişleri Bakanlığı Protokol Genel Müdürlüğünün",
+      "Millî Savunma Bakanlığının"
+     ],
+     "a": 3,
+     "e": "2. madde dış temsilciliklerdeki tören ve kutlamaları bu birimin talimatına bağlar. Koruma görevlisi güvenlik tedbirini bu programa göre planlar.",
+     "l": 1,
+     "k": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği m. 2"
+    },
+    {
+     "q": "Türkiye'nin içinde ve dışında devlet adına yalnız hangi gün tören yapılır?",
+     "o": [
+      "23 Nisan",
+      "29 Ekim",
+      "19 Mayıs",
+      "30 Ağustos",
+      "10 Kasım"
+     ],
+     "a": 1,
+     "e": "29 Ekim ulusal bayramdır. 23 Nisan, 19 Mayıs ve 30 Ağustos resmî bayram, 10 Kasım ise anma günüdür.",
+     "l": 1,
+     "k": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği m. 4"
+    },
+    {
+     "q": "Cumhuriyet Bayramı ne zaman başlar?",
+     "o": [
+      "28 Ekim saat 08.00",
+      "29 Ekim saat 00.00",
+      "29 Ekim saat 07.00",
+      "29 Ekim saat 13.00",
+      "28 Ekim saat 13.00"
+     ],
+     "a": 4,
+     "e": "Bayram 28 Ekim 13.00'te Başkentteki 21 pare top atışıyla başlar ve 29 Ekim 24.00'te biter.",
+     "l": 2,
+     "k": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği m. 4"
+    },
+    {
+     "q": "Zafer Bayramı'nda Başkentte 21 pare top atışı saat kaçta yapılır?",
+     "o": [
+      "07.00",
+      "12.00",
+      "08.00",
+      "13.00",
+      "24.00"
+     ],
+     "a": 1,
+     "e": "30 Ağustos 07.00'de başlar, top atışı 12.00'dedir. 13.00, Cumhuriyet Bayramı'nın 28 Ekim'deki başlangıç saatidir.",
+     "l": 2,
+     "k": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği m. 7"
+    },
+    {
+     "q": "19 Mayıs'ın saat 07.00'de başlaması neye dayanır?",
+     "o": [
+      "TBMM'nin açılış saatine",
+      "Güneşin doğuş saatine",
+      "İlk top atışına",
+      "Atatürk'ün Samsun'da karaya çıktığı saate",
+      "Okulların açılış saatine"
+     ],
+     "a": 3,
+     "e": "Yönetmelik başlangıç saatini Atatürk'ün 19 Mayıs 1919'da Samsun'da karaya çıktığı saat olarak açıklar.",
+     "l": 2,
+     "k": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği m. 6"
+    },
+    {
+     "q": "Aşağıdaki bayramların hangisinin programında tören geçişine ve tebrikata yer verilmez?",
+     "o": [
+      "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı",
+      "29 Ekim Cumhuriyet Bayramı",
+      "30 Ağustos Zafer Bayramı",
+      "29 Ekim ve 30 Ağustos",
+      "Başkentteki Zafer Bayramı"
+     ],
+     "a": 0,
+     "e": "5. madde 23 Nisan'da, 6. madde 19 Mayıs'ta tören geçişi ve tebrikat olmayacağını söyler. 29 Ekim ve 30 Ağustos'ta ikisi de vardır.",
+     "l": 2,
+     "k": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği m. 5"
+    },
+    {
+     "q": "Bayramlar dışında bir anıta çelenk koymak isteyen dernek ne kadar önce izin almalıdır?",
+     "o": [
+      "12 saat",
+      "24 saat",
+      "72 saat",
+      "Bir hafta",
+      "48 saat"
+     ],
+     "a": 4,
+     "e": "İzin mülki idare amirinden alınır. İzinsiz konulan çelenkler kolluk tarafından kaldırılır.",
+     "l": 2,
+     "k": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği m. 2"
+    },
+    {
+     "q": "Bir ilde Cumhuriyet Bayramı'nda valiliğin çelengi anıtın neresine konur?",
+     "o": [
+      "Kaidenin soluna",
+      "Kaidenin sağına",
+      "Alt kaidenin tam ortasına",
+      "Anıtın arkasına",
+      "Tören alanının girişine"
+     ],
+     "a": 2,
+     "e": "Mahallin en büyük mülki idare amirliğinin çelengi ortada, belediyenin çelengi solundadır.",
+     "l": 2,
+     "k": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği m. 4"
+    },
+    {
+     "q": "Bayram bitiminde çelenkleri kim kaldırır?",
+     "o": [
+      "Çelengi koyan kurumun mensupları",
+      "Tören mangası törenle",
+      "Yalnız valilik",
+      "Anıtı yapan sanatçı",
+      "Protokol Genel Müdürlüğü"
+     ],
+     "a": 0,
+     "e": "Çelenkler tören yapılmadan, ilgili kurumun mensuplarınca kaldırılır. Kaldırılmazsa belediye görevlileri veya kolluk kaldırır.",
+     "l": 3,
+     "k": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği m. 2"
+    },
+    {
+     "q": "Sağanak nedeniyle bayram programının ertelenmesine kim karar verir?",
+     "o": [
+      "Belediye başkanı",
+      "Garnizon komutanı",
+      "Meteoroloji müdürü",
+      "Okul müdürleri",
+      "Mülki idare amiri"
+     ],
+     "a": 4,
+     "e": "Hava muhalefeti gibi zorunlu hâllerde programın en kısa sürede yapılmak üzere ertelenmesine mülki idare amiri karar verir.",
+     "l": 2,
+     "k": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği m. 2"
+    },
+    {
+     "q": "Türk Bayrağı aşağıdaki günlerin hangisinde yas alameti olarak yarıya çekilir?",
+     "o": [
+      "29 Ekim",
+      "10 Kasım",
+      "18 Mart",
+      "30 Ağustos",
+      "23 Nisan"
+     ],
+     "a": 1,
+     "e": "Kanun yalnız 10 Kasım'ı açıkça sayar. Diğer yas hâlleri ayrıca ilan edilir; 18 Mart bu nedenle doğrudan kanunda yer almaz.",
+     "l": 1,
+     "k": "2893 s. Türk Bayrağı Kanunu m. 4"
+    },
+    {
+     "q": "10 Kasım dışında bayrağın yarıya çekileceği hâlleri ve zamanı kim ilan eder?",
+     "o": [
+      "Her kurum kendisi",
+      "Belediyeler",
+      "Cumhurbaşkanlığı",
+      "Anayasa Mahkemesi",
+      "Türkiye Barolar Birliği"
+     ],
+     "a": 2,
+     "e": "Kanunun yürürlükteki metni bu yetkiyi Cumhurbaşkanlığına verir. Kurumlar kendi kararlarıyla bayrağı yarıya çekemez.",
+     "l": 2,
+     "k": "2893 s. Türk Bayrağı Kanunu m. 4"
+    },
+    {
+     "q": "Bayrağın çekilişi ve indirilişi için hangi kural geçerlidir?",
+     "o": [
+      "Yavaş çekilir, çabuk indirilir",
+      "İkisi de çabuk yapılır",
+      "İkisi de yavaş yapılır",
+      "Çabuk çekilir, yavaş indirilir",
+      "Hız rüzgâra göre seçilir"
+     ],
+     "a": 3,
+     "e": "Tüzük bayrağın çabuk çabuk çekilip yavaş yavaş indirileceğini söyler. Bu, saygıyı gösteren bir uygulamadır.",
+     "l": 2,
+     "k": "Türk Bayrağı Tüzüğü m. 23"
+    },
+    {
+     "q": "Sürekli bayrak çekilmeyen bir yerde bayrak yarıya nasıl çekilir?",
+     "o": [
+      "Doğrudan yarıya kadar çekilir",
+      "Ters çevrilerek çekilir",
+      "Önce tepeye kadar çekilir, sonra yarıya indirilir",
+      "Katlanarak bağlanır",
+      "Siyah kurdeleyle yere yakın bağlanır"
+     ],
+     "a": 2,
+     "e": "Bayrak önce tam olarak göndere ulaşır, ardından yavaşça yarıya indirilir. İndirme sırasında da aynı saygı korunur.",
+     "l": 3,
+     "k": "Türk Bayrağı Tüzüğü m. 24"
+    },
+    {
+     "q": "Uluslararası bir toplantıda bina önüne beş ülke bayrağı çekilecektir. Türk Bayrağı hangi direğe çekilir?",
+     "o": [
+      "Bina ön yüzüne göre sağdaki ilk direğe",
+      "Ortadaki direğe",
+      "Bina ön yüzüne göre soldaki ilk direğe",
+      "En arkadaki direğe",
+      "Alfabetik sıradaki yerine"
+     ],
+     "a": 0,
+     "e": "Tüzük sağdaki ilk direği gösterir. Yön, binaya karşıdan bakana göre değil bina ön yüzüne göre belirlenir; soru bu ayrıntıyla karıştırılır.",
+     "l": 3,
+     "k": "Türk Bayrağı Tüzüğü m. 16"
+    },
+    {
+     "q": "Yabancı devlet bayraklarının Türk Bayrağı ile birlikte çekilmesinde hangisi doğrudur?",
+     "o": [
+      "Yabancı bayrak daha yüksek direğe çekilir",
+      "Türk Bayrağı çekilmeden yalnız yabancı bayrak çekilebilir",
+      "Türk Bayrağı en küçük ölçüde olmalıdır",
+      "Yabancı bayrakların boyutu Türk Bayrağından büyük olamaz",
+      "Yabancı bayraklar yalnız gece çekilir"
+     ],
+     "a": 3,
+     "e": "Yabancı bayrağın ebadı daha büyük, direği daha yüksek olamaz ve yabancı bayrak bu yerlerde ancak Türk Bayrağıyla birlikte çekilir.",
+     "l": 2,
+     "k": "Türk Bayrağı Tüzüğü m. 16"
+    },
+    {
+     "q": "Eni 100 santimetre olan bir Türk Bayrağının boyu kaç santimetredir?",
+     "o": [
+      "100",
+      "150",
+      "120",
+      "175",
+      "200"
+     ],
+     "a": 1,
+     "e": "Bayrağın boyu eninin bir buçuk katıdır: 100 × 1,5 = 150.",
+     "l": 1,
+     "k": "Türk Bayrağı Tüzüğü m. 4"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Türk Bayrağı Kanununa uygundur?",
+     "o": [
+      "Açılış masasına süs örtüsü yapılması",
+      "Koltuk kılıfı olarak kullanılması",
+      "Yırtık bayrağın göndere çekilmesi",
+      "Dernek ambleminin zemini yapılması",
+      "Resmî yemin töreninde masaya örtülmesi"
+     ],
+     "a": 4,
+     "e": "7. madde masa örtüsü yasağına yalnız resmî yemin törenleri için istisna tanır. Diğerleri yasaktır.",
+     "l": 2,
+     "k": "2893 s. Türk Bayrağı Kanunu m. 6, 7"
+    },
+    {
+     "q": "Türk Bayrağı aşağıdakilerden hangisinin tabutuna örtülebilir?",
+     "o": [
+      "Her kamu görevlisinin",
+      "Şehitlerin",
+      "Her dernek başkanının",
+      "Her iş insanının",
+      "İsteyen herkesin"
+     ],
+     "a": 1,
+     "e": "Kanun Cumhurbaşkanlığı yapmış kişileri, şehitleri ve düzenlemede belirlenen asker ve sivil kişileri sayar.",
+     "l": 1,
+     "k": "2893 s. Türk Bayrağı Kanunu m. 6"
+    },
+    {
+     "q": "Kamu kurum ve kuruluşlarında Türk Bayrağı ile ilgili genel kural hangisidir?",
+     "o": [
+      "Yalnız hafta sonu çekilir",
+      "Yalnız bayramlarda çekilir",
+      "Her gün 12.00'de indirilir",
+      "Sürekli çekili kalır",
+      "Yalnız konuk geldiğinde çekilir"
+     ],
+     "a": 3,
+     "e": "1999 değişikliğinden beri kamu kurumlarında bayrak sürekli çekilidir. Ayrık yerler alt düzenlemede gösterilir.",
+     "l": 2,
+     "k": "2893 s. Türk Bayrağı Kanunu m. 3"
+    },
+    {
+     "q": "Bayrak göndere çekilirken orada bulunan bir görevli nasıl davranır?",
+     "o": [
+      "Yüzünü bayrağa dönerek saygı duruşunda bulunur",
+      "Yürümeye devam eder",
+      "Telefonla görüntü çeker",
+      "Yüzünü kalabalığa döner",
+      "Yerine oturur"
+     ],
+     "a": 0,
+     "e": "Kanun bayrağın çekilme, indirilme ve geçişte cephe alınarak selamlanacağını söyler. Aktif koruma görevinde olan kişi, güvenlik görevini aksatmayacak biçimde davranır.",
+     "l": 1,
+     "k": "2893 s. Türk Bayrağı Kanunu m. 5"
+    },
+    {
+     "q": "Resmî bir toplantıda başkanın yanındaki ilk onur yeri neresidir?",
+     "o": [
+      "Solu",
+      "Karşısı",
+      "Arkası",
+      "Kapıya en yakın yer",
+      "Sağı"
+     ],
+     "a": 4,
+     "e": "Genel protokol uygulamasında ilk onur yeri sağ, ikinci onur yeri soldur. Kapıya yakın yerler alt sıralardır.",
+     "l": 1,
+     "k": "Protokol ve nezaketin genel kuralları"
+    },
+    {
+     "q": "Sürücülü makam otomobilinde en saygın koltuk genellikle hangisidir?",
+     "o": [
+      "Sürücünün yanı",
+      "Sol arka koltuk",
+      "Sağ arka koltuk",
+      "Arka orta koltuk",
+      "Fark yoktur"
+     ],
+     "a": 2,
+     "e": "Sağ arka koltuk kaldırıma inişi kolaylaştırır ve sürücünün çaprazındadır. Koruma görevlisi çoğunlukla ön sağdadır.",
+     "l": 2,
+     "k": "Protokol ve nezaketin genel kuralları"
+    },
+    {
+     "q": "Bir protokol karşılaşmasında tanıştırma kuralı hangisidir?",
+     "o": [
+      "Ast, üste tanıtılır",
+      "Üst, asta tanıtılır",
+      "Yaşlı, gence tanıtılır",
+      "Önce en son gelen tanıtılır",
+      "Tanıştırma yapılmaz"
+     ],
+     "a": 0,
+     "e": "Saygı gösterilen kişiye bilgi verilir: ast üste, küçük büyüğe tanıtılır. Üst makamın adı önce söylenerek söze başlanır.",
+     "l": 2,
+     "k": "Protokol ve nezaketin genel kuralları"
+    },
+    {
+     "q": "Resmî karşılamada el sıkışmak için eli ilk kimin uzatması beklenir?",
+     "o": [
+      "Makamca ast olanın",
+      "Koruma görevlisinin",
+      "En genç kişinin",
+      "Fotoğrafçının",
+      "Makamca üst olanın"
+     ],
+     "a": 4,
+     "e": "El sıkışma isteğini üst olan belli eder. Koruma görevlisi bu sırada elleri serbest ve çevreyi gözleyecek durumdadır.",
+     "l": 1,
+     "k": "Protokol ve nezaketin genel kuralları"
+    },
+    {
+     "q": "Yazılı davetiyede bulunan \"L.C.V.\" kısaltması ne ister?",
+     "o": [
+      "Çiçek getirmeyi",
+      "Katılıp katılmayacağını bildirmeyi",
+      "Koyu renk giysi giymeyi",
+      "Erken gelmeyi",
+      "Kimlik göstermeyi"
+     ],
+     "a": 1,
+     "e": "\"Lütfen cevap veriniz\" anlamına gelir. Yanıt, oturma düzeni ve güvenlik listesi için gereklidir.",
+     "l": 1,
+     "k": "Protokol ve nezaketin genel kuralları"
+    },
+    {
+     "q": "Akşam resepsiyonunda davetli listesinde adı bulunmayan biri büyükelçinin arkadaşı olduğunu söylüyor. Koruma görevlisi ne yapmalıdır?",
+     "o": [
+      "Listeye bakmadan içeri almalıdır",
+      "Yüksek sesle azarlamalıdır",
+      "Nezaketle bekletip protokol görevlisine doğrulatmalıdır",
+      "Zorla uzaklaştırmalıdır",
+      "Kendi adına davetiye yazmalıdır"
+     ],
+     "a": 2,
+     "e": "Güvenlik ile nezaket birlikte yürür. Doğrulama yapılmadan giriş verilmez, kişi de küçük düşürülmez.",
+     "l": 1,
+     "k": "Protokol ve nezaketin genel kuralları"
+    },
+    {
+     "q": "Koruma görevlisinin törende duracağı yer belirlenirken hangi denge gözetilir?",
+     "o": [
+      "Kameraya en yakın yerde durmak",
+      "Korunan kişinin önünü kapatmak",
+      "Tören alanının dışında kalmak",
+      "Korunan kişiyi görüp yetişebilmek ve protokol düzenini bozmamak",
+      "Konuklarla birlikte oturmak"
+     ],
+     "a": 3,
+     "e": "Görevli, tehlikeye zamanında karşılık verecek uzaklıkta olmalı ama temsil görüntüsünün parçası hâline gelmemelidir.",
+     "l": 2,
+     "k": "Protokol ve nezaketin genel kuralları"
+    },
+    {
+     "q": "Yabancı bir heyeti karşılarken kültürel farklılık bakımından en uygun davranış hangisidir?",
+     "o": [
+      "Herkese sarılmak",
+      "Kendi alışkanlığını zorunlu tutmak",
+      "Selamlaşma alışkanlıklarını önceden öğrenmek",
+      "Heyetle hiç konuşmamak",
+      "Şaka yaparak ortamı ısıtmak"
+     ],
+     "a": 2,
+     "e": "El sıkışma, göz teması ve mesafe ülkeden ülkeye değişir. Ön hazırlık istenmeyen kırgınlıkları önler.",
+     "l": 1,
+     "k": "Protokol ve nezaketin genel kuralları"
+    },
+    {
+     "q": "Resmî yazışma ve konuşmada büyükelçiye yönelik uygun hitap hangisidir?",
+     "o": [
+      "Sayın Büyükelçi",
+      "Dostum",
+      "Hocam",
+      "Beyefendi, hey",
+      "Müdürüm"
+     ],
+     "a": 0,
+     "e": "Resmî hitapta makam adı ve \"sayın\" sözcüğü kullanılır. Yabancı dilde \"Your Excellency\" kalıbı yaygındır.",
+     "l": 1,
+     "k": "Protokol ve nezaketin genel kuralları"
+    },
+    {
+     "q": "Diplomatik yazışmada, üçüncü kişi diliyle yazılan, imzasız ama mühürlü ve parafeli resmî yazıya ne ad verilir?",
+     "o": [
+      "Güven mektubu",
+      "Pasaport",
+      "Tutanak",
+      "Nota (sözlü nota)",
+      "Bildiri"
+     ],
+     "a": 3,
+     "e": "Misyon ile Dışişleri Bakanlığı arasındaki olağan yazışma biçimi \"nota verbale\"dir. Güven mektubu, büyükelçinin devlet başkanına sunduğu belgedir.",
+     "l": 3,
+     "k": "Diplomatik yazışma usulleri"
+    },
+    {
+     "q": "Yönetmelikteki ekli listeye göre il merkezindeki tebrikatta sıra neye göre belirlenir?",
+     "o": [
+      "Geliş saatine",
+      "Önceden yazılı makam sırasına",
+      "Yaşa",
+      "Boy sırasına",
+      "Alfabetik sıraya"
+     ],
+     "a": 1,
+     "e": "Mülki idare amiri tebrikatı ekli (1) sayılı listedeki sıraya göre kabul eder. Listenin önceden yazılı olması tartışmayı önler.",
+     "l": 2,
+     "k": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği m. 4"
+    },
+    {
+     "q": "Tören ve kutlama programı ilçede kimin onayıyla yürürlüğe girer?",
+     "o": [
+      "Belediye başkanının",
+      "İlçe millî eğitim müdürünün",
+      "İlçe emniyet müdürünün",
+      "Muhtarlar derneğinin",
+      "Kaymakamın"
+     ],
+     "a": 4,
+     "e": "Program illerde valinin, ilçelerde kaymakamın onayıyla yürürlüğe girer.",
+     "l": 2,
+     "k": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği m. 3"
+    },
+    {
+     "q": "Bayrak yasaklarına aykırı davranış ayrıca suç oluşturmuyorsa hangi yaptırım uygulanır?",
+     "o": [
+      "Hapis cezası",
+      "Mahalli mülki amirce idarî para cezası",
+      "Memuriyetten çıkarma",
+      "Pasaport iptali",
+      "Yaptırım yoktur"
+     ],
+     "a": 1,
+     "e": "Kanun, fiil suç oluşturmadığı takdirde Kabahatler Kanununun 32. maddesi uyarınca idarî para cezası öngörür. Fiil suçsa ceza hukuku uygulanır.",
+     "l": 3,
+     "k": "2893 s. Türk Bayrağı Kanunu m. 8"
+    },
+    {
+     "q": "Bayramlarla ilgili ifadeler:\nI. 23 Nisan saat 08.00'de başlar.\nII. 30 Ağustos saat 07.00'de başlar.\nIII. 19 Mayıs saat 13.00'te başlar.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "19 Mayıs 07.00'de başlar. 13.00, 28 Ekim'deki Cumhuriyet Bayramı başlangıcıdır.",
+     "l": 2,
+     "k": "Ulusal ve Resmî Bayramlar Tören Yönetmeliği m. 5, 6, 7"
+    },
+    {
+     "q": "Türk Bayrağı ile ilgili ifadeler:\nI. Kirli ve soluk bayrak kullanılamaz.\nII. Bayrak elbise olarak giyilemez.\nIII. Oturulan yere bayrak konulabilir.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "7. madde bayrağın oturulan veya ayakla basılan yerlere konulmasını da yasaklar; bu yüzden III yanlıştır.",
+     "l": 2,
+     "k": "2893 s. Türk Bayrağı Kanunu m. 7"
+    },
+    {
+     "q": "Misyon konutundaki davette korunan kişinin programı değişmiş, araç başka kapıya çağrılmıştır. Görevli ilk olarak ne yapmalıdır?",
+     "o": [
+      "Değişikliği yok saymalıdır",
+      "Korunan kişiyi yalnız göndermelidir",
+      "Konukları salondan çıkarmalıdır",
+      "Programın eski hâlini savunup tartışmalıdır",
+      "Yeni çıkış yolunu kontrol ettirip ekibe ve sürücüye bildirmelidir"
+     ],
+     "a": 4,
+     "e": "Protokol akışı değişebilir. Görevli değişikliği güvenlik planına yansıtır: yol kontrol edilir, ekip bilgilenir, sonra hareket edilir.",
+     "l": 3,
+     "k": "Protokol ve nezaketin genel kuralları"
+    },
+    {
+     "q": "Protokolle ilgili ifadeler:\nI. Öncelik kişinin temsil ettiği makama göredir.\nII. Ev sahibinin solu ilk onur yeridir.\nIII. Davete katılım bildirimi güvenlik planı için de yararlıdır.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "İlk onur yeri sağdır; bu yüzden II yanlıştır. Kesin davetli listesi hem oturma düzenini hem giriş kontrolünü kolaylaştırır.",
+     "l": 3,
+     "k": "Protokol ve nezaketin genel kuralları"
+    }
+   ]
   }
  ]
 }

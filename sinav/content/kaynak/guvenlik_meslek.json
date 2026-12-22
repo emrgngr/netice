@@ -1,0 +1,1327 @@
+{
+ "id": "guvenlik_meslek",
+ "name": "Güvenlik Meslek Dersleri",
+ "color": "0xFF7C2D12",
+ "topics": [
+  {
+   "id": "gm_silah_bilgisi",
+   "title": "Silah Bilgisi ve Emniyet Kuralları",
+   "minutes": 9,
+   "kaynak": "5188 s. Kanun m. 7, 8, 9; Özel Güvenlik Yönetmeliği m. 33, 34, 37, 39; atış emniyeti genel ilkeleri",
+   "summary": [
+    [
+     "Dersin yeri",
+     "Silahlı özel güvenlik adayları temel eğitimde silah bilgisi ve atış eğitimi görür; sınavda ayrı bir silah bölümü bulunur. Misyon koruma sınavında da silah bilgisi yer alır. Soruların büyük bölümü emniyet kuralları, parça adları ve hukuki sınırlar üzerinedir."
+    ],
+    [
+     "Dört temel emniyet kuralı",
+     "Her silah dolu kabul edilir. Namlu, vurulmak istenmeyen hiçbir şeye çevrilmez. Hedefe nişan alınıp ateş kararı verilene kadar parmak tetik korkuluğunun dışında tutulur. Ateş etmeden önce hedef, çevresi ve arkası tanınır."
+    ],
+    [
+     "Tabancanın bölümleri",
+     "Yarı otomatik tabancada ana gruplar gövde, kapak takımı, namlu ve şarjördür. Kabza, tetik, tetik korkuluğu ve şarjör yuvası gövdede; ateşleme iğnesi, tırnak ve nişangâhlar kapak takımında yer alır. Fişek yatağı namlunun gerisindedir."
+    ],
+    [
+     "Fişek",
+     "Bir fişek kovan, kapsül, barut ve çekirdekten oluşur. Tetik düşürüldüğünde iğne kapsüle çarpar, kapsül barutu tutuşturur, oluşan gaz çekirdeği namludan iter. Ateşten sonra geriye boş kovan kalır."
+    ],
+    [
+     "Tabanca ve tüfek türleri",
+     "Toplu tabancada fişekler dönen topta durur ve boş kovan kendiliğinden atılmaz. Yarı otomatik silah her tetik çekişinde bir atış yapar ve yeni fişeği kendisi sürer. Tam otomatik silah tetik basılı kaldıkça ateş eder."
+    ],
+    [
+     "Çap ve yiv set",
+     "Çap, namlu iç genişliğini anlatan ölçüdür; milimetre veya inçin yüzdesi biçiminde yazılır. Yivli namlunun içindeki helis oluklar yiv, aralarındaki yüksek kısımlar settir. Çekirdeğe dönme vererek uçuşunu kararlı kılar."
+    ],
+    [
+     "Tutukluk",
+     "Silahın beklenen işlevi yapamamasına tutukluk denir. Kirli silah, hatalı fişek, arızalı şarjör ve yanlış kavrama başlıca nedenlerdir. Eğitimde tutuklukta namlu güvenli yönde tutulur, parmak tetikten çekilir ve atış yöneticisine haber verilir."
+    ],
+    [
+     "Özel güvenlikte silah yetkisi",
+     "Hangi hizmette ne kadar ve hangi özellikte silah bulundurulacağını il özel güvenlik komisyonu belirler. Eğitim kurumu, sağlık tesisi, talih oyunu işletmesi ve içkili yerde silahlı görevli çalıştırılamaz (5188 m. 8)."
+    ],
+    [
+     "Görev alanı sınırı",
+     "Özel güvenlik görevlisi yetkisini yalnız görev süresinde ve görev alanında kullanır; silahını görev alanı dışına çıkaramaz (5188 m. 9). Para nakli ve cenaze töreni gibi güzergâh içeren işlerde güzergâh boyu görev alanı sayılır."
+    ],
+    [
+     "Sınavdaki yeri",
+     "Silahlı temel eğitim en az 120 saattir ve 20 saati silah bilgisi ile atıştır (Yönetmelik m. 33). Yazılı sınavda genel konular 100, silah bilgisi 25 sorudur (m. 37). Silah değerlendirmesi 50 puan yazılı, 50 puan atıştan oluşur (m. 39)."
+    ]
+   ],
+   "mustKnow": [
+    "Her silah, boş olduğu söylense bile dolu kabul edilir.",
+    "Ateş kararı verilene kadar parmak tetik korkuluğunun dışında durur.",
+    "Bir fişeğin dört parçası kovan, kapsül, barut ve çekirdektir.",
+    "Yarı otomatik silah her tetik çekişinde bir kez ateş eder.",
+    "Yiv, namlu içindeki helis oluktur; set, oluklar arasındaki yüksek kısımdır.",
+    "Boş kovanı fişek yatağından çeken parça tırnaktır.",
+    "Silah boşaltılırken önce şarjör çıkarılır, sonra fişek yatağı kontrol edilir.",
+    "Eğitim kurumlarında ve sağlık tesislerinde silahlı özel güvenlik görevlisi çalıştırılamaz (5188 m. 8).",
+    "Özel güvenlik görevlisi silahını görev alanı dışına çıkaramaz (5188 m. 9).",
+    "Özel güvenlik şirketleri kural olarak ateşli silah alamaz ve bulunduramaz (5188 m. 8).",
+    "Silahlı temel eğitim en az 120 saattir; 20 saati silah bilgisi ve atıştır (Yönetmelik m. 33).",
+    "Zor kullanma olayları en seri vasıtayla genel kolluğa bildirilir (5188 m. 9)."
+   ],
+   "haps": [
+    {
+     "f": "Silah emniyetinin ilk kuralı nedir?",
+     "b": "Her silahı dolu kabul etmek.",
+     "hot": true
+    },
+    {
+     "f": "Fişeğin dört parçası nedir?",
+     "b": "Kovan, kapsül, barut, çekirdek.",
+     "hot": true
+    },
+    {
+     "f": "Silah boşaltmada doğru sıra?",
+     "b": "Güvenli yön, şarjörü çıkar, kapağı çek, fişek yatağını gözle ve elle kontrol et."
+    },
+    {
+     "f": "Yiv ile set farkı?",
+     "b": "Yiv oluktur, set oluklar arasındaki çıkıntıdır."
+    },
+    {
+     "f": "Tırnak ne yapar?",
+     "b": "Kovanı fişek yatağından geri çeker."
+    },
+    {
+     "f": "Hangi yerlerde silahlı özel güvenlik çalıştırılamaz?",
+     "b": "Eğitim kurumu, sağlık tesisi, talih oyunu işletmesi, içkili yer (5188 m. 8)."
+    },
+    {
+     "f": "Silah sayısını ve özelliğini kim belirler?",
+     "b": "İl özel güvenlik komisyonu (5188 m. 8)."
+    },
+    {
+     "f": "Silahlı eğitim en az kaç saattir?",
+     "b": "120; 20 saati silah ve atış (Yön. m. 33)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Silah emniyetinin en temel kuralı hangisidir?",
+     "o": [
+      "Emniyeti kapalı silah dolu olsa da güvenlidir",
+      "Şarjörü çıkmış silah boş sayılır",
+      "Her silah dolu kabul edilir",
+      "Silah yalnız atış alanında tehlikelidir",
+      "Boş olduğu söylenen silah kontrol edilmez"
+     ],
+     "a": 2,
+     "e": "Kazaların önemli bölümü \"boş sanılan\" silahla olur. Şarjör çıkarılsa bile fişek yatağında bir fişek kalmış olabilir; bu yüzden her silah dolu gibi ele alınır.",
+     "l": 1,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Ateş etme kararı verilmeden önce tetik parmağı nerede tutulur?",
+     "o": [
+      "Tetik korkuluğunun dışında, gövde boyunca",
+      "Tetiğin üzerinde hafif baskıyla",
+      "Tetik korkuluğunun içinde",
+      "Şarjör düğmesinin üzerinde",
+      "Namlu ağzında"
+     ],
+     "a": 0,
+     "e": "Parmak tetikte olursa irkilme, tökezleme ya da kasılma istem dışı atışa yol açabilir. Gövde boyunca uzatılan parmak bu tehlikeyi ortadan kaldırır.",
+     "l": 1,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Namlu yönü ile ilgili kural hangisidir?",
+     "o": [
+      "Boş silah insanlara çevrilebilir",
+      "Namlu her zaman yere bakar",
+      "Namlu yalnız atış sırasında önemlidir",
+      "Namlu, vurulması istenmeyen hiçbir şeye çevrilmez",
+      "Emniyet kapalıysa yön önemsizdir"
+     ],
+     "a": 3,
+     "e": "Güvenli yön bulunulan yere göre değişir; beton zemin mermiyi sektirebilir, üst katta aşağısı da güvenli olmayabilir. Bu nedenle kural sabit bir yön değil, istenmeyen hedefe çevirmemektir.",
+     "l": 2,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Ateş etmeden önce hedefin arkasının da bilinmesi neden gerekir?",
+     "o": [
+      "Hedefin rengi değişebilir",
+      "Mermi hedefi delebilir veya ıskalayıp arkadakini vurabilir",
+      "Geri tepme artar",
+      "Kovan arkaya düşer",
+      "Fişek yatağı ısınır"
+     ],
+     "a": 1,
+     "e": "Çekirdek hedefte durmayabilir ya da hedefi bulmayabilir. Arka plandaki kişiler için de tehlike vardır; hedef, çevresi ve arkası birlikte değerlendirilir.",
+     "l": 1,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Yarı otomatik tabanca boşaltılırken hangi sıra doğrudur?",
+     "o": [
+      "Kapağı çekme, şarjörü çıkarma, yatağı kontrol",
+      "Tetiği çekme, şarjörü çıkarma, kapağı çekme",
+      "Yatağı kontrol, kapağı bırakma, şarjörü takma",
+      "Şarjörü çıkarma, tetiği çekme, silahı kılıfa koyma",
+      "Güvenli yön, şarjörü çıkarma, kapağı çekme, yatağı kontrol"
+     ],
+     "a": 4,
+     "e": "Önce şarjör çıkarılmazsa kapak çekilip bırakıldığında yatağa yeni fişek sürülür. Şarjör çıktıktan sonra kapak çekilerek yatak gözle ve elle denetlenir.",
+     "l": 2,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Şarjörü çıkarılmış bir yarı otomatik tabanca için hangisi söylenebilir?",
+     "o": [
+      "Kesinlikle boştur",
+      "Fişek yatağında hâlâ bir fişek bulunabilir",
+      "Ateş edemez, kontrol gerekmez",
+      "Parçalarına ayrılmış sayılır",
+      "Emniyeti kendiliğinden kapanmıştır"
+     ],
+     "a": 1,
+     "e": "Şarjör yalnız yedekteki fişekleri taşır. Yatağa önceden sürülmüş fişek yerinde kalır ve ateşlenebilir.",
+     "l": 2,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Bir fişeği oluşturan dört parça hangisinde doğru verilmiştir?",
+     "o": [
+      "Kovan, şarjör, barut, çekirdek",
+      "Namlu, kapsül, barut, çekirdek",
+      "Kovan, tırnak, iğne, çekirdek",
+      "Kovan, kapsül, barut, çekirdek",
+      "Kapsül, yiv, set, barut"
+     ],
+     "a": 3,
+     "e": "Şarjör, namlu, tırnak ve iğne silahın parçalarıdır. Yiv ve set ise namlu içindeki yapılardır.",
+     "l": 1,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Tetik çekildiğinde fişekte meydana gelen olayların sırası hangisidir?",
+     "o": [
+      "İğne kapsüle vurur, barut tutuşur, gaz çekirdeği iter",
+      "Barut tutuşur, iğne kapsüle vurur, çekirdek çıkar",
+      "Çekirdek çıkar, barut tutuşur, kapsül ateşlenir",
+      "Kovan atılır, iğne vurur, barut tutuşur",
+      "Gaz oluşur, kapsül ateşlenir, iğne geri çekilir"
+     ],
+     "a": 0,
+     "e": "Kapsül darbeyle ateşlenen küçük bir başlatıcıdır ve barutu tutuşturur. Çekirdeği hareket ettiren, yanan barutun gazıdır.",
+     "l": 2,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Ateşlemeden sonra fişek yatağındaki boş kovanı geri çeken parça hangisidir?",
+     "o": [
+      "Arpacık",
+      "Şarjör yayı",
+      "Tetik",
+      "Kabza",
+      "Tırnak"
+     ],
+     "a": 4,
+     "e": "Tırnak, kovanın dip çıkıntısına tutunur ve kapak geri giderken kovanı çeker. Arpacık nişan almaya yarar.",
+     "l": 2,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Nişan alırken kullanılan ön nişangâha ne ad verilir?",
+     "o": [
+      "Gez",
+      "Tırnak",
+      "Arpacık",
+      "Horoz",
+      "Set"
+     ],
+     "a": 2,
+     "e": "Ön nişangâh arpacık, arkadaki çentikli parça gezdir. Nişanda gez, arpacık ve hedef aynı doğrultuya getirilir.",
+     "l": 1,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Gez, arpacık ve hedef hizalandığında gözün en net görmesi gereken öge hangisidir?",
+     "o": [
+      "Arpacık",
+      "Hedef",
+      "Gez",
+      "Namlu ağzı",
+      "Kabza"
+     ],
+     "a": 0,
+     "e": "Göz aynı anda üç uzaklığa odaklanamaz. Temel eğitimde netlik arpacıkta tutulur; hedef ve gez biraz bulanık görünür.",
+     "l": 3,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Namlu içindeki helis biçimli oluklara ne ad verilir?",
+     "o": [
+      "Set",
+      "Gez",
+      "Çap",
+      "Yatak",
+      "Yiv"
+     ],
+     "a": 4,
+     "e": "Oluk yivdir, oluklar arasındaki yüksek bölüm settir. İkisi birlikte çekirdeğe dönme hareketi verir.",
+     "l": 1,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Yivli namlunun çekirdeğe sağladığı temel yarar nedir?",
+     "o": [
+      "Sesini tamamen yok eder",
+      "Dönme vererek uçuşunu kararlı kılar",
+      "Ağırlığını artırır",
+      "Barutu soğutur",
+      "Kovanı dışarı atar"
+     ],
+     "a": 1,
+     "e": "Kendi ekseni çevresinde dönen çekirdek uçuşta takla atmaz, isabet artar. Av tüfeklerinin saçma atan namluları ise genellikle yivsizdir.",
+     "l": 2,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Silahlarda \"çap\" terimi neyi anlatır?",
+     "o": [
+      "Namlunun uzunluğunu",
+      "Silahın ağırlığını",
+      "Namlunun iç genişliğini",
+      "Şarjörün kapasitesini",
+      "Merminin hızını"
+     ],
+     "a": 2,
+     "e": "Çap namlu içiyle ilgili bir ölçüdür ve milimetre ya da inç cinsinden yazılır. Uygun çapta olmayan fişek tehlikelidir ve kullanılmaz.",
+     "l": 1,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Toplu tabancayı yarı otomatik tabancadan ayıran özellik hangisidir?",
+     "o": [
+      "Namlusunun olmaması",
+      "Yalnız saçma atması",
+      "Tetik bulunmaması",
+      "Fişeklerin dönen bir topun yuvalarında bulunması",
+      "Her zaman tam otomatik ateş etmesi"
+     ],
+     "a": 3,
+     "e": "Toplu tabancada fişekler topun yuvalarındadır ve boş kovanlar topta kalır. Yarı otomatikte fişekler şarjörden sürülür, kovan dışarı atılır.",
+     "l": 2,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Yarı otomatik silah için doğru tanım hangisidir?",
+     "o": [
+      "Tetik basılı kaldıkça ateş eder",
+      "Her atıştan sonra elle doldurulur",
+      "Her tetik çekişinde bir atış yapar ve yeni fişeği kendisi sürer",
+      "Tetik çekilmeden ateş eder",
+      "Yalnız tek fişek alır"
+     ],
+     "a": 2,
+     "e": "Tetik basılı kaldıkça ateş eden silah tam otomatiktir. Yarı otomatikte her atış için tetik yeniden çekilir.",
+     "l": 1,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Atış alanında silahı tutukluk yapan bir kursiyerin ilk davranışı hangisi olmalıdır?",
+     "o": [
+      "Namluyu güvenli yönde tutup parmağını tetikten çekmek ve atış yöneticisine bildirmek",
+      "Namlunun içine bakmak",
+      "Silahı arkadaşına uzatıp sormak",
+      "Tetiği art arda çekmek",
+      "Silahı yere bırakıp uzaklaşmak"
+     ],
+     "a": 0,
+     "e": "Gecikmeli ateşleme olabileceğinden namlu güvenli yönde tutulur. Eğitimde arızaya izinsiz müdahale edilmez, yönetici çağrılır.",
+     "l": 2,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi tutukluğun olağan nedenlerinden değildir?",
+     "o": [
+      "Kirli fişek yatağı",
+      "Hasarlı şarjör",
+      "Hatalı fişek",
+      "Hedefin uzakta olması",
+      "Gevşek kavrama"
+     ],
+     "a": 3,
+     "e": "Hedefin uzaklığı silahın mekanik çalışmasını etkilemez. Diğerleri fişeğin sürülmesini, ateşlenmesini ya da kovanın atılmasını bozabilir.",
+     "l": 2,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Atış alanında \"ateş kes\" komutunu kim verebilir?",
+     "o": [
+      "Yalnız en kıdemli kursiyer",
+      "Tehlikeyi gören herkes",
+      "Yalnız atış yapan kişi",
+      "Yalnız kurum müdürü",
+      "Hiç kimse, süre dolması beklenir"
+     ],
+     "a": 1,
+     "e": "Tehlike anında komut beklemek zaman kaybıdır. Tehlikeyi gören herkes ateşi durdurabilir; ateşin yeniden başlaması ise yöneticinin komutuna bağlıdır.",
+     "l": 3,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Silah bakımına başlamadan önce yapılacak ilk iş hangisidir?",
+     "o": [
+      "Namluyu yağlamak",
+      "Kapağı sökmek",
+      "Şarjörü doldurmak",
+      "Tetiği kontrol atışıyla denemek",
+      "Silahın boş olduğunu doğrulamak ve fişekleri ortamdan uzaklaştırmak"
+     ],
+     "a": 4,
+     "e": "Bakım kazaları çoğunlukla kontrol edilmeyen fişekten kaynaklanır. Önce boşluk doğrulanır, sonra sökme ve temizlik yapılır.",
+     "l": 1,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Evde bulunan ruhsatlı bir silahın saklanmasıyla ilgili doğru davranış hangisidir?",
+     "o": [
+      "Dolu olarak yastık altında tutmak",
+      "Boş ve kilitli, fişeklerden ayrı bir yerde saklamak",
+      "Çocukların bildiği bir çekmeceye koymak",
+      "Araçta bırakmak",
+      "Kılıfıyla askıya asmak"
+     ],
+     "a": 1,
+     "e": "Yetkisiz erişimi önlemek silah sahibinin sorumluluğudur. Silah ile fişeğin ayrı ve kilitli saklanması özellikle çocuklar için kaza riskini azaltır.",
+     "l": 1,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Bir hizmette ne miktar ve özellikte ateşli silah bulundurulabileceğini kim belirler?",
+     "o": [
+      "Özel güvenlik şirketi",
+      "Hizmet alan kuruluş",
+      "İl belediye başkanlığı",
+      "İl özel güvenlik komisyonu",
+      "Silahı satan firma"
+     ],
+     "a": 3,
+     "e": "8. madde bu yetkiyi komisyona verir. Hizmet alan kişi veya kuruluş silahı temin eder ama miktarına kendisi karar vermez.",
+     "l": 2,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 8"
+    },
+    {
+     "q": "Aşağıdaki yerlerin hangisinde silahlı özel güvenlik görevlisi çalıştırılmasına kanunen izin verilmez?",
+     "o": [
+      "Hastane",
+      "Banka şubesi",
+      "Fabrika",
+      "Havalimanı",
+      "Alışveriş merkezi"
+     ],
+     "a": 0,
+     "e": "8. madde eğitim ve öğretim kurumlarını, sağlık tesislerini, talih oyunları işletmelerini ve içkili yerleri sayar. Hastane bir sağlık tesisidir.",
+     "l": 1,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 8"
+    },
+    {
+     "q": "Özel güvenlik görevlisi bir spor müsabakasında görevlendirilmiştir. Silah bakımından durumu nedir?",
+     "o": [
+      "Yalnız kendi silahını taşıyabilir",
+      "Kulüp isterse silah taşıyabilir",
+      "Fişeksiz silah taşıyabilir",
+      "Yalnız dış kapıda silahlı durabilir",
+      "Silahlı olarak görev yapamaz"
+     ],
+     "a": 4,
+     "e": "Kanun özel toplantılarda, spor müsabakalarında, sahne gösterilerinde ve benzeri etkinliklerde silahlı görev yapılamayacağını açıkça belirtir.",
+     "l": 2,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 8"
+    },
+    {
+     "q": "Özel güvenlik şirketlerinin ateşli silah edinmesiyle ilgili genel kural nedir?",
+     "o": [
+      "Şirketler dilediği kadar silah alabilir",
+      "Her görevli için iki silah alınır",
+      "Şirketler ateşli silah alamaz ve bulunduramaz",
+      "Yalnız av tüfeği alabilir",
+      "Yalnız yurt dışından alabilir"
+     ],
+     "a": 2,
+     "e": "Kural yasaktır. İstisna olarak para ve değerli eşya nakli, geçici süreli hizmetler ve eğitim kurumları için komisyon kararı ve vali onayıyla izin verilebilir.",
+     "l": 3,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 8"
+    },
+    {
+     "q": "Mesaisi biten silahlı özel güvenlik görevlisi görev silahıyla evine gidebilir mi?",
+     "o": [
+      "Hayır, silahını görev alanı dışına çıkaramaz",
+      "Evet, kimlik kartı yanındaysa",
+      "Evet, silah boşsa",
+      "Evet, amiri sözlü izin verirse",
+      "Hayır, ancak yalnız geceleri"
+     ],
+     "a": 0,
+     "e": "9. madde silahın görev alanı dışına çıkarılmasını yasaklar. Amirin sözlü izni ya da silahın boş olması bu kuralı değiştirmez.",
+     "l": 1,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 9"
+    },
+    {
+     "q": "Para nakli yapan silahlı özel güvenlik görevlisinin görev alanı neresidir?",
+     "o": [
+      "Yalnız paranın alındığı şube",
+      "Yalnız nakil aracının içi",
+      "İlin tamamı",
+      "Ülkenin tamamı",
+      "Nakil güzergâhının tamamı"
+     ],
+     "a": 4,
+     "e": "Güzergâh ifade eden hizmetlerde güzergâh boyu görev alanı sayılır. Ülke geneli kuralı kişi koruma hizmetinde, korunan kişiyle birlikteyken geçerlidir.",
+     "l": 2,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 9"
+    },
+    {
+     "q": "Kişi korumada çalışan bir görevli, koruduğu kişi yanında yokken hangi sınırlar içinde görev alanındadır?",
+     "o": [
+      "Ülke geneli",
+      "Koruma izni verilen ilin sınırları",
+      "Korunan kişinin evi",
+      "Hiçbir yer",
+      "Bölge müdürlüğü sınırları"
+     ],
+     "a": 1,
+     "e": "Korunan kişiyle birlikteyken alan ülke genelidir; o yokken izin verilen ilin sınırlarıdır.",
+     "l": 3,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 9"
+    },
+    {
+     "q": "Özel güvenlik görevlisi zor kullandığı bir olaydan sonra ne yapmalıdır?",
+     "o": [
+      "Yalnız şirketine haber vermelidir",
+      "Kişiyi kendisi sorgulamalıdır",
+      "Olayı en seri vasıtayla yetkili genel kolluğa bildirmelidir",
+      "Olayı ay sonu raporuna yazmalıdır",
+      "Kişiyi serbest bırakıp kayıt tutmamalıdır"
+     ],
+     "a": 2,
+     "e": "Zor kullanma ve yakalama olayları genel kolluğa derhâl bildirilir; yakalanan kişi ve zapt edilen eşya teslim edilir. Sorgu yetkisi özel güvenlikte yoktur.",
+     "l": 1,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 9"
+    },
+    {
+     "q": "Özel güvenlik görevlisinin zor kullanma yetkisinin dayandığı kurallar arasında hangisi yer alır?",
+     "o": [
+      "Belediye Kanunundaki zabıta yetkisi",
+      "İş Kanunundaki fesih hakkı",
+      "Karayolları Trafik Kanunu",
+      "Türk Ceza Kanunundaki meşru savunma",
+      "Vergi Usul Kanunu"
+     ],
+     "a": 3,
+     "e": "7. maddenin (k) bendi Türk Medeni Kanunu, Borçlar Kanunu ile Türk Ceza Kanununun 24 ve 25. maddelerine gönderme yapar. 25. madde meşru savunma ve zorunluluk hâlidir.",
+     "l": 2,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 7"
+    },
+    {
+     "q": "Silahsız bir hırsızın kaçarken arkasından ateş edilmesi neden hukuka uygun görülmez?",
+     "o": [
+      "Hırsızlık suç olmadığı için",
+      "Özel güvenlik hiçbir durumda silah kullanamayacağı için",
+      "Süren bir saldırıya karşı zorunlu ve orantılı bir savunma bulunmadığı için",
+      "Kaçan kişi yakalanamayacağı için",
+      "Olay gece olduğu için"
+     ],
+     "a": 2,
+     "e": "Meşru savunmada saldırı gerçekleşmiş, gerçekleşmesi veya tekrarı muhakkak olmalı ve savunma orantılı olmalıdır. Kaçan silahsız kişide bu koşullar yoktur; kolluğa bilgi verilir.",
+     "l": 3,
+     "k": "5237 s. TCK m. 25; 5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 7"
+    },
+    {
+     "q": "Silahlı özel güvenlik temel eğitimi en az kaç saattir?",
+     "o": [
+      "120",
+      "60",
+      "80",
+      "100",
+      "150"
+     ],
+     "a": 0,
+     "e": "Silahlı eğitim 120 saatten az olamaz ve 20 saati silah bilgisi ile atıştır. Silahsız eğitim en az 100 saattir.",
+     "l": 1,
+     "k": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik m. 33"
+    },
+    {
+     "q": "Silahlı temel eğitimde silah bilgisi ve atışa ayrılan süre kaç saattir?",
+     "o": [
+      "10",
+      "25",
+      "40",
+      "20",
+      "50"
+     ],
+     "a": 3,
+     "e": "Yönetmelik 120 saatin 20 saatini silah bilgisi ve atışa ayırır. 10 saat, yenileme eğitimindeki silah bölümüdür.",
+     "l": 2,
+     "k": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik m. 33, 34"
+    },
+    {
+     "q": "Özel güvenlik yazılı sınavında silah bilgisi bölümü kaç sorudur?",
+     "o": [
+      "10",
+      "25",
+      "20",
+      "50",
+      "100"
+     ],
+     "a": 1,
+     "e": "Birinci kısım genel konulardan 100, ikinci kısım silah bilgisinden 25 sorudur. İkinci kısma silahlı kimlik kartı almak isteyenler girer.",
+     "l": 2,
+     "k": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik m. 37"
+    },
+    {
+     "q": "Silah değerlendirmesi hangi iki parçadan oluşur?",
+     "o": [
+      "100 puan atış",
+      "25 puan yazılı, 75 puan atış",
+      "40 puan yazılı, 60 puan atış",
+      "60 puan yazılı, 40 puan mülakat",
+      "50 puan yazılı silah bilgisi, 50 puan atış"
+     ],
+     "a": 4,
+     "e": "39. madde değerlendirmeyi eşit iki parçaya böler. Yüzde 40 ve 60 ağırlığı itfaiye eri sınavına aittir ve karıştırılmamalıdır.",
+     "l": 3,
+     "k": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik m. 39"
+    },
+    {
+     "q": "Yenileme eğitimi hangi aralıkla yapılır?",
+     "o": [
+      "Her yıl",
+      "5 yılda bir",
+      "2 yılda bir",
+      "3 yılda bir",
+      "10 yılda bir"
+     ],
+     "a": 1,
+     "e": "Çalışma izninin sürmesi için beş yılda bir yenileme eğitimi alınır; süresi en az 60 saattir ve silahlı görevlilerde 10 saati silah bilgisi ve atıştır.",
+     "l": 2,
+     "k": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik m. 34"
+    },
+    {
+     "q": "Silah bilgisi ile ilgili ifadeler:\nI. Kovan, atıştan sonra geriye kalan parçadır.\nII. Çekirdek, namludan çıkan parçadır.\nIII. Kapsül, nişan almaya yarar.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Kapsül, darbeyle ateşlenip barutu tutuşturan parçadır; nişan almaya arpacık ve gez yarar.",
+     "l": 2,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Emniyet kurallarıyla ilgili ifadeler:\nI. Emniyet mandalı diğer kuralların yerini tutar.\nII. Silah başkasına boş ve kontrol edilmiş olarak verilir.\nIII. Alan kişi de silahı yeniden kontrol eder.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Mekanik emniyet arızalanabilir ya da unutulabilir; bu yüzden diğer kuralların yerini tutmaz. Veren ve alan ayrı ayrı kontrol eder.",
+     "l": 2,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    },
+    {
+     "q": "Özel güvenlikte silahla ilgili ifadeler:\nI. Silah ve teçhizatı ilgili kişi veya kuruluş temin eder.\nII. İçkili yerlerde silahlı görevli çalıştırılabilir.\nIII. Görev alanı zorunlu hâllerde komisyon kararıyla genişletilebilir.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "I, 8. maddeye; III, 9. maddeye uygundur. II yanlıştır, çünkü içkili yerler yasak listesindedir.",
+     "l": 3,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 8, 9"
+    },
+    {
+     "q": "Vardiya değişiminde silah devralan görevlinin yapması gereken hangisidir?",
+     "o": [
+      "Silahı kontrol etmeden kılıfa koymak",
+      "Deneme atışı yapmak",
+      "Silahı güvenli yönde kontrol etmek, sayım yapmak ve devri kayda geçirmek",
+      "Fişek sayısını sözlü sormakla yetinmek",
+      "Kaydı ertesi güne bırakmak"
+     ],
+     "a": 2,
+     "e": "Devir teslimde silahın durumu ve fişek sayısı doğrulanır, sonra yazılır. Böylece hem kaza önlenir hem de eksik veya arıza sorumluluğu belirlenir.",
+     "l": 2,
+     "k": "Silah bilgisi ve atış emniyeti genel ilkeleri"
+    }
+   ]
+  },
+  {
+   "id": "gm_koruma_tedbirleri",
+   "title": "Güvenlik Tedbirleri, Sistemler ve Kriz Yönetimi",
+   "minutes": 9,
+   "kaynak": "5188 s. Kanun m. 7, 9; Özel Güvenlik Yönetmeliği m. 12, 23, 33, 37; Binaların Yangından Korunması Hakkında Yönetmelik m. 126-129",
+   "summary": [
+    [
+     "Güvenlik katmanları",
+     "Fiziki koruma iç içe halkalarla kurulur: çevre, bina dış yüzü, girişler ve hassas odalar. Her halkanın işi saldırganı caydırmak, fark etmek, geciktirmek ve müdahaleye zaman kazandırmaktır. Tek bir önleme güvenmek zayıflık doğurur."
+    ],
+    [
+     "Risk değerlendirmesi",
+     "Risk, bir tehdidin gerçekleşme olasılığı ile doğuracağı zararın birlikte değerlendirilmesidir. Önce korunacak değerler, sonra tehditler ve zayıf noktalar belirlenir. Önlem, en yüksek riskten başlanarak seçilir."
+    ],
+    [
+     "Koruma ve güvenlik planı",
+     "Özel güvenlik birimleri ve şirketleri, hizmet verdikleri yer için planı hizmetin başlamasından itibaren en geç otuz gün içinde hazırlar ve denetimde gösterilmek üzere hazır bulundurur (Yönetmelik m. 12)."
+    ],
+    [
+     "Giriş kontrolü",
+     "Kapı dedektörü metal yoğunluğunu, el dedektörü metalin yerini gösterir. X-ray cihazı eşyanın iç görüntüsünü verir, insan üzerinde kullanılmaz. Bu işlemler 5188 sayılı Kanunun 7. maddesindeki yetkilere dayanır."
+    ],
+    [
+     "Kamera ve alarm",
+     "Kamera izler ve kaydeder ama tek başına müdahale etmez. Alarm izleme merkezi gelen ihbarı değerlendirir, teknik bakımdan doğruladığını sorumluluk bölgesindeki genel kolluğa en kısa zamanda bildirir (Yönetmelik m. 23)."
+    ],
+    [
+     "Nokta ve devriye",
+     "Nokta görevi belirli bir yerin sürekli korunmasıdır. Devriye ise bir alanın dolaşılarak denetlenmesidir. Devriyenin saati ve yolu tahmin edilemeyecek biçimde değiştirilir; görülen her aykırılık kayda geçer."
+    ],
+    [
+     "Yangın ve doğal afet",
+     "Yangında önce haber verilir ve can güvenliği sağlanır, sonra güvenliyse başlangıç yangınına müdahale edilir. Asansör kullanılmaz. Deprem sırasında çök, kapan, tutun uygulanır; sarsıntı bitince planlı tahliye yapılır."
+    ],
+    [
+     "Kalabalık yönetimi",
+     "Kalabalıkta en büyük tehlike sıkışmadır. Yoğunluk erken izlenir, giriş ve çıkış yolları ayrılır, acil çıkışlar kilitlenmez. Kısa, sakin ve yön gösteren anonslar paniği azaltır."
+    ],
+    [
+     "Kişi koruma",
+     "Amaç tehditle çatışmak değil, korunan kişiyi tehlikeden uzaklaştırmaktır. Ön araştırma, güzergâh çeşitliliği ve yakın koruma düzeni bu amaca hizmet eder. Saldırıda önce kişi örtülür ve bölgeden çıkarılır."
+    ],
+    [
+     "Etkili iletişim",
+     "Görevli açık, kısa ve saygılı konuşur; göz hizasında durur, karşısındakini dinler. Gerginlikte ses yükseltmek yerine mesafe korunur ve seçenek sunulur. Telsizde önce düşünülür, sonra kısa ve anlaşılır konuşulur."
+    ]
+   ],
+   "mustKnow": [
+    "Güvenlik önlemlerinin dört işlevi caydırma, fark etme, geciktirme ve müdahaledir.",
+    "Risk, olasılık ile zararın birlikte değerlendirilmesidir.",
+    "Koruma ve güvenlik planı hizmetin başlamasından itibaren en geç 30 günde hazırlanır (Yön. m. 12).",
+    "X-ray cihazından yalnız eşya geçirilir.",
+    "El dedektörü metalin vücuttaki yerini bulmaya yarar.",
+    "Özel güvenlik üst aramasını dedektörle yapar (5188 m. 7).",
+    "Şüpheli pakete dokunulmaz, yeri değiştirilmez.",
+    "Tahliyede asansör kullanılmaz.",
+    "Acil çıkış kapıları kilitlenmez ve önü kapatılmaz.",
+    "Deprem anında çök, kapan, tutun uygulanır.",
+    "Kişi korumada öncelik korunan kişiyi tehlikeden uzaklaştırmaktır.",
+    "Uyuşturucu olduğundan şüphelenilen maddeye dokunulmaz, tadına bakılmaz; genel kolluğa haber verilir."
+   ],
+   "haps": [
+    {
+     "f": "Fiziki güvenliğin dört işlevi nedir?",
+     "b": "Caydırma, fark etme, geciktirme, müdahale.",
+     "hot": true
+    },
+    {
+     "f": "Şüpheli paket görülünce ne yapılır?",
+     "b": "Dokunulmaz, çevre boşaltılır, 112 aranır.",
+     "hot": true
+    },
+    {
+     "f": "Koruma planı kaç günde hazırlanır?",
+     "b": "Hizmetin başlamasından itibaren en geç 30 gün (Yön. m. 12)."
+    },
+    {
+     "f": "Kapı dedektörü ile el dedektörü farkı?",
+     "b": "Kapı metalin varlığını, el dedektörü yerini gösterir."
+    },
+    {
+     "f": "Alarm izleme merkezi ihbarı kime bildirir?",
+     "b": "Teknik olarak doğruladığı ihbarı genel kolluğa (Yön. m. 23)."
+    },
+    {
+     "f": "Devriyede temel ilke?",
+     "b": "Saat ve güzergâh tahmin edilemez olmalıdır."
+    },
+    {
+     "f": "Kişi korumada saldırı anında ilk iş?",
+     "b": "Korunan kişiyi örtmek ve bölgeden uzaklaştırmak."
+    },
+    {
+     "f": "Yangında ilk iş?",
+     "b": "Haber vermek ve insanları uyarmak."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bir tesisin çevresine tel örgü çekilmesi, ışıklandırma yapılması ve kapıda görevli bulundurulması hangi ilkeye örnektir?",
+     "o": [
+      "Tek nokta güvenliği",
+      "Gizli koruma",
+      "Katmanlı güvenlik",
+      "Yakın koruma",
+      "Yetki devri"
+     ],
+     "a": 2,
+     "e": "Birbirini destekleyen önlemler iç içe halkalar oluşturur. Biri aşılırsa diğeri devreye girer; bu yaklaşıma katmanlı güvenlik denir.",
+     "l": 1,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Risk değerlendirmesinde birlikte ele alınan iki öge hangisidir?",
+     "o": [
+      "Olasılık ve zarar",
+      "Personel ve maaş",
+      "Kamera ve alarm",
+      "Bina yaşı ve rengi",
+      "Zaman ve ulaşım"
+     ],
+     "a": 0,
+     "e": "Olasılığı düşük ama zararı çok büyük bir olay da yüksek riskli olabilir. Bu nedenle iki öge birlikte düşünülür.",
+     "l": 1,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi önlemin \"geciktirme\" işlevine örnektir?",
+     "o": [
+      "Uyarı levhası",
+      "Hareket algılayıcı",
+      "Olay raporu",
+      "Çelik kapı ve sağlam kilit",
+      "Kimlik kartı baskısı"
+     ],
+     "a": 3,
+     "e": "Çelik kapı saldırganı fark etmez ama ilerlemesini yavaşlatır. Levha caydırır, algılayıcı fark ettirir.",
+     "l": 2,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Özel güvenlik şirketinin koruma ve güvenlik planını hazırlaması için süre hizmetin başlamasından itibaren en geç kaç gündür?",
+     "o": [
+      "7",
+      "30",
+      "15",
+      "45",
+      "60"
+     ],
+     "a": 1,
+     "e": "12. madde otuz günlük süre verir. Plan, valilik istediğinde veya denetimde gösterilmek üzere hazır tutulur.",
+     "l": 2,
+     "k": "Özel Güvenlik Yönetmeliği m. 12"
+    },
+    {
+     "q": "Kapı tipi metal dedektöründen geçen kişide cihaz uyarı verdi. Özel güvenlik görevlisinin sıradaki işlemi hangisidir?",
+     "o": [
+      "Kişiyi hemen gözaltına almak",
+      "Üstünü elle ve soyarak aramak",
+      "Uyarıyı dikkate almamak",
+      "Kimliğine el koymak",
+      "Metal eşyaları çıkarmasını isteyip el dedektörüyle kontrol etmek"
+     ],
+     "a": 4,
+     "e": "Kapı dedektörü metalin varlığını gösterir, yerini el dedektörü belirler. Kanun özel güvenliğe üst aramasında dedektör kullanma yetkisi verir; gözaltı yetkisi yoktur.",
+     "l": 1,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 7"
+    },
+    {
+     "q": "X-ray cihazı ile ilgili hangisi doğrudur?",
+     "o": [
+      "İnsanların geçirilmesi için tasarlanmıştır",
+      "Eşyanın iç görüntüsünü incelemek için kullanılır",
+      "Yalnız metal eşyada çalışır",
+      "Sıvıları hiçbir zaman göstermez",
+      "Görüntüyü yorumlayan kişiye gerek bırakmaz"
+     ],
+     "a": 1,
+     "e": "Cihaz maddeleri yoğunluk ve türüne göre farklı renklerle gösterir. Sonucu yine eğitimli bir görevli yorumlar.",
+     "l": 1,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Alışveriş merkezinde sahipsiz bir çanta bulundu. Görevlinin ilk davranışı hangisi olmalıdır?",
+     "o": [
+      "Çantayı açıp kimlik aramak",
+      "Çantayı danışmaya taşımak",
+      "Üzerine su dökmek",
+      "Dokunmadan çevreyi boşaltmak ve 112'ye haber vermek",
+      "Telsizi çantanın yanında kullanmak"
+     ],
+     "a": 3,
+     "e": "Paketin içeriği bilinmez. Dokunmak veya taşımak tehlikeyi artırabilir. Mesafe alınır, giriş engellenir ve uzman ekip beklenir.",
+     "l": 1,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Alarm izleme merkezine gelen bir ihbarın genel kolluğa bildirilmesinden önce ne yapılır?",
+     "o": [
+      "İhbar değerlendirilir ve teknik bakımdan doğrulanır",
+      "Hizmet alanın yazılı izni beklenir",
+      "Kaymakamlıktan onay alınır",
+      "Ertesi güne bırakılır",
+      "Sigorta şirketi aranır"
+     ],
+     "a": 0,
+     "e": "23. madde merkezin ihbarları değerlendirmesini ve teknik olarak doğrulananları en kısa zamanda genel kolluğa bildirmesini ister. Asılsız alarmlar böylece azalır.",
+     "l": 3,
+     "k": "Özel Güvenlik Yönetmeliği m. 23"
+    },
+    {
+     "q": "Kamera sisteminin güvenlikteki sınırı hangisidir?",
+     "o": [
+      "Gece hiçbir görüntü vermez",
+      "Yalnız iç mekânda çalışır",
+      "Caydırıcı etkisi yoktur",
+      "Kayıtları delil olamaz",
+      "Olayı kaydeder ama tek başına müdahale edemez"
+     ],
+     "a": 4,
+     "e": "Kamera caydırır, izler ve kaydeder; ama görüntüyü izleyen ve harekete geçen insan gerekir. Uygun kayıtlar delil değeri taşıyabilir.",
+     "l": 2,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Devriye görevinde güzergâh ve saatin zaman zaman değiştirilmesinin amacı nedir?",
+     "o": [
+      "Yakıt harcamak",
+      "Görevliyi dinlendirmek",
+      "Tahmin edilmeyi önlemek",
+      "Raporu kısaltmak",
+      "Kamera ihtiyacını kaldırmak"
+     ],
+     "a": 2,
+     "e": "Hep aynı saatte aynı yerden geçen devriye izlenerek atlatılabilir. Düzensizlik caydırıcılığı artırır.",
+     "l": 1,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Nokta görevlisi, yerine gelecek görevli gecikince ne yapmalıdır?",
+     "o": [
+      "Amirine haber verip devralınana kadar noktayı terk etmemelidir",
+      "Vardiyası bittiği için ayrılmalıdır",
+      "Kapıyı kilitleyip gitmelidir",
+      "Ziyaretçiden beklemesini rica etmelidir",
+      "Noktayı temizlik görevlisine bırakmalıdır"
+     ],
+     "a": 0,
+     "e": "Nokta görevi süreklilik ister. Devir teslim yapılmadan ayrılmak korunan yeri açıkta bırakır.",
+     "l": 2,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Yangını ilk fark eden güvenlik görevlisinin öncelik sırası hangisidir?",
+     "o": [
+      "Söndürme, rapor yazma, 112",
+      "Eşyaları kurtarma, alarm, söndürme",
+      "Kapıları kilitleme, bekleme, 112",
+      "Fotoğraf çekme, amiri arama, söndürme",
+      "Alarm ve 112, insanları uyarma, güvenliyse söndürme"
+     ],
+     "a": 4,
+     "e": "Tek başına söndürmeye başlayan kişi haber vermeyi geciktirirse yangın büyüyebilir. Haber verme ve can güvenliği önce gelir.",
+     "l": 2,
+     "k": "Fiziki güvenlik genel ilkeleri; Binaların Yangından Korunması Hakkında Yönetmelik m. 126-128"
+    },
+    {
+     "q": "Tahliyede asansörün kullanılmamasının nedeni hangisidir?",
+     "o": [
+      "Asansörün yavaş olması",
+      "Elektrik kesilince mahsur kalma ve dumanın kabine dolması tehlikesi",
+      "Kabinin yalnız üst katlara gitmesi",
+      "Asansörün itfaiyeye ait olması",
+      "Merdivenin daha aydınlık olması"
+     ],
+     "a": 1,
+     "e": "Asansör boşluğu duman için baca gibi çalışabilir. Elektrik kesintisi kişileri kabinde bırakabilir.",
+     "l": 1,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Deprem sırasında bina içindeki bir kişi için önerilen davranış hangisidir?",
+     "o": [
+      "Merdivene koşmak",
+      "Asansöre binmek",
+      "Çök, kapan, tutun",
+      "Balkona çıkmak",
+      "Pencereden atlamak"
+     ],
+     "a": 2,
+     "e": "Sarsıntı sırasında yaralanmaların bir bölümü koşarken ve merdivende olur. Sağlam bir eşyanın yanında baş ve boyun korunur, sarsıntı bitince çıkılır.",
+     "l": 1,
+     "k": "Afet bilinci genel ilkeleri"
+    },
+    {
+     "q": "Konser çıkışında kapı önünde yoğunluk artıyor. Güvenlik görevlisinin en uygun davranışı hangisidir?",
+     "o": [
+      "Çıkış kapısını kapatmak",
+      "Arkadakileri öne doğru ilerletmek",
+      "Işıkları söndürmek",
+      "Diğer çıkışları açtırıp kalabalığı sakin anonsla yönlendirmek",
+      "Kalabalığın kendiliğinden dağılmasını beklemek"
+     ],
+     "a": 3,
+     "e": "Sıkışma, önde duranların ilerleyememesi ve arkadan gelen baskıyla oluşur. Akışı bölmek ve arkadakileri durdurmak baskıyı azaltır.",
+     "l": 2,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Kalabalıkta paniği azaltan anonsun özelliği hangisidir?",
+     "o": [
+      "Uzun ve ayrıntılı",
+      "Yüksek sesle azarlayan",
+      "Kısa, sakin ve yön gösteren",
+      "Belirsiz ve tahmine dayalı",
+      "Yalnız yabancı dilde"
+     ],
+     "a": 2,
+     "e": "İnsan gerginlikte uzun bilgiyi işleyemez. \"Sağdaki çıkışı kullanın, yürüyerek ilerleyin\" gibi yapılacak işi söyleyen cümle etkilidir.",
+     "l": 1,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Etkinlik sırasında acil çıkış kapısı izinsiz girişleri önlemek için zincirlenmiştir. Bu uygulama nasıl değerlendirilir?",
+     "o": [
+      "Can güvenliğini tehlikeye atar, zincir hemen kaldırılmalıdır",
+      "İzinsiz girişi önlediği için uygundur",
+      "Etkinlik bitene kadar kalabilir",
+      "Anahtar bir görevlideyse sorun olmaz",
+      "Kapı küçükse uygundur"
+     ],
+     "a": 0,
+     "e": "Acil çıkış içeriden kolayca açılabilir olmalıdır. İzinsiz giriş riski görevli veya alarmlı kapı koluyla çözülür; kaçış yolu kapatılmaz.",
+     "l": 2,
+     "k": "Fiziki güvenlik genel ilkeleri; Binaların Yangından Korunması Hakkında Yönetmelik kaçış yolları hükümleri"
+    },
+    {
+     "q": "Kişi koruma görevinde silahlı saldırı başladığında yakın korumanın önceliği nedir?",
+     "o": [
+      "Saldırganı kovalamak",
+      "Saldırganın fotoğrafını çekmek",
+      "Olay yerini incelemek",
+      "Korunan kişiyi örtüp bölgeden uzaklaştırmak",
+      "Tanık toplamak"
+     ],
+     "a": 3,
+     "e": "Görevin amacı kişinin güvenliğidir. Saldırganın peşinden gitmek korunan kişiyi savunmasız bırakır.",
+     "l": 2,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Kişi korumada güzergâhların zaman zaman değiştirilmesi hangi amaca hizmet eder?",
+     "o": [
+      "Yolculuğu uzatmak",
+      "Öngörülebilirliği azaltmak",
+      "Korunan kişiyi gezdirmek",
+      "Trafik cezasından kaçınmak",
+      "Koruma sayısını düşürmek"
+     ],
+     "a": 1,
+     "e": "Aynı yol ve saat, pusu hazırlığını kolaylaştırır. Değişiklik saldırganın plan yapmasını güçleştirir.",
+     "l": 1,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Gidilecek yerin önceden incelenip giriş, çıkış ve en yakın hastanenin belirlenmesine kişi korumada ne ad verilir?",
+     "o": [
+      "Yakın takip",
+      "Çevre temizliği",
+      "Olay yeri incelemesi",
+      "Vardiya devri",
+      "Ön araştırma ve keşif"
+     ],
+     "a": 4,
+     "e": "Ön çalışma, tehlike çıkmadan seçeneklerin bilinmesini sağlar. Olay yeri incelemesi ise olaydan sonra yapılan adli bir iştir.",
+     "l": 2,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Sinirli bir ziyaretçiyle konuşan görevli için hangisi uygun bir davranıştır?",
+     "o": [
+      "Daha yüksek sesle karşılık vermek",
+      "Sakin ses tonuyla dinlemek ve çözüm seçeneği sunmak",
+      "Alay etmek",
+      "Parmağını sallayarak uyarmak",
+      "Sırtını dönüp uzaklaşmak"
+     ],
+     "a": 1,
+     "e": "Ses yükseltmek ve küçümsemek gerginliği büyütür. Dinlendiğini hisseden kişi daha çabuk sakinleşir.",
+     "l": 1,
+     "k": "Etkili iletişim ilkeleri"
+    },
+    {
+     "q": "Telsiz konuşmasında aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kişisel sohbet yapılabilir",
+      "Mesaj olabildiğince uzatılır",
+      "Aynı anda herkes konuşur",
+      "Konuşmadan önce kanalın boş olduğu dinlenir ve mesaj kısa verilir",
+      "Özel bilgiler açıkça tekrarlanır"
+     ],
+     "a": 3,
+     "e": "Telsizde aynı anda bir kişi konuşabilir ve mesajı başkaları da duyabilir. Bu nedenle önce dinlenir, sonra kısa ve gerekli bilgi verilir.",
+     "l": 1,
+     "k": "Etkili iletişim ilkeleri"
+    },
+    {
+     "q": "\"Sizi anlıyorum, bekleme süresi canınızı sıkmış\" diyen görevli hangi iletişim becerisini kullanmaktadır?",
+     "o": [
+      "Empati",
+      "Emir verme",
+      "Yargılama",
+      "Konuyu değiştirme",
+      "Tehdit"
+     ],
+     "a": 0,
+     "e": "Empati, karşıdakinin duygusunu anlayıp bunu belli etmektir. Haklı bulmak anlamına gelmez, yalnızca duyguyu tanır.",
+     "l": 2,
+     "k": "Etkili iletişim ilkeleri"
+    },
+    {
+     "q": "Görevli, bir çantada uyuşturucu olduğundan şüphelendiği toz bulmuştur. Doğru davranış hangisidir?",
+     "o": [
+      "Tadına bakarak doğrulamak",
+      "Koklayarak türünü belirlemek",
+      "Lavaboya dökmek",
+      "Çantayı sahibine geri vermek",
+      "Dokunmadan koruma altına almak ve genel kolluğa bildirmek"
+     ],
+     "a": 4,
+     "e": "Bazı maddeler deri ve solunum yoluyla bile tehlikelidir. Ayrıca madde delildir; tür tespitini laboratuvar yapar.",
+     "l": 1,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 7"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi tek başına uyuşturucu kullanıldığını kanıtlamaz?",
+     "o": [
+      "Laboratuvar sonucunun pozitif çıkması",
+      "Hekim raporuyla saptanan madde",
+      "Gözlerin kızarması",
+      "Kan tahlilinde madde bulunması",
+      "Resmî kriminal rapor"
+     ],
+     "a": 2,
+     "e": "Göz kızarıklığı alerji, uykusuzluk ya da hastalıktan da olabilir. Belirti yalnız dikkat çeker; kesin sonuç hekim ve laboratuvar incelemesiyle ortaya çıkar.",
+     "l": 2,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Özel güvenlik görevlisinin olay yerindeki temel görevi hangisidir?",
+     "o": [
+      "Olay yerini ve delilleri korumak, genel kolluğa bildirmek",
+      "Delilleri toplayıp paketlemek",
+      "Şüphelinin ifadesini almak",
+      "Parmak izi incelemesi yapmak",
+      "Olay yerini temizletmek"
+     ],
+     "a": 0,
+     "e": "7. madde olay yerini ve delilleri koruma yetkisi verir. Delil toplama ve ifade alma adli makamların ve genel kolluğun işidir.",
+     "l": 1,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 7"
+    },
+    {
+     "q": "Aranan kişinin üzerinde suç oluşturan bir eşya bulan özel güvenlik görevlisi ne yapar?",
+     "o": [
+      "Eşyayı imha eder",
+      "Eşyayı hizmet aldığı kuruma satar",
+      "Eşyayı sahibine bırakıp uyarır",
+      "Haftalık raporla bildirir",
+      "Eşyayı emanete alır ve genel kolluğa derhâl bildirir"
+     ],
+     "a": 4,
+     "e": "Emanete alma yetkisi genel kolluğa derhâl bildirme koşuluna bağlıdır. Bildirim yapılmazsa yetki hukuka uygun kullanılmış olmaz.",
+     "l": 2,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 7"
+    },
+    {
+     "q": "Bir özel güvenlik görevlisi görev alanı dışında, izinli olduğu gün bir kişiden kimlik istemiştir. Bu davranış neden hukuka aykırıdır?",
+     "o": [
+      "Kimlik isteme hiçbir zaman mümkün değildir",
+      "Yetkiler yalnız görev süresinde ve görev alanında kullanılabilir",
+      "Yalnız silahlı görevli kimlik isteyebilir",
+      "Kimlik istemek için mahkeme kararı gerekir",
+      "İzinli görevli yalnız pazar günü yetkilidir"
+     ],
+     "a": 1,
+     "e": "9. madde yetkinin yer ve zaman sınırını belirler. İzin gününde kişi, herkes gibi bir vatandaştır.",
+     "l": 2,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 9"
+    },
+    {
+     "q": "Hassas bir odaya yalnız yetkili personelin girmesini sağlayan sistemin adı nedir?",
+     "o": [
+      "Yangın algılama sistemi",
+      "Seslendirme sistemi",
+      "Geçiş kontrol sistemi",
+      "Yağmurlama sistemi",
+      "Topraklama sistemi"
+     ],
+     "a": 2,
+     "e": "Kart, şifre veya biyometrik okuyucu kimin nereye ne zaman girdiğini denetler ve kaydeder. Yağmurlama yangın söndürme içindir.",
+     "l": 1,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Bir kartla iki kişinin art arda geçmesini önlemek için en uygun önlem hangisidir?",
+     "o": [
+      "Işıkları azaltmak",
+      "Kapıyı sürekli açık tutmak",
+      "Kart sayısını artırmak",
+      "Turnike ve görevli denetimi",
+      "Kamerayı kapatmak"
+     ],
+     "a": 3,
+     "e": "Yetkilinin arkasından geçme, geçiş kontrolünün sık görülen zayıflığıdır. Turnike geçişi tek kişiyle sınırlar.",
+     "l": 2,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Çevre aydınlatmasının güvenlikteki temel yararı hangisidir?",
+     "o": [
+      "Yangını söndürmesi",
+      "Kilit ihtiyacını kaldırması",
+      "Caydırıcılığı ve görünürlüğü artırması",
+      "Personel kimliğini doğrulaması",
+      "Ses kaydı yapması"
+     ],
+     "a": 2,
+     "e": "Karanlık bölge gizlenmeyi kolaylaştırır. Aydınlatma hem fark edilme riskini artırarak caydırır hem de kamera ve görevlinin görmesini sağlar.",
+     "l": 1,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Telefonla bomba ihbarı alan görevli için hangisi en yararlı davranıştır?",
+     "o": [
+      "Konuşmayı uzatıp ayrıntıları not etmek ve hemen kolluğa bildirmek",
+      "Telefonu hemen kapatmak",
+      "İhbarı şaka sayıp kaydetmemek",
+      "Binada tek başına bomba aramak",
+      "İhbarcıyı tehdit etmek"
+     ],
+     "a": 0,
+     "e": "Arayanın sözleri, arka plan sesleri, saat ve verilen süre incelemeye yardım eder. Değerlendirme ve arama uzman kolluk birimlerinin işidir.",
+     "l": 2,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Olay raporunda bulunması gereken ögeler hangisinde doğru verilmiştir?",
+     "o": [
+      "Tahmin, yorum, söylenti",
+      "Yalnız görevlinin görüşü",
+      "Yalnız tarih ve imza",
+      "Ne, nerede, ne zaman, kim, nasıl, neden",
+      "Yalnız fotoğraf"
+     ],
+     "a": 3,
+     "e": "Rapor 5N1K sorularını cevaplar ve görülenle duyulanı ayırır. Yorum yazılacaksa yorum olduğu belirtilir.",
+     "l": 1,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Aşağıdaki rapor cümlelerinden hangisi nesneldir?",
+     "o": [
+      "Kişi hırsıza benziyordu",
+      "Kişi saat 21.40'ta B kapısından girdi ve kırmızı ceket giyiyordu",
+      "Kişi mutlaka suçluydu",
+      "Kişi çok kötü niyetliydi",
+      "Kişi herhâlde kaçacaktı"
+     ],
+     "a": 1,
+     "e": "Nesnel cümle gözlenebilir ve doğrulanabilir bilgi taşır. Diğerleri kişisel yargı veya tahmindir.",
+     "l": 2,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Tahliye edilen bir binada toplanma bölgesinde yapılacak ilk iş hangisidir?",
+     "o": [
+      "Eşya almak için binaya dönmek",
+      "Araçları çıkarmak",
+      "Herkesi evine göndermek",
+      "Binanın kapılarını kilitlemek",
+      "Sayım yapıp eksik kişileri yetkili ekibe bildirmek"
+     ],
+     "a": 4,
+     "e": "İçeride kalan olup olmadığı ancak sayımla anlaşılır ve arama ekibine yön verir. Yetkili izin vermeden binaya dönülmez.",
+     "l": 2,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Risk matrisinde olasılığı 2, etkisi 5 olan tehlike ile olasılığı 4, etkisi 2 olan tehlike karşılaştırılıyor. Çarpım yöntemine göre hangisi doğrudur?",
+     "o": [
+      "İkincinin olasılığı yüksek olduğundan öncelik ondadır",
+      "Birincinin riski 10, ikincinin 8 olduğundan öncelik birincidedir",
+      "İki risk eşittir",
+      "Birincinin riski 7, ikincinin 6'dır",
+      "Etki dikkate alınmaz"
+     ],
+     "a": 1,
+     "e": "Çarpım yönteminde risk, olasılık ile etkinin çarpımıdır: 2 × 5 = 10 ve 4 × 2 = 8. Toplama yapıldığında 7 ve 6 bulunur; bu, sık yapılan yanlıştır.",
+     "l": 3,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Hastanede bir hasta yakını görevliye saldırmaya hazırlanmaktadır. Zor kullanmanın hukuka uygun olması için hangisi aranır?",
+     "o": [
+      "Amirin yazılı emrinin bulunması",
+      "Kişinin sabıkalı olması",
+      "Olayın gece olması",
+      "Saldırıyla orantılı ve onu durdurmaya yetecek ölçüde olması",
+      "Hastane yönetiminin onay vermesi"
+     ],
+     "a": 3,
+     "e": "5188 m. 7 zor kullanmayı meşru savunma gibi hukuk kurallarına bağlar. Bu kurallarda zorunluluk ve orantı aranır; saldırı bitince zor kullanma da biter.",
+     "l": 3,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 7; TCK m. 25"
+    },
+    {
+     "q": "Güvenlik önlemleriyle ilgili ifadeler:\nI. Kamera tabelası caydırıcı etki yapar.\nII. Hareket algılayıcı fark etme işlevi görür.\nIII. Çelik kasa geciktirme işlevi görür.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Üç ifade de doğrudur. Bir önlem birden çok işlev taşıyabilir; örneğin görünür kamera hem caydırır hem kaydeder.",
+     "l": 2,
+     "k": "Fiziki güvenlik genel ilkeleri"
+    },
+    {
+     "q": "Özel güvenlik yetkileriyle ilgili ifadeler:\nI. Spor müsabakasında girişte kimlik sorulabilir.\nII. Yakalanan kişi özel güvenlikçe sorgulanır.\nIII. Terk edilmiş eşya emanete alınabilir.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "I ve III 7. maddede sayılan yetkilerdendir. II yanlıştır: yakalanan kişi genel kolluğa teslim edilir, sorgu özel güvenliğin işi değildir.",
+     "l": 3,
+     "k": "5188 s. Özel Güvenlik Hizmetlerine Dair Kanun m. 7, 9"
+    },
+    {
+     "q": "Tahliye planıyla ilgili ifadeler:\nI. Toplanma bölgesi önceden belirlenir.\nII. Hareket güçlüğü olan kişiler için ayrı düzen kurulur.\nIII. Plan bir kez yazıldıktan sonra denenmesine gerek yoktur.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Plan tatbikatla sınanmazsa eksikleri olay anında ortaya çıkar. Yönetmelik binalarda yılda en az bir tatbikat ister.",
+     "l": 3,
+     "k": "Binaların Yangından Korunması Hakkında Yönetmelik m. 129"
+    }
+   ]
+  }
+ ]
+}

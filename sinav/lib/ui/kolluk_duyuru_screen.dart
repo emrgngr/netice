@@ -10,6 +10,8 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../core/sinav_mevzuat.dart';
+import 'sinav_bilgi_screen.dart';
 import '../core/content.dart';
 import '../core/kolluk_duyuru.dart';
 import '../core/kolluk_sartlar.dart';
@@ -952,6 +954,10 @@ class KollukSartScreen extends StatelessWidget {
             if (sart != null && sart.bilgiler.isNotEmpty) ...[
               SectionTitle(tr('Bir bakışta')),
               TileGrid(minTile: 220, wide: 3, children: [for (final b in sart.bilgiler) _BilgiKarti(b: b)]),
+            ],
+            if (sinavMevzuati(sinav) != null) ...[
+              const SizedBox(height: 14),
+              SinavBilgiKarti(examId: sinav),
             ],
             if (sart != null && sart.yollar.isNotEmpty) ...[
               SectionTitle(tr('Başvuru yolları')),

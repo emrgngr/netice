@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../core/sinav_mevzuat.dart';
+import 'sinav_bilgi_screen.dart';
 import '../core/content.dart';
 import '../core/models.dart';
 import 'scope.dart';
@@ -114,6 +116,12 @@ class _PickerSheetState extends State<_PickerSheet> {
                 if (!e.hasContent) ...[const SizedBox(height: 6), Pill(tr('İçerik yakında'), bg: c.line, fg: c.sub)],
               ]),
             ),
+            if (sinavMevzuati(e.id) != null)
+              IconButton(
+                tooltip: tr('Sınav bilgi kartı'),
+                onPressed: () => SinavBilgiScreen.open(context, e.id),
+                icon: Icon(Icons.info_outline_rounded, color: c.accInk),
+              ),
             if (p.exams.contains(e.id))
               IconButton(
                 tooltip: tr('Takvim'),
