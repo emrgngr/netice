@@ -65,6 +65,32 @@ def icerik():
         ids |= set(re.findall(r"'([^']+)'", liste))
         for ad in re.findall(r"\.\.\.(_\w+)", liste):
             ids |= set(sabit[ad])
+    # Seçme dersler (Content.secmeDersler, ör. 'aiit') ayrı dosya değildir:
+    # konuları başka derslerde durur. O derslerin dosyaları derlemede kalmalı.
+    secme_blok = re.search(r"secmeDersler = <[^{]*\{(.*?)\n  \};", src, re.S)
+    secme = {}
+    if secme_blok:
+        for m in re.finditer(r"'(\w+)': \('[^']*', 0x\w+, \[([^\]]*)\]\)", secme_blok.group(1)):
+            secme[m.group(1)] = set(re.findall(r"'([^']+)'", m.group(2)))
+    gerekli = set()
+    for k in ids & secme.keys():
+        gerekli |= secme[k]
+    ids -= secme.keys()
+    if gerekli:
+        for ad in sorted(os.listdir('lib/content')):
+            if not ad.endswith('.g.dart') or ad == 'all.g.dart':
+                continue
+            ders = None
+            for satir in open(os.path.join('lib/content', ad), encoding='utf-8'):
+                m = re.match(r"const subject_(\w+) = Subject\(", satir)
+                if m:
+                    ders = m.group(1)
+                m = re.match(r"\s*Topic\(id: '([^']+)'", satir)
+                if m and ders and m.group(1) in gerekli:
+                    ids.add(ders)
+                    gerekli.discard(m.group(1))
+        if gerekli:
+            sys.exit(f'Seçme derslerin bulunamayan konuları: {sorted(gerekli)}')
     yol = 'lib/content/all.g.dart'
     satirlar = open(yol, encoding='utf-8').read().split('\n')
     tum = [l for l in satirlar if re.fullmatch(r"  subject_\w+,", l)]
