@@ -5,6 +5,8 @@ Kullanım (sinav/ içinde, yalnız derleme makinesinde; değişiklikler depoya
 gönderilmez):
     python3 tool/kolluk/kimlik.py
     flutter build apk --release --dart-define=NETICE_APP=kolluk
+Yalnız ders listesini denetlemek için (dosya değiştirmez):
+    python3 tool/kolluk/kimlik.py --denetle
 
 Değiştirdikleri: Android uygulama kimliği ve adı, iOS/macOS paket kimliği ve
 adı, Windows program adı ve pencere başlığı, MSIX (Microsoft Store) kimliği,
@@ -12,11 +14,10 @@ tüm platformların simgeleri (assets/brand/kolluk_simge_1024.png'den).
 Uygulamanın içindeki ad ve içerik ise lib/core/flavor.dart'tan gelir
 (--dart-define=NETICE_APP=kolluk).
 """
+import glob
 import os
 import re
 import sys
-
-from PIL import Image, ImageDraw
 
 # --- Üçüncü uygulamanın kimliği (lib/core/flavor.dart ile aynı tutulur) ---
 AD = 'Netice Kolluk'
@@ -39,6 +40,8 @@ def degistir(yol, eski, yeni, sayi=None, regex=False):
 
 
 def yuvarlak(im, oran=0.2237):
+    from PIL import Image, ImageDraw
+
     im = im.convert('RGBA')
     w = im.size[0]
     buyuk = Image.new('L', (w * 4, w * 4), 0)
@@ -47,12 +50,27 @@ def yuvarlak(im, oran=0.2237):
     return im
 
 
-def icerik():
+def konu_dersleri(konular):
+    """Verilen konuları içeren gerçek dersler (lib/content/<ders>.g.dart)."""
+    kalan, dersler = set(konular), set()
+    for yol in sorted(glob.glob('lib/content/*.g.dart')):
+        bulunan = kalan & set(re.findall(r"\bid: '(\w+)'", open(yol, encoding='utf-8').read()))
+        if bulunan:
+            dersler.add(os.path.basename(yol)[: -len('.g.dart')])
+            kalan -= bulunan
+    if kalan:
+        sys.exit(f'lib/content içinde bulunamayan konular: {sorted(kalan)}')
+    return dersler
+
+
+def icerik(yaz=True):
     """lib/content/all.g.dart'ı yalnız kolluk sınavlarının dersleriyle yeniden yazar.
 
     Netice Sınav'ın 120'yi aşkın dersi derlemeye girmez; uygulama boyutu küçülür.
     Hangi derslerin kalacağı lib/core/content.dart'taki 'Güvenlik' grubu
     sınavlarının subjectIds listelerinden okunur (Content.exams ile aynı süzgeç).
+    Seçme derslerin (Content.secmeDersler) kendi dosyası yoktur; konularını
+    aldıkları dersler derlemede kalır. yaz=False yalnız denetler.
     """
     src = open('lib/core/content.dart', encoding='utf-8').read()
     sabit = {m.group(1): re.findall(r"'([^']+)'", m.group(2)) for m in re.finditer(r"static const (_\w+) = \[([^\]]*)\];", src)}
@@ -65,6 +83,10 @@ def icerik():
         ids |= set(re.findall(r"'([^']+)'", liste))
         for ad in re.findall(r"\.\.\.(_\w+)", liste):
             ids |= set(sabit[ad])
+    blok = re.search(r"static const secmeDersler = .*?\{\n(.*?)\n  \};", src, re.S).group(1)
+    secme = {m.group(1): re.findall(r"'(\w+)'", m.group(2)) for m in re.finditer(r"^    '(\w+)': \(.*\[([^\]]*)\]\),$", blok, re.M)}
+    konular = {k for ad in ids & set(secme) for k in secme[ad]}
+    ids = (ids - set(secme)) | konu_dersleri(konular)
     yol = 'lib/content/all.g.dart'
     satirlar = open(yol, encoding='utf-8').read().split('\n')
     tum = [l for l in satirlar if re.fullmatch(r"  subject_\w+,", l)]
@@ -80,11 +102,14 @@ def icerik():
     yok = ids - {re.fullmatch(r"  subject_(\w+),", l).group(1) for l in tum}
     if yok:
         sys.exit(f'all.g.dart içinde bulunamayan dersler: {sorted(yok)}')
-    open(yol, 'w', encoding='utf-8').write('\n'.join(kalan))
+    if yaz:
+        open(yol, 'w', encoding='utf-8').write('\n'.join(kalan))
     print(f'İçerik: {len(ids)} / {len(tum)} ders derlemeye giriyor')
 
 
 def simgeler():
+    from PIL import Image
+
     kaynak = Image.open(SIMGE).convert('RGB')
     if kaynak.size != (1024, 1024):
         sys.exit(f'{SIMGE} 1024×1024 olmalı')
@@ -111,6 +136,9 @@ def main():
         sys.stdout.reconfigure(encoding='utf-8')
     if not os.path.exists('pubspec.yaml') or 'netice_sinav' not in open('pubspec.yaml', encoding='utf-8').read():
         sys.exit('sinav/ klasöründe çalıştırın')
+    if '--denetle' in sys.argv:
+        icerik(yaz=False)
+        return
     # Android
     degistir('android/app/build.gradle.kts', 'applicationId = "com.netice.sinav"', f'applicationId = "{KIMLIK}"', 1)
     degistir('android/app/src/main/AndroidManifest.xml', 'android:label="Netice Sınav"', f'android:label="{AD}"')
