@@ -7,6 +7,7 @@ import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
+import '../l10n/l10n.dart';
 import 'promo_feed.dart';
 
 export 'promo_feed.dart';
@@ -299,6 +300,9 @@ class Ad {
     }
     return true;
   }
+
+  /// Hedef dili bu cihazın diliyle uyuşuyor mu (dosyası indirilmeye değer mi)?
+  bool speaks(String lang) => languages.isEmpty || languages.contains(lang);
 
   bool matches(AdAudience a) {
     if (!runningAt(a.now)) return false;
@@ -1202,7 +1206,8 @@ class AdService extends ChangeNotifier {
           }
           continue;
         }
-        if (!download || !a.runningAt(DateTime.now())) continue;
+        // Başka dildeki kullanıcılara ait görseller bu cihaza indirilmez.
+        if (!download || !a.runningAt(DateTime.now()) || !a.speaks(L10n.code)) continue;
         try {
           final r = await http.get(Uri.parse(src)).timeout(const Duration(minutes: 3));
           if (r.statusCode == 200 && r.bodyBytes.isNotEmpty) {

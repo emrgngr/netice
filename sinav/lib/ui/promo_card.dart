@@ -55,7 +55,8 @@ class _PromoCardState extends State<PromoCard> {
         final preview = widget.feed != null;
         if (!preview && (PromoCard._hidden || !set.promoCard)) return const SizedBox.shrink();
         final feed = widget.feed ?? set.promo;
-        if (feed != null) return _products(context, feed, set, preview);
+        // Mağaza ürünleri Türkçedir; yabancı dilde Netice ailesi kartı kalır.
+        if (feed != null && (preview || L10n.code == 'tr')) return _products(context, feed, set, preview);
         return _family(context);
       },
     );
