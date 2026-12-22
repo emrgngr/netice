@@ -16,6 +16,7 @@ jobs:
   sim:
     name: Simülatör (${{ matrix.uyg }})
     runs-on: macos-latest
+    timeout-minutes: 75
     strategy:
       fail-fast: false
       matrix:
@@ -37,41 +38,43 @@ jobs:
           flutter build ios --simulator --debug $F 2>&1 | tail -20
           ls build/ios/iphonesimulator
       - name: Aç ve izle
+        timeout-minutes: 40
         run: |
           set +e
-          xcrun simctl list runtimes
           RT=$(xcrun simctl list runtimes -j | python3 -c "import json,sys;r=[x for x in json.load(sys.stdin)['runtimes'] if x['platform']=='iOS' and x['isAvailable']];print(r[-1]['identifier'])")
           APP=$(ls -d build/ios/iphonesimulator/*.app | head -1)
           BID=$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$APP/Info.plist")
           echo "runtime=$RT app=$APP bid=$BID"
+          xcrun simctl list devicetypes | grep -E "iPad|iPhone" | tail -30
           mkdir -p ../rapor
-          for DEV in "iPad Air 11-inch (M3)" "iPad (A16)" "iPhone 16e" "iPhone 17 Pro"; do
-            DT=$(xcrun simctl list devicetypes -j | python3 -c "import json,sys;d=[x for x in json.load(sys.stdin)['devicetypes'] if x['name']==sys.argv[1]];print(d[0]['identifier'] if d else '')" "$DEV")
-            [ -z "$DT" ] && { echo "yok: $DEV"; continue; }
-            for LOC in en_US tr_TR; do
-              U=$(xcrun simctl create "t" "$DT" "$RT")
-              L=${LOC%_*}
-              xcrun simctl boot $U; xcrun simctl bootstatus $U -b >/dev/null
-              xcrun simctl spawn $U defaults write -g AppleLanguages -array $L
-              xcrun simctl spawn $U defaults write -g AppleLocale $LOC
-              xcrun simctl install $U "$APP"
-              xcrun simctl launch --console-pty $U $BID > ../rapor/konsol_${DEV// /_}_$LOC.txt 2>&1 &
-              LP=$!
-              sleep 120
-              PID=$(xcrun simctl spawn $U launchctl list | grep "$BID" | awk '{print $1}')
-              xcrun simctl io $U screenshot ../rapor/ekran_${DEV// /_}_$LOC.png
-              if [ -n "$PID" ] && [ "$PID" != "-" ]; then S=CALISIYOR; else S=COKTU; fi
-              echo "$DEV $LOC: $S (pid=$PID)" | tee -a ../rapor/ozet.txt
-              echo "- $DEV $LOC: **$S**" >> "$GITHUB_STEP_SUMMARY"
-              kill $LP 2>/dev/null
-              xcrun simctl spawn $U log show --last 3m --predicate 'process == "Runner" OR eventMessage CONTAINS "Runner" OR eventMessage CONTAINS[c] "jetsam"' --style compact 2>/dev/null | tail -300 > ../rapor/log_${DEV// /_}_$LOC.txt
-              xcrun simctl shutdown $U; xcrun simctl delete $U
+          denetle() {
+            DEV="$1"; LOC="$2"; L=${LOC%_*}; AD="${DEV// /_}_$LOC"
+            DT=$(xcrun simctl list devicetypes -j | python3 -c "import json,sys;d=[x for x in json.load(sys.stdin)['devicetypes'] if x['name'].startswith(sys.argv[1])];print(d[-1]['identifier'] if d else '')" "$DEV")
+            [ -z "$DT" ] && { echo "yok: $DEV"; return; }
+            U=$(xcrun simctl create t "$DT" "$RT")
+            xcrun simctl boot $U; sleep 40
+            xcrun simctl spawn $U defaults write -g AppleLanguages -array $L
+            xcrun simctl spawn $U defaults write -g AppleLocale $LOC
+            xcrun simctl install $U "$APP"
+            for TUR in 1 2; do
+              OUT=$(xcrun simctl launch --terminate-running-process --stdout=$PWD/../rapor/out_${AD}_$TUR.txt --stderr=$PWD/../rapor/err_${AD}_$TUR.txt $U $BID 2>&1)
+              PID=${OUT##*: }
+              echo "[$AD tur $TUR] launch: $OUT"
+              sleep 75
+              if ps -p "$PID" >/dev/null 2>&1; then S=CALISIYOR; else S=COKTU; fi
+              xcrun simctl io $U screenshot ../rapor/ekran_${AD}_$TUR.png >/dev/null 2>&1
+              echo "SONUC $AD tur $TUR: $S" | tee -a ../rapor/ozet.txt
+              echo "- $AD açılış $TUR: **$S**" >> "$GITHUB_STEP_SUMMARY"
+              tail -25 ../rapor/out_${AD}_$TUR.txt ../rapor/err_${AD}_$TUR.txt
             done
-          done
+            xcrun simctl shutdown $U; xcrun simctl delete $U
+          }
+          denetle "iPad Air 11-inch" en_US
+          denetle "iPhone 16e" en_US
+          denetle "iPhone 17 Pro" tr_TR
+          ls ~/Library/Logs/DiagnosticReports/ 2>/dev/null
           cp ~/Library/Logs/DiagnosticReports/*.ips ../rapor/ 2>/dev/null
-          ls ../rapor
-          grep -h -A60 "Exception\|exception\|termination" ../rapor/*.ips 2>/dev/null | head -200
-          for f in ../rapor/konsol_*; do echo "== $f"; tail -40 "$f"; done
+          for f in ../rapor/*.ips; do [ -f "$f" ] || continue; echo "== $f"; head -c 6000 "$f"; echo; done
       - uses: actions/upload-artifact@v4
         if: always()
         with:
