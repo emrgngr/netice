@@ -69,7 +69,9 @@ Future<void> main() async {
     SearchWorker.instance.start();
     Future.delayed(const Duration(milliseconds: 300), KollukKutuphane.instance.hazirla);
   } else {
-    Future.delayed(const Duration(milliseconds: 800), SearchWorker.instance.start);
+    // Açılış animasyonu bitince kurulur: açılışta bellek ve işlemci yükü
+    // üst üste binmesin (arama açılırsa dizin o anda da başlar).
+    unawaited(SplashScreen.finished.timeout(const Duration(seconds: 6), onTimeout: () {}).then((_) => SearchWorker.instance.start()));
   }
 }
 
