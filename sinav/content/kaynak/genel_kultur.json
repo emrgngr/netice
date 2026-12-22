@@ -1,0 +1,663 @@
+{
+ "id": "genel_kultur",
+ "name": "Genel Kültür ve Güncel Bilgiler",
+ "color": "0xFF0F766E",
+ "topics": [
+  {
+   "id": "gk_kultur_sosyoekonomik",
+   "title": "Genel, Kültürel ve Sosyoekonomik Bilgiler",
+   "minutes": 9,
+   "kaynak": "Kamu sınavlarının genel kültür kapsamı; kurumların kuruluş belgeleri; UNESCO listeleri; temel ekonomi kavramları",
+   "summary": [
+    [
+     "Güncel bilgiler nasıl sorulur?",
+     "ÖSYM sınavlarında bu başlık Türkiye ve dünyayla ilgili genel, kültürel ve güncel sosyoekonomik konuları kapsar. Sorular magazin değil, kurum, eser, miras, ödül, çevre ve ekonomi kavramı üzerinden gelir. Kalıcı bilgi önce öğrenilir, güncel olan ona eklenir."
+    ],
+    [
+     "Birleşmiş Milletler ailesi",
+     "Birleşmiş Milletler 24 Ekim 1945'te kuruldu, merkezi New York'tadır. Eğitim ve kültür için UNESCO Paris'te, sağlık için WHO Cenevre'de, gıda ve tarım için FAO Roma'da, çocuklar için UNICEF New York'ta çalışır."
+    ],
+    [
+     "Bölgesel ve ekonomik örgütler",
+     "NATO'nun merkezi Brüksel'dedir, Türkiye 1952'de üye oldu. Avrupa Konseyi Strazburg'dadır ve Avrupa Birliğinden ayrı bir örgüttür. OECD Paris'te, IMF ile Dünya Bankası Washington'da, İslam İşbirliği Teşkilatı Cidde'dedir."
+    ],
+    [
+     "Merkezi Türkiye'de olan örgütler",
+     "Karadeniz Ekonomik İşbirliği Örgütü, D-8 ve Türk Devletleri Teşkilatının sekretaryaları İstanbul'dadır. Ekonomik İşbirliği Teşkilatının merkezi Tahran, TÜRKSOY'un merkezi ise Ankara'dadır."
+    ],
+    [
+     "Dünya mirası",
+     "Türkiye'nin ilk kayıtları 1985'te İstanbul'un tarihî alanları, Göreme ve Kapadokya ile Divriği Ulu Camii ve Darüşşifası oldu. Göreme ve Pamukkale karma miras sayılır. Çatalhöyük 2012, Efes 2015, Göbeklitepe 2018 kayıtlıdır."
+    ],
+    [
+     "Somut olmayan miras",
+     "Gelenek, gösteri ve el sanatlarını kapsar. Meddahlık, Mevlevi Sema Törenleri, Karagöz, Kırkpınar yağlı güreşleri, Mesir Macunu Festivali, Türk kahvesi, ebru ve çini Türkiye'nin kayıtlı ögelerindendir."
+    ],
+    [
+     "Edebiyat, sanat ve bilim",
+     "Orhan Pamuk 2006 Nobel Edebiyat, Aziz Sancar 2015 Nobel Kimya Ödülü'nü aldı. Yol 1982'de, Kış Uykusu 2014'te Cannes'da Altın Palmiye kazandı. Kaplumbağa Terbiyecisi Osman Hamdi Bey'in tablosudur."
+    ],
+    [
+     "Ekonomi kavramları",
+     "Enflasyon fiyatlar genel düzeyinin sürekli artışıdır. GSYH bir ülke sınırları içinde belirli sürede üretilen nihai mal ve hizmetlerin değeridir. Cari açık, dış dünyayla mal, hizmet ve gelir işlemlerinde giderin geliri aşmasıdır."
+    ],
+    [
+     "Çevre sözleşmeleri",
+     "Ramsar sulak alanları, Montreal Protokolü ozon tabakasını, Kyoto Protokolü sera gazlarını, Paris Anlaşması küresel ısınmanın sınırlandırılmasını konu alır. CITES nesli tehlikedeki türlerin ticaretini düzenler."
+    ]
+   ],
+   "mustKnow": [
+    "Birleşmiş Milletler 24 Ekim 1945'te kuruldu, merkezi New York'tur.",
+    "UNESCO'nun merkezi Paris, WHO'nun merkezi Cenevre'dir.",
+    "Türkiye NATO'ya 1952'de üye oldu.",
+    "Avrupa Konseyi ile Avrupa Birliği farklı örgütlerdir; Türkiye Avrupa Konseyi üyesidir.",
+    "Karadeniz Ekonomik İşbirliği Örgütünün merkezi İstanbul'dur.",
+    "Göbeklitepe 2018'de Dünya Miras Listesi'ne girdi ve Şanlıurfa'dadır.",
+    "Çatalhöyük Konya'da, Efes İzmir'dedir.",
+    "Orhan Pamuk 2006'da Nobel Edebiyat Ödülü'nü aldı.",
+    "Aziz Sancar 2015'te DNA onarımı çalışmalarıyla Nobel Kimya Ödülü'nü paylaştı.",
+    "Enflasyonun düşmesi fiyatların düşmesi değil, daha yavaş artması demektir.",
+    "Ramsar Sözleşmesi sulak alanlarla ilgilidir.",
+    "Montreal Protokolü ozon tabakasını korumayı amaçlar."
+   ],
+   "haps": [
+    {
+     "f": "UNESCO'nun merkezi neresidir?",
+     "b": "Paris.",
+     "hot": true
+    },
+    {
+     "f": "Göbeklitepe hangi ildedir?",
+     "b": "Şanlıurfa; 2018'de Dünya Miras Listesi'ne girdi.",
+     "hot": true
+    },
+    {
+     "f": "Türkiye NATO'ya ne zaman üye oldu?",
+     "b": "1952."
+    },
+    {
+     "f": "KEİ, D-8 ve Türk Devletleri Teşkilatı sekretaryaları nerede?",
+     "b": "İstanbul."
+    },
+    {
+     "f": "Nobel ödüllü iki Türk bilim ve edebiyat insanı?",
+     "b": "Aziz Sancar (Kimya, 2015), Orhan Pamuk (Edebiyat, 2006)."
+    },
+    {
+     "f": "Enflasyon nedir?",
+     "b": "Fiyatlar genel düzeyinin sürekli artmasıdır."
+    },
+    {
+     "f": "Ramsar neyi korur?",
+     "b": "Sulak alanları."
+    },
+    {
+     "f": "Altın Palmiye kazanan Türk filmleri?",
+     "b": "Yol (1982) ve Kış Uykusu (2014)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "UNESCO'nun merkezi hangi şehirdedir?",
+     "o": [
+      "Cenevre",
+      "New York",
+      "Paris",
+      "Roma",
+      "Viyana"
+     ],
+     "a": 2,
+     "e": "UNESCO eğitim, bilim ve kültür örgütüdür ve Paris'tedir. Cenevre'de WHO ve ILO, Roma'da FAO bulunur.",
+     "l": 1,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Dünya Sağlık Örgütünün (WHO) merkezi aşağıdakilerden hangisidir?",
+     "o": [
+      "Cenevre",
+      "Paris",
+      "Londra",
+      "Brüksel",
+      "Washington"
+     ],
+     "a": 0,
+     "e": "WHO 1948'de kuruldu ve merkezi Cenevre'dedir. Brüksel'de NATO, Washington'da IMF ve Dünya Bankası vardır.",
+     "l": 1,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Birleşmiş Milletler Günü olarak kutlanan 24 Ekim hangi olayla ilgilidir?",
+     "o": [
+      "NATO'nun kurulması",
+      "Berlin Duvarı'nın yıkılması",
+      "İlk BM Genel Kurulu toplantısı",
+      "BM Antlaşması'nın 1945'te yürürlüğe girmesi",
+      "Milletler Cemiyetinin kurulması"
+     ],
+     "a": 3,
+     "e": "Antlaşma 26 Haziran 1945'te San Francisco'da imzalanmış, 24 Ekim 1945'te yürürlüğe girmiştir. NATO 1949'da kuruldu.",
+     "l": 2,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Birleşmiş Milletler Güvenlik Konseyinin daimî üyeleri arasında hangisi yoktur?",
+     "o": [
+      "Fransa",
+      "Almanya",
+      "Çin",
+      "Rusya",
+      "Birleşik Krallık"
+     ],
+     "a": 1,
+     "e": "Beş daimî üye ABD, Rusya, Çin, Fransa ve Birleşik Krallık'tır. Almanya zaman zaman geçici üye olur.",
+     "l": 1,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Türkiye NATO'ya hangi yılda üye olmuştur?",
+     "o": [
+      "1945",
+      "1949",
+      "1963",
+      "1974",
+      "1952"
+     ],
+     "a": 4,
+     "e": "NATO 1949'da kuruldu, Türkiye 1952'de Yunanistan ile birlikte katıldı. 1945 BM'nin kuruluş yılıdır.",
+     "l": 1,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Avrupa İnsan Hakları Mahkemesi hangi örgütün çatısı altındadır?",
+     "o": [
+      "Avrupa Birliği",
+      "Avrupa Konseyi",
+      "NATO",
+      "OECD",
+      "AGİT"
+     ],
+     "a": 1,
+     "e": "Mahkeme Strazburg'da ve Avrupa Konseyine bağlıdır. Avrupa Birliğinin mahkemesi ise Lüksemburg'daki Avrupa Birliği Adalet Divanıdır.",
+     "l": 2,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Avrupa Birliği'nin yargı organı olan Adalet Divanı hangi şehirdedir?",
+     "o": [
+      "Strazburg",
+      "Lahey",
+      "Brüksel",
+      "Lüksemburg",
+      "Viyana"
+     ],
+     "a": 3,
+     "e": "Lahey'de Uluslararası Adalet Divanı, Strazburg'da Avrupa İnsan Hakları Mahkemesi vardır. Üç mahkeme sık karıştırılır.",
+     "l": 3,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Aşağıdaki örgütlerden hangisinin sekretaryası İstanbul'dadır?",
+     "o": [
+      "Karadeniz Ekonomik İşbirliği Örgütü",
+      "İslam İşbirliği Teşkilatı",
+      "OPEC",
+      "Ekonomik İşbirliği Teşkilatı",
+      "TÜRKSOY"
+     ],
+     "a": 0,
+     "e": "İİT Cidde'de, OPEC Viyana'da, Ekonomik İşbirliği Teşkilatı Tahran'da, TÜRKSOY Ankara'dadır.",
+     "l": 2,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Petrol İhraç Eden Ülkeler Örgütünün (OPEC) merkezi neresidir?",
+     "o": [
+      "Riyad",
+      "Cenevre",
+      "Kuveyt",
+      "Londra",
+      "Viyana"
+     ],
+     "a": 4,
+     "e": "Örgüt 1960'ta Bağdat'ta kuruldu, merkezi sonradan Viyana'ya taşındı. Merkezin petrol üreten bir ülkede olmaması şaşırtıcı bulunur.",
+     "l": 2,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "IMF'nin temel görevi aşağıdakilerden hangisiyle en iyi açıklanır?",
+     "o": [
+      "Salgın hastalıklarla mücadele etmek",
+      "Dünya mirasını korumak",
+      "Uluslararası para sisteminin istikrarını gözetmek ve ödeme güçlüğündeki ülkelere kaynak sağlamak",
+      "Barış gücü göndermek",
+      "Çalışma yaşamının standartlarını belirlemek"
+     ],
+     "a": 2,
+     "e": "Salgınlar WHO'nun, dünya mirası UNESCO'nun, barış gücü BM'nin, çalışma standartları ILO'nun alanıdır.",
+     "l": 2,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "ILO kısaltması hangi alanda çalışan örgütü gösterir?",
+     "o": [
+      "Çalışma yaşamı",
+      "Sivil havacılık",
+      "Gıda ve tarım",
+      "Mülteciler",
+      "Fikrî haklar"
+     ],
+     "a": 0,
+     "e": "ILO Uluslararası Çalışma Örgütüdür. ICAO havacılık, FAO gıda, UNHCR mülteciler, WIPO fikrî haklar içindir.",
+     "l": 2,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Göbeklitepe hangi ilimizin sınırları içindedir?",
+     "o": [
+      "Konya",
+      "Malatya",
+      "Adıyaman",
+      "Çorum",
+      "Şanlıurfa"
+     ],
+     "a": 4,
+     "e": "Göbeklitepe Şanlıurfa'dadır ve 2018'de listeye girdi. Çatalhöyük Konya, Arslantepe Malatya, Nemrut Adıyaman, Hattuşa Çorum'dadır.",
+     "l": 1,
+     "k": "Dünya Miras Listesi (UNESCO)"
+    },
+    {
+     "q": "Dünya Miras Listesi'ndeki varlıklar ile illerin eşleştirildiği aşağıdaki seçeneklerden hangisi yanlıştır?",
+     "o": [
+      "Efes: İzmir",
+      "Hattuşa: Kayseri",
+      "Çatalhöyük: Konya",
+      "Nemrut Dağı: Adıyaman",
+      "Arslantepe: Malatya"
+     ],
+     "a": 1,
+     "e": "Hitit başkenti Hattuşa Çorum'dadır. Diğer eşleştirmeler doğrudur.",
+     "l": 2,
+     "k": "Dünya Miras Listesi (UNESCO)"
+    },
+    {
+     "q": "Türkiye'nin Dünya Miras Listesi'ne giren ilk varlıkları arasında hangisi yer alır?",
+     "o": [
+      "Göbeklitepe",
+      "Efes",
+      "Divriği Ulu Camii ve Darüşşifası",
+      "Arslantepe Höyüğü",
+      "Gordion"
+     ],
+     "a": 2,
+     "e": "Divriği, İstanbul'un tarihî alanları ve Göreme ile birlikte 1985'te listeye girdi. Efes 2015, Göbeklitepe 2018, Arslantepe 2021, Gordion 2023 kaydıdır.",
+     "l": 2,
+     "k": "Dünya Miras Listesi (UNESCO)"
+    },
+    {
+     "q": "Hem doğal hem kültürel özellikleriyle \"karma miras\" sayılan varlık çifti hangisidir?",
+     "o": [
+      "Efes ile Truva",
+      "Hattuşa ile Gordion",
+      "Safranbolu ile Bursa",
+      "Göreme ve Kapadokya ile Hierapolis-Pamukkale",
+      "Çatalhöyük ile Göbeklitepe"
+     ],
+     "a": 3,
+     "e": "Peribacaları ve travertenler doğal; kaya kiliseleri ve antik kent kültürel değer taşır. Diğer varlıklar kültürel miras olarak kayıtlıdır.",
+     "l": 3,
+     "k": "Dünya Miras Listesi (UNESCO)"
+    },
+    {
+     "q": "Safranbolu'nun Dünya Miras Listesi'nde yer almasının temel nedeni hangisidir?",
+     "o": [
+      "İlk yerleşim yeri olması",
+      "Hitit başkenti olması",
+      "Geleneksel Osmanlı kent dokusunu ve evlerini koruması",
+      "Travertenleri",
+      "Antik tiyatrosu"
+     ],
+     "a": 2,
+     "e": "Karabük'teki Safranbolu 1994'te şehir dokusuyla listeye girdi. Travertenler Pamukkale, Hitit başkenti Hattuşa ile ilgilidir.",
+     "l": 2,
+     "k": "Dünya Miras Listesi (UNESCO)"
+    },
+    {
+     "q": "UNESCO'nun yaşayan gelenekleri kapsayan somut olmayan kültürel miras listesine aşağıdakilerden hangisi girer?",
+     "o": [
+      "Ebru sanatı",
+      "Selimiye Camii",
+      "Nemrut Dağı",
+      "Efes Antik Kenti",
+      "Truva"
+     ],
+     "a": 0,
+     "e": "Somut olmayan miras bilgi, beceri ve gelenektir. Ebru 2014'te kaydedildi. Diğerleri taşınmaz kültür varlığıdır.",
+     "l": 1,
+     "k": "UNESCO Somut Olmayan Kültürel Miras listeleri"
+    },
+    {
+     "q": "Mesir Macunu Festivali hangi ilde yapılır?",
+     "o": [
+      "Edirne",
+      "Konya",
+      "Bursa",
+      "Manisa",
+      "Amasya"
+     ],
+     "a": 3,
+     "e": "Festival Manisa'da düzenlenir. Edirne Kırkpınar yağlı güreşleriyle, Konya Mevlevi sema törenleriyle bilinir.",
+     "l": 1,
+     "k": "UNESCO Somut Olmayan Kültürel Miras listeleri"
+    },
+    {
+     "q": "Kırkpınar yağlı güreşleri hangi ilde yapılır?",
+     "o": [
+      "Tekirdağ",
+      "Edirne",
+      "Kırklareli",
+      "Balıkesir",
+      "Antalya"
+     ],
+     "a": 1,
+     "e": "Kırkpınar Edirne'de, Sarayiçi'nde yapılır. Adı nedeniyle Kırklareli sık işaretlenen yanlış seçenektir.",
+     "l": 1,
+     "k": "UNESCO Somut Olmayan Kültürel Miras listeleri"
+    },
+    {
+     "q": "Nobel Edebiyat Ödülü'nü alan Türk yazar hangisidir?",
+     "o": [
+      "Yaşar Kemal",
+      "Nazım Hikmet",
+      "Ahmet Hamdi Tanpınar",
+      "Oğuz Atay",
+      "Orhan Pamuk"
+     ],
+     "a": 4,
+     "e": "Orhan Pamuk ödülü 2006'da aldı. Yaşar Kemal adı ödülle anılan ama ödülü almamış bir yazardır.",
+     "l": 1,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Aziz Sancar'a 2015 Nobel Kimya Ödülü'nü kazandıran çalışma alanı hangisidir?",
+     "o": [
+      "Atomun parçalanması",
+      "DNA onarımı",
+      "Yapay kalp",
+      "Kanser aşısı",
+      "Süper iletkenler"
+     ],
+     "a": 1,
+     "e": "Sancar, hücrelerin hasarlı DNA'yı onarma mekanizmalarını haritaladı. Ödülü Tomas Lindahl ve Paul Modrich ile paylaştı.",
+     "l": 1,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Aşağıdaki eser ve yazar eşleştirmelerinden hangisi doğrudur?",
+     "o": [
+      "İnce Memed: Kemal Tahir",
+      "Tutunamayanlar: Yusuf Atılgan",
+      "Kürk Mantolu Madonna: Sait Faik Abasıyanık",
+      "Saatleri Ayarlama Enstitüsü: Ahmet Hamdi Tanpınar",
+      "Çalıkuşu: Halide Edip Adıvar"
+     ],
+     "a": 3,
+     "e": "İnce Memed Yaşar Kemal'in, Tutunamayanlar Oğuz Atay'ın, Kürk Mantolu Madonna Sabahattin Ali'nin, Çalıkuşu Reşat Nuri Güntekin'indir.",
+     "l": 2,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "\"Kaplumbağa Terbiyecisi\" tablosunun ressamı kimdir?",
+     "o": [
+      "Osman Hamdi Bey",
+      "Şeker Ahmed Paşa",
+      "İbrahim Çallı",
+      "Abidin Dino",
+      "Hoca Ali Rıza"
+     ],
+     "a": 0,
+     "e": "Osman Hamdi Bey ressam olduğu kadar müzeci ve arkeologdur; İstanbul Arkeoloji Müzelerinin kurucusu sayılır.",
+     "l": 1,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Mimar Sinan'ın \"ustalık eserim\" dediği yapı hangisidir?",
+     "o": [
+      "Süleymaniye Camii",
+      "Şehzade Camii",
+      "Sultanahmet Camii",
+      "Rüstem Paşa Camii",
+      "Selimiye Camii"
+     ],
+     "a": 4,
+     "e": "Şehzade çıraklık, Süleymaniye kalfalık, Edirne'deki Selimiye ustalık eseridir. Sultanahmet Camii Sedefkâr Mehmed Ağa'nındır.",
+     "l": 2,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Cannes Film Festivali'nde Altın Palmiye kazanan film hangisidir?",
+     "o": [
+      "Susuz Yaz",
+      "Bir Zamanlar Anadolu'da",
+      "Kış Uykusu",
+      "Uzak",
+      "Bal"
+     ],
+     "a": 2,
+     "e": "Nuri Bilge Ceylan'ın Kış Uykusu 2014'te Altın Palmiye aldı. Susuz Yaz ve Bal ise Berlin'de Altın Ayı kazandı.",
+     "l": 3,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Fiyatlar genel düzeyinin sürekli artmasına ne ad verilir?",
+     "o": [
+      "Enflasyon",
+      "Deflasyon",
+      "Devalüasyon",
+      "Resesyon",
+      "Cari fazla"
+     ],
+     "a": 0,
+     "e": "Deflasyon fiyatların genel ve sürekli düşüşüdür. Devalüasyon ise sabit kurda ulusal paranın değerinin resmî kararla düşürülmesidir.",
+     "l": 1,
+     "k": "Temel ekonomi kavramları"
+    },
+    {
+     "q": "Bir ülkede yıllık enflasyon yüzde 40'tan yüzde 25'e düşmüştür. Buna göre hangisi doğrudur?",
+     "o": [
+      "Fiyatlar yüzde 15 ucuzlamıştır",
+      "Fiyatlar değişmemiştir",
+      "Ücretler yüzde 15 artmıştır",
+      "Ülke deflasyona girmiştir",
+      "Fiyatlar artmaya devam etmiş, ama daha yavaş artmıştır"
+     ],
+     "a": 4,
+     "e": "Enflasyon oranı pozitif kaldıkça fiyatlar artar. Oranın düşmesi artış hızının yavaşladığını gösterir; buna dezenflasyon denir.",
+     "l": 2,
+     "k": "Temel ekonomi kavramları"
+    },
+    {
+     "q": "Bir ülkenin sınırları içinde belirli bir dönemde üretilen nihai mal ve hizmetlerin toplam değeri hangisidir?",
+     "o": [
+      "Bütçe açığı",
+      "Gayrisafi yurt içi hasıla",
+      "Dış borç stoku",
+      "Para arzı",
+      "Merkez bankası rezervi"
+     ],
+     "a": 1,
+     "e": "GSYH'de ölçüt üretimin ülke sınırları içinde yapılmasıdır; üretenin uyruğu önemli değildir.",
+     "l": 1,
+     "k": "Temel ekonomi kavramları"
+    },
+    {
+     "q": "Bir ülkenin GSYH'si 900 milyar dolar, nüfusu 90 milyondur. Kişi başına düşen GSYH kaç dolardır?",
+     "o": [
+      "1.000",
+      "9.000",
+      "10.000",
+      "90.000",
+      "100.000"
+     ],
+     "a": 2,
+     "e": "900 milyar / 90 milyon = 10.000 dolar. Milyar ile milyon arasındaki bin kat farkı gözden kaçırılırsa sonuç yanlış basamakta çıkar.",
+     "l": 2,
+     "k": "Temel ekonomi kavramları"
+    },
+    {
+     "q": "Türkiye'de para politikasını uygulayan ve fiyat istikrarını sağlamakla görevli kurum hangisidir?",
+     "o": [
+      "Türkiye İstatistik Kurumu",
+      "Sayıştay",
+      "Borsa İstanbul",
+      "Türkiye Cumhuriyet Merkez Bankası",
+      "Rekabet Kurumu"
+     ],
+     "a": 3,
+     "e": "Fiyat istikrarı Merkez Bankasının temel amacıdır. TÜİK fiyatları ölçer ve yayımlar, politikayı belirlemez.",
+     "l": 1,
+     "k": "1211 s. TCMB Kanunu m. 4"
+    },
+    {
+     "q": "Enflasyon ve işsizlik gibi resmî istatistikleri yayımlayan kurum hangisidir?",
+     "o": [
+      "Merkez Bankası",
+      "Hazine ve Maliye Bakanlığı",
+      "Türkiye İstatistik Kurumu",
+      "Sermaye Piyasası Kurulu",
+      "Türkiye Bankalar Birliği"
+     ],
+     "a": 2,
+     "e": "TÜİK resmî istatistikleri derler. Merkez Bankası enflasyon tahmini ve faiz kararı yayımlar, tüketici fiyat endeksini TÜİK açıklar.",
+     "l": 2,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Ramsar Sözleşmesi hangi alanların korunmasını amaçlar?",
+     "o": [
+      "Sulak alanların",
+      "Çöllerin",
+      "Buzulların",
+      "Mağaraların",
+      "Yaylaların"
+     ],
+     "a": 0,
+     "e": "Sözleşme 1971'de İran'ın Ramsar kentinde imzalandı. Manyas Kuş Gölü ve Göksu Deltası Türkiye'deki Ramsar alanlarındandır.",
+     "l": 2,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Montreal Protokolü hangi çevre sorunuyla ilgilidir?",
+     "o": [
+      "Deniz kirliliği",
+      "Orman yangınları",
+      "Nükleer atık",
+      "Ozon tabakasının incelmesi",
+      "Gürültü kirliliği"
+     ],
+     "a": 3,
+     "e": "1987 tarihli protokol, ozon tabakasını incelten maddelerin üretimini sınırlar. İklim değişikliği Kyoto ve Paris belgelerinin konusudur.",
+     "l": 2,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Paris Anlaşması'nın iklimle ilgili hedefi hangisidir?",
+     "o": [
+      "Sıcaklık artışını 5°C'de sabitlemek",
+      "Küresel sıcaklık artışını 2°C'nin epey altında tutmak ve 1,5°C için çaba göstermek",
+      "Tüm fosil yakıtları bir yılda yasaklamak",
+      "Yalnız gelişmiş ülkeleri yükümlü tutmak",
+      "Ozon deliğini kapatmak"
+     ],
+     "a": 1,
+     "e": "Anlaşma 2015'te kabul edildi. Ölçü, sanayi öncesi döneme göre artıştır ve bütün taraflar ulusal katkı beyanı sunar.",
+     "l": 3,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Kızılay'ın uluslararası ortağı olan Kızılhaç hareketinin kurucusu kimdir?",
+     "o": [
+      "Florence Nightingale",
+      "Alfred Nobel",
+      "Louis Pasteur",
+      "Woodrow Wilson",
+      "Henry Dunant"
+     ],
+     "a": 4,
+     "e": "Dunant, 1859 Solferino Savaşı'nda gördüklerinden sonra hareketi başlattı ve ilk Nobel Barış Ödülü'nü paylaştı. Nightingale çağdaş hemşireliğin öncüsüdür.",
+     "l": 3,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Türkiye'nin ilk uydusu olan ve 1994'te hizmete giren haberleşme uydusu hangisidir?",
+     "o": [
+      "BİLSAT",
+      "TÜRKSAT 1B",
+      "RASAT",
+      "GÖKTÜRK-2",
+      "İMECE"
+     ],
+     "a": 1,
+     "e": "TÜRKSAT 1A fırlatma sırasında kaybedildi, 1B aynı yıl yörüngeye yerleşti. RASAT, GÖKTÜRK-2 ve İMECE yer gözlem uydularıdır.",
+     "l": 3,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Örgütlerle ilgili ifadeler:\nI. Türkiye Avrupa Konseyi üyesidir.\nII. Türkiye Avrupa Birliği üyesidir.\nIII. Türkiye OECD üyesidir.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Türkiye 1949'dan beri Avrupa Konseyi ve OECD'nin kurucu üyelerindendir. Avrupa Birliğine ise aday ülkedir, üye değildir.",
+     "l": 2,
+     "k": "Genel kültür: yerleşik bilgiler"
+    },
+    {
+     "q": "Ekonomiyle ilgili ifadeler:\nI. Cari açık, bütçe açığıyla aynı şeydir.\nII. İhracat, yurt dışına mal satmaktır.\nIII. İşsizlik oranı iş gücü içindeki işsizlerin payıdır.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Bütçe açığı devletin gelir ve giderleriyle, cari açık ülkenin dış dünyayla işlemleriyle ilgilidir. Bu nedenle I yanlıştır.",
+     "l": 2,
+     "k": "Temel ekonomi kavramları"
+    },
+    {
+     "q": "Kültür varlıklarıyla ilgili ifadeler:\nI. Selimiye Camii Edirne'dedir.\nII. Truva Çanakkale'dedir.\nIII. Gordion İzmir'dedir.\nHangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Frig başkenti Gordion Ankara'nın Polatlı ilçesindedir. Diğer iki ifade doğrudur.",
+     "l": 2,
+     "k": "Dünya Miras Listesi (UNESCO)"
+    },
+    {
+     "q": "Bir haberde \"dış ticaret açığı büyüdü\" denilmektedir. Bu bilgi neyi gösterir?",
+     "o": [
+      "Devletin vergi gelirinin arttığını",
+      "Ülkeden hiç mal satılmadığını",
+      "Mal ithalatının mal ihracatını aşan bölümünün arttığını",
+      "Fiyatların düştüğünü",
+      "İşsizliğin azaldığını"
+     ],
+     "a": 2,
+     "e": "Dış ticaret dengesi ihracat eksi ithalattır. Açık büyüdüğünde ithalat ihracattan daha fazla ayrışmıştır; ihracat aynı dönemde artmış da olabilir.",
+     "l": 3,
+     "k": "Temel ekonomi kavramları"
+    }
+   ]
+  }
+ ]
+}

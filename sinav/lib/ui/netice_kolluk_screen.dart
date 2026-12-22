@@ -12,6 +12,7 @@ library;
 import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import 'sinav_bilgi_screen.dart';
 import '../core/content.dart';
 import '../core/flavor.dart';
 import '../core/kolluk_basucu.dart';
@@ -751,6 +752,8 @@ class _SinavimState extends State<_Sinavim> {
           ]),
         ]),
       ),
+      const SizedBox(height: 12),
+      SinavBilgiKarti(examId: e.id),
       const SizedBox(height: 12),
       TileGrid(children: [
         FeatureTile(

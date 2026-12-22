@@ -138,6 +138,7 @@ import 'egitim_bilimleri.g.dart';
 import 'ermenice.g.dart';
 import 'felsefe.g.dart';
 import 'fizik_oabt.g.dart';
+import 'genel_kultur.g.dart';
 import 'gmat.g.dart';
 import 'gorsel_sanatlar.g.dart';
 import 'gre_verbal.g.dart';
@@ -147,10 +148,12 @@ import 'gutenberg_de.g.dart';
 import 'gutenberg_en.g.dart';
 import 'gutenberg_es.g.dart';
 import 'gutenberg_fr.g.dart';
+import 'guvenlik_meslek.g.dart';
 import 'ielts.g.dart';
 import 'ihl_meslek.g.dart';
 import 'ileri_matematik.g.dart';
 import 'ingilizce_alan.g.dart';
+import 'itfaiye.g.dart';
 import 'kimya_oabt.g.dart';
 import 'lehce.g.dart';
 import 'macarca.g.dart';
@@ -392,6 +395,7 @@ const allSubjects = <Subject>[
   subject_ermenice,
   subject_felsefe,
   subject_fizik_oabt,
+  subject_genel_kultur,
   subject_gmat,
   subject_gorsel_sanatlar,
   subject_gre_verbal,
@@ -401,10 +405,12 @@ const allSubjects = <Subject>[
   subject_gutenberg_en,
   subject_gutenberg_es,
   subject_gutenberg_fr,
+  subject_guvenlik_meslek,
   subject_ielts,
   subject_ihl_meslek,
   subject_ileri_matematik,
   subject_ingilizce_alan,
+  subject_itfaiye,
   subject_kimya_oabt,
   subject_lehce,
   subject_macarca,

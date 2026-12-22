@@ -68,18 +68,18 @@ class Content {
     Exam(id: 'yds_yunanca', name: 'YDS Yunanca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4, subjectIds: ['yunanca', 'ceviri_yunanca', 'u_yds_el']),
     Exam(id: 'yds_bulgarca', name: 'YDS Bulgarca', group: 'Dil', detail: 'Çeviri soruları', questionCount: 80, minutes: 180, usualMonth: 4, subjectIds: ['bulgarca', 'ceviri_bulgarca', 'u_yds_bg']),
     Exam(id: 'ales', name: 'ALES', group: 'Lisansüstü', detail: 'Sayısal + Sözel', questionCount: 100, minutes: 150, usualMonth: 5, subjectIds: ['matematik', 'turkce']),
-    Exam(id: 'dgs', name: 'DGS', group: 'Lisansüstü', detail: 'Sayısal + Sözel', questionCount: 100, minutes: 150, usualMonth: 7, subjectIds: ['matematik', 'turkce']),
+    Exam(id: 'dgs', name: 'DGS', group: 'Lisansüstü', detail: 'Sayısal + Sözel', questionCount: 100, minutes: 135, usualMonth: 7, subjectIds: ['matematik', 'turkce']),
     Exam(id: 'yks_tyt', name: 'YKS TYT', group: 'Üniversite', detail: 'Temel Yeterlilik Testi', questionCount: 120, minutes: 165, usualMonth: 6, subjectIds: ['turkce', 'matematik', 'tarih', 'cografya', 'fizik', 'kimya', 'biyoloji', 'felsefe', 'din_lise']),
     Exam(id: 'yks_ayt', name: 'YKS AYT', group: 'Üniversite', detail: 'Alan Yeterlilik Testleri', questionCount: 160, minutes: 180, usualMonth: 6, subjectIds: ['matematik', 'matematik_ayt', 'edebiyat', 'tarih', 'cografya', 'fizik', 'fizik_ayt', 'kimya', 'kimya_ayt', 'biyoloji', 'biyoloji_ayt', 'felsefe', 'tarih_ayt', 'cografya_ayt', 'din_lise', 'din_ayt']),
     Exam(id: 'yks_ydt', name: 'YKS YDT', group: 'Üniversite', detail: 'Yabancı Dil Testi', questionCount: 80, minutes: 120, usualMonth: 6, subjectIds: _yds),
     Exam(id: 'lgs', name: 'LGS', group: 'Lise', detail: '8. sınıf merkezi sınav', questionCount: 90, minutes: 155, usualMonth: 6, subjectIds: ['lgs_turkce', 'lgs_matematik', 'fen', 'inkilap', 'din', 'u_lgs_ingilizce']),
     Exam(id: 'ehliyet', name: 'Ehliyet (e-sınav)', group: 'Sürücü', detail: 'Trafik, motor, ilk yardım, adap', questionCount: 50, minutes: 45, usualMonth: 0, subjectIds: ['trafik', 'ilkyardim', 'motor', 'trafik_adabi']),
-    Exam(id: 'tus', name: 'TUS', group: 'Sağlık', detail: 'Temel + Klinik Tıp Bilimleri', questionCount: 200, minutes: 300, usualMonth: 3, subjectIds: ['tip_temel', 'tus_anatomi', 'tus_histoloji_embriyoloji', 'tus_fizyoloji', 'tus_biyokimya', 'tus_mikrobiyoloji', 'tus_patoloji', 'tus_farmakoloji', 'tus_dahiliye', 'tus_pediatri', 'tus_cerrahi', 'tus_kucuk_stajlar', 'tus_kadin_dogum', 'biyoloji']),
+    Exam(id: 'tus', name: 'TUS', group: 'Sağlık', detail: 'Temel + Klinik Tıp Bilimleri', questionCount: 200, minutes: 270, usualMonth: 3, subjectIds: ['tip_temel', 'tus_anatomi', 'tus_histoloji_embriyoloji', 'tus_fizyoloji', 'tus_biyokimya', 'tus_mikrobiyoloji', 'tus_patoloji', 'tus_farmakoloji', 'tus_dahiliye', 'tus_pediatri', 'tus_cerrahi', 'tus_kucuk_stajlar', 'tus_kadin_dogum', 'biyoloji']),
     Exam(id: 'dus', name: 'DUS', group: 'Sağlık', detail: 'Diş hekimliği uzmanlık', questionCount: 120, minutes: 150, usualMonth: 4, subjectIds: ['dus_temel', 'dus_klinik', 'tip_temel', 'tus_anatomi', 'tus_histoloji_embriyoloji', 'tus_fizyoloji', 'tus_biyokimya', 'tus_mikrobiyoloji', 'tus_patoloji', 'tus_farmakoloji', 'biyoloji']),
-    Exam(id: 'kpss_oabt', name: 'MEB-AGS (Akademi Giriş Sınavı)', group: 'Öğretmenlik', detail: 'Eğitim bilimleri, mevzuat, sözel-sayısal, tarih-coğrafya', questionCount: 80, minutes: 150, usualMonth: 5, subjectIds: ['egitim_bilimleri', 'meb_mevzuat', 'turkce', 'matematik', 'tarih', 'cografya']),
-    Exam(id: 'kpss_a', name: 'KPSS A Grubu', group: 'Kamu', detail: 'Hukuk, iktisat, işletme...', questionCount: 80, minutes: 120, usualMonth: 7, subjectIds: ['hukuk', 'hukuk_alan', 'iktisat', 'maliye', 'isletme', 'muhasebe', 'calisma_ekonomisi', 'istatistik', 'kamu_yonetimi', 'uluslararasi_iliskiler', 'vatandaslik', 'turkce', 'matematik', 'tarih', 'cografya']),
-    Exam(id: 'hmgs', name: 'HMGS', group: 'Kamu', detail: 'Hukuk Mesleklerine Giriş Sınavı', questionCount: 120, minutes: 150, usualMonth: 4, subjectIds: ['hukuk', 'hukuk_alan']),
-    Exam(id: 'ekpss', name: 'EKPSS', group: 'Kamu', detail: 'Engelli kamu personeli seçme', questionCount: 120, minutes: 130, usualMonth: 4, subjectIds: _kpss),
+    Exam(id: 'kpss_oabt', name: 'MEB-AGS (Akademi Giriş Sınavı)', group: 'Öğretmenlik', detail: 'Eğitim bilimleri, mevzuat, sözel-sayısal, tarih-coğrafya', questionCount: 80, minutes: 110, usualMonth: 5, subjectIds: ['egitim_bilimleri', 'meb_mevzuat', 'turkce', 'matematik', 'tarih', 'cografya']),
+    Exam(id: 'kpss_a', name: 'KPSS A Grubu', group: 'Kamu', detail: 'Hukuk, iktisat, işletme...', questionCount: 80, minutes: 100, usualMonth: 7, subjectIds: ['hukuk', 'hukuk_alan', 'iktisat', 'maliye', 'isletme', 'muhasebe', 'calisma_ekonomisi', 'istatistik', 'kamu_yonetimi', 'uluslararasi_iliskiler', 'vatandaslik', 'turkce', 'matematik', 'tarih', 'cografya', 'genel_kultur']),
+    Exam(id: 'hmgs', name: 'HMGS', group: 'Kamu', detail: 'Hukuk Mesleklerine Giriş Sınavı', questionCount: 120, minutes: 155, usualMonth: 4, subjectIds: ['hukuk', 'hukuk_alan']),
+    Exam(id: 'ekpss', name: 'EKPSS', group: 'Kamu', detail: 'Engelli kamu personeli seçme', questionCount: 60, minutes: 60, usualMonth: 4, subjectIds: _kpss),
 
     // Güvenlik ve askerî sınavlar (adaylar, görevdeki personel, emekliler).
     // Bunlar hazırlık girişleridir: resmî soru sayısı, süre ve tarih kurumların
@@ -89,48 +89,48 @@ class Content {
     // Yeni girişleri listenin SONUNA ekleyin: düello kodu sınavın sırasını kullanır.
     Exam(id: 'guv_polis_akademisi', name: 'Polis Akademisi girişi', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: [..._kpss, 'kolluk', 'kmev_teskilat', 'kmev_yonetmelik', 'kmev_ceza', 'kmev_kamu', 'kmev_personel', 'kmev_trafik', 'kmev_yabanci', 'mulakat']),
     Exam(id: 'guv_polis_okullari', name: 'Polis okulları (polis memurluğu)', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: [..._kpss, 'kolluk', 'kmev_teskilat', 'kmev_yonetmelik', 'kmev_ceza', 'kmev_kamu', 'kmev_personel', 'kmev_trafik', 'kmev_yabanci', 'mulakat']),
-    Exam(id: 'guv_komiser_terfi', name: 'Komiser yardımcılığı ve rütbe terfi', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['kolluk', 'kmev_teskilat', 'kmev_yonetmelik', 'kmev_ceza', 'kmev_kamu', 'kmev_personel', 'kmev_trafik', 'kmev_yabanci', 'vatandaslik', 'turkce', 'mulakat']),
+    Exam(id: 'guv_komiser_terfi', name: 'Komiser yardımcılığı ve rütbe terfi', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['kolluk', 'kmev_teskilat', 'kmev_yonetmelik', 'kmev_ceza', 'kmev_kamu', 'kmev_personel', 'kmev_trafik', 'kmev_yabanci', 'vatandaslik', 'idari_yargi', 'aiit', 'turkce', 'genel_kultur', 'mulakat']),
     Exam(id: 'guv_ozel_harekat', name: 'Özel harekât', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: ['kolluk', 'kmev_teskilat', 'kmev_yonetmelik', 'kmev_ceza', 'kmev_kamu', 'kmev_personel', 'kmev_trafik', 'ilkyardim', 'vatandaslik', 'mulakat']),
     Exam(id: 'guv_bekci', name: 'Çarşı ve mahalle bekçisi', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: ['kolluk', 'kmev_teskilat', 'kmev_yonetmelik', 'kmev_ceza', 'kmev_kamu', 'kmev_personel', 'kmev_trafik', 'vatandaslik', 'ilkyardim', 'mulakat']),
     Exam(id: 'guv_jsga', name: 'Jandarma ve Sahil Güvenlik Akademisi', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: [..._kpss, 'kolluk', 'kmev_teskilat', 'kmev_yonetmelik', 'kmev_ceza', 'kmev_kamu', 'kmev_personel', 'kmev_trafik', 'kmev_yabanci', 'askeri', 'kmev_askeri', 'mulakat']),
     Exam(id: 'guv_jandarma_astsubay', name: 'Jandarma / Sahil Güvenlik astsubay ve uzman erbaş', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: [..._kpss, 'askeri', 'kmev_askeri', 'kolluk', 'kmev_teskilat', 'kmev_yonetmelik', 'kmev_ceza', 'kmev_kamu', 'kmev_personel', 'kmev_trafik', 'kmev_yabanci', 'mulakat']),
-    Exam(id: 'guv_msu', name: 'MSÜ askerî öğrenci', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['turkce', 'matematik', 'fen', 'tarih', 'cografya', 'inkilap', 'askeri', 'kmev_askeri', 'mulakat']),
-    Exam(id: 'guv_amyo', name: 'Astsubay meslek yüksekokulları', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['turkce', 'matematik', 'fen', 'tarih', 'cografya', 'inkilap', 'askeri', 'kmev_askeri', 'mulakat']),
+    Exam(id: 'guv_msu', name: 'MSÜ askerî öğrenci', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['turkce', 'matematik', 'tarih', 'cografya', 'felsefe', 'din_lise', 'fizik', 'kimya', 'biyoloji', 'askeri', 'kmev_askeri', 'mulakat']),
+    Exam(id: 'guv_amyo', name: 'Astsubay meslek yüksekokulları', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['turkce', 'matematik', 'tarih', 'cografya', 'felsefe', 'din_lise', 'fizik', 'kimya', 'biyoloji', 'askeri', 'kmev_askeri', 'mulakat']),
     Exam(id: 'guv_uzman_cavus', name: 'Uzman çavuş / sözleşmeli er', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: ['turkce', 'matematik', 'inkilap', 'askeri', 'kmev_askeri', 'ilkyardim', 'mulakat']),
     Exam(id: 'guv_tsk_terfi', name: 'TSK terfi ve kurs sınavları', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['askeri', 'kmev_askeri', 'inkilap', 'vatandaslik', ..._yds]),
     Exam(id: 'guv_korucu', name: 'Güvenlik korucusu', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: ['askeri', 'kmev_askeri', 'kmev_teskilat', 'vatandaslik', 'ilkyardim', 'mulakat']),
     Exam(id: 'guv_gumruk', name: 'Gümrük muhafaza memurluğu', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: [..._kpss, 'kolluk', 'kmev_yonetmelik', 'kmev_ceza', 'kmev_kamu', 'kmev_personel', 'kmev_yabanci', 'mulakat']),
     Exam(id: 'guv_infaz', name: 'İnfaz ve koruma memurluğu', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: [..._kpss, 'kolluk', 'kmev_yonetmelik', 'kmev_ceza', 'kmev_kamu', 'kmev_personel', 'mulakat']),
-    Exam(id: 'guv_ozel_guvenlik', name: 'Özel güvenlik (ÖGG)', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: ['kolluk', 'kmev_teskilat', 'kmev_yonetmelik', 'kmev_ceza', 'kmev_kamu', 'ilkyardim', 'vatandaslik']),
-    Exam(id: 'guv_itfaiye', name: 'İtfaiye eri', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: ['turkce', 'matematik', 'ilkyardim', 'trafik', 'mulakat']),
-    Exam(id: 'guv_misyon', name: 'Misyon koruma ve yurt dışı görev (BM/NATO)', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['misyon', ..._yds, 'arapca', 'fransizca', 'rusca', 'ilkyardim', 'mulakat']),
+    Exam(id: 'guv_ozel_guvenlik', name: 'Özel güvenlik (ÖGG)', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: ['guvenlik_meslek', 'kolluk', 'kmev_teskilat', 'kmev_yonetmelik', 'kmev_ceza', 'kmev_kamu', 'ilkyardim', 'vatandaslik']),
+    Exam(id: 'guv_itfaiye', name: 'İtfaiye eri', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: ['vatandaslik', 'aiit', 'itfaiye_dmk', 'itfaiye', 'turkce', 'matematik', 'ilkyardim', 'trafik', 'mulakat']),
+    Exam(id: 'guv_misyon', name: 'Misyon koruma ve yurt dışı görev (BM/NATO)', group: 'Güvenlik', detail: 'Hazırlık · güncel kılavuzu kontrol edin', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['misyon', 'misyon_mevzuat', 'silah', 'vatandaslik', 'aiit', 'genel_kultur', ..._yds, 'arapca', 'fransizca', 'rusca', 'ilkyardim', 'mulakat']),
 
     // Öğretmenlik: MEB-AGS kapsamındaki ÖABT branşları (alan bilgisi + alan eğitimi).
-    Exam(id: 'oabt_turkce', name: 'ÖABT Türkçe', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['turkce', 'edebiyat', 'turk_dili', 'edebiyat_oabt', 'cocuk_edebiyati', 'ae_turkce']),
-    Exam(id: 'oabt_ilk_matematik', name: 'ÖABT İlköğretim Matematik', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['matematik', 'matematik_ayt', 'ileri_matematik', 'ae_ilk_matematik']),
-    Exam(id: 'oabt_fen', name: 'ÖABT Fen Bilimleri', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['fen', 'fizik', 'fizik_ayt', 'kimya', 'kimya_ayt', 'biyoloji', 'biyoloji_ayt', 'fizik_oabt', 'kimya_oabt', 'biyoloji_oabt', 'yer_gok_bilimleri', 'ae_fen']),
-    Exam(id: 'oabt_sosyal', name: 'ÖABT Sosyal Bilgiler', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['tarih', 'tarih_ayt', 'tarih_oabt', 'inkilap', 'cografya', 'cografya_ayt', 'cografya_oabt', 'vatandaslik', 'sosyal_bilimler', 'ae_sosyal']),
-    Exam(id: 'oabt_edebiyat', name: 'ÖABT Türk Dili ve Edebiyatı', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['edebiyat', 'edebiyat_oabt', 'turk_dili', 'turkce', 'ae_edebiyat']),
-    Exam(id: 'oabt_tarih', name: 'ÖABT Tarih', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['tarih', 'tarih_ayt', 'tarih_oabt', 'inkilap', 'ae_tarih']),
-    Exam(id: 'oabt_cografya', name: 'ÖABT Coğrafya', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['cografya', 'cografya_ayt', 'cografya_oabt', 'ae_cografya']),
-    Exam(id: 'oabt_lise_matematik', name: 'ÖABT Lise Matematik', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['matematik', 'matematik_ayt', 'ileri_matematik', 'ae_lise_matematik']),
-    Exam(id: 'oabt_fizik', name: 'ÖABT Fizik', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['fizik', 'fizik_ayt', 'fizik_oabt', 'ae_fizik']),
-    Exam(id: 'oabt_kimya', name: 'ÖABT Kimya', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['kimya', 'kimya_ayt', 'kimya_oabt', 'ae_kimya']),
-    Exam(id: 'oabt_biyoloji', name: 'ÖABT Biyoloji', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['biyoloji', 'biyoloji_ayt', 'biyoloji_oabt', 'ae_biyoloji']),
-    Exam(id: 'oabt_din', name: 'ÖABT Din Kültürü ve Ahlak Bilgisi', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['din', 'din_lise', 'din_ayt', 'ihl_meslek', 'ae_din']),
-    Exam(id: 'oabt_imam_hatip', name: 'ÖABT İmam Hatip Lisesi Meslek Dersleri', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['ihl_meslek', 'din', 'ae_din']),
-    Exam(id: 'oabt_ingilizce', name: 'ÖABT İngilizce', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['ingilizce_alan', 'grammar', 'vocabulary', 'reading']),
-    Exam(id: 'oabt_almanca', name: 'ÖABT Almanca', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['almanca', 'ae_almanca', 'ceviri_almanca']),
-    Exam(id: 'oabt_arapca', name: 'ÖABT Arapça', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['arapca', 'ae_arapca', 'ceviri_arapca']),
-    Exam(id: 'oabt_rehberlik', name: 'ÖABT Rehberlik ve Psikolojik Danışmanlık', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['rehberlik']),
-    Exam(id: 'oabt_sinif', name: 'ÖABT Sınıf Öğretmenliği', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['sinif_ogretmenligi', 'sinif_alan', 'cocuk_edebiyati', 'turkce', 'matematik', 'fen']),
-    Exam(id: 'oabt_okul_oncesi', name: 'ÖABT Okul Öncesi', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['okul_oncesi', 'cocuk_edebiyati']),
-    Exam(id: 'oabt_beden', name: 'ÖABT Beden Eğitimi ve Spor', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['beden_egitimi']),
-    Exam(id: 'oabt_bilisim', name: 'ÖABT Bilişim Teknolojileri', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['bilisim']),
-    Exam(id: 'oabt_ozel_egitim', name: 'ÖABT Özel Eğitim', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['ozel_egitim']),
-    Exam(id: 'oabt_muzik', name: 'ÖABT Müzik', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['muzik']),
-    Exam(id: 'oabt_gorsel', name: 'ÖABT Görsel Sanatlar', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['gorsel_sanatlar']),
-    Exam(id: 'oabt_felsefe', name: 'ÖABT Felsefe Grubu', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['felsefe']),
+    Exam(id: 'oabt_turkce', name: 'ÖABT Türkçe', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['turkce', 'edebiyat', 'turk_dili', 'edebiyat_oabt', 'cocuk_edebiyati', 'ae_turkce']),
+    Exam(id: 'oabt_ilk_matematik', name: 'ÖABT İlköğretim Matematik', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 90, usualMonth: 5, subjectIds: ['matematik', 'matematik_ayt', 'ileri_matematik', 'ae_ilk_matematik']),
+    Exam(id: 'oabt_fen', name: 'ÖABT Fen Bilimleri', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 90, usualMonth: 5, subjectIds: ['fen', 'fizik', 'fizik_ayt', 'kimya', 'kimya_ayt', 'biyoloji', 'biyoloji_ayt', 'fizik_oabt', 'kimya_oabt', 'biyoloji_oabt', 'yer_gok_bilimleri', 'ae_fen']),
+    Exam(id: 'oabt_sosyal', name: 'ÖABT Sosyal Bilgiler', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['tarih', 'tarih_ayt', 'tarih_oabt', 'inkilap', 'cografya', 'cografya_ayt', 'cografya_oabt', 'vatandaslik', 'sosyal_bilimler', 'ae_sosyal']),
+    Exam(id: 'oabt_edebiyat', name: 'ÖABT Türk Dili ve Edebiyatı', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['edebiyat', 'edebiyat_oabt', 'turk_dili', 'turkce', 'ae_edebiyat']),
+    Exam(id: 'oabt_tarih', name: 'ÖABT Tarih', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['tarih', 'tarih_ayt', 'tarih_oabt', 'inkilap', 'ae_tarih']),
+    Exam(id: 'oabt_cografya', name: 'ÖABT Coğrafya', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['cografya', 'cografya_ayt', 'cografya_oabt', 'ae_cografya']),
+    Exam(id: 'oabt_lise_matematik', name: 'ÖABT Lise Matematik', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 90, usualMonth: 5, subjectIds: ['matematik', 'matematik_ayt', 'ileri_matematik', 'ae_lise_matematik']),
+    Exam(id: 'oabt_fizik', name: 'ÖABT Fizik', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 90, usualMonth: 5, subjectIds: ['fizik', 'fizik_ayt', 'fizik_oabt', 'ae_fizik']),
+    Exam(id: 'oabt_kimya', name: 'ÖABT Kimya', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 90, usualMonth: 5, subjectIds: ['kimya', 'kimya_ayt', 'kimya_oabt', 'ae_kimya']),
+    Exam(id: 'oabt_biyoloji', name: 'ÖABT Biyoloji', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['biyoloji', 'biyoloji_ayt', 'biyoloji_oabt', 'ae_biyoloji']),
+    Exam(id: 'oabt_din', name: 'ÖABT Din Kültürü ve Ahlak Bilgisi', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['din', 'din_lise', 'din_ayt', 'ihl_meslek', 'ae_din']),
+    Exam(id: 'oabt_imam_hatip', name: 'ÖABT İmam Hatip Lisesi Meslek Dersleri', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['ihl_meslek', 'din', 'ae_din']),
+    Exam(id: 'oabt_ingilizce', name: 'ÖABT İngilizce', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['ingilizce_alan', 'grammar', 'vocabulary', 'reading']),
+    Exam(id: 'oabt_almanca', name: 'ÖABT Almanca', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['almanca', 'ae_almanca', 'ceviri_almanca']),
+    Exam(id: 'oabt_arapca', name: 'ÖABT Arapça', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['arapca', 'ae_arapca', 'ceviri_arapca']),
+    Exam(id: 'oabt_rehberlik', name: 'ÖABT Rehberlik ve Psikolojik Danışmanlık', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['rehberlik']),
+    Exam(id: 'oabt_sinif', name: 'ÖABT Sınıf Öğretmenliği', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['sinif_ogretmenligi', 'sinif_alan', 'cocuk_edebiyati', 'turkce', 'matematik', 'fen']),
+    Exam(id: 'oabt_okul_oncesi', name: 'ÖABT Okul Öncesi', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['okul_oncesi', 'cocuk_edebiyati']),
+    Exam(id: 'oabt_beden', name: 'ÖABT Beden Eğitimi ve Spor', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['beden_egitimi']),
+    Exam(id: 'oabt_bilisim', name: 'ÖABT Bilişim Teknolojileri', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['bilisim']),
+    Exam(id: 'oabt_ozel_egitim', name: 'ÖABT Özel Eğitim', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['ozel_egitim']),
+    Exam(id: 'oabt_muzik', name: 'ÖABT Müzik', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['muzik']),
+    Exam(id: 'oabt_gorsel', name: 'ÖABT Görsel Sanatlar', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['gorsel_sanatlar']),
+    Exam(id: 'oabt_felsefe', name: 'ÖABT Felsefe Grubu', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 70, usualMonth: 5, subjectIds: ['felsefe']),
 
     // Uluslararası ve diğer ülkelerin sınavları (region, langs). Sorular özgündür;
     // resmî biçim ve tarih için sınavın güncel kılavuzu kontrol edilir (prep).
@@ -311,7 +311,7 @@ class Content {
   /// Yazımı süren dersler: katalogda geçebilir, içerik gelene kadar atlanır.
   static const pendingSubjectIds = <String>{};
 
-  static const _kpss = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik'];
+  static const _kpss = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik', 'genel_kultur'];
   static const _yds = ['grammar', 'u_yds_gramer', 'u_yds_gramer2', 'vocabulary', 'reading', 'u_yds_tipler', 'u_yds_tipler2', 'ceviri_ingilizce', 'gutenberg_en'];
   static const _yokdil = [..._yds, 'u_yokdil_alan'];
 
@@ -319,8 +319,30 @@ class Content {
 
   /// Sınavın dersleri. Henüz içeriği gelmemiş ders kimlikleri sessizce atlanır.
   static List<Subject> subjectsOf(String examId) => [
-        for (final id in exam(examId).subjectIds) ...subjects.where((x) => x.id == id).take(1),
+        for (final id in exam(examId).subjectIds)
+          if (_secmeler[id] case final s?) s else ...subjects.where((x) => x.id == id).take(1),
       ];
+
+  /// Seçme dersler: mevzuatta tek başlık olan, konuları başka derslerde duran
+  /// bölümler (ör. itfaiye sınavındaki "AİİT"). Konular kopyalanmaz, aynı
+  /// [Topic] nesnesi gösterilir; ilerleme her yerde ortaktır.
+  static const secmeDersler = <String, (String, int, List<String>)>{
+    'aiit': ('Atatürk İlkeleri ve İnkılap Tarihi', 0xFF9F1239, ['yuzyil_20_basi', 'kurtulus_hazirlik', 'kurtulus_savas', 'ataturk_inkilaplari', 'tar_ataturk_ilkeleri', 'ataturk_ic_politika', 'ataturk_dis_politika']),
+    'itfaiye_dmk': ('Devlet Memurları Kanunu (657)', 0xFF374151, ['km_dmk']),
+    'misyon_mevzuat': ('Kolluk Mevzuatı ve İnsan Hakları', 0xFF1E3A8A, ['kol_insan_haklari', 'kol_yetki_kavram', 'kol_genel_kultur', 'km_pvsk', 'km_emniyet_teskilat', 'km_jandarma', 'km_silah', 'km_dmk', 'km_kolluk_disiplin', 'km_pasaport']),
+    'idari_yargi': ('İdari Yargı', 0xFF374151, ['huk_iyuk']),
+    'silah': ('Silah Bilgisi', 0xFF7C2D12, ['gm_silah_bilgisi']),
+  };
+  static final Map<String, Subject> _secmeler = {for (final id in secmeDersler.keys) id: _secme(id, allSubjects)};
+
+  static Subject _secme(String id, List<Subject> kaynak) {
+    final (ad, renk, konular) = secmeDersler[id]!;
+    final hepsi = {for (final s in kaynak) for (final t in s.topics) if (konular.contains(t.id)) t.id: t};
+    return Subject(id: id, name: ad, color: renk, topics: [for (final k in konular) ?hepsi[k]]);
+  }
+
+  /// Kimliği verilen ders (seçme dersler dahil); yoksa null.
+  static Subject? ders(String id) => _secmeler[id] ?? subjects.where((s) => s.id == id).firstOrNull;
 
   static Subject? subjectOfTopic(String topicId) {
     for (final s in subjects) {
@@ -379,7 +401,15 @@ class Content {
   /// Netice Kolluk: yalnız kolluk sınavlarının dersleri (arama, soru bankası, menü).
   static List<Subject> _kollukSubjects() {
     final ids = {for (final e in exams) ...e.subjectIds};
-    return [for (final s in allSubjects) if (ids.contains(s.id)) s];
+    final dersler = [for (final s in allSubjects) if (ids.contains(s.id)) s];
+    // Dersi hiçbir kolluk sınavında olmayan seçme konular (ör. İYUK) da aranabilsin.
+    final var_ = {for (final s in dersler) for (final t in s.topics) t.id};
+    return [
+      ...dersler,
+      for (final id in ids)
+        if (secmeDersler.containsKey(id))
+          if (_secme(id, allSubjects) case final s when s.topics.isNotEmpty && !s.topics.any((t) => var_.contains(t.id))) s,
+    ];
   }
 
 }
