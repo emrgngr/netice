@@ -118,8 +118,9 @@ def main(lang):
             ayar = {'ses': os.environ.get('KOLLUK_VOICE_ID') or None, 'baglam': True,
                     'voice_settings': {'stability': 0.62, 'similarity_boost': 0.85, 'style': 0.18,
                                        'use_speaker_boost': True, 'speed': 0.94}}
-            for liste in ('kolluk_kisa', 'kolluk'):
-                produce(lang, [(f'sinav_{s["id"]}', s['metin'], f'build/sinav_video/audio/{s["id"]}.mp3') for s in d.get(liste, [])],
+            bolumler = [b['sahneler'] for b in d.get('kolluk_bolumler', [])]
+            for sahneler in (d.get('kolluk_kisa', []), d.get('kolluk', []), *bolumler, [d['kolluk_son']] if d.get('kolluk_son') else []):
+                produce(lang, [(f'sinav_{s["id"]}', s['metin'], f'build/sinav_video/audio/{s["id"]}.mp3') for s in sahneler],
                         release=rel, check_credit=True, ayar=ayar)
         return
     if '--akademi' in sys.argv:
