@@ -42,7 +42,7 @@ def yaz(veri, onek, aciklama):
             steps = ', '.join(t(a) for a in k['adimlar'])
             tip = t(k['ipucu']) if k.get('ipucu') else 'null'
             shot = s(k['ekran']) if k.get('ekran') else 'null'
-            out.append(f"        GuideTopic({t(k['baslik'])}, [{steps}], tip: {tip}, shot: {shot}),")
+            out.append(f"        GuideTopic({t(k['baslik'])}, [{steps}], tip: {tip}, shot: {shot}{', video: ' + s(k['video']) if k.get('video') else ''}),")
         out.append('      ]),')
     out.append('    ];')
     out.append('')
@@ -56,6 +56,12 @@ def yaz(veri, onek, aciklama):
 
 yaz(d, 'g', 'Netice Sınav')
 yaz(dk, 'kollukG', 'Netice Kolluk (NETICE_APP=kolluk)')
+out.append('/// Netice Kolluk rehberinin bölüm videoları (Yardım › Videolar; tool/sinav_video/senaryo_tr.json kolluk_bolumler).')
+out.append('List<GuideClip> kollukGuideClips() => [')
+for v in d['kolluk']['videolar']:
+    out.append(f"      GuideClip({s(v['id'])}, {s(v['simge'])}, {t(v['baslik'])}, {t(v['aciklama'])}),")
+out.append('    ];')
+out.append('')
 p = os.path.join(KOK, 'sinav/lib/core/guide_content.g.dart')
 open(p, 'w', encoding='utf-8').write('\n'.join(out))
 print(p, sum(len(b['konular']) for b in d['bolumler']), 'konu,', len(d['sss']), 'soru; Netice Kolluk:',

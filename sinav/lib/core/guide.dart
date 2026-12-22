@@ -22,7 +22,19 @@ class GuideTopic {
 
   /// Kılavuz PDF'indeki ekran görüntüsü (tool/ekranlar_test.dart adı).
   final String? shot;
-  const GuideTopic(this.title, this.steps, {this.tip, this.shot});
+
+  /// Yalnız bu konuyu anlatan video (yoksa bölümün videosu yeter).
+  final String? video;
+  const GuideTopic(this.title, this.steps, {this.tip, this.shot, this.video});
+}
+
+/// Yardım › Videolar'daki bir bölüm videosu (Netice Kolluk rehberi).
+class GuideClip {
+  final String id;
+  final String icon;
+  final String title;
+  final String about;
+  const GuideClip(this.id, this.icon, this.title, this.about);
 }
 
 class GuideSection {
@@ -62,6 +74,9 @@ class GuideVideo {
   /// 30 saniyelik tanıtım videosu (sosyal medya için).
   static const promo = '30sn';
 
+  /// Netice Kolluk'un ~2,5 dakikalık tanıtımı (yalnız Kolluk uygulamasında).
+  static const intro = 'tanitim';
+
   static bool get desktop => Platform.isWindows || Platform.isMacOS || Platform.isLinux;
 
   /// Uygulama içinde oynatılabilir mi (Linux'ta tarayıcıda açılır).
@@ -73,10 +88,10 @@ class GuideVideo {
   static String defaultLang() => languages.contains(L10n.code) ? L10n.code : languages.length == 1 ? languages.first : 'en';
 
   /// [wide] verilmezse bilgisayarda yatay, telefonda dikey.
-  /// Netice Kolluk'ta tanıtım ve baştan sona rehber Netice Kolluk'un kendi videolarıdır
-  /// (`kolluk_<dil>_...`); ortak özelliklerin bölüm videoları Netice Sınav'la aynıdır.
+  /// Netice Kolluk'un bütün videoları kendisinindir (`kolluk_tr_...`); Netice Sınav'ın aynı adlı
+  /// bölüm videoları (baslarken, ayarlar…) burada açılmaz.
   static String fileName(String lang, String id, [bool? wide]) =>
-      '${guideKolluk && (id == full || id == promo) ? 'kolluk' : 'sinav'}_${turkishOnly.contains(id) ? 'tr' : lang}_${id}_${(wide ?? desktop) ? 'yatay' : 'dikey'}.mp4';
+      '${guideKolluk ? 'kolluk' : 'sinav'}_${turkishOnly.contains(id) ? 'tr' : lang}_${id}_${(wide ?? desktop) ? 'yatay' : 'dikey'}.mp4';
 
   /// Netice Sınav'daki Netice Kolluk tanıtımı: yalnız Türkçe üretilir (sinav-rehber.yml).
   static const kollukTanitim = 'kolluk_tanitim';
