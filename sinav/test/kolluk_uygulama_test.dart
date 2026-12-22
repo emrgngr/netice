@@ -1,6 +1,8 @@
 // Üçüncü uygulama (Netice Kolluk) derlemesi. Kolluk derlemesiyle çalıştırın:
 //   flutter test test/kolluk_uygulama_test.dart --dart-define=NETICE_APP=kolluk
 // Seçeneksiz çalışınca Netice Sınav'ın değişmediğini denetler.
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:netice_sinav/core/content.dart';
 import 'package:netice_sinav/core/flavor.dart';
@@ -8,6 +10,11 @@ import 'package:netice_sinav/core/pro.dart';
 import 'package:netice_sinav/l10n/l10n.dart';
 
 void main() {
+  test('Netice Kolluk derleme betiği kolluk sınavlarının tüm derslerini bulur', () {
+    final r = Process.runSync('python3', ['tool/kolluk/kimlik.py', '--denetle']);
+    expect(r.exitCode, 0, reason: '${r.stdout}${r.stderr}');
+  }, skip: Platform.isWindows);
+
   if (AppFlavor.kolluk) {
     test('Netice Kolluk: yalnız kolluk sınavları ve onların dersleri', () {
       expect(Content.exams, isNotEmpty);
