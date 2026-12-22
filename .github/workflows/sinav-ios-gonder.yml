@@ -1,0 +1,27 @@
+name: Netice Sınav iPhone yeniden gönder
+
+# Reddedilen Netice Sınav iPhone sürümüne yeni derlemeyi bağlar ve yeniden incelemeye gönderir.
+
+on:
+  push:
+    branches: ['claude/sinav-ios-gonder-*']
+  workflow_dispatch:
+
+jobs:
+  gonder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Gönder
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+          BUNDLE: com.netice.sinav
+        run: |
+          pip3 install --quiet pyjwt cryptography
+          KID=$(printf '%s' "$ASC_KEY_ID" | tr -d '[:space:]')
+          mkdir -p ~/.appstoreconnect/private_keys; KEY=~/.appstoreconnect/private_keys/AuthKey_$KID.p8
+          printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$KEY"
+          export ASC_KEY_PATH=$KEY ASC_KEY_ID=$KID ASC_ISSUER_ID=$(printf '%s' "$ASC_ISSUER_ID" | tr -d '[:space:]')
+          python3 sinav/tool/apple/ios_yeniden_gonder.py 10
