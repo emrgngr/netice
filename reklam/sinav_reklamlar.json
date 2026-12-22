@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-12-14T18:50:02.231194Z",
+  "guncelleme": "2026-12-22T22:30:59.000Z",
   "ayarlar": {
     "bosAlanKarti": false,
     "iletisim": "info@neticeoptik.com",
@@ -37,7 +37,10 @@
       ],
       "aktif": true,
       "sure": 8,
-      "dugme": "İndir"
+      "dugme": "İndir",
+      "diller": [
+        "tr"
+      ]
     },
     {
       "id": "smxnmikxc",
@@ -64,7 +67,286 @@
       ],
       "aktif": true,
       "sure": 4,
-      "dugme": "İndir"
+      "dugme": "İndir",
+      "diller": [
+        "tr"
+      ]
+    },
+    {
+      "id": "s2212kollukk",
+      "ad": "Netice Kolluk · kart",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_kolluk_k_kart.jpg",
+      "baglanti": "https://www.neticeoptik.com/netice-kolluk",
+      "bicim": "kart",
+      "sayfalar": [
+        "paket"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
+      ]
+    },
+    {
+      "id": "s2212optikk",
+      "ad": "Netice Optik · kart",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_optik_k_kart.jpg",
+      "baglanti": "https://www.neticeoptik.com/",
+      "bicim": "kart",
+      "sayfalar": [
+        "konu"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
+      ]
+    },
+    {
+      "id": "s2212alick",
+      "ad": "Alıç sirkesi · kart",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_alic_k_kart.jpg",
+      "baglanti": "https://www.sepetmix.com/alic-sirkesi-500cc-TKU1289029",
+      "bicim": "kart",
+      "sayfalar": [
+        "deneme"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
+      ]
+    },
+    {
+      "id": "s2212maxik",
+      "ad": "Maxiclean · kart",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_maxi_k_kart.jpg",
+      "baglanti": "https://www.sepetmix.com/maxiclean-konsantre-1-litre-TKU1569750",
+      "bicim": "kart",
+      "sayfalar": [
+        "sonuc"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
+      ]
+    },
+    {
+      "id": "s2212cookk",
+      "ad": "Çook Tatlı Hayat · kart",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_cook_k_kart.jpg",
+      "baglanti": "https://www.cooktatlihayat.com",
+      "bicim": "kart",
+      "sayfalar": [
+        "ana_sayfa"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ]
+    },
+    {
+      "id": "s2212kolluks",
+      "ad": "Netice Kolluk · şerit",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_kolluk_s_serit.jpg",
+      "baglanti": "https://www.neticeoptik.com/netice-kolluk",
+      "bicim": "serit",
+      "sayfalar": [
+        "sinav_gunu"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
+      ]
+    },
+    {
+      "id": "s2212optiks",
+      "ad": "Netice Optik · şerit",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_optik_s_serit.jpg",
+      "baglanti": "https://www.neticeoptik.com/",
+      "bicim": "serit",
+      "sayfalar": [
+        "defter"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
+      ]
+    },
+    {
+      "id": "s2212alics",
+      "ad": "Alıç sirkesi · şerit",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_alic_s_serit.jpg",
+      "baglanti": "https://www.sepetmix.com/alic-sirkesi-500cc-TKU1289029",
+      "bicim": "serit",
+      "sayfalar": [
+        "calis"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
+      ]
+    },
+    {
+      "id": "s2212maxis",
+      "ad": "Maxiclean · şerit",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_maxi_s_serit.jpg",
+      "baglanti": "https://www.sepetmix.com/maxiclean-konsantre-1-litre-TKU1569750",
+      "bicim": "serit",
+      "sayfalar": [
+        "hap"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
+      ]
+    },
+    {
+      "id": "s2212cooks",
+      "ad": "Çook Tatlı Hayat · şerit",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_cook_s_serit.jpg",
+      "baglanti": "https://play.google.com/store/apps/details?id=co.median.android.yeexkkp",
+      "bicim": "serit",
+      "sayfalar": [
+        "ana_sayfa"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ]
+    },
+    {
+      "id": "s2212optikd",
+      "ad": "Netice Optik · tam ekran",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_optik_d_tam_ekran.jpg",
+      "baglanti": "https://www.neticeoptik.com/",
+      "bicim": "tam_ekran",
+      "sayfalar": [
+        "hap"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
+      ]
+    },
+    {
+      "id": "s2212alicd",
+      "ad": "Alıç sirkesi · tam ekran",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_alic_d_tam_ekran.jpg",
+      "baglanti": "https://www.sepetmix.com/alic-sirkesi-500cc-TKU1289029",
+      "bicim": "tam_ekran",
+      "sayfalar": [
+        "sonuc"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
+      ]
+    },
+    {
+      "id": "s2212cookd",
+      "ad": "Çook Tatlı Hayat · tam ekran",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_cook_d_tam_ekran.jpg",
+      "baglanti": "https://www.cooktatlihayat.com",
+      "bicim": "tam_ekran",
+      "sayfalar": [
+        "paket"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ]
+    },
+    {
+      "id": "s2212maxid",
+      "ad": "Maxiclean · hap kartı",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_maxi_d_hap_kart.jpg",
+      "baglanti": "https://www.sepetmix.com/maxiclean-konsantre-1-litre-TKU1569750",
+      "bicim": "hap_kart",
+      "sayfalar": [
+        "hap"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
+      ]
+    },
+    {
+      "id": "s2212kollukd",
+      "ad": "Netice Kolluk · hap kartı",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/h2212_kolluk_d_hap_kart.jpg",
+      "baglanti": "https://www.neticeoptik.com/netice-kolluk",
+      "bicim": "hap_kart",
+      "sayfalar": [
+        "hap"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
+      ]
     }
   ]
 }
