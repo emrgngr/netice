@@ -1118,6 +1118,9 @@ class AdService extends ChangeNotifier {
   /// Kapatılan reklam alanları (uygulama yeniden açılana kadar).
   final Set<String> dismissed = {};
 
+  /// Alanları yeniden kurdurur (ör. bir video bu cihazda açılamadığında).
+  void touch() => notifyListeners();
+
   void setPreview(List<Ad>? list, [AdSettings? settings]) {
     preview = list;
     previewSettings = settings;

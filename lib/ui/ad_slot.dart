@@ -20,6 +20,7 @@ import 'sheet.dart';
 
 /// Video oynatılabilen platformlar (Windows için video_player_win eklidir).
 bool get adVideoSupported =>
+    AdSlot.debugForceVideo ||
     !AdSlot.debugNoVideo && (Platform.isAndroid || Platform.isIOS || Platform.isMacOS || Platform.isWindows);
 
 /// Cihazın ülke kodu (tr_TR → TR), bilinmiyorsa boş.
@@ -105,6 +106,9 @@ class AdSlot extends StatefulWidget {
   /// Testlerde video oynatıcıyı açmamak için.
   static bool debugNoVideo = false;
 
+  /// Testlerde (Linux) sahte oynatıcıyla video reklam göstermek için.
+  static bool debugForceVideo = false;
+
   /// Testlerde ülke kodu.
   static String? debugCountry;
 
@@ -149,7 +153,10 @@ class _AdSlotState extends State<AdSlot> {
       institution: store.school.type.name,
       now: DateTime.now(),
     );
-    final list = _ads.adsFor(widget.page, widget.format, aud);
+    final list = _ads
+        .adsFor(widget.page, widget.format, aud)
+        .where((a) => a.type != AdType.video || !_AdVideo.broken.contains(_ads.fileFor(a)?.path))
+        .toList();
     if (!adVideoSupported) return list.where((a) => a.type != AdType.video).toList();
     return list;
   }
@@ -163,13 +170,17 @@ class _AdSlotState extends State<AdSlot> {
   /// sabit görselde süre sonunda sıradakine geç.
   void _schedule(Ad ad, int unique) {
     final key = '$_index/${ad.id}';
-    if (_shownKey == key) return;
-    _shownKey = key;
-    _variantB = _ads.useVariantB(ad);
-    _ads.recordImpression(ad, variantB: _variantB);
-    _timer?.cancel();
+    final fresh = _shownKey != key;
+    if (fresh) {
+      _shownKey = key;
+      _variantB = _ads.useVariantB(ad);
+      _ads.recordImpression(ad, variantB: _variantB);
+      _timer?.cancel();
+      _timer = null;
+    }
+    // Reklam tek başınayken listeye yenisi eklenirse de sıra ilerlemeli.
     if (unique > 1 && ad.type == AdType.image) {
-      _timer = Timer(Duration(seconds: ad.seconds), _next);
+      _timer ??= Timer(Duration(seconds: ad.seconds), _next);
     }
   }
 
@@ -203,6 +214,7 @@ class _AdSlotState extends State<AdSlot> {
       box = AdView(
         ad: ad,
         files: files,
+        turn: _index,
         banner: banner,
         showQr: AdSlot.isDesktop,
         loopVideo: list.length == 1,
@@ -360,6 +372,9 @@ class AdView extends StatefulWidget {
   final VoidCallback? onCycle;
   final VoidCallback? onClose;
 
+  /// Kaçıncı sıra: aynı reklam art arda gelirse slider/video baştan başlar.
+  final int turn;
+
   /// Bağlantı açılınca (tıklama sayacı).
   final VoidCallback? onOpen;
 
@@ -370,6 +385,7 @@ class AdView extends StatefulWidget {
     super.key,
     required this.ad,
     required this.files,
+    this.turn = 0,
     this.banner = false,
     this.showQr = false,
     this.loopVideo = true,
@@ -387,6 +403,9 @@ class _AdViewState extends State<AdView> {
   /// Slider'da şu an ekranda olan görsel (her görselin kendi bağlantısı olabilir).
   int _slide = 0;
 
+  /// Bir önceki reklamın ekrandaki son görseli: video açılana kadar altta kalır.
+  File? _before;
+
   Ad get ad => widget.ad;
   List<File> get files => widget.files;
   bool get banner => widget.banner;
@@ -401,7 +420,10 @@ class _AdViewState extends State<AdView> {
   @override
   void didUpdateWidget(AdView old) {
     super.didUpdateWidget(old);
-    if (old.ad.id != ad.id || old.files.length != files.length) _slide = 0;
+    if (old.ad.id != ad.id || old.turn != widget.turn) {
+      _before = old.ad.type == AdType.video ? null : old.files[_slide.clamp(0, old.files.length - 1)];
+    }
+    if (old.ad.id != ad.id || old.turn != widget.turn || old.files.length != files.length) _slide = 0;
   }
 
   Future<void> _open() async {
@@ -433,8 +455,9 @@ class _AdViewState extends State<AdView> {
       AdType.video =>
         adVideoSupported
             ? _AdVideo(
-                key: ValueKey('${ad.id}${file.path}${ad.videoSound}'),
+                key: ValueKey('${ad.id}${file.path}${ad.videoSound}/${widget.turn}'),
                 file: file,
+                before: _before,
                 ad: ad,
                 loop: loopVideo && ad.videoLoop,
                 onEnd: onCycle ?? () {},
@@ -442,7 +465,7 @@ class _AdViewState extends State<AdView> {
             : const SizedBox.shrink(),
       AdType.slider => AdSlider.files(
         files,
-        key: ValueKey('${ad.id}/${ad.style.key}/${files.length}'),
+        key: ValueKey('${ad.id}/${ad.style.key}/${files.length}/${widget.turn}'),
         style: ad.style,
         seconds: ad.seconds,
         onCycle: onCycle,
@@ -450,13 +473,7 @@ class _AdViewState extends State<AdView> {
           if (mounted && i != _slide) setState(() => _slide = i);
         },
       ),
-      AdType.image => Image.file(
-        file,
-        key: ValueKey(file.path),
-        fit: BoxFit.cover,
-        gaplessPlayback: true,
-        errorBuilder: (_, _, _) => const SizedBox.shrink(),
-      ),
+      AdType.image => AdPicture(file, key: ValueKey(file.path)),
     };
     final countdown = adCountdownText(ad, now ?? DateTime.now());
     final qr = showQr && !banner && link.isNotEmpty;
@@ -475,7 +492,14 @@ class _AdViewState extends State<AdView> {
                 color: NColors.ink.withValues(alpha: 0.06),
                 child: InkWell(
                   onTap: link.isEmpty ? null : _open,
-                  child: AnimatedSwitcher(duration: const Duration(milliseconds: 400), child: media),
+                  child: AnimatedSwitcher(
+                    duration: const Duration(milliseconds: 400),
+                    // Eski reklam solmaz, yenisi üstüne belirir: arada zemin parlamaz.
+                    switchOutCurve: const Threshold(0),
+                    layoutBuilder: (current, previous) =>
+                        Stack(fit: StackFit.expand, children: [...previous, ?current]),
+                    child: media,
+                  ),
                 ),
               ),
               PositionedDirectional(
@@ -1111,6 +1135,88 @@ class AdBottomBar extends StatelessWidget {
   }
 }
 
+/// Reklam görseli. Oranı alana uyuyorsa alanı doldurur; uymuyorsa (ör. dikey
+/// alanda yatay görsel) kesilmeden sığar, kenarlar bulanık devamıyla dolar.
+class AdPicture extends StatefulWidget {
+  final File file;
+  const AdPicture(this.file, {super.key});
+
+  /// Görselin en çok bu kadarı kesilebilir; fazlasında sığdırılır.
+  static const maxCrop = 0.12;
+
+  @override
+  State<AdPicture> createState() => _AdPictureState();
+}
+
+class _AdPictureState extends State<AdPicture> {
+  ImageStream? _stream;
+  double? _ratio;
+  late final _listener = ImageStreamListener((info, sync) {
+    final r = info.image.width / info.image.height;
+    info.dispose();
+    if (r == _ratio) return;
+    _ratio = r;
+    if (!sync && mounted) setState(() {});
+  }, onError: (_, _) {});
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _resolve();
+  }
+
+  @override
+  void didUpdateWidget(AdPicture old) {
+    super.didUpdateWidget(old);
+    if (old.file.path != widget.file.path) _resolve();
+  }
+
+  void _resolve() {
+    final s = FileImage(widget.file).resolve(createLocalImageConfiguration(context));
+    if (s.key == _stream?.key) return;
+    _stream?.removeListener(_listener);
+    _stream = s..addListener(_listener);
+  }
+
+  @override
+  void dispose() {
+    _stream?.removeListener(_listener);
+    super.dispose();
+  }
+
+  Widget _image(BoxFit fit) => Image.file(
+    widget.file,
+    fit: fit,
+    gaplessPlayback: true,
+    errorBuilder: (_, _, _) => const SizedBox.shrink(),
+  );
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, box) {
+      final r = _ratio;
+      final area = box.biggest.aspectRatio;
+      final crop = r == null || !box.biggest.isFinite || area <= 0 ? 0 : 1 - math.min(r / area, area / r);
+      if (crop <= AdPicture.maxCrop) return SizedBox.expand(child: _image(BoxFit.cover));
+      return RepaintBoundary(
+        child: ClipRect(
+          child: Stack(
+            fit: StackFit.expand,
+            children: [
+              ImageFiltered(
+                imageFilter: ui.ImageFilter.blur(sigmaX: 22, sigmaY: 22, tileMode: TileMode.clamp),
+                child: _image(BoxFit.cover),
+              ),
+              const ColoredBox(color: Color(0x26000000)),
+              _image(BoxFit.contain),
+            ],
+          ),
+        ),
+      );
+    },
+  );
+}
+
 /// Birden çok görseli [seconds] saniyede bir, seçilen geçişle değiştiren slider.
 /// Son görselden sonra [onCycle] çağrılır (başka reklam varsa ona geçilir),
 /// yoksa başa döner.
@@ -1144,13 +1250,7 @@ class AdSlider extends StatefulWidget {
   }) : this(
          key: key,
          items: [
-           for (final f in files)
-             Image.file(
-               f,
-               fit: BoxFit.cover,
-               gaplessPlayback: true,
-               errorBuilder: (_, _, _) => const SizedBox.shrink(),
-             ),
+           for (final f in files) AdPicture(f),
          ],
          style: style,
          seconds: seconds,
@@ -1182,12 +1282,32 @@ class _AdSliderState extends State<AdSlider> with SingleTickerProviderStateMixin
   }
 
   @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _prepareNext();
+  }
+
+  /// Sıradaki görseli önceden açar; yoksa ilk turda geçiş boş kutuyla başlar.
+  void _prepareNext() {
+    final n = widget.items.length;
+    if (n < 2) return;
+    final next = widget.items[(_i + 1) % n];
+    final image = switch (next) {
+      AdPicture(:final file) => FileImage(file),
+      Image(:final image) => image,
+      _ => null,
+    };
+    if (image != null) precacheImage(image, context, onError: (_, _) {});
+  }
+
+  @override
   void didUpdateWidget(AdSlider old) {
     super.didUpdateWidget(old);
     if (old.seconds != widget.seconds || old.items.length != widget.items.length) {
       _i = _i % widget.items.length;
       _prev = null;
       _start();
+      _prepareNext();
     }
   }
 
@@ -1206,6 +1326,7 @@ class _AdSliderState extends State<AdSlider> with SingleTickerProviderStateMixin
         _i = (_i + 1) % widget.items.length;
       });
       _c.forward(from: 0);
+      _prepareNext();
       widget.onChanged?.call(_i);
     });
   }
@@ -1322,7 +1443,20 @@ class _AdVideo extends StatefulWidget {
   final Ad ad;
   final bool loop;
   final VoidCallback onEnd;
-  const _AdVideo({super.key, required this.file, required this.ad, required this.loop, required this.onEnd});
+
+  /// Video açılana kadar gösterilecek görsel (önceki reklamın son karesi).
+  final File? before;
+  const _AdVideo({
+    super.key,
+    required this.file,
+    required this.ad,
+    required this.loop,
+    required this.onEnd,
+    this.before,
+  });
+
+  /// Bu cihazda açılamayan dosyalar: sıraya bir daha alınmaz.
+  static final Set<String> broken = {};
 
   @override
   State<_AdVideo> createState() => _AdVideoState();
@@ -1334,10 +1468,26 @@ class _AdVideoState extends State<_AdVideo> {
   bool _ended = false;
   bool _failed = false;
 
+  /// İlk kare geldi: alttaki bekleme görseli artık gerekmez.
+  bool _rolling = false;
+
   @override
   void initState() {
     super.initState();
     _init();
+  }
+
+  @override
+  void didUpdateWidget(_AdVideo old) {
+    super.didUpdateWidget(old);
+    final c = _c;
+    if (c == null || old.loop == widget.loop) return;
+    // Listeye reklam eklenince/çıkınca: döngü ↔ tek oynatma.
+    c.setLooping(widget.loop);
+    if (widget.loop && _ended) {
+      _ended = false;
+      _sync();
+    }
   }
 
   Future<void> _init() async {
@@ -1354,10 +1504,14 @@ class _AdVideoState extends State<_AdVideo> {
       setState(() => _c = c);
       _sync();
     } catch (_) {
-      await c.dispose();
+      // Bozuk oynatıcının kapanması beklenmez: takılırsa sıra kilitlenirdi.
+      unawaited(c.dispose().catchError((_) {}));
       if (mounted) {
+        _AdVideo.broken.add(widget.file.path);
         setState(() => _failed = true);
         widget.onEnd();
+        // Tek reklamsa sıra ilerlemez; alan boş kutu kalmasın diye yenilenir.
+        AdService.instance.touch();
       }
     }
   }
@@ -1366,6 +1520,7 @@ class _AdVideoState extends State<_AdVideo> {
     final c = _c;
     if (c == null || !mounted) return;
     final v = c.value;
+    if (!_rolling && v.position > Duration.zero) setState(() => _rolling = true);
     if (!widget.loop &&
         !_ended &&
         v.duration > Duration.zero &&
@@ -1403,8 +1558,11 @@ class _AdVideoState extends State<_AdVideo> {
   Widget build(BuildContext context) {
     final c = _c;
     if (_failed) return const SizedBox.shrink();
+    final before = widget.before;
+    final still = before == null ? null : AdPicture(before);
     if (c == null) {
-      return const Center(child: SizedBox.square(dimension: 22, child: CircularProgressIndicator(strokeWidth: 2)));
+      return still ??
+          const Center(child: SizedBox.square(dimension: 22, child: CircularProgressIndicator(strokeWidth: 2)));
     }
     final ad = widget.ad;
     final size = c.value.size.isEmpty ? const Size(16, 9) : c.value.size;
@@ -1419,6 +1577,7 @@ class _AdVideoState extends State<_AdVideo> {
     return Stack(
       fit: StackFit.expand,
       children: [
+        if (!_rolling) ?still,
         switch (ad.videoFit) {
           VideoFit.cover => video(BoxFit.cover, align: Alignment(ad.videoFocus.x, ad.videoFocus.y)),
           VideoFit.stretch => video(BoxFit.fill),

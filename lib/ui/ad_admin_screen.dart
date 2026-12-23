@@ -1508,7 +1508,7 @@ class _AdEditScreenState extends State<AdEditScreen> {
 
   Widget _srcImage(String src) {
     final f = AdService.instance.fileOf(src);
-    if (f != null && f.existsSync()) return Image.file(f, fit: BoxFit.cover);
+    if (f != null && f.existsSync()) return AdPicture(f);
     if (!Ad.isLocalPath(src)) return Image.network(src, fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox());
     return Container(color: NColors.ink.withValues(alpha: 0.08));
   }
