@@ -1,0 +1,29 @@
+name: Apple mağaza durumu (Sınav + Kolluk)
+on:
+  push:
+    branches: ['claude/magaza-durum-*']
+jobs:
+  durum:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+        run: |
+          pip3 install --quiet pyjwt cryptography
+          KID=$(printf '%s' "$ASC_KEY_ID" | tr -d '[:space:]')
+          mkdir -p ~/k; KEY=~/k/AuthKey_$KID.p8
+          printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$KEY"
+          export ASC_KEY_PATH=$KEY ASC_KEY_ID=$KID ASC_ISSUER_ID=$(printf '%s' "$ASC_ISSUER_ID" | tr -d '[:space:]')
+          for B in com.netice.sinav com.netice.kolluk; do
+            BUNDLE=$B python3 -c "
+          import sys; sys.path.insert(0,'tool')
+          from mac_imza import call
+          from mac_magaza import app_id
+          a=app_id()
+          for v in call('GET',f'/apps/{a}/appStoreVersions?limit=10')['data']:
+              print('DURUM', '$B', v['attributes']['platform'], v['attributes']['versionString'], v['attributes'].get('appStoreState'), v['attributes'].get('createdDate'))
+          "
+          done
