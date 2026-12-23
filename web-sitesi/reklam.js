@@ -320,8 +320,12 @@
       };
       if (slaytlar.length > 1) {
         var sure = Math.max(2, Number(k.sure) || 4) * 1000;
-        var zm = setInterval(function () { if (!document.hidden) git(cur + 1); }, sure);
+        // Fare üstündeyken durur, ayrılınca sürer.
+        var zm = 0;
+        var basla = function () { clearInterval(zm); zm = setInterval(function () { if (!document.hidden) git(cur + 1); }, sure); };
         kutu.addEventListener('mouseenter', function () { clearInterval(zm); });
+        kutu.addEventListener('mouseleave', basla);
+        basla();
         ser.appendChild(noktalar);
       }
       ser.classList.add('nr-gecis-' + (k.gecis || 'kaydir'));
