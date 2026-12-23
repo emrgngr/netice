@@ -1,0 +1,29 @@
+name: Google Play kapalı test yükle (Sınav + Kolluk)
+on:
+  push:
+    branches: ['claude/play-kapali-test-*']
+jobs:
+  yukle:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - paket: com.netice.sinav
+            etiket: sinav-son-surum
+            dosya: Netice-Sinav-GooglePlay.aab
+          - paket: com.netice.kolluk
+            etiket: kolluk-son-surum
+            dosya: Netice-Kolluk-GooglePlay.aab
+    steps:
+      - uses: actions/checkout@v5
+      - name: AAB indir
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download ${{ matrix.etiket }} -p ${{ matrix.dosya }} -D /tmp/aab -R ${{ github.repository }} && ls -la /tmp/aab
+      - name: Yükle
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          pip3 install --quiet google-auth requests
+          python3 sinav/tool/play/kapali_test_yukle.py ${{ matrix.paket }} /tmp/aab/${{ matrix.dosya }}
