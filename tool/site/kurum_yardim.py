@@ -21,7 +21,7 @@ SITE = DEPO / 'web-sitesi'
 METIN = Path(__file__).resolve().parent / 'kurum_yardim'
 DILLER = ['tr', 'en', 'fr', 'ar', 'az', 'ru', 'es', 'de', 'id']
 PROGRAM = [('kitabe', 'Netice Kitabe'), ('kunye', 'Netice Künye')]
-SURUM = {'kitabe': '2.2', 'kunye': '3.0'}
+SURUM = {'kitabe': '2.2', 'kunye': '3.1'}
 SAGDAN = {'ar'}
 BASLIK = 'Netice Kitabe ve Netice Künye · Kılavuzlar ve sıkça sorulan sorular'
 ACIKLAMA = ('Netice Kitabe ve Netice Künye kullanma kılavuzları (PDF) ve sıkça sorulan sorular: internetsiz '
@@ -54,6 +54,8 @@ def kilavuz(program, ad, dil, m, adlar):
     var = [d for d in DILLER if pdf(program, d).exists()]
     ilk = dil if dil in var else 'en'
     yol = f'kilavuz-kurum/{pdf(program, ilk).name}'
+    if len(var) == len(DILLER):  # her dilde varsa yalnız seçilen dilinki gösterilir
+        var = [dil]
     kisa = kisa_pdf(program, dil).exists()
     dugmeler = [dugme(pdf(program, d), adlar[d], d, d == ilk and (dil in var or not kisa))
                 for d in sorted(var, key=lambda d: d != ilk)]
