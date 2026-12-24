@@ -7,7 +7,8 @@ dokunmaz (translate="no").
 
 Yeni dil: <dil>.json ekleyin, DILLER'e yazın.
 Yeni kılavuz: PDF'yi web-sitesi/kilavuz-kurum/netice_<program>_kilavuzu_<dil>.pdf, kapağını
-web-sitesi/img/kurum/kilavuz_<program>_<dil>.jpg olarak koyun; sürüm değiştiyse SURUM'u güncelleyin.
+web-sitesi/img/kurum/kilavuz_<program>_<dil>.jpg olarak koyun. Kısa kılavuz varsa adı
+netice_<program>_kisa_kilavuz_<dil>.pdf olur, kapak istemez. Sürüm değiştiyse SURUM'u güncelleyin.
 Kullanım: python3 tool/site/kurum_yardim.py && python3 tool/site/menu.py web-sitesi
 """
 import html
@@ -20,7 +21,7 @@ SITE = DEPO / 'web-sitesi'
 METIN = Path(__file__).resolve().parent / 'kurum_yardim'
 DILLER = ['tr', 'en', 'fr', 'ar', 'az', 'ru', 'es', 'de', 'id']
 PROGRAM = [('kitabe', 'Netice Kitabe'), ('kunye', 'Netice Künye')]
-SURUM = {'kitabe': '2.1', 'kunye': '3.0'}
+SURUM = {'kitabe': '2.2', 'kunye': '3.0'}
 SAGDAN = {'ar'}
 BASLIK = 'Netice Kitabe ve Netice Künye · Kılavuzlar ve sıkça sorulan sorular'
 ACIKLAMA = ('Netice Kitabe ve Netice Künye kullanma kılavuzları (PDF) ve sıkça sorulan sorular: internetsiz '
@@ -30,6 +31,16 @@ e = html.escape
 
 def pdf(program, dil):
     return SITE / 'kilavuz-kurum' / f'netice_{program}_kilavuzu_{dil}.pdf'
+
+
+def kisa_pdf(program, dil):
+    return SITE / 'kilavuz-kurum' / f'netice_{program}_kisa_kilavuz_{dil}.pdf'
+
+
+def dugme(yol, ad, dil, ana):
+    boy = max(1, round(yol.stat().st_size / 1e6))
+    return (f'<a class="btn {"primary" if ana else "ghost"}" href="kilavuz-kurum/{yol.name}" target="_blank" rel="noopener">'
+            f'<span lang="{dil}">{e(ad)}</span>&nbsp;<span dir="ltr">(PDF, {boy} MB)</span></a>')
 
 
 def kap(dil, ic, sinif='yd-dil'):
@@ -43,16 +54,17 @@ def kilavuz(program, ad, dil, m, adlar):
     var = [d for d in DILLER if pdf(program, d).exists()]
     ilk = dil if dil in var else 'en'
     yol = f'kilavuz-kurum/{pdf(program, ilk).name}'
-    dugme = ''.join(
-        f'<a class="btn {"primary" if d == ilk else "ghost"}" href="kilavuz-kurum/{pdf(program, d).name}" '
-        f'target="_blank" rel="noopener"><span lang="{d}">{e(adlar[d])}</span>&nbsp;'
-        f'<span dir="ltr">(PDF, {max(1, round(pdf(program, d).stat().st_size / 1e6))} MB)</span></a>'
-        for d in sorted(var, key=lambda d: d != ilk))
-    eksik = '' if dil in var else f'<p class="ku-not">{e(m["dilnotu"])}</p>'
+    kisa = kisa_pdf(program, dil).exists()
+    dugmeler = [dugme(pdf(program, d), adlar[d], d, d == ilk and (dil in var or not kisa))
+                for d in sorted(var, key=lambda d: d != ilk)]
+    if kisa:  # sayfanın dilinde ayrıntılı kılavuz yoksa kısa kılavuz öne geçer
+        dugmeler.insert(1 if dil in var else 0, dugme(kisa_pdf(program, dil), m['kisa'], dil, dil not in var))
+    metin_not = m['kisanotu'] if kisa else '' if dil in var else m['dilnotu']
+    eksik = f'<p class="ku-not">{e(metin_not)}</p>' if metin_not else ''
     return (f'<div class="kilavuz-kart"><a class="kapak" href="{yol}" target="_blank" rel="noopener">'
             f'<img src="img/kurum/kilavuz_{program}_{ilk}.jpg" alt="{ad}: {e(m["kilavuz"])}" width="513" height="725" loading="lazy"></a>'
             f'<div class="stack"><h2>{ad}: {e(m["kilavuz"])}</h2><p class="lead">{e(m[program])}</p>'
-            f'<p class="muted">{e(m["surum"])} {SURUM[program]}</p><div class="row">{dugme}</div>{eksik}</div></div>')
+            f'<p class="muted">{e(m["surum"])} {SURUM[program]}</p><div class="row">{"".join(dugmeler)}</div>{eksik}</div></div>')
 
 
 def sorular(program, ad, m):
