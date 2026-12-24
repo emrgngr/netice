@@ -1,0 +1,39 @@
+{
+  "ad": "Español",
+  "baslik": "Guías y preguntas frecuentes",
+  "giris": "Descargue las guías de Netice Kitabe (biblioteca) y Netice Künye (expedientes de alumnos) y consulte las respuestas a las preguntas habituales. Las guías son gratuitas y no requieren registro.",
+  "kilavuz": "guía de uso",
+  "kitabe": "Instalación, libros y socios, préstamos y devoluciones, lectura de códigos de barras con el teléfono, inventario, estadísticas, copias de seguridad y solución de problemas, con capturas de pantalla.",
+  "kunye": "Instalación, expediente del alumno, notas, certificado de notas, estadísticas, consulta de notas, permisos, copias de seguridad y solución de problemas, con capturas de pantalla.",
+  "surum": "Versión",
+  "dilnotu": "Por ahora la guía está en turco y en inglés.",
+  "sss": "Preguntas frecuentes",
+  "yaz": "Si su pregunta no está aquí, escríbanos.",
+  "kitabe_sss": [
+    ["¿Necesita internet?", "No. Los préstamos, las devoluciones, el inventario, los informes, la impresión y las copias de seguridad funcionan sin conexión. Solo usan internet la búsqueda de libros por ISBN, las vistas previas en línea, el correo y los SMS, y usted decide si los utiliza."],
+    ["¿Dónde se guardan nuestros registros?", "En el ordenador donde está instalado el programa. No se envían a nosotros ni a ningún otro servidor. La carpeta de registros y las copias no están cifradas, así que proteja el ordenador y la memoria USB de personas no autorizadas."],
+    ["¿Podemos usar nuestro nombre y logotipo?", "Sí. En el primer inicio introduce el nombre de la institución y de la unidad, el logotipo y el color. Aparecen en las pantallas, los carnés de socio, los informes y los documentos."],
+    ["¿En qué idiomas funciona?", "Turco, inglés, francés y árabe. Ningún hablante nativo ha revisado aún las traducciones, por lo que conviene leer los documentos oficiales antes de usarlos."],
+    ["¿Hay que volver a escribir la lista de libros?", "No. Puede importar libros y socios desde Excel, y registros de libros desde un archivo MARC 21. No se guarda nada sin su aprobación."],
+    ["¿Se puede usar en varios ordenadores?", "Sí. El programa se instala en un ordenador y los demás se conectan con el navegador por la red de la institución. Esa conexión no está cifrada, así que actívela solo en una red segura."],
+    ["¿Hay que comprar un lector de códigos de barras?", "No. Basta la cámara del teléfono, sin instalar ninguna aplicación. El teléfono y el ordenador deben estar en la misma red. El navegador muestra un aviso la primera vez."],
+    ["¿Qué pasa si el ordenador se avería o se cambia?", "El programa hace copias de seguridad automáticas. Elija una memoria USB o una carpeta de red como segunda ubicación. En el ordenador nuevo, instale el programa y restaure la última copia."],
+    ["¿Y si olvidamos la contraseña de administrador?", "Puede crear una contraseña temporal en el ordenador donde está instalado el programa. Los pasos están en la guía, en el apartado de solución de problemas."],
+    ["¿Por qué Windows muestra un aviso al instalar?", "El instalador aún no está firmado con un certificado de editor de pago. Descárguelo solo desde el enlace que le enviamos. En el aviso, elija Más información y luego Ejecutar de todas formas."],
+    ["¿Cuánto cuesta?", "Netice Kitabe está en fase de prueba y todavía no está a la venta. Escríbanos si quiere probarlo."]
+  ],
+  "kunye_sss": [
+    ["¿Necesita internet?", "No. Después de la instalación nunca hace falta internet. No hay suscripción ni cuenta en la nube."],
+    ["¿Dónde se guardan los datos de los alumnos y están cifrados?", "En el ordenador donde está instalado el programa. Los datos personales, las fotos y los archivos adjuntos están cifrados, también en las copias. Las listas exportadas a Excel y los documentos impresos no lo están, así que protéjalos aparte."],
+    ["¿Para quién es?", "Para escuelas, universidades, centros de cursos, residencias y unidades de formación continua o de prácticas. Las secciones se adaptan al tipo de institución elegido. Las pantallas y los documentos llevan su nombre y logotipo."],
+    ["¿Podemos definir nuestro sistema de notas?", "Sí. Usted fija el peso de los exámenes, la nota máxima, la nota de aprobado, la recuperación y las calificaciones con letra. Las escalas de 100, 20 y 10, el GPA de 4 y la escala de 1 a 6 vienen preparadas."],
+    ["¿Qué documentos y estadísticas ofrece?", "Certificados de notas, boletines, certificados de matrícula y notas informativas, además de informes de notas, faltas y comparación de clases. También puede crear estadísticas para su propia pregunta."],
+    ["¿Cómo ven los alumnos sus notas?", "Con su número y un código que usted les entrega, y solo las suyas. Dentro de la institución usan la red wifi. Para consultarlas desde fuera, el programa prepara un paquete cifrado que usted sube al sitio web de su institución. Esta función viene desactivada."],
+    ["¿En qué idiomas funciona?", "Turco, inglés, francés y árabe. Ningún hablante nativo ha revisado aún las traducciones, por lo que conviene leer los documentos oficiales antes de usarlos."],
+    ["¿Podemos importar nuestras listas de Excel?", "Sí. El programa reconoce los encabezados habituales y usted asigna los demás. Primero hace una prueba y muestra las filas con errores, y solo guarda con su aprobación."],
+    ["¿Se puede usar en varios ordenadores?", "Sí. Los demás ordenadores se conectan cifrados por la red de la institución. Cada usuario ve solo las secciones que tiene permitidas."],
+    ["¿Qué pasa si el ordenador se avería?", "Abre la última copia en un ordenador nuevo con el código de recuperación. Si se pierde el código, nadie puede abrir los registros, tampoco nosotros. Imprímalo el primer día y guárdelo bajo llave, separado de las copias."],
+    ["¿Qué hay que hacer antes de introducir datos reales?", "Obtenga la autorización escrita de su institución y cumpla los trámites de protección de datos de su país. Mientras tanto, pruebe con los registros de ejemplo, que son de personas inventadas."],
+    ["¿Cómo podemos conseguirlo?", "Netice Künye todavía no está a la venta. Buscamos instituciones piloto. Escríbanos el tipo de institución y el número de alumnos."]
+  ]
+}

@@ -13,6 +13,9 @@ import sys
 
 KOD = '<script src="/reklam.js?v=1" defer></script>'
 
+# Kurum sayfaları (kurumlar için bölüm) reklamsızdır.
+KURUM = {'kurumlar.html', 'kitabe.html', 'kurum-yardim.html'}
+
 
 def main(kok):
     eklenen = toplam = 0
@@ -20,7 +23,7 @@ def main(kok):
         if os.path.relpath(d, kok).split(os.sep)[0] == 'yonetim':
             continue
         for ad in dosyalar:
-            if not ad.endswith('.html') or ad.startswith('google') or ad == 'sonuc.html':
+            if not ad.endswith('.html') or ad.startswith('google') or ad == 'sonuc.html' or ad in KURUM:
                 continue
             yol = os.path.join(d, ad)
             s = open(yol, encoding='utf-8').read()

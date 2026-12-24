@@ -66,6 +66,7 @@ def header(sayfa, indir_href):
       <a class="m-duz m-ana" href="index.html"{cur('index.html')}>Ana Sayfa</a>
       {grup('uygulamalar', 'Uygulamalar', u, 'm-mega', sayfa in ('netice.html', 'sinav.html', 'netice-kolluk.html', 'masaustu.html', 'ozellikler.html'))}
       {grup('ogren', 'Öğren', o, 'm-liste', akt(ogr))}
+      <a class="m-duz" href="kurumlar.html"{cur('kurumlar.html')}>Kurumlar</a>
       <a class="m-duz" href="fiyatlar.html"{cur('fiyatlar.html')}>Fiyatlar</a>
       <a class="m-duz" href="neden-netice.html"{cur('neden-netice.html')}>Neden Netice?</a>
       {grup('destek', 'Destek', d, 'm-liste', akt(des) or sayfa == 'indir.html')}
@@ -76,6 +77,7 @@ def header(sayfa, indir_href):
 FOOT_GRUP = [
     ('Uygulamalar', [('netice.html', 'Netice'), ('sinav.html', 'Netice Sınav'), ('netice-kolluk.html', 'Netice Kolluk'),
                      ('masaustu.html', 'Masaüstü programlar'), ('indir.html', 'İndirme merkezi'), ('fiyatlar.html', 'Fiyatlar')]),
+    ('Kurumlar', [('kurumlar.html', 'Kurumlar için'), ('kitabe.html', 'Netice Kitabe'), ('kurumlar.html#kunye', 'Netice Künye'), ('kurum-yardim.html', 'Kılavuzlar ve sorular'), ('fiyatlar.html#kurum', 'Netice kurum paketi')]),
     ('Öğren', [('rehber.html', 'Öğretmen rehberi'), ('optik-form.html', 'Ücretsiz optik form'), ('kilavuzlar.html', 'Kullanım kılavuzları'), ('akademi.html', 'Netice Akademi'), ('ekranlar.html', 'Ekranlar'),
                ('ornek-raporlar.html', 'Örnek belgeler'), ('ozellikler.html', 'Netice özellikleri'), ('neden-netice.html', 'Neden Netice?')]),
     ('Destek', [('indir.html#sss', 'Sık sorulan sorular'), ('sonuc.html', 'Sonuçlarım'), ('yorumlar.html', 'Kullanıcı yorumları'),
@@ -114,6 +116,8 @@ CEREZ = ('<div class="cerez" id="cerez" role="dialog" aria-label="Çerez izni" h
 CUBUK = ('<div class="indir-cubuk" hidden><img class="ic-simge" src="img/simge.png" alt="" width="40" height="40" aria-hidden="true">'
          '<div class="ic-yazi"><b class="ic-uyg">Netice uygulamaları</b><span>Ücretsiz · Kayıt gerekmez</span></div>'
          '<a class="btn primary ic-dugme" href="indir.html">Ücretsiz indir</a></div>')
+# Kurum sayfalarında uygulama indirme çubuğu gösterilmez.
+KURUM = {'kurumlar.html', 'kitabe.html', 'kurum-yardim.html'}
 ERKEN = "<script>(function(){var d=document.documentElement;if(innerWidth<=1060)d.classList.add('nav-cekmece')})()</script>"
 for p in sorted(KOK.glob('*.html')):
     s = p.read_text(encoding='utf-8')
@@ -130,7 +134,7 @@ for p in sorted(KOK.glob('*.html')):
         if yeni: s = s[:f0] + yeni + s[f1:]
     s = re.sub(r'<div class="indir-cubuk"[^>]*>.*?</a></div>\n?', '', s, flags=re.S)
     c = re.search(r'<div class="cerez" id="cerez".*?</div>\s*</div>', s, re.S)
-    if c and p.name != 'sonuc.html':
+    if c and p.name != 'sonuc.html' and p.name not in KURUM:
         s = s[:c.start()] + CUBUK + '\n' + CEREZ + s[c.end():]
     elif c:
         s = s[:c.start()] + CEREZ + s[c.end():]
