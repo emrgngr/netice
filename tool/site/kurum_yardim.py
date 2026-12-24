@@ -19,10 +19,10 @@ from pathlib import Path
 DEPO = Path(__file__).resolve().parents[2]
 SITE = DEPO / 'web-sitesi'
 METIN = Path(__file__).resolve().parent / 'kurum_yardim'
-DILLER = ['tr', 'en', 'fr', 'ar', 'az', 'ru', 'es', 'de', 'id']
+DILLER = ['tr', 'en', 'fr', 'ar', 'az', 'ru', 'es', 'de', 'id', 'pt', 'zh', 'hi', 'ur', 'fa', 'uz']
 PROGRAM = [('kitabe', 'Netice Kitabe'), ('kunye', 'Netice Künye')]
-SURUM = {'kitabe': '2.3', 'kunye': '3.2'}
-SAGDAN = {'ar'}
+SURUM = {'kitabe': '2.4', 'kunye': '3.3'}
+SAGDAN = {'ar', 'ur', 'fa'}
 BASLIK = 'Netice Kitabe ve Netice Künye · Kılavuzlar ve sıkça sorulan sorular'
 ACIKLAMA = ('Netice Kitabe ve Netice Künye kullanma kılavuzları (PDF) ve sıkça sorulan sorular: internetsiz '
             'çalışma, kayıtların yeri, kendi adınız ve logonuz, yedekleme, diller.')
