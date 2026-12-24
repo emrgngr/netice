@@ -99,10 +99,12 @@ class GlossyIcon extends StatelessWidget {
   final Color light;
   final Color deep;
   final double size;
-  const GlossyIcon(this.icon, this.light, this.deep, {super.key, this.size = 40});
+  /// Simge rengi; altın zeminde koyu ([NColors.goldInk]), diğerlerinde beyaz.
+  final Color? fg;
+  const GlossyIcon(this.icon, this.light, this.deep, {super.key, this.size = 40, this.fg});
 
   @override
-  Widget build(BuildContext context) => SectionIcon._custom(SectionStyle(icon, light, deep), size: size);
+  Widget build(BuildContext context) => SectionIcon._custom(SectionStyle(icon, light, deep), size: size, fg: fg);
 }
 
 class SectionIcon extends StatelessWidget {
@@ -112,8 +114,11 @@ class SectionIcon extends StatelessWidget {
   /// Seçili olmayan menü satırlarında biraz soluk görünür.
   final bool dim;
   final SectionStyle? _style;
-  const SectionIcon(this.section, {super.key, this.size = 40, this.dim = false}) : _style = null;
-  const SectionIcon._custom(SectionStyle style, {required this.size})
+  final Color? _fg;
+  const SectionIcon(this.section, {super.key, this.size = 40, this.dim = false})
+      : _style = null,
+        _fg = null;
+  const SectionIcon._custom(SectionStyle style, {required this.size, this._fg})
       : section = Section.why,
         dim = false,
         _style = style;
@@ -122,7 +127,7 @@ class SectionIcon extends StatelessWidget {
   Widget build(BuildContext context) {
     final s = _style ?? section.style;
     final r = BorderRadius.circular(size * 0.3);
-    final fg = _style == null && section == Section.pro ? const Color(0xFF3A2800) : Colors.white;
+    final fg = _fg ?? (_style == null && section == Section.pro ? const Color(0xFF3A2800) : Colors.white);
     return Opacity(
       opacity: dim ? 0.82 : 1,
       child: Container(

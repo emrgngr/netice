@@ -1,3 +1,4 @@
+import 'dart:math' show max;
 import '../core/rank_order.dart';
 import '../reports/report_docx.dart';
 import 'back_nav.dart';
@@ -49,6 +50,7 @@ import 'personal_review_ui.dart';
 import 'parent_send_screen.dart';
 import '../core/pro.dart';
 import 'sheet_image_screen.dart';
+import 'section_icons.dart' show GlossyIcon;
 import 'service_cards.dart' show PanelBoard, AutoGrid, LayoutToggle, ActionTiles, TileAction;
 import 'bulk_delete.dart';
 import 'select_delete.dart';
@@ -486,13 +488,13 @@ class ExamScreen extends StatelessWidget {
         _Action(Icons.edit_note_rounded, tr('Klasik puan gir'), () async {
           await Navigator.of(context).push(MaterialPageRoute(builder: (_) => OpenScoresScreen(examId: exam.id)));
         }),
-      _Action(Icons.picture_as_pdf_outlined, tr('Sınav raporu'), pdfReport),
+      _Action(Icons.picture_as_pdf_outlined, tr('Sınav raporu'), pdfReport, main: true),
       if (exam.isMultiSubject) _Action(Icons.view_column_outlined, tr('Ders ders sonuçlar'), () => DenemeScreen.open(context, exam.id)),
-      _Action(Icons.badge_outlined, tr('Öğrenci karnesi'), studentCards),
+      _Action(Icons.badge_outlined, tr('Öğrenci karnesi'), studentCards, main: true),
       _Action(Icons.print_rounded, tr('Toplu belge çıktısı'), () => StudentBundleScreen.open(context, exam)),
       if (exam.kidStyle) _Action(Icons.workspace_premium_outlined, tr('Tebrik belgeleri'), certificates),
       _Action(Icons.fact_check_rounded, tr('Okunan formlar toplu çıktı'), () => MarkedBatchScreen.open(context, examId: exam.id)),
-      _Action(Icons.table_view_outlined, tr('Excel sonuç belgesi'), excel),
+      _Action(Icons.table_view_outlined, tr('Excel sonuç belgesi'), excel, main: true),
       _Action(Icons.dataset_outlined, tr('Toplu Excel analiz (tüm dersler)'), () => BulkResultsXlsxScreen.open(context)),
       _Action(Icons.school_outlined, tr('e-Okul listesi'), eokul),
       _Action(Icons.co_present_outlined, tr('Classroom / Moodle\'a aktar'), () => openGradeExport(context, exam)),
@@ -639,7 +641,9 @@ class _Action {
   final IconData icon;
   final String label;
   final Future<void> Function() run;
-  _Action(this.icon, this.label, this.run);
+  /// Analiz sekmesinde önde duran ana belge; diğerleri "Tüm belgeler"de.
+  final bool main;
+  _Action(this.icon, this.label, this.run, {this.main = false});
 }
 
 class _ResultsTab extends StatefulWidget {
@@ -1148,21 +1152,38 @@ class _Histogram extends StatelessWidget {
           Expanded(
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 6),
-              child: Column(mainAxisAlignment: MainAxisAlignment.end, children: [
-                Text('${bins[i]}', style: const TextStyle(fontWeight: FontWeight.w700, fontFeatures: tabular)),
-                const SizedBox(height: 4),
-                AnimatedContainer(
-                  duration: const Duration(milliseconds: 250),
-                  height: (height - 50) * bins[i] / maxV + 2,
-                  decoration: BoxDecoration(
-                    gradient: i == 4
-                        ? emeraldGradient
-                        : (Theme.of(context).brightness == Brightness.dark ? nightNavyGradient : inkGradient),
-                    borderRadius: BorderRadius.circular(10),
-                  ),
+              child: Column(children: [
+                // Çubuk kalan yüksekliği doldurur: büyük yazı boyutunda da taşmaz.
+                Expanded(
+                  child: LayoutBuilder(builder: (context, c) {
+                    final h = max(2.0, (c.maxHeight - 30) * bins[i] / maxV);
+                    return Stack(alignment: Alignment.bottomCenter, children: [
+                      AnimatedContainer(
+                        duration: const Duration(milliseconds: 250),
+                        height: h,
+                        decoration: BoxDecoration(
+                          gradient: i == 4
+                              ? emeraldGradient
+                              : (Theme.of(context).brightness == Brightness.dark ? nightNavyGradient : inkGradient),
+                          borderRadius: BorderRadius.circular(10),
+                        ),
+                      ),
+                      Positioned(
+                        bottom: h + 4,
+                        child: SizedBox(
+                          height: 24,
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            alignment: Alignment.bottomCenter,
+                            child: Text('${bins[i]}', style: const TextStyle(fontWeight: FontWeight.w700, fontFeatures: tabular)),
+                          ),
+                        ),
+                      ),
+                    ]);
+                  }),
                 ),
                 const SizedBox(height: 6),
-                Text(labels[i], style: Theme.of(context).textTheme.labelSmall),
+                FittedBox(fit: BoxFit.scaleDown, child: Text(labels[i], style: Theme.of(context).textTheme.labelSmall)),
               ]),
             ),
           ),
@@ -1315,19 +1336,59 @@ class _AnalysisTab extends StatelessWidget {
 
     const levelColors = [NColors.emerald, Color(0xFF34D399), NColors.amber, Color(0xFFF59E0B), NColors.coral];
 
-    return PanelBoard(padding: const EdgeInsets.fromLTRB(20, 12, 20, 100), children: [
-      HeroPanel(art: IllustrationKind.results, 
-        padding: const EdgeInsets.all(18),
-        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text(tr('RAPOR AL'),
-              style: TextStyle(color: Colors.white60, fontSize: 11, fontWeight: FontWeight.w700, letterSpacing: 1)),
-          const SizedBox(height: 4),
-          Text(tr('Grafikli sınav raporu, öğrenci karneleri ve Excel listesi'),
-              style: TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.w700)),
-          const SizedBox(height: 12),
-          ActionTiles(onDark: true, compact: true, items: [for (final a in reports) TileAction(a.icon, a.label, a.run)]),
+    final board = MediaQuery.sizeOf(context).width >= 1000;
+    // Önce sonuç: ortalama, geçme oranı ve okunan kâğıt kaydırmadan görünür.
+    final hero = HeroPanel(
+      art: IllustrationKind.results,
+      child: HeroArtRow(
+        size: 112,
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisAlignment: MainAxisAlignment.center, children: [
+          Text(tr('Sınıf ortalaması'), style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w600)),
+          FittedBox(
+            fit: BoxFit.scaleDown,
+            alignment: AlignmentDirectional.centerStart,
+            child: Text(fmt1(s.mean),
+                style: const TextStyle(
+                    color: Colors.white, fontSize: 52, fontWeight: FontWeight.w800, letterSpacing: -1.5, height: 1.15, fontFeatures: tabular)),
+          ),
+          const SizedBox(height: 6),
+          Wrap(spacing: 22, runSpacing: 10, children: [
+            _HeroStat(tr('Başarı oranı'), L10n.percent((rep.passRate * 100).round())),
+            _HeroStat(tr('Okunan'), '${s.count}'),
+          ]),
         ]),
       ),
+    );
+
+    return PanelBoard(padding: const EdgeInsets.fromLTRB(20, 12, 20, 100), children: [
+      if (board)
+        IntrinsicHeight(
+          child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            Expanded(flex: 5, child: hero),
+            const SizedBox(width: 20),
+            Expanded(
+              flex: 4,
+              child: Card(
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 14, 16, 12),
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                    Text(tr('Puan dağılımı'), style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w700)),
+                    const Spacer(),
+                    _Histogram(s.histogram, height: 112),
+                  ]),
+                ),
+              ),
+            ),
+          ]),
+        )
+      else
+        hero,
+      const SizedBox(height: 18),
+      _MainReports(reports),
+      if (!board) ...[
+        SectionTitle(tr('Puan dağılımı')),
+        Card(child: Padding(padding: const EdgeInsets.fromLTRB(12, 16, 12, 12), child: _Histogram(s.histogram))),
+      ],
       SectionTitle(tr('Genel istatistikler'), full: true),
       GridView(
         shrinkWrap: true,
@@ -1706,6 +1767,91 @@ class _AnalysisTab extends StatelessWidget {
 }
 
 /// Dokunmatik pasta/halka grafikler: düzeyler, cevaplar, geçme, güçlük.
+/// Analiz sekmesinin ana işlemleri: en çok gereken üç belge ve hepsini açan "Tüm belgeler".
+class _MainReports extends StatelessWidget {
+  final List<_Action> reports;
+  const _MainReports(this.reports);
+
+  @override
+  Widget build(BuildContext context) {
+    final main = [for (final a in reports) if (a.main) a];
+    return Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      for (final (i, a) in main.indexed)
+        Expanded(
+          child: _MainReport(
+            icon: GlossyIcon(a.icon, i == 0 ? const Color(0xFFF3D78E) : const Color(0xFF2FA37F), i == 0 ? NColors.gold : NColors.deepEmerald,
+                size: 58, fg: i == 0 ? NColors.goldInk : Colors.white),
+            label: a.label,
+            onTap: a.run,
+          ),
+        ),
+      Expanded(
+        child: _MainReport(
+          icon: const GlossyIcon(Icons.apps_rounded, Color(0xFF2FA37F), NColors.deepEmerald, size: 58),
+          label: tr('Tüm belgeler ({0})', [reports.length]),
+          onTap: () => _showAll(context),
+        ),
+      ),
+    ]);
+  }
+
+  void _showAll(BuildContext context) => showModalBottomSheet<void>(
+        context: context,
+        isScrollControlled: true,
+        useSafeArea: true,
+        showDragHandle: true,
+        constraints: const BoxConstraints(maxWidth: 900),
+        builder: (ctx) => SingleChildScrollView(
+          padding: const EdgeInsets.fromLTRB(20, 0, 20, 28),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, mainAxisSize: MainAxisSize.min, children: [
+            Text(tr('Tüm belgeler ({0})', [reports.length]),
+                style: Theme.of(ctx).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800)),
+            const SizedBox(height: 14),
+            ActionTiles(compact: true, items: [
+              for (final a in reports)
+                TileAction(a.icon, a.label, () {
+                  Navigator.pop(ctx);
+                  a.run();
+                }),
+            ]),
+          ]),
+        ),
+      );
+}
+
+class _MainReport extends StatelessWidget {
+  final Widget icon;
+  final String label;
+  final VoidCallback onTap;
+  const _MainReport({required this.icon, required this.label, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) => InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(18),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 3, vertical: 8),
+          child: Column(children: [
+            icon,
+            const SizedBox(height: 9),
+            // Uzun tek sözcük (ör. Almanca "Prüfungsbericht") ortadan bölünmez; yazı sığana dek küçülür.
+            LayoutBuilder(builder: (context, c) {
+              final style = DefaultTextStyle.of(context).style.merge(const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700, height: 1.25));
+              final scaler = MediaQuery.textScalerOf(context);
+              var widest = 1.0;
+              for (final w in label.split(RegExp(r'[\s-]+'))) {
+                final p = TextPainter(text: TextSpan(text: '$w-', style: style), textDirection: TextDirection.ltr, textScaler: scaler)..layout();
+                widest = max(widest, p.width);
+                p.dispose();
+              }
+              final k = widest > c.maxWidth ? c.maxWidth / widest : 1.0;
+              return Text(label, textAlign: TextAlign.center, style: style.copyWith(fontSize: 12.5 * k));
+            }),
+          ]),
+        ),
+      );
+}
+
 class _ChartsPanel extends StatefulWidget {
   final ExamReport rep;
   const _ChartsPanel({required this.rep});

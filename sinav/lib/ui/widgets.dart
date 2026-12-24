@@ -99,7 +99,7 @@ class SCard extends StatelessWidget {
   final double radius;
 
   /// Kahraman kartta sağda duran Canva çizimi (`assets/cizim/<art>.webp`). Dar ekranda
-  /// sağ altta silik bir filigran olur, yazının önüne geçmez.
+  /// yalnız [HeroArtRow] ile sarılan başlığın yanında, tam net görünür.
   final String? art;
   const SCard({super.key, required this.child, this.padding = const EdgeInsets.all(16), this.onTap, this.color, this.gradient, this.radius = 20, this.art});
 
@@ -131,17 +131,12 @@ class SCard extends StatelessWidget {
     if (a == null) return inner;
     return LayoutBuilder(builder: (context, cons) {
       final wide = cons.maxWidth >= 520;
-      final img = CizimImage(a, size: wide ? 108 : 92);
-      if (wide) {
-        return Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
-          Expanded(child: inner),
-          const SizedBox(width: 14),
-          ExcludeSemantics(child: img),
-        ]);
-      }
-      return Stack(children: [
-        Positioned(right: 0, bottom: 0, child: IgnorePointer(child: ExcludeSemantics(child: Opacity(opacity: AppFlavor.kolluk ? .3 : .2, child: img)))),
-        inner,
+      final scoped = HeroArtScope(art: a, wide: wide, child: inner);
+      if (!wide) return scoped;
+      return Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
+        Expanded(child: scoped),
+        const SizedBox(width: 14),
+        ExcludeSemantics(child: CizimImage(a, size: 108)),
       ]);
     });
   }
@@ -160,6 +155,63 @@ class SCard extends StatelessWidget {
         ),
       ),
       child: child,
+    );
+  }
+}
+
+/// Kahraman kartın çizimini içindeki [HeroArtRow]'a bildirir.
+class HeroArtScope extends InheritedWidget {
+  final String art;
+  final bool wide;
+  const HeroArtScope({super.key, required this.art, required this.wide, required super.child});
+
+  @override
+  bool updateShouldNotify(HeroArtScope old) => art != old.art || wide != old.wide;
+}
+
+/// Kahraman kartın başlık bölümü: telefonda kartın 3B çizimi bu yazının yanında
+/// net durur. Geniş ekranda çizimi kart kendisi koyduğu için yalnız [child].
+class HeroArtRow extends StatelessWidget {
+  final Widget child;
+  final double size;
+  const HeroArtRow({super.key, required this.child, this.size = 88});
+
+  @override
+  Widget build(BuildContext context) {
+    final s = context.dependOnInheritedWidgetOfExactType<HeroArtScope>();
+    if (s == null || s.wide) return child;
+    return Row(children: [
+      Expanded(child: child),
+      const SizedBox(width: 10),
+      IgnorePointer(child: ExcludeSemantics(child: CizimImage(s.art, size: size))),
+    ]);
+  }
+}
+
+/// Netice ailesinin ortak simge dili: yuvarlatılmış kare, uygulamanın kendi renginde
+/// parlak geçişli zemin, beyaz simge (Netice'deki GlossyIcon ile aynı biçim).
+class GlossyIcon extends StatelessWidget {
+  final IconData icon;
+  final Color color;
+  final double size;
+  const GlossyIcon(this.icon, {super.key, required this.color, this.size = 44});
+
+  @override
+  Widget build(BuildContext context) {
+    // Açık renklerde beyaz simge kaybolmasın: renk, beyaz okunana dek koyulaşır.
+    var deep = color.withValues(alpha: 1);
+    while (deep.computeLuminance() > .22) {
+      deep = Color.lerp(deep, Colors.black, .08)!;
+    }
+    return Container(
+      width: size,
+      height: size,
+      decoration: BoxDecoration(
+        gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [Color.lerp(deep, Colors.white, .22)!, deep]),
+        borderRadius: BorderRadius.circular(size * .3),
+        boxShadow: [BoxShadow(color: deep.withValues(alpha: .28), blurRadius: size * .28, offset: Offset(0, size * .1))],
+      ),
+      child: Icon(icon, color: Colors.white, size: size * .52),
     );
   }
 }
@@ -261,7 +313,7 @@ class Bar extends StatelessWidget {
         child: Stack(children: [
           Positioned.fill(child: ColoredBox(color: c.line)),
           FractionallySizedBox(
-            alignment: Alignment.centerLeft,
+            alignment: AlignmentDirectional.centerStart,
             widthFactor: value.clamp(0, 1).toDouble(),
             heightFactor: 1,
             child: ColoredBox(color: color ?? c.acc),
@@ -318,12 +370,7 @@ class QuickTile extends StatelessWidget {
         padding: const EdgeInsets.symmetric(vertical: 4),
         child: Column(mainAxisSize: MainAxisSize.min, children: [
           Stack(clipBehavior: Clip.none, children: [
-            Container(
-              width: 58,
-              height: 58,
-              decoration: BoxDecoration(color: c.card, borderRadius: BorderRadius.circular(18), border: Border.all(color: c.line)),
-              child: Icon(icon, color: c.accInk, size: 26),
-            ),
+            GlossyIcon(icon, color: c.btn, size: 56),
             if (badge != null)
               Positioned(
                 right: -6,
@@ -518,13 +565,15 @@ class FeatureTile extends StatelessWidget {
   final Widget? leading;
   final bool arrow;
   final int textLines;
-  const FeatureTile({super.key, required this.icon, required this.title, this.text, this.trailing, this.tint, this.onTap, this.leading, this.arrow = true, this.textLines = 4});
+
+  /// Kartın altında doluluk çubuğu (0–1).
+  final double? bar;
+  const FeatureTile({super.key, this.bar, required this.icon, required this.title, this.text, this.trailing, this.tint, this.onTap, this.leading, this.arrow = true, this.textLines = 4});
 
   @override
   Widget build(BuildContext context) {
     final c = context.c;
     final t = tint ?? c.acc;
-    final iconColor = c.dark ? Color.lerp(t, Colors.white, .35)! : (tint == null ? c.accInk : t);
     return Container(
       decoration: BoxDecoration(
         color: c.card,
@@ -548,12 +597,7 @@ class FeatureTile extends StatelessWidget {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
                 Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   leading ??
-                      Container(
-                        width: 44,
-                        height: 44,
-                        decoration: BoxDecoration(shape: BoxShape.circle, color: t.withValues(alpha: c.dark ? .22 : .13)),
-                        child: Icon(icon, color: iconColor, size: 22),
-                      ),
+                      GlossyIcon(icon, color: tint ?? c.btn),
                   const SizedBox(width: 8),
                   Expanded(
                     child: trailing == null
@@ -576,6 +620,7 @@ class FeatureTile extends StatelessWidget {
                   Text(text!, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.35)),
                 ],
                 const Spacer(),
+                if (bar != null) Padding(padding: const EdgeInsets.only(top: 12), child: Bar(value: bar!, color: c.dark ? Color.lerp(t, Colors.white, .3) : t, height: 7)),
                 if (arrow && onTap != null)
                   Align(
                     alignment: AlignmentDirectional.bottomEnd,

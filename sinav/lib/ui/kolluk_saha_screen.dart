@@ -43,7 +43,7 @@ class KollukSahaScreen extends StatelessWidget {
           key: const ValueKey('saha-ust'),
           gradient: heroGradient(c),
           art: 'kolluk',
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          child: HeroArtRow(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(tr('Kitapta değil, sahada işe yarar'),
                 style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 21)),
             const SizedBox(height: 6),
@@ -51,7 +51,7 @@ class KollukSahaScreen extends StatelessWidget {
               tr('Karar verme, yabancılarla iletişim, telsiz, gözlem ve toparlanma. Hepsi internetsiz çalışır.'),
               style: TextStyle(color: Colors.white.withValues(alpha: .9), height: 1.4),
             ),
-          ]),
+          ])),
         ),
         const SizedBox(height: 12),
         LayoutBuilder(builder: (context, box) {

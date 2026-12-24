@@ -373,12 +373,16 @@ class _NationalMockScreenState extends State<NationalMockScreen> with _Loads {
           gradient: heroGradient(c),
           art: 'results',
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(tr('Bu haftanın denemesi'), style: TextStyle(color: Colors.white.withValues(alpha: .8), fontWeight: FontWeight.w700)),
-            const SizedBox(height: 4),
-            Text(p.exam.name, style: const TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800)),
-            const SizedBox(height: 6),
-            Text(tr('{0} soru · {1} dakika · herkes aynı soruları çözer', [qs.length, (qs.length * 75 / 60).round()]),
-                style: TextStyle(color: Colors.white.withValues(alpha: .85))),
+            HeroArtRow(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(tr('Bu haftanın denemesi'), style: TextStyle(color: Colors.white.withValues(alpha: .8), fontWeight: FontWeight.w700)),
+              const SizedBox(height: 4),
+              Text(p.exam.name, style: const TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800)),
+              const SizedBox(height: 6),
+              Text(tr('{0} soru · {1} dakika · herkes aynı soruları çözer', [qs.length, (qs.length * 75 / 60).round()]),
+                  style: TextStyle(color: Colors.white.withValues(alpha: .85))),
+              ]),
+            ),
             if (s?['ends'] != null) Text(_endsIn(s!['ends'] as num), style: TextStyle(color: Colors.white.withValues(alpha: .85))),
             const SizedBox(height: 14),
             if (!done)

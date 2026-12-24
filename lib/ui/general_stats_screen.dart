@@ -213,24 +213,28 @@ class _GeneralStatsScreenState extends State<GeneralStatsScreen> {
       const SizedBox(height: 14),
       HeroPanel(art: IllustrationKind.results, 
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text(tr('GENEL BAŞARI'),
-              style: TextStyle(color: Colors.white70, fontSize: 12, fontWeight: FontWeight.w700, letterSpacing: 1.2)),
-          const SizedBox(height: 4),
-          Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-            Text(p(d.mean),
-                style: const TextStyle(
-                    color: Colors.white, fontSize: 40, fontWeight: FontWeight.w800, fontFeatures: tabular, height: 1)),
-            const SizedBox(width: 10),
-            if (trend != null)
-              Padding(
-                padding: const EdgeInsets.only(bottom: 4),
-                child: Text('${trend >= 0 ? '▲' : '▼'} ${fmt1(trend.abs())}',
-                    style: TextStyle(
-                        color: trend >= 0 ? const Color(0xFF7BE0B4) : const Color(0xFFFF9C7A),
-                        fontWeight: FontWeight.w800,
-                        fontFeatures: tabular)),
-              ),
-          ]),
+          HeroArtRow(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(tr('GENEL BAŞARI'),
+                style: TextStyle(color: Colors.white70, fontSize: 12, fontWeight: FontWeight.w700, letterSpacing: 1.2)),
+            const SizedBox(height: 4),
+            Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
+              Text(p(d.mean),
+                  style: const TextStyle(
+                      color: Colors.white, fontSize: 40, fontWeight: FontWeight.w800, fontFeatures: tabular, height: 1)),
+              const SizedBox(width: 10),
+              if (trend != null)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 4),
+                  child: Text('${trend >= 0 ? '▲' : '▼'} ${fmt1(trend.abs())}',
+                      style: TextStyle(
+                          color: trend >= 0 ? const Color(0xFF7BE0B4) : const Color(0xFFFF9C7A),
+                          fontWeight: FontWeight.w800,
+                          fontFeatures: tabular)),
+                ),
+            ]),
+            ]),
+          ),
           const SizedBox(height: 16),
           Wrap(spacing: 22, runSpacing: 12, children: [
             _HeroMini(tr('Sınav'), '${ov.exams.length}'),

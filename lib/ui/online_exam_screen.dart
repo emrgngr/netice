@@ -275,8 +275,12 @@ class _OnlineExamScreenState extends State<OnlineExamScreen> {
       final left = <Widget>[
         HeroPanel(art: IllustrationKind.devices, 
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(tr('Kâğıtsız sınav, internetsiz'),
-                style: const TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800)),
+            HeroArtRow(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(tr('Kâğıtsız sınav, internetsiz'),
+                  style: const TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800)),
+              ]),
+            ),
             const SizedBox(height: 6),
             Text(
                 tr('Öğrenciler hiçbir uygulama kurmadan, telefon, tablet ya da bilgisayarın tarayıcısından girer. Cihazlar bu cihazla aynı Wi-Fi ağında olmalı; internet gerekmez, hiçbir veri dışarı çıkmaz.'),

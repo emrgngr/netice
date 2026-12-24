@@ -99,12 +99,12 @@ class DenemeScreen extends StatelessWidget {
           ? Center(child: Padding(padding: const EdgeInsets.all(24), child: Text(tr('Sonuçlar için önce kâğıt okutun.'))))
           : ListView(padding: const EdgeInsets.fromLTRB(16, 16, 16, 40), children: [
               HeroPanel(art: IllustrationKind.exams, 
-                child: Wrap(spacing: 28, runSpacing: 14, children: [
+                child: HeroArtRow(child: Wrap(spacing: 28, runSpacing: 14, children: [
                   _HeroNum(tr('ORTALAMA TOPLAM NET'), '${_f(rep.meanTotalNet)} / ${exam.questionCount}'),
                   if (w) _HeroNum(tr('ORTALAMA PUAN'), _f(rep.meanWeighted ?? 0)),
                   if (ranked.isNotEmpty) _HeroNum(tr('EN BAŞARILI DERS'), ranked.first.section.name),
                   if (ranked.isNotEmpty) _HeroNum(tr('EN ÇOK ÇALIŞILACAK DERS'), ranked.last.section.name),
-                ]),
+                ])),
               ),
               SectionTitle(tr('Dersler')),
               LayoutBuilder(builder: (context, c) {

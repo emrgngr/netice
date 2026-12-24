@@ -209,13 +209,17 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
                       label: Text(tr('Sınav değiştir')),
                     ),
                   ]),
-                  Text(exam.name, style: const TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w800)),
-                  const SizedBox(height: 6),
-                  Text(tr('{0} soru', [fmtInt(all.length)]), style: const TextStyle(color: Colors.white, fontSize: 30, fontWeight: FontWeight.w900)),
-                  const SizedBox(height: 4),
-                  Text(
-                    tr('{0} çözüldü · {1} yanlış · {2} henüz çözülmedi', [fmtInt(solved), fmtInt(wrong), fmtInt(all.length - solved)]),
-                    style: TextStyle(color: Colors.white.withValues(alpha: .88)),
+                  HeroArtRow(
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(exam.name, style: const TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w800)),
+                    const SizedBox(height: 6),
+                    Text(tr('{0} soru', [fmtInt(all.length)]), style: const TextStyle(color: Colors.white, fontSize: 30, fontWeight: FontWeight.w900)),
+                    const SizedBox(height: 4),
+                    Text(
+                      tr('{0} çözüldü · {1} yanlış · {2} henüz çözülmedi', [fmtInt(solved), fmtInt(wrong), fmtInt(all.length - solved)]),
+                      style: TextStyle(color: Colors.white.withValues(alpha: .88)),
+                    ),
+                    ]),
                   ),
                   const SizedBox(height: 10),
                   Bar(value: all.isEmpty ? 0 : solved / all.length, color: Colors.white),
