@@ -23,6 +23,10 @@
   "c": "Netice Kolluk: Lapangan",
   "tr": "Netice Kolluk: Saha"
  },
+ "01afafb65600cfa1": {
+  "c": "Tidak terhubung ke internet, dan data siswa disimpan terenkripsi di komputer. Jika Anda ingin siswa melihat nilai di situs lembaga, Anda sendiri yang mengunggah paket terenkripsi yang disiapkan untuk itu.",
+  "tr": "İnternete bağlanmaz, öğrenci kayıtları bilgisayarda şifreli saklanır. Öğrenciler notlarını kurumun sitesinden görsün isterseniz, bunun için hazırlanan şifreli paketi siteye siz yüklersiniz."
+ },
  "0277b7142df10aea": {
   "c": "Termasuk juga bagian Netice Kolluk untuk ujian polisi, gendarmeri, dan militer.",
   "tr": "Polis, jandarma ve askerî sınavlar için Netice Kolluk bölümü de içinde."
@@ -83,9 +87,17 @@
   "c": "<button aria-pressed=\"true\" data-urun=\"netice\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/simge.png\" width=\"28\"><span>Netice<small>Pemindaian optik dan analisis</small></span></button> <button aria-pressed=\"false\" data-urun=\"sinav\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/sinav/simge.png\" width=\"28\"><span>Netice Sınav<small>Persiapan ujian</small></span></button> <button aria-pressed=\"false\" data-urun=\"kolluk\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/sinav/kolluk_simge.png\" width=\"28\"><span>Netice Kolluk<small>Polisi, gendarmeri, militer</small></span></button>",
   "tr": "<button aria-pressed=\"true\" data-urun=\"netice\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/simge.png\" width=\"28\"/><span>Netice<small>Optik okuma ve analiz</small></span></button> <button aria-pressed=\"false\" data-urun=\"sinav\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/sinav/simge.png\" width=\"28\"/><span>Netice Sınav<small>Sınava hazırlık</small></span></button> <button aria-pressed=\"false\" data-urun=\"kolluk\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/sinav/kolluk_simge.png\" width=\"28\"/><span>Netice Kolluk<small>Polis, jandarma, askerî</small></span></button>"
  },
+ "052c274b34b422cd": {
+  "c": "Apakah dokumen masih harus dibuat manual?",
+  "tr": "Belgeleri yine elle mi hazırlayacağız?"
+ },
  "05346ece7864f207": {
   "c": "<span>Tanpa pendaftaran</span><span>Berfungsi tanpa internet</span><span>15 bahasa</span><span>Android, iPhone, iPad, Windows, Mac</span>",
   "tr": "<span>Kayıt gerekmez</span><span>İnternetsiz çalışır</span><span>15 dil</span><span>Android, iPhone, iPad, Windows, Mac</span>"
+ },
+ "053898e87fb33864": {
+  "c": "Buku terlambat ada dalam satu daftar beserta jumlah harinya. Cetak surat peringatan sekaligus, atau kirim pengingat lewat email dan SMS.",
+  "tr": "Gecikenler gün sayısıyla tek listede. Uyarı yazılarını toplu yazdırın ya da hatırlatmayı e-posta ve SMS ile gönderin."
  },
  "05eaf0bbb1044d49": {
   "c": "Pemasangan",
@@ -98,6 +110,10 @@
  "06ba62875b8d7448": {
   "c": "Topik, soal, dan try out gratis; Pro 349 TL per tahun.",
   "tr": "Konular, sorular ve denemeler ücretsiz; Pro yıllık 349 TL."
+ },
+ "06de587ac0fcf418": {
+  "c": "Netice Kitabe dengan nama, logo, dan warna hijau yayasan contoh",
+  "tr": "Netice Kitabe, örnek bir vakfın adı, logosu ve yeşil rengiyle"
  },
  "06e860e97425d229": {
   "c": "Unduh Netice di Mac App Store",
@@ -171,6 +187,10 @@
   "c": "Jumlah soal: 1–160; jumlah pilihan: 2–5 (dari A–B hingga A–E).",
   "tr": "Soru sayısı: 1–160; şık sayısı: 2–5 (A–B'den A–E'ye)."
  },
+ "0b632742a383b8d7": {
+  "c": "Saring menurut periode, kelas, kategori, dan jenis anggota.",
+  "tr": "Dönem, sınıf, kategori ve üye türüne göre süzülür."
+ },
  "0b65a1c1864bf668": {
   "c": "Setiap aplikasi punya panduan penggunaan dalam 15 bahasa dan video per bab; juga bisa dibuka di dalam aplikasi.",
   "tr": "Her uygulamanın 15 dilde kullanım kılavuzu ve bölüm bölüm videoları var; uygulamanın içinden de açılır."
@@ -199,6 +219,14 @@
   "c": "Bisakah nama siswa tercetak di lembar?",
   "tr": "Formda öğrencinin adı yazılı olabilir mi?"
  },
+ "0c9e421bfcd4947c": {
+  "c": "Untuk lembaga",
+  "tr": "Kurumlar için"
+ },
+ "0d74c431f12db50d": {
+  "c": "Perpustakaan umum milik pemerintah kota",
+  "tr": "Bir belediyenin halk kitaplığı"
+ },
  "0df7d03b3c127447": {
   "c": "<strong>Daftar periksa</strong><span>Penangkapan, penggeledahan, penyitaan: jangan lewatkan satu langkah pun.</span>",
   "tr": "<strong>Kontrol listeleri</strong><span>Yakalama, arama, el koyma: hiçbir adımı atlamayın.</span>"
@@ -206,6 +234,10 @@
  "0e3a21a5610ce0c1": {
   "c": "Contoh lembar menunjukkan rupa lembar yang disiapkan Netice. Setiap lembar Netice memiliki kode mesin khusus ujian Anda; buat lembar yang akan Anda pindai untuk ujian Anda sendiri di aplikasi agar lembar otomatis masuk ke ujian dan siswa yang benar.",
   "tr": "Örnek formlar, Netice'nin hazırladığı formların nasıl göründüğünü gösterir. Her Netice formunda sınavınıza özel bir makine kodu vardır; okutacağınız formları kendi sınavınız için uygulamada oluşturun ki kâğıtlar doğru sınava ve öğrenciye kendiliğinden yerleşsin."
+ },
+ "0e4a0f8afb9ca078": {
+  "c": "Netice Künye",
+  "tr": "Netice Künye"
  },
  "0ea001eee103fcbb": {
   "c": "Podcast dengan suara studio",
@@ -251,6 +283,10 @@
   "c": "Netice Sınav menghitung nilai bersih sesuai aturan tiap ujian dalam try out KPSS, YKS, LGS, dan 185 ujian, serta menampilkannya per mata pelajaran. <a href=\"sinav-hazirlik.html\">Persiapan ujian gratis</a>",
   "tr": "Netice Sınav, KPSS, YKS, LGS ve 185 sınavın denemelerinde neti sınavın kuralıyla hesaplar ve ders ders gösterir. <a href=\"sinav-hazirlik.html\">Ücretsiz sınav hazırlık</a>"
  },
+ "116cc8f866aa2b49": {
+  "c": "Lihat Netice Kitabe",
+  "tr": "Netice Kitabe'yi inceleyin"
+ },
  "11cc2385f76eb542": {
   "c": "Topik peraturan dan teks lengkap 266 teks resmi",
   "tr": "Mevzuat konuları ve 266 resmî metnin tam metni"
@@ -279,9 +315,21 @@
   "c": "Ya. Jika Anda mengimpor daftar kelas dari Excel, e-Okul, atau PDF, lembar setiap siswa keluar dengan nama dan nomornya tercetak; Anda dapat mencetak sekaligus lembar beberapa mata pelajaran dan kelas dalam satu PDF.",
   "tr": "Evet. Sınıf listesini Excel'den, e-Okul listesinden ya da PDF'ten aktarırsanız her öğrencinin formu adı ve numarası basılı çıkar; birden çok ders ve sınıfın formlarını tek PDF'te toplu yazdırabilirsiniz."
  },
+ "13502644315147d5": {
+  "c": "Kitabe masih dalam tahap uji coba dan belum dijual. Anda bisa memakai versi uji coba di perpustakaan Anda dan mengirim pendapat. Harga akan diumumkan di sini setelah ditetapkan.",
+  "tr": "Kitabe deneme aşamasında ve henüz satışta değil. Deneme sürümünü kütüphanenizde kullanıp görüşünüzü yazabilirsiniz. Fiyat belli olunca burada yayımlanacak."
+ },
+ "14376589e6c40c77": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=K%C3%BCnye%20pilot%20kurum\">Jadi lembaga percontohan</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=K%C3%BCnye%20pilot%20kurum\">Pilot kurum olun</a>"
+ },
  "14c182fde408313e": {
   "c": "<strong>Panduan kejahatan dan kasus</strong><span>Hal yang perlu diperhatikan di TKP dan langkah pengumpulan bukti menurut jenis kejahatan.</span>",
   "tr": "<strong>Suç ve vaka rehberi</strong><span>Suç türüne göre olay yerinde dikkat edilecekler ve delil toplama adımları.</span>"
+ },
+ "14cf752be80a1ac1": {
+  "c": "Di mana datanya?",
+  "tr": "Kayıtlar nerede?"
  },
  "15a40928d09323ee": {
   "c": "<a class=\"fy-s fy-netice\" href=\"#netice\"><img alt=\"\" height=\"36\" src=\"img/simge.png\" width=\"36\"><span><b>Netice</b><small>Pro 399 TL / tahun</small></span></a> <a class=\"fy-s fy-sinav\" href=\"#sinav\"><img alt=\"\" height=\"36\" src=\"img/sinav/simge.png\" width=\"36\"><span><b>Netice Sınav</b><small>Pro 349 TL / tahun</small></span></a> <a class=\"fy-s fy-kolluk\" href=\"#kolluk\"><img alt=\"\" height=\"36\" src=\"img/sinav/kolluk_simge.png\" width=\"36\"><span><b>Netice Kolluk</b><small>Pro 349 TL / tahun</small></span></a> <a class=\"fy-s fy-kurum\" href=\"#kurum\"><img alt=\"\" height=\"36\" src=\"img/canva/school.webp\" width=\"36\"><span><b>Sekolah dan lembaga</b><small>Diskon 25% hingga 45%</small></span></a>",
@@ -311,6 +359,18 @@
   "c": "<span>Tanpa pendaftaran</span><span>Pemindaian gratis dan tanpa batas</span><span>Berfungsi offline</span><span>Pro gratis 14 hari</span>",
   "tr": "<span>Kayıt gerekmez</span><span>Okuma ücretsiz ve sınırsız</span><span>İnternetsiz çalışır</span><span>14 gün Pro ücretsiz</span>"
  },
+ "1685c1e7fc475d76": {
+  "c": "Mengapa muncul peringatan saat memindai dengan ponsel?",
+  "tr": "Telefonla okutunca neden uyarı çıkıyor?"
+ },
+ "1695a264306a845c": {
+  "c": "Peminjaman, pengembalian, pencarian, inventarisasi, label, laporan, dan statistik. Pindai barcode dengan ponsel dan halaman siswa pun hanya memakai jaringan lembaga Anda.",
+  "tr": "Ödünç, iade, arama, sayım, etiket, rapor ve istatistik. Telefonla barkod okutma ve öğrenci sayfası da yalnız kurumunuzun kendi ağını kullanır."
+ },
+ "16adf18064516433": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">Minta pertemuan</a><a class=\"btn ghost\" href=\"#programlar\">Lihat program</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">Görüşme isteyin</a><a class=\"btn ghost\" href=\"#programlar\">Programları görün</a>"
+ },
  "16c142cbe2df62ab": {
   "c": "Sehari belajar dengan Netice Sınav",
   "tr": "Netice Sınav ile bir çalışma günü"
@@ -335,6 +395,10 @@
   "c": "Ada soal dengan daya beda negatif? Periksa kunci jawaban dulu.",
   "tr": "Negatif ayırt edicilikli soru var mı? Önce cevap anahtarını kontrol edin."
  },
+ "183fd4a1538eb0fa": {
+  "c": "Netice Künye bekerja dalam 15 bahasa",
+  "tr": "Netice Künye 15 dilde çalışır"
+ },
  "184d8bc7a459980c": {
   "c": "<b>Singkatnya</b>Kesukaran (p) menunjukkan seberapa mudah soal, daya beda (r) seberapa baik soal membedakan yang tahu dari yang tidak, dan KR-20 seberapa konsisten tes mengukur secara keseluruhan. Tinjau soal dengan daya beda di bawah 0,20, dan selalu periksa yang negatif.",
   "tr": "<b>Kısaca</b>Güçlük (p) sorunun ne kadar kolay olduğunu, ayırt edicilik (r) sorunun bilenle bilmeyeni ne kadar ayırdığını, KR-20 ise testin bütün olarak ne kadar tutarlı ölçtüğünü gösterir. Ayırt ediciliği 0,20'nin altındaki soruları gözden geçirin, negatif olanları mutlaka inceleyin."
@@ -350,6 +414,10 @@
  "194d91e2d126cd57": {
   "c": "Bagian numerik dan verbal; strip soal dan panel Semua soal di try out berwaktu.",
   "tr": "Sayısal ve sözel bölümler; süreli denemede soru şeridi ve Tüm sorular paneli."
+ },
+ "19572bfed116f033": {
+  "c": "Mencari data dan sampul buku lewat ISBN, pratinjau daring, email, dan SMS. Anda tidak wajib memakainya.",
+  "tr": "ISBN ile kitap bilgisi ve kapak arama, çevrimiçi ön izleme, e-posta ve SMS. Kullanmak zorunda değilsiniz."
  },
  "196be1c45faf2812": {
   "c": "<span class=\"f-baslik\">Belajar</span><a href=\"rehber.html\">Panduan guru</a><a href=\"optik-form.html\">Lembar jawaban gratis</a><a href=\"kilavuzlar.html\">Panduan penggunaan</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Layar</a><a href=\"ornek-raporlar.html\">Contoh dokumen</a><a href=\"ozellikler.html\">Fitur Netice</a><a href=\"neden-netice.html\">Mengapa Netice?</a>",
@@ -378,6 +446,10 @@
  "1aa33d20b85a5860": {
   "c": "Isi berita acara dengan keyboard, cetak sebagai Word atau PDF.",
   "tr": "Tutanakları klavyeyle doldurun, Word ya da PDF olarak yazdırın."
+ },
+ "1aeff3f18a8cbd83": {
+  "c": "Apakah sulit dipelajari?",
+  "tr": "Öğrenmesi zor mu?"
  },
  "1b195768c54ad9e7": {
   "c": "Unduh Netice Kolluk di Google Play",
@@ -415,6 +487,10 @@
   "c": "Hingga 160 soal dalam satu lembar; 2 sampai 5 pilihan, versi buklet A sampai H, nomor siswa 6 atau 10 digit. TYT, KPSS, dan seluruh AYT muat dalam satu lembar. Untuk kuis singkat, empat lembar dicetak dalam satu A4.",
   "tr": "Tek formda 160 soruya kadar; 2 ile 5 arası şık, A'dan H'ye kitapçık türü, 6 ya da 10 haneli öğrenci numarası. TYT, KPSS ve tüm AYT tek kâğıda sığar. Kısa quizler için bir A4'e dört form basılır."
  },
+ "1cba2025fdbe1bea": {
+  "c": "Nama di laporan, logo di buklet dan lembar jawaban",
+  "tr": "Adı raporlarda, logosu kitapçık ve optik formda"
+ },
  "1cbdde1102a02258": {
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Unduh gratis</a><a class=\"btn ghost\" href=\"ozellikler.html\">Semua fitur</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"ozellikler.html\">Bütün özellikler</a>"
@@ -443,6 +519,10 @@
   "c": "Netice menghitung angka-angka ini untuk Anda",
   "tr": "Netice bu sayıları sizin yerinize hesaplar"
  },
+ "1e82ac54d0978a52": {
+  "c": "Peminjaman per bulan, penulis terpopuler, dan hari tersibuk sudah tersedia.",
+  "tr": "Aylara göre ödünç, en çok okunan yazarlar, yoğun günler hazır gelir."
+ },
  "1e9123f3aebe6231": {
   "c": "Untuk siswa Anda",
   "tr": "Öğrencileriniz için"
@@ -450,6 +530,18 @@
  "1e9fc0154df45472": {
   "c": "Netice Kolluk adalah aplikasi terpisah; karena toko tidak membagikan langganan antar aplikasi, Pro-nya juga terpisah. Netice Sınav Pro mencakup bagian Kolluk di Netice Sınav.",
   "tr": "Netice Kolluk ayrı bir uygulamadır; mağazalar aboneliği uygulamalar arasında paylaştırmadığı için Pro'su da ayrıdır. Netice Sınav Pro, Netice Sınav'daki Kolluk bölümünü kapsar."
+ },
+ "1ea9f4d7af904d01": {
+  "c": "Anda yang menentukan lama dan batas pinjam; tanggal kembali tidak jatuh pada hari libur dan hari tutup yang Anda masukkan.",
+  "tr": "Ödünç süresini ve sınırını siz belirlersiniz; iade günü, girdiğiniz tatil ve kapalı günlere denk gelmez."
+ },
+ "1ef9b9471a89fdfd": {
+  "c": "Pemakaian lewat jaringan",
+  "tr": "Ağdan kullanım"
+ },
+ "1f75294642159332": {
+  "c": "Identitas, kehadiran, nilai, disiplin, dan barang pinjaman menyatu dalam satu berkas siswa. Data tahun-tahun lalu diimpor dari Excel.",
+  "tr": "Kimlik, yoklama, not, disiplin ve zimmet tek öğrenci dosyasında birleşir. Eski yılların kayıtlarını Excel'den aktarırsınız."
  },
  "1fa6d4680d21fb52": {
   "c": "Untuk guru: jangan menghitung nilai bersih kelas secara manual",
@@ -470,6 +562,10 @@
  "208a896d6fe78d24": {
   "c": "30 bersih",
   "tr": "30 net"
+ },
+ "2090859b07012c19": {
+  "c": "Jangan ketik bukunya, pindai saja",
+  "tr": "Kitabı yazmayın, okutun"
  },
  "20c62c8e05030a77": {
   "c": "Unduh Netice di Microsoft Store",
@@ -523,6 +619,10 @@
   "c": "Tiga aplikasi, harga yang jelas dan sederhana",
   "tr": "Üç uygulama, açık ve sade fiyatlar"
  },
+ "244babddcdaa1e88": {
+  "c": "Siapa yang masuk?",
+  "tr": "Kim girer?"
+ },
  "245fcfd6eec0e072": {
   "c": "Tanpa akun, tanpa data kartu. Jika ada pertanyaan, tulis ke info@neticeoptik.com atau lewat WhatsApp.",
   "tr": "Hesap açmadan, kart bilgisi vermeden. Sorunuz olursa info@neticeoptik.com adresine ya da WhatsApp'tan yazın."
@@ -555,9 +655,21 @@
   "c": "Lembar jawaban gratis: buat, cetak, dan pindai dengan ponsel · Netice",
   "tr": "Ücretsiz optik form: oluşturun, yazdırın, telefonla okutun · Netice"
  },
+ "25a6942e127f0e6a": {
+  "c": "Bahasa apa?",
+  "tr": "Hangi dil?"
+ },
+ "25d1a149c3130073": {
+  "c": "Komputer lain terhubung lewat jaringan lembaga sendiri. Data tetap di satu komputer, dan Anda memilih tempat cadangannya.",
+  "tr": "Diğer bilgisayarlar kurumun kendi ağından bağlanır. Kayıtlar yine tek bilgisayarda durur; yedeği nereye alacağınızı siz seçersiniz."
+ },
  "26422f48888ec1ce": {
   "c": "Membaca PDF dari pemindai secara massal: lembar satu kelas sekaligus.",
   "tr": "Tarayıcıdan gelen PDF'leri toplu okur: bütün sınıfın kâğıtları tek seferde."
+ },
+ "264edfed85c7b948": {
+  "c": "Cocokkah dengan sistem nilai kami?",
+  "tr": "Bizim not sistemimize uyar mı?"
  },
  "26608c6c536ee6dd": {
   "c": "Minta siswa <b>menghitamkan lingkaran sepenuhnya</b> tanpa keluar garis, dan menghapus bersih tanda lama saat mengganti jawaban.",
@@ -571,6 +683,22 @@
   "c": "Ya. Tambahkan sebanyak mungkin ujian ke daftar Ujianku; peta topik, hitungan nilai bersih, dan hitung mundur diatur terpisah untuk tiap ujian.",
   "tr": "Evet. Sınavlarım listesine istediğin kadar sınav ekle; konu haritası, net hesabı ve geri sayım her sınava göre ayrı kurulur."
  },
+ "26cb66f68be8457c": {
+  "c": "Halaman siswa: buku yang dipinjam dan tanggal kembali; data contoh",
+  "tr": "Öğrenci sayfası: üzerindeki kitap ve iade tarihi; örnek kayıt"
+ },
+ "26cf465faea6d713": {
+  "c": "Saat ISBN dipindai, data buku dicari di internet; banyak buku sekaligus bisa didaftarkan dengan daftar ISBN.",
+  "tr": "ISBN okutunca kitap bilgisi internetten aranır; ISBN listesiyle toplu kayıt da yapılır."
+ },
+ "26e6d14c704f693a": {
+  "c": "Nama lembaga, nama unit, logo, dan warna adalah milik Anda. Kartu anggota, surat peringatan, dan laporan juga dicetak dengan kop lembaga Anda.",
+  "tr": "Kurum adı, birim adı, logo ve renk size ait. Üye kartı, uyarı yazısı ve raporlar da kurumunuzun başlığıyla basılır."
+ },
+ "27836929465d29f2": {
+  "c": "Data disimpan terenkripsi di komputer terpasang. Program tidak mengirimnya ke internet; halaman \"Letak data\" menunjukkan apa yang tersimpan di mana.",
+  "tr": "Kayıtlar kurulu bilgisayarda şifreli saklanır. Program onları internete göndermez; \"Verilerin yeri\" sayfası neyin nerede durduğunu gösterir."
+ },
  "27a4ca2ac6c0b214": {
   "c": "<span>Windows 10 dan 11</span><span>macOS 12 ke atas</span><span>Dari toko resmi, bertanda tangan</span><span>Tanpa akun</span>",
   "tr": "<span>Windows 10 ve 11</span><span>macOS 12 ve üzeri</span><span>Resmî mağazalardan, imzalı</span><span>Hesap gerekmez</span>"
@@ -578,6 +706,10 @@
  "27a63cddd1565592": {
   "c": "Sepuluh tab: Mulai, Ujian saya, Organisasi, Kesalahan dan salah kaprah, Peraturan, Materi, Intisari, Bank soal, Kamus, dan Karier.",
   "tr": "On sekme: Başla, Sınavım, Teşkilatlar, Hatalar ve yanlışlar, Mevzuat, Ders anlatımları, Hap bilgiler, Soru bankası, Sözlük ve Kariyer."
+ },
+ "2800f03ef4621b98": {
+  "c": "Pindai buku, pilih anggota, selesai. Buku terlambat, pesanan, dan kekurangan di rak terdaftar sendiri.",
+  "tr": "Kitabı okutun, üyeyi seçin, bitti. Gecikenler, ayırtılanlar ve raftaki eksikler kendiliğinden listelenir."
  },
  "2857f394d76177db": {
   "c": "Keluarga Netice: pemindai optik Netice untuk guru, Netice Sınav untuk pelajar, dan Netice Kolluk untuk polisi, gendarmeri, dan personel militer. Android, iPhone, iPad, Windows, dan Mac; tanpa pendaftaran, data Anda di perangkat Anda.",
@@ -615,6 +747,18 @@
   "c": "Anda di sini",
   "tr": "Bulunduğunuz yer"
  },
+ "2b0aefac4fbe0398": {
+  "c": "<span>Windows 10 dan 11</span><span>Bekerja tanpa internet</span><span>Data di komputer terpasang</span><span>15 bahasa</span>",
+  "tr": "<span>Windows 10 ve 11</span><span>İnternetsiz çalışır</span><span>Kayıtlar kurulu bilgisayarda</span><span>15 dil</span>"
+ },
+ "2b2d9573ee643806": {
+  "c": "Masukkan nilai sekali, dokumennya siap",
+  "tr": "Notu bir kez girin, belgesi hazır olsun"
+ },
+ "2b310fa984fbe373": {
+  "c": "Perangkat apa?",
+  "tr": "Hangi cihaz?"
+ },
  "2badbcb0d970deb2": {
   "c": "Berapa harganya di luar Turki?",
   "tr": "Yurt dışında fiyat nedir?"
@@ -631,9 +775,17 @@
   "c": "<b>Hindari bayangan.</b> Cahaya sebaiknya datang dari samping atau atas, bukan dari belakang Anda; jangan biarkan bayangan ponsel jatuh di lembar.",
   "tr": "<b>Gölge yapmayın.</b> Işık arkanızdan değil, yandan ya da üstten gelsin; telefonun gölgesi kâğıda düşmesin."
  },
+ "2c966cb8457c6b72": {
+  "c": "Perpustakaan tetap buka meski internet putus",
+  "tr": "İnternet kesilse de kütüphane açık"
+ },
  "2ce078c7234ef6fc": {
   "c": "Peraturan kepolisian dengan dasar pasal, 266 teks resmi, alat lapangan, berita acara, dan ujian kepolisian. Gratis diunduh, tanpa akun.",
   "tr": "Kolluk mevzuatı madde dayanağıyla, 266 resmî metin, saha araçları, tutanaklar ve kolluk sınavları. Ücretsiz iner, hesap istemez."
+ },
+ "2d2cc160908f0574": {
+  "c": "Apakah Windows menampilkan peringatan saat pemasangan?",
+  "tr": "Kurarken Windows uyarı gösterir mi?"
  },
  "2d2e3d23406e81fd": {
   "c": "Netice Sınav adalah aplikasi untuk bersiap menghadapi 185 ujian di Turki dan dunia dengan materi lengkap, kartu intisari, lebih dari 265.000 soal, dan try out. Kesalahanmu otomatis masuk daftar ulangan; hitung mundur ujian dan paket harian 5 menit membuatmu belajar setiap hari.",
@@ -643,9 +795,17 @@
   "c": "3 salah menghapus 1 benar",
   "tr": "3 yanlış 1 doğruyu götürür"
  },
+ "2dd11521f2ee8ae3": {
+  "c": "Excel mencatat siapa yang memegang buku, tetapi tidak memberi tahu keterlambatan. Kitabe menghitung tanggal kembali, memisahkan yang terlambat, dan menampilkan pesanan. Daftar Excel Anda pun tidak terbuang, tinggal diimpor.",
+  "tr": "Excel kitabın kimde olduğunu yazar, gecikeni size haber vermez. Kitabe iade gününü hesaplar, gecikenleri ayırır, ayırtılan kitabı gösterir. Mevcut Excel listeniz de boşa gitmez, içeri aktarılır."
+ },
  "2ddecbbcab10ee9c": {
   "c": "Jangan memesan lembar jawaban ke percetakan. Netice menyiapkan lembar jawaban optik khusus ujian Anda dalam hitungan detik; Anda mencetaknya di A4 biasa dengan printer apa pun dan memindainya dengan ponsel setelah ujian. Lihat contoh di bawah.",
   "tr": "Matbaadan optik form sipariş etmeyin. Netice sınavınıza özel optik cevap kâğıdını saniyeler içinde hazırlar; her yazıcıdan normal A4'e basarsınız ve sınavdan sonra telefonla okutursunuz. Aşağıdaki örnekleri inceleyin."
+ },
+ "2de6d31d5b359084": {
+  "c": "<a class=\"hub-kart\" href=\"netice.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/simge.png\" width=\"64\"><span class=\"hub-kim\">Ujian</span><b class=\"hub-ad\">Netice</b><span class=\"hub-acik\">Pemindaian lembar jawaban, bank soal, rapor, dan analisis kelas</span><span class=\"hub-alt\"><span class=\"hub-d hub-y\">Tersedia</span><span class=\"hub-git\">Lihat</span></span></a> <a class=\"hub-kart\" href=\"kitabe.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"><span class=\"hub-kim\">Perpustakaan</span><b class=\"hub-ad\">Netice Kitabe</b><span class=\"hub-acik\">Buku, anggota, peminjaman dan pengembalian, barcode, dan statistik</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Versi uji coba</span><span class=\"hub-git\">Lihat</span></span></a> <a class=\"hub-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"><span class=\"hub-kim\">Kesiswaan</span><b class=\"hub-ad\">Netice Künye</b><span class=\"hub-acik\">Berkas siswa dari pendaftaran hingga lulus, kehadiran, nilai, dan dokumen</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Mencari lembaga percontohan</span><span class=\"hub-git\">Lihat</span></span></a>",
+  "tr": "<a class=\"hub-kart\" href=\"netice.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/simge.png\" width=\"64\"/><span class=\"hub-kim\">Sınav</span><b class=\"hub-ad\">Netice</b><span class=\"hub-acik\">Optik form okuma, soru bankası, karne ve sınıf analizi</span><span class=\"hub-alt\"><span class=\"hub-d hub-y\">Yayında</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart\" href=\"kitabe.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"/><span class=\"hub-kim\">Kütüphane</span><b class=\"hub-ad\">Netice Kitabe</b><span class=\"hub-acik\">Kitap, üye, ödünç ve iade takibi, barkod ve istatistik</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Deneme sürümü</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"/><span class=\"hub-kim\">Öğrenci işleri</span><b class=\"hub-ad\">Netice Künye</b><span class=\"hub-acik\">Kayıttan mezuniyete öğrenci dosyası, yoklama, not ve belge</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Pilot kurum aranıyor</span><span class=\"hub-git\">İncele</span></span></a>"
  },
  "2e1b40454f6db36e": {
   "c": "Aplikasi pembaca optik",
@@ -666,6 +826,10 @@
  "2f983e43d1745918": {
   "c": "Netice Kolluk: Penerjemah lapangan",
   "tr": "Netice Kolluk: Saha tercümanı"
+ },
+ "3001083cf7e7980f": {
+  "c": "Bekerja tanpa internet",
+  "tr": "İnternetsiz çalışanlar"
  },
  "3077ca2276a501f6": {
   "c": "<a href=\"#secenekler\">Opsi lembar</a>",
@@ -711,6 +875,10 @@
   "c": "Lembar yang disiapkan Netice",
   "tr": "Netice'nin hazırladığı formlar"
  },
+ "32d14b326369a121": {
+  "c": "39 bagian, dari identitas hingga kehadiran, dari nilai hingga disiplin, dari barang pinjaman hingga kelulusan. Yang tidak dipakai bisa disembunyikan.",
+  "tr": "Kimlikten yoklamaya, nottan disipline, zimmetten mezuniyete 39 bölüm. Kullanmadıklarınızı gizlersiniz."
+ },
  "32e05590b5850d72": {
   "c": "<a href=\"rehber-net-hesaplama.html\">Bagaimana nilai bersih dihitung? (kalkulator)</a>",
   "tr": "<a href=\"rehber-net-hesaplama.html\">Net nasıl hesaplanır? (hesaplayıcı)</a>"
@@ -739,6 +907,10 @@
   "c": "4. Jika ada lembar yang tak terbaca",
   "tr": "4. Okunamayan kâğıt olursa"
  },
+ "34b31d744e8e1000": {
+  "c": "Topik",
+  "tr": "Konu"
+ },
  "34d9931c0e7c42f5": {
   "c": "<a href=\"#olustur\">Membuat lembar</a>",
   "tr": "<a href=\"#olustur\">Formu oluşturma</a>"
@@ -758,6 +930,14 @@
  "35098b22c19b659e": {
   "c": "Netice Kolluk: Langkah kasus",
   "tr": "Netice Kolluk: Vaka adımları"
+ },
+ "352e86e1e7e04a4b": {
+  "c": "Peminjaman, pengembalian, inventarisasi, dan laporan bekerja tanpa internet. Hanya pencarian lewat ISBN, pratinjau daring, email, dan SMS yang membutuhkannya; memakainya atau tidak terserah Anda.",
+  "tr": "Ödünç, iade, sayım ve raporlar internetsiz çalışır. Yalnız ISBN ile kitap bilgisi arama, çevrimiçi ön izleme, e-posta ve SMS internet ister; kullanıp kullanmamak size kalır."
+ },
+ "35334753587f7559": {
+  "c": "Netice Kitabe · Program perpustakaan: peminjaman, barcode, statistik",
+  "tr": "Netice Kitabe · Kütüphane programı: ödünç, barkod, istatistik"
  },
  "35627ec2d9c61903": {
   "c": "<a href=\"index.html\">Beranda</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Panduan guru</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Versi buklet</span>",
@@ -791,6 +971,10 @@
   "c": "Panduan guru",
   "tr": "Öğretmen rehberi"
  },
+ "37dd1878beedbe4d": {
+  "c": "<span class=\"f-baslik\">Lembaga</span><a href=\"kurumlar.html\">Untuk lembaga</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Panduan dan pertanyaan</a><a href=\"fiyatlar.html#kurum\">Paket lembaga Netice</a>",
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
+ },
  "37e2e532329cdf54": {
   "c": "Tentang pemasangan, aplikasi, dan Pro",
   "tr": "Kurulum, uygulamalar ve Pro hakkında"
@@ -818,6 +1002,14 @@
  "394dbf7e01493aa5": {
   "c": "Untuk siswa: di try out nilai bersih dihitung otomatis",
   "tr": "Öğrenciler için: denemede net kendiliğinden"
+ },
+ "3970563bb5ee5cdb": {
+  "c": "<b>Künye</b><span>Mengekspor daftar siswa ke Excel</span>",
+  "tr": "<b>Künye</b><span>Öğrenci listesini Excel'e aktarır</span>"
+ },
+ "39823ee8e83395ac": {
+  "c": "Transkrip, rapor, dan daftar nilai dicetak dengan kop lembaga Anda.",
+  "tr": "Transkript, karne ve not dökümü kurumunuzun başlığıyla yazdırılır."
  },
  "39b53dc71b9e80ee": {
   "c": "Beli Pro di dalam program. Pembayaran ditagihkan ke ID Apple Anda; berlaku juga di iPhone dan iPad.",
@@ -883,6 +1075,10 @@
   "c": "<a href=\"#karar\">Daftar periksa</a>",
   "tr": "<a href=\"#karar\">Kontrol listesi</a>"
  },
+ "3e972d0efa78f15c": {
+  "c": "Data buku, anggota, dan peminjaman hanya ada di komputer tempat Kitabe terpasang. Tidak ada akun cloud, dan data Anda tidak sampai ke kami.",
+  "tr": "Kitap, üye ve ödünç kayıtları yalnız Kitabe'nin kurulu olduğu bilgisayarda durur. Bulut hesabı yoktur, kayıtlarınız bize gelmez."
+ },
  "3eb5c8b2276c45fe": {
   "c": "Unduh Netice di App Store",
   "tr": "Netice'yi App Store'dan indirin"
@@ -907,9 +1103,21 @@
   "c": "<a href=\"#karsilastirma\">Alat atau aplikasi?</a>",
   "tr": "<a href=\"#karsilastirma\">Cihaz mı, uygulama mı?</a>"
  },
+ "40037a41a87a931a": {
+  "c": "Netice Kitabe dan Netice Künye · Panduan dan pertanyaan umum",
+  "tr": "Netice Kitabe ve Netice Künye · Kılavuzlar ve sıkça sorulan sorular"
+ },
+ "4064cd664d847c3a": {
+  "c": "Apakah semua orang melihat semuanya?",
+  "tr": "Herkes her şeyi mi görür?"
+ },
  "40a834b72f23f5f1": {
   "c": "Buka aplikasi Netice Sınav (jika belum terpasang, unduh gratis di bawah).",
   "tr": "Netice Sınav uygulamasını aç (yüklü değilse aşağıdan ücretsiz indir)."
+ },
+ "413ffe2db5c26e4a": {
+  "c": "Program lembaga",
+  "tr": "Kurum programları"
  },
  "4187ebe47300ad68": {
   "c": "Unduh Netice di Google Play",
@@ -919,9 +1127,29 @@
   "c": "Soal yang sama dicetak dengan urutan dan susunan pilihan berbeda. Siswa di sebelah melihat soal yang sama sekali lain di nomor yang sama; menyontek dengan melihat tidak berguna. Agar penilaian adil, soal di semua buklet harus sama; hanya urutannya yang berubah.",
   "tr": "Aynı sorular, farklı sırada ve farklı şık düzeninde basılır. Yan sıradaki öğrenci aynı numaralı soruda bambaşka bir soru görür; bakarak işaretlemek işe yaramaz. Ölçmenin adil olması için bütün kitapçıklarda soruların aynı olması, yalnız sıralarının değişmesi gerekir."
  },
+ "431a6ee2a7cd858d": {
+  "c": "Pindai rak; lihat buku yang hilang, salah rak, dan belum terdaftar.",
+  "tr": "Rafı okutun; eksik, yanlış raftaki ve kayıtsız kitapları görün."
+ },
+ "43200e564faff290": {
+  "c": "Siapa yang membuka berkas dan kapan, tercatat.",
+  "tr": "Dosyaya kimin, ne zaman baktığı kaydedilir."
+ },
  "43633d95c4294e2a": {
   "c": "Unduh Netice Sınav di Microsoft Store",
   "tr": "Netice Sınav'ı Microsoft Store'dan indirin"
+ },
+ "4366ab35c5230ff3": {
+  "c": "Amankah informasi yang begitu pribadi?",
+  "tr": "Bu kadar özel bilgi güvende mi?"
+ },
+ "439964badb7540df": {
+  "c": "Nama dan logo lembaga?",
+  "tr": "Kurum adı ve logosu?"
+ },
+ "43b50c71b60d0f71": {
+  "c": "Pindai, pinjamkan",
+  "tr": "Okutun, verin"
  },
  "43d1ec84a80e8f13": {
   "c": "Apakah analisis butir soal harus dilakukan manual?",
@@ -943,9 +1171,21 @@
   "c": "Apakah Netice gratis?",
   "tr": "Netice ücretsiz mi?"
  },
+ "44f95ebe3643d53c": {
+  "c": "Ponsel terhubung langsung ke komputer Anda sendiri. Karena browser tidak mengenali sambungan lokal ini, ia meminta persetujuan satu kali di awal.",
+  "tr": "Telefon doğrudan kendi bilgisayarınıza bağlanır. Tarayıcı bu yerel bağlantıyı tanımadığı için ilk seferde bir kez onay ister."
+ },
  "4596304a69deef20": {
   "c": "<a href=\"#ogretmen\">Untuk guru</a>",
   "tr": "<a href=\"#ogretmen\">Öğretmenler için</a>"
+ },
+ "45b13e7101dfada7": {
+  "c": "Cetak label buku dengan barcode dan kartu anggota. Tandai buku yang hanya dibaca di tempat sebagai \"tidak dipinjamkan\".",
+  "tr": "Barkodlu kitap etiketi ve üye kartı basın. Yalnız kütüphanede okunacak kitabı \"ödünç verilmez\" diye işaretleyin."
+ },
+ "45bce9be9346a495": {
+  "c": "Halaman cek nilai siswa; orang di layar adalah data contoh",
+  "tr": "Öğrencinin not sorgulama sayfası; ekrandaki kişi örnek kayıttır"
  },
  "45f58b9a5bf3fbfc": {
   "c": "Program Windows dan Mac",
@@ -955,6 +1195,18 @@
   "c": "Apakah berfungsi offline?",
   "tr": "İnternetsiz çalışır mı?"
  },
+ "4608870e48b1e481": {
+  "c": "Layar statistik: jenis buku yang dibaca per kelas",
+  "tr": "İstatistik ekranı: sınıflara göre okunan kitap türleri"
+ },
+ "4619ff739c83cf19": {
+  "c": "Halaman utama Netice Kitabe",
+  "tr": "Netice Kitabe ana sayfası"
+ },
+ "4648f3f30f71c06b": {
+  "c": "Petugas dengan izin per bagian",
+  "tr": "Bölüm bazında yetkili görevliler"
+ },
  "468f48ab42f87d6e": {
   "c": "Netice, Netice Sınav, dan Netice Kolluk gratis diunduh; fitur dasar selalu gratis. Pro bersifat opsional dan dibeli di dalam setiap aplikasi melalui toko resmi. Data kartu Anda tidak sampai ke kami.",
   "tr": "Netice, Netice Sınav ve Netice Kolluk ücretsiz iner; temel özellikler hep ücretsizdir. Pro isteğe bağlıdır, her uygulamanın içinden resmî mağaza üzerinden alınır. Kart bilgileriniz bize ulaşmaz."
@@ -962,6 +1214,10 @@
  "470fc062f2635a3c": {
   "c": "Tidak. Tidak diminta email atau nomor telepon; kamu mulai belajar begitu membuka aplikasi. Kemajuanmu disimpan di perangkatmu.",
   "tr": "Hayır. E-posta ya da telefon numarası istenmez; uygulamayı açtığın an çalışmaya başlarsın. İlerlemen cihazında saklanır."
+ },
+ "47303827c76a80f5": {
+  "c": "Daftar buku terlambat",
+  "tr": "Geciken kitaplar listesi"
  },
  "47508887dab19f31": {
   "c": "<b class=\"nh-top\">40</b><span>total soal</span>",
@@ -1047,6 +1303,14 @@
   "c": "Lima tips agar pemindaian sempurna",
   "tr": "Formun kusursuz okunması için beş ipucu"
  },
+ "4c4701e63a3d0a76": {
+  "c": "Pilih apa yang dihitung dan menurut apa; bandingkan dengan tahun lalu. Ekspor tabel ke Excel atau cetak untuk laporan tahunan Anda.",
+  "tr": "Neyi, neye göre sayacağınızı seçin; geçen yılla karşılaştırın. Tabloyu Excel'e alın ya da faaliyet raporunuza yazdırın."
+ },
+ "4c57ac5086a9e988": {
+  "c": "Halaman utama Netice Kitabe dalam bahasa Inggris; lembaga dan data hanyalah contoh",
+  "tr": "Netice Kitabe'nin İngilizce ana sayfası; kurum ve kayıtlar örnektir"
+ },
  "4c6fe421baf62b14": {
   "c": "<span class=\"f-baslik\">Belajar</span><a href=\"rehber.html\">Panduan guru</a><a href=\"optik-form.html\">Lembar jawaban gratis</a><a href=\"kilavuzlar.html\">Panduan penggunaan</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Layar</a><a aria-current=\"page\" href=\"ornek-raporlar.html\">Contoh dokumen</a><a href=\"ozellikler.html\">Fitur Netice</a><a href=\"neden-netice.html\">Mengapa Netice?</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a aria-current=\"page\" href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
@@ -1054,6 +1318,10 @@
  "4d414605af4ddc52": {
   "c": "Dalam artikel ini",
   "tr": "Bu yazıda"
+ },
+ "4d64c7f776ce6c12": {
+  "c": "Statistik nilai dan catatan informasi untuk pimpinan keluar dari program.",
+  "tr": "Not istatistikleri ve yöneticiye sunulacak bilgi notu programdan çıkar."
  },
  "4d8fc96e60618cce": {
   "c": "<span class=\"f-baslik\">Dukungan</span><a href=\"indir.html#sss\">Pertanyaan umum</a><a href=\"sonuc.html\">Hasil saya</a><a href=\"yorumlar.html\">Ulasan pengguna</a><a href=\"reklam-ver.html\">Pasang iklan</a><a href=\"indir.html#iletisim\">Kontak</a>",
@@ -1082,6 +1350,10 @@
  "4e87ec8c6b352321": {
   "c": "<span class=\"f-baslik\">Aplikasi</span><a aria-current=\"page\" href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Program desktop</a><a href=\"indir.html\">Pusat unduhan</a><a href=\"fiyatlar.html\">Harga</a>",
   "tr": "<span class=\"f-baslik\">Uygulamalar</span><a aria-current=\"page\" href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Masaüstü programlar</a><a href=\"indir.html\">İndirme merkezi</a><a href=\"fiyatlar.html\">Fiyatlar</a>"
+ },
+ "4e8d653ac16db472": {
+  "c": "Turki, Inggris, Prancis, Arab, Azerbaijan, Rusia, Spanyol, Jerman, Indonesia, Portugis, Tionghoa, Hindi, Urdu, Persia, dan Uzbek. Format tanggal, ukuran kertas, mata uang, dan nama nomor identitas disesuaikan dengan negara Anda; skala nilai 20, 10, dan GPA sudah tersedia.",
+  "tr": "Türkçe, İngilizce, Fransızca, Arapça, Azerbaycanca, Rusça, İspanyolca, Almanca, Endonezce, Portekizce, Çince, Hintçe, Urduca, Farsça ve Özbekçe. Tarih biçimi, kâğıt boyu, para birimi ve kimlik numarasının adı ülkenize göre ayarlanır; 20'lik, 10'luk ve GPA gibi not ölçekleri hazır gelir."
  },
  "4e9a85c370b04d3e": {
   "c": "Netice Kolluk: Pencarian di perpustakaan",
@@ -1123,6 +1395,10 @@
   "c": "Tidak. Topik, materi, soal, dan try out gratis. Langganan Pro opsional menghapus iklan dan menambah kuota AI: 59 TL per bulan, 349 TL per tahun, Pro + AI 599 TL per tahun. Bagian Netice Kolluk dan semua ujian kepolisian termasuk dalam Pro.",
   "tr": "Hayır. Konular, anlatımlar, sorular ve denemeler ücretsiz. İsteğe bağlı Pro aboneliği reklamları kaldırır ve yapay zekâ hakkını artırır: aylık 59 TL, yıllık 349 TL, Pro + Yapay Zekâ yıllık 599 TL. Netice Kolluk bölümü ve bütün kolluk sınavları Pro'ya dahildir."
  },
+ "510b16a6f5976591": {
+  "c": "Mengapa berkas harus terpisah-pisah?",
+  "tr": "Dosyalar neden ayrı ayrı dursun?"
+ },
  "51217c491218faad": {
   "c": "Pindahkan kemajuanmu dari ponsel ke komputer dengan file cadangan.",
   "tr": "Telefondaki ilerlemeni yedek dosyasıyla bilgisayara taşı."
@@ -1130,6 +1406,10 @@
  "513e544e63091f6f": {
   "c": "Di Netice, pilih soal dari bank soal Anda (atau biarkan dipilih otomatis berdasarkan topik dan tingkat kesukaran) dan tentukan jumlah versi. <b>Hingga delapan buklet dari A sampai H</b> dengan soal dan pilihan teracak, masing-masing dengan kunci jawaban, salinan guru, dan kunci jawaban berpembahasan disiapkan bersama; simpan sebagai PDF atau Word yang dapat diedit.",
   "tr": "Netice'de soruları soru bankanızdan seçin (ya da konu ve zorluğa göre otomatik seçtirin), kitapçık türü sayısını belirleyin. Sorular ve şıklar karıştırılmış <b>A'dan H'ye sekize kadar</b> kitapçık, her birinin cevap anahtarı, öğretmen nüshası ve çözümlü cevap anahtarı birlikte hazırlanır; PDF ya da düzenlenebilir Word olarak kaydedersiniz."
+ },
+ "514163d077fa761b": {
+  "c": "Jika buku sedang dipinjam, ikut mengantre.",
+  "tr": "Kitap ödünçteyse sıraya girer."
  },
  "5151b2bb0816180b": {
   "c": "Layar ponsel dan komputer, siang dan malam.",
@@ -1142,6 +1422,10 @@
  "52600860d8db929f": {
   "c": "Pemindaian optik",
   "tr": "Optik okuma"
+ },
+ "52f8e4b963eedddd": {
+  "c": "<a href=\"kurum-yardim.html#kitabe\"><img alt=\"Netice Kitabe kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kitabe_tr.jpg\" width=\"513\"><span><b>Netice Kitabe</b>Panduan dan 14 pertanyaan</span></a> <a href=\"kurum-yardim.html#kunye\"><img alt=\"Netice Künye kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kunye_tr.jpg\" width=\"513\"><span><b>Netice Künye</b>Panduan dan 15 pertanyaan</span></a>",
+  "tr": "<a href=\"kurum-yardim.html#kitabe\"><img alt=\"Netice Kitabe kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kitabe_tr.jpg\" width=\"513\"/><span><b>Netice Kitabe</b>Kılavuz ve 14 soru</span></a> <a href=\"kurum-yardim.html#kunye\"><img alt=\"Netice Künye kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kunye_tr.jpg\" width=\"513\"/><span><b>Netice Künye</b>Kılavuz ve 15 soru</span></a>"
  },
  "534ea1a832a89fad": {
   "c": "Nama siswa, kelas, nomor, dan info ujian tercetak; 20 soal, 5 pilihan. Netice menyiapkan lembar hingga 160 soal.",
@@ -1170,6 +1454,10 @@
  "54bc8cfa55a5f28b": {
   "c": "Harga · Netice, Netice Sınav, dan Netice Kolluk Pro",
   "tr": "Fiyatlar · Netice, Netice Sınav ve Netice Kolluk Pro"
+ },
+ "54c907a339390b3e": {
+  "c": "Tuliskan nama lembaga dan perkiraan jumlah buku; kami kirimkan versi uji coba dan panduannya.",
+  "tr": "Kurum adınızı ve yaklaşık kitap sayınızı yazın, deneme sürümünü ve kullanım kılavuzunu gönderelim."
  },
  "54f4467d91a3214b": {
   "c": "Juga untuk ponsel",
@@ -1210,6 +1498,10 @@
  "57c4bd5e96f9c20e": {
   "c": "Pindai ulang lembar atau putar.",
   "tr": "Kâğıdı yeniden okutun ya da döndürün."
+ },
+ "57f3f56b862e28d1": {
+  "c": "Lebih dari satu komputer",
+  "tr": "Birden çok bilgisayar"
  },
  "5855a679fa509b11": {
   "c": "Ponsel, tablet, dan komputer",
@@ -1283,6 +1575,10 @@
   "c": "<span class=\"f-baslik\">Belajar</span><a href=\"kilavuzlar.html\">Panduan penggunaan</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Tampilan layar</a><a href=\"ornek-raporlar.html\">Contoh dokumen</a><a href=\"ozellikler.html\">Fitur Netice</a><a aria-current=\"page\" href=\"neden-netice.html\">Mengapa Netice?</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a aria-current=\"page\" href=\"neden-netice.html\">Neden Netice?</a>"
  },
+ "5c49f2214b99e3b7": {
+  "c": "Cetak dan tempelkan label barcode. Setelah itu cukup pindai buku untuk meminjamkan dan mengembalikan.",
+  "tr": "Barkod etiketlerini yazdırıp yapıştırın. Ödünç ve iade için kitabı okutmanız yeter."
+ },
  "5cd514f99223fe4d": {
   "c": "iPhone dan iPad; langganan Pro-mu berlaku bersama di iPhone, iPad, dan Mac.",
   "tr": "iPhone ve iPad; Pro aboneliğin iPhone, iPad ve Mac'te ortak."
@@ -1294,6 +1590,10 @@
  "5d40ccc9764d823e": {
   "c": "Pusat unduhan · Netice, Netice Sınav, dan Netice Kolluk: ponsel, tablet, Windows, dan Mac",
   "tr": "İndirme merkezi · Netice, Netice Sınav ve Netice Kolluk: telefon, tablet, Windows ve Mac"
+ },
+ "5d41168c19092ee3": {
+  "c": "Netice Kitabe dengan nama, logo, dan warna merah marun pemerintah kota contoh",
+  "tr": "Netice Kitabe, örnek bir belediyenin adı, logosu ve bordo rengiyle"
  },
  "5d53f9b7834eace1": {
   "c": "<a class=\"btn primary\" href=\"indir.html#netice\">Unduh gratis</a> <a class=\"btn ghost\" href=\"ozellikler.html\">Apa saja kemampuannya?</a>",
@@ -1323,6 +1623,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Unduh gratis</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a>"
  },
+ "5efbb47e625fba0f": {
+  "c": "Tidak. Anda memilih bagian yang dilihat petugas; siapa yang membuka berkas juga tercatat.",
+  "tr": "Hayır. Görevlinin göreceği bölümleri siz seçersiniz; dosyaya kimin baktığı da kaydedilir."
+ },
  "5f15eb86b268949d": {
   "c": "Semua kelas, semua ujian di satu layar",
   "tr": "Bütün sınıflar, bütün sınavlar tek ekranda"
@@ -1342,6 +1646,10 @@
  "6040101f4202a8a3": {
   "c": "Halaman buklet ujian dua kolom yang disiapkan dengan Netice",
   "tr": "Netice ile hazırlanmış iki sütunlu sınav kitapçığı sayfası"
+ },
+ "605973e124b79e30": {
+  "c": "Logo Netice Kitabe",
+  "tr": "Netice Kitabe logosu"
  },
  "606a854a73886037": {
   "c": "Coba gratis dengan Netice",
@@ -1431,6 +1739,14 @@
   "c": "Memindai lembar jawaban dengan kamera atau pemindai; skor, nilai bersih, analisis topik, dan rapor langsung siap. Fitur Pro terbuka 14 hari pertama.",
   "tr": "Optik formları kamerayla ya da tarayıcıdan okur; puan, net, konu analizi ve karne anında hazır. İlk 14 gün Pro özellikleri açık."
  },
+ "678db8f9bf59d319": {
+  "c": "<b>Kitabe</b><span>Mengambil daftar yang sama sebagai anggota perpustakaan</span>",
+  "tr": "<b>Kitabe</b><span>Aynı listeyi kütüphane üyesi olarak alır</span>"
+ },
+ "67b2859e626fc508": {
+  "c": "Siapkan daftar siswa sekali saja",
+  "tr": "Öğrenci listesini bir kez hazırlayın"
+ },
  "67e57190596b21e9": {
   "c": "Apakah perlu alat pembaca optik atau kertas khusus?",
   "tr": "Optik okuyucu cihaz ya da özel kâğıt gerekir mi?"
@@ -1446,6 +1762,10 @@
  "69154ead99755a1a": {
   "c": "Harga berlaku untuk Turki; aplikasi dan toko menampilkan harga negara Anda. Lisensi kolektif untuk sekolah dan lembaga: <a href=\"fiyatlar.html#kurum\">paket lembaga</a>.",
   "tr": "Fiyatlar Türkiye içindir; uygulama ve mağaza sizin ülkenizin fiyatını gösterir. Okullar ve kurumlar için toplu lisans: <a href=\"fiyatlar.html#kurum\">kurum paketleri</a>."
+ },
+ "697c85bae572dc3a": {
+  "c": "Ubah kelas dan periode sekaligus di akhir tahun. Setiap petugas bekerja dengan namanya sendiri dan tindakan tercatat.",
+  "tr": "Yıl sonunda sınıf ve dönemi toplu değiştirin. Her görevli kendi adıyla çalışır, işlemler kaydedilir."
  },
  "6980f067986afd6d": {
   "c": "0,70 ke atas",
@@ -1471,6 +1791,10 @@
   "c": "YKS (TYT, AYT, YDT)",
   "tr": "YKS (TYT, AYT, YDT)"
  },
+ "6b6a619085d131a8": {
+  "c": "Perpustakaan riset sebuah yayasan",
+  "tr": "Bir vakfın araştırma kütüphanesi"
+ },
  "6b9c686724c67735": {
   "c": "Aturan bisa berubah dari tahun ke tahun; sebelum ujian, periksa panduan tahun itu dari ÖSYM atau MEB.",
   "tr": "Kurallar yıllar içinde değişebilir; sınava girmeden önce ÖSYM ya da MEB'in o yılki kılavuzuna bakın."
@@ -1487,9 +1811,17 @@
   "c": "Saat mencetak, pilih <b>\"Ukuran sebenarnya\" atau \"100%\"</b>; \"Sesuaikan dengan halaman\" mengecilkan lembar.",
   "tr": "Yazdırırken <b>\"Gerçek boyut\" ya da \"%100\"</b> seçin; \"Sayfaya sığdır\" formu küçültür."
  },
+ "6d1ce6cae67714e2": {
+  "c": "Untuk lembaga · Ujian, perpustakaan, dan data siswa | Netice",
+  "tr": "Kurumlar için · Sınav, kütüphane ve öğrenci kayıtları | Netice"
+ },
  "6d536b6e47015639": {
   "c": "Cetak lembar di A4 biasa dan pindai dengan ponsel; laporan siap dalam hitungan detik. Tanpa pendaftaran, data Anda tetap di perangkat.",
   "tr": "Formu normal A4'e basın, telefonla okutun; rapor saniyeler içinde hazır. Kayıt gerekmez, verileriniz cihazınızda."
+ },
+ "6d58840aa78b0858": {
+  "c": "Berkas siswa Netice Künye; orang di layar adalah data contoh",
+  "tr": "Netice Künye öğrenci dosyası; ekrandaki kişi örnek kayıttır"
  },
  "6d780fd2052d74f3": {
   "c": "Berapa versi buklet yang sebaiknya saya pakai?",
@@ -1523,6 +1855,10 @@
   "c": "Ya. Untuk lembar penerbit lain, Anda menentukan templat sekali; Netice lalu membaca lembar itu juga.",
   "tr": "Evet. Başka yayınevlerinin formları için bir kez şablon tanımlarsınız; Netice o formu da okur."
  },
+ "6f8cb57f7b516764": {
+  "c": "Untuk sekolah, kursus, pusat pelatihan, perkumpulan, dan yayasan: Netice untuk memindai ujian, Netice Kitabe untuk perpustakaan, Netice Künye untuk informasi siswa. Data Anda tetap di lembaga Anda.",
+  "tr": "Okul, kurs, eğitim merkezi, dernek ve vakıflar için: sınav okuma Netice, kütüphane programı Netice Kitabe, öğrenci bilgi sistemi Netice Künye. Kayıtlarınız kurumunuzda kalır."
+ },
  "6fc635205241b010": {
   "c": "Ujian dan karier",
   "tr": "Sınav ve kariyer"
@@ -1531,9 +1867,17 @@
   "c": "Untuk Pro, buka <b>Profil › Pro</b> di aplikasi. Pembayaran ditagihkan ke ID Apple Anda; langganan yang sama berlaku di iPhone, iPad, dan Mac.",
   "tr": "Pro için uygulamada <b>Profil › Pro</b>'ya girin. Ödeme Apple Kimliğinizden alınır; aynı abonelik iPhone, iPad ve Mac'te geçerlidir."
  },
+ "704e6b41e08bce1a": {
+  "c": "<a class=\"hub-git\" href=\"kitabe.html#neden\">Semua jawaban</a>",
+  "tr": "<a class=\"hub-git\" href=\"kitabe.html#neden\">Bütün yanıtlar</a>"
+ },
  "707a71cf7ec6c49a": {
   "c": "Unduh Netice Kolluk di Mac App Store",
   "tr": "Netice Kolluk'u Mac App Store'dan indirin"
+ },
+ "71068046e88942bf": {
+  "c": "Cukup satu komputer dengan Windows 10 atau 11. Ponsel bisa menggantikan pemindai barcode.",
+  "tr": "Windows 10 ya da 11 yüklü bir bilgisayar yeter. Barkod okuyucu yerine telefonunuzu kullanabilirsiniz."
  },
  "7185bf99daa88fc6": {
   "c": "<b>Cetak lembar.</b> Buat ujian dan masukkan kunci jawaban atau pindai foto kuncinya. Cetak lembar dengan \"Cetak lembar\"; jika mau, nama setiap siswa tercetak di lembar.",
@@ -1543,6 +1887,10 @@
   "c": "Lihat contoh lembar dan buat milik Anda di aplikasi.",
   "tr": "Örnek formları inceleyin, kendinizinkini uygulamada oluşturun."
  },
+ "71bf9ec7f80a306a": {
+  "c": "Mencari di katalog dan melihat apakah buku ada di rak.",
+  "tr": "Katalogda arar, kitabın rafta olup olmadığını görür."
+ },
  "71e003ae53871d2b": {
   "c": "Gratis untuk ponsel, tablet, dan komputer. Tanpa akun; kemajuanmu tetap di perangkatmu.",
   "tr": "Telefon, tablet ve bilgisayar için ücretsiz. Hesap istemez; ilerlemen cihazında kalır."
@@ -1550,6 +1898,14 @@
  "7229db98b9332509": {
   "c": "Kesukaran (p), daya beda (r), analisis pengecoh, dan KR-20: soal mana yang dipertahankan, mana yang dibuang?",
   "tr": "Güçlük (p), ayırt edicilik (r), çeldirici analizi ve KR-20: hangi soru kalmalı, hangisi gitmeli?"
+ },
+ "72a260baaee73d04": {
+  "c": "<span class=\"f-baslik\">Lembaga</span><a aria-current=\"page\" href=\"kurumlar.html\">Untuk lembaga</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Panduan dan pertanyaan</a><a href=\"fiyatlar.html#kurum\">Paket lembaga Netice</a>",
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a aria-current=\"page\" href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
+ },
+ "72b0082d1dc92a13": {
+  "c": "Hanya untuk AI dan cadangan",
+  "tr": "Yalnız yapay zekâ ve yedekleme için"
  },
  "72c624cc00c630bd": {
   "c": "Nomor siswa 6 atau 10 digit; kode mesin di lembar otomatis menempatkannya ke ujian dan siswa yang benar.",
@@ -1566,6 +1922,10 @@
  "743a9d03dfac7808": {
   "c": "Apakah saya harus mendaftar?",
   "tr": "Üye olmam gerekiyor mu?"
+ },
+ "74ebde8b5eb1c84f": {
+  "c": "Pakai pemindai barcode USB, atau jadikan ponsel di Wi-Fi yang sama sebagai pemindai. Tidak perlu memasang aplikasi di ponsel.",
+  "tr": "USB barkod okuyucu kullanabilir ya da aynı Wi-Fi'daki telefonunuzu okuyucu yapabilirsiniz. Telefona uygulama kurmanız gerekmez."
  },
  "750e8cf2bd94281e": {
   "c": "Ya. Penjelasan materi, poin penting, soal, dan try out berwaktu gratis. Pro opsional menghapus iklan serta membuka pembahasan langkah demi langkah dan podcast bersuara studio: 59 TL per bulan, 349 TL per tahun.",
@@ -1587,9 +1947,17 @@
   "c": "Rapor, analisis kelas, lembar hasil Excel, dan buklet Word ke printer dengan satu klik.",
   "tr": "Karne, sınıf analizi, Excel sonuç belgesi ve Word kitapçık tek tıkla yazıcıda."
  },
+ "758757caccb24cd0": {
+  "c": "Saat mencari buku, hanya nomor ISBN. Jika email atau SMS diaktifkan, alamat atau nomor anggota beserta pesannya dikirim ke layanan pilihan Anda.",
+  "tr": "Kitap ararken yalnız ISBN numarası. E-posta ya da SMS'i açarsanız üyenin adresi veya numarası ile ileti, seçtiğiniz hizmete gider."
+ },
  "75dae1f7da0e081c": {
   "c": "Netice Sınav untuk bimbel dan sekolah",
   "tr": "Netice Sınav dershane ve okul"
+ },
+ "75fe14082e9625fb": {
+  "c": "Untuk setiap lembaga dan unit yang memiliki perpustakaan atau siswa, di negara mana pun. Netice Kitabe dan Netice Künye terbuka dengan nama dan logo Anda; data tetap di komputer tempat program terpasang.",
+  "tr": "Hangi ülkede olursa olsun, kütüphanesi ya da öğrencisi olan her kurum ve birim için. Netice Kitabe ve Netice Künye kendi adınız ve logonuzla açılır; kayıtlar kurulu oldukları bilgisayarda durur."
  },
  "75fe48010c89b609": {
   "c": "Untuk Pro, buka <b>Profil › Pro</b> di aplikasi. Pembayaran ditagihkan ke akun Google Play Anda.",
@@ -1606,6 +1974,10 @@
  "762d7c9ddc256011": {
   "c": "Windows 10 dan 11, 64-bit. Membaca PDF hasil pindaian secara massal.",
   "tr": "Windows 10 ve 11, 64 bit. Taranmış PDF'leri toplu okur."
+ },
+ "7677f6d7dfa29241": {
+  "c": "Orang-orang di layar hanyalah contoh.",
+  "tr": "Ekranlardaki kişiler örnektir."
  },
  "769fcbd996f49a7c": {
   "c": "Panduan ketiga aplikasi, PDF dalam 15 bahasa.",
@@ -1627,6 +1999,10 @@
   "c": "Mulai hari ini",
   "tr": "Bugün başla"
  },
+ "7723a009833223b3": {
+  "c": "Saat pertama dibuka, Netice Kitabe dan Netice Künye menanyakan nama lembaga dan unit, logo, serta warna. Layar dan dokumen tampil dengan data ini; nanti bisa diubah di pengaturan.",
+  "tr": "Netice Kitabe ve Netice Künye ilk açılışta kurum ve birim adınızı, logonuzu ve renginizi sorar. Ekranlar ve belgeler bu bilgilerle çıkar; sonradan ayarlardan değiştirirsiniz."
+ },
  "775cd4d47c8eab6f": {
   "c": "Persentase benar, kesukaran, dan daya beda per soal di program komputer Netice",
   "tr": "Netice bilgisayar programında soru bazında doğru oranları, güçlük ve ayırt edicilik"
@@ -1643,9 +2019,17 @@
   "c": "<strong>Kalkulator tenggat</strong><span>Masa penahanan, pengaduan, dan keberatan; otomatis dihitung dari saat penangkapan, beserta dasar hukumnya.</span>",
   "tr": "<strong>Süre hesaplayıcı</strong><span>Gözaltı, şikâyet ve itiraz süreleri; yakalama anına göre otomatik, dayanağıyla.</span>"
  },
+ "77c1b7112668c04a": {
+  "c": "Buku catatan perpustakaan Anda <span class=\"mint\">kini terisi sendiri.</span>",
+  "tr": "Kütüphanenizin defteri <span class=\"mint\">artık kendini tutuyor.</span>"
+ },
  "7801ebe4246a4489": {
   "c": "Setiap guru tanpa alat pembaca optik dapat memindai lembar ujian dalam hitungan detik dengan ponsel di sakunya. Panduan ini menjelaskan setiap langkah, dari mencetak lembar hingga lembar yang tak terbaca.",
   "tr": "Optik okuyucu cihazı olmayan her öğretmen, cebindeki telefonla sınav kâğıtlarını saniyeler içinde okuyabilir. Bu rehberde formu yazdırmaktan okunamayan kâğıda kadar her adımı anlatıyoruz."
+ },
+ "7809b8505e8c24dd": {
+  "c": "Data tetap di komputer terpasang",
+  "tr": "Kayıtlar kurulu bilgisayarda durur"
  },
  "783ad669c564187c": {
   "c": "Artikel panduan",
@@ -1659,13 +2043,25 @@
   "c": "Berapa banyak soal dalam satu lembar?",
   "tr": "Kaç soruluk form hazırlanabilir?"
  },
+ "78b983429c00827b": {
+  "c": "Ketiga program membaca daftar siswa dari berkas Excel. Anda tidak mengetik ulang daftar yang sama; akun bersama atau internet pun tidak perlu.",
+  "tr": "Üç program da öğrenci listesini Excel dosyasından okur. Aynı listeyi yeniden yazmazsınız, ortak hesap ya da internet bağlantısı da gerekmez."
+ },
  "7908578e958d47b1": {
   "c": "Jika lembar sangat rusak, masukkan jawaban secara manual; pada input manual, versi buklet wajib dipilih agar tidak dinilai dengan kunci yang salah.",
   "tr": "Kâğıt çok yıpranmışsa cevapları elle girin; elle girişte kitapçık türünü seçmek zorunludur, böylece yanlış anahtarla puanlanmaz."
  },
+ "79347e88975b711d": {
+  "c": "Berikan surat bebas pustaka kepada lulusan dan Sertifikat Membaca kepada yang rajin membaca.",
+  "tr": "Mezun olana ilişik kesme belgesi, okuyana Okuma Belgesi verin."
+ },
  "798c3e1e998206aa": {
   "c": "Prosesor x64",
   "tr": "x64 işlemci"
+ },
+ "79cc8e0c32c2d836": {
+  "c": "Tanpa akun",
+  "tr": "Hesap yok"
  },
  "7a52c6e9e4f53eef": {
   "c": "Apakah langganan yang sama berlaku di ponsel dan komputer?",
@@ -1678,6 +2074,10 @@
  "7a7f9812ecdbb28f": {
   "c": "<span class=\"f-baslik\">Hukum</span><a aria-current=\"page\" href=\"gizlilik.html\">Privasi dan KVKK</a><a href=\"sinav-gizlilik.html\">Privasi Netice Sınav dan Kolluk</a><a href=\"kullanim-sartlari.html\">Ketentuan penggunaan</a><a data-cerez-ayar=\"\" href=\"gizlilik.html#cerez\">Preferensi cookie</a>",
   "tr": "<span class=\"f-baslik\">Yasal</span><a aria-current=\"page\" href=\"gizlilik.html\">Gizlilik ve KVKK</a><a href=\"sinav-gizlilik.html\">Netice Sınav ve Kolluk gizlilik</a><a href=\"kullanim-sartlari.html\">Kullanım şartları</a><a data-cerez-ayar=\"\" href=\"gizlilik.html#cerez\">Çerez tercihleri</a>"
+ },
+ "7accbcbb2a72f14b": {
+  "c": "Di perangkat yang dipakai",
+  "tr": "Kullanılan cihazda"
  },
  "7adbc20c7b25cf75": {
   "c": "Penjelasan materi di layar ponsel Netice Sınav",
@@ -1699,6 +2099,10 @@
   "c": "<a class=\"btn primary\" href=\"#indir\">Unduh gratis</a> <a class=\"btn ghost\" href=\"#videolar\">Tonton video</a> <a class=\"btn ghost\" href=\"#ozellikler\">Apa saja isinya?</a>",
   "tr": "<a class=\"btn primary\" href=\"#indir\">Ücretsiz indir</a> <a class=\"btn ghost\" href=\"#videolar\">Videoları izle</a> <a class=\"btn ghost\" href=\"#ozellikler\">Neler var?</a>"
  },
+ "7b4925f4eb7aff6c": {
+  "c": "Saat pertama dibuka, Anda memasukkan nama, logo, dan warna lembaga. Dokumen dan kartu dicetak dengan data ini.",
+  "tr": "İlk açılışta kurum adını, logoyu ve rengi girersiniz. Belgeler ve kartlar bu bilgilerle çıkar."
+ },
  "7be01fa48ce49627": {
   "c": "<strong>Lapangan</strong><span>Kesalahan umum di lapangan dan cara yang benar, intisari, dan pengetahuan organisasi.</span>",
   "tr": "<strong>Saha</strong><span>Sahada sık yapılan hatalar ve doğrusu, hap bilgiler ve teşkilat bilgisi.</span>"
@@ -1707,9 +2111,17 @@
   "c": "Kelola kuis langsung dari komputer bersama teman di Wi-Fi yang sama.",
   "tr": "Aynı Wi-Fi'daki arkadaşlarınla canlı yarışmayı bilgisayardan yönet."
  },
+ "7c84a288e451f521": {
+  "c": "Data disimpan terenkripsi di komputer Anda.",
+  "tr": "Kayıtlar bilgisayarınızda şifreli saklanır."
+ },
  "7d02fce2fa1c2968": {
   "c": "Di Netice Anda mencetak lembar langsung dari ujiannya: jumlah soal, jumlah pilihan, versi buklet, dan nama siswa disiapkan untuk ujian itu. <a href=\"optik-form.html\">Lihat contoh lembar.</a>",
   "tr": "Netice'de formu sınavın kendisinden yazdırırsınız: soru sayısı, şık sayısı, kitapçık türleri ve öğrenci adları sınava göre hazırlanır. <a href=\"optik-form.html\">Örnek formları görün.</a>"
+ },
+ "7d7904f3f1a36bd5": {
+  "c": "Butuh internet",
+  "tr": "İnternet isteyenler"
  },
  "7d8af1c32755eac0": {
   "c": "Nilai p",
@@ -1739,6 +2151,10 @@
   "c": "Hitung nilai bersihmu dengan benar",
   "tr": "Netini doğru hesapla"
  },
+ "7f47bf79a4d95c53": {
+  "c": "Memantau buku yang dipinjam dan tanggal kembalinya.",
+  "tr": "Üzerindeki kitapları ve iade tarihlerini izler."
+ },
  "7f5de31695aaeeb1": {
   "c": "<b>Finalkan buklet A.</b> Jangan siapkan B sebelum semua perbaikan selesai; perbaikan belakangan harus diterapkan terpisah di kedua buklet.",
   "tr": "<b>A kitapçığını kesinleştirin.</b> Bütün düzeltmeleri bitirmeden B'yi hazırlamayın; sonradan yapılan düzeltme iki kitapçığa ayrı ayrı işlenmek zorunda kalır."
@@ -1747,9 +2163,25 @@
   "c": "Di bawah 0,30",
   "tr": "0,30 altı"
  },
+ "8009e5c3f0dcf0f8": {
+  "c": "Di layar dan dokumen",
+  "tr": "Ekran ve belgelerde"
+ },
  "80394dff36a51bb5": {
   "c": "Ya. Ketiga aplikasi punya program Windows (Microsoft Store) dan Mac (Mac App Store). Detail di halaman <a href=\"masaustu.html\">Program desktop</a>.",
   "tr": "Evet. Üç uygulamanın da Windows (Microsoft Store) ve Mac (Mac App Store) programı var. Ayrıntılar <a href=\"masaustu.html\">Masaüstü programlar</a> sayfasında."
+ },
+ "80722e8fb24671bc": {
+  "c": "Di komputer terpasang",
+  "tr": "Kurulu bilgisayarda"
+ },
+ "81d274bbaff026d2": {
+  "c": "Android, iPhone, iPad, Windows, Mac",
+  "tr": "Android, iPhone, iPad, Windows, Mac"
+ },
+ "81d740e2e15af2ce": {
+  "c": "Akun petugas yang dibuat lembaga",
+  "tr": "Kurumun açtığı görevli hesapları"
  },
  "81e8cc2824ad5774": {
   "c": "<a class=\"btn primary\" href=\"indir.html\">Pusat unduhan</a><a class=\"btn ghost\" href=\"masaustu.html\">Program desktop</a>",
@@ -1787,6 +2219,10 @@
   "c": "<a href=\"#seri\">Pemindaian berurutan</a>",
   "tr": "<a href=\"#seri\">Seri okuma</a>"
  },
+ "849a2908a3d6cad3": {
+  "c": "Inventarisasi, tabel laporan tahunan, surat bebas pustaka, dan perubahan kelas massal ada di dalam program.",
+  "tr": "Sayım, faaliyet raporu tabloları, ilişik kesme belgesi ve toplu sınıf değişikliği programın içindedir."
+ },
  "84d2a6df82ed9856": {
   "c": "Baca, terapkan, bagikan",
   "tr": "Okuyun, uygulayın, paylaşın"
@@ -1810,6 +2246,14 @@
  "85634e0033a8536f": {
   "c": "Siapa yang menerima pembayaran?",
   "tr": "Ödemeyi kim alıyor?"
+ },
+ "859986f11eaeea53": {
+  "c": "Bisakah kami memakai nama dan logo sendiri?",
+  "tr": "Kendi adımız ve logomuzla kullanabilir miyiz?"
+ },
+ "85b3a31bd3c00989": {
+  "c": "Netice Künye · Nilai dan dokumen",
+  "tr": "Netice Künye · Notlar ve belgeler"
  },
  "85be5ec15007a8c9": {
   "c": "Jika harus membatalkan soal, anggap soal itu benar untuk semua atau keluarkan dari penilaian; jelaskan keputusannya kepada siswa.",
@@ -1847,6 +2291,10 @@
   "c": "Jika menurut Anda ada lembar yang terbaca salah, geser ke kanan untuk kembali dan memindainya ulang.",
   "tr": "Yanlış okunduğunu düşündüğünüz bir kâğıt olursa sağa kaydırıp geri dönebilir, yeniden okutabilirsiniz."
  },
+ "87d1030e5e286a1e": {
+  "c": "Windows 10 dan 11; paket Mac dalam tahap uji coba",
+  "tr": "Windows 10 ve 11; Mac paketi deneme aşamasında"
+ },
  "87df811c2da09e4a": {
   "c": "Hitung nilai bersihku",
   "tr": "Netimi hesapla"
@@ -1858,6 +2306,14 @@
  "8851b71a9dcb1cff": {
   "c": "Pilih jenis ujian, masukkan jumlah jawaban benar dan salah.",
   "tr": "Sınav türünü seçin, doğru ve yanlış sayısını girin."
+ },
+ "88fa996e82290744": {
+  "c": "Layar peminjaman",
+  "tr": "Ödünç verme ekranı"
+ },
+ "8908d0515236dd1e": {
+  "c": "Lembaga Anda menentukan ujian, bobot, dan nilai lulus. Nilai huruf dan rata-rata skala 4 juga bisa dipakai.",
+  "tr": "Sınavları, ağırlıklarını ve geçme notunu kurumunuz belirler. Harf notu ve 4'lük ortalama da kullanılabilir."
  },
  "89347d11464f0fa1": {
   "c": "Artikel panduan lainnya",
@@ -1874,6 +2330,10 @@
  "8993c58f266b6b62": {
   "c": "<a href=\"index.html\">Beranda</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Panduan guru</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Analisis butir soal</span>",
   "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Öğretmen rehberi</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Madde analizi</span>"
+ },
+ "89ca853be48e4cc9": {
+  "c": "Unduh panduan penggunaan dan baca jawaban dalam salah satu dari 15 bahasa. Panduan Künye tersedia dalam 15 bahasa. Panduan singkat Kitabe dalam 15 bahasa, yang lengkap dalam bahasa Turki dan Inggris.",
+  "tr": "Kullanma kılavuzlarını indirin, soruların yanıtlarını 15 dilden birinde okuyun. Künye'nin kılavuzu 15 dilde. Kitabe'nin kısa kılavuzu 15 dilde, ayrıntılısı Türkçe ve İngilizce."
  },
  "89cbc6c1c264bf95": {
   "c": "Tim Netice · 21 Desember 2026 · 4 menit baca",
@@ -1919,6 +2379,10 @@
   "c": "Turki, Inggris, Jerman, Arab, Mandarin, Jepang, dan sembilan bahasa lain. Toko menampilkan harga negara Anda.",
   "tr": "Türkçe, İngilizce, Almanca, Arapça, Çince, Japonca ve dokuz dil daha. Mağaza sizin ülkenizin fiyatını gösterir."
  },
+ "8b9fc4f56312b96c": {
+  "c": "Impor dan ekspor data dengan MARC 21 dan MARCXML, serta impor data UNIMARC.",
+  "tr": "MARC 21 ve MARCXML ile kayıt alıp verin, UNIMARC kayıtlarını içeri alın."
+ },
  "8bb629a819a156d9": {
   "c": "Netice untuk guru, Netice Sınav untuk pelajar, Netice Kolluk untuk aparat penegak hukum. Di ponsel, tablet, dan komputer; tanpa pendaftaran, data Anda tetap di perangkat Anda.",
   "tr": "Öğretmenler için Netice, öğrenciler için Netice Sınav, kolluk personeli için Netice Kolluk. Telefon, tablet ve bilgisayarda; kayıt gerekmez, verileriniz cihazınızda."
@@ -1926,6 +2390,10 @@
  "8bb9741c1179a56c": {
   "c": "Unduh Netice Sınav di App Store",
   "tr": "Netice Sınav'ı App Store'dan indirin"
+ },
+ "8c67cb4c998f2e5f": {
+  "c": "<img alt=\"Netice Kitabe logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"><span class=\"eyebrow\">Netice Kitabe · Program perpustakaan</span>",
+  "tr": "<img alt=\"Netice Kitabe logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"/><span class=\"eyebrow\">Netice Kitabe · Kütüphane programı</span>"
  },
  "8c6a06b071ff5a51": {
   "c": "Program Windows dan Mac untuk Netice, Netice Sınav, dan Netice Kolluk: pembacaan PDF massal, materi dan peraturan di layar besar, cetak berita acara. Gratis di Microsoft Store dan Mac App Store.",
@@ -1967,6 +2435,10 @@
   "c": "Duel 10 soal dengan temanmu, kuis langsung dengan kelasmu.",
   "tr": "Arkadaşınla 10 soruluk düello, sınıfınla canlı yarışma."
  },
+ "8f0552225c812f1b": {
+  "c": "Apa yang dikirim keluar?",
+  "tr": "Dışarı ne gider?"
+ },
  "8f542d620f0320e6": {
   "c": "Ganti di ujian berikutnya pengecoh yang tidak dipilih siapa pun.",
   "tr": "Hiç işaretlenmeyen çeldiricileri bir sonraki sınavda değiştirin."
@@ -1978,6 +2450,10 @@
  "9003838d2da03d0c": {
   "c": "<strong>Syarat pendaftaran</strong><span>17 ujian, 190 butir syarat; setiap syarat terhubung ke pasalnya di teks resmi.</span>",
   "tr": "<strong>Başvuru şartları</strong><span>17 kolluk sınavı, 190 şart maddesi; her şart resmî metindeki maddesine bağlı.</span>"
+ },
+ "901af70b205e1744": {
+  "c": "Anggota dan petugas",
+  "tr": "Üye ve görevli"
  },
  "905dade0cf8a94c1": {
   "c": "Netice menghitung daya beda persis dengan cara ini, dari selisih kelompok 27% atas dan 27% bawah, dan juga memberikan korelasi butir-total terkoreksi; di samping setiap soal ditulis artinya, seperti \"Sangat baik\" atau \"Perlu diperbaiki\".",
@@ -2011,6 +2487,10 @@
   "c": "Mengacak soal dan pilihan, kunci jawaban, tiga kesalahan paling umum, dan mencegah mencontek.",
   "tr": "Soruları ve şıkları karıştırma, cevap anahtarı, sık yapılan üç hata ve kopyayı önleme."
  },
+ "92342df8a46ef5d8": {
+  "c": "<b>Netice</b><span>Memindai ujian dan menyiapkan rapor dengan daftar yang sama</span>",
+  "tr": "<b>Netice</b><span>Aynı listeyle sınavı okur, karneyi hazırlar</span>"
+ },
  "92504b988747a40e": {
   "c": "<b>r = (proporsi benar di kelompok atas) − (proporsi benar di kelompok bawah)</b>.",
   "tr": "<b>r = (üst grupta doğru yapanların oranı) − (alt grupta doğru yapanların oranı)</b>."
@@ -2035,6 +2515,18 @@
   "c": "Pasang Netice Sınav di perangkatmu dan kerjakan try out pertamamu hari ini",
   "tr": "Netice Sınav'ı cihazına kur, ilk denemeni bugün çöz"
  },
+ "94f104668c48b8f9": {
+  "c": "Netice Kitabe dan Netice Künye tidak memerlukan sambungan internet, keanggotaan, atau akun cloud. Data Anda tidak sampai ke kami dan kami tidak dapat melihatnya.",
+  "tr": "Netice Kitabe ve Netice Künye için internet bağlantısı, üyelik ya da bulut hesabı gerekmez. Kayıtlarınız bize gelmez, biz de göremeyiz."
+ },
+ "94f83303883ac4c9": {
+  "c": "Bisa. Nama dan logo lembaga Anda tampil di layar, kartu anggota, dan dokumen.",
+  "tr": "Evet. Ekranda, üye kartında ve belgelerde kurumunuzun adı ve logosu yer alır."
+ },
+ "9550c2db312fe350": {
+  "c": "Inggris",
+  "tr": "İngilizce"
+ },
  "957640d2ccae2f63": {
   "c": "<span><b>Netice:</b> membaca PDF dari pemindai secara massal, menerima lembar dari ponsel via Wi-Fi; laporan, rapor, dan Excel dengan satu klik.</span>",
   "tr": "<span><b>Netice:</b> tarayıcıdan gelen PDF'leri toplu okur, telefondan Wi-Fi ile kâğıt alır; raporlar, karneler ve Excel tek tıkla.</span>"
@@ -2051,6 +2543,14 @@
   "c": "<a href=\"index.html\">Beranda</a><span aria-hidden=\"true\">›</span><a href=\"sinav.html\">Netice Sınav</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Persiapan ujian gratis</span>",
   "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"sinav.html\">Netice Sınav</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Ücretsiz sınav hazırlık</span>"
  },
+ "96750600cf0c93a3": {
+  "c": "Inventarisasi",
+  "tr": "Sayım"
+ },
+ "969150581546056f": {
+  "c": "Hanya untuk pencarian ISBN, pratinjau daring, email, dan SMS",
+  "tr": "Yalnız ISBN sorgusu, çevrimiçi ön izleme, e-posta ve SMS için"
+ },
  "969953de6c5ad0b7": {
   "c": "Untuk ujian kelas, A dan B biasanya cukup agar siswa yang bersebelahan mendapat buklet berbeda. Di ruang yang padat atau meja yang berdekatan, empat buklet (A–D) membuat mencontek makin sulit. Netice menyiapkan hingga delapan versi dari A sampai H.",
   "tr": "Sınıf sınavlarında yan yana oturan öğrencilerin farklı kitapçık alması için genellikle A ve B yeterlidir. Kalabalık salonlarda ya da sıralar yakınsa dört kitapçık (A–D) kopyayı daha da zorlaştırır. Netice A'dan H'ye sekize kadar tür hazırlar."
@@ -2058,6 +2558,10 @@
  "9699c4c2285d8e56": {
   "c": "Ya. Netice gratis diunduh; memindai lembar jawaban selalu gratis dan tanpa batas. Nilai, nilai bersih, peringkat, laporan ujian, dan Excel juga gratis. Fitur seperti laporan akhir semester, rapor, dan pengiriman massal ke orang tua ada di Pro dan terbuka 14 hari pertama tanpa data kartu.",
   "tr": "Evet. Netice ücretsiz iner; optik form okuma her zaman ücretsiz ve sınırsızdır. Puan, net, sıralama, sınav raporu ve Excel de ücretsizdir. Dönem sonu raporu, karneler ve velilere toplu gönderim gibi özellikler Pro'dadır ve ilk 14 gün kart bilgisi istenmeden açıktır."
+ },
+ "974d372417cbff0b": {
+  "c": "Layar ikhtisar Netice Künye dalam bahasa Inggris",
+  "tr": "Netice Künye'nin İngilizce genel bakış ekranı"
  },
  "977a66eb0bcd12e7": {
   "c": "Jika tanda buklet kosong, ganda, atau pudar, buklet yang paling cocok dengan jawaban disarankan dan diajukan untuk Anda setujui saat pemeriksaan.",
@@ -2071,13 +2575,29 @@
   "c": "<a href=\"#netice\">Dengan Netice</a>",
   "tr": "<a href=\"#netice\">Netice ile</a>"
  },
+ "97f66ef8d4bcaa5d": {
+  "c": "Di layar siswa di perpustakaan, siswa memindai kartu dan bukunya lalu meminjam sendiri.",
+  "tr": "Kütüphanedeki öğrenci ekranında kartını ve kitabını okutup kendi ödünç alır."
+ },
  "97f8ec073ffac579": {
   "c": "Dalam ujian lima pilihan di mana empat jawaban salah menghapus satu benar, menebak acak tanpa pengetahuan dalam jangka panjang tidak menaikkan atau menurunkan nilai bersih: nilai harapannya mendekati nol. Tetapi jika Anda bisa menyingkirkan dua pilihan dengan pasti, memilih satu dari tiga sisanya rata-rata menambah nilai bersih. Singkatnya: <b>jika sama sekali tidak tahu, kosongkan; jika bisa menyingkirkan pilihan, jawablah.</b>",
   "tr": "Dört yanlışın bir doğruyu götürdüğü beş şıklı bir sınavda, hiçbir bilgi olmadan rastgele işaretlemek uzun vadede neti ne artırır ne azaltır: beklenen değer sıfıra yakındır. Ama iki şıkkı kesin eleyebildiyseniz, kalan üç şıktan birini işaretlemek ortalamada net kazandırır. Kısacası: <b>hiç fikriniz yoksa boş bırakın, şık eleyebildiyseniz işaretleyin.</b>"
  },
+ "98160e0d9570916b": {
+  "c": "Impor daftar buku dan anggota dari Excel, dan data lama dari berkas MARC.",
+  "tr": "Kitap ve üye listenizi Excel'den, eski kayıtlarınızı MARC dosyasından aktarın."
+ },
  "988822869748f72a": {
   "c": "Bagaimana cara memindai lembar jawaban dengan ponsel? Panduan langkah demi langkah · Netice",
   "tr": "Telefonla optik form nasıl okunur? Adım adım rehber · Netice"
+ },
+ "98d03a7f99edcec7": {
+  "c": "Bagaimana data jika komputer rusak?",
+  "tr": "Bilgisayar bozulursa kayıtlar ne olur?"
+ },
+ "990168cf064497a7": {
+  "c": "<img alt=\"Netice Künye logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"><span class=\"eyebrow\">Netice Künye · Sistem informasi siswa</span>",
+  "tr": "<img alt=\"Netice Künye logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"/><span class=\"eyebrow\">Netice Künye · Öğrenci bilgi sistemi</span>"
  },
  "99423b450fee249a": {
   "c": "Apakah lembar bisa dipindai dengan webcam di komputer?",
@@ -2086,6 +2606,14 @@
  "997ecaa0f21583ca": {
   "c": "<a href=\"sinav.html\"><img alt=\"\" height=\"32\" src=\"img/sinav/simge.png\" width=\"32\">Netice Sınav</a>",
   "tr": "<a href=\"sinav.html\"><img alt=\"\" height=\"32\" src=\"img/sinav/simge.png\" width=\"32\"/>Netice Sınav</a>"
+ },
+ "998f3529ee7e02c7": {
+  "c": "Mengapa Netice Kitabe?",
+  "tr": "Neden Netice Kitabe?"
+ },
+ "99ed24ebb4708def": {
+  "c": "Panduan penggunaan (PDF) dan pertanyaan umum Netice Kitabe dan Netice Künye: bekerja tanpa internet, letak data, nama dan logo sendiri, cadangan, bahasa.",
+  "tr": "Netice Kitabe ve Netice Künye kullanma kılavuzları (PDF) ve sıkça sorulan sorular: internetsiz çalışma, kayıtların yeri, kendi adınız ve logonuz, yedekleme, diller."
  },
  "9a327f9ffe54ac5b": {
   "c": "Kemampuan Umum dan Pengetahuan Umum (sarjana, diploma, menengah), Grup A, EKPSS, dan HMGS; penjelasan, poin penting, dan try out untuk semua mapel.",
@@ -2115,6 +2643,10 @@
   "c": "Satu menit dengan Netice",
   "tr": "Netice ile bir dakikada"
  },
+ "9b3cc120ffa71b91": {
+  "c": "Data ada di komputer Anda, bukan di server orang lain. Saat internet putus, peminjaman dan pengembalian tetap berjalan.",
+  "tr": "Kayıtlar başkasının sunucusunda değil, sizin bilgisayarınızda durur. İnternet kesildiğinde ödünç ve iade sürer."
+ },
  "9ba53882c3e24e3a": {
   "c": "Netice Kolluk: Perpustakaan penegak hukum",
   "tr": "Netice Kolluk: Kolluk kütüphanesi"
@@ -2126,6 +2658,10 @@
  "9bc09d45f67e9144": {
   "c": "<a href=\"#ayirt\">Daya beda (r)</a>",
   "tr": "<a href=\"#ayirt\">Ayırt edicilik (r)</a>"
+ },
+ "9be4ec61d78a09bc": {
+  "c": "Berapa harganya?",
+  "tr": "Fiyatı ne kadar?"
  },
  "9c3d3ebccd091554": {
   "c": "Dapatkan analisis ujian berikutnya dalam keadaan siap",
@@ -2147,6 +2683,10 @@
   "c": "<a href=\"index.html\">Beranda</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Panduan guru</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Lembar jawaban gratis</span>",
   "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Öğretmen rehberi</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Ücretsiz optik form</span>"
  },
+ "9cd1e3b3fc472ef4": {
+  "c": "Sebelum memutuskan",
+  "tr": "Karar vermeden önce"
+ },
  "9d396ff65094c932": {
   "c": "Di perangkat apa saja saya bisa memakainya?",
   "tr": "Hangi cihazlarda kullanabilirim?"
@@ -2154,6 +2694,10 @@
  "9dab397f24afb45a": {
   "c": "6. Setelah pemindaian",
   "tr": "6. Okuduktan sonra"
+ },
+ "9de8b2fb2230362f": {
+  "c": "Sampul panduan Netice Kitabe",
+  "tr": "Netice Kitabe kullanma kılavuzunun kapağı"
  },
  "9e12bfb3fbe315d9": {
   "c": "Pindai",
@@ -2171,9 +2715,17 @@
   "c": "Pemindaian gratis. Pro: laporan akhir semester, rapor, buklet A–H, 50 soal AI per bulan. Pro terbuka 14 hari pertama.",
   "tr": "Okuma ücretsiz. Pro: dönem sonu raporu, karneler, A–H kitapçık, ayda 50 yapay zekâ sorusu. İlk 14 gün Pro açık."
  },
+ "9fa582bd3af30a7f": {
+  "c": "Apa bedanya dengan program daring?",
+  "tr": "İnternetteki programlardan farkı ne?"
+ },
  "a02db0434c4690ca": {
   "c": "Alat gratis",
   "tr": "Ücretsiz araçlar"
+ },
+ "a0a6d0247a538c6c": {
+  "c": "Program Windows untuk perpustakaan sekolah, perkumpulan, yayasan, dan lembaga. Data buku dan anggota, peminjaman dan pengembalian, pindai barcode dengan ponsel, peringatan terlambat, inventarisasi, dan statistik. Bekerja tanpa internet.",
+  "tr": "Okul, dernek, vakıf ve kurum kütüphaneleri için Windows programı. Kitap ve üye kaydı, ödünç ve iade, telefonla barkod okutma, gecikme uyarısı, sayım ve istatistik. İnternetsiz çalışır."
  },
  "a0b770e628d0d61f": {
   "c": "Alat lapangan, daftar periksa, dan 56 berita acara (ekspor Word dan PDF).",
@@ -2199,6 +2751,14 @@
   "c": "Tim Netice · 21 Desember 2026 · 5 menit baca",
   "tr": "Netice ekibi · 21 Aralık 2026 · 5 dakikalık okuma"
  },
+ "a1e08079e4398ef6": {
+  "c": "Logo Netice Künye",
+  "tr": "Netice Künye logosu"
+ },
+ "a229ae3c025b7f7b": {
+  "c": "Anda memulihkannya dari cadangan terakhir. Untuk itu, pilih USB atau folder jaringan sebagai folder cadangan kedua di pengaturan.",
+  "tr": "Son yedekten geri yüklersiniz. Bunun için ayarlardan ikinci yedek klasörünü USB bellek ya da ağ klasörü olarak seçin."
+ },
  "a240333836dee875": {
   "c": "<a href=\"#strateji\">Kosongkan atau jawab?</a>",
   "tr": "<a href=\"#strateji\">Boş mu, işaret mi?</a>"
@@ -2223,6 +2783,10 @@
   "c": "Cetak lembar jawaban di kertas A4 biasa dengan printer apa pun, lalu pindai dengan kamera ponsel atau pemindai. Skor, nilai bersih, analisis topik, rapor, dan laporan orang tua langsung siap.",
   "tr": "Optik formu her yazıcıdan normal A4 kâğıda basın, telefonun kamerasıyla ya da tarayıcıdan okutun. Puan, net, konu analizi, karne ve veli raporu anında hazır."
  },
+ "a36a44dbb74d8d40": {
+  "c": "Kebutuhan perpustakaan sepanjang tahun",
+  "tr": "Bir kütüphanenin yıl boyu ihtiyacı"
+ },
  "a37e26d437c478cc": {
   "c": "Netice dari awal sampai akhir, dalam video per bab.",
   "tr": "Netice'yi baştan sona, bölüm bölüm videolarla."
@@ -2231,9 +2795,21 @@
   "c": "Tafsiran",
   "tr": "Yorum"
  },
+ "a4733d378918151d": {
+  "c": "Perpustakaan sekolah, universitas, pemerintah, perusahaan, umum, atau perkumpulan: pilih jenis Anda dan sesuaikan istilahnya.",
+  "tr": "Okul, üniversite, kamu, şirket, halk ya da dernek kütüphanesi: türünüzü seçin, adlandırmaları kendinize göre değiştirin."
+ },
+ "a48443b0eb2b8485": {
+  "c": "Halaman siswa: mencari buku di katalog",
+  "tr": "Öğrenci sayfası: katalogda kitap arama"
+ },
  "a4976f3e3909744b": {
   "c": "Netice, aplikasi pembaca optik gratis: cetak lembar jawaban di A4 biasa, pindai dengan kamera ponsel atau sebagai PDF hasil pindai. Nilai, nilai bersih, analisis butir soal, dan rapor dalam hitungan detik. Tanpa pendaftaran.",
   "tr": "Ücretsiz optik okuyucu uygulaması Netice: optik formu normal A4'e basın, telefon kamerasıyla ya da taranmış PDF ile okutun. Puan, net, madde analizi ve karne saniyeler içinde. Kayıt gerekmez."
+ },
+ "a4e0042aa36f95c2": {
+  "c": "Halaman utama Netice Kitabe: jumlah buku dan anggota, pengembalian terlambat",
+  "tr": "Netice Kitabe ana sayfası: kitap ve üye sayıları, geciken iadeler"
  },
  "a4e62273785aca0c": {
   "c": "1. Indeks kesukaran butir (p)",
@@ -2263,6 +2839,10 @@
   "c": "<a class=\"btn primary\" href=\"sinav.html\">Lihat Netice Sınav</a><a class=\"btn ghost\" href=\"indir.html#sinav\">Unduh</a>",
   "tr": "<a class=\"btn primary\" href=\"sinav.html\">Netice Sınav'ı incele</a><a class=\"btn ghost\" href=\"indir.html#sinav\">İndir</a>"
  },
+ "a82bf7afe39fdd91": {
+  "c": "Koleksi buku, keterlambatan, dan riwayat anggota bisa dicetak atau diekspor ke Excel.",
+  "tr": "Kitap varlığı, gecikenler ve üye geçmişi yazıcıdan ya da Excel olarak çıkar."
+ },
  "a874911e3df330cb": {
   "c": "<b>Ketuk \"Cetak lembar\".</b> Lembar dengan nama setiap siswa tercetak atau empat lembar kuis per halaman; cetak sekaligus beberapa mata pelajaran dan kelas dalam satu PDF.",
   "tr": "<b>\"Form yazdır\"a dokunun.</b> Her öğrenciye adı basılı form ya da bir sayfaya dört quiz formu; birden çok ders ve sınıfı tek PDF'te toplu basın."
@@ -2278,6 +2858,14 @@
  "a8bbc1d6174b7ec6": {
   "c": "Unduh Netice Kolluk di App Store",
   "tr": "Netice Kolluk'u App Store'dan indir"
+ },
+ "a98ac4ac919f13fd": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kitabe%20deneme%20s%C3%BCr%C3%BCm%C3%BC\">Minta versi uji coba</a><a class=\"btn ghost\" href=\"#ekranlar\">Lihat tampilannya</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kitabe%20deneme%20s%C3%BCr%C3%BCm%C3%BC\">Deneme sürümünü isteyin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a>"
+ },
+ "aa135ee1080dd787": {
+  "c": "Memindai barcode dengan ponsel",
+  "tr": "Telefonla barkod okutma"
  },
  "aa32f975c3b20926": {
   "c": "<img alt=\"\" aria-hidden=\"true\" height=\"40\" src=\"img/sinav/kolluk_simge.png\" width=\"40\"><span><b>Netice Kolluk</b><small>Untuk aparat penegak hukum dan personel militer</small></span>",
@@ -2295,9 +2883,17 @@
   "c": "Keluarga Netice · Guru · Pelajar · Penegak hukum",
   "tr": "Netice ailesi · Öğretmen · Öğrenci · Kolluk"
  },
+ "aaba812daa1d4e68": {
+  "c": "Halaman siswa terbuka di browser ponsel, tanpa mengunduh aplikasi. Hanya bekerja di jaringan lembaga Anda dan tidak bisa dibuka dari luar.",
+  "tr": "Öğrenci sayfası telefonun tarayıcısında açılır, uygulama indirilmez. Yalnız kurumunuzun kendi ağında çalışır, dışarıdan açılmaz."
+ },
  "aaf3a7e26d99c75f": {
   "c": "Unduh aplikasi kami",
   "tr": "Uygulamalarımızı indirin"
+ },
+ "abadc58d39c85eb3": {
+  "c": "Kelas mana membaca apa, lihat angkanya",
+  "tr": "Hangi sınıf ne okuyor, rakamla görün"
  },
  "ac0c61e2c5e6ee18": {
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Unduh gratis</a> <a class=\"btn ghost btn-video\" data-video-pencere=\"\" href=\"#video-pencere\">Tonton dalam 30 detik</a>",
@@ -2307,6 +2903,10 @@
   "c": "Lembar yang tak terbaca tidak hilang: Netice menuliskan alasannya (buram, pudar, kotak sudut tidak terlihat…) dan apa yang perlu Anda lakukan. Jika mau, Anda memasukkan jawaban secara manual.",
   "tr": "Okunamayan kâğıt kaybolmaz: Netice nedenini (bulanık, soluk, köşe kareleri görünmüyor…) ve ne yapmanız gerektiğini yazar. İsterseniz cevapları elle girersiniz."
  },
+ "acabd4b8de413dca": {
+  "c": "<span aria-hidden=\"true\" class=\"ku-s-img\"><img alt=\"\" height=\"44\" src=\"img/kurum/kitabe_simge.png\" width=\"44\"><img alt=\"\" height=\"44\" src=\"img/kurum/kunye_simge.png\" width=\"44\"></span><span class=\"ku-s-yazi\"><b>Saya memimpin sekolah atau lembaga</b><span>Netice Kitabe untuk perpustakaan dan Netice Künye untuk data siswa</span></span><span class=\"hub-git\">Untuk lembaga</span>",
+  "tr": "<span aria-hidden=\"true\" class=\"ku-s-img\"><img alt=\"\" height=\"44\" src=\"img/kurum/kitabe_simge.png\" width=\"44\"/><img alt=\"\" height=\"44\" src=\"img/kurum/kunye_simge.png\" width=\"44\"/></span><span class=\"ku-s-yazi\"><b>Okul ya da kurum yöneticisiyim</b><span>Kütüphane programı Netice Kitabe ve öğrenci bilgi sistemi Netice Künye</span></span><span class=\"hub-git\">Kurumlar için</span>"
+ },
  "acc00eba4ceed37c": {
   "c": "Netice Kolluk: Kalkulator tenggat",
   "tr": "Netice Kolluk: Süre hesaplayıcı"
@@ -2315,9 +2915,17 @@
   "c": "Negatif",
   "tr": "Negatif"
  },
+ "acdea3707dd62194": {
+  "c": "Peraturan Perpustakaan Sekolah di Turki mewajibkan peminjaman dilakukan di sistem yang ditentukan Kementerian. Kitabe tidak menggantikannya. Kitabe cocok untuk perkumpulan, yayasan, kursus, perusahaan, dan lembaga pendidikan di luar MEB.",
+  "tr": "Okul Kütüphaneleri Yönetmeliği, ödünç işlemlerinin Bakanlığın belirlediği otomasyon sisteminde yapılmasını ister. Kitabe onun yerine geçmez. Dernek, vakıf, kurs, şirket ve MEB dışındaki eğitim kurumları için uygundur."
+ },
  "ad1e0d1fa7507f03": {
   "c": "<b>Lembar kuis singkat</b>: empat lembar dalam satu A4, hingga 20 soal.",
   "tr": "<b>Kısa quiz formu</b>: bir A4'e dört form, 20 soruya kadar."
+ },
+ "ad249969da27d149": {
+  "c": "Layar ikhtisar Netice Künye dalam bahasa Arab, dari kanan ke kiri",
+  "tr": "Netice Künye'nin sağdan sola Arapça genel bakış ekranı"
  },
  "ad2fa6be52f30a00": {
   "c": "Internet",
@@ -2359,6 +2967,14 @@
   "c": "Kalkulator",
   "tr": "Hesaplayıcı"
  },
+ "b01e4f67e6c47515": {
+  "c": "17 laporan siap pakai",
+  "tr": "17 hazır rapor"
+ },
+ "b0d5c5f2a2be53b8": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kitabe%20deneme%20s%C3%BCr%C3%BCm%C3%BC\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">Tulis lewat WhatsApp</a><a class=\"btn ghost\" href=\"kurumlar.html\">Program lembaga lainnya</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kitabe%20deneme%20s%C3%BCr%C3%BCm%C3%BC\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp'tan yazın</a><a class=\"btn ghost\" href=\"kurumlar.html\">Diğer kurum programları</a>"
+ },
  "b0e367594149e95f": {
   "c": "Apakah Pro satu aplikasi berlaku di aplikasi lain?",
   "tr": "Bir uygulamanın Pro'su diğerlerinde de geçerli mi?"
@@ -2395,6 +3011,14 @@
   "c": "Panduan gratis untuk guru: memindai lembar jawaban dengan ponsel, kalkulator nilai bersih, analisis butir soal (kesukaran, daya beda, KR-20), dan menyiapkan buklet A–B.",
   "tr": "Öğretmenler için ücretsiz rehberler: telefonla optik form okuma, net hesaplama aracı, madde analizi (güçlük, ayırt edicilik, KR-20) ve A–B kitapçık hazırlama."
  },
+ "b39f83fb54d0001f": {
+  "c": "Ambil daftar buku dan anggota dari Excel, dan data program lama dari berkas MARC. Kitabe menampilkannya dulu dan tidak menyimpan tanpa persetujuan Anda.",
+  "tr": "Kitap ve üye listenizi Excel'den, eski programınızın kayıtlarını MARC dosyasından alın. Kitabe önce size gösterir, siz onaylamadan kaydetmez."
+ },
+ "b3e938b56043aac2": {
+  "c": "Apakah pekerjaan akhir tahun jadi lebih mudah?",
+  "tr": "Yıl sonu işleri kolaylaşır mı?"
+ },
  "b46dfdcec94c807d": {
   "c": "<b>Tulis huruf buklet di sampul dan setiap halaman;</b> pastikan lembar jawaban punya kolom buklet.",
   "tr": "<b>Kapakta ve her sayfada kitapçık harfini yazın;</b> optik formda kitapçık alanı olduğundan emin olun."
@@ -2402,6 +3026,10 @@
  "b4ce9a6e602ca1e7": {
   "c": "Panduan praktis dan gratis untuk setiap langkah proses ujian, dari memindai lembar jawaban dengan ponsel hingga menafsirkan analisis butir soal. Semuanya bisa diterapkan tanpa Netice; dengan Netice hanya butuh beberapa menit.",
   "tr": "Optik formu telefonla okumaktan madde analizini yorumlamaya kadar, sınav sürecinin her adımı için pratik ve ücretsiz rehberler. Hepsini Netice'yi kullanmadan da uygulayabilirsiniz; Netice ile dakikalar sürer."
+ },
+ "b4d88d23461cca03": {
+  "c": "Siswa mencari buku dan melihat tanggal kembali dari ponsel di jaringan lembaga.",
+  "tr": "Öğrenci, kurumun ağındaki telefonundan kitap arar ve iade tarihini görür."
  },
  "b51753dc79ea2712": {
   "c": "Bagaimana cara memindai lembar jawaban dengan ponsel?",
@@ -2443,6 +3071,10 @@
   "c": "<b>Bagikan bergantian</b> (A, B, A, B…) dan di awal ujian ingatkan siswa menandai versi bukletnya.",
   "tr": "<b>Dağıtırken sırayla verin</b> (A, B, A, B…) ve öğrencilere kitapçık türünü işaretlemelerini sınav başında hatırlatın."
  },
+ "b74fe6cef124f7db": {
+  "c": "Cadangan otomatis",
+  "tr": "Otomatik yedek"
+ },
  "b7536bbe60f4b989": {
   "c": "Netice Sınav, aplikasi persiapan ujian gratis: penjelasan materi, poin penting, lebih dari 265.000 soal, dan try out berwaktu untuk KPSS, YKS (TYT-AYT), LGS, ALES, DGS, YDS, ÖABT, dan 185 ujian. Tanpa pendaftaran.",
   "tr": "Netice Sınav ücretsiz sınav hazırlık uygulaması: KPSS, YKS (TYT-AYT), LGS, ALES, DGS, YDS, ÖABT ve 185 sınav için konu anlatımı, hap bilgi, 265.000'i aşkın soru ve süreli deneme. Kayıt gerekmez."
@@ -2451,17 +3083,33 @@
   "c": "<a href=\"#ornekler\">Contoh lembar</a>",
   "tr": "<a href=\"#ornekler\">Örnek formlar</a>"
  },
+ "b76a64345f2a64ae": {
+  "c": "Bahasa Turki, Inggris, Prancis, Arab, Azerbaijan, Rusia, Spanyol, Jerman, Indonesia, Portugis, Tionghoa, Hindi, Urdu, Persia, dan Uzbek sudah tersedia. Anda bisa menambah bahasa lain dengan menerjemahkan teks dalam berkas Excel.",
+  "tr": "Türkçe, İngilizce, Fransızca, Arapça, Azerbaycanca, Rusça, İspanyolca, Almanca, Endonezce, Portekizce, Çince, Hintçe, Urduca, Farsça ve Özbekçe hazır gelir. Başka bir dili, Excel dosyasındaki metinleri çevirerek siz ekleyebilirsiniz."
+ },
  "b7e3ab321d425c48": {
   "c": "Netice Kolluk: Pengumuman resmi",
   "tr": "Netice Kolluk: Resmî duyurular"
+ },
+ "b811e0f230a4a253": {
+  "c": "Pindai buku, pilih anggota; tanggal kembali, keterlambatan, dan status rak diperbarui sendiri. Sekolah, yayasan, perkumpulan, pemerintah kota, atau perusahaan: setiap perpustakaan memakainya dengan nama dan logo sendiri.",
+  "tr": "Kitabı okutun, üyeyi seçin; iade tarihi, gecikme ve raf durumu kendiliğinden işlesin. Okul, vakıf, dernek, belediye ya da şirket; her kütüphane kendi adı ve logosuyla kullanır."
  },
  "b81ddffa52187d32": {
   "c": "Peraturan, perpustakaan, alat lapangan, dan soal gratis. Netice Kolluk Pro menghapus iklan, membuka pembahasan langkah demi langkah di setiap soal, dan memperdengarkan peraturan dengan suara studio. Tidak ada paket kepolisian terpisah.",
   "tr": "Mevzuat, kütüphane, saha araçları ve sorular ücretsiz. Netice Kolluk Pro reklamları kaldırır, her soruda çözüm yolunu açar ve mevzuatı stüdyo sesiyle dinletir. Ayrı kolluk paketi yok."
  },
+ "b861f134f81dc9d7": {
+  "c": "Tidak",
+  "tr": "Hayır"
+ },
  "b8a261b35eb61ff4": {
   "c": "Windows dan Mac",
   "tr": "Windows ve Mac"
+ },
+ "b8d7170a0f31346c": {
+  "c": "Anda memilih pola siap pakai yang paling dekat, lalu mengubah ujian dan bobot sesuai aturan Anda.",
+  "tr": "Hazır düzenlerden en yakınını seçer, sınavları ve ağırlıkları kendi yönetmeliğinize göre değiştirirsiniz."
  },
  "b8de4c7d7b7d805b": {
   "c": "Nomor siswa: 6 atau 10 digit; kolom nama lengkap, kelas/rombel, dan nomor identitas.",
@@ -2478,6 +3126,10 @@
  "b941d46628e11225": {
   "c": "Lingkaran besar dan nama siswa untuk SD; dipindai dengan ponsel.",
   "tr": "İlkokul için büyük daireler ve öğrencinin adı; telefonla okunur."
+ },
+ "b97eeb0f52921b44": {
+  "c": "Transkrip, rapor, catatan informasi, daftar tanda tangan, dan berita acara serah terima keluar dari program dengan nama lembaga Anda.",
+  "tr": "Transkript, karne, bilgi notu, imza çizelgesi ve zimmet tutanağı kurumunuzun adıyla programdan çıkar."
  },
  "b9a2b4ffb6bec29f": {
   "c": "<b>Kuncinya tetap sama.</b> Buklet B diacak tetapi kuncinya tidak diperbarui; semua yang mendapat B mendapat nilai rendah.",
@@ -2515,6 +3167,10 @@
   "c": "Tidak ada lembar yang hilang. Netice menyimpan halaman yang tak terbaca beserta gambarnya dan menuliskan alasannya di baris terpisah: buram, pudar, gelap, resolusi rendah, kotak sudut tidak terlihat, atau halaman kosong. Setiap alasan disertai saran \"Apa yang harus dilakukan?\".",
   "tr": "Hiçbir kâğıt kaybolmaz. Netice okuyamadığı sayfayı görüntüsüyle saklar ve nedenini ayrı satırda yazar: bulanık, soluk, karanlık, düşük çözünürlük, köşe kareleri görünmüyor ya da sayfa boş. Her nedenin yanında \"Ne yapmalı?\" önerisi vardır."
  },
+ "bd0c671ac21a4468": {
+  "c": "Di komputer terpasang, terenkripsi",
+  "tr": "Kurulu bilgisayarda, şifreli"
+ },
  "bd3938818b23446c": {
   "c": "5–9 guru diskon 25%, 10–24 guru 35%, 25–49 guru 45%. Untuk 50 guru atau lebih, lisensi lembaga dan panel admin.",
   "tr": "5–9 öğretmen %25, 10–24 öğretmen %35, 25–49 öğretmen %45 indirim. 50 ve üzeri öğretmende kurum lisansı ve yönetici paneli."
@@ -2538,6 +3194,10 @@
  "bdd0e142c49d4810": {
   "c": "Semua yang ada di versi gratis, tanpa iklan",
   "tr": "Ücretsiz sürümdeki her şey, reklamsız"
+ },
+ "be35430eb937eaf2": {
+  "c": "Perlu internet?",
+  "tr": "İnternet gerekir mi?"
  },
  "bec3df2b221837d2": {
   "c": "Tidak. Di YDS dan e-YDS jawaban salah tidak mengurangi jawaban benar; nilai bersih sama dengan jumlah jawaban benar.",
@@ -2571,6 +3231,10 @@
   "c": "Apakah program komputer berbayar?",
   "tr": "Bilgisayar programı ücretli mi?"
  },
+ "c2a5e76086328178": {
+  "c": "Satu program, dua lembaga berbeda. Lembaga dan data hanyalah contoh.",
+  "tr": "Aynı program, iki ayrı kurum. Kurumlar ve kayıtlar örnektir."
+ },
  "c36888486cf033d5": {
   "c": "Bagaimana pembaruan program datang?",
   "tr": "Program güncellemeleri nasıl gelir?"
@@ -2582,6 +3246,14 @@
  "c3fef802f6a22c31": {
   "c": "<a class=\"btn primary\" href=\"masaustu.html\">Lihat program desktop</a>",
   "tr": "<a class=\"btn primary\" href=\"masaustu.html\">Masaüstü programları incele</a>"
+ },
+ "c44d92bd933a8c57": {
+  "c": "Tuliskan jenis lembaga dan jumlah buku atau siswa. Kami tunjukkan dengan data contoh lewat berbagi layar.",
+  "tr": "Kurum türünüzü, kitap ya da öğrenci sayınızı yazın. Ekran paylaşarak örnek kayıtlarla gösterelim."
+ },
+ "c497243a3f765aeb": {
+  "c": "Lembaga",
+  "tr": "Kurumlar"
  },
  "c5237c5e76c64c34": {
   "c": "Di Netice, kesukaran butir (p), daya beda (r), reliabilitas KR-20, galat pengukuran, dan analisis pengecoh sudah siap di laporan setiap ujian yang Anda pindai. Analisis topik dan capaian pembelajaran, peta panas topik, dan saran \"Apa yang harus dilakukan?\" ikut menyertainya. Anda membatalkan soal dengan satu ketukan; semua nilai dihitung ulang.",
@@ -2603,6 +3275,10 @@
   "c": "Gratis diunduh, pemindaian gratis",
   "tr": "Ücretsiz iner, okuma ücretsiz"
  },
+ "c5faf0a4eb92957a": {
+  "c": "Sampul panduan Netice Künye",
+  "tr": "Netice Künye kullanma kılavuzunun kapağı"
+ },
  "c60a3fd1884383cd": {
   "c": "macOS 12 ke atas; sama seperti di ponsel, di komputer.",
   "tr": "macOS 12 ve üzeri; telefondakinin aynısı bilgisayarda."
@@ -2618,6 +3294,10 @@
  "c6624c8713dfeae8": {
   "c": "Menurut kriteria yang umum dipakai, 0,40 ke atas adalah soal sangat baik, 0,30–0,39 baik, 0,20–0,29 perlu diperbaiki, dan di bawah 0,20 harus dibuang atau ditulis ulang. Nilai negatif menunjukkan siswa pandai lebih sering salah menjawab soal itu.",
   "tr": "Yaygın kullanılan ölçüte göre 0,40 ve üstü çok iyi, 0,30–0,39 iyi, 0,20–0,29 düzeltilmesi gereken, 0,20 altı ise atılması ya da baştan yazılması gereken sorudur. Negatif değer, soruyu iyi öğrencilerin daha çok yanlış yaptığını gösterir."
+ },
+ "c66c60d9e166203c": {
+  "c": "<b>Kami mencari lembaga percontohan.</b> Künye belum dijual. Kita coba dulu bersama dengan data contoh. Data siswa sungguhan tidak dimasukkan sebelum persetujuan tertulis lembaga Anda dan pemberitahuan perlindungan data di negara Anda (KVKK di Turki) lengkap.",
+  "tr": "<b>Pilot kurum arıyoruz.</b> Künye henüz satışta değil. Önce örnek kayıtlarla birlikte deneriz. Gerçek öğrenci bilgisi, kurumunuzun yazılı onayı ve ülkenizdeki veri koruma bilgilendirmesi (Türkiye'de KVKK) tamamlanmadan girilmez."
  },
  "c6766367cd16587f": {
   "c": "Aplikasi mana yang cocok untuk saya?",
@@ -2667,6 +3347,10 @@
   "c": "Netice Kolluk: Daftar periksa",
   "tr": "Netice Kolluk: Kontrol listeleri"
  },
+ "ca7fe755a6a51a33": {
+  "c": "<span class=\"f-baslik\">Lembaga</span><a href=\"kurumlar.html\">Untuk lembaga</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Panduan dan pertanyaan</a><a href=\"fiyatlar.html#kurum\">Paket lembaga Netice</a>",
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
+ },
  "cac17ea3c2ccd8d7": {
   "c": "Beranda program komputer Netice: ujian terakhir, kelas, dan pintasan",
   "tr": "Netice bilgisayar programı ana sayfası: son sınavlar, sınıflar ve kısayollar"
@@ -2695,6 +3379,10 @@
   "c": "Buklet dan bank soal",
   "tr": "Kitapçık ve soru bankası"
  },
+ "cbd36feb2393f584": {
+  "c": "Siswa memantau bukunya sendiri dari ponsel",
+  "tr": "Öğrenci kendi kitabını telefonundan takip eder"
+ },
  "cc19728222f9381b": {
   "c": "Penilaian",
   "tr": "Ölçme"
@@ -2702,6 +3390,10 @@
  "cc3307579785a3cd": {
   "c": "Netice Kolluk Akademi: organisasi, kesalahan umum, salah kaprah",
   "tr": "Netice Kolluk Akademi: teşkilatlar, sık hatalar, doğru bilinen yanlışlar"
+ },
+ "cc50ef232e3b118b": {
+  "c": "Setiap petugas hanya melihat bagian yang diizinkan.",
+  "tr": "Her görevli yalnız yetkili olduğu bölümü görür."
  },
  "cd93708085c18865": {
   "c": "Netice Kolluk: Peraturan",
@@ -2743,6 +3435,10 @@
   "c": "60 kuota AI per bulan",
   "tr": "Ayda 60 yapay zekâ hakkı"
  },
+ "cf7ea21137b71d4a": {
+  "c": "Bisakah dipakai di sekolah di bawah Kementerian Pendidikan Turki (MEB)?",
+  "tr": "Türkiye'de MEB'e bağlı okulda kullanabilir miyiz?"
+ },
  "cf91baed6b16eff2": {
   "c": "Rapor, analisis, buklet, dan cetakan ujian.",
   "tr": "Karne, analiz, kitapçık ve sınav çıktıları."
@@ -2758,6 +3454,10 @@
  "d11007ba8130c81e": {
   "c": "Langkah demi langkah di TKP: panduan kejahatan dan kasus, perhitungan tenggat, daftar periksa, berita acara, dan penerjemah.",
   "tr": "Olay yerinde adım adım: suç ve vaka rehberi, süre hesabı, kontrol listesi, tutanak ve tercüman."
+ },
+ "d13aed42ec2aa1a9": {
+  "c": "Pengaturan nilai Netice Künye: pola siap pakai, nilai, dan bobot",
+  "tr": "Netice Künye not sistemi ayarları: hazır düzenler, notlar ve ağırlıkları"
  },
  "d1444e3293fa5f09": {
   "c": "YDS dan YÖKDİL",
@@ -2831,6 +3531,10 @@
   "c": "Persiapan ujian dengan materi, intisari, dan soal berjawaban beralasan.",
   "tr": "Ders anlatımı, hap bilgi ve gerekçeli cevaplı sorularla sınava hazırlık."
  },
+ "d773a5d417d9a2e0": {
+  "c": "Tak perlu lagi mengejar buku terlambat",
+  "tr": "Geciken kitabı siz aramayın"
+ },
  "d7833a790ce3071a": {
   "c": "Unduh Netice Kolluk di Microsoft Store",
   "tr": "Netice Kolluk'u Microsoft Store'dan indir"
@@ -2851,9 +3555,17 @@
   "c": "<span class=\"f-baslik\">Belajar</span><a aria-current=\"page\" href=\"rehber.html\">Panduan guru</a><a href=\"optik-form.html\">Lembar jawaban gratis</a><a href=\"kilavuzlar.html\">Panduan penggunaan</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Layar</a><a href=\"ornek-raporlar.html\">Contoh dokumen</a><a href=\"ozellikler.html\">Fitur Netice</a><a href=\"neden-netice.html\">Mengapa Netice?</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a aria-current=\"page\" href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
  },
+ "d7f12d197109bbdc": {
+  "c": "Pertanyaan dari bagian TI",
+  "tr": "Bilgi işlemin soracağı sorular"
+ },
  "d81f8b2ad3b11858": {
   "c": "<b>Pindai setelah ujian.</b> Pindai berurutan dengan kamera ponsel atau pindai sekaligus PDF hasil pindai di program komputer.",
   "tr": "<b>Sınavdan sonra okutun.</b> Telefonun kamerasıyla seri okuyun ya da taranmış PDF'i bilgisayar programında toplu okutun."
+ },
+ "d823891835ea5d01": {
+  "c": "Komputer lain di jaringan yang sama terhubung lewat browser.",
+  "tr": "Aynı ağdaki diğer bilgisayarlar tarayıcıdan bağlanır."
  },
  "d824a36b8025b568": {
   "c": "Apakah ada lembar yang cocok untuk siswa SD?",
@@ -2883,6 +3595,10 @@
   "c": "Ketiga aplikasi gratis diunduh; masing-masing datang dari toko resmi perangkat untuk ponsel, tablet, dan komputer. Anda tidak perlu membuat akun atau memberikan data kartu.",
   "tr": "Üç uygulama da ücretsiz iner; her biri telefon, tablet ve bilgisayar için o cihazın resmî mağazasından gelir. Hesap açmanız ya da kart bilgisi vermeniz gerekmez."
  },
+ "d9746decc26f0d4f": {
+  "c": "Bekerja tanpa internet, <span class=\"mint\">data tetap pada Anda.</span>",
+  "tr": "İnternetsiz çalışır, <span class=\"mint\">kayıtlar sizde kalır.</span>"
+ },
  "d98a5f43bdf06828": {
   "c": "<a href=\"#nasil\">Pemindaian dalam tiga langkah</a>",
   "tr": "<a href=\"#nasil\">Üç adımda okuma</a>"
@@ -2894,6 +3610,10 @@
  "d9a48e64bd810edd": {
   "c": "<span>Tanpa pendaftaran</span><span>Pemindaian gratis dan tanpa batas</span><span>Berfungsi offline</span><span>Data Anda tetap di perangkat</span>",
   "tr": "<span>Kayıt gerekmez</span><span>Okuma ücretsiz ve sınırsız</span><span>İnternetsiz çalışır</span><span>Verileriniz cihazınızda</span>"
+ },
+ "da6fee1c0a96241e": {
+  "c": "Arab, dari kanan ke kiri",
+  "tr": "Arapça, sağdan sola"
  },
  "da84d66e2596a1a6": {
   "c": "Satu Pro, semua ujian kepolisian termasuk",
@@ -2922,6 +3642,10 @@
  "db9ef72d7cc63819": {
   "c": "Tata bahasa, kosakata, membaca, dan menerjemahkan untuk bahasa Inggris, Jerman, Prancis, Arab, Rusia, dan 18 bahasa lain.",
   "tr": "İngilizce, Almanca, Fransızca, Arapça, Rusça ve 18 dil daha için dil bilgisi, kelime, okuma ve çeviri."
+ },
+ "dc75739c8a9c5fce": {
+  "c": "Bisa. Program tersedia dalam 15 bahasa dan tidak memerlukan internet atau akun khusus Turki. Panduan lengkap berbahasa Turki dan Inggris, panduan singkat dalam 15 bahasa. Sambungan SMS belum diuji dengan akun sungguhan; kita uji bersama selama masa uji coba.",
+  "tr": "Evet. Program 15 dilde açılır; internet ya da Türkiye'ye özel bir hesap gerektirmez. Ayrıntılı kılavuz Türkçe ve İngilizce, kısa kılavuz 15 dildedir. SMS bağlantıları henüz gerçek hesapla denenmedi, deneme sürecinde birlikte sınarız."
  },
  "dc76e1a834514ec5": {
   "c": "Tidak. Kertas A4 putih biasa dan cetak hitam-putih sudah cukup. Siswa menghitamkan lingkaran sepenuhnya dengan pensil atau pulpen gelap.",
@@ -2959,13 +3683,41 @@
   "c": "Bank soal, buklet A sampai H, ekspor Word, dan dari topik ke ujian dengan AI.",
   "tr": "Soru bankası, A'dan H'ye kitapçık, Word çıktısı ve yapay zekâ ile konudan sınava."
  },
+ "de8c059c0b392089": {
+  "c": "Tidak punya pemindai barcode? Gunakan kamera ponsel.",
+  "tr": "Barkod okuyucunuz yoksa telefonunuzun kamerasını kullanın."
+ },
  "df15c38b8b014739": {
   "c": "Aplikasi mana di perangkat apa?",
   "tr": "Hangi uygulama hangi cihazda?"
  },
+ "df37b7a6c6ee2483": {
+  "c": "Lihat sekilas siapa memegang buku apa",
+  "tr": "Hangi kitap kimde, bir bakışta görün"
+ },
+ "df42b47be33d8658": {
+  "c": "Panduan dan pertanyaan umum",
+  "tr": "Kılavuzlar ve sıkça sorulan sorular"
+ },
  "df6d6014d500cc56": {
   "c": "Perpustakaan teks lengkap 266 teks resmi (undang-undang, peraturan, surat edaran presiden), alat lapangan, dan berita acara ada di aplikasi Netice Kolluk.",
   "tr": "266 resmî metnin (kanun, yönetmelik, Cumhurbaşkanlığı genelgesi) tam metin kütüphanesi, saha araçları ve tutanaklar Netice Kolluk uygulamasında."
+ },
+ "df9ed95b2f07cf51": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">Tulis lewat WhatsApp</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp'tan yazın</a>"
+ },
+ "e05d93dff757c9b7": {
+  "c": "Impor daftar Anda",
+  "tr": "Listenizi aktarın"
+ },
+ "e098940c347f347b": {
+  "c": "Seluruh riwayat siswa dalam satu berkas",
+  "tr": "Öğrencinin bütün geçmişi tek dosyada"
+ },
+ "e1355baf8ce5336a": {
+  "c": "Bisakah dipakai di luar Turki?",
+  "tr": "Türkiye dışında kullanabilir miyiz?"
  },
  "e13b92864fc7a9fe": {
   "c": "macOS 12 Monterey ke atas",
@@ -2982,6 +3734,10 @@
  "e1b0e826cc5a1850": {
   "c": "Terikat di meja",
   "tr": "Masaya bağlı"
+ },
+ "e1b165c9d480a66c": {
+  "c": "15 bahasa; bahasa lain bisa ditambahkan",
+  "tr": "15 dil; başka dil eklenebilir"
  },
  "e241da378a4a012a": {
   "c": "15 bahasa, setiap negara",
@@ -3002,6 +3758,10 @@
  "e3927f6a9b9c2dd0": {
   "c": "Microsoft Store dan Mac App Store memasang pembaruan otomatis. Saat versi baru tiba, kartu \"Yang baru\" muncul di beranda program.",
   "tr": "Microsoft Store ve Mac App Store güncellemeleri kendiliğinden kurar. Yeni sürüm geldiğinde programın ana sayfasında \"Yenilikler\" kartı çıkar."
+ },
+ "e3b09470336cd335": {
+  "c": "Coba Kitabe di rak Anda sendiri",
+  "tr": "Kitabe'yi kendi raflarınızda deneyin"
  },
  "e3ec4475fef6e090": {
   "c": "<strong>Langkah kasus</strong><span>Dari TKP hingga pemeriksaan, langkah demi langkah; di setiap langkah ada pasal dasarnya.</span>",
@@ -3027,6 +3787,10 @@
   "c": "Fitur dan harga Netice · pemindai optik untuk guru",
   "tr": "Netice özellikleri ve fiyatları · öğretmenler için optik okuyucu"
  },
+ "e4c144c0bbad0a23": {
+  "c": "Pinjamkan buku pertama di hari yang sama",
+  "tr": "İlk kitabı aynı gün ödünç verin"
+ },
  "e4d510ca1f5e49ce": {
   "c": "Berjalan di ponsel dan tablet Android 7.0 ke atas, iPhone dan iPad iOS 15 ke atas, Windows 10 dan 11, serta Mac macOS 12 ke atas. Masing-masing diunduh dari toko resmi perangkat tersebut.",
   "tr": "Android 7.0 ve üzeri telefon ve tabletlerde, iOS 15 ve üzeri iPhone ve iPad'de, Windows 10 ve 11'de, macOS 12 ve üzeri Mac'lerde çalışır. Her biri o cihazın resmî mağazasından iner."
@@ -3038,6 +3802,10 @@
  "e51ee7c0134df220": {
   "c": "<a href=\"rehber-kitapcik-turleri.html\">Bagaimana menyiapkan buklet A dan B?</a>",
   "tr": "<a href=\"rehber-kitapcik-turleri.html\">A ve B kitapçık nasıl hazırlanır?</a>"
+ },
+ "e5531087de7e2204": {
+  "c": "Bukankah daftar Excel sudah cukup?",
+  "tr": "Excel listesi yetmiyor mu?"
  },
  "e5e0c2cd9a68169b": {
   "c": "Terakhir diperbarui: 21 Desember 2026. Singkatnya: Netice tidak meminta akun, tidak mengirim data siswa ke servernya sendiri, dan semuanya tetap di perangkat Anda.",
@@ -3054,6 +3822,10 @@
  "e68b46e1a66ba508": {
   "c": "<a href=\"rehber-telefonla-optik-okuma.html\">Bagaimana cara memindai lembar jawaban dengan ponsel?</a>",
   "tr": "<a href=\"rehber-telefonla-optik-okuma.html\">Telefonla optik form nasıl okunur?</a>"
+ },
+ "e6c470d33c5d2fae": {
+  "c": "Cadangan dibuat sendiri; salinan kedua bisa ditulis ke USB atau folder jaringan.",
+  "tr": "Yedekler kendiliğinden alınır; ikinci kopya USB belleğe ya da ağ klasörüne yazılabilir."
  },
  "e6cf8ac431ae8ba7": {
   "c": "<span class=\"f-baslik\">Belajar</span><a href=\"rehber.html\">Panduan guru</a><a href=\"optik-form.html\">Lembar jawaban gratis</a><a href=\"kilavuzlar.html\">Panduan penggunaan</a><a aria-current=\"page\" href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Layar</a><a href=\"ornek-raporlar.html\">Contoh dokumen</a><a href=\"ozellikler.html\">Fitur Netice</a><a href=\"neden-netice.html\">Mengapa Netice?</a>",
@@ -3107,6 +3879,10 @@
   "c": "Panduan · Menyiapkan ujian",
   "tr": "Rehber · Sınav hazırlama"
  },
+ "e923aef4792b90db": {
+  "c": "Di layar, kartu, dan dokumen",
+  "tr": "Ekran, kart ve belgelerde"
+ },
  "e931b9e513d66e41": {
   "c": "macOS 12 ke atas; Apple Silicon dan Intel.",
   "tr": "macOS 12 ve üzeri; Apple Silicon ve Intel."
@@ -3118,6 +3894,14 @@
  "e9d43ddc8301b2f7": {
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Unduh gratis</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Bagaimana cara kerjanya?</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Nasıl çalışır?</a>"
+ },
+ "eac6ada247d38935": {
+  "c": "Mari kita lihat bersama mana yang cocok untuk lembaga Anda",
+  "tr": "Kurumunuza hangisi uyar, birlikte bakalım"
+ },
+ "eb152c9840ef8870": {
+  "c": "Pilih negara, kertas A4 atau Letter, dan kalender libur Anda.",
+  "tr": "Ülkenizi, A4 ya da Letter kâğıdı ve tatil takviminizi seçin."
  },
  "eb61a40958815b6a": {
   "c": "<a href=\"netice-kolluk.html\">Netice Kolluk</a> untuk ujian kepolisian, gendarmeri, militer, dan keamanan lainnya; <a href=\"sinav.html#sinavlar\">daftar ujian lengkap</a> untuk IELTS, TOEFL, SAT, dan ujian lain di seluruh dunia.",
@@ -3183,6 +3967,10 @@
   "c": "Benar<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\">",
   "tr": "Doğru<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\"/>"
  },
+ "eff5950f3b9e0236": {
+  "c": "Di negara mana pun, dengan aturan Anda sendiri",
+  "tr": "Hangi ülkede olursanız olun, kendi düzeninizle"
+ },
  "f001a4764d42cd46": {
   "c": "Materi, intisari, lebih dari 265.000 soal, dan try out berwaktu untuk 185 ujian. Topik, soal, dan try out gratis.",
   "tr": "185 sınav için konu anlatımı, hap bilgi, 265.000'i aşkın soru ve süreli deneme. Konular, sorular ve denemeler ücretsiz."
@@ -3190,6 +3978,18 @@
  "f0067647c64f8067": {
   "c": "<a href=\"#hazirlik\">Cetakan yang benar</a>",
   "tr": "<a href=\"#hazirlik\">Doğru baskı</a>"
+ },
+ "f016c20fad4b6c16": {
+  "c": "Pengingat awalnya nonaktif; aktifkan kapan pun Anda mau.",
+  "tr": "Hatırlatma kapalı gelir, istediğinizde açarsınız."
+ },
+ "f029a5400250ac64": {
+  "c": "<a class=\"btn primary\" href=\"kurum-yardim.html#kitabe\">Unduh panduan</a><a class=\"btn ghost\" href=\"kurum-yardim.html#kitabe\">Semua pertanyaan</a>",
+  "tr": "<a class=\"btn primary\" href=\"kurum-yardim.html#kitabe\">Kılavuzu indirin</a><a class=\"btn ghost\" href=\"kurum-yardim.html#kitabe\">Bütün sorular</a>"
+ },
+ "f044f4170de21ab8": {
+  "c": "Label dan kartu",
+  "tr": "Etiket ve kart"
  },
  "f04b97380426560f": {
   "c": "Saat kamu memilih ujian, peta topik, hitungan nilai bersih (termasuk aturan salah menghapus benar), dan hitung mundur hari ujian diatur untuk ujian itu.",
@@ -3231,6 +4031,10 @@
   "c": "<a href=\"#okunamayan\">Lembar tak terbaca</a>",
   "tr": "<a href=\"#okunamayan\">Okunamayan kâğıt</a>"
  },
+ "f3056ccc3fa86546": {
+  "c": "Pada versi uji coba, peringatan \"Windows melindungi PC Anda\" bisa muncul karena berkas pemasangan belum ditandatangani. Unduh berkas hanya dari tautan yang kami kirim.",
+  "tr": "Deneme sürümünde \"Windows bilgisayarınızı korudu\" uyarısı çıkabilir, çünkü kurulum dosyası henüz imzalı değildir. Dosyayı yalnız bizim gönderdiğimiz bağlantıdan indirin."
+ },
  "f31c078f0493aac2": {
   "c": "<a class=\"btn primary\" href=\"#indir\">Unduh gratis</a> <a class=\"btn ghost\" href=\"#kilavuz\">Panduan penggunaan</a> <a class=\"btn ghost\" href=\"#sinavlar\">Ujian apa saja?</a> <a class=\"btn ghost\" href=\"#videolar\">Tonton video</a> <a class=\"btn ghost\" href=\"ekranlar.html?urun=kolluk#kolluk-mevzuat\">Tangkapan layar</a>",
   "tr": "<a class=\"btn primary\" href=\"#indir\">Ücretsiz indir</a> <a class=\"btn ghost\" href=\"#kilavuz\">Kullanım kılavuzu</a> <a class=\"btn ghost\" href=\"#sinavlar\">Hangi sınavlar?</a> <a class=\"btn ghost\" href=\"#videolar\">Videoları izle</a> <a class=\"btn ghost\" href=\"ekranlar.html?urun=kolluk#kolluk-mevzuat\">Ekran görüntüleri</a>"
@@ -3254,6 +4058,10 @@
  "f3d21515a83ec90a": {
   "c": "Alat pembaca optik meja",
   "tr": "Masaüstü optik okuyucu cihaz"
+ },
+ "f3f0b6399c7d23f8": {
+  "c": "Netice Kitabe",
+  "tr": "Netice Kitabe"
  },
  "f465aa2641ddd5db": {
   "c": "<img alt=\"Netice Sınav logosu\" class=\"ikon lg\" height=\"64\" src=\"img/sinav/simge.png\" width=\"64\"><span class=\"eyebrow hub-mavi\">Untuk pelajar dan peserta ujian · Netice Sınav</span>",
@@ -3279,6 +4087,10 @@
   "c": "Membeli alat dan sering kali lisensi perangkat lunak",
   "tr": "Cihaz ve çoğu zaman yazılım lisansı satın alınır"
  },
+ "f62010f2a30aa04f": {
+  "c": "Seperti program milik perpustakaan Anda sendiri",
+  "tr": "Kendi kütüphanenizin programı gibi"
+ },
  "f62eb22846a98d32": {
   "c": "Laporan ujian, rapor, perbandingan rombel, dan lainnya; dalam PDF.",
   "tr": "Sınav raporu, karne, şube karşılaştırması ve daha fazlası; PDF olarak."
@@ -3291,6 +4103,10 @@
   "c": "Pindahkan dengan file cadangan",
   "tr": "Yedek dosyasıyla taşıyın"
  },
+ "f72154af9b8e7bd6": {
+  "c": "Mengapa Netice Künye?",
+  "tr": "Neden Netice Künye?"
+ },
  "f72d66c3bd9ad0ca": {
   "c": "Soal muncul di layar semua orang bersamaan; jawaban benar dan cepat mendapat poin lebih banyak, dan jawaban benar beruntun memberi bonus.",
   "tr": "Sorular herkesin ekranına aynı anda gelir; doğru ve hızlı cevap daha çok puan alır, üst üste doğru seriye ek puan kazandırır."
@@ -3298,6 +4114,10 @@
  "f75053eff56ef6cf": {
   "c": "Aplikasi pembaca optik: ponsel Anda sudah cukup · Netice",
   "tr": "Optik okuyucu uygulaması: telefonunuz yeter · Netice"
+ },
+ "f764e953127aa5dd": {
+  "c": "Email memerlukan akun surat lembaga Anda; SMS memerlukan akun di Netgsm, Twilio, atau layanan serupa.",
+  "tr": "E-posta için kurumunuzun posta hesabı, SMS için Netgsm, Twilio ya da benzeri bir hizmette hesap gerekir."
  },
  "f769836e3ae5cbbf": {
   "c": "<a href=\"#kr20\">KR-20 dan galat pengukuran</a>",
@@ -3327,6 +4147,18 @@
   "c": "<a class=\"btn primary\" href=\"netice-kolluk.html\">Lihat Netice Kolluk</a><a class=\"btn ghost\" href=\"indir.html#kolluk\">Unduh</a>",
   "tr": "<a class=\"btn primary\" href=\"netice-kolluk.html\">Netice Kolluk'u incele</a><a class=\"btn ghost\" href=\"indir.html#kolluk\">İndir</a>"
  },
+ "f88daa8bcd7505a8": {
+  "c": "Nama Anda, logo Anda",
+  "tr": "Adı sizin, logosu sizin"
+ },
+ "f89153feffa00628": {
+  "c": "Kenalkan lembaga Anda",
+  "tr": "Kurumunuzu tanıtın"
+ },
+ "f91cd5d7e4ff7d08": {
+  "c": "Buku yang sedang dipinjam bisa dipesan.",
+  "tr": "Başkasındaki kitap ayırtılabilir."
+ },
  "f93786ffa94bb49b": {
   "c": "Bagaimana menyiapkan buklet A dan B?",
   "tr": "A ve B kitapçık nasıl hazırlanır?"
@@ -3342,6 +4174,10 @@
  "f9d2f59bb27e4656": {
   "c": "Logo Netice",
   "tr": "Netice logosu"
+ },
+ "f9dffd46428cd555": {
+  "c": "Anda mencobanya dulu dengan data contoh. Panduan bergambar dalam bahasa Turki dan Inggris disertakan.",
+  "tr": "Önce örnek kayıtlarla denersiniz. Resimli Türkçe ve İngilizce kılavuz birlikte gelir."
  },
  "fa074d81ce40c9c9": {
   "c": "Memindai lembar jawaban dengan ponsel dalam tiga langkah",
@@ -3359,6 +4195,10 @@
   "c": "Di mana saya bisa mendapatkan lembar jawaban gratis?",
   "tr": "Optik formu nereden ücretsiz alabilirim?"
  },
+ "fb0139bd9308e40d": {
+  "c": "<span class=\"f-baslik\">Lembaga</span><a href=\"kurumlar.html\">Untuk lembaga</a><a aria-current=\"page\" href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Panduan dan pertanyaan</a><a href=\"fiyatlar.html#kurum\">Paket lembaga Netice</a>",
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a aria-current=\"page\" href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
+ },
  "fb1f7b8f1ffd3669": {
   "c": "4. Reliabilitas KR-20 dan galat pengukuran",
   "tr": "4. KR-20 güvenilirlik ve ölçme hatası"
@@ -3375,6 +4215,10 @@
   "c": "Beranda program komputer Netice Sınav",
   "tr": "Netice Sınav bilgisayar programı ana sayfası"
  },
+ "fc73290fa8576d9f": {
+  "c": "Gunakan Dewey, UDC, LC, atau klasifikasi Anda sendiri.",
+  "tr": "Dewey, UDC, LC ya da kendi sınıflamanızı kullanın."
+ },
  "fc902b7079ea0ab5": {
   "c": "ALES dan DGS",
   "tr": "ALES ve DGS"
@@ -3382,6 +4226,10 @@
  "fc91ed57d53b2f5b": {
   "c": "Apakah ketiga aplikasi diunduh terpisah?",
   "tr": "Üç uygulama ayrı mı iner?"
+ },
+ "fc997878093b5ce8": {
+  "c": "Perlukah membeli perangkat baru?",
+  "tr": "Yeni cihaz almamız gerekir mi?"
  },
  "fcf69fe00835495d": {
   "c": "Menyiapkan ujian · 5 mnt",
@@ -3426,6 +4274,10 @@
  "ff6f900b9c62cc9e": {
   "c": "<span><b>Netice Sınav:</b> materi di layar lebar, panel Semua soal selalu terbuka saat try out; jawab dengan ← → dan tombol A–E.</span>",
   "tr": "<span><b>Netice Sınav:</b> konu anlatımı geniş ekranda, denemede Tüm sorular paneli hep açık; ← → ve A–E tuşlarıyla çözüm.</span>"
+ },
+ "ffdba1ec7c63a679": {
+  "c": "Jika Anda mau, siswa hanya melihat nilainya sendiri dengan kodenya. Fitur ini awalnya nonaktif.",
+  "tr": "İsterseniz öğrenci, kendi koduyla yalnız kendi notlarını görür. Bu özellik kapalı gelir."
  },
  "fffb0548e125713d": {
   "c": "Harga berbeda per negara; aplikasi dan toko menampilkan harga negara Anda dalam mata uang Anda.",
