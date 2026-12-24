@@ -1218,3 +1218,24 @@ main.kurum .stack > .hub-git:hover { text-decoration: underline; }
 @media (max-width: 760px) { .ku-nedenler, .ku-neden2 { grid-template-columns: 1fr; } }
 .ku-nedenler .hub-git { color: var(--gold-ink); }
 .ku-dunya { margin-top: clamp(48px, 7vw, 88px); }
+
+/* Kurum programları yardım sayfası: dil seçimi, kılavuzlar, sorular (tool/site/kurum_yardim.py) */
+.yardim .yd-dil[hidden] { display: none; }
+.yd-secim { margin-top: 24px; }
+.yd-secim .chip { min-height: 44px; border: 1px solid transparent; color: inherit; font-family: inherit; cursor: pointer; }
+.yd-secim .chip:hover { border-color: currentColor; }
+.yd-secim .chip[aria-pressed="true"] { background: #16243F; color: #fff; border-color: #F3D27A; }
+.yd-git { margin-top: 20px; }
+.yd-git .btn { gap: 10px; }
+.yardim .band { scroll-margin-top: 80px; }
+.yardim .faq-baslik { margin-top: 48px; font-size: 1.4rem; }
+.yardim .faq p { text-align: start; }
+.yardim .ku-son .yd-dil { text-align: center; }
+.ku-yardim { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.ku-kilavuz a { display: flex; align-items: center; gap: 20px; color: var(--muted); }
+.ku-kilavuz a:hover { text-decoration: none; }
+.ku-kilavuz a:hover b { text-decoration: underline; }
+.ku-kilavuz img { width: 120px; flex: none; }
+.ku-kilavuz b { display: block; color: var(--fg); font-size: 1.2rem; margin-bottom: 4px; }
+.yd-ust .yd-dil { display: grid; gap: 14px; }
+.hub-hero .ku-serit { grid-column: 1 / -1; }

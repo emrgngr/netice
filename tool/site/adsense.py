@@ -15,7 +15,7 @@ KOD = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsby
        + YAYINCI + '" crossorigin="anonymous"></script>')
 
 # Kurum sayfaları (kurumlar için bölüm) reklamsızdır.
-KURUM = {'kurumlar.html', 'kitabe.html'}
+KURUM = {'kurumlar.html', 'kitabe.html', 'kurum-yardim.html'}
 
 
 def main(kok):

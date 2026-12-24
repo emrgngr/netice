@@ -77,7 +77,7 @@ def header(sayfa, indir_href):
 FOOT_GRUP = [
     ('Uygulamalar', [('netice.html', 'Netice'), ('sinav.html', 'Netice Sınav'), ('netice-kolluk.html', 'Netice Kolluk'),
                      ('masaustu.html', 'Masaüstü programlar'), ('indir.html', 'İndirme merkezi'), ('fiyatlar.html', 'Fiyatlar')]),
-    ('Kurumlar', [('kurumlar.html', 'Kurumlar için'), ('kitabe.html', 'Netice Kitabe'), ('kurumlar.html#kunye', 'Netice Künye'), ('fiyatlar.html#kurum', 'Netice kurum paketi')]),
+    ('Kurumlar', [('kurumlar.html', 'Kurumlar için'), ('kitabe.html', 'Netice Kitabe'), ('kurumlar.html#kunye', 'Netice Künye'), ('kurum-yardim.html', 'Kılavuzlar ve sorular'), ('fiyatlar.html#kurum', 'Netice kurum paketi')]),
     ('Öğren', [('rehber.html', 'Öğretmen rehberi'), ('optik-form.html', 'Ücretsiz optik form'), ('kilavuzlar.html', 'Kullanım kılavuzları'), ('akademi.html', 'Netice Akademi'), ('ekranlar.html', 'Ekranlar'),
                ('ornek-raporlar.html', 'Örnek belgeler'), ('ozellikler.html', 'Netice özellikleri'), ('neden-netice.html', 'Neden Netice?')]),
     ('Destek', [('indir.html#sss', 'Sık sorulan sorular'), ('sonuc.html', 'Sonuçlarım'), ('yorumlar.html', 'Kullanıcı yorumları'),
@@ -117,7 +117,7 @@ CUBUK = ('<div class="indir-cubuk" hidden><img class="ic-simge" src="img/simge.p
          '<div class="ic-yazi"><b class="ic-uyg">Netice uygulamaları</b><span>Ücretsiz · Kayıt gerekmez</span></div>'
          '<a class="btn primary ic-dugme" href="indir.html">Ücretsiz indir</a></div>')
 # Kurum sayfalarında uygulama indirme çubuğu gösterilmez.
-KURUM = {'kurumlar.html', 'kitabe.html'}
+KURUM = {'kurumlar.html', 'kitabe.html', 'kurum-yardim.html'}
 ERKEN = "<script>(function(){var d=document.documentElement;if(innerWidth<=1060)d.classList.add('nav-cekmece')})()</script>"
 for p in sorted(KOK.glob('*.html')):
     s = p.read_text(encoding='utf-8')

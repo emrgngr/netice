@@ -565,3 +565,27 @@
     } else yeniden();
   });
 })();
+
+/* Kurum programları yardım sayfası: kılavuz ve soruların dili. Açılışta sayfanın dili (yoksa İngilizce),
+   ?dil=xx ile doğrudan bağlantı verilebilir. */
+(function () {
+  var dugmeler = document.querySelectorAll('[data-yd-sec]');
+  if (!dugmeler.length) return;
+  function sec(dil) {
+    dugmeler.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-yd-sec') === dil)); });
+    document.querySelectorAll('[data-yd]').forEach(function (el) { el.hidden = el.getAttribute('data-yd') !== dil; });
+  }
+  function var_mi(dil) { return !!dil && !!document.querySelector('[data-yd-sec="' + dil.replace(/[^a-z]/g, '') + '"]'); }
+  var istenen = new URLSearchParams(location.search).get('dil');
+  var sayfa = document.documentElement.lang || 'tr';
+  sec(var_mi(istenen) ? istenen : var_mi(sayfa) ? sayfa : 'en');
+  dugmeler.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var dil = b.getAttribute('data-yd-sec');
+      sec(dil);
+      try { history.replaceState(null, '', location.pathname + '?dil=' + dil + location.hash); } catch (x) { /* dosyadan açıldı */ }
+    });
+  });
+  // Dil seçilince yükseklik değişir; bağlantıyla gelinen bölüme yeniden kaydır.
+  if (location.hash) { var h = document.getElementById(location.hash.slice(1)); if (h) setTimeout(function () { h.scrollIntoView(); }, 60); }
+})();
