@@ -27,3 +27,23 @@ jobs:
               print('DURUM', '$B', v['attributes']['platform'], v['attributes']['versionString'], v['attributes'].get('appStoreState'), v['attributes'].get('createdDate'))
           "
           done
+      - env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          pip3 install --quiet google-auth requests
+          python3 - <<'PY'
+          import json, os
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import AuthorizedSession
+          c = service_account.Credentials.from_service_account_info(json.loads(os.environ['PLAY_SERVICE_ACCOUNT_JSON']), scopes=['https://www.googleapis.com/auth/androidpublisher'])
+          s = AuthorizedSession(c)
+          A = 'https://androidpublisher.googleapis.com/androidpublisher/v3/applications'
+          for p in ['com.netice.sinav', 'com.netice.kolluk', 'com.netice.netice']:
+              r = s.post(f'{A}/{p}/edits')
+              if r.status_code >= 300:
+                  print('PLAY', p, 'erisim yok', r.status_code); continue
+              e = r.json()['id']
+              for t in s.get(f'{A}/{p}/edits/{e}/tracks').json().get('tracks', []):
+                  print('PLAY', p, t['track'], [(x.get('name'), x.get('status')) for x in t.get('releases', [])])
+              s.delete(f'{A}/{p}/edits/{e}')
+          PY
