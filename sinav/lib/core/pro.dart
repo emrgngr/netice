@@ -21,6 +21,7 @@ import 'package:path_provider/path_provider.dart';
 
 import '../l10n/l10n.dart';
 import 'flavor.dart';
+import 'ms_store.dart';
 import 'pdf_kota.dart';
 import 'studio_voice.dart';
 
@@ -106,9 +107,13 @@ class SinavPro extends ChangeNotifier {
   /// Sürüm dosyasındaki uzaktan satış anahtarı (UpdateService doldurur).
   bool remoteSales = false;
 
-  /// Bu platformda uygulama içi satın alma var mı (Windows'ta Store köprüsü sonra).
+  /// Windows'ta program Microsoft Store'dan (MSIX) kurulduysa true; satış
+  /// Store eklentileriyle yapılır (windows/msstore köprüsü).
+  static bool _msStore = false;
+
+  /// Bu platformda uygulama içi satın alma var mı.
   static bool get platformSupported =>
-      !kIsWeb && (Platform.isAndroid || Platform.isIOS || Platform.isMacOS);
+      !kIsWeb && (Platform.isAndroid || Platform.isIOS || Platform.isMacOS || (Platform.isWindows && _msStore));
 
   /// Satın alma düğmeleri gösterilsin mi?
   bool get salesOpen => (salesBuildFlag || remoteSales || _debugSales == true) && (platformSupported || _debugSales == true);
@@ -153,7 +158,14 @@ class SinavPro extends ChangeNotifier {
   /// Mağazadan okunan fiyatlar (ürün kimliği → ürün).
   final products = <String, ProductDetails>{};
 
-  String priceOf(ProPlan p) => products[p.productId]?.price ?? p.fallbackPrice;
+  /// Microsoft Store eklentileri (ürün kimliği → eklenti).
+  final msProducts = <String, MsProduct>{};
+
+  String priceOf(ProPlan p) {
+    final ms = msProducts[p.productId]?.price ?? '';
+    if (ms.isNotEmpty) return ms;
+    return products[p.productId]?.price ?? p.fallbackPrice;
+  }
 
   /// Son satın alma hatası/bilgisi (ekranda kısa not olarak).
   String? message;
@@ -203,6 +215,11 @@ class SinavPro extends ChangeNotifier {
     _started = true;
     await _load();
     notifyListeners();
+    if (!kIsWeb && Platform.isWindows) {
+      _msStore = await MsStore.packaged();
+      if (_msStore) await _msRefresh(loadProducts: true);
+      return;
+    }
     if (!platformSupported) return;
     try {
       final iap = InAppPurchase.instance;
@@ -250,8 +267,69 @@ class SinavPro extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Microsoft Store: eklentileri ve bu kullanıcının lisanslarını okur.
+  Future<void> _msRefresh({bool loadProducts = false}) async {
+    try {
+      if (loadProducts) {
+        for (final p in await MsStore.products().timeout(const Duration(seconds: 12))) {
+          if (ProPlan.byProduct(p.token) != null) msProducts[p.token] = p;
+        }
+      }
+      final list = await MsStore.licenses().timeout(const Duration(seconds: 12));
+      ProPlan? best;
+      for (final l in list) {
+        final p = ProPlan.byProduct(l.token);
+        if (p == null || !l.active) continue;
+        if (l.expires != null && l.expires!.isBefore(DateTime.now())) continue;
+        if (best == null || p.index > best.index) best = p;
+      }
+      if (best != null) {
+        _plan = best;
+        _verifiedAt = DateTime.now();
+        since ??= _verifiedAt;
+        await _save();
+      }
+    } catch (_) {
+      // Store'a ulaşılamadı: kayıtlı durum kullanılır.
+    }
+    notifyListeners();
+  }
+
+  Future<void> _msBuy(ProPlan p) async {
+    final d = msProducts[p.productId];
+    if (d == null || d.storeId.isEmpty) {
+      message = tr('Mağaza şu an ulaşılamıyor. İnternet bağlantını kontrol edip tekrar dene.');
+      notifyListeners();
+      return;
+    }
+    busy = true;
+    message = null;
+    notifyListeners();
+    String r;
+    try {
+      r = await MsStore.purchase(d.storeId);
+    } catch (_) {
+      r = 'Error';
+    }
+    if (r == 'Succeeded' || r == 'AlreadyPurchased') {
+      final before = plan;
+      await _msRefresh();
+      if (plan != null) {
+        if (r == 'Succeeded' || before == null) welcomePending = true;
+        message = tr('Pro açıldı. Teşekkürler!');
+      }
+    } else if (r == 'NotPurchased') {
+      message = null;
+    } else {
+      message = tr('Satın alma tamamlanamadı. Biraz sonra tekrar dene.');
+    }
+    busy = false;
+    notifyListeners();
+  }
+
   Future<void> buy(ProPlan p) async {
     if (!salesOpen) return;
+    if (_msStore) return _msBuy(p);
     final d = products[p.productId];
     if (d == null) {
       message = tr('Mağaza şu an ulaşılamıyor. İnternet bağlantını kontrol edip tekrar dene.');
@@ -274,6 +352,12 @@ class SinavPro extends ChangeNotifier {
     if (!platformSupported) return;
     message = tr('Satın alımların aranıyor…');
     notifyListeners();
+    if (_msStore) {
+      await _msRefresh(loadProducts: msProducts.isEmpty);
+      message = null;
+      notifyListeners();
+      return;
+    }
     try {
       await InAppPurchase.instance.restorePurchases();
     } catch (_) {
@@ -283,9 +367,13 @@ class SinavPro extends ChangeNotifier {
   }
 
   /// Aboneliği yönetme sayfası (iptal, plan değiştirme).
-  String get manageUrl => !kIsWeb && Platform.isAndroid
-      ? 'https://play.google.com/store/account/subscriptions?package=com.netice.sinav'
-      : 'https://apps.apple.com/account/subscriptions';
+  String get manageUrl => kIsWeb
+      ? 'https://apps.apple.com/account/subscriptions'
+      : Platform.isAndroid
+          ? 'https://play.google.com/store/account/subscriptions?package=${AppFlavor.storeId}'
+          : Platform.isWindows
+              ? 'https://account.microsoft.com/services'
+              : 'https://apps.apple.com/account/subscriptions';
 
   @override
   void dispose() {
