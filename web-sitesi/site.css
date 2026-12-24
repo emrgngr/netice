@@ -1199,3 +1199,4 @@ main.kurum .stack > .hub-git:hover { text-decoration: underline; }
 .ku-neden dd { margin: 6px 0 0; color: var(--muted); }
 @media (max-width: 760px) { .ku-nedenler, .ku-neden2 { grid-template-columns: 1fr; } }
 .ku-nedenler .hub-git { color: var(--gold-ink); }
+.ku-dunya { margin-top: clamp(48px, 7vw, 88px); }
