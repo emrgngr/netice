@@ -3,6 +3,7 @@
 
 const Map<String, Map<String, String>> translations = {
   'en': {
+    'Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net.': 'Refreshed screens: results come first, with clearer icons and illustrations.',
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Made with Netice. Try it yourself: {0}',
     '\nÇalışması gereken konular: {0}': '\nTopics to study: {0}',
     '  sınıf %{0}': '  class {0}%',
@@ -5733,6 +5734,7 @@ const Map<String, Map<String, String>> translations = {
     '≈ {0} sayfa': '≈ {0} pages',
   },
   'az': {
+    'Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net.': 'Ekranlar yeniləndi: nəticələr əvvəldə, ikonlar və təsvirlər daha aydın.',
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Netice ilə hazırlanıb. Siz də sınayın: {0}',
     '\nÇalışması gereken konular: {0}': '\nÇalışmalı olduğu mövzular: {0}',
     '  sınıf %{0}': '  sinif %{0}',
@@ -11463,6 +11465,7 @@ const Map<String, Map<String, String>> translations = {
     '≈ {0} sayfa': '≈ {0} səhifə',
   },
   'de': {
+    'Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net.': 'Überarbeitete Bildschirme: Ergebnisse zuerst, klarere Symbole und Illustrationen.',
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Erstellt mit Netice. Probieren Sie es aus: {0}',
     '\nÇalışması gereken konular: {0}': '\nThemen zum Üben: {0}',
     '  sınıf %{0}': '  Klasse {0} %',
@@ -17193,6 +17196,7 @@ const Map<String, Map<String, String>> translations = {
     '≈ {0} sayfa': '≈ {0} Seiten',
   },
   'ar': {
+    'Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net.': 'شاشات محدثة: النتائج أولا، مع رموز ورسوم أوضح.',
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— أعد باستخدام Netice. جربه أنت أيضا: {0}',
     '\nÇalışması gereken konular: {0}': '\nالموضوعات التي تحتاج إلى مراجعة: {0}',
     '  sınıf %{0}': '  الصف {0}%',
@@ -22923,6 +22927,7 @@ const Map<String, Map<String, String>> translations = {
     '≈ {0} sayfa': '≈ {0} صفحة',
   },
   'es': {
+    'Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net.': 'Pantallas renovadas: primero los resultados, con iconos e ilustraciones más nítidos.',
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Hecho con Netice. Pruébalo tú también: {0}',
     '\nÇalışması gereken konular: {0}': '\nTemas que debe repasar: {0}',
     '  sınıf %{0}': '  clase {0} %',
@@ -28653,6 +28658,7 @@ const Map<String, Map<String, String>> translations = {
     '≈ {0} sayfa': '≈ {0} páginas',
   },
   'ru': {
+    'Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net.': 'Обновлённые экраны: сначала результаты, более чёткие значки и иллюстрации.',
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Сделано в Netice. Попробуйте и вы: {0}',
     '\nÇalışması gereken konular: {0}': '\nТемы для повторения: {0}',
     '  sınıf %{0}': '  класс {0}%',
@@ -34383,6 +34389,7 @@ const Map<String, Map<String, String>> translations = {
     '≈ {0} sayfa': '≈ {0} стр.',
   },
   'it': {
+    'Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net.': 'Schermate rinnovate: prima i risultati, icone e illustrazioni più nitide.',
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Creato con Netice. Provalo anche tu: {0}',
     '\nÇalışması gereken konular: {0}': '\nArgomenti da ripassare: {0}',
     '  sınıf %{0}': '  classe {0}%',
@@ -40113,6 +40120,7 @@ const Map<String, Map<String, String>> translations = {
     '≈ {0} sayfa': '≈ {0} pagine',
   },
   'fr': {
+    'Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net.': 'Écrans repensés : les résultats d\'abord, des icônes et illustrations plus nettes.',
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Réalisé avec Netice. Essayez-le vous aussi : {0}',
     '\nÇalışması gereken konular: {0}': '\nThèmes à revoir : {0}',
     '  sınıf %{0}': '  classe {0} %',
@@ -45843,6 +45851,7 @@ const Map<String, Map<String, String>> translations = {
     '≈ {0} sayfa': '≈ {0} pages',
   },
   'zh': {
+    'Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net.': '界面焕新：结果优先显示，图标和插图更清晰。',
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— 由 Netice 制作。您也来试试：{0}',
     '\nÇalışması gereken konular: {0}': '\n需要复习的知识点：{0}',
     '  sınıf %{0}': '  班级 {0}%',
@@ -51573,6 +51582,7 @@ const Map<String, Map<String, String>> translations = {
     '≈ {0} sayfa': '≈ {0} 页',
   },
   'ja': {
+    'Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net.': '画面を刷新：結果を先に表示し、アイコンとイラストがより鮮明に。',
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Netice で作成しました。ぜひお試しください：{0}',
     '\nÇalışması gereken konular: {0}': '\n復習が必要な単元：{0}',
     '  sınıf %{0}': '  クラス {0}%',
@@ -57303,6 +57313,7 @@ const Map<String, Map<String, String>> translations = {
     '≈ {0} sayfa': '≈ {0} ページ',
   },
   'pt': {
+    'Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net.': 'Telas renovadas: resultados primeiro, ícones e ilustrações mais nítidos.',
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Feito com o Netice. Experimente você também: {0}',
     '\nÇalışması gereken konular: {0}': '\nConteúdos para revisar: {0}',
     '  sınıf %{0}': '  turma {0}%',
@@ -63033,6 +63044,7 @@ const Map<String, Map<String, String>> translations = {
     '≈ {0} sayfa': '≈ {0} páginas',
   },
   'hi': {
+    'Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net.': 'नई स्क्रीनें: परिणाम पहले, साफ़ आइकन और चित्र।',
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Netice से बनाया गया। आप भी आज़माएँ: {0}',
     '\nÇalışması gereken konular: {0}': '\nदोहराने के विषय: {0}',
     '  sınıf %{0}': '  कक्षा {0}%',
@@ -68763,6 +68775,7 @@ const Map<String, Map<String, String>> translations = {
     '≈ {0} sayfa': '≈ {0} पृष्ठ',
   },
   'id': {
+    'Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net.': 'Tampilan diperbarui: hasil ditampilkan lebih dulu, ikon dan ilustrasi lebih jelas.',
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Dibuat dengan Netice. Coba sendiri: {0}',
     '\nÇalışması gereken konular: {0}': '\nMateri yang perlu diulang: {0}',
     '  sınıf %{0}': '  kelas {0}%',
@@ -74493,6 +74506,7 @@ const Map<String, Map<String, String>> translations = {
     '≈ {0} sayfa': '≈ {0} halaman',
   },
   'ko': {
+    'Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net.': '화면 개선: 결과를 먼저 보여 주고 아이콘과 그림이 더 선명해졌습니다.',
     '\n\n— Netice ile hazırlandı. Siz de deneyin: {0}': '\n\n— Netice로 만들었습니다. 직접 사용해 보세요: {0}',
     '\nÇalışması gereken konular: {0}': '\n복습해야 할 단원: {0}',
     '  sınıf %{0}': '  반 {0}%',
