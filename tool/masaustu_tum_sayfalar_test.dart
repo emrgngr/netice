@@ -123,6 +123,7 @@ void main() {
         return ExamScreen(examId: exam.id);
       }, 0),
       'analiz': (() => ExamScreen(examId: exam.id), 1),
+      'analiz_belgeler': (() => ExamScreen(examId: exam.id), 1),
       'kontrol': (() => ExamScreen(examId: exam.id), 2),
       'sinav_ayarlari': (() => ExamSettingsScreen(examId: exam.id), 0),
       'yeni_sinav': (() => const NewExamScreen(), 0),
@@ -226,6 +227,10 @@ void main() {
                 final tabs = find.byType(Tab);
                 await tester.tap(tabs.at(tab));
                 await tester.pumpAndSettle();
+                if (key == 'analiz_belgeler') {
+                  await tester.tap(find.byIcon(Icons.apps_rounded).last);
+                  await tester.pumpAndSettle();
+                }
               }
               if (scroll > 0) {
                 ScrollableState? best;

@@ -79,7 +79,7 @@ class _KollukTercumanScreenState extends State<KollukTercumanScreen> {
             SCard(
               gradient: heroGradient(c),
               art: 'kolluk',
-              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              child: HeroArtRow(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(tr('Dil engeli sahada sorun olmasın'),
                     style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 20)),
                 const SizedBox(height: 6),
@@ -88,7 +88,7 @@ class _KollukTercumanScreenState extends State<KollukTercumanScreen> {
                       [tercumanCumleleri.length, tercumanDilleri.length]),
                   style: TextStyle(color: Colors.white.withValues(alpha: .9), height: 1.4),
                 ),
-              ]),
+              ])),
             ),
             const SizedBox(height: 12),
             _dilSecici(c),

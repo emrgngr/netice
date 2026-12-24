@@ -13,6 +13,8 @@ import '../core/solve.dart';
 import '../core/time_alerts.dart';
 import 'time_alert_screen.dart';
 import 'solve_screen.dart';
+import 'ders_simge.dart';
+import 'konfeti.dart';
 import 'community_screens.dart';
 import 'dayanak_ui.dart';
 import 'question_nav.dart';
@@ -643,42 +645,48 @@ class ResultScreen extends StatelessWidget {
     final p = ProgressScope.of(context);
     final r = result;
     final target = p.targets[r.examId];
+    final hedefli = target != null && r.full;
+    // Kupa ve konfeti: hedef yakalandıysa, hedef yoksa %70 ve üstünde.
+    final basari = hedefli ? r.percent >= target : r.percent >= 70;
     final penalty = wrongPenalty(r.examId);
     return Scaffold(
       appBar: AppBar(title: FitText(tr('Sonuç'), maxLines: 2)),
       body: PageBody(children: [
         SCard(
           gradient: heroGradient(c),
-          art: 'trophy',
+          art: basari ? 'trophy' : 'results',
           radius: 26,
-          padding: const EdgeInsets.all(20),
-          child: Row(children: [
-            Ring(
-              value: r.percent / 100,
-              size: 116,
-              stroke: 11,
-              color: c.acc2,
-              child: Column(mainAxisSize: MainAxisSize.min, children: [
-                Text(fmtNet(r.net), style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w800, color: Colors.white)),
-                Text('net', style: TextStyle(color: Colors.white.withValues(alpha: .75), fontWeight: FontWeight.w600)),
-              ]),
+          padding: EdgeInsets.zero,
+          child: Konfeti(
+            active: basari,
+            child: Padding(
+              padding: const EdgeInsets.all(20),
+              child: HeroArtRow(
+                size: 124,
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  if (hedefli) ...[
+                    Text(r.percent >= target ? tr('Hedefini yakaladın 🎯') : tr('Hedefe {0} puan', [(target - r.percent).round()]),
+                        style: TextStyle(color: c.acc2, fontWeight: FontWeight.w800)),
+                    const SizedBox(height: 2),
+                  ],
+                  FittedBox(
+                    fit: BoxFit.scaleDown,
+                    alignment: AlignmentDirectional.centerStart,
+                    child: Text.rich(TextSpan(children: [
+                      TextSpan(text: fmtNet(r.net), style: const TextStyle(fontSize: 50, fontWeight: FontWeight.w800, letterSpacing: -1.2, height: 1.15)),
+                      const TextSpan(text: ' net', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
+                    ], style: const TextStyle(color: Colors.white))),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(tr('%{0} başarı', [r.percent.round()]), style: const TextStyle(color: Colors.white, fontSize: 17, fontWeight: FontWeight.w800)),
+                  const SizedBox(height: 10),
+                  Text(r.title, style: TextStyle(color: Colors.white.withValues(alpha: .9), fontWeight: FontWeight.w600)),
+                  const SizedBox(height: 2),
+                  Text(tr('Süre {0}', [fmtDuration(r.seconds)]), style: TextStyle(color: Colors.white.withValues(alpha: .8))),
+                ]),
+              ),
             ),
-            const SizedBox(width: 20),
-            Expanded(
-              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(r.title, style: TextStyle(color: Colors.white.withValues(alpha: .8), fontWeight: FontWeight.w700)),
-                const SizedBox(height: 6),
-                Text(tr('%{0} başarı', [r.percent.round()]), style: const TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.w800)),
-                const SizedBox(height: 4),
-                Text(tr('Süre {0}', [fmtDuration(r.seconds)]), style: TextStyle(color: Colors.white.withValues(alpha: .75))),
-                if (target != null && r.full) ...[
-                  const SizedBox(height: 8),
-                  Text(r.percent >= target ? tr('Hedefini yakaladın 🎯') : tr('Hedefe {0} puan', [(target - r.percent).round()]),
-                      style: TextStyle(color: c.acc2, fontWeight: FontWeight.w800)),
-                ],
-              ]),
-            ),
-          ]),
+          ),
         ),
         const SizedBox(height: 14),
         Row(children: [
@@ -687,6 +695,37 @@ class ResultScreen extends StatelessWidget {
           Expanded(child: _Stat(tr('Yanlış'), '${r.wrong}', c.bad)),
           const SizedBox(width: 10),
           Expanded(child: _Stat(tr('Boş'), '${r.empty}', c.mute)),
+        ]),
+        const SizedBox(height: 12),
+        Row(children: [
+          Expanded(
+            flex: 4,
+            child: FilledButton.icon(
+              onPressed: () => ShareCardScreen.open(context, ShareKind.result, result: r),
+              style: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 12)),
+              icon: const Icon(Icons.ios_share_rounded),
+              label: FitText(tr('Paylaş'), maxLines: 1),
+            ),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            flex: 3,
+            child: OutlinedButton.icon(
+              onPressed: () => PdfExport.result(context, r.title, questions, answers),
+              style: OutlinedButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 10)),
+              icon: const Icon(Icons.picture_as_pdf_outlined),
+              label: FitText(tr('PDF'), maxLines: 1),
+            ),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            flex: 3,
+            child: OutlinedButton(
+              onPressed: () => Navigator.of(context).pop(),
+              style: OutlinedButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 10)),
+              child: FitText(tr('Tamam'), maxLines: 1),
+            ),
+          ),
         ]),
         const SizedBox(height: 8),
         Text(penalty == 0 ? tr('Bu sınavda yanlışlar doğruları götürmez.') : tr('{0} yanlış 1 doğruyu götürür.', [penalty]),
@@ -697,34 +736,15 @@ class ResultScreen extends StatelessWidget {
           TileGrid(phone: 2, wide: 4, minTile: 130, children: [
             for (final e in r.bySubject.entries)
               FeatureTile(
-                icon: Icons.auto_graph_rounded,
-                tint: c.em,
+                icon: dersAdiSimge(e.key),
+                tint: dersAdiRenk(e.key) ?? c.em,
+                bar: e.value.fold(0, (a, v) => a + v) == 0 ? 0 : e.value[0] / e.value.fold(0, (a, v) => a + v),
                 title: e.key,
                 trailing: tr('{0} net', [fmtNet(netOf(r.examId, e.value[0], e.value[1]))]),
                 text: '${e.value[0]} D · ${e.value[1]} Y · ${e.value[2]} B',
               ),
           ]),
         ],
-        const SizedBox(height: 14),
-        Row(children: [
-          Expanded(
-            child: OutlinedButton.icon(
-              onPressed: () => ShareCardScreen.open(context, ShareKind.result, result: r),
-              icon: const Icon(Icons.ios_share_rounded),
-              label: Text(tr('Paylaş')),
-            ),
-          ),
-          const SizedBox(width: 10),
-          Expanded(
-            child: OutlinedButton.icon(
-              onPressed: () => PdfExport.result(context, r.title, questions, answers),
-              icon: const Icon(Icons.picture_as_pdf_outlined),
-              label: Text(tr('PDF')),
-            ),
-          ),
-          const SizedBox(width: 10),
-          Expanded(child: FilledButton(onPressed: () => Navigator.of(context).pop(), child: Text(tr('Tamam')))),
-        ]),
         SectionTitle(tr('Çözümler')),
         for (var k = 0; k < questions.length; k++) ...[
           _ReviewTile(index: k, q: questions[k], answer: answers[k]),

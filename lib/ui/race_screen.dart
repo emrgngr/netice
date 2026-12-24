@@ -513,14 +513,18 @@ class _RaceScreenState extends State<RaceScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
-                  tr('Yarışma başlat'),
-                  style: const TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800),
-                ),
-                const SizedBox(height: 2),
-                Text(
-                  tr('Öğrencilerinle ya da arkadaşlarınla; ders notlarından, soru bankandan ya da kitapçıklarından'),
-                  style: const TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.w600),
+                HeroArtRow(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(
+                    tr('Yarışma başlat'),
+                    style: const TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800),
+                  ),
+                  const SizedBox(height: 2),
+                  Text(
+                    tr('Öğrencilerinle ya da arkadaşlarınla; ders notlarından, soru bankandan ya da kitapçıklarından'),
+                    style: const TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.w600),
+                  ),
+                  ]),
                 ),
                 const SizedBox(height: 6),
                 Text(

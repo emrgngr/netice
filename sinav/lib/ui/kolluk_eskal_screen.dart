@@ -95,14 +95,14 @@ class _KollukEskalScreenState extends State<KollukEskalScreen> {
         SCard(
           gradient: heroGradient(c),
           art: 'kolluk',
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          child: HeroArtRow(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(tr('Gördüğünü doğru aktar'), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 20)),
             const SizedBox(height: 6),
             Text(
               tr('Bir şüpheli ve aracı birkaç saniye görünür. Sonra kıyafet, yön, plaka ve ayırt edici izleri sorulur. Telsiz anonsu ve tanık ifadesi için gözlem gücünü geliştirir.'),
               style: TextStyle(color: Colors.white.withValues(alpha: .9), height: 1.4),
             ),
-          ]),
+          ])),
         ),
         const SizedBox(height: 12),
         for (final s in eskalSeviyeler)

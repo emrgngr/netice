@@ -48,10 +48,14 @@ class TestsScreen extends StatelessWidget {
                 radius: 26,
                 padding: const EdgeInsets.all(20),
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(tr('KARMA DENEME'), style: TextStyle(color: Colors.white.withValues(alpha: .75), fontWeight: FontWeight.w800, letterSpacing: 1.2, fontSize: 12.5)),
-                  const SizedBox(height: 8),
-                  Text(tr('{0} soru · {1} dakika', [count, minutes]),
-                      style: const TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.w800)),
+                  HeroArtRow(
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(tr('KARMA DENEME'), style: TextStyle(color: Colors.white.withValues(alpha: .75), fontWeight: FontWeight.w800, letterSpacing: 1.2, fontSize: 12.5)),
+                    const SizedBox(height: 8),
+                    Text(tr('{0} soru · {1} dakika', [count, minutes]),
+                        style: const TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.w800)),
+                    ]),
+                  ),
                   const SizedBox(height: 6),
                   Text(tr('Her seferinde tüm konulardan karışık yeni sorular, gerçek sınavdaki süreyle. Cevaplar sonda görünür, net otomatik hesaplanır.'),
                       style: TextStyle(color: Colors.white.withValues(alpha: .85), height: 1.4)),

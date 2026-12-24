@@ -36,6 +36,12 @@ Future<void> _shot(WidgetTester tester, Widget w, Size size, String name, {Futur
   await tester.pumpWidget(const SizedBox());
   await tester.pumpWidget(RepaintBoundary(key: const ValueKey('shot'), child: w));
   await tester.pump(const Duration(seconds: 1));
+  // Çizimler ilk çekimde de hazır olsun.
+  await tester.runAsync(() async {
+    for (final e in find.byType(Image).evaluate()) {
+      await precacheImage((e.widget as Image).image, e, onError: (_, _) {});
+    }
+  });
   if (then != null) await then();
   await tester.pump(const Duration(seconds: 1));
   final x = tester.takeException();
