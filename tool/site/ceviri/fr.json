@@ -23,6 +23,10 @@
   "c": "Netice Kolluk : Terrain",
   "tr": "Netice Kolluk: Saha"
  },
+ "01afafb65600cfa1": {
+  "c": "Il ne se connecte pas à Internet et les dossiers des élèves sont chiffrés sur l'ordinateur. Si vous voulez que les élèves voient leurs notes sur le site de l'établissement, vous y déposez vous-même le paquet chiffré préparé à cet effet.",
+  "tr": "İnternete bağlanmaz, öğrenci kayıtları bilgisayarda şifreli saklanır. Öğrenciler notlarını kurumun sitesinden görsün isterseniz, bunun için hazırlanan şifreli paketi siteye siz yüklersiniz."
+ },
  "0277b7142df10aea": {
   "c": "La section Netice Kolluk pour les concours de police, de gendarmerie et militaires est incluse.",
   "tr": "Polis, jandarma ve askerî sınavlar için Netice Kolluk bölümü de içinde."
@@ -83,9 +87,17 @@
   "c": "<button aria-pressed=\"true\" data-urun=\"netice\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/simge.png\" width=\"28\"><span>Netice<small>Lecture optique et analyse</small></span></button> <button aria-pressed=\"false\" data-urun=\"sinav\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/sinav/simge.png\" width=\"28\"><span>Netice Sınav<small>Préparation aux examens</small></span></button> <button aria-pressed=\"false\" data-urun=\"kolluk\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/sinav/kolluk_simge.png\" width=\"28\"><span>Netice Kolluk<small>Police, gendarmerie, armée</small></span></button>",
   "tr": "<button aria-pressed=\"true\" data-urun=\"netice\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/simge.png\" width=\"28\"/><span>Netice<small>Optik okuma ve analiz</small></span></button> <button aria-pressed=\"false\" data-urun=\"sinav\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/sinav/simge.png\" width=\"28\"/><span>Netice Sınav<small>Sınava hazırlık</small></span></button> <button aria-pressed=\"false\" data-urun=\"kolluk\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/sinav/kolluk_simge.png\" width=\"28\"/><span>Netice Kolluk<small>Polis, jandarma, askerî</small></span></button>"
  },
+ "052c274b34b422cd": {
+  "c": "Allons-nous encore préparer les documents à la main ?",
+  "tr": "Belgeleri yine elle mi hazırlayacağız?"
+ },
  "05346ece7864f207": {
   "c": "<span>Sans inscription</span><span>Fonctionne hors ligne</span><span>15 langues</span><span>Android, iPhone, iPad, Windows, Mac</span>",
   "tr": "<span>Kayıt gerekmez</span><span>İnternetsiz çalışır</span><span>15 dil</span><span>Android, iPhone, iPad, Windows, Mac</span>"
+ },
+ "053898e87fb33864": {
+  "c": "Les retards figurent dans une seule liste, avec le nombre de jours. Imprimez les avis en lot ou envoyez les rappels par e-mail et SMS.",
+  "tr": "Gecikenler gün sayısıyla tek listede. Uyarı yazılarını toplu yazdırın ya da hatırlatmayı e-posta ve SMS ile gönderin."
  },
  "05eaf0bbb1044d49": {
   "c": "Installation",
@@ -98,6 +110,10 @@
  "06ba62875b8d7448": {
   "c": "Cours, questions et examens blancs gratuits ; Pro 349 TL par an.",
   "tr": "Konular, sorular ve denemeler ücretsiz; Pro yıllık 349 TL."
+ },
+ "06de587ac0fcf418": {
+  "c": "Netice Kitabe au nom d'une fondation fictive, avec son logo et sa couleur verte",
+  "tr": "Netice Kitabe, örnek bir vakfın adı, logosu ve yeşil rengiyle"
  },
  "06e860e97425d229": {
   "c": "Télécharger Netice sur le Mac App Store",
@@ -171,6 +187,10 @@
   "c": "Nombre de questions : 1 à 160 ; nombre de choix : 2 à 5 (de A–B à A–E).",
   "tr": "Soru sayısı: 1–160; şık sayısı: 2–5 (A–B'den A–E'ye)."
  },
+ "0b632742a383b8d7": {
+  "c": "Filtrez par période, classe, catégorie et type de membre.",
+  "tr": "Dönem, sınıf, kategori ve üye türüne göre süzülür."
+ },
  "0b65a1c1864bf668": {
   "c": "Chaque application a un guide d'utilisation en 15 langues et des vidéos chapitre par chapitre ; ils s'ouvrent aussi dans l'application.",
   "tr": "Her uygulamanın 15 dilde kullanım kılavuzu ve bölüm bölüm videoları var; uygulamanın içinden de açılır."
@@ -199,6 +219,14 @@
   "c": "Le nom de l'élève peut-il figurer sur la grille ?",
   "tr": "Formda öğrencinin adı yazılı olabilir mi?"
  },
+ "0c9e421bfcd4947c": {
+  "c": "Pour les établissements",
+  "tr": "Kurumlar için"
+ },
+ "0d74c431f12db50d": {
+  "c": "La bibliothèque publique d'une commune",
+  "tr": "Bir belediyenin halk kitaplığı"
+ },
  "0df7d03b3c127447": {
   "c": "<strong>Listes de contrôle</strong><span>Interpellation, fouille, saisie : ne sautez aucune étape.</span>",
   "tr": "<strong>Kontrol listeleri</strong><span>Yakalama, arama, el koyma: hiçbir adımı atlamayın.</span>"
@@ -206,6 +234,10 @@
  "0e3a21a5610ce0c1": {
   "c": "Les grilles d'exemple montrent à quoi ressemblent les grilles préparées par Netice. Chaque grille Netice porte un code machine propre à votre examen ; créez dans l'application les grilles que vous scannerez pour votre propre examen, afin qu'elles se rangent automatiquement dans le bon examen et sous le bon élève.",
   "tr": "Örnek formlar, Netice'nin hazırladığı formların nasıl göründüğünü gösterir. Her Netice formunda sınavınıza özel bir makine kodu vardır; okutacağınız formları kendi sınavınız için uygulamada oluşturun ki kâğıtlar doğru sınava ve öğrenciye kendiliğinden yerleşsin."
+ },
+ "0e4a0f8afb9ca078": {
+  "c": "Netice Künye",
+  "tr": "Netice Künye"
  },
  "0ea001eee103fcbb": {
   "c": "Podcasts en voix studio",
@@ -251,6 +283,10 @@
   "c": "Netice Sınav calcule le net selon la règle de chaque examen dans les examens blancs KPSS, YKS, LGS et 185 examens, et l'affiche matière par matière. <a href=\"sinav-hazirlik.html\">Préparation gratuite aux examens</a>",
   "tr": "Netice Sınav, KPSS, YKS, LGS ve 185 sınavın denemelerinde neti sınavın kuralıyla hesaplar ve ders ders gösterir. <a href=\"sinav-hazirlik.html\">Ücretsiz sınav hazırlık</a>"
  },
+ "116cc8f866aa2b49": {
+  "c": "Découvrir Netice Kitabe",
+  "tr": "Netice Kitabe'yi inceleyin"
+ },
  "11cc2385f76eb542": {
   "c": "Thèmes de législation et texte intégral de 266 textes officiels",
   "tr": "Mevzuat konuları ve 266 resmî metnin tam metni"
@@ -279,9 +315,21 @@
   "c": "Oui. Si vous importez la liste de classe depuis Excel, e-Okul ou un PDF, chaque grille sort avec le nom et le numéro de l'élève imprimés ; vous pouvez imprimer en lot dans un seul PDF les grilles de plusieurs matières et classes.",
   "tr": "Evet. Sınıf listesini Excel'den, e-Okul listesinden ya da PDF'ten aktarırsanız her öğrencinin formu adı ve numarası basılı çıkar; birden çok ders ve sınıfın formlarını tek PDF'te toplu yazdırabilirsiniz."
  },
+ "13502644315147d5": {
+  "c": "Kitabe est en phase d'essai et n'est pas encore en vente. Vous pouvez utiliser la version d'essai dans votre bibliothèque et nous écrire votre avis. Le prix sera publié ici dès qu'il sera fixé.",
+  "tr": "Kitabe deneme aşamasında ve henüz satışta değil. Deneme sürümünü kütüphanenizde kullanıp görüşünüzü yazabilirsiniz. Fiyat belli olunca burada yayımlanacak."
+ },
+ "14376589e6c40c77": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=K%C3%BCnye%20pilot%20kurum\">Devenir établissement pilote</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=K%C3%BCnye%20pilot%20kurum\">Pilot kurum olun</a>"
+ },
  "14c182fde408313e": {
   "c": "<strong>Guide des infractions et des affaires</strong><span>Points de vigilance sur les lieux et étapes de collecte des preuves, selon l'infraction.</span>",
   "tr": "<strong>Suç ve vaka rehberi</strong><span>Suç türüne göre olay yerinde dikkat edilecekler ve delil toplama adımları.</span>"
+ },
+ "14cf752be80a1ac1": {
+  "c": "Où sont les données ?",
+  "tr": "Kayıtlar nerede?"
  },
  "15a40928d09323ee": {
   "c": "<a class=\"fy-s fy-netice\" href=\"#netice\"><img alt=\"\" height=\"36\" src=\"img/simge.png\" width=\"36\"><span><b>Netice</b><small>Pro 399 TL / an</small></span></a> <a class=\"fy-s fy-sinav\" href=\"#sinav\"><img alt=\"\" height=\"36\" src=\"img/sinav/simge.png\" width=\"36\"><span><b>Netice Sınav</b><small>Pro 349 TL / an</small></span></a> <a class=\"fy-s fy-kolluk\" href=\"#kolluk\"><img alt=\"\" height=\"36\" src=\"img/sinav/kolluk_simge.png\" width=\"36\"><span><b>Netice Kolluk</b><small>Pro 349 TL / an</small></span></a> <a class=\"fy-s fy-kurum\" href=\"#kurum\"><img alt=\"\" height=\"36\" src=\"img/canva/school.webp\" width=\"36\"><span><b>Écoles et institutions</b><small>De 25 % à 45 % de remise</small></span></a>",
@@ -311,6 +359,18 @@
   "c": "<span>Sans inscription</span><span>Lecture gratuite et illimitée</span><span>Fonctionne hors ligne</span><span>14 jours de Pro gratuits</span>",
   "tr": "<span>Kayıt gerekmez</span><span>Okuma ücretsiz ve sınırsız</span><span>İnternetsiz çalışır</span><span>14 gün Pro ücretsiz</span>"
  },
+ "1685c1e7fc475d76": {
+  "c": "Pourquoi un avertissement apparaît-il quand je scanne au téléphone ?",
+  "tr": "Telefonla okutunca neden uyarı çıkıyor?"
+ },
+ "1695a264306a845c": {
+  "c": "Prêts, retours, recherche, inventaire, étiquettes, rapports et statistiques. La lecture de codes-barres au téléphone et la page élève n'utilisent, elles aussi, que le réseau de votre établissement.",
+  "tr": "Ödünç, iade, arama, sayım, etiket, rapor ve istatistik. Telefonla barkod okutma ve öğrenci sayfası da yalnız kurumunuzun kendi ağını kullanır."
+ },
+ "16adf18064516433": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">Demander un entretien</a><a class=\"btn ghost\" href=\"#programlar\">Voir les logiciels</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">Görüşme isteyin</a><a class=\"btn ghost\" href=\"#programlar\">Programları görün</a>"
+ },
  "16c142cbe2df62ab": {
   "c": "Une journée de révision avec Netice Sınav",
   "tr": "Netice Sınav ile bir çalışma günü"
@@ -335,6 +395,10 @@
   "c": "Y a-t-il des questions à discrimination négative ? Vérifiez d'abord le corrigé.",
   "tr": "Negatif ayırt edicilikli soru var mı? Önce cevap anahtarını kontrol edin."
  },
+ "183fd4a1538eb0fa": {
+  "c": "Netice Künye fonctionne en 15 langues",
+  "tr": "Netice Künye 15 dilde çalışır"
+ },
  "184d8bc7a459980c": {
   "c": "<b>En bref</b>La difficulté (p) indique à quel point une question est facile, la discrimination (r) à quel point elle sépare ceux qui savent de ceux qui ne savent pas, et le KR-20 la cohérence de mesure du test dans son ensemble. Revoyez les questions dont la discrimination est inférieure à 0,20 et examinez impérativement celles qui sont négatives.",
   "tr": "<b>Kısaca</b>Güçlük (p) sorunun ne kadar kolay olduğunu, ayırt edicilik (r) sorunun bilenle bilmeyeni ne kadar ayırdığını, KR-20 ise testin bütün olarak ne kadar tutarlı ölçtüğünü gösterir. Ayırt ediciliği 0,20'nin altındaki soruları gözden geçirin, negatif olanları mutlaka inceleyin."
@@ -350,6 +414,10 @@
  "194d91e2d126cd57": {
   "c": "Parties scientifique et littéraire ; bande de questions et panneau Toutes les questions dans les examens blancs chronométrés.",
   "tr": "Sayısal ve sözel bölümler; süreli denemede soru şeridi ve Tüm sorular paneli."
+ },
+ "19572bfed116f033": {
+  "c": "Recherche des informations et de la couverture par ISBN, aperçu en ligne, e-mail et SMS. Vous n'êtes pas obligé de les utiliser.",
+  "tr": "ISBN ile kitap bilgisi ve kapak arama, çevrimiçi ön izleme, e-posta ve SMS. Kullanmak zorunda değilsiniz."
  },
  "196be1c45faf2812": {
   "c": "<span class=\"f-baslik\">Apprendre</span><a href=\"rehber.html\">Guide de l'enseignant</a><a href=\"optik-form.html\">Grille de réponses gratuite</a><a href=\"kilavuzlar.html\">Guides d'utilisation</a><a href=\"akademi.html\">Netice Académie</a><a href=\"ekranlar.html\">Écrans</a><a href=\"ornek-raporlar.html\">Exemples de documents</a><a href=\"ozellikler.html\">Fonctionnalités de Netice</a><a href=\"neden-netice.html\">Pourquoi Netice ?</a>",
@@ -378,6 +446,10 @@
  "1aa33d20b85a5860": {
   "c": "Remplissez les procès-verbaux au clavier, imprimez-les en Word ou PDF.",
   "tr": "Tutanakları klavyeyle doldurun, Word ya da PDF olarak yazdırın."
+ },
+ "1aeff3f18a8cbd83": {
+  "c": "Est-ce difficile à apprendre ?",
+  "tr": "Öğrenmesi zor mu?"
  },
  "1b195768c54ad9e7": {
   "c": "Télécharger Netice Kolluk sur Google Play",
@@ -415,6 +487,10 @@
   "c": "Jusqu'à 160 questions sur une seule grille ; 2 à 5 choix, versions de livret de A à H, numéro d'élève à 6 ou 10 chiffres. TYT, KPSS et l'AYT complet tiennent sur une feuille. Pour les quiz courts, quatre grilles sont imprimées sur un A4.",
   "tr": "Tek formda 160 soruya kadar; 2 ile 5 arası şık, A'dan H'ye kitapçık türü, 6 ya da 10 haneli öğrenci numarası. TYT, KPSS ve tüm AYT tek kâğıda sığar. Kısa quizler için bir A4'e dört form basılır."
  },
+ "1cba2025fdbe1bea": {
+  "c": "Nom sur les rapports, logo sur le livret et la grille de réponses",
+  "tr": "Adı raporlarda, logosu kitapçık ve optik formda"
+ },
  "1cbdde1102a02258": {
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Télécharger gratuitement</a><a class=\"btn ghost\" href=\"ozellikler.html\">Toutes les fonctionnalités</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"ozellikler.html\">Bütün özellikler</a>"
@@ -443,6 +519,10 @@
   "c": "Netice calcule ces chiffres pour vous",
   "tr": "Netice bu sayıları sizin yerinize hesaplar"
  },
+ "1e82ac54d0978a52": {
+  "c": "Prêts par mois, auteurs les plus lus et jours les plus chargés sont déjà prêts.",
+  "tr": "Aylara göre ödünç, en çok okunan yazarlar, yoğun günler hazır gelir."
+ },
  "1e9123f3aebe6231": {
   "c": "Pour vos élèves",
   "tr": "Öğrencileriniz için"
@@ -450,6 +530,18 @@
  "1e9fc0154df45472": {
   "c": "Netice Kolluk est une application distincte ; comme les stores ne partagent pas les abonnements entre applications, son Pro est aussi distinct. Netice Sınav Pro couvre la section Kolluk de Netice Sınav.",
   "tr": "Netice Kolluk ayrı bir uygulamadır; mağazalar aboneliği uygulamalar arasında paylaştırmadığı için Pro'su da ayrıdır. Netice Sınav Pro, Netice Sınav'daki Kolluk bölümünü kapsar."
+ },
+ "1ea9f4d7af904d01": {
+  "c": "Vous fixez la durée et le nombre de prêts ; le retour ne tombe jamais sur les jours fériés et de fermeture que vous avez saisis.",
+  "tr": "Ödünç süresini ve sınırını siz belirlersiniz; iade günü, girdiğiniz tatil ve kapalı günlere denk gelmez."
+ },
+ "1ef9b9471a89fdfd": {
+  "c": "Utilisation en réseau",
+  "tr": "Ağdan kullanım"
+ },
+ "1f75294642159332": {
+  "c": "Identité, présences, notes, discipline et matériel remis sont réunis dans un seul dossier. Vous importez les années passées depuis Excel.",
+  "tr": "Kimlik, yoklama, not, disiplin ve zimmet tek öğrenci dosyasında birleşir. Eski yılların kayıtlarını Excel'den aktarırsınız."
  },
  "1fa6d4680d21fb52": {
   "c": "Pour les enseignants : ne calculez pas le net de la classe à la main",
@@ -470,6 +562,10 @@
  "208a896d6fe78d24": {
   "c": "30 net",
   "tr": "30 net"
+ },
+ "2090859b07012c19": {
+  "c": "Ne saisissez pas le livre, scannez-le",
+  "tr": "Kitabı yazmayın, okutun"
  },
  "20c62c8e05030a77": {
   "c": "Télécharger Netice sur le Microsoft Store",
@@ -523,6 +619,10 @@
   "c": "Trois applications, des tarifs clairs et simples",
   "tr": "Üç uygulama, açık ve sade fiyatlar"
  },
+ "244babddcdaa1e88": {
+  "c": "Qui se connecte ?",
+  "tr": "Kim girer?"
+ },
  "245fcfd6eec0e072": {
   "c": "Sans compte, sans carte bancaire. Pour toute question, écrivez à info@neticeoptik.com ou sur WhatsApp.",
   "tr": "Hesap açmadan, kart bilgisi vermeden. Sorunuz olursa info@neticeoptik.com adresine ya da WhatsApp'tan yazın."
@@ -555,9 +655,21 @@
   "c": "Grille de réponses gratuite : créez, imprimez, scannez avec votre téléphone · Netice",
   "tr": "Ücretsiz optik form: oluşturun, yazdırın, telefonla okutun · Netice"
  },
+ "25a6942e127f0e6a": {
+  "c": "Quelles langues ?",
+  "tr": "Hangi dil?"
+ },
+ "25d1a149c3130073": {
+  "c": "Les autres ordinateurs se connectent par le réseau de l'établissement. Les données restent sur un seul ordinateur et vous choisissez où va la sauvegarde.",
+  "tr": "Diğer bilgisayarlar kurumun kendi ağından bağlanır. Kayıtlar yine tek bilgisayarda durur; yedeği nereye alacağınızı siz seçersiniz."
+ },
  "26422f48888ec1ce": {
   "c": "Lit en lot les PDF du scanner : les feuilles de toute la classe en une fois.",
   "tr": "Tarayıcıdan gelen PDF'leri toplu okur: bütün sınıfın kâğıtları tek seferde."
+ },
+ "264edfed85c7b948": {
+  "c": "Convient-il à notre système de notes ?",
+  "tr": "Bizim not sistemimize uyar mı?"
  },
  "26608c6c536ee6dd": {
   "c": "Demandez aux élèves de <b>noircir entièrement</b> la case sans déborder et de bien effacer l'ancienne marque en cas de changement.",
@@ -571,6 +683,22 @@
   "c": "Oui. Ajoute autant d'examens que tu veux à ta liste Mes examens ; la carte des thèmes, le calcul du net et le compte à rebours sont configurés séparément pour chaque examen.",
   "tr": "Evet. Sınavlarım listesine istediğin kadar sınav ekle; konu haritası, net hesabı ve geri sayım her sınava göre ayrı kurulur."
  },
+ "26cb66f68be8457c": {
+  "c": "Page élève : livre emprunté et date de retour ; données d'exemple",
+  "tr": "Öğrenci sayfası: üzerindeki kitap ve iade tarihi; örnek kayıt"
+ },
+ "26cf465faea6d713": {
+  "c": "Scannez l'ISBN et les informations du livre sont cherchées sur Internet ; une liste d'ISBN permet d'enregistrer plusieurs livres à la fois.",
+  "tr": "ISBN okutunca kitap bilgisi internetten aranır; ISBN listesiyle toplu kayıt da yapılır."
+ },
+ "26e6d14c704f693a": {
+  "c": "Le nom de l'établissement, celui du service, le logo et la couleur sont les vôtres. Cartes de membre, avis et rapports s'impriment aussi à l'en-tête de votre établissement.",
+  "tr": "Kurum adı, birim adı, logo ve renk size ait. Üye kartı, uyarı yazısı ve raporlar da kurumunuzun başlığıyla basılır."
+ },
+ "27836929465d29f2": {
+  "c": "Les données sont chiffrées sur l'ordinateur installé. Le logiciel ne les envoie pas sur Internet ; la page « Où sont les données » montre ce qui se trouve où.",
+  "tr": "Kayıtlar kurulu bilgisayarda şifreli saklanır. Program onları internete göndermez; \"Verilerin yeri\" sayfası neyin nerede durduğunu gösterir."
+ },
  "27a4ca2ac6c0b214": {
   "c": "<span>Windows 10 et 11</span><span>macOS 12 et ultérieur</span><span>Depuis les stores officiels, signés</span><span>Aucun compte requis</span>",
   "tr": "<span>Windows 10 ve 11</span><span>macOS 12 ve üzeri</span><span>Resmî mağazalardan, imzalı</span><span>Hesap gerekmez</span>"
@@ -578,6 +706,10 @@
  "27a63cddd1565592": {
   "c": "Dix onglets : Démarrer, Mon concours, Institutions, Erreurs et idées reçues, Législation, Cours, Fiches essentielles, Banque de questions, Glossaire et Carrière.",
   "tr": "On sekme: Başla, Sınavım, Teşkilatlar, Hatalar ve yanlışlar, Mevzuat, Ders anlatımları, Hap bilgiler, Soru bankası, Sözlük ve Kariyer."
+ },
+ "2800f03ef4621b98": {
+  "c": "Scannez le livre, choisissez le membre, c'est fait. Retards, réservations et manques en rayon sont listés automatiquement.",
+  "tr": "Kitabı okutun, üyeyi seçin, bitti. Gecikenler, ayırtılanlar ve raftaki eksikler kendiliğinden listelenir."
  },
  "2857f394d76177db": {
   "c": "La famille Netice : le lecteur optique Netice pour les enseignants, Netice Sınav pour les élèves, Netice Kolluk pour la police, la gendarmerie et les militaires. Android, iPhone, iPad, Windows et Mac ; sans inscription, vos données restent sur votre appareil.",
@@ -615,6 +747,18 @@
   "c": "Vous êtes ici",
   "tr": "Bulunduğunuz yer"
  },
+ "2b0aefac4fbe0398": {
+  "c": "<span>Windows 10 et 11</span><span>Fonctionne sans Internet</span><span>Données sur l'ordinateur installé</span><span>15 langues</span>",
+  "tr": "<span>Windows 10 ve 11</span><span>İnternetsiz çalışır</span><span>Kayıtlar kurulu bilgisayarda</span><span>15 dil</span>"
+ },
+ "2b2d9573ee643806": {
+  "c": "Saisissez la note une fois, le document est prêt",
+  "tr": "Notu bir kez girin, belgesi hazır olsun"
+ },
+ "2b310fa984fbe373": {
+  "c": "Quels appareils ?",
+  "tr": "Hangi cihaz?"
+ },
  "2badbcb0d970deb2": {
   "c": "Quel est le prix à l'étranger ?",
   "tr": "Yurt dışında fiyat nedir?"
@@ -631,9 +775,17 @@
   "c": "<b>Évitez les ombres.</b> La lumière doit venir du côté ou du dessus, pas de derrière vous ; l'ombre du téléphone ne doit pas tomber sur la feuille.",
   "tr": "<b>Gölge yapmayın.</b> Işık arkanızdan değil, yandan ya da üstten gelsin; telefonun gölgesi kâğıda düşmesin."
  },
+ "2c966cb8457c6b72": {
+  "c": "La bibliothèque reste ouverte même sans Internet",
+  "tr": "İnternet kesilse de kütüphane açık"
+ },
  "2ce078c7234ef6fc": {
   "c": "Législation des forces de l'ordre avec base légale, 266 textes officiels, outils de terrain, procès-verbaux et concours. Gratuit, sans compte.",
   "tr": "Kolluk mevzuatı madde dayanağıyla, 266 resmî metin, saha araçları, tutanaklar ve kolluk sınavları. Ücretsiz iner, hesap istemez."
+ },
+ "2d2cc160908f0574": {
+  "c": "Windows affiche-t-il un avertissement à l'installation ?",
+  "tr": "Kurarken Windows uyarı gösterir mi?"
  },
  "2d2e3d23406e81fd": {
   "c": "Netice Sınav est l'application pour préparer 185 examens en Turquie et dans le monde avec des cours détaillés, des fiches essentielles, plus de 265 000 questions et des examens blancs. Tes erreurs rejoignent automatiquement ta liste de révision ; le compte à rebours et le pack quotidien de 5 minutes te font travailler chaque jour.",
@@ -643,9 +795,17 @@
   "c": "3 fausses annulent 1 juste",
   "tr": "3 yanlış 1 doğruyu götürür"
  },
+ "2dd11521f2ee8ae3": {
+  "c": "Excel note qui a le livre, mais ne vous signale pas le retard. Kitabe calcule la date de retour, isole les retards et montre les réservations. Votre liste Excel n'est pas perdue : elle s'importe.",
+  "tr": "Excel kitabın kimde olduğunu yazar, gecikeni size haber vermez. Kitabe iade gününü hesaplar, gecikenleri ayırır, ayırtılan kitabı gösterir. Mevcut Excel listeniz de boşa gitmez, içeri aktarılır."
+ },
  "2ddecbbcab10ee9c": {
   "c": "Ne commandez pas de grilles chez un imprimeur. Netice prépare en quelques secondes une grille de réponses optique propre à votre examen ; vous l'imprimez sur du A4 ordinaire avec n'importe quelle imprimante et la scannez avec votre téléphone après l'examen. Voyez les exemples ci-dessous.",
   "tr": "Matbaadan optik form sipariş etmeyin. Netice sınavınıza özel optik cevap kâğıdını saniyeler içinde hazırlar; her yazıcıdan normal A4'e basarsınız ve sınavdan sonra telefonla okutursunuz. Aşağıdaki örnekleri inceleyin."
+ },
+ "2de6d31d5b359084": {
+  "c": "<a class=\"hub-kart\" href=\"netice.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/simge.png\" width=\"64\"><span class=\"hub-kim\">Examens</span><b class=\"hub-ad\">Netice</b><span class=\"hub-acik\">Lecture des grilles de réponses, banque de questions, bulletins et analyse de classe</span><span class=\"hub-alt\"><span class=\"hub-d hub-y\">Disponible</span><span class=\"hub-git\">Découvrir</span></span></a> <a class=\"hub-kart\" href=\"kitabe.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"><span class=\"hub-kim\">Bibliothèque</span><b class=\"hub-ad\">Netice Kitabe</b><span class=\"hub-acik\">Livres, membres, prêts et retours, codes-barres et statistiques</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Version d'essai</span><span class=\"hub-git\">Découvrir</span></span></a> <a class=\"hub-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"><span class=\"hub-kim\">Scolarité</span><b class=\"hub-ad\">Netice Künye</b><span class=\"hub-acik\">Dossier de l'élève de l'inscription au diplôme, présences, notes et documents</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Établissement pilote recherché</span><span class=\"hub-git\">Découvrir</span></span></a>",
+  "tr": "<a class=\"hub-kart\" href=\"netice.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/simge.png\" width=\"64\"/><span class=\"hub-kim\">Sınav</span><b class=\"hub-ad\">Netice</b><span class=\"hub-acik\">Optik form okuma, soru bankası, karne ve sınıf analizi</span><span class=\"hub-alt\"><span class=\"hub-d hub-y\">Yayında</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart\" href=\"kitabe.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"/><span class=\"hub-kim\">Kütüphane</span><b class=\"hub-ad\">Netice Kitabe</b><span class=\"hub-acik\">Kitap, üye, ödünç ve iade takibi, barkod ve istatistik</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Deneme sürümü</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"/><span class=\"hub-kim\">Öğrenci işleri</span><b class=\"hub-ad\">Netice Künye</b><span class=\"hub-acik\">Kayıttan mezuniyete öğrenci dosyası, yoklama, not ve belge</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Pilot kurum aranıyor</span><span class=\"hub-git\">İncele</span></span></a>"
  },
  "2e1b40454f6db36e": {
   "c": "Application de lecture optique",
@@ -666,6 +826,10 @@
  "2f983e43d1745918": {
   "c": "Netice Kolluk : Interprète de terrain",
   "tr": "Netice Kolluk: Saha tercümanı"
+ },
+ "3001083cf7e7980f": {
+  "c": "Fonctionne sans Internet",
+  "tr": "İnternetsiz çalışanlar"
  },
  "3077ca2276a501f6": {
   "c": "<a href=\"#secenekler\">Options de la grille</a>",
@@ -711,6 +875,10 @@
   "c": "Grilles préparées par Netice",
   "tr": "Netice'nin hazırladığı formlar"
  },
+ "32d14b326369a121": {
+  "c": "39 rubriques, de l'identité aux présences, des notes à la discipline, du matériel remis au diplôme. Masquez celles que vous n'utilisez pas.",
+  "tr": "Kimlikten yoklamaya, nottan disipline, zimmetten mezuniyete 39 bölüm. Kullanmadıklarınızı gizlersiniz."
+ },
  "32e05590b5850d72": {
   "c": "<a href=\"rehber-net-hesaplama.html\">Comment calcule-t-on le net ? (calculatrice)</a>",
   "tr": "<a href=\"rehber-net-hesaplama.html\">Net nasıl hesaplanır? (hesaplayıcı)</a>"
@@ -739,6 +907,10 @@
   "c": "4. Si une feuille est illisible",
   "tr": "4. Okunamayan kâğıt olursa"
  },
+ "34b31d744e8e1000": {
+  "c": "Sujet",
+  "tr": "Konu"
+ },
  "34d9931c0e7c42f5": {
   "c": "<a href=\"#olustur\">Créer la grille</a>",
   "tr": "<a href=\"#olustur\">Formu oluşturma</a>"
@@ -758,6 +930,14 @@
  "35098b22c19b659e": {
   "c": "Netice Kolluk : Étapes de l'affaire",
   "tr": "Netice Kolluk: Vaka adımları"
+ },
+ "352e86e1e7e04a4b": {
+  "c": "Prêts, retours, inventaire et rapports fonctionnent sans Internet. Seuls la recherche par ISBN, l'aperçu en ligne, l'e-mail et les SMS en ont besoin ; libre à vous de les utiliser ou non.",
+  "tr": "Ödünç, iade, sayım ve raporlar internetsiz çalışır. Yalnız ISBN ile kitap bilgisi arama, çevrimiçi ön izleme, e-posta ve SMS internet ister; kullanıp kullanmamak size kalır."
+ },
+ "35334753587f7559": {
+  "c": "Netice Kitabe · Logiciel de bibliothèque : prêts, codes-barres, statistiques",
+  "tr": "Netice Kitabe · Kütüphane programı: ödünç, barkod, istatistik"
  },
  "35627ec2d9c61903": {
   "c": "<a href=\"index.html\">Accueil</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Guide de l'enseignant</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Versions de livret</span>",
@@ -791,6 +971,10 @@
   "c": "Guide de l'enseignant",
   "tr": "Öğretmen rehberi"
  },
+ "37dd1878beedbe4d": {
+  "c": "<span class=\"f-baslik\">Établissements</span><a href=\"kurumlar.html\">Pour les établissements</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Guides et questions</a><a href=\"fiyatlar.html#kurum\">Offre institution Netice</a>",
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
+ },
  "37e2e532329cdf54": {
   "c": "Installation, applications et Pro",
   "tr": "Kurulum, uygulamalar ve Pro hakkında"
@@ -818,6 +1002,14 @@
  "394dbf7e01493aa5": {
   "c": "Pour les élèves : le net se calcule automatiquement dans les examens blancs",
   "tr": "Öğrenciler için: denemede net kendiliğinden"
+ },
+ "3970563bb5ee5cdb": {
+  "c": "<b>Künye</b><span>Exporte la liste des élèves vers Excel</span>",
+  "tr": "<b>Künye</b><span>Öğrenci listesini Excel'e aktarır</span>"
+ },
+ "39823ee8e83395ac": {
+  "c": "Relevés de notes, bulletins et listes s'impriment à l'en-tête de votre établissement.",
+  "tr": "Transkript, karne ve not dökümü kurumunuzun başlığıyla yazdırılır."
  },
  "39b53dc71b9e80ee": {
   "c": "Achetez Pro dans le logiciel. Le paiement passe par votre identifiant Apple ; il vaut aussi sur iPhone et iPad.",
@@ -883,6 +1075,10 @@
   "c": "<a href=\"#karar\">Liste de contrôle</a>",
   "tr": "<a href=\"#karar\">Kontrol listesi</a>"
  },
+ "3e972d0efa78f15c": {
+  "c": "Les livres, les membres et les prêts restent uniquement sur l'ordinateur où Kitabe est installé. Il n'y a pas de compte cloud et vos données ne nous parviennent pas.",
+  "tr": "Kitap, üye ve ödünç kayıtları yalnız Kitabe'nin kurulu olduğu bilgisayarda durur. Bulut hesabı yoktur, kayıtlarınız bize gelmez."
+ },
  "3eb5c8b2276c45fe": {
   "c": "Télécharger Netice sur l'App Store",
   "tr": "Netice'yi App Store'dan indirin"
@@ -907,9 +1103,21 @@
   "c": "<a href=\"#karsilastirma\">Appareil ou application ?</a>",
   "tr": "<a href=\"#karsilastirma\">Cihaz mı, uygulama mı?</a>"
  },
+ "40037a41a87a931a": {
+  "c": "Netice Kitabe et Netice Künye · Guides et questions fréquentes",
+  "tr": "Netice Kitabe ve Netice Künye · Kılavuzlar ve sıkça sorulan sorular"
+ },
+ "4064cd664d847c3a": {
+  "c": "Tout le monde voit-il tout ?",
+  "tr": "Herkes her şeyi mi görür?"
+ },
  "40a834b72f23f5f1": {
   "c": "Ouvrez l'application Netice Sınav (si elle n'est pas installée, téléchargez-la gratuitement ci-dessous).",
   "tr": "Netice Sınav uygulamasını aç (yüklü değilse aşağıdan ücretsiz indir)."
+ },
+ "413ffe2db5c26e4a": {
+  "c": "Logiciels pour établissements",
+  "tr": "Kurum programları"
  },
  "4187ebe47300ad68": {
   "c": "Télécharger Netice sur Google Play",
@@ -919,9 +1127,29 @@
   "c": "Les mêmes questions sont imprimées dans un ordre différent et avec une disposition de choix différente. Le voisin voit une tout autre question au même numéro ; copier en regardant ne sert à rien. Pour que l'évaluation soit équitable, les questions doivent être les mêmes dans tous les livrets ; seul leur ordre change.",
   "tr": "Aynı sorular, farklı sırada ve farklı şık düzeninde basılır. Yan sıradaki öğrenci aynı numaralı soruda bambaşka bir soru görür; bakarak işaretlemek işe yaramaz. Ölçmenin adil olması için bütün kitapçıklarda soruların aynı olması, yalnız sıralarının değişmesi gerekir."
  },
+ "431a6ee2a7cd858d": {
+  "c": "Scannez le rayon et voyez les livres manquants, mal rangés ou non enregistrés.",
+  "tr": "Rafı okutun; eksik, yanlış raftaki ve kayıtsız kitapları görün."
+ },
+ "43200e564faff290": {
+  "c": "Le logiciel note qui a consulté le dossier, et quand.",
+  "tr": "Dosyaya kimin, ne zaman baktığı kaydedilir."
+ },
  "43633d95c4294e2a": {
   "c": "Télécharger Netice Sınav sur le Microsoft Store",
   "tr": "Netice Sınav'ı Microsoft Store'dan indirin"
+ },
+ "4366ab35c5230ff3": {
+  "c": "Des informations si personnelles sont-elles en sécurité ?",
+  "tr": "Bu kadar özel bilgi güvende mi?"
+ },
+ "439964badb7540df": {
+  "c": "Nom et logo de l'établissement ?",
+  "tr": "Kurum adı ve logosu?"
+ },
+ "43b50c71b60d0f71": {
+  "c": "Scannez, prêtez",
+  "tr": "Okutun, verin"
  },
  "43d1ec84a80e8f13": {
   "c": "Dois-je faire l'analyse d'items à la main ?",
@@ -943,9 +1171,21 @@
   "c": "Netice est-il gratuit ?",
   "tr": "Netice ücretsiz mi?"
  },
+ "44f95ebe3643d53c": {
+  "c": "Le téléphone se connecte directement à votre ordinateur. Le navigateur ne connaît pas cette connexion locale et demande une seule fois votre accord.",
+  "tr": "Telefon doğrudan kendi bilgisayarınıza bağlanır. Tarayıcı bu yerel bağlantıyı tanımadığı için ilk seferde bir kez onay ister."
+ },
  "4596304a69deef20": {
   "c": "<a href=\"#ogretmen\">Pour les enseignants</a>",
   "tr": "<a href=\"#ogretmen\">Öğretmenler için</a>"
+ },
+ "45b13e7101dfada7": {
+  "c": "Imprimez des étiquettes à code-barres et des cartes de membre. Marquez « exclu du prêt » les livres à lire sur place.",
+  "tr": "Barkodlu kitap etiketi ve üye kartı basın. Yalnız kütüphanede okunacak kitabı \"ödünç verilmez\" diye işaretleyin."
+ },
+ "45bce9be9346a495": {
+  "c": "Page de consultation des notes ; la personne affichée est un exemple",
+  "tr": "Öğrencinin not sorgulama sayfası; ekrandaki kişi örnek kayıttır"
  },
  "45f58b9a5bf3fbfc": {
   "c": "Logiciels Windows et Mac",
@@ -955,6 +1195,18 @@
   "c": "Fonctionne-t-il hors ligne ?",
   "tr": "İnternetsiz çalışır mı?"
  },
+ "4608870e48b1e481": {
+  "c": "Écran des statistiques : genres lus par classe",
+  "tr": "İstatistik ekranı: sınıflara göre okunan kitap türleri"
+ },
+ "4619ff739c83cf19": {
+  "c": "Accueil de Netice Kitabe",
+  "tr": "Netice Kitabe ana sayfası"
+ },
+ "4648f3f30f71c06b": {
+  "c": "Personnel autorisé rubrique par rubrique",
+  "tr": "Bölüm bazında yetkili görevliler"
+ },
  "468f48ab42f87d6e": {
   "c": "Netice, Netice Sınav et Netice Kolluk sont gratuits ; les fonctions de base restent toujours gratuites. Pro est facultatif et s'achète dans chaque application via le store officiel. Vos données de carte ne nous parviennent pas.",
   "tr": "Netice, Netice Sınav ve Netice Kolluk ücretsiz iner; temel özellikler hep ücretsizdir. Pro isteğe bağlıdır, her uygulamanın içinden resmî mağaza üzerinden alınır. Kart bilgileriniz bize ulaşmaz."
@@ -962,6 +1214,10 @@
  "470fc062f2635a3c": {
   "c": "Non. Ni e-mail ni numéro de téléphone ne sont demandés ; tu commences à réviser dès l'ouverture de l'application. Ta progression est enregistrée sur ton appareil.",
   "tr": "Hayır. E-posta ya da telefon numarası istenmez; uygulamayı açtığın an çalışmaya başlarsın. İlerlemen cihazında saklanır."
+ },
+ "47303827c76a80f5": {
+  "c": "Liste des livres en retard",
+  "tr": "Geciken kitaplar listesi"
  },
  "47508887dab19f31": {
   "c": "<b class=\"nh-top\">40</b><span>questions au total</span>",
@@ -1047,6 +1303,14 @@
   "c": "Cinq conseils pour une lecture parfaite",
   "tr": "Formun kusursuz okunması için beş ipucu"
  },
+ "4c4701e63a3d0a76": {
+  "c": "Choisissez quoi compter et selon quel critère, puis comparez avec l'an dernier. Exportez le tableau vers Excel ou imprimez-le pour votre rapport d'activité.",
+  "tr": "Neyi, neye göre sayacağınızı seçin; geçen yılla karşılaştırın. Tabloyu Excel'e alın ya da faaliyet raporunuza yazdırın."
+ },
+ "4c57ac5086a9e988": {
+  "c": "Accueil de Netice Kitabe en anglais ; l'établissement et les données sont des exemples",
+  "tr": "Netice Kitabe'nin İngilizce ana sayfası; kurum ve kayıtlar örnektir"
+ },
  "4c6fe421baf62b14": {
   "c": "<span class=\"f-baslik\">Apprendre</span><a href=\"rehber.html\">Guide de l'enseignant</a><a href=\"optik-form.html\">Grille de réponses gratuite</a><a href=\"kilavuzlar.html\">Guides d'utilisation</a><a href=\"akademi.html\">Netice Académie</a><a href=\"ekranlar.html\">Écrans</a><a aria-current=\"page\" href=\"ornek-raporlar.html\">Exemples de documents</a><a href=\"ozellikler.html\">Fonctionnalités de Netice</a><a href=\"neden-netice.html\">Pourquoi Netice ?</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a aria-current=\"page\" href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
@@ -1054,6 +1318,10 @@
  "4d414605af4ddc52": {
   "c": "Dans cet article",
   "tr": "Bu yazıda"
+ },
+ "4d64c7f776ce6c12": {
+  "c": "Statistiques de notes et notes de synthèse pour la direction sortent du logiciel.",
+  "tr": "Not istatistikleri ve yöneticiye sunulacak bilgi notu programdan çıkar."
  },
  "4d8fc96e60618cce": {
   "c": "<span class=\"f-baslik\">Assistance</span><a href=\"indir.html#sss\">Questions fréquentes</a><a href=\"sonuc.html\">Mes résultats</a><a href=\"yorumlar.html\">Avis des utilisateurs</a><a href=\"reklam-ver.html\">Faire de la publicité</a><a href=\"indir.html#iletisim\">Contact</a>",
@@ -1082,6 +1350,10 @@
  "4e87ec8c6b352321": {
   "c": "<span class=\"f-baslik\">Applications</span><a aria-current=\"page\" href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Logiciels de bureau</a><a href=\"indir.html\">Centre de téléchargement</a><a href=\"fiyatlar.html\">Tarifs</a>",
   "tr": "<span class=\"f-baslik\">Uygulamalar</span><a aria-current=\"page\" href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Masaüstü programlar</a><a href=\"indir.html\">İndirme merkezi</a><a href=\"fiyatlar.html\">Fiyatlar</a>"
+ },
+ "4e8d653ac16db472": {
+  "c": "Turc, anglais, français, arabe, azerbaïdjanais, russe, espagnol, allemand, indonésien, portugais, chinois, hindi, ourdou, persan et ouzbek. Format de date, papier, monnaie et nom du numéro d'identité s'adaptent à votre pays ; des échelles sur 20, sur 10 et GPA sont prêtes.",
+  "tr": "Türkçe, İngilizce, Fransızca, Arapça, Azerbaycanca, Rusça, İspanyolca, Almanca, Endonezce, Portekizce, Çince, Hintçe, Urduca, Farsça ve Özbekçe. Tarih biçimi, kâğıt boyu, para birimi ve kimlik numarasının adı ülkenize göre ayarlanır; 20'lik, 10'luk ve GPA gibi not ölçekleri hazır gelir."
  },
  "4e9a85c370b04d3e": {
   "c": "Netice Kolluk : Recherche dans la bibliothèque",
@@ -1123,6 +1395,10 @@
   "c": "Non. Cours, explications, questions et examens blancs sont gratuits. L'abonnement Pro facultatif supprime la publicité et augmente les crédits d'IA : 59 TL par mois, 349 TL par an, Pro + IA 599 TL par an. La section Netice Kolluk et tous les concours des forces de l'ordre sont inclus dans Pro.",
   "tr": "Hayır. Konular, anlatımlar, sorular ve denemeler ücretsiz. İsteğe bağlı Pro aboneliği reklamları kaldırır ve yapay zekâ hakkını artırır: aylık 59 TL, yıllık 349 TL, Pro + Yapay Zekâ yıllık 599 TL. Netice Kolluk bölümü ve bütün kolluk sınavları Pro'ya dahildir."
  },
+ "510b16a6f5976591": {
+  "c": "Pourquoi garder des dossiers dispersés ?",
+  "tr": "Dosyalar neden ayrı ayrı dursun?"
+ },
  "51217c491218faad": {
   "c": "Transfère ta progression du téléphone vers l'ordinateur avec un fichier de sauvegarde.",
   "tr": "Telefondaki ilerlemeni yedek dosyasıyla bilgisayara taşı."
@@ -1130,6 +1406,10 @@
  "513e544e63091f6f": {
   "c": "Dans Netice, choisissez les questions dans votre banque (ou faites-les choisir automatiquement par thème et difficulté) et fixez le nombre de versions. <b>Jusqu'à huit livrets de A à H</b> aux questions et choix mélangés, chacun avec son corrigé, l'exemplaire enseignant et le corrigé commenté sont préparés ensemble ; vous les enregistrez en PDF ou en Word modifiable.",
   "tr": "Netice'de soruları soru bankanızdan seçin (ya da konu ve zorluğa göre otomatik seçtirin), kitapçık türü sayısını belirleyin. Sorular ve şıklar karıştırılmış <b>A'dan H'ye sekize kadar</b> kitapçık, her birinin cevap anahtarı, öğretmen nüshası ve çözümlü cevap anahtarı birlikte hazırlanır; PDF ya da düzenlenebilir Word olarak kaydedersiniz."
+ },
+ "514163d077fa761b": {
+  "c": "Si le livre est prêté, il s'inscrit sur la liste d'attente.",
+  "tr": "Kitap ödünçteyse sıraya girer."
  },
  "5151b2bb0816180b": {
   "c": "Écrans téléphone et ordinateur, de jour et de nuit.",
@@ -1142,6 +1422,10 @@
  "52600860d8db929f": {
   "c": "Lecture optique",
   "tr": "Optik okuma"
+ },
+ "52f8e4b963eedddd": {
+  "c": "<a href=\"kurum-yardim.html#kitabe\"><img alt=\"Netice Kitabe kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kitabe_tr.jpg\" width=\"513\"><span><b>Netice Kitabe</b>Guide et 14 questions</span></a> <a href=\"kurum-yardim.html#kunye\"><img alt=\"Netice Künye kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kunye_tr.jpg\" width=\"513\"><span><b>Netice Künye</b>Guide et 15 questions</span></a>",
+  "tr": "<a href=\"kurum-yardim.html#kitabe\"><img alt=\"Netice Kitabe kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kitabe_tr.jpg\" width=\"513\"/><span><b>Netice Kitabe</b>Kılavuz ve 14 soru</span></a> <a href=\"kurum-yardim.html#kunye\"><img alt=\"Netice Künye kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kunye_tr.jpg\" width=\"513\"/><span><b>Netice Künye</b>Kılavuz ve 15 soru</span></a>"
  },
  "534ea1a832a89fad": {
   "c": "Nom de l'élève, classe, numéro et informations d'examen imprimés ; 20 questions, 5 choix. Netice prépare des grilles jusqu'à 160 questions.",
@@ -1170,6 +1454,10 @@
  "54bc8cfa55a5f28b": {
   "c": "Tarifs · Netice, Netice Sınav et Netice Kolluk Pro",
   "tr": "Fiyatlar · Netice, Netice Sınav ve Netice Kolluk Pro"
+ },
+ "54c907a339390b3e": {
+  "c": "Écrivez-nous le nom de votre établissement et le nombre approximatif de livres ; nous vous envoyons la version d'essai et le guide.",
+  "tr": "Kurum adınızı ve yaklaşık kitap sayınızı yazın, deneme sürümünü ve kullanım kılavuzunu gönderelim."
  },
  "54f4467d91a3214b": {
   "c": "Aussi pour téléphone",
@@ -1210,6 +1498,10 @@
  "57c4bd5e96f9c20e": {
   "c": "Scannez à nouveau la feuille ou faites-la pivoter.",
   "tr": "Kâğıdı yeniden okutun ya da döndürün."
+ },
+ "57f3f56b862e28d1": {
+  "c": "Plusieurs ordinateurs",
+  "tr": "Birden çok bilgisayar"
  },
  "5855a679fa509b11": {
   "c": "Téléphone, tablette et ordinateur",
@@ -1283,6 +1575,10 @@
   "c": "<span class=\"f-baslik\">Apprendre</span><a href=\"kilavuzlar.html\">Guides d'utilisation</a><a href=\"akademi.html\">Netice Académie</a><a href=\"ekranlar.html\">Écrans</a><a href=\"ornek-raporlar.html\">Documents exemples</a><a href=\"ozellikler.html\">Fonctionnalités de Netice</a><a aria-current=\"page\" href=\"neden-netice.html\">Pourquoi Netice ?</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a aria-current=\"page\" href=\"neden-netice.html\">Neden Netice?</a>"
  },
+ "5c49f2214b99e3b7": {
+  "c": "Imprimez les étiquettes à code-barres et collez-les. Il suffit ensuite de scanner le livre pour un prêt ou un retour.",
+  "tr": "Barkod etiketlerini yazdırıp yapıştırın. Ödünç ve iade için kitabı okutmanız yeter."
+ },
  "5cd514f99223fe4d": {
   "c": "iPhone et iPad ; ton abonnement Pro est commun à l'iPhone, l'iPad et le Mac.",
   "tr": "iPhone ve iPad; Pro aboneliğin iPhone, iPad ve Mac'te ortak."
@@ -1294,6 +1590,10 @@
  "5d40ccc9764d823e": {
   "c": "Centre de téléchargement · Netice, Netice Sınav et Netice Kolluk : téléphone, tablette, Windows et Mac",
   "tr": "İndirme merkezi · Netice, Netice Sınav ve Netice Kolluk: telefon, tablet, Windows ve Mac"
+ },
+ "5d41168c19092ee3": {
+  "c": "Netice Kitabe au nom d'une commune fictive, avec son logo et sa couleur bordeaux",
+  "tr": "Netice Kitabe, örnek bir belediyenin adı, logosu ve bordo rengiyle"
  },
  "5d53f9b7834eace1": {
   "c": "<a class=\"btn primary\" href=\"indir.html#netice\">Télécharger gratuitement</a> <a class=\"btn ghost\" href=\"ozellikler.html\">Que peut-il faire ?</a>",
@@ -1323,6 +1623,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Télécharger gratuitement</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a>"
  },
+ "5efbb47e625fba0f": {
+  "c": "Non. Vous choisissez les rubriques visibles par chaque agent, et le logiciel note qui a consulté le dossier.",
+  "tr": "Hayır. Görevlinin göreceği bölümleri siz seçersiniz; dosyaya kimin baktığı da kaydedilir."
+ },
  "5f15eb86b268949d": {
   "c": "Toutes les classes, tous les examens sur un seul écran",
   "tr": "Bütün sınıflar, bütün sınavlar tek ekranda"
@@ -1342,6 +1646,10 @@
  "6040101f4202a8a3": {
   "c": "Page de livret d'examen sur deux colonnes préparée avec Netice",
   "tr": "Netice ile hazırlanmış iki sütunlu sınav kitapçığı sayfası"
+ },
+ "605973e124b79e30": {
+  "c": "Logo de Netice Kitabe",
+  "tr": "Netice Kitabe logosu"
  },
  "606a854a73886037": {
   "c": "Essayez gratuitement avec Netice",
@@ -1431,6 +1739,14 @@
   "c": "Lit les grilles de réponses avec l'appareil photo ou un scanner ; score, net, analyse par thème et bulletin sont prêts aussitôt. Fonctions Pro ouvertes les 14 premiers jours.",
   "tr": "Optik formları kamerayla ya da tarayıcıdan okur; puan, net, konu analizi ve karne anında hazır. İlk 14 gün Pro özellikleri açık."
  },
+ "678db8f9bf59d319": {
+  "c": "<b>Kitabe</b><span>Reprend la même liste comme membres de la bibliothèque</span>",
+  "tr": "<b>Kitabe</b><span>Aynı listeyi kütüphane üyesi olarak alır</span>"
+ },
+ "67b2859e626fc508": {
+  "c": "Préparez la liste des élèves une seule fois",
+  "tr": "Öğrenci listesini bir kez hazırlayın"
+ },
  "67e57190596b21e9": {
   "c": "Faut-il un lecteur optique ou un papier spécial ?",
   "tr": "Optik okuyucu cihaz ya da özel kâğıt gerekir mi?"
@@ -1446,6 +1762,10 @@
  "69154ead99755a1a": {
   "c": "Les prix concernent la Turquie ; l'application et le store affichent le prix de votre pays. Licences groupées pour écoles et institutions : <a href=\"fiyatlar.html#kurum\">offres institutions</a>.",
   "tr": "Fiyatlar Türkiye içindir; uygulama ve mağaza sizin ülkenizin fiyatını gösterir. Okullar ve kurumlar için toplu lisans: <a href=\"fiyatlar.html#kurum\">kurum paketleri</a>."
+ },
+ "697c85bae572dc3a": {
+  "c": "Changez classes et période en lot à la fin de l'année. Chaque agent travaille à son nom et les opérations sont enregistrées.",
+  "tr": "Yıl sonunda sınıf ve dönemi toplu değiştirin. Her görevli kendi adıyla çalışır, işlemler kaydedilir."
  },
  "6980f067986afd6d": {
   "c": "0,70 et plus",
@@ -1471,6 +1791,10 @@
   "c": "YKS (TYT, AYT, YDT)",
   "tr": "YKS (TYT, AYT, YDT)"
  },
+ "6b6a619085d131a8": {
+  "c": "La bibliothèque de recherche d'une fondation",
+  "tr": "Bir vakfın araştırma kütüphanesi"
+ },
  "6b9c686724c67735": {
   "c": "Les règles peuvent changer au fil des ans ; avant l'examen, consultez le guide de l'année publié par l'ÖSYM ou le MEB.",
   "tr": "Kurallar yıllar içinde değişebilir; sınava girmeden önce ÖSYM ya da MEB'in o yılki kılavuzuna bakın."
@@ -1487,9 +1811,17 @@
   "c": "À l'impression, choisissez <b>« Taille réelle » ou « 100 % »</b> ; « Ajuster à la page » réduit la grille.",
   "tr": "Yazdırırken <b>\"Gerçek boyut\" ya da \"%100\"</b> seçin; \"Sayfaya sığdır\" formu küçültür."
  },
+ "6d1ce6cae67714e2": {
+  "c": "Pour les établissements · Examens, bibliothèque et dossiers des élèves | Netice",
+  "tr": "Kurumlar için · Sınav, kütüphane ve öğrenci kayıtları | Netice"
+ },
  "6d536b6e47015639": {
   "c": "Imprimez la grille sur du A4 ordinaire et scannez-la avec votre téléphone ; le rapport est prêt en quelques secondes. Sans inscription, vos données restent sur votre appareil.",
   "tr": "Formu normal A4'e basın, telefonla okutun; rapor saniyeler içinde hazır. Kayıt gerekmez, verileriniz cihazınızda."
+ },
+ "6d58840aa78b0858": {
+  "c": "Dossier d'élève dans Netice Künye ; la personne affichée est un exemple",
+  "tr": "Netice Künye öğrenci dosyası; ekrandaki kişi örnek kayıttır"
  },
  "6d780fd2052d74f3": {
   "c": "Combien de versions de livret utiliser ?",
@@ -1523,6 +1855,10 @@
   "c": "Oui. Pour les grilles d'autres éditeurs, vous définissez un modèle une fois ; Netice lit ensuite cette grille aussi.",
   "tr": "Evet. Başka yayınevlerinin formları için bir kez şablon tanımlarsınız; Netice o formu da okur."
  },
+ "6f8cb57f7b516764": {
+  "c": "Pour écoles, cours, centres de formation, associations et fondations : Netice pour lire les examens, Netice Kitabe pour la bibliothèque, Netice Künye pour les dossiers des élèves. Vos données restent chez vous.",
+  "tr": "Okul, kurs, eğitim merkezi, dernek ve vakıflar için: sınav okuma Netice, kütüphane programı Netice Kitabe, öğrenci bilgi sistemi Netice Künye. Kayıtlarınız kurumunuzda kalır."
+ },
  "6fc635205241b010": {
   "c": "Concours et carrière",
   "tr": "Sınav ve kariyer"
@@ -1531,9 +1867,17 @@
   "c": "Pour Pro, allez dans <b>Profil › Pro</b> dans l'application. Le paiement passe par votre identifiant Apple ; le même abonnement vaut sur iPhone, iPad et Mac.",
   "tr": "Pro için uygulamada <b>Profil › Pro</b>'ya girin. Ödeme Apple Kimliğinizden alınır; aynı abonelik iPhone, iPad ve Mac'te geçerlidir."
  },
+ "704e6b41e08bce1a": {
+  "c": "<a class=\"hub-git\" href=\"kitabe.html#neden\">Toutes les réponses</a>",
+  "tr": "<a class=\"hub-git\" href=\"kitabe.html#neden\">Bütün yanıtlar</a>"
+ },
  "707a71cf7ec6c49a": {
   "c": "Télécharger Netice Kolluk sur le Mac App Store",
   "tr": "Netice Kolluk'u Mac App Store'dan indirin"
+ },
+ "71068046e88942bf": {
+  "c": "Un ordinateur sous Windows 10 ou 11 suffit. Votre téléphone peut remplacer le lecteur de codes-barres.",
+  "tr": "Windows 10 ya da 11 yüklü bir bilgisayar yeter. Barkod okuyucu yerine telefonunuzu kullanabilirsiniz."
  },
  "7185bf99daa88fc6": {
   "c": "<b>Imprimez la grille.</b> Créez l'examen, saisissez le corrigé ou scannez une photo du corrigé. Imprimez la grille avec « Imprimer la grille » ; si vous le souhaitez, le nom de chaque élève y figure.",
@@ -1543,6 +1887,10 @@
   "c": "Consultez les grilles d'exemple et créez la vôtre dans l'application.",
   "tr": "Örnek formları inceleyin, kendinizinkini uygulamada oluşturun."
  },
+ "71bf9ec7f80a306a": {
+  "c": "Il cherche dans le catalogue et voit si le livre est en rayon.",
+  "tr": "Katalogda arar, kitabın rafta olup olmadığını görür."
+ },
  "71e003ae53871d2b": {
   "c": "Gratuit sur téléphone, tablette et ordinateur. Aucun compte ; ta progression reste sur ton appareil.",
   "tr": "Telefon, tablet ve bilgisayar için ücretsiz. Hesap istemez; ilerlemen cihazında kalır."
@@ -1550,6 +1898,14 @@
  "7229db98b9332509": {
   "c": "Difficulté (p), discrimination (r), analyse des distracteurs et KR-20 : quelle question garder, laquelle écarter ?",
   "tr": "Güçlük (p), ayırt edicilik (r), çeldirici analizi ve KR-20: hangi soru kalmalı, hangisi gitmeli?"
+ },
+ "72a260baaee73d04": {
+  "c": "<span class=\"f-baslik\">Établissements</span><a aria-current=\"page\" href=\"kurumlar.html\">Pour les établissements</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Guides et questions</a><a href=\"fiyatlar.html#kurum\">Offre institution Netice</a>",
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a aria-current=\"page\" href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
+ },
+ "72b0082d1dc92a13": {
+  "c": "Seulement pour l'IA et la sauvegarde",
+  "tr": "Yalnız yapay zekâ ve yedekleme için"
  },
  "72c624cc00c630bd": {
   "c": "Numéro d'élève à 6 ou 10 chiffres ; le code machine de la grille la place automatiquement dans le bon examen et sous le bon élève.",
@@ -1566,6 +1922,10 @@
  "743a9d03dfac7808": {
   "c": "Dois-je m'inscrire ?",
   "tr": "Üye olmam gerekiyor mu?"
+ },
+ "74ebde8b5eb1c84f": {
+  "c": "Utilisez un lecteur USB ou transformez votre téléphone, sur le même Wi-Fi, en lecteur. Aucune application à installer sur le téléphone.",
+  "tr": "USB barkod okuyucu kullanabilir ya da aynı Wi-Fi'daki telefonunuzu okuyucu yapabilirsiniz. Telefona uygulama kurmanız gerekmez."
  },
  "750e8cf2bd94281e": {
   "c": "Oui. Cours, fiches essentielles, questions et examens blancs chronométrés sont gratuits. Le Pro facultatif supprime la publicité et débloque la résolution pas à pas et le podcast en voix studio : 59 TL par mois, 349 TL par an.",
@@ -1587,9 +1947,17 @@
   "c": "Bulletin, analyse de classe, fichier de résultats Excel et livret Word à l'imprimante en un clic.",
   "tr": "Karne, sınıf analizi, Excel sonuç belgesi ve Word kitapçık tek tıkla yazıcıda."
  },
+ "758757caccb24cd0": {
+  "c": "Pour chercher un livre, uniquement l'ISBN. Si vous activez l'e-mail ou les SMS, l'adresse ou le numéro du membre et le message vont au service que vous avez choisi.",
+  "tr": "Kitap ararken yalnız ISBN numarası. E-posta ya da SMS'i açarsanız üyenin adresi veya numarası ile ileti, seçtiğiniz hizmete gider."
+ },
  "75dae1f7da0e081c": {
   "c": "Netice Sınav pour centres de soutien et écoles",
   "tr": "Netice Sınav dershane ve okul"
+ },
+ "75fe14082e9625fb": {
+  "c": "Pour tout établissement ou service qui a une bibliothèque ou des élèves, dans tous les pays. Netice Kitabe et Netice Künye s'ouvrent avec votre nom et votre logo ; les données restent sur l'ordinateur où ils sont installés.",
+  "tr": "Hangi ülkede olursa olsun, kütüphanesi ya da öğrencisi olan her kurum ve birim için. Netice Kitabe ve Netice Künye kendi adınız ve logonuzla açılır; kayıtlar kurulu oldukları bilgisayarda durur."
  },
  "75fe48010c89b609": {
   "c": "Pour Pro, allez dans <b>Profil › Pro</b> dans l'application. Le paiement passe par votre compte Google Play.",
@@ -1606,6 +1974,10 @@
  "762d7c9ddc256011": {
   "c": "Windows 10 et 11, 64 bits. Lit en lot les PDF scannés.",
   "tr": "Windows 10 ve 11, 64 bit. Taranmış PDF'leri toplu okur."
+ },
+ "7677f6d7dfa29241": {
+  "c": "Les personnes affichées sont des exemples.",
+  "tr": "Ekranlardaki kişiler örnektir."
  },
  "769fcbd996f49a7c": {
   "c": "Guides des trois applications, en PDF dans 15 langues.",
@@ -1627,6 +1999,10 @@
   "c": "Commence aujourd'hui",
   "tr": "Bugün başla"
  },
+ "7723a009833223b3": {
+  "c": "Au premier lancement, Netice Kitabe et Netice Künye demandent le nom de l'établissement et du service, le logo et la couleur. Écrans et documents les reprennent ; vous pouvez les changer ensuite dans les réglages.",
+  "tr": "Netice Kitabe ve Netice Künye ilk açılışta kurum ve birim adınızı, logonuzu ve renginizi sorar. Ekranlar ve belgeler bu bilgilerle çıkar; sonradan ayarlardan değiştirirsiniz."
+ },
  "775cd4d47c8eab6f": {
   "c": "Taux de réussite, difficulté et discrimination par question dans le programme Netice pour ordinateur",
   "tr": "Netice bilgisayar programında soru bazında doğru oranları, güçlük ve ayırt edicilik"
@@ -1643,9 +2019,17 @@
   "c": "<strong>Calculateur de délais</strong><span>Délais de garde à vue, de plainte et de recours ; calculés automatiquement à partir de l'interpellation, avec leur base légale.</span>",
   "tr": "<strong>Süre hesaplayıcı</strong><span>Gözaltı, şikâyet ve itiraz süreleri; yakalama anına göre otomatik, dayanağıyla.</span>"
  },
+ "77c1b7112668c04a": {
+  "c": "Le registre de votre bibliothèque <span class=\"mint\">se tient désormais tout seul.</span>",
+  "tr": "Kütüphanenizin defteri <span class=\"mint\">artık kendini tutuyor.</span>"
+ },
  "7801ebe4246a4489": {
   "c": "Tout enseignant sans lecteur optique peut lire les copies en quelques secondes avec le téléphone qu'il a en poche. Ce guide couvre chaque étape, de l'impression de la grille à la feuille illisible.",
   "tr": "Optik okuyucu cihazı olmayan her öğretmen, cebindeki telefonla sınav kâğıtlarını saniyeler içinde okuyabilir. Bu rehberde formu yazdırmaktan okunamayan kâğıda kadar her adımı anlatıyoruz."
+ },
+ "7809b8505e8c24dd": {
+  "c": "Les données restent sur l'ordinateur installé",
+  "tr": "Kayıtlar kurulu bilgisayarda durur"
  },
  "783ad669c564187c": {
   "c": "Articles du guide",
@@ -1659,13 +2043,25 @@
   "c": "Combien de questions peut contenir une grille ?",
   "tr": "Kaç soruluk form hazırlanabilir?"
  },
+ "78b983429c00827b": {
+  "c": "Les trois logiciels lisent la liste des élèves depuis un fichier Excel. Vous ne ressaisissez rien, sans compte commun ni connexion Internet.",
+  "tr": "Üç program da öğrenci listesini Excel dosyasından okur. Aynı listeyi yeniden yazmazsınız, ortak hesap ya da internet bağlantısı da gerekmez."
+ },
  "7908578e958d47b1": {
   "c": "Si la feuille est très abîmée, saisissez les réponses à la main ; la saisie manuelle exige de choisir la version de livret, pour éviter une notation avec le mauvais corrigé.",
   "tr": "Kâğıt çok yıpranmışsa cevapları elle girin; elle girişte kitapçık türünü seçmek zorunludur, böylece yanlış anahtarla puanlanmaz."
  },
+ "79347e88975b711d": {
+  "c": "Remettez un quitus aux élèves sortants et une attestation de lecture à ceux qui lisent.",
+  "tr": "Mezun olana ilişik kesme belgesi, okuyana Okuma Belgesi verin."
+ },
  "798c3e1e998206aa": {
   "c": "Processeur x64",
   "tr": "x64 işlemci"
+ },
+ "79cc8e0c32c2d836": {
+  "c": "Pas de compte",
+  "tr": "Hesap yok"
  },
  "7a52c6e9e4f53eef": {
   "c": "Le même abonnement vaut-il sur téléphone et ordinateur ?",
@@ -1678,6 +2074,10 @@
  "7a7f9812ecdbb28f": {
   "c": "<span class=\"f-baslik\">Mentions légales</span><a aria-current=\"page\" href=\"gizlilik.html\">Confidentialité et KVKK</a><a href=\"sinav-gizlilik.html\">Confidentialité Netice Sınav et Kolluk</a><a href=\"kullanim-sartlari.html\">Conditions d'utilisation</a><a data-cerez-ayar=\"\" href=\"gizlilik.html#cerez\">Préférences de cookies</a>",
   "tr": "<span class=\"f-baslik\">Yasal</span><a aria-current=\"page\" href=\"gizlilik.html\">Gizlilik ve KVKK</a><a href=\"sinav-gizlilik.html\">Netice Sınav ve Kolluk gizlilik</a><a href=\"kullanim-sartlari.html\">Kullanım şartları</a><a data-cerez-ayar=\"\" href=\"gizlilik.html#cerez\">Çerez tercihleri</a>"
+ },
+ "7accbcbb2a72f14b": {
+  "c": "Sur l'appareil utilisé",
+  "tr": "Kullanılan cihazda"
  },
  "7adbc20c7b25cf75": {
   "c": "Un cours sur l'écran du téléphone Netice Sınav",
@@ -1699,6 +2099,10 @@
   "c": "<a class=\"btn primary\" href=\"#indir\">Télécharger gratuitement</a> <a class=\"btn ghost\" href=\"#videolar\">Voir les vidéos</a> <a class=\"btn ghost\" href=\"#ozellikler\">Que contient-il ?</a>",
   "tr": "<a class=\"btn primary\" href=\"#indir\">Ücretsiz indir</a> <a class=\"btn ghost\" href=\"#videolar\">Videoları izle</a> <a class=\"btn ghost\" href=\"#ozellikler\">Neler var?</a>"
  },
+ "7b4925f4eb7aff6c": {
+  "c": "Au premier lancement, vous saisissez le nom, le logo et la couleur de l'établissement. Les documents et les cartes les reprennent.",
+  "tr": "İlk açılışta kurum adını, logoyu ve rengi girersiniz. Belgeler ve kartlar bu bilgilerle çıkar."
+ },
  "7bd1777d9656d2fd": {
   "c": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/scan.png\" width=\"44\">Imprimez et lisez les feuilles",
   "tr": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/scan.png\" width=\"44\"/>Formları basıp okutun"
@@ -1711,9 +2115,17 @@
   "c": "Anime depuis l'ordinateur un quiz en direct avec tes amis sur le même Wi-Fi.",
   "tr": "Aynı Wi-Fi'daki arkadaşlarınla canlı yarışmayı bilgisayardan yönet."
  },
+ "7c84a288e451f521": {
+  "c": "Les données sont chiffrées sur votre ordinateur.",
+  "tr": "Kayıtlar bilgisayarınızda şifreli saklanır."
+ },
  "7d02fce2fa1c2968": {
   "c": "Dans Netice, vous imprimez la grille depuis l'examen lui-même : nombre de questions, de choix, versions de livret et noms d'élèves sont préparés pour cet examen. <a href=\"optik-form.html\">Voir les grilles d'exemple.</a>",
   "tr": "Netice'de formu sınavın kendisinden yazdırırsınız: soru sayısı, şık sayısı, kitapçık türleri ve öğrenci adları sınava göre hazırlanır. <a href=\"optik-form.html\">Örnek formları görün.</a>"
+ },
+ "7d7904f3f1a36bd5": {
+  "c": "Nécessite Internet",
+  "tr": "İnternet isteyenler"
  },
  "7d8af1c32755eac0": {
   "c": "Valeur p",
@@ -1743,6 +2155,10 @@
   "c": "Calcule ton net correctement",
   "tr": "Netini doğru hesapla"
  },
+ "7f47bf79a4d95c53": {
+  "c": "Il suit ses emprunts et leurs dates de retour.",
+  "tr": "Üzerindeki kitapları ve iade tarihlerini izler."
+ },
  "7f5de31695aaeeb1": {
   "c": "<b>Finalisez le livret A.</b> Ne préparez pas B avant d'avoir terminé toutes les corrections ; une correction tardive devrait sinon être reportée séparément dans les deux livrets.",
   "tr": "<b>A kitapçığını kesinleştirin.</b> Bütün düzeltmeleri bitirmeden B'yi hazırlamayın; sonradan yapılan düzeltme iki kitapçığa ayrı ayrı işlenmek zorunda kalır."
@@ -1751,9 +2167,25 @@
   "c": "Moins de 0,30",
   "tr": "0,30 altı"
  },
+ "8009e5c3f0dcf0f8": {
+  "c": "Sur l'écran et les documents",
+  "tr": "Ekran ve belgelerde"
+ },
  "80394dff36a51bb5": {
   "c": "Oui. Les trois applications ont un logiciel Windows (Microsoft Store) et Mac (Mac App Store). Détails sur la page <a href=\"masaustu.html\">Logiciels de bureau</a>.",
   "tr": "Evet. Üç uygulamanın da Windows (Microsoft Store) ve Mac (Mac App Store) programı var. Ayrıntılar <a href=\"masaustu.html\">Masaüstü programlar</a> sayfasında."
+ },
+ "80722e8fb24671bc": {
+  "c": "Sur l'ordinateur installé",
+  "tr": "Kurulu bilgisayarda"
+ },
+ "81d274bbaff026d2": {
+  "c": "Android, iPhone, iPad, Windows, Mac",
+  "tr": "Android, iPhone, iPad, Windows, Mac"
+ },
+ "81d740e2e15af2ce": {
+  "c": "Comptes du personnel créés par l'établissement",
+  "tr": "Kurumun açtığı görevli hesapları"
  },
  "81e8cc2824ad5774": {
   "c": "<a class=\"btn primary\" href=\"indir.html\">Centre de téléchargement</a><a class=\"btn ghost\" href=\"masaustu.html\">Logiciels de bureau</a>",
@@ -1791,6 +2223,10 @@
   "c": "<a href=\"#seri\">Lecture en série</a>",
   "tr": "<a href=\"#seri\">Seri okuma</a>"
  },
+ "849a2908a3d6cad3": {
+  "c": "Inventaire, tableaux du rapport d'activité, quitus et changement de classe en lot sont intégrés.",
+  "tr": "Sayım, faaliyet raporu tabloları, ilişik kesme belgesi ve toplu sınıf değişikliği programın içindedir."
+ },
  "84d2a6df82ed9856": {
   "c": "Lisez, appliquez, partagez",
   "tr": "Okuyun, uygulayın, paylaşın"
@@ -1814,6 +2250,14 @@
  "85634e0033a8536f": {
   "c": "Qui encaisse le paiement ?",
   "tr": "Ödemeyi kim alıyor?"
+ },
+ "859986f11eaeea53": {
+  "c": "Pouvons-nous l'utiliser avec notre nom et notre logo ?",
+  "tr": "Kendi adımız ve logomuzla kullanabilir miyiz?"
+ },
+ "85b3a31bd3c00989": {
+  "c": "Netice Künye · Notes et documents",
+  "tr": "Netice Künye · Notlar ve belgeler"
  },
  "85be5ec15007a8c9": {
   "c": "Si vous devez annuler une question, comptez-la juste pour tout le monde ou retirez-la de la notation ; expliquez la décision aux élèves.",
@@ -1851,6 +2295,10 @@
   "c": "Si vous pensez qu'une feuille a été mal lue, glissez vers la droite pour revenir et la scanner à nouveau.",
   "tr": "Yanlış okunduğunu düşündüğünüz bir kâğıt olursa sağa kaydırıp geri dönebilir, yeniden okutabilirsiniz."
  },
+ "87d1030e5e286a1e": {
+  "c": "Windows 10 et 11 ; version Mac en phase d'essai",
+  "tr": "Windows 10 ve 11; Mac paketi deneme aşamasında"
+ },
  "87df811c2da09e4a": {
   "c": "Calculer mon net",
   "tr": "Netimi hesapla"
@@ -1862,6 +2310,14 @@
  "8851b71a9dcb1cff": {
   "c": "Choisissez le type d'examen, saisissez le nombre de bonnes et de mauvaises réponses.",
   "tr": "Sınav türünü seçin, doğru ve yanlış sayısını girin."
+ },
+ "88fa996e82290744": {
+  "c": "Écran de prêt",
+  "tr": "Ödünç verme ekranı"
+ },
+ "8908d0515236dd1e": {
+  "c": "Votre établissement fixe les épreuves, leurs coefficients et la note de passage. Notes en lettres et moyenne sur 4 sont aussi possibles.",
+  "tr": "Sınavları, ağırlıklarını ve geçme notunu kurumunuz belirler. Harf notu ve 4'lük ortalama da kullanılabilir."
  },
  "89347d11464f0fa1": {
   "c": "Autres articles du guide",
@@ -1878,6 +2334,10 @@
  "8993c58f266b6b62": {
   "c": "<a href=\"index.html\">Accueil</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Guide de l'enseignant</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Analyse d'items</span>",
   "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Öğretmen rehberi</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Madde analizi</span>"
+ },
+ "89ca853be48e4cc9": {
+  "c": "Téléchargez les guides et lisez les réponses dans l'une des 15 langues. Le guide de Künye existe en 15 langues. Le guide court de Kitabe existe en 15 langues, le guide détaillé en turc et en anglais.",
+  "tr": "Kullanma kılavuzlarını indirin, soruların yanıtlarını 15 dilden birinde okuyun. Künye'nin kılavuzu 15 dilde. Kitabe'nin kısa kılavuzu 15 dilde, ayrıntılısı Türkçe ve İngilizce."
  },
  "89cbc6c1c264bf95": {
   "c": "L'équipe Netice · 21 décembre 2026 · 4 min de lecture",
@@ -1923,6 +2383,10 @@
   "c": "Turc, anglais, allemand, arabe, chinois, japonais et neuf autres langues. Le store affiche le prix de votre pays.",
   "tr": "Türkçe, İngilizce, Almanca, Arapça, Çince, Japonca ve dokuz dil daha. Mağaza sizin ülkenizin fiyatını gösterir."
  },
+ "8b9fc4f56312b96c": {
+  "c": "Importez et exportez en MARC 21 et MARCXML, importez vos notices UNIMARC.",
+  "tr": "MARC 21 ve MARCXML ile kayıt alıp verin, UNIMARC kayıtlarını içeri alın."
+ },
  "8bb629a819a156d9": {
   "c": "Netice pour les enseignants, Netice Sınav pour les élèves, Netice Kolluk pour les forces de l'ordre. Sur téléphone, tablette et ordinateur ; sans inscription, vos données restent sur votre appareil.",
   "tr": "Öğretmenler için Netice, öğrenciler için Netice Sınav, kolluk personeli için Netice Kolluk. Telefon, tablet ve bilgisayarda; kayıt gerekmez, verileriniz cihazınızda."
@@ -1930,6 +2394,10 @@
  "8bb9741c1179a56c": {
   "c": "Télécharger Netice Sınav sur l'App Store",
   "tr": "Netice Sınav'ı App Store'dan indirin"
+ },
+ "8c67cb4c998f2e5f": {
+  "c": "<img alt=\"Netice Kitabe logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"><span class=\"eyebrow\">Netice Kitabe · Logiciel de bibliothèque</span>",
+  "tr": "<img alt=\"Netice Kitabe logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"/><span class=\"eyebrow\">Netice Kitabe · Kütüphane programı</span>"
  },
  "8c6a06b071ff5a51": {
   "c": "Logiciels Windows et Mac de Netice, Netice Sınav et Netice Kolluk : lecture de PDF en lot, cours et législation sur grand écran, impression de procès-verbaux. Gratuits sur le Microsoft Store et le Mac App Store.",
@@ -1971,6 +2439,10 @@
   "c": "Duel de 10 questions avec un ami, quiz en direct avec ta classe.",
   "tr": "Arkadaşınla 10 soruluk düello, sınıfınla canlı yarışma."
  },
+ "8f0552225c812f1b": {
+  "c": "Qu'est-ce qui sort de l'ordinateur ?",
+  "tr": "Dışarı ne gider?"
+ },
  "8f542d620f0320e6": {
   "c": "Remplacez lors du prochain examen les distracteurs que personne n'a choisis.",
   "tr": "Hiç işaretlenmeyen çeldiricileri bir sonraki sınavda değiştirin."
@@ -1982,6 +2454,10 @@
  "9003838d2da03d0c": {
   "c": "<strong>Conditions d'inscription</strong><span>17 concours, 190 conditions ; chacune reliée à son article dans le texte officiel.</span>",
   "tr": "<strong>Başvuru şartları</strong><span>17 kolluk sınavı, 190 şart maddesi; her şart resmî metindeki maddesine bağlı.</span>"
+ },
+ "901af70b205e1744": {
+  "c": "Membres et personnel",
+  "tr": "Üye ve görevli"
  },
  "905dade0cf8a94c1": {
   "c": "Netice calcule la discrimination exactement ainsi, à partir de l'écart entre les 27 % supérieurs et les 27 % inférieurs, et donne aussi la corrélation item-total corrigée ; à côté de chaque question, il écrit sa signification, comme « Très bonne » ou « À revoir ».",
@@ -2015,6 +2491,10 @@
   "c": "Mélanger questions et choix, le corrigé, les trois erreurs les plus fréquentes et la prévention de la triche.",
   "tr": "Soruları ve şıkları karıştırma, cevap anahtarı, sık yapılan üç hata ve kopyayı önleme."
  },
+ "92342df8a46ef5d8": {
+  "c": "<b>Netice</b><span>Lit l'examen et prépare les bulletins avec la même liste</span>",
+  "tr": "<b>Netice</b><span>Aynı listeyle sınavı okur, karneyi hazırlar</span>"
+ },
  "92504b988747a40e": {
   "c": "<b>r = (proportion de bonnes réponses dans le groupe supérieur) − (proportion de bonnes réponses dans le groupe inférieur)</b>.",
   "tr": "<b>r = (üst grupta doğru yapanların oranı) − (alt grupta doğru yapanların oranı)</b>."
@@ -2039,6 +2519,18 @@
   "c": "Installe Netice Sınav sur ton appareil et fais ton premier examen blanc aujourd'hui",
   "tr": "Netice Sınav'ı cihazına kur, ilk denemeni bugün çöz"
  },
+ "94f104668c48b8f9": {
+  "c": "Netice Kitabe et Netice Künye ne demandent ni connexion Internet, ni abonnement, ni compte cloud. Vos données ne nous parviennent pas et nous ne pouvons pas les voir.",
+  "tr": "Netice Kitabe ve Netice Künye için internet bağlantısı, üyelik ya da bulut hesabı gerekmez. Kayıtlarınız bize gelmez, biz de göremeyiz."
+ },
+ "94f83303883ac4c9": {
+  "c": "Oui. Le nom et le logo de votre établissement figurent à l'écran, sur la carte de membre et sur les documents.",
+  "tr": "Evet. Ekranda, üye kartında ve belgelerde kurumunuzun adı ve logosu yer alır."
+ },
+ "9550c2db312fe350": {
+  "c": "Anglais",
+  "tr": "İngilizce"
+ },
  "957640d2ccae2f63": {
   "c": "<span><b>Netice :</b> lit en lot les PDF du scanner, reçoit les feuilles du téléphone par Wi-Fi ; rapports, bulletins et Excel en un clic.</span>",
   "tr": "<span><b>Netice:</b> tarayıcıdan gelen PDF'leri toplu okur, telefondan Wi-Fi ile kâğıt alır; raporlar, karneler ve Excel tek tıkla.</span>"
@@ -2055,6 +2547,14 @@
   "c": "<a href=\"index.html\">Accueil</a><span aria-hidden=\"true\">›</span><a href=\"sinav.html\">Netice Sınav</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Préparation gratuite aux examens</span>",
   "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"sinav.html\">Netice Sınav</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Ücretsiz sınav hazırlık</span>"
  },
+ "96750600cf0c93a3": {
+  "c": "Inventaire",
+  "tr": "Sayım"
+ },
+ "969150581546056f": {
+  "c": "Seulement pour la recherche ISBN, l'aperçu en ligne, l'e-mail et les SMS",
+  "tr": "Yalnız ISBN sorgusu, çevrimiçi ön izleme, e-posta ve SMS için"
+ },
  "969953de6c5ad0b7": {
   "c": "Pour les contrôles en classe, A et B suffisent généralement pour que des voisins aient des livrets différents. Dans les salles bondées ou avec des tables rapprochées, quatre livrets (A–D) compliquent encore la triche. Netice prépare jusqu'à huit versions de A à H.",
   "tr": "Sınıf sınavlarında yan yana oturan öğrencilerin farklı kitapçık alması için genellikle A ve B yeterlidir. Kalabalık salonlarda ya da sıralar yakınsa dört kitapçık (A–D) kopyayı daha da zorlaştırır. Netice A'dan H'ye sekize kadar tür hazırlar."
@@ -2062,6 +2562,10 @@
  "9699c4c2285d8e56": {
   "c": "Oui. Netice se télécharge gratuitement ; la lecture des grilles est toujours gratuite et illimitée. Points, net, classement, rapport d'examen et Excel sont gratuits aussi. Des fonctions comme le rapport de fin de période, les bulletins et l'envoi groupé aux parents sont dans Pro et ouvertes les 14 premiers jours sans données de carte.",
   "tr": "Evet. Netice ücretsiz iner; optik form okuma her zaman ücretsiz ve sınırsızdır. Puan, net, sıralama, sınav raporu ve Excel de ücretsizdir. Dönem sonu raporu, karneler ve velilere toplu gönderim gibi özellikler Pro'dadır ve ilk 14 gün kart bilgisi istenmeden açıktır."
+ },
+ "974d372417cbff0b": {
+  "c": "Vue d'ensemble de Netice Künye en anglais",
+  "tr": "Netice Künye'nin İngilizce genel bakış ekranı"
  },
  "977a66eb0bcd12e7": {
   "c": "Si la marque de livret est vide, double ou pâle, le livret qui correspond le mieux aux réponses est proposé et soumis à votre validation lors du contrôle.",
@@ -2075,13 +2579,29 @@
   "c": "<a href=\"#netice\">Avec Netice</a>",
   "tr": "<a href=\"#netice\">Netice ile</a>"
  },
+ "97f66ef8d4bcaa5d": {
+  "c": "Sur l'écran élève de la bibliothèque, il scanne sa carte et son livre et l'emprunte lui-même.",
+  "tr": "Kütüphanedeki öğrenci ekranında kartını ve kitabını okutup kendi ödünç alır."
+ },
  "97f8ec073ffac579": {
   "c": "Dans un examen à cinq choix où quatre fausses annulent une juste, cocher au hasard sans aucune connaissance ne fait ni monter ni baisser le net à long terme : l'espérance est proche de zéro. Mais si vous pouvez éliminer deux choix avec certitude, cocher l'un des trois restants fait gagner du net en moyenne. En bref : <b>si vous n'avez aucune idée, laissez vide ; si vous pouvez éliminer des choix, cochez.</b>",
   "tr": "Dört yanlışın bir doğruyu götürdüğü beş şıklı bir sınavda, hiçbir bilgi olmadan rastgele işaretlemek uzun vadede neti ne artırır ne azaltır: beklenen değer sıfıra yakındır. Ama iki şıkkı kesin eleyebildiyseniz, kalan üç şıktan birini işaretlemek ortalamada net kazandırır. Kısacası: <b>hiç fikriniz yoksa boş bırakın, şık eleyebildiyseniz işaretleyin.</b>"
  },
+ "98160e0d9570916b": {
+  "c": "Importez livres et membres depuis Excel, vos anciennes données depuis un fichier MARC.",
+  "tr": "Kitap ve üye listenizi Excel'den, eski kayıtlarınızı MARC dosyasından aktarın."
+ },
  "988822869748f72a": {
   "c": "Comment lire une grille de réponses avec un téléphone ? Guide pas à pas · Netice",
   "tr": "Telefonla optik form nasıl okunur? Adım adım rehber · Netice"
+ },
+ "98d03a7f99edcec7": {
+  "c": "Que deviennent les données si l'ordinateur tombe en panne ?",
+  "tr": "Bilgisayar bozulursa kayıtlar ne olur?"
+ },
+ "990168cf064497a7": {
+  "c": "<img alt=\"Netice Künye logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"><span class=\"eyebrow\">Netice Künye · Gestion des dossiers des élèves</span>",
+  "tr": "<img alt=\"Netice Künye logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"/><span class=\"eyebrow\">Netice Künye · Öğrenci bilgi sistemi</span>"
  },
  "99423b450fee249a": {
   "c": "Peut-on lire les feuilles avec une webcam sur l'ordinateur ?",
@@ -2090,6 +2610,14 @@
  "997ecaa0f21583ca": {
   "c": "<a href=\"sinav.html\"><img alt=\"\" height=\"32\" src=\"img/sinav/simge.png\" width=\"32\">Netice Sınav</a>",
   "tr": "<a href=\"sinav.html\"><img alt=\"\" height=\"32\" src=\"img/sinav/simge.png\" width=\"32\"/>Netice Sınav</a>"
+ },
+ "998f3529ee7e02c7": {
+  "c": "Pourquoi Netice Kitabe ?",
+  "tr": "Neden Netice Kitabe?"
+ },
+ "99ed24ebb4708def": {
+  "c": "Guides d'utilisation (PDF) et questions fréquentes de Netice Kitabe et Netice Künye : travail sans Internet, emplacement des données, votre nom et votre logo, sauvegarde, langues.",
+  "tr": "Netice Kitabe ve Netice Künye kullanma kılavuzları (PDF) ve sıkça sorulan sorular: internetsiz çalışma, kayıtların yeri, kendi adınız ve logonuz, yedekleme, diller."
  },
  "9a327f9ffe54ac5b": {
   "c": "Aptitudes générales et culture générale (licence, diplôme court, secondaire), Groupe A, EKPSS et HMGS ; cours, fiches et examens blancs pour toutes les matières.",
@@ -2119,6 +2647,10 @@
   "c": "Une minute avec Netice",
   "tr": "Netice ile bir dakikada"
  },
+ "9b3cc120ffa71b91": {
+  "c": "Les données restent sur votre ordinateur, pas sur le serveur d'un tiers. Prêts et retours continuent en cas de coupure d'Internet.",
+  "tr": "Kayıtlar başkasının sunucusunda değil, sizin bilgisayarınızda durur. İnternet kesildiğinde ödünç ve iade sürer."
+ },
  "9ba53882c3e24e3a": {
   "c": "Netice Kolluk : Bibliothèque des forces de l'ordre",
   "tr": "Netice Kolluk: Kolluk kütüphanesi"
@@ -2130,6 +2662,10 @@
  "9bc09d45f67e9144": {
   "c": "<a href=\"#ayirt\">Discrimination (r)</a>",
   "tr": "<a href=\"#ayirt\">Ayırt edicilik (r)</a>"
+ },
+ "9be4ec61d78a09bc": {
+  "c": "Combien ça coûte ?",
+  "tr": "Fiyatı ne kadar?"
  },
  "9c3d3ebccd091554": {
   "c": "Recevez l'analyse de votre prochain examen toute prête",
@@ -2151,6 +2687,10 @@
   "c": "<a href=\"index.html\">Accueil</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Guide de l'enseignant</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Grille de réponses gratuite</span>",
   "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Öğretmen rehberi</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Ücretsiz optik form</span>"
  },
+ "9cd1e3b3fc472ef4": {
+  "c": "Avant de vous décider",
+  "tr": "Karar vermeden önce"
+ },
  "9d396ff65094c932": {
   "c": "Sur quels appareils puis-je l'utiliser ?",
   "tr": "Hangi cihazlarda kullanabilirim?"
@@ -2158,6 +2698,10 @@
  "9dab397f24afb45a": {
   "c": "6. Après la lecture",
   "tr": "6. Okuduktan sonra"
+ },
+ "9de8b2fb2230362f": {
+  "c": "Couverture du guide de Netice Kitabe",
+  "tr": "Netice Kitabe kullanma kılavuzunun kapağı"
  },
  "9e12bfb3fbe315d9": {
   "c": "Lire",
@@ -2175,9 +2719,17 @@
   "c": "Lecture gratuite. Pro : bilan de fin de période, bulletins, livrets A–H, 50 questions IA par mois. Pro ouvert les 14 premiers jours.",
   "tr": "Okuma ücretsiz. Pro: dönem sonu raporu, karneler, A–H kitapçık, ayda 50 yapay zekâ sorusu. İlk 14 gün Pro açık."
  },
+ "9fa582bd3af30a7f": {
+  "c": "Quelle différence avec les logiciels en ligne ?",
+  "tr": "İnternetteki programlardan farkı ne?"
+ },
  "a02db0434c4690ca": {
   "c": "Outils gratuits",
   "tr": "Ücretsiz araçlar"
+ },
+ "a0a6d0247a538c6c": {
+  "c": "Logiciel Windows pour les bibliothèques d'écoles, d'associations, de fondations et d'établissements. Livres et membres, prêts et retours, lecture de codes-barres au téléphone, alertes de retard, inventaire et statistiques. Fonctionne sans Internet.",
+  "tr": "Okul, dernek, vakıf ve kurum kütüphaneleri için Windows programı. Kitap ve üye kaydı, ödünç ve iade, telefonla barkod okutma, gecikme uyarısı, sayım ve istatistik. İnternetsiz çalışır."
  },
  "a0b770e628d0d61f": {
   "c": "Outils de terrain, listes de contrôle et 56 procès-verbaux (export Word et PDF).",
@@ -2203,6 +2755,14 @@
   "c": "L'équipe Netice · 21 décembre 2026 · 5 min de lecture",
   "tr": "Netice ekibi · 21 Aralık 2026 · 5 dakikalık okuma"
  },
+ "a1e08079e4398ef6": {
+  "c": "Logo de Netice Künye",
+  "tr": "Netice Künye logosu"
+ },
+ "a229ae3c025b7f7b": {
+  "c": "Vous restaurez la dernière sauvegarde. Pour cela, choisissez dans les réglages une clé USB ou un dossier réseau comme second dossier de sauvegarde.",
+  "tr": "Son yedekten geri yüklersiniz. Bunun için ayarlardan ikinci yedek klasörünü USB bellek ya da ağ klasörü olarak seçin."
+ },
  "a240333836dee875": {
   "c": "<a href=\"#strateji\">Vide ou cocher ?</a>",
   "tr": "<a href=\"#strateji\">Boş mu, işaret mi?</a>"
@@ -2227,6 +2787,10 @@
   "c": "Imprimez la grille de réponses sur du papier A4 ordinaire avec n'importe quelle imprimante, puis lisez-la avec l'appareil photo du téléphone ou un scanner. Score, net, analyse par thème, bulletin et rapport aux parents sont prêts aussitôt.",
   "tr": "Optik formu her yazıcıdan normal A4 kâğıda basın, telefonun kamerasıyla ya da tarayıcıdan okutun. Puan, net, konu analizi, karne ve veli raporu anında hazır."
  },
+ "a36a44dbb74d8d40": {
+  "c": "Ce dont une bibliothèque a besoin toute l'année",
+  "tr": "Bir kütüphanenin yıl boyu ihtiyacı"
+ },
  "a37e26d437c478cc": {
   "c": "Netice de A à Z, en vidéos chapitre par chapitre.",
   "tr": "Netice'yi baştan sona, bölüm bölüm videolarla."
@@ -2235,9 +2799,21 @@
   "c": "Interprétation",
   "tr": "Yorum"
  },
+ "a4733d378918151d": {
+  "c": "Bibliothèque d'école, d'université, d'administration, d'entreprise, publique ou associative : choisissez votre type et adaptez les intitulés.",
+  "tr": "Okul, üniversite, kamu, şirket, halk ya da dernek kütüphanesi: türünüzü seçin, adlandırmaları kendinize göre değiştirin."
+ },
+ "a48443b0eb2b8485": {
+  "c": "Page élève : recherche dans le catalogue",
+  "tr": "Öğrenci sayfası: katalogda kitap arama"
+ },
  "a4976f3e3909744b": {
   "c": "Netice, l'application gratuite de lecture optique : imprimez la grille sur du A4 ordinaire et scannez-la avec l'appareil photo du téléphone ou en PDF scanné. Points, net, analyse d'items et bulletin en quelques secondes. Sans inscription.",
   "tr": "Ücretsiz optik okuyucu uygulaması Netice: optik formu normal A4'e basın, telefon kamerasıyla ya da taranmış PDF ile okutun. Puan, net, madde analizi ve karne saniyeler içinde. Kayıt gerekmez."
+ },
+ "a4e0042aa36f95c2": {
+  "c": "Accueil de Netice Kitabe : nombre de livres et de membres, retours en retard",
+  "tr": "Netice Kitabe ana sayfası: kitap ve üye sayıları, geciken iadeler"
  },
  "a4e62273785aca0c": {
   "c": "1. Indice de difficulté (p)",
@@ -2267,6 +2843,10 @@
   "c": "<a class=\"btn primary\" href=\"sinav.html\">Découvrir Netice Sınav</a><a class=\"btn ghost\" href=\"indir.html#sinav\">Télécharger</a>",
   "tr": "<a class=\"btn primary\" href=\"sinav.html\">Netice Sınav'ı incele</a><a class=\"btn ghost\" href=\"indir.html#sinav\">İndir</a>"
  },
+ "a82bf7afe39fdd91": {
+  "c": "Fonds, retards et historique des membres s'impriment ou s'exportent vers Excel.",
+  "tr": "Kitap varlığı, gecikenler ve üye geçmişi yazıcıdan ya da Excel olarak çıkar."
+ },
  "a874911e3df330cb": {
   "c": "<b>Touchez « Imprimer la grille ».</b> Une grille avec le nom de chaque élève, ou quatre grilles de quiz par page ; imprimez en lot plusieurs matières et classes dans un seul PDF.",
   "tr": "<b>\"Form yazdır\"a dokunun.</b> Her öğrenciye adı basılı form ya da bir sayfaya dört quiz formu; birden çok ders ve sınıfı tek PDF'te toplu basın."
@@ -2282,6 +2862,14 @@
  "a8bbc1d6174b7ec6": {
   "c": "Télécharger Netice Kolluk sur l'App Store",
   "tr": "Netice Kolluk'u App Store'dan indir"
+ },
+ "a98ac4ac919f13fd": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kitabe%20deneme%20s%C3%BCr%C3%BCm%C3%BC\">Demander la version d'essai</a><a class=\"btn ghost\" href=\"#ekranlar\">Voir les écrans</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kitabe%20deneme%20s%C3%BCr%C3%BCm%C3%BC\">Deneme sürümünü isteyin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a>"
+ },
+ "aa135ee1080dd787": {
+  "c": "Lecture d'un code-barres au téléphone",
+  "tr": "Telefonla barkod okutma"
  },
  "aa32f975c3b20926": {
   "c": "<img alt=\"\" aria-hidden=\"true\" height=\"40\" src=\"img/sinav/kolluk_simge.png\" width=\"40\"><span><b>Netice Kolluk</b><small>Pour les forces de l'ordre et les militaires</small></span>",
@@ -2299,9 +2887,17 @@
   "c": "Famille Netice · Enseignant · Élève · Forces de l'ordre",
   "tr": "Netice ailesi · Öğretmen · Öğrenci · Kolluk"
  },
+ "aaba812daa1d4e68": {
+  "c": "La page élève s'ouvre dans le navigateur du téléphone, sans application. Elle ne fonctionne que sur le réseau de votre établissement et n'est pas accessible de l'extérieur.",
+  "tr": "Öğrenci sayfası telefonun tarayıcısında açılır, uygulama indirilmez. Yalnız kurumunuzun kendi ağında çalışır, dışarıdan açılmaz."
+ },
  "aaf3a7e26d99c75f": {
   "c": "Téléchargez nos applications",
   "tr": "Uygulamalarımızı indirin"
+ },
+ "abadc58d39c85eb3": {
+  "c": "Quelle classe lit quoi : voyez-le en chiffres",
+  "tr": "Hangi sınıf ne okuyor, rakamla görün"
  },
  "ac0c61e2c5e6ee18": {
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Télécharger gratuitement</a> <a class=\"btn ghost btn-video\" data-video-pencere=\"\" href=\"#video-pencere\">Voir en 30 secondes</a>",
@@ -2311,6 +2907,10 @@
   "c": "Une feuille illisible ne se perd pas : Netice indique la raison (floue, pâle, carrés de coin invisibles…) et ce qu'il faut faire. Si vous le souhaitez, vous saisissez les réponses à la main.",
   "tr": "Okunamayan kâğıt kaybolmaz: Netice nedenini (bulanık, soluk, köşe kareleri görünmüyor…) ve ne yapmanız gerektiğini yazar. İsterseniz cevapları elle girersiniz."
  },
+ "acabd4b8de413dca": {
+  "c": "<span aria-hidden=\"true\" class=\"ku-s-img\"><img alt=\"\" height=\"44\" src=\"img/kurum/kitabe_simge.png\" width=\"44\"><img alt=\"\" height=\"44\" src=\"img/kurum/kunye_simge.png\" width=\"44\"></span><span class=\"ku-s-yazi\"><b>Je dirige une école ou un établissement</b><span>Netice Kitabe pour la bibliothèque et Netice Künye pour les dossiers des élèves</span></span><span class=\"hub-git\">Pour les établissements</span>",
+  "tr": "<span aria-hidden=\"true\" class=\"ku-s-img\"><img alt=\"\" height=\"44\" src=\"img/kurum/kitabe_simge.png\" width=\"44\"/><img alt=\"\" height=\"44\" src=\"img/kurum/kunye_simge.png\" width=\"44\"/></span><span class=\"ku-s-yazi\"><b>Okul ya da kurum yöneticisiyim</b><span>Kütüphane programı Netice Kitabe ve öğrenci bilgi sistemi Netice Künye</span></span><span class=\"hub-git\">Kurumlar için</span>"
+ },
  "acc00eba4ceed37c": {
   "c": "Netice Kolluk : Calculateur de délais",
   "tr": "Netice Kolluk: Süre hesaplayıcı"
@@ -2319,6 +2919,10 @@
   "c": "Négatif",
   "tr": "Negatif"
  },
+ "acdea3707dd62194": {
+  "c": "Le règlement turc des bibliothèques scolaires impose de gérer les prêts dans le système choisi par le ministère. Kitabe ne le remplace pas. Il convient aux associations, fondations, cours, entreprises et établissements d'enseignement hors MEB.",
+  "tr": "Okul Kütüphaneleri Yönetmeliği, ödünç işlemlerinin Bakanlığın belirlediği otomasyon sisteminde yapılmasını ister. Kitabe onun yerine geçmez. Dernek, vakıf, kurs, şirket ve MEB dışındaki eğitim kurumları için uygundur."
+ },
  "acfc059343f1f821": {
   "c": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/exam.png\" width=\"44\">Créez l'examen",
   "tr": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/exam.png\" width=\"44\"/>Sınavı oluşturun"
@@ -2326,6 +2930,10 @@
  "ad1e0d1fa7507f03": {
   "c": "<b>Grille de quiz courte</b> : quatre grilles sur un A4, jusqu'à 20 questions.",
   "tr": "<b>Kısa quiz formu</b>: bir A4'e dört form, 20 soruya kadar."
+ },
+ "ad249969da27d149": {
+  "c": "Vue d'ensemble de Netice Künye en arabe, de droite à gauche",
+  "tr": "Netice Künye'nin sağdan sola Arapça genel bakış ekranı"
  },
  "ad2fa6be52f30a00": {
   "c": "Internet",
@@ -2367,6 +2975,14 @@
   "c": "Calculatrice",
   "tr": "Hesaplayıcı"
  },
+ "b01e4f67e6c47515": {
+  "c": "17 rapports prêts à l'emploi",
+  "tr": "17 hazır rapor"
+ },
+ "b0d5c5f2a2be53b8": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kitabe%20deneme%20s%C3%BCr%C3%BCm%C3%BC\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">Écrire sur WhatsApp</a><a class=\"btn ghost\" href=\"kurumlar.html\">Autres logiciels pour établissements</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kitabe%20deneme%20s%C3%BCr%C3%BCm%C3%BC\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp'tan yazın</a><a class=\"btn ghost\" href=\"kurumlar.html\">Diğer kurum programları</a>"
+ },
  "b0e367594149e95f": {
   "c": "Le Pro d'une application vaut-il dans les autres ?",
   "tr": "Bir uygulamanın Pro'su diğerlerinde de geçerli mi?"
@@ -2403,6 +3019,14 @@
   "c": "Guides gratuits pour enseignants : lecture optique au téléphone, calculatrice de net, analyse d'items (difficulté, discrimination, KR-20) et préparation de livrets A–B.",
   "tr": "Öğretmenler için ücretsiz rehberler: telefonla optik form okuma, net hesaplama aracı, madde analizi (güçlük, ayırt edicilik, KR-20) ve A–B kitapçık hazırlama."
  },
+ "b39f83fb54d0001f": {
+  "c": "Importez vos livres et vos membres depuis Excel, et les données de votre ancien logiciel depuis un fichier MARC. Kitabe vous les montre d'abord et n'enregistre rien sans votre accord.",
+  "tr": "Kitap ve üye listenizi Excel'den, eski programınızın kayıtlarını MARC dosyasından alın. Kitabe önce size gösterir, siz onaylamadan kaydetmez."
+ },
+ "b3e938b56043aac2": {
+  "c": "Le travail de fin d'année est-il plus simple ?",
+  "tr": "Yıl sonu işleri kolaylaşır mı?"
+ },
  "b46dfdcec94c807d": {
   "c": "<b>Écrivez la lettre du livret sur la couverture et sur chaque page ;</b> vérifiez que la grille comporte un champ livret.",
   "tr": "<b>Kapakta ve her sayfada kitapçık harfini yazın;</b> optik formda kitapçık alanı olduğundan emin olun."
@@ -2410,6 +3034,10 @@
  "b4ce9a6e602ca1e7": {
   "c": "Des guides pratiques et gratuits pour chaque étape d'un examen, de la lecture des grilles au téléphone à l'interprétation de l'analyse d'items. Vous pouvez tous les appliquer sans Netice ; avec Netice, cela prend quelques minutes.",
   "tr": "Optik formu telefonla okumaktan madde analizini yorumlamaya kadar, sınav sürecinin her adımı için pratik ve ücretsiz rehberler. Hepsini Netice'yi kullanmadan da uygulayabilirsiniz; Netice ile dakikalar sürer."
+ },
+ "b4d88d23461cca03": {
+  "c": "L'élève cherche un livre et voit sa date de retour sur son téléphone, dans le réseau de l'établissement.",
+  "tr": "Öğrenci, kurumun ağındaki telefonundan kitap arar ve iade tarihini görür."
  },
  "b51753dc79ea2712": {
   "c": "Comment lire une grille de réponses avec un téléphone ?",
@@ -2451,6 +3079,10 @@
   "c": "<b>Distribuez-les en alternance</b> (A, B, A, B…) et rappelez aux élèves en début d'examen de cocher leur version de livret.",
   "tr": "<b>Dağıtırken sırayla verin</b> (A, B, A, B…) ve öğrencilere kitapçık türünü işaretlemelerini sınav başında hatırlatın."
  },
+ "b74fe6cef124f7db": {
+  "c": "Sauvegarde automatique",
+  "tr": "Otomatik yedek"
+ },
  "b7536bbe60f4b989": {
   "c": "Netice Sınav, l'application gratuite de préparation aux examens : cours, fiches essentielles, plus de 265 000 questions et examens blancs chronométrés pour le KPSS, le YKS (TYT-AYT), le LGS, l'ALES, le DGS, le YDS, l'ÖABT et 185 examens. Sans inscription.",
   "tr": "Netice Sınav ücretsiz sınav hazırlık uygulaması: KPSS, YKS (TYT-AYT), LGS, ALES, DGS, YDS, ÖABT ve 185 sınav için konu anlatımı, hap bilgi, 265.000'i aşkın soru ve süreli deneme. Kayıt gerekmez."
@@ -2459,17 +3091,33 @@
   "c": "<a href=\"#ornekler\">Grilles d'exemple</a>",
   "tr": "<a href=\"#ornekler\">Örnek formlar</a>"
  },
+ "b76a64345f2a64ae": {
+  "c": "Le turc, l'anglais, le français, l'arabe, l'azerbaïdjanais, le russe, l'espagnol, l'allemand, l'indonésien, le portugais, le chinois, le hindi, l'ourdou, le persan et l'ouzbek sont inclus. Vous pouvez ajouter une autre langue en traduisant les textes d'un fichier Excel.",
+  "tr": "Türkçe, İngilizce, Fransızca, Arapça, Azerbaycanca, Rusça, İspanyolca, Almanca, Endonezce, Portekizce, Çince, Hintçe, Urduca, Farsça ve Özbekçe hazır gelir. Başka bir dili, Excel dosyasındaki metinleri çevirerek siz ekleyebilirsiniz."
+ },
  "b7e3ab321d425c48": {
   "c": "Netice Kolluk : Annonces officielles",
   "tr": "Netice Kolluk: Resmî duyurular"
+ },
+ "b811e0f230a4a253": {
+  "c": "Scannez le livre, choisissez le membre ; date de retour, retard et état en rayon se mettent à jour tout seuls. École, fondation, association, commune ou entreprise : chaque bibliothèque l'utilise à son nom et avec son logo.",
+  "tr": "Kitabı okutun, üyeyi seçin; iade tarihi, gecikme ve raf durumu kendiliğinden işlesin. Okul, vakıf, dernek, belediye ya da şirket; her kütüphane kendi adı ve logosuyla kullanır."
  },
  "b81ddffa52187d32": {
   "c": "Législation, bibliothèque, outils de terrain et questions sont gratuits. Netice Kolluk Pro supprime la publicité, débloque la méthode de résolution pour chaque question et fait écouter la législation en voix studio. Pas d'offre forces de l'ordre séparée.",
   "tr": "Mevzuat, kütüphane, saha araçları ve sorular ücretsiz. Netice Kolluk Pro reklamları kaldırır, her soruda çözüm yolunu açar ve mevzuatı stüdyo sesiyle dinletir. Ayrı kolluk paketi yok."
  },
+ "b861f134f81dc9d7": {
+  "c": "Non",
+  "tr": "Hayır"
+ },
  "b8a261b35eb61ff4": {
   "c": "Windows et Mac",
   "tr": "Windows ve Mac"
+ },
+ "b8d7170a0f31346c": {
+  "c": "Vous choisissez le modèle le plus proche et adaptez épreuves et coefficients à votre règlement.",
+  "tr": "Hazır düzenlerden en yakınını seçer, sınavları ve ağırlıkları kendi yönetmeliğinize göre değiştirirsiniz."
  },
  "b8de4c7d7b7d805b": {
   "c": "Numéro d'élève : 6 ou 10 chiffres ; champs nom et prénom, classe/section et numéro d'identité.",
@@ -2486,6 +3134,10 @@
  "b941d46628e11225": {
   "c": "Grandes cases et nom de l'élève pour l'école primaire ; lisible avec un téléphone.",
   "tr": "İlkokul için büyük daireler ve öğrencinin adı; telefonla okunur."
+ },
+ "b97eeb0f52921b44": {
+  "c": "Relevé de notes, bulletin, note de synthèse, feuille d'émargement et procès-verbal de remise sortent du logiciel au nom de votre établissement.",
+  "tr": "Transkript, karne, bilgi notu, imza çizelgesi ve zimmet tutanağı kurumunuzun adıyla programdan çıkar."
  },
  "b9a2b4ffb6bec29f": {
   "c": "<b>Les corrigés restent identiques.</b> Le livret B est mélangé mais son corrigé n'est pas mis à jour ; tous ceux qui ont B obtiennent une mauvaise note.",
@@ -2523,6 +3175,10 @@
   "c": "Aucune feuille ne se perd. Netice conserve la page qu'il ne peut pas lire avec son image et indique la raison sur une ligne séparée : floue, pâle, sombre, basse résolution, carrés de coin invisibles ou page vide. Chaque raison est accompagnée d'une suggestion « Que faire ? ».",
   "tr": "Hiçbir kâğıt kaybolmaz. Netice okuyamadığı sayfayı görüntüsüyle saklar ve nedenini ayrı satırda yazar: bulanık, soluk, karanlık, düşük çözünürlük, köşe kareleri görünmüyor ya da sayfa boş. Her nedenin yanında \"Ne yapmalı?\" önerisi vardır."
  },
+ "bd0c671ac21a4468": {
+  "c": "Sur l'ordinateur installé, chiffrées",
+  "tr": "Kurulu bilgisayarda, şifreli"
+ },
  "bd3938818b23446c": {
   "c": "5–9 enseignants 25 %, 10–24 enseignants 35 %, 25–49 enseignants 45 % de remise. À partir de 50 enseignants, licence établissement et panneau d'administration.",
   "tr": "5–9 öğretmen %25, 10–24 öğretmen %35, 25–49 öğretmen %45 indirim. 50 ve üzeri öğretmende kurum lisansı ve yönetici paneli."
@@ -2546,6 +3202,10 @@
  "bdd0e142c49d4810": {
   "c": "Tout ce qu'offre la version gratuite, sans publicité",
   "tr": "Ücretsiz sürümdeki her şey, reklamsız"
+ },
+ "be35430eb937eaf2": {
+  "c": "Faut-il Internet ?",
+  "tr": "İnternet gerekir mi?"
  },
  "bec3df2b221837d2": {
   "c": "Non. Au YDS et à l'e-YDS, les mauvaises réponses n'annulent pas les bonnes ; le net est égal au nombre de bonnes réponses.",
@@ -2579,6 +3239,10 @@
   "c": "Le logiciel pour ordinateur est-il payant ?",
   "tr": "Bilgisayar programı ücretli mi?"
  },
+ "c2a5e76086328178": {
+  "c": "Un même logiciel, deux établissements. Les établissements et les données sont des exemples.",
+  "tr": "Aynı program, iki ayrı kurum. Kurumlar ve kayıtlar örnektir."
+ },
  "c36888486cf033d5": {
   "c": "Comment arrivent les mises à jour ?",
   "tr": "Program güncellemeleri nasıl gelir?"
@@ -2590,6 +3254,14 @@
  "c3fef802f6a22c31": {
   "c": "<a class=\"btn primary\" href=\"masaustu.html\">Découvrir les logiciels de bureau</a>",
   "tr": "<a class=\"btn primary\" href=\"masaustu.html\">Masaüstü programları incele</a>"
+ },
+ "c44d92bd933a8c57": {
+  "c": "Indiquez-nous le type d'établissement et le nombre de livres ou d'élèves. Nous vous montrerons tout en partage d'écran avec des données d'exemple.",
+  "tr": "Kurum türünüzü, kitap ya da öğrenci sayınızı yazın. Ekran paylaşarak örnek kayıtlarla gösterelim."
+ },
+ "c497243a3f765aeb": {
+  "c": "Établissements",
+  "tr": "Kurumlar"
  },
  "c5237c5e76c64c34": {
   "c": "Dans Netice, la difficulté (p), la discrimination (r), la fiabilité KR-20, l'erreur de mesure et l'analyse des distracteurs sont prêtes dans le rapport de chaque examen scanné. L'analyse par thème et par objectif, une carte thermique des thèmes et des suggestions « Que faire ? » les accompagnent. Vous annulez une question d'un seul geste ; toutes les notes sont recalculées.",
@@ -2611,6 +3283,10 @@
   "c": "Téléchargement gratuit, lecture gratuite",
   "tr": "Ücretsiz iner, okuma ücretsiz"
  },
+ "c5faf0a4eb92957a": {
+  "c": "Couverture du guide de Netice Künye",
+  "tr": "Netice Künye kullanma kılavuzunun kapağı"
+ },
  "c60a3fd1884383cd": {
   "c": "macOS 12 et versions ultérieures ; le même que sur le téléphone, sur l'ordinateur.",
   "tr": "macOS 12 ve üzeri; telefondakinin aynısı bilgisayarda."
@@ -2626,6 +3302,10 @@
  "c6624c8713dfeae8": {
   "c": "Selon le critère couramment utilisé, 0,40 et plus est une très bonne question, 0,30–0,39 bonne, 0,20–0,29 à revoir, et en dessous de 0,20 à supprimer ou réécrire. Une valeur négative montre que les bons élèves se sont davantage trompés sur la question.",
   "tr": "Yaygın kullanılan ölçüte göre 0,40 ve üstü çok iyi, 0,30–0,39 iyi, 0,20–0,29 düzeltilmesi gereken, 0,20 altı ise atılması ya da baştan yazılması gereken sorudur. Negatif değer, soruyu iyi öğrencilerin daha çok yanlış yaptığını gösterir."
+ },
+ "c66c60d9e166203c": {
+  "c": "<b>Nous cherchons un établissement pilote.</b> Künye n'est pas encore en vente. Nous l'essayons d'abord ensemble avec des données d'exemple. Aucune donnée réelle d'élève n'est saisie avant l'accord écrit de votre établissement et l'information sur la protection des données exigée dans votre pays (KVKK en Turquie).",
+  "tr": "<b>Pilot kurum arıyoruz.</b> Künye henüz satışta değil. Önce örnek kayıtlarla birlikte deneriz. Gerçek öğrenci bilgisi, kurumunuzun yazılı onayı ve ülkenizdeki veri koruma bilgilendirmesi (Türkiye'de KVKK) tamamlanmadan girilmez."
  },
  "c6766367cd16587f": {
   "c": "Quelle application me correspond ?",
@@ -2675,6 +3355,10 @@
   "c": "Netice Kolluk : Listes de contrôle",
   "tr": "Netice Kolluk: Kontrol listeleri"
  },
+ "ca7fe755a6a51a33": {
+  "c": "<span class=\"f-baslik\">Établissements</span><a href=\"kurumlar.html\">Pour les établissements</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Guides et questions</a><a href=\"fiyatlar.html#kurum\">Offre institution Netice</a>",
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
+ },
  "cac17ea3c2ccd8d7": {
   "c": "Accueil du logiciel Netice sur ordinateur : derniers examens, classes et raccourcis",
   "tr": "Netice bilgisayar programı ana sayfası: son sınavlar, sınıflar ve kısayollar"
@@ -2703,6 +3387,10 @@
   "c": "Livrets et banque de questions",
   "tr": "Kitapçık ve soru bankası"
  },
+ "cbd36feb2393f584": {
+  "c": "L'élève suit ses livres sur son téléphone",
+  "tr": "Öğrenci kendi kitabını telefonundan takip eder"
+ },
  "cc19728222f9381b": {
   "c": "Évaluation",
   "tr": "Ölçme"
@@ -2710,6 +3398,10 @@
  "cc3307579785a3cd": {
   "c": "Netice Kolluk Académie : institutions, erreurs fréquentes, idées reçues",
   "tr": "Netice Kolluk Akademi: teşkilatlar, sık hatalar, doğru bilinen yanlışlar"
+ },
+ "cc50ef232e3b118b": {
+  "c": "Chaque agent ne voit que les rubriques auxquelles il a droit.",
+  "tr": "Her görevli yalnız yetkili olduğu bölümü görür."
  },
  "cd93708085c18865": {
   "c": "Netice Kolluk : Législation",
@@ -2751,6 +3443,10 @@
   "c": "60 crédits d'IA par mois",
   "tr": "Ayda 60 yapay zekâ hakkı"
  },
+ "cf7ea21137b71d4a": {
+  "c": "Peut-on l'utiliser dans une école du ministère turc de l'Éducation nationale (MEB) ?",
+  "tr": "Türkiye'de MEB'e bağlı okulda kullanabilir miyiz?"
+ },
  "cf91baed6b16eff2": {
   "c": "Bulletins, analyses, livrets et impressions d'examens.",
   "tr": "Karne, analiz, kitapçık ve sınav çıktıları."
@@ -2766,6 +3462,10 @@
  "d11007ba8130c81e": {
   "c": "Pas à pas sur les lieux : guide des infractions, calcul des délais, liste de contrôle, procès-verbaux et interprète.",
   "tr": "Olay yerinde adım adım: suç ve vaka rehberi, süre hesabı, kontrol listesi, tutanak ve tercüman."
+ },
+ "d13aed42ec2aa1a9": {
+  "c": "Réglages des notes de Netice Künye : modèles prêts, notes et coefficients",
+  "tr": "Netice Künye not sistemi ayarları: hazır düzenler, notlar ve ağırlıkları"
  },
  "d1444e3293fa5f09": {
   "c": "YDS et YÖKDİL",
@@ -2839,6 +3539,10 @@
   "c": "Préparation aux concours avec cours, fiches essentielles et questions aux réponses justifiées.",
   "tr": "Ders anlatımı, hap bilgi ve gerekçeli cevaplı sorularla sınava hazırlık."
  },
+ "d773a5d417d9a2e0": {
+  "c": "Ne courez plus après les livres en retard",
+  "tr": "Geciken kitabı siz aramayın"
+ },
  "d7833a790ce3071a": {
   "c": "Télécharger Netice Kolluk sur le Microsoft Store",
   "tr": "Netice Kolluk'u Microsoft Store'dan indir"
@@ -2859,9 +3563,17 @@
   "c": "<span class=\"f-baslik\">Apprendre</span><a aria-current=\"page\" href=\"rehber.html\">Guide de l'enseignant</a><a href=\"optik-form.html\">Grille de réponses gratuite</a><a href=\"kilavuzlar.html\">Guides d'utilisation</a><a href=\"akademi.html\">Netice Académie</a><a href=\"ekranlar.html\">Écrans</a><a href=\"ornek-raporlar.html\">Exemples de documents</a><a href=\"ozellikler.html\">Fonctionnalités de Netice</a><a href=\"neden-netice.html\">Pourquoi Netice ?</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a aria-current=\"page\" href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
  },
+ "d7f12d197109bbdc": {
+  "c": "Les questions de votre service informatique",
+  "tr": "Bilgi işlemin soracağı sorular"
+ },
  "d81f8b2ad3b11858": {
   "c": "<b>Scannez après l'examen.</b> Lisez en série avec l'appareil photo du téléphone ou lisez en lot un PDF scanné dans le programme pour ordinateur.",
   "tr": "<b>Sınavdan sonra okutun.</b> Telefonun kamerasıyla seri okuyun ya da taranmış PDF'i bilgisayar programında toplu okutun."
+ },
+ "d823891835ea5d01": {
+  "c": "Les autres ordinateurs du même réseau se connectent par le navigateur.",
+  "tr": "Aynı ağdaki diğer bilgisayarlar tarayıcıdan bağlanır."
  },
  "d824a36b8025b568": {
   "c": "Existe-t-il une grille adaptée aux élèves du primaire ?",
@@ -2891,6 +3603,10 @@
   "c": "Les trois applications sont gratuites ; chacune vient du store officiel de l'appareil pour téléphone, tablette et ordinateur. Pas besoin de créer un compte ni de donner une carte bancaire.",
   "tr": "Üç uygulama da ücretsiz iner; her biri telefon, tablet ve bilgisayar için o cihazın resmî mağazasından gelir. Hesap açmanız ya da kart bilgisi vermeniz gerekmez."
  },
+ "d9746decc26f0d4f": {
+  "c": "Fonctionne sans Internet, <span class=\"mint\">les données restent chez vous.</span>",
+  "tr": "İnternetsiz çalışır, <span class=\"mint\">kayıtlar sizde kalır.</span>"
+ },
  "d98a5f43bdf06828": {
   "c": "<a href=\"#nasil\">La lecture en trois étapes</a>",
   "tr": "<a href=\"#nasil\">Üç adımda okuma</a>"
@@ -2902,6 +3618,10 @@
  "d9a48e64bd810edd": {
   "c": "<span>Sans inscription</span><span>Lecture gratuite et illimitée</span><span>Fonctionne hors ligne</span><span>Vos données restent sur votre appareil</span>",
   "tr": "<span>Kayıt gerekmez</span><span>Okuma ücretsiz ve sınırsız</span><span>İnternetsiz çalışır</span><span>Verileriniz cihazınızda</span>"
+ },
+ "da6fee1c0a96241e": {
+  "c": "Arabe, de droite à gauche",
+  "tr": "Arapça, sağdan sola"
  },
  "da84d66e2596a1a6": {
   "c": "Un seul Pro, tous les concours des forces de l'ordre inclus",
@@ -2934,6 +3654,10 @@
  "dbe09e6edda7a2de": {
   "c": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/classes.png\" width=\"44\">Ajoutez votre classe",
   "tr": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/classes.png\" width=\"44\"/>Sınıfınızı ekleyin"
+ },
+ "dc75739c8a9c5fce": {
+  "c": "Oui. Le logiciel s'ouvre en 15 langues et ne demande ni Internet ni compte propre à la Turquie. Le guide détaillé est en turc et en anglais, le guide court en 15 langues. L'envoi de SMS n'a pas encore été testé avec un vrai compte ; nous le vérifierons ensemble pendant l'essai.",
+  "tr": "Evet. Program 15 dilde açılır; internet ya da Türkiye'ye özel bir hesap gerektirmez. Ayrıntılı kılavuz Türkçe ve İngilizce, kısa kılavuz 15 dildedir. SMS bağlantıları henüz gerçek hesapla denenmedi, deneme sürecinde birlikte sınarız."
  },
  "dc76e1a834514ec5": {
   "c": "Non. Du papier A4 blanc ordinaire et une impression noir et blanc suffisent. Les élèves noircissent entièrement la case au crayon à papier ou au stylo à bille foncé.",
@@ -2971,13 +3695,41 @@
   "c": "Banque de questions, livrets de A à H, export Word et IA du thème à l'examen.",
   "tr": "Soru bankası, A'dan H'ye kitapçık, Word çıktısı ve yapay zekâ ile konudan sınava."
  },
+ "de8c059c0b392089": {
+  "c": "Pas de lecteur de codes-barres ? Utilisez l'appareil photo du téléphone.",
+  "tr": "Barkod okuyucunuz yoksa telefonunuzun kamerasını kullanın."
+ },
  "df15c38b8b014739": {
   "c": "Quelle application sur quel appareil ?",
   "tr": "Hangi uygulama hangi cihazda?"
  },
+ "df37b7a6c6ee2483": {
+  "c": "Voyez d'un coup d'œil qui a quel livre",
+  "tr": "Hangi kitap kimde, bir bakışta görün"
+ },
+ "df42b47be33d8658": {
+  "c": "Guides et questions fréquentes",
+  "tr": "Kılavuzlar ve sıkça sorulan sorular"
+ },
  "df6d6014d500cc56": {
   "c": "La bibliothèque en texte intégral de 266 textes officiels (lois, règlements, circulaires présidentielles), les outils de terrain et les procès-verbaux sont dans l'application Netice Kolluk.",
   "tr": "266 resmî metnin (kanun, yönetmelik, Cumhurbaşkanlığı genelgesi) tam metin kütüphanesi, saha araçları ve tutanaklar Netice Kolluk uygulamasında."
+ },
+ "df9ed95b2f07cf51": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">Écrire sur WhatsApp</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp'tan yazın</a>"
+ },
+ "e05d93dff757c9b7": {
+  "c": "Importez votre liste",
+  "tr": "Listenizi aktarın"
+ },
+ "e098940c347f347b": {
+  "c": "Tout le parcours de l'élève dans un seul dossier",
+  "tr": "Öğrencinin bütün geçmişi tek dosyada"
+ },
+ "e1355baf8ce5336a": {
+  "c": "Peut-on l'utiliser hors de Turquie ?",
+  "tr": "Türkiye dışında kullanabilir miyiz?"
  },
  "e13b92864fc7a9fe": {
   "c": "macOS 12 Monterey et ultérieur",
@@ -2994,6 +3746,10 @@
  "e1b0e826cc5a1850": {
   "c": "Lié à un bureau",
   "tr": "Masaya bağlı"
+ },
+ "e1b165c9d480a66c": {
+  "c": "15 langues ; d'autres peuvent être ajoutées",
+  "tr": "15 dil; başka dil eklenebilir"
  },
  "e241da378a4a012a": {
   "c": "15 langues, tous les pays",
@@ -3014,6 +3770,10 @@
  "e3927f6a9b9c2dd0": {
   "c": "Le Microsoft Store et le Mac App Store installent les mises à jour automatiquement. À chaque nouvelle version, une carte « Nouveautés » apparaît sur l'accueil du logiciel.",
   "tr": "Microsoft Store ve Mac App Store güncellemeleri kendiliğinden kurar. Yeni sürüm geldiğinde programın ana sayfasında \"Yenilikler\" kartı çıkar."
+ },
+ "e3b09470336cd335": {
+  "c": "Essayez Kitabe sur vos propres rayons",
+  "tr": "Kitabe'yi kendi raflarınızda deneyin"
  },
  "e3ec4475fef6e090": {
   "c": "<strong>Étapes de l'affaire</strong><span>Des lieux jusqu'à l'audition, pas à pas ; à chaque étape, l'article de référence.</span>",
@@ -3039,6 +3799,10 @@
   "c": "Fonctionnalités et tarifs de Netice · lecteur optique pour les enseignants",
   "tr": "Netice özellikleri ve fiyatları · öğretmenler için optik okuyucu"
  },
+ "e4c144c0bbad0a23": {
+  "c": "Prêtez votre premier livre le jour même",
+  "tr": "İlk kitabı aynı gün ödünç verin"
+ },
  "e4d510ca1f5e49ce": {
   "c": "Il fonctionne sur les téléphones et tablettes Android 7.0 ou plus récents, l'iPhone et l'iPad sous iOS 15 ou plus récent, Windows 10 et 11, et les Mac sous macOS 12 ou plus récent. Chacun se télécharge depuis le store officiel de l'appareil.",
   "tr": "Android 7.0 ve üzeri telefon ve tabletlerde, iOS 15 ve üzeri iPhone ve iPad'de, Windows 10 ve 11'de, macOS 12 ve üzeri Mac'lerde çalışır. Her biri o cihazın resmî mağazasından iner."
@@ -3050,6 +3814,10 @@
  "e51ee7c0134df220": {
   "c": "<a href=\"rehber-kitapcik-turleri.html\">Comment préparer les livrets A et B ?</a>",
   "tr": "<a href=\"rehber-kitapcik-turleri.html\">A ve B kitapçık nasıl hazırlanır?</a>"
+ },
+ "e5531087de7e2204": {
+  "c": "Une liste Excel ne suffit-elle pas ?",
+  "tr": "Excel listesi yetmiyor mu?"
  },
  "e5e0c2cd9a68169b": {
   "c": "Dernière mise à jour : 21 décembre 2026. En bref : Netice ne demande aucun compte, n'envoie pas les données des élèves à son propre serveur, tout reste sur votre appareil.",
@@ -3066,6 +3834,10 @@
  "e68b46e1a66ba508": {
   "c": "<a href=\"rehber-telefonla-optik-okuma.html\">Comment lire une grille de réponses avec un téléphone ?</a>",
   "tr": "<a href=\"rehber-telefonla-optik-okuma.html\">Telefonla optik form nasıl okunur?</a>"
+ },
+ "e6c470d33c5d2fae": {
+  "c": "Les sauvegardes se font toutes seules ; une seconde copie peut aller sur une clé USB ou un dossier réseau.",
+  "tr": "Yedekler kendiliğinden alınır; ikinci kopya USB belleğe ya da ağ klasörüne yazılabilir."
  },
  "e6cf8ac431ae8ba7": {
   "c": "<span class=\"f-baslik\">Apprendre</span><a href=\"rehber.html\">Guide de l'enseignant</a><a href=\"optik-form.html\">Grille de réponses gratuite</a><a href=\"kilavuzlar.html\">Guides d'utilisation</a><a aria-current=\"page\" href=\"akademi.html\">Netice Académie</a><a href=\"ekranlar.html\">Écrans</a><a href=\"ornek-raporlar.html\">Exemples de documents</a><a href=\"ozellikler.html\">Fonctionnalités de Netice</a><a href=\"neden-netice.html\">Pourquoi Netice ?</a>",
@@ -3119,6 +3891,10 @@
   "c": "Guide · Préparation d'examen",
   "tr": "Rehber · Sınav hazırlama"
  },
+ "e923aef4792b90db": {
+  "c": "Sur l'écran, les cartes et les documents",
+  "tr": "Ekran, kart ve belgelerde"
+ },
  "e931b9e513d66e41": {
   "c": "macOS 12 et versions ultérieures ; Apple Silicon et Intel.",
   "tr": "macOS 12 ve üzeri; Apple Silicon ve Intel."
@@ -3130,6 +3906,14 @@
  "e9d43ddc8301b2f7": {
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Télécharger gratuitement</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Comment ça marche ?</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Nasıl çalışır?</a>"
+ },
+ "eac6ada247d38935": {
+  "c": "Voyons ensemble ce qui convient à votre établissement",
+  "tr": "Kurumunuza hangisi uyar, birlikte bakalım"
+ },
+ "eb152c9840ef8870": {
+  "c": "Choisissez votre pays, le papier A4 ou Letter et votre calendrier de jours fériés.",
+  "tr": "Ülkenizi, A4 ya da Letter kâğıdı ve tatil takviminizi seçin."
  },
  "eb61a40958815b6a": {
   "c": "<a href=\"netice-kolluk.html\">Netice Kolluk</a> pour les examens de police, de gendarmerie, militaires et autres examens de sécurité ; la <a href=\"sinav.html#sinavlar\">liste complète des examens</a> pour l'IELTS, le TOEFL, le SAT et d'autres examens dans le monde.",
@@ -3195,6 +3979,10 @@
   "c": "Juste<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\">",
   "tr": "Doğru<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\"/>"
  },
+ "eff5950f3b9e0236": {
+  "c": "Quel que soit votre pays, gardez votre organisation",
+  "tr": "Hangi ülkede olursanız olun, kendi düzeninizle"
+ },
  "f001a4764d42cd46": {
   "c": "Cours, fiches essentielles, plus de 265 000 questions et examens blancs chronométrés pour 185 examens. Cours, questions et examens blancs gratuits.",
   "tr": "185 sınav için konu anlatımı, hap bilgi, 265.000'i aşkın soru ve süreli deneme. Konular, sorular ve denemeler ücretsiz."
@@ -3202,6 +3990,18 @@
  "f0067647c64f8067": {
   "c": "<a href=\"#hazirlik\">La bonne impression</a>",
   "tr": "<a href=\"#hazirlik\">Doğru baskı</a>"
+ },
+ "f016c20fad4b6c16": {
+  "c": "Les rappels sont désactivés au départ ; vous les activez quand vous voulez.",
+  "tr": "Hatırlatma kapalı gelir, istediğinizde açarsınız."
+ },
+ "f029a5400250ac64": {
+  "c": "<a class=\"btn primary\" href=\"kurum-yardim.html#kitabe\">Télécharger le guide</a><a class=\"btn ghost\" href=\"kurum-yardim.html#kitabe\">Toutes les questions</a>",
+  "tr": "<a class=\"btn primary\" href=\"kurum-yardim.html#kitabe\">Kılavuzu indirin</a><a class=\"btn ghost\" href=\"kurum-yardim.html#kitabe\">Bütün sorular</a>"
+ },
+ "f044f4170de21ab8": {
+  "c": "Étiquettes et cartes",
+  "tr": "Etiket ve kart"
  },
  "f04b97380426560f": {
   "c": "Quand tu choisis ton examen, la carte des thèmes, le calcul du net (y compris la règle d'annulation des justes par les fausses) et le compte à rebours du jour J sont configurés pour cet examen.",
@@ -3243,6 +4043,10 @@
   "c": "<a href=\"#okunamayan\">Feuilles illisibles</a>",
   "tr": "<a href=\"#okunamayan\">Okunamayan kâğıt</a>"
  },
+ "f3056ccc3fa86546": {
+  "c": "Avec la version d'essai, le message « Windows a protégé votre ordinateur » peut apparaître, car le fichier d'installation n'est pas encore signé. Ne téléchargez le fichier que depuis le lien que nous vous envoyons.",
+  "tr": "Deneme sürümünde \"Windows bilgisayarınızı korudu\" uyarısı çıkabilir, çünkü kurulum dosyası henüz imzalı değildir. Dosyayı yalnız bizim gönderdiğimiz bağlantıdan indirin."
+ },
  "f31c078f0493aac2": {
   "c": "<a class=\"btn primary\" href=\"#indir\">Télécharger gratuitement</a> <a class=\"btn ghost\" href=\"#kilavuz\">Guide d'utilisation</a> <a class=\"btn ghost\" href=\"#sinavlar\">Quels concours ?</a> <a class=\"btn ghost\" href=\"#videolar\">Voir les vidéos</a> <a class=\"btn ghost\" href=\"ekranlar.html?urun=kolluk#kolluk-mevzuat\">Captures d'écran</a>",
   "tr": "<a class=\"btn primary\" href=\"#indir\">Ücretsiz indir</a> <a class=\"btn ghost\" href=\"#kilavuz\">Kullanım kılavuzu</a> <a class=\"btn ghost\" href=\"#sinavlar\">Hangi sınavlar?</a> <a class=\"btn ghost\" href=\"#videolar\">Videoları izle</a> <a class=\"btn ghost\" href=\"ekranlar.html?urun=kolluk#kolluk-mevzuat\">Ekran görüntüleri</a>"
@@ -3266,6 +4070,10 @@
  "f3d21515a83ec90a": {
   "c": "Lecteur optique de bureau",
   "tr": "Masaüstü optik okuyucu cihaz"
+ },
+ "f3f0b6399c7d23f8": {
+  "c": "Netice Kitabe",
+  "tr": "Netice Kitabe"
  },
  "f465aa2641ddd5db": {
   "c": "<img alt=\"Netice Sınav logosu\" class=\"ikon lg\" height=\"64\" src=\"img/sinav/simge.png\" width=\"64\"><span class=\"eyebrow hub-mavi\">Pour les élèves et les candidats · Netice Sınav</span>",
@@ -3291,6 +4099,10 @@
   "c": "On achète l'appareil et souvent une licence logicielle",
   "tr": "Cihaz ve çoğu zaman yazılım lisansı satın alınır"
  },
+ "f62010f2a30aa04f": {
+  "c": "Comme un logiciel fait pour votre bibliothèque",
+  "tr": "Kendi kütüphanenizin programı gibi"
+ },
  "f62eb22846a98d32": {
   "c": "Rapport d'examen, bulletins, comparaison des classes et plus ; en PDF.",
   "tr": "Sınav raporu, karne, şube karşılaştırması ve daha fazlası; PDF olarak."
@@ -3303,6 +4115,10 @@
   "c": "Transférez avec un fichier de sauvegarde",
   "tr": "Yedek dosyasıyla taşıyın"
  },
+ "f72154af9b8e7bd6": {
+  "c": "Pourquoi Netice Künye ?",
+  "tr": "Neden Netice Künye?"
+ },
  "f72d66c3bd9ad0ca": {
   "c": "Les questions apparaissent en même temps sur tous les écrans ; une réponse juste et rapide rapporte plus de points, et une série de bonnes réponses donne un bonus.",
   "tr": "Sorular herkesin ekranına aynı anda gelir; doğru ve hızlı cevap daha çok puan alır, üst üste doğru seriye ek puan kazandırır."
@@ -3310,6 +4126,10 @@
  "f75053eff56ef6cf": {
   "c": "Application de lecture optique : votre téléphone suffit · Netice",
   "tr": "Optik okuyucu uygulaması: telefonunuz yeter · Netice"
+ },
+ "f764e953127aa5dd": {
+  "c": "L'e-mail demande le compte de messagerie de votre établissement ; les SMS, un compte chez Netgsm, Twilio ou un service similaire.",
+  "tr": "E-posta için kurumunuzun posta hesabı, SMS için Netgsm, Twilio ya da benzeri bir hizmette hesap gerekir."
  },
  "f769836e3ae5cbbf": {
   "c": "<a href=\"#kr20\">KR-20 et erreur de mesure</a>",
@@ -3339,6 +4159,18 @@
   "c": "<a class=\"btn primary\" href=\"netice-kolluk.html\">Découvrir Netice Kolluk</a><a class=\"btn ghost\" href=\"indir.html#kolluk\">Télécharger</a>",
   "tr": "<a class=\"btn primary\" href=\"netice-kolluk.html\">Netice Kolluk'u incele</a><a class=\"btn ghost\" href=\"indir.html#kolluk\">İndir</a>"
  },
+ "f88daa8bcd7505a8": {
+  "c": "Votre nom, votre logo",
+  "tr": "Adı sizin, logosu sizin"
+ },
+ "f89153feffa00628": {
+  "c": "Présentez votre établissement",
+  "tr": "Kurumunuzu tanıtın"
+ },
+ "f91cd5d7e4ff7d08": {
+  "c": "Un livre déjà prêté peut être réservé.",
+  "tr": "Başkasındaki kitap ayırtılabilir."
+ },
  "f93786ffa94bb49b": {
   "c": "Comment préparer les livrets A et B ?",
   "tr": "A ve B kitapçık nasıl hazırlanır?"
@@ -3354,6 +4186,10 @@
  "f9d2f59bb27e4656": {
   "c": "Logo de Netice",
   "tr": "Netice logosu"
+ },
+ "f9dffd46428cd555": {
+  "c": "Vous l'essayez d'abord avec des données d'exemple. Un guide illustré en turc et en anglais est fourni.",
+  "tr": "Önce örnek kayıtlarla denersiniz. Resimli Türkçe ve İngilizce kılavuz birlikte gelir."
  },
  "fa074d81ce40c9c9": {
   "c": "Lire des grilles de réponses au téléphone en trois étapes",
@@ -3371,6 +4207,10 @@
   "c": "Où obtenir gratuitement des grilles de réponses ?",
   "tr": "Optik formu nereden ücretsiz alabilirim?"
  },
+ "fb0139bd9308e40d": {
+  "c": "<span class=\"f-baslik\">Établissements</span><a href=\"kurumlar.html\">Pour les établissements</a><a aria-current=\"page\" href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Guides et questions</a><a href=\"fiyatlar.html#kurum\">Offre institution Netice</a>",
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a aria-current=\"page\" href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
+ },
  "fb1f7b8f1ffd3669": {
   "c": "4. Fiabilité KR-20 et erreur de mesure",
   "tr": "4. KR-20 güvenilirlik ve ölçme hatası"
@@ -3387,6 +4227,10 @@
   "c": "Accueil du logiciel Netice Sınav sur ordinateur",
   "tr": "Netice Sınav bilgisayar programı ana sayfası"
  },
+ "fc73290fa8576d9f": {
+  "c": "Utilisez Dewey, la CDU, la LC ou votre propre classification.",
+  "tr": "Dewey, UDC, LC ya da kendi sınıflamanızı kullanın."
+ },
  "fc902b7079ea0ab5": {
   "c": "ALES et DGS",
   "tr": "ALES ve DGS"
@@ -3394,6 +4238,10 @@
  "fc91ed57d53b2f5b": {
   "c": "Les trois applications se téléchargent-elles séparément ?",
   "tr": "Üç uygulama ayrı mı iner?"
+ },
+ "fc997878093b5ce8": {
+  "c": "Faut-il acheter du matériel ?",
+  "tr": "Yeni cihaz almamız gerekir mi?"
  },
  "fcf69fe00835495d": {
   "c": "Préparation d'examen · 5 min",
@@ -3438,6 +4286,10 @@
  "ff6f900b9c62cc9e": {
   "c": "<span><b>Netice Sınav :</b> cours sur grand écran, panneau Toutes les questions toujours ouvert pendant les examens blancs ; réponses avec ← → et les touches A–E.</span>",
   "tr": "<span><b>Netice Sınav:</b> konu anlatımı geniş ekranda, denemede Tüm sorular paneli hep açık; ← → ve A–E tuşlarıyla çözüm.</span>"
+ },
+ "ffdba1ec7c63a679": {
+  "c": "Si vous le souhaitez, l'élève ne voit que ses propres notes avec son code. Cette fonction est désactivée au départ.",
+  "tr": "İsterseniz öğrenci, kendi koduyla yalnız kendi notlarını görür. Bu özellik kapalı gelir."
  },
  "fffb0548e125713d": {
   "c": "Le prix dépend du pays ; l'application et le store affichent le prix de votre pays, dans votre devise.",

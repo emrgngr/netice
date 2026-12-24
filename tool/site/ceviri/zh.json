@@ -23,6 +23,10 @@
   "c": "Netice Kolluk：执勤",
   "tr": "Netice Kolluk: Saha"
  },
+ "01afafb65600cfa1": {
+  "c": "不连接互联网，学生记录加密保存在电脑上。如果希望学生在机构网站上查看成绩，由您自己把为此准备的加密包上传到网站。",
+  "tr": "İnternete bağlanmaz, öğrenci kayıtları bilgisayarda şifreli saklanır. Öğrenciler notlarını kurumun sitesinden görsün isterseniz, bunun için hazırlanan şifreli paketi siteye siz yüklersiniz."
+ },
  "0277b7142df10aea": {
   "c": "还包含面向警察、宪兵和军队考试的 Netice Kolluk 板块。",
   "tr": "Polis, jandarma ve askerî sınavlar için Netice Kolluk bölümü de içinde."
@@ -83,9 +87,17 @@
   "c": "<button aria-pressed=\"true\" data-urun=\"netice\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/simge.png\" width=\"28\"><span>Netice<small>光学阅卷与分析</small></span></button> <button aria-pressed=\"false\" data-urun=\"sinav\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/sinav/simge.png\" width=\"28\"><span>Netice Sınav<small>备考</small></span></button> <button aria-pressed=\"false\" data-urun=\"kolluk\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/sinav/kolluk_simge.png\" width=\"28\"><span>Netice Kolluk<small>警察、宪兵、军人</small></span></button>",
   "tr": "<button aria-pressed=\"true\" data-urun=\"netice\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/simge.png\" width=\"28\"/><span>Netice<small>Optik okuma ve analiz</small></span></button> <button aria-pressed=\"false\" data-urun=\"sinav\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/sinav/simge.png\" width=\"28\"/><span>Netice Sınav<small>Sınava hazırlık</small></span></button> <button aria-pressed=\"false\" data-urun=\"kolluk\" type=\"button\"><img alt=\"\" aria-hidden=\"true\" height=\"28\" src=\"img/sinav/kolluk_simge.png\" width=\"28\"/><span>Netice Kolluk<small>Polis, jandarma, askerî</small></span></button>"
  },
+ "052c274b34b422cd": {
+  "c": "文件还要手工准备吗？",
+  "tr": "Belgeleri yine elle mi hazırlayacağız?"
+ },
  "05346ece7864f207": {
   "c": "<span>无需注册</span><span>离线可用</span><span>15 种语言</span><span>Android、iPhone、iPad、Windows、Mac</span>",
   "tr": "<span>Kayıt gerekmez</span><span>İnternetsiz çalışır</span><span>15 dil</span><span>Android, iPhone, iPad, Windows, Mac</span>"
+ },
+ "053898e87fb33864": {
+  "c": "逾期图书连同天数集中在一张清单里。可批量打印通知，或通过邮件和短信发送提醒。",
+  "tr": "Gecikenler gün sayısıyla tek listede. Uyarı yazılarını toplu yazdırın ya da hatırlatmayı e-posta ve SMS ile gönderin."
  },
  "05eaf0bbb1044d49": {
   "c": "安装",
@@ -98,6 +110,10 @@
  "06ba62875b8d7448": {
   "c": "主题、题目和模拟考试免费；Pro 每年 349 TL。",
   "tr": "Konular, sorular ve denemeler ücretsiz; Pro yıllık 349 TL."
+ },
+ "06de587ac0fcf418": {
+  "c": "使用示例基金会名称、徽标和绿色的 Netice Kitabe",
+  "tr": "Netice Kitabe, örnek bir vakfın adı, logosu ve yeşil rengiyle"
  },
  "06e860e97425d229": {
   "c": "在 Mac App Store 下载 Netice",
@@ -171,6 +187,10 @@
   "c": "题目数量：1–160；选项数量：2–5（从 A–B 到 A–E）。",
   "tr": "Soru sayısı: 1–160; şık sayısı: 2–5 (A–B'den A–E'ye)."
  },
+ "0b632742a383b8d7": {
+  "c": "可按学期、班级、类别和读者类型筛选。",
+  "tr": "Dönem, sınıf, kategori ve üye türüne göre süzülür."
+ },
  "0b65a1c1864bf668": {
   "c": "每款应用都有 15 种语言的使用指南和分章节视频；也可在应用内打开。",
   "tr": "Her uygulamanın 15 dilde kullanım kılavuzu ve bölüm bölüm videoları var; uygulamanın içinden de açılır."
@@ -199,6 +219,14 @@
   "c": "可以在答题卡上打印学生姓名吗？",
   "tr": "Formda öğrencinin adı yazılı olabilir mi?"
  },
+ "0c9e421bfcd4947c": {
+  "c": "面向机构",
+  "tr": "Kurumlar için"
+ },
+ "0d74c431f12db50d": {
+  "c": "某市政的公共图书馆",
+  "tr": "Bir belediyenin halk kitaplığı"
+ },
  "0df7d03b3c127447": {
   "c": "<strong>检查清单</strong><span>拘捕、搜查、扣押：一步都不漏。</span>",
   "tr": "<strong>Kontrol listeleri</strong><span>Yakalama, arama, el koyma: hiçbir adımı atlamayın.</span>"
@@ -206,6 +234,10 @@
  "0e3a21a5610ce0c1": {
   "c": "示例答题卡展示了 Netice 制作的答题卡的样子。每张 Netice 答题卡都有专属于您考试的机器码；请在应用中为您自己的考试制作要扫描的答题卡，这样它们会自动归入正确的考试和正确的学生名下。",
   "tr": "Örnek formlar, Netice'nin hazırladığı formların nasıl göründüğünü gösterir. Her Netice formunda sınavınıza özel bir makine kodu vardır; okutacağınız formları kendi sınavınız için uygulamada oluşturun ki kâğıtlar doğru sınava ve öğrenciye kendiliğinden yerleşsin."
+ },
+ "0e4a0f8afb9ca078": {
+  "c": "Netice Künye",
+  "tr": "Netice Künye"
  },
  "0ea001eee103fcbb": {
   "c": "录音室音质播客",
@@ -251,6 +283,10 @@
   "c": "Netice Sınav 在 KPSS、YKS、LGS 等 185 种考试的模拟考试中按各考试的规则计算净分，并按科目显示。<a href=\"sinav-hazirlik.html\">免费备考</a>",
   "tr": "Netice Sınav, KPSS, YKS, LGS ve 185 sınavın denemelerinde neti sınavın kuralıyla hesaplar ve ders ders gösterir. <a href=\"sinav-hazirlik.html\">Ücretsiz sınav hazırlık</a>"
  },
+ "116cc8f866aa2b49": {
+  "c": "了解 Netice Kitabe",
+  "tr": "Netice Kitabe'yi inceleyin"
+ },
  "11cc2385f76eb542": {
   "c": "法规主题和 266 份官方文本全文",
   "tr": "Mevzuat konuları ve 266 resmî metnin tam metni"
@@ -279,9 +315,21 @@
   "c": "可以。如果您从 Excel、e-Okul 或 PDF 导入班级名单，每位学生的答题卡都会印上其姓名和学号；您可以在一个 PDF 中批量打印多个科目和班级的答题卡。",
   "tr": "Evet. Sınıf listesini Excel'den, e-Okul listesinden ya da PDF'ten aktarırsanız her öğrencinin formu adı ve numarası basılı çıkar; birden çok ders ve sınıfın formlarını tek PDF'te toplu yazdırabilirsiniz."
  },
+ "13502644315147d5": {
+  "c": "Kitabe 处于试用阶段，尚未发售。您可以在图书馆使用试用版并把意见写给我们。价格确定后会在此公布。",
+  "tr": "Kitabe deneme aşamasında ve henüz satışta değil. Deneme sürümünü kütüphanenizde kullanıp görüşünüzü yazabilirsiniz. Fiyat belli olunca burada yayımlanacak."
+ },
+ "14376589e6c40c77": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=K%C3%BCnye%20pilot%20kurum\">成为试点机构</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=K%C3%BCnye%20pilot%20kurum\">Pilot kurum olun</a>"
+ },
  "14c182fde408313e": {
   "c": "<strong>犯罪与案件指南</strong><span>按犯罪类型列出现场注意事项和取证步骤。</span>",
   "tr": "<strong>Suç ve vaka rehberi</strong><span>Suç türüne göre olay yerinde dikkat edilecekler ve delil toplama adımları.</span>"
+ },
+ "14cf752be80a1ac1": {
+  "c": "记录在哪里？",
+  "tr": "Kayıtlar nerede?"
  },
  "15a40928d09323ee": {
   "c": "<a class=\"fy-s fy-netice\" href=\"#netice\"><img alt=\"\" height=\"36\" src=\"img/simge.png\" width=\"36\"><span><b>Netice</b><small>Pro 399 TL / 年</small></span></a> <a class=\"fy-s fy-sinav\" href=\"#sinav\"><img alt=\"\" height=\"36\" src=\"img/sinav/simge.png\" width=\"36\"><span><b>Netice Sınav</b><small>Pro 349 TL / 年</small></span></a> <a class=\"fy-s fy-kolluk\" href=\"#kolluk\"><img alt=\"\" height=\"36\" src=\"img/sinav/kolluk_simge.png\" width=\"36\"><span><b>Netice Kolluk</b><small>Pro 349 TL / 年</small></span></a> <a class=\"fy-s fy-kurum\" href=\"#kurum\"><img alt=\"\" height=\"36\" src=\"img/canva/school.webp\" width=\"36\"><span><b>学校和机构</b><small>优惠 25% 至 45%</small></span></a>",
@@ -311,6 +359,18 @@
   "c": "<span>无需注册</span><span>阅卷免费且不限次数</span><span>离线可用</span><span>Pro 免费 14 天</span>",
   "tr": "<span>Kayıt gerekmez</span><span>Okuma ücretsiz ve sınırsız</span><span>İnternetsiz çalışır</span><span>14 gün Pro ücretsiz</span>"
  },
+ "1685c1e7fc475d76": {
+  "c": "用手机扫码时为什么会出现警告？",
+  "tr": "Telefonla okutunca neden uyarı çıkıyor?"
+ },
+ "1695a264306a845c": {
+  "c": "借书、还书、检索、盘点、标签、报表和统计。手机扫条码和学生页面也只使用您机构自己的网络。",
+  "tr": "Ödünç, iade, arama, sayım, etiket, rapor ve istatistik. Telefonla barkod okutma ve öğrenci sayfası da yalnız kurumunuzun kendi ağını kullanır."
+ },
+ "16adf18064516433": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">预约洽谈</a><a class=\"btn ghost\" href=\"#programlar\">查看程序</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">Görüşme isteyin</a><a class=\"btn ghost\" href=\"#programlar\">Programları görün</a>"
+ },
  "16c142cbe2df62ab": {
   "c": "用 Netice Sınav 学习的一天",
   "tr": "Netice Sınav ile bir çalışma günü"
@@ -335,6 +395,10 @@
   "c": "有区分度为负的题目吗？先检查答案。",
   "tr": "Negatif ayırt edicilikli soru var mı? Önce cevap anahtarını kontrol edin."
  },
+ "183fd4a1538eb0fa": {
+  "c": "Netice Künye 支持 15 种语言",
+  "tr": "Netice Künye 15 dilde çalışır"
+ },
  "184d8bc7a459980c": {
   "c": "<b>简而言之</b>难度（p）表示题目有多容易，区分度（r）表示题目区分会与不会的学生的能力，KR-20 表示测验整体测量的一致程度。区分度低于 0.20 的题目要复查，为负的题目一定要仔细检查。",
   "tr": "<b>Kısaca</b>Güçlük (p) sorunun ne kadar kolay olduğunu, ayırt edicilik (r) sorunun bilenle bilmeyeni ne kadar ayırdığını, KR-20 ise testin bütün olarak ne kadar tutarlı ölçtüğünü gösterir. Ayırt ediciliği 0,20'nin altındaki soruları gözden geçirin, negatif olanları mutlaka inceleyin."
@@ -350,6 +414,10 @@
  "194d91e2d126cd57": {
   "c": "数量和语言部分；限时模拟考试中的题目条和“全部题目”面板。",
   "tr": "Sayısal ve sözel bölümler; süreli denemede soru şeridi ve Tüm sorular paneli."
+ },
+ "19572bfed116f033": {
+  "c": "按 ISBN 查找图书信息和封面、在线预览、电子邮件和短信。您可以不用这些功能。",
+  "tr": "ISBN ile kitap bilgisi ve kapak arama, çevrimiçi ön izleme, e-posta ve SMS. Kullanmak zorunda değilsiniz."
  },
  "196be1c45faf2812": {
   "c": "<span class=\"f-baslik\">学习</span><a href=\"rehber.html\">教师指南</a><a href=\"optik-form.html\">免费答题卡</a><a href=\"kilavuzlar.html\">使用指南</a><a href=\"akademi.html\">Netice 学院</a><a href=\"ekranlar.html\">界面</a><a href=\"ornek-raporlar.html\">示例文档</a><a href=\"ozellikler.html\">Netice 功能</a><a href=\"neden-netice.html\">为什么选择 Netice？</a>",
@@ -378,6 +446,10 @@
  "1aa33d20b85a5860": {
   "c": "用键盘填写笔录，打印为 Word 或 PDF。",
   "tr": "Tutanakları klavyeyle doldurun, Word ya da PDF olarak yazdırın."
+ },
+ "1aeff3f18a8cbd83": {
+  "c": "难学吗？",
+  "tr": "Öğrenmesi zor mu?"
  },
  "1b195768c54ad9e7": {
   "c": "在 Google Play 下载 Netice Kolluk",
@@ -415,6 +487,10 @@
   "c": "一张答题卡最多 160 题；2 到 5 个选项，A 到 H 的试卷版本，6 位或 10 位学号。TYT、KPSS 和完整的 AYT 都能放在一张答题卡上。小测时，一张 A4 上打印四张答题卡。",
   "tr": "Tek formda 160 soruya kadar; 2 ile 5 arası şık, A'dan H'ye kitapçık türü, 6 ya da 10 haneli öğrenci numarası. TYT, KPSS ve tüm AYT tek kâğıda sığar. Kısa quizler için bir A4'e dört form basılır."
  },
+ "1cba2025fdbe1bea": {
+  "c": "名称在报告中，徽标在试题册和答题卡上",
+  "tr": "Adı raporlarda, logosu kitapçık ve optik formda"
+ },
  "1cbdde1102a02258": {
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">免费下载</a><a class=\"btn ghost\" href=\"ozellikler.html\">全部功能</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"ozellikler.html\">Bütün özellikler</a>"
@@ -443,6 +519,10 @@
   "c": "Netice 为您计算这些数字",
   "tr": "Netice bu sayıları sizin yerinize hesaplar"
  },
+ "1e82ac54d0978a52": {
+  "c": "每月借阅量、最受欢迎的作者、最繁忙的日子均已备好。",
+  "tr": "Aylara göre ödünç, en çok okunan yazarlar, yoğun günler hazır gelir."
+ },
  "1e9123f3aebe6231": {
   "c": "给您的学生",
   "tr": "Öğrencileriniz için"
@@ -450,6 +530,18 @@
  "1e9fc0154df45472": {
   "c": "Netice Kolluk 是独立应用；由于商店不在应用之间共享订阅，它的 Pro 也是独立的。Netice Sınav Pro 涵盖 Netice Sınav 中的 Kolluk 板块。",
   "tr": "Netice Kolluk ayrı bir uygulamadır; mağazalar aboneliği uygulamalar arasında paylaştırmadığı için Pro'su da ayrıdır. Netice Sınav Pro, Netice Sınav'daki Kolluk bölümünü kapsar."
+ },
+ "1ea9f4d7af904d01": {
+  "c": "借期和上限由您设定；归还日不会落在您录入的节假日和闭馆日。",
+  "tr": "Ödünç süresini ve sınırını siz belirlersiniz; iade günü, girdiğiniz tatil ve kapalı günlere denk gelmez."
+ },
+ "1ef9b9471a89fdfd": {
+  "c": "网络使用",
+  "tr": "Ağdan kullanım"
+ },
+ "1f75294642159332": {
+  "c": "身份、考勤、成绩、纪律和领用物品汇集在一份学生档案中。往年记录可从 Excel 导入。",
+  "tr": "Kimlik, yoklama, not, disiplin ve zimmet tek öğrenci dosyasında birleşir. Eski yılların kayıtlarını Excel'den aktarırsınız."
  },
  "1fa6d4680d21fb52": {
   "c": "教师：不必再手算全班的净分",
@@ -470,6 +562,10 @@
  "208a896d6fe78d24": {
   "c": "30 净分",
   "tr": "30 net"
+ },
+ "2090859b07012c19": {
+  "c": "不用录入，扫一下就行",
+  "tr": "Kitabı yazmayın, okutun"
  },
  "20c62c8e05030a77": {
   "c": "在 Microsoft Store 下载 Netice",
@@ -523,6 +619,10 @@
   "c": "三款应用，价格清晰简单",
   "tr": "Üç uygulama, açık ve sade fiyatlar"
  },
+ "244babddcdaa1e88": {
+  "c": "谁可以登录？",
+  "tr": "Kim girer?"
+ },
  "245fcfd6eec0e072": {
   "c": "无需账号，无需银行卡。如有疑问，请发邮件至 info@neticeoptik.com 或通过 WhatsApp 联系。",
   "tr": "Hesap açmadan, kart bilgisi vermeden. Sorunuz olursa info@neticeoptik.com adresine ya da WhatsApp'tan yazın."
@@ -555,9 +655,21 @@
   "c": "免费答题卡：制作、打印并用手机扫描 · Netice",
   "tr": "Ücretsiz optik form: oluşturun, yazdırın, telefonla okutun · Netice"
  },
+ "25a6942e127f0e6a": {
+  "c": "支持哪些语言？",
+  "tr": "Hangi dil?"
+ },
+ "25d1a149c3130073": {
+  "c": "其他电脑通过机构自己的网络连接。记录仍保存在一台电脑上，备份位置由您选择。",
+  "tr": "Diğer bilgisayarlar kurumun kendi ağından bağlanır. Kayıtlar yine tek bilgisayarda durur; yedeği nereye alacağınızı siz seçersiniz."
+ },
  "26422f48888ec1ce": {
   "c": "批量读取扫描仪生成的 PDF：全班答题卡一次完成。",
   "tr": "Tarayıcıdan gelen PDF'leri toplu okur: bütün sınıfın kâğıtları tek seferde."
+ },
+ "264edfed85c7b948": {
+  "c": "适合我们的评分制度吗？",
+  "tr": "Bizim not sistemimize uyar mı?"
  },
  "26608c6c536ee6dd": {
   "c": "告诉学生<b>把圆圈涂满</b>且不要涂出界，修改答案时要把原来的痕迹擦干净。",
@@ -571,6 +683,22 @@
   "c": "可以。在“我的考试”列表中添加任意多个考试；知识点地图、净分计算和倒计时会为每个考试分别设置。",
   "tr": "Evet. Sınavlarım listesine istediğin kadar sınav ekle; konu haritası, net hesabı ve geri sayım her sınava göre ayrı kurulur."
  },
+ "26cb66f68be8457c": {
+  "c": "学生页面：所借图书和归还日期；示例记录",
+  "tr": "Öğrenci sayfası: üzerindeki kitap ve iade tarihi; örnek kayıt"
+ },
+ "26cf465faea6d713": {
+  "c": "扫描 ISBN 后会联网查找图书信息；也可用 ISBN 清单批量登记。",
+  "tr": "ISBN okutunca kitap bilgisi internetten aranır; ISBN listesiyle toplu kayıt da yapılır."
+ },
+ "26e6d14c704f693a": {
+  "c": "机构名称、部门名称、徽标和颜色都由您决定。读者证、催还通知和报表也以您机构的抬头打印。",
+  "tr": "Kurum adı, birim adı, logo ve renk size ait. Üye kartı, uyarı yazısı ve raporlar da kurumunuzun başlığıyla basılır."
+ },
+ "27836929465d29f2": {
+  "c": "记录加密保存在安装的电脑上。程序不会把它们发送到互联网；“数据位置”页面会显示什么保存在哪里。",
+  "tr": "Kayıtlar kurulu bilgisayarda şifreli saklanır. Program onları internete göndermez; \"Verilerin yeri\" sayfası neyin nerede durduğunu gösterir."
+ },
  "27a4ca2ac6c0b214": {
   "c": "<span>Windows 10 和 11</span><span>macOS 12 及以上</span><span>来自官方商店，已签名</span><span>无需账号</span>",
   "tr": "<span>Windows 10 ve 11</span><span>macOS 12 ve üzeri</span><span>Resmî mağazalardan, imzalı</span><span>Hesap gerekmez</span>"
@@ -578,6 +706,10 @@
  "27a63cddd1565592": {
   "c": "十个标签页：开始、我的考试、机构、错误与误区、法规、课程讲解、要点速记、题库、词典和职业。",
   "tr": "On sekme: Başla, Sınavım, Teşkilatlar, Hatalar ve yanlışlar, Mevzuat, Ders anlatımları, Hap bilgiler, Soru bankası, Sözlük ve Kariyer."
+ },
+ "2800f03ef4621b98": {
+  "c": "扫描图书，选择读者，完成。逾期、预约和书架缺失会自动列出。",
+  "tr": "Kitabı okutun, üyeyi seçin, bitti. Gecikenler, ayırtılanlar ve raftaki eksikler kendiliğinden listelenir."
  },
  "2857f394d76177db": {
   "c": "Netice 家族：面向教师的光学阅卷 Netice、面向学生的 Netice Sınav、面向警察、宪兵和军人的 Netice Kolluk。Android、iPhone、iPad、Windows 和 Mac；无需注册，数据保存在您的设备上。",
@@ -615,6 +747,18 @@
   "c": "您在这里",
   "tr": "Bulunduğunuz yer"
  },
+ "2b0aefac4fbe0398": {
+  "c": "<span>Windows 10 和 11</span><span>无需联网</span><span>记录留在安装的电脑上</span><span>15 种语言</span>",
+  "tr": "<span>Windows 10 ve 11</span><span>İnternetsiz çalışır</span><span>Kayıtlar kurulu bilgisayarda</span><span>15 dil</span>"
+ },
+ "2b2d9573ee643806": {
+  "c": "成绩录入一次，文件随即备好",
+  "tr": "Notu bir kez girin, belgesi hazır olsun"
+ },
+ "2b310fa984fbe373": {
+  "c": "支持哪些设备？",
+  "tr": "Hangi cihaz?"
+ },
  "2badbcb0d970deb2": {
   "c": "海外价格是多少？",
   "tr": "Yurt dışında fiyat nedir?"
@@ -631,9 +775,17 @@
   "c": "<b>避免阴影。</b>让光线从侧面或上方照射，不要从您背后照来；不要让手机的影子落在答题卡上。",
   "tr": "<b>Gölge yapmayın.</b> Işık arkanızdan değil, yandan ya da üstten gelsin; telefonun gölgesi kâğıda düşmesin."
  },
+ "2c966cb8457c6b72": {
+  "c": "断网了，图书馆照常开放",
+  "tr": "İnternet kesilse de kütüphane açık"
+ },
  "2ce078c7234ef6fc": {
   "c": "附法律依据的执法法规、266 份官方文本、执勤工具、笔录和执法考试。免费下载，无需账号。",
   "tr": "Kolluk mevzuatı madde dayanağıyla, 266 resmî metin, saha araçları, tutanaklar ve kolluk sınavları. Ücretsiz iner, hesap istemez."
+ },
+ "2d2cc160908f0574": {
+  "c": "安装时 Windows 会显示警告吗？",
+  "tr": "Kurarken Windows uyarı gösterir mi?"
  },
  "2d2e3d23406e81fd": {
   "c": "Netice Sınav 是一款帮你备考土耳其和全球 185 项考试的应用，提供详细知识讲解、要点卡片、超过 265,000 道题和模拟考试。错题自动进入复习列表；考试倒计时和每日 5 分钟学习包让你天天坚持学习。",
@@ -643,9 +795,17 @@
   "c": "3 道错题抵扣 1 道对题",
   "tr": "3 yanlış 1 doğruyu götürür"
  },
+ "2dd11521f2ee8ae3": {
+  "c": "Excel 能记下书在谁手里，却不会提醒您逾期。Kitabe 计算归还日、列出逾期图书并显示预约。您现有的 Excel 清单也不会浪费，可以导入。",
+  "tr": "Excel kitabın kimde olduğunu yazar, gecikeni size haber vermez. Kitabe iade gününü hesaplar, gecikenleri ayırır, ayırtılan kitabı gösterir. Mevcut Excel listeniz de boşa gitmez, içeri aktarılır."
+ },
  "2ddecbbcab10ee9c": {
   "c": "不必再去打印店订购答题卡。Netice 几秒钟就能为您的考试准备好光学答题卡；您用任何打印机在普通 A4 纸上打印，考后用手机扫描。请看看下面的示例。",
   "tr": "Matbaadan optik form sipariş etmeyin. Netice sınavınıza özel optik cevap kâğıdını saniyeler içinde hazırlar; her yazıcıdan normal A4'e basarsınız ve sınavdan sonra telefonla okutursunuz. Aşağıdaki örnekleri inceleyin."
+ },
+ "2de6d31d5b359084": {
+  "c": "<a class=\"hub-kart\" href=\"netice.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/simge.png\" width=\"64\"><span class=\"hub-kim\">考试</span><b class=\"hub-ad\">Netice</b><span class=\"hub-acik\">答题卡识读、题库、成绩单和班级分析</span><span class=\"hub-alt\"><span class=\"hub-d hub-y\">已发布</span><span class=\"hub-git\">浏览</span></span></a> <a class=\"hub-kart\" href=\"kitabe.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"><span class=\"hub-kim\">图书馆</span><b class=\"hub-ad\">Netice Kitabe</b><span class=\"hub-acik\">图书、读者、借还管理，条码与统计</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">试用版</span><span class=\"hub-git\">浏览</span></span></a> <a class=\"hub-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"><span class=\"hub-kim\">学生事务</span><b class=\"hub-ad\">Netice Künye</b><span class=\"hub-acik\">从入学到毕业的学生档案、考勤、成绩和文件</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">征集试点机构</span><span class=\"hub-git\">浏览</span></span></a>",
+  "tr": "<a class=\"hub-kart\" href=\"netice.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/simge.png\" width=\"64\"/><span class=\"hub-kim\">Sınav</span><b class=\"hub-ad\">Netice</b><span class=\"hub-acik\">Optik form okuma, soru bankası, karne ve sınıf analizi</span><span class=\"hub-alt\"><span class=\"hub-d hub-y\">Yayında</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart\" href=\"kitabe.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"/><span class=\"hub-kim\">Kütüphane</span><b class=\"hub-ad\">Netice Kitabe</b><span class=\"hub-acik\">Kitap, üye, ödünç ve iade takibi, barkod ve istatistik</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Deneme sürümü</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"/><span class=\"hub-kim\">Öğrenci işleri</span><b class=\"hub-ad\">Netice Künye</b><span class=\"hub-acik\">Kayıttan mezuniyete öğrenci dosyası, yoklama, not ve belge</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Pilot kurum aranıyor</span><span class=\"hub-git\">İncele</span></span></a>"
  },
  "2e1b40454f6db36e": {
   "c": "光学阅卷应用",
@@ -666,6 +826,10 @@
  "2f983e43d1745918": {
   "c": "Netice Kolluk：执勤翻译",
   "tr": "Netice Kolluk: Saha tercümanı"
+ },
+ "3001083cf7e7980f": {
+  "c": "无需联网的功能",
+  "tr": "İnternetsiz çalışanlar"
  },
  "3077ca2276a501f6": {
   "c": "<a href=\"#secenekler\">答题卡选项</a>",
@@ -711,6 +875,10 @@
   "c": "Netice 制作的答题卡",
   "tr": "Netice'nin hazırladığı formlar"
  },
+ "32d14b326369a121": {
+  "c": "39 个栏目，从身份到考勤，从成绩到纪律，从领用物品到毕业。不用的可以隐藏。",
+  "tr": "Kimlikten yoklamaya, nottan disipline, zimmetten mezuniyete 39 bölüm. Kullanmadıklarınızı gizlersiniz."
+ },
  "32e05590b5850d72": {
   "c": "<a href=\"rehber-net-hesaplama.html\">净分如何计算？（计算器）</a>",
   "tr": "<a href=\"rehber-net-hesaplama.html\">Net nasıl hesaplanır? (hesaplayıcı)</a>"
@@ -739,6 +907,10 @@
   "c": "4. 如果答题卡读不出来",
   "tr": "4. Okunamayan kâğıt olursa"
  },
+ "34b31d744e8e1000": {
+  "c": "项目",
+  "tr": "Konu"
+ },
  "34d9931c0e7c42f5": {
   "c": "<a href=\"#olustur\">制作答题卡</a>",
   "tr": "<a href=\"#olustur\">Formu oluşturma</a>"
@@ -758,6 +930,14 @@
  "35098b22c19b659e": {
   "c": "Netice Kolluk：办案步骤",
   "tr": "Netice Kolluk: Vaka adımları"
+ },
+ "352e86e1e7e04a4b": {
+  "c": "借书、还书、盘点和报表无需联网。只有按 ISBN 查找图书信息、在线预览、邮件和短信需要联网，是否使用由您决定。",
+  "tr": "Ödünç, iade, sayım ve raporlar internetsiz çalışır. Yalnız ISBN ile kitap bilgisi arama, çevrimiçi ön izleme, e-posta ve SMS internet ister; kullanıp kullanmamak size kalır."
+ },
+ "35334753587f7559": {
+  "c": "Netice Kitabe · 图书馆程序：借阅、条码、统计",
+  "tr": "Netice Kitabe · Kütüphane programı: ödünç, barkod, istatistik"
  },
  "35627ec2d9c61903": {
   "c": "<a href=\"index.html\">首页</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">教师指南</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">试卷版本</span>",
@@ -791,6 +971,10 @@
   "c": "教师指南",
   "tr": "Öğretmen rehberi"
  },
+ "37dd1878beedbe4d": {
+  "c": "<span class=\"f-baslik\">机构</span><a href=\"kurumlar.html\">面向机构</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">指南与问答</a><a href=\"fiyatlar.html#kurum\">Netice 机构套餐</a>",
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
+ },
  "37e2e532329cdf54": {
   "c": "关于安装、应用和 Pro",
   "tr": "Kurulum, uygulamalar ve Pro hakkında"
@@ -818,6 +1002,14 @@
  "394dbf7e01493aa5": {
   "c": "学生：模拟考试中净分自动计算",
   "tr": "Öğrenciler için: denemede net kendiliğinden"
+ },
+ "3970563bb5ee5cdb": {
+  "c": "<b>Künye</b><span>把学生名单导出到 Excel</span>",
+  "tr": "<b>Künye</b><span>Öğrenci listesini Excel'e aktarır</span>"
+ },
+ "39823ee8e83395ac": {
+  "c": "成绩单、成绩报告和成绩清单以您机构的抬头打印。",
+  "tr": "Transkript, karne ve not dökümü kurumunuzun başlığıyla yazdırılır."
  },
  "39b53dc71b9e80ee": {
   "c": "在程序内购买 Pro。款项从您的 Apple ID 扣除；在 iPhone 和 iPad 上同样有效。",
@@ -883,6 +1075,10 @@
   "c": "<a href=\"#karar\">检查清单</a>",
   "tr": "<a href=\"#karar\">Kontrol listesi</a>"
  },
+ "3e972d0efa78f15c": {
+  "c": "图书、读者和借阅记录只保存在安装 Kitabe 的电脑上。没有云账户，您的记录不会传给我们。",
+  "tr": "Kitap, üye ve ödünç kayıtları yalnız Kitabe'nin kurulu olduğu bilgisayarda durur. Bulut hesabı yoktur, kayıtlarınız bize gelmez."
+ },
  "3eb5c8b2276c45fe": {
   "c": "在 App Store 下载 Netice",
   "tr": "Netice'yi App Store'dan indirin"
@@ -907,9 +1103,21 @@
   "c": "<a href=\"#karsilastirma\">设备还是应用？</a>",
   "tr": "<a href=\"#karsilastirma\">Cihaz mı, uygulama mı?</a>"
  },
+ "40037a41a87a931a": {
+  "c": "Netice Kitabe 与 Netice Künye · 指南与常见问题",
+  "tr": "Netice Kitabe ve Netice Künye · Kılavuzlar ve sıkça sorulan sorular"
+ },
+ "4064cd664d847c3a": {
+  "c": "人人都能看到一切吗？",
+  "tr": "Herkes her şeyi mi görür?"
+ },
  "40a834b72f23f5f1": {
   "c": "打开 Netice Sınav 应用（如未安装，请在下方免费下载）。",
   "tr": "Netice Sınav uygulamasını aç (yüklü değilse aşağıdan ücretsiz indir)."
+ },
+ "413ffe2db5c26e4a": {
+  "c": "机构程序",
+  "tr": "Kurum programları"
  },
  "4187ebe47300ad68": {
   "c": "在 Google Play 下载 Netice",
@@ -919,9 +1127,29 @@
   "c": "相同的题目以不同的顺序和不同的选项排列印刷。邻座的学生在同一题号看到的是完全不同的题目；偷看抄袭行不通。为保证评分公平，各版本的题目必须相同，只是顺序不同。",
   "tr": "Aynı sorular, farklı sırada ve farklı şık düzeninde basılır. Yan sıradaki öğrenci aynı numaralı soruda bambaşka bir soru görür; bakarak işaretlemek işe yaramaz. Ölçmenin adil olması için bütün kitapçıklarda soruların aynı olması, yalnız sıralarının değişmesi gerekir."
  },
+ "431a6ee2a7cd858d": {
+  "c": "扫描书架，查看缺失、放错和未登记的图书。",
+  "tr": "Rafı okutun; eksik, yanlış raftaki ve kayıtsız kitapları görün."
+ },
+ "43200e564faff290": {
+  "c": "谁在何时查看过档案都有记录。",
+  "tr": "Dosyaya kimin, ne zaman baktığı kaydedilir."
+ },
  "43633d95c4294e2a": {
   "c": "在 Microsoft Store 下载 Netice Sınav",
   "tr": "Netice Sınav'ı Microsoft Store'dan indirin"
+ },
+ "4366ab35c5230ff3": {
+  "c": "如此私密的信息安全吗？",
+  "tr": "Bu kadar özel bilgi güvende mi?"
+ },
+ "439964badb7540df": {
+  "c": "机构名称和徽标？",
+  "tr": "Kurum adı ve logosu?"
+ },
+ "43b50c71b60d0f71": {
+  "c": "扫码，借出",
+  "tr": "Okutun, verin"
  },
  "43d1ec84a80e8f13": {
   "c": "必须手动做试题分析吗？",
@@ -943,9 +1171,21 @@
   "c": "Netice 免费吗？",
   "tr": "Netice ücretsiz mi?"
  },
+ "44f95ebe3643d53c": {
+  "c": "手机直接连接到您自己的电脑。浏览器不认识这个本地连接，因此首次会请求一次确认。",
+  "tr": "Telefon doğrudan kendi bilgisayarınıza bağlanır. Tarayıcı bu yerel bağlantıyı tanımadığı için ilk seferde bir kez onay ister."
+ },
  "4596304a69deef20": {
   "c": "<a href=\"#ogretmen\">教师</a>",
   "tr": "<a href=\"#ogretmen\">Öğretmenler için</a>"
+ },
+ "45b13e7101dfada7": {
+  "c": "打印带条码的图书标签和读者证。仅限馆内阅读的图书可标记为“不外借”。",
+  "tr": "Barkodlu kitap etiketi ve üye kartı basın. Yalnız kütüphanede okunacak kitabı \"ödünç verilmez\" diye işaretleyin."
+ },
+ "45bce9be9346a495": {
+  "c": "学生查分页面；画面中的人物为示例记录",
+  "tr": "Öğrencinin not sorgulama sayfası; ekrandaki kişi örnek kayıttır"
  },
  "45f58b9a5bf3fbfc": {
   "c": "Windows 和 Mac 程序",
@@ -955,6 +1195,18 @@
   "c": "可以离线使用吗？",
   "tr": "İnternetsiz çalışır mı?"
  },
+ "4608870e48b1e481": {
+  "c": "统计界面：各班所读图书类型",
+  "tr": "İstatistik ekranı: sınıflara göre okunan kitap türleri"
+ },
+ "4619ff739c83cf19": {
+  "c": "Netice Kitabe 主页",
+  "tr": "Netice Kitabe ana sayfası"
+ },
+ "4648f3f30f71c06b": {
+  "c": "按栏目授权的工作人员",
+  "tr": "Bölüm bazında yetkili görevliler"
+ },
  "468f48ab42f87d6e": {
   "c": "Netice、Netice Sınav 和 Netice Kolluk 免费下载；基础功能始终免费。Pro 为可选项，在各应用内通过官方商店购买。您的银行卡信息不会传给我们。",
   "tr": "Netice, Netice Sınav ve Netice Kolluk ücretsiz iner; temel özellikler hep ücretsizdir. Pro isteğe bağlıdır, her uygulamanın içinden resmî mağaza üzerinden alınır. Kart bilgileriniz bize ulaşmaz."
@@ -962,6 +1214,10 @@
  "470fc062f2635a3c": {
   "c": "不需要。不要求填写电子邮箱或手机号；打开应用即可开始学习。您的学习进度保存在您的设备上。",
   "tr": "Hayır. E-posta ya da telefon numarası istenmez; uygulamayı açtığın an çalışmaya başlarsın. İlerlemen cihazında saklanır."
+ },
+ "47303827c76a80f5": {
+  "c": "逾期图书清单",
+  "tr": "Geciken kitaplar listesi"
  },
  "47508887dab19f31": {
   "c": "<b class=\"nh-top\">40</b><span>总题数</span>",
@@ -1047,6 +1303,14 @@
   "c": "准确阅卷的五个技巧",
   "tr": "Formun kusursuz okunması için beş ipucu"
  },
+ "4c4701e63a3d0a76": {
+  "c": "选择统计内容和分组方式，并与去年对比。可将表格导出到 Excel，或打印用于年度报告。",
+  "tr": "Neyi, neye göre sayacağınızı seçin; geçen yılla karşılaştırın. Tabloyu Excel'e alın ya da faaliyet raporunuza yazdırın."
+ },
+ "4c57ac5086a9e988": {
+  "c": "Netice Kitabe 英文主页；机构和记录均为示例",
+  "tr": "Netice Kitabe'nin İngilizce ana sayfası; kurum ve kayıtlar örnektir"
+ },
  "4c6fe421baf62b14": {
   "c": "<span class=\"f-baslik\">学习</span><a href=\"rehber.html\">教师指南</a><a href=\"optik-form.html\">免费答题卡</a><a href=\"kilavuzlar.html\">使用指南</a><a href=\"akademi.html\">Netice 学院</a><a href=\"ekranlar.html\">界面</a><a aria-current=\"page\" href=\"ornek-raporlar.html\">示例文档</a><a href=\"ozellikler.html\">Netice 功能</a><a href=\"neden-netice.html\">为什么选择 Netice？</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a aria-current=\"page\" href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
@@ -1054,6 +1318,10 @@
  "4d414605af4ddc52": {
   "c": "本文内容",
   "tr": "Bu yazıda"
+ },
+ "4d64c7f776ce6c12": {
+  "c": "成绩统计和呈报领导的情况说明由程序生成。",
+  "tr": "Not istatistikleri ve yöneticiye sunulacak bilgi notu programdan çıkar."
  },
  "4d8fc96e60618cce": {
   "c": "<span class=\"f-baslik\">支持</span><a href=\"indir.html#sss\">常见问题</a><a href=\"sonuc.html\">我的成绩</a><a href=\"yorumlar.html\">用户评价</a><a href=\"reklam-ver.html\">广告合作</a><a href=\"indir.html#iletisim\">联系我们</a>",
@@ -1082,6 +1350,10 @@
  "4e87ec8c6b352321": {
   "c": "<span class=\"f-baslik\">应用</span><a aria-current=\"page\" href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">桌面程序</a><a href=\"indir.html\">下载中心</a><a href=\"fiyatlar.html\">价格</a>",
   "tr": "<span class=\"f-baslik\">Uygulamalar</span><a aria-current=\"page\" href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Masaüstü programlar</a><a href=\"indir.html\">İndirme merkezi</a><a href=\"fiyatlar.html\">Fiyatlar</a>"
+ },
+ "4e8d653ac16db472": {
+  "c": "土耳其语、英语、法语、阿拉伯语、阿塞拜疆语、俄语、西班牙语、德语、印尼语、葡萄牙语、中文、印地语、乌尔都语、波斯语和乌兹别克语。日期格式、纸张大小、货币和身份号码名称可按国家设置；20 分制、10 分制和 GPA 等评分标准已备好。",
+  "tr": "Türkçe, İngilizce, Fransızca, Arapça, Azerbaycanca, Rusça, İspanyolca, Almanca, Endonezce, Portekizce, Çince, Hintçe, Urduca, Farsça ve Özbekçe. Tarih biçimi, kâğıt boyu, para birimi ve kimlik numarasının adı ülkenize göre ayarlanır; 20'lik, 10'luk ve GPA gibi not ölçekleri hazır gelir."
  },
  "4e9a85c370b04d3e": {
   "c": "Netice Kolluk：资料库搜索",
@@ -1123,6 +1395,10 @@
   "c": "不需要。主题、讲解、题目和模拟考试都免费。可选的 Pro 订阅去除广告并增加 AI 额度：每月 59 TL，每年 349 TL，Pro + AI 每年 599 TL。Netice Kolluk 板块和所有执法考试均包含在 Pro 中。",
   "tr": "Hayır. Konular, anlatımlar, sorular ve denemeler ücretsiz. İsteğe bağlı Pro aboneliği reklamları kaldırır ve yapay zekâ hakkını artırır: aylık 59 TL, yıllık 349 TL, Pro + Yapay Zekâ yıllık 599 TL. Netice Kolluk bölümü ve bütün kolluk sınavları Pro'ya dahildir."
  },
+ "510b16a6f5976591": {
+  "c": "档案为何要分散存放？",
+  "tr": "Dosyalar neden ayrı ayrı dursun?"
+ },
  "51217c491218faad": {
   "c": "用备份文件将手机上的学习进度迁移到电脑。",
   "tr": "Telefondaki ilerlemeni yedek dosyasıyla bilgisayara taşı."
@@ -1130,6 +1406,10 @@
  "513e544e63091f6f": {
   "c": "在 Netice 中，从题库中选题（或按知识点和难度自动选题），并设置试卷版本数量。<b>A 到 H 最多八个版本</b>，题目和选项均已打乱，每个版本连同答案、教师用卷和带解析的答案一起生成；可保存为 PDF 或可编辑的 Word。",
   "tr": "Netice'de soruları soru bankanızdan seçin (ya da konu ve zorluğa göre otomatik seçtirin), kitapçık türü sayısını belirleyin. Sorular ve şıklar karıştırılmış <b>A'dan H'ye sekize kadar</b> kitapçık, her birinin cevap anahtarı, öğretmen nüshası ve çözümlü cevap anahtarı birlikte hazırlanır; PDF ya da düzenlenebilir Word olarak kaydedersiniz."
+ },
+ "514163d077fa761b": {
+  "c": "书已借出时可以排队。",
+  "tr": "Kitap ödünçteyse sıraya girer."
  },
  "5151b2bb0816180b": {
   "c": "手机和电脑界面，日间与夜间模式。",
@@ -1142,6 +1422,10 @@
  "52600860d8db929f": {
   "c": "光学阅卷",
   "tr": "Optik okuma"
+ },
+ "52f8e4b963eedddd": {
+  "c": "<a href=\"kurum-yardim.html#kitabe\"><img alt=\"Netice Kitabe kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kitabe_tr.jpg\" width=\"513\"><span><b>Netice Kitabe</b>指南与 14 个问题</span></a> <a href=\"kurum-yardim.html#kunye\"><img alt=\"Netice Künye kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kunye_tr.jpg\" width=\"513\"><span><b>Netice Künye</b>指南与 15 个问题</span></a>",
+  "tr": "<a href=\"kurum-yardim.html#kitabe\"><img alt=\"Netice Kitabe kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kitabe_tr.jpg\" width=\"513\"/><span><b>Netice Kitabe</b>Kılavuz ve 14 soru</span></a> <a href=\"kurum-yardim.html#kunye\"><img alt=\"Netice Künye kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kunye_tr.jpg\" width=\"513\"/><span><b>Netice Künye</b>Kılavuz ve 15 soru</span></a>"
  },
  "534ea1a832a89fad": {
   "c": "印有学生姓名、班级、学号和考试信息；20 题，5 个选项。Netice 可制作最多 160 题的答题卡。",
@@ -1170,6 +1454,10 @@
  "54bc8cfa55a5f28b": {
   "c": "价格 · Netice、Netice Sınav 和 Netice Kolluk Pro",
   "tr": "Fiyatlar · Netice, Netice Sınav ve Netice Kolluk Pro"
+ },
+ "54c907a339390b3e": {
+  "c": "写下机构名称和大致藏书量，我们会把试用版和使用指南发给您。",
+  "tr": "Kurum adınızı ve yaklaşık kitap sayınızı yazın, deneme sürümünü ve kullanım kılavuzunu gönderelim."
  },
  "54f4467d91a3214b": {
   "c": "也有手机版",
@@ -1210,6 +1498,10 @@
  "57c4bd5e96f9c20e": {
   "c": "重新扫描答题卡或旋转它。",
   "tr": "Kâğıdı yeniden okutun ya da döndürün."
+ },
+ "57f3f56b862e28d1": {
+  "c": "多台电脑",
+  "tr": "Birden çok bilgisayar"
  },
  "5855a679fa509b11": {
   "c": "手机、平板和电脑",
@@ -1283,6 +1575,10 @@
   "c": "<span class=\"f-baslik\">学习</span><a href=\"kilavuzlar.html\">使用指南</a><a href=\"akademi.html\">Netice 学院</a><a href=\"ekranlar.html\">界面截图</a><a href=\"ornek-raporlar.html\">示例文档</a><a href=\"ozellikler.html\">Netice 功能</a><a aria-current=\"page\" href=\"neden-netice.html\">为什么选择 Netice？</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a aria-current=\"page\" href=\"neden-netice.html\">Neden Netice?</a>"
  },
+ "5c49f2214b99e3b7": {
+  "c": "打印并贴好条码标签，之后借书还书只需扫描图书。",
+  "tr": "Barkod etiketlerini yazdırıp yapıştırın. Ödünç ve iade için kitabı okutmanız yeter."
+ },
  "5cd514f99223fe4d": {
   "c": "iPhone 和 iPad；Pro 订阅在 iPhone、iPad 和 Mac 间通用。",
   "tr": "iPhone ve iPad; Pro aboneliğin iPhone, iPad ve Mac'te ortak."
@@ -1294,6 +1590,10 @@
  "5d40ccc9764d823e": {
   "c": "下载中心 · Netice、Netice Sınav 和 Netice Kolluk：手机、平板、Windows 和 Mac",
   "tr": "İndirme merkezi · Netice, Netice Sınav ve Netice Kolluk: telefon, tablet, Windows ve Mac"
+ },
+ "5d41168c19092ee3": {
+  "c": "使用示例市政名称、徽标和酒红色的 Netice Kitabe",
+  "tr": "Netice Kitabe, örnek bir belediyenin adı, logosu ve bordo rengiyle"
  },
  "5d53f9b7834eace1": {
   "c": "<a class=\"btn primary\" href=\"indir.html#netice\">免费下载</a> <a class=\"btn ghost\" href=\"ozellikler.html\">能做什么？</a>",
@@ -1323,6 +1623,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">免费下载</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a>"
  },
+ "5efbb47e625fba0f": {
+  "c": "不会。工作人员能看到哪些栏目由您选择，谁查看过档案也会被记录。",
+  "tr": "Hayır. Görevlinin göreceği bölümleri siz seçersiniz; dosyaya kimin baktığı da kaydedilir."
+ },
  "5f15eb86b268949d": {
   "c": "所有班级、所有考试，一屏尽览",
   "tr": "Bütün sınıflar, bütün sınavlar tek ekranda"
@@ -1342,6 +1646,10 @@
  "6040101f4202a8a3": {
   "c": "用 Netice 准备的双栏试卷页面",
   "tr": "Netice ile hazırlanmış iki sütunlu sınav kitapçığı sayfası"
+ },
+ "605973e124b79e30": {
+  "c": "Netice Kitabe 徽标",
+  "tr": "Netice Kitabe logosu"
  },
  "606a854a73886037": {
   "c": "用 Netice 免费试用",
@@ -1431,6 +1739,14 @@
   "c": "用摄像头或扫描仪读取答题卡；得分、净分、知识点分析和成绩单即刻生成。前 14 天开放 Pro 功能。",
   "tr": "Optik formları kamerayla ya da tarayıcıdan okur; puan, net, konu analizi ve karne anında hazır. İlk 14 gün Pro özellikleri açık."
  },
+ "678db8f9bf59d319": {
+  "c": "<b>Kitabe</b><span>把同一名单作为图书馆读者导入</span>",
+  "tr": "<b>Kitabe</b><span>Aynı listeyi kütüphane üyesi olarak alır</span>"
+ },
+ "67b2859e626fc508": {
+  "c": "学生名单只需准备一次",
+  "tr": "Öğrenci listesini bir kez hazırlayın"
+ },
  "67e57190596b21e9": {
   "c": "需要光学阅卷机或专用纸吗？",
   "tr": "Optik okuyucu cihaz ya da özel kâğıt gerekir mi?"
@@ -1446,6 +1762,10 @@
  "69154ead99755a1a": {
   "c": "价格适用于土耳其；应用和商店会显示您所在国家的价格。学校和机构批量许可：<a href=\"fiyatlar.html#kurum\">机构套餐</a>。",
   "tr": "Fiyatlar Türkiye içindir; uygulama ve mağaza sizin ülkenizin fiyatını gösterir. Okullar ve kurumlar için toplu lisans: <a href=\"fiyatlar.html#kurum\">kurum paketleri</a>."
+ },
+ "697c85bae572dc3a": {
+  "c": "年末批量更改班级和学期。每位工作人员以自己的名字操作，操作均有记录。",
+  "tr": "Yıl sonunda sınıf ve dönemi toplu değiştirin. Her görevli kendi adıyla çalışır, işlemler kaydedilir."
  },
  "6980f067986afd6d": {
   "c": "0.70 及以上",
@@ -1471,6 +1791,10 @@
   "c": "YKS（TYT、AYT、YDT）",
   "tr": "YKS (TYT, AYT, YDT)"
  },
+ "6b6a619085d131a8": {
+  "c": "某基金会的研究图书馆",
+  "tr": "Bir vakfın araştırma kütüphanesi"
+ },
  "6b9c686724c67735": {
   "c": "规则可能逐年变化；考前请查看 ÖSYM 或 MEB 当年的指南。",
   "tr": "Kurallar yıllar içinde değişebilir; sınava girmeden önce ÖSYM ya da MEB'in o yılki kılavuzuna bakın."
@@ -1487,9 +1811,17 @@
   "c": "打印时选择<b>“实际大小”或“100%”</b>；“适合页面”会缩小答题卡。",
   "tr": "Yazdırırken <b>\"Gerçek boyut\" ya da \"%100\"</b> seçin; \"Sayfaya sığdır\" formu küçültür."
  },
+ "6d1ce6cae67714e2": {
+  "c": "面向机构 · 考试、图书馆与学生记录 | Netice",
+  "tr": "Kurumlar için · Sınav, kütüphane ve öğrenci kayıtları | Netice"
+ },
  "6d536b6e47015639": {
   "c": "在普通 A4 纸上打印答题卡，用手机扫描；几秒钟报告就准备好了。无需注册，数据保存在您的设备上。",
   "tr": "Formu normal A4'e basın, telefonla okutun; rapor saniyeler içinde hazır. Kayıt gerekmez, verileriniz cihazınızda."
+ },
+ "6d58840aa78b0858": {
+  "c": "Netice Künye 学生档案；画面中的人物为示例记录",
+  "tr": "Netice Künye öğrenci dosyası; ekrandaki kişi örnek kayıttır"
  },
  "6d780fd2052d74f3": {
   "c": "应该使用几个试卷版本？",
@@ -1523,6 +1855,10 @@
   "c": "可以。对于其他出版社的答题卡，您只需定义一次模板；之后 Netice 也能读取该答题卡。",
   "tr": "Evet. Başka yayınevlerinin formları için bir kez şablon tanımlarsınız; Netice o formu da okur."
  },
+ "6f8cb57f7b516764": {
+  "c": "面向学校、培训班、教育中心、协会和基金会：考试阅卷 Netice、图书馆程序 Netice Kitabe、学生信息系统 Netice Künye。记录留在您的机构内。",
+  "tr": "Okul, kurs, eğitim merkezi, dernek ve vakıflar için: sınav okuma Netice, kütüphane programı Netice Kitabe, öğrenci bilgi sistemi Netice Künye. Kayıtlarınız kurumunuzda kalır."
+ },
  "6fc635205241b010": {
   "c": "考试与职业",
   "tr": "Sınav ve kariyer"
@@ -1531,9 +1867,17 @@
   "c": "如需 Pro，请在应用中进入<b>个人资料 › Pro</b>。款项从您的 Apple ID 扣除；同一订阅适用于 iPhone、iPad 和 Mac。",
   "tr": "Pro için uygulamada <b>Profil › Pro</b>'ya girin. Ödeme Apple Kimliğinizden alınır; aynı abonelik iPhone, iPad ve Mac'te geçerlidir."
  },
+ "704e6b41e08bce1a": {
+  "c": "<a class=\"hub-git\" href=\"kitabe.html#neden\">全部解答</a>",
+  "tr": "<a class=\"hub-git\" href=\"kitabe.html#neden\">Bütün yanıtlar</a>"
+ },
  "707a71cf7ec6c49a": {
   "c": "在 Mac App Store 下载 Netice Kolluk",
   "tr": "Netice Kolluk'u Mac App Store'dan indirin"
+ },
+ "71068046e88942bf": {
+  "c": "一台装有 Windows 10 或 11 的电脑就够了。可以用手机代替扫码枪。",
+  "tr": "Windows 10 ya da 11 yüklü bir bilgisayar yeter. Barkod okuyucu yerine telefonunuzu kullanabilirsiniz."
  },
  "7185bf99daa88fc6": {
   "c": "<b>打印答题卡。</b>创建考试并输入答案，或扫描答案照片。用“打印答题卡”打印；如果需要，每位学生的姓名会印在答题卡上。",
@@ -1543,6 +1887,10 @@
   "c": "看看示例答题卡，并在应用中制作您自己的答题卡。",
   "tr": "Örnek formları inceleyin, kendinizinkini uygulamada oluşturun."
  },
+ "71bf9ec7f80a306a": {
+  "c": "在目录中检索，查看图书是否在架。",
+  "tr": "Katalogda arar, kitabın rafta olup olmadığını görür."
+ },
  "71e003ae53871d2b": {
   "c": "手机、平板和电脑均可免费使用。无需账号；学习进度保存在你的设备上。",
   "tr": "Telefon, tablet ve bilgisayar için ücretsiz. Hesap istemez; ilerlemen cihazında kalır."
@@ -1550,6 +1898,14 @@
  "7229db98b9332509": {
   "c": "难度（p）、区分度（r）、干扰项分析和 KR-20：哪道题该留，哪道题该删？",
   "tr": "Güçlük (p), ayırt edicilik (r), çeldirici analizi ve KR-20: hangi soru kalmalı, hangisi gitmeli?"
+ },
+ "72a260baaee73d04": {
+  "c": "<span class=\"f-baslik\">机构</span><a aria-current=\"page\" href=\"kurumlar.html\">面向机构</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">指南与问答</a><a href=\"fiyatlar.html#kurum\">Netice 机构套餐</a>",
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a aria-current=\"page\" href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
+ },
+ "72b0082d1dc92a13": {
+  "c": "仅人工智能和备份需要",
+  "tr": "Yalnız yapay zekâ ve yedekleme için"
  },
  "72c624cc00c630bd": {
   "c": "6 位或 10 位学号；答题卡上的机器码会自动把它归入正确的考试和正确的学生名下。",
@@ -1566,6 +1922,10 @@
  "743a9d03dfac7808": {
   "c": "需要注册吗？",
   "tr": "Üye olmam gerekiyor mu?"
+ },
+ "74ebde8b5eb1c84f": {
+  "c": "可以使用 USB 扫码枪，也可以把同一 Wi-Fi 下的手机当作扫码器。手机无需安装应用。",
+  "tr": "USB barkod okuyucu kullanabilir ya da aynı Wi-Fi'daki telefonunuzu okuyucu yapabilirsiniz. Telefona uygulama kurmanız gerekmez."
  },
  "750e8cf2bd94281e": {
   "c": "是的。知识点讲解、要点、题目和限时模拟考试都免费。可选的 Pro 去除广告，并解锁分步解题思路和录音棚级播客：每月 59 TL，每年 349 TL。",
@@ -1587,9 +1947,17 @@
   "c": "成绩单、班级分析、Excel 成绩表和 Word 试卷册一键打印。",
   "tr": "Karne, sınıf analizi, Excel sonuç belgesi ve Word kitapçık tek tıkla yazıcıda."
  },
+ "758757caccb24cd0": {
+  "c": "查找图书时只传 ISBN。如果开启邮件或短信，读者的地址或号码以及消息会发送到您选择的服务。",
+  "tr": "Kitap ararken yalnız ISBN numarası. E-posta ya da SMS'i açarsanız üyenin adresi veya numarası ile ileti, seçtiğiniz hizmete gider."
+ },
  "75dae1f7da0e081c": {
   "c": "Netice Sınav 培训机构和学校版",
   "tr": "Netice Sınav dershane ve okul"
+ },
+ "75fe14082e9625fb": {
+  "c": "无论在哪个国家，只要有图书馆或学生，任何机构和部门都适用。Netice Kitabe 和 Netice Künye 以您的名称和徽标打开；记录保存在安装它们的电脑上。",
+  "tr": "Hangi ülkede olursa olsun, kütüphanesi ya da öğrencisi olan her kurum ve birim için. Netice Kitabe ve Netice Künye kendi adınız ve logonuzla açılır; kayıtlar kurulu oldukları bilgisayarda durur."
  },
  "75fe48010c89b609": {
   "c": "如需 Pro，请在应用中进入<b>个人资料 › Pro</b>。款项从您的 Google Play 账户扣除。",
@@ -1606,6 +1974,10 @@
  "762d7c9ddc256011": {
   "c": "Windows 10 和 11，64 位。批量读取扫描的 PDF。",
   "tr": "Windows 10 ve 11, 64 bit. Taranmış PDF'leri toplu okur."
+ },
+ "7677f6d7dfa29241": {
+  "c": "界面中的人物均为示例。",
+  "tr": "Ekranlardaki kişiler örnektir."
  },
  "769fcbd996f49a7c": {
   "c": "三款应用的使用指南，15 种语言 PDF。",
@@ -1627,6 +1999,10 @@
   "c": "今天就开始",
   "tr": "Bugün başla"
  },
+ "7723a009833223b3": {
+  "c": "Netice Kitabe 和 Netice Künye 首次打开时会询问机构和部门名称、徽标和颜色。界面和文件都带有这些信息，之后可在设置中更改。",
+  "tr": "Netice Kitabe ve Netice Künye ilk açılışta kurum ve birim adınızı, logonuzu ve renginizi sorar. Ekranlar ve belgeler bu bilgilerle çıkar; sonradan ayarlardan değiştirirsiniz."
+ },
  "775cd4d47c8eab6f": {
   "c": "Netice 电脑程序中各题的正确率、难度和区分度",
   "tr": "Netice bilgisayar programında soru bazında doğru oranları, güçlük ve ayırt edicilik"
@@ -1643,9 +2019,17 @@
   "c": "<strong>期限计算器</strong><span>拘留、控告和异议期限；根据拘捕时间自动计算，并附法律依据。</span>",
   "tr": "<strong>Süre hesaplayıcı</strong><span>Gözaltı, şikâyet ve itiraz süreleri; yakalama anına göre otomatik, dayanağıyla.</span>"
  },
+ "77c1b7112668c04a": {
+  "c": "图书馆的登记簿，<span class=\"mint\">如今自动记录。</span>",
+  "tr": "Kütüphanenizin defteri <span class=\"mint\">artık kendini tutuyor.</span>"
+ },
  "7801ebe4246a4489": {
   "c": "任何没有光学阅卷机的老师，都可以用口袋里的手机在几秒钟内读完考试答题卡。本指南涵盖从打印答题卡到读不出的答题卡的每一步。",
   "tr": "Optik okuyucu cihazı olmayan her öğretmen, cebindeki telefonla sınav kâğıtlarını saniyeler içinde okuyabilir. Bu rehberde formu yazdırmaktan okunamayan kâğıda kadar her adımı anlatıyoruz."
+ },
+ "7809b8505e8c24dd": {
+  "c": "记录保存在安装的电脑上",
+  "tr": "Kayıtlar kurulu bilgisayarda durur"
  },
  "783ad669c564187c": {
   "c": "指南文章",
@@ -1659,13 +2043,25 @@
   "c": "一张答题卡可以有多少题？",
   "tr": "Kaç soruluk form hazırlanabilir?"
  },
+ "78b983429c00827b": {
+  "c": "三个程序都从 Excel 文件读取学生名单。无需重复录入，也不需要共用账户或联网。",
+  "tr": "Üç program da öğrenci listesini Excel dosyasından okur. Aynı listeyi yeniden yazmazsınız, ortak hesap ya da internet bağlantısı da gerekmez."
+ },
  "7908578e958d47b1": {
   "c": "如果答题卡磨损严重，请手动输入答案；手动输入时必须选择试卷版本，以免用错误的答案评分。",
   "tr": "Kâğıt çok yıpranmışsa cevapları elle girin; elle girişte kitapçık türünü seçmek zorunludur, böylece yanlış anahtarla puanlanmaz."
  },
+ "79347e88975b711d": {
+  "c": "为毕业生开具离馆证明，为爱读书的人颁发阅读证书。",
+  "tr": "Mezun olana ilişik kesme belgesi, okuyana Okuma Belgesi verin."
+ },
  "798c3e1e998206aa": {
   "c": "x64 处理器",
   "tr": "x64 işlemci"
+ },
+ "79cc8e0c32c2d836": {
+  "c": "无需账户",
+  "tr": "Hesap yok"
  },
  "7a52c6e9e4f53eef": {
   "c": "同一订阅在手机和电脑上都有效吗？",
@@ -1678,6 +2074,10 @@
  "7a7f9812ecdbb28f": {
   "c": "<span class=\"f-baslik\">法律信息</span><a aria-current=\"page\" href=\"gizlilik.html\">隐私与 KVKK</a><a href=\"sinav-gizlilik.html\">Netice Sınav 和 Kolluk 隐私</a><a href=\"kullanim-sartlari.html\">使用条款</a><a data-cerez-ayar=\"\" href=\"gizlilik.html#cerez\">Cookie 偏好</a>",
   "tr": "<span class=\"f-baslik\">Yasal</span><a aria-current=\"page\" href=\"gizlilik.html\">Gizlilik ve KVKK</a><a href=\"sinav-gizlilik.html\">Netice Sınav ve Kolluk gizlilik</a><a href=\"kullanim-sartlari.html\">Kullanım şartları</a><a data-cerez-ayar=\"\" href=\"gizlilik.html#cerez\">Çerez tercihleri</a>"
+ },
+ "7accbcbb2a72f14b": {
+  "c": "在所用设备上",
+  "tr": "Kullanılan cihazda"
  },
  "7adbc20c7b25cf75": {
   "c": "Netice Sınav 手机界面上的知识点讲解",
@@ -1699,6 +2099,10 @@
   "c": "<a class=\"btn primary\" href=\"#indir\">免费下载</a> <a class=\"btn ghost\" href=\"#videolar\">观看视频</a> <a class=\"btn ghost\" href=\"#ozellikler\">有哪些内容？</a>",
   "tr": "<a class=\"btn primary\" href=\"#indir\">Ücretsiz indir</a> <a class=\"btn ghost\" href=\"#videolar\">Videoları izle</a> <a class=\"btn ghost\" href=\"#ozellikler\">Neler var?</a>"
  },
+ "7b4925f4eb7aff6c": {
+  "c": "首次打开时输入机构名称、徽标和颜色，文件和证卡都会带上这些信息。",
+  "tr": "İlk açılışta kurum adını, logoyu ve rengi girersiniz. Belgeler ve kartlar bu bilgilerle çıkar."
+ },
  "7be01fa48ce49627": {
   "c": "<strong>执勤</strong><span>执勤中的常见错误及正确做法、要点速记和机构知识。</span>",
   "tr": "<strong>Saha</strong><span>Sahada sık yapılan hatalar ve doğrusu, hap bilgiler ve teşkilat bilgisi.</span>"
@@ -1707,9 +2111,17 @@
   "c": "在电脑上主持与同一 Wi-Fi 下好友的实时竞赛。",
   "tr": "Aynı Wi-Fi'daki arkadaşlarınla canlı yarışmayı bilgisayardan yönet."
  },
+ "7c84a288e451f521": {
+  "c": "记录加密保存在您的电脑上。",
+  "tr": "Kayıtlar bilgisayarınızda şifreli saklanır."
+ },
  "7d02fce2fa1c2968": {
   "c": "在 Netice 中，您直接从考试打印答题卡：题目数量、选项数量、试卷版本和学生姓名都会按该考试准备好。<a href=\"optik-form.html\">查看示例答题卡。</a>",
   "tr": "Netice'de formu sınavın kendisinden yazdırırsınız: soru sayısı, şık sayısı, kitapçık türleri ve öğrenci adları sınava göre hazırlanır. <a href=\"optik-form.html\">Örnek formları görün.</a>"
+ },
+ "7d7904f3f1a36bd5": {
+  "c": "需要联网的功能",
+  "tr": "İnternet isteyenler"
  },
  "7d8af1c32755eac0": {
   "c": "p 值",
@@ -1739,6 +2151,10 @@
   "c": "正确计算您的净分",
   "tr": "Netini doğru hesapla"
  },
+ "7f47bf79a4d95c53": {
+  "c": "查看自己借的书和归还日期。",
+  "tr": "Üzerindeki kitapları ve iade tarihlerini izler."
+ },
  "7f5de31695aaeeb1": {
   "c": "<b>先定稿 A 卷。</b>所有修改完成之前不要准备 B 卷；之后的修改需要在两个版本中分别进行。",
   "tr": "<b>A kitapçığını kesinleştirin.</b> Bütün düzeltmeleri bitirmeden B'yi hazırlamayın; sonradan yapılan düzeltme iki kitapçığa ayrı ayrı işlenmek zorunda kalır."
@@ -1747,9 +2163,25 @@
   "c": "低于 0.30",
   "tr": "0,30 altı"
  },
+ "8009e5c3f0dcf0f8": {
+  "c": "在界面和文件上",
+  "tr": "Ekran ve belgelerde"
+ },
  "80394dff36a51bb5": {
   "c": "有。三款应用都有 Windows（Microsoft Store）和 Mac（Mac App Store）程序。详情见<a href=\"masaustu.html\">桌面程序</a>页面。",
   "tr": "Evet. Üç uygulamanın da Windows (Microsoft Store) ve Mac (Mac App Store) programı var. Ayrıntılar <a href=\"masaustu.html\">Masaüstü programlar</a> sayfasında."
+ },
+ "80722e8fb24671bc": {
+  "c": "在安装的电脑上",
+  "tr": "Kurulu bilgisayarda"
+ },
+ "81d274bbaff026d2": {
+  "c": "Android、iPhone、iPad、Windows、Mac",
+  "tr": "Android, iPhone, iPad, Windows, Mac"
+ },
+ "81d740e2e15af2ce": {
+  "c": "机构开设的工作人员账户",
+  "tr": "Kurumun açtığı görevli hesapları"
  },
  "81e8cc2824ad5774": {
   "c": "<a class=\"btn primary\" href=\"indir.html\">下载中心</a><a class=\"btn ghost\" href=\"masaustu.html\">桌面程序</a>",
@@ -1787,6 +2219,10 @@
   "c": "<a href=\"#seri\">连续读取</a>",
   "tr": "<a href=\"#seri\">Seri okuma</a>"
  },
+ "849a2908a3d6cad3": {
+  "c": "盘点、年度报告表格、离馆证明和批量更改班级都在程序里。",
+  "tr": "Sayım, faaliyet raporu tabloları, ilişik kesme belgesi ve toplu sınıf değişikliği programın içindedir."
+ },
  "84d2a6df82ed9856": {
   "c": "阅读、应用、分享",
   "tr": "Okuyun, uygulayın, paylaşın"
@@ -1810,6 +2246,14 @@
  "85634e0033a8536f": {
   "c": "谁来收款？",
   "tr": "Ödemeyi kim alıyor?"
+ },
+ "859986f11eaeea53": {
+  "c": "可以使用我们自己的名称和徽标吗？",
+  "tr": "Kendi adımız ve logomuzla kullanabilir miyiz?"
+ },
+ "85b3a31bd3c00989": {
+  "c": "Netice Künye · 成绩与文件",
+  "tr": "Netice Künye · Notlar ve belgeler"
  },
  "85be5ec15007a8c9": {
   "c": "如果必须取消一道题，可以算所有人答对，或将其从计分中移除；向学生说明这一决定。",
@@ -1847,6 +2291,10 @@
   "c": "如果您认为某张答题卡读错了，可以向右滑动返回并重新扫描。",
   "tr": "Yanlış okunduğunu düşündüğünüz bir kâğıt olursa sağa kaydırıp geri dönebilir, yeniden okutabilirsiniz."
  },
+ "87d1030e5e286a1e": {
+  "c": "Windows 10 和 11；Mac 版处于试用阶段",
+  "tr": "Windows 10 ve 11; Mac paketi deneme aşamasında"
+ },
  "87df811c2da09e4a": {
   "c": "计算我的净分",
   "tr": "Netimi hesapla"
@@ -1858,6 +2306,14 @@
  "8851b71a9dcb1cff": {
   "c": "选择考试类型，输入对题和错题数量。",
   "tr": "Sınav türünü seçin, doğru ve yanlış sayısını girin."
+ },
+ "88fa996e82290744": {
+  "c": "借书界面",
+  "tr": "Ödünç verme ekranı"
+ },
+ "8908d0515236dd1e": {
+  "c": "考试、权重和及格分由您的机构决定，也可使用字母等级和 4 分制平均分。",
+  "tr": "Sınavları, ağırlıklarını ve geçme notunu kurumunuz belirler. Harf notu ve 4'lük ortalama da kullanılabilir."
  },
  "89347d11464f0fa1": {
   "c": "其他指南文章",
@@ -1874,6 +2330,10 @@
  "8993c58f266b6b62": {
   "c": "<a href=\"index.html\">首页</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">教师指南</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">试题分析</span>",
   "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Öğretmen rehberi</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Madde analizi</span>"
+ },
+ "89ca853be48e4cc9": {
+  "c": "下载使用指南，并以 15 种语言之一阅读解答。Künye 的指南有 15 种语言。Kitabe 的简明指南有 15 种语言，详细指南为土耳其语和英语。",
+  "tr": "Kullanma kılavuzlarını indirin, soruların yanıtlarını 15 dilden birinde okuyun. Künye'nin kılavuzu 15 dilde. Kitabe'nin kısa kılavuzu 15 dilde, ayrıntılısı Türkçe ve İngilizce."
  },
  "89cbc6c1c264bf95": {
   "c": "Netice 团队 · 2026 年 12 月 21 日 · 阅读 4 分钟",
@@ -1919,6 +2379,10 @@
   "c": "土耳其语、英语、德语、阿拉伯语、中文、日语以及另外九种语言。商店会显示您所在国家的价格。",
   "tr": "Türkçe, İngilizce, Almanca, Arapça, Çince, Japonca ve dokuz dil daha. Mağaza sizin ülkenizin fiyatını gösterir."
  },
+ "8b9fc4f56312b96c": {
+  "c": "支持以 MARC 21 和 MARCXML 导入导出记录，并可导入 UNIMARC 记录。",
+  "tr": "MARC 21 ve MARCXML ile kayıt alıp verin, UNIMARC kayıtlarını içeri alın."
+ },
  "8bb629a819a156d9": {
   "c": "Netice 面向教师，Netice Sınav 面向学生，Netice Kolluk 面向执法人员。支持手机、平板和电脑；无需注册，数据保存在您的设备上。",
   "tr": "Öğretmenler için Netice, öğrenciler için Netice Sınav, kolluk personeli için Netice Kolluk. Telefon, tablet ve bilgisayarda; kayıt gerekmez, verileriniz cihazınızda."
@@ -1926,6 +2390,10 @@
  "8bb9741c1179a56c": {
   "c": "在 App Store 下载 Netice Sınav",
   "tr": "Netice Sınav'ı App Store'dan indirin"
+ },
+ "8c67cb4c998f2e5f": {
+  "c": "<img alt=\"Netice Kitabe logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"><span class=\"eyebrow\">Netice Kitabe · 图书馆程序</span>",
+  "tr": "<img alt=\"Netice Kitabe logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"/><span class=\"eyebrow\">Netice Kitabe · Kütüphane programı</span>"
  },
  "8c6a06b071ff5a51": {
   "c": "Netice、Netice Sınav 和 Netice Kolluk 的 Windows 和 Mac 程序：批量读取 PDF、大屏幕知识讲解和法规、打印笔录。在 Microsoft Store 和 Mac App Store 免费获取。",
@@ -1967,6 +2435,10 @@
   "c": "与好友进行 10 题对战，与全班进行实时竞赛。",
   "tr": "Arkadaşınla 10 soruluk düello, sınıfınla canlı yarışma."
  },
+ "8f0552225c812f1b": {
+  "c": "哪些信息会传出去？",
+  "tr": "Dışarı ne gider?"
+ },
  "8f542d620f0320e6": {
   "c": "在下次考试中替换没有人选的干扰项。",
   "tr": "Hiç işaretlenmeyen çeldiricileri bir sonraki sınavda değiştirin."
@@ -1978,6 +2450,10 @@
  "9003838d2da03d0c": {
   "c": "<strong>报考条件</strong><span>17 项执法考试，190 条条件；每条都链接到官方文本中的对应条款。</span>",
   "tr": "<strong>Başvuru şartları</strong><span>17 kolluk sınavı, 190 şart maddesi; her şart resmî metindeki maddesine bağlı.</span>"
+ },
+ "901af70b205e1744": {
+  "c": "读者与工作人员",
+  "tr": "Üye ve görevli"
  },
  "905dade0cf8a94c1": {
   "c": "Netice 正是这样根据高分组 27% 和低分组 27% 的差来计算区分度，同时给出校正后的题目-总分相关；并在每道题旁注明其含义，如“非常好”或“需要修改”。",
@@ -2011,6 +2487,10 @@
   "c": "打乱题目和选项、答案、三个最常见的错误以及防止作弊。",
   "tr": "Soruları ve şıkları karıştırma, cevap anahtarı, sık yapılan üç hata ve kopyayı önleme."
  },
+ "92342df8a46ef5d8": {
+  "c": "<b>Netice</b><span>用同一名单阅卷并生成成绩单</span>",
+  "tr": "<b>Netice</b><span>Aynı listeyle sınavı okur, karneyi hazırlar</span>"
+ },
  "92504b988747a40e": {
   "c": "<b>r =（高分组答对比例）−（低分组答对比例）</b>。",
   "tr": "<b>r = (üst grupta doğru yapanların oranı) − (alt grupta doğru yapanların oranı)</b>."
@@ -2035,6 +2515,18 @@
   "c": "在您的设备上安装 Netice Sınav，今天就参加第一次模拟考试",
   "tr": "Netice Sınav'ı cihazına kur, ilk denemeni bugün çöz"
  },
+ "94f104668c48b8f9": {
+  "c": "Netice Kitabe 和 Netice Künye 不需要联网、注册会员或云账户。您的记录不会传给我们，我们也看不到。",
+  "tr": "Netice Kitabe ve Netice Künye için internet bağlantısı, üyelik ya da bulut hesabı gerekmez. Kayıtlarınız bize gelmez, biz de göremeyiz."
+ },
+ "94f83303883ac4c9": {
+  "c": "可以。屏幕、读者证和文件上都显示您机构的名称和徽标。",
+  "tr": "Evet. Ekranda, üye kartında ve belgelerde kurumunuzun adı ve logosu yer alır."
+ },
+ "9550c2db312fe350": {
+  "c": "英语",
+  "tr": "İngilizce"
+ },
  "957640d2ccae2f63": {
   "c": "<span><b>Netice：</b>批量读取扫描仪生成的 PDF，通过 Wi-Fi 接收手机传来的答题卡；报告、成绩单和 Excel 一键生成。</span>",
   "tr": "<span><b>Netice:</b> tarayıcıdan gelen PDF'leri toplu okur, telefondan Wi-Fi ile kâğıt alır; raporlar, karneler ve Excel tek tıkla.</span>"
@@ -2051,6 +2543,14 @@
   "c": "<a href=\"index.html\">首页</a><span aria-hidden=\"true\">›</span><a href=\"sinav.html\">Netice Sınav</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">免费备考</span>",
   "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"sinav.html\">Netice Sınav</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Ücretsiz sınav hazırlık</span>"
  },
+ "96750600cf0c93a3": {
+  "c": "盘点",
+  "tr": "Sayım"
+ },
+ "969150581546056f": {
+  "c": "仅 ISBN 查询、在线预览、邮件和短信需要",
+  "tr": "Yalnız ISBN sorgusu, çevrimiçi ön izleme, e-posta ve SMS için"
+ },
  "969953de6c5ad0b7": {
   "c": "课堂考试通常有 A、B 两卷就足以让并排坐的学生拿到不同的试卷。在人多的大厅或课桌靠得很近时，四个版本（A–D）会让抄袭更难。Netice 最多可准备 A 到 H 八个版本。",
   "tr": "Sınıf sınavlarında yan yana oturan öğrencilerin farklı kitapçık alması için genellikle A ve B yeterlidir. Kalabalık salonlarda ya da sıralar yakınsa dört kitapçık (A–D) kopyayı daha da zorlaştırır. Netice A'dan H'ye sekize kadar tür hazırlar."
@@ -2058,6 +2558,10 @@
  "9699c4c2285d8e56": {
   "c": "是的。Netice 可免费下载；阅读答题卡永远免费且不限次数。得分、净分、排名、考试报告和 Excel 也都免费。学期末报告、成绩单和批量发送给家长等功能属于 Pro，前 14 天无需填写银行卡信息即可使用。",
   "tr": "Evet. Netice ücretsiz iner; optik form okuma her zaman ücretsiz ve sınırsızdır. Puan, net, sıralama, sınav raporu ve Excel de ücretsizdir. Dönem sonu raporu, karneler ve velilere toplu gönderim gibi özellikler Pro'dadır ve ilk 14 gün kart bilgisi istenmeden açıktır."
+ },
+ "974d372417cbff0b": {
+  "c": "Netice Künye 英文概览界面",
+  "tr": "Netice Künye'nin İngilizce genel bakış ekranı"
  },
  "977a66eb0bcd12e7": {
   "c": "如果试卷版本标记为空、重复或太淡，系统会推荐与答案最匹配的版本，并在核对时请您确认。",
@@ -2071,13 +2575,29 @@
   "c": "<a href=\"#netice\">使用 Netice</a>",
   "tr": "<a href=\"#netice\">Netice ile</a>"
  },
+ "97f66ef8d4bcaa5d": {
+  "c": "在图书馆的学生屏幕上扫描证件和图书，自助借书。",
+  "tr": "Kütüphanedeki öğrenci ekranında kartını ve kitabını okutup kendi ödünç alır."
+ },
  "97f8ec073ffac579": {
   "c": "在四道错题抵扣一道对题的五选项考试中，完全不会时随便猜，长期来看既不会提高也不会降低净分：期望值接近零。但如果您能确定排除两个选项，在剩下的三个中选一个，平均来说会提高净分。简而言之：<b>完全不会就留空；能排除选项就作答。</b>",
   "tr": "Dört yanlışın bir doğruyu götürdüğü beş şıklı bir sınavda, hiçbir bilgi olmadan rastgele işaretlemek uzun vadede neti ne artırır ne azaltır: beklenen değer sıfıra yakındır. Ama iki şıkkı kesin eleyebildiyseniz, kalan üç şıktan birini işaretlemek ortalamada net kazandırır. Kısacası: <b>hiç fikriniz yoksa boş bırakın, şık eleyebildiyseniz işaretleyin.</b>"
  },
+ "98160e0d9570916b": {
+  "c": "从 Excel 导入图书和读者清单，从 MARC 文件导入旧记录。",
+  "tr": "Kitap ve üye listenizi Excel'den, eski kayıtlarınızı MARC dosyasından aktarın."
+ },
  "988822869748f72a": {
   "c": "如何用手机读答题卡？分步指南 · Netice",
   "tr": "Telefonla optik form nasıl okunur? Adım adım rehber · Netice"
+ },
+ "98d03a7f99edcec7": {
+  "c": "电脑坏了，记录怎么办？",
+  "tr": "Bilgisayar bozulursa kayıtlar ne olur?"
+ },
+ "990168cf064497a7": {
+  "c": "<img alt=\"Netice Künye logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"><span class=\"eyebrow\">Netice Künye · 学生信息系统</span>",
+  "tr": "<img alt=\"Netice Künye logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"/><span class=\"eyebrow\">Netice Künye · Öğrenci bilgi sistemi</span>"
  },
  "99423b450fee249a": {
   "c": "电脑上能用网络摄像头读取答题卡吗？",
@@ -2086,6 +2606,14 @@
  "997ecaa0f21583ca": {
   "c": "<a href=\"sinav.html\"><img alt=\"\" height=\"32\" src=\"img/sinav/simge.png\" width=\"32\">Netice Sınav</a>",
   "tr": "<a href=\"sinav.html\"><img alt=\"\" height=\"32\" src=\"img/sinav/simge.png\" width=\"32\"/>Netice Sınav</a>"
+ },
+ "998f3529ee7e02c7": {
+  "c": "为什么选择 Netice Kitabe？",
+  "tr": "Neden Netice Kitabe?"
+ },
+ "99ed24ebb4708def": {
+  "c": "Netice Kitabe 和 Netice Künye 的使用指南（PDF）与常见问题：无需联网、记录的位置、自己的名称和徽标、备份、语言。",
+  "tr": "Netice Kitabe ve Netice Künye kullanma kılavuzları (PDF) ve sıkça sorulan sorular: internetsiz çalışma, kayıtların yeri, kendi adınız ve logonuz, yedekleme, diller."
  },
  "9a327f9ffe54ac5b": {
   "c": "一般能力和一般文化（本科、专科、中等教育）、A 组、EKPSS 和 HMGS；每个科目的讲解、要点和模拟考试。",
@@ -2115,6 +2643,10 @@
   "c": "用 Netice 只需一分钟",
   "tr": "Netice ile bir dakikada"
  },
+ "9b3cc120ffa71b91": {
+  "c": "记录保存在您的电脑上，而不是别人的服务器上。断网时借书还书照常进行。",
+  "tr": "Kayıtlar başkasının sunucusunda değil, sizin bilgisayarınızda durur. İnternet kesildiğinde ödünç ve iade sürer."
+ },
  "9ba53882c3e24e3a": {
   "c": "Netice Kolluk：执法资料库",
   "tr": "Netice Kolluk: Kolluk kütüphanesi"
@@ -2126,6 +2658,10 @@
  "9bc09d45f67e9144": {
   "c": "<a href=\"#ayirt\">区分度（r）</a>",
   "tr": "<a href=\"#ayirt\">Ayırt edicilik (r)</a>"
+ },
+ "9be4ec61d78a09bc": {
+  "c": "价格是多少？",
+  "tr": "Fiyatı ne kadar?"
  },
  "9c3d3ebccd091554": {
   "c": "让下次考试的分析自动生成",
@@ -2147,6 +2683,10 @@
   "c": "<a href=\"index.html\">首页</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">教师指南</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">免费答题卡</span>",
   "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Öğretmen rehberi</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Ücretsiz optik form</span>"
  },
+ "9cd1e3b3fc472ef4": {
+  "c": "决定之前",
+  "tr": "Karar vermeden önce"
+ },
  "9d396ff65094c932": {
   "c": "可以在哪些设备上使用？",
   "tr": "Hangi cihazlarda kullanabilirim?"
@@ -2154,6 +2694,10 @@
  "9dab397f24afb45a": {
   "c": "6. 阅卷之后",
   "tr": "6. Okuduktan sonra"
+ },
+ "9de8b2fb2230362f": {
+  "c": "Netice Kitabe 使用指南封面",
+  "tr": "Netice Kitabe kullanma kılavuzunun kapağı"
  },
  "9e12bfb3fbe315d9": {
   "c": "阅读",
@@ -2171,9 +2715,17 @@
   "c": "阅卷免费。Pro：期末报告、成绩单、A–H 试卷册、每月 50 道 AI 题。前 14 天开放 Pro。",
   "tr": "Okuma ücretsiz. Pro: dönem sonu raporu, karneler, A–H kitapçık, ayda 50 yapay zekâ sorusu. İlk 14 gün Pro açık."
  },
+ "9fa582bd3af30a7f": {
+  "c": "与网上的程序有什么不同？",
+  "tr": "İnternetteki programlardan farkı ne?"
+ },
  "a02db0434c4690ca": {
   "c": "免费工具",
   "tr": "Ücretsiz araçlar"
+ },
+ "a0a6d0247a538c6c": {
+  "c": "适用于学校、协会、基金会和机构图书馆的 Windows 程序。图书与读者登记、借书还书、手机扫条码、逾期提醒、盘点和统计。无需联网即可使用。",
+  "tr": "Okul, dernek, vakıf ve kurum kütüphaneleri için Windows programı. Kitap ve üye kaydı, ödünç ve iade, telefonla barkod okutma, gecikme uyarısı, sayım ve istatistik. İnternetsiz çalışır."
  },
  "a0b770e628d0d61f": {
   "c": "执勤工具、检查清单和 56 份笔录（可导出 Word 和 PDF）。",
@@ -2199,6 +2751,14 @@
   "c": "Netice 团队 · 2026 年 12 月 21 日 · 阅读 5 分钟",
   "tr": "Netice ekibi · 21 Aralık 2026 · 5 dakikalık okuma"
  },
+ "a1e08079e4398ef6": {
+  "c": "Netice Künye 徽标",
+  "tr": "Netice Künye logosu"
+ },
+ "a229ae3c025b7f7b": {
+  "c": "从最近的备份恢复。为此请在设置中把 U 盘或网络文件夹选作第二备份位置。",
+  "tr": "Son yedekten geri yüklersiniz. Bunun için ayarlardan ikinci yedek klasörünü USB bellek ya da ağ klasörü olarak seçin."
+ },
  "a240333836dee875": {
   "c": "<a href=\"#strateji\">留空还是作答？</a>",
   "tr": "<a href=\"#strateji\">Boş mu, işaret mi?</a>"
@@ -2223,6 +2783,10 @@
   "c": "用任意打印机将答题卡打印在普通 A4 纸上，再用手机摄像头或扫描仪读取。得分、净分、知识点分析、成绩单和家长报告即刻生成。",
   "tr": "Optik formu her yazıcıdan normal A4 kâğıda basın, telefonun kamerasıyla ya da tarayıcıdan okutun. Puan, net, konu analizi, karne ve veli raporu anında hazır."
  },
+ "a36a44dbb74d8d40": {
+  "c": "图书馆全年所需",
+  "tr": "Bir kütüphanenin yıl boyu ihtiyacı"
+ },
  "a37e26d437c478cc": {
   "c": "通过分章节视频，从头到尾了解 Netice。",
   "tr": "Netice'yi baştan sona, bölüm bölüm videolarla."
@@ -2231,9 +2795,21 @@
   "c": "解读",
   "tr": "Yorum"
  },
+ "a4733d378918151d": {
+  "c": "学校、大学、政府、公司、公共或协会图书馆：选择类型，并按需修改称呼。",
+  "tr": "Okul, üniversite, kamu, şirket, halk ya da dernek kütüphanesi: türünüzü seçin, adlandırmaları kendinize göre değiştirin."
+ },
+ "a48443b0eb2b8485": {
+  "c": "学生页面：在目录中检索图书",
+  "tr": "Öğrenci sayfası: katalogda kitap arama"
+ },
  "a4976f3e3909744b": {
   "c": "Netice，免费的光学阅卷应用：在普通 A4 纸上打印答题卡，用手机摄像头或扫描的 PDF 读取。几秒钟得出得分、净分、试题分析和成绩单。无需注册。",
   "tr": "Ücretsiz optik okuyucu uygulaması Netice: optik formu normal A4'e basın, telefon kamerasıyla ya da taranmış PDF ile okutun. Puan, net, madde analizi ve karne saniyeler içinde. Kayıt gerekmez."
+ },
+ "a4e0042aa36f95c2": {
+  "c": "Netice Kitabe 主页：图书和读者数量、逾期未还",
+  "tr": "Netice Kitabe ana sayfası: kitap ve üye sayıları, geciken iadeler"
  },
  "a4e62273785aca0c": {
   "c": "1. 试题难度指数（p）",
@@ -2263,6 +2839,10 @@
   "c": "<a class=\"btn primary\" href=\"sinav.html\">了解 Netice Sınav</a><a class=\"btn ghost\" href=\"indir.html#sinav\">下载</a>",
   "tr": "<a class=\"btn primary\" href=\"sinav.html\">Netice Sınav'ı incele</a><a class=\"btn ghost\" href=\"indir.html#sinav\">İndir</a>"
  },
+ "a82bf7afe39fdd91": {
+  "c": "馆藏、逾期和读者历史可打印或导出为 Excel。",
+  "tr": "Kitap varlığı, gecikenler ve üye geçmişi yazıcıdan ya da Excel olarak çıkar."
+ },
  "a874911e3df330cb": {
   "c": "<b>点击“打印答题卡”。</b>每位学生一张印有姓名的答题卡，或每页四张小测答题卡；可在一个 PDF 中批量打印多个科目和班级。",
   "tr": "<b>\"Form yazdır\"a dokunun.</b> Her öğrenciye adı basılı form ya da bir sayfaya dört quiz formu; birden çok ders ve sınıfı tek PDF'te toplu basın."
@@ -2278,6 +2858,14 @@
  "a8bbc1d6174b7ec6": {
   "c": "在 App Store 下载 Netice Kolluk",
   "tr": "Netice Kolluk'u App Store'dan indir"
+ },
+ "a98ac4ac919f13fd": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kitabe%20deneme%20s%C3%BCr%C3%BCm%C3%BC\">索取试用版</a><a class=\"btn ghost\" href=\"#ekranlar\">查看界面</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kitabe%20deneme%20s%C3%BCr%C3%BCm%C3%BC\">Deneme sürümünü isteyin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a>"
+ },
+ "aa135ee1080dd787": {
+  "c": "用手机扫描条码",
+  "tr": "Telefonla barkod okutma"
  },
  "aa32f975c3b20926": {
   "c": "<img alt=\"\" aria-hidden=\"true\" height=\"40\" src=\"img/sinav/kolluk_simge.png\" width=\"40\"><span><b>Netice Kolluk</b><small>面向执法人员和军人</small></span>",
@@ -2295,9 +2883,17 @@
   "c": "Netice 家族 · 教师 · 学生 · 执法人员",
   "tr": "Netice ailesi · Öğretmen · Öğrenci · Kolluk"
  },
+ "aaba812daa1d4e68": {
+  "c": "学生页面在手机浏览器中打开，无需下载应用。只在您机构自己的网络内可用，外部无法打开。",
+  "tr": "Öğrenci sayfası telefonun tarayıcısında açılır, uygulama indirilmez. Yalnız kurumunuzun kendi ağında çalışır, dışarıdan açılmaz."
+ },
  "aaf3a7e26d99c75f": {
   "c": "下载我们的应用",
   "tr": "Uygulamalarımızı indirin"
+ },
+ "abadc58d39c85eb3": {
+  "c": "哪个班在读什么，用数字说话",
+  "tr": "Hangi sınıf ne okuyor, rakamla görün"
  },
  "ac0c61e2c5e6ee18": {
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">免费下载</a> <a class=\"btn ghost btn-video\" data-video-pencere=\"\" href=\"#video-pencere\">30 秒观看</a>",
@@ -2307,6 +2903,10 @@
   "c": "读不出的答题卡不会丢失：Netice 会告诉您原因（模糊、颜色太淡、角落方块不可见……）以及该怎么做。如果需要，您也可以手动输入答案。",
   "tr": "Okunamayan kâğıt kaybolmaz: Netice nedenini (bulanık, soluk, köşe kareleri görünmüyor…) ve ne yapmanız gerektiğini yazar. İsterseniz cevapları elle girersiniz."
  },
+ "acabd4b8de413dca": {
+  "c": "<span aria-hidden=\"true\" class=\"ku-s-img\"><img alt=\"\" height=\"44\" src=\"img/kurum/kitabe_simge.png\" width=\"44\"><img alt=\"\" height=\"44\" src=\"img/kurum/kunye_simge.png\" width=\"44\"></span><span class=\"ku-s-yazi\"><b>我是学校或机构负责人</b><span>图书馆程序 Netice Kitabe 和学生信息系统 Netice Künye</span></span><span class=\"hub-git\">面向机构</span>",
+  "tr": "<span aria-hidden=\"true\" class=\"ku-s-img\"><img alt=\"\" height=\"44\" src=\"img/kurum/kitabe_simge.png\" width=\"44\"/><img alt=\"\" height=\"44\" src=\"img/kurum/kunye_simge.png\" width=\"44\"/></span><span class=\"ku-s-yazi\"><b>Okul ya da kurum yöneticisiyim</b><span>Kütüphane programı Netice Kitabe ve öğrenci bilgi sistemi Netice Künye</span></span><span class=\"hub-git\">Kurumlar için</span>"
+ },
  "acc00eba4ceed37c": {
   "c": "Netice Kolluk：期限计算器",
   "tr": "Netice Kolluk: Süre hesaplayıcı"
@@ -2315,9 +2915,17 @@
   "c": "负值",
   "tr": "Negatif"
  },
+ "acdea3707dd62194": {
+  "c": "土耳其《学校图书馆条例》要求借阅在教育部指定的系统中办理，Kitabe 不能取代该系统。它适合协会、基金会、培训班、公司和 MEB 以外的教育机构。",
+  "tr": "Okul Kütüphaneleri Yönetmeliği, ödünç işlemlerinin Bakanlığın belirlediği otomasyon sisteminde yapılmasını ister. Kitabe onun yerine geçmez. Dernek, vakıf, kurs, şirket ve MEB dışındaki eğitim kurumları için uygundur."
+ },
  "ad1e0d1fa7507f03": {
   "c": "<b>小测答题卡</b>：一张 A4 上四张答题卡，最多 20 题。",
   "tr": "<b>Kısa quiz formu</b>: bir A4'e dört form, 20 soruya kadar."
+ },
+ "ad249969da27d149": {
+  "c": "Netice Künye 从右到左的阿拉伯语概览界面",
+  "tr": "Netice Künye'nin sağdan sola Arapça genel bakış ekranı"
  },
  "ad2fa6be52f30a00": {
   "c": "网络",
@@ -2359,6 +2967,14 @@
   "c": "计算器",
   "tr": "Hesaplayıcı"
  },
+ "b01e4f67e6c47515": {
+  "c": "17 种现成报表",
+  "tr": "17 hazır rapor"
+ },
+ "b0d5c5f2a2be53b8": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kitabe%20deneme%20s%C3%BCr%C3%BCm%C3%BC\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">通过 WhatsApp 联系</a><a class=\"btn ghost\" href=\"kurumlar.html\">其他机构程序</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kitabe%20deneme%20s%C3%BCr%C3%BCm%C3%BC\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp'tan yazın</a><a class=\"btn ghost\" href=\"kurumlar.html\">Diğer kurum programları</a>"
+ },
  "b0e367594149e95f": {
   "c": "一款应用的 Pro 在其他应用中也有效吗？",
   "tr": "Bir uygulamanın Pro'su diğerlerinde de geçerli mi?"
@@ -2395,6 +3011,14 @@
   "c": "给教师的免费指南：用手机读答题卡、净分计算器、试题分析（难度、区分度、KR-20）以及准备 A–B 卷。",
   "tr": "Öğretmenler için ücretsiz rehberler: telefonla optik form okuma, net hesaplama aracı, madde analizi (güçlük, ayırt edicilik, KR-20) ve A–B kitapçık hazırlama."
  },
+ "b39f83fb54d0001f": {
+  "c": "从 Excel 导入图书和读者清单，从 MARC 文件导入旧程序的记录。Kitabe 会先给您预览，未经确认不会保存。",
+  "tr": "Kitap ve üye listenizi Excel'den, eski programınızın kayıtlarını MARC dosyasından alın. Kitabe önce size gösterir, siz onaylamadan kaydetmez."
+ },
+ "b3e938b56043aac2": {
+  "c": "年末工作会更轻松吗？",
+  "tr": "Yıl sonu işleri kolaylaşır mı?"
+ },
  "b46dfdcec94c807d": {
   "c": "<b>在封面和每一页上写明试卷字母；</b>确保答题卡上有试卷版本栏。",
   "tr": "<b>Kapakta ve her sayfada kitapçık harfini yazın;</b> optik formda kitapçık alanı olduğundan emin olun."
@@ -2402,6 +3026,10 @@
  "b4ce9a6e602ca1e7": {
   "c": "从用手机读答题卡到解读试题分析，考试流程每一步都有实用的免费指南。不用 Netice 也能全部应用；用 Netice 只需几分钟。",
   "tr": "Optik formu telefonla okumaktan madde analizini yorumlamaya kadar, sınav sürecinin her adımı için pratik ve ücretsiz rehberler. Hepsini Netice'yi kullanmadan da uygulayabilirsiniz; Netice ile dakikalar sürer."
+ },
+ "b4d88d23461cca03": {
+  "c": "学生在机构网络内用手机检索图书、查看归还日期。",
+  "tr": "Öğrenci, kurumun ağındaki telefonundan kitap arar ve iade tarihini görür."
  },
  "b51753dc79ea2712": {
   "c": "如何用手机读答题卡？",
@@ -2443,6 +3071,10 @@
   "c": "<b>按顺序发放</b>（A、B、A、B……），并在考试开始时提醒学生填涂试卷版本。",
   "tr": "<b>Dağıtırken sırayla verin</b> (A, B, A, B…) ve öğrencilere kitapçık türünü işaretlemelerini sınav başında hatırlatın."
  },
+ "b74fe6cef124f7db": {
+  "c": "自动备份",
+  "tr": "Otomatik yedek"
+ },
  "b7536bbe60f4b989": {
   "c": "Netice Sınav，免费备考应用：为 KPSS、YKS（TYT-AYT）、LGS、ALES、DGS、YDS、ÖABT 等 185 种考试提供知识点讲解、要点、超过 265,000 道题目和限时模拟考试。无需注册。",
   "tr": "Netice Sınav ücretsiz sınav hazırlık uygulaması: KPSS, YKS (TYT-AYT), LGS, ALES, DGS, YDS, ÖABT ve 185 sınav için konu anlatımı, hap bilgi, 265.000'i aşkın soru ve süreli deneme. Kayıt gerekmez."
@@ -2451,17 +3083,33 @@
   "c": "<a href=\"#ornekler\">示例答题卡</a>",
   "tr": "<a href=\"#ornekler\">Örnek formlar</a>"
  },
+ "b76a64345f2a64ae": {
+  "c": "自带土耳其语、英语、法语、阿拉伯语、阿塞拜疆语、俄语、西班牙语、德语、印尼语、葡萄牙语、中文、印地语、乌尔都语、波斯语和乌兹别克语。您还可以翻译 Excel 文件中的文字，自行添加其他语言。",
+  "tr": "Türkçe, İngilizce, Fransızca, Arapça, Azerbaycanca, Rusça, İspanyolca, Almanca, Endonezce, Portekizce, Çince, Hintçe, Urduca, Farsça ve Özbekçe hazır gelir. Başka bir dili, Excel dosyasındaki metinleri çevirerek siz ekleyebilirsiniz."
+ },
  "b7e3ab321d425c48": {
   "c": "Netice Kolluk：官方公告",
   "tr": "Netice Kolluk: Resmî duyurular"
+ },
+ "b811e0f230a4a253": {
+  "c": "扫描图书、选择读者，归还日期、逾期和在架状态便自动更新。学校、基金会、协会、市政或公司，每个图书馆都以自己的名称和徽标使用。",
+  "tr": "Kitabı okutun, üyeyi seçin; iade tarihi, gecikme ve raf durumu kendiliğinden işlesin. Okul, vakıf, dernek, belediye ya da şirket; her kütüphane kendi adı ve logosuyla kullanır."
  },
  "b81ddffa52187d32": {
   "c": "法规、资料库、执勤工具和题目免费。Netice Kolluk Pro 去除广告，为每道题开放分步解题，并以录音室语音朗读法规。没有单独的执法套餐。",
   "tr": "Mevzuat, kütüphane, saha araçları ve sorular ücretsiz. Netice Kolluk Pro reklamları kaldırır, her soruda çözüm yolunu açar ve mevzuatı stüdyo sesiyle dinletir. Ayrı kolluk paketi yok."
  },
+ "b861f134f81dc9d7": {
+  "c": "不需要",
+  "tr": "Hayır"
+ },
  "b8a261b35eb61ff4": {
   "c": "Windows 和 Mac",
   "tr": "Windows ve Mac"
+ },
+ "b8d7170a0f31346c": {
+  "c": "选择最接近的现成方案，再按您的规定修改考试和权重。",
+  "tr": "Hazır düzenlerden en yakınını seçer, sınavları ve ağırlıkları kendi yönetmeliğinize göre değiştirirsiniz."
  },
  "b8de4c7d7b7d805b": {
   "c": "学号：6 位或 10 位；姓名、班级/分班和身份证号字段。",
@@ -2478,6 +3126,10 @@
  "b941d46628e11225": {
   "c": "为小学生设计的大圆圈和学生姓名；用手机读取。",
   "tr": "İlkokul için büyük daireler ve öğrencinin adı; telefonla okunur."
+ },
+ "b97eeb0f52921b44": {
+  "c": "成绩单、成绩报告、情况说明、签名表和物品交接单都以您机构的名称从程序生成。",
+  "tr": "Transkript, karne, bilgi notu, imza çizelgesi ve zimmet tutanağı kurumunuzun adıyla programdan çıkar."
  },
  "b9a2b4ffb6bec29f": {
   "c": "<b>答案没变。</b>B 卷打乱了，但答案没有更新；拿到 B 卷的人都得了低分。",
@@ -2515,6 +3167,10 @@
   "c": "不会丢失任何答题卡。Netice 会保留读不出的页面及其图像，并在单独一行写明原因：模糊、颜色太淡、太暗、分辨率低、角落方块不可见或空白页。每个原因都附有“该怎么做？”建议。",
   "tr": "Hiçbir kâğıt kaybolmaz. Netice okuyamadığı sayfayı görüntüsüyle saklar ve nedenini ayrı satırda yazar: bulanık, soluk, karanlık, düşük çözünürlük, köşe kareleri görünmüyor ya da sayfa boş. Her nedenin yanında \"Ne yapmalı?\" önerisi vardır."
  },
+ "bd0c671ac21a4468": {
+  "c": "在安装的电脑上，已加密",
+  "tr": "Kurulu bilgisayarda, şifreli"
+ },
  "bd3938818b23446c": {
   "c": "5–9 名教师优惠 25%，10–24 名教师优惠 35%，25–49 名教师优惠 45%。50 名及以上教师提供机构许可和管理面板。",
   "tr": "5–9 öğretmen %25, 10–24 öğretmen %35, 25–49 öğretmen %45 indirim. 50 ve üzeri öğretmende kurum lisansı ve yönetici paneli."
@@ -2538,6 +3194,10 @@
  "bdd0e142c49d4810": {
   "c": "包含免费版的全部内容，且无广告",
   "tr": "Ücretsiz sürümdeki her şey, reklamsız"
+ },
+ "be35430eb937eaf2": {
+  "c": "需要联网吗？",
+  "tr": "İnternet gerekir mi?"
  },
  "bec3df2b221837d2": {
   "c": "不会。在 YDS 和 e-YDS 中错题不抵扣对题；净分等于答对题数。",
@@ -2571,6 +3231,10 @@
   "c": "电脑程序收费吗？",
   "tr": "Bilgisayar programı ücretli mi?"
  },
+ "c2a5e76086328178": {
+  "c": "同一程序，两家不同机构。机构和记录均为示例。",
+  "tr": "Aynı program, iki ayrı kurum. Kurumlar ve kayıtlar örnektir."
+ },
  "c36888486cf033d5": {
   "c": "程序如何更新？",
   "tr": "Program güncellemeleri nasıl gelir?"
@@ -2582,6 +3246,14 @@
  "c3fef802f6a22c31": {
   "c": "<a class=\"btn primary\" href=\"masaustu.html\">了解桌面程序</a>",
   "tr": "<a class=\"btn primary\" href=\"masaustu.html\">Masaüstü programları incele</a>"
+ },
+ "c44d92bd933a8c57": {
+  "c": "写下机构类型以及图书或学生数量，我们会通过屏幕共享用示例记录为您演示。",
+  "tr": "Kurum türünüzü, kitap ya da öğrenci sayınızı yazın. Ekran paylaşarak örnek kayıtlarla gösterelim."
+ },
+ "c497243a3f765aeb": {
+  "c": "机构",
+  "tr": "Kurumlar"
  },
  "c5237c5e76c64c34": {
   "c": "在 Netice 中，您扫描的每场考试的报告里都有现成的试题难度（p）、区分度（r）、KR-20 信度、测量标准误和干扰项分析。还附带知识点和学习目标分析、知识点热力图以及“该怎么做？”建议。轻点一下即可取消一道题；所有分数会重新计算。",
@@ -2603,6 +3275,10 @@
   "c": "免费下载，阅卷免费",
   "tr": "Ücretsiz iner, okuma ücretsiz"
  },
+ "c5faf0a4eb92957a": {
+  "c": "Netice Künye 使用指南封面",
+  "tr": "Netice Künye kullanma kılavuzunun kapağı"
+ },
  "c60a3fd1884383cd": {
   "c": "macOS 12 及以上；与手机版相同的功能，在电脑上使用。",
   "tr": "macOS 12 ve üzeri; telefondakinin aynısı bilgisayarda."
@@ -2618,6 +3294,10 @@
  "c6624c8713dfeae8": {
   "c": "按常用标准，0.40 及以上为非常好的题目，0.30–0.39 为好，0.20–0.29 需要修改，低于 0.20 应删除或重写。负值表示成绩好的学生反而更常答错这道题。",
   "tr": "Yaygın kullanılan ölçüte göre 0,40 ve üstü çok iyi, 0,30–0,39 iyi, 0,20–0,29 düzeltilmesi gereken, 0,20 altı ise atılması ya da baştan yazılması gereken sorudur. Negatif değer, soruyu iyi öğrencilerin daha çok yanlış yaptığını gösterir."
+ },
+ "c66c60d9e166203c": {
+  "c": "<b>我们正在征集试点机构。</b> Künye 尚未发售。先一起用示例记录试用。在获得贵机构书面同意并完成您所在国家的数据保护告知（土耳其为 KVKK）之前，不录入真实学生信息。",
+  "tr": "<b>Pilot kurum arıyoruz.</b> Künye henüz satışta değil. Önce örnek kayıtlarla birlikte deneriz. Gerçek öğrenci bilgisi, kurumunuzun yazılı onayı ve ülkenizdeki veri koruma bilgilendirmesi (Türkiye'de KVKK) tamamlanmadan girilmez."
  },
  "c6766367cd16587f": {
   "c": "哪款应用适合我？",
@@ -2667,6 +3347,10 @@
   "c": "Netice Kolluk：检查清单",
   "tr": "Netice Kolluk: Kontrol listeleri"
  },
+ "ca7fe755a6a51a33": {
+  "c": "<span class=\"f-baslik\">机构</span><a href=\"kurumlar.html\">面向机构</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">指南与问答</a><a href=\"fiyatlar.html#kurum\">Netice 机构套餐</a>",
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
+ },
  "cac17ea3c2ccd8d7": {
   "c": "Netice 电脑程序首页：最近考试、班级和快捷方式",
   "tr": "Netice bilgisayar programı ana sayfası: son sınavlar, sınıflar ve kısayollar"
@@ -2695,6 +3379,10 @@
   "c": "试卷和题库",
   "tr": "Kitapçık ve soru bankası"
  },
+ "cbd36feb2393f584": {
+  "c": "学生用手机查看自己的借书",
+  "tr": "Öğrenci kendi kitabını telefonundan takip eder"
+ },
  "cc19728222f9381b": {
   "c": "测评",
   "tr": "Ölçme"
@@ -2702,6 +3390,10 @@
  "cc3307579785a3cd": {
   "c": "Netice Kolluk 学院：机构、常见错误、常见误区",
   "tr": "Netice Kolluk Akademi: teşkilatlar, sık hatalar, doğru bilinen yanlışlar"
+ },
+ "cc50ef232e3b118b": {
+  "c": "每位工作人员只能看到获授权的栏目。",
+  "tr": "Her görevli yalnız yetkili olduğu bölümü görür."
  },
  "cd93708085c18865": {
   "c": "Netice Kolluk：法规",
@@ -2743,6 +3435,10 @@
   "c": "每月 60 次 AI 额度",
   "tr": "Ayda 60 yapay zekâ hakkı"
  },
+ "cf7ea21137b71d4a": {
+  "c": "土耳其国民教育部（MEB）下属学校可以使用吗？",
+  "tr": "Türkiye'de MEB'e bağlı okulda kullanabilir miyiz?"
+ },
  "cf91baed6b16eff2": {
   "c": "成绩单、分析、试卷册和考试打印件。",
   "tr": "Karne, analiz, kitapçık ve sınav çıktıları."
@@ -2758,6 +3454,10 @@
  "d11007ba8130c81e": {
   "c": "现场逐步操作：犯罪与案件指南、期限计算、检查清单、笔录和翻译。",
   "tr": "Olay yerinde adım adım: suç ve vaka rehberi, süre hesabı, kontrol listesi, tutanak ve tercüman."
+ },
+ "d13aed42ec2aa1a9": {
+  "c": "Netice Künye 评分设置：现成方案、成绩和权重",
+  "tr": "Netice Künye not sistemi ayarları: hazır düzenler, notlar ve ağırlıkları"
  },
  "d1444e3293fa5f09": {
   "c": "YDS 和 YÖKDİL",
@@ -2831,6 +3531,10 @@
   "c": "通过课程讲解、要点速记和附解析的题目备考。",
   "tr": "Ders anlatımı, hap bilgi ve gerekçeli cevaplı sorularla sınava hazırlık."
  },
+ "d773a5d417d9a2e0": {
+  "c": "不必再追着催书",
+  "tr": "Geciken kitabı siz aramayın"
+ },
  "d7833a790ce3071a": {
   "c": "在 Microsoft Store 下载 Netice Kolluk",
   "tr": "Netice Kolluk'u Microsoft Store'dan indir"
@@ -2851,9 +3555,17 @@
   "c": "<span class=\"f-baslik\">学习</span><a aria-current=\"page\" href=\"rehber.html\">教师指南</a><a href=\"optik-form.html\">免费答题卡</a><a href=\"kilavuzlar.html\">使用指南</a><a href=\"akademi.html\">Netice 学院</a><a href=\"ekranlar.html\">界面</a><a href=\"ornek-raporlar.html\">示例文档</a><a href=\"ozellikler.html\">Netice 功能</a><a href=\"neden-netice.html\">为什么选择 Netice？</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a aria-current=\"page\" href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
  },
+ "d7f12d197109bbdc": {
+  "c": "信息技术部门会问的问题",
+  "tr": "Bilgi işlemin soracağı sorular"
+ },
  "d81f8b2ad3b11858": {
   "c": "<b>考后扫描。</b>用手机摄像头连续读取，或在电脑程序中批量读取扫描的 PDF。",
   "tr": "<b>Sınavdan sonra okutun.</b> Telefonun kamerasıyla seri okuyun ya da taranmış PDF'i bilgisayar programında toplu okutun."
+ },
+ "d823891835ea5d01": {
+  "c": "同一网络内的其他电脑通过浏览器连接。",
+  "tr": "Aynı ağdaki diğer bilgisayarlar tarayıcıdan bağlanır."
  },
  "d824a36b8025b568": {
   "c": "有适合小学生的答题卡吗？",
@@ -2883,6 +3595,10 @@
   "c": "三款应用均免费下载；每款都从该设备的官方商店获取，适用于手机、平板和电脑。无需开设账号或提供银行卡信息。",
   "tr": "Üç uygulama da ücretsiz iner; her biri telefon, tablet ve bilgisayar için o cihazın resmî mağazasından gelir. Hesap açmanız ya da kart bilgisi vermeniz gerekmez."
  },
+ "d9746decc26f0d4f": {
+  "c": "无需联网，<span class=\"mint\">记录留在您手中。</span>",
+  "tr": "İnternetsiz çalışır, <span class=\"mint\">kayıtlar sizde kalır.</span>"
+ },
  "d98a5f43bdf06828": {
   "c": "<a href=\"#nasil\">三步阅卷</a>",
   "tr": "<a href=\"#nasil\">Üç adımda okuma</a>"
@@ -2894,6 +3610,10 @@
  "d9a48e64bd810edd": {
   "c": "<span>无需注册</span><span>阅卷免费且不限次数</span><span>离线可用</span><span>数据保存在您的设备上</span>",
   "tr": "<span>Kayıt gerekmez</span><span>Okuma ücretsiz ve sınırsız</span><span>İnternetsiz çalışır</span><span>Verileriniz cihazınızda</span>"
+ },
+ "da6fee1c0a96241e": {
+  "c": "阿拉伯语，从右到左",
+  "tr": "Arapça, sağdan sola"
  },
  "da84d66e2596a1a6": {
   "c": "一个 Pro，涵盖所有执法考试",
@@ -2922,6 +3642,10 @@
  "db9ef72d7cc63819": {
   "c": "英语、德语、法语、阿拉伯语、俄语及另外 18 种语言的语法、词汇、阅读和翻译。",
   "tr": "İngilizce, Almanca, Fransızca, Arapça, Rusça ve 18 dil daha için dil bilgisi, kelime, okuma ve çeviri."
+ },
+ "dc75739c8a9c5fce": {
+  "c": "可以。程序支持 15 种语言，不需要联网，也不需要土耳其特有的账户。详细指南为土耳其语和英语，简明指南有 15 种语言。短信连接尚未用真实账户测试，试用期间我们一起验证。",
+  "tr": "Evet. Program 15 dilde açılır; internet ya da Türkiye'ye özel bir hesap gerektirmez. Ayrıntılı kılavuz Türkçe ve İngilizce, kısa kılavuz 15 dildedir. SMS bağlantıları henüz gerçek hesapla denenmedi, deneme sürecinde birlikte sınarız."
  },
  "dc76e1a834514ec5": {
   "c": "不需要。普通白色 A4 纸和黑白打印就足够了。学生用铅笔或深色圆珠笔把圆圈涂满即可。",
@@ -2959,13 +3683,41 @@
   "c": "题库、A 到 H 试卷册、Word 导出，以及借助 AI 从知识点到试卷。",
   "tr": "Soru bankası, A'dan H'ye kitapçık, Word çıktısı ve yapay zekâ ile konudan sınava."
  },
+ "de8c059c0b392089": {
+  "c": "没有扫码枪？用手机摄像头即可。",
+  "tr": "Barkod okuyucunuz yoksa telefonunuzun kamerasını kullanın."
+ },
  "df15c38b8b014739": {
   "c": "哪款应用适用于哪种设备？",
   "tr": "Hangi uygulama hangi cihazda?"
  },
+ "df37b7a6c6ee2483": {
+  "c": "哪本书在谁手里，一目了然",
+  "tr": "Hangi kitap kimde, bir bakışta görün"
+ },
+ "df42b47be33d8658": {
+  "c": "指南与常见问题",
+  "tr": "Kılavuzlar ve sıkça sorulan sorular"
+ },
  "df6d6014d500cc56": {
   "c": "266 份官方文本（法律、条例、总统通告）的全文资料库、执勤工具和笔录都在 Netice Kolluk 应用中。",
   "tr": "266 resmî metnin (kanun, yönetmelik, Cumhurbaşkanlığı genelgesi) tam metin kütüphanesi, saha araçları ve tutanaklar Netice Kolluk uygulamasında."
+ },
+ "df9ed95b2f07cf51": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">通过 WhatsApp 联系</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp'tan yazın</a>"
+ },
+ "e05d93dff757c9b7": {
+  "c": "导入您的清单",
+  "tr": "Listenizi aktarın"
+ },
+ "e098940c347f347b": {
+  "c": "学生的全部经历尽在一份档案",
+  "tr": "Öğrencinin bütün geçmişi tek dosyada"
+ },
+ "e1355baf8ce5336a": {
+  "c": "在土耳其以外可以使用吗？",
+  "tr": "Türkiye dışında kullanabilir miyiz?"
  },
  "e13b92864fc7a9fe": {
   "c": "macOS 12 Monterey 及以上",
@@ -2982,6 +3734,10 @@
  "e1b0e826cc5a1850": {
   "c": "固定在桌面上",
   "tr": "Masaya bağlı"
+ },
+ "e1b165c9d480a66c": {
+  "c": "15 种语言；可添加其他语言",
+  "tr": "15 dil; başka dil eklenebilir"
  },
  "e241da378a4a012a": {
   "c": "15 种语言，覆盖各国",
@@ -3002,6 +3758,10 @@
  "e3927f6a9b9c2dd0": {
   "c": "Microsoft Store 和 Mac App Store 会自动安装更新。新版本发布时，程序首页会出现“新功能”卡片。",
   "tr": "Microsoft Store ve Mac App Store güncellemeleri kendiliğinden kurar. Yeni sürüm geldiğinde programın ana sayfasında \"Yenilikler\" kartı çıkar."
+ },
+ "e3b09470336cd335": {
+  "c": "在您自己的书架上试试 Kitabe",
+  "tr": "Kitabe'yi kendi raflarınızda deneyin"
  },
  "e3ec4475fef6e090": {
   "c": "<strong>办案步骤</strong><span>从现场到询问笔录逐步进行；每一步都附法律依据条款。</span>",
@@ -3027,6 +3787,10 @@
   "c": "Netice 功能和价格 · 面向教师的光学阅卷",
   "tr": "Netice özellikleri ve fiyatları · öğretmenler için optik okuyucu"
  },
+ "e4c144c0bbad0a23": {
+  "c": "当天就能借出第一本书",
+  "tr": "İlk kitabı aynı gün ödünç verin"
+ },
  "e4d510ca1f5e49ce": {
   "c": "可在 Android 7.0 及以上的手机和平板、iOS 15 及以上的 iPhone 和 iPad、Windows 10 和 11，以及 macOS 12 及以上的 Mac 上运行。均从各设备的官方应用商店下载。",
   "tr": "Android 7.0 ve üzeri telefon ve tabletlerde, iOS 15 ve üzeri iPhone ve iPad'de, Windows 10 ve 11'de, macOS 12 ve üzeri Mac'lerde çalışır. Her biri o cihazın resmî mağazasından iner."
@@ -3038,6 +3802,10 @@
  "e51ee7c0134df220": {
   "c": "<a href=\"rehber-kitapcik-turleri.html\">如何准备 A、B 卷？</a>",
   "tr": "<a href=\"rehber-kitapcik-turleri.html\">A ve B kitapçık nasıl hazırlanır?</a>"
+ },
+ "e5531087de7e2204": {
+  "c": "用 Excel 清单不够吗？",
+  "tr": "Excel listesi yetmiyor mu?"
  },
  "e5e0c2cd9a68169b": {
   "c": "最后更新：2026 年 12 月 21 日。简而言之：Netice 不要求注册账户，不会把学生数据发送到自己的服务器，所有数据都保存在您的设备上。",
@@ -3054,6 +3822,10 @@
  "e68b46e1a66ba508": {
   "c": "<a href=\"rehber-telefonla-optik-okuma.html\">如何用手机读答题卡？</a>",
   "tr": "<a href=\"rehber-telefonla-optik-okuma.html\">Telefonla optik form nasıl okunur?</a>"
+ },
+ "e6c470d33c5d2fae": {
+  "c": "备份自动进行；第二份可写入 U 盘或网络文件夹。",
+  "tr": "Yedekler kendiliğinden alınır; ikinci kopya USB belleğe ya da ağ klasörüne yazılabilir."
  },
  "e6cf8ac431ae8ba7": {
   "c": "<span class=\"f-baslik\">学习</span><a href=\"rehber.html\">教师指南</a><a href=\"optik-form.html\">免费答题卡</a><a href=\"kilavuzlar.html\">使用指南</a><a aria-current=\"page\" href=\"akademi.html\">Netice 学院</a><a href=\"ekranlar.html\">界面</a><a href=\"ornek-raporlar.html\">示例文档</a><a href=\"ozellikler.html\">Netice 功能</a><a href=\"neden-netice.html\">为什么选择 Netice？</a>",
@@ -3107,6 +3879,10 @@
   "c": "指南 · 备考",
   "tr": "Rehber · Sınav hazırlama"
  },
+ "e923aef4792b90db": {
+  "c": "在界面、证卡和文件上",
+  "tr": "Ekran, kart ve belgelerde"
+ },
  "e931b9e513d66e41": {
   "c": "macOS 12 及以上；Apple Silicon 和 Intel。",
   "tr": "macOS 12 ve üzeri; Apple Silicon ve Intel."
@@ -3118,6 +3894,14 @@
  "e9d43ddc8301b2f7": {
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">免费下载</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">如何运作？</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Nasıl çalışır?</a>"
+ },
+ "eac6ada247d38935": {
+  "c": "一起看看哪个适合您的机构",
+  "tr": "Kurumunuza hangisi uyar, birlikte bakalım"
+ },
+ "eb152c9840ef8870": {
+  "c": "选择国家、A4 或 Letter 纸张以及节假日日历。",
+  "tr": "Ülkenizi, A4 ya da Letter kâğıdı ve tatil takviminizi seçin."
  },
  "eb61a40958815b6a": {
   "c": "警察、宪兵、军队及其他安全类考试请使用<a href=\"netice-kolluk.html\">Netice Kolluk</a>；雅思、托福、SAT 及世界各地其他考试请查看<a href=\"sinav.html#sinavlar\">完整考试列表</a>。",
@@ -3183,6 +3967,10 @@
   "c": "对<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\">",
   "tr": "Doğru<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\"/>"
  },
+ "eff5950f3b9e0236": {
+  "c": "无论在哪个国家，都按您自己的方式",
+  "tr": "Hangi ülkede olursanız olun, kendi düzeninizle"
+ },
  "f001a4764d42cd46": {
   "c": "185 项考试的知识讲解、要点速记、超过 265,000 道题和限时模拟考试。主题、题目和模拟考试免费。",
   "tr": "185 sınav için konu anlatımı, hap bilgi, 265.000'i aşkın soru ve süreli deneme. Konular, sorular ve denemeler ücretsiz."
@@ -3190,6 +3978,18 @@
  "f0067647c64f8067": {
   "c": "<a href=\"#hazirlik\">正确的打印</a>",
   "tr": "<a href=\"#hazirlik\">Doğru baskı</a>"
+ },
+ "f016c20fad4b6c16": {
+  "c": "提醒默认关闭，您可随时开启。",
+  "tr": "Hatırlatma kapalı gelir, istediğinizde açarsınız."
+ },
+ "f029a5400250ac64": {
+  "c": "<a class=\"btn primary\" href=\"kurum-yardim.html#kitabe\">下载指南</a><a class=\"btn ghost\" href=\"kurum-yardim.html#kitabe\">全部问题</a>",
+  "tr": "<a class=\"btn primary\" href=\"kurum-yardim.html#kitabe\">Kılavuzu indirin</a><a class=\"btn ghost\" href=\"kurum-yardim.html#kitabe\">Bütün sorular</a>"
+ },
+ "f044f4170de21ab8": {
+  "c": "标签与证卡",
+  "tr": "Etiket ve kart"
  },
  "f04b97380426560f": {
   "c": "选择考试后，知识点地图、净分计算（包括错题抵扣对题的规则）和考试日倒计时都会按该考试设置。",
@@ -3231,6 +4031,10 @@
   "c": "<a href=\"#okunamayan\">读不出的答题卡</a>",
   "tr": "<a href=\"#okunamayan\">Okunamayan kâğıt</a>"
  },
+ "f3056ccc3fa86546": {
+  "c": "试用版可能出现“Windows 已保护你的电脑”的提示，因为安装文件尚未签名。请只从我们发送的链接下载文件。",
+  "tr": "Deneme sürümünde \"Windows bilgisayarınızı korudu\" uyarısı çıkabilir, çünkü kurulum dosyası henüz imzalı değildir. Dosyayı yalnız bizim gönderdiğimiz bağlantıdan indirin."
+ },
  "f31c078f0493aac2": {
   "c": "<a class=\"btn primary\" href=\"#indir\">免费下载</a> <a class=\"btn ghost\" href=\"#kilavuz\">使用指南</a> <a class=\"btn ghost\" href=\"#sinavlar\">有哪些考试？</a> <a class=\"btn ghost\" href=\"#videolar\">观看视频</a> <a class=\"btn ghost\" href=\"ekranlar.html?urun=kolluk#kolluk-mevzuat\">截图</a>",
   "tr": "<a class=\"btn primary\" href=\"#indir\">Ücretsiz indir</a> <a class=\"btn ghost\" href=\"#kilavuz\">Kullanım kılavuzu</a> <a class=\"btn ghost\" href=\"#sinavlar\">Hangi sınavlar?</a> <a class=\"btn ghost\" href=\"#videolar\">Videoları izle</a> <a class=\"btn ghost\" href=\"ekranlar.html?urun=kolluk#kolluk-mevzuat\">Ekran görüntüleri</a>"
@@ -3254,6 +4058,10 @@
  "f3d21515a83ec90a": {
   "c": "台式光学阅卷机",
   "tr": "Masaüstü optik okuyucu cihaz"
+ },
+ "f3f0b6399c7d23f8": {
+  "c": "Netice Kitabe",
+  "tr": "Netice Kitabe"
  },
  "f465aa2641ddd5db": {
   "c": "<img alt=\"Netice Sınav logosu\" class=\"ikon lg\" height=\"64\" src=\"img/sinav/simge.png\" width=\"64\"><span class=\"eyebrow hub-mavi\">面向学生和考生 · Netice Sınav</span>",
@@ -3283,6 +4091,10 @@
   "c": "<a class=\"chip\" href=\"#kilavuz\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/start.png\" width=\"44\">使用指南</a> <a class=\"chip\" href=\"#sonuclar\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/report.png\" width=\"44\">考试成绩</a> <a class=\"chip\" href=\"#analiz\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/compare.png\" width=\"44\">班级和机构分析</a> <a class=\"chip\" href=\"#donem\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/school.png\" width=\"44\">学期末和学年末</a> <a class=\"chip\" href=\"#formlar\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/booklet.png\" width=\"44\">答题卡和试卷册</a> <a class=\"chip\" href=\"#ilkokul\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/classes.png\" width=\"44\">小学（儿童友好）</a> <a class=\"chip\" href=\"#sinav-ornekleri\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/sinav/simge.png\" width=\"44\">Netice Sınav 输出文档</a> <a class=\"chip\" href=\"#kolluk-ornekleri\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/sinav/kolluk_simge.png\" width=\"44\">Netice Kolluk 学院输出文档</a>",
   "tr": "<a class=\"chip\" href=\"#kilavuz\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/start.png\" width=\"44\"/>Kullanım kılavuzu</a> <a class=\"chip\" href=\"#sonuclar\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/report.png\" width=\"44\"/>Sınav sonuçları</a> <a class=\"chip\" href=\"#analiz\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/compare.png\" width=\"44\"/>Sınıf ve kurum analizi</a> <a class=\"chip\" href=\"#donem\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/school.png\" width=\"44\"/>Dönem sonu ve yıl sonu</a> <a class=\"chip\" href=\"#formlar\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/booklet.png\" width=\"44\"/>Formlar ve kitapçıklar</a> <a class=\"chip\" href=\"#ilkokul\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/classes.png\" width=\"44\"/>İlkokul (çocuk dostu)</a> <a class=\"chip\" href=\"#sinav-ornekleri\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/sinav/simge.png\" width=\"44\"/>Netice Sınav çıktıları</a> <a class=\"chip\" href=\"#kolluk-ornekleri\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/sinav/kolluk_simge.png\" width=\"44\"/>Netice Kolluk Akademi çıktıları</a>"
  },
+ "f62010f2a30aa04f": {
+  "c": "就像为您的图书馆定做的程序",
+  "tr": "Kendi kütüphanenizin programı gibi"
+ },
  "f62eb22846a98d32": {
   "c": "考试报告、成绩单、班级对比等；PDF 格式。",
   "tr": "Sınav raporu, karne, şube karşılaştırması ve daha fazlası; PDF olarak."
@@ -3295,6 +4107,10 @@
   "c": "用备份文件迁移",
   "tr": "Yedek dosyasıyla taşıyın"
  },
+ "f72154af9b8e7bd6": {
+  "c": "为什么选择 Netice Künye？",
+  "tr": "Neden Netice Künye?"
+ },
  "f72d66c3bd9ad0ca": {
   "c": "题目同时出现在所有人的屏幕上；答得对、答得快得分更高，连续答对还有额外加分。",
   "tr": "Sorular herkesin ekranına aynı anda gelir; doğru ve hızlı cevap daha çok puan alır, üst üste doğru seriye ek puan kazandırır."
@@ -3302,6 +4118,10 @@
  "f75053eff56ef6cf": {
   "c": "光学阅卷应用：一部手机就够了 · Netice",
   "tr": "Optik okuyucu uygulaması: telefonunuz yeter · Netice"
+ },
+ "f764e953127aa5dd": {
+  "c": "邮件需要机构的邮箱账户，短信需要 Netgsm、Twilio 或类似服务的账户。",
+  "tr": "E-posta için kurumunuzun posta hesabı, SMS için Netgsm, Twilio ya da benzeri bir hizmette hesap gerekir."
  },
  "f769836e3ae5cbbf": {
   "c": "<a href=\"#kr20\">KR-20 和标准误</a>",
@@ -3331,6 +4151,18 @@
   "c": "<a class=\"btn primary\" href=\"netice-kolluk.html\">了解 Netice Kolluk</a><a class=\"btn ghost\" href=\"indir.html#kolluk\">下载</a>",
   "tr": "<a class=\"btn primary\" href=\"netice-kolluk.html\">Netice Kolluk'u incele</a><a class=\"btn ghost\" href=\"indir.html#kolluk\">İndir</a>"
  },
+ "f88daa8bcd7505a8": {
+  "c": "您的名称，您的徽标",
+  "tr": "Adı sizin, logosu sizin"
+ },
+ "f89153feffa00628": {
+  "c": "填写机构信息",
+  "tr": "Kurumunuzu tanıtın"
+ },
+ "f91cd5d7e4ff7d08": {
+  "c": "已借出的书可以预约。",
+  "tr": "Başkasındaki kitap ayırtılabilir."
+ },
  "f93786ffa94bb49b": {
   "c": "如何准备 A、B 卷？",
   "tr": "A ve B kitapçık nasıl hazırlanır?"
@@ -3346,6 +4178,10 @@
  "f9d2f59bb27e4656": {
   "c": "Netice 标志",
   "tr": "Netice logosu"
+ },
+ "f9dffd46428cd555": {
+  "c": "您可以先用示例记录试用。随附土耳其语和英语图文指南。",
+  "tr": "Önce örnek kayıtlarla denersiniz. Resimli Türkçe ve İngilizce kılavuz birlikte gelir."
  },
  "fa074d81ce40c9c9": {
   "c": "三步用手机读答题卡",
@@ -3363,6 +4199,10 @@
   "c": "在哪里可以免费获得答题卡？",
   "tr": "Optik formu nereden ücretsiz alabilirim?"
  },
+ "fb0139bd9308e40d": {
+  "c": "<span class=\"f-baslik\">机构</span><a href=\"kurumlar.html\">面向机构</a><a aria-current=\"page\" href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">指南与问答</a><a href=\"fiyatlar.html#kurum\">Netice 机构套餐</a>",
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a aria-current=\"page\" href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
+ },
  "fb1f7b8f1ffd3669": {
   "c": "4. KR-20 信度和测量标准误",
   "tr": "4. KR-20 güvenilirlik ve ölçme hatası"
@@ -3379,6 +4219,10 @@
   "c": "Netice Sınav 电脑程序首页",
   "tr": "Netice Sınav bilgisayar programı ana sayfası"
  },
+ "fc73290fa8576d9f": {
+  "c": "可使用杜威、UDC、LC 或您自己的分类法。",
+  "tr": "Dewey, UDC, LC ya da kendi sınıflamanızı kullanın."
+ },
  "fc902b7079ea0ab5": {
   "c": "ALES 和 DGS",
   "tr": "ALES ve DGS"
@@ -3386,6 +4230,10 @@
  "fc91ed57d53b2f5b": {
   "c": "三款应用需要分别下载吗？",
   "tr": "Üç uygulama ayrı mı iner?"
+ },
+ "fc997878093b5ce8": {
+  "c": "需要购买新设备吗？",
+  "tr": "Yeni cihaz almamız gerekir mi?"
  },
  "fcf69fe00835495d": {
   "c": "备考 · 5 分钟",
@@ -3430,6 +4278,10 @@
  "ff6f900b9c62cc9e": {
   "c": "<span><b>Netice Sınav：</b>宽屏显示知识讲解，模拟考试中“全部题目”面板始终打开；用 ← → 和 A–E 键作答。</span>",
   "tr": "<span><b>Netice Sınav:</b> konu anlatımı geniş ekranda, denemede Tüm sorular paneli hep açık; ← → ve A–E tuşlarıyla çözüm.</span>"
+ },
+ "ffdba1ec7c63a679": {
+  "c": "如果您愿意，学生可凭自己的代码只看自己的成绩。此功能默认关闭。",
+  "tr": "İsterseniz öğrenci, kendi koduyla yalnız kendi notlarını görür. Bu özellik kapalı gelir."
  },
  "fffb0548e125713d": {
   "c": "价格因国家而异；应用和商店会以您的货币显示您所在国家的价格。",
