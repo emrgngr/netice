@@ -14,6 +14,9 @@ YAYINCI = 'ca-pub-1366926624731215'
 KOD = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='
        + YAYINCI + '" crossorigin="anonymous"></script>')
 
+# Kurum sayfaları (kurumlar için bölüm) reklamsızdır.
+KURUM = {'kurumlar.html', 'kitabe.html', 'kurum-yardim.html'}
+
 
 def main(kok):
     eklenen = toplam = 0
@@ -22,7 +25,7 @@ def main(kok):
         if os.path.relpath(d, kok).split(os.sep)[0] == 'yonetim':
             continue
         for ad in dosyalar:
-            if not ad.endswith('.html') or ad.startswith('google'):
+            if not ad.endswith('.html') or ad.startswith('google') or ad in KURUM:
                 continue
             yol = os.path.join(d, ad)
             s = open(yol, encoding='utf-8').read()

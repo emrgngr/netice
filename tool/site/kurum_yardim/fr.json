@@ -1,0 +1,39 @@
+{
+  "ad": "Français",
+  "baslik": "Guides et questions fréquentes",
+  "giris": "Téléchargez les guides de Netice Kitabe (bibliothèque) et de Netice Künye (dossiers des élèves) et trouvez les réponses aux questions courantes. Les guides sont gratuits, sans inscription.",
+  "kilavuz": "guide d'utilisation",
+  "kitabe": "Installation, livres et lecteurs, prêts et retours, lecture des codes-barres avec un téléphone, inventaire, statistiques, sauvegardes et dépannage, avec captures d'écran.",
+  "kunye": "Installation, dossiers des élèves, notes, relevés, statistiques, consultation des notes, droits d'accès, sauvegardes et dépannage, avec captures d'écran.",
+  "surum": "Version",
+  "dilnotu": "Le guide existe pour l'instant en turc et en anglais.",
+  "sss": "Questions fréquentes",
+  "yaz": "Vous ne trouvez pas la réponse à votre question ? Écrivez-nous.",
+  "kitabe_sss": [
+    ["Faut-il une connexion Internet ?", "Non. Les prêts, les retours, l'inventaire, les rapports, l'impression et les sauvegardes fonctionnent hors ligne. Seuls la recherche d'un livre par ISBN, les aperçus en ligne, les e-mails et les SMS utilisent Internet, et leur emploi est facultatif."],
+    ["Où sont conservées nos données ?", "Sur l'ordinateur où le programme est installé. Elles ne sont envoyées ni à nous ni à un autre serveur. Le dossier des données et les sauvegardes ne sont pas chiffrés : protégez l'ordinateur et la clé USB contre tout accès non autorisé."],
+    ["Pouvons-nous utiliser notre nom et notre logo ?", "Oui. Au premier démarrage, vous saisissez le nom de l'établissement et du service, le logo et la couleur. Ils apparaissent sur les écrans, les cartes de lecteur, les rapports et les documents."],
+    ["Quelles langues sont disponibles ?", "Le turc, l'anglais, le français et l'arabe. Aucun locuteur natif n'a encore vérifié les traductions : relisez les documents officiels avant de les utiliser."],
+    ["Devons-nous ressaisir notre liste de livres ?", "Non. Les livres et les lecteurs s'importent depuis Excel, et les notices depuis un fichier MARC 21. Rien n'est enregistré sans votre accord."],
+    ["Peut-on l'utiliser sur plusieurs ordinateurs ?", "Oui. Le programme est installé sur un seul ordinateur ; les autres s'y connectent par navigateur sur le réseau de l'établissement. Cette connexion n'est pas chiffrée : activez-la uniquement sur un réseau sûr."],
+    ["Faut-il acheter un lecteur de codes-barres ?", "Non. L'appareil photo d'un téléphone suffit, sans application à installer. Le téléphone et l'ordinateur doivent être sur le même réseau. Le navigateur affiche un avertissement lors de la première connexion."],
+    ["Que faire si l'ordinateur tombe en panne ou est remplacé ?", "Le programme fait des sauvegardes automatiques. Choisissez une clé USB ou un dossier réseau comme second emplacement. Sur le nouvel ordinateur, installez le programme et restaurez la dernière sauvegarde."],
+    ["Et si nous oublions le mot de passe administrateur ?", "Vous pouvez créer un mot de passe provisoire sur l'ordinateur où le programme est installé. La marche à suivre figure dans la partie Dépannage du guide."],
+    ["Pourquoi Windows affiche-t-il un avertissement à l'installation ?", "Le fichier d'installation n'est pas encore signé avec un certificat d'éditeur payant. Téléchargez-le uniquement depuis le lien que nous vous envoyons. Dans l'avertissement, choisissez Informations complémentaires, puis Exécuter quand même."],
+    ["Combien coûte-t-il ?", "Netice Kitabe est en phase d'essai et n'est pas encore en vente. Écrivez-nous pour l'essayer."]
+  ],
+  "kunye_sss": [
+    ["Faut-il une connexion Internet ?", "Non. Après l'installation, Internet n'est jamais nécessaire. Il n'y a ni abonnement ni compte en ligne."],
+    ["Où sont les données des élèves, et sont-elles chiffrées ?", "Sur l'ordinateur où le programme est installé. Les données personnelles, les photos et les pièces jointes sont chiffrées, y compris dans les sauvegardes. Les listes exportées vers Excel et les documents imprimés ne le sont pas : protégez-les séparément."],
+    ["À qui s'adresse-t-il ?", "Aux écoles, universités, centres de formation, internats, et services de formation continue ou de stage. Les rubriques s'adaptent au type d'établissement choisi. Les écrans et les documents portent votre nom et votre logo."],
+    ["Pouvons-nous définir notre propre système de notation ?", "Oui. Vous fixez le poids des examens, la note maximale, la note de passage, le rattrapage et les mentions. Les barèmes sur 100, 20 et 10, la moyenne GPA sur 4 et l'échelle de 1 à 6 sont déjà prêts."],
+    ["Quels documents et statistiques peut-on obtenir ?", "Relevés de notes, bulletins, attestations et notes de synthèse, ainsi que des rapports sur les notes, les absences et la comparaison des classes. Vous pouvez aussi créer vos propres statistiques."],
+    ["Comment les élèves voient-ils leurs notes ?", "Avec leur numéro et un code que vous leur remettez ; chacun ne voit que ses propres notes. Dans l'établissement, ils passent par le réseau Wi-Fi. Pour l'extérieur, le programme prépare un paquet chiffré que vous déposez vous-même sur le site de l'établissement. Cette fonction est désactivée au départ."],
+    ["Quelles langues sont disponibles ?", "Le turc, l'anglais, le français et l'arabe. Aucun locuteur natif n'a encore vérifié les traductions : relisez les documents officiels avant de les utiliser."],
+    ["Pouvons-nous importer nos listes Excel ?", "Oui. Le programme reconnaît les intitulés courants et vous associez les autres. Il fait d'abord un essai, signale les lignes erronées et n'enregistre qu'avec votre accord."],
+    ["Peut-on l'utiliser sur plusieurs ordinateurs ?", "Oui. Les autres ordinateurs se connectent par le réseau de l'établissement, avec une connexion chiffrée. Chaque utilisateur ne voit que les rubriques autorisées."],
+    ["Que faire si l'ordinateur tombe en panne ?", "Vous ouvrez la dernière sauvegarde sur un nouvel ordinateur avec le code de récupération. Si ce code est perdu, personne ne peut ouvrir les données, pas même nous. Imprimez-le dès le premier jour et gardez-le sous clé, à part des sauvegardes."],
+    ["Que faire avant de saisir de vraies données d'élèves ?", "Obtenez l'accord écrit de votre établissement et accomplissez les formalités de protection des données de votre pays. D'ici là, essayez le programme avec les exemples, dont les personnes sont fictives."],
+    ["Comment l'obtenir ?", "Netice Künye n'est pas encore en vente. Nous cherchons des établissements pilotes. Indiquez-nous votre type d'établissement et le nombre d'élèves."]
+  ]
+}

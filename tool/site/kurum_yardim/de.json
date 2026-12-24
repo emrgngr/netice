@@ -1,0 +1,39 @@
+{
+  "ad": "Deutsch",
+  "baslik": "Handbücher und häufige Fragen",
+  "giris": "Laden Sie die Handbücher zu Netice Kitabe (Bibliothek) und Netice Künye (Schülerverwaltung) herunter und lesen Sie Antworten auf häufige Fragen. Die Handbücher sind kostenlos und ohne Anmeldung erhältlich.",
+  "kilavuz": "Handbuch",
+  "kitabe": "Installation, Bücher und Mitglieder, Ausleihe und Rückgabe, Barcodes mit dem Handy scannen, Inventur, Statistik, Datensicherung und Problemlösung, mit Bildschirmfotos.",
+  "kunye": "Installation, Schülerakte, Noten, Notenübersicht, Statistik, Notenabfrage, Zugriffsrechte, Datensicherung und Problemlösung, mit Bildschirmfotos.",
+  "surum": "Version",
+  "dilnotu": "Das Handbuch gibt es derzeit auf Türkisch und Englisch.",
+  "sss": "Häufige Fragen",
+  "yaz": "Ihre Frage ist hier nicht beantwortet? Schreiben Sie uns.",
+  "kitabe_sss": [
+    ["Braucht das Programm Internet?", "Nein. Ausleihe, Rückgabe, Inventur, Berichte, Druck und Datensicherung laufen offline. Nur die Buchsuche per ISBN, Online-Vorschauen, E-Mail und SMS nutzen das Internet, und ob Sie sie verwenden, entscheiden Sie."],
+    ["Wo liegen unsere Daten?", "Auf dem Computer, auf dem das Programm installiert ist. Sie werden weder an uns noch an einen anderen Server gesendet. Datenordner und Sicherungen sind nicht verschlüsselt. Schützen Sie Computer und USB-Stick daher vor unbefugtem Zugriff."],
+    ["Können wir unseren Namen und unser Logo verwenden?", "Ja. Beim ersten Start geben Sie den Namen der Einrichtung und Abteilung, Logo und Farbe ein. Sie erscheinen auf Bildschirmen, Mitgliedskarten, Berichten und Dokumenten."],
+    ["Welche Sprachen gibt es?", "Türkisch, Englisch, Französisch und Arabisch. Die Übersetzungen wurden noch nicht von Muttersprachlern geprüft. Lesen Sie amtliche Dokumente vor der Verwendung durch."],
+    ["Müssen wir unsere Bücherliste neu eintippen?", "Nein. Bücher und Mitglieder lassen sich aus Excel übernehmen, Buchdaten auch aus einer MARC-21-Datei. Ohne Ihre Bestätigung wird nichts gespeichert."],
+    ["Können wir es auf mehreren Computern nutzen?", "Ja. Das Programm wird auf einem Computer installiert, die anderen verbinden sich im eigenen Netzwerk über den Browser. Diese Verbindung ist nicht verschlüsselt. Schalten Sie sie nur in einem sicheren Netzwerk ein."],
+    ["Brauchen wir einen Barcodescanner?", "Nein. Die Handykamera genügt, ohne App. Handy und Computer müssen im selben Netzwerk sein. Beim ersten Verbinden zeigt der Browser einmal eine Warnung."],
+    ["Was passiert, wenn der Computer ausfällt oder ersetzt wird?", "Das Programm sichert die Daten automatisch. Wählen Sie einen USB-Stick oder Netzwerkordner als zweiten Sicherungsort. Auf dem neuen Computer installieren Sie das Programm und stellen die letzte Sicherung wieder her."],
+    ["Was tun, wenn das Administratorpasswort vergessen wurde?", "Auf dem Computer, auf dem das Programm installiert ist, können Sie ein vorläufiges Passwort erzeugen. Die Schritte stehen im Handbuch im Abschnitt zur Problemlösung."],
+    ["Warum zeigt Windows bei der Installation eine Warnung?", "Die Installationsdatei ist noch nicht mit einem kostenpflichtigen Herausgeberzertifikat signiert. Laden Sie sie nur über den Link herunter, den wir Ihnen senden. Wählen Sie in der Warnung Weitere Informationen und dann Trotzdem ausführen."],
+    ["Was kostet es?", "Netice Kitabe ist in der Testphase und noch nicht im Verkauf. Schreiben Sie uns, wenn Sie es testen möchten."]
+  ],
+  "kunye_sss": [
+    ["Braucht das Programm Internet?", "Nein. Nach der Installation wird das Internet nie benötigt. Es gibt weder Mitgliedschaft noch Cloud-Konto."],
+    ["Wo liegen die Schülerdaten und sind sie verschlüsselt?", "Auf dem Computer, auf dem das Programm installiert ist. Persönliche Daten, Fotos und Anhänge sind verschlüsselt, auch in den Sicherungen. Nach Excel exportierte Listen und gedruckte Dokumente sind es nicht. Schützen Sie diese gesondert."],
+    ["Für wen ist es gedacht?", "Für Schulen, Hochschulen, Kurszentren, Wohnheime sowie Fortbildungs- und Praktikumsstellen. Die Bereiche richten sich nach der gewählten Art der Einrichtung. Bildschirme und Dokumente tragen Ihren Namen und Ihr Logo."],
+    ["Können wir unser eigenes Notensystem festlegen?", "Ja. Sie bestimmen die Gewichtung der Prüfungen, die Höchstnote, die Bestehensgrenze, Nachprüfungen und Notenstufen. Systeme mit 100, 20 und 10 Punkten, der 4,0-GPA und Noten von 1 bis 6 sind bereits enthalten."],
+    ["Welche Dokumente und Statistiken gibt es?", "Notenübersichten, Zeugnisse, Schulbescheinigungen und Kurzvermerke sowie Berichte zu Noten, Fehlzeiten und Klassenvergleich. Sie können auch Statistiken zu eigenen Fragen erstellen."],
+    ["Wie sehen Schüler ihre Noten?", "Mit ihrer Nummer und einem Code, den Sie ausgeben, und nur die eigenen Noten. In der Einrichtung geht das über das WLAN. Für den Zugriff von außen erstellt das Programm ein verschlüsseltes Paket, das Sie selbst auf die Website Ihrer Einrichtung laden. Die Funktion ist anfangs ausgeschaltet."],
+    ["Welche Sprachen gibt es?", "Türkisch, Englisch, Französisch und Arabisch. Die Übersetzungen wurden noch nicht von Muttersprachlern geprüft. Lesen Sie amtliche Dokumente vor der Verwendung durch."],
+    ["Können wir unsere Excel-Listen übernehmen?", "Ja. Das Programm erkennt gängige Überschriften, die übrigen ordnen Sie zu. Zuerst läuft ein Test, der fehlerhafte Zeilen anzeigt. Gespeichert wird erst nach Ihrer Bestätigung."],
+    ["Können wir es auf mehreren Computern nutzen?", "Ja. Andere Computer verbinden sich verschlüsselt über das eigene Netzwerk. Jeder sieht nur die Bereiche, für die er berechtigt ist."],
+    ["Was passiert, wenn der Computer ausfällt?", "Sie öffnen die letzte Sicherung auf einem neuen Computer mit dem Wiederherstellungscode. Ist der Code verloren, kann niemand die Daten öffnen, auch wir nicht. Drucken Sie ihn am ersten Tag aus und bewahren Sie ihn getrennt von den Sicherungen verschlossen auf."],
+    ["Was ist vor der Eingabe echter Schülerdaten zu tun?", "Holen Sie die schriftliche Genehmigung Ihrer Einrichtung ein und erfüllen Sie die Datenschutzpflichten Ihres Landes. Testen Sie bis dahin mit den Beispieldaten, die nur erfundene Personen enthalten."],
+    ["Wie bekommen wir es?", "Netice Künye ist noch nicht im Verkauf. Wir suchen Pilot-Einrichtungen. Schreiben Sie uns die Art Ihrer Einrichtung und die Zahl der Schüler."]
+  ]
+}
