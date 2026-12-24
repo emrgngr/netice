@@ -881,6 +881,22 @@ a.hub-y:hover { background: var(--mint-hover); text-decoration: none; }
 /* Ana sayfa kahramanı: kim olduğunu seç */
 .hub-hero { padding-bottom: clamp(48px, 7vw, 88px); }
 .hub-hero h1 { max-width: 18ch; }
+/* Üç uygulamanın gerçek ekranları (telefon sahnesi) */
+.hub-sahne { position: relative; justify-self: center; width: min(400px, 88vw); aspect-ratio: 1 / 1.13; pointer-events: none; }
+.hub-sahne::before { content: ""; position: absolute; inset: -8%; background: radial-gradient(closest-side, rgba(243,207,116,.28), transparent); }
+.hub-sahne img { position: absolute; height: auto; box-sizing: border-box; background: #06231A; border: 6px solid #06231A; border-radius: 30px;
+  box-shadow: 0 0 0 1.5px rgba(212,166,60,.55), 0 40px 60px -20px rgba(0,0,0,.65); }
+.hub-sahne .hs-orta { width: 47%; left: 26.5%; top: 3%; }
+.hub-sahne .hs-yan { width: 41%; top: 14%; }
+.hub-sahne .hs-sol { left: 1%; transform: rotate(-7deg); }
+.hub-sahne .hs-sag { right: 1%; transform: rotate(7deg); }
+@media (min-width: 1000px) {
+  .hub-hero .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 540px); align-items: center; column-gap: 32px; }
+  .hub-hero .hub-sec { grid-column: 1 / -1; }
+  .hub-hero h1 { font-size: clamp(2.6rem, 4vw, 3.5rem); }
+  .hub-sahne { width: 100%; }
+  .hub-sahne img { border-width: 7px; border-radius: 34px; }
+}
 .hub-sec { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
 .hub-kart { position: relative; display: grid; gap: 8px; align-content: start; padding: 24px 22px 20px; border-radius: 24px; text-decoration: none; color: #F4F8F5;
   background: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.04)); border: 1px solid rgba(243,210,122,.32);
@@ -906,6 +922,8 @@ a.hub-y:hover { background: var(--mint-hover); text-decoration: none; }
 :root[data-theme="dark"] .hub-mavi { color: #A5B4FC; }
 .hub-gorsel { position: relative; padding: 0 0 36px 0; }
 .hub-gorsel .hub-pc { display: block; width: 100%; height: auto; border-radius: 16px; border: 8px solid #0B241C; box-shadow: var(--shadow); background: #0B241C; }
+/* Bilgisayar ekran görüntülerinin altındaki boş şerit kırpılır. */
+.hub-gorsel .hub-pc[src*="ekranlar/"], .laptop img[src*="ekranlar/"] { aspect-ratio: 5 / 3; object-fit: cover; object-position: top; }
 .hub-gorsel .hub-tel { position: absolute; right: -6px; bottom: 0; width: 27%; height: auto; border-radius: 22px; border: 6px solid #0B241C; background: #0B241C; box-shadow: 0 30px 50px -22px rgba(0,0,0,.6); }
 .hub-gorsel.hub-tek { display: flex; justify-content: center; gap: 18px; padding: 0; }
 .hub-gorsel.hub-tek .hub-tel { position: static; width: min(44%, 250px); }

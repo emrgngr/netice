@@ -23,8 +23,7 @@ import sys
 from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gorseller import EMERALD, MINT, ROOT, font, rounded, shadow  # noqa: E402
-from gorseller import background as _background  # noqa: E402
+from gorseller import ROOT, font, rounded, shadow  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'brand'))
 from bolum_simgeleri import simge as bolum_simgesi  # noqa: E402
 
@@ -35,17 +34,39 @@ EKRAN_SIMGESI = {'ana_sayfa': 'start', 'sonuclar': 'exam', 'analiz': 'report', '
 _BG = {}
 
 
+# Zümrüt Saray (uygulamanın bugünkü renkleri): zümrüt geçiş, sağ üstte altın ışıma.
+ZEMIN_UST, ZEMIN_ORTA, ZEMIN_ALT = (15, 107, 82), (8, 72, 55), (4, 36, 28)
+ALTIN, ALTIN_ACIK = (212, 166, 60), (246, 220, 140)
+CERCEVE = (6, 35, 26)
+
+
+def _zemin(w, h):
+    kucuk = Image.new('RGB', (1, 256))
+    for y in range(256):
+        t = y / 255
+        a, b, k = (ZEMIN_UST, ZEMIN_ORTA, t * 2) if t < 0.5 else (ZEMIN_ORTA, ZEMIN_ALT, t * 2 - 1)
+        kucuk.putpixel((0, y), tuple(round(a[i] + (b[i] - a[i]) * k) for i in range(3)))
+    bg = kucuk.resize((w, h), Image.BICUBIC)
+    # Geniş ışıma çeyrek boyda bulanıklaştırılır (sonuç aynı, çok daha hızlı).
+    q = Image.new('L', (w // 4, h // 4), 0)
+    r = int(max(q.size) * 0.34)
+    ImageDraw.Draw(q).ellipse((q.width - r, -r, q.width + r, r), fill=60)
+    q = q.filter(ImageFilter.GaussianBlur(r // 2)).resize((w, h), Image.BICUBIC)
+    bg.paste(Image.new('RGB', (w, h), ALTIN), (0, 0), q)
+    return bg
+
+
 def background(w, h):
-    """Aynı boyuttaki arka planı bir kez çizer (piksel döngüsü yavaş)."""
+    """Aynı boyuttaki arka planı bir kez çizer."""
     if (w, h) not in _BG:
-        _BG[(w, h)] = _background(w, h)
+        _BG[(w, h)] = _zemin(w, h)
     return _BG[(w, h)].copy()
 
 SHOTS = os.path.join(ROOT, 'build', 'screenshots')
 ICON = os.path.join(ROOT, 'assets', 'icon', 'netice_icon_rounded_1024.png')
 ICON_FLAT = os.path.join(ROOT, 'assets', 'icon', 'netice_icon_1024.png')
 WHITE = (255, 255, 255)
-SOFT = (203, 213, 225)
+SOFT = (207, 227, 217)
 
 SCREENS = ['ana_sayfa', 'sonuclar', 'analiz', 'kutuphane', 'kitapcik', 'veli', 'istatistik', 'donem']
 
@@ -99,7 +120,7 @@ def phone(screen, width):
     scr = screen.resize((sw, sh), Image.LANCZOS)
     bez = max(10, sw // 32)
     body = Image.new('RGBA', (sw + 2 * bez, sh + 2 * bez), (0, 0, 0, 0))
-    ImageDraw.Draw(body).rounded_rectangle((0, 0, body.width - 1, body.height - 1), sw // 7, fill=(17, 20, 32, 255))
+    ImageDraw.Draw(body).rounded_rectangle((0, 0, body.width - 1, body.height - 1), sw // 7, fill=CERCEVE + (255,))
     r = rounded(scr, sw // 8)
     body.paste(r, (bez, bez), r)
     return body
@@ -111,7 +132,7 @@ def tablet(screen, width):
     scr = screen.resize((sw, sh), Image.LANCZOS)
     bez = max(14, sw // 40)
     body = Image.new('RGBA', (sw + 2 * bez, sh + 2 * bez), (0, 0, 0, 0))
-    ImageDraw.Draw(body).rounded_rectangle((0, 0, body.width - 1, body.height - 1), sw // 22, fill=(17, 20, 32, 255))
+    ImageDraw.Draw(body).rounded_rectangle((0, 0, body.width - 1, body.height - 1), sw // 22, fill=CERCEVE + (255,))
     r = rounded(scr, sw // 36)
     body.paste(r, (bez, bez), r)
     return body
@@ -208,7 +229,7 @@ def header(c, title, sub, W, H, scale):
     lines = wrap_title(d, title, ft, W * 0.88)
     y = centered(d, lines, ft, WHITE, y, W, int(scale * 0.08))
     y += int(scale * 0.018)
-    y = centered(d, wrap_title(d, sub, fs, W * 0.86), fs, MINT, y, W, int(scale * 0.042))
+    y = centered(d, wrap_title(d, sub, fs, W * 0.86), fs, ALTIN_ACIK, y, W, int(scale * 0.042))
     return y + int(scale * 0.04)
 
 
@@ -250,7 +271,7 @@ def landscape(scr, title, sub, W, H, style, simge=None):
         y += int(H * 0.085)
     else:
         y = centered(d, [title.replace('\n', ' ')], ft, WHITE, y, W, int(H * 0.085))
-    y = centered(d, [sub], fs, MINT, y + int(H * 0.005), W, int(H * 0.04))
+    y = centered(d, [sub], fs, ALTIN_ACIK, y + int(H * 0.005), W, int(H * 0.04))
     top = y + int(H * 0.045)
     dev = window(scr, int(W * 0.80), style)
     place(c, dev, (W - dev.width) // 2, top, 30)
@@ -319,9 +340,9 @@ def web_social(lang, out):
         d.text((120, y), ln, font=ft, fill=WHITE)
         y += 84
     y += 20
-    d.text((120, y), t['kitle'], font=font('600SemiBold', 32), fill=MINT)
+    d.text((120, y), t['kitle'], font=font('600SemiBold', 32), fill=ALTIN_ACIK)
     y += 70
-    d.rounded_rectangle((120, y, 120 + 64, y + 8), 4, fill=EMERALD)
+    d.rounded_rectangle((120, y, 120 + 64, y + 8), 4, fill=ALTIN)
     y += 36
     d.text((120, y), t['gizlilik'], font=font('500Medium', 28), fill=SOFT)
     d.text((120, y + 46), t['platform'], font=font('700Bold', 28), fill=WHITE)
@@ -336,7 +357,7 @@ def web_social(lang, out):
     c = background(W, H).convert('RGBA')
     d = ImageDraw.Draw(c)
     y = centered(d, [t['masaustu']], font('800ExtraBold', 64), WHITE, 80, W, 80)
-    centered(d, [t['platform']], font('600SemiBold', 30), MINT, y + 6, W, 40)
+    centered(d, [t['platform']], font('600SemiBold', 30), ALTIN_ACIK, y + 6, W, 40)
     lap = laptop(shot(lang, 'masaustu', 'analiz'), 820)
     place(c, lap, (W - lap.width) // 2 - 40, 300, 30)
     ph = phone(shot(lang, 'telefon', 'ana_sayfa'), 220)
@@ -353,7 +374,7 @@ def web_social(lang, out):
     y = centered(d, ['Netice'], font('800ExtraBold', 90), WHITE, 300, W, 110)
     ft = font('700Bold', 50)
     y = centered(d, wrap_title(d, t['slogan'], ft, 900), ft, WHITE, y + 10, W, 64)
-    y = centered(d, [t['gizlilik']], font('600SemiBold', 32), MINT, y + 20, W, 44)
+    y = centered(d, [t['gizlilik']], font('600SemiBold', 32), ALTIN_ACIK, y + 20, W, 44)
     lap = laptop(shot(lang, 'masaustu', 'istatistik'), 860)
     ly = y + 80
     place(c, lap, (W - lap.width) // 2, ly, 30)
@@ -370,7 +391,7 @@ def video_frames(lang, out):
     W, H = 1920, 1080
     for name, l1, l2 in (('kare_00.png', t['masaustu'], t['slogan']), ('kare_99.png', t['kapanis'], t['deneme'])):
         c = background(W, H).convert('RGBA')
-        logo_block(c, W // 2, H // 2 - 20, 260, lines=((l1, MINT), (l2, SOFT)))
+        logo_block(c, W // 2, H // 2 - 20, 260, lines=((l1, ALTIN_ACIK), (l2, SOFT)))
         d = ImageDraw.Draw(c)
         centered(d, [t['platform']], font('700Bold', 34), WHITE, H - 120, W, 40)
         if name == 'kare_99.png':
