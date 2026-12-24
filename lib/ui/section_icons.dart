@@ -118,11 +118,10 @@ class SectionIcon extends StatelessWidget {
   const SectionIcon(this.section, {super.key, this.size = 40, this.dim = false})
       : _style = null,
         _fg = null;
-  const SectionIcon._custom(SectionStyle style, {required this.size, Color? fg})
+  const SectionIcon._custom(SectionStyle style, {required this.size, this._fg})
       : section = Section.why,
         dim = false,
-        _style = style,
-        _fg = fg;
+        _style = style;
 
   @override
   Widget build(BuildContext context) {
