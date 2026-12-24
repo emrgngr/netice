@@ -97,6 +97,8 @@ def main(kok):
     yeni = blok(oku(kok))
     n = 0
     for yol in sorted(glob.glob(os.path.join(kok, '*.html'))):
+        if os.path.basename(yol) in ('kurumlar.html', 'kitabe.html'):  # kurum sayfalarında gösterilmez
+            continue
         s = open(yol, encoding='utf-8').read()
         s2 = re.sub(re.escape(BAS) + r'.*?' + re.escape(SON) + r'\n\s*', '', s, flags=re.S)
         if '<div class="wrap f-alt">' not in s2:
