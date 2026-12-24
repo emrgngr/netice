@@ -1186,3 +1186,16 @@ main.kurum .stack > .hub-git:hover { text-decoration: underline; }
 .ku-cift figcaption { margin-top: 12px; font-weight: 700; color: var(--fg); }
 .ku-ornek { margin: 18px 0 0; color: var(--muted); }
 @media (max-width: 760px) { .ku-cift { grid-template-columns: 1fr; } }
+.ku-iki { display: grid; gap: 28px 36px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ku-iki div { border-top: 2px solid #F3D27A; padding-top: 16px; }
+.ku-iki h3 { margin: 0 0 8px; color: #fff; font-size: 1.15rem; }
+.ku-iki p { margin: 0; color: #D3DCEA; }
+@media (max-width: 760px) { .ku-iki { grid-template-columns: 1fr; } }
+.ku-nedenler { display: grid; gap: 48px 56px; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.ku-neden { display: grid; gap: 22px; margin: 24px 0; }
+.ku-neden2 { gap: 28px 56px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 0; }
+.ku-neden div { border-top: 1px solid var(--line); padding-top: 16px; }
+.ku-neden dt { font-weight: 800; font-size: 1.1rem; color: var(--fg); }
+.ku-neden dd { margin: 6px 0 0; color: var(--muted); }
+@media (max-width: 760px) { .ku-nedenler, .ku-neden2 { grid-template-columns: 1fr; } }
+.ku-nedenler .hub-git { color: var(--gold-ink); }
