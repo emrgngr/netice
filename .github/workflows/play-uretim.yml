@@ -1,0 +1,22 @@
+name: Google Play yükle (API)
+on:
+  push:
+    branches: ['claude/play-uretim-*']
+jobs:
+  yukle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: AAB indir
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download son-surum -p Netice-GooglePlay-1139.aab -D /tmp/aab -R ${{ github.repository }} && ls -la /tmp/aab
+      - name: Yükle
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          KANAL: production
+          NOT_TR: "• Ekranlar yenilendi: Analiz'de önce sonuç, sınav sonucunda kutlama.\n• Uygulama genelinde ortak simge dili ve daha net çizimler.\n• Küçük düzeltmeler."
+          NOT_EN: "• Refreshed screens: results come first in Analysis, with a celebration on exam results.\n• A consistent icon style and clearer illustrations across the app.\n• Minor fixes."
+        run: |
+          pip3 install --quiet google-auth requests
+          python3 sinav/tool/play/kapali_test_yukle.py com.netice.netice /tmp/aab/Netice-GooglePlay-1139.aab

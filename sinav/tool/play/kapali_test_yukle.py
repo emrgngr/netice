@@ -13,8 +13,8 @@ from google.oauth2 import service_account
 
 API = 'https://androidpublisher.googleapis.com/androidpublisher/v3/applications'
 UP = 'https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications'
-NOT_TR = 'Yeni yazı tipi seçenekleri, iyileştirmeler ve hata düzeltmeleri.'
-NOT_EN = 'New font options, improvements and bug fixes.'
+NOT_TR = os.environ.get('NOT_TR', 'Yeni yazı tipi seçenekleri, iyileştirmeler ve hata düzeltmeleri.')
+NOT_EN = os.environ.get('NOT_EN', 'New font options, improvements and bug fixes.')
 
 
 def main(paket, aab):
@@ -32,7 +32,7 @@ def main(paket, aab):
     for t in tracks:
         print('KANAL', t['track'], [(r.get('name'), r.get('status'), r.get('versionCodes')) for r in t.get('releases', [])])
     names = [t['track'] for t in tracks]
-    track = 'alpha' if 'alpha' in names else next(n for n in names if n not in ('production', 'internal', 'beta'))
+    track = os.environ.get('KANAL') or ('alpha' if 'alpha' in names else next(n for n in names if n not in ('production', 'internal', 'beta')))
     size = os.path.getsize(aab)
     init = s.post(f'{UP}/{paket}/edits/{edit}/bundles?uploadType=resumable',
                   headers={'X-Upload-Content-Type': 'application/octet-stream', 'X-Upload-Content-Length': str(size)})
