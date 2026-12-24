@@ -136,6 +136,12 @@ Future<void> shot(WidgetTester tester, Widget w, Size size, String name, {Future
   if (then != null) {
     await then();
   }
+  // Çizimler (kupa vb.) ilk çekimde de hazır olsun; yoksa yeri boş çıkar.
+  await tester.runAsync(() async {
+    for (final e in find.byType(Image).evaluate()) {
+      await precacheImage((e.widget as Image).image, e, onError: (_, _) {});
+    }
+  });
   await tester.pump(const Duration(seconds: 1));
   await tester.runAsync(() async {
     final b = tester.renderObject<RenderRepaintBoundary>(find.byKey(const ValueKey('shot')));
