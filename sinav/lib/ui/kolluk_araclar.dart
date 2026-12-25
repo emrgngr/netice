@@ -25,6 +25,7 @@ import 'kolluk_saha_screen.dart';
 import 'kolluk_senaryo_screen.dart';
 import 'kolluk_sesle_tutanak.dart';
 import 'kolluk_tercuman_screen.dart';
+import 'kolluk_tutanak_ornek_screen.dart';
 import 'kolluk_tutanak_cikti.dart';
 import 'pdf_export_sheet.dart';
 import 'scope.dart';
@@ -565,6 +566,14 @@ class _TutanakDetayState extends State<_TutanakDetay> {
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('{0} alan dolduruldu. İmzadan önce kontrol et.', [r.length]))));
   }
 
+  void _ornekAktar(Map<String, String> v) {
+    for (final e in v.entries) {
+      ctrl[e.key]?.text = e.value;
+    }
+    setState(_alinan.clear);
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('Örnek forma aktarıldı. Kendi olayına göre değiştir.'))));
+  }
+
   Map<String, String> get _degerler => {for (final e in ctrl.entries) e.key: e.value.text};
 
   void _cikti() {
@@ -638,6 +647,7 @@ class _TutanakDetayState extends State<_TutanakDetay> {
           ),
         ],
         const SizedBox(height: 12),
+        KollukOrnekTutanaklarKarti(t: widget.t, onAktar: _ornekAktar),
         SesleDoldurKarti(onTap: _sesleDoldur),
         const SizedBox(height: 12),
         if (_alinan.isNotEmpty)

@@ -88,7 +88,7 @@ class KollukTutanakSablon {
 
   /// Word ve PDF çıktısının ortak, matbu düzenli belge modeli.
   /// [kimlik]: görevli bilgileri (kurum, birim).
-  TutanakBelge belge(Map<String, String> v, {Map<String, String> kimlik = const {}}) {
+  TutanakBelge belge(Map<String, String> v, {Map<String, String> kimlik = const {}, List<String> ekDipnot = const []}) {
     final kurum = (kimlik['kurum'] ?? '').trim(), birim = (kimlik['birim'] ?? '').trim();
     return TutanakBelge(
       ust: ['T.C.', if (ust.isNotEmpty) ...ust else ...[if (kurum.isNotEmpty) buyuk(kurum), if (birim.isNotEmpty) buyuk(birim)]],
@@ -103,7 +103,7 @@ class KollukTutanakSablon {
       govde: [for (final p in govde) yerlestir(p, v)],
       kapanis: yerlestir(kapanisMetni, v),
       imza: [for (final r in imza) (r, _imzaAlani(r) == null ? '' : (v[_imzaAlani(r)!] ?? '').trim())],
-      dipnot: dipnot,
+      dipnot: [...dipnot, ...ekDipnot],
       kaynak: kaynak,
       not: ust.isNotEmpty && birim.isNotEmpty ? '${tr('Düzenleyen birim')}: $birim' : null,
     );
