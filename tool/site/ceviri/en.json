@@ -3207,6 +3207,42 @@
   "c": "Android, iPhone, iPad, Windows, Mac",
   "tr": "Android, iPhone, iPad, Windows, Mac"
  },
+ "56b36b209f44054a": {
+  "tr": "Netice Mihman ve Netice Nizam",
+  "c": "Netice Mihman and Netice Nizam"
+ },
+ "62d25833ff8eea4a": {
+  "tr": "<b>Netice Mihman’da tutulanlar:</b> ziyaretçinin adı, belge türü ve numarası, isteğe bağlı telefon ve plaka, kime geldiği, giriş ve çıkış saati; randevular, süreli izinler, paket ve olay kayıtları, kısıtlı kişiler; kullanıcı hesapları, işlem geçmişi, paylaşılan belge ve duyurular. Fotoğraf, kimlik görüntüsü ve biyometrik veri tutulmaz.",
+  "c": "<b>What Netice Mihman stores:</b> the visitor’s name, document type and number, optional phone and number plate, whom they visit, entry and exit times; appointments, long-term passes, parcel and incident records, restricted persons; user accounts, activity history, shared documents and notices. No photographs, images of identity documents or biometric data are kept."
+ },
+ "1a0a1d0c2b204b82": {
+  "tr": "<b>Netice Nizam’da tutulanlar:</b> personelin adı, grubu, birimi, isteğe bağlı sicil ve telefon bilgisi; mazeret ve istekler, nöbet çizelgeleri; kullanıcı hesapları ve işlem geçmişi. Mazeretin sağlık ya da aile ayrıntısını yazmak gerekmez.",
+  "c": "<b>What Netice Nizam stores:</b> each staff member’s name, group, unit, optional staff number and phone; absences and requests, duty rosters; user accounts and activity history. There is no need to write health or family details of an absence."
+ },
+ "926a4a4bfe62d3c7": {
+  "tr": "<b>Koruma:</b> Kişisel bilgiler bilgisayarda ve yedeklerde şifreli saklanır. Tarih ve saatler, ayarlar ve kullanıcı adları şifresizdir. Word, PDF ve Excel olarak alınan dosyalar da şifresizdir.",
+  "c": "<b>Protection:</b> Personal details are stored encrypted on the computer and in backups. Dates and times, settings and user names are not encrypted. Files exported as Word, PDF or Excel are not encrypted either."
+ },
+ "aa9e07e2e8eefa5f": {
+  "tr": "<b>Sorumluluk:</b> Ziyaretçi ve personel için gereken aydınlatma, işleme dayanağı ve saklama süresi kurumun sorumluluğundadır.",
+  "c": "<b>Responsibility:</b> Informing visitors and staff, the legal basis for processing and the retention period are the institution’s responsibility."
+ },
+ "c17f6283a02d88af": {
+  "tr": "<b>İnternete giden bilgi:</b> Yalnız lisans alınırken ve denetlenirken Microsoft Store’a bağlanılır.",
+  "c": "<b>What goes to the internet:</b> Microsoft Store is contacted only when a licence is bought or checked."
+ },
+ "5899a3378fa88d7a": {
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Kurum açarsa aynı ağdaki bilgisayar ve telefonlar programa şifreli bağlantıyla girer. Yedek bilgisayar tanımlanırsa kayıtların şifreli bir kopyası düzenli olarak ona gider. Bu aktarım kurumun ağı içinde kalır.",
+  "c": "<b>Institution network:</b> Network use is off by default. If the institution turns it on, computers and phones on the same network connect to the program over an encrypted connection. If a standby computer is set up, an encrypted copy of the records is sent to it regularly. This transfer stays within the institution’s network."
+ },
+ "3ea113bd320c746e": {
+  "tr": "<b>Silme:</b> Kurumun belirlediği saklama süresi dolan kayıtlar kendiliğinden silinir; kayıtlar programın içinden de silinebilir. Program kaldırılınca kayıt klasörü bilgisayarda kalır; klasörü siz silersiniz.",
+  "c": "<b>Deletion:</b> Records past the retention period set by the institution are deleted automatically; records can also be deleted inside the program. When the program is uninstalled, the records folder stays on the computer; you delete the folder yourself."
+ },
+ "b53d251259219ade": {
+  "c": "In these two programs for institutions, your institution enters and manages the records. They stay on the computer where the program is installed and, if the institution wishes, on a standby computer in its own network; they are not sent to us or to a cloud service. No usage statistics, advertising ID or location are collected.",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
  "81d740e2e15af2ce": {
   "c": "Staff accounts opened by the institution",
   "tr": "Kurumun açtığı görevli hesapları"

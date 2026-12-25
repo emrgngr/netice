@@ -3211,6 +3211,42 @@
   "c": "<a class=\"btn primary\" href=\"indir.html\">Download-Center</a><a class=\"btn ghost\" href=\"masaustu.html\">Desktop-Programme</a>",
   "tr": "<a class=\"btn primary\" href=\"indir.html\">İndirme merkezi</a><a class=\"btn ghost\" href=\"masaustu.html\">Masaüstü programlar</a>"
  },
+ "56b36b209f44054a": {
+  "tr": "Netice Mihman ve Netice Nizam",
+  "c": "Netice Mihman und Netice Nizam"
+ },
+ "62d25833ff8eea4a": {
+  "tr": "<b>Netice Mihman’da tutulanlar:</b> ziyaretçinin adı, belge türü ve numarası, isteğe bağlı telefon ve plaka, kime geldiği, giriş ve çıkış saati; randevular, süreli izinler, paket ve olay kayıtları, kısıtlı kişiler; kullanıcı hesapları, işlem geçmişi, paylaşılan belge ve duyurular. Fotoğraf, kimlik görüntüsü ve biyometrik veri tutulmaz.",
+  "c": "<b>Was Netice Mihman speichert:</b> Name des Besuchers, Art und Nummer des Ausweises, optional Telefon und Kennzeichen, besuchte Person, Ein- und Ausgangszeit; Termine, Dauergenehmigungen, Paket- und Vorfalleinträge, gesperrte Personen; Benutzerkonten, Verlauf, geteilte Dokumente und Mitteilungen. Fotos, Ausweisbilder und biometrische Daten werden nicht gespeichert."
+ },
+ "1a0a1d0c2b204b82": {
+  "tr": "<b>Netice Nizam’da tutulanlar:</b> personelin adı, grubu, birimi, isteğe bağlı sicil ve telefon bilgisi; mazeret ve istekler, nöbet çizelgeleri; kullanıcı hesapları ve işlem geçmişi. Mazeretin sağlık ya da aile ayrıntısını yazmak gerekmez.",
+  "c": "<b>Was Netice Nizam speichert:</b> Name, Gruppe und Abteilung der Mitarbeitenden, optional Personalnummer und Telefon; Abwesenheiten und Wünsche, Dienstpläne; Benutzerkonten und Verlauf. Gesundheitliche oder familiäre Einzelheiten einer Abwesenheit müssen nicht eingetragen werden."
+ },
+ "926a4a4bfe62d3c7": {
+  "tr": "<b>Koruma:</b> Kişisel bilgiler bilgisayarda ve yedeklerde şifreli saklanır. Tarih ve saatler, ayarlar ve kullanıcı adları şifresizdir. Word, PDF ve Excel olarak alınan dosyalar da şifresizdir.",
+  "c": "<b>Schutz:</b> Personenbezogene Daten werden auf dem Computer und in Sicherungen verschlüsselt gespeichert. Datum und Uhrzeit, Einstellungen und Benutzernamen sind unverschlüsselt. Auch als Word, PDF oder Excel ausgegebene Dateien sind unverschlüsselt."
+ },
+ "aa9e07e2e8eefa5f": {
+  "tr": "<b>Sorumluluk:</b> Ziyaretçi ve personel için gereken aydınlatma, işleme dayanağı ve saklama süresi kurumun sorumluluğundadır.",
+  "c": "<b>Verantwortung:</b> Die Information von Besuchern und Personal, die Rechtsgrundlage der Verarbeitung und die Aufbewahrungsdauer liegen in der Verantwortung der Einrichtung."
+ },
+ "c17f6283a02d88af": {
+  "tr": "<b>İnternete giden bilgi:</b> Yalnız lisans alınırken ve denetlenirken Microsoft Store’a bağlanılır.",
+  "c": "<b>Was ins Internet geht:</b> Eine Verbindung zum Microsoft Store entsteht nur beim Kauf und bei der Prüfung der Lizenz."
+ },
+ "5899a3378fa88d7a": {
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Kurum açarsa aynı ağdaki bilgisayar ve telefonlar programa şifreli bağlantıyla girer. Yedek bilgisayar tanımlanırsa kayıtların şifreli bir kopyası düzenli olarak ona gider. Bu aktarım kurumun ağı içinde kalır.",
+  "c": "<b>Netz der Einrichtung:</b> Die Netznutzung ist zunächst ausgeschaltet. Schaltet die Einrichtung sie ein, verbinden sich Computer und Telefone im selben Netz verschlüsselt mit dem Programm. Ist ein Ersatzcomputer eingerichtet, erhält er regelmäßig eine verschlüsselte Kopie der Daten. Diese Übertragung bleibt im Netz der Einrichtung."
+ },
+ "3ea113bd320c746e": {
+  "tr": "<b>Silme:</b> Kurumun belirlediği saklama süresi dolan kayıtlar kendiliğinden silinir; kayıtlar programın içinden de silinebilir. Program kaldırılınca kayıt klasörü bilgisayarda kalır; klasörü siz silersiniz.",
+  "c": "<b>Löschen:</b> Daten, deren von der Einrichtung festgelegte Aufbewahrungsdauer abgelaufen ist, werden automatisch gelöscht; sie lassen sich auch im Programm löschen. Nach der Deinstallation bleibt der Datenordner auf dem Computer; Sie löschen ihn selbst."
+ },
+ "b53d251259219ade": {
+  "c": "In diesen beiden Programmen für Einrichtungen erfasst und verwaltet Ihre Einrichtung die Daten. Sie bleiben auf dem Computer, auf dem das Programm installiert ist, und auf Wunsch der Einrichtung auch auf einem Ersatzcomputer in ihrem eigenen Netzwerk; sie werden weder an uns noch an einen Cloud-Dienst gesendet. Nutzungsstatistiken, Werbe-ID und Standort werden nicht erhoben.",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
  "82145c69c19453c7": {
   "c": "Wie viele falsche Antworten heben bei der KPSS eine richtige auf?",
   "tr": "KPSS'de kaç yanlış bir doğruyu götürür?"
@@ -6397,7 +6433,7 @@
  },
  "83708207c81bed4a": {
   "tr": "Adım adım kullanım<small class=\"muted\">Yaklaşık 3 dakika</small>",
-  "c": "Schritt für Schritt<small class=\"muted\">Etwa 3 Minuten</small>"
+  "c": "Schritt für Schritt<small class=\"muted\">3 bis 4 Minuten</small>"
  },
  "4273c5ebdc92f422": {
   "tr": "Netice Kitabe: Kısa tanıtım",

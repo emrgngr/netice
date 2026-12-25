@@ -3223,6 +3223,42 @@
   "c": "<a class=\"btn primary\" href=\"indir.html\">Centro download</a><a class=\"btn ghost\" href=\"masaustu.html\">Programmi desktop</a>",
   "tr": "<a class=\"btn primary\" href=\"indir.html\">İndirme merkezi</a><a class=\"btn ghost\" href=\"masaustu.html\">Masaüstü programlar</a>"
  },
+ "56b36b209f44054a": {
+  "tr": "Netice Mihman ve Netice Nizam",
+  "c": "Netice Mihman e Netice Nizam"
+ },
+ "62d25833ff8eea4a": {
+  "tr": "<b>Netice Mihman’da tutulanlar:</b> ziyaretçinin adı, belge türü ve numarası, isteğe bağlı telefon ve plaka, kime geldiği, giriş ve çıkış saati; randevular, süreli izinler, paket ve olay kayıtları, kısıtlı kişiler; kullanıcı hesapları, işlem geçmişi, paylaşılan belge ve duyurular. Fotoğraf, kimlik görüntüsü ve biyometrik veri tutulmaz.",
+  "c": "<b>Che cosa conserva Netice Mihman:</b> nome del visitatore, tipo e numero del documento, telefono e targa facoltativi, persona visitata, ora di ingresso e uscita; appuntamenti, permessi a lungo termine, registrazioni di pacchi ed eventi, persone con restrizioni; account utente, cronologia, documenti e avvisi condivisi. Non si conservano foto, immagini del documento o dati biometrici."
+ },
+ "1a0a1d0c2b204b82": {
+  "tr": "<b>Netice Nizam’da tutulanlar:</b> personelin adı, grubu, birimi, isteğe bağlı sicil ve telefon bilgisi; mazeret ve istekler, nöbet çizelgeleri; kullanıcı hesapları ve işlem geçmişi. Mazeretin sağlık ya da aile ayrıntısını yazmak gerekmez.",
+  "c": "<b>Che cosa conserva Netice Nizam:</b> nome, gruppo e unità del personale, matricola e telefono facoltativi; assenze e richieste, tabelle dei turni; account utente e cronologia. Non occorre scrivere dettagli di salute o familiari di un’assenza."
+ },
+ "926a4a4bfe62d3c7": {
+  "tr": "<b>Koruma:</b> Kişisel bilgiler bilgisayarda ve yedeklerde şifreli saklanır. Tarih ve saatler, ayarlar ve kullanıcı adları şifresizdir. Word, PDF ve Excel olarak alınan dosyalar da şifresizdir.",
+  "c": "<b>Protezione:</b> I dati personali sono cifrati sul computer e nei backup. Date e ore, impostazioni e nomi utente non sono cifrati. Non lo sono nemmeno i file esportati in Word, PDF o Excel."
+ },
+ "aa9e07e2e8eefa5f": {
+  "tr": "<b>Sorumluluk:</b> Ziyaretçi ve personel için gereken aydınlatma, işleme dayanağı ve saklama süresi kurumun sorumluluğundadır.",
+  "c": "<b>Responsabilità:</b> L’informativa a visitatori e personale, la base giuridica del trattamento e il periodo di conservazione sono responsabilità dell’ente."
+ },
+ "c17f6283a02d88af": {
+  "tr": "<b>İnternete giden bilgi:</b> Yalnız lisans alınırken ve denetlenirken Microsoft Store’a bağlanılır.",
+  "c": "<b>Che cosa va su internet:</b> Il programma contatta Microsoft Store solo per l’acquisto e la verifica della licenza."
+ },
+ "5899a3378fa88d7a": {
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Kurum açarsa aynı ağdaki bilgisayar ve telefonlar programa şifreli bağlantıyla girer. Yedek bilgisayar tanımlanırsa kayıtların şifreli bir kopyası düzenli olarak ona gider. Bu aktarım kurumun ağı içinde kalır.",
+  "c": "<b>Rete dell’ente:</b> L’uso in rete è inizialmente disattivato. Se l’ente lo attiva, computer e telefoni della stessa rete accedono al programma con una connessione cifrata. Se si imposta un computer di riserva, questo riceve regolarmente una copia cifrata dei dati. Il trasferimento resta nella rete dell’ente."
+ },
+ "3ea113bd320c746e": {
+  "tr": "<b>Silme:</b> Kurumun belirlediği saklama süresi dolan kayıtlar kendiliğinden silinir; kayıtlar programın içinden de silinebilir. Program kaldırılınca kayıt klasörü bilgisayarda kalır; klasörü siz silersiniz.",
+  "c": "<b>Eliminazione:</b> I dati il cui periodo di conservazione, stabilito dall’ente, è scaduto vengono eliminati automaticamente; si possono eliminare anche nel programma. Dopo la disinstallazione la cartella dei dati resta sul computer; siete voi a eliminarla."
+ },
+ "b53d251259219ade": {
+  "c": "In questi due programmi per istituzioni, è la vostra istituzione a inserire e gestire i dati. Restano sul computer su cui è installato il programma e, se l’istituzione lo desidera, anche su un computer di riserva nella propria rete; non vengono inviati né a noi né a un servizio cloud. Non si raccolgono statistiche d’uso, identificativi pubblicitari o posizione.",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
  "82145c69c19453c7": {
   "c": "Quante sbagliate annullano una giusta nel KPSS?",
   "tr": "KPSS'de kaç yanlış bir doğruyu götürür?"
