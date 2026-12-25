@@ -438,7 +438,8 @@ def sayfa_yaz(kaynak_html, sayfa, dil, bellek, cikti):
     # Örnek raporlar: o dilde üretilmiş görsel varsa onu göster (ornek_raporlar.sh);
     # yalnız bir ülkeye ait kartlar (ör. e-Okul) diğer dillerde kaldırılır.
     for el in soup.find_all(attrs={'data-yalniz': True}):
-        if dil not in el['data-yalniz'].split():
+        # İç içe işaretlerde içteki, dıştakiyle birlikte kalkmış olabilir.
+        if not el.decomposed and dil not in el['data-yalniz'].split():
             el.decompose()
     for el in soup.find_all(True):
         for a in ('src', 'href', 'data-paylas'):

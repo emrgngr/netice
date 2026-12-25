@@ -1248,3 +1248,53 @@ main.kurum .stack > .hub-git:hover { text-decoration: underline; }
 .ku-lisans li { padding: 0; }
 .ku-lisans li::before { content: none; }
 #fiyat .price b { direction: ltr; unicode-bidi: isolate; }
+
+/* Kurumlar sayfası: kurum rehberi ve program bölümleri */
+.ku-kart .ku-slogan { quotes: none; color: #F3D27A; font-weight: 700; font-size: 1.08rem; line-height: 1.35; }
+main.kurum .ku-hero .hero-copy { max-width: 820px; grid-column: 1 / -1; }
+main.kurum .ku-hero h1 { max-width: none; }
+.ku-sinav { margin-top: 22px; color: #D3DCEA; }
+.ku-sinav a { color: #fff; font-weight: 700; }
+.ku-rehber { display: grid; gap: 44px 56px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ku-rehber h3 { font-size: 1.3rem; padding-bottom: 12px; border-bottom: 2px solid var(--gold); }
+.ku-rehber ul { list-style: none; margin: 0; padding: 0; }
+.ku-rehber li { display: flex; align-items: center; justify-content: space-between; gap: 6px 16px; flex-wrap: wrap; padding: 12px 0; border-bottom: 1px solid var(--line); font-weight: 600; }
+.ku-etler { display: flex; gap: 6px; }
+.ku-et { padding: 2px 10px; border-radius: 999px; font-size: .82rem; font-weight: 700; border: 1px solid transparent; }
+.ku-et-k { background: #16243F; color: #F3D27A; border-color: rgba(243,210,122,.45); }
+.ku-et-u { background: var(--gold-soft); color: var(--gold-ink); border-color: currentColor; }
+.ku-et-m { background: var(--surface); color: var(--fg); border-color: var(--muted); }
+.ku-bolum { scroll-margin-top: 60px; }
+.ku-kapak { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 28px; align-items: center; margin-bottom: clamp(36px, 5vw, 60px); padding: clamp(26px, 4.5vw, 54px); border-radius: 28px;
+  color: #D3DCEA; border: 1px solid rgba(243,210,122,.32); background: radial-gradient(620px 320px at 100% 0, rgba(243,210,122,.18), transparent 65%), linear-gradient(150deg, #24406B 0%, #16243F 55%, #0D1729 100%); }
+.ku-kapak img { width: clamp(72px, 9vw, 112px); height: auto; border-radius: 24px; }
+.ku-kapak h2 { color: #fff; font-size: clamp(1.75rem, 4.2vw, 3.1rem); margin: 6px 0 12px; }
+.ku-kapak p { max-width: 62ch; }
+.ku-tur { color: var(--gold-ink); font-weight: 700; }
+.ku-kapak .ku-tur { color: #F3D27A; }
+.ku-alt { font-size: clamp(1.3rem, 2.3vw, 1.7rem); }
+.ku-kitle { margin-top: clamp(44px, 6vw, 72px); }
+.ku-kitle h3 { font-size: 1.4rem; }
+.ku-kitle dl { display: grid; gap: 28px 40px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 22px 0 0; }
+.ku-kitle dl div { border-top: 2px solid var(--gold); padding-top: 14px; }
+.ku-kitle dt { font-weight: 800; line-height: 1.35; }
+.ku-kitle dd { margin: 6px 0 0; color: var(--muted); }
+.ku-kitle + .feature, .feature + .ku-genis { margin-top: clamp(56px, 8vw, 96px); }
+.ku-kafe { display: grid; gap: 36px 48px; align-items: center; grid-template-columns: 1fr 1fr; margin-top: clamp(48px, 7vw, 80px); padding: clamp(24px, 4vw, 48px); border-radius: 28px; color: #F3E9DD;
+  background: radial-gradient(520px 300px at 0 100%, rgba(243,210,122,.16), transparent 65%), linear-gradient(150deg, #5B3825 0%, #3B2318 60%, #26160E 100%); }
+.ku-kafe-yazi { display: grid; gap: 16px; }
+.ku-kafe h3 { color: #fff; font-size: clamp(1.6rem, 3vw, 2.3rem); }
+.ku-kafe .ku-tur, .ku-kafe .ticks b { color: #F3D27A; }
+.ku-kafe .ticks li::before { filter: brightness(1.5); }
+.ku-kafe .ku-sinir { font-size: .92rem; color: #D9C8B7; }
+.ku-kafe figure { margin: 0; }
+.ku-kafe figure img { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 30px 60px -28px rgba(0,0,0,.8); }
+.ku-kafe figcaption { margin-top: 12px; font-size: .92rem; color: #D9C8B7; }
+.ku-genis { margin: clamp(48px, 7vw, 80px) 0 0; }
+.ku-genis img { width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); box-shadow: 0 30px 60px -36px rgba(0,0,0,.5); }
+.ku-genis figcaption { margin-top: 14px; font-weight: 700; }
+.ku-dort { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ku-tam { grid-column: 1 / -1; }
+@media (max-width: 900px) { .ku-kitle dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ku-kafe { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .ku-rehber, .ku-dort { grid-template-columns: 1fr; } .ku-rehber { gap: 36px; } }
+@media (max-width: 600px) { .ku-kapak { grid-template-columns: 1fr; gap: 18px; } .ku-kitle dl { grid-template-columns: 1fr; gap: 22px; } .ku-kafe, .ku-kapak { border-radius: 22px; } }
