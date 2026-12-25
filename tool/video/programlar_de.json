@@ -1,0 +1,684 @@
+{
+ "sahneler": [
+  {
+   "id": "kitabe_t1",
+   "baslik": "Die ganze Bibliothek auf einem Bildschirm",
+   "metin": "Verwalten Sie Ihre Bibliothek auf einem Bildschirm. Bücher, Mitglieder, Ausleihen und Überfälliges sehen Sie auf einen Blick.",
+   "parcalar": [
+    "Verwalten Sie Ihre Bibliothek auf einem Bildschirm. Bücher, Mitglieder, Ausleihen und Überfälliges sehen Sie auf einen Blick."
+   ]
+  },
+  {
+   "id": "kitabe_t2",
+   "baslik": "Buch scannen, Mitglied wählen",
+   "metin": "Mitglied wählen, Buch scannen, fertig ist die Ausleihe. Kein Barcodescanner? Die Kamera Ihres Handys genügt.",
+   "parcalar": [
+    "Mitglied wählen, Buch scannen, fertig ist die Ausleihe. Kein Barcodescanner? Die Kamera Ihres Handys genügt."
+   ]
+  },
+  {
+   "id": "kitabe_t3",
+   "baslik": "Ihre Liste aus Excel",
+   "metin": "Übernehmen Sie Bücher und Mitglieder aus Excel, statt alles neu zu tippen.",
+   "parcalar": [
+    "Übernehmen Sie Bücher und Mitglieder aus Excel, statt alles neu zu tippen."
+   ]
+  },
+  {
+   "id": "kitabe_t4",
+   "baslik": "Kein Buch bleibt unbemerkt überfällig",
+   "metin": "Wer welches Buch hat und wie viele Tage es überfällig ist, steht in einer einzigen Liste.",
+   "parcalar": [
+    "Wer welches Buch hat und wie viele Tage es überfällig ist, steht in einer einzigen Liste."
+   ]
+  },
+  {
+   "id": "kitabe_t5",
+   "baslik": "Ihre Daten bleiben bei Ihnen",
+   "metin": "Für die tägliche Arbeit braucht es kein Internet. Ihre Daten bleiben auf Ihrem eigenen Computer.",
+   "parcalar": [
+    "Für die tägliche Arbeit braucht es kein Internet. Ihre Daten bleiben auf Ihrem eigenen Computer."
+   ]
+  },
+  {
+   "id": "kitabe_t6",
+   "baslik": "Netice Kitabe",
+   "metin": "Ihr eigener Name, Ihr eigenes Logo und fünfzehn Sprachen. Netice Kitabe.",
+   "parcalar": [
+    "Ihr eigener Name, Ihr eigenes Logo und fünfzehn Sprachen. Netice Kitabe."
+   ]
+  },
+  {
+   "id": "kitabe_e1",
+   "baslik": "Den Bildschirm kennenlernen",
+   "metin": "In diesem Video lernen Sie Netice Kitabe von Anfang bis Ende kennen. Die erste Seite zeigt, wie viele Bücher und Mitglieder es gibt, was ausgeliehen und was überfällig ist. Das Menü links öffnet die Bereiche. Das Feld oben sucht von jeder Seite aus nach Büchern.",
+   "parcalar": [
+    "In diesem Video lernen Sie Netice Kitabe von Anfang bis Ende kennen. Die erste Seite zeigt, wie viele Bücher und Mitglieder es gibt, was ausgeliehen und was überfällig ist.",
+    "Das Menü links öffnet die Bereiche.",
+    "Das Feld oben sucht von jeder Seite aus nach Büchern."
+   ]
+  },
+  {
+   "id": "kitabe_e2",
+   "baslik": "Ihre Einrichtung einrichten",
+   "metin": "Beginnen Sie mit den Einstellungen. Geben Sie Name, Logo und Farbe Ihrer Einrichtung ein. Sie erscheinen auf dem Bildschirm und auf gedruckten Dokumenten. Bei den Ausleihregeln legen Sie für jede Mitgliedsart fest, wie viele Bücher, Tage und Verlängerungen gelten. Danach wird das Rückgabedatum berechnet.",
+   "parcalar": [
+    "Beginnen Sie mit den Einstellungen. Geben Sie Name, Logo und Farbe Ihrer Einrichtung ein. Sie erscheinen auf dem Bildschirm und auf gedruckten Dokumenten.",
+    "Bei den Ausleihregeln legen Sie für jede Mitgliedsart fest, wie viele Bücher, Tage und Verlängerungen gelten. Danach wird das Rückgabedatum berechnet."
+   ]
+  },
+  {
+   "id": "kitabe_e3",
+   "baslik": "Bücher aus Excel übernehmen",
+   "metin": "Wenn Sie schon eine Liste haben, drücken Sie auf der Bücherseite „Aus Excel importieren“. Wählen Sie die Datei, prüfen Sie das Ergebnis und bestätigen Sie. Vorher wird nichts gespeichert.",
+   "parcalar": [
+    "Wenn Sie schon eine Liste haben, drücken Sie auf der Bücherseite „Aus Excel importieren“.",
+    "Wählen Sie die Datei, prüfen Sie das Ergebnis und bestätigen Sie. Vorher wird nichts gespeichert."
+   ]
+  },
+  {
+   "id": "kitabe_e4",
+   "baslik": "Ein einzelnes Buch hinzufügen",
+   "metin": "Für ein einzelnes Buch drücken Sie „Neues Buch“. Scannen Sie den Barcode auf der Rückseite oder tippen Sie die ISBN ein. Mit Internet füllen sich die Angaben von selbst aus. Ohne Internet geben Sie den Titel ein und speichern.",
+   "parcalar": [
+    "Für ein einzelnes Buch drücken Sie „Neues Buch“.",
+    "Scannen Sie den Barcode auf der Rückseite oder tippen Sie die ISBN ein. Mit Internet füllen sich die Angaben von selbst aus. Ohne Internet geben Sie den Titel ein und speichern."
+   ]
+  },
+  {
+   "id": "kitabe_e5",
+   "baslik": "Etiketten drucken",
+   "metin": "Auf der Seite „Barcode-Etiketten“ wählen Sie die Bücher und Ihren Etikettenbogen. Drucken Sie die Etiketten und kleben Sie sie auf die Bücher. So wird jedes Buch durch Scannen gefunden.",
+   "parcalar": [
+    "Auf der Seite „Barcode-Etiketten“ wählen Sie die Bücher und Ihren Etikettenbogen. Drucken Sie die Etiketten und kleben Sie sie auf die Bücher. So wird jedes Buch durch Scannen gefunden."
+   ]
+  },
+  {
+   "id": "kitabe_e6",
+   "baslik": "Mitglieder hinzufügen",
+   "metin": "Auch Mitglieder können Sie aus Excel übernehmen oder einzeln anlegen. Haken Sie Personen in der Liste an, um sie gemeinsam zu bearbeiten: Ausweise drucken, die Klasse ändern oder als Absolventen kennzeichnen.",
+   "parcalar": [
+    "Auch Mitglieder können Sie aus Excel übernehmen oder einzeln anlegen.",
+    "Haken Sie Personen in der Liste an, um sie gemeinsam zu bearbeiten: Ausweise drucken, die Klasse ändern oder als Absolventen kennzeichnen."
+   ]
+  },
+  {
+   "id": "kitabe_e7",
+   "baslik": "Ein Buch ausleihen",
+   "metin": "Zum Ausleihen scannen Sie den Mitgliedsausweis oder tippen den Namen ein. Sie sehen, welche Bücher das Mitglied schon hat und wie viele noch möglich sind. Dann scannen Sie das Buch. Das Rückgabedatum trägt das Programm ein.",
+   "parcalar": [
+    "Zum Ausleihen scannen Sie den Mitgliedsausweis oder tippen den Namen ein.",
+    "Sie sehen, welche Bücher das Mitglied schon hat und wie viele noch möglich sind. Dann scannen Sie das Buch. Das Rückgabedatum trägt das Programm ein."
+   ]
+  },
+  {
+   "id": "kitabe_e8",
+   "baslik": "Ein Buch zurücknehmen",
+   "metin": "Bei der Rückgabe genügt es, das Buch zu scannen. Das Mitglied müssen Sie nicht auswählen. Wartet jemand auf das Buch, zeigt das Programm den Namen.",
+   "parcalar": [
+    "Bei der Rückgabe genügt es, das Buch zu scannen. Das Mitglied müssen Sie nicht auswählen. Wartet jemand auf das Buch, zeigt das Programm den Namen."
+   ]
+  },
+  {
+   "id": "kitabe_e9",
+   "baslik": "Das Handy als Scanner",
+   "metin": "Kein Barcodescanner? Drücken Sie „Mit Handy scannen“. Öffnen Sie den quadratischen Code mit dem Handy, und seine Kamera wird zum Scanner. Handy und Computer müssen im selben Netzwerk sein.",
+   "parcalar": [
+    "Kein Barcodescanner? Drücken Sie „Mit Handy scannen“.",
+    "Öffnen Sie den quadratischen Code mit dem Handy, und seine Kamera wird zum Scanner. Handy und Computer müssen im selben Netzwerk sein."
+   ]
+  },
+  {
+   "id": "kitabe_e10",
+   "baslik": "Überfälliges im Blick",
+   "metin": "Die Seite der Ausleihen zeigt, wer welches Buch hat. Unter Überfällig steht, um wie viele Tage. Hier können Sie Bücher zurücknehmen, verlängern oder ein Mahnschreiben vorbereiten.",
+   "parcalar": [
+    "Die Seite der Ausleihen zeigt, wer welches Buch hat.",
+    "Unter Überfällig steht, um wie viele Tage. Hier können Sie Bücher zurücknehmen, verlängern oder ein Mahnschreiben vorbereiten."
+   ]
+  },
+  {
+   "id": "kitabe_e11",
+   "baslik": "Inventur machen",
+   "metin": "Für die Inventur drücken Sie „Neue Inventur“ und scannen die Bücher im Regal nacheinander. Das Programm findet fehlende, überzählige und falsch eingestellte Bücher. Die Ausleihe läuft währenddessen weiter.",
+   "parcalar": [
+    "Für die Inventur drücken Sie „Neue Inventur“ und scannen die Bücher im Regal nacheinander. Das Programm findet fehlende, überzählige und falsch eingestellte Bücher. Die Ausleihe läuft währenddessen weiter."
+   ]
+  },
+  {
+   "id": "kitabe_e12",
+   "baslik": "Berichte und Statistik",
+   "metin": "Die fertigen Listen auf der Berichtsseite können Sie drucken oder in Excel speichern. Bei der Statistik bestimmen Sie selbst, was gezählt wird. So sehen Sie zum Beispiel, welche Klasse was liest.",
+   "parcalar": [
+    "Die fertigen Listen auf der Berichtsseite können Sie drucken oder in Excel speichern.",
+    "Bei der Statistik bestimmen Sie selbst, was gezählt wird. So sehen Sie zum Beispiel, welche Klasse was liest."
+   ]
+  },
+  {
+   "id": "kitabe_e13",
+   "baslik": "Die Sicherung schützen",
+   "metin": "Wählen Sie auf der Sicherungsseite einen zweiten Ordner, zum Beispiel einen USB-Stick. Fällt der Computer aus, stellen Sie Ihre Daten von dort wieder her.",
+   "parcalar": [
+    "Wählen Sie auf der Sicherungsseite einen zweiten Ordner, zum Beispiel einen USB-Stick. Fällt der Computer aus, stellen Sie Ihre Daten von dort wieder her."
+   ]
+  },
+  {
+   "id": "kitabe_e14",
+   "baslik": "Hilfe ist immer da",
+   "metin": "Für die tägliche Arbeit braucht es kein Internet, und Ihre Daten bleiben auf Ihrem Computer. Wenn Sie nicht weiterwissen, drücken Sie oben auf das Fragezeichen. Dann öffnet sich die Hilfe zur Seite.",
+   "parcalar": [
+    "Für die tägliche Arbeit braucht es kein Internet, und Ihre Daten bleiben auf Ihrem Computer. Wenn Sie nicht weiterwissen, drücken Sie oben auf das Fragezeichen. Dann öffnet sich die Hilfe zur Seite."
+   ]
+  },
+  {
+   "id": "kunye_t1",
+   "baslik": "Der ganze Werdegang",
+   "metin": "Von der Anmeldung bis zum Abschluss: alles über einen Schüler in einer Akte.",
+   "parcalar": [
+    "Von der Anmeldung bis zum Abschluss: alles über einen Schüler in einer Akte."
+   ]
+  },
+  {
+   "id": "kunye_t2",
+   "baslik": "Noten, Anwesenheit und Urlaub",
+   "metin": "Sie tragen Noten und Anwesenheit ein, das Programm berechnet Durchschnitte und Fehlzeiten.",
+   "parcalar": [
+    "Sie tragen Noten und Anwesenheit ein, das Programm berechnet Durchschnitte und Fehlzeiten."
+   ]
+  },
+  {
+   "id": "kunye_t3",
+   "baslik": "Stundenpläne und Dienste",
+   "metin": "Wochenpläne und Dienstpläne entstehen ohne Überschneidungen.",
+   "parcalar": [
+    "Wochenpläne und Dienstpläne entstehen ohne Überschneidungen."
+   ]
+  },
+  {
+   "id": "kunye_t4",
+   "baslik": "Ausweise und Dokumente",
+   "metin": "Drucken Sie Ausweise, Dokumente und Berichte im Namen Ihrer Einrichtung.",
+   "parcalar": [
+    "Drucken Sie Ausweise, Dokumente und Berichte im Namen Ihrer Einrichtung."
+   ]
+  },
+  {
+   "id": "kunye_t5",
+   "baslik": "Ihre Daten bleiben bei Ihnen",
+   "metin": "Für die tägliche Arbeit braucht es kein Internet. Personendaten liegen verschlüsselt auf Ihrem eigenen Computer.",
+   "parcalar": [
+    "Für die tägliche Arbeit braucht es kein Internet. Personendaten liegen verschlüsselt auf Ihrem eigenen Computer."
+   ]
+  },
+  {
+   "id": "kunye_t6",
+   "baslik": "Netice Künye",
+   "metin": "Ihr eigener Name, Ihr eigenes Logo und fünfzehn Sprachen. Netice Künye.",
+   "parcalar": [
+    "Ihr eigener Name, Ihr eigenes Logo und fünfzehn Sprachen. Netice Künye."
+   ]
+  },
+  {
+   "id": "kunye_e1",
+   "baslik": "Den Bildschirm kennenlernen",
+   "metin": "In diesem Video lernen Sie Netice Künye von Anfang bis Ende kennen. Die erste Seite zeigt die Schülerzahlen, wer heute beurlaubt ist und was bald ansteht. Das Menü links öffnet die Bereiche. Tippen Sie oben einen Namen oder eine Schülernummer ein, und Sie sind sofort in der Akte.",
+   "parcalar": [
+    "In diesem Video lernen Sie Netice Künye von Anfang bis Ende kennen. Die erste Seite zeigt die Schülerzahlen, wer heute beurlaubt ist und was bald ansteht.",
+    "Das Menü links öffnet die Bereiche.",
+    "Tippen Sie oben einen Namen oder eine Schülernummer ein, und Sie sind sofort in der Akte."
+   ]
+  },
+  {
+   "id": "kunye_e2",
+   "baslik": "An Ihre Einrichtung anpassen",
+   "metin": "Öffnen Sie zuerst die Einstellungen. Geben Sie Name, Logo und Art Ihrer Einrichtung an. Die Art bestimmt, welche Bereiche eingeschaltet sind. Beim Notensystem wählen Sie eine fertige Vorlage und vergleichen sie mit Ihrer Ordnung.",
+   "parcalar": [
+    "Öffnen Sie zuerst die Einstellungen. Geben Sie Name, Logo und Art Ihrer Einrichtung an. Die Art bestimmt, welche Bereiche eingeschaltet sind.",
+    "Beim Notensystem wählen Sie eine fertige Vorlage und vergleichen sie mit Ihrer Ordnung."
+   ]
+  },
+  {
+   "id": "kunye_e3",
+   "baslik": "Ihre Liste aus Excel",
+   "metin": "Sie müssen die Schüler nicht neu eintippen. Drücken Sie „Aus Excel importieren“. Wählen Sie die Datei. Bevor etwas gespeichert wird, zeigt das Programm, wie viele Einträge hinzukommen und welche Zeilen Fehler haben. Stimmt alles, speichern Sie.",
+   "parcalar": [
+    "Sie müssen die Schüler nicht neu eintippen. Drücken Sie „Aus Excel importieren“.",
+    "Wählen Sie die Datei. Bevor etwas gespeichert wird, zeigt das Programm, wie viele Einträge hinzukommen und welche Zeilen Fehler haben. Stimmt alles, speichern Sie."
+   ]
+  },
+  {
+   "id": "kunye_e4",
+   "baslik": "Die Schülerakte",
+   "metin": "Jeder Schüler hat genau eine Akte. Noten, Urlaub, Auszeichnungen, Dokumente und Gespräche stehen hier. Wählen Sie links einen Bereich. Alter, Durchschnitt und Ausbildungsdauer berechnet das Programm.",
+   "parcalar": [
+    "Jeder Schüler hat genau eine Akte. Noten, Urlaub, Auszeichnungen, Dokumente und Gespräche stehen hier.",
+    "Wählen Sie links einen Bereich. Alter, Durchschnitt und Ausbildungsdauer berechnet das Programm."
+   ]
+  },
+  {
+   "id": "kunye_e5",
+   "baslik": "Viele auf einmal bearbeiten",
+   "metin": "Haken Sie Schüler in der Liste an, dann erscheinen die Gruppentasten. Sie können allen einen Eintrag hinzufügen, die Klasse ändern oder Dokumente und Listen drucken.",
+   "parcalar": [
+    "Haken Sie Schüler in der Liste an, dann erscheinen die Gruppentasten. Sie können allen einen Eintrag hinzufügen, die Klasse ändern oder Dokumente und Listen drucken."
+   ]
+  },
+  {
+   "id": "kunye_e6",
+   "baslik": "Detaillierte Suche",
+   "metin": "In der detaillierten Suche verbinden Sie mehrere Bedingungen. So finden Sie zum Beispiel Schüler mit gleicher Fremdsprache und Sportart. Häufige Suchen können Sie speichern.",
+   "parcalar": [
+    "In der detaillierten Suche verbinden Sie mehrere Bedingungen. So finden Sie zum Beispiel Schüler mit gleicher Fremdsprache und Sportart. Häufige Suchen können Sie speichern."
+   ]
+  },
+  {
+   "id": "kunye_e7",
+   "baslik": "Anwesenheit erfassen",
+   "metin": "Wählen Sie die Klasse und markieren Sie nur die Fehlenden. Schüler, für die schon Urlaub oder ein Attest eingetragen ist, erscheinen von selbst.",
+   "parcalar": [
+    "Wählen Sie die Klasse und markieren Sie nur die Fehlenden. Schüler, für die schon Urlaub oder ein Attest eingetragen ist, erscheinen von selbst."
+   ]
+  },
+  {
+   "id": "kunye_e8",
+   "baslik": "Noten eintragen",
+   "metin": "Auf der Notenseite wählen Sie Fach, Klasse und Halbjahr und tippen die Noten ein. Die Eingabetaste springt in die nächste Zeile. Beim Speichern werden Endnote und Durchschnitt berechnet. Wer die Prüfung versäumt hat, bekommt eine Null. Ein leeres Feld gilt als noch nicht eingetragen.",
+   "parcalar": [
+    "Auf der Notenseite wählen Sie Fach, Klasse und Halbjahr und tippen die Noten ein. Die Eingabetaste springt in die nächste Zeile.",
+    "Beim Speichern werden Endnote und Durchschnitt berechnet. Wer die Prüfung versäumt hat, bekommt eine Null. Ein leeres Feld gilt als noch nicht eingetragen."
+   ]
+  },
+  {
+   "id": "kunye_e9",
+   "baslik": "Den Stundenplan erstellen",
+   "metin": "Im Ausbildungsplan geben Sie Fächer, Lehrkräfte und Räume ein. Das Programm erstellt den Wochenplan ohne Überschneidungen. Sie können eine Stunde auf eine andere Zeit ziehen. Ist der Plan fertig, veröffentlichen Sie ihn.",
+   "parcalar": [
+    "Im Ausbildungsplan geben Sie Fächer, Lehrkräfte und Räume ein. Das Programm erstellt den Wochenplan ohne Überschneidungen.",
+    "Sie können eine Stunde auf eine andere Zeit ziehen. Ist der Plan fertig, veröffentlichen Sie ihn."
+   ]
+  },
+  {
+   "id": "kunye_e10",
+   "baslik": "Dienste und Wohnheim",
+   "metin": "Dienste werden gleichmäßig verteilt, und wer Urlaub hat, bekommt keinen Dienst. Die Wohnheimseite zeigt belegte und freie Betten. Drücken Sie auf ein freies Bett und wählen Sie den Schüler.",
+   "parcalar": [
+    "Dienste werden gleichmäßig verteilt, und wer Urlaub hat, bekommt keinen Dienst.",
+    "Die Wohnheimseite zeigt belegte und freie Betten. Drücken Sie auf ein freies Bett und wählen Sie den Schüler."
+   ]
+  },
+  {
+   "id": "kunye_e11",
+   "baslik": "Frühwarnung",
+   "metin": "Die Frühwarnung nennt Schüler mit steigenden Fehlzeiten oder mehreren nicht bestandenen Fächern, samt Grund. Die Grenzen legen Sie fest. Die Liste weist nur hin. Die Entscheidung liegt bei Ihnen.",
+   "parcalar": [
+    "Die Frühwarnung nennt Schüler mit steigenden Fehlzeiten oder mehreren nicht bestandenen Fächern, samt Grund. Die Grenzen legen Sie fest. Die Liste weist nur hin. Die Entscheidung liegt bei Ihnen."
+   ]
+  },
+  {
+   "id": "kunye_e12",
+   "baslik": "Ausweise",
+   "metin": "Auf der Ausweisseite wählen Sie eine Vorlage und die Schüler. Das Programm füllt die Ausweise mit den Angaben und Fotos aus der Akte. Prüfen Sie die Vorschau und drucken Sie.",
+   "parcalar": [
+    "Auf der Ausweisseite wählen Sie eine Vorlage und die Schüler. Das Programm füllt die Ausweise mit den Angaben und Fotos aus der Akte. Prüfen Sie die Vorschau und drucken Sie."
+   ]
+  },
+  {
+   "id": "kunye_e13",
+   "baslik": "Berichte",
+   "metin": "Auf der Berichtsseite gibt es fertige Listen wie Notenlisten, Fehlzeiten und Ranglisten. Alle lassen sich als Excel, Word oder PDF speichern.",
+   "parcalar": [
+    "Auf der Berichtsseite gibt es fertige Listen wie Notenlisten, Fehlzeiten und Ranglisten. Alle lassen sich als Excel, Word oder PDF speichern."
+   ]
+  },
+  {
+   "id": "kunye_e14",
+   "baslik": "Benutzer und Sicherung",
+   "metin": "Legen Sie für jeden Mitarbeiter ein eigenes Konto an und geben Sie nur die nötigen Bereiche frei. Wählen Sie auf der Sicherungsseite einen zweiten Ordner. Bewahren Sie den Wiederherstellungscode verschlossen und getrennt von den Sicherungen auf.",
+   "parcalar": [
+    "Legen Sie für jeden Mitarbeiter ein eigenes Konto an und geben Sie nur die nötigen Bereiche frei.",
+    "Wählen Sie auf der Sicherungsseite einen zweiten Ordner. Bewahren Sie den Wiederherstellungscode verschlossen und getrennt von den Sicherungen auf."
+   ]
+  },
+  {
+   "id": "kunye_e15",
+   "baslik": "Hilfe ist immer da",
+   "metin": "Für die tägliche Arbeit braucht es kein Internet, und Ihre Daten bleiben auf Ihrem Computer. Wenn Sie nicht weiterwissen, drücken Sie die Taste F1. Dann öffnet sich die Anleitung zur Seite.",
+   "parcalar": [
+    "Für die tägliche Arbeit braucht es kein Internet, und Ihre Daten bleiben auf Ihrem Computer. Wenn Sie nicht weiterwissen, drücken Sie die Taste F1. Dann öffnet sich die Anleitung zur Seite."
+   ]
+  },
+  {
+   "id": "mihman_t1",
+   "baslik": "Ordnung am Eingang",
+   "metin": "Wer ist gekommen, zu wem, und ist der Besuch noch im Haus? Netice Mihman zeigt es auf einem Bildschirm.",
+   "parcalar": [
+    "Wer ist gekommen, zu wem, und ist der Besuch noch im Haus? Netice Mihman zeigt es auf einem Bildschirm."
+   ]
+  },
+  {
+   "id": "mihman_t2",
+   "baslik": "Anmeldung in einer Minute",
+   "metin": "Besucher anmelden, nummerierte Karte ausgeben. Wer schon einmal da war, dessen Angaben stehen bereit.",
+   "parcalar": [
+    "Besucher anmelden, nummerierte Karte ausgeben. Wer schon einmal da war, dessen Angaben stehen bereit."
+   ]
+  },
+  {
+   "id": "mihman_t3",
+   "baslik": "Termine, Dauerkarten, Pakete",
+   "metin": "Termine, regelmäßige Dienstleister und am Eingang abgegebene Pakete an einem Ort.",
+   "parcalar": [
+    "Termine, regelmäßige Dienstleister und am Eingang abgegebene Pakete an einem Ort."
+   ]
+  },
+  {
+   "id": "mihman_t4",
+   "baslik": "Wer fehlt bei der Räumung?",
+   "metin": "Bei einer Räumung öffnet sich die Liste der Besucher im Haus an allen Eingängen.",
+   "parcalar": [
+    "Bei einer Räumung öffnet sich die Liste der Besucher im Haus an allen Eingängen."
+   ]
+  },
+  {
+   "id": "mihman_t5",
+   "baslik": "Ihre Daten bleiben bei Ihnen",
+   "metin": "Kein Internet nötig. Besucherdaten liegen verschlüsselt auf Ihrem eigenen Computer.",
+   "parcalar": [
+    "Kein Internet nötig. Besucherdaten liegen verschlüsselt auf Ihrem eigenen Computer."
+   ]
+  },
+  {
+   "id": "mihman_t6",
+   "baslik": "Netice Mihman",
+   "metin": "Ihr eigener Name, Ihr eigenes Logo und fünfzehn Sprachen. Netice Mihman.",
+   "parcalar": [
+    "Ihr eigener Name, Ihr eigenes Logo und fünfzehn Sprachen. Netice Mihman."
+   ]
+  },
+  {
+   "id": "mihman_e1",
+   "baslik": "Den Bildschirm kennenlernen",
+   "metin": "In diesem Video lernen Sie Netice Mihman von Anfang bis Ende kennen. Die erste Seite zeigt, wie viele Personen im Haus sind und wer seine Zeit überschritten hat. Was Aufmerksamkeit braucht, steht in einer Liste, und die Taste daneben öffnet den Eintrag. Das Feld oben sucht nach Name, Kartennummer oder Kennzeichen.",
+   "parcalar": [
+    "In diesem Video lernen Sie Netice Mihman von Anfang bis Ende kennen. Die erste Seite zeigt, wie viele Personen im Haus sind und wer seine Zeit überschritten hat.",
+    "Was Aufmerksamkeit braucht, steht in einer Liste, und die Taste daneben öffnet den Eintrag.",
+    "Das Feld oben sucht nach Name, Kartennummer oder Kennzeichen."
+   ]
+  },
+  {
+   "id": "mihman_e2",
+   "baslik": "An Ihre Einrichtung anpassen",
+   "metin": "Wählen Sie in den Einstellungen die Art Ihrer Einrichtung. Für Schulen, Krankenhäuser, Fabriken und Wohnanlagen sind Besucherarten und Zeiten schon vorbereitet. Tragen Sie bei Personen und Abteilungen ein, wer besucht wird. Auch eine Excel-Liste lässt sich laden.",
+   "parcalar": [
+    "Wählen Sie in den Einstellungen die Art Ihrer Einrichtung. Für Schulen, Krankenhäuser, Fabriken und Wohnanlagen sind Besucherarten und Zeiten schon vorbereitet.",
+    "Tragen Sie bei Personen und Abteilungen ein, wer besucht wird. Auch eine Excel-Liste lässt sich laden."
+   ]
+  },
+  {
+   "id": "mihman_e3",
+   "baslik": "Karten vorbereiten",
+   "metin": "Die Seite für Karten, Schließfächer und Fahrzeuge zeigt, wer welche Karte, welches Fach und welchen Parkplatz hat. Mit „Karten drucken“ drucken Sie nummerierte Besucherkarten. Sie tragen keinen Namen und werden immer wieder verwendet.",
+   "parcalar": [
+    "Die Seite für Karten, Schließfächer und Fahrzeuge zeigt, wer welche Karte, welches Fach und welchen Parkplatz hat.",
+    "Mit „Karten drucken“ drucken Sie nummerierte Besucherkarten. Sie tragen keinen Namen und werden immer wieder verwendet."
+   ]
+  },
+  {
+   "id": "mihman_e4",
+   "baslik": "Besucher anmelden",
+   "metin": "Wählen Sie bei neuen Besuchern zuerst die Art. Tippen Sie den Namen ein. War die Person schon da, füllen sich die Angaben aus. Sehen Sie sich den Ausweis an und geben Sie ihn zurück. Wählen Sie, wer besucht wird, und holen Sie dessen Zustimmung ein. Beim Speichern nennt das Programm eine Kartennummer. Geben Sie dem Besucher diese Karte.",
+   "parcalar": [
+    "Wählen Sie bei neuen Besuchern zuerst die Art.",
+    "Tippen Sie den Namen ein. War die Person schon da, füllen sich die Angaben aus. Sehen Sie sich den Ausweis an und geben Sie ihn zurück.",
+    "Wählen Sie, wer besucht wird, und holen Sie dessen Zustimmung ein.",
+    "Beim Speichern nennt das Programm eine Kartennummer. Geben Sie dem Besucher diese Karte."
+   ]
+  },
+  {
+   "id": "mihman_e5",
+   "baslik": "Besucher abmelden",
+   "metin": "Geht ein Besucher, scannen Sie die Karte oder tippen die Nummer ein. Hat er etwas abgegeben, sagt das Programm, welches Fach Sie öffnen. Auf der Seite der Anwesenden steht oben, wer als Nächstes gehen muss.",
+   "parcalar": [
+    "Geht ein Besucher, scannen Sie die Karte oder tippen die Nummer ein. Hat er etwas abgegeben, sagt das Programm, welches Fach Sie öffnen.",
+    "Auf der Seite der Anwesenden steht oben, wer als Nächstes gehen muss."
+   ]
+  },
+  {
+   "id": "mihman_e6",
+   "baslik": "Termine und Gruppen",
+   "metin": "Abteilungen tragen Termine im Voraus ein, eine berechtigte Person genehmigt sie. Kommt der Besucher, drücken Sie „Erschienen“, und das Formular öffnet sich ausgefüllt. Für Elterntage oder Ausflüge fügen Sie eine Gruppenliste hinzu und tippen auf die Namen der Ankommenden.",
+   "parcalar": [
+    "Abteilungen tragen Termine im Voraus ein, eine berechtigte Person genehmigt sie. Kommt der Besucher, drücken Sie „Erschienen“, und das Formular öffnet sich ausgefüllt.",
+    "Für Elterntage oder Ausflüge fügen Sie eine Gruppenliste hinzu und tippen auf die Namen der Ankommenden."
+   ]
+  },
+  {
+   "id": "mihman_e7",
+   "baslik": "Dauerkarten für Stammbesucher",
+   "metin": "Für Dienstleister, Fahrer und Kantinenpersonal legen Sie eine befristete Dauerkarte an. Sie scannen jedes Mal ihre Karte, ganz ohne Formular. Ist die Erlaubnis oder ein Nachweis abgelaufen, wird die Karte abgelehnt.",
+   "parcalar": [
+    "Für Dienstleister, Fahrer und Kantinenpersonal legen Sie eine befristete Dauerkarte an. Sie scannen jedes Mal ihre Karte, ganz ohne Formular. Ist die Erlaubnis oder ein Nachweis abgelaufen, wird die Karte abgelehnt."
+   ]
+  },
+  {
+   "id": "mihman_e8",
+   "baslik": "Pakete und Unterlagen",
+   "metin": "Tragen Sie ein Paket ein, das am Eingang abgegeben wurde, und die Abteilung erhält eine Nachricht. Bei der Übergabe geben Sie den Namen des Abholers ein.",
+   "parcalar": [
+    "Tragen Sie ein Paket ein, das am Eingang abgegeben wurde, und die Abteilung erhält eine Nachricht. Bei der Übergabe geben Sie den Namen des Abholers ein."
+   ]
+  },
+  {
+   "id": "mihman_e9",
+   "baslik": "Die Schicht übergeben",
+   "metin": "Prüfen Sie bei der Übergabe die Ausrüstung Stück für Stück und notieren Sie, was der Nächste wissen muss. Drücken Sie „Schicht übergeben“, und die übernehmende Wache gibt ihr eigenes Passwort ein. Das Übergabeprotokoll ist fertig.",
+   "parcalar": [
+    "Prüfen Sie bei der Übergabe die Ausrüstung Stück für Stück und notieren Sie, was der Nächste wissen muss.",
+    "Drücken Sie „Schicht übergeben“, und die übernehmende Wache gibt ihr eigenes Passwort ein. Das Übergabeprotokoll ist fertig."
+   ]
+  },
+  {
+   "id": "mihman_e10",
+   "baslik": "Vorfälle und Sperren",
+   "metin": "Halten Sie Vorfälle fest, jeder bekommt eine Nummer. Ein gespeicherter Vorfall lässt sich nicht ändern, nur ergänzen. Kommt eine gesperrte Person oder ein gesperrtes Fahrzeug, warnt das Programm die Wache. Den Grund sehen nur Berechtigte.",
+   "parcalar": [
+    "Halten Sie Vorfälle fest, jeder bekommt eine Nummer. Ein gespeicherter Vorfall lässt sich nicht ändern, nur ergänzen.",
+    "Kommt eine gesperrte Person oder ein gesperrtes Fahrzeug, warnt das Programm die Wache. Den Grund sehen nur Berechtigte."
+   ]
+  },
+  {
+   "id": "mihman_e11",
+   "baslik": "Räumungsliste",
+   "metin": "Starten Sie eine Räumung, öffnet sich die Liste an allen Eingängen. Haken Sie die Besucher ab, die Sie am Sammelplatz sehen. Halten Sie an vollen Tagen auch eine Kopie auf Papier bereit.",
+   "parcalar": [
+    "Starten Sie eine Räumung, öffnet sich die Liste an allen Eingängen. Haken Sie die Besucher ab, die Sie am Sammelplatz sehen. Halten Sie an vollen Tagen auch eine Kopie auf Papier bereit."
+   ]
+  },
+  {
+   "id": "mihman_e12",
+   "baslik": "Berichte",
+   "metin": "Die Berichtsseite zeigt, an welchen Tagen und zu welchen Stunden viel los ist und wie lange Besuche im Schnitt dauern. Das Besucherbuch können Sie drucken oder in Excel speichern.",
+   "parcalar": [
+    "Die Berichtsseite zeigt, an welchen Tagen und zu welchen Stunden viel los ist und wie lange Besuche im Schnitt dauern. Das Besucherbuch können Sie drucken oder in Excel speichern."
+   ]
+  },
+  {
+   "id": "mihman_e13",
+   "baslik": "Benutzer und Sicherung",
+   "metin": "Legen Sie für jeden Mitarbeiter ein eigenes Konto an. Für Wachen, Leitung und Abteilungen gibt es fertige Rechte. Tragen Sie auf der Sicherungsseite einen zweiten Ordner ein und verschließen Sie den Wiederherstellungscode sicher.",
+   "parcalar": [
+    "Legen Sie für jeden Mitarbeiter ein eigenes Konto an. Für Wachen, Leitung und Abteilungen gibt es fertige Rechte.",
+    "Tragen Sie auf der Sicherungsseite einen zweiten Ordner ein und verschließen Sie den Wiederherstellungscode sicher."
+   ]
+  },
+  {
+   "id": "mihman_e14",
+   "baslik": "Hilfe ist immer da",
+   "metin": "Das Programm arbeitet ohne Internet, und Ihre Daten bleiben auf Ihrem Computer. Wenn Sie nicht weiterwissen, drücken Sie die Taste F1. Dann öffnet sich die Anleitung zur Seite.",
+   "parcalar": [
+    "Das Programm arbeitet ohne Internet, und Ihre Daten bleiben auf Ihrem Computer. Wenn Sie nicht weiterwissen, drücken Sie die Taste F1. Dann öffnet sich die Anleitung zur Seite."
+   ]
+  },
+  {
+   "id": "nizam_t1",
+   "baslik": "Faire Dienste, fertiger Plan",
+   "metin": "Dienstpläne schreiben sollte keine Stunden dauern. Netice Nizam erstellt den ganzen Plan für Sie.",
+   "parcalar": [
+    "Dienstpläne schreiben sollte keine Stunden dauern. Netice Nizam erstellt den ganzen Plan für Sie."
+   ]
+  },
+  {
+   "id": "nizam_t2",
+   "baslik": "Urlaub ist berücksichtigt",
+   "metin": "Es beachtet Urlaub, Wünsche und Ihre Regeln und teilt niemanden ein, der Urlaub hat.",
+   "parcalar": [
+    "Es beachtet Urlaub, Wünsche und Ihre Regeln und teilt niemanden ein, der Urlaub hat."
+   ]
+  },
+  {
+   "id": "nizam_t3",
+   "baslik": "Die Last ist gerecht verteilt",
+   "metin": "Wochenend-, Feiertags- und Nachtdienste werden zwischen allen ausgeglichen.",
+   "parcalar": [
+    "Wochenend-, Feiertags- und Nachtdienste werden zwischen allen ausgeglichen."
+   ]
+  },
+  {
+   "id": "nizam_t4",
+   "baslik": "Ändern ist einfach",
+   "metin": "Ziehen Sie einen Namen auf einen anderen, und die beiden Dienste werden getauscht.",
+   "parcalar": [
+    "Ziehen Sie einen Namen auf einen anderen, und die beiden Dienste werden getauscht."
+   ]
+  },
+  {
+   "id": "nizam_t5",
+   "baslik": "Ihre Daten bleiben bei Ihnen",
+   "metin": "Kein Internet nötig. Personaldaten liegen verschlüsselt auf Ihrem eigenen Computer.",
+   "parcalar": [
+    "Kein Internet nötig. Personaldaten liegen verschlüsselt auf Ihrem eigenen Computer."
+   ]
+  },
+  {
+   "id": "nizam_t6",
+   "baslik": "Netice Nizam",
+   "metin": "Ihr eigener Name, Ihr eigenes Logo und fünfzehn Sprachen. Netice Nizam.",
+   "parcalar": [
+    "Ihr eigener Name, Ihr eigenes Logo und fünfzehn Sprachen. Netice Nizam."
+   ]
+  },
+  {
+   "id": "nizam_e1",
+   "baslik": "Den Bildschirm kennenlernen",
+   "metin": "In diesem Video lernen Sie Netice Nizam von Anfang bis Ende kennen. Die erste Seite zeigt, wer gerade Dienst hat und was auf Sie wartet. Über das Menü links kommen Sie zum Dienstplan, zum Personal und zu den Einstellungen.",
+   "parcalar": [
+    "In diesem Video lernen Sie Netice Nizam von Anfang bis Ende kennen. Die erste Seite zeigt, wer gerade Dienst hat und was auf Sie wartet.",
+    "Über das Menü links kommen Sie zum Dienstplan, zum Personal und zu den Einstellungen."
+   ]
+  },
+  {
+   "id": "nizam_e2",
+   "baslik": "Ihr Dienstmodell wählen",
+   "metin": "Wählen Sie auf der Seite Dienstmodell die Vorlage, die Ihrem Haus am nächsten kommt. Diensthabende, Vierundzwanzig-Stunden-Dienst, drei Schichten und Schulaufsicht sind fertig vorbereitet. Unter Dienstarten passen Sie Zeiten und Personenzahl an.",
+   "parcalar": [
+    "Wählen Sie auf der Seite Dienstmodell die Vorlage, die Ihrem Haus am nächsten kommt. Diensthabende, Vierundzwanzig-Stunden-Dienst, drei Schichten und Schulaufsicht sind fertig vorbereitet.",
+    "Unter Dienstarten passen Sie Zeiten und Personenzahl an."
+   ]
+  },
+  {
+   "id": "nizam_e3",
+   "baslik": "Regeln festlegen",
+   "metin": "Tragen Sie bei den Regeln den kürzesten Abstand zwischen zwei Diensten und weitere Grenzen ein. Feste Regeln bricht das Programm nie, Wünsche erfüllt es, wo es geht. Ruhezeiten geben Sie nach Ihren eigenen Vorschriften ein.",
+   "parcalar": [
+    "Tragen Sie bei den Regeln den kürzesten Abstand zwischen zwei Diensten und weitere Grenzen ein. Feste Regeln bricht das Programm nie, Wünsche erfüllt es, wo es geht. Ruhezeiten geben Sie nach Ihren eigenen Vorschriften ein."
+   ]
+  },
+  {
+   "id": "nizam_e4",
+   "baslik": "Personal hinzufügen",
+   "metin": "Fügen Sie auf der Personalseite mit „Neue Person“ einzelne Personen hinzu oder übernehmen Sie Ihre Excel-Liste. Die Gruppe bestimmt, für welche Dienste jemand infrage kommt. Hier legen Sie auch fest, wer nicht am selben Tag Dienst haben soll.",
+   "parcalar": [
+    "Fügen Sie auf der Personalseite mit „Neue Person“ einzelne Personen hinzu oder übernehmen Sie Ihre Excel-Liste.",
+    "Die Gruppe bestimmt, für welche Dienste jemand infrage kommt. Hier legen Sie auch fest, wer nicht am selben Tag Dienst haben soll."
+   ]
+  },
+  {
+   "id": "nizam_e5",
+   "baslik": "Urlaub und Wünsche eintragen",
+   "metin": "Tragen Sie hier Urlaub und Tage ein, an denen jemand keinen Dienst machen kann: bestimmte Daten, jeden Mittwoch oder jedes Jahr denselben Tag. Ist es verbindlich, gibt es an dem Tag keinen Dienst. Sonst zählt es als Wunsch.",
+   "parcalar": [
+    "Tragen Sie hier Urlaub und Tage ein, an denen jemand keinen Dienst machen kann: bestimmte Daten, jeden Mittwoch oder jedes Jahr denselben Tag.",
+    "Ist es verbindlich, gibt es an dem Tag keinen Dienst. Sonst zählt es als Wunsch."
+   ]
+  },
+  {
+   "id": "nizam_e6",
+   "baslik": "Den Plan schreiben lassen",
+   "metin": "Drücken Sie auf der Dienstplanseite „Neuer Dienstplan“ und wählen Sie die Daten. Drücken Sie dann „Dienste einteilen“. Das Programm sucht die gerechteste Verteilung, die Ihre Regeln einhält.",
+   "parcalar": [
+    "Drücken Sie auf der Dienstplanseite „Neuer Dienstplan“ und wählen Sie die Daten.",
+    "Drücken Sie dann „Dienste einteilen“. Das Programm sucht die gerechteste Verteilung, die Ihre Regeln einhält."
+   ]
+  },
+  {
+   "id": "nizam_e7",
+   "baslik": "Warnungen lesen",
+   "metin": "Die Warnungen zeigen offene Plätze und nennen den Grund. Die Verteilung zeigt, wer über oder unter seinem Anteil liegt. Im nächsten Plan kommen zuerst die dran, die darunter liegen.",
+   "parcalar": [
+    "Die Warnungen zeigen offene Plätze und nennen den Grund.",
+    "Die Verteilung zeigt, wer über oder unter seinem Anteil liegt. Im nächsten Plan kommen zuerst die dran, die darunter liegen."
+   ]
+  },
+  {
+   "id": "nizam_e8",
+   "baslik": "Von Hand ändern",
+   "metin": "Drücken Sie auf einen Namen, und Sie sehen, wer diesen Dienst übernehmen kann, die beste Wahl zuerst. Ziehen Sie einen Namen auf einen anderen, und die Dienste werden getauscht. Ein festgesetzter Dienst bleibt, auch wenn der Plan neu geschrieben wird.",
+   "parcalar": [
+    "Drücken Sie auf einen Namen, und Sie sehen, wer diesen Dienst übernehmen kann, die beste Wahl zuerst.",
+    "Ziehen Sie einen Namen auf einen anderen, und die Dienste werden getauscht. Ein festgesetzter Dienst bleibt, auch wenn der Plan neu geschrieben wird."
+   ]
+  },
+  {
+   "id": "nizam_e9",
+   "baslik": "Veröffentlichen und drucken",
+   "metin": "Ist der Plan fertig, drücken Sie „Veröffentlichen“. Danach braucht jede Änderung einen Grund, und die Betroffenen werden benachrichtigt. Mit „Dokument holen“ drucken Sie die Liste mit Unterschriftszeilen oder speichern sie in Excel.",
+   "parcalar": [
+    "Ist der Plan fertig, drücken Sie „Veröffentlichen“. Danach braucht jede Änderung einen Grund, und die Betroffenen werden benachrichtigt.",
+    "Mit „Dokument holen“ drucken Sie die Liste mit Unterschriftszeilen oder speichern sie in Excel."
+   ]
+  },
+  {
+   "id": "nizam_e10",
+   "baslik": "Meine Dienste und Tausch",
+   "metin": "Haben Mitarbeiter ein eigenes Konto, sehen sie ihre Dienste, melden Urlaub und bitten um einen Tausch. Erst stimmt die andere Person zu, dann genehmigt die Leitung. Danach ändert sich der Plan von selbst.",
+   "parcalar": [
+    "Haben Mitarbeiter ein eigenes Konto, sehen sie ihre Dienste, melden Urlaub und bitten um einen Tausch.",
+    "Erst stimmt die andere Person zu, dann genehmigt die Leitung. Danach ändert sich der Plan von selbst."
+   ]
+  },
+  {
+   "id": "nizam_e11",
+   "baslik": "Statistik",
+   "metin": "Die Statistik zeigt für jeden die Gesamtzahl sowie Feiertags- und Nachtdienste. Fragt jemand, wer wie viele Dienste hatte, steht die Antwort hier.",
+   "parcalar": [
+    "Die Statistik zeigt für jeden die Gesamtzahl sowie Feiertags- und Nachtdienste. Fragt jemand, wer wie viele Dienste hatte, steht die Antwort hier."
+   ]
+  },
+  {
+   "id": "nizam_e12",
+   "baslik": "Die Sicherung schützen",
+   "metin": "Das Programm sichert regelmäßig. Tragen Sie als zweiten Ordner einen USB-Stick oder einen Netzwerkordner ein und verschließen Sie den Wiederherstellungscode sicher.",
+   "parcalar": [
+    "Das Programm sichert regelmäßig. Tragen Sie als zweiten Ordner einen USB-Stick oder einen Netzwerkordner ein und verschließen Sie den Wiederherstellungscode sicher."
+   ]
+  },
+  {
+   "id": "nizam_e13",
+   "baslik": "Hilfe ist immer da",
+   "metin": "Das Programm arbeitet ohne Internet, und Ihre Daten bleiben auf Ihrem Computer. Wenn Sie nicht weiterwissen, drücken Sie die Taste F1. Dann öffnet sich die Anleitung zur Seite.",
+   "parcalar": [
+    "Das Programm arbeitet ohne Internet, und Ihre Daten bleiben auf Ihrem Computer. Wenn Sie nicht weiterwissen, drücken Sie die Taste F1. Dann öffnet sich die Anleitung zur Seite."
+   ]
+  }
+ ]
+}

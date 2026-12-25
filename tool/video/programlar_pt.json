@@ -1,0 +1,684 @@
+{
+ "sahneler": [
+  {
+   "id": "kitabe_t1",
+   "baslik": "Toda a biblioteca em uma tela",
+   "metin": "Administre sua biblioteca em uma única tela. Livros, membros, empréstimos e atrasos ficam à vista.",
+   "parcalar": [
+    "Administre sua biblioteca em uma única tela. Livros, membros, empréstimos e atrasos ficam à vista."
+   ]
+  },
+  {
+   "id": "kitabe_t2",
+   "baslik": "Leia o livro, escolha o membro",
+   "metin": "Escolha o membro, leia o livro e o empréstimo está feito. Não tem leitor de código de barras? A câmera do celular basta.",
+   "parcalar": [
+    "Escolha o membro, leia o livro e o empréstimo está feito. Não tem leitor de código de barras? A câmera do celular basta."
+   ]
+  },
+  {
+   "id": "kitabe_t3",
+   "baslik": "Traga sua lista do Excel",
+   "metin": "Importe seus livros e membros do Excel, sem digitar tudo de novo.",
+   "parcalar": [
+    "Importe seus livros e membros do Excel, sem digitar tudo de novo."
+   ]
+  },
+  {
+   "id": "kitabe_t4",
+   "baslik": "Nenhum atraso passa despercebido",
+   "metin": "Quem está com cada livro e há quantos dias está atrasado, tudo em uma só lista.",
+   "parcalar": [
+    "Quem está com cada livro e há quantos dias está atrasado, tudo em uma só lista."
+   ]
+  },
+  {
+   "id": "kitabe_t5",
+   "baslik": "Seus dados ficam com você",
+   "metin": "O trabalho diário não precisa de internet. Os dados ficam no seu próprio computador.",
+   "parcalar": [
+    "O trabalho diário não precisa de internet. Os dados ficam no seu próprio computador."
+   ]
+  },
+  {
+   "id": "kitabe_t6",
+   "baslik": "Netice Kitabe",
+   "metin": "Seu próprio nome, seu próprio logotipo e quinze idiomas. Netice Kitabe.",
+   "parcalar": [
+    "Seu próprio nome, seu próprio logotipo e quinze idiomas. Netice Kitabe."
+   ]
+  },
+  {
+   "id": "kitabe_e1",
+   "baslik": "Conheça a tela",
+   "metin": "Neste vídeo você vai aprender o Netice Kitabe do começo ao fim. A primeira página mostra quantos livros e membros existem, o que está emprestado e o que está atrasado. O menu à esquerda abre cada seção. A caixa no alto procura livros a partir de qualquer página.",
+   "parcalar": [
+    "Neste vídeo você vai aprender o Netice Kitabe do começo ao fim. A primeira página mostra quantos livros e membros existem, o que está emprestado e o que está atrasado.",
+    "O menu à esquerda abre cada seção.",
+    "A caixa no alto procura livros a partir de qualquer página."
+   ]
+  },
+  {
+   "id": "kitabe_e2",
+   "baslik": "Apresente sua instituição",
+   "metin": "Comece pelas configurações. Informe o nome, o logotipo e a cor da sua instituição. Eles aparecem nas telas e nos documentos impressos. Nas regras de empréstimo, defina quantos livros, dias e renovações cada tipo de membro tem. A data de devolução é calculada por essas regras.",
+   "parcalar": [
+    "Comece pelas configurações. Informe o nome, o logotipo e a cor da sua instituição. Eles aparecem nas telas e nos documentos impressos.",
+    "Nas regras de empréstimo, defina quantos livros, dias e renovações cada tipo de membro tem. A data de devolução é calculada por essas regras."
+   ]
+  },
+  {
+   "id": "kitabe_e3",
+   "baslik": "Importar livros do Excel",
+   "metin": "Se você já tem uma lista, clique em “Importar do Excel” na página de livros. Escolha o arquivo, confira o resultado e confirme. Nada é salvo antes da sua confirmação.",
+   "parcalar": [
+    "Se você já tem uma lista, clique em “Importar do Excel” na página de livros.",
+    "Escolha o arquivo, confira o resultado e confirme. Nada é salvo antes da sua confirmação."
+   ]
+  },
+  {
+   "id": "kitabe_e4",
+   "baslik": "Adicionar um livro",
+   "metin": "Para um único livro, clique em “Novo livro”. Leia o código de barras na contracapa ou digite o ISBN. Com internet, os dados são preenchidos sozinhos. Sem internet, digite o título e salve.",
+   "parcalar": [
+    "Para um único livro, clique em “Novo livro”.",
+    "Leia o código de barras na contracapa ou digite o ISBN. Com internet, os dados são preenchidos sozinhos. Sem internet, digite o título e salve."
+   ]
+  },
+  {
+   "id": "kitabe_e5",
+   "baslik": "Imprimir as etiquetas",
+   "metin": "Na página “Etiquetas de código de barras”, escolha os livros e a sua folha de etiquetas. Imprima e cole nos livros. Assim, cada livro é encontrado com uma simples leitura.",
+   "parcalar": [
+    "Na página “Etiquetas de código de barras”, escolha os livros e a sua folha de etiquetas. Imprima e cole nos livros. Assim, cada livro é encontrado com uma simples leitura."
+   ]
+  },
+  {
+   "id": "kitabe_e6",
+   "baslik": "Adicionar membros",
+   "metin": "Os membros também podem ser importados do Excel ou adicionados um a um. Marque pessoas na lista para trabalhar com todas juntas: imprimir carteirinhas, mudar de turma ou marcá-las como formadas.",
+   "parcalar": [
+    "Os membros também podem ser importados do Excel ou adicionados um a um.",
+    "Marque pessoas na lista para trabalhar com todas juntas: imprimir carteirinhas, mudar de turma ou marcá-las como formadas."
+   ]
+  },
+  {
+   "id": "kitabe_e7",
+   "baslik": "Emprestar um livro",
+   "metin": "Para emprestar, leia a carteirinha do membro ou digite o nome. Você vê os livros que ele já tem e quantos ainda pode levar. Depois leia o livro. O programa coloca a data de devolução.",
+   "parcalar": [
+    "Para emprestar, leia a carteirinha do membro ou digite o nome.",
+    "Você vê os livros que ele já tem e quantos ainda pode levar. Depois leia o livro. O programa coloca a data de devolução."
+   ]
+  },
+  {
+   "id": "kitabe_e8",
+   "baslik": "Receber uma devolução",
+   "metin": "Na devolução, basta ler o livro. Não é preciso escolher o membro. Se alguém estiver esperando por ele, o programa mostra o nome.",
+   "parcalar": [
+    "Na devolução, basta ler o livro. Não é preciso escolher o membro. Se alguém estiver esperando por ele, o programa mostra o nome."
+   ]
+  },
+  {
+   "id": "kitabe_e9",
+   "baslik": "O celular como leitor",
+   "metin": "Não tem leitor de código de barras? Clique em “Ler com o celular”. Abra o código quadrado com o celular e a câmera vira o leitor. O celular e o computador precisam estar na mesma rede.",
+   "parcalar": [
+    "Não tem leitor de código de barras? Clique em “Ler com o celular”.",
+    "Abra o código quadrado com o celular e a câmera vira o leitor. O celular e o computador precisam estar na mesma rede."
+   ]
+  },
+  {
+   "id": "kitabe_e10",
+   "baslik": "Acompanhar os atrasos",
+   "metin": "A página de empréstimos mostra quem está com cada livro. A aba de atrasados mostra quantos dias. Dali você recebe o livro, renova o prazo ou prepara uma carta de aviso.",
+   "parcalar": [
+    "A página de empréstimos mostra quem está com cada livro.",
+    "A aba de atrasados mostra quantos dias. Dali você recebe o livro, renova o prazo ou prepara uma carta de aviso."
+   ]
+  },
+  {
+   "id": "kitabe_e11",
+   "baslik": "Fazer o inventário",
+   "metin": "Para o inventário, clique em “Novo inventário” e leia os livros da estante um a um. O programa separa os que faltam, os que sobram e os que estão fora do lugar. Os empréstimos continuam enquanto isso.",
+   "parcalar": [
+    "Para o inventário, clique em “Novo inventário” e leia os livros da estante um a um. O programa separa os que faltam, os que sobram e os que estão fora do lugar. Os empréstimos continuam enquanto isso."
+   ]
+  },
+  {
+   "id": "kitabe_e12",
+   "baslik": "Relatórios e estatísticas",
+   "metin": "As listas prontas da página de relatórios podem ser impressas ou salvas em Excel. Nas estatísticas, você escolhe o que contar. Dá para ver, por exemplo, o que cada turma lê.",
+   "parcalar": [
+    "As listas prontas da página de relatórios podem ser impressas ou salvas em Excel.",
+    "Nas estatísticas, você escolhe o que contar. Dá para ver, por exemplo, o que cada turma lê."
+   ]
+  },
+  {
+   "id": "kitabe_e13",
+   "baslik": "Proteja sua cópia de segurança",
+   "metin": "Na página de cópias de segurança, escolha uma segunda pasta, como um pen drive. Se o computador quebrar, você recupera os dados a partir dela.",
+   "parcalar": [
+    "Na página de cópias de segurança, escolha uma segunda pasta, como um pen drive. Se o computador quebrar, você recupera os dados a partir dela."
+   ]
+  },
+  {
+   "id": "kitabe_e14",
+   "baslik": "Ajuda sempre por perto",
+   "metin": "O trabalho diário não precisa de internet, e os dados ficam no seu próprio computador. Se tiver dúvida, clique no ponto de interrogação no alto e a ajuda da página se abre.",
+   "parcalar": [
+    "O trabalho diário não precisa de internet, e os dados ficam no seu próprio computador. Se tiver dúvida, clique no ponto de interrogação no alto e a ajuda da página se abre."
+   ]
+  },
+  {
+   "id": "kunye_t1",
+   "baslik": "Todo o histórico do aluno",
+   "metin": "Da matrícula à formatura, tudo sobre o aluno em uma única ficha.",
+   "parcalar": [
+    "Da matrícula à formatura, tudo sobre o aluno em uma única ficha."
+   ]
+  },
+  {
+   "id": "kunye_t2",
+   "baslik": "Notas, chamada e licenças",
+   "metin": "Lance as notas e a chamada, e o programa calcula as médias e as faltas.",
+   "parcalar": [
+    "Lance as notas e a chamada, e o programa calcula as médias e as faltas."
+   ]
+  },
+  {
+   "id": "kunye_t3",
+   "baslik": "Horários e plantões",
+   "metin": "Prepare os horários semanais e as escalas de plantão sem conflitos.",
+   "parcalar": [
+    "Prepare os horários semanais e as escalas de plantão sem conflitos."
+   ]
+  },
+  {
+   "id": "kunye_t4",
+   "baslik": "Crachás e documentos",
+   "metin": "Imprima crachás, documentos e relatórios com o nome da sua instituição.",
+   "parcalar": [
+    "Imprima crachás, documentos e relatórios com o nome da sua instituição."
+   ]
+  },
+  {
+   "id": "kunye_t5",
+   "baslik": "Seus dados ficam com você",
+   "metin": "O trabalho diário não precisa de internet. Os dados pessoais ficam criptografados no seu próprio computador.",
+   "parcalar": [
+    "O trabalho diário não precisa de internet. Os dados pessoais ficam criptografados no seu próprio computador."
+   ]
+  },
+  {
+   "id": "kunye_t6",
+   "baslik": "Netice Künye",
+   "metin": "Seu próprio nome, seu próprio logotipo e quinze idiomas. Netice Künye.",
+   "parcalar": [
+    "Seu próprio nome, seu próprio logotipo e quinze idiomas. Netice Künye."
+   ]
+  },
+  {
+   "id": "kunye_e1",
+   "baslik": "Conheça a tela",
+   "metin": "Neste vídeo você vai aprender o Netice Künye do começo ao fim. A primeira página mostra o número de alunos, quem está de licença hoje e o que vem pela frente. O menu à esquerda abre cada seção. Digite um nome ou número de aluno na caixa do alto para chegar à ficha na hora.",
+   "parcalar": [
+    "Neste vídeo você vai aprender o Netice Künye do começo ao fim. A primeira página mostra o número de alunos, quem está de licença hoje e o que vem pela frente.",
+    "O menu à esquerda abre cada seção.",
+    "Digite um nome ou número de aluno na caixa do alto para chegar à ficha na hora."
+   ]
+  },
+  {
+   "id": "kunye_e2",
+   "baslik": "Adapte à sua instituição",
+   "metin": "Abra primeiro as configurações. Informe o nome, o logotipo e o tipo da sua instituição. O tipo define quais seções ficam ativas. Na página do sistema de notas, escolha um dos modelos prontos e compare com o seu regulamento.",
+   "parcalar": [
+    "Abra primeiro as configurações. Informe o nome, o logotipo e o tipo da sua instituição. O tipo define quais seções ficam ativas.",
+    "Na página do sistema de notas, escolha um dos modelos prontos e compare com o seu regulamento."
+   ]
+  },
+  {
+   "id": "kunye_e3",
+   "baslik": "Importar sua lista do Excel",
+   "metin": "Não é preciso digitar os alunos de novo. Clique em “Importar do Excel”. Escolha o arquivo. Antes de salvar, o programa mostra quantos registros serão incluídos e quais linhas têm erros. Se estiver certo, salve.",
+   "parcalar": [
+    "Não é preciso digitar os alunos de novo. Clique em “Importar do Excel”.",
+    "Escolha o arquivo. Antes de salvar, o programa mostra quantos registros serão incluídos e quais linhas têm erros. Se estiver certo, salve."
+   ]
+  },
+  {
+   "id": "kunye_e4",
+   "baslik": "A ficha do aluno",
+   "metin": "Cada aluno tem uma única ficha. Notas, licenças, prêmios, documentos e entrevistas ficam aqui. Escolha uma seção na lista à esquerda. O programa calcula dados como idade, média e tempo de formação.",
+   "parcalar": [
+    "Cada aluno tem uma única ficha. Notas, licenças, prêmios, documentos e entrevistas ficam aqui.",
+    "Escolha uma seção na lista à esquerda. O programa calcula dados como idade, média e tempo de formação."
+   ]
+  },
+  {
+   "id": "kunye_e5",
+   "baslik": "Trabalhar com vários alunos",
+   "metin": "Marque alunos na lista e os botões de grupo aparecem. Você pode incluir um registro para todos, mudar a turma ou imprimir documentos e listas.",
+   "parcalar": [
+    "Marque alunos na lista e os botões de grupo aparecem. Você pode incluir um registro para todos, mudar a turma ou imprimir documentos e listas."
+   ]
+  },
+  {
+   "id": "kunye_e6",
+   "baslik": "Busca detalhada",
+   "metin": "A busca detalhada combina várias condições. Encontre, por exemplo, alunos com o mesmo idioma e o mesmo esporte. Salve as buscas que você usa com frequência.",
+   "parcalar": [
+    "A busca detalhada combina várias condições. Encontre, por exemplo, alunos com o mesmo idioma e o mesmo esporte. Salve as buscas que você usa com frequência."
+   ]
+  },
+  {
+   "id": "kunye_e7",
+   "baslik": "Fazer a chamada",
+   "metin": "Na chamada, escolha a turma e marque só quem faltou. Alunos com licença ou atestado já lançado aparecem sozinhos.",
+   "parcalar": [
+    "Na chamada, escolha a turma e marque só quem faltou. Alunos com licença ou atestado já lançado aparecem sozinhos."
+   ]
+  },
+  {
+   "id": "kunye_e8",
+   "baslik": "Lançar notas",
+   "metin": "Na página de notas, escolha a disciplina, a turma e o semestre e digite as notas. A tecla Enter passa para a linha seguinte. Ao salvar, a nota final e a média são calculadas sozinhas. Digite zero para quem faltou à prova. Um campo vazio conta como nota ainda não lançada.",
+   "parcalar": [
+    "Na página de notas, escolha a disciplina, a turma e o semestre e digite as notas. A tecla Enter passa para a linha seguinte.",
+    "Ao salvar, a nota final e a média são calculadas sozinhas. Digite zero para quem faltou à prova. Um campo vazio conta como nota ainda não lançada."
+   ]
+  },
+  {
+   "id": "kunye_e9",
+   "baslik": "Montar o horário",
+   "metin": "No plano de formação, informe as disciplinas, os professores e as salas. O programa prepara o horário semanal sem conflitos. Você pode arrastar uma aula para outra hora. Quando o horário estiver pronto, publique.",
+   "parcalar": [
+    "No plano de formação, informe as disciplinas, os professores e as salas. O programa prepara o horário semanal sem conflitos.",
+    "Você pode arrastar uma aula para outra hora. Quando o horário estiver pronto, publique."
+   ]
+  },
+  {
+   "id": "kunye_e10",
+   "baslik": "Plantões e alojamento",
+   "metin": "Os plantões são divididos por igual, e ninguém de licença recebe plantão. A página do alojamento mostra as camas ocupadas e livres. Clique em uma cama livre e escolha o aluno.",
+   "parcalar": [
+    "Os plantões são divididos por igual, e ninguém de licença recebe plantão.",
+    "A página do alojamento mostra as camas ocupadas e livres. Clique em uma cama livre e escolha o aluno."
+   ]
+  },
+  {
+   "id": "kunye_e11",
+   "baslik": "Alerta antecipado",
+   "metin": "O alerta antecipado lista os alunos com faltas crescentes ou reprovados em várias disciplinas, com o motivo. Você define os limites. A lista só aponta. A decisão é sua.",
+   "parcalar": [
+    "O alerta antecipado lista os alunos com faltas crescentes ou reprovados em várias disciplinas, com o motivo. Você define os limites. A lista só aponta. A decisão é sua."
+   ]
+  },
+  {
+   "id": "kunye_e12",
+   "baslik": "Crachás",
+   "metin": "Na página de crachás, escolha um modelo e os alunos. O programa preenche os crachás com os dados e as fotos da ficha. Confira a prévia e imprima.",
+   "parcalar": [
+    "Na página de crachás, escolha um modelo e os alunos. O programa preenche os crachás com os dados e as fotos da ficha. Confira a prévia e imprima."
+   ]
+  },
+  {
+   "id": "kunye_e13",
+   "baslik": "Relatórios",
+   "metin": "A página de relatórios tem listas prontas, como quadros de notas, totais de faltas e classificações. Todas podem ser salvas em Excel, Word ou PDF.",
+   "parcalar": [
+    "A página de relatórios tem listas prontas, como quadros de notas, totais de faltas e classificações. Todas podem ser salvas em Excel, Word ou PDF."
+   ]
+  },
+  {
+   "id": "kunye_e14",
+   "baslik": "Usuários e cópia de segurança",
+   "metin": "Abra uma conta para cada funcionário e libere só as seções necessárias. Na página de cópias de segurança, escolha uma segunda pasta. Guarde o código de recuperação trancado, separado das cópias.",
+   "parcalar": [
+    "Abra uma conta para cada funcionário e libere só as seções necessárias.",
+    "Na página de cópias de segurança, escolha uma segunda pasta. Guarde o código de recuperação trancado, separado das cópias."
+   ]
+  },
+  {
+   "id": "kunye_e15",
+   "baslik": "Ajuda sempre por perto",
+   "metin": "O trabalho diário não precisa de internet, e os dados ficam no seu próprio computador. Se tiver dúvida, pressione a tecla F1 e o guia da página se abre.",
+   "parcalar": [
+    "O trabalho diário não precisa de internet, e os dados ficam no seu próprio computador. Se tiver dúvida, pressione a tecla F1 e o guia da página se abre."
+   ]
+  },
+  {
+   "id": "mihman_t1",
+   "baslik": "Ordem na portaria",
+   "metin": "Quem veio, quem foi visitar, e ainda está lá dentro? O Netice Mihman mostra tudo em uma tela.",
+   "parcalar": [
+    "Quem veio, quem foi visitar, e ainda está lá dentro? O Netice Mihman mostra tudo em uma tela."
+   ]
+  },
+  {
+   "id": "mihman_t2",
+   "baslik": "Registro em um minuto",
+   "metin": "Registre o visitante e entregue um cartão numerado. Quem já veio antes tem os dados prontos.",
+   "parcalar": [
+    "Registre o visitante e entregue um cartão numerado. Quem já veio antes tem os dados prontos."
+   ]
+  },
+  {
+   "id": "mihman_t3",
+   "baslik": "Agendamentos, passes e pacotes",
+   "metin": "Agendamentos, prestadores frequentes e pacotes deixados na portaria, tudo no mesmo lugar.",
+   "parcalar": [
+    "Agendamentos, prestadores frequentes e pacotes deixados na portaria, tudo no mesmo lugar."
+   ]
+  },
+  {
+   "id": "mihman_t4",
+   "baslik": "Quem falta na evacuação?",
+   "metin": "Em uma evacuação, a lista de visitantes que estão dentro se abre em todas as portarias.",
+   "parcalar": [
+    "Em uma evacuação, a lista de visitantes que estão dentro se abre em todas as portarias."
+   ]
+  },
+  {
+   "id": "mihman_t5",
+   "baslik": "Seus dados ficam com você",
+   "metin": "Não precisa de internet. Os dados dos visitantes ficam criptografados no seu próprio computador.",
+   "parcalar": [
+    "Não precisa de internet. Os dados dos visitantes ficam criptografados no seu próprio computador."
+   ]
+  },
+  {
+   "id": "mihman_t6",
+   "baslik": "Netice Mihman",
+   "metin": "Seu próprio nome, seu próprio logotipo e quinze idiomas. Netice Mihman.",
+   "parcalar": [
+    "Seu próprio nome, seu próprio logotipo e quinze idiomas. Netice Mihman."
+   ]
+  },
+  {
+   "id": "mihman_e1",
+   "baslik": "Conheça a tela",
+   "metin": "Neste vídeo você vai aprender o Netice Mihman do começo ao fim. A primeira página mostra quantas pessoas estão dentro e quem passou do tempo. O que pede atenção aparece em uma lista, e o botão ao lado abre o registro. A caixa no alto procura por nome, número do cartão ou placa.",
+   "parcalar": [
+    "Neste vídeo você vai aprender o Netice Mihman do começo ao fim. A primeira página mostra quantas pessoas estão dentro e quem passou do tempo.",
+    "O que pede atenção aparece em uma lista, e o botão ao lado abre o registro.",
+    "A caixa no alto procura por nome, número do cartão ou placa."
+   ]
+  },
+  {
+   "id": "mihman_e2",
+   "baslik": "Adapte à sua instituição",
+   "metin": "Nas configurações, escolha o tipo da sua instituição. Para escolas, hospitais, fábricas ou condomínios, os tipos de visitante e os tempos já vêm prontos. Na página de pessoas e setores, inclua quem recebe visitas. Você também pode carregar uma lista do Excel.",
+   "parcalar": [
+    "Nas configurações, escolha o tipo da sua instituição. Para escolas, hospitais, fábricas ou condomínios, os tipos de visitante e os tempos já vêm prontos.",
+    "Na página de pessoas e setores, inclua quem recebe visitas. Você também pode carregar uma lista do Excel."
+   ]
+  },
+  {
+   "id": "mihman_e3",
+   "baslik": "Preparar os cartões",
+   "metin": "A página de cartões, armários e veículos mostra quem está com cada cartão, armário e vaga. Imprima os cartões numerados com o botão “Imprimir os cartões”. Eles não levam nome e são usados muitas vezes.",
+   "parcalar": [
+    "A página de cartões, armários e veículos mostra quem está com cada cartão, armário e vaga.",
+    "Imprima os cartões numerados com o botão “Imprimir os cartões”. Eles não levam nome e são usados muitas vezes."
+   ]
+  },
+  {
+   "id": "mihman_e4",
+   "baslik": "Registrar um visitante",
+   "metin": "Para um novo visitante, escolha primeiro o tipo. Digite o nome. Se ele já veio antes, os dados são preenchidos. Olhe o documento e devolva. Escolha quem ele vai visitar e peça a aprovação dessa pessoa. Ao salvar, o programa informa o número do cartão. Entregue esse cartão ao visitante.",
+   "parcalar": [
+    "Para um novo visitante, escolha primeiro o tipo.",
+    "Digite o nome. Se ele já veio antes, os dados são preenchidos. Olhe o documento e devolva.",
+    "Escolha quem ele vai visitar e peça a aprovação dessa pessoa.",
+    "Ao salvar, o programa informa o número do cartão. Entregue esse cartão ao visitante."
+   ]
+  },
+  {
+   "id": "mihman_e5",
+   "baslik": "Registrar a saída",
+   "metin": "Quando o visitante sair, leia o cartão ou digite o número. Se ele deixou algo guardado, o programa diz qual armário abrir. Na página de quem está dentro, quem deve sair primeiro fica no topo.",
+   "parcalar": [
+    "Quando o visitante sair, leia o cartão ou digite o número. Se ele deixou algo guardado, o programa diz qual armário abrir.",
+    "Na página de quem está dentro, quem deve sair primeiro fica no topo."
+   ]
+  },
+  {
+   "id": "mihman_e6",
+   "baslik": "Agendamentos e grupos",
+   "metin": "Os setores fazem os agendamentos com antecedência e um responsável aprova. Quando o visitante chegar, clique em “Chegou” e o formulário se abre já preenchido. Para um dia dos pais ou uma excursão, inclua uma lista de grupo e toque no nome de cada pessoa que chegar.",
+   "parcalar": [
+    "Os setores fazem os agendamentos com antecedência e um responsável aprova. Quando o visitante chegar, clique em “Chegou” e o formulário se abre já preenchido.",
+    "Para um dia dos pais ou uma excursão, inclua uma lista de grupo e toque no nome de cada pessoa que chegar."
+   ]
+  },
+  {
+   "id": "mihman_e7",
+   "baslik": "Passes para quem vem sempre",
+   "metin": "Abra um passe com prazo para quem vem com frequência, como prestadores, motoristas e equipe da cantina. Eles leem o cartão a cada visita, sem formulário. Se o passe ou um documento venceu, o cartão é recusado.",
+   "parcalar": [
+    "Abra um passe com prazo para quem vem com frequência, como prestadores, motoristas e equipe da cantina. Eles leem o cartão a cada visita, sem formulário. Se o passe ou um documento venceu, o cartão é recusado."
+   ]
+  },
+  {
+   "id": "mihman_e8",
+   "baslik": "Pacotes e documentos",
+   "metin": "Registre o pacote deixado na portaria e o setor é avisado. Na entrega, digite o nome de quem retirou.",
+   "parcalar": [
+    "Registre o pacote deixado na portaria e o setor é avisado. Na entrega, digite o nome de quem retirou."
+   ]
+  },
+  {
+   "id": "mihman_e9",
+   "baslik": "Entregar o turno",
+   "metin": "Na troca de turno, confira os equipamentos um a um e anote o que o próximo precisa saber. Clique em “Entregar o turno” e o vigia que assume digita a própria senha. O termo de entrega fica pronto.",
+   "parcalar": [
+    "Na troca de turno, confira os equipamentos um a um e anote o que o próximo precisa saber.",
+    "Clique em “Entregar o turno” e o vigia que assume digita a própria senha. O termo de entrega fica pronto."
+   ]
+  },
+  {
+   "id": "mihman_e10",
+   "baslik": "Ocorrências e restrições",
+   "metin": "Registre as ocorrências, cada uma com seu número. Uma ocorrência salva não pode ser alterada, só recebe notas. Se chegar uma pessoa ou um veículo com restrição, o programa avisa o vigia. Só pessoas autorizadas veem o motivo.",
+   "parcalar": [
+    "Registre as ocorrências, cada uma com seu número. Uma ocorrência salva não pode ser alterada, só recebe notas.",
+    "Se chegar uma pessoa ou um veículo com restrição, o programa avisa o vigia. Só pessoas autorizadas veem o motivo."
+   ]
+  },
+  {
+   "id": "mihman_e11",
+   "baslik": "Lista de evacuação",
+   "metin": "Ao iniciar uma evacuação, a lista se abre em todas as portarias. Marque os visitantes que você vê no ponto de encontro. Em dias cheios, tenha também uma cópia em papel.",
+   "parcalar": [
+    "Ao iniciar uma evacuação, a lista se abre em todas as portarias. Marque os visitantes que você vê no ponto de encontro. Em dias cheios, tenha também uma cópia em papel."
+   ]
+  },
+  {
+   "id": "mihman_e12",
+   "baslik": "Relatórios",
+   "metin": "A página de relatórios mostra os dias e horários mais cheios e a duração média das visitas. O livro de visitantes pode ser impresso ou salvo em Excel.",
+   "parcalar": [
+    "A página de relatórios mostra os dias e horários mais cheios e a duração média das visitas. O livro de visitantes pode ser impresso ou salvo em Excel."
+   ]
+  },
+  {
+   "id": "mihman_e13",
+   "baslik": "Usuários e cópia de segurança",
+   "metin": "Abra uma conta para cada funcionário. Há permissões prontas para vigias, supervisores e setores. Na página de cópias de segurança, informe uma segunda pasta e guarde o código de recuperação trancado.",
+   "parcalar": [
+    "Abra uma conta para cada funcionário. Há permissões prontas para vigias, supervisores e setores.",
+    "Na página de cópias de segurança, informe uma segunda pasta e guarde o código de recuperação trancado."
+   ]
+  },
+  {
+   "id": "mihman_e14",
+   "baslik": "Ajuda sempre por perto",
+   "metin": "O programa funciona sem internet, e os dados ficam no seu próprio computador. Se tiver dúvida, pressione a tecla F1 e o guia da página se abre.",
+   "parcalar": [
+    "O programa funciona sem internet, e os dados ficam no seu próprio computador. Se tiver dúvida, pressione a tecla F1 e o guia da página se abre."
+   ]
+  },
+  {
+   "id": "nizam_t1",
+   "baslik": "Plantões justos, escala pronta",
+   "metin": "Montar plantões não deveria levar horas. O Netice Nizam prepara a escala inteira para você.",
+   "parcalar": [
+    "Montar plantões não deveria levar horas. O Netice Nizam prepara a escala inteira para você."
+   ]
+  },
+  {
+   "id": "nizam_t2",
+   "baslik": "As licenças entram na conta",
+   "metin": "Ele respeita licenças, pedidos e as suas regras, e nunca escala quem está de licença.",
+   "parcalar": [
+    "Ele respeita licenças, pedidos e as suas regras, e nunca escala quem está de licença."
+   ]
+  },
+  {
+   "id": "nizam_t3",
+   "baslik": "A carga é bem dividida",
+   "metin": "Ele equilibra entre as pessoas os plantões de fim de semana, feriado e noite.",
+   "parcalar": [
+    "Ele equilibra entre as pessoas os plantões de fim de semana, feriado e noite."
+   ]
+  },
+  {
+   "id": "nizam_t4",
+   "baslik": "Mudar é fácil",
+   "metin": "Arraste um nome sobre outro e os dois plantões trocam de lugar.",
+   "parcalar": [
+    "Arraste um nome sobre outro e os dois plantões trocam de lugar."
+   ]
+  },
+  {
+   "id": "nizam_t5",
+   "baslik": "Seus dados ficam com você",
+   "metin": "Não precisa de internet. Os dados da equipe ficam criptografados no seu próprio computador.",
+   "parcalar": [
+    "Não precisa de internet. Os dados da equipe ficam criptografados no seu próprio computador."
+   ]
+  },
+  {
+   "id": "nizam_t6",
+   "baslik": "Netice Nizam",
+   "metin": "Seu próprio nome, seu próprio logotipo e quinze idiomas. Netice Nizam.",
+   "parcalar": [
+    "Seu próprio nome, seu próprio logotipo e quinze idiomas. Netice Nizam."
+   ]
+  },
+  {
+   "id": "nizam_e1",
+   "baslik": "Conheça a tela",
+   "metin": "Neste vídeo você vai aprender o Netice Nizam do começo ao fim. A primeira página mostra quem está de plantão agora e o que espera por você. O menu à esquerda leva à escala, à equipe e às configurações.",
+   "parcalar": [
+    "Neste vídeo você vai aprender o Netice Nizam do começo ao fim. A primeira página mostra quem está de plantão agora e o que espera por você.",
+    "O menu à esquerda leva à escala, à equipe e às configurações."
+   ]
+  },
+  {
+   "id": "nizam_e2",
+   "baslik": "Escolha seu modelo de plantão",
+   "metin": "Na página do modelo de plantão, escolha o plano pronto mais parecido com o seu. Oficiais de plantão, vinte e quatro horas, três turnos e plantão escolar já vêm prontos. Nos tipos de plantão, ajuste os horários e o número de pessoas.",
+   "parcalar": [
+    "Na página do modelo de plantão, escolha o plano pronto mais parecido com o seu. Oficiais de plantão, vinte e quatro horas, três turnos e plantão escolar já vêm prontos.",
+    "Nos tipos de plantão, ajuste os horários e o número de pessoas."
+   ]
+  },
+  {
+   "id": "nizam_e3",
+   "baslik": "Definir as regras",
+   "metin": "Na aba de regras, informe o menor intervalo entre dois plantões e os outros limites. O programa nunca quebra uma regra firme e segue as preferências sempre que possível. Informe os descansos conforme a sua legislação.",
+   "parcalar": [
+    "Na aba de regras, informe o menor intervalo entre dois plantões e os outros limites. O programa nunca quebra uma regra firme e segue as preferências sempre que possível. Informe os descansos conforme a sua legislação."
+   ]
+  },
+  {
+   "id": "nizam_e4",
+   "baslik": "Adicionar a equipe",
+   "metin": "Na página da equipe, inclua pessoas uma a uma com “Nova pessoa” ou importe sua lista do Excel. O grupo da pessoa define quais plantões ela pode fazer. É aqui também que você escolhe quem não deve ficar de plantão no mesmo dia.",
+   "parcalar": [
+    "Na página da equipe, inclua pessoas uma a uma com “Nova pessoa” ou importe sua lista do Excel.",
+    "O grupo da pessoa define quais plantões ela pode fazer. É aqui também que você escolhe quem não deve ficar de plantão no mesmo dia."
+   ]
+  },
+  {
+   "id": "nizam_e5",
+   "baslik": "Licenças e pedidos",
+   "metin": "Informe aqui as licenças e os dias em que alguém não pode fazer plantão. Podem ser datas certas, toda quarta-feira ou o mesmo dia todo ano. Se for firme, não há plantão naquele dia. Se não for, conta como pedido.",
+   "parcalar": [
+    "Informe aqui as licenças e os dias em que alguém não pode fazer plantão. Podem ser datas certas, toda quarta-feira ou o mesmo dia todo ano.",
+    "Se for firme, não há plantão naquele dia. Se não for, conta como pedido."
+   ]
+  },
+  {
+   "id": "nizam_e6",
+   "baslik": "Deixe o programa montar a escala",
+   "metin": "Na página da escala, clique em “Nova escala” e escolha as datas. Depois clique em “Distribuir os plantões”. O programa procura a divisão mais justa dentro das suas regras.",
+   "parcalar": [
+    "Na página da escala, clique em “Nova escala” e escolha as datas.",
+    "Depois clique em “Distribuir os plantões”. O programa procura a divisão mais justa dentro das suas regras."
+   ]
+  },
+  {
+   "id": "nizam_e7",
+   "baslik": "Ler os avisos",
+   "metin": "Os avisos mostram as vagas em aberto e explicam o motivo. A tabela de distribuição mostra quem está acima ou abaixo da sua parte. Na próxima escala, quem está abaixo vem primeiro.",
+   "parcalar": [
+    "Os avisos mostram as vagas em aberto e explicam o motivo.",
+    "A tabela de distribuição mostra quem está acima ou abaixo da sua parte. Na próxima escala, quem está abaixo vem primeiro."
+   ]
+  },
+  {
+   "id": "nizam_e8",
+   "baslik": "Mudar à mão",
+   "metin": "Clique em um nome para ver quem mais pode fazer aquele plantão, começando pelo mais indicado. Arraste um nome sobre outro e os dois plantões trocam de lugar. Um plantão fixado não muda, mesmo que a escala seja refeita.",
+   "parcalar": [
+    "Clique em um nome para ver quem mais pode fazer aquele plantão, começando pelo mais indicado.",
+    "Arraste um nome sobre outro e os dois plantões trocam de lugar. Um plantão fixado não muda, mesmo que a escala seja refeita."
+   ]
+  },
+  {
+   "id": "nizam_e9",
+   "baslik": "Publicar e imprimir",
+   "metin": "Quando a escala estiver pronta, clique em “Publicar”. Depois disso, toda mudança pede um motivo e as pessoas envolvidas são avisadas. Com “Obter documento”, imprima a lista com as linhas de assinatura ou salve em Excel.",
+   "parcalar": [
+    "Quando a escala estiver pronta, clique em “Publicar”. Depois disso, toda mudança pede um motivo e as pessoas envolvidas são avisadas.",
+    "Com “Obter documento”, imprima a lista com as linhas de assinatura ou salve em Excel."
+   ]
+  },
+  {
+   "id": "nizam_e10",
+   "baslik": "Meus plantões e trocas",
+   "metin": "Se você abrir contas para a equipe, cada um vê os seus plantões, informa licenças e pede trocas. Primeiro a outra pessoa aceita, depois um responsável aprova. A escala então muda sozinha.",
+   "parcalar": [
+    "Se você abrir contas para a equipe, cada um vê os seus plantões, informa licenças e pede trocas.",
+    "Primeiro a outra pessoa aceita, depois um responsável aprova. A escala então muda sozinha."
+   ]
+  },
+  {
+   "id": "nizam_e11",
+   "baslik": "Estatísticas",
+   "metin": "A página de estatísticas mostra o total de cada um e os plantões de feriado e de noite. Se alguém perguntar quem fez quantos, a resposta está aqui.",
+   "parcalar": [
+    "A página de estatísticas mostra o total de cada um e os plantões de feriado e de noite. Se alguém perguntar quem fez quantos, a resposta está aqui."
+   ]
+  },
+  {
+   "id": "nizam_e12",
+   "baslik": "Proteja sua cópia de segurança",
+   "metin": "O programa faz cópias de segurança com regularidade. Informe como segunda pasta um pen drive ou uma pasta de rede, e guarde o código de recuperação trancado.",
+   "parcalar": [
+    "O programa faz cópias de segurança com regularidade. Informe como segunda pasta um pen drive ou uma pasta de rede, e guarde o código de recuperação trancado."
+   ]
+  },
+  {
+   "id": "nizam_e13",
+   "baslik": "Ajuda sempre por perto",
+   "metin": "O programa funciona sem internet, e os dados ficam no seu próprio computador. Se tiver dúvida, pressione a tecla F1 e o guia da página se abre.",
+   "parcalar": [
+    "O programa funciona sem internet, e os dados ficam no seu próprio computador. Se tiver dúvida, pressione a tecla F1 e o guia da página se abre."
+   ]
+  }
+ ]
+}

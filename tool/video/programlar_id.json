@@ -1,0 +1,684 @@
+{
+ "sahneler": [
+  {
+   "id": "kitabe_t1",
+   "baslik": "Seluruh perpustakaan di satu layar",
+   "metin": "Kelola perpustakaan Anda dari satu layar. Buku, anggota, pinjaman, dan keterlambatan langsung terlihat.",
+   "parcalar": [
+    "Kelola perpustakaan Anda dari satu layar. Buku, anggota, pinjaman, dan keterlambatan langsung terlihat."
+   ]
+  },
+  {
+   "id": "kitabe_t2",
+   "baslik": "Pindai buku, pilih anggota",
+   "metin": "Pilih anggota, pindai buku, dan pinjaman selesai. Tidak punya pemindai? Kamera ponsel sudah cukup.",
+   "parcalar": [
+    "Pilih anggota, pindai buku, dan pinjaman selesai. Tidak punya pemindai? Kamera ponsel sudah cukup."
+   ]
+  },
+  {
+   "id": "kitabe_t3",
+   "baslik": "Ambil daftar dari Excel",
+   "metin": "Impor daftar buku dan anggota dari Excel, tanpa mengetik ulang.",
+   "parcalar": [
+    "Impor daftar buku dan anggota dari Excel, tanpa mengetik ulang."
+   ]
+  },
+  {
+   "id": "kitabe_t4",
+   "baslik": "Tak ada buku terlambat yang terlewat",
+   "metin": "Siapa memegang buku apa dan sudah terlambat berapa hari, semuanya dalam satu daftar.",
+   "parcalar": [
+    "Siapa memegang buku apa dan sudah terlambat berapa hari, semuanya dalam satu daftar."
+   ]
+  },
+  {
+   "id": "kitabe_t5",
+   "baslik": "Data tetap di tangan Anda",
+   "metin": "Pekerjaan harian tidak perlu internet. Data tersimpan di komputer Anda sendiri.",
+   "parcalar": [
+    "Pekerjaan harian tidak perlu internet. Data tersimpan di komputer Anda sendiri."
+   ]
+  },
+  {
+   "id": "kitabe_t6",
+   "baslik": "Netice Kitabe",
+   "metin": "Nama Anda sendiri, logo Anda sendiri, dan lima belas bahasa. Netice Kitabe.",
+   "parcalar": [
+    "Nama Anda sendiri, logo Anda sendiri, dan lima belas bahasa. Netice Kitabe."
+   ]
+  },
+  {
+   "id": "kitabe_e1",
+   "baslik": "Mengenal layar",
+   "metin": "Dalam video ini Anda akan mempelajari Netice Kitabe dari awal sampai akhir. Halaman pertama menampilkan jumlah buku dan anggota, buku yang dipinjam, dan yang terlambat. Menu di sebelah kiri membuka setiap bagian. Kotak di atas mencari buku dari halaman mana pun.",
+   "parcalar": [
+    "Dalam video ini Anda akan mempelajari Netice Kitabe dari awal sampai akhir. Halaman pertama menampilkan jumlah buku dan anggota, buku yang dipinjam, dan yang terlambat.",
+    "Menu di sebelah kiri membuka setiap bagian.",
+    "Kotak di atas mencari buku dari halaman mana pun."
+   ]
+  },
+  {
+   "id": "kitabe_e2",
+   "baslik": "Kenalkan lembaga Anda",
+   "metin": "Mulailah dari pengaturan. Isi nama, logo, dan warna lembaga Anda. Semuanya tampil di layar dan di dokumen cetak. Di aturan peminjaman, tentukan berapa buku, berapa hari, dan berapa kali perpanjangan untuk setiap jenis anggota. Tanggal kembali dihitung dari aturan ini.",
+   "parcalar": [
+    "Mulailah dari pengaturan. Isi nama, logo, dan warna lembaga Anda. Semuanya tampil di layar dan di dokumen cetak.",
+    "Di aturan peminjaman, tentukan berapa buku, berapa hari, dan berapa kali perpanjangan untuk setiap jenis anggota. Tanggal kembali dihitung dari aturan ini."
+   ]
+  },
+  {
+   "id": "kitabe_e3",
+   "baslik": "Impor buku dari Excel",
+   "metin": "Jika sudah punya daftar, tekan “Impor dari Excel” di halaman buku. Pilih berkas, periksa hasilnya, lalu setujui. Tidak ada yang disimpan sebelum Anda menyetujuinya.",
+   "parcalar": [
+    "Jika sudah punya daftar, tekan “Impor dari Excel” di halaman buku.",
+    "Pilih berkas, periksa hasilnya, lalu setujui. Tidak ada yang disimpan sebelum Anda menyetujuinya."
+   ]
+  },
+  {
+   "id": "kitabe_e4",
+   "baslik": "Menambah satu buku",
+   "metin": "Untuk satu buku, tekan “Buku baru”. Pindai kode batang di sampul belakang atau ketik nomor ISBN. Dengan internet, datanya terisi sendiri. Tanpa internet, ketik judulnya lalu simpan.",
+   "parcalar": [
+    "Untuk satu buku, tekan “Buku baru”.",
+    "Pindai kode batang di sampul belakang atau ketik nomor ISBN. Dengan internet, datanya terisi sendiri. Tanpa internet, ketik judulnya lalu simpan."
+   ]
+  },
+  {
+   "id": "kitabe_e5",
+   "baslik": "Mencetak label",
+   "metin": "Di halaman “Label kode batang”, pilih buku dan lembar label Anda. Cetak label dan tempelkan pada buku. Setelah itu, setiap buku ditemukan cukup dengan memindainya.",
+   "parcalar": [
+    "Di halaman “Label kode batang”, pilih buku dan lembar label Anda. Cetak label dan tempelkan pada buku. Setelah itu, setiap buku ditemukan cukup dengan memindainya."
+   ]
+  },
+  {
+   "id": "kitabe_e6",
+   "baslik": "Menambah anggota",
+   "metin": "Anggota juga bisa diimpor dari Excel atau ditambahkan satu per satu. Centang orang di daftar untuk bekerja sekaligus: mencetak kartu, mengganti kelas, atau menandai mereka sebagai lulusan.",
+   "parcalar": [
+    "Anggota juga bisa diimpor dari Excel atau ditambahkan satu per satu.",
+    "Centang orang di daftar untuk bekerja sekaligus: mencetak kartu, mengganti kelas, atau menandai mereka sebagai lulusan."
+   ]
+  },
+  {
+   "id": "kitabe_e7",
+   "baslik": "Meminjamkan buku",
+   "metin": "Untuk meminjamkan buku, pindai kartu anggota atau ketik namanya. Anda melihat buku yang sedang dipegangnya dan sisa haknya. Lalu pindai bukunya. Program mengisi tanggal kembali.",
+   "parcalar": [
+    "Untuk meminjamkan buku, pindai kartu anggota atau ketik namanya.",
+    "Anda melihat buku yang sedang dipegangnya dan sisa haknya. Lalu pindai bukunya. Program mengisi tanggal kembali."
+   ]
+  },
+  {
+   "id": "kitabe_e8",
+   "baslik": "Menerima buku kembali",
+   "metin": "Untuk pengembalian, cukup pindai bukunya. Anggota tidak perlu dipilih. Jika ada yang menunggu buku itu, program menampilkan namanya.",
+   "parcalar": [
+    "Untuk pengembalian, cukup pindai bukunya. Anggota tidak perlu dipilih. Jika ada yang menunggu buku itu, program menampilkan namanya."
+   ]
+  },
+  {
+   "id": "kitabe_e9",
+   "baslik": "Ponsel sebagai pemindai",
+   "metin": "Tidak punya pemindai? Tekan “Pindai dengan ponsel”. Buka kode persegi yang muncul dengan ponsel, dan kameranya menjadi pemindai. Ponsel dan komputer harus berada di jaringan yang sama.",
+   "parcalar": [
+    "Tidak punya pemindai? Tekan “Pindai dengan ponsel”.",
+    "Buka kode persegi yang muncul dengan ponsel, dan kameranya menjadi pemindai. Ponsel dan komputer harus berada di jaringan yang sama."
+   ]
+  },
+  {
+   "id": "kitabe_e10",
+   "baslik": "Memantau keterlambatan",
+   "metin": "Halaman pinjaman menunjukkan siapa memegang buku apa. Tab terlambat menunjukkan berapa hari lewatnya. Dari sini Anda bisa menerima buku, memperpanjang, atau menyiapkan surat pengingat.",
+   "parcalar": [
+    "Halaman pinjaman menunjukkan siapa memegang buku apa.",
+    "Tab terlambat menunjukkan berapa hari lewatnya. Dari sini Anda bisa menerima buku, memperpanjang, atau menyiapkan surat pengingat."
+   ]
+  },
+  {
+   "id": "kitabe_e11",
+   "baslik": "Stock opname",
+   "metin": "Untuk stock opname, tekan “Stock opname baru” dan pindai buku di rak satu per satu. Program memisahkan buku yang hilang, berlebih, dan salah tempat. Peminjaman tetap berjalan selama itu.",
+   "parcalar": [
+    "Untuk stock opname, tekan “Stock opname baru” dan pindai buku di rak satu per satu. Program memisahkan buku yang hilang, berlebih, dan salah tempat. Peminjaman tetap berjalan selama itu."
+   ]
+  },
+  {
+   "id": "kitabe_e12",
+   "baslik": "Laporan dan statistik",
+   "metin": "Daftar siap pakai di halaman laporan bisa dicetak atau disimpan ke Excel. Di statistik, Anda memilih sendiri apa yang dihitung. Misalnya, kelas mana membaca apa.",
+   "parcalar": [
+    "Daftar siap pakai di halaman laporan bisa dicetak atau disimpan ke Excel.",
+    "Di statistik, Anda memilih sendiri apa yang dihitung. Misalnya, kelas mana membaca apa."
+   ]
+  },
+  {
+   "id": "kitabe_e13",
+   "baslik": "Amankan cadangan Anda",
+   "metin": "Di halaman pencadangan, pilih folder kedua, misalnya flashdisk. Jika komputer rusak, Anda memulihkan data dari sana.",
+   "parcalar": [
+    "Di halaman pencadangan, pilih folder kedua, misalnya flashdisk. Jika komputer rusak, Anda memulihkan data dari sana."
+   ]
+  },
+  {
+   "id": "kitabe_e14",
+   "baslik": "Bantuan selalu ada",
+   "metin": "Pekerjaan harian tidak perlu internet, dan data tetap di komputer Anda. Jika bingung, tekan tanda tanya di atas, dan bantuan untuk halaman itu terbuka.",
+   "parcalar": [
+    "Pekerjaan harian tidak perlu internet, dan data tetap di komputer Anda. Jika bingung, tekan tanda tanya di atas, dan bantuan untuk halaman itu terbuka."
+   ]
+  },
+  {
+   "id": "kunye_t1",
+   "baslik": "Seluruh riwayat siswa",
+   "metin": "Dari pendaftaran sampai kelulusan, semua tentang siswa dalam satu berkas.",
+   "parcalar": [
+    "Dari pendaftaran sampai kelulusan, semua tentang siswa dalam satu berkas."
+   ]
+  },
+  {
+   "id": "kunye_t2",
+   "baslik": "Nilai, kehadiran, dan izin",
+   "metin": "Masukkan nilai dan kehadiran, biar program menghitung rata-rata dan ketidakhadiran.",
+   "parcalar": [
+    "Masukkan nilai dan kehadiran, biar program menghitung rata-rata dan ketidakhadiran."
+   ]
+  },
+  {
+   "id": "kunye_t3",
+   "baslik": "Jadwal pelajaran dan jaga",
+   "metin": "Susun jadwal mingguan dan jadwal jaga tanpa bentrok.",
+   "parcalar": [
+    "Susun jadwal mingguan dan jadwal jaga tanpa bentrok."
+   ]
+  },
+  {
+   "id": "kunye_t4",
+   "baslik": "Kartu identitas dan dokumen",
+   "metin": "Cetak kartu, dokumen, dan laporan atas nama lembaga Anda.",
+   "parcalar": [
+    "Cetak kartu, dokumen, dan laporan atas nama lembaga Anda."
+   ]
+  },
+  {
+   "id": "kunye_t5",
+   "baslik": "Data tetap di tangan Anda",
+   "metin": "Pekerjaan harian tidak perlu internet. Data pribadi tersimpan terenkripsi di komputer Anda sendiri.",
+   "parcalar": [
+    "Pekerjaan harian tidak perlu internet. Data pribadi tersimpan terenkripsi di komputer Anda sendiri."
+   ]
+  },
+  {
+   "id": "kunye_t6",
+   "baslik": "Netice Künye",
+   "metin": "Nama Anda sendiri, logo Anda sendiri, dan lima belas bahasa. Netice Künye.",
+   "parcalar": [
+    "Nama Anda sendiri, logo Anda sendiri, dan lima belas bahasa. Netice Künye."
+   ]
+  },
+  {
+   "id": "kunye_e1",
+   "baslik": "Mengenal layar",
+   "metin": "Dalam video ini Anda akan mempelajari Netice Künye dari awal sampai akhir. Halaman pertama menampilkan jumlah siswa, siapa yang izin hari ini, dan apa yang akan datang. Menu di sebelah kiri membuka setiap bagian. Ketik nama atau nomor siswa di kotak atas untuk langsung membuka berkasnya.",
+   "parcalar": [
+    "Dalam video ini Anda akan mempelajari Netice Künye dari awal sampai akhir. Halaman pertama menampilkan jumlah siswa, siapa yang izin hari ini, dan apa yang akan datang.",
+    "Menu di sebelah kiri membuka setiap bagian.",
+    "Ketik nama atau nomor siswa di kotak atas untuk langsung membuka berkasnya."
+   ]
+  },
+  {
+   "id": "kunye_e2",
+   "baslik": "Sesuaikan dengan lembaga Anda",
+   "metin": "Buka pengaturan lebih dulu. Isi nama, logo, dan jenis lembaga Anda. Jenis lembaga menentukan bagian mana yang aktif. Di halaman sistem nilai, pilih salah satu sistem siap pakai dan cocokkan dengan peraturan Anda.",
+   "parcalar": [
+    "Buka pengaturan lebih dulu. Isi nama, logo, dan jenis lembaga Anda. Jenis lembaga menentukan bagian mana yang aktif.",
+    "Di halaman sistem nilai, pilih salah satu sistem siap pakai dan cocokkan dengan peraturan Anda."
+   ]
+  },
+  {
+   "id": "kunye_e3",
+   "baslik": "Impor daftar dari Excel",
+   "metin": "Siswa tidak perlu diketik ulang. Tekan “Impor dari Excel”. Pilih berkas. Sebelum menyimpan, program menunjukkan berapa data yang akan ditambahkan dan baris mana yang salah. Jika sudah benar, simpan.",
+   "parcalar": [
+    "Siswa tidak perlu diketik ulang. Tekan “Impor dari Excel”.",
+    "Pilih berkas. Sebelum menyimpan, program menunjukkan berapa data yang akan ditambahkan dan baris mana yang salah. Jika sudah benar, simpan."
+   ]
+  },
+  {
+   "id": "kunye_e4",
+   "baslik": "Berkas siswa",
+   "metin": "Setiap siswa punya satu berkas. Nilai, izin, penghargaan, dokumen, dan wawancara ada di sini. Pilih bagian dari daftar di sebelah kiri. Program menghitung usia, rata-rata, dan lama pendidikan.",
+   "parcalar": [
+    "Setiap siswa punya satu berkas. Nilai, izin, penghargaan, dokumen, dan wawancara ada di sini.",
+    "Pilih bagian dari daftar di sebelah kiri. Program menghitung usia, rata-rata, dan lama pendidikan."
+   ]
+  },
+  {
+   "id": "kunye_e5",
+   "baslik": "Mengurus banyak siswa",
+   "metin": "Centang siswa di daftar, dan tombol kelompok muncul. Anda bisa menambah catatan untuk semuanya, mengganti kelas, atau mencetak dokumen dan daftar.",
+   "parcalar": [
+    "Centang siswa di daftar, dan tombol kelompok muncul. Anda bisa menambah catatan untuk semuanya, mengganti kelas, atau mencetak dokumen dan daftar."
+   ]
+  },
+  {
+   "id": "kunye_e6",
+   "baslik": "Pencarian rinci",
+   "metin": "Pencarian rinci menggabungkan beberapa syarat. Misalnya, temukan siswa dengan bahasa asing dan olahraga yang sama. Simpan pencarian yang sering Anda pakai.",
+   "parcalar": [
+    "Pencarian rinci menggabungkan beberapa syarat. Misalnya, temukan siswa dengan bahasa asing dan olahraga yang sama. Simpan pencarian yang sering Anda pakai."
+   ]
+  },
+  {
+   "id": "kunye_e7",
+   "baslik": "Mengisi kehadiran",
+   "metin": "Pilih kelas dan tandai hanya yang tidak hadir. Siswa yang sudah tercatat izin atau sakit muncul dengan sendirinya.",
+   "parcalar": [
+    "Pilih kelas dan tandai hanya yang tidak hadir. Siswa yang sudah tercatat izin atau sakit muncul dengan sendirinya."
+   ]
+  },
+  {
+   "id": "kunye_e8",
+   "baslik": "Memasukkan nilai",
+   "metin": "Di halaman nilai, pilih mata pelajaran, kelas, dan semester, lalu ketik nilainya. Tombol Enter pindah ke baris berikutnya. Saat disimpan, nilai akhir dan rata-rata dihitung sendiri. Isi nol untuk yang tidak ikut ujian. Kolom kosong berarti nilai belum dimasukkan.",
+   "parcalar": [
+    "Di halaman nilai, pilih mata pelajaran, kelas, dan semester, lalu ketik nilainya. Tombol Enter pindah ke baris berikutnya.",
+    "Saat disimpan, nilai akhir dan rata-rata dihitung sendiri. Isi nol untuk yang tidak ikut ujian. Kolom kosong berarti nilai belum dimasukkan."
+   ]
+  },
+  {
+   "id": "kunye_e9",
+   "baslik": "Menyusun jadwal pelajaran",
+   "metin": "Di program pendidikan, isi mata pelajaran, pengajar, dan ruang. Program menyusun jadwal mingguan tanpa bentrok. Pelajaran bisa digeser ke jam lain. Jika jadwal sudah siap, terbitkan.",
+   "parcalar": [
+    "Di program pendidikan, isi mata pelajaran, pengajar, dan ruang. Program menyusun jadwal mingguan tanpa bentrok.",
+    "Pelajaran bisa digeser ke jam lain. Jika jadwal sudah siap, terbitkan."
+   ]
+  },
+  {
+   "id": "kunye_e10",
+   "baslik": "Jaga dan asrama",
+   "metin": "Tugas jaga dibagi merata, dan yang sedang izin tidak mendapat jaga. Halaman asrama menunjukkan tempat tidur terisi dan kosong. Tekan yang kosong dan pilih siswanya.",
+   "parcalar": [
+    "Tugas jaga dibagi merata, dan yang sedang izin tidak mendapat jaga.",
+    "Halaman asrama menunjukkan tempat tidur terisi dan kosong. Tekan yang kosong dan pilih siswanya."
+   ]
+  },
+  {
+   "id": "kunye_e11",
+   "baslik": "Peringatan dini",
+   "metin": "Peringatan dini menampilkan siswa yang makin sering absen atau gagal di beberapa pelajaran, beserta alasannya. Batasnya Anda yang tentukan. Daftar ini hanya menunjukkan. Keputusan ada pada Anda.",
+   "parcalar": [
+    "Peringatan dini menampilkan siswa yang makin sering absen atau gagal di beberapa pelajaran, beserta alasannya. Batasnya Anda yang tentukan. Daftar ini hanya menunjukkan. Keputusan ada pada Anda."
+   ]
+  },
+  {
+   "id": "kunye_e12",
+   "baslik": "Kartu identitas",
+   "metin": "Di halaman kartu, pilih desain dan siswanya. Program mengisi kartu dengan data dan foto dari berkas. Periksa pratinjau, lalu cetak.",
+   "parcalar": [
+    "Di halaman kartu, pilih desain dan siswanya. Program mengisi kartu dengan data dan foto dari berkas. Periksa pratinjau, lalu cetak."
+   ]
+  },
+  {
+   "id": "kunye_e13",
+   "baslik": "Laporan",
+   "metin": "Halaman laporan berisi daftar siap pakai seperti daftar nilai, total ketidakhadiran, dan peringkat. Semuanya bisa disimpan sebagai Excel, Word, atau PDF.",
+   "parcalar": [
+    "Halaman laporan berisi daftar siap pakai seperti daftar nilai, total ketidakhadiran, dan peringkat. Semuanya bisa disimpan sebagai Excel, Word, atau PDF."
+   ]
+  },
+  {
+   "id": "kunye_e14",
+   "baslik": "Pengguna dan cadangan",
+   "metin": "Buat akun terpisah untuk setiap petugas dan beri hanya bagian yang diperlukan. Di halaman pencadangan, pilih folder kedua. Simpan kode pemulihan di tempat terkunci, terpisah dari cadangan.",
+   "parcalar": [
+    "Buat akun terpisah untuk setiap petugas dan beri hanya bagian yang diperlukan.",
+    "Di halaman pencadangan, pilih folder kedua. Simpan kode pemulihan di tempat terkunci, terpisah dari cadangan."
+   ]
+  },
+  {
+   "id": "kunye_e15",
+   "baslik": "Bantuan selalu ada",
+   "metin": "Pekerjaan harian tidak perlu internet, dan data tetap di komputer Anda. Jika bingung, tekan tombol F1, dan panduan untuk halaman itu terbuka.",
+   "parcalar": [
+    "Pekerjaan harian tidak perlu internet, dan data tetap di komputer Anda. Jika bingung, tekan tombol F1, dan panduan untuk halaman itu terbuka."
+   ]
+  },
+  {
+   "id": "mihman_t1",
+   "baslik": "Pintu masuk yang tertib",
+   "metin": "Siapa yang datang, menemui siapa, dan apakah masih di dalam? Netice Mihman menampilkannya di satu layar.",
+   "parcalar": [
+    "Siapa yang datang, menemui siapa, dan apakah masih di dalam? Netice Mihman menampilkannya di satu layar."
+   ]
+  },
+  {
+   "id": "mihman_t2",
+   "baslik": "Tercatat dalam satu menit",
+   "metin": "Catat tamu dan berikan kartu bernomor. Data tamu yang pernah datang sudah siap.",
+   "parcalar": [
+    "Catat tamu dan berikan kartu bernomor. Data tamu yang pernah datang sudah siap."
+   ]
+  },
+  {
+   "id": "mihman_t3",
+   "baslik": "Janji temu, izin, dan paket",
+   "metin": "Janji temu, kontraktor langganan, dan paket yang dititipkan, semuanya di satu tempat.",
+   "parcalar": [
+    "Janji temu, kontraktor langganan, dan paket yang dititipkan, semuanya di satu tempat."
+   ]
+  },
+  {
+   "id": "mihman_t4",
+   "baslik": "Siapa belum ada saat evakuasi?",
+   "metin": "Saat evakuasi, daftar tamu yang masih di dalam terbuka di semua pintu.",
+   "parcalar": [
+    "Saat evakuasi, daftar tamu yang masih di dalam terbuka di semua pintu."
+   ]
+  },
+  {
+   "id": "mihman_t5",
+   "baslik": "Data tetap di tangan Anda",
+   "metin": "Tidak perlu internet. Data tamu tersimpan terenkripsi di komputer Anda sendiri.",
+   "parcalar": [
+    "Tidak perlu internet. Data tamu tersimpan terenkripsi di komputer Anda sendiri."
+   ]
+  },
+  {
+   "id": "mihman_t6",
+   "baslik": "Netice Mihman",
+   "metin": "Nama Anda sendiri, logo Anda sendiri, dan lima belas bahasa. Netice Mihman.",
+   "parcalar": [
+    "Nama Anda sendiri, logo Anda sendiri, dan lima belas bahasa. Netice Mihman."
+   ]
+  },
+  {
+   "id": "mihman_e1",
+   "baslik": "Mengenal layar",
+   "metin": "Dalam video ini Anda akan mempelajari Netice Mihman dari awal sampai akhir. Halaman pertama menampilkan berapa orang di dalam dan siapa yang melewati waktunya. Hal yang perlu perhatian ada di daftar, dan tombol di sampingnya membuka datanya. Kotak di atas mencari menurut nama, nomor kartu, atau nomor kendaraan.",
+   "parcalar": [
+    "Dalam video ini Anda akan mempelajari Netice Mihman dari awal sampai akhir. Halaman pertama menampilkan berapa orang di dalam dan siapa yang melewati waktunya.",
+    "Hal yang perlu perhatian ada di daftar, dan tombol di sampingnya membuka datanya.",
+    "Kotak di atas mencari menurut nama, nomor kartu, atau nomor kendaraan."
+   ]
+  },
+  {
+   "id": "mihman_e2",
+   "baslik": "Sesuaikan dengan lembaga Anda",
+   "metin": "Di pengaturan, pilih jenis lembaga Anda. Untuk sekolah, rumah sakit, pabrik, atau perumahan, jenis tamu dan batas waktunya sudah siap. Di halaman orang dan unit, tambahkan orang yang akan dikunjungi. Anda juga bisa memuat daftar Excel.",
+   "parcalar": [
+    "Di pengaturan, pilih jenis lembaga Anda. Untuk sekolah, rumah sakit, pabrik, atau perumahan, jenis tamu dan batas waktunya sudah siap.",
+    "Di halaman orang dan unit, tambahkan orang yang akan dikunjungi. Anda juga bisa memuat daftar Excel."
+   ]
+  },
+  {
+   "id": "mihman_e3",
+   "baslik": "Menyiapkan kartu",
+   "metin": "Halaman kartu, loker, dan kendaraan menunjukkan siapa memegang kartu, loker, dan tempat parkir. Cetak kartu tamu bernomor dengan tombol “Cetak kartu”. Kartu tidak memuat nama, jadi dipakai berulang kali.",
+   "parcalar": [
+    "Halaman kartu, loker, dan kendaraan menunjukkan siapa memegang kartu, loker, dan tempat parkir.",
+    "Cetak kartu tamu bernomor dengan tombol “Cetak kartu”. Kartu tidak memuat nama, jadi dipakai berulang kali."
+   ]
+  },
+  {
+   "id": "mihman_e4",
+   "baslik": "Mencatat tamu",
+   "metin": "Untuk tamu baru, pilih jenisnya dulu. Ketik namanya. Jika pernah datang, datanya terisi. Lihat kartu identitasnya, lalu kembalikan. Pilih siapa yang ditemui dan minta persetujuan orang itu. Saat disimpan, program menyebutkan nomor kartu. Berikan kartu itu kepada tamu.",
+   "parcalar": [
+    "Untuk tamu baru, pilih jenisnya dulu.",
+    "Ketik namanya. Jika pernah datang, datanya terisi. Lihat kartu identitasnya, lalu kembalikan.",
+    "Pilih siapa yang ditemui dan minta persetujuan orang itu.",
+    "Saat disimpan, program menyebutkan nomor kartu. Berikan kartu itu kepada tamu."
+   ]
+  },
+  {
+   "id": "mihman_e5",
+   "baslik": "Mencatat keluar",
+   "metin": "Saat tamu pulang, pindai kartunya atau ketik nomornya. Jika ada barang titipan, program memberi tahu loker mana yang dibuka. Di halaman tamu di dalam, yang waktunya paling dekat ada di paling atas.",
+   "parcalar": [
+    "Saat tamu pulang, pindai kartunya atau ketik nomornya. Jika ada barang titipan, program memberi tahu loker mana yang dibuka.",
+    "Di halaman tamu di dalam, yang waktunya paling dekat ada di paling atas."
+   ]
+  },
+  {
+   "id": "mihman_e6",
+   "baslik": "Janji temu dan rombongan",
+   "metin": "Unit menambahkan janji temu lebih dulu dan petugas berwenang menyetujuinya. Saat tamu datang, tekan “Tiba”, dan formulir terbuka sudah terisi. Untuk hari orang tua atau kunjungan, tambahkan daftar rombongan dan sentuh nama yang datang.",
+   "parcalar": [
+    "Unit menambahkan janji temu lebih dulu dan petugas berwenang menyetujuinya. Saat tamu datang, tekan “Tiba”, dan formulir terbuka sudah terisi.",
+    "Untuk hari orang tua atau kunjungan, tambahkan daftar rombongan dan sentuh nama yang datang."
+   ]
+  },
+  {
+   "id": "mihman_e7",
+   "baslik": "Izin untuk tamu langganan",
+   "metin": "Buat izin berjangka untuk yang sering datang, seperti kontraktor, sopir, dan petugas kantin. Mereka cukup memindai kartu, tanpa formulir. Jika izin atau dokumennya habis masa berlaku, kartu ditolak.",
+   "parcalar": [
+    "Buat izin berjangka untuk yang sering datang, seperti kontraktor, sopir, dan petugas kantin. Mereka cukup memindai kartu, tanpa formulir. Jika izin atau dokumennya habis masa berlaku, kartu ditolak."
+   ]
+  },
+  {
+   "id": "mihman_e8",
+   "baslik": "Paket dan surat",
+   "metin": "Catat paket yang dititipkan di pintu, dan unit terkait diberi tahu. Saat diserahkan, isi nama orang yang mengambilnya.",
+   "parcalar": [
+    "Catat paket yang dititipkan di pintu, dan unit terkait diberi tahu. Saat diserahkan, isi nama orang yang mengambilnya."
+   ]
+  },
+  {
+   "id": "mihman_e9",
+   "baslik": "Serah terima jaga",
+   "metin": "Saat serah terima, periksa perlengkapan satu per satu dan tulis hal yang perlu diketahui petugas berikutnya. Tekan “Serahkan jaga”, lalu petugas pengganti memasukkan kata sandinya sendiri. Berita acara serah terima siap.",
+   "parcalar": [
+    "Saat serah terima, periksa perlengkapan satu per satu dan tulis hal yang perlu diketahui petugas berikutnya.",
+    "Tekan “Serahkan jaga”, lalu petugas pengganti memasukkan kata sandinya sendiri. Berita acara serah terima siap."
+   ]
+  },
+  {
+   "id": "mihman_e10",
+   "baslik": "Kejadian dan larangan",
+   "metin": "Catat kejadian, masing-masing dengan nomornya. Kejadian yang tersimpan tidak bisa diubah, hanya bisa ditambah catatan. Jika orang atau kendaraan yang dilarang datang, program memperingatkan petugas. Alasannya hanya terlihat oleh yang berwenang.",
+   "parcalar": [
+    "Catat kejadian, masing-masing dengan nomornya. Kejadian yang tersimpan tidak bisa diubah, hanya bisa ditambah catatan.",
+    "Jika orang atau kendaraan yang dilarang datang, program memperingatkan petugas. Alasannya hanya terlihat oleh yang berwenang."
+   ]
+  },
+  {
+   "id": "mihman_e11",
+   "baslik": "Daftar evakuasi",
+   "metin": "Saat evakuasi dimulai, daftar terbuka di semua pintu. Tandai tamu yang Anda lihat di titik kumpul. Pada hari ramai, siapkan juga salinan kertasnya.",
+   "parcalar": [
+    "Saat evakuasi dimulai, daftar terbuka di semua pintu. Tandai tamu yang Anda lihat di titik kumpul. Pada hari ramai, siapkan juga salinan kertasnya."
+   ]
+  },
+  {
+   "id": "mihman_e12",
+   "baslik": "Laporan",
+   "metin": "Halaman laporan menunjukkan hari dan jam ramai serta rata-rata lama kunjungan. Buku tamu bisa dicetak atau disimpan ke Excel.",
+   "parcalar": [
+    "Halaman laporan menunjukkan hari dan jam ramai serta rata-rata lama kunjungan. Buku tamu bisa dicetak atau disimpan ke Excel."
+   ]
+  },
+  {
+   "id": "mihman_e13",
+   "baslik": "Pengguna dan cadangan",
+   "metin": "Buat akun terpisah untuk setiap petugas. Tersedia hak akses siap pakai untuk penjaga, atasan, dan unit. Di halaman pencadangan, isi folder kedua dan simpan kode pemulihan di tempat terkunci.",
+   "parcalar": [
+    "Buat akun terpisah untuk setiap petugas. Tersedia hak akses siap pakai untuk penjaga, atasan, dan unit.",
+    "Di halaman pencadangan, isi folder kedua dan simpan kode pemulihan di tempat terkunci."
+   ]
+  },
+  {
+   "id": "mihman_e14",
+   "baslik": "Bantuan selalu ada",
+   "metin": "Program bekerja tanpa internet, dan data tetap di komputer Anda. Jika bingung, tekan tombol F1, dan panduan untuk halaman itu terbuka.",
+   "parcalar": [
+    "Program bekerja tanpa internet, dan data tetap di komputer Anda. Jika bingung, tekan tombol F1, dan panduan untuk halaman itu terbuka."
+   ]
+  },
+  {
+   "id": "nizam_t1",
+   "baslik": "Jaga adil, jadwal siap",
+   "metin": "Menyusun jadwal jaga tak perlu berjam-jam. Netice Nizam menyiapkan seluruh jadwal untuk Anda.",
+   "parcalar": [
+    "Menyusun jadwal jaga tak perlu berjam-jam. Netice Nizam menyiapkan seluruh jadwal untuk Anda."
+   ]
+  },
+  {
+   "id": "nizam_t2",
+   "baslik": "Cuti ikut diperhitungkan",
+   "metin": "Program memperhatikan cuti, permintaan, dan aturan Anda, dan tidak memberi jaga kepada yang sedang cuti.",
+   "parcalar": [
+    "Program memperhatikan cuti, permintaan, dan aturan Anda, dan tidak memberi jaga kepada yang sedang cuti."
+   ]
+  },
+  {
+   "id": "nizam_t3",
+   "baslik": "Beban dibagi merata",
+   "metin": "Jaga akhir pekan, hari libur, dan malam diseimbangkan antarorang.",
+   "parcalar": [
+    "Jaga akhir pekan, hari libur, dan malam diseimbangkan antarorang."
+   ]
+  },
+  {
+   "id": "nizam_t4",
+   "baslik": "Mengubah itu mudah",
+   "metin": "Seret satu nama ke nama lain, dan kedua jaga bertukar tempat.",
+   "parcalar": [
+    "Seret satu nama ke nama lain, dan kedua jaga bertukar tempat."
+   ]
+  },
+  {
+   "id": "nizam_t5",
+   "baslik": "Data tetap di tangan Anda",
+   "metin": "Tidak perlu internet. Data pegawai tersimpan terenkripsi di komputer Anda sendiri.",
+   "parcalar": [
+    "Tidak perlu internet. Data pegawai tersimpan terenkripsi di komputer Anda sendiri."
+   ]
+  },
+  {
+   "id": "nizam_t6",
+   "baslik": "Netice Nizam",
+   "metin": "Nama Anda sendiri, logo Anda sendiri, dan lima belas bahasa. Netice Nizam.",
+   "parcalar": [
+    "Nama Anda sendiri, logo Anda sendiri, dan lima belas bahasa. Netice Nizam."
+   ]
+  },
+  {
+   "id": "nizam_e1",
+   "baslik": "Mengenal layar",
+   "metin": "Dalam video ini Anda akan mempelajari Netice Nizam dari awal sampai akhir. Halaman pertama menampilkan siapa yang sedang jaga dan pekerjaan yang menunggu. Menu di sebelah kiri membawa Anda ke jadwal, pegawai, dan pengaturan.",
+   "parcalar": [
+    "Dalam video ini Anda akan mempelajari Netice Nizam dari awal sampai akhir. Halaman pertama menampilkan siapa yang sedang jaga dan pekerjaan yang menunggu.",
+    "Menu di sebelah kiri membawa Anda ke jadwal, pegawai, dan pengaturan."
+   ]
+  },
+  {
+   "id": "nizam_e2",
+   "baslik": "Pilih pola jaga Anda",
+   "metin": "Di halaman pola jaga, pilih pola siap pakai yang paling mirip dengan milik Anda. Ada perwira jaga, jaga dua puluh empat jam, tiga giliran, dan piket sekolah. Di jenis jaga, sesuaikan jam dan jumlah orangnya.",
+   "parcalar": [
+    "Di halaman pola jaga, pilih pola siap pakai yang paling mirip dengan milik Anda. Ada perwira jaga, jaga dua puluh empat jam, tiga giliran, dan piket sekolah.",
+    "Di jenis jaga, sesuaikan jam dan jumlah orangnya."
+   ]
+  },
+  {
+   "id": "nizam_e3",
+   "baslik": "Menentukan aturan",
+   "metin": "Di tab aturan, isi jarak terpendek antara dua jaga dan batas lainnya. Program tidak pernah melanggar aturan tetap dan mengikuti keinginan sebisa mungkin. Isi waktu istirahat menurut peraturan Anda sendiri.",
+   "parcalar": [
+    "Di tab aturan, isi jarak terpendek antara dua jaga dan batas lainnya. Program tidak pernah melanggar aturan tetap dan mengikuti keinginan sebisa mungkin. Isi waktu istirahat menurut peraturan Anda sendiri."
+   ]
+  },
+  {
+   "id": "nizam_e4",
+   "baslik": "Menambah pegawai",
+   "metin": "Di halaman pegawai, tambahkan satu per satu dengan “Orang baru” atau impor daftar dari Excel. Kelompok seseorang menentukan jaga mana yang bisa ia dapat. Di sini juga Anda memilih siapa yang tidak boleh jaga pada hari yang sama.",
+   "parcalar": [
+    "Di halaman pegawai, tambahkan satu per satu dengan “Orang baru” atau impor daftar dari Excel.",
+    "Kelompok seseorang menentukan jaga mana yang bisa ia dapat. Di sini juga Anda memilih siapa yang tidak boleh jaga pada hari yang sama."
+   ]
+  },
+  {
+   "id": "nizam_e5",
+   "baslik": "Cuti dan permintaan",
+   "metin": "Isi cuti dan hari ketika seseorang tidak bisa jaga di sini. Bisa tanggal tertentu, setiap Rabu, atau hari yang sama setiap tahun. Jika pasti, tidak ada jaga pada hari itu. Jika tidak, dianggap permintaan.",
+   "parcalar": [
+    "Isi cuti dan hari ketika seseorang tidak bisa jaga di sini. Bisa tanggal tertentu, setiap Rabu, atau hari yang sama setiap tahun.",
+    "Jika pasti, tidak ada jaga pada hari itu. Jika tidak, dianggap permintaan."
+   ]
+  },
+  {
+   "id": "nizam_e6",
+   "baslik": "Biar program menyusun jadwal",
+   "metin": "Di halaman jadwal, tekan “Jadwal baru” dan pilih tanggalnya. Lalu tekan “Susun jaga”. Program mencari pembagian paling adil yang sesuai aturan Anda.",
+   "parcalar": [
+    "Di halaman jadwal, tekan “Jadwal baru” dan pilih tanggalnya.",
+    "Lalu tekan “Susun jaga”. Program mencari pembagian paling adil yang sesuai aturan Anda."
+   ]
+  },
+  {
+   "id": "nizam_e7",
+   "baslik": "Membaca peringatan",
+   "metin": "Peringatan menunjukkan tempat yang kosong dan alasannya. Tabel pembagian menunjukkan siapa yang di atas atau di bawah bagiannya. Pada jadwal berikutnya, yang di bawah didahulukan.",
+   "parcalar": [
+    "Peringatan menunjukkan tempat yang kosong dan alasannya.",
+    "Tabel pembagian menunjukkan siapa yang di atas atau di bawah bagiannya. Pada jadwal berikutnya, yang di bawah didahulukan."
+   ]
+  },
+  {
+   "id": "nizam_e8",
+   "baslik": "Mengubah sendiri",
+   "metin": "Tekan sebuah nama untuk melihat siapa lagi yang bisa mengambil jaga itu, mulai dari yang paling cocok. Seret satu nama ke nama lain, dan kedua jaga bertukar tempat. Jaga yang dikunci tidak berubah, walau jadwal disusun ulang.",
+   "parcalar": [
+    "Tekan sebuah nama untuk melihat siapa lagi yang bisa mengambil jaga itu, mulai dari yang paling cocok.",
+    "Seret satu nama ke nama lain, dan kedua jaga bertukar tempat. Jaga yang dikunci tidak berubah, walau jadwal disusun ulang."
+   ]
+  },
+  {
+   "id": "nizam_e9",
+   "baslik": "Menerbitkan dan mencetak",
+   "metin": "Jika jadwal sudah siap, tekan “Terbitkan”. Setelah itu, setiap perubahan perlu alasan dan orang terkait diberi tahu. Dengan “Ambil dokumen”, cetak daftar lengkap dengan tempat tanda tangan atau simpan ke Excel.",
+   "parcalar": [
+    "Jika jadwal sudah siap, tekan “Terbitkan”. Setelah itu, setiap perubahan perlu alasan dan orang terkait diberi tahu.",
+    "Dengan “Ambil dokumen”, cetak daftar lengkap dengan tempat tanda tangan atau simpan ke Excel."
+   ]
+  },
+  {
+   "id": "nizam_e10",
+   "baslik": "Jaga saya dan pertukaran",
+   "metin": "Jika pegawai diberi akun, setiap orang melihat jaganya sendiri, melaporkan cuti, dan meminta pertukaran. Pihak lain menyetujui dulu, lalu atasan mengesahkan. Setelah itu jadwal berubah sendiri.",
+   "parcalar": [
+    "Jika pegawai diberi akun, setiap orang melihat jaganya sendiri, melaporkan cuti, dan meminta pertukaran.",
+    "Pihak lain menyetujui dulu, lalu atasan mengesahkan. Setelah itu jadwal berubah sendiri."
+   ]
+  },
+  {
+   "id": "nizam_e11",
+   "baslik": "Statistik",
+   "metin": "Halaman statistik menunjukkan jumlah jaga setiap orang, termasuk hari libur dan malam. Jika ada yang bertanya siapa jaga berapa kali, jawabannya ada di sini.",
+   "parcalar": [
+    "Halaman statistik menunjukkan jumlah jaga setiap orang, termasuk hari libur dan malam. Jika ada yang bertanya siapa jaga berapa kali, jawabannya ada di sini."
+   ]
+  },
+  {
+   "id": "nizam_e12",
+   "baslik": "Amankan cadangan Anda",
+   "metin": "Program membuat cadangan secara teratur. Isi flashdisk atau folder jaringan sebagai folder kedua, dan simpan kode pemulihan di tempat terkunci.",
+   "parcalar": [
+    "Program membuat cadangan secara teratur. Isi flashdisk atau folder jaringan sebagai folder kedua, dan simpan kode pemulihan di tempat terkunci."
+   ]
+  },
+  {
+   "id": "nizam_e13",
+   "baslik": "Bantuan selalu ada",
+   "metin": "Program bekerja tanpa internet, dan data tetap di komputer Anda. Jika bingung, tekan tombol F1, dan panduan untuk halaman itu terbuka.",
+   "parcalar": [
+    "Program bekerja tanpa internet, dan data tetap di komputer Anda. Jika bingung, tekan tombol F1, dan panduan untuk halaman itu terbuka."
+   ]
+  }
+ ]
+}

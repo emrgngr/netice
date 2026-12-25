@@ -1,8 +1,8 @@
 name: Kurum programı video sesleri
 
 # Netice Kitabe, Künye, Mihman ve Nizam videolarının seslendirmesi (ElevenLabs, seslendir.py --programlar).
-# Kullanıcı kararı (2026-12-25): yalnız Türkçe ve İngilizce. Anahtarın hesap bilgisini okuma izni yok;
-# kalan krediyi (223.000, gereken 24.111) kullanıcı bildirdi. Sesler "program-sesleri" sürümünde saklanır; metni
+# Kullanıcı kararı (2026-12-25): 11 dil (az, fa, ur, uz yok: multilingual_v2 desteklemiyor). Anahtarın hesap bilgisini okuma izni yok;
+# kalan krediyi (223.000, gereken 127.577) kullanıcı bildirdi. Sesler "program-sesleri" sürümünde saklanır; metni
 # değişmeyen sahne yeniden ücretlenmez.
 on:
   push:
@@ -22,19 +22,20 @@ jobs:
     timeout-minutes: 45
     env:
       GH_TOKEN: ${{ github.token }}
+      DILLER: tr en ar de es fr hi id pt ru zh
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
     steps:
       - uses: actions/checkout@v5
-      - name: Seslendirme (tr ve en yan yana)
+      - name: Seslendirme
         run: |
           gh release view program-sesleri >/dev/null 2>&1 || gh release create program-sesleri --prerelease \
             --title 'Kurum programı video sesleri' --notes 'ElevenLabs seslendirme önbelleği (tool/video/seslendir.py --programlar).'
-          python3 tool/video/seslendir.py tr --programlar > tr.log 2>&1 & t=$!
-          python3 tool/video/seslendir.py en --programlar > en.log 2>&1 & e=$!
-          s=0; wait $t || s=1; wait $e || s=1
-          cat tr.log en.log
-          for d in tr en; do
+          mkdir -p log; s=0
+          # Aynı anda en çok üç dil (ElevenLabs eşzamanlı istek sınırı).
+          printf '%s\n' $DILLER | xargs -P 3 -I{} sh -c 'python3 tool/video/seslendir.py {} --programlar > log/{}.log 2>&1' || s=1
+          cat log/*.log
+          for d in $DILLER; do
             n=$(ls build/video/audio/$d/ses_*.mp3 2>/dev/null | wc -l); echo "$d: $n ses"; [ "$n" = 80 ] || s=1
           done
           exit $s
