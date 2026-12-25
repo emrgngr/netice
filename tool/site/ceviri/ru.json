@@ -83,6 +83,10 @@
   "c": "<strong>Поиск в библиотеке</strong><span>Введите «срок задержания» — нужные статьи всех официальных текстов появятся сразу.</span>",
   "tr": "<strong>Kütüphanede arama</strong><span>\"Gözaltı süresi\" yazın; tüm resmî metinlerde ilgili maddeler anında listelenir.</span>"
  },
+ "04c478d6d2e2cbf5": {
+  "c": "Данные учащихся хранятся на компьютере в зашифрованном виде. При покупке и проверке лицензии выполняется обращение к Microsoft Store; ваши записи не отправляются. Если вы хотите, чтобы учащиеся видели оценки на сайте учреждения, вы сами загружаете туда подготовленный зашифрованный пакет.",
+  "tr": "Öğrenci kayıtları bilgisayarda şifreli saklanır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez. Öğrenciler notlarını kurumun sitesinden görsün isterseniz, bunun için hazırlanan şifreli paketi siteye siz yüklersiniz."
+ },
  "04f489411bad73ff": {
   "c": "Педагогические науки, нормативы MEB, а также предметные знания и методика по 25 специальностям ÖABT — для будущих учителей.",
   "tr": "Öğretmen adayları için eğitim bilimleri, MEB mevzuatı ve 25 ÖABT branşının alan bilgisi ile alan eğitimi."
@@ -106,6 +110,10 @@
  "05eaf0bbb1044d49": {
   "c": "Установка",
   "tr": "Kurulum"
+ },
+ "0615e96063d07c96": {
+  "c": "Только для покупки и проверки лицензии",
+  "tr": "Yalnız lisans alma ve denetimi için"
  },
  "0620bc0b38c27ffb": {
   "c": "Четыре бланка на одном листе A4; экономия бумаги для классных тестов на 10–20 вопросов.",
@@ -734,6 +742,10 @@
  "27a63cddd1565592": {
   "c": "Десять вкладок: Старт, Мой экзамен, Структуры, Ошибки и заблуждения, Законодательство, Теория, Выжимки, Банк вопросов, Словарь и Карьера.",
   "tr": "On sekme: Başla, Sınavım, Teşkilatlar, Hatalar ve yanlışlar, Mevzuat, Ders anlatımları, Hap bilgiler, Soru bankası, Sözlük ve Kariyer."
+ },
+ "27ad54852717fa30": {
+  "c": "Выдача, возврат, инвентаризация и отчёты работают без интернета. Он нужен только для поиска по ISBN, онлайн-просмотра, почты и SMS; пользоваться ими или нет, решаете вы. При покупке и проверке лицензии выполняется обращение к Microsoft Store; ваши записи не отправляются.",
+  "tr": "Ödünç, iade, sayım ve raporlar internetsiz çalışır. Yalnız ISBN ile kitap bilgisi arama, çevrimiçi ön izleme, e-posta ve SMS internet ister; kullanıp kullanmamak size kalır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "2800f03ef4621b98": {
   "c": "Отсканируйте книгу, выберите читателя, готово. Просрочки, брони и недостача на полке собираются в списки сами.",
@@ -1955,6 +1967,10 @@
   "c": "Для школ, курсов, учебных центров, объединений и фондов: Netice для проверки экзаменов, Netice Kitabe для библиотеки, Netice Künye для данных учащихся. Ваши записи остаются в учреждении.",
   "tr": "Okul, kurs, eğitim merkezi, dernek ve vakıflar için: sınav okuma Netice, kütüphane programı Netice Kitabe, öğrenci bilgi sistemi Netice Künye. Kayıtlarınız kurumunuzda kalır."
  },
+ "6faf9d24f7616950": {
+  "c": "Только для поиска по ISBN, онлайн-просмотра, почты, SMS и лицензии",
+  "tr": "Yalnız ISBN sorgusu, çevrimiçi ön izleme, e-posta, SMS ve lisans için"
+ },
  "6fc635205241b010": {
   "c": "Экзамен и карьера",
   "tr": "Sınav ve kariyer"
@@ -2598,6 +2614,10 @@
  "92504b988747a40e": {
   "c": "<b>r = (доля верных ответов в верхней группе) − (доля верных ответов в нижней группе)</b>.",
   "tr": "<b>r = (üst grupta doğru yapanların oranı) − (alt grupta doğru yapanların oranı)</b>."
+ },
+ "925d20ad1d9f1f0b": {
+  "c": "Поиск данных и обложки по ISBN, онлайн-просмотр, электронная почта и SMS. Пользоваться ими не обязательно. При покупке и проверке лицензии выполняется обращение к Microsoft Store; ваши записи не отправляются.",
+  "tr": "ISBN ile kitap bilgisi ve kapak arama, çevrimiçi ön izleme, e-posta ve SMS. Kullanmak zorunda değilsiniz. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "926fa0bcab6d26d6": {
   "c": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/parents.png\" width=\"44\">Родители и коллеги",
@@ -3499,6 +3519,10 @@
   "c": "<span class=\"f-baslik\">Учреждения</span><a href=\"kurumlar.html\">Для учреждений</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Руководства и вопросы</a><a href=\"fiyatlar.html#kurum\">Пакет для учреждений Netice</a>",
   "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
  },
+ "ca8292e1f0965224": {
+  "c": "Для повседневной работы интернет не нужен. Ваши записи к нам не попадают, и мы не можем их видеть.",
+  "tr": "Günlük işler için internet gerekmez. Kayıtlarınız bize gelmez, biz de göremeyiz."
+ },
  "cac17ea3c2ccd8d7": {
   "c": "Главный экран программы Netice для компьютера: последние экзамены, классы и ярлыки",
   "tr": "Netice bilgisayar programı ana sayfası: son sınavlar, sınıflar ve kısayollar"
@@ -4106,6 +4130,10 @@
  "ee0cc6dae23b745f": {
   "c": "Теория, конспекты и выжимки по 185 экзаменам",
   "tr": "185 sınavın konu anlatımı, özet ve hap bilgisi"
+ },
+ "ee8812800b69be97": {
+  "c": "Да. Программа работает на 15 языках и не требует учётной записи, существующей только в Турции. Подробное руководство есть на турецком и английском, краткое на 15 языках. Отправка SMS ещё не проверялась с настоящей учётной записью; проверим её вместе во время испытаний.",
+  "tr": "Evet. Program 15 dilde açılır; Türkiye'ye özel bir hesap gerektirmez. Ayrıntılı kılavuz Türkçe ve İngilizce, kısa kılavuz 15 dildedir. SMS bağlantıları henüz gerçek hesapla denenmedi, deneme sürecinde birlikte sınarız."
  },
  "ee8a087bab5a264d": {
   "c": "<span class=\"f-baslik\">Обучение</span><a href=\"rehber.html\">Руководство для учителя</a><a href=\"optik-form.html\">Бесплатный бланк ответов</a><a href=\"kilavuzlar.html\">Руководства пользователя</a><a href=\"akademi.html\">Академия Netice</a><a aria-current=\"page\" href=\"ekranlar.html\">Экраны</a><a href=\"ornek-raporlar.html\">Образцы документов</a><a href=\"ozellikler.html\">Возможности Netice</a><a href=\"neden-netice.html\">Почему Netice?</a>",

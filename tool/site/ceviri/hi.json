@@ -83,6 +83,10 @@
   "c": "<strong>लाइब्रेरी खोज</strong><span>\"हिरासत अवधि\" लिखें और हर आधिकारिक पाठ के संबंधित अनुच्छेद तुरंत दिख जाते हैं।</span>",
   "tr": "<strong>Kütüphanede arama</strong><span>\"Gözaltı süresi\" yazın; tüm resmî metinlerde ilgili maddeler anında listelenir.</span>"
  },
+ "04c478d6d2e2cbf5": {
+  "c": "छात्रों के रिकॉर्ड कंप्यूटर पर एन्क्रिप्ट होकर रहते हैं। लाइसेंस खरीदते और जाँचते समय Microsoft Store से संपर्क होता है; आपके रिकॉर्ड नहीं भेजे जाते। अगर आप चाहते हैं कि छात्र संस्थान की साइट पर अपने अंक देखें, तो इसके लिए बना एन्क्रिप्टेड पैकेज आप ख़ुद साइट पर डालते हैं।",
+  "tr": "Öğrenci kayıtları bilgisayarda şifreli saklanır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez. Öğrenciler notlarını kurumun sitesinden görsün isterseniz, bunun için hazırlanan şifreli paketi siteye siz yüklersiniz."
+ },
  "04f489411bad73ff": {
   "c": "शिक्षक उम्मीदवारों के लिए शिक्षा विज्ञान, MEB विधान, और 25 ÖABT शाखाओं का विषय ज्ञान और विषय शिक्षण।",
   "tr": "Öğretmen adayları için eğitim bilimleri, MEB mevzuatı ve 25 ÖABT branşının alan bilgisi ile alan eğitimi."
@@ -106,6 +110,10 @@
  "05eaf0bbb1044d49": {
   "c": "इंस्टॉलेशन",
   "tr": "Kurulum"
+ },
+ "0615e96063d07c96": {
+  "c": "सिर्फ़ लाइसेंस खरीदने और जाँचने के लिए",
+  "tr": "Yalnız lisans alma ve denetimi için"
  },
  "0620bc0b38c27ffb": {
   "c": "एक A4 पर चार पत्रक; 10–20 प्रश्नों वाले कक्षा क्विज़ में काग़ज़ बचाता है।",
@@ -734,6 +742,10 @@
  "27a63cddd1565592": {
   "c": "दस टैब: शुरुआत, मेरी परीक्षा, संगठन, गलतियाँ और भ्रांतियाँ, विधान, पाठ, मुख्य तथ्य, प्रश्न बैंक, शब्दावली और करियर।",
   "tr": "On sekme: Başla, Sınavım, Teşkilatlar, Hatalar ve yanlışlar, Mevzuat, Ders anlatımları, Hap bilgiler, Soru bankası, Sözlük ve Kariyer."
+ },
+ "27ad54852717fa30": {
+  "c": "उधार, वापसी, स्टॉक जाँच और रिपोर्ट बिना इंटरनेट चलते हैं। सिर्फ़ ISBN से पुस्तक की जानकारी, ऑनलाइन पूर्वावलोकन, ईमेल और SMS को इंटरनेट चाहिए; इस्तेमाल करना या न करना आप पर है। लाइसेंस खरीदते और जाँचते समय Microsoft Store से संपर्क होता है; आपके रिकॉर्ड नहीं भेजे जाते।",
+  "tr": "Ödünç, iade, sayım ve raporlar internetsiz çalışır. Yalnız ISBN ile kitap bilgisi arama, çevrimiçi ön izleme, e-posta ve SMS internet ister; kullanıp kullanmamak size kalır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "2800f03ef4621b98": {
   "c": "पुस्तक स्कैन करें, सदस्य चुनें, हो गया। देर वाली, आरक्षित और शेल्फ़ से ग़ायब पुस्तकें अपने आप सूची में आती हैं।",
@@ -1951,6 +1963,10 @@
   "c": "स्कूल, कोचिंग, प्रशिक्षण केंद्र, संघ और ट्रस्ट के लिए: परीक्षा पढ़ने के लिए Netice, पुस्तकालय के लिए Netice Kitabe, छात्र जानकारी के लिए Netice Künye। आपके रिकॉर्ड आपके संस्थान में रहते हैं।",
   "tr": "Okul, kurs, eğitim merkezi, dernek ve vakıflar için: sınav okuma Netice, kütüphane programı Netice Kitabe, öğrenci bilgi sistemi Netice Künye. Kayıtlarınız kurumunuzda kalır."
  },
+ "6faf9d24f7616950": {
+  "c": "सिर्फ़ ISBN खोज, ऑनलाइन पूर्वावलोकन, ईमेल, SMS और लाइसेंस के लिए",
+  "tr": "Yalnız ISBN sorgusu, çevrimiçi ön izleme, e-posta, SMS ve lisans için"
+ },
  "6fc635205241b010": {
   "c": "परीक्षाएँ और करियर",
   "tr": "Sınav ve kariyer"
@@ -2598,6 +2614,10 @@
  "92504b988747a40e": {
   "c": "<b>r = (ऊपरी समूह में सही का अनुपात) − (निचले समूह में सही का अनुपात)</b>।",
   "tr": "<b>r = (üst grupta doğru yapanların oranı) − (alt grupta doğru yapanların oranı)</b>."
+ },
+ "925d20ad1d9f1f0b": {
+  "c": "ISBN से पुस्तक की जानकारी और आवरण खोजना, ऑनलाइन पूर्वावलोकन, ईमेल और SMS। इन्हें इस्तेमाल करना ज़रूरी नहीं है। लाइसेंस खरीदते और जाँचते समय Microsoft Store से संपर्क होता है; आपके रिकॉर्ड नहीं भेजे जाते।",
+  "tr": "ISBN ile kitap bilgisi ve kapak arama, çevrimiçi ön izleme, e-posta ve SMS. Kullanmak zorunda değilsiniz. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "926fa0bcab6d26d6": {
   "c": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/parents.png\" width=\"44\">अभिभावक और सहकर्मी",
@@ -3503,6 +3523,10 @@
   "c": "<span class=\"f-baslik\">संस्थान</span><a href=\"kurumlar.html\">संस्थानों के लिए</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">गाइड और प्रश्न</a><a href=\"fiyatlar.html#kurum\">Netice संस्थान पैकेज</a>",
   "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
  },
+ "ca8292e1f0965224": {
+  "c": "रोज़ के काम के लिए इंटरनेट नहीं चाहिए। आपके रिकॉर्ड हम तक नहीं आते और हम उन्हें देख नहीं सकते।",
+  "tr": "Günlük işler için internet gerekmez. Kayıtlarınız bize gelmez, biz de göremeyiz."
+ },
  "cac17ea3c2ccd8d7": {
   "c": "Netice डेस्कटॉप प्रोग्राम होम स्क्रीन: हाल की परीक्षाएँ, कक्षाएँ और शॉर्टकट",
   "tr": "Netice bilgisayar programı ana sayfası: son sınavlar, sınıflar ve kısayollar"
@@ -4114,6 +4138,10 @@
  "ee0cc6dae23b745f": {
   "c": "185 परीक्षाओं के विषय पाठ, सारांश और मुख्य तथ्य",
   "tr": "185 sınavın konu anlatımı, özet ve hap bilgisi"
+ },
+ "ee8812800b69be97": {
+  "c": "हाँ। प्रोग्राम 15 भाषाओं में खुलता है; इसे तुर्की के किसी ख़ास खाते की ज़रूरत नहीं। विस्तृत गाइड तुर्की और अंग्रेज़ी में, छोटी गाइड 15 भाषाओं में है। SMS कनेक्शन अभी असली खाते से नहीं आज़माया गया है; परीक्षण के दौरान साथ मिलकर जाँचेंगे।",
+  "tr": "Evet. Program 15 dilde açılır; Türkiye'ye özel bir hesap gerektirmez. Ayrıntılı kılavuz Türkçe ve İngilizce, kısa kılavuz 15 dildedir. SMS bağlantıları henüz gerçek hesapla denenmedi, deneme sürecinde birlikte sınarız."
  },
  "ee8a087bab5a264d": {
   "c": "<span class=\"f-baslik\">सीखें</span><a href=\"rehber.html\">शिक्षक गाइड</a><a href=\"optik-form.html\">मुफ़्त उत्तर पत्रक</a><a href=\"kilavuzlar.html\">उपयोग गाइड</a><a href=\"akademi.html\">Netice अकादमी</a><a aria-current=\"page\" href=\"ekranlar.html\">स्क्रीन</a><a href=\"ornek-raporlar.html\">नमूना दस्तावेज़</a><a href=\"ozellikler.html\">Netice की सुविधाएँ</a><a href=\"neden-netice.html\">Netice क्यों?</a>",

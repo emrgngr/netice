@@ -83,6 +83,10 @@
   "c": "<strong>Recherche dans la bibliothèque</strong><span>Tapez « durée de garde à vue » : les articles concernés de tous les textes officiels s'affichent aussitôt.</span>",
   "tr": "<strong>Kütüphanede arama</strong><span>\"Gözaltı süresi\" yazın; tüm resmî metinlerde ilgili maddeler anında listelenir.</span>"
  },
+ "04c478d6d2e2cbf5": {
+  "c": "Les dossiers des élèves sont chiffrés sur l'ordinateur. Le Microsoft Store est contacté lors de l’achat et de la vérification de la licence ; vos fiches ne sont pas envoyées. Si vous voulez que les élèves voient leurs notes sur le site de l'établissement, vous y déposez vous-même le paquet chiffré préparé à cet effet.",
+  "tr": "Öğrenci kayıtları bilgisayarda şifreli saklanır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez. Öğrenciler notlarını kurumun sitesinden görsün isterseniz, bunun için hazırlanan şifreli paketi siteye siz yüklersiniz."
+ },
  "04f489411bad73ff": {
   "c": "Sciences de l'éducation, réglementation du MEB, ainsi que connaissances disciplinaires et didactique pour 25 spécialités de l'ÖABT, pour les futurs enseignants.",
   "tr": "Öğretmen adayları için eğitim bilimleri, MEB mevzuatı ve 25 ÖABT branşının alan bilgisi ile alan eğitimi."
@@ -106,6 +110,10 @@
  "05eaf0bbb1044d49": {
   "c": "Installation",
   "tr": "Kurulum"
+ },
+ "0615e96063d07c96": {
+  "c": "Seulement pour l'achat et la vérification de la licence",
+  "tr": "Yalnız lisans alma ve denetimi için"
  },
  "0620bc0b38c27ffb": {
   "c": "Quatre grilles sur une feuille A4 ; économise du papier pour les quiz de 10 à 20 questions en classe.",
@@ -730,6 +738,10 @@
  "27a63cddd1565592": {
   "c": "Dix onglets : Démarrer, Mon concours, Institutions, Erreurs et idées reçues, Législation, Cours, Fiches essentielles, Banque de questions, Glossaire et Carrière.",
   "tr": "On sekme: Başla, Sınavım, Teşkilatlar, Hatalar ve yanlışlar, Mevzuat, Ders anlatımları, Hap bilgiler, Soru bankası, Sözlük ve Kariyer."
+ },
+ "27ad54852717fa30": {
+  "c": "Prêts, retours, inventaire et rapports fonctionnent sans Internet. Seuls la recherche par ISBN, l'aperçu en ligne, l'e-mail et les SMS en ont besoin ; libre à vous de les utiliser ou non. Le Microsoft Store est contacté lors de l’achat et de la vérification de la licence ; vos fiches ne sont pas envoyées.",
+  "tr": "Ödünç, iade, sayım ve raporlar internetsiz çalışır. Yalnız ISBN ile kitap bilgisi arama, çevrimiçi ön izleme, e-posta ve SMS internet ister; kullanıp kullanmamak size kalır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "2800f03ef4621b98": {
   "c": "Scannez le livre, choisissez le membre, c'est fait. Retards, réservations et manques en rayon sont listés automatiquement.",
@@ -1943,6 +1955,10 @@
   "c": "Pour écoles, cours, centres de formation, associations et fondations : Netice pour lire les examens, Netice Kitabe pour la bibliothèque, Netice Künye pour les dossiers des élèves. Vos données restent chez vous.",
   "tr": "Okul, kurs, eğitim merkezi, dernek ve vakıflar için: sınav okuma Netice, kütüphane programı Netice Kitabe, öğrenci bilgi sistemi Netice Künye. Kayıtlarınız kurumunuzda kalır."
  },
+ "6faf9d24f7616950": {
+  "c": "Seulement pour la recherche ISBN, l'aperçu en ligne, l'e-mail, les SMS et la licence",
+  "tr": "Yalnız ISBN sorgusu, çevrimiçi ön izleme, e-posta, SMS ve lisans için"
+ },
  "6fc635205241b010": {
   "c": "Concours et carrière",
   "tr": "Sınav ve kariyer"
@@ -2586,6 +2602,10 @@
  "92504b988747a40e": {
   "c": "<b>r = (proportion de bonnes réponses dans le groupe supérieur) − (proportion de bonnes réponses dans le groupe inférieur)</b>.",
   "tr": "<b>r = (üst grupta doğru yapanların oranı) − (alt grupta doğru yapanların oranı)</b>."
+ },
+ "925d20ad1d9f1f0b": {
+  "c": "Recherche des informations et de la couverture par ISBN, aperçu en ligne, e-mail et SMS. Vous n'êtes pas obligé de les utiliser. Le Microsoft Store est contacté lors de l’achat et de la vérification de la licence ; vos fiches ne sont pas envoyées.",
+  "tr": "ISBN ile kitap bilgisi ve kapak arama, çevrimiçi ön izleme, e-posta ve SMS. Kullanmak zorunda değilsiniz. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "92c491b59d05b302": {
   "c": "KPSS · YKS · LGS · ALES · DGS · YDS · ÖABT",
@@ -3475,6 +3495,10 @@
   "c": "<span class=\"f-baslik\">Établissements</span><a href=\"kurumlar.html\">Pour les établissements</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Guides et questions</a><a href=\"fiyatlar.html#kurum\">Offre institution Netice</a>",
   "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
  },
+ "ca8292e1f0965224": {
+  "c": "Le travail quotidien ne demande pas Internet. Vos données ne nous parviennent pas et nous ne pouvons pas les voir.",
+  "tr": "Günlük işler için internet gerekmez. Kayıtlarınız bize gelmez, biz de göremeyiz."
+ },
  "cac17ea3c2ccd8d7": {
   "c": "Accueil du logiciel Netice sur ordinateur : derniers examens, classes et raccourcis",
   "tr": "Netice bilgisayar programı ana sayfası: son sınavlar, sınıflar ve kısayollar"
@@ -4078,6 +4102,10 @@
  "ee0cc6dae23b745f": {
   "c": "Cours, résumés et fiches essentielles pour 185 examens",
   "tr": "185 sınavın konu anlatımı, özet ve hap bilgisi"
+ },
+ "ee8812800b69be97": {
+  "c": "Oui. Le logiciel s'ouvre en 15 langues et ne demande aucun compte propre à la Turquie. Le guide détaillé est en turc et en anglais, le guide court en 15 langues. L'envoi de SMS n'a pas encore été testé avec un vrai compte ; nous le vérifierons ensemble pendant l'essai.",
+  "tr": "Evet. Program 15 dilde açılır; Türkiye'ye özel bir hesap gerektirmez. Ayrıntılı kılavuz Türkçe ve İngilizce, kısa kılavuz 15 dildedir. SMS bağlantıları henüz gerçek hesapla denenmedi, deneme sürecinde birlikte sınarız."
  },
  "ee8a087bab5a264d": {
   "c": "<span class=\"f-baslik\">Apprendre</span><a href=\"rehber.html\">Guide de l'enseignant</a><a href=\"optik-form.html\">Grille de réponses gratuite</a><a href=\"kilavuzlar.html\">Guides d'utilisation</a><a href=\"akademi.html\">Netice Académie</a><a aria-current=\"page\" href=\"ekranlar.html\">Écrans</a><a href=\"ornek-raporlar.html\">Exemples de documents</a><a href=\"ozellikler.html\">Fonctionnalités de Netice</a><a href=\"neden-netice.html\">Pourquoi Netice ?</a>",

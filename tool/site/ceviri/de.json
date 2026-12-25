@@ -83,6 +83,10 @@
   "c": "<strong>Suche in der Bibliothek</strong><span>Geben Sie „Dauer des Gewahrsams“ ein; die passenden Artikel aller amtlichen Texte erscheinen sofort.</span>",
   "tr": "<strong>Kütüphanede arama</strong><span>\"Gözaltı süresi\" yazın; tüm resmî metinlerde ilgili maddeler anında listelenir.</span>"
  },
+ "04c478d6d2e2cbf5": {
+  "c": "Schülerdaten werden verschlüsselt auf dem Computer gespeichert. Beim Kauf und bei der Prüfung der Lizenz wird der Microsoft Store kontaktiert; Ihre Datensätze werden nicht gesendet. Sollen Schüler ihre Noten auf der Website der Einrichtung sehen, laden Sie das dafür erstellte verschlüsselte Paket selbst hoch.",
+  "tr": "Öğrenci kayıtları bilgisayarda şifreli saklanır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez. Öğrenciler notlarını kurumun sitesinden görsün isterseniz, bunun için hazırlanan şifreli paketi siteye siz yüklersiniz."
+ },
  "04f489411bad73ff": {
   "c": "Erziehungswissenschaften, MEB-Vorschriften sowie Fachwissen und Fachdidaktik für 25 ÖABT-Fächer, für angehende Lehrkräfte.",
   "tr": "Öğretmen adayları için eğitim bilimleri, MEB mevzuatı ve 25 ÖABT branşının alan bilgisi ile alan eğitimi."
@@ -106,6 +110,10 @@
  "05eaf0bbb1044d49": {
   "c": "Installation",
   "tr": "Kurulum"
+ },
+ "0615e96063d07c96": {
+  "c": "Nur für Kauf und Prüfung der Lizenz",
+  "tr": "Yalnız lisans alma ve denetimi için"
  },
  "0620bc0b38c27ffb": {
   "c": "Vier Bögen auf einem A4; spart Papier bei Quizzen mit 10–20 Fragen im Unterricht.",
@@ -730,6 +738,10 @@
  "27a63cddd1565592": {
   "c": "Zehn Reiter: Start, Meine Prüfung, Organisationen, Fehler und Irrtümer, Rechtsvorschriften, Lektionen, Kurzwissen, Fragenbank, Glossar und Karriere.",
   "tr": "On sekme: Başla, Sınavım, Teşkilatlar, Hatalar ve yanlışlar, Mevzuat, Ders anlatımları, Hap bilgiler, Soru bankası, Sözlük ve Kariyer."
+ },
+ "27ad54852717fa30": {
+  "c": "Ausleihe, Rückgabe, Inventur und Berichte funktionieren ohne Internet. Nur die ISBN-Suche, die Online-Vorschau, E-Mail und SMS brauchen es; ob Sie sie nutzen, entscheiden Sie. Beim Kauf und bei der Prüfung der Lizenz wird der Microsoft Store kontaktiert; Ihre Datensätze werden nicht gesendet.",
+  "tr": "Ödünç, iade, sayım ve raporlar internetsiz çalışır. Yalnız ISBN ile kitap bilgisi arama, çevrimiçi ön izleme, e-posta ve SMS internet ister; kullanıp kullanmamak size kalır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "2800f03ef4621b98": {
   "c": "Buch scannen, Mitglied wählen, fertig. Überfällige und vorgemerkte Bücher sowie Lücken im Regal werden automatisch aufgelistet.",
@@ -1939,6 +1951,10 @@
   "c": "Für Schulen, Kurse, Bildungszentren, Vereine und Stiftungen: Netice zum Auslesen von Prüfungen, Netice Kitabe für die Bibliothek, Netice Künye für Schülerdaten. Ihre Daten bleiben in Ihrer Einrichtung.",
   "tr": "Okul, kurs, eğitim merkezi, dernek ve vakıflar için: sınav okuma Netice, kütüphane programı Netice Kitabe, öğrenci bilgi sistemi Netice Künye. Kayıtlarınız kurumunuzda kalır."
  },
+ "6faf9d24f7616950": {
+  "c": "Nur für ISBN-Suche, Online-Vorschau, E-Mail, SMS und die Lizenz",
+  "tr": "Yalnız ISBN sorgusu, çevrimiçi ön izleme, e-posta, SMS ve lisans için"
+ },
  "6fc635205241b010": {
   "c": "Prüfung und Karriere",
   "tr": "Sınav ve kariyer"
@@ -2582,6 +2598,10 @@
  "92504b988747a40e": {
   "c": "<b>r = (Anteil richtiger Antworten in der Obergruppe) − (Anteil richtiger Antworten in der Untergruppe)</b>.",
   "tr": "<b>r = (üst grupta doğru yapanların oranı) − (alt grupta doğru yapanların oranı)</b>."
+ },
+ "925d20ad1d9f1f0b": {
+  "c": "Buchdaten und Cover per ISBN suchen, Online-Vorschau, E-Mail und SMS. Sie müssen diese Funktionen nicht nutzen. Beim Kauf und bei der Prüfung der Lizenz wird der Microsoft Store kontaktiert; Ihre Datensätze werden nicht gesendet.",
+  "tr": "ISBN ile kitap bilgisi ve kapak arama, çevrimiçi ön izleme, e-posta ve SMS. Kullanmak zorunda değilsiniz. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "92c491b59d05b302": {
   "c": "KPSS · YKS · LGS · ALES · DGS · YDS · ÖABT",
@@ -3471,6 +3491,10 @@
   "c": "<span class=\"f-baslik\">Einrichtungen</span><a href=\"kurumlar.html\">Für Einrichtungen</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Anleitungen und Fragen</a><a href=\"fiyatlar.html#kurum\">Netice Einrichtungspaket</a>",
   "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
  },
+ "ca8292e1f0965224": {
+  "c": "Für die tägliche Arbeit ist kein Internet nötig. Ihre Daten gelangen nicht zu uns, und wir können sie nicht sehen.",
+  "tr": "Günlük işler için internet gerekmez. Kayıtlarınız bize gelmez, biz de göremeyiz."
+ },
  "cac17ea3c2ccd8d7": {
   "c": "Startbildschirm des Netice-Computerprogramms: letzte Prüfungen, Klassen und Verknüpfungen",
   "tr": "Netice bilgisayar programı ana sayfası: son sınavlar, sınıflar ve kısayollar"
@@ -4074,6 +4098,10 @@
  "ee0cc6dae23b745f": {
   "c": "Themenerklärungen, Zusammenfassungen und Kurzwissen für 185 Prüfungen",
   "tr": "185 sınavın konu anlatımı, özet ve hap bilgisi"
+ },
+ "ee8812800b69be97": {
+  "c": "Ja. Das Programm läuft in 15 Sprachen und braucht kein Konto, das es nur in der Türkei gibt. Die ausführliche Anleitung gibt es auf Türkisch und Englisch, die Kurzanleitung in 15 Sprachen. SMS-Verbindungen wurden noch nicht mit einem echten Konto getestet; das prüfen wir gemeinsam in der Testphase.",
+  "tr": "Evet. Program 15 dilde açılır; Türkiye'ye özel bir hesap gerektirmez. Ayrıntılı kılavuz Türkçe ve İngilizce, kısa kılavuz 15 dildedir. SMS bağlantıları henüz gerçek hesapla denenmedi, deneme sürecinde birlikte sınarız."
  },
  "ee8a087bab5a264d": {
   "c": "<span class=\"f-baslik\">Lernen</span><a href=\"rehber.html\">Leitfaden für Lehrkräfte</a><a href=\"optik-form.html\">Kostenloser Antwortbogen</a><a href=\"kilavuzlar.html\">Benutzerhandbücher</a><a href=\"akademi.html\">Netice Akademie</a><a aria-current=\"page\" href=\"ekranlar.html\">Bildschirme</a><a href=\"ornek-raporlar.html\">Beispieldokumente</a><a href=\"ozellikler.html\">Netice-Funktionen</a><a href=\"neden-netice.html\">Warum Netice?</a>",
