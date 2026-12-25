@@ -1,7 +1,7 @@
 {
   "ad": "Português",
   "baslik": "Guias e perguntas frequentes",
-  "giris": "Descarregue os guias do Netice Kitabe (biblioteca) e do Netice Künye (registos de alunos) e encontre respostas às perguntas mais comuns. Os guias são gratuitos e não exigem registo.",
+  "giris": "Descarregue os guias dos programas Netice para instituições, veja os vídeos e encontre respostas às perguntas mais comuns. Os guias são gratuitos e não exigem registo.",
   "kilavuz": "guia de utilização",
   "kitabe": "Instalação, livros e membros, empréstimos e devoluções, leitura de códigos de barras com o telemóvel, inventário, estatísticas, cópias de segurança e resolução de problemas, com imagens do ecrã.",
   "kunye": "Instalação, ficha do aluno, notas, histórico escolar, estatísticas, consulta de notas, permissões, cópias de segurança e resolução de problemas, com imagens do ecrã.",
@@ -12,36 +12,210 @@
   "sss": "Perguntas frequentes",
   "yaz": "Se a sua pergunta não está aqui, escreva-nos.",
   "kitabe_sss": [
-    ["Precisa de internet?", "Não. Empréstimos, devoluções, inventário, relatórios, impressão e cópias de segurança funcionam sem ligação. Só a pesquisa de livros por ISBN, as pré-visualizações online, o e-mail e os SMS usam a internet, e a utilização é opcional. A Microsoft Store é contatada na compra e na verificação da licença; seus registros não são enviados."],
-    ["Onde ficam os nossos registos?", "No computador onde o programa está instalado. Não são enviados para nós nem para outro servidor. A pasta de registos e as cópias não são cifradas, por isso proteja o computador e a pen USB de pessoas não autorizadas."],
-    ["Podemos usar o nosso nome e logótipo?", "Sim. No primeiro arranque indica o nome da instituição e da unidade, o logótipo e a cor. Aparecem nos ecrãs, cartões de membro, relatórios e documentos."],
-    ["Que línguas estão disponíveis?", "Turco, inglês, francês, árabe, azeri, russo, espanhol, alemão, indonésio, português, chinês, hindi, urdu, persa e usbeque. Nenhum falante nativo verificou ainda as traduções, por isso leia os documentos oficiais antes de os usar."],
-    ["Funciona no Mac?", "A versão para Mac chega em breve. Por enquanto, funciona no Windows 10 e 11."],
-    ["Temos de escrever de novo a lista de livros?", "Não. Pode importar livros e membros do Excel e registos de livros de um ficheiro MARC 21. Nada é guardado sem a sua aprovação."],
-    ["Pode ser usado em vários computadores?", "Sim. O programa é instalado num computador e os outros ligam-se pelo navegador na rede da instituição. Essa ligação não é cifrada; ative-a apenas numa rede segura."],
-    ["Em que formatos podemos guardar listas e documentos?", "Em Word, PDF e Excel, um a um ou em conjunto. Cada documento leva o nome e o logótipo da instituição e, no fim, o nome de quem o obteve e a data."],
-    ["Quem define as permissões dos funcionários e a atividade fica registada?", "Só o administrador abre contas; pode definir uma data final, prolongar o acesso ou cancelá-lo de imediato. Pesquisas, registos abertos e documentos obtidos ficam anotados com o nome da pessoa. Só o administrador vê esse registo, que não pode ser apagado no programa."],
-    ["É preciso comprar um leitor de códigos de barras?", "Não. Basta a câmara do telemóvel, sem instalar nenhuma aplicação. O telemóvel e o computador têm de estar na mesma rede. O navegador mostra um aviso na primeira ligação."],
-    ["E se o computador avariar ou for substituído?", "O programa faz cópias de segurança automáticas. Escolha uma pen USB ou uma pasta de rede como segundo local. No computador novo, instale o programa e restaure a última cópia."],
-    ["E se esquecermos a palavra-passe de administrador?", "Pode criar uma palavra-passe temporária no computador onde o programa está instalado. Os passos estão no guia, na parte de resolução de problemas."],
-    ["Porque é que o Windows mostra um aviso na instalação?", "O instalador ainda não está assinado com um certificado de editor pago. Descarregue-o apenas pela ligação que lhe enviamos. No aviso, escolha Mais informações e depois Executar mesmo assim."],
-    ["Quanto custa?", "Você testa todos os recursos por 60 dias; depois, o básico continua gratuito. O Netice Kitabe Pro custa 1.990 TL por ano por instituição, ou 79 dólares americanos fora da Turquia."]
+    [
+      "Precisa de internet?",
+      "Não. Empréstimos, devoluções, inventário, relatórios, impressão e cópias de segurança funcionam sem ligação. Só a pesquisa de livros por ISBN, as pré-visualizações online, o e-mail e os SMS usam a internet, e a utilização é opcional. A Microsoft Store é contatada na compra e na verificação da licença; seus registros não são enviados."
+    ],
+    [
+      "Onde ficam os nossos registos?",
+      "No computador onde o programa está instalado. Não são enviados para nós nem para outro servidor. A pasta de registos e as cópias não são cifradas, por isso proteja o computador e a pen USB de pessoas não autorizadas."
+    ],
+    [
+      "Podemos usar o nosso nome e logótipo?",
+      "Sim. No primeiro arranque indica o nome da instituição e da unidade, o logótipo e a cor. Aparecem nos ecrãs, cartões de membro, relatórios e documentos."
+    ],
+    [
+      "Que línguas estão disponíveis?",
+      "Turco, inglês, francês, árabe, azeri, russo, espanhol, alemão, indonésio, português, chinês, hindi, urdu, persa e usbeque. Nenhum falante nativo verificou ainda as traduções, por isso leia os documentos oficiais antes de os usar."
+    ],
+    [
+      "Funciona no Mac?",
+      "A versão para Mac chega em breve. Por enquanto, funciona no Windows 10 e 11."
+    ],
+    [
+      "Temos de escrever de novo a lista de livros?",
+      "Não. Pode importar livros e membros do Excel e registos de livros de um ficheiro MARC 21. Nada é guardado sem a sua aprovação."
+    ],
+    [
+      "Pode ser usado em vários computadores?",
+      "Sim. O programa é instalado num computador e os outros ligam-se pelo navegador na rede da instituição. A ligação dos funcionários é cifrada; ainda assim, abra o programa apenas à rede da instituição, não à internet."
+    ],
+    [
+      "Em que formatos podemos guardar listas e documentos?",
+      "Em Word, PDF e Excel, um a um ou em conjunto. Cada documento leva o nome e o logótipo da instituição e, no fim, o nome de quem o obteve e a data."
+    ],
+    [
+      "Quem define as permissões dos funcionários e a atividade fica registada?",
+      "Só o administrador abre contas; pode definir uma data final, prolongar o acesso ou cancelá-lo de imediato. Pesquisas, registos abertos e documentos obtidos ficam anotados com o nome da pessoa. Só o administrador vê esse registo, que não pode ser apagado no programa."
+    ],
+    [
+      "É preciso comprar um leitor de códigos de barras?",
+      "Não. Basta a câmara do telemóvel, sem instalar nenhuma aplicação. O telemóvel e o computador têm de estar na mesma rede. O navegador mostra um aviso na primeira ligação."
+    ],
+    [
+      "E se o computador avariar ou for substituído?",
+      "O programa faz cópias de segurança automáticas. Escolha uma pen USB ou uma pasta de rede como segundo local. No computador novo, instale o programa e restaure a última cópia."
+    ],
+    [
+      "E se esquecermos a palavra-passe de administrador?",
+      "Pode criar uma palavra-passe temporária no computador onde o programa está instalado. Os passos estão no guia, na parte de resolução de problemas."
+    ],
+    [
+      "Porque é que o Windows mostra um aviso na instalação?",
+      "O instalador ainda não está assinado com um certificado de editor pago. Descarregue-o apenas pela ligação que lhe enviamos. No aviso, escolha Mais informações e depois Executar mesmo assim."
+    ],
+    [
+      "Quanto custa?",
+      "Você testa todos os recursos por 60 dias; depois, o básico continua gratuito. O Netice Kitabe Pro custa 1.990 TL por ano por instituição, ou 79 dólares americanos fora da Turquia."
+    ]
   ],
   "kunye_sss": [
-    ["Precisa de internet?", "Não. O trabalho do dia a dia não precisa de internet. A Microsoft Store é contatada na compra e na verificação da licença; seus registros não são enviados."],
-    ["Onde ficam os dados dos alunos e estão cifrados?", "No computador onde o programa está instalado. Dados pessoais, fotografias e anexos são cifrados, também nas cópias de segurança. Os ficheiros guardados em Word, PDF ou Excel e os documentos impressos não são cifrados; proteja-os à parte."],
-    ["Para quem é?", "Para escolas, universidades, centros de cursos, residências e unidades de formação contínua ou de estágio. As secções adaptam-se ao tipo de instituição escolhido. Ecrãs e documentos levam o seu nome e logótipo."],
-    ["Podemos definir o nosso sistema de notas?", "Sim. Define o peso dos exames, a nota máxima, a nota de aprovação, a recuperação e as menções. As escalas de 100, 20 e 10, o GPA de 4 e a escala de 1 a 6 já vêm prontas."],
-    ["Que documentos e estatísticas podemos obter?", "Históricos escolares, boletins, declarações de aluno e notas informativas, além de relatórios de notas, faltas e comparação de turmas. Também pode criar estatísticas para a sua própria pergunta."],
-    ["Como é que os alunos veem as notas?", "Com o número de aluno e um código que lhes entrega, e apenas as próprias notas. Na instituição usam a rede Wi-Fi. Para consulta a partir de fora, o programa prepara um pacote cifrado que a instituição coloca no seu próprio site. Esta função vem desligada."],
-    ["Que línguas estão disponíveis?", "Turco, inglês, francês, árabe, azeri, russo, espanhol, alemão, indonésio, português, chinês, hindi, urdu, persa e usbeque. Nenhum falante nativo verificou ainda as traduções, por isso leia os documentos oficiais antes de os usar."],
-    ["Funciona no Mac?", "A versão para Mac chega em breve. Por enquanto, funciona no Windows 10 e 11."],
-    ["Em que formatos podemos guardar listas e documentos?", "Em Word, PDF e Excel, um a um ou em conjunto. Cada documento leva o nome e o logótipo da instituição e, no fim, o nome de quem o obteve e a data."],
-    ["Quem define as permissões dos funcionários e a atividade fica registada?", "Só o administrador abre contas; pode definir uma data final, prolongar o acesso ou cancelá-lo de imediato. Pesquisas, registos abertos e documentos obtidos ficam anotados com o nome da pessoa. Só o administrador vê esse registo, que não pode ser apagado no programa."],
-    ["Podemos importar as nossas listas do Excel?", "Sim. O programa reconhece os títulos mais comuns e o resto é associado por si. Primeiro faz um teste e mostra as linhas com erros; só guarda com a sua aprovação."],
-    ["Pode ser usado em vários computadores?", "Sim. Os outros computadores ligam-se pela rede da instituição com ligação cifrada. Cada utilizador vê apenas as secções permitidas."],
-    ["E se o computador avariar?", "Abre a última cópia num computador novo com o código de recuperação. Se o código se perder, ninguém consegue abrir os registos, nem nós. Imprima-o no primeiro dia e guarde-o fechado à chave, longe das cópias."],
-    ["O que fazer antes de introduzir dados reais?", "Obtenha a autorização escrita da instituição e cumpra as obrigações de proteção de dados do seu país. Até lá, experimente com os registos de exemplo, de pessoas inventadas."],
-    ["Como podemos obtê-lo?", "Você testa todos os recursos por 60 dias. Depois, a licença custa 4.990 TL por ano por instituição, ou 149 dólares americanos fora da Turquia. A licença é vendida apenas na Microsoft Store."]
-  ]
+    [
+      "Precisa de internet?",
+      "Não. O trabalho do dia a dia não precisa de internet. A Microsoft Store é contatada na compra e na verificação da licença; seus registros não são enviados."
+    ],
+    [
+      "Onde ficam os dados dos alunos e estão cifrados?",
+      "No computador onde o programa está instalado. Dados pessoais, fotografias e anexos são cifrados, também nas cópias de segurança. Os ficheiros guardados em Word, PDF ou Excel e os documentos impressos não são cifrados; proteja-os à parte."
+    ],
+    [
+      "Para quem é?",
+      "Para escolas, universidades, centros de cursos, residências e unidades de formação contínua ou de estágio. As secções adaptam-se ao tipo de instituição escolhido. Ecrãs e documentos levam o seu nome e logótipo."
+    ],
+    [
+      "Podemos definir o nosso sistema de notas?",
+      "Sim. Define o peso dos exames, a nota máxima, a nota de aprovação, a recuperação e as menções. As escalas de 100, 20 e 10, o GPA de 4 e a escala de 1 a 6 já vêm prontas."
+    ],
+    [
+      "Que documentos e estatísticas podemos obter?",
+      "Históricos escolares, boletins, declarações de aluno e notas informativas, além de relatórios de notas, faltas e comparação de turmas. Também pode criar estatísticas para a sua própria pergunta."
+    ],
+    [
+      "Como é que os alunos veem as notas?",
+      "Com o número de aluno e um código que lhes entrega, e apenas as próprias notas. Na instituição usam a rede Wi-Fi. Para consulta a partir de fora, o programa prepara um pacote cifrado que a instituição coloca no seu próprio site. Esta função vem desligada."
+    ],
+    [
+      "Que línguas estão disponíveis?",
+      "Turco, inglês, francês, árabe, azeri, russo, espanhol, alemão, indonésio, português, chinês, hindi, urdu, persa e usbeque. Nenhum falante nativo verificou ainda as traduções, por isso leia os documentos oficiais antes de os usar."
+    ],
+    [
+      "Funciona no Mac?",
+      "A versão para Mac chega em breve. Por enquanto, funciona no Windows 10 e 11."
+    ],
+    [
+      "Em que formatos podemos guardar listas e documentos?",
+      "Em Word, PDF e Excel, um a um ou em conjunto. Cada documento leva o nome e o logótipo da instituição e, no fim, o nome de quem o obteve e a data."
+    ],
+    [
+      "Quem define as permissões dos funcionários e a atividade fica registada?",
+      "Não existe uma conta de administrador à parte. Quem tem permissão para gerir utilizadores abre contas, concede permissões pessoa a pessoa, define uma data final ou cancela o acesso de imediato. Pesquisas, registos abertos e documentos obtidos ficam anotados com o nome da pessoa. Só quem tem permissão vê esse registo, e ninguém o pode apagar no programa."
+    ],
+    [
+      "Podemos importar as nossas listas do Excel?",
+      "Sim. O programa reconhece os títulos mais comuns e o resto é associado por si. Primeiro faz um teste e mostra as linhas com erros; só guarda com a sua aprovação."
+    ],
+    [
+      "Pode ser usado em vários computadores?",
+      "Sim. Os outros computadores ligam-se pela rede da instituição com ligação cifrada. Cada utilizador vê apenas as secções permitidas."
+    ],
+    [
+      "E se o computador avariar?",
+      "Abre a última cópia num computador novo com o código de recuperação. Se o código se perder, ninguém consegue abrir os registos, nem nós. Imprima-o no primeiro dia e guarde-o fechado à chave, longe das cópias."
+    ],
+    [
+      "O que fazer antes de introduzir dados reais?",
+      "Obtenha a autorização escrita da instituição e cumpra as obrigações de proteção de dados do seu país. Até lá, experimente com os registos de exemplo, de pessoas inventadas."
+    ],
+    [
+      "Como podemos obtê-lo?",
+      "Você testa todos os recursos por 60 dias. Depois, a licença custa 4.990 TL por ano por instituição, ou 149 dólares americanos fora da Turquia. A licença é vendida apenas na Microsoft Store."
+    ]
+  ],
+  "mihman": "Instalação, entrada e saída de visitantes, marcações, autorizações de longa duração, encomendas e documentos, passagem de turno, lista de evacuação, permissões, rede da instituição e cópias de segurança.",
+  "nizam": "Instalação, pessoal e ausências, elaboração da escala de serviço, alterações à mão, pedidos de troca, documentos, estatísticas, rede da instituição e cópias de segurança.",
+  "tanitim": "Apresentação breve",
+  "egitim": "Vídeo de formação",
+  "videonotu": "Por agora, este vídeo está em:",
+  "yakinda": "Em breve",
+  "mihman_sss": [
+    [
+      "O programa se conecta à internet?",
+      "Não. Os dados ficam no computador onde ele está instalado."
+    ],
+    [
+      "Dá para usar em várias portarias?",
+      "Sim. Ele é instalado em um computador e as outras portarias se conectam pelo navegador na rede da instituição."
+    ],
+    [
+      "Dá para usar em outro idioma ou país?",
+      "Sim, em quinze idiomas. Escolha o país em “Configurações › Instituição”. As regras de dados pessoais mudam de país para país; consulte seu setor jurídico."
+    ],
+    [
+      "É preciso reter o documento?",
+      "Não. Ele é visto, o número é digitado e é devolvido na hora. Nenhuma cópia é guardada."
+    ],
+    [
+      "Um visitante foi embora com o cartão. E agora?",
+      "Registre a saída e marque o cartão como perdido em “Cartões, armários, veículos”."
+    ],
+    [
+      "É preciso um leitor de código de barras?",
+      "Não, o número pode ser digitado. Um leitor que funcione como teclado e leia Code 128 não precisa de ajuste."
+    ],
+    [
+      "Esqueci minha senha.",
+      "Quem gerencia os usuários pode dar uma nova. Se ninguém consegue entrar, clique em “Esqueci minha senha” no computador onde o programa está instalado."
+    ],
+    [
+      "Perdemos o código de recuperação.",
+      "Pegue um novo em “Configurações › Cópias e dados” e faça logo um backup."
+    ],
+    [
+      "Perdem-se registros se faltar energia?",
+      "O que você salva é gravado na hora no disco. Só se perde um formulário não salvo."
+    ],
+    [
+      "Há reconhecimento facial ou de digitais?",
+      "Não. O programa não coleta dados biométricos."
+    ]
+  ],
+  "nizam_sss": [
+    [
+      "Por que um lugar ficou vazio?",
+      "Ninguém atendia às regras naquele dia. Toque no lugar vazio para ver o motivo de cada pessoa. Mesmo assim você pode escolher alguém ou flexibilizar a regra."
+    ],
+    [
+      "Uma pessoa nova recebe plantões demais?",
+      "Não. A cota é calculada a partir da data de entrada."
+    ],
+    [
+      "Alguém ficou indisponível no meio do mês. O que fazer?",
+      "Registre a ausência, toque no plantão mostrado em vermelho e escolha a primeira pessoa da lista. Se a escala estiver publicada, escreva o motivo."
+    ],
+    [
+      "O programa se conecta à internet?",
+      "Não. Os dados ficam no computador onde ele está instalado."
+    ],
+    [
+      "Dá para usar em outro idioma ou país?",
+      "Sim, em quinze idiomas. Escolha o país em “Plano de plantões › Fim de semana e feriados”. As regras de dados pessoais mudam de país para país; consulte seu setor jurídico."
+    ],
+    [
+      "Esqueci minha senha.",
+      "Quem gerencia os usuários pode dar uma nova. Se ninguém consegue entrar, clique em “Esqueci minha senha” no computador onde o programa está instalado."
+    ],
+    [
+      "Perdemos o código de recuperação.",
+      "Pegue um novo em “Configurações › Cópias e dados” e faça logo um backup."
+    ],
+    [
+      "Perdem-se registros se faltar energia?",
+      "O que você salva é gravado na hora no disco. Só se perde um formulário não salvo."
+    ],
+    [
+      "Há reconhecimento facial ou de digitais?",
+      "Não. O programa não coleta dados biométricos."
+    ]
+  ],
+  "giris_videosuz": "Descarregue os guias dos programas Netice para instituições e encontre respostas às perguntas mais comuns. Os guias são gratuitos e não exigem registo."
 }

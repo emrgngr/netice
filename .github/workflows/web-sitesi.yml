@@ -157,6 +157,19 @@ jobs:
           done
           ls build/site/video/tr/akademi_* 2>/dev/null | head -30 || true
 
+      # Kurum programlarının tanıtım ve eğitim videoları (kurum-yardim.html); adları tool/site/kurum_video.txt'te.
+      - name: Kurum programı videoları (kurum-videolari sürümü)
+        if: hashFiles('tool/site/kurum_video.txt') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p build/site/video/kurum
+          gh release download kurum-videolari -D build/site/video/kurum --clobber
+          for f in $(cat tool/site/kurum_video.txt); do
+            [ -s "build/site/video/kurum/$f" ] || { echo "::error::Eksik video dosyası: $f"; exit 1; }
+          done
+
       # Netice Sınav sayfası (/sinav) videoları: telefonda dikey, bilgisayarda yatay (sinav-video.yml hazırlar).
       - name: Netice Sınav videoları (site-sinav sürümü)
         env:

@@ -1,7 +1,7 @@
 {
   "ad": "Azərbaycanca",
   "baslik": "Təlimatlar və tez-tez verilən suallar",
-  "giris": "Netice Kitabe (kitabxana) və Netice Künye (tələbə qeydləri) proqramlarının istifadə təlimatlarını yükləyin, suallarınızın cavabını oxuyun. Təlimatlar pulsuzdur, qeydiyyat tələb olunmur.",
+  "giris": "Netice qurum proqramlarının təlimatlarını yükləyin, videolarına baxın, suallarınızın cavabını oxuyun. Təlimatlar pulsuzdur, qeydiyyat tələb olunmur.",
   "kilavuz": "istifadə təlimatı",
   "kitabe": "Quraşdırma, kitab və üzv qeydi, kitabın verilməsi və qaytarılması, telefonla barkod oxutma, sayım, statistika, ehtiyat nüsxə və problemlərin həlli; ekran görüntüləri ilə.",
   "kunye": "Quraşdırma, tələbə dosyesi, qiymətlər, transkript, statistika, qiymət sorğusu, səlahiyyətlər, ehtiyat nüsxə və problemlərin həlli; ekran görüntüləri ilə.",
@@ -12,36 +12,210 @@
   "sss": "Tez-tez verilən suallar",
   "yaz": "Sualınızın cavabı burada yoxdursa, bizə yazın.",
   "kitabe_sss": [
-    ["İşləməsi üçün internet lazımdır?", "Xeyr. Kitabın verilməsi, qaytarılması, sayım, hesabat, çap və ehtiyat nüsxə internetsiz işləyir. Yalnız ISBN ilə kitab axtarışı, onlayn ön baxış, e-poçt və SMS internetdən istifadə edir. Onlardan istifadə edib-etməmək sizin seçiminizdir. Lisenziya alınarkən və yoxlanarkən Microsoft Store-a qoşulur; qeydləriniz göndərilmir."],
-    ["Qeydlərimiz harada saxlanılır?", "Proqramın quraşdırıldığı kompüterdə. Bizə və ya başqa serverə göndərilmir. Qeyd qovluğu və ehtiyat nüsxələr şifrələnmir, ona görə kompüteri və USB yaddaşı səlahiyyətsiz şəxslərdən qoruyun."],
-    ["Öz adımızdan və loqomuzdan istifadə edə bilərik?", "Bəli. İlk açılışda qurumun və bölmənin adını, loqonu və rəngi daxil edirsiniz. Ekranlar, üzv kartları, hesabatlar və sənədlər bunlarla çıxır."],
-    ["Hansı dillərdə işləyir?", "Türk, ingilis, fransız, ərəb, Azərbaycan, rus, ispan, alman, indoneziya, portuqal, çin, hind, urdu, fars və özbək dillərində. Tərcümələri hələ ana dili daşıyıcısı yoxlamayıb, rəsmi sənədləri istifadədən əvvəl oxuyun."],
-    ["Mac-də işləyir?", "Mac versiyası tezliklə gələcək. Hələlik Windows 10 və 11-də işləyir."],
-    ["Kitab siyahımızı yenidən yazmalıyıq?", "Xeyr. Kitab və üzv siyahılarını Excel-dən, kitab qeydlərini MARC 21 faylından ala bilərsiniz. Siz təsdiqləmədən heç nə yadda saxlanılmır."],
-    ["Bir neçə kompüterdə istifadə edə bilərik?", "Bəli. Proqram bir kompüterə quraşdırılır, digərləri qurumun öz şəbəkəsindən brauzerlə qoşulur. Bu bağlantı şifrələnmir, onu yalnız təhlükəsiz şəbəkədə açın."],
-    ["Siyahı və sənədləri hansı formatda ala bilərik?", "Word, PDF və Excel formatında, tək-tək və ya toplu. Hər sənəddə qurumunuzun adı və loqosu, altında isə sənədi alan şəxsin adı və tarix olur."],
-    ["Əməkdaşların səlahiyyətini kim müəyyən edir, əməliyyatlar qeyd olunurmu?", "Hesabları yalnız administrator açır; səlahiyyətə son tarix qoya, onu uzada və ya dərhal ləğv edə bilər. Axtarışlar, açılan qeydlər və alınan sənədlər şəxsin adı ilə qeyd olunur. Bu qeydi yalnız administrator görür və proqramdan silə bilməz."],
-    ["Barkod oxuyucu almaq vacibdir?", "Xeyr. Telefonun kamerası kifayətdir, tətbiq quraşdırılmır. Telefon və kompüter eyni şəbəkədə olmalıdır. İlk qoşulmada brauzer bir dəfə xəbərdarlıq göstərir."],
-    ["Kompüter xarab olsa və ya dəyişsə, nə olur?", "Proqram özü ehtiyat nüsxə çıxarır. İkinci ehtiyat qovluğu kimi USB yaddaş və ya şəbəkə qovluğu seçin. Yeni kompüterdə proqramı quraşdırıb son nüsxəni bərpa edirsiniz."],
-    ["Administrator şifrəsini unutsaq?", "Proqramın quraşdırıldığı kompüterdə müvəqqəti şifrə yarada bilərsiniz. Addımlar təlimatın problemlərin həlli bölməsindədir."],
-    ["Quraşdırarkən Windows niyə xəbərdarlıq göstərir?", "Quraşdırma faylı hələ ödənişli naşir sertifikatı ilə imzalanmayıb. Faylı yalnız bizim göndərdiyimiz keçiddən yükləyin. Xəbərdarlıqda əvvəlcə More info, sonra Run anyway seçin (Windows-un dilinə görə adları dəyişə bilər)."],
-    ["Qiyməti nə qədərdir?", "Bütün imkanları 60 gün sınayırsınız, sonra əsas işlər pulsuz qalır. Netice Kitabe Pro hər qurum üçün illik 1.990 TL, Türkiyədən kənarda 79 ABŞ dollarıdır."]
+    [
+      "İşləməsi üçün internet lazımdır?",
+      "Xeyr. Kitabın verilməsi, qaytarılması, sayım, hesabat, çap və ehtiyat nüsxə internetsiz işləyir. Yalnız ISBN ilə kitab axtarışı, onlayn ön baxış, e-poçt və SMS internetdən istifadə edir. Onlardan istifadə edib-etməmək sizin seçiminizdir. Lisenziya alınarkən və yoxlanarkən Microsoft Store-a qoşulur; qeydləriniz göndərilmir."
+    ],
+    [
+      "Qeydlərimiz harada saxlanılır?",
+      "Proqramın quraşdırıldığı kompüterdə. Bizə və ya başqa serverə göndərilmir. Qeyd qovluğu və ehtiyat nüsxələr şifrələnmir, ona görə kompüteri və USB yaddaşı səlahiyyətsiz şəxslərdən qoruyun."
+    ],
+    [
+      "Öz adımızdan və loqomuzdan istifadə edə bilərik?",
+      "Bəli. İlk açılışda qurumun və bölmənin adını, loqonu və rəngi daxil edirsiniz. Ekranlar, üzv kartları, hesabatlar və sənədlər bunlarla çıxır."
+    ],
+    [
+      "Hansı dillərdə işləyir?",
+      "Türk, ingilis, fransız, ərəb, Azərbaycan, rus, ispan, alman, indoneziya, portuqal, çin, hind, urdu, fars və özbək dillərində. Tərcümələri hələ ana dili daşıyıcısı yoxlamayıb, rəsmi sənədləri istifadədən əvvəl oxuyun."
+    ],
+    [
+      "Mac-də işləyir?",
+      "Mac versiyası tezliklə gələcək. Hələlik Windows 10 və 11-də işləyir."
+    ],
+    [
+      "Kitab siyahımızı yenidən yazmalıyıq?",
+      "Xeyr. Kitab və üzv siyahılarını Excel-dən, kitab qeydlərini MARC 21 faylından ala bilərsiniz. Siz təsdiqləmədən heç nə yadda saxlanılmır."
+    ],
+    [
+      "Bir neçə kompüterdə istifadə edə bilərik?",
+      "Bəli. Proqram bir kompüterə quraşdırılır, digərləri qurumun öz şəbəkəsindən brauzerlə qoşulur. İşçilərin bağlantısı şifrələnir; yenə də proqramı internetə deyil, yalnız qurum şəbəkəsinə açın."
+    ],
+    [
+      "Siyahı və sənədləri hansı formatda ala bilərik?",
+      "Word, PDF və Excel formatında, tək-tək və ya toplu. Hər sənəddə qurumunuzun adı və loqosu, altında isə sənədi alan şəxsin adı və tarix olur."
+    ],
+    [
+      "Əməkdaşların səlahiyyətini kim müəyyən edir, əməliyyatlar qeyd olunurmu?",
+      "Hesabları yalnız administrator açır; səlahiyyətə son tarix qoya, onu uzada və ya dərhal ləğv edə bilər. Axtarışlar, açılan qeydlər və alınan sənədlər şəxsin adı ilə qeyd olunur. Bu qeydi yalnız administrator görür və proqramdan silə bilməz."
+    ],
+    [
+      "Barkod oxuyucu almaq vacibdir?",
+      "Xeyr. Telefonun kamerası kifayətdir, tətbiq quraşdırılmır. Telefon və kompüter eyni şəbəkədə olmalıdır. İlk qoşulmada brauzer bir dəfə xəbərdarlıq göstərir."
+    ],
+    [
+      "Kompüter xarab olsa və ya dəyişsə, nə olur?",
+      "Proqram özü ehtiyat nüsxə çıxarır. İkinci ehtiyat qovluğu kimi USB yaddaş və ya şəbəkə qovluğu seçin. Yeni kompüterdə proqramı quraşdırıb son nüsxəni bərpa edirsiniz."
+    ],
+    [
+      "Administrator şifrəsini unutsaq?",
+      "Proqramın quraşdırıldığı kompüterdə müvəqqəti şifrə yarada bilərsiniz. Addımlar təlimatın problemlərin həlli bölməsindədir."
+    ],
+    [
+      "Quraşdırarkən Windows niyə xəbərdarlıq göstərir?",
+      "Quraşdırma faylı hələ ödənişli naşir sertifikatı ilə imzalanmayıb. Faylı yalnız bizim göndərdiyimiz keçiddən yükləyin. Xəbərdarlıqda əvvəlcə More info, sonra Run anyway seçin (Windows-un dilinə görə adları dəyişə bilər)."
+    ],
+    [
+      "Qiyməti nə qədərdir?",
+      "Bütün imkanları 60 gün sınayırsınız, sonra əsas işlər pulsuz qalır. Netice Kitabe Pro hər qurum üçün illik 1.990 TL, Türkiyədən kənarda 79 ABŞ dollarıdır."
+    ]
   ],
   "kunye_sss": [
-    ["İşləməsi üçün internet lazımdır?", "Xeyr. Gündəlik işlər üçün internet lazım deyil. Lisenziya alınarkən və yoxlanarkən Microsoft Store-a qoşulur; qeydləriniz göndərilmir."],
-    ["Tələbə məlumatları harada saxlanılır, şifrələnirmi?", "Proqramın quraşdırıldığı kompüterdə. Şəxsi məlumatlar, fotolar və əlavə fayllar həm qeydlərdə, həm də ehtiyat nüsxələrdə şifrələnir. Word, PDF və Excel kimi aldığınız fayllar və çap etdiyiniz sənədlər şifrələnmir, onları ayrıca qoruyun."],
-    ["Kimlər istifadə edə bilər?", "Məktəblər, universitetlər, kurslar, yataqxanalar, ixtisasartırma və təcrübə bölmələri. Bölmələr seçdiyiniz qurum növünə görə açılır. Ekranlar və sənədlər öz adınız və loqonuzla çıxır."],
-    ["Öz qiymət sistemimizi qura bilərik?", "Bəli. İmtahanların çəkisini, ən yüksək qiyməti, keçid qiymətini, təkrar imtahanı və hərf qiymətlərini siz müəyyən edirsiniz. 100, 20 və 10 ballıq, 4 ballıq GPA və 1-6 arası sistemlər hazır gəlir."],
-    ["Hansı sənədləri və statistikanı ala bilərik?", "Transkript, qiymət cədvəli, tələbə arayışı, qısa məlumat qeydi, həmçinin qiymət, davamiyyət və sinif müqayisəsi hesabatları. Öz sualınıza görə statistika da qura bilərsiniz."],
-    ["Tələbələr qiymətlərini necə görür?", "Tələbə nömrəsi və sizin verdiyiniz kodla, yalnız öz qiymətlərini. Qurumda Wi-Fi şəbəkəsindən baxır. Kənardan baxmaq üçün proqram şifrələnmiş paket hazırlayır, onu qurumun saytına siz yükləyirsiniz. Bu imkan başlanğıcda bağlıdır."],
-    ["Hansı dillərdə işləyir?", "Türk, ingilis, fransız, ərəb, Azərbaycan, rus, ispan, alman, indoneziya, portuqal, çin, hind, urdu, fars və özbək dillərində. Tərcümələri hələ ana dili daşıyıcısı yoxlamayıb, rəsmi sənədləri istifadədən əvvəl oxuyun."],
-    ["Mac-də işləyir?", "Mac versiyası tezliklə gələcək. Hələlik Windows 10 və 11-də işləyir."],
-    ["Siyahı və sənədləri hansı formatda ala bilərik?", "Word, PDF və Excel formatında, tək-tək və ya toplu. Hər sənəddə qurumunuzun adı və loqosu, altında isə sənədi alan şəxsin adı və tarix olur."],
-    ["Əməkdaşların səlahiyyətini kim müəyyən edir, əməliyyatlar qeyd olunurmu?", "Hesabları yalnız administrator açır; səlahiyyətə son tarix qoya, onu uzada və ya dərhal ləğv edə bilər. Axtarışlar, açılan qeydlər və alınan sənədlər şəxsin adı ilə qeyd olunur. Bu qeydi yalnız administrator görür və proqramdan silə bilməz."],
-    ["Excel siyahılarımızı köçürə bilərik?", "Bəli. Proqram çox işlənən başlıqları tanıyır, qalanlarını siz uyğunlaşdırırsınız. Əvvəlcə yoxlama aparılır, xətalı sətirlər göstərilir, siz təsdiqləyəndə yadda saxlanılır."],
-    ["Bir neçə kompüterdə istifadə edə bilərik?", "Bəli. Digər kompüterlər qurumun öz şəbəkəsindən şifrələnmiş bağlantı ilə qoşulur. Hər istifadəçi yalnız icazəli olduğu bölmələri görür."],
-    ["Kompüter xarab olsa, nə olur?", "Son ehtiyat nüsxəni yeni kompüterdə bərpa kodu ilə açırsınız. Kod itibsə, qeydləri heç kim aça bilməz, biz də. Kodu ilk gün çap edib nüsxələrdən ayrı, kilidli yerdə saxlayın."],
-    ["Həqiqi tələbə məlumatını daxil etməzdən əvvəl nə etməliyik?", "Qurumunuzdan yazılı razılıq alın və ölkənizin fərdi məlumatların qorunması tələblərini yerinə yetirin. O vaxta qədər uydurma şəxslərdən ibarət nümunə qeydlərlə sınayın."],
-    ["Necə əldə edə bilərik?", "Bütün imkanları 60 gün sınayırsınız. Sonra lisenziya hər qurum üçün illik 4.990 TL, Türkiyədən kənarda 149 ABŞ dollarıdır. Lisenziya yalnız Microsoft Store-dan alınır."]
-  ]
+    [
+      "İşləməsi üçün internet lazımdır?",
+      "Xeyr. Gündəlik işlər üçün internet lazım deyil. Lisenziya alınarkən və yoxlanarkən Microsoft Store-a qoşulur; qeydləriniz göndərilmir."
+    ],
+    [
+      "Tələbə məlumatları harada saxlanılır, şifrələnirmi?",
+      "Proqramın quraşdırıldığı kompüterdə. Şəxsi məlumatlar, fotolar və əlavə fayllar həm qeydlərdə, həm də ehtiyat nüsxələrdə şifrələnir. Word, PDF və Excel kimi aldığınız fayllar və çap etdiyiniz sənədlər şifrələnmir, onları ayrıca qoruyun."
+    ],
+    [
+      "Kimlər istifadə edə bilər?",
+      "Məktəblər, universitetlər, kurslar, yataqxanalar, ixtisasartırma və təcrübə bölmələri. Bölmələr seçdiyiniz qurum növünə görə açılır. Ekranlar və sənədlər öz adınız və loqonuzla çıxır."
+    ],
+    [
+      "Öz qiymət sistemimizi qura bilərik?",
+      "Bəli. İmtahanların çəkisini, ən yüksək qiyməti, keçid qiymətini, təkrar imtahanı və hərf qiymətlərini siz müəyyən edirsiniz. 100, 20 və 10 ballıq, 4 ballıq GPA və 1-6 arası sistemlər hazır gəlir."
+    ],
+    [
+      "Hansı sənədləri və statistikanı ala bilərik?",
+      "Transkript, qiymət cədvəli, tələbə arayışı, qısa məlumat qeydi, həmçinin qiymət, davamiyyət və sinif müqayisəsi hesabatları. Öz sualınıza görə statistika da qura bilərsiniz."
+    ],
+    [
+      "Tələbələr qiymətlərini necə görür?",
+      "Tələbə nömrəsi və sizin verdiyiniz kodla, yalnız öz qiymətlərini. Qurumda Wi-Fi şəbəkəsindən baxır. Kənardan baxmaq üçün proqram şifrələnmiş paket hazırlayır, onu qurumun saytına siz yükləyirsiniz. Bu imkan başlanğıcda bağlıdır."
+    ],
+    [
+      "Hansı dillərdə işləyir?",
+      "Türk, ingilis, fransız, ərəb, Azərbaycan, rus, ispan, alman, indoneziya, portuqal, çin, hind, urdu, fars və özbək dillərində. Tərcümələri hələ ana dili daşıyıcısı yoxlamayıb, rəsmi sənədləri istifadədən əvvəl oxuyun."
+    ],
+    [
+      "Mac-də işləyir?",
+      "Mac versiyası tezliklə gələcək. Hələlik Windows 10 və 11-də işləyir."
+    ],
+    [
+      "Siyahı və sənədləri hansı formatda ala bilərik?",
+      "Word, PDF və Excel formatında, tək-tək və ya toplu. Hər sənəddə qurumunuzun adı və loqosu, altında isə sənədi alan şəxsin adı və tarix olur."
+    ],
+    [
+      "Əməkdaşların səlahiyyətini kim müəyyən edir, əməliyyatlar qeyd olunurmu?",
+      "Ayrıca administrator hesabı yoxdur. İstifadəçiləri idarə etmək səlahiyyəti olan şəxs hesab açır, səlahiyyətləri hər kəsə ayrıca verir, son tarix qoyur və ya dərhal ləğv edir. Axtarışlar, açılan qeydlər və alınan sənədlər şəxsin adı ilə qeyd olunur. Bu qeydi yalnız səlahiyyəti olanlar görür, proqramdan heç kim silə bilməz."
+    ],
+    [
+      "Excel siyahılarımızı köçürə bilərik?",
+      "Bəli. Proqram çox işlənən başlıqları tanıyır, qalanlarını siz uyğunlaşdırırsınız. Əvvəlcə yoxlama aparılır, xətalı sətirlər göstərilir, siz təsdiqləyəndə yadda saxlanılır."
+    ],
+    [
+      "Bir neçə kompüterdə istifadə edə bilərik?",
+      "Bəli. Digər kompüterlər qurumun öz şəbəkəsindən şifrələnmiş bağlantı ilə qoşulur. Hər istifadəçi yalnız icazəli olduğu bölmələri görür."
+    ],
+    [
+      "Kompüter xarab olsa, nə olur?",
+      "Son ehtiyat nüsxəni yeni kompüterdə bərpa kodu ilə açırsınız. Kod itibsə, qeydləri heç kim aça bilməz, biz də. Kodu ilk gün çap edib nüsxələrdən ayrı, kilidli yerdə saxlayın."
+    ],
+    [
+      "Həqiqi tələbə məlumatını daxil etməzdən əvvəl nə etməliyik?",
+      "Qurumunuzdan yazılı razılıq alın və ölkənizin fərdi məlumatların qorunması tələblərini yerinə yetirin. O vaxta qədər uydurma şəxslərdən ibarət nümunə qeydlərlə sınayın."
+    ],
+    [
+      "Necə əldə edə bilərik?",
+      "Bütün imkanları 60 gün sınayırsınız. Sonra lisenziya hər qurum üçün illik 4.990 TL, Türkiyədən kənarda 149 ABŞ dollarıdır. Lisenziya yalnız Microsoft Store-dan alınır."
+    ]
+  ],
+  "mihman": "Quraşdırma, ziyarətçinin girişi və çıxışı, görüşlər, müddətli icazələr, bağlama və sənədlər, növbənin təhvili, təxliyə siyahısı, səlahiyyətlər, qurum şəbəkəsi və ehtiyat nüsxə.",
+  "nizam": "Quraşdırma, işçilər və üzrlər, növbələrin yazılması, əl ilə dəyişmə, dəyişmə istəkləri, sənədlər, statistika, qurum şəbəkəsi və ehtiyat nüsxə.",
+  "tanitim": "Qısa tanıtım",
+  "egitim": "Təlim videosu",
+  "videonotu": "Bu video hələlik bu dildədir:",
+  "yakinda": "Tezliklə",
+  "mihman_sss": [
+    [
+      "Proqram internetə qoşulur?",
+      "Xeyr. Məlumatlar qurulduğu kompüterdə qalır."
+    ],
+    [
+      "Bir neçə qapıda istifadə etmək olar?",
+      "Bəli. Bir kompüterə qurulur, digər qapılar qurum şəbəkəsi ilə brauzerdən qoşulur."
+    ],
+    [
+      "Başqa dildə və ya ölkədə istifadə etmək olar?",
+      "Bəli, on beş dildə. Ölkəni “Parametrlər › Qurum” səhifəsində seçin. Fərdi məlumat qaydaları ölkədən ölkəyə dəyişir, hüquq bölmənizə müraciət edin."
+    ],
+    [
+      "Şəxsiyyət sənədini saxlamalıyıq?",
+      "Xeyr. Baxılır, nömrəsi yazılır və dərhal qaytarılır. Surəti saxlanmır."
+    ],
+    [
+      "Ziyarətçi kartla getdi, nə edim?",
+      "Çıxışını qeyd edin, sonra “Kart, əmanət, avtomobil” səhifəsində kartı itmiş kimi işarələyin."
+    ],
+    [
+      "Barkod oxuyucu şərtdir?",
+      "Xeyr, nömrəni yaza bilərsiniz. Klaviatura kimi işləyən və Code 128 oxuyan cihaz ayarsız işləyir."
+    ],
+    [
+      "Şifrəmi unutdum.",
+      "İstifadəçiləri idarə edən şəxs yenisini verə bilər. Heç kim girə bilmirsə, proqramın qurulduğu kompüterdə “Şifrəmi unutdum” yazısına basın."
+    ],
+    [
+      "Bərpa kodunu itirdik.",
+      "“Parametrlər › Ehtiyat nüsxə və məlumatlar” səhifəsindən yeni kod alın və dərhal nüsxə yaradın."
+    ],
+    [
+      "Elektrik kəsilsə qeydlər itir?",
+      "Saxlanan məlumat dərhal diskə yazılır. Yalnız saxlanmamış forma itir."
+    ],
+    [
+      "Üz və ya barmaq izi tanıma var?",
+      "Xeyr. Proqram biometrik məlumat toplamır."
+    ]
+  ],
+  "nizam_sss": [
+    [
+      "Niyə bir yer boş qaldı?",
+      "Həmin gün qaydalara uyğun heç kim yox idi. Boş yerə basın, hər kəsin səbəbi görünür. Yenə də birini seçə və ya qaydanı yumşalda bilərsiniz."
+    ],
+    [
+      "Yeni gələn adama çox növbə yazılırmı?",
+      "Xeyr. Payı işə başlama tarixindən hesablanır."
+    ],
+    [
+      "Ayın ortasında kimsə növbə tuta bilmir. Nə etməli?",
+      "Üzrünü qeyd edin, qırmızı görünən növbəyə basın və siyahıda birinci adamı seçin. Cədvəl yayımlanıbsa, səbəbini yazın."
+    ],
+    [
+      "Proqram internetə qoşulur?",
+      "Xeyr. Məlumatlar qurulduğu kompüterdə qalır."
+    ],
+    [
+      "Başqa dildə və ya ölkədə istifadə etmək olar?",
+      "Bəli, on beş dildə. Ölkəni “Növbə qaydası › Həftəsonu və bayramlar” səhifəsində seçin. Fərdi məlumat qaydaları ölkədən ölkəyə dəyişir, hüquq bölmənizə müraciət edin."
+    ],
+    [
+      "Şifrəmi unutdum.",
+      "İstifadəçiləri idarə edən şəxs yenisini verə bilər. Heç kim girə bilmirsə, proqramın qurulduğu kompüterdə “Şifrəmi unutdum” yazısına basın."
+    ],
+    [
+      "Bərpa kodunu itirdik.",
+      "“Parametrlər › Ehtiyat nüsxə və məlumatlar” səhifəsindən yeni kod alın və dərhal nüsxə yaradın."
+    ],
+    [
+      "Elektrik kəsilsə qeydlər itir?",
+      "Saxlanan məlumat dərhal diskə yazılır. Yalnız saxlanmamış forma itir."
+    ],
+    [
+      "Üz və ya barmaq izi tanıma var?",
+      "Xeyr. Proqram biometrik məlumat toplamır."
+    ]
+  ],
+  "giris_videosuz": "Netice qurum proqramlarının təlimatlarını yükləyin, suallarınızın cavabını oxuyun. Təlimatlar pulsuzdur, qeydiyyat tələb olunmur."
 }
