@@ -27,10 +27,10 @@ METIN = Path(__file__).resolve().parent / 'kurum_yardim'
 DILLER = ['tr', 'en', 'fr', 'ar', 'az', 'ru', 'es', 'de', 'id', 'pt', 'zh', 'hi', 'ur', 'fa', 'uz']
 PROGRAM = [('kitabe', 'Netice Kitabe'), ('kunye', 'Netice Künye'), ('mihman', 'Netice Mihman'), ('nizam', 'Netice Nizam')]
 YAKINDA = {'mihman', 'nizam'}  # henüz sunulmayan programlar
-SURUM = {'kitabe': '2.9', 'kunye': '4.4', 'mihman': '1.4', 'nizam': '1.3'}
+SURUM = {'kitabe': '2.9', 'kunye': '4.4', 'mihman': '1.5', 'nizam': '1.3'}
 SAGDAN = {'ar', 'ur', 'fa'}
-BASLIK = 'Netice kurum programları · Kılavuzlar, videolar ve sorular'
-ACIKLAMA = ('Netice kurum programlarının kullanma kılavuzları (PDF), videoları ve sıkça sorulan sorular: internetsiz '
+BASLIK = 'Netice kurum programları · Kılavuzlar ve sıkça sorulan sorular'
+ACIKLAMA = ('Netice kurum programlarının kullanma kılavuzları (PDF) ve sıkça sorulan sorular: internetsiz '
             'çalışma, kayıtların yeri, kendi adınız ve logonuz, yedekleme, diller.')
 e = html.escape
 VIDEO = SITE / 'video' / 'kurum'
@@ -113,7 +113,8 @@ def ana(metin):
     adlar = {d: metin[d]['ad'] for d in DILLER}
     chip = ''.join(f'<button type="button" class="chip" data-yd-sec="{d}" lang="{d}" aria-pressed="{str(d == "tr").lower()}">'
                    f'{e(adlar[d])}</button>' for d in DILLER)
-    ust = '\n        '.join(kap(d, f'<h1>{e(metin[d]["baslik"])}</h1><p class="lead">{e(metin[d]["giris"])}</p>') for d in DILLER)
+    giris = 'giris' if any(y.endswith('.mp4') for y in VIDEOLAR) else 'giris_videosuz'
+    ust = '\n        '.join(kap(d, f'<h1>{e(metin[d]["baslik"])}</h1><p class="lead">{e(metin[d][giris])}</p>') for d in DILLER)
     basliklar = VIDEO / 'basliklar.json'
     basliklar = json.loads(basliklar.read_text(encoding='utf-8')) if basliklar.exists() else {}
     program = [(p, ad) for p, ad in PROGRAM if pdf(p, 'tr').exists()]
