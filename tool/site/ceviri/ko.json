@@ -347,6 +347,10 @@
   "c": "먼저 10문제를 푼 다음 코드나 QR 코드를 친구에게 보내세요. 친구도 같은 문제를 풀고, 더 많이 맞힌 사람이 이기며 동점이면 더 빠른 사람이 이깁니다. 계정이나 서버가 필요 없습니다.",
   "tr": "Önce sen 10 soruyu çöz, sonra kodu ya da karekodu arkadaşına gönder. O da aynı soruları çözer; en çok doğru yapan kazanır, eşitlikte hızlı olan. Hesap ya da sunucu gerekmez."
  },
+ "12fdde5ab3cddaf7": {
+  "c": "일상 업무에는 인터넷이 필요하지 않습니다. 라이선스를 구입하거나 갱신할 때는 컴퓨터가 Microsoft Store에 연결되어야 하므로 먼저 전산 부서에 문의하세요. 연결이 전혀 허용되지 않으면 라이선스를 구입하거나 갱신할 수 없습니다. 궁금한 점은 구입 전에 문의해 주세요.",
+  "tr": "Günlük işler için internet gerekmez. Lisansı alırken ve yenilerken bilgisayarın Microsoft Store’a bağlanması gerekir; bunun için önce bilgi işlem biriminize danışın. Bağlantıya hiç izin verilmiyorsa lisans alınamaz ve yenilenemez. Sorunuz varsa satın almadan önce bize yazın."
+ },
  "133c7b6eb71f391d": {
   "c": "네. Excel, e-Okul 또는 PDF에서 학급 명단을 가져오면 각 학생의 답안지에 이름과 번호가 인쇄됩니다. 여러 과목과 학급의 답안지를 하나의 PDF로 한꺼번에 인쇄할 수 있습니다.",
   "tr": "Evet. Sınıf listesini Excel'den, e-Okul listesinden ya da PDF'ten aktarırsanız her öğrencinin formu adı ve numarası basılı çıkar; birden çok ders ve sınıfın formlarını tek PDF'te toplu yazdırabilirsiniz."
@@ -366,6 +370,10 @@
  "14cf752be80a1ac1": {
   "c": "기록은 어디에 있나요?",
   "tr": "Kayıtlar nerede?"
+ },
+ "15434186f4988a0f": {
+  "c": "컴퓨터가 인터넷이 없는 기관 내부망에 있습니다. 라이선스는 어떻게 받나요?",
+  "tr": "Bilgisayarımız internete kapalı bir kurum ağında. Lisansı nasıl alırız?"
  },
  "15a40928d09323ee": {
   "c": "<a class=\"fy-s fy-netice\" href=\"#netice\"><img alt=\"\" height=\"36\" src=\"img/simge.png\" width=\"36\"><span><b>Netice</b><small>Pro 연 399 TL</small></span></a> <a class=\"fy-s fy-sinav\" href=\"#sinav\"><img alt=\"\" height=\"36\" src=\"img/sinav/simge.png\" width=\"36\"><span><b>Netice Sınav</b><small>Pro 연 349 TL</small></span></a> <a class=\"fy-s fy-kolluk\" href=\"#kolluk\"><img alt=\"\" height=\"36\" src=\"img/sinav/kolluk_simge.png\" width=\"36\"><span><b>Netice Kolluk</b><small>Pro 연 349 TL</small></span></a> <a class=\"fy-s fy-kurum\" href=\"#kurum\"><img alt=\"\" height=\"36\" src=\"img/canva/school.webp\" width=\"36\"><span><b>학교 및 기관</b><small>25%~45% 할인</small></span></a>",
@@ -1210,6 +1218,10 @@
  "3eb5c8b2276c45fe": {
   "c": "App Store에서 Netice 다운로드",
   "tr": "Netice'yi App Store'dan indirin"
+ },
+ "3ecb9a02a0515c4a": {
+  "c": "프로그램을 다시 내려받아 설치해야 하나요?",
+  "tr": "Programı yeniden indirip kurmamız gerekir mi?"
  },
  "3ee20967bc8d9b13": {
   "c": "어려운 문항. 단원을 충분히 다루지 못했거나 문항이 헷갈릴 수 있습니다.",
@@ -2307,6 +2319,10 @@
   "c": "도서관 장부가 <span class=\"mint\">이제 스스로 기록됩니다.</span>",
   "tr": "Kütüphanenizin defteri <span class=\"mint\">artık kendini tutuyor.</span>"
  },
+ "77dda0e794efb7f7": {
+  "c": "아니요. 기록은 컴퓨터에 그대로 남으며, 라이선스가 끝난 뒤에도 읽고 인쇄하고 백업할 수 있습니다. 추가 30일이 지나면 Netice Kitabe의 기본 기능은 계속 무료이고, Netice Künye에서는 새 기록을 입력할 수 없습니다.",
+  "tr": "Hayır. Kayıtlar bilgisayarınızda kalır; lisans bitse de onları okuyabilir, yazdırabilir ve yedekleyebilirsiniz. 30 günlük ek süreden sonra Netice Kitabe’de temel işler ücretsiz sürer, Netice Künye’de yeni kayıt girişi kapanır."
+ },
  "7801ebe4246a4489": {
   "c": "광학 판독기가 없는 교사도 주머니 속 휴대폰으로 시험 답안지를 몇 초 만에 판독할 수 있습니다. 이 가이드는 답안지 인쇄부터 판독되지 않는 답안지까지 모든 단계를 다룹니다.",
   "tr": "Optik okuyucu cihazı olmayan her öğretmen, cebindeki telefonla sınav kâğıtlarını saniyeler içinde okuyabilir. Bu rehberde formu yazdırmaktan okunamayan kâğıda kadar her adımı anlatıyoruz."
@@ -2430,6 +2446,10 @@
  "7e1888c32e0b5896": {
   "c": "0.20 미만",
   "tr": "0,20 altı"
+ },
+ "7e2e0494d96a8cd8": {
+  "c": "아니요. 프로그램 설정에서 라이선스를 다시 구입하면 하던 곳에서 그대로 이어집니다. 라이선스는 자동으로 갱신되지 않으며, 모르는 사이에 결제되지 않습니다.",
+  "tr": "Hayır. Lisansı programın ayarlarından yeniden alırsınız, program kaldığı yerden devam eder. Lisans kendiliğinden yenilenmez, sizden habersiz ödeme alınmaz."
  },
  "7e5ddb11915c7930": {
   "c": "도서실, 학생, 방문자가 있는 모든 기관과 사업장을 위한 프로그램입니다. 인터넷 없이 작동하고 자기 이름과 로고로 열리며, 기록은 설치된 컴퓨터에 남습니다.",
@@ -3071,6 +3091,10 @@
   "c": "온라인 프로그램과 무엇이 다른가요?",
   "tr": "İnternetteki programlardan farkı ne?"
  },
+ "9fdabd0a10974451": {
+  "c": "먼저 백업하세요. 새 컴퓨터에 프로그램을 설치하고 백업을 복원하면 됩니다. 다시 설치해도 라이선스 기간은 늘어나지 않습니다.",
+  "tr": "Önce yedek alın. Yeni bilgisayara programı kurup yedeği geri yüklersiniz. Yeniden kurmak lisans süresini uzatmaz."
+ },
  "a02db0434c4690ca": {
   "c": "무료 도구",
   "tr": "Ücretsiz araçlar"
@@ -3214,6 +3238,10 @@
  "a7e88d68c1aa6e2e": {
   "c": "<a class=\"btn primary\" href=\"sinav.html\">Netice Sınav 살펴보기</a><a class=\"btn ghost\" href=\"indir.html#sinav\">다운로드</a>",
   "tr": "<a class=\"btn primary\" href=\"sinav.html\">Netice Sınav'ı incele</a><a class=\"btn ghost\" href=\"indir.html#sinav\">İndir</a>"
+ },
+ "a7f00265d4d17b4e": {
+  "c": "<a href=\"kurumlar.html#lisans\">라이선스가 끝나면 어떻게 되나요?</a>",
+  "tr": "<a href=\"kurumlar.html#lisans\">Lisans süresi dolunca ne olur?</a>"
  },
  "a82bf7afe39fdd91": {
   "c": "장서 현황, 연체, 회원 이력을 인쇄하거나 Excel로 내보냅니다.",
@@ -3583,6 +3611,10 @@
   "c": "학생들을 위한 대량 Pro 제안. 학생들은 계정 없이 닉네임으로 학습 그룹과 전국 모의고사에 참여합니다.",
   "tr": "Öğrencileriniz için toplu Pro teklifi. Öğrenciler çalışma gruplarına ve Türkiye geneli denemelere takma adla katılır, hesap açmaz."
  },
+ "bd7cd99f24360fa9": {
+  "c": "프로그램을 제거하거나 컴퓨터를 바꾸면 어떻게 하나요?",
+  "tr": "Programı kaldırırsak ya da bilgisayar değişirse?"
+ },
  "bd8e09a5053e3b90": {
   "c": "다음 시험은 휴대폰으로 스캔하세요",
   "tr": "Bir sonraki sınavı telefonla okutun"
@@ -3842,6 +3874,10 @@
  "cc50ef232e3b118b": {
   "c": "직원은 권한이 있는 항목만 봅니다.",
   "tr": "Her görevli yalnız yetkili olduğu bölümü görür."
+ },
+ "cd563a014aa9676c": {
+  "c": "기록이 삭제되나요?",
+  "tr": "Kayıtlarımız silinir mi?"
  },
  "cd8a79dee56b5e59": {
   "c": "<span><b>빌려준 책이 돌아옵니다.</b> 누가 갖고 있고 반납일이 언제인지 분명하며, 연체는 목록에 나옵니다.</span>",
@@ -4138,6 +4174,10 @@
  "dd46c42c5ff7c24a": {
   "c": "단원, 문제, 모의고사는 무료입니다. 계정이 필요 없고 진도는 기기에 남습니다.",
   "tr": "Konular, sorular ve denemeler ücretsiz. Hesap istemez; ilerlemen cihazında kalır."
+ },
+ "dd4771853c5af0e6": {
+  "c": "라이선스가 끝나면 어떻게 되나요?",
+  "tr": "Lisans süresi dolunca ne olur?"
  },
  "de03670d74c9c209": {
   "c": "바로 쓸모 있는",
