@@ -351,6 +351,10 @@
   "c": "Сначала ты решаешь 10 вопросов, потом отправляешь другу код или QR-код. Он решает те же вопросы; побеждает тот, у кого больше верных ответов, при равенстве — кто быстрее. Ни аккаунт, ни сервер не нужны.",
   "tr": "Önce sen 10 soruyu çöz, sonra kodu ya da karekodu arkadaşına gönder. O da aynı soruları çözer; en çok doğru yapan kazanır, eşitlikte hızlı olan. Hesap ya da sunucu gerekmez."
  },
+ "12fdde5ab3cddaf7": {
+  "c": "Для ежедневной работы интернет не нужен. Чтобы купить или продлить лицензию, компьютер должен подключиться к Microsoft Store; сначала обратитесь в свой ИТ-отдел. Если подключение совсем запрещено, купить или продлить лицензию нельзя. Если есть вопросы, напишите нам до покупки.",
+  "tr": "Günlük işler için internet gerekmez. Lisansı alırken ve yenilerken bilgisayarın Microsoft Store’a bağlanması gerekir; bunun için önce bilgi işlem biriminize danışın. Bağlantıya hiç izin verilmiyorsa lisans alınamaz ve yenilenemez. Sorunuz varsa satın almadan önce bize yazın."
+ },
  "133c7b6eb71f391d": {
   "c": "Да. Если импортировать список класса из Excel, e-Okul или PDF, бланк каждого ученика печатается с его именем и номером; бланки нескольких предметов и классов можно напечатать пакетом в одном PDF.",
   "tr": "Evet. Sınıf listesini Excel'den, e-Okul listesinden ya da PDF'ten aktarırsanız her öğrencinin formu adı ve numarası basılı çıkar; birden çok ders ve sınıfın formlarını tek PDF'te toplu yazdırabilirsiniz."
@@ -370,6 +374,10 @@
  "14cf752be80a1ac1": {
   "c": "Где хранятся записи?",
   "tr": "Kayıtlar nerede?"
+ },
+ "15434186f4988a0f": {
+  "c": "Наш компьютер в сети учреждения без интернета. Как получить лицензию?",
+  "tr": "Bilgisayarımız internete kapalı bir kurum ağında. Lisansı nasıl alırız?"
  },
  "15a40928d09323ee": {
   "c": "<a class=\"fy-s fy-netice\" href=\"#netice\"><img alt=\"\" height=\"36\" src=\"img/simge.png\" width=\"36\"><span><b>Netice</b><small>Pro 399 TL / год</small></span></a> <a class=\"fy-s fy-sinav\" href=\"#sinav\"><img alt=\"\" height=\"36\" src=\"img/sinav/simge.png\" width=\"36\"><span><b>Netice Sınav</b><small>Pro 349 TL / год</small></span></a> <a class=\"fy-s fy-kolluk\" href=\"#kolluk\"><img alt=\"\" height=\"36\" src=\"img/sinav/kolluk_simge.png\" width=\"36\"><span><b>Netice Kolluk</b><small>Pro 349 TL / год</small></span></a> <a class=\"fy-s fy-kurum\" href=\"#kurum\"><img alt=\"\" height=\"36\" src=\"img/canva/school.webp\" width=\"36\"><span><b>Школы и учреждения</b><small>Скидка от 25% до 45%</small></span></a>",
@@ -1214,6 +1222,10 @@
  "3eb5c8b2276c45fe": {
   "c": "Загрузить Netice в App Store",
   "tr": "Netice'yi App Store'dan indirin"
+ },
+ "3ecb9a02a0515c4a": {
+  "c": "Нужно ли заново скачивать и устанавливать программу?",
+  "tr": "Programı yeniden indirip kurmamız gerekir mi?"
  },
  "3ee20967bc8d9b13": {
   "c": "Трудный вопрос. Возможно, тема пройдена недостаточно или вопрос сбивает с толку.",
@@ -2319,6 +2331,10 @@
   "c": "Журнал вашей библиотеки <span class=\"mint\">теперь ведётся сам.</span>",
   "tr": "Kütüphanenizin defteri <span class=\"mint\">artık kendini tutuyor.</span>"
  },
+ "77dda0e794efb7f7": {
+  "c": "Нет. Записи остаются на вашем компьютере; и после окончания лицензии их можно читать, печатать и копировать в резерв. После дополнительных 30 дней основные функции Netice Kitabe остаются бесплатными, а в Netice Künye нельзя вводить новые записи.",
+  "tr": "Hayır. Kayıtlar bilgisayarınızda kalır; lisans bitse de onları okuyabilir, yazdırabilir ve yedekleyebilirsiniz. 30 günlük ek süreden sonra Netice Kitabe’de temel işler ücretsiz sürer, Netice Künye’de yeni kayıt girişi kapanır."
+ },
  "7801ebe4246a4489": {
   "c": "Любой учитель без оптического считывателя может за секунды считать экзаменационные листы телефоном из кармана. В этом руководстве — каждый шаг, от печати бланка до нечитаемого листа.",
   "tr": "Optik okuyucu cihazı olmayan her öğretmen, cebindeki telefonla sınav kâğıtlarını saniyeler içinde okuyabilir. Bu rehberde formu yazdırmaktan okunamayan kâğıda kadar her adımı anlatıyoruz."
@@ -2442,6 +2458,10 @@
  "7e1888c32e0b5896": {
   "c": "Ниже 0,20",
   "tr": "0,20 altı"
+ },
+ "7e2e0494d96a8cd8": {
+  "c": "Нет. Вы снова покупаете лицензию в настройках программы, и она продолжает работу с того же места. Лицензия не продлевается сама, и без вашего ведома деньги не списываются.",
+  "tr": "Hayır. Lisansı programın ayarlarından yeniden alırsınız, program kaldığı yerden devam eder. Lisans kendiliğinden yenilenmez, sizden habersiz ödeme alınmaz."
  },
  "7e5ddb11915c7930": {
   "c": "Для любого учреждения и предприятия, где есть библиотека, учащиеся или посетители. Программы работают без интернета и открываются с вашим именем и логотипом; записи хранятся на компьютере, где они установлены.",
@@ -3091,6 +3111,10 @@
   "c": "Чем она отличается от онлайн-программ?",
   "tr": "İnternetteki programlardan farkı ne?"
  },
+ "9fdabd0a10974451": {
+  "c": "Сначала сделайте резервную копию. Установите программу на новый компьютер и восстановите копию. Повторная установка не продлевает лицензию.",
+  "tr": "Önce yedek alın. Yeni bilgisayara programı kurup yedeği geri yüklersiniz. Yeniden kurmak lisans süresini uzatmaz."
+ },
  "a02db0434c4690ca": {
   "c": "Бесплатные инструменты",
   "tr": "Ücretsiz araçlar"
@@ -3234,6 +3258,10 @@
  "a7e88d68c1aa6e2e": {
   "c": "<a class=\"btn primary\" href=\"sinav.html\">Подробнее о Netice Sınav</a><a class=\"btn ghost\" href=\"indir.html#sinav\">Загрузить</a>",
   "tr": "<a class=\"btn primary\" href=\"sinav.html\">Netice Sınav'ı incele</a><a class=\"btn ghost\" href=\"indir.html#sinav\">İndir</a>"
+ },
+ "a7f00265d4d17b4e": {
+  "c": "<a href=\"kurumlar.html#lisans\">Что будет, когда лицензия закончится?</a>",
+  "tr": "<a href=\"kurumlar.html#lisans\">Lisans süresi dolunca ne olur?</a>"
  },
  "a82bf7afe39fdd91": {
   "c": "Фонд, просрочки и история читателя печатаются или выгружаются в Excel.",
@@ -3611,6 +3639,10 @@
   "c": "Групповое предложение Pro для ваших учеников. Ученики участвуют в учебных группах и общенациональных пробных тестах под псевдонимом, без аккаунта.",
   "tr": "Öğrencileriniz için toplu Pro teklifi. Öğrenciler çalışma gruplarına ve Türkiye geneli denemelere takma adla katılır, hesap açmaz."
  },
+ "bd7cd99f24360fa9": {
+  "c": "А если мы удалим программу или сменим компьютер?",
+  "tr": "Programı kaldırırsak ya da bilgisayar değişirse?"
+ },
  "bd8e09a5053e3b90": {
   "c": "Считайте следующий экзамен телефоном",
   "tr": "Bir sonraki sınavı telefonla okutun"
@@ -3874,6 +3906,10 @@
  "cc50ef232e3b118b": {
   "c": "Каждый сотрудник видит только разрешённые ему разделы.",
   "tr": "Her görevli yalnız yetkili olduğu bölümü görür."
+ },
+ "cd563a014aa9676c": {
+  "c": "Удаляются ли наши записи?",
+  "tr": "Kayıtlarımız silinir mi?"
  },
  "cd8a79dee56b5e59": {
   "c": "<span><b>Выданная книга возвращается.</b> Видно, у кого она и когда срок; просроченные попадают в список.</span>",
@@ -4178,6 +4214,10 @@
  "dd46c42c5ff7c24a": {
   "c": "Темы, вопросы и пробные тесты бесплатно. Аккаунт не нужен; прогресс остаётся на твоём устройстве.",
   "tr": "Konular, sorular ve denemeler ücretsiz. Hesap istemez; ilerlemen cihazında kalır."
+ },
+ "dd4771853c5af0e6": {
+  "c": "Что будет, когда лицензия закончится?",
+  "tr": "Lisans süresi dolunca ne olur?"
  },
  "de03670d74c9c209": {
   "c": "Пригодится сразу",
