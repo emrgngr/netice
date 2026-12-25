@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:netice_sinav/core/kolluk_ses.dart';
 import 'package:netice_sinav/core/kolluk_tutanak.dart';
+import 'package:netice_sinav/core/kolluk_tutanak_ornek.dart';
 import 'package:netice_sinav/l10n/l10n.dart';
 import 'package:pdf/widgets.dart' as pw;
 import 'package:xml/xml.dart';
@@ -217,4 +218,59 @@ void main() {
     }
     expect(tester.takeException(), isNull);
   });
+
+  test('her tutanağın 3 kurgusal örneği: alanlar eksiksiz ve sırası şablonla aynı', () {
+    final ornek = kollukTutanakOrnekleriCoz(File('assets/kolluk_tutanak/ornekler.json').readAsStringSync());
+    final hepsi = kollukTutanaklari();
+    expect(ornek.keys.toSet(), hepsi.map((t) => t.id).toSet());
+    for (final t in hepsi) {
+      final l = ornek[t.id]!;
+      expect(l.length, 3, reason: t.id);
+      expect(l.map((o) => o.baslik).toSet().length, 3, reason: '${t.id}: başlıklar farklı olmalı');
+      for (final o in l) {
+        expect(o.degerler.keys.toList(), t.alanlar, reason: '${t.id} / ${o.baslik}');
+        expect(o.degerler.values.every((v) => v.trim().isNotEmpty), isTrue, reason: '${t.id} / ${o.baslik}');
+        expect(o.not.length, greaterThan(40), reason: '${t.id} / ${o.baslik}: ders notu');
+        expect(o.kurum.isNotEmpty && o.birim.isNotEmpty, isTrue);
+        final v = o.sablonaGore(t);
+        final m = t.metin(v, birim: o.birim);
+        expect(m.contains('«'), isFalse, reason: '${t.id}: doldurulmamış yer tutucu');
+        expect(o.belge(t).dipnot.last, startsWith('ÖRNEKTİR'));
+        expect(o.belge(t).docx(), isNotEmpty);
+      }
+    }
+  });
+
+  testWidgets('örnek tutanak: kart, ders notu ve forma aktarma', (tester) async {
+    tester.view.physicalSize = const Size(400 * 3, 860 * 3);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    final yuk = await tester.runAsync(kollukTutanakOrnekleri);
+    expect(yuk!["ust"], hasLength(3));
+    final p = demoProgress();
+    await tester.pumpWidget(ProgressScope(
+      progress: p,
+      child: MaterialApp(theme: buildTheme(SinavColors.night), home: const KollukTutanakScreen()),
+    ));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byKey(const ValueKey('tutanak-ara')), 'üst ve eşya');
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.byKey(const ValueKey('tutanak-ust')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('tutanak-ust')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('tutanak-ornekler')), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('tutanak-ornek-1')));
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    expect(find.byKey(const ValueKey('ornek-ders-notu')), findsOneWidget);
+    expect(find.textContaining('ÜST VE EŞYA ARAMASI TUTANAĞI'), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('ornek-sec-2')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Gülizar ÖZ'), findsWidgets);
+    await tester.tap(find.byKey(const ValueKey('ornek-aktar')));
+    await tester.pumpAndSettle();
+    expect(find.text('Gülizar ÖZ, T.C. 23523523523'), findsOneWidget);
+  });
 }
+
