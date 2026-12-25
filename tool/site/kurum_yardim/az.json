@@ -16,7 +16,7 @@
     ["Qeydlərimiz harada saxlanılır?", "Proqramın quraşdırıldığı kompüterdə. Bizə və ya başqa serverə göndərilmir. Qeyd qovluğu və ehtiyat nüsxələr şifrələnmir, ona görə kompüteri və USB yaddaşı səlahiyyətsiz şəxslərdən qoruyun."],
     ["Öz adımızdan və loqomuzdan istifadə edə bilərik?", "Bəli. İlk açılışda qurumun və bölmənin adını, loqonu və rəngi daxil edirsiniz. Ekranlar, üzv kartları, hesabatlar və sənədlər bunlarla çıxır."],
     ["Hansı dillərdə işləyir?", "Türk, ingilis, fransız, ərəb, Azərbaycan, rus, ispan, alman, indoneziya, portuqal, çin, hind, urdu, fars və özbək dillərində. Tərcümələri hələ ana dili daşıyıcısı yoxlamayıb, rəsmi sənədləri istifadədən əvvəl oxuyun."],
-    ["Mac-də işləyir?", "macOS 13 və sonrası üçün ayrıca paket var, amma sınaq mərhələsindədir: hələ həqiqi Mac-də yoxlanılmayıb. Həqiqi qeyd daxil etməzdən əvvəl nümunə məlumatlarla sınayın. Əsas versiya Windows 10 və 11 üçündür."],
+    ["Mac-də işləyir?", "Mac versiyası tezliklə gələcək. Hələlik Windows 10 və 11-də işləyir."],
     ["Kitab siyahımızı yenidən yazmalıyıq?", "Xeyr. Kitab və üzv siyahılarını Excel-dən, kitab qeydlərini MARC 21 faylından ala bilərsiniz. Siz təsdiqləmədən heç nə yadda saxlanılmır."],
     ["Bir neçə kompüterdə istifadə edə bilərik?", "Bəli. Proqram bir kompüterə quraşdırılır, digərləri qurumun öz şəbəkəsindən brauzerlə qoşulur. Bu bağlantı şifrələnmir, onu yalnız təhlükəsiz şəbəkədə açın."],
     ["Siyahı və sənədləri hansı formatda ala bilərik?", "Word, PDF və Excel formatında, tək-tək və ya toplu. Hər sənəddə qurumunuzun adı və loqosu, altında isə sənədi alan şəxsin adı və tarix olur."],
@@ -25,7 +25,7 @@
     ["Kompüter xarab olsa və ya dəyişsə, nə olur?", "Proqram özü ehtiyat nüsxə çıxarır. İkinci ehtiyat qovluğu kimi USB yaddaş və ya şəbəkə qovluğu seçin. Yeni kompüterdə proqramı quraşdırıb son nüsxəni bərpa edirsiniz."],
     ["Administrator şifrəsini unutsaq?", "Proqramın quraşdırıldığı kompüterdə müvəqqəti şifrə yarada bilərsiniz. Addımlar təlimatın problemlərin həlli bölməsindədir."],
     ["Quraşdırarkən Windows niyə xəbərdarlıq göstərir?", "Quraşdırma faylı hələ ödənişli naşir sertifikatı ilə imzalanmayıb. Faylı yalnız bizim göndərdiyimiz keçiddən yükləyin. Xəbərdarlıqda əvvəlcə More info, sonra Run anyway seçin (Windows-un dilinə görə adları dəyişə bilər)."],
-    ["Qiyməti nə qədərdir?", "Netice Kitabe sınaq mərhələsindədir və hələ satışda deyil. Sınamaq üçün bizə yazın."]
+    ["Qiyməti nə qədərdir?", "Bütün imkanları 60 gün sınayırsınız, sonra əsas işlər pulsuz qalır. Netice Kitabe Pro hər qurum üçün illik 1.990 TL, Türkiyədən kənarda 79 ABŞ dollarıdır."]
   ],
   "kunye_sss": [
     ["İşləməsi üçün internet lazımdır?", "Xeyr. Quraşdırmadan sonra internet heç vaxt lazım olmur. Üzvlük və ya bulud hesabı yoxdur."],
@@ -35,13 +35,13 @@
     ["Hansı sənədləri və statistikanı ala bilərik?", "Transkript, qiymət cədvəli, tələbə arayışı, qısa məlumat qeydi, həmçinin qiymət, davamiyyət və sinif müqayisəsi hesabatları. Öz sualınıza görə statistika da qura bilərsiniz."],
     ["Tələbələr qiymətlərini necə görür?", "Tələbə nömrəsi və sizin verdiyiniz kodla, yalnız öz qiymətlərini. Qurumda Wi-Fi şəbəkəsindən baxır. Kənardan baxmaq üçün proqram şifrələnmiş paket hazırlayır, onu qurumun saytına siz yükləyirsiniz. Bu imkan başlanğıcda bağlıdır."],
     ["Hansı dillərdə işləyir?", "Türk, ingilis, fransız, ərəb, Azərbaycan, rus, ispan, alman, indoneziya, portuqal, çin, hind, urdu, fars və özbək dillərində. Tərcümələri hələ ana dili daşıyıcısı yoxlamayıb, rəsmi sənədləri istifadədən əvvəl oxuyun."],
-    ["Mac-də işləyir?", "macOS 13 və sonrası üçün ayrıca paket var, amma sınaq mərhələsindədir: hələ həqiqi Mac-də yoxlanılmayıb. Həqiqi qeyd daxil etməzdən əvvəl nümunə məlumatlarla sınayın. Əsas versiya Windows 10 və 11 üçündür."],
+    ["Mac-də işləyir?", "Mac versiyası tezliklə gələcək. Hələlik Windows 10 və 11-də işləyir."],
     ["Siyahı və sənədləri hansı formatda ala bilərik?", "Word, PDF və Excel formatında, tək-tək və ya toplu. Hər sənəddə qurumunuzun adı və loqosu, altında isə sənədi alan şəxsin adı və tarix olur."],
     ["Əməkdaşların səlahiyyətini kim müəyyən edir, əməliyyatlar qeyd olunurmu?", "Hesabları yalnız administrator açır; səlahiyyətə son tarix qoya, onu uzada və ya dərhal ləğv edə bilər. Axtarışlar, açılan qeydlər və alınan sənədlər şəxsin adı ilə qeyd olunur. Bu qeydi yalnız administrator görür və proqramdan silə bilməz."],
     ["Excel siyahılarımızı köçürə bilərik?", "Bəli. Proqram çox işlənən başlıqları tanıyır, qalanlarını siz uyğunlaşdırırsınız. Əvvəlcə yoxlama aparılır, xətalı sətirlər göstərilir, siz təsdiqləyəndə yadda saxlanılır."],
     ["Bir neçə kompüterdə istifadə edə bilərik?", "Bəli. Digər kompüterlər qurumun öz şəbəkəsindən şifrələnmiş bağlantı ilə qoşulur. Hər istifadəçi yalnız icazəli olduğu bölmələri görür."],
     ["Kompüter xarab olsa, nə olur?", "Son ehtiyat nüsxəni yeni kompüterdə bərpa kodu ilə açırsınız. Kod itibsə, qeydləri heç kim aça bilməz, biz də. Kodu ilk gün çap edib nüsxələrdən ayrı, kilidli yerdə saxlayın."],
     ["Həqiqi tələbə məlumatını daxil etməzdən əvvəl nə etməliyik?", "Qurumunuzdan yazılı razılıq alın və ölkənizin fərdi məlumatların qorunması tələblərini yerinə yetirin. O vaxta qədər uydurma şəxslərdən ibarət nümunə qeydlərlə sınayın."],
-    ["Necə əldə edə bilərik?", "Netice Künye hələ satışda deyil, pilot qurumlar axtarırıq. Qurumunuzun növünü və tələbə sayını yazın."]
+    ["Necə əldə edə bilərik?", "Bütün imkanları 60 gün sınayırsınız. Sonra lisenziya hər qurum üçün illik 4.990 TL, Türkiyədən kənarda 149 ABŞ dollarıdır. Lisenziya üçün bizə yazın."]
   ]
 }

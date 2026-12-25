@@ -16,7 +16,7 @@
     ["¿Dónde se guardan nuestros registros?", "En el ordenador donde está instalado el programa. No se envían a nosotros ni a ningún otro servidor. La carpeta de registros y las copias no están cifradas, así que proteja el ordenador y la memoria USB de personas no autorizadas."],
     ["¿Podemos usar nuestro nombre y logotipo?", "Sí. En el primer inicio introduce el nombre de la institución y de la unidad, el logotipo y el color. Aparecen en las pantallas, los carnés de socio, los informes y los documentos."],
     ["¿En qué idiomas funciona?", "Turco, inglés, francés, árabe, azerbaiyano, ruso, español, alemán, indonesio, portugués, chino, hindi, urdu, persa y uzbeko. Ningún hablante nativo ha revisado aún las traducciones, por lo que conviene leer los documentos oficiales antes de usarlos."],
-    ["¿Funciona en Mac?", "Hay un paquete aparte para macOS 13 y posteriores, pero está en pruebas: todavía no se ha probado en un Mac real. Pruébelo con datos de ejemplo antes de introducir registros reales. La versión principal es la de Windows 10 y 11."],
+    ["¿Funciona en Mac?", "La versión para Mac llegará próximamente. Por ahora funciona en Windows 10 y 11."],
     ["¿Hay que volver a escribir la lista de libros?", "No. Puede importar libros y socios desde Excel, y registros de libros desde un archivo MARC 21. No se guarda nada sin su aprobación."],
     ["¿Se puede usar en varios ordenadores?", "Sí. El programa se instala en un ordenador y los demás se conectan con el navegador por la red de la institución. Esa conexión no está cifrada, así que actívela solo en una red segura."],
     ["¿En qué formatos se guardan las listas y los documentos?", "En Word, PDF y Excel, uno a uno o en lote. Cada documento lleva el nombre y el logotipo de su institución y, al pie, el nombre de quien lo obtuvo y la fecha."],
@@ -25,7 +25,7 @@
     ["¿Qué pasa si el ordenador se avería o se cambia?", "El programa hace copias de seguridad automáticas. Elija una memoria USB o una carpeta de red como segunda ubicación. En el ordenador nuevo, instale el programa y restaure la última copia."],
     ["¿Y si olvidamos la contraseña de administrador?", "Puede crear una contraseña temporal en el ordenador donde está instalado el programa. Los pasos están en la guía, en el apartado de solución de problemas."],
     ["¿Por qué Windows muestra un aviso al instalar?", "El instalador aún no está firmado con un certificado de editor de pago. Descárguelo solo desde el enlace que le enviamos. En el aviso, elija Más información y luego Ejecutar de todas formas."],
-    ["¿Cuánto cuesta?", "Netice Kitabe está en fase de prueba y todavía no está a la venta. Escríbanos si quiere probarlo."]
+    ["¿Cuánto cuesta?", "Puede probar todas las funciones durante 60 días; después lo básico sigue siendo gratuito. Netice Kitabe Pro cuesta 1.990 TL al año por institución, o 79 dólares estadounidenses fuera de Turquía."]
   ],
   "kunye_sss": [
     ["¿Necesita internet?", "No. Después de la instalación nunca hace falta internet. No hay suscripción ni cuenta en la nube."],
@@ -35,13 +35,13 @@
     ["¿Qué documentos y estadísticas ofrece?", "Certificados de notas, boletines, certificados de matrícula y notas informativas, además de informes de notas, faltas y comparación de clases. También puede crear estadísticas para su propia pregunta."],
     ["¿Cómo ven los alumnos sus notas?", "Con su número y un código que usted les entrega, y solo las suyas. Dentro de la institución usan la red wifi. Para consultarlas desde fuera, el programa prepara un paquete cifrado que usted sube al sitio web de su institución. Esta función viene desactivada."],
     ["¿En qué idiomas funciona?", "Turco, inglés, francés, árabe, azerbaiyano, ruso, español, alemán, indonesio, portugués, chino, hindi, urdu, persa y uzbeko. Ningún hablante nativo ha revisado aún las traducciones, por lo que conviene leer los documentos oficiales antes de usarlos."],
-    ["¿Funciona en Mac?", "Hay un paquete aparte para macOS 13 y posteriores, pero está en pruebas: todavía no se ha probado en un Mac real. Pruébelo con datos de ejemplo antes de introducir registros reales. La versión principal es la de Windows 10 y 11."],
+    ["¿Funciona en Mac?", "La versión para Mac llegará próximamente. Por ahora funciona en Windows 10 y 11."],
     ["¿En qué formatos se guardan las listas y los documentos?", "En Word, PDF y Excel, uno a uno o en lote. Cada documento lleva el nombre y el logotipo de su institución y, al pie, el nombre de quien lo obtuvo y la fecha."],
     ["¿Quién fija los permisos del personal y queda registro de la actividad?", "Solo el administrador abre las cuentas; puede fijar una fecha final, ampliar el acceso o anularlo al instante. Las búsquedas, los registros abiertos y los documentos obtenidos quedan anotados con el nombre de la persona. Solo el administrador ve ese registro y no se puede borrar desde el programa."],
     ["¿Podemos importar nuestras listas de Excel?", "Sí. El programa reconoce los encabezados habituales y usted asigna los demás. Primero hace una prueba y muestra las filas con errores, y solo guarda con su aprobación."],
     ["¿Se puede usar en varios ordenadores?", "Sí. Los demás ordenadores se conectan cifrados por la red de la institución. Cada usuario ve solo las secciones que tiene permitidas."],
     ["¿Qué pasa si el ordenador se avería?", "Abre la última copia en un ordenador nuevo con el código de recuperación. Si se pierde el código, nadie puede abrir los registros, tampoco nosotros. Imprímalo el primer día y guárdelo bajo llave, separado de las copias."],
     ["¿Qué hay que hacer antes de introducir datos reales?", "Obtenga la autorización escrita de su institución y cumpla los trámites de protección de datos de su país. Mientras tanto, pruebe con los registros de ejemplo, que son de personas inventadas."],
-    ["¿Cómo podemos conseguirlo?", "Netice Künye todavía no está a la venta. Buscamos instituciones piloto. Escríbanos el tipo de institución y el número de alumnos."]
+    ["¿Cómo podemos conseguirlo?", "Puede probar todas las funciones durante 60 días. Después, la licencia cuesta 4.990 TL al año por institución, o 149 dólares estadounidenses fuera de Turquía. Escríbanos para obtener una licencia."]
   ]
 }

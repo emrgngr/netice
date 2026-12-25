@@ -16,7 +16,7 @@
     ["Kayıtlarımız nerede durur?", "Programın kurulu olduğu bilgisayarda. Bize ya da başka bir sunucuya gönderilmez. Kayıt klasörü ve yedekler şifreli değildir, bu yüzden bilgisayarı ve USB belleği yetkisiz kişilere kapalı tutun."],
     ["Kendi adımızı ve logomuzu kullanabilir miyiz?", "Evet. İlk açılışta kurum ve birim adınızı, logonuzu ve renginizi girersiniz. Ekranlar, üye kartları, raporlar ve belgeler bunlarla çıkar."],
     ["Hangi dillerde çalışır?", "Türkçe, İngilizce, Fransızca, Arapça, Azerbaycanca, Rusça, İspanyolca, Almanca, Endonezce, Portekizce, Çince, Hintçe, Urduca, Farsça ve Özbekçe. Çevirileri anadili konuşan biri henüz denetlemedi, resmî belgeleri kullanmadan önce okuyun."],
-    ["Mac'te çalışır mı?", "macOS 13 ve sonrası için ayrı bir paket var, ama deneme aşamasında: henüz gerçek bir Mac'te denenmedi. Gerçek kayıt girmeden önce örnek verilerle deneyin. Windows 10 ve 11 sürümü asıl sürümdür."],
+    ["Mac'te çalışır mı?", "Mac sürümü yakında. Şimdilik Windows 10 ve 11’de çalışır."],
     ["Kitap listemizi yeniden yazmamız gerekir mi?", "Hayır. Kitap ve üye listelerini Excel'den, kitap kayıtlarını MARC 21 dosyasından alabilirsiniz. Siz onaylamadan hiçbir şey kaydedilmez."],
     ["Birden çok bilgisayarda kullanabilir miyiz?", "Evet. Program tek bilgisayara kurulur, diğerleri kurumun kendi ağından tarayıcıyla bağlanır. Bu bağlantı şifreli değildir, yalnız güvenli kurum ağında açın."],
     ["Listeleri ve belgeleri hangi biçimde alabiliriz?", "Word, PDF ve Excel olarak, tek tek ya da toplu. Her belgede kurumunuzun adı ve logosu, altında belgeyi alan kişinin adı ve tarih yer alır."],
@@ -25,7 +25,7 @@
     ["Bilgisayar bozulursa ya da değişirse ne olur?", "Program kendiliğinden yedek alır. İkinci yedek klasörü olarak USB bellek ya da ağ klasörü seçin. Yeni bilgisayara programı kurup son yedeği geri yüklersiniz."],
     ["Yönetici şifresini unutursak?", "Programın kurulu olduğu bilgisayarda geçici bir şifre üretebilirsiniz. Adımlar kılavuzun Sorun giderme bölümündedir."],
     ["Kurarken Windows neden uyarı gösterir?", "Kurulum dosyası henüz ücretli bir yayımcı sertifikasıyla imzalı değil. Dosyayı yalnız bizim gönderdiğimiz bağlantıdan indirin. Uyarıda önce Ek bilgi, sonra Yine de çalıştır deyin."],
-    ["Fiyatı ne kadar?", "Netice Kitabe deneme aşamasında, henüz satışta değil. Denemek için bize yazın."]
+    ["Fiyatı ne kadar?", "Bütün özellikleri 60 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 79 ABD dolarıdır."]
   ],
   "kunye_sss": [
     ["Çalışması için internet gerekir mi?", "Hayır. Kurulumdan sonra internet hiç gerekmez. Üyelik ya da bulut hesabı yoktur."],
@@ -35,13 +35,13 @@
     ["Hangi belgeleri ve istatistikleri alabiliriz?", "Transkript, karne, öğrenci belgesi, bilgi notu ile not, devamsızlık ve sınıf karşılaştırma raporları. Kendi sorunuza göre istatistik de kurabilirsiniz."],
     ["Öğrenciler notlarını nasıl görür?", "Numarası ve sizin verdiğiniz kodla, yalnız kendi notlarını. Kurum içinde kablosuz ağdan bakar. Dışarıdan bakabilmesi için program şifreli bir paket hazırlar, bunu kurumun sitesine siz yüklersiniz. Bu özellik kapalı gelir."],
     ["Hangi dillerde çalışır?", "Türkçe, İngilizce, Fransızca, Arapça, Azerbaycanca, Rusça, İspanyolca, Almanca, Endonezce, Portekizce, Çince, Hintçe, Urduca, Farsça ve Özbekçe. Çevirileri anadili konuşan biri henüz denetlemedi, resmî belgeleri kullanmadan önce okuyun."],
-    ["Mac'te çalışır mı?", "macOS 13 ve sonrası için ayrı bir paket var, ama deneme aşamasında: henüz gerçek bir Mac'te denenmedi. Gerçek kayıt girmeden önce örnek verilerle deneyin. Windows 10 ve 11 sürümü asıl sürümdür."],
+    ["Mac'te çalışır mı?", "Mac sürümü yakında. Şimdilik Windows 10 ve 11’de çalışır."],
     ["Listeleri ve belgeleri hangi biçimde alabiliriz?", "Word, PDF ve Excel olarak, tek tek ya da toplu. Her belgede kurumunuzun adı ve logosu, altında belgeyi alan kişinin adı ve tarih yer alır."],
     ["Görevlilerin yetkisini kim belirler, yapılanlar izlenir mi?", "Hesapları yalnız yönetici açar; yetkiye son gün koyabilir, uzatabilir ya da hemen iptal edebilir. Aramalar, açılan kayıtlar ve alınan belgeler kişinin adıyla kaydedilir. Bu kaydı yalnız yönetici görür ve programdan silemez."],
     ["Elimizdeki Excel listelerini aktarabilir miyiz?", "Evet. Program sık kullanılan başlıkları tanır, tanımadıklarını siz eşlersiniz. Önce deneme yapılır, hatalı satırlar gösterilir, siz onaylayınca kaydedilir."],
     ["Birden çok bilgisayarda kullanabilir miyiz?", "Evet. Diğer bilgisayarlar kurumun kendi ağından şifreli bağlanır. Her kullanıcı yalnız yetkili olduğu bölümleri görür."],
     ["Bilgisayar bozulursa ne olur?", "Yeni bilgisayarda son yedeği kurtarma koduyla açarsınız. Kod kayıpsa kayıtlar açılamaz, biz de açamayız. Kodu ilk gün yazdırıp yedeklerden ayrı, kilitli bir yerde saklayın."],
     ["Gerçek öğrenci bilgisi girmeden önce ne yapmalıyız?", "Kurumunuzdan yazılı onay alın ve ülkenizdeki veri koruma bilgilendirmesini (Türkiye'de KVKK) tamamlayın. O zamana kadar uydurma kişilerden oluşan örnek kayıtlarla deneyin."],
-    ["Nasıl edinebiliriz?", "Netice Künye henüz satışta değil, pilot kurum arıyoruz. Kurum türünüzü ve öğrenci sayınızı yazın."]
+    ["Nasıl edinebiliriz?", "Bütün özellikleri 60 gün denersiniz. Sonra lisans, kurum başına yıllık 4.990 TL; Türkiye dışında 149 ABD dolarıdır. Lisans için bize yazın."]
   ]
 }

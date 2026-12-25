@@ -16,7 +16,7 @@
     ["Onde ficam os nossos registos?", "No computador onde o programa está instalado. Não são enviados para nós nem para outro servidor. A pasta de registos e as cópias não são cifradas, por isso proteja o computador e a pen USB de pessoas não autorizadas."],
     ["Podemos usar o nosso nome e logótipo?", "Sim. No primeiro arranque indica o nome da instituição e da unidade, o logótipo e a cor. Aparecem nos ecrãs, cartões de membro, relatórios e documentos."],
     ["Que línguas estão disponíveis?", "Turco, inglês, francês, árabe, azeri, russo, espanhol, alemão, indonésio, português, chinês, hindi, urdu, persa e usbeque. Nenhum falante nativo verificou ainda as traduções, por isso leia os documentos oficiais antes de os usar."],
-    ["Funciona no Mac?", "Existe um pacote separado para macOS 13 e posterior, mas está em testes: ainda não foi experimentado num Mac real. Teste com dados de exemplo antes de introduzir registos reais. A versão principal é a de Windows 10 e 11."],
+    ["Funciona no Mac?", "A versão para Mac chega em breve. Por enquanto, funciona no Windows 10 e 11."],
     ["Temos de escrever de novo a lista de livros?", "Não. Pode importar livros e membros do Excel e registos de livros de um ficheiro MARC 21. Nada é guardado sem a sua aprovação."],
     ["Pode ser usado em vários computadores?", "Sim. O programa é instalado num computador e os outros ligam-se pelo navegador na rede da instituição. Essa ligação não é cifrada; ative-a apenas numa rede segura."],
     ["Em que formatos podemos guardar listas e documentos?", "Em Word, PDF e Excel, um a um ou em conjunto. Cada documento leva o nome e o logótipo da instituição e, no fim, o nome de quem o obteve e a data."],
@@ -25,7 +25,7 @@
     ["E se o computador avariar ou for substituído?", "O programa faz cópias de segurança automáticas. Escolha uma pen USB ou uma pasta de rede como segundo local. No computador novo, instale o programa e restaure a última cópia."],
     ["E se esquecermos a palavra-passe de administrador?", "Pode criar uma palavra-passe temporária no computador onde o programa está instalado. Os passos estão no guia, na parte de resolução de problemas."],
     ["Porque é que o Windows mostra um aviso na instalação?", "O instalador ainda não está assinado com um certificado de editor pago. Descarregue-o apenas pela ligação que lhe enviamos. No aviso, escolha Mais informações e depois Executar mesmo assim."],
-    ["Quanto custa?", "O Netice Kitabe está em fase de testes e ainda não está à venda. Escreva-nos se quiser experimentar."]
+    ["Quanto custa?", "Você testa todos os recursos por 60 dias; depois, o básico continua gratuito. O Netice Kitabe Pro custa 1.990 TL por ano por instituição, ou 79 dólares americanos fora da Turquia."]
   ],
   "kunye_sss": [
     ["Precisa de internet?", "Não. Depois da instalação, a internet nunca é necessária. Não há subscrição nem conta na nuvem."],
@@ -35,13 +35,13 @@
     ["Que documentos e estatísticas podemos obter?", "Históricos escolares, boletins, declarações de aluno e notas informativas, além de relatórios de notas, faltas e comparação de turmas. Também pode criar estatísticas para a sua própria pergunta."],
     ["Como é que os alunos veem as notas?", "Com o número de aluno e um código que lhes entrega, e apenas as próprias notas. Na instituição usam a rede Wi-Fi. Para consulta a partir de fora, o programa prepara um pacote cifrado que a instituição coloca no seu próprio site. Esta função vem desligada."],
     ["Que línguas estão disponíveis?", "Turco, inglês, francês, árabe, azeri, russo, espanhol, alemão, indonésio, português, chinês, hindi, urdu, persa e usbeque. Nenhum falante nativo verificou ainda as traduções, por isso leia os documentos oficiais antes de os usar."],
-    ["Funciona no Mac?", "Existe um pacote separado para macOS 13 e posterior, mas está em testes: ainda não foi experimentado num Mac real. Teste com dados de exemplo antes de introduzir registos reais. A versão principal é a de Windows 10 e 11."],
+    ["Funciona no Mac?", "A versão para Mac chega em breve. Por enquanto, funciona no Windows 10 e 11."],
     ["Em que formatos podemos guardar listas e documentos?", "Em Word, PDF e Excel, um a um ou em conjunto. Cada documento leva o nome e o logótipo da instituição e, no fim, o nome de quem o obteve e a data."],
     ["Quem define as permissões dos funcionários e a atividade fica registada?", "Só o administrador abre contas; pode definir uma data final, prolongar o acesso ou cancelá-lo de imediato. Pesquisas, registos abertos e documentos obtidos ficam anotados com o nome da pessoa. Só o administrador vê esse registo, que não pode ser apagado no programa."],
     ["Podemos importar as nossas listas do Excel?", "Sim. O programa reconhece os títulos mais comuns e o resto é associado por si. Primeiro faz um teste e mostra as linhas com erros; só guarda com a sua aprovação."],
     ["Pode ser usado em vários computadores?", "Sim. Os outros computadores ligam-se pela rede da instituição com ligação cifrada. Cada utilizador vê apenas as secções permitidas."],
     ["E se o computador avariar?", "Abre a última cópia num computador novo com o código de recuperação. Se o código se perder, ninguém consegue abrir os registos, nem nós. Imprima-o no primeiro dia e guarde-o fechado à chave, longe das cópias."],
     ["O que fazer antes de introduzir dados reais?", "Obtenha a autorização escrita da instituição e cumpra as obrigações de proteção de dados do seu país. Até lá, experimente com os registos de exemplo, de pessoas inventadas."],
-    ["Como podemos obtê-lo?", "O Netice Künye ainda não está à venda. Procuramos instituições-piloto. Indique-nos o tipo de instituição e o número de alunos."]
+    ["Como podemos obtê-lo?", "Você testa todos os recursos por 60 dias. Depois, a licença custa 4.990 TL por ano por instituição, ou 149 dólares americanos fora da Turquia. Escreva-nos para obter uma licença."]
   ]
 }

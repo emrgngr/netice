@@ -16,7 +16,7 @@
     ["Di mana data kami disimpan?", "Di komputer tempat program dipasang. Data tidak dikirim kepada kami atau ke server lain. Folder data dan cadangan tidak dienkripsi, jadi jauhkan komputer dan USB dari orang yang tidak berwenang."],
     ["Bisakah memakai nama dan logo kami sendiri?", "Bisa. Saat pertama dibuka, Anda mengisi nama lembaga dan unit, logo, dan warna. Semuanya tampil di layar, kartu anggota, laporan, dan dokumen."],
     ["Bahasa apa saja yang tersedia?", "Turki, Inggris, Prancis, Arab, Azerbaijan, Rusia, Spanyol, Jerman, Indonesia, Portugis, Tionghoa, Hindi, Urdu, Persia, dan Uzbek. Terjemahannya belum diperiksa penutur asli, jadi bacalah dokumen resmi sebelum digunakan."],
-    ["Apakah berjalan di Mac?", "Ada paket terpisah untuk macOS 13 ke atas, tetapi masih tahap uji coba: belum diuji di Mac sungguhan. Cobalah dengan data contoh sebelum memasukkan data asli. Versi utamanya untuk Windows 10 dan 11."],
+    ["Apakah berjalan di Mac?", "Versi Mac segera hadir. Untuk saat ini program berjalan di Windows 10 dan 11."],
     ["Apakah daftar buku harus diketik ulang?", "Tidak. Buku dan anggota dapat diimpor dari Excel, dan data buku dari berkas MARC 21. Tidak ada yang disimpan sebelum Anda setujui."],
     ["Bisakah dipakai di beberapa komputer?", "Bisa. Program dipasang di satu komputer, yang lain terhubung lewat peramban di jaringan lembaga. Sambungan ini tidak dienkripsi, jadi aktifkan hanya di jaringan yang aman."],
     ["Dalam format apa daftar dan dokumen dapat disimpan?", "Word, PDF, dan Excel, satu per satu atau sekaligus. Setiap dokumen memuat nama dan logo lembaga Anda, dan di bagian bawah nama orang yang mengambilnya serta tanggal."],
@@ -25,7 +25,7 @@
     ["Bagaimana jika komputer rusak atau diganti?", "Program membuat cadangan secara otomatis. Pilih USB atau folder jaringan sebagai folder cadangan kedua. Di komputer baru, pasang program lalu pulihkan cadangan terakhir."],
     ["Bagaimana jika kata sandi administrator terlupa?", "Anda dapat membuat kata sandi sementara di komputer tempat program dipasang. Langkahnya ada di panduan, bagian pemecahan masalah."],
     ["Mengapa Windows menampilkan peringatan saat pemasangan?", "Berkas pemasangan belum ditandatangani dengan sertifikat penerbit berbayar. Unduh hanya dari tautan yang kami kirim. Pada peringatan, pilih More info lalu Run anyway (namanya dapat berbeda menurut bahasa Windows)."],
-    ["Berapa harganya?", "Netice Kitabe masih dalam tahap uji coba dan belum dijual. Tulislah kepada kami jika ingin mencobanya."]
+    ["Berapa harganya?", "Anda dapat mencoba semua fitur selama 60 hari, setelah itu fungsi dasar tetap gratis. Netice Kitabe Pro berharga 1.990 TL per tahun per lembaga, atau 79 dolar AS di luar Turki."]
   ],
   "kunye_sss": [
     ["Apakah perlu internet?", "Tidak. Setelah dipasang, internet tidak pernah diperlukan. Tidak ada keanggotaan atau akun cloud."],
@@ -35,13 +35,13 @@
     ["Dokumen dan statistik apa yang tersedia?", "Transkrip, rapor, surat keterangan siswa, dan catatan ringkas, serta laporan nilai, ketidakhadiran, dan perbandingan kelas. Anda juga dapat menyusun statistik sesuai pertanyaan sendiri."],
     ["Bagaimana siswa melihat nilainya?", "Dengan nomor siswa dan kode dari Anda, dan hanya nilainya sendiri. Di dalam lembaga, siswa memakai jaringan Wi-Fi. Untuk akses dari luar, program menyiapkan paket terenkripsi yang Anda unggah sendiri ke situs lembaga. Fitur ini nonaktif pada awalnya."],
     ["Bahasa apa saja yang tersedia?", "Turki, Inggris, Prancis, Arab, Azerbaijan, Rusia, Spanyol, Jerman, Indonesia, Portugis, Tionghoa, Hindi, Urdu, Persia, dan Uzbek. Terjemahannya belum diperiksa penutur asli, jadi bacalah dokumen resmi sebelum digunakan."],
-    ["Apakah berjalan di Mac?", "Ada paket terpisah untuk macOS 13 ke atas, tetapi masih tahap uji coba: belum diuji di Mac sungguhan. Cobalah dengan data contoh sebelum memasukkan data asli. Versi utamanya untuk Windows 10 dan 11."],
+    ["Apakah berjalan di Mac?", "Versi Mac segera hadir. Untuk saat ini program berjalan di Windows 10 dan 11."],
     ["Dalam format apa daftar dan dokumen dapat disimpan?", "Word, PDF, dan Excel, satu per satu atau sekaligus. Setiap dokumen memuat nama dan logo lembaga Anda, dan di bagian bawah nama orang yang mengambilnya serta tanggal."],
     ["Siapa yang mengatur hak akses petugas, dan apakah kegiatan dicatat?", "Hanya administrator yang membuat akun; ia dapat menetapkan tanggal akhir, memperpanjang akses, atau langsung mencabutnya. Pencarian, data yang dibuka, dan dokumen yang diambil dicatat atas nama orangnya. Hanya administrator yang melihat catatan ini, dan catatan tidak dapat dihapus dari program."],
     ["Bisakah mengimpor daftar Excel kami?", "Bisa. Program mengenali judul kolom yang umum dan Anda mencocokkan sisanya. Uji coba dilakukan lebih dulu, baris yang salah ditampilkan, dan data disimpan setelah Anda setujui."],
     ["Bisakah dipakai di beberapa komputer?", "Bisa. Komputer lain terhubung lewat jaringan lembaga dengan sambungan terenkripsi. Setiap pengguna hanya melihat bagian yang diizinkan."],
     ["Bagaimana jika komputer rusak?", "Anda membuka cadangan terakhir di komputer baru dengan kode pemulihan. Jika kode hilang, tidak ada yang dapat membuka data, termasuk kami. Cetak kode pada hari pertama dan simpan di tempat terkunci, terpisah dari cadangan."],
     ["Apa yang harus dilakukan sebelum memasukkan data asli?", "Mintalah persetujuan tertulis dari lembaga dan penuhi kewajiban perlindungan data di negara Anda. Sebelum itu, cobalah dengan data contoh yang berisi orang rekaan."],
-    ["Bagaimana cara mendapatkannya?", "Netice Künye belum dijual. Kami mencari lembaga percontohan. Tuliskan jenis lembaga dan jumlah siswa Anda."]
+    ["Bagaimana cara mendapatkannya?", "Anda dapat mencoba semua fitur selama 60 hari. Setelah itu lisensi berharga 4.990 TL per tahun per lembaga, atau 149 dolar AS di luar Turki. Tulis kepada kami untuk mendapatkan lisensi."]
   ]
 }

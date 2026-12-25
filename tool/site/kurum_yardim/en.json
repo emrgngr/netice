@@ -16,7 +16,7 @@
     ["Where are our records kept?", "On the computer where the program is installed. They are not sent to us or to any other server. The records folder and the backups are not encrypted, so keep the computer and any USB drive away from unauthorised people."],
     ["Can we use our own name and logo?", "Yes. On first start you enter the name of your institution and unit, your logo and your colour. Screens, member cards, reports and documents then carry them."],
     ["Which languages does it support?", "Turkish, English, French, Arabic, Azerbaijani, Russian, Spanish, German, Indonesian, Portuguese, Chinese, Hindi, Urdu, Persian and Uzbek. No native speaker has checked the translations yet, so read official documents before you use them."],
-    ["Does it run on a Mac?", "There is a separate package for macOS 13 and later, but it is in trial: it has not yet been tested on a real Mac. Try it with sample data before entering real records. The Windows 10 and 11 version is the main one."],
+    ["Does it run on a Mac?", "The Mac version is coming soon. For now it runs on Windows 10 and 11."],
     ["Do we have to retype our book list?", "No. You can import books and members from Excel, and book records from a MARC 21 file. Nothing is saved until you approve it."],
     ["Can we use it on several computers?", "Yes. You install it on one computer and the others connect through a browser over your own network. This connection is not encrypted, so turn it on only in a secure network."],
     ["In which formats can we save lists and documents?", "Word, PDF and Excel, one by one or in bulk. Each document carries your institution's name and logo, with the name of the person who produced it and the date at the bottom."],
@@ -25,7 +25,7 @@
     ["What if the computer breaks or is replaced?", "The program makes backups by itself. Choose a USB drive or a network folder as the second backup folder. On the new computer, install the program and restore the latest backup."],
     ["What if we forget the administrator password?", "You can create a temporary password on the computer where the program is installed. The steps are in the Troubleshooting section of the guide."],
     ["Why does Windows show a warning during installation?", "The installer is not yet signed with a paid publisher certificate. Download it only from the link we send you. In the warning, choose More info, then Run anyway."],
-    ["How much does it cost?", "Netice Kitabe is in its trial phase and not on sale yet. Write to us if you would like to try it."]
+    ["How much does it cost?", "You can try every feature for 60 days; after that the basic work stays free. Netice Kitabe Pro costs 1,990 TL a year per institution, or 79 US dollars outside Türkiye."]
   ],
   "kunye_sss": [
     ["Does it need the internet?", "No. After installation it never needs the internet. There is no membership or cloud account."],
@@ -35,13 +35,13 @@
     ["Which documents and statistics can we get?", "Transcripts, report cards, student certificates and briefing notes, plus reports on marks, absences and class comparison. You can also build statistics for your own question."],
     ["How do students see their marks?", "With their student number and a code you give them, and only their own marks. Inside the institution they use the Wi-Fi network. For access from outside, the program prepares an encrypted package that you upload to your institution's own website. This feature is off by default."],
     ["Which languages does it support?", "Turkish, English, French, Arabic, Azerbaijani, Russian, Spanish, German, Indonesian, Portuguese, Chinese, Hindi, Urdu, Persian and Uzbek. No native speaker has checked the translations yet, so read official documents before you use them."],
-    ["Does it run on a Mac?", "There is a separate package for macOS 13 and later, but it is in trial: it has not yet been tested on a real Mac. Try it with sample data before entering real records. The Windows 10 and 11 version is the main one."],
+    ["Does it run on a Mac?", "The Mac version is coming soon. For now it runs on Windows 10 and 11."],
     ["In which formats can we save lists and documents?", "Word, PDF and Excel, one by one or in bulk. Each document carries your institution's name and logo, with the name of the person who produced it and the date at the bottom."],
     ["Who sets staff permissions, and is activity recorded?", "Only the administrator opens accounts, and can set an end date, extend access or cancel it at once. Searches, opened records and documents taken are logged under the person's name. Only the administrator sees this log, and it cannot be deleted from the program."],
     ["Can we import our Excel lists?", "Yes. The program recognises common column headings and you match the rest. It runs a test first and shows rows with errors, and saves only when you approve."],
     ["Can we use it on several computers?", "Yes. Other computers connect over your own network, and that connection is encrypted. Each user sees only the sections they are allowed to see."],
     ["What if the computer breaks?", "You open the latest backup on a new computer with the recovery code. If the code is lost, the records cannot be opened, not even by us. Print the code on the first day and keep it locked away, separate from the backups."],
     ["What should we do before entering real student data?", "Get written approval from your institution and complete the data protection notices your country requires. Until then, try it with the sample records, which contain made-up people."],
-    ["How can we get it?", "Netice Künye is not on sale yet. We are looking for pilot institutions. Tell us your type of institution and number of students."]
+    ["How can we get it?", "You can try every feature for 60 days. After that, a licence costs 4,990 TL a year per institution, or 149 US dollars outside Türkiye. Write to us for a licence."]
   ]
 }
