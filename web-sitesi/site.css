@@ -1298,16 +1298,4 @@ main.kurum .ku-hero h1 { max-width: none; }
 @media (max-width: 900px) { .ku-kitle dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ku-kafe { grid-template-columns: 1fr; } }
 @media (max-width: 760px) { .ku-rehber, .ku-dort { grid-template-columns: 1fr; } .ku-rehber { gap: 36px; } }
 @media (max-width: 600px) { .ku-kapak { grid-template-columns: 1fr; gap: 18px; } .ku-kitle dl { grid-template-columns: 1fr; gap: 22px; } .ku-kafe, .ku-kapak { border-radius: 22px; } }
-.ku-harf { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 16px; background: rgba(243,210,122,.12); border: 1.5px solid #F3D27A; color: #F3D27A; font: 800 1.9rem/1 var(--display); }
-.ku-kapak .ku-harf { width: clamp(72px, 9vw, 112px); height: clamp(72px, 9vw, 112px); border-radius: 24px; font-size: clamp(2.2rem, 4vw, 3.2rem); }
 .ku-ara { margin-top: clamp(48px, 7vw, 80px); }
-.ku-cizelge { margin: 0; min-width: 0; }
-.ku-ciz-kap { overflow-x: auto; padding: 14px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 24px 50px -34px rgba(0,0,0,.5); }
-.ku-cizelge table { width: 100%; border-collapse: separate; border-spacing: 4px; font-size: .78rem; text-align: center; }
-.ku-cizelge th { padding: 6px 4px; background: none; border: 0; font: 700 .78rem var(--body); text-transform: none; letter-spacing: 0; color: var(--muted); white-space: nowrap; text-align: center; }
-.ku-cizelge tbody th { text-align: start; color: var(--fg); }
-.ku-cizelge td { min-width: 50px; padding: 8px 2px; border: 0; border-radius: 7px; background: var(--chip); font-weight: 700; }
-.ku-cizelge td.gun { background: #F3D27A; color: #16243F; }
-.ku-cizelge td.gece { background: #16243F; color: #F3D27A; }
-.ku-cizelge td.top { background: none; color: var(--fg); }
-.ku-cizelge figcaption { margin-top: 12px; color: var(--muted); font-size: .92rem; }
