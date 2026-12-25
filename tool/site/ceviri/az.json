@@ -299,6 +299,10 @@
   "c": "Netice Kitabe-yə baxın",
   "tr": "Netice Kitabe'yi inceleyin"
  },
+ "117f8b2b450d6307": {
+  "c": "Proqramın parametrlərindəki lisenziya səhifəsində “Microsoft Store-dan al” düyməsini basın.",
+  "tr": "Programın ayarlarındaki lisans sayfasında “Microsoft Store’dan al” düğmesine basın."
+ },
  "11cc2385f76eb542": {
   "c": "Qanunvericilik mövzuları və 266 rəsmi mətnin tam mətni",
   "tr": "Mevzuat konuları ve 266 resmî metnin tam metni"
@@ -1067,6 +1071,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">Pulsuz endir</a><a class=\"btn ghost\" href=\"sinav.html\">Netice Sınav-a bax</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav.html\">Netice Sınav'ı incele</a>"
  },
+ "3be24338f89eb565": {
+  "c": "<b>Proqramlar tezliklə Microsoft Store-da.</b> Satış o zaman başlayır.",
+  "tr": "<b>Programlar yakında Microsoft Store’da.</b> Satış o zaman başlar."
+ },
  "3c2f563afeb067c6": {
   "c": "Nümunəni aç (PDF)",
   "tr": "Örneği aç (PDF)"
@@ -1162,10 +1170,6 @@
  "41a8634054b919d8": {
   "c": "Eyni suallar fərqli sırada və fərqli variant düzülüşündə çap olunur. Yan sıradakı şagird eyni nömrəli sualda tamamilə başqa sual görür; baxaraq işarələmək işə yaramır. Ölçmənin ədalətli olması üçün bütün kitabçalarda suallar eyni olmalı, yalnız sıraları dəyişməlidir.",
   "tr": "Aynı sorular, farklı sırada ve farklı şık düzeninde basılır. Yan sıradaki öğrenci aynı numaralı soruda bambaşka bir soru görür; bakarak işaretlemek işe yaramaz. Ölçmenin adil olması için bütün kitapçıklarda soruların aynı olması, yalnız sıralarının değişmesi gerekir."
- },
- "41bb9996deafe269": {
-  "c": "Ödəniş məlumatını göndəririk. Ödənişdən sonra lisenziya açarınız e-poçtla gəlir.",
-  "tr": "Ödeme bilgisini göndeririz. Ödemenin ardından lisans anahtarınız e-postayla gelir."
  },
  "431a6ee2a7cd858d": {
   "c": "Rəfi oxudun; çatışmayan, səhv rəfdə olan və qeydsiz kitabları görün.",
@@ -1499,6 +1503,10 @@
   "c": "Telefon üçün də",
   "tr": "Telefon için de"
  },
+ "550f06a2fdf1ddcb": {
+  "c": "<b>Lisenziya alarkən</b> ödənişi Microsoft qəbul edir; kart və ödəniş məlumatlarınız bizə çatmır. Proqram lisenziyanın etibarlı olub-olmadığını kompüterdəki Microsoft Store-dan soruşur. Bu zaman qeydlərinizdən heç bir məlumat göndərilmir.",
+  "tr": "<b>Lisans alırken</b> ödemeyi Microsoft alır; kart ve ödeme bilgileriniz bize ulaşmaz. Program, lisansın geçerli olup olmadığını bilgisayardaki Microsoft Store’a sorar. Bu sırada kayıtlarınızdan hiçbir bilgi gönderilmez."
+ },
  "561352bae1d9b73f": {
   "c": "Vəzifən üçün nə lazımdırsa, bir yerdə",
   "tr": "Görevin için ne gerekiyorsa tek yerde"
@@ -1710,10 +1718,6 @@
  "606d11da754c0486": {
   "c": "Telefon, planşet və kompüter üçün pulsuz; hər biri cihazın rəsmi mağazasından yüklənir.",
   "tr": "Telefon, tablet ve bilgisayar için ücretsiz; her biri o cihazın resmî mağazasından iner."
- },
- "60bc628f375c5948": {
-  "c": "Qurumunuzun adını, ölkənizi və istədiyiniz proqramı bizə yazın.",
-  "tr": "Kurumunuzun adını, ülkenizi ve istediğiniz programı bize yazın."
  },
  "6119b9ebc2650743": {
   "c": "Aylıq plan: 59 TL / ay, istədiyin vaxt ləğv et.",
@@ -2310,10 +2314,6 @@
  "850209a05e79cf21": {
   "c": "İkisini birlikdə istifadə edin, işi bölüşün",
   "tr": "İkisini birlikte kullanın, işi bölüşün"
- },
- "8512ae1cf74b9851": {
-  "c": "Netice, Netice Sınav və Netice Kolluk üçün ödənişi həmişə cihazınızın rəsmi mağazası alır: Google Play, Apple və ya Microsoft Store. Kart məlumatlarınız bizə heç vaxt çatmır. Netice Kitabe və Netice Künye lisenziyaları isə birbaşa bizdən alınır.",
-  "tr": "Netice, Netice Sınav ve Netice Kolluk’ta ödemeyi her zaman cihazınızın resmî mağazası alır: Google Play, Apple ya da Microsoft Store. Kart bilgileriniz bize hiç ulaşmaz. Netice Kitabe ve Netice Künye lisansları ise doğrudan bizden alınır."
  },
  "853b507b7ed03099": {
   "c": "Optik forma, net hesablama, sual təhlili, kitabçalar",
@@ -3111,10 +3111,6 @@
   "c": "İlin sonundakı işlər asanlaşırmı?",
   "tr": "Yıl sonu işleri kolaylaşır mı?"
  },
- "b40452c80e7d522e": {
-  "c": "<b>Lisenziya alarkən</b> yazdığınız müəssisə adı, ölkə və əlaqə məlumatı yalnız lisenziyanı hazırlamaq və sizə cavab vermək üçün istifadə olunur. Lisenziya açarında müəssisənizin adı və bitmə tarixi var; açar internetə qoşulmadan yoxlanılır.",
-  "tr": "<b>Lisans alırken</b> yazdığınız kurum adı, ülke ve iletişim bilgisi yalnızca lisansı hazırlamak ve size yanıt vermek için kullanılır. Lisans anahtarının içinde kurumunuzun adı ve bitiş tarihi bulunur; anahtar internete bağlanmadan denetlenir."
- },
  "b46dfdcec94c807d": {
   "c": "<b>Üz qabığında və hər səhifədə kitabça hərfini yazın;</b> optik formada kitabça sahəsi olduğuna əmin olun.",
   "tr": "<b>Kapakta ve her sayfada kitapçık harfini yazın;</b> optik formda kitapçık alanı olduğundan emin olun."
@@ -3210,10 +3206,6 @@
  "b8d7170a0f31346c": {
   "c": "Hazır sxemlərdən ən yaxınını seçir, imtahanları və çəkiləri öz əsasnamənizə görə dəyişirsiniz.",
   "tr": "Hazır düzenlerden en yakınını seçer, sınavları ve ağırlıkları kendi yönetmeliğinize göre değiştirirsiniz."
- },
- "b8da0619220b9b30": {
-  "c": "Açarı proqramın parametrlərindəki lisenziya səhifəsinə yapışdırın. İnternet lazım deyil.",
-  "tr": "Anahtarı programın ayarlarındaki lisans sayfasına yapıştırın. İnternet gerekmez."
  },
  "b8de4c7d7b7d805b": {
   "c": "Şagird nömrəsi: 6 və ya 10 rəqəm; ad soyad, sinif/şöbə və şəxsiyyət nömrəsi sahələri.",
@@ -3779,10 +3771,6 @@
   "c": "Məktəbin və ya bölmənin kompüterinə quraşdıra bilərəmmi?",
   "tr": "Okulun ya da birimin bilgisayarına kurabilir miyim?"
  },
- "dcd294fe23dddb93": {
-  "c": "Lisenziya istəyin",
-  "tr": "Lisans isteyin"
- },
  "dce3502bea354c35": {
   "c": "\"Quraşdır\"a klikləyin; proqram Başlat menyusuna əlavə olunur.",
   "tr": "\"Yükle\"ye tıklayın; program Başlat menüsüne eklenir."
@@ -3883,6 +3871,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Pulsuz endir</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">Şagirdsənsə: Netice Sınav</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">Öğrenciysen: Netice Sınav</a>"
  },
+ "e350c8e645d8625b": {
+  "c": "Ödənişi Microsoft qəbul edir. Lisenziya 365 gün etibarlıdır və öz-özünə yenilənmir.",
+  "tr": "Ödemeyi Microsoft alır. Lisans 365 gün geçerlidir ve kendiliğinden yenilenmez."
+ },
  "e3927f6a9b9c2dd0": {
   "c": "Microsoft Store və Mac App Store yeniləmələri özü quraşdırır. Yeni versiya gələndə proqramın ana səhifəsində \"Yeniliklər\" kartı çıxır.",
   "tr": "Microsoft Store ve Mac App Store güncellemeleri kendiliğinden kurar. Yeni sürüm geldiğinde programın ana sayfasında \"Yenilikler\" kartı çıkar."
@@ -3910,6 +3902,10 @@
  "e44babd70513971e": {
   "c": "Mövzu izahları, qısa məlumatlar, suallar və sınaqlar internetsiz işləyir. Süni intellekt müəllim və onlayn liqa kimi bölmələr internet tələb edir.",
   "tr": "Konu anlatımları, hap bilgiler, sorular ve denemeler internetsiz çalışır. Yapay zekâ öğretmen ve çevrim içi lig gibi bölümler internet ister."
+ },
+ "e45df472fb14c32c": {
+  "c": "Proqramı Microsoft Store-dan quraşdırın və 60 gün sınayın.",
+  "tr": "Programı Microsoft Store’dan kurun ve 60 gün deneyin."
  },
  "e465ec80f231fc06": {
   "c": "Tətbiqinizi seçin",

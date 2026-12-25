@@ -303,6 +303,10 @@
   "c": "Netice Kitabe देखें",
   "tr": "Netice Kitabe'yi inceleyin"
  },
+ "117f8b2b450d6307": {
+  "c": "प्रोग्राम की सेटिंग में लाइसेंस पेज पर “Microsoft Store से खरीदें” बटन दबाएँ।",
+  "tr": "Programın ayarlarındaki lisans sayfasında “Microsoft Store’dan al” düğmesine basın."
+ },
  "11cc2385f76eb542": {
   "c": "विधान विषय और 266 आधिकारिक पाठों का पूर्ण पाठ",
   "tr": "Mevzuat konuları ve 266 resmî metnin tam metni"
@@ -1075,6 +1079,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">मुफ़्त डाउनलोड करें</a><a class=\"btn ghost\" href=\"sinav.html\">Netice Sınav देखें</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav.html\">Netice Sınav'ı incele</a>"
  },
+ "3be24338f89eb565": {
+  "c": "<b>ये प्रोग्राम जल्द ही Microsoft Store पर आएँगे।</b> बिक्री तभी शुरू होगी।",
+  "tr": "<b>Programlar yakında Microsoft Store’da.</b> Satış o zaman başlar."
+ },
  "3c2f563afeb067c6": {
   "c": "नमूना खोलें (PDF)",
   "tr": "Örneği aç (PDF)"
@@ -1170,10 +1178,6 @@
  "41a8634054b919d8": {
   "c": "वही प्रश्न अलग क्रम में और अलग विकल्प-व्यवस्था के साथ छपते हैं। बगल की सीट वाले छात्र को उसी क्रमांक पर बिल्कुल अलग प्रश्न दिखता है; देखकर नकल करना काम नहीं करता। मूल्यांकन निष्पक्ष रहे, इसके लिए हर पुस्तिका में प्रश्न एक जैसे होने चाहिए; केवल उनका क्रम बदलता है।",
   "tr": "Aynı sorular, farklı sırada ve farklı şık düzeninde basılır. Yan sıradaki öğrenci aynı numaralı soruda bambaşka bir soru görür; bakarak işaretlemek işe yaramaz. Ölçmenin adil olması için bütün kitapçıklarda soruların aynı olması, yalnız sıralarının değişmesi gerekir."
- },
- "41bb9996deafe269": {
-  "c": "हम भुगतान की जानकारी भेजते हैं। भुगतान के बाद आपकी लाइसेंस कुंजी ईमेल से आती है।",
-  "tr": "Ödeme bilgisini göndeririz. Ödemenin ardından lisans anahtarınız e-postayla gelir."
  },
  "431a6ee2a7cd858d": {
   "c": "शेल्फ़ स्कैन करें; ग़ायब, ग़लत शेल्फ़ वाली और बिना दर्ज पुस्तकें देखें।",
@@ -1511,6 +1515,10 @@
   "c": "फ़ोन के लिए भी",
   "tr": "Telefon için de"
  },
+ "550f06a2fdf1ddcb": {
+  "c": "<b>लाइसेंस खरीदते समय</b> भुगतान Microsoft लेता है; आपके कार्ड और भुगतान की जानकारी हम तक नहीं पहुँचती। प्रोग्राम कंप्यूटर पर मौजूद Microsoft Store से पूछता है कि लाइसेंस मान्य है या नहीं। इस दौरान आपके रिकॉर्ड की कोई जानकारी नहीं भेजी जाती।",
+  "tr": "<b>Lisans alırken</b> ödemeyi Microsoft alır; kart ve ödeme bilgileriniz bize ulaşmaz. Program, lisansın geçerli olup olmadığını bilgisayardaki Microsoft Store’a sorar. Bu sırada kayıtlarınızdan hiçbir bilgi gönderilmez."
+ },
  "561352bae1d9b73f": {
   "c": "आपकी ड्यूटी की हर ज़रूरत, एक ही जगह",
   "tr": "Görevin için ne gerekiyorsa tek yerde"
@@ -1722,10 +1730,6 @@
  "606d11da754c0486": {
   "c": "फ़ोन, टैबलेट और कंप्यूटर के लिए निःशुल्क; हर एक उस डिवाइस के आधिकारिक स्टोर से आता है।",
   "tr": "Telefon, tablet ve bilgisayar için ücretsiz; her biri o cihazın resmî mağazasından iner."
- },
- "60bc628f375c5948": {
-  "c": "अपनी संस्था का नाम, देश और मनचाहा प्रोग्राम हमें लिखें।",
-  "tr": "Kurumunuzun adını, ülkenizi ve istediğiniz programı bize yazın."
  },
  "6119b9ebc2650743": {
   "c": "मासिक योजना: 59 TL / माह, कभी भी रद्द करें।",
@@ -2330,10 +2334,6 @@
  "850209a05e79cf21": {
   "c": "दोनों को साथ इस्तेमाल करें, काम बाँटें",
   "tr": "İkisini birlikte kullanın, işi bölüşün"
- },
- "8512ae1cf74b9851": {
-  "c": "Netice, Netice Sınav और Netice Kolluk का भुगतान हमेशा आपके डिवाइस का आधिकारिक स्टोर लेता है: Google Play, Apple या Microsoft Store। आपके कार्ड की जानकारी हम तक कभी नहीं पहुँचती। Netice Kitabe और Netice Künye के लाइसेंस सीधे हमसे लिए जाते हैं।",
-  "tr": "Netice, Netice Sınav ve Netice Kolluk’ta ödemeyi her zaman cihazınızın resmî mağazası alır: Google Play, Apple ya da Microsoft Store. Kart bilgileriniz bize hiç ulaşmaz. Netice Kitabe ve Netice Künye lisansları ise doğrudan bizden alınır."
  },
  "853b507b7ed03099": {
   "c": "उत्तर पत्रक, नेट अंक गणना, प्रश्न विश्लेषण, प्रश्न-पुस्तिकाएँ",
@@ -3143,10 +3143,6 @@
   "c": "क्या साल के अंत का काम आसान होता है?",
   "tr": "Yıl sonu işleri kolaylaşır mı?"
  },
- "b40452c80e7d522e": {
-  "c": "<b>लाइसेंस माँगते समय</b> लिखे गए संस्थान का नाम, देश और संपर्क विवरण केवल लाइसेंस तैयार करने और आपको उत्तर देने के लिए उपयोग होते हैं। लाइसेंस कुंजी में आपके संस्थान का नाम और समाप्ति तिथि होती है; इसकी जाँच इंटरनेट से जुड़े बिना होती है।",
-  "tr": "<b>Lisans alırken</b> yazdığınız kurum adı, ülke ve iletişim bilgisi yalnızca lisansı hazırlamak ve size yanıt vermek için kullanılır. Lisans anahtarının içinde kurumunuzun adı ve bitiş tarihi bulunur; anahtar internete bağlanmadan denetlenir."
- },
  "b46dfdcec94c807d": {
   "c": "<b>कवर और हर पृष्ठ पर पुस्तिका का अक्षर लिखें;</b> सुनिश्चित करें कि उत्तर पत्रक पर पुस्तिका फ़ील्ड है।",
   "tr": "<b>Kapakta ve her sayfada kitapçık harfini yazın;</b> optik formda kitapçık alanı olduğundan emin olun."
@@ -3246,10 +3242,6 @@
  "b8d7170a0f31346c": {
   "c": "तैयार ढाँचों में से सबसे क़रीबी चुनें और परीक्षाएँ व भार अपने नियमों के अनुसार बदलें।",
   "tr": "Hazır düzenlerden en yakınını seçer, sınavları ve ağırlıkları kendi yönetmeliğinize göre değiştirirsiniz."
- },
- "b8da0619220b9b30": {
-  "c": "कुंजी को प्रोग्राम की सेटिंग्स में लाइसेंस पृष्ठ पर चिपकाएँ। इंटरनेट की ज़रूरत नहीं।",
-  "tr": "Anahtarı programın ayarlarındaki lisans sayfasına yapıştırın. İnternet gerekmez."
  },
  "b8de4c7d7b7d805b": {
   "c": "छात्र क्रमांक: 6 या 10 अंक; पूरा नाम, कक्षा/सेक्शन और पहचान संख्या के लिए फ़ील्ड।",
@@ -3831,10 +3823,6 @@
   "c": "क्या मैं इसे स्कूल या इकाई के कंप्यूटर पर इंस्टॉल कर सकता हूँ?",
   "tr": "Okulun ya da birimin bilgisayarına kurabilir miyim?"
  },
- "dcd294fe23dddb93": {
-  "c": "लाइसेंस माँगें",
-  "tr": "Lisans isteyin"
- },
  "dce3502bea354c35": {
   "c": "\"इंस्टॉल करें\" पर क्लिक करें; प्रोग्राम स्टार्ट मेनू में जुड़ जाता है।",
   "tr": "\"Yükle\"ye tıklayın; program Başlat menüsüne eklenir."
@@ -3935,6 +3923,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">मुफ़्त डाउनलोड करें</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">यदि आप छात्र हैं: Netice Sınav</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">Öğrenciysen: Netice Sınav</a>"
  },
+ "e350c8e645d8625b": {
+  "c": "भुगतान Microsoft लेता है। लाइसेंस 365 दिन मान्य रहता है और अपने आप नवीनीकृत नहीं होता।",
+  "tr": "Ödemeyi Microsoft alır. Lisans 365 gün geçerlidir ve kendiliğinden yenilenmez."
+ },
  "e3927f6a9b9c2dd0": {
   "c": "Microsoft Store और Mac App Store अपडेट अपने आप इंस्टॉल करते हैं। नया संस्करण आने पर प्रोग्राम की होम स्क्रीन पर \"नया क्या है\" कार्ड दिखता है।",
   "tr": "Microsoft Store ve Mac App Store güncellemeleri kendiliğinden kurar. Yeni sürüm geldiğinde programın ana sayfasında \"Yenilikler\" kartı çıkar."
@@ -3962,6 +3954,10 @@
  "e44babd70513971e": {
   "c": "विषय पाठ, मुख्य तथ्य, प्रश्न और मॉक टेस्ट ऑफ़लाइन काम करते हैं। AI शिक्षक और ऑनलाइन लीग जैसे खंडों के लिए इंटरनेट चाहिए।",
   "tr": "Konu anlatımları, hap bilgiler, sorular ve denemeler internetsiz çalışır. Yapay zekâ öğretmen ve çevrim içi lig gibi bölümler internet ister."
+ },
+ "e45df472fb14c32c": {
+  "c": "प्रोग्राम को Microsoft Store से इंस्टॉल करें और 60 दिन आज़माएँ।",
+  "tr": "Programı Microsoft Store’dan kurun ve 60 gün deneyin."
  },
  "e465ec80f231fc06": {
   "c": "अपना ऐप चुनें",

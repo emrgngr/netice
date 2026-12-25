@@ -299,6 +299,10 @@
   "c": "Lihat Netice Kitabe",
   "tr": "Netice Kitabe'yi inceleyin"
  },
+ "117f8b2b450d6307": {
+  "c": "Di halaman lisensi dalam pengaturan program, tekan “Beli di Microsoft Store”.",
+  "tr": "Programın ayarlarındaki lisans sayfasında “Microsoft Store’dan al” düğmesine basın."
+ },
  "11cc2385f76eb542": {
   "c": "Topik peraturan dan teks lengkap 266 teks resmi",
   "tr": "Mevzuat konuları ve 266 resmî metnin tam metni"
@@ -1067,6 +1071,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">Unduh gratis</a><a class=\"btn ghost\" href=\"sinav.html\">Lihat Netice Sınav</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav.html\">Netice Sınav'ı incele</a>"
  },
+ "3be24338f89eb565": {
+  "c": "<b>Kedua program segera hadir di Microsoft Store.</b> Penjualan dimulai saat itu.",
+  "tr": "<b>Programlar yakında Microsoft Store’da.</b> Satış o zaman başlar."
+ },
  "3c2f563afeb067c6": {
   "c": "Buka contoh (PDF)",
   "tr": "Örneği aç (PDF)"
@@ -1162,10 +1170,6 @@
  "41a8634054b919d8": {
   "c": "Soal yang sama dicetak dengan urutan dan susunan pilihan berbeda. Siswa di sebelah melihat soal yang sama sekali lain di nomor yang sama; menyontek dengan melihat tidak berguna. Agar penilaian adil, soal di semua buklet harus sama; hanya urutannya yang berubah.",
   "tr": "Aynı sorular, farklı sırada ve farklı şık düzeninde basılır. Yan sıradaki öğrenci aynı numaralı soruda bambaşka bir soru görür; bakarak işaretlemek işe yaramaz. Ölçmenin adil olması için bütün kitapçıklarda soruların aynı olması, yalnız sıralarının değişmesi gerekir."
- },
- "41bb9996deafe269": {
-  "c": "Kami mengirimkan informasi pembayaran. Setelah pembayaran, kunci lisensi Anda dikirim lewat email.",
-  "tr": "Ödeme bilgisini göndeririz. Ödemenin ardından lisans anahtarınız e-postayla gelir."
  },
  "431a6ee2a7cd858d": {
   "c": "Pindai rak; lihat buku yang hilang, salah rak, dan belum terdaftar.",
@@ -1503,6 +1507,10 @@
   "c": "Juga untuk ponsel",
   "tr": "Telefon için de"
  },
+ "550f06a2fdf1ddcb": {
+  "c": "<b>Saat Anda membeli lisensi</b>, pembayaran diterima oleh Microsoft; data kartu dan pembayaran Anda tidak sampai kepada kami. Program menanyakan kepada Microsoft Store di komputer apakah lisensi berlaku. Tidak ada isi catatan Anda yang dikirim.",
+  "tr": "<b>Lisans alırken</b> ödemeyi Microsoft alır; kart ve ödeme bilgileriniz bize ulaşmaz. Program, lisansın geçerli olup olmadığını bilgisayardaki Microsoft Store’a sorar. Bu sırada kayıtlarınızdan hiçbir bilgi gönderilmez."
+ },
  "561352bae1d9b73f": {
   "c": "Semua yang dibutuhkan tugasmu, di satu tempat",
   "tr": "Görevin için ne gerekiyorsa tek yerde"
@@ -1714,10 +1722,6 @@
  "606d11da754c0486": {
   "c": "Gratis untuk ponsel, tablet, dan komputer; masing-masing diunduh dari toko resmi perangkat tersebut.",
   "tr": "Telefon, tablet ve bilgisayar için ücretsiz; her biri o cihazın resmî mağazasından iner."
- },
- "60bc628f375c5948": {
-  "c": "Tuliskan kepada kami nama lembaga, negara, dan program yang Anda inginkan.",
-  "tr": "Kurumunuzun adını, ülkenizi ve istediğiniz programı bize yazın."
  },
  "6119b9ebc2650743": {
   "c": "Paket bulanan: 59 TL / bulan, batalkan kapan saja.",
@@ -2314,10 +2318,6 @@
  "850209a05e79cf21": {
   "c": "Pakai keduanya bersama, bagi pekerjaannya",
   "tr": "İkisini birlikte kullanın, işi bölüşün"
- },
- "8512ae1cf74b9851": {
-  "c": "Untuk Netice, Netice Sınav, dan Netice Kolluk, pembayaran selalu diproses toko resmi perangkat Anda: Google Play, Apple, atau Microsoft Store. Data kartu Anda tidak pernah sampai kepada kami. Lisensi Netice Kitabe dan Netice Künye dibeli langsung dari kami.",
-  "tr": "Netice, Netice Sınav ve Netice Kolluk’ta ödemeyi her zaman cihazınızın resmî mağazası alır: Google Play, Apple ya da Microsoft Store. Kart bilgileriniz bize hiç ulaşmaz. Netice Kitabe ve Netice Künye lisansları ise doğrudan bizden alınır."
  },
  "853b507b7ed03099": {
   "c": "Lembar jawaban, hitung nilai bersih, analisis butir soal, buklet",
@@ -3115,10 +3115,6 @@
   "c": "Apakah pekerjaan akhir tahun jadi lebih mudah?",
   "tr": "Yıl sonu işleri kolaylaşır mı?"
  },
- "b40452c80e7d522e": {
-  "c": "<b>Saat meminta lisensi,</b> nama lembaga, negara, dan kontak yang Anda tulis hanya digunakan untuk menyiapkan lisensi dan membalas Anda. Kunci lisensi memuat nama lembaga Anda dan tanggal berakhirnya; kunci diperiksa tanpa sambungan internet.",
-  "tr": "<b>Lisans alırken</b> yazdığınız kurum adı, ülke ve iletişim bilgisi yalnızca lisansı hazırlamak ve size yanıt vermek için kullanılır. Lisans anahtarının içinde kurumunuzun adı ve bitiş tarihi bulunur; anahtar internete bağlanmadan denetlenir."
- },
  "b46dfdcec94c807d": {
   "c": "<b>Tulis huruf buklet di sampul dan setiap halaman;</b> pastikan lembar jawaban punya kolom buklet.",
   "tr": "<b>Kapakta ve her sayfada kitapçık harfini yazın;</b> optik formda kitapçık alanı olduğundan emin olun."
@@ -3214,10 +3210,6 @@
  "b8d7170a0f31346c": {
   "c": "Anda memilih pola siap pakai yang paling dekat, lalu mengubah ujian dan bobot sesuai aturan Anda.",
   "tr": "Hazır düzenlerden en yakınını seçer, sınavları ve ağırlıkları kendi yönetmeliğinize göre değiştirirsiniz."
- },
- "b8da0619220b9b30": {
-  "c": "Tempelkan kunci di halaman lisensi pada pengaturan program. Tidak perlu internet.",
-  "tr": "Anahtarı programın ayarlarındaki lisans sayfasına yapıştırın. İnternet gerekmez."
  },
  "b8de4c7d7b7d805b": {
   "c": "Nomor siswa: 6 atau 10 digit; kolom nama lengkap, kelas/rombel, dan nomor identitas.",
@@ -3783,10 +3775,6 @@
   "c": "Bisakah saya memasangnya di komputer sekolah atau satuan?",
   "tr": "Okulun ya da birimin bilgisayarına kurabilir miyim?"
  },
- "dcd294fe23dddb93": {
-  "c": "Minta lisensi",
-  "tr": "Lisans isteyin"
- },
  "dce3502bea354c35": {
   "c": "Klik \"Instal\"; program ditambahkan ke menu Start.",
   "tr": "\"Yükle\"ye tıklayın; program Başlat menüsüne eklenir."
@@ -3887,6 +3875,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Unduh gratis</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">Jika kamu siswa: Netice Sınav</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">Öğrenciysen: Netice Sınav</a>"
  },
+ "e350c8e645d8625b": {
+  "c": "Pembayaran diterima oleh Microsoft. Lisensi berlaku 365 hari dan tidak diperpanjang otomatis.",
+  "tr": "Ödemeyi Microsoft alır. Lisans 365 gün geçerlidir ve kendiliğinden yenilenmez."
+ },
  "e3927f6a9b9c2dd0": {
   "c": "Microsoft Store dan Mac App Store memasang pembaruan otomatis. Saat versi baru tiba, kartu \"Yang baru\" muncul di beranda program.",
   "tr": "Microsoft Store ve Mac App Store güncellemeleri kendiliğinden kurar. Yeni sürüm geldiğinde programın ana sayfasında \"Yenilikler\" kartı çıkar."
@@ -3914,6 +3906,10 @@
  "e44babd70513971e": {
   "c": "Penjelasan materi, poin penting, soal, dan try out berfungsi offline. Bagian seperti guru AI dan liga online memerlukan internet.",
   "tr": "Konu anlatımları, hap bilgiler, sorular ve denemeler internetsiz çalışır. Yapay zekâ öğretmen ve çevrim içi lig gibi bölümler internet ister."
+ },
+ "e45df472fb14c32c": {
+  "c": "Pasang program dari Microsoft Store dan coba selama 60 hari.",
+  "tr": "Programı Microsoft Store’dan kurun ve 60 gün deneyin."
  },
  "e465ec80f231fc06": {
   "c": "Pilih aplikasi Anda",

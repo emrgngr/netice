@@ -299,6 +299,10 @@
   "c": "了解 Netice Kitabe",
   "tr": "Netice Kitabe'yi inceleyin"
  },
+ "117f8b2b450d6307": {
+  "c": "在程序设置的许可证页面，点击“在 Microsoft Store 购买”。",
+  "tr": "Programın ayarlarındaki lisans sayfasında “Microsoft Store’dan al” düğmesine basın."
+ },
  "11cc2385f76eb542": {
   "c": "法规主题和 266 份官方文本全文",
   "tr": "Mevzuat konuları ve 266 resmî metnin tam metni"
@@ -1067,6 +1071,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">免费下载</a><a class=\"btn ghost\" href=\"sinav.html\">了解 Netice Sınav</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav.html\">Netice Sınav'ı incele</a>"
  },
+ "3be24338f89eb565": {
+  "c": "<b>这两款程序即将在 Microsoft Store 上架。</b>届时开始销售。",
+  "tr": "<b>Programlar yakında Microsoft Store’da.</b> Satış o zaman başlar."
+ },
  "3c2f563afeb067c6": {
   "c": "打开示例（PDF）",
   "tr": "Örneği aç (PDF)"
@@ -1162,10 +1170,6 @@
  "41a8634054b919d8": {
   "c": "相同的题目以不同的顺序和不同的选项排列印刷。邻座的学生在同一题号看到的是完全不同的题目；偷看抄袭行不通。为保证评分公平，各版本的题目必须相同，只是顺序不同。",
   "tr": "Aynı sorular, farklı sırada ve farklı şık düzeninde basılır. Yan sıradaki öğrenci aynı numaralı soruda bambaşka bir soru görür; bakarak işaretlemek işe yaramaz. Ölçmenin adil olması için bütün kitapçıklarda soruların aynı olması, yalnız sıralarının değişmesi gerekir."
- },
- "41bb9996deafe269": {
-  "c": "我们会发送付款信息。付款后，许可证密钥将通过电子邮件发送给您。",
-  "tr": "Ödeme bilgisini göndeririz. Ödemenin ardından lisans anahtarınız e-postayla gelir."
  },
  "431a6ee2a7cd858d": {
   "c": "扫描书架，查看缺失、放错和未登记的图书。",
@@ -1503,6 +1507,10 @@
   "c": "也有手机版",
   "tr": "Telefon için de"
  },
+ "550f06a2fdf1ddcb": {
+  "c": "<b>购买许可证时</b>，由 Microsoft 收款；您的银行卡和付款信息不会传给我们。程序会向电脑上的 Microsoft Store 查询许可证是否有效，期间不会发送您记录中的任何信息。",
+  "tr": "<b>Lisans alırken</b> ödemeyi Microsoft alır; kart ve ödeme bilgileriniz bize ulaşmaz. Program, lisansın geçerli olup olmadığını bilgisayardaki Microsoft Store’a sorar. Bu sırada kayıtlarınızdan hiçbir bilgi gönderilmez."
+ },
  "561352bae1d9b73f": {
   "c": "岗位所需，尽在一处",
   "tr": "Görevin için ne gerekiyorsa tek yerde"
@@ -1714,10 +1722,6 @@
  "606d11da754c0486": {
   "c": "手机、平板和电脑均可免费使用；每款都从该设备的官方商店下载。",
   "tr": "Telefon, tablet ve bilgisayar için ücretsiz; her biri o cihazın resmî mağazasından iner."
- },
- "60bc628f375c5948": {
-  "c": "请写信告诉我们贵机构的名称、所在国家/地区以及所需程序。",
-  "tr": "Kurumunuzun adını, ülkenizi ve istediğiniz programı bize yazın."
  },
  "6119b9ebc2650743": {
   "c": "月度方案：59 TL / 月，随时取消。",
@@ -2314,10 +2318,6 @@
  "850209a05e79cf21": {
   "c": "两者配合使用，分担工作",
   "tr": "İkisini birlikte kullanın, işi bölüşün"
- },
- "8512ae1cf74b9851": {
-  "c": "Netice、Netice Sınav 和 Netice Kolluk 的付款始终由您设备的官方商店处理：Google Play、Apple 或 Microsoft Store。我们不会收到您的银行卡信息。Netice Kitabe 和 Netice Künye 的许可证则直接向我们购买。",
-  "tr": "Netice, Netice Sınav ve Netice Kolluk’ta ödemeyi her zaman cihazınızın resmî mağazası alır: Google Play, Apple ya da Microsoft Store. Kart bilgileriniz bize hiç ulaşmaz. Netice Kitabe ve Netice Künye lisansları ise doğrudan bizden alınır."
  },
  "853b507b7ed03099": {
   "c": "答题卡、净分计算、试题分析、试卷版本",
@@ -3115,10 +3115,6 @@
   "c": "年末工作会更轻松吗？",
   "tr": "Yıl sonu işleri kolaylaşır mı?"
  },
- "b40452c80e7d522e": {
-  "c": "<b>申请许可证时，</b>您填写的机构名称、国家和联系方式仅用于制作许可证和回复您。许可证密钥中包含贵机构的名称和到期日期，验证时无需连接互联网。",
-  "tr": "<b>Lisans alırken</b> yazdığınız kurum adı, ülke ve iletişim bilgisi yalnızca lisansı hazırlamak ve size yanıt vermek için kullanılır. Lisans anahtarının içinde kurumunuzun adı ve bitiş tarihi bulunur; anahtar internete bağlanmadan denetlenir."
- },
  "b46dfdcec94c807d": {
   "c": "<b>在封面和每一页上写明试卷字母；</b>确保答题卡上有试卷版本栏。",
   "tr": "<b>Kapakta ve her sayfada kitapçık harfini yazın;</b> optik formda kitapçık alanı olduğundan emin olun."
@@ -3214,10 +3210,6 @@
  "b8d7170a0f31346c": {
   "c": "选择最接近的现成方案，再按您的规定修改考试和权重。",
   "tr": "Hazır düzenlerden en yakınını seçer, sınavları ve ağırlıkları kendi yönetmeliğinize göre değiştirirsiniz."
- },
- "b8da0619220b9b30": {
-  "c": "将密钥粘贴到程序设置中的许可证页面。无需联网。",
-  "tr": "Anahtarı programın ayarlarındaki lisans sayfasına yapıştırın. İnternet gerekmez."
  },
  "b8de4c7d7b7d805b": {
   "c": "学号：6 位或 10 位；姓名、班级/分班和身份证号字段。",
@@ -3783,10 +3775,6 @@
   "c": "可以安装在学校或单位的电脑上吗？",
   "tr": "Okulun ya da birimin bilgisayarına kurabilir miyim?"
  },
- "dcd294fe23dddb93": {
-  "c": "申请许可证",
-  "tr": "Lisans isteyin"
- },
  "dce3502bea354c35": {
   "c": "点击“安装”；程序会添加到“开始”菜单。",
   "tr": "\"Yükle\"ye tıklayın; program Başlat menüsüne eklenir."
@@ -3887,6 +3875,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">免费下载</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">如果您是学生：Netice Sınav</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">Öğrenciysen: Netice Sınav</a>"
  },
+ "e350c8e645d8625b": {
+  "c": "款项由 Microsoft 收取。许可证有效期为 365 天，不会自动续订。",
+  "tr": "Ödemeyi Microsoft alır. Lisans 365 gün geçerlidir ve kendiliğinden yenilenmez."
+ },
  "e3927f6a9b9c2dd0": {
   "c": "Microsoft Store 和 Mac App Store 会自动安装更新。新版本发布时，程序首页会出现“新功能”卡片。",
   "tr": "Microsoft Store ve Mac App Store güncellemeleri kendiliğinden kurar. Yeni sürüm geldiğinde programın ana sayfasında \"Yenilikler\" kartı çıkar."
@@ -3914,6 +3906,10 @@
  "e44babd70513971e": {
   "c": "知识点讲解、要点、题目和模拟考试可离线使用。AI 老师和在线联赛等部分需要联网。",
   "tr": "Konu anlatımları, hap bilgiler, sorular ve denemeler internetsiz çalışır. Yapay zekâ öğretmen ve çevrim içi lig gibi bölümler internet ister."
+ },
+ "e45df472fb14c32c": {
+  "c": "从 Microsoft Store 安装程序，并试用 60 天。",
+  "tr": "Programı Microsoft Store’dan kurun ve 60 gün deneyin."
  },
  "e465ec80f231fc06": {
   "c": "选择您的应用",

@@ -299,6 +299,10 @@
   "c": "Netice Kitabe 둘러보기",
   "tr": "Netice Kitabe'yi inceleyin"
  },
+ "117f8b2b450d6307": {
+  "c": "프로그램 설정의 라이선스 페이지에서 “Buy in Microsoft Store” 버튼을 누르세요.",
+  "tr": "Programın ayarlarındaki lisans sayfasında “Microsoft Store’dan al” düğmesine basın."
+ },
  "11cc2385f76eb542": {
   "c": "법령 주제와 공식 문서 266종 전문",
   "tr": "Mevzuat konuları ve 266 resmî metnin tam metni"
@@ -1067,6 +1071,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">무료 다운로드</a><a class=\"btn ghost\" href=\"sinav.html\">Netice Sınav 살펴보기</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav.html\">Netice Sınav'ı incele</a>"
  },
+ "3be24338f89eb565": {
+  "c": "<b>두 프로그램은 곧 Microsoft Store에 출시됩니다.</b> 판매는 그때 시작됩니다.",
+  "tr": "<b>Programlar yakında Microsoft Store’da.</b> Satış o zaman başlar."
+ },
  "3c2f563afeb067c6": {
   "c": "예시 열기(PDF)",
   "tr": "Örneği aç (PDF)"
@@ -1162,10 +1170,6 @@
  "41a8634054b919d8": {
   "c": "같은 문항이 다른 순서와 다른 선택지 배치로 인쇄됩니다. 옆자리 학생은 같은 번호에서 전혀 다른 문항을 보게 되어 엿보기가 통하지 않습니다. 공정한 평가를 위해 문항은 모든 유형에서 같아야 하며, 순서만 바뀝니다.",
   "tr": "Aynı sorular, farklı sırada ve farklı şık düzeninde basılır. Yan sıradaki öğrenci aynı numaralı soruda bambaşka bir soru görür; bakarak işaretlemek işe yaramaz. Ölçmenin adil olması için bütün kitapçıklarda soruların aynı olması, yalnız sıralarının değişmesi gerekir."
- },
- "41bb9996deafe269": {
-  "c": "결제 정보를 보내 드립니다. 결제 후 라이선스 키가 이메일로 도착합니다.",
-  "tr": "Ödeme bilgisini göndeririz. Ödemenin ardından lisans anahtarınız e-postayla gelir."
  },
  "431a6ee2a7cd858d": {
   "c": "서가를 스캔해 없는 책, 잘못 꽂힌 책, 등록되지 않은 책을 확인하세요.",
@@ -1503,6 +1507,10 @@
   "c": "휴대폰용도 있습니다",
   "tr": "Telefon için de"
  },
+ "550f06a2fdf1ddcb": {
+  "c": "<b>라이선스를 구입할 때</b> 결제는 Microsoft가 처리하며, 카드와 결제 정보는 저희에게 전달되지 않습니다. 프로그램은 컴퓨터의 Microsoft Store에 라이선스가 유효한지 확인합니다. 이때 기록의 내용은 전혀 전송되지 않습니다.",
+  "tr": "<b>Lisans alırken</b> ödemeyi Microsoft alır; kart ve ödeme bilgileriniz bize ulaşmaz. Program, lisansın geçerli olup olmadığını bilgisayardaki Microsoft Store’a sorar. Bu sırada kayıtlarınızdan hiçbir bilgi gönderilmez."
+ },
  "561352bae1d9b73f": {
   "c": "근무에 필요한 모든 것을 한곳에",
   "tr": "Görevin için ne gerekiyorsa tek yerde"
@@ -1714,10 +1722,6 @@
  "606d11da754c0486": {
   "c": "휴대폰, 태블릿, 컴퓨터에서 무료이며 각 기기의 공식 스토어에서 제공됩니다.",
   "tr": "Telefon, tablet ve bilgisayar için ücretsiz; her biri o cihazın resmî mağazasından iner."
- },
- "60bc628f375c5948": {
-  "c": "기관 이름, 국가, 원하는 프로그램을 적어 보내 주세요.",
-  "tr": "Kurumunuzun adını, ülkenizi ve istediğiniz programı bize yazın."
  },
  "6119b9ebc2650743": {
   "c": "월간 요금제: 월 59 TL, 언제든 취소 가능.",
@@ -2314,10 +2318,6 @@
  "850209a05e79cf21": {
   "c": "둘을 함께 쓰고 일을 나누세요",
   "tr": "İkisini birlikte kullanın, işi bölüşün"
- },
- "8512ae1cf74b9851": {
-  "c": "Netice, Netice Sınav, Netice Kolluk의 결제는 항상 기기의 공식 스토어(Google Play, Apple, Microsoft Store)가 처리합니다. 카드 정보는 저희에게 전달되지 않습니다. Netice Kitabe와 Netice Künye 라이선스는 저희에게서 직접 구매합니다.",
-  "tr": "Netice, Netice Sınav ve Netice Kolluk’ta ödemeyi her zaman cihazınızın resmî mağazası alır: Google Play, Apple ya da Microsoft Store. Kart bilgileriniz bize hiç ulaşmaz. Netice Kitabe ve Netice Künye lisansları ise doğrudan bizden alınır."
  },
  "853b507b7ed03099": {
   "c": "답안지, 순점수 계산, 문항 분석, 문제지",
@@ -3115,10 +3115,6 @@
   "c": "학년 말 업무가 쉬워지나요?",
   "tr": "Yıl sonu işleri kolaylaşır mı?"
  },
- "b40452c80e7d522e": {
-  "c": "<b>라이선스를 신청할 때</b> 적어 주신 기관명, 국가, 연락처는 라이선스를 준비하고 답변을 드리는 데만 사용됩니다. 라이선스 키에는 기관명과 만료일이 들어 있으며 인터넷 연결 없이 확인됩니다.",
-  "tr": "<b>Lisans alırken</b> yazdığınız kurum adı, ülke ve iletişim bilgisi yalnızca lisansı hazırlamak ve size yanıt vermek için kullanılır. Lisans anahtarının içinde kurumunuzun adı ve bitiş tarihi bulunur; anahtar internete bağlanmadan denetlenir."
- },
  "b46dfdcec94c807d": {
   "c": "<b>표지와 모든 페이지에 문제지 유형 문자를 쓰세요;</b> 답안지에 유형 칸이 있는지 확인하세요.",
   "tr": "<b>Kapakta ve her sayfada kitapçık harfini yazın;</b> optik formda kitapçık alanı olduğundan emin olun."
@@ -3214,10 +3210,6 @@
  "b8d7170a0f31346c": {
   "c": "준비된 방식 중 가장 가까운 것을 고르고 시험과 비중을 규정에 맞게 바꿉니다.",
   "tr": "Hazır düzenlerden en yakınını seçer, sınavları ve ağırlıkları kendi yönetmeliğinize göre değiştirirsiniz."
- },
- "b8da0619220b9b30": {
-  "c": "프로그램 설정의 라이선스 페이지에 키를 붙여 넣으세요. 인터넷은 필요하지 않습니다.",
-  "tr": "Anahtarı programın ayarlarındaki lisans sayfasına yapıştırın. İnternet gerekmez."
  },
  "b8de4c7d7b7d805b": {
   "c": "학생 번호: 6자리 또는 10자리; 이름, 학급/반, 신분증 번호 칸.",
@@ -3783,10 +3775,6 @@
   "c": "학교나 부대 컴퓨터에 설치할 수 있나요?",
   "tr": "Okulun ya da birimin bilgisayarına kurabilir miyim?"
  },
- "dcd294fe23dddb93": {
-  "c": "라이선스 요청",
-  "tr": "Lisans isteyin"
- },
  "dce3502bea354c35": {
   "c": "\"설치\"를 클릭하면 프로그램이 시작 메뉴에 추가됩니다.",
   "tr": "\"Yükle\"ye tıklayın; program Başlat menüsüne eklenir."
@@ -3887,6 +3875,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">무료 다운로드</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">학생이라면: Netice Sınav</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">Öğrenciysen: Netice Sınav</a>"
  },
+ "e350c8e645d8625b": {
+  "c": "결제는 Microsoft가 처리합니다. 라이선스는 365일 동안 유효하며 자동으로 갱신되지 않습니다.",
+  "tr": "Ödemeyi Microsoft alır. Lisans 365 gün geçerlidir ve kendiliğinden yenilenmez."
+ },
  "e3927f6a9b9c2dd0": {
   "c": "Microsoft Store와 Mac App Store가 업데이트를 자동으로 설치합니다. 새 버전이 나오면 프로그램 홈 화면에 \"새로운 기능\" 카드가 나타납니다.",
   "tr": "Microsoft Store ve Mac App Store güncellemeleri kendiliğinden kurar. Yeni sürüm geldiğinde programın ana sayfasında \"Yenilikler\" kartı çıkar."
@@ -3914,6 +3906,10 @@
  "e44babd70513971e": {
   "c": "단원 강의, 핵심 정리, 문제, 모의고사는 오프라인에서 작동합니다. AI 선생님과 온라인 리그 같은 부분은 인터넷이 필요합니다.",
   "tr": "Konu anlatımları, hap bilgiler, sorular ve denemeler internetsiz çalışır. Yapay zekâ öğretmen ve çevrim içi lig gibi bölümler internet ister."
+ },
+ "e45df472fb14c32c": {
+  "c": "Microsoft Store에서 프로그램을 설치하고 60일 동안 사용해 보세요.",
+  "tr": "Programı Microsoft Store’dan kurun ve 60 gün deneyin."
  },
  "e465ec80f231fc06": {
   "c": "앱 선택",

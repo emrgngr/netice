@@ -303,6 +303,10 @@
   "c": "Netice Kitabe を見てみる",
   "tr": "Netice Kitabe'yi inceleyin"
  },
+ "117f8b2b450d6307": {
+  "c": "プログラムの設定にあるライセンスのページで「Buy in Microsoft Store」を押してください。",
+  "tr": "Programın ayarlarındaki lisans sayfasında “Microsoft Store’dan al” düğmesine basın."
+ },
  "11cc2385f76eb542": {
   "c": "法令の単元と266の公式文書の全文",
   "tr": "Mevzuat konuları ve 266 resmî metnin tam metni"
@@ -1075,6 +1079,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">無料ダウンロード</a><a class=\"btn ghost\" href=\"sinav.html\">Netice Sınav を見る</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav.html\">Netice Sınav'ı incele</a>"
  },
+ "3be24338f89eb565": {
+  "c": "<b>両プログラムは近日中に Microsoft Store で公開します。</b>販売はその時に始まります。",
+  "tr": "<b>Programlar yakında Microsoft Store’da.</b> Satış o zaman başlar."
+ },
  "3c2f563afeb067c6": {
   "c": "サンプルを開く（PDF）",
   "tr": "Örneği aç (PDF)"
@@ -1170,10 +1178,6 @@
  "41a8634054b919d8": {
   "c": "同じ問題が、異なる順番と異なる選択肢の配置で印刷されます。隣の席の生徒は同じ番号でまったく別の問題を見ることになり、のぞき見は通用しません。評価を公平にするため、問題はすべての版で同じでなければならず、変わるのは順番だけです。",
   "tr": "Aynı sorular, farklı sırada ve farklı şık düzeninde basılır. Yan sıradaki öğrenci aynı numaralı soruda bambaşka bir soru görür; bakarak işaretlemek işe yaramaz. Ölçmenin adil olması için bütün kitapçıklarda soruların aynı olması, yalnız sıralarının değişmesi gerekir."
- },
- "41bb9996deafe269": {
-  "c": "お支払い方法をご案内します。お支払い後、ライセンスキーをメールでお届けします。",
-  "tr": "Ödeme bilgisini göndeririz. Ödemenin ardından lisans anahtarınız e-postayla gelir."
  },
  "431a6ee2a7cd858d": {
   "c": "書架を読み取ると、不足、置き間違い、未登録の本がわかります。",
@@ -1523,6 +1527,10 @@
   "c": "スマートフォンにも",
   "tr": "Telefon için de"
  },
+ "550f06a2fdf1ddcb": {
+  "c": "<b>ライセンスのご購入時</b>、お支払いは Microsoft が受け取ります。カード情報やお支払い情報が当方に届くことはありません。プログラムはコンピューター上の Microsoft Store にライセンスが有効かどうかを確認します。その際、記録の内容は一切送信されません。",
+  "tr": "<b>Lisans alırken</b> ödemeyi Microsoft alır; kart ve ödeme bilgileriniz bize ulaşmaz. Program, lisansın geçerli olup olmadığını bilgisayardaki Microsoft Store’a sorar. Bu sırada kayıtlarınızdan hiçbir bilgi gönderilmez."
+ },
  "561352bae1d9b73f": {
   "c": "任務に必要なものをひとつの場所に",
   "tr": "Görevin için ne gerekiyorsa tek yerde"
@@ -1734,10 +1742,6 @@
  "606d11da754c0486": {
   "c": "スマートフォン、タブレット、パソコンで無料。それぞれのデバイスの公式ストアからダウンロードできます。",
   "tr": "Telefon, tablet ve bilgisayar için ücretsiz; her biri o cihazın resmî mağazasından iner."
- },
- "60bc628f375c5948": {
-  "c": "機関名、国名、ご希望のプログラムをお知らせください。",
-  "tr": "Kurumunuzun adını, ülkenizi ve istediğiniz programı bize yazın."
  },
  "6119b9ebc2650743": {
   "c": "月額プラン：59 TL / 月、いつでも解約可能。",
@@ -2346,10 +2350,6 @@
  "850209a05e79cf21": {
   "c": "両方を組み合わせて作業を分担",
   "tr": "İkisini birlikte kullanın, işi bölüşün"
- },
- "8512ae1cf74b9851": {
-  "c": "Netice、Netice Sınav、Netice Kollukのお支払いは、必ず端末の公式ストア（Google Play、Apple、Microsoft Store）が受け付けます。カード情報が当方に届くことはありません。Netice KitabeとNetice Künyeのライセンスは、当方から直接ご購入いただきます。",
-  "tr": "Netice, Netice Sınav ve Netice Kolluk’ta ödemeyi her zaman cihazınızın resmî mağazası alır: Google Play, Apple ya da Microsoft Store. Kart bilgileriniz bize hiç ulaşmaz. Netice Kitabe ve Netice Künye lisansları ise doğrudan bizden alınır."
  },
  "853b507b7ed03099": {
   "c": "解答用紙、正味得点の計算、項目分析、問題冊子",
@@ -3155,10 +3155,6 @@
   "c": "年度末の仕事は楽になりますか？",
   "tr": "Yıl sonu işleri kolaylaşır mı?"
  },
- "b40452c80e7d522e": {
-  "c": "<b>ライセンスのお申し込み時に</b>ご記入いただく機関名、国、連絡先は、ライセンスの作成とご返信のためだけに使用します。ライセンスキーには貴機関の名称と有効期限が含まれ、インターネットに接続せずに確認されます。",
-  "tr": "<b>Lisans alırken</b> yazdığınız kurum adı, ülke ve iletişim bilgisi yalnızca lisansı hazırlamak ve size yanıt vermek için kullanılır. Lisans anahtarının içinde kurumunuzun adı ve bitiş tarihi bulunur; anahtar internete bağlanmadan denetlenir."
- },
  "b46dfdcec94c807d": {
   "c": "<b>表紙と各ページに版の文字を書きます。</b>解答用紙に版の欄があることを確認します。",
   "tr": "<b>Kapakta ve her sayfada kitapçık harfini yazın;</b> optik formda kitapçık alanı olduğundan emin olun."
@@ -3254,10 +3250,6 @@
  "b8d7170a0f31346c": {
   "c": "用意された方式から最も近いものを選び、試験と比重を規則に合わせて変更できます。",
   "tr": "Hazır düzenlerden en yakınını seçer, sınavları ve ağırlıkları kendi yönetmeliğinize göre değiştirirsiniz."
- },
- "b8da0619220b9b30": {
-  "c": "プログラムの設定にあるライセンスのページにキーを貼り付けてください。インターネットは不要です。",
-  "tr": "Anahtarı programın ayarlarındaki lisans sayfasına yapıştırın. İnternet gerekmez."
  },
  "b8de4c7d7b7d805b": {
   "c": "生徒番号：6 桁または 10 桁。氏名、クラス・組、ID 番号の欄。",
@@ -3835,10 +3827,6 @@
   "c": "学校や部隊のパソコンにインストールできますか？",
   "tr": "Okulun ya da birimin bilgisayarına kurabilir miyim?"
  },
- "dcd294fe23dddb93": {
-  "c": "ライセンスを申し込む",
-  "tr": "Lisans isteyin"
- },
  "dce3502bea354c35": {
   "c": "「インストール」をクリックすると、プログラムがスタートメニューに追加されます。",
   "tr": "\"Yükle\"ye tıklayın; program Başlat menüsüne eklenir."
@@ -3939,6 +3927,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">無料ダウンロード</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">受験生なら：Netice Sınav</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">Öğrenciysen: Netice Sınav</a>"
  },
+ "e350c8e645d8625b": {
+  "c": "お支払いは Microsoft が受け取ります。ライセンスは365日間有効で、自動更新されません。",
+  "tr": "Ödemeyi Microsoft alır. Lisans 365 gün geçerlidir ve kendiliğinden yenilenmez."
+ },
  "e3927f6a9b9c2dd0": {
   "c": "Microsoft StoreとMac App Storeがアップデートを自動でインストールします。新しいバージョンが出ると、プログラムのホームに「新機能」カードが表示されます。",
   "tr": "Microsoft Store ve Mac App Store güncellemeleri kendiliğinden kurar. Yeni sürüm geldiğinde programın ana sayfasında \"Yenilikler\" kartı çıkar."
@@ -3966,6 +3958,10 @@
  "e44babd70513971e": {
   "c": "単元解説、要点、問題、模擬試験はオフラインで動作します。AI 先生やオンラインリーグなどはインターネットが必要です。",
   "tr": "Konu anlatımları, hap bilgiler, sorular ve denemeler internetsiz çalışır. Yapay zekâ öğretmen ve çevrim içi lig gibi bölümler internet ister."
+ },
+ "e45df472fb14c32c": {
+  "c": "Microsoft Store からプログラムをインストールし、60日間お試しください。",
+  "tr": "Programı Microsoft Store’dan kurun ve 60 gün deneyin."
  },
  "e465ec80f231fc06": {
   "c": "アプリを選ぶ",
