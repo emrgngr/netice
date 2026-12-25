@@ -574,6 +574,7 @@
   function sec(dil) {
     dugmeler.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-yd-sec') === dil)); });
     document.querySelectorAll('[data-yd]').forEach(function (el) { el.hidden = el.getAttribute('data-yd') !== dil; });
+    document.querySelectorAll('[data-yd][hidden] video').forEach(function (v) { v.pause(); });
   }
   function var_mi(dil) { return !!dil && !!document.querySelector('[data-yd-sec="' + dil.replace(/[^a-z]/g, '') + '"]'); }
   var istenen = new URLSearchParams(location.search).get('dil');

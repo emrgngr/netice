@@ -1,7 +1,7 @@
 {
   "ad": "English",
   "baslik": "Guides and frequently asked questions",
-  "giris": "Download the user guides for Netice Kitabe (library) and Netice Künye (student records), and find answers to common questions. The guides are free and need no sign-up.",
+  "giris": "Download the guides for the Netice programs for institutions, watch the videos and find answers to common questions. The guides are free and need no sign-up.",
   "kilavuz": "user guide",
   "kitabe": "Installation, books and members, loans and returns, scanning barcodes with a phone, stocktaking, statistics, backups and troubleshooting, with screenshots.",
   "kunye": "Installation, student files, marks, transcripts, statistics, mark look-up, permissions, backups and troubleshooting, with screenshots.",
@@ -12,36 +12,234 @@
   "sss": "Frequently asked questions",
   "yaz": "If your question is not answered here, write to us.",
   "kitabe_sss": [
-    ["Does it need the internet?", "No. Loans, returns, stocktaking, reports, printing and backups all work offline. Only looking up a book by ISBN, online previews, e-mail and SMS use the internet, and whether you use them is up to you. Microsoft Store is contacted when a licence is bought or checked; your records are not sent."],
-    ["Where are our records kept?", "On the computer where the program is installed. They are not sent to us or to any other server. The records folder and the backups are not encrypted, so keep the computer and any USB drive away from unauthorised people."],
-    ["Can we use our own name and logo?", "Yes. On first start you enter the name of your institution and unit, your logo and your colour. Screens, member cards, reports and documents then carry them."],
-    ["Which languages does it support?", "Turkish, English, French, Arabic, Azerbaijani, Russian, Spanish, German, Indonesian, Portuguese, Chinese, Hindi, Urdu, Persian and Uzbek. No native speaker has checked the translations yet, so read official documents before you use them."],
-    ["Does it run on a Mac?", "The Mac version is coming soon. For now it runs on Windows 10 and 11."],
-    ["Do we have to retype our book list?", "No. You can import books and members from Excel, and book records from a MARC 21 file. Nothing is saved until you approve it."],
-    ["Can we use it on several computers?", "Yes. You install it on one computer and the others connect through a browser over your own network. This connection is not encrypted, so turn it on only in a secure network."],
-    ["In which formats can we save lists and documents?", "Word, PDF and Excel, one by one or in bulk. Each document carries your institution's name and logo, with the name of the person who produced it and the date at the bottom."],
-    ["Who sets staff permissions, and is activity recorded?", "Only the administrator opens accounts, and can set an end date, extend access or cancel it at once. Searches, opened records and documents taken are logged under the person's name. Only the administrator sees this log, and it cannot be deleted from the program."],
-    ["Do we need to buy a barcode scanner?", "No. A phone camera can do the job, with no app to install. The phone and the computer must be on the same network. The browser shows a warning once, the first time you connect."],
-    ["What if the computer breaks or is replaced?", "The program makes backups by itself. Choose a USB drive or a network folder as the second backup folder. On the new computer, install the program and restore the latest backup."],
-    ["What if we forget the administrator password?", "You can create a temporary password on the computer where the program is installed. The steps are in the Troubleshooting section of the guide."],
-    ["Why does Windows show a warning during installation?", "The installer is not yet signed with a paid publisher certificate. Download it only from the link we send you. In the warning, choose More info, then Run anyway."],
-    ["How much does it cost?", "You can try every feature for 60 days; after that the basic work stays free. Netice Kitabe Pro costs 1,990 TL a year per institution, or 79 US dollars outside Türkiye."]
+    [
+      "Does it need the internet?",
+      "No. Loans, returns, stocktaking, reports, printing and backups all work offline. Only looking up a book by ISBN, online previews, e-mail and SMS use the internet, and whether you use them is up to you. Microsoft Store is contacted when a licence is bought or checked; your records are not sent."
+    ],
+    [
+      "Where are our records kept?",
+      "On the computer where the program is installed. They are not sent to us or to any other server. The records folder and the backups are not encrypted, so keep the computer and any USB drive away from unauthorised people."
+    ],
+    [
+      "Can we use our own name and logo?",
+      "Yes. On first start you enter the name of your institution and unit, your logo and your colour. Screens, member cards, reports and documents then carry them."
+    ],
+    [
+      "Which languages does it support?",
+      "Turkish, English, French, Arabic, Azerbaijani, Russian, Spanish, German, Indonesian, Portuguese, Chinese, Hindi, Urdu, Persian and Uzbek. No native speaker has checked the translations yet, so read official documents before you use them."
+    ],
+    [
+      "Does it run on a Mac?",
+      "The Mac version is coming soon. For now it runs on Windows 10 and 11."
+    ],
+    [
+      "Do we have to retype our book list?",
+      "No. You can import books and members from Excel, and book records from a MARC 21 file. Nothing is saved until you approve it."
+    ],
+    [
+      "Can we use it on several computers?",
+      "Yes. You install it on one computer and the others connect through a browser over your own network. The staff connection is encrypted; still, open the program only to your own network, not to the internet."
+    ],
+    [
+      "In which formats can we save lists and documents?",
+      "Word, PDF and Excel, one by one or in bulk. Each document carries your institution's name and logo, with the name of the person who produced it and the date at the bottom."
+    ],
+    [
+      "Who sets staff permissions, and is activity recorded?",
+      "Only the administrator opens accounts, and can set an end date, extend access or cancel it at once. Searches, opened records and documents taken are logged under the person's name. Only the administrator sees this log, and it cannot be deleted from the program."
+    ],
+    [
+      "Do we need to buy a barcode scanner?",
+      "No. A phone camera can do the job, with no app to install. The phone and the computer must be on the same network. The browser shows a warning once, the first time you connect."
+    ],
+    [
+      "What if the computer breaks or is replaced?",
+      "The program makes backups by itself. Choose a USB drive or a network folder as the second backup folder. On the new computer, install the program and restore the latest backup."
+    ],
+    [
+      "What if we forget the administrator password?",
+      "You can create a temporary password on the computer where the program is installed. The steps are in the Troubleshooting section of the guide."
+    ],
+    [
+      "Why does Windows show a warning during installation?",
+      "The installer is not yet signed with a paid publisher certificate. Download it only from the link we send you. In the warning, choose More info, then Run anyway."
+    ],
+    [
+      "How much does it cost?",
+      "You can try every feature for 60 days; after that the basic work stays free. Netice Kitabe Pro costs 1,990 TL a year per institution, or 79 US dollars outside Türkiye."
+    ]
   ],
   "kunye_sss": [
-    ["Does it need the internet?", "No. Everyday work needs no internet. Microsoft Store is contacted when a licence is bought or checked; your records are not sent."],
-    ["Where is student data kept, and is it encrypted?", "On the computer where the program is installed. Personal details, photos and attached files are encrypted in the records and in the backups. Files you save as Word, PDF or Excel and documents you print are not encrypted, so protect them separately."],
-    ["Who is it for?", "Schools, universities, training centres, dormitories, and in-service training and internship units. The sections adjust to the type of institution you choose. Screens and documents carry your own name and logo."],
-    ["Can we define our own grading system?", "Yes. You set the exam weights, the highest mark, the pass mark, resits and letter grades. Scales out of 100, 20 and 10, the 4.0 GPA and the 1 to 6 scale come ready to use."],
-    ["Which documents and statistics can we get?", "Transcripts, report cards, student certificates and briefing notes, plus reports on marks, absences and class comparison. You can also build statistics for your own question."],
-    ["How do students see their marks?", "With their student number and a code you give them, and only their own marks. Inside the institution they use the Wi-Fi network. For access from outside, the program prepares an encrypted package that you upload to your institution's own website. This feature is off by default."],
-    ["Which languages does it support?", "Turkish, English, French, Arabic, Azerbaijani, Russian, Spanish, German, Indonesian, Portuguese, Chinese, Hindi, Urdu, Persian and Uzbek. No native speaker has checked the translations yet, so read official documents before you use them."],
-    ["Does it run on a Mac?", "The Mac version is coming soon. For now it runs on Windows 10 and 11."],
-    ["In which formats can we save lists and documents?", "Word, PDF and Excel, one by one or in bulk. Each document carries your institution's name and logo, with the name of the person who produced it and the date at the bottom."],
-    ["Who sets staff permissions, and is activity recorded?", "Only the administrator opens accounts, and can set an end date, extend access or cancel it at once. Searches, opened records and documents taken are logged under the person's name. Only the administrator sees this log, and it cannot be deleted from the program."],
-    ["Can we import our Excel lists?", "Yes. The program recognises common column headings and you match the rest. It runs a test first and shows rows with errors, and saves only when you approve."],
-    ["Can we use it on several computers?", "Yes. Other computers connect over your own network, and that connection is encrypted. Each user sees only the sections they are allowed to see."],
-    ["What if the computer breaks?", "You open the latest backup on a new computer with the recovery code. If the code is lost, the records cannot be opened, not even by us. Print the code on the first day and keep it locked away, separate from the backups."],
-    ["What should we do before entering real student data?", "Get written approval from your institution and complete the data protection notices your country requires. Until then, try it with the sample records, which contain made-up people."],
-    ["How can we get it?", "You can try every feature for 60 days. After that, a licence costs 4,990 TL a year per institution, or 149 US dollars outside Türkiye. The licence is sold only in Microsoft Store."]
-  ]
+    [
+      "Does it need the internet?",
+      "No. Everyday work needs no internet. Microsoft Store is contacted when a licence is bought or checked; your records are not sent."
+    ],
+    [
+      "Where is student data kept, and is it encrypted?",
+      "On the computer where the program is installed. Personal details, photos and attached files are encrypted in the records and in the backups. Files you save as Word, PDF or Excel and documents you print are not encrypted, so protect them separately."
+    ],
+    [
+      "Who is it for?",
+      "Schools, universities, training centres, dormitories, and in-service training and internship units. The sections adjust to the type of institution you choose. Screens and documents carry your own name and logo."
+    ],
+    [
+      "Can we define our own grading system?",
+      "Yes. You set the exam weights, the highest mark, the pass mark, resits and letter grades. Scales out of 100, 20 and 10, the 4.0 GPA and the 1 to 6 scale come ready to use."
+    ],
+    [
+      "Which documents and statistics can we get?",
+      "Transcripts, report cards, student certificates and briefing notes, plus reports on marks, absences and class comparison. You can also build statistics for your own question."
+    ],
+    [
+      "How do students see their marks?",
+      "With their student number and a code you give them, and only their own marks. Inside the institution they use the Wi-Fi network. For access from outside, the program prepares an encrypted package that you upload to your institution's own website. This feature is off by default."
+    ],
+    [
+      "Which languages does it support?",
+      "Turkish, English, French, Arabic, Azerbaijani, Russian, Spanish, German, Indonesian, Portuguese, Chinese, Hindi, Urdu, Persian and Uzbek. No native speaker has checked the translations yet, so read official documents before you use them."
+    ],
+    [
+      "Does it run on a Mac?",
+      "The Mac version is coming soon. For now it runs on Windows 10 and 11."
+    ],
+    [
+      "In which formats can we save lists and documents?",
+      "Word, PDF and Excel, one by one or in bulk. Each document carries your institution's name and logo, with the name of the person who produced it and the date at the bottom."
+    ],
+    [
+      "Who sets staff permissions, and is activity recorded?",
+      "There is no separate administrator account. A person with the users and permissions right opens accounts, grants rights person by person, and can set an end date or cancel access at once. Searches, opened records and documents taken are logged under the person's name. Only people with that right see this log, and nobody can delete it from the program."
+    ],
+    [
+      "Can we import our Excel lists?",
+      "Yes. The program recognises common column headings and you match the rest. It runs a test first and shows rows with errors, and saves only when you approve."
+    ],
+    [
+      "Can we use it on several computers?",
+      "Yes. Other computers connect over your own network, and that connection is encrypted. Each user sees only the sections they are allowed to see."
+    ],
+    [
+      "What if the computer breaks?",
+      "You open the latest backup on a new computer with the recovery code. If the code is lost, the records cannot be opened, not even by us. Print the code on the first day and keep it locked away, separate from the backups."
+    ],
+    [
+      "What should we do before entering real student data?",
+      "Get written approval from your institution and complete the data protection notices your country requires. Until then, try it with the sample records, which contain made-up people."
+    ],
+    [
+      "How can we get it?",
+      "You can try every feature for 60 days. After that, a licence costs 4,990 TL a year per institution, or 149 US dollars outside Türkiye. The licence is sold only in Microsoft Store."
+    ]
+  ],
+  "mihman": "Setup, visitor entry and exit, appointments, long-term passes, parcels and documents, shift handover, evacuation list, permissions, institution network and backup.",
+  "nizam": "Setup, staff and absences, writing the roster, changing it by hand, swap requests, documents, statistics, institution network and backup.",
+  "tanitim": "Short introduction",
+  "egitim": "Training video",
+  "videonotu": "For now, this video is in:",
+  "yakinda": "Coming soon",
+  "mihman_sss": [
+    [
+      "Does the program connect to the internet?",
+      "No. It works without the internet and the records stay on the computer where it is installed."
+    ],
+    [
+      "Can we use it at more than one gate?",
+      "Yes. The program is installed on one computer; other gates sign in with a browser over the institution’s network. Turn it on in “Settings › Institution’s network”."
+    ],
+    [
+      "Is it only for military and police schools?",
+      "No. Hospitals, factories, business centres, housing complexes, dormitories, town halls, schools and event venues can use it too. Choose the kind of institution on the first screen or in “Settings › Institution”."
+    ],
+    [
+      "Our network has no internet. Does the program work?",
+      "Yes. The computers connect only over the institution’s network and the records stay on the main computer. Get written approval from IT before installing it and turning on network access."
+    ],
+    [
+      "Is it available in other languages?",
+      "Yes, in fifteen languages. Choose on the sign-in screen or in the language box at the top of the page. Two people in the same institution can use the program in different languages. Documents are prepared in the language you are using."
+    ],
+    [
+      "Can we use it in another country?",
+      "Yes. Choose the country in “Settings › Institution”. Dates and times, the first day of the week, the paper size and the kinds of identity document change with it. Data protection rules differ by country, so have your own legal department write the privacy notice."
+    ],
+    [
+      "Can we use the institution’s own logo?",
+      "Yes. Add it during setup or in “Settings › Institution”."
+    ],
+    [
+      "Do we have to keep the identity document?",
+      "The program does not ask you to. The document is seen, its number is entered and it is given back at once. No photocopy or photograph is kept."
+    ],
+    [
+      "Do we fill in a form each time for a contractor who comes every day?",
+      "No. Give them a card on the “Long-term passes” page. After that, scanning the card is enough."
+    ],
+    [
+      "Do we need a barcode reader?",
+      "No. You can type the card number. A reader that works like a keyboard and reads Code 128 needs no setting up."
+    ],
+    [
+      "Are records lost in a power cut?",
+      "What you save is written to the disk at once. Only a form you have not saved yet is lost."
+    ],
+    [
+      "How long are records kept?",
+      "The institution decides. The ready periods are one year for visits and ten years for incidents. They are suggestions, not legal advice."
+    ],
+    [
+      "Is there face recognition or fingerprinting?",
+      "No. The program does not collect biometric data."
+    ]
+  ],
+  "nizam_sss": [
+    [
+      "Does the program connect to the internet?",
+      "No. It works without internet and the records stay on the computer where it is installed."
+    ],
+    [
+      "Which institutions can use it?",
+      "Anywhere people work duties or shifts. Choose a ready plan for a training centre, school, hospital ward, factory, security unit, hotel or call centre and adapt it."
+    ],
+    [
+      "Can it be used in other countries and languages?",
+      "Yes. It comes in fifteen languages. When you choose the country, the weekend, the first day of the week, the date format and the paper size follow it. Public holidays outside Turkey come from a calendar file or are added by hand."
+    ],
+    [
+      "Can people sign in from other computers?",
+      "Yes. The program is installed on one computer and the others connect with a browser over the institution’s network. Turn it on at “Settings › Institution’s network”."
+    ],
+    [
+      "Can we use it without accounts for staff?",
+      "Yes. One person can write the roster and print the list. Accounts are needed only for people to see their own duties on screen and send requests."
+    ],
+    [
+      "Why did the program leave a place empty?",
+      "Because nobody fitted the rules that day. Select the empty place to see the reason for each person. You can still choose someone, or relax the rule."
+    ],
+    [
+      "Does a newcomer get too many duties?",
+      "No. The share is counted from the date they started."
+    ],
+    [
+      "Our old duty counts are in Excel. Can they be included?",
+      "Yes. Load the old rosters with “Take from Excel”, or enter the number of earlier duties on the person’s page."
+    ],
+    [
+      "Do religious holidays come by themselves?",
+      "They are ready for Turkey for 2026 and 2027. You add later years and extra days off. Compare the dates with the official calendar."
+    ],
+    [
+      "Should reasons such as health be written down?",
+      "No. Choosing the general reason is enough. Only the person who writes the roster sees the description, but do not enter details even so."
+    ],
+    [
+      "How long are records kept?",
+      "The institution decides. The period provided is two years for past absences and the log. This is a suggestion, not legal advice."
+    ],
+    [
+      "Is there face or fingerprint recognition?",
+      "No. The program does not collect biometric data."
+    ]
+  ],
+  "giris_videosuz": "Download the guides for the Netice programs for institutions and find answers to common questions. The guides are free and need no sign-up."
 }
