@@ -4539,10 +4539,6 @@
   "c": "Otel, xəstəxana, yataqxana və yaşayış kompleksi kitabxanaları",
   "tr": "Otel, hastane, yurt ve site kitaplıkları"
  },
- "eff0d390bfdb2f9e": {
-  "c": "Bütün imkanları 30 gün sınayırsınız, sonra əsas işlər pulsuz qalır. Netice Kitabe Pro hər qurum üçün illik 1.990 TL, Türkiyədən kənarda 79 ABŞ dollarıdır.",
-  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 79 ABD dolarıdır."
- },
  "eff58c617950f57f": {
   "c": "Düz<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\">",
   "tr": "Doğru<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\"/>"
@@ -4906,5 +4902,29 @@
  "fffb0548e125713d": {
   "c": "Qiymət ölkəyə görə dəyişir; tətbiq və mağaza sizin ölkənizin qiymətini öz valyutanızla göstərir.",
   "tr": "Fiyat ülkeye göre değişir; uygulama ve mağaza sizin ülkenizin fiyatını, sizin para biriminizle gösterir."
+ },
+ "b53d251259219ade": {
+  "c": "Müəssisələr üçün bu iki proqramda qeydləri müəssisəniz daxil edir və idarə edir. Qeydlər proqramın quraşdırıldığı kompüterdə, müəssisə istəsə, öz şəbəkəsindəki ehtiyat kompüterdə də qalır; bizə və ya bulud xidmətinə göndərilmir. İstifadə statistikası, reklam identifikatoru və məkan toplanmır.",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
+ "6b9906fa12278c99": {
+  "c": "<b>Müəssisə şəbəkəsi:</b> Şəbəkədən istifadə əvvəlcə bağlıdır. Müəssisə açarsa, eyni şəbəkədəki kompüter və telefonlar proqrama qoşula bilər. Ehtiyat kompüter təyin edilərsə, qeydlərin şifrələnmiş surəti müntəzəm olaraq ona göndərilir və orada saxlanılır. Bu ötürmə müəssisənin şəbəkəsi daxilində qalır.",
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Kurum açarsa aynı ağdaki bilgisayar ve telefonlar programa bağlanabilir. Yedek bilgisayar tanımlanırsa kayıtların şifreli bir kopyası düzenli olarak ona gider ve orada saklanır. Bu aktarım kurumun ağı içinde kalır."
+ },
+ "3efc29c0c7eb648e": {
+  "c": "<b>Qeydlərlə birlikdə saxlanılanlar:</b> istifadəçi hesabları, görülən işlərin jurnalı, paylaşılan sənəd və elanlar. Kitabe-də oxu tarixçəsi, təklif və rəylər də saxlanılır.",
+  "tr": "<b>Kayıtlarla birlikte saklananlar:</b> kullanıcı hesapları, yapılan işlemlerin kaydı, paylaşılan belge ve duyurular. Kitabe’de okuma geçmişi, öneri ve yorumlar da tutulur."
+ },
+ "2d162da47c28d38c": {
+  "c": "Bütün imkanları 30 gün sınayırsınız, sonra əsas işlər pulsuz qalır. Netice Kitabe Pro hər qurum üçün illik 1.990 TL, Türkiyədən kənarda 78,99 ABŞ dollarıdır.",
+  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 78,99 ABD dolarıdır."
+ },
+ "c26fbc4a5ea891f1": {
+  "c": "<b translate=\"no\">78,99 USD</b><span>illik, digər ölkələrdə</span>",
+  "tr": "<b translate=\"no\">78,99 USD</b><span>yıllık, diğer ülkelerde</span>"
+ },
+ "8d46a0780d87d18c": {
+  "c": "<b translate=\"no\">148,99 USD</b><span>illik, digər ölkələrdə</span>",
+  "tr": "<b translate=\"no\">148,99 USD</b><span>yıllık, diğer ülkelerde</span>"
  }
 }

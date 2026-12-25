@@ -4547,10 +4547,6 @@
   "c": "Hotel, hospital, dormitory and residential libraries",
   "tr": "Otel, hastane, yurt ve site kitaplıkları"
  },
- "eff0d390bfdb2f9e": {
-  "c": "You can try every feature for 30 days; after that the basic work stays free. Netice Kitabe Pro costs 1,990 TL a year per institution, or 79 US dollars outside Türkiye.",
-  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 79 ABD dolarıdır."
- },
  "eff58c617950f57f": {
   "c": "Correct<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\">",
   "tr": "Doğru<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\"/>"
@@ -4914,5 +4910,29 @@
  "fffb0548e125713d": {
   "c": "Prices vary by country; the app and the store show the price for your country, in your currency.",
   "tr": "Fiyat ülkeye göre değişir; uygulama ve mağaza sizin ülkenizin fiyatını, sizin para biriminizle gösterir."
+ },
+ "b53d251259219ade": {
+  "c": "In these two programs for institutions, your institution enters and manages the records. They stay on the computer where the program is installed and, if the institution wishes, on a standby computer in its own network; they are not sent to us or to a cloud service. No usage statistics, advertising ID or location are collected.",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
+ "6b9906fa12278c99": {
+  "c": "<b>Institution network:</b> network use is off at first. If the institution switches it on, computers and phones on the same network can connect to the program. If a standby computer is set up, an encrypted copy of the records is sent to it regularly and kept there. This transfer stays inside the institution’s network.",
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Kurum açarsa aynı ağdaki bilgisayar ve telefonlar programa bağlanabilir. Yedek bilgisayar tanımlanırsa kayıtların şifreli bir kopyası düzenli olarak ona gider ve orada saklanır. Bu aktarım kurumun ağı içinde kalır."
+ },
+ "3efc29c0c7eb648e": {
+  "c": "<b>Kept together with the records:</b> user accounts, a log of actions, shared documents and notices. Kitabe also keeps reading history, suggestions and comments.",
+  "tr": "<b>Kayıtlarla birlikte saklananlar:</b> kullanıcı hesapları, yapılan işlemlerin kaydı, paylaşılan belge ve duyurular. Kitabe’de okuma geçmişi, öneri ve yorumlar da tutulur."
+ },
+ "2d162da47c28d38c": {
+  "c": "You can try every feature for 30 days; after that the basic work stays free. Netice Kitabe Pro costs 1,990 TL a year per institution, or 78.99 US dollars outside Türkiye.",
+  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 78,99 ABD dolarıdır."
+ },
+ "c26fbc4a5ea891f1": {
+  "c": "<b translate=\"no\">78,99 USD</b><span>per year, in other countries</span>",
+  "tr": "<b translate=\"no\">78,99 USD</b><span>yıllık, diğer ülkelerde</span>"
+ },
+ "8d46a0780d87d18c": {
+  "c": "<b translate=\"no\">148,99 USD</b><span>per year, in other countries</span>",
+  "tr": "<b translate=\"no\">148,99 USD</b><span>yıllık, diğer ülkelerde</span>"
  }
 }

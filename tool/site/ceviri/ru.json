@@ -4583,10 +4583,6 @@
   "c": "Библиотеки отелей, больниц, общежитий и жилых комплексов",
   "tr": "Otel, hastane, yurt ve site kitaplıkları"
  },
- "eff0d390bfdb2f9e": {
-  "c": "Все функции можно пробовать 30 дней, затем основные остаются бесплатными. Netice Kitabe Pro стоит 1990 TL в год на организацию, за пределами Турции 79 долларов США.",
-  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 79 ABD dolarıdır."
- },
  "eff58c617950f57f": {
   "c": "Верно<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\">",
   "tr": "Doğru<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\"/>"
@@ -4954,5 +4950,29 @@
  "fffb0548e125713d": {
   "c": "Цена зависит от страны; приложение и магазин показывают цену для вашей страны в вашей валюте.",
   "tr": "Fiyat ülkeye göre değişir; uygulama ve mağaza sizin ülkenizin fiyatını, sizin para biriminizle gösterir."
+ },
+ "b53d251259219ade": {
+  "c": "В этих двух программах для учреждений записи вносит и ведёт само учреждение. Они хранятся на компьютере, где установлена программа, а по желанию учреждения и на резервном компьютере в его собственной сети; они не отправляются ни нам, ни в облачный сервис. Статистика использования, рекламный идентификатор и местоположение не собираются.",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
+ "6b9906fa12278c99": {
+  "c": "<b>Сеть учреждения:</b> работа по сети изначально выключена. Если учреждение её включит, компьютеры и телефоны в той же сети смогут подключаться к программе. Если назначен резервный компьютер, на него регулярно передаётся и там хранится зашифрованная копия записей. Эта передача не выходит за пределы сети учреждения.",
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Kurum açarsa aynı ağdaki bilgisayar ve telefonlar programa bağlanabilir. Yedek bilgisayar tanımlanırsa kayıtların şifreli bir kopyası düzenli olarak ona gider ve orada saklanır. Bu aktarım kurumun ağı içinde kalır."
+ },
+ "3efc29c0c7eb648e": {
+  "c": "<b>Хранится вместе с записями:</b> учётные записи пользователей, журнал действий, общие документы и объявления. В Kitabe также хранятся история чтения, предложения и комментарии.",
+  "tr": "<b>Kayıtlarla birlikte saklananlar:</b> kullanıcı hesapları, yapılan işlemlerin kaydı, paylaşılan belge ve duyurular. Kitabe’de okuma geçmişi, öneri ve yorumlar da tutulur."
+ },
+ "2d162da47c28d38c": {
+  "c": "Все функции можно пробовать 30 дней, затем основные остаются бесплатными. Netice Kitabe Pro стоит 1990 TL в год на организацию, за пределами Турции 78,99 долларов США.",
+  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 78,99 ABD dolarıdır."
+ },
+ "c26fbc4a5ea891f1": {
+  "c": "<b translate=\"no\">78,99 USD</b><span>в год, в других странах</span>",
+  "tr": "<b translate=\"no\">78,99 USD</b><span>yıllık, diğer ülkelerde</span>"
+ },
+ "8d46a0780d87d18c": {
+  "c": "<b translate=\"no\">148,99 USD</b><span>в год, в других странах</span>",
+  "tr": "<b translate=\"no\">148,99 USD</b><span>yıllık, diğer ülkelerde</span>"
  }
 }

@@ -4543,10 +4543,6 @@
   "c": "Perpustakaan hotel, rumah sakit, asrama, dan perumahan",
   "tr": "Otel, hastane, yurt ve site kitaplıkları"
  },
- "eff0d390bfdb2f9e": {
-  "c": "Anda dapat mencoba semua fitur selama 30 hari, setelah itu fungsi dasar tetap gratis. Netice Kitabe Pro berharga 1.990 TL per tahun per lembaga, atau 79 dolar AS di luar Turki.",
-  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 79 ABD dolarıdır."
- },
  "eff58c617950f57f": {
   "c": "Benar<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\">",
   "tr": "Doğru<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\"/>"
@@ -4910,5 +4906,29 @@
  "fffb0548e125713d": {
   "c": "Harga berbeda per negara; aplikasi dan toko menampilkan harga negara Anda dalam mata uang Anda.",
   "tr": "Fiyat ülkeye göre değişir; uygulama ve mağaza sizin ülkenizin fiyatını, sizin para biriminizle gösterir."
+ },
+ "b53d251259219ade": {
+  "c": "Dalam kedua program untuk lembaga ini, lembaga Anda yang memasukkan dan mengelola catatan. Catatan tersimpan di komputer tempat program dipasang dan, jika lembaga menghendaki, juga di komputer cadangan dalam jaringannya sendiri; catatan tidak dikirim kepada kami maupun layanan cloud. Statistik penggunaan, ID iklan, dan lokasi tidak dikumpulkan.",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
+ "6b9906fa12278c99": {
+  "c": "<b>Jaringan lembaga:</b> penggunaan jaringan awalnya nonaktif. Jika lembaga mengaktifkannya, komputer dan telepon di jaringan yang sama dapat terhubung ke program. Jika komputer cadangan ditetapkan, salinan catatan yang terenkripsi dikirim ke sana secara berkala dan disimpan di sana. Pengiriman ini tetap berada di dalam jaringan lembaga.",
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Kurum açarsa aynı ağdaki bilgisayar ve telefonlar programa bağlanabilir. Yedek bilgisayar tanımlanırsa kayıtların şifreli bir kopyası düzenli olarak ona gider ve orada saklanır. Bu aktarım kurumun ağı içinde kalır."
+ },
+ "3efc29c0c7eb648e": {
+  "c": "<b>Disimpan bersama catatan:</b> akun pengguna, log tindakan, dokumen dan pengumuman yang dibagikan. Kitabe juga menyimpan riwayat baca, saran, dan komentar.",
+  "tr": "<b>Kayıtlarla birlikte saklananlar:</b> kullanıcı hesapları, yapılan işlemlerin kaydı, paylaşılan belge ve duyurular. Kitabe’de okuma geçmişi, öneri ve yorumlar da tutulur."
+ },
+ "2d162da47c28d38c": {
+  "c": "Anda dapat mencoba semua fitur selama 30 hari, setelah itu fungsi dasar tetap gratis. Netice Kitabe Pro berharga 1.990 TL per tahun per lembaga, atau 78,99 dolar AS di luar Turki.",
+  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 78,99 ABD dolarıdır."
+ },
+ "c26fbc4a5ea891f1": {
+  "c": "<b translate=\"no\">78,99 USD</b><span>per tahun, di negara lain</span>",
+  "tr": "<b translate=\"no\">78,99 USD</b><span>yıllık, diğer ülkelerde</span>"
+ },
+ "8d46a0780d87d18c": {
+  "c": "<b translate=\"no\">148,99 USD</b><span>per tahun, di negara lain</span>",
+  "tr": "<b translate=\"no\">148,99 USD</b><span>yıllık, diğer ülkelerde</span>"
  }
 }

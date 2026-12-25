@@ -4595,10 +4595,6 @@
   "c": "ホテル、病院、寮、集合住宅の図書室",
   "tr": "Otel, hastane, yurt ve site kitaplıkları"
  },
- "eff0d390bfdb2f9e": {
-  "c": "すべての機能を30日間お試しいただけ、その後も基本機能は無料です。Netice Kitabe Proは1機関あたり年額1,990トルコリラ、トルコ国外では79米ドルです。",
-  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 79 ABD dolarıdır."
- },
  "eff58c617950f57f": {
   "c": "正答<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\">",
   "tr": "Doğru<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\"/>"
@@ -4966,5 +4962,29 @@
  "fffb0548e125713d": {
   "c": "価格は国によって異なります。アプリとストアには、お住まいの国の価格が現地通貨で表示されます。",
   "tr": "Fiyat ülkeye göre değişir; uygulama ve mağaza sizin ülkenizin fiyatını, sizin para biriminizle gösterir."
+ },
+ "b53d251259219ade": {
+  "c": "この 2 つの機関向けプログラムでは、記録の入力と管理は貴機関が行います。記録はプログラムをインストールしたコンピューターに保存され、機関が希望する場合は機関内ネットワークの予備コンピューターにも保存されます。当社やクラウドサービスには送信されません。利用統計、広告 ID、位置情報は収集しません。",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
+ "6b9906fa12278c99": {
+  "c": "<b>機関のネットワーク：</b>ネットワーク利用は初期状態ではオフです。機関が有効にすると、同じネットワーク内のコンピューターや電話からプログラムに接続できます。予備コンピューターを設定すると、記録の暗号化されたコピーが定期的に送られ、そこに保存されます。この転送は機関のネットワーク内で行われます。",
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Kurum açarsa aynı ağdaki bilgisayar ve telefonlar programa bağlanabilir. Yedek bilgisayar tanımlanırsa kayıtların şifreli bir kopyası düzenli olarak ona gider ve orada saklanır. Bu aktarım kurumun ağı içinde kalır."
+ },
+ "3efc29c0c7eb648e": {
+  "c": "<b>記録とともに保存されるもの：</b>ユーザーアカウント、操作の履歴、共有した文書とお知らせ。Kitabe では読書履歴、提案、コメントも保存されます。",
+  "tr": "<b>Kayıtlarla birlikte saklananlar:</b> kullanıcı hesapları, yapılan işlemlerin kaydı, paylaşılan belge ve duyurular. Kitabe’de okuma geçmişi, öneri ve yorumlar da tutulur."
+ },
+ "2d162da47c28d38c": {
+  "c": "すべての機能を30日間お試しいただけ、その後も基本機能は無料です。Netice Kitabe Proは1機関あたり年額1,990トルコリラ、トルコ国外では78.99米ドルです。",
+  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 78,99 ABD dolarıdır."
+ },
+ "c26fbc4a5ea891f1": {
+  "c": "<b translate=\"no\">78,99 USD</b><span>年額（その他の国）</span>",
+  "tr": "<b translate=\"no\">78,99 USD</b><span>yıllık, diğer ülkelerde</span>"
+ },
+ "8d46a0780d87d18c": {
+  "c": "<b translate=\"no\">148,99 USD</b><span>年額（その他の国）</span>",
+  "tr": "<b translate=\"no\">148,99 USD</b><span>yıllık, diğer ülkelerde</span>"
  }
 }

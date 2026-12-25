@@ -4543,10 +4543,6 @@
   "c": "酒店、医院、宿舍和住宅区图书室",
   "tr": "Otel, hastane, yurt ve site kitaplıkları"
  },
- "eff0d390bfdb2f9e": {
-  "c": "您可以试用所有功能 30 天，之后基本功能仍然免费。Netice Kitabe Pro 每个机构每年 1,990 土耳其里拉，土耳其以外为 79 美元。",
-  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 79 ABD dolarıdır."
- },
  "eff58c617950f57f": {
   "c": "对<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\">",
   "tr": "Doğru<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\"/>"
@@ -4914,5 +4910,29 @@
  "fffb0548e125713d": {
   "c": "价格因国家而异；应用和商店会以您的货币显示您所在国家的价格。",
   "tr": "Fiyat ülkeye göre değişir; uygulama ve mağaza sizin ülkenizin fiyatını, sizin para biriminizle gösterir."
+ },
+ "b53d251259219ade": {
+  "c": "在这两款面向机构的程序中，记录由贵机构录入和管理。记录保存在安装程序的电脑上；如机构需要，也会保存在机构自己网络中的备用电脑上，不会发送给我们或任何云服务。我们不收集使用统计、广告标识符或位置信息。",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
+ "6b9906fa12278c99": {
+  "c": "<b>机构网络：</b>网络使用默认关闭。机构开启后，同一网络中的电脑和手机可以连接到程序。如果设置了备用电脑，记录的加密副本会定期发送到该电脑并保存在其中。此传输只在机构网络内进行。",
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Kurum açarsa aynı ağdaki bilgisayar ve telefonlar programa bağlanabilir. Yedek bilgisayar tanımlanırsa kayıtların şifreli bir kopyası düzenli olarak ona gider ve orada saklanır. Bu aktarım kurumun ağı içinde kalır."
+ },
+ "3efc29c0c7eb648e": {
+  "c": "<b>与记录一起保存的内容：</b>用户账户、操作日志、共享的文件和通知。Kitabe 还保存阅读记录、建议和评论。",
+  "tr": "<b>Kayıtlarla birlikte saklananlar:</b> kullanıcı hesapları, yapılan işlemlerin kaydı, paylaşılan belge ve duyurular. Kitabe’de okuma geçmişi, öneri ve yorumlar da tutulur."
+ },
+ "2d162da47c28d38c": {
+  "c": "您可以试用所有功能 30 天，之后基本功能仍然免费。Netice Kitabe Pro 每个机构每年 1,990 土耳其里拉，土耳其以外为 78.99 美元。",
+  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 78,99 ABD dolarıdır."
+ },
+ "c26fbc4a5ea891f1": {
+  "c": "<b translate=\"no\">78,99 USD</b><span>每年，其他国家/地区</span>",
+  "tr": "<b translate=\"no\">78,99 USD</b><span>yıllık, diğer ülkelerde</span>"
+ },
+ "8d46a0780d87d18c": {
+  "c": "<b translate=\"no\">148,99 USD</b><span>每年，其他国家/地区</span>",
+  "tr": "<b translate=\"no\">148,99 USD</b><span>yıllık, diğer ülkelerde</span>"
  }
 }

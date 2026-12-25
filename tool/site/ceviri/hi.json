@@ -4591,10 +4591,6 @@
   "c": "होटल, अस्पताल, छात्रावास और आवासीय परिसर के पुस्तकालय",
   "tr": "Otel, hastane, yurt ve site kitaplıkları"
  },
- "eff0d390bfdb2f9e": {
-  "c": "आप सभी सुविधाएँ 30 दिन आज़मा सकते हैं, उसके बाद बुनियादी काम निःशुल्क रहते हैं। Netice Kitabe Pro का मूल्य प्रति संस्था प्रति वर्ष 1,990 TL है; तुर्किये के बाहर 79 अमेरिकी डॉलर।",
-  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 79 ABD dolarıdır."
- },
  "eff58c617950f57f": {
   "c": "सही<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\">",
   "tr": "Doğru<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\"/>"
@@ -4962,5 +4958,29 @@
  "fffb0548e125713d": {
   "c": "कीमतें देश के अनुसार बदलती हैं; ऐप और स्टोर आपके देश की कीमत आपकी मुद्रा में दिखाते हैं।",
   "tr": "Fiyat ülkeye göre değişir; uygulama ve mağaza sizin ülkenizin fiyatını, sizin para biriminizle gösterir."
+ },
+ "b53d251259219ade": {
+  "c": "संस्थानों के लिए बने इन दोनों प्रोग्रामों में रिकॉर्ड आपका संस्थान दर्ज और प्रबंधित करता है। रिकॉर्ड उस कंप्यूटर पर रहते हैं जिस पर प्रोग्राम इंस्टॉल है, और संस्थान चाहे तो उसके अपने नेटवर्क के बैकअप कंप्यूटर पर भी; वे न हमें भेजे जाते हैं, न किसी क्लाउड सेवा को। उपयोग के आँकड़े, विज्ञापन पहचान और स्थान एकत्र नहीं किए जाते।",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
+ "6b9906fa12278c99": {
+  "c": "<b>संस्थान का नेटवर्क:</b> नेटवर्क उपयोग शुरू में बंद रहता है। संस्थान इसे चालू करे तो उसी नेटवर्क के कंप्यूटर और फ़ोन प्रोग्राम से जुड़ सकते हैं। यदि बैकअप कंप्यूटर तय किया जाए, तो रिकॉर्ड की एन्क्रिप्टेड प्रति नियमित रूप से उस पर भेजी और वहीं रखी जाती है। यह स्थानांतरण संस्थान के नेटवर्क के भीतर ही रहता है।",
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Kurum açarsa aynı ağdaki bilgisayar ve telefonlar programa bağlanabilir. Yedek bilgisayar tanımlanırsa kayıtların şifreli bir kopyası düzenli olarak ona gider ve orada saklanır. Bu aktarım kurumun ağı içinde kalır."
+ },
+ "3efc29c0c7eb648e": {
+  "c": "<b>रिकॉर्ड के साथ रखी जाने वाली जानकारी:</b> उपयोगकर्ता खाते, किए गए कार्यों का लॉग, साझा दस्तावेज़ और सूचनाएँ। Kitabe में पढ़ने का इतिहास, सुझाव और टिप्पणियाँ भी रखी जाती हैं।",
+  "tr": "<b>Kayıtlarla birlikte saklananlar:</b> kullanıcı hesapları, yapılan işlemlerin kaydı, paylaşılan belge ve duyurular. Kitabe’de okuma geçmişi, öneri ve yorumlar da tutulur."
+ },
+ "2d162da47c28d38c": {
+  "c": "आप सभी सुविधाएँ 30 दिन आज़मा सकते हैं, उसके बाद बुनियादी काम निःशुल्क रहते हैं। Netice Kitabe Pro का मूल्य प्रति संस्था प्रति वर्ष 1,990 TL है; तुर्किये के बाहर 78.99 अमेरिकी डॉलर।",
+  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 78,99 ABD dolarıdır."
+ },
+ "c26fbc4a5ea891f1": {
+  "c": "<b translate=\"no\">78,99 USD</b><span>प्रति वर्ष, अन्य देशों में</span>",
+  "tr": "<b translate=\"no\">78,99 USD</b><span>yıllık, diğer ülkelerde</span>"
+ },
+ "8d46a0780d87d18c": {
+  "c": "<b translate=\"no\">148,99 USD</b><span>प्रति वर्ष, अन्य देशों में</span>",
+  "tr": "<b translate=\"no\">148,99 USD</b><span>yıllık, diğer ülkelerde</span>"
  }
 }
