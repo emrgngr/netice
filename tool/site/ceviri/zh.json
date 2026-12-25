@@ -175,6 +175,10 @@
   "c": "面向警察、宪兵和军人的法规、执勤与考试",
   "tr": "Polis, jandarma ve askerî personel için mevzuat, saha ve sınav"
  },
+ "09304f396dfaa353": {
+  "c": "Netice Kitabe 试用期为 30 天，Netice Künye 为 60 天，期间所有功能均可使用。价格按每个机构、每年计算。",
+  "tr": "Deneme süresi Netice Kitabe’de 30, Netice Künye’de 60 gündür ve bütün özellikler açıktır. Fiyatlar kurum başına ve bir yıl içindir."
+ },
  "0992ef2070e5d987": {
   "c": "示例报告和成绩单",
   "tr": "Örnek raporlar ve karneler"
@@ -474,6 +478,10 @@
  "18d73645a4b6dc16": {
   "c": "打开考试并点击<b>扫描</b>。",
   "tr": "Sınavı açın ve <b>Okut</b>'a dokunun."
+ },
+ "1923158ee28a411f": {
+  "c": "<a class=\"hub-kart ku-kart\" href=\"#kitabe\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"><span class=\"hub-kim\">图书室</span><b class=\"hub-ad\">Netice Kitabe</b><q class=\"ku-slogan\">书在流转，记录不乱。</q><span class=\"hub-acik\">图书、会员、借还和盘点</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">30 天试用</span><span class=\"hub-git\">浏览</span></span></a> <a class=\"hub-kart ku-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"><span class=\"hub-kim\">学生事务</span><b class=\"hub-ad\">Netice Künye</b><q class=\"ku-slogan\">从入学到毕业，一份档案。</q><span class=\"hub-acik\">学生档案、考勤、成绩和证明</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 天试用</span><span class=\"hub-git\">浏览</span></span></a> <a class=\"hub-kart ku-kart\" data-yalniz=\"tr\" href=\"#mihman\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/mihman_simge.png\" width=\"64\"/><span class=\"hub-kim\">Kapı ve ziyaretçi</span><b class=\"hub-ad\">Netice Mihman</b><q class=\"ku-slogan\">Kapıda nezaket, kayıtta düzen.</q><span class=\"hub-acik\">Giriş, çıkış, randevu, kart ve paket</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Hazırlanıyor</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart ku-kart\" data-yalniz=\"tr\" href=\"#nizam\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/nizam_simge.png\" width=\"64\"/><span class=\"hub-kim\">Nöbet ve çizelge</span><b class=\"hub-ad\">Netice Nizam</b><q class=\"ku-slogan\">Nöbet adil, liste hazır.</q><span class=\"hub-acik\">Nöbet dağıtımı, mazeret, değişim ve liste</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Yakında</span><span class=\"hub-git\">İncele</span></span></a>",
+  "tr": "<a class=\"hub-kart ku-kart\" href=\"#kitabe\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"/><span class=\"hub-kim\">Kütüphane</span><b class=\"hub-ad\">Netice Kitabe</b><q class=\"ku-slogan\">Kitap elden ele, kaydı yerinde.</q><span class=\"hub-acik\">Kitap, üye, ödünç, iade ve sayım</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">30 gün deneme</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart ku-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"/><span class=\"hub-kim\">Öğrenci işleri</span><b class=\"hub-ad\">Netice Künye</b><q class=\"ku-slogan\">Kayıttan mezuniyete, tek künye.</q><span class=\"hub-acik\">Öğrenci dosyası, yoklama, not ve belge</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 gün deneme</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart ku-kart\" data-yalniz=\"tr\" href=\"#mihman\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/mihman_simge.png\" width=\"64\"/><span class=\"hub-kim\">Kapı ve ziyaretçi</span><b class=\"hub-ad\">Netice Mihman</b><q class=\"ku-slogan\">Kapıda nezaket, kayıtta düzen.</q><span class=\"hub-acik\">Giriş, çıkış, randevu, kart ve paket</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Hazırlanıyor</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart ku-kart\" data-yalniz=\"tr\" href=\"#nizam\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/nizam_simge.png\" width=\"64\"/><span class=\"hub-kim\">Nöbet ve çizelge</span><b class=\"hub-ad\">Netice Nizam</b><q class=\"ku-slogan\">Nöbet adil, liste hazır.</q><span class=\"hub-acik\">Nöbet dağıtımı, mazeret, değişim ve liste</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Yakında</span><span class=\"hub-git\">İncele</span></span></a>"
  },
  "194d91e2d126cd57": {
   "c": "数量和语言部分；限时模拟考试中的题目条和“全部题目”面板。",
@@ -2247,6 +2255,10 @@
   "c": "查找图书时只传 ISBN。如果开启邮件或短信，读者的地址或号码以及消息会发送到您选择的服务。",
   "tr": "Kitap ararken yalnız ISBN numarası. E-posta ya da SMS'i açarsanız üyenin adresi veya numarası ile ileti, seçtiğiniz hizmete gider."
  },
+ "759b5e3eebc4e778": {
+  "c": "先试用 30 天，再做决定",
+  "tr": "Önce 30 gün deneyin, sonra karar verin"
+ },
  "75dae1f7da0e081c": {
   "c": "Netice Sınav 培训机构和学校版",
   "tr": "Netice Sınav dershane ve okul"
@@ -2363,6 +2375,10 @@
   "c": "无需账户",
   "tr": "Hesap yok"
  },
+ "79e71b6bfa164c51": {
+  "c": "从 Microsoft Store 安装程序并试用。",
+  "tr": "Programı Microsoft Store’dan kurun ve deneyin."
+ },
  "7a529520d7a2e993": {
   "c": "<span>博物馆、档案馆和文化中心</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>",
   "tr": "<span>Müze, arşiv ve kültür merkezi</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>"
@@ -2450,6 +2466,10 @@
  "7e2e0494d96a8cd8": {
   "c": "不需要。您在程序设置中再次购买许可证，程序会从原处继续运行。许可证不会自动续期，也不会在您不知情时扣款。",
   "tr": "Hayır. Lisansı programın ayarlarından yeniden alırsınız, program kaldığı yerden devam eder. Lisans kendiliğinden yenilenmez, sizden habersiz ödeme alınmaz."
+ },
+ "7e402478330aa804": {
+  "c": "从 Microsoft Store 安装程序，并试用 30 天。",
+  "tr": "Programı Microsoft Store’dan kurun ve 30 gün deneyin."
  },
  "7e5ddb11915c7930": {
   "c": "适合有图书室、学生或访客的各类机构和企业。程序无需联网，以您的名称和标志打开；记录保存在所安装的电脑上。",
@@ -4523,6 +4543,10 @@
   "c": "酒店、医院、宿舍和住宅区图书室",
   "tr": "Otel, hastane, yurt ve site kitaplıkları"
  },
+ "eff0d390bfdb2f9e": {
+  "c": "您可以试用所有功能 30 天，之后基本功能仍然免费。Netice Kitabe Pro 每个机构每年 1,990 土耳其里拉，土耳其以外为 79 美元。",
+  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 79 ABD dolarıdır."
+ },
  "eff58c617950f57f": {
   "c": "对<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\">",
   "tr": "Doğru<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\"/>"
@@ -4658,6 +4682,10 @@
  "f5acfcab09e9f105": {
   "c": "需要购买设备，往往还要购买软件许可",
   "tr": "Cihaz ve çoğu zaman yazılım lisansı satın alınır"
+ },
+ "f5b2412856f5c390": {
+  "c": "先试用，再做决定",
+  "tr": "Önce deneyin, sonra karar verin"
  },
  "f5cb6e70cb57590b": {
   "c": "<a class=\"chip\" href=\"#kilavuz\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/start.png\" width=\"44\">使用指南</a> <a class=\"chip\" href=\"#sonuclar\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/report.png\" width=\"44\">考试成绩</a> <a class=\"chip\" href=\"#analiz\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/compare.png\" width=\"44\">班级和机构分析</a> <a class=\"chip\" href=\"#donem\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/school.png\" width=\"44\">学期末和学年末</a> <a class=\"chip\" href=\"#formlar\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/booklet.png\" width=\"44\">答题卡和试卷册</a> <a class=\"chip\" href=\"#ilkokul\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/classes.png\" width=\"44\">小学（儿童友好）</a> <a class=\"chip\" href=\"#sinav-ornekleri\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/sinav/simge.png\" width=\"44\">Netice Sınav 输出文档</a> <a class=\"chip\" href=\"#kolluk-ornekleri\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/sinav/kolluk_simge.png\" width=\"44\">Netice Kolluk 学院输出文档</a>",

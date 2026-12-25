@@ -175,6 +175,10 @@
   "c": "警察・憲兵・軍関係者のための法令、現場、試験",
   "tr": "Polis, jandarma ve askerî personel için mevzuat, saha ve sınav"
  },
+ "09304f396dfaa353": {
+  "c": "お試し期間は Netice Kitabe が30日間、Netice Künye が60日間で、すべての機能を使えます。価格は1機関あたり、1年分です。",
+  "tr": "Deneme süresi Netice Kitabe’de 30, Netice Künye’de 60 gündür ve bütün özellikler açıktır. Fiyatlar kurum başına ve bir yıl içindir."
+ },
  "0992ef2070e5d987": {
   "c": "サンプルレポートと成績表",
   "tr": "Örnek raporlar ve karneler"
@@ -478,6 +482,10 @@
  "18d73645a4b6dc16": {
   "c": "試験を開き、<b>読み取り</b>をタップします。",
   "tr": "Sınavı açın ve <b>Okut</b>'a dokunun."
+ },
+ "1923158ee28a411f": {
+  "c": "<a class=\"hub-kart ku-kart\" href=\"#kitabe\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"><span class=\"hub-kim\">図書室</span><b class=\"hub-ad\">Netice Kitabe</b><q class=\"ku-slogan\">本は手から手へ、記録はそのまま。</q><span class=\"hub-acik\">本、会員、貸出、返却、棚卸し</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">30日間お試し</span><span class=\"hub-git\">見てみる</span></span></a> <a class=\"hub-kart ku-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"><span class=\"hub-kim\">学生事務</span><b class=\"hub-ad\">Netice Künye</b><q class=\"ku-slogan\">入学から卒業まで、ひとつのファイル。</q><span class=\"hub-acik\">学生ファイル、出欠、成績、書類</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60日間お試し</span><span class=\"hub-git\">見てみる</span></span></a> <a class=\"hub-kart ku-kart\" data-yalniz=\"tr\" href=\"#mihman\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/mihman_simge.png\" width=\"64\"/><span class=\"hub-kim\">Kapı ve ziyaretçi</span><b class=\"hub-ad\">Netice Mihman</b><q class=\"ku-slogan\">Kapıda nezaket, kayıtta düzen.</q><span class=\"hub-acik\">Giriş, çıkış, randevu, kart ve paket</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Hazırlanıyor</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart ku-kart\" data-yalniz=\"tr\" href=\"#nizam\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/nizam_simge.png\" width=\"64\"/><span class=\"hub-kim\">Nöbet ve çizelge</span><b class=\"hub-ad\">Netice Nizam</b><q class=\"ku-slogan\">Nöbet adil, liste hazır.</q><span class=\"hub-acik\">Nöbet dağıtımı, mazeret, değişim ve liste</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Yakında</span><span class=\"hub-git\">İncele</span></span></a>",
+  "tr": "<a class=\"hub-kart ku-kart\" href=\"#kitabe\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"/><span class=\"hub-kim\">Kütüphane</span><b class=\"hub-ad\">Netice Kitabe</b><q class=\"ku-slogan\">Kitap elden ele, kaydı yerinde.</q><span class=\"hub-acik\">Kitap, üye, ödünç, iade ve sayım</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">30 gün deneme</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart ku-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"/><span class=\"hub-kim\">Öğrenci işleri</span><b class=\"hub-ad\">Netice Künye</b><q class=\"ku-slogan\">Kayıttan mezuniyete, tek künye.</q><span class=\"hub-acik\">Öğrenci dosyası, yoklama, not ve belge</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 gün deneme</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart ku-kart\" data-yalniz=\"tr\" href=\"#mihman\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/mihman_simge.png\" width=\"64\"/><span class=\"hub-kim\">Kapı ve ziyaretçi</span><b class=\"hub-ad\">Netice Mihman</b><q class=\"ku-slogan\">Kapıda nezaket, kayıtta düzen.</q><span class=\"hub-acik\">Giriş, çıkış, randevu, kart ve paket</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Hazırlanıyor</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart ku-kart\" data-yalniz=\"tr\" href=\"#nizam\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/nizam_simge.png\" width=\"64\"/><span class=\"hub-kim\">Nöbet ve çizelge</span><b class=\"hub-ad\">Netice Nizam</b><q class=\"ku-slogan\">Nöbet adil, liste hazır.</q><span class=\"hub-acik\">Nöbet dağıtımı, mazeret, değişim ve liste</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Yakında</span><span class=\"hub-git\">İncele</span></span></a>"
  },
  "194d91e2d126cd57": {
   "c": "数的・言語セクション。時間制限付き模擬試験の問題バーと「すべての問題」パネル。",
@@ -2275,6 +2283,10 @@
   "c": "本を検索するときは ISBN だけです。メールや SMS を有効にすると、会員のアドレスまたは番号とメッセージが、選んだサービスに送られます。",
   "tr": "Kitap ararken yalnız ISBN numarası. E-posta ya da SMS'i açarsanız üyenin adresi veya numarası ile ileti, seçtiğiniz hizmete gider."
  },
+ "759b5e3eebc4e778": {
+  "c": "まず30日間お試しのうえ、ご判断ください",
+  "tr": "Önce 30 gün deneyin, sonra karar verin"
+ },
  "75dae1f7da0e081c": {
   "c": "Netice Sınav 塾・学校向け",
   "tr": "Netice Sınav dershane ve okul"
@@ -2391,6 +2403,10 @@
   "c": "アカウントなし",
   "tr": "Hesap yok"
  },
+ "79e71b6bfa164c51": {
+  "c": "Microsoft Store からプログラムをインストールし、お試しください。",
+  "tr": "Programı Microsoft Store’dan kurun ve deneyin."
+ },
  "7a529520d7a2e993": {
   "c": "<span>博物館、文書館、文化センター</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>",
   "tr": "<span>Müze, arşiv ve kültür merkezi</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>"
@@ -2478,6 +2494,10 @@
  "7e2e0494d96a8cd8": {
   "c": "いいえ。プログラムの設定からライセンスを再度購入すると、そのまま続きから使えます。ライセンスは自動更新されず、知らないうちに課金されることもありません。",
   "tr": "Hayır. Lisansı programın ayarlarından yeniden alırsınız, program kaldığı yerden devam eder. Lisans kendiliğinden yenilenmez, sizden habersiz ödeme alınmaz."
+ },
+ "7e402478330aa804": {
+  "c": "Microsoft Store からプログラムをインストールし、30日間お試しください。",
+  "tr": "Programı Microsoft Store’dan kurun ve 30 gün deneyin."
  },
  "7e5ddb11915c7930": {
   "c": "図書室、学生、来訪者のあるすべての機関と事業所へ。プログラムはインターネットなしで動き、ご自分の名前とロゴで開きます。記録はインストールしたパソコンに残ります。",
@@ -4575,6 +4595,10 @@
   "c": "ホテル、病院、寮、集合住宅の図書室",
   "tr": "Otel, hastane, yurt ve site kitaplıkları"
  },
+ "eff0d390bfdb2f9e": {
+  "c": "すべての機能を30日間お試しいただけ、その後も基本機能は無料です。Netice Kitabe Proは1機関あたり年額1,990トルコリラ、トルコ国外では79米ドルです。",
+  "tr": "Bütün özellikleri 30 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 79 ABD dolarıdır."
+ },
  "eff58c617950f57f": {
   "c": "正答<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\">",
   "tr": "Doğru<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\"/>"
@@ -4710,6 +4734,10 @@
  "f5acfcab09e9f105": {
   "c": "装置と、多くの場合ソフトウェアのライセンスも購入",
   "tr": "Cihaz ve çoğu zaman yazılım lisansı satın alınır"
+ },
+ "f5b2412856f5c390": {
+  "c": "まずお試しのうえ、ご判断ください",
+  "tr": "Önce deneyin, sonra karar verin"
  },
  "f62010f2a30aa04f": {
   "c": "自分の図書館専用のプログラムのように",
