@@ -3223,6 +3223,42 @@
   "c": "¿Cuántos errores restan un acierto en el KPSS?",
   "tr": "KPSS'de kaç yanlış bir doğruyu götürür?"
  },
+ "56b36b209f44054a": {
+  "tr": "Netice Mihman ve Netice Nizam",
+  "c": "Netice Mihman y Netice Nizam"
+ },
+ "62d25833ff8eea4a": {
+  "tr": "<b>Netice Mihman’da tutulanlar:</b> ziyaretçinin adı, belge türü ve numarası, isteğe bağlı telefon ve plaka, kime geldiği, giriş ve çıkış saati; randevular, süreli izinler, paket ve olay kayıtları, kısıtlı kişiler; kullanıcı hesapları, işlem geçmişi, paylaşılan belge ve duyurular. Fotoğraf, kimlik görüntüsü ve biyometrik veri tutulmaz.",
+  "c": "<b>Qué guarda Netice Mihman:</b> nombre del visitante, tipo y número de documento, teléfono y matrícula opcionales, a quién visita, hora de entrada y salida; citas, permisos de larga duración, registros de paquetes e incidentes, personas restringidas; cuentas de usuario, historial, documentos y avisos compartidos. No se guardan fotos, imágenes del documento ni datos biométricos."
+ },
+ "1a0a1d0c2b204b82": {
+  "tr": "<b>Netice Nizam’da tutulanlar:</b> personelin adı, grubu, birimi, isteğe bağlı sicil ve telefon bilgisi; mazeret ve istekler, nöbet çizelgeleri; kullanıcı hesapları ve işlem geçmişi. Mazeretin sağlık ya da aile ayrıntısını yazmak gerekmez.",
+  "c": "<b>Qué guarda Netice Nizam:</b> nombre, grupo y unidad del personal, número de empleado y teléfono opcionales; ausencias y solicitudes, cuadrantes de turnos; cuentas de usuario e historial. No hace falta escribir detalles de salud o familiares de una ausencia."
+ },
+ "926a4a4bfe62d3c7": {
+  "tr": "<b>Koruma:</b> Kişisel bilgiler bilgisayarda ve yedeklerde şifreli saklanır. Tarih ve saatler, ayarlar ve kullanıcı adları şifresizdir. Word, PDF ve Excel olarak alınan dosyalar da şifresizdir.",
+  "c": "<b>Protección:</b> Los datos personales se guardan cifrados en el ordenador y en las copias de seguridad. Las fechas y horas, los ajustes y los nombres de usuario no están cifrados. Los archivos exportados a Word, PDF o Excel tampoco."
+ },
+ "aa9e07e2e8eefa5f": {
+  "tr": "<b>Sorumluluk:</b> Ziyaretçi ve personel için gereken aydınlatma, işleme dayanağı ve saklama süresi kurumun sorumluluğundadır.",
+  "c": "<b>Responsabilidad:</b> Informar a visitantes y personal, la base legal del tratamiento y el plazo de conservación son responsabilidad de la institución."
+ },
+ "c17f6283a02d88af": {
+  "tr": "<b>İnternete giden bilgi:</b> Yalnız lisans alınırken ve denetlenirken Microsoft Store’a bağlanılır.",
+  "c": "<b>Qué va a internet:</b> Solo se conecta con Microsoft Store al comprar y comprobar la licencia."
+ },
+ "5899a3378fa88d7a": {
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Kurum açarsa aynı ağdaki bilgisayar ve telefonlar programa şifreli bağlantıyla girer. Yedek bilgisayar tanımlanırsa kayıtların şifreli bir kopyası düzenli olarak ona gider. Bu aktarım kurumun ağı içinde kalır.",
+  "c": "<b>Red de la institución:</b> El uso en red viene desactivado. Si la institución lo activa, los ordenadores y teléfonos de la misma red acceden al programa con una conexión cifrada. Si se define un ordenador de reserva, recibe periódicamente una copia cifrada de los registros. Esta transferencia no sale de la red de la institución."
+ },
+ "3ea113bd320c746e": {
+  "tr": "<b>Silme:</b> Kurumun belirlediği saklama süresi dolan kayıtlar kendiliğinden silinir; kayıtlar programın içinden de silinebilir. Program kaldırılınca kayıt klasörü bilgisayarda kalır; klasörü siz silersiniz.",
+  "c": "<b>Eliminación:</b> Los registros cuyo plazo de conservación, fijado por la institución, ha vencido se eliminan solos; también se pueden eliminar en el programa. Al desinstalar el programa, la carpeta de registros queda en el ordenador; usted la elimina."
+ },
+ "b53d251259219ade": {
+  "c": "En estos dos programas para instituciones, su institución introduce y gestiona los registros. Permanecen en el ordenador donde está instalado el programa y, si la institución lo desea, también en un ordenador de reserva de su propia red; no se envían ni a nosotros ni a un servicio en la nube. No se recogen estadísticas de uso, identificador publicitario ni ubicación.",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
  "8224847915b5a946": {
   "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">Pedir una reunión</a><a class=\"btn ghost\" href=\"#kimler\">Encuentre el suyo</a>",
   "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">Görüşme isteyin</a><a class=\"btn ghost\" href=\"#kimler\">Size uyanı bulun</a>"

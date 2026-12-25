@@ -3207,6 +3207,42 @@
   "c": "机构开设的工作人员账户",
   "tr": "Kurumun açtığı görevli hesapları"
  },
+ "56b36b209f44054a": {
+  "tr": "Netice Mihman ve Netice Nizam",
+  "c": "Netice Mihman 与 Netice Nizam"
+ },
+ "62d25833ff8eea4a": {
+  "tr": "<b>Netice Mihman’da tutulanlar:</b> ziyaretçinin adı, belge türü ve numarası, isteğe bağlı telefon ve plaka, kime geldiği, giriş ve çıkış saati; randevular, süreli izinler, paket ve olay kayıtları, kısıtlı kişiler; kullanıcı hesapları, işlem geçmişi, paylaşılan belge ve duyurular. Fotoğraf, kimlik görüntüsü ve biyometrik veri tutulmaz.",
+  "c": "<b>Netice Mihman 保存的内容：</b>访客姓名、证件类型和号码、可选的电话和车牌、来访对象、进出时间；预约、长期许可、包裹和事件记录、受限人员；用户账户、操作记录、共享的文件和通知。不保存照片、证件图像和生物识别数据。"
+ },
+ "1a0a1d0c2b204b82": {
+  "tr": "<b>Netice Nizam’da tutulanlar:</b> personelin adı, grubu, birimi, isteğe bağlı sicil ve telefon bilgisi; mazeret ve istekler, nöbet çizelgeleri; kullanıcı hesapları ve işlem geçmişi. Mazeretin sağlık ya da aile ayrıntısını yazmak gerekmez.",
+  "c": "<b>Netice Nizam 保存的内容：</b>人员姓名、组别、部门、可选的工号和电话；请假与申请、值班表；用户账户和操作记录。无需填写请假的健康或家庭细节。"
+ },
+ "926a4a4bfe62d3c7": {
+  "tr": "<b>Koruma:</b> Kişisel bilgiler bilgisayarda ve yedeklerde şifreli saklanır. Tarih ve saatler, ayarlar ve kullanıcı adları şifresizdir. Word, PDF ve Excel olarak alınan dosyalar da şifresizdir.",
+  "c": "<b>保护：</b>个人信息在电脑和备份中加密保存。日期时间、设置和用户名不加密。导出为 Word、PDF 或 Excel 的文件也不加密。"
+ },
+ "aa9e07e2e8eefa5f": {
+  "tr": "<b>Sorumluluk:</b> Ziyaretçi ve personel için gereken aydınlatma, işleme dayanağı ve saklama süresi kurumun sorumluluğundadır.",
+  "c": "<b>责任：</b>对访客和人员的告知、处理的法律依据以及保存期限由机构负责。"
+ },
+ "c17f6283a02d88af": {
+  "tr": "<b>İnternete giden bilgi:</b> Yalnız lisans alınırken ve denetlenirken Microsoft Store’a bağlanılır.",
+  "c": "<b>发送到互联网的信息：</b>仅在购买和验证许可证时连接 Microsoft Store。"
+ },
+ "5899a3378fa88d7a": {
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Kurum açarsa aynı ağdaki bilgisayar ve telefonlar programa şifreli bağlantıyla girer. Yedek bilgisayar tanımlanırsa kayıtların şifreli bir kopyası düzenli olarak ona gider. Bu aktarım kurumun ağı içinde kalır.",
+  "c": "<b>机构网络：</b>网络使用默认关闭。机构开启后，同一网络中的电脑和手机通过加密连接访问软件。若设置了备用电脑，会定期向其发送记录的加密副本。此传输始终在机构网络内进行。"
+ },
+ "3ea113bd320c746e": {
+  "tr": "<b>Silme:</b> Kurumun belirlediği saklama süresi dolan kayıtlar kendiliğinden silinir; kayıtlar programın içinden de silinebilir. Program kaldırılınca kayıt klasörü bilgisayarda kalır; klasörü siz silersiniz.",
+  "c": "<b>删除：</b>超过机构设定保存期限的记录会自动删除，也可在软件内删除。卸载软件后，记录文件夹仍留在电脑上，由您自行删除。"
+ },
+ "b53d251259219ade": {
+  "c": "在这两款面向机构的程序中，记录由贵机构录入和管理。记录保存在安装程序的电脑上；如机构需要，也会保存在机构自己网络中的备用电脑上，不会发送给我们或任何云服务。我们不收集使用统计、广告标识符或位置信息。",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
  "81e8cc2824ad5774": {
   "c": "<a class=\"btn primary\" href=\"indir.html\">下载中心</a><a class=\"btn ghost\" href=\"masaustu.html\">桌面程序</a>",
   "tr": "<a class=\"btn primary\" href=\"indir.html\">İndirme merkezi</a><a class=\"btn ghost\" href=\"masaustu.html\">Masaüstü programlar</a>"

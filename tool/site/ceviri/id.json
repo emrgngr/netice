@@ -3207,6 +3207,42 @@
   "c": "Akun petugas yang dibuat lembaga",
   "tr": "Kurumun açtığı görevli hesapları"
  },
+ "56b36b209f44054a": {
+  "tr": "Netice Mihman ve Netice Nizam",
+  "c": "Netice Mihman dan Netice Nizam"
+ },
+ "62d25833ff8eea4a": {
+  "tr": "<b>Netice Mihman’da tutulanlar:</b> ziyaretçinin adı, belge türü ve numarası, isteğe bağlı telefon ve plaka, kime geldiği, giriş ve çıkış saati; randevular, süreli izinler, paket ve olay kayıtları, kısıtlı kişiler; kullanıcı hesapları, işlem geçmişi, paylaşılan belge ve duyurular. Fotoğraf, kimlik görüntüsü ve biyometrik veri tutulmaz.",
+  "c": "<b>Yang disimpan Netice Mihman:</b> nama tamu, jenis dan nomor dokumen, telepon dan pelat nomor (opsional), orang yang ditemui, jam masuk dan keluar; janji temu, izin jangka panjang, catatan paket dan insiden, orang yang dibatasi; akun pengguna, riwayat tindakan, dokumen dan pengumuman yang dibagikan. Foto, gambar kartu identitas, dan data biometrik tidak disimpan."
+ },
+ "1a0a1d0c2b204b82": {
+  "tr": "<b>Netice Nizam’da tutulanlar:</b> personelin adı, grubu, birimi, isteğe bağlı sicil ve telefon bilgisi; mazeret ve istekler, nöbet çizelgeleri; kullanıcı hesapları ve işlem geçmişi. Mazeretin sağlık ya da aile ayrıntısını yazmak gerekmez.",
+  "c": "<b>Yang disimpan Netice Nizam:</b> nama, kelompok, dan unit petugas, nomor pegawai dan telepon (opsional); ketidakhadiran dan permintaan, jadwal piket; akun pengguna dan riwayat tindakan. Rincian kesehatan atau keluarga dari ketidakhadiran tidak perlu ditulis."
+ },
+ "926a4a4bfe62d3c7": {
+  "tr": "<b>Koruma:</b> Kişisel bilgiler bilgisayarda ve yedeklerde şifreli saklanır. Tarih ve saatler, ayarlar ve kullanıcı adları şifresizdir. Word, PDF ve Excel olarak alınan dosyalar da şifresizdir.",
+  "c": "<b>Perlindungan:</b> Data pribadi disimpan terenkripsi di komputer dan di cadangan. Tanggal dan jam, pengaturan, dan nama pengguna tidak dienkripsi. Berkas yang diekspor sebagai Word, PDF, atau Excel juga tidak dienkripsi."
+ },
+ "aa9e07e2e8eefa5f": {
+  "tr": "<b>Sorumluluk:</b> Ziyaretçi ve personel için gereken aydınlatma, işleme dayanağı ve saklama süresi kurumun sorumluluğundadır.",
+  "c": "<b>Tanggung jawab:</b> Pemberitahuan kepada tamu dan petugas, dasar hukum pemrosesan, dan masa simpan adalah tanggung jawab lembaga."
+ },
+ "c17f6283a02d88af": {
+  "tr": "<b>İnternete giden bilgi:</b> Yalnız lisans alınırken ve denetlenirken Microsoft Store’a bağlanılır.",
+  "c": "<b>Data yang ke internet:</b> Program hanya terhubung ke Microsoft Store saat lisensi dibeli dan diperiksa."
+ },
+ "5899a3378fa88d7a": {
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Kurum açarsa aynı ağdaki bilgisayar ve telefonlar programa şifreli bağlantıyla girer. Yedek bilgisayar tanımlanırsa kayıtların şifreli bir kopyası düzenli olarak ona gider. Bu aktarım kurumun ağı içinde kalır.",
+  "c": "<b>Jaringan lembaga:</b> Penggunaan jaringan awalnya nonaktif. Jika lembaga mengaktifkannya, komputer dan ponsel di jaringan yang sama masuk ke program lewat koneksi terenkripsi. Jika komputer cadangan ditetapkan, salinan data terenkripsi dikirim kepadanya secara berkala. Pengiriman ini tetap di dalam jaringan lembaga."
+ },
+ "3ea113bd320c746e": {
+  "tr": "<b>Silme:</b> Kurumun belirlediği saklama süresi dolan kayıtlar kendiliğinden silinir; kayıtlar programın içinden de silinebilir. Program kaldırılınca kayıt klasörü bilgisayarda kalır; klasörü siz silersiniz.",
+  "c": "<b>Penghapusan:</b> Catatan yang melewati masa simpan yang ditetapkan lembaga terhapus otomatis; catatan juga dapat dihapus dari dalam program. Saat program dicopot, folder catatan tetap ada di komputer; Anda sendiri yang menghapusnya."
+ },
+ "b53d251259219ade": {
+  "c": "Dalam kedua program untuk lembaga ini, lembaga Anda yang memasukkan dan mengelola catatan. Catatan tersimpan di komputer tempat program dipasang dan, jika lembaga menghendaki, juga di komputer cadangan dalam jaringannya sendiri; catatan tidak dikirim kepada kami maupun layanan cloud. Statistik penggunaan, ID iklan, dan lokasi tidak dikumpulkan.",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
  "81e8cc2824ad5774": {
   "c": "<a class=\"btn primary\" href=\"indir.html\">Pusat unduhan</a><a class=\"btn ghost\" href=\"masaustu.html\">Program desktop</a>",
   "tr": "<a class=\"btn primary\" href=\"indir.html\">İndirme merkezi</a><a class=\"btn ghost\" href=\"masaustu.html\">Masaüstü programlar</a>"
