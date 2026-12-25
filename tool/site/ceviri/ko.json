@@ -83,6 +83,10 @@
   "c": "<strong>자료실 검색</strong><span>\"구금 기간\"을 입력하면 모든 공식 문서의 관련 조항이 즉시 표시됩니다.</span>",
   "tr": "<strong>Kütüphanede arama</strong><span>\"Gözaltı süresi\" yazın; tüm resmî metinlerde ilgili maddeler anında listelenir.</span>"
  },
+ "04c478d6d2e2cbf5": {
+  "c": "학생 기록은 컴퓨터에 암호화되어 저장됩니다. 라이선스를 구입하거나 확인할 때 Microsoft Store에 연결합니다. 기록은 전송되지 않습니다. 학생이 기관 사이트에서 성적을 보게 하려면 이를 위해 준비된 암호화 패키지를 직접 사이트에 올립니다.",
+  "tr": "Öğrenci kayıtları bilgisayarda şifreli saklanır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez. Öğrenciler notlarını kurumun sitesinden görsün isterseniz, bunun için hazırlanan şifreli paketi siteye siz yüklersiniz."
+ },
  "04f489411bad73ff": {
   "c": "예비 교사를 위한 교육학, MEB 법령, 25개 ÖABT 분야의 전공 지식과 교과 교육.",
   "tr": "Öğretmen adayları için eğitim bilimleri, MEB mevzuatı ve 25 ÖABT branşının alan bilgisi ile alan eğitimi."
@@ -106,6 +110,10 @@
  "05eaf0bbb1044d49": {
   "c": "설치",
   "tr": "Kurulum"
+ },
+ "0615e96063d07c96": {
+  "c": "라이선스 구입과 확인에만",
+  "tr": "Yalnız lisans alma ve denetimi için"
  },
  "0620bc0b38c27ffb": {
   "c": "A4 한 장에 답안지 네 장; 10~20문항 수업 퀴즈에서 종이를 아낍니다.",
@@ -730,6 +738,10 @@
  "27a63cddd1565592": {
   "c": "10개 탭: 시작, 내 시험, 조직, 실수와 오해, 법령, 강의, 핵심 정보, 문제 은행, 용어집, 경력.",
   "tr": "On sekme: Başla, Sınavım, Teşkilatlar, Hatalar ve yanlışlar, Mevzuat, Ders anlatımları, Hap bilgiler, Soru bankası, Sözlük ve Kariyer."
+ },
+ "27ad54852717fa30": {
+  "c": "대출, 반납, 장서 점검, 보고서는 인터넷 없이 작동합니다. ISBN 도서 정보 검색, 온라인 미리 보기, 이메일, 문자만 인터넷이 필요하며 사용 여부는 여러분이 정합니다. 라이선스를 구입하거나 확인할 때 Microsoft Store에 연결합니다. 기록은 전송되지 않습니다.",
+  "tr": "Ödünç, iade, sayım ve raporlar internetsiz çalışır. Yalnız ISBN ile kitap bilgisi arama, çevrimiçi ön izleme, e-posta ve SMS internet ister; kullanıp kullanmamak size kalır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "2800f03ef4621b98": {
   "c": "책을 스캔하고 회원을 고르면 끝. 연체, 예약, 서가에 없는 책이 저절로 목록에 나옵니다.",
@@ -1943,6 +1955,10 @@
   "c": "학교, 학원, 교육 센터, 협회, 재단을 위해: 시험 판독 Netice, 도서관 프로그램 Netice Kitabe, 학생 정보 시스템 Netice Künye. 기록은 기관 안에 남습니다.",
   "tr": "Okul, kurs, eğitim merkezi, dernek ve vakıflar için: sınav okuma Netice, kütüphane programı Netice Kitabe, öğrenci bilgi sistemi Netice Künye. Kayıtlarınız kurumunuzda kalır."
  },
+ "6faf9d24f7616950": {
+  "c": "ISBN 조회, 온라인 미리 보기, 이메일, 문자, 라이선스에만",
+  "tr": "Yalnız ISBN sorgusu, çevrimiçi ön izleme, e-posta, SMS ve lisans için"
+ },
  "6fc635205241b010": {
   "c": "시험과 경력",
   "tr": "Sınav ve kariyer"
@@ -2582,6 +2598,10 @@
  "92504b988747a40e": {
   "c": "<b>r = (상위 집단 정답 비율) − (하위 집단 정답 비율)</b>.",
   "tr": "<b>r = (üst grupta doğru yapanların oranı) − (alt grupta doğru yapanların oranı)</b>."
+ },
+ "925d20ad1d9f1f0b": {
+  "c": "ISBN으로 도서 정보와 표지 찾기, 온라인 미리 보기, 이메일, 문자. 꼭 사용하지 않아도 됩니다. 라이선스를 구입하거나 확인할 때 Microsoft Store에 연결합니다. 기록은 전송되지 않습니다.",
+  "tr": "ISBN ile kitap bilgisi ve kapak arama, çevrimiçi ön izleme, e-posta ve SMS. Kullanmak zorunda değilsiniz. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "92c491b59d05b302": {
   "c": "KPSS · YKS · LGS · ALES · DGS · YDS · ÖABT",
@@ -3467,6 +3487,10 @@
   "c": "<span class=\"f-baslik\">기관</span><a href=\"kurumlar.html\">기관용</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">안내서와 질문</a><a href=\"fiyatlar.html#kurum\">Netice 기관 패키지</a>",
   "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
  },
+ "ca8292e1f0965224": {
+  "c": "일상 업무에는 인터넷이 필요하지 않습니다. 기록은 저희에게 오지 않으며 저희가 볼 수도 없습니다.",
+  "tr": "Günlük işler için internet gerekmez. Kayıtlarınız bize gelmez, biz de göremeyiz."
+ },
  "cac17ea3c2ccd8d7": {
   "c": "Netice 데스크톱 프로그램 홈 화면: 최근 시험, 학급, 바로가기",
   "tr": "Netice bilgisayar programı ana sayfası: son sınavlar, sınıflar ve kısayollar"
@@ -4066,6 +4090,10 @@
  "ee0cc6dae23b745f": {
   "c": "185개 시험의 주제 강의, 요약, 핵심 정보",
   "tr": "185 sınavın konu anlatımı, özet ve hap bilgisi"
+ },
+ "ee8812800b69be97": {
+  "c": "네. 프로그램은 15개 언어로 열리며 터키 전용 계정이 필요 없습니다. 자세한 안내서는 터키어와 영어, 간단 안내서는 15개 언어입니다. 문자 연결은 아직 실제 계정으로 시험하지 않았으며, 시험 기간에 함께 확인합니다.",
+  "tr": "Evet. Program 15 dilde açılır; Türkiye'ye özel bir hesap gerektirmez. Ayrıntılı kılavuz Türkçe ve İngilizce, kısa kılavuz 15 dildedir. SMS bağlantıları henüz gerçek hesapla denenmedi, deneme sürecinde birlikte sınarız."
  },
  "ee8a087bab5a264d": {
   "c": "<span class=\"f-baslik\">배우기</span><a href=\"rehber.html\">교사 가이드</a><a href=\"optik-form.html\">무료 답안지</a><a href=\"kilavuzlar.html\">사용 설명서</a><a href=\"akademi.html\">Netice 아카데미</a><a aria-current=\"page\" href=\"ekranlar.html\">화면</a><a href=\"ornek-raporlar.html\">예시 문서</a><a href=\"ozellikler.html\">Netice 기능</a><a href=\"neden-netice.html\">왜 Netice인가?</a>",

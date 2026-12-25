@@ -83,6 +83,10 @@
   "c": "<strong>Kitabxanada axtarış</strong><span>\"Saxlama müddəti\" yazın; bütün rəsmi mətnlərdəki uyğun maddələr dərhal siyahılanır.</span>",
   "tr": "<strong>Kütüphanede arama</strong><span>\"Gözaltı süresi\" yazın; tüm resmî metinlerde ilgili maddeler anında listelenir.</span>"
  },
+ "04c478d6d2e2cbf5": {
+  "c": "Tələbə qeydləri kompüterdə şifrəli saxlanılır. Lisenziya alınarkən və yoxlanarkən Microsoft Store-a qoşulur; qeydləriniz göndərilmir. Tələbələrin qiymətlərini qurumun saytından görməsini istəsəniz, bunun üçün hazırlanan şifrəli paketi sayta özünüz yükləyirsiniz.",
+  "tr": "Öğrenci kayıtları bilgisayarda şifreli saklanır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez. Öğrenciler notlarını kurumun sitesinden görsün isterseniz, bunun için hazırlanan şifreli paketi siteye siz yüklersiniz."
+ },
  "04f489411bad73ff": {
   "c": "Müəllim namizədləri üçün təhsil elmləri, MEB qanunvericiliyi və 25 ÖABT ixtisasının sahə bilgisi ilə sahə tədrisi.",
   "tr": "Öğretmen adayları için eğitim bilimleri, MEB mevzuatı ve 25 ÖABT branşının alan bilgisi ile alan eğitimi."
@@ -106,6 +110,10 @@
  "05eaf0bbb1044d49": {
   "c": "Quraşdırma",
   "tr": "Kurulum"
+ },
+ "0615e96063d07c96": {
+  "c": "Yalnız lisenziyanın alınması və yoxlanması üçün",
+  "tr": "Yalnız lisans alma ve denetimi için"
  },
  "0620bc0b38c27ffb": {
   "c": "Bir A4-də dörd forma; 10–20 suallıq sinifdaxili quizlər üçün kağıza qənaət.",
@@ -730,6 +738,10 @@
  "27a63cddd1565592": {
   "c": "On tab: Başla, İmtahanım, Təşkilatlar, Səhvlər və yanlışlar, Qanunvericilik, Dərs izahları, Qısa bilgilər, Sual bankı, Lüğət və Karyera.",
   "tr": "On sekme: Başla, Sınavım, Teşkilatlar, Hatalar ve yanlışlar, Mevzuat, Ders anlatımları, Hap bilgiler, Soru bankası, Sözlük ve Kariyer."
+ },
+ "27ad54852717fa30": {
+  "c": "Vermə, qaytarma, sayım və hesabatlar internetsiz işləyir. Yalnız ISBN ilə kitab məlumatı axtarışı, onlayn önbaxış, e-poçt və SMS internet istəyir; istifadə edib-etməmək sizə qalır. Lisenziya alınarkən və yoxlanarkən Microsoft Store-a qoşulur; qeydləriniz göndərilmir.",
+  "tr": "Ödünç, iade, sayım ve raporlar internetsiz çalışır. Yalnız ISBN ile kitap bilgisi arama, çevrimiçi ön izleme, e-posta ve SMS internet ister; kullanıp kullanmamak size kalır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "2800f03ef4621b98": {
   "c": "Kitabı oxudun, üzvü seçin, vəssalam. Gecikənlər, növbəyə yazılanlar və rəfdə çatışmayanlar özü siyahıya düşür.",
@@ -1939,6 +1951,10 @@
   "c": "Məktəb, kurs, təlim mərkəzi, birlik və fondlar üçün: imtahan oxuma Netice, kitabxana proqramı Netice Kitabe, tələbə məlumat sistemi Netice Künye. Qeydləriniz qurumunuzda qalır.",
   "tr": "Okul, kurs, eğitim merkezi, dernek ve vakıflar için: sınav okuma Netice, kütüphane programı Netice Kitabe, öğrenci bilgi sistemi Netice Künye. Kayıtlarınız kurumunuzda kalır."
  },
+ "6faf9d24f7616950": {
+  "c": "Yalnız ISBN sorğusu, onlayn önbaxış, e-poçt, SMS və lisenziya üçün",
+  "tr": "Yalnız ISBN sorgusu, çevrimiçi ön izleme, e-posta, SMS ve lisans için"
+ },
  "6fc635205241b010": {
   "c": "İmtahan və karyera",
   "tr": "Sınav ve kariyer"
@@ -2578,6 +2594,10 @@
  "92504b988747a40e": {
   "c": "<b>r = (yuxarı qrupda düz cavab verənlərin nisbəti) − (aşağı qrupda düz cavab verənlərin nisbəti)</b>.",
   "tr": "<b>r = (üst grupta doğru yapanların oranı) − (alt grupta doğru yapanların oranı)</b>."
+ },
+ "925d20ad1d9f1f0b": {
+  "c": "ISBN ilə kitab məlumatı və üz qabığı axtarışı, onlayn önbaxış, e-poçt və SMS. İstifadə etmək məcburiyyətində deyilsiniz. Lisenziya alınarkən və yoxlanarkən Microsoft Store-a qoşulur; qeydləriniz göndərilmir.",
+  "tr": "ISBN ile kitap bilgisi ve kapak arama, çevrimiçi ön izleme, e-posta ve SMS. Kullanmak zorunda değilsiniz. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "92c491b59d05b302": {
   "c": "KPSS · YKS · LGS · ALES · DGS · YDS · ÖABT",
@@ -3463,6 +3483,10 @@
   "c": "<span class=\"f-baslik\">Qurumlar</span><a href=\"kurumlar.html\">Qurumlar üçün</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Təlimatlar və suallar</a><a href=\"fiyatlar.html#kurum\">Netice qurum paketi</a>",
   "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
  },
+ "ca8292e1f0965224": {
+  "c": "Gündəlik işlər üçün internet lazım deyil. Qeydləriniz bizə gəlmir, biz də onları görə bilmirik.",
+  "tr": "Günlük işler için internet gerekmez. Kayıtlarınız bize gelmez, biz de göremeyiz."
+ },
  "cac17ea3c2ccd8d7": {
   "c": "Netice kompüter proqramının ana səhifəsi: son imtahanlar, siniflər və qısayollar",
   "tr": "Netice bilgisayar programı ana sayfası: son sınavlar, sınıflar ve kısayollar"
@@ -4062,6 +4086,10 @@
  "ee0cc6dae23b745f": {
   "c": "185 imtahanın mövzu izahı, xülasə və qısa bilgisi",
   "tr": "185 sınavın konu anlatımı, özet ve hap bilgisi"
+ },
+ "ee8812800b69be97": {
+  "c": "Bəli. Proqram 15 dildə açılır; Türkiyəyə xas hesab tələb etmir. Ətraflı təlimat türkcə və ingiliscə, qısa təlimat 15 dildədir. SMS bağlantıları hələ həqiqi hesabla sınanmayıb, sınaq dövründə birlikdə yoxlayarıq.",
+  "tr": "Evet. Program 15 dilde açılır; Türkiye'ye özel bir hesap gerektirmez. Ayrıntılı kılavuz Türkçe ve İngilizce, kısa kılavuz 15 dildedir. SMS bağlantıları henüz gerçek hesapla denenmedi, deneme sürecinde birlikte sınarız."
  },
  "ee8a087bab5a264d": {
   "c": "<span class=\"f-baslik\">Öyrən</span><a href=\"rehber.html\">Müəllim bələdçisi</a><a href=\"optik-form.html\">Pulsuz optik forma</a><a href=\"kilavuzlar.html\">İstifadə təlimatları</a><a href=\"akademi.html\">Netice Akademiya</a><a aria-current=\"page\" href=\"ekranlar.html\">Ekranlar</a><a href=\"ornek-raporlar.html\">Nümunə sənədlər</a><a href=\"ozellikler.html\">Netice imkanları</a><a href=\"neden-netice.html\">Niyə Netice?</a>",

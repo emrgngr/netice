@@ -83,6 +83,10 @@
   "c": "<strong>资料库搜索</strong><span>输入“拘留期限”，所有官方文本中的相关条款立即列出。</span>",
   "tr": "<strong>Kütüphanede arama</strong><span>\"Gözaltı süresi\" yazın; tüm resmî metinlerde ilgili maddeler anında listelenir.</span>"
  },
+ "04c478d6d2e2cbf5": {
+  "c": "学生记录加密保存在电脑上。购买和检查许可证时会连接 Microsoft Store；不会发送您的记录。如果希望学生在机构网站上查看成绩，由您自己把为此准备的加密包上传到网站。",
+  "tr": "Öğrenci kayıtları bilgisayarda şifreli saklanır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez. Öğrenciler notlarını kurumun sitesinden görsün isterseniz, bunun için hazırlanan şifreli paketi siteye siz yüklersiniz."
+ },
  "04f489411bad73ff": {
   "c": "面向师范考生的教育科学、MEB 法规，以及 25 个 ÖABT 学科的专业知识和学科教学。",
   "tr": "Öğretmen adayları için eğitim bilimleri, MEB mevzuatı ve 25 ÖABT branşının alan bilgisi ile alan eğitimi."
@@ -106,6 +110,10 @@
  "05eaf0bbb1044d49": {
   "c": "安装",
   "tr": "Kurulum"
+ },
+ "0615e96063d07c96": {
+  "c": "仅购买和检查许可证时需要",
+  "tr": "Yalnız lisans alma ve denetimi için"
  },
  "0620bc0b38c27ffb": {
   "c": "一张 A4 纸上四张答题卡；10–20 题的课堂小测可节省纸张。",
@@ -730,6 +738,10 @@
  "27a63cddd1565592": {
   "c": "十个标签页：开始、我的考试、机构、错误与误区、法规、课程讲解、要点速记、题库、词典和职业。",
   "tr": "On sekme: Başla, Sınavım, Teşkilatlar, Hatalar ve yanlışlar, Mevzuat, Ders anlatımları, Hap bilgiler, Soru bankası, Sözlük ve Kariyer."
+ },
+ "27ad54852717fa30": {
+  "c": "借书、还书、盘点和报表无需联网。只有按 ISBN 查找图书信息、在线预览、邮件和短信需要联网，是否使用由您决定。购买和检查许可证时会连接 Microsoft Store；不会发送您的记录。",
+  "tr": "Ödünç, iade, sayım ve raporlar internetsiz çalışır. Yalnız ISBN ile kitap bilgisi arama, çevrimiçi ön izleme, e-posta ve SMS internet ister; kullanıp kullanmamak size kalır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "2800f03ef4621b98": {
   "c": "扫描图书，选择读者，完成。逾期、预约和书架缺失会自动列出。",
@@ -1943,6 +1955,10 @@
   "c": "面向学校、培训班、教育中心、协会和基金会：考试阅卷 Netice、图书馆程序 Netice Kitabe、学生信息系统 Netice Künye。记录留在您的机构内。",
   "tr": "Okul, kurs, eğitim merkezi, dernek ve vakıflar için: sınav okuma Netice, kütüphane programı Netice Kitabe, öğrenci bilgi sistemi Netice Künye. Kayıtlarınız kurumunuzda kalır."
  },
+ "6faf9d24f7616950": {
+  "c": "仅 ISBN 查询、在线预览、邮件、短信和许可证需要",
+  "tr": "Yalnız ISBN sorgusu, çevrimiçi ön izleme, e-posta, SMS ve lisans için"
+ },
  "6fc635205241b010": {
   "c": "考试与职业",
   "tr": "Sınav ve kariyer"
@@ -2582,6 +2598,10 @@
  "92504b988747a40e": {
   "c": "<b>r =（高分组答对比例）−（低分组答对比例）</b>。",
   "tr": "<b>r = (üst grupta doğru yapanların oranı) − (alt grupta doğru yapanların oranı)</b>."
+ },
+ "925d20ad1d9f1f0b": {
+  "c": "按 ISBN 查找图书信息和封面、在线预览、电子邮件和短信。您可以不用这些功能。购买和检查许可证时会连接 Microsoft Store；不会发送您的记录。",
+  "tr": "ISBN ile kitap bilgisi ve kapak arama, çevrimiçi ön izleme, e-posta ve SMS. Kullanmak zorunda değilsiniz. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "92c491b59d05b302": {
   "c": "KPSS · YKS · LGS · ALES · DGS · YDS · ÖABT",
@@ -3467,6 +3487,10 @@
   "c": "<span class=\"f-baslik\">机构</span><a href=\"kurumlar.html\">面向机构</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">指南与问答</a><a href=\"fiyatlar.html#kurum\">Netice 机构套餐</a>",
   "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
  },
+ "ca8292e1f0965224": {
+  "c": "日常工作不需要互联网。您的记录不会传给我们，我们也看不到。",
+  "tr": "Günlük işler için internet gerekmez. Kayıtlarınız bize gelmez, biz de göremeyiz."
+ },
  "cac17ea3c2ccd8d7": {
   "c": "Netice 电脑程序首页：最近考试、班级和快捷方式",
   "tr": "Netice bilgisayar programı ana sayfası: son sınavlar, sınıflar ve kısayollar"
@@ -4066,6 +4090,10 @@
  "ee0cc6dae23b745f": {
   "c": "185 项考试的知识讲解、总结和要点速记",
   "tr": "185 sınavın konu anlatımı, özet ve hap bilgisi"
+ },
+ "ee8812800b69be97": {
+  "c": "可以。程序支持 15 种语言，不需要土耳其特有的账户。详细指南为土耳其语和英语，简明指南有 15 种语言。短信连接尚未用真实账户测试，试用期间我们一起验证。",
+  "tr": "Evet. Program 15 dilde açılır; Türkiye'ye özel bir hesap gerektirmez. Ayrıntılı kılavuz Türkçe ve İngilizce, kısa kılavuz 15 dildedir. SMS bağlantıları henüz gerçek hesapla denenmedi, deneme sürecinde birlikte sınarız."
  },
  "ee8a087bab5a264d": {
   "c": "<span class=\"f-baslik\">学习</span><a href=\"rehber.html\">教师指南</a><a href=\"optik-form.html\">免费答题卡</a><a href=\"kilavuzlar.html\">使用指南</a><a href=\"akademi.html\">Netice 学院</a><a aria-current=\"page\" href=\"ekranlar.html\">界面</a><a href=\"ornek-raporlar.html\">示例文档</a><a href=\"ozellikler.html\">Netice 功能</a><a href=\"neden-netice.html\">为什么选择 Netice？</a>",

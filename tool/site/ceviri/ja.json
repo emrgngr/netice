@@ -83,6 +83,10 @@
   "c": "<strong>ライブラリ検索</strong><span>「留置期間」と入力すると、すべての公式文書から該当条文がすぐに一覧表示されます。</span>",
   "tr": "<strong>Kütüphanede arama</strong><span>\"Gözaltı süresi\" yazın; tüm resmî metinlerde ilgili maddeler anında listelenir.</span>"
  },
+ "04c478d6d2e2cbf5": {
+  "c": "学生の記録はパソコンに暗号化して保存されます。ライセンスの購入時と確認時に Microsoft Store に接続します。記録は送信されません。学生が機関のサイトで成績を見られるようにしたい場合は、専用に作られた暗号化パッケージを自分でサイトに置きます。",
+  "tr": "Öğrenci kayıtları bilgisayarda şifreli saklanır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez. Öğrenciler notlarını kurumun sitesinden görsün isterseniz, bunun için hazırlanan şifreli paketi siteye siz yüklersiniz."
+ },
  "04f489411bad73ff": {
   "c": "教員志望者向けの教育学、MEB 法令、25 の ÖABT 分野の専門知識と教科教育。",
   "tr": "Öğretmen adayları için eğitim bilimleri, MEB mevzuatı ve 25 ÖABT branşının alan bilgisi ile alan eğitimi."
@@ -106,6 +110,10 @@
  "05eaf0bbb1044d49": {
   "c": "インストール",
   "tr": "Kurulum"
+ },
+ "0615e96063d07c96": {
+  "c": "ライセンスの購入と確認のみ",
+  "tr": "Yalnız lisans alma ve denetimi için"
  },
  "0620bc0b38c27ffb": {
   "c": "A4 1 枚に 4 枚分の用紙。10〜20 問の小テストで紙を節約できます。",
@@ -734,6 +742,10 @@
  "27a63cddd1565592": {
   "c": "10のタブ：スタート、私の試験、組織、誤りと誤解、法令、講義、要点、問題バンク、用語集、キャリア。",
   "tr": "On sekme: Başla, Sınavım, Teşkilatlar, Hatalar ve yanlışlar, Mevzuat, Ders anlatımları, Hap bilgiler, Soru bankası, Sözlük ve Kariyer."
+ },
+ "27ad54852717fa30": {
+  "c": "貸出、返却、蔵書点検、レポートはインターネットなしで動きます。必要なのは ISBN による検索、オンラインプレビュー、メール、SMS だけで、使うかどうかは自由です。ライセンスの購入時と確認時に Microsoft Store に接続します。記録は送信されません。",
+  "tr": "Ödünç, iade, sayım ve raporlar internetsiz çalışır. Yalnız ISBN ile kitap bilgisi arama, çevrimiçi ön izleme, e-posta ve SMS internet ister; kullanıp kullanmamak size kalır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "2800f03ef4621b98": {
   "c": "本を読み取り、会員を選べば完了。延滞、予約、書架の不足が自動でリストになります。",
@@ -1971,6 +1983,10 @@
   "c": "学校、教室、研修センター、協会、財団向け：試験読み取りの Netice、図書館プログラムの Netice Kitabe、学生情報システムの Netice Künye。記録は機関の中に残ります。",
   "tr": "Okul, kurs, eğitim merkezi, dernek ve vakıflar için: sınav okuma Netice, kütüphane programı Netice Kitabe, öğrenci bilgi sistemi Netice Künye. Kayıtlarınız kurumunuzda kalır."
  },
+ "6faf9d24f7616950": {
+  "c": "ISBN 検索、オンラインプレビュー、メール、SMS、ライセンスのみ",
+  "tr": "Yalnız ISBN sorgusu, çevrimiçi ön izleme, e-posta, SMS ve lisans için"
+ },
  "6fc635205241b010": {
   "c": "試験とキャリア",
   "tr": "Sınav ve kariyer"
@@ -2614,6 +2630,10 @@
  "92504b988747a40e": {
   "c": "<b>r =（上位群の正答率）−（下位群の正答率）</b>。",
   "tr": "<b>r = (üst grupta doğru yapanların oranı) − (alt grupta doğru yapanların oranı)</b>."
+ },
+ "925d20ad1d9f1f0b": {
+  "c": "ISBN による書誌情報と表紙の検索、オンラインプレビュー、メール、SMS。使わなくてもかまいません。ライセンスの購入時と確認時に Microsoft Store に接続します。記録は送信されません。",
+  "tr": "ISBN ile kitap bilgisi ve kapak arama, çevrimiçi ön izleme, e-posta ve SMS. Kullanmak zorunda değilsiniz. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "926fa0bcab6d26d6": {
   "c": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/parents.png\" width=\"44\">保護者と同僚",
@@ -3511,6 +3531,10 @@
   "c": "<span class=\"f-baslik\">機関</span><a href=\"kurumlar.html\">機関向け</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">ガイドと質問</a><a href=\"fiyatlar.html#kurum\">Netice 機関パッケージ</a>",
   "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
  },
+ "ca8292e1f0965224": {
+  "c": "日常の作業にインターネットは不要です。記録は当社に届かず、当社が見ることもできません。",
+  "tr": "Günlük işler için internet gerekmez. Kayıtlarınız bize gelmez, biz de göremeyiz."
+ },
  "cac17ea3c2ccd8d7": {
   "c": "Neticeパソコン版のホーム画面：最近の試験、クラス、ショートカット",
   "tr": "Netice bilgisayar programı ana sayfası: son sınavlar, sınıflar ve kısayollar"
@@ -4118,6 +4142,10 @@
  "ee0cc6dae23b745f": {
   "c": "185試験の単元解説、まとめ、要点",
   "tr": "185 sınavın konu anlatımı, özet ve hap bilgisi"
+ },
+ "ee8812800b69be97": {
+  "c": "はい。プログラムは 15 言語に対応し、トルコ専用のアカウントは必要ありません。詳しいガイドはトルコ語と英語、簡易ガイドは 15 言語です。SMS 接続は実際のアカウントではまだ試していないため、試用期間中に一緒に確認します。",
+  "tr": "Evet. Program 15 dilde açılır; Türkiye'ye özel bir hesap gerektirmez. Ayrıntılı kılavuz Türkçe ve İngilizce, kısa kılavuz 15 dildedir. SMS bağlantıları henüz gerçek hesapla denenmedi, deneme sürecinde birlikte sınarız."
  },
  "ee8a087bab5a264d": {
   "c": "<span class=\"f-baslik\">学ぶ</span><a href=\"rehber.html\">教師向けガイド</a><a href=\"optik-form.html\">無料の解答用紙</a><a href=\"kilavuzlar.html\">使い方ガイド</a><a href=\"akademi.html\">Netice アカデミー</a><a aria-current=\"page\" href=\"ekranlar.html\">画面</a><a href=\"ornek-raporlar.html\">サンプル資料</a><a href=\"ozellikler.html\">Netice の機能</a><a href=\"neden-netice.html\">Netice を選ぶ理由</a>",

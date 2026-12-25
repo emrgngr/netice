@@ -83,6 +83,10 @@
   "c": "<strong>Library search</strong><span>Type \"detention period\" and the relevant articles in every official text are listed instantly.</span>",
   "tr": "<strong>Kütüphanede arama</strong><span>\"Gözaltı süresi\" yazın; tüm resmî metinlerde ilgili maddeler anında listelenir.</span>"
  },
+ "04c478d6d2e2cbf5": {
+  "c": "Student records are stored encrypted on the computer. Microsoft Store is contacted when a licence is bought or checked; your records are not sent. If you want students to see their grades on your institution's website, you upload the encrypted package prepared for this yourself.",
+  "tr": "Öğrenci kayıtları bilgisayarda şifreli saklanır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez. Öğrenciler notlarını kurumun sitesinden görsün isterseniz, bunun için hazırlanan şifreli paketi siteye siz yüklersiniz."
+ },
  "04f489411bad73ff": {
   "c": "Educational sciences, MEB legislation, and subject knowledge and subject teaching for 25 ÖABT branches, for teacher candidates.",
   "tr": "Öğretmen adayları için eğitim bilimleri, MEB mevzuatı ve 25 ÖABT branşının alan bilgisi ile alan eğitimi."
@@ -106,6 +110,10 @@
  "05eaf0bbb1044d49": {
   "c": "Installation",
   "tr": "Kurulum"
+ },
+ "0615e96063d07c96": {
+  "c": "Only for buying and checking the licence",
+  "tr": "Yalnız lisans alma ve denetimi için"
  },
  "0620bc0b38c27ffb": {
   "c": "Four sheets on one A4; saves paper for 10–20 question class quizzes.",
@@ -734,6 +742,10 @@
  "27a63cddd1565592": {
   "c": "Ten tabs: Start, My exam, Organizations, Mistakes and misconceptions, Legislation, Lessons, Key facts, Question bank, Glossary and Career.",
   "tr": "On sekme: Başla, Sınavım, Teşkilatlar, Hatalar ve yanlışlar, Mevzuat, Ders anlatımları, Hap bilgiler, Soru bankası, Sözlük ve Kariyer."
+ },
+ "27ad54852717fa30": {
+  "c": "Loans, returns, stocktaking and reports work without internet. Only looking up book details by ISBN, online preview, email and SMS need it, and whether to use them is up to you. Microsoft Store is contacted when a licence is bought or checked; your records are not sent.",
+  "tr": "Ödünç, iade, sayım ve raporlar internetsiz çalışır. Yalnız ISBN ile kitap bilgisi arama, çevrimiçi ön izleme, e-posta ve SMS internet ister; kullanıp kullanmamak size kalır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "2800f03ef4621b98": {
   "c": "Scan the book, pick the member, done. Overdue books, reservations and gaps on the shelf are listed automatically.",
@@ -1947,6 +1959,10 @@
   "c": "For schools, courses, training centers, associations and foundations: Netice for reading exams, Netice Kitabe for libraries, Netice Künye for student information. Your records stay in your institution.",
   "tr": "Okul, kurs, eğitim merkezi, dernek ve vakıflar için: sınav okuma Netice, kütüphane programı Netice Kitabe, öğrenci bilgi sistemi Netice Künye. Kayıtlarınız kurumunuzda kalır."
  },
+ "6faf9d24f7616950": {
+  "c": "Only for ISBN lookup, online preview, email, SMS and the licence",
+  "tr": "Yalnız ISBN sorgusu, çevrimiçi ön izleme, e-posta, SMS ve lisans için"
+ },
  "6fc635205241b010": {
   "c": "Exams and career",
   "tr": "Sınav ve kariyer"
@@ -2586,6 +2602,10 @@
  "92504b988747a40e": {
   "c": "<b>r = (proportion correct in the upper group) − (proportion correct in the lower group)</b>.",
   "tr": "<b>r = (üst grupta doğru yapanların oranı) − (alt grupta doğru yapanların oranı)</b>."
+ },
+ "925d20ad1d9f1f0b": {
+  "c": "Looking up book details and covers by ISBN, online preview, email and SMS. You don't have to use them. Microsoft Store is contacted when a licence is bought or checked; your records are not sent.",
+  "tr": "ISBN ile kitap bilgisi ve kapak arama, çevrimiçi ön izleme, e-posta ve SMS. Kullanmak zorunda değilsiniz. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
  },
  "92c491b59d05b302": {
   "c": "KPSS · YKS · LGS · ALES · DGS · YDS · ÖABT",
@@ -3471,6 +3491,10 @@
   "c": "<span class=\"f-baslik\">Institutions</span><a href=\"kurumlar.html\">For institutions</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Guides and questions</a><a href=\"fiyatlar.html#kurum\">Netice institution package</a>",
   "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>"
  },
+ "ca8292e1f0965224": {
+  "c": "Everyday work needs no internet. Your records don't come to us, and we can't see them.",
+  "tr": "Günlük işler için internet gerekmez. Kayıtlarınız bize gelmez, biz de göremeyiz."
+ },
  "cac17ea3c2ccd8d7": {
   "c": "Netice desktop program home screen: recent exams, classes and shortcuts",
   "tr": "Netice bilgisayar programı ana sayfası: son sınavlar, sınıflar ve kısayollar"
@@ -4070,6 +4094,10 @@
  "ee0cc6dae23b745f": {
   "c": "Topic lessons, summaries and key facts for 185 exams",
   "tr": "185 sınavın konu anlatımı, özet ve hap bilgisi"
+ },
+ "ee8812800b69be97": {
+  "c": "Yes. The program opens in 15 languages and needs no account specific to Turkey. The detailed guide is in Turkish and English, the short guide in 15 languages. SMS connections have not yet been tested with a real account; we will test them together during the trial.",
+  "tr": "Evet. Program 15 dilde açılır; Türkiye'ye özel bir hesap gerektirmez. Ayrıntılı kılavuz Türkçe ve İngilizce, kısa kılavuz 15 dildedir. SMS bağlantıları henüz gerçek hesapla denenmedi, deneme sürecinde birlikte sınarız."
  },
  "ee8a087bab5a264d": {
   "c": "<span class=\"f-baslik\">Learn</span><a href=\"rehber.html\">Teacher's guide</a><a href=\"optik-form.html\">Free answer sheet</a><a href=\"kilavuzlar.html\">User guides</a><a href=\"akademi.html\">Netice Academy</a><a aria-current=\"page\" href=\"ekranlar.html\">Screens</a><a href=\"ornek-raporlar.html\">Sample documents</a><a href=\"ozellikler.html\">Netice features</a><a href=\"neden-netice.html\">Why Netice?</a>",
