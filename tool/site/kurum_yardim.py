@@ -27,7 +27,7 @@ METIN = Path(__file__).resolve().parent / 'kurum_yardim'
 DILLER = ['tr', 'en', 'fr', 'ar', 'az', 'ru', 'es', 'de', 'id', 'pt', 'zh', 'hi', 'ur', 'fa', 'uz']
 PROGRAM = [('kitabe', 'Netice Kitabe'), ('kunye', 'Netice Künye'), ('mihman', 'Netice Mihman'), ('nizam', 'Netice Nizam')]
 YAKINDA = {'mihman', 'nizam'}  # henüz sunulmayan programlar
-SURUM = {'kitabe': '2.9', 'kunye': '3.8', 'mihman': '1.4', 'nizam': '1.2'}
+SURUM = {'kitabe': '2.9', 'kunye': '3.8', 'mihman': '1.4', 'nizam': '1.3'}
 SAGDAN = {'ar', 'ur', 'fa'}
 BASLIK = 'Netice kurum programları · Kılavuzlar, videolar ve sorular'
 ACIKLAMA = ('Netice kurum programlarının kullanma kılavuzları (PDF), videoları ve sıkça sorulan sorular: internetsiz '
@@ -72,7 +72,7 @@ def kilavuz(program, ad, dil, m, adlar):
         dugmeler.insert(1 if dil in var else 0, dugme(kisa_pdf(program, dil), m['kisa'], dil, dil not in var))
     metin_not = m['kisanotu'] if kisa else '' if dil in var else m['dilnotu']
     eksik = f'<p class="ku-not">{e(metin_not)}</p>' if metin_not else ''
-    durum = f'<p class="ku-et yd-yakinda">{e(m["yakinda"])}</p>' if program in YAKINDA else ''
+    durum = f'<p class="ku-et ku-et-u yd-yakinda">{e(m["yakinda"])}</p>' if program in YAKINDA else ''
     return (f'<div class="kilavuz-kart"><a class="kapak" href="{yol}" target="_blank" rel="noopener">'
             f'<img src="img/kurum/kilavuz_{program}_{ilk}.jpg" alt="{ad}: {e(m["kilavuz"])}" width="513" height="725" loading="lazy"></a>'
             f'<div class="stack">{durum}<h2>{ad}: {e(m["kilavuz"])}</h2><p class="lead">{e(m[program])}</p>'
