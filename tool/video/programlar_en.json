@@ -1,0 +1,684 @@
+{
+ "sahneler": [
+  {
+   "id": "kitabe_t1",
+   "baslik": "The whole library on one screen",
+   "metin": "Run your library from one screen. Books, members, loans and overdue items are right in front of you.",
+   "parcalar": [
+    "Run your library from one screen. Books, members, loans and overdue items are right in front of you."
+   ]
+  },
+  {
+   "id": "kitabe_t2",
+   "baslik": "Scan the book, pick the member",
+   "metin": "Pick the member, scan the book, and the loan is done. No barcode scanner? Your phone camera is enough.",
+   "parcalar": [
+    "Pick the member, scan the book, and the loan is done. No barcode scanner? Your phone camera is enough."
+   ]
+  },
+  {
+   "id": "kitabe_t3",
+   "baslik": "Bring your list from Excel",
+   "metin": "Import your books and members from Excel instead of typing them again.",
+   "parcalar": [
+    "Import your books and members from Excel instead of typing them again."
+   ]
+  },
+  {
+   "id": "kitabe_t4",
+   "baslik": "No overdue book slips by",
+   "metin": "Who has which book, and how many days late it is, all in one list.",
+   "parcalar": [
+    "Who has which book, and how many days late it is, all in one list."
+   ]
+  },
+  {
+   "id": "kitabe_t5",
+   "baslik": "Your records stay with you",
+   "metin": "Daily work needs no internet. Your records stay on your own computer.",
+   "parcalar": [
+    "Daily work needs no internet. Your records stay on your own computer."
+   ]
+  },
+  {
+   "id": "kitabe_t6",
+   "baslik": "Netice Kitabe",
+   "metin": "Your own name, your own logo, and fifteen languages. Netice Kitabe.",
+   "parcalar": [
+    "Your own name, your own logo, and fifteen languages. Netice Kitabe."
+   ]
+  },
+  {
+   "id": "kitabe_e1",
+   "baslik": "Getting to know the screen",
+   "metin": "In this video you will learn Netice Kitabe from start to finish. The first page shows how many books and members you have, what is on loan and what is overdue. The menu on the left opens each section. The box at the top searches for books from any page.",
+   "parcalar": [
+    "In this video you will learn Netice Kitabe from start to finish. The first page shows how many books and members you have, what is on loan and what is overdue.",
+    "The menu on the left opens each section.",
+    "The box at the top searches for books from any page."
+   ]
+  },
+  {
+   "id": "kitabe_e2",
+   "baslik": "Set up your institution",
+   "metin": "Start with the settings. Enter the name, logo and colour of your institution. They appear on screens and on the documents you print. On the loan rules page, set how many books, how many days and how many renewals each type of member gets. Due dates are worked out from these rules.",
+   "parcalar": [
+    "Start with the settings. Enter the name, logo and colour of your institution. They appear on screens and on the documents you print.",
+    "On the loan rules page, set how many books, how many days and how many renewals each type of member gets. Due dates are worked out from these rules."
+   ]
+  },
+  {
+   "id": "kitabe_e3",
+   "baslik": "Import books from Excel",
+   "metin": "If you already have a list, press “Import from Excel” on the books page. Choose your file, check the result and confirm. Nothing is saved until you confirm.",
+   "parcalar": [
+    "If you already have a list, press “Import from Excel” on the books page.",
+    "Choose your file, check the result and confirm. Nothing is saved until you confirm."
+   ]
+  },
+  {
+   "id": "kitabe_e4",
+   "baslik": "Add a single book",
+   "metin": "For a single book, press “New book”. Scan the barcode on the back or type the ISBN. With an internet connection the details fill in by themselves. Without one, type the title and save.",
+   "parcalar": [
+    "For a single book, press “New book”.",
+    "Scan the barcode on the back or type the ISBN. With an internet connection the details fill in by themselves. Without one, type the title and save."
+   ]
+  },
+  {
+   "id": "kitabe_e5",
+   "baslik": "Print the labels",
+   "metin": "On the “Barcode labels” page, choose the books and your label sheet. Print the labels and stick them on the books. From then on, every book is found with a scan.",
+   "parcalar": [
+    "On the “Barcode labels” page, choose the books and your label sheet. Print the labels and stick them on the books. From then on, every book is found with a scan."
+   ]
+  },
+  {
+   "id": "kitabe_e6",
+   "baslik": "Add members",
+   "metin": "Members can be imported from Excel too, or added one by one. Tick people in the list to work on them together: print member cards, change their class or mark them as graduates.",
+   "parcalar": [
+    "Members can be imported from Excel too, or added one by one.",
+    "Tick people in the list to work on them together: print member cards, change their class or mark them as graduates."
+   ]
+  },
+  {
+   "id": "kitabe_e7",
+   "baslik": "Lend a book",
+   "metin": "To lend a book, scan the member’s card or type their name. You see what they already have and how many more they can take. Then scan the book. The program fills in the due date.",
+   "parcalar": [
+    "To lend a book, scan the member’s card or type their name.",
+    "You see what they already have and how many more they can take. Then scan the book. The program fills in the due date."
+   ]
+  },
+  {
+   "id": "kitabe_e8",
+   "baslik": "Take a book back",
+   "metin": "To take a book back, just scan the book. There is no need to pick the member. If someone is waiting for it, the program shows their name.",
+   "parcalar": [
+    "To take a book back, just scan the book. There is no need to pick the member. If someone is waiting for it, the program shows their name."
+   ]
+  },
+  {
+   "id": "kitabe_e9",
+   "baslik": "Use your phone as a scanner",
+   "metin": "No barcode scanner? Press “Scan with phone”. Open the square code with your phone and its camera becomes the scanner. The phone and the computer must be on the same network.",
+   "parcalar": [
+    "No barcode scanner? Press “Scan with phone”.",
+    "Open the square code with your phone and its camera becomes the scanner. The phone and the computer must be on the same network."
+   ]
+  },
+  {
+   "id": "kitabe_e10",
+   "baslik": "Follow overdue books",
+   "metin": "The loans page shows who has each book. The overdue tab tells you how many days late it is. From here you can take a book back, renew it or prepare a reminder letter.",
+   "parcalar": [
+    "The loans page shows who has each book.",
+    "The overdue tab tells you how many days late it is. From here you can take a book back, renew it or prepare a reminder letter."
+   ]
+  },
+  {
+   "id": "kitabe_e11",
+   "baslik": "Take stock",
+   "metin": "To take stock, press “New stocktake” and scan the books on the shelf one after another. The program sorts out missing, extra and misplaced books. Lending goes on while you count.",
+   "parcalar": [
+    "To take stock, press “New stocktake” and scan the books on the shelf one after another. The program sorts out missing, extra and misplaced books. Lending goes on while you count."
+   ]
+  },
+  {
+   "id": "kitabe_e12",
+   "baslik": "Reports and statistics",
+   "metin": "The ready-made lists on the reports page can be printed or saved to Excel. On the statistics page you choose what to count. You can see, for example, which class reads what.",
+   "parcalar": [
+    "The ready-made lists on the reports page can be printed or saved to Excel.",
+    "On the statistics page you choose what to count. You can see, for example, which class reads what."
+   ]
+  },
+  {
+   "id": "kitabe_e13",
+   "baslik": "Keep your backup safe",
+   "metin": "On the backup page, choose a second backup folder, such as a USB stick. If the computer breaks down, you restore your records from there.",
+   "parcalar": [
+    "On the backup page, choose a second backup folder, such as a USB stick. If the computer breaks down, you restore your records from there."
+   ]
+  },
+  {
+   "id": "kitabe_e14",
+   "baslik": "Help is always at hand",
+   "metin": "Daily work needs no internet, and your records stay on your own computer. If you get stuck, press the question mark at the top and the help for that page opens.",
+   "parcalar": [
+    "Daily work needs no internet, and your records stay on your own computer. If you get stuck, press the question mark at the top and the help for that page opens."
+   ]
+  },
+  {
+   "id": "kunye_t1",
+   "baslik": "A student’s whole history",
+   "metin": "Everything about a student, from enrolment to graduation, in one file.",
+   "parcalar": [
+    "Everything about a student, from enrolment to graduation, in one file."
+   ]
+  },
+  {
+   "id": "kunye_t2",
+   "baslik": "Marks, attendance and leave",
+   "metin": "Enter marks and attendance, and let the program work out averages and absences.",
+   "parcalar": [
+    "Enter marks and attendance, and let the program work out averages and absences."
+   ]
+  },
+  {
+   "id": "kunye_t3",
+   "baslik": "Timetables and duties",
+   "metin": "Prepare weekly timetables and duty rosters without clashes.",
+   "parcalar": [
+    "Prepare weekly timetables and duty rosters without clashes."
+   ]
+  },
+  {
+   "id": "kunye_t4",
+   "baslik": "ID cards and documents",
+   "metin": "Print ID cards, documents and reports under your own institution’s name.",
+   "parcalar": [
+    "Print ID cards, documents and reports under your own institution’s name."
+   ]
+  },
+  {
+   "id": "kunye_t5",
+   "baslik": "Your records stay with you",
+   "metin": "Daily work needs no internet. Personal details are kept encrypted on your own computer.",
+   "parcalar": [
+    "Daily work needs no internet. Personal details are kept encrypted on your own computer."
+   ]
+  },
+  {
+   "id": "kunye_t6",
+   "baslik": "Netice Künye",
+   "metin": "Your own name, your own logo, and fifteen languages. Netice Künye.",
+   "parcalar": [
+    "Your own name, your own logo, and fifteen languages. Netice Künye."
+   ]
+  },
+  {
+   "id": "kunye_e1",
+   "baslik": "Getting to know the screen",
+   "metin": "In this video you will learn Netice Künye from start to finish. The first page shows student numbers, who is on leave today and what is coming up. The menu on the left opens each section. Type a name or student number in the box at the top to reach a file at once.",
+   "parcalar": [
+    "In this video you will learn Netice Künye from start to finish. The first page shows student numbers, who is on leave today and what is coming up.",
+    "The menu on the left opens each section.",
+    "Type a name or student number in the box at the top to reach a file at once."
+   ]
+  },
+  {
+   "id": "kunye_e2",
+   "baslik": "Fit it to your institution",
+   "metin": "Open the settings first. Enter your institution’s name, logo and type. The type decides which sections are switched on. On the marking page, pick one of the ready-made systems and compare it with your own rules.",
+   "parcalar": [
+    "Open the settings first. Enter your institution’s name, logo and type. The type decides which sections are switched on.",
+    "On the marking page, pick one of the ready-made systems and compare it with your own rules."
+   ]
+  },
+  {
+   "id": "kunye_e3",
+   "baslik": "Import your list from Excel",
+   "metin": "There is no need to type students in again. Press “Import from Excel”. Choose your file. Before saving anything, the program shows how many records will be added and which rows have errors. If it looks right, save.",
+   "parcalar": [
+    "There is no need to type students in again. Press “Import from Excel”.",
+    "Choose your file. Before saving anything, the program shows how many records will be added and which rows have errors. If it looks right, save."
+   ]
+  },
+  {
+   "id": "kunye_e4",
+   "baslik": "The student file",
+   "metin": "Every student has a single file. Marks, leave, awards, documents and meetings are all kept here. Pick a section from the list on the left. The program works out details such as age, average and time in training.",
+   "parcalar": [
+    "Every student has a single file. Marks, leave, awards, documents and meetings are all kept here.",
+    "Pick a section from the list on the left. The program works out details such as age, average and time in training."
+   ]
+  },
+  {
+   "id": "kunye_e5",
+   "baslik": "Work on many students at once",
+   "metin": "Tick students in the list and the group buttons appear. You can add a record for all of them, change their class, or print documents and lists.",
+   "parcalar": [
+    "Tick students in the list and the group buttons appear. You can add a record for all of them, change their class, or print documents and lists."
+   ]
+  },
+  {
+   "id": "kunye_e6",
+   "baslik": "Detailed search",
+   "metin": "In detailed search you can combine several conditions. Find, for example, students who share a language and a sport. Save the searches you use often.",
+   "parcalar": [
+    "In detailed search you can combine several conditions. Find, for example, students who share a language and a sport. Save the searches you use often."
+   ]
+  },
+  {
+   "id": "kunye_e7",
+   "baslik": "Take attendance",
+   "metin": "For attendance, choose the class and mark only those who are absent. Students with leave or a medical note already show up by themselves.",
+   "parcalar": [
+    "For attendance, choose the class and mark only those who are absent. Students with leave or a medical note already show up by themselves."
+   ]
+  },
+  {
+   "id": "kunye_e8",
+   "baslik": "Enter marks",
+   "metin": "On the marks page, choose the course, class and term, then type the marks. The Enter key moves to the next row. When you save, final marks and averages are worked out for you. Type zero for anyone who missed the exam. A blank mark counts as not entered yet.",
+   "parcalar": [
+    "On the marks page, choose the course, class and term, then type the marks. The Enter key moves to the next row.",
+    "When you save, final marks and averages are worked out for you. Type zero for anyone who missed the exam. A blank mark counts as not entered yet."
+   ]
+  },
+  {
+   "id": "kunye_e9",
+   "baslik": "Build the timetable",
+   "metin": "In the training plan, enter the courses, instructors and rooms. The program prepares a weekly timetable without clashes. You can drag a lesson to another hour. When the timetable is ready, publish it.",
+   "parcalar": [
+    "In the training plan, enter the courses, instructors and rooms. The program prepares a weekly timetable without clashes.",
+    "You can drag a lesson to another hour. When the timetable is ready, publish it."
+   ]
+  },
+  {
+   "id": "kunye_e10",
+   "baslik": "Duties and dormitory",
+   "metin": "Duty rosters are shared out evenly, and nobody on leave is given a duty. The dormitory page shows full and empty beds. Press an empty bed and choose the student.",
+   "parcalar": [
+    "Duty rosters are shared out evenly, and nobody on leave is given a duty.",
+    "The dormitory page shows full and empty beds. Press an empty bed and choose the student."
+   ]
+  },
+  {
+   "id": "kunye_e11",
+   "baslik": "Early warning",
+   "metin": "Early warning lists students with rising absences or several failed courses, and says why. You set the limits. The list only points things out. The decision is yours.",
+   "parcalar": [
+    "Early warning lists students with rising absences or several failed courses, and says why. You set the limits. The list only points things out. The decision is yours."
+   ]
+  },
+  {
+   "id": "kunye_e12",
+   "baslik": "ID cards",
+   "metin": "On the ID cards page, pick a design and choose the students. The program fills the cards with the details and photos on file. Check the preview and print.",
+   "parcalar": [
+    "On the ID cards page, pick a design and choose the students. The program fills the cards with the details and photos on file. Check the preview and print."
+   ]
+  },
+  {
+   "id": "kunye_e13",
+   "baslik": "Reports",
+   "metin": "The reports page has ready-made lists such as mark sheets, absence totals and success rankings. All of them can be saved as Excel, Word or PDF.",
+   "parcalar": [
+    "The reports page has ready-made lists such as mark sheets, absence totals and success rankings. All of them can be saved as Excel, Word or PDF."
+   ]
+  },
+  {
+   "id": "kunye_e14",
+   "baslik": "Users and backup",
+   "metin": "Open a separate account for each member of staff and give access only to the sections they need. On the backup page, choose a second folder, and keep the recovery code locked away, apart from the backups.",
+   "parcalar": [
+    "Open a separate account for each member of staff and give access only to the sections they need.",
+    "On the backup page, choose a second folder, and keep the recovery code locked away, apart from the backups."
+   ]
+  },
+  {
+   "id": "kunye_e15",
+   "baslik": "Help is always at hand",
+   "metin": "Daily work needs no internet, and your records stay on your own computer. If you get stuck, press the F1 key and the guide for that page opens.",
+   "parcalar": [
+    "Daily work needs no internet, and your records stay on your own computer. If you get stuck, press the F1 key and the guide for that page opens."
+   ]
+  },
+  {
+   "id": "mihman_t1",
+   "baslik": "Order at the gate",
+   "metin": "Who came to your institution, who did they visit, and are they still inside? Netice Mihman shows it on one screen.",
+   "parcalar": [
+    "Who came to your institution, who did they visit, and are they still inside? Netice Mihman shows it on one screen."
+   ]
+  },
+  {
+   "id": "mihman_t2",
+   "baslik": "Sign in within a minute",
+   "metin": "Sign the visitor in and hand over a numbered card. Details of returning visitors are already there.",
+   "parcalar": [
+    "Sign the visitor in and hand over a numbered card. Details of returning visitors are already there."
+   ]
+  },
+  {
+   "id": "mihman_t3",
+   "baslik": "Appointments, passes and parcels",
+   "metin": "Appointments, regular contractors and parcels left at the gate, all in one place.",
+   "parcalar": [
+    "Appointments, regular contractors and parcels left at the gate, all in one place."
+   ]
+  },
+  {
+   "id": "mihman_t4",
+   "baslik": "Who is missing in an evacuation?",
+   "metin": "In an evacuation, the list of visitors inside opens at every gate.",
+   "parcalar": [
+    "In an evacuation, the list of visitors inside opens at every gate."
+   ]
+  },
+  {
+   "id": "mihman_t5",
+   "baslik": "Your records stay with you",
+   "metin": "No internet needed. Visitor details are kept encrypted on your own computer.",
+   "parcalar": [
+    "No internet needed. Visitor details are kept encrypted on your own computer."
+   ]
+  },
+  {
+   "id": "mihman_t6",
+   "baslik": "Netice Mihman",
+   "metin": "Your own name, your own logo, and fifteen languages. Netice Mihman.",
+   "parcalar": [
+    "Your own name, your own logo, and fifteen languages. Netice Mihman."
+   ]
+  },
+  {
+   "id": "mihman_e1",
+   "baslik": "Getting to know the screen",
+   "metin": "In this video you will learn Netice Mihman from start to finish. The first page shows how many people are inside and who has overstayed. Things that need attention are listed on the page, and the button next to each one opens its record. The box at the top searches by name, card number or number plate.",
+   "parcalar": [
+    "In this video you will learn Netice Mihman from start to finish. The first page shows how many people are inside and who has overstayed.",
+    "Things that need attention are listed on the page, and the button next to each one opens its record.",
+    "The box at the top searches by name, card number or number plate."
+   ]
+  },
+  {
+   "id": "mihman_e2",
+   "baslik": "Fit it to your institution",
+   "metin": "In the settings, choose your type of institution. Visitor types and time limits come ready for schools, hospitals, factories or housing estates. On the people and units page, add the people visitors come to see. You can also load an Excel list.",
+   "parcalar": [
+    "In the settings, choose your type of institution. Visitor types and time limits come ready for schools, hospitals, factories or housing estates.",
+    "On the people and units page, add the people visitors come to see. You can also load an Excel list."
+   ]
+  },
+  {
+   "id": "mihman_e3",
+   "baslik": "Prepare the cards",
+   "metin": "The cards, lockers and vehicles page shows who holds each card, locker and parking space. Print numbered visitor cards with the “Print the cards” button. They carry no names, so they are used again and again.",
+   "parcalar": [
+    "The cards, lockers and vehicles page shows who holds each card, locker and parking space.",
+    "Print numbered visitor cards with the “Print the cards” button. They carry no names, so they are used again and again."
+   ]
+  },
+  {
+   "id": "mihman_e4",
+   "baslik": "Sign a visitor in",
+   "metin": "For a new visitor, choose the type first. Type the name. If they have been here before, the details fill in. Look at their ID and give it back. Choose who they are visiting and get that person’s approval. When you save, the program gives you a card number. Hand that card to the visitor.",
+   "parcalar": [
+    "For a new visitor, choose the type first.",
+    "Type the name. If they have been here before, the details fill in. Look at their ID and give it back.",
+    "Choose who they are visiting and get that person’s approval.",
+    "When you save, the program gives you a card number. Hand that card to the visitor."
+   ]
+  },
+  {
+   "id": "mihman_e5",
+   "baslik": "Sign a visitor out",
+   "metin": "When a visitor leaves, scan the card or type its number. If they left something with you, the program tells you which locker to open. On the inside page, whoever is due out next is at the top.",
+   "parcalar": [
+    "When a visitor leaves, scan the card or type its number. If they left something with you, the program tells you which locker to open.",
+    "On the inside page, whoever is due out next is at the top."
+   ]
+  },
+  {
+   "id": "mihman_e6",
+   "baslik": "Appointments and groups",
+   "metin": "Units add appointments in advance and an authorised person approves them. When the visitor arrives, press “Arrived” and the form opens already filled in. For an open day or a trip, add a group list and tap the name of each person who arrives.",
+   "parcalar": [
+    "Units add appointments in advance and an authorised person approves them. When the visitor arrives, press “Arrived” and the form opens already filled in.",
+    "For an open day or a trip, add a group list and tap the name of each person who arrives."
+   ]
+  },
+  {
+   "id": "mihman_e7",
+   "baslik": "Passes for regular visitors",
+   "metin": "Open a time-limited pass for people who come often, such as contractors, drivers and canteen staff. They scan their card each time and no form is needed. If the pass or a required document has expired, the card is refused.",
+   "parcalar": [
+    "Open a time-limited pass for people who come often, such as contractors, drivers and canteen staff. They scan their card each time and no form is needed. If the pass or a required document has expired, the card is refused."
+   ]
+  },
+  {
+   "id": "mihman_e8",
+   "baslik": "Parcels and papers",
+   "metin": "Record a parcel left at the gate and the unit is notified. When you hand it over, enter the name of the person who takes it.",
+   "parcalar": [
+    "Record a parcel left at the gate and the unit is notified. When you hand it over, enter the name of the person who takes it."
+   ]
+  },
+  {
+   "id": "mihman_e9",
+   "baslik": "Hand over the shift",
+   "metin": "At shift handover, check the equipment one item at a time and write down anything the next guard should know. Press “Hand over the shift” and the guard taking over enters their own password. The handover report is ready.",
+   "parcalar": [
+    "At shift handover, check the equipment one item at a time and write down anything the next guard should know.",
+    "Press “Hand over the shift” and the guard taking over enters their own password. The handover report is ready."
+   ]
+  },
+  {
+   "id": "mihman_e10",
+   "baslik": "Incidents and restrictions",
+   "metin": "Record incidents, each with its own number. A saved incident cannot be changed, only added to. If a restricted person or vehicle arrives, the program warns the guard. Only authorised users see the reason.",
+   "parcalar": [
+    "Record incidents, each with its own number. A saved incident cannot be changed, only added to.",
+    "If a restricted person or vehicle arrives, the program warns the guard. Only authorised users see the reason."
+   ]
+  },
+  {
+   "id": "mihman_e11",
+   "baslik": "Evacuation list",
+   "metin": "When you start an evacuation, the list opens at every gate. Mark the visitors you see at the assembly point. On busy days, keep a paper copy of the list as well.",
+   "parcalar": [
+    "When you start an evacuation, the list opens at every gate. Mark the visitors you see at the assembly point. On busy days, keep a paper copy of the list as well."
+   ]
+  },
+  {
+   "id": "mihman_e12",
+   "baslik": "Reports",
+   "metin": "The reports page shows busy days and hours and the average length of a visit. You can print the visitor book or save it to Excel.",
+   "parcalar": [
+    "The reports page shows busy days and hours and the average length of a visit. You can print the visitor book or save it to Excel."
+   ]
+  },
+  {
+   "id": "mihman_e13",
+   "baslik": "Users and backup",
+   "metin": "Open a separate account for each member of staff. There are ready-made permissions for guards, supervisors and units. On the backup page, enter a second folder, and keep the recovery code locked away.",
+   "parcalar": [
+    "Open a separate account for each member of staff. There are ready-made permissions for guards, supervisors and units.",
+    "On the backup page, enter a second folder, and keep the recovery code locked away."
+   ]
+  },
+  {
+   "id": "mihman_e14",
+   "baslik": "Help is always at hand",
+   "metin": "The program works without the internet, and your records stay on your own computer. If you get stuck, press the F1 key and the guide for that page opens.",
+   "parcalar": [
+    "The program works without the internet, and your records stay on your own computer. If you get stuck, press the F1 key and the guide for that page opens."
+   ]
+  },
+  {
+   "id": "nizam_t1",
+   "baslik": "Fair duties, ready rosters",
+   "metin": "Writing duty rosters should not take hours. Netice Nizam prepares the whole roster for you.",
+   "parcalar": [
+    "Writing duty rosters should not take hours. Netice Nizam prepares the whole roster for you."
+   ]
+  },
+  {
+   "id": "nizam_t2",
+   "baslik": "Leave is taken into account",
+   "metin": "It respects leave, requests and your rules, and never puts someone on leave on duty.",
+   "parcalar": [
+    "It respects leave, requests and your rules, and never puts someone on leave on duty."
+   ]
+  },
+  {
+   "id": "nizam_t3",
+   "baslik": "The load is shared evenly",
+   "metin": "It balances weekend, holiday and night duties between people.",
+   "parcalar": [
+    "It balances weekend, holiday and night duties between people."
+   ]
+  },
+  {
+   "id": "nizam_t4",
+   "baslik": "Changes are easy",
+   "metin": "Drag one name onto another and the two duties change places.",
+   "parcalar": [
+    "Drag one name onto another and the two duties change places."
+   ]
+  },
+  {
+   "id": "nizam_t5",
+   "baslik": "Your records stay with you",
+   "metin": "No internet needed. Staff details are kept encrypted on your own computer.",
+   "parcalar": [
+    "No internet needed. Staff details are kept encrypted on your own computer."
+   ]
+  },
+  {
+   "id": "nizam_t6",
+   "baslik": "Netice Nizam",
+   "metin": "Your own name, your own logo, and fifteen languages. Netice Nizam.",
+   "parcalar": [
+    "Your own name, your own logo, and fifteen languages. Netice Nizam."
+   ]
+  },
+  {
+   "id": "nizam_e1",
+   "baslik": "Getting to know the screen",
+   "metin": "In this video you will learn Netice Nizam from start to finish. The first page shows who is on duty right now and what is waiting for you. The menu on the left takes you to the roster, the staff list and the settings.",
+   "parcalar": [
+    "In this video you will learn Netice Nizam from start to finish. The first page shows who is on duty right now and what is waiting for you.",
+    "The menu on the left takes you to the roster, the staff list and the settings."
+   ]
+  },
+  {
+   "id": "nizam_e2",
+   "baslik": "Choose your duty pattern",
+   "metin": "On the duty pattern page, pick the ready-made pattern closest to yours. Duty officers, twenty-four hour duties, three shifts and school duty are all included. Under duty types, change the hours and the number of people to suit you.",
+   "parcalar": [
+    "On the duty pattern page, pick the ready-made pattern closest to yours. Duty officers, twenty-four hour duties, three shifts and school duty are all included.",
+    "Under duty types, change the hours and the number of people to suit you."
+   ]
+  },
+  {
+   "id": "nizam_e3",
+   "baslik": "Set the rules",
+   "metin": "On the rules tab, enter the shortest gap between two duties and any other limits. The program never breaks a firm rule, and follows preferences wherever it can. Enter rest periods according to your own regulations.",
+   "parcalar": [
+    "On the rules tab, enter the shortest gap between two duties and any other limits. The program never breaks a firm rule, and follows preferences wherever it can. Enter rest periods according to your own regulations."
+   ]
+  },
+  {
+   "id": "nizam_e4",
+   "baslik": "Add your staff",
+   "metin": "On the staff page, add people one by one with “New person”, or import your list from Excel. A person’s group decides which duties they can be given. This is also where you choose people who should not be on duty on the same day.",
+   "parcalar": [
+    "On the staff page, add people one by one with “New person”, or import your list from Excel.",
+    "A person’s group decides which duties they can be given. This is also where you choose people who should not be on duty on the same day."
+   ]
+  },
+  {
+   "id": "nizam_e5",
+   "baslik": "Enter leave and requests",
+   "metin": "Enter leave and days when someone cannot be on duty here. It can be certain dates, every Wednesday, or the same day each year. If it is firm, no duty is given on that day. Otherwise it counts as a request.",
+   "parcalar": [
+    "Enter leave and days when someone cannot be on duty here. It can be certain dates, every Wednesday, or the same day each year.",
+    "If it is firm, no duty is given on that day. Otherwise it counts as a request."
+   ]
+  },
+  {
+   "id": "nizam_e6",
+   "baslik": "Let the program write the roster",
+   "metin": "On the roster page, press “New roster” and choose the dates. Then press “Write the duties”. The program looks for the fairest roster that fits your rules.",
+   "parcalar": [
+    "On the roster page, press “New roster” and choose the dates.",
+    "Then press “Write the duties”. The program looks for the fairest roster that fits your rules."
+   ]
+  },
+  {
+   "id": "nizam_e7",
+   "baslik": "Read the warnings",
+   "metin": "The warnings show any gaps and explain why they are there. The balance table shows who has done more or less than their share. In the next roster, those below their share come first.",
+   "parcalar": [
+    "The warnings show any gaps and explain why they are there.",
+    "The balance table shows who has done more or less than their share. In the next roster, those below their share come first."
+   ]
+  },
+  {
+   "id": "nizam_e8",
+   "baslik": "Change it by hand",
+   "metin": "Press a name to see who else could take that duty, starting with the best match. Drag one name onto another and the two duties change places. A duty you pin stays put, even if the roster is written again.",
+   "parcalar": [
+    "Press a name to see who else could take that duty, starting with the best match.",
+    "Drag one name onto another and the two duties change places. A duty you pin stays put, even if the roster is written again."
+   ]
+  },
+  {
+   "id": "nizam_e9",
+   "baslik": "Publish and print",
+   "metin": "When the roster is ready, press “Publish”. After that, every change needs a reason and the people concerned are told. Use “Get document” to print the list with its signature lines, or save it to Excel.",
+   "parcalar": [
+    "When the roster is ready, press “Publish”. After that, every change needs a reason and the people concerned are told.",
+    "Use “Get document” to print the list with its signature lines, or save it to Excel."
+   ]
+  },
+  {
+   "id": "nizam_e10",
+   "baslik": "My duties and swaps",
+   "metin": "If you open accounts for staff, everyone sees their own duties, reports leave and asks for swaps. The other person agrees first, then someone in charge approves. Once approved, the roster changes by itself.",
+   "parcalar": [
+    "If you open accounts for staff, everyone sees their own duties, reports leave and asks for swaps.",
+    "The other person agrees first, then someone in charge approves. Once approved, the roster changes by itself."
+   ]
+  },
+  {
+   "id": "nizam_e11",
+   "baslik": "Statistics",
+   "metin": "The statistics page shows everyone’s total, holiday and night duties. When someone asks who has done how many, the answer is here.",
+   "parcalar": [
+    "The statistics page shows everyone’s total, holiday and night duties. When someone asks who has done how many, the answer is here."
+   ]
+  },
+  {
+   "id": "nizam_e12",
+   "baslik": "Keep your backup safe",
+   "metin": "The program makes backups regularly. Enter a USB stick or a network folder as the second place, and keep the recovery code locked away.",
+   "parcalar": [
+    "The program makes backups regularly. Enter a USB stick or a network folder as the second place, and keep the recovery code locked away."
+   ]
+  },
+  {
+   "id": "nizam_e13",
+   "baslik": "Help is always at hand",
+   "metin": "The program works without the internet, and your records stay on your own computer. If you get stuck, press the F1 key and the guide for that page opens.",
+   "parcalar": [
+    "The program works without the internet, and your records stay on your own computer. If you get stuck, press the F1 key and the guide for that page opens."
+   ]
+  }
+ ]
+}

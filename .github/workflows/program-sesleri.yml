@@ -1,0 +1,53 @@
+name: Kurum programı video sesleri
+
+# Netice Kitabe, Künye, Mihman ve Nizam videolarının seslendirmesi (ElevenLabs, seslendir.py --programlar).
+# Kullanıcı kararı (2026-12-25): yalnız Türkçe ve İngilizce. Hesap ücretsiz plandaysa ya da kalan kredi
+# iki dile birden yetmiyorsa hiç ses üretilmez. Sesler "program-sesleri" sürümünde saklanır; metni
+# değişmeyen sahne yeniden ücretlenmez.
+on:
+  push:
+    branches: ['claude/program-sesleri']
+    paths: ['tool/video/programlar_*.json', '.github/workflows/program-sesleri.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: program-sesleri
+  cancel-in-progress: false
+
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Plan ve kalan kredi
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          sys.path.insert(0, 'tool/video')
+          import seslendir as s
+          h = json.loads(s.api('/user/subscription'))
+          kalan = int(h['character_limit']) - int(h['character_count'])
+          gerek = sum(len(x['metin']) for d in ('tr', 'en')
+                      for x in json.load(open(f'tool/video/programlar_{d}.json', encoding='utf-8'))['sahneler'])
+          onbellek = s.release_assets('program-sesleri') or set()
+          print('plan:', h.get('tier'), '| durum:', h.get('status'), '| kalan kredi:', kalan, '| gereken (en çok):', gerek)
+          if h.get('tier') == 'free':
+              sys.exit('Hesap ücretsiz planda; ses üretilmedi.')
+          if kalan < gerek and not onbellek:
+              sys.exit('Kredi iki dile yetmiyor; ses üretilmedi.')
+          PY
+      - name: Seslendirme (tr, en)
+        run: |
+          python3 tool/video/seslendir.py tr --programlar
+          python3 tool/video/seslendir.py en --programlar
+      - uses: actions/upload-artifact@v4
+        with:
+          name: program-sesleri
+          path: build/video/audio/*/ses_*.mp3

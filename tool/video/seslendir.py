@@ -130,6 +130,12 @@ def main(lang):
         produce(lang, [(f'akademi_{s["id"]}', s['metin'], f'build/video/audio/{lang}/akademi_{s["id"]}.mp3') for s in scenes],
                 release=f'akademi-sesleri-{lang}', check_credit=True)
         return
+    if '--programlar' in sys.argv:
+        # Kurum programları (Kitabe, Künye, Mihman, Nizam) tanıtım ve eğitim videoları: programlar_<dil>.json.
+        scenes = json.load(open(f'tool/video/programlar_{lang}.json', encoding='utf-8'))['sahneler']
+        produce(lang, [(s['id'], s['metin'], f'build/video/audio/{lang}/ses_{lang}_{s["id"]}.mp3') for s in scenes],
+                release='program-sesleri', check_credit=True)
+        return
     if '--reklam' in sys.argv:
         # Kısa reklam videoları (egitim.py --reklam=15|30): reklam_<dil>.json'daki kısa anlatımlar.
         rk = json.load(open(f'tool/video/reklam_{lang}.json', encoding='utf-8'))

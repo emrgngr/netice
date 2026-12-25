@@ -1,0 +1,684 @@
+{
+ "sahneler": [
+  {
+   "id": "kitabe_t1",
+   "baslik": "Bütün kütüphane tek ekranda",
+   "metin": "Kütüphanenizi tek ekrandan yönetin. Kitaplar, üyeler, ödünçler ve gecikenler ilk bakışta önünüzde.",
+   "parcalar": [
+    "Kütüphanenizi tek ekrandan yönetin. Kitaplar, üyeler, ödünçler ve gecikenler ilk bakışta önünüzde."
+   ]
+  },
+  {
+   "id": "kitabe_t2",
+   "baslik": "Kitabı okutun, üyeyi seçin",
+   "metin": "Üyeyi seçin, kitabı okutun, ödünç hazır. Barkod okuyucunuz yoksa telefonunuzun kamerası yeter.",
+   "parcalar": [
+    "Üyeyi seçin, kitabı okutun, ödünç hazır. Barkod okuyucunuz yoksa telefonunuzun kamerası yeter."
+   ]
+  },
+  {
+   "id": "kitabe_t3",
+   "baslik": "Listenizi Excel’den aktarın",
+   "metin": "Kitap ve üye listenizi Excel’den aktarın, yeniden yazmayın.",
+   "parcalar": [
+    "Kitap ve üye listenizi Excel’den aktarın, yeniden yazmayın."
+   ]
+  },
+  {
+   "id": "kitabe_t4",
+   "baslik": "Geciken kitap gözden kaçmaz",
+   "metin": "Hangi kitap kimde, kaç gün gecikti, hepsi tek listede.",
+   "parcalar": [
+    "Hangi kitap kimde, kaç gün gecikti, hepsi tek listede."
+   ]
+  },
+  {
+   "id": "kitabe_t5",
+   "baslik": "Kayıtlar sizde kalır",
+   "metin": "Günlük işler için internet gerekmez. Kayıtlar kendi bilgisayarınızda kalır.",
+   "parcalar": [
+    "Günlük işler için internet gerekmez. Kayıtlar kendi bilgisayarınızda kalır."
+   ]
+  },
+  {
+   "id": "kitabe_t6",
+   "baslik": "Netice Kitabe",
+   "metin": "Kendi adınız, kendi logonuz ve on beş dil. Netice Kitabe.",
+   "parcalar": [
+    "Kendi adınız, kendi logonuz ve on beş dil. Netice Kitabe."
+   ]
+  },
+  {
+   "id": "kitabe_e1",
+   "baslik": "Ekranı tanıyın",
+   "metin": "Bu videoda Netice Kitabe’yi baştan sona öğreneceksiniz. İlk sayfa kitap ve üye sayılarını, ödünçteki ve geciken kitapları gösterir. Soldaki menü bölümleri açar. Üstteki kutu, hangi sayfada olursanız olun kitap arar.",
+   "parcalar": [
+    "Bu videoda Netice Kitabe’yi baştan sona öğreneceksiniz. İlk sayfa kitap ve üye sayılarını, ödünçteki ve geciken kitapları gösterir.",
+    "Soldaki menü bölümleri açar.",
+    "Üstteki kutu, hangi sayfada olursanız olun kitap arar."
+   ]
+  },
+  {
+   "id": "kitabe_e2",
+   "baslik": "Kurumunuzu tanıtın",
+   "metin": "İlk iş olarak ayarları açın. Kurumunuzun adını, logosunu ve rengini girin. Bunlar ekranlarda ve yazdırdığınız belgelerde görünür. Ödünç kuralları sayfasında her üye türü için kaç kitap, kaç gün ve kaç uzatma hakkı verileceğini yazın. İade tarihi buna göre hesaplanır.",
+   "parcalar": [
+    "İlk iş olarak ayarları açın. Kurumunuzun adını, logosunu ve rengini girin. Bunlar ekranlarda ve yazdırdığınız belgelerde görünür.",
+    "Ödünç kuralları sayfasında her üye türü için kaç kitap, kaç gün ve kaç uzatma hakkı verileceğini yazın. İade tarihi buna göre hesaplanır."
+   ]
+  },
+  {
+   "id": "kitabe_e3",
+   "baslik": "Kitapları Excel’den alın",
+   "metin": "Elinizde bir liste varsa Kitaplar sayfasında “Excel’den aktar” düğmesine basın. Dosyanızı seçin, sonucu inceleyin ve onaylayın. Siz onaylamadan hiçbir şey kaydedilmez.",
+   "parcalar": [
+    "Elinizde bir liste varsa Kitaplar sayfasında “Excel’den aktar” düğmesine basın.",
+    "Dosyanızı seçin, sonucu inceleyin ve onaylayın. Siz onaylamadan hiçbir şey kaydedilmez."
+   ]
+  },
+  {
+   "id": "kitabe_e4",
+   "baslik": "Tek tek kitap ekleyin",
+   "metin": "Tek kitap için “Yeni kitap” deyin. Kitabın arkasındaki barkodu okutun ya da ISBN numarasını yazın. İnternet varsa bilgiler kendiliğinden gelir. Yoksa kitabın adını yazıp kaydedin.",
+   "parcalar": [
+    "Tek kitap için “Yeni kitap” deyin.",
+    "Kitabın arkasındaki barkodu okutun ya da ISBN numarasını yazın. İnternet varsa bilgiler kendiliğinden gelir. Yoksa kitabın adını yazıp kaydedin."
+   ]
+  },
+  {
+   "id": "kitabe_e5",
+   "baslik": "Etiketleri yazdırın",
+   "metin": "“Barkod etiketleri” sayfasında kitapları ve etiket kâğıdınızı seçin. Etiketleri yazdırıp kitaplara yapıştırın. Böylece her kitap okutularak bulunur.",
+   "parcalar": [
+    "“Barkod etiketleri” sayfasında kitapları ve etiket kâğıdınızı seçin. Etiketleri yazdırıp kitaplara yapıştırın. Böylece her kitap okutularak bulunur."
+   ]
+  },
+  {
+   "id": "kitabe_e6",
+   "baslik": "Üyeleri ekleyin",
+   "metin": "Üyeleri de Excel’den aktarabilir ya da tek tek ekleyebilirsiniz. Kişileri işaretleyince toplu işler açılır: üye kartı yazdırmak, sınıf değiştirmek ya da mezun etmek gibi.",
+   "parcalar": [
+    "Üyeleri de Excel’den aktarabilir ya da tek tek ekleyebilirsiniz.",
+    "Kişileri işaretleyince toplu işler açılır: üye kartı yazdırmak, sınıf değiştirmek ya da mezun etmek gibi."
+   ]
+  },
+  {
+   "id": "kitabe_e7",
+   "baslik": "Kitap verin",
+   "metin": "Kitap vermek için önce üyenin kartını okutun ya da adını yazın. Üyenin üzerindeki kitaplar ve kalan hakkı görünür. Sonra kitabı okutun. İade tarihini program yazar.",
+   "parcalar": [
+    "Kitap vermek için önce üyenin kartını okutun ya da adını yazın.",
+    "Üyenin üzerindeki kitaplar ve kalan hakkı görünür. Sonra kitabı okutun. İade tarihini program yazar."
+   ]
+  },
+  {
+   "id": "kitabe_e8",
+   "baslik": "Kitabı geri alın",
+   "metin": "İade alırken yalnız kitabı okutmanız yeter, üyeyi seçmeniz gerekmez. Kitabı bekleyen biri varsa program adını gösterir.",
+   "parcalar": [
+    "İade alırken yalnız kitabı okutmanız yeter, üyeyi seçmeniz gerekmez. Kitabı bekleyen biri varsa program adını gösterir."
+   ]
+  },
+  {
+   "id": "kitabe_e9",
+   "baslik": "Telefonu okuyucu yapın",
+   "metin": "Barkod okuyucunuz yoksa “Telefonla okut” düğmesine basın. Çıkan kare kodu telefonunuzla açın, telefonun kamerası okuyucu olur. Telefon ve bilgisayar aynı ağda olmalıdır.",
+   "parcalar": [
+    "Barkod okuyucunuz yoksa “Telefonla okut” düğmesine basın.",
+    "Çıkan kare kodu telefonunuzla açın, telefonun kamerası okuyucu olur. Telefon ve bilgisayar aynı ağda olmalıdır."
+   ]
+  },
+  {
+   "id": "kitabe_e10",
+   "baslik": "Gecikenleri izleyin",
+   "metin": "Ödünçteki kitaplar sayfası hangi kitabın kimde olduğunu gösterir. Gecikenler sekmesinde kaç gün geciktiği yazar. Buradan iade alabilir, süre uzatabilir ve uyarı yazısı hazırlayabilirsiniz.",
+   "parcalar": [
+    "Ödünçteki kitaplar sayfası hangi kitabın kimde olduğunu gösterir.",
+    "Gecikenler sekmesinde kaç gün geciktiği yazar. Buradan iade alabilir, süre uzatabilir ve uyarı yazısı hazırlayabilirsiniz."
+   ]
+  },
+  {
+   "id": "kitabe_e11",
+   "baslik": "Sayım yapın",
+   "metin": "Sayım için “Yeni sayım” deyin ve raftaki kitapları tek tek okutun. Program eksik, fazla ve yanlış rafta olan kitapları kendisi ayırır. Sayım sürerken ödünç ve iade devam eder.",
+   "parcalar": [
+    "Sayım için “Yeni sayım” deyin ve raftaki kitapları tek tek okutun. Program eksik, fazla ve yanlış rafta olan kitapları kendisi ayırır. Sayım sürerken ödünç ve iade devam eder."
+   ]
+  },
+  {
+   "id": "kitabe_e12",
+   "baslik": "Rapor ve istatistik",
+   "metin": "Raporlar sayfasındaki hazır listeleri yazdırabilir ya da Excel olarak alabilirsiniz. İstatistik sayfasında neyi sayacağınızı siz seçersiniz. Örneğin hangi sınıfın ne okuduğunu görürsünüz.",
+   "parcalar": [
+    "Raporlar sayfasındaki hazır listeleri yazdırabilir ya da Excel olarak alabilirsiniz.",
+    "İstatistik sayfasında neyi sayacağınızı siz seçersiniz. Örneğin hangi sınıfın ne okuduğunu görürsünüz."
+   ]
+  },
+  {
+   "id": "kitabe_e13",
+   "baslik": "Yedeğinizi güvene alın",
+   "metin": "Yedekleme sayfasında USB bellek gibi ikinci bir yedek klasörü seçin. Bilgisayar bozulursa kayıtlarınızı oradan geri yüklersiniz.",
+   "parcalar": [
+    "Yedekleme sayfasında USB bellek gibi ikinci bir yedek klasörü seçin. Bilgisayar bozulursa kayıtlarınızı oradan geri yüklersiniz."
+   ]
+  },
+  {
+   "id": "kitabe_e14",
+   "baslik": "Yardım hep yanınızda",
+   "metin": "Günlük işler için internet gerekmez, kayıtlar kendi bilgisayarınızda kalır. Takıldığınız sayfada sağ üstteki soru işaretine basın, o sayfanın yardımı açılır.",
+   "parcalar": [
+    "Günlük işler için internet gerekmez, kayıtlar kendi bilgisayarınızda kalır. Takıldığınız sayfada sağ üstteki soru işaretine basın, o sayfanın yardımı açılır."
+   ]
+  },
+  {
+   "id": "kunye_t1",
+   "baslik": "Öğrencinin bütün geçmişi",
+   "metin": "Öğrencinin kaydından mezuniyetine kadar bütün bilgisi tek dosyada.",
+   "parcalar": [
+    "Öğrencinin kaydından mezuniyetine kadar bütün bilgisi tek dosyada."
+   ]
+  },
+  {
+   "id": "kunye_t2",
+   "baslik": "Not, yoklama ve izin",
+   "metin": "Notları ve yoklamayı girin, ortalamayı ve devamsızlığı program hesaplasın.",
+   "parcalar": [
+    "Notları ve yoklamayı girin, ortalamayı ve devamsızlığı program hesaplasın."
+   ]
+  },
+  {
+   "id": "kunye_t3",
+   "baslik": "Ders programı ve nöbetler",
+   "metin": "Haftalık ders programı ve nöbet çizelgesi, çakışma olmadan hazırlansın.",
+   "parcalar": [
+    "Haftalık ders programı ve nöbet çizelgesi, çakışma olmadan hazırlansın."
+   ]
+  },
+  {
+   "id": "kunye_t4",
+   "baslik": "Kimlik kartları ve belgeler",
+   "metin": "Kimlik kartlarını, belgeleri ve raporları kurumunuzun adıyla yazdırın.",
+   "parcalar": [
+    "Kimlik kartlarını, belgeleri ve raporları kurumunuzun adıyla yazdırın."
+   ]
+  },
+  {
+   "id": "kunye_t5",
+   "baslik": "Kayıtlar sizde kalır",
+   "metin": "Günlük işler için internet gerekmez. Kişisel bilgiler kendi bilgisayarınızda şifreli saklanır.",
+   "parcalar": [
+    "Günlük işler için internet gerekmez. Kişisel bilgiler kendi bilgisayarınızda şifreli saklanır."
+   ]
+  },
+  {
+   "id": "kunye_t6",
+   "baslik": "Netice Künye",
+   "metin": "Kendi adınız, kendi logonuz ve on beş dil. Netice Künye.",
+   "parcalar": [
+    "Kendi adınız, kendi logonuz ve on beş dil. Netice Künye."
+   ]
+  },
+  {
+   "id": "kunye_e1",
+   "baslik": "Ekranı tanıyın",
+   "metin": "Bu videoda Netice Künye’yi baştan sona öğreneceksiniz. İlk sayfa öğrenci sayılarını, bugün izinli olanları ve yaklaşan işleri gösterir. Soldaki menü bölümleri açar. Üstteki kutuya ad ya da öğrenci numarası yazıp dosyaya hemen ulaşırsınız.",
+   "parcalar": [
+    "Bu videoda Netice Künye’yi baştan sona öğreneceksiniz. İlk sayfa öğrenci sayılarını, bugün izinli olanları ve yaklaşan işleri gösterir.",
+    "Soldaki menü bölümleri açar.",
+    "Üstteki kutuya ad ya da öğrenci numarası yazıp dosyaya hemen ulaşırsınız."
+   ]
+  },
+  {
+   "id": "kunye_e2",
+   "baslik": "Kurumunuza uyarlayın",
+   "metin": "Önce ayarları açın. Kurumunuzun adını, logosunu ve türünü seçin. Tür, hangi bölümlerin açık geleceğini belirler. Not sistemi sayfasında hazır düzenlerden birini seçin ve kendi yönetmeliğinizle karşılaştırın.",
+   "parcalar": [
+    "Önce ayarları açın. Kurumunuzun adını, logosunu ve türünü seçin. Tür, hangi bölümlerin açık geleceğini belirler.",
+    "Not sistemi sayfasında hazır düzenlerden birini seçin ve kendi yönetmeliğinizle karşılaştırın."
+   ]
+  },
+  {
+   "id": "kunye_e3",
+   "baslik": "Listenizi Excel’den alın",
+   "metin": "Öğrencileri yeniden yazmanız gerekmez. “Excel’den aktar” düğmesine basın. Dosyanızı seçin. Program hiçbir şey kaydetmeden kaç kaydın ekleneceğini ve hatalı satırları gösterir. Sonuç doğruysa kaydedin.",
+   "parcalar": [
+    "Öğrencileri yeniden yazmanız gerekmez. “Excel’den aktar” düğmesine basın.",
+    "Dosyanızı seçin. Program hiçbir şey kaydetmeden kaç kaydın ekleneceğini ve hatalı satırları gösterir. Sonuç doğruysa kaydedin."
+   ]
+  },
+  {
+   "id": "kunye_e4",
+   "baslik": "Öğrenci dosyası",
+   "metin": "Her öğrencinin tek dosyası vardır. Notlar, izinler, ödüller, belgeler ve görüşmeler burada durur. Soldaki listeden bölüm seçin. Yaş, ortalama ve öğrenim süresi gibi bilgileri program hesaplar.",
+   "parcalar": [
+    "Her öğrencinin tek dosyası vardır. Notlar, izinler, ödüller, belgeler ve görüşmeler burada durur.",
+    "Soldaki listeden bölüm seçin. Yaş, ortalama ve öğrenim süresi gibi bilgileri program hesaplar."
+   ]
+  },
+  {
+   "id": "kunye_e5",
+   "baslik": "Toplu işler",
+   "metin": "Listede öğrencileri işaretleyin, toplu iş düğmeleri açılır. Hepsine birden kayıt ekleyebilir, sınıflarını değiştirebilir, belge ve liste alabilirsiniz.",
+   "parcalar": [
+    "Listede öğrencileri işaretleyin, toplu iş düğmeleri açılır. Hepsine birden kayıt ekleyebilir, sınıflarını değiştirebilir, belge ve liste alabilirsiniz."
+   ]
+  },
+  {
+   "id": "kunye_e6",
+   "baslik": "Ayrıntılı arama",
+   "metin": "Ayrıntılı aramada birden çok ölçüt kullanın. Örneğin yabancı dili ve spor dalı aynı olan öğrencileri bulun. Sık kullandığınız aramayı kaydedin.",
+   "parcalar": [
+    "Ayrıntılı aramada birden çok ölçüt kullanın. Örneğin yabancı dili ve spor dalı aynı olan öğrencileri bulun. Sık kullandığınız aramayı kaydedin."
+   ]
+  },
+  {
+   "id": "kunye_e7",
+   "baslik": "Yoklama alın",
+   "metin": "Yoklamada sınıfı seçin ve yalnız gelmeyenleri işaretleyin. Önceden izin ya da rapor girilmiş öğrenciler kendiliğinden görünür.",
+   "parcalar": [
+    "Yoklamada sınıfı seçin ve yalnız gelmeyenleri işaretleyin. Önceden izin ya da rapor girilmiş öğrenciler kendiliğinden görünür."
+   ]
+  },
+  {
+   "id": "kunye_e8",
+   "baslik": "Not girin",
+   "metin": "Notlar sayfasında ders, sınıf ve yarıyılı seçip notları yazın. Enter tuşu alt satıra geçer. Kaydedince başarı notu ve ortalama kendiliğinden hesaplanır. Sınava girmeyene sıfır yazın, boş bırakılan not henüz girilmemiş sayılır.",
+   "parcalar": [
+    "Notlar sayfasında ders, sınıf ve yarıyılı seçip notları yazın. Enter tuşu alt satıra geçer.",
+    "Kaydedince başarı notu ve ortalama kendiliğinden hesaplanır. Sınava girmeyene sıfır yazın, boş bırakılan not henüz girilmemiş sayılır."
+   ]
+  },
+  {
+   "id": "kunye_e9",
+   "baslik": "Ders programını hazırlatın",
+   "metin": "Eğitim programında dersleri, öğretim görevlilerini ve derslikleri girin. Program çakışma olmadan haftalık çizelgeyi hazırlar. Bir dersi başka saate sürükleyebilirsiniz. Program hazır olunca yayımlayın.",
+   "parcalar": [
+    "Eğitim programında dersleri, öğretim görevlilerini ve derslikleri girin. Program çakışma olmadan haftalık çizelgeyi hazırlar.",
+    "Bir dersi başka saate sürükleyebilirsiniz. Program hazır olunca yayımlayın."
+   ]
+  },
+  {
+   "id": "kunye_e10",
+   "baslik": "Nöbet ve yatakhane",
+   "metin": "Nöbet çizelgelerinde nöbetler eşit dağıtılır, izinli olana nöbet yazılmaz. Yatakhane sayfası dolu ve boş yatakları gösterir. Boş yatağa basıp öğrenciyi seçin.",
+   "parcalar": [
+    "Nöbet çizelgelerinde nöbetler eşit dağıtılır, izinli olana nöbet yazılmaz.",
+    "Yatakhane sayfası dolu ve boş yatakları gösterir. Boş yatağa basıp öğrenciyi seçin."
+   ]
+  },
+  {
+   "id": "kunye_e11",
+   "baslik": "Erken uyarı",
+   "metin": "Erken uyarı, devamsızlığı artan ya da çok dersten kalan öğrencileri nedenleriyle listeler. Sınırları siz belirlersiniz. Liste yalnız işaret eder, karar sizindir.",
+   "parcalar": [
+    "Erken uyarı, devamsızlığı artan ya da çok dersten kalan öğrencileri nedenleriyle listeler. Sınırları siz belirlersiniz. Liste yalnız işaret eder, karar sizindir."
+   ]
+  },
+  {
+   "id": "kunye_e12",
+   "baslik": "Kimlik kartları",
+   "metin": "Kimlik kartları sayfasında bir tasarım seçin ve öğrencileri belirleyin. Program kartları dosyadaki bilgi ve fotoğrafla doldurur. Önizlemeye bakıp yazdırın.",
+   "parcalar": [
+    "Kimlik kartları sayfasında bir tasarım seçin ve öğrencileri belirleyin. Program kartları dosyadaki bilgi ve fotoğrafla doldurur. Önizlemeye bakıp yazdırın."
+   ]
+  },
+  {
+   "id": "kunye_e13",
+   "baslik": "Raporlar",
+   "metin": "Raporlar sayfasında not çizelgesi, devamsızlık toplamları ve başarı sıralaması gibi hazır listeler vardır. Hepsini Excel, Word ya da PDF olarak alabilirsiniz.",
+   "parcalar": [
+    "Raporlar sayfasında not çizelgesi, devamsızlık toplamları ve başarı sıralaması gibi hazır listeler vardır. Hepsini Excel, Word ya da PDF olarak alabilirsiniz."
+   ]
+  },
+  {
+   "id": "kunye_e14",
+   "baslik": "Kullanıcılar ve yedek",
+   "metin": "Her görevliye ayrı hesap açın ve yalnız işi için gereken bölümleri verin. Yedekleme sayfasında ikinci bir klasör seçin ve kurtarma kodunu yedeklerden ayrı, kilitli bir yerde saklayın.",
+   "parcalar": [
+    "Her görevliye ayrı hesap açın ve yalnız işi için gereken bölümleri verin.",
+    "Yedekleme sayfasında ikinci bir klasör seçin ve kurtarma kodunu yedeklerden ayrı, kilitli bir yerde saklayın."
+   ]
+  },
+  {
+   "id": "kunye_e15",
+   "baslik": "Yardım hep yanınızda",
+   "metin": "Günlük işler için internet gerekmez, kayıtlar kendi bilgisayarınızda kalır. Takıldığınız sayfada F1 tuşuna basın, o sayfanın kılavuzu açılır.",
+   "parcalar": [
+    "Günlük işler için internet gerekmez, kayıtlar kendi bilgisayarınızda kalır. Takıldığınız sayfada F1 tuşuna basın, o sayfanın kılavuzu açılır."
+   ]
+  },
+  {
+   "id": "mihman_t1",
+   "baslik": "Kapıda düzen",
+   "metin": "Kurumunuza kim geldi, kime geldi, hâlâ içeride mi? Netice Mihman tek ekranda gösterir.",
+   "parcalar": [
+    "Kurumunuza kim geldi, kime geldi, hâlâ içeride mi? Netice Mihman tek ekranda gösterir."
+   ]
+  },
+  {
+   "id": "mihman_t2",
+   "baslik": "Kayıt bir dakikada",
+   "metin": "Ziyaretçiyi kaydedin, numaralı kartını verin. Daha önce gelenin bilgisi hazır gelir.",
+   "parcalar": [
+    "Ziyaretçiyi kaydedin, numaralı kartını verin. Daha önce gelenin bilgisi hazır gelir."
+   ]
+  },
+  {
+   "id": "mihman_t3",
+   "baslik": "Randevu, izin ve paket",
+   "metin": "Randevular, sık gelen yükleniciler ve kapıya bırakılan paketler aynı yerde.",
+   "parcalar": [
+    "Randevular, sık gelen yükleniciler ve kapıya bırakılan paketler aynı yerde."
+   ]
+  },
+  {
+   "id": "mihman_t4",
+   "baslik": "Tahliyede kim eksik?",
+   "metin": "Tahliyede içerideki ziyaretçilerin listesi bütün kapılarda açılır.",
+   "parcalar": [
+    "Tahliyede içerideki ziyaretçilerin listesi bütün kapılarda açılır."
+   ]
+  },
+  {
+   "id": "mihman_t5",
+   "baslik": "Kayıtlar sizde kalır",
+   "metin": "İnternet gerekmez. Ziyaretçi bilgileri kendi bilgisayarınızda şifreli saklanır.",
+   "parcalar": [
+    "İnternet gerekmez. Ziyaretçi bilgileri kendi bilgisayarınızda şifreli saklanır."
+   ]
+  },
+  {
+   "id": "mihman_t6",
+   "baslik": "Netice Mihman",
+   "metin": "Kendi adınız, kendi logonuz ve on beş dil. Netice Mihman.",
+   "parcalar": [
+    "Kendi adınız, kendi logonuz ve on beş dil. Netice Mihman."
+   ]
+  },
+  {
+   "id": "mihman_e1",
+   "baslik": "Ekranı tanıyın",
+   "metin": "Bu videoda Netice Mihman’ı baştan sona öğreneceksiniz. İlk sayfa içeride kaç kişi olduğunu ve süresini aşanları gösterir. Dikkat isteyen işler solda sıralanır, düğmesine basınca kaydı açılır. Üstteki kutu ad, kart numarası ya da plakayla arar.",
+   "parcalar": [
+    "Bu videoda Netice Mihman’ı baştan sona öğreneceksiniz. İlk sayfa içeride kaç kişi olduğunu ve süresini aşanları gösterir.",
+    "Dikkat isteyen işler solda sıralanır, düğmesine basınca kaydı açılır.",
+    "Üstteki kutu ad, kart numarası ya da plakayla arar."
+   ]
+  },
+  {
+   "id": "mihman_e2",
+   "baslik": "Kurumunuza uyarlayın",
+   "metin": "Ayarlarda kurumunuzun türünü seçin. Okul, hastane, fabrika ya da site için ziyaretçi türleri ve süreler hazır gelir. Kişi ve birimler sayfasına ziyaretçilerin geleceği kişileri ekleyin. Excel listesi de yükleyebilirsiniz.",
+   "parcalar": [
+    "Ayarlarda kurumunuzun türünü seçin. Okul, hastane, fabrika ya da site için ziyaretçi türleri ve süreler hazır gelir.",
+    "Kişi ve birimler sayfasına ziyaretçilerin geleceği kişileri ekleyin. Excel listesi de yükleyebilirsiniz."
+   ]
+  },
+  {
+   "id": "mihman_e3",
+   "baslik": "Kartları hazırlayın",
+   "metin": "Kart, emanet ve araç sayfası hangi kartın, dolabın ve park yerinin kimde olduğunu gösterir. “Kartları bas” düğmesiyle numaralı ziyaretçi kartlarını yazdırın. Kartta ad yazmaz, tekrar tekrar kullanılır.",
+   "parcalar": [
+    "Kart, emanet ve araç sayfası hangi kartın, dolabın ve park yerinin kimde olduğunu gösterir.",
+    "“Kartları bas” düğmesiyle numaralı ziyaretçi kartlarını yazdırın. Kartta ad yazmaz, tekrar tekrar kullanılır."
+   ]
+  },
+  {
+   "id": "mihman_e4",
+   "baslik": "Ziyaretçiyi kaydedin",
+   "metin": "Yeni ziyaretçide önce türü seçin. Adını yazın, daha önce geldiyse bilgileri dolar. Kimliğine bakıp geri verin. Kime geldiğini seçin ve o kişiden onay alın. Kaydedince program kart numarasını söyler, kartı ziyaretçiye verin.",
+   "parcalar": [
+    "Yeni ziyaretçide önce türü seçin.",
+    "Adını yazın, daha önce geldiyse bilgileri dolar. Kimliğine bakıp geri verin.",
+    "Kime geldiğini seçin ve o kişiden onay alın.",
+    "Kaydedince program kart numarasını söyler, kartı ziyaretçiye verin."
+   ]
+  },
+  {
+   "id": "mihman_e5",
+   "baslik": "Çıkışı kaydedin",
+   "metin": "Ziyaretçi ayrılırken kartını okutun ya da kart numarasını yazın. Bıraktığı emanet varsa program hangi dolabı açacağınızı söyler. İçeridekiler sayfasında süresi en yakın olan en üstte durur.",
+   "parcalar": [
+    "Ziyaretçi ayrılırken kartını okutun ya da kart numarasını yazın. Bıraktığı emanet varsa program hangi dolabı açacağınızı söyler.",
+    "İçeridekiler sayfasında süresi en yakın olan en üstte durur."
+   ]
+  },
+  {
+   "id": "mihman_e6",
+   "baslik": "Randevu ve grup",
+   "metin": "Birimler randevuyu önceden ekler, yetkili kişi onaylar. Ziyaretçi gelince “Geldi” deyin, form dolu açılır. Veli günü ya da gezi için grup listesi ekleyin ve gelenin adına dokunun.",
+   "parcalar": [
+    "Birimler randevuyu önceden ekler, yetkili kişi onaylar. Ziyaretçi gelince “Geldi” deyin, form dolu açılır.",
+    "Veli günü ya da gezi için grup listesi ekleyin ve gelenin adına dokunun."
+   ]
+  },
+  {
+   "id": "mihman_e7",
+   "baslik": "Sık gelenlere süreli izin",
+   "metin": "Yüklenici, servis ve kantin çalışanı gibi sık gelenlere süreli izin açın. Kişi her gelişinde kartını okutur, form doldurulmaz. İznin ya da belgesinin süresi bitmişse kart kabul edilmez.",
+   "parcalar": [
+    "Yüklenici, servis ve kantin çalışanı gibi sık gelenlere süreli izin açın. Kişi her gelişinde kartını okutur, form doldurulmaz. İznin ya da belgesinin süresi bitmişse kart kabul edilmez."
+   ]
+  },
+  {
+   "id": "mihman_e8",
+   "baslik": "Paket ve evrak",
+   "metin": "Kapıya bırakılan paketi yazın, ilgili birime haber gider. Teslim ederken alan kişinin adını girin.",
+   "parcalar": [
+    "Kapıya bırakılan paketi yazın, ilgili birime haber gider. Teslim ederken alan kişinin adını girin."
+   ]
+  },
+  {
+   "id": "mihman_e9",
+   "baslik": "Nöbeti devredin",
+   "metin": "Nöbet devrinde malzemeleri tek tek kontrol edin ve bilinmesi gerekenleri not olarak yazın. “Nöbeti devret” deyince devralan görevli kendi şifresini girer. Devir tutanağı hazır olur.",
+   "parcalar": [
+    "Nöbet devrinde malzemeleri tek tek kontrol edin ve bilinmesi gerekenleri not olarak yazın.",
+    "“Nöbeti devret” deyince devralan görevli kendi şifresini girer. Devir tutanağı hazır olur."
+   ]
+  },
+  {
+   "id": "mihman_e10",
+   "baslik": "Olay ve kısıtlama",
+   "metin": "Olayları sıra numarasıyla kaydedin. Kaydedilen olay değiştirilemez, yalnız ek not yazılır. Girişi engellenen kişi ya da araç geldiğinde program görevliyi uyarır. Gerekçeyi yalnız yetkili olanlar görür.",
+   "parcalar": [
+    "Olayları sıra numarasıyla kaydedin. Kaydedilen olay değiştirilemez, yalnız ek not yazılır.",
+    "Girişi engellenen kişi ya da araç geldiğinde program görevliyi uyarır. Gerekçeyi yalnız yetkili olanlar görür."
+   ]
+  },
+  {
+   "id": "mihman_e11",
+   "baslik": "Tahliye listesi",
+   "metin": "Tahliyeyi başlatınca liste bütün kapılarda açılır. Toplanma alanında gördüğünüz ziyaretçileri işaretleyin. Kalabalık günlerde listenin kâğıt kopyasını da bulundurun.",
+   "parcalar": [
+    "Tahliyeyi başlatınca liste bütün kapılarda açılır. Toplanma alanında gördüğünüz ziyaretçileri işaretleyin. Kalabalık günlerde listenin kâğıt kopyasını da bulundurun."
+   ]
+  },
+  {
+   "id": "mihman_e12",
+   "baslik": "Raporlar",
+   "metin": "Raporlar sayfasında yoğun gün ve saatleri, ortalama kalış süresini görürsünüz. Ziyaretçi defterini yazdırabilir ya da Excel olarak alabilirsiniz.",
+   "parcalar": [
+    "Raporlar sayfasında yoğun gün ve saatleri, ortalama kalış süresini görürsünüz. Ziyaretçi defterini yazdırabilir ya da Excel olarak alabilirsiniz."
+   ]
+  },
+  {
+   "id": "mihman_e13",
+   "baslik": "Kullanıcılar ve yedek",
+   "metin": "Her görevliye ayrı hesap açın. Kapı görevlisi, amir ve birim için hazır yetkiler vardır. Yedek sayfasında ikinci bir klasör yazın ve kurtarma kodunu kilitli bir yerde saklayın.",
+   "parcalar": [
+    "Her görevliye ayrı hesap açın. Kapı görevlisi, amir ve birim için hazır yetkiler vardır.",
+    "Yedek sayfasında ikinci bir klasör yazın ve kurtarma kodunu kilitli bir yerde saklayın."
+   ]
+  },
+  {
+   "id": "mihman_e14",
+   "baslik": "Yardım hep yanınızda",
+   "metin": "Program internetsiz çalışır, kayıtlar kendi bilgisayarınızda kalır. Takıldığınız sayfada F1 tuşuna basın, o sayfanın kılavuzu açılır.",
+   "parcalar": [
+    "Program internetsiz çalışır, kayıtlar kendi bilgisayarınızda kalır. Takıldığınız sayfada F1 tuşuna basın, o sayfanın kılavuzu açılır."
+   ]
+  },
+  {
+   "id": "nizam_t1",
+   "baslik": "Nöbet adil, liste hazır",
+   "metin": "Nöbet yazmak saatlerinizi almasın. Netice Nizam bütün çizelgeyi sizin için hazırlar.",
+   "parcalar": [
+    "Nöbet yazmak saatlerinizi almasın. Netice Nizam bütün çizelgeyi sizin için hazırlar."
+   ]
+  },
+  {
+   "id": "nizam_t2",
+   "baslik": "İzin ve mazeret hesapta",
+   "metin": "İzinleri, mazeretleri ve kurallarınızı gözetir, izinli olana nöbet yazmaz.",
+   "parcalar": [
+    "İzinleri, mazeretleri ve kurallarınızı gözetir, izinli olana nöbet yazmaz."
+   ]
+  },
+  {
+   "id": "nizam_t3",
+   "baslik": "Yük eşit paylaşılır",
+   "metin": "Hafta sonu, tatil ve gece nöbetlerini kişiler arasında dengeler.",
+   "parcalar": [
+    "Hafta sonu, tatil ve gece nöbetlerini kişiler arasında dengeler."
+   ]
+  },
+  {
+   "id": "nizam_t4",
+   "baslik": "Değişiklik kolay",
+   "metin": "Bir adı öbürünün üstüne sürükleyin, iki nöbet yer değiştirsin.",
+   "parcalar": [
+    "Bir adı öbürünün üstüne sürükleyin, iki nöbet yer değiştirsin."
+   ]
+  },
+  {
+   "id": "nizam_t5",
+   "baslik": "Kayıtlar sizde kalır",
+   "metin": "İnternet gerekmez. Personel bilgileri kendi bilgisayarınızda şifreli saklanır.",
+   "parcalar": [
+    "İnternet gerekmez. Personel bilgileri kendi bilgisayarınızda şifreli saklanır."
+   ]
+  },
+  {
+   "id": "nizam_t6",
+   "baslik": "Netice Nizam",
+   "metin": "Kendi adınız, kendi logonuz ve on beş dil. Netice Nizam.",
+   "parcalar": [
+    "Kendi adınız, kendi logonuz ve on beş dil. Netice Nizam."
+   ]
+  },
+  {
+   "id": "nizam_e1",
+   "baslik": "Ekranı tanıyın",
+   "metin": "Bu videoda Netice Nizam’ı baştan sona öğreneceksiniz. İlk sayfa şu an kimin nöbette olduğunu ve bekleyen işleri gösterir. Soldaki menüden çizelgeye, personele ve ayarlara geçersiniz.",
+   "parcalar": [
+    "Bu videoda Netice Nizam’ı baştan sona öğreneceksiniz. İlk sayfa şu an kimin nöbette olduğunu ve bekleyen işleri gösterir.",
+    "Soldaki menüden çizelgeye, personele ve ayarlara geçersiniz."
+   ]
+  },
+  {
+   "id": "nizam_e2",
+   "baslik": "Nöbet düzeninizi seçin",
+   "metin": "Nöbet düzeni sayfasında kurumunuza en yakın hazır düzeni seçin. Nöbetçi amir ve memur, yirmi dört saat, üç vardiya ve okul nöbeti hazırdır. Nöbet türlerinde saatleri ve kişi sayısını kendinize göre değiştirin.",
+   "parcalar": [
+    "Nöbet düzeni sayfasında kurumunuza en yakın hazır düzeni seçin. Nöbetçi amir ve memur, yirmi dört saat, üç vardiya ve okul nöbeti hazırdır.",
+    "Nöbet türlerinde saatleri ve kişi sayısını kendinize göre değiştirin."
+   ]
+  },
+  {
+   "id": "nizam_e3",
+   "baslik": "Kuralları belirleyin",
+   "metin": "Kurallar sekmesinde iki nöbet arasındaki en az süreyi ve öbür sınırları yazın. Program kesin kuralları hiç çiğnemez, tercihlere mümkün oldukça uyar. Dinlenme sürelerini kendi mevzuatınıza göre siz girin.",
+   "parcalar": [
+    "Kurallar sekmesinde iki nöbet arasındaki en az süreyi ve öbür sınırları yazın. Program kesin kuralları hiç çiğnemez, tercihlere mümkün oldukça uyar. Dinlenme sürelerini kendi mevzuatınıza göre siz girin."
+   ]
+  },
+  {
+   "id": "nizam_e4",
+   "baslik": "Personeli ekleyin",
+   "metin": "Personel sayfasında “Yeni kişi” ile tek tek ekleyin ya da listenizi Excel’den alın. Kişinin grubu, hangi nöbetlere yazılacağını belirler. Aynı gün nöbet tutmaması gereken kişileri de buradan seçersiniz.",
+   "parcalar": [
+    "Personel sayfasında “Yeni kişi” ile tek tek ekleyin ya da listenizi Excel’den alın.",
+    "Kişinin grubu, hangi nöbetlere yazılacağını belirler. Aynı gün nöbet tutmaması gereken kişileri de buradan seçersiniz."
+   ]
+  },
+  {
+   "id": "nizam_e5",
+   "baslik": "Mazeret ve istekleri girin",
+   "metin": "İzinleri ve nöbet tutulamayacak günleri buraya yazın. Belirli tarihler, her çarşamba ya da her yıl aynı gün olabilir. Kesin mazerette o güne nöbet yazılmaz. Kesin değilse istek sayılır.",
+   "parcalar": [
+    "İzinleri ve nöbet tutulamayacak günleri buraya yazın. Belirli tarihler, her çarşamba ya da her yıl aynı gün olabilir.",
+    "Kesin mazerette o güne nöbet yazılmaz. Kesin değilse istek sayılır."
+   ]
+  },
+  {
+   "id": "nizam_e6",
+   "baslik": "Çizelgeyi yazdırın",
+   "metin": "Nöbet çizelgesi sayfasında “Yeni çizelge” deyip tarihleri seçin. Sonra “Nöbetleri yaz” düğmesine basın. Program kurallara uyan en adil dağılımı arar.",
+   "parcalar": [
+    "Nöbet çizelgesi sayfasında “Yeni çizelge” deyip tarihleri seçin.",
+    "Sonra “Nöbetleri yaz” düğmesine basın. Program kurallara uyan en adil dağılımı arar."
+   ]
+  },
+  {
+   "id": "nizam_e7",
+   "baslik": "Uyarıları okuyun",
+   "metin": "Sağdaki uyarılar boş kalan yerleri ve nedenlerini yazar. Dağılım tablosu kimin payının üstünde ya da altında nöbet tuttuğunu gösterir. Sonraki çizelgede payı düşük olana öncelik verilir.",
+   "parcalar": [
+    "Sağdaki uyarılar boş kalan yerleri ve nedenlerini yazar.",
+    "Dağılım tablosu kimin payının üstünde ya da altında nöbet tuttuğunu gösterir. Sonraki çizelgede payı düşük olana öncelik verilir."
+   ]
+  },
+  {
+   "id": "nizam_e8",
+   "baslik": "Elle değiştirin",
+   "metin": "Bir ada basınca o nöbeti tutabilecek kişiler en uygunundan başlayarak sıralanır. Bir adı başka bir adın üstüne sürüklerseniz iki nöbet yer değiştirir. Sabitlediğiniz nöbet, çizelge yeniden yazılsa da değişmez.",
+   "parcalar": [
+    "Bir ada basınca o nöbeti tutabilecek kişiler en uygunundan başlayarak sıralanır.",
+    "Bir adı başka bir adın üstüne sürüklerseniz iki nöbet yer değiştirir. Sabitlediğiniz nöbet, çizelge yeniden yazılsa da değişmez."
+   ]
+  },
+  {
+   "id": "nizam_e9",
+   "baslik": "Yayımlayın ve yazdırın",
+   "metin": "Çizelge hazırsa “Yayımla” deyin. Yayından sonraki her değişiklikte neden yazılır ve ilgili kişilere bildirilir. “Belge al” ile imza yerleri hazır listeyi yazdırın ya da Excel olarak alın.",
+   "parcalar": [
+    "Çizelge hazırsa “Yayımla” deyin. Yayından sonraki her değişiklikte neden yazılır ve ilgili kişilere bildirilir.",
+    "“Belge al” ile imza yerleri hazır listeyi yazdırın ya da Excel olarak alın."
+   ]
+  },
+  {
+   "id": "nizam_e10",
+   "baslik": "Nöbetlerim ve değişim",
+   "metin": "Personele hesap açarsanız herkes kendi nöbetlerini görür, mazeret bildirir ve değişim ister. Değişimi önce karşı taraf, sonra yetkili kişi onaylar. Onaylanınca çizelge kendiliğinden değişir.",
+   "parcalar": [
+    "Personele hesap açarsanız herkes kendi nöbetlerini görür, mazeret bildirir ve değişim ister.",
+    "Değişimi önce karşı taraf, sonra yetkili kişi onaylar. Onaylanınca çizelge kendiliğinden değişir."
+   ]
+  },
+  {
+   "id": "nizam_e11",
+   "baslik": "İstatistik",
+   "metin": "İstatistik sayfası herkesin toplam, tatil ve gece nöbetlerini gösterir. Kimin ne kadar nöbet tuttuğu sorulduğunda yanıt buradadır.",
+   "parcalar": [
+    "İstatistik sayfası herkesin toplam, tatil ve gece nöbetlerini gösterir. Kimin ne kadar nöbet tuttuğu sorulduğunda yanıt buradadır."
+   ]
+  },
+  {
+   "id": "nizam_e12",
+   "baslik": "Yedeğinizi güvene alın",
+   "metin": "Program düzenli olarak yedek alır. İkinci klasör olarak USB bellek ya da ağ klasörü yazın ve kurtarma kodunu kilitli bir yerde saklayın.",
+   "parcalar": [
+    "Program düzenli olarak yedek alır. İkinci klasör olarak USB bellek ya da ağ klasörü yazın ve kurtarma kodunu kilitli bir yerde saklayın."
+   ]
+  },
+  {
+   "id": "nizam_e13",
+   "baslik": "Yardım hep yanınızda",
+   "metin": "Program internetsiz çalışır, kayıtlar kendi bilgisayarınızda kalır. Takıldığınız sayfada F1 tuşuna basın, o sayfanın kılavuzu açılır.",
+   "parcalar": [
+    "Program internetsiz çalışır, kayıtlar kendi bilgisayarınızda kalır. Takıldığınız sayfada F1 tuşuna basın, o sayfanın kılavuzu açılır."
+   ]
+  }
+ ]
+}
