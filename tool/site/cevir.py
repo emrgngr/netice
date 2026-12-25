@@ -418,6 +418,16 @@ def sayfa_yaz(kaynak_html, sayfa, dil, bellek, cikti):
                     v['poster'] = f'../video/{dil}/kilavuz_{k}.jpg'
                 for s_ in v.find_all('source'):
                     s_['src'] = f'../video/{dil}/kilavuz_{k}.mp4'
+        # Kılavuz kapakları: o dilin kapağı, yoksa İngilizcesi; resim yazısı da o dilde.
+        depo = bellek_yukle(dil, None)
+        for im in soup.find_all('img', src=re.compile(r'img/kurum/kilavuz_\w+_tr\.jpg$')):
+            for x in (dil, 'en'):
+                yeni = im['src'][:-len('tr.jpg')] + x + '.jpg'
+                if os.path.exists(os.path.join(cikti, yeni.replace('../', ''))):
+                    im['src'] = yeni
+                    break
+            if ozet(im.get('alt', '')) in depo:
+                im['alt'] = depo[ozet(im['alt'])]['c']
         # Kurum programı videoları: o dilin seslendirmesi, yoksa İngilizcesi (notuyla), o da yoksa Türkçesi.
         for v in soup.find_all('video', attrs={'data-kurum-video': True}):
             kvad = v['data-kurum-video']
