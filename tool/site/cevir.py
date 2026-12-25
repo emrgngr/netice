@@ -418,6 +418,21 @@ def sayfa_yaz(kaynak_html, sayfa, dil, bellek, cikti):
                     v['poster'] = f'../video/{dil}/kilavuz_{k}.jpg'
                 for s_ in v.find_all('source'):
                     s_['src'] = f'../video/{dil}/kilavuz_{k}.mp4'
+        # Kurum programı videoları: o dilin seslendirmesi, yoksa İngilizcesi (notuyla), o da yoksa Türkçesi.
+        for v in soup.find_all('video', attrs={'data-kurum-video': True}):
+            kvad = v['data-kurum-video']
+            kvdil = next((x for x in (dil, 'en') if os.path.exists(os.path.join(cikti, 'video', 'kurum', f'{kvad}_{x}.mp4'))), None)
+            if not kvdil:
+                continue
+            yol = f'../video/kurum/{kvad}_{kvdil}'
+            v['poster'] = yol + '.jpg'
+            for s_ in v.find_all('source'):
+                s_['src'] = yol + '.mp4'
+            for t_ in v.find_all('track'):
+                t_['src'], t_['srclang'], t_['label'] = yol + '.vtt', kvdil, AD[kvdil]
+            if kvdil != dil:
+                for n_ in v.find_parent('section').find_all(attrs={'data-kurum-video-notu': True}):
+                    del n_['hidden']
         tel_ad = rehber_basliklari(dil)
         for el in soup.find_all(attrs={'data-rehber-ad': True}):
             if tel_ad.get(el['data-rehber-ad']):
