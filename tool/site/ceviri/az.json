@@ -3255,6 +3255,42 @@
   "c": "Qurumun açdığı əməkdaş hesabları",
   "tr": "Kurumun açtığı görevli hesapları"
  },
+ "56b36b209f44054a": {
+  "tr": "Netice Mihman ve Netice Nizam",
+  "c": "Netice Mihman və Netice Nizam"
+ },
+ "62d25833ff8eea4a": {
+  "tr": "<b>Netice Mihman’da tutulanlar:</b> ziyaretçinin adı, belge türü ve numarası, isteğe bağlı telefon ve plaka, kime geldiği, giriş ve çıkış saati; randevular, süreli izinler, paket ve olay kayıtları, kısıtlı kişiler; kullanıcı hesapları, işlem geçmişi, paylaşılan belge ve duyurular. Fotoğraf, kimlik görüntüsü ve biyometrik veri tutulmaz.",
+  "c": "<b>Netice Mihman-da saxlanılanlar:</b> ziyarətçinin adı, sənədin növü və nömrəsi, istəyə bağlı telefon və avtomobil nömrəsi, kimə gəldiyi, giriş və çıxış saatı; görüşlər, uzunmüddətli icazələr, bağlama və hadisə qeydləri, məhdudiyyətli şəxslər; istifadəçi hesabları, əməliyyat tarixçəsi, paylaşılan sənəd və elanlar. Foto, vəsiqə görüntüsü və biometrik məlumat saxlanılmır."
+ },
+ "1a0a1d0c2b204b82": {
+  "tr": "<b>Netice Nizam’da tutulanlar:</b> personelin adı, grubu, birimi, isteğe bağlı sicil ve telefon bilgisi; mazeret ve istekler, nöbet çizelgeleri; kullanıcı hesapları ve işlem geçmişi. Mazeretin sağlık ya da aile ayrıntısını yazmak gerekmez.",
+  "c": "<b>Netice Nizam-da saxlanılanlar:</b> əməkdaşın adı, qrupu, şöbəsi, istəyə bağlı tabel nömrəsi və telefonu; üzrlü səbəblər və istəklər, növbə cədvəlləri; istifadəçi hesabları və əməliyyat tarixçəsi. Üzrlü səbəbin sağlamlıq və ya ailə təfərrüatını yazmaq lazım deyil."
+ },
+ "926a4a4bfe62d3c7": {
+  "tr": "<b>Koruma:</b> Kişisel bilgiler bilgisayarda ve yedeklerde şifreli saklanır. Tarih ve saatler, ayarlar ve kullanıcı adları şifresizdir. Word, PDF ve Excel olarak alınan dosyalar da şifresizdir.",
+  "c": "<b>Qorunma:</b> Şəxsi məlumatlar kompüterdə və ehtiyat nüsxələrdə şifrəli saxlanılır. Tarix və saatlar, ayarlar və istifadəçi adları şifrəsizdir. Word, PDF və Excel kimi alınan fayllar da şifrəsizdir."
+ },
+ "aa9e07e2e8eefa5f": {
+  "tr": "<b>Sorumluluk:</b> Ziyaretçi ve personel için gereken aydınlatma, işleme dayanağı ve saklama süresi kurumun sorumluluğundadır.",
+  "c": "<b>Məsuliyyət:</b> Ziyarətçi və əməkdaşların məlumatlandırılması, emalın hüquqi əsası və saxlama müddəti qurumun məsuliyyətindədir."
+ },
+ "c17f6283a02d88af": {
+  "tr": "<b>İnternete giden bilgi:</b> Yalnız lisans alınırken ve denetlenirken Microsoft Store’a bağlanılır.",
+  "c": "<b>İnternetə gedən məlumat:</b> Yalnız lisenziya alınarkən və yoxlanarkən Microsoft Store-a qoşulur."
+ },
+ "5899a3378fa88d7a": {
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Kurum açarsa aynı ağdaki bilgisayar ve telefonlar programa şifreli bağlantıyla girer. Yedek bilgisayar tanımlanırsa kayıtların şifreli bir kopyası düzenli olarak ona gider. Bu aktarım kurumun ağı içinde kalır.",
+  "c": "<b>Qurum şəbəkəsi:</b> Şəbəkə istifadəsi əvvəlcə bağlıdır. Qurum açsa, eyni şəbəkədəki kompüter və telefonlar proqrama şifrəli bağlantı ilə daxil olur. Ehtiyat kompüter təyin edilsə, qeydlərin şifrəli nüsxəsi müntəzəm olaraq ona göndərilir. Bu ötürmə qurumun şəbəkəsi daxilində qalır."
+ },
+ "3ea113bd320c746e": {
+  "tr": "<b>Silme:</b> Kurumun belirlediği saklama süresi dolan kayıtlar kendiliğinden silinir; kayıtlar programın içinden de silinebilir. Program kaldırılınca kayıt klasörü bilgisayarda kalır; klasörü siz silersiniz.",
+  "c": "<b>Silmə:</b> Qurumun müəyyən etdiyi saxlama müddəti bitən qeydlər özü silinir; qeydlər proqramın içindən də silinə bilər. Proqram silinəndə qeyd qovluğu kompüterdə qalır; qovluğu siz silirsiniz."
+ },
+ "b53d251259219ade": {
+  "c": "Müəssisələr üçün bu iki proqramda qeydləri müəssisəniz daxil edir və idarə edir. Qeydlər proqramın quraşdırıldığı kompüterdə, müəssisə istəsə, öz şəbəkəsindəki ehtiyat kompüterdə də qalır; bizə və ya bulud xidmətinə göndərilmir. İstifadə statistikası, reklam identifikatoru və məkan toplanmır.",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
  "81e8cc2824ad5774": {
   "c": "<a class=\"btn primary\" href=\"indir.html\">Yükləmə mərkəzi</a><a class=\"btn ghost\" href=\"masaustu.html\">Masaüstü proqramlar</a>",
   "tr": "<a class=\"btn primary\" href=\"indir.html\">İndirme merkezi</a><a class=\"btn ghost\" href=\"masaustu.html\">Masaüstü programlar</a>"
