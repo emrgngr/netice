@@ -303,6 +303,10 @@
   "c": "Ver Netice Kitabe",
   "tr": "Netice Kitabe'yi inceleyin"
  },
+ "117f8b2b450d6307": {
+  "c": "En la página de licencia de los ajustes del programa, pulse «Comprar en Microsoft Store».",
+  "tr": "Programın ayarlarındaki lisans sayfasında “Microsoft Store’dan al” düğmesine basın."
+ },
  "11cc2385f76eb542": {
   "c": "Temas de legislación y texto completo de 266 textos oficiales",
   "tr": "Mevzuat konuları ve 266 resmî metnin tam metni"
@@ -1071,6 +1075,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">Descargar gratis</a><a class=\"btn ghost\" href=\"sinav.html\">Ver Netice Sınav</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"sinav\" href=\"indir.html#sinav\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav.html\">Netice Sınav'ı incele</a>"
  },
+ "3be24338f89eb565": {
+  "c": "<b>Los programas llegarán pronto a Microsoft Store.</b> La venta empezará entonces.",
+  "tr": "<b>Programlar yakında Microsoft Store’da.</b> Satış o zaman başlar."
+ },
  "3c2f563afeb067c6": {
   "c": "Abrir ejemplo (PDF)",
   "tr": "Örneği aç (PDF)"
@@ -1166,10 +1174,6 @@
  "41a8634054b919d8": {
   "c": "Las mismas preguntas se imprimen en otro orden y con otra disposición de opciones. El compañero de al lado ve una pregunta totalmente distinta en el mismo número; copiar mirando no sirve. Para que la evaluación sea justa, las preguntas deben ser las mismas en todos los cuadernillos; solo cambia su orden.",
   "tr": "Aynı sorular, farklı sırada ve farklı şık düzeninde basılır. Yan sıradaki öğrenci aynı numaralı soruda bambaşka bir soru görür; bakarak işaretlemek işe yaramaz. Ölçmenin adil olması için bütün kitapçıklarda soruların aynı olması, yalnız sıralarının değişmesi gerekir."
- },
- "41bb9996deafe269": {
-  "c": "Le enviamos los datos de pago. Después del pago, su clave de licencia llega por correo electrónico.",
-  "tr": "Ödeme bilgisini göndeririz. Ödemenin ardından lisans anahtarınız e-postayla gelir."
  },
  "431a6ee2a7cd858d": {
   "c": "Escanee la estantería y vea los libros que faltan, los mal colocados y los no registrados.",
@@ -1511,6 +1515,10 @@
   "c": "También para teléfono",
   "tr": "Telefon için de"
  },
+ "550f06a2fdf1ddcb": {
+  "c": "<b>Al comprar una licencia</b>, Microsoft cobra el pago; los datos de su tarjeta y de pago no nos llegan. El programa pregunta a Microsoft Store en el equipo si la licencia es válida. No se envía ningún dato de sus registros.",
+  "tr": "<b>Lisans alırken</b> ödemeyi Microsoft alır; kart ve ödeme bilgileriniz bize ulaşmaz. Program, lisansın geçerli olup olmadığını bilgisayardaki Microsoft Store’a sorar. Bu sırada kayıtlarınızdan hiçbir bilgi gönderilmez."
+ },
  "561352bae1d9b73f": {
   "c": "Todo lo que tu servicio necesita, en un solo lugar",
   "tr": "Görevin için ne gerekiyorsa tek yerde"
@@ -1722,10 +1730,6 @@
  "606d11da754c0486": {
   "c": "Gratis para teléfono, tableta y ordenador; cada una se descarga de la tienda oficial del dispositivo.",
   "tr": "Telefon, tablet ve bilgisayar için ücretsiz; her biri o cihazın resmî mağazasından iner."
- },
- "60bc628f375c5948": {
-  "c": "Escríbanos el nombre de su institución, su país y el programa que desea.",
-  "tr": "Kurumunuzun adını, ülkenizi ve istediğiniz programı bize yazın."
  },
  "6119b9ebc2650743": {
   "c": "Plan mensual: 59 TL / mes, cancela cuando quieras.",
@@ -2326,10 +2330,6 @@
  "850209a05e79cf21": {
   "c": "Usa los dos juntos y reparte el trabajo",
   "tr": "İkisini birlikte kullanın, işi bölüşün"
- },
- "8512ae1cf74b9851": {
-  "c": "En Netice, Netice Sınav y Netice Kolluk, el pago lo cobra siempre la tienda oficial de su dispositivo: Google Play, Apple o Microsoft Store. Los datos de su tarjeta nunca nos llegan. Las licencias de Netice Kitabe y Netice Künye se compran directamente a nosotros.",
-  "tr": "Netice, Netice Sınav ve Netice Kolluk’ta ödemeyi her zaman cihazınızın resmî mağazası alır: Google Play, Apple ya da Microsoft Store. Kart bilgileriniz bize hiç ulaşmaz. Netice Kitabe ve Netice Künye lisansları ise doğrudan bizden alınır."
  },
  "853b507b7ed03099": {
   "c": "Hoja de respuestas, cálculo del neto, análisis de ítems, cuadernillos",
@@ -3135,10 +3135,6 @@
   "c": "¿Facilita el trabajo de fin de curso?",
   "tr": "Yıl sonu işleri kolaylaşır mı?"
  },
- "b40452c80e7d522e": {
-  "c": "<b>Al solicitar una licencia,</b> el nombre de la institución, el país y los datos de contacto se usan solo para preparar la licencia y responderle. La clave de licencia contiene el nombre de su institución y la fecha de fin; se comprueba sin conexión a Internet.",
-  "tr": "<b>Lisans alırken</b> yazdığınız kurum adı, ülke ve iletişim bilgisi yalnızca lisansı hazırlamak ve size yanıt vermek için kullanılır. Lisans anahtarının içinde kurumunuzun adı ve bitiş tarihi bulunur; anahtar internete bağlanmadan denetlenir."
- },
  "b46dfdcec94c807d": {
   "c": "<b>Escribe la letra del cuadernillo en la portada y en cada página;</b> asegúrate de que la hoja tenga un campo de cuadernillo.",
   "tr": "<b>Kapakta ve her sayfada kitapçık harfini yazın;</b> optik formda kitapçık alanı olduğundan emin olun."
@@ -3234,10 +3230,6 @@
  "b8d7170a0f31346c": {
   "c": "Elija el modelo más parecido y ajuste exámenes y pesos a su propio reglamento.",
   "tr": "Hazır düzenlerden en yakınını seçer, sınavları ve ağırlıkları kendi yönetmeliğinize göre değiştirirsiniz."
- },
- "b8da0619220b9b30": {
-  "c": "Pegue la clave en la página de licencia de los ajustes del programa. No se necesita Internet.",
-  "tr": "Anahtarı programın ayarlarındaki lisans sayfasına yapıştırın. İnternet gerekmez."
  },
  "b8de4c7d7b7d805b": {
   "c": "Número de alumno: 6 o 10 dígitos; campos de nombre y apellidos, clase/grupo y número de identidad.",
@@ -3811,10 +3803,6 @@
   "c": "¿Puedo instalarlo en un ordenador del colegio o de la unidad?",
   "tr": "Okulun ya da birimin bilgisayarına kurabilir miyim?"
  },
- "dcd294fe23dddb93": {
-  "c": "Solicitar una licencia",
-  "tr": "Lisans isteyin"
- },
  "dce3502bea354c35": {
   "c": "Haz clic en «Instalar»; el programa se añade al menú Inicio.",
   "tr": "\"Yükle\"ye tıklayın; program Başlat menüsüne eklenir."
@@ -3915,6 +3903,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Descargar gratis</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">Si eres alumno: Netice Sınav</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"sinav-hazirlik.html\">Öğrenciysen: Netice Sınav</a>"
  },
+ "e350c8e645d8625b": {
+  "c": "Microsoft cobra el pago. La licencia es válida durante 365 días y no se renueva automáticamente.",
+  "tr": "Ödemeyi Microsoft alır. Lisans 365 gün geçerlidir ve kendiliğinden yenilenmez."
+ },
  "e3927f6a9b9c2dd0": {
   "c": "Microsoft Store y Mac App Store instalan las actualizaciones solas. Cuando llega una versión nueva, aparece la tarjeta «Novedades» en el inicio del programa.",
   "tr": "Microsoft Store ve Mac App Store güncellemeleri kendiliğinden kurar. Yeni sürüm geldiğinde programın ana sayfasında \"Yenilikler\" kartı çıkar."
@@ -3942,6 +3934,10 @@
  "e44babd70513971e": {
   "c": "Explicaciones, fichas clave, preguntas y simulacros funcionan sin conexión. Secciones como el profesor con IA y la liga en línea necesitan internet.",
   "tr": "Konu anlatımları, hap bilgiler, sorular ve denemeler internetsiz çalışır. Yapay zekâ öğretmen ve çevrim içi lig gibi bölümler internet ister."
+ },
+ "e45df472fb14c32c": {
+  "c": "Instale el programa desde Microsoft Store y pruébelo durante 60 días.",
+  "tr": "Programı Microsoft Store’dan kurun ve 60 gün deneyin."
  },
  "e465ec80f231fc06": {
   "c": "Elige tu app",
