@@ -51,6 +51,10 @@
   "c": "Затенённые, перекошенные и мятые листы исправляются; на камере появляются подсказки вроде «Чуть ближе» и «Свет отражается».",
   "tr": "Gölgeli, eğik, buruşuk kâğıtlar düzeltilir; kamerada \"Biraz yaklaşın\", \"Işık yansıyor\" gibi canlı ipuçları çıkar."
  },
+ "04077cededf59bfe": {
+  "c": "Windows 10 и 11; скоро для Mac",
+  "tr": "Windows 10 ve 11; Mac için yakında"
+ },
  "0433e177adad13ea": {
   "c": "Оптический бланк ответов",
   "tr": "Optik cevap kâğıdı"
@@ -183,9 +187,17 @@
   "c": "На компьютере Netice пакетно считывает листы из PDF со сканера. Если хотите считывать камерой, считайте телефоном и отправьте результаты на компьютер кнопкой «Отправить на компьютер».",
   "tr": "Netice bilgisayarda kâğıtları tarayıcıdan gelen PDF'lerden toplu okur. Kamerayla okumak isterseniz telefonla okutup \"Bilgisayara okut\" ile sonuçları bilgisayara gönderebilirsiniz."
  },
+ "0ac102dc7a642945": {
+  "c": "60 дней пробно",
+  "tr": "60 gün deneme"
+ },
  "0b0100c696cba6f4": {
   "c": "Мы используем сервис Google Analytics компании Google LLC, чтобы измерять, какие страницы нашего сайта читают, по какому каналу приходят посетители (поисковик, соцсети, реклама) и сколько людей нажимают на значок магазина. Google Analytics тоже загружается, только если вы нажмёте «Принять» в окне внизу сайта; если нажмёте «Отклонить», он не загрузится никогда. Если вы согласитесь, Google получит посещённую страницу, ваше примерное местоположение (страна/город), сведения об устройстве и браузере, а также нажатия на значки магазинов, кнопки загрузки, контактные ссылки и вводное видео; ваш IP-адрес обрабатывается в сокращённом виде. Мы видим эти данные только как сводную статистику и не используем их, чтобы установить вашу личность. Google Analytics никогда не работает на странице результатов (neticeoptik.com/sonuc); данные учеников, экзаменов и занятий из приложения в Google Analytics не отправляются. Данные обрабатываются Google за пределами Турции; нажатие «Принять» считается вашим явным согласием на трансграничную передачу по ст. 9 KVKK, и вы можете отозвать согласие по ссылке <a data-cerez-ayar=\"\" href=\"#cerez\">Настройки cookie</a> внизу страницы. Подробнее — в <a href=\"https://policies.google.com/privacy\">Политике конфиденциальности Google</a>.",
   "tr": "Sitemizin hangi sayfalarının okunduğunu, ziyaretçilerin bize hangi kanaldan (arama motoru, sosyal medya, reklam) geldiğini ve kaç kişinin mağaza rozetine tıkladığını ölçmek için Google LLC'nin Google Analytics hizmetini kullanırız. Google Analytics de yalnızca sitenin altındaki kutuda \"Kabul et\" dediğinizde yüklenir; \"Reddet\" derseniz hiç yüklenmez. Kabul ederseniz Google'a ziyaret ettiğiniz sayfa, yaklaşık konum (ülke/şehir), cihaz ve tarayıcı bilgileri ile mağaza rozeti, indirme düğmesi, iletişim bağlantısı ve tanıtım videosu tıklamaları gönderilir; IP adresiniz kısaltılarak işlenir. Bu bilgileri yalnız toplu istatistik olarak görürüz, sizi kişi olarak tanımlamak için kullanmayız. Sonuç sayfasında (neticeoptik.com/sonuc) Google Analytics hiçbir zaman çalışmaz; uygulamadaki öğrenci, sınav ve çalışma bilgileri Google Analytics'e gönderilmez. Veriler Google tarafından yurt dışında işlenir; \"Kabul et\" demeniz KVKK m. 9 kapsamında yurt dışına aktarım için açık rızanız sayılır ve rızanızı sayfa altındaki <a data-cerez-ayar=\"\" href=\"#cerez\">Çerez tercihleri</a> bağlantısından geri alabilirsiniz. Ayrıntılar için <a href=\"https://policies.google.com/privacy\">Google Gizlilik Politikası</a>."
+ },
+ "0b0e3164c85afafe": {
+  "c": "<b>Что передаётся в интернет:</b> при поиске книги в Kitabe отправляется только ISBN. Если включены напоминания по электронной почте или SMS, адрес или номер читателя и сообщение передаются сервису, который выбрало учреждение. В Künye учреждение при желании само размещает зашифрованный пакет для просмотра оценок на своём сайте.",
+  "tr": "<b>İnternete giden bilgi:</b> Kitabe’de kitap ararken yalnızca ISBN numarası gider. E-posta ya da SMS hatırlatması açılırsa üyenin adresi veya numarası ile ileti, kurumun seçtiği hizmete gider. Künye’de kurum, isterse şifreli not sorgulama paketini kendi sitesine kendisi yükler."
  },
  "0b52a68e53de0560": {
   "c": "Число вопросов: 1–160; число вариантов ответа: 2–5 (от A–B до A–E).",
@@ -351,6 +363,10 @@
   "c": "Загрузить Netice Sınav в Mac App Store",
   "tr": "Netice Sınav'ı Mac App Store'dan indirin"
  },
+ "1657278359c00e2f": {
+  "c": "В этих двух программах для учреждений записи вносит и ведёт само учреждение. Они хранятся только на компьютере, где установлена программа, и не отправляются ни нам, ни в облачный сервис. Статистика использования, рекламный идентификатор и местоположение не собираются.",
+  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar yalnızca programın kurulu olduğu bilgisayarda durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
+ },
  "1657bbeff49de430": {
   "c": "<span class=\"f-baslik\">Поддержка</span><a href=\"indir.html#sss\">Частые вопросы</a><a href=\"sonuc.html\">Мои результаты</a><a href=\"yorumlar.html\">Отзывы пользователей</a><a aria-current=\"page\" href=\"reklam-ver.html\">Реклама у нас</a><a href=\"indir.html#iletisim\">Контакты</a>",
   "tr": "<span class=\"f-baslik\">Destek</span><a href=\"indir.html#sss\">Sık sorulan sorular</a><a href=\"sonuc.html\">Sonuçlarım</a><a href=\"yorumlar.html\">Kullanıcı yorumları</a><a aria-current=\"page\" href=\"reklam-ver.html\">Reklam verin</a><a href=\"indir.html#iletisim\">İletişim</a>"
@@ -406,6 +422,10 @@
  "184d8bc7a459980c": {
   "c": "<b>Коротко</b>Трудность (p) показывает, насколько вопрос лёгкий, дискриминативность (r) — насколько хорошо он отделяет знающих от незнающих, а KR-20 — насколько согласованно измеряет тест в целом. Пересмотрите вопросы с дискриминативностью ниже 0,20, а отрицательные обязательно изучите.",
   "tr": "<b>Kısaca</b>Güçlük (p) sorunun ne kadar kolay olduğunu, ayırt edicilik (r) sorunun bilenle bilmeyeni ne kadar ayırdığını, KR-20 ise testin bütün olarak ne kadar tutarlı ölçtüğünü gösterir. Ayırt ediciliği 0,20'nin altındaki soruları gözden geçirin, negatif olanları mutlaka inceleyin."
+ },
+ "18a30721c9f2fbef": {
+  "c": "Сначала попробуйте 60 дней, потом решайте",
+  "tr": "Önce 60 gün deneyin, sonra karar verin"
  },
  "18d16bfcfe89ea3e": {
   "c": "Подробнее о Netice Sınav",
@@ -763,6 +783,10 @@
   "c": "Какие устройства?",
   "tr": "Hangi cihaz?"
  },
+ "2b63e5ae22769c3b": {
+  "c": "<b translate=\"no\">79 USD</b><span>в год, в других странах</span>",
+  "tr": "<b translate=\"no\">79 USD</b><span>yıllık, diğer ülkelerde</span>"
+ },
  "2badbcb0d970deb2": {
   "c": "Сколько стоит за рубежом?",
   "tr": "Yurt dışında fiyat nedir?"
@@ -798,6 +822,10 @@
  "2d8d2ad873756664": {
   "c": "3 неверных снимают 1 верный",
   "tr": "3 yanlış 1 doğruyu götürür"
+ },
+ "2dcf0e8ba610529f": {
+  "c": "<a class=\"hub-kart\" href=\"netice.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/simge.png\" width=\"64\"><span class=\"hub-kim\">Экзамены</span><b class=\"hub-ad\">Netice</b><span class=\"hub-acik\">Считывание бланков ответов, банк вопросов, табели и анализ класса</span><span class=\"hub-alt\"><span class=\"hub-d hub-y\">Доступно</span><span class=\"hub-git\">Подробнее</span></span></a> <a class=\"hub-kart\" href=\"kitabe.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"><span class=\"hub-kim\">Библиотека</span><b class=\"hub-ad\">Netice Kitabe</b><span class=\"hub-acik\">Книги, читатели, выдача и возврат, штрихкоды и статистика</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 дней пробно</span><span class=\"hub-git\">Подробнее</span></span></a> <a class=\"hub-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"><span class=\"hub-kim\">Учебная часть</span><b class=\"hub-ad\">Netice Künye</b><span class=\"hub-acik\">Личное дело от зачисления до выпуска, посещаемость, оценки и документы</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 дней пробно</span><span class=\"hub-git\">Подробнее</span></span></a>",
+  "tr": "<a class=\"hub-kart\" href=\"netice.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/simge.png\" width=\"64\"/><span class=\"hub-kim\">Sınav</span><b class=\"hub-ad\">Netice</b><span class=\"hub-acik\">Optik form okuma, soru bankası, karne ve sınıf analizi</span><span class=\"hub-alt\"><span class=\"hub-d hub-y\">Yayında</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart\" href=\"kitabe.html\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"/><span class=\"hub-kim\">Kütüphane</span><b class=\"hub-ad\">Netice Kitabe</b><span class=\"hub-acik\">Kitap, üye, ödünç ve iade takibi, barkod ve istatistik</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 gün deneme</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"/><span class=\"hub-kim\">Öğrenci işleri</span><b class=\"hub-ad\">Netice Künye</b><span class=\"hub-acik\">Kayıttan mezuniyete öğrenci dosyası, yoklama, not ve belge</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 gün deneme</span><span class=\"hub-git\">İncele</span></span></a>"
  },
  "2dd11521f2ee8ae3": {
   "c": "Excel хранит, у кого книга, но не сообщит о просрочке. Kitabe рассчитывает срок возврата, выделяет просрочки и показывает брони. Ваш список в Excel тоже пригодится: он загружается в программу.",
@@ -1091,9 +1119,17 @@
   "c": "Трудный вопрос. Возможно, тема пройдена недостаточно или вопрос сбивает с толку.",
   "tr": "Zor soru. Konu yeterince işlenmemiş ya da soru kafa karıştırıcı olabilir."
  },
+ "3ef78552e8bccdd6": {
+  "c": "Готовьте удостоверения сразу для всех по собственному шаблону.",
+  "tr": "Kimlik kartlarını kendi şablonunuzla toplu hazırlayın."
+ },
  "3f203cfc61d456e8": {
   "c": "Пошаговое решение для каждого вопроса",
   "tr": "Her soruda adım adım çözüm yolu"
+ },
+ "3f2bf97315232de1": {
+  "c": "<b translate=\"no\">149 USD</b><span>в год, в других странах</span>",
+  "tr": "<b translate=\"no\">149 USD</b><span>yıllık, diğer ülkelerde</span>"
  },
  "3f78d13ace65b964": {
   "c": "Работает офлайн",
@@ -1130,6 +1166,10 @@
  "41a8634054b919d8": {
   "c": "Одни и те же вопросы печатаются в другом порядке и с другим расположением ответов. Сосед под тем же номером видит совсем другой вопрос; подглядывать бесполезно. Чтобы оценивание было справедливым, вопросы во всех буклетах должны быть одинаковыми; меняется только их порядок.",
   "tr": "Aynı sorular, farklı sırada ve farklı şık düzeninde basılır. Yan sıradaki öğrenci aynı numaralı soruda bambaşka bir soru görür; bakarak işaretlemek işe yaramaz. Ölçmenin adil olması için bütün kitapçıklarda soruların aynı olması, yalnız sıralarının değişmesi gerekir."
+ },
+ "41bb9996deafe269": {
+  "c": "Мы пришлём данные для оплаты. После оплаты лицензионный ключ придёт по электронной почте.",
+  "tr": "Ödeme bilgisini göndeririz. Ödemenin ardından lisans anahtarınız e-postayla gelir."
  },
  "431a6ee2a7cd858d": {
   "c": "Отсканируйте полку и увидите недостающие, стоящие не на месте и неучтённые книги.",
@@ -1571,6 +1611,14 @@
   "c": "Анализ экзамена в Netice.",
   "tr": "Netice'de sınav analizi."
  },
+ "5b36eb232b8c790e": {
+  "c": "<b>Начните с примеров.</b> Не вводите настоящие данные учащихся, пока нет письменного согласия вашей организации и уведомления о защите данных, требуемого в вашей стране (в Турции KVKK).",
+  "tr": "<b>Önce örnek kayıtlarla deneyin.</b> Gerçek öğrenci bilgisi, kurumunuzun yazılı onayı ve ülkenizdeki veri koruma bilgilendirmesi (Türkiye’de KVKK) tamamlanmadan girilmez."
+ },
+ "5b51dac833108b24": {
+  "c": "<b>Удаление:</b> записи удаляются внутри программы. После удаления программы папка с записями остаётся на компьютере; её удаляете вы сами.",
+  "tr": "<b>Silme:</b> Kayıtlar programın içinden silinir. Program kaldırılınca kayıt klasörü bilgisayarda kalır; klasörü siz silersiniz."
+ },
  "5b8c6f4a71786e2c": {
   "c": "YKS: TYT и AYT",
   "tr": "YKS: TYT ve AYT"
@@ -1598,6 +1646,10 @@
  "5cf93a8fd5200411": {
   "c": "<b>266</b><span class=\"muted\">официальных текстов, в полном объёме и офлайн</span>",
   "tr": "<b>266</b><span class=\"muted\">resmî metin, tam metin ve internetsiz</span>"
+ },
+ "5d2abd73214d9a2d": {
+  "c": "Всегда бесплатно и доступно: учёт книг и читателей, выдача и возврат, штрихкоды, инвентаризация, основные отчёты, имя и логотип учреждения, резервные копии и выгрузка ваших данных.",
+  "tr": "Her zaman ücretsiz ve açık: kitap ve üye kaydı, ödünç ve iade, barkod, sayım, temel raporlar, kurum adı ve logosu, yedekleme ve kayıtlarınızı dışarı alma."
  },
  "5d40ccc9764d823e": {
   "c": "Центр загрузок · Netice, Netice Sınav и Netice Kolluk: телефон, планшет, Windows и Mac",
@@ -1647,6 +1699,10 @@
   "c": "Пример: 30 верных, 8 неверных",
   "tr": "Örnek: 30 doğru, 8 yanlış"
  },
+ "5f6cca52f7131224": {
+  "c": "Когда лицензия заканчивается, все функции доступны ещё 30 дней.",
+  "tr": "Lisans süresi bitince bütün özellikler 30 gün daha açık kalır."
+ },
  "5f91ac1ef114cd60": {
   "c": "Pro покупается в программе через Microsoft Store или Apple.",
   "tr": "Pro'yu programın içinden Microsoft Store ya da Apple ile alırsınız."
@@ -1670,6 +1726,10 @@
  "606d11da754c0486": {
   "c": "Бесплатно для телефона, планшета и компьютера; каждое приложение загружается из официального магазина устройства.",
   "tr": "Telefon, tablet ve bilgisayar için ücretsiz; her biri o cihazın resmî mağazasından iner."
+ },
+ "60bc628f375c5948": {
+  "c": "Напишите нам название организации, страну и нужную программу.",
+  "tr": "Kurumunuzun adını, ülkenizi ve istediğiniz programı bize yazın."
  },
  "6119b9ebc2650743": {
   "c": "Месячный план: 59 TL / месяц, отмена в любой момент.",
@@ -1711,6 +1771,14 @@
   "c": "<b>Ученик не отмечает вариант буклета.</b> Лист проверяется не тем ключом.",
   "tr": "<b>Öğrenci kitapçık türünü işaretlemez.</b> Kâğıt yanlış anahtarla puanlanır."
  },
+ "62ee35b2d3625536": {
+  "c": "Все функции можно пробовать 60 дней, затем основные остаются бесплатными. Netice Kitabe Pro стоит 1990 TL в год на организацию, за пределами Турции 79 долларов США.",
+  "tr": "Bütün özellikleri 60 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 79 ABD dolarıdır."
+ },
+ "632554fe77cefe1f": {
+  "c": "<a class=\"btn primary\" href=\"#fiyat\">Цена и лицензия</a>",
+  "tr": "<a class=\"btn primary\" href=\"#fiyat\">Fiyat ve lisans</a>"
+ },
  "63fd4b1e96d3539c": {
   "c": "В пробном тесте панель «Все вопросы» всегда открыта справа; решайте клавишами ← → и A–E.",
   "tr": "Denemede Tüm sorular paneli sağda hep açık; ← → ve A–E tuşlarıyla çözüm."
@@ -1718,6 +1786,10 @@
  "6407b9c6ea9c72d8": {
   "c": "<strong>Профиль</strong><span>Серия занятий, решённые вопросы и значки.</span>",
   "tr": "<strong>Profil</strong><span>Çalışma serisi, çözülen soru ve rozetler.</span>"
+ },
+ "64b9dca37d21996a": {
+  "c": "<b translate=\"no\">4.990 TL</b><span>в год, в Турции</span>",
+  "tr": "<b translate=\"no\">4.990 TL</b><span>yıllık, Türkiye’de</span>"
  },
  "64efefad476321ce": {
   "c": "Все вопросы бесплатно, Pro без рекламы",
@@ -1774,6 +1846,10 @@
  "69154ead99755a1a": {
   "c": "Цены указаны для Турции; приложение и магазин показывают цену для вашей страны. Групповые лицензии для школ и учреждений: <a href=\"fiyatlar.html#kurum\">пакеты для учреждений</a>.",
   "tr": "Fiyatlar Türkiye içindir; uygulama ve mağaza sizin ülkenizin fiyatını gösterir. Okullar ve kurumlar için toplu lisans: <a href=\"fiyatlar.html#kurum\">kurum paketleri</a>."
+ },
+ "6971b010316a6980": {
+  "c": "Netice Kitabe и Netice Künye",
+  "tr": "Netice Kitabe ve Netice Künye"
  },
  "697c85bae572dc3a": {
   "c": "В конце года меняйте классы и период сразу для всех. Каждый сотрудник работает под своим именем, действия записываются.",
@@ -1842,6 +1918,10 @@
  "6da3d2147735e062": {
   "c": "<a href=\"rehber-madde-analizi.html\">Как толковать анализ заданий?</a>",
   "tr": "<a href=\"rehber-madde-analizi.html\">Madde analizi nasıl yorumlanır?</a>"
+ },
+ "6db29c6ed57c56c0": {
+  "c": "<b>Что хранится в Netice Künye:</b> сведения об учащихся, которые внесло учреждение. По желанию оно может внести и данные о здоровье и дисциплине; за необходимые уведомления и согласия отвечает само учреждение. Личные данные, фотографии и вложенные файлы хранятся на компьютере в зашифрованном виде.",
+  "tr": "<b>Netice Künye’de tutulanlar:</b> kurumun girdiği öğrenci bilgileri. Kurum isterse sağlık ve disiplin bilgisi de girebilir; bunlar için gereken aydınlatma ve onay kurumun sorumluluğundadır. Kişisel bilgiler, fotoğraflar ve ekli dosyalar bilgisayarda şifreli saklanır."
  },
  "6e8085fb21137fbc": {
   "c": "Анализ класса и школы, отчёт за период, табели и массовая рассылка родителям.",
@@ -2251,6 +2331,10 @@
   "c": "Используйте вместе, делите работу",
   "tr": "İkisini birlikte kullanın, işi bölüşün"
  },
+ "8512ae1cf74b9851": {
+  "c": "В Netice, Netice Sınav и Netice Kolluk оплату всегда принимает официальный магазин вашего устройства: Google Play, Apple или Microsoft Store. Данные карты к нам не попадают. Лицензии Netice Kitabe и Netice Künye приобретаются напрямую у нас.",
+  "tr": "Netice, Netice Sınav ve Netice Kolluk’ta ödemeyi her zaman cihazınızın resmî mağazası alır: Google Play, Apple ya da Microsoft Store. Kart bilgileriniz bize hiç ulaşmaz. Netice Kitabe ve Netice Künye lisansları ise doğrudan bizden alınır."
+ },
  "853b507b7ed03099": {
   "c": "Бланк ответов, расчёт нетто, анализ заданий, варианты",
   "tr": "Optik form, net hesaplama, madde analizi, kitapçık"
@@ -2326,6 +2410,10 @@
  "88fa996e82290744": {
   "c": "Экран выдачи",
   "tr": "Ödünç verme ekranı"
+ },
+ "88fe570b0c0db590": {
+  "c": "Как получить лицензию?",
+  "tr": "Lisans nasıl alınır?"
  },
  "8908d0515236dd1e": {
   "c": "Экзамены, их вес и проходной балл определяет учреждение. Можно использовать буквенные оценки и средний балл по 4-балльной шкале.",
@@ -2582,6 +2670,10 @@
  "974d372417cbff0b": {
   "c": "Обзорный экран Netice Künye на английском",
   "tr": "Netice Künye'nin İngilizce genel bakış ekranı"
+ },
+ "9756db013e9c3c99": {
+  "c": "Цены на Kitabe и Künye",
+  "tr": "Kitabe ve Künye fiyatları"
  },
  "977a66eb0bcd12e7": {
   "c": "Если отметка варианта пустая, двойная или бледная, предлагается вариант, лучше всего совпадающий с ответами, и выносится на ваше подтверждение при проверке.",
@@ -3031,6 +3123,10 @@
   "c": "Операционная система",
   "tr": "İşletim sistemi"
  },
+ "b2ca2819ec8e075b": {
+  "c": "<b>Что хранится в Netice Kitabe:</b> книги; имена, номера, классы и необязательные контактные данные читателей; история выдачи; учётные записи сотрудников. Папка с записями и резервные копии не зашифрованы, поэтому не допускайте к компьютеру посторонних.",
+  "tr": "<b>Netice Kitabe’de tutulanlar:</b> kitaplar; üyelerin adı, numarası, sınıfı ve isteğe bağlı iletişim bilgileri; ödünç geçmişi; görevli hesapları. Kayıt klasörü ve yedekler şifreli değildir, bilgisayarı yetkisiz kişilere kapalı tutun."
+ },
  "b3252f6c89975743": {
   "c": "Бесплатные руководства для учителей: считывание бланков телефоном, калькулятор нетто, анализ заданий (трудность, дискриминативность, KR-20) и подготовка вариантов A–B.",
   "tr": "Öğretmenler için ücretsiz rehberler: telefonla optik form okuma, net hesaplama aracı, madde analizi (güçlük, ayırt edicilik, KR-20) ve A–B kitapçık hazırlama."
@@ -3042,6 +3138,10 @@
  "b3e938b56043aac2": {
   "c": "Станет ли проще работа в конце года?",
   "tr": "Yıl sonu işleri kolaylaşır mı?"
+ },
+ "b40452c80e7d522e": {
+  "c": "<b>При запросе лицензии</b> название учреждения, страна и контактные данные используются только для подготовки лицензии и ответа вам. В лицензионном ключе указаны название учреждения и дата окончания; он проверяется без подключения к интернету.",
+  "tr": "<b>Lisans alırken</b> yazdığınız kurum adı, ülke ve iletişim bilgisi yalnızca lisansı hazırlamak ve size yanıt vermek için kullanılır. Lisans anahtarının içinde kurumunuzun adı ve bitiş tarihi bulunur; anahtar internete bağlanmadan denetlenir."
  },
  "b46dfdcec94c807d": {
   "c": "<b>Пишите букву варианта на обложке и на каждой странице;</b> убедитесь, что на бланке ответов есть поле варианта.",
@@ -3078,6 +3178,10 @@
  "b67f814c8b557d06": {
   "c": "Законодательство для правоохранительных органов с правовым основанием; краткие ответы на вопросы о допросе, сроке задержания, разрешении на оружие и т. п. — со статьёй и ссылкой на официальный текст. Рядом с вами и на службе, и на экзамене.",
   "tr": "Kolluk mevzuatı madde dayanağıyla; ifade alma, gözaltı süresi, silah ruhsatı gibi sorulara kısa cevap, dayanak maddesi ve resmî metin bağlantısı. Sahada da sınavda da yanında."
+ },
+ "b6f0d16c2b250e0c": {
+  "c": "<span>Windows 10 и 11</span><span>Скоро для Mac</span><span>Работает без интернета</span><span>Данные на вашем компьютере</span><span>15 языков</span>",
+  "tr": "<span>Windows 10 ve 11</span><span>Mac için yakında</span><span>İnternetsiz çalışır</span><span>Kayıtlar kurulu bilgisayarda</span><span>15 dil</span>"
  },
  "b707eef7249166fe": {
   "c": "Процессор",
@@ -3134,6 +3238,10 @@
  "b8d7170a0f31346c": {
   "c": "Выберите самую близкую готовую схему и измените экзамены и веса по своим правилам.",
   "tr": "Hazır düzenlerden en yakınını seçer, sınavları ve ağırlıkları kendi yönetmeliğinize göre değiştirirsiniz."
+ },
+ "b8da0619220b9b30": {
+  "c": "Вставьте ключ на странице лицензии в настройках программы. Интернет не нужен.",
+  "tr": "Anahtarı programın ayarlarındaki lisans sayfasına yapıştırın. İnternet gerekmez."
  },
  "b8de4c7d7b7d805b": {
   "c": "Номер ученика: 6 или 10 цифр; поля для имени и фамилии, класса/параллели и номера удостоверения.",
@@ -3263,9 +3371,17 @@
   "c": "Программа для компьютера платная?",
   "tr": "Bilgisayar programı ücretli mi?"
  },
+ "c269d7cfc1114e6d": {
+  "c": "<b>Сеть учреждения:</b> работа по сети изначально выключена. Если администратор её включит, компьютеры и телефоны в той же сети смогут подключаться к программе.",
+  "tr": "<b>Kurum ağı:</b> Ağ kullanımı kapalı gelir. Yönetici açarsa aynı ağdaki bilgisayar ve telefonlar programa bağlanabilir."
+ },
  "c2a5e76086328178": {
   "c": "Одна программа, два разных учреждения. Учреждения и записи приведены для примера.",
   "tr": "Aynı program, iki ayrı kurum. Kurumlar ve kayıtlar örnektir."
+ },
+ "c2d5e67246e3396e": {
+  "c": "<b translate=\"no\">1.990 TL</b><span>в год, в Турции</span>",
+  "tr": "<b translate=\"no\">1.990 TL</b><span>yıllık, Türkiye’de</span>"
  },
  "c36888486cf033d5": {
   "c": "Как приходят обновления программы?",
@@ -3307,6 +3423,10 @@
   "c": "Бесплатная загрузка, считывание бесплатно",
   "tr": "Ücretsiz iner, okuma ücretsiz"
  },
+ "c5fa1a43f7a600bc": {
+  "c": "в год, в Турции",
+  "tr": "yıllık, Türkiye’de"
+ },
  "c5faf0a4eb92957a": {
   "c": "Обложка руководства Netice Künye",
   "tr": "Netice Künye kullanma kılavuzunun kapağı"
@@ -3314,6 +3434,10 @@
  "c60a3fd1884383cd": {
   "c": "macOS 12 и новее; то же, что на телефоне, на компьютере.",
   "tr": "macOS 12 ve üzeri; telefondakinin aynısı bilgisayarda."
+ },
+ "c60acc58b1f31d49": {
+  "c": "Лицензия включает все функции. Когда она заканчивается, новые записи добавлять нельзя; просмотр, печать и резервное копирование остаются доступны.",
+  "tr": "Lisans bütün özellikleri kapsar. Süresi dolarsa yeni kayıt girilemez; kayıtları okuma, yazdırma ve yedekleme açık kalır."
  },
  "c6134f132a091618": {
   "c": "Считай. Реши. Узнай результат.",
@@ -3438,6 +3562,10 @@
  "cdb493dac37624cd": {
   "c": "Netice Pro 399 TL, Netice Sınav Pro 349 TL, Netice Kolluk Pro 349 TL в год. Основные функции бесплатны; пакеты для школ и учреждений. Оплата через Google Play, Apple и Microsoft Store.",
   "tr": "Netice Pro 399 TL, Netice Sınav Pro 349 TL, Netice Kolluk Pro 349 TL yıllık. Temel özellikler ücretsiz; okul ve kurum paketleri. Ödeme Google Play, Apple ve Microsoft Store üzerinden."
+ },
+ "cdd87f137c5fe769": {
+  "c": "в год, в других странах",
+  "tr": "yıllık, diğer ülkelerde"
  },
  "ce1c25f135fbd35a": {
   "c": "<span class=\"f-baslik\">Приложения</span><a href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Программы для компьютера</a><a href=\"indir.html\">Центр загрузок</a><a href=\"fiyatlar.html\">Цены</a>",
@@ -3695,6 +3823,10 @@
   "c": "Можно установить на компьютер школы или подразделения?",
   "tr": "Okulun ya da birimin bilgisayarına kurabilir miyim?"
  },
+ "dcd294fe23dddb93": {
+  "c": "Запросить лицензию",
+  "tr": "Lisans isteyin"
+ },
  "dce3502bea354c35": {
   "c": "Нажмите «Установить»; программа появится в меню «Пуск».",
   "tr": "\"Yükle\"ye tıklayın; program Başlat menüsüne eklenir."
@@ -3802,6 +3934,10 @@
  "e3b09470336cd335": {
   "c": "Попробуйте Kitabe на своих полках",
   "tr": "Kitabe'yi kendi raflarınızda deneyin"
+ },
+ "e3dfb861ffa4ff83": {
+  "c": "<a class=\"btn ghost\" href=\"#fiyat\">Цена и лицензия</a>",
+  "tr": "<a class=\"btn ghost\" href=\"#fiyat\">Fiyat ve lisans</a>"
  },
  "e3ec4475fef6e090": {
   "c": "<strong>Шаги по делу</strong><span>От места происшествия до допроса шаг за шагом; на каждом шаге — правовое основание.</span>",
@@ -3967,6 +4103,10 @@
   "c": "Куда попадают данные учеников?",
   "tr": "Öğrenci bilgileri nereye gider?"
  },
+ "ee07c3fa49764d8a": {
+  "c": "Последнее обновление: 25 декабря 2026 г. Коротко: Netice не требует аккаунта, не отправляет данные учеников на свой сервер, всё остаётся на вашем устройстве.",
+  "tr": "Son güncelleme: 25 Aralık 2026. Kısaca: Netice hesap istemez, öğrenci bilgilerini kendi sunucusuna göndermez, her şey cihazınızda kalır."
+ },
  "ee0cc6dae23b745f": {
   "c": "Теория, конспекты и выжимки по 185 экзаменам",
   "tr": "185 sınavın konu anlatımı, özet ve hap bilgisi"
@@ -4043,6 +4183,10 @@
   "c": "Учитель готовит экзамен и считывает бланки за секунды, учащийся готовится к экзамену, сотрудник правоохранительных органов учится для службы и экзаменов. Все три приложения работают на телефоне, планшете и компьютере; аккаунт не нужен, ваши данные остаются на устройстве.",
   "tr": "Öğretmen sınavı hazırlar ve kâğıdı saniyeler içinde okur, öğrenci sınavına hazırlanır, kolluk personeli görevine ve sınavına çalışır. Üç uygulama telefonda, tablette ve bilgisayarda çalışır; hesap istemez, verileriniz cihazınızda kalır."
  },
+ "f0dd14530e2d4a09": {
+  "c": "<a class=\"btn ghost\" href=\"kurumlar.html#fiyat\">Цены на Kitabe и Künye</a>",
+  "tr": "<a class=\"btn ghost\" href=\"kurumlar.html#fiyat\">Kitabe ve Künye fiyatları</a>"
+ },
  "f132119c091cc264": {
   "c": "Netice Kolluk: Справочник по преступлениям и делам",
   "tr": "Netice Kolluk: Suç ve vaka rehberi"
@@ -4058,6 +4202,10 @@
  "f1b7b59408eb8350": {
   "c": "Ctrl+F — поиск везде, Esc — на предыдущую страницу.",
   "tr": "Ctrl+F ile her yerde arama, Esc ile bir önceki sayfa."
+ },
+ "f20316f190c19299": {
+  "c": "Цена и лицензия",
+  "tr": "Fiyat ve lisans"
  },
  "f28820a1c25b1685": {
   "c": "Скачайте Netice, задайте экзамен, распечатайте бланк. Считывание всегда бесплатно и без ограничений.",
@@ -4227,6 +4375,10 @@
   "c": "Короткие руководства для каждого этапа экзамена",
   "tr": "Sınav sürecinin her adımı için kısa rehberler"
  },
+ "fa752ec2575166c0": {
+  "c": "В пробный период доступны все функции. Цены указаны за одну организацию на один год.",
+  "tr": "Deneme süresince bütün özellikler açıktır. Fiyatlar kurum başına ve bir yıl içindir."
+ },
  "fab1d5ac18b9c672": {
   "c": "Все три бесплатны, Pro — по желанию",
   "tr": "Üçü de ücretsiz iner, Pro isteğe bağlı"
@@ -4294,6 +4446,10 @@
  "fd69af03329beb49": {
   "c": "Ты создаёшь викторину; друзья сканируют QR-код камерой телефона и подключаются через браузер, без установки приложения. Вопросы появляются у всех одновременно, верный и быстрый ответ приносит больше баллов, рейтинг виден после каждого вопроса. В одной сети Wi-Fi, без интернета. <a href=\"#canli-yarisma\">Как это работает?</a>",
   "tr": "Yarışmayı sen kur; arkadaşların karekodu telefon kamerasıyla okutup tarayıcıdan katılır, uygulama yüklemeleri gerekmez. Sorular herkesin ekranına aynı anda gelir, doğru ve hızlı cevap daha çok puan alır, sıralama her sorudan sonra görünür. Aynı Wi-Fi'da, internetsiz. <a href=\"#canli-yarisma\">Nasıl çalışır?</a>"
+ },
+ "fd8fddbc224ef580": {
+  "c": "С Pro доступны: напоминания по почте и SMS, подробная статистика, документы списком, несколько компьютеров и сотрудников, страница читателя.",
+  "tr": "Pro ile açılanlar: e-posta ve SMS hatırlatmaları, ayrıntılı istatistik, toplu belge, birden çok bilgisayar ve görevli, okuyucu sayfası."
  },
  "fdc57bea3dc10b5c": {
   "c": "В обычной классной контрольной средней трудностью считается 0,30–0,70. Выше 0,70 — лёгкий вопрос, ниже 0,30 — трудный. Если цель — отбор, средняя трудность около 0,50 повышает дискриминативность.",

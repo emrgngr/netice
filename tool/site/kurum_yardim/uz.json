@@ -16,7 +16,7 @@
     ["Yozuvlarimiz qayerda saqlanadi?", "Dastur oʻrnatilgan kompyuterda. Ular bizga yoki boshqa serverga yuborilmaydi. Yozuvlar papkasi va zaxira nusxalar shifrlanmagan, shuning uchun kompyuter va USB xotirani begonalardan saqlang."],
     ["Oʻz nomimiz va logotipimizdan foydalana olamizmi?", "Ha. Birinchi ochilishda muassasa va boʻlim nomi, logotip va rangni kiritasiz. Ular ekranlarda, aʼzo kartalarida, hisobot va hujjatlarda chiqadi."],
     ["Qaysi tillarda ishlaydi?", "Turk, ingliz, fransuz, arab, ozarbayjon, rus, ispan, nemis, indonez, portugal, xitoy, hind, urdu, fors va oʻzbek tillarida. Tarjimalarni ona tili egasi hali tekshirmagan, rasmiy hujjatlarni ishlatishdan oldin oʻqib chiqing."],
-    ["Macda ishlaydimi?", "macOS 13 va undan keyingilari uchun alohida paket bor, lekin u sinov bosqichida: hali haqiqiy Macda tekshirilmagan. Haqiqiy yozuv kiritishdan oldin namuna maʼlumotlar bilan sinab koʻring. Asosiy versiya Windows 10 va 11 uchun."],
+    ["Macda ishlaydimi?", "Mac versiyasi tez orada chiqadi. Hozircha dastur Windows 10 va 11 da ishlaydi."],
     ["Kitoblar roʻyxatini qayta yozish kerakmi?", "Yoʻq. Kitob va aʼzolarni Exceldan, kitob yozuvlarini MARC 21 faylidan olish mumkin. Siz tasdiqlamaguningizcha hech narsa saqlanmaydi."],
     ["Bir nechta kompyuterda ishlatsa boʻladimi?", "Ha. Dastur bitta kompyuterga oʻrnatiladi, boshqalari muassasa tarmogʻidan brauzer orqali ulanadi. Bu ulanish shifrlanmagan, uni faqat xavfsiz tarmoqda yoqing."],
     ["Roʻyxat va hujjatlarni qaysi formatda olish mumkin?", "Word, PDF va Excel formatida, bittalab yoki birdaniga. Har bir hujjatda muassasangiz nomi va logotipi, pastida esa uni olgan kishining ismi va sana boʻladi."],
@@ -25,7 +25,7 @@
     ["Kompyuter buzilsa yoki almashsa nima boʻladi?", "Dastur oʻzi zaxira nusxa oladi. Ikkinchi zaxira joyi sifatida USB xotira yoki tarmoq papkasini tanlang. Yangi kompyuterga dasturni oʻrnatib, oxirgi nusxani tiklaysiz."],
     ["Administrator parolini unutsak-chi?", "Dastur oʻrnatilgan kompyuterda vaqtinchalik parol yaratish mumkin. Qadamlar qoʻllanmaning muammolarni hal qilish qismida."],
     ["Oʻrnatishda Windows nega ogohlantiradi?", "Oʻrnatish fayli hali pullik nashriyotchi sertifikati bilan imzolanmagan. Uni faqat biz yuborgan havoladan yuklab oling. Ogohlantirishda avval More info, keyin Run anyway tugmasini bosing (nomlari Windows tiliga qarab farq qilishi mumkin)."],
-    ["Narxi qancha?", "Netice Kitabe sinov bosqichida, hali sotuvda emas. Sinab koʻrish uchun bizga yozing."]
+    ["Narxi qancha?", "Barcha imkoniyatlarni 60 kun sinaysiz, keyin asosiy ishlar bepul qoladi. Netice Kitabe Pro har bir muassasa uchun yiliga 1 990 TL, Turkiyadan tashqarida 79 AQSH dollari."]
   ],
   "kunye_sss": [
     ["Ishlashi uchun internet kerakmi?", "Yoʻq. Oʻrnatilgandan keyin internet umuman kerak emas. Aʼzolik yoki bulut hisobi yoʻq."],
@@ -35,13 +35,13 @@
     ["Qanday hujjat va statistika olish mumkin?", "Transkript, tabel, oʻquvchi maʼlumotnomasi va qisqa axborot xati, shuningdek baholar, davomat va sinflarni taqqoslash hisobotlari. Oʻz savolingiz boʻyicha statistika ham tuzishingiz mumkin."],
     ["Oʻquvchilar baholarini qanday koʻradi?", "Oʻquvchi raqami va siz bergan kod bilan, faqat oʻz baholarini. Muassasada Wi-Fi tarmogʻidan koʻradi. Tashqaridan koʻrish uchun dastur shifrlangan paket tayyorlaydi, uni muassasa oʻz saytiga joylaydi. Bu imkoniyat boshida oʻchiq turadi."],
     ["Qaysi tillarda ishlaydi?", "Turk, ingliz, fransuz, arab, ozarbayjon, rus, ispan, nemis, indonez, portugal, xitoy, hind, urdu, fors va oʻzbek tillarida. Tarjimalarni ona tili egasi hali tekshirmagan, rasmiy hujjatlarni ishlatishdan oldin oʻqib chiqing."],
-    ["Macda ishlaydimi?", "macOS 13 va undan keyingilari uchun alohida paket bor, lekin u sinov bosqichida: hali haqiqiy Macda tekshirilmagan. Haqiqiy yozuv kiritishdan oldin namuna maʼlumotlar bilan sinab koʻring. Asosiy versiya Windows 10 va 11 uchun."],
+    ["Macda ishlaydimi?", "Mac versiyasi tez orada chiqadi. Hozircha dastur Windows 10 va 11 da ishlaydi."],
     ["Roʻyxat va hujjatlarni qaysi formatda olish mumkin?", "Word, PDF va Excel formatida, bittalab yoki birdaniga. Har bir hujjatda muassasangiz nomi va logotipi, pastida esa uni olgan kishining ismi va sana boʻladi."],
     ["Xodimlar vakolatini kim belgilaydi, amallar yozib boriladimi?", "Hisoblarni faqat administrator ochadi; vakolatga oxirgi kun qoʻyishi, uzaytirishi yoki darhol bekor qilishi mumkin. Qidiruvlar, ochilgan yozuvlar va olingan hujjatlar kishining ismi bilan yoziladi. Bu yozuvni faqat administrator koʻradi va dasturdan oʻchira olmaydi."],
     ["Excel roʻyxatlarimizni oʻtkaza olamizmi?", "Ha. Dastur keng tarqalgan sarlavhalarni taniydi, qolganlarini siz moslaysiz. Avval sinov oʻtkazilib, xato qatorlar koʻrsatiladi, siz tasdiqlagach saqlanadi."],
     ["Bir nechta kompyuterda ishlatsa boʻladimi?", "Ha. Boshqa kompyuterlar muassasa tarmogʻidan shifrlangan holda ulanadi. Har bir foydalanuvchi faqat ruxsat berilgan boʻlimlarni koʻradi."],
     ["Kompyuter buzilsa nima boʻladi?", "Oxirgi zaxira nusxani yangi kompyuterda tiklash kodi bilan ochasiz. Kod yoʻqolsa, yozuvlarni hech kim ocha olmaydi, biz ham. Kodni birinchi kuni chop etib, nusxalardan alohida, qulflangan joyda saqlang."],
     ["Haqiqiy maʼlumot kiritishdan oldin nima qilish kerak?", "Muassasangizdan yozma ruxsat oling va mamlakatingizning shaxsiy maʼlumotlarni himoya qilish talablarini bajaring. Ungacha toʻqima shaxslardan iborat namuna yozuvlar bilan sinang."],
-    ["Qanday olsak boʻladi?", "Netice Künye hali sotuvda emas, sinov uchun muassasalar qidiryapmiz. Muassasa turi va oʻquvchilar sonini yozing."]
+    ["Qanday olsak boʻladi?", "Barcha imkoniyatlarni 60 kun sinaysiz. Keyin litsenziya har bir muassasa uchun yiliga 4 990 TL, Turkiyadan tashqarida 149 AQSH dollari. Litsenziya uchun bizga yozing."]
   ]
 }
