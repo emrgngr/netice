@@ -1,7 +1,7 @@
 {
   "ad": "Bahasa Indonesia",
   "baslik": "Panduan dan pertanyaan umum",
-  "giris": "Unduh panduan Netice Kitabe (perpustakaan) dan Netice Künye (data siswa), dan temukan jawaban atas pertanyaan umum. Panduan gratis dan tidak perlu mendaftar.",
+  "giris": "Unduh panduan program Netice untuk lembaga, tonton videonya, dan temukan jawaban atas pertanyaan umum. Semuanya gratis dan tidak perlu mendaftar.",
   "kilavuz": "panduan pengguna",
   "kitabe": "Pemasangan, buku dan anggota, peminjaman dan pengembalian, pemindaian barcode dengan ponsel, stok opname, statistik, pencadangan, dan pemecahan masalah, disertai tangkapan layar.",
   "kunye": "Pemasangan, berkas siswa, nilai, transkrip, statistik, pengecekan nilai, hak akses, pencadangan, dan pemecahan masalah, disertai tangkapan layar.",
@@ -12,36 +12,209 @@
   "sss": "Pertanyaan umum",
   "yaz": "Jika pertanyaan Anda tidak terjawab di sini, tulislah kepada kami.",
   "kitabe_sss": [
-    ["Apakah perlu internet?", "Tidak. Peminjaman, pengembalian, stok opname, laporan, pencetakan, dan pencadangan berjalan tanpa internet. Hanya pencarian buku dengan ISBN, pratinjau daring, email, dan SMS yang memakai internet, dan Anda bebas memakainya atau tidak. Microsoft Store dihubungi saat lisensi dibeli atau diperiksa; catatan Anda tidak dikirim."],
-    ["Di mana data kami disimpan?", "Di komputer tempat program dipasang. Data tidak dikirim kepada kami atau ke server lain. Folder data dan cadangan tidak dienkripsi, jadi jauhkan komputer dan USB dari orang yang tidak berwenang."],
-    ["Bisakah memakai nama dan logo kami sendiri?", "Bisa. Saat pertama dibuka, Anda mengisi nama lembaga dan unit, logo, dan warna. Semuanya tampil di layar, kartu anggota, laporan, dan dokumen."],
-    ["Bahasa apa saja yang tersedia?", "Turki, Inggris, Prancis, Arab, Azerbaijan, Rusia, Spanyol, Jerman, Indonesia, Portugis, Tionghoa, Hindi, Urdu, Persia, dan Uzbek. Terjemahannya belum diperiksa penutur asli, jadi bacalah dokumen resmi sebelum digunakan."],
-    ["Apakah berjalan di Mac?", "Versi Mac segera hadir. Untuk saat ini program berjalan di Windows 10 dan 11."],
-    ["Apakah daftar buku harus diketik ulang?", "Tidak. Buku dan anggota dapat diimpor dari Excel, dan data buku dari berkas MARC 21. Tidak ada yang disimpan sebelum Anda setujui."],
-    ["Bisakah dipakai di beberapa komputer?", "Bisa. Program dipasang di satu komputer, yang lain terhubung lewat peramban di jaringan lembaga. Sambungan ini tidak dienkripsi, jadi aktifkan hanya di jaringan yang aman."],
-    ["Dalam format apa daftar dan dokumen dapat disimpan?", "Word, PDF, dan Excel, satu per satu atau sekaligus. Setiap dokumen memuat nama dan logo lembaga Anda, dan di bagian bawah nama orang yang mengambilnya serta tanggal."],
-    ["Siapa yang mengatur hak akses petugas, dan apakah kegiatan dicatat?", "Hanya administrator yang membuat akun; ia dapat menetapkan tanggal akhir, memperpanjang akses, atau langsung mencabutnya. Pencarian, data yang dibuka, dan dokumen yang diambil dicatat atas nama orangnya. Hanya administrator yang melihat catatan ini, dan catatan tidak dapat dihapus dari program."],
-    ["Apakah harus membeli pemindai barcode?", "Tidak. Kamera ponsel sudah cukup, tanpa memasang aplikasi. Ponsel dan komputer harus berada di jaringan yang sama. Peramban menampilkan peringatan satu kali saat pertama terhubung."],
-    ["Bagaimana jika komputer rusak atau diganti?", "Program membuat cadangan secara otomatis. Pilih USB atau folder jaringan sebagai folder cadangan kedua. Di komputer baru, pasang program lalu pulihkan cadangan terakhir."],
-    ["Bagaimana jika kata sandi administrator terlupa?", "Anda dapat membuat kata sandi sementara di komputer tempat program dipasang. Langkahnya ada di panduan, bagian pemecahan masalah."],
-    ["Mengapa Windows menampilkan peringatan saat pemasangan?", "Berkas pemasangan belum ditandatangani dengan sertifikat penerbit berbayar. Unduh hanya dari tautan yang kami kirim. Pada peringatan, pilih More info lalu Run anyway (namanya dapat berbeda menurut bahasa Windows)."],
-    ["Berapa harganya?", "Anda dapat mencoba semua fitur selama 60 hari, setelah itu fungsi dasar tetap gratis. Netice Kitabe Pro berharga 1.990 TL per tahun per lembaga, atau 79 dolar AS di luar Turki."]
+    [
+      "Apakah perlu internet?",
+      "Tidak. Peminjaman, pengembalian, stok opname, laporan, pencetakan, dan pencadangan berjalan tanpa internet. Hanya pencarian buku dengan ISBN, pratinjau daring, email, dan SMS yang memakai internet, dan Anda bebas memakainya atau tidak. Microsoft Store dihubungi saat lisensi dibeli atau diperiksa; catatan Anda tidak dikirim."
+    ],
+    [
+      "Di mana data kami disimpan?",
+      "Di komputer tempat program dipasang. Data tidak dikirim kepada kami atau ke server lain. Folder data dan cadangan tidak dienkripsi, jadi jauhkan komputer dan USB dari orang yang tidak berwenang."
+    ],
+    [
+      "Bisakah memakai nama dan logo kami sendiri?",
+      "Bisa. Saat pertama dibuka, Anda mengisi nama lembaga dan unit, logo, dan warna. Semuanya tampil di layar, kartu anggota, laporan, dan dokumen."
+    ],
+    [
+      "Bahasa apa saja yang tersedia?",
+      "Turki, Inggris, Prancis, Arab, Azerbaijan, Rusia, Spanyol, Jerman, Indonesia, Portugis, Tionghoa, Hindi, Urdu, Persia, dan Uzbek. Terjemahannya belum diperiksa penutur asli, jadi bacalah dokumen resmi sebelum digunakan."
+    ],
+    [
+      "Apakah berjalan di Mac?",
+      "Versi Mac segera hadir. Untuk saat ini program berjalan di Windows 10 dan 11."
+    ],
+    [
+      "Apakah daftar buku harus diketik ulang?",
+      "Tidak. Buku dan anggota dapat diimpor dari Excel, dan data buku dari berkas MARC 21. Tidak ada yang disimpan sebelum Anda setujui."
+    ],
+    [
+      "Bisakah dipakai di beberapa komputer?",
+      "Bisa. Program dipasang di satu komputer, yang lain terhubung lewat peramban di jaringan lembaga. Sambungan ini tidak dienkripsi, jadi aktifkan hanya di jaringan yang aman."
+    ],
+    [
+      "Dalam format apa daftar dan dokumen dapat disimpan?",
+      "Word, PDF, dan Excel, satu per satu atau sekaligus. Setiap dokumen memuat nama dan logo lembaga Anda, dan di bagian bawah nama orang yang mengambilnya serta tanggal."
+    ],
+    [
+      "Siapa yang mengatur hak akses petugas, dan apakah kegiatan dicatat?",
+      "Hanya administrator yang membuat akun; ia dapat menetapkan tanggal akhir, memperpanjang akses, atau langsung mencabutnya. Pencarian, data yang dibuka, dan dokumen yang diambil dicatat atas nama orangnya. Hanya administrator yang melihat catatan ini, dan catatan tidak dapat dihapus dari program."
+    ],
+    [
+      "Apakah harus membeli pemindai barcode?",
+      "Tidak. Kamera ponsel sudah cukup, tanpa memasang aplikasi. Ponsel dan komputer harus berada di jaringan yang sama. Peramban menampilkan peringatan satu kali saat pertama terhubung."
+    ],
+    [
+      "Bagaimana jika komputer rusak atau diganti?",
+      "Program membuat cadangan secara otomatis. Pilih USB atau folder jaringan sebagai folder cadangan kedua. Di komputer baru, pasang program lalu pulihkan cadangan terakhir."
+    ],
+    [
+      "Bagaimana jika kata sandi administrator terlupa?",
+      "Anda dapat membuat kata sandi sementara di komputer tempat program dipasang. Langkahnya ada di panduan, bagian pemecahan masalah."
+    ],
+    [
+      "Mengapa Windows menampilkan peringatan saat pemasangan?",
+      "Berkas pemasangan belum ditandatangani dengan sertifikat penerbit berbayar. Unduh hanya dari tautan yang kami kirim. Pada peringatan, pilih More info lalu Run anyway (namanya dapat berbeda menurut bahasa Windows)."
+    ],
+    [
+      "Berapa harganya?",
+      "Anda dapat mencoba semua fitur selama 60 hari, setelah itu fungsi dasar tetap gratis. Netice Kitabe Pro berharga 1.990 TL per tahun per lembaga, atau 79 dolar AS di luar Turki."
+    ]
   ],
   "kunye_sss": [
-    ["Apakah perlu internet?", "Tidak. Pekerjaan sehari-hari tidak memerlukan internet. Microsoft Store dihubungi saat lisensi dibeli atau diperiksa; catatan Anda tidak dikirim."],
-    ["Di mana data siswa disimpan dan apakah dienkripsi?", "Di komputer tempat program dipasang. Data pribadi, foto, dan lampiran dienkripsi, juga di dalam cadangan. Berkas yang disimpan sebagai Word, PDF, atau Excel dan dokumen yang dicetak tidak dienkripsi, jadi lindungi secara terpisah."],
-    ["Untuk siapa program ini?", "Untuk sekolah, universitas, tempat kursus, asrama, serta unit pelatihan kerja dan magang. Bagian yang tampil mengikuti jenis lembaga yang Anda pilih. Layar dan dokumen memuat nama dan logo Anda."],
-    ["Bisakah menentukan sistem nilai sendiri?", "Bisa. Anda menentukan bobot ujian, nilai tertinggi, nilai lulus, ujian ulang, dan nilai huruf. Skala 100, 20, dan 10, GPA 4, serta skala 1 sampai 6 sudah tersedia."],
-    ["Dokumen dan statistik apa yang tersedia?", "Transkrip, rapor, surat keterangan siswa, dan catatan ringkas, serta laporan nilai, ketidakhadiran, dan perbandingan kelas. Anda juga dapat menyusun statistik sesuai pertanyaan sendiri."],
-    ["Bagaimana siswa melihat nilainya?", "Dengan nomor siswa dan kode dari Anda, dan hanya nilainya sendiri. Di dalam lembaga, siswa memakai jaringan Wi-Fi. Untuk akses dari luar, program menyiapkan paket terenkripsi yang Anda unggah sendiri ke situs lembaga. Fitur ini nonaktif pada awalnya."],
-    ["Bahasa apa saja yang tersedia?", "Turki, Inggris, Prancis, Arab, Azerbaijan, Rusia, Spanyol, Jerman, Indonesia, Portugis, Tionghoa, Hindi, Urdu, Persia, dan Uzbek. Terjemahannya belum diperiksa penutur asli, jadi bacalah dokumen resmi sebelum digunakan."],
-    ["Apakah berjalan di Mac?", "Versi Mac segera hadir. Untuk saat ini program berjalan di Windows 10 dan 11."],
-    ["Dalam format apa daftar dan dokumen dapat disimpan?", "Word, PDF, dan Excel, satu per satu atau sekaligus. Setiap dokumen memuat nama dan logo lembaga Anda, dan di bagian bawah nama orang yang mengambilnya serta tanggal."],
-    ["Siapa yang mengatur hak akses petugas, dan apakah kegiatan dicatat?", "Hanya administrator yang membuat akun; ia dapat menetapkan tanggal akhir, memperpanjang akses, atau langsung mencabutnya. Pencarian, data yang dibuka, dan dokumen yang diambil dicatat atas nama orangnya. Hanya administrator yang melihat catatan ini, dan catatan tidak dapat dihapus dari program."],
-    ["Bisakah mengimpor daftar Excel kami?", "Bisa. Program mengenali judul kolom yang umum dan Anda mencocokkan sisanya. Uji coba dilakukan lebih dulu, baris yang salah ditampilkan, dan data disimpan setelah Anda setujui."],
-    ["Bisakah dipakai di beberapa komputer?", "Bisa. Komputer lain terhubung lewat jaringan lembaga dengan sambungan terenkripsi. Setiap pengguna hanya melihat bagian yang diizinkan."],
-    ["Bagaimana jika komputer rusak?", "Anda membuka cadangan terakhir di komputer baru dengan kode pemulihan. Jika kode hilang, tidak ada yang dapat membuka data, termasuk kami. Cetak kode pada hari pertama dan simpan di tempat terkunci, terpisah dari cadangan."],
-    ["Apa yang harus dilakukan sebelum memasukkan data asli?", "Mintalah persetujuan tertulis dari lembaga dan penuhi kewajiban perlindungan data di negara Anda. Sebelum itu, cobalah dengan data contoh yang berisi orang rekaan."],
-    ["Bagaimana cara mendapatkannya?", "Anda dapat mencoba semua fitur selama 60 hari. Setelah itu lisensi berharga 4.990 TL per tahun per lembaga, atau 149 dolar AS di luar Turki. Lisensi hanya dijual di Microsoft Store."]
+    [
+      "Apakah perlu internet?",
+      "Tidak. Pekerjaan sehari-hari tidak memerlukan internet. Microsoft Store dihubungi saat lisensi dibeli atau diperiksa; catatan Anda tidak dikirim."
+    ],
+    [
+      "Di mana data siswa disimpan dan apakah dienkripsi?",
+      "Di komputer tempat program dipasang. Data pribadi, foto, dan lampiran dienkripsi, juga di dalam cadangan. Berkas yang disimpan sebagai Word, PDF, atau Excel dan dokumen yang dicetak tidak dienkripsi, jadi lindungi secara terpisah."
+    ],
+    [
+      "Untuk siapa program ini?",
+      "Untuk sekolah, universitas, tempat kursus, asrama, serta unit pelatihan kerja dan magang. Bagian yang tampil mengikuti jenis lembaga yang Anda pilih. Layar dan dokumen memuat nama dan logo Anda."
+    ],
+    [
+      "Bisakah menentukan sistem nilai sendiri?",
+      "Bisa. Anda menentukan bobot ujian, nilai tertinggi, nilai lulus, ujian ulang, dan nilai huruf. Skala 100, 20, dan 10, GPA 4, serta skala 1 sampai 6 sudah tersedia."
+    ],
+    [
+      "Dokumen dan statistik apa yang tersedia?",
+      "Transkrip, rapor, surat keterangan siswa, dan catatan ringkas, serta laporan nilai, ketidakhadiran, dan perbandingan kelas. Anda juga dapat menyusun statistik sesuai pertanyaan sendiri."
+    ],
+    [
+      "Bagaimana siswa melihat nilainya?",
+      "Dengan nomor siswa dan kode dari Anda, dan hanya nilainya sendiri. Di dalam lembaga, siswa memakai jaringan Wi-Fi. Untuk akses dari luar, program menyiapkan paket terenkripsi yang Anda unggah sendiri ke situs lembaga. Fitur ini nonaktif pada awalnya."
+    ],
+    [
+      "Bahasa apa saja yang tersedia?",
+      "Turki, Inggris, Prancis, Arab, Azerbaijan, Rusia, Spanyol, Jerman, Indonesia, Portugis, Tionghoa, Hindi, Urdu, Persia, dan Uzbek. Terjemahannya belum diperiksa penutur asli, jadi bacalah dokumen resmi sebelum digunakan."
+    ],
+    [
+      "Apakah berjalan di Mac?",
+      "Versi Mac segera hadir. Untuk saat ini program berjalan di Windows 10 dan 11."
+    ],
+    [
+      "Dalam format apa daftar dan dokumen dapat disimpan?",
+      "Word, PDF, dan Excel, satu per satu atau sekaligus. Setiap dokumen memuat nama dan logo lembaga Anda, dan di bagian bawah nama orang yang mengambilnya serta tanggal."
+    ],
+    [
+      "Siapa yang mengatur hak akses petugas, dan apakah kegiatan dicatat?",
+      "Hanya administrator yang membuat akun; ia dapat menetapkan tanggal akhir, memperpanjang akses, atau langsung mencabutnya. Pencarian, data yang dibuka, dan dokumen yang diambil dicatat atas nama orangnya. Hanya administrator yang melihat catatan ini, dan catatan tidak dapat dihapus dari program."
+    ],
+    [
+      "Bisakah mengimpor daftar Excel kami?",
+      "Bisa. Program mengenali judul kolom yang umum dan Anda mencocokkan sisanya. Uji coba dilakukan lebih dulu, baris yang salah ditampilkan, dan data disimpan setelah Anda setujui."
+    ],
+    [
+      "Bisakah dipakai di beberapa komputer?",
+      "Bisa. Komputer lain terhubung lewat jaringan lembaga dengan sambungan terenkripsi. Setiap pengguna hanya melihat bagian yang diizinkan."
+    ],
+    [
+      "Bagaimana jika komputer rusak?",
+      "Anda membuka cadangan terakhir di komputer baru dengan kode pemulihan. Jika kode hilang, tidak ada yang dapat membuka data, termasuk kami. Cetak kode pada hari pertama dan simpan di tempat terkunci, terpisah dari cadangan."
+    ],
+    [
+      "Apa yang harus dilakukan sebelum memasukkan data asli?",
+      "Mintalah persetujuan tertulis dari lembaga dan penuhi kewajiban perlindungan data di negara Anda. Sebelum itu, cobalah dengan data contoh yang berisi orang rekaan."
+    ],
+    [
+      "Bagaimana cara mendapatkannya?",
+      "Anda dapat mencoba semua fitur selama 60 hari. Setelah itu lisensi berharga 4.990 TL per tahun per lembaga, atau 149 dolar AS di luar Turki. Lisensi hanya dijual di Microsoft Store."
+    ]
+  ],
+  "mihman": "Pemasangan, tamu masuk dan keluar, janji temu, izin jangka panjang, paket dan dokumen, serah terima jaga, daftar evakuasi, hak akses, jaringan lembaga, dan pencadangan.",
+  "nizam": "Pemasangan, data staf dan halangan, penyusunan jadwal jaga, perubahan manual, permintaan tukar, dokumen, statistik, jaringan lembaga, dan pencadangan.",
+  "tanitim": "Perkenalan singkat",
+  "egitim": "Video pelatihan",
+  "videonotu": "Untuk saat ini, video ini tersedia dalam bahasa:",
+  "yakinda": "Segera hadir",
+  "mihman_sss": [
+    [
+      "Apakah program tersambung ke internet?",
+      "Tidak. Data tetap di komputer tempat program dipasang."
+    ],
+    [
+      "Bisakah dipakai di beberapa gerbang?",
+      "Ya. Program dipasang di satu komputer; gerbang lain tersambung lewat peramban di jaringan lembaga."
+    ],
+    [
+      "Bisakah dipakai dalam bahasa atau negara lain?",
+      "Ya, dalam lima belas bahasa. Pilih negara di “Pengaturan › Lembaga”. Aturan data pribadi berbeda di tiap negara, tanyakan kepada bagian hukum Anda."
+    ],
+    [
+      "Haruskah kartu identitas ditahan?",
+      "Tidak. Kartu dilihat, nomornya diisi, lalu langsung dikembalikan. Tidak ada salinan yang disimpan."
+    ],
+    [
+      "Pengunjung pulang membawa kartu. Apa yang harus dilakukan?",
+      "Catat keluarnya, lalu tandai kartu hilang di “Kartu, loker, kendaraan”."
+    ],
+    [
+      "Apakah pembaca barcode wajib?",
+      "Tidak, nomor bisa diketik. Pembaca yang bekerja seperti papan ketik dan membaca Code 128 tidak perlu diatur."
+    ],
+    [
+      "Saya lupa sandi.",
+      "Pengelola pengguna dapat memberi sandi baru. Jika tidak ada yang bisa masuk, tekan “Lupa kata sandi” di komputer tempat program dipasang."
+    ],
+    [
+      "Kode pemulihan kami hilang.",
+      "Ambil kode baru di “Pengaturan › Cadangan dan data” dan segera buat cadangan."
+    ],
+    [
+      "Apakah catatan hilang saat listrik padam?",
+      "Yang disimpan langsung ditulis ke disk. Hanya formulir yang belum disimpan yang hilang."
+    ],
+    [
+      "Apakah ada pengenalan wajah atau sidik jari?",
+      "Tidak. Program tidak mengumpulkan data biometrik."
+    ]
+  ],
+  "nizam_sss": [
+    [
+      "Mengapa ada tempat yang kosong?",
+      "Tidak ada yang memenuhi aturan pada hari itu. Tekan tempat kosong untuk melihat alasan setiap orang. Anda tetap dapat memilih seseorang atau melonggarkan aturan."
+    ],
+    [
+      "Apakah orang baru mendapat terlalu banyak jaga?",
+      "Tidak. Bagiannya dihitung sejak tanggal mulai bertugas."
+    ],
+    [
+      "Seseorang berhalangan di tengah bulan. Apa yang harus dilakukan?",
+      "Catat ketidakhadirannya, tekan jaga yang berwarna merah, lalu pilih orang pertama dalam daftar. Jika jadwal sudah terbit, tulis alasannya."
+    ],
+    [
+      "Apakah program tersambung ke internet?",
+      "Tidak. Data tetap di komputer tempat program dipasang."
+    ],
+    [
+      "Bisakah dipakai dalam bahasa atau negara lain?",
+      "Ya, dalam lima belas bahasa. Pilih negara di “Pola jaga › Akhir pekan dan hari libur”. Aturan data pribadi berbeda di tiap negara, tanyakan kepada bagian hukum Anda."
+    ],
+    [
+      "Saya lupa sandi.",
+      "Pengelola pengguna dapat memberi sandi baru. Jika tidak ada yang bisa masuk, tekan “Lupa kata sandi” di komputer tempat program dipasang."
+    ],
+    [
+      "Kode pemulihan kami hilang.",
+      "Ambil kode baru di “Pengaturan › Cadangan dan data” dan segera buat cadangan."
+    ],
+    [
+      "Apakah catatan hilang saat listrik padam?",
+      "Yang disimpan langsung ditulis ke disk. Hanya formulir yang belum disimpan yang hilang."
+    ],
+    [
+      "Apakah ada pengenalan wajah atau sidik jari?",
+      "Tidak. Program tidak mengumpulkan data biometrik."
+    ]
   ]
 }

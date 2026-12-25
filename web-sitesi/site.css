@@ -1299,3 +1299,6 @@ main.kurum .ku-hero h1 { max-width: none; }
 @media (max-width: 760px) { .ku-rehber, .ku-dort { grid-template-columns: 1fr; } .ku-rehber { gap: 36px; } }
 @media (max-width: 600px) { .ku-kapak { grid-template-columns: 1fr; gap: 18px; } .ku-kitle dl { grid-template-columns: 1fr; gap: 22px; } .ku-kafe, .ku-kapak { border-radius: 22px; } }
 .ku-ara { margin-top: clamp(48px, 7vw, 80px); }
+.yd-video { margin-top: 32px; }
+.yd-video figcaption small { display: block; margin-top: 4px; font-weight: 400; }
+.yd-yakinda { justify-self: start; }

@@ -1,7 +1,7 @@
 {
   "ad": "Türkçe",
   "baslik": "Kılavuzlar ve sıkça sorulan sorular",
-  "giris": "Netice Kitabe ve Netice Künye'nin kullanma kılavuzlarını indirin, merak ettiklerinizin yanıtını okuyun. Kılavuzlar ücretsizdir, kayıt gerekmez.",
+  "giris": "Netice kurum programlarının kılavuzlarını indirin, videolarını izleyin, merak ettiklerinizin yanıtını okuyun. Hepsi ücretsizdir, kayıt gerekmez.",
   "kilavuz": "kullanma kılavuzu",
   "kitabe": "Kurulum, kitap ve üye kaydı, ödünç ve iade, telefonla barkod okutma, sayım, istatistik, yedekleme ve sorun giderme; ekran görüntüleriyle.",
   "kunye": "Kurulum, öğrenci dosyası, yoklama, not sistemi, transkript, istatistik, not sorgulama, yetkiler, yedekleme ve sorun giderme; ekran görüntüleriyle.",
@@ -12,36 +12,233 @@
   "sss": "Sıkça sorulan sorular",
   "yaz": "Sorunuzun yanıtı burada yoksa bize yazın.",
   "kitabe_sss": [
-    ["Çalışması için internet gerekir mi?", "Hayır. Ödünç, iade, sayım, rapor, yazdırma ve yedekleme internetsiz çalışır. Yalnız ISBN ile kitap bilgisi arama, çevrimiçi ön izleme, e-posta ve SMS internet kullanır. Bunları kullanıp kullanmamak size kalır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."],
-    ["Kayıtlarımız nerede durur?", "Programın kurulu olduğu bilgisayarda. Bize ya da başka bir sunucuya gönderilmez. Kayıt klasörü ve yedekler şifreli değildir, bu yüzden bilgisayarı ve USB belleği yetkisiz kişilere kapalı tutun."],
-    ["Kendi adımızı ve logomuzu kullanabilir miyiz?", "Evet. İlk açılışta kurum ve birim adınızı, logonuzu ve renginizi girersiniz. Ekranlar, üye kartları, raporlar ve belgeler bunlarla çıkar."],
-    ["Hangi dillerde çalışır?", "Türkçe, İngilizce, Fransızca, Arapça, Azerbaycanca, Rusça, İspanyolca, Almanca, Endonezce, Portekizce, Çince, Hintçe, Urduca, Farsça ve Özbekçe. Çevirileri anadili konuşan biri henüz denetlemedi, resmî belgeleri kullanmadan önce okuyun."],
-    ["Mac'te çalışır mı?", "Mac sürümü yakında. Şimdilik Windows 10 ve 11’de çalışır."],
-    ["Kitap listemizi yeniden yazmamız gerekir mi?", "Hayır. Kitap ve üye listelerini Excel'den, kitap kayıtlarını MARC 21 dosyasından alabilirsiniz. Siz onaylamadan hiçbir şey kaydedilmez."],
-    ["Birden çok bilgisayarda kullanabilir miyiz?", "Evet. Program tek bilgisayara kurulur, diğerleri kurumun kendi ağından tarayıcıyla bağlanır. Bu bağlantı şifreli değildir, yalnız güvenli kurum ağında açın."],
-    ["Listeleri ve belgeleri hangi biçimde alabiliriz?", "Word, PDF ve Excel olarak, tek tek ya da toplu. Her belgede kurumunuzun adı ve logosu, altında belgeyi alan kişinin adı ve tarih yer alır."],
-    ["Görevlilerin yetkisini kim belirler, yapılanlar izlenir mi?", "Hesapları yalnız yönetici açar; yetkiye son gün koyabilir, uzatabilir ya da hemen iptal edebilir. Aramalar, açılan kayıtlar ve alınan belgeler kişinin adıyla kaydedilir. Bu kaydı yalnız yönetici görür ve programdan silemez."],
-    ["Barkod okuyucu almamız şart mı?", "Hayır. Telefonun kamerası barkod okuyucu yerine geçer, uygulama kurulmaz. Telefon ve bilgisayar aynı ağda olmalıdır. İlk bağlantıda tarayıcı bir kez uyarı gösterir."],
-    ["Bilgisayar bozulursa ya da değişirse ne olur?", "Program kendiliğinden yedek alır. İkinci yedek klasörü olarak USB bellek ya da ağ klasörü seçin. Yeni bilgisayara programı kurup son yedeği geri yüklersiniz."],
-    ["Yönetici şifresini unutursak?", "Programın kurulu olduğu bilgisayarda geçici bir şifre üretebilirsiniz. Adımlar kılavuzun Sorun giderme bölümündedir."],
-    ["Kurarken Windows neden uyarı gösterir?", "Kurulum dosyası henüz ücretli bir yayımcı sertifikasıyla imzalı değil. Dosyayı yalnız bizim gönderdiğimiz bağlantıdan indirin. Uyarıda önce Ek bilgi, sonra Yine de çalıştır deyin."],
-    ["Fiyatı ne kadar?", "Bütün özellikleri 60 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 79 ABD dolarıdır."]
+    [
+      "Çalışması için internet gerekir mi?",
+      "Hayır. Ödünç, iade, sayım, rapor, yazdırma ve yedekleme internetsiz çalışır. Yalnız ISBN ile kitap bilgisi arama, çevrimiçi ön izleme, e-posta ve SMS internet kullanır. Bunları kullanıp kullanmamak size kalır. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
+    ],
+    [
+      "Kayıtlarımız nerede durur?",
+      "Programın kurulu olduğu bilgisayarda. Bize ya da başka bir sunucuya gönderilmez. Kayıt klasörü ve yedekler şifreli değildir, bu yüzden bilgisayarı ve USB belleği yetkisiz kişilere kapalı tutun."
+    ],
+    [
+      "Kendi adımızı ve logomuzu kullanabilir miyiz?",
+      "Evet. İlk açılışta kurum ve birim adınızı, logonuzu ve renginizi girersiniz. Ekranlar, üye kartları, raporlar ve belgeler bunlarla çıkar."
+    ],
+    [
+      "Hangi dillerde çalışır?",
+      "Türkçe, İngilizce, Fransızca, Arapça, Azerbaycanca, Rusça, İspanyolca, Almanca, Endonezce, Portekizce, Çince, Hintçe, Urduca, Farsça ve Özbekçe. Çevirileri anadili konuşan biri henüz denetlemedi, resmî belgeleri kullanmadan önce okuyun."
+    ],
+    [
+      "Mac'te çalışır mı?",
+      "Mac sürümü yakında. Şimdilik Windows 10 ve 11’de çalışır."
+    ],
+    [
+      "Kitap listemizi yeniden yazmamız gerekir mi?",
+      "Hayır. Kitap ve üye listelerini Excel'den, kitap kayıtlarını MARC 21 dosyasından alabilirsiniz. Siz onaylamadan hiçbir şey kaydedilmez."
+    ],
+    [
+      "Birden çok bilgisayarda kullanabilir miyiz?",
+      "Evet. Program tek bilgisayara kurulur, diğerleri kurumun kendi ağından tarayıcıyla bağlanır. Bu bağlantı şifreli değildir, yalnız güvenli kurum ağında açın."
+    ],
+    [
+      "Listeleri ve belgeleri hangi biçimde alabiliriz?",
+      "Word, PDF ve Excel olarak, tek tek ya da toplu. Her belgede kurumunuzun adı ve logosu, altında belgeyi alan kişinin adı ve tarih yer alır."
+    ],
+    [
+      "Görevlilerin yetkisini kim belirler, yapılanlar izlenir mi?",
+      "Hesapları yalnız yönetici açar; yetkiye son gün koyabilir, uzatabilir ya da hemen iptal edebilir. Aramalar, açılan kayıtlar ve alınan belgeler kişinin adıyla kaydedilir. Bu kaydı yalnız yönetici görür ve programdan silemez."
+    ],
+    [
+      "Barkod okuyucu almamız şart mı?",
+      "Hayır. Telefonun kamerası barkod okuyucu yerine geçer, uygulama kurulmaz. Telefon ve bilgisayar aynı ağda olmalıdır. İlk bağlantıda tarayıcı bir kez uyarı gösterir."
+    ],
+    [
+      "Bilgisayar bozulursa ya da değişirse ne olur?",
+      "Program kendiliğinden yedek alır. İkinci yedek klasörü olarak USB bellek ya da ağ klasörü seçin. Yeni bilgisayara programı kurup son yedeği geri yüklersiniz."
+    ],
+    [
+      "Yönetici şifresini unutursak?",
+      "Programın kurulu olduğu bilgisayarda geçici bir şifre üretebilirsiniz. Adımlar kılavuzun Sorun giderme bölümündedir."
+    ],
+    [
+      "Kurarken Windows neden uyarı gösterir?",
+      "Kurulum dosyası henüz ücretli bir yayımcı sertifikasıyla imzalı değil. Dosyayı yalnız bizim gönderdiğimiz bağlantıdan indirin. Uyarıda önce Ek bilgi, sonra Yine de çalıştır deyin."
+    ],
+    [
+      "Fiyatı ne kadar?",
+      "Bütün özellikleri 60 gün denersiniz, sonra temel işler ücretsiz kalır. Netice Kitabe Pro, kurum başına yıllık 1.990 TL; Türkiye dışında 79 ABD dolarıdır."
+    ]
   ],
   "kunye_sss": [
-    ["Çalışması için internet gerekir mi?", "Hayır. Günlük işler için internet gerekmez. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."],
-    ["Öğrenci bilgileri nerede durur, şifreli mi?", "Programın kurulu olduğu bilgisayarda. Kişisel bilgiler, fotoğraflar ve ekli dosyalar hem kayıtta hem yedekte şifrelidir. Word, PDF ve Excel olarak aldığınız dosyalar ve yazdırdığınız belgeler şifreli değildir, onları ayrıca koruyun."],
-    ["Kimler kullanabilir?", "Okullar, üniversiteler, kurslar, yurtlar, hizmet içi eğitim ve staj birimleri. Kurum türünü seçince bölümler ona göre açılır. Ekranlar ve belgeler kendi adınız ve logonuzla çıkar."],
-    ["Kendi not sistemimizi tanımlayabilir miyiz?", "Evet. Sınavların ağırlığını, en yüksek notu, geçme notunu, bütünlemeyi ve harf notlarını siz belirlersiniz. 100'lük, 20'lik, 10'luk, 4'lük GPA ve 1-6 arası düzenler hazır gelir."],
-    ["Hangi belgeleri ve istatistikleri alabiliriz?", "Transkript, karne, öğrenci belgesi, bilgi notu ile not, devamsızlık ve sınıf karşılaştırma raporları. Kendi sorunuza göre istatistik de kurabilirsiniz."],
-    ["Öğrenciler notlarını nasıl görür?", "Numarası ve sizin verdiğiniz kodla, yalnız kendi notlarını. Kurum içinde kablosuz ağdan bakar. Dışarıdan bakabilmesi için program şifreli bir paket hazırlar, bunu kurumun sitesine siz yüklersiniz. Bu özellik kapalı gelir."],
-    ["Hangi dillerde çalışır?", "Türkçe, İngilizce, Fransızca, Arapça, Azerbaycanca, Rusça, İspanyolca, Almanca, Endonezce, Portekizce, Çince, Hintçe, Urduca, Farsça ve Özbekçe. Çevirileri anadili konuşan biri henüz denetlemedi, resmî belgeleri kullanmadan önce okuyun."],
-    ["Mac'te çalışır mı?", "Mac sürümü yakında. Şimdilik Windows 10 ve 11’de çalışır."],
-    ["Listeleri ve belgeleri hangi biçimde alabiliriz?", "Word, PDF ve Excel olarak, tek tek ya da toplu. Her belgede kurumunuzun adı ve logosu, altında belgeyi alan kişinin adı ve tarih yer alır."],
-    ["Görevlilerin yetkisini kim belirler, yapılanlar izlenir mi?", "Hesapları yalnız yönetici açar; yetkiye son gün koyabilir, uzatabilir ya da hemen iptal edebilir. Aramalar, açılan kayıtlar ve alınan belgeler kişinin adıyla kaydedilir. Bu kaydı yalnız yönetici görür ve programdan silemez."],
-    ["Elimizdeki Excel listelerini aktarabilir miyiz?", "Evet. Program sık kullanılan başlıkları tanır, tanımadıklarını siz eşlersiniz. Önce deneme yapılır, hatalı satırlar gösterilir, siz onaylayınca kaydedilir."],
-    ["Birden çok bilgisayarda kullanabilir miyiz?", "Evet. Diğer bilgisayarlar kurumun kendi ağından şifreli bağlanır. Her kullanıcı yalnız yetkili olduğu bölümleri görür."],
-    ["Bilgisayar bozulursa ne olur?", "Yeni bilgisayarda son yedeği kurtarma koduyla açarsınız. Kod kayıpsa kayıtlar açılamaz, biz de açamayız. Kodu ilk gün yazdırıp yedeklerden ayrı, kilitli bir yerde saklayın."],
-    ["Gerçek öğrenci bilgisi girmeden önce ne yapmalıyız?", "Kurumunuzdan yazılı onay alın ve ülkenizdeki veri koruma bilgilendirmesini (Türkiye'de KVKK) tamamlayın. O zamana kadar uydurma kişilerden oluşan örnek kayıtlarla deneyin."],
-    ["Nasıl edinebiliriz?", "Bütün özellikleri 60 gün denersiniz. Sonra lisans, kurum başına yıllık 4.990 TL; Türkiye dışında 149 ABD dolarıdır. Lisans yalnız Microsoft Store’dan alınır."]
+    [
+      "Çalışması için internet gerekir mi?",
+      "Hayır. Günlük işler için internet gerekmez. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
+    ],
+    [
+      "Öğrenci bilgileri nerede durur, şifreli mi?",
+      "Programın kurulu olduğu bilgisayarda. Kişisel bilgiler, fotoğraflar ve ekli dosyalar hem kayıtta hem yedekte şifrelidir. Word, PDF ve Excel olarak aldığınız dosyalar ve yazdırdığınız belgeler şifreli değildir, onları ayrıca koruyun."
+    ],
+    [
+      "Kimler kullanabilir?",
+      "Okullar, üniversiteler, kurslar, yurtlar, hizmet içi eğitim ve staj birimleri. Kurum türünü seçince bölümler ona göre açılır. Ekranlar ve belgeler kendi adınız ve logonuzla çıkar."
+    ],
+    [
+      "Kendi not sistemimizi tanımlayabilir miyiz?",
+      "Evet. Sınavların ağırlığını, en yüksek notu, geçme notunu, bütünlemeyi ve harf notlarını siz belirlersiniz. 100'lük, 20'lik, 10'luk, 4'lük GPA ve 1-6 arası düzenler hazır gelir."
+    ],
+    [
+      "Hangi belgeleri ve istatistikleri alabiliriz?",
+      "Transkript, karne, öğrenci belgesi, bilgi notu ile not, devamsızlık ve sınıf karşılaştırma raporları. Kendi sorunuza göre istatistik de kurabilirsiniz."
+    ],
+    [
+      "Öğrenciler notlarını nasıl görür?",
+      "Numarası ve sizin verdiğiniz kodla, yalnız kendi notlarını. Kurum içinde kablosuz ağdan bakar. Dışarıdan bakabilmesi için program şifreli bir paket hazırlar, bunu kurumun sitesine siz yüklersiniz. Bu özellik kapalı gelir."
+    ],
+    [
+      "Hangi dillerde çalışır?",
+      "Türkçe, İngilizce, Fransızca, Arapça, Azerbaycanca, Rusça, İspanyolca, Almanca, Endonezce, Portekizce, Çince, Hintçe, Urduca, Farsça ve Özbekçe. Çevirileri anadili konuşan biri henüz denetlemedi, resmî belgeleri kullanmadan önce okuyun."
+    ],
+    [
+      "Mac'te çalışır mı?",
+      "Mac sürümü yakında. Şimdilik Windows 10 ve 11’de çalışır."
+    ],
+    [
+      "Listeleri ve belgeleri hangi biçimde alabiliriz?",
+      "Word, PDF ve Excel olarak, tek tek ya da toplu. Her belgede kurumunuzun adı ve logosu, altında belgeyi alan kişinin adı ve tarih yer alır."
+    ],
+    [
+      "Görevlilerin yetkisini kim belirler, yapılanlar izlenir mi?",
+      "Hesapları yalnız yönetici açar; yetkiye son gün koyabilir, uzatabilir ya da hemen iptal edebilir. Aramalar, açılan kayıtlar ve alınan belgeler kişinin adıyla kaydedilir. Bu kaydı yalnız yönetici görür ve programdan silemez."
+    ],
+    [
+      "Elimizdeki Excel listelerini aktarabilir miyiz?",
+      "Evet. Program sık kullanılan başlıkları tanır, tanımadıklarını siz eşlersiniz. Önce deneme yapılır, hatalı satırlar gösterilir, siz onaylayınca kaydedilir."
+    ],
+    [
+      "Birden çok bilgisayarda kullanabilir miyiz?",
+      "Evet. Diğer bilgisayarlar kurumun kendi ağından şifreli bağlanır. Her kullanıcı yalnız yetkili olduğu bölümleri görür."
+    ],
+    [
+      "Bilgisayar bozulursa ne olur?",
+      "Yeni bilgisayarda son yedeği kurtarma koduyla açarsınız. Kod kayıpsa kayıtlar açılamaz, biz de açamayız. Kodu ilk gün yazdırıp yedeklerden ayrı, kilitli bir yerde saklayın."
+    ],
+    [
+      "Gerçek öğrenci bilgisi girmeden önce ne yapmalıyız?",
+      "Kurumunuzdan yazılı onay alın ve ülkenizdeki veri koruma bilgilendirmesini (Türkiye'de KVKK) tamamlayın. O zamana kadar uydurma kişilerden oluşan örnek kayıtlarla deneyin."
+    ],
+    [
+      "Nasıl edinebiliriz?",
+      "Bütün özellikleri 60 gün denersiniz. Sonra lisans, kurum başına yıllık 4.990 TL; Türkiye dışında 149 ABD dolarıdır. Lisans yalnız Microsoft Store’dan alınır."
+    ]
+  ],
+  "mihman": "Kurulum, ziyaretçi girişi ve çıkışı, randevu, süreli izin, paket ve evrak, nöbet devri, tahliye listesi, yetkiler, kurum ağı ve yedekleme.",
+  "nizam": "Kurulum, personel ve mazeret kaydı, nöbetlerin yazılması, elle değiştirme, değişim istekleri, belgeler, istatistik, kurum ağı ve yedekleme.",
+  "tanitim": "Kısa tanıtım",
+  "egitim": "Kullanım eğitimi",
+  "videonotu": "Bu video şimdilik şu dilde:",
+  "yakinda": "Yakında",
+  "mihman_sss": [
+    [
+      "Program internete bağlanıyor mu?",
+      "Hayır. İnternet olmadan çalışır, kayıtlar kurulu olduğu bilgisayarda kalır."
+    ],
+    [
+      "Birden çok kapıda kullanabilir miyiz?",
+      "Evet. Program bir bilgisayara kurulur, diğer kapılar kurum ağından tarayıcıyla girer. “Ayarlar › Kurum ağı” sayfasından açılır."
+    ],
+    [
+      "Yalnız askerî ve polis okulları için mi?",
+      "Hayır. Hastane, fabrika, iş merkezi, site, yurt, belediye, okul ve etkinlik alanı da kullanabilir. İlk ekranda ya da “Ayarlar › Kurum” sayfasında kurum türünü seçin."
+    ],
+    [
+      "Kurumumuzun ağı internete kapalı. Program çalışır mı?",
+      "Evet. Bilgisayarlar birbirine yalnız kurum ağı üzerinden bağlanır, kayıtlar ana bilgisayarda kalır. Kurmadan ve ağ erişimini açmadan önce bilgi işlem biriminizin yazılı onayını alın."
+    ],
+    [
+      "Başka dilleri var mı?",
+      "Evet, on beş dil vardır. Giriş ekranından ya da sayfanın üstündeki dil kutusundan seçersiniz. Aynı kuruma giren iki kişi programı ayrı dillerde kullanabilir. Belgeler, o sırada kullandığınız dilde hazırlanır."
+    ],
+    [
+      "Başka bir ülkede kullanabilir miyiz?",
+      "Evet. “Ayarlar › Kurum” sayfasında ülkeyi seçin. Tarih ve saat yazımı, haftanın ilk günü, kâğıt boyutu ve kimlik belgesi türleri ona göre değişir. Kişisel veri kuralları her ülkede ayrıdır, aydınlatma metnini kendi hukuk biriminize yazdırın."
+    ],
+    [
+      "Kurumun kendi logosunu kullanabilir miyiz?",
+      "Evet. İlk kurulumda ya da “Ayarlar › Kurum” sayfasında eklersiniz."
+    ],
+    [
+      "Kimliği alıp saklamamız gerekiyor mu?",
+      "Program kimliğin alınmasını istemez. Kimlik görülür, numarası yazılır ve hemen geri verilir. Fotokopi ya da fotoğraf saklanmaz."
+    ],
+    [
+      "Her gün gelen yüklenici için her seferinde form mu dolduracağız?",
+      "Hayır. “Süreli izinler” sayfasından bir kart verin. Sonraki gelişlerinde kartı okutmak yeter."
+    ],
+    [
+      "Barkod okuyucu şart mı?",
+      "Hayır. Kart numarasını elle yazabilirsiniz. Klavye gibi çalışan ve Code 128 okuyan bir okuyucu, ayar yapmadan kullanılabilir."
+    ],
+    [
+      "Elektrik kesilirse kayıtlar gider mi?",
+      "Kaydedilen bilgi hemen diske yazılır. Yalnız henüz kaydetmediğiniz form kaybolur."
+    ],
+    [
+      "Kayıtlar ne kadar saklanır?",
+      "Süreyi kurum belirler. Hazır gelen süre ziyaretler için bir yıl, olaylar için on yıldır. Bunlar öneridir, yasal görüş değildir."
+    ],
+    [
+      "Yüz tanıma ya da parmak izi var mı?",
+      "Hayır. Program biyometrik bilgi toplamaz."
+    ]
+  ],
+  "nizam_sss": [
+    [
+      "Program internete bağlanıyor mu?",
+      "Hayır. İnternet olmadan çalışır, kayıtlar kurulu olduğu bilgisayarda kalır."
+    ],
+    [
+      "Hangi kurumlar kullanabilir?",
+      "Nöbet ya da vardiya tutulan her yer. Eğitim merkezi, okul, hastane servisi, fabrika, güvenlik birimi, otel ve çağrı merkezi için hazır düzenlerden birini seçip kendinize göre değiştirirsiniz."
+    ],
+    [
+      "Türkiye dışında kullanılabilir mi?",
+      "Evet. Ülkeyi seçince hafta sonu ve haftanın ilk günü ona göre gelir. Program on beş dilde kullanılır. Resmî tatilleri takvim dosyasından alır ya da elle eklersiniz."
+    ],
+    [
+      "Başka bilgisayarlardan girilebilir mi?",
+      "Evet. Program bir bilgisayara kurulur, diğerleri kurum ağından tarayıcıyla girer. “Ayarlar › Kurum ağı” sayfasından açılır."
+    ],
+    [
+      "Personelin hesabı olmadan da kullanabilir miyiz?",
+      "Evet. Nöbeti tek kişi yazıp listeyi yazdırabilir. Hesap, yalnız kişilerin kendi nöbetlerini ekranda görmesi ve istek göndermesi için gerekir."
+    ],
+    [
+      "Program neden bir yeri boş bıraktı?",
+      "O gün kurallara uyan kimse kalmadığı için. Boş yere basınca herkesin neden uygun olmadığını görürsünüz. Birini yine de seçebilir ya da kuralı gevşetebilirsiniz."
+    ],
+    [
+      "Yeni gelen kişiye çok nöbet yazılır mı?",
+      "Hayır. Payı göreve başlama tarihinden sonra hesaplanır."
+    ],
+    [
+      "Eski nöbet sayılarımız Excel’de. Hesaba katılır mı?",
+      "Evet. Eski çizelgeleri “Excel’den al” ile yükleyin ya da kişinin sayfasına önceki nöbet sayısını yazın."
+    ],
+    [
+      "Dinî bayramlar kendiliğinden geliyor mu?",
+      "Türkiye için 2026 ve 2027 hazırdır. Sonraki yılları ve idari izinleri siz eklersiniz. Tarihleri resmî takvimle karşılaştırın."
+    ],
+    [
+      "Sağlık durumu gibi nedenler yazılmalı mı?",
+      "Hayır. Genel nedeni seçmek yeter. Açıklamayı yalnız nöbeti yazan kişi görür, yine de ayrıntı yazmayın."
+    ],
+    [
+      "Kayıtlar ne kadar saklanır?",
+      "Süreyi kurum belirler. Hazır gelen süre geçmiş mazeretler ve işlem geçmişi için iki yıldır. Bu öneridir, yasal görüş değildir."
+    ],
+    [
+      "Yüz tanıma ya da parmak izi var mı?",
+      "Hayır. Program biyometrik bilgi toplamaz."
+    ]
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ad": "Deutsch",
   "baslik": "Handbücher und häufige Fragen",
-  "giris": "Laden Sie die Handbücher zu Netice Kitabe (Bibliothek) und Netice Künye (Schülerverwaltung) herunter und lesen Sie Antworten auf häufige Fragen. Die Handbücher sind kostenlos und ohne Anmeldung erhältlich.",
+  "giris": "Laden Sie die Handbücher zu den Netice-Programmen für Einrichtungen herunter, sehen Sie die Videos an und lesen Sie Antworten auf häufige Fragen. Alles ist kostenlos und ohne Anmeldung erhältlich.",
   "kilavuz": "Handbuch",
   "kitabe": "Installation, Bücher und Mitglieder, Ausleihe und Rückgabe, Barcodes mit dem Handy scannen, Inventur, Statistik, Datensicherung und Problemlösung, mit Bildschirmfotos.",
   "kunye": "Installation, Schülerakte, Noten, Notenübersicht, Statistik, Notenabfrage, Zugriffsrechte, Datensicherung und Problemlösung, mit Bildschirmfotos.",
@@ -12,36 +12,209 @@
   "sss": "Häufige Fragen",
   "yaz": "Ihre Frage ist hier nicht beantwortet? Schreiben Sie uns.",
   "kitabe_sss": [
-    ["Braucht das Programm Internet?", "Nein. Ausleihe, Rückgabe, Inventur, Berichte, Druck und Datensicherung laufen offline. Nur die Buchsuche per ISBN, Online-Vorschauen, E-Mail und SMS nutzen das Internet, und ob Sie sie verwenden, entscheiden Sie. Beim Kauf und bei der Prüfung der Lizenz wird der Microsoft Store kontaktiert; Ihre Datensätze werden nicht gesendet."],
-    ["Wo liegen unsere Daten?", "Auf dem Computer, auf dem das Programm installiert ist. Sie werden weder an uns noch an einen anderen Server gesendet. Datenordner und Sicherungen sind nicht verschlüsselt. Schützen Sie Computer und USB-Stick daher vor unbefugtem Zugriff."],
-    ["Können wir unseren Namen und unser Logo verwenden?", "Ja. Beim ersten Start geben Sie den Namen der Einrichtung und Abteilung, Logo und Farbe ein. Sie erscheinen auf Bildschirmen, Mitgliedskarten, Berichten und Dokumenten."],
-    ["Welche Sprachen gibt es?", "Türkisch, Englisch, Französisch, Arabisch, Aserbaidschanisch, Russisch, Spanisch, Deutsch, Indonesisch, Portugiesisch, Chinesisch, Hindi, Urdu, Persisch und Usbekisch. Die Übersetzungen wurden noch nicht von Muttersprachlern geprüft. Lesen Sie amtliche Dokumente vor der Verwendung durch."],
-    ["Läuft es auf dem Mac?", "Die Mac-Version kommt bald. Derzeit läuft das Programm unter Windows 10 und 11."],
-    ["Müssen wir unsere Bücherliste neu eintippen?", "Nein. Bücher und Mitglieder lassen sich aus Excel übernehmen, Buchdaten auch aus einer MARC-21-Datei. Ohne Ihre Bestätigung wird nichts gespeichert."],
-    ["Können wir es auf mehreren Computern nutzen?", "Ja. Das Programm wird auf einem Computer installiert, die anderen verbinden sich im eigenen Netzwerk über den Browser. Diese Verbindung ist nicht verschlüsselt. Schalten Sie sie nur in einem sicheren Netzwerk ein."],
-    ["In welchen Formaten lassen sich Listen und Dokumente speichern?", "In Word, PDF und Excel, einzeln oder gesammelt. Jedes Dokument trägt Namen und Logo Ihrer Einrichtung und unten den Namen der Person, die es erstellt hat, sowie das Datum."],
-    ["Wer legt die Rechte der Mitarbeitenden fest und wird die Nutzung protokolliert?", "Nur der Administrator legt Konten an. Er kann ein Enddatum setzen, den Zugang verlängern oder sofort entziehen. Suchen, geöffnete Datensätze und erstellte Dokumente werden unter dem Namen der Person protokolliert. Nur der Administrator sieht dieses Protokoll, und es lässt sich im Programm nicht löschen."],
-    ["Brauchen wir einen Barcodescanner?", "Nein. Die Handykamera genügt, ohne App. Handy und Computer müssen im selben Netzwerk sein. Beim ersten Verbinden zeigt der Browser einmal eine Warnung."],
-    ["Was passiert, wenn der Computer ausfällt oder ersetzt wird?", "Das Programm sichert die Daten automatisch. Wählen Sie einen USB-Stick oder Netzwerkordner als zweiten Sicherungsort. Auf dem neuen Computer installieren Sie das Programm und stellen die letzte Sicherung wieder her."],
-    ["Was tun, wenn das Administratorpasswort vergessen wurde?", "Auf dem Computer, auf dem das Programm installiert ist, können Sie ein vorläufiges Passwort erzeugen. Die Schritte stehen im Handbuch im Abschnitt zur Problemlösung."],
-    ["Warum zeigt Windows bei der Installation eine Warnung?", "Die Installationsdatei ist noch nicht mit einem kostenpflichtigen Herausgeberzertifikat signiert. Laden Sie sie nur über den Link herunter, den wir Ihnen senden. Wählen Sie in der Warnung Weitere Informationen und dann Trotzdem ausführen."],
-    ["Was kostet es?", "Sie testen alle Funktionen 60 Tage lang, danach bleiben die Grundfunktionen kostenlos. Netice Kitabe Pro kostet pro Einrichtung 1.990 TL im Jahr, außerhalb der Türkei 79 US-Dollar."]
+    [
+      "Braucht das Programm Internet?",
+      "Nein. Ausleihe, Rückgabe, Inventur, Berichte, Druck und Datensicherung laufen offline. Nur die Buchsuche per ISBN, Online-Vorschauen, E-Mail und SMS nutzen das Internet, und ob Sie sie verwenden, entscheiden Sie. Beim Kauf und bei der Prüfung der Lizenz wird der Microsoft Store kontaktiert; Ihre Datensätze werden nicht gesendet."
+    ],
+    [
+      "Wo liegen unsere Daten?",
+      "Auf dem Computer, auf dem das Programm installiert ist. Sie werden weder an uns noch an einen anderen Server gesendet. Datenordner und Sicherungen sind nicht verschlüsselt. Schützen Sie Computer und USB-Stick daher vor unbefugtem Zugriff."
+    ],
+    [
+      "Können wir unseren Namen und unser Logo verwenden?",
+      "Ja. Beim ersten Start geben Sie den Namen der Einrichtung und Abteilung, Logo und Farbe ein. Sie erscheinen auf Bildschirmen, Mitgliedskarten, Berichten und Dokumenten."
+    ],
+    [
+      "Welche Sprachen gibt es?",
+      "Türkisch, Englisch, Französisch, Arabisch, Aserbaidschanisch, Russisch, Spanisch, Deutsch, Indonesisch, Portugiesisch, Chinesisch, Hindi, Urdu, Persisch und Usbekisch. Die Übersetzungen wurden noch nicht von Muttersprachlern geprüft. Lesen Sie amtliche Dokumente vor der Verwendung durch."
+    ],
+    [
+      "Läuft es auf dem Mac?",
+      "Die Mac-Version kommt bald. Derzeit läuft das Programm unter Windows 10 und 11."
+    ],
+    [
+      "Müssen wir unsere Bücherliste neu eintippen?",
+      "Nein. Bücher und Mitglieder lassen sich aus Excel übernehmen, Buchdaten auch aus einer MARC-21-Datei. Ohne Ihre Bestätigung wird nichts gespeichert."
+    ],
+    [
+      "Können wir es auf mehreren Computern nutzen?",
+      "Ja. Das Programm wird auf einem Computer installiert, die anderen verbinden sich im eigenen Netzwerk über den Browser. Diese Verbindung ist nicht verschlüsselt. Schalten Sie sie nur in einem sicheren Netzwerk ein."
+    ],
+    [
+      "In welchen Formaten lassen sich Listen und Dokumente speichern?",
+      "In Word, PDF und Excel, einzeln oder gesammelt. Jedes Dokument trägt Namen und Logo Ihrer Einrichtung und unten den Namen der Person, die es erstellt hat, sowie das Datum."
+    ],
+    [
+      "Wer legt die Rechte der Mitarbeitenden fest und wird die Nutzung protokolliert?",
+      "Nur der Administrator legt Konten an. Er kann ein Enddatum setzen, den Zugang verlängern oder sofort entziehen. Suchen, geöffnete Datensätze und erstellte Dokumente werden unter dem Namen der Person protokolliert. Nur der Administrator sieht dieses Protokoll, und es lässt sich im Programm nicht löschen."
+    ],
+    [
+      "Brauchen wir einen Barcodescanner?",
+      "Nein. Die Handykamera genügt, ohne App. Handy und Computer müssen im selben Netzwerk sein. Beim ersten Verbinden zeigt der Browser einmal eine Warnung."
+    ],
+    [
+      "Was passiert, wenn der Computer ausfällt oder ersetzt wird?",
+      "Das Programm sichert die Daten automatisch. Wählen Sie einen USB-Stick oder Netzwerkordner als zweiten Sicherungsort. Auf dem neuen Computer installieren Sie das Programm und stellen die letzte Sicherung wieder her."
+    ],
+    [
+      "Was tun, wenn das Administratorpasswort vergessen wurde?",
+      "Auf dem Computer, auf dem das Programm installiert ist, können Sie ein vorläufiges Passwort erzeugen. Die Schritte stehen im Handbuch im Abschnitt zur Problemlösung."
+    ],
+    [
+      "Warum zeigt Windows bei der Installation eine Warnung?",
+      "Die Installationsdatei ist noch nicht mit einem kostenpflichtigen Herausgeberzertifikat signiert. Laden Sie sie nur über den Link herunter, den wir Ihnen senden. Wählen Sie in der Warnung Weitere Informationen und dann Trotzdem ausführen."
+    ],
+    [
+      "Was kostet es?",
+      "Sie testen alle Funktionen 60 Tage lang, danach bleiben die Grundfunktionen kostenlos. Netice Kitabe Pro kostet pro Einrichtung 1.990 TL im Jahr, außerhalb der Türkei 79 US-Dollar."
+    ]
   ],
   "kunye_sss": [
-    ["Braucht das Programm Internet?", "Nein. Für die tägliche Arbeit ist kein Internet nötig. Beim Kauf und bei der Prüfung der Lizenz wird der Microsoft Store kontaktiert; Ihre Datensätze werden nicht gesendet."],
-    ["Wo liegen die Schülerdaten und sind sie verschlüsselt?", "Auf dem Computer, auf dem das Programm installiert ist. Persönliche Daten, Fotos und Anhänge sind verschlüsselt, auch in den Sicherungen. Als Word, PDF oder Excel gespeicherte Dateien und gedruckte Dokumente sind es nicht. Schützen Sie diese gesondert."],
-    ["Für wen ist es gedacht?", "Für Schulen, Hochschulen, Kurszentren, Wohnheime sowie Fortbildungs- und Praktikumsstellen. Die Bereiche richten sich nach der gewählten Art der Einrichtung. Bildschirme und Dokumente tragen Ihren Namen und Ihr Logo."],
-    ["Können wir unser eigenes Notensystem festlegen?", "Ja. Sie bestimmen die Gewichtung der Prüfungen, die Höchstnote, die Bestehensgrenze, Nachprüfungen und Notenstufen. Systeme mit 100, 20 und 10 Punkten, der 4,0-GPA und Noten von 1 bis 6 sind bereits enthalten."],
-    ["Welche Dokumente und Statistiken gibt es?", "Notenübersichten, Zeugnisse, Schulbescheinigungen und Kurzvermerke sowie Berichte zu Noten, Fehlzeiten und Klassenvergleich. Sie können auch Statistiken zu eigenen Fragen erstellen."],
-    ["Wie sehen Schüler ihre Noten?", "Mit ihrer Nummer und einem Code, den Sie ausgeben, und nur die eigenen Noten. In der Einrichtung geht das über das WLAN. Für den Zugriff von außen erstellt das Programm ein verschlüsseltes Paket, das Sie selbst auf die Website Ihrer Einrichtung laden. Die Funktion ist anfangs ausgeschaltet."],
-    ["Welche Sprachen gibt es?", "Türkisch, Englisch, Französisch, Arabisch, Aserbaidschanisch, Russisch, Spanisch, Deutsch, Indonesisch, Portugiesisch, Chinesisch, Hindi, Urdu, Persisch und Usbekisch. Die Übersetzungen wurden noch nicht von Muttersprachlern geprüft. Lesen Sie amtliche Dokumente vor der Verwendung durch."],
-    ["Läuft es auf dem Mac?", "Die Mac-Version kommt bald. Derzeit läuft das Programm unter Windows 10 und 11."],
-    ["In welchen Formaten lassen sich Listen und Dokumente speichern?", "In Word, PDF und Excel, einzeln oder gesammelt. Jedes Dokument trägt Namen und Logo Ihrer Einrichtung und unten den Namen der Person, die es erstellt hat, sowie das Datum."],
-    ["Wer legt die Rechte der Mitarbeitenden fest und wird die Nutzung protokolliert?", "Nur der Administrator legt Konten an. Er kann ein Enddatum setzen, den Zugang verlängern oder sofort entziehen. Suchen, geöffnete Datensätze und erstellte Dokumente werden unter dem Namen der Person protokolliert. Nur der Administrator sieht dieses Protokoll, und es lässt sich im Programm nicht löschen."],
-    ["Können wir unsere Excel-Listen übernehmen?", "Ja. Das Programm erkennt gängige Überschriften, die übrigen ordnen Sie zu. Zuerst läuft ein Test, der fehlerhafte Zeilen anzeigt. Gespeichert wird erst nach Ihrer Bestätigung."],
-    ["Können wir es auf mehreren Computern nutzen?", "Ja. Andere Computer verbinden sich verschlüsselt über das eigene Netzwerk. Jeder sieht nur die Bereiche, für die er berechtigt ist."],
-    ["Was passiert, wenn der Computer ausfällt?", "Sie öffnen die letzte Sicherung auf einem neuen Computer mit dem Wiederherstellungscode. Ist der Code verloren, kann niemand die Daten öffnen, auch wir nicht. Drucken Sie ihn am ersten Tag aus und bewahren Sie ihn getrennt von den Sicherungen verschlossen auf."],
-    ["Was ist vor der Eingabe echter Schülerdaten zu tun?", "Holen Sie die schriftliche Genehmigung Ihrer Einrichtung ein und erfüllen Sie die Datenschutzpflichten Ihres Landes. Testen Sie bis dahin mit den Beispieldaten, die nur erfundene Personen enthalten."],
-    ["Wie bekommen wir es?", "Sie testen alle Funktionen 60 Tage lang. Danach kostet die Lizenz pro Einrichtung 4.990 TL im Jahr, außerhalb der Türkei 149 US-Dollar. Die Lizenz gibt es nur im Microsoft Store."]
+    [
+      "Braucht das Programm Internet?",
+      "Nein. Für die tägliche Arbeit ist kein Internet nötig. Beim Kauf und bei der Prüfung der Lizenz wird der Microsoft Store kontaktiert; Ihre Datensätze werden nicht gesendet."
+    ],
+    [
+      "Wo liegen die Schülerdaten und sind sie verschlüsselt?",
+      "Auf dem Computer, auf dem das Programm installiert ist. Persönliche Daten, Fotos und Anhänge sind verschlüsselt, auch in den Sicherungen. Als Word, PDF oder Excel gespeicherte Dateien und gedruckte Dokumente sind es nicht. Schützen Sie diese gesondert."
+    ],
+    [
+      "Für wen ist es gedacht?",
+      "Für Schulen, Hochschulen, Kurszentren, Wohnheime sowie Fortbildungs- und Praktikumsstellen. Die Bereiche richten sich nach der gewählten Art der Einrichtung. Bildschirme und Dokumente tragen Ihren Namen und Ihr Logo."
+    ],
+    [
+      "Können wir unser eigenes Notensystem festlegen?",
+      "Ja. Sie bestimmen die Gewichtung der Prüfungen, die Höchstnote, die Bestehensgrenze, Nachprüfungen und Notenstufen. Systeme mit 100, 20 und 10 Punkten, der 4,0-GPA und Noten von 1 bis 6 sind bereits enthalten."
+    ],
+    [
+      "Welche Dokumente und Statistiken gibt es?",
+      "Notenübersichten, Zeugnisse, Schulbescheinigungen und Kurzvermerke sowie Berichte zu Noten, Fehlzeiten und Klassenvergleich. Sie können auch Statistiken zu eigenen Fragen erstellen."
+    ],
+    [
+      "Wie sehen Schüler ihre Noten?",
+      "Mit ihrer Nummer und einem Code, den Sie ausgeben, und nur die eigenen Noten. In der Einrichtung geht das über das WLAN. Für den Zugriff von außen erstellt das Programm ein verschlüsseltes Paket, das Sie selbst auf die Website Ihrer Einrichtung laden. Die Funktion ist anfangs ausgeschaltet."
+    ],
+    [
+      "Welche Sprachen gibt es?",
+      "Türkisch, Englisch, Französisch, Arabisch, Aserbaidschanisch, Russisch, Spanisch, Deutsch, Indonesisch, Portugiesisch, Chinesisch, Hindi, Urdu, Persisch und Usbekisch. Die Übersetzungen wurden noch nicht von Muttersprachlern geprüft. Lesen Sie amtliche Dokumente vor der Verwendung durch."
+    ],
+    [
+      "Läuft es auf dem Mac?",
+      "Die Mac-Version kommt bald. Derzeit läuft das Programm unter Windows 10 und 11."
+    ],
+    [
+      "In welchen Formaten lassen sich Listen und Dokumente speichern?",
+      "In Word, PDF und Excel, einzeln oder gesammelt. Jedes Dokument trägt Namen und Logo Ihrer Einrichtung und unten den Namen der Person, die es erstellt hat, sowie das Datum."
+    ],
+    [
+      "Wer legt die Rechte der Mitarbeitenden fest und wird die Nutzung protokolliert?",
+      "Nur der Administrator legt Konten an. Er kann ein Enddatum setzen, den Zugang verlängern oder sofort entziehen. Suchen, geöffnete Datensätze und erstellte Dokumente werden unter dem Namen der Person protokolliert. Nur der Administrator sieht dieses Protokoll, und es lässt sich im Programm nicht löschen."
+    ],
+    [
+      "Können wir unsere Excel-Listen übernehmen?",
+      "Ja. Das Programm erkennt gängige Überschriften, die übrigen ordnen Sie zu. Zuerst läuft ein Test, der fehlerhafte Zeilen anzeigt. Gespeichert wird erst nach Ihrer Bestätigung."
+    ],
+    [
+      "Können wir es auf mehreren Computern nutzen?",
+      "Ja. Andere Computer verbinden sich verschlüsselt über das eigene Netzwerk. Jeder sieht nur die Bereiche, für die er berechtigt ist."
+    ],
+    [
+      "Was passiert, wenn der Computer ausfällt?",
+      "Sie öffnen die letzte Sicherung auf einem neuen Computer mit dem Wiederherstellungscode. Ist der Code verloren, kann niemand die Daten öffnen, auch wir nicht. Drucken Sie ihn am ersten Tag aus und bewahren Sie ihn getrennt von den Sicherungen verschlossen auf."
+    ],
+    [
+      "Was ist vor der Eingabe echter Schülerdaten zu tun?",
+      "Holen Sie die schriftliche Genehmigung Ihrer Einrichtung ein und erfüllen Sie die Datenschutzpflichten Ihres Landes. Testen Sie bis dahin mit den Beispieldaten, die nur erfundene Personen enthalten."
+    ],
+    [
+      "Wie bekommen wir es?",
+      "Sie testen alle Funktionen 60 Tage lang. Danach kostet die Lizenz pro Einrichtung 4.990 TL im Jahr, außerhalb der Türkei 149 US-Dollar. Die Lizenz gibt es nur im Microsoft Store."
+    ]
+  ],
+  "mihman": "Installation, Ein- und Ausgang von Besuchern, Termine, Dauerausweise, Pakete und Dokumente, Schichtübergabe, Evakuierungsliste, Rechte, Netzwerk der Einrichtung und Datensicherung.",
+  "nizam": "Installation, Personal und Abwesenheiten, Erstellen des Dienstplans, Änderungen von Hand, Tauschanfragen, Dokumente, Statistik, Netzwerk der Einrichtung und Datensicherung.",
+  "tanitim": "Kurzvorstellung",
+  "egitim": "Schulungsvideo",
+  "videonotu": "Dieses Video gibt es vorerst auf:",
+  "yakinda": "Demnächst",
+  "mihman_sss": [
+    [
+      "Verbindet sich das Programm mit dem Internet?",
+      "Nein. Die Daten bleiben auf dem Computer, auf dem es installiert ist."
+    ],
+    [
+      "Können wir es an mehreren Pforten nutzen?",
+      "Ja. Es wird auf einem Computer installiert, die anderen Pforten verbinden sich per Browser über das Hausnetz."
+    ],
+    [
+      "Geht es auch in einer anderen Sprache oder einem anderen Land?",
+      "Ja, in fünfzehn Sprachen. Das Land wählen Sie unter “Einstellungen › Einrichtung”. Datenschutzregeln sind je nach Land verschieden, fragen Sie Ihre Rechtsstelle."
+    ],
+    [
+      "Müssen wir den Ausweis einbehalten?",
+      "Nein. Er wird angesehen, die Nummer eingegeben und sofort zurückgegeben. Es bleibt keine Kopie."
+    ],
+    [
+      "Ein Besucher ist mit der Karte gegangen. Was tun?",
+      "Den Ausgang erfassen und die Karte unter “Karten, Fächer, Fahrzeuge” als verloren markieren."
+    ],
+    [
+      "Brauchen wir einen Barcodeleser?",
+      "Nein, die Nummer lässt sich eintippen. Ein Leser, der wie eine Tastatur arbeitet und Code 128 liest, braucht keine Einstellung."
+    ],
+    [
+      "Ich habe mein Passwort vergessen.",
+      "Wer die Benutzer verwaltet, kann ein neues vergeben. Kommt niemand hinein, drücken Sie “Passwort vergessen” an dem Computer, auf dem das Programm installiert ist."
+    ],
+    [
+      "Wir haben den Wiederherstellungscode verloren.",
+      "Holen Sie unter “Einstellungen › Sicherung und Daten” einen neuen und erstellen Sie sofort eine Sicherung."
+    ],
+    [
+      "Gehen bei Stromausfall Daten verloren?",
+      "Gespeichertes steht sofort auf der Festplatte. Nur ein ungespeichertes Formular geht verloren."
+    ],
+    [
+      "Gibt es Gesichts- oder Fingerabdruckerkennung?",
+      "Nein. Das Programm sammelt keine biometrischen Daten."
+    ]
+  ],
+  "nizam_sss": [
+    [
+      "Warum blieb ein Platz leer?",
+      "An diesem Tag passte niemand zu den Regeln. Drücken Sie auf den leeren Platz, um den Grund für jede Person zu sehen. Sie können trotzdem jemanden wählen oder die Regel lockern."
+    ],
+    [
+      "Bekommt eine neue Person zu viele Dienste?",
+      "Nein. Ihr Anteil wird ab dem Eintrittsdatum berechnet."
+    ],
+    [
+      "Jemand fällt mitten im Monat aus. Was tun?",
+      "Tragen Sie die Abwesenheit ein, drücken Sie auf den rot angezeigten Dienst und wählen Sie die erste Person der Liste. Ist der Plan veröffentlicht, geben Sie den Grund an."
+    ],
+    [
+      "Verbindet sich das Programm mit dem Internet?",
+      "Nein. Die Daten bleiben auf dem Computer, auf dem es installiert ist."
+    ],
+    [
+      "Geht es auch in einer anderen Sprache oder einem anderen Land?",
+      "Ja, in fünfzehn Sprachen. Das Land wählen Sie unter “Dienstordnung › Wochenende und Feiertage”. Datenschutzregeln sind je nach Land verschieden, fragen Sie Ihre Rechtsstelle."
+    ],
+    [
+      "Ich habe mein Passwort vergessen.",
+      "Wer die Benutzer verwaltet, kann ein neues vergeben. Kommt niemand hinein, drücken Sie “Passwort vergessen” an dem Computer, auf dem das Programm installiert ist."
+    ],
+    [
+      "Wir haben den Wiederherstellungscode verloren.",
+      "Holen Sie unter “Einstellungen › Sicherung und Daten” einen neuen und erstellen Sie sofort eine Sicherung."
+    ],
+    [
+      "Gehen bei Stromausfall Daten verloren?",
+      "Gespeichertes steht sofort auf der Festplatte. Nur ein ungespeichertes Formular geht verloren."
+    ],
+    [
+      "Gibt es Gesichts- oder Fingerabdruckerkennung?",
+      "Nein. Das Programm sammelt keine biometrischen Daten."
+    ]
   ]
 }

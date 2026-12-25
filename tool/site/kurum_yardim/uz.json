@@ -1,7 +1,7 @@
 {
   "ad": "Oʻzbekcha",
   "baslik": "Qoʻllanmalar va koʻp beriladigan savollar",
-  "giris": "Netice Kitabe (kutubxona) va Netice Künye (oʻquvchilar maʼlumoti) qoʻllanmalarini yuklab oling, savollaringizga javob toping. Qoʻllanmalar bepul, roʻyxatdan oʻtish shart emas.",
+  "giris": "Netice muassasa dasturlarining qoʻllanmalarini yuklab oling, videolarini koʻring, savollaringizga javob toping. Hammasi bepul, roʻyxatdan oʻtish shart emas.",
   "kilavuz": "foydalanish qoʻllanmasi",
   "kitabe": "Oʻrnatish, kitoblar va aʼzolar, kitob berish va qaytarish, telefon bilan shtrix-kod oʻqish, inventarizatsiya, statistika, zaxira nusxa va muammolarni hal qilish; ekran rasmlari bilan.",
   "kunye": "Oʻrnatish, oʻquvchi fayli, baholar, transkript, statistika, baholarni koʻrish, vakolatlar, zaxira nusxa va muammolarni hal qilish; ekran rasmlari bilan.",
@@ -12,36 +12,209 @@
   "sss": "Koʻp beriladigan savollar",
   "yaz": "Savolingizga javob topmasangiz, bizga yozing.",
   "kitabe_sss": [
-    ["Ishlashi uchun internet kerakmi?", "Yoʻq. Kitob berish, qaytarish, inventarizatsiya, hisobot, chop etish va zaxira nusxa internetsiz ishlaydi. Faqat ISBN boʻyicha kitob qidirish, onlayn koʻrib chiqish, e-pochta va SMS internetdan foydalanadi. Ulardan foydalanish ixtiyoriy. Litsenziya sotib olinganda va tekshirilganda Microsoft Store bilan bogʻlaniladi; yozuvlaringiz yuborilmaydi."],
-    ["Yozuvlarimiz qayerda saqlanadi?", "Dastur oʻrnatilgan kompyuterda. Ular bizga yoki boshqa serverga yuborilmaydi. Yozuvlar papkasi va zaxira nusxalar shifrlanmagan, shuning uchun kompyuter va USB xotirani begonalardan saqlang."],
-    ["Oʻz nomimiz va logotipimizdan foydalana olamizmi?", "Ha. Birinchi ochilishda muassasa va boʻlim nomi, logotip va rangni kiritasiz. Ular ekranlarda, aʼzo kartalarida, hisobot va hujjatlarda chiqadi."],
-    ["Qaysi tillarda ishlaydi?", "Turk, ingliz, fransuz, arab, ozarbayjon, rus, ispan, nemis, indonez, portugal, xitoy, hind, urdu, fors va oʻzbek tillarida. Tarjimalarni ona tili egasi hali tekshirmagan, rasmiy hujjatlarni ishlatishdan oldin oʻqib chiqing."],
-    ["Macda ishlaydimi?", "Mac versiyasi tez orada chiqadi. Hozircha dastur Windows 10 va 11 da ishlaydi."],
-    ["Kitoblar roʻyxatini qayta yozish kerakmi?", "Yoʻq. Kitob va aʼzolarni Exceldan, kitob yozuvlarini MARC 21 faylidan olish mumkin. Siz tasdiqlamaguningizcha hech narsa saqlanmaydi."],
-    ["Bir nechta kompyuterda ishlatsa boʻladimi?", "Ha. Dastur bitta kompyuterga oʻrnatiladi, boshqalari muassasa tarmogʻidan brauzer orqali ulanadi. Bu ulanish shifrlanmagan, uni faqat xavfsiz tarmoqda yoqing."],
-    ["Roʻyxat va hujjatlarni qaysi formatda olish mumkin?", "Word, PDF va Excel formatida, bittalab yoki birdaniga. Har bir hujjatda muassasangiz nomi va logotipi, pastida esa uni olgan kishining ismi va sana boʻladi."],
-    ["Xodimlar vakolatini kim belgilaydi, amallar yozib boriladimi?", "Hisoblarni faqat administrator ochadi; vakolatga oxirgi kun qoʻyishi, uzaytirishi yoki darhol bekor qilishi mumkin. Qidiruvlar, ochilgan yozuvlar va olingan hujjatlar kishining ismi bilan yoziladi. Bu yozuvni faqat administrator koʻradi va dasturdan oʻchira olmaydi."],
-    ["Shtrix-kod oʻqigich sotib olish shartmi?", "Yoʻq. Telefon kamerasi yetarli, ilova oʻrnatilmaydi. Telefon va kompyuter bir tarmoqda boʻlishi kerak. Birinchi ulanishda brauzer bir marta ogohlantiradi."],
-    ["Kompyuter buzilsa yoki almashsa nima boʻladi?", "Dastur oʻzi zaxira nusxa oladi. Ikkinchi zaxira joyi sifatida USB xotira yoki tarmoq papkasini tanlang. Yangi kompyuterga dasturni oʻrnatib, oxirgi nusxani tiklaysiz."],
-    ["Administrator parolini unutsak-chi?", "Dastur oʻrnatilgan kompyuterda vaqtinchalik parol yaratish mumkin. Qadamlar qoʻllanmaning muammolarni hal qilish qismida."],
-    ["Oʻrnatishda Windows nega ogohlantiradi?", "Oʻrnatish fayli hali pullik nashriyotchi sertifikati bilan imzolanmagan. Uni faqat biz yuborgan havoladan yuklab oling. Ogohlantirishda avval More info, keyin Run anyway tugmasini bosing (nomlari Windows tiliga qarab farq qilishi mumkin)."],
-    ["Narxi qancha?", "Barcha imkoniyatlarni 60 kun sinaysiz, keyin asosiy ishlar bepul qoladi. Netice Kitabe Pro har bir muassasa uchun yiliga 1 990 TL, Turkiyadan tashqarida 79 AQSH dollari."]
+    [
+      "Ishlashi uchun internet kerakmi?",
+      "Yoʻq. Kitob berish, qaytarish, inventarizatsiya, hisobot, chop etish va zaxira nusxa internetsiz ishlaydi. Faqat ISBN boʻyicha kitob qidirish, onlayn koʻrib chiqish, e-pochta va SMS internetdan foydalanadi. Ulardan foydalanish ixtiyoriy. Litsenziya sotib olinganda va tekshirilganda Microsoft Store bilan bogʻlaniladi; yozuvlaringiz yuborilmaydi."
+    ],
+    [
+      "Yozuvlarimiz qayerda saqlanadi?",
+      "Dastur oʻrnatilgan kompyuterda. Ular bizga yoki boshqa serverga yuborilmaydi. Yozuvlar papkasi va zaxira nusxalar shifrlanmagan, shuning uchun kompyuter va USB xotirani begonalardan saqlang."
+    ],
+    [
+      "Oʻz nomimiz va logotipimizdan foydalana olamizmi?",
+      "Ha. Birinchi ochilishda muassasa va boʻlim nomi, logotip va rangni kiritasiz. Ular ekranlarda, aʼzo kartalarida, hisobot va hujjatlarda chiqadi."
+    ],
+    [
+      "Qaysi tillarda ishlaydi?",
+      "Turk, ingliz, fransuz, arab, ozarbayjon, rus, ispan, nemis, indonez, portugal, xitoy, hind, urdu, fors va oʻzbek tillarida. Tarjimalarni ona tili egasi hali tekshirmagan, rasmiy hujjatlarni ishlatishdan oldin oʻqib chiqing."
+    ],
+    [
+      "Macda ishlaydimi?",
+      "Mac versiyasi tez orada chiqadi. Hozircha dastur Windows 10 va 11 da ishlaydi."
+    ],
+    [
+      "Kitoblar roʻyxatini qayta yozish kerakmi?",
+      "Yoʻq. Kitob va aʼzolarni Exceldan, kitob yozuvlarini MARC 21 faylidan olish mumkin. Siz tasdiqlamaguningizcha hech narsa saqlanmaydi."
+    ],
+    [
+      "Bir nechta kompyuterda ishlatsa boʻladimi?",
+      "Ha. Dastur bitta kompyuterga oʻrnatiladi, boshqalari muassasa tarmogʻidan brauzer orqali ulanadi. Bu ulanish shifrlanmagan, uni faqat xavfsiz tarmoqda yoqing."
+    ],
+    [
+      "Roʻyxat va hujjatlarni qaysi formatda olish mumkin?",
+      "Word, PDF va Excel formatida, bittalab yoki birdaniga. Har bir hujjatda muassasangiz nomi va logotipi, pastida esa uni olgan kishining ismi va sana boʻladi."
+    ],
+    [
+      "Xodimlar vakolatini kim belgilaydi, amallar yozib boriladimi?",
+      "Hisoblarni faqat administrator ochadi; vakolatga oxirgi kun qoʻyishi, uzaytirishi yoki darhol bekor qilishi mumkin. Qidiruvlar, ochilgan yozuvlar va olingan hujjatlar kishining ismi bilan yoziladi. Bu yozuvni faqat administrator koʻradi va dasturdan oʻchira olmaydi."
+    ],
+    [
+      "Shtrix-kod oʻqigich sotib olish shartmi?",
+      "Yoʻq. Telefon kamerasi yetarli, ilova oʻrnatilmaydi. Telefon va kompyuter bir tarmoqda boʻlishi kerak. Birinchi ulanishda brauzer bir marta ogohlantiradi."
+    ],
+    [
+      "Kompyuter buzilsa yoki almashsa nima boʻladi?",
+      "Dastur oʻzi zaxira nusxa oladi. Ikkinchi zaxira joyi sifatida USB xotira yoki tarmoq papkasini tanlang. Yangi kompyuterga dasturni oʻrnatib, oxirgi nusxani tiklaysiz."
+    ],
+    [
+      "Administrator parolini unutsak-chi?",
+      "Dastur oʻrnatilgan kompyuterda vaqtinchalik parol yaratish mumkin. Qadamlar qoʻllanmaning muammolarni hal qilish qismida."
+    ],
+    [
+      "Oʻrnatishda Windows nega ogohlantiradi?",
+      "Oʻrnatish fayli hali pullik nashriyotchi sertifikati bilan imzolanmagan. Uni faqat biz yuborgan havoladan yuklab oling. Ogohlantirishda avval More info, keyin Run anyway tugmasini bosing (nomlari Windows tiliga qarab farq qilishi mumkin)."
+    ],
+    [
+      "Narxi qancha?",
+      "Barcha imkoniyatlarni 60 kun sinaysiz, keyin asosiy ishlar bepul qoladi. Netice Kitabe Pro har bir muassasa uchun yiliga 1 990 TL, Turkiyadan tashqarida 79 AQSH dollari."
+    ]
   ],
   "kunye_sss": [
-    ["Ishlashi uchun internet kerakmi?", "Yoʻq. Kundalik ishlar uchun internet kerak emas. Litsenziya sotib olinganda va tekshirilganda Microsoft Store bilan bogʻlaniladi; yozuvlaringiz yuborilmaydi."],
-    ["Oʻquvchi maʼlumotlari qayerda saqlanadi, shifrlanganmi?", "Dastur oʻrnatilgan kompyuterda. Shaxsiy maʼlumotlar, rasmlar va biriktirilgan fayllar yozuvlarda ham, zaxira nusxalarda ham shifrlangan. Word, PDF va Excel qilib olingan fayllar va chop etilgan hujjatlar shifrlanmagan, ularni alohida saqlang."],
-    ["Kimlar uchun?", "Maktablar, universitetlar, oʻquv kurslari, yotoqxonalar, malaka oshirish va amaliyot boʻlimlari uchun. Boʻlimlar tanlangan muassasa turiga moslashadi. Ekran va hujjatlarda oʻz nomingiz va logotipingiz boʻladi."],
-    ["Oʻz baholash tizimimizni belgilay olamizmi?", "Ha. Imtihonlar vazni, eng yuqori baho, oʻtish bahosi, qayta imtihon va harfli baholarni siz belgilaysiz. 100, 20 va 10 ballik, 4 ballik GPA va 1 dan 6 gacha boʻlgan tizimlar tayyor."],
-    ["Qanday hujjat va statistika olish mumkin?", "Transkript, tabel, oʻquvchi maʼlumotnomasi va qisqa axborot xati, shuningdek baholar, davomat va sinflarni taqqoslash hisobotlari. Oʻz savolingiz boʻyicha statistika ham tuzishingiz mumkin."],
-    ["Oʻquvchilar baholarini qanday koʻradi?", "Oʻquvchi raqami va siz bergan kod bilan, faqat oʻz baholarini. Muassasada Wi-Fi tarmogʻidan koʻradi. Tashqaridan koʻrish uchun dastur shifrlangan paket tayyorlaydi, uni muassasa oʻz saytiga joylaydi. Bu imkoniyat boshida oʻchiq turadi."],
-    ["Qaysi tillarda ishlaydi?", "Turk, ingliz, fransuz, arab, ozarbayjon, rus, ispan, nemis, indonez, portugal, xitoy, hind, urdu, fors va oʻzbek tillarida. Tarjimalarni ona tili egasi hali tekshirmagan, rasmiy hujjatlarni ishlatishdan oldin oʻqib chiqing."],
-    ["Macda ishlaydimi?", "Mac versiyasi tez orada chiqadi. Hozircha dastur Windows 10 va 11 da ishlaydi."],
-    ["Roʻyxat va hujjatlarni qaysi formatda olish mumkin?", "Word, PDF va Excel formatida, bittalab yoki birdaniga. Har bir hujjatda muassasangiz nomi va logotipi, pastida esa uni olgan kishining ismi va sana boʻladi."],
-    ["Xodimlar vakolatini kim belgilaydi, amallar yozib boriladimi?", "Hisoblarni faqat administrator ochadi; vakolatga oxirgi kun qoʻyishi, uzaytirishi yoki darhol bekor qilishi mumkin. Qidiruvlar, ochilgan yozuvlar va olingan hujjatlar kishining ismi bilan yoziladi. Bu yozuvni faqat administrator koʻradi va dasturdan oʻchira olmaydi."],
-    ["Excel roʻyxatlarimizni oʻtkaza olamizmi?", "Ha. Dastur keng tarqalgan sarlavhalarni taniydi, qolganlarini siz moslaysiz. Avval sinov oʻtkazilib, xato qatorlar koʻrsatiladi, siz tasdiqlagach saqlanadi."],
-    ["Bir nechta kompyuterda ishlatsa boʻladimi?", "Ha. Boshqa kompyuterlar muassasa tarmogʻidan shifrlangan holda ulanadi. Har bir foydalanuvchi faqat ruxsat berilgan boʻlimlarni koʻradi."],
-    ["Kompyuter buzilsa nima boʻladi?", "Oxirgi zaxira nusxani yangi kompyuterda tiklash kodi bilan ochasiz. Kod yoʻqolsa, yozuvlarni hech kim ocha olmaydi, biz ham. Kodni birinchi kuni chop etib, nusxalardan alohida, qulflangan joyda saqlang."],
-    ["Haqiqiy maʼlumot kiritishdan oldin nima qilish kerak?", "Muassasangizdan yozma ruxsat oling va mamlakatingizning shaxsiy maʼlumotlarni himoya qilish talablarini bajaring. Ungacha toʻqima shaxslardan iborat namuna yozuvlar bilan sinang."],
-    ["Qanday olsak boʻladi?", "Barcha imkoniyatlarni 60 kun sinaysiz. Keyin litsenziya har bir muassasa uchun yiliga 4 990 TL, Turkiyadan tashqarida 149 AQSH dollari. Litsenziya faqat Microsoft Store’da sotiladi."]
+    [
+      "Ishlashi uchun internet kerakmi?",
+      "Yoʻq. Kundalik ishlar uchun internet kerak emas. Litsenziya sotib olinganda va tekshirilganda Microsoft Store bilan bogʻlaniladi; yozuvlaringiz yuborilmaydi."
+    ],
+    [
+      "Oʻquvchi maʼlumotlari qayerda saqlanadi, shifrlanganmi?",
+      "Dastur oʻrnatilgan kompyuterda. Shaxsiy maʼlumotlar, rasmlar va biriktirilgan fayllar yozuvlarda ham, zaxira nusxalarda ham shifrlangan. Word, PDF va Excel qilib olingan fayllar va chop etilgan hujjatlar shifrlanmagan, ularni alohida saqlang."
+    ],
+    [
+      "Kimlar uchun?",
+      "Maktablar, universitetlar, oʻquv kurslari, yotoqxonalar, malaka oshirish va amaliyot boʻlimlari uchun. Boʻlimlar tanlangan muassasa turiga moslashadi. Ekran va hujjatlarda oʻz nomingiz va logotipingiz boʻladi."
+    ],
+    [
+      "Oʻz baholash tizimimizni belgilay olamizmi?",
+      "Ha. Imtihonlar vazni, eng yuqori baho, oʻtish bahosi, qayta imtihon va harfli baholarni siz belgilaysiz. 100, 20 va 10 ballik, 4 ballik GPA va 1 dan 6 gacha boʻlgan tizimlar tayyor."
+    ],
+    [
+      "Qanday hujjat va statistika olish mumkin?",
+      "Transkript, tabel, oʻquvchi maʼlumotnomasi va qisqa axborot xati, shuningdek baholar, davomat va sinflarni taqqoslash hisobotlari. Oʻz savolingiz boʻyicha statistika ham tuzishingiz mumkin."
+    ],
+    [
+      "Oʻquvchilar baholarini qanday koʻradi?",
+      "Oʻquvchi raqami va siz bergan kod bilan, faqat oʻz baholarini. Muassasada Wi-Fi tarmogʻidan koʻradi. Tashqaridan koʻrish uchun dastur shifrlangan paket tayyorlaydi, uni muassasa oʻz saytiga joylaydi. Bu imkoniyat boshida oʻchiq turadi."
+    ],
+    [
+      "Qaysi tillarda ishlaydi?",
+      "Turk, ingliz, fransuz, arab, ozarbayjon, rus, ispan, nemis, indonez, portugal, xitoy, hind, urdu, fors va oʻzbek tillarida. Tarjimalarni ona tili egasi hali tekshirmagan, rasmiy hujjatlarni ishlatishdan oldin oʻqib chiqing."
+    ],
+    [
+      "Macda ishlaydimi?",
+      "Mac versiyasi tez orada chiqadi. Hozircha dastur Windows 10 va 11 da ishlaydi."
+    ],
+    [
+      "Roʻyxat va hujjatlarni qaysi formatda olish mumkin?",
+      "Word, PDF va Excel formatida, bittalab yoki birdaniga. Har bir hujjatda muassasangiz nomi va logotipi, pastida esa uni olgan kishining ismi va sana boʻladi."
+    ],
+    [
+      "Xodimlar vakolatini kim belgilaydi, amallar yozib boriladimi?",
+      "Hisoblarni faqat administrator ochadi; vakolatga oxirgi kun qoʻyishi, uzaytirishi yoki darhol bekor qilishi mumkin. Qidiruvlar, ochilgan yozuvlar va olingan hujjatlar kishining ismi bilan yoziladi. Bu yozuvni faqat administrator koʻradi va dasturdan oʻchira olmaydi."
+    ],
+    [
+      "Excel roʻyxatlarimizni oʻtkaza olamizmi?",
+      "Ha. Dastur keng tarqalgan sarlavhalarni taniydi, qolganlarini siz moslaysiz. Avval sinov oʻtkazilib, xato qatorlar koʻrsatiladi, siz tasdiqlagach saqlanadi."
+    ],
+    [
+      "Bir nechta kompyuterda ishlatsa boʻladimi?",
+      "Ha. Boshqa kompyuterlar muassasa tarmogʻidan shifrlangan holda ulanadi. Har bir foydalanuvchi faqat ruxsat berilgan boʻlimlarni koʻradi."
+    ],
+    [
+      "Kompyuter buzilsa nima boʻladi?",
+      "Oxirgi zaxira nusxani yangi kompyuterda tiklash kodi bilan ochasiz. Kod yoʻqolsa, yozuvlarni hech kim ocha olmaydi, biz ham. Kodni birinchi kuni chop etib, nusxalardan alohida, qulflangan joyda saqlang."
+    ],
+    [
+      "Haqiqiy maʼlumot kiritishdan oldin nima qilish kerak?",
+      "Muassasangizdan yozma ruxsat oling va mamlakatingizning shaxsiy maʼlumotlarni himoya qilish talablarini bajaring. Ungacha toʻqima shaxslardan iborat namuna yozuvlar bilan sinang."
+    ],
+    [
+      "Qanday olsak boʻladi?",
+      "Barcha imkoniyatlarni 60 kun sinaysiz. Keyin litsenziya har bir muassasa uchun yiliga 4 990 TL, Turkiyadan tashqarida 149 AQSH dollari. Litsenziya faqat Microsoft Store’da sotiladi."
+    ]
+  ],
+  "mihman": "Oʻrnatish, tashrif buyuruvchilarning kirishi va chiqishi, uchrashuvlar, uzoq muddatli ruxsatlar, joʻnatma va hujjatlar, navbatni topshirish, evakuatsiya roʻyxati, vakolatlar, muassasa tarmogʻi va zaxira nusxa.",
+  "nizam": "Oʻrnatish, xodimlar va uzrli sabablar, navbatchilik jadvalini tuzish, qoʻlda oʻzgartirish, almashish soʻrovlari, hujjatlar, statistika, muassasa tarmogʻi va zaxira nusxa.",
+  "tanitim": "Qisqa tanishtiruv",
+  "egitim": "Oʻquv videosi",
+  "videonotu": "Hozircha bu video quyidagi tilda:",
+  "yakinda": "Tez orada",
+  "mihman_sss": [
+    [
+      "Dastur internetga ulanadimi?",
+      "Yo‘q. Ma’lumotlar dastur o‘rnatilgan kompyuterda qoladi."
+    ],
+    [
+      "Bir nechta darvozada ishlatish mumkinmi?",
+      "Ha. Bitta kompyuterga o‘rnatiladi, boshqa darvozalar muassasa tarmog‘i orqali brauzerdan ulanadi."
+    ],
+    [
+      "Boshqa tilda yoki mamlakatda ishlatish mumkinmi?",
+      "Ha, o‘n besh tilda. Mamlakatni “Sozlamalar › Muassasa” bo‘limida tanlang. Shaxsiy ma’lumotlar qoidalari mamlakatga qarab farq qiladi, yuridik bo‘limingizdan so‘rang."
+    ],
+    [
+      "Shaxsni tasdiqlovchi hujjatni olib qolish kerakmi?",
+      "Yo‘q. Ko‘riladi, raqami kiritiladi va darhol qaytariladi. Nusxasi saqlanmaydi."
+    ],
+    [
+      "Tashrifchi karta bilan ketib qoldi, nima qilaman?",
+      "Chiqishini qayd eting, so‘ng “Karta, omonat, avtomobil” bo‘limida kartani yo‘qolgan deb belgilang."
+    ],
+    [
+      "Shtrix-kod skaneri shartmi?",
+      "Yo‘q, raqamni yozish mumkin. Klaviatura kabi ishlaydigan va Code 128 o‘qiydigan skaner sozlashni talab qilmaydi."
+    ],
+    [
+      "Parolimni unutdim.",
+      "Foydalanuvchilarni boshqaradigan odam yangisini berishi mumkin. Hech kim kira olmasa, dastur o‘rnatilgan kompyuterda “Parolni unutdim” yozuvini bosing."
+    ],
+    [
+      "Tiklash kodini yo‘qotdik.",
+      "“Sozlamalar › Zaxira va ma’lumotlar” bo‘limidan yangi kod oling va darhol zaxira nusxa yarating."
+    ],
+    [
+      "Elektr o‘chsa yozuvlar yo‘qoladimi?",
+      "Saqlangan ma’lumot darhol diskka yoziladi. Faqat saqlanmagan shakl yo‘qoladi."
+    ],
+    [
+      "Yuz yoki barmoq izini tanish bormi?",
+      "Yo‘q. Dastur biometrik ma’lumot to‘plamaydi."
+    ]
+  ],
+  "nizam_sss": [
+    [
+      "Nega bir joy bo‘sh qoldi?",
+      "O‘sha kuni qoidalarga mos odam yo‘q edi. Bo‘sh joyni bossangiz, har kimning sababi ko‘rinadi. Baribir birovni tanlashingiz yoki qoidani yumshatishingiz mumkin."
+    ],
+    [
+      "Yangi kelgan odamga ko‘p navbat yoziladimi?",
+      "Yo‘q. Uning ulushi ishga kirgan sanasidan hisoblanadi."
+    ],
+    [
+      "Oy o‘rtasida kimdir navbatga chiqa olmay qoldi. Nima qilaman?",
+      "Uning sababini kiriting, qizil ko‘ringan navbatni bosing va ro‘yxatdagi birinchi odamni tanlang. Jadval e’lon qilingan bo‘lsa, sababini yozasiz."
+    ],
+    [
+      "Dastur internetga ulanadimi?",
+      "Yo‘q. Ma’lumotlar dastur o‘rnatilgan kompyuterda qoladi."
+    ],
+    [
+      "Boshqa tilda yoki mamlakatda ishlatish mumkinmi?",
+      "Ha, o‘n besh tilda. Mamlakatni “Navbat tartibi › Dam olish kunlari va bayramlar” bo‘limida tanlang. Shaxsiy ma’lumotlar qoidalari mamlakatga qarab farq qiladi, yuridik bo‘limingizdan so‘rang."
+    ],
+    [
+      "Parolimni unutdim.",
+      "Foydalanuvchilarni boshqaradigan odam yangisini berishi mumkin. Hech kim kira olmasa, dastur o‘rnatilgan kompyuterda “Parolni unutdim” yozuvini bosing."
+    ],
+    [
+      "Tiklash kodini yo‘qotdik.",
+      "“Sozlamalar › Zaxira va ma’lumotlar” bo‘limidan yangi kod oling va darhol zaxira nusxa yarating."
+    ],
+    [
+      "Elektr o‘chsa yozuvlar yo‘qoladimi?",
+      "Saqlangan ma’lumot darhol diskka yoziladi. Faqat saqlanmagan shakl yo‘qoladi."
+    ],
+    [
+      "Yuz yoki barmoq izini tanish bormi?",
+      "Yo‘q. Dastur biometrik ma’lumot to‘plamaydi."
+    ]
   ]
 }

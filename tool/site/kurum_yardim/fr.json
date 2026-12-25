@@ -1,7 +1,7 @@
 {
   "ad": "Français",
   "baslik": "Guides et questions fréquentes",
-  "giris": "Téléchargez les guides de Netice Kitabe (bibliothèque) et de Netice Künye (dossiers des élèves) et trouvez les réponses aux questions courantes. Les guides sont gratuits, sans inscription.",
+  "giris": "Téléchargez les guides des programmes Netice pour les établissements, regardez les vidéos et trouvez les réponses aux questions courantes. Tout est gratuit, sans inscription.",
   "kilavuz": "guide d'utilisation",
   "kitabe": "Installation, livres et lecteurs, prêts et retours, lecture des codes-barres avec un téléphone, inventaire, statistiques, sauvegardes et dépannage, avec captures d'écran.",
   "kunye": "Installation, dossiers des élèves, notes, relevés, statistiques, consultation des notes, droits d'accès, sauvegardes et dépannage, avec captures d'écran.",
@@ -12,36 +12,209 @@
   "sss": "Questions fréquentes",
   "yaz": "Vous ne trouvez pas la réponse à votre question ? Écrivez-nous.",
   "kitabe_sss": [
-    ["Faut-il une connexion Internet ?", "Non. Les prêts, les retours, l'inventaire, les rapports, l'impression et les sauvegardes fonctionnent hors ligne. Seuls la recherche d'un livre par ISBN, les aperçus en ligne, les e-mails et les SMS utilisent Internet, et leur emploi est facultatif. Le Microsoft Store est contacté lors de l’achat et de la vérification de la licence ; vos fiches ne sont pas envoyées."],
-    ["Où sont conservées nos données ?", "Sur l'ordinateur où le programme est installé. Elles ne sont envoyées ni à nous ni à un autre serveur. Le dossier des données et les sauvegardes ne sont pas chiffrés : protégez l'ordinateur et la clé USB contre tout accès non autorisé."],
-    ["Pouvons-nous utiliser notre nom et notre logo ?", "Oui. Au premier démarrage, vous saisissez le nom de l'établissement et du service, le logo et la couleur. Ils apparaissent sur les écrans, les cartes de lecteur, les rapports et les documents."],
-    ["Quelles langues sont disponibles ?", "Le turc, l'anglais, le français, l'arabe, l'azerbaïdjanais, le russe, l'espagnol, l'allemand, l'indonésien, le portugais, le chinois, le hindi, l'ourdou, le persan et l'ouzbek. Aucun locuteur natif n'a encore vérifié les traductions : relisez les documents officiels avant de les utiliser."],
-    ["Fonctionne-t-il sur Mac ?", "La version Mac arrive bientôt. Pour l’instant, le programme fonctionne sous Windows 10 et 11."],
-    ["Devons-nous ressaisir notre liste de livres ?", "Non. Les livres et les lecteurs s'importent depuis Excel, et les notices depuis un fichier MARC 21. Rien n'est enregistré sans votre accord."],
-    ["Peut-on l'utiliser sur plusieurs ordinateurs ?", "Oui. Le programme est installé sur un seul ordinateur ; les autres s'y connectent par navigateur sur le réseau de l'établissement. Cette connexion n'est pas chiffrée : activez-la uniquement sur un réseau sûr."],
-    ["Dans quels formats enregistrer les listes et les documents ?", "Word, PDF et Excel, un par un ou par lots. Chaque document porte le nom et le logo de votre établissement et, en bas, le nom de la personne qui l'a produit et la date."],
-    ["Qui fixe les droits du personnel, et l'activité est-elle enregistrée ?", "Seul l'administrateur ouvre les comptes ; il peut fixer une date de fin, prolonger l'accès ou l'annuler immédiatement. Les recherches, les fiches ouvertes et les documents obtenus sont enregistrés au nom de la personne. Seul l'administrateur voit ce journal, et il ne peut pas être effacé depuis le programme."],
-    ["Faut-il acheter un lecteur de codes-barres ?", "Non. L'appareil photo d'un téléphone suffit, sans application à installer. Le téléphone et l'ordinateur doivent être sur le même réseau. Le navigateur affiche un avertissement lors de la première connexion."],
-    ["Que faire si l'ordinateur tombe en panne ou est remplacé ?", "Le programme fait des sauvegardes automatiques. Choisissez une clé USB ou un dossier réseau comme second emplacement. Sur le nouvel ordinateur, installez le programme et restaurez la dernière sauvegarde."],
-    ["Et si nous oublions le mot de passe administrateur ?", "Vous pouvez créer un mot de passe provisoire sur l'ordinateur où le programme est installé. La marche à suivre figure dans la partie Dépannage du guide."],
-    ["Pourquoi Windows affiche-t-il un avertissement à l'installation ?", "Le fichier d'installation n'est pas encore signé avec un certificat d'éditeur payant. Téléchargez-le uniquement depuis le lien que nous vous envoyons. Dans l'avertissement, choisissez Informations complémentaires, puis Exécuter quand même."],
-    ["Combien coûte-t-il ?", "Vous essayez toutes les fonctions pendant 60 jours, puis l’essentiel reste gratuit. Netice Kitabe Pro coûte 1 990 TL par an et par établissement, ou 79 dollars américains hors de Turquie."]
+    [
+      "Faut-il une connexion Internet ?",
+      "Non. Les prêts, les retours, l'inventaire, les rapports, l'impression et les sauvegardes fonctionnent hors ligne. Seuls la recherche d'un livre par ISBN, les aperçus en ligne, les e-mails et les SMS utilisent Internet, et leur emploi est facultatif. Le Microsoft Store est contacté lors de l’achat et de la vérification de la licence ; vos fiches ne sont pas envoyées."
+    ],
+    [
+      "Où sont conservées nos données ?",
+      "Sur l'ordinateur où le programme est installé. Elles ne sont envoyées ni à nous ni à un autre serveur. Le dossier des données et les sauvegardes ne sont pas chiffrés : protégez l'ordinateur et la clé USB contre tout accès non autorisé."
+    ],
+    [
+      "Pouvons-nous utiliser notre nom et notre logo ?",
+      "Oui. Au premier démarrage, vous saisissez le nom de l'établissement et du service, le logo et la couleur. Ils apparaissent sur les écrans, les cartes de lecteur, les rapports et les documents."
+    ],
+    [
+      "Quelles langues sont disponibles ?",
+      "Le turc, l'anglais, le français, l'arabe, l'azerbaïdjanais, le russe, l'espagnol, l'allemand, l'indonésien, le portugais, le chinois, le hindi, l'ourdou, le persan et l'ouzbek. Aucun locuteur natif n'a encore vérifié les traductions : relisez les documents officiels avant de les utiliser."
+    ],
+    [
+      "Fonctionne-t-il sur Mac ?",
+      "La version Mac arrive bientôt. Pour l’instant, le programme fonctionne sous Windows 10 et 11."
+    ],
+    [
+      "Devons-nous ressaisir notre liste de livres ?",
+      "Non. Les livres et les lecteurs s'importent depuis Excel, et les notices depuis un fichier MARC 21. Rien n'est enregistré sans votre accord."
+    ],
+    [
+      "Peut-on l'utiliser sur plusieurs ordinateurs ?",
+      "Oui. Le programme est installé sur un seul ordinateur ; les autres s'y connectent par navigateur sur le réseau de l'établissement. Cette connexion n'est pas chiffrée : activez-la uniquement sur un réseau sûr."
+    ],
+    [
+      "Dans quels formats enregistrer les listes et les documents ?",
+      "Word, PDF et Excel, un par un ou par lots. Chaque document porte le nom et le logo de votre établissement et, en bas, le nom de la personne qui l'a produit et la date."
+    ],
+    [
+      "Qui fixe les droits du personnel, et l'activité est-elle enregistrée ?",
+      "Seul l'administrateur ouvre les comptes ; il peut fixer une date de fin, prolonger l'accès ou l'annuler immédiatement. Les recherches, les fiches ouvertes et les documents obtenus sont enregistrés au nom de la personne. Seul l'administrateur voit ce journal, et il ne peut pas être effacé depuis le programme."
+    ],
+    [
+      "Faut-il acheter un lecteur de codes-barres ?",
+      "Non. L'appareil photo d'un téléphone suffit, sans application à installer. Le téléphone et l'ordinateur doivent être sur le même réseau. Le navigateur affiche un avertissement lors de la première connexion."
+    ],
+    [
+      "Que faire si l'ordinateur tombe en panne ou est remplacé ?",
+      "Le programme fait des sauvegardes automatiques. Choisissez une clé USB ou un dossier réseau comme second emplacement. Sur le nouvel ordinateur, installez le programme et restaurez la dernière sauvegarde."
+    ],
+    [
+      "Et si nous oublions le mot de passe administrateur ?",
+      "Vous pouvez créer un mot de passe provisoire sur l'ordinateur où le programme est installé. La marche à suivre figure dans la partie Dépannage du guide."
+    ],
+    [
+      "Pourquoi Windows affiche-t-il un avertissement à l'installation ?",
+      "Le fichier d'installation n'est pas encore signé avec un certificat d'éditeur payant. Téléchargez-le uniquement depuis le lien que nous vous envoyons. Dans l'avertissement, choisissez Informations complémentaires, puis Exécuter quand même."
+    ],
+    [
+      "Combien coûte-t-il ?",
+      "Vous essayez toutes les fonctions pendant 60 jours, puis l’essentiel reste gratuit. Netice Kitabe Pro coûte 1 990 TL par an et par établissement, ou 79 dollars américains hors de Turquie."
+    ]
   ],
   "kunye_sss": [
-    ["Faut-il une connexion Internet ?", "Non. Le travail quotidien ne demande pas Internet. Le Microsoft Store est contacté lors de l’achat et de la vérification de la licence ; vos fiches ne sont pas envoyées."],
-    ["Où sont les données des élèves, et sont-elles chiffrées ?", "Sur l'ordinateur où le programme est installé. Les données personnelles, les photos et les pièces jointes sont chiffrées, y compris dans les sauvegardes. Les fichiers Word, PDF et Excel exportés et les documents imprimés ne le sont pas : protégez-les séparément."],
-    ["À qui s'adresse-t-il ?", "Aux écoles, universités, centres de formation, internats, et services de formation continue ou de stage. Les rubriques s'adaptent au type d'établissement choisi. Les écrans et les documents portent votre nom et votre logo."],
-    ["Pouvons-nous définir notre propre système de notation ?", "Oui. Vous fixez le poids des examens, la note maximale, la note de passage, le rattrapage et les mentions. Les barèmes sur 100, 20 et 10, la moyenne GPA sur 4 et l'échelle de 1 à 6 sont déjà prêts."],
-    ["Quels documents et statistiques peut-on obtenir ?", "Relevés de notes, bulletins, attestations et notes de synthèse, ainsi que des rapports sur les notes, les absences et la comparaison des classes. Vous pouvez aussi créer vos propres statistiques."],
-    ["Comment les élèves voient-ils leurs notes ?", "Avec leur numéro et un code que vous leur remettez ; chacun ne voit que ses propres notes. Dans l'établissement, ils passent par le réseau Wi-Fi. Pour l'extérieur, le programme prépare un paquet chiffré que vous déposez vous-même sur le site de l'établissement. Cette fonction est désactivée au départ."],
-    ["Quelles langues sont disponibles ?", "Le turc, l'anglais, le français, l'arabe, l'azerbaïdjanais, le russe, l'espagnol, l'allemand, l'indonésien, le portugais, le chinois, le hindi, l'ourdou, le persan et l'ouzbek. Aucun locuteur natif n'a encore vérifié les traductions : relisez les documents officiels avant de les utiliser."],
-    ["Fonctionne-t-il sur Mac ?", "La version Mac arrive bientôt. Pour l’instant, le programme fonctionne sous Windows 10 et 11."],
-    ["Dans quels formats enregistrer les listes et les documents ?", "Word, PDF et Excel, un par un ou par lots. Chaque document porte le nom et le logo de votre établissement et, en bas, le nom de la personne qui l'a produit et la date."],
-    ["Qui fixe les droits du personnel, et l'activité est-elle enregistrée ?", "Seul l'administrateur ouvre les comptes ; il peut fixer une date de fin, prolonger l'accès ou l'annuler immédiatement. Les recherches, les fiches ouvertes et les documents obtenus sont enregistrés au nom de la personne. Seul l'administrateur voit ce journal, et il ne peut pas être effacé depuis le programme."],
-    ["Pouvons-nous importer nos listes Excel ?", "Oui. Le programme reconnaît les intitulés courants et vous associez les autres. Il fait d'abord un essai, signale les lignes erronées et n'enregistre qu'avec votre accord."],
-    ["Peut-on l'utiliser sur plusieurs ordinateurs ?", "Oui. Les autres ordinateurs se connectent par le réseau de l'établissement, avec une connexion chiffrée. Chaque utilisateur ne voit que les rubriques autorisées."],
-    ["Que faire si l'ordinateur tombe en panne ?", "Vous ouvrez la dernière sauvegarde sur un nouvel ordinateur avec le code de récupération. Si ce code est perdu, personne ne peut ouvrir les données, pas même nous. Imprimez-le dès le premier jour et gardez-le sous clé, à part des sauvegardes."],
-    ["Que faire avant de saisir de vraies données d'élèves ?", "Obtenez l'accord écrit de votre établissement et accomplissez les formalités de protection des données de votre pays. D'ici là, essayez le programme avec les exemples, dont les personnes sont fictives."],
-    ["Comment l'obtenir ?", "Vous essayez toutes les fonctions pendant 60 jours. Ensuite, la licence coûte 4 990 TL par an et par établissement, ou 149 dollars américains hors de Turquie. La licence s’achète uniquement dans le Microsoft Store."]
+    [
+      "Faut-il une connexion Internet ?",
+      "Non. Le travail quotidien ne demande pas Internet. Le Microsoft Store est contacté lors de l’achat et de la vérification de la licence ; vos fiches ne sont pas envoyées."
+    ],
+    [
+      "Où sont les données des élèves, et sont-elles chiffrées ?",
+      "Sur l'ordinateur où le programme est installé. Les données personnelles, les photos et les pièces jointes sont chiffrées, y compris dans les sauvegardes. Les fichiers Word, PDF et Excel exportés et les documents imprimés ne le sont pas : protégez-les séparément."
+    ],
+    [
+      "À qui s'adresse-t-il ?",
+      "Aux écoles, universités, centres de formation, internats, et services de formation continue ou de stage. Les rubriques s'adaptent au type d'établissement choisi. Les écrans et les documents portent votre nom et votre logo."
+    ],
+    [
+      "Pouvons-nous définir notre propre système de notation ?",
+      "Oui. Vous fixez le poids des examens, la note maximale, la note de passage, le rattrapage et les mentions. Les barèmes sur 100, 20 et 10, la moyenne GPA sur 4 et l'échelle de 1 à 6 sont déjà prêts."
+    ],
+    [
+      "Quels documents et statistiques peut-on obtenir ?",
+      "Relevés de notes, bulletins, attestations et notes de synthèse, ainsi que des rapports sur les notes, les absences et la comparaison des classes. Vous pouvez aussi créer vos propres statistiques."
+    ],
+    [
+      "Comment les élèves voient-ils leurs notes ?",
+      "Avec leur numéro et un code que vous leur remettez ; chacun ne voit que ses propres notes. Dans l'établissement, ils passent par le réseau Wi-Fi. Pour l'extérieur, le programme prépare un paquet chiffré que vous déposez vous-même sur le site de l'établissement. Cette fonction est désactivée au départ."
+    ],
+    [
+      "Quelles langues sont disponibles ?",
+      "Le turc, l'anglais, le français, l'arabe, l'azerbaïdjanais, le russe, l'espagnol, l'allemand, l'indonésien, le portugais, le chinois, le hindi, l'ourdou, le persan et l'ouzbek. Aucun locuteur natif n'a encore vérifié les traductions : relisez les documents officiels avant de les utiliser."
+    ],
+    [
+      "Fonctionne-t-il sur Mac ?",
+      "La version Mac arrive bientôt. Pour l’instant, le programme fonctionne sous Windows 10 et 11."
+    ],
+    [
+      "Dans quels formats enregistrer les listes et les documents ?",
+      "Word, PDF et Excel, un par un ou par lots. Chaque document porte le nom et le logo de votre établissement et, en bas, le nom de la personne qui l'a produit et la date."
+    ],
+    [
+      "Qui fixe les droits du personnel, et l'activité est-elle enregistrée ?",
+      "Seul l'administrateur ouvre les comptes ; il peut fixer une date de fin, prolonger l'accès ou l'annuler immédiatement. Les recherches, les fiches ouvertes et les documents obtenus sont enregistrés au nom de la personne. Seul l'administrateur voit ce journal, et il ne peut pas être effacé depuis le programme."
+    ],
+    [
+      "Pouvons-nous importer nos listes Excel ?",
+      "Oui. Le programme reconnaît les intitulés courants et vous associez les autres. Il fait d'abord un essai, signale les lignes erronées et n'enregistre qu'avec votre accord."
+    ],
+    [
+      "Peut-on l'utiliser sur plusieurs ordinateurs ?",
+      "Oui. Les autres ordinateurs se connectent par le réseau de l'établissement, avec une connexion chiffrée. Chaque utilisateur ne voit que les rubriques autorisées."
+    ],
+    [
+      "Que faire si l'ordinateur tombe en panne ?",
+      "Vous ouvrez la dernière sauvegarde sur un nouvel ordinateur avec le code de récupération. Si ce code est perdu, personne ne peut ouvrir les données, pas même nous. Imprimez-le dès le premier jour et gardez-le sous clé, à part des sauvegardes."
+    ],
+    [
+      "Que faire avant de saisir de vraies données d'élèves ?",
+      "Obtenez l'accord écrit de votre établissement et accomplissez les formalités de protection des données de votre pays. D'ici là, essayez le programme avec les exemples, dont les personnes sont fictives."
+    ],
+    [
+      "Comment l'obtenir ?",
+      "Vous essayez toutes les fonctions pendant 60 jours. Ensuite, la licence coûte 4 990 TL par an et par établissement, ou 149 dollars américains hors de Turquie. La licence s’achète uniquement dans le Microsoft Store."
+    ]
+  ],
+  "mihman": "Installation, entrée et sortie des visiteurs, rendez-vous, autorisations de longue durée, colis et documents, relève, liste d’évacuation, droits, réseau de l’établissement et sauvegarde.",
+  "nizam": "Installation, personnel et indisponibilités, création du planning, modifications à la main, demandes d’échange, documents, statistiques, réseau de l’établissement et sauvegarde.",
+  "tanitim": "Présentation rapide",
+  "egitim": "Vidéo de formation",
+  "videonotu": "Pour l’instant, cette vidéo est en :",
+  "yakinda": "Bientôt",
+  "mihman_sss": [
+    [
+      "Le programme se connecte-t-il à Internet ?",
+      "Non. Les données restent sur l’ordinateur où il est installé."
+    ],
+    [
+      "Peut-on l’utiliser à plusieurs entrées ?",
+      "Oui. Il s’installe sur un ordinateur, les autres entrées s’y connectent par navigateur sur le réseau de l’établissement."
+    ],
+    [
+      "Peut-on l’utiliser dans une autre langue ou un autre pays ?",
+      "Oui, en quinze langues. Le pays se choisit dans “Réglages › Établissement”. Les règles sur les données personnelles changent selon le pays : consultez votre service juridique."
+    ],
+    [
+      "Faut-il garder la pièce d’identité ?",
+      "Non. On la regarde, on saisit le numéro et on la rend. Aucune copie ni photo n’est conservée."
+    ],
+    [
+      "Un visiteur est parti avec sa carte. Que faire ?",
+      "Enregistrez la sortie, puis déclarez la carte perdue dans “Cartes, casiers, véhicules”."
+    ],
+    [
+      "Faut-il un lecteur de codes-barres ?",
+      "Non, le numéro peut être tapé. Un lecteur qui fonctionne comme un clavier et lit le Code 128 convient sans réglage."
+    ],
+    [
+      "J’ai oublié mon mot de passe.",
+      "Une personne qui gère les utilisateurs peut vous en donner un nouveau. Sinon, appuyez sur “Mot de passe oublié” sur l’ordinateur où le programme est installé."
+    ],
+    [
+      "Nous avons perdu le code de récupération.",
+      "Prenez un nouveau code dans “Réglages › Sauvegarde et données” et faites aussitôt une sauvegarde."
+    ],
+    [
+      "Perd-on des données lors d’une coupure de courant ?",
+      "Ce qui est enregistré est écrit aussitôt sur le disque. Seul un formulaire non enregistré est perdu."
+    ],
+    [
+      "Y a-t-il une reconnaissance faciale ou d’empreintes ?",
+      "Non. Le programme ne recueille aucune donnée biométrique."
+    ]
+  ],
+  "nizam_sss": [
+    [
+      "Pourquoi une place est-elle restée vide ?",
+      "Personne ne respectait les règles ce jour-là. Appuyez sur la place vide pour voir la raison de chacun. Vous pouvez quand même choisir quelqu’un ou assouplir la règle."
+    ],
+    [
+      "Une nouvelle personne reçoit-elle trop de gardes ?",
+      "Non. Sa part est calculée à partir de sa date d’arrivée."
+    ],
+    [
+      "Quelqu’un devient indisponible en cours de mois. Que faire ?",
+      "Enregistrez l’indisponibilité, puis appuyez sur la garde affichée en rouge et choisissez la première personne de la liste. Si le planning est publié, indiquez la raison."
+    ],
+    [
+      "Le programme se connecte-t-il à Internet ?",
+      "Non. Les données restent sur l’ordinateur où il est installé."
+    ],
+    [
+      "Peut-on l’utiliser dans une autre langue ou un autre pays ?",
+      "Oui, en quinze langues. Le pays se choisit dans “Organisation des gardes › Week-end et jours fériés”. Les règles sur les données personnelles changent selon le pays : consultez votre service juridique."
+    ],
+    [
+      "J’ai oublié mon mot de passe.",
+      "Une personne qui gère les utilisateurs peut vous en donner un nouveau. Sinon, appuyez sur “Mot de passe oublié” sur l’ordinateur où le programme est installé."
+    ],
+    [
+      "Nous avons perdu le code de récupération.",
+      "Prenez un nouveau code dans “Réglages › Sauvegarde et données” et faites aussitôt une sauvegarde."
+    ],
+    [
+      "Perd-on des données lors d’une coupure de courant ?",
+      "Ce qui est enregistré est écrit aussitôt sur le disque. Seul un formulaire non enregistré est perdu."
+    ],
+    [
+      "Y a-t-il une reconnaissance faciale ou d’empreintes ?",
+      "Non. Le programme ne recueille aucune donnée biométrique."
+    ]
   ]
 }
