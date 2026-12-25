@@ -113,7 +113,7 @@ def footer_ust(s, sayfa):
             '      <a class="brand" href="index.html" aria-label="Netice ana sayfa"><img class="logo" src="img/logo_beyaz.png" alt="Netice"></a>\n'
             f'      <p>{TAGLINE}</p>\n      {sosyal.group(0)}\n    </div>\n'
             f'    <nav class="f-gruplar" aria-label="Sayfalar">{gr}</nav>\n'
-            f'    {ilet.group(0)}\n  </div>\n  {magazalar.indir_bandi()}\n  ')
+            f'    {ilet.group(0)}\n  </div>\n  {magazalar.indir_bandi()}\n  {magazalar.kurum_bandi()}\n  ')
 # Çerez kutusu (Analytics + Meta, site.js) ve telefonda sabit "Ücretsiz indir" çubuğu: her sayfada aynı.
 CEREZ = ('<div class="cerez" id="cerez" role="dialog" aria-label="Çerez izni" hidden>\n'
          '  <p>Sitemizin nasıl kullanıldığını ve reklamlarımızın işe yarayıp yaramadığını ölçmek için Google Analytics ve Meta (Facebook, Instagram) çerezlerini kullanmak istiyoruz. '
