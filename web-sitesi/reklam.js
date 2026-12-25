@@ -571,10 +571,11 @@
       }
     });
     if (herhangi) html.classList.add('nr-reklam-var');
-    // Alt bilgiye "Reklam verin" bağlantısı (Ayarlar'dan kapatılabilir).
+    // Alt bilgide "Reklam verin" bağlantısı yoksa ekle (Ayarlar'dan kapatılabilir). Menü üreticisi
+    // (tool/site/menu.py) bağlantıyı Destek grubuna zaten koyar; ikincisi dipte tek başına kalırdı.
     if (ayar.altBilgiBaglanti !== false) {
       var nav = document.querySelector('footer nav');
-      if (nav && !nav.querySelector('[data-reklam-ver]')) {
+      if (nav && !nav.querySelector('[data-reklam-ver], a[href*="reklam-ver"]')) {
         var a = el('a', '', t('davetDugme'));
         a.href = 'reklam-ver.html';
         a.setAttribute('data-reklam-ver', '');

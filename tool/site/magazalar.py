@@ -44,6 +44,15 @@ MAGAZA = {
     },
 }
 
+# Kurum programları (altbilgide ikinci bant). 'windows' boşken "Microsoft Store'da yakında" yazar ve kart
+# programın sayfasına gider. Program mağazada herkese açılınca adresini yazıp menu.py'yi çalıştırın: resmî rozet çıkar.
+KURUM_MAGAZA = [
+    {'ad': 'Netice Kitabe', 'sayfa': 'kitabe.html', 'simge': 'img/kurum/kitabe_simge.png', 'is': 'Kütüphane ve kitap takibi', 'windows': ''},
+    {'ad': 'Netice Künye', 'sayfa': 'kunye.html', 'simge': 'img/kurum/kunye_simge.png', 'is': 'Öğrenci bilgi sistemi', 'windows': ''},
+    {'ad': 'Netice Mihman', 'sayfa': 'mihman.html', 'simge': 'img/kurum/mihman_simge.png', 'is': 'Ziyaretçi ve kapı kaydı', 'windows': ''},
+    {'ad': 'Netice Nizam', 'sayfa': 'nizam.html', 'simge': 'img/kurum/nizam_simge.png', 'is': 'Nöbet yazımı ve çizelge', 'windows': ''},
+]
+
 # (anahtar, rozet görseli, mağaza adı) — sıra: App Store, Google Play, Microsoft Store, Mac App Store
 ROZET = [
     ('ios', 'img/app_store_tr.svg', "App Store'dan"),
@@ -94,4 +103,21 @@ def indir_bandi():
             + rozetler(uyg, 'f-rozet') + '</div>')
     return ('<div class="wrap f-indir-bant"><span class="f-baslik">Uygulamalarımızı indirin</span>'
             '<p class="f-indir-acik">Telefon, tablet ve bilgisayar için ücretsiz; her biri o cihazın resmî mağazasından iner.</p>'
+            '<div class="f-uyg-liste">' + ''.join(kartlar) + '</div></div>')
+
+
+def kurum_bandi():
+    """Altbilgide dört kurum programı; mağaza adresi olanlarda resmî Microsoft Store rozeti."""
+    kartlar = []
+    for m in KURUM_MAGAZA:
+        magaza = (f'<div class="f-rozet"><a href="{m["windows"]}" target="_blank" rel="noopener">'
+                  f'<img src="img/microsoft_tr.svg" alt="{ek(m["ad"])} Microsoft Store\'dan indirin" height="40"></a></div>'
+                  if m['windows'] else '<div class="f-yakinda">Microsoft Store’da yakında</div>')
+        kartlar.append(
+            f'<div class="f-uyg f-kurum"><a class="f-uyg-ad" href="{m["sayfa"]}">'
+            f'<img src="{m["simge"]}" alt="" width="40" height="40" aria-hidden="true">'
+            f'<div class="f-k-yazi"><div class="f-k-ad" translate="no">{m["ad"]}</div><div class="f-k-is">{m["is"]}</div></div></a>'
+            + magaza + '</div>')
+    return ('<div class="wrap f-indir-bant f-kurum-bant"><span class="f-baslik">Kurum programlarımız</span>'
+            '<p class="f-indir-acik">Kurumlar ve işletmeler için dört Windows programı. Kartına dokunup programı inceleyebilirsiniz.</p>'
             '<div class="f-uyg-liste">' + ''.join(kartlar) + '</div></div>')
