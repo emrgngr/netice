@@ -590,3 +590,5 @@
   // Dil seçilince yükseklik değişir; bağlantıyla gelinen bölüme yeniden kaydır.
   if (location.hash) { var h = document.getElementById(location.hash.slice(1)); if (h) setTimeout(function () { h.scrollIntoView(); }, 60); }
 })();
+/* Kurum programları şeridi: açık olan program telefonda da görünsün. */
+(function () { var a = document.querySelector('.ku-gecis a[aria-current]'), w = a && a.parentNode; if (w) w.scrollLeft = a.offsetLeft - (w.clientWidth - a.offsetWidth) / 2; })();
