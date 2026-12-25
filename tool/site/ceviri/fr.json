@@ -27,6 +27,10 @@
   "c": "Il ne se connecte pas à Internet et les dossiers des élèves sont chiffrés sur l'ordinateur. Si vous voulez que les élèves voient leurs notes sur le site de l'établissement, vous y déposez vous-même le paquet chiffré préparé à cet effet.",
   "tr": "İnternete bağlanmaz, öğrenci kayıtları bilgisayarda şifreli saklanır. Öğrenciler notlarını kurumun sitesinden görsün isterseniz, bunun için hazırlanan şifreli paketi siteye siz yüklersiniz."
  },
+ "0263e7954938d5cd": {
+  "c": "Éducation",
+  "tr": "Eğitim"
+ },
  "0277b7142df10aea": {
   "c": "La section Netice Kolluk pour les concours de police, de gendarmerie et militaires est incluse.",
   "tr": "Polis, jandarma ve askerî sınavlar için Netice Kolluk bölümü de içinde."
@@ -283,6 +287,10 @@
   "c": "Marquez dans votre banque les questions qui fonctionnent bien (r ≥ 0,30) ; réutilisez-les.",
   "tr": "İyi çalışan soruları (r ≥ 0,30) soru bankanızda işaretleyin; yeniden kullanın."
  },
+ "0f82761c710aa8bd": {
+  "c": "<span><b>Traçable.</b> On enregistre qui a consulté le dossier et quand.</span>",
+  "tr": "<span><b>Hesabı verilebilir.</b> Dosyaya kimin, ne zaman baktığı kaydedilir.</span>"
+ },
  "0f8cf7059a6a827d": {
   "c": "<img alt=\"Netice Sınav logosu\" class=\"ikon lg\" height=\"64\" src=\"img/sinav/simge.png\" width=\"64\"><span class=\"eyebrow hub-mavi\">Netice Sınav · pour les élèves et les candidats</span>",
   "tr": "<img alt=\"Netice Sınav logosu\" class=\"ikon lg\" height=\"64\" src=\"img/sinav/simge.png\" width=\"64\"/><span class=\"eyebrow hub-mavi\">Netice Sınav · öğrenci ve adaylar için</span>"
@@ -327,6 +335,10 @@
   "c": "Comment préparer les livrets A et B ? Empêcher la triche avec les versions de livret · Netice",
   "tr": "A ve B kitapçık nasıl hazırlanır? Kitapçık türleriyle kopyayı önleme · Netice"
  },
+ "12b928548b286a9e": {
+  "c": "Il n'est pas fait pour la caisse, les commandes ni la vente de livres ; il fonctionne à côté de votre logiciel de caisse.",
+  "tr": "Kasa, sipariş ve kitap satışı için değildir; kullandığınız kasa programının yanında çalışır."
+ },
  "12d07d12345f0d2e": {
   "c": "Non. Les stores ne partagent pas les abonnements entre applications ; le Pro de chaque application s'achète dans celle-ci. Pour les prix, consultez la page <a href=\"fiyatlar.html\">Tarifs</a>.",
   "tr": "Hayır. Mağazalar aboneliği uygulamalar arasında paylaştırmaz; her uygulamanın Pro'su kendi içinden alınır. Fiyatlar için <a href=\"fiyatlar.html\">Fiyatlar</a> sayfasına bakın."
@@ -367,6 +379,10 @@
   "c": "Pro est actif simultanément sur un téléphone ou une tablette et un ordinateur. Chez Apple, le même abonnement vaut sur iPhone, iPad et Mac.",
   "tr": "Pro aynı anda bir telefon ya da tablette ve bir bilgisayarda açık olur. Apple'da aynı abonelik iPhone, iPad ve Mac'te geçerlidir."
  },
+ "15e30c756815c8c3": {
+  "c": "Bibliothèques municipales, de quartier et de village",
+  "tr": "Belediye, mahalle ve köy kitaplıkları"
+ },
  "15fde07be8eadc5e": {
   "c": "Télécharger Netice Sınav sur le Mac App Store",
   "tr": "Netice Sınav'ı Mac App Store'dan indirin"
@@ -403,6 +419,10 @@
   "c": "Une journée de révision avec Netice Sınav",
   "tr": "Netice Sınav ile bir çalışma günü"
  },
+ "1713cf861a4acfa7": {
+  "c": "Centres de formation de la sécurité, des pompiers et des métiers",
+  "tr": "Güvenlik, itfaiye ve meslek eğitim merkezleri"
+ },
  "173a5e4dc62c3262": {
   "c": "0,40 et plus",
   "tr": "0,40 ve üstü"
@@ -410,6 +430,10 @@
  "176e646c230b606b": {
   "c": "<span class=\"f-baslik\">Applications</span><a href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Logiciels de bureau</a><a aria-current=\"page\" href=\"indir.html\">Centre de téléchargement</a><a href=\"fiyatlar.html\">Tarifs</a>",
   "tr": "<span class=\"f-baslik\">Uygulamalar</span><a href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Masaüstü programlar</a><a aria-current=\"page\" href=\"indir.html\">İndirme merkezi</a><a href=\"fiyatlar.html\">Fiyatlar</a>"
+ },
+ "17a3cfbf7b4a2011": {
+  "c": "<span><b>Comme une armoire fermée à clé.</b> Les données sont chiffrées sur votre ordinateur.</span>",
+  "tr": "<span><b>Kilitli dolap gibi.</b> Kayıtlar bilgisayarınızda şifreli saklanır.</span>"
  },
  "17d8499153164392": {
   "c": "Chacune des trois applications a un logiciel Windows et Mac. Tout ce qui est sur le téléphone s'ouvre aussi sur l'ordinateur ; avec un grand écran, des raccourcis clavier et une imprimante, vous travaillez plus vite.",
@@ -458,6 +482,10 @@
  "19ff9ee48683af38": {
   "c": "L'abonnement Pro vaut-il pour toutes les applications ?",
   "tr": "Pro aboneliği uygulamalar arasında geçerli mi?"
+ },
+ "1a183ffea68cf244": {
+  "c": "Vous venez corriger des examens ? <a href=\"netice.html\">Netice, lecture de feuilles optiques</a>",
+  "tr": "Sınav okutmak için mi geldiniz? <a href=\"netice.html\">Netice optik form okuma</a>"
  },
  "1a2c7043228c9b99": {
   "c": "<img alt=\"Netice logosu\" class=\"ikon lg\" height=\"64\" src=\"img/simge.png\" width=\"64\"><span class=\"eyebrow\">Netice sur ordinateur</span>",
@@ -539,6 +567,10 @@
   "c": "<a class=\"btn primary\" href=\"#programlar\">Choisissez le logiciel</a><a class=\"btn ghost\" href=\"#kurulum\">Comment l'installer ?</a>",
   "tr": "<a class=\"btn primary\" href=\"#programlar\">Programı seçin</a><a class=\"btn ghost\" href=\"#kurulum\">Nasıl kurulur?</a>"
  },
+ "1de297215d399b0d": {
+  "c": "<span>Bibliothèque de mosquée ou de centre culturel</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span></span>",
+  "tr": "<span>Cami ve kültür merkezi kitaplığı</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span></span>"
+ },
  "1dec9db631e373b7": {
   "c": "Cours détaillés, fiches essentielles, plus de 265 000 questions et examens blancs chronométrés pour 185 examens en Turquie et dans le monde, dont KPSS, YKS, LGS, ALES, YDS, IELTS et TOEFL.",
   "tr": "KPSS, YKS, LGS, ALES, YDS, IELTS ve TOEFL dahil Türkiye'nin ve dünyanın 185 sınavı için ayrıntılı konu anlatımı, hap bilgi kartları, 265.000'i aşkın soru ve süreli denemeler."
@@ -563,9 +595,21 @@
   "c": "Netice Kolluk est une application distincte ; comme les stores ne partagent pas les abonnements entre applications, son Pro est aussi distinct. Netice Sınav Pro couvre la section Kolluk de Netice Sınav.",
   "tr": "Netice Kolluk ayrı bir uygulamadır; mağazalar aboneliği uygulamalar arasında paylaştırmadığı için Pro'su da ayrıdır. Netice Sınav Pro, Netice Sınav'daki Kolluk bölümünü kapsar."
  },
+ "1ea5ef08b5d3ab64": {
+  "c": "<span>Café-librairie ou café à livres</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span></span>",
+  "tr": "<span>Kitap kafe ve kafeli kitabevi</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span></span>"
+ },
  "1ea9f4d7af904d01": {
   "c": "Vous fixez la durée et le nombre de prêts ; le retour ne tombe jamais sur les jours fériés et de fermeture que vous avez saisis.",
   "tr": "Ödünç süresini ve sınırını siz belirlersiniz; iade günü, girdiğiniz tatil ve kapalı günlere denk gelmez."
+ },
+ "1ebbae96052f1a81": {
+  "c": "<span aria-hidden=\"true\" class=\"ku-s-img\"><img alt=\"\" height=\"44\" src=\"img/kurum/kitabe_simge.png\" width=\"44\"><img alt=\"\" height=\"44\" src=\"img/kurum/kunye_simge.png\" width=\"44\"></span><span class=\"ku-s-yazi\"><b>Je dirige un établissement ou une entreprise</b><span>Netice Kitabe pour la bibliothèque et Netice Künye pour les dossiers des élèves</span></span><span class=\"hub-git\">Pour les établissements</span>",
+  "tr": "<span aria-hidden=\"true\" class=\"ku-s-img\"><img alt=\"\" height=\"44\" src=\"img/kurum/kitabe_simge.png\" width=\"44\"/><img alt=\"\" height=\"44\" src=\"img/kurum/kunye_simge.png\" width=\"44\"/></span><span class=\"ku-s-yazi\"><b>Kurum ya da işletme yöneticisiyim</b><span>Kütüphane programı Netice Kitabe ve öğrenci bilgi sistemi Netice Künye</span></span><span class=\"hub-git\">Kurumlar için</span>"
+ },
+ "1ef984e29f61378c": {
+  "c": "Le café, c'est vous ; la fiche du livre, c'est Kitabe.",
+  "tr": "Kahve sizden, kitap kaydı Kitabe'den."
  },
  "1ef9b9471a89fdfd": {
   "c": "Utilisation en réseau",
@@ -614,6 +658,10 @@
  "21563af2f37e571c": {
   "c": "Analyse d'examen dans le programme Netice pour ordinateur : taux de réussite par question et analyse par thème",
   "tr": "Netice bilgisayar programında sınav analizi: soru bazında doğru oranları ve konu analizi"
+ },
+ "2166335622112578": {
+  "c": "Bibliothèques de musées, d'archives, de chambres et de barreaux",
+  "tr": "Müze, arşiv, oda ve baro kütüphaneleri"
  },
  "2174602dd08ed3cc": {
   "c": "Dans les examens à choix multiples, les mauvaises réponses annulent les bonnes dans une certaine proportion. Découvrez combien de mauvaises réponses annulent une bonne selon l'examen, et calculez votre net instantanément avec l'outil ci-dessous.",
@@ -671,6 +719,10 @@
   "c": "Netice Kolluk : Mon concours",
   "tr": "Netice Kolluk: Sınavım"
  },
+ "250d2f28fd73873d": {
+  "c": "Tout le parcours de l'élève, du participant ou du stagiaire tient dans un dossier. Quand un document est demandé, on l'imprime au lieu de le chercher.",
+  "tr": "Öğrencinin, kursiyerin ya da stajyerin bütün geçmişi bir dosyada toplanır. Belgesi istendiğinde aranmaz, yazdırılır."
+ },
  "25274a7aee43c591": {
   "c": "Découvrir",
   "tr": "İncele"
@@ -727,6 +779,10 @@
   "c": "Le nom de l'établissement, celui du service, le logo et la couleur sont les vôtres. Cartes de membre, avis et rapports s'impriment aussi à l'en-tête de votre établissement.",
   "tr": "Kurum adı, birim adı, logo ve renk size ait. Üye kartı, uyarı yazısı ve raporlar da kurumunuzun başlığıyla basılır."
  },
+ "2741c544f0b4a784": {
+  "c": "Le livre circule, sa fiche reste.",
+  "tr": "Kitap elden ele, kaydı yerinde."
+ },
  "27836929465d29f2": {
   "c": "Les données sont chiffrées sur l'ordinateur installé. Le logiciel ne les envoie pas sur Internet ; la page « Où sont les données » montre ce qui se trouve où.",
   "tr": "Kayıtlar kurulu bilgisayarda şifreli saklanır. Program onları internete göndermez; \"Verilerin yeri\" sayfası neyin nerede durduğunu gösterir."
@@ -758,6 +814,10 @@
  "28ba33c8b608d755": {
   "c": "Logiciels Windows et Mac des trois applications",
   "tr": "Üç uygulamanın Windows ve Mac programları"
+ },
+ "28fe0d4f97231d9d": {
+  "c": "Pour les cafés-librairies",
+  "tr": "Kitap kafeler için"
  },
  "29040b4bd0a0eecb": {
   "c": "Inutile de trier les feuilles : le code machine les place dans le bon examen et sous le bon élève. Lors d'un examen commun, les feuilles de classes mélangées rejoignent leur propre classe.",
@@ -799,6 +859,10 @@
   "c": "<b translate=\"no\">79 USD</b><span>par an, dans les autres pays</span>",
   "tr": "<b translate=\"no\">79 USD</b><span>yıllık, diğer ülkelerde</span>"
  },
+ "2b91234e4703cf92": {
+  "c": "Logiciel Windows pour les bibliothèques d'académies, d'associations, de fondations, d'entreprises et de cafés-librairies. Fiches de livres et de membres, prêts et retours, lecture de codes-barres au téléphone, alertes de retard, inventaire et statistiques. Fonctionne sans Internet.",
+  "tr": "Akademi, dernek, vakıf, şirket ve kitap kafe kütüphaneleri için Windows programı. Kitap ve üye kaydı, ödünç ve iade, telefonla barkod okutma, gecikme uyarısı, sayım ve istatistik. İnternetsiz çalışır."
+ },
  "2badbcb0d970deb2": {
   "c": "Quel est le prix à l'étranger ?",
   "tr": "Yurt dışında fiyat nedir?"
@@ -822,6 +886,10 @@
  "2ce078c7234ef6fc": {
   "c": "Législation des forces de l'ordre avec base légale, 266 textes officiels, outils de terrain, procès-verbaux et concours. Gratuit, sans compte.",
   "tr": "Kolluk mevzuatı madde dayanağıyla, 266 resmî metin, saha araçları, tutanaklar ve kolluk sınavları. Ücretsiz iner, hesap istemez."
+ },
+ "2d08674ec0c97f46": {
+  "c": "Services de formation et de stages, publics et privés",
+  "tr": "Kamu ve şirketlerin eğitim, staj birimleri"
  },
  "2d2cc160908f0574": {
   "c": "Windows affiche-t-il un avertissement à l'installation ?",
@@ -934,6 +1002,10 @@
  "32eb9af3d84bb53b": {
   "c": "Télécharger Netice Sınav sur Google Play",
   "tr": "Netice Sınav'ı Google Play'den indirin"
+ },
+ "334627e11edecdf0": {
+  "c": "Présence, notes et documents des stagiaires et des agents en formation se suivent au même endroit.",
+  "tr": "Stajyerin ve aday memurun devamı, notu ve belgeleri tek yerden izlenir."
  },
  "3395f4b4c774eae7": {
   "c": "Télécharge Netice Sınav gratuitement",
@@ -1087,6 +1159,10 @@
   "c": "<b>Les programmes arrivent bientôt dans le Microsoft Store.</b> La vente commencera à ce moment-là.",
   "tr": "<b>Programlar yakında Microsoft Store’da.</b> Satış o zaman başlar."
  },
+ "3bfcf7124a2548d7": {
+  "c": "Netice Kitabe au nom d'un café-librairie d'exemple, avec son logo en forme de tasse et sa couleur brune",
+  "tr": "Netice Kitabe, örnek bir kitap kafenin adı, fincan logosu ve kahverengi rengiyle"
+ },
  "3c2f563afeb067c6": {
   "c": "Ouvrir l'exemple (PDF)",
   "tr": "Örneği aç (PDF)"
@@ -1110,6 +1186,10 @@
  "3dc590c3a74167b0": {
   "c": "N'achetez pas de lecteur optique : <span class=\"mint\">votre téléphone suffit.</span>",
   "tr": "Optik okuyucu cihaz almayın: <span class=\"mint\">telefonunuz yeter.</span>"
+ },
+ "3dcf33881e1386dc": {
+  "c": "Les livres de vos étagères fidélisent vos clients, à condition de revenir. À Istanbul comme à Séoul, vous gérez la bibliothèque de votre café avec le même ordre.",
+  "tr": "Rafınızdaki kitaplar müdavim kazandırır, yeter ki geri gelsin. İstanbul'da da olsanız Seul'de de, kafenizin kitaplığını aynı düzenle yönetirsiniz."
  },
  "3de7762f49759658": {
   "c": "Mémoire",
@@ -1167,6 +1247,10 @@
   "c": "Tout le monde voit-il tout ?",
   "tr": "Herkes her şeyi mi görür?"
  },
+ "4086ce0165c3b50e": {
+  "c": "<span>École à l'étranger et sa bibliothèque</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span></span>",
+  "tr": "<span>Yurt dışındaki okul ve kütüphanesi</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span></span>"
+ },
  "40a834b72f23f5f1": {
   "c": "Ouvrez l'application Netice Sınav (si elle n'est pas installée, téléchargez-la gratuitement ci-dessous).",
   "tr": "Netice Sınav uygulamasını aç (yüklü değilse aşağıdan ücretsiz indir)."
@@ -1214,6 +1298,10 @@
  "43eb0ed13e6b93fa": {
   "c": "<a class=\"chip\" href=\"#okuma\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/scan.png\" width=\"44\">Lecture</a> <a class=\"chip\" href=\"#banka\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/library.png\" width=\"44\">Banque de questions</a> <a class=\"chip\" href=\"#analiz\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/report.png\" width=\"44\">Analyse</a> <a class=\"chip\" href=\"#yarisma\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/race.png\" width=\"44\">Quiz</a> <a class=\"chip\" href=\"#sunum\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/slides.png\" width=\"44\">Présentation de cours</a> <a class=\"chip\" href=\"#veli\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/parents.png\" width=\"44\">Parents</a> <a class=\"chip\" href=\"#fiyatlar\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/pro.png\" width=\"44\">Tarifs</a>",
   "tr": "<a class=\"chip\" href=\"#okuma\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/scan.png\" width=\"44\"/>Okuma</a> <a class=\"chip\" href=\"#banka\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/library.png\" width=\"44\"/>Soru bankası</a> <a class=\"chip\" href=\"#analiz\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/report.png\" width=\"44\"/>Analiz</a> <a class=\"chip\" href=\"#yarisma\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/race.png\" width=\"44\"/>Yarışma</a> <a class=\"chip\" href=\"#sunum\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/slides.png\" width=\"44\"/>Ders sunumu</a> <a class=\"chip\" href=\"#veli\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/parents.png\" width=\"44\"/>Veliler</a> <a class=\"chip\" href=\"#fiyatlar\" style=\"text-decoration:none\"><img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/pro.png\" width=\"44\"/>Fiyatlar</a>"
+ },
+ "448468a80e571511": {
+  "c": "<span>Service de formation continue et de stages</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span></span>",
+  "tr": "<span>Hizmet içi eğitim ve staj birimi</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span></span>"
  },
  "44bab3f2e0095d3a": {
   "c": "Les carrés noirs sur les bords repèrent les quatre coins de la grille ; n'écrivez pas dessus et n'y agrafez rien.",
@@ -1295,6 +1383,10 @@
   "c": "Généralement avec un logiciel séparé",
   "tr": "Genellikle ayrı programla"
  },
+ "4812cbb288afff15": {
+  "c": "Associations, fondations et collectifs",
+  "tr": "Dernek, vakıf ve topluluk"
+ },
  "48bcafc4a30df640": {
   "c": "Quel doit être l'indice de difficulté ?",
   "tr": "Madde güçlük indeksi kaç olmalı?"
@@ -1351,6 +1443,10 @@
   "c": "Nulle part. Les listes d'élèves et les résultats sont stockés uniquement sur votre appareil ; Netice ne demande pas de compte et n'envoie pas les données des élèves à son propre serveur.",
   "tr": "Hiçbir yere. Öğrenci listeleri ve sonuçlar yalnız sizin cihazınızda saklanır; Netice hesap istemez ve öğrenci bilgilerini kendi sunucusuna göndermez."
  },
+ "4b3d096739f354a8": {
+  "c": "<span><b>Un seul dossier.</b> 39 rubriques, de l'identité à la présence, des notes au matériel remis ; vous masquez celles qui ne servent pas.</span>",
+  "tr": "<span><b>Tek dosya.</b> Kimlikten yoklamaya, nottan zimmete 39 bölüm; kullanmadıklarınızı gizlersiniz.</span>"
+ },
  "4bbf17523bd71a7f": {
   "c": "Non. Vous imprimez la grille Netice sur du papier A4 ordinaire avec n'importe quelle imprimante ; l'appareil photo du téléphone devient le lecteur. Sur ordinateur, vous lisez en lot les PDF issus d'un scanner.",
   "tr": "Hayır. Netice'nin optik formunu herhangi bir yazıcıdan normal A4 kâğıda basarsınız; telefonun kamerası okuyucu olur. Bilgisayarda tarayıcıdan gelen PDF'leri toplu okursunuz."
@@ -1370,6 +1466,14 @@
  "4c6fe421baf62b14": {
   "c": "<span class=\"f-baslik\">Apprendre</span><a href=\"rehber.html\">Guide de l'enseignant</a><a href=\"optik-form.html\">Grille de réponses gratuite</a><a href=\"kilavuzlar.html\">Guides d'utilisation</a><a href=\"akademi.html\">Netice Académie</a><a href=\"ekranlar.html\">Écrans</a><a aria-current=\"page\" href=\"ornek-raporlar.html\">Exemples de documents</a><a href=\"ozellikler.html\">Fonctionnalités de Netice</a><a href=\"neden-netice.html\">Pourquoi Netice ?</a>",
   "tr": "<span class=\"f-baslik\">Öğren</span><a href=\"rehber.html\">Öğretmen rehberi</a><a href=\"optik-form.html\">Ücretsiz optik form</a><a href=\"kilavuzlar.html\">Kullanım kılavuzları</a><a href=\"akademi.html\">Netice Akademi</a><a href=\"ekranlar.html\">Ekranlar</a><a aria-current=\"page\" href=\"ornek-raporlar.html\">Örnek belgeler</a><a href=\"ozellikler.html\">Netice özellikleri</a><a href=\"neden-netice.html\">Neden Netice?</a>"
+ },
+ "4c7f3da3c1b587eb": {
+  "c": "L'employé prend un livre et l'on sait qui l'a. Dans le logiciel, vous pouvez appeler les membres « Personnel ».",
+  "tr": "Çalışan kitabı alır, kimde olduğu yazılı kalır. Programda üyelere “Personel” dersiniz."
+ },
+ "4ca24a19637bf57d": {
+  "c": "<span>Service culturel et éducatif municipal</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>",
+  "tr": "<span>Belediyenin kültür ve eğitim birimi</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>"
  },
  "4d414605af4ddc52": {
   "c": "Dans cet article",
@@ -1419,6 +1523,10 @@
   "c": "L'impression noir et blanc suffit ; des cases pâles dues à une imprimante à court de toner compliquent la lecture.",
   "tr": "Siyah-beyaz baskı yeterlidir; toneri azalmış yazıcıda soluk çıkan daireler okunmayı zorlaştırır."
  },
+ "4ed53e6af2aa931f": {
+  "c": "Scannez le livre, choisissez le membre, c'est fini. Le logiciel sait qui a le livre, quand il revient et sur quel rayon il va.",
+  "tr": "Kitabı okutun, üyeyi seçin, bitti. Kitabın kimde olduğunu, ne zaman döneceğini ve hangi rafa gireceğini program bilir."
+ },
  "4ed6283c207e11b7": {
   "c": "Non. Les questions sont rédigées de façon originale selon les thèmes et le style de chaque examen. Pour les sujets officiels publiés, des liens dans l'application mènent directement aux pages de l'ÖSYM et du MEB (centre d'examens et ministère de l'Éducation turcs).",
   "tr": "Hayır. Sorular sınavların konu ve soru tarzına uygun olarak özgün hazırlanır. Resmî çıkmış sorular için uygulamadaki bağlantılar sizi doğrudan ÖSYM ve MEB'in sayfalarına götürür."
@@ -1447,6 +1555,14 @@
   "c": "<a class=\"fy-s fy-netice\" href=\"#netice\"><img alt=\"\" height=\"36\" src=\"img/simge.png\" width=\"36\"><span><b>Netice</b><small>Enseignants et établissements</small></span></a> <a class=\"fy-s fy-sinav\" href=\"#sinav\"><img alt=\"\" height=\"36\" src=\"img/sinav/simge.png\" width=\"36\"><span><b>Netice Sınav</b><small>Élèves et candidats</small></span></a> <a class=\"fy-s fy-kolluk\" href=\"#kolluk\"><img alt=\"\" height=\"36\" src=\"img/sinav/kolluk_simge.png\" width=\"36\"><span><b>Netice Kolluk</b><small>Forces de l'ordre et militaires</small></span></a> <a class=\"fy-s fy-kurum\" href=\"#masaustu\"><img alt=\"\" height=\"36\" src=\"img/canva/devices.webp\" width=\"36\"><span><b>Logiciels de bureau</b><small>Windows et Mac</small></span></a>",
   "tr": "<a class=\"fy-s fy-netice\" href=\"#netice\"><img alt=\"\" height=\"36\" src=\"img/simge.png\" width=\"36\"/><span><b>Netice</b><small>Öğretmen ve kurumlar</small></span></a> <a class=\"fy-s fy-sinav\" href=\"#sinav\"><img alt=\"\" height=\"36\" src=\"img/sinav/simge.png\" width=\"36\"/><span><b>Netice Sınav</b><small>Öğrenci ve adaylar</small></span></a> <a class=\"fy-s fy-kolluk\" href=\"#kolluk\"><img alt=\"\" height=\"36\" src=\"img/sinav/kolluk_simge.png\" width=\"36\"/><span><b>Netice Kolluk</b><small>Kolluk ve askerî personel</small></span></a> <a class=\"fy-s fy-kurum\" href=\"#masaustu\"><img alt=\"\" height=\"36\" src=\"img/canva/devices.webp\" width=\"36\"/><span><b>Masaüstü programlar</b><small>Windows ve Mac</small></span></a>"
  },
+ "50a5d7621b59e5d7": {
+  "c": "<a class=\"hub-kart ku-kart\" href=\"#kitabe\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"><span class=\"hub-kim\">Bibliothèque</span><b class=\"hub-ad\">Netice Kitabe</b><q class=\"ku-slogan\">Le livre circule, sa fiche reste.</q><span class=\"hub-acik\">Livres, membres, prêts, retours et inventaire</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 jours d’essai</span><span class=\"hub-git\">Découvrir</span></span></a> <a class=\"hub-kart ku-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"><span class=\"hub-kim\">Scolarité</span><b class=\"hub-ad\">Netice Künye</b><q class=\"ku-slogan\">De l'inscription au diplôme, un seul dossier.</q><span class=\"hub-acik\">Dossier de l'élève, présence, notes et documents</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 jours d’essai</span><span class=\"hub-git\">Découvrir</span></span></a> <a class=\"hub-kart ku-kart\" data-yalniz=\"tr\" href=\"#mihman\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/mihman_simge.png\" width=\"64\"><span class=\"hub-kim\">Kapı ve ziyaretçi</span><b class=\"hub-ad\">Netice Mihman</b><q class=\"ku-slogan\">Kapıda nezaket, kayıtta düzen.</q><span class=\"hub-acik\">Giriş, çıkış, randevu, kart ve nöbet</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Hazırlanıyor</span><span class=\"hub-git\">Découvrir</span></span></a>",
+  "tr": "<a class=\"hub-kart ku-kart\" href=\"#kitabe\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"/><span class=\"hub-kim\">Kütüphane</span><b class=\"hub-ad\">Netice Kitabe</b><q class=\"ku-slogan\">Kitap elden ele, kaydı yerinde.</q><span class=\"hub-acik\">Kitap, üye, ödünç, iade ve sayım</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 gün deneme</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart ku-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"/><span class=\"hub-kim\">Öğrenci işleri</span><b class=\"hub-ad\">Netice Künye</b><q class=\"ku-slogan\">Kayıttan mezuniyete, tek künye.</q><span class=\"hub-acik\">Öğrenci dosyası, yoklama, not ve belge</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 gün deneme</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart ku-kart\" data-yalniz=\"tr\" href=\"#mihman\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/mihman_simge.png\" width=\"64\"/><span class=\"hub-kim\">Kapı ve ziyaretçi</span><b class=\"hub-ad\">Netice Mihman</b><q class=\"ku-slogan\">Kapıda nezaket, kayıtta düzen.</q><span class=\"hub-acik\">Giriş, çıkış, randevu, kart ve nöbet</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Hazırlanıyor</span><span class=\"hub-git\">İncele</span></span></a>"
+ },
+ "50c1198b4ea69a0f": {
+  "c": "Scannez le livre, choisissez le membre ; la date de retour, le retard et l'état du rayon se mettent à jour seuls. Académie, fondation, mairie, entreprise ou café-librairie : chaque bibliothèque l'utilise sous son nom et son logo.",
+  "tr": "Kitabı okutun, üyeyi seçin; iade tarihi, gecikme ve raf durumu kendiliğinden işlesin. Akademi, vakıf, belediye, şirket ya da kitap kafe; her kütüphane kendi adı ve logosuyla kullanır."
+ },
  "50fbe2cc2286b0a5": {
   "c": "Non. Cours, explications, questions et examens blancs sont gratuits. L'abonnement Pro facultatif supprime la publicité et augmente les crédits d'IA : 59 TL par mois, 349 TL par an, Pro + IA 599 TL par an. La section Netice Kolluk et tous les concours des forces de l'ordre sont inclus dans Pro.",
   "tr": "Hayır. Konular, anlatımlar, sorular ve denemeler ücretsiz. İsteğe bağlı Pro aboneliği reklamları kaldırır ve yapay zekâ hakkını artırır: aylık 59 TL, yıllık 349 TL, Pro + Yapay Zekâ yıllık 599 TL. Netice Kolluk bölümü ve bütün kolluk sınavları Pro'ya dahildir."
@@ -1474,6 +1590,10 @@
  "518c32345ae863e4": {
   "c": "Version de livret : un seul livret ou jusqu'à huit versions de A à H (les livrets A–H sont une fonction Pro ; ouverte les 14 premiers jours). <a href=\"rehber-kitapcik-turleri.html\">Comment préparer des versions de livret ?</a>",
   "tr": "Kitapçık türü: tek kitapçık ya da A'dan H'ye sekize kadar tür (A–H kitapçık Pro özelliğidir; ilk 14 gün açık). <a href=\"rehber-kitapcik-turleri.html\">Kitapçık türleri nasıl hazırlanır?</a>"
+ },
+ "51961b0e47086635": {
+  "c": "Vous savez qui a pris le livre et quel jour il revient.",
+  "tr": "Raftan alınan kitabın kimde olduğunu ve hangi gün döneceğini bilirsiniz."
  },
  "52600860d8db929f": {
   "c": "Lecture optique",
@@ -1527,6 +1647,10 @@
   "c": "Tout ce qu'il faut pour votre mission, au même endroit",
   "tr": "Görevin için ne gerekiyorsa tek yerde"
  },
+ "5617b0591fe12797": {
+  "c": "Marquez l'ouvrage rare « consultation sur place » et le logiciel ne le prêtera pas.",
+  "tr": "Nadir eseri “yalnız kütüphanede okunur” diye işaretlersiniz, program ödünç vermez."
+ },
  "562e4b94f83e6269": {
   "c": "Netice Sınav propose des cours détaillés, des fiches essentielles, plus de 265 000 questions et des examens blancs chronométrés pour 185 examens, dont le KPSS, le YKS, le LGS, l'ALES, le DGS, le YDS et l'ÖABT. Tes erreurs rejoignent automatiquement ta liste de révision ; la méthode de résolution pas à pas enseigne au lieu de faire apprendre par cœur.",
   "tr": "Netice Sınav; KPSS, YKS, LGS, ALES, DGS, YDS ve ÖABT dahil 185 sınav için ayrıntılı konu anlatımı, hap bilgi kartları, 265.000'i aşkın soru ve süreli denemeler sunar. Yanlışların kendiliğinden tekrar listene düşer; adım adım çözüm yolu ezberletmeden öğretir."
@@ -1550,6 +1674,10 @@
  "56ebfe3f614458af": {
   "c": "Achetez Pro dans le logiciel, dans Profil › Pro. Le paiement passe par votre compte Microsoft.",
   "tr": "Pro'yu programın içinden, Profil › Pro bölümünden alın. Ödeme Microsoft hesabınızdan alınır."
+ },
+ "5712d9f0a20f1bc7": {
+  "c": "<span>Bibliothèque d'hôtel, d'hôpital ou de maison de retraite</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span></span>",
+  "tr": "<span>Otel, hastane ve bakım evi kitaplığı</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span></span>"
  },
  "5741ca5a40cc94ba": {
   "c": "Grille de réponses, calcul du net, analyse d'items.",
@@ -1699,6 +1827,10 @@
   "c": "Non. Vous choisissez les rubriques visibles par chaque agent, et le logiciel note qui a consulté le dossier.",
   "tr": "Hayır. Görevlinin göreceği bölümleri siz seçersiniz; dosyaya kimin baktığı da kaydedilir."
  },
+ "5f1282d021818ce1": {
+  "c": "<span><b>L'adhésion porte le nom de votre café.</b> Imprimez la carte avec votre logo et appelez vos membres « Habitués » si vous le souhaitez.</span>",
+  "tr": "<span><b>Üyelik kafenizin adını taşır.</b> Kartı logonuzla basar, üyelerinize isterseniz “Müdavim” dersiniz.</span>"
+ },
  "5f15eb86b268949d": {
   "c": "Toutes les classes, tous les examens sur un seul écran",
   "tr": "Bütün sınıflar, bütün sınavlar tek ekranda"
@@ -1714,6 +1846,10 @@
  "5f91ac1ef114cd60": {
   "c": "Vous achetez Pro dans le logiciel via le Microsoft Store ou Apple.",
   "tr": "Pro'yu programın içinden Microsoft Store ya da Apple ile alırsınız."
+ },
+ "5fb65bff4593b354": {
+  "c": "<b>Essayez d'abord avec des données d'exemple.</b> Aucune donnée réelle d'élève n'est saisie avant l'accord écrit de votre établissement et l'information sur la protection des données exigée dans votre pays (KVKK en Turquie). Le logiciel ne remplace pas les saisies obligatoires dans les systèmes officiels.",
+  "tr": "<b>Önce örnek kayıtlarla deneyin.</b> Gerçek öğrenci bilgisi, kurumunuzun yazılı onayı ve ülkenizdeki veri koruma bilgilendirmesi (Türkiye’de KVKK) tamamlanmadan girilmez. Resmî sistemlere girilmesi zorunlu kayıtların yerine geçmez."
  },
  "5ffd296c20d81543": {
   "c": "<b>Partagez le rapport.</b> Points, net, classement, analyse par question et par thème sont prêts. Imprimez le rapport avec en-tête officiel, exportez-le vers Excel et envoyez les bulletins aux parents.",
@@ -1750,6 +1886,10 @@
  "61722142f5aff94b": {
   "c": "Ni e-mail, ni numéro de téléphone, ni mot de passe. Vous commencez dès l'ouverture de l'application.",
   "tr": "E-posta, telefon numarası ya da şifre istenmez. Uygulamayı açtığınız an kullanmaya başlarsınız."
+ },
+ "618ce015f498ea3e": {
+  "c": "Au nom, au logo et à la couleur d'un café-librairie d'exemple",
+  "tr": "Örnek bir kitap kafenin adı, logosu ve rengiyle"
  },
  "61c91e855ac2f791": {
   "c": "Netice lit les grilles de réponses avec un téléphone ; analyse d'items, KR-20 et analyse par thème en quelques secondes. Gratuit, sans inscription.",
@@ -1847,9 +1987,21 @@
   "c": "A4 ordinaire, n'importe quelle imprimante",
   "tr": "Her yazıcıdan normal A4"
  },
+ "6808cc5769f052c0": {
+  "c": "Trouvez votre établissement, le logiciel est à côté",
+  "tr": "Kurumunuzu bulun, programı yanında"
+ },
  "69154ead99755a1a": {
   "c": "Les prix concernent la Turquie ; l'application et le store affichent le prix de votre pays. Licences groupées pour écoles et institutions : <a href=\"fiyatlar.html#kurum\">offres institutions</a>.",
   "tr": "Fiyatlar Türkiye içindir; uygulama ve mağaza sizin ülkenizin fiyatını gösterir. Okullar ve kurumlar için toplu lisans: <a href=\"fiyatlar.html#kurum\">kurum paketleri</a>."
+ },
+ "6919bea888aeec4f": {
+  "c": "Bibliothèques de départements universitaires, de cours et d'académies",
+  "tr": "Üniversite birimi, kurs ve akademi kitaplıkları"
+ },
+ "694eeddcfc65cb21": {
+  "c": "Netice Künye · Gestion des dossiers des élèves",
+  "tr": "Netice Künye · Öğrenci bilgi sistemi"
  },
  "6971b010316a6980": {
   "c": "Netice Kitabe et Netice Künye",
@@ -1903,6 +2055,10 @@
   "c": "À l'impression, choisissez <b>« Taille réelle » ou « 100 % »</b> ; « Ajuster à la page » réduit la grille.",
   "tr": "Yazdırırken <b>\"Gerçek boyut\" ya da \"%100\"</b> seçin; \"Sayfaya sığdır\" formu küçültür."
  },
+ "6cc205e4a3f6267b": {
+  "c": "Pour qui, et pour quel gain ?",
+  "tr": "Kimler için, ne kazandırır?"
+ },
  "6d1ce6cae67714e2": {
   "c": "Pour les établissements · Examens, bibliothèque et dossiers des élèves | Netice",
   "tr": "Kurumlar için · Sınav, kütüphane ve öğrenci kayıtları | Netice"
@@ -1934,6 +2090,10 @@
  "6eabc1ee51493f92": {
   "c": "1. Avant la lecture : la bonne grille, la bonne impression",
   "tr": "1. Okumadan önce: doğru form, doğru baskı"
+ },
+ "6ed82c26d991ce67": {
+  "c": "Cours de langue, d'art, de sport et auto-écoles",
+  "tr": "Dil, sanat, spor ve sürücü kursları"
  },
  "6edeeadde39863c8": {
   "c": "<span>Sans inscription</span><span>Les trois se téléchargent gratuitement</span><span>Fonctionne hors ligne</span><span>15 langues</span><span>Android, iPhone, iPad, Windows, Mac</span>",
@@ -1975,6 +2135,14 @@
   "c": "Télécharger Netice Kolluk sur le Mac App Store",
   "tr": "Netice Kolluk'u Mac App Store'dan indirin"
  },
+ "709856c05d1284ca": {
+  "c": "<span>Bibliothèque de quartier ou de village</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span></span>",
+  "tr": "<span>Mahalle ve köy kitaplığı</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span></span>"
+ },
+ "70ec56c4196aecca": {
+  "c": "Secteur privé",
+  "tr": "Özel sektör"
+ },
  "71068046e88942bf": {
   "c": "Un ordinateur sous Windows 10 ou 11 suffit. Votre téléphone peut remplacer le lecteur de codes-barres.",
   "tr": "Windows 10 ya da 11 yüklü bir bilgisayar yeter. Barkod okuyucu yerine telefonunuzu kullanabilirsiniz."
@@ -1995,9 +2163,17 @@
   "c": "Gratuit sur téléphone, tablette et ordinateur. Aucun compte ; ta progression reste sur ton appareil.",
   "tr": "Telefon, tablet ve bilgisayar için ücretsiz. Hesap istemez; ilerlemen cihazında kalır."
  },
+ "71e5c739b78a9ee7": {
+  "c": "Examens, pratique, matériel remis et tailles réunis. Le relevé de notes porte l'en-tête de votre établissement.",
+  "tr": "Sınav, uygulama, zimmet ve kıyafet ölçüsü bir arada. Transkript kurumunuzun başlığıyla çıkar."
+ },
  "7229db98b9332509": {
   "c": "Difficulté (p), discrimination (r), analyse des distracteurs et KR-20 : quelle question garder, laquelle écarter ?",
   "tr": "Güçlük (p), ayırt edicilik (r), çeldirici analizi ve KR-20: hangi soru kalmalı, hangisi gitmeli?"
+ },
+ "7232830261dfa387": {
+  "c": "La mémoire de l'établissement ne doit pas dépendre d'une personne",
+  "tr": "Kurumun hafızası kişiye bağlı kalmasın"
  },
  "72a260baaee73d04": {
   "c": "<span class=\"f-baslik\">Établissements</span><a aria-current=\"page\" href=\"kurumlar.html\">Pour les établissements</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kurumlar.html#kunye\">Netice Künye</a><a href=\"kurum-yardim.html\">Guides et questions</a><a href=\"fiyatlar.html#kurum\">Offre institution Netice</a>",
@@ -2022,6 +2198,10 @@
  "743a9d03dfac7808": {
   "c": "Dois-je m'inscrire ?",
   "tr": "Üye olmam gerekiyor mu?"
+ },
+ "74527ea62fa37310": {
+  "c": "Bibliothèques de fondations, d'associations et de recherche",
+  "tr": "Vakıf, dernek ve araştırma kütüphaneleri"
  },
  "74ebde8b5eb1c84f": {
   "c": "Utilisez un lecteur USB ou transformez votre téléphone, sur le même Wi-Fi, en lecteur. Aucune application à installer sur le téléphone.",
@@ -2163,6 +2343,10 @@
   "c": "Pas de compte",
   "tr": "Hesap yok"
  },
+ "7a529520d7a2e993": {
+  "c": "<span>Musée, archives ou centre culturel</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>",
+  "tr": "<span>Müze, arşiv ve kültür merkezi</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>"
+ },
  "7a52c6e9e4f53eef": {
   "c": "Le même abonnement vaut-il sur téléphone et ordinateur ?",
   "tr": "Telefon ve bilgisayarda aynı abonelik geçerli mi?"
@@ -2202,6 +2386,10 @@
  "7b4925f4eb7aff6c": {
   "c": "Au premier lancement, vous saisissez le nom, le logo et la couleur de l'établissement. Les documents et les cartes les reprennent.",
   "tr": "İlk açılışta kurum adını, logoyu ve rengi girersiniz. Belgeler ve kartlar bu bilgilerle çıkar."
+ },
+ "7b80acdabe78ceeb": {
+  "c": "<span>Gestion de résidences et d'ensembles</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>",
+  "tr": "<span>Site ve toplu konut yönetimi</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>"
  },
  "7bd1777d9656d2fd": {
   "c": "<img alt=\"\" aria-hidden=\"true\" class=\"ikon\" height=\"44\" src=\"img/bolum/scan.png\" width=\"44\">Imprimez et lisez les feuilles",
@@ -2243,6 +2431,10 @@
   "c": "Moins de 0,20",
   "tr": "0,20 altı"
  },
+ "7e5ddb11915c7930": {
+  "c": "Pour tout établissement ou commerce qui a une bibliothèque, des élèves ou des visiteurs. Les logiciels fonctionnent sans Internet et s'ouvrent à votre nom et avec votre logo ; les données restent sur l'ordinateur où ils sont installés.",
+  "tr": "Kütüphanesi, öğrencisi ya da ziyaretçisi olan her kurum ve işletme için. Programlar internetsiz çalışır, kendi adınız ve logonuzla açılır; kayıtlar kurulu oldukları bilgisayarda durur."
+ },
  "7e664d0c908a0de6": {
   "c": "Saisis ton nombre de bonnes et de mauvaises réponses et vois ton net instantanément.",
   "tr": "Doğru ve yanlış sayını gir, netini anında gör."
@@ -2279,6 +2471,10 @@
   "c": "Sur l'ordinateur installé",
   "tr": "Kurulu bilgisayarda"
  },
+ "819d72d721016d10": {
+  "c": "<span><b>Aucun livre ne se perd.</b> Les retards, les réservations et les manques en rayon sont listés automatiquement.</span>",
+  "tr": "<span><b>Kitap kaybolmaz.</b> Gecikenler, ayırtılanlar ve raftaki eksikler kendiliğinden listelenir.</span>"
+ },
  "81d274bbaff026d2": {
   "c": "Android, iPhone, iPad, Windows, Mac",
   "tr": "Android, iPhone, iPad, Windows, Mac"
@@ -2294,6 +2490,10 @@
  "82145c69c19453c7": {
   "c": "Combien de mauvaises réponses annulent une bonne au KPSS ?",
   "tr": "KPSS'de kaç yanlış bir doğruyu götürür?"
+ },
+ "8224847915b5a946": {
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">Demander un entretien</a><a class=\"btn ghost\" href=\"#kimler\">Trouver celui qu'il vous faut</a>",
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">Görüşme isteyin</a><a class=\"btn ghost\" href=\"#kimler\">Size uyanı bulun</a>"
  },
  "82dddb60467d26a3": {
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Télécharger gratuitement</a><a class=\"btn ghost\" href=\"#ornekler\">Grilles d'exemple</a>",
@@ -2371,6 +2571,10 @@
   "c": "Sur cette page",
   "tr": "Bu sayfada"
  },
+ "86b40664522d048b": {
+  "c": "<a class=\"hub-kart ku-kart\" href=\"#kitabe\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"><span class=\"hub-kim\">Bibliothèque</span><b class=\"hub-ad\">Netice Kitabe</b><q class=\"ku-slogan\">Le livre circule, sa fiche reste.</q><span class=\"hub-acik\">Livres, membres, prêts, retours et inventaire</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 jours d’essai</span><span class=\"hub-git\">Découvrir</span></span></a> <a class=\"hub-kart ku-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"><span class=\"hub-kim\">Scolarité</span><b class=\"hub-ad\">Netice Künye</b><q class=\"ku-slogan\">De l'inscription au diplôme, un seul dossier.</q><span class=\"hub-acik\">Dossier de l'élève, présence, notes et documents</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 jours d’essai</span><span class=\"hub-git\">Découvrir</span></span></a> <a class=\"hub-kart ku-kart\" data-yalniz=\"tr\" href=\"#mihman\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/mihman_simge.png\" width=\"64\"><span class=\"hub-kim\">Kapı ve ziyaretçi</span><b class=\"hub-ad\">Netice Mihman</b><q class=\"ku-slogan\">Kapıda nezaket, kayıtta düzen.</q><span class=\"hub-acik\">Giriş, çıkış, randevu, kart ve nöbet</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Hazırlanıyor</span><span class=\"hub-git\">Découvrir</span></span></a> <a class=\"hub-kart ku-kart\" data-yalniz=\"tr\" href=\"#nizam\" role=\"listitem\"><span aria-hidden=\"true\" class=\"ku-harf\">N</span><span class=\"hub-kim\">Nöbet ve çizelge</span><b class=\"hub-ad\">Netice Nizam</b><q class=\"ku-slogan\">Nöbet adil, liste hazır.</q><span class=\"hub-acik\">Nöbet dağıtımı, mazeret, değişim ve liste</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Yakında</span><span class=\"hub-git\">İncele</span></span></a>",
+  "tr": "<a class=\"hub-kart ku-kart\" href=\"#kitabe\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"/><span class=\"hub-kim\">Kütüphane</span><b class=\"hub-ad\">Netice Kitabe</b><q class=\"ku-slogan\">Kitap elden ele, kaydı yerinde.</q><span class=\"hub-acik\">Kitap, üye, ödünç, iade ve sayım</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 gün deneme</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart ku-kart\" href=\"#kunye\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"/><span class=\"hub-kim\">Öğrenci işleri</span><b class=\"hub-ad\">Netice Künye</b><q class=\"ku-slogan\">Kayıttan mezuniyete, tek künye.</q><span class=\"hub-acik\">Öğrenci dosyası, yoklama, not ve belge</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">60 gün deneme</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart ku-kart\" data-yalniz=\"tr\" href=\"#mihman\" role=\"listitem\"><img alt=\"\" aria-hidden=\"true\" height=\"64\" src=\"img/kurum/mihman_simge.png\" width=\"64\"/><span class=\"hub-kim\">Kapı ve ziyaretçi</span><b class=\"hub-ad\">Netice Mihman</b><q class=\"ku-slogan\">Kapıda nezaket, kayıtta düzen.</q><span class=\"hub-acik\">Giriş, çıkış, randevu, kart ve nöbet</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Hazırlanıyor</span><span class=\"hub-git\">İncele</span></span></a> <a class=\"hub-kart ku-kart\" data-yalniz=\"tr\" href=\"#nizam\" role=\"listitem\"><span aria-hidden=\"true\" class=\"ku-harf\">N</span><span class=\"hub-kim\">Nöbet ve çizelge</span><b class=\"hub-ad\">Netice Nizam</b><q class=\"ku-slogan\">Nöbet adil, liste hazır.</q><span class=\"hub-acik\">Nöbet dağıtımı, mazeret, değişim ve liste</span><span class=\"hub-alt\"><span class=\"hub-d hub-s\">Yakında</span><span class=\"hub-git\">İncele</span></span></a>"
+ },
  "86b60fa2aba91883": {
   "c": "Windows 10 et 11 ; législation et procès-verbaux sur grand écran.",
   "tr": "Windows 10 ve 11; mevzuat ve tutanaklar büyük ekranda."
@@ -2447,6 +2651,10 @@
   "c": "L'équipe Netice · 21 décembre 2026 · 4 min de lecture",
   "tr": "Netice ekibi · 21 Aralık 2026 · 4 dakikalık okuma"
  },
+ "89d20f0cd9839958": {
+  "c": "<span>Unité de formation de la sécurité, des pompiers ou de la police municipale</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>",
+  "tr": "<span>Güvenlik, itfaiye ve zabıta eğitim birimi</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>"
+ },
  "89d5b0b6a6fad70a": {
   "c": "La plupart des appareils exigent des grilles spéciales imprimées chez un imprimeur",
   "tr": "Çoğu cihaz matbaada basılmış özel form ister"
@@ -2498,6 +2706,10 @@
  "8bb9741c1179a56c": {
   "c": "Télécharger Netice Sınav sur l'App Store",
   "tr": "Netice Sınav'ı App Store'dan indirin"
+ },
+ "8c4aeb9e7265a020": {
+  "c": "Le parcours et la bourse du participant figurent dans son dossier ; les listes entrent et sortent par Excel.",
+  "tr": "Katılımcının eğitim durumu ve bursu dosyasında yazar, liste Excel ile alınıp verilir."
  },
  "8c67cb4c998f2e5f": {
   "c": "<img alt=\"Netice Kitabe logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kitabe_simge.png\" width=\"64\"><span class=\"eyebrow\">Netice Kitabe · Logiciel de bibliothèque</span>",
@@ -2619,6 +2831,14 @@
   "c": "Qu'obtenez-vous après la lecture ?",
   "tr": "Okuduktan sonra elinize ne geçer?"
  },
+ "93b877a9db92ac01": {
+  "c": "<span>Bibliothèque interne</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span></span>",
+  "tr": "<span>Kurum içi kütüphane</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span></span>"
+ },
+ "945b70b6c6446a84": {
+  "c": "Inscription, présence, notes et discipline sont dans le même dossier. Le document d'un diplômé se retrouve des années après.",
+  "tr": "Kayıt, yoklama, not ve disiplin aynı dosyada durur. Mezunun belgesi yıllar sonra da bulunur."
+ },
  "947992076e94a4bd": {
   "c": "Netice Kolluk : Scénarios de terrain",
   "tr": "Netice Kolluk: Saha senaryoları"
@@ -2683,6 +2903,10 @@
   "c": "Si la marque de livret est vide, double ou pâle, le livret qui correspond le mieux aux réponses est proposé et soumis à votre validation lors du contrôle.",
   "tr": "Kitapçık işareti boş, çift ya da silikse cevaplara en uyan kitapçık önerilir ve kontrolde onayınıza sunulur."
  },
+ "978919ca707a6b7d": {
+  "c": "Écoles privées et universités",
+  "tr": "Özel okul ve üniversiteler"
+ },
  "97bb8d694f3c33a7": {
   "c": "Imprimez la grille, scannez cinq feuilles et voyez à quelle vitesse le rapport est prêt. Sans compte, sans données de carte.",
   "tr": "Formu yazdırın, beş kâğıt okutun, raporun ne kadar hızlı hazırlandığını görün. Hesap açmadan, kart bilgisi vermeden."
@@ -2714,6 +2938,10 @@
  "990168cf064497a7": {
   "c": "<img alt=\"Netice Künye logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"><span class=\"eyebrow\">Netice Künye · Gestion des dossiers des élèves</span>",
   "tr": "<img alt=\"Netice Künye logosu\" class=\"ikon lg\" height=\"64\" src=\"img/kurum/kunye_simge.png\" width=\"64\"/><span class=\"eyebrow\">Netice Künye · Öğrenci bilgi sistemi</span>"
+ },
+ "9919117d137b364d": {
+  "c": "<span>Usine, entrepôt ou chantier</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>",
+  "tr": "<span>Fabrika, depo ve şantiye</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>"
  },
  "99423b450fee249a": {
   "c": "Peut-on lire les feuilles avec une webcam sur l'ordinateur ?",
@@ -2755,6 +2983,10 @@
   "c": "Prépare ton examen gratuitement : <span class=\"mint\">cours, questions et examens blancs au même endroit.</span>",
   "tr": "Sınavına ücretsiz hazırlan: <span class=\"mint\">anlatım, soru, deneme tek yerde.</span>"
  },
+ "9b054fd948ea107f": {
+  "c": "Secteur public",
+  "tr": "Kamu"
+ },
  "9b20a6ce07dbdf4a": {
   "c": "Une minute avec Netice",
   "tr": "Netice ile bir dakikada"
@@ -2778,6 +3010,10 @@
  "9be4ec61d78a09bc": {
   "c": "Combien ça coûte ?",
   "tr": "Fiyatı ne kadar?"
+ },
+ "9c26d734b88bc95c": {
+  "c": "Votre établissement n'est pas dans la liste ? <a href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">Écrivez-nous</a> et voyons ensemble si une organisation vous convient.",
+  "tr": "Kurumunuz listede yok mu? <a href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">Yazın</a>, size uyan bir düzen var mı birlikte bakalım."
  },
  "9c3d3ebccd091554": {
   "c": "Recevez l'analyse de votre prochain examen toute prête",
@@ -2911,6 +3147,10 @@
   "c": "Interprétation",
   "tr": "Yorum"
  },
+ "a3d0be6f57877d5c": {
+  "c": "Fondations gérant des bourses et des programmes éducatifs",
+  "tr": "Burs ve eğitim programı yürüten vakıflar"
+ },
  "a4733d378918151d": {
   "c": "Bibliothèque d'école, d'université, d'administration, d'entreprise, publique ou associative : choisissez votre type et adaptez les intitulés.",
   "tr": "Okul, üniversite, kamu, şirket, halk ya da dernek kütüphanesi: türünüzü seçin, adlandırmaları kendinize göre değiştirin."
@@ -2931,6 +3171,18 @@
   "c": "1. Indice de difficulté (p)",
   "tr": "1. Madde güçlük indeksi (p)"
  },
+ "a52985d0c8e652fc": {
+  "c": "Dites-nous quel est votre établissement ou votre commerce et environ combien de livres, d'élèves ou de visiteurs il compte. Nous vous le montrons en partage d'écran avec des données d'exemple.",
+  "tr": "Kurumunuzun ya da işletmenizin türünü ve aşağı yukarı kaç kitap, öğrenci ya da ziyaretçi olduğunu yazın. Ekran paylaşarak örnek kayıtlarla gösterelim."
+ },
+ "a53c7b86648ac9b5": {
+  "c": "<span><b>Pas d'appareil en plus.</b> Vous scannez les codes-barres avec l'appareil photo du téléphone.</span>",
+  "tr": "<span><b>Ek cihaz şart değil.</b> Barkodu telefonunuzun kamerasıyla okutursunuz.</span>"
+ },
+ "a5452f4e27099993": {
+  "c": "<span><b>La bonne personne, la bonne information.</b> Chaque agent ne voit que les rubriques qui lui sont autorisées.</span>",
+  "tr": "<span><b>Doğru kişi, doğru bilgi.</b> Her görevli yalnız yetkili olduğu bölümü görür.</span>"
+ },
  "a61a62257b5d9e00": {
   "c": "Commencez maintenant",
   "tr": "Hemen başlayın"
@@ -2938,6 +3190,14 @@
  "a663fd0b049d066b": {
   "c": "Chez Apple, le même abonnement vaut sur iPhone, iPad et Mac. Netice Pro est actif simultanément sur au plus un téléphone ou une tablette et un ordinateur ; vous passez à un nouvel appareil avec « Utiliser sur cet appareil ».",
   "tr": "Apple'da aynı abonelik iPhone, iPad ve Mac'te geçerlidir. Netice Pro aynı anda en fazla bir telefon ya da tablette ve bir bilgisayarda açık olur; yeni cihaza \"Bu cihazda kullan\" ile geçersiniz."
+ },
+ "a6edcdfc4a398c95": {
+  "c": "<span><b>Moins de questions.</b> Sur le réseau de l'établissement, le membre cherche un livre et voit sa date de retour depuis son téléphone.</span>",
+  "tr": "<span><b>Soru azalır.</b> Üye, kurumun ağındaki telefonundan kitap arar ve iade tarihini görür.</span>"
+ },
+ "a7015c45643dceb2": {
+  "c": "<span>Service formation et stages d'une entreprise</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span></span>",
+  "tr": "<span>Şirketin eğitim ve staj birimi</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span></span>"
  },
  "a7502643f9a42e29": {
   "c": "Installez, regardez, démarrez en cinq minutes",
@@ -2958,6 +3218,10 @@
  "a82bf7afe39fdd91": {
   "c": "Fonds, retards et historique des membres s'impriment ou s'exportent vers Excel.",
   "tr": "Kitap varlığı, gecikenler ve üye geçmişi yazıcıdan ya da Excel olarak çıkar."
+ },
+ "a83fa9a3316950a7": {
+  "c": "Hébergement, sorties, famille et matériel passent devant ; les rubriques de cours et de notes se ferment.",
+  "tr": "Barınma, izin, aile ve zimmet öne gelir; ders ve not bölümleri kapanır."
  },
  "a874911e3df330cb": {
   "c": "<b>Touchez « Imprimer la grille ».</b> Une grille avec le nom de chaque élève, ou quatre grilles de quiz par page ; imprimez en lot plusieurs matières et classes dans un seul PDF.",
@@ -3051,6 +3315,10 @@
   "c": "Internet",
   "tr": "İnternet"
  },
+ "ae018f6648e1f8a9": {
+  "c": "Chaque don a son numéro d'inventaire, son rayon et son historique. L'inventaire nomme le livre manquant.",
+  "tr": "Her bağışın demirbaş numarası, rafı ve geçmişi olur. Sayımda eksik kitap adıyla çıkar."
+ },
  "ae1367b5a5148d06": {
   "c": "Grille de réponses gratuite : jusqu'à 160 questions, livrets A–H, grilles optiques avec le nom de l'élève imprimé et grille de quiz courte. Téléchargez les PDF d'exemple, créez votre propre grille dans Netice, imprimez-la sur du A4 ordinaire et scannez-la avec votre téléphone.",
   "tr": "Ücretsiz optik form: 160 soruya kadar, A–H kitapçık, öğrenci adı basılı optik cevap kâğıdı ve kısa quiz formu. Örnek PDF'leri indirin, kendi formunuzu Netice'de oluşturup normal A4'e basın, telefonla okutun."
@@ -3074,6 +3342,10 @@
  "af42634ed9fa0a22": {
   "c": "Réponds au clavier : ← → pour changer de question, A–E pour choisir la réponse.",
   "tr": "Klavyeyle çöz: ← → sorular arasında, A–E şık seçer."
+ },
+ "af49722b1db12bce": {
+  "c": "« Participant » remplace « élève » et les rubriques inutiles arrivent masquées.",
+  "tr": "“Öğrenci” yerine “kursiyer” yazar, işinize yaramayan bölümler kapalı gelir."
  },
  "af74fdac3ff1f7f1": {
   "c": "Documents exemples",
@@ -3126,6 +3398,10 @@
  "b28a1926179486ba": {
   "c": "Système d'exploitation",
   "tr": "İşletim sistemi"
+ },
+ "b2b433e71d22b41b": {
+  "c": "<span>Résidence ou internat</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>",
+  "tr": "<span>Yurt ve pansiyon</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>"
  },
  "b2ca2819ec8e075b": {
   "c": "<b>Données conservées dans Netice Kitabe :</b> livres ; nom, numéro, classe et coordonnées facultatives des membres ; historique des prêts ; comptes du personnel. Le dossier de données et les sauvegardes ne sont pas chiffrés : gardez l’ordinateur hors de portée des personnes non autorisées.",
@@ -3347,6 +3623,10 @@
   "c": "<a class=\"btn primary\" href=\"indir.html\">Centre de téléchargement</a><a class=\"btn ghost\" href=\"fiyatlar.html\">Tarifs</a>",
   "tr": "<a class=\"btn primary\" href=\"indir.html\">İndirme merkezi</a><a class=\"btn ghost\" href=\"fiyatlar.html\">Fiyatlar</a>"
  },
+ "c0093770dc4e2c6a": {
+  "c": "<span>Département universitaire ou école supérieure</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>",
+  "tr": "<span>Üniversite birimi ve yüksekokul</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>"
+ },
  "c195ddf76ee14702": {
   "c": "Préparation aux concours de la police, de la gendarmerie et des écoles militaires ; annonces officielles et conditions d'inscription.",
   "tr": "Polis, jandarma ve askerî okul sınavlarına hazırlık; resmî duyurular ve başvuru şartları."
@@ -3411,6 +3691,10 @@
   "c": "Téléchargement gratuit, lecture gratuite",
   "tr": "Ücretsiz iner, okuma ücretsiz"
  },
+ "c5e7da1d186c036d": {
+  "c": "<span><b>Le livre lu à table reste au café.</b> Le logiciel ne prête pas un livre marqué « consultation sur place ».</span>",
+  "tr": "<span><b>Masada okunan kitap kafede kalır.</b> “Yalnız kütüphanede okunur” diye işaretlediğiniz kitabı program ödünç vermez.</span>"
+ },
  "c5fa1a43f7a600bc": {
   "c": "par an, en Turquie",
   "tr": "yıllık, Türkiye’de"
@@ -3451,6 +3735,10 @@
   "c": "Un abonnement, deux appareils",
   "tr": "Bir abonelik, iki cihaz"
  },
+ "c6d0169bf1de0cf1": {
+  "c": "<span>Bibliothèque de cabinet d'avocats ou de conseil</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span></span>",
+  "tr": "<span>Hukuk bürosu ve danışmanlık kitaplığı</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span></span>"
+ },
  "c7229f3f9ed7ed37": {
   "c": "Pour chaque grille scannée, Netice calcule lui-même justes, fausses, vides et net ; vous choisissez pour chaque examen combien de fausses annulent une juste. Dans les examens blancs multi-matières, le net par matière, le net total, les points pondérés et le classement sont prêts aussi. <a href=\"optik-okuyucu.html\">Lecture optique au téléphone</a>",
   "tr": "Netice, okuttuğunuz her optik formda doğru, yanlış, boş ve neti kendisi hesaplar; sınava göre kaç yanlışın bir doğruyu götüreceğini siz seçersiniz. Çok dersli denemelerde ders ders net, toplam net, katsayılı puan ve sıralama da hazırdır. <a href=\"optik-okuyucu.html\">Telefonla optik okuma</a>"
@@ -3463,9 +3751,17 @@
   "c": "Combien de mauvaises réponses annulent une bonne au LGS ?",
   "tr": "LGS'de kaç yanlış bir doğruyu götürür?"
  },
+ "c7bc7c057374a94f": {
+  "c": "<span>École privée</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>",
+  "tr": "<span>Özel okul</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>"
+ },
  "c88b9155ecacf21f": {
   "c": "<a href=\"netice-kolluk.html\"><img alt=\"\" height=\"32\" src=\"img/sinav/kolluk_simge.png\" width=\"32\">Netice Kolluk</a>",
   "tr": "<a href=\"netice-kolluk.html\"><img alt=\"\" height=\"32\" src=\"img/sinav/kolluk_simge.png\" width=\"32\"/>Netice Kolluk</a>"
+ },
+ "c908cb5387f9bdc0": {
+  "c": "<a class=\"btn primary\" href=\"kitabe.html\">Découvrir Netice Kitabe</a>",
+  "tr": "<a class=\"btn primary\" href=\"kitabe.html\">Netice Kitabe'yi inceleyin</a>"
  },
  "c91fb3a99c4a593e": {
   "c": "<span class=\"f-baslik\">Apprendre</span><a href=\"kilavuzlar.html\">Guides d'utilisation</a><a href=\"akademi.html\">Netice Académie</a><a href=\"ekranlar.html\">Écrans</a><a href=\"ornek-raporlar.html\">Documents exemples</a><a aria-current=\"page\" href=\"ozellikler.html\">Fonctionnalités de Netice</a><a href=\"neden-netice.html\">Pourquoi Netice ?</a>",
@@ -3507,6 +3803,14 @@
   "c": "<span class=\"f-baslik\">Mentions légales</span><a href=\"gizlilik.html\">Confidentialité et KVKK</a><a href=\"sinav-gizlilik.html\">Confidentialité Netice Sınav et Kolluk</a><a aria-current=\"page\" href=\"kullanim-sartlari.html\">Conditions d'utilisation</a><a data-cerez-ayar=\"\" href=\"gizlilik.html#cerez\">Préférences de cookies</a>",
   "tr": "<span class=\"f-baslik\">Yasal</span><a href=\"gizlilik.html\">Gizlilik ve KVKK</a><a href=\"sinav-gizlilik.html\">Netice Sınav ve Kolluk gizlilik</a><a aria-current=\"page\" href=\"kullanim-sartlari.html\">Kullanım şartları</a><a data-cerez-ayar=\"\" href=\"gizlilik.html#cerez\">Çerez tercihleri</a>"
  },
+ "cac7ad951f1b8dbc": {
+  "c": "Récupérez le temps passé à chercher",
+  "tr": "Aramakla geçen zamanı geri alın"
+ },
+ "cb0abe10c469f9bc": {
+  "c": "Foyers et internats",
+  "tr": "Yurt ve pansiyonlar"
+ },
  "cb15073cccc3c6b9": {
   "c": "<span class=\"f-baslik\">Mentions légales</span><a href=\"gizlilik.html\">Confidentialité et KVKK</a><a href=\"sinav-gizlilik.html\">Confidentialité Netice Sınav et Kolluk</a><a href=\"kullanim-sartlari.html\">Conditions d'utilisation</a><a data-cerez-ayar=\"\" href=\"gizlilik.html#cerez\">Préférences de cookies</a>",
   "tr": "<span class=\"f-baslik\">Yasal</span><a href=\"gizlilik.html\">Gizlilik ve KVKK</a><a href=\"sinav-gizlilik.html\">Netice Sınav ve Kolluk gizlilik</a><a href=\"kullanim-sartlari.html\">Kullanım şartları</a><a data-cerez-ayar=\"\" href=\"gizlilik.html#cerez\">Çerez tercihleri</a>"
@@ -3543,6 +3847,10 @@
   "c": "Chaque agent ne voit que les rubriques auxquelles il a droit.",
   "tr": "Her görevli yalnız yetkili olduğu bölümü görür."
  },
+ "cd8a79dee56b5e59": {
+  "c": "<span><b>Le livre prêté revient.</b> On sait qui l'a et quand il est attendu ; les retards sont listés.</span>",
+  "tr": "<span><b>Eve verdiğiniz kitap geri döner.</b> Kimde olduğu ve iade günü bellidir, gecikenler listelenir.</span>"
+ },
  "cd93708085c18865": {
   "c": "Netice Kolluk : Législation",
   "tr": "Netice Kolluk: Mevzuat"
@@ -3562,6 +3870,10 @@
  "ce1c25f135fbd35a": {
   "c": "<span class=\"f-baslik\">Applications</span><a href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Logiciels de bureau</a><a href=\"indir.html\">Centre de téléchargement</a><a href=\"fiyatlar.html\">Tarifs</a>",
   "tr": "<span class=\"f-baslik\">Uygulamalar</span><a href=\"netice.html\">Netice</a><a href=\"sinav.html\">Netice Sınav</a><a href=\"netice-kolluk.html\">Netice Kolluk</a><a href=\"masaustu.html\">Masaüstü programlar</a><a href=\"indir.html\">İndirme merkezi</a><a href=\"fiyatlar.html\">Fiyatlar</a>"
+ },
+ "ce3df9d5f0dc4f1a": {
+  "c": "Netice Kitabe · Logiciel de bibliothèque",
+  "tr": "Netice Kitabe · Kütüphane programı"
  },
  "ce6018a040754555": {
   "c": "Parcours selon votre fonction : police, gardien de nuit, gendarmerie, garde-côtes, militaires.",
@@ -3811,6 +4123,10 @@
   "c": "Puis-je l'installer sur un ordinateur de l'école ou du service ?",
   "tr": "Okulun ya da birimin bilgisayarına kurabilir miyim?"
  },
+ "dcb87c84fd2b224c": {
+  "c": "Chaque logiciel fonctionne seul. Si plusieurs vous conviennent, vous les voyez tous à côté.",
+  "tr": "Her program tek başına çalışır. Birden çoğu işinize yarıyorsa yanında hepsini görürsünüz."
+ },
  "dce3502bea354c35": {
   "c": "Cliquez sur « Installer » ; le logiciel est ajouté au menu Démarrer.",
   "tr": "\"Yükle\"ye tıklayın; program Başlat menüsüne eklenir."
@@ -3863,9 +4179,17 @@
   "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">Écrire sur WhatsApp</a>",
   "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp'tan yazın</a>"
  },
+ "e04c60ef0205bf66": {
+  "c": "En fin de période, une seule liste montre qui a encore des livres. Le quitus n'est remis qu'à ceux qui ne doivent rien.",
+  "tr": "Dönem biterken kimde kitap kaldığı tek listededir. İlişik kesme belgesi yalnız borcu olmayana verilir."
+ },
  "e05d93dff757c9b7": {
   "c": "Importez votre liste",
   "tr": "Listenizi aktarın"
+ },
+ "e092cfac09404f29": {
+  "c": "<span>Centre de formation professionnelle ou académie</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>",
+  "tr": "<span>Meslek eğitim merkezi ve akademi</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>"
  },
  "e098940c347f347b": {
   "c": "Tout le parcours de l'élève dans un seul dossier",
@@ -3915,6 +4239,10 @@
   "c": "Le paiement est encaissé par Microsoft. La licence est valable 365 jours et ne se renouvelle pas automatiquement.",
   "tr": "Ödemeyi Microsoft alır. Lisans 365 gün geçerlidir ve kendiliğinden yenilenmez."
  },
+ "e372df47cb695da7": {
+  "c": "<span>Programme de bourses et d'éducation</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span></span>",
+  "tr": "<span>Burs ve eğitim programı</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span></span>"
+ },
  "e3927f6a9b9c2dd0": {
   "c": "Le Microsoft Store et le Mac App Store installent les mises à jour automatiquement. À chaque nouvelle version, une carte « Nouveautés » apparaît sur l'accueil du logiciel.",
   "tr": "Microsoft Store ve Mac App Store güncellemeleri kendiliğinden kurar. Yeni sürüm geldiğinde programın ana sayfasında \"Yenilikler\" kartı çıkar."
@@ -3954,6 +4282,10 @@
  "e46b3b3f37416e0f": {
   "c": "Fonctionnalités et tarifs de Netice · lecteur optique pour les enseignants",
   "tr": "Netice özellikleri ve fiyatları · öğretmenler için optik okuyucu"
+ },
+ "e4afd663125aa79f": {
+  "c": "De l'inscription au diplôme, un seul dossier.",
+  "tr": "Kayıttan mezuniyete, tek künye."
  },
  "e4c144c0bbad0a23": {
   "c": "Prêtez votre premier livre le jour même",
@@ -4063,6 +4395,10 @@
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Télécharger gratuitement</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Comment ça marche ?</a>",
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Nasıl çalışır?</a>"
  },
+ "e9f2c126b2732f50": {
+  "c": "<span>Cours de langue, d'art, de sport ou auto-école</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span></span>",
+  "tr": "<span>Dil, sanat, spor ve sürücü kursu</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-u\" translate=\"no\">Künye</span></span>"
+ },
  "eac6ada247d38935": {
   "c": "Voyons ensemble ce qui convient à votre établissement",
   "tr": "Kurumunuza hangisi uyar, birlikte bakalım"
@@ -4075,6 +4411,10 @@
   "c": "<a href=\"netice-kolluk.html\">Netice Kolluk</a> pour les examens de police, de gendarmerie, militaires et autres examens de sécurité ; la <a href=\"sinav.html#sinavlar\">liste complète des examens</a> pour l'IELTS, le TOEFL, le SAT et d'autres examens dans le monde.",
   "tr": "Polis, jandarma, askerî ve diğer güvenlik sınavları için <a href=\"netice-kolluk.html\">Netice Kolluk</a>; IELTS, TOEFL, SAT ve dünyanın diğer sınavları için <a href=\"sinav.html#sinavlar\">tam sınav listesi</a>."
  },
+ "eb9a21303a09e06a": {
+  "c": "Des logiciels qui fonctionnent sans Internet pour écoles, cours, organismes publics, entreprises, cafés-librairies, associations et fondations : Netice Kitabe pour la bibliothèque, Netice Künye pour la scolarité. Vos données restent chez vous.",
+  "tr": "Okul, kurs, kamu kurumu, şirket, kitap kafe, dernek ve vakıflar için internetsiz çalışan programlar: kütüphane için Netice Kitabe, öğrenci işleri için Netice Künye. Kayıtlarınız kurumunuzda kalır."
+ },
  "ec76798f21e99709": {
   "c": "Netice lit les grilles avec un téléphone ; net, points et classement prêts en quelques secondes. Gratuit, sans inscription.",
   "tr": "Netice optik formları telefonla okur; net, puan ve sıralama saniyeler içinde hazır. Ücretsiz, kayıt gerekmez."
@@ -4082,6 +4422,14 @@
  "ed031121d5e97e4d": {
   "c": "Coût de départ",
   "tr": "Başlangıç maliyeti"
+ },
+ "ed2b64d01ecb47c4": {
+  "c": "<span><b>Rien à ressaisir.</b> Votre liste vient d'Excel, votre ancien catalogue d'un fichier MARC.</span>",
+  "tr": "<span><b>Baştan yazmazsınız.</b> Listeniz Excel'den, eski kataloğunuz MARC dosyasından gelir.</span>"
+ },
+ "ed3beb8bcec7610a": {
+  "c": "<span><b>Il convient aussi aux clients étrangers.</b> Le logiciel fonctionne en 15 langues ; pays, date et format de papier se règlent.</span>",
+  "tr": "<span><b>Yabancı konuğa da uyar.</b> Program 15 dilde çalışır; ülke, tarih ve kâğıt ayarı sizindir.</span>"
  },
  "ed464748080cbd19": {
   "c": "<b>Pointez la caméra vers la grille.</b> Netice trouve la feuille, la redresse et la lit. En lecture en série, il suffit d'enchaîner les feuilles ; chaque lecture est signalée par un son, une vibration et un voyant vert.",
@@ -4138,6 +4486,10 @@
  "efe12f7503bf1e4f": {
   "c": "<b>90</b><span>examens nationaux</span>",
   "tr": "<b>90</b><span>yerli sınav</span>"
+ },
+ "efe7f1fdfca8f6a1": {
+  "c": "Bibliothèques d'hôtels, d'hôpitaux, de foyers et de résidences",
+  "tr": "Otel, hastane, yurt ve site kitaplıkları"
  },
  "eff58c617950f57f": {
   "c": "Juste<input inputmode=\"numeric\" max=\"500\" min=\"0\" name=\"dogru\" type=\"number\" value=\"30\">",
@@ -4202,6 +4554,10 @@
  "f20316f190c19299": {
   "c": "Prix et licence",
   "tr": "Fiyat ve lisans"
+ },
+ "f218b4dd5673464f": {
+  "c": "<span>Bibliothèque de fondation ou d'association</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span></span>",
+  "tr": "<span>Vakıf ve dernek kütüphanesi</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span></span>"
  },
  "f28820a1c25b1685": {
   "c": "Téléchargez Netice, définissez votre examen, imprimez la grille. La lecture est toujours gratuite et illimitée.",
@@ -4327,6 +4683,10 @@
   "c": "Oui ; changer seulement l'ordre des questions peut ne pas suffire face à un élève qui retient les choix. S'il y a des choix dont l'ordre a un sens, comme « Toutes les réponses » ou « Aucune », laissez-les fixes.",
   "tr": "Evet; yalnız soru sırasını değiştirmek, şıkları ezberleyen öğrenci için yeterli olmayabilir. \"Hepsi\", \"Hiçbiri\" gibi sırası anlamlı şıklar varsa onları sabit tutun."
  },
+ "f879ef5aea323aba": {
+  "c": "Bibliothèques d'entreprises, d'usines et de bâtiments administratifs",
+  "tr": "Şirket, fabrika ve hizmet binası kitaplıkları"
+ },
  "f87f1957913b06ea": {
   "c": "<a class=\"btn primary\" href=\"netice-kolluk.html\">Découvrir Netice Kolluk</a><a class=\"btn ghost\" href=\"indir.html#kolluk\">Télécharger</a>",
   "tr": "<a class=\"btn primary\" href=\"netice-kolluk.html\">Netice Kolluk'u incele</a><a class=\"btn ghost\" href=\"indir.html#kolluk\">İndir</a>"
@@ -4378,6 +4738,10 @@
  "fab1d5ac18b9c672": {
   "c": "Toutes les trois gratuites, Pro facultatif",
   "tr": "Üçü de ücretsiz iner, Pro isteğe bağlı"
+ },
+ "fae58e12cbcdeaf1": {
+  "c": "Pour les établissements · Bibliothèque, élèves et visiteurs | Netice",
+  "tr": "Kurumlar için · Kütüphane, öğrenci ve ziyaretçi kayıtları | Netice"
  },
  "fafb97501892e742": {
   "c": "Où obtenir gratuitement des grilles de réponses ?",
@@ -4447,6 +4811,10 @@
   "c": "Dans un contrôle de classe général, 0,30 à 0,70 est considéré comme une difficulté moyenne. Au-dessus de 0,70, la question est facile ; en dessous de 0,30, difficile. Si le but est la sélection, une difficulté moyenne proche de 0,50 augmente la discrimination.",
   "tr": "Genel bir sınıf sınavında 0,30 ile 0,70 arası orta güçlükte kabul edilir. 0,70 üstü kolay, 0,30 altı zor sorudur. Amaç seçme ise ortalama güçlüğün 0,50 civarında olması ayırt ediciliği artırır."
  },
+ "fdd9bb68939bb255": {
+  "c": "Les données de votre établissement <span class=\"mint\">restent dans votre établissement.</span>",
+  "tr": "Kurumunuzun kaydı <span class=\"mint\">kurumunuzda kalır.</span>"
+ },
  "fe8182231a4b57cc": {
   "c": "Outils de terrain, listes de contrôle et procès-verbaux",
   "tr": "Saha araçları, kontrol listeleri ve tutanaklar"
@@ -4455,6 +4823,10 @@
   "c": "Lecture, analyse, cours, exercices et législation fonctionnent sans internet. Seules l'IA et la sauvegarde ont besoin d'internet.",
   "tr": "Okuma, analiz, konu anlatımı, soru çözme ve mevzuat internet olmadan çalışır. Yalnız yapay zekâ ve yedekleme internet ister."
  },
+ "ff0162dccf3a40a2": {
+  "c": "Le personnel change, l'ordre reste. En fin d'année, vous montrez en chiffres combien de livres ont été lus.",
+  "tr": "Görevli değişse de düzen değişmez. Yıl sonunda ne kadar kitap okunduğunu rakamla gösterirsiniz."
+ },
  "ff2dd7340310c00e": {
   "c": "<b>Établissez le corrigé de chaque livret.</b> C'est là que se produisent la plupart des erreurs : on prend le corrigé de B pour celui de A.",
   "tr": "<b>Her kitapçığın cevap anahtarını çıkarın.</b> Hataların çoğu burada olur: B'nin anahtarı A'nın anahtarı sanılır."
@@ -4462,6 +4834,10 @@
  "ff4aa5773139c38c": {
   "c": "Guide · Lecture optique",
   "tr": "Rehber · Optik okuma"
+ },
+ "ff5f57c192c26654": {
+  "c": "<span>Chambre, barreau ou syndicat</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>",
+  "tr": "<span>Oda, baro ve sendika</span><span class=\"ku-etler\"><span class=\"ku-et ku-et-k\" translate=\"no\">Kitabe</span><span class=\"ku-et ku-et-m\" data-yalniz=\"tr\" translate=\"no\">Mihman</span></span>"
  },
  "ff6f900b9c62cc9e": {
   "c": "<span><b>Netice Sınav :</b> cours sur grand écran, panneau Toutes les questions toujours ouvert pendant les examens blancs ; réponses avec ← → et les touches A–E.</span>",
