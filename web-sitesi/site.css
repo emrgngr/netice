@@ -1365,3 +1365,10 @@ a.ku-et:hover { text-decoration: underline; }
 .ku-dortlu img { display: block; width: 100%; height: auto; border-radius: 10px; margin-bottom: 14px; box-shadow: 0 26px 46px -28px rgba(0,0,0,.6); }
 @media (max-width: 860px) { .ku-kucuk { grid-template-columns: 1fr; } }
 @media (max-width: 760px) { .ku-buyukler { grid-template-columns: 1fr; } .ku-dortlu { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.ku-yakinda b { color: var(--mint); }
+.plan .price + ul { margin-top: 4px; }
+.ku-ikili { display: grid; gap: 14px; margin-top: 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+.ku-iki-kart { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 4px 14px; align-items: center; padding: 18px 20px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: var(--fg); text-decoration: none; }
+.ku-iki-kart:hover { border-color: var(--gold); }
+.ku-iki-kart span { color: var(--muted); } .ku-iki-kart b { display: block; color: var(--fg); }
+.ku-iki-kart .ku-ok { grid-column: 2; color: var(--mint); font-weight: 700; }
