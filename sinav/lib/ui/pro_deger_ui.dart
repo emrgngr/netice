@@ -49,7 +49,7 @@ class ProRozet extends StatelessWidget {
 // ---------------------------------------------------------------------------
 
 /// Ana sayfadaki deneme kartı: denemenin açık olduğunu bir kez bildirir; son
-/// günlerde ve bitince neler yapıldığını, ne ücretsiz kalıp ne kapanacağını
+/// günlerde neler yapıldığını, ne ücretsiz kalıp ne kapanacağını
 /// özetler. Gerek yoksa yer kaplamaz.
 class ProDenemeKarti extends StatelessWidget {
   const ProDenemeKarti({super.key});
@@ -85,8 +85,7 @@ class ProDenemeKarti extends StatelessWidget {
                   child: Text(
                     switch (notice) {
                       1 => tr('Pro {0} gün ücretsiz açık', [SinavPro.trialLength.inDays]),
-                      2 => tr('Pro denemenin bitmesine {0} gün kaldı', [pro.trialDaysLeft]),
-                      _ => tr('Pro denemen bitti'),
+                      _ => tr('Pro denemenin bitmesine {0} gün kaldı', [pro.trialDaysLeft]),
                     },
                     style: TextStyle(color: c.ink, fontWeight: FontWeight.w900, fontSize: 16),
                   ),
@@ -434,7 +433,7 @@ class ProKazancKarti extends StatelessWidget {
 // Hoş geldin ekranı
 // ---------------------------------------------------------------------------
 
-IconData _acilanSimge(int i) => const [
+IconData proAcilanSimge(int i) => const [
       Icons.block_rounded,
       Icons.route_rounded,
       Icons.local_police_outlined,
@@ -483,7 +482,7 @@ class ProHosGeldinScreen extends StatelessWidget {
         SectionTitle(tr('Senin için açılanlar')),
         TileGrid(phone: 1, wide: 3, minTile: 220, children: [
           for (final (i, a) in proAcilanlar(plan.aiLimit).indexed)
-            FeatureTile(icon: _acilanSimge(a.simge), tint: i == 2 ? SinavColors.gold : c.em, title: a.baslik, text: a.metin, textLines: 6, arrow: false),
+            FeatureTile(icon: proAcilanSimge(a.simge), tint: i == 2 ? SinavColors.gold : c.em, title: a.baslik, text: a.metin, textLines: 6, arrow: false),
         ]),
         SectionTitle(tr('İlk üç adım')),
         TileGrid(phone: 1, wide: 3, minTile: 220, children: [

@@ -104,11 +104,13 @@ class ProKazanc {
   /// Soru başına maliyet (kuruş), Pro yıllık fiyatına göre; soru yoksa null.
   int? soruBasinaKurus(double yillikTl) => soru == 0 ? null : (yillikTl * 100 / soru).ceil();
 
-  static ProKazanc hesapla(Progress p, DateTime? baslangic, {DateTime? simdi}) {
+  static ProKazanc hesapla(Progress p, DateTime? baslangic, {DateTime? simdi, DateTime? bitis}) {
     final bas = baslangic == null ? null : dayKey(baslangic);
+    final son = bitis == null ? null : dayKey(bitis);
     var soru = 0, dogru = 0, dakika = 0, konu = 0, hap = 0;
     for (final e in p.days.entries) {
       if (bas != null && e.key.compareTo(bas) < 0) continue;
+      if (son != null && e.key.compareTo(son) > 0) continue;
       soru += e.value.answered;
       dogru += e.value.correct;
       dakika += e.value.focusMinutes;

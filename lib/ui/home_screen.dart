@@ -42,6 +42,7 @@ import 'promo_card.dart';
 import 'pro_screen.dart';
 import '../core/pro.dart';
 import 'phone_link_screen.dart';
+import 'trial_end_screen.dart';
 import 'theme.dart';
 import 'unread_scans.dart';
 import 'widgets.dart';
@@ -152,6 +153,8 @@ class _HomeScreenState extends State<HomeScreen> {
         if (!mounted) return;
         // Yenilikler gösterildiyse puanlama sorusu bu açılışta sorulmaz.
         if (await maybeShowWhatsNew(context, store)) _rateShown = true;
+        // Deneme bittiyse özet ve Pro ekranı bir kez açılır.
+        if (mounted && await maybeShowTrialEnd(this.context, store)) _rateShown = true;
       });
     }
     if (store.onboardingDone && store.shouldAskRating && autoRatePromptAllowed && !_rateShown) {
@@ -1569,7 +1572,7 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
                 child: _QuickActions(onScan: () => startScanFlow(context), onNewExam: newExam),
               ),
             ),
-          if (store.trialNotice > 0)
+          if (store.trialEndingSoon)
             SliverPadding(
               padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 12, wide ? 28 : 16, 0),
               sliver: const SliverToBoxAdapter(child: TrialNoticeCard()),
