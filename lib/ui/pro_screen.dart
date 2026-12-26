@@ -34,15 +34,50 @@ Future<bool> requirePro(BuildContext context, ProFeature feature) async {
   return store.isPro;
 }
 
-/// Denemenin son günlerinde ve bitiminde ana ekranda çıkan özet: neler
-/// kullanıldı, ne ücretsiz kalır, ne kilitlenir.
+/// Her Pro özelliğinin simgesi; switch eksik özellik bırakmaz (derleyici uyarır).
+IconData proFeatureIcon(ProFeature f) => switch (f) {
+      ProFeature.termReport => Icons.workspace_premium_outlined,
+      ProFeature.studentCards => Icons.badge_outlined,
+      ProFeature.parentShare => Icons.send_rounded,
+      ProFeature.cloudBackup => Icons.cloud_done_outlined,
+      ProFeature.deviceSync => Icons.devices_rounded,
+      ProFeature.gradeExport => Icons.school_outlined,
+      ProFeature.advancedCharts => Icons.donut_large_rounded,
+      ProFeature.detailedStats => Icons.query_stats_rounded,
+      ProFeature.officialHeader => Icons.account_balance_outlined,
+      ProFeature.commonExam => Icons.hub_outlined,
+      ProFeature.denemeExam => Icons.view_column_outlined,
+      ProFeature.adminPanel => Icons.dashboard_customize_outlined,
+      ProFeature.bookletVariants => Icons.auto_stories_outlined,
+      ProFeature.studyTips => Icons.lightbulb_outline_rounded,
+      ProFeature.personalReview => Icons.assignment_ind_outlined,
+      ProFeature.outcomeTracking => Icons.grid_on_rounded,
+      ProFeature.wordExport => Icons.description_outlined,
+      ProFeature.lanSync => Icons.wifi_rounded,
+      ProFeature.bulkParent => Icons.forward_to_inbox_rounded,
+      ProFeature.balancedBlueprint => Icons.table_chart_outlined,
+      ProFeature.misconceptions => Icons.psychology_outlined,
+      ProFeature.parentLanguage => Icons.translate_rounded,
+      ProFeature.studyGroups => Icons.diversity_3_rounded,
+      ProFeature.mastery => Icons.military_tech_outlined,
+      ProFeature.rubrics => Icons.rule_rounded,
+      ProFeature.makeupExam => Icons.content_copy_rounded,
+      ProFeature.similarAnswers => Icons.compare_rounded,
+      ProFeature.transferFile => Icons.drive_file_move_outline,
+      ProFeature.aiQuestions => Icons.auto_awesome_outlined,
+      ProFeature.presentationLogo => Icons.slideshow_outlined,
+      ProFeature.studyRace => Icons.emoji_events_outlined,
+      ProFeature.noAds => Icons.block_rounded,
+    };
+
+/// Denemenin son günlerinde ana ekranda çıkan özet: neler kullanıldı, ne
+/// ücretsiz kalır, ne kilitlenir. Bitince tam ekran özet açılır (trial_end_screen.dart).
 class TrialNoticeCard extends StatelessWidget {
   const TrialNoticeCard({super.key});
 
   @override
   Widget build(BuildContext context) {
     final store = StoreScope.of(context);
-    final ended = !store.inTrial;
     final used = [for (final f in ProFeature.values) if (store.trialUsed.contains(f.name)) f.title];
     final scheme = Theme.of(context).colorScheme;
     final body = TextStyle(color: scheme.onSurface.withValues(alpha: 0.82), fontSize: 13.5, height: 1.45);
@@ -57,7 +92,7 @@ class TrialNoticeCard extends StatelessWidget {
             const SizedBox(width: 10),
             Expanded(
               child: Text(
-                ended ? tr('Pro denemeniz bitti') : tr('Pro denemenizin bitmesine {0} gün kaldı', [store.trialDaysLeft]),
+                tr('Pro denemenizin bitmesine {0} gün kaldı', [store.trialDaysLeft]),
                 style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16),
               ),
             ),
@@ -498,42 +533,6 @@ class _FeatureRow extends StatelessWidget {
   final bool highlight;
   const _FeatureRow(this.f, {this.highlight = false});
 
-  // Her Pro özelliğinin simgesi; switch eksik özellik bırakmaz (derleyici uyarır).
-  static IconData _icon(ProFeature f) => switch (f) {
-        ProFeature.termReport => Icons.workspace_premium_outlined,
-        ProFeature.studentCards => Icons.badge_outlined,
-        ProFeature.parentShare => Icons.send_rounded,
-        ProFeature.cloudBackup => Icons.cloud_done_outlined,
-        ProFeature.deviceSync => Icons.devices_rounded,
-        ProFeature.gradeExport => Icons.school_outlined,
-        ProFeature.advancedCharts => Icons.donut_large_rounded,
-        ProFeature.detailedStats => Icons.query_stats_rounded,
-        ProFeature.officialHeader => Icons.account_balance_outlined,
-        ProFeature.commonExam => Icons.hub_outlined,
-        ProFeature.denemeExam => Icons.view_column_outlined,
-        ProFeature.adminPanel => Icons.dashboard_customize_outlined,
-        ProFeature.bookletVariants => Icons.auto_stories_outlined,
-        ProFeature.studyTips => Icons.lightbulb_outline_rounded,
-        ProFeature.personalReview => Icons.assignment_ind_outlined,
-        ProFeature.outcomeTracking => Icons.grid_on_rounded,
-        ProFeature.wordExport => Icons.description_outlined,
-        ProFeature.lanSync => Icons.wifi_rounded,
-        ProFeature.bulkParent => Icons.forward_to_inbox_rounded,
-        ProFeature.balancedBlueprint => Icons.table_chart_outlined,
-        ProFeature.misconceptions => Icons.psychology_outlined,
-        ProFeature.parentLanguage => Icons.translate_rounded,
-        ProFeature.studyGroups => Icons.diversity_3_rounded,
-        ProFeature.mastery => Icons.military_tech_outlined,
-        ProFeature.rubrics => Icons.rule_rounded,
-        ProFeature.makeupExam => Icons.content_copy_rounded,
-        ProFeature.similarAnswers => Icons.compare_rounded,
-        ProFeature.transferFile => Icons.drive_file_move_outline,
-        ProFeature.aiQuestions => Icons.auto_awesome_outlined,
-        ProFeature.presentationLogo => Icons.slideshow_outlined,
-        ProFeature.studyRace => Icons.emoji_events_outlined,
-        ProFeature.noAds => Icons.block_rounded,
-      };
-
   @override
   Widget build(BuildContext context) => Container(
         padding: const EdgeInsets.fromLTRB(14, 14, 12, 14),
@@ -551,7 +550,7 @@ class _FeatureRow extends StatelessWidget {
               shape: BoxShape.circle,
               color: const Color(0xFF7BE0B4).withValues(alpha: 0.13),
             ),
-            child: Icon(_icon(f), color: const Color(0xFF7BE0B4), size: 21),
+            child: Icon(proFeatureIcon(f), color: const Color(0xFF7BE0B4), size: 21),
           ),
           const SizedBox(height: 10),
           Text(f.title, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 14, height: 1.25)),

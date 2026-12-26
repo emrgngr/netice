@@ -41,23 +41,28 @@ void main() {
     expect(s.isPro, isFalse);
   });
 
-  test('deneme özeti son 3 günde ve bitince birer kez çıkar', () {
+  test('son 3 günde kart, bitince bir kez tam ekran özet çıkar', () {
     final s = AppStore()..trialStart = DateTime.now().subtract(const Duration(days: 20));
-    expect(s.trialNotice, 0);
+    expect(s.trialEndingSoon, isFalse);
+    expect(s.trialEndDue, isFalse);
     s.noteTrialUse('termReport');
     s.noteTrialUse('termReport');
     expect(s.trialUsed, ['termReport']);
     s.trialStart = DateTime.now().subtract(const Duration(days: 28));
-    expect(s.trialNotice, 1);
+    expect(s.trialEndingSoon, isTrue);
     s.dismissTrialNotice();
-    expect(s.trialNotice, 0);
+    expect(s.trialEndingSoon, isFalse);
     s.trialStart = DateTime.now().subtract(const Duration(days: 31));
-    expect(s.trialNotice, 2);
-    s.dismissTrialNotice();
-    expect(s.trialNotice, 0);
+    expect(s.trialEndingSoon, isFalse);
+    expect(s.trialEndDue, isTrue);
+    s.markTrialEndSeen();
+    expect(s.trialEndDue, isFalse);
     s.trialNoticeSeen = 0;
-    s.trialStart = DateTime.now().subtract(const Duration(days: 45));
-    expect(s.trialNotice, 0, reason: 'eskiden bitmiş deneme için kart çıkmaz');
+    s.trialStart = DateTime.now().subtract(const Duration(days: 61));
+    expect(s.trialEndDue, isFalse, reason: 'çoktan bitmiş deneme için ekran açılmaz');
+    s.trialStart = DateTime.now().subtract(const Duration(days: 31));
+    s.confirmPro(proYearlyId);
+    expect(s.trialEndDue, isFalse, reason: 'abone görmez');
   });
 
   test('deneme bilgisi kaydedilir, yedekten gelmez', () async {

@@ -105,7 +105,14 @@ class SinavPro extends ChangeNotifier {
   static const bool salesBuildFlag = bool.fromEnvironment('SATIS_ACIK');
 
   /// Sürüm dosyasındaki uzaktan satış anahtarı (UpdateService doldurur).
-  bool remoteSales = false;
+  bool get remoteSales => _remoteSales;
+  bool _remoteSales = false;
+  set remoteSales(bool v) {
+    if (v == _remoteSales) return;
+    _remoteSales = v;
+    _openTrial();
+    notifyListeners();
+  }
 
   /// Windows'ta program Microsoft Store'dan (MSIX) kurulduysa true; satış
   /// Store eklentileriyle yapılır (windows/msstore köprüsü).
@@ -151,17 +158,17 @@ class SinavPro extends ChangeNotifier {
   /// (seslendirme bütçesi satın alanlara kalsın).
   String get studioPlan => plan?.server ?? 'free';
 
-  /// Ücretsiz Pro denemesi (kart gerekmez, bir kez): Netice Sınav 7, Netice
-  /// Kolluk 14 gün. Süre ilk çalışmayla (soru, konu, hap kartı) başlar; o güne
-  /// kadar da Pro açıktır. Hiç çalışılmazsa [trialWait] sonra kendiliğinden başlar.
-  static const trialLength = Duration(days: AppFlavor.kolluk ? 14 : 7);
+  /// Ücretsiz Pro denemesi (kart gerekmez, bir kez): 14 gün. Bu cihazda
+  /// satış açılınca verilir: Pro alınamayan yerde deneme boşa gitmesin. Süre ilk
+  /// çalışmayla (soru, konu, hap kartı) başlar; o güne kadar da Pro açıktır. Hiç
+  /// çalışılmazsa [trialWait] sonra kendiliğinden başlar.
+  static const trialLength = Duration(days: 14);
   static const trialWait = Duration(days: 7);
 
-  /// Bitişten kaç gün önce ve bittikten kaç gün sonrasına kadar özet kartı gösterilir.
+  /// Bitişten kaç gün önce hatırlatma kartı çıkar.
   static const trialNoticeDays = 2;
-  static const trialEndedNotice = Duration(days: 7);
 
-  /// Denemeli sürümün bu cihazda ilk açıldığı an.
+  /// Denemenin bu cihaza verildiği an (denemeli sürüm açık ve satış açık).
   DateTime? _installedAt;
   DateTime? _trialStart;
   int _trialNoticeSeen = 0;
@@ -195,12 +202,29 @@ class SinavPro extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Gösterilecek deneme kartı: 1 açık, 2 bitiyor, 3 bitti, 0 yok.
+  bool _loaded = false;
+
+  /// Satış açıksa ve daha önce Pro alınmadıysa denemeyi verir (cihazda bir kez).
+  void _openTrial() {
+    if (!_loaded || _installedAt != null || _plan != null || since != null || !salesOpen) return;
+    _installedAt = _now;
+    _save();
+    if (_worked) beginTrial();
+  }
+
+  /// Deneme bitti, Pro alınmadı, satış açık ve bitiş ekranı henüz gösterilmedi.
+  bool get trialEndDue => _plan == null && trialEnd != null && !inTrial && salesOpen && _trialNoticeSeen < 3;
+
+  void markTrialEndSeen() {
+    _trialNoticeSeen = 3;
+    _save();
+    notifyListeners();
+  }
+
+  /// Gösterilecek deneme kartı: 1 açık, 2 bitiyor, 0 yok (bitince tam ekran özet açılır).
   int get trialNotice {
-    if (_plan != null || _installedAt == null) return 0;
-    final n = inTrial
-        ? (trialDaysLeft <= trialNoticeDays ? 2 : 1)
-        : (_now.difference(trialEnd!) < trialEndedNotice ? 3 : 0);
+    if (!inTrial) return 0;
+    final n = trialDaysLeft <= trialNoticeDays ? 2 : 1;
     return n > _trialNoticeSeen ? n : 0;
   }
 
@@ -254,6 +278,14 @@ class SinavPro extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Testler için: kayıt okunmuş gibi denemeyi vermeyi dener.
+  @visibleForTesting
+  void debugOpenTrial() {
+    _loaded = true;
+    _openTrial();
+    _loaded = false;
+  }
+
   Future<File> _file() async {
     final dir = await getApplicationSupportDirectory();
     return File('${dir.path}${Platform.pathSeparator}netice_sinav_pro.json');
@@ -303,15 +335,18 @@ class SinavPro extends ChangeNotifier {
     if (_started) return;
     _started = true;
     await _load();
-    if (_installedAt == null) {
-      _installedAt = DateTime.now();
-      await _save();
-    }
+    _loaded = true;
+    _openTrial();
     if (_worked) beginTrial();
     notifyListeners();
     if (!kIsWeb && Platform.isWindows) {
       _msStore = await MsStore.packaged();
-      if (_msStore) await _msRefresh(loadProducts: true);
+      if (_msStore) {
+        await _msRefresh(loadProducts: true);
+        // Mağaza sürümü olduğu ve eski abonelik ancak şimdi belli oldu.
+        _openTrial();
+        notifyListeners();
+      }
       return;
     }
     if (!platformSupported) return;

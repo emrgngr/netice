@@ -196,9 +196,12 @@ class AppStore extends ChangeNotifier {
   static const trialLength = Duration(days: 30);
   static const trialWait = Duration(days: 30);
 
-  /// Deneme bitmeden kaç gün önce ve bittikten kaç gün sonrasına kadar özet kartı gösterilir.
+  /// Deneme bitmeden kaç gün önce hatırlatma kartı çıkar.
   static const trialNoticeDays = 3;
-  static const trialEndedNotice = Duration(days: 7);
+
+  /// Bitiş ekranı bu süre içindeki ilk açılışta gösterilir; aylar önce bitmiş
+  /// denemeler (eski sürümler) için gösterilmez.
+  static const trialEndedNotice = Duration(days: 30);
 
   /// Programın bu cihazda ilk açıldığı an.
   DateTime? installedAt;
@@ -226,6 +229,7 @@ class AppStore extends ChangeNotifier {
   /// Gerçek (örnek olmayan) sınavlar ve onlardan okunan kâğıtlar.
   int get realExamCount => exams.where((e) => !_isDemoExam(e.id)).length;
   int get realSheetCount => sheets.where((s) => !_isDemoExam(s.examId)).length;
+  int get realStudentCount => students.where((s) => !_isDemoStudent(s.id)).length;
 
   void _startTrialIfDue() {
     if (trialStart == null && installedAt != null && realExamCount > 0) trialStart = _trialBegan ?? DateTime.now();
@@ -239,21 +243,27 @@ class AppStore extends ChangeNotifier {
     _changed();
   }
 
-  /// Kapatılan özet kartı: 0 yok, 1 "bitiyor", 2 "bitti".
+  /// Görülen deneme bildirimi: 0 yok, 1 "bitiyor" kartı, 2 "bitti" ekranı.
   int trialNoticeSeen = 0;
 
-  /// Gösterilecek özet kartı: 1 bitiyor, 2 bitti, 0 yok.
-  int get trialNotice {
+  /// Ana ekranda "deneme bitiyor" kartı gösterilsin mi?
+  bool get trialEndingSoon =>
+      trialEnd != null && !adFree && !proFreeOnThisPlatform && inTrial && trialDaysLeft <= trialNoticeDays && trialNoticeSeen < 1;
+
+  /// Deneme bitti, Pro alınmadı ve bitiş ekranı henüz gösterilmedi.
+  bool get trialEndDue {
     final end = trialEnd;
-    if (end == null || adFree || proFreeOnThisPlatform) return 0;
-    final n = inTrial
-        ? (trialDaysLeft <= trialNoticeDays ? 1 : 0)
-        : (DateTime.now().difference(end) < trialEndedNotice ? 2 : 0);
-    return n > trialNoticeSeen ? n : 0;
+    if (end == null || adFree || proFreeOnThisPlatform || inTrial || trialNoticeSeen >= 2) return false;
+    return DateTime.now().difference(end) < trialEndedNotice;
   }
 
   void dismissTrialNotice() {
-    trialNoticeSeen = trialNotice;
+    trialNoticeSeen = 1;
+    _changed();
+  }
+
+  void markTrialEndSeen() {
+    trialNoticeSeen = 2;
     _changed();
   }
 
