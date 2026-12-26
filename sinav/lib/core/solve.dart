@@ -568,9 +568,11 @@ class SolutionBook extends ChangeNotifier {
   }
 
   void put(String qid, SolveMode mode, Map<String, dynamic> data) {
+    // Pro ya da deneme bitince birikmiş anlatımlar topluca silinmez; yalnız yenisi en eskinin yerini alır.
+    final cap = _items.length > limit ? _items.length : limit;
     _items.removeWhere((e) => e.qid == qid && e.mode == mode.name);
     _items.add(SolutionEntry(qid: qid, mode: mode.name, date: DateTime.now(), data: data));
-    while (_items.length > limit) {
+    while (_items.length > cap) {
       _items.removeAt(0);
     }
     notifyListeners();

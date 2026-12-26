@@ -53,7 +53,7 @@ void main() {
       final dir = Directory.systemTemp.createTempSync('lic');
       final s = AppStore();
       await s.load(dir: dir);
-      s.trialStart = DateTime.now().subtract(const Duration(days: 30));
+      s.trialStart = DateTime.now().subtract(const Duration(days: 31));
       expect(s.isPro, isFalse);
       s.setSchool(const SchoolInfo(name: 'Eski ad', officialHeader: true));
       s.setLicense(await InstitutionLicense.verify(await _code()));
@@ -77,7 +77,7 @@ void main() {
     test('süresi dolan lisans Pro açmaz; yönetici kodu paneli açar', () async {
       final s = AppStore();
       await s.load(dir: Directory.systemTemp.createTempSync('lic3'));
-      s.trialStart = DateTime.now().subtract(const Duration(days: 30));
+      s.trialStart = DateTime.now().subtract(const Duration(days: 31));
       s.setLicense(await InstitutionLicense.verify(await _code(until: DateTime.now().subtract(const Duration(days: 2)))));
       expect(s.hasLicense, isFalse);
       expect(s.isPro, isFalse);
@@ -103,7 +103,7 @@ void main() {
     test('dönem paketi 90 gün açar; yeniden alınca süre eklenir', () async {
       final s = AppStore();
       await s.load(dir: Directory.systemTemp.createTempSync('pass'));
-      s.trialStart = DateTime.now().subtract(const Duration(days: 30));
+      s.trialStart = DateTime.now().subtract(const Duration(days: 31));
       expect(s.isPro, isFalse);
       final now = DateTime.now();
       s.addTermPass(now);

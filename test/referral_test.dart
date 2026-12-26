@@ -10,7 +10,7 @@ import 'package:netice/core/store.dart';
 Future<AppStore> _store(String name) async {
   final s = AppStore();
   await s.load(dir: Directory.systemTemp.createTempSync(name));
-  s.trialStart = DateTime.now().subtract(const Duration(days: 30)); // deneme bitti
+  s.trialStart = DateTime.now().subtract(const Duration(days: 31)); // deneme bitti
   return s;
 }
 

@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:netice_sinav/core/flavor.dart';
 import 'package:netice_sinav/core/pro.dart';
 
 void main() {
@@ -37,5 +38,56 @@ void main() {
     pro.debugSet(sales: true);
     expect(pro.salesOpen, isTrue);
     expect(ProPlan.yearly.fallbackPrice, contains('349'));
+  });
+
+  test('deneme: ilk çalışmaya kadar bekler, sonra süre işler', () {
+    final t = DateTime(2026, 12, 1);
+    final gun = SinavPro.trialLength.inDays;
+    expect(gun, AppFlavor.kolluk ? 14 : 7);
+    pro.debugSet(installedAt: t, now: t.add(const Duration(days: 2)));
+    expect(pro.trialWaiting, isTrue);
+    expect(pro.isPro, isTrue);
+    expect(pro.trialDaysLeft, gun);
+    pro.beginTrial();
+    expect(pro.trialWaiting, isFalse);
+    expect(pro.trialBegan, t.add(const Duration(days: 2)));
+    expect(pro.adFree, isTrue);
+    // Çalışılmazsa 7 gün sonra kendiliğinden başlar.
+    pro.debugSet(installedAt: t, now: t.add(Duration(days: 7 + gun - 1)));
+    expect(pro.trialWaiting, isFalse);
+    expect(pro.trialDaysLeft, 1);
+    pro.debugSet(installedAt: t, now: t.add(Duration(days: 7 + gun)));
+    expect(pro.isPro, isFalse);
+  });
+
+  test('denemede yapay zekâ ve stüdyo hakkı ücretsizdeki kadardır', () {
+    final t = DateTime(2026, 12, 1);
+    pro.debugSet(trialStart: t, now: t.add(const Duration(days: 1)));
+    expect(pro.isPro, isTrue);
+    expect(pro.paid, isFalse);
+    expect(pro.serverPlan, 'deneme');
+    expect(pro.studioPlan, 'free');
+    expect(pro.aiLimit, SinavPro.aiLimitFree);
+    expect(pro.studioLimit, SinavPro.studioTrialFree);
+    pro.debugSet(trialStart: t, now: t.add(SinavPro.trialLength));
+    expect(pro.isPro, isFalse);
+    expect(pro.serverPlan, 'free');
+  });
+
+  test('deneme kartı: açık, bitiyor, bitti; satın alanda çıkmaz', () {
+    final t = DateTime(2026, 12, 1);
+    pro.debugSet(trialStart: t, now: t.add(const Duration(days: 1)));
+    expect(pro.trialNotice, 1);
+    pro.dismissTrialNotice();
+    expect(pro.trialNotice, 0);
+    pro.debugSet(trialStart: t, now: t.add(SinavPro.trialLength - const Duration(days: 1)));
+    expect(pro.trialNotice, 2);
+    pro.debugSet(trialStart: t, now: t.add(SinavPro.trialLength + const Duration(days: 1)));
+    expect(pro.trialNotice, 3);
+    pro.debugSet(trialStart: t, now: t.add(SinavPro.trialLength + const Duration(days: 8)));
+    expect(pro.trialNotice, 0);
+    pro.debugSet(plan: ProPlan.yearly, trialStart: t);
+    expect(pro.trialNotice, 0);
+    expect(pro.inTrial, isFalse);
   });
 }

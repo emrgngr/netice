@@ -138,11 +138,77 @@ class SinavPro extends ChangeNotifier {
     return _plan;
   }
 
-  bool get isPro => plan != null;
+  /// Satın alınmış Pro (deneme sayılmaz).
+  bool get paid => plan != null;
+  bool get isPro => paid || inTrial;
   bool get adFree => isPro;
 
-  /// Sunucuya gönderilen plan adı: free, pro, pro_yz.
-  String get serverPlan => plan?.server ?? 'free';
+  /// Sunucuya gönderilen plan adı: free, deneme, pro, pro_yz. Denemede derin
+  /// çözüm ve sesle tutanak açılır; aylık hak ücretsiz sürümdeki gibi kalır.
+  String get serverPlan => plan?.server ?? (inTrial ? 'deneme' : 'free');
+
+  /// Stüdyo sesi için plan: denemede de ücretsiz sürümün hakkı geçerlidir
+  /// (seslendirme bütçesi satın alanlara kalsın).
+  String get studioPlan => plan?.server ?? 'free';
+
+  /// Ücretsiz Pro denemesi (kart gerekmez, bir kez): Netice Sınav 7, Netice
+  /// Kolluk 14 gün. Süre ilk çalışmayla (soru, konu, hap kartı) başlar; o güne
+  /// kadar da Pro açıktır. Hiç çalışılmazsa [trialWait] sonra kendiliğinden başlar.
+  static const trialLength = Duration(days: AppFlavor.kolluk ? 14 : 7);
+  static const trialWait = Duration(days: 7);
+
+  /// Bitişten kaç gün önce ve bittikten kaç gün sonrasına kadar özet kartı gösterilir.
+  static const trialNoticeDays = 2;
+  static const trialEndedNotice = Duration(days: 7);
+
+  /// Denemeli sürümün bu cihazda ilk açıldığı an.
+  DateTime? _installedAt;
+  DateTime? _trialStart;
+  int _trialNoticeSeen = 0;
+
+  /// Denemenin başladığı an; henüz başlamadıysa null.
+  DateTime? get trialBegan {
+    if (_trialStart != null || _installedAt == null) return _trialStart;
+    final latest = _installedAt!.add(trialWait);
+    return _now.isBefore(latest) ? null : latest;
+  }
+
+  DateTime? get trialEnd => trialBegan?.add(trialLength);
+
+  /// Süre henüz işlemiyor: ilk çalışma bekleniyor.
+  bool get trialWaiting => _plan == null && _installedAt != null && trialBegan == null;
+
+  /// Pro'yu bir kez satın alanda deneme yeniden açılmaz.
+  bool get inTrial => _plan == null && (trialWaiting || (trialEnd != null && _now.isBefore(trialEnd!)));
+
+  int get trialDaysLeft => trialWaiting
+      ? trialLength.inDays
+      : !inTrial
+          ? 0
+          : (trialEnd!.difference(_now).inHours / 24).ceil();
+
+  /// İlk çalışma yapıldı: deneme süresi başlar.
+  void beginTrial() {
+    if (_trialStart != null || _installedAt == null || _plan != null) return;
+    _trialStart = trialBegan ?? _now;
+    _save();
+    notifyListeners();
+  }
+
+  /// Gösterilecek deneme kartı: 1 açık, 2 bitiyor, 3 bitti, 0 yok.
+  int get trialNotice {
+    if (_plan != null || _installedAt == null) return 0;
+    final n = inTrial
+        ? (trialDaysLeft <= trialNoticeDays ? 2 : 1)
+        : (_now.difference(trialEnd!) < trialEndedNotice ? 3 : 0);
+    return n > _trialNoticeSeen ? n : 0;
+  }
+
+  void dismissTrialNotice() {
+    _trialNoticeSeen = trialNotice;
+    _save();
+    notifyListeners();
+  }
 
   int get aiLimit => plan?.aiLimit ?? aiLimitFree;
 
@@ -176,7 +242,10 @@ class SinavPro extends ChangeNotifier {
 
   /// Testler için.
   @visibleForTesting
-  void debugSet({ProPlan? plan, DateTime? verifiedAt, DateTime? now, bool? sales, DateTime? since}) {
+  void debugSet({ProPlan? plan, DateTime? verifiedAt, DateTime? now, bool? sales, DateTime? since, DateTime? installedAt, DateTime? trialStart}) {
+    _installedAt = installedAt ?? trialStart;
+    _trialStart = trialStart;
+    _trialNoticeSeen = 0;
     _plan = plan;
     this.since = since;
     _verifiedAt = verifiedAt ?? (plan != null ? DateTime.now() : null);
@@ -199,14 +268,34 @@ class SinavPro extends ChangeNotifier {
       _plan = ProPlan.byProduct('${j['urun'] ?? ''}');
       _verifiedAt = DateTime.tryParse('${j['dogrulama'] ?? ''}');
       since = DateTime.tryParse('${j['baslangic'] ?? ''}');
+      _installedAt = DateTime.tryParse('${j['kurulum'] ?? ''}');
+      _trialStart = DateTime.tryParse('${j['deneme'] ?? ''}');
+      _trialNoticeSeen = (j['denemeOzeti'] as num?)?.toInt() ?? 0;
     } catch (_) {}
   }
 
   Future<void> _save() async {
     try {
       final f = await _file();
-      await f.writeAsString(jsonEncode({'urun': _plan?.productId, 'dogrulama': _verifiedAt?.toIso8601String(), 'baslangic': since?.toIso8601String()}));
+      await f.writeAsString(jsonEncode({
+        'urun': _plan?.productId,
+        'dogrulama': _verifiedAt?.toIso8601String(),
+        'baslangic': since?.toIso8601String(),
+        'kurulum': _installedAt?.toIso8601String(),
+        'deneme': _trialStart?.toIso8601String(),
+        'denemeOzeti': _trialNoticeSeen,
+      }));
     } catch (_) {}
+  }
+
+  /// Kayıt okunmadan önce çalışma bildirildiyse deneme okunduktan sonra başlatılır.
+  bool _worked = false;
+
+  /// Kullanıcı çalıştı (soru çözdü, konu okudu, hap kartı gördü).
+  void noteWork() {
+    if (_worked && (_trialStart != null || _installedAt == null)) return;
+    _worked = true;
+    beginTrial();
   }
 
   /// Açılışta: kayıtlı durumu okur, mağazayı dinler ve satın alımları geri yükler.
@@ -214,6 +303,11 @@ class SinavPro extends ChangeNotifier {
     if (_started) return;
     _started = true;
     await _load();
+    if (_installedAt == null) {
+      _installedAt = DateTime.now();
+      await _save();
+    }
+    if (_worked) beginTrial();
     notifyListeners();
     if (!kIsWeb && Platform.isWindows) {
       _msStore = await MsStore.packaged();

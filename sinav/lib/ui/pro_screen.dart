@@ -37,6 +37,16 @@ class ProScreen extends StatelessWidget {
                 const SizedBox(height: 6),
                 Text(tr('Sorular, özetler, denemeler ve tüm bölümler herkese ücretsiz. Pro reklamları kaldırır, yapay zekâ hakkını artırır ve podcastlerini profesyonel stüdyo sesiyle dinletir.'),
                     style: const TextStyle(color: Colors.white, height: 1.45)),
+                if (pro.inTrial) ...[
+                  const SizedBox(height: 10),
+                  Text(
+                    ProDenemeKarti.durum(),
+                    key: const ValueKey('pro-deneme'),
+                    style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, height: 1.4),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(tr('Denemede yapay zekâ ve stüdyo ses hakkı ücretsiz sürümdeki kadardır.'), style: const TextStyle(color: Colors.white, height: 1.4)),
+                ],
                 const SizedBox(height: 10),
                 Text(tr('Tek Pro, her şey dahil: 185 sınav ve Netice Kolluk Akademi. Ayrı paket yok.'),
                     style: const TextStyle(color: Color(0xFFF6DC8C), fontWeight: FontWeight.w800, height: 1.4)),

@@ -11,6 +11,7 @@ import '../core/solve.dart';
 import '../l10n/l10n.dart';
 import 'kolluk_logo.dart';
 import 'netice_kolluk_screen.dart';
+import 'pro_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -22,7 +23,8 @@ import 'widgets.dart';
 /// Küçük altın "PRO" rozeti (profil, ana sayfa, hoş geldin ekranı).
 class ProRozet extends StatelessWidget {
   final double size;
-  const ProRozet({super.key, this.size = 12});
+  final String text;
+  const ProRozet({super.key, this.size = 12, this.text = 'PRO'});
 
   @override
   Widget build(BuildContext context) {
@@ -36,8 +38,88 @@ class ProRozet extends StatelessWidget {
       child: Row(mainAxisSize: MainAxisSize.min, children: [
         Icon(Icons.workspace_premium_rounded, size: size * 1.25, color: SinavColors.goldInk),
         SizedBox(width: size * .3),
-        Text('PRO', style: TextStyle(color: SinavColors.goldInk, fontWeight: FontWeight.w900, fontSize: size, letterSpacing: 1.2)),
+        Text(text, style: TextStyle(color: SinavColors.goldInk, fontWeight: FontWeight.w900, fontSize: size, letterSpacing: text == 'PRO' ? 1.2 : .2)),
       ]),
+    );
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Ücretsiz deneme özeti
+// ---------------------------------------------------------------------------
+
+/// Ana sayfadaki deneme kartı: denemenin açık olduğunu bir kez bildirir; son
+/// günlerde ve bitince neler yapıldığını, ne ücretsiz kalıp ne kapanacağını
+/// özetler. Gerek yoksa yer kaplamaz.
+class ProDenemeKarti extends StatelessWidget {
+  const ProDenemeKarti({super.key});
+
+  /// Denemenin bugünkü durumu (kartta ve Pro ekranında aynı cümle).
+  static String durum() {
+    final pro = SinavPro.instance;
+    return pro.trialWaiting
+        ? tr('{0} günlük ücretsiz denemen ilk çalışmanla başlar. Kart istenmez, süre bitince ücret çekilmez.', [pro.trialDaysLeft])
+        : tr('Ücretsiz denemende {0} gün kaldı. Kart istenmez, süre bitince ücret çekilmez.', [pro.trialDaysLeft]);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final pro = SinavPro.instance;
+    return ListenableBuilder(
+      listenable: pro,
+      builder: (context, _) {
+        final notice = pro.trialNotice;
+        if (notice == 0) return const SizedBox.shrink();
+        final c = context.c;
+        final k = ProKazanc.hesapla(ProgressScope.of(context), pro.trialBegan);
+        final body = TextStyle(color: c.sub, height: 1.4);
+        return Padding(
+          padding: const EdgeInsets.only(bottom: 14),
+          child: SCard(
+            key: const ValueKey('deneme-ozeti'),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Row(children: [
+                const ProRozet(size: 11),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Text(
+                    switch (notice) {
+                      1 => tr('Pro {0} gün ücretsiz açık', [SinavPro.trialLength.inDays]),
+                      2 => tr('Pro denemenin bitmesine {0} gün kaldı', [pro.trialDaysLeft]),
+                      _ => tr('Pro denemen bitti'),
+                    },
+                    style: TextStyle(color: c.ink, fontWeight: FontWeight.w900, fontSize: 16),
+                  ),
+                ),
+              ]),
+              const SizedBox(height: 8),
+              if (notice > 1 && (k.soru > 0 || k.konu > 0))
+                Text(tr('Denemede: {0} soru, {1} konu, {2} dakika çalışma.', [k.soru, k.konu, k.dakika]),
+                    style: TextStyle(color: c.ink, fontWeight: FontWeight.w700, height: 1.4)),
+              const SizedBox(height: 4),
+              if (notice == 1) ...[
+                Text(ProDenemeKarti.durum(), style: body.copyWith(color: c.ink, fontWeight: FontWeight.w700)),
+                const SizedBox(height: 4),
+              ],
+              Text(
+                notice == 1
+                    ? tr('Reklamsız kullanım, sınırsız PDF ve derin çözüm açık. Deneme bitince sorular, özetler ve denemeler ücretsiz kalır.')
+                    : tr('Sorular, özetler ve denemeler ücretsiz kalır. Reklamsız kullanım, sınırsız PDF ve derin çözüm Pro ile sürer. Çalışmaların silinmez.'),
+                style: body,
+              ),
+              const SizedBox(height: 6),
+              Wrap(spacing: 8, children: [
+                FilledButton(
+                  style: FilledButton.styleFrom(backgroundColor: c.btn, foregroundColor: Colors.white),
+                  onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen())),
+                  child: Text(tr('Pro\'yu incele')),
+                ),
+                TextButton(onPressed: pro.dismissTrialNotice, child: Text(tr('Kapat'))),
+              ]),
+            ]),
+          ),
+        );
+      },
     );
   }
 }

@@ -402,7 +402,9 @@ class _ProCard extends StatelessWidget {
                   ),
                   const SizedBox(height: 6),
                   Text(
-                    trial
+                    store.trialWaiting
+                        ? tr('{0} günlük deneme ilk sınavınızla başlar', [store.trialDaysLeft])
+                        : trial
                         ? tr('Deneme süreniz: {0} gün kaldı', [store.trialDaysLeft])
                         : tr('Gelişmiş grafikler, dönem raporu ve reklamsız kullanım.'),
                     style: TextStyle(color: Colors.white.withValues(alpha: 0.88), fontSize: 12, height: 1.4),

@@ -87,7 +87,9 @@ class ProfileScreen extends StatelessWidget {
                     : store.hasTermPass
                         ? tr('Sınav dönemi paketi: {0} tarihine kadar', [L10n.date(store.termPassUntil!)])
                         : store.inTrial
-                            ? tr('Ücretsiz deneme: {0} gün kaldı', [store.trialDaysLeft])
+                            ? (store.trialWaiting
+                                ? tr('{0} günlük deneme ilk sınavınızla başlar', [store.trialDaysLeft])
+                                : tr('Ücretsiz deneme: {0} gün kaldı', [store.trialDaysLeft]))
                             : AppStore.proFreeOnThisPlatform
                                 ? tr('Bilgisayar sürümünde Pro özellikleri şimdilik açık')
                                 : tr('Dönem raporu, karne, veliye gönderme ve daha fazlası');

@@ -26,9 +26,68 @@ import 'brand_mark.dart';
 /// satın alırsa true döner.
 Future<bool> requirePro(BuildContext context, ProFeature feature) async {
   final store = StoreScope.of(context);
-  if (store.isPro) return true;
+  if (store.isPro) {
+    store.noteTrialUse(feature.name);
+    return true;
+  }
   await Navigator.of(context).push(MaterialPageRoute(builder: (_) => ProScreen(feature: feature), fullscreenDialog: true));
   return store.isPro;
+}
+
+/// Denemenin son günlerinde ve bitiminde ana ekranda çıkan özet: neler
+/// kullanıldı, ne ücretsiz kalır, ne kilitlenir.
+class TrialNoticeCard extends StatelessWidget {
+  const TrialNoticeCard({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final store = StoreScope.of(context);
+    final ended = !store.inTrial;
+    final used = [for (final f in ProFeature.values) if (store.trialUsed.contains(f.name)) f.title];
+    final scheme = Theme.of(context).colorScheme;
+    final body = TextStyle(color: scheme.onSurface.withValues(alpha: 0.82), fontSize: 13.5, height: 1.45);
+    return Card(
+      key: const ValueKey('deneme-ozeti'),
+      margin: EdgeInsets.zero,
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(16, 14, 16, 10),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(children: [
+            const _GoldPro(),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Text(
+                ended ? tr('Pro denemeniz bitti') : tr('Pro denemenizin bitmesine {0} gün kaldı', [store.trialDaysLeft]),
+                style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16),
+              ),
+            ),
+          ]),
+          const SizedBox(height: 8),
+          if (store.realExamCount > 0)
+            Text(tr('Bugüne kadar: {0} sınav, {1} kâğıt.', [store.realExamCount, store.realSheetCount]),
+                style: body.copyWith(fontWeight: FontWeight.w700)),
+          if (used.isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.only(top: 4),
+              child: Text(
+                tr('Kullandığınız Pro özellikleri: {0}', [used.take(5).join(', ') + (used.length > 5 ? '…' : '')]),
+                style: body,
+              ),
+            ),
+          const SizedBox(height: 4),
+          Text(tr('Okutma, sonuçlar ve Excel ücretsiz kalır; yalnızca Pro özellikleri kilitlenir. Verileriniz silinmez.'), style: body),
+          const SizedBox(height: 6),
+          Wrap(spacing: 8, children: [
+            FilledButton(
+              onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen(), fullscreenDialog: true)),
+              child: Text(tr('Netice Pro\'yu incele')),
+            ),
+            TextButton(onPressed: store.dismissTrialNotice, child: Text(tr('Kapat'))),
+          ]),
+        ]),
+      ),
+    );
+  }
 }
 
 /// Kilitli bir özelliğin yanında gösterilen küçük "PRO" etiketi.
@@ -222,7 +281,10 @@ class _ProScreenState extends State<ProScreen> {
             if (store.inTrial && !store.hasSubscription)
               Padding(
                 padding: const EdgeInsets.only(bottom: 14),
-                child: Text(tr('Ücretsiz denemenizde {0} gün kaldı. Deneme bitince yalnızca bu özellikler kilitlenir; verileriniz olduğu gibi kalır.', [store.trialDaysLeft]),
+                child: Text(
+                    store.trialWaiting
+                        ? tr('{0} günlük ücretsiz denemeniz ilk sınavınızı eklediğinizde başlar. Deneme bitince yalnızca bu özellikler kilitlenir; verileriniz olduğu gibi kalır.', [store.trialDaysLeft])
+                        : tr('Ücretsiz denemenizde {0} gün kaldı. Deneme bitince yalnızca bu özellikler kilitlenir; verileriniz olduğu gibi kalır.', [store.trialDaysLeft]),
                     textAlign: TextAlign.center,
                     style: const TextStyle(color: Color(0xFFE9C46A), fontWeight: FontWeight.w600, fontSize: 13)),
               ),
