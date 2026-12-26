@@ -44,7 +44,7 @@ class NotebookScreen extends StatelessWidget {
               onTap: wrong.isEmpty
                   ? null
                   : () => Navigator.of(context).push(MaterialPageRoute(
-                        builder: (_) => QuizScreen(title: tr('Yanlışlarımı tekrar et'), examId: p.activeExam, questions: [...wrong]..shuffle(), mode: QuizMode.practice),
+                        builder: (_) => QuizScreen(title: tr('Yanlışlarımı tekrar et'), examId: p.activeExam, questions: [...wrong]..shuffle(), mode: QuizMode.practice, haktanSay: false),
                       )),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Icon(Icons.sticky_note_2_outlined, color: c.accInk),

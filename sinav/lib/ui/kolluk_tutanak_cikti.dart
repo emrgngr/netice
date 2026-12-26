@@ -15,10 +15,12 @@ import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../core/pdf_kota.dart';
+import '../core/pro_sinir.dart';
 import '../core/tutanak_belge.dart';
 import '../l10n/l10n.dart';
 import 'pdf_export_sheet.dart' show PdfOnizlemeScreen;
 import 'pro_deger_ui.dart';
+import 'pro_kilit.dart';
 import 'pro_screen.dart';
 import 'theme.dart';
 
@@ -53,6 +55,11 @@ class _CiktiSheetState extends State<_CiktiSheet> {
 
   /// Ücretsiz sürümde belge hakkı (PDF hakkıyla ortak); aynı belge bir kez sayılır.
   Future<bool> _hak() async {
+    // Sınırlar açıkken tutanağın ayrı, aylık hakkı vardır (aynı tutanağın Word'ü ve PDF'i tek sayılır).
+    if (ProSinir.instance.etkin) {
+      if (_docx != null || _pdf != null) return true;
+      return proHakVar(context, Kota.tutanak);
+    }
     final k = PdfKota.instance;
     await k.load();
     if (k.izinVar) return true;
@@ -78,11 +85,17 @@ class _CiktiSheetState extends State<_CiktiSheet> {
     return false;
   }
 
+  Future<void> _haktanDus(bool ilk) async {
+    if (!ProSinir.instance.etkin) return PdfKota.instance.kullan();
+    if (ilk) ProSinir.instance.kullan(Kota.tutanak);
+  }
+
   Future<Uint8List?> _word() async {
     if (_docx != null) return _docx;
     if (!await _hak()) return null;
+    final ilk = _pdf == null;
     _docx = widget.belge.docx();
-    await PdfKota.instance.kullan();
+    await _haktanDus(ilk);
     return _docx;
   }
 
@@ -91,8 +104,9 @@ class _CiktiSheetState extends State<_CiktiSheet> {
     if (!await _hak()) return null;
     setState(() => _busy = true);
     try {
+      final ilk = _docx == null;
       _pdf = await widget.belge.pdf();
-      await PdfKota.instance.kullan();
+      await _haktanDus(ilk);
       return _pdf;
     } catch (e) {
       debugPrint('Tutanak PDF: $e');
@@ -180,6 +194,7 @@ class _CiktiSheetState extends State<_CiktiSheet> {
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(tr('Çıktı al ve paylaş'), style: TextStyle(color: c.ink, fontWeight: FontWeight.w900, fontSize: 20)),
           Text(widget.belge.baslik, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontWeight: FontWeight.w700)),
+          const ProKalanSatiri(Kota.tutanak),
           const SizedBox(height: 16),
           bolum(Icons.edit_document, tr('Word (.docx): düzenlenebilir'), tr('Word, LibreOffice ya da telefondaki ofis uygulamasında açıp üzerinde değişiklik yapabilirsin. Times New Roman 12, A4, resmî form düzeni.'), [
             dugme(const ValueKey('cikti-word-paylas'), Icons.ios_share_rounded, tr('Paylaş'), _wordPaylas, ana: true),
