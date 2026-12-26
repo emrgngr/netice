@@ -166,6 +166,20 @@ class _AdSlotState extends State<AdSlot> {
     setState(() => _index++);
   }
 
+  String? _prepared;
+
+  /// Sıradaki reklamın görselini önceden açar; yoksa geçişin başında takılır,
+  /// görsel yarı yolda birden belirir.
+  void _prepareNext(Ad next, bool dark) {
+    if (next.type == AdType.video) return;
+    final file = adDisplayFiles(next, dark: dark, variantB: _ads.useVariantB(next))?.firstOrNull;
+    if (file == null || file.path == _prepared) return;
+    _prepared = file.path;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) precacheImage(FileImage(file), context, onError: (_, _) {});
+    });
+  }
+
   /// Yeni reklam ekrana gelince: gösterimi say, A/B sırasını belirle,
   /// sabit görselde süre sonunda sıradakine geç.
   void _schedule(Ad ad, int unique) {
@@ -210,6 +224,7 @@ class _AdSlotState extends State<AdSlot> {
       final ad = rotation[_index % rotation.length];
       _schedule(ad, list.length);
       final dark = Theme.of(context).brightness == Brightness.dark;
+      if (list.length > 1) _prepareNext(rotation[(_index + 1) % rotation.length], dark);
       final files = adDisplayFiles(ad, dark: dark, variantB: _variantB) ?? _ads.filesFor(ad)!;
       box = AdView(
         ad: ad,
