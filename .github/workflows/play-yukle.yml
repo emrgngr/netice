@@ -1,0 +1,23 @@
+name: Google Play durumu ve yükleme
+
+# tool/play_istek.txt dosyasındaki satırları çalıştırır. Yükleme satırı yalnız kullanıcının onayıyla eklenir.
+on:
+  push:
+    branches: ['claude/play-yukle']
+    paths: ['tool/play_istek.txt']
+
+jobs:
+  calistir:
+    runs-on: ubuntu-latest
+    env:
+      PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          pip3 install --quiet google-api-python-client google-auth
+          s=0
+          while read -r is; do
+            [ -n "$is" ] || continue
+            python3 tool/play_yukle.py $is || s=1
+          done < tool/play_istek.txt
+          exit $s
