@@ -61,7 +61,7 @@ jobs:
           B=https://d8j0ntlcm91z4.cloudfront.net/user_3HBbhHFwxHnCS5yFDPNhwCMiEXw
           mkdir -p build/ses_$DIL
           curl -sSf --retry 3 -o build/ses_$DIL/muzik.mp3 "$B/$(python3 -c "import json;print(json.load(open('tool/video/muzik.json'))['muzik'])")"
-          curl -sSf --retry 3 -o build/ses_$DIL/acilis.mp3 "$B/$(python3 -c "import json;print(json.load(open('tool/video/muzik.json'))['acilis'])")"
+          cp assets/sounds/acilis.mp3 build/ses_$DIL/acilis.mp3
           python3 tool/magaza/seslendir.py build/ses_$DIL build/masaustu_$DIL.json masaustu_$DIL
       - name: Video
         run: python3 tool/magaza/masaustu_video.py build/screenshots/$DIL build/ses_$DIL build/bilgisayar_$DIL.mp4 build/masaustu_$DIL.json

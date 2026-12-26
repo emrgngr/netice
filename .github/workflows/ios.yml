@@ -44,8 +44,9 @@ jobs:
       - name: Açılış melodisi
         if: steps.hazir.outputs.tamam == '1'
         run: |
-          f=$(python3 -c "import json;print(json.load(open('tool/video/muzik.json'))['acilis'])")
-          curl -sSfL --retry 3 -o assets/sounds/acilis.mp3 "https://d8j0ntlcm91z4.cloudfront.net/user_3HBbhHFwxHnCS5yFDPNhwCMiEXw/$f" || echo 'melodi indirilemedi'
+          # Melodi depoda (assets/sounds/acilis.mp3). Önceden CloudFront'tan indiriliyordu;
+          # 2026-12-26'da adres 403 verdi ve 1.0.35 melodisiz derlendi. Dosya yoksa derleme durur.
+          test -s assets/sounds/acilis.mp3 || { echo "::error::Açılış melodisi (assets/sounds/acilis.mp3) yok"; exit 1; }
       - uses: subosito/flutter-action@v2
         if: steps.hazir.outputs.tamam == '1'
         with:
