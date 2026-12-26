@@ -27,6 +27,7 @@ KAPSAM = ['https://www.googleapis.com/auth/androidpublisher']
 
 def baglan():
     bilgi = json.loads(os.environ['PLAY_SERVICE_ACCOUNT_JSON'])
+    print('hesap adı:', bilgi['client_email'].split('@')[0])
     kimlik = service_account.Credentials.from_service_account_info(bilgi, scopes=KAPSAM)
     return build('androidpublisher', 'v3', credentials=kimlik, cache_discovery=False).edits()
 
