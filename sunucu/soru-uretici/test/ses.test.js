@@ -37,6 +37,7 @@ test("ses isteği ayrıştırma, plan sınırları ve motor seçimi", () => {
   assert.equal(r.rate, 1.15);
   assert.equal(parseSesRequest({ episode: "x", lines, rate: 9 }).rate, 1);
   assert.equal(sesEpisodeLimit({}, "free"), 1);
+  assert.equal(sesEpisodeLimit({}, "deneme"), 1, "Pro denemesinde stüdyo ses ücretsizdeki kadar");
   assert.equal(sesEpisodeLimit({}, "pro"), 10);
   assert.equal(sesEpisodeLimit({}, "pro_yz"), 30);
   assert.equal(sesEngine(both, "konu:a"), "eleven");

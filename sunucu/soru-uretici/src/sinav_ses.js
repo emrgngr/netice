@@ -216,7 +216,8 @@ export async function handleSesRequest(req, { env, kv, device, plan, month, fetc
   const engine = sesEngine(env, req.episode);
   if (!engine) return { status: 503, body: { error: "not_configured", message: "Voice service is not configured yet" } };
   const voices = { A: pickVoice(engine, req.voices?.A, "A"), B: pickVoice(engine, req.voices?.B, "B") };
-  const isFree = !plan || plan === "free";
+  // "deneme": kartsız Pro denemesi; stüdyo ses maliyetli olduğu için ücretsiz sayılır.
+  const isFree = !plan || plan === "free" || plan === "deneme";
   const limit = sesEpisodeLimit(env, plan);
   const shared = req.episode.startsWith("konu:");
   const unlimited = shared && !isFree;

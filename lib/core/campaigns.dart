@@ -129,7 +129,7 @@ class Campaign {
   }
 
   /// Uygulama [installed] gününde kurulduysa ücretsiz deneme süresi.
-  static Duration trialFor(DateTime? installed, {Duration normal = const Duration(days: 14)}) {
+  static Duration trialFor(DateTime? installed, {Duration normal = const Duration(days: 30)}) {
     if (installed == null) return normal;
     final c = current(installed);
     return c != null && c.trialDays > normal.inDays ? Duration(days: c.trialDays) : normal;

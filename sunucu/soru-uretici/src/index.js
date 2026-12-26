@@ -278,6 +278,7 @@ async function handleNote(client, env, req, { kv, keys, need, usedDevice, limit,
 export function sinavDeviceLimit(env, plan) {
   if (plan === "pro_yz") return Number(env.SINAV_PRO_YZ_LIMIT) || 600;
   if (plan === "pro") return Number(env.SINAV_PRO_LIMIT) || 200;
+  // free ve "deneme" (kartsız Pro denemesi: derin çözüm ve sesle tutanak açık, hak ücretsizdeki kadar).
   return Number(env.SINAV_DEVICE_LIMIT) || 60;
 }
 

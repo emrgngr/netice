@@ -22,7 +22,10 @@ import 'widgets.dart';
 /// Küçük altın "PRO" rozeti (profil, ana sayfa, hoş geldin ekranı).
 class ProRozet extends StatelessWidget {
   final double size;
-  const ProRozet({super.key, this.size = 12});
+
+  /// Denemede kalan gün; verilirse "PRO · 9" yazılır.
+  final int? gun;
+  const ProRozet({super.key, this.size = 12, this.gun});
 
   @override
   Widget build(BuildContext context) {
@@ -36,7 +39,7 @@ class ProRozet extends StatelessWidget {
       child: Row(mainAxisSize: MainAxisSize.min, children: [
         Icon(Icons.workspace_premium_rounded, size: size * 1.25, color: SinavColors.goldInk),
         SizedBox(width: size * .3),
-        Text('PRO', style: TextStyle(color: SinavColors.goldInk, fontWeight: FontWeight.w900, fontSize: size, letterSpacing: 1.2)),
+        Text(gun == null ? 'PRO' : 'PRO · $gun', style: TextStyle(color: SinavColors.goldInk, fontWeight: FontWeight.w900, fontSize: size, letterSpacing: 1.2)),
       ]),
     );
   }
@@ -352,7 +355,7 @@ class ProKazancKarti extends StatelessWidget {
 // Hoş geldin ekranı
 // ---------------------------------------------------------------------------
 
-IconData _acilanSimge(int i) => const [
+IconData proAcilanSimge(int i) => const [
       Icons.block_rounded,
       Icons.route_rounded,
       Icons.local_police_outlined,
@@ -401,7 +404,7 @@ class ProHosGeldinScreen extends StatelessWidget {
         SectionTitle(tr('Senin için açılanlar')),
         TileGrid(phone: 1, wide: 3, minTile: 220, children: [
           for (final (i, a) in proAcilanlar(plan.aiLimit).indexed)
-            FeatureTile(icon: _acilanSimge(a.simge), tint: i == 2 ? SinavColors.gold : c.em, title: a.baslik, text: a.metin, textLines: 6, arrow: false),
+            FeatureTile(icon: proAcilanSimge(a.simge), tint: i == 2 ? SinavColors.gold : c.em, title: a.baslik, text: a.metin, textLines: 6, arrow: false),
         ]),
         SectionTitle(tr('İlk üç adım')),
         TileGrid(phone: 1, wide: 3, minTile: 220, children: [

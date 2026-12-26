@@ -27,7 +27,7 @@ class AiError implements Exception {
 
   /// Öğrenciye gösterilecek kısa açıklama.
   String get message => switch (code) {
-        'quota' => SinavPro.instance.isPro
+        'quota' => SinavPro.instance.hasPlan
             ? tr('Bu ayki yapay zekâ hakkın doldu ({0}/{1}). Gelecek ay yenilenir.', [used ?? 0, limit ?? 0])
             : tr('Bu ayki yapay zekâ hakkın doldu ({0}/{1}). Gelecek ay yenilenir; Pro ile hakkın artar.', [used ?? 0, limit ?? 0]),
         'busy' => tr('Asistan şu an çok yoğun. Biraz sonra tekrar dene.'),

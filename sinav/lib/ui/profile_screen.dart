@@ -279,7 +279,9 @@ class ProfileScreen extends StatelessWidget {
         _Setting(
             icon: Icons.workspace_premium_rounded,
             title: tr('Netice Sınav Pro'),
-            value: SinavPro.instance.plan?.title ?? tr('Reklamsız kullanım, daha çok yapay zekâ'),
+            value: SinavPro.instance.plan?.title ??
+                (SinavPro.instance.inTrial ? tr('Pro deneme: {0} gün', [SinavPro.instance.trialDaysLeft]) : null) ??
+                tr('Reklamsız kullanım, daha çok yapay zekâ'),
             onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen())),
           ),
         _Setting(

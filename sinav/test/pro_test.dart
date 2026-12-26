@@ -38,4 +38,46 @@ void main() {
     expect(pro.salesOpen, isTrue);
     expect(ProPlan.yearly.fallbackPrice, contains('349'));
   });
+
+  test('deneme: satış kapalıyken başlamaz, açılınca 14 gün', () {
+    pro.debugSet();
+    pro.debugStartTrial();
+    expect(pro.trialStart, isNull, reason: 'satın alınamıyorsa deneme başlamaz');
+    pro.debugSet(sales: true);
+    pro.debugStartTrial();
+    expect(pro.inTrial, isTrue);
+    expect(pro.trialWelcomePending, isTrue);
+    expect(pro.trialDaysLeft, 14);
+  });
+
+  test('deneme: Pro açık ama maliyetli haklar ücretsiz sınırda', () {
+    final t = DateTime(2027, 1, 1);
+    pro.debugSet(sales: true, trialStart: t, now: t.add(const Duration(days: 5)));
+    expect(pro.isPro, isTrue);
+    expect(pro.adFree, isTrue);
+    expect(pro.hasPlan, isFalse);
+    expect(pro.serverPlan, 'deneme');
+    expect(pro.aiLimit, SinavPro.aiLimitFree);
+    expect(pro.studioLimit, SinavPro.studioTrialFree);
+    expect(pro.trialDaysLeft, 9);
+    expect(pro.trialEndDue, isFalse);
+  });
+
+  test('deneme bitince ekran bir kez açılır; abone ve satışsız cihaz görmez', () {
+    final t = DateTime(2027, 1, 1);
+    final son = t.add(const Duration(days: 14));
+    pro.debugSet(sales: true, trialStart: t, now: son);
+    expect(pro.isPro, isFalse);
+    expect(pro.serverPlan, 'free');
+    expect(pro.trialEndDue, isTrue);
+    pro.markTrialEndSeen();
+    expect(pro.trialEndDue, isFalse);
+    pro.debugSet(trialStart: t, now: son);
+    expect(pro.trialEndDue, isFalse, reason: 'satış kapalı');
+    pro.debugSet(sales: true, trialStart: t, now: son, plan: ProPlan.yearly, verifiedAt: son);
+    expect(pro.trialEndDue, isFalse, reason: 'abone');
+    pro.debugSet(sales: true, since: t);
+    pro.debugStartTrial();
+    expect(pro.trialStart, isNull, reason: 'eski aboneye deneme verilmez');
+  });
 }

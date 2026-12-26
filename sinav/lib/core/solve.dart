@@ -522,7 +522,8 @@ class SolutionBook extends ChangeNotifier {
   bool _loaded = false;
 
   List<SolutionEntry> get items => List.unmodifiable(_items.reversed);
-  int get limit => SinavPro.instance.isPro ? proLimit : freeLimit;
+  /// Denemede ücretsiz sınır geçerlidir: deneme bitince kayıtlı anlatım silinmesin.
+  int get limit => SinavPro.instance.hasPlan ? proLimit : freeLimit;
 
   SolutionEntry? get(String qid, String mode) {
     for (final e in _items.reversed) {

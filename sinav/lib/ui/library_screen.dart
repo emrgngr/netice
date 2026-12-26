@@ -68,7 +68,7 @@ class LibraryScreen extends StatelessWidget {
               ]),
             ),
             const SizedBox(height: 12),
-            if (!SinavPro.instance.isPro)
+            if (!SinavPro.instance.hasPlan)
               const StudioProPromo()
             else
               FeatureTile(

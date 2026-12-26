@@ -7,10 +7,12 @@ import 'badge_toast.dart';
 import 'hap_calisma_screen.dart';
 import 'home_screen.dart';
 import '../core/home_widget.dart';
+import '../core/pro.dart';
 import 'kolluk_ana_sayfa.dart';
 import 'netice_kolluk_screen.dart';
 import '../core/flavor.dart';
 import 'notebook_screen.dart';
+import 'pro_deneme_sonu.dart';
 import 'profile_screen.dart';
 import 'scope.dart';
 import 'social_links.dart';
@@ -62,17 +64,42 @@ class _ShellState extends State<Shell> {
         child: child,
       );
 
+  /// Pro denemesi: başlayınca kısa haber, bitince özet ekranı (birer kez).
+  /// Ana ekran öndeyken gösterilir; değilse sonraki değişiklikte ya da açılışta.
+  void _proDeneme() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted || !(ModalRoute.of(context)?.isCurrent ?? false)) return;
+      final pro = SinavPro.instance;
+      if (pro.trialWelcomePending) {
+        pro.trialWelcomePending = false;
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text(tr('{0} günlük Pro denemen başladı. Kart istenmez.', [SinavPro.trialLength.inDays]))),
+        );
+      } else {
+        maybeShowTrialEnd(context);
+      }
+    });
+    WidgetsBinding.instance.ensureVisualUpdate();
+  }
+
   @override
   void initState() {
     super.initState();
+    SinavPro.instance.addListener(_proDeneme);
     // Yeni sürüm ilk açıldığında "Bu sürümde yenilikler" (bir kez).
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) maybeShowWhatsNew(context, ProgressScope.read(context));
+      if (mounted) maybeShowWhatsNew(context, ProgressScope.read(context)).then((_) => _proDeneme());
       // Ana ekrandaki "Hap kartı" widget'ından açıldıysa doğrudan kart çalışması.
       HomeWidget.dinle((hedef) {
         if (hedef == 'hap' && mounted) HapCalismaScreen.open(context);
       });
     });
+  }
+
+  @override
+  void dispose() {
+    SinavPro.instance.removeListener(_proDeneme);
+    super.dispose();
   }
 
   // Netice Kolluk ayrı, niş bir uygulamadır: alt menü görev merkezlidir

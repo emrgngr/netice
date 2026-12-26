@@ -11,6 +11,7 @@ import '../core/kolluk_basucu.dart';
 import '../core/kolluk_rehber.dart';
 import '../core/kolluk_vaka.dart' show kollukVakalari;
 import '../core/models.dart';
+import '../core/pro.dart';
 import '../l10n/l10n.dart';
 import 'app_menu.dart';
 import 'hap_calisma_screen.dart';
@@ -23,6 +24,8 @@ import 'kolluk_rehber_screen.dart';
 import 'kolluk_vaka_screen.dart';
 import 'netice_kolluk_screen.dart';
 import 'notebook_screen.dart';
+import 'pro_deger_ui.dart';
+import 'pro_screen.dart';
 import 'scope.dart';
 import 'shell.dart';
 import 'theme.dart';
@@ -66,6 +69,16 @@ class KollukAnaSayfa extends StatelessWidget {
         leading: wide ? null : IconButton(tooltip: tr('Tüm menü'), onPressed: () => AppMenuDrawer.open(context), icon: const Icon(Icons.menu_rounded)),
         title: wide ? null : Semantics(label: tr('Netice Kolluk'), child: const KollukLockup(height: 34)),
         actions: [
+          if (SinavPro.instance.inTrial)
+            Tooltip(
+              message: tr('Pro deneme: {0} gün', [SinavPro.instance.trialDaysLeft]),
+              child: InkWell(
+                borderRadius: BorderRadius.circular(40),
+                onTap: () => _push(context, const ProScreen()),
+                child: ProRozet(size: 11, gun: SinavPro.instance.trialDaysLeft),
+              ),
+            ),
+          const SizedBox(width: 8),
           // Canva A taslağı: altın çerçeveli yuvarlak arama düğmesi.
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 8),

@@ -184,20 +184,51 @@ class AppStore extends ChangeNotifier {
 
   /// Bilgisayar sürümünde Pro özellikleri şimdilik açık.
   /// Pro yalnız geliştirme ortamında (Linux, testler) kendiliğinden açıktır.
-  /// Windows ve Mac'te de telefondaki gibi 14 gün deneme, sonra Pro gerekir
+  /// Windows ve Mac'te de telefondaki gibi 30 gün deneme, sonra Pro gerekir
   /// (Mac: App Store aboneliği, Windows: lisans kodu).
   static bool proFreeOnThisPlatform = Platform.isLinux;
 
   /// Mağaza ekran görüntülerinde "örnek veriler" uyarısını gizlemek için.
   static bool showDemoNotice = true;
 
-  /// İlk kurulumdan itibaren 14 gün tüm Pro özellikleri ücretsiz (kart gerekmez).
+  /// İlk kurulumdan itibaren 30 gün tüm Pro özellikleri ücretsiz (kart gerekmez).
   DateTime? trialStart;
 
-  /// Deneme 14 gün; okula dönüş kampanyasında kurulduysa 30 gün.
+  /// Deneme 30 gün (kampanya daha uzun süre verirse o geçerli).
   Duration get trialLength => Campaign.trialFor(trialStart);
   bool get inTrial => trialStart != null && DateTime.now().difference(trialStart!) < trialLength;
   int get trialDaysLeft => !inTrial ? 0 : ((trialLength - DateTime.now().difference(trialStart!)).inHours / 24).ceil();
+
+  /// Deneme sonu ekranı gösterildi mi (bir kez açılır)?
+  bool trialEndSeen = false;
+
+  /// Denemede açılan Pro özelliklerinin adları ([ProFeature.name]); deneme sonu
+  /// ekranında "bunları kullandınız" diye gösterilir. Yalnız bu cihazda durur.
+  final List<String> trialUsed = [];
+
+  /// Deneme bitti, Pro alınmadı ve deneme sonu ekranı henüz görülmedi.
+  bool get trialEndDue =>
+      trialStart != null && !inTrial && !trialEndSeen && !isPro && !subscriptionOnOtherDevice;
+
+  void markTrialEndSeen() {
+    if (trialEndSeen) return;
+    trialEndSeen = true;
+    save();
+  }
+
+  /// Denemedeyken bir Pro özelliği kullanıldı.
+  void noteTrialUse(String feature) {
+    if (!inTrial || adFree || trialUsed.contains(feature)) return;
+    trialUsed.add(feature);
+    save();
+  }
+
+  /// Öğretmenin kendi verileri (örnek sınıf ve sınavlar sayılmaz).
+  ({int sheets, int exams, int students}) get ownTotals => (
+        sheets: sheets.where((s) => !_isDemoExam(s.examId)).length,
+        exams: exams.where((e) => !_isDemoExam(e.id)).length,
+        students: students.where((s) => !_isDemoStudent(s.id)).length,
+      );
 
   /// Sınav dönemi paketi (3 ay, tek seferlik) bu tarihe kadar geçerli.
   DateTime? termPassUntil;
@@ -565,6 +596,8 @@ class AppStore extends ChangeNotifier {
         if (promptedUpdate != null) 'promptedUpdate': promptedUpdate,
         'proProduct': proProduct,
         'trialStart': trialStart?.toIso8601String(),
+        if (trialEndSeen) 'trialEndSeen': true,
+        if (trialUsed.isNotEmpty) 'trialUsed': trialUsed,
         'proConfirmedAt': proConfirmedAt?.toIso8601String(),
         if (aiPlanConfirmedAt != null) 'aiPlanConfirmedAt': aiPlanConfirmedAt!.toIso8601String(),
         if (termPassUntil != null) 'termPassUntil': termPassUntil!.toIso8601String(),
@@ -619,6 +652,12 @@ class AppStore extends ChangeNotifier {
     rating = (j['rating'] as num?)?.toInt() ?? rating;
     proProduct = j['proProduct'] as String? ?? proProduct;
     trialStart = DateTime.tryParse('${j['trialStart'] ?? ''}') ?? trialStart;
+    trialEndSeen = j['trialEndSeen'] as bool? ?? trialEndSeen;
+    if (j['trialUsed'] is List) {
+      trialUsed
+        ..clear()
+        ..addAll((j['trialUsed'] as List).whereType<String>());
+    }
     proConfirmedAt = DateTime.tryParse('${j['proConfirmedAt'] ?? ''}') ?? proConfirmedAt;
     aiPlanConfirmedAt = DateTime.tryParse('${j['aiPlanConfirmedAt'] ?? ''}') ?? aiPlanConfirmedAt;
     termPassUntil = DateTime.tryParse('${j['termPassUntil'] ?? ''}') ?? termPassUntil;
@@ -961,6 +1000,7 @@ class AppStore extends ChangeNotifier {
     final (email, name, last, auto) = (googleEmail, googleName, lastCloudBackup, cloudAuto);
     final (pp, pc, ts, aic) = (proProduct, proConfirmedAt, trialStart, aiPlanConfirmedAt);
     final (tp, lic) = (termPassUntil, license);
+    final (tes, tu) = (trialEndSeen, [...trialUsed]);
     final (inv, ai, tc, bp) = (inviteCode, appliedInvite, thanksCode, bonusProUntil);
     final rt = [...redeemedThanks];
     final (se, ls, sb) = (syncEnabled, lastSync, Map<String, String>.of(syncBase));
@@ -977,6 +1017,10 @@ class AppStore extends ChangeNotifier {
     proConfirmedAt = pc;
     aiPlanConfirmedAt = aic;
     trialStart = ts;
+    trialEndSeen = tes;
+    trialUsed
+      ..clear()
+      ..addAll(tu);
     termPassUntil = tp;
     license = lic;
     _pendingLicense = null;

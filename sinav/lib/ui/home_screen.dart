@@ -176,6 +176,18 @@ class _Header extends StatelessWidget {
   final bool wide;
   const _Header({required this.p, required this.wide});
 
+  Widget _proRozet(BuildContext context) {
+    final pro = SinavPro.instance;
+    return Tooltip(
+      message: pro.inTrial ? tr('Pro deneme: {0} gün', [pro.trialDaysLeft]) : tr('Netice Sınav Pro'),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(40),
+        onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen())),
+        child: ProRozet(size: 11, gun: pro.inTrial ? pro.trialDaysLeft : null),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final c = context.c;
@@ -185,7 +197,7 @@ class _Header extends StatelessWidget {
       // Hamburger menü: uygulamadaki her şey, gruplu.
       const MenuButton(),
       const SizedBox(width: 12),
-      if (!wide) const BrandLockup(height: 38),
+      if (!wide) BrandLockup(height: SinavPro.instance.isPro && MediaQuery.sizeOf(context).width < 400 ? 32 : 38),
       if (wide)
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -195,18 +207,15 @@ class _Header extends StatelessWidget {
           ]),
         )
       else
-        const Spacer(),
-      if (SinavPro.instance.isPro) ...[
-        Tooltip(
-          message: tr('Netice Sınav Pro'),
-          child: InkWell(
-            borderRadius: BorderRadius.circular(40),
-            onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen())),
-            child: const ProRozet(size: 11),
+        // Dar telefonda rozet kalan boşluğa sığacak kadar küçülür.
+        Expanded(
+          child: Align(
+            alignment: AlignmentDirectional.centerEnd,
+            child: SinavPro.instance.isPro ? FittedBox(fit: BoxFit.scaleDown, child: _proRozet(context)) : null,
           ),
         ),
-        const SizedBox(width: 8),
-      ],
+      if (wide && SinavPro.instance.isPro) _proRozet(context),
+      if (SinavPro.instance.isPro) const SizedBox(width: 8),
       _RoundButton(icon: Icons.swap_horiz_rounded, tooltip: tr('Sınav değiştir'), onTap: () => ExamPicker.open(context)),
       const SizedBox(width: 8),
       _RoundButton(icon: Icons.person_outline_rounded, tooltip: tr('Profil'), onTap: () => Shell.go(context, 4)),

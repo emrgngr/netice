@@ -26,8 +26,8 @@ void main() {
 
     test('okula dönüşte kurulana 30 gün deneme', () {
       expect(Campaign.trialFor(DateTime(2027, 9, 5)).inDays, 30);
-      expect(Campaign.trialFor(DateTime(2027, 10, 5)).inDays, 14);
-      expect(Campaign.trialFor(null).inDays, 14);
+      expect(Campaign.trialFor(DateTime(2027, 10, 5)).inDays, 30);
+      expect(Campaign.trialFor(null).inDays, 30);
     });
 
     test('kampanya indirimi yıllık planlara uygulanır', () {

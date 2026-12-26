@@ -26,7 +26,10 @@ import 'brand_mark.dart';
 /// satın alırsa true döner.
 Future<bool> requirePro(BuildContext context, ProFeature feature) async {
   final store = StoreScope.of(context);
-  if (store.isPro) return true;
+  if (store.isPro) {
+    store.noteTrialUse(feature.name);
+    return true;
+  }
   await Navigator.of(context).push(MaterialPageRoute(builder: (_) => ProScreen(feature: feature), fullscreenDialog: true));
   return store.isPro;
 }
@@ -431,46 +434,46 @@ class _TrustLine extends StatelessWidget {
       ]);
 }
 
+/// Her Pro özelliğinin simgesi; switch eksik özellik bırakmaz (derleyici uyarır).
+IconData proFeatureIcon(ProFeature f) => switch (f) {
+      ProFeature.termReport => Icons.workspace_premium_outlined,
+      ProFeature.studentCards => Icons.badge_outlined,
+      ProFeature.parentShare => Icons.send_rounded,
+      ProFeature.cloudBackup => Icons.cloud_done_outlined,
+      ProFeature.deviceSync => Icons.devices_rounded,
+      ProFeature.gradeExport => Icons.school_outlined,
+      ProFeature.advancedCharts => Icons.donut_large_rounded,
+      ProFeature.detailedStats => Icons.query_stats_rounded,
+      ProFeature.officialHeader => Icons.account_balance_outlined,
+      ProFeature.commonExam => Icons.hub_outlined,
+      ProFeature.denemeExam => Icons.view_column_outlined,
+      ProFeature.adminPanel => Icons.dashboard_customize_outlined,
+      ProFeature.bookletVariants => Icons.auto_stories_outlined,
+      ProFeature.studyTips => Icons.lightbulb_outline_rounded,
+      ProFeature.personalReview => Icons.assignment_ind_outlined,
+      ProFeature.outcomeTracking => Icons.grid_on_rounded,
+      ProFeature.wordExport => Icons.description_outlined,
+      ProFeature.lanSync => Icons.wifi_rounded,
+      ProFeature.bulkParent => Icons.forward_to_inbox_rounded,
+      ProFeature.balancedBlueprint => Icons.table_chart_outlined,
+      ProFeature.misconceptions => Icons.psychology_outlined,
+      ProFeature.parentLanguage => Icons.translate_rounded,
+      ProFeature.studyGroups => Icons.diversity_3_rounded,
+      ProFeature.mastery => Icons.military_tech_outlined,
+      ProFeature.rubrics => Icons.rule_rounded,
+      ProFeature.makeupExam => Icons.content_copy_rounded,
+      ProFeature.similarAnswers => Icons.compare_rounded,
+      ProFeature.transferFile => Icons.drive_file_move_outline,
+      ProFeature.aiQuestions => Icons.auto_awesome_outlined,
+      ProFeature.presentationLogo => Icons.slideshow_outlined,
+      ProFeature.studyRace => Icons.emoji_events_outlined,
+      ProFeature.noAds => Icons.block_rounded,
+    };
+
 class _FeatureRow extends StatelessWidget {
   final ProFeature f;
   final bool highlight;
   const _FeatureRow(this.f, {this.highlight = false});
-
-  // Her Pro özelliğinin simgesi; switch eksik özellik bırakmaz (derleyici uyarır).
-  static IconData _icon(ProFeature f) => switch (f) {
-        ProFeature.termReport => Icons.workspace_premium_outlined,
-        ProFeature.studentCards => Icons.badge_outlined,
-        ProFeature.parentShare => Icons.send_rounded,
-        ProFeature.cloudBackup => Icons.cloud_done_outlined,
-        ProFeature.deviceSync => Icons.devices_rounded,
-        ProFeature.gradeExport => Icons.school_outlined,
-        ProFeature.advancedCharts => Icons.donut_large_rounded,
-        ProFeature.detailedStats => Icons.query_stats_rounded,
-        ProFeature.officialHeader => Icons.account_balance_outlined,
-        ProFeature.commonExam => Icons.hub_outlined,
-        ProFeature.denemeExam => Icons.view_column_outlined,
-        ProFeature.adminPanel => Icons.dashboard_customize_outlined,
-        ProFeature.bookletVariants => Icons.auto_stories_outlined,
-        ProFeature.studyTips => Icons.lightbulb_outline_rounded,
-        ProFeature.personalReview => Icons.assignment_ind_outlined,
-        ProFeature.outcomeTracking => Icons.grid_on_rounded,
-        ProFeature.wordExport => Icons.description_outlined,
-        ProFeature.lanSync => Icons.wifi_rounded,
-        ProFeature.bulkParent => Icons.forward_to_inbox_rounded,
-        ProFeature.balancedBlueprint => Icons.table_chart_outlined,
-        ProFeature.misconceptions => Icons.psychology_outlined,
-        ProFeature.parentLanguage => Icons.translate_rounded,
-        ProFeature.studyGroups => Icons.diversity_3_rounded,
-        ProFeature.mastery => Icons.military_tech_outlined,
-        ProFeature.rubrics => Icons.rule_rounded,
-        ProFeature.makeupExam => Icons.content_copy_rounded,
-        ProFeature.similarAnswers => Icons.compare_rounded,
-        ProFeature.transferFile => Icons.drive_file_move_outline,
-        ProFeature.aiQuestions => Icons.auto_awesome_outlined,
-        ProFeature.presentationLogo => Icons.slideshow_outlined,
-        ProFeature.studyRace => Icons.emoji_events_outlined,
-        ProFeature.noAds => Icons.block_rounded,
-      };
 
   @override
   Widget build(BuildContext context) => Container(
@@ -489,7 +492,7 @@ class _FeatureRow extends StatelessWidget {
               shape: BoxShape.circle,
               color: const Color(0xFF7BE0B4).withValues(alpha: 0.13),
             ),
-            child: Icon(_icon(f), color: const Color(0xFF7BE0B4), size: 21),
+            child: Icon(proFeatureIcon(f), color: const Color(0xFF7BE0B4), size: 21),
           ),
           const SizedBox(height: 10),
           Text(f.title, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 14, height: 1.25)),

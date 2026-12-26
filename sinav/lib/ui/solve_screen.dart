@@ -84,7 +84,7 @@ class _SolveScreenState extends State<SolveScreen> {
         return;
       }
       final p = ProgressScope.read(context);
-      final auto = p.solveAuto ?? SinavPro.instance.isPro;
+      final auto = p.solveAuto ?? SinavPro.instance.hasPlan;
       if (auto && revealed) _ask(SolveMode.full);
     });
   }
@@ -456,7 +456,7 @@ class _SolveScreenState extends State<SolveScreen> {
     final c = context.c;
     final pro = SinavPro.instance.isPro;
     final p = ProgressScope.of(context);
-    final auto = p.solveAuto ?? pro;
+    final auto = p.solveAuto ?? SinavPro.instance.hasPlan;
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
       child: Container(
@@ -1256,7 +1256,7 @@ class SolutionBookScreen extends StatelessWidget {
             SolveStats(progress: p, saved: entries.length),
             const SizedBox(height: 4),
             Text(
-              SinavPro.instance.isPro
+              SinavPro.instance.hasPlan
                   ? tr('Pro: {0} anlatıma kadar saklanır.', [SolutionBook.proLimit])
                   : tr('Ücretsiz sürümde son {0} anlatım saklanır; Pro\'da {1}.', [SolutionBook.freeLimit, SolutionBook.proLimit]),
               style: TextStyle(color: c.mute, fontSize: 12),

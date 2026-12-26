@@ -349,7 +349,7 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('Pro · yıllık: bütün raporlar, karneler, Drive yedeği, A–H kitapçıklar ve ayda 50 yapay zekâ sorusu.'),
       tr('Pro + Yapay Zekâ · yıllık: Pro\'nun hepsi ve ayda 300 yapay zekâ sorusu. Nottan sık soru üretenler için.'),
       tr('Sınav dönemi paketi: 3 ay Pro, tek seferlik ödeme, kendiliğinden yenilenmez.'),
-    ], tip: tr('Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 14 gün (Eylül\'de 30 gün) bütün Pro özellikleri ücretsiz denenir.')),
+    ], tip: tr('Okumak, sonuçlar ve Excel her zaman ücretsizdir. Yeni kurulumda 30 gün bütün Pro özellikleri ücretsiz denenir.')),
     GuideTopic(tr('Yapay zekâ soru hakkı ve ek paket'), [
       tr('Aylık soru hakkınız her ay yenilenir; kalan hakkınızı soru üretme ekranında görürsünüz.'),
       tr('Hakkınız bitince Netice Pro ekranındaki "Ek soru paketi" ile 200 soru alabilirsiniz. Ek paket tek seferliktir ve süresi dolmaz.'),
@@ -503,7 +503,7 @@ List<Faq> get faqs => <Faq>[
   Faq(tr('Netice Pro'), tr('Netice ücretsiz mi?'),
       tr('Evet. Kâğıt okutma, sonuçlar, temel istatistikler, sonuç listesi ve Excel her zaman ücretsizdir. Dönem raporu, öğrenci ve kazanım karneleri, karneyi veliye gönderme, Google Drive yedeği, gelişmiş grafikler ve resmi yazı başlığı Netice Pro ile açılır.')),
   Faq(tr('Netice Pro'), tr('Ücretsiz deneme var mı?'),
-      tr('Evet. Uygulamayı kurduğunuz andan itibaren 14 gün boyunca tüm Pro özellikleri ücretsizdir; kart bilgisi istenmez ve süre bitince ücret çekilmez. Eylül\'deki okula dönüş kampanyasında yeni kurulumlarda deneme 30 gündür. Kalan gün sayısını Profil > Netice Pro bölümünde görebilirsiniz.')),
+      tr('Evet. Uygulamayı kurduğunuz andan itibaren 30 gün boyunca tüm Pro özellikleri ücretsizdir; kart bilgisi istenmez ve süre bitince ücret çekilmez. Kalan gün sayısını Profil > Netice Pro bölümünde görebilirsiniz.')),
   Faq(tr('Netice Pro'), tr('Aboneliğimi nasıl iptal ederim?'),
       applePlatform ? tr('iPhone ya da iPad\'de Ayarlar > Apple hesabınız > Abonelikler bölümünden, Mac\'te App Store > hesabınız > Abonelikler bölümünden Netice Pro\'yu seçip iptal edin. Abonelik dönem sonuna kadar geçerli kalır.') : tr('Google Play > Profil > Ödemeler ve abonelikler > Abonelikler bölümünden Netice Pro\'yu seçip iptal edin. Abonelik dönem sonuna kadar geçerli kalır. Profil > Netice Pro > "Aboneliği yönet" de sizi aynı sayfaya götürür. iPhone\'da Ayarlar > Apple hesabınız > Abonelikler bölümünü kullanın.')),
   Faq(tr('Netice Pro'), tr('Telefonu değiştirdim, Pro\'m ne olacak?'),

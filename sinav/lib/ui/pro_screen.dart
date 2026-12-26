@@ -52,6 +52,23 @@ class ProScreen extends StatelessWidget {
               ]),
             ),
             if (active != null) const ProKazancKarti(),
+            if (pro.inTrial) ...[
+              const SizedBox(height: 12),
+              SCard(
+                key: const ValueKey('pro-deneme-notu'),
+                color: c.emSoft,
+                child: Row(children: [
+                  Icon(Icons.hourglass_top_rounded, color: c.accInk),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Text(
+                      '${tr('Pro denemende {0} gün kaldı. Kart istenmez, süre bitince ücret çekilmez.', [pro.trialDaysLeft])} ${tr('Denemede yapay zekâ ve stüdyo ses hakkı ücretsiz sürümdeki kadardır; Pro\'da artar.')}',
+                      style: TextStyle(color: c.ink, height: 1.4, fontWeight: FontWeight.w600),
+                    ),
+                  ),
+                ]),
+              ),
+            ],
             const SizedBox(height: 14),
             const KollukAkademiProKarti(),
             const SizedBox(height: 14),

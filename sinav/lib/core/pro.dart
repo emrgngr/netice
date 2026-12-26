@@ -9,6 +9,12 @@
 /// dalındaki surum/sinav.json dosyasına `"pro_satis": {"android": true}`
 /// (veya tüm platformlar için `"pro_satis": true`) yazılır; uygulama
 /// güncellemesi gerekmez.
+///
+/// Deneme: satış bu cihazda açıldığında [SinavPro.trialLength] boyunca Pro
+/// kartsız açılır (reklamsız, sınırsız PDF, derin çözüm). Maliyetli haklar
+/// (yapay zekâ, stüdyo ses, çözüm defteri) denemede ücretsiz sınırda kalır;
+/// bunlar için [SinavPro.isPro] değil [SinavPro.hasPlan] sorulur. Satış
+/// kapalıyken deneme başlamaz: bitince satın alacak yer olmazdı.
 library;
 
 import 'dart:async';
@@ -105,7 +111,14 @@ class SinavPro extends ChangeNotifier {
   static const bool salesBuildFlag = bool.fromEnvironment('SATIS_ACIK');
 
   /// Sürüm dosyasındaki uzaktan satış anahtarı (UpdateService doldurur).
-  bool remoteSales = false;
+  bool _remoteSales = false;
+  bool get remoteSales => _remoteSales;
+  set remoteSales(bool v) {
+    if (_remoteSales == v) return;
+    _remoteSales = v;
+    _maybeStartTrial();
+    notifyListeners();
+  }
 
   /// Windows'ta program Microsoft Store'dan (MSIX) kurulduysa true; satış
   /// Store eklentileriyle yapılır (windows/msstore köprüsü).
@@ -138,11 +151,48 @@ class SinavPro extends ChangeNotifier {
     return _plan;
   }
 
-  bool get isPro => plan != null;
+  /// Kartsız Pro denemesinin süresi.
+  static const trialLength = Duration(days: 14);
+
+  /// Denemenin başladığı an; satış açılmadan başlamaz.
+  DateTime? trialStart;
+
+  /// Deneme sonu ekranı gösterildi mi (bir kez açılır)?
+  bool trialEndSeen = false;
+
+  /// Deneme az önce başladı: ana ekran bir kez haber verir.
+  bool trialWelcomePending = false;
+
+  DateTime? get trialEnd => trialStart?.add(trialLength);
+  bool get inTrial => plan == null && trialStart != null && _now.isBefore(trialEnd!);
+  int get trialDaysLeft => inTrial ? (trialEnd!.difference(_now).inHours / 24).ceil().clamp(1, trialLength.inDays) : 0;
+
+  /// Deneme bitti, Pro alınmadı, ekran görülmedi ve satın alınabiliyor.
+  bool get trialEndDue => trialStart != null && !isPro && !trialEndSeen && salesOpen;
+
+  void _maybeStartTrial() {
+    // Daha önce Pro almış kullanıcıya ([since]) deneme verilmez.
+    if (!_loaded || !salesOpen || trialStart != null || plan != null || since != null) return;
+    trialStart = _now;
+    trialWelcomePending = true;
+    _save();
+  }
+
+  void markTrialEndSeen() {
+    trialEndSeen = true;
+    _save();
+  }
+
+  /// Satın alınmış plan var mı (deneme sayılmaz)?
+  bool get hasPlan => plan != null;
+
+  /// Pro özellikleri açık mı (satın alınmış ya da deneme)?
+  bool get isPro => hasPlan || inTrial;
   bool get adFree => isPro;
 
-  /// Sunucuya gönderilen plan adı: free, pro, pro_yz.
-  String get serverPlan => plan?.server ?? 'free';
+  /// Sunucuya gönderilen plan adı: free, deneme, pro, pro_yz. Denemede derin
+  /// çözüm ve sesle tutanak açılır, aylık hak ücretsizdeki kadardır.
+  String get serverPlan => plan?.server ?? (inTrial ? 'deneme' : 'free');
 
   int get aiLimit => plan?.aiLimit ?? aiLimitFree;
 
@@ -173,16 +223,28 @@ class SinavPro extends ChangeNotifier {
 
   StreamSubscription<List<PurchaseDetails>>? _sub;
   bool _started = false;
+  bool _loaded = false;
 
   /// Testler için.
   @visibleForTesting
-  void debugSet({ProPlan? plan, DateTime? verifiedAt, DateTime? now, bool? sales, DateTime? since}) {
+  void debugSet({ProPlan? plan, DateTime? verifiedAt, DateTime? now, bool? sales, DateTime? since, DateTime? trialStart, bool trialEndSeen = false}) {
     _plan = plan;
     this.since = since;
     _verifiedAt = verifiedAt ?? (plan != null ? DateTime.now() : null);
     _debugNow = now;
     _debugSales = sales;
+    this.trialStart = trialStart;
+    this.trialEndSeen = trialEndSeen;
+    trialWelcomePending = false;
     notifyListeners();
+  }
+
+  /// Testler için: kayıt okunmuş gibi denemeyi başlatmayı dener.
+  @visibleForTesting
+  void debugStartTrial() {
+    _loaded = true;
+    _maybeStartTrial();
+    _loaded = false;
   }
 
   Future<File> _file() async {
@@ -199,13 +261,15 @@ class SinavPro extends ChangeNotifier {
       _plan = ProPlan.byProduct('${j['urun'] ?? ''}');
       _verifiedAt = DateTime.tryParse('${j['dogrulama'] ?? ''}');
       since = DateTime.tryParse('${j['baslangic'] ?? ''}');
+      trialStart = DateTime.tryParse('${j['deneme'] ?? ''}');
+      trialEndSeen = j['deneme_sonu'] == true;
     } catch (_) {}
   }
 
   Future<void> _save() async {
     try {
       final f = await _file();
-      await f.writeAsString(jsonEncode({'urun': _plan?.productId, 'dogrulama': _verifiedAt?.toIso8601String(), 'baslangic': since?.toIso8601String()}));
+      await f.writeAsString(jsonEncode({'urun': _plan?.productId, 'dogrulama': _verifiedAt?.toIso8601String(), 'baslangic': since?.toIso8601String(), 'deneme': trialStart?.toIso8601String(), 'deneme_sonu': trialEndSeen}));
     } catch (_) {}
   }
 
@@ -214,10 +278,14 @@ class SinavPro extends ChangeNotifier {
     if (_started) return;
     _started = true;
     await _load();
+    _loaded = true;
+    _maybeStartTrial();
     notifyListeners();
     if (!kIsWeb && Platform.isWindows) {
       _msStore = await MsStore.packaged();
       if (_msStore) await _msRefresh(loadProducts: true);
+      // Uzaktan satış anahtarı Store denetiminden önce gelmiş olabilir.
+      _maybeStartTrial();
       return;
     }
     if (!platformSupported) return;
@@ -247,6 +315,7 @@ class SinavPro extends ChangeNotifier {
           if (_plan == null || plan == null || p.index >= _plan!.index || _plan == p) _plan = p;
           _verifiedAt = DateTime.now();
           since ??= _verifiedAt;
+          trialEndSeen = true;
           if (d.status == PurchaseStatus.purchased) welcomePending = true;
           message = d.status == PurchaseStatus.purchased ? tr('Pro açıldı. Teşekkürler!') : null;
           await _save();
@@ -287,6 +356,7 @@ class SinavPro extends ChangeNotifier {
         _plan = best;
         _verifiedAt = DateTime.now();
         since ??= _verifiedAt;
+        trialEndSeen = true;
         await _save();
       }
     } catch (_) {

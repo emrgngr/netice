@@ -145,7 +145,7 @@ class StudioVoice extends ChangeNotifier {
   /// Hak sayılmadan önce kullanıcıya gösterilen kural.
   static String rule(PodcastEpisode e) {
     final pro = SinavPro.instance;
-    if (!pro.isPro) {
+    if (!pro.hasPlan) {
       return tr('Bir podcasti ücretsiz olarak profesyonel stüdyo sesiyle dinle. Pro\'da konu podcastleri sınırsız, kendi notlarından ayda {0} podcast.', [SinavPro.studioLimitPro]);
     }
     if (isTopic(e)) return tr('Konu podcastleri Pro\'da sınırsız stüdyo sesle.');
@@ -244,7 +244,7 @@ class StudioVoice extends ChangeNotifier {
                   'content-type': 'application/json',
                   'x-netice-app': SinavAi.appKey,
                   'x-netice-device': p.ensureDeviceId(),
-                  'x-netice-plan': SinavPro.instance.serverPlan,
+                  'x-netice-plan': SinavPro.instance.plan?.server ?? 'free',
                 },
                 body: jsonEncode({
                   'episode': serverEpisode(e),

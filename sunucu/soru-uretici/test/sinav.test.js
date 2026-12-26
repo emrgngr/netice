@@ -82,6 +82,7 @@ test("podcast: ayrıştırma, kota, istem, temizleme", () => {
 test("plana göre aylık hak: ücretsiz 60, Pro 200, Pro + YZ 600", () => {
   assert.equal(sinavDeviceLimit({}, null), 60);
   assert.equal(sinavDeviceLimit({}, "free"), 60);
+  assert.equal(sinavDeviceLimit({}, "deneme"), 60, "Pro denemesinde hak artmaz");
   assert.equal(sinavDeviceLimit({}, "pro"), 200);
   assert.equal(sinavDeviceLimit({}, "pro_yz"), 600);
   assert.equal(sinavDeviceLimit({ SINAV_PRO_LIMIT: "250" }, "pro"), 250);
