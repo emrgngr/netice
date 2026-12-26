@@ -4,6 +4,7 @@ name: Kurum programı video sesleri
 # Kullanıcı kararı (2026-12-25): 11 dil (az, fa, ur, uz yok: multilingual_v2 desteklemiyor). Anahtarın hesap bilgisini okuma izni yok;
 # kalan krediyi (223.000, gereken 127.577) kullanıcı bildirdi. Sesler "program-sesleri" sürümünde saklanır; metni
 # değişmeyen sahne yeniden ücretlenmez.
+# 2026-12-26: neticeoptik.com reklam filminin Türkçe ve İngilizce sesi eklendi (reklam_1..6, kullanıcı onayıyla).
 on:
   push:
     branches: ['claude/program-sesleri']
@@ -22,7 +23,7 @@ jobs:
     timeout-minutes: 45
     env:
       GH_TOKEN: ${{ github.token }}
-      DILLER: tr en ar de es fr hi id pt ru zh
+      DILLER: tr en
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
     steps:
@@ -36,7 +37,7 @@ jobs:
           printf '%s\n' $DILLER | xargs -P 3 -I{} sh -c 'python3 tool/video/seslendir.py {} --programlar > log/{}.log 2>&1' || s=1
           cat log/*.log
           for d in $DILLER; do
-            n=$(ls build/video/audio/$d/ses_*.mp3 2>/dev/null | wc -l); echo "$d: $n ses"; [ "$n" = 80 ] || s=1
+            n=$(ls build/video/audio/$d/ses_*.mp3 2>/dev/null | wc -l); echo "$d: $n ses"; [ "$n" = "$(python3 -c "import json;print(len(json.load(open('tool/video/programlar_$d.json'))['sahneler']))")" ] || s=1
           done
           exit $s
       - uses: actions/upload-artifact@v4
