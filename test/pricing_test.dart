@@ -24,12 +24,6 @@ void main() {
       expect(c.daysLeft(DateTime(2026, 11, 30)), 1);
     });
 
-    test('okula dönüşte kurulana 30 gün deneme', () {
-      expect(Campaign.trialFor(DateTime(2027, 9, 5)).inDays, 30);
-      expect(Campaign.trialFor(DateTime(2027, 10, 5)).inDays, 14);
-      expect(Campaign.trialFor(null).inDays, 14);
-    });
-
     test('kampanya indirimi yıllık planlara uygulanır', () {
       final c = Campaign.current(DateTime(2026, 11, 24))!;
       final plans = ProService.plansFor(DateTime(2026, 11, 24), campaign: c);

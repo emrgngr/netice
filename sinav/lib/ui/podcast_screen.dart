@@ -439,7 +439,7 @@ class _StudioCard extends StatelessWidget {
               Icon(Icons.mic_external_on_rounded, color: c.accInk),
               const SizedBox(width: 10),
               Expanded(child: Text(tr('Stüdyo ses'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink))),
-              if (!pro.isPro) const _ProBadge(),
+              if (!pro.paid) const _ProBadge(),
               Switch(value: lib.studio, activeThumbColor: c.btn, onChanged: lib.setStudio),
             ]),
             if (lib.studio)
@@ -483,7 +483,7 @@ class _StudioCard extends StatelessWidget {
                   label: Text(st == StudioState.failed ? tr('Tekrar dene') : tr('Stüdyo sesle hazırla')),
                 ),
               ),
-            if (!pro.isPro && lib.studio)
+            if (!pro.paid && lib.studio)
               Padding(
                 padding: const EdgeInsets.only(top: 12, right: 6),
                 child: StudioProPromo(highlight: st == StudioState.failed && sv.quotaReached),

@@ -16,9 +16,6 @@ class Campaign {
   /// Yıllık planlarda ilk yıl indirimi (0 ise indirim yok).
   final double discount;
 
-  /// Kampanya döneminde ilk kez kurulan uygulamaya verilen deneme süresi.
-  final int trialDays;
-
   /// Sınav dönemi paketi öne çıkarılsın mı?
   final bool highlightTermPass;
 
@@ -35,7 +32,6 @@ class Campaign {
     required this.from,
     required this.to,
     this.discount = 0,
-    this.trialDays = 0,
     this.highlightTermPass = false,
     this.playOfferId = '',
     this.appStoreOfferCode = '',
@@ -68,11 +64,10 @@ class Campaign {
     Campaign(
       id: 'okula-donus',
       titleText: 'Okula dönüş kampanyası',
-      detailText: 'Yıllık planlarda ilk yıl %20 indirim · yeni kullanıcılara 30 gün ücretsiz deneme',
+      detailText: 'Yıllık planlarda ilk yıl %20 indirim',
       from: (9, 1),
       to: (9, 30),
       discount: 0.20,
-      trialDays: 30,
       playOfferId: 'okula-donus',
       appStoreOfferCode: 'OKUL20',
     ),
@@ -126,12 +121,5 @@ class Campaign {
       if (c.activeOn(t)) return c;
     }
     return null;
-  }
-
-  /// Uygulama [installed] gününde kurulduysa ücretsiz deneme süresi.
-  static Duration trialFor(DateTime? installed, {Duration normal = const Duration(days: 14)}) {
-    if (installed == null) return normal;
-    final c = current(installed);
-    return c != null && c.trialDays > normal.inDays ? Duration(days: c.trialDays) : normal;
   }
 }

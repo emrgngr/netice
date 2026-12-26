@@ -75,6 +75,7 @@ class HomeScreen extends StatelessWidget {
     final left = <Widget>[
       // Yeni sürüm ve mevzuat değişikliği kartları (yoksa yer kaplamaz).
       const UpdateBanner(),
+      const ProDenemeKarti(),
       const MevzuatBanner(),
       const OfficialCalendarBanner(),
       _Hero(p: p),
@@ -202,7 +203,8 @@ class _Header extends StatelessWidget {
           child: InkWell(
             borderRadius: BorderRadius.circular(40),
             onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen())),
-            child: const ProRozet(size: 11),
+            // Telefonda yer dar: kalan gün deneme kartında ve Pro ekranında yazar.
+            child: SinavPro.instance.paid || !wide ? const ProRozet(size: 11) : ProRozet(size: 11, text: tr('Pro deneme: {0} gün', [SinavPro.instance.trialDaysLeft])),
           ),
         ),
         const SizedBox(width: 8),

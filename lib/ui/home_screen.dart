@@ -1569,6 +1569,11 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
                 child: _QuickActions(onScan: () => startScanFlow(context), onNewExam: newExam),
               ),
             ),
+          if (store.trialNotice > 0)
+            SliverPadding(
+              padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 12, wide ? 28 : 16, 0),
+              sliver: const SliverToBoxAdapter(child: TrialNoticeCard()),
+            ),
           SliverToBoxAdapter(child: UpdateBanner(padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 12, wide ? 28 : 16, 0))),
           SliverPadding(
             padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 14, wide ? 28 : 16, 0),

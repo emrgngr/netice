@@ -50,6 +50,13 @@ Future<void> main() async {
   OfficialCalendar.instance.load();
   // Pro: kayıtlı durum + mağazadan geri yükleme (beklenmez).
   SinavPro.instance.start();
+  // Ücretsiz Pro denemesi ilk çalışmayla başlar.
+  void calisma() {
+    if (p.days.values.any((d) => d.active)) SinavPro.instance.noteWork();
+  }
+
+  calisma();
+  p.addListener(calisma);
   // Satın alma tamamlanınca hoş geldin ekranı bir kez açılır.
   SinavPro.instance.addListener(() {
     final pro = SinavPro.instance;

@@ -84,7 +84,8 @@ class _SolveScreenState extends State<SolveScreen> {
         return;
       }
       final p = ProgressScope.read(context);
-      final auto = p.solveAuto ?? SinavPro.instance.isPro;
+      // Denemede kendiliğinden açılmaz: aylık yapay zekâ hakkı farkında olmadan bitmesin.
+      final auto = p.solveAuto ?? SinavPro.instance.paid;
       if (auto && revealed) _ask(SolveMode.full);
     });
   }
@@ -456,7 +457,7 @@ class _SolveScreenState extends State<SolveScreen> {
     final c = context.c;
     final pro = SinavPro.instance.isPro;
     final p = ProgressScope.of(context);
-    final auto = p.solveAuto ?? pro;
+    final auto = p.solveAuto ?? SinavPro.instance.paid;
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
       child: Container(

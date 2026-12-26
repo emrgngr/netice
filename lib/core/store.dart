@@ -14,7 +14,6 @@ import '../omr/form_layout.dart';
 import '../omr/omr_reader.dart';
 import '../omr/sheet_reader.dart';
 import '../omr/template.dart';
-import 'campaigns.dart';
 import 'device_limit.dart';
 import 'doc_badges.dart';
 import 'grade_scale.dart';
@@ -184,20 +183,79 @@ class AppStore extends ChangeNotifier {
 
   /// Bilgisayar sürümünde Pro özellikleri şimdilik açık.
   /// Pro yalnız geliştirme ortamında (Linux, testler) kendiliğinden açıktır.
-  /// Windows ve Mac'te de telefondaki gibi 14 gün deneme, sonra Pro gerekir
+  /// Windows ve Mac'te de telefondaki gibi 30 gün deneme, sonra Pro gerekir
   /// (Mac: App Store aboneliği, Windows: lisans kodu).
   static bool proFreeOnThisPlatform = Platform.isLinux;
 
   /// Mağaza ekran görüntülerinde "örnek veriler" uyarısını gizlemek için.
   static bool showDemoNotice = true;
 
-  /// İlk kurulumdan itibaren 14 gün tüm Pro özellikleri ücretsiz (kart gerekmez).
+  /// Ücretsiz deneme: 30 gün boyunca tüm Pro özellikleri açık (kart gerekmez).
+  /// Süre ilk gerçek sınavla başlar; o güne kadar da Pro açıktır. Hiç sınav
+  /// eklenmezse kurulumdan [trialWait] sonra kendiliğinden başlar.
+  static const trialLength = Duration(days: 30);
+  static const trialWait = Duration(days: 30);
+
+  /// Deneme bitmeden kaç gün önce ve bittikten kaç gün sonrasına kadar özet kartı gösterilir.
+  static const trialNoticeDays = 3;
+  static const trialEndedNotice = Duration(days: 7);
+
+  /// Programın bu cihazda ilk açıldığı an.
+  DateTime? installedAt;
+
+  /// İlk gerçek sınavın eklendiği an (eski sürümlerde kurulum anı).
   DateTime? trialStart;
 
-  /// Deneme 14 gün; okula dönüş kampanyasında kurulduysa 30 gün.
-  Duration get trialLength => Campaign.trialFor(trialStart);
-  bool get inTrial => trialStart != null && DateTime.now().difference(trialStart!) < trialLength;
-  int get trialDaysLeft => !inTrial ? 0 : ((trialLength - DateTime.now().difference(trialStart!)).inHours / 24).ceil();
+  /// Süre henüz işlemiyor: ilk gerçek sınav bekleniyor.
+  bool get trialWaiting => _trialBegan == null && installedAt != null;
+
+  DateTime? get _trialBegan {
+    if (trialStart != null || installedAt == null) return trialStart;
+    final latest = installedAt!.add(trialWait);
+    return DateTime.now().isBefore(latest) ? null : latest;
+  }
+
+  DateTime? get trialEnd => _trialBegan?.add(trialLength);
+  bool get inTrial => trialWaiting || (trialEnd != null && DateTime.now().isBefore(trialEnd!));
+  int get trialDaysLeft => trialWaiting
+      ? trialLength.inDays
+      : !inTrial
+          ? 0
+          : (trialEnd!.difference(DateTime.now()).inHours / 24).ceil();
+
+  /// Gerçek (örnek olmayan) sınavlar ve onlardan okunan kâğıtlar.
+  int get realExamCount => exams.where((e) => !_isDemoExam(e.id)).length;
+  int get realSheetCount => sheets.where((s) => !_isDemoExam(s.examId)).length;
+
+  void _startTrialIfDue() {
+    if (trialStart == null && installedAt != null && realExamCount > 0) trialStart = _trialBegan ?? DateTime.now();
+  }
+
+  /// Denemede açılan Pro özellikleri ([ProFeature] adları), bitiş özeti için.
+  final List<String> trialUsed = [];
+  void noteTrialUse(String feature) {
+    if (!inTrial || adFree || trialUsed.contains(feature)) return;
+    trialUsed.add(feature);
+    _changed();
+  }
+
+  /// Kapatılan özet kartı: 0 yok, 1 "bitiyor", 2 "bitti".
+  int trialNoticeSeen = 0;
+
+  /// Gösterilecek özet kartı: 1 bitiyor, 2 bitti, 0 yok.
+  int get trialNotice {
+    final end = trialEnd;
+    if (end == null || adFree || proFreeOnThisPlatform) return 0;
+    final n = inTrial
+        ? (trialDaysLeft <= trialNoticeDays ? 1 : 0)
+        : (DateTime.now().difference(end) < trialEndedNotice ? 2 : 0);
+    return n > trialNoticeSeen ? n : 0;
+  }
+
+  void dismissTrialNotice() {
+    trialNoticeSeen = trialNotice;
+    _changed();
+  }
 
   /// Sınav dönemi paketi (3 ay, tek seferlik) bu tarihe kadar geçerli.
   DateTime? termPassUntil;
@@ -480,8 +538,8 @@ class AppStore extends ChangeNotifier {
       seedDemo();
       await save();
     }
-    if (trialStart == null) {
-      trialStart = DateTime.now();
+    if (trialStart == null && installedAt == null) {
+      installedAt = DateTime.now();
       await save();
     }
     await _loadLicense();
@@ -504,6 +562,7 @@ class AppStore extends ChangeNotifier {
   Future<void>? _saving;
 
   Future<void> save() {
+    _startTrialIfDue();
     final prev = _saving;
     final next = prev == null ? _write() : prev.catchError((_) {}).then((_) => _write());
     _saving = next;
@@ -565,6 +624,9 @@ class AppStore extends ChangeNotifier {
         if (promptedUpdate != null) 'promptedUpdate': promptedUpdate,
         'proProduct': proProduct,
         'trialStart': trialStart?.toIso8601String(),
+        if (installedAt != null) 'installedAt': installedAt!.toIso8601String(),
+        if (trialUsed.isNotEmpty) 'trialUsed': trialUsed,
+        if (trialNoticeSeen > 0) 'trialNoticeSeen': trialNoticeSeen,
         'proConfirmedAt': proConfirmedAt?.toIso8601String(),
         if (aiPlanConfirmedAt != null) 'aiPlanConfirmedAt': aiPlanConfirmedAt!.toIso8601String(),
         if (termPassUntil != null) 'termPassUntil': termPassUntil!.toIso8601String(),
@@ -619,6 +681,11 @@ class AppStore extends ChangeNotifier {
     rating = (j['rating'] as num?)?.toInt() ?? rating;
     proProduct = j['proProduct'] as String? ?? proProduct;
     trialStart = DateTime.tryParse('${j['trialStart'] ?? ''}') ?? trialStart;
+    installedAt = DateTime.tryParse('${j['installedAt'] ?? ''}') ?? installedAt;
+    trialUsed
+      ..clear()
+      ..addAll([for (final x in (j['trialUsed'] as List? ?? const [])) '$x']);
+    trialNoticeSeen = (j['trialNoticeSeen'] as num?)?.toInt() ?? 0;
     proConfirmedAt = DateTime.tryParse('${j['proConfirmedAt'] ?? ''}') ?? proConfirmedAt;
     aiPlanConfirmedAt = DateTime.tryParse('${j['aiPlanConfirmedAt'] ?? ''}') ?? aiPlanConfirmedAt;
     termPassUntil = DateTime.tryParse('${j['termPassUntil'] ?? ''}') ?? termPassUntil;
@@ -961,6 +1028,7 @@ class AppStore extends ChangeNotifier {
     final (email, name, last, auto) = (googleEmail, googleName, lastCloudBackup, cloudAuto);
     final (pp, pc, ts, aic) = (proProduct, proConfirmedAt, trialStart, aiPlanConfirmedAt);
     final (tp, lic) = (termPassUntil, license);
+    final (ia, tu, tn) = (installedAt, [...trialUsed], trialNoticeSeen);
     final (inv, ai, tc, bp) = (inviteCode, appliedInvite, thanksCode, bonusProUntil);
     final rt = [...redeemedThanks];
     final (se, ls, sb) = (syncEnabled, lastSync, Map<String, String>.of(syncBase));
@@ -977,6 +1045,11 @@ class AppStore extends ChangeNotifier {
     proConfirmedAt = pc;
     aiPlanConfirmedAt = aic;
     trialStart = ts;
+    installedAt = ia;
+    trialUsed
+      ..clear()
+      ..addAll(tu);
+    trialNoticeSeen = tn;
     termPassUntil = tp;
     license = lic;
     _pendingLicense = null;
