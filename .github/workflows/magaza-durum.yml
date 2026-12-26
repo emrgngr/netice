@@ -25,6 +25,18 @@ jobs:
           a=app_id()
           for v in call('GET',f'/apps/{a}/appStoreVersions?limit=10')['data']:
               print('DURUM', '$B', v['attributes']['platform'], v['attributes']['versionString'], v['attributes'].get('appStoreState'), v['attributes'].get('createdDate'))
+          try:
+              for g in call('GET',f'/apps/{a}/subscriptionGroups?include=subscriptions&limit=10').get('included',[]):
+                  print('ABONELIK', '$B', g['attributes'].get('productId'), g['attributes'].get('state'))
+          except Exception as e: print('ABONELIK', '$B', 'HATA', e)
+          try:
+              for g in call('GET',f'/apps/{a}/inAppPurchasesV2?limit=20')['data']:
+                  print('IAP', '$B', g['attributes'].get('productId'), g['attributes'].get('state'))
+          except Exception as e: print('IAP', '$B', 'HATA', e)
+          try:
+              for g in call('GET',f'/apps/{a}/reviewSubmissions?limit=5')['data']:
+                  print('GONDERIM', '$B', g['attributes'].get('platform'), g['attributes'].get('state'), g['attributes'].get('submittedDate'))
+          except Exception as e: print('GONDERIM', '$B', 'HATA', e)
           for b in call('GET',f'/builds?filter[app]={a}&sort=-uploadedDate&limit=4&include=preReleaseVersion')['data']:
               print('DERLEME', '$B', b['attributes']['version'], b['attributes'].get('processingState'), b['attributes'].get('uploadedDate'))
           "
