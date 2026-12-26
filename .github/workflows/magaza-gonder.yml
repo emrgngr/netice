@@ -1,0 +1,28 @@
+name: App Store durumu ve gönderimi
+
+# tool/magaza_gonder_istek.txt dosyasındaki satırları çalıştırır. Her satır:
+#   <paket kimliği> durum
+#   <paket kimliği> gonder <IOS|MAC_OS> <sürüm>
+# Gönderim satırı yalnız kullanıcının onayıyla eklenir.
+on:
+  push:
+    branches: ['claude/magaza-durum']
+    paths: ['tool/magaza_gonder_istek.txt']
+
+jobs:
+  calistir:
+    runs-on: ubuntu-latest
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          pip3 install --quiet pyjwt cryptography
+          export ASC_KEY_PATH=$RUNNER_TEMP/AuthKey.p8
+          printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$ASC_KEY_PATH"
+          while read -r BUNDLE is; do
+            [ -n "$BUNDLE" ] || continue
+            export BUNDLE; python3 tool/magaza_gonder.py $is
+          done < tool/magaza_gonder_istek.txt
