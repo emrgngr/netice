@@ -177,6 +177,19 @@ class _Header extends StatelessWidget {
   final bool wide;
   const _Header({required this.p, required this.wide});
 
+  Widget _proRozet(BuildContext context) {
+    final pro = SinavPro.instance;
+    return Tooltip(
+      message: pro.inTrial ? tr('Pro deneme: {0} gün', [pro.trialDaysLeft]) : tr('Netice Sınav Pro'),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(40),
+        onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen())),
+        // Telefonda yer dar: kalan gün deneme kartında ve Pro ekranında yazar.
+        child: pro.paid || !wide ? const ProRozet(size: 11) : ProRozet(size: 11, text: tr('Pro deneme: {0} gün', [pro.trialDaysLeft])),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final c = context.c;
@@ -196,19 +209,15 @@ class _Header extends StatelessWidget {
           ]),
         )
       else
-        const Spacer(),
-      if (SinavPro.instance.isPro) ...[
-        Tooltip(
-          message: tr('Netice Sınav Pro'),
-          child: InkWell(
-            borderRadius: BorderRadius.circular(40),
-            onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen())),
-            // Telefonda yer dar: kalan gün deneme kartında ve Pro ekranında yazar.
-            child: SinavPro.instance.paid || !wide ? const ProRozet(size: 11) : ProRozet(size: 11, text: tr('Pro deneme: {0} gün', [SinavPro.instance.trialDaysLeft])),
+        // Dar telefonda rozet kalan boşluğa sığacak kadar küçülür.
+        Expanded(
+          child: Align(
+            alignment: AlignmentDirectional.centerEnd,
+            child: SinavPro.instance.isPro ? FittedBox(fit: BoxFit.scaleDown, child: _proRozet(context)) : null,
           ),
         ),
-        const SizedBox(width: 8),
-      ],
+      if (wide && SinavPro.instance.isPro) _proRozet(context),
+      if (SinavPro.instance.isPro) const SizedBox(width: 8),
       _RoundButton(icon: Icons.swap_horiz_rounded, tooltip: tr('Sınav değiştir'), onTap: () => ExamPicker.open(context)),
       const SizedBox(width: 8),
       _RoundButton(icon: Icons.person_outline_rounded, tooltip: tr('Profil'), onTap: () => Shell.go(context, 4)),

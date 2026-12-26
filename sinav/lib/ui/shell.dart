@@ -10,6 +10,8 @@ import '../core/home_widget.dart';
 import 'kolluk_ana_sayfa.dart';
 import 'netice_kolluk_screen.dart';
 import '../core/flavor.dart';
+import '../core/pro.dart';
+import 'pro_deneme_sonu.dart';
 import 'notebook_screen.dart';
 import 'profile_screen.dart';
 import 'scope.dart';
@@ -62,12 +64,29 @@ class _ShellState extends State<Shell> {
         child: child,
       );
 
+  /// Pro denemesi bitince özet ekranı bir kez açılır; ana ekran öndeyken
+  /// gösterilir, değilse sonraki değişiklikte ya da açılışta.
+  void _proDeneme() {
+    if (!SinavPro.instance.trialEndDue) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted && (ModalRoute.of(context)?.isCurrent ?? false)) maybeShowTrialEnd(context);
+    });
+    WidgetsBinding.instance.ensureVisualUpdate();
+  }
+
+  @override
+  void dispose() {
+    SinavPro.instance.removeListener(_proDeneme);
+    super.dispose();
+  }
+
   @override
   void initState() {
     super.initState();
+    SinavPro.instance.addListener(_proDeneme);
     // Yeni sürüm ilk açıldığında "Bu sürümde yenilikler" (bir kez).
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) maybeShowWhatsNew(context, ProgressScope.read(context));
+      if (mounted) maybeShowWhatsNew(context, ProgressScope.read(context)).then((_) => _proDeneme());
       // Ana ekrandaki "Hap kartı" widget'ından açıldıysa doğrudan kart çalışması.
       HomeWidget.dinle((hedef) {
         if (hedef == 'hap' && mounted) HapCalismaScreen.open(context);

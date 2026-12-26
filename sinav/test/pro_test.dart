@@ -1,5 +1,4 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:netice_sinav/core/flavor.dart';
 import 'package:netice_sinav/core/pro.dart';
 
 void main() {
@@ -43,7 +42,7 @@ void main() {
   test('deneme: ilk çalışmaya kadar bekler, sonra süre işler', () {
     final t = DateTime(2026, 12, 1);
     final gun = SinavPro.trialLength.inDays;
-    expect(gun, AppFlavor.kolluk ? 14 : 7);
+    expect(gun, 14);
     pro.debugSet(installedAt: t, now: t.add(const Duration(days: 2)));
     expect(pro.trialWaiting, isTrue);
     expect(pro.isPro, isTrue);
@@ -74,7 +73,7 @@ void main() {
     expect(pro.serverPlan, 'free');
   });
 
-  test('deneme kartı: açık, bitiyor, bitti; satın alanda çıkmaz', () {
+  test('deneme kartı: açık, bitiyor; satın alanda çıkmaz', () {
     final t = DateTime(2026, 12, 1);
     pro.debugSet(trialStart: t, now: t.add(const Duration(days: 1)));
     expect(pro.trialNotice, 1);
@@ -83,11 +82,38 @@ void main() {
     pro.debugSet(trialStart: t, now: t.add(SinavPro.trialLength - const Duration(days: 1)));
     expect(pro.trialNotice, 2);
     pro.debugSet(trialStart: t, now: t.add(SinavPro.trialLength + const Duration(days: 1)));
-    expect(pro.trialNotice, 3);
-    pro.debugSet(trialStart: t, now: t.add(SinavPro.trialLength + const Duration(days: 8)));
     expect(pro.trialNotice, 0);
     pro.debugSet(plan: ProPlan.yearly, trialStart: t);
     expect(pro.trialNotice, 0);
     expect(pro.inTrial, isFalse);
+  });
+
+  test('deneme yalnız satış açıkken ve eski abone olmayana verilir', () {
+    pro.debugSet();
+    pro.debugOpenTrial();
+    expect(pro.isPro, isFalse, reason: 'satın alınamıyorsa deneme boşa gitmesin');
+    pro.debugSet(sales: true, since: DateTime(2026, 1, 1));
+    pro.debugOpenTrial();
+    expect(pro.isPro, isFalse, reason: 'eski abone');
+    pro.debugSet(sales: true);
+    pro.debugOpenTrial();
+    expect(pro.inTrial, isTrue);
+    expect(pro.trialWaiting, isTrue);
+    expect(pro.trialDaysLeft, 14);
+  });
+
+  test('deneme bitince ekran bir kez açılır; abone ve satışsız cihaz görmez', () {
+    final t = DateTime(2027, 1, 1);
+    final son = t.add(SinavPro.trialLength);
+    pro.debugSet(sales: true, trialStart: t, now: son.subtract(const Duration(hours: 1)));
+    expect(pro.trialEndDue, isFalse);
+    pro.debugSet(sales: true, trialStart: t, now: son);
+    expect(pro.trialEndDue, isTrue);
+    pro.markTrialEndSeen();
+    expect(pro.trialEndDue, isFalse);
+    pro.debugSet(trialStart: t, now: son);
+    expect(pro.trialEndDue, isFalse, reason: 'satış kapalı');
+    pro.debugSet(sales: true, trialStart: t, now: son, plan: ProPlan.yearly, verifiedAt: son);
+    expect(pro.trialEndDue, isFalse, reason: 'abone');
   });
 }
