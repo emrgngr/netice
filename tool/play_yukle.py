@@ -13,6 +13,7 @@ Ortam değişkeni: PLAY_SERVICE_ACCOUNT_JSON (hizmet hesabı anahtarı).
 """
 import json
 import os
+import socket
 import sys
 
 from google.oauth2 import service_account
@@ -20,6 +21,7 @@ from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
 SURE = {'com.netice.netice': ('14 gün ücretsiz deneyin', '30 gün ücretsiz deneyin')}
+socket.setdefaulttimeout(900)  # büyük paketlerin Google tarafında işlenmesi uzun sürer
 KAPSAM = ['https://www.googleapis.com/auth/androidpublisher']
 
 
