@@ -81,7 +81,7 @@ jobs:
         run: |
           B=https://d8j0ntlcm91z4.cloudfront.net/user_3HBbhHFwxHnCS5yFDPNhwCMiEXw
           mkdir -p build/video/audio/$lang
-          curl -sSf --retry 3 -o build/video/muzik.mp3 "$B/$(python3 -c "import json;print(json.load(open('tool/video/muzik.json'))['muzik'])")"
+          cp tool/video/fon_muzik.mp3 build/video/muzik.mp3
           if [ "${{ inputs.yalniz_reklam }}" != "evet" ]; then
             python3 tool/video/seslendir.py $lang --egitim
             python3 tool/video/egitim.py $lang
