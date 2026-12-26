@@ -1,11 +1,12 @@
 """App Store sürümlerinin durumunu gösterir; istenirse hazır sürümü incelemeye gönderir.
 
 python3 tool/magaza_gonder.py durum
+python3 tool/magaza_gonder.py sure30 <IOS|MAC_OS> <sürüm>   (Türkçe açıklamadaki "İlk 14 gün" metnini 30 yapar)
 python3 tool/magaza_gonder.py gonder <IOS|MAC_OS> <sürüm>
 
 Uygulama BUNDLE ortam değişkeniyle seçilir. "gonder" yalnız adı verilen sürümü,
-düzenlenebilir durumdaysa ve derlemesi bağlıysa gönderir. Fiyat, metin ve
-ürünlere dokunmaz.
+düzenlenebilir durumdaysa ve derlemesi bağlıysa gönderir. Fiyat ve ürünlere
+dokunmaz.
 """
 import os
 import sys
@@ -71,8 +72,27 @@ def gonder(platform, surum):
     summary(f'- {platform} {surum} incelemeye gönderildi, durum: {son}')
 
 
+def sure30(platform, surum):
+    aid = uygulama()
+    v = next((x for x in surumler(aid, platform) if x['attributes']['versionString'] == surum), None)
+    if v is None or v['attributes'].get('appStoreState') not in HAZIR:
+        sys.exit(f'{platform} {surum} düzenlenebilir değil.')
+    for l in call('GET', f'/appStoreVersions/{v["id"]}/appStoreVersionLocalizations?limit=50')['data']:
+        eski = l['attributes'].get('description') or ''
+        yeni = eski.replace('İlk 14 gün', 'İlk 30 gün')
+        if yeni != eski:
+            call('PATCH', f'/appStoreVersionLocalizations/{l["id"]}', {'data': {'type': 'appStoreVersionLocalizations',
+                 'id': l['id'], 'attributes': {'description': yeni}}})
+        son = call('GET', f'/appStoreVersionLocalizations/{l["id"]}')['data']['attributes'].get('description') or ''
+        if '14 gün' in son or '30 gün' not in son:
+            sys.exit(f'Açıklama beklenen gibi değil: {l["attributes"]["locale"]}')
+        summary(f'- {platform} {surum} {l["attributes"]["locale"]}: açıklamada 30 gün yazıyor')
+
+
 if __name__ == '__main__':
     if sys.argv[1:2] == ['gonder']:
         gonder(sys.argv[2], sys.argv[3])
+    elif sys.argv[1:2] == ['sure30']:
+        sure30(sys.argv[2], sys.argv[3])
     else:
         durum()

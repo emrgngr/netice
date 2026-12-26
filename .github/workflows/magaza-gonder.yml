@@ -2,6 +2,7 @@ name: App Store durumu ve gönderimi
 
 # tool/magaza_gonder_istek.txt dosyasındaki satırları çalıştırır. Her satır:
 #   <paket kimliği> durum
+#   <paket kimliği> sure30 <IOS|MAC_OS> <sürüm>
 #   <paket kimliği> gonder <IOS|MAC_OS> <sürüm>
 # Gönderim satırı yalnız kullanıcının onayıyla eklenir.
 on:
@@ -22,6 +23,7 @@ jobs:
           pip3 install --quiet pyjwt cryptography
           export ASC_KEY_PATH=$RUNNER_TEMP/AuthKey.p8
           printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$ASC_KEY_PATH"
+          set -e
           while read -r BUNDLE is; do
             [ -n "$BUNDLE" ] || continue
             export BUNDLE; python3 tool/magaza_gonder.py $is
