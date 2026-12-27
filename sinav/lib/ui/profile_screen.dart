@@ -322,8 +322,9 @@ class ProfileScreen extends StatelessWidget {
           onTap: () => launchUrl(Uri.parse('https://www.neticeoptik.com/sinav'), mode: LaunchMode.externalApplication),
         ),
         ]),
-        // Diğer sitelerimiz (Çook Tatlı Hayat, SepetMix): görselli slider kartları; Pro'da yok.
-        OtherSitesSection(hidden: SinavPro.instance.adFree, padding: const EdgeInsets.only(top: 18)),
+        // Diğer sitelerimiz (Çook Tatlı Hayat, SepetMix): görselli slider kartları; Pro alınınca
+        // yok, ücretsiz denemede görünür (Netice'deki gibi).
+        OtherSitesSection(hidden: SinavPro.instance.paid, padding: const EdgeInsets.only(top: 18)),
         const SizedBox(height: 18),
         const SocialLinks(),
         const SizedBox(height: 18),

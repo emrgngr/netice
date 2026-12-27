@@ -618,8 +618,8 @@ class _AppMenuDrawerState extends State<AppMenuDrawer> {
                     padding: const EdgeInsets.all(20),
                     child: Text(tr('Menüde bulunamadı. Yukarıdan konu ve sorularda ara.'), style: TextStyle(color: c.sub)),
                   ),
-                // Diğer sitelerimiz (Çook Tatlı Hayat, SepetMix); Pro'da yok.
-                if (_q.text.trim().isEmpty) OtherSitesMenu(hidden: SinavPro.instance.adFree),
+                // Diğer sitelerimiz (Çook Tatlı Hayat, SepetMix); Pro alınınca yok, denemede görünür.
+                if (_q.text.trim().isEmpty) OtherSitesMenu(hidden: SinavPro.instance.paid),
                 const SizedBox(height: 12),
                 const SocialLinks(showTitle: false, size: 30),
               ]),

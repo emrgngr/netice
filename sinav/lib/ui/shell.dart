@@ -13,6 +13,7 @@ import '../core/flavor.dart';
 import '../core/pro.dart';
 import 'pro_deneme_sonu.dart';
 import 'notebook_screen.dart';
+import 'other_sites.dart';
 import 'profile_screen.dart';
 import 'scope.dart';
 import 'social_links.dart';
@@ -162,18 +163,31 @@ class _ShellState extends State<Shell> {
                   padding: EdgeInsets.fromLTRB(22, 22, 22, 26),
                   child: Align(alignment: Alignment.centerLeft, child: SecretAdminTap(child: BrandLockup(height: 40))),
                 ),
-                for (var i = 0; i < _items.length; i++)
-                  _SideItem(
-                    icon: tab == i ? _items[i].$2 : _items[i].$1,
-                    label: _items[i].$3,
-                    selected: tab == i,
-                    badge: i == _defterSekmesi && wrong > 0 ? '$wrong' : null,
-                    onTap: () => go(i),
-                  ),
-                const SizedBox(height: 8),
-                _SideItem(icon: Icons.search_rounded, label: tr('Ara'), selected: false, badge: 'Ctrl F', onTap: () => SearchScreen.open(context)),
-                _SideItem(icon: Icons.menu_rounded, label: tr('Tüm menü'), selected: false, onTap: () => AppMenuDrawer.open(context)),
-                const Spacer(),
+                // Kısa pencerede menü kendi içinde kayar.
+                Expanded(
+                  child: ListView(padding: EdgeInsets.zero, children: [
+                    for (var i = 0; i < _items.length; i++)
+                      _SideItem(
+                        icon: tab == i ? _items[i].$2 : _items[i].$1,
+                        label: _items[i].$3,
+                        selected: tab == i,
+                        badge: i == _defterSekmesi && wrong > 0 ? '$wrong' : null,
+                        onTap: () => go(i),
+                      ),
+                    const SizedBox(height: 8),
+                    _SideItem(icon: Icons.search_rounded, label: tr('Ara'), selected: false, badge: 'Ctrl F', onTap: () => SearchScreen.open(context)),
+                    _SideItem(icon: Icons.menu_rounded, label: tr('Tüm menü'), selected: false, onTap: () => AppMenuDrawer.open(context)),
+                    // Diğer sitelerimiz menünün en altında (Netice bilgisayar menüsündeki gibi).
+                    if (AppFlavor.kolluk)
+                      ListenableBuilder(
+                        listenable: SinavPro.instance,
+                        builder: (context, _) => OtherSitesMenu(
+                          hidden: SinavPro.instance.paid,
+                          padding: const EdgeInsets.fromLTRB(12, 18, 12, 4),
+                        ),
+                      ),
+                  ]),
+                ),
                 const SocialLinks(showTitle: false, size: 32),
                 Padding(
                   padding: const EdgeInsets.all(16),
