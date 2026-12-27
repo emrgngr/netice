@@ -28,18 +28,18 @@ MAGAZA = {
         'ad': 'Netice Sınav', 'sayfa': 'sinav.html', 'simge': 'img/sinav/simge.png',
         'kim': 'Öğrenci ve adaylar için',
         'android': 'https://play.google.com/store/apps/details?id=com.netice.sinav',
-        # GECICI: App Store ve Microsoft Store kimlikleri gelince değiştirin.
+        # GECICI: App Store sayfası yayına girince değiştirin.
         'ios': 'https://apps.apple.com/tr/search?term=Netice%20S%C4%B1nav',
-        'windows': 'https://apps.microsoft.com/search?query=Netice%20S%C4%B1nav',
+        'windows': 'https://apps.microsoft.com/detail/9NJ1GGVR9BRV',
         'mac': 'https://apps.apple.com/tr/search?term=Netice%20S%C4%B1nav',
     },
     'kolluk': {
         'ad': 'Netice Kolluk', 'sayfa': 'netice-kolluk.html', 'simge': 'img/sinav/kolluk_simge.png',
         'kim': 'Kolluk ve askerî personel için',
         'android': 'https://play.google.com/store/apps/details?id=com.netice.kolluk',
-        # GECICI: App Store ve Microsoft Store kimlikleri gelince değiştirin.
+        # GECICI: App Store sayfası yayına girince değiştirin.
         'ios': 'https://apps.apple.com/tr/search?term=Netice%20Kolluk',
-        'windows': 'https://apps.microsoft.com/search?query=Netice%20Kolluk',
+        'windows': 'https://apps.microsoft.com/detail/9NSPBJ9XW18Z',
         'mac': 'https://apps.apple.com/tr/search?term=Netice%20Kolluk',
     },
 }
