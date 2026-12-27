@@ -6,6 +6,7 @@ import 'package:url_launcher/url_launcher.dart';
 import 'package:video_player/video_player.dart';
 
 import '../core/guide.dart';
+import '../core/pro_sinir.dart';
 import '../core/guide_content.g.dart';
 import '../core/updates.dart';
 import '../l10n/l10n.dart';
@@ -110,7 +111,22 @@ Future<void> shareGuidePdf(BuildContext context) async {
 class _HelpScreenState extends State<HelpScreen> {
   String _q = '';
   late final _sections = guideKolluk ? kollukGuideSections() : guideSections();
-  late final _faqs = guideKolluk ? kollukGuideFaqs() : guideFaqs();
+  late final _faqs = [
+    for (final f in guideKolluk ? kollukGuideFaqs() : guideFaqs())
+      // Ücretsiz sürüm sınırları açıksa "ücretli mi?" cevabı bugünkü sayıları söyler.
+      ProSinir.instance.planli && f.q == (guideKolluk ? tr('Netice Kolluk ücretli mi?') : tr('Netice Sınav ücretli mi?'))
+          ? GuideFaq(f.category, f.q, _ucretCevabi())
+          : f,
+  ];
+
+  static String _ucretCevabi() {
+    final s = ProSinir.instance;
+    return guideKolluk
+        ? tr('Hayır. Uygulama ücretsiz indirilir. Mevzuat kütüphanesi, vaka rehberi ve konu anlatımları sınırsız; günde {0} yeni soru, haftada {1} sınav provası ve ayda {2} tutanak çıktısı ücretsizdir. Netice Kolluk Pro bu sınırları ve reklamları kaldırır.',
+            [s.sinir(Kota.soru), s.sinir(Kota.deneme), s.sinir(Kota.tutanak)])
+        : tr('Hayır. Uygulama ücretsiz indirilir. Konu anlatımları, hap bilgiler ve yanlış defteri sınırsız; günde {0} yeni soru ve haftada {1} karma deneme ücretsizdir. Pro bu sınırları ve reklamları kaldırır.',
+            [s.sinir(Kota.soru), s.sinir(Kota.deneme)]);
+  }
 
   static String _norm(String s) => s
       .toLowerCase()
