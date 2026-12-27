@@ -9,12 +9,14 @@ import '../core/content.dart';
 import '../core/mevzuat.dart';
 import '../core/models.dart';
 import '../core/progress.dart';
+import '../core/pro_sinir.dart';
 import '../core/solve.dart';
 import '../core/time_alerts.dart';
 import 'time_alert_screen.dart';
 import 'solve_screen.dart';
 import 'ders_simge.dart';
 import 'konfeti.dart';
+import 'pro_kilit.dart';
 import 'community_screens.dart';
 import 'dayanak_ui.dart';
 import 'question_nav.dart';
@@ -57,6 +59,9 @@ class QuizScreen extends StatefulWidget {
   /// Sonuç ekranı gösterilmesin (ör. günlük paket kendi ekranına döner).
   final bool showResult;
 
+  /// Konu testi günlük ücretsiz soru hakkından düşmesin (yanlış defteri, günlük paket).
+  final bool haktanSay;
+
   const QuizScreen({
     super.key,
     required this.title,
@@ -67,6 +72,7 @@ class QuizScreen extends StatefulWidget {
     this.onFinished,
     this.onResult,
     this.showResult = true,
+    this.haktanSay = true,
   });
 
   @override
@@ -167,6 +173,13 @@ class _QuizScreenState extends State<QuizScreen> {
   void _choose(int o) {
     if (practice && revealed.contains(i)) return;
     if (practice && _eliminated(i).contains(o)) return;
+    if (practice && widget.haktanSay) {
+      if (!ProSinir.instance.izinVar(Kota.soru)) {
+        proKilitAc(context, Kota.soru);
+        return;
+      }
+      ProSinir.instance.kullan(Kota.soru);
+    }
     setState(() => answers[i] = answers[i] == o && !practice ? null : o);
     if (practice) {
       final q = questions[i];
@@ -335,6 +348,8 @@ class _QuizScreenState extends State<QuizScreen> {
           onClear: (scratch[i]?.isEmpty ?? true) ? null : () => setState(() => scratch[i]!.clear()),
           onClose: () => setState(() => drawing = false),
         ),
+      if (practice && widget.haktanSay)
+        const Padding(padding: EdgeInsets.symmetric(horizontal: 16), child: ProKalanSatiri(Kota.soru, esik: 10)),
       Expanded(
         // Soruyu sağa-sola kaydırarak geçiş (karalama açıkken kapalı).
         child: PageView.builder(

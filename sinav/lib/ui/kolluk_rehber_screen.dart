@@ -13,7 +13,10 @@ import 'app_menu.dart' show QuickAnswerCard;
 import 'hap_screen.dart';
 import 'mevzuat_screen.dart';
 import 'pdf_export_sheet.dart';
+import 'pro_kilit.dart';
 import 'quiz_screen.dart';
+import '../core/pro_sinir.dart';
+import '../core/progress.dart' show TestResult;
 import 'scope.dart';
 import 'soru_sayisi.dart';
 import 'theme.dart';
@@ -24,12 +27,12 @@ String _tarih(DateTime d) => '${d.day.toString().padLeft(2, '0')}.${d.month.toSt
 
 void _push(BuildContext context, Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
 
-void kollukQuiz(BuildContext context, String title, List<Question> qs, {QuizMode mode = QuizMode.practice, int? timeLimit}) {
+void kollukQuiz(BuildContext context, String title, List<Question> qs, {QuizMode mode = QuizMode.practice, int? timeLimit, void Function(TestResult r)? onResult}) {
   if (qs.isEmpty) {
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('Bu bölümde henüz soru yok.'))));
     return;
   }
-  _push(context, QuizScreen(title: title, examId: ProgressScope.read(context).activeExam, questions: qs, mode: mode, timeLimit: timeLimit));
+  _push(context, QuizScreen(title: title, examId: ProgressScope.read(context).activeExam, questions: qs, mode: mode, timeLimit: timeLimit, onResult: onResult));
 }
 
 /// Soru sayısını kullanıcı seçer (soru_sayisi.dart). [uret] seçilen sayıda soruyu üretir; [enFazla] o bölümdeki soru sayısı.
@@ -46,10 +49,12 @@ Future<void> kollukTestSec(
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('Bu bölümde henüz soru yok.'))));
     return;
   }
+  // Süreli sınav provası haftalık deneme hakkından düşer.
+  if (dakikaSoruBasi != null && (!await proHakVar(context, Kota.deneme) || !context.mounted)) return;
   final n = await soruSayisiSor(context, title: title, enFazla: enFazla, varsayilan: varsayilan, dakikaSoruBasi: dakikaSoruBasi);
   if (n == null || !context.mounted) return;
   final sure = dakikaSoruBasi == null ? null : (n * dakikaSoruBasi * 60).round().clamp(60, 24 * 3600);
-  kollukQuiz(context, title, uret(n), mode: sure == null ? QuizMode.practice : QuizMode.exam, timeLimit: sure);
+  kollukQuiz(context, title, uret(n), mode: sure == null ? QuizMode.practice : QuizMode.exam, timeLimit: sure, onResult: sure == null ? null : (_) => ProSinir.instance.kullan(Kota.deneme));
 }
 
 /// Konulardan karma test; soru sayısını kullanıcı seçer.

@@ -19,6 +19,7 @@ import 'hap_calisma_screen.dart';
 import 'hap_screen.dart';
 import 'library_screen.dart';
 import 'pro_deger_ui.dart';
+import 'pro_kilit.dart';
 import 'pro_screen.dart';
 import 'promo_card.dart';
 import 'question_bank_screen.dart';
@@ -76,6 +77,7 @@ class HomeScreen extends StatelessWidget {
       // Yeni sürüm ve mevzuat değişikliği kartları (yoksa yer kaplamaz).
       const UpdateBanner(),
       const ProDenemeKarti(),
+      const ProGecisKarti(),
       const MevzuatBanner(),
       const OfficialCalendarBanner(),
       _Hero(p: p),

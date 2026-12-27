@@ -8,7 +8,9 @@ import '../core/content.dart';
 import '../core/models.dart';
 import '../core/mevzuat.dart';
 import 'question_bank_screen.dart';
+import 'pro_kilit.dart';
 import 'quiz_screen.dart';
+import '../core/pro_sinir.dart';
 import 'score_screen.dart';
 import 'tools_screen.dart';
 import 'scope.dart';
@@ -61,7 +63,8 @@ class TestsScreen extends StatelessWidget {
                       style: TextStyle(color: Colors.white.withValues(alpha: .85), height: 1.4)),
                   const SizedBox(height: 16),
                   FilledButton.icon(
-                    onPressed: () {
+                    onPressed: () async {
+                      if (!await proHakVar(context, Kota.deneme) || !context.mounted) return;
                       final qs = mixedMock(exam.id, count);
                       Navigator.of(context).push(MaterialPageRoute(
                         builder: (_) => QuizScreen(
@@ -70,16 +73,19 @@ class TestsScreen extends StatelessWidget {
                           questions: qs,
                           mode: QuizMode.exam,
                           timeLimit: minutes * 60,
+                          onResult: (_) => ProSinir.instance.kullan(Kota.deneme),
                         ),
                       ));
                     },
                     icon: const Icon(Icons.play_arrow_rounded),
                     label: Text(tr('Denemeyi başlat')),
                   ),
+                  const ProKalanSatiri(Kota.deneme, onDark: true),
                   const SizedBox(height: 4),
                   TextButton.icon(
                     key: const ValueKey('deneme-soru-sayisi'),
                     onPressed: () async {
+                      if (!await proHakVar(context, Kota.deneme) || !context.mounted) return;
                       final title = tr('{0} karma deneme', [exam.name]);
                       final perQ = exam.minutes / math.max(1, exam.questionCount);
                       final n = await soruSayisiSor(context, title: title, enFazla: all.length, varsayilan: count, dakikaSoruBasi: perQ);
@@ -91,6 +97,7 @@ class TestsScreen extends StatelessWidget {
                           questions: mixedMock(exam.id, n),
                           mode: QuizMode.exam,
                           timeLimit: math.max(60, (n * perQ * 60).round()),
+                          onResult: (_) => ProSinir.instance.kullan(Kota.deneme),
                         ),
                       ));
                     },
@@ -118,7 +125,9 @@ class TestsScreen extends StatelessWidget {
                   icon: Icons.inventory_2_outlined,
                   tint: c.acc,
                   title: tr('Soru bankası'),
-                  text: tr('{0} soru: derse, konuya, zorluğa göre süz, istediğin kadar çöz', [fmtInt(all.length)]),
+                  text: ProSinir.instance.etkin
+                      ? tr('{0} soru: derse, konuya, zorluğa göre süz', [fmtInt(all.length)])
+                      : tr('{0} soru: derse, konuya, zorluğa göre süz, istediğin kadar çöz', [fmtInt(all.length)]),
                   onTap: () => QuestionBankScreen.open(context, examId: exam.id),
                 ),
                 FeatureTile(

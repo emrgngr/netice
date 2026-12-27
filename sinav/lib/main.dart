@@ -10,6 +10,7 @@ import 'core/kolluk_kutuphane.dart';
 import 'core/library.dart';
 import 'core/mevzuat.dart';
 import 'core/pro.dart';
+import 'core/pro_sinir.dart';
 import 'core/official_calendar.dart';
 import 'core/progress.dart';
 import 'core/updates.dart';
@@ -50,6 +51,10 @@ Future<void> main() async {
   OfficialCalendar.instance.load();
   // Pro: kayıtlı durum + mağazadan geri yükleme (beklenmez).
   SinavPro.instance.start();
+  // Ücretsiz sürüm sınırları (uzaktan açılana kadar kapalı).
+  ProSinir.instance
+    ..calismaVar = (() => p.days.values.any((d) => d.active))
+    ..load();
   // Ücretsiz Pro denemesi ilk çalışmayla başlar.
   void calisma() {
     if (p.days.values.any((d) => d.active)) SinavPro.instance.noteWork();
