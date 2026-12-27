@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-12-22T22:44:41.745905Z",
+  "guncelleme": "2026-12-27T14:51:57.000Z",
   "ayarlar": {
     "bosAlanKarti": false,
     "iletisim": "info@neticeoptik.com",
@@ -1122,6 +1122,63 @@
       "sure": 6,
       "diller": [
         "ko"
+      ]
+    },
+    {
+      "id": "n2712botk",
+      "ad": "SepetMix taktik bot · kart",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/medya/h2712_bot_k_kart.jpg",
+      "baglanti": "https://www.sepetmix.com/z-8s-mk2-gtx-pr-coyote-op-bot-TKU1732084/",
+      "bicim": "kart",
+      "sayfalar": [
+        "siniflar"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
+      ]
+    },
+    {
+      "id": "n2712botv",
+      "ad": "SepetMix taktik bot · video",
+      "tur": "video",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/medya/h2712_bot_v_kart.mp4",
+      "baglanti": "https://www.sepetmix.com/z-8s-mk2-gtx-pr-coyote-op-bot-TKU1732084/",
+      "bicim": "kart",
+      "sayfalar": [
+        "yardim"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
+      ]
+    },
+    {
+      "id": "n2712bots",
+      "ad": "SepetMix taktik bot · şerit",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/medya/h2712_bot_s_serit.jpg",
+      "baglanti": "https://www.sepetmix.com/z-8s-mk2-gtx-pr-coyote-op-bot-TKU1732084/",
+      "bicim": "serit",
+      "sayfalar": [
+        "yardim"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "diller": [
+        "tr"
+      ],
+      "ulkeler": [
+        "TR"
       ]
     }
   ]
