@@ -47,10 +47,10 @@ MAGAZA = {
 # Kurum programları (altbilgide ikinci bant). 'windows' boşken "Microsoft Store'da yakında" yazar ve kart
 # programın sayfasına gider. Program mağazada herkese açılınca adresini yazıp menu.py'yi çalıştırın: resmî rozet çıkar.
 KURUM_MAGAZA = [
-    {'ad': 'Netice Kitabe', 'sayfa': 'kitabe.html', 'simge': 'img/kurum/kitabe_simge.png', 'is': 'Kütüphane ve kitap takibi', 'windows': ''},
-    {'ad': 'Netice Künye', 'sayfa': 'kunye.html', 'simge': 'img/kurum/kunye_simge.png', 'is': 'Öğrenci bilgi sistemi', 'windows': ''},
-    {'ad': 'Netice Mihman', 'sayfa': 'mihman.html', 'simge': 'img/kurum/mihman_simge.png', 'is': 'Ziyaretçi ve kapı kaydı', 'windows': ''},
-    {'ad': 'Netice Nizam', 'sayfa': 'nizam.html', 'simge': 'img/kurum/nizam_simge.png', 'is': 'Nöbet yazımı ve çizelge', 'windows': ''},
+    {'ad': 'Netice Kitabe', 'sayfa': 'kitabe.html', 'simge': 'img/kurum/kitabe_simge.png', 'is': 'Kütüphane ve kitap takibi', 'windows': 'https://apps.microsoft.com/detail/9P991P83QBBS'},
+    {'ad': 'Netice Künye', 'sayfa': 'kunye.html', 'simge': 'img/kurum/kunye_simge.png', 'is': 'Öğrenci bilgi sistemi', 'windows': 'https://apps.microsoft.com/detail/9PNCSB6B81KN'},
+    {'ad': 'Netice Mihman', 'sayfa': 'mihman.html', 'simge': 'img/kurum/mihman_simge.png', 'is': 'Ziyaretçi ve kapı kaydı', 'windows': 'https://apps.microsoft.com/detail/9NRMQ44DKZMS'},
+    {'ad': 'Netice Nizam', 'sayfa': 'nizam.html', 'simge': 'img/kurum/nizam_simge.png', 'is': 'Nöbet yazımı ve çizelge', 'windows': 'https://apps.microsoft.com/detail/9MWBS6WMX8HN'},
 ]
 
 # (anahtar, rozet görseli, mağaza adı) — sıra: App Store, Google Play, Microsoft Store, Mac App Store

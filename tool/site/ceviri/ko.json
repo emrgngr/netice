@@ -3291,10 +3291,6 @@
   "tr": "<b>Silme:</b> Kurumun belirlediği saklama süresi dolan kayıtlar kendiliğinden silinir; kayıtlar programın içinden de silinebilir. Program kaldırılınca kayıt klasörü bilgisayarda kalır; klasörü siz silersiniz.",
   "c": "<b>삭제:</b> 기관이 정한 보관 기간이 지난 기록은 자동으로 삭제되며, 프로그램 안에서도 삭제할 수 있습니다. 프로그램을 제거해도 기록 폴더는 컴퓨터에 남으며, 직접 삭제하셔야 합니다."
  },
- "b53d251259219ade": {
-  "c": "기관용인 이 두 프로그램에서는 귀 기관이 기록을 입력하고 관리합니다. 기록은 프로그램이 설치된 컴퓨터에 저장되고 기관이 원하면 기관 네트워크의 예비 컴퓨터에도 저장되며 당사나 클라우드 서비스로 전송되지 않습니다. 사용 통계, 광고 ID, 위치는 수집하지 않습니다.",
-  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
- },
  "81e8cc2824ad5774": {
   "c": "<a class=\"btn primary\" href=\"indir.html\">다운로드 센터</a><a class=\"btn ghost\" href=\"masaustu.html\">데스크톱 프로그램</a>",
   "tr": "<a class=\"btn primary\" href=\"indir.html\">İndirme merkezi</a><a class=\"btn ghost\" href=\"masaustu.html\">Masaüstü programlar</a>"
@@ -6526,5 +6522,101 @@
  "27cb791340945fbf": {
   "tr": "Nöbet yazımı ve çizelge",
   "c": "당직과 근무표"
+ },
+ "a6632d6c4c0d290c": {
+  "tr": "Netice Mihman: giriş, randevu ve kart",
+  "c": "Netice Mihman: 출입, 예약, 카드"
+ },
+ "f4d31ecbf930bee1": {
+  "tr": "Netice Nizam: adil dağıtım ve liste",
+  "c": "Netice Nizam: 공정한 배정과 명단"
+ },
+ "eabeba87271b1b2a": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#fiyat\">Fiyat ve lisans</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store에서 다운로드</a><a class=\"btn ghost\" href=\"#fiyat\">가격과 라이선스</a>"
+ },
+ "5fd56ffc8fda8686": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store에서 다운로드</a>"
+ },
+ "ffb2a8813c7e352c": {
+  "tr": "Microsoft Store’dan kurup 30 gün deneyin. Sorunuz olursa bize yazın.",
+  "c": "Microsoft Store에서 설치해 30일 동안 써 보세요. 궁금한 점이 있으면 문의해 주세요."
+ },
+ "8e0e3719e6ef45d4": {
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Kitabe\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp'tan yazın</a>",
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Kitabe\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp으로 문의</a>"
+ },
+ "f579634c808d88e6": {
+  "tr": "Netice Kitabe'yi Microsoft Store'dan indirin",
+  "c": "Microsoft Store에서 Netice Kitabe 다운로드"
+ },
+ "23ddd67d4152ceb1": {
+  "tr": "Netice Künye'yi Microsoft Store'dan indirin",
+  "c": "Microsoft Store에서 Netice Künye 다운로드"
+ },
+ "6b141e9239b5d5ef": {
+  "tr": "Netice Mihman'ı Microsoft Store'dan indirin",
+  "c": "Microsoft Store에서 Netice Mihman 다운로드"
+ },
+ "2c6eec16856a7704": {
+  "tr": "Netice Nizam'ı Microsoft Store'dan indirin",
+  "c": "Microsoft Store에서 Netice Nizam 다운로드"
+ },
+ "c391e76577e1aece": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#fiyat\">Fiyat ve lisans</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store에서 다운로드</a><a class=\"btn ghost\" href=\"#fiyat\">가격과 라이선스</a>"
+ },
+ "bf06915aec5df3bc": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store에서 다운로드</a>"
+ },
+ "3daa2b98bb66617a": {
+  "tr": "Okul, kamu kurumu, fabrika, ofis, hastane ve siteler için internetsiz çalışan ziyaretçi kayıt programı: giriş, çıkış, randevu, süreli kart, paket ve tahliye listesi.",
+  "c": "학교, 공공기관, 공장, 사무실, 병원, 주거 단지를 위한 인터넷 없이 작동하는 방문자 기록 프로그램: 입장, 퇴장, 예약, 장기 출입증, 택배, 대피 명단."
+ },
+ "c16423403bfaf4a8": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9NRMQ44DKZMS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9NRMQ44DKZMS\" rel=\"noopener\" target=\"_blank\">Microsoft Store에서 다운로드</a><a class=\"btn ghost\" href=\"#ekranlar\">화면 보기</a>"
+ },
+ "2452ad7da00e329d": {
+  "tr": "Pro’nun bütün özelliklerini 30 gün deneyebilirsiniz. Lisans almazsanız ücretsiz sürümle devam edersiniz.",
+  "c": "Pro의 모든 기능을 30일 동안 써 볼 수 있습니다. 라이선스를 사지 않으면 무료 버전을 계속 사용합니다."
+ },
+ "28eb24f46903bcc5": {
+  "tr": "<b translate=\"no\">98,99 USD</b><span>yıllık, diğer ülkelerde</span>",
+  "c": "<b translate=\"no\">98,99 USD</b><span>연간, 그 외 국가</span>"
+ },
+ "fdfd897a3b4558c6": {
+  "tr": "Başlamadan önce",
+  "c": "시작하기 전에"
+ },
+ "b157e07a5fc5cd51": {
+  "tr": "Kurumunuza uygun olup olmadığına birlikte bakabiliriz.",
+  "c": "기관에 맞는지 함께 살펴볼 수 있습니다."
+ },
+ "1b967f5e25da2c71": {
+  "tr": "Evet. Program bir bilgisayara kurulur, diğer kapılar kurum ağından tarayıcıyla girer. “Ayarlar › Kurum ağı” sayfasından açılır. Bu, Pro özelliğidir.",
+  "c": "네. 프로그램은 컴퓨터 한 대에 설치하고 다른 출입구는 내부망에서 브라우저로 접속합니다. “설정 › 기관 네트워크” 페이지에서 켭니다. 이것은 Pro 기능입니다."
+ },
+ "c2b06b4a4de87c5b": {
+  "tr": "Evet. Bilgisayarlar birbirine yalnız kurum ağı üzerinden bağlanır, kayıtlar ana bilgisayarda kalır. Kurmadan ve ağ erişimini açmadan önce bilgi işlem biriminizin yazılı onayını alın. Pro lisansı Microsoft Store’dan alındığı için ana bilgisayarın lisans alınırken ve denetlenirken internete bağlanması gerekir.",
+  "c": "네. 컴퓨터는 기관 내부망으로만 서로 연결되고 기록은 주 컴퓨터에 남습니다. 설치하고 네트워크 접속을 열기 전에 전산 부서의 서면 승인을 받으세요. Pro 라이선스는 Microsoft Store에서 구매하므로 구매와 확인 때 주 컴퓨터에 인터넷이 필요합니다."
+ },
+ "c14e70725e5c3ac6": {
+  "tr": "Güvenlik, okul, hastane, fabrika ve belediye birimleri için internetsiz çalışan nöbet programı: adil dağıtım, mazeret, değişim onayı ve imzaya hazır liste.",
+  "c": "경비, 학교, 병원, 공장, 지자체 부서를 위한 인터넷 없이 작동하는 당직 프로그램: 공정한 배정, 부재, 교대 승인, 서명할 수 있는 명단."
+ },
+ "7e55ae89b99fe787": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9MWBS6WMX8HN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9MWBS6WMX8HN\" rel=\"noopener\" target=\"_blank\">Microsoft Store에서 다운로드</a><a class=\"btn ghost\" href=\"#ekranlar\">화면 보기</a>"
+ },
+ "0aefdad415623b20": {
+  "tr": "<b>Dört program da Microsoft Store’da.</b>",
+  "c": "<b>네 프로그램 모두 Microsoft Store에 있습니다.</b>"
+ },
+ "97769e735b237ab1": {
+  "tr": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>Bir kapı için ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>Tek bilgisayarda ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a>",
+  "c": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>출입구 한 곳은 무료. Pro는 30일 동안 체험할 수 있습니다.</span><span class=\"ku-ok\">무료와 Pro의 차이 →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>컴퓨터 한 대는 무료. Pro는 30일 동안 체험할 수 있습니다.</span><span class=\"ku-ok\">무료와 Pro의 차이 →</span></a>"
  }
 }

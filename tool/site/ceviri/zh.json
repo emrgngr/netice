@@ -280,8 +280,8 @@
   "tr": "Nöbet dağıtımı, mazeret, değişim ve liste"
  },
  "08dddbb026d2fc13": {
-  "c": "有用户管理权限的人可以为您设置新密码。如果所有人都无法登录，请在安装程序的计算机上点击 “忘记密码”。",
-  "tr": "O gün kurallara uyan kimse kalmadığı için. Boş yere basınca herkesin neden uygun olmadığını görürsünüz. Birini yine de seçebilir ya da kuralı gevşetebilirsiniz."
+  "tr": "O gün kurallara uyan kimse kalmadığı için. Boş yere basınca herkesin neden uygun olmadığını görürsünüz. Birini yine de seçebilir ya da kuralı gevşetebilirsiniz.",
+  "c": "因为当天没有符合规则的人。点击空位可以看到每个人不合适的原因。您仍然可以选择某个人，或放宽规则。"
  },
  "08e2199f4d837fcf": {
   "c": "每月 600 次 AI 额度",
@@ -800,8 +800,8 @@
   "tr": "Raporlar ve görevli hesapları"
  },
  "1dd3f7f210a67b2c": {
-  "c": "新来的人会被排太多班吗？",
-  "tr": "Hangi kurumlar kullanabilir?"
+  "tr": "Hangi kurumlar kullanabilir?",
+  "c": "哪些单位可以使用？"
  },
  "1dd5dfd7a3ece42f": {
   "c": "<a class=\"btn primary\" href=\"#programlar\">选择程序</a><a class=\"btn ghost\" href=\"#kurulum\">如何安装？</a>",
@@ -920,8 +920,8 @@
   "tr": "p &lt; 0,30 olan sorular hangi konuda toplanıyor? O konuyu yeniden işleyin."
  },
  "20d15c3a74700f33": {
-  "c": "可以在其他语言或国家使用吗？",
-  "tr": "Personelin hesabı olmadan da kullanabilir miyiz?"
+  "tr": "Personelin hesabı olmadan da kullanabilir miyiz?",
+  "c": "员工没有账号也能用吗？"
  },
  "20fec693bedf80e4": {
   "c": "基本报表",
@@ -1512,8 +1512,8 @@
   "tr": "Netice Sınav logosu"
  },
  "390b7a17085de52e": {
-  "c": "登记其不能值班，然后点击显示为红色的值班，选择列表中的第一个人。如果值班表已发布，请填写原因。",
-  "tr": "Evet. Ülkeyi seçince hafta sonu ve haftanın ilk günü ona göre gelir. Program on beş dilde kullanılır. Resmî tatilleri takvim dosyasından alır ya da elle eklersiniz."
+  "tr": "Evet. Ülkeyi seçince hafta sonu ve haftanın ilk günü ona göre gelir. Program on beş dilde kullanılır. Resmî tatilleri takvim dosyasından alır ya da elle eklersiniz.",
+  "c": "可以。选择国家后，周末和每周第一天会随之调整。程序支持十五种语言。法定假日可从日历文件导入，也可手动添加。"
  },
  "3911f4198b55bb0f": {
   "c": "不需要。主题、讲解、题目和模拟考试都免费。可选的 Pro 去除广告并开放分步解题和录音室语音：每月 59 TL，每年 349 TL。",
@@ -1780,8 +1780,8 @@
   "tr": "<span>Cami ve kültür merkezi kitaplığı</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-k\" href=\"kitabe.html\" translate=\"no\">Kitabe</a></span>"
  },
  "456c880bc4e78eac": {
-  "c": "有人在月中不能值班，怎么办？",
-  "tr": "Türkiye dışında kullanılabilir mi?"
+  "tr": "Türkiye dışında kullanılabilir mi?",
+  "c": "可以在土耳其以外使用吗？"
  },
  "4596304a69deef20": {
   "c": "<a href=\"#ogretmen\">教师</a>",
@@ -2344,8 +2344,8 @@
   "tr": "Barkod etiketlerini yazdırıp yapıştırın. Ödünç ve iade için kitabı okutmanız yeter."
  },
  "5c71478a80614669": {
-  "c": "有人脸或指纹识别吗？",
-  "tr": "Barkod okuyucu şart mı?"
+  "tr": "Barkod okuyucu şart mı?",
+  "c": "必须使用条码扫描器吗？"
  },
  "5cb3f3e24ad0877c": {
   "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Mihman\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">通过 WhatsApp 联系</a>",
@@ -2680,8 +2680,8 @@
   "tr": "KPSS, YKS, LGS, ALES, DGS ve YDS kuralları; netinizi anında bulan ücretsiz araç."
  },
  "69c0d479ad217aa8": {
-  "c": "我们丢失了恢复码。",
-  "tr": "Yeni gelen kişiye çok nöbet yazılır mı?"
+  "tr": "Yeni gelen kişiye çok nöbet yazılır mı?",
+  "c": "新来的人会被排太多班吗？"
  },
  "6a1e9c098bc16147": {
   "c": "<b>简而言之</b>在普通 A4 纸上按 100% 比例打印答题卡，放在平整、光线充足的表面上，拿稳摄像头使四个角的方块都可见。Netice 会自动找到、摆正并读取答题卡，读不出时会告诉您原因。",
@@ -2956,8 +2956,8 @@
   "tr": "Netice Sınav dershane ve okul"
  },
  "75f13a2a8083a487": {
-  "c": "需要扣留证件吗？",
-  "tr": "Kurumumuzun ağı internete kapalı. Program çalışır mı?"
+  "tr": "Kurumumuzun ağı internete kapalı. Program çalışır mı?",
+  "c": "我们单位的网络不连接互联网，程序能用吗？"
  },
  "75fe14082e9625fb": {
   "c": "无论在哪个国家，只要有图书馆或学生，任何机构和部门都适用。Netice Kitabe 和 Netice Künye 以您的名称和徽标打开；记录保存在安装它们的电脑上。",
@@ -3016,8 +3016,8 @@
   "tr": "Netice Kitabe ve Netice Künye ilk açılışta kurum ve birim adınızı, logonuzu ve renginizi sorar. Ekranlar ve belgeler bu bilgilerle çıkar; sonradan ayarlardan değiştirirsiniz."
  },
  "774c7ff83cd9ff1c": {
-  "c": "停电会丢失记录吗？",
-  "tr": "Eski nöbet sayılarımız Excel’de. Hesaba katılır mı?"
+  "tr": "Eski nöbet sayılarımız Excel’de. Hesaba katılır mı?",
+  "c": "以前的值班次数在 Excel 里，能计算进去吗？"
  },
  "775cd4d47c8eab6f": {
   "c": "Netice 电脑程序中各题的正确率、难度和区分度",
@@ -3291,10 +3291,6 @@
   "tr": "<b>Silme:</b> Kurumun belirlediği saklama süresi dolan kayıtlar kendiliğinden silinir; kayıtlar programın içinden de silinebilir. Program kaldırılınca kayıt klasörü bilgisayarda kalır; klasörü siz silersiniz.",
   "c": "<b>删除：</b>超过机构设定保存期限的记录会自动删除，也可在软件内删除。卸载软件后，记录文件夹仍留在电脑上，由您自行删除。"
  },
- "b53d251259219ade": {
-  "c": "在这两款面向机构的程序中，记录由贵机构录入和管理。记录保存在安装程序的电脑上；如机构需要，也会保存在机构自己网络中的备用电脑上，不会发送给我们或任何云服务。我们不收集使用统计、广告标识符或位置信息。",
-  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
- },
  "81e8cc2824ad5774": {
   "c": "<a class=\"btn primary\" href=\"indir.html\">下载中心</a><a class=\"btn ghost\" href=\"masaustu.html\">桌面程序</a>",
   "tr": "<a class=\"btn primary\" href=\"indir.html\">İndirme merkezi</a><a class=\"btn ghost\" href=\"masaustu.html\">Masaüstü programlar</a>"
@@ -3308,8 +3304,8 @@
   "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">Görüşme isteyin</a><a class=\"btn ghost\" href=\"#kimler\">Size uyanı bulun</a>"
  },
  "82d4ea85baeff75f": {
-  "c": "不会。其份额从入职日期起计算。",
-  "tr": "Nöbet ya da vardiya tutulan her yer. Eğitim merkezi, okul, hastane servisi, fabrika, güvenlik birimi, otel ve çağrı merkezi için hazır düzenlerden birini seçip kendinize göre değiştirirsiniz."
+  "tr": "Nöbet ya da vardiya tutulan her yer. Eğitim merkezi, okul, hastane servisi, fabrika, güvenlik birimi, otel ve çağrı merkezi için hazır düzenlerden birini seçip kendinize göre değiştirirsiniz.",
+  "c": "凡是需要值班或轮班的地方都可以。从培训中心、学校、医院科室、工厂、安保部门、酒店和呼叫中心的现成方案中选择一个，再按需要修改。"
  },
  "82dddb60467d26a3": {
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">免费下载</a><a class=\"btn ghost\" href=\"#ornekler\">示例答题卡</a>",
@@ -4548,8 +4544,8 @@
   "tr": "Her gün gelene her gün form yok"
  },
  "b4c1d7f94cc87197": {
-  "c": "可以，支持十五种语言。在 “值班安排 › 周末与假日” 中选择国家。各国的个人数据规定不同，请咨询法务部门。",
-  "tr": "Evet. Nöbeti tek kişi yazıp listeyi yazdırabilir. Hesap, yalnız kişilerin kendi nöbetlerini ekranda görmesi ve istek göndermesi için gerekir."
+  "tr": "Evet. Nöbeti tek kişi yazıp listeyi yazdırabilir. Hesap, yalnız kişilerin kendi nöbetlerini ekranda görmesi ve istek göndermesi için gerekir.",
+  "c": "可以。一个人就能排班并打印名单。只有当员工要在屏幕上查看自己的值班并提交申请时，才需要账号。"
  },
  "b4c719e7c45bec55": {
   "c": "记录存于本机并加密",
@@ -4728,8 +4724,8 @@
   "tr": "Gerçek öğrenci bilgisi girmeden önce ne yapmalıyız?"
  },
  "bac9122e506b15f1": {
-  "c": "请在 “设置 › 备份与数据” 中获取新的恢复码，并立即备份。",
-  "tr": "Program kimliğin alınmasını istemez. Kimlik görülür, numarası yazılır ve hemen geri verilir. Fotokopi ya da fotoğraf saklanmaz."
+  "tr": "Program kimliğin alınmasını istemez. Kimlik görülür, numarası yazılır ve hemen geri verilir. Fotokopi ya da fotoğraf saklanmaz.",
+  "c": "不需要。查看证件、输入号码后立即归还，不保留复印件或照片。"
  },
  "bb74f69d7abc8761": {
   "c": "按总分对答题卡排序。",
@@ -4824,8 +4820,8 @@
   "tr": "İnternet gerekir mi?"
  },
  "be6d9c1b26e6e3b4": {
-  "c": "没有。程序不收集生物特征数据。",
-  "tr": "Hayır. Kart numarasını elle yazabilirsiniz. Klavye gibi çalışan ve Code 128 okuyan bir okuyucu, ayar yapmadan kullanılabilir."
+  "tr": "Hayır. Kart numarasını elle yazabilirsiniz. Klavye gibi çalışan ve Code 128 okuyan bir okuyucu, ayar yapmadan kullanılabilir.",
+  "c": "不必，可以手动输入号码。像键盘一样工作并能读取 Code 128 的扫描器无需设置。"
  },
  "bec3df2b221837d2": {
   "c": "不会。在 YDS 和 e-YDS 中错题不抵扣对题；净分等于答对题数。",
@@ -4888,8 +4884,8 @@
   "tr": "<b translate=\"no\">1.990 TL</b><span>yıllık, Türkiye’de</span>"
  },
  "c356cec9b60b4971": {
-  "c": "我们丢失了恢复码。",
-  "tr": "Kimliği alıp saklamamız gerekiyor mu?"
+  "tr": "Kimliği alıp saklamamız gerekiyor mu?",
+  "c": "需要扣留证件吗？"
  },
  "c36888486cf033d5": {
   "c": "程序如何更新？",
@@ -5220,8 +5216,8 @@
   "tr": "Okul, kamu kurumu, fabrika, ofis, hastane ve siteler için internetsiz çalışan ziyaretçi kayıt programı: giriş, çıkış, randevu, süreli kart, paket ve tahliye listesi. Hazırlanıyor."
  },
  "d007334a857e4177": {
-  "c": "已保存的内容会立即写入磁盘，只有尚未保存的表单会丢失。",
-  "tr": "Evet. Eski çizelgeleri “Excel’den al” ile yükleyin ya da kişinin sayfasına önceki nöbet sayısını yazın."
+  "tr": "Evet. Eski çizelgeleri “Excel’den al” ile yükleyin ya da kişinin sayfasına önceki nöbet sayısını yazın.",
+  "c": "可以。从 Excel 导入旧的值班表，或在该人员的页面填写以前的值班次数。"
  },
  "d015677b66f66afd": {
   "c": "课程讲解、要点速记和附解析的题目",
@@ -5724,8 +5720,8 @@
   "tr": "Excel listesi yetmiyor mu?"
  },
  "e58a2e185cc5ce91": {
-  "c": "我忘记了密码。",
-  "tr": "Program neden bir yeri boş bıraktı?"
+  "tr": "Program neden bir yeri boş bıraktı?",
+  "c": "程序为什么留了一个空位？"
  },
  "e5e0c2cd9a68169b": {
   "c": "最后更新：2026 年 12 月 21 日。简而言之：Netice 不要求注册账户，不会把学生数据发送到自己的服务器，所有数据都保存在您的设备上。",
@@ -6144,8 +6140,8 @@
   "tr": "Formu yazdırın, telefonla okutun, analizi ve karneyi paylaşın. Ücretsiz, kayıt gerekmez."
  },
  "f56651586b735df8": {
-  "c": "必须使用条码扫描器吗？",
-  "tr": "Başka bir ülkede kullanabilir miyiz?"
+  "tr": "Başka bir ülkede kullanabilir miyiz?",
+  "c": "可以在其他国家使用吗？"
  },
  "f589605b6ed007e7": {
   "c": "这些程序也有手机和平板应用",
@@ -6164,8 +6160,8 @@
   "tr": "Kendi kütüphanenizin programı gibi"
  },
  "f6244416d85d5e84": {
-  "c": "不必，可以手动输入号码。像键盘一样工作并能读取 Code 128 的扫描器无需设置。",
-  "tr": "Evet. “Ayarlar › Kurum” sayfasında ülkeyi seçin. Tarih ve saat yazımı, haftanın ilk günü, kâğıt boyutu ve kimlik belgesi türleri ona göre değişir. Kişisel veri kuralları her ülkede ayrıdır, aydınlatma metnini kendi hukuk biriminize yazdırın."
+  "tr": "Evet. “Ayarlar › Kurum” sayfasında ülkeyi seçin. Tarih ve saat yazımı, haftanın ilk günü, kâğıt boyutu ve kimlik belgesi türleri ona göre değişir. Kişisel veri kuralları her ülkede ayrıdır, aydınlatma metnini kendi hukuk biriminize yazdırın.",
+  "c": "可以。请在单位设置页面选择国家。日期和时间写法、每周第一天、纸张大小和证件类型会随之调整。各国的个人数据规定不同，告知文本请由贵单位法务部门撰写。"
  },
  "f62eb22846a98d32": {
   "c": "考试报告、成绩单、班级对比等；PDF 格式。",
@@ -6388,8 +6384,8 @@
   "tr": "Pro ile açılanlar: e-posta ve SMS hatırlatmaları, ayrıntılı istatistik, toplu belge, birden çok bilgisayar ve görevli, okuyucu sayfası."
  },
  "fdb11ec5a0798954": {
-  "c": "请在 “设置 › 备份与数据” 中获取新的恢复码，并立即备份。",
-  "tr": "Hayır. Payı göreve başlama tarihinden sonra hesaplanır."
+  "tr": "Hayır. Payı göreve başlama tarihinden sonra hesaplanır.",
+  "c": "不会。其份额从入职日期起计算。"
  },
  "fdc57bea3dc10b5c": {
   "c": "在一般课堂考试中，0.30 到 0.70 视为中等难度。高于 0.70 为容易题，低于 0.30 为难题。如果目的是选拔，平均难度在 0.50 左右能提高区分度。",
@@ -6530,5 +6526,101 @@
  "27cb791340945fbf": {
   "tr": "Nöbet yazımı ve çizelge",
   "c": "值班与排班表"
+ },
+ "a6632d6c4c0d290c": {
+  "tr": "Netice Mihman: giriş, randevu ve kart",
+  "c": "Netice Mihman：登记、预约与访客卡"
+ },
+ "f4d31ecbf930bee1": {
+  "tr": "Netice Nizam: adil dağıtım ve liste",
+  "c": "Netice Nizam：公平分配与名单"
+ },
+ "eabeba87271b1b2a": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#fiyat\">Fiyat ve lisans</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">从 Microsoft Store 下载</a><a class=\"btn ghost\" href=\"#fiyat\">价格与许可证</a>"
+ },
+ "5fd56ffc8fda8686": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">从 Microsoft Store 下载</a>"
+ },
+ "ffb2a8813c7e352c": {
+  "tr": "Microsoft Store’dan kurup 30 gün deneyin. Sorunuz olursa bize yazın.",
+  "c": "从 Microsoft Store 安装并试用 30 天。如有疑问，请给我们写信。"
+ },
+ "8e0e3719e6ef45d4": {
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Kitabe\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp'tan yazın</a>",
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Kitabe\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">通过 WhatsApp 联系</a>"
+ },
+ "f579634c808d88e6": {
+  "tr": "Netice Kitabe'yi Microsoft Store'dan indirin",
+  "c": "在 Microsoft Store 下载 Netice Kitabe"
+ },
+ "23ddd67d4152ceb1": {
+  "tr": "Netice Künye'yi Microsoft Store'dan indirin",
+  "c": "在 Microsoft Store 下载 Netice Künye"
+ },
+ "6b141e9239b5d5ef": {
+  "tr": "Netice Mihman'ı Microsoft Store'dan indirin",
+  "c": "在 Microsoft Store 下载 Netice Mihman"
+ },
+ "2c6eec16856a7704": {
+  "tr": "Netice Nizam'ı Microsoft Store'dan indirin",
+  "c": "在 Microsoft Store 下载 Netice Nizam"
+ },
+ "c391e76577e1aece": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#fiyat\">Fiyat ve lisans</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">从 Microsoft Store 下载</a><a class=\"btn ghost\" href=\"#fiyat\">价格与许可证</a>"
+ },
+ "bf06915aec5df3bc": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">从 Microsoft Store 下载</a>"
+ },
+ "3daa2b98bb66617a": {
+  "tr": "Okul, kamu kurumu, fabrika, ofis, hastane ve siteler için internetsiz çalışan ziyaretçi kayıt programı: giriş, çıkış, randevu, süreli kart, paket ve tahliye listesi.",
+  "c": "面向学校、公共机构、工厂、办公室、医院和住宅区的离线访客登记软件：进出、预约、长期通行证、包裹与疏散名单。"
+ },
+ "c16423403bfaf4a8": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9NRMQ44DKZMS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9NRMQ44DKZMS\" rel=\"noopener\" target=\"_blank\">从 Microsoft Store 下载</a><a class=\"btn ghost\" href=\"#ekranlar\">查看界面</a>"
+ },
+ "2452ad7da00e329d": {
+  "tr": "Pro’nun bütün özelliklerini 30 gün deneyebilirsiniz. Lisans almazsanız ücretsiz sürümle devam edersiniz.",
+  "c": "您可以试用 Pro 全部功能 30 天。不购买许可证，可继续使用免费版。"
+ },
+ "28eb24f46903bcc5": {
+  "tr": "<b translate=\"no\">98,99 USD</b><span>yıllık, diğer ülkelerde</span>",
+  "c": "<b translate=\"no\">98,99 USD</b><span>每年，其他国家/地区</span>"
+ },
+ "fdfd897a3b4558c6": {
+  "tr": "Başlamadan önce",
+  "c": "开始之前"
+ },
+ "b157e07a5fc5cd51": {
+  "tr": "Kurumunuza uygun olup olmadığına birlikte bakabiliriz.",
+  "c": "我们可以一起看看它是否适合贵单位。"
+ },
+ "1b967f5e25da2c71": {
+  "tr": "Evet. Program bir bilgisayara kurulur, diğer kapılar kurum ağından tarayıcıyla girer. “Ayarlar › Kurum ağı” sayfasından açılır. Bu, Pro özelliğidir.",
+  "c": "可以。程序安装在一台计算机上，其他门岗通过单位网络用浏览器连接。这是 Pro 功能。"
+ },
+ "c2b06b4a4de87c5b": {
+  "tr": "Evet. Bilgisayarlar birbirine yalnız kurum ağı üzerinden bağlanır, kayıtlar ana bilgisayarda kalır. Kurmadan ve ağ erişimini açmadan önce bilgi işlem biriminizin yazılı onayını alın. Pro lisansı Microsoft Store’dan alındığı için ana bilgisayarın lisans alınırken ve denetlenirken internete bağlanması gerekir.",
+  "c": "可以。各计算机仅通过单位网络相互连接，记录保存在主电脑上。安装和开启网络访问之前，请先取得信息技术部门的书面同意。由于 Pro 许可证从 Microsoft Store 购买，主电脑在购买和核验许可证时需要联网。"
+ },
+ "c14e70725e5c3ac6": {
+  "tr": "Güvenlik, okul, hastane, fabrika ve belediye birimleri için internetsiz çalışan nöbet programı: adil dağıtım, mazeret, değişim onayı ve imzaya hazır liste.",
+  "c": "面向安保、学校、医院、工厂和市政部门的离线排班软件：公平分配、请假、换班审批与可直接签字的名单。"
+ },
+ "7e55ae89b99fe787": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9MWBS6WMX8HN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9MWBS6WMX8HN\" rel=\"noopener\" target=\"_blank\">从 Microsoft Store 下载</a><a class=\"btn ghost\" href=\"#ekranlar\">查看界面</a>"
+ },
+ "0aefdad415623b20": {
+  "tr": "<b>Dört program da Microsoft Store’da.</b>",
+  "c": "<b>四款程序均已在 Microsoft Store 上架。</b>"
+ },
+ "97769e735b237ab1": {
+  "tr": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>Bir kapı için ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>Tek bilgisayarda ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a>",
+  "c": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>一个入口免费。Pro 可试用 30 天。</span><span class=\"ku-ok\">免费版与 Pro 的区别 →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>一台电脑免费。Pro 可试用 30 天。</span><span class=\"ku-ok\">免费版与 Pro 的区别 →</span></a>"
  }
 }

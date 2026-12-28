@@ -42,8 +42,8 @@ def header(sayfa, indir_href):
           '<li><a href="ekranlar.html">Ekran görüntüleri</a></li><li><a href="ornek-raporlar.html">Örnek raporlar</a></li></ul>')
     kur = [('kitabe.html','img/kurum/kitabe_simge.png','Kütüphane ve kitap takibi','Netice Kitabe: kitap, üye, ödünç ve sayım','u-kurum'),
            ('kunye.html','img/kurum/kunye_simge.png','Öğrenci bilgi sistemi','Netice Künye: dosya, yoklama, not ve belge','u-kurum'),
-           ('mihman.html','img/kurum/mihman_simge.png','Ziyaretçi ve kapı kaydı','Netice Mihman: giriş, randevu ve kart. Hazırlanıyor','u-kurum'),
-           ('nizam.html','img/kurum/nizam_simge.png','Nöbet yazımı','Netice Nizam: adil dağıtım ve liste. Yakında','u-kurum')]
+           ('mihman.html','img/kurum/mihman_simge.png','Ziyaretçi ve kapı kaydı','Netice Mihman: giriş, randevu ve kart','u-kurum'),
+           ('nizam.html','img/kurum/nizam_simge.png','Nöbet yazımı','Netice Nizam: adil dağıtım ve liste','u-kurum')]
     ku = '<div class="m-urunler">' + ''.join(urun(*x, sayfa) for x in kur) + '</div>'
     ku += ('<ul class="m-serit"><li><a href="kurumlar.html">Bütün kurum programları</a></li><li><a href="kurumlar.html#kimler">Kurumunuza hangisi uygun?</a></li>'
            '<li><a href="kurum-yardim.html">Kılavuzlar ve sorular</a></li><li><a href="kurumlar.html#fiyat">Fiyatlar ve lisans</a></li></ul>')
