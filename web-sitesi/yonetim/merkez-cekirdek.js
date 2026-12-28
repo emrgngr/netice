@@ -63,6 +63,56 @@
   var COOK_ALANLARI = 'Ekonomi|Tarihten Notlar|Aromaterapi|Fitoterapi|Bilimden Notlar|Gazete Manşetleri|Spor|Vizyondaki Filmler|Video Galeri|Burçlar|Yaşam|Kültür Sanat|Sektörel|Menü|Son Dakika|5 Slider|Sür Manşet|Manşet|Ramazan|Yemek Tarifleri|Canlı TV|Namaz Vakitleri|Oyun Merkezi|Gezi Rehberi|Tüm Sayfalar|Hava Durumu|Döviz ve Borsa|Canlı Skor|Nöbetçi Eczane|Depremler|Radyo ve Podcast|Sinema ve Dizi|Kitap ve Sesli Kitap|Eğitim ve Sınav|Yabancı Dil|İş İlanları|Sağlık|Aile|Araçlar|Ajanda ve Notlar|Şehrim|Rüya Tabirleri|Bilgi ve Keşif|Günüm ve Kayıtlarım|Dünya Mutfağı|Şans ve Anket'
     .split('|').map(function (ad, i) { return [String(19 + i), ad]; });
 
+  // Yerlerin tarifi: Çook uygulamasının kendi "Sayfada göster" listesinden.
+  var COOK_YERLERI = {
+    19: 'Ekonomi sayfasında haber listesinin hemen üstünde ve bu kategorideki her haberin ilk paragrafından sonra.',
+    20: 'Tarihten Notlar sayfasında haber listesinin hemen üstünde ve bu kategorideki her haberin ilk paragrafından sonra.',
+    21: 'Aromaterapi sayfasında haber listesinin hemen üstünde ve bu kategorideki her haberin ilk paragrafından sonra.',
+    22: 'Fitoterapi sayfasında haber listesinin hemen üstünde ve bu kategorideki her haberin ilk paragrafından sonra.',
+    23: 'Bilimden Notlar sayfasında haber listesinin hemen üstünde ve bu kategorideki her haberin ilk paragrafından sonra.',
+    24: 'Gazete Manşetleri sayfasında, sayfa kapağının hemen altında.',
+    25: 'Spor sayfasında haber listesinin hemen üstünde ve bu kategorideki her haberin ilk paragrafından sonra.',
+    26: 'Vizyondaki Filmler sayfasında, sayfa kapağının hemen altında.',
+    27: 'Video Galeri sayfasında, kanal kapağının hemen altında.',
+    28: 'Burç Yorumları sayfasında, burç kapağının hemen altında.',
+    29: 'Yaşam kategori sayfasında manşet kaydırıcısının altında ve bu kategorideki her haberin ilk paragrafından sonra.',
+    30: 'Kültür Sanat kategori sayfasında manşet kaydırıcısının altında ve bu kategorideki her haberin ilk paragrafından sonra.',
+    31: 'Sektörel kategori sayfasında manşet kaydırıcısının altında ve bu kategorideki her haberin ilk paragrafından sonra.',
+    32: 'Sol menünün (üç çizgi) içinde, menü maddelerinin arasında.',
+    33: 'Ana sayfada son dakika şeridinin hemen altında. Güncel Haberler sayfasında da çıkar.',
+    34: 'Ana sayfadaki manşet kaydırıcısında, haberlerin arasında üçüncü kart olarak. Kartı tamamen kaplar.',
+    35: 'Ana sayfada, haber kategorileri kutusunun hemen altında.',
+    36: 'Ana sayfada, büyük manşet kaydırıcısının hemen altında. Uygulamanın en çok görülen alanı.',
+    37: 'Ana sayfadaki Ramazan bölümünde (yalnız Ramazan ayında görünür).',
+    38: 'Yemek Tarifleri sayfasında, sayfa kapağının hemen altında.',
+    39: 'Canlı TV sayfasında, kanal açılmadan önce kapağın altında.',
+    40: 'Namaz Vakitleri sayfasında, araçların altında.',
+    41: "Oyun Merkezi'nde, günün oyunu kartının altında.",
+    42: 'Gezi Rehberi sayfasında, sayfa kapağının hemen altında.',
+    43: 'Her sayfada başlığın hemen altında ince şerit. Ana sayfa, Kuran, namaz, çocuk ve oyun ekranlarında çıkmaz.',
+    44: 'Hava durumu sayfasında başlığın hemen altında.',
+    45: 'Döviz, altın, borsa, kredi ve fiyat karşılaştırma sayfalarında başlığın hemen altında.',
+    46: 'Canlı skor, maç ve puan durumu sayfasında başlığın hemen altında.',
+    47: 'Nöbetçi eczane sayfasında başlığın hemen altında.',
+    48: 'Son depremler sayfasında başlığın hemen altında.',
+    49: 'Radyo, podcast ve türküler sayfasında başlığın hemen altında.',
+    50: 'Sinema, film, dizi ve fragman sayfasında başlığın hemen altında.',
+    51: 'Kitap Kurdu, kütüphane ve sesli kitaplar sayfasında başlığın hemen altında.',
+    52: 'Eğitim, KPSS, YDS, üniversite ve bilgi yarışması sayfasında başlığın hemen altında.',
+    53: 'Dil dersleri, sözlük ve çeviri sayfasında başlığın hemen altında.',
+    54: 'İş ilanları sayfasında başlığın hemen altında.',
+    55: 'Sağlık, ilaç hatırlatıcı ve adım sayar sayfasında başlığın hemen altında.',
+    56: 'Aile rehberi sayfasında başlığın hemen altında.',
+    57: 'Hesap makinesi, çevirici, QR, PDF ve diğer araçlar sayfasında başlığın hemen altında.',
+    58: 'Ajanda, takvim, notlar, bütçe ve faturalar sayfasında başlığın hemen altında.',
+    59: 'Şehrim, yakınımda, trafik, resmi duyurular ve canlı kameralar sayfasında başlığın hemen altında.',
+    60: 'Rüya tabirleri sayfasında başlığın hemen altında.',
+    61: 'Bilgi kartları, ansiklopedi, bilim, arşiv ve ülkeler sayfasında başlığın hemen altında.',
+    62: 'Günüm, haberlerim, kaydettiklerim, arama ve kategoriler sayfasında başlığın hemen altında.',
+    63: 'Dünya mutfağı ve yöresel tarifler sayfasında başlığın hemen altında.',
+    64: 'Şans oyunları, anketler ve puanlarım sayfasında başlığın hemen altında.',
+  };
+
   var DEPO = 'emrgngr/netice';
   var DAL = 'reklamlar';
   var MERKEZ_DOSYA = 'reklam/merkez.json';
@@ -72,6 +122,10 @@
 
   // Sınav ve Kolluk'un Apple'daki eski sürümlerinde alt şerit reklam sayfayı kaplıyor (PR #515).
   // Düzeltmeli sürümler Apple'da da yayına girince boş metin yapın.
+  // Kolluk'un ana sayfası ve Mevzuat sekmesi Sınav'dakinden ayrıdır; bu yerler orada hiç yok, reklam verilirse görünmez.
+  var KOLLUKTA_YOK = ['ana_sayfa/kart', 'ana_sayfa/serit', 'calis/serit'];
+  // Bu sayfalarda bölüm az olduğu için bant oluşmuyor (reklam.js yerler()).
+  var SITEDE_YOK = ['ekranlar_orta', 'akademi_orta', 'kilavuzlar_ust', 'kilavuzlar_orta', 'duello_ust', 'duello_orta'];
   var SERIT_KILIDI = 'Şerit reklamlar bu uygulamada şimdilik kapalı: Apple\'daki eski sürümde sayfayı kaplıyor.';
 
   function uygulamaAlanlari(liste, kilit) {
@@ -82,20 +136,20 @@
   /** uyg: alanlar.js (ReklamAlanlari), site: reklam.js (NeticeReklam.ALANLAR). */
   function projeler(uyg, site) {
     return [
-      { id: 'netice', ad: 'Netice Optik', kisa: 'Uygulama ve bilgisayar programı', kod: 'n', tip: 'uygulama', renk: '#047857', logo: '/img/logo_kare.png', depo: DEPO, dosya: 'reklam/reklamlar.json',
+      { id: 'netice', ad: 'Netice Optik', kisa: 'Uygulama ve bilgisayar programı', kod: 'n', tip: 'uygulama', renk: '#047857', logo: 'logo/netice.webp', depo: DEPO, dosya: 'reklam/reklamlar.json',
         alanlar: uygulamaAlanlari(uyg.netice), onerilen: ['ana_sayfa/kart', 'sinav/kart', 'siniflar/kart', 'ana_sayfa/serit'], sure: 'en geç 1 saat', video: 40 },
-      { id: 'sinav', ad: 'Netice Sınav', kisa: 'Uygulama ve bilgisayar programı', kod: 's', tip: 'uygulama', renk: '#1D4ED8', depo: DEPO, dosya: 'reklam/sinav_reklamlar.json',
+      { id: 'sinav', ad: 'Netice Sınav', kisa: 'Uygulama ve bilgisayar programı', kod: 's', tip: 'uygulama', renk: '#1D4ED8', logo: 'logo/sinav.webp', depo: DEPO, dosya: 'reklam/sinav_reklamlar.json',
         alanlar: uygulamaAlanlari(uyg.sinav, SERIT_KILIDI), onerilen: ['ana_sayfa/kart', 'konu/kart', 'sonuc/kart', 'hap/hap_kart'], sure: 'en geç 1 saat', video: 40 },
-      { id: 'kolluk', ad: 'Netice Kolluk', kisa: 'Uygulama ve bilgisayar programı', kod: 'k', tip: 'uygulama', renk: '#1E3A5F', depo: DEPO, dosya: 'reklam/kolluk_reklamlar.json',
-        alanlar: uygulamaAlanlari(uyg.sinav, SERIT_KILIDI), onerilen: ['ana_sayfa/kart', 'konu/kart', 'sonuc/kart', 'hap/hap_kart'], sure: 'en geç 1 saat', video: 40 },
-      { id: 'site', ad: 'neticeoptik.com', kisa: 'Web sitesi', kod: 'w', tip: 'site', renk: '#B45309', depo: DEPO, dosya: 'reklam/site_reklamlar.json',
-        alanlar: (site || []).map(function (a) { return { id: a.id, bicim: a.bicim, ad: a.sayfaAd + ' · ' + a.konumAd, aciklama: a.aciklama, olcu: BICIM_OLCU[a.bicim], kilit: '' }; }),
+      { id: 'kolluk', ad: 'Netice Kolluk', kisa: 'Uygulama ve bilgisayar programı', kod: 'k', tip: 'uygulama', renk: '#1E3A5F', logo: 'logo/kolluk.webp', depo: DEPO, dosya: 'reklam/kolluk_reklamlar.json',
+        alanlar: uygulamaAlanlari(uyg.sinav, SERIT_KILIDI).filter(function (a) { return KOLLUKTA_YOK.indexOf(a.id) < 0; }), onerilen: ['konu/kart', 'sonuc/kart', 'profil/kart', 'hap/hap_kart'], sure: 'en geç 1 saat', video: 40 },
+      { id: 'site', ad: 'neticeoptik.com', kisa: 'Web sitesi', kod: 'w', tip: 'site', renk: '#B45309', logo: '/img/logo.png', genis: true, depo: DEPO, dosya: 'reklam/site_reklamlar.json',
+        alanlar: (site || []).filter(function (a) { return SITEDE_YOK.indexOf(a.id) < 0; }).map(function (a) { return { id: a.id, bicim: a.bicim, ad: a.sayfaAd + ' · ' + a.konumAd, aciklama: a.aciklama, olcu: BICIM_OLCU[a.bicim], kilit: '' }; }),
         onerilen: ['index_ust', 'index_alt', 'ozellikler_ust', 'indir_ust'], sure: 'en geç 5 dakika', video: 20 },
-      { id: 'sepetmix', ad: 'SepetMix', kisa: 'Alışveriş uygulaması', kod: 'p', tip: 'sepetmix', renk: '#C2410C', depo: 'emrgngr/sepetmix-ios', dosya: 'reklam/reklamlar.json',
+      { id: 'sepetmix', ad: 'SepetMix', kisa: 'Alışveriş uygulaması', kod: 'p', tip: 'sepetmix', renk: '#C2410C', logo: '/img/diger/sepetmix_yazi.png', genis: true, depo: 'emrgngr/sepetmix-ios', dosya: 'reklam/reklamlar.json',
         alanlar: SEPET_ALANLARI.map(function (a) { return { id: a[0], ad: a[1], aciklama: a[2], olcu: a[3], kilit: '' }; }),
         onerilen: ['vitrin', 'ana_ici', 'liste_arasi', 'urun_ici'], sure: 'en geç 30 dakika', video: 25, saniye: 60 },
-      { id: 'cook', ad: 'Çook Tatlı Hayat', kisa: 'Uygulama ve web sürümü', kod: 'c', tip: 'cook', renk: '#BE185D',
-        alanlar: COOK_ALANLARI.map(function (a) { return { id: a[0], ad: a[1], aciklama: 'Alan ' + a[0], olcu: a[0] === '43' ? '4x1' : a[0] === '34' ? '5x4' : '3x1', kilit: '' }; }),
+      { id: 'cook', ad: 'Çook Tatlı Hayat', kisa: 'Uygulama ve web sürümü', kod: 'c', tip: 'cook', renk: '#BE185D', logo: 'logo/cook.webp',
+        alanlar: COOK_ALANLARI.map(function (a) { return { id: a[0], ad: a[1], aciklama: COOK_YERLERI[a[0]], olcu: a[0] === '43' ? '4x1' : a[0] === '34' ? '5x4' : '3x1', kilit: '' }; }),
         onerilen: ['34', '36', '43', '32'], sure: 'en geç 15 dakika', video: 30, saniye: 60 },
     ];
   }
@@ -134,6 +188,22 @@
   function slaytBaglantisi(k, i) { return (k.tur === 'slider' && k.asil[i] && k.asil[i].baglanti) || k.baglanti; }
   function sayfaBandi(p, a) { return p.tip === 'site' && a.bicim === 'bant'; }
 
+  // ---------- İki içerikli kampanya ----------
+  // k.diger: ikinci içerik (ör. görselin yanında video). diger.yerler = {proje: [yer]} içindeki yerlerde o, kalanlarda ana içerik görünür.
+  var BICIM_KOD2 = { kart: 'm', serit: 'n', tam_ekran: 'o', hap_kart: 'q', bant: 'd', kose: 'e' };
+  /** Kampanyayı içeriklerine ayırır: her biri kendi görseli ve yerleriyle tek içerikli kampanya gibidir. */
+  function parcalar(k) {
+    if (!k.diger) return [k];
+    var bir = {}, iki = {};
+    Object.keys(k.hedefler).forEach(function (p) {
+      var y = (k.diger.yerler || {})[p] || [];
+      iki[p] = k.hedefler[p].filter(function (id) { return y.indexOf(id) >= 0; });
+      bir[p] = k.hedefler[p].filter(function (id) { return y.indexOf(id) < 0; });
+    });
+    return [Object.assign({}, k, { diger: null, hedefler: bir }), Object.assign({}, k, k.diger, { diger: null, hedefler: iki, ikinci: true })];
+  }
+  function yerSayisi(k) { return Object.keys(k.hedefler).reduce(function (n, p) { return n + k.hedefler[p].length; }, 0); }
+
   /** Seçilen yerlerin gerektirdiği ölçüler. */
   function gerekenOlculer(k, ps) {
     var o = {};
@@ -151,13 +221,22 @@
   /** Ölçüye en uygun kaynak ve yerleşim: az fark varsa kırp, çoksa bulanık zeminle tamamını sığdır. */
   function enUygun(asil, olcu, uyar) {
     var hedef = OLCULER[olcu].en / OLCULER[olcu].boy, i = 0, en = Infinity;
-    asil.forEach(function (a, n) { var f = fark(a.en / a.boy, hedef); if (f < en - 1e-9) { en = f; i = n; } });
+    var uzak = function (a) { return a.sablon ? 0 : fark(a.en / a.boy, hedef); }; // şablon her ölçüye ayrı çizilir
+    asil.forEach(function (a, n) { var f = uzak(a); if (f < en - 1e-9) { en = f; i = n; } });
     if (uyar && uyar.kaynak != null && asil[uyar.kaynak]) i = uyar.kaynak;
-    var f = asil[i] ? fark(asil[i].en / asil[i].boy, hedef) : 0;
-    return { kaynak: i, mod: (uyar && uyar.mod) || (f > 0.12 ? 'sigdir' : 'kirp'), fark: f };
+    var f = asil[i] ? uzak(asil[i]) : 0;
+    return { kaynak: i, mod: (asil[i] && asil[i].sablon) ? 'kirp' : (uyar && uyar.mod) || (f > 0.12 ? 'sigdir' : 'kirp'), fark: f };
   }
 
   function hataBul(k, ps) {
+    if (k.diger) {
+      var iki = parcalar(k), hepsi = [], bos = !yerSayisi(k);
+      iki.forEach(function (x, i) {
+        if (!bos && !yerSayisi(x)) hepsi.push((i + 1) + '. içerik için yer seçin: 3. bölümde yerlerin yanındaki 1 ve 2 düğmelerini kullanın.');
+        else hataBul(x, ps).forEach(function (y) { if (hepsi.indexOf(y) < 0) hepsi.push(y); });
+      });
+      return hepsi;
+    }
     var h = [];
     if (!k.ad) h.push('Reklama bir ad verin.');
     if (!k.asil.length) h.push(k.tur === 'video' ? 'Video seçin.' : 'En az bir görsel seçin.');
@@ -188,20 +267,22 @@
     idler.forEach(function (id) { var a = alanBul(p, id); if (a) (g[a.bicim] = g[a.bicim] || []).push(a); });
     return g;
   }
-  function adres(yol) { return RAW + yol; }
+  function adres(yol) { return /^(blob|data|https):/.test(yol) ? yol : RAW + yol; } // blob: ve tam adres: önizleme
   function siteYolu(yol) { return yol ? yol.replace(/^reklam\/site_/, '') : ''; }
   function videoModu(k, olcu) { return enUygun(k.asil, olcu, k.uyar[olcu]).mod; }
   function videoOdagi(k, olcu) { var o = (k.uyar[olcu] || {}).odak; return videoModu(k, olcu) === 'kirp' && o && o !== 'orta' ? o : null; }
 
   /** Kampanyanın bu projedeki kayıtları: {id: alanlar} (yalnız GitHub listesi olan projeler). */
   function kayitlar(k, p, eskiler) {
+    if (k.diger) return parcalar(k).reduce(function (l, x) { return l.concat(kayitlar(x, p, eskiler)); }, []);
+    var KOD = k.ikinci ? BICIM_KOD2 : BICIM_KOD;
     var out = [], hedef = k.hedefler[p.id] || [];
     var bul = function (id) { return JSON.parse(JSON.stringify((eskiler || []).filter(function (e) { return e.id === id; })[0] || {})); };
     var diller = k.dil === 'tr' ? ['tr'] : k.diller, ulkeler = k.dil === 'tr' ? ['TR'] : [];
     if (p.tip === 'uygulama') {
       var g = grupla(p, hedef);
       Object.keys(g).forEach(function (b) {
-        var id = k.id + p.kod + BICIM_KOD[b], o = BICIM_OLCU[b], d = k.dosya[o].map(adres), r = bul(id), video = k.tur === 'video';
+        var id = k.id + p.kod + KOD[b], o = BICIM_OLCU[b], d = k.dosya[o].map(adres), r = bul(id), video = k.tur === 'video';
         r.id = id; r.ad = k.ad; r.tur = k.tur; r.dosya = d[0]; r.baglanti = k.baglanti; r.bicim = b;
         r.sayfalar = g[b].map(function (a) { return a.sayfa; });
         r.aktif = k.aktif;
@@ -227,7 +308,7 @@
     } else if (p.tip === 'site') {
       var s = grupla(p, hedef);
       Object.keys(s).forEach(function (b) {
-        var id = k.id + p.kod + BICIM_KOD[b], o = alanOlcu(k, p, s[b][0]), d = k.dosya[o].map(siteYolu), r = bul(id);
+        var id = k.id + p.kod + KOD[b], o = alanOlcu(k, p, s[b][0]), d = k.dosya[o].map(siteYolu), r = bul(id);
         var mobil = b === 'bant' ? k.dosya['16x9'].map(siteYolu) : [];
         var taban = { agirlik: 5, utm: true, tema: 'zumrut', reklamveren: '' };
         Object.keys(taban).forEach(function (x) { if (r[x] === undefined) r[x] = taban[x]; });
@@ -283,11 +364,11 @@
     yeni.forEach(function (r) { if (idx[r.id]) out.push(r); });
     v[ad] = out;
     // SepetMix'te geçiş ve süre yerin ayarıdır; ancak istenirse değiştirilir (o yerdeki bütün reklamları etkiler).
-    if (p.tip === 'sepetmix' && !sil && k.tur === 'slider' && k.ortakGecis) (k.hedefler[p.id] || []).forEach(function (alan) {
+    if (p.tip === 'sepetmix' && !sil && k.ortakGecis) parcalar(k).filter(function (x) { return x.tur === 'slider'; }).forEach(function (k) { (k.hedefler[p.id] || []).forEach(function (alan) {
       if (alan === 'acilis') return;
       v.alanlar = v.alanlar || {};
       v.alanlar[alan] = Object.assign({}, v.alanlar[alan], { gosterim: 'slider', efekt: secenek(GECISLER, k.gecis).sepet, sure: k.sure });
-    });
+    }); });
     if (v.surum == null) v.surum = p.tip === 'site' ? 1 : 2;
     v.guncelleme = new Date().toISOString();
     return v;
@@ -308,7 +389,54 @@
     return ['yayinda', 'Yayında'];
   }
 
+  // ---------- Toplu işlem ----------
+  /** Kampanyaya toplu işlemi uygular. Dönen: {k} (değişmiş kopya) ya da {neden} (atlandı). is: baslat, durdur, bitis, ekle, cikar. */
+  function topluUygula(asil, is, deger, projeler) {
+    if (asil.siliniyor) return { neden: 'Silinmesi yarım kalmış' };
+    var k = JSON.parse(JSON.stringify(asil));
+    if (is === 'baslat' || is === 'durdur') {
+      if (k.aktif === (is === 'baslat')) return { neden: k.aktif ? 'Zaten açık' : 'Zaten durdurulmuş' };
+      k.aktif = !k.aktif;
+      return { k: k };
+    }
+    if (is === 'bitis') {
+      if ((k.bitis || '') === (deger || '')) return { neden: 'Bitiş tarihi zaten aynı' };
+      if (deger && k.baslangic && deger < k.baslangic) return { neden: 'Başlangıcı bu tarihten sonra' };
+      if (!deger && k.geriSayim) return { neden: 'Geri sayımı var, bitiş tarihi gerekir' };
+      k.bitis = deger || '';
+      return { k: k };
+    }
+    var p = projeler.filter(function (x) { return x.id === deger; })[0], var_ = (k.hedefler[deger] || []).length;
+    if (is === 'cikar') {
+      if (!var_) return { neden: 'Bu projede zaten yok' };
+      k.hedefler[deger] = [];
+      return { k: k };
+    }
+    if (var_) return { neden: 'Bu projede zaten var' };
+    if (k.tanitilan === deger) return { neden: 'Projenin kendi reklamı' };
+    k.hedefler[deger] = p.onerilen.filter(function (id) { var a = alanBul(p, id); return a && !a.kilit; });
+    var h = hataBul(k, projeler);
+    return h.length ? { neden: h[0] } : { k: k };
+  }
+  /** Eski kayıt, şerit kilidi olan bir uygulamada mı? Kilitliyken başlatılmaz. */
+  function seritKilitli(p, r) { return r.bicim === 'serit' && p.alanlar.some(function (a) { return a.bicim === 'serit' && a.kilit; }); }
+  /** Projenin kendi listesindeki kayıtlara işlem uygular (is: baslat, durdur, sil). Kilitli şeritler başlatılmaz. */
+  function topluListe(v, p, idler, is) {
+    var ad = listeAdi(p), sec = {};
+    idler.forEach(function (id) { sec[id] = 1; });
+    v[ad] = (v[ad] || []).filter(function (r) { return is !== 'sil' || !sec[r.id]; });
+    v[ad].forEach(function (r) {
+      if (!sec[r.id] || (is === 'baslat' && seritKilitli(p, r))) return;
+      if (p.tip === 'site') r.durum = is === 'baslat' ? 'aktif' : 'durduruldu';
+      else { r.aktif = is === 'baslat'; if (r.aktif) delete r.taslak; }
+    });
+    v.guncelleme = new Date().toISOString();
+    return v;
+  }
+
   kok.ReklamCekirdek = {
+    parcalar: parcalar, yerSayisi: yerSayisi,
+    topluUygula: topluUygula, topluListe: topluListe, seritKilitli: seritKilitli,
     OLCULER: OLCULER, GECISLER: GECISLER, VIDEO_MODLARI: VIDEO_MODLARI, ODAKLAR: ODAKLAR, ONCELIKLER: ONCELIKLER, secenek: secenek, alanOlcu: alanOlcu, sayfaBandi: sayfaBandi, slaytBaglantisi: slaytBaglantisi, videoModu: videoModu, DEPO: DEPO, DAL: DAL, RAW: RAW, MERKEZ_DOSYA: MERKEZ_DOSYA, MERKEZ_MEDYA: MERKEZ_MEDYA, KID: KID,
     projeler: projeler, alanBul: alanBul, yeniKampanya: yeniKampanya, kampanyaKimligi: kampanyaKimligi, gerekenOlculer: gerekenOlculer,
     enUygun: enUygun, hataBul: hataBul, kayitlar: kayitlar, listeAdi: listeAdi, listeyeIsle: listeyeIsle, merkezeIsle: merkezeIsle, durum: durum,
