@@ -1,0 +1,70 @@
+/* Reklam Merkezi: panel.css üzerine eklenenler. Kural: yeşil/koyu zeminde yazı hep beyaz. */
+.rm-projeler { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+.rm-proje { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 18px; display: grid; gap: 12px; align-content: start; }
+.rm-proje-bas { display: flex; align-items: center; gap: 12px; }
+.rm-nisan { width: 44px; height: 44px; border-radius: 14px; flex: none; display: grid; place-items: center; color: #fff; font: 800 1.1rem/1 var(--display); background: var(--renk); }
+.rm-proje-bas b { display: block; font: 700 1.02rem/1.2 var(--display); }
+.rm-proje-bas small { color: var(--muted); }
+.rm-sayilar { display: flex; gap: 18px; font-size: .84rem; color: var(--muted); }
+.rm-sayilar b { display: block; color: var(--fg); font: 800 1.35rem/1.1 var(--display); font-variant-numeric: tabular-nums; }
+.rm-proje form { display: grid; gap: 8px; }
+.rm-proje .btn { justify-self: start; }
+.rm-proje ol { margin: 0; padding-left: 18px; font-size: .84rem; color: var(--muted); display: grid; gap: 4px; }
+
+.rm-cekmece .ry-cekmece-govde { grid-template-columns: minmax(0, 1fr) minmax(300px, 380px); }
+.rm-birak { border: 2px dashed var(--line); border-radius: 16px; padding: 22px; text-align: center; display: grid !important; gap: 6px; justify-items: center; cursor: pointer; color: var(--muted); }
+.rm-birak:hover, .rm-birak.ustunde { border-color: var(--mint); background: var(--mint-soft); }
+.rm-birak b { color: var(--fg); font-size: 1rem; }
+.rm-asil { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+.rm-asil figure { margin: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--bg); position: relative; }
+.rm-asil img, .rm-asil video { width: 100%; height: 96px; object-fit: contain; display: block; background: var(--chip); }
+.rm-asil figcaption { font-size: .74rem; color: var(--muted); padding: 6px 8px; display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.rm-asil button { font: 700 .74rem var(--body); border: 0; background: none; color: #C2410C; cursor: pointer; padding: 4px; }
+@media (prefers-color-scheme: dark) { .rm-asil button { color: #FDA77E; } }
+
+.rm-hedef { border: 1.5px solid var(--line); border-radius: 16px; background: var(--surface); overflow: hidden; }
+.rm-hedef.secili { border-color: var(--mint); }
+.rm-hedef-bas { display: flex; align-items: center; gap: 12px; padding: 12px 14px; }
+.rm-hedef-bas .rm-nisan { width: 38px; height: 38px; border-radius: 12px; font-size: .95rem; }
+.rm-hedef-ad { flex: 1; min-width: 0; }
+.rm-hedef-ad b { display: block; }
+.rm-hedef-ad small { color: var(--muted); font-size: .8rem; }
+.rm-hedef-govde { padding: 0 14px 14px; display: grid; gap: 10px; }
+.rm-hedef-govde .ry-secim { max-height: 260px; overflow: auto; padding: 2px; }
+.rm-hedef-govde .ry-secim label.kilitli { opacity: .45; cursor: not-allowed; }
+
+.rm-olculer { display: grid; gap: 14px; }
+.rm-olcu { display: grid; gap: 6px; }
+.rm-olcu canvas { width: 100%; height: auto; max-height: 300px; object-fit: contain; border-radius: 12px; display: block; background: var(--chip); }
+.rm-olcu.dik canvas { width: 150px; }
+.rm-olcu-bas { display: flex; justify-content: space-between; gap: 8px; font-size: .82rem; font-weight: 700; }
+.rm-olcu-bas span { color: var(--muted); font-weight: 500; }
+.rm-olcu-ayar { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.rm-olcu-ayar .ry-cip { padding: 6px 10px; font-size: .76rem; }
+.rm-olcu-ayar select { width: auto !important; padding: 5px 8px !important; font-size: .76rem !important; }
+
+.rm-ilerleme { display: grid; gap: 10px; }
+.rm-adim { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.rm-adim .rm-nisan { width: 34px; height: 34px; border-radius: 10px; font-size: .85rem; }
+.rm-adim div { flex: 1; min-width: 0; }
+.rm-adim small { display: block; color: var(--muted); overflow-wrap: anywhere; }
+.rm-adim .ry-rozet-durum { flex: none; }
+.rm-yerler { display: flex; gap: 4px; flex-wrap: wrap; }
+.rm-yer { display: inline-flex; align-items: center; gap: 5px; font-size: .74rem; font-weight: 700; padding: 3px 8px; border-radius: 99px; border: 1px solid var(--line); white-space: nowrap; }
+.rm-yer::before { content: ""; width: 8px; height: 8px; border-radius: 99px; background: var(--renk); }
+.rm-yer.hata { border-color: #C2410C; color: #C2410C; }
+@media (prefers-color-scheme: dark) { .rm-yer.hata { border-color: #FDA77E; color: #FDA77E; } }
+.rm .ry-kucukresim { height: 46px; object-fit: contain; }
+@media (max-width: 980px) { .rm-cekmece .ry-cekmece-govde { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .rm-cekmece .ry-form { padding: 14px 12px 40px; } .rm-cekmece .ry-bolum { padding: 14px; } .rm-cekmece .ry-cekmece-bas, .rm-cekmece .ry-cekmece-alt { padding: 12px 14px; } }
+/* Gizli seçim kutuları kendi etiketinin içinde kalsın (seçince sayfa zıplamasın). */
+.rm .ry-secim label, .rm .ry-tur label { position: relative; }
+.rm .ry-secim label:focus-within, .rm .ry-tur label:focus-within { outline: 2px solid var(--mint); outline-offset: 2px; }
+/* Listedeki küçük resim dar sütunda ezilmesin. */
+.rm .ry-kucukresim { min-width: 84px; }
+/* Telefonda proje adı ile "Yerleri seç" düğmesi yan yana sığmıyor: düğme alt satıra iner. */
+@media (max-width: 560px) {
+  .rm-hedef-bas { flex-wrap: wrap; }
+  .rm-hedef-ad { flex: 1 0 calc(100% - 130px); }
+  .rm-hedef-bas [data-ac] { flex: 1 0 100%; justify-content: center; }
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Reklam Merkezi</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="panel.css">
+<link rel="stylesheet" href="merkez.css">
+</head>
+<body class="ry rm">
+<!-- Reklam Merkezi: Netice ailesi, SepetMix ve Çook Tatlı Hayat'a tek yerden reklam. Yayın anahtarı ve
+     Çook oturumu bu tarayıcıda kalır; anahtar yalnız GitHub'a ve kendi sunucularımıza gider. -->
+<div id="giris" class="ry-giris" hidden>
+  <form class="ry-giris-kart" id="giris-form">
+    <img src="/img/logo.png" alt="Netice" class="ry-giris-logo">
+    <h1>Reklam Merkezi</h1>
+    <p>Netice ailesi, SepetMix ve Çook Tatlı Hayat reklamları tek yerde. Uygulamadaki <b>Reklam yönetimi › Ayarlar › Yayın anahtarı</b> kutusundaki anahtarı yapıştırın.</p>
+    <label>Yayın anahtarı<input id="giris-anahtar" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" required></label>
+    <label class="ry-onay"><input type="checkbox" id="giris-hatirla" checked> Bu cihazda hatırla</label>
+    <button class="btn primary" type="submit">Giriş yap</button>
+    <p class="ry-hata" id="giris-hata" role="alert"></p>
+    <p class="ry-kucuk">Ortak bilgisayarlarda "hatırla" kutusunu kaldırın.</p>
+  </form>
+</div>
+
+<div id="uygulama" class="ry-uyg" hidden>
+  <aside class="ry-yan">
+    <a class="ry-marka" href="#genel"><img src="/img/logo_beyaz.png" alt="Netice"><span>Reklam<br>Merkezi</span></a>
+    <nav class="ry-menu" id="menu"></nav>
+    <div class="ry-kullanici" id="kullanici"></div>
+  </aside>
+  <div class="ry-ana">
+    <header class="ry-ust">
+      <div><h1 id="baslik"></h1><p class="ry-alt" id="altbaslik"></p></div>
+      <div class="ry-ust-sag"><button class="btn primary" id="yeni-dugme" type="button">+ Yeni reklam</button></div>
+    </header>
+    <main class="ry-icerik" id="icerik"></main>
+  </div>
+</div>
+
+<div class="ry-modal" id="modal" hidden></div>
+<div class="ry-bildirim" id="bildirim" role="status" aria-live="polite"></div>
+
+<script src="/reklam.js"></script>
+<script src="alanlar.js"></script>
+<script src="merkez-cekirdek.js"></script>
+<script src="merkez.js"></script>
+</body>
+</html>
