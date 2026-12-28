@@ -164,7 +164,7 @@ void _sinavimTesti() {
     await tester.tap(find.byKey(const ValueKey('ksinav-guv_jsga')));
     await tester.pumpAndSettle();
     expect(p.activeExam, 'guv_jsga');
-    expect(p.kollukRol, 'jandarma');
+    expect(p.kollukRol, 'jsga_aday');
     expect(find.byKey(const ValueKey('ksinav-paket')), findsOneWidget);
     expect(find.byKey(const ValueKey('ksinav-ders-kmev_askeri'), skipOffstage: false), findsOneWidget);
     expect(tester.takeException(), isNull);

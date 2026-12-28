@@ -43,6 +43,7 @@ import 'pro_screen.dart';
 import '../core/pro.dart';
 import 'phone_link_screen.dart';
 import 'trial_end_screen.dart';
+import 'mevzuat_ui.dart';
 import 'theme.dart';
 import 'unread_scans.dart';
 import 'widgets.dart';
@@ -1577,6 +1578,7 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
               padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 12, wide ? 28 : 16, 0),
               sliver: const SliverToBoxAdapter(child: TrialNoticeCard()),
             ),
+          SliverToBoxAdapter(child: MevzuatKarti(padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 12, wide ? 28 : 16, 0))),
           SliverToBoxAdapter(child: UpdateBanner(padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 12, wide ? 28 : 16, 0))),
           SliverPadding(
             padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 14, wide ? 28 : 16, 0),

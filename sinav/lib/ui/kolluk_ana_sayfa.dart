@@ -15,6 +15,7 @@ import '../l10n/l10n.dart';
 import 'app_menu.dart';
 import 'hap_calisma_screen.dart';
 import 'hap_screen.dart';
+import 'community_screens.dart' show MeydanKarti;
 import 'kolluk_araclar.dart';
 import 'kolluk_basucu_screen.dart';
 import 'kolluk_duyuru_screen.dart';
@@ -141,6 +142,8 @@ class KollukAnaSayfa extends StatelessWidget {
         ]),
         SectionTitle(tr('Bilgi yarışması')),
         const BilgiYarisiKarti(),
+        const SizedBox(height: 12),
+        const MeydanKarti(),
         SectionTitle(tr('Hap kart çalışması')),
         const HapCalismaKarti(),
         SectionTitle(tr('Bugünün saha uyarısı')),
@@ -197,7 +200,12 @@ class _Gorevim extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final n = kollukSayilar();
+    // Sayılar seçili görevin yolundan gelir; bütün teşkilatların toplamı altta yazar.
+    final konular = kollukRol(rolId).tumKonular;
+    final kimlik = {for (final t in konular) t.id};
+    final metin = kollukKanunlari.where((k) => k.konular.any(kimlik.contains)).length;
+    final hap = konular.fold<int>(0, (a, t) => a + t.haps.length);
+    final soru = konular.fold<int>(0, (a, t) => a + t.questions.length);
     // Canva A taslağı: cam görünümlü, altın çerçeveli sayı çipleri.
     Widget stat(IconData i, String v, String l, double w) => Container(
           width: w,
@@ -265,12 +273,18 @@ class _Gorevim extends StatelessWidget {
           final cols = box.maxWidth >= 560 ? 4 : 2;
           final w = (box.maxWidth - gap * (cols - 1)) / cols;
           return Wrap(spacing: gap, runSpacing: gap, children: [
-            stat(Icons.menu_book_rounded, '${n.konu}', tr('mevzuat konusu'), w),
-            stat(Icons.gavel_rounded, '${kollukKanunlari.length}', tr('resmî metin'), w),
-            stat(Icons.star_rounded, fmtInt(n.hap), tr('hap bilgi'), w),
-            stat(Icons.quiz_rounded, fmtInt(n.soru), tr('soru'), w),
+            stat(Icons.menu_book_rounded, '${konular.length}', tr('konu'), w),
+            stat(Icons.gavel_rounded, '$metin', tr('resmî metin'), w),
+            stat(Icons.star_rounded, fmtInt(hap), tr('hap bilgi'), w),
+            stat(Icons.quiz_rounded, fmtInt(soru), tr('soru'), w),
           ]);
         }),
+        // Adayların sayısı sınav derslerini de içerir; mevzuat toplamıyla kıyaslanmaz.
+        if (soru < kollukSayilar().soru) ...[
+          const SizedBox(height: 10),
+          Text(tr('Sayılar senin görevine göre. Bütün teşkilatların mevzuatında toplam {0} soru var.', [fmtInt(kollukSayilar().soru)]),
+              style: TextStyle(color: Colors.white.withValues(alpha: .78), fontSize: 12, height: 1.35)),
+        ],
       ]),
     );
   }
@@ -350,7 +364,9 @@ Future<void> gorevSec(BuildContext context) => showModalBottomSheet(
             const SizedBox(height: 4),
             Text(tr('Ana sayfa, saha kartları ve çalışma yolu görevine göre düzenlenir.'), style: TextStyle(color: c.sub)),
             const SizedBox(height: 10),
-            for (final r in kollukRolleri)
+            for (final (kume, roller) in gorevKumeleri()) ...[
+              Padding(padding: const EdgeInsets.fromLTRB(4, 12, 4, 6), child: Text(kume, style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800))),
+              for (final r in roller)
               ListTile(
                 key: ValueKey('gorev-${r.id}'),
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
@@ -362,9 +378,14 @@ Future<void> gorevSec(BuildContext context) => showModalBottomSheet(
                 trailing: r.id == secili ? Icon(Icons.check_circle_rounded, color: c.accInk) : null,
                 onTap: () {
                   p.setKollukRol(r.id);
+                  if (r.aday != null) {
+                    p.addExam(r.aday!);
+                    p.setActiveExam(r.aday!);
+                  }
                   Navigator.pop(ctx);
                 },
               ),
+            ],
           ]),
         );
       },

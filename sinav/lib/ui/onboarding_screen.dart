@@ -2,7 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/content.dart';
 import '../core/kolluk_rehber.dart';
-import 'kolluk_rehber_screen.dart' show rolAdi, rolAciklama, rolSimge;
+import 'kolluk_rehber_screen.dart' show gorevKumeleri, rolAdi, rolAciklama, rolSimge;
 import '../core/progress.dart';
 import 'profile_screen.dart';
 import 'exam_picker.dart';
@@ -36,7 +36,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   void _rolSec(KollukRol r) => setState(() {
         rol = r.id;
         final ids = {for (final e in Content.exams) e.id};
-        final s = [for (final id in r.sinavlar) if (ids.contains(id)) id];
+        final s = [for (final id in {...r.sinavlar, ?r.aday}) if (ids.contains(id)) id];
         selected
           ..clear()
           ..addAll(s.isEmpty ? [AppFlavor.defaultExam] : s);
@@ -190,7 +190,9 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         const SizedBox(height: 6),
         Text(tr('Ana sayfa, saha kartları ve çalışma yolu görevine göre düzenlenir. Seçmek zorunda değilsin; sonra Profil\'den değiştirebilirsin.'), style: TextStyle(color: c.sub)),
         const SizedBox(height: 14),
-        for (final r in kollukRolleri)
+        for (final (kume, roller) in gorevKumeleri()) ...[
+        Padding(padding: const EdgeInsets.fromLTRB(2, 6, 2, 8), child: Text(kume, style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800, fontSize: 15))),
+        for (final r in roller)
           Padding(
             padding: const EdgeInsets.only(bottom: 8),
             child: SCard(
@@ -210,6 +212,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
               ]),
             ),
           ),
+        ],
         const SizedBox(height: 10),
         TextField(
           controller: name,

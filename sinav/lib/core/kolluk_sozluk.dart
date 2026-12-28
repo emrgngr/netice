@@ -98,7 +98,7 @@ const _elleSozluk = <KollukTerim>[
   KollukTerim('Kolluk yetkileri', 'Mülki amir', 'İlde vali, ilçede kaymakam; il ve ilçede genel kolluğun idari amiri.', 'İl İdaresi Kanunu m. 9, 31'),
 
   // Aile, çocuk ve tanık
-  KollukTerim('Aile, çocuk ve tanık', 'Suça sürüklenen çocuk', 'Kanunlarda suç olarak tanımlanan bir fiili işlediği iddiasıyla soruşturma veya kovuşturmaya tabi tutulan ya da işlediği fiilden dolayı güvenlik tedbirine karar verilen çocuk.', 'Çocuk Koruma Kanunu m. 3'),
+  KollukTerim('Aile, çocuk ve tanık', 'Adli süreçteki çocuk', 'Kanunlarda suç olarak tanımlanan bir fiili işlediği iddiasıyla soruşturma veya kovuşturmaya tabi tutulan ya da işlediği fiilden dolayı güvenlik tedbirine karar verilen çocuk. Eski adı: suça sürüklenen çocuk.', 'Çocuk Koruma Kanunu m. 3'),
   KollukTerim('Aile, çocuk ve tanık', 'Korunma ihtiyacı olan çocuk', 'Bedensel, zihinsel, ahlaki, sosyal veya duygusal gelişimi ile kişisel güvenliği tehlikede olan, ihmal veya istismar edilen ya da suç mağduru çocuk.', 'Çocuk Koruma Kanunu m. 3'),
   KollukTerim('Aile, çocuk ve tanık', 'Koruyucu tedbir', 'Şiddet mağduru için işyeri değişikliği, ayrı yerleşim yeri, aile konutu şerhi, geçici koruma gibi tedbirler; gecikmede kolluk amiri de alabilir.', '6284 sayılı Kanun m. 3'),
   KollukTerim('Aile, çocuk ve tanık', 'Önleyici tedbir', 'Şiddet uygulayan hakkında ortak konuttan uzaklaştırma, yaklaşmama, iletişim yasağı, silah teslimi gibi tedbirler; ilk defasında en çok 6 ay için verilir.', '6284 sayılı Kanun m. 5, 8'),

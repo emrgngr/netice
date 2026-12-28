@@ -6,6 +6,8 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <!-- Yarış hatırlatması ve mevzuat değişikliği denetimi telefon yeniden başlayınca da sürsün. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
     <!-- Netice Kolluk sesle tutanak: konuşmayı yazıya çevirme (yalnız kullanıcı mikrofon düğmesine basınca). -->
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
     <application
@@ -65,6 +67,18 @@
             </intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/hap_kart_widget_info" />
         </receiver>
+        <!-- Günün yarışı hatırlatması (telefon kurar, internet gerekmez). -->
+        <receiver android:name=".HatirlatmaReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+            </intent-filter>
+        </receiver>
+        <!-- Mevzuat değişikliği listesini günde birkaç kez denetler. -->
+        <service android:name=".MevzuatService" android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
         <!-- Don't delete the meta-data below.
              This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
         <meta-data

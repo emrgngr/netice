@@ -19,6 +19,7 @@ import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
 
 import '../l10n/l10n.dart';
+import 'delil.dart';
 
 /// Bir alan satırı: etiket ve değer.
 class TSatir {
@@ -26,6 +27,16 @@ class TSatir {
   final String deger;
   final bool uzun;
   const TSatir(this.etiket, this.deger, {this.uzun = false});
+
+  /// Değerdeki numaralı delil dökümü (yoksa boş); çıktıda çizelge olur.
+  DelilMetni get delil => DelilMetni.coz(deger);
+
+  /// Alan tablosunda görünen metin: döküm varsa yerine çizelgeye gönderme.
+  String get tabloMetni {
+    final d = delil;
+    if (d.kayitlar.isEmpty) return deger;
+    return [if (d.on.isNotEmpty) d.on, tr('{0} kalem; ayrıntılı dökümü aşağıdaki çizelgededir.', [d.kayitlar.length]), if (d.son.isNotEmpty) d.son].join('\n');
+  }
 }
 
 /// Bir bölüm (başlık boşsa başlıksız tablo).
@@ -139,6 +150,24 @@ class TutanakBelge {
   /// A4, 2 cm kenar: yazı alanı 9638 twip.
   static const _genis = 9638;
 
+  /// Çizelge sütun genişlikleri (twip); toplamı [_genis].
+  static List<int> _sutunlar(DelilMetni d) {
+    const no = 480;
+    final c = d.cizelge;
+    int enUzun(Iterable<int> x) => x.reduce((a, b) => a > b ? a : b);
+    // Her sütun en uzun kelimesini bölmeden sığdırır (seri no, mühür no); kalan
+    // yer hücrelerdeki yazının uzunluğuna göre paylaşılır.
+    var enAz = [for (var k = 1; k < c.first.length; k++) enUzun([for (final r in c) for (final w in r[k].split(RegExp(r'[\s]+'))) w.length]).clamp(4, 17) * 98 + 190];
+    final enAzTop = enAz.fold<int>(0, (a, b) => a + b);
+    if (enAzTop > _genis - no) enAz = [for (final a in enAz) a * (_genis - no) ~/ enAzTop];
+    final kalan = _genis - no - enAz.fold<int>(0, (a, b) => a + b);
+    final agirlik = [for (var k = 1; k < c.first.length; k++) enUzun([for (final r in c) r[k].length]).clamp(6, 60)];
+    final top = agirlik.fold<int>(0, (a, b) => a + b);
+    final w = [no, for (final (k, a) in agirlik.indexed) enAz[k] + kalan * a ~/ top];
+    w.last += _genis - w.fold<int>(0, (a, b) => a + b);
+    return w;
+  }
+
   String _documentXml() {
     final b = StringBuffer();
     if (ek != null) b.write(_p(_run(ek!, b: true), jc: 'right', after: 0));
@@ -155,13 +184,23 @@ class TutanakBelge {
         sat.write('<w:tr><w:trPr><w:cantSplit/></w:trPr>${_hucre(_p(_run(bol.baslik.toUpperCase().replaceAll('i', 'İ'), b: true, sz: 22), after: 0), _genis, dolgu: 'E7E6E6', span: 2)}</w:tr>');
       }
       for (final s in bol.satirlar) {
-        final deger = s.deger.isEmpty ? (s.uzun ? '$bos\n$bos' : bos) : s.deger;
+        final deger = s.deger.isEmpty ? (s.uzun ? '$bos\n$bos' : bos) : s.tabloMetni;
         sat.write('<w:tr><w:trPr><w:cantSplit/></w:trPr>'
             '${_hucre(_p(_run(s.etiket, b: true, sz: 22), after: 0), 3400, dolgu: 'F5F5F5')}'
             '${_hucre(_p(_run(deger, sz: 22), after: 0), _genis - 3400)}</w:tr>');
       }
       b.write(_tablo([3400, _genis - 3400], sat.toString()));
       b.write(_p('', after: 60));
+      for (final s in bol.satirlar) {
+        final d = s.delil;
+        if (d.kayitlar.isEmpty) continue;
+        final c = d.cizelge, w = _sutunlar(d);
+        b.write(_p(_run('${tr('Döküm')}: ${s.etiket}', b: true, sz: 21), after: 40, keep: true));
+        String satir(List<String> h, {bool bas = false}) =>
+            '<w:tr><w:trPr><w:cantSplit/>${bas ? '<w:tblHeader/>' : ''}</w:trPr>${[for (var k = 0; k < h.length; k++) _hucre(_p(_run(h[k], b: bas || k == 0, sz: 17), after: 0), w[k], dolgu: bas ? 'E7E6E6' : null)].join()}</w:tr>';
+        b.write(_tablo(w, [satir(c.first, bas: true), for (final r in c.skip(1)) satir(r)].join()));
+        b.write(_p('', after: 60));
+      }
     }
     for (final g in govde) {
       b.write(_p(_run(g), jc: 'both', ilk: 709, after: 100));
@@ -251,7 +290,7 @@ class TutanakBelge {
   // -------------------------------------------------------------------------
 
   /// Bu uzunluktan uzun değer PDF'te tablo dışında, paragraf olarak yazılır.
-  static const _uzunSinir = 900;
+  static const _uzunSinir = 1700;
 
   static Map<String, ByteData>? _fontlar;
 
@@ -308,25 +347,47 @@ class TutanakBelge {
             columnWidths: const {0: pw.FractionColumnWidth(.36), 1: pw.FractionColumnWidth(.64)},
             children: [
               for (final s in bol.satirlar)
-                pw.TableRow(children: [
+                // full: etiketin zemini, yanındaki uzun değerle aynı boyda olsun.
+                pw.TableRow(verticalAlignment: pw.TableCellVerticalAlignment.full, children: [
                   hucre(s.etiket, kalin: true, renk: zemin),
-                  s.deger.length > _uzunSinir
+                  s.tabloMetni.length > _uzunSinir
                       ? hucre(tr('(aşağıda)'), soluk: true)
-                      : hucre(s.deger.isEmpty ? (s.uzun ? '$bos\n$bos' : bos) : s.deger, soluk: s.deger.isEmpty),
+                      : hucre(s.deger.isEmpty ? (s.uzun ? '$bos\n$bos' : bos) : s.tabloMetni, soluk: s.deger.isEmpty),
                 ]),
             ],
           ),
           // Sayfaya sığmayacak kadar uzun değerler (ifade, olayın özeti) tablonun
           // altında paragraf paragraf: sayfadan sayfaya taşabilir.
-          for (final s in bol.satirlar.where((s) => s.deger.length > _uzunSinir)) ...[
+          for (final s in bol.satirlar.where((s) => s.tabloMetni.length > _uzunSinir)) ...[
             pw.Padding(
               padding: const pw.EdgeInsets.only(top: 6, bottom: 2),
               child: pw.Text(s.etiket, style: pw.TextStyle(fontWeight: pw.FontWeight.bold, fontSize: 10.5)),
             ),
-            for (final para in s.deger.split(RegExp(r'\n+')).where((x) => x.trim().isNotEmpty))
+            for (final para in s.tabloMetni.split(RegExp(r'\n+')).where((x) => x.trim().isNotEmpty))
               pw.Paragraph(text: para.trim(), textAlign: pw.TextAlign.justify, style: const pw.TextStyle(fontSize: 10.5, lineSpacing: 1.5), margin: const pw.EdgeInsets.only(bottom: 4)),
           ],
           pw.SizedBox(height: 8),
+          for (final s in bol.satirlar.where((s) => s.delil.kayitlar.isNotEmpty)) ...[
+            pw.Padding(
+              padding: const pw.EdgeInsets.only(bottom: 3),
+              child: pw.Text('${tr('Döküm')}: ${s.etiket}', style: pw.TextStyle(fontWeight: pw.FontWeight.bold, fontSize: 10)),
+            ),
+            pw.Table(
+              border: kenar,
+              columnWidths: {for (final (k, w) in _sutunlar(s.delil).indexed) k: pw.FixedColumnWidth(w / 20)},
+              children: [
+                for (final (n, r) in s.delil.cizelge.indexed)
+                  pw.TableRow(repeat: n == 0, decoration: n == 0 ? const pw.BoxDecoration(color: baslikZemin) : null, children: [
+                    for (final (k, h) in r.indexed)
+                      pw.Padding(
+                        padding: const pw.EdgeInsets.symmetric(horizontal: 3.5, vertical: 3),
+                        child: pw.Text(h, style: pw.TextStyle(fontSize: 8.3, lineSpacing: 1, fontWeight: n == 0 || k == 0 ? pw.FontWeight.bold : null)),
+                      ),
+                  ]),
+              ],
+            ),
+            pw.SizedBox(height: 8),
+          ],
         ],
         for (final g in govde)
           pw.Padding(

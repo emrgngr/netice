@@ -10,6 +10,7 @@ import 'store_open.dart';
 
 import '../l10n/l10n.dart';
 import 'legal.dart';
+import 'mevzuat_degisiklik.dart';
 
 /// Güncellemeleri kullanıcıya duyurma:
 /// * "Bu sürümde yenilikler" penceresi: yeni sürüm ilk açıldığında [releaseNotes]
@@ -344,6 +345,7 @@ class UpdateService extends ChangeNotifier with WidgetsBindingObserver {
     }
     if (_lastCheck != null && DateTime.now().difference(_lastCheck!) < const Duration(hours: 1)) return;
     _lastCheck = DateTime.now();
+    MevzuatService.instance.check().ignore();
     await Future.wait([_checkFeed(), if (Platform.isAndroid) _checkPlay()]);
     notifyListeners();
   }

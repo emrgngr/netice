@@ -12,6 +12,9 @@ class KollukTutanakOrnek {
 
   /// Örneğin neden böyle yazıldığını anlatan kısa ders notu.
   final String not;
+
+  /// Olayın kısa hikâyesi: tutanağı okumadan önce ne olduğunu anlatır.
+  final String olay;
   final String kurum;
   final String birim;
 
@@ -19,7 +22,7 @@ class KollukTutanakOrnek {
   /// [KollukTutanakSablon.alanlar] ile aynıdır.
   final Map<String, String> degerler;
 
-  const KollukTutanakOrnek({required this.baslik, required this.not, required this.kurum, required this.birim, required this.degerler});
+  const KollukTutanakOrnek({required this.baslik, required this.not, this.olay = '', required this.kurum, required this.birim, required this.degerler});
 
   Map<String, String> get kimlik => {'kurum': kurum, 'birim': birim};
 
@@ -36,6 +39,7 @@ class KollukTutanakOrnek {
   factory KollukTutanakOrnek.fromJson(Map<String, dynamic> j) => KollukTutanakOrnek(
         baslik: j['baslik'] as String,
         not: j['not'] as String? ?? '',
+        olay: j['olay'] as String? ?? '',
         kurum: j['kurum'] as String? ?? '',
         birim: j['birim'] as String? ?? '',
         degerler: {for (final e in (j['degerler'] as Map<String, dynamic>).entries) e.key: e.value as String},
@@ -59,5 +63,5 @@ Map<String, List<KollukTutanakOrnek>>? kollukTutanakOrnekleriHazir;
 Future<Map<String, List<KollukTutanakOrnek>>> kollukTutanakOrnekleri() =>
     _yuk ??= rootBundle
         .load('assets/kolluk_tutanak/ornekler.json')
-        // loadString büyük dosyada ayrı isolate kullanır; burada gerek yok (~230 KB).
+        // loadString büyük dosyada ayrı isolate kullanır; burada gerek yok (~300 KB).
         .then((b) => kollukTutanakOrnekleriHazir = kollukTutanakOrnekleriCoz(utf8.decode(b.buffer.asUint8List(b.offsetInBytes, b.lengthInBytes))));

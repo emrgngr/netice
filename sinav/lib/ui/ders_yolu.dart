@@ -19,7 +19,19 @@ import 'widgets.dart';
 class DersYolu extends StatefulWidget {
   final List<Subject> subjects;
   final String Function(Subject s)? ad;
-  const DersYolu({super.key, required this.subjects, this.ad});
+
+  /// Dersin sınavdaki payı ("Türkçe: 40 soru"); başlığın altında görünür.
+  final String? Function(Subject s)? pay;
+
+  /// Dersin sonundaki "Ders testi" düğmesi; null ise düğme yok.
+  final void Function(Subject s)? onTest;
+
+  /// Bu dersten önce "Ek çalışma" başlığı gelir.
+  final Subject? ekBasi;
+
+  /// Yolun sonundaki kart (ör. sınav provası).
+  final Widget? son;
+  const DersYolu({super.key, required this.subjects, this.ad, this.pay, this.onTest, this.ekBasi, this.son});
 
   @override
   State<DersYolu> createState() => _DersYoluState();
@@ -41,9 +53,14 @@ class _DersYoluState extends State<DersYolu> {
         _Devam(topic: simdi),
       ],
       for (final s in widget.subjects) ...[
+        if (s == widget.ekBasi) ...[
+          SectionTitle(tr('Ek çalışma')),
+          Text(tr('Sınavın soru dağılımında ayrı bölümü olmayan ama hazırlığını tamamlayan dersler.'), style: TextStyle(color: c.sub, height: 1.4)),
+        ],
         const SizedBox(height: 14),
         _DersBasligi(
           s: s,
+          pay: widget.pay?.call(s),
           ad: widget.ad?.call(s) ?? s.name,
           acik: _acik[s.id] ?? s == simdiDers,
           onTap: () => setState(() => _acik[s.id] = !(_acik[s.id] ?? s == simdiDers)),
@@ -54,9 +71,20 @@ class _DersYoluState extends State<DersYolu> {
             child: Column(children: [
               for (final (k, t) in s.topics.indexed)
                 _Durak(key: ValueKey('durak-${t.id}'), topic: t, sira: k, son: k == s.topics.length - 1, simdi: t == simdi),
+              if (widget.onTest != null)
+                Padding(
+                  padding: const EdgeInsets.only(top: 6),
+                  child: OutlinedButton.icon(
+                    key: ValueKey('ders-testi-${s.id}'),
+                    onPressed: () => widget.onTest!(s),
+                    icon: const Icon(Icons.quiz_outlined),
+                    label: Text(tr('Ders testi: {0}', [widget.ad?.call(s) ?? s.name]), textAlign: TextAlign.center),
+                  ),
+                ),
             ]),
           ),
       ],
+      if (widget.son != null) ...[const SizedBox(height: 18), widget.son!],
       const SizedBox(height: 14),
       Text(tr('Konular kilitli değildir; istediğin konudan başlayabilirsin.'), textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
     ]);
@@ -103,9 +131,10 @@ class _Devam extends StatelessWidget {
 class _DersBasligi extends StatelessWidget {
   final Subject s;
   final String ad;
+  final String? pay;
   final bool acik;
   final VoidCallback onTap;
-  const _DersBasligi({required this.s, required this.ad, required this.acik, required this.onTap});
+  const _DersBasligi({required this.s, required this.ad, required this.acik, required this.onTap, this.pay});
 
   @override
   Widget build(BuildContext context) {
@@ -121,6 +150,7 @@ class _DersBasligi extends StatelessWidget {
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(ad, style: TextStyle(fontSize: 16.5, height: 1.25, fontWeight: FontWeight.w800, color: c.ink)),
+            if (pay != null) ...[const SizedBox(height: 5), Pill(pay!, icon: Icons.fact_check_outlined)],
             const SizedBox(height: 8),
             Bar(value: s.topics.isEmpty ? 0 : biten / s.topics.length, color: c.btn, height: 8),
             const SizedBox(height: 6),

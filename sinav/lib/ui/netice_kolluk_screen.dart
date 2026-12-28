@@ -29,6 +29,7 @@ import '../l10n/l10n.dart';
 import 'hap_calisma_screen.dart';
 import 'hap_screen.dart';
 import 'ders_yolu.dart';
+import 'kolluk_ana_sayfa.dart' show gorevSec;
 import 'kolluk_basucu_screen.dart';
 import 'kolluk_duyuru_screen.dart';
 import 'kolluk_kutuphane_screen.dart';
@@ -240,8 +241,10 @@ class _Basla extends StatelessWidget {
       SectionTitle(tr('Görevine göre çalışma yolu')),
       KollukRolKarti(rol: rol),
       const SizedBox(height: 10),
+      for (final (kume, roller) in gorevKumeleri()) ...[
+      Padding(padding: const EdgeInsets.only(top: 6, bottom: 8), child: Text(kume, style: TextStyle(color: c.sub, fontWeight: FontWeight.w800))),
       Wrap(spacing: 8, runSpacing: 8, children: [
-        for (final r in kollukRolleri)
+        for (final r in roller)
           ChoiceChip(
             avatar: Icon(rolSimge(r.id), size: 16, color: r.id == rol.id ? Colors.white : c.accInk),
             label: Text(rolAdi(r.id)),
@@ -254,6 +257,7 @@ class _Basla extends StatelessWidget {
             onSelected: (_) => p.setKollukRol(r.id),
           ),
       ]),
+      ],
       SectionTitle(tr('Bölümler')),
       TileGrid(children: [
         for (final s in kollukGorunenSekmeler.skip(1))
@@ -475,6 +479,7 @@ class _AnlatimState extends State<_Anlatim> {
     final p = ProgressScope.of(context);
     final words = searchWords(_q);
     final yolda = words.isEmpty && p.pathView;
+    final gorev = gorevOf(p.kollukRol, p.activeExam);
     final dersler = [...kollukMevzuat, ...kollukMeslek];
     bool uygun(Topic t) => words.isEmpty || words.every((w) => foldSearch('${t.title} ${t.source ?? ''} ${t.summary.map((s) => s.heading).join(' ')}').contains(w));
     return PageBody(max: 980, children: [
@@ -519,7 +524,32 @@ class _AnlatimState extends State<_Anlatim> {
         ),
       ],
       if (yolda)
-        Center(child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 760), child: DersYolu(subjects: dersler, ad: dersKisaAdi)))
+        Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 760),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              const SizedBox(height: 12),
+              // Yalnız kullanıcının görevine ait konular; tamamı "Liste"de.
+              SCard(
+                key: const ValueKey('yol-gorevi'),
+                onTap: () => gorevSec(context),
+                padding: const EdgeInsets.all(14),
+                child: Row(children: [
+                  Icon(rolSimge(gorev.id), color: c.accInk),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Text(rolAdi(gorev.id), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                      Text(tr('Yol yalnız senin görevine göre kuruldu. Değiştirmek için dokun; bütün mevzuat Liste\'de.'), style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.35)),
+                    ]),
+                  ),
+                  Icon(Icons.edit_outlined, color: c.accInk, size: 20),
+                ]),
+              ),
+              GorevYolu(rol: gorev),
+            ]),
+          ),
+        )
       else
       for (final s in dersler)
         if (_ders == null || _ders == s.id)

@@ -16,6 +16,7 @@ import 'tools_screen.dart';
 import 'scope.dart';
 import 'pdf_export_sheet.dart';
 import 'soru_sayisi.dart';
+import 'sinav_denemesi_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
@@ -144,6 +145,7 @@ class TestsScreen extends StatelessWidget {
                   onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ScoreScreen())),
                 ),
               ]),
+              GecmisDuzenBolumu(examId: exam.id),
               SectionTitle(tr('Ders testleri')),
               TileGrid(phone: 2, wide: 4, minTile: 140, children: [
                 for (final s in Content.subjectsOf(exam.id))

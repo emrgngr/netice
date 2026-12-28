@@ -9,6 +9,7 @@ import 'core/flavor.dart';
 import 'core/kolluk_kutuphane.dart';
 import 'core/library.dart';
 import 'core/mevzuat.dart';
+import 'core/mevzuat_degisiklik.dart';
 import 'core/pro.dart';
 import 'core/pro_sinir.dart';
 import 'core/official_calendar.dart';
@@ -46,6 +47,7 @@ Future<void> main() async {
   }));
   // Mevzuat güncellemeleri: önce kayıtlı kopya, sonra internet (beklenmez).
   MevzuatService.instance.load();
+  DegisiklikService.instance.load();
   // ÖSYM resmî sınav takvimi: geri sayım ve başvuru tarihleri buradan güncellenir.
   OfficialCalendar.instance.addListener(p.externalChanged);
   OfficialCalendar.instance.load();

@@ -775,7 +775,7 @@ const yanlisBilinenler = <YanlisBilinen>[
       konu: 'km_cocuk_koruma'),
   YanlisBilinen('y_cocuk_savci', _gk,
       yanlis: 'Çocuk hakkındaki soruşturmayı nöbetçi savcı yürütür, kolluk ifade alır.',
-      dogru: 'Suça sürüklenen çocuk hakkındaki soruşturma, çocuk bürosunda görevli Cumhuriyet savcısı tarafından bizzat yapılır.',
+      dogru: 'Adli süreçteki çocuk hakkındaki soruşturma, çocuk bürosunda görevli Cumhuriyet savcısı tarafından bizzat yapılır.',
       dayanak: '5395 s. ÇKK m. 15',
       konu: 'km_cocuk_koruma'),
   YanlisBilinen('y_6284_hakim', _gk,

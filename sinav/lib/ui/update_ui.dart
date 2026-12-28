@@ -3,11 +3,13 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../core/content.dart';
 import '../core/mevzuat.dart';
+import '../core/mevzuat_degisiklik.dart';
 import '../core/official_calendar.dart';
 import 'calendar_screen.dart';
 import '../core/progress.dart';
 import '../core/updates.dart';
 import '../l10n/l10n.dart';
+import 'mevzuat_degisiklik_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -182,7 +184,7 @@ class MevzuatBanner extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(
-        listenable: MevzuatService.instance,
+        listenable: Listenable.merge([MevzuatService.instance, DegisiklikService.instance]),
         builder: (context, _) {
           final p = ProgressScope.of(context);
           final c = context.c;
@@ -190,8 +192,10 @@ class MevzuatBanner extends StatelessWidget {
             for (final u in MevzuatService.instance.updates)
               if (!p.mevzuatSeen.contains(u.id) && u.relevantFor(p.exams)) u,
           ];
-          if (list.isEmpty) return const SizedBox.shrink();
+          final yeni = DegisiklikService.instance.okunmamis(p);
+          if (list.isEmpty && yeni.isEmpty) return const SizedBox.shrink();
           return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            if (yeni.isNotEmpty) Padding(padding: const EdgeInsets.only(bottom: 14), child: _DegisiklikKarti(yeni)),
             for (final u in list)
               Padding(
                 padding: const EdgeInsets.only(bottom: 14),
@@ -236,6 +240,59 @@ class MevzuatBanner extends StatelessWidget {
   static String _short(String s) {
     final t = s.trim();
     return t;
+  }
+}
+
+/// Okunmamış mevzuat değişikliklerinin bilgi kartı. Tek değişiklikte düğme o
+/// değişikliği, birden çoğunda başlıkları ve listeyi açar.
+class _DegisiklikKarti extends StatelessWidget {
+  final List<MevzuatDegisikligi> yeni;
+  const _DegisiklikKarti(this.yeni);
+
+  static const _enCok = 3;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final tek = yeni.length == 1;
+    return _InfoCard(
+      colors: [c.hero1, c.hero2],
+      icon: Icons.gavel_rounded,
+      title: tek ? yeni.first.baslik : tr('{0} mevzuat değişikliği', [yeni.length]),
+      text: tek ? yeni.first.kisa : tr('Konularını ilgilendiren kurallar değişti. Başlığa dokunup oku.'),
+      extra: [
+        if (!tek) ...[
+          const SizedBox(height: 6),
+          for (final d in yeni.take(_enCok))
+            InkWell(
+              onTap: () => MevzuatDegisiklikEkrani.open(context, d),
+              borderRadius: BorderRadius.circular(10),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: 7),
+                child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  const Padding(padding: EdgeInsets.only(top: 1), child: Icon(Icons.arrow_circle_right_rounded, color: Colors.white, size: 18)),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(d.baslik,
+                        style: const TextStyle(
+                            color: Colors.white, fontSize: 14, height: 1.35, fontWeight: FontWeight.w700, decoration: TextDecoration.underline, decorationColor: Colors.white)),
+                  ),
+                ]),
+              ),
+            ),
+        ],
+      ],
+      actions: [
+        FilledButton.icon(
+          key: const ValueKey('degisikligi-oku'),
+          style: _whiteFilled(c.hero2),
+          onPressed: () => tek ? MevzuatDegisiklikEkrani.open(context, yeni.first) : MevzuatDegisiklikListesi.open(context),
+          icon: const Icon(Icons.menu_book_rounded, size: 18),
+          label: Text(tek ? tr('Değişikliği oku') : tr('Hepsini gör'), style: const TextStyle(fontWeight: FontWeight.w800)),
+        ),
+      ],
+      onClose: () => ProgressScope.read(context).markMevzuatSeenAll([for (final d in yeni) d.id]),
+    );
   }
 }
 

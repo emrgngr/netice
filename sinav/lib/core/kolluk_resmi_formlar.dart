@@ -155,7 +155,6 @@ List<KollukTutanakSablon> kollukResmiFormlar() {
       govde: [
         tr('Kimliği belirlenen şahsın Karayolları Trafik Kanununun yukarıda belirlenen maddesine aykırı hareketinden dolayı cezalandırılması için işbu tutanak bir nüshası «{0}» Cumhuriyet Savcılığına verilmek üzere 4 nüsha olarak tanzim edilmiştir.', [tr('Cumhuriyet savcılığı')]),
       ],
-      kapanis: tr('İşbu tutanak düzenlenerek imza altına alınmıştır.'),
       imza: [tDuzenleyen, tIhlalEden],
       dipnot: [seriNot],
     ),
@@ -181,7 +180,6 @@ List<KollukTutanakSablon> kollukResmiFormlar() {
         (tr('Sürücünün'), [tr('Sürücünün adı soyadı'), tr('Belge no / sınıfı'), tr('Belgesini aldığı yer ve tarih')]),
         (tr('Aracın'), [tr('Men ediliş tarihi / saati'), tr('Teslim tarihi / saati'), tr('Parka giriş tarihi / saati'), tr('Parktan çıkış tarihi / saati'), tr('Trafikten men edildiği yer')]),
       ],
-      kapanis: tr('İşbu tutanak düzenlenerek imza altına alınmıştır.'),
       imza: [tr('Teslim alan görevli (adı soyadı)'), tr('Aracı teslim alan sahibi / vekili (adı soyadı)')],
       dipnot: [seriNot],
     ),
@@ -210,7 +208,6 @@ List<KollukTutanakSablon> kollukResmiFormlar() {
         (tr('Sürücü belgesinin'), [tr('Belgenin alındığı il/ilçe'), tr('Belgenin numarası / sınıfı'), tr('Geri alınma tarihi ve saati'), tr('Geri alınma nedeni (alkol 48/5 – kaçıncı kez, promil; 51/2-b hız; 100 ceza puanı – kaçıncı kez)'), tr('Geri alınma süresi')]),
         (tr('İşlem ve araç'), [tr('İşlem yapan ekibin kodu'), tr('Ceza makbuz seri no'), tr('İşlem yapılan araç plakası'), tr('Aracın cinsi'), tr('Aracın kullanım amacı (hususi / ticari / resmî)'), tr('Sürücünün belgesini teslim almak istediği kuruluş'), tr('Aracı teslim alan sürücü (adı soyadı, T.C. kimlik no, belge no, tarihi, alındığı yer, adresi)')]),
       ],
-      kapanis: tr('İşbu tutanak düzenlenerek imza altına alınmıştır.'),
       imza: [tr('Tutanağı düzenleyen (adı soyadı, sicil, rütbe)'), tr('Ekip görevlisi (adı soyadı, sicil, rütbe)'), tr('Sürücü belgesi sahibi'), tr('Aracı teslim alan')],
       dipnot: [seriNot],
     ),

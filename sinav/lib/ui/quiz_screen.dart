@@ -14,6 +14,7 @@ import '../core/solve.dart';
 import '../core/time_alerts.dart';
 import 'time_alert_screen.dart';
 import 'solve_screen.dart';
+import 'bilgi_yarisi_screen.dart' show YarisJokeri;
 import 'ders_simge.dart';
 import 'konfeti.dart';
 import 'pro_kilit.dart';
@@ -146,7 +147,132 @@ class _QuizScreenState extends State<QuizScreen> {
   final Map<int, SolvePlan> _plans = {};
   SolvePlan _plan(int k) => _plans.putIfAbsent(k, () => SolvePlan.of(questions[k]));
 
-  Set<int> _eliminated(int k) => {for (final h in _plan(k).hints.take(hintLv[k] ?? 0)) ...h.eliminate};
+  Set<int> _eliminated(int k) => {for (final h in _plan(k).hints.take(hintLv[k] ?? 0)) ...h.eliminate, ...?_jokerle[k]};
+
+  // --- Süre ve joker (konu testinde, kullanıcı açarsa) ---------------------
+
+  /// Joker ve süre kipi: soru başına kalan saniye, jokerle elenen şıklar.
+  final Map<int, int> _kalan = {};
+  final Map<int, Set<int>> _jokerle = {};
+  final Set<int> _suresiDolan = {};
+  int _yariKul = 0, _ekKul = 0, _ciftKul = 0;
+
+  /// Çift cevap jokerinin açık olduğu soru.
+  int? _ciftSoru;
+
+  int get _soruSure => practice ? ProgressScope.read(context).testSure : -1;
+
+  /// Her joker on soruda bir yenilenir.
+  int get _jokerHakki => 1 + revealed.length ~/ 10;
+  int _kalanSure(int k) => _kalan[k] ?? _soruSure;
+  int _acikSik(int k) => questions[k].options.length - _eliminated(k).length;
+
+  void _soruTik() {
+    if (_soruSure <= 0 || revealed.contains(i) || drawing) return;
+    if (!(ModalRoute.of(context)?.isCurrent ?? true)) return;
+    final v = _kalanSure(i) - 1;
+    _kalan[i] = v;
+    if (v > 0) return;
+    if (widget.haktanSay) {
+      if (!ProSinir.instance.izinVar(Kota.soru)) return;
+      ProSinir.instance.kullan(Kota.soru);
+    }
+    // Süre doldu: soru boş sayılır, doğru cevap ve açıklama görünür.
+    answers[i] = null;
+    revealed.add(i);
+    _suresiDolan.add(i);
+    combo = 0;
+    _aciklamayaKay(i);
+  }
+
+  void _yariYariya() {
+    final q = questions[i];
+    final elenen = _eliminated(i);
+    final yanlis = [for (var o = 0; o < q.options.length; o++) if (o != q.answer && !elenen.contains(o)) o]..shuffle();
+    setState(() {
+      _yariKul++;
+      _jokerle.putIfAbsent(i, () => {}).addAll(yanlis.skip(1));
+    });
+  }
+
+  Future<void> _sureSec() async {
+    final p = ProgressScope.read(context);
+    final v = await showModalBottomSheet<int>(
+      context: context,
+      showDragHandle: true,
+      isScrollControlled: true,
+      builder: (ctx) => SafeArea(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
+          child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            Text(tr('Süre ve joker'), style: TextStyle(color: ctx.c.ink, fontWeight: FontWeight.w900, fontSize: 19)),
+            const SizedBox(height: 6),
+            Text(tr('Testi yarışma gibi çöz: soru başına süre, yarı yarıya, ek süre ve çift cevap. Jokerler on soruda bir yenilenir. Denemelerde kapalıdır.'),
+                style: TextStyle(color: ctx.c.sub, height: 1.45)),
+            const SizedBox(height: 14),
+            Wrap(spacing: 8, runSpacing: 8, children: [
+              for (final s in const [-1, 0, 15, 20, 30, 45, 60, 90, 120, 180])
+                ChoiceChip(
+                  key: ValueKey('test-sure-$s'),
+                  label: Text(switch (s) { -1 => tr('Kapalı'), 0 => tr('Yalnız joker'), _ => tr('{0} saniye', [s]) }),
+                  selected: p.testSure == s,
+                  showCheckmark: false,
+                  selectedColor: ctx.c.btn,
+                  labelStyle: TextStyle(fontWeight: FontWeight.w700, color: p.testSure == s ? Colors.white : ctx.c.ink),
+                  onSelected: (_) => Navigator.pop(ctx, s),
+                ),
+            ]),
+          ]),
+        ),
+      ),
+    );
+    if (v == null || !mounted) return;
+    p.setTestSure(v);
+    setState(_kalan.clear);
+  }
+
+  Widget _jokerSeridi(SinavColors c) {
+    final kapali = revealed.contains(i);
+    final sure = _soruSure;
+    final kalan = _kalanSure(i);
+    final az = kalan <= 5;
+    Widget j(Key k, IconData s, String ad, int kul, bool uygun, VoidCallback f, {bool acik = false}) => Expanded(
+          child: YarisJokeri(key: k, simge: s, ad: ad, acik: acik, yazi: c.accInk, zemin: c.accSoft, onTap: kapali || kul >= _jokerHakki || !uygun ? null : f),
+        );
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 6, 16, 2),
+      child: IntrinsicHeight(
+        child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          if (sure > 0) ...[
+            Center(
+              child: Ring(
+                key: const ValueKey('soru-suresi'),
+                value: (kalan / sure).clamp(0, 1).toDouble(),
+                size: 50,
+                stroke: 6,
+                color: az ? c.bad : c.em,
+                child: Text('${kalan < 0 ? 0 : kalan}', style: TextStyle(color: az ? c.bad : c.ink, fontWeight: FontWeight.w900, fontSize: 16)),
+              ),
+            ),
+            const SizedBox(width: 8),
+          ],
+          j(const ValueKey('joker-yari'), Icons.star_half_rounded, tr('Yarı yarıya'), _yariKul, _acikSik(i) > 2, _yariYariya),
+          const SizedBox(width: 8),
+          if (sure > 0) ...[
+            j(const ValueKey('joker-sure'), Icons.more_time_rounded, tr('Ek süre'), _ekKul, true, () => setState(() {
+                  _ekKul++;
+                  _kalan[i] = kalan + (sure ~/ 2).clamp(10, 60);
+                })),
+            const SizedBox(width: 8),
+          ],
+          j(const ValueKey('joker-cift'), Icons.filter_2_rounded, tr('Çift cevap'), _ciftKul, _acikSik(i) > 2 && _ciftSoru != i, () => setState(() {
+                _ciftKul++;
+                _ciftSoru = i;
+              }), acik: _ciftSoru == i && !kapali),
+        ]),
+      ),
+    );
+  }
 
   void _hint() {
     final n = _plan(i).hints.length;
@@ -162,7 +288,10 @@ class _QuizScreenState extends State<QuizScreen> {
     if (widget.timeLimit != null) alerts = TimeAlertWatcher(ProgressScope.read(context), widget.timeLimit!);
     timer = Timer.periodic(const Duration(seconds: 1), (_) {
       if (!mounted || finished) return;
-      setState(() => seconds++);
+      setState(() {
+        seconds++;
+        _soruTik();
+      });
       final lim = widget.timeLimit;
       if (lim == null) return;
       if (seconds >= lim) {
@@ -197,6 +326,14 @@ class _QuizScreenState extends State<QuizScreen> {
   void _choose(int o) {
     if (practice && revealed.contains(i)) return;
     if (practice && _eliminated(i).contains(o)) return;
+    if (practice && _ciftSoru == i && o != questions[i].answer) {
+      // Çift cevap: ilk yanlış seçim yalnız o şıkkı eler.
+      setState(() {
+        _ciftSoru = null;
+        _jokerle.putIfAbsent(i, () => {}).add(o);
+      });
+      return;
+    }
     if (practice && widget.haktanSay) {
       if (!ProSinir.instance.izinVar(Kota.soru)) {
         proKilitAc(context, Kota.soru);
@@ -215,16 +352,17 @@ class _QuizScreenState extends State<QuizScreen> {
         revealed.add(i);
         combo = o == q.answer ? combo + 1 : 0;
       });
-      // Açıklama ekranın altında kalmasın: görünecek kadar kaydırılır.
-      final k = i;
-      WidgetsBinding.instance.addPostFrameCallback((_) {
+      _aciklamayaKay(i);
+    }
+  }
+
+  /// Açıklama ekranın altında kalmasın: görünecek kadar kaydırılır.
+  void _aciklamayaKay(int k) => WidgetsBinding.instance.addPostFrameCallback((_) {
         final ctx = _explainKeys[k]?.currentContext;
         if (ctx == null || !ctx.mounted) return;
         Scrollable.ensureVisible(ctx,
             duration: const Duration(milliseconds: 320), curve: Curves.easeOutCubic, alignmentPolicy: ScrollPositionAlignmentPolicy.keepVisibleAtEnd);
       });
-    }
-  }
 
   void _toggleStruck(int k, int o) => setState(() {
         final set = struck.putIfAbsent(k, () => {});
@@ -388,6 +526,7 @@ class _QuizScreenState extends State<QuizScreen> {
       ),
       if (practice && widget.haktanSay)
         const Padding(padding: EdgeInsets.symmetric(horizontal: 16), child: ProKalanSatiri(Kota.soru, esik: 10)),
+      if (_soruSure >= 0) _jokerSeridi(c),
       Expanded(
         // Soruyu sağa-sola kaydırarak geçiş (karalama açıkken kapalı).
         child: PageView.builder(
@@ -413,6 +552,7 @@ class _QuizScreenState extends State<QuizScreen> {
       if (shown)
         AnswerFeedbackBar(
           correct: answers[i] == q.answer,
+          sureDoldu: _suresiDolan.contains(i),
           answer: String.fromCharCode(65 + q.answer),
           combo: combo,
           label: i == n - 1 ? tr('Bitir') : tr('Sonraki'),
@@ -451,6 +591,13 @@ class _QuizScreenState extends State<QuizScreen> {
       appBar: AppBar(
         title: FitText(widget.title, maxLines: 2),
         actions: [
+          if (practice)
+            IconButton(
+              key: const ValueKey('sure-joker'),
+              tooltip: tr('Süre ve joker'),
+              onPressed: _sureSec,
+              icon: Icon(_soruSure >= 0 ? Icons.sports_esports_rounded : Icons.sports_esports_outlined, color: _soruSure >= 0 ? c.em : null),
+            ),
           Center(
             child: Tooltip(
               message: alerts == null ? '' : tr('Süre uyarıları'),
@@ -648,7 +795,8 @@ class AnswerFeedbackBar extends StatelessWidget {
   final String label;
   final VoidCallback onNext;
   final VoidCallback? onBack;
-  const AnswerFeedbackBar({super.key, required this.correct, required this.answer, required this.label, required this.onNext, this.combo = 0, this.onBack});
+  final bool sureDoldu;
+  const AnswerFeedbackBar({super.key, this.sureDoldu = false, required this.correct, required this.answer, required this.label, required this.onNext, this.combo = 0, this.onBack});
 
   @override
   Widget build(BuildContext context) {
@@ -671,7 +819,7 @@ class AnswerFeedbackBar extends StatelessWidget {
               Icon(correct ? Icons.check_circle_rounded : Icons.cancel_rounded, color: ink, size: 26),
               const SizedBox(width: 8),
               Expanded(
-                child: Text(correct ? tr('Doğru!') : tr('Doğru cevap: {0}', [answer]), style: TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: ink)),
+                child: Text(correct ? tr('Doğru!') : (sureDoldu ? tr('Süre doldu. Doğru cevap: {0}', [answer]) : tr('Doğru cevap: {0}', [answer])), style: TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: ink)),
               ),
               if (correct && combo >= 3) Pill(tr('{0} doğru üst üste', [combo]), icon: Icons.local_fire_department_rounded),
             ]),

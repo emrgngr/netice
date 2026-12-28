@@ -17,8 +17,10 @@ import 'pro_kilit.dart';
 import 'quiz_screen.dart';
 import '../core/pro_sinir.dart';
 import '../core/progress.dart' show TestResult;
+import 'ders_yolu.dart';
 import 'scope.dart';
 import 'soru_sayisi.dart';
+import 'study_screen.dart' show SinavProvasiKarti;
 import 'theme.dart';
 import 'topic_screen.dart';
 import 'widgets.dart';
@@ -87,8 +89,53 @@ String rolAdi(String id) => switch (id) {
       'gumruk' => tr('Gümrük muhafaza'),
       'infaz' => tr('İnfaz ve koruma'),
       'terfi' => tr('Rütbe terfi ve komiser yardımcılığı'),
+      'korucu' => tr('Güvenlik korucusu'),
+      'ozel_harekat_aday' => tr('Özel harekât adayı'),
+      'bekci_aday' => tr('Bekçi adayı'),
+      'jsga_aday' => tr('Jandarma ve Sahil Güvenlik Akademisi adayı'),
+      'jandarma_aday' => tr('Jandarma astsubay ve uzman erbaş adayı'),
+      'msu_aday' => tr('Harp okulu (MSÜ) adayı'),
+      'amyo_aday' => tr('Astsubay meslek yüksekokulu adayı'),
+      'uzman_aday' => tr('Uzman çavuş ve sözleşmeli er adayı'),
+      'korucu_aday' => tr('Güvenlik korucusu adayı'),
+      'ozel_guvenlik_aday' => tr('Özel güvenlik adayı'),
+      'gumruk_aday' => tr('Gümrük muhafaza adayı'),
+      'infaz_aday' => tr('İnfaz ve koruma adayı'),
+      'itfaiye_aday' => tr('İtfaiye eri adayı'),
+      'misyon_aday' => tr('Misyon koruma adayı'),
       _ => id,
     };
+
+/// Yol aşamasının adı: sınav dersleri kendi adıyla, diğerleri göreve göre.
+String yolAsamaAdi(KollukRol r, YolAsamasi y, Subject s) => switch (y) {
+      YolAsamasi.temel => r.aday == null ? tr('Önce kendi mevzuatın') : tr('Kurumunun mevzuatı'),
+      YolAsamasi.sik => r.aday == null ? tr('Görevde sık karşılaşılanlar') : tr('Temel kolluk konuları'),
+      YolAsamasi.tamamlayici => tr('Personel, disiplin ve haklar'),
+      YolAsamasi.ders => dersKisaAdi(s),
+    };
+
+/// Göreve özel ders yolu: aşama aşama, yalnız o göreve ait konular.
+class GorevYolu extends StatelessWidget {
+  final KollukRol rol;
+  const GorevYolu({super.key, required this.rol});
+
+  @override
+  Widget build(BuildContext context) {
+    final a = {for (final (y, s) in rol.asamalar) s.id: y};
+    return DersYolu(
+      key: ValueKey('gorev-yolu-${rol.id}'),
+      subjects: [for (final (_, s) in rol.asamalar) s],
+      ad: (s) => yolAsamaAdi(rol, a[s.id]!, s),
+      son: rol.aday == null ? null : SinavProvasiKarti(examId: rol.aday!),
+    );
+  }
+}
+
+/// Görev seçim listesi: önce görevdekiler, sonra adaylar.
+List<(String, List<KollukRol>)> gorevKumeleri() => [
+      (tr('Görevdeyim'), kollukPersonelRolleri),
+      (tr('Adayım, sınava hazırlanıyorum'), kollukAdayRolleri),
+    ];
 
 String rolAciklama(String id) => switch (id) {
       'polis' => tr('PVSK, gözaltı, arama, adli kolluk; sahada en çok kullanılan yetkiler'),
@@ -103,6 +150,8 @@ String rolAciklama(String id) => switch (id) {
       'gumruk' => tr('Kaçakçılık, uyuşturucu, aklama ve el koyma'),
       'infaz' => tr('İnfaz kanunu, ceza muhakemesi ve personel mevzuatı'),
       'terfi' => tr('Rütbe terfi, disiplin, Devlet memurları ve resmî yazışma'),
+      'korucu' => tr('Köy Kanunu, il idaresi, silah ve terörle mücadele'),
+      _ when kollukRol(id).aday != null => tr('Sınavının dersleri, kurumunun mevzuatı ve mülakat hazırlığı sırayla'),
       _ => '',
     };
 
@@ -119,6 +168,17 @@ IconData rolSimge(String id) => switch (id) {
       'gumruk' => Icons.inventory_2_outlined,
       'infaz' => Icons.lock_outline_rounded,
       'terfi' => Icons.workspace_premium_outlined,
+      'korucu' || 'korucu_aday' => Icons.landscape_outlined,
+      'ozel_harekat_aday' => Icons.gps_fixed_rounded,
+      'bekci_aday' => Icons.nightlight_outlined,
+      'jsga_aday' || 'jandarma_aday' => Icons.shield_outlined,
+      'msu_aday' || 'amyo_aday' => Icons.school_outlined,
+      'uzman_aday' => Icons.military_tech_outlined,
+      'ozel_guvenlik_aday' => Icons.security_rounded,
+      'gumruk_aday' => Icons.inventory_2_outlined,
+      'infaz_aday' => Icons.lock_outline_rounded,
+      'itfaiye_aday' => Icons.local_fire_department_outlined,
+      'misyon_aday' => Icons.public_rounded,
       _ => Icons.shield_outlined,
     };
 
@@ -278,8 +338,10 @@ class _KollukRehberiScreenState extends State<KollukRehberiScreen> {
           SectionTitle(tr('Görevine göre çalışma yolu')),
           KollukRolKarti(rol: rol),
           const SizedBox(height: 10),
+          for (final (kume, roller) in gorevKumeleri()) ...[
+          Padding(padding: const EdgeInsets.only(top: 6, bottom: 8), child: Text(kume, style: TextStyle(color: c.sub, fontWeight: FontWeight.w800))),
           Wrap(spacing: 8, runSpacing: 8, children: [
-            for (final r in kollukRolleri)
+            for (final r in roller)
               ChoiceChip(
                 key: ValueKey('rol-${r.id}'),
                 avatar: Icon(rolSimge(r.id), size: 16, color: r.id == rol.id ? Colors.white : c.accInk),
@@ -293,6 +355,7 @@ class _KollukRehberiScreenState extends State<KollukRehberiScreen> {
                 onSelected: (_) => p.setKollukRol(r.id),
               ),
           ]),
+          ],
           SectionTitle(tr('Saha kartları')),
           Text(tr('Görevde en çok başvurulan durumlar: dayanak maddesiyle kısa bilgi, konunun tamamı ve resmî metin.'),
               style: TextStyle(color: c.sub, height: 1.4)),
@@ -472,7 +535,7 @@ class KollukRolKarti extends StatelessWidget {
             const SizedBox(height: 4),
             Text(rolAciklama(rol.id), style: TextStyle(color: c.sub, fontSize: 13, height: 1.35)),
             const SizedBox(height: 6),
-            Text(tr('{0} konu · önce {1} temel konu', [konular.length, rol.konular(rol.temel).length]),
+            Text(tr('{0} konu · {1} aşama', [konular.length, rol.asamalar.length]),
                 style: TextStyle(color: c.ink, fontWeight: FontWeight.w700, fontSize: 12.5)),
           ]),
         ),
@@ -642,11 +705,6 @@ class KollukRolScreen extends StatelessWidget {
     final c = context.c;
     final hepsi = rol.tumKonular;
     final v = _ilerleme(context, hepsi);
-    final bolumler = [
-      (tr('1. Önce bunlar'), tr('Görevin temel mevzuatı'), rol.konular(rol.temel)),
-      (tr('2. Sahada sık karşılaşılanlar'), tr('Temeli bitirince bunlara geç'), rol.konular(rol.sik)),
-      (tr('3. Tamamlayıcı'), tr('Personel, disiplin ve diğer konular'), rol.konular(rol.tamamlayici)),
-    ];
     final sonraki = hepsi.where((t) => !ProgressScope.of(context).readTopics.contains(t.id)).firstOrNull;
     return Scaffold(
       appBar: AppBar(title: FitText(rolAdi(rol.id), maxLines: 2), actions: [
@@ -713,11 +771,14 @@ class KollukRolScreen extends StatelessWidget {
           Text(tr('Bu yol şu sınavlara uygundur: {0}', [rol.sinavlar.map((id) => Content.exam(id).name).join(', ')]),
               style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.35)),
         ],
-        for (final (baslik, alt, konular) in bolumler)
-          if (konular.isNotEmpty) ...[
-            SectionTitle(baslik),
-            Padding(padding: const EdgeInsets.fromLTRB(4, 0, 4, 10), child: Text(alt, style: TextStyle(color: c.sub))),
-            for (final t in konular) KollukKonuKarti(topic: t, etiket: Content.subjectOfTopic(t.id) == null ? null : dersKisaAdi(Content.subjectOfTopic(t.id)!)),
+        const SizedBox(height: 14),
+        Center(child: YolListeSecici(yol: ProgressScope.of(context).pathView, onChanged: ProgressScope.read(context).setPathView)),
+        if (ProgressScope.of(context).pathView)
+          Center(child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 760), child: GorevYolu(rol: rol)))
+        else
+          for (final (i, (y, s)) in rol.asamalar.indexed) ...[
+            SectionTitle('${i + 1}. ${yolAsamaAdi(rol, y, s)}'),
+            for (final t in s.topics) KollukKonuKarti(topic: t),
           ],
       ]),
     );

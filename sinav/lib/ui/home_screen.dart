@@ -92,6 +92,8 @@ class HomeScreen extends StatelessWidget {
       ),
       const SizedBox(height: 18),
       const BilgiYarisiKarti(),
+      const SizedBox(height: 12),
+      const MeydanKarti(),
       const SizedBox(height: 18),
       _QuickGrid(p: p),
       const SizedBox(height: 18),
