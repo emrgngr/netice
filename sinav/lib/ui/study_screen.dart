@@ -4,6 +4,7 @@ import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
 import '../core/mevzuat.dart';
+import 'ders_yolu.dart';
 import 'exam_picker.dart';
 import 'library_screen.dart';
 import 'scope.dart';
@@ -27,7 +28,7 @@ class StudyScreen extends StatelessWidget {
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.study),
       appBar: AppBar(
-        title: FitText(tr('Çalış'), maxLines: 2),
+        title: FitText(tr('Çalış'), maxLines: 1),
         actions: [
           IconButton(
             tooltip: tr('Kütüphane ve podcast'),
@@ -56,6 +57,11 @@ class StudyScreen extends StatelessWidget {
               SinavBilgiKarti(examId: p.activeExam),
               const SizedBox(height: 10),
               const _PodcastBanner(),
+              const SizedBox(height: 10),
+              Center(child: YolListeSecici(yol: p.pathView, onChanged: p.setPathView)),
+              if (p.pathView)
+                Center(child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 760), child: DersYolu(subjects: subjects)))
+              else
               for (final s in subjects) ...[
                 SectionTitle(s.name, action: tr('PDF'), onAction: () => PdfExport.topics(context, s.name, s.topics, subtitle: p.exam.name)),
                 if (wide)

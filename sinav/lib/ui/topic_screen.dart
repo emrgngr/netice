@@ -12,6 +12,7 @@ import '../core/lesson.dart';
 import 'guide_screens.dart' show OfficialPapersCard;
 import 'hap_screen.dart';
 import 'kolluk_basucu_screen.dart';
+import 'konu_asama.dart';
 import 'lesson_view.dart';
 import 'library_screen.dart';
 import 'mevzuat_screen.dart';
@@ -76,6 +77,8 @@ class _TopicScreenState extends State<TopicScreen> {
           Pill(tr('{0} hap bilgi', [topic.haps.length]), icon: Icons.medication_outlined, bg: c.emSoft, fg: c.em),
           if (read) Pill(tr('Okundu'), icon: Icons.check_rounded, bg: c.emSoft, fg: c.em),
         ]),
+        const SizedBox(height: 14),
+        KonuAsamaKarti(topic: topic),
         if (kanunlarOf(topic.id).isNotEmpty) ...[
           const SizedBox(height: 10),
           Align(alignment: Alignment.centerLeft, child: MevzuatLinkChip(topicId: topic.id)),
@@ -125,9 +128,9 @@ class _TopicScreenState extends State<TopicScreen> {
           LessonView(lesson: lesson)
         else
           for (final part in topic.summary) ...[
-          Text(part.heading, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: c.ink)),
+          Text(part.heading, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: c.ink)),
           const SizedBox(height: 6),
-          Text(part.body, style: TextStyle(fontSize: 15.5, height: p.lineHeight, color: c.ink.withValues(alpha: .88))),
+          Text(part.body, style: TextStyle(fontSize: 16, height: p.lineHeight, color: c.ink)),
           const SizedBox(height: 18),
         ],
         if (full) const SizedBox(height: 8),
@@ -136,7 +139,7 @@ class _TopicScreenState extends State<TopicScreen> {
           decoration: BoxDecoration(
             color: c.accSoft,
             borderRadius: BorderRadius.circular(18),
-            border: Border(left: BorderSide(color: c.acc, width: 4)),
+            border: Border.all(color: c.acc.withValues(alpha: .4)),
           ),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Row(children: [

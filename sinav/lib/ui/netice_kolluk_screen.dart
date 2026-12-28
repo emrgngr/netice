@@ -28,6 +28,7 @@ import '../core/search.dart';
 import '../l10n/l10n.dart';
 import 'hap_calisma_screen.dart';
 import 'hap_screen.dart';
+import 'ders_yolu.dart';
 import 'kolluk_basucu_screen.dart';
 import 'kolluk_duyuru_screen.dart';
 import 'kolluk_kutuphane_screen.dart';
@@ -37,6 +38,7 @@ import 'pdf_export_sheet.dart';
 import 'pro_deger_ui.dart';
 import 'pro_screen.dart';
 import 'question_bank_screen.dart';
+import 'bilgi_yarisi_screen.dart';
 import 'scope.dart';
 import 'security_screen.dart';
 import 'theme.dart';
@@ -130,14 +132,24 @@ class NeticeKollukScreen extends StatelessWidget {
               ? Semantics(label: tr('Netice Kolluk'), child: const KollukLockup(height: 38))
               : Text(baslik!, style: const TextStyle(fontWeight: FontWeight.w900)),
           bottom: TabBar(
-            isScrollable: true,
-            tabAlignment: TabAlignment.start,
+            // Dört sekmeye kadar hepsi ekrana sığar; kenarda yarım sekme kalmaz.
+            isScrollable: liste.length > 4,
+            tabAlignment: liste.length > 4 ? TabAlignment.start : TabAlignment.fill,
+            labelPadding: liste.length > 4 ? null : const EdgeInsets.symmetric(horizontal: 4),
             labelColor: c.accInk,
             unselectedLabelColor: c.sub,
             indicatorColor: c.accInk,
             labelStyle: const TextStyle(fontWeight: FontWeight.w800),
             tabs: [
-              for (final s in liste) Tab(key: ValueKey('ksekme-${s.name}'), icon: Icon(_sekmeSimge(s), size: 20), text: _sekmeAdi(s), height: 60),
+              for (final s in liste) Tab(
+                  key: ValueKey('ksekme-${s.name}'),
+                  height: 60,
+                  child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                    Icon(_sekmeSimge(s), size: 20),
+                    const SizedBox(height: 4),
+                    FitText(_sekmeAdi(s), maxLines: 1, textAlign: TextAlign.center),
+                  ]),
+                ),
             ],
           ),
         ),
@@ -460,7 +472,9 @@ class _AnlatimState extends State<_Anlatim> {
   @override
   Widget build(BuildContext context) {
     final c = context.c;
+    final p = ProgressScope.of(context);
     final words = searchWords(_q);
+    final yolda = words.isEmpty && p.pathView;
     final dersler = [...kollukMevzuat, ...kollukMeslek];
     bool uygun(Topic t) => words.isEmpty || words.every((w) => foldSearch('${t.title} ${t.source ?? ''} ${t.summary.map((s) => s.heading).join(' ')}').contains(w));
     return PageBody(max: 980, children: [
@@ -469,6 +483,11 @@ class _AnlatimState extends State<_Anlatim> {
         onChanged: (v) => setState(() => _q = v),
         decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Konu ara: gözaltı, 6284, disiplin…'), hintMaxLines: 8),
       ),
+      const SizedBox(height: 10),
+      // Arama yapılırken sonuçlar her zaman listede.
+      if (words.isEmpty) Center(child: YolListeSecici(yol: p.pathView, onChanged: p.setPathView)),
+      // Ders süzgeci ve PDF listede; yolda dersler zaten açılıp kapanır.
+      if (!yolda) ...[
       const SizedBox(height: 10),
       Wrap(spacing: 8, runSpacing: 8, children: [
         ChoiceChip(label: Text(tr('Tümü')), selected: _ders == null, onSelected: (_) => setState(() => _ders = null)),
@@ -498,6 +517,10 @@ class _AnlatimState extends State<_Anlatim> {
             ),
           ),
         ),
+      ],
+      if (yolda)
+        Center(child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 760), child: DersYolu(subjects: dersler, ad: dersKisaAdi)))
+      else
       for (final s in dersler)
         if (_ders == null || _ders == s.id)
           if (s.topics.where(uygun).toList() case final konular when konular.isNotEmpty) ...[
@@ -524,6 +547,8 @@ class _Hap extends StatelessWidget {
     final ozet = [for (final h in tum) if (!h.madde) h];
     final madde = [for (final h in tum) if (h.madde) h];
     return PageBody(max: 980, children: [
+      const BilgiYarisiKarti(),
+      const SizedBox(height: 14),
       const HapCalismaKarti(),
       const SizedBox(height: 14),
       TileGrid(children: [

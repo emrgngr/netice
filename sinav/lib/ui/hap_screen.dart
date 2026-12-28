@@ -1,10 +1,9 @@
-import 'dart:math' as math;
-
 import 'package:material_ui/material_ui.dart';
 
 import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/models.dart';
+import 'flip_card.dart';
 import 'scope.dart';
 import 'pdf_export_sheet.dart';
 import 'theme.dart';
@@ -86,7 +85,7 @@ class _HapScreenState extends State<HapScreen> {
                         else
                           // Her kart kendi anahtarıyla yeni çizilir: önceki kartın "çevrili"
                           // hâlinden geri dönüş animasyonu sıradaki kartın cevabını göstermesin.
-                          Expanded(child: _FlipCard(key: ValueKey('hap-$i'), hap: widget.haps[i], flipped: flipped, onTap: () => setState(() => flipped = !flipped))),
+                          Expanded(child: _HapKarti(key: ValueKey('hap-$i'), hap: widget.haps[i], konu: widget.title, flipped: flipped, onTap: () => setState(() => flipped = !flipped))),
                         const SizedBox(height: 20),
                         if (sponsor)
                           SizedBox(
@@ -115,73 +114,29 @@ class _HapScreenState extends State<HapScreen> {
   }
 }
 
-class _FlipCard extends StatelessWidget {
+class _HapKarti extends StatelessWidget {
   final Hap hap;
+  final String konu;
   final bool flipped;
   final VoidCallback onTap;
-  const _FlipCard({super.key, required this.hap, required this.flipped, required this.onTap});
+  const _HapKarti({super.key, required this.hap, required this.konu, required this.flipped, required this.onTap});
 
   @override
   Widget build(BuildContext context) {
-    final c = context.c;
+    KartYuzu yuz(bool arka) => KartYuzu(
+          arkaYuz: arka,
+          on: hap.front,
+          arka: hap.back,
+          simge: hap.madde ? Icons.gavel_rounded : Icons.bolt_rounded,
+          baslik: konu,
+          etiket: hap.madde ? tr('RESMÎ METİN') : (hap.hot ? tr('SINAVDA ÇIKAR') : null),
+          ipucu: arka ? '' : tr('Çevirmek için dokun'),
+        );
     return GestureDetector(
+      // Kart dönerken de dokunuş kaçmaz.
+      behavior: HitTestBehavior.opaque,
       onTap: onTap,
-      child: TweenAnimationBuilder<double>(
-        tween: Tween(begin: 0, end: flipped ? 1 : 0),
-        duration: const Duration(milliseconds: 380),
-        curve: Curves.easeInOut,
-        builder: (context, v, _) {
-          final back = v > .5;
-          return Transform(
-            alignment: Alignment.center,
-            transform: Matrix4.identity()
-              ..setEntry(3, 2, .0012)
-              ..rotateY(v * math.pi),
-            child: Transform(
-              alignment: Alignment.center,
-              transform: back ? (Matrix4.identity()..rotateY(math.pi)) : Matrix4.identity(),
-              child: Container(
-                width: double.infinity,
-                padding: const EdgeInsets.all(26),
-                decoration: BoxDecoration(
-                  gradient: back ? null : heroGradient(c),
-                  color: back ? c.card : null,
-                  borderRadius: BorderRadius.circular(28),
-                  border: back ? Border.all(color: c.em, width: 2) : null,
-                ),
-                child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-                  if (hap.hot && !back) ...[
-                    Pill(tr('SINAVDA ÇIKAR'), bg: c.acc, fg: c.dark ? const Color(0xFF08102A) : Colors.white),
-                    const SizedBox(height: 18),
-                  ],
-                  if (back) ...[Icon(Icons.lightbulb_outline_rounded, color: c.em, size: 34), const SizedBox(height: 14)],
-                  if (back && hap.back.length > 160)
-                    // Uzun arka yüz (madde kartı vb.): küçük yazı, sola dayalı, kaydırılabilir.
-                    Flexible(
-                      child: SingleChildScrollView(
-                        child: Text(
-                          hap.back,
-                          textAlign: TextAlign.start,
-                          style: TextStyle(fontSize: hap.back.length > 420 ? 15.5 : 17.5, height: 1.5, fontWeight: FontWeight.w600, color: c.ink),
-                        ),
-                      ),
-                    )
-                  else
-                    Text(
-                      back ? hap.back : hap.front,
-                      textAlign: TextAlign.center,
-                      style: TextStyle(fontSize: back ? 22 : 21, height: 1.4, fontWeight: FontWeight.w800, color: back ? c.ink : Colors.white),
-                    ),
-                  if (!back) ...[
-                    const SizedBox(height: 22),
-                    Text(tr('Çevirmek için dokun'), style: TextStyle(color: Colors.white.withValues(alpha: .65), fontWeight: FontWeight.w600)),
-                  ],
-                ]),
-              ),
-            ),
-          );
-        },
-      ),
+      child: FlipCard(acik: flipped, on: yuz(false), arka: yuz(true)),
     );
   }
 }
