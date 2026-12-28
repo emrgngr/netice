@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:netice_sinav/core/content.dart';
 import 'package:netice_sinav/core/duel.dart';
@@ -77,6 +79,8 @@ void main() {
       expect(compareVersions('1.0.10', '1.0.9'), 1);
       expect(compareVersions('1.0.0+3', '1.0.0'), 0);
       expect(releaseNotes().first.version, appVersion);
+      expect(File('pubspec.yaml').readAsStringSync(), contains('version: $appVersion+'));
+      expect(File('tool/kolluk/surum.txt').readAsStringSync().trim(), kollukSurumu);
       final notes = [
         const ReleaseNote('1.0.2', [ReleaseItem('c')]),
         const ReleaseNote('1.0.1', [ReleaseItem('b'), ReleaseItem('yalnız ios', {'zzz'})]),

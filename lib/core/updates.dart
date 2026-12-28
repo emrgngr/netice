@@ -51,6 +51,10 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.37', [
+        ReleaseItem(tr('Mevzuat değişince ana sayfada bilgi kartı çıkar; dokununca değişikliği okursunuz.')),
+        ReleaseItem(tr('Menüye Netice ailesi eklendi: Netice Sınav ve Netice Kolluk bir dokunuş uzağınızda.')),
+      ]),
       ReleaseNote('1.0.36', [
         ReleaseItem(tr('Açılış melodisi geri geldi; reklam geçişleri daha akıcı.')),
       ]),

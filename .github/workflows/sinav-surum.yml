@@ -156,6 +156,8 @@ jobs:
   paket:
     name: Sürüm sayfasına yükle
     needs: [android, windows, macos]
+    # Mac koşucusu kapasite yüzünden iptal olsa da hazır paketler yüklenir.
+    if: ${{ !cancelled() && needs.android.result == 'success' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -174,8 +176,8 @@ jobs:
           mkdir -p out
           cp d/android/flutter-apk/app-release.apk out/Netice-Sinav-Android.apk
           cp d/android/bundle/release/app-release.aab out/Netice-Sinav-GooglePlay.aab
-          cp d/windows/* out/
-          cp d/mac/Netice-Sinav-Mac.dmg out/
+          [ -d d/windows ] && cp d/windows/* out/ || true
+          [ -f d/mac/Netice-Sinav-Mac.dmg ] && cp d/mac/Netice-Sinav-Mac.dmg out/ || true
           ls -la out
           gh release view sinav-son-surum -R "$R" >/dev/null 2>&1 || \
             gh release create sinav-son-surum -R "$R" --target "${{ github.sha }}" --prerelease --title "Netice Sınav son sürüm" --notes "Netice Sınav kurulum dosyaları."
