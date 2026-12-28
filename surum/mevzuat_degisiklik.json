@@ -1,0 +1,95 @@
+{
+ "surum": 1,
+ "degisiklikler": [
+  {
+   "id": "2026-12-7599-jandarma-polis-okullari",
+   "yururluk": "2026-12-10",
+   "kanun": "7599 sayılı Kanun",
+   "baslik": "Polis ve jandarma okullarına giriş şartları değişti",
+   "kisa": "7599 sayılı Kanun: JSGA, astsubay ve polis meslek yüksekokulu başvuru şartları, puan oranları ve 60 barajı artık kanunda.",
+   "ozet": "3 Aralık 2026 tarihli 7599 sayılı Kanun, Jandarma ve Sahil Güvenlik Akademisi ile polis meslek yüksekokullarına girişte aranan şartları doğrudan kanuna yazdı. Yaş sınırları, sıralama puanı ve başarı oranları yenilendi.",
+   "uygulamalar": ["kolluk"],
+   "konular": ["km_jandarma", "km_polis_akademisi"],
+   "maddeler": [
+    {"ad": "2803 sayılı Kanun m. 13/A", "konu": "Fakülte ve MYO: yaş", "eski": "Yaş sınırı kanunda değil, yönetmelikteydi.", "yeni": "Başvuru yılının 1 Ocak'ında 21 yaşını bitirmemiş olmak kanun şartı oldu.", "kanun": "km_jandarma", "no": "13/A"},
+    {"ad": "2803 sayılı Kanun m. 13/A", "konu": "Lisans ve ön lisans mezunları: yaş", "eski": "Yaş sınırı yönetmelikteydi.", "yeni": "Subay adayında 27, tabipte 32, uzman tabipte 35. Astsubay adayında 24, dört yıllık bölüm mezununda 27 yaşını bitirmemiş olmak gerekir.", "kanun": "km_jandarma", "no": "13/A"},
+    {"ad": "2803 sayılı Kanun m. 13/A", "konu": "Puan ve sınav", "eski": "Oranlar ve baraj puanı yönetmelikteydi.", "yeni": "Subay adayının başvuru puanı KPSS'nin %60'ı ile ALES'in %40'ıdır; astsubay adayında KPSS puanıdır. En çok 10 katı aday çağrılır. Fiziki yeterlilikten ve mülakattan ayrı ayrı en az 60 gerekir. Başarı puanı: başvuru %50, fiziki yeterlilik %25, mülakat %25.", "kanun": "km_jandarma", "no": "13/A"},
+    {"ad": "4652 sayılı Kanun m. 10/A", "konu": "Polis meslek yüksekokulu", "eski": "Adaylarda aranan şartlar için kanunda ayrı bir madde yoktu.", "yeni": "Şartlar yeni 10/A maddesinde sayıldı. Sınav yılının 1 Ocak'ında 26 yaşından gün almamış olmak, YKS'de taban puanı almak ve kumar nedeniyle idari yaptırım uygulanmamış olmak bunların arasında.", "kanun": "km_polis_akademisi", "no": "10/A"}
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2803&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "id": "2026-08-7593-cocuk-ceza",
+   "yururluk": "2026-08-18",
+   "kanun": "7593 sayılı Kanun",
+   "baslik": "Çocukların ceza sorumluluğu ve korunması yeniden düzenlendi",
+   "kisa": "7593 sayılı Kanun: \"suça sürüklenen çocuk\" yerine \"adli süreçteki çocuk\" denir; 12-18 yaş ceza süreleri arttı.",
+   "ozet": "8 Ağustos 2026 tarihli 7593 sayılı Kanun; Türk Ceza Kanunu, Çocuk Koruma Kanunu, Ceza Muhakemesi Kanunu ve infaz kurallarını çocuklar yönünden değiştirdi.",
+   "uygulamalar": ["kolluk", "sinav", "netice"],
+   "konular": ["km_cocuk_koruma", "km_tck", "km_cmk", "huk_ceza_genel", "huk_ceza_muhakemesi", "huk_ceza_ozel"],
+   "maddeler": [
+    {"ad": "Çocuk Koruma Kanunu m. 3", "konu": "Yeni terim", "eski": "Suça sürüklenen çocuk", "yeni": "Adli süreçteki çocuk", "kanun": "km_cocuk_koruma", "no": "3"},
+    {"ad": "TCK m. 31/2", "konu": "12-15 yaş", "eski": "Ağırlaştırılmış müebbet yerine 12-15 yıl, müebbet yerine 9-11 yıl. Diğer suçlarda ceza en çok 7 yıl.", "yeni": "Ağırlaştırılmış müebbet yerine 13-18 yıl, müebbet yerine 10-12 yıl. Diğer cezaların yarısı indirilir, ceza en çok 9 yıl olur.", "kanun": "km_tck", "no": "31"},
+    {"ad": "TCK m. 31/3", "konu": "15-18 yaş", "eski": "Ağırlaştırılmış müebbet yerine 18-24 yıl, müebbet yerine 12-15 yıl. Diğer suçlarda ceza en çok 12 yıl.", "yeni": "Ağırlaştırılmış müebbet yerine 19-27 yıl, müebbet yerine 15-18 yıl. Diğer cezaların üçte biri indirilir, ceza en çok 15 yıl olur.", "kanun": "km_tck", "no": "31"},
+    {"ad": "TCK m. 31/4", "konu": "İndirimin uygulanmaması", "eski": "Böyle bir hüküm yoktu.", "yeni": "Kasten öldürme ve ağır sonuçlu yaralamada; kusurun ağırlığı, saik, işleniş şekli ya da önceki mahkûmiyet göz önünde tutularak 15-18 yaş indirimi uygulanmayabilir. 12-15 yaşta ise 15-18 yaş hükümleri uygulanabilir.", "kanun": "km_tck", "no": "31"},
+    {"ad": "TCK m. 233", "konu": "Aile yükümlülüğünün ihlali", "eski": "Bakım, eğitim ve destek yükümlülüğünü yerine getirmeyene 1 yıla kadar hapis.", "yeni": "3 aydan 2 yıla kadar hapis. Çocuğun ahlak, güvenlik ve sağlığını ağır tehlikeye sokan ana babaya 1 yıldan 3 yıla kadar hapis.", "kanun": "km_tck", "no": "233"},
+    {"ad": "Çocuk Koruma Kanunu m. 35", "konu": "Sosyal inceleme", "eski": "15 yaşından küçükler için sosyal inceleme zorunluluğu kanunda yazmıyordu.", "yeni": "15 yaşını doldurmamış çocukta sosyal inceleme zorunludur. Yaptırılmadan düzenlenen iddianame geri çevrilir (CMK m. 174).", "kanun": "km_cocuk_koruma", "no": "35"},
+    {"ad": "Çocuk Koruma Kanunu m. 5/A", "konu": "Yönlendirme tedbirleri", "eski": "Böyle bir madde yoktu.", "yeni": "Toplum hizmeti, dijital risklerden korunma, kitap ve kütüphane, çevre temizliği ve bağımlılık tedbirleri getirildi.", "kanun": "km_cocuk_koruma", "no": "5/A"},
+    {"ad": "Çocuk Koruma Kanunu m. 15/4", "konu": "Okula bildirim", "eski": "Böyle bir hüküm yoktu.", "yeni": "Çocuk hakkında kamu davası açılınca durum, aile ve sosyal hizmetler ile millî eğitim il veya ilçe müdürlüklerine bildirilir.", "kanun": "km_cocuk_koruma", "no": "15"}
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5395&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "id": "2026-08-7593-bicak-silah",
+   "yururluk": "2026-08-18",
+   "kanun": "7593 sayılı Kanun",
+   "baslik": "Çocuğa bıçak satmak ve çocuğun bıçak taşıması yasaklandı",
+   "kisa": "Kabahatler Kanunu m. 43/C: 18 yaşından küçüğe bıçak satışı ve çocuğun bıçak taşıması yasak; ceza 5.000 TL, vahim hâlde 10.000 TL.",
+   "ozet": "6136 sayılı Kanun kapsamı dışında kalan her tür bıçak ve kesici, delici, bereleyici alet için yeni kurallar geldi. Meslek, sanat ve eğitim için gerekli bıçakların işin yapıldığı yerde kullanılması bu yasağın dışındadır.",
+   "uygulamalar": ["kolluk", "sinav", "netice"],
+   "konular": ["km_kabahatler", "km_silah"],
+   "maddeler": [
+    {"ad": "Kabahatler Kanunu m. 43/C", "konu": "Amaç dışı bıçak taşıma", "eski": "Böyle bir madde yoktu.", "yeni": "Ruhsatlı yerler dışında satış ve sergileme, 18 yaşından küçüğe satış ve çocuğun satın alması ya da taşıması yasaktır. Para cezasına ve elkoymaya kolluk, mülkiyetin kamuya geçirilmesine mülkî amir karar verir. İnternet satışları da kapsamdadır.", "kanun": "km_kabahatler", "no": "43/C"},
+    {"ad": "6136 sayılı Kanun m. 13/A", "konu": "Silahı özensiz saklama", "eski": "Böyle bir madde yoktu.", "yeni": "Ateşli silahı özensiz saklayarak çocuğun eline geçmesine neden olan kişiye 1 yıldan 3 yıla kadar hapis cezası verilir.", "kanun": "km_silah", "no": "13/A"}
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5326&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "id": "2026-07-7589-ceza-muhakemesi",
+   "yururluk": "2026-07-31",
+   "kanun": "7589 sayılı Kanun",
+   "baslik": "Hükmün açıklanmasının geri bırakılması yeniden yazıldı",
+   "kisa": "CMK m. 231 yenilendi: hükmün açıklanmasının geri bırakılmasında sanığın kabulü şartlar arasında sayılmaz, karara karşı istinafa gidilir.",
+   "ozet": "16 Temmuz 2026 tarihli 7589 sayılı Kanun, Ceza Muhakemesi Kanunu'nun 80, 231, 247 ve 308. maddelerini ve Türk Ceza Kanunu'nun 158. maddesini değiştirdi.",
+   "uygulamalar": ["kolluk", "sinav"],
+   "konular": ["km_cmk", "km_tck", "huk_ceza_muhakemesi", "huk_ceza_ozel"],
+   "maddeler": [
+    {"ad": "CMK m. 231", "konu": "Hükmün açıklanmasının geri bırakılması", "yeni": "Üç şart aranır: daha önce kasıtlı suçtan mahkûm olmamak, yeniden suç işlemeyeceği kanaati ve zararın giderilmesi. Karara karşı istinafa başvurulabilir. İşkence, eziyet ve kamu görevlisinin kötü muamele suçlarında uygulanmaz.", "kanun": "km_cmk", "no": "231"},
+    {"ad": "CMK m. 80", "konu": "Genetik inceleme sonuçları", "yeni": "Sonuçlar kimlik bilgilerinden arındırılarak ayrı bir sisteme kaydedilir. Takipsizlik ve beraat gibi hâllerde hemen, diğerlerinde kararın kesinleşmesinden 20 yıl sonra yok edilir.", "kanun": "km_cmk", "no": "80"},
+    {"ad": "CMK m. 308", "konu": "Başsavcının itirazı", "yeni": "Yargıtay Cumhuriyet Başsavcısının itiraz süresi üç aydır; sanık lehine itirazda süre aranmaz.", "kanun": "km_cmk", "no": "308"},
+    {"ad": "TCK m. 158/4", "konu": "Banka hesabını kullandırma", "eski": "Bu duruma özgü bir indirim yoktu.", "yeni": "Dolandırıcılığa katkısı yalnız kartını ya da hesap bilgilerini vermekle sınırlı olan kişinin cezası yarı oranında indirilir.", "kanun": "km_tck", "no": "158"}
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "id": "2026-02-7574-trafik",
+   "yururluk": "2026-02-27",
+   "kanun": "7574 sayılı Kanun",
+   "baslik": "Trafik cezaları ve ehliyete el koyma kuralları değişti",
+   "kisa": "7574 sayılı Kanun: alkol, hız, telefon, kırmızı ışık ve dur ikazından kaçma cezaları arttı.",
+   "ozet": "12 Şubat 2026 tarihli 7574 sayılı Kanun, Karayolları Trafik Kanunu'nun pek çok maddesini değiştirdi. Aşağıdaki tutarlar kanun metnindeki tutarlardır; her yılbaşında yeniden değerleme oranında artar.",
+   "uygulamalar": ["kolluk"],
+   "konular": ["km_ktk"],
+   "maddeler": [
+    {"ad": "KTK m. 48/5", "konu": "Alkollü araç kullanma", "eski": "Kanun metninde ilk seferde 700 TL, ikincide 877 TL, üç ve fazlasında 1.407 TL.", "yeni": "İlk seferde 25.000 TL ve 6 ay, beş yıl içinde ikincide 50.000 TL ve 2 yıl, üç ve fazlasında 150.000 TL ve 5 yıl ehliyetin geri alınması.", "kanun": "km_ktk", "no": "48"},
+    {"ad": "KTK m. 48/8 ve 48/9", "konu": "Uyuşturucu ve ölçüm yaptırmama", "yeni": "Uyuşturucu alan sürücüye 150.000 TL ceza verilir, ehliyeti iptal edilir. Ölçüm yaptırmayana 150.000 TL ceza verilir, ehliyeti 5 yıl geri alınır.", "kanun": "km_ktk", "no": "48"},
+    {"ad": "KTK m. 47", "konu": "Dur ikazından kaçma", "eski": "Bu fiile özgü ayrı bir ceza yoktu.", "yeni": "200.000 TL ceza, ehliyetin 60 gün geri alınması ve aracın 60 gün trafikten men edilmesi.", "kanun": "km_ktk", "no": "47"},
+    {"ad": "KTK m. 51", "konu": "Hız sınırı", "eski": "Ceza, sınırın yüzde kaç aşıldığına göre belirleniyordu.", "yeni": "Ceza, sınırın saatte kaç kilometre aşıldığına göre belirlenir: 2.000 TL'den 30.000 TL'ye kadar. Şehir içinde 46, şehir dışında 51 km/s ve fazlası aşımda ehliyet 30, 60 ya da 90 gün geri alınır.", "kanun": "km_ktk", "no": "51"},
+    {"ad": "KTK m. 73", "konu": "Araç kullanırken telefon", "yeni": "5.000 TL; bir yıl içinde ikincide 10.000 TL, üç ve fazlasında 20.000 TL ve ehliyetin 30 gün geri alınması.", "kanun": "km_ktk", "no": "73"},
+    {"ad": "KTK m. 81", "konu": "Kaza yerinden ayrılma", "yeni": "46.000 TL ceza. Ölümlü ya da yaralanmalı kazada izinsiz ve zorunluluk olmadan ayrılan sürücüye ayrıca 1 yıldan 3 yıla kadar hapis verilir, ehliyeti 2 yıl geri alınır.", "kanun": "km_ktk", "no": "81"},
+    {"ad": "KTK m. 46", "konu": "Trafikte saldırı amacıyla takip", "eski": "Böyle bir yasak açıkça yazmıyordu.", "yeni": "Saldırı amacıyla başka bir aracı ısrarla takip etmek ya da bu amaçla araçtan inmek yasaklandı. Cezası 180.000 TL; ehliyet 60 gün geri alınır, araç 60 gün trafikten men edilir.", "kanun": "km_ktk", "no": "46"}
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2918&MevzuatTur=1&MevzuatTertip=5"
+  }
+ ]
+}
