@@ -50,7 +50,9 @@ void main() {
     pro.beginTrial();
     expect(pro.trialWaiting, isFalse);
     expect(pro.trialBegan, t.add(const Duration(days: 2)));
-    expect(pro.adFree, isTrue);
+    expect(pro.isPro, isTrue);
+    // Denemede reklam çıkar; yalnız satın alınmış Pro reklamsızdır.
+    expect(pro.adFree, isFalse);
     // Çalışılmazsa 7 gün sonra kendiliğinden başlar.
     pro.debugSet(installedAt: t, now: t.add(Duration(days: 7 + gun - 1)));
     expect(pro.trialWaiting, isFalse);

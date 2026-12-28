@@ -21,12 +21,12 @@ import 'pro_sinir.dart';
 ///   ("Sınav sürümünü duyur" iş akışı yazar); internet yoksa sessizce atlanır.
 
 /// Uygulamanın sürümü: pubspec.yaml'daki `version` ile aynı tutulur.
-const appVersion = '1.0.17';
+const appVersion = '1.0.18';
 
 /// Netice Kolluk'un kendi mağaza sürümü (tool/kolluk/surum.txt ile aynı olmalı).
 /// Yenilik notları iki uygulamada ortak olduğu için [appVersion] ile izlenir;
 /// ekranda ve hata bildiriminde kullanıcının mağazada gördüğü numara yazılır.
-const kollukSurumu = '1.0.8';
+const kollukSurumu = '1.0.9';
 const gorunenSurum = AppFlavor.kolluk ? kollukSurumu : appVersion;
 
 /// Mağaza ve indirme sayfaları.
@@ -63,6 +63,9 @@ String get currentPlatform => kIsWeb
 /// Yeni sürüm çıkarken buraya en üste bir giriş eklenir ve [appVersion] ile
 /// pubspec.yaml'daki sürüm birlikte artırılır. Metinler Türkçe yazılır, tr() ile çevrilir.
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.18', [
+        ReleaseItem(tr('Küçük düzeltmeler.')),
+      ]),
       ReleaseNote('1.0.17', [
         ReleaseItem(tr('Soru, test ve ders ekranları yenilendi; kartlar takılmadan döner.')),
         ReleaseItem(tr('Bilgi yarışması: günün yarışı, kullanıcılarla canlı yarış, süre ve jokerler.')),
