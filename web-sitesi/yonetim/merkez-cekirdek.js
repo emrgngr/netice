@@ -308,7 +308,53 @@
     return ['yayinda', 'Yayında'];
   }
 
+  // ---------- Toplu işlem ----------
+  /** Kampanyaya toplu işlemi uygular. Dönen: {k} (değişmiş kopya) ya da {neden} (atlandı). is: baslat, durdur, bitis, ekle, cikar. */
+  function topluUygula(asil, is, deger, projeler) {
+    if (asil.siliniyor) return { neden: 'Silinmesi yarım kalmış' };
+    var k = JSON.parse(JSON.stringify(asil));
+    if (is === 'baslat' || is === 'durdur') {
+      if (k.aktif === (is === 'baslat')) return { neden: k.aktif ? 'Zaten açık' : 'Zaten durdurulmuş' };
+      k.aktif = !k.aktif;
+      return { k: k };
+    }
+    if (is === 'bitis') {
+      if ((k.bitis || '') === (deger || '')) return { neden: 'Bitiş tarihi zaten aynı' };
+      if (deger && k.baslangic && deger < k.baslangic) return { neden: 'Başlangıcı bu tarihten sonra' };
+      if (!deger && k.geriSayim) return { neden: 'Geri sayımı var, bitiş tarihi gerekir' };
+      k.bitis = deger || '';
+      return { k: k };
+    }
+    var p = projeler.filter(function (x) { return x.id === deger; })[0], var_ = (k.hedefler[deger] || []).length;
+    if (is === 'cikar') {
+      if (!var_) return { neden: 'Bu projede zaten yok' };
+      k.hedefler[deger] = [];
+      return { k: k };
+    }
+    if (var_) return { neden: 'Bu projede zaten var' };
+    if (k.tanitilan === deger) return { neden: 'Projenin kendi reklamı' };
+    k.hedefler[deger] = p.onerilen.filter(function (id) { var a = alanBul(p, id); return a && !a.kilit; });
+    var h = hataBul(k, projeler);
+    return h.length ? { neden: h[0] } : { k: k };
+  }
+  /** Eski kayıt, şerit kilidi olan bir uygulamada mı? Kilitliyken başlatılmaz. */
+  function seritKilitli(p, r) { return r.bicim === 'serit' && p.alanlar.some(function (a) { return a.bicim === 'serit' && a.kilit; }); }
+  /** Projenin kendi listesindeki kayıtlara işlem uygular (is: baslat, durdur, sil). Kilitli şeritler başlatılmaz. */
+  function topluListe(v, p, idler, is) {
+    var ad = listeAdi(p), sec = {};
+    idler.forEach(function (id) { sec[id] = 1; });
+    v[ad] = (v[ad] || []).filter(function (r) { return is !== 'sil' || !sec[r.id]; });
+    v[ad].forEach(function (r) {
+      if (!sec[r.id] || (is === 'baslat' && seritKilitli(p, r))) return;
+      if (p.tip === 'site') r.durum = is === 'baslat' ? 'aktif' : 'durduruldu';
+      else { r.aktif = is === 'baslat'; if (r.aktif) delete r.taslak; }
+    });
+    v.guncelleme = new Date().toISOString();
+    return v;
+  }
+
   kok.ReklamCekirdek = {
+    topluUygula: topluUygula, topluListe: topluListe, seritKilitli: seritKilitli,
     OLCULER: OLCULER, GECISLER: GECISLER, VIDEO_MODLARI: VIDEO_MODLARI, ODAKLAR: ODAKLAR, ONCELIKLER: ONCELIKLER, secenek: secenek, alanOlcu: alanOlcu, sayfaBandi: sayfaBandi, slaytBaglantisi: slaytBaglantisi, videoModu: videoModu, DEPO: DEPO, DAL: DAL, RAW: RAW, MERKEZ_DOSYA: MERKEZ_DOSYA, MERKEZ_MEDYA: MERKEZ_MEDYA, KID: KID,
     projeler: projeler, alanBul: alanBul, yeniKampanya: yeniKampanya, kampanyaKimligi: kampanyaKimligi, gerekenOlculer: gerekenOlculer,
     enUygun: enUygun, hataBul: hataBul, kayitlar: kayitlar, listeAdi: listeAdi, listeyeIsle: listeyeIsle, merkezeIsle: merkezeIsle, durum: durum,

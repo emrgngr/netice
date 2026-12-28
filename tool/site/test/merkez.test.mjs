@@ -120,3 +120,30 @@ test('video: her şekil için yerleşim, odak, ses ve SepetMix kutu oranı', () 
   assert.deepEqual([s.vitrin.oran, s.vitrin.yerlesim, s.acilis.oran], ['16:9', undefined, '16:9']);
   assert.deepEqual([s.ust.oran, s.ust.yerlesim], [undefined, 'sigdir']);
 });
+
+test('toplu işlem: yalnız değişecek kampanyalar işlenir, ötekiler nedeniyle atlanır', () => {
+  const k = kampanya();
+  const once = JSON.stringify(k);
+  assert.equal(C.topluUygula(k, 'durdur', null, P).k.aktif, false);
+  assert.match(C.topluUygula(k, 'baslat', null, P).neden, /Zaten açık/);
+  assert.equal(C.topluUygula(k, 'bitis', '2030-01-01', P).k.bitis, '2030-01-01');
+  assert.match(C.topluUygula({ ...k, baslangic: '2030-02-01' }, 'bitis', '2030-01-01', P).neden, /Başlangıcı/);
+  assert.match(C.topluUygula({ ...k, bitis: '2030-01-01', geriSayim: true }, 'bitis', '', P).neden, /Geri sayım/);
+  const bos = { ...k, hedefler: { ...k.hedefler, sinav: [] } };
+  const ekli = C.topluUygula(bos, 'ekle', 'sinav', P).k;
+  assert.deepEqual(ekli.hedefler.sinav, p('sinav').onerilen);
+  assert.match(C.topluUygula(ekli, 'ekle', 'sinav', P).neden, /zaten var/);
+  assert.match(C.topluUygula({ ...bos, tanitilan: 'sinav' }, 'ekle', 'sinav', P).neden, /kendi reklamı/);
+  assert.deepEqual(C.topluUygula(ekli, 'cikar', 'sinav', P).k.hedefler.sinav, []);
+  assert.equal(JSON.stringify(k), once);
+});
+
+test('toplu liste: seçilmeyen kayıt değişmez, kilitli şerit başlatılmaz', () => {
+  const v = { ayarlar: { a: 1 }, reklamlar: [{ id: 'a', bicim: 'kart', aktif: false, taslak: true }, { id: 'b', bicim: 'serit', aktif: false }, { id: 'c', bicim: 'kart', aktif: false }] };
+  const y = C.topluListe(structuredClone(v), p('sinav'), ['a', 'b'], 'baslat');
+  assert.deepEqual(y.reklamlar, [{ id: 'a', bicim: 'kart', aktif: true }, v.reklamlar[1], v.reklamlar[2]]);
+  assert.deepEqual(y.ayarlar, v.ayarlar);
+  assert.equal(C.topluListe(structuredClone(v), p('netice'), ['b'], 'baslat').reklamlar[1].aktif, true);
+  assert.deepEqual(C.topluListe(structuredClone(v), p('sinav'), ['a', 'c'], 'sil').reklamlar.map((r) => r.id), ['b']);
+  assert.equal(C.topluListe({ kampanyalar: [{ id: 'x', durum: 'aktif' }] }, p('site'), ['x'], 'durdur').kampanyalar[0].durum, 'durduruldu');
+});
