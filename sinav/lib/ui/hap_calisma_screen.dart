@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/services.dart';
@@ -12,7 +13,9 @@ import '../core/models.dart';
 import '../core/progress.dart';
 import '../l10n/l10n.dart';
 import 'pdf_export_sheet.dart';
+import 'flip_card.dart';
 import 'scope.dart';
+import 'swipe_back.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'word_games_screen.dart' show Speaker;
@@ -539,6 +542,10 @@ class _KartOturumuScreenState extends State<KartOturumuScreen> {
   bool cevrildi = false;
   int bildi = 0, tekrar = 0, kolay = 0;
   Offset surukle = Offset.zero;
+
+  /// Kaydırılan kart ekrandan çıkıyor; bu sırada yeni işlem alınmaz.
+  bool ucuyor = false;
+  Timer? _ucus;
   final math.Random _r = math.Random();
   final FocusNode _odak = FocusNode();
 
@@ -550,6 +557,7 @@ class _KartOturumuScreenState extends State<KartOturumuScreen> {
 
   @override
   void dispose() {
+    _ucus?.cancel();
     Speaker.stop();
     _odak.dispose();
     super.dispose();
@@ -568,13 +576,30 @@ class _KartOturumuScreenState extends State<KartOturumuScreen> {
   }
 
   void _cevir() {
-    if (_bitti || _kart.tekYuz) return;
+    if (_bitti || ucuyor || _kart.tekYuz) return;
     setState(() => cevrildi = !cevrildi);
     _sesli();
   }
 
+  /// Eşiği geçen kart parmağın gittiği yöne uçar, sonra sıradaki gelir.
+  void _ucur(Sonuc s, Offset yon) {
+    if (MediaQuery.disableAnimationsOf(context)) {
+      _isle(s);
+      return;
+    }
+    setState(() {
+      ucuyor = true;
+      surukle += yon;
+    });
+    _ucus = Timer(const Duration(milliseconds: 200), () {
+      if (!mounted) return;
+      ucuyor = false;
+      _isle(s);
+    });
+  }
+
   void _isle(Sonuc s) {
-    if (_bitti) return;
+    if (_bitti || ucuyor) return;
     final p = ProgressScope.read(context);
     final a = p.hapCalisma;
     final k = _kart;
@@ -615,7 +640,7 @@ class _KartOturumuScreenState extends State<KartOturumuScreen> {
   }
 
   void _geriAl() {
-    if (gecmis.isEmpty) return;
+    if (gecmis.isEmpty || ucuyor) return;
     final g = gecmis.removeLast();
     final p = ProgressScope.read(context);
     final a = p.hapCalisma;
@@ -655,13 +680,14 @@ class _KartOturumuScreenState extends State<KartOturumuScreen> {
   }
 
   void _surukleBitti() {
+    if (ucuyor) return;
     const esik = 110.0;
     if (surukle.dx > esik) {
-      _isle(Sonuc.biliyorum);
+      _ucur(Sonuc.biliyorum, Offset(MediaQuery.sizeOf(context).width, 0));
     } else if (surukle.dx < -esik) {
-      _isle(Sonuc.tekrar);
+      _ucur(Sonuc.tekrar, Offset(-MediaQuery.sizeOf(context).width, 0));
     } else if (surukle.dy < -esik) {
-      _isle(Sonuc.kolay);
+      _ucur(Sonuc.kolay, Offset(0, -MediaQuery.sizeOf(context).height));
     } else {
       setState(() => surukle = Offset.zero);
     }
@@ -755,13 +781,25 @@ class _KartOturumuScreenState extends State<KartOturumuScreen> {
                 ? (tr('ÇOK KOLAY'), SinavColors.gold)
                 : ('', Colors.transparent);
     final guc = (math.max(dx.abs(), -dy) / 110).clamp(0.0, 1.0);
-    return GestureDetector(
+    // Karta başlayan dokunuş "geri dön" kaydırması sayılmaz: sağa kaydırınca
+    // sayfa değil kart kayar.
+    return SwipeBackBlock(
+      child: GestureDetector(
       key: const ValueKey('kart-alan'),
+      behavior: HitTestBehavior.opaque,
       onTap: _cevir,
-      onPanUpdate: (d) => setState(() => surukle += d.delta),
+      onPanUpdate: (d) {
+        if (!ucuyor) setState(() => surukle += d.delta);
+      },
       onPanEnd: (_) => _surukleBitti(),
+      onPanCancel: () {
+        if (!ucuyor && surukle != Offset.zero) setState(() => surukle = Offset.zero);
+      },
       child: AnimatedContainer(
-        duration: surukle == Offset.zero ? const Duration(milliseconds: 220) : Duration.zero,
+        // Her kart kendi kutusunda: sıradaki kart ortada belirir, öncekinin
+        // yerinden kayarak gelmez.
+        key: ValueKey('kart-$i'),
+        duration: ucuyor || surukle == Offset.zero ? const Duration(milliseconds: 220) : Duration.zero,
         curve: Curves.easeOut,
         transform: Matrix4.identity()
           ..translateByDouble(dx, math.min(0, dy) + (dy > 0 ? dy * .2 : 0), 0, 1)
@@ -794,6 +832,7 @@ class _KartOturumuScreenState extends State<KartOturumuScreen> {
               ),
             ),
         ]),
+      ),
       ),
     );
   }
@@ -844,7 +883,7 @@ class _KartOturumuScreenState extends State<KartOturumuScreen> {
   }
 }
 
-/// Kartın yüzü: kapalıyken kahraman zemin + ön yüz; açıkken kart zemin + cevap.
+/// Çalışma kartı: ön yüz soru, arka yüz cevap; tek yüzlü bilgi kartı dönmez.
 class _Yuz extends StatelessWidget {
   final CalismaKarti kart;
   final bool acik;
@@ -853,91 +892,27 @@ class _Yuz extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final c = context.c;
-    final kapali = !acik;
-    final ink = kapali ? Colors.white : c.ink;
-    final sub = kapali ? Colors.white.withValues(alpha: .72) : c.sub;
     final simge = switch (kart.tur) {
       KartTur.hap => Icons.medication_outlined,
       KartTur.bilgi => Icons.priority_high_rounded,
       KartTur.soru => Icons.quiz_outlined,
       KartTur.terim => Icons.translate_rounded,
     };
-    final uzun = (acik ? '${kart.on}\n${kart.arka}' : kart.on).length;
-    final boyut = uzun > 600 ? 15.0 : uzun > 320 ? 17.0 : uzun > 160 ? 19.0 : 22.0;
-    return AnimatedSwitcher(
-      duration: const Duration(milliseconds: 260),
-      transitionBuilder: (child, anim) => FadeTransition(opacity: anim, child: ScaleTransition(scale: Tween(begin: .97, end: 1.0).animate(anim), child: child)),
-      child: Container(
-        key: ValueKey(acik),
-        width: double.infinity,
-        padding: const EdgeInsets.fromLTRB(22, 18, 22, 22),
-        decoration: BoxDecoration(
-          gradient: kapali ? heroGradient(c) : null,
-          color: kapali ? null : c.card,
-          borderRadius: BorderRadius.circular(28),
-          border: kapali ? null : Border.all(color: c.em, width: 2),
-          boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: c.dark ? .3 : .1), blurRadius: 24, offset: const Offset(0, 10))],
-        ),
-        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          Row(children: [
-            Icon(simge, size: 18, color: kapali ? SinavColors.gold : c.accInk),
-            const SizedBox(width: 6),
-            Flexible(
-              child: Text(
-                kart.konu == null ? kart.tur.ad : '${kart.tur.ad} · ${kart.konu}',
-                style: TextStyle(color: sub, fontWeight: FontWeight.w700, fontSize: 12.5),
-              ),
-            ),
-            const SizedBox(width: 8),
-            // Kutu noktaları: kart ne kadar oturdu.
-            for (var k = 1; k <= enBuyukKutu; k++)
-              Container(
-                width: 7,
-                height: 7,
-                margin: const EdgeInsets.only(left: 3),
-                decoration: BoxDecoration(shape: BoxShape.circle, color: k <= kutu ? (kapali ? SinavColors.gold : c.em) : sub.withValues(alpha: .3)),
-              ),
-          ]),
-          if (kart.sik || kart.madde) ...[
-            const SizedBox(height: 10),
-            Align(
-              alignment: Alignment.centerLeft,
-              child: Pill(kart.madde ? tr('RESMÎ METİN') : tr('SINAVDA ÇIKAR'),
-                  bg: kapali ? SinavColors.gold : c.accSoft, fg: kapali ? SinavColors.goldInk : c.accInk),
-            ),
-          ],
-          Expanded(
-            child: Center(
-              child: SingleChildScrollView(
-                child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                  if (acik && !kart.tekYuz) ...[
-                    Text(kart.on, textAlign: TextAlign.center, style: TextStyle(color: c.sub, fontSize: boyut * .78, fontWeight: FontWeight.w700, height: 1.4)),
-                    Padding(
-                      padding: const EdgeInsets.symmetric(vertical: 14),
-                      child: Center(child: Icon(Icons.lightbulb_outline_rounded, color: c.em, size: 30)),
-                    ),
-                    Text(kart.arka,
-                        textAlign: kart.arka.length > 160 ? TextAlign.start : TextAlign.center,
-                        style: TextStyle(color: c.ink, fontSize: boyut, fontWeight: FontWeight.w800, height: 1.45)),
-                  ] else
-                    Text(
-                      kart.on,
-                      textAlign: kart.on.length > 200 ? TextAlign.start : TextAlign.center,
-                      style: TextStyle(color: ink, fontSize: boyut, fontWeight: FontWeight.w800, height: 1.45),
-                    ),
-                ]),
-              ),
-            ),
-          ),
-          Text(
-            kapali ? tr('Çevirmek için dokun · sağa kaydır: biliyorum · sola: tekrar') : tr('Sağa kaydır: biliyorum · sola: tekrar · yukarı: çok kolay'),
-            textAlign: TextAlign.center,
-            style: TextStyle(color: sub, fontSize: 12, fontWeight: FontWeight.w600),
-          ),
-        ]),
-      ),
-    );
+    KartYuzu yuz(bool arka) => KartYuzu(
+          arkaYuz: arka,
+          on: kart.on,
+          arka: kart.arka,
+          simge: simge,
+          baslik: kart.konu == null ? kart.tur.ad : '${kart.tur.ad} · ${kart.konu}',
+          etiket: kart.madde ? tr('RESMÎ METİN') : (kart.sik ? tr('SINAVDA ÇIKAR') : null),
+          kutu: kutu,
+          kutuSayisi: enBuyukKutu,
+          ipucu: arka || kart.tekYuz
+              ? tr('Sağa kaydır: biliyorum · sola: tekrar · yukarı: çok kolay')
+              : tr('Çevirmek için dokun · sağa kaydır: biliyorum · sola: tekrar'),
+        );
+    if (kart.tekYuz) return yuz(false);
+    return FlipCard(acik: acik, on: yuz(false), arka: yuz(true));
   }
 }
 

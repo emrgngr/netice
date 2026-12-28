@@ -114,28 +114,32 @@ class _LessonViewState extends State<LessonView> {
 
   Widget _block(BuildContext context, LessonBlock b, double lh, {Key? key}) {
     final c = context.c;
-    final body = TextStyle(fontSize: 15.5, height: lh, color: c.ink.withValues(alpha: .9));
+    final body = TextStyle(fontSize: 16, height: lh, color: c.ink);
     switch (b) {
       case LHeading(:final text, :final level):
         if (level == 2) {
+          // "4. Kamu düzeni" → numara rozette, başlık yanında.
+          final m = RegExp(r'^(\d{1,2})[.)]\s+(.+)$').firstMatch(text);
           return Padding(
             key: key,
-            padding: const EdgeInsets.only(top: 14, bottom: 10),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
+            padding: const EdgeInsets.only(top: 18, bottom: 14),
+            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              if (m != null) ...[
                 Container(
-                  width: 36,
-                  height: 4,
-                  decoration: BoxDecoration(color: c.acc, borderRadius: BorderRadius.circular(2)),
+                  constraints: const BoxConstraints(minWidth: 34, minHeight: 34),
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(color: c.btn, borderRadius: BorderRadius.circular(11)),
+                  child: Text(m.group(1)!, style: const TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.w800)),
                 ),
-                const SizedBox(height: 10),
-                Text(
-                  text,
-                  style: TextStyle(fontSize: 21, fontWeight: FontWeight.w800, color: c.ink, height: 1.25),
-                ),
+                const SizedBox(width: 12),
               ],
-            ),
+              Expanded(
+                child: Padding(
+                  padding: EdgeInsets.only(top: m == null ? 0 : 3),
+                  child: Text(m?.group(2) ?? text, style: TextStyle(fontSize: 21, fontWeight: FontWeight.w800, color: c.ink, height: 1.3)),
+                ),
+              ),
+            ]),
           );
         }
         return Padding(
@@ -169,7 +173,7 @@ class _LessonViewState extends State<LessonView> {
                                 style: body.copyWith(fontWeight: FontWeight.w800, color: c.accInk),
                               )
                             : Padding(
-                                padding: EdgeInsets.only(top: (15.5 * lh - 7) / 2, left: 4),
+                                padding: EdgeInsets.only(top: (16 * lh - 7) / 2, left: 4),
                                 child: Align(
                                   alignment: Alignment.topLeft,
                                   child: Container(
@@ -231,7 +235,7 @@ class _LessonViewState extends State<LessonView> {
         );
       case LBox():
         return Padding(
-          padding: const EdgeInsets.only(bottom: 16),
+          padding: const EdgeInsets.only(top: 2, bottom: 18),
           child: _LessonBox(box: b, render: (x) => _block(context, x, lh)),
         );
     }
@@ -339,16 +343,16 @@ class _LessonBoxState extends State<_LessonBox> {
       BoxKind.dayanak => c.sub,
     };
     return Container(
-      padding: const EdgeInsets.fromLTRB(16, 14, 16, 4),
-      decoration: BoxDecoration(
-        color: bg,
-        borderRadius: BorderRadius.circular(16),
-        border: Border(left: BorderSide(color: edge, width: 4)),
-      ),
+      clipBehavior: Clip.antiAlias,
+      decoration: BoxDecoration(color: c.card, borderRadius: BorderRadius.circular(18), border: Border.all(color: edge.withValues(alpha: .4))),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Row(
+          // Renkli başlık şeridi + düz zeminde metin: uzun kutular da rahat okunur.
+          Container(
+            color: bg,
+            padding: const EdgeInsets.fromLTRB(14, 11, 14, 11),
+            child: Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Icon(icon, size: 20, color: labelColor),
@@ -372,7 +376,10 @@ class _LessonBoxState extends State<_LessonBox> {
               ),
             ],
           ),
-          const SizedBox(height: 10),
+          ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 14, 16, 4),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           for (final x in b.body) widget.render(x),
           if (b.solution.isNotEmpty) ...[
             if (!_open)
@@ -404,6 +411,8 @@ class _LessonBoxState extends State<_LessonBox> {
               for (final x in b.solution) widget.render(x),
             ],
           ],
+            ]),
+          ),
         ],
       ),
     );

@@ -84,7 +84,53 @@ class KollukTutanakSablon {
   String? imzaAlani(String rol) => _imzaAlani(rol);
 
   /// Varsayılan kapanış cümlesi.
-  String get kapanisMetni => kapanis ?? tr('İşbu tutanak olay yerinde/birimde düzenlenmiş, birlikte okunarak imza altına alınmıştır.');
+  String get kapanisMetni => kapanisYaz('');
+
+  /// Kapanış: varsa forma özgü cümle, ardından bütün tutanaklarda ortak kalıp
+  /// (nerede düzenlendi, kime okundu, birlikte imza).
+  String kapanisYaz(String birim) {
+    final yer = birim.trim().isEmpty ? tr('…………… Şube Müdürlüğünde / Polis Merkezi Amirliğinde / Jandarma Komutanlığında') : birimde(birim.trim());
+    final kime = _taraflar.contains(id)
+        ? tr('tarafların yüzüne karşı')
+        : _supheli.contains(id)
+            ? tr('şüpheli şahsın / şahısların yüzüne karşı')
+            : _yalnizGorevli.contains(id)
+                ? tr('hazır bulunanların yüzüne karşı')
+                : tr('ilgili şahsın / şahısların yüzüne karşı');
+    final kalip = _birimde.contains(id)
+        ? tr('Bu tutanak, gerekli notlar alındıktan sonra {0} tarafımızdan tanzim edilerek {1} yüksek sesle okunmuş ve okutturulmuş, doğruluğu anlaşıldıktan sonra altı birlikte imzalanmıştır.', [yer, kime])
+        : tr('Bu tutanak, olay mahallinde gerekli notlar alındıktan sonra {0} tarafımızdan tanzim edilerek {1} yüksek sesle okunmuş ve okutturulmuş, doğruluğu anlaşıldıktan sonra altı birlikte imzalanmıştır.', [yer, kime]);
+    return kapanis == null ? kalip : '$kapanis $kalip';
+  }
+
+  /// Şüpheliye okunan tutanaklar.
+  static const _supheli = {
+    'resmi_ek_a', 'resmi_ek_c', 'resmi_ek_d', 'yakalama', 'hak_bildirimi', 'yakinina_haber', 'mudafi', 'saglik', 'emanet', 'saliverme', 'teslim_olma', 'parmak_izi', //
+    'ust', 'konut', 'arac_arama', 'el_koyma', 'uyusturucu', 'silah', 'kacak', 'dijital', 'yer_gosterme', 'ifade',
+  };
+
+  /// Yalnız görevlilerin imzaladığı tespitler.
+  static const _yalnizGorevli = {'olay', 'olay_yeri', 'olu', 'yangin', 'toplanti', 'gorev_kazasi'};
+
+  /// İki tarafın birbirine devrettiği belgeler.
+  static const _taraflar = {'delil_gonder', 'teslim', 'nobet', 'zimmet', 'maddi_hasar', 'kaza'};
+
+  /// Olay yerinde değil, birimde yapılan işlemler: kalıpta "olay mahallinde" geçmez.
+  static const _birimde = {
+    'resmi_ek_c', 'resmi_ek_d', 'yakinina_haber', 'mudafi', 'saglik', 'emanet', 'saliverme', 'teslim_olma', 'parmak_izi', 'delil_gonder', 'ifade', 'tanik', 'teshis', //
+    'sikayet', 'sikayetten_vazgecme', 'tedbir_teblig', 'cocuk_teslim', 'kayip_sahis', 'teslim', 'buluntu', 'kayip_esya', 'sahibine_iade', 'tercuman', 'nobet', 'zimmet',
+  };
+
+  /// "Asayiş Büro Amirliği" → "Asayiş Büro Amirliğinde" (yalnız Türkçede).
+  static String birimde(String b) {
+    if (L10n.code != 'tr') return b;
+    final son = RegExp(r'[aeıioöuü](?=[^aeıioöuü]*$)').firstMatch(b.toLowerCase().replaceAll('i̇', 'i'))?[0] ?? 'e';
+    final kalin = 'aıou'.contains(son);
+    // İyelik ekiyle biten kurum adı (Müdürlüğü, Amirliği, Komutanlığı, Merkezi…).
+    if (RegExp(r'[ıiuü]$').hasMatch(b)) return '$b${kalin ? 'nda' : 'nde'}';
+    final sert = RegExp(r'[fstkçşhp]$').hasMatch(b);
+    return '$b${sert ? 't' : 'd'}${kalin ? 'a' : 'e'}';
+  }
 
   /// Word ve PDF çıktısının ortak, matbu düzenli belge modeli.
   /// [kimlik]: görevli bilgileri (kurum, birim).
@@ -101,12 +147,20 @@ class KollukTutanakSablon {
           TBolum(b, [for (final a in al) TSatir(a, (v[a] ?? '').trim(), uzun: uzun.contains(a))]),
       ],
       govde: [for (final p in govde) yerlestir(p, v)],
-      kapanis: yerlestir(kapanisMetni, v),
-      imza: [for (final r in imza) (r, _imzaAlani(r) == null ? '' : (v[_imzaAlani(r)!] ?? '').trim())],
+      kapanis: yerlestir(kapanisYaz(birim), v),
+      imza: [for (final r in imza) ..._imzacilar(r, _imzaAlani(r) == null ? '' : (v[_imzaAlani(r)!] ?? '').trim())],
       dipnot: [...dipnot, ...ekDipnot],
       kaynak: kaynak,
       not: ust.isNotEmpty && birim.isNotEmpty ? '${tr('Düzenleyen birim')}: $birim' : null,
     );
+  }
+
+  /// İmza kutuları: "Ali KAYA (Sicil 1), Can ER (Sicil 2)" her görevliye ayrı
+  /// kutu açar; kişinin imzasında yalnız adı yazılır, kimlik bilgisi tablodadır.
+  static List<(String, String)> _imzacilar(String rol, String deger) {
+    final kisiler = deger.split(RegExp(r'(?<=\)),\s+'));
+    if (kisiler.length > 1 && kisiler.every((k) => k.contains('('))) return [for (final k in kisiler) (rol == tr('Görevliler') ? tr('Görevli') : rol, k)];
+    return [(rol, deger.split(RegExp(r',\s*T\.C\.')).first)];
   }
 
   /// Türkçe büyük harf (i → İ, ı → I).
@@ -120,7 +174,7 @@ class KollukTutanakSablon {
     for (final f in alanlar) {
       if (f.startsWith('$rol ')) return f;
     }
-    final kisiRolleri = {tr('Şüpheli'), tr('Yakalanan'), tr('Aranan'), tr('Kaydı alınan'), tr('Teslim olan'), tr('Salıverilen'), tr('Eşya sahibi'), tr('İlgili kişi'), tr('Cihaz sahibi')};
+    final kisiRolleri = {tr('Şüpheli'), tr('Yakalanan'), tr('Aranan'), tr('Kaydı alınan'), tr('Teslim olan'), tr('Salıverilen'), tr('Eşya sahibi'), tr('Eşya sahibi / zilyet'), tr('İlgili kişi'), tr('Cihaz sahibi')};
     if (kisiRolleri.contains(rol)) {
       for (final f in alanlar) {
         if (f.startsWith(tr('Kişi'))) return f;
@@ -144,7 +198,7 @@ class KollukTutanakSablon {
       if (govde.isNotEmpty) '',
       for (final p in govde) ...[yerlestir(p, v), ''],
       if (govde.isEmpty) '',
-      yerlestir(kapanisMetni, v),
+      yerlestir(kapanisYaz(birim), v),
       '',
       for (final r in imza) '$r: ${_imzaAlani(r) == null ? '……………' : a(_imzaAlani(r)!)}    ${tr('İmza')}: ……………',
       if (dipnot.isNotEmpty) '──────────',
@@ -161,7 +215,7 @@ class KollukTutanakSablon {
       LBox(BoxKind.dayanak, '', [LPara(dayanak)], const []),
       for (final k in alanlar) LPara('**$k:** ${a(k)}'),
       for (final p in govde) LPara(yerlestir(p, v)),
-      LPara(yerlestir(kapanisMetni, v)),
+      LPara(yerlestir(kapanisYaz(birim), v)),
       if (imza.isNotEmpty)
         LTable([tr('Görevi'), tr('Ad soyad'), tr('İmza')], [
           for (final r in imza) [r, _imzaAlani(r) == null ? '' : (v[_imzaAlani(r)!] ?? '').trim(), '\n\n'],
@@ -228,7 +282,8 @@ List<KollukTutanakSablon> kollukTutanaklari() {
       kategori: gozalti,
       ad: tr('Şüpheli hakları bildirim tutanağı'),
       dayanak: tr('CMK m. 90/4, 147; Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği'),
-      alanlar: [t, y, g, k, tr('Yakalama nedeni')],
+      alanlar: [t, y, g, k, tr('Yakalama nedeni'), o],
+      uzun: {o},
       govde: [hakBildirimi, tr('Kişi haklarını anladığını beyan etmiş, formun bir örneği kendisine verilmiştir.')],
       imza: [gorevli, tr('Şüpheli')],
     ),
@@ -255,7 +310,8 @@ List<KollukTutanakSablon> kollukTutanaklari() {
       kategori: gozalti,
       ad: tr('Sağlık kontrolüne sevk tutanağı'),
       dayanak: tr('Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği (sağlık kontrolü)'),
-      alanlar: [t, k, tr('Sevk edilen sağlık kuruluşu'), tr('Sevk nedeni (gözaltına alınırken / bırakılırken / nakil)'), tr('Rapor tarihi ve sayısı'), g],
+      alanlar: [t, k, tr('Sevk edilen sağlık kuruluşu'), tr('Sevk nedeni (gözaltına alınırken / bırakılırken / nakil)'), tr('Rapor tarihi ve sayısı'), g, o],
+      uzun: {o},
       govde: [tr('Kişi, sağlık durumunun tespiti amacıyla yukarıda yazılı sağlık kuruluşuna götürülmüş, alınan rapor dosyasına eklenmiştir.')],
       imza: [gorevli],
     ),
@@ -264,8 +320,8 @@ List<KollukTutanakSablon> kollukTutanaklari() {
       kategori: gozalti,
       ad: tr('Gözaltındaki kişinin eşyalarını emanete alma tutanağı'),
       dayanak: tr('Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği'),
-      alanlar: [t, k, e, g],
-      uzun: {e},
+      alanlar: [t, k, e, g, s],
+      uzun: {e, s},
       govde: [tr('Gözaltına alınan kişinin üzerinden çıkan ve aşağıda yazılı eşyalar emanete alınmış, salıverilmesinde kendisine teslim edilecektir.')],
       imza: [gorevli, tr('Eşya sahibi')],
     ),
@@ -274,8 +330,8 @@ List<KollukTutanakSablon> kollukTutanaklari() {
       kategori: gozalti,
       ad: tr('Gözaltından salıverme ve eşya iade tutanağı'),
       dayanak: tr('CMK m. 91; Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği'),
-      alanlar: [t, k, tr('Salıverme talimatı (savcı, saat)'), tr('İade edilen eşya'), g],
-      uzun: {tr('İade edilen eşya')},
+      alanlar: [t, k, tr('Salıverme talimatı (savcı, saat)'), tr('İade edilen eşya'), g, o],
+      uzun: {tr('İade edilen eşya'), o},
       govde: [tr('Cumhuriyet savcısının talimatıyla kişi serbest bırakılmış, emanetteki eşyaları eksiksiz olarak kendisine iade edilmiştir.')],
       imza: [gorevli, tr('Salıverilen')],
     ),
@@ -294,7 +350,8 @@ List<KollukTutanakSablon> kollukTutanaklari() {
       kategori: gozalti,
       ad: tr('Parmak izi ve fotoğraf alma tutanağı'),
       dayanak: tr('PVSK m. 5; CMK m. 81'),
-      alanlar: [t, y, k, tr('Alınan kayıt (parmak izi, avuç izi, fotoğraf)'), g],
+      alanlar: [t, y, k, tr('Alınan kayıt (parmak izi, avuç izi, fotoğraf)'), g, o],
+      uzun: {o},
       govde: [tr('Kişinin kimlik tespiti ve kayıt işlemleri için yukarıda yazılı kayıtları alınmıştır.')],
       imza: [gorevli, tr('Kaydı alınan')],
     ),
@@ -306,9 +363,8 @@ List<KollukTutanakSablon> kollukTutanaklari() {
       dayanak: tr('CMK m. 116–119; Adlî ve Önleme Aramaları Yönetmeliği'),
       alanlar: [t, y, g, k, tr('Arama dayanağı (karar / yazılı emir / gecikmesinde sakınca)'), e, s],
       uzun: {e, s},
-      govde: [tr('Yukarıda kimliği yazılı kişinin üstü ve eşyası, belirtilen dayanakla aranmıştır. Kadınların üst araması kadın görevlice yapılmıştır.')],
+      govde: [tr('Yukarıda kimliği yazılı kişinin üstü ve eşyası, belirtilen dayanakla aranmıştır. Kadınların üst araması kadın görevlice yapılmıştır.'), tr('İstenmesi hâlinde tutanağın bir örneği ilgiliye verilmiştir.')],
       imza: [gorevli, tr('Aranan')],
-      kapanis: tr('İşbu tutanak birlikte okunarak imza altına alınmış, istenmesi hâlinde bir örneği verilmiştir.'),
     ),
     KollukTutanakSablon(
       id: 'konut',
@@ -441,10 +497,10 @@ List<KollukTutanakSablon> kollukTutanaklari() {
       id: 'yer_gosterme',
       kategori: olayYeri,
       ad: tr('Yer gösterme tutanağı'),
-      dayanak: tr('CMK m. 160–161'),
+      dayanak: tr('CMK m. 85'),
       alanlar: [t, y, g, k, tr('Gösterilen yer ve anlatılanlar'), tr('Müdafi (varsa)')],
       uzun: {tr('Gösterilen yer ve anlatılanlar')},
-      govde: [tr('Şüpheli, kendi isteğiyle olayın gerçekleştiği yeri göstermiş ve olayı yerinde anlatmıştır. İşlem sırasında herhangi bir baskı yapılmamıştır.')],
+      govde: [tr('Cumhuriyet savcısının talimatı üzerine şüpheli, kendi isteğiyle olayın gerçekleştiği yeri göstermiş ve olayı yerinde anlatmıştır. İşlem sırasında herhangi bir baskı yapılmamıştır.')],
       imza: [gorevli, tr('Şüpheli'), tr('Müdafi')],
     ),
     KollukTutanakSablon(
@@ -538,7 +594,8 @@ List<KollukTutanakSablon> kollukTutanaklari() {
       kategori: trafik,
       ad: tr('Alkol ölçüm tutanağı'),
       dayanak: tr('2918 sayılı KTK m. 48'),
-      alanlar: [t, y, g, sur, arac, tr('Cihaz (marka, seri no)'), tr('Ölçüm sonucu (promil)')],
+      alanlar: [t, y, g, sur, arac, tr('Cihaz (marka, seri no)'), tr('Ölçüm sonucu (promil)'), s],
+      uzun: {s},
       govde: [tr('Sürücüye alkolmetre ile ölçüm yapılmış, sonuç cihaz çıktısıyla birlikte tutanağa eklenmiştir. Sürücü sonuca itiraz ederse kan tahlili için sağlık kuruluşuna götürülür.')],
       imza: [gorevli, tr('Sürücü')],
     ),
@@ -566,8 +623,9 @@ List<KollukTutanakSablon> kollukTutanaklari() {
       id: 'belge_alma',
       kategori: trafik,
       ad: tr('Sürücü belgesini geçici olarak geri alma tutanağı'),
-      dayanak: tr('2918 sayılı KTK m. 48'),
-      alanlar: [t, y, g, sur, tr('Geri alma nedeni ve süresi')],
+      dayanak: tr('2918 sayılı KTK m. 48, 51 ve 118'),
+      alanlar: [t, y, g, sur, tr('Geri alma nedeni ve süresi'), o],
+      uzun: {o},
       govde: [tr('Sürücünün belgesi, belirtilen neden ve süre için geri alınmış; iade şartları kendisine anlatılmıştır.')],
       imza: [gorevli, tr('Sürücü')],
     ),
@@ -667,7 +725,7 @@ List<KollukTutanakSablon> kollukTutanaklari() {
     KollukTutanakSablon(
       id: 'cocuk',
       kategori: aile,
-      ad: tr('Suça sürüklenen çocuk / korunma ihtiyacı olan çocuk tutanağı'),
+      ad: tr('Adli süreçteki çocuk / korunma ihtiyacı olan çocuk tutanağı'),
       dayanak: tr('5395 sayılı Çocuk Koruma Kanunu; Çocuk Polisi Hizmetleri Yönetmeliği'),
       alanlar: [t, y, g, tr('Çocuk (ad soyad, doğum tarihi)'), tr('Veli / vasi (iletişim)'), o, tr('Yapılan işlem (savcı, sosyal hizmet)')],
       uzun: {o, tr('Yapılan işlem (savcı, sosyal hizmet)')},
@@ -679,7 +737,8 @@ List<KollukTutanakSablon> kollukTutanaklari() {
       kategori: aile,
       ad: tr('Çocuğu veliye teslim tutanağı'),
       dayanak: tr('5395 sayılı Çocuk Koruma Kanunu'),
-      alanlar: [t, y, g, tr('Çocuk (ad soyad, doğum tarihi)'), tr('Teslim alan veli (ad soyad, yakınlık, T.C. kimlik no)')],
+      alanlar: [t, y, g, tr('Çocuk (ad soyad, doğum tarihi)'), tr('Teslim alan veli (ad soyad, yakınlık, T.C. kimlik no)'), o],
+      uzun: {o},
       govde: [tr('Çocuk, sağlıklı ve eksiksiz olarak velisine teslim edilmiştir.')],
       imza: [gorevli, tr('Teslim alan veli')],
     ),
@@ -699,8 +758,8 @@ List<KollukTutanakSablon> kollukTutanaklari() {
       kategori: kayip,
       ad: tr('Teslim ve tesellüm tutanağı'),
       dayanak: tr('Genel'),
-      alanlar: [t, y, tr('Teslim eden'), tr('Teslim alan'), e],
-      uzun: {e},
+      alanlar: [t, y, tr('Teslim eden'), tr('Teslim alan'), e, s],
+      uzun: {e, s},
       govde: [tr('Aşağıda yazılı eşya / belge eksiksiz olarak teslim edilmiş ve teslim alınmıştır.')],
       imza: [tr('Teslim eden'), tr('Teslim alan')],
     ),
@@ -709,8 +768,8 @@ List<KollukTutanakSablon> kollukTutanaklari() {
       kategori: kayip,
       ad: tr('Buluntu eşya tutanağı'),
       dayanak: tr('4721 sayılı Türk Medeni Kanunu m. 769 vd.'),
-      alanlar: [t, y, g, tr('Bulan kişi (ad soyad, iletişim)'), e, tr('Bulunduğu yer')],
-      uzun: {e},
+      alanlar: [t, y, g, tr('Bulan kişi (ad soyad, iletişim)'), e, tr('Bulunduğu yer'), s],
+      uzun: {e, s},
       govde: [tr('Bulunan eşya teslim alınmış, sahibine ulaştırılmak üzere kayda geçirilmiştir.')],
       imza: [gorevli, tr('Bulan kişi')],
     ),
@@ -719,7 +778,8 @@ List<KollukTutanakSablon> kollukTutanaklari() {
       kategori: kayip,
       ad: tr('Kayıp eşya / belge müracaat tutanağı'),
       dayanak: tr('Genel'),
-      alanlar: [t, g, tr('Müracaat eden'), tr('Kaybolan eşya / belge (seri no)'), tr('Kaybolduğu yer ve zaman')],
+      alanlar: [t, g, tr('Müracaat eden'), tr('Kaybolan eşya / belge (seri no)'), tr('Kaybolduğu yer ve zaman'), o],
+      uzun: {o},
       govde: [tr('Müracaatçının beyanı alınmış, kayıp eşya / belge kayda geçirilmiştir.')],
       imza: [gorevli, tr('Müracaat eden')],
     ),
@@ -728,8 +788,8 @@ List<KollukTutanakSablon> kollukTutanaklari() {
       kategori: kayip,
       ad: tr('Eşyayı sahibine iade tutanağı'),
       dayanak: tr('CMK m. 131 (el konulan eşyanın iadesi); TMK m. 769 vd.'),
-      alanlar: [t, g, tr('İade alan (ad soyad, T.C. kimlik no)'), e, tr('İade dayanağı (savcı talimatı / mülkiyet belgesi)')],
-      uzun: {e},
+      alanlar: [t, g, tr('İade alan (ad soyad, T.C. kimlik no)'), e, tr('İade dayanağı (savcı talimatı / mülkiyet belgesi)'), o],
+      uzun: {e, o},
       govde: [tr('Eşya, sahibi olduğu belgelenen kişiye eksiksiz olarak iade edilmiştir.')],
       imza: [gorevli, tr('İade alan')],
     ),

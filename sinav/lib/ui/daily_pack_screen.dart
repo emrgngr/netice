@@ -66,13 +66,13 @@ class _DailyPackScreenState extends State<DailyPackScreen> {
         setState(() => step = 1);
       } else if (step <= 1) {
         await nav.push(MaterialPageRoute(
-          builder: (_) => QuizScreen(title: tr('Günlük paket · 3 soru'), examId: p.activeExam, questions: qs, mode: QuizMode.practice, showResult: false),
+          builder: (_) => QuizScreen(title: tr('Günlük paket · 3 soru'), examId: p.activeExam, questions: qs, mode: QuizMode.practice, haktanSay: false, showResult: false),
         ));
         setState(() => step = 2);
       } else if (step == 2) {
         if (review != null) {
           await nav.push(MaterialPageRoute(
-            builder: (_) => QuizScreen(title: tr('Günlük paket · tekrar'), examId: p.activeExam, questions: [review], mode: QuizMode.practice, showResult: false),
+            builder: (_) => QuizScreen(title: tr('Günlük paket · tekrar'), examId: p.activeExam, questions: [review], mode: QuizMode.practice, haktanSay: false, showResult: false),
           ));
         }
         p.finishDailyPack();

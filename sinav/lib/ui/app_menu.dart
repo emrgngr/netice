@@ -49,6 +49,7 @@ import 'pro_screen.dart';
 import 'question_bank_screen.dart';
 import 'quiz_screen.dart';
 import 'report.dart';
+import 'bilgi_yarisi_screen.dart';
 import 'scope.dart';
 import 'score_screen.dart';
 import 'kolluk_duyuru_screen.dart';
@@ -56,6 +57,7 @@ import 'kolluk_vaka_screen.dart';
 import 'kolluk_kutuphane_screen.dart';
 import 'kolluk_rehber_screen.dart';
 import 'kolluk_logo.dart';
+import 'mevzuat_degisiklik_screen.dart';
 import 'netice_kolluk_screen.dart';
 import 'security_screen.dart';
 import 'share_card.dart';
@@ -152,6 +154,8 @@ List<MenuGroup> appMenu(BuildContext context) {
           (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.soru), keywords: 'soru test deneme prova'),
       MenuEntry(Icons.translate_rounded, tr('Kolluk sözlüğü'), tr('Kavramlar, tanım ve dayanak maddesi'),
           (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.sozluk), keywords: 'terim kavram tanım suçüstü şüpheli'),
+      MenuEntry(Icons.published_with_changes_rounded, tr('Mevzuat değişiklikleri'), tr('Ne değişti, önce nasıldı, şimdi nasıl; maddenin tam metni'), (c) => MevzuatDegisiklikListesi.open(c),
+          keywords: 'mevzuat değişiklik yeni kanun güncelleme resmî gazete 7593 7574 7589 7599 bildirim'),
       MenuEntry(Icons.campaign_outlined, tr('Resmî duyurular ve ilanlar'), tr('EGM, Polis Akademisi, Jandarma, JSGA, Sahil Güvenlik, MSB, ÖSYM'),
           (c) => KollukDuyuruScreen.open(c), keywords: 'duyuru haber ilan alım temin başvuru sonuç egm polis akademisi jandarma jsga msb msü ösym sahil güvenlik'),
       MenuEntry(Icons.rule_rounded, tr('Kolluk sınav şartları'), tr('Yaş, öğrenim, sağlık; resmî metinden, madde dayanaklı'),
@@ -176,6 +180,9 @@ List<MenuGroup> appMenu(BuildContext context) {
     ]),
     MenuGroup(Icons.menu_book_rounded, tr('Çalış'), [
       MenuEntry(Icons.bolt_rounded, tr('Günlük 5 dakika'), tr('3 soru, 3 hap bilgi, 1 tekrar'), _to(const DailyPackScreen()), keywords: 'günlük paket seri'),
+      MenuEntry(Icons.emoji_events_outlined, tr('Bilgi yarışması'), tr('Hap bilgilerle süreye karşı yarış, puanını paylaş'),
+          _to(const BilgiYarisiScreen()), keywords: 'yarışma quiz bilgi yarışı günün yarışı joker puan hap'),
+      MenuEntry(Icons.forum_rounded, tr('Meydan'), tr('Meslektaşlarınla fikir paylaş, soru sor'), _to(const MeydanScreen()), keywords: 'sohbet yorum forum paylaş soru sor mesaj öneri'),
       MenuEntry(Icons.style_outlined, tr('Hap kart çalışması'), tr('Kaydırarak çalış: her gün yeni kartlar, aralıklı tekrar, Keşfet akışı'),
           _to(const HapCalismaScreen()), keywords: 'hap kart flashcard tekrar ezber günlük keşfet'),
       MenuEntry(Icons.medication_outlined, tr('Hap bilgi'), tr('Dokun, çevir: "Biliyorum" ya da "Tekrar et"'),
@@ -231,6 +238,7 @@ List<MenuGroup> appMenu(BuildContext context) {
       MenuEntry(Icons.emoji_events_outlined, tr('Haftalık lig'), tr('30 kişilik ligde yarış, üst lige çık'), _to(const LeagueScreen())),
       MenuEntry(Icons.public_rounded, tr('Türkiye geneli deneme'), tr('Herkes aynı soruları çözer, gerçek sıralama'), _to(const NationalMockScreen())),
       MenuEntry(Icons.diversity_3_rounded, tr('Topluluk'), tr('Lig, Türkiye geneli deneme, gruplar'), _to(const CommunityScreen())),
+      MenuEntry(Icons.forum_rounded, tr('Meydan'), tr('Fikir paylaş, soru sor, cevap ver'), _to(const MeydanScreen()), keywords: 'sohbet yorum forum paylaş soru sor mesaj öneri'),
       MenuEntry(Icons.school_outlined, tr('Sınıf ve kurs grupları'), tr('Kodla katıl; öğretmen panosu ve ödev'), _to(const GroupsScreen()),
           keywords: 'öğretmen ödev sınıf'),
       MenuEntry(Icons.apartment_rounded, tr('Kurum ligi'), tr('Dershaneler ve sınıflar arası deneme ligi'), _to(const InstitutionsScreen())),
@@ -256,8 +264,21 @@ List<MenuGroup> appMenu(BuildContext context) {
       MenuEntry(Icons.language_rounded, tr('Web sitesi'), 'www.neticeoptik.com/sinav',
           (_) => launchUrl(Uri.parse('https://www.neticeoptik.com/sinav'), mode: LaunchMode.externalApplication)),
     ]),
+    neticeAilesiGrubu(),
   ];
   return groups;
+}
+
+/// Ailenin öbür uygulamaları; sayfalarında bütün mağaza bağlantıları vardır.
+MenuGroup neticeAilesiGrubu() {
+  void Function(BuildContext) ac(String adres) => (_) => launchUrl(Uri.parse(adres), mode: LaunchMode.externalApplication);
+  return MenuGroup(Icons.hub_rounded, tr('Netice ailesi'), [
+    MenuEntry(Icons.document_scanner_outlined, 'Netice', tr('Öğretmenler için: optik form okuma, sınav hazırlama ve analiz'), ac('https://www.neticeoptik.com/'), keywords: 'öğretmen optik form okuyucu'),
+    if (AppFlavor.kolluk)
+      MenuEntry(Icons.school_outlined, 'Netice Sınav', tr('Öğrenciler için: konu anlatımı, soru bankası ve denemeler'), ac('https://www.neticeoptik.com/sinav'), keywords: 'kpss yks lgs öğrenci')
+    else
+      MenuEntry(Icons.local_police_outlined, 'Netice Kolluk', tr('Kolluk personeli ve adayları için: mevzuat, tutanak ve sınav'), ac(AppFlavor.kollukSayfasi), keywords: 'polis jandarma bekçi'),
+  ]);
 }
 
 /// Netice Kolluk uygulamasının menüsü: yalnız kolluk personeli için. Öğrenci
@@ -288,6 +309,8 @@ List<MenuGroup> _kollukMenu(BuildContext context) {
           keywords: 'süre gün saat sayı'),
       MenuEntry(Icons.rule_rounded, tr('Sık yapılan hatalar ve doğru bilinen yanlışlar'), tr('Sahada ve masada en çok yapılan hatalar, doğrusu ve dayanağı'),
           sekme(KollukSekme.hatalar), keywords: 'hata yanlış saha masa fezleke tutanak'),
+      MenuEntry(Icons.emoji_events_outlined, tr('Bilgi yarışması'), tr('Hap bilgilerle süreye karşı yarış, puanını paylaş'),
+          _to(const BilgiYarisiScreen()), keywords: 'yarışma quiz bilgi yarışı günün yarışı joker puan hap'),
       MenuEntry(Icons.style_outlined, tr('Hap kart çalışması'), tr('Kaydırarak çalış: her gün yeni kartlar, aralıklı tekrar, Keşfet akışı'),
           _to(const HapCalismaScreen()), keywords: 'hap kart flashcard tekrar ezber günlük keşfet madde'),
       MenuEntry(Icons.medication_outlined, tr('Hap bilgiler'), tr('Madde kartları, sık çıkanlar'), sekme(KollukSekme.hap), keywords: 'hap kart madde'),
@@ -335,6 +358,8 @@ List<MenuGroup> _kollukMenu(BuildContext context) {
       MenuEntry(Icons.route_rounded, tr('Çözüm defteri'), tr('Adım adım çözüm yolları, hata türlerin'), _to(const SolutionBookScreen()), keywords: 'çözüm yolu'),
     ]),
     MenuGroup(Icons.campaign_rounded, tr('Duyurular'), [
+      MenuEntry(Icons.published_with_changes_rounded, tr('Mevzuat değişiklikleri'), tr('Ne değişti, önce nasıldı, şimdi nasıl; maddenin tam metni'), (c) => MevzuatDegisiklikListesi.open(c),
+          keywords: 'mevzuat değişiklik yeni kanun güncelleme resmî gazete 7593 7574 7589 7599 bildirim'),
       MenuEntry(Icons.campaign_outlined, tr('Resmî duyurular ve ilanlar'), tr('EGM, Polis Akademisi, Jandarma, JSGA, Sahil Güvenlik, MSB'), (c) => KollukDuyuruScreen.open(c),
           keywords: 'duyuru haber ilan alım başvuru sonuç'),
     ]),
@@ -360,6 +385,7 @@ List<MenuGroup> _kollukMenu(BuildContext context) {
       MenuEntry(Icons.language_rounded, tr('Web sitesi'), 'www.neticeoptik.com/netice-kolluk',
           (_) => launchUrl(Uri.parse(AppFlavor.websiteUrl), mode: LaunchMode.externalApplication)),
     ]),
+    neticeAilesiGrubu(),
   ];
 }
 
@@ -618,8 +644,8 @@ class _AppMenuDrawerState extends State<AppMenuDrawer> {
                     padding: const EdgeInsets.all(20),
                     child: Text(tr('Menüde bulunamadı. Yukarıdan konu ve sorularda ara.'), style: TextStyle(color: c.sub)),
                   ),
-                // Diğer sitelerimiz (Çook Tatlı Hayat, SepetMix); Pro'da yok.
-                if (_q.text.trim().isEmpty) OtherSitesMenu(hidden: SinavPro.instance.adFree),
+                // Diğer sitelerimiz (Çook Tatlı Hayat, SepetMix); Pro alınınca yok, denemede görünür.
+                if (_q.text.trim().isEmpty) OtherSitesMenu(hidden: SinavPro.instance.paid),
                 const SizedBox(height: 12),
                 const SocialLinks(showTitle: false, size: 30),
               ]),

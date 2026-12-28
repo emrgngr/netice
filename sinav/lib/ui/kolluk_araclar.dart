@@ -20,6 +20,7 @@ import '../core/kolluk_tutanak.dart';
 import '../core/lesson.dart';
 import '../core/search.dart' show foldSearch, searchWords;
 import '../l10n/l10n.dart';
+import 'delil_ekle.dart';
 import 'kolluk_vaka_screen.dart';
 import 'kolluk_saha_screen.dart';
 import 'kolluk_senaryo_screen.dart';
@@ -419,6 +420,24 @@ class _KollukTutanakScreenState extends State<KollukTutanakScreen> {
         const SizedBox(height: 12),
         const KollukKimlikKarti(),
         const SizedBox(height: 12),
+        SCard(
+          key: const ValueKey('ornek-tutanaklar'),
+          gradient: heroGradient(c),
+          onTap: () => OrnekTutanaklarScreen.open(context),
+          child: Row(children: [
+            const Icon(Icons.auto_stories_rounded, color: Colors.white, size: 32),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(tr('Örnek tutanaklar'), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 17)),
+                const SizedBox(height: 3),
+                Text(tr('Kurgusal olaylarla baştan sona doldurulmuş tutanakları oku'), style: TextStyle(color: Colors.white.withValues(alpha: .88), height: 1.35)),
+              ]),
+            ),
+            const Icon(Icons.chevron_right_rounded, color: Colors.white),
+          ]),
+        ),
+        const SizedBox(height: 12),
         TextField(
           key: const ValueKey('tutanak-ara'),
           onChanged: (v) => setState(() => _q = v),
@@ -472,15 +491,17 @@ class _KollukTutanakScreenState extends State<KollukTutanakScreen> {
 }
 
 /// Kimliği verilen tutanak taslağını açar (Suç ve vaka rehberi bağlantıları).
-void kollukTutanakAc(BuildContext context, String id) {
+/// [degerler] verilirse form bir örnekten doldurulmuş açılır.
+void kollukTutanakAc(BuildContext context, String id, {Map<String, String>? degerler}) {
   for (final t in kollukTutanaklari()) {
-    if (t.id == id) return _push(context, _TutanakDetay(t: t));
+    if (t.id == id) return _push(context, _TutanakDetay(t: t, degerler: degerler));
   }
 }
 
 class _TutanakDetay extends StatefulWidget {
   final KollukTutanakSablon t;
-  const _TutanakDetay({required this.t});
+  final Map<String, String>? degerler;
+  const _TutanakDetay({required this.t, this.degerler});
 
   @override
   State<_TutanakDetay> createState() => _TutanakDetayState();
@@ -504,6 +525,7 @@ Set<String> _tasinanAlanlar() => {
 
 class _TutanakDetayState extends State<_TutanakDetay> {
   late final ctrl = {for (final a in widget.t.alanlar) a: TextEditingController()};
+  late final _delil = delilAlanlari(widget.t);
 
   /// Önceki tutanaktan alınan alanlar (bilgi şeridinde gösterilir).
   final List<String> _alinan = [];
@@ -530,6 +552,7 @@ class _TutanakDetayState extends State<_TutanakDetay> {
       }
     }
     SesliYazim.instance.addListener(_sesDinle);
+    if (widget.degerler case final v?) WidgetsBinding.instance.addPostFrameCallback((_) => mounted ? _ornekAktar(v) : null);
   }
 
   /// Alan mikrofonu: dinleme başlarken alandaki metin; konuşulan bunun sonuna eklenir.
@@ -670,7 +693,7 @@ class _TutanakDetayState extends State<_TutanakDetay> {
           ),
         for (final (b, al) in widget.t.gruplar) ...[
           if (b.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4, bottom: 8), child: Text(b, style: TextStyle(color: c.accInk, fontWeight: FontWeight.w900, fontSize: 13.5))),
-          for (final a in al)
+          for (final a in al) ...[
             Padding(
               padding: const EdgeInsets.only(bottom: 10),
               child: TextField(
@@ -682,6 +705,12 @@ class _TutanakDetayState extends State<_TutanakDetay> {
                 decoration: InputDecoration(labelText: a, suffixIcon: AlanMikrofonu(alan: a, onTap: () => _alanMik(a))),
               ),
             ),
+            if (_delil.contains(a))
+              Padding(
+                padding: const EdgeInsets.only(bottom: 14),
+                child: DelilDokumu(alan: a, ctrl: ctrl[a]!, onChanged: () => setState(() {})),
+              ),
+          ],
         ],
         const SizedBox(height: 4),
         FilledButton.icon(
@@ -863,6 +892,7 @@ List<(IconData, String, String, void Function(BuildContext))> kollukSahaAraclari
       (Icons.timer_outlined, tr('Süre hesaplayıcı'), tr('Gözaltı, şikâyet, itiraz, indirimli ödeme'), KollukSureHesapScreen.open),
       (Icons.checklist_rounded, tr('Adım adım kontrol listeleri'), tr('Yakalama, ifade, aile içi şiddet, önleme araması'), KollukKontrolScreen.open),
       (Icons.description_outlined, tr('Tutanak taslakları'), tr('{0} tutanak: doldur, kopyala, paylaş', [kollukTutanaklari().length]), KollukTutanakScreen.open),
+      (Icons.auto_stories_rounded, tr('Örnek tutanaklar'), tr('Kurgusal olaylarla baştan sona doldurulmuş tutanakları oku'), OrnekTutanaklarScreen.open),
     ];
 
 /// Ölçüyü göstermek için: tutar biçimi (testler).

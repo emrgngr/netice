@@ -4,10 +4,16 @@ import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
 import '../core/mevzuat.dart';
+import '../core/models.dart';
+import '../core/sinav_denemesi.dart';
+import '../core/sinav_yolu.dart';
+import 'ders_yolu.dart';
 import 'exam_picker.dart';
 import 'library_screen.dart';
+import 'question_bank_screen.dart';
 import 'scope.dart';
 import 'sinav_bilgi_screen.dart';
+import 'sinav_denemesi_screen.dart';
 import 'pdf_export_sheet.dart';
 import 'theme.dart';
 import 'topic_screen.dart';
@@ -27,7 +33,7 @@ class StudyScreen extends StatelessWidget {
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.study),
       appBar: AppBar(
-        title: FitText(tr('Çalış'), maxLines: 2),
+        title: FitText(tr('Çalış'), maxLines: 1),
         actions: [
           IconButton(
             tooltip: tr('Kütüphane ve podcast'),
@@ -53,9 +59,16 @@ class StudyScreen extends StatelessWidget {
               final wide = box.maxWidth >= 700;
               return PageBody(max: wide ? 1180 : 760, children: [
               const SizedBox(height: 4),
+              _SinavBasligi(ad: p.exam.name, subjects: subjects),
+              const SizedBox(height: 10),
               SinavBilgiKarti(examId: p.activeExam),
               const SizedBox(height: 10),
               const _PodcastBanner(),
+              const SizedBox(height: 10),
+              Center(child: YolListeSecici(yol: p.pathView, onChanged: p.setPathView)),
+              if (p.pathView)
+                Center(child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 760), child: SinavDersYolu(examId: p.activeExam)))
+              else
               for (final s in subjects) ...[
                 SectionTitle(s.name, action: tr('PDF'), onAction: () => PdfExport.topics(context, s.name, s.topics, subtitle: p.exam.name)),
                 if (wide)
@@ -70,6 +83,95 @@ class StudyScreen extends StatelessWidget {
               Text(tr('Yeni konular içerik güncellemeleriyle eklenir.'), textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
             ]);
             }),
+    );
+  }
+}
+
+/// Seçilen sınav: ders, konu ve soru sayısı; dokununca sınav değiştirilir.
+class _SinavBasligi extends StatelessWidget {
+  final String ad;
+  final List<Subject> subjects;
+  const _SinavBasligi({required this.ad, required this.subjects});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final konu = subjects.fold<int>(0, (a, s) => a + s.topics.length);
+    final soru = Content.questionCount(ProgressScope.of(context).activeExam);
+    return SCard(
+      key: const ValueKey('sinav-basligi'),
+      gradient: heroGradient(c),
+      onTap: () => ExamPicker.open(context),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Text(tr('Hazırlandığın sınav'), style: TextStyle(color: Colors.white.withValues(alpha: .85), fontWeight: FontWeight.w700, fontSize: 13)),
+        const SizedBox(height: 3),
+        Text(ad, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 21, height: 1.25)),
+        const SizedBox(height: 12),
+        Wrap(spacing: 8, runSpacing: 8, children: [
+          for (final (i, m) in [
+            (Icons.menu_book_rounded, tr('{0} ders', [subjects.length])),
+            (Icons.route_rounded, tr('{0} konu', [konu])),
+            (Icons.quiz_rounded, tr('{0} soru', [fmtInt(soru)])),
+            (Icons.swap_horiz_rounded, tr('Sınavı değiştir')),
+          ])
+            Pill(m, icon: i, bg: Colors.white.withValues(alpha: .18), fg: Colors.white),
+        ]),
+      ]),
+    );
+  }
+}
+
+/// Seçilen sınavın müfredatından kurulan ders yolu.
+class SinavDersYolu extends StatelessWidget {
+  final String examId;
+  const SinavDersYolu({super.key, required this.examId});
+
+  @override
+  Widget build(BuildContext context) {
+    final yol = sinavYolu(examId);
+    final bul = {for (final y in yol) y.ders.id: y};
+    return DersYolu(
+      key: ValueKey('sinav-yolu-$examId'),
+      subjects: [for (final y in yol) y.ders],
+      pay: (s) {
+        final y = bul[s.id]!;
+        if (y.sayi == null) return y.bolum == null ? null : tr(y.bolum!);
+        final n = birimMetni(y.sayi!, y.birim);
+        return y.bolum == null || tr(y.bolum!) == s.name ? tr('Sınavda {0}', [n]) : '${tr(y.bolum!)}: $n';
+      },
+      onTest: (s) => QuestionBankScreen.open(context, examId: examId, subjectId: s.id),
+      ekBasi: yol.where((y) => y.ek).firstOrNull?.ders,
+      son: SinavProvasiKarti(examId: examId),
+    );
+  }
+}
+
+/// Yolun sonu: sınav düzeninde denemeler; yoksa karma deneme sekmesine götürür.
+class SinavProvasiKarti extends StatelessWidget {
+  final String examId;
+  const SinavProvasiKarti({super.key, required this.examId});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final takim = DenemeTakimi.of(examId).firstOrNull;
+    if (takim == null) return const SizedBox.shrink();
+    return SCard(
+      key: const ValueKey('yol-provasi'),
+      gradient: heroGradient(c),
+      art: 'exams',
+      onTap: () => DenemeTakimiScreen.open(context, takim),
+      child: HeroArtRow(
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(children: [
+            const Icon(Icons.flag_rounded, color: Colors.white),
+            const SizedBox(width: 8),
+            Expanded(child: Text(tr('Yolun sonu: sınav provası'), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 18))),
+          ]),
+          const SizedBox(height: 6),
+          Text(tr('{0} deneme · {1} soru · {2} dakika', [takim.adet, takim.soru, takim.dakika]), style: TextStyle(color: Colors.white.withValues(alpha: .88), fontWeight: FontWeight.w600, height: 1.4)),
+        ]),
+      ),
     );
   }
 }

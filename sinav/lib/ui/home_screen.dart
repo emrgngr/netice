@@ -19,6 +19,7 @@ import 'hap_calisma_screen.dart';
 import 'hap_screen.dart';
 import 'library_screen.dart';
 import 'pro_deger_ui.dart';
+import 'pro_kilit.dart';
 import 'pro_screen.dart';
 import 'promo_card.dart';
 import 'question_bank_screen.dart';
@@ -29,6 +30,7 @@ import 'community_screens.dart';
 import 'collection_screen.dart';
 import 'score_screen.dart';
 import 'tools_screen.dart';
+import 'bilgi_yarisi_screen.dart';
 import 'scope.dart';
 import 'kolluk_rehber_screen.dart';
 import 'netice_kolluk_screen.dart';
@@ -76,6 +78,7 @@ class HomeScreen extends StatelessWidget {
       // Yeni sürüm ve mevzuat değişikliği kartları (yoksa yer kaplamaz).
       const UpdateBanner(),
       const ProDenemeKarti(),
+      const ProGecisKarti(),
       const MevzuatBanner(),
       const OfficialCalendarBanner(),
       _Hero(p: p),
@@ -87,6 +90,10 @@ class HomeScreen extends StatelessWidget {
           Expanded(child: _PackCard(p: p)),
         ]),
       ),
+      const SizedBox(height: 18),
+      const BilgiYarisiKarti(),
+      const SizedBox(height: 12),
+      const MeydanKarti(),
       const SizedBox(height: 18),
       _QuickGrid(p: p),
       const SizedBox(height: 18),
@@ -411,6 +418,7 @@ class _QuickGrid extends StatelessWidget {
       if (p.exam.group == 'Güvenlik') QuickTile(icon: Icons.shield_outlined, label: tr('Güvenlik\nmerkezi'), onTap: () => push(const SecurityScreen())),
       QuickTile(icon: Icons.menu_book_outlined, label: tr('Konu\nözetleri'), onTap: () => Shell.go(context, 1)),
       QuickTile(icon: Icons.style_outlined, label: tr('Hap\nkartları'), onTap: () => push(const HapCalismaScreen())),
+      QuickTile(icon: Icons.emoji_objects_outlined, label: tr('Bilgi\nyarışması'), onTap: () => push(const BilgiYarisiScreen())),
       QuickTile(icon: Icons.inventory_2_outlined, label: tr('Soru\nbankası'), onTap: () => push(const QuestionBankScreen())),
       QuickTile(icon: Icons.timer_outlined, label: tr('Deneme'), onTap: () => Shell.go(context, 2)),
       QuickTile(

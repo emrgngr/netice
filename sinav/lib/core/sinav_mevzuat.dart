@@ -220,6 +220,12 @@ SinavMevzuat _iokbs(List<String> d) => SinavMevzuat(
   ],
 );
 
+/// ALES ve DGS sözel testi: anlam, paragraf ve sözel mantık. Dil bilgisi sorulmaz.
+const _sozelTest = ['sozcukte_anlam', 'cumlede_anlam', 'paragraf', 'tr_paragraf_anlam', 'tr_paragraf_yapi', 'tyt_tr_anlatim_bicimleri', 'sozel_mantik'];
+
+/// Atatürk ilkeleri ve inkılap tarihi: Tarih dersindeki konular.
+const _aiit = ['kurtulus_hazirlik', 'kurtulus_savas', 'ataturk_inkilaplari', 'tar_ataturk_ilkeleri', 'ataturk_ic_politika', 'ataturk_dis_politika'];
+
 const _msuTablo = DagilimTablosu(
   [
     DagilimSatiri('Türkçe', 40, dersler: ['turkce']),
@@ -246,7 +252,7 @@ const _misyonSatirlari = [
   DagilimSatiri('İnsan hakları', 10, konular: _insanHaklari),
   DagilimSatiri('Anayasa ve idare hukuku', 10, dersler: ['vatandaslik']),
   DagilimSatiri('Kolluğu ilgilendiren mevzuat', 20, dersler: ['kolluk', 'kmev_teskilat']),
-  DagilimSatiri('Atatürk ilkeleri ve inkılap tarihi', 10, dersler: ['aiit']),
+  DagilimSatiri('Atatürk ilkeleri ve inkılap tarihi', 10, konular: _aiit),
   DagilimSatiri('Protokol bilgisi', 10, konular: ['mis_protokol']),
   DagilimSatiri('Silah bilgisi', 20, konular: ['gm_silah_bilgisi']),
   DagilimSatiri('Güncel ve kültürel konular', 10, konular: ['mis_kultur_dil', 'kol_genel_kultur'], dersler: ['genel_kultur']),
@@ -428,7 +434,7 @@ final Map<String, SinavMevzuat> _turkiye = {
         [
           DagilimSatiri('Türkçe', 15, dersler: ['turkce']),
           DagilimSatiri('Matematik', 15, dersler: ['matematik']),
-          DagilimSatiri('Atatürk ilkeleri ve inkılap tarihi', 10, konular: ['kurtulus_hazirlik', 'kurtulus_savas', 'ataturk_inkilaplari', 'tar_ataturk_ilkeleri', 'ataturk_ic_politika', 'ataturk_dis_politika']),
+          DagilimSatiri('Atatürk ilkeleri ve inkılap tarihi', 10, konular: _aiit),
           DagilimSatiri('Temel yurttaşlık bilgisi', 6, dersler: ['vatandaslik']),
           DagilimSatiri('Türk kültür ve medeniyetleri', 3, konular: ['islamiyet_oncesi', 'ilk_turk_islam', 'turkiye_selcuklu', 'osmanli_medeniyet']),
           DagilimSatiri('Türkiye coğrafyası', 5, dersler: ['cografya']),
@@ -528,7 +534,7 @@ final Map<String, SinavMevzuat> _turkiye = {
       DagilimTablosu(
         [
           DagilimSatiri('Sayısal test', 50, dersler: ['matematik']),
-          DagilimSatiri('Sözel test', 50, dersler: ['turkce']),
+          DagilimSatiri('Sözel test', 50, konular: _sozelTest),
         ],
         tur: DagilimTuru.kilavuz,
         soru: 100,
@@ -548,7 +554,7 @@ final Map<String, SinavMevzuat> _turkiye = {
       DagilimTablosu(
         [
           DagilimSatiri('Sayısal test', 50, dersler: ['matematik']),
-          DagilimSatiri('Sözel test', 50, dersler: ['turkce']),
+          DagilimSatiri('Sözel test', 50, konular: _sozelTest),
         ],
         tur: DagilimTuru.kilavuz,
         soru: 100,
@@ -787,7 +793,7 @@ final Map<String, SinavMevzuat> _turkiye = {
     DagilimSatiri('İlk Türk devletleri tarihi', 10, konular: ['islamiyet_oncesi', 'ilk_turk_islam', 'turkiye_selcuklu']),
     DagilimSatiri('Orta Çağ İslam tarihi', 14, konular: ['islam_tarihi']),
     DagilimSatiri('Osmanlı tarihi', 18, konular: ['osmanli_kurulus', 'osmanli_yukselme', 'osmanli_medeniyet', 'osmanli_17_18', 'osmanli_19', 'yuzyil_20_basi']),
-    DagilimSatiri('Türkiye Cumhuriyeti tarihi', 16, konular: ['kurtulus_hazirlik', 'kurtulus_savas', 'ataturk_inkilaplari', 'tar_ataturk_ilkeleri', 'ataturk_ic_politika', 'ataturk_dis_politika']),
+    DagilimSatiri('Türkiye Cumhuriyeti tarihi', 16, konular: _aiit),
     DagilimSatiri('Orta Çağdan 20. yüzyıla dünya tarihi', 14, konular: ['tar_orta_cag_dunya', 'otar_ortacag_avrupa', 'otar_avrupa_yeni', 'ayt_tar_sermaye_emek']),
     DagilimSatiri('20. yüzyıl Türk ve dünya tarihi', 10, konular: ['cagdas_tarih', 'otar_cagdas', 'ayt_tar_ikinci_dunya', 'ayt_tar_soguk_savas', 'ayt_tar_kuresellesme']),
   ], 70),
@@ -944,7 +950,7 @@ const _kolluk = <String, SinavMevzuat>{
           DagilimSatiri('Ceza hukuku', 10, konular: ['km_tck']),
           DagilimSatiri('Anayasa hukuku', 10, dersler: ['vatandaslik']),
           DagilimSatiri('İdare hukuku', 10, konular: ['idare', 'km_dmk', 'km_il_idaresi']),
-          DagilimSatiri('Atatürk ilkeleri ve inkılap tarihi', 10, dersler: ['aiit']),
+          DagilimSatiri('Atatürk ilkeleri ve inkılap tarihi', 10, konular: _aiit),
           DagilimSatiri('İnsan hakları', 10, konular: _insanHaklari),
         ],
         baslik: 'Emniyet mensubu adayların yazılı sınavı',
@@ -982,6 +988,19 @@ const _kolluk = <String, SinavMevzuat>{
         birim: Birim.puan,
         dayanak: 'Polis Aday Memur Sınav Yönetmeliği m. 8',
       ),
+      DagilimTablosu(
+        [
+          DagilimSatiri('Türkçe', 36, dersler: ['turkce']),
+          DagilimSatiri('Matematik', 36, dersler: ['matematik']),
+          DagilimSatiri('Atatürk ilkeleri ve inkılap tarihi', 12, konular: _aiit),
+          DagilimSatiri('Türkiye ve dünya coğrafyası', 12, dersler: ['cografya']),
+          DagilimSatiri('Temel yurttaşlık bilgisi', 12, dersler: ['vatandaslik']),
+          DagilimSatiri('Güncel ve kültürel konular', 12, dersler: ['genel_kultur'], konular: ['kol_genel_kultur']),
+        ],
+        baslik: 'Polis meslek yüksekokulu (2011-2013 sınav düzeni)',
+        soru: 120,
+        dakika: 120,
+      ),
     ],
     not: 'Girişte ayrı bir yazılı bilgi sınavı yoktur; taban puan her alım ilanında açıklanır.',
   ),
@@ -1000,7 +1019,7 @@ const _kolluk = <String, SinavMevzuat>{
           DagilimSatiri('Ceza hukuku ve ceza muhakemesi', 10, konular: ['km_tck', 'km_cmk']),
           DagilimSatiri('Anayasa hukuku', 10, dersler: ['vatandaslik']),
           DagilimSatiri('İdare hukuku ve idari yargı', 10, konular: ['idare', 'km_dmk', 'huk_iyuk']),
-          DagilimSatiri('Atatürk ilkeleri ve inkılap tarihi', 10, dersler: ['aiit']),
+          DagilimSatiri('Atatürk ilkeleri ve inkılap tarihi', 10, konular: _aiit),
           DagilimSatiri('İnsan hakları', 10, konular: _insanHaklari),
           DagilimSatiri('Genel kültür', 10, konular: ['kol_genel_kultur'], dersler: ['genel_kultur']),
         ],
@@ -1013,7 +1032,7 @@ const _kolluk = <String, SinavMevzuat>{
         [
           DagilimSatiri('Polisi ilgilendiren mevzuat ve uygulamaları', 70, dersler: [..._kollukMevzuatDersleri, 'kmev_ceza']),
           DagilimSatiri('Genel yetenek ve genel kültür', 20, dersler: ['turkce', 'genel_kultur']),
-          DagilimSatiri('Atatürk ilkeleri ve inkılap tarihi', 10, dersler: ['aiit']),
+          DagilimSatiri('Atatürk ilkeleri ve inkılap tarihi', 10, konular: _aiit),
         ],
         baslik: 'Başpolis ve kıdemli başpolis sınavı',
         tur: DagilimTuru.mevzuat,
@@ -1208,7 +1227,7 @@ const _kolluk = <String, SinavMevzuat>{
       DagilimTablosu(
         [
           DagilimSatiri('Türkiye Cumhuriyeti Anayasası', 25, dersler: ['vatandaslik']),
-          DagilimSatiri('Atatürk ilkeleri ve inkılap tarihi', 25, dersler: ['aiit']),
+          DagilimSatiri('Atatürk ilkeleri ve inkılap tarihi', 25, konular: _aiit),
           DagilimSatiri('657 sayılı Devlet Memurları Kanunu', 25, konular: ['km_dmk']),
           DagilimSatiri('Mahalli idareler temel mevzuatı', 25, konular: ['itf_mahalli_idareler', 'itf_itfaiye_mevzuati']),
         ],

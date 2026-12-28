@@ -9,7 +9,9 @@ import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../core/models.dart' show SchoolInfo;
 import '../l10n/l10n.dart';
+import 'widgets.dart' show FitText;
 
 // Bu dosya Netice (lib/ui) ve Netice Sınav / Netice Kolluk (sinav/lib/ui)
 // uygulamalarında aynıdır (yalnız utm kaynağı satırı farklı); birini
@@ -222,7 +224,7 @@ class _OtherSitesSectionState extends State<OtherSitesSection> {
                   Padding(
                     padding: const EdgeInsetsDirectional.only(start: 4, bottom: 10),
                     child: Text(
-                      tr('Diğer sitelerimiz').toUpperCase(),
+                      SchoolInfo.upper(tr('Diğer sitelerimiz')),
                       style: TextStyle(color: muted, fontSize: 12, fontWeight: FontWeight.w800, letterSpacing: 1.6),
                     ),
                   ),
@@ -293,7 +295,7 @@ class _OtherSitesMenuState extends State<OtherSitesMenu> {
               Padding(
                 padding: const EdgeInsetsDirectional.only(start: 8, bottom: 8),
                 child: Text(
-                  tr('Diğer sitelerimiz').toUpperCase(),
+                  SchoolInfo.upper(tr('Diğer sitelerimiz')),
                   style: TextStyle(color: muted, fontSize: 11.5, fontWeight: FontWeight.w800, letterSpacing: 1.1),
                 ),
               ),
@@ -377,16 +379,14 @@ class _MenuSiteCard extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(
+                        FitText(
                           site.name,
                           maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
                           style: TextStyle(color: fg, fontSize: 13.5, fontWeight: FontWeight.w800),
                         ),
-                        Text(
-                          site.domain,
+                        FitText(
+                          site.domain.replaceFirst('www.', ''),
                           maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
                           style: TextStyle(color: domainColor, fontSize: 11.5, fontWeight: FontWeight.w600),
                         ),
                       ],

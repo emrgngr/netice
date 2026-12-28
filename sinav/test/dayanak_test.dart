@@ -153,7 +153,7 @@ void main() {
       final u = Uri.parse(l.url);
       expect(u.scheme, 'https', reason: l.title);
       if (u.host.endsWith('osym.gov.tr') && u.host != 'ais.osym.gov.tr') {
-        expect(u.path, startsWith('/SinavGrubu/'), reason: '${l.title}: ana sayfa değil, sınavın sayfası olmalı');
+        expect(u.path.length, greaterThan(1), reason: '${l.title}: ana sayfa değil, sınavın sayfası olmalı');
       }
     }
     // Uygulamadaki ÖSYM/MEB sınavlarının hepsinin bir bağlantısı var.

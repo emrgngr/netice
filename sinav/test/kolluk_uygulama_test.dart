@@ -1,13 +1,19 @@
 // Üçüncü uygulama (Netice Kolluk) derlemesi. Kolluk derlemesiyle çalıştırın:
 //   flutter test test/kolluk_uygulama_test.dart --dart-define=NETICE_APP=kolluk
 // Seçeneksiz çalışınca Netice Sınav'ın değişmediğini denetler.
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:netice_sinav/core/content.dart';
 import 'package:netice_sinav/core/flavor.dart';
 import 'package:netice_sinav/core/pro.dart';
 import 'package:netice_sinav/l10n/l10n.dart';
+import 'package:netice_sinav/ui/other_sites.dart';
+import 'package:netice_sinav/ui/shell.dart';
+import '../tool/ekranlar_test.dart' show app;
+import 'demo.dart';
 
 void main() {
   test('Netice Kolluk derleme betiği kolluk sınavlarının tüm derslerini bulur', () {
@@ -37,6 +43,33 @@ void main() {
       for (final p in ProPlan.values) {
         expect(p.productId, startsWith('netice_kolluk_'));
       }
+    });
+
+    testWidgets('Diğer sitelerimiz: bilgisayar yan menüsünde, denemede görünür, Pro alınınca gizli', (tester) async {
+      L10n.debugSet('tr', const {});
+      final sites = (jsonDecode(File('assets/diger_siteler/diger-siteler.json').readAsStringSync()) as Map)['siteler'] as List;
+      OtherSitesService.debugSites = [for (final e in sites) OtherSite.fromJson(e as Map<String, dynamic>)];
+      final pro = SinavPro.instance;
+      addTearDown(() {
+        OtherSitesService.debugSites = null;
+        pro.debugSet();
+      });
+      tester.view.physicalSize = const Size(1366, 820);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+
+      pro.debugSet(sales: true, installedAt: DateTime.now());
+      expect(pro.inTrial, isTrue);
+      await tester.pumpWidget(app(demoProgress(), false, const Shell(initialTab: 1)));
+      await tester.pump(const Duration(milliseconds: 300));
+      final baslik = find.descendant(of: find.byType(OtherSitesMenu), matching: find.text('DİĞER SİTELERİMİZ'));
+      expect(baslik, findsOneWidget);
+
+      pro.debugSet(sales: true, plan: ProPlan.yearly, verifiedAt: DateTime.now());
+      await tester.pump(const Duration(milliseconds: 300));
+      expect(baslik, findsNothing);
+      await tester.pumpWidget(const SizedBox());
+      await tester.pump(const Duration(seconds: 10));
     });
   } else {
     test('Netice Sınav değişmedi: tüm sınavlar, adı, Pro ürünleri', () {

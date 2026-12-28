@@ -39,6 +39,25 @@ class SwipeBackPageTransitionsBuilder extends PageTransitionsBuilder {
   }
 }
 
+/// İçindeki dokunuşlar sayfayı geri kaydırmaz (ör. sağa kaydırılan kart).
+class SwipeBackBlock extends StatelessWidget {
+  final Widget child;
+  const SwipeBackBlock({super.key, required this.child});
+
+  /// Engellenen dokunuşlar. En içteki dinleyici önce çağrıldığı için
+  /// [SwipeBackDetector] aynı dokunuşta listeyi hazır bulur.
+  static final Set<int> _blocked = {};
+
+  @override
+  Widget build(BuildContext context) => Listener(
+        behavior: HitTestBehavior.translucent,
+        onPointerDown: (e) => _blocked.add(e.pointer),
+        onPointerUp: (e) => _blocked.remove(e.pointer),
+        onPointerCancel: (e) => _blocked.remove(e.pointer),
+        child: child,
+      );
+}
+
 /// Sayfanın tamamında soldan sağa kaydırmayı yakalayıp sayfayı geri alır.
 class SwipeBackDetector extends StatefulWidget {
   final PageRoute<dynamic> route;
@@ -80,7 +99,7 @@ class _SwipeBackDetectorState extends State<SwipeBackDetector> {
   }
 
   void _down(PointerDownEvent e) {
-    if (_enabled) _recognizer.addPointer(e);
+    if (_enabled && !SwipeBackBlock._blocked.contains(e.pointer)) _recognizer.addPointer(e);
   }
 
   /// Sağdan sola yazılan dillerde (Arapça) hareket yönü tersine döner.

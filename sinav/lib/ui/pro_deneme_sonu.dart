@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/pro.dart';
 import '../core/pro_deger.dart';
+import '../core/pro_sinir.dart';
 import '../l10n/l10n.dart';
 import 'pro_deger_ui.dart';
 import 'pro_screen.dart';
@@ -87,7 +88,9 @@ class ProDenemeSonuScreen extends StatelessWidget {
         ),
         const SizedBox(height: 6),
         Text(
-          tr('Sorular, özetler ve denemeler ücretsiz kalır. Kart bilgin alınmadı, hiçbir ücret çekilmez.'),
+          ProSinir.instance.planli
+              ? tr('Konu anlatımları, hap bilgiler, yanlış defteri ve günde {0} yeni soru ücretsiz kalır. Kart bilgin alınmadı, hiçbir ücret çekilmez.', [ProSinir.instance.sinir(Kota.soru)])
+              : tr('Sorular, özetler ve denemeler ücretsiz kalır. Kart bilgin alınmadı, hiçbir ücret çekilmez.'),
           textAlign: TextAlign.center,
           style: TextStyle(color: c.mute, height: 1.4),
         ),

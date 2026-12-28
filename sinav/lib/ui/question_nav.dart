@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:material_ui/material_ui.dart';
 
 import '../l10n/l10n.dart';
@@ -34,26 +36,43 @@ class QuestionNavData {
   int get markedCount => [for (var k = 0; k < count; k++) if (marked(k)) k].length;
   int get emptyCount => count - answeredCount;
 
-  /// Ders bölümleri: (ders adı, ilk soru, son soru hariç).
-  List<(String, int, int)> get sections {
+  /// Ders bölümleri: (ders adı, soru sıraları). Karma testte aynı dersin
+  /// dağınık soruları tek başlık altında toplanır.
+  List<(String, List<int>)> get sections {
     final s = subjects;
-    if (s == null) return [('', 0, count)];
-    final out = <(String, int, int)>[];
-    var start = 0;
-    for (var k = 1; k <= count; k++) {
-      if (k == count || s[k] != s[start]) {
-        out.add((s[start], start, k));
-        start = k;
-      }
+    if (s == null) return [('', [for (var k = 0; k < count; k++) k])];
+    final out = <String, List<int>>{};
+    for (var k = 0; k < count; k++) {
+      out.putIfAbsent(s[k], () => []).add(k);
     }
-    return out;
+    return [for (final e in out.entries) (e.key, e.value)];
+  }
+
+  /// [k] sorusunda yeni ders bölümü başlıyor mu? Yalnız dersler sırayla dizildiyse
+  /// (gerçek sınav düzeni); karma testte her soruda ders değişir, ayraç konmaz.
+  bool startsSection(int k) {
+    final s = subjects;
+    if (s == null || k == 0 || s[k] == s[k - 1]) return false;
+    return _ordered;
+  }
+
+  bool get _ordered {
+    final s = subjects!;
+    var changes = 0;
+    for (var k = 1; k < count; k++) {
+      if (s[k] != s[k - 1]) changes++;
+    }
+    return changes + 1 == s.toSet().length;
   }
 }
+
+/// Doğru cevabın dolgu yeşili: iki uygulamada, gündüz ve gece aynı (yazı beyaz).
+const dogruYesil = Color(0xFF047857);
 
 /// Bir soru kutusunun renkleri.
 (Color bg, Color fg, Color border) _tileColors(SinavColors c, QuestionNavData d, int k) {
   final r = d.result(k);
-  if (r != null) return r ? (c.btn, Colors.white, c.btn) : (c.bad, Colors.white, c.bad);
+  if (r != null) return r ? (dogruYesil, Colors.white, dogruYesil) : (c.bad, Colors.white, c.bad);
   if (d.answered(k)) return (c.btn, Colors.white, c.btn);
   if (d.marked(k)) return (c.warn.withValues(alpha: c.dark ? .22 : .14), c.dark ? const Color(0xFFFBBF24) : c.warn, c.warn);
   return (c.card, c.sub, c.line);
@@ -124,7 +143,8 @@ class QuestionTile extends StatelessWidget {
   }
 }
 
-/// Üst bölüm: "Soru 9 / 40 · 8 cevaplı", ilerleme çubuğu, kayan şerit.
+/// Üst bölüm: "3 / 20", ilerleme çubuğu, "Tüm sorular"; altında kayan numaralar.
+/// Şeritte yalnız eşit kutular durur; dersin adı sorunun başında yazar.
 class QuestionStrip extends StatefulWidget {
   final QuestionNavData data;
   final ValueChanged<int> onJump;
@@ -138,10 +158,12 @@ class QuestionStrip extends StatefulWidget {
 }
 
 class _QuestionStripState extends State<QuestionStrip> {
+  static const _enAz = 40.0, _gap = 7.0;
   final scroll = ScrollController();
-  final keys = <int, GlobalKey>{};
 
-  GlobalKey _key(int k) => keys.putIfAbsent(k, () => GlobalKey());
+  /// Bir kutunun boşluğuyla birlikte genişliği. Şeride tam sayıda kutu sığacak
+  /// biçimde hesaplanır; kenarda yarım kutu kalmaz.
+  double _adim = _enAz + _gap;
 
   @override
   void initState() {
@@ -157,17 +179,17 @@ class _QuestionStripState extends State<QuestionStrip> {
     }
   }
 
-  /// Şu anki soruyu şeridin ortasına getirir.
+  /// Şu anki soruyu şeridin ortasına getirir; şerit hep kutu başında durur.
   void _center({bool animate = true}) {
-    if (!mounted) return;
-    final ctx = keys[widget.data.current]?.currentContext;
-    if (ctx == null) return;
-    Scrollable.ensureVisible(
-      ctx,
-      alignment: .5,
-      duration: animate ? const Duration(milliseconds: 280) : Duration.zero,
-      curve: Curves.easeOutCubic,
-    );
+    if (!mounted || !scroll.hasClients) return;
+    final pos = scroll.position;
+    final sigan = (pos.viewportDimension / _adim).round();
+    final to = ((widget.data.current - (sigan - 1) ~/ 2) * _adim).clamp(0.0, pos.maxScrollExtent);
+    if (animate) {
+      scroll.animateTo(to, duration: const Duration(milliseconds: 280), curve: Curves.easeOutCubic);
+    } else {
+      scroll.jumpTo(to);
+    }
   }
 
   @override
@@ -182,9 +204,8 @@ class _QuestionStripState extends State<QuestionStrip> {
     final d = widget.data;
     final answered = d.answeredCount;
     final marked = d.markedCount;
-    final sections = d.sections;
     return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 6, 16, 2),
+      padding: const EdgeInsets.fromLTRB(16, 2, 16, 2),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(children: [
           Text.rich(
@@ -193,102 +214,87 @@ class _QuestionStripState extends State<QuestionStrip> {
               TextSpan(text: ' / ${d.count}', style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: c.mute)),
             ]),
           ),
-          const SizedBox(width: 10),
-          Flexible(
-            child: Text(
-              tr('{0} cevaplı', [answered]),
-              style: TextStyle(color: c.sub, fontWeight: FontWeight.w700, fontSize: 13),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Semantics(
+              label: tr('{0} / {1} cevaplı', [answered, d.count]),
+              child: TweenAnimationBuilder<double>(
+                tween: Tween(end: d.count == 0 ? 0 : answered / d.count),
+                duration: const Duration(milliseconds: 300),
+                builder: (_, v, _) => LinearProgressIndicator(value: v, minHeight: 9, borderRadius: BorderRadius.circular(9), color: c.btn, backgroundColor: c.line),
+              ),
             ),
           ),
           if (marked > 0) ...[
-            const SizedBox(width: 8),
-            Container(
-              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-              decoration: BoxDecoration(color: c.warn.withValues(alpha: c.dark ? .22 : .14), borderRadius: BorderRadius.circular(20)),
-              child: Row(mainAxisSize: MainAxisSize.min, children: [
-                Icon(Icons.bookmark_rounded, size: 14, color: c.dark ? const Color(0xFFFBBF24) : c.warn),
-                const SizedBox(width: 3),
-                Text('$marked', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 12.5, color: c.dark ? const Color(0xFFFBBF24) : c.warn)),
-              ]),
-            ),
+            const SizedBox(width: 10),
+            Icon(Icons.bookmark_rounded, size: 16, color: c.dark ? const Color(0xFFFBBF24) : c.warn),
+            Text('$marked', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 13, color: c.dark ? const Color(0xFFFBBF24) : c.warn)),
           ],
-          const Spacer(),
           if (widget.onOpenGrid != null)
             TextButton.icon(
               onPressed: widget.onOpenGrid,
-              style: TextButton.styleFrom(visualDensity: VisualDensity.compact, padding: const EdgeInsets.symmetric(horizontal: 10)),
+              style: TextButton.styleFrom(visualDensity: VisualDensity.compact, padding: const EdgeInsets.only(left: 10, right: 4)),
               icon: const Icon(Icons.grid_view_rounded, size: 18),
               label: Text(tr('Tüm sorular')),
-            ),
+            )
+          else
+            const SizedBox(height: 40),
         ]),
-        const SizedBox(height: 6),
-        ClipRRect(
-          borderRadius: BorderRadius.circular(4),
-          child: TweenAnimationBuilder<double>(
-            tween: Tween(end: d.count == 0 ? 0 : answered / d.count),
-            duration: const Duration(milliseconds: 300),
-            builder: (_, v, _) => LinearProgressIndicator(value: v, minHeight: 5, color: c.btn, backgroundColor: c.line),
-          ),
-        ),
-        const SizedBox(height: 8),
-        SizedBox(
-          height: 52,
-          child: ShaderMask(
-            // Kenarlarda yumuşak geçiş: şeridin devam ettiği belli olur.
-            shaderCallback: (r) => const LinearGradient(
-              colors: [Colors.transparent, Colors.black, Colors.black, Colors.transparent],
-              stops: [0, .04, .96, 1],
-            ).createShader(r),
-            blendMode: BlendMode.dstIn,
-            child: SingleChildScrollView(
+        LayoutBuilder(builder: (context, box) {
+          final sigan = math.max(1, box.maxWidth ~/ (_enAz + _gap));
+          final adim = box.maxWidth / sigan;
+          if ((adim - _adim).abs() > .01) {
+            _adim = adim;
+            WidgetsBinding.instance.addPostFrameCallback((_) => _center(animate: false));
+          }
+          final kutu = adim - _gap;
+          return SizedBox(
+            height: kutu + 12,
+            child: ListView.builder(
               controller: scroll,
               scrollDirection: Axis.horizontal,
-              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
-              child: Row(children: [
-                for (final (si, (name, from, to)) in sections.indexed) ...[
-                  if (d.subjects != null)
-                    _SectionMark(name: name, first: si == 0, onTap: () => widget.onJump(from)),
-                  for (var k = from; k < to; k++) ...[
-                    QuestionTile(key: _key(k), data: d, index: k, onTap: () => widget.onJump(k)),
-                    if (k < d.count - 1) const SizedBox(width: 7),
-                  ],
-                ],
+              physics: _KutuFizigi(adim),
+              itemExtent: adim,
+              itemCount: d.count,
+              itemBuilder: (_, k) => Stack(alignment: Alignment.center, children: [
+                QuestionTile(data: d, index: k, size: kutu, onTap: () => widget.onJump(k)),
+                // Gerçek sınav düzeninde yeni ders: kutular arasında ince çizgi.
+                if (d.startsSection(k))
+                  PositionedDirectional(
+                    start: 0,
+                    top: (kutu + 12 - 24) / 2,
+                    child: Container(width: 2.5, height: 24, decoration: BoxDecoration(color: c.acc, borderRadius: BorderRadius.circular(2))),
+                  ),
               ]),
             ),
-          ),
-        ),
+          );
+        }),
       ]),
     );
   }
 }
 
-/// Şeritte ders başlangıcı: ince çizgi + kısa ders adı.
-class _SectionMark extends StatelessWidget {
-  final String name;
-  final bool first;
-  final VoidCallback onTap;
-  const _SectionMark({required this.name, required this.first, required this.onTap});
+/// Şerit kaydırılınca hep bir kutunun başında durur.
+class _KutuFizigi extends ScrollPhysics {
+  final double adim;
+  const _KutuFizigi(this.adim, {super.parent});
 
   @override
-  Widget build(BuildContext context) {
-    final c = context.c;
-    return Padding(
-      padding: EdgeInsets.only(left: first ? 0 : 6, right: 8),
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(10),
-        child: Container(
-          constraints: const BoxConstraints(maxWidth: 120),
-          padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 6),
-          decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(10)),
-          child: Text(
-            name,
-            style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800, fontSize: 12),
-          ),
-        ),
-      ),
-    );
+  _KutuFizigi applyTo(ScrollPhysics? ancestor) => _KutuFizigi(adim, parent: buildParent(ancestor));
+
+  @override
+  Simulation? createBallisticSimulation(ScrollMetrics position, double velocity) {
+    if (position.outOfRange) return super.createBallisticSimulation(position, velocity);
+    // Hızlı savurmada gidilecek yer, en yakın kutu başına yuvarlanır.
+    final hedef = super.createBallisticSimulation(position, velocity)?.x(double.infinity) ?? position.pixels;
+    final to = ((hedef.isFinite ? hedef : position.pixels) / adim).round() * adim;
+    final son = to.clamp(position.minScrollExtent, position.maxScrollExtent);
+    if ((son - position.pixels).abs() < toleranceFor(position).distance) return null;
+    return ScrollSpringSimulation(spring, position.pixels, son, velocity, tolerance: toleranceFor(position));
   }
+
+  @override
+  bool get allowImplicitScrolling => false;
 }
 
 enum QuestionFilter { all, empty, marked, answered }
@@ -418,8 +424,8 @@ class _QuestionGridState extends State<QuestionGrid> {
           ],
         ]),
         const SizedBox(height: 6),
-        for (final (name, from, to) in sections)
-          if ([for (var k = from; k < to; k++) if (_match(k)) k].isNotEmpty) ...[
+        for (final (name, qs) in sections)
+          if (qs.any(_match)) ...[
             if (d.subjects != null)
               Padding(
                 padding: const EdgeInsets.only(top: 14, bottom: 8),
@@ -428,7 +434,7 @@ class _QuestionGridState extends State<QuestionGrid> {
                   const SizedBox(width: 8),
                   Expanded(child: Text(name, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink))),
                   Text(
-                    tr('{0}–{1} · {2} cevaplı', [from + 1, to, [for (var k = from; k < to; k++) if (d.answered(k) || d.result(k) != null) k].length]),
+                    tr('{0} / {1} cevaplı', [qs.where((k) => d.answered(k) || d.result(k) != null).length, qs.length]),
                     style: TextStyle(color: c.mute, fontWeight: FontWeight.w700, fontSize: 12),
                   ),
                 ]),
@@ -441,7 +447,7 @@ class _QuestionGridState extends State<QuestionGrid> {
               final cols = ((box.maxWidth + gap) / (46 + gap)).floor().clamp(4, 14);
               final size = ((box.maxWidth - gap * (cols - 1)) / cols).clamp(36.0, 58.0);
               return Wrap(spacing: gap, runSpacing: gap, children: [
-                for (var k = from; k < to; k++)
+                for (final k in qs)
                   if (_match(k)) QuestionTile(data: d, index: k, size: size, onTap: () => widget.onJump(k)),
               ]);
             }),

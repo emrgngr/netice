@@ -541,7 +541,8 @@ class TileGrid extends StatelessWidget {
             padding: EdgeInsets.only(bottom: i + cols < children.length ? gap : 0),
             child: IntrinsicHeight(
               child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                for (var j = 0; j < cols; j++) ...[
+                // İki sütunda tek kalan son kart satırı doldurur, yanı boş durmaz.
+                for (var j = 0; j < (cols == 2 ? row.length : cols); j++) ...[
                   if (j > 0) SizedBox(width: gap),
                   Expanded(child: j < row.length ? row[j] : const SizedBox()),
                 ],

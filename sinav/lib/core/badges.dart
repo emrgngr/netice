@@ -53,6 +53,18 @@ class Badges {
     BadgeDef('duello_ilk', tr('İlk düello'), tr('Bir arkadaşınla ilk düellonu oynadın.'), '⚔️', tr('Sosyal'), (p) => p.duelsPlayed >= 1),
     for (final n in const [1, 5, 10])
       BadgeDef('duello_$n', tr('{0} düello zaferi', [n]), tr('{0} düello kazandın.', [n]), '🏆', tr('Sosyal'), (p) => p.duelsWon >= n),
+    // Bilgi yarışması
+    for (final n in const [1, 7, 30, 100])
+      BadgeDef('yaris_gun_$n', n == 1 ? tr('İlk yarış') : tr('{0} günün yarışı', [n]), tr('Günün bilgi yarışına {0} kez katıldın.', [n]), '⚡', tr('Yarışma'), (p) => p.gunlukYarisSayisi >= n),
+    for (final n in const [1, 4, 12])
+      BadgeDef('yaris_hs_$n', n == 1 ? tr('Hafta sonu yarışçısı') : tr('{0} hafta sonu yarışı', [n]), tr('Hafta sonu özel yarışını {0} kez tamamladın.', [n]), '🎪', tr('Yarışma'),
+          (p) => p.haftaSonuYarisSayisi >= n),
+    BadgeDef('yaris_kusursuz', tr('Hatasız yarış'), tr('Günün yarışında bütün soruları bildin.'), '🌟', tr('Yarışma'), (p) => p.kusursuzYaris),
+    for (final n in const [1, 10, 50])
+      BadgeDef('yaris_oda_$n', n == 1 ? tr('Meydandayım') : tr('{0} yarışmacı buluşması', [n]), tr('Başka kullanıcılarla {0} yarış bitirdin.', [n]), '🤝', tr('Yarışma'), (p) => p.yarisKatilim >= n),
+    for (final n in const [1, 5, 25])
+      BadgeDef('yaris_bir_$n', n == 1 ? tr('İlk birincilik') : tr('{0} birincilik', [n]), tr('Kullanıcılarla yarışta {0} kez birinci oldun.', [n]), '🥇', tr('Yarışma'),
+          (p) => p.yarisBirincilik.length >= n),
     // Topluluk
     BadgeDef('bildirim', tr('Dikkatli göz'), tr('Hatalı soru bildirdin; teşekkürler.'), '🔎', tr('Topluluk'), (p) => p.reported.isNotEmpty),
     // Hazırlık

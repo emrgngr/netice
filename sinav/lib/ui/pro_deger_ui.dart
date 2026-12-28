@@ -7,6 +7,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/pro.dart';
 import '../core/pro_deger.dart';
+import '../core/pro_sinir.dart';
 import '../core/solve.dart';
 import '../l10n/l10n.dart';
 import 'kolluk_logo.dart';
@@ -101,7 +102,9 @@ class ProDenemeKarti extends StatelessWidget {
                 const SizedBox(height: 4),
               ],
               Text(
-                notice == 1
+                ProSinir.instance.planli
+                    ? tr('Deneme bitince konu anlatımları, hap bilgiler ve günde {0} yeni soru ücretsiz kalır; sınırsız çalışma Pro ile sürer. Çalışmaların silinmez.', [ProSinir.instance.sinir(Kota.soru)])
+                    : notice == 1
                     ? tr('Reklamsız kullanım, sınırsız PDF ve derin çözüm açık. Deneme bitince sorular, özetler ve denemeler ücretsiz kalır.')
                     : tr('Sorular, özetler ve denemeler ücretsiz kalır. Reklamsız kullanım, sınırsız PDF ve derin çözüm Pro ile sürer. Çalışmaların silinmez.'),
                 style: body,

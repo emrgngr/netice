@@ -1,0 +1,44 @@
+name: Mevzuat değişikliklerini kullanıcılara duyur
+
+# sinav/assets/mevzuat_degisiklik/degisiklikler.json dosyasına yeni bir kayıt
+# eklenip ilk-surum dalına girince bu iş akışı kendiliğinden çalışır ve listeyi
+# reklamlar dalındaki surum/mevzuat_degisiklik.json'a koyar. Netice Sınav,
+# Netice Kolluk ve Netice bu dosyayı okur: mağaza güncellemesi beklenmeden
+# bilgi kartı ve telefon bildirimi çıkar.
+on:
+  push:
+    branches: [ilk-surum]
+    paths:
+      - 'sinav/assets/mevzuat_degisiklik/degisiklikler.json'
+      - '.github/workflows/sinav-mevzuat-degisiklik.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: surum-json
+  cancel-in-progress: false
+
+jobs:
+  duyur:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Listeyi denetle
+        run: python3 sinav/tool/icerik/degisiklik_denetle.py
+      - name: reklamlar dalına koy
+        run: |
+          git clone --depth 1 --branch reklamlar "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" d
+          mkdir -p d/surum
+          cp sinav/assets/mevzuat_degisiklik/degisiklikler.json d/surum/mevzuat_degisiklik.json
+          cd d
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add surum/mevzuat_degisiklik.json
+          git commit -q -m "Mevzuat değişiklikleri güncellendi" || { echo "değişiklik yok"; exit 0; }
+          for i in 1 2 3; do
+            git push -q origin HEAD:reklamlar && exit 0
+            git pull -q --rebase origin reklamlar || true
+          done
+          exit 1

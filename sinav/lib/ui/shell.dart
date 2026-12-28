@@ -7,12 +7,17 @@ import 'badge_toast.dart';
 import 'hap_calisma_screen.dart';
 import 'home_screen.dart';
 import '../core/home_widget.dart';
+import '../core/mevzuat_degisiklik.dart';
+import '../core/yaris_hatirlatma.dart';
+import 'bilgi_yarisi_screen.dart';
 import 'kolluk_ana_sayfa.dart';
 import 'netice_kolluk_screen.dart';
 import '../core/flavor.dart';
 import '../core/pro.dart';
 import 'pro_deneme_sonu.dart';
+import 'mevzuat_degisiklik_screen.dart';
 import 'notebook_screen.dart';
+import 'other_sites.dart';
 import 'profile_screen.dart';
 import 'scope.dart';
 import 'social_links.dart';
@@ -40,7 +45,7 @@ class Shell extends StatefulWidget {
   State<Shell> createState() => _ShellState();
 }
 
-class _ShellState extends State<Shell> {
+class _ShellState extends State<Shell> with WidgetsBindingObserver {
   late int tab = widget.initialTab;
 
   /// Gezilen sekmeler: geri tuşu önce bir önceki sekmeye döner (Netice'deki gibi).
@@ -77,6 +82,8 @@ class _ShellState extends State<Shell> {
   @override
   void dispose() {
     SinavPro.instance.removeListener(_proDeneme);
+    DegisiklikService.instance.removeListener(_mevzuat);
+    WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }
 
@@ -84,14 +91,57 @@ class _ShellState extends State<Shell> {
   void initState() {
     super.initState();
     SinavPro.instance.addListener(_proDeneme);
+    DegisiklikService.instance.addListener(_mevzuat);
+    WidgetsBinding.instance.addObserver(this);
     // Yeni sürüm ilk açıldığında "Bu sürümde yenilikler" (bir kez).
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) maybeShowWhatsNew(context, ProgressScope.read(context)).then((_) => _proDeneme());
-      // Ana ekrandaki "Hap kartı" widget'ından açıldıysa doğrudan kart çalışması.
-      HomeWidget.dinle((hedef) {
-        if (hedef == 'hap' && mounted) HapCalismaScreen.open(context);
-      });
+      // Ana ekrandaki "Hap kartı" widget'ından ya da bildirimden açıldıysa
+      // doğrudan ilgili ekran.
+      HomeWidget.dinle(_hedefeGit);
+      YarisHatirlatma.dinle(_hedefeGit);
+      if (mounted) YarisHatirlatma.guncelle(ProgressScope.read(context));
+      _mevzuat();
     });
+  }
+
+  /// Hedefler: "hap", "yaris", "mevzuat:kimlik".
+  void _hedefeGit(String hedef) {
+    if (!mounted) return;
+    if (hedef == 'hap') HapCalismaScreen.open(context);
+    if (hedef == 'yaris') BilgiYarisiScreen.open(context);
+    if (hedef.startsWith('mevzuat:')) MevzuatDegisiklikEkrani.openId(context, hedef.substring(8));
+  }
+
+  /// Uygulama açıkken gelen yeni değişiklik için kısa uyarı; ilk yüklemede kart
+  /// yeterlidir. Telefon bildiriminin bildiği liste de burada tazelenir.
+  Set<String>? _bilinenler;
+  void _mevzuat() {
+    final s = DegisiklikService.instance;
+    if (!mounted || s.liste.isEmpty) return;
+    final p = ProgressScope.read(context);
+    MevzuatBildirim.guncelle(p);
+    final onceki = _bilinenler;
+    _bilinenler = {for (final d in s.liste) d.id};
+    if (onceki == null) return;
+    final yeni = s.okunmamis(p).where((d) => !onceki.contains(d.id)).firstOrNull;
+    if (yeni == null) return;
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+      duration: const Duration(seconds: 8),
+      content: Text(tr('Mevzuat değişti: {0}', [yeni.baslik])),
+      action: SnackBarAction(label: tr('Oku'), onPressed: () => _hedefeGit('mevzuat:${yeni.id}')),
+    ));
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (!mounted) return;
+    // Uygulamadan çıkarken: bugün yarışıldıysa akşam bildirimi gelmesin.
+    if (state == AppLifecycleState.paused) YarisHatirlatma.guncelle(ProgressScope.read(context));
+    if (state != AppLifecycleState.resumed) return;
+    DegisiklikService.instance.yenile();
+    YarisHatirlatma.guncelle(ProgressScope.read(context));
+    MevzuatBildirim.guncelle(ProgressScope.read(context));
   }
 
   // Netice Kolluk ayrı, niş bir uygulamadır: alt menü görev merkezlidir
@@ -162,18 +212,31 @@ class _ShellState extends State<Shell> {
                   padding: EdgeInsets.fromLTRB(22, 22, 22, 26),
                   child: Align(alignment: Alignment.centerLeft, child: SecretAdminTap(child: BrandLockup(height: 40))),
                 ),
-                for (var i = 0; i < _items.length; i++)
-                  _SideItem(
-                    icon: tab == i ? _items[i].$2 : _items[i].$1,
-                    label: _items[i].$3,
-                    selected: tab == i,
-                    badge: i == _defterSekmesi && wrong > 0 ? '$wrong' : null,
-                    onTap: () => go(i),
-                  ),
-                const SizedBox(height: 8),
-                _SideItem(icon: Icons.search_rounded, label: tr('Ara'), selected: false, badge: 'Ctrl F', onTap: () => SearchScreen.open(context)),
-                _SideItem(icon: Icons.menu_rounded, label: tr('Tüm menü'), selected: false, onTap: () => AppMenuDrawer.open(context)),
-                const Spacer(),
+                // Kısa pencerede menü kendi içinde kayar.
+                Expanded(
+                  child: ListView(padding: EdgeInsets.zero, children: [
+                    for (var i = 0; i < _items.length; i++)
+                      _SideItem(
+                        icon: tab == i ? _items[i].$2 : _items[i].$1,
+                        label: _items[i].$3,
+                        selected: tab == i,
+                        badge: i == _defterSekmesi && wrong > 0 ? '$wrong' : null,
+                        onTap: () => go(i),
+                      ),
+                    const SizedBox(height: 8),
+                    _SideItem(icon: Icons.search_rounded, label: tr('Ara'), selected: false, badge: 'Ctrl F', onTap: () => SearchScreen.open(context)),
+                    _SideItem(icon: Icons.menu_rounded, label: tr('Tüm menü'), selected: false, onTap: () => AppMenuDrawer.open(context)),
+                    // Diğer sitelerimiz menünün en altında (Netice bilgisayar menüsündeki gibi).
+                    if (AppFlavor.kolluk)
+                      ListenableBuilder(
+                        listenable: SinavPro.instance,
+                        builder: (context, _) => OtherSitesMenu(
+                          hidden: SinavPro.instance.paid,
+                          padding: const EdgeInsets.fromLTRB(12, 18, 12, 4),
+                        ),
+                      ),
+                  ]),
+                ),
                 const SocialLinks(showTitle: false, size: 32),
                 Padding(
                   padding: const EdgeInsets.all(16),

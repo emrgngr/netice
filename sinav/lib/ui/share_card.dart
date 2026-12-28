@@ -6,14 +6,16 @@ import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../core/bilgi_yarisi.dart';
 import '../core/content.dart';
+import '../core/flavor.dart';
 import '../core/progress.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
 
-enum ShareKind { result, streak, weekly }
+enum ShareKind { result, streak, weekly, yarisma }
 
 const _night = SinavColors.night;
 
@@ -22,10 +24,14 @@ const _night = SinavColors.night;
 class ShareCardScreen extends StatefulWidget {
   final ShareKind kind;
   final TestResult? result;
-  const ShareCardScreen({super.key, required this.kind, this.result});
 
-  static Future<void> open(BuildContext context, ShareKind kind, {TestResult? result}) =>
-      Navigator.of(context).push(MaterialPageRoute(builder: (_) => ShareCardScreen(kind: kind, result: result)));
+  /// Bilgi yarışmasının sonucu; [gunluk] ise günün yarışı.
+  final YarisSonuc? yaris;
+  final bool gunluk;
+  const ShareCardScreen({super.key, required this.kind, this.result, this.yaris, this.gunluk = false});
+
+  static Future<void> open(BuildContext context, ShareKind kind, {TestResult? result, YarisSonuc? yaris, bool gunluk = false}) =>
+      Navigator.of(context).push(MaterialPageRoute(builder: (_) => ShareCardScreen(kind: kind, result: result, yaris: yaris, gunluk: gunluk)));
 
   @override
   State<ShareCardScreen> createState() => _ShareCardScreenState();
@@ -62,11 +68,19 @@ class _ShareCardScreenState extends State<ShareCardScreen> {
     switch (widget.kind) {
       case ShareKind.result:
         final r = widget.result!;
-        return '${tr('Netice Sınav ile {0}: {1} net, %{2} başarı!', [r.title, fmtNet(r.net), r.percent.round()])} https://www.neticeoptik.com/sinav';
+        return '${tr('Netice Sınav ile {0}: {1} net, %{2} başarı!', [r.title, fmtNet(r.net), r.percent.round()])} ${AppFlavor.websiteUrl}';
       case ShareKind.streak:
-        return '${tr('{0} gündür her gün çalışıyorum! 🔥', [p.liveStreak])} https://www.neticeoptik.com/sinav';
+        return '${tr('{0} gündür her gün çalışıyorum! 🔥', [p.liveStreak])} ${AppFlavor.websiteUrl}';
       case ShareKind.weekly:
         return weeklyText(p);
+      case ShareKind.yarisma:
+        final y = widget.yaris!;
+        return [
+          '🏆 ${tr('Netice Sınav bilgi yarışması')}${widget.gunluk ? ' · ${fmtDate(DateTime.now())}' : ''}',
+          y.kareler,
+          tr('{0} puan · {1}/{2} doğru', [fmtInt(y.puan), y.dogru, y.toplam]),
+          '${widget.gunluk ? tr('Bugün herkese aynı sorular. Beni geçebilir misin?') : tr('Beni geçebilir misin?')} ${AppFlavor.websiteUrl}',
+        ].join('\n');
     }
   }
 
@@ -113,7 +127,7 @@ class _ShareCardScreenState extends State<ShareCardScreen> {
                     key: key,
                     child: MediaQuery(
                       data: MediaQuery.of(context).copyWith(textScaler: TextScaler.noScaling),
-                      child: SizedBox(width: 360, height: 640, child: _Card(kind: widget.kind, result: widget.result, p: p)),
+                      child: SizedBox(width: 360, height: 640, child: _Card(kind: widget.kind, result: widget.result, yaris: widget.yaris, gunluk: widget.gunluk, p: p)),
                     ),
                   ),
                 ),
@@ -158,8 +172,10 @@ class _ShareCardScreenState extends State<ShareCardScreen> {
 class _Card extends StatelessWidget {
   final ShareKind kind;
   final TestResult? result;
+  final YarisSonuc? yaris;
+  final bool gunluk;
   final Progress p;
-  const _Card({required this.kind, required this.result, required this.p});
+  const _Card({required this.kind, required this.result, required this.p, this.yaris, this.gunluk = false});
 
   @override
   Widget build(BuildContext context) {
@@ -181,11 +197,12 @@ class _Card extends StatelessWidget {
                 ShareKind.result => _result(c),
                 ShareKind.streak => _streak(c),
                 ShareKind.weekly => _weekly(c),
+                ShareKind.yarisma => _yarisma(c),
               },
               const Spacer(),
               Text(tr('Oku. Çöz. Neticeyi gör.'), style: TextStyle(color: c.acc2, fontSize: 20, fontWeight: FontWeight.w800)),
               const SizedBox(height: 6),
-              Text('neticeoptik.com/sinav', style: TextStyle(color: Colors.white.withValues(alpha: .75), fontWeight: FontWeight.w700)),
+              Text(AppFlavor.websiteUrl.replaceFirst('https://www.', ''), style: TextStyle(color: Colors.white.withValues(alpha: .75), fontWeight: FontWeight.w700)),
             ]);
           }),
         ),
@@ -221,6 +238,39 @@ class _Card extends StatelessWidget {
         const SizedBox(width: 8),
         _box(tr('Boş'), '${r.empty}', c.mute),
       ]),
+    ];
+  }
+
+  List<Widget> _yarisma(SinavColors c) {
+    final y = yaris!;
+    return [
+      Center(child: Icon(Icons.emoji_events_rounded, size: 84, color: c.acc2)),
+      const SizedBox(height: 10),
+      Center(
+        child: Text(gunluk ? tr('Günün bilgi yarışı') : tr('Bilgi yarışması'),
+            textAlign: TextAlign.center, style: const TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.w800, height: 1.15)),
+      ),
+      if (gunluk) Center(child: Text(fmtDate(DateTime.now()), style: TextStyle(color: Colors.white.withValues(alpha: .75), fontWeight: FontWeight.w700))),
+      const SizedBox(height: 14),
+      Center(child: Text(fmtInt(y.puan), style: TextStyle(fontSize: 68, fontWeight: FontWeight.w800, color: c.acc2, height: 1))),
+      Center(child: Text(tr('puan'), style: TextStyle(color: Colors.white.withValues(alpha: .8), fontWeight: FontWeight.w700, fontSize: 18))),
+      const SizedBox(height: 16),
+      Wrap(alignment: WrapAlignment.center, spacing: 6, runSpacing: 6, children: [
+        for (var i = 0; i < y.toplam; i++)
+          Container(
+            width: 25,
+            height: 25,
+            decoration: BoxDecoration(
+              color: i >= y.cevaplar.length ? Colors.white.withValues(alpha: .15) : (y.cevaplar[i] ? const Color(0xFF16A34A) : const Color(0xFFDC2626)),
+              borderRadius: BorderRadius.circular(7),
+            ),
+            child: i >= y.cevaplar.length ? null : Icon(y.cevaplar[i] ? Icons.check_rounded : Icons.close_rounded, size: 17, color: Colors.white),
+          ),
+      ]),
+      const SizedBox(height: 16),
+      Center(
+        child: Text(tr('Beni geçebilir misin?'), textAlign: TextAlign.center, style: const TextStyle(color: Colors.white, fontSize: 21, fontWeight: FontWeight.w800)),
+      ),
     ];
   }
 

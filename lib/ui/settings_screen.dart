@@ -30,6 +30,7 @@ import '../l10n/l10n.dart';
 import '../core/ads.dart';
 import 'ad_slot.dart';
 import 'ad_admin_screen.dart';
+import 'netice_ailesi.dart';
 import 'other_sites.dart';
 import 'social_links.dart';
 import 'sheet.dart';
@@ -633,6 +634,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             ]),
           ),
           const SizedBox(height: 20),
+          const NeticeAilesiKartlari(padding: EdgeInsets.only(bottom: 14)),
           // Diğer sitelerimiz (Çook Tatlı Hayat, SepetMix): görselli slider kartları; Pro'da yok.
           OtherSitesSection(hidden: StoreScope.of(context).adFree, padding: const EdgeInsets.only(bottom: 20)),
           // Sosyal medya hesapları (adres girilmemişse hiçbir şey çıkmaz).

@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import worker, { weekOf, isRude, scrub, cleanNick, GROUP_SIZE } from "../src/index.js";
+import { raceMatch, raceScore, raceStart, raceDaySubmit } from "../src/index.js";
 import { fakeD1 } from "./d1.js";
 
 const env = () => ({ DB: fakeD1() });
@@ -138,8 +139,112 @@ test("tartışma: yaz, beğen, 3 bildirimle gizlenir, küfür reddedilir", async
   assert.equal(story.status, 200);
 });
 
+test("Meydan: yeniden eskiye, cevaplar, engelleme anahtarı, silinince cevaplar da gider", async () => {
+  const e = env();
+  const q = "meydan:sinav-tr:genel";
+  const yaz = (d, text, key = q) => call(e, "POST", "/t/yorum", { q: key, nick: `N ${d.slice(-1)}`, text }, { device: d });
+  const a = await yaz("meydan-0001", "İlk gönderi");
+  const b = await yaz("meydan-0002", "İkinci gönderi");
+  await call(e, "POST", "/t/yorum/begen", { id: a.data.id }, { device: "meydan-0002" }); // beğeni sırayı değiştirmez
+  assert.equal((await yaz("meydan-0002", "Katılıyorum", `cevap:${a.data.id}`)).status, 200);
+  await yaz("meydan-0001", "Teşekkürler", `cevap:${a.data.id}`);
+  const list = (await call(e, "GET", `/t/yorum?q=${q}`, null, { device: "meydan-0001" })).data.comments;
+  assert.deepEqual(list.map((x) => [x.id, x.replies, x.mine]), [[b.data.id, 0, false], [a.data.id, 2, true]]);
+  assert.match(list[0].who, /^[0-9a-f]{16}$/);
+  assert.ok(!JSON.stringify(list).includes("meydan-0002")); // cihaz kimliği sızmaz
+  const older = (await call(e, "GET", `/t/yorum?q=${q}&before=${b.data.id}`)).data.comments;
+  assert.deepEqual(older.map((x) => x.id), [a.data.id]);
+  const r = (await call(e, "GET", `/t/yorum?q=cevap:${a.data.id}`)).data.comments;
+  assert.deepEqual(r.map((x) => x.text), ["Katılıyorum", "Teşekkürler"]);
+  assert.equal(r[0].who, list[0].who);
+  assert.equal((await yaz("meydan-0001", "Cevaba cevap", `cevap:${r[0].id}`)).data.error, "no_comment");
+  assert.equal((await yaz("meydan-0001", "Olmayan alan", "meydan:x")).data.error, "bad_question");
+  await call(e, "POST", "/t/yorum/sil", { id: a.data.id }, { device: "meydan-0002" }); // başkası silemez
+  assert.equal((await call(e, "GET", `/t/yorum?q=cevap:${a.data.id}`)).data.comments.length, 2);
+  await call(e, "POST", "/t/yorum/sil", { id: a.data.id }, { device: "meydan-0001" });
+  assert.equal((await call(e, "GET", `/t/yorum?q=cevap:${a.data.id}`)).data.comments.length, 0);
+  for (let i = 0; i < 20; i++) await yaz("meydan-0009", `Gönderi ${i}`);
+  assert.equal((await yaz("meydan-0009", "Bir tane daha")).data.error, "limit");
+});
+
 test("günlük yazma sınırı", async () => {
   const e = { DB: fakeD1(), DEVICE_DAILY_WRITES: "3" };
   for (let i = 0; i < 3; i++) assert.equal((await call(e, "POST", "/t/oda", { room: "genel", nick: "Ali", minutes: 1 })).status, 200);
   assert.equal((await call(e, "POST", "/t/oda", { room: "genel", nick: "Ali", minutes: 1 })).status, 429);
+});
+
+const qids = ["a1", "a2", "a3", "a4", "a5"];
+
+test("yarış: günün sıralaması, ilk sonuç geçerli, puan sınırı", async () => {
+  const e = env();
+  const now = Date.UTC(2026, 11, 28, 18);
+  const g = (d, score, day = "2026-12-28") => raceDaySubmit(e, d, { exam: "kolluk", nick: `N ${d.slice(-1)}`, day, score, correct: 8, total: 10, secs: 20 }, now);
+  await g("yarisci-1", 900);
+  await g("yarisci-2", 1400);
+  const r = await g("yarisci-1", 2000);
+  assert.equal(r.count, 2);
+  assert.deepEqual([r.me.rank, r.me.score], [2, 900]);
+  assert.equal(r.players[0].nick, "N 2");
+  assert.equal((await g("yarisci-3", 999999)).me.score, 8 * 375); // 8 doğruyla alınabilecek en yüksek puan
+  assert.equal((await g("yarisci-1", 500, "2026-12-26h")).count, 1); // hafta sonu ayrı
+  await assert.rejects(g("yarisci-1", 500, "2026-12-20"), /day_over/);
+  await assert.rejects(g("yarisci-1", 500, "dün"), /bad_day/);
+});
+
+test("yarış: hemen yarış eşleştirir; geç gelen aynı sorularla yarışır, kendisiyle eşleşmez", async () => {
+  const e = env();
+  const t0 = Date.UTC(2026, 11, 28, 18);
+  const m = (d, now, bank = "b1", q = qids) => raceMatch(e, d, { exam: "kolluk", nick: `N ${d.slice(-1)}`, bank, qids: q, secs: 20 }, now);
+  const a = await m("yarisci-1", t0);
+  assert.equal(a.starts, t0 + 20000);
+  const b = await m("yarisci-2", t0 + 5000, "b1", ["z1", "z2", "z3"]);
+  assert.equal(b.code, a.code);
+  assert.deepEqual(b.qids, qids); // yarışı açanın soruları
+  assert.notEqual((await m("yarisci-3", t0 + 5000, "b2")).code, a.code); // başka soru bankası
+  await assert.rejects(raceScore(e, "yarisci-1", { code: a.code, score: 200, correct: 1, done: 1 }, t0 + 9000), /not_started/);
+  await raceScore(e, "yarisci-1", { code: a.code, score: 800, correct: 4, done: 5, finished: true }, t0 + 60000);
+  await raceScore(e, "yarisci-1", { code: a.code, score: 1500, correct: 5, done: 5, finished: true }, t0 + 61000);
+  const late = await m("yarisci-4", t0 + 24 * 3600000);
+  assert.equal(late.code, a.code);
+  assert.equal(late.players.find((x) => x.nick === "N 1").score, 800); // biten puan değişmez
+  assert.notEqual((await m("yarisci-1", t0 + 24 * 3600000)).code, a.code);
+  assert.notEqual((await m("yarisci-5", t0 + 49 * 3600000)).code, a.code); // 48 saat sonra kapanır
+});
+
+test("yarış: arkadaş odası, yalnız kuran başlatır", async () => {
+  const e = env();
+  const k = await call(e, "POST", "/t/yaris/kur", { exam: "kolluk", nick: "Kuran", qids, secs: 20 }, { device: "yarisci-1" });
+  assert.equal(k.status, 200);
+  assert.equal(k.data.host, true);
+  assert.equal(k.data.starts, 0);
+  const { code } = k.data;
+  assert.equal((await call(e, "GET", `/t/yaris?code=${code}`, null, { device: "yabanci-1" })).status, 403);
+  const j = await call(e, "POST", "/t/yaris/katil", { code: code.toLowerCase(), nick: "Konuk" }, { device: "yarisci-2" });
+  assert.equal(j.data.players.length, 2);
+  assert.equal((await call(e, "POST", "/t/yaris/basla", { code }, { device: "yarisci-2" })).data.error, "not_owner");
+  const now = Date.now();
+  const s = await raceStart(e, "yarisci-1", { code }, now);
+  assert.equal(s.starts, now + 5000);
+  assert.equal((await raceStart(e, "yarisci-1", { code }, now + 3000)).starts, now + 5000);
+  const r = await raceScore(e, "yarisci-2", { code, score: 300, correct: 2, done: 2 }, now + 6000);
+  assert.deepEqual([r.players[0].nick, r.players[0].done, r.players[0].finished], ["Konuk", 2, false]);
+  assert.equal((await call(e, "POST", "/t/yaris/katil", { code: "AAAAAA", nick: "X Y" }, { device: "yarisci-2" })).data.error, "no_race");
+});
+
+test("yarış: öğretmen sınıfına yarış açar, yalnız üyeler girer", async () => {
+  const e = env();
+  const { code: grp, ownerKey } = (await call(e, "POST", "/t/grup/kur", { name: "9-A", exam: "kolluk", join: false }, { device: "ogretmen-1" })).data;
+  await call(e, "POST", "/t/grup/katil", { code: grp, nick: "Ali K" }, { device: "ogrenci-1" });
+  const body = { exam: "kolluk", group: grp, title: "PVSK yarışı", qids, secs: 30, hours: 24 };
+  assert.equal((await call(e, "POST", "/t/yaris/kur", body, { device: "ogrenci-1" })).status, 403);
+  const y = await call(e, "POST", "/t/yaris/kur", body, { device: "ogretmen-1", owner: ownerKey });
+  assert.equal(y.status, 200);
+  assert.equal(y.data.players.length, 0);
+  const { code } = y.data;
+  assert.equal((await call(e, "POST", "/t/yaris/katil", { code, nick: "Yabancı" }, { device: "yabanci-1" })).data.error, "not_member");
+  assert.equal((await call(e, "POST", "/t/yaris/katil", { code, nick: "Ali K" }, { device: "ogrenci-1" })).status, 200);
+  await call(e, "POST", "/t/yaris/puan", { code, score: 400, correct: 3, done: 5, finished: true }, { device: "ogrenci-1" });
+  const g = (await call(e, "GET", `/t/grup?code=${grp}`, null, { device: "ogrenci-1" })).data;
+  assert.deepEqual([g.races[0].title, g.races[0].count, g.races[0].finished, g.races[0].mine, g.races[0].open], ["PVSK yarışı", 5, 1, true, true]);
+  assert.equal((await call(e, "GET", `/t/yaris?code=${code}`, null, { device: "ogretmen-1" })).data.players[0].score, 400);
 });

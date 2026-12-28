@@ -11,6 +11,7 @@ import 'dart:math' as math;
 import 'package:http/http.dart' as http;
 
 import '../l10n/l10n.dart';
+import 'bilgi_yarisi.dart';
 import 'content.dart';
 import 'mevzuat.dart';
 import 'models.dart';
@@ -31,12 +32,61 @@ class CommunityError implements Exception {
         'not_member' => tr('Bu grubun üyesi değilsin.'),
         'group_full' => tr('Grup dolu.'),
         'limit' => tr('Bugünlük sınıra ulaştın. Yarın tekrar dene.'),
+        'no_race' => tr('Bu kodla bir yarış bulunamadı.'),
+        'race_over' => tr('Bu yarışın süresi doldu.'),
+        'race_full' => tr('Bu yarış dolu.'),
+        'eski_surum' => tr('Bu yarışın soruları sende yok. Uygulamayı güncelleyip tekrar dene.'),
+        'no_comment' => tr('Bu yazı kaldırılmış.'),
         'not_configured' => tr('Topluluk henüz hazır değil. Yakında açılacak.'),
         _ => tr('Sunucuya ulaşılamadı. Biraz sonra tekrar dene.'),
       };
 
   @override
   String toString() => 'CommunityError($code)';
+}
+
+/// Kullanıcılarla yarış: "acik" hemen yarış, "oda" kodlu arkadaş odası, "sinif" öğretmenin yarışı.
+class YarisOdasi {
+  final String kod, tur, ad;
+  final List<String> sorular;
+  final int sure, kisi;
+
+  /// Yarışı bu cihaz mı kurdu?
+  final bool kuran;
+
+  /// Bu cihazın saatine göre başlangıç; oda henüz başlatılmadıysa null.
+  final DateTime? baslangic;
+  final DateTime bitis;
+  final List<Yarismaci> yarismacilar;
+  const YarisOdasi(this.kod, this.tur, this.ad, this.sorular, this.sure, this.kisi, this.kuran, this.baslangic, this.bitis, this.yarismacilar);
+
+  factory YarisOdasi.oku(Map<String, dynamic> m) {
+    int n(String k) => (m[k] as num?)?.toInt() ?? 0;
+    // Cihazın saati yanlış olabilir; süreler sunucunun saatine göre hesaplanır.
+    DateTime yerel(int ms) => DateTime.now().add(Duration(milliseconds: ms - n('now')));
+    return YarisOdasi('${m['code']}', '${m['kind']}', '${m['title'] ?? ''}', [for (final q in m['qids'] as List) '$q'], n('secs'), n('count'), m['host'] == true,
+        n('starts') == 0 ? null : yerel(n('starts')), yerel(n('ends')), [
+      for (final x in m['players'] as List)
+        Yarismaci('${x['nick']}', (x['score'] as num).toInt(), (x['correct'] as num).toInt(), (x['done'] as num).toInt(), x['finished'] == true, x['me'] == true),
+    ]);
+  }
+
+  bool get acik => tur == 'acik';
+  bool get sinif => tur == 'sinif';
+  Yarismaci? get ben => yarismacilar.where((y) => y.ben).firstOrNull;
+  int get siram => yarismacilar.indexWhere((y) => y.ben) + 1;
+  int get bitiren => yarismacilar.where((y) => y.bitti).length;
+  bool get surenVar => yarismacilar.any((y) => !y.bitti);
+
+  /// Birinci miyim (en az bir rakip de bitirdiyse)?
+  bool get birinciyim => siram == 1 && ben!.bitti && bitiren >= 2 && ben!.puan > 0;
+}
+
+class Yarismaci {
+  final String ad;
+  final int puan, dogru, cevap;
+  final bool bitti, ben;
+  const Yarismaci(this.ad, this.puan, this.dogru, this.cevap, this.bitti, this.ben);
 }
 
 /// Lig basamakları (her hafta ilk 5 üst lige çıkar, son 5 iner).
@@ -179,9 +229,38 @@ class Community {
 
   static Future<Map<String, dynamic>> institutions(Progress p) => get(p, 'kurumlar', {'exam': p.activeExam});
 
+  // --------------------------------------------------------------- Bilgi yarışması
+  /// Günün (ya da hafta sonunun) puanını genel sıralamaya yazar; ilk sonuç geçerlidir.
+  static Future<Map<String, dynamic>> yarisGun(Progress p, String gun, String alan, YarisSonuc s, int sure) =>
+      post(p, 'yaris/gun', {'day': gun, 'exam': alan, 'nick': p.nickname, 'score': s.puan, 'correct': s.dogru, 'total': s.toplam, 'secs': sure});
+
+  static Future<YarisOdasi> yarisEslesme(Progress p, String alan, String banka, List<Question> sorular, int sure) async => YarisOdasi.oku(
+      await post(p, 'yaris/eslesme', {'exam': alan, 'nick': p.nickname, 'bank': banka, 'qids': [for (final q in sorular) q.id], 'secs': sure}));
+
+  /// Kodlu oda; [grup] verilirse öğretmen, sınıfına [saat] saat açık kalan yarış açar.
+  static Future<YarisOdasi> yarisKur(Progress p, String alan, List<Question> sorular, int sure, {String ad = '', CommunityGroup? grup, int saat = 24}) async => YarisOdasi.oku(await post(
+      p,
+      'yaris/kur',
+      {
+        'exam': alan,
+        'title': ad,
+        'qids': [for (final q in sorular) q.id],
+        'secs': sure,
+        if (grup == null) 'nick': p.nickname else ...{'group': grup.code, 'hours': saat},
+      },
+      owner: grup?.ownerKey ?? ''));
+
+  static Future<YarisOdasi> yarisKatil(Progress p, String kod) async => YarisOdasi.oku(await post(p, 'yaris/katil', {'code': kod.trim().toUpperCase(), 'nick': p.nickname}));
+  static Future<YarisOdasi> yarisBasla(Progress p, String kod) async => YarisOdasi.oku(await post(p, 'yaris/basla', {'code': kod}));
+  static Future<YarisOdasi> yaris(Progress p, String kod) async => YarisOdasi.oku(await get(p, 'yaris', {'code': kod}));
+  static Future<YarisOdasi> yarisPuan(Progress p, String kod, YarisSonuc s, {bool bitti = false}) async => YarisOdasi.oku(
+      await post(p, 'yaris/puan', {'code': kod, 'score': s.puan, 'correct': s.dogru, 'done': s.cevaplar.length, 'finished': bitti}));
+
   // --------------------------------------------------------------- Yorumlar
-  static Future<List<Map<String, dynamic>>> comments(Progress p, String q) async =>
-      [for (final c in (await get(p, 'yorum', {'q': q}))['comments'] as List) c as Map<String, dynamic>];
+  /// [q]: soru kimliği, "hikaye:…", "meydan:…" ya da "cevap:…". Meydan'da [once]
+  /// verilirse o gönderiden eskiler gelir.
+  static Future<List<Map<String, dynamic>>> comments(Progress p, String q, {int? once}) async =>
+      [for (final c in (await get(p, 'yorum', {'q': q, if (once != null) 'before': '$once'}))['comments'] as List) c as Map<String, dynamic>];
 
   static Future<Map<String, dynamic>> addComment(Progress p, String q, String text) => post(p, 'yorum', {'q': q, 'nick': p.nickname, 'text': text});
 

@@ -1,6 +1,8 @@
 package com.netice.netice_sinav
 
+import android.Manifest
 import android.content.Intent
+import android.os.Build
 import com.ryanheise.audioservice.AudioServiceActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
@@ -10,7 +12,10 @@ import io.flutter.plugin.common.MethodChannel
 class MainActivity : AudioServiceActivity() {
     private var channel: MethodChannel? = null
 
-    /** Widget'tan açılışta gidilecek ekran ("hap"); Flutter bir kez okur. */
+    /** İzin penceresinin cevabını bekleyen çağrı. */
+    private var izinSonucu: MethodChannel.Result? = null
+
+    /** Widget'tan ya da bildirimden açılışta gidilecek ekran; Flutter bir kez okur. */
     private var hedef: String? = null
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
@@ -39,11 +44,47 @@ class MainActivity : AudioServiceActivity() {
                 else -> result.notImplemented()
             }
         }
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "netice_sinav/hatirlatma").setMethodCallHandler { call, result ->
+            when (call.method) {
+                "izinDurumu" -> result.success(Bildirimler.izinli(this))
+                "izin" -> izinIste(result)
+                "kur" -> {
+                    HatirlatmaReceiver.kur(applicationContext, call.arguments as? Map<*, *> ?: emptyMap<String, Any>())
+                    result.success(null)
+                }
+                "mevzuatKur" -> {
+                    MevzuatService.kur(applicationContext, call.arguments as? Map<*, *> ?: emptyMap<String, Any>())
+                    result.success(null)
+                }
+                else -> result.notImplemented()
+            }
+        }
+    }
+
+    private fun izinIste(result: MethodChannel.Result) {
+        if (Build.VERSION.SDK_INT < 33 || Bildirimler.izinli(this)) {
+            result.success(Bildirimler.izinli(this))
+            return
+        }
+        izinSonucu?.success(false)
+        izinSonucu = result
+        requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), IZIN)
+    }
+
+    override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<out String>, grantResults: IntArray) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        if (requestCode != IZIN) return
+        izinSonucu?.success(Bildirimler.izinli(this))
+        izinSonucu = null
     }
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         val h = intent.getStringExtra("ac") ?: return
         channel?.invokeMethod("ac", h)
+    }
+
+    companion object {
+        private const val IZIN = 4100
     }
 }

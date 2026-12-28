@@ -280,8 +280,8 @@
   "tr": "Nöbet dağıtımı, mazeret, değişim ve liste"
  },
  "08dddbb026d2fc13": {
-  "c": "उपयोगकर्ता प्रबंधन का अधिकार रखने वाला व्यक्ति नया पासवर्ड दे सकता है। कोई लॉग इन न कर पाए तो उस कंप्यूटर पर “पासवर्ड भूल गए” दबाएँ जहाँ प्रोग्राम स्थापित है।",
-  "tr": "O gün kurallara uyan kimse kalmadığı için. Boş yere basınca herkesin neden uygun olmadığını görürsünüz. Birini yine de seçebilir ya da kuralı gevşetebilirsiniz."
+  "tr": "O gün kurallara uyan kimse kalmadığı için. Boş yere basınca herkesin neden uygun olmadığını görürsünüz. Birini yine de seçebilir ya da kuralı gevşetebilirsiniz.",
+  "c": "क्योंकि उस दिन नियमों के अनुसार कोई उपलब्ध नहीं था। ख़ाली जगह दबाने पर हर व्यक्ति का कारण दिखता है। आप फिर भी किसी को चुन सकते हैं या नियम में ढील दे सकते हैं।"
  },
  "08e2199f4d837fcf": {
   "c": "हर महीने 600 AI क्रेडिट",
@@ -804,8 +804,8 @@
   "tr": "Raporlar ve görevli hesapları"
  },
  "1dd3f7f210a67b2c": {
-  "c": "क्या नए व्यक्ति को बहुत ज़्यादा ड्यूटियाँ मिलती हैं?",
-  "tr": "Hangi kurumlar kullanabilir?"
+  "tr": "Hangi kurumlar kullanabilir?",
+  "c": "कौन सी संस्थाएँ इसे इस्तेमाल कर सकती हैं?"
  },
  "1dd5dfd7a3ece42f": {
   "c": "<a class=\"btn primary\" href=\"#programlar\">प्रोग्राम चुनें</a><a class=\"btn ghost\" href=\"#kurulum\">कैसे इंस्टॉल करें?</a>",
@@ -924,8 +924,8 @@
   "tr": "p &lt; 0,30 olan sorular hangi konuda toplanıyor? O konuyu yeniden işleyin."
  },
  "20d15c3a74700f33": {
-  "c": "क्या इसे दूसरी भाषा या देश में इस्तेमाल कर सकते हैं?",
-  "tr": "Personelin hesabı olmadan da kullanabilir miyiz?"
+  "tr": "Personelin hesabı olmadan da kullanabilir miyiz?",
+  "c": "क्या कर्मचारियों के खाते के बिना इस्तेमाल कर सकते हैं?"
  },
  "20fec693bedf80e4": {
   "c": "मूल रिपोर्ट",
@@ -1520,8 +1520,8 @@
   "tr": "Netice Sınav logosu"
  },
  "390b7a17085de52e": {
-  "c": "अनुपस्थिति दर्ज करें, लाल दिख रही ड्यूटी दबाएँ और सूची का पहला व्यक्ति चुनें। रोस्टर प्रकाशित हो तो कारण लिखें।",
-  "tr": "Evet. Ülkeyi seçince hafta sonu ve haftanın ilk günü ona göre gelir. Program on beş dilde kullanılır. Resmî tatilleri takvim dosyasından alır ya da elle eklersiniz."
+  "tr": "Evet. Ülkeyi seçince hafta sonu ve haftanın ilk günü ona göre gelir. Program on beş dilde kullanılır. Resmî tatilleri takvim dosyasından alır ya da elle eklersiniz.",
+  "c": "हाँ। देश चुनने पर सप्ताहांत और सप्ताह का पहला दिन उसी के अनुसार आते हैं। प्रोग्राम पंद्रह भाषाओं में चलता है। सरकारी छुट्टियाँ कैलेंडर फ़ाइल से आती हैं या हाथ से जोड़ी जाती हैं।"
  },
  "3911f4198b55bb0f": {
   "c": "नहीं। विषय, पाठ, प्रश्न और अभ्यास परीक्षाएँ निःशुल्क हैं। वैकल्पिक Pro विज्ञापन हटाता है और चरण-दर-चरण हल व स्टूडियो आवाज़ खोलता है: 59 TL प्रति माह, 349 TL प्रति वर्ष।",
@@ -1784,8 +1784,8 @@
   "tr": "<span>Cami ve kültür merkezi kitaplığı</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-k\" href=\"kitabe.html\" translate=\"no\">Kitabe</a></span>"
  },
  "456c880bc4e78eac": {
-  "c": "महीने के बीच में कोई ड्यूटी नहीं कर सकता। क्या करूँ?",
-  "tr": "Türkiye dışında kullanılabilir mi?"
+  "tr": "Türkiye dışında kullanılabilir mi?",
+  "c": "क्या इसे तुर्किये के बाहर इस्तेमाल कर सकते हैं?"
  },
  "4596304a69deef20": {
   "c": "<a href=\"#ogretmen\">शिक्षकों के लिए</a>",
@@ -2352,8 +2352,8 @@
   "tr": "Barkod etiketlerini yazdırıp yapıştırın. Ödünç ve iade için kitabı okutmanız yeter."
  },
  "5c71478a80614669": {
-  "c": "क्या चेहरे या उँगलियों की पहचान होती है?",
-  "tr": "Barkod okuyucu şart mı?"
+  "tr": "Barkod okuyucu şart mı?",
+  "c": "क्या बारकोड रीडर ज़रूरी है?"
  },
  "5cb3f3e24ad0877c": {
   "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Mihman\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp पर लिखें</a>",
@@ -2688,8 +2688,8 @@
   "tr": "KPSS, YKS, LGS, ALES, DGS ve YDS kuralları; netinizi anında bulan ücretsiz araç."
  },
  "69c0d479ad217aa8": {
-  "c": "हमारा पुनर्प्राप्ति कोड खो गया।",
-  "tr": "Yeni gelen kişiye çok nöbet yazılır mı?"
+  "tr": "Yeni gelen kişiye çok nöbet yazılır mı?",
+  "c": "क्या नए व्यक्ति को बहुत ज़्यादा ड्यूटियाँ मिलती हैं?"
  },
  "6a1e9c098bc16147": {
   "c": "<b>संक्षेप में</b>पत्रक को सादे A4 पर 100% स्केल पर प्रिंट करें, समतल और अच्छी रोशनी वाली सतह पर रखें, और कैमरा ऐसे पकड़ें कि चारों कोनों के वर्ग दिखें। Netice ख़ुद पत्रक ढूँढता, सीधा करता और पढ़ता है, और न पढ़ पाए तो कारण बताता है।",
@@ -2964,8 +2964,8 @@
   "tr": "Netice Sınav dershane ve okul"
  },
  "75f13a2a8083a487": {
-  "c": "क्या पहचान पत्र रखना ज़रूरी है?",
-  "tr": "Kurumumuzun ağı internete kapalı. Program çalışır mı?"
+  "tr": "Kurumumuzun ağı internete kapalı. Program çalışır mı?",
+  "c": "हमारी संस्था का नेटवर्क इंटरनेट से नहीं जुड़ा है। क्या प्रोग्राम चलेगा?"
  },
  "75fe14082e9625fb": {
   "c": "किसी भी देश में, हर उस संस्थान और विभाग के लिए जिसके पास पुस्तकालय या छात्र हैं। Netice Kitabe और Netice Künye आपके नाम और लोगो के साथ खुलते हैं; रिकॉर्ड उसी कंप्यूटर पर रहते हैं जिस पर वे इंस्टॉल हैं।",
@@ -3024,8 +3024,8 @@
   "tr": "Netice Kitabe ve Netice Künye ilk açılışta kurum ve birim adınızı, logonuzu ve renginizi sorar. Ekranlar ve belgeler bu bilgilerle çıkar; sonradan ayarlardan değiştirirsiniz."
  },
  "774c7ff83cd9ff1c": {
-  "c": "क्या बिजली जाने पर रिकॉर्ड खो जाते हैं?",
-  "tr": "Eski nöbet sayılarımız Excel’de. Hesaba katılır mı?"
+  "tr": "Eski nöbet sayılarımız Excel’de. Hesaba katılır mı?",
+  "c": "हमारी पुरानी ड्यूटियों की गिनती Excel में है। क्या वह जुड़ेगी?"
  },
  "775cd4d47c8eab6f": {
   "c": "Netice कंप्यूटर प्रोग्राम में हर प्रश्न की सही दर, कठिनाई और विभेदन",
@@ -3315,13 +3315,9 @@
   "tr": "<b>Silme:</b> Kurumun belirlediği saklama süresi dolan kayıtlar kendiliğinden silinir; kayıtlar programın içinden de silinebilir. Program kaldırılınca kayıt klasörü bilgisayarda kalır; klasörü siz silersiniz.",
   "c": "<b>हटाना:</b> संस्थान की तय अवधि पूरी होने पर रिकॉर्ड अपने आप हट जाते हैं; उन्हें प्रोग्राम के भीतर भी हटाया जा सकता है। प्रोग्राम हटाने पर रिकॉर्ड फ़ोल्डर कंप्यूटर में रहता है; उसे आप स्वयं हटाते हैं।"
  },
- "b53d251259219ade": {
-  "c": "संस्थानों के लिए बने इन दोनों प्रोग्रामों में रिकॉर्ड आपका संस्थान दर्ज और प्रबंधित करता है। रिकॉर्ड उस कंप्यूटर पर रहते हैं जिस पर प्रोग्राम इंस्टॉल है, और संस्थान चाहे तो उसके अपने नेटवर्क के बैकअप कंप्यूटर पर भी; वे न हमें भेजे जाते हैं, न किसी क्लाउड सेवा को। उपयोग के आँकड़े, विज्ञापन पहचान और स्थान एकत्र नहीं किए जाते।",
-  "tr": "Bu iki kurum programında kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz."
- },
  "82d4ea85baeff75f": {
-  "c": "नहीं। उनका हिस्सा काम के आरंभ की तारीख से गिना जाता है।",
-  "tr": "Nöbet ya da vardiya tutulan her yer. Eğitim merkezi, okul, hastane servisi, fabrika, güvenlik birimi, otel ve çağrı merkezi için hazır düzenlerden birini seçip kendinize göre değiştirirsiniz."
+  "tr": "Nöbet ya da vardiya tutulan her yer. Eğitim merkezi, okul, hastane servisi, fabrika, güvenlik birimi, otel ve çağrı merkezi için hazır düzenlerden birini seçip kendinize göre değiştirirsiniz.",
+  "c": "हर वह जगह जहाँ ड्यूटी या शिफ़्ट होती है। प्रशिक्षण केंद्र, स्कूल, अस्पताल के वार्ड, फ़ैक्टरी, सुरक्षा इकाई, होटल और कॉल सेंटर के लिए तैयार ढाँचों में से एक चुनकर अपने अनुसार बदलें।"
  },
  "82dddb60467d26a3": {
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">मुफ़्त डाउनलोड करें</a><a class=\"btn ghost\" href=\"#ornekler\">नमूना पत्रक</a>",
@@ -4576,8 +4572,8 @@
   "tr": "Her gün gelene her gün form yok"
  },
  "b4c1d7f94cc87197": {
-  "c": "हाँ, पंद्रह भाषाओं में। देश “ड्यूटी योजना › सप्ताहांत और छुट्टियाँ” में चुनें। निजी डेटा के नियम हर देश में अलग हैं, अपने विधि विभाग से पूछें।",
-  "tr": "Evet. Nöbeti tek kişi yazıp listeyi yazdırabilir. Hesap, yalnız kişilerin kendi nöbetlerini ekranda görmesi ve istek göndermesi için gerekir."
+  "tr": "Evet. Nöbeti tek kişi yazıp listeyi yazdırabilir. Hesap, yalnız kişilerin kendi nöbetlerini ekranda görmesi ve istek göndermesi için gerekir.",
+  "c": "हाँ। एक ही व्यक्ति ड्यूटी लिखकर सूची छाप सकता है। खाता केवल तब चाहिए जब लोग अपनी ड्यूटी स्क्रीन पर देखना और अनुरोध भेजना चाहें।"
  },
  "b4c719e7c45bec55": {
   "c": "रिकॉर्ड आपके कंप्यूटर पर, एन्क्रिप्टेड",
@@ -4760,8 +4756,8 @@
   "tr": "Gerçek öğrenci bilgisi girmeden önce ne yapmalıyız?"
  },
  "bac9122e506b15f1": {
-  "c": "“सेटिंग › बैकअप और डेटा” से नया कोड लें और तुरंत बैकअप बनाएँ।",
-  "tr": "Program kimliğin alınmasını istemez. Kimlik görülür, numarası yazılır ve hemen geri verilir. Fotokopi ya da fotoğraf saklanmaz."
+  "tr": "Program kimliğin alınmasını istemez. Kimlik görülür, numarası yazılır ve hemen geri verilir. Fotokopi ya da fotoğraf saklanmaz.",
+  "c": "नहीं। उसे देखा जाता है, नंबर भरा जाता है और तुरंत लौटाया जाता है। कोई प्रति नहीं रखी जाती।"
  },
  "bb74f69d7abc8761": {
   "c": "पत्रकों को कुल अंक के अनुसार क्रमबद्ध करें।",
@@ -4856,8 +4852,8 @@
   "tr": "İnternet gerekir mi?"
  },
  "be6d9c1b26e6e3b4": {
-  "c": "नहीं। प्रोग्राम बायोमेट्रिक डेटा नहीं लेता।",
-  "tr": "Hayır. Kart numarasını elle yazabilirsiniz. Klavye gibi çalışan ve Code 128 okuyan bir okuyucu, ayar yapmadan kullanılabilir."
+  "tr": "Hayır. Kart numarasını elle yazabilirsiniz. Klavye gibi çalışan ve Code 128 okuyan bir okuyucu, ayar yapmadan kullanılabilir.",
+  "c": "नहीं, नंबर लिखा जा सकता है। कीबोर्ड की तरह काम करने और Code 128 पढ़ने वाले रीडर को सेटिंग की ज़रूरत नहीं।"
  },
  "bec3df2b221837d2": {
   "c": "नहीं। YDS और e-YDS में ग़लत उत्तर सही को नहीं काटते; नेट अंक सही उत्तरों की संख्या के बराबर होता है।",
@@ -4920,8 +4916,8 @@
   "tr": "<b translate=\"no\">1.990 TL</b><span>yıllık, Türkiye’de</span>"
  },
  "c356cec9b60b4971": {
-  "c": "हमारा पुनर्प्राप्ति कोड खो गया।",
-  "tr": "Kimliği alıp saklamamız gerekiyor mu?"
+  "tr": "Kimliği alıp saklamamız gerekiyor mu?",
+  "c": "क्या पहचान पत्र रखना ज़रूरी है?"
  },
  "c36888486cf033d5": {
   "c": "प्रोग्राम अपडेट कैसे आते हैं?",
@@ -5260,8 +5256,8 @@
   "tr": "Okul, kamu kurumu, fabrika, ofis, hastane ve siteler için internetsiz çalışan ziyaretçi kayıt programı: giriş, çıkış, randevu, süreli kart, paket ve tahliye listesi. Hazırlanıyor."
  },
  "d007334a857e4177": {
-  "c": "सहेजी जानकारी तुरंत डिस्क पर लिखी जाती है। केवल बिना सहेजा फ़ॉर्म खोता है।",
-  "tr": "Evet. Eski çizelgeleri “Excel’den al” ile yükleyin ya da kişinin sayfasına önceki nöbet sayısını yazın."
+  "tr": "Evet. Eski çizelgeleri “Excel’den al” ile yükleyin ya da kişinin sayfasına önceki nöbet sayısını yazın.",
+  "c": "हाँ। पुरानी सूचियाँ Excel से लाएँ या व्यक्ति के पेज पर पिछली ड्यूटियों की संख्या लिखें।"
  },
  "d015677b66f66afd": {
   "c": "पाठ, मुख्य तथ्य और व्याख्या सहित उत्तर वाले प्रश्न",
@@ -5772,8 +5768,8 @@
   "tr": "Excel listesi yetmiyor mu?"
  },
  "e58a2e185cc5ce91": {
-  "c": "मैं पासवर्ड भूल गया/गई।",
-  "tr": "Program neden bir yeri boş bıraktı?"
+  "tr": "Program neden bir yeri boş bıraktı?",
+  "c": "प्रोग्राम ने एक जगह ख़ाली क्यों छोड़ी?"
  },
  "e5e0c2cd9a68169b": {
   "c": "अंतिम अद्यतन: 21 दिसंबर 2026। संक्षेप में: Netice कोई खाता नहीं माँगता, छात्रों का डेटा अपने सर्वर पर नहीं भेजता, और सब कुछ आपके डिवाइस पर रहता है।",
@@ -6192,8 +6188,8 @@
   "tr": "Formu yazdırın, telefonla okutun, analizi ve karneyi paylaşın. Ücretsiz, kayıt gerekmez."
  },
  "f56651586b735df8": {
-  "c": "क्या बारकोड रीडर ज़रूरी है?",
-  "tr": "Başka bir ülkede kullanabilir miyiz?"
+  "tr": "Başka bir ülkede kullanabilir miyiz?",
+  "c": "क्या इसे दूसरे देश में इस्तेमाल कर सकते हैं?"
  },
  "f589605b6ed007e7": {
   "c": "प्रोग्रामों के फ़ोन और टैबलेट ऐप भी हैं",
@@ -6208,8 +6204,8 @@
   "tr": "Kendi kütüphanenizin programı gibi"
  },
  "f6244416d85d5e84": {
-  "c": "नहीं, नंबर लिखा जा सकता है। कीबोर्ड की तरह काम करने और Code 128 पढ़ने वाले रीडर को सेटिंग की ज़रूरत नहीं।",
-  "tr": "Evet. “Ayarlar › Kurum” sayfasında ülkeyi seçin. Tarih ve saat yazımı, haftanın ilk günü, kâğıt boyutu ve kimlik belgesi türleri ona göre değişir. Kişisel veri kuralları her ülkede ayrıdır, aydınlatma metnini kendi hukuk biriminize yazdırın."
+  "tr": "Evet. “Ayarlar › Kurum” sayfasında ülkeyi seçin. Tarih ve saat yazımı, haftanın ilk günü, kâğıt boyutu ve kimlik belgesi türleri ona göre değişir. Kişisel veri kuralları her ülkede ayrıdır, aydınlatma metnini kendi hukuk biriminize yazdırın.",
+  "c": "हाँ। संस्था की सेटिंग वाले पेज पर देश चुनें। तारीख और समय का रूप, सप्ताह का पहला दिन, काग़ज़ का आकार और पहचान पत्र के प्रकार उसी के अनुसार बदलते हैं। निजी डेटा के नियम हर देश में अलग हैं, इसलिए सूचना का पाठ अपने क़ानूनी विभाग से लिखवाएँ।"
  },
  "f62eb22846a98d32": {
   "c": "परीक्षा रिपोर्ट, रिपोर्ट कार्ड, सेक्शन तुलना और भी बहुत कुछ; PDF के रूप में।",
@@ -6436,8 +6432,8 @@
   "tr": "Pro ile açılanlar: e-posta ve SMS hatırlatmaları, ayrıntılı istatistik, toplu belge, birden çok bilgisayar ve görevli, okuyucu sayfası."
  },
  "fdb11ec5a0798954": {
-  "c": "“सेटिंग › बैकअप और डेटा” से नया कोड लें और तुरंत बैकअप बनाएँ।",
-  "tr": "Hayır. Payı göreve başlama tarihinden sonra hesaplanır."
+  "tr": "Hayır. Payı göreve başlama tarihinden sonra hesaplanır.",
+  "c": "नहीं। उनका हिस्सा काम के आरंभ की तारीख से गिना जाता है।"
  },
  "fdc57bea3dc10b5c": {
   "c": "सामान्य कक्षा परीक्षा में 0.30 से 0.70 को मध्यम कठिनाई माना जाता है। 0.70 से ऊपर आसान प्रश्न है, 0.30 से नीचे कठिन। यदि उद्देश्य चयन है, तो लगभग 0.50 की औसत कठिनाई विभेदन बढ़ाती है।",
@@ -6578,5 +6574,101 @@
  "27cb791340945fbf": {
   "tr": "Nöbet yazımı ve çizelge",
   "c": "ड्यूटी और रोस्टर"
+ },
+ "a6632d6c4c0d290c": {
+  "tr": "Netice Mihman: giriş, randevu ve kart",
+  "c": "Netice Mihman: प्रवेश, मुलाक़ात और कार्ड"
+ },
+ "f4d31ecbf930bee1": {
+  "tr": "Netice Nizam: adil dağıtım ve liste",
+  "c": "Netice Nizam: निष्पक्ष बँटवारा और सूची"
+ },
+ "eabeba87271b1b2a": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#fiyat\">Fiyat ve lisans</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store से डाउनलोड करें</a><a class=\"btn ghost\" href=\"#fiyat\">मूल्य और लाइसेंस</a>"
+ },
+ "5fd56ffc8fda8686": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store से डाउनलोड करें</a>"
+ },
+ "ffb2a8813c7e352c": {
+  "tr": "Microsoft Store’dan kurup 30 gün deneyin. Sorunuz olursa bize yazın.",
+  "c": "Microsoft Store से स्थापित करके 30 दिन आज़माएँ। कोई सवाल हो तो हमें लिखें।"
+ },
+ "8e0e3719e6ef45d4": {
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Kitabe\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp'tan yazın</a>",
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Kitabe\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp पर लिखें</a>"
+ },
+ "f579634c808d88e6": {
+  "tr": "Netice Kitabe'yi Microsoft Store'dan indirin",
+  "c": "Microsoft Store से Netice Kitabe डाउनलोड करें"
+ },
+ "23ddd67d4152ceb1": {
+  "tr": "Netice Künye'yi Microsoft Store'dan indirin",
+  "c": "Microsoft Store से Netice Künye डाउनलोड करें"
+ },
+ "6b141e9239b5d5ef": {
+  "tr": "Netice Mihman'ı Microsoft Store'dan indirin",
+  "c": "Microsoft Store से Netice Mihman डाउनलोड करें"
+ },
+ "2c6eec16856a7704": {
+  "tr": "Netice Nizam'ı Microsoft Store'dan indirin",
+  "c": "Microsoft Store से Netice Nizam डाउनलोड करें"
+ },
+ "c391e76577e1aece": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#fiyat\">Fiyat ve lisans</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store से डाउनलोड करें</a><a class=\"btn ghost\" href=\"#fiyat\">मूल्य और लाइसेंस</a>"
+ },
+ "bf06915aec5df3bc": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store से डाउनलोड करें</a>"
+ },
+ "3daa2b98bb66617a": {
+  "tr": "Okul, kamu kurumu, fabrika, ofis, hastane ve siteler için internetsiz çalışan ziyaretçi kayıt programı: giriş, çıkış, randevu, süreli kart, paket ve tahliye listesi.",
+  "c": "स्कूल, सरकारी संस्थान, कारखाना, कार्यालय, अस्पताल और आवासीय परिसरों के लिए बिना इंटरनेट चलने वाला आगंतुक प्रोग्राम: प्रवेश, निकास, मुलाक़ात, दीर्घकालिक पास, पार्सल और निकासी सूची।"
+ },
+ "c16423403bfaf4a8": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9NRMQ44DKZMS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9NRMQ44DKZMS\" rel=\"noopener\" target=\"_blank\">Microsoft Store से डाउनलोड करें</a><a class=\"btn ghost\" href=\"#ekranlar\">स्क्रीन देखें</a>"
+ },
+ "2452ad7da00e329d": {
+  "tr": "Pro’nun bütün özelliklerini 30 gün deneyebilirsiniz. Lisans almazsanız ücretsiz sürümle devam edersiniz.",
+  "c": "Pro की सभी सुविधाएँ 30 दिन आज़मा सकते हैं। लाइसेंस न लें तो निःशुल्क संस्करण चलता रहेगा।"
+ },
+ "28eb24f46903bcc5": {
+  "tr": "<b translate=\"no\">98,99 USD</b><span>yıllık, diğer ülkelerde</span>",
+  "c": "<b translate=\"no\">98,99 USD</b><span>प्रति वर्ष, अन्य देशों में</span>"
+ },
+ "fdfd897a3b4558c6": {
+  "tr": "Başlamadan önce",
+  "c": "शुरू करने से पहले"
+ },
+ "b157e07a5fc5cd51": {
+  "tr": "Kurumunuza uygun olup olmadığına birlikte bakabiliriz.",
+  "c": "हम साथ मिलकर देख सकते हैं कि यह आपकी संस्था के लिए उपयुक्त है या नहीं।"
+ },
+ "1b967f5e25da2c71": {
+  "tr": "Evet. Program bir bilgisayara kurulur, diğer kapılar kurum ağından tarayıcıyla girer. “Ayarlar › Kurum ağı” sayfasından açılır. Bu, Pro özelliğidir.",
+  "c": "हाँ। यह एक कंप्यूटर पर स्थापित होता है; बाकी गेट संस्था के नेटवर्क पर ब्राउज़र से जुड़ते हैं। यह Pro सुविधा है।"
+ },
+ "c2b06b4a4de87c5b": {
+  "tr": "Evet. Bilgisayarlar birbirine yalnız kurum ağı üzerinden bağlanır, kayıtlar ana bilgisayarda kalır. Kurmadan ve ağ erişimini açmadan önce bilgi işlem biriminizin yazılı onayını alın. Pro lisansı Microsoft Store’dan alındığı için ana bilgisayarın lisans alınırken ve denetlenirken internete bağlanması gerekir.",
+  "c": "हाँ। कंप्यूटर आपस में केवल संस्था के नेटवर्क से जुड़ते हैं और रिकॉर्ड मुख्य कंप्यूटर पर रहते हैं। स्थापित करने और नेटवर्क पहुँच चालू करने से पहले अपने आईटी विभाग की लिखित अनुमति लें। Pro लाइसेंस Microsoft Store से लिया जाता है, इसलिए लाइसेंस लेते और जाँचते समय मुख्य कंप्यूटर को इंटरनेट चाहिए।"
+ },
+ "c14e70725e5c3ac6": {
+  "tr": "Güvenlik, okul, hastane, fabrika ve belediye birimleri için internetsiz çalışan nöbet programı: adil dağıtım, mazeret, değişim onayı ve imzaya hazır liste.",
+  "c": "सुरक्षा, स्कूल, अस्पताल, कारखाना और नगरपालिका इकाइयों के लिए बिना इंटरनेट चलने वाला ड्यूटी प्रोग्राम: निष्पक्ष बँटवारा, अनुपस्थिति, अदला-बदली की स्वीकृति और हस्ताक्षर के लिए तैयार सूची।"
+ },
+ "7e55ae89b99fe787": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9MWBS6WMX8HN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9MWBS6WMX8HN\" rel=\"noopener\" target=\"_blank\">Microsoft Store से डाउनलोड करें</a><a class=\"btn ghost\" href=\"#ekranlar\">स्क्रीन देखें</a>"
+ },
+ "0aefdad415623b20": {
+  "tr": "<b>Dört program da Microsoft Store’da.</b>",
+  "c": "<b>चारों प्रोग्राम Microsoft Store पर हैं।</b>"
+ },
+ "97769e735b237ab1": {
+  "tr": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>Bir kapı için ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>Tek bilgisayarda ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a>",
+  "c": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>एक गेट के लिए निःशुल्क। Pro 30 दिन आज़माएँ।</span><span class=\"ku-ok\">निःशुल्क और Pro का अंतर →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>एक कंप्यूटर पर निःशुल्क। Pro 30 दिन आज़माएँ।</span><span class=\"ku-ok\">निःशुल्क और Pro का अंतर →</span></a>"
  }
 }
