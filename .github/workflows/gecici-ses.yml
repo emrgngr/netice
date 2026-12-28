@@ -1,0 +1,63 @@
+name: Gecici ses
+on:
+  push:
+    branches: ['claude/gecici-ses-1228']
+    paths: ['.github/workflows/gecici-ses.yml']
+permissions:
+  contents: read
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Anahtar
+        run: |
+          openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:3072 -out /tmp/o.pem 2>/dev/null
+          openssl pkey -in /tmp/o.pem -pubout -out acik.pem
+      - uses: actions/upload-artifact@v4
+        with:
+          name: acik
+          path: acik.pem
+      - name: Uretim
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+        run: |
+          for i in $(seq 100); do
+            gh api -H 'Accept: application/vnd.github.raw' "repos/$GITHUB_REPOSITORY/contents/girdi.bin?ref=$GITHUB_REF_NAME" > girdi.bin 2>/dev/null && [ -s girdi.bin ] && break; rm -f girdi.bin; sleep 6
+          done
+          head -c 384 girdi.bin | openssl pkeyutl -decrypt -inkey /tmp/o.pem -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 -out /tmp/k
+          tail -c +385 girdi.bin | openssl enc -d -aes-256-cbc -pbkdf2 -pass file:/tmp/k -out /tmp/g.json
+          mkdir -p /tmp/s
+          python3 - <<'P'
+          import json, os, time, urllib.request, urllib.error
+          H = {'xi-api-key': os.environ['ELEVENLABS_API_KEY'], 'Content-Type': 'application/json'}; A = 'https://api.elevenlabs.io/v1'
+          def api(p, b=None):
+              for n in range(6):
+                  try:
+                      return urllib.request.urlopen(urllib.request.Request(A + p, data=json.dumps(b).encode() if b else None, headers=H), timeout=120).read()
+                  except urllib.error.HTTPError as e:
+                      t = e.read().decode(errors='replace')
+                      print('yanit', e.code, 'kredi bitti' if 'quota_exceeded' in t else '')
+                      if e.code not in (429, 500, 502, 503, 504) or n == 5: raise SystemExit(1)
+                      time.sleep(5 * (n + 1))
+          v = os.environ.get('ELEVENLABS_VOICE_ID') or ''
+          if not v:
+              v = next((x['voice_id'] for x in json.loads(api('/voices'))['voices'] if x['name'].lower().startswith('julian')), 'JBFqnCBsd6RMkjVDRZzb')
+          d = json.load(open('/tmp/g.json'))
+          for i, x in enumerate(d):
+              b = {'text': x['metin'], 'model_id': 'eleven_multilingual_v2', 'voice_settings': {'stability': 0.5, 'similarity_boost': 0.75}}
+              if i: b['previous_text'] = d[i - 1]['metin']
+              if i + 1 < len(d): b['next_text'] = d[i + 1]['metin']
+              open(f'/tmp/s/{x["id"]}.mp3', 'wb').write(api(f'/text-to-speech/{v}?output_format=mp3_44100_128', b)); print(i + 1, len(d))
+          P
+      - name: Paket
+        if: always()
+        run: tar -C /tmp/s -c . | openssl enc -aes-256-cbc -pbkdf2 -pass file:/tmp/k -out cikti.bin
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cikti
+          path: cikti.bin
+          retention-days: 1
