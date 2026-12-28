@@ -279,9 +279,12 @@ class _Gorevim extends StatelessWidget {
             stat(Icons.quiz_rounded, fmtInt(soru), tr('soru'), w),
           ]);
         }),
-        const SizedBox(height: 10),
-        Text(tr('Sayılar senin görevine göre. Bütün teşkilatların mevzuatında toplam {0} soru var.', [fmtInt(kollukSayilar().soru)]),
-            style: TextStyle(color: Colors.white.withValues(alpha: .78), fontSize: 12, height: 1.35)),
+        // Adayların sayısı sınav derslerini de içerir; mevzuat toplamıyla kıyaslanmaz.
+        if (soru < kollukSayilar().soru) ...[
+          const SizedBox(height: 10),
+          Text(tr('Sayılar senin görevine göre. Bütün teşkilatların mevzuatında toplam {0} soru var.', [fmtInt(kollukSayilar().soru)]),
+              style: TextStyle(color: Colors.white.withValues(alpha: .78), fontSize: 12, height: 1.35)),
+        ],
       ]),
     );
   }
