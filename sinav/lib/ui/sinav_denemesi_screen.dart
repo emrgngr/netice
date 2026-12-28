@@ -2,7 +2,6 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/content.dart';
 import '../core/pro_sinir.dart';
-import '../core/progress.dart';
 import '../core/sinav_denemesi.dart';
 import '../core/sinav_mevzuat.dart';
 import '../l10n/l10n.dart';

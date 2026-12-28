@@ -3,7 +3,9 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/kolluk_tutanak.dart';
 import '../core/kolluk_tutanak_ornek.dart';
+import '../core/search.dart' show foldSearch, searchWords;
 import '../l10n/l10n.dart';
+import 'kolluk_araclar.dart' show kollukTutanakAc;
 import 'kolluk_tutanak_cikti.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -190,6 +192,100 @@ class _KollukTutanakOrnekEkraniState extends State<KollukTutanakOrnekEkrani> {
           child: SelectableText(metin, style: const TextStyle(color: Color(0xFF111111), height: 1.5, fontSize: 13.5, fontFamily: 'PTSerif')),
         ),
       ]),
+    );
+  }
+}
+
+/// Bütün örnek tutanaklar bir arada: kategoriye göre, aramalı. Örnek olayı,
+/// ders notunu ve doldurulmuş tutanağı okumak içindir.
+class OrnekTutanaklarScreen extends StatefulWidget {
+  const OrnekTutanaklarScreen({super.key});
+
+  static void open(BuildContext context) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const OrnekTutanaklarScreen()));
+
+  @override
+  State<OrnekTutanaklarScreen> createState() => _OrnekTutanaklarScreenState();
+}
+
+class _OrnekTutanaklarScreenState extends State<OrnekTutanaklarScreen> {
+  String _q = '';
+  String? _kat;
+
+  Future<void> _ac(KollukTutanakSablon t, List<KollukTutanakOrnek> l, int i) async {
+    final v = await Navigator.of(context).push<Map<String, String>>(MaterialPageRoute(builder: (_) => KollukTutanakOrnekEkrani(t: t, ornekler: l, ilk: i)));
+    if (v != null && mounted) kollukTutanakAc(context, t.id, degerler: v);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return Scaffold(
+      appBar: AppBar(title: FitText(tr('Örnek tutanaklar'), maxLines: 2)),
+      body: FutureBuilder<Map<String, List<KollukTutanakOrnek>>>(
+        future: kollukTutanakOrnekleri(),
+        initialData: kollukTutanakOrnekleriHazir,
+        builder: (context, s) {
+          final veri = s.data;
+          if (veri == null) return const Center(child: CircularProgressIndicator());
+          final sablonlar = [for (final t in kollukTutanaklari()) if (veri[t.id]?.isNotEmpty ?? false) t];
+          final kategoriler = {for (final t in sablonlar) t.kategori}.toList();
+          final words = searchWords(_q);
+          bool uyar(KollukTutanakSablon t, KollukTutanakOrnek o) => words.isEmpty || words.every(foldSearch('${t.ad} ${t.kategori} ${o.baslik} ${o.olay}').contains);
+          final gruplar = [
+            for (final t in sablonlar)
+              if (_kat == null || t.kategori == _kat)
+                if ([for (final (i, o) in veri[t.id]!.indexed) if (uyar(t, o)) (i, o)] case final l when l.isNotEmpty) (t, l),
+          ];
+          return PageBody(max: 900, children: [
+            SCard(
+              gradient: heroGradient(c),
+              child: Row(children: [
+                const Icon(Icons.auto_stories_rounded, color: Colors.white, size: 34),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Text(tr('{0} kurgusal olay, eksiksiz yazılmış tutanağıyla. Önce olayı, sonra tutanağı ve ders notunu oku; istersen kendi formuna aktar.', [veri.values.fold<int>(0, (a, l) => a + l.length)]),
+                      style: const TextStyle(color: Colors.white, height: 1.45, fontWeight: FontWeight.w600)),
+                ),
+              ]),
+            ),
+            const SizedBox(height: 12),
+            TextField(
+              key: const ValueKey('ornek-ara'),
+              onChanged: (v) => setState(() => _q = v),
+              decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Olay ya da tutanak ara: hırsızlık, alkol, kayıp çocuk…'), hintMaxLines: 8),
+            ),
+            const SizedBox(height: 10),
+            Wrap(spacing: 8, runSpacing: 8, children: [
+              for (final k in [null, ...kategoriler])
+                ChoiceChip(
+                  label: Text(k ?? tr('Tümü')),
+                  selected: _kat == k,
+                  showCheckmark: false,
+                  selectedColor: c.btn,
+                  backgroundColor: c.card,
+                  side: BorderSide(color: _kat == k ? c.btn : c.line),
+                  labelStyle: TextStyle(fontWeight: FontWeight.w700, color: _kat == k ? Colors.white : c.ink),
+                  onSelected: (_) => setState(() => _kat = k),
+                ),
+            ]),
+            for (final (t, l) in gruplar) ...[
+              SectionTitle(t.ad),
+              TileGrid(wide: 3, children: [
+                for (final (i, o) in l)
+                  FeatureTile(
+                    key: ValueKey('ornek-${t.id}-$i'),
+                    icon: Icons.auto_stories_outlined,
+                    title: o.baslik,
+                    trailing: tr('Örnek {0}', [i + 1]),
+                    onTap: () => _ac(t, veri[t.id]!, i),
+                  ),
+              ]),
+            ],
+            if (gruplar.isEmpty)
+              Padding(padding: const EdgeInsets.all(20), child: Text(tr('Sonuç yok.'), textAlign: TextAlign.center, style: TextStyle(color: c.sub))),
+          ]);
+        },
+      ),
     );
   }
 }

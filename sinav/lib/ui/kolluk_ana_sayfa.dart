@@ -15,6 +15,7 @@ import '../l10n/l10n.dart';
 import 'app_menu.dart';
 import 'hap_calisma_screen.dart';
 import 'hap_screen.dart';
+import 'community_screens.dart' show MeydanKarti;
 import 'kolluk_araclar.dart';
 import 'kolluk_basucu_screen.dart';
 import 'kolluk_duyuru_screen.dart';
@@ -141,6 +142,8 @@ class KollukAnaSayfa extends StatelessWidget {
         ]),
         SectionTitle(tr('Bilgi yarışması')),
         const BilgiYarisiKarti(),
+        const SizedBox(height: 12),
+        const MeydanKarti(),
         SectionTitle(tr('Hap kart çalışması')),
         const HapCalismaKarti(),
         SectionTitle(tr('Bugünün saha uyarısı')),

@@ -11,6 +11,7 @@ import 'content.dart';
 import 'mevzuat.dart';
 import 'mevzuat_kaynak.dart';
 import 'models.dart';
+import 'sinav_yolu.dart';
 
 /// Kolluk mevzuatı dersleri (gösterim sırası).
 const kollukMevzuatDersleri = [
@@ -113,7 +114,7 @@ class KollukRol {
         ];
         final genel = <(YolAsamasi, Subject)>[], son = <(YolAsamasi, Subject)>[];
         if (aday != null) {
-          for (final s in Content.subjectsOf(aday!)) {
+          for (final YolDersi(ders: s) in sinavYolu(aday!)) {
             // Kolluk ve askerî mevzuatın tamamı değil, yukarıda seçilen konuları yoldadır.
             if (s.topics.isEmpty || s.id.startsWith('kmev_')) continue;
             (s.id == 'mulakat' || s.id == 'ilkyardim' ? son : genel).add((YolAsamasi.ders, s));

@@ -139,6 +139,34 @@ test("tartışma: yaz, beğen, 3 bildirimle gizlenir, küfür reddedilir", async
   assert.equal(story.status, 200);
 });
 
+test("Meydan: yeniden eskiye, cevaplar, engelleme anahtarı, silinince cevaplar da gider", async () => {
+  const e = env();
+  const q = "meydan:sinav-tr:genel";
+  const yaz = (d, text, key = q) => call(e, "POST", "/t/yorum", { q: key, nick: `N ${d.slice(-1)}`, text }, { device: d });
+  const a = await yaz("meydan-0001", "İlk gönderi");
+  const b = await yaz("meydan-0002", "İkinci gönderi");
+  await call(e, "POST", "/t/yorum/begen", { id: a.data.id }, { device: "meydan-0002" }); // beğeni sırayı değiştirmez
+  assert.equal((await yaz("meydan-0002", "Katılıyorum", `cevap:${a.data.id}`)).status, 200);
+  await yaz("meydan-0001", "Teşekkürler", `cevap:${a.data.id}`);
+  const list = (await call(e, "GET", `/t/yorum?q=${q}`, null, { device: "meydan-0001" })).data.comments;
+  assert.deepEqual(list.map((x) => [x.id, x.replies, x.mine]), [[b.data.id, 0, false], [a.data.id, 2, true]]);
+  assert.match(list[0].who, /^[0-9a-f]{16}$/);
+  assert.ok(!JSON.stringify(list).includes("meydan-0002")); // cihaz kimliği sızmaz
+  const older = (await call(e, "GET", `/t/yorum?q=${q}&before=${b.data.id}`)).data.comments;
+  assert.deepEqual(older.map((x) => x.id), [a.data.id]);
+  const r = (await call(e, "GET", `/t/yorum?q=cevap:${a.data.id}`)).data.comments;
+  assert.deepEqual(r.map((x) => x.text), ["Katılıyorum", "Teşekkürler"]);
+  assert.equal(r[0].who, list[0].who);
+  assert.equal((await yaz("meydan-0001", "Cevaba cevap", `cevap:${r[0].id}`)).data.error, "no_comment");
+  assert.equal((await yaz("meydan-0001", "Olmayan alan", "meydan:x")).data.error, "bad_question");
+  await call(e, "POST", "/t/yorum/sil", { id: a.data.id }, { device: "meydan-0002" }); // başkası silemez
+  assert.equal((await call(e, "GET", `/t/yorum?q=cevap:${a.data.id}`)).data.comments.length, 2);
+  await call(e, "POST", "/t/yorum/sil", { id: a.data.id }, { device: "meydan-0001" });
+  assert.equal((await call(e, "GET", `/t/yorum?q=cevap:${a.data.id}`)).data.comments.length, 0);
+  for (let i = 0; i < 20; i++) await yaz("meydan-0009", `Gönderi ${i}`);
+  assert.equal((await yaz("meydan-0009", "Bir tane daha")).data.error, "limit");
+});
+
 test("günlük yazma sınırı", async () => {
   const e = { DB: fakeD1(), DEVICE_DAILY_WRITES: "3" };
   for (let i = 0; i < 3; i++) assert.equal((await call(e, "POST", "/t/oda", { room: "genel", nick: "Ali", minutes: 1 })).status, 200);

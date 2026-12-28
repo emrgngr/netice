@@ -19,6 +19,8 @@
 //   POST /t/yaris/kur      kodlu arkadaş odası; grup koduyla (öğretmen) sınıf yarışı
 //   POST /t/yaris/katil, /t/yaris/basla, /t/yaris/puan;  GET /t/yaris?code=
 //   GET  /t/yorum?q=       soru altı tartışma (ve "hikaye:<sınav>" başarı hikâyeleri)
+//                          "meydan:<alan>:<konu>" gönderileri yeniden eskiye (before= ile devamı),
+//                          "cevap:<gönderi>" cevapları eskiden yeniye gelir
 //   POST /t/yorum, /t/yorum/begen, /t/yorum/bildir, /t/yorum/sil
 
 export const APP_KEY = "netice-sinav-1";
@@ -630,29 +632,66 @@ const cleanQ = (v) => {
   return v;
 };
 
+const MEYDAN_DAILY = 20; // bir cihazın Meydan'a günlük gönderi ve cevap sınırı
+const isPost = (q) => q.startsWith("meydan:");
+const isReply = (q) => q.startsWith("cevap:");
+
+/** Engelleme için yazar anahtarı: cihaz kimliği başkasına hiç gönderilmez. */
+const authorKey = async (device) => (await sha(`yazar:${device}`)).slice(0, 16);
+
 export async function commentsGet(env, device, url) {
   const q = cleanQ(url.searchParams.get("q"));
+  const before = int(url.searchParams.get("before"), 0, Number.MAX_SAFE_INTEGER) || Number.MAX_SAFE_INTEGER;
+  const order = isPost(q) ? "c.id DESC" : isReply(q) ? "c.id ASC" : "c.likes DESC, c.created DESC";
   const { results } = await env.DB
     .prepare(
-      "SELECT c.id, c.device, c.nick, c.text, c.created, c.likes, EXISTS(SELECT 1 FROM votes v WHERE v.cid = c.id AND v.device = ?2 AND v.kind = 'like') AS liked FROM comments c WHERE c.qid = ?1 AND c.hidden = 0 ORDER BY c.likes DESC, c.created DESC LIMIT 60",
+      `SELECT c.id, c.device, c.nick, c.text, c.created, c.likes, EXISTS(SELECT 1 FROM votes v WHERE v.cid = c.id AND v.device = ?2 AND v.kind = 'like') AS liked, (SELECT COUNT(*) FROM comments r WHERE r.qid = 'cevap:' || c.id AND r.hidden = 0) AS replies FROM comments c WHERE c.qid = ?1 AND c.hidden = 0 AND c.id < ?3 ORDER BY ${order} LIMIT ${isReply(q) ? 200 : 60}`,
     )
-    .bind(q, device || "-")
+    .bind(q, device || "-", before)
     .all();
-  return { q, comments: results.map((r) => ({ id: r.id, nick: r.nick, text: r.text, created: r.created, likes: r.likes, liked: !!r.liked, mine: r.device === device })) };
+  const comments = await Promise.all(
+    results.map(async (r) => ({
+      id: r.id,
+      nick: r.nick,
+      text: r.text,
+      created: r.created,
+      likes: r.likes,
+      liked: !!r.liked,
+      mine: r.device === device,
+      replies: r.replies,
+      who: await authorKey(r.device),
+    })),
+  );
+  return { q, comments };
 }
 
 export async function commentAdd(env, device, body, now = Date.now()) {
   const q = cleanQ(body.q);
   const story = q.startsWith("hikaye:");
+  const board = isPost(q) || isReply(q);
   const nick = cleanNick(body.nick);
-  const text = cleanText(body.text, 3, story ? 1200 : 500);
-  const mine = await env.DB.prepare("SELECT COUNT(*) AS n FROM comments WHERE qid = ?1 AND device = ?2").bind(q, device).first();
-  if ((mine?.n ?? 0) >= (story ? 2 : 5)) throw new ApiError("too_many");
+  const text = cleanText(body.text, 3, story || isPost(q) ? 1200 : 500);
+  if (isPost(q) && !/^meydan:[a-z-]{2,24}:[a-z]{2,16}$/.test(q)) throw new ApiError("bad_question");
+  if (isReply(q)) {
+    const parent = /^cevap:(\d{1,15})$/.exec(q);
+    const row = parent && (await env.DB.prepare("SELECT qid FROM comments WHERE id = ?1 AND hidden = 0").bind(Number(parent[1])).first());
+    if (!row || !isPost(row.qid)) throw new ApiError("no_comment", 404);
+  }
+  if (board) {
+    const day = await env.DB
+      .prepare("SELECT COUNT(*) AS n FROM comments WHERE device = ?1 AND created > ?2 AND (qid LIKE 'meydan:%' OR qid LIKE 'cevap:%')")
+      .bind(device, now - 86400000)
+      .first();
+    if ((day?.n ?? 0) >= MEYDAN_DAILY) throw new ApiError("limit", 429);
+  } else {
+    const mine = await env.DB.prepare("SELECT COUNT(*) AS n FROM comments WHERE qid = ?1 AND device = ?2").bind(q, device).first();
+    if ((mine?.n ?? 0) >= (story ? 2 : 5)) throw new ApiError("too_many");
+  }
   const r = await env.DB
     .prepare("INSERT INTO comments (qid, device, nick, text, created) VALUES (?1, ?2, ?3, ?4, ?5) RETURNING id")
     .bind(q, device, nick, text, now)
     .first();
-  return { id: r.id, nick, text, created: now, likes: 0, liked: false, mine: true };
+  return { id: r.id, nick, text, created: now, likes: 0, liked: false, mine: true, replies: 0, who: await authorKey(device) };
 }
 
 export async function commentVote(env, device, body, kind) {
@@ -670,7 +709,8 @@ export async function commentVote(env, device, body, kind) {
 
 export async function commentDelete(env, device, body) {
   const id = int(body.id, 1, Number.MAX_SAFE_INTEGER);
-  await env.DB.prepare("DELETE FROM comments WHERE id = ?1 AND device = ?2").bind(id, device).run();
+  const r = await env.DB.prepare("DELETE FROM comments WHERE id = ?1 AND device = ?2").bind(id, device).run();
+  if (r.meta?.changes) await env.DB.prepare("DELETE FROM comments WHERE qid = ?1").bind(`cevap:${id}`).run();
   return { ok: true };
 }
 

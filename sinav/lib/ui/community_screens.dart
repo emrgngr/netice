@@ -6,6 +6,7 @@ import 'package:share_plus/share_plus.dart';
 
 import '../core/community.dart';
 import '../core/content.dart';
+import '../core/flavor.dart';
 import '../core/progress.dart';
 import '../l10n/l10n.dart';
 import 'focus_screen.dart';
@@ -14,6 +15,9 @@ import 'quiz_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'bilgi_yarisi_screen.dart';
+
+part 'meydan_screen.dart';
 
 void _push(BuildContext context, Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
 
@@ -27,7 +31,7 @@ Future<bool> ensureNick(BuildContext context) async {
     builder: (ctx) => AlertDialog(
       title: Text(tr('Takma adın')),
       content: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Text(tr('Ligde, gruplarda ve yorumlarda bu ad görünür. Gerçek adını yazmak zorunda değilsin.'), style: TextStyle(color: ctx.c.sub, height: 1.4)),
+        Text(tr('Yarışlarda, ligde, gruplarda ve Meydan\'da bu ad görünür. Gerçek adını yazmak zorunda değilsin.'), style: TextStyle(color: ctx.c.sub, height: 1.4)),
         const SizedBox(height: 12),
         TextField(controller: ctl, autofocus: true, maxLength: 20, decoration: InputDecoration(hintText: tr('Örn. KpssKartalı'), hintMaxLines: 8)),
       ]),
@@ -118,6 +122,8 @@ class CommunityScreen extends StatelessWidget {
     final c = context.c;
     final p = ProgressScope.of(context);
     final items = <(IconData, String, String, Widget)>[
+      (Icons.forum_rounded, tr('Meydan'), tr('Fikir paylaş, soru sor, cevap ver'), const MeydanScreen()),
+      (Icons.sports_esports_outlined, tr('Bilgi yarışması'), tr('Kullanıcılarla aynı anda yarış'), const BilgiYarisiScreen()),
       (Icons.emoji_events_outlined, tr('Haftalık lig'), tr('30 kişilik ligde yarış, üst lige çık'), const LeagueScreen()),
       (Icons.public_rounded, tr('Türkiye geneli deneme'), tr('Herkes aynı soruları çözer, gerçek sıralama'), const NationalMockScreen()),
       (Icons.groups_2_outlined, tr('Birlikte çalış'), tr('Odak modunu aç, kimlerin çalıştığını gör'), const FocusScreen()),
@@ -707,6 +713,7 @@ class _GroupScreenState extends State<GroupScreen> with _Loads {
                 child: Text(tr('Bu hafta Türkiye geneli denemeyi {0} kişi çözdü · ortalama {1} net', [d['mockCount'], fmtNet((d['mockAvg'] as num).toDouble())]),
                     style: TextStyle(color: c.sub, fontWeight: FontWeight.w600)),
               ),
+            ..._yarislar(owner, [for (final r in (d['races'] as List?) ?? const []) r as Map]),
             SectionTitle(owner ? tr('Öğretmen panosu') : tr('Bu haftanın sıralaması')),
             if (members.isEmpty)
               EmptyState(icon: Icons.group_add_outlined, title: tr('Henüz üye yok'), text: tr('Kodu öğrencilerinle paylaş.'))
@@ -716,6 +723,56 @@ class _GroupScreenState extends State<GroupScreen> with _Loads {
         ]),
       ),
     );
+  }
+
+  Future<void> _yarisAc() async {
+    final ok = await Navigator.of(context).push<bool>(MaterialPageRoute(builder: (_) => YarisKurScreen(grup: widget.group)));
+    if (ok != true || !mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('Yarış açıldı. Üyeler bu sayfada görür.'))));
+    load();
+  }
+
+  Future<void> _yarisaGir(Map r, bool izle) async {
+    final p = ProgressScope.read(context);
+    try {
+      final o = izle ? await Community.yaris(p, '${r['code']}') : await Community.yarisKatil(p, '${r['code']}');
+      if (mounted) YarisOdasiScreen.ac(context, o);
+    } on CommunityError catch (e) {
+      if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(e.message)));
+    }
+  }
+
+  /// Öğretmenin açtığı yarışlar: üye katılır, bitince sıralamayı görür.
+  List<Widget> _yarislar(bool owner, List<Map> l) {
+    if (l.isEmpty && !owner) return const [];
+    final c = context.c;
+    return [
+      SectionTitle(tr('Sınıf yarışları')),
+      if (owner)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 10),
+          child: FilledButton.icon(key: const ValueKey('sinif-yarisi-ac'), onPressed: _yarisAc, icon: const Icon(Icons.emoji_events_outlined), label: Text(tr('Sınıfa yarış aç'), textAlign: TextAlign.center)),
+        ),
+      if (l.isEmpty) Text(tr('Dersini ve soru sayısını seç; öğrencilerin istedikleri saatte yarışır, sıralama burada görünür.'), style: TextStyle(color: c.sub, height: 1.4)),
+      TileGrid(children: [
+        for (final r in l)
+          () {
+            final acik = r['open'] == true, benBitti = r['mine'] == true;
+            return FeatureTile(
+              key: ValueKey('sinif-yarisi-${r['code']}'),
+              icon: acik && !benBitti ? Icons.play_arrow_rounded : Icons.leaderboard_rounded,
+              title: '${r['title']}'.isEmpty ? tr('Karışık yarış') : '${r['title']}',
+              text: [
+                tr('{0} soru', [r['count']]),
+                tr('{0} kişi bitirdi', [r['finished']]),
+                if (acik) _endsIn(r['ends'] as num) else tr('Bitti'),
+              ].join(' · '),
+              trailing: acik && !benBitti && !owner ? tr('Yarış') : tr('Sıralama'),
+              onTap: () => _yarisaGir(r, owner || !acik || benBitti),
+            );
+          }(),
+      ]),
+    ];
   }
 
   Widget _member(SinavColors c, int i, Map m, bool owner) {
@@ -883,14 +940,6 @@ class CommentsScreen extends StatefulWidget {
 
 class _CommentsScreenState extends State<CommentsScreen> with _Loads {
   List<Map<String, dynamic>> items = [];
-  final ctl = TextEditingController();
-  bool sending = false;
-
-  @override
-  void dispose() {
-    ctl.dispose();
-    super.dispose();
-  }
 
   @override
   Future<void> load() => run(() async {
@@ -898,47 +947,18 @@ class _CommentsScreenState extends State<CommentsScreen> with _Loads {
         if (mounted) setState(() => items = l);
       });
 
-  Future<void> _send() async {
-    final text = ctl.text.trim();
-    if (text.length < 3 || sending) return;
-    setState(() => sending = true);
-    try {
-      final r = await Community.addComment(ProgressScope.read(context), widget.q, text);
-      ctl.clear();
-      if (mounted) setState(() => items = [...items, r]);
-    } on CommunityError catch (e) {
-      if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(e.message)));
-    } finally {
-      if (mounted) setState(() => sending = false);
-    }
-  }
-
-  Future<void> _act(Map<String, dynamic> it, String what) async {
-    final p = ProgressScope.read(context);
-    final id = (it['id'] as num).toInt();
-    try {
-      if (what == 'like') {
-        await Community.like(p, id);
-        setState(() {
-          it['liked'] = true;
-          it['likes'] = (it['likes'] as num) + 1;
-        });
-      } else if (what == 'report') {
-        await Community.report(p, id);
-        setState(() => items.remove(it));
-        if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('Bildirdin, teşekkürler.'))));
-      } else {
-        await Community.deleteComment(p, id);
-        setState(() => items.remove(it));
-      }
-    } on CommunityError catch (e) {
-      if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(e.message)));
-    }
+  Future<bool> _send(String text) async {
+    if (!await _kurallariOnayla(context) || !mounted) return false;
+    final r = await Community.addComment(ProgressScope.read(context), widget.q, text);
+    if (mounted) setState(() => items = [...items, r]);
+    return true;
   }
 
   @override
   Widget build(BuildContext context) {
     final c = context.c;
+    final p = ProgressScope.of(context);
+    final gorunen = [for (final it in items) if (!p.engelliler.containsKey(it['who'])) it];
     return Scaffold(
       appBar: AppBar(title: FitText(widget.title, maxLines: 2)),
       body: Column(children: [
@@ -949,57 +969,20 @@ class _CommentsScreenState extends State<CommentsScreen> with _Loads {
               if (widget.questionText != null) SCard(child: Text(widget.questionText!, style: TextStyle(color: c.ink, height: 1.4))),
               const SizedBox(height: 8),
               _State(loading: loading, error: error, onRetry: load),
-              if (!loading && error == null && items.isEmpty)
-                EmptyState(icon: Icons.forum_outlined, title: tr('İlk sen yaz'), text: widget.hint),
-              for (final it in items)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: 8),
-                  child: SCard(
-                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Row(children: [
-                        CircleAvatar(radius: 14, backgroundColor: c.accSoft, child: Text('${it['nick']}'.characters.first.toUpperCase(), style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800))),
-                        const SizedBox(width: 8),
-                        Expanded(child: Text('${it['nick']}', style: TextStyle(fontWeight: FontWeight.w800, color: c.ink))),
-                        if (it['mine'] == true)
-                          IconButton(tooltip: tr('Sil'), onPressed: () => _act(it, 'delete'), icon: Icon(Icons.delete_outline_rounded, color: c.mute, size: 20))
-                        else
-                          IconButton(tooltip: tr('Bildir'), onPressed: () => _act(it, 'report'), icon: Icon(Icons.flag_outlined, color: c.mute, size: 20)),
-                      ]),
-                      const SizedBox(height: 4),
-                      Text('${it['text']}', style: TextStyle(color: c.ink, height: 1.45)),
-                      Align(
-                        alignment: AlignmentDirectional.centerEnd,
-                        child: TextButton.icon(
-                          onPressed: it['liked'] == true || it['mine'] == true ? null : () => _act(it, 'like'),
-                          icon: Icon(it['liked'] == true ? Icons.thumb_up_alt_rounded : Icons.thumb_up_alt_outlined, size: 18),
-                          label: Text('${it['likes']}'),
-                        ),
-                      ),
-                    ]),
-                  ),
+              if (!loading && error == null && gorunen.isEmpty) EmptyState(icon: Icons.forum_outlined, title: tr('İlk sen yaz'), text: widget.hint),
+              for (final it in gorunen)
+                YaziKarti(
+                  key: ValueKey('yazi-${it['id']}'),
+                  it: it,
+                  onIslem: (ne) async {
+                    final cik = await _yaziIslemi(context, it, ne);
+                    if (mounted) setState(() => cik ? items.remove(it) : null);
+                  },
                 ),
             ]),
           ),
         ),
-        SafeArea(
-          top: false,
-          child: Container(
-            padding: const EdgeInsets.fromLTRB(12, 8, 8, 8),
-            decoration: BoxDecoration(color: c.card, border: Border(top: BorderSide(color: c.line))),
-            child: Row(children: [
-              Expanded(
-                child: TextField(
-                  controller: ctl,
-                  minLines: 1,
-                  maxLines: 4,
-                  maxLength: widget.q.startsWith('hikaye:') ? 1200 : 500,
-                  decoration: InputDecoration(hintText: widget.hint, hintMaxLines: 8, counterText: '', border: InputBorder.none),
-                ),
-              ),
-              IconButton.filled(onPressed: sending ? null : _send, icon: const Icon(Icons.send_rounded)),
-            ]),
-          ),
-        ),
+        _YaziKutusu(hint: widget.hint, max: widget.q.startsWith('hikaye:') ? 1200 : 500, onGonder: _send),
       ]),
     );
   }

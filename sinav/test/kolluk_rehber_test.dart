@@ -39,7 +39,7 @@ void main() {
     for (final k in sahaKartlari) {
       expect(k.bolumler.length, k.refs.length, reason: k.id);
     }
-    expect(varsayilanRol('guv_bekci'), 'bekci');
+    expect(varsayilanRol('guv_bekci'), 'bekci_aday');
     expect(varsayilanRol('kpss_lisans'), 'polis');
     final s = kollukSureleri();
     expect(s, isNotEmpty);

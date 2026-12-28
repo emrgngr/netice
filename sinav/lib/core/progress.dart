@@ -295,6 +295,13 @@ class Progress extends ChangeNotifier {
   /// Mevzuat değişince telefon bildirimi (telefonun izni ayrıca gerekir).
   bool mevzuatBildirim = true;
 
+  /// Konu testinde soru başına süre ve jokerler: -1 kapalı, 0 yalnız joker, öbürleri saniye.
+  int testSure = -1;
+
+  /// Meydan: kurallar kabul edildi mi; engellenen yazarlar (yazar anahtarı → takma ad).
+  bool meydanKural = false;
+  Map<String, String> engelliler = {};
+
   /// Yeni kazanılan rozetler (ekranda kutlama için bir kez gösterilir).
   final List<BadgeDef> newBadges = [];
 
@@ -892,6 +899,27 @@ class Progress extends ChangeNotifier {
     _changed();
   }
 
+  void setTestSure(int v) {
+    testSure = v;
+    _changed();
+  }
+
+  void meydanKuralOnay() {
+    if (meydanKural) return;
+    meydanKural = true;
+    _changed();
+  }
+
+  void engelle(String kim, String ad) {
+    engelliler[kim] = ad;
+    _changed();
+  }
+
+  void engelKaldir(String kim) {
+    engelliler.remove(kim);
+    _changed();
+  }
+
   void setMevzuatBildirim(bool v) {
     if (mevzuatBildirim == v) return;
     mevzuatBildirim = v;
@@ -1167,6 +1195,9 @@ class Progress extends ChangeNotifier {
         'dismissedUpdate': dismissedUpdate,
         'mevzuatSeen': mevzuatSeen.toList(),
         'mevzuatBildirim': mevzuatBildirim,
+        'testSure': testSure,
+        'meydanKural': meydanKural,
+        'engelliler': engelliler,
         'denemeler': denemeler,
         if (!security.isEmpty) 'security': security.toJson(),
       };
@@ -1333,6 +1364,9 @@ class Progress extends ChangeNotifier {
             if (e.value is num) '${e.key}': (e.value as num).toDouble(),
       });
     mevzuatBildirim = m['mevzuatBildirim'] != false;
+    testSure = (m['testSure'] as num?)?.toInt() ?? -1;
+    meydanKural = m['meydanKural'] == true;
+    engelliler = {for (final e in ((m['engelliler'] as Map?) ?? const {}).entries) '${e.key}': '${e.value}'};
     mevzuatSeen
       ..clear()
       ..addAll(strs(m['mevzuatSeen']));

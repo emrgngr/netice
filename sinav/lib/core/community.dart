@@ -36,6 +36,7 @@ class CommunityError implements Exception {
         'race_over' => tr('Bu yarışın süresi doldu.'),
         'race_full' => tr('Bu yarış dolu.'),
         'eski_surum' => tr('Bu yarışın soruları sende yok. Uygulamayı güncelleyip tekrar dene.'),
+        'no_comment' => tr('Bu yazı kaldırılmış.'),
         'not_configured' => tr('Topluluk henüz hazır değil. Yakında açılacak.'),
         _ => tr('Sunucuya ulaşılamadı. Biraz sonra tekrar dene.'),
       };
@@ -256,8 +257,10 @@ class Community {
       await post(p, 'yaris/puan', {'code': kod, 'score': s.puan, 'correct': s.dogru, 'done': s.cevaplar.length, 'finished': bitti}));
 
   // --------------------------------------------------------------- Yorumlar
-  static Future<List<Map<String, dynamic>>> comments(Progress p, String q) async =>
-      [for (final c in (await get(p, 'yorum', {'q': q}))['comments'] as List) c as Map<String, dynamic>];
+  /// [q]: soru kimliği, "hikaye:…", "meydan:…" ya da "cevap:…". Meydan'da [once]
+  /// verilirse o gönderiden eskiler gelir.
+  static Future<List<Map<String, dynamic>>> comments(Progress p, String q, {int? once}) async =>
+      [for (final c in (await get(p, 'yorum', {'q': q, if (once != null) 'before': '$once'}))['comments'] as List) c as Map<String, dynamic>];
 
   static Future<Map<String, dynamic>> addComment(Progress p, String q, String text) => post(p, 'yorum', {'q': q, 'nick': p.nickname, 'text': text});
 

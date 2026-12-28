@@ -20,6 +20,7 @@ import '../core/progress.dart' show TestResult;
 import 'ders_yolu.dart';
 import 'scope.dart';
 import 'soru_sayisi.dart';
+import 'study_screen.dart' show SinavProvasiKarti;
 import 'theme.dart';
 import 'topic_screen.dart';
 import 'widgets.dart';
@@ -125,6 +126,7 @@ class GorevYolu extends StatelessWidget {
       key: ValueKey('gorev-yolu-${rol.id}'),
       subjects: [for (final (_, s) in rol.asamalar) s],
       ad: (s) => yolAsamaAdi(rol, a[s.id]!, s),
+      son: rol.aday == null ? null : SinavProvasiKarti(examId: rol.aday!),
     );
   }
 }
