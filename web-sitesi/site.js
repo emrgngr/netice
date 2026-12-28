@@ -598,7 +598,7 @@
 // reklam reklam gösterir. Çerez ya da tarayıcı deposu kullanılmaz; etiket yalnız sitedeki iç bağlantılarla sayfadan
 // sayfaya taşınır. Kişi bilgisi yoktur, bu yüzden çerez onayına bağlı değildir.
 (function () {
-  var APP_STORE_PT = '';                 // App Store Connect sağlayıcı kodu (pt); boşken Apple'a etiket eklenmez
+  var APP_STORE_PT = '128460751';               // App Store Connect sağlayıcı kodu (pt); boşken Apple'a etiket eklenmez
   var ANAHTARLAR = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
   var q = new URLSearchParams(location.search), etiket = {};
   ANAHTARLAR.forEach(function (k) { var v = q.get(k); if (v) etiket[k] = v.slice(0, 80); });
