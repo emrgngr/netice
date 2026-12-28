@@ -21,7 +21,13 @@ import 'pro_sinir.dart';
 ///   ("Sınav sürümünü duyur" iş akışı yazar); internet yoksa sessizce atlanır.
 
 /// Uygulamanın sürümü: pubspec.yaml'daki `version` ile aynı tutulur.
-const appVersion = '1.0.16';
+const appVersion = '1.0.17';
+
+/// Netice Kolluk'un kendi mağaza sürümü (tool/kolluk/surum.txt ile aynı olmalı).
+/// Yenilik notları iki uygulamada ortak olduğu için [appVersion] ile izlenir;
+/// ekranda ve hata bildiriminde kullanıcının mağazada gördüğü numara yazılır.
+const kollukSurumu = '1.0.7';
+const gorunenSurum = AppFlavor.kolluk ? kollukSurumu : appVersion;
 
 /// Mağaza ve indirme sayfaları.
 const playStoreUrl = 'https://play.google.com/store/apps/details?id=${AppFlavor.storeId}';
@@ -57,6 +63,14 @@ String get currentPlatform => kIsWeb
 /// Yeni sürüm çıkarken buraya en üste bir giriş eklenir ve [appVersion] ile
 /// pubspec.yaml'daki sürüm birlikte artırılır. Metinler Türkçe yazılır, tr() ile çevrilir.
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.17', [
+        ReleaseItem(tr('Soru, test ve ders ekranları yenilendi; kartlar takılmadan döner.')),
+        ReleaseItem(tr('Bilgi yarışması: günün yarışı, kullanıcılarla canlı yarış, süre ve jokerler.')),
+        ReleaseItem(tr('Meydan: fikrini paylaş, soru sor, diğer kullanıcılara cevap yaz.')),
+        ReleaseItem(tr('Ders yolu: seçtiğin sınavın müfredatına ve görevine göre konular ve sorular.')),
+        ReleaseItem(tr('Kolluk tutanaklarında 186 örnek, ayrıntılı delil çizelgesi ve kapanış kalıbı.')),
+        ReleaseItem(tr('Mevzuat değişince bilgi kartı ve bildirim çıkar; dokununca değişikliği okursun.')),
+      ]),
       ReleaseNote('1.0.16', [
         ReleaseItem(tr('Pro satın alınabilen cihazlarda bütün Pro özellikleri bir süre ücretsiz denenebilir; kart bilgisi istenmez.')),
       ]),
