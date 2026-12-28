@@ -49,6 +49,7 @@ import 'pro_screen.dart';
 import 'question_bank_screen.dart';
 import 'quiz_screen.dart';
 import 'report.dart';
+import 'bilgi_yarisi_screen.dart';
 import 'scope.dart';
 import 'score_screen.dart';
 import 'kolluk_duyuru_screen.dart';
@@ -176,6 +177,8 @@ List<MenuGroup> appMenu(BuildContext context) {
     ]),
     MenuGroup(Icons.menu_book_rounded, tr('Çalış'), [
       MenuEntry(Icons.bolt_rounded, tr('Günlük 5 dakika'), tr('3 soru, 3 hap bilgi, 1 tekrar'), _to(const DailyPackScreen()), keywords: 'günlük paket seri'),
+      MenuEntry(Icons.emoji_events_outlined, tr('Bilgi yarışması'), tr('Hap bilgilerle süreye karşı yarış, puanını paylaş'),
+          _to(const BilgiYarisiScreen()), keywords: 'yarışma quiz bilgi yarışı günün yarışı joker puan hap'),
       MenuEntry(Icons.style_outlined, tr('Hap kart çalışması'), tr('Kaydırarak çalış: her gün yeni kartlar, aralıklı tekrar, Keşfet akışı'),
           _to(const HapCalismaScreen()), keywords: 'hap kart flashcard tekrar ezber günlük keşfet'),
       MenuEntry(Icons.medication_outlined, tr('Hap bilgi'), tr('Dokun, çevir: "Biliyorum" ya da "Tekrar et"'),
@@ -288,6 +291,8 @@ List<MenuGroup> _kollukMenu(BuildContext context) {
           keywords: 'süre gün saat sayı'),
       MenuEntry(Icons.rule_rounded, tr('Sık yapılan hatalar ve doğru bilinen yanlışlar'), tr('Sahada ve masada en çok yapılan hatalar, doğrusu ve dayanağı'),
           sekme(KollukSekme.hatalar), keywords: 'hata yanlış saha masa fezleke tutanak'),
+      MenuEntry(Icons.emoji_events_outlined, tr('Bilgi yarışması'), tr('Hap bilgilerle süreye karşı yarış, puanını paylaş'),
+          _to(const BilgiYarisiScreen()), keywords: 'yarışma quiz bilgi yarışı günün yarışı joker puan hap'),
       MenuEntry(Icons.style_outlined, tr('Hap kart çalışması'), tr('Kaydırarak çalış: her gün yeni kartlar, aralıklı tekrar, Keşfet akışı'),
           _to(const HapCalismaScreen()), keywords: 'hap kart flashcard tekrar ezber günlük keşfet madde'),
       MenuEntry(Icons.medication_outlined, tr('Hap bilgiler'), tr('Madde kartları, sık çıkanlar'), sekme(KollukSekme.hap), keywords: 'hap kart madde'),

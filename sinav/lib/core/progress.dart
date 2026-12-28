@@ -7,6 +7,7 @@ import 'package:flutter/foundation.dart';
 import 'package:path_provider/path_provider.dart';
 
 import 'badges.dart';
+import 'bilgi_yarisi.dart';
 import 'content.dart';
 import 'flavor.dart';
 import 'font_downloads.dart';
@@ -182,6 +183,17 @@ class Progress extends ChangeNotifier {
 
   final Map<String, DayLog> days = {};
   final Set<String> readTopics = {};
+  /// Adım adım anlatımda kalınan yer (konu → adım); konu bitince silinir.
+  final Map<String, int> lessonPos = {};
+
+  /// Konular ders yolunda mı, listede mi görünsün?
+  bool pathView = true;
+
+  /// Bilgi yarışması: günün yarışının sonucu ("gün|alan" → YarisSonuc.yaz()),
+  /// alan başına en yüksek puan ve ses.
+  final Map<String, String> yarisGunleri = {};
+  final Map<String, int> yarisRekor = {};
+  bool yarisSes = true;
   final Set<String> seenHaps = {};
   final Set<String> knownHaps = {};
 
@@ -623,6 +635,62 @@ class Progress extends ChangeNotifier {
     _activity();
   }
 
+  void setPathView(bool v) {
+    if (pathView == v) return;
+    pathView = v;
+    _changed();
+  }
+
+  YarisSonuc? gununYarisi(String alan, [DateTime? gun]) {
+    final s = yarisGunleri['${dayKey(gun ?? DateTime.now())}|$alan'];
+    return s == null ? null : YarisSonuc.oku(s);
+  }
+
+  /// Üst üste kaç gün günün yarışına katıldı (bugün henüz katılmadıysa dünden sayar).
+  int yarisSerisi(String alan, [DateTime? simdi]) {
+    final n = simdi ?? DateTime.now();
+    var d = DateTime(n.year, n.month, n.day);
+    if (gununYarisi(alan, d) == null) d = DateTime(d.year, d.month, d.day - 1);
+    var seri = 0;
+    while (gununYarisi(alan, d) != null) {
+      seri++;
+      d = DateTime(d.year, d.month, d.day - 1);
+    }
+    return seri;
+  }
+
+  /// Yarış bitti. [gun] verilirse o günün yarışıdır; ilk sonuç geçerlidir.
+  /// Rekor kırıldıysa true döner.
+  bool yarisBitti(String alan, YarisSonuc s, {String? gun}) {
+    if (gun != null) {
+      yarisGunleri.putIfAbsent('$gun|$alan', s.yaz);
+      if (yarisGunleri.length > 400) {
+        final eski = yarisGunleri.keys.toList()..sort();
+        eski.take(yarisGunleri.length - 400).forEach(yarisGunleri.remove);
+      }
+    }
+    final rekor = s.puan > (yarisRekor[alan] ?? 0);
+    if (rekor) yarisRekor[alan] = s.puan;
+    _changed();
+    return rekor;
+  }
+
+  void setYarisSes(bool v) {
+    yarisSes = v;
+    _changed();
+  }
+
+  /// Adım adım anlatımda [step]. adıma gelindi (0: baştan / bitti).
+  void setLessonPos(String topicId, int step) {
+    if ((lessonPos[topicId] ?? 0) == step) return;
+    if (step <= 0) {
+      lessonPos.remove(topicId);
+    } else {
+      lessonPos[topicId] = step;
+    }
+    _changed();
+  }
+
   void seeHap(String id, {bool known = false}) {
     if (seenHaps.add(id)) today.hapsSeen++;
     if (known) {
@@ -988,6 +1056,11 @@ class Progress extends ChangeNotifier {
         'freezes': freezesUsed,
         'days': {for (final e in days.entries) e.key: e.value.toJson()},
         'read': readTopics.toList(),
+        'lessonPos': lessonPos,
+        'pathView': pathView,
+        'yarisGun': yarisGunleri,
+        'yarisRekor': yarisRekor,
+        'yarisSes': yarisSes,
         'seen': seenHaps.toList(),
         'known': knownHaps.toList(),
         'hapCalisma': hapCalisma.toJson(),
@@ -1093,6 +1166,17 @@ class Progress extends ChangeNotifier {
     readTopics
       ..clear()
       ..addAll(strs(m['read']));
+    pathView = m['pathView'] != false;
+    yarisGunleri
+      ..clear()
+      ..addAll({for (final e in ((m['yarisGun'] as Map?) ?? {}).entries) '${e.key}': '${e.value}'});
+    yarisRekor
+      ..clear()
+      ..addAll({for (final e in ((m['yarisRekor'] as Map?) ?? {}).entries) '${e.key}': (e.value as num).toInt()});
+    yarisSes = m['yarisSes'] != false;
+    lessonPos
+      ..clear()
+      ..addAll({for (final e in ((m['lessonPos'] as Map?) ?? {}).entries) '${e.key}': (e.value as num).toInt()});
     seenHaps
       ..clear()
       ..addAll(strs(m['seen']));
