@@ -121,17 +121,17 @@ class CommunityScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.c;
     final p = ProgressScope.of(context);
-    final items = <(IconData, String, String, Widget)>[
-      (Icons.forum_rounded, tr('Meydan'), tr('Fikir paylaş, soru sor, cevap ver'), const MeydanScreen()),
-      (Icons.sports_esports_outlined, tr('Bilgi yarışması'), tr('Kullanıcılarla aynı anda yarış'), const BilgiYarisiScreen()),
-      (Icons.emoji_events_outlined, tr('Haftalık lig'), tr('30 kişilik ligde yarış, üst lige çık'), const LeagueScreen()),
-      (Icons.public_rounded, tr('Türkiye geneli deneme'), tr('Herkes aynı soruları çözer, gerçek sıralama'), const NationalMockScreen()),
-      (Icons.groups_2_outlined, tr('Birlikte çalış'), tr('Odak modunu aç, kimlerin çalıştığını gör'), const FocusScreen()),
-      (Icons.school_outlined, tr('Sınıf ve kurs grupları'), tr('Kodla katıl; öğretmen panosu ve ödev'), const GroupsScreen()),
-      (Icons.apartment_rounded, tr('Kurum ligi'), tr('Dershaneler ve sınıflar arası deneme ligi'), const InstitutionsScreen()),
-      (Icons.auto_stories_outlined, tr('Başarı hikâyeleri'), tr('Kazananlar nasıl çalıştı?'), const StoriesScreen()),
-      (Icons.map_outlined, tr('Kadro ve tercih rehberi'), tr('Tercih adımları, il il tercih listem'), const PreferenceGuideScreen()),
-      (Icons.slow_motion_video_rounded, tr('Kısa anlatımlar'), tr('60 saniyede "Sınavda çıkar" kartları'), const ShortLessonsScreen()),
+    final items = <(IconData, String, String, Widget, String)>[
+      (Icons.forum_rounded, tr('Meydan'), tr('Fikir paylaş, soru sor, cevap ver'), const MeydanScreen(), 'meydan'),
+      (Icons.sports_esports_outlined, tr('Bilgi yarışması'), tr('Kullanıcılarla aynı anda yarış'), const BilgiYarisiScreen(), 'yaris_kullanici'),
+      (Icons.emoji_events_outlined, tr('Haftalık lig'), tr('30 kişilik ligde yarış, üst lige çık'), const LeagueScreen(), 'siralama'),
+      (Icons.public_rounded, tr('Türkiye geneli deneme'), tr('Herkes aynı soruları çözer, gerçek sıralama'), const NationalMockScreen(), 'exams'),
+      (Icons.groups_2_outlined, tr('Birlikte çalış'), tr('Odak modunu aç, kimlerin çalıştığını gör'), const FocusScreen(), 'term'),
+      (Icons.school_outlined, tr('Sınıf ve kurs grupları'), tr('Kodla katıl; öğretmen panosu ve ödev'), const GroupsScreen(), 'students'),
+      (Icons.apartment_rounded, tr('Kurum ligi'), tr('Dershaneler ve sınıflar arası deneme ligi'), const InstitutionsScreen(), 'school'),
+      (Icons.auto_stories_outlined, tr('Başarı hikâyeleri'), tr('Kazananlar nasıl çalıştı?'), const StoriesScreen(), 'trophy'),
+      (Icons.map_outlined, tr('Kadro ve tercih rehberi'), tr('Tercih adımları, il il tercih listem'), const PreferenceGuideScreen(), 'sinavlar'),
+      (Icons.slow_motion_video_rounded, tr('Kısa anlatımlar'), tr('60 saniyede "Sınavda çıkar" kartları'), const ShortLessonsScreen(), 'duel'),
     ];
     return Scaffold(
       appBar: AppBar(title: FitText(tr('Topluluk'), maxLines: 2)),
@@ -167,11 +167,17 @@ class CommunityScreen extends StatelessWidget {
                   child: ConstrainedBox(
                     constraints: const BoxConstraints(minHeight: 132),
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Container(
-                        width: 42,
-                        height: 42,
-                        decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(13)),
-                        child: Icon(it.$1, color: c.accInk),
+                      ExcludeSemantics(
+                        child: CizimImage(
+                          it.$5,
+                          size: 60,
+                          yoksa: Container(
+                            width: 42,
+                            height: 42,
+                            decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(13)),
+                            child: Icon(it.$1, color: c.accInk),
+                          ),
+                        ),
                       ),
                       const SizedBox(height: 10),
                       FitText(it.$2, maxLines: 2, minScale: 0.75, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 15, height: 1.2)),
@@ -227,12 +233,7 @@ class _LeagueScreenState extends State<LeagueScreen> with _Loads {
           SCard(
             gradient: LinearGradient(colors: [tc, Color.lerp(tc, Colors.black, .35)!], begin: Alignment.topLeft, end: Alignment.bottomRight),
             child: Row(children: [
-              Container(
-                width: 64,
-                height: 64,
-                decoration: BoxDecoration(color: Colors.white.withValues(alpha: .18), shape: BoxShape.circle),
-                child: const Icon(Icons.emoji_events_rounded, color: Colors.white, size: 36),
-              ),
+              const ExcludeSemantics(child: CizimImage('siralama', size: 72, yoksa: Icon(Icons.emoji_events_rounded, color: Colors.white, size: 48))),
               const SizedBox(width: 14),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

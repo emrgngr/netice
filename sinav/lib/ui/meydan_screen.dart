@@ -401,11 +401,17 @@ class MeydanKarti extends StatelessWidget {
       key: const ValueKey('meydan-karti'),
       onTap: () => MeydanScreen.open(context),
       child: Row(children: [
-        Container(
-          width: 46,
-          height: 46,
-          decoration: BoxDecoration(color: c.btn, borderRadius: BorderRadius.circular(15)),
-          child: const Icon(Icons.forum_rounded, color: Colors.white),
+        ExcludeSemantics(
+          child: CizimImage(
+            'meydan',
+            size: 60,
+            yoksa: Container(
+              width: 46,
+              height: 46,
+              decoration: BoxDecoration(color: c.btn, borderRadius: BorderRadius.circular(15)),
+              child: const Icon(Icons.forum_rounded, color: Colors.white),
+            ),
+          ),
         ),
         const SizedBox(width: 14),
         Expanded(

@@ -199,11 +199,7 @@ class _BilgiYarisiScreenState extends State<BilgiYarisiScreen> {
             padding: const EdgeInsets.all(18),
             decoration: _cam(kenar: _altin),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-              Row(children: [
-                const Icon(Icons.today_rounded, color: _altin, size: 28),
-                const SizedBox(width: 10),
-                Expanded(child: Text(tr('Günün bilgi yarışı'), style: const TextStyle(color: Colors.white, fontSize: 19, fontWeight: FontWeight.w800))),
-              ]),
+              _baslik(Icons.today_rounded, tr('Günün bilgi yarışı'), art: 'yaris_gunluk'),
               const SizedBox(height: 8),
               if (bugun == null) ...[
                 Text(tr('{0} soru, soru başına {1} saniye. Bugün herkese aynı sorular gelir; arkadaşınla karşılaştır.', [math.min(BilgiYarisi.gunlukSoru, _havuz!.length), BilgiYarisi.gunlukSureOf(_havuz!)]),
@@ -240,6 +236,7 @@ class _BilgiYarisiScreenState extends State<BilgiYarisiScreen> {
           const SizedBox(height: 14),
           _ModKarti(
             simge: Icons.stairs_rounded,
+            art: 'yaris_merdiven',
             ad: tr('Bilgi merdiveni'),
             metin: tr('{0} basamak, giderek zorlaşan sorular. Yanlışta son baraja düşersin; istediğin an puanınla çekil.', [BilgiMerdiveni.basamaklar.length]),
             alt: (p.yarisRekor['$alan:m'] ?? 0) == 0 ? null : tr('Rekorun: {0} puan', [fmtInt(p.yarisRekor['$alan:m']!)]),
@@ -253,6 +250,7 @@ class _BilgiYarisiScreenState extends State<BilgiYarisiScreen> {
             const SizedBox(height: 14),
             _ModKarti(
               simge: Icons.replay_circle_filled_rounded,
+              art: 'yaris_yanlis',
               ad: tr('Yanlışlarımla yarış'),
               metin: tr('Yanlış defterindeki {0} sorudan kişisel bir yarış. Bu kez bilirsen puan senin.', [n]),
               dugmeKey: const ValueKey('yaris-yanlis'),
@@ -265,11 +263,7 @@ class _BilgiYarisiScreenState extends State<BilgiYarisiScreen> {
             padding: const EdgeInsets.all(18),
             decoration: _cam(),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-              Row(children: [
-                const Icon(Icons.all_inclusive_rounded, color: _altin, size: 28),
-                const SizedBox(width: 10),
-                Expanded(child: Text(tr('Serbest yarış'), style: const TextStyle(color: Colors.white, fontSize: 19, fontWeight: FontWeight.w800))),
-              ]),
+              _baslik(Icons.all_inclusive_rounded, tr('Serbest yarış'), art: 'yaris_serbest'),
               const SizedBox(height: 12),
               _Secim(tr('Soru sayısı'), [for (final a in adetler) (a, '$a')], adet, (v) => setState(() => adet = v)),
               const SizedBox(height: 12),
@@ -295,6 +289,7 @@ class _BilgiYarisiScreenState extends State<BilgiYarisiScreen> {
     final sonuc = gun == null ? null : p.yarisSonucu(gun, '$alan:hs');
     return _ModKarti(
       simge: Icons.celebration_rounded,
+      art: 'yaris_haftasonu',
       ad: tr('Hafta sonu özel yarışı'),
       metin: gun == null
           ? tr('Cumartesi açılır, pazar gece yarısı kapanır: {0} soru, {1} can ve özel rozetler.', [BilgiYarisi.haftaSonuSoru, YarisScreen.haftaSonuCan])
@@ -934,7 +929,7 @@ class _Bitis extends StatelessWidget {
       child: ListView(padding: const EdgeInsets.fromLTRB(18, 18, 18, 24), children: [
         const Center(child: BrandLockup(height: 40)),
         const SizedBox(height: 18),
-        const Icon(Icons.emoji_events_rounded, color: _altin, size: 82),
+        const ExcludeSemantics(child: CizimImage('trophy', size: 118, yoksa: Icon(Icons.emoji_events_rounded, color: _altin, size: 82))),
         const SizedBox(height: 6),
         Text(unvan, textAlign: TextAlign.center, style: const TextStyle(color: Colors.white, fontSize: 26, fontWeight: FontWeight.w900, height: 1.15)),
         const SizedBox(height: 8),

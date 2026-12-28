@@ -12,14 +12,15 @@ class _ModKarti extends StatelessWidget {
   final Key? dugmeKey;
   final VoidCallback? onTap;
   final Widget? ek;
-  const _ModKarti({required this.simge, required this.ad, required this.metin, required this.dugme, required this.onTap, this.alt, this.dugmeKey, this.ek});
+  final String? art;
+  const _ModKarti({required this.simge, this.art, required this.ad, required this.metin, required this.dugme, required this.onTap, this.alt, this.dugmeKey, this.ek});
 
   @override
   Widget build(BuildContext context) => Container(
         padding: const EdgeInsets.all(18),
         decoration: _cam(),
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          _baslik(simge, ad),
+          _baslik(simge, ad, art: art),
           const SizedBox(height: 8),
           Text(metin, style: TextStyle(color: Colors.white.withValues(alpha: .85), height: 1.45, fontSize: 14.5)),
           if (alt != null) ...[
@@ -35,9 +36,13 @@ class _ModKarti extends StatelessWidget {
       );
 }
 
-Widget _baslik(IconData simge, String ad) => Row(children: [
-      Icon(simge, color: _altin, size: 28),
-      const SizedBox(width: 10),
+/// Kart başlığı. [art]: Canva çizimi; yüklenemezse [simge] görünür.
+Widget _baslik(IconData simge, String ad, {String? art}) => Row(children: [
+      if (art == null)
+        Icon(simge, color: _altin, size: 28)
+      else
+        ExcludeSemantics(child: CizimImage(art, size: 56, yoksa: Icon(simge, color: _altin, size: 28))),
+      const SizedBox(width: 12),
       Expanded(child: Text(ad, style: const TextStyle(color: Colors.white, fontSize: 19, fontWeight: FontWeight.w800))),
     ]);
 
@@ -308,7 +313,7 @@ class _KullanicilarlaKartiState extends State<_KullanicilarlaKarti> {
       padding: const EdgeInsets.all(18),
       decoration: _cam(kenar: _altin),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        _baslik(Icons.groups_rounded, tr('Kullanıcılarla yarış')),
+        _baslik(Icons.groups_rounded, tr('Kullanıcılarla yarış'), art: 'yaris_kullanici'),
         const SizedBox(height: 8),
         Text(tr('Netice kullanıcılarıyla aynı sorularda yarış, sıralamayı canlı gör. Hesap gerekmez; yalnız takma adın görünür.'),
             style: TextStyle(color: Colors.white.withValues(alpha: .85), height: 1.45, fontSize: 14.5)),
@@ -761,7 +766,7 @@ class _HatirlatmaOnerisi extends StatelessWidget {
         padding: const EdgeInsets.all(16),
         decoration: _cam(kenar: _altin),
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          _baslik(Icons.notifications_active_rounded, tr('Yarın da hatırlatalım mı?')),
+          _baslik(Icons.notifications_active_rounded, tr('Yarın da hatırlatalım mı?'), art: 'yaris_hatirlat'),
           const SizedBox(height: 8),
           Text(tr('Her akşam {0} civarında tek bir bildirim gelir. O gün yarıştıysan gelmez; istediğin zaman kapatırsın.', [YarisHatirlatma.saat(YarisHatirlatma.varsayilan)]),
               style: TextStyle(color: Colors.white.withValues(alpha: .85), height: 1.45)),
@@ -798,7 +803,7 @@ class _HatirlatmaKarti extends StatelessWidget {
       padding: const EdgeInsets.all(18),
       decoration: _cam(),
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        _baslik(Icons.notifications_active_rounded, tr('Günlük hatırlatma')),
+        _baslik(Icons.notifications_active_rounded, tr('Günlük hatırlatma'), art: 'yaris_hatirlat'),
         const SizedBox(height: 12),
         _Secim(
           tr('Günün yarışını ne zaman hatırlatalım?'),

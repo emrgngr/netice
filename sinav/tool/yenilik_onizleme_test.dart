@@ -18,6 +18,7 @@ import 'package:netice_sinav/core/kolluk_tutanak_ornek.dart';
 import 'package:netice_sinav/core/mevzuat_degisiklik.dart';
 import 'package:netice_sinav/core/sinav_denemesi.dart';
 import 'package:netice_sinav/core/progress.dart';
+import 'package:netice_sinav/ui/bilgi_yarisi_screen.dart';
 import 'package:netice_sinav/ui/community_screens.dart';
 import 'package:netice_sinav/ui/kolluk_araclar.dart';
 import 'package:netice_sinav/ui/kolluk_rehber_screen.dart';
@@ -93,6 +94,7 @@ void main() {
         ('6_meydan', const MeydanScreen()),
         ('7_cevaplar', MeydanGonderiScreen(gonderi: yazilar.first)),
         ('8_test_joker', QuizScreen(title: konu.title, examId: sinav, questions: konu.questions.take(10).toList(), mode: QuizMode.practice)),
+        ('12_yarisma', const BilgiYarisiScreen()),
         if (AppFlavor.kolluk) ...[
           ('9_ders_yolu', const Scaffold(body: SafeArea(child: PageBody(children: [_Yol()])))),
           ('10_tutanaklar', const KollukTutanakScreen()),
