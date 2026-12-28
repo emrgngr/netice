@@ -7,11 +7,15 @@ import 'badge_toast.dart';
 import 'hap_calisma_screen.dart';
 import 'home_screen.dart';
 import '../core/home_widget.dart';
+import '../core/mevzuat_degisiklik.dart';
+import '../core/yaris_hatirlatma.dart';
+import 'bilgi_yarisi_screen.dart';
 import 'kolluk_ana_sayfa.dart';
 import 'netice_kolluk_screen.dart';
 import '../core/flavor.dart';
 import '../core/pro.dart';
 import 'pro_deneme_sonu.dart';
+import 'mevzuat_degisiklik_screen.dart';
 import 'notebook_screen.dart';
 import 'other_sites.dart';
 import 'profile_screen.dart';
@@ -41,7 +45,7 @@ class Shell extends StatefulWidget {
   State<Shell> createState() => _ShellState();
 }
 
-class _ShellState extends State<Shell> {
+class _ShellState extends State<Shell> with WidgetsBindingObserver {
   late int tab = widget.initialTab;
 
   /// Gezilen sekmeler: geri tuşu önce bir önceki sekmeye döner (Netice'deki gibi).
@@ -78,6 +82,8 @@ class _ShellState extends State<Shell> {
   @override
   void dispose() {
     SinavPro.instance.removeListener(_proDeneme);
+    DegisiklikService.instance.removeListener(_mevzuat);
+    WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }
 
@@ -85,14 +91,57 @@ class _ShellState extends State<Shell> {
   void initState() {
     super.initState();
     SinavPro.instance.addListener(_proDeneme);
+    DegisiklikService.instance.addListener(_mevzuat);
+    WidgetsBinding.instance.addObserver(this);
     // Yeni sürüm ilk açıldığında "Bu sürümde yenilikler" (bir kez).
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) maybeShowWhatsNew(context, ProgressScope.read(context)).then((_) => _proDeneme());
-      // Ana ekrandaki "Hap kartı" widget'ından açıldıysa doğrudan kart çalışması.
-      HomeWidget.dinle((hedef) {
-        if (hedef == 'hap' && mounted) HapCalismaScreen.open(context);
-      });
+      // Ana ekrandaki "Hap kartı" widget'ından ya da bildirimden açıldıysa
+      // doğrudan ilgili ekran.
+      HomeWidget.dinle(_hedefeGit);
+      YarisHatirlatma.dinle(_hedefeGit);
+      if (mounted) YarisHatirlatma.guncelle(ProgressScope.read(context));
+      _mevzuat();
     });
+  }
+
+  /// Hedefler: "hap", "yaris", "mevzuat:kimlik".
+  void _hedefeGit(String hedef) {
+    if (!mounted) return;
+    if (hedef == 'hap') HapCalismaScreen.open(context);
+    if (hedef == 'yaris') BilgiYarisiScreen.open(context);
+    if (hedef.startsWith('mevzuat:')) MevzuatDegisiklikEkrani.openId(context, hedef.substring(8));
+  }
+
+  /// Uygulama açıkken gelen yeni değişiklik için kısa uyarı; ilk yüklemede kart
+  /// yeterlidir. Telefon bildiriminin bildiği liste de burada tazelenir.
+  Set<String>? _bilinenler;
+  void _mevzuat() {
+    final s = DegisiklikService.instance;
+    if (!mounted || s.liste.isEmpty) return;
+    final p = ProgressScope.read(context);
+    MevzuatBildirim.guncelle(p);
+    final onceki = _bilinenler;
+    _bilinenler = {for (final d in s.liste) d.id};
+    if (onceki == null) return;
+    final yeni = s.okunmamis(p).where((d) => !onceki.contains(d.id)).firstOrNull;
+    if (yeni == null) return;
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+      duration: const Duration(seconds: 8),
+      content: Text(tr('Mevzuat değişti: {0}', [yeni.baslik])),
+      action: SnackBarAction(label: tr('Oku'), onPressed: () => _hedefeGit('mevzuat:${yeni.id}')),
+    ));
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (!mounted) return;
+    // Uygulamadan çıkarken: bugün yarışıldıysa akşam bildirimi gelmesin.
+    if (state == AppLifecycleState.paused) YarisHatirlatma.guncelle(ProgressScope.read(context));
+    if (state != AppLifecycleState.resumed) return;
+    DegisiklikService.instance.yenile();
+    YarisHatirlatma.guncelle(ProgressScope.read(context));
+    MevzuatBildirim.guncelle(ProgressScope.read(context));
   }
 
   // Netice Kolluk ayrı, niş bir uygulamadır: alt menü görev merkezlidir

@@ -57,6 +57,7 @@ import 'kolluk_vaka_screen.dart';
 import 'kolluk_kutuphane_screen.dart';
 import 'kolluk_rehber_screen.dart';
 import 'kolluk_logo.dart';
+import 'mevzuat_degisiklik_screen.dart';
 import 'netice_kolluk_screen.dart';
 import 'security_screen.dart';
 import 'share_card.dart';
@@ -153,6 +154,8 @@ List<MenuGroup> appMenu(BuildContext context) {
           (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.soru), keywords: 'soru test deneme prova'),
       MenuEntry(Icons.translate_rounded, tr('Kolluk sözlüğü'), tr('Kavramlar, tanım ve dayanak maddesi'),
           (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.sozluk), keywords: 'terim kavram tanım suçüstü şüpheli'),
+      MenuEntry(Icons.published_with_changes_rounded, tr('Mevzuat değişiklikleri'), tr('Ne değişti, önce nasıldı, şimdi nasıl; maddenin tam metni'), (c) => MevzuatDegisiklikListesi.open(c),
+          keywords: 'mevzuat değişiklik yeni kanun güncelleme resmî gazete 7593 7574 7589 7599 bildirim'),
       MenuEntry(Icons.campaign_outlined, tr('Resmî duyurular ve ilanlar'), tr('EGM, Polis Akademisi, Jandarma, JSGA, Sahil Güvenlik, MSB, ÖSYM'),
           (c) => KollukDuyuruScreen.open(c), keywords: 'duyuru haber ilan alım temin başvuru sonuç egm polis akademisi jandarma jsga msb msü ösym sahil güvenlik'),
       MenuEntry(Icons.rule_rounded, tr('Kolluk sınav şartları'), tr('Yaş, öğrenim, sağlık; resmî metinden, madde dayanaklı'),
@@ -340,6 +343,8 @@ List<MenuGroup> _kollukMenu(BuildContext context) {
       MenuEntry(Icons.route_rounded, tr('Çözüm defteri'), tr('Adım adım çözüm yolları, hata türlerin'), _to(const SolutionBookScreen()), keywords: 'çözüm yolu'),
     ]),
     MenuGroup(Icons.campaign_rounded, tr('Duyurular'), [
+      MenuEntry(Icons.published_with_changes_rounded, tr('Mevzuat değişiklikleri'), tr('Ne değişti, önce nasıldı, şimdi nasıl; maddenin tam metni'), (c) => MevzuatDegisiklikListesi.open(c),
+          keywords: 'mevzuat değişiklik yeni kanun güncelleme resmî gazete 7593 7574 7589 7599 bildirim'),
       MenuEntry(Icons.campaign_outlined, tr('Resmî duyurular ve ilanlar'), tr('EGM, Polis Akademisi, Jandarma, JSGA, Sahil Güvenlik, MSB'), (c) => KollukDuyuruScreen.open(c),
           keywords: 'duyuru haber ilan alım başvuru sonuç'),
     ]),

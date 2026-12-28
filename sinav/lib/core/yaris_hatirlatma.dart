@@ -49,6 +49,7 @@ class YarisHatirlatma {
     final seri = p.yarisSerisi(alan, simdi);
     return {
       'dakika': p.yarisHatirlat,
+      'kanalAdi': tr('Yarış hatırlatması'),
       'baslik': tr('Günün yarışı seni bekliyor'),
       'metin': tr('{0} soru, birkaç dakika. Bugün herkes aynı sorularda yarışıyor.', [BilgiYarisi.gunlukSoru]),
       // Seri yazısı yalnız sıradaki yarış gününde doğrudur; sonraki günlerde genel yazı çıkar.
@@ -72,15 +73,16 @@ class YarisHatirlatma {
     } catch (_) {}
   }
 
-  /// Bildirime dokunulunca (iPhone). Android'de widget kanalı kullanılır.
-  static void dinle(void Function() ac) {
+  /// Bildirime dokunulunca açılacak ekran ("yaris", "mevzuat:kimlik"; iPhone).
+  /// Android'de widget kanalı kullanılır.
+  static void dinle(void Function(String hedef) ac) {
     if (kIsWeb || !Platform.isIOS) return;
     _ch.setMethodCallHandler((c) async {
-      if (c.method == 'ac') ac();
+      if (c.method == 'ac' && c.arguments is String) ac(c.arguments as String);
       return null;
     });
-    _ch.invokeMethod<bool>('acilis').then((v) {
-      if (v == true) ac();
+    _ch.invokeMethod<String>('acilis').then((v) {
+      if (v != null && v.isNotEmpty) ac(v);
     }).catchError((_) {});
   }
 }

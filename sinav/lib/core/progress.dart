@@ -289,6 +289,12 @@ class Progress extends ChangeNotifier {
   /// "Anladım" denen mevzuat güncellemeleri.
   final Set<String> mevzuatSeen = {};
 
+  /// Hazır denemelerde en iyi yüzde: 'sınav|takım|no' → yüzde.
+  final Map<String, double> denemeler = {};
+
+  /// Mevzuat değişince telefon bildirimi (telefonun izni ayrıca gerekir).
+  bool mevzuatBildirim = true;
+
   /// Yeni kazanılan rozetler (ekranda kutlama için bir kez gösterilir).
   final List<BadgeDef> newBadges = [];
 
@@ -879,6 +885,25 @@ class Progress extends ChangeNotifier {
     _changed();
   }
 
+  void denemeBitti(String anahtar, double yuzde) {
+    final eski = denemeler[anahtar];
+    if (eski != null && eski >= yuzde) return;
+    denemeler[anahtar] = yuzde;
+    _changed();
+  }
+
+  void setMevzuatBildirim(bool v) {
+    if (mevzuatBildirim == v) return;
+    mevzuatBildirim = v;
+    _changed();
+  }
+
+  void markMevzuatSeenAll(Iterable<String> ids) {
+    final n = mevzuatSeen.length;
+    mevzuatSeen.addAll(ids);
+    if (mevzuatSeen.length != n) _changed();
+  }
+
   void markMevzuatSeen(String id) {
     if (mevzuatSeen.add(id)) _changed();
   }
@@ -1141,6 +1166,8 @@ class Progress extends ChangeNotifier {
         'seenVersion': lastSeenVersion,
         'dismissedUpdate': dismissedUpdate,
         'mevzuatSeen': mevzuatSeen.toList(),
+        'mevzuatBildirim': mevzuatBildirim,
+        'denemeler': denemeler,
         if (!security.isEmpty) 'security': security.toJson(),
       };
 
@@ -1298,6 +1325,14 @@ class Progress extends ChangeNotifier {
     duelsWon = (m['duelsWon'] as num?)?.toInt() ?? 0;
     lastSeenVersion = m['seenVersion'] as String?;
     dismissedUpdate = m['dismissedUpdate'] as String?;
+    denemeler
+      ..clear()
+      ..addAll({
+        if (m['denemeler'] case final Map d)
+          for (final e in d.entries)
+            if (e.value is num) '${e.key}': (e.value as num).toDouble(),
+      });
+    mevzuatBildirim = m['mevzuatBildirim'] != false;
     mevzuatSeen
       ..clear()
       ..addAll(strs(m['mevzuatSeen']));
