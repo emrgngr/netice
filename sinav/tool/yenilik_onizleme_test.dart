@@ -1,3 +1,4 @@
+// ignore_for_file: invalid_use_of_visible_for_testing_member
 // Hazır denemeler ve mevzuat değişikliği ekranlarının önizlemesi.
 // flutter test tool/yenilik_onizleme_test.dart [--dart-define=NETICE_APP=kolluk] → build/yenilik/<uygulama>/*.png
 import 'dart:convert';
