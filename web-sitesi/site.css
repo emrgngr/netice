@@ -1381,3 +1381,7 @@ a.ku-et:hover { text-decoration: underline; }
 .ku-iki-kart:hover { border-color: var(--gold); }
 .ku-iki-kart span { color: var(--muted); } .ku-iki-kart b { display: block; color: var(--fg); }
 .ku-iki-kart .ku-ok { grid-column: 2; color: var(--mint); font-weight: 700; }
+/* Reklam yönetimine geçiş: yalnız giriş yapılmış cihazda görünür (site.js). */
+.yonetim-gecis { position: fixed; left: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 55; background: #0F6B52; color: #fff; font: 700 .84rem/1 var(--body, sans-serif); padding: 12px 16px; border-radius: 99px; text-decoration: none; box-shadow: 0 6px 20px rgba(0, 0, 0, .28); }
+.yonetim-gecis:hover { background: #0B5541; color: #fff; }
+@media print { .yonetim-gecis { display: none; } }

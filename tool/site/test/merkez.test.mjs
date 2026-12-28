@@ -15,7 +15,7 @@ const p = (id) => P.find((x) => x.id === id);
 function kampanya(ek = {}) {
   const k = Object.assign(C.yeniKampanya(), {
     ad: 'Deneme', baglanti: 'https://www.sepetmix.com/', asil: [{ yol: 'x', en: 1280, boy: 720 }],
-    hedefler: { netice: ['ana_sayfa/kart', 'sinav/kart', 'ana_sayfa/serit'], sinav: ['hap/hap_kart'], kolluk: ['ana_sayfa/kart'], site: ['index_ust'], sepetmix: ['vitrin', 'ust'], cook: ['34', '43', '19'] },
+    hedefler: { netice: ['ana_sayfa/kart', 'sinav/kart', 'ana_sayfa/serit'], sinav: ['hap/hap_kart'], kolluk: ['konu/kart'], site: ['index_ust'], sepetmix: ['vitrin', 'ust'], cook: ['34', '43', '19'] },
   }, ek);
   for (const o of C.gerekenOlculer(k, P)) k.dosya[o] = [`reklam/site_merkez/${k.id}_${o}_0.jpg`, `reklam/site_merkez/${k.id}_${o}_1.jpg`];
   return k;
@@ -146,4 +146,24 @@ test('toplu liste: seçilmeyen kayıt değişmez, kilitli şerit başlatılmaz',
   assert.equal(C.topluListe(structuredClone(v), p('netice'), ['b'], 'baslat').reklamlar[1].aktif, true);
   assert.deepEqual(C.topluListe(structuredClone(v), p('sinav'), ['a', 'c'], 'sil').reklamlar.map((r) => r.id), ['b']);
   assert.equal(C.topluListe({ kampanyalar: [{ id: 'x', durum: 'aktif' }] }, p('site'), ['x'], 'durdur').kampanyalar[0].durum, 'durduruldu');
+});
+
+test('iki içerik: her yerde seçilen içerik görünür, kimlikler çakışmaz', () => {
+  const k = kampanya();
+  k.diger = { tur: 'video', asil: [{ yol: 'v', en: 1280, boy: 720, saniye: 10, boyut: 1000 }], uyar: {}, dosya: {}, imza: {}, poster: 'reklam/site_merkez/kapak.jpg', sure: 4, gecis: 'kaydir', ses: 'sessiz', zemin: '#000000', tekrar: true, yerler: { netice: ['sinav/kart'], sepetmix: ['ust'] } };
+  const [bir, iki] = C.parcalar(k);
+  assert.deepEqual(iki.hedefler.netice, ['sinav/kart']);
+  assert.ok(!bir.hedefler.netice.includes('sinav/kart') && bir.hedefler.netice.includes('ana_sayfa/kart'));
+  for (const o of C.gerekenOlculer(iki, P)) k.diger.dosya[o] = [`reklam/site_merkez/${k.id}_v.mp4`];
+  const l = C.kayitlar(k, p('netice'));
+  assert.deepEqual(l.map((r) => [r.bicim, r.tur, r.sayfalar]), [['kart', 'gorsel', ['ana_sayfa']], ['serit', 'gorsel', ['ana_sayfa']], ['kart', 'video', ['sinav']]]);
+  const idler = P.filter((x) => x.dosya).flatMap((x) => C.kayitlar(k, x).map((r) => r.id));
+  assert.equal(new Set(idler).size, idler.length);
+  for (const id of idler) assert.equal(C.kampanyaKimligi(id), k.id);
+});
+
+test('uygulamada ve sitede oluşmayan yerler listede yok', () => {
+  assert.equal(C.alanBul(p('kolluk'), 'ana_sayfa/kart'), undefined);
+  assert.ok(C.alanBul(p('sinav'), 'ana_sayfa/kart'));
+  assert.equal(C.projeler(globalThis.ReklamAlanlari, [{ ...SITE[0], id: 'duello_ust' }]).find((x) => x.id === 'site').alanlar.length, 0);
 });

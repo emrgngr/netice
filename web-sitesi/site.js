@@ -627,3 +627,24 @@
     }, { capture: true, passive: true });
   });
 })();
+
+// Reklam yönetimine geçiş: yalnız bu cihazda giriş yapılmışsa küçük bir düğme; giriş yoksa altbilgideki
+// Netice logosuna 4 saniye içinde 5 dokunuş (uygulamalardaki gizli girişle aynı).
+(function () {
+  if (/\/yonetim\//.test(location.pathname) || window.top !== window) return;
+  var ADRES = '/yonetim/merkez.html', girisli = false;
+  try { girisli = !!(localStorage.getItem('netice_reklam_anahtar') || sessionStorage.getItem('netice_reklam_anahtar')); } catch (e) { /* depolama kapalı */ }
+  if (girisli) {
+    var a = document.createElement('a'); a.className = 'yonetim-gecis'; a.href = ADRES; a.textContent = 'Reklam yönetimi'; a.setAttribute('translate', 'no');
+    document.body.appendChild(a);
+  }
+  var logo = document.querySelector('footer .f-marka-kol a.brand'), n = 0, ilk = 0, bekle;
+  if (logo) logo.addEventListener('click', function (e) {
+    var t = Date.now(), href = logo.href;
+    e.preventDefault(); clearTimeout(bekle);
+    if (t - ilk > 4000) { ilk = t; n = 0; }
+    if (++n >= 5) { location.href = ADRES; return; }
+    // Tek dokunuş her zamanki gibi ana sayfayı açar; ardından dokunuş gelirse sayılır.
+    if (n === 1) bekle = setTimeout(function () { location.href = href; }, 600);
+  });
+})();

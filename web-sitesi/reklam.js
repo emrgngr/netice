@@ -14,7 +14,8 @@
  * tercihi yalnız bu sekmenin oturumunda (sessionStorage) tutulur.
  *
  * Adres seçenekleri: ?reklam-alanlari=1 (tüm alanları çerçeveyle göster),
- * ?reklam-demo=1 (örnek reklamlar), ?reklam-taslak=1 (panelde yayınlanmamış taslak).
+ * ?reklam-demo=1 (örnek reklamlar), ?reklam-taslak=1 (panelde yayınlanmamış taslak),
+ * ?reklam-onizle=1 (Reklam Merkezi'nin önizleme penceresi).
  * Bu üç durumda hiçbir sayım gönderilmez.
  */
 (function () {
@@ -100,7 +101,8 @@
   var MOD_ALANLAR = q.has('reklam-alanlari');
   var MOD_DEMO = q.has('reklam-demo');
   var MOD_TASLAK = q.has('reklam-taslak');
-  var SAYMA = !(MOD_ALANLAR || MOD_DEMO || MOD_TASLAK);
+  var MOD_ONIZLE = q.has('reklam-onizle'); // Reklam Merkezi: tek reklam, tek yerde (sessionStorage'dan)
+  var SAYMA = !(MOD_ALANLAR || MOD_DEMO || MOD_TASLAK || MOD_ONIZLE);
 
   // Stil dosyası (yalnız reklam varsa ya da önizlemede yüklenir).
   var stilYuklendi = false;
@@ -176,6 +178,13 @@
 
   // ---- Veri ----
   function veriAl() {
+    if (MOD_ONIZLE) {
+      var o = null;
+      try { o = JSON.parse(sessionStorage.getItem('netice_reklam_onizle') || 'null'); } catch (e) {}
+      var cz = document.getElementById('cerez'); if (cz) cz.hidden = true;
+      oturum.k = {};
+      return Promise.resolve({ ayarlar: { evReklam: false, koseGecikme: 0 }, alanlar: {}, kampanyalar: o ? [o] : [] });
+    }
     if (MOD_TASLAK) {
       try {
         var v = JSON.parse(localStorage.getItem('netice_reklam_taslak') || 'null');
@@ -623,6 +632,12 @@
     }
   }
 
-  function basla() { veriAl().then(calistir); }
+  function basla() {
+    veriAl().then(calistir).then(function () {
+      if (!MOD_ONIZLE) return;
+      // Görseller geldikçe sayfa uzar: reklamın yerine birkaç kez kaydırılır.
+      [100, 700, 1800].forEach(function (ms) { setTimeout(function () { var r = document.querySelector('.nr-bant .nr-reklam'); if (r) r.scrollIntoView({ block: 'center', behavior: 'instant' }); }, ms); });
+    });
+  }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', basla); else basla();
 })();
