@@ -86,3 +86,37 @@ test('video sınırları projeye göre denetlenir', () => {
   assert.ok(h.some((x) => x.startsWith('SepetMix') && x.includes('60 saniye')));
   assert.ok(!h.some((x) => x.startsWith('Netice Optik')));
 });
+
+test('slider: geçiş, süre ve görsel başına bağlantı her projeye kendi adıyla yazılır', () => {
+  const k = kampanya({
+    tur: 'slider', gecis: 'cevir', sure: 5, ortakGecis: true, gunler: [1, 5], saat: [8, 22], gunlukSinir: 3, oncelik: 'sik',
+    asil: [{ yol: 'x', en: 1280, boy: 720, baglanti: 'https://a.com/1' }, { yol: 'y', en: 1280, boy: 720 }],
+  });
+  const n = C.kayitlar(k, p('netice'))[0];
+  assert.deepEqual([n.gecis, n.sure, n.baglantilar, n.saat, n.gunler, n.gunlukSinir, n.oncelik], ['cevir', 5, ['https://a.com/1', ''], [8, 22], [1, 5], 3, 3]);
+  const w = C.kayitlar(k, p('site'))[0];
+  assert.deepEqual([w.gecis, w.sure, w.slaytlar[0].baglanti, w.slaytlar[1].baglanti, w.oncelik, w.siklik], ['cevir', 5, 'https://a.com/1', undefined, 4, 3]);
+  // SepetMix'te çevirme yok, kaydırma oynar; geçiş yerin ayarıdır ve yalnız istenirse değişir.
+  const canli = { alanlar: { vitrin: { gosterim: 'slider', efekt: 'solma', sure: 4, tekrar: 8 }, hesap: { efekt: 'solma' } }, reklamlar: [] };
+  const v = C.listeyeIsle(canli, p('sepetmix'), k);
+  assert.deepEqual(v.alanlar.vitrin, { gosterim: 'slider', efekt: 'kaydirma', sure: 5, tekrar: 8 });
+  assert.deepEqual(v.alanlar.hesap, canli.alanlar.hesap);
+  assert.deepEqual([v.reklamlar[0].baglanti, v.reklamlar[0].ekler[0].baglanti], ['https://a.com/1', k.baglanti]);
+  assert.deepEqual(C.listeyeIsle(canli, p('sepetmix'), { ...k, ortakGecis: false }).alanlar, canli.alanlar);
+});
+
+test('video: her şekil için yerleşim, odak, ses ve SepetMix kutu oranı', () => {
+  const k = kampanya({
+    tur: 'video', ses: 'sesli', tekrar: false, zemin: '#0f6b52', asil: [{ yol: 'v', en: 1280, boy: 720, boyut: 1, saniye: 9 }],
+    hedefler: { netice: ['ana_sayfa/kart', 'ana_sayfa/serit'], site: ['index_ust'], sepetmix: ['vitrin', 'ust', 'acilis'] },
+    uyar: { '5x1': { mod: 'renkli' }, '26x10': { mod: 'kirp', odak: 'ust' } },
+  });
+  const [kart, serit] = C.kayitlar(k, p('netice'));
+  assert.deepEqual([kart.videoYerlesim, kart.videoZemin, kart.sesli, kart.tekrar], ['doldur', undefined, true, false]);
+  assert.deepEqual([serit.videoYerlesim, serit.videoZemin], ['renkli', '#0f6b52']);
+  const w = C.kayitlar(k, p('site'))[0];
+  assert.deepEqual([w.videoYerlesim, w.videoOdak, w.videoYerlesimMobil, w.sesDugmesi], ['doldur', 'ust', 'doldur', true]);
+  const s = Object.fromEntries(C.kayitlar(k, p('sepetmix')).map((x) => [x.alan, x]));
+  assert.deepEqual([s.vitrin.oran, s.vitrin.yerlesim, s.acilis.oran], ['16:9', undefined, '16:9']);
+  assert.deepEqual([s.ust.oran, s.ust.yerlesim], [undefined, 'sigdir']);
+});

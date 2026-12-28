@@ -35,8 +35,12 @@
 
 .rm-olculer { display: grid; gap: 14px; }
 .rm-olcu { display: grid; gap: 6px; }
-.rm-olcu canvas { width: 100%; height: auto; max-height: 300px; object-fit: contain; border-radius: 12px; display: block; background: var(--chip); }
-.rm-olcu.dik canvas { width: 150px; }
+.rm-kutu { position: relative; display: block; width: 100%; overflow: hidden; border-radius: 12px; background: var(--chip); }
+.rm-kutu canvas, .rm-kutu video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.rm-kutu .nr-slider { position: absolute; inset: 0; }
+.rm-kutu .nr-slayt { position: relative; }
+.rm-kutu .nr-noktalar { pointer-events: none; }
+.rm-olcu.dik .rm-kutu { width: 150px; }
 .rm-olcu-bas { display: flex; justify-content: space-between; gap: 8px; font-size: .82rem; font-weight: 700; }
 .rm-olcu-bas span { color: var(--muted); font-weight: 500; }
 .rm-olcu-ayar { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
@@ -68,3 +72,42 @@
   .rm-hedef-ad { flex: 1 0 calc(100% - 130px); }
   .rm-hedef-bas [data-ac] { flex: 1 0 100%; justify-content: center; }
 }
+/* Telefonda üst şerit: logo ezilmez; seçili sayfanın adı zaten altta başlıkta yazar. */
+@media (max-width: 560px) {
+  .rm .ry-marka { flex: none; }
+  .rm .ry-marka img { width: auto; max-width: none; }
+  .rm .ry-menu button[aria-current="page"] span.etiket { display: none; }
+}
+
+/* Slider ve video ayarları */
+.rm-ayar { display: grid; gap: 12px; }
+.rm-ayar[hidden] { display: none; }
+.rm-ayar > b { font-size: .86rem; }
+.rm-gecisler { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+.rm .rm-gecis { position: relative; display: grid; gap: 6px; padding: 6px; border: 1.5px solid var(--line); border-radius: 14px; cursor: pointer; text-align: center; font-size: .8rem; }
+.rm-gecis input { position: absolute; opacity: 0; pointer-events: none; }
+.rm-gecis .rm-kutu { aspect-ratio: 16 / 9; }
+.rm-gecis:has(input:checked) { border-color: var(--mint); background: var(--mint-soft); }
+.rm-gecis:focus-within { outline: 2px solid var(--mint); outline-offset: 2px; }
+.rm .rm-onay { display: flex; align-items: center; gap: 10px; font-weight: 600; cursor: pointer; }
+.rm .rm-onay input { width: 18px; height: 18px; flex: none; accent-color: var(--mint-fill); }
+.rm input[type="color"] { height: 42px; padding: 4px; cursor: pointer; }
+.rm-sira { display: flex; align-items: center; justify-content: space-between; padding: 0 8px 6px; }
+.rm-asil .rm-sira button { width: 32px; height: 28px; padding: 0; color: var(--fg); font-size: 1rem; }
+.rm-asil .rm-sira button:disabled { opacity: .3; cursor: default; }
+.rm .rm-slayt-bag { width: calc(100% - 16px); margin: 0 8px 8px; padding: 7px 9px; font-size: .74rem; }
+.rm-ayrinti summary { cursor: pointer; font-weight: 700; padding: 6px 0; }
+.rm-ayrinti .rm-ayar { padding-top: 10px; }
+
+/* Rapor: tek seri, tek renk; sayılar yazı renginde. */
+.rm-grafik { margin: 0; display: grid; gap: 8px; }
+.rm-grafik figcaption, .rm-eksen { display: flex; justify-content: space-between; gap: 8px; font-size: .84rem; }
+.rm-grafik figcaption span, .rm-eksen { color: var(--muted); font-size: .76rem; }
+.rm-cubuklar { display: flex; gap: 2px; height: 120px; border-bottom: 1px solid var(--line); }
+.rm-cubuklar span { flex: 1; display: flex; align-items: flex-end; justify-content: center; position: relative; outline: none; }
+.rm-cubuklar i { display: block; width: 100%; max-width: 24px; background: var(--mint); border-radius: 4px 4px 0 0; }
+.rm-cubuklar span:hover, .rm-cubuklar span:focus-visible { background: var(--chip); }
+.rm-cubuklar span:hover::after, .rm-cubuklar span:focus-visible::after { content: attr(data-ipucu); position: absolute; bottom: calc(100% + 4px); left: 50%; transform: translateX(-50%); z-index: 4; white-space: nowrap; padding: 6px 9px; border-radius: 8px; background: #0E2A22; color: #fff; font-size: .76rem; }
+.rm-cubuklar span:nth-child(-n+6)::after { left: 0 !important; transform: none !important; }
+.rm-cubuklar span:nth-child(n+25)::after { left: auto !important; right: 0; transform: none !important; }
+.rm-yok { color: var(--muted); font-size: .82rem; }

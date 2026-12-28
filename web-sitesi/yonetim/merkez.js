@@ -24,10 +24,11 @@
   var SEKMELER = [
     ['genel', 'Projeler', 'Bağlantılar ve yayındaki reklam sayıları', '<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>'],
     ['reklamlar', 'Reklamlarım', 'Buradan yayınlanan reklamlar: düzenleyin, durdurun, silin', '<path d="M3 11l15-6v14L3 13z"/><path d="M7 13v5a2 2 0 0 0 4 0v-4"/>'],
+    ['verenler', 'Reklam verenler', 'Sitede ve uygulamalarda "Reklam verin" formunu dolduranlar', '<path d="M4 4h16v12H8l-4 4z"/><path d="M8 9h8M8 12h5"/>'],
     ['digerleri', 'Eski reklamlar', 'Projelerin kendi panellerinden girilmiş reklamlar', '<path d="M4 6h16M4 12h16M4 18h16"/>'],
   ];
 
-  var S = { anahtar: '', sepetAnahtar: '', cookJeton: '', kullanici: null, sekme: 'genel', merkez: { kampanyalar: [] }, listeler: {}, izin: {}, cook: null, ozet: {}, cookOzet: {}, blob: {}, suz: 'netice', mesgul: false };
+  var S = { anahtar: '', sepetAnahtar: '', cookJeton: '', kullanici: null, sekme: 'genel', merkez: { kampanyalar: [] }, listeler: {}, izin: {}, cook: null, ozet: {}, cookOzet: {}, basvurular: null, basvuruHata: false, blob: {}, suz: 'netice', mesgul: false };
 
   // ---------- yardımcılar ----------
   function $(s, k) { return (k || document).querySelector(s); }
@@ -157,12 +158,16 @@
     }
     return S.cook = l;
   }
-  function cookImza(k, olcu) { return [k.tur].concat(k.dosya[olcu] || []).join('|'); }
+  function cookImza(k, olcu) { // değişirse o yerdeki kayıtlar yenilenir
+    var ek = k.tur === 'video' ? [k.ses === 'sesli', cookKirp(k, olcu)] : k.tur === 'slider' && k.ortakGecis ? [k.gecis, k.sure] : [];
+    return [k.tur].concat(ek, k.dosya[olcu] || []).join('|');
+  }
+  function cookKirp(k, olcu) { return /^(kirp|uzat)$/.test(C.videoModu(k, olcu)) ? 1 : 0; }
   async function cookYayinla(k, p, kaydet, bilgi) {
     if (!S.cookJeton) throw new Error('Önce Projeler sayfasından Çook Tatlı Hayat\'a giriş yapın');
     k.cook = k.cook || {};
     var hedef = k.hedefler.cook || [], liste = await cookListe();
-    var ortak = { link: k.baglanti, baslangic: trTarih(k.baslangic), bitis: trTarih(k.bitis), buton: k.dugme, indirim: k.kod, geri_sayim: 0 };
+    var ortak = { link: k.baglanti, baslangic: trTarih(k.baslangic), bitis: trTarih(k.bitis), buton: k.dugme, indirim: k.kod, geri_sayim: k.geriSayim && k.bitis ? 1 : 0 };
     async function silHepsi(idler) { for (var id of idler) await cook('sil', { id: id }); }
     for (var alan of Object.keys(k.cook)) {
       if (hedef.indexOf(alan) >= 0) continue;
@@ -171,32 +176,34 @@
     var n = 0;
     for (var a of hedef) {
       bilgi('Yer ' + (++n) + '/' + hedef.length + ': ' + C.alanBul(p, a).ad);
-      var olcu = C.alanBul(p, a).olcu, imza = cookImza(k, olcu), eski = k.cook[a];
+      var olcu = C.alanOlcu(k, p, C.alanBul(p, a)), imza = cookImza(k, olcu), eski = k.cook[a];
       if (eski && eski.imza === imza && eski.tamam) {
-        for (var id of eski.id) { await cook('duzenle', Object.assign({ id: id }, ortak)); await cook('durum', { id: id, aktif: k.aktif ? 1 : 0 }); }
+        for (var e = 0; e < eski.id.length; e++) { await cook('duzenle', Object.assign({ id: eski.id[e] }, ortak, { link: C.slaytBaglantisi(k, e) })); await cook('durum', { id: eski.id[e], aktif: k.aktif ? 1 : 0 }); }
         continue;
       }
       // Yarım kalmış ya da dosyası değişmiş yer: eskisi, yenileri eklendikten sonra silinir.
       var silinecek = eski ? eski.id.concat(eski.silinecek || []) : [];
       var kayit = k.cook[a] = { id: [], imza: imza, tamam: false, silinecek: silinecek };
-      // Slider ayarı alandaki bütün reklamlarla ortaktır: mevcut geçiş ve süre korunur.
-      var komsu = liste.filter(function (r) { return String(r.alan) === a && r.gosterim === 'slider' && Number(r.aktif); })[0];
+      // Slider ayarı alandaki bütün reklamlarla ortaktır: istenmedikçe oradaki geçiş ve süre korunur.
+      var komsu = liste.filter(function (r) { return String(r.alan) === a && r.gosterim === 'slider' && Number(r.aktif) && silinecek.indexOf(r.id) < 0; })[0];
+      var ayar = komsu && !(k.tur === 'slider' && k.ortakGecis) ? { gecis: komsu.gecis, sure: komsu.sure } : k.tur === 'slider' ? { gecis: C.secenek(C.GECISLER, k.gecis).cook, sure: k.sure } : { gecis: 1, sure: 3 };
       var slider = k.tur !== 'video' && (k.tur === 'slider' || komsu);
-      for (var yol of k.dosya[olcu]) {
-        var alanlar = Object.assign({ alan: a, tur: k.tur === 'video' ? 'video' : 'gorsel', gosterim: slider ? 'slider' : 'sabit', gecis: komsu ? komsu.gecis : 1, sure: komsu ? komsu.sure : k.tur === 'slider' ? k.sure : 3, dosya: await blobAl(yol) }, ortak);
-        if (k.tur === 'video') { alanlar.video_bicim = 'dongu'; alanlar.video_kirp = 0; if (k.poster) alanlar.kapak = await blobAl(k.poster); }
+      for (var s = 0; s < k.dosya[olcu].length; s++) {
+        var yol = k.dosya[olcu][s], link = C.slaytBaglantisi(k, s);
+        var alanlar = Object.assign({ alan: a, tur: k.tur === 'video' ? 'video' : 'gorsel', gosterim: slider ? 'slider' : 'sabit', gecis: ayar.gecis, sure: ayar.sure, dosya: await blobAl(yol) }, ortak, { link: link });
+        if (k.tur === 'video') { alanlar.video_bicim = k.ses === 'sesli' ? 'sesli' : 'dongu'; alanlar.video_kirp = cookKirp(k, olcu); if (k.poster) alanlar.kapak = await blobAl(k.poster); }
         var yeniId = 0, hata = null;
         try { yeniId = Number((await cook('ekle', alanlar)).id) || 0; } catch (e) { hata = e; }
         if (!yeniId) { // Slider eklemede 0 dönebiliyor; bağlantı koptuysa da kayıt oluşmuş olabilir.
           var bilinen = {}; liste.forEach(function (r) { bilinen[r.id] = 1; });
           try {
-            var bul = ((await cook('liste')).reklamlar || []).filter(function (r) { return !bilinen[r.id] && String(r.alan) === a && (r.link || '') === k.baglanti; });
+            var bul = ((await cook('liste')).reklamlar || []).filter(function (r) { return !bilinen[r.id] && String(r.alan) === a && (r.link || '') === link; });
             yeniId = bul.length ? Math.max.apply(null, bul.map(function (r) { return Number(r.id); })) : 0;
           } catch (e) { hata = hata || e; }
         }
         if (!yeniId) { await kaydet(); throw hata || new Error('Eklenen reklamın numarası alınamadı'); }
         kayit.id.push(yeniId);
-        liste.push({ id: yeniId, alan: Number(a), link: k.baglanti, gosterim: slider ? 'slider' : 'sabit', gecis: alanlar.gecis, sure: alanlar.sure, aktif: 1, dosya: guvenliAdres(C.RAW + yol) });
+        liste.push({ id: yeniId, alan: Number(a), link: link, gosterim: slider ? 'slider' : 'sabit', gecis: alanlar.gecis, sure: alanlar.sure, aktif: 1, dosya: guvenliAdres(C.RAW + yol) });
         if (!k.aktif) await cook('durum', { id: yeniId, aktif: 0 });
       }
       await silHepsi(silinecek);
@@ -264,7 +271,7 @@
 
   // ---------- Yayın ----------
   function sade(k) { // merkez.json'a yazılacak hâl
-    var x = Object.assign({}, k); x.asil = k.asil.map(function (a) { return { yol: a.yol, en: a.en, boy: a.boy, boyut: a.boyut, saniye: a.saniye }; });
+    var x = Object.assign({}, k); x.asil = k.asil.map(function (a) { return { yol: a.yol, en: a.en, boy: a.boy, boyut: a.boyut, saniye: a.saniye, baglanti: a.baglanti }; });
     return kopya(x);
   }
   async function medyaHazirla(k, bilgi) {
@@ -370,19 +377,25 @@
   }
 
   // ---------- Düzenleyici ----------
-  function duzenleyici(asil) {
-    var k = asil ? kopya(asil) : C.yeniKampanya();
+  var GUNLER = ['Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt', 'Paz'];
+  function saatler(ilk, son, secili) { var h = ''; for (var i = ilk; i <= son; i++) h += '<option value="' + i + '"' + (i === secili ? ' selected' : '') + '>' + (i < 10 ? '0' : '') + i + ':00</option>'; return h; }
+  function onerilenYerler(p) { return p.onerilen.filter(function (id) { var a = C.alanBul(p, id); return a && !a.kilit; }); }
+  /** asil: düzenlenen reklam; basla: yeni reklamın hazır gelen alanları (reklam veren başvurusundan). */
+  function duzenleyici(asil, basla) {
+    var k = asil ? kopya(asil) : Object.assign(C.yeniKampanya(), basla || {});
     var m = $('#modal'), acik = {};
     m.hidden = false; document.body.style.overflow = 'hidden';
-    function kapat() { m.hidden = true; m.innerHTML = ''; document.body.style.overflow = ''; }
+    function kapat() { zamanlar.forEach(clearInterval); m.hidden = true; m.innerHTML = ''; document.body.style.overflow = ''; }
     function kaynakUrl(a) { return a.el ? a.el.src : C.RAW + a.yol; }
+    var zamanlar = []; // önizlemede dönen sliderlar
     function asilHtml() {
       var video = k.tur === 'video';
       return '<label class="rm-birak" id="birak"><b>' + (video ? 'Video seçin' : k.tur === 'slider' ? 'Görselleri seçin' : 'Görsel seçin') + '</b><span>' +
         (video ? 'MP4. Farklı şekillerde (yatay, dikey) birden çok video seçerseniz her yere en uygunu gider.' : k.tur === 'slider' ? 'En çok 10 görsel, bu sırayla kayar.' : 'Bir görsel yeter; bütün ölçüler ondan hazırlanır. Farklı şekillerde birkaç görsel seçerseniz her yere en uygunu gider.') +
         '</span><input type="file" id="dosyalar" accept="' + (video ? 'video/mp4' : 'image/jpeg,image/png,image/webp') + '" multiple hidden></label>' +
         (k.asil.length ? '<div class="rm-asil">' + k.asil.map(function (a, i) {
-          return '<figure>' + (video ? '<video src="' + esc(kaynakUrl(a)) + '" muted playsinline preload="metadata"></video>' : '<img src="' + esc(kaynakUrl(a)) + '" alt="Görsel ' + (i + 1) + '">') + '<figcaption>' + a.en + '×' + a.boy + '<button type="button" data-asil-sil="' + i + '">Kaldır</button></figcaption></figure>';
+          return '<figure>' + (video ? '<video src="' + esc(kaynakUrl(a)) + '" muted playsinline preload="metadata"></video>' : '<img src="' + esc(kaynakUrl(a)) + '" alt="Görsel ' + (i + 1) + '">') + '<figcaption>' + a.en + '×' + a.boy + '<button type="button" data-asil-sil="' + i + '">Kaldır</button></figcaption>' +
+            (k.tur === 'slider' ? '<div class="rm-sira"><button type="button" class="ry-ikon" data-tasi="-1" data-i="' + i + '" aria-label="Öne al"' + (i ? '' : ' disabled') + '>←</button><b>' + (i + 1) + '</b><button type="button" class="ry-ikon" data-tasi="1" data-i="' + i + '" aria-label="Sona al"' + (i < k.asil.length - 1 ? '' : ' disabled') + '>→</button></div><input class="rm-slayt-bag" data-slayt-bag="' + i + '" inputmode="url" placeholder="Ayrı bağlantı (isteğe bağlı)" aria-label="' + (i + 1) + '. görselin bağlantısı" value="' + esc(a.baglanti || '') + '">' : '') + '</figure>';
         }).join('') + '</div>' : '');
     }
     function hedefHtml() {
@@ -398,25 +411,82 @@
             (p.tip === 'sepetmix' && (k.dugme || k.kod) ? '<span class="ry-ipucu">SepetMix\'te düğme yazısı ve indirim kodu gösterilmez.</span>' : '') + '</div>' : '') + '</div>';
       }).join('');
     }
+    function videoAyarHtml(o, s) {
+      var a = k.asil[s.kaynak], u = C.OLCULER[o], kaynak = a.en / a.boy, kutu = u.en / u.boy, gor = Math.round(100 * Math.min(kaynak / kutu, kutu / kaynak));
+      var not = gor >= 98 ? 'Oran tam uyuyor.' : s.mod === 'kirp' ? 'Videonun %' + gor + '\'i görünür, kenarları kesilir.' : s.mod === 'uzat' ? 'Görüntü esner, oranı bozulur.' : 'Videonun tamamı görünür, alanın %' + gor + '\'ini kaplar.';
+      return '<div class="rm-olcu-ayar">' + C.VIDEO_MODLARI.map(function (x) { return '<button class="ry-cip" type="button" data-mod="' + x.id + '" aria-pressed="' + (s.mod === x.id) + '">' + x.ad + '</button>'; }).join('') +
+        (s.mod === 'kirp' && gor < 98 ? '<select data-odak aria-label="Görünecek kısım">' + C.ODAKLAR.map(function (x) { return '<option value="' + x[0] + '"' + (((k.uyar[o] || {}).odak || 'orta') === x[0] ? ' selected' : '') + '>' + x[1] + ' görünsün</option>'; }).join('') + '</select>' : '') +
+        (k.asil.length > 1 ? '<select data-kaynak aria-label="Kullanılacak video">' + k.asil.map(function (y, i) { return '<option value="' + i + '"' + (i === s.kaynak ? ' selected' : '') + '>Video ' + (i + 1) + '</option>'; }).join('') + '</select>' : '') + '</div><span class="ry-ipucu">' + not + '</span>';
+    }
+    /** Gerçek oynatıcının aynısı: sitenin slider hareketi, uygulamaların süresiyle (reklam.css). */
+    function slaytKur(kutu, tuvaller, gecis, saniye) {
+      var ser = document.createElement('div'); ser.className = 'nr-slider nr-gecis-' + gecis;
+      var nok = document.createElement('div'); nok.className = 'nr-noktalar';
+      var sl = tuvaller.map(function (t, i) { var d = document.createElement('div'); d.className = 'nr-slayt' + (i ? '' : ' on'); d.appendChild(t); ser.appendChild(d); var b = document.createElement('button'); b.type = 'button'; b.tabIndex = -1; if (!i) b.className = 'on'; nok.appendChild(b); return d; });
+      ser.appendChild(nok); kutu.appendChild(ser);
+      var git = window.NeticeReklam.slaytDondur(ser, sl, nok), n = 0;
+      if (sl.length > 1) zamanlar.push(setInterval(function () { git(++n); }, saniye * 1000));
+    }
+    function gecisCiz() {
+      var kap = $('#gecisler', m), l = k.asil.slice(0, 3);
+      kap.innerHTML = C.GECISLER.map(function (g) { return '<label class="rm-gecis"><input type="radio" name="gecis" value="' + g.id + '"' + (k.gecis === g.id ? ' checked' : '') + '><span class="rm-kutu"></span><b>' + g.ad + '</b></label>'; }).join('');
+      Promise.all(l.map(function (a) { return kaynakYukle(a, 'slider'); })).then(function () {
+        $$('.rm-gecis', kap).forEach(function (el, i) {
+          var tuvaller = (l.length > 1 ? l : ['#0F6B52', '#E9A23B', '#1D4ED8']).map(function (a) {
+            var t = document.createElement('canvas');
+            if (a.el) ciz(t, a.el, 320, 180, 'kirp'); else { t.width = 320; t.height = 180; var c = t.getContext('2d'); c.fillStyle = a; c.fillRect(0, 0, 320, 180); }
+            return t;
+          });
+          slaytKur($('.rm-kutu', el), tuvaller, C.GECISLER[i].id, 2);
+          $('input', el).onchange = function () { k.gecis = C.GECISLER[i].id; onizle(); };
+        });
+      }).catch(function (e) { bildir(e.message, true); });
+      gecisNotu();
+    }
+    function gecisNotu() {
+      var g = C.secenek(C.GECISLER, k.gecis), sep = g.id === 'cevir' || g.id === 'dikey' ? 'SepetMix\'te ' + g.ad.toLowerCase() + ' yok, yerine Kaydırma oynar. ' : '';
+      $('#gecis-not', m).textContent = 'Netice uygulamaları ve neticeoptik.com seçtiğiniz geçişle oynar. ' + sep + (k.ortakGecis ? 'SepetMix ve Çook\'ta seçtiğiniz yerlerdeki öbür kayan reklamlar da bu geçişe geçer.' : 'SepetMix\'te ve Çook\'un dolu yerlerinde o yerin bugünkü geçişi korunur.');
+    }
+    function turKutulari() {
+      $('#slider-kutu', m).hidden = k.tur !== 'slider'; $('#video-kutu', m).hidden = k.tur !== 'video';
+    }
     function onizleHtml() {
       var l = C.gerekenOlculer(k, PROJELER);
       if (!l.length || !k.asil.length) return '<div class="ry-bos">Görseli ve yerleri seçince her ölçünün önizlemesi burada görünür.</div>';
       return '<div class="rm-olculer">' + l.map(function (o) {
         var u = C.OLCULER[o], s = C.enUygun(k.asil, o, k.uyar[o]);
-        var kim = PROJELER.filter(function (p) { return (k.hedefler[p.id] || []).some(function (id) { var a = C.alanBul(p, id); return a && (a.olcu === o || (p.tip === 'site' && a.bicim === 'bant' && o === '16x9')); }); });
-        return '<div class="rm-olcu' + (u.boy > u.en ? ' dik' : '') + '" data-olcu="' + o + '"><div class="rm-olcu-bas">' + u.ad + '<span>' + u.en + '×' + u.boy + '</span></div><canvas></canvas><div class="rm-yerler">' + kim.map(function (p) { return '<span class="rm-yer" style="--renk:' + p.renk + '">' + esc(p.ad) + '</span>'; }).join('') + '</div>' +
-          (k.tur === 'video' ? '' : '<div class="rm-olcu-ayar"><button class="ry-cip" type="button" data-mod="sigdir" aria-pressed="' + (s.mod === 'sigdir') + '">Tamamı görünsün</button><button class="ry-cip" type="button" data-mod="kirp" aria-pressed="' + (s.mod === 'kirp') + '">Alanı doldur</button>' +
+        var kim = PROJELER.filter(function (p) { return (k.hedefler[p.id] || []).some(function (id) { var a = C.alanBul(p, id); return a && (C.alanOlcu(k, p, a) === o || (C.sayfaBandi(p, a) && o === '16x9')); }); });
+        return '<div class="rm-olcu' + (u.boy > u.en ? ' dik' : '') + '" data-olcu="' + o + '"><div class="rm-olcu-bas">' + u.ad + '<span>' + u.en + '×' + u.boy + '</span></div><div class="rm-kutu" style="aspect-ratio:' + u.en + '/' + u.boy + '"></div><div class="rm-yerler">' + kim.map(function (p) { return '<span class="rm-yer" style="--renk:' + p.renk + '">' + esc(p.ad) + '</span>'; }).join('') + '</div>' +
+          (k.tur === 'video' ? videoAyarHtml(o, s) : '<div class="rm-olcu-ayar"><button class="ry-cip" type="button" data-mod="sigdir" aria-pressed="' + (s.mod === 'sigdir') + '">Tamamı görünsün</button><button class="ry-cip" type="button" data-mod="kirp" aria-pressed="' + (s.mod === 'kirp') + '">Alanı doldur</button>' +
             (k.tur === 'gorsel' && k.asil.length > 1 ? '<select data-kaynak aria-label="Kullanılacak görsel">' + k.asil.map(function (a, i) { return '<option value="' + i + '"' + (i === s.kaynak ? ' selected' : '') + '>Görsel ' + (i + 1) + '</option>'; }).join('') + '</select>' : '') + '</div>') + '</div>';
       }).join('') + '</div>';
     }
     function onizle() {
       var kap = $('#on', m); if (!kap) return;
+      zamanlar.forEach(clearInterval); zamanlar = [];
       kap.innerHTML = onizleHtml();
+      if (k.tur === 'slider') gecisCiz();
       $$('.rm-olcu', kap).forEach(function (el) {
-        var o = el.dataset.olcu, u = C.OLCULER[o], s = C.enUygun(k.asil, o, k.uyar[o]), t = $('canvas', el), g = Math.min(1, 640 / u.en);
-        kaynakYukle(k.asil[s.kaynak], k.tur).then(function (a) { ciz(t, a.el, Math.round(u.en * g), Math.round(u.boy * g), k.tur === 'video' ? (s.fark > 0.12 ? 'sigdir' : 'kirp') : s.mod); }).catch(function (e) { bildir(e.message, true); });
+        var o = el.dataset.olcu, u = C.OLCULER[o], s = C.enUygun(k.asil, o, k.uyar[o]), kutu = $('.rm-kutu', el), g = Math.min(1, 640 / u.en);
+        var cizTuval = function (a, mod) { var t = document.createElement('canvas'); ciz(t, a.el, Math.round(u.en * g), Math.round(u.boy * g), mod); return t; };
+        if (k.tur === 'video') kaynakYukle(k.asil[s.kaynak], 'video').then(function (a) {
+          if (!kutu.isConnected) return;
+          if (s.mod === 'sigdir') kutu.appendChild(cizTuval(a, 'sigdir'));
+          kutu.style.background = s.mod === 'renkli' ? k.zemin : '#111';
+          var v = document.createElement('video');
+          v.muted = true; v.loop = true; v.playsInline = true; v.src = a.el.src;
+          v.style.objectFit = { kirp: 'cover', uzat: 'fill' }[s.mod] || 'contain';
+          v.style.objectPosition = { ust: 'top', alt: 'bottom', sol: 'left', sag: 'right' }[s.mod === 'kirp' && (k.uyar[o] || {}).odak] || 'center';
+          kutu.appendChild(v); v.play().catch(function () {});
+        }).catch(function (e) { bildir(e.message, true); });
+        else Promise.all((k.tur === 'slider' ? k.asil : [k.asil[s.kaynak]]).map(function (a) { return kaynakYukle(a, k.tur); })).then(function (l) {
+          if (!kutu.isConnected) return;
+          var tuvaller = l.map(function (a) { return cizTuval(a, C.enUygun([a], o, { mod: (k.uyar[o] || {}).mod }).mod); });
+          if (k.tur === 'slider') slaytKur(kutu, tuvaller, k.gecis, k.sure); else kutu.appendChild(tuvaller[0]);
+        }).catch(function (e) { bildir(e.message, true); });
         $$('[data-mod]', el).forEach(function (b) { b.onclick = function () { k.uyar[o] = Object.assign({}, k.uyar[o], { mod: b.dataset.mod }); onizle(); }; });
         var sec = $('[data-kaynak]', el); if (sec) sec.onchange = function () { k.uyar[o] = { kaynak: Number(sec.value) }; onizle(); };
+        var od = $('[data-odak]', el); if (od) od.onchange = function () { k.uyar[o] = Object.assign({ mod: 'kirp' }, k.uyar[o], { odak: od.value }); onizle(); };
       });
       uyari();
     }
@@ -425,15 +495,14 @@
       $('#uyari', m).innerHTML = h.length ? '<div class="ry-uyari">' + h.map(esc).join('<br>') + '</div>' : '<div class="ry-uyari iyi">Hazır.' + (k.baglanti ? '' : ' Bağlantı yok: reklama dokununca bir yer açılmaz.') + '</div>';
       return h;
     }
-    function oneriler(p) { return p.onerilen.filter(function (id) { var a = C.alanBul(p, id); return a && !a.kilit; }); }
     function hedefCiz() {
       $('#hedefler', m).innerHTML = hedefHtml();
       $$('.rm-hedef', m).forEach(function (el) {
         var p = proje(el.dataset.proje);
         var koy = function (l) { k.hedefler[p.id] = l; hedefCiz(); onizle(); };
-        $('[data-proje-sec]', el).onchange = function (e) { koy(e.target.checked ? oneriler(p) : []); };
+        $('[data-proje-sec]', el).onchange = function (e) { koy(e.target.checked ? onerilenYerler(p) : []); };
         $('[data-ac]', el).onclick = function () { acik[p.id] = !acik[p.id]; hedefCiz(); };
-        $$('[data-hizli]', el).forEach(function (b) { b.onclick = function () { koy(b.dataset.hizli === 'oneri' ? oneriler(p) : b.dataset.hizli === 'yok' ? [] : p.alanlar.filter(function (a) { return !a.kilit; }).map(function (a) { return a.id; })); }; });
+        $$('[data-hizli]', el).forEach(function (b) { b.onclick = function () { koy(b.dataset.hizli === 'oneri' ? onerilenYerler(p) : b.dataset.hizli === 'yok' ? [] : p.alanlar.filter(function (a) { return !a.kilit; }).map(function (a) { return a.id; })); }; });
         $$('[data-alan]', el).forEach(function (c) {
           c.onchange = function () {
             var kay = $('.ry-secim', el).scrollTop;
@@ -461,27 +530,39 @@
       b.ondragleave = function () { b.classList.remove('ustunde'); };
       b.ondrop = function (e) { e.preventDefault(); al(e.dataTransfer.files); };
       $$('[data-asil-sil]', m).forEach(function (x) { x.onclick = function () { k.asil.splice(+x.dataset.asilSil, 1); k.uyar = {}; asilCiz(); onizle(); }; });
+      $$('[data-tasi]', m).forEach(function (x) { x.onclick = function () { var i = +x.dataset.i, a = k.asil.splice(i, 1)[0]; k.asil.splice(i + +x.dataset.tasi, 0, a); asilCiz(); onizle(); }; });
+      $$('[data-slayt-bag]', m).forEach(function (x) { x.oninput = function () { k.asil[+x.dataset.slaytBag].baglanti = x.value.trim(); uyari(); }; });
     }
     var tr = k.dil === 'tr';
     m.innerHTML = '<div class="ry-cekmece rm-cekmece"><div class="ry-cekmece-bas"><div><h2>' + (asil ? 'Reklamı düzenle' : 'Yeni reklam') + '</h2><span class="ry-ipucu">Bir kez yükleyin, seçtiğiniz bütün projelerde yayınlansın.</span></div><button class="ry-ikon" type="button" data-kapat aria-label="Kapat">✕</button></div>' +
       '<div class="ry-cekmece-govde"><div class="ry-form">' +
       '<section class="ry-bolum"><h3><i>1</i>Reklam</h3><div class="ry-tur" style="grid-template-columns:repeat(3,1fr)">' + [['gorsel', 'Görsel'], ['slider', 'Kayan görseller'], ['video', 'Video']].map(function (t) { return '<label><input type="radio" name="tur" value="' + t[0] + '"' + (k.tur === t[0] ? ' checked' : '') + '>' + t[1] + '</label>'; }).join('') + '</div>' +
-      '<div id="asil" style="display:grid;gap:12px"></div><label id="sure-kutu"' + (k.tur === 'slider' ? '' : ' hidden') + '>Her görsel kaç saniye<input type="number" min="2" max="10" data-k="sure" value="' + k.sure + '"></label></section>' +
-      '<section class="ry-bolum"><h3><i>2</i>Ne tanıtılıyor?</h3><div class="ry-secim">' + TANITIM.map(function (t) { return '<label><input type="radio" name="tanitim" value="' + t[0] + '"' + (asil && k.tanitilan === t[0] ? ' checked' : '') + '>' + t[1] + '</label>'; }).join('') + '</div>' +
+      '<div id="asil" style="display:grid;gap:12px"></div>' +
+      '<div id="slider-kutu" class="rm-ayar" hidden><b>Geçiş animasyonu</b><div class="rm-gecisler" id="gecisler"></div><label>Her görsel kaç saniye<input type="number" min="2" max="10" data-k="sure" value="' + k.sure + '"></label><label class="rm-onay"><input type="checkbox" data-kutu="ortakGecis"' + (k.ortakGecis ? ' checked' : '') + '><span>SepetMix ve Çook\'ta bu yerlerdeki bütün kayan reklamlara uygula</span></label><span class="ry-ipucu" id="gecis-not"></span></div>' +
+      '<div id="video-kutu" class="rm-ayar" hidden><div class="ry-satir"><label>Ses<select data-k="ses">' + [['sessiz', 'Sessiz başlar, izleyen açar'], ['dokununca', 'İlk dokunuşta ses açılır'], ['sesli', 'Sesli başlar']].map(function (x) { return '<option value="' + x[0] + '"' + (k.ses === x[0] ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select></label><label>Düz zemin rengi<input type="color" data-k="zemin" value="' + esc(k.zemin) + '"></label></div><label class="rm-onay"><input type="checkbox" data-kutu="tekrar"' + (k.tekrar ? ' checked' : '') + '><span>Bitince başa dönsün</span></label><span class="ry-ipucu">Videonun yerleşimini sağdaki önizlemede her şekil için ayrı seçersiniz. İlk dokunuşta ses yalnız Netice uygulamalarındadır. Sitede tarayıcılar sesli başlamaya izin vermez, ses düğmesi çıkar. Düz zemin SepetMix ve Çook\'ta siyahtır.</span></div></section>' +
+      '<section class="ry-bolum"><h3><i>2</i>Ne tanıtılıyor?</h3><div class="ry-secim">' + TANITIM.map(function (t) { return '<label><input type="radio" name="tanitim" value="' + t[0] + '"' + ((asil || basla) && k.tanitilan === t[0] ? ' checked' : '') + '>' + t[1] + '</label>'; }).join('') + '</div>' +
       '<label>Reklamın adı (yalnız siz görürsünüz)<input data-k="ad" maxlength="80" value="' + esc(k.ad) + '"></label><label>Dokununca açılacak adres<input data-k="baglanti" inputmode="url" placeholder="https://" value="' + esc(k.baglanti) + '"></label>' +
       '<div class="ry-satir"><label>Düğme yazısı (isteğe bağlı)<input data-k="dugme" maxlength="24" placeholder="ör. Hemen incele" value="' + esc(k.dugme) + '"></label><label>İndirim kodu (isteğe bağlı)<input data-k="kod" maxlength="24" value="' + esc(k.kod) + '"></label></div></section>' +
       '<section class="ry-bolum"><h3><i>3</i>Nerede yayınlansın?</h3><div class="ry-hizli"><button type="button" data-toplu="oneri">Bütün projeler, önerilen yerler</button><button type="button" data-toplu="hepsi">Bütün projeler, tüm yerler</button><button type="button" data-toplu="yok">Temizle</button></div><div id="hedefler" style="display:grid;gap:10px"></div></section>' +
       '<section class="ry-bolum"><h3><i>4</i>Kime ve ne zaman?</h3><div class="ry-secim"><label><input type="radio" name="dil" value="tr"' + (tr ? ' checked' : '') + '>Türkçe reklam, yalnız Türkiye</label><label><input type="radio" name="dil" value="yabanci"' + (tr ? '' : ' checked') + '>Yabancı dilde reklam</label></div>' +
       '<div id="dil-kutu"' + (tr ? ' hidden' : '') + ' style="display:grid;gap:8px"><div class="ry-secim">' + Object.keys(DILLER).map(function (d) { return '<label><input type="checkbox" name="diller" value="' + d + '"' + (k.diller.indexOf(d) >= 0 ? ' checked' : '') + '>' + DILLER[d] + '</label>'; }).join('') + '</div><span class="ry-ipucu">SepetMix ve Çook Tatlı Hayat kullanıcıları Türkçe; yabancı dilde reklamda bu iki projeyi kapatmanız önerilir.</span></div>' +
-      '<div class="ry-satir"><label>Başlangıç (boş: hemen)<input type="date" data-k="baslangic" value="' + esc(k.baslangic) + '"></label><label>Bitiş (boş: süresiz)<input type="date" data-k="bitis" value="' + esc(k.bitis) + '"></label></div></section></div>' +
+      '<div class="ry-satir"><label>Başlangıç (boş: hemen)<input type="date" data-k="baslangic" value="' + esc(k.baslangic) + '"></label><label>Bitiş (boş: süresiz)<input type="date" data-k="bitis" value="' + esc(k.bitis) + '"></label></div>' +
+      '<details class="rm-ayrinti"' + (k.gunler.length || k.saat || k.gunlukSinir || k.oncelik !== 'normal' || k.cihaz !== 'hepsi' || k.geriSayim ? ' open' : '') + '><summary>Ayrıntılı ayarlar</summary><div class="rm-ayar"><b>Günler (boş: her gün)</b><div class="ry-secim">' + GUNLER.map(function (g, i) { return '<label><input type="checkbox" name="gunler" value="' + (i + 1) + '"' + (k.gunler.indexOf(i + 1) >= 0 ? ' checked' : '') + '>' + g + '</label>'; }).join('') + '</div>' +
+      '<div class="ry-satir"><label>Saat, başlangıç<select data-saat="0">' + saatler(0, 23, k.saat ? k.saat[0] : 0) + '</select></label><label>Saat, bitiş<select data-saat="1">' + saatler(1, 24, k.saat ? k.saat[1] : 24) + '</select></label></div>' +
+      '<div class="ry-satir"><label>Bir kişiye günde en çok<select data-sayi="gunlukSinir">' + [0, 1, 2, 3, 5, 10, 20].map(function (n) { return '<option value="' + n + '"' + (k.gunlukSinir === n ? ' selected' : '') + '>' + (n ? n + ' kez' : 'Sınırsız') + '</option>'; }).join('') + '</select></label><label>Öncelik<select data-k="oncelik">' + C.ONCELIKLER.map(function (x) { return '<option value="' + x.id + '"' + (k.oncelik === x.id ? ' selected' : '') + '>' + x.ad + '</option>'; }).join('') + '</select></label><label>Sitede cihaz<select data-k="cihaz">' + [['hepsi', 'Hepsi'], ['mobil', 'Yalnız telefon'], ['masaustu', 'Yalnız bilgisayar']].map(function (x) { return '<option value="' + x[0] + '"' + (k.cihaz === x[0] ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select></label></div>' +
+      '<label class="rm-onay"><input type="checkbox" data-kutu="geriSayim"' + (k.geriSayim ? ' checked' : '') + '><span>Bitişe geri sayım göster (Netice uygulamaları ve Çook)</span></label><span class="ry-ipucu">Gün, saat, kişi sınırı ve öncelik Netice uygulamalarında ve neticeoptik.com\'da çalışır. SepetMix ve Çook yalnız başlangıç ve bitiş tarihine uyar.</span></div></details></section></div>' +
       '<aside class="ry-onizleme"><h3>Önizleme</h3><div id="uyari"></div><div id="on"></div></aside></div>' +
       '<div class="ry-cekmece-alt"><button class="btn ghost" type="button" data-kapat>Vazgeç</button><button class="btn primary" type="button" id="yayinla">' + (asil ? 'Değişiklikleri yayınla' : 'Yayınla') + '</button></div></div>';
     $$('[data-kapat]', m).forEach(function (b) { b.onclick = function () { if (k.asil.some(function (a) { return a.yeni && !a.yol; }) && !confirm('Yayınlanmadan kapatılsın mı?')) return; kapat(); }; });
-    $$('[data-k]', m).forEach(function (el) { el.oninput = function () { k[el.dataset.k] = el.type === 'number' ? Math.min(10, Math.max(2, Number(el.value) || 4)) : el.value.trim(); uyari(); }; });
+    $$('[data-k]', m).forEach(function (el) { el.oninput = function () { k[el.dataset.k] = el.type === 'number' ? Math.min(10, Math.max(2, Number(el.value) || 4)) : el.value.trim(); if (/^(sure|zemin)$/.test(el.dataset.k)) onizle(); else uyari(); }; });
+    $$('[data-sayi]', m).forEach(function (el) { el.onchange = function () { k[el.dataset.sayi] = Number(el.value); }; });
+    $$('[data-kutu]', m).forEach(function (el) { el.onchange = function () { k[el.dataset.kutu] = el.checked; gecisNotu(); uyari(); }; });
+    $$('[data-saat]', m).forEach(function (el) { el.onchange = function () { var x = $$('[data-saat]', m).map(function (y) { return Number(y.value); }); k.saat = x[0] === 0 && x[1] === 24 ? null : x; uyari(); }; });
+    $$('[name=gunler]', m).forEach(function (el) { el.onchange = function () { k.gunler = $$('[name=gunler]:checked', m).map(function (x) { return Number(x.value); }); }; });
     $$('[name=tur]', m).forEach(function (r) {
       r.onchange = function () {
         if ((r.value === 'video') !== (k.tur === 'video')) k.asil = [];
-        k.tur = r.value; k.uyar = {}; $('#sure-kutu', m).hidden = k.tur !== 'slider'; asilCiz(); onizle();
+        k.tur = r.value; k.uyar = {}; turKutulari(); asilCiz(); onizle();
       };
     });
     $$('[name=tanitim]', m).forEach(function (r) {
@@ -496,7 +577,7 @@
     $$('[data-toplu]', m).forEach(function (b) {
       b.onclick = function () {
         PROJELER.forEach(function (p) {
-          k.hedefler[p.id] = b.dataset.toplu === 'yok' || k.tanitilan === p.id ? [] : b.dataset.toplu === 'oneri' ? oneriler(p) : p.alanlar.filter(function (a) { return !a.kilit; }).map(function (a) { return a.id; });
+          k.hedefler[p.id] = b.dataset.toplu === 'yok' || k.tanitilan === p.id ? [] : b.dataset.toplu === 'oneri' ? onerilenYerler(p) : p.alanlar.filter(function (a) { return !a.kilit; }).map(function (a) { return a.id; });
         });
         hedefCiz(); onizle();
       };
@@ -506,21 +587,22 @@
     $('#yayinla', m).onclick = function () {
       var h = uyari();
       if (h.length) { bildir(h[0], true); return; }
+      zamanlar.forEach(clearInterval);
       ilerleme(k, asil, false, 'Yayınlanıyor');
     };
-    asilCiz(); hedefCiz(); onizle();
+    turKutulari(); asilCiz(); hedefCiz(); onizle();
   }
 
   // ---------- Sayfalar ----------
   function menuCiz() {
-    $('#menu').innerHTML = SEKMELER.map(function (s) { return '<button type="button" data-sekme="' + s[0] + '"' + (S.sekme === s[0] ? ' aria-current="page"' : '') + '><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">' + s[3] + '</svg><span class="etiket">' + s[1] + '</span></button>'; }).join('');
+    $('#menu').innerHTML = SEKMELER.map(function (s) { return '<button type="button" data-sekme="' + s[0] + '"' + (S.sekme === s[0] ? ' aria-current="page"' : '') + '><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">' + s[3] + '</svg><span class="etiket">' + s[1] + '</span>' + (s[0] === 'verenler' && yeniBasvuru() ? '<span class="ry-rozet">' + yeniBasvuru() + '</span>' : '') + '</button>'; }).join('');
     $$('#menu button').forEach(function (b) { b.onclick = function () { S.sekme = b.dataset.sekme; history.replaceState(null, '', '#' + S.sekme); cizSekme(); window.scrollTo(0, 0); }; });
   }
   function cizSekme() {
     var s = SEKMELER.filter(function (x) { return x[0] === S.sekme; })[0] || SEKMELER[0];
     S.sekme = s[0]; menuCiz();
     $('#baslik').textContent = s[1]; $('#altbaslik').textContent = s[2];
-    ({ genel: genelCiz, reklamlar: reklamlarCiz, digerleri: digerCiz })[S.sekme]($('#icerik'));
+    ({ genel: genelCiz, reklamlar: reklamlarCiz, verenler: verenlerCiz, digerleri: digerCiz })[S.sekme]($('#icerik'));
   }
   function projeKayitlari(p) { // {id, ad, resim, video, aktif, yer, merkez}
     if (p.tip === 'cook') {
@@ -557,12 +639,53 @@
       izinBak('emrgngr/sepetmix-ios').then(function (ok) { if (ok) { sakla('rm_sepet_anahtar', S.sepetAnahtar); S.izin.sepetmix = true; bildir('SepetMix bağlandı.'); } else { S.sepetAnahtar = onceki; bildir('Bu anahtarın SepetMix\'e yazma izni yok.', true); } cizSekme(); });
     };
   }
+  /** Kampanyanın proje proje ve gün gün sayıları (son 30 gün). null: o projenin sayısı buraya gelmiyor. */
+  function rapor(k) {
+    var gun = {}, projeler = {};
+    var sayac = function (idler) {
+      var g = 0, t = 0;
+      idler.forEach(function (id) {
+        var o = S.ozet[id]; if (!o) return;
+        g += o.a.g + o.b.g; t += o.a.t + o.b.t;
+        Object.keys(o.gunluk || {}).forEach(function (d) { var x = gun[d] = gun[d] || { g: 0, t: 0 }; x.g += o.gunluk[d].g; x.t += o.gunluk[d].t; });
+      });
+      return { g: g, t: t };
+    };
+    PROJELER.forEach(function (p) {
+      if (p.tip === 'uygulama') projeler[p.id] = sayac(['k', 's', 't', 'h'].map(function (b) { return k.id + p.kod + b; }));
+      else if (p.tip === 'site') projeler[p.id] = sayac(['b', 's', 'c'].map(function (b) { return 'w_' + k.id + p.kod + b; }));
+      else if (p.tip === 'sepetmix') projeler[p.id] = null;
+      else {
+        var c = { g: 0, t: 0 };
+        Object.keys(k.cook || {}).forEach(function (a) { k.cook[a].id.forEach(function (id) { var o = S.cookOzet[id]; if (o) { c.g += o.a.gor + o.b.gor; c.t += o.a.tik + o.b.tik; } }); });
+        projeler[p.id] = S.izin.cook ? c : null;
+      }
+    });
+    return { projeler: projeler, gun: gun };
+  }
   function istat(k) {
-    var g = 0, t = 0;
-    ['n', 's', 'k'].forEach(function (kod) { ['k', 's', 't', 'h'].forEach(function (b) { var o = S.ozet[k.id + kod + b]; if (o) { g += o.a.g + o.b.g; t += o.a.t + o.b.t; } }); });
-    ['b', 's', 'c'].forEach(function (b) { var o = S.ozet['w_' + k.id + 'w' + b]; if (o) { g += o.a.g + o.b.g; t += o.a.t + o.b.t; } });
-    Object.keys(k.cook || {}).forEach(function (a) { k.cook[a].id.forEach(function (id) { var o = S.cookOzet[id]; if (o) { g += o.a.gor + o.b.gor; t += o.a.tik + o.b.tik; } }); });
-    return { g: g, t: t };
+    var r = rapor(k).projeler, top = { g: 0, t: 0 };
+    Object.keys(r).forEach(function (p) { if (r[p]) { top.g += r[p].g; top.t += r[p].t; } });
+    return top;
+  }
+  function yuzde(t, g) { return g ? '%' + (100 * t / g).toLocaleString('tr-TR', { maximumFractionDigits: 1 }) : '—'; }
+  function raporAc(k) {
+    var r = rapor(k), top = istat(k), m = $('#modal'), gunler = [];
+    for (var i = 29; i >= 0; i--) { var d = new Date(Date.now() - i * 864e5).toISOString().slice(0, 10); gunler.push({ d: d, v: r.gun[d] || { g: 0, t: 0 } }); } // sayaç günleri UTC tutar
+    var grafik = function (alan, ad) {
+      var en = Math.max.apply(null, gunler.map(function (x) { return x.v[alan]; }));
+      return '<figure class="rm-grafik"><figcaption><b>Günlük ' + ad + '</b><span>en yüksek ' + sayi(en) + '</span></figcaption><div class="rm-cubuklar">' + gunler.map(function (x) {
+        var yazi = trTarih(x.d) + ': ' + sayi(x.v[alan]) + ' ' + ad;
+        return '<span tabindex="0" data-ipucu="' + yazi + '" aria-label="' + yazi + '"><i style="height:' + (en ? 100 * x.v[alan] / en : 0) + '%"></i></span>';
+      }).join('') + '</div><div class="rm-eksen"><span>' + trTarih(gunler[0].d) + '</span><span>' + trTarih(gunler[29].d) + '</span></div></figure>';
+    };
+    var var_ = PROJELER.filter(function (p) { return (k.hedefler[p.id] || []).length; });
+    m.hidden = false; document.body.style.overflow = 'hidden';
+    m.innerHTML = '<div class="ry-cekmece rm-cekmece" style="width:min(720px,100%)"><div class="ry-cekmece-bas"><div><h2>' + esc(k.ad) + '</h2><span class="ry-ipucu">Son 30 günün raporu</span></div><button class="ry-ikon" type="button" data-kapat aria-label="Kapat">✕</button></div><div class="ry-form">' +
+      '<div class="ry-kpiler"><div class="ry-kpi"><span>Görülme</span><b>' + sayi(top.g) + '</b></div><div class="ry-kpi"><span>Tıklama</span><b>' + sayi(top.t) + '</b></div><div class="ry-kpi"><span>Tıklama oranı</span><b>' + yuzde(top.t, top.g) + '</b></div></div>' +
+      '<table class="ry-tablo rm-rapor"><thead><tr><th>Proje</th><th class="sayi">Görülme</th><th class="sayi">Tıklama</th><th class="sayi">Oran</th></tr></thead><tbody>' + var_.map(function (p) { var x = r.projeler[p.id]; return '<tr><td><span class="rm-yer" style="--renk:' + p.renk + '">' + esc(p.ad) + '</span></td>' + (x ? '<td class="sayi">' + sayi(x.g) + '</td><td class="sayi">' + sayi(x.t) + '</td><td class="sayi">' + yuzde(x.t, x.g) + '</td>' : '<td colspan="3" class="rm-yok">' + (p.tip === 'sepetmix' ? 'SepetMix\'in kendi panelinde görünür' : 'Çook\'a giriş yapınca görünür') + '</td>') + '</tr>'; }).join('') + '</tbody></table>' +
+      grafik('g', 'görülme') + grafik('t', 'tıklama') + '<p class="ry-ipucu">Günlük grafikler Netice uygulamalarını ve neticeoptik.com\'u kapsar; Çook yalnız toplam verir.</p></div></div>';
+    $('[data-kapat]', m).onclick = function () { m.hidden = true; m.innerHTML = ''; document.body.style.overflow = ''; };
   }
   function reklamlarCiz(kap) {
     var l = S.merkez.kampanyalar || [];
@@ -571,15 +694,68 @@
       var d = C.durum(k, bugun()), st = istat(k), resim = k.poster || (k.asil[0] && k.asil[0].yol), hata = false;
       var yer = PROJELER.filter(function (p) { return (k.hedefler[p.id] || []).length || (k.sonuc[p.id] && !k.sonuc[p.id].ok); }).map(function (p) { var s = k.sonuc[p.id], h = s && !s.ok; hata = hata || h; return '<span class="rm-yer' + (h ? ' hata' : '') + '" style="--renk:' + p.renk + '" title="' + esc(h ? s.hata : (k.hedefler[p.id] || []).length + ' yer') + '">' + esc(p.ad) + (h ? ': olmadı' : ' · ' + k.hedefler[p.id].length) + '</span>'; }).join('');
       return '<tr data-id="' + k.id + '"><td>' + (resim ? '<img class="ry-kucukresim" alt="" src="' + esc(C.RAW + resim) + '">' : '') + '</td><td><div class="ry-ad">' + esc(k.ad) + '<small>' + (k.bitis ? 'Bitiş ' + trTarih(k.bitis) : 'Süresiz') + '</small></div></td><td><span class="ry-rozet-durum d-' + d[0] + '">' + d[1] + '</span></td><td><div class="rm-yerler">' + yer + '</div></td><td class="sayi">' + sayi(st.g) + '</td><td class="sayi">' + sayi(st.t) + '</td><td><div class="ry-islem">' +
-        (hata ? '<button class="btn primary" type="button" data-is="dene">Yeniden dene</button>' : '') + '<button class="btn ghost" type="button" data-is="duzenle">Düzenle</button><button class="btn ghost" type="button" data-is="durum">' + (k.aktif ? 'Durdur' : 'Başlat') + '</button><button class="btn ghost" type="button" data-is="sil">Sil</button></div></td></tr>';
+        (hata ? '<button class="btn primary" type="button" data-is="dene">Yeniden dene</button>' : '') + '<button class="btn ghost" type="button" data-is="rapor">Rapor</button><button class="btn ghost" type="button" data-is="duzenle">Düzenle</button><button class="btn ghost" type="button" data-is="durum">' + (k.aktif ? 'Durdur' : 'Başlat') + '</button><button class="btn ghost" type="button" data-is="sil">Sil</button></div></td></tr>';
     }).join('') + '</tbody></table></div></div><p class="ry-ipucu">Sayılar son 30 gündür; SepetMix\'in sayıları kendi uygulamasındaki panelde görünür.</p>';
     $$('[data-is]', kap).forEach(function (b) {
       b.onclick = function () {
         var id = b.closest('tr').dataset.id, asil = S.merkez.kampanyalar.filter(function (x) { return x.id === id; })[0], k = kopya(asil);
+        if (b.dataset.is === 'rapor') return raporAc(asil);
         if (b.dataset.is === 'duzenle') return duzenleyici(asil);
         if (b.dataset.is === 'dene') return ilerleme(k, asil, !!k.siliniyor, 'Yeniden deneniyor');
         if (b.dataset.is === 'durum') { k.aktif = !k.aktif; return ilerleme(k, asil, false, k.aktif ? 'Başlatılıyor' : 'Durduruluyor'); }
         if (confirm('"' + k.ad + '" bütün projelerden kalıcı olarak silinsin mi?')) ilerleme(k, asil, true, 'Siliniyor');
+      };
+    });
+  }
+  // ---------- Reklam verenler ----------
+  // Başvurular reklam sayacında durur. İletişim bilgisi kampanyaya yazılmaz: merkez.json herkese açık depodadır.
+  // Görüşme durumu ayrıntılı panelle ortaktır (localStorage, yalnız bu bilgisayar).
+  var IC = 'netice_reklam_ic';
+  var BASVURU_DURUM = [['', 'Yeni'], ['gorusuluyor', 'Görüşülüyor'], ['anlasildi', 'Anlaşıldı'], ['olumsuz', 'Olumsuz']];
+  function icOku() { var v; try { v = JSON.parse(localStorage.getItem(IC)); } catch (e) { v = null; } v = v || {}; v.k = v.k || {}; v.b = v.b || {}; return v; }
+  function basvuruDurumu(id, durum) { var v = icOku(); if (durum) v.b[id] = durum; else delete v.b[id]; localStorage.setItem(IC, JSON.stringify(v)); }
+  function yeniBasvuru() { var b = icOku().b; return (S.basvurular || []).filter(function (x) { return !b[x.id]; }).length; }
+  function basvuruAl() {
+    return fetch(SAYAC + '/basvurular', { headers: { Authorization: 'Bearer ' + S.anahtar } }).then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+      .then(function (j) { S.basvurular = j.basvurular || []; S.basvuruHata = false; }).catch(function () { S.basvuruHata = true; });
+  }
+  function basvuruYeri(b) {
+    var p = /^([a-z0-9_-]+)\/(site|card|banner)$/.exec(b.alan || '');
+    if (!p) return 'Yer belirtmedi';
+    if (p[2] === 'site') { var a = C.alanBul(proje('site'), p[1]); return 'neticeoptik.com' + (a ? ' · ' + a.ad : ''); }
+    return 'Uygulama içinden başvurdu';
+  }
+  function verenlerCiz(kap) {
+    var l = S.basvurular || [], durum = icOku().b;
+    kap.innerHTML = '<div class="ry-kart-bas"><p class="ry-ipucu">Anlaştığınız firmanın görselini alın, Reklam hazırla\'ya basın; istediğiniz projelerde yayınlansın.</p><div class="ry-islem"><a class="btn ghost" href="/reklam-ver" target="_blank" rel="noopener">Başvuru sayfasını gör</a><button class="btn ghost" type="button" id="b-yenile">Yenile</button></div></div>' +
+      (S.basvuruHata ? '<div class="ry-uyari">Başvurular okunamadı. Biraz sonra Yenile\'ye basın.</div>' : '') +
+      (l.length ? '<div class="ry-basvurular">' + l.map(function (b) {
+        var tel = (b.telefon || '').replace(/[^\d+]/g, ''), wa = tel.replace(/^\+|^00/, '').replace(/^0/, '90');
+        return '<article class="ry-basvuru" data-id="' + esc(b.id) + '"><div class="ry-basvuru-bas"><div><b>' + esc(b.firma || b.ad) + '</b><small>' + esc(b.firma ? b.ad : '') + '</small></div><small>' + new Date(b.zaman).toLocaleString('tr-TR', { dateStyle: 'medium', timeStyle: 'short' }) + '</small></div>' +
+          '<div class="ry-ipucu">' + esc(basvuruYeri(b)) + '</div><p>' + esc(b.mesaj) + '</p><div class="row">' +
+          (b.eposta ? '<a class="btn ghost" href="mailto:' + esc(b.eposta) + '?subject=' + encodeURIComponent('Reklam başvurunuz') + '">E-posta</a>' : '') +
+          (tel ? '<a class="btn ghost" href="tel:' + esc(tel) + '">Ara</a><a class="btn ghost" href="https://wa.me/' + esc(wa) + '" target="_blank" rel="noopener">WhatsApp</a>' : '') +
+          '<select data-bd aria-label="Görüşme durumu">' + BASVURU_DURUM.map(function (d) { return '<option value="' + d[0] + '"' + ((durum[b.id] || '') === d[0] ? ' selected' : '') + '>' + d[1] + '</option>'; }).join('') + '</select>' +
+          '<button class="btn primary" type="button" data-bk>Reklam hazırla</button><button class="btn ghost" type="button" data-bsil>Sil</button></div></article>';
+      }).join('') + '</div>' : S.basvuruHata ? '' : '<div class="ry-kart"><div class="ry-bos">' + (S.basvurular ? 'Henüz başvuru yok. Firmalar neticeoptik.com/reklam-ver sayfasındaki formu doldurunca burada görünür.' : 'Yükleniyor…') + '</div></div>') +
+      '<p class="ry-ipucu">Başvurular 365 gün sonra kendiliğinden silinir. Görüşme durumu yalnız bu bilgisayarda tutulur.</p>';
+    $('#b-yenile').onclick = function (e) { e.target.disabled = true; basvuruAl().then(cizSekme); };
+    $$('.ry-basvuru', kap).forEach(function (el) {
+      var id = el.dataset.id, b = l.filter(function (x) { return x.id === id; })[0];
+      $('[data-bd]', el).onchange = function (e) { basvuruDurumu(id, e.target.value); menuCiz(); };
+      $('[data-bk]', el).onclick = function () {
+        if (!icOku().b[id]) basvuruDurumu(id, 'gorusuluyor');
+        var hedef = {};
+        PROJELER.forEach(function (p) { hedef[p.id] = onerilenYerler(p); });
+        duzenleyici(null, { ad: b.firma ? (b.firma + ' reklamı').slice(0, 80) : '', tanitilan: '', hedefler: hedef });
+      };
+      $('[data-bsil]', el).onclick = function (e) {
+        if (!confirm((b.firma || b.ad) + ' başvurusu kalıcı olarak silinsin mi?')) return;
+        e.target.disabled = true;
+        fetch(SAYAC + '/basvuru/' + id, { method: 'DELETE', headers: { Authorization: 'Bearer ' + S.anahtar } }).then(function (r) {
+          if (!r.ok) throw new Error('Silinemedi (' + r.status + ')');
+          S.basvurular = S.basvurular.filter(function (x) { return x.id !== id; }); basvuruDurumu(id, ''); cizSekme();
+        }).catch(function (er) { e.target.disabled = false; bildir(er.message, true); });
       };
     });
   }
@@ -620,6 +796,7 @@
     PROJELER.forEach(function (p) { if (p.dosya) isler.push(dosyaOku(p.depo, p.dosya).then(function (d) { S.listeler[p.id] = d.veri; }).catch(hata)); });
     isler.push(cookListe().catch(hata).then(function () { S.izin.cook = !!S.cookJeton; if (S.cookJeton) return cook('istatistik', { gun: 30 }).then(function (j) { (j.istatistik || []).forEach(function (x) { S.cookOzet[x.id] = x; }); }).catch(hata); }));
     isler.push(fetch(SAYAC + '/ozet?gun=30', { headers: { Authorization: 'Bearer ' + S.anahtar } }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { S.ozet = j.reklamlar || {}; }).catch(hata));
+    isler.push(basvuruAl());
     isler.forEach(function (i) { i.then(function () { if ($('#modal').hidden && !(document.activeElement && document.activeElement.closest('#icerik form'))) cizSekme(); }); });
   }
   async function girisYap(anahtar, hatirla) {
