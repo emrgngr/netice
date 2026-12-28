@@ -124,6 +124,24 @@ class _KollukTutanakOrnekEkraniState extends State<KollukTutanakOrnekEkrani> {
             ),
           ]),
         ),
+        if (o.olay.isNotEmpty) ...[
+          const SizedBox(height: 10),
+          SCard(
+            key: const ValueKey('ornek-olay'),
+            padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Icon(Icons.auto_stories_rounded, color: c.accInk, size: 22),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(tr('Olay: ne oldu?'), style: TextStyle(color: c.ink, fontWeight: FontWeight.w900)),
+                  const SizedBox(height: 4),
+                  Text(o.olay, style: TextStyle(color: c.ink, fontSize: 14, height: 1.5)),
+                ]),
+              ),
+            ]),
+          ),
+        ],
         if (o.not.isNotEmpty) ...[
           const SizedBox(height: 10),
           SCard(

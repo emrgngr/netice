@@ -350,7 +350,9 @@ Future<void> gorevSec(BuildContext context) => showModalBottomSheet(
             const SizedBox(height: 4),
             Text(tr('Ana sayfa, saha kartları ve çalışma yolu görevine göre düzenlenir.'), style: TextStyle(color: c.sub)),
             const SizedBox(height: 10),
-            for (final r in kollukRolleri)
+            for (final (kume, roller) in gorevKumeleri()) ...[
+              Padding(padding: const EdgeInsets.fromLTRB(4, 12, 4, 6), child: Text(kume, style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800))),
+              for (final r in roller)
               ListTile(
                 key: ValueKey('gorev-${r.id}'),
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
@@ -362,9 +364,14 @@ Future<void> gorevSec(BuildContext context) => showModalBottomSheet(
                 trailing: r.id == secili ? Icon(Icons.check_circle_rounded, color: c.accInk) : null,
                 onTap: () {
                   p.setKollukRol(r.id);
+                  if (r.aday != null) {
+                    p.addExam(r.aday!);
+                    p.setActiveExam(r.aday!);
+                  }
                   Navigator.pop(ctx);
                 },
               ),
+            ],
           ]),
         );
       },

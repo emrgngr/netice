@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:archive/archive.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:netice_sinav/core/delil.dart';
 import 'package:netice_sinav/core/kolluk_ses.dart';
 import 'package:netice_sinav/core/kolluk_tutanak.dart';
 import 'package:netice_sinav/core/kolluk_tutanak_ornek.dart';
@@ -231,6 +232,8 @@ void main() {
         expect(o.degerler.keys.toList(), t.alanlar, reason: '${t.id} / ${o.baslik}');
         expect(o.degerler.values.every((v) => v.trim().isNotEmpty), isTrue, reason: '${t.id} / ${o.baslik}');
         expect(o.not.length, greaterThan(40), reason: '${t.id} / ${o.baslik}: ders notu');
+        expect(o.olay.length, inInclusiveRange(60, 600), reason: '${t.id} / ${o.baslik}: olay hikâyesi');
+        expect(t.kapanisYaz(o.birim), contains('yüksek sesle okunmuş ve okutturulmuş, doğruluğu anlaşıldıktan sonra altı birlikte imzalanmıştır.'));
         expect(o.kurum.isNotEmpty && o.birim.isNotEmpty, isTrue);
         final v = o.sablonaGore(t);
         final m = t.metin(v, birim: o.birim);
@@ -239,6 +242,92 @@ void main() {
         expect(o.belge(t).docx(), isNotEmpty);
       }
     }
+  });
+
+  test('kapanış kalıbı: birim adı bulunma ekiyle, taraflara göre', () {
+    final l = kollukTutanaklari();
+    String k(String id, String birim) => l.firstWhere((t) => t.id == id).kapanisYaz(birim);
+    expect(k('yakalama', 'Asayiş Şube Müdürlüğü'),
+        'Bu tutanak, olay mahallinde gerekli notlar alındıktan sonra Asayiş Şube Müdürlüğünde tarafımızdan tanzim edilerek şüpheli şahsın / şahısların yüzüne karşı yüksek sesle okunmuş ve okutturulmuş, doğruluğu anlaşıldıktan sonra altı birlikte imzalanmıştır.');
+    expect(k('ust', 'Kızılay Polis Merkezi Amirliği'), contains('Kızılay Polis Merkezi Amirliğinde tarafımızdan'));
+    expect(k('ust', 'Trafik Tim Komutanlığı'), contains('Komutanlığında tarafımızdan'));
+    expect(k('ust', 'Merkez Karakol'), contains('Merkez Karakolda tarafımızdan'));
+    expect(k('ust', ''), contains('Polis Merkezi Amirliğinde'));
+    expect(k('nobet', 'X Amirliği'), allOf(contains('tarafların yüzüne karşı'), isNot(contains('olay mahallinde'))));
+    // Resmî formun kendi cümlesi korunur, kalıp ardına gelir.
+    expect(k('resmi_ek_d', 'X Amirliği'), allOf(startsWith('Ceza Muhakemesi Kanununun 147'), endsWith('altı birlikte imzalanmıştır.')));
+  });
+
+  test('delil dökümü: satır, çözme, çizelge ve çıktılar', () async {
+    final m = DelilMetni.coz('Arama yapıldı.\n1) Tornavida; adet: 1 adet; marka: Usta; renk: sarı\n2) Levye; adet: 1 adet; ölçü: 30 cm\nBaşka eşya yok.');
+    expect((m.on, m.son, m.kayitlar.length), ('Arama yapıldı.', 'Başka eşya yok.', 2));
+    expect(m.kayitlar.first[DelilAlani.marka], 'Usta');
+    expect(DelilMetni.coz(m.metin).metin, m.metin);
+    expect(m.cizelge.first, ['No', 'Cinsi ve adedi', 'Marka ve model', 'Renk ve ölçü']);
+    expect(m.cizelge.last, ['2', 'Levye\n1 adet', '–', '30 cm']);
+    // Düz numaralı cümleler döküm sayılmaz.
+    expect(DelilMetni.coz('1) Haklar bildirildi.\n2) Savcıya haber verildi.').kayitlar, isEmpty);
+    // Değerdeki noktalı virgül kaydı bölmez.
+    expect(DelilMetni.coz('1) ${const DelilKaydi('Çanta', {DelilAlani.renk: 'mavi; siyah'}).satir}').kayitlar.single[DelilAlani.renk], 'mavi, siyah');
+
+    final ornek = kollukTutanakOrnekleriCoz(File('assets/kolluk_tutanak/ornekler.json').readAsStringSync());
+    final t = kollukTutanaklari().firstWhere((t) => t.id == 'el_koyma');
+    final b = ornek['el_koyma']!.first.belge(t);
+    final x = XmlDocument.parse(utf8.decode(ZipDecoder().decodeBytes(b.docx()).findFile('word/document.xml')!.content));
+    final yazi = x.findAllElements('w:t').map((e) => e.innerText).join('|');
+    expect(yazi, contains('ÖRNEK-LP-1001'));
+    expect(yazi, contains('Seri no / IMEI'));
+    for (final tb in x.findAllElements('w:tbl')) {
+      final w = tb.findAllElements('w:gridCol').map((g) => int.parse(g.getAttribute('w:w')!)).toList();
+      expect(w.fold<int>(0, (a, c) => a + c), inInclusiveRange(9630, 9638));
+      expect(w.every((g) => g > 400), isTrue);
+    }
+    final font = pw.Font.ttf(File('assets/fonts/extra/PTSerif-Regular.ttf').readAsBytesSync().buffer.asByteData());
+    for (final id in ['el_koyma', 'olay_yeri', 'yer_gosterme', 'nobet']) {
+      final s = kollukTutanaklari().firstWhere((t) => t.id == id);
+      for (final o in ornek[id]!) {
+        expect((await o.belge(s).pdfFontlarla(font, font)).length, greaterThan(1000));
+      }
+    }
+  });
+
+  testWidgets('Delil ekle: form alana numaralı döküm yazar, kart olur, silinir', (tester) async {
+    tester.view.physicalSize = const Size(390 * 3, 1900 * 3);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(ProgressScope(
+      progress: demoProgress(),
+      child: MaterialApp(
+        theme: buildTheme(SinavColors.night),
+        home: Builder(builder: (c) => TextButton(onPressed: () => kollukTutanakAc(c, 'el_koyma'), child: const Text('ac'))),
+      ),
+    ));
+    await tester.tap(find.text('ac'));
+    await tester.pumpAndSettle();
+    const a = 'Eşya / delil (cins, adet, özellik)';
+    final ekle = find.byKey(const ValueKey('delil-ekle-$a'));
+    await tester.scrollUntilVisible(ekle, 250, scrollable: find.byType(Scrollable).first);
+    await tester.ensureVisible(ekle);
+    await tester.pumpAndSettle();
+    await tester.tap(ekle);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Cep telefonu'));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byKey(const ValueKey('delil-marka')), 'Vadi');
+    await tester.enterText(find.byKey(const ValueKey('delil-seri')), '000000000000099');
+    await tester.ensureVisible(find.byKey(const ValueKey('delil-kaydet')));
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    await tester.tap(find.byKey(const ValueKey('delil-kaydet')));
+    await tester.pumpAndSettle();
+    expect(tester.widget<TextField>(find.byKey(const ValueKey('alan-$a'))).controller!.text, '1) Cep telefonu; adet: 1 adet; marka: Vadi; seri no: 000000000000099');
+    expect(find.byKey(const ValueKey('delil-$a-0')), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    await tester.ensureVisible(find.byKey(const ValueKey('delil-sil-$a-0')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('delil-sil-$a-0')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('delil-$a-0')), findsNothing);
   });
 
   testWidgets('örnek tutanak: kart, ders notu ve forma aktarma', (tester) async {
@@ -268,6 +357,9 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('ornek-sec-2')));
     await tester.pumpAndSettle();
     expect(find.textContaining('Gülizar ÖZ'), findsWidgets);
+    expect(find.byKey(const ValueKey('ornek-olay')), findsOneWidget);
+    await tester.ensureVisible(find.byKey(const ValueKey('ornek-aktar')));
+    await tester.pumpAndSettle();
     await tester.tap(find.byKey(const ValueKey('ornek-aktar')));
     await tester.pumpAndSettle();
     expect(find.text('Gülizar ÖZ, T.C. 23523523523'), findsOneWidget);

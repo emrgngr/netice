@@ -595,6 +595,12 @@ class OfficialPapersCard extends StatelessWidget {
       OfficialPaperLink('ÖSYM', 'HMGS', kitapcik, 'https://www.osym.gov.tr/SinavGrubu/Index/19', (e) => e == 'hmgs'),
       OfficialPaperLink('ÖSYM', 'TUS', kitapcik, 'https://www.osym.gov.tr/SinavGrubu/Index/6', (e) => e == 'tus'),
       OfficialPaperLink('ÖSYM', 'DUS', kitapcik, 'https://www.osym.gov.tr/SinavGrubu/Index/9', (e) => e == 'dus'),
+      OfficialPaperLink('ÖSYM', tr('MSÜ (askerî öğrenci)'), tr('2025 temel soru kitapçığı ve cevap anahtarı'),
+          'https://osym.gov.tr/2025msu-sinavi-temel-soru-kitapcigi-ve-cevap-anahtari-yayimlandi', _msu),
+      OfficialPaperLink('ÖSYM', tr('Polis meslek yüksekokulu 2012'), tr('Soru kitapçığı ve cevap anahtarı'),
+          'https://www.osym.gov.tr/TR,591/2012-polis-akademisi-polis-meslek-yuksekokullari-ogrenci-adayligi-sinavi-2012-pmyo-soru-kitapcigi-ile-cevap-anahtarinin-yayimlanmasi-09072012.html', _polis),
+      OfficialPaperLink('ÖSYM', tr('Polis meslek yüksekokulu 2011'), tr('Soru kitapçığı ve cevap anahtarı'),
+          'https://www.osym.gov.tr/TR,6066/2011-pmyo-soru-kitapcigi-ve-cevap-anahtarinin-yayimlanmasi-11072011.html', _polis),
       OfficialPaperLink('MEB', 'LGS', tr('Son LGS soru kitapçıkları ve cevap anahtarları'),
           'https://odsgm.meb.gov.tr/www/lgs-kapsamindaki-merkezi-sinavin-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi/icerik/1678',
           (e) => e == 'lgs'),
@@ -605,6 +611,9 @@ class OfficialPapersCard extends StatelessWidget {
           (e) => e == 'lgs' || e.startsWith('yks_')),
     ];
   }
+
+  static bool _msu(String e) => const {'guv_msu', 'guv_amyo'}.contains(e);
+  static bool _polis(String e) => const {'guv_polis_okullari', 'guv_polis_akademisi'}.contains(e);
 
   /// Bağlantıyı tarayıcıda açar; açılamazsa adresi gösterip kopyalatır.
   static Future<void> open(BuildContext context, String url) async {

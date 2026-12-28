@@ -13,6 +13,11 @@
 //   GET  /t/grup?code=     grup sıralaması; x-netice-owner ile öğretmen panosu
 //   POST /t/grup/gorev     öğretmen: haftalık ödev;  POST /t/grup/cikar  üyeyi çıkar
 //   GET  /t/kurumlar       kurum ligi: grupların haftalık deneme ortalaması
+//   POST /t/yaris/gun      günün (ya da hafta sonunun) bilgi yarışı sonucu → Türkiye sıralaması
+//   GET  /t/yaris/gun      o günün sıralaması
+//   POST /t/yaris/eslesme  "hemen yarış": açık yarışa gir ya da yenisini aç
+//   POST /t/yaris/kur      kodlu arkadaş odası; grup koduyla (öğretmen) sınıf yarışı
+//   POST /t/yaris/katil, /t/yaris/basla, /t/yaris/puan;  GET /t/yaris?code=
 //   GET  /t/yorum?q=       soru altı tartışma (ve "hikaye:<sınav>" başarı hikâyeleri)
 //   POST /t/yorum, /t/yorum/begen, /t/yorum/bildir, /t/yorum/sil
 
@@ -355,6 +360,12 @@ export async function groupGet(env, device, url, request, now = Date.now()) {
     .all();
   const isMember = results.some((r) => r.device === device);
   if (!isMember && !owner) throw new ApiError("not_member", 403);
+  const races = await env.DB
+    .prepare(
+      "SELECT r.code, r.title, r.secs, r.qids, r.starts, r.ends, (SELECT COUNT(*) FROM racers x WHERE x.code = r.code AND x.finished = 1) AS n, (SELECT finished FROM racers y WHERE y.code = r.code AND y.device = ?2) AS mine FROM races r WHERE r.grp = ?1 ORDER BY r.created DESC LIMIT 5",
+    )
+    .bind(code, device)
+    .all();
   const nets = results.filter((r) => r.net !== null && r.net !== undefined).map((r) => r.net);
   return {
     code,
@@ -366,6 +377,7 @@ export async function groupGet(env, device, url, request, now = Date.now()) {
     week,
     mockAvg: nets.length ? nets.reduce((a, b) => a + b, 0) / nets.length : null,
     mockCount: nets.length,
+    races: races.results.map((r) => ({ code: r.code, title: r.title, secs: r.secs, count: JSON.parse(r.qids).length, ends: r.ends, open: r.ends > now, finished: r.n, mine: !!r.mine })),
     members: results.map((r) => {
       const m = { nick: r.nick, xp: r.xp, me: r.device === device, net: r.net ?? null };
       if (owner && r.share) m.stats = JSON.parse(r.stats || "{}");
@@ -402,6 +414,212 @@ export async function institutions(env, url, now = Date.now()) {
     .bind(week, exam)
     .all();
   return { week, ends, groups: results.map((r) => ({ name: r.name, members: r.n, avg: Math.round(r.avg * 100) / 100 })) };
+}
+
+// ---------------------------------------------------------------------------
+// Bilgi yarışması: günün sıralaması, hemen yarış, arkadaş odası, sınıf yarışı.
+// Sorular uygulamadadır; sunucu yalnız soru kimliklerini ve puanları tutar.
+
+const PUBLIC_SEATS = 8;
+const PUBLIC_WAIT = 20000; // rakip bekleme süresi
+const COUNTDOWN = 5000;
+const HOUR = 3600000;
+
+/** Bir soruda alınabilecek en yüksek puan (uygulamadaki puan kuralı, +10 sn joker dahil). */
+const maxPoint = (secs) => Math.floor(((100 + 5 * (secs + 10)) * 15) / 10);
+
+const cleanQids = (v) => {
+  const list = [...new Set(Array.isArray(v) ? v : [])];
+  if (list.length < 3 || list.length > 50) throw new ApiError("bad_race");
+  return list.map(cleanQ);
+};
+const cleanBank = (v) => (typeof v === "string" && /^[a-z0-9]{1,16}$/.test(v) ? v : "");
+const cleanSecs = (v) => (Number(v) === 0 ? 0 : int(v, 5, 120));
+
+/** Gün anahtarı "2026-12-28", hafta sonu yarışı "2026-12-26h" (cumartesinin tarihi). */
+function cleanDay(v, now) {
+  const m = typeof v === "string" ? /^(\d{4}-\d{2}-\d{2})(h?)$/.exec(v) : null;
+  const t = m ? Date.parse(`${m[1]}T00:00:00Z`) : NaN;
+  if (!Number.isFinite(t)) throw new ApiError("bad_day");
+  const age = (now + TR_OFFSET - t) / 86400000;
+  if (age < -1 || age > (m[2] ? 4 : 2)) throw new ApiError("day_over");
+  return v;
+}
+
+async function dayBoard(env, device, day, exam) {
+  const { results } = await env.DB
+    .prepare("SELECT device, nick, score, correct, total FROM race_day WHERE day = ?1 AND exam = ?2 ORDER BY score DESC, created ASC LIMIT 50")
+    .bind(day, exam)
+    .all();
+  const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM race_day WHERE day = ?1 AND exam = ?2").bind(day, exam).first();
+  const mine = await env.DB.prepare("SELECT nick, score, correct, total, created FROM race_day WHERE day = ?1 AND exam = ?2 AND device = ?3").bind(day, exam, device).first();
+  let me = null;
+  if (mine) {
+    const above = await env.DB
+      .prepare("SELECT COUNT(*) AS n FROM race_day WHERE day = ?1 AND exam = ?2 AND (score > ?3 OR (score = ?3 AND created < ?4))")
+      .bind(day, exam, mine.score, mine.created)
+      .first();
+    me = { rank: (above?.n ?? 0) + 1, nick: mine.nick, score: mine.score, correct: mine.correct, total: mine.total };
+  }
+  return { day, count: n?.n ?? 0, me, players: results.map((r) => ({ nick: r.nick, score: r.score, correct: r.correct, total: r.total, me: r.device === device })) };
+}
+
+export async function raceDaySubmit(env, device, body, now = Date.now()) {
+  const exam = cleanExam(body.exam);
+  const nick = cleanNick(body.nick);
+  const day = cleanDay(body.day, now);
+  const total = int(body.total, 1, 50);
+  const correct = int(body.correct, 0, total);
+  const score = int(body.score, 0, correct * maxPoint(cleanSecs(body.secs)));
+  await env.DB
+    .prepare("INSERT OR IGNORE INTO race_day (day, exam, device, nick, score, correct, total, created) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)")
+    .bind(day, exam, device, nick, score, correct, total, now)
+    .run();
+  if (Math.random() < 0.02) await env.DB.prepare("DELETE FROM race_day WHERE created < ?1").bind(now - 40 * 86400000).run();
+  return dayBoard(env, device, day, exam);
+}
+
+export async function raceDayGet(env, device, url, now = Date.now()) {
+  return dayBoard(env, device, cleanDay(url.searchParams.get("day"), now), cleanExam(url.searchParams.get("exam")));
+}
+
+const raceOf = async (env, code) => {
+  const r = await env.DB.prepare("SELECT * FROM races WHERE code = ?1").bind(code).first();
+  if (!r) throw new ApiError("no_race", 404);
+  return r;
+};
+
+/** Yarışın durumu ve sıralaması. Sunucu saati de gider: cihaz saati yanlış olsa da geri sayım doğru işler. */
+async function raceState(env, device, code, now) {
+  const r = await raceOf(env, code);
+  const { results } = await env.DB.prepare("SELECT device, nick, score, correct, done, finished FROM racers WHERE code = ?1 ORDER BY score DESC, at ASC, joined ASC LIMIT 200").bind(code).all();
+  const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM racers WHERE code = ?1").bind(code).first();
+  return {
+    code,
+    kind: r.kind,
+    exam: r.exam,
+    title: r.title,
+    qids: JSON.parse(r.qids),
+    secs: r.secs,
+    host: r.owner === device,
+    starts: r.starts,
+    ends: r.ends,
+    now,
+    count: n?.n ?? 0,
+    players: results.map((x) => ({ nick: x.nick, score: x.score, correct: x.correct, done: x.done, finished: !!x.finished, me: x.device === device })),
+  };
+}
+
+async function raceInsert(env, r, now) {
+  if (Math.random() < 0.02) {
+    await env.DB.prepare("DELETE FROM racers WHERE code IN (SELECT code FROM races WHERE ends < ?1)").bind(now - 14 * 86400000).run();
+    await env.DB.prepare("DELETE FROM races WHERE ends < ?1").bind(now - 14 * 86400000).run();
+  }
+  for (let i = 0; i < 6; i++) {
+    const code = randomCode(6);
+    const q = await env.DB
+      .prepare("INSERT OR IGNORE INTO races (code, kind, exam, bank, grp, title, qids, secs, owner, starts, ends, created) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12)")
+      .bind(code, r.kind, r.exam, r.bank ?? "", r.grp ?? "", r.title ?? "", JSON.stringify(r.qids), r.secs, r.owner, r.starts, r.ends, now)
+      .run();
+    if (q.meta?.changes) return code;
+  }
+  throw new ApiError("busy", 503);
+}
+
+const racerAdd = (env, code, device, nick, now) =>
+  env.DB
+    .prepare("INSERT INTO racers (code, device, nick, joined, at) VALUES (?1, ?2, ?3, ?4, ?4) ON CONFLICT(code, device) DO UPDATE SET nick = ?3")
+    .bind(code, device, nick, now)
+    .run();
+
+/** Hemen yarış: önce rakip bekleyen, yoksa son iki günde oynanmış ve yeri olan yarış; o da yoksa yeni yarış. */
+export async function raceMatch(env, device, body, now = Date.now()) {
+  const exam = cleanExam(body.exam);
+  const nick = cleanNick(body.nick);
+  const bank = cleanBank(body.bank);
+  const qids = cleanQids(body.qids);
+  const secs = cleanSecs(body.secs);
+  const open = await env.DB
+    .prepare(
+      "SELECT r.code, (SELECT COUNT(*) FROM racers x WHERE x.code = r.code) AS n FROM races r WHERE r.kind = 'acik' AND r.exam = ?1 AND r.bank = ?2 AND r.ends > ?3 AND NOT EXISTS (SELECT 1 FROM racers y WHERE y.code = r.code AND y.device = ?4) AND n < ?5 AND n > 0 ORDER BY CASE WHEN r.starts > ?6 THEN 0 ELSE 1 END, r.created DESC LIMIT 1",
+    )
+    .bind(exam, bank, now, device, PUBLIC_SEATS, now + 1500)
+    .first();
+  const code = open?.code ?? (await raceInsert(env, { kind: "acik", exam, bank, qids, secs, owner: device, starts: now + PUBLIC_WAIT, ends: now + 48 * HOUR }, now));
+  await racerAdd(env, code, device, nick, now);
+  return raceState(env, device, code, now);
+}
+
+export async function raceCreate(env, device, body, request, now = Date.now()) {
+  const exam = cleanExam(body.exam);
+  const qids = cleanQids(body.qids);
+  const secs = cleanSecs(body.secs);
+  const title = typeof body.title === "string" && body.title.trim() ? cleanText(body.title, 2, 60) : "";
+  if (body.group) {
+    const grp = cleanCode(body.group);
+    if (!(await ownerOf(env, grp, request))) throw new ApiError("not_owner", 403);
+    const code = await raceInsert(env, { kind: "sinif", exam, grp, title, qids, secs, owner: device, starts: now, ends: now + int(body.hours, 1, 14 * 24) * HOUR }, now);
+    return raceState(env, device, code, now);
+  }
+  const nick = cleanNick(body.nick);
+  const code = await raceInsert(env, { kind: "oda", exam, title, qids, secs, owner: device, starts: 0, ends: now + 24 * HOUR }, now);
+  await racerAdd(env, code, device, nick, now);
+  return raceState(env, device, code, now);
+}
+
+export async function raceJoin(env, device, body, now = Date.now()) {
+  const code = cleanCode(body.code);
+  const nick = cleanNick(body.nick);
+  const r = await raceOf(env, code);
+  const mine = await env.DB.prepare("SELECT done FROM racers WHERE code = ?1 AND device = ?2").bind(code, device).first();
+  if (!mine) {
+    if (r.ends <= now) throw new ApiError("race_over");
+    if (r.kind === "sinif") {
+      const m = await env.DB.prepare("SELECT nick FROM members WHERE code = ?1 AND device = ?2").bind(r.grp, device).first();
+      if (!m) throw new ApiError("not_member", 403);
+    }
+    const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM racers WHERE code = ?1").bind(code).first();
+    if ((n?.n ?? 0) >= (r.kind === "acik" ? PUBLIC_SEATS : r.kind === "oda" ? 100 : 500)) throw new ApiError("race_full");
+  }
+  await racerAdd(env, code, device, nick, now);
+  return raceState(env, device, code, now);
+}
+
+export async function raceStart(env, device, body, now = Date.now()) {
+  const code = cleanCode(body.code);
+  const r = await raceOf(env, code);
+  if (r.owner !== device) throw new ApiError("not_owner", 403);
+  if (!r.starts) await env.DB.prepare("UPDATE races SET starts = ?2 WHERE code = ?1").bind(code, now + COUNTDOWN).run();
+  return raceState(env, device, code, now);
+}
+
+/** Yarış sürerken her cevapta, bitince [finished] ile. Biten yarışın puanı değişmez. */
+export async function raceScore(env, device, body, now = Date.now()) {
+  const code = cleanCode(body.code);
+  const r = await raceOf(env, code);
+  if (!r.starts || r.starts > now + 1500) throw new ApiError("not_started");
+  // Süre dolmadan başlayan bitirebilsin diye bir saat pay.
+  if (r.ends + HOUR < now) throw new ApiError("race_over");
+  const total = JSON.parse(r.qids).length;
+  const done = int(body.done, 0, total);
+  const correct = int(body.correct, 0, done);
+  const score = int(body.score, 0, correct * maxPoint(r.secs));
+  await env.DB
+    .prepare("UPDATE racers SET score = ?3, correct = ?4, done = ?5, finished = ?6, at = ?7 WHERE code = ?1 AND device = ?2 AND finished = 0 AND done <= ?5")
+    .bind(code, device, score, correct, done, body.finished === true ? 1 : 0, now)
+    .run();
+  return raceState(env, device, code, now);
+}
+
+/** Sıralamayı yarışın üyeleri ve sınıf yarışını açan öğretmen görür. */
+export async function raceGet(env, device, url, now = Date.now()) {
+  const code = cleanCode(url.searchParams.get("code"));
+  const s = await raceState(env, device, code, now);
+  if (!s.host) {
+    const me = await env.DB.prepare("SELECT 1 AS v FROM racers WHERE code = ?1 AND device = ?2").bind(code, device).first();
+    if (!me) throw new ApiError("not_member", 403);
+  }
+  return s;
 }
 
 // ---------------------------------------------------------------------------
@@ -475,6 +693,10 @@ export async function route(request, env, now = Date.now()) {
       if (!validDevice) throw new ApiError("bad_device");
       return groupGet(env, device, url, request, now);
     }
+    if (p === "yaris" || p === "yaris/gun") {
+      if (!validDevice) throw new ApiError("bad_device");
+      return p === "yaris" ? raceGet(env, device, url, now) : raceDayGet(env, device, url, now);
+    }
     if (p === "kurumlar") return institutions(env, url, now);
     if (p === "yorum") return commentsGet(env, validDevice ? device : "", url);
     throw new ApiError("not_found", 404);
@@ -508,6 +730,18 @@ export async function route(request, env, now = Date.now()) {
       return groupTask(env, device, body, request, now);
     case "grup/cikar":
       return groupKick(env, device, body, request);
+    case "yaris/gun":
+      return raceDaySubmit(env, device, body, now);
+    case "yaris/eslesme":
+      return raceMatch(env, device, body, now);
+    case "yaris/kur":
+      return raceCreate(env, device, body, request, now);
+    case "yaris/katil":
+      return raceJoin(env, device, body, now);
+    case "yaris/basla":
+      return raceStart(env, device, body, now);
+    case "yaris/puan":
+      return raceScore(env, device, body, now);
     case "yorum":
       return commentAdd(env, device, body, now);
     case "yorum/begen":

@@ -86,74 +86,190 @@ class KollukRol {
   /// Bu role bağlı sınavlar (ilk açılışta rol buradan seçilir).
   final List<String> sinavlar;
 
-  const KollukRol(this.id, {required this.temel, required this.sik, required this.tamamlayici, this.sinavlar = const []});
+  /// Adayın gireceği sınav. Doluysa yol, sınavın kendi dersleriyle kurulur.
+  final String? aday;
+
+  const KollukRol(this.id, {required this.temel, required this.sik, required this.tamamlayici, this.sinavlar = const [], this.aday});
 
   /// Yoldaki konular (uygulamada olmayan kimlikler atlanır).
   List<Topic> konular(List<String> ids) => [for (final id in ids) ?Content.topic(id)];
 
-  List<Topic> get tumKonular => konular([...temel, ...sik, ...tamamlayici]);
+  List<Topic> get tumKonular {
+    final gorulen = <String>{};
+    return [for (final (_, s) in asamalar) for (final t in s.topics) if (gorulen.add(t.id)) t];
+  }
+
+  static final Map<String, List<(YolAsamasi, Subject)>> _asamalar = {};
+
+  /// İlerleme yolunun aşamaları. Görevdeki personelde önce kendi mevzuatı gelir;
+  /// adayda sınavın genel dersleri, kurumun mevzuatı ve mülakat sıralanır.
+  /// Başka teşkilatın mevzuatı yola girmez.
+  List<(YolAsamasi, Subject)> get asamalar => _asamalar[id] ??= () {
+        Subject a(YolAsamasi y, List<Topic> t, int renk) => Subject(id: 'yol_${id}_${y.name}', name: '', color: renk, topics: t);
+        final kurum = [
+          (YolAsamasi.temel, a(YolAsamasi.temel, konular(temel), 0xFFB45309)),
+          (YolAsamasi.sik, a(YolAsamasi.sik, konular(sik), 0xFF1D4ED8)),
+          (YolAsamasi.tamamlayici, a(YolAsamasi.tamamlayici, konular(tamamlayici), 0xFF047857)),
+        ];
+        final genel = <(YolAsamasi, Subject)>[], son = <(YolAsamasi, Subject)>[];
+        if (aday != null) {
+          for (final s in Content.subjectsOf(aday!)) {
+            // Kolluk ve askerî mevzuatın tamamı değil, yukarıda seçilen konuları yoldadır.
+            if (s.topics.isEmpty || s.id.startsWith('kmev_')) continue;
+            (s.id == 'mulakat' || s.id == 'ilkyardim' ? son : genel).add((YolAsamasi.ders, s));
+          }
+        }
+        // Okul sınavlarında genel yetenek ve kültür önce, yalnız mesleki sınavlarda mevzuat önce gelir.
+        final once = genel.length >= 4;
+        return [
+          for (final x in [if (once) ...genel, ...kurum, if (!once) ...genel, ...son])
+            if (x.$2.topics.isNotEmpty) x
+        ];
+      }();
 }
+
+/// Yolun aşama türü; sınav dersleri kendi adıyla görünür.
+enum YolAsamasi { temel, sik, tamamlayici, ders }
+
+/// Önce görevdeki personel, sonra adaylar.
+List<KollukRol> get kollukPersonelRolleri => [for (final r in kollukRolleri) if (r.aday == null) r];
+List<KollukRol> get kollukAdayRolleri => [for (final r in kollukRolleri) if (r.aday != null) r];
+
+const _adayTemel = ['km_cmk', 'km_tck', 'km_adli_kolluk', 'km_toplanti_gosteri', 'km_silah', 'km_6284', 'km_kimlik_bildirme'];
 
 const kollukRolleri = <KollukRol>[
   KollukRol('polis',
       temel: ['km_pvsk', 'km_emniyet_teskilat', 'km_gozalti', 'km_arama', 'km_adli_kolluk', 'km_cmk', 'km_tck'],
       sik: ['km_toplanti_gosteri', 'km_tgy_yonetmelik', 'km_silah', 'km_6284', 'km_cocuk_koruma', 'km_kimlik_bildirme', 'km_ktk', 'km_terorle_mucadele', 'km_uyusturucu', 'km_kabahatler'],
-      tamamlayici: ['km_kolluk_disiplin', 'km_dmk', 'km_etik', 'km_emniyet_rutbe', 'km_kolluk_gozetim', 'km_yukk', 'km_pasaport', 'km_sporda_siddet'],
-      sinavlar: ['guv_ozel_harekat']),
+      tamamlayici: ['km_kolluk_disiplin', 'km_dmk', 'km_etik', 'km_emniyet_rutbe', 'km_kolluk_gozetim', 'km_yukk', 'km_pasaport', 'km_sporda_siddet'],),
   KollukRol('pa_aday',
       temel: ['km_polis_akademisi', 'km_pa_guvenlik_fakultesi', 'km_pvsk', 'km_emniyet_teskilat', 'km_gozalti', 'km_arama'],
       sik: ['km_cmk', 'km_tck', 'km_adli_kolluk', 'km_toplanti_gosteri', 'km_silah', 'km_6284', 'km_kimlik_bildirme'],
       tamamlayici: ['km_pa_amirler', 'km_kolluk_disiplin', 'km_etik', 'km_dmk', 'km_ktk', 'km_terorle_mucadele'],
-      sinavlar: ['guv_polis_akademisi']),
+      sinavlar: ['guv_polis_akademisi'],
+      aday: 'guv_polis_akademisi'),
   KollukRol('po_aday',
       temel: ['km_polis_sinav', 'km_polis_akademisi', 'km_pvsk', 'km_emniyet_teskilat', 'km_gozalti', 'km_arama'],
       sik: ['km_cmk', 'km_tck', 'km_adli_kolluk', 'km_toplanti_gosteri', 'km_silah', 'km_6284', 'km_kimlik_bildirme', 'km_ktk'],
       tamamlayici: ['km_kolluk_disiplin', 'km_etik', 'km_dmk', 'km_terorle_mucadele'],
-      sinavlar: ['guv_polis_okullari']),
+      sinavlar: ['guv_polis_okullari'],
+      aday: 'guv_polis_okullari'),
   KollukRol('pomem_aday',
       temel: ['km_polis_sinav', 'km_polis_akademisi', 'km_pvsk', 'km_emniyet_teskilat', 'km_gozalti', 'km_arama'],
       sik: ['km_cmk', 'km_tck', 'km_adli_kolluk', 'km_toplanti_gosteri', 'km_silah', 'km_6284', 'km_kimlik_bildirme'],
-      tamamlayici: ['km_kolluk_disiplin', 'km_etik', 'km_dmk', 'km_ktk', 'km_terorle_mucadele']),
+      tamamlayici: ['km_kolluk_disiplin', 'km_etik', 'km_dmk', 'km_ktk', 'km_terorle_mucadele'],
+      aday: 'guv_polis_okullari'),
   KollukRol('jandarma',
       temel: ['km_jandarma', 'km_jandarma_yonetmelik', 'km_gozalti', 'km_arama', 'km_adli_kolluk', 'km_cmk'],
       sik: ['km_koy_kanunu', 'km_il_idaresi', 'km_silah', 'km_6284', 'km_kacakcilik', 'km_terorle_mucadele', 'km_ktk', 'km_tck', 'km_zilyetlik'],
-      tamamlayici: ['km_jsga', 'km_tsk_disiplin', 'km_askeri_ceza', 'km_ic_hizmet', 'km_askeri_yasak', 'km_kolluk_disiplin', 'km_kolluk_gozetim'],
-      sinavlar: ['guv_jsga', 'guv_jandarma_astsubay']),
+      tamamlayici: ['km_jsga', 'km_tsk_disiplin', 'km_askeri_ceza', 'km_ic_hizmet', 'km_askeri_yasak', 'km_kolluk_disiplin', 'km_kolluk_gozetim']),
   KollukRol('sahil',
       temel: ['km_sahil_guvenlik', 'km_gozalti', 'km_arama', 'km_adli_kolluk', 'km_cmk'],
       sik: ['km_kacakcilik', 'km_yukk', 'km_yukk_yonetmelik', 'km_insan_ticareti', 'km_pasaport', 'km_uyusturucu', 'km_askeri_yasak', 'km_tck'],
-      tamamlayici: ['km_jsga', 'km_jandarma', 'km_tsk_disiplin', 'km_askeri_ceza', 'km_kolluk_gozetim']),
+      tamamlayici: ['km_jsga', 'km_tsk_disiplin', 'km_askeri_ceza', 'km_kolluk_gozetim']),
   KollukRol('bekci',
       temel: ['km_bekci', 'km_bekci_yonetmelik', 'km_pvsk', 'km_gozalti', 'km_arama'],
       sik: ['km_kimlik_bildirme', 'km_kabahatler', 'km_6284', 'km_cocuk_koruma', 'km_toplanti_gosteri', 'km_silah'],
-      tamamlayici: ['km_emniyet_teskilat', 'km_kolluk_disiplin', 'km_etik', 'km_dmk', 'km_tck'],
-      sinavlar: ['guv_bekci']),
+      tamamlayici: ['km_emniyet_teskilat', 'km_kolluk_disiplin', 'km_etik', 'km_dmk', 'km_tck']),
   KollukRol('ozel_guvenlik',
       temel: ['km_ozel_guvenlik', 'km_ozel_guvenlik_yonetmelik', 'km_arama', 'km_silah', 'km_silah_yonetmelik'],
       sik: ['km_tck', 'km_cmk', 'km_kabahatler', 'km_sporda_siddet', 'km_sporda_siddet_yonetmelik', 'km_kvkk'],
-      tamamlayici: ['km_6284', 'km_etik', 'km_kimlik_bildirme', 'km_sivil_savunma'],
-      sinavlar: ['guv_ozel_guvenlik']),
+      tamamlayici: ['km_6284', 'km_etik', 'km_kimlik_bildirme', 'km_sivil_savunma']),
   KollukRol('tsk',
       temel: ['km_tsk_disiplin', 'km_tsk_personel', 'km_ic_hizmet', 'km_ic_hizmet_yonetmelik', 'km_askeri_ceza'],
       sik: ['km_askeralma', 'km_uzman_erbas', 'km_sozlesmeli_er', 'km_askeri_yasak'],
-      tamamlayici: ['km_jandarma', 'km_terorle_mucadele', 'km_ohal', 'km_sivil_savunma', 'km_dmk'],
-      sinavlar: ['guv_msu', 'guv_amyo', 'guv_uzman_cavus', 'guv_tsk_terfi', 'guv_korucu']),
+      tamamlayici: ['km_terorle_mucadele', 'km_ohal', 'km_sivil_savunma', 'km_dmk'],
+      sinavlar: ['guv_tsk_terfi']),
   KollukRol('gumruk',
       temel: ['km_kacakcilik', 'km_uyusturucu', 'km_aklama', 'km_cmk', 'km_arama'],
       sik: ['km_teror_finansman', 'km_pasaport', 'km_yukk', 'km_insan_ticareti', 'km_tck', 'km_silah'],
-      tamamlayici: ['km_dmk', 'km_mal_bildirimi', 'km_etik', 'km_memur_yargilama'],
-      sinavlar: ['guv_gumruk']),
+      tamamlayici: ['km_dmk', 'km_mal_bildirimi', 'km_etik', 'km_memur_yargilama']),
   KollukRol('infaz',
-      temel: ['km_infaz', 'km_cmk', 'km_tck', 'km_gozalti'],
+      temel: ['km_infaz', 'km_cik_yonetmelik', 'km_cmk', 'km_tck'],
       sik: ['km_cocuk_koruma', 'km_terorle_mucadele', 'km_uyusturucu', 'km_6284', 'km_tanik_koruma'],
-      tamamlayici: ['km_dmk', 'km_etik', 'km_mal_bildirimi', 'km_bilgi_edinme', 'km_dilekce', 'km_memur_yargilama'],
-      sinavlar: ['guv_infaz']),
+      tamamlayici: ['km_dmk', 'km_etik', 'km_mal_bildirimi', 'km_bilgi_edinme', 'km_dilekce', 'km_memur_yargilama']),
+  KollukRol('korucu',
+      temel: ['km_koy_kanunu', 'km_il_idaresi', 'km_silah', 'km_arama', 'km_gozalti'],
+      sik: ['km_terorle_mucadele', 'km_kacakcilik', 'km_kabahatler', 'km_orman'],
+      tamamlayici: ['km_nakdi_tazminat', 'km_teror_zarar', 'km_etik', 'km_ohal']),
   KollukRol('terfi',
       temel: ['km_emniyet_rutbe', 'km_emniyet_teskilat', 'km_kolluk_disiplin', 'km_dmk', 'km_resmi_yazisma', 'km_pa_amirler'],
       sik: ['km_cmk', 'km_tck', 'km_pvsk', 'km_gozalti', 'km_bilgi_edinme', 'km_dilekce', 'km_etik', 'km_mal_bildirimi'],
       tamamlayici: ['km_kolluk_gozetim', 'km_memur_yargilama', 'km_kvkk', 'km_terorle_mucadele'],
       sinavlar: ['guv_komiser_terfi']),
+  // Adaylar
+  KollukRol('ozel_harekat_aday',
+      temel: ['km_pvsk', 'km_emniyet_teskilat', 'km_silah', 'km_gozalti', 'km_arama'],
+      sik: ['km_terorle_mucadele', 'km_toplanti_gosteri', 'km_tgy_yonetmelik', 'km_cmk', 'km_tck'],
+      tamamlayici: ['km_ohal', 'km_kolluk_disiplin', 'km_etik'],
+      sinavlar: ['guv_ozel_harekat'],
+      aday: 'guv_ozel_harekat'),
+  KollukRol('bekci_aday',
+      temel: ['km_bekci', 'km_bekci_yonetmelik', 'km_pvsk', 'km_gozalti', 'km_arama'],
+      sik: ['km_kimlik_bildirme', 'km_kabahatler', 'km_6284', 'km_cocuk_koruma', 'km_silah', 'km_tck'],
+      tamamlayici: ['km_emniyet_teskilat', 'km_kolluk_disiplin', 'km_etik', 'km_dmk'],
+      sinavlar: ['guv_bekci'],
+      aday: 'guv_bekci'),
+  KollukRol('jsga_aday',
+      temel: ['km_jsga', 'km_jandarma', 'km_sahil_guvenlik', 'km_jandarma_yonetmelik'],
+      sik: _adayTemel,
+      tamamlayici: ['km_ic_hizmet', 'km_kolluk_disiplin', 'km_terorle_mucadele'],
+      sinavlar: ['guv_jsga'],
+      aday: 'guv_jsga'),
+  KollukRol('jandarma_aday',
+      temel: ['km_jandarma', 'km_jandarma_yonetmelik', 'km_uzman_erbas', 'km_gozalti', 'km_arama'],
+      sik: ['km_cmk', 'km_tck', 'km_adli_kolluk', 'km_silah', 'km_6284', 'km_koy_kanunu', 'km_kacakcilik'],
+      tamamlayici: ['km_ic_hizmet', 'km_tsk_disiplin', 'km_kolluk_disiplin', 'km_terorle_mucadele'],
+      sinavlar: ['guv_jandarma_astsubay'],
+      aday: 'guv_jandarma_astsubay'),
+  KollukRol('msu_aday',
+      temel: ['km_harp_okullari', 'km_tsk_personel', 'km_ic_hizmet'],
+      sik: ['km_tsk_disiplin', 'km_askeralma'],
+      tamamlayici: ['km_ic_hizmet_yonetmelik', 'km_askeri_ceza'],
+      sinavlar: ['guv_msu'],
+      aday: 'guv_msu'),
+  KollukRol('amyo_aday',
+      temel: ['km_tsk_personel', 'km_ic_hizmet'],
+      sik: ['km_tsk_disiplin', 'km_askeralma'],
+      tamamlayici: ['km_ic_hizmet_yonetmelik', 'km_askeri_ceza'],
+      sinavlar: ['guv_amyo'],
+      aday: 'guv_amyo'),
+  KollukRol('uzman_aday',
+      temel: ['km_uzman_erbas', 'km_sozlesmeli_er', 'km_ic_hizmet', 'km_tsk_disiplin'],
+      sik: ['km_askeralma', 'km_ic_hizmet_yonetmelik', 'km_askeri_yasak'],
+      tamamlayici: ['km_askeri_ceza', 'km_tsk_personel'],
+      sinavlar: ['guv_uzman_cavus'],
+      aday: 'guv_uzman_cavus'),
+  KollukRol('korucu_aday',
+      temel: ['km_koy_kanunu', 'km_il_idaresi', 'km_silah', 'km_arama'],
+      sik: ['km_terorle_mucadele', 'km_kacakcilik', 'km_gozalti'],
+      tamamlayici: ['km_nakdi_tazminat', 'km_etik'],
+      sinavlar: ['guv_korucu'],
+      aday: 'guv_korucu'),
+  KollukRol('ozel_guvenlik_aday',
+      temel: ['km_ozel_guvenlik', 'km_ozel_guvenlik_yonetmelik', 'km_arama', 'km_silah', 'km_silah_yonetmelik'],
+      sik: ['km_tck', 'km_cmk', 'km_kabahatler', 'km_sporda_siddet', 'km_kvkk'],
+      tamamlayici: ['km_6284', 'km_etik', 'km_sivil_savunma'],
+      sinavlar: ['guv_ozel_guvenlik'],
+      aday: 'guv_ozel_guvenlik'),
+  KollukRol('gumruk_aday',
+      temel: ['km_kacakcilik', 'km_uyusturucu', 'km_arama', 'km_aklama'],
+      sik: ['km_cmk', 'km_tck', 'km_pasaport', 'km_yukk', 'km_silah'],
+      tamamlayici: ['km_dmk', 'km_etik', 'km_mal_bildirimi'],
+      sinavlar: ['guv_gumruk'],
+      aday: 'guv_gumruk'),
+  KollukRol('infaz_aday',
+      temel: ['km_infaz', 'km_cik_yonetmelik', 'km_cmk', 'km_tck'],
+      sik: ['km_cocuk_koruma', 'km_uyusturucu', 'km_terorle_mucadele', 'km_6284'],
+      tamamlayici: ['km_dmk', 'km_etik', 'km_bilgi_edinme'],
+      sinavlar: ['guv_infaz'],
+      aday: 'guv_infaz'),
+  KollukRol('itfaiye_aday', temel: [], sik: [], tamamlayici: [], sinavlar: ['guv_itfaiye'], aday: 'guv_itfaiye'),
+  KollukRol('misyon_aday', temel: [], sik: [], tamamlayici: [], sinavlar: ['guv_misyon'], aday: 'guv_misyon'),
 ];
+
+/// Kullanıcının seçtiği ya da etkin sınavından çıkan görev.
+KollukRol gorevOf(String kayitli, String activeExam) => kollukRol(kayitli.isEmpty ? varsayilanRol(activeExam) : kayitli);
 
 KollukRol kollukRol(String id) => kollukRolleri.firstWhere((r) => r.id == id, orElse: () => kollukRolleri.first);
 

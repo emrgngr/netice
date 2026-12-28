@@ -20,6 +20,7 @@ import '../core/kolluk_tutanak.dart';
 import '../core/lesson.dart';
 import '../core/search.dart' show foldSearch, searchWords;
 import '../l10n/l10n.dart';
+import 'delil_ekle.dart';
 import 'kolluk_vaka_screen.dart';
 import 'kolluk_saha_screen.dart';
 import 'kolluk_senaryo_screen.dart';
@@ -504,6 +505,7 @@ Set<String> _tasinanAlanlar() => {
 
 class _TutanakDetayState extends State<_TutanakDetay> {
   late final ctrl = {for (final a in widget.t.alanlar) a: TextEditingController()};
+  late final _delil = delilAlanlari(widget.t);
 
   /// Önceki tutanaktan alınan alanlar (bilgi şeridinde gösterilir).
   final List<String> _alinan = [];
@@ -670,7 +672,7 @@ class _TutanakDetayState extends State<_TutanakDetay> {
           ),
         for (final (b, al) in widget.t.gruplar) ...[
           if (b.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4, bottom: 8), child: Text(b, style: TextStyle(color: c.accInk, fontWeight: FontWeight.w900, fontSize: 13.5))),
-          for (final a in al)
+          for (final a in al) ...[
             Padding(
               padding: const EdgeInsets.only(bottom: 10),
               child: TextField(
@@ -682,6 +684,12 @@ class _TutanakDetayState extends State<_TutanakDetay> {
                 decoration: InputDecoration(labelText: a, suffixIcon: AlanMikrofonu(alan: a, onTap: () => _alanMik(a))),
               ),
             ),
+            if (_delil.contains(a))
+              Padding(
+                padding: const EdgeInsets.only(bottom: 14),
+                child: DelilDokumu(alan: a, ctrl: ctrl[a]!, onChanged: () => setState(() {})),
+              ),
+          ],
         ],
         const SizedBox(height: 4),
         FilledButton.icon(

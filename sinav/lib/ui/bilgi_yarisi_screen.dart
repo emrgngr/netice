@@ -4,13 +4,17 @@ import 'dart:math' as math;
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:share_plus/share_plus.dart';
 
 import '../core/bilgi_yarisi.dart';
+import '../core/community.dart';
 import '../core/flavor.dart';
 import '../core/models.dart';
 import '../core/pro_sinir.dart';
 import '../core/progress.dart';
+import '../core/yaris_hatirlatma.dart';
 import '../l10n/l10n.dart';
+import 'community_screens.dart';
 import 'hap_screen.dart';
 import 'konfeti.dart';
 import 'pro_kilit.dart';
@@ -18,6 +22,8 @@ import 'scope.dart';
 import 'share_card.dart';
 import 'theme.dart';
 import 'widgets.dart';
+
+part 'yaris_odasi_screen.dart';
 
 const _altin = Color(0xFFE9C46A);
 const _koyu = Color(0xFF14203F);
@@ -81,6 +87,13 @@ ButtonStyle _camDugme(BuildContext c) => OutlinedButton.styleFrom(
 // Giriş
 // ---------------------------------------------------------------------------
 
+/// Günlük soru hakkı bittiyse Pro ekranını açar.
+bool _kilitli(BuildContext context) {
+  if (ProSinir.instance.izinVar(Kota.soru)) return false;
+  proKilitAc(context, Kota.soru);
+  return true;
+}
+
 /// Bilgi yarışması girişi: logo, günün yarışı ve serbest yarış.
 class BilgiYarisiScreen extends StatefulWidget {
   const BilgiYarisiScreen({super.key});
@@ -106,20 +119,33 @@ class _BilgiYarisiScreenState extends State<BilgiYarisiScreen> {
     if (_havuz!.isNotEmpty) sure = BilgiYarisi.gunlukSureOf(_havuz!);
   }
 
-  void _oyna(List<Question> sorular, int sure, {String? gun}) =>
-      Navigator.of(context).push(MaterialPageRoute(builder: (_) => YarisScreen(sorular: sorular, sure: sure, gun: gun)));
+  void _oyna(List<Question> sorular, int sure, {String? gun, YarisTuru tur = YarisTuru.serbest, Question? yedek}) =>
+      Navigator.of(context).push(MaterialPageRoute(builder: (_) => YarisScreen(sorular: sorular, sure: sure, gun: gun, tur: tur, yedek: yedek)));
 
   void _gunluk(Progress p) {
     final gun = dayKey(DateTime.now());
-    _oyna(BilgiYarisi.gunun(_havuz!, BilgiYarisi.alan(p), gun), BilgiYarisi.gunlukSureOf(_havuz!), gun: gun);
+    _oyna(BilgiYarisi.gunun(_havuz!, BilgiYarisi.alan(p), gun), BilgiYarisi.gunlukSureOf(_havuz!), gun: gun, tur: YarisTuru.gunluk);
   }
 
+  void _haftaSonu(Progress p, String gun) => _oyna(BilgiYarisi.gunun(_havuz!, BilgiYarisi.alan(p), gun, adet: BilgiYarisi.haftaSonuSoru), BilgiYarisi.gunlukSureOf(_havuz!),
+      gun: gun, tur: YarisTuru.haftaSonu);
+
+  void _merdiven() {
+    if (_kilitli(context)) return;
+    final (sorular, yedek) = BilgiMerdiveni.sec(_havuz!);
+    _oyna(sorular, BilgiYarisi.gunlukSureOf(_havuz!), tur: YarisTuru.merdiven, yedek: yedek);
+  }
+
+  void _yanlislar(Progress p) {
+    final l = BilgiYarisi.yanlislar(p);
+    _oyna(BilgiYarisi.serbest(l, 10), BilgiYarisi.gunlukSureOf(l), tur: YarisTuru.yanlis);
+  }
+
+
   void _serbest() {
-    if (!ProSinir.instance.izinVar(Kota.soru)) {
-      proKilitAc(context, Kota.soru);
-      return;
-    }
-    _oyna(BilgiYarisi.serbest(_havuz!, adet), sure);
+    if (_kilitli(context)) return;
+    final l = BilgiYarisi.serbest(_havuz!, adet + 1);
+    _oyna(l.take(adet).toList(), sure, yedek: l.length > adet ? l.last : null);
   }
 
   @override
@@ -198,6 +224,8 @@ class _BilgiYarisiScreenState extends State<BilgiYarisiScreen> {
                 const SizedBox(height: 4),
                 Text(tr('Bugünkü yarışı bitirdin. Yarın yeni sorular seni bekliyor.'), style: TextStyle(color: Colors.white.withValues(alpha: .82), height: 1.4)),
                 const SizedBox(height: 14),
+                _GunSirasi(gun: dayKey(DateTime.now()), sonuc: bugun, sure: BilgiYarisi.gunlukSureOf(_havuz!)),
+                const SizedBox(height: 10),
                 FilledButton.icon(
                   style: _altinDugme(context),
                   onPressed: () => ShareCardScreen.open(context, ShareKind.yarisma, yaris: bugun, gunluk: true),
@@ -207,6 +235,31 @@ class _BilgiYarisiScreenState extends State<BilgiYarisiScreen> {
               ],
             ]),
           ),
+          const SizedBox(height: 14),
+          const _KullanicilarlaKarti(),
+          const SizedBox(height: 14),
+          _ModKarti(
+            simge: Icons.stairs_rounded,
+            ad: tr('Bilgi merdiveni'),
+            metin: tr('{0} basamak, giderek zorlaşan sorular. Yanlışta son baraja düşersin; istediğin an puanınla çekil.', [BilgiMerdiveni.basamaklar.length]),
+            alt: (p.yarisRekor['$alan:m'] ?? 0) == 0 ? null : tr('Rekorun: {0} puan', [fmtInt(p.yarisRekor['$alan:m']!)]),
+            dugmeKey: const ValueKey('yaris-merdiven'),
+            dugme: tr('Tırmanmaya başla'),
+            onTap: _havuz!.length < BilgiMerdiveni.basamaklar.length ? null : _merdiven,
+          ),
+          const SizedBox(height: 14),
+          _haftaSonuKarti(p, alan),
+          if (BilgiYarisi.yanlislar(p).length case final n when n >= BilgiYarisi.yanlisEnAz) ...[
+            const SizedBox(height: 14),
+            _ModKarti(
+              simge: Icons.replay_circle_filled_rounded,
+              ad: tr('Yanlışlarımla yarış'),
+              metin: tr('Yanlış defterindeki {0} sorudan kişisel bir yarış. Bu kez bilirsen puan senin.', [n]),
+              dugmeKey: const ValueKey('yaris-yanlis'),
+              dugme: tr('Yanlışlarımla yarış'),
+              onTap: () => _yanlislar(p),
+            ),
+          ],
           const SizedBox(height: 14),
           Container(
             padding: const EdgeInsets.all(18),
@@ -231,8 +284,27 @@ class _BilgiYarisiScreenState extends State<BilgiYarisiScreen> {
               ),
             ]),
           ),
+          if (YarisHatirlatma.destekli) ...[const SizedBox(height: 14), const _HatirlatmaKarti()],
         ],
       ]),
+    );
+  }
+
+  Widget _haftaSonuKarti(Progress p, String alan) {
+    final gun = BilgiYarisi.haftaSonu(DateTime.now());
+    final sonuc = gun == null ? null : p.yarisSonucu(gun, '$alan:hs');
+    return _ModKarti(
+      simge: Icons.celebration_rounded,
+      ad: tr('Hafta sonu özel yarışı'),
+      metin: gun == null
+          ? tr('Cumartesi açılır, pazar gece yarısı kapanır: {0} soru, {1} can ve özel rozetler.', [BilgiYarisi.haftaSonuSoru, YarisScreen.haftaSonuCan])
+          : (sonuc == null
+              ? tr('{0} soru, {1} can, tek hak. Pazar gece yarısına kadar açık; rozetler seni bekliyor.', [BilgiYarisi.haftaSonuSoru, YarisScreen.haftaSonuCan])
+              : tr('{0} puan · {1}/{2} doğru', [fmtInt(sonuc.puan), sonuc.dogru, sonuc.toplam])),
+      dugmeKey: const ValueKey('yaris-haftasonu'),
+      dugme: sonuc != null ? tr('Arkadaşına meydan oku') : tr('Hafta sonu yarışına başla'),
+      onTap: gun == null ? null : (sonuc == null ? () => _haftaSonu(p, gun) : () => ShareCardScreen.open(context, ShareKind.yarisma, yaris: sonuc)),
+      ek: sonuc == null ? null : _GunSirasi(gun: gun!, sonuc: sonuc, sure: BilgiYarisi.gunlukSureOf(_havuz!)),
     );
   }
 }
@@ -327,14 +399,42 @@ class YarisScreen extends StatefulWidget {
 
   /// Günün yarışıysa gün (dayKey); serbest yarışta null.
   final String? gun;
-  const YarisScreen({super.key, required this.sorular, required this.sure, this.gun});
+  final YarisTuru tur;
+
+  /// Kullanıcılarla yarışta oda.
+  final YarisOdasi? oda;
+
+  /// "Soruyu değiştir" jokerinin sorusu.
+  final Question? yedek;
+  const YarisScreen({super.key, required this.sorular, required this.sure, this.gun, this.tur = YarisTuru.serbest, this.oda, this.yedek});
+
+  static const haftaSonuCan = 5;
+
+  /// Rekorun tutulduğu alan; yanlışlar ve kullanıcılarla yarış rekora girmez.
+  static String? rekorAlani(Progress p, YarisTuru tur) => switch (tur) {
+        YarisTuru.serbest || YarisTuru.gunluk => BilgiYarisi.alan(p),
+        YarisTuru.haftaSonu => '${BilgiYarisi.alan(p)}:hs',
+        YarisTuru.merdiven => '${BilgiYarisi.alan(p)}:m',
+        YarisTuru.yanlis || YarisTuru.oda => null,
+      };
 
   @override
   State<YarisScreen> createState() => _YarisScreenState();
 }
 
 class _YarisScreenState extends State<YarisScreen> with WidgetsBindingObserver {
-  late final BilgiYarisi y = BilgiYarisi(widget.sorular, sure: widget.sure);
+  late final BilgiYarisi y = widget.tur == YarisTuru.merdiven
+      ? BilgiMerdiveni(widget.sorular, sure: widget.sure, yedek: widget.yedek)
+      : BilgiYarisi(widget.sorular,
+          sure: widget.sure,
+          yedek: widget.yedek,
+          canHakki: switch (widget.tur) { YarisTuru.oda => 0, YarisTuru.haftaSonu => YarisScreen.haftaSonuCan, _ => BilgiYarisi.canSayisi });
+
+  /// Kullanıcılarla yarışta son bilinen sıralama.
+  late YarisOdasi? oda = widget.oda;
+
+  /// Soru hakkından düşen yarışlar (günün yarışı, hafta sonu, yanlışlar ve sınıf yarışı düşmez).
+  bool get _haktan => switch (widget.tur) { YarisTuru.serbest || YarisTuru.merdiven => true, YarisTuru.oda => !widget.oda!.sinif, _ => false };
   final _scroll = ScrollController();
   final _bilgi = GlobalKey();
 
@@ -368,9 +468,9 @@ class _YarisScreenState extends State<YarisScreen> with WidgetsBindingObserver {
   }
 
   void _tik(Timer _) {
-    if (y.cevaplandi || bitti || _arkada) return;
-    // Çıkış sorusu ya da başka bir sayfa üstteyken süre işlemez.
-    if (!(ModalRoute.of(context)?.isCurrent ?? true)) return;
+    if (y.cevaplandi || bitti) return;
+    // Çıkış sorusu ya da başka bir sayfa üstteyken süre işlemez; kullanıcılarla yarışta herkes için işler.
+    if (oda == null && (_arkada || !(ModalRoute.of(context)?.isCurrent ?? true))) return;
     kalan.value = math.max(0, kalan.value - .1);
     if (kalan.value <= .001) _cevapla(null);
   }
@@ -387,31 +487,55 @@ class _YarisScreenState extends State<YarisScreen> with WidgetsBindingObserver {
 
   void _cevapla(int? sik) {
     if (y.cevaplandi || y.elenen.contains(sik)) return;
-    if (widget.gun == null && sik != null) ProSinir.instance.kullan(Kota.soru);
+    if (sik != null && y.ciftDene(sik)) {
+      HapticFeedback.mediumImpact();
+      setState(() {});
+      return;
+    }
+    if (_haktan && sik != null) ProSinir.instance.kullan(Kota.soru);
     late final bool d;
     setState(() => d = y.cevapla(sik, sureli ? kalan.value.ceil() : 0));
     // Süre dolunca soru cevaplanmış sayılmaz; yalnız can gider.
     if (sik != null) ProgressScope.read(context).answer(y.soru, d);
     d ? HapticFeedback.lightImpact() : HapticFeedback.mediumImpact();
     _ses(d ? 'dogru' : 'yanlis');
+    if (oda != null && !oda!.sinif && !y.sonSoru) _puanYolla();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       final b = _bilgi.currentContext;
       if (b != null) Scrollable.ensureVisible(b, alignment: 1, duration: const Duration(milliseconds: 300), alignmentPolicy: ScrollPositionAlignmentPolicy.keepVisibleAtEnd);
     });
   }
 
+  /// Ara puan: diğer yarışmacılar sıralamada görür. Ulaşmazsa sorun değil, bitişte tamamı gider.
+  Future<void> _puanYolla() async {
+    try {
+      final o = await Community.yarisPuan(ProgressScope.read(context), oda!.kod, y.sonuc);
+      if (mounted) setState(() => oda = o);
+    } catch (_) {}
+  }
+
+  void _soruSuresiKur() {
+    _tam = y.soruSuresi.toDouble();
+    kalan.value = _tam;
+  }
+
+  void _cekil() {
+    (y as BilgiMerdiveni).cekildi = true;
+    _ilerle();
+  }
+
   void _ilerle() {
     if (!y.sonSoru) {
       setState(y.sonraki);
-      _tam = widget.sure.toDouble();
-      kalan.value = _tam;
+      _soruSuresiKur();
       if (_scroll.hasClients) _scroll.jumpTo(0);
       return;
     }
     final p = ProgressScope.read(context);
     setState(() {
       bitti = true;
-      rekor = p.yarisBitti(BilgiYarisi.alan(p), y.sonuc, gun: widget.gun);
+      final alan = YarisScreen.rekorAlani(p, widget.tur);
+      if (alan != null) rekor = p.yarisBitti(alan, y.sonuc, gun: widget.gun);
     });
     _saat?.cancel();
     _ses('podyum');
@@ -422,23 +546,25 @@ class _YarisScreenState extends State<YarisScreen> with WidgetsBindingObserver {
       context: context,
       builder: (c) => AlertDialog(
         title: Text(tr('Yarıştan çıkılsın mı?')),
-        content: Text(tr('Bu yarışın puanı kaydedilmez.')),
+        content: Text(oda == null ? tr('Bu yarışın puanı kaydedilmez.') : tr('Şimdiye kadarki puanın sıralamada kalır; bu yarışa yeniden giremezsin.')),
         actions: [
           TextButton(onPressed: () => Navigator.pop(c, true), child: Text(tr('Çık'))),
           FilledButton(onPressed: () => Navigator.pop(c, false), child: Text(tr('Yarışa dön'))),
         ],
       ),
     );
-    if (cik == true && mounted) Navigator.of(context).pop();
+    if (cik != true || !mounted) return;
+    if (oda != null) Community.yarisPuan(ProgressScope.read(context), oda!.kod, y.sonuc, bitti: true).ignore();
+    Navigator.of(context).pop();
   }
 
   @override
   Widget build(BuildContext context) => PopScope(
-        canPop: bitti || y.cevaplar.isEmpty,
+        canPop: bitti || (y.cevaplar.isEmpty && oda == null),
         onPopInvokedWithResult: (oldu, _) {
           if (!oldu) _cik();
         },
-        child: _Sahne(child: bitti ? _Bitis(y: y, gun: widget.gun, rekor: rekor, sure: widget.sure) : _oyun()),
+        child: _Sahne(child: bitti ? _Bitis(y: y, tur: widget.tur, gun: widget.gun, rekor: rekor, sure: widget.sure, oda: oda) : _oyun()),
       );
 
   Widget _oyun() {
@@ -454,10 +580,15 @@ class _YarisScreenState extends State<YarisScreen> with WidgetsBindingObserver {
           ),
           const BrandMark(size: 26),
           const SizedBox(width: 10),
+          if (oda != null)
+            FitText(tr('Sıran: {0}/{1}', [oda!.siram, oda!.kisi]), maxLines: 1, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 16))
+          else if (y is BilgiMerdiveni)
+            FitText(tr('Basamak {0}', [y.sira + 1]), maxLines: 1, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 16))
+          else
           Semantics(
             label: '${tr('Can')}: ${y.can}',
             child: Row(mainAxisSize: MainAxisSize.min, children: [
-              for (var i = 0; i < BilgiYarisi.canSayisi; i++)
+              for (var i = 0; i < y.canHakki; i++)
                 Icon(i < y.can ? Icons.favorite_rounded : Icons.favorite_border_rounded, color: i < y.can ? const Color(0xFFFB7185) : Colors.white54, size: 22),
             ]),
           ),
@@ -474,7 +605,7 @@ class _YarisScreenState extends State<YarisScreen> with WidgetsBindingObserver {
           for (var i = 0; i < y.sorular.length; i++)
             Expanded(
               child: Container(
-                height: 7,
+                height: y is BilgiMerdiveni && BilgiMerdiveni.barajlar.contains(i + 1) ? 13 : 7,
                 margin: EdgeInsets.symmetric(horizontal: y.sorular.length > 20 ? .7 : 1.5),
                 decoration: BoxDecoration(
                   color: i < y.cevaplar.length
@@ -486,6 +617,17 @@ class _YarisScreenState extends State<YarisScreen> with WidgetsBindingObserver {
             ),
         ]),
       ),
+      if (oda != null && oda!.yarismacilar.length > 1)
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
+          child: Wrap(spacing: 6, runSpacing: 6, children: [for (final (i, x) in oda!.yarismacilar.indexed.take(3)) _Rakip(i + 1, x)]),
+        ),
+      if (y is BilgiMerdiveni)
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
+          child: Text(tr('Bu soru {0} puan · barajın {1} puan', [fmtInt(BilgiMerdiveni.basamaklar[y.sira]), fmtInt(BilgiMerdiveni.baraj(y.cevaplandi ? y.sira + (y.cevaplar.last ? 1 : 0) : y.sira))]),
+              style: TextStyle(color: Colors.white.withValues(alpha: .85), fontWeight: FontWeight.w700, fontSize: 13.5)),
+        ),
       Expanded(
         child: SingleChildScrollView(
           controller: _scroll,
@@ -522,45 +664,77 @@ class _YarisScreenState extends State<YarisScreen> with WidgetsBindingObserver {
       Padding(
         padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
         child: y.cevaplandi
-            ? SizedBox(
-                width: double.infinity,
-                child: FilledButton(
-                  key: const ValueKey('yaris-sonraki'),
-                  style: _altinDugme(context),
-                  onPressed: _ilerle,
-                  child: Text(y.sonSoru ? tr('Sonucu gör') : tr('Sıradaki soru')),
-                ),
-              )
-            : Row(children: [
-                Expanded(
-                  child: _Joker(
-                    key: const ValueKey('joker-yari'),
-                    simge: Icons.filter_2_rounded,
-                    ad: tr('Yarı yarıya'),
-                    onTap: y.yariKullanilir ? () => setState(y.yariYariya) : null,
-                  ),
-                ),
-                if (sureli) ...[
-                  const SizedBox(width: 10),
+            ? Row(children: [
+                if (y is BilgiMerdiveni && !y.sonSoru) ...[
                   Expanded(
-                    child: _Joker(
-                      key: const ValueKey('joker-sure'),
-                      simge: Icons.more_time_rounded,
-                      ad: tr('+{0} saniye', [BilgiYarisi.ekSure]),
-                      onTap: y.sureJoker
-                          ? () => setState(() {
-                                y.sureJoker = false;
-                                kalan.value += BilgiYarisi.ekSure;
-                                _tam = math.max(_tam, kalan.value);
-                              })
-                          : null,
+                    child: OutlinedButton(
+                      key: const ValueKey('yaris-cekil'),
+                      style: _camDugme(context),
+                      onPressed: _cekil,
+                      child: Text(tr('Çekil'), textAlign: TextAlign.center),
                     ),
                   ),
+                  const SizedBox(width: 10),
                 ],
-              ]),
+                Expanded(
+                  flex: 2,
+                  child: FilledButton(
+                    key: const ValueKey('yaris-sonraki'),
+                    style: _altinDugme(context),
+                    onPressed: _ilerle,
+                    child: Text(y.sonSoru ? tr('Sonucu gör') : tr('Sıradaki soru'), textAlign: TextAlign.center),
+                  ),
+                ),
+              ])
+            : IntrinsicHeight(
+                child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                  for (final (i, j) in _jokerler.indexed) ...[if (i > 0) const SizedBox(width: 8), Expanded(child: j)],
+                ]),
+              ),
       ),
     ]);
   }
+
+  List<Widget> get _jokerler => [
+        YarisJokeri(
+          key: const ValueKey('joker-yari'),
+          simge: Icons.filter_2_rounded,
+          ad: tr('Yarı yarıya'),
+          onTap: y.yariKullanilir ? () => setState(y.yariYariya) : null,
+        ),
+        YarisJokeri(
+          key: const ValueKey('joker-cift'),
+          simge: Icons.looks_two_rounded,
+          ad: tr('Çift cevap'),
+          acik: y.ciftAcik,
+          onTap: y.ciftKullanilir ? () => setState(y.ciftCevap) : null,
+        ),
+        if (widget.yedek != null)
+          YarisJokeri(
+            key: const ValueKey('joker-degistir'),
+            simge: Icons.swap_horiz_rounded,
+            ad: tr('Soruyu değiştir'),
+            onTap: y.degistirKullanilir
+                ? () => setState(() {
+                      y.degistir();
+                      _soruSuresiKur();
+                    })
+                : null,
+          ),
+        if (sureli)
+          YarisJokeri(
+            key: const ValueKey('joker-sure'),
+            simge: Icons.more_time_rounded,
+            ad: tr('+{0} saniye', [BilgiYarisi.ekSure]),
+            onTap: y.sureJoker
+                ? () => setState(() {
+                      y.sureJoker = false;
+                      kalan.value += BilgiYarisi.ekSure;
+                      _tam = math.max(_tam, kalan.value);
+                    })
+                : null,
+          ),
+      ];
 
   /// Şıklar [en] genişliğindeki karolara en çok iki satırda, kelime bölünmeden sığar mı?
   bool _ikiSutun(Question q, double en) {
@@ -691,16 +865,40 @@ class _HapBilgi extends StatelessWidget {
   }
 }
 
-class _Joker extends StatelessWidget {
+/// Joker düğmesi: simge üstte, adı altta. Kullanılınca soluk kalır.
+class YarisJokeri extends StatelessWidget {
   final IconData simge;
   final String ad;
+  final bool acik;
   final VoidCallback? onTap;
-  const _Joker({super.key, required this.simge, required this.ad, required this.onTap});
+
+  /// Koyu yarışma sahnesinin dışında (normal testte) kullanılan renkler.
+  final Color yazi, zemin;
+  const YarisJokeri({super.key, required this.simge, required this.ad, required this.onTap, this.acik = false, this.yazi = Colors.white, this.zemin = const Color(0x1FFFFFFF)});
 
   @override
-  Widget build(BuildContext context) => Opacity(
-        opacity: onTap == null ? .4 : 1,
-        child: OutlinedButton.icon(style: _camDugme(context), onPressed: onTap, icon: Icon(simge, color: _altin), label: FitText(ad, maxLines: 1)),
+  Widget build(BuildContext context) => Semantics(
+        button: true,
+        enabled: onTap != null,
+        child: Opacity(
+          opacity: onTap == null && !acik ? .4 : 1,
+          child: Material(
+            color: acik ? _altin : zemin,
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16), side: BorderSide(color: yazi.withValues(alpha: .28))),
+            clipBehavior: Clip.antiAlias,
+            child: InkWell(
+              onTap: onTap,
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 8),
+                child: Column(mainAxisSize: MainAxisSize.min, mainAxisAlignment: MainAxisAlignment.center, children: [
+                  Icon(simge, color: acik ? _koyu : (yazi == Colors.white ? _altin : yazi), size: 24),
+                  const SizedBox(height: 3),
+                  Text(ad, textAlign: TextAlign.center, style: TextStyle(color: acik ? _koyu : yazi, fontWeight: FontWeight.w800, fontSize: 12, height: 1.15)),
+                ]),
+              ),
+            ),
+          ),
+        ),
       );
 }
 
@@ -710,18 +908,21 @@ class _Joker extends StatelessWidget {
 
 class _Bitis extends StatelessWidget {
   final BilgiYarisi y;
+  final YarisTuru tur;
   final String? gun;
   final bool rekor;
   final int sure;
-  const _Bitis({required this.y, required this.gun, required this.rekor, required this.sure});
+  final YarisOdasi? oda;
+  const _Bitis({required this.y, required this.tur, required this.gun, required this.rekor, required this.sure, required this.oda});
 
   @override
   Widget build(BuildContext context) {
     final p = ProgressScope.of(context);
     final s = y.sonuc;
-    final alan = BilgiYarisi.alan(p);
-    final seri = p.yarisSerisi(alan);
+    final alan = YarisScreen.rekorAlani(p, tur);
+    final seri = p.yarisSerisi(BilgiYarisi.alan(p));
     final unvan = switch (s.oran) {
+      _ when y is BilgiMerdiveni => tr('{0} basamak çıktın', [(y as BilgiMerdiveni).cikilan]),
       >= .9 => tr('Bilgi ustası'),
       >= .7 => tr('Çok iyi gidiyorsun'),
       >= .4 => tr('Güzel bir başlangıç'),
@@ -738,7 +939,7 @@ class _Bitis extends StatelessWidget {
         Text(unvan, textAlign: TextAlign.center, style: const TextStyle(color: Colors.white, fontSize: 26, fontWeight: FontWeight.w900, height: 1.15)),
         const SizedBox(height: 8),
         Text(fmtInt(s.puan), textAlign: TextAlign.center, style: const TextStyle(color: _altin, fontSize: 60, fontWeight: FontWeight.w900, height: 1.05)),
-        Text(rekor ? tr('Yeni rekor!') : tr('Rekorun: {0} puan', [fmtInt(p.yarisRekor[alan] ?? 0)]),
+        if (alan != null) Text(rekor ? tr('Yeni rekor!') : tr('Rekorun: {0} puan', [fmtInt(p.yarisRekor[alan] ?? 0)]),
             textAlign: TextAlign.center, style: TextStyle(color: Colors.white.withValues(alpha: .85), fontWeight: FontWeight.w700, fontSize: 15.5)),
         const SizedBox(height: 16),
         Center(child: _Kareler(s)),
@@ -750,7 +951,10 @@ class _Bitis extends StatelessWidget {
           const SizedBox(width: 10),
           _Kutu(Icons.local_fire_department_rounded, '$seri', tr('Günlük seri')),
         ]),
-        if (y.can == 0 && s.cevaplar.length < s.toplam) ...[
+        if (tur == YarisTuru.oda) ...[const SizedBox(height: 18), _OdaSonucu(oda: oda!, sonuc: s)],
+        if (gun != null) ...[const SizedBox(height: 18), _GunSirasi(gun: gun!, sonuc: s, sure: sure)],
+        if (tur == YarisTuru.gunluk && YarisHatirlatma.destekli && !p.yarisSoruldu) ...[const SizedBox(height: 14), const _HatirlatmaOnerisi()],
+        if (y.canHakki > 1 && y.can == 0 && s.cevaplar.length < s.toplam) ...[
           const SizedBox(height: 12),
           Text(tr('Canların bitti. Hap kartlarını tekrar edip yeniden dene.'),
               textAlign: TextAlign.center, style: TextStyle(color: Colors.white.withValues(alpha: .85), height: 1.4)),
@@ -758,7 +962,7 @@ class _Bitis extends StatelessWidget {
         const SizedBox(height: 18),
         FilledButton.icon(
           style: _altinDugme(context),
-          onPressed: () => ShareCardScreen.open(context, ShareKind.yarisma, yaris: s, gunluk: gun != null),
+          onPressed: () => ShareCardScreen.open(context, ShareKind.yarisma, yaris: s, gunluk: tur == YarisTuru.gunluk),
           icon: const Icon(Icons.ios_share_rounded),
           label: Text(tr('Arkadaşına meydan oku'), textAlign: TextAlign.center),
         ),
@@ -778,15 +982,20 @@ class _Bitis extends StatelessWidget {
           key: const ValueKey('yaris-tekrar'),
           style: _camDugme(context),
           onPressed: () {
-            if (!ProSinir.instance.izinVar(Kota.soru)) {
-              proKilitAc(context, Kota.soru);
+            if (oda != null) {
+              Navigator.of(context).pop();
               return;
             }
-            Navigator.of(context).pushReplacement(MaterialPageRoute(
-                builder: (_) => YarisScreen(sorular: BilgiYarisi.serbest(BilgiYarisi.havuz(ProgressScope.read(context)), y.sorular.length), sure: sure)));
+            if (tur != YarisTuru.yanlis && _kilitli(context)) return;
+            final havuz = tur == YarisTuru.yanlis ? BilgiYarisi.yanlislar(p) : BilgiYarisi.havuz(p);
+            final ayni = tur == YarisTuru.merdiven || (tur == YarisTuru.yanlis && havuz.length >= BilgiYarisi.yanlisEnAz);
+            final kaynak = tur == YarisTuru.yanlis && !ayni ? BilgiYarisi.havuz(p) : havuz;
+            final (sorular, yedek) = tur == YarisTuru.merdiven ? BilgiMerdiveni.sec(kaynak) : (BilgiYarisi.serbest(kaynak, y.sorular.length), null);
+            Navigator.of(context).pushReplacement(
+                MaterialPageRoute(builder: (_) => YarisScreen(sorular: sorular, sure: sure, tur: ayni ? tur : YarisTuru.serbest, yedek: yedek)));
           },
           icon: const Icon(Icons.replay_rounded),
-          label: Text(gun == null ? tr('Yeniden yarış') : tr('Serbest yarışa devam et'), textAlign: TextAlign.center),
+          label: Text(oda != null ? tr('Yarış salonuna dön') : gun == null ? tr('Yeniden yarış') : tr('Serbest yarışa devam et'), textAlign: TextAlign.center),
         ),
         const SizedBox(height: 4),
         TextButton(
