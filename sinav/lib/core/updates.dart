@@ -26,7 +26,7 @@ const appVersion = '1.0.17';
 /// Netice Kolluk'un kendi mağaza sürümü (tool/kolluk/surum.txt ile aynı olmalı).
 /// Yenilik notları iki uygulamada ortak olduğu için [appVersion] ile izlenir;
 /// ekranda ve hata bildiriminde kullanıcının mağazada gördüğü numara yazılır.
-const kollukSurumu = '1.0.7';
+const kollukSurumu = '1.0.8';
 const gorunenSurum = AppFlavor.kolluk ? kollukSurumu : appVersion;
 
 /// Mağaza ve indirme sayfaları.
