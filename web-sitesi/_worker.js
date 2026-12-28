@@ -22,13 +22,43 @@ async function sosyal() {
   });
 }
 
+// Reklam Merkezi (/yonetim/merkez.html) → Çook Tatlı Hayat'ın reklam yönetim ucu. O uç başka sitelerin
+// tarayıcısından çağrılamadığı için istek buradan geçer. Yalnız uygulama sahibinin GitHub anahtarıyla,
+// yalnız bu sabit adrese; şifre, jeton ve dosyalar saklanmaz, günlüğe yazılmaz.
+const COOK_UC = 'https://www.cooktatlihayat.com/mobil-yonetim/index.php';
+const sahipler = new Map();
+async function sahipMi(anahtar) {
+  if (!/^[A-Za-z0-9_]{20,255}$/.test(anahtar)) return false;
+  const ozet = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(anahtar)))].map((b) => b.toString(16).padStart(2, '0')).join('');
+  if ((sahipler.get(ozet) || 0) > Date.now()) return true;
+  const r = await fetch('https://api.github.com/user', { headers: { authorization: `Bearer ${anahtar}`, 'user-agent': 'netice-site', accept: 'application/vnd.github+json' } });
+  if (!r.ok || String((await r.json()).login).toLowerCase() !== 'emrgngr') return false;
+  sahipler.set(ozet, Date.now() + 10 * 60 * 1000);
+  return true;
+}
+async function yonetimCook(request, url) {
+  const yanit = (durum, hata) => new Response(JSON.stringify({ ok: false, hata }), { status: durum, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
+  if (request.method !== 'POST') return yanit(405, 'Yalnız POST');
+  const kaynak = request.headers.get('Origin');
+  if (kaynak && kaynak !== url.origin) return yanit(403, 'İzin yok');
+  const tur = request.headers.get('Content-Type') || '';
+  if (!tur.startsWith('multipart/form-data')) return yanit(400, 'Geçersiz istek');
+  if (!(await sahipMi((request.headers.get('Authorization') || '').replace(/^Bearer\s+/i, '').trim()))) return yanit(403, 'Yayın anahtarı kabul edilmedi');
+  if (Number(request.headers.get('Content-Length') || 0) > 45 * 1024 * 1024) return yanit(413, 'Dosya çok büyük');
+  try {
+    const r = await fetch(COOK_UC, { method: 'POST', headers: { 'Content-Type': tur }, body: await request.arrayBuffer(), redirect: 'manual' });
+    return new Response(r.body, { status: r.status >= 300 && r.status < 400 ? 502 : r.status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
+  } catch (e) { return yanit(502, 'Çook Tatlı Hayat sunucusuna ulaşılamadı'); }
+}
+
 // Sitenin kendi reklam alanları (reklam.js): yönetim panelinin `reklamlar` dalına
 // yayınladığı reklam/site_reklamlar.json ve görselleri. Sunucu tarafında okunur;
 // ziyaretçinin tarayıcısı GitHub'a bağlanmaz. Liste 2 dk, görseller 1 gün önbellekte.
 const REKLAM_KOK = 'https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/';
 const MEDYA_TUR = { webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', gif: 'image/gif', svg: 'image/svg+xml', mp4: 'video/mp4', webm: 'video/webm' };
-async function siteReklam() {
+async function siteReklam(request) {
   let veri = {};
+  const ulke = (request.cf && request.cf.country) || '';
   try {
     const r = await fetch(REKLAM_KOK + 'site_reklamlar.json', { cf: { cacheTtl: 120, cacheEverything: true } });
     if (r.ok) veri = await r.json();
@@ -36,16 +66,18 @@ async function siteReklam() {
   // Taslak ve durdurulmuş kampanyalar ziyaretçiye gönderilmez; iç notlar ve fiyatlar çıkarılır.
   const kampanyalar = (Array.isArray(veri.kampanyalar) ? veri.kampanyalar : [])
     .filter((k) => k && k.durum === 'aktif')
-    .map(({ not: _n, ucret: _u, iletisim: _i, ...k }) => k);
+    // Ülke hedefi (Reklam Merkezi): Türkçe reklamlar yalnız Türkiye'den gelen ziyaretçiye gider.
+    .filter((k) => !Array.isArray(k.ulkeler) || !k.ulkeler.length || !ulke || k.ulkeler.includes(ulke))
+    .map(({ not: _n, ucret: _u, iletisim: _i, ulkeler: _l, ...k }) => k);
   const out = { ayarlar: veri.ayarlar || {}, alanlar: veri.alanlar || undefined, kampanyalar };
   return new Response(JSON.stringify(out), {
-    headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=120' },
+    headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'private, max-age=120' },
   });
 }
-async function siteReklamMedya(ad, request) {
+async function siteReklamMedya(ad, request, klasor = 'site_medya/') {
   const m = /^[A-Za-z0-9_.-]{1,120}\.([a-z0-9]{2,4})$/.exec(ad);
   if (!m || ad.includes('..') || !MEDYA_TUR[m[1]]) return new Response('Not found', { status: 404 });
-  const r = await fetch(REKLAM_KOK + 'site_medya/' + ad, { cf: { cacheTtl: 86400, cacheEverything: true } });
+  const r = await fetch(REKLAM_KOK + klasor + ad, { cf: { cacheTtl: 86400, cacheEverything: true } });
   if (!r.ok) return new Response('Not found', { status: 404, headers: { 'Cache-Control': 'no-store' } });
   const h = new Headers({ 'Content-Type': MEDYA_TUR[m[1]], 'Cache-Control': 'public, max-age=86400', 'Accept-Ranges': 'bytes', 'X-Content-Type-Options': 'nosniff' });
   if (m[1] === 'svg') h.set('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'");
@@ -118,8 +150,10 @@ export default {
     // yönlendirir; Google dosyayı yönlendirmesiz, tam adıyla görmek ister.
     const url = new URL(request.url);
     if (url.pathname === '/sosyal.json') return sosyal();
-    if (url.pathname === '/site-reklam.json') return siteReklam();
+    if (url.pathname === '/site-reklam.json') return siteReklam(request);
     if (url.pathname === '/yorumlar.json') return yorumlar();
+    if (url.pathname.startsWith('/site-reklam/merkez/')) return siteReklamMedya(url.pathname.slice('/site-reklam/merkez/'.length), request, 'site_merkez/');
+    if (url.pathname === '/yonetim-cook') return yonetimCook(request, url);
     if (url.pathname.startsWith('/site-reklam/medya/')) return siteReklamMedya(url.pathname.slice('/site-reklam/medya/'.length), request);
     if (/^\/google[0-9a-f]+\.html$/.test(url.pathname)) {
       const r = await env.ASSETS.fetch(new Request(new URL(url.pathname.slice(0, -5), url), request));

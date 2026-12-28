@@ -1,0 +1,88 @@
+// Reklam Merkezi kuralları: node --test tool/site/test/merkez.test.mjs
+import test from 'node:test';
+import assert from 'node:assert/strict';
+
+await import('../../../web-sitesi/yonetim/alanlar.js');
+await import('../../../web-sitesi/yonetim/merkez-cekirdek.js');
+const C = globalThis.ReklamCekirdek;
+const SITE = [
+  { id: 'index_ust', sayfaAd: 'Ana sayfa', konumAd: 'Üst bant', aciklama: '', bicim: 'bant' },
+  { id: 'tum_kose', sayfaAd: 'Tüm sayfalar', konumAd: 'Köşe', aciklama: '', bicim: 'kose' },
+];
+const P = C.projeler(globalThis.ReklamAlanlari, SITE);
+const p = (id) => P.find((x) => x.id === id);
+
+function kampanya(ek = {}) {
+  const k = Object.assign(C.yeniKampanya(), {
+    ad: 'Deneme', baglanti: 'https://www.sepetmix.com/', asil: [{ yol: 'x', en: 1280, boy: 720 }],
+    hedefler: { netice: ['ana_sayfa/kart', 'sinav/kart', 'ana_sayfa/serit'], sinav: ['hap/hap_kart'], kolluk: ['ana_sayfa/kart'], site: ['index_ust'], sepetmix: ['vitrin', 'ust'], cook: ['34', '43', '19'] },
+  }, ek);
+  for (const o of C.gerekenOlculer(k, P)) k.dosya[o] = [`reklam/site_merkez/${k.id}_${o}_0.jpg`, `reklam/site_merkez/${k.id}_${o}_1.jpg`];
+  return k;
+}
+
+test('kimlikler her projede ayrıdır ve kampanyaya geri bağlanır', () => {
+  const k = kampanya();
+  assert.match(k.id, C.KID);
+  const idler = P.filter((x) => x.dosya).flatMap((x) => C.kayitlar(k, x).map((r) => r.id));
+  assert.equal(new Set(idler).size, idler.length);
+  for (const id of idler) { assert.equal(C.kampanyaKimligi(id), k.id); assert.match(id, /^[A-Za-z0-9_-]{1,38}$/); }
+  assert.equal(C.kampanyaKimligi('rmxza8h5k'), null);
+});
+
+test('önerilen yerlerin hepsi gerçekten var ve kilitli değil', () => {
+  const site = [...SITE, ...['index_alt', 'ozellikler_ust', 'indir_ust'].map((id) => ({ ...SITE[0], id }))];
+  for (const x of C.projeler(globalThis.ReklamAlanlari, site)) for (const id of x.onerilen) assert.ok(C.alanBul(x, id) && !C.alanBul(x, id).kilit, `${x.id} ${id}`);
+});
+
+test('Türkçe reklam yalnız Türkiye hedefiyle gider', () => {
+  for (const id of ['netice', 'sinav', 'kolluk', 'site']) for (const r of C.kayitlar(kampanya(), p(id))) { assert.deepEqual(r.diller, ['tr']); assert.deepEqual(r.ulkeler, ['TR']); }
+  const [y] = C.kayitlar(kampanya({ dil: 'yabanci', diller: ['en'] }), p('netice'));
+  assert.deepEqual(y.diller, ['en']); assert.equal(y.ulkeler, undefined);
+});
+
+test('uygulamada aynı biçimdeki yerler tek kayıtta toplanır', () => {
+  const l = C.kayitlar(kampanya(), p('netice'));
+  assert.deepEqual(l.map((r) => [r.bicim, r.sayfalar]), [['kart', ['ana_sayfa', 'sinav']], ['serit', ['ana_sayfa']]]);
+  assert.ok(l[0].dosya.startsWith('https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/'));
+});
+
+test('kayan görseller her projenin kendi biçiminde yazılır', () => {
+  const k = kampanya({ tur: 'slider', sure: 5 });
+  const n = C.kayitlar(k, p('netice'))[0], s = C.kayitlar(k, p('site'))[0], m = C.kayitlar(k, p('sepetmix'))[0];
+  assert.equal(n.gorseller.length, 2); assert.equal(n.dosya, n.gorseller[0]); assert.equal(n.sure, 5);
+  assert.equal(s.slaytlar.length, 2); assert.ok(s.slaytlar[0].gorsel.startsWith('merkez/')); assert.ok(s.slaytlar[0].mobil);
+  assert.equal(m.ekler.length, 1);
+});
+
+test('listedeki başka reklamlar, ayarlar ve tanınmayan alanlar korunur', () => {
+  const k = kampanya();
+  const canli = { surum: 2, sunucu: { proje: 'x' }, yeniSurum: { ios: '1' }, alanlar: { ust: { sure: 4 } }, reklamlar: [{ id: 'eski1', bilinmeyen: 7 }, { id: 'eski2' }] };
+  const v1 = C.listeyeIsle(canli, p('sepetmix'), k);
+  assert.deepEqual(v1.reklamlar.slice(0, 2), canli.reklamlar);
+  assert.deepEqual([v1.sunucu, v1.yeniSurum, v1.alanlar], [canli.sunucu, canli.yeniSurum, canli.alanlar]);
+  assert.equal(v1.reklamlar.length, 4);
+  // Düzenleme: aynı kayıt güncellenir, projenin kendi panelinden eklenen ayar kalır, kaldırılan yer silinir.
+  v1.reklamlar[2].siklik = 'her_acilis';
+  const v2 = C.listeyeIsle(v1, p('sepetmix'), Object.assign({}, k, { ad: 'Yeni ad', aktif: false, hedefler: { sepetmix: ['vitrin'] } }));
+  assert.equal(v2.reklamlar.length, 3);
+  assert.deepEqual([v2.reklamlar[2].ad, v2.reklamlar[2].aktif, v2.reklamlar[2].siklik], ['Yeni ad', false, 'her_acilis']);
+  // Silme: yalnız bu kampanya gider.
+  assert.deepEqual(C.listeyeIsle(v2, p('sepetmix'), k, true).reklamlar, canli.reklamlar);
+});
+
+test('ölçü seçimi: yakın oran kırpılır, uzak oran sığdırılır, en uygun kaynak bulunur', () => {
+  const asil = [{ en: 1280, boy: 720 }, { en: 1080, boy: 1920 }];
+  assert.deepEqual(C.enUygun(asil, '16x9').mod, 'kirp');
+  assert.equal(C.enUygun(asil, '9x16').kaynak, 1);
+  assert.equal(C.enUygun(asil, '5x1').mod, 'sigdir');
+  assert.equal(C.enUygun(asil, '5x1', { mod: 'kirp' }).mod, 'kirp');
+});
+
+test('video sınırları projeye göre denetlenir', () => {
+  const k = kampanya({ tur: 'video', asil: [{ en: 1280, boy: 720, boyut: 22 * 1048576, saniye: 70 }] });
+  const h = C.hataBul(k, P);
+  assert.ok(h.some((x) => x.startsWith('neticeoptik.com') && x.includes('20 MB')));
+  assert.ok(h.some((x) => x.startsWith('SepetMix') && x.includes('60 saniye')));
+  assert.ok(!h.some((x) => x.startsWith('Netice Optik')));
+});
