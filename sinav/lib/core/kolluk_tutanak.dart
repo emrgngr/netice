@@ -725,7 +725,7 @@ List<KollukTutanakSablon> kollukTutanaklari() {
     KollukTutanakSablon(
       id: 'cocuk',
       kategori: aile,
-      ad: tr('Suça sürüklenen çocuk / korunma ihtiyacı olan çocuk tutanağı'),
+      ad: tr('Adli süreçteki çocuk / korunma ihtiyacı olan çocuk tutanağı'),
       dayanak: tr('5395 sayılı Çocuk Koruma Kanunu; Çocuk Polisi Hizmetleri Yönetmeliği'),
       alanlar: [t, y, g, tr('Çocuk (ad soyad, doğum tarihi)'), tr('Veli / vasi (iletişim)'), o, tr('Yapılan işlem (savcı, sosyal hizmet)')],
       uzun: {o, tr('Yapılan işlem (savcı, sosyal hizmet)')},

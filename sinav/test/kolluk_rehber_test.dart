@@ -48,7 +48,7 @@ void main() {
   });
 
   testWidgets('kolluk rehberi açılır; arama, rol seçimi ve alt sayfalar çalışır', (tester) async {
-    final p = demoProgress()..setActiveExam('guv_jsga');
+    final p = (demoProgress(fresh: true)..finishOnboarding(selected: ['guv_jsga'], active: 'guv_jsga', target: 75, goal: 40, name: 'Deniz'));
     await tester.pumpWidget(_app(p, const KollukRehberiScreen()));
     await tester.pumpAndSettle();
     expect(find.text('Kolluk rehberi'), findsWidgets);
@@ -78,7 +78,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const ValueKey('rol-karti')));
     await tester.pumpAndSettle();
-    expect(find.text('1. Önce bunlar'), findsOneWidget);
+    expect(find.text('Önce kendi mevzuatın'), findsWidgets);
     expect(find.textContaining('Çarşı ve Mahalle Bekçileri Kanunu'), findsWidgets);
     await tester.pageBack();
     await tester.pumpAndSettle();
@@ -112,7 +112,7 @@ void main() {
   testWidgets('kolluk rehberi gece görünümünde ve telefonda taşmadan açılır', (tester) async {
     final binding = TestWidgetsFlutterBinding.ensureInitialized();
     binding.platformDispatcher.views.first.physicalSize = const Size(390, 2400);
-    final p = demoProgress()..setActiveExam('guv_polis_akademisi');
+    final p = (demoProgress(fresh: true)..finishOnboarding(selected: ['guv_polis_akademisi'], active: 'guv_polis_akademisi', target: 75, goal: 40, name: 'Deniz'));
     await tester.pumpWidget(_app(p, const KollukRehberiScreen(), dark: true));
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);

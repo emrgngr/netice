@@ -424,6 +424,9 @@ class AppStore extends ChangeNotifier {
   /// "Yeni sürüm hazır" uyarısı bu sürüm için kapatıldı.
   String? dismissedUpdate;
 
+  /// Okunan ya da kapatılan mevzuat değişiklikleri.
+  final Set<String> mevzuatGorulen = {};
+
   void markVersionSeen(String v) {
     if (lastSeenVersion == v) return;
     lastSeenVersion = v;
@@ -437,6 +440,12 @@ class AppStore extends ChangeNotifier {
     if (promptedUpdate == v) return;
     promptedUpdate = v;
     _changed();
+  }
+
+  void mevzuatGoruldu(Iterable<String> ids) {
+    final n = mevzuatGorulen.length;
+    mevzuatGorulen.addAll(ids);
+    if (mevzuatGorulen.length != n) _changed();
   }
 
   void dismissUpdate(String v) {
@@ -631,6 +640,7 @@ class AppStore extends ChangeNotifier {
         'promoHiddenUntil': promoHiddenUntil?.toIso8601String(),
         if (lastSeenVersion != null) 'lastSeenVersion': lastSeenVersion,
         if (dismissedUpdate != null) 'dismissedUpdate': dismissedUpdate,
+        if (mevzuatGorulen.isNotEmpty) 'mevzuatGorulen': [...mevzuatGorulen],
         if (promptedUpdate != null) 'promptedUpdate': promptedUpdate,
         'proProduct': proProduct,
         'trialStart': trialStart?.toIso8601String(),
@@ -719,6 +729,7 @@ class AppStore extends ChangeNotifier {
     promoHiddenUntil = DateTime.tryParse('${j['promoHiddenUntil'] ?? ''}') ?? promoHiddenUntil;
     lastSeenVersion = j['lastSeenVersion'] as String? ?? lastSeenVersion;
     dismissedUpdate = j['dismissedUpdate'] as String? ?? dismissedUpdate;
+    mevzuatGorulen.addAll([for (final x in j['mevzuatGorulen'] as List? ?? const []) '$x']);
     promptedUpdate = j['promptedUpdate'] as String? ?? promptedUpdate;
     ratePrompted = j['ratePrompted'] as bool? ?? ratePrompted;
     splashSound = j['splashSound'] as bool? ?? splashSound;

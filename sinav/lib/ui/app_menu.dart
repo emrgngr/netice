@@ -264,8 +264,21 @@ List<MenuGroup> appMenu(BuildContext context) {
       MenuEntry(Icons.language_rounded, tr('Web sitesi'), 'www.neticeoptik.com/sinav',
           (_) => launchUrl(Uri.parse('https://www.neticeoptik.com/sinav'), mode: LaunchMode.externalApplication)),
     ]),
+    neticeAilesiGrubu(),
   ];
   return groups;
+}
+
+/// Ailenin öbür uygulamaları; sayfalarında bütün mağaza bağlantıları vardır.
+MenuGroup neticeAilesiGrubu() {
+  void Function(BuildContext) ac(String adres) => (_) => launchUrl(Uri.parse(adres), mode: LaunchMode.externalApplication);
+  return MenuGroup(Icons.hub_rounded, tr('Netice ailesi'), [
+    MenuEntry(Icons.document_scanner_outlined, 'Netice', tr('Öğretmenler için: optik form okuma, sınav hazırlama ve analiz'), ac('https://www.neticeoptik.com/'), keywords: 'öğretmen optik form okuyucu'),
+    if (AppFlavor.kolluk)
+      MenuEntry(Icons.school_outlined, 'Netice Sınav', tr('Öğrenciler için: konu anlatımı, soru bankası ve denemeler'), ac('https://www.neticeoptik.com/sinav'), keywords: 'kpss yks lgs öğrenci')
+    else
+      MenuEntry(Icons.local_police_outlined, 'Netice Kolluk', tr('Kolluk personeli ve adayları için: mevzuat, tutanak ve sınav'), ac(AppFlavor.kollukSayfasi), keywords: 'polis jandarma bekçi'),
+  ]);
 }
 
 /// Netice Kolluk uygulamasının menüsü: yalnız kolluk personeli için. Öğrenci
@@ -372,6 +385,7 @@ List<MenuGroup> _kollukMenu(BuildContext context) {
       MenuEntry(Icons.language_rounded, tr('Web sitesi'), 'www.neticeoptik.com/netice-kolluk',
           (_) => launchUrl(Uri.parse(AppFlavor.websiteUrl), mode: LaunchMode.externalApplication)),
     ]),
+    neticeAilesiGrubu(),
   ];
 }
 
