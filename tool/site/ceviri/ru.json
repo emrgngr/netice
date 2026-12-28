@@ -280,8 +280,8 @@
   "tr": "Nöbet dağıtımı, mazeret, değişim ve liste"
  },
  "08dddbb026d2fc13": {
-  "c": "Новый даст тот, кто управляет пользователями. Если войти не может никто, нажмите “Я забыл пароль” на компьютере, где установлена программа.",
-  "tr": "O gün kurallara uyan kimse kalmadığı için. Boş yere basınca herkesin neden uygun olmadığını görürsünüz. Birini yine de seçebilir ya da kuralı gevşetebilirsiniz."
+  "tr": "O gün kurallara uyan kimse kalmadığı için. Boş yere basınca herkesin neden uygun olmadığını görürsünüz. Birini yine de seçebilir ya da kuralı gevşetebilirsiniz.",
+  "c": "Потому что в этот день никто не подходил по правилам. Нажмите на пустое место, чтобы увидеть причину по каждому сотруднику. Вы всё равно можете выбрать кого-то или смягчить правило."
  },
  "08e2199f4d837fcf": {
   "c": "600 запросов к ИИ в месяц",
@@ -796,8 +796,8 @@
   "tr": "Raporlar ve görevli hesapları"
  },
  "1dd3f7f210a67b2c": {
-  "c": "Не получит ли новый сотрудник слишком много дежурств?",
-  "tr": "Hangi kurumlar kullanabilir?"
+  "tr": "Hangi kurumlar kullanabilir?",
+  "c": "Каким учреждениям она подходит?"
  },
  "1dd5dfd7a3ece42f": {
   "c": "<a class=\"btn primary\" href=\"#programlar\">Выберите программу</a><a class=\"btn ghost\" href=\"#kurulum\">Как установить?</a>",
@@ -916,8 +916,8 @@
   "tr": "p &lt; 0,30 olan sorular hangi konuda toplanıyor? O konuyu yeniden işleyin."
  },
  "20d15c3a74700f33": {
-  "c": "Можно ли работать на другом языке или в другой стране?",
-  "tr": "Personelin hesabı olmadan da kullanabilir miyiz?"
+  "tr": "Personelin hesabı olmadan da kullanabilir miyiz?",
+  "c": "Можно ли работать без учётных записей для сотрудников?"
  },
  "20fec693bedf80e4": {
   "c": "Основные отчёты",
@@ -1508,8 +1508,8 @@
   "tr": "Netice Sınav logosu"
  },
  "390b7a17085de52e": {
-  "c": "Запишите отсутствие, нажмите на дежурство, выделенное красным, и выберите первого в списке. Если график опубликован, укажите причину.",
-  "tr": "Evet. Ülkeyi seçince hafta sonu ve haftanın ilk günü ona göre gelir. Program on beş dilde kullanılır. Resmî tatilleri takvim dosyasından alır ya da elle eklersiniz."
+  "tr": "Evet. Ülkeyi seçince hafta sonu ve haftanın ilk günü ona göre gelir. Program on beş dilde kullanılır. Resmî tatilleri takvim dosyasından alır ya da elle eklersiniz.",
+  "c": "Да. При выборе страны подстраиваются выходные и первый день недели. Программа работает на пятнадцати языках. Праздники берутся из файла календаря или добавляются вручную."
  },
  "3911f4198b55bb0f": {
   "c": "Нет. Темы, теория, вопросы и пробные тесты бесплатны. Необязательный Pro убирает рекламу, открывает пошаговое решение и студийный голос: 59 TL в месяц, 349 TL в год.",
@@ -1776,8 +1776,8 @@
   "tr": "<span>Cami ve kültür merkezi kitaplığı</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-k\" href=\"kitabe.html\" translate=\"no\">Kitabe</a></span>"
  },
  "456c880bc4e78eac": {
-  "c": "Кто-то выбыл в середине месяца. Что делать?",
-  "tr": "Türkiye dışında kullanılabilir mi?"
+  "tr": "Türkiye dışında kullanılabilir mi?",
+  "c": "Можно ли использовать её за пределами Турции?"
  },
  "4596304a69deef20": {
   "c": "<a href=\"#ogretmen\">Учителям</a>",
@@ -2340,8 +2340,8 @@
   "tr": "Barkod etiketlerini yazdırıp yapıştırın. Ödünç ve iade için kitabı okutmanız yeter."
  },
  "5c71478a80614669": {
-  "c": "Есть ли распознавание лиц или отпечатков?",
-  "tr": "Barkod okuyucu şart mı?"
+  "tr": "Barkod okuyucu şart mı?",
+  "c": "Обязателен ли сканер штрихкодов?"
  },
  "5cb3f3e24ad0877c": {
   "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Mihman\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">Написать в WhatsApp</a>",
@@ -2668,8 +2668,8 @@
   "tr": "KPSS, YKS, LGS, ALES, DGS ve YDS kuralları; netinizi anında bulan ücretsiz araç."
  },
  "69c0d479ad217aa8": {
-  "c": "Мы потеряли код восстановления.",
-  "tr": "Yeni gelen kişiye çok nöbet yazılır mı?"
+  "tr": "Yeni gelen kişiye çok nöbet yazılır mı?",
+  "c": "Не получит ли новый сотрудник слишком много дежурств?"
  },
  "6a1e9c098bc16147": {
   "c": "<b>Коротко</b>Напечатайте бланк в масштабе 100 % на обычном A4, положите на ровную, хорошо освещённую поверхность и держите камеру так, чтобы были видны все четыре угловых квадрата. Netice сам находит, выравнивает и считывает лист, а если не может, называет причину.",
@@ -2944,8 +2944,8 @@
   "tr": "Netice Sınav dershane ve okul"
  },
  "75f13a2a8083a487": {
-  "c": "Нужно ли забирать документ?",
-  "tr": "Kurumumuzun ağı internete kapalı. Program çalışır mı?"
+  "tr": "Kurumumuzun ağı internete kapalı. Program çalışır mı?",
+  "c": "Сеть нашего учреждения не подключена к интернету. Будет ли программа работать?"
  },
  "75fe14082e9625fb": {
   "c": "Для каждого учреждения и отдела, у которого есть библиотека или учащиеся, в любой стране. Netice Kitabe и Netice Künye открываются с вашим названием и логотипом; записи хранятся на компьютере, где они установлены.",
@@ -3004,8 +3004,8 @@
   "tr": "Netice Kitabe ve Netice Künye ilk açılışta kurum ve birim adınızı, logonuzu ve renginizi sorar. Ekranlar ve belgeler bu bilgilerle çıkar; sonradan ayarlardan değiştirirsiniz."
  },
  "774c7ff83cd9ff1c": {
-  "c": "Пропадут ли записи при отключении света?",
-  "tr": "Eski nöbet sayılarımız Excel’de. Hesaba katılır mı?"
+  "tr": "Eski nöbet sayılarımız Excel’de. Hesaba katılır mı?",
+  "c": "Прежние дежурства у нас в Excel. Они учитываются?"
  },
  "775cd4d47c8eab6f": {
   "c": "Доля правильных ответов, трудность и дискриминативность по вопросам в программе Netice для компьютера",
@@ -3292,8 +3292,8 @@
   "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Kurum%20g%C3%B6r%C3%BC%C5%9Fmesi\">Görüşme isteyin</a><a class=\"btn ghost\" href=\"#kimler\">Size uyanı bulun</a>"
  },
  "82d4ea85baeff75f": {
-  "c": "Нет. Его доля считается с даты начала работы.",
-  "tr": "Nöbet ya da vardiya tutulan her yer. Eğitim merkezi, okul, hastane servisi, fabrika, güvenlik birimi, otel ve çağrı merkezi için hazır düzenlerden birini seçip kendinize göre değiştirirsiniz."
+  "tr": "Nöbet ya da vardiya tutulan her yer. Eğitim merkezi, okul, hastane servisi, fabrika, güvenlik birimi, otel ve çağrı merkezi için hazır düzenlerden birini seçip kendinize göre değiştirirsiniz.",
+  "c": "Всем, где есть дежурства или смены. Выберите готовую схему для учебного центра, школы, отделения больницы, завода, службы охраны, гостиницы или колл-центра и измените её под себя."
  },
  "82dddb60467d26a3": {
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Скачать бесплатно</a><a class=\"btn ghost\" href=\"#ornekler\">Образцы бланков</a>",
@@ -4536,8 +4536,8 @@
   "tr": "Her gün gelene her gün form yok"
  },
  "b4c1d7f94cc87197": {
-  "c": "Да, на пятнадцати языках. Страна выбирается в “План дежурств › Выходные и праздники”. Правила о персональных данных в странах разные — обратитесь к юристу.",
-  "tr": "Evet. Nöbeti tek kişi yazıp listeyi yazdırabilir. Hesap, yalnız kişilerin kendi nöbetlerini ekranda görmesi ve istek göndermesi için gerekir."
+  "tr": "Evet. Nöbeti tek kişi yazıp listeyi yazdırabilir. Hesap, yalnız kişilerin kendi nöbetlerini ekranda görmesi ve istek göndermesi için gerekir.",
+  "c": "Да. График может составить и распечатать один человек. Учётная запись нужна только для того, чтобы сотрудник видел свои дежурства на экране и отправлял запросы."
  },
  "b4c719e7c45bec55": {
   "c": "Данные на вашем компьютере, зашифрованы",
@@ -4720,8 +4720,8 @@
   "tr": "Gerçek öğrenci bilgisi girmeden önce ne yapmalıyız?"
  },
  "bac9122e506b15f1": {
-  "c": "Получите новый в “Настройки › Копии и данные” и сразу сделайте копию.",
-  "tr": "Program kimliğin alınmasını istemez. Kimlik görülür, numarası yazılır ve hemen geri verilir. Fotokopi ya da fotoğraf saklanmaz."
+  "tr": "Program kimliğin alınmasını istemez. Kimlik görülür, numarası yazılır ve hemen geri verilir. Fotokopi ya da fotoğraf saklanmaz.",
+  "c": "Нет. Его смотрят, вводят номер и сразу возвращают. Копия или фото не хранятся."
  },
  "bb74f69d7abc8761": {
   "c": "Отсортируйте листы по общему баллу.",
@@ -4816,8 +4816,8 @@
   "tr": "İnternet gerekir mi?"
  },
  "be6d9c1b26e6e3b4": {
-  "c": "Нет. Программа не собирает биометрические данные.",
-  "tr": "Hayır. Kart numarasını elle yazabilirsiniz. Klavye gibi çalışan ve Code 128 okuyan bir okuyucu, ayar yapmadan kullanılabilir."
+  "tr": "Hayır. Kart numarasını elle yazabilirsiniz. Klavye gibi çalışan ve Code 128 okuyan bir okuyucu, ayar yapmadan kullanılabilir.",
+  "c": "Нет, номер можно ввести. Сканер, работающий как клавиатура и читающий Code 128, не требует настройки."
  },
  "bec3df2b221837d2": {
   "c": "Нет. На YDS и e-YDS неверные ответы не снимают верные; нетто равно числу верных ответов.",
@@ -4884,8 +4884,8 @@
   "tr": "<b translate=\"no\">1.990 TL</b><span>yıllık, Türkiye’de</span>"
  },
  "c356cec9b60b4971": {
-  "c": "Мы потеряли код восстановления.",
-  "tr": "Kimliği alıp saklamamız gerekiyor mu?"
+  "tr": "Kimliği alıp saklamamız gerekiyor mu?",
+  "c": "Нужно ли забирать документ?"
  },
  "c36888486cf033d5": {
   "c": "Как приходят обновления программы?",
@@ -5216,8 +5216,8 @@
   "tr": "Okul, kamu kurumu, fabrika, ofis, hastane ve siteler için internetsiz çalışan ziyaretçi kayıt programı: giriş, çıkış, randevu, süreli kart, paket ve tahliye listesi. Hazırlanıyor."
  },
  "d007334a857e4177": {
-  "c": "Сохранённое сразу пишется на диск. Пропадёт только несохранённая форма.",
-  "tr": "Evet. Eski çizelgeleri “Excel’den al” ile yükleyin ya da kişinin sayfasına önceki nöbet sayısını yazın."
+  "tr": "Evet. Eski çizelgeleri “Excel’den al” ile yükleyin ya da kişinin sayfasına önceki nöbet sayısını yazın.",
+  "c": "Да. Загрузите старые графики из Excel или укажите число прежних дежурств на странице сотрудника."
  },
  "d015677b66f66afd": {
   "c": "Теория, выжимки и вопросы с обоснованными ответами",
@@ -5724,8 +5724,8 @@
   "tr": "Excel listesi yetmiyor mu?"
  },
  "e58a2e185cc5ce91": {
-  "c": "Я забыл пароль.",
-  "tr": "Program neden bir yeri boş bıraktı?"
+  "tr": "Program neden bir yeri boş bıraktı?",
+  "c": "Почему программа оставила место пустым?"
  },
  "e5e0c2cd9a68169b": {
   "c": "Последнее обновление: 21 декабря 2026 г. Коротко: Netice не требует аккаунта, не отправляет данные учеников на свой сервер, всё остаётся на вашем устройстве.",
@@ -6144,8 +6144,8 @@
   "tr": "Formu yazdırın, telefonla okutun, analizi ve karneyi paylaşın. Ücretsiz, kayıt gerekmez."
  },
  "f56651586b735df8": {
-  "c": "Обязателен ли сканер штрихкодов?",
-  "tr": "Başka bir ülkede kullanabilir miyiz?"
+  "tr": "Başka bir ülkede kullanabilir miyiz?",
+  "c": "Можно ли использовать программу в другой стране?"
  },
  "f589605b6ed007e7": {
   "c": "У программ есть и приложения для телефона и планшета",
@@ -6160,8 +6160,8 @@
   "tr": "Kendi kütüphanenizin programı gibi"
  },
  "f6244416d85d5e84": {
-  "c": "Нет, номер можно ввести. Сканер, работающий как клавиатура и читающий Code 128, не требует настройки.",
-  "tr": "Evet. “Ayarlar › Kurum” sayfasında ülkeyi seçin. Tarih ve saat yazımı, haftanın ilk günü, kâğıt boyutu ve kimlik belgesi türleri ona göre değişir. Kişisel veri kuralları her ülkede ayrıdır, aydınlatma metnini kendi hukuk biriminize yazdırın."
+  "tr": "Evet. “Ayarlar › Kurum” sayfasında ülkeyi seçin. Tarih ve saat yazımı, haftanın ilk günü, kâğıt boyutu ve kimlik belgesi türleri ona göre değişir. Kişisel veri kuralları her ülkede ayrıdır, aydınlatma metnini kendi hukuk biriminize yazdırın.",
+  "c": "Да. Выберите страну на странице настроек учреждения. От неё зависят запись даты и времени, первый день недели, формат бумаги и виды удостоверений личности. Правила о персональных данных в каждой стране свои, поэтому текст уведомления поручите своему юридическому отделу."
  },
  "f62eb22846a98d32": {
   "c": "Отчёт по экзамену, табели, сравнение классов и многое другое; в PDF.",
@@ -6388,8 +6388,8 @@
   "tr": "Pro ile açılanlar: e-posta ve SMS hatırlatmaları, ayrıntılı istatistik, toplu belge, birden çok bilgisayar ve görevli, okuyucu sayfası."
  },
  "fdb11ec5a0798954": {
-  "c": "Получите новый в “Настройки › Копии и данные” и сразу сделайте копию.",
-  "tr": "Hayır. Payı göreve başlama tarihinden sonra hesaplanır."
+  "tr": "Hayır. Payı göreve başlama tarihinden sonra hesaplanır.",
+  "c": "Нет. Его доля считается с даты начала работы."
  },
  "fdc57bea3dc10b5c": {
   "c": "В обычной классной контрольной средней трудностью считается 0,30–0,70. Выше 0,70 — лёгкий вопрос, ниже 0,30 — трудный. Если цель — отбор, средняя трудность около 0,50 повышает дискриминативность.",
@@ -6530,6 +6530,102 @@
  "27cb791340945fbf": {
   "tr": "Nöbet yazımı ve çizelge",
   "c": "Дежурства и графики"
+ },
+ "a6632d6c4c0d290c": {
+  "tr": "Netice Mihman: giriş, randevu ve kart",
+  "c": "Netice Mihman: вход, встречи и пропуска"
+ },
+ "f4d31ecbf930bee1": {
+  "tr": "Netice Nizam: adil dağıtım ve liste",
+  "c": "Netice Nizam: справедливое распределение и списки"
+ },
+ "eabeba87271b1b2a": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#fiyat\">Fiyat ve lisans</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Загрузить в Microsoft Store</a><a class=\"btn ghost\" href=\"#fiyat\">Цена и лицензия</a>"
+ },
+ "5fd56ffc8fda8686": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Загрузить в Microsoft Store</a>"
+ },
+ "ffb2a8813c7e352c": {
+  "tr": "Microsoft Store’dan kurup 30 gün deneyin. Sorunuz olursa bize yazın.",
+  "c": "Установите программу из Microsoft Store и пробуйте 30 дней. Если появятся вопросы, напишите нам."
+ },
+ "8e0e3719e6ef45d4": {
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Kitabe\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp'tan yazın</a>",
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Kitabe\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">Написать в WhatsApp</a>"
+ },
+ "f579634c808d88e6": {
+  "tr": "Netice Kitabe'yi Microsoft Store'dan indirin",
+  "c": "Загрузить Netice Kitabe в Microsoft Store"
+ },
+ "23ddd67d4152ceb1": {
+  "tr": "Netice Künye'yi Microsoft Store'dan indirin",
+  "c": "Загрузить Netice Künye в Microsoft Store"
+ },
+ "6b141e9239b5d5ef": {
+  "tr": "Netice Mihman'ı Microsoft Store'dan indirin",
+  "c": "Загрузить Netice Mihman в Microsoft Store"
+ },
+ "2c6eec16856a7704": {
+  "tr": "Netice Nizam'ı Microsoft Store'dan indirin",
+  "c": "Загрузить Netice Nizam в Microsoft Store"
+ },
+ "c391e76577e1aece": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#fiyat\">Fiyat ve lisans</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Загрузить в Microsoft Store</a><a class=\"btn ghost\" href=\"#fiyat\">Цена и лицензия</a>"
+ },
+ "bf06915aec5df3bc": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Загрузить в Microsoft Store</a>"
+ },
+ "3daa2b98bb66617a": {
+  "tr": "Okul, kamu kurumu, fabrika, ofis, hastane ve siteler için internetsiz çalışan ziyaretçi kayıt programı: giriş, çıkış, randevu, süreli kart, paket ve tahliye listesi.",
+  "c": "Программа учёта посетителей, работающая без интернета, для школ, госучреждений, заводов, офисов, больниц и жилых комплексов: вход, выход, встречи, долгосрочные пропуска, посылки и список эвакуации."
+ },
+ "c16423403bfaf4a8": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9NRMQ44DKZMS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9NRMQ44DKZMS\" rel=\"noopener\" target=\"_blank\">Загрузить в Microsoft Store</a><a class=\"btn ghost\" href=\"#ekranlar\">Посмотреть экраны</a>"
+ },
+ "2452ad7da00e329d": {
+  "tr": "Pro’nun bütün özelliklerini 30 gün deneyebilirsiniz. Lisans almazsanız ücretsiz sürümle devam edersiniz.",
+  "c": "Все функции Pro можно пробовать 30 дней. Без лицензии вы продолжите работать с бесплатной версией."
+ },
+ "28eb24f46903bcc5": {
+  "tr": "<b translate=\"no\">98,99 USD</b><span>yıllık, diğer ülkelerde</span>",
+  "c": "<b translate=\"no\">98,99 USD</b><span>в год, в других странах</span>"
+ },
+ "fdfd897a3b4558c6": {
+  "tr": "Başlamadan önce",
+  "c": "Прежде чем начать"
+ },
+ "b157e07a5fc5cd51": {
+  "tr": "Kurumunuza uygun olup olmadığına birlikte bakabiliriz.",
+  "c": "Мы можем вместе посмотреть, подходит ли программа вашему учреждению."
+ },
+ "1b967f5e25da2c71": {
+  "tr": "Evet. Program bir bilgisayara kurulur, diğer kapılar kurum ağından tarayıcıyla girer. “Ayarlar › Kurum ağı” sayfasından açılır. Bu, Pro özelliğidir.",
+  "c": "Да. Программа ставится на один компьютер, остальные посты подключаются браузером по сети учреждения. Это функция Pro."
+ },
+ "c2b06b4a4de87c5b": {
+  "tr": "Evet. Bilgisayarlar birbirine yalnız kurum ağı üzerinden bağlanır, kayıtlar ana bilgisayarda kalır. Kurmadan ve ağ erişimini açmadan önce bilgi işlem biriminizin yazılı onayını alın. Pro lisansı Microsoft Store’dan alındığı için ana bilgisayarın lisans alınırken ve denetlenirken internete bağlanması gerekir.",
+  "c": "Да. Компьютеры соединяются только по сети учреждения, записи остаются на главном компьютере. До установки и включения сетевого доступа получите письменное согласие ИТ-отдела. Лицензия Pro покупается в Microsoft Store, поэтому при покупке и проверке лицензии главному компьютеру нужен интернет."
+ },
+ "c14e70725e5c3ac6": {
+  "tr": "Güvenlik, okul, hastane, fabrika ve belediye birimleri için internetsiz çalışan nöbet programı: adil dağıtım, mazeret, değişim onayı ve imzaya hazır liste.",
+  "c": "Программа дежурств, работающая без интернета, для охраны, школ, больниц, заводов и муниципальных служб: справедливое распределение, отсутствия, согласование замен и список, готовый к подписи."
+ },
+ "7e55ae89b99fe787": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9MWBS6WMX8HN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9MWBS6WMX8HN\" rel=\"noopener\" target=\"_blank\">Загрузить в Microsoft Store</a><a class=\"btn ghost\" href=\"#ekranlar\">Посмотреть экраны</a>"
+ },
+ "0aefdad415623b20": {
+  "tr": "<b>Dört program da Microsoft Store’da.</b>",
+  "c": "<b>Все четыре программы доступны в Microsoft Store.</b>"
+ },
+ "97769e735b237ab1": {
+  "tr": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>Bir kapı için ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>Tek bilgisayarda ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a>",
+  "c": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>Бесплатно для одного входа. Попробуйте Pro 30 дней.</span><span class=\"ku-ok\">Чем отличаются бесплатная версия и Pro →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>Бесплатно на одном компьютере. Попробуйте Pro 30 дней.</span><span class=\"ku-ok\">Чем отличаются бесплатная версия и Pro →</span></a>"
  },
  "66c8b2ea46b2560e": {
   "c": "Первые 30 дней открыты все функции Pro, данные карты не нужны. Покупка через Google Play на Android, Apple на iPhone, iPad и Mac и Microsoft Store на Windows.",

@@ -11,6 +11,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../l10n/l10n.dart';
 import 'flavor.dart';
 import 'pro.dart';
+import 'pro_sinir.dart';
 
 /// Güncellemeleri kullanıcıya duyurma (Netice'deki sistemin aynısı):
 /// * "Bu sürümde yenilikler" penceresi: yeni sürüm ilk açıldığında [releaseNotes]
@@ -282,6 +283,7 @@ class UpdateService extends ChangeNotifier with WidgetsBindingObserver {
       _rawNotes = j['notlar'];
       final ps = j['pro_satis'];
       SinavPro.instance.remoteSales = ps == true || (ps is Map && ps[currentPlatform] == true);
+      ProSinir.instance.uzaktan(j['pro_sinir'], currentPlatform);
     } catch (_) {
       // İnternet yok: kart gösterilmez.
     }

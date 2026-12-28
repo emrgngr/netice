@@ -284,8 +284,8 @@
   "tr": "Nöbet dağıtımı, mazeret, değişim ve liste"
  },
  "08dddbb026d2fc13": {
-  "c": "يعطيك من يدير المستخدمين كلمة جديدة. إن تعذر ذلك فاضغط “نسيت كلمة المرور” على الحاسوب المثبت عليه البرنامج.",
-  "tr": "O gün kurallara uyan kimse kalmadığı için. Boş yere basınca herkesin neden uygun olmadığını görürsünüz. Birini yine de seçebilir ya da kuralı gevşetebilirsiniz."
+  "tr": "O gün kurallara uyan kimse kalmadığı için. Boş yere basınca herkesin neden uygun olmadığını görürsünüz. Birini yine de seçebilir ya da kuralı gevşetebilirsiniz.",
+  "c": "لأنه لم يبق في ذلك اليوم من تنطبق عليه القواعد. اضغط المكان الفارغ لترى سبب عدم ملاءمة كل شخص. يمكنك مع ذلك اختيار أحدهم أو تخفيف القاعدة."
  },
  "08e2199f4d837fcf": {
   "c": "600 رصيد ذكاء اصطناعي شهريًا",
@@ -800,8 +800,8 @@
   "tr": "Raporlar ve görevli hesapları"
  },
  "1dd3f7f210a67b2c": {
-  "c": "هل تُكتب للموظف الجديد مناوبات كثيرة؟",
-  "tr": "Hangi kurumlar kullanabilir?"
+  "tr": "Hangi kurumlar kullanabilir?",
+  "c": "ما المؤسسات التي يمكنها استخدامه؟"
  },
  "1dd5dfd7a3ece42f": {
   "c": "<a class=\"btn primary\" href=\"#programlar\">اختر برنامجًا</a><a class=\"btn ghost\" href=\"#kurulum\">كيف تثبّته؟</a>",
@@ -920,8 +920,8 @@
   "tr": "p &lt; 0,30 olan sorular hangi konuda toplanıyor? O konuyu yeniden işleyin."
  },
  "20d15c3a74700f33": {
-  "c": "هل يمكن استخدامه بلغة أخرى أو في بلد آخر؟",
-  "tr": "Personelin hesabı olmadan da kullanabilir miyiz?"
+  "tr": "Personelin hesabı olmadan da kullanabilir miyiz?",
+  "c": "هل يمكن استخدامه دون حسابات للموظفين؟"
  },
  "20fec693bedf80e4": {
   "c": "التقارير الأساسية",
@@ -1516,8 +1516,8 @@
   "tr": "Netice Sınav logosu"
  },
  "390b7a17085de52e": {
-  "c": "سجّل عذره، ثم اضغط المناوبة الظاهرة بالأحمر واختر أول شخص في القائمة. إن كان الجدول منشورًا فاكتب السبب.",
-  "tr": "Evet. Ülkeyi seçince hafta sonu ve haftanın ilk günü ona göre gelir. Program on beş dilde kullanılır. Resmî tatilleri takvim dosyasından alır ya da elle eklersiniz."
+  "tr": "Evet. Ülkeyi seçince hafta sonu ve haftanın ilk günü ona göre gelir. Program on beş dilde kullanılır. Resmî tatilleri takvim dosyasından alır ya da elle eklersiniz.",
+  "c": "نعم. عند اختيار البلد تُضبط عطلة نهاية الأسبوع وأول أيام الأسبوع. يعمل البرنامج بخمس عشرة لغة. تُؤخذ العطل الرسمية من ملف تقويم أو تُضاف يدويًا."
  },
  "3911f4198b55bb0f": {
   "c": "لا. المواضيع والدروس والأسئلة والاختبارات التجريبية مجانية. Pro الاختياري يزيل الإعلانات ويفتح الحلول خطوة بخطوة وصوت الاستوديو: 59 TL شهريًا، و349 TL سنويًا.",
@@ -1784,8 +1784,8 @@
   "tr": "<span>Cami ve kültür merkezi kitaplığı</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-k\" href=\"kitabe.html\" translate=\"no\">Kitabe</a></span>"
  },
  "456c880bc4e78eac": {
-  "c": "تعذّر على أحدهم المناوبة في منتصف الشهر. ماذا أفعل؟",
-  "tr": "Türkiye dışında kullanılabilir mi?"
+  "tr": "Türkiye dışında kullanılabilir mi?",
+  "c": "هل يمكن استخدامه خارج تركيا؟"
  },
  "4596304a69deef20": {
   "c": "<a href=\"#ogretmen\">للمعلمين</a>",
@@ -2344,8 +2344,8 @@
   "tr": "Barkod etiketlerini yazdırıp yapıştırın. Ödünç ve iade için kitabı okutmanız yeter."
  },
  "5c71478a80614669": {
-  "c": "هل يوجد تعرف على الوجه أو البصمة؟",
-  "tr": "Barkod okuyucu şart mı?"
+  "tr": "Barkod okuyucu şart mı?",
+  "c": "هل قارئ الباركود ضروري؟"
  },
  "5cb3f3e24ad0877c": {
   "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Mihman\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">راسلنا على واتساب</a>",
@@ -2672,8 +2672,8 @@
   "tr": "KPSS, YKS, LGS, ALES, DGS ve YDS kuralları; netinizi anında bulan ücretsiz araç."
  },
  "69c0d479ad217aa8": {
-  "c": "فقدنا رمز الاسترداد.",
-  "tr": "Yeni gelen kişiye çok nöbet yazılır mı?"
+  "tr": "Yeni gelen kişiye çok nöbet yazılır mı?",
+  "c": "هل تُكتب للموظف الجديد مناوبات كثيرة؟"
  },
  "6a1e9c098bc16147": {
   "c": "<b>باختصار</b>اطبع الورقة بمقياس 100% على A4 عادي، وضعها على سطح مستوٍ جيد الإضاءة، وأمسك الكاميرا بحيث تظهر مربعات الزوايا الأربعة. يجد Netice الورقة ويقوّمها ويقرؤها بنفسه، ويخبرك بالسبب إن لم يستطع قراءتها.",
@@ -2952,8 +2952,8 @@
   "tr": "Netice Sınav dershane ve okul"
  },
  "75f13a2a8083a487": {
-  "c": "هل يجب الاحتفاظ بالهوية؟",
-  "tr": "Kurumumuzun ağı internete kapalı. Program çalışır mı?"
+  "tr": "Kurumumuzun ağı internete kapalı. Program çalışır mı?",
+  "c": "شبكة مؤسستنا غير متصلة بالإنترنت. هل يعمل البرنامج؟"
  },
  "75fe14082e9625fb": {
   "c": "لكل مؤسسة ووحدة لديها مكتبة أو طلاب في أي بلد. يفتح Netice Kitabe وNetice Künye باسمك وشعارك، وتبقى السجلات على الحاسوب المثبَّتين عليه.",
@@ -3012,8 +3012,8 @@
   "tr": "Netice Kitabe ve Netice Künye ilk açılışta kurum ve birim adınızı, logonuzu ve renginizi sorar. Ekranlar ve belgeler bu bilgilerle çıkar; sonradan ayarlardan değiştirirsiniz."
  },
  "774c7ff83cd9ff1c": {
-  "c": "هل تضيع السجلات عند انقطاع الكهرباء؟",
-  "tr": "Eski nöbet sayılarımız Excel’de. Hesaba katılır mı?"
+  "tr": "Eski nöbet sayılarımız Excel’de. Hesaba katılır mı?",
+  "c": "أعداد المناوبات السابقة لدينا في Excel. هل تُحتسب؟"
  },
  "775cd4d47c8eab6f": {
   "c": "نسب الإجابة الصحيحة والصعوبة والتمييز لكل سؤال في برنامج Netice للحاسوب",
@@ -3300,8 +3300,8 @@
   "c": "<b>الحذف:</b> تُحذف تلقائيًا السجلات التي انتهت مدة حفظها التي تحددها المؤسسة، ويمكن حذفها من داخل البرنامج أيضًا. عند إزالة البرنامج يبقى مجلد السجلات على الحاسوب، وتحذفه أنت."
  },
  "82d4ea85baeff75f": {
-  "c": "لا. تُحسب حصته من تاريخ بدء عمله.",
-  "tr": "Nöbet ya da vardiya tutulan her yer. Eğitim merkezi, okul, hastane servisi, fabrika, güvenlik birimi, otel ve çağrı merkezi için hazır düzenlerden birini seçip kendinize göre değiştirirsiniz."
+  "tr": "Nöbet ya da vardiya tutulan her yer. Eğitim merkezi, okul, hastane servisi, fabrika, güvenlik birimi, otel ve çağrı merkezi için hazır düzenlerden birini seçip kendinize göre değiştirirsiniz.",
+  "c": "كل مكان فيه مناوبات أو ورديات. اختر نظامًا جاهزًا لمركز تدريب أو مدرسة أو قسم في مستشفى أو مصنع أو وحدة أمن أو فندق أو مركز اتصال، ثم عدّله حسب حاجتك."
  },
  "82dddb60467d26a3": {
   "c": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">نزّل مجانًا</a><a class=\"btn ghost\" href=\"#ornekler\">أوراق نموذجية</a>",
@@ -4556,8 +4556,8 @@
   "tr": "Her gün gelene her gün form yok"
  },
  "b4c1d7f94cc87197": {
-  "c": "نعم، بخمس عشرة لغة. اختر البلد في “نظام المناوبات › نهاية الأسبوع والعطل”. تختلف قواعد البيانات الشخصية من بلد إلى آخر، فاستشر الشؤون القانونية.",
-  "tr": "Evet. Nöbeti tek kişi yazıp listeyi yazdırabilir. Hesap, yalnız kişilerin kendi nöbetlerini ekranda görmesi ve istek göndermesi için gerekir."
+  "tr": "Evet. Nöbeti tek kişi yazıp listeyi yazdırabilir. Hesap, yalnız kişilerin kendi nöbetlerini ekranda görmesi ve istek göndermesi için gerekir.",
+  "c": "نعم. يستطيع شخص واحد كتابة المناوبات وطباعة القائمة. لا يلزم الحساب إلا ليرى كل شخص مناوباته على الشاشة ويرسل طلباته."
  },
  "b4c719e7c45bec55": {
   "c": "السجلات على حاسوبك، مشفرة",
@@ -4736,8 +4736,8 @@
   "tr": "Gerçek öğrenci bilgisi girmeden önce ne yapmalıyız?"
  },
  "bac9122e506b15f1": {
-  "c": "خذ رمزاً جديداً من “الإعدادات › النسخ الاحتياطي والبيانات” وأنشئ نسخة احتياطية فوراً.",
-  "tr": "Program kimliğin alınmasını istemez. Kimlik görülür, numarası yazılır ve hemen geri verilir. Fotokopi ya da fotoğraf saklanmaz."
+  "tr": "Program kimliğin alınmasını istemez. Kimlik görülür, numarası yazılır ve hemen geri verilir. Fotokopi ya da fotoğraf saklanmaz.",
+  "c": "لا. تُشاهد ويُكتب رقمها وتُعاد فوراً. لا تُحفظ صورة عنها."
  },
  "bb74f69d7abc8761": {
   "c": "رتّب الأوراق حسب الدرجة الكلية.",
@@ -4832,8 +4832,8 @@
   "tr": "İnternet gerekir mi?"
  },
  "be6d9c1b26e6e3b4": {
-  "c": "لا. لا يجمع البرنامج بيانات حيوية.",
-  "tr": "Hayır. Kart numarasını elle yazabilirsiniz. Klavye gibi çalışan ve Code 128 okuyan bir okuyucu, ayar yapmadan kullanılabilir."
+  "tr": "Hayır. Kart numarasını elle yazabilirsiniz. Klavye gibi çalışan ve Code 128 okuyan bir okuyucu, ayar yapmadan kullanılabilir.",
+  "c": "لا، يمكن كتابة الرقم. يعمل أي قارئ يعمل كلوحة مفاتيح ويقرأ Code 128 دون إعداد."
  },
  "bec3df2b221837d2": {
   "c": "لا. في YDS وe-YDS لا تُلغي الإجابات الخاطئة الصحيحة؛ والصافي يساوي عدد الإجابات الصحيحة.",
@@ -4896,8 +4896,8 @@
   "tr": "<b translate=\"no\">1.990 TL</b><span>yıllık, Türkiye’de</span>"
  },
  "c356cec9b60b4971": {
-  "c": "فقدنا رمز الاسترداد.",
-  "tr": "Kimliği alıp saklamamız gerekiyor mu?"
+  "tr": "Kimliği alıp saklamamız gerekiyor mu?",
+  "c": "هل يجب الاحتفاظ بالهوية؟"
  },
  "c36888486cf033d5": {
   "c": "كيف تصل تحديثات البرنامج؟",
@@ -5228,8 +5228,8 @@
   "tr": "Okul, kamu kurumu, fabrika, ofis, hastane ve siteler için internetsiz çalışan ziyaretçi kayıt programı: giriş, çıkış, randevu, süreli kart, paket ve tahliye listesi. Hazırlanıyor."
  },
  "d007334a857e4177": {
-  "c": "ما تحفظه يُكتب على القرص فوراً. لا يضيع إلا نموذج لم يُحفظ.",
-  "tr": "Evet. Eski çizelgeleri “Excel’den al” ile yükleyin ya da kişinin sayfasına önceki nöbet sayısını yazın."
+  "tr": "Evet. Eski çizelgeleri “Excel’den al” ile yükleyin ya da kişinin sayfasına önceki nöbet sayısını yazın.",
+  "c": "نعم. استورد الجداول القديمة من Excel أو اكتب عدد المناوبات السابقة في صفحة الشخص."
  },
  "d015677b66f66afd": {
   "c": "دروس ومعلومات أساسية وأسئلة بإجابات مشروحة",
@@ -5740,8 +5740,8 @@
   "tr": "Excel listesi yetmiyor mu?"
  },
  "e58a2e185cc5ce91": {
-  "c": "نسيت كلمة المرور.",
-  "tr": "Program neden bir yeri boş bıraktı?"
+  "tr": "Program neden bir yeri boş bıraktı?",
+  "c": "لماذا ترك البرنامج مكانًا فارغًا؟"
  },
  "e5e0c2cd9a68169b": {
   "c": "آخر تحديث: 21 ديسمبر 2026. باختصار: لا يطلب Netice أي حساب، ولا يرسل بيانات الطلاب إلى خادمه، وكل شيء يبقى على جهازك.",
@@ -6164,8 +6164,8 @@
   "tr": "Formu yazdırın, telefonla okutun, analizi ve karneyi paylaşın. Ücretsiz, kayıt gerekmez."
  },
  "f56651586b735df8": {
-  "c": "هل قارئ الباركود ضروري؟",
-  "tr": "Başka bir ülkede kullanabilir miyiz?"
+  "tr": "Başka bir ülkede kullanabilir miyiz?",
+  "c": "هل يمكن استخدامه في بلد آخر؟"
  },
  "f589605b6ed007e7": {
   "c": "للبرامج أيضًا تطبيقات للهاتف والجهاز اللوحي",
@@ -6180,8 +6180,8 @@
   "tr": "Kendi kütüphanenizin programı gibi"
  },
  "f6244416d85d5e84": {
-  "c": "لا، يمكن كتابة الرقم. يعمل أي قارئ يعمل كلوحة مفاتيح ويقرأ Code 128 دون إعداد.",
-  "tr": "Evet. “Ayarlar › Kurum” sayfasında ülkeyi seçin. Tarih ve saat yazımı, haftanın ilk günü, kâğıt boyutu ve kimlik belgesi türleri ona göre değişir. Kişisel veri kuralları her ülkede ayrıdır, aydınlatma metnini kendi hukuk biriminize yazdırın."
+  "tr": "Evet. “Ayarlar › Kurum” sayfasında ülkeyi seçin. Tarih ve saat yazımı, haftanın ilk günü, kâğıt boyutu ve kimlik belgesi türleri ona göre değişir. Kişisel veri kuralları her ülkede ayrıdır, aydınlatma metnini kendi hukuk biriminize yazdırın.",
+  "c": "نعم. اختر البلد في صفحة إعدادات المؤسسة. تتغير تبعًا له كتابة التاريخ والوقت وأول أيام الأسبوع وحجم الورق وأنواع وثائق الهوية. تختلف قواعد البيانات الشخصية من بلد إلى آخر، لذلك اطلب من إدارتكم القانونية كتابة نص الإشعار."
  },
  "f62eb22846a98d32": {
   "c": "تقرير الاختبار وكشوف الدرجات ومقارنة الشُّعب وغير ذلك؛ بصيغة PDF.",
@@ -6408,8 +6408,8 @@
   "tr": "Pro ile açılanlar: e-posta ve SMS hatırlatmaları, ayrıntılı istatistik, toplu belge, birden çok bilgisayar ve görevli, okuyucu sayfası."
  },
  "fdb11ec5a0798954": {
-  "c": "خذ رمزاً جديداً من “الإعدادات › النسخ الاحتياطي والبيانات” وأنشئ نسخة احتياطية فوراً.",
-  "tr": "Hayır. Payı göreve başlama tarihinden sonra hesaplanır."
+  "tr": "Hayır. Payı göreve başlama tarihinden sonra hesaplanır.",
+  "c": "لا. تُحسب حصته من تاريخ بدء عمله."
  },
  "fdc57bea3dc10b5c": {
   "c": "في اختبار صف عام، تُعدّ القيمة من 0.30 إلى 0.70 صعوبة متوسطة. فوق 0.70 سؤال سهل، وتحت 0.30 سؤال صعب. إذا كان الهدف الانتقاء، فإن متوسط صعوبة حول 0.50 يزيد التمييز.",
@@ -6550,6 +6550,102 @@
  "27cb791340945fbf": {
   "tr": "Nöbet yazımı ve çizelge",
   "c": "المناوبات والجداول"
+ },
+ "a6632d6c4c0d290c": {
+  "tr": "Netice Mihman: giriş, randevu ve kart",
+  "c": "Netice Mihman: الدخول والمواعيد والبطاقات"
+ },
+ "f4d31ecbf930bee1": {
+  "tr": "Netice Nizam: adil dağıtım ve liste",
+  "c": "Netice Nizam: توزيع عادل وقوائم"
+ },
+ "eabeba87271b1b2a": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#fiyat\">Fiyat ve lisans</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">حمّله من Microsoft Store</a><a class=\"btn ghost\" href=\"#fiyat\">السعر والترخيص</a>"
+ },
+ "5fd56ffc8fda8686": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9P991P83QBBS\" rel=\"noopener\" target=\"_blank\">حمّله من Microsoft Store</a>"
+ },
+ "ffb2a8813c7e352c": {
+  "tr": "Microsoft Store’dan kurup 30 gün deneyin. Sorunuz olursa bize yazın.",
+  "c": "ثبّته من Microsoft Store وجرّبه لمدة 30 يومًا. وإن كان لديك سؤال فاكتب إلينا."
+ },
+ "8e0e3719e6ef45d4": {
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Kitabe\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp'tan yazın</a>",
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Kitabe\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">راسلنا على واتساب</a>"
+ },
+ "f579634c808d88e6": {
+  "tr": "Netice Kitabe'yi Microsoft Store'dan indirin",
+  "c": "حمّل Netice Kitabe من Microsoft Store"
+ },
+ "23ddd67d4152ceb1": {
+  "tr": "Netice Künye'yi Microsoft Store'dan indirin",
+  "c": "حمّل Netice Künye من Microsoft Store"
+ },
+ "6b141e9239b5d5ef": {
+  "tr": "Netice Mihman'ı Microsoft Store'dan indirin",
+  "c": "حمّل Netice Mihman من Microsoft Store"
+ },
+ "2c6eec16856a7704": {
+  "tr": "Netice Nizam'ı Microsoft Store'dan indirin",
+  "c": "حمّل Netice Nizam من Microsoft Store"
+ },
+ "c391e76577e1aece": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#fiyat\">Fiyat ve lisans</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">حمّله من Microsoft Store</a><a class=\"btn ghost\" href=\"#fiyat\">السعر والترخيص</a>"
+ },
+ "bf06915aec5df3bc": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9PNCSB6B81KN\" rel=\"noopener\" target=\"_blank\">حمّله من Microsoft Store</a>"
+ },
+ "3daa2b98bb66617a": {
+  "tr": "Okul, kamu kurumu, fabrika, ofis, hastane ve siteler için internetsiz çalışan ziyaretçi kayıt programı: giriş, çıkış, randevu, süreli kart, paket ve tahliye listesi.",
+  "c": "برنامج تسجيل زوار يعمل دون إنترنت للمدارس والمؤسسات العامة والمصانع والمكاتب والمستشفيات والمجمعات السكنية: الدخول والخروج والمواعيد والتصاريح طويلة الأمد والطرود وقائمة الإخلاء."
+ },
+ "c16423403bfaf4a8": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9NRMQ44DKZMS\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9NRMQ44DKZMS\" rel=\"noopener\" target=\"_blank\">حمّله من Microsoft Store</a><a class=\"btn ghost\" href=\"#ekranlar\">شاهد الشاشات</a>"
+ },
+ "2452ad7da00e329d": {
+  "tr": "Pro’nun bütün özelliklerini 30 gün deneyebilirsiniz. Lisans almazsanız ücretsiz sürümle devam edersiniz.",
+  "c": "يمكنك تجربة كل ميزات Pro لمدة 30 يومًا. وإن لم تشترِ ترخيصًا تتابع بالنسخة المجانية."
+ },
+ "28eb24f46903bcc5": {
+  "tr": "<b translate=\"no\">98,99 USD</b><span>yıllık, diğer ülkelerde</span>",
+  "c": "<b translate=\"no\">98,99 USD</b><span>سنويًا، في البلدان الأخرى</span>"
+ },
+ "fdfd897a3b4558c6": {
+  "tr": "Başlamadan önce",
+  "c": "قبل أن تبدأ"
+ },
+ "b157e07a5fc5cd51": {
+  "tr": "Kurumunuza uygun olup olmadığına birlikte bakabiliriz.",
+  "c": "يمكننا أن ننظر معًا في مدى ملاءمته لمؤسستك."
+ },
+ "1b967f5e25da2c71": {
+  "tr": "Evet. Program bir bilgisayara kurulur, diğer kapılar kurum ağından tarayıcıyla girer. “Ayarlar › Kurum ağı” sayfasından açılır. Bu, Pro özelliğidir.",
+  "c": "نعم. يُثبت على حاسوب واحد وتتصل به البوابات الأخرى بالمتصفح عبر شبكة المؤسسة. هذه من ميزات Pro."
+ },
+ "c2b06b4a4de87c5b": {
+  "tr": "Evet. Bilgisayarlar birbirine yalnız kurum ağı üzerinden bağlanır, kayıtlar ana bilgisayarda kalır. Kurmadan ve ağ erişimini açmadan önce bilgi işlem biriminizin yazılı onayını alın. Pro lisansı Microsoft Store’dan alındığı için ana bilgisayarın lisans alınırken ve denetlenirken internete bağlanması gerekir.",
+  "c": "نعم. تتصل الحواسيب ببعضها عبر شبكة المؤسسة فقط، وتبقى السجلات على الحاسوب الرئيسي. احصل على موافقة خطية من قسم تقنية المعلومات قبل التثبيت وتشغيل الوصول عبر الشبكة. ولأن ترخيص Pro يُشترى من Microsoft Store، يحتاج الحاسوب الرئيسي إلى الإنترنت عند شراء الترخيص والتحقق منه."
+ },
+ "c14e70725e5c3ac6": {
+  "tr": "Güvenlik, okul, hastane, fabrika ve belediye birimleri için internetsiz çalışan nöbet programı: adil dağıtım, mazeret, değişim onayı ve imzaya hazır liste.",
+  "c": "برنامج مناوبات يعمل دون إنترنت لوحدات الأمن والمدارس والمستشفيات والمصانع والبلديات: توزيع عادل وأعذار وموافقة على التبديل وقائمة جاهزة للتوقيع."
+ },
+ "7e55ae89b99fe787": {
+  "tr": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9MWBS6WMX8HN\" rel=\"noopener\" target=\"_blank\">Microsoft Store’dan indirin</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a>",
+  "c": "<a class=\"btn primary\" href=\"https://apps.microsoft.com/detail/9MWBS6WMX8HN\" rel=\"noopener\" target=\"_blank\">حمّله من Microsoft Store</a><a class=\"btn ghost\" href=\"#ekranlar\">شاهد الشاشات</a>"
+ },
+ "0aefdad415623b20": {
+  "tr": "<b>Dört program da Microsoft Store’da.</b>",
+  "c": "<b>البرامج الأربعة كلها متوفرة في Microsoft Store.</b>"
+ },
+ "97769e735b237ab1": {
+  "tr": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>Bir kapı için ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>Tek bilgisayarda ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a>",
+  "c": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>مجاني لمدخل واحد. جرّب Pro لمدة 30 يومًا.</span><span class=\"ku-ok\">الفرق بين المجاني وPro ←</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>مجاني على حاسوب واحد. جرّب Pro لمدة 30 يومًا.</span><span class=\"ku-ok\">الفرق بين المجاني وPro ←</span></a>"
  },
  "66c8b2ea46b2560e": {
   "c": "كل ميزات Pro مفتوحة في أول 30 يومًا، دون الحاجة إلى بيانات بطاقة. يُشترى عبر Google Play على Android، وApple على iPhone وiPad وMac، وMicrosoft Store على Windows.",

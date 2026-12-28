@@ -28,18 +28,18 @@ MAGAZA = {
         'ad': 'Netice Sınav', 'sayfa': 'sinav.html', 'simge': 'img/sinav/simge.png',
         'kim': 'Öğrenci ve adaylar için',
         'android': 'https://play.google.com/store/apps/details?id=com.netice.sinav',
-        # GECICI: App Store ve Microsoft Store kimlikleri gelince değiştirin.
+        # GECICI: App Store sayfası yayına girince değiştirin.
         'ios': 'https://apps.apple.com/tr/search?term=Netice%20S%C4%B1nav',
-        'windows': 'https://apps.microsoft.com/search?query=Netice%20S%C4%B1nav',
+        'windows': 'https://apps.microsoft.com/detail/9NJ1GGVR9BRV',
         'mac': 'https://apps.apple.com/tr/search?term=Netice%20S%C4%B1nav',
     },
     'kolluk': {
         'ad': 'Netice Kolluk', 'sayfa': 'netice-kolluk.html', 'simge': 'img/sinav/kolluk_simge.png',
         'kim': 'Kolluk ve askerî personel için',
         'android': 'https://play.google.com/store/apps/details?id=com.netice.kolluk',
-        # GECICI: App Store ve Microsoft Store kimlikleri gelince değiştirin.
+        # GECICI: App Store sayfası yayına girince değiştirin.
         'ios': 'https://apps.apple.com/tr/search?term=Netice%20Kolluk',
-        'windows': 'https://apps.microsoft.com/search?query=Netice%20Kolluk',
+        'windows': 'https://apps.microsoft.com/detail/9NSPBJ9XW18Z',
         'mac': 'https://apps.apple.com/tr/search?term=Netice%20Kolluk',
     },
 }
@@ -47,10 +47,10 @@ MAGAZA = {
 # Kurum programları (altbilgide ikinci bant). 'windows' boşken "Microsoft Store'da yakında" yazar ve kart
 # programın sayfasına gider. Program mağazada herkese açılınca adresini yazıp menu.py'yi çalıştırın: resmî rozet çıkar.
 KURUM_MAGAZA = [
-    {'ad': 'Netice Kitabe', 'sayfa': 'kitabe.html', 'simge': 'img/kurum/kitabe_simge.png', 'is': 'Kütüphane ve kitap takibi', 'windows': ''},
-    {'ad': 'Netice Künye', 'sayfa': 'kunye.html', 'simge': 'img/kurum/kunye_simge.png', 'is': 'Öğrenci bilgi sistemi', 'windows': ''},
-    {'ad': 'Netice Mihman', 'sayfa': 'mihman.html', 'simge': 'img/kurum/mihman_simge.png', 'is': 'Ziyaretçi ve kapı kaydı', 'windows': ''},
-    {'ad': 'Netice Nizam', 'sayfa': 'nizam.html', 'simge': 'img/kurum/nizam_simge.png', 'is': 'Nöbet yazımı ve çizelge', 'windows': ''},
+    {'ad': 'Netice Kitabe', 'sayfa': 'kitabe.html', 'simge': 'img/kurum/kitabe_simge.png', 'is': 'Kütüphane ve kitap takibi', 'windows': 'https://apps.microsoft.com/detail/9P991P83QBBS'},
+    {'ad': 'Netice Künye', 'sayfa': 'kunye.html', 'simge': 'img/kurum/kunye_simge.png', 'is': 'Öğrenci bilgi sistemi', 'windows': 'https://apps.microsoft.com/detail/9PNCSB6B81KN'},
+    {'ad': 'Netice Mihman', 'sayfa': 'mihman.html', 'simge': 'img/kurum/mihman_simge.png', 'is': 'Ziyaretçi ve kapı kaydı', 'windows': 'https://apps.microsoft.com/detail/9NRMQ44DKZMS'},
+    {'ad': 'Netice Nizam', 'sayfa': 'nizam.html', 'simge': 'img/kurum/nizam_simge.png', 'is': 'Nöbet yazımı ve çizelge', 'windows': 'https://apps.microsoft.com/detail/9MWBS6WMX8HN'},
 ]
 
 # (anahtar, rozet görseli, mağaza adı) — sıra: App Store, Google Play, Microsoft Store, Mac App Store

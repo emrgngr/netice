@@ -24,6 +24,7 @@ import 'kolluk_vaka_screen.dart';
 import 'netice_kolluk_screen.dart';
 import 'notebook_screen.dart';
 import 'pro_deger_ui.dart';
+import 'pro_kilit.dart';
 import 'scope.dart';
 import 'shell.dart';
 import 'theme.dart';
@@ -85,6 +86,7 @@ class KollukAnaSayfa extends StatelessWidget {
         const UpdateBanner(),
         const MevzuatBanner(),
         const ProDenemeKarti(),
+        const ProGecisKarti(),
         _Gorevim(rolId: rol.id, ad: p.nickname),
         const SizedBox(height: 14),
         // Haber sitelerindeki manşet kaydırıcısı gibi: resmî duyurular ve sınav haberleri en üstte.

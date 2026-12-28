@@ -2,8 +2,10 @@ import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../core/pro.dart';
+import '../core/pro_sinir.dart';
 import '../l10n/l10n.dart';
 import 'pro_deger_ui.dart';
+import 'pro_kilit.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -16,7 +18,7 @@ class ProScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final pro = SinavPro.instance;
     return ListenableBuilder(
-      listenable: pro,
+      listenable: ProSinir.instance, // Pro değişince de haber verir.
       builder: (context, _) {
         final c = context.c;
         final active = pro.plan;
@@ -35,7 +37,9 @@ class ProScreen extends StatelessWidget {
                 Text(active != null ? tr('Pro açık: {0}', [active.title]) : tr('Reklamsız çalış, yapay zekâdan daha çok yararlan'),
                     style: const TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w900, height: 1.25)),
                 const SizedBox(height: 6),
-                Text(tr('Sorular, özetler, denemeler ve tüm bölümler herkese ücretsiz. Pro reklamları kaldırır, yapay zekâ hakkını artırır ve podcastlerini profesyonel stüdyo sesiyle dinletir.'),
+                Text(ProSinir.instance.planli
+                        ? tr('Konu anlatımları, hap bilgiler ve tüm bölümler herkese açık. Pro soru, deneme ve belge sınırlarını kaldırır, reklamları kapatır, yapay zekâ hakkını artırır.')
+                        : tr('Sorular, özetler, denemeler ve tüm bölümler herkese ücretsiz. Pro reklamları kaldırır, yapay zekâ hakkını artırır ve podcastlerini profesyonel stüdyo sesiyle dinletir.'),
                     style: const TextStyle(color: Colors.white, height: 1.45)),
                 if (pro.inTrial) ...[
                   const SizedBox(height: 10),
@@ -63,6 +67,11 @@ class ProScreen extends StatelessWidget {
             ),
             if (active != null) const ProKazancKarti(),
             const SizedBox(height: 14),
+            if (ProSinir.instance.planli) ...[
+              SectionTitle(tr('Ücretsiz ve Pro')),
+              const ProUcretsizTablosu(),
+              const SizedBox(height: 14),
+            ],
             const KollukAkademiProKarti(),
             const SizedBox(height: 14),
             TileGrid(wide: 3, children: [

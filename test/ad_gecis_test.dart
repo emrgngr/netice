@@ -212,6 +212,20 @@ void main() {
     await close(tester);
   });
 
+  testWidgets('sıradaki reklamın görseli önceden hazırlanır', (tester) async {
+    await tester.runAsync(() async {
+      PaintingBinding.instance.imageCache.clear();
+      PaintingBinding.instance.imageCache.clearLiveImages();
+    });
+    await show(tester, [slider, image]);
+    await tester.pump(const Duration(milliseconds: 100));
+    final next = await tester.runAsync(
+      () => FileImage(files['$base/3.jpg']!).obtainCacheStatus(configuration: ImageConfiguration.empty),
+    );
+    expect(next!.tracked, isTrue);
+    await close(tester);
+  });
+
   testWidgets('orana uymayan görsel kesilmeden sığdırılır, uyan görsel alanı doldurur', (tester) async {
     final f = files['$base/1.jpg']!;
     await tester.runAsync(() async {

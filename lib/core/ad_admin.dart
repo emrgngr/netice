@@ -32,6 +32,40 @@ class AdAdmin extends ChangeNotifier {
   List<Ad> drafts = [];
   AdSettings settings = const AdSettings();
   bool dirty = false;
+
+  /// Son eşitlemede yayında olan liste (kimlik → JSON) ve ayarlar. Yayınlarken
+  /// bu arada başka yerden eklenen reklamlar silinmesin diye karşılaştırılır.
+  Map<String, String>? _base;
+  String? _baseSettings;
+
+  void _setBase(List<Ad> pub, AdSettings set) {
+    _base = {for (final a in pub) a.id: jsonEncode(a.toJson())};
+    _baseSettings = jsonEncode(set.toJson());
+  }
+
+  /// Bu cihazdaki liste ([mine]) ile şu an yayında olanı ([live]) birleştirir.
+  /// [base]: bu cihazın yayındaki listeyi son gördüğü hâl (bilinmiyorsa null;
+  /// o zaman yayında olup burada bulunmayan hiçbir reklam silinmez).
+  @visibleForTesting
+  static List<Ad> merge({required List<Ad> mine, required List<Ad> live, required Map<String, String>? base}) {
+    final liveById = {for (final a in live) a.id: a};
+    final mineIds = {for (final a in mine) a.id};
+    final out = <Ad>[];
+    for (final a in mine) {
+      final known = base?[a.id];
+      if (known == null || known != jsonEncode(a.toJson())) {
+        out.add(a); // yeni ya da bu cihazda değişmiş
+      } else if (liveById[a.id] case final l?) {
+        out.add(l); // burada dokunulmadı: yayındaki güncel hâli
+      } // burada dokunulmadı, yayından kaldırılmış: geri gelmesin
+    }
+    return [
+      ...out,
+      for (final a in live)
+        if (!mineIds.contains(a.id) && !(base?.containsKey(a.id) ?? false)) a,
+    ];
+  }
+
   DateTime? lastPublish;
   bool _loaded = false;
 
@@ -64,6 +98,8 @@ class AdAdmin extends ChangeNotifier {
         drafts = Ad.listFromJson(j['taslak']);
         settings = AdSettings.fromJson(j['ayarlar']);
         dirty = j['degisti'] == true;
+        _base = (j['yayindaki'] as Map?)?.map((k, v) => MapEntry('$k', '$v'));
+        _baseSettings = j['yayindakiAyarlar'] as String?;
         lastPublish = DateTime.tryParse('${j['yayin'] ?? ''}');
         seenApplicationIds = {...?(j['gorulenBasvuru'] as List?)?.map((e) => '$e')};
       }
@@ -83,6 +119,8 @@ class AdAdmin extends ChangeNotifier {
           'anahtar': token,
           'taslak': [for (final a in drafts) a.toJson()],
           'degisti': dirty,
+          'yayindaki': ?_base,
+          'yayindakiAyarlar': ?_baseSettings,
           if (lastPublish != null) 'yayin': lastPublish!.toIso8601String(),
           'gorulenBasvuru': [...seenApplicationIds],
         }),
@@ -347,7 +385,10 @@ class AdAdmin extends ChangeNotifier {
     if (dirty && !overwrite) return false;
     final full = await fetchPublishedFull();
     if (full == null) return false;
+    // Liste gelirken düzenlemeye başlandıysa üstüne yazılmaz.
+    if (dirty && !overwrite) return false;
     final (pub, set) = full;
+    _setBase(pub, set);
     // Yayınlanmamış taslaklar korunur.
     final ids = {for (final a in pub) a.id};
     drafts = [
@@ -428,6 +469,17 @@ class AdAdmin extends ChangeNotifier {
     try {
       progress?.call('Hazırlanıyor…');
       await _ensureBranch();
+      // Başka cihazdan ya da başka yoldan yayınlananlar korunur.
+      final full = await fetchPublishedFull();
+      if (full == null) return 'Yayındaki liste okunamadı. İnternet bağlantınızı denetleyip yeniden deneyin.';
+      final (pub, pubSettings) = full;
+      // Bu cihazda değişiklik yoksa eldeki liste son görülen yayındır.
+      final base = _base ?? (dirty ? null : {for (final a in drafts) a.id: jsonEncode(a.toJson())});
+      drafts = merge(mine: drafts, live: pub, base: base);
+      if (_baseSettings != null && _baseSettings == jsonEncode(settings.toJson())) settings = pubSettings;
+      _setBase(pub, pubSettings);
+      dirty = true;
+      await save();
       final out = <Ad>[];
       final live = [
         for (final a in drafts)
@@ -529,6 +581,8 @@ class AdAdmin extends ChangeNotifier {
         }
       }
       drafts = [for (final a in drafts) a.draft ? a : (byId[a.id] ?? a)];
+      final now = jsonDecode(json) as Map;
+      _setBase(Ad.listFromJson(now), AdSettings.fromJson(now['ayarlar']));
       dirty = false;
       lastPublish = DateTime.now();
       await save();

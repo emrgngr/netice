@@ -17,7 +17,9 @@ import 'community_screens.dart';
 import 'guide_screens.dart';
 import 'mevzuat_screen.dart';
 import 'collection_screen.dart';
+import 'pro_kilit.dart';
 import 'quiz_screen.dart';
+import '../core/pro_sinir.dart';
 import 'score_screen.dart';
 import 'splash_screen.dart';
 import 'scope.dart';
@@ -59,9 +61,11 @@ Future<void> openMyExam(BuildContext context) async {
   }
   final n = await soruSayisiSor(context, title: tr('Benim sınavım'), enFazla: havuz.length, varsayilan: 20, dakikaSoruBasi: 1.25);
   if (n == null || !context.mounted) return;
-  final qs = havuz.take(n).toList();
+  final izin = await proSoruIzni(context, n);
+  if (izin == 0 || !context.mounted) return;
+  final qs = havuz.take(izin).toList();
   Navigator.of(context).push(MaterialPageRoute(
-    builder: (_) => QuizScreen(title: tr('Benim sınavım'), examId: ProgressScope.read(context).activeExam, questions: qs, mode: QuizMode.exam, timeLimit: qs.length * 75),
+    builder: (_) => QuizScreen(title: tr('Benim sınavım'), examId: ProgressScope.read(context).activeExam, questions: qs, mode: QuizMode.exam, timeLimit: qs.length * 75, onResult: (r) => ProSinir.instance.kullan(Kota.soru, r.correct + r.wrong)),
   ));
 }
 

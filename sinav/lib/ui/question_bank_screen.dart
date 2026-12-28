@@ -6,7 +6,9 @@ import '../core/content.dart';
 import '../core/mevzuat.dart';
 import '../core/models.dart';
 import '../l10n/l10n.dart';
+import 'pro_kilit.dart';
 import 'quiz_screen.dart';
+import '../core/pro_sinir.dart';
 import 'scope.dart';
 import 'pdf_export_sheet.dart';
 import 'soru_sayisi.dart';
@@ -93,11 +95,15 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
     ];
   }
 
-  void _start(List<Question> pool) {
+  Future<void> _start(List<Question> pool) async {
     if (pool.isEmpty) return;
     final list = [...pool];
     if (shuffled) list.shuffle(math.Random());
-    final n = count == 0 ? list.length : math.min(count, list.length);
+    var n = count == 0 ? list.length : math.min(count, list.length);
+    if (timed) {
+      n = await proSoruIzni(context, n);
+      if (n == 0 || !mounted) return;
+    }
     final qs = list.take(n).toList();
     final exam = Content.exam(examId);
     final perQ = exam.minutes * 60 / math.max(1, exam.questionCount);
@@ -113,6 +119,7 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
         questions: qs,
         mode: timed ? QuizMode.exam : QuizMode.practice,
         timeLimit: timed ? math.max(60, (perQ * qs.length).round()) : null,
+        onResult: timed ? (r) => ProSinir.instance.kullan(Kota.soru, r.correct + r.wrong) : null,
       ),
     ));
   }
