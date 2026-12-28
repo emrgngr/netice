@@ -162,8 +162,8 @@ test('iki içerik: her yerde seçilen içerik görünür, kimlikler çakışmaz'
   for (const id of idler) assert.equal(C.kampanyaKimligi(id), k.id);
 });
 
-test('uygulamada ve sitede oluşmayan yerler listede yok', () => {
-  assert.equal(C.alanBul(p('kolluk'), 'ana_sayfa/kart'), undefined);
-  assert.ok(C.alanBul(p('sinav'), 'ana_sayfa/kart'));
+test('Kolluk yerleri kendi sayfalarıyla anlatılır, sitede oluşmayan yerler listede yok', () => {
+  assert.equal(C.alanBul(p('kolluk'), 'calis/serit').ad, 'Mevzuat · şerit');
+  assert.equal(C.alanBul(p('sinav'), 'calis/serit').ad, 'Çalış · şerit');
   assert.equal(C.projeler(globalThis.ReklamAlanlari, [{ ...SITE[0], id: 'duello_ust' }]).find((x) => x.id === 'site').alanlar.length, 0);
 });

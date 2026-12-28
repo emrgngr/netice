@@ -122,8 +122,12 @@
 
   // Sınav ve Kolluk'un Apple'daki eski sürümlerinde alt şerit reklam sayfayı kaplıyor (PR #515).
   // Düzeltmeli sürümler Apple'da da yayına girince boş metin yapın.
-  // Kolluk'un ana sayfası ve Mevzuat sekmesi Sınav'dakinden ayrıdır; bu yerler orada hiç yok, reklam verilirse görünmez.
-  var KOLLUKTA_YOK = ['ana_sayfa/kart', 'ana_sayfa/serit', 'calis/serit'];
+  // Kolluk'un ana sayfası ve Mevzuat sekmesi Sınav'dakinden ayrıdır; bu yerler 1.0.7'den sonraki sürümle eklendi.
+  var KOLLUK_YERLERI = {
+    'ana_sayfa/kart': ['Ana sayfa · kart', 'Ana sayfada Hızlı cevap kutusunun altında büyük kart. 1.0.7\'den sonraki Kolluk sürümünde görünür.'],
+    'ana_sayfa/serit': ['Ana sayfa · şerit', 'Ana sayfanın altında, menünün hemen üstünde ince bant. 1.0.7\'den sonraki Kolluk sürümünde görünür.'],
+    'calis/serit': ['Mevzuat · şerit', 'Mevzuat sayfasının altında, menünün hemen üstünde ince bant. 1.0.7\'den sonraki Kolluk sürümünde görünür.'],
+  };
   // Bu sayfalarda bölüm az olduğu için bant oluşmuyor (reklam.js yerler()).
   var SITEDE_YOK = ['ekranlar_orta', 'akademi_orta', 'kilavuzlar_ust', 'kilavuzlar_orta', 'duello_ust', 'duello_orta'];
   var SERIT_KILIDI = 'Şerit reklamlar bu uygulamada şimdilik kapalı: Apple\'daki eski sürümde sayfayı kaplıyor.';
@@ -141,7 +145,7 @@
       { id: 'sinav', ad: 'Netice Sınav', kisa: 'Uygulama ve bilgisayar programı', kod: 's', tip: 'uygulama', renk: '#1D4ED8', logo: 'logo/sinav.webp', depo: DEPO, dosya: 'reklam/sinav_reklamlar.json',
         alanlar: uygulamaAlanlari(uyg.sinav, SERIT_KILIDI), onerilen: ['ana_sayfa/kart', 'konu/kart', 'sonuc/kart', 'hap/hap_kart'], sure: 'en geç 1 saat', video: 40 },
       { id: 'kolluk', ad: 'Netice Kolluk', kisa: 'Uygulama ve bilgisayar programı', kod: 'k', tip: 'uygulama', renk: '#1E3A5F', logo: 'logo/kolluk.webp', depo: DEPO, dosya: 'reklam/kolluk_reklamlar.json',
-        alanlar: uygulamaAlanlari(uyg.sinav, SERIT_KILIDI).filter(function (a) { return KOLLUKTA_YOK.indexOf(a.id) < 0; }), onerilen: ['konu/kart', 'sonuc/kart', 'profil/kart', 'hap/hap_kart'], sure: 'en geç 1 saat', video: 40 },
+        alanlar: uygulamaAlanlari(uyg.sinav, SERIT_KILIDI).map(function (a) { var y = KOLLUK_YERLERI[a.id]; return y ? Object.assign(a, { ad: y[0], aciklama: y[1] }) : a; }), onerilen: ['konu/kart', 'sonuc/kart', 'profil/kart', 'hap/hap_kart'], sure: 'en geç 1 saat', video: 40 },
       { id: 'site', ad: 'neticeoptik.com', kisa: 'Web sitesi', kod: 'w', tip: 'site', renk: '#B45309', logo: '/img/logo.png', genis: true, depo: DEPO, dosya: 'reklam/site_reklamlar.json',
         alanlar: (site || []).filter(function (a) { return SITEDE_YOK.indexOf(a.id) < 0; }).map(function (a) { return { id: a.id, bicim: a.bicim, ad: a.sayfaAd + ' · ' + a.konumAd, aciklama: a.aciklama, olcu: BICIM_OLCU[a.bicim], kilit: '' }; }),
         onerilen: ['index_ust', 'index_alt', 'ozellikler_ust', 'indir_ust'], sure: 'en geç 5 dakika', video: 20 },
