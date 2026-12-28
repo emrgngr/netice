@@ -9,9 +9,11 @@ import '../ui/daily_pack_screen.dart';
 import '../ui/duel_screen.dart';
 import '../ui/exam_day_screen.dart';
 import '../ui/hap_screen.dart';
+import '../ui/notebook_screen.dart';
 import '../ui/quiz_screen.dart';
 import '../ui/scope.dart';
 import '../ui/shell.dart';
+import '../ui/tests_screen.dart';
 import '../ui/topic_screen.dart';
 import 'compat.dart';
 
@@ -287,8 +289,8 @@ Future<void> showPlacementOnPage(BuildContext context, AdPlacement p) async {
   Widget? page = switch (p.page) {
     AdPage.home => const Shell(initialTab: 0),
     AdPage.study => const Shell(initialTab: 1),
-    AdPage.tests => const Shell(initialTab: 2),
-    AdPage.notebook => const Shell(initialTab: 3),
+    AdPage.tests => AppFlavor.kolluk ? const TestsScreen() : const Shell(initialTab: 2),
+    AdPage.notebook => AppFlavor.kolluk ? const NotebookScreen() : const Shell(initialTab: 3),
     AdPage.profile => const Shell(initialTab: 4),
     AdPage.topic => TopicScreen(topic: topic),
     AdPage.hap => HapScreen(title: topic.title, haps: topic.haps),

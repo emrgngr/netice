@@ -50,6 +50,7 @@ void main() {
       (_) async => Directory.systemTemp.createTempSync('yer').path,
     );
     await tester.runAsync(loadFonts);
+    // ignore: invalid_use_of_visible_for_testing_member
     if (AppFlavor.kolluk) KollukKutuphane.instance.testIcinKur(File(kollukKutuphaneAsset).readAsBytesSync());
     final out = Directory('build/yer')..createSync(recursive: true);
 

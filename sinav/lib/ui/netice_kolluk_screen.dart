@@ -13,6 +13,8 @@ import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import 'sinav_bilgi_screen.dart';
+import '../ads/ad_slot.dart';
+import '../ads/ads.dart';
 import '../core/content.dart';
 import '../core/flavor.dart';
 import '../core/kolluk_basucu.dart';
@@ -127,6 +129,8 @@ class NeticeKollukScreen extends StatelessWidget {
       length: liste.length,
       initialIndex: ilk < 0 ? 0 : ilk,
       child: Scaffold(
+        // Alt menüdeki Mevzuat, Netice Sınav'ın Çalış sayfasının yerini tutar: aynı şerit reklam yeri.
+        bottomNavigationBar: baslik != null && sekme == KollukSekme.mevzuat ? const AdBannerBar(AdPage.study) : null,
         appBar: AppBar(
           automaticallyImplyLeading: baslik == null,
           title: baslik == null
