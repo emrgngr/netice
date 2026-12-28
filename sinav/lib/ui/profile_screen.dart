@@ -18,6 +18,7 @@ import 'day_night.dart';
 import 'exam_editor.dart';
 import 'exam_picker.dart';
 import 'guide_screens.dart';
+import 'mevzuat_degisiklik_screen.dart' show BildirimleriAcKarti;
 import 'pro_deger_ui.dart';
 import 'pro_screen.dart';
 import '../core/pro.dart';
@@ -132,6 +133,7 @@ class ProfileScreen extends StatelessWidget {
             IconButton(onPressed: () => _editName(context), icon: Icon(Icons.edit_outlined, color: c.sub)),
           ]),
         ),
+        const BildirimleriAcKarti(),
         const SizedBox(height: 12),
         Row(children: [
           Expanded(child: _Stat('🔥', '${p.liveStreak}', tr('seri'))),

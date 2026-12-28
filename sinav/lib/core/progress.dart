@@ -295,6 +295,10 @@ class Progress extends ChangeNotifier {
   /// Mevzuat değişince telefon bildirimi (telefonun izni ayrıca gerekir).
   bool mevzuatBildirim = true;
 
+  /// Yalnız kendi konularım değil, bütün mevzuat değişiklikleri haber verilsin mi?
+  /// Kolluk'ta kütüphanenin tamamı, Sınav'da kullanıcının konuları varsayılandır.
+  bool mevzuatHepsi = AppFlavor.kolluk;
+
   /// Konu testinde soru başına süre ve jokerler: -1 kapalı, 0 yalnız joker, öbürleri saniye.
   int testSure = -1;
 
@@ -926,6 +930,12 @@ class Progress extends ChangeNotifier {
     _changed();
   }
 
+  void setMevzuatHepsi(bool v) {
+    if (mevzuatHepsi == v) return;
+    mevzuatHepsi = v;
+    _changed();
+  }
+
   void markMevzuatSeenAll(Iterable<String> ids) {
     final n = mevzuatSeen.length;
     mevzuatSeen.addAll(ids);
@@ -1195,6 +1205,7 @@ class Progress extends ChangeNotifier {
         'dismissedUpdate': dismissedUpdate,
         'mevzuatSeen': mevzuatSeen.toList(),
         'mevzuatBildirim': mevzuatBildirim,
+        'mevzuatHepsi': mevzuatHepsi,
         'testSure': testSure,
         'meydanKural': meydanKural,
         'engelliler': engelliler,
@@ -1364,6 +1375,7 @@ class Progress extends ChangeNotifier {
             if (e.value is num) '${e.key}': (e.value as num).toDouble(),
       });
     mevzuatBildirim = m['mevzuatBildirim'] != false;
+    mevzuatHepsi = m['mevzuatHepsi'] as bool? ?? AppFlavor.kolluk;
     testSure = (m['testSure'] as num?)?.toInt() ?? -1;
     meydanKural = m['meydanKural'] == true;
     engelliler = {for (final e in ((m['engelliler'] as Map?) ?? const {}).entries) '${e.key}': '${e.value}'};

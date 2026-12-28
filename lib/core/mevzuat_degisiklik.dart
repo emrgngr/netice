@@ -17,9 +17,12 @@ class DegisenMadde {
 
 class MevzuatDegisikligi {
   final String id, kanun, baslik, kisa, ozet, kaynak;
-  final DateTime yururluk;
+  /// Yürürlük günü kesin bilinmiyorsa null; [tarih] o zaman değişikliğin resmî
+  /// metinde görüldüğü gündür.
+  final DateTime? yururluk;
+  final DateTime tarih;
   final List<DegisenMadde> maddeler;
-  const MevzuatDegisikligi(this.id, this.yururluk, this.kanun, this.baslik, this.kisa, this.ozet, this.kaynak, this.maddeler);
+  const MevzuatDegisikligi(this.id, this.yururluk, this.tarih, this.kanun, this.baslik, this.kisa, this.ozet, this.kaynak, this.maddeler);
 }
 
 /// Bozuk ya da eksik kayıt atlanır; en yeni değişiklik önce gelir.
@@ -29,14 +32,14 @@ List<MevzuatDegisikligi> mevzuatDegisiklikleriCoz(Object? j) {
   final out = <MevzuatDegisikligi>[];
   for (final e in j['degisiklikler'] as List) {
     if (e is! Map || e['uygulamalar'] is! List || !(e['uygulamalar'] as List).contains('netice')) continue;
-    final t = DateTime.tryParse(s(e['yururluk']));
+    final y = DateTime.tryParse(s(e['yururluk'])), t = y ?? DateTime.tryParse(s(e['tespit']));
     if (t == null || s(e['id']).isEmpty || s(e['baslik']).isEmpty) continue;
-    out.add(MevzuatDegisikligi(s(e['id']), t, s(e['kanun']), s(e['baslik']), s(e['kisa']), s(e['ozet']), s(e['kaynak']).startsWith('https://') ? s(e['kaynak']) : '', [
+    out.add(MevzuatDegisikligi(s(e['id']), y, t, s(e['kanun']), s(e['baslik']), s(e['kisa']), s(e['ozet']), s(e['kaynak']).startsWith('https://') ? s(e['kaynak']) : '', [
       for (final m in e['maddeler'] is List ? e['maddeler'] as List : const [])
         if (m is Map && s(m['yeni']).isNotEmpty) DegisenMadde(s(m['ad']), s(m['konu']), s(m['eski']), s(m['yeni'])),
     ]));
   }
-  return out..sort((a, b) => b.yururluk.compareTo(a.yururluk));
+  return out..sort((a, b) => b.tarih.compareTo(a.tarih));
 }
 
 class MevzuatService extends ChangeNotifier {
@@ -52,7 +55,7 @@ class MevzuatService extends ChangeNotifier {
     final t = simdi ?? DateTime.now();
     return [
       for (final d in liste)
-        if (!gorulen.contains(d.id) && !d.yururluk.isAfter(t) && t.difference(d.yururluk).inDays <= 180) d,
+        if (!gorulen.contains(d.id) && !d.tarih.isAfter(t) && t.difference(d.tarih).inDays <= 180) d,
     ];
   }
 

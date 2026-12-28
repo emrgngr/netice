@@ -111,7 +111,7 @@ class MevzuatDegisiklikScreen extends StatelessWidget {
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 720),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-              Text('${d.kanun} · Yürürlük: ${_tarih(d.yururluk)}', style: TextStyle(fontWeight: FontWeight.w700, color: cs.onSurface.withValues(alpha: 0.7))),
+              Text([if (d.kanun.isNotEmpty) d.kanun, d.yururluk != null ? 'Yürürlük: ${_tarih(d.yururluk!)}' : 'Resmî metinde görüldü: ${_tarih(d.tarih)}'].join(' · '), style: TextStyle(fontWeight: FontWeight.w700, color: cs.onSurface.withValues(alpha: 0.7))),
               const SizedBox(height: 6),
               Text(d.baslik, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800, height: 1.25)),
               const SizedBox(height: 10),
@@ -122,7 +122,7 @@ class MevzuatDegisiklikScreen extends StatelessWidget {
                   child: Padding(
                     padding: const EdgeInsets.all(16),
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text(m.konu, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
+                      if (m.konu.isNotEmpty) Text(m.konu, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
                       Text(m.ad, style: TextStyle(color: cs.onSurface.withValues(alpha: 0.7), fontSize: 13)),
                       if (m.eski.isNotEmpty) kutu('Önce', m.eski, false),
                       kutu('Şimdi', m.yeni, true),

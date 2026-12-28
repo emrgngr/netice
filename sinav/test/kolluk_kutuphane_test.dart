@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
@@ -32,6 +33,29 @@ void main() {
     expect(k.maddelerOf(pvsk).any((x) => x.no == '4/A' && x.baslik.contains('Durdurma')), isTrue);
     final cmk = k.bul('km_cmk')!;
     expect(k.maddelerOf(cmk).firstWhere((x) => x.no == '91').baslik, contains('Gözaltı'));
+  });
+
+  test('internetten gelen yeni metin eskisinin yerine geçer; eski ya da bozuk olan alınmaz', () {
+    final gz = File(kollukKutuphaneAsset).readAsBytesSync();
+    addTearDown(() => k.testIcinKur(gz));
+    final sayi = k.mevzuat.length, sira = k.bul('km_arama')!.sira;
+    String metin(String gun, {String id = 'km_arama'}) => jsonEncode({
+      'id': id,
+      'ad': 'Adlî ve Önleme Aramaları Yönetmeliği',
+      'gun': gun,
+      'm': [
+        {'n': '1', 'b': 'Amaç', 'x': 'Yepyeni denemecümlesi.'},
+      ],
+    });
+    k.testIcinKur(gz, {'km_arama': metin('2099-01-01'), 'km_cmk': 'bozuk', 'km_pvsk': metin('2099-01-01'), 'km_ktk': metin('2020-01-01', id: 'km_ktk')});
+    expect(k.mevzuat.length, sayi);
+    expect((k.bul('km_arama')!.adet, k.bul('km_arama')!.sira), (1, sira));
+    expect(k.ara('denemecümlesi').isabetler.length, 1);
+    for (final id in ['km_cmk', 'km_pvsk', 'km_ktk']) {
+      expect(k.bul(id)!.adet, greaterThan(20), reason: id);
+    }
+    expect(k.tazelenecekler({'km_arama': '2098-01-01', 'km_cmk': '2098-01-01', '../x': '2099-01-01', 'km_yok': '2099-01-01', 'km_ktk': 5}).keys, ['km_cmk']);
+    expect(k.tazelenecekler('bozuk'), isEmpty);
   });
 
   test('katlama uzunluğu korur, Türkçe harfler eşleşir', () {
