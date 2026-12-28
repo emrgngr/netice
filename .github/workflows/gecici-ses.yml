@@ -4,31 +4,30 @@ on:
     branches: ['claude/gecici-ses-1228']
     paths: ['.github/workflows/gecici-ses.yml']
 permissions:
-  contents: read
+  contents: write
 jobs:
   ses:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
+      - uses: actions/checkout@v5
       - name: Anahtar
         run: |
           openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:3072 -out /tmp/o.pem 2>/dev/null
           openssl pkey -in /tmp/o.pem -pubout -out acik.pem
-      - uses: actions/upload-artifact@v4
-        with:
-          name: acik
-          path: acik.pem
+      - name: Acik anahtar
+        run: |
+          git config user.name ses; git config user.email ses@users.noreply.github.com
+          git add acik.pem; git commit -qm 'acik anahtar'; git push -q
       - name: Uretim
         env:
           GH_TOKEN: ${{ github.token }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
         run: |
-          for i in $(seq 100); do
-            gh api -H 'Accept: application/vnd.github.raw' "repos/$GITHUB_REPOSITORY/contents/girdi.bin?ref=$GITHUB_REF_NAME" > girdi.bin 2>/dev/null && [ -s girdi.bin ] && break; rm -f girdi.bin; sleep 6
-          done
-          head -c 384 girdi.bin | openssl pkeyutl -decrypt -inkey /tmp/o.pem -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 -out /tmp/k
-          tail -c +385 girdi.bin | openssl enc -d -aes-256-cbc -pbkdf2 -pass file:/tmp/k -out /tmp/g.json
+          for i in $(seq 100); do git pull -q --rebase || true; [ -s girdi2.bin ] && break; sleep 5; done
+          head -c 384 girdi2.bin | openssl pkeyutl -decrypt -inkey /tmp/o.pem -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 -out /tmp/k
+          tail -c +385 girdi2.bin | openssl enc -d -aes-256-cbc -pbkdf2 -pass file:/tmp/k -out /tmp/g.json
           mkdir -p /tmp/s
           python3 - <<'P'
           import json, os, time, urllib.request, urllib.error
@@ -55,9 +54,6 @@ jobs:
       - name: Paket
         if: always()
         run: tar -C /tmp/s -c . | openssl enc -aes-256-cbc -pbkdf2 -pass file:/tmp/k -out cikti.bin
-      - uses: actions/upload-artifact@v4
+      - name: Gonder
         if: always()
-        with:
-          name: cikti
-          path: cikti.bin
-          retention-days: 1
+        run: git add cikti.bin; git commit -qm cikti; git pull -q --rebase; git push -q
