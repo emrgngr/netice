@@ -18,9 +18,36 @@
     '5x4': { en: 1080, boy: 860, ad: 'Manşet' },
     '4x5': { en: 1080, boy: 1350, ad: 'Dikey kart' },
     '9x16': { en: 1080, boy: 1920, ad: 'Tam ekran' },
+    // Yalnız videoda: kutusu görsel reklamdan farklı olan yerler.
+    '1x1': { en: 1080, boy: 1080, ad: 'Kare' },
+    '26x10': { en: 1092, boy: 420, ad: 'Site bandı' },
   };
   var BICIM_OLCU = { kart: '16x9', serit: '5x1', tam_ekran: '9x16', hap_kart: '4x5', bant: '4x1', kose: '16x9' };
   var BICIM_KOD = { kart: 'k', serit: 's', tam_ekran: 't', hap_kart: 'h', bant: 'b', kose: 'c' };
+
+  // Slider geçişleri. Netice uygulamaları, site ve Çook beşini de oynatır; SepetMix ilk üçünü.
+  var GECISLER = [
+    { id: 'kaydir', ad: 'Kaydırma', cook: 1, sepet: 'kaydirma' },
+    { id: 'sol', ad: 'Yumuşak geçiş', cook: 2, sepet: 'solma' },
+    { id: 'yakinlas', ad: 'Yakınlaşma', cook: 3, sepet: 'yakinlasma' },
+    { id: 'cevir', ad: 'Kart çevirme', cook: 4, sepet: 'kaydirma' },
+    { id: 'dikey', ad: 'Dikey kayma', cook: 5, sepet: 'kaydirma' },
+  ];
+  // Videonun kutuya yerleşimi. netice: uygulamaların ve sitenin videoYerlesim değeri.
+  var VIDEO_MODLARI = [
+    { id: 'sigdir', ad: 'Tamamı + bulanık zemin', netice: 'bulanik' },
+    { id: 'kirp', ad: 'Alanı doldur', netice: 'doldur' },
+    { id: 'renkli', ad: 'Tamamı + düz zemin', netice: 'renkli' },
+    { id: 'uzat', ad: 'Alana uzat', netice: 'uzat' },
+  ];
+  var ODAKLAR = [['orta', 'Ortası'], ['ust', 'Üstü'], ['alt', 'Altı'], ['sol', 'Solu'], ['sag', 'Sağı']];
+  // Öncelik: uygulamalarda gösterim payı (1–5), sitede sıra (3 = olağan).
+  var ONCELIKLER = [
+    { id: 'normal', ad: 'Olağan', uygulama: 1, site: 3 },
+    { id: 'sik', ad: 'Öne çıkar', uygulama: 3, site: 4 },
+    { id: 'cok', ad: 'En önde', uygulama: 5, site: 5 },
+  ];
+  function secenek(liste, id) { return liste.filter(function (x) { return x.id === id; })[0] || liste[0]; }
 
   var SEPET_ALANLARI = [
     ['acilis', 'Açılış penceresi', 'Uygulama açılınca çıkan pencere', '4x5'],
@@ -82,13 +109,30 @@
     return 'om' + Date.now().toString(36).padStart(8, '0').slice(-8) + r;
   }
   function yeniKampanya() {
-    return { id: yeniKimlik(), ad: '', tanitilan: '', tur: 'gorsel', baglanti: '', dugme: '', kod: '', baslangic: '', bitis: '', dil: 'tr', diller: [], sure: 4, aktif: true, hedefler: {}, asil: [], uyar: {}, dosya: {}, poster: '', imza: {}, cook: {}, sonuc: {} };
+    return { id: yeniKimlik(), ad: '', tanitilan: '', tur: 'gorsel', baglanti: '', dugme: '', kod: '', baslangic: '', bitis: '', dil: 'tr', diller: [], sure: 4, gecis: 'kaydir', ortakGecis: false, ses: 'sessiz', tekrar: true, zemin: '#000000', gunler: [], saat: null, gunlukSinir: 0, oncelik: 'normal', cihaz: 'hepsi', geriSayim: false, aktif: true, hedefler: {}, asil: [], uyar: {}, dosya: {}, poster: '', imza: {}, cook: {}, sonuc: {} };
   }
   /** Listedeki kayıt Reklam Merkezi'nden mi geldi? Öyleyse kampanya kimliği. */
   function kampanyaKimligi(id) {
     var m = /^(om[a-z0-9]{10})[nskwp][a-z]$/.exec(String(id || ''));
     return m ? m[1] : null;
   }
+
+  /** Bu kampanyanın bu yerdeki kutusu. Videoda bazı projelerin kutusu görseldekinden farklıdır. */
+  function alanOlcu(k, p, a) {
+    if (k.tur !== 'video') return a.olcu;
+    if (p.tip === 'site' && a.bicim === 'bant') return '26x10';
+    if (p.tip === 'cook') return '16x9';
+    if (p.tip === 'sepetmix' && a.olcu !== '5x1') {
+      if (a.id !== 'acilis') return '16x9';
+      // Açılış penceresi videonun kendi şekline göre açılır.
+      var v = k.asil[0], r = v ? v.en / v.boy : 9 / 16, en = Infinity, o = '9x16';
+      ['16x9', '1x1', '4x5', '9x16'].forEach(function (x) { var f = fark(r, OLCULER[x].en / OLCULER[x].boy); if (f < en) { en = f; o = x; } });
+      return o;
+    }
+    return a.olcu;
+  }
+  function slaytBaglantisi(k, i) { return (k.tur === 'slider' && k.asil[i] && k.asil[i].baglanti) || k.baglanti; }
+  function sayfaBandi(p, a) { return p.tip === 'site' && a.bicim === 'bant'; }
 
   /** Seçilen yerlerin gerektirdiği ölçüler. */
   function gerekenOlculer(k, ps) {
@@ -97,8 +141,8 @@
       (k.hedefler[p.id] || []).forEach(function (id) {
         var a = alanBul(p, id);
         if (!a) return;
-        o[a.olcu] = 1;
-        if (p.tip === 'site' && a.bicim === 'bant') o['16x9'] = 1; // telefon görseli
+        o[alanOlcu(k, p, a)] = 1;
+        if (sayfaBandi(p, a)) o['16x9'] = 1; // telefondaki hâli
       });
     });
     return Object.keys(OLCULER).filter(function (x) { return o[x]; });
@@ -119,6 +163,9 @@
     if (!k.asil.length) h.push(k.tur === 'video' ? 'Video seçin.' : 'En az bir görsel seçin.');
     if (k.tur === 'slider' && k.asil.length === 1) h.push('Kayan görseller için en az 2 görsel seçin.');
     if (k.baglanti && !/^https:\/\/[^\s.]+\.[^\s]+$/.test(k.baglanti)) h.push('Bağlantı https:// ile başlamalı.');
+    if (k.tur === 'slider') k.asil.forEach(function (a, i) { if (a.baglanti && !/^https:\/\/[^\s.]+\.[^\s]+$/.test(a.baglanti)) h.push((i + 1) + '. görselin bağlantısı https:// ile başlamalı.'); });
+    if (k.saat && k.saat[0] === k.saat[1]) h.push('Gösterim saatinin başı ile sonu aynı olamaz.');
+    if (k.geriSayim && !k.bitis) h.push('Geri sayım için bitiş tarihi girin.');
     if (k.bitis && k.baslangic && k.bitis < k.baslangic) h.push('Bitiş tarihi başlangıçtan önce olamaz.');
     if (k.dil !== 'tr' && !k.diller.length) h.push('Reklamın gösterileceği dilleri seçin.');
     var secili = ps.filter(function (p) { return (k.hedefler[p.id] || []).length; });
@@ -143,7 +190,8 @@
   }
   function adres(yol) { return RAW + yol; }
   function siteYolu(yol) { return yol ? yol.replace(/^reklam\/site_/, '') : ''; }
-  function videoSigmaz(k, olcu) { var e = enUygun(k.asil, olcu); return e.fark > 0.12; }
+  function videoModu(k, olcu) { return enUygun(k.asil, olcu, k.uyar[olcu]).mod; }
+  function videoOdagi(k, olcu) { var o = (k.uyar[olcu] || {}).odak; return videoModu(k, olcu) === 'kirp' && o && o !== 'orta' ? o : null; }
 
   /** Kampanyanın bu projedeki kayıtları: {id: alanlar} (yalnız GitHub listesi olan projeler). */
   function kayitlar(k, p, eskiler) {
@@ -153,14 +201,24 @@
     if (p.tip === 'uygulama') {
       var g = grupla(p, hedef);
       Object.keys(g).forEach(function (b) {
-        var id = k.id + p.kod + BICIM_KOD[b], d = k.dosya[BICIM_OLCU[b]].map(adres), r = bul(id);
+        var id = k.id + p.kod + BICIM_KOD[b], o = BICIM_OLCU[b], d = k.dosya[o].map(adres), r = bul(id), video = k.tur === 'video';
         r.id = id; r.ad = k.ad; r.tur = k.tur; r.dosya = d[0]; r.baglanti = k.baglanti; r.bicim = b;
         r.sayfalar = g[b].map(function (a) { return a.sayfa; });
         r.aktif = k.aktif;
         r.sure = k.tur === 'slider' ? k.sure : r.sure || 8;
         yaz(r, 'gorseller', k.tur === 'slider' ? d : null);
-        yaz(r, 'gecis', k.tur === 'slider' ? r.gecis || 'kaydir' : null);
-        yaz(r, 'videoYerlesim', k.tur === 'video' && videoSigmaz(k, BICIM_OLCU[b]) ? 'bulanik' : null);
+        yaz(r, 'gecis', k.tur === 'slider' ? k.gecis : null);
+        yaz(r, 'baglantilar', k.tur === 'slider' && k.asil.some(function (a) { return a.baglanti; }) ? d.map(function (x, i) { return (k.asil[i] || {}).baglanti || ''; }) : null);
+        yaz(r, 'videoYerlesim', video ? secenek(VIDEO_MODLARI, videoModu(k, o)).netice : null);
+        yaz(r, 'videoOdak', video ? videoOdagi(k, o) : null);
+        yaz(r, 'videoZemin', video && videoModu(k, o) === 'renkli' ? k.zemin : null);
+        yaz(r, 'sesli', video && k.ses === 'sesli' ? true : null);
+        yaz(r, 'dokununcaSes', video && k.ses === 'dokununca' ? true : null);
+        yaz(r, 'tekrar', video && !k.tekrar ? false : null);
+        yaz(r, 'geriSayim', k.geriSayim && k.bitis ? true : null);
+        yaz(r, 'gunler', k.gunler); yaz(r, 'saat', k.saat);
+        yaz(r, 'gunlukSinir', k.gunlukSinir || null);
+        yaz(r, 'oncelik', secenek(ONCELIKLER, k.oncelik).uygulama);
         yaz(r, 'baslangic', k.baslangic); yaz(r, 'bitis', k.bitis);
         yaz(r, 'dugme', k.dugme); yaz(r, 'kod', k.kod);
         yaz(r, 'diller', diller); yaz(r, 'ulkeler', ulkeler);
@@ -169,17 +227,27 @@
     } else if (p.tip === 'site') {
       var s = grupla(p, hedef);
       Object.keys(s).forEach(function (b) {
-        var id = k.id + p.kod + BICIM_KOD[b], o = BICIM_OLCU[b], d = k.dosya[o].map(siteYolu), r = bul(id);
+        var id = k.id + p.kod + BICIM_KOD[b], o = alanOlcu(k, p, s[b][0]), d = k.dosya[o].map(siteYolu), r = bul(id);
         var mobil = b === 'bant' ? k.dosya['16x9'].map(siteYolu) : [];
-        var taban = { agirlik: 5, oncelik: 3, siklik: 0, cihaz: 'hepsi', utm: true, gunler: [], saat: null, tema: 'zumrut', reklamveren: '' };
+        var taban = { agirlik: 5, utm: true, tema: 'zumrut', reklamveren: '' };
         Object.keys(taban).forEach(function (x) { if (r[x] === undefined) r[x] = taban[x]; });
         r.id = id; r.ad = k.ad; r.alt = r.alt || k.ad; r.durum = k.aktif ? 'aktif' : 'durduruldu'; r.tur = k.tur;
         r.alanlar = s[b].map(function (a) { return a.id; });
         r.baglanti = k.baglanti; r.dugme = k.dugme; r.kod = k.kod; r.baslangic = k.baslangic; r.bitis = k.bitis;
         r.diller = diller; yaz(r, 'ulkeler', ulkeler);
         r.gorsel = k.tur === 'gorsel' ? d[0] : ''; r.mobilGorsel = k.tur === 'gorsel' ? mobil[0] || '' : '';
-        r.slaytlar = k.tur === 'slider' ? d.map(function (x, i) { var y = { gorsel: x }; if (mobil[i]) y.mobil = mobil[i]; return y; }) : [];
-        r.sure = k.sure; r.gecis = r.gecis || 'kaydir';
+        r.slaytlar = k.tur === 'slider' ? d.map(function (x, i) { var y = { gorsel: x }; if (mobil[i]) y.mobil = mobil[i]; if (k.asil[i] && k.asil[i].baglanti) y.baglanti = k.asil[i].baglanti; return y; }) : [];
+        r.sure = k.sure; r.gecis = k.gecis;
+        r.oncelik = secenek(ONCELIKLER, k.oncelik).site; r.siklik = k.gunlukSinir || 0; r.cihaz = k.cihaz; r.gunler = k.gunler; r.saat = k.saat;
+        var vid = k.tur === 'video', mob = vid && mobil[0] ? '16x9' : o;
+        yaz(r, 'videoMobil', vid && mobil[0] && mobil[0] !== d[0] ? mobil[0] : null);
+        yaz(r, 'videoYerlesim', vid ? secenek(VIDEO_MODLARI, videoModu(k, o)).netice : null);
+        yaz(r, 'videoYerlesimMobil', vid && mob !== o ? secenek(VIDEO_MODLARI, videoModu(k, mob)).netice : null);
+        yaz(r, 'videoOdak', vid ? videoOdagi(k, o) : null);
+        yaz(r, 'videoOdakMobil', vid && mob !== o ? videoOdagi(k, mob) : null);
+        yaz(r, 'videoZemin', vid ? k.zemin : null);
+        yaz(r, 'sesDugmesi', vid && k.ses !== 'sessiz' ? true : null);
+        yaz(r, 'tekrar', vid && !k.tekrar ? false : null);
         r.video = k.tur === 'video' ? d[0] : ''; r.poster = k.tur === 'video' ? siteYolu(k.poster) : '';
         out.push(r);
       });
@@ -187,11 +255,13 @@
       hedef.forEach(function (alan) {
         var a = alanBul(p, alan);
         if (!a) return;
-        var id = k.id + p.kod + SEPET_KOD[alan], d = k.dosya[a.olcu].map(adres), r = bul(id);
-        r.id = id; r.ad = k.ad; r.dosya = d[0]; r.baglanti = k.baglanti; r.alan = alan;
+        var id = k.id + p.kod + SEPET_KOD[alan], o = alanOlcu(k, p, a), d = k.dosya[o].map(adres), r = bul(id), vid = k.tur === 'video';
+        r.id = id; r.ad = k.ad; r.dosya = d[0]; r.baglanti = slaytBaglantisi(k, 0); r.alan = alan;
         r.sayfalar = r.sayfalar || ['hepsi']; r.aktif = k.aktif; r.siklik = r.siklik || 'gunde_bir';
-        yaz(r, 'ekler', k.tur === 'slider' ? d.slice(1, 10).map(function (x) { return { dosya: x, baglanti: k.baglanti }; }) : null);
-        yaz(r, 'yerlesim', k.tur === 'video' && videoSigmaz(k, a.olcu) ? 'sigdir' : null);
+        yaz(r, 'ekler', k.tur === 'slider' ? d.slice(1, 10).map(function (x, i) { return { dosya: x, baglanti: slaytBaglantisi(k, i + 1) }; }) : null);
+        yaz(r, 'oran', vid && a.olcu !== '5x1' ? o.replace('x', ':') : null);
+        yaz(r, 'yerlesim', vid && /^(sigdir|renkli)$/.test(videoModu(k, o)) ? 'sigdir' : null);
+        yaz(r, 'sesli', vid && k.ses === 'sesli' ? true : null);
         yaz(r, 'baslangic', k.baslangic); yaz(r, 'bitis', k.bitis);
         out.push(r);
       });
@@ -212,6 +282,12 @@
     });
     yeni.forEach(function (r) { if (idx[r.id]) out.push(r); });
     v[ad] = out;
+    // SepetMix'te geçiş ve süre yerin ayarıdır; ancak istenirse değiştirilir (o yerdeki bütün reklamları etkiler).
+    if (p.tip === 'sepetmix' && !sil && k.tur === 'slider' && k.ortakGecis) (k.hedefler[p.id] || []).forEach(function (alan) {
+      if (alan === 'acilis') return;
+      v.alanlar = v.alanlar || {};
+      v.alanlar[alan] = Object.assign({}, v.alanlar[alan], { gosterim: 'slider', efekt: secenek(GECISLER, k.gecis).sepet, sure: k.sure });
+    });
     if (v.surum == null) v.surum = p.tip === 'site' ? 1 : 2;
     v.guncelleme = new Date().toISOString();
     return v;
@@ -233,7 +309,7 @@
   }
 
   kok.ReklamCekirdek = {
-    OLCULER: OLCULER, DEPO: DEPO, DAL: DAL, RAW: RAW, MERKEZ_DOSYA: MERKEZ_DOSYA, MERKEZ_MEDYA: MERKEZ_MEDYA, KID: KID,
+    OLCULER: OLCULER, GECISLER: GECISLER, VIDEO_MODLARI: VIDEO_MODLARI, ODAKLAR: ODAKLAR, ONCELIKLER: ONCELIKLER, secenek: secenek, alanOlcu: alanOlcu, sayfaBandi: sayfaBandi, slaytBaglantisi: slaytBaglantisi, videoModu: videoModu, DEPO: DEPO, DAL: DAL, RAW: RAW, MERKEZ_DOSYA: MERKEZ_DOSYA, MERKEZ_MEDYA: MERKEZ_MEDYA, KID: KID,
     projeler: projeler, alanBul: alanBul, yeniKampanya: yeniKampanya, kampanyaKimligi: kampanyaKimligi, gerekenOlculer: gerekenOlculer,
     enUygun: enUygun, hataBul: hataBul, kayitlar: kayitlar, listeAdi: listeAdi, listeyeIsle: listeyeIsle, merkezeIsle: merkezeIsle, durum: durum,
   };

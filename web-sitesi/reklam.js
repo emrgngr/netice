@@ -81,7 +81,7 @@
   // ciz(): panelin canlı önizlemesi için kreatifi sayım yapmadan çizer.
   window.NeticeReklam = {
     ALANLAR: ALANLAR, SAYFALAR: SAYFALAR, KONUMLAR: KONUMLAR, BICIMLER: BICIMLER, DILLER: DILLER,
-    VARSAYILAN_DAVET: VARSAYILAN_DAVET, METIN: METIN, uygunMu: uygunMu, medyaCoz: null,
+    VARSAYILAN_DAVET: VARSAYILAN_DAVET, METIN: METIN, uygunMu: uygunMu, medyaCoz: null, slaytDondur: slaytDondur,
     ciz: function (k, alanId, ayar) {
       var alan = ALANLAR.filter(function (a) { return a.id === alanId; })[0] || ALANLAR[0];
       return kreatif(k, alan, ayar || {}, 'a');
@@ -109,7 +109,7 @@
     stilYuklendi = true;
     var l = document.createElement('link');
     l.rel = 'stylesheet';
-    l.href = '/reklam.css?v=2';
+    l.href = '/reklam.css?v=3';
     document.head.appendChild(l);
   }
 
@@ -274,6 +274,47 @@
     return p;
   }
 
+  // Slider geçişi: çıkan slayt "cik", giren "on" sınıfını alır; hareketin kendisi reklam.css'tedir.
+  // Dönen işlev istenen slayta geçirir. Reklam Merkezi'nin önizlemesi de bunu kullanır.
+  function slaytDondur(ser, slaytlar, noktalar) {
+    var cur = 0, zm = 0;
+    var yukle = function (i) { var r = slaytlar[i].querySelector('img'); if (r) r.loading = 'eager'; }; // kutunun dışında bekleyen görsel tembel yüklenmez
+    if (slaytlar.length > 1) yukle(1);
+    return function (i) {
+      i = (i + slaytlar.length) % slaytlar.length;
+      if (i === cur) return;
+      clearTimeout(zm);
+      slaytlar.forEach(function (s) { s.classList.remove('cik'); });
+      ser.classList.add('nr-dondu');
+      slaytlar[cur].classList.remove('on'); slaytlar[cur].classList.add('cik');
+      if (noktalar) { noktalar.children[cur].classList.remove('on'); noktalar.children[i].classList.add('on'); }
+      slaytlar[i].classList.add('on');
+      cur = i;
+      yukle((cur + 1) % slaytlar.length);
+      zm = setTimeout(function () { slaytlar.forEach(function (s) { s.classList.remove('cik'); }); }, 750);
+    };
+  }
+
+  // Videoyu kutusuna yerleştirir: doldur | bulanik | renkli | uzat (uygulamalardaki videoYerlesim ile aynı).
+  function videoKutusu(k, v) {
+    var mob = cihaz === 'mobil';
+    var yer = (mob && k.videoYerlesimMobil) || k.videoYerlesim, odak = mob && k.videoYerlesimMobil ? k.videoOdakMobil : k.videoOdak;
+    var kutu = el('div', 'nr-video-kutu nr-yer-' + yer);
+    if (yer === 'renkli' && /^#[0-9a-f]{6}$/i.test(k.videoZemin || '')) kutu.style.background = k.videoZemin;
+    if (yer === 'bulanik' && k.poster) { var z = el('span', 'nr-video-zemin'); z.style.backgroundImage = 'url("' + medya(k.poster).replace(/["\\\n]/g, encodeURIComponent) + '")'; kutu.appendChild(z); }
+    v.style.objectPosition = { ust: 'top', alt: 'bottom', sol: 'left', sag: 'right' }[odak] || 'center';
+    kutu.appendChild(v);
+    return kutu;
+  }
+  function sesDugmesi(v) {
+    var d = el('button', 'nr-ses');
+    var ciz = function () { d.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z"/>' + (v.muted ? '<path d="M17 9l5 6M22 9l-5 6"/>' : '<path d="M17 8a5 5 0 0 1 0 8"/>') + '</svg>'; d.setAttribute('aria-pressed', String(!v.muted)); };
+    d.type = 'button'; d.setAttribute('aria-label', dil === 'tr' ? 'Ses' : 'Sound');
+    d.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); v.muted = !v.muted; if (v.paused) v.play(); ciz(); });
+    ciz();
+    return d;
+  }
+
   // Bir kampanyanın kreatifini çizer; tıklama ve görülme sayımı bağlanır.
   function kreatif(k, alan, ayar, surum) {
     var kutu = el('div', 'nr-reklam nr-' + (k.tur || 'gorsel') + ' nr-bicim-' + alan.bicim);
@@ -301,6 +342,7 @@
     } else if (tur === 'slider' && k.slaytlar && k.slaytlar.length) {
       var ser = el('div', 'nr-slider');
       var noktalar = el('div', 'nr-noktalar');
+      var basla;
       var slaytlar = k.slaytlar.map(function (s, i) {
         var sa = bag(el('a', 'nr-slayt' + (i ? '' : ' on')), s.baglanti);
         sa.appendChild(resim(k, s.gorsel, s.mobil, null, s.alt));
@@ -308,21 +350,17 @@
         var nk = el('button', i ? '' : 'on');
         nk.type = 'button';
         nk.setAttribute('aria-label', String(i + 1));
-        nk.addEventListener('click', function () { git(i); });
+        nk.addEventListener('click', function () { git(i); if (basla) basla(); }); // elle geçince süre baştan sayılır
         noktalar.appendChild(nk);
         return sa;
       });
-      var cur = 0;
-      var git = function (i) {
-        slaytlar[cur].classList.remove('on'); noktalar.children[cur].classList.remove('on');
-        cur = (i + slaytlar.length) % slaytlar.length;
-        slaytlar[cur].classList.add('on'); noktalar.children[cur].classList.add('on');
-      };
+      var cur = 0, dondur = slaytDondur(ser, slaytlar, noktalar);
+      var git = function (i) { cur = (i + slaytlar.length) % slaytlar.length; dondur(cur); };
       if (slaytlar.length > 1) {
         var sure = Math.max(2, Number(k.sure) || 4) * 1000;
         // Fare üstündeyken durur, ayrılınca sürer.
         var zm = 0;
-        var basla = function () { clearInterval(zm); zm = setInterval(function () { if (!document.hidden) git(cur + 1); }, sure); };
+        basla = function () { clearInterval(zm); zm = setInterval(function () { if (!document.hidden) git(cur + 1); }, sure); };
         kutu.addEventListener('mouseenter', function () { clearInterval(zm); });
         kutu.addEventListener('mouseleave', basla);
         basla();
@@ -333,14 +371,15 @@
     } else if (tur === 'video' && k.video) {
       var va = bag(el('a', 'nr-video-ic'));
       var v = document.createElement('video');
-      v.muted = true; v.autoplay = true; v.loop = true; v.playsInline = true;
+      v.muted = true; v.autoplay = true; v.loop = k.tekrar !== false; v.playsInline = true;
       v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
       v.preload = 'metadata';
       if (k.poster) v.poster = medya(k.poster);
-      v.src = medya(k.video);
-      va.appendChild(v);
+      v.src = medya((cihaz === 'mobil' && k.videoMobil) || k.video);
+      va.appendChild(k.videoYerlesim ? videoKutusu(k, v) : v);
       if (k.dugme) va.appendChild(el('span', 'nr-dugme nr-dugme-ust', k.dugme));
       kutu.appendChild(va);
+      if (k.sesDugmesi) kutu.appendChild(sesDugmesi(v));
     } else {
       var ga = bag(el('a', 'nr-gorsel-ic'));
       var kaynak = surum === 'b' && k.gorselB ? k.gorselB : k.gorsel;
