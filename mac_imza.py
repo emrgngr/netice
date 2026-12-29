@@ -111,27 +111,26 @@ def hazirla():
         open(f'{OUT}/{fname}.cer', 'wb').write(base64.b64decode(cert['attributes']['certificateContent']))
         print(kind, 'sertifikası:', cert['attributes'].get('name'))
 
-    bid = call('GET', f'/bundleIds?filter[identifier]={BUNDLE}')['data']
-    bid = next(b for b in bid if b['attributes']['identifier'] == BUNDLE)['id']
-    name = f'Netice Mac CI {os.environ.get("GITHUB_RUN_ID", int(time.time()))}'
-    prof = call('POST', '/profiles', {'data': {'type': 'profiles', 'attributes': {'name': name, 'profileType': 'MAC_APP_STORE'},
-                                               'relationships': {
-                                                   'bundleId': {'data': {'type': 'bundleIds', 'id': bid}},
-                                                   'certificates': {'data': [{'type': 'certificates', 'id': state['certificates'][0]}]}}}})['data']
-    state.update(profile=prof['id'], name=name, uuid=prof['attributes']['uuid'])
-    json.dump(state, open(STATE, 'w'))
-    open(f'{OUT}/netice.provisionprofile', 'wb').write(base64.b64decode(prof['attributes']['profileContent']))
-    if os.environ.get('GITHUB_ENV'):
-        with open(os.environ['GITHUB_ENV'], 'a') as f:
-            f.write(f'PROFILE_NAME={name}\nPROFILE_UUID={prof["attributes"]["uuid"]}\n')
-    print('Sertifikalar ve profil hazır:', name)
+    state['profiles'] = []
+    for bundle in os.environ['BUNDLES'].split():
+        bid = call('GET', f'/bundleIds?filter[identifier]={bundle}')['data']
+        bid = next(b for b in bid if b['attributes']['identifier'] == bundle)['id']
+        name = f'Netice Mac CI {bundle} {os.environ.get("GITHUB_RUN_ID", int(time.time()))}'
+        prof = call('POST', '/profiles', {'data': {'type': 'profiles', 'attributes': {'name': name, 'profileType': 'MAC_APP_STORE'},
+                                                   'relationships': {
+                                                       'bundleId': {'data': {'type': 'bundleIds', 'id': bid}},
+                                                       'certificates': {'data': [{'type': 'certificates', 'id': state['certificates'][0]}]}}}})['data']
+        state['profiles'].append(prof['id'])
+        json.dump(state, open(STATE, 'w'))
+        open(f'{OUT}/{bundle}.provisionprofile', 'wb').write(base64.b64decode(prof['attributes']['profileContent']))
+        print('Profil hazır:', name)
 
 
 def temizle():
     if not os.path.exists(STATE):
         return
     state = json.load(open(STATE))
-    items = ([('profiles', state['profile'])] if state.get('profile') else []) + \
+    items = [('profiles', p) for p in state.get('profiles', [])] + \
             [('certificates', c) for c in state.get('certificates', [])]
     for kind, ident in items:
         req = urllib.request.Request(f'{API}/{kind}/{ident}', method='DELETE',
@@ -143,26 +142,5 @@ def temizle():
             print(kind, ident, 'silinemedi:', e.code, e.read().decode()[:300])
 
 
-def runner_ayarla():
-    """macOS Runner hedefinin Release ayarlarını elle imzaya çevirir."""
-    p = 'macos/Runner.xcodeproj/project.pbxproj'
-    t = open(p).read()
-    marker = 'CODE_SIGN_ENTITLEMENTS = Runner/Release.entitlements;'
-    if t.count(marker) != 1:
-        sys.exit('Runner Release yapılandırması bulunamadı')
-    i = t.index(marker)
-    end = t.index('name = Release;', i)
-    block = t[i:end]
-    block = block.replace('CODE_SIGN_STYLE = Automatic;', 'CODE_SIGN_STYLE = Manual;', 1)
-    block = block.replace('PROVISIONING_PROFILE_SPECIFIER = "";',
-                          f'PROVISIONING_PROFILE_SPECIFIER = "{json.load(open(STATE))["name"]}";', 1)
-    extra = (f'\n\t\t\t\tDEVELOPMENT_TEAM = {os.environ["APPLE_TEAM_ID"].strip()};'
-             f'\n\t\t\t\tCODE_SIGN_IDENTITY = "Apple Distribution";'
-             f'\n\t\t\t\t"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Distribution";')
-    block = block.replace(marker, marker + extra, 1)
-    open(p, 'w').write(t[:i] + block + t[end:])
-    print('macOS Runner Release imza ayarı yazıldı')
-
-
 if __name__ == '__main__':
-    {'kontrol': kontrol, 'hazirla': hazirla, 'temizle': temizle, 'runner': runner_ayarla}[sys.argv[1]]()
+    {'kontrol': kontrol, 'hazirla': hazirla, 'temizle': temizle}[sys.argv[1]]()

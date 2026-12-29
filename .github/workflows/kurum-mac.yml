@@ -24,14 +24,15 @@ jobs:
         run: |
           read -r IS P < istek.txt; echo "is=$IS" >> "$GITHUB_OUTPUT"; echo "program=$(jq -cRn --arg p "$P" '$p|split(" ")')" >> "$GITHUB_OUTPUT"
       - name: Açık anahtar ve Apple kayıtları
-        if: steps.oku.outputs.is == 'anahtar'
+        if: contains('anahtar kimlik', steps.oku.outputs.is)
         run: |
           printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$RUNNER_TEMP/k.p8"; export ASC_KEY_PATH="$RUNNER_TEMP/k.p8"
           node kasa.js acik "$ASC_KEY_PATH"; pip3 install --quiet --break-system-packages pyjwt cryptography
+          read -r IS P < istek.txt; if [ "$IS" = kimlik ]; then python3 kimlik.py $P; fi
           python3 kayitlar.py; rm -f "$ASC_KEY_PATH"
   mac:
     needs: hazirlik
-    if: needs.hazirlik.outputs.is != 'anahtar'
+    if: needs.hazirlik.outputs.is == 'dene'
     strategy:
       fail-fast: false
       matrix:
@@ -72,3 +73,27 @@ jobs:
       - name: Anahtarı sil
         if: always()
         run: rm -rf "$RUNNER_TEMP/k.p8" "$RUNNER_TEMP/p" "$RUNNER_TEMP/p.tgz"
+  # "denetle" imzalı paketi Apple'ın denetiminden geçirir, "yukle" App Store Connect'e yükler. İncelemeye göndermez.
+  paket:
+    needs: hazirlik
+    if: contains('denetle yukle', needs.hazirlik.outputs.is)
+    runs-on: macos-latest
+    timeout-minutes: 60
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: İmzala
+        run: |
+          mkdir -p ~/.appstoreconnect/private_keys; export ASC_KEY_PATH=~/.appstoreconnect/private_keys/AuthKey_$(printf %s "$ASC_KEY_ID" | tr -d '[:space:]').p8
+          printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$ASC_KEY_PATH"
+          read -r IS P < istek.txt; YUKLE=$([ "$IS" = yukle ] && echo 1 || echo 0) bash paket.sh $P
+      - name: Anahtarı sil
+        if: always()
+        run: rm -rf ~/.appstoreconnect "$RUNNER_TEMP"/q-* build
