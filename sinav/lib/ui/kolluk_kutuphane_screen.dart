@@ -676,14 +676,16 @@ class KollukMevzuatScreen extends StatefulWidget {
   );
 
   /// Kimlikle aç (ör. konu ekranından "Resmî metni oku").
-  static Future<void> openId(BuildContext context, String id, {String? maddeNo}) async {
+  /// [guncel]: değişiklik duyurusundan açılıyorsa önce yeni metin beklenir.
+  static Future<void> openId(BuildContext context, String id, {String? maddeNo, KMaddeTur tur = KMaddeTur.madde, bool guncel = false}) async {
     final k = KollukKutuphane.instance;
     await k.hazirla();
+    if (guncel) await k.tazele();
     final m = k.bul(id);
     if (m == null || !context.mounted) return;
     int? sira;
     if (maddeNo != null) {
-      final i = k.maddelerOf(m).indexWhere((x) => x.tur == KMaddeTur.madde && x.no == maddeNo);
+      final i = k.maddelerOf(m).indexWhere((x) => x.tur == tur && x.no == maddeNo);
       if (i >= 0) sira = i;
     }
     await open(context, m, madde: sira);

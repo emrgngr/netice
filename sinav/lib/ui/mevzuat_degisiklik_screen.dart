@@ -52,7 +52,7 @@ class MevzuatDegisiklikListesi extends StatelessWidget {
                             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                               Wrap(spacing: 6, runSpacing: 6, children: [
                                 if (!p.mevzuatSeen.contains(d.id)) Pill(tr('Yeni'), bg: c.btn, fg: Colors.white),
-                                if (d.yururluk != null) Pill(fmtDate(d.yururluk!)),
+                                if (d.tarih != null) Pill(fmtDate(d.tarih!)),
                                 Pill(tr('{0} madde', [d.maddeler.length])),
                               ]),
                               const SizedBox(height: 8),
@@ -106,7 +106,7 @@ class MevzuatDegisiklikEkrani extends StatelessWidget {
           ),
           padding: const EdgeInsets.all(18),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text([if (d.kanun.isNotEmpty) d.kanun, if (d.yururluk != null) tr('Yürürlük: {0}', [fmtDate(d.yururluk!)])].join(' · '),
+            Text([if (d.kanun.isNotEmpty) d.kanun, if (d.yururluk != null) tr('Yürürlük: {0}', [fmtDate(d.yururluk!)]) else if (d.tespit != null) tr('Resmî metinde görüldü: {0}', [fmtDate(d.tespit!)])].join(' · '),
                 style: TextStyle(color: Colors.white.withValues(alpha: .9), fontSize: 13, fontWeight: FontWeight.w700)),
             const SizedBox(height: 8),
             Text(d.baslik, style: const TextStyle(color: Colors.white, fontSize: 21, fontWeight: FontWeight.w800, height: 1.25)),
@@ -170,7 +170,7 @@ class _MaddeKarti extends StatelessWidget {
           const SizedBox(height: 10),
           FilledButton.icon(
             key: ValueKey('maddeyi-oku-${m.ad}-${m.konu}'),
-            onPressed: () => KollukMevzuatScreen.openId(context, m.kanun, maddeNo: m.no.isEmpty ? null : m.no),
+            onPressed: () => KollukMevzuatScreen.openId(context, m.kanun, maddeNo: m.no.isEmpty ? null : m.no, tur: m.tur, guncel: true),
             icon: const Icon(Icons.menu_book_rounded, size: 18),
             label: Text(tr('Maddenin tamamını oku')),
           ),
@@ -180,27 +180,30 @@ class _MaddeKarti extends StatelessWidget {
   }
 }
 
-/// Telefon bildirimi açık mı? İzin yoksa tek dokunuşla istenir. Telefon dışında
-/// (bilgisayar) yer kaplamaz: orada kart ana sayfada çıkar.
-class MevzuatBildirimAnahtari extends StatefulWidget {
-  const MevzuatBildirimAnahtari({super.key});
-
-  @override
-  State<MevzuatBildirimAnahtari> createState() => _MevzuatBildirimAnahtariState();
-}
-
-class _MevzuatBildirimAnahtariState extends State<MevzuatBildirimAnahtari> {
-  bool? _izin;
+/// Bildirim izninin ve "haber ver" ayarının ortak durumu. Telefonun
+/// ayarlarından dönünce izin yeniden okunur.
+mixin _BildirimDurumu<T extends StatefulWidget> on State<T> {
+  bool? izin;
+  late final AppLifecycleListener _dinle;
 
   @override
   void initState() {
     super.initState();
-    MevzuatBildirim.izinli().then((v) {
-      if (mounted) setState(() => _izin = v);
-    });
+    _dinle = AppLifecycleListener(onResume: _oku);
+    _oku();
   }
 
-  Future<void> _degis(bool v) async {
+  @override
+  void dispose() {
+    _dinle.dispose();
+    super.dispose();
+  }
+
+  void _oku() => MevzuatBildirim.izinli().then((v) {
+        if (mounted && v != izin) setState(() => izin = v);
+      });
+
+  Future<void> degis(bool v) async {
     final p = ProgressScope.read(context);
     final m = ScaffoldMessenger.of(context);
     if (!v) {
@@ -210,26 +213,121 @@ class _MevzuatBildirimAnahtariState extends State<MevzuatBildirimAnahtari> {
     }
     final oldu = await MevzuatBildirim.izinIste(p);
     if (!mounted) return;
-    setState(() => _izin = oldu);
-    if (!oldu) m.showSnackBar(SnackBar(content: Text(tr('Bildirim izni kapalı. Telefonunun ayarlarından bu uygulama için bildirimleri aç.'))));
+    setState(() => izin = oldu);
+    if (oldu) return;
+    m.showSnackBar(SnackBar(
+      content: Text(tr('Bildirim izni kapalı. Telefonunun ayarlarından bu uygulama için bildirimleri aç.')),
+      action: SnackBarAction(label: tr('Ayarları aç'), onPressed: MevzuatBildirim.ayarAc),
+    ));
   }
+}
+
+/// Telefon bildirimi açık mı? İzin yoksa tek dokunuşla istenir. Telefon dışında
+/// (bilgisayar) anahtar yer kaplamaz: orada kart ana sayfada çıkar. Altında hangi
+/// değişikliklerin gösterileceği seçilir.
+class MevzuatBildirimAnahtari extends StatefulWidget {
+  const MevzuatBildirimAnahtari({super.key});
 
   @override
+  State<MevzuatBildirimAnahtari> createState() => _MevzuatBildirimAnahtariState();
+}
+
+class _MevzuatBildirimAnahtariState extends State<MevzuatBildirimAnahtari> with _BildirimDurumu {
+  @override
   Widget build(BuildContext context) {
-    if (_izin == null) return const SizedBox.shrink();
     final c = context.c;
     final p = ProgressScope.of(context);
     return Material(
       color: c.card,
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20), side: BorderSide(color: c.line)),
       clipBehavior: Clip.antiAlias,
-      child: SwitchListTile(
-        key: const ValueKey('mevzuat-bildirim'),
-        value: _izin! && p.mevzuatBildirim,
-        onChanged: _degis,
-        secondary: Icon(Icons.notifications_active_rounded, color: c.accInk),
-        title: Text(tr('Mevzuat değişince haber ver'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
-        subtitle: Text(tr('Yalnız senin konularındaki değişiklikler için kısa bir bildirim gelir.'), style: TextStyle(color: c.sub, height: 1.35)),
+      child: Column(children: [
+        if (izin != null)
+          SwitchListTile(
+            key: const ValueKey('mevzuat-bildirim'),
+            value: izin! && p.mevzuatBildirim,
+            onChanged: degis,
+            secondary: Icon(Icons.notifications_active_rounded, color: c.accInk),
+            title: Text(tr('Mevzuat değişince haber ver'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+            subtitle: Text(tr('Resmî metinler her gün denetlenir. Değişiklik olunca kısa bir bildirim gelir.'), style: TextStyle(color: c.sub, height: 1.35)),
+          ),
+        RadioGroup<bool>(
+          groupValue: p.mevzuatHepsi,
+          onChanged: (v) {
+            p.setMevzuatHepsi(v ?? p.mevzuatHepsi);
+            MevzuatBildirim.guncelle(p);
+          },
+          child: Column(children: [
+            for (final (v, ad) in [(true, tr('Bütün mevzuat')), (false, tr('Yalnız benim konularım'))])
+              RadioListTile<bool>(
+                key: ValueKey('mevzuat-hepsi-$v'),
+                value: v,
+                dense: true,
+                title: Text(ad, style: TextStyle(fontSize: 14.5, fontWeight: FontWeight.w600, color: c.ink)),
+              ),
+          ]),
+        ),
+      ]),
+    );
+  }
+}
+
+/// Profil: bildirimler kapalıysa ne işe yaradığını anlatan kart ve "Bildirimleri
+/// aç" düğmesi; açıksa tek satır. Telefon dışında görünmez.
+class BildirimleriAcKarti extends StatefulWidget {
+  const BildirimleriAcKarti({super.key});
+
+  @override
+  State<BildirimleriAcKarti> createState() => _BildirimleriAcKartiState();
+}
+
+class _BildirimleriAcKartiState extends State<BildirimleriAcKarti> with _BildirimDurumu {
+  @override
+  Widget build(BuildContext context) {
+    if (izin == null) return const SizedBox.shrink();
+    final c = context.c;
+    final p = ProgressScope.of(context);
+    if (izin! && p.mevzuatBildirim) {
+      return Padding(
+        padding: const EdgeInsets.only(top: 12),
+        child: SCard(
+          onTap: () => MevzuatDegisiklikListesi.open(context),
+          child: Row(children: [
+            Icon(Icons.notifications_active_rounded, color: c.accInk),
+            const SizedBox(width: 12),
+            Expanded(child: Text(tr('Bildirimler açık: mevzuat değişince haberin olur.'), style: TextStyle(color: c.ink, fontWeight: FontWeight.w700, height: 1.35))),
+            Icon(Icons.chevron_right_rounded, color: c.sub),
+          ]),
+        ),
+      );
+    }
+    return Padding(
+      padding: const EdgeInsets.only(top: 12),
+      child: Container(
+        key: const ValueKey('bildirimleri-ac-karti'),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(22),
+          gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [c.hero1, c.hero2]),
+        ),
+        padding: const EdgeInsets.all(18),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(children: [
+            const Icon(Icons.notifications_off_rounded, color: Colors.white, size: 26),
+            const SizedBox(width: 12),
+            Expanded(child: Text(tr('Bildirimler kapalı'), style: const TextStyle(color: Colors.white, fontSize: 18, fontWeight: FontWeight.w800))),
+          ]),
+          const SizedBox(height: 8),
+          Text(tr('Bir kanun ya da yönetmelik değiştiğinde haberin olsun. Bildirimleri açarsan değişikliği kısa sürede öğrenir, önceki ve yeni hâlini okursun.'),
+              style: const TextStyle(color: Colors.white, fontSize: 14.5, height: 1.45)),
+          const SizedBox(height: 14),
+          FilledButton.icon(
+            key: const ValueKey('bildirimleri-ac'),
+            style: FilledButton.styleFrom(backgroundColor: Colors.white, foregroundColor: c.hero2),
+            onPressed: () => degis(true),
+            icon: const Icon(Icons.notifications_active_rounded, size: 18),
+            label: Text(tr('Bildirimleri aç'), style: const TextStyle(fontWeight: FontWeight.w800)),
+          ),
+        ]),
       ),
     );
   }

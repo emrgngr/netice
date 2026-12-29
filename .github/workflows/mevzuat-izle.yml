@@ -1,19 +1,25 @@
 name: Mevzuat izleme
 
-# Netice Sınav'ın dayandığı kanunları (tool/mevzuat/kanunlar.json) haftalık
-# olarak mevzuat.gov.tr'den denetler. Görünen kanun metninin sha256 özeti
-# reklamlar dalındaki surum/mevzuat_izleme.json'daki önceki özetle
-# karşılaştırılır; uygulama bu dosyadan "son kontrol" tarihini ve "Değişti"
-# rozetini gösterir. Bir kanun değişince "Mevzuat değişti: <ad>" issue'su
-# açılır: ilgili konuların sorularını gözden geçirip gerekirse
-# "Mevzuat değişikliğini duyur" (sinav-mevzuat-duyur.yml) ile kart yayınlayın.
-# Açılamayan adresler iş özetinde listelenir; çalışma başarısız sayılmaz.
+# Günde iki kez: Kolluk kütüphanesindeki bütün metinleri, Netice Sınav'ın
+# dayandığı mevzuatı ve Netice'nin eğitim mevzuatını resmî kaynaklardan indirir,
+# elimizdeki metinle madde madde karşılaştırır (tool/mevzuat/otomatik.py).
+# Gerçek bir değişiklik varsa kimseyi beklemeden duyurur: reklamlar dalındaki
+# surum/mevzuat_degisiklik.json güncellenir; uygulamalarda bilgi kartı, Sınav ve
+# Kolluk'ta telefon bildirimi çıkar. Şüpheli fark duyurulmaz, issue açılır.
+#
+# Zamanlama yalnız varsayılan daldaki (main) kopyadan çalışır: bu dosya
+# değişince aynısı main'e de konmalıdır. Betikler hep ilk-surum'dan alınır.
 on:
   schedule:
-    - cron: '17 4 * * 1' # Pazartesi 07:17 (TSİ)
+    - cron: '17 4 * * *' # 07:17 (TSİ)
+    - cron: '17 14 * * *' # 17:17 (TSİ)
   workflow_dispatch:
   push:
-    branches: ['claude/**']
+    branches: [ilk-surum]
+    paths:
+      - '.github/workflows/mevzuat-izle.yml'
+      - 'tool/mevzuat/**'
+  pull_request:
     paths:
       - '.github/workflows/mevzuat-izle.yml'
       - 'tool/mevzuat/**'
@@ -22,43 +28,47 @@ permissions:
   contents: write
   issues: write
 
-concurrency:
-  group: surum-json
-  cancel-in-progress: false
-
 jobs:
-  izle:
+  test:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
     steps:
-      # Zamanlanmış çalışma varsayılan daldan (main) başlar; betikler ilk-surum dalında.
       - uses: actions/checkout@v5
         with:
-          ref: ${{ github.event_name == 'schedule' && 'ilk-surum' || '' }}
-      - name: izle.py denetimi
-        run: python3 tool/mevzuat/izle_test.py
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'ilk-surum' }}
+      - run: python3 tool/mevzuat/izle_test.py
+      - run: python3 tool/mevzuat/otomatik_test.py
+
+  izle:
+    needs: test
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    concurrency:
+      group: mevzuat-izle
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ilk-surum
       - name: reklamlar dalını al
-        run: |
-          git clone --depth 1 --branch reklamlar "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" d \
-            || { git init -q -b reklamlar d; cd d; git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"; }
-      - name: mevzuat.gov.tr'yi denetle
+        run: git clone -q --depth 1 --branch reklamlar "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" d
+      - name: Mevzuatı denetle
         env:
           GH_TOKEN: ${{ github.token }}
+        run: python3 tool/mevzuat/otomatik.py --d d --ozet "$GITHUB_STEP_SUMMARY" --issue-ac
+      # Kaynaklar açılmadığı için iş kırmızı bitse de bulunanlar kaydedilir.
+      - name: Yayınla
+        if: ${{ !cancelled() }}
         run: |
-          python3 tool/mevzuat/izle.py \
-            --durum d/surum/mevzuat_izleme.json \
-            --ozet "$GITHUB_STEP_SUMMARY" \
-            --degisenler degisen.json \
-            --issue-ac
-      - name: Gönder
-        working-directory: d
-        run: |
+          cd d
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add surum/mevzuat_izleme.json
-          git commit -q -m "Mevzuat izleme: $(date -u +%F)" || { echo "değişiklik yok"; exit 0; }
-          for i in 1 2 3; do
+          git add surum/mevzuat_metin surum/mevzuat_otomatik.json surum/mevzuat_degisiklik.json surum/mevzuat_izleme.json
+          git commit -q -m "Mevzuat denetimi: $(date -u +%F)" || { echo "değişiklik yok"; exit 0; }
+          for i in 1 2 3 4 5; do
             git push -q origin HEAD:reklamlar && exit 0
-            git pull -q --rebase origin reklamlar || true
+            git pull -q --rebase -X theirs origin reklamlar || git rebase --abort || true
+            sleep 5
           done
           exit 1

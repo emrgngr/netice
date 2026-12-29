@@ -1,0 +1,128 @@
+{
+ "_aciklama": "Netice (öğretmen, okul) uygulamasında değişince bilgi kartı çıkan mevzuat. ayrica: kolluk kütüphanesinde ya da kanunlar.json'da zaten izlenen, Netice'yi de ilgilendiren metinlerin mevzuat.gov.tr numaraları (no/tür).",
+ "liste": [
+  {
+   "id": "egt_mebt",
+   "ad": "Millî Eğitim Temel Kanunu",
+   "no": 1739,
+   "tur": 1,
+   "tertip": 5,
+   "mid": "104223"
+  },
+  {
+   "id": "egt_ilkogretim",
+   "ad": "İlköğretim ve Eğitim Kanunu",
+   "no": 222,
+   "tur": 1,
+   "tertip": 4,
+   "mid": "104574"
+  },
+  {
+   "id": "egt_ogretmenlik",
+   "ad": "Öğretmenlik Mesleği Kanunu",
+   "no": 7528,
+   "tur": 1,
+   "tertip": 5,
+   "mid": "332571"
+  },
+  {
+   "id": "egt_ozel_ogretim",
+   "ad": "Özel Öğretim Kurumları Kanunu",
+   "no": 5580,
+   "tur": 1,
+   "tertip": 5,
+   "mid": "103217"
+  },
+  {
+   "id": "egt_yuksekogretim",
+   "ad": "Yükseköğretim Kanunu",
+   "no": 2547,
+   "tur": 1,
+   "tertip": 5,
+   "mid": "102922"
+  },
+  {
+   "id": "egt_mesleki_egitim",
+   "ad": "Mesleki Eğitim Kanunu",
+   "no": 3308,
+   "tur": 1,
+   "tertip": 5,
+   "mid": "104448"
+  },
+  {
+   "id": "egt_ortaogretim_yon",
+   "ad": "Millî Eğitim Bakanlığı Ortaöğretim Kurumları Yönetmeliği",
+   "kisa": "Ortaöğretim Kurumları Yönetmeliği",
+   "no": 18812,
+   "tur": 7,
+   "tertip": 5,
+   "mid": "108441"
+  },
+  {
+   "id": "egt_ilkogretim_yon",
+   "ad": "Millî Eğitim Bakanlığı Okul Öncesi Eğitim ve İlköğretim Kurumları Yönetmeliği",
+   "kisa": "Okul Öncesi ve İlköğretim Kurumları Yönetmeliği",
+   "no": 19942,
+   "tur": 7,
+   "tertip": 5,
+   "mid": "107845"
+  },
+  {
+   "id": "egt_olcme_yon",
+   "ad": "Millî Eğitim Bakanlığı Ölçme ve Değerlendirme Yönetmeliği",
+   "kisa": "MEB Ölçme ve Değerlendirme Yönetmeliği",
+   "no": 40317,
+   "tur": 7,
+   "tertip": 5,
+   "mid": "154616"
+  },
+  {
+   "id": "egt_ozel_ogretim_yon",
+   "ad": "Millî Eğitim Bakanlığı Özel Öğretim Kurumları Yönetmeliği",
+   "kisa": "Özel Öğretim Kurumları Yönetmeliği",
+   "no": 15970,
+   "tur": 7,
+   "tertip": 5,
+   "mid": "109412"
+  },
+  {
+   "id": "egt_ozel_egitim_yon",
+   "ad": "Özel Eğitim Hizmetleri Yönetmeliği",
+   "no": 24736,
+   "tur": 7,
+   "tertip": 5,
+   "mid": "105852"
+  },
+  {
+   "id": "egt_ogretmen_atama_yon",
+   "ad": "Millî Eğitim Bakanlığı Öğretmen Atama ve Yer Değiştirme Yönetmeliği",
+   "kisa": "Öğretmen Atama ve Yer Değiştirme Yönetmeliği",
+   "no": 20694,
+   "tur": 7,
+   "tertip": 5,
+   "mid": "107395"
+  },
+  {
+   "id": "egt_sosyal_etkinlik_yon",
+   "ad": "Millî Eğitim Bakanlığı Eğitim Kurumları Sosyal Etkinlikler Yönetmeliği",
+   "kisa": "Sosyal Etkinlikler Yönetmeliği",
+   "no": 23639,
+   "tur": 7,
+   "tertip": 5,
+   "mid": "106444"
+  },
+  {
+   "id": "egt_rehberlik_yon",
+   "ad": "Millî Eğitim Bakanlığı Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği",
+   "kisa": "Rehberlik Hizmetleri Yönetmeliği",
+   "no": 34760,
+   "tur": 7,
+   "tertip": 5,
+   "mid": "105009"
+  }
+ ],
+ "ayrica": [
+  "657/1",
+  "6698/1"
+ ]
+}

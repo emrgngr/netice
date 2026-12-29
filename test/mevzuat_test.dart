@@ -19,6 +19,9 @@ void main() {
     expect(l.every((d) => d.maddeler.isNotEmpty && d.kaynak.startsWith('https://www.mevzuat.gov.tr')), isTrue);
     expect(mevzuatDegisiklikleriCoz({'degisiklikler': [{'id': 'x', 'uygulamalar': ['netice']}, 5]}), isEmpty);
     expect(mevzuatDegisiklikleriCoz(null), isEmpty);
+    // Kendiliğinden bulunan: yürürlük günü bilinmiyorsa görüldüğü gün.
+    final o = mevzuatDegisiklikleriCoz({'degisiklikler': [{'id': 'oto', 'baslik': 'B', 'tespit': '2026-12-29', 'uygulamalar': ['netice']}]}).single;
+    expect((o.yururluk, o.tarih), (null, DateTime(2026, 12, 29)));
   });
 
   testWidgets('kart çıkar, başlık değişikliğin sayfasını açar, okunan bir daha çıkmaz', (t) async {

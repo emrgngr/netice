@@ -36,6 +36,9 @@ import UserNotifications
         merkez.requestAuthorization(options: [.alert, .sound]) { oldu, _ in
           DispatchQueue.main.async { result(oldu) }
         }
+      case "ayarAc":
+        if let u = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(u) }
+        result(nil)
       case "kur":
         YarisHatirlatma.kur(call.arguments as? [String: Any] ?? [:])
         result(nil)
