@@ -1,0 +1,58 @@
+name: Kurum programları, Mac
+
+# Netice Kitabe, Künye, Mihman ve Nizam'ın Mac App Store sürümleri. Program dosyaları bu depoda yalnız şifreli durur.
+# istek.txt ne yapılacağını söyler: "anahtar" kapatma için gereken açık anahtarı ve Apple kayıtlarını yazar, "dene <program>" imzasız derleyip Mac'te açar.
+on:
+  push:
+    paths: ['istek.txt']
+permissions:
+  contents: read
+
+jobs:
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: API anahtarı
+        run: |
+          printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$RUNNER_TEMP/k.p8"
+          echo "ASC_KEY_PATH=$RUNNER_TEMP/k.p8" >> "$GITHUB_ENV"
+          read -r IS PROGRAM < istek.txt; echo "IS=$IS" >> "$GITHUB_ENV"; echo "PROGRAM=$PROGRAM" >> "$GITHUB_ENV"
+      - name: Açık anahtar ve Apple kayıtları
+        if: env.IS == 'anahtar'
+        run: |
+          node kasa.js acik "$ASC_KEY_PATH"
+          security find-certificate -a -Z -c "Apple Root CA" /System/Library/Keychains/SystemRootCertificates.keychain | grep -E "SHA-256|labl"
+          pip3 install --quiet --break-system-packages pyjwt cryptography
+          python3 - <<'PY'
+          import mac_imza as m
+          for b in m.call('GET', '/bundleIds?limit=200')['data']: print('kimlik', b['attributes']['identifier'], b['attributes']['platform'])
+          for a in m.call('GET', '/apps?limit=200')['data']: print('uygulama', a['attributes']['bundleId'], a['attributes']['name'])
+          PY
+      - name: Derle (imzasız) ve Mac'te aç
+        if: env.IS == 'dene'
+        run: |
+          node kasa.js ac "$ASC_KEY_PATH" "$PROGRAM.kasa" "$RUNNER_TEMP/p.tgz"
+          mkdir "$RUNNER_TEMP/p"; tar xzf "$RUNNER_TEMP/p.tgz" -C "$RUNNER_TEMP/p" --strip-components 1; bash dene.sh "$RUNNER_TEMP/p"
+      - name: Sonuç
+        if: always() && env.IS == 'dene'
+        run: |
+          mkdir -p sonuc; cp "$RUNNER_TEMP"/sonuc/* sonuc/ 2>/dev/null || true; ls -la sonuc
+      - uses: actions/upload-artifact@v4
+        if: always() && env.IS == 'dene'
+        with:
+          name: sonuc
+          path: sonuc
+          retention-days: 3
+          if-no-files-found: ignore
+      - name: Anahtarı sil
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/k.p8" "$RUNNER_TEMP/p" "$RUNNER_TEMP/p.tgz"
