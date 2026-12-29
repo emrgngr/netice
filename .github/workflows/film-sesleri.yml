@@ -1,0 +1,49 @@
+name: Netice ailesi filmi sesleri
+
+# "Bir gün, yedi an" filminin Türkçe sesi (film_1..9) ve eski reklamın düzeltilmiş 5. parçası.
+# Kullanıcı onayı 2026-12-29 (yaklaşık 600 + 170 karakter). Ses ve ayarlar önceki reklamla aynı:
+# seslendir.py produce(), "program-sesleri" önbelleği. GOOGLE_TTS_KEY bilerek verilmez: kredi biterse
+# başka sese geçmez, iş hata verir. Metni değişmeyen parça yeniden ücretlenmez.
+on:
+  push:
+    branches: ['claude/project-thread-s9ai2r']
+    paths: ['tool/video/film_bir_gun_tr.json', '.github/workflows/film-sesleri.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: program-sesleri
+  cancel-in-progress: false
+
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Seslendirme
+        run: |
+          python3 - <<'P'
+          import json, sys
+          sys.path.insert(0, 'tool/video')
+          import seslendir as s
+          asil = s.voice_id
+          def ses():
+              v = asil()
+              print('ses kimliği:', v, flush=True)
+              return v
+          s.voice_id = ses
+          d = json.load(open('tool/video/film_bir_gun_tr.json', encoding='utf-8'))['sahneler']
+          s.produce('tr', [(x['id'], x['metin'], f'build/film/{x["id"]}.mp3') for x in d],
+                    release='program-sesleri', check_credit=True)
+          P
+          ls -l build/film; [ "$(ls build/film/*.mp3 | wc -l)" = 10 ]
+      - uses: actions/upload-artifact@v4
+        with:
+          name: film-sesleri
+          path: build/film/*.mp3
