@@ -84,7 +84,7 @@ jobs:
   paket:
     needs: hazirlik
     if: needs.hazirlik.outputs.is == 'denetle' || needs.hazirlik.outputs.is == 'yukle'
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     timeout-minutes: 60
     env:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
