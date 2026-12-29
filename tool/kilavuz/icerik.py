@@ -526,7 +526,7 @@ SAYFALAR = [
              ('yz', 'Pro + Yapay Zekâ · yıllık', 'Pro\'nun hepsi ve ayda 300 yapay zekâ sorusu. Nottan sık soru üretenler için.'),
              ('donem', 'Sınav dönemi paketi', '3 ay Pro, tek seferlik ödeme. Kendiliğinden yenilenmez.'),
          ],
-         ipucu='Yeni kurulumda bütün Pro özellikleri 14 gün (Eylül\'de 30 gün) ücretsiz denenir. Okula dönüş, Öğretmenler Günü ve karne dönemlerinde yıllık planlar ilk yıl indirimlidir; kampanya varsa bu ekranın üstünde görünür.'),
+         ipucu='Yeni kurulumda bütün Pro özellikleri 30 gün ücretsiz denenir. Okula dönüş, Öğretmenler Günü ve karne dönemlerinde yıllık planlar ilk yıl indirimlidir; kampanya varsa bu ekranın üstünde görünür.'),
     dict(bolum='10', baslik='Ek soru paketi ve okul paketi', ekran='41_pro_alt',
          giris='Aynı ekranı aşağı kaydırdığınızda ek soru paketi, davet ve okul paketi bölümlerini görürsünüz.',
          adimlar=[

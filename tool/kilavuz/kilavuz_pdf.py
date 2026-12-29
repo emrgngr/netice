@@ -710,7 +710,7 @@ def arka_kapak(c):
     c.roundRect(M, y - ph, W - 2 * M, ph, 14, stroke=0, fill=1)
     c.drawImage(ImageReader(_SIMGE['pro']), M + 14, y - ph + 19, 36, 36, mask='auto')
     ty = y - 14
-    ty -= para(c, T('Netice Pro\'yu 14 gün ücretsiz deneyin'), st_pro_b, M + 62, ty, W - 2 * M - 76)
+    ty -= para(c, T('Netice Pro\'yu 30 gün ücretsiz deneyin'), st_pro_b, M + 62, ty, W - 2 * M - 76)
     para(c, T('Dönem raporu, kazanım takibi, gelişmiş grafikler ve daha fazlası. Kredi kartı gerekmez.'),
          st_pro, M + 62, ty - 2, W - 2 * M - 76)
 
