@@ -2,6 +2,52 @@
  "surum": 1,
  "degisiklikler": [
   {
+   "id": "oto-2026-12-30-km-jsga",
+   "otomatik": true,
+   "tespit": "2026-12-30",
+   "kanun": "33275 sayılı Resmî Gazete",
+   "baslik": "JSGA Eğitim Yön. değişti",
+   "kisa": "JSGA Eğitim Yön.: m. 27 ve m. 28 değişti, m. 36 yürürlükten kalktı.",
+   "ozet": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği: m. 27 ve m. 28 değişti, m. 36 yürürlükten kalktı. Değişiklik 33275 sayılı Resmî Gazete'de yayımlandı. Aşağıdaki cümleler resmî metinden aynen alınmıştır.",
+   "uygulamalar": [
+    "kolluk",
+    "sinav"
+   ],
+   "konular": [
+    "km_jsga"
+   ],
+   "maddeler": [
+    {
+     "ad": "JSGA Eğitim Yön. m. 27",
+     "konu": "Kayıt silme",
+     "eski": "(1) Eğitim-öğretimin herhangi bir aşamasında Fakülte veya Meslek Yüksekokuldan ayrılmak isteyen öğrenciler tazminat ödemek şartıyla yazılı başvuruları ile Fakülte veya Meslek Yüksekokuldan ayrılabilirler.",
+     "yeni": "(1) (Değişik:RG-14/11/2025-33077) Subay veya astsubay nasbedilmek üzere lisans veya ön lisans eğitimi yapanlar (yabancı uyruklular hariç) eğitime başladıkları ilk eğitim-öğretim yılının son gününe kadar öğretim masraflarının iki katını kanuni faizi ile birlikte tazminat olarak ödemek suretiyle istifa edebilirler.",
+     "kutuphane": "km_jsga",
+     "madde": "27",
+     "maddeTur": 0
+    },
+    {
+     "ad": "JSGA Eğitim Yön. m. 28",
+     "konu": "Yeterlilik sınavı",
+     "eski": "(2) Sınav ile ilgili komisyonların kurulması, görevlendirme ve çalışma esasları ile sınavın içeriği, yeri ve zamanı Senato tarafından belirlenir.\n(3) Sınav komisyonu başkan ve üyeleri; boşanmış olsalar dahi eşlerinin, üçüncü dereceye kadar (bu derece dâhil) kan ve ikinci dereceye kadar (bu derece dâhil) kayın hısımlarının veya evlatlıklarının katıldığı sınavda görev alamazlar.",
+     "yeni": "(2) (Mülga:RG-9/6/2026-33275)\n(3) (Mülga:RG-9/6/2026-33275)",
+     "kutuphane": "km_jsga",
+     "madde": "28",
+     "maddeTur": 0
+    },
+    {
+     "ad": "JSGA Eğitim Yön. m. 36",
+     "konu": "Mecburi hizmet ve yapılan masrafların geri alınması",
+     "eski": "(1) Fakülte veya Yüksekokulda lisans veya ön lisans eğitimi yapanlar (yabancı uyruklular hariç) her öğretim yılı karşılığında iki yıl süreyle mecburi hizmet yapmakla yükümlüdürler.\n(2) Fakülte veya yüksekokulda kesin kaydı bulunan öğrencilerden; ilişiğinin kesilmesini gerektiren suç işleyenler, ölüm ya da sağlık sebebi hariç başka herhangi bir sebeple ayrılanlar, yükümlülük sürelerinin eksik kısmı ile orantılı olarak kendilerine yapılmış olan öğretim masraflarını ödemek zorundadırlar.",
+     "yeni": "(Mülga:RG-14/11/2025-33077)",
+     "kutuphane": "km_jsga",
+     "madde": "36",
+     "maddeTur": 0
+    }
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23993&MevzuatTur=7&MevzuatTertip=5"
+  },
+  {
    "id": "oto-2026-12-29-km-arama",
    "otomatik": true,
    "tespit": "2026-12-29",
