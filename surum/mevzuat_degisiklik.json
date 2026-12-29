@@ -2,6 +2,579 @@
  "surum": 1,
  "degisiklikler": [
   {
+   "id": "oto-2026-12-29-km-arama",
+   "otomatik": true,
+   "tespit": "2026-12-29",
+   "yururluk": "2026-12-15",
+   "kanun": "33461 sayılı Resmî Gazete",
+   "baslik": "Arama Yön. değişti",
+   "kisa": "Arama Yön.: m. 14, m. 15 ve m. 17 değişti.",
+   "ozet": "Adlî ve Önleme Aramaları Yönetmeliği: m. 14, m. 15 ve m. 17 değişti. Değişiklik 33461 sayılı Resmî Gazete'de yayımlandı. Aşağıdaki cümleler resmî metinden aynen alınmıştır.",
+   "uygulamalar": [
+    "kolluk",
+    "sinav"
+   ],
+   "konular": [
+    "km_arama"
+   ],
+   "maddeler": [
+    {
+     "ad": "Arama Yön. m. 14",
+     "konu": "Askerî mahallerde yapılacak arama",
+     "eski": "Askerî mahallerde yapılacak arama Cumhuriyet savcısının talep ve katılımı ile askerî makamlar tarafından yerine getirilir.",
+     "yeni": "(Değişik:RG-15/12/2026-33461)\nAskerî mahallerde yapılacak arama, Cumhuriyet savcısının nezaretinde askerî makamların katılımıyla adlî kolluk görevlileri tarafından yerine getirilir. Gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısının yazılı emriyle de askerî makamların katılımıyla adlî kolluk görevlileri tarafından arama yapılabilir.",
+     "kutuphane": "km_arama",
+     "madde": "14",
+     "maddeTur": 0
+    },
+    {
+     "ad": "Arama Yön. m. 15",
+     "konu": "Elkoyma, koruma altına alma",
+     "eski": "",
+     "yeni": "(Ek fıkra:RG-15/12/2026-33461) Askerî mahallerde yapılacak elkoyma işlemi, Cumhuriyet savcısının nezaretinde askerî makamların katılımıyla adlî kolluk görevlileri tarafından yerine getirilir. Gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısının yazılı emriyle de askerî makamların katılımıyla adlî kolluk görevlileri tarafından elkoyma işlemi yapılabilir.",
+     "kutuphane": "km_arama",
+     "madde": "15",
+     "maddeTur": 0
+    },
+    {
+     "ad": "Arama Yön. m. 17",
+     "konu": "Bilgisayarlarda, bilgisayar programlarında ve kütüklerinde arama, kopyalama ve elkoyma",
+     "eski": "(Danıştay İDDK’nın 23/1/2025 tarihli ve YD İtiraz No: 2024/629 sayılı kararıyla yürütmesi durdurulan fıkra: Bir suç dolayısıyla yapılan soruşturmada, başka surette delil elde etme imkânının bulunmaması hâlinde, Cumhuriyet savcısının istemi üzerine şüphelinin kullandığı bilgisayar ve bilgisayar programları ile bilgisayar kütüklerinde arama yapılmasına, bilgisayar kayıtlarından kopya çıkarılmasına, bu kayıtların çözülerek metin hâline getirilmesine hâkim tarafından karar verilir.)",
+     "yeni": "(Değişik birinci fıkra:RG-15/12/2026-33461) Bir suç dolayısıyla yapılan soruşturmada, somut delillere dayanan kuvvetli şüphe sebeplerinin varlığı ve başka surette delil elde etme imkânının bulunmaması hâlinde, şüphelinin kullandığı bilgisayar ve bilgisayar programları ile bilgisayar kütüklerinde arama yapılmasına, bilgisayar kayıtlarından kopya çıkarılmasına, bu kayıtların çözülerek metin hâline getirilmesine hâkim veya gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısı tarafından karar verilir. Cumhuriyet savcısı tarafından verilen kararlar yirmi dört saat içinde hâkim onayına sunulur. Hâkim kararını en geç yirmi dört saat içinde verir. Sürenin dolması veya hâkim tarafından aksine karar verilmesi hâlinde çıkarılan kopyalar ve çözümü yapılan metinler derhâl imha edilir.",
+     "kutuphane": "km_arama",
+     "madde": "17",
+     "maddeTur": 0
+    }
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8203&MevzuatTur=7&MevzuatTertip=5"
+  },
+  {
+   "id": "oto-2026-12-29-km-msu-harp-yon",
+   "otomatik": true,
+   "tespit": "2026-12-29",
+   "yururluk": "2026-12-16",
+   "kanun": "33462 sayılı Resmî Gazete",
+   "baslik": "MSÜ Harp Okulları Yön. değişti",
+   "kisa": "MSÜ Harp Okulları Yön.: m. 4, m. 12, m. 23 ve 19 madde daha değişti, geçici m. 1 eklendi.",
+   "ozet": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği: m. 4, m. 12, m. 23 ve 19 madde daha değişti, geçici m. 1 eklendi. Değişiklik 33462 sayılı Resmî Gazete'de yayımlandı. Aşağıdaki cümleler resmî metinden aynen alınmıştır.",
+   "uygulamalar": [
+    "kolluk",
+    "sinav"
+   ],
+   "konular": [
+    "km_harp_okullari"
+   ],
+   "maddeler": [
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 4",
+     "konu": "Tanımlar",
+     "eski": "h) Başarı harfi ağırlığı: AA = 4,000, BA = 3,500, BB = 3,000, CB = 2,500, CC = 2,000, DC = 1,500, DD = 1,000, FF=0 olmak üzere, her dersin başarı puanının hesaplanmasında kullanılan çarpanı,\nı) Başarı harfi not aralıkları: Alınan notların hangi harflere tekabül edeceğini belirlemek üzere öğretim kurulu tarafından kredili ve yönetim kurulu tarafından katsayılı dersler için kararlaştırılan not aralıkları olup, geçme taban notundan yüz tam nota kadar alınacak notların, sayısal eşitlik aranmaksızın başarı harflerinin tanımladığı not aralıklarına göre sekiz aralığa bölünerek belirlenen aralıkları,\ni) Başarı harfleri: Kredili veya katsayılı bir derste geçme taban notu altında kalan notlara FF, geçme taban notuna DD, geçme taban notu üzerinde kalan notlara başarı harfi not aralıklarına göre DC, CC, CB, BB, BA ve AA olarak verilen harfleri,\np) Geçme taban notu: Öğretim kurulu tarafından kredili ve yönetim kurulunca katsayılı her ders için ayrı ayrı belirlenen, bir dersten başarılı olabilmek için alınması gereken asgari notu ifade eden ve DD başarı harfi ile gösterilen notu,\nbb) Katsayı: Bir eğitim ve öğretim yılı içerisinde askerî ve mesleki eğitimler ile beden eğitimi derslerinin; staj ve deniz/hava platformları kullanmaya yönelik eğitimler dâhil olmak üzere tatbiki eğitimlerin; liderlik, komutanlık ve disiplin gibi subaylık davranış ve becerilerinin her birinin notunun ağırlık değerini,",
+     "yeni": "h) (Değişik:RG-16/12/2026-33462) Başarı harfi ağırlığı: AA = 4,000, BA = 3,500, BB = 3,000, CB = 2,500, CC = 2,000, DC = 1,500, DD = 1,000, F=0 ve G=0 (Girmedi) olmak üzere, her dersin başarı puanının hesaplanmasında kullanılan çarpanı,\nı) (Değişik:RG-16/12/2026-33462) Başarı harfi not aralıkları: Alınan notların hangi harflere tekabül edeceğini belirlemek üzere öğretim kurulu tarafından kredili bir ders ve yönetim kurulu tarafından askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetler için kararlaştırılan not aralıkları olup, geçme taban notundan yüz tam nota kadar alınacak notların, sayısal eşitlik aranmaksızın başarı harflerinin tanımladığı not aralıklarına göre sekiz aralığa bölünerek belirlenen aralıkları,\ni) (Değişik:RG-16/12/2026-33462) Başarı harfleri: Kredili bir ders veya askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetlerde mazereti nedeniyle sınava girmeyen öğrencilere G (Girmedi), geçme taban notu altında kalan notlara F, geçme taban notuna DD, geçme taban notu üzerinde kalan notlara başarı harfi not aralıklarına göre DC, CC, CB, BB, BA ve AA olarak verilen harfleri,\n(Devamı resmî metinde.)",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "4",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 12",
+     "konu": "Harp okulu kurulları",
+     "eski": "2) Yönetim kurulunun toplanabilmesi için harp okulu komutanının ve dekanın toplantıya katılması yeterlik şartıdır. Bunların toplantıya katılmasına ilişkin yasal veya fiili engel çıkması durumunda vekillerinin katılımıyla toplantı icra edilir. Kurulun toplantı gündemi, harp okulu dekanlığı ve komutanlığı ile koordine edilerek, harp okulu komutanlığı tarafından hazırlanarak Rektörlüğün onayına sunulur. Toplantı gündemi Rektörün onayı ile belirlenir. Gerekli görülmesi halinde oylamadan önce konuyla ilgili kişiler de yönetim kuruluna davet edilebilir.\n1) Harp okulunun öğretim programlarını hazırlayarak Senato onayına sunmak.\n2) Dersler ile ilgili olarak, sınavların zamanı, yarıyıl içi ve sonu değerlendirme notlarının ağırlığı, başarı harfi not aralıklarını belirlemek.",
+     "yeni": "2) Yönetim kurulunun toplanabilmesi için harp okulu komutanının ve dekanın toplantıya katılması yeterlik şartıdır. Bunların toplantıya katılmasına ilişkin yasal veya fiili engel çıkması durumunda vekillerinin katılımıyla toplantı icra edilir. (Değişik cümle:RG-16/12/2026-33462) Kurulun toplantı gündemi, harp okulu dekanlığı ile koordine edilerek, harp okulu komutanlığı tarafından hazırlanıp Rektörlüğün onayına sunulur. Toplantı gündemi Rektörün onayı ile belirlenir. Gerekli görülmesi halinde oylamadan önce konuyla ilgili kişiler de yönetim kuruluna davet edilebilir.\n1) (Değişik:RG-16/12/2026-33462) Harp okulunun öğretim programlarını ve/veya yeni ders tekliflerini hazırlayarak Senato onayına sunmak.\n2) (Değişik:RG-16/12/2026-33462) Dersler ile ilgili olarak, sınavların zamanı, yarıyıl içi ve sonu değerlendirme notlarının ağırlığını ve başarı harfi not aralıklarını belirleyerek Senato onayına sunmak.\n12) (Ek:RG-16/12/2026-33462) Her bir harp okulunda lisans öğretimi yapılacak bilim dalı veya dallarında öğrenim görecek öğrencilerin yerleştirme sonuçlarını karara bağlamak ve yayımlamak.",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "12",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 23",
+     "konu": "Ders yükü esasları",
+     "eski": "Her bir proje ve tez ayrı hesaplanmak üzere, bitirme tezi veya proje yönetmek (Bu suretle belirlenecek haftalık ders yükü 10 saati geçemez)\nÖğrenci kulüplerinde 2 saat uygulama yaptırmak\nOlimpik branşlardaki takım çalışmalarını 2 saat yönetmek veya nezaret etmek (Mesai dışındaki çalışmalar için haftalık ders yükü 6 saati geçemez)",
+     "yeni": "(Değişik:RG-16/12/2026-33462)\nHer bir proje ve tez ayrı hesaplanmak üzere, bitirme tezi veya proje yönetmek. (Bu suretle belirlenecek haftalık ders yükü 5 saati geçemez.)\nÖğrenci kulüplerinde 2 saat uygulama yaptırmak. (Sadece kulüp koordinatörleri için)\nOlimpik spor takımlarında 2 ders saati antrenman yaptırmak. (haftalık ders yükü 10 saati geçemez.)",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "23",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 25",
+     "konu": "Öğretim elemanlarının özel kıyafeti",
+     "eski": "(1) Harp okullarındaki asker öğretim elemanlarının kılık kıyafeti ve öğretim üyelerinin resmi törenlerdeki kıyafeti ilgili mevzuat ve çıkarılacak talimat/esasları ile düzenlenir. Dekanlık kadrosunda kadrolu veya sözleşmeli olarak sivil öğretim elemanlarının kılık kıyafet esasları diğer Devlet memurları ve yükseköğretim personeli ile aynıdır. Anılan personelin kılık kıyafet tercihi yaparken harp okulu öğrencisine örnek olacak nitelikte davranması esastır.",
+     "yeni": "(1) Harp okullarındaki asker öğretim elemanlarının kılık kıyafeti ve öğretim üyelerinin resmi törenlerdeki kıyafeti ilgili mevzuat (Mülga ibare:RG-16/12/2026-33462) ile düzenlenir. Dekanlık kadrosunda kadrolu veya sözleşmeli olarak sivil öğretim elemanlarının kılık kıyafet esasları diğer Devlet memurları ve yükseköğretim personeli ile aynıdır. Anılan personelin kılık kıyafet tercihi yaparken harp okulu öğrencisine örnek olacak nitelikte davranması esastır.",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "25",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 32",
+     "konu": "Öğrencilerin özlük hakları, izinleri ve ödüllendirilmeleri (2)",
+     "eski": "(5) Yıllık faaliyet takvimine uygun olarak yarıyıl ve yılsonu dinlenme, dinî, resmî bayram tatilleri de dikkate alınmak suretiyle öğrenciye izin verilebilir.\n(9) 1325 sayılı Kanunun ek 9 uncu maddesinde ve 7/8/1981 tarihli ve 17421 sayılı Resmî Gazete’de yayımlanan Türk Silahlı Kuvvetleri Ödül Yönetmeliğinde belirtilen esaslar dâhilinde olanlar ödül verilmek suretiyle taltif olunurlar.\n(10) Harp okullarında öğrenim gören askerî öğrenciler ile harp okulları kadrolarında görevli personel, yurt içi ve yurt dışındaki spor müsabakalarına katılmak üzere Bakanlık kadro ve kuruluşunda yer alan kurumlara bağlı olarak faaliyet gösteren spor kulüplerinden sporcu lisansı çıkarabilirler. Lisans çıkarma işlemleri ilgili harp okulu komutanlığının talebi üzerine Rektörlük tarafından Bakanlık kadro ve kuruluşunda yer alan ilgili makamın onayına sunulur.",
+     "yeni": "(5) Yıllık faaliyet takvimine uygun olarak yarıyıl ve yılsonu dinlenme, dinî, resmî bayram tatilleri de dikkate alınmak suretiyle öğrenciye (Ek ibare:RG-16/12/2026-33462) Senato onayı ile izin verilebilir.\n(9) (Ek:RG-16/12/2026-33462)(2) Öğrencilere verilecek izinlere yönelik esaslar, Rektörlük tarafından çıkarılacak yönerge/talimat/esaslarda belirtilir.\n(10) 1325 sayılı Kanunun ek 9 uncu maddesinde ve 7/8/1981 tarihli ve 17421 sayılı Resmî Gazete’de yayımlanan Türk Silahlı Kuvvetleri Ödül Yönetmeliğinde belirtilen esaslar dâhilinde olanlar ödül verilmek suretiyle taltif olunurlar.\n(11) Harp okullarında öğrenim gören askerî öğrenciler ile harp okulları kadrolarında görevli personel, yurt içi ve yurt dışındaki spor müsabakalarına katılmak üzere Bakanlık kadro ve kuruluşunda yer alan kurumlara bağlı olarak faaliyet gösteren spor kulüplerinden sporcu lisansı çıkarabilirler. Lisans çıkarma işlemleri ilgili harp okulu komutanlığının talebi üzerine Rektörlük tarafından Bakanlık kadro ve kuruluşunda yer alan ilgili makamın onayına sunulur.",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "32",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 33",
+     "konu": "Lisans öğretimi",
+     "eski": "ç) Savaş veya olağanüstü hallerde Bakanlık tarafından eğitim ve öğretime ara verilebilir veya eğitim ve öğretim süresi kısaltılabilir. Eksik öğrenim görenlere daha sonra uygulanacak ilke ve esaslar Rektörlük tarafından belirlenir.\n(6) Öğrencilerin askerî meslek sınıflarına ayrılma usul ve esasları, dekanlık tarafından ilgili kuvvet ile koordineli olarak hazırlanır ve Üniversite Yönetim Kurulunca onaylanır.\n(7) Herhangi bir lisans programında öğrenim gören öğrenciler, en geç ikinci sınıf sonunda başarısız olmaları durumunda bölüm değiştirmek (askerî sınıf değişikliği gerektirmemek şartı ile) için dekanlığa dilekçe ile başvurabilirler. Bölüm değiştirme başvuruları en geç yeni eğitim ve öğretim yılı başlamadan iki hafta önce yapılır. Öğrencilerin söz konusu bölüm değişikliğine yönelik yazılı talepleri öğretim kurulu tarafından yeni eğitim ve öğretim yılına kadar karara bağlanır. Öğretim kurulunun uygun görmediği bölüm değişikliği talebi hakkında işlem yapılmaz.",
+     "yeni": "ç) (Değişik:RG-16/12/2026-33462) Zaruri hallerde (savaş, olağanüstü hal, doğal afet, salgın hastalık ve benzeri) Bakanlık tarafından eğitim ve öğretime ara verilebilir, eğitim ve öğretim süresi kısaltılabilir veya eğitim ve öğretimin çevrimiçi yapılmasına karar verilebilir. Eksik öğrenim görenlere daha sonra uygulanacak ilke ve esaslar, Rektörlük tarafından belirlenir.\n(6) (Değişik:RG-16/12/2026-33462) Öğrencilerin askerî meslek sınıflarına ayrılma usul ve esasları, Bakanlık tarafından sınıflandırma işlemlerine yönelik belirlenen esaslar çerçevesinde, Bakanlık ve ilgili kuvvet komutanlıklarıyla koordineli olarak dekanlık tarafından hazırlanır ve Rektör tarafından onaylanır.\n(7) (Değişik:RG-16/12/2026-33462) Herhangi bir lisans programında öğrenim gören öğrenciler, en geç ikinci sınıf sonunda başarısız olmaları durumunda bölüm değiştirmek (askerî sınıf değişikliği gerektirmemek şartı ile) için dekanlığa dilekçe ile başvurabilirler. Bölüm değiştirme başvuruları en geç yeni eğitim ve öğretim yılı başlangıcından itibaren bir hafta içinde veya öğrenci okula katıldıktan sonra bir hafta içinde yapılır. Öğrencilerin söz konusu bölüm değişikliğine yönelik yazılı talepleri öğretim kurulu tarafından yeni eğitim ve öğretim yılına kadar karara bağlanır. Öğretim kurulunun uygun görmediği bölüm değişikliği talebi hakkında işlem yapılmaz.",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "33",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 35",
+     "konu": "Eğitim ve öğretimde devam zorunluluğu",
+     "eski": "(2) Bir eğitim ve öğretim yılında icra edilen eğitimler ve derslere belirli bir süre herhangi bir sebeple katılamayan öğrenciler aşağıdaki esaslar dâhilinde başarısız sayılırlar:\na) Öğretim programı kapsamında bir eğitim ve öğretim yılı içerisinde fiilen yapılan derslere, toplam üç yüz ders saati veya fazla süre katılamayan öğrenciler, o eğitim ve öğretim yılında başarısız sayılırlar. Dekanlık veya harp okulu komutanlığı tarafından yürütülen resmî, sportif, bilimsel ve kültürel etkinlikler ve benzeri faaliyetlere dekan izniyle katılan öğrenciler için azamî devamsızlık süresi üç yüz otuz ders saatidir. Öğrenim süresinin on dört haftadan daha uzun olmasına karar verilmesi durumunda, öğrenciler öğretim programı kapsamında bir eğitim ve öğretim yılı içerisinde fiilen yapılan toplam ders saatinin üçte biri ve fazlasına katılamamaları halinde başarısız sayılırlar.\nb) Tatbikî eğitimin başlangıç ve bitiş günü arasındaki sürenin gün olarak üçte biri veya daha fazlasına katılmayan öğrenciler, o eğitim ve öğretim yılında başarısız sayılırlar. Küsuratlı sayılar, öğrenci lehine değerlendirilerek bir alt tam sayı olarak alınır. Günlük tatbikî eğitim faaliyetlerinin asgari yarısına katılan öğrenci, o günkü tatbikî eğitime katılmış sayılır.\n(Devamı resmî metinde.)",
+     "yeni": "(2) (Değişik:RG-16/12/2026-33462) Bir eğitim ve öğretim yılında icra edilen eğitimler ve derslere belirli bir süre herhangi bir sebeple katılamayan öğrenciler aşağıdaki esaslar dâhilinde başarısız sayılırlar:\na) Bir eğitim ve öğretim yarıyılı içerisinde fiilen yapılan akademik dersler, askerî eğitimler ve beden eğitimi derslerinden; her biri ayrı değerlendirilmek üzere üçte biri ve daha fazlasına katılmayanlar, o eğitim ve öğretim yılında başarısız sayılırlar. Dekanlık veya harp okulu komutanlığı tarafından yürütülen resmî, sportif, bilimsel ve kültürel etkinlikler ve benzeri faaliyetlere dekan izniyle katılan öğrenciler için azamî devamsızlık süresine yirmi ders saati kadar süre eklenebilir.\nb) Ülkemizi ve Türk Silahlı Kuvvetlerini temsilen ulusal ve uluslararası spor müsabakaları ile bilim, kültür ve sanat faaliyetlerine katılmalarına izin verilen öğrencilerin, hazırlık çalışmaları dâhil olmak üzere bu faaliyetlerde geçirdikleri süreler, devamsızlık hesabında dikkate alınmaz.\nc) Askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetlerde sağlık sebebiyle devamsızlık yapan ve bu durumunu sağlık raporu ile tevsik eden öğrencilerin, anılan faaliyetlere katılamadıkları süreler, devamsızlık süresinden sayılmaz. Bu durumdaki öğrencilere rapor bitiminde sınav hakkı verilir.\n(Devamı resmî metinde.)",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "35",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 37",
+     "konu": "Genel esaslar",
+     "eski": "b) Katsayılı dersler ve subaylık davranış ve becerileri.\n2) Yıllık bazda değerlendirilen tatbikî eğitimler.\n(3) Harp okullarında sınıf geçme esası uygulanır. Sınıf geçme esasları çıkarılacak talimat/esaslar ile düzenlenir. Müteakip maddelerde belirtilen sınıf geçme şartlarını sağlayamayan öğrenciler, bir sonraki eğitim ve öğretim yılında, öğretim kurulunca belirlenen programa göre o sınıfın bütün lisans programı dersleri ile katsayılı derslerden (disiplin durumu hariç) ölçme-değerlendirmeye tâbi tutulurlar.",
+     "yeni": "b) (Değişik:RG-16/12/2026-33462) Askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetler.\n2) Yıllık bazda değerlendirilen tatbikî eğitimler ile uygulandığı takdirde staj eğitimleri.\n(3) Harp okullarında sınıf geçme esası uygulanır. Sınıf geçme esasları çıkarılacak talimat/esaslar ile düzenlenir. Müteakip maddelerde belirtilen sınıf geçme şartlarını sağlayamayan öğrenciler, bir sonraki eğitim ve öğretim yılında, öğretim kurulunca belirlenen programa göre o sınıfın bütün lisans programı dersleri ile (Değişik ibare:RG-16/12/2026-33462) askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetlerden (disiplin durumu hariç) ölçme-değerlendirmeye tâbi tutulurlar.",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "37",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 38",
+     "konu": "Geçme taban notu, başarı harfleri ve not aralıkları",
+     "eski": "(1) Bir dersten başarılı olabilmek için gerekli asgarî geçme taban notu, yüz üzerinden kredili derslerde kırk beş, katsayılı derslerde altmıştır. Gerekli görülmesi halinde geçme taban notu, başarı harfleri ve bunların not aralıkları kredili derslerde öğretim kurulu, katsayılı derslerde yönetim kurulu tarafından değerlendirilerek yapılmasına karar verilen değişiklikler Senatonun onayına sunulur.\n(2) Öğrencilerin her dersten yarıyıl sonu başarılarının tespitinde kullanılacak başarı harfleri, başarı dereceleri, dörtlük sisteme göre başarı harflerine karşılık gelen başarı notları şöyledir:\nBaşarı Harfi Başarı Derecesi Başarı Notu\nAA Pekiyi 4.0",
+     "yeni": "(1) Bir dersten başarılı olabilmek için gerekli asgarî geçme taban notu, yüz üzerinden kredili derslerde kırk beş, (Değişik ibare:RG-16/12/2026-33462) askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetlerde altmıştır. Gerekli görülmesi halinde geçme taban notu, başarı harfleri ve bunların not aralıkları kredili derslerde öğretim kurulu, (Değişik ibare:RG-16/12/2026-33462) askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetlerde yönetim kurulu tarafından değerlendirilerek yapılmasına karar verilen değişiklikler Senatonun onayına sunulur.\n(2) (Değişik:RG-16/12/2026-33462) Öğrencilerin her dersten yarıyıl sonu başarılarının tespitinde kullanılacak başarı harfleri, başarı dereceleri, dörtlük sisteme göre başarı harflerine karşılık gelen başarı notları şöyledir:\nBaşarı Harfi\nBaşarı Derecesi\nBaşarı Notu\nAA\nPekiyi\n4.0\nBA\nİyi-Pekiyi\n3.5\nBB\nİyi\n3.0\nCB\nOrta-İyi\n2.5\nCC\nOrta\n2.0\nDC\nZayıf-Orta\n1.5\nDD\nZayıf\n1.0\nF\nGeçmez\n0.0\nG\nGeçmez (Girmedi)\n0.0",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "38",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 39",
+     "konu": "Kredi ve katsayı değerleri",
+     "eski": "b) Öğrencinin sınıf ve mezuniyet sıralamaları hesaplanırken her bir katsayılı ders ve liderlik, komutanlık ve disiplin gibi subaylık davranış ve becerileri için aşağıdaki tabloda verilen ağırlık değerleri kullanılır:\nLiderlik ve komutanlık",
+     "yeni": "b) (Değişik:RG-16/12/2026-33462) Öğrencinin sınıf ve mezuniyet sıralamaları hesaplanırken askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetler için aşağıdaki tabloda verilen ağırlık değerleri kullanılır:\nUygulandığı takdirde staj eğitimi\nLiderlik ve komutanlık eğitimi",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "39",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 40",
+     "konu": "Sınavlar ve ölçme-değerlendirme",
+     "eski": "1) Yarıyıl içi değerlendirmesi: Yazılı ara sınav ile kısa sınav, sunum, ödev, proje, uygulama ve benzeri diğer ölçme bileşenlerinden oluşur. Öğretim elemanı, öğretim kurulunun aksi yönde bir kararı olmadığı sürece, yarıyıl içi değerlendirmesini sadece ara sınav veya ara sınav yerine geçecek tek bir ödev/proje üzerinden de yapabilir. Yarıyıl içi değerlendirmesinde ara sınav dışındaki bileşenlerin kullanılması durumunda, bu değerlendirmelerin her biri yüz tam not üzerinden puanlanır ve öğretim kurulunun bilgisi dâhilinde yarıyıl başında bölüm başkanlığı koordinesinde öğretim elemanları tarafından belirlenmiş bir ağırlık oranlamasına bağlı şekilde toplam değerlendirmeye dâhil edilir. Her ders için yıllık faaliyet takviminde yarıyıl içi sınavlara ayrılmış zaman dilimi içerisinde bir ara sınav yapılabilir. Bölüm başkanlıkları her yarıyıl öncesinde öğretim programlarında yer alan teorik ve uygulamalı derslerin öğretim elemanlarından yarıyıl içi değerlendirmesine esas teşkil edecek bileşenler hakkındaki tekliflerini alır ve bölüm bütünlüğünü de sağlayacak şekilde kendi görüşleriyle birlikte öğretim kuruluna sunar. Öğretim kurulu aynı dersin kısımlar halindeki farklı öğrenci gruplarına birden fazla öğretim elemanı tarafından verilmesi durumunda, ölçme ve değerlendirmedeki standardı sağlamak maksadıyla ve ilgili bölümün özelliklerini dikkate alarak sunulan teklifleri karara bağlar. Yarıyıl içi değerlendirme notu yüz tam not üzerinden puanlanır.\n(Devamı resmî metinde.)",
+     "yeni": "1) Yarıyıl içi değerlendirmesi: Yazılı ara sınav ile kısa sınav, sunum, ödev, proje, uygulama ve benzeri diğer ölçme bileşenlerinden oluşur. Öğretim elemanı, öğretim kurulunun aksi yönde bir kararı olmadığı sürece, yarıyıl içi değerlendirmesini sadece ara sınav veya ara sınav yerine geçecek tek bir ödev/proje üzerinden de yapabilir. Yarıyıl içi değerlendirmesinde ara sınav dışındaki bileşenlerin kullanılması durumunda, bu değerlendirmelerin her biri yüz (Mülga ibare:RG-16/12/2026-33462) üzerinden puanlanır ve öğretim kurulunun bilgisi dâhilinde yarıyıl başında bölüm başkanlığı koordinesinde öğretim elemanları tarafından belirlenmiş bir ağırlık oranlamasına bağlı şekilde toplam değerlendirmeye dâhil edilir. Her ders için yıllık faaliyet takviminde yarıyıl içi sınavlara ayrılmış zaman dilimi içerisinde bir ara sınav yapılabilir. Bölüm başkanlıkları her yarıyıl öncesinde öğretim programlarında yer alan teorik ve uygulamalı derslerin öğretim elemanlarından yarıyıl içi değerlendirmesine esas teşkil edecek bileşenler hakkındaki tekliflerini alır ve bölüm bütünlüğünü de sağlayacak şekilde kendi görüşleriyle birlikte öğretim kuruluna sunar. Öğretim kurulu aynı dersin kısımlar halindeki farklı öğrenci gruplarına birden fazla öğretim elemanı tarafından verilmesi durumunda, ölçme ve değerlendirmedeki standardı sağlamak maksadıyla ve ilgili bölümün özelliklerini dikkate alarak sunulan teklifleri karara bağlar.\n(Devamı resmî metinde.)",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "40",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 41",
+     "konu": "Ders başarı notu, yarıyıl akademik not ortalaması (YANO) ve sınıf akademik not ortalaması (SANO) hesabı",
+     "eski": "3) Öğrencilerin yüzlük ders başarı notu aşağıda açıklanmış kısaltmalarla tanımlanmış hesap formülüne göre belirlenir:\n100′𝑙ü𝑘 𝐷𝑒𝑟𝑠 𝐵𝑎ş𝑎𝑟𝚤 𝑁𝑜𝑡𝑢 = 𝐷𝐵 = (100−𝑋)∙𝑌İ𝐷 +𝑋∙𝑌𝑆𝐷",
+     "yeni": "3) (Değişik:RG-16/12/2026-33462) Öğrencilerin yüzlük ders başarı notu aşağıda açıklanmış kısaltmalarla tanımlanmış hesap formülüne göre belirlenir ve tam sayıya yuvarlanır, yuvarlama işlemi; virgülden sonraki ilk hane, beşten küçükse birler basamağı değiştirilmeden; beş veya beşten büyükse birler basamağı bir artırılacak şekilde yapılır:\n100’lük Ders Başarı Notu (DB)=",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "41",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 42",
+     "konu": "Yılsonu akademik başarı değerlendirmesi",
+     "eski": "(1) Öğrencilerin eğitim ve öğretim yılı sonunda, öğretim programındaki kredili ve kredisiz zorunlu/seçmeli derslerden başarılı sayılabilmeleri için; bu derslerin hiç birinden “FF” başarı harfi almamış olmaları, SANO değerlerinin en az 2,00 olması ve bu Yönetmelikte belirtilen devamsızlık sınırını aşmamış olmaları gereklidir.",
+     "yeni": "(1) Öğrencilerin eğitim ve öğretim yılı sonunda, öğretim programındaki kredili ve kredisiz zorunlu/seçmeli derslerden başarılı sayılabilmeleri için; bu derslerin hiç birinden (Değişik ibare:RG-16/12/2026-33462) “F” başarı harfi almamış olmaları, SANO değerlerinin en az 2,00 olması ve bu Yönetmelikte belirtilen devamsızlık sınırını aşmamış olmaları gereklidir.",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "42",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 43",
+     "konu": "Bütünleme, not yükseltme ve çift ders sınavları",
+     "eski": "(1) Eğitim ve öğretim yılı sonunda dekanlık bünyesinde verilen kredili ve kredisiz zorunlu/seçmeli derslerinin tümünden başarılı olamayan ve doğrudan sınıfta kalmayan öğrenciler, durumlarına göre sırası ile bütünleme, çift ders ve not yükseltme sınavlarına katılabilirler. Bütünleme, çift ders ve not yükseltme sınavları, öğrencilerin zorunlu yaz dönemi faaliyetleri dikkate alınarak, müştereken veya önce bütünleme, sonra çift ders ve not yükseltme sınavı olmak üzere birbirini müteakip farklı zamanlarda yapılabilir. Hiçbir dersten başarısız olmayıp SANO değeri 2,00’ın altında kalan öğrenciler için not yükseltme sınavları dekanlığın oluruyla bütünleme sınavları ile aynı tarihte yapılabilir.\n(2) Bütünleme sınavları:\na) Eğitim ve öğretim yılı sonunda bütün derslerinden başarılı olamayanlardan doğrudan sınıfta kalmamış olanlar, yarıyıllarda “FF” başarı harfi aldıkları dersler ile katsayılı derslerden (disiplin durumu ile liderlik ve komutanlık değerlendirmeleri hariç) bütünleme sınavlarına girerler. Bütünleme sınavları en erken ikinci yarıyıl sınavlarının bittiği günü takip eden yedinci gün başlatılabilir. Bütünleme sınavları sonrasında;\n3) Katsayılı bir dersten (disiplin durumu ile liderlik ve komutanlık değerlendirmeleri hariç) başarısız olanlar sınıfta kalırlar.\na) Bütünleme sınavları sonucunda kredili ve kredisiz derslerin en fazla ikisinden “FF” notu alan öğrenciler, başarısız oldukları ders veya derslerden çift ders sınavına katılırlar.\n(Devamı resmî metinde.)",
+     "yeni": "(1) (Değişik:RG-16/12/2026-33462) Eğitim ve öğretim yılı sonunda dekanlık bünyesinde verilen kredili ve kredisiz zorunlu/seçmeli derslerinin tümünden başarılı olamayan ve doğrudan sınıfta kalmayan öğrenciler, durumlarına göre sırası ile bütünleme, çift ders ve not yükseltme sınavlarına katılabilirler. Bir öğrenciye ait bütünleme çift ders ve not yükseltme sınavları bu sırayla ve ayrı ayrı icra edilir. Bütünleme, çift ders ve not yükseltme sınavları, öğrencilerin zorunlu yaz dönemi faaliyetleri dikkate alınarak, aynı zaman diliminde veya önce bütünleme, sonra çift ders ve not yükseltme sınavı olmak üzere birbirini müteakip farklı zamanlarda yapılabilir. Hiçbir dersten başarısız olmayıp SANO değeri 2,00’ın altında kalan öğrenciler için not yükseltme sınavları dekanlığın oluruyla bütünleme sınavları ile aynı tarihte yapılabilir.\n(2) (Değişik:RG-16/12/2026-33462) Bütünleme sınavları:\na) Eğitim ve öğretim yılı sonunda bütün derslerinden başarılı olamayanlardan doğrudan sınıfta kalmamış olanlar, yarıyıllarda \"F\" başarı harfi aldıkları dersler ile askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetlerden (disiplin durumu ile liderlik ve komutanlık değerlendirmeleri hariç) bütünleme sınavlarına girerler. Bütünleme sınavları en erken ikinci yarıyıl sınavlarının bittiği günü takip eden yedinci gün başlatılabilir. Bütünleme sınavları sonrasında;\n(Devamı resmî metinde.)",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "43",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 44",
+     "konu": "Mazeret sınavları",
+     "eski": "2) Birinci yarıyıla ait yarıyıl sonu sınavlarının mazeret sınavları en geç ikinci yarıyıl ara sınavlarının başladığı güne kadar; ikinci yarıyıla ait yarıyıl sonu sınavlarının mazeret sınavları ise en geç takip eden eğitim ve öğretim yılının başladığı günden üç hafta öncesine kadar yapılır.\n5) Yukarıda belirtilen tarihlere kadar kredili dersler veya katsayılı derslerin (disiplin durumu ile liderlik ve komutanlık değerlendirmeleri hariç) mazeret sınavlarına, sağlık dışındaki nedenlerle katılmayan öğrenci o sınavdan sıfır not almış sayılır.",
+     "yeni": "2) Birinci yarıyıla ait yarıyıl sonu sınavlarının mazeret sınavları en geç ikinci yarıyıl ara sınavlarının başladığı güne kadar; ikinci yarıyıla ait yarıyıl sonu sınavlarının mazeret sınavları ise en geç (Değişik ibare:RG-16/12/2026-33462) dekanlık tarafından yarıyıl başında belirlenen son not teslim tarihine kadar yapılır.\n5) Yukarıda belirtilen tarihlere kadar kredili dersler veya (Değişik ibare:RG-16/12/2026-33462) askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetlerin (disiplin durumu ile liderlik ve komutanlık değerlendirmeleri hariç) mazeret sınavlarına, sağlık dışındaki nedenlerle katılmayan öğrenci o sınavdan sıfır not almış sayılır.",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "44",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 45",
+     "konu": "Yılsonu başarı değerlendirmesi",
+     "eski": "(1) Bir eğitim ve öğretim yılında, kredili ve kredisiz dersler ile katsayılı derslerin (disiplin durumu ile liderlik ve komutanlık değerlendirmeleri hariç) hiçbirinden “FF” başarı harfi olmayan ve SANO değeri 2,00 ve üzerinde olan öğrenciler, başarılı olarak bir üst sınıfa geçerler.",
+     "yeni": "(1) Bir eğitim ve öğretim yılında, kredili ve kredisiz dersler ile (Değişik ibare:RG-16/12/2026-33462) askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetlerin (disiplin durumu ile liderlik ve komutanlık değerlendirmeleri hariç) hiçbirinden (Değişik ibare:RG-16/12/2026-33462) “F” başarı harfi olmayan ve SANO değeri 2,00 ve üzerinde olan öğrenciler, başarılı olarak bir üst sınıfa geçerler.",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "45",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 46",
+     "konu": "Sıralama ve başarı derecesi",
+     "eski": "a) Genel akademik not ortalaması (GANO): Bir öğrencinin; hazırlık sınıfı hariç, aldığı tüm kredili derslerinin ağırlıklı not ortalamasıdır. Bunun hesaplanmasında varsa bütünleme, çift ders, not yükseltme sınavlarından alınan notlar hesaplamaya dâhil edilir. Ağırlıklı not ortalaması hesaplanırken, bölme işlemi sonucunda tam kısmından (virgülden) sonra üç hane olacak şekilde yuvarlama yapılır.\nb) Sınıf sıralama notu (SSN): Bir öğrencinin; bir eğitim ve öğretim yılına ait kredili derslerden aldıkları notlar ile katsayılı derslerden aldıkları başarı notlarının dörtlük sisteme çevrilmiş karşılıklarının ağırlıklı toplamının, o eğitim ve öğretim yılına ait kredi ve katsayılar toplamına bölümü ile elde edilen puandır. Bunun hesaplanmasında varsa bütünleme, çift ders ve not yükseltme sınavlarından alınan notlar hesaplamaya dâhil edilmez.\nc) Mezuniyet sıralama notu (MSN): Bir öğrencinin; başarılı olduğu dört eğitim ve öğretim yılına ait kredili dersler ile katsayılı derslerin başarı notlarının dörtlük sisteme çevrilmiş karşılıklarının ağırlıklı toplamının, aynı dört yıla ait kredi ve katsayılar toplamına bölünmesi ile elde edilen sayıdır. Subaylık siciline esas olan mezuniyet sırasının belirlenmesinde bu puan dikkate alınır. Bunun hesaplanmasında varsa bütünleme, çift ders, not yükseltme sınavlarından alınan notlar hesaplamaya dâhil edilmez.",
+     "yeni": "a) (Değişik:RG-16/12/2026-33462) Genel akademik not ortalaması (GANO): Bir öğrencinin; hazırlık sınıfı hariç, aldığı tüm kredili derslere ait başarı notlarının dörtlük sisteme çevrilmiş karşılıklarının ağırlıklı not ortalamasıdır. Bunun hesaplanmasında varsa bütünleme, çift ders, not yükseltme sınavlarından alınan notlar hesaplamaya dâhil edilir. Ağırlıklı not ortalaması hesaplanırken, bölme işlemi sonucunda tam kısmından (virgülden) sonra üç hane olacak şekilde yuvarlama yapılır.\nb) (Değişik:RG-16/12/2026-33462) Sınıf sıralama notu (SSN): Bir öğrencinin; bir eğitim ve öğretim yılına ait kredili derslerden aldığı notlar ile askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetlerden aldığı başarı notlarının dörtlük sisteme çevrilmiş karşılıklarının ağırlıklı toplamının, o eğitim ve öğretim yılına ait kredi ve katsayılar toplamına bölümü ile Sınıf Sıralama Puanı (SSP) hesaplanır. Bunun hesaplanmasında varsa bütünleme, çift ders ve not yükseltme sınavlarından alınan notlar hesaplamaya dâhil edilmez. SSP değerinin Ek-1’de tanımlanmış hesap yöntemi ile standardize edilmesiyle Sınıf Sıralama Notu (SSN) elde edilir. SSP değerinin hesaplandığı sınıfta lisans diploması programına sahip bölüm olmaması durumunda SSP değeri SSN değeri olarak kabul edilir.\n(Devamı resmî metinde.)",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "46",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 48",
+     "konu": "Sınav sonuçlarına itiraz",
+     "eski": "(1) Öğrenciler sınav sonuçlarına ilân tarihini takip eden üç gün içinde sıralı amirlerine dilekçe vermek suretiyle itirazda bulunabilir. Dekanlık bünyesinde verilen derslerin sınavlarına yapılan itirazlara ilişkin usul ve esaslar, her eğitim ve öğretim yılı başında öğretim kurulu tarafından katsayılı derslerin sınavlarına yapılan itirazlara ilişkin usul ve esaslar, her eğitim ve öğretim yılı başında öğrenci alay komutanlığı tarafından belirlenir.",
+     "yeni": "(1) Öğrenciler sınav sonuçlarına ilân tarihini takip eden (Değişik ibare:RG-16/12/2026-33462) beş iş günü içinde sıralı amirlerine dilekçe vermek suretiyle itirazda bulunabilir. Dekanlık bünyesinde verilen derslerin sınavlarına yapılan itirazlara ilişkin usul ve esaslar, her eğitim ve öğretim yılı başında öğretim kurulu tarafından (Değişik ibare:RG-16/12/2026-33462) askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetlerin sınavlarına yapılan itirazlara ilişkin usul ve esaslar, her eğitim ve öğretim yılı başında öğrenci alay komutanlığı tarafından belirlenir.",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "48",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 49",
+     "konu": "Sınav evrakının muhafazası",
+     "eski": "(1) Harp okullarında bir eğitim ve öğretim yılında yapılan sınavlara ait soru metninin birer nüshası ile cevap kâğıtları ya da optik cevap kartları ile uygulamalı sınavlara ait tutanaklar, dersten sorumlu öğretim elemanı tarafından dekanlığa bağlı öğrenci işleri birimine yarıyıl sonunda teslim edilir ve dekanlığın görevlendireceği idari birim tarafından sınav tarihinden itibaren beş yıl süre ile saklanır, bilâhare dekanlığın bilgisi dahilinde usulüne uygun olarak imha edilir. Yazılı sınav yerine ödev, proje, uygulama yapıldığı durumlarda, öğrenci tarafından dersin öğretim elemanına verilmiş bunlara ilişkin belgeler, bölüm başkanlığı tarafından beş yıl süre ile saklanır ve bilâhare dekanlığın bilgisi dâhilinde usulüne uygun olarak imha edilir.",
+     "yeni": "(Değişik:RG-16/12/2026-33462)\n(1) Harp okullarında bir eğitim ve öğretim yılında yapılan sınavlara ait soru metninin birer nüshası ile cevap kâğıtları ya da optik cevap kartları ile uygulamalı sınavlara ait tutanaklar, dersten sorumlu öğretim elemanı tarafından dekanlığa bağlı öğrenci işleri birimine yarıyıl sonunun son not teslim tarihine kadar teslim edilir ve dekanlığın görevlendireceği idari birim tarafından sınav tarihinden itibaren beş yıl süre ile saklanır, bilâhare dekanlığın bilgisi dahilinde usulüne uygun olarak imha edilir. Yazılı sınav yerine ödev, proje, uygulama yapıldığı durumlarda ya da yarıyıl içi değerlendirme veya yarıyıl sonu değerlendirme notunu oluşturan kısa sınav, sunum, ödev, proje, uygulama ve benzeri ölçme bileşenleri kullanıldığında öğrenci tarafından dersin öğretim elemanına verilmiş bunlara ilişkin belgeler, bölüm başkanlığı tarafından beş yıl süre ile saklanır ve bilâhare dekanlığın bilgisi dâhilinde usulüne uygun olarak imha edilir.",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "49",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 53",
+     "konu": "Disiplin nedeniyle çıkarılma",
+     "eski": "6) Adli veya askerî suç teşkil edip etmediğine bakılmaksızın 30 uncu maddenin sekizinci fıkrasında belirtilen suçlara ilişkin eylemleri kasıtlı olarak işlediği disiplin soruşturması neticesinde anlaşılmış olmak.",
+     "yeni": "6) Adli veya askerî suç teşkil edip etmediğine bakılmaksızın 30 uncu maddenin (Değişik ibare:RG-16/12/2026-33462) birinci fıkrasının (g) bendinde belirtilen suçlara ilişkin eylemleri kasıtlı olarak işlediği disiplin soruşturması neticesinde anlaşılmış olmak.",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "53",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 57",
+     "konu": "Kendi isteğiyle harp okulundan ayrılma",
+     "eski": "(1) Öğrenciler, 1325 sayılı Kanunun ek 7 nci maddesinde belirtilen süre ve şartlarla askerî öğrencilik statüsünden istifa edebilirler. Bu dönem içerisinde on sekiz yaşını tamamlayan öğrenci kendi müracaatı ile tamamlamayan öğrenci ise kanuni temsilcisinin muvafakati ile harp okulundan çıkabilir. İntibak eğitimi sırasında ayrılanlar müstesna, kendi isteğiyle harp okulundan ayrılmak isteyen öğrenciler sıralı âmirleri, dekan, harp okul komutanı ve rehberlik danışma uzmanı yüklenme ve kefalet senedinde imzası olanlar ile görüştürülür ve görüşmeler kayıt altına alınır. Yüklenme ve kefalet senedinde imzası olanların görüşmeye katılmaması ve/veya öğrencinin istifa dilekçesini geri çekmemesi durumunda başka bir şart aranmaksızın okulla ilişiği kesilir. Her eğitim ve öğretim yılı sonunda, kendi isteği ile askerî öğrencilikten istifa edenlerin sayısı ve ayrılış gerekçeleri hakkında harp okulu komutanlığı tarafından hazırlanan rapor Bakanlığa sunulmak üzere Rektörlüğe gönderilir.",
+     "yeni": "(1) Öğrenciler, 1325 sayılı ek 7 nci maddesinde belirtilen süre ve şartlarla askerî öğrencilik statüsünden istifa edebilirler. Bu dönem içerisinde on sekiz yaşını tamamlayan öğrenci kendi müracaatı ile tamamlamayan öğrenci ise kanuni temsilcisinin muvafakati ile harp okulundan çıkabilir. İntibak eğitimi sırasında ayrılanlar müstesna, kendi isteğiyle harp okulundan ayrılmak isteyen öğrenciler sıralı âmirleri, dekan, harp okul komutanı ve rehberlik danışma uzmanı yüklenme ve kefalet senedinde imzası olanlar ile görüştürülür ve görüşmeler kayıt altına alınır. Yüklenme ve kefalet senedinde imzası olanların görüşmeye katılmaması ve/veya öğrencinin istifa dilekçesini geri çekmemesi durumunda başka bir şart aranmaksızın okulla ilişiği kesilir. Her eğitim ve öğretim yılı sonunda, kendi isteği ile askerî öğrencilikten istifa edenlerin sayısı ve ayrılış gerekçeleri hakkında harp okulu komutanlığı tarafından hazırlanan rapor Bakanlığa sunulmak üzere Rektörlüğe gönderilir.",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "57",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. m. 59",
+     "konu": "Devlet tarafından yapılan masraflar",
+     "eski": "(1) Sağlık durumu nedeni ile veya güvenlik soruşturması sonuçlanmadan eğitime başlatılan öğrenci ve öğrenci adaylarından güvenlik soruşturmasının menfi sonuçlanması nedeni ile ilişiği kesilenler hariç diğer nedenlerle harp okulundan çıkarılan veya kendi isteği ile harp okulundan ayrılan öğrenciye, 1325 sayılı Kanun esaslarına göre, kendisi için Devlet tarafından yapılan masraflar faizleri ile birlikte ödetilir.",
+     "yeni": "(1) Sağlık durumu nedeni ile veya güvenlik soruşturması sonuçlanmadan eğitime başlatılan öğrenci ve öğrenci adaylarından güvenlik soruşturmasının menfi sonuçlanması nedeni ile ilişiği kesilenler hariç diğer nedenlerle harp okulundan çıkarılan veya kendi isteği ile harp okulundan ayrılan öğrenciye, 1325 sayılı Kanun Kanunun (Ek ibare:RG-16/12/2026-33462) ve/veya 4566 sayılı Kanun esaslarına göre, kendisi için Devlet tarafından yapılan masraflar faizleri ile birlikte ödetilir.",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "59",
+     "maddeTur": 0
+    },
+    {
+     "ad": "MSÜ Harp Okulları Yön. geçici m. 1",
+     "konu": "Sıralama ve başarı derecesinin uygulanması",
+     "eski": "",
+     "yeni": "(Ek:RG-16/12/2026-33462)\n(1) Bu maddeyi ihdas eden Yönetmelik ile değiştirilen 46 ncı maddenin birinci fıkrasının (b) ve (c) bentleri, bu maddenin yürürlüğe girdiği tarihi müteakip eğitim ve öğretim yılının başlangıcı itibarıyla okula yeni katılan öğrenciler için uygulanır.",
+     "kutuphane": "km_msu_harp_yon",
+     "madde": "1",
+     "maddeTur": 2
+    }
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38435&MevzuatTur=7&MevzuatTertip=5"
+  },
+  {
+   "id": "oto-2026-12-29-km-cevre",
+   "otomatik": true,
+   "tespit": "2026-12-29",
+   "kanun": "",
+   "baslik": "Çevre K. değişti",
+   "kisa": "Çevre K.: m. 20, ek m. 11, ek m. 14 ve geçici m. 6 değişti.",
+   "ozet": "Çevre Kanunu: m. 20, ek m. 11, ek m. 14 ve geçici m. 6 değişti. Aşağıdaki cümleler resmî metinden aynen alınmıştır.",
+   "uygulamalar": [
+    "kolluk"
+   ],
+   "konular": [
+    "km_cevre"
+   ],
+   "maddeler": [
+    {
+     "ad": "Çevre K. m. 20",
+     "konu": "İdari nitelikteki cezalar",
+     "eski": "1) Ek 4 üncü madde uyarınca, egzoz gazı emisyon ölçümü yaptırmayan motorlu taşıt sahiplerine 1.250 Türk lirası (17.957 TL), ancak aynı aracın yönetmeliklerle belirlenen standartlara aykırı emisyona sebep olması durumunda motorlu taşıt sahibine 2.500 Türk lirası (35.936 TL),\n2) Taşıtın imalatında bulunan egzoz gazı emisyon kontrol sistemi olan katalitik konvertör/katalizör/dizel partikül filtresi olmadan kullanılan motorlu taşıt sahibine 1.250 Türk lirası (17.957 TL),\n3) Egzoz Gazı Emisyon Yetki Belgesi bulunan ancak yetkilendirme sonrasında ilgili yönetmelikle düzenlenen şartları kaybettiği tespit edildiği halde ölçüme devam eden ve/veya tekniğine ve belirlenen kurallara aykırı ölçümler yapanlara 5.000 Türk lirası (71.879 TL),\n4) Bu Kanun kapsamında yapılan düzenlemelerle öngörülen belge olmadan emisyon ölçümü yapanlara ve/veya belgelerde tahrifat yapanlara ve/veya sahte belge düzenleyenlere diğer kanunlarda yazılı yaptırımlar saklı kalmak üzere 10.000 Türk lirası (143.791 TL),\nb) Hava kirliliği yönünden önemli etkileri nedeniyle kurulması ve işletilmesi yönetmelikle izne tâbi tutulan tesisleri, yetkili makamlardan izin almadan kuran ve işleten veya iznin iptal edilmesine rağmen kurmaya ve işletmeye devam eden veya bu tesislerde izin almaksızın sonradan değişiklik yapan veya yetkili makamların gerekli gördükleri değişiklikleri tanınan sürede yapmayanlara 24.000 Türk Lirası (839.122 TL) idarî para cezası verilir.\n(Devamı resmî metinde.)",
+     "yeni": "1) Ek 4 üncü madde uyarınca, egzoz gazı emisyon ölçümü yaptırmayan motorlu taşıt sahiplerine 1.250 Türk lirası (22.954 TL), ancak aynı aracın yönetmeliklerle belirlenen standartlara aykırı emisyona sebep olması durumunda motorlu taşıt sahibine 2.500 Türk lirası (45.936 TL),\n2) Taşıtın imalatında bulunan egzoz gazı emisyon kontrol sistemi olan katalitik konvertör/katalizör/dizel partikül filtresi olmadan kullanılan motorlu taşıt sahibine 1.250 Türk lirası (22.954 TL),\n3) Egzoz Gazı Emisyon Yetki Belgesi bulunan ancak yetkilendirme sonrasında ilgili yönetmelikle düzenlenen şartları kaybettiği tespit edildiği halde ölçüme devam eden ve/veya tekniğine ve belirlenen kurallara aykırı ölçümler yapanlara 5.000 Türk lirası (91.882 TL),\n4) Bu Kanun kapsamında yapılan düzenlemelerle öngörülen belge olmadan emisyon ölçümü yapanlara ve/veya belgelerde tahrifat yapanlara ve/veya sahte belge düzenleyenlere diğer kanunlarda yazılı yaptırımlar saklı kalmak üzere 10.000 Türk lirası (183.808 TL),\nb) Hava kirliliği yönünden önemli etkileri nedeniyle kurulması ve işletilmesi yönetmelikle izne tâbi tutulan tesisleri, yetkili makamlardan izin almadan kuran ve işleten veya iznin iptal edilmesine rağmen kurmaya ve işletmeye devam eden veya bu tesislerde izin almaksızın sonradan değişiklik yapan veya yetkili makamların gerekli gördükleri değişiklikleri tanınan sürede yapmayanlara 24.000 Türk Lirası (1.072.649 TL) idarî para cezası verilir.\n(Devamı resmî metinde.)",
+     "kutuphane": "km_cevre",
+     "madde": "20",
+     "maddeTur": 0
+    },
+    {
+     "ad": "Çevre K. ek m. 11",
+     "konu": "Geri kazanım katılım payı",
+     "eski": "(Ek fıkra:24/12/2020-7261/18 md.) Bu maddeye ilişkin idari, mali ve istem usul ve esaslar Hazine ve Maliye Bakanlığının görüşü alınarak Bakanlıkça çıkarılan yönetmelikle belirlenir.",
+     "yeni": "(Ek fıkra:24/12/2020-7261/18 md.) Bu maddeye ilişkin idari, mali ve teknik usul ve esaslar Hazine ve Maliye Bakanlığının görüşü alınarak Bakanlıkça çıkarılan yönetmelikle belirlenir.",
+     "kutuphane": "km_cevre",
+     "madde": "11",
+     "maddeTur": 1
+    },
+    {
+     "ad": "Çevre K. ek m. 14",
+     "konu": "Çevre etiketi",
+     "eski": "Sürdürülebilir çevre hedefleri doğrultusunda, ürün veya hizmetlerin doğal kaynak kullanımı ve hammadde temini aşamasından başlamak üzere yaşam döngüsünün bütün süreçlerinde, türlerin ve habitatların zarar görmesini ve ekosistemlerin bozulmasını önlemek, çevre, insan, sağlık, iklim ve doğal yaşamın üzerindeki olumsuz etkileri azaltmak amacıyla gönüllülük esaslı çevre etiket istemi oluşturulur. Çevre etiket sisteminin oluşturulması ve uygulanmasına ilişkin usul ve esaslar Bakanlıkça belirlenir.",
+     "yeni": "Sürdürülebilir çevre hedefleri doğrultusunda, ürün veya hizmetlerin doğal kaynak kullanımı ve hammadde temini aşamasından başlamak üzere yaşam döngüsünün bütün süreçlerinde, türlerin ve habitatların zarar görmesini ve ekosistemlerin bozulmasını önlemek, çevre, insan, sağlık, iklim ve doğal yaşamın üzerindeki olumsuz etkileri azaltmak amacıyla gönüllülük esaslı çevre etiket sistemi oluşturulur. Çevre etiket sisteminin oluşturulması ve uygulanmasına ilişkin usul ve esaslar Bakanlıkça belirlenir.",
+     "kutuphane": "km_cevre",
+     "madde": "14",
+     "maddeTur": 1
+    },
+    {
+     "ad": "Çevre K. geçici m. 6",
+     "konu": "",
+     "eski": "15 kr./adet (107 kr./adet)\n2 TL/adet (33 TL/adet)53\n4 TL/adet (70 TL/adet)53\n10 TL/adet (170 TL/adet)53\n5 TL/adet (80 TL/adet)53\n20 kr./kg (330 kr/kg)53\n50 kr./ kg (800 kr/kg)53\n5 kr./kg (80 kr/kg)53\n2 TL/kg (33 TL/kg)53\n2 TL/kg (33 TL/kg)53\n3 TL/kg (53 TL/kg)53\n10 TL/kg (170 TL/kg)53\n10 TL/kg (170 TL/kg)53\n5 TL/kg (80 TL/kg)53\n15 TL/kg (250 TL/kg)53\n15 TL/kg (250 TL/kg)53\n5 TL/kg (80 TL/kg)53\n50 kr./kg (800 kr/kg)53\n10 kr./kg (170 kr/kg) 53\n20 kr./kg (330 kr/kg)53\n20 kr./kg (330 kr/kg)53\n10 kr./adet (170 kr/adet)53\n20 kr./kg (330 kr/kg)53\n25 kr./kg (430 kr/kg)53\n30 kr./kg (530 kr/kg)53\n(17 kr./kutu veya şişe)53\n1 (10,7)53\n2 (19)53\n3 (30)53\n4 (42)53\n40 (700)53\n3 (30)53\n50 (800)53\n1 (10,7)53\n2 (19)53\n4 (42)53\n50 (800)53\n20 (330)53\n1 (10,7)53\n2 (19)53\n3 (30)53\n5 (50)53\n10 (107)53\n20 (330)53\n10 (170)53",
+     "yeni": "15 kr./adet (130 kr./adet)\n2 TL/adet (42 TL/adet)52\n4 TL/adet (89 TL/adet)52\n10 TL/adet (210 TL/adet)52\n5 TL/adet (100 TL/adet)52\n20 kr./kg (420 kr/kg)52\n50 kr./ kg (1000 kr/kg)52\n5 kr./kg (100 kr/kg)52\n2 TL/kg (42 TL/kg)52\n2 TL/kg (42 TL/kg)52\n3 TL/kg (67 TL/kg)52\n10 TL/kg (210 TL/kg)52\n10 TL/kg (210 TL/kg)52\n5 TL/kg (100 TL/kg)52\n15 TL/kg (310 TL/kg)52\n15 TL/kg (310 TL/kg)52\n5 TL/kg (100 TL/kg)52\n50 kr./kg (1000 kr/kg)52\n10 kr./kg (210 kr/kg) 52\n20 kr./kg (420 kr/kg)52\n20 kr./kg (420 kr/kg)52\n10 kr./adet (210 kr/adet)52\n20 kr./kg (420 kr/kg)52\n25 kr./kg (540 kr/kg)52\n30 kr./kg (670 kr/kg)52\n(21 kr./kutu veya şişe)52\n1 (13)52\n2 (24)52\n3 (38)52\n4 (53)52\n40 (890)52\n3 (38)52\n50 (1000)52\n1 (13)52\n2 (24)52\n4 (53)52\n50 (1000)52\n20 (420)52\n1 (13)52\n2 (24)52\n3 (38)52\n5 (63)52\n10 (130)52\n20 (420)52\n10 (210)52",
+     "kutuphane": "km_cevre",
+     "madde": "6",
+     "maddeTur": 2
+    }
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2872&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "id": "oto-2026-12-29-km-petrol",
+   "otomatik": true,
+   "tespit": "2026-12-29",
+   "yururluk": "2027-01-01",
+   "kanun": "",
+   "baslik": "Petrol Piyasası K. değişti",
+   "kisa": "Petrol Piyasası K.: ekli tablo değişti.",
+   "ozet": "Petrol Piyasası Kanunu: ekli tablo değişti. Aşağıdaki cümleler resmî metinden aynen alınmıştır.",
+   "uygulamalar": [
+    "kolluk"
+   ],
+   "konular": [],
+   "maddeler": [
+    {
+     "ad": "Petrol Piyasası K. ekli tablo",
+     "konu": "Ekli tablo ve listeler",
+     "eski": "(Enerji Piyasası Düzenleme Kurumunun 25/12/2025 tarihli ve 33118 sayılı Resmî Gazete’de yayımlanan Tebliği ile 5015 sayılı Petrol Piyasası Kanununun 19 uncu maddesinde yer alan para cezası miktarları, 1/1/2026 tarihinden itibaren aşağıdaki tabloda gösterildiği gibi uygulanacaktır.)\n2026 YILINDA UYGULANACAK İDARİ PARA CEZALARININ ALT VE ÜST LİMİTLERİ\n23.245.542-116.227.751\n14.528.452-72.642.341\n6.392.518-31.962.622\n1.452.836-7.264.222\n2.886\n2.886\n1.278.489-6.392.518",
+     "yeni": "(Enerji Piyasası Düzenleme Kurumunun 25/12/2026 tarihli ve 33471 sayılı Resmî Gazete’de yayımlanan Tebliği ile 5015 sayılı Petrol Piyasası Kanununun 19 uncu maddesinde yer alan para cezası miktarları, 1/1/2027 tarihinden itibaren aşağıdaki tabloda gösterildiği gibi uygulanacaktır.)\n2027 YILINDA UYGULANACAK İDARİ PARA CEZALARININ ALT VE ÜST LİMİTLERİ\n29.714.776-148.573.934\n18.571.720-92.858.704\n8.171.555-40.857.819\n1.857.160-9.285.854\n3.689\n3.689\n1.634.292-8.171.555"
+    }
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5015&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
+   "id": "oto-2026-12-29-km-x111572",
+   "otomatik": true,
+   "tespit": "2026-12-29",
+   "yururluk": "2026-12-05",
+   "kanun": "33451 sayılı Resmî Gazete",
+   "baslik": "EHS Mensupları Kıyafet Yön. değişti",
+   "kisa": "EHS Mensupları Kıyafet Yön.: m. 4, m. 5, m. 17 ve 10 madde daha değişti.",
+   "ozet": "Emniyet Hizmetleri Sınıfı Mensupları Kıyafet Yönetmeliği: m. 4, m. 5, m. 17 ve 10 madde daha değişti. Değişiklik 33451 sayılı Resmî Gazete'de yayımlandı. Aşağıdaki cümleler resmî metinden aynen alınmıştır.",
+   "uygulamalar": [
+    "kolluk"
+   ],
+   "konular": [],
+   "maddeler": [
+    {
+     "ad": "EHS Mensupları Kıyafet Yön. m. 4",
+     "konu": "Tanımlar",
+     "eski": "",
+     "yeni": "i) (Ek:RG-5/12/2026-33451) Birim amiri: Merkez teşkilatında Başkan ve Daire Başkanını, Polis Akademisi Başkanını, 1.Hukuk Müşavirini, taşra teşkilatında İl Emniyet Müdürünü, doğrudan merkeze bağlı taşra teşkilatında birimin en üst amirini,\nj) (Ek:RG-5/12/2026-33451) Genel Müdür: Emniyet Genel Müdürünü,",
+     "kutuphane": "km_x111572",
+     "madde": "4",
+     "maddeTur": 0
+    },
+    {
+     "ad": "EHS Mensupları Kıyafet Yön. m. 5",
+     "konu": "Genel esaslar",
+     "eski": "a) (Değişik:RG-26/1/2019-30667) Resmi elbise, hizmet branşı, rütbe ve kıdem işaretleri, görev yeri kol arması ile teçhizat, şapka, ayakkabı ve bot bu Yönetmelikte belirtilen renk, vasıf ve şekillere uygun olarak giyilir, takılır ve taşınır.\nb) Ceket düğmeleri daima ilikli, (Değişik ibare:RG-26/1/2019-30667) mont ve parkanın fermuarı daima kapalı bulunur.\nf) (Değişik:RG-26/1/2019-30667) Yazlık görev kıyafetinde asıl üst giysi tişörttür ancak mevsimin özelliğine ve iklim şartlarına göre, yetkili amir tarafından izin verilmesi halinde, tişört yerine kışlık gömlek veya tişört üzerine mont giyilebilir.\nğ) (Değişik ibare:RG-26/1/2019-30667) Bot veya ayakkabılar daima temiz ve boyalı bulundurulur. Resmi üniforma ile büro hizmeti yapan personel, görev anında kışlık elbise ile bot yerine bu Yönetmelikte şekil ve özellikleri belirtilen ayakkabıyı giyebilirler.\nh) Her türlü sakal ve bıyık bırakılamaz. Saçlar, kep giyildiğinde dışarı taşmayacak uzunlukta kesilir. Favoriler kulak deliği hizasını geçemez. Ancak görevin özelliğine göre ve en üst birim amirinin izni ile bu hususlar serbest bırakılabilir.",
+     "yeni": "a) (Değişik:RG-5/12/2026-33451) Resmi elbise, hizmet branşı, rütbe işaretleri, görev yeri kol arması ile teçhizat, şapka, kep, ayakkabı ve bot bu Yönetmelikte belirtilen renk, vasıf ve şekillere uygun olarak giyilir, takılır ve taşınır.\nb) (Değişik:RG-5/12/2026-33451) Ceket düğmeleri daima ilikli; kazak, mont, parka ve parka iç kısmının fermuarı daima kapalı bulunur.\nf) (Değişik:RG-5/12/2026-33451) Yazlık görev kıyafetinde asıl üst giysi tişörttür ancak mevsimin özelliğine ve iklim şartlarına göre, merkez teşkilatında Genel Müdür, diğer birimlerde birim amiri tarafından izin verilmesi halinde, tişört yerine kışlık gömlek veya tişört üzerine mont veya fermuarlı kazak giyilebilir.\nğ) (Değişik:RG-5/12/2026-33451) Bot veya ayakkabılar daima temiz ve boyalı bulundurulur. Personel kışlık görev kıyafeti ile bu Yönetmelikte belirtilen ayakkabıyı, yazlık görev kıyafeti ile de bu Yönetmelikte belirtilen botu giyebilir.\nh) (Değişik:RG-5/12/2026-33451) Erkek personel sakal ve bıyık bırakamaz. Saçlar, kep giyildiğinde dışarı taşmayacak uzunlukta kesilir. Favoriler kulak deliği hizasını geçemez. Ancak görevin özelliğine göre birim amirinin izni ile bu hususlar serbest bırakılabilir. Mesleğin ciddiyetine, sıfatına ve saygınlığına yakışır görünüm esastır.\nş) (Ek:RG-5/12/2026-33451) Görevin mahiyeti ve mevsim şartları göz önünde bulundurulmak üzere kıyafetlerin kullanımında birlik ve beraberliğin sağlanması esastır.\n(Devamı resmî metinde.)",
+     "kutuphane": "km_x111572",
+     "madde": "5",
+     "maddeTur": 0
+    },
+    {
+     "ad": "EHS Mensupları Kıyafet Yön. m. 17",
+     "konu": "Kıyafet şekil ve renkleri",
+     "eski": "a) Kışlık görev kıyafeti: Parka, mont, eldiven, gömlek altı tişört, kazak, pantolon, gömlek, termal içlik, bot, kep ve örgü başlıktan oluşur. Özellikleri, bu Yönetmeliğin Ek-1’inde gösterilmiştir.\n1) Parka: Dış ve iç kısım olarak ayrı ayrı veya birlikte giyilebilen parka; polisler için koyu lacivert, çarşı ve mahalle bekçileri için acı kahve renk kumaştan imal edilir. Özellikleri, bu Yönetmeliğin Ek-1/A ve Ek-1/A1’inde gösterilmiştir.\n2) Mont: Polisler için koyu lacivert, çarşı ve mahalle bekçileri için acı kahve renk kumaştan imal edilir. Özellikleri, bu Yönetmeliğin Ek-1/B ve Ek-1/B1’inde gösterilmiştir.\n3) Kazak: Polisler için koyu lacivert, çarşı ve mahalle bekçileri için acı kahve renk kumaştan örülür. Özellikleri, bu Yönetmeliğin Ek-1/C’sinde gösterilmiştir.\n4) Pantolon: Polisler için koyu lacivert, çarşı ve mahalle bekçileri için acı kahve renk kumaştandır. Özellikleri, bu Yönetmeliğin Ek-1/D ve Ek-1/D1’inde gösterilmiştir.\n5) Gömlek altı tişört: Polisler için koyu lacivert, çarşı ve mahalle bekçileri için acı kahve renk kumaştan yapılır. Özellikleri, bu Yönetmeliğin Ek-1/K’sında gösterilmiştir.\n6) Kep: Polisler için koyu lacivert, çarşı ve mahalle bekçileri için acı kahve renk kumaştan yapılır. Polis kepinin siperliğinin uç kısmında açık mavi renkli biye bulunur. Trafik hizmetlerinde görevli personelin kepleri beyaz renk kumaştan olup siperliği lacivert renktedir. Özellikleri, bu Yönetmeliğin Ek-1/E’sinde gösterilmiştir.\n(Devamı resmî metinde.)",
+     "yeni": "a) (Değişik:RG-5/12/2026-33451) Kışlık görev kıyafeti: Parka, mont, eldiven, gömlek altı tişört, kazak, pantolon, gömlek, termal içlik, bot, kep ve örgü başlıktan oluşur. Özellikleri, EK-1’de gösterilmiştir.\n1) Parka: Dış ve iç kısım olarak ayrı ayrı veya birlikte giyilebilen parka; polisler için koyu lacivert, çarşı ve mahalle bekçileri için acı kahve renk kumaştan imal edilir. Özellikleri, EK-1/A’da gösterilmiştir.\n2) Mont: Polisler için koyu lacivert, çarşı ve mahalle bekçileri için acı kahve renk kumaştan, omuzlarında bulunan fermuarlar vasıtasıyla montun kolları çıkartılabilir şekilde imal edilir. Mevsim şartlarına göre montun kollarının çıkarılarak kullanılmasına merkez teşkilatında Genel Müdür, diğer birimlerde birim amiri karar verir. Özellikleri, EK-1/B’de gösterilmiştir.\n3) Kazak: Polisler için koyu lacivert, çarşı ve mahalle bekçileri için acı kahve renkte olup fermuarlı/fermuarsız şekildedir. Özellikleri, EK-1/C’de gösterilmiştir.\n4) Pantolon: Polisler için koyu lacivert, çarşı ve mahalle bekçileri için acı kahve renk kumaştandır. Özellikleri, EK-1/Ç’de gösterilmiştir.\n5) Gömlek altı tişört: Polisler için koyu lacivert, çarşı ve mahalle bekçileri için acı kahve renk kumaştan yapılır. Özellikleri, EK-1/I’da gösterilmiştir.\n6) Kep: Polisler için koyu lacivert, çarşı ve mahalle bekçileri için acı kahve renk kumaştan yapılır. Trafik hizmetlerinde görevli personelin kepleri ise beyaz renk kumaştan olup siperliği koyu lacivert renktedir.\n(Devamı resmî metinde.)",
+     "kutuphane": "km_x111572",
+     "madde": "17",
+     "maddeTur": 0
+    },
+    {
+     "ad": "EHS Mensupları Kıyafet Yön. m. 18",
+     "konu": "Gece ve tören birlikleri kıyafeti",
+     "eski": "(2) (Değişik paragraf:RG-26/1/2019-30667) Emniyet Genel Müdürlüğü tören takımı: Emniyet Genel Müdürlüğü tören takımınca ihtiram nöbeti, özel günler, karşılama ve uğurlama törenlerinde giyilen; ceket, şapka, tişört, pantolon, ayakkabı, fular ve eldivenden oluşan yazlık ile palto, ceket, şapka, kazak, pantolon, ayakkabı, fular ve eldivenden oluşan kışlık tören üniformaları ve teçhizatının özellikleri, Ek-5’te ve Ek-5/A’da gösterilmiştir. Ceket ve şapka hariç diğer kıyafetlerin yazlık ve kışlıkları aynı şekil ve renktedir.\na) (Değişik:RG-26/1/2019-30667) Palto: Koyu lacivert renkte paltoluk kumaştan dikilir. Özellikleri, bu Yönetmeliğin Ek-5/B’sinde gösterilmiştir.\nç) (Değişik:RG-26/1/2019-30667) Ayakkabı: Bu Yönetmeliğin 17 nci maddesinin ikinci fıkrasının (c) bendinin (7) numaralı alt bendinde belirtilen ayakkabının aynısı olup, siyah parlak renk deriden ve bağcıklıdır. Özellikleri, bu Yönetmeliğin Ek-2/B1’inde gösterilmiştir.\ne) Kemer: Dört buçuk veya beş santimetre eninde beyaz deriden yapılır. Ortasında polis yıldızı bulunan gümüşi madeni toka ile bağlanır. Özellikleri, bu Yönetmeliğin Ek-5 ve 5/A’sında gösterilmiştir.\na) Sivil görev yapan ve operasyonlara katılan personelin tanınması amacıyla kullanılan koyu lacivert renkte operasyon yeleğinin, özellikleri bu Yönetmeliğin Ek-8’inde gösterilmiştir.",
+     "yeni": "(2) (Değişik paragraf:RG-26/1/2019-30667) Emniyet Genel Müdürlüğü (Değişik ibare:RG-5/12/2026-33451) tören birliği: Emniyet Genel Müdürlüğü tören (Değişik ibare:RG-5/12/2026-33451) birliğince ihtiram nöbeti, özel günler, karşılama ve uğurlama törenlerinde giyilen; ceket, şapka, tişört, pantolon, ayakkabı, fular ve eldivenden oluşan yazlık ile palto, ceket, şapka, kazak, pantolon, ayakkabı, fular ve eldivenden oluşan kışlık tören üniformaları ve teçhizatının özellikleri, (Değişik ibare:RG-5/12/2026-33451) EK-5 ve EK-5/A’da gösterilmiştir. Ceket ve şapka hariç diğer kıyafetlerin yazlık ve kışlıkları aynı şekil ve renktedir.\na) (Değişik:RG-5/12/2026-33451) Palto: Koyu lacivert renkte paltoluk kumaştan dikilir. Özellikleri, EK-5’te gösterilmiştir.\nç) (Değişik:RG-5/12/2026-33451) Ayakkabı: 17 nci maddenin ikinci fıkrasının (c) bendinin (7) numaralı alt bendinde belirtilen ayakkabının aynısı olup, siyah parlak renk deriden yapılır. Özellikleri, EK-3/F’de gösterilmiştir.\ne) (Değişik:RG-5/12/2026-33451) Kemer: Dört buçuk veya beş santimetre eninde beyaz deriden yapılır. Ortasında polis yıldızı bulunan gümüşi madeni toka ile bağlanır.\na) (Değişik:RG-5/12/2026-33451) Sivil görev yapan ve operasyonlara katılan personelin tanınması amacıyla kullanılan apoletli koyu lacivert renkte operasyon yeleğinin özellikleri, EK-8’de gösterilmiştir.",
+     "kutuphane": "km_x111572",
+     "madde": "18",
+     "maddeTur": 0
+    },
+    {
+     "ad": "EHS Mensupları Kıyafet Yön. m. 19",
+     "konu": "Bando tören kıyafeti",
+     "eski": "(1) Emniyet Hizmetleri Sınıfında; bando, boru ve trompet takımı gösteri birliğinde görevli personele normal giyim eşyası dışında verilen yazlık, kışlık ve mevsimlik tören üniformaları aşağıda tarif edilmiş olup özellikleri, bu Yönetmeliğin Ek-9, 9/A, 9/B ve 9/C’sinde gösterilmiştir.\n1) Ceket: Petrol mavisi renk kışlık kumaştan yapılır. Apoletin kenarları bir santimetre eninde sarı sırma şerit ile çevrilmiştir. Üstünde sarı madeni müzik (Lir) amblemi olur ve bağlantısı, üzerinde bir buçuk santimetre çapında polis yıldızı bulunan düğme ile yapılır. Sol omuz başında apolet ve koltuk altından geçen iki sıra sarı sim kordon bulunur. Ceketin ön tarafı dört düğme ile iliklenir. Yaka tören kıyafetindeki gibidir. Düğme hizalarında sağ ve sol taraflarda olmak üzere sekiz adet on iki santimetre boyunda, sekiz santimetre eninde Selçuklu kufi sim motif bulunur. Sol göğse sarı bez göğüs arması, sağ kola bando branş işareti ve sol kola Emniyet Genel Müdürlüğü işareti takılır. Düğme ilikleri ibrişim ile örülür. Sağlı sollu iki tane iç cep yapılır. Ceket kol ucundan sekiz santimetre yukarıda, dört santimetre eninde sarı sim Selçuklu kufi motif bulunur. Motif, alt ve üstten ikişer sıra ince sarı sim şerit ile çevrilmiş olup kol genişliğince yapılır.\n2) Pantolon: Siyah renk kışlık pantolonluk kumaştan yapılır. Yan dikişler üzerinde kemer altında başlayıp paçaya kadar inen bir santimetre eninde sarı simden zıh bulunur. Kemer köprüleri beş santimetredir.\n(Devamı resmî metinde.)",
+     "yeni": "(1) Emniyet Hizmetleri Sınıfında; bando, boru ve trompet takımı gösteri birliğinde görevli personele normal giyim eşyası dışında verilen yazlık, kışlık ve mevsimlik tören üniformaları aşağıda tarif edilmiş olup özellikleri, bu Yönetmeliğin (Değişik ibare:RG-5/12/2026-33451) EK-9, EK-9/A, EK-9/B ve EK-9/C’de gösterilmiştir.\n1) Ceket: (Değişik ibare:RG-5/12/2026-33451) Koyu lacivert renk kışlık kumaştan yapılır. Apoletin kenarları bir santimetre eninde sarı sırma şerit ile çevrilmiştir. Üstünde sarı madeni müzik (Lir) amblemi olur ve bağlantısı, üzerinde bir buçuk santimetre çapında polis yıldızı bulunan düğme ile yapılır. Sol omuz başında apolet ve koltuk altından geçen iki sıra sarı sim kordon bulunur. Ceketin ön tarafı dört düğme ile iliklenir. Yaka tören kıyafetindeki gibidir. Düğme hizalarında sağ ve sol taraflarda olmak üzere sekiz adet on iki santimetre boyunda, sekiz santimetre eninde Selçuklu kufi sim motif bulunur. Sol göğse sarı bez göğüs arması, sağ kola bando branş işareti ve sol kola Emniyet Genel Müdürlüğü işareti takılır. Düğme ilikleri ibrişim ile örülür. Sağlı sollu iki tane iç cep yapılır. Ceket kol ucundan sekiz santimetre yukarıda, dört santimetre eninde sarı sim Selçuklu kufi motif bulunur. Motif, alt ve üstten ikişer sıra ince sarı sim şerit ile çevrilmiş olup kol genişliğince yapılır.\n2) Pantolon: (Değişik ibare:RG-5/12/2026-33451) Koyu lacivert renk kışlık pantolonluk kumaştan yapılır.\n(Devamı resmî metinde.)",
+     "kutuphane": "km_x111572",
+     "madde": "19",
+     "maddeTur": 0
+    },
+    {
+     "ad": "EHS Mensupları Kıyafet Yön. m. 21",
+     "konu": "İşaretlerin yerleri",
+     "eski": "(1) Üniforma ile görev yapan emniyet hizmetleri sınıfı personelinin göğüs arması, branş işareti, şapka, kep (Mülga ibare:RG-26/1/2019-30667)(…) ve örgü başlık kokartı, görev yeri kol arması, (Mülga ibare:RG-26/1/2019-30667)(…) kıdem işareti ile rütbe işaretlerinin resmi kıyafet üzerindeki yerleri aşağıdaki şekilde tespit edilmiştir.\n1) (Değişik:RG-26/1/2019-30667) Polis Memuru, Başpolis Memuru ve Kıdemli Başpolis Memurlarında: Kepin ön orta kısmında ortaya gelecek şekilde beş buçuk santimetre çapında beyaz renkli işleme polis yıldızı, yıldızın altında ortaya gelecek şekilde yedi santimetre uzunluk ve bir buçuk santimetre genişliğinde büyük harflerle gümüş rengi simden işleme polis yazısı, aynı renk ve şekilde polis yazısı kepin arka kısmında ortaya gelecek şekilde bulunur. Çarşı ve mahalle bekçileri için ise belirtilen yerlerde bekçi yazısı bulunur. Özellikleri, bu Yönetmeliğin Ek-11/A ve 13’ünde gösterilmiştir.\n2) Komiser Sınıfı ve Emniyet Amirinde: Kepin ön orta kısmında ortaya gelecek şekilde altı buçuk santimetre çapında gümüş rengi simden işleme defne dalı ile çevrelenmiş dört buçuk santimetre çaplı gümüş rengi simden işleme polis yıldızı, defne dalının altında ortaya gelecek şekilde yedi santimetre uzunluk ve (Değişik ibare:RG-26/1/2019-30667) bir buçuk santimetre genişliğinde büyük harflerle gümüş rengi simden işleme polis yazısı, aynı (Mülga ibare:RG-26/1/2019-30667)(…) renk ve şekilde polis yazısı kepin arka kısmında ortaya gelecek şekilde bulunur.\n(Devamı resmî metinde.)",
+     "yeni": "(1) (Değişik cümle:RG-5/12/2026-33451) Üniforma ile görev yapan emniyet hizmetleri sınıfı personelinin göğüs arması, branş işareti, şapka, kep ve örgü başlık kokartı, görev yeri kol arması ile rütbe işaretlerinin resmi kıyafet üzerindeki yerleri aşağıdaki şekilde tespit edilmiştir.\n1) (Değişik:RG-26/1/2019-30667) Polis Memuru, Başpolis Memuru ve Kıdemli Başpolis Memurlarında: Kepin ön orta kısmında ortaya gelecek şekilde beş buçuk santimetre çapında beyaz renkli işleme polis yıldızı, yıldızın altında ortaya gelecek şekilde yedi santimetre uzunluk ve bir buçuk santimetre genişliğinde büyük harflerle gümüş rengi simden işleme polis yazısı, aynı renk ve şekilde polis yazısı kepin arka kısmında ortaya gelecek şekilde bulunur. Çarşı ve mahalle bekçileri için ise belirtilen yerlerde bekçi yazısı bulunur. Özellikleri, (Değişik ibare:RG-5/12/2026-33451) EK-11 ve EK-12/A’da gösterilmiştir.\n2) Komiser Sınıfı ve Emniyet Amirinde: Kepin ön orta kısmında ortaya gelecek şekilde altı buçuk santimetre çapında gümüş rengi simden işleme defne dalı ile çevrelenmiş dört buçuk santimetre çaplı gümüş rengi simden işleme polis yıldızı, defne dalının altında ortaya gelecek şekilde yedi santimetre uzunluk ve (Değişik ibare:RG-26/1/2019-30667) bir buçuk santimetre genişliğinde büyük harflerle gümüş rengi simden işleme polis yazısı, aynı (Mülga ibare:RG-26/1/2019-30667)(…) renk ve şekilde polis yazısı kepin arka kısmında ortaya gelecek şekilde bulunur.\n(Devamı resmî metinde.)",
+     "kutuphane": "km_x111572",
+     "madde": "21",
+     "maddeTur": 0
+    },
+    {
+     "ad": "EHS Mensupları Kıyafet Yön. m. 22",
+     "konu": "Kıyafette bulunması gerekli işaretler",
+     "eski": "a) (Değişik:RG-26/1/2019-30667) Metal Göğüs Arması: Polis Memuru, Başpolis Memuru, Kıdemli Başpolis Memuru, Komiser Sınıfı ve Emniyet Amiri rütbesinde, sekiz santimetre boyunda altı santimetre eninde gümüş renginde bir gövde ve gövde üzerinde dört santimetre çapında polis yıldızından, Emniyet Müdürü rütbesinde ise, aynı şekil ve ölçüde altın sarısı metalden, çarşı ve mahalle bekçileri için ise aynı ebat ve özelliklerde gümüş renginde üzerinde bekçi yazan göğüs arması şeklindedir. Özellikleri, bu Yönetmeliğin Ek-15’inde gösterilmiştir.\nb) (Değişik:RG-26/1/2019-30667) İşleme Göğüs Arması: Polis Memuru, Başpolis Memuru, Kıdemli Başpolis Memuru, Komiser Sınıfı ve Emniyet Amiri rütbesinde; tişörtte kumaş sim işlemeden, diğer kıyafetlerde plastik dökümden olur. Emniyet Müdürlerinde ise aynı ölçü ve ebatta işleme sarı renk simden yapılır, plastik dökümde ilgili yerler sarı renkte olur. Çarşı ve mahalle bekçileri için ise “POLİS” yazısının yerine aynı ebat ve özelliklerde “BEKÇİ” yazısı bulunur ve zemin rengi acı kahvedir. Özellikleri, bu Yönetmeliğin Ek-16’sında gösterilmiştir.\n1) Polis Memuru: Omuzda rütbe işareti bulunmayıp, sol kolda omuz dikişinden yedi santimetre aşağıda personelin görev yaptığı kadro ve sicil numarasını gösterir kol armasının bir santimetre altına gelecek şekilde kıdem işareti bulunur. Özellikleri, bu Yönetmeliğin Ek-19’unda gösterilmiştir.\n(Devamı resmî metinde.)",
+     "yeni": "a) (Değişik:RG-26/1/2019-30667) Metal Göğüs Arması: Polis Memuru, Başpolis Memuru, Kıdemli Başpolis Memuru, Komiser Sınıfı ve Emniyet Amiri rütbesinde, sekiz santimetre boyunda altı santimetre eninde gümüş renginde bir gövde ve gövde üzerinde dört santimetre çapında polis yıldızından, Emniyet Müdürü rütbesinde ise, aynı şekil ve ölçüde altın sarısı metalden, çarşı ve mahalle bekçileri için ise aynı ebat ve özelliklerde gümüş renginde üzerinde bekçi yazan göğüs arması şeklindedir. (Değişik cümle:RG-5/12/2026-33451) Özellikleri, EK-14’te gösterilmiştir.\nb) (Değişik:RG-26/1/2019-30667) İşleme Göğüs Arması: Polis Memuru, Başpolis Memuru, Kıdemli Başpolis Memuru, Komiser Sınıfı ve Emniyet Amiri rütbesinde; tişörtte kumaş sim işlemeden, diğer kıyafetlerde plastik dökümden olur. Emniyet Müdürlerinde ise aynı ölçü ve ebatta işleme sarı renk simden yapılır, plastik dökümde ilgili yerler sarı renkte olur. Çarşı ve mahalle bekçileri için ise “POLİS” yazısının yerine aynı ebat ve özelliklerde “BEKÇİ” yazısı bulunur ve zemin rengi acı kahvedir. (Değişik cümle:RG-5/12/2026-33451) Özellikleri, EK-15’te gösterilmiştir.\n1) (Değişik:RG-5/12/2026-33451) Polis Memuru: Omuzda rütbe işareti bulunmayıp, sol kolda omuz dikişinden yedi santimetre aşağıda görev yeri kol arması ve sicil numarası bulunur. Özellikleri, EK-19’da gösterilmiştir.\n(Devamı resmî metinde.)",
+     "kutuphane": "km_x111572",
+     "madde": "22",
+     "maddeTur": 0
+    },
+    {
+     "ad": "EHS Mensupları Kıyafet Yön. m. 23",
+     "konu": "Branş işaretleri",
+     "eski": "(1) (Değişik paragraf:RG-26/1/2019-30667) Üniforma ile görev yapan Emniyet Hizmetleri Sınıfı Personelinin branşlarını gösterir işaretler aşağıdaki şekilde tespit edilmiş olup işaretler altı virgül sekiz santimetre eninde ve dokuz santimetre boyundadır. Renkleri; ana zemin lacivert, ana çerçeve beyaz, yazıların bulunduğu kurdela çerçevesi beyaz, yazılar arial karakterinde büyük harflerle beyaz, defne yaprakları sarı renktedir. Çarşı ve mahalle bekçileri için ana zemin acı kahve renkte olup diğer özellikleri polis branş işaretleriyle aynıdır ancak kurdela bulunmaz. Branşı simgeleyen içerideki dairesel kısmın renk ve şekilleri ilgili birimlerce belirlenir.\na) Genel Hizmet branş işareti: Özellikleri, bu Yönetmeliğin Ek-20’sinde gösterilmiştir.\nb) Trafik branş işareti: Özellikleri, bu Yönetmeliğin Ek-20’sinde gösterilmiştir.\nc) Bando branş işareti: Özellikleri, bu Yönetmeliğin Ek-20’sinde gösterilmiştir.\nç) Kriminal Laboratuar branş işareti: bu Yönetmeliğin Ek-20’sinde gösterilmiştir.\nd) Bilgi İşlem branş işareti: bu Yönetmeliğin Ek-20’sinde gösterilmiştir.\ne) Koruma branş işareti: Özellikleri, bu Yönetmeliğin Ek-20’sinde gösterilmiştir.\nf) Bomba Uzmanı branş işareti: Özellikleri, bu Yönetmeliğin Ek-20/A’sında gösterilmiştir.\ng) Çevik Kuvvet branş işareti: Özellikleri, bu Yönetmeliğin Ek-20/A’sında gösterilmiştir.\nğ) Telsiz Muhabere branş işareti: Özellikleri, bu Yönetmeliğin Ek-20/A’sında gösterilmiştir.\n(Devamı resmî metinde.)",
+     "yeni": "(1) (Değişik:RG-5/12/2026-33451) Üniforma ile görev yapan Emniyet Hizmetleri Sınıfı personelinin branşlarını gösterir işaretler aşağıdaki şekilde tespit edilmiş olup işaretler altı virgül sekiz santimetre eninde ve dokuz santimetre boyundadır. Renkleri; ana zemin lacivert, ana çerçeve beyaz, yazıların bulunduğu kurdele çerçevesi beyaz, yazılar arial karakterinde büyük harflerle beyaz, defne yaprakları sarı renktedir. Çarşı ve mahalle bekçileri için ana zemin acı kahve renkte olup diğer özellikleri polis branş işaretleriyle aynıdır ancak kurdele bulunmaz. Branşı simgeleyen içerideki dairesel kısmın renk ve şekilleri ilgili birimlerce belirlenerek Destek Hizmetleri Daire Başkanlığına bildirilir.\na) Genel Hizmet branş işareti: Özellikleri, EK-20’de gösterilmiştir.\nb) Trafik branş işareti: Özellikleri, EK-20’de gösterilmiştir.\nc) Bando branş işareti: Özellikleri, EK-20’de gösterilmiştir.\nç) Kriminal branş işareti: Özellikleri, EK-20’de gösterilmiştir.\nd) Bilgi Teknolojileri branş işareti: Özellikleri, EK-20’de gösterilmiştir.\ne) Koruma branş işareti: Özellikleri, EK-20’de gösterilmiştir.\nf) Bomba Uzmanı branş işareti: Özellikleri, EK-20’de gösterilmiştir.\ng) Haberleşme branş işareti: Özellikleri, EK-20’de gösterilmiştir.\nğ) Havacılık branş işareti: Özellikleri, EK-20’de gösterilmiştir.\nh) Hudut Kapıları branş işareti: Özellikleri, EK-20/A’da gösterilmiştir.\nı) Göçmen Kaçakçılığıyla Mücadele branş işareti: Özellikleri, EK-20/A’da gösterilmiştir.\n(Devamı resmî metinde.)",
+     "kutuphane": "km_x111572",
+     "madde": "23",
+     "maddeTur": 0
+    },
+    {
+     "ad": "EHS Mensupları Kıyafet Yön. m. 24",
+     "konu": "Özel kalem branş işaretleri",
+     "eski": "(1) Emniyet Genel Müdürü Özel Kalem Müdürü kol armasının, özellikleri, bu Yönetmeliğin Ek-20/A’sında gösterilmiştir.",
+     "yeni": "(1) Emniyet Genel Müdürü Özel Kalem Müdürü kol armasının, özellikleri, (Değişik ibare:RG-5/12/2026-33451) EK-20/B’de gösterilmiştir.",
+     "kutuphane": "km_x111572",
+     "madde": "24",
+     "maddeTur": 0
+    },
+    {
+     "ad": "EHS Mensupları Kıyafet Yön. m. 26",
+     "konu": "Yazlık ve kışlık kıyafetlerin giyilme zamanı",
+     "eski": "(1) (Değişik:RG-22/8/2015-29453) Yazlık ve kışlık kıyafetlerin giyilme zamanları, bölgenin iklim özellikleri dikkate alınarak merkezde Emniyet Genel Müdürü, illerde Valiler tarafından belirlenir. Ankara ilindeki yazlık ve kışlık kıyafetlerin giyilme zamanlarının belirlenmesinde Personel Daire Başkanlığı koordinasyonu sağlar.",
+     "yeni": "(1) (Değişik:RG-22/8/2015-29453) Yazlık ve kışlık kıyafetlerin giyilme zamanları, bölgenin iklim özellikleri dikkate alınarak merkezde Emniyet Genel Müdürü, illerde Valiler tarafından belirlenir. Ankara ilindeki yazlık ve kışlık kıyafetlerin giyilme zamanlarının belirlenmesinde (Değişik ibare:RG-5/12/2026-33451) Personel Başkanlığı koordinasyonu sağlar.",
+     "kutuphane": "km_x111572",
+     "madde": "26",
+     "maddeTur": 0
+    },
+    {
+     "ad": "EHS Mensupları Kıyafet Yön. m. 28",
+     "konu": "Öğrenci kıyafetleri",
+     "eski": "(1) Memurlara Yapılacak Giyecek Yardımı Yönetmeliği hükümlerince, Polis Akademisi Başkanlığına bağlı Polis Amirleri Eğitimi Merkezi, Polis Meslek Yüksek Okulları ve Polis Meslek Eğitim Merkezlerinde öğrenim gören öğrencilere, 19/10/2015 tarihli Bakan Onayı ile yürürlüğe giren Polis Akademisine Bağlı Eğitim Kurumlarında Okuyan Öğrencilerle İlgili İstihkak Yönetmeliğinde belirtilen malzemelerden verilir.",
+     "yeni": "(1) Memurlara Yapılacak Giyecek Yardımı Yönetmeliği hükümlerince, Polis Akademisi Başkanlığına bağlı (Ek ibare:RG-5/12/2026-33451) İç Güvenlik Fakültesi, Polis Amirleri Eğitimi Merkezi, Polis Meslek Yüksek Okulları ve Polis Meslek Eğitim Merkezlerinde öğrenim gören öğrencilere, 19/10/2015 tarihli Bakan Onayı ile yürürlüğe giren Polis Akademisine Bağlı Eğitim Kurumlarında Okuyan Öğrencilerle İlgili İstihkak Yönetmeliğinde belirtilen malzemelerden verilir.",
+     "kutuphane": "km_x111572",
+     "madde": "28",
+     "maddeTur": 0
+    },
+    {
+     "ad": "EHS Mensupları Kıyafet Yön. m. 31",
+     "konu": "Temin ve tedarik",
+     "eski": "(1) (Değişik:RG-1/4/2020-31086) Emniyet hizmetleri sınıfında görevli personelin giyim ve kuşam ihtiyaçlarının planlama, satın alınma ve tahsis işlemleri (Değişik ibare:RG-25/8/2022-31934) Destek Hizmetleri Daire Başkanlığınca yapılır. Polis Akademisine bağlı Polis Amirleri Eğitimi Merkezi, Polis Meslek Yüksek Okulları ve Polis Meslek Eğitim Merkezlerinde öğrenim gören öğrenciler için Genel Müdürlükçe alınacak malzemelerin satın alınma ve tahsis işlemleri eğitim kurumlarının talepleri doğrultusunda (Değişik ibare:RG-25/8/2022-31934) Destek Hizmetleri Daire Başkanlığınca yapılır.",
+     "yeni": "(1) (Değişik:RG-1/4/2020-31086) Emniyet hizmetleri sınıfında görevli personelin giyim ve kuşam ihtiyaçlarının planlama, satın alınma ve tahsis işlemleri (Değişik ibare:RG-25/8/2022-31934) Destek Hizmetleri Daire Başkanlığınca yapılır. (Değişik ibare:RG-5/12/2026-33451) Polis Akademisi Başkanlığına bağlı İç Güvenlik Fakültesi, Polis Amirleri Eğitimi Merkezi, Polis Meslek Yüksek Okulları ve Polis Meslek Eğitim Merkezlerinde öğrenim gören öğrenciler için Genel Müdürlükçe alınacak malzemelerin satın alınma ve tahsis işlemleri eğitim kurumlarının talepleri doğrultusunda (Değişik ibare:RG-25/8/2022-31934) Destek Hizmetleri Daire Başkanlığınca yapılır.",
+     "kutuphane": "km_x111572",
+     "madde": "31",
+     "maddeTur": 0
+    },
+    {
+     "ad": "EHS Mensupları Kıyafet Yön. m. 32",
+     "konu": "Alt düzenleyici işlemler",
+     "eski": "(1) Bu Yönetmeliğin 20, 22 ve 30 uncu maddelerinde öngörülen görev ve hizmetin özelliğine göre; verilecek işaret, sembol, kokart ve kıyafetlere ilişkin hususlar, ilgili Başkanlıklarca çıkarılacak yönergelerle belirlenir. Ancak; yönergelerde daha sonra yapılacak işaret ve kıyafetlere ilişkin renk ve şekil değişiklikleri Genel Müdürlük (Değişik ibare:RG-25/8/2022-31934) Destek Hizmetleri Daire Başkanlığının uygun görüşü alınarak yapılır.",
+     "yeni": "(1) Bu Yönetmeliğin 20, 22 ve 30 uncu maddelerinde öngörülen görev ve hizmetin özelliğine göre; verilecek işaret, sembol, kokart ve kıyafetlere ilişkin hususlar, ilgili (Değişik ibare:RG-5/12/2026-33451) Başkanlık/Daire Başkanlıklarınca çıkarılacak yönergelerle belirlenir. Ancak; yönergelerde daha sonra yapılacak işaret ve kıyafetlere ilişkin renk ve şekil değişiklikleri Genel Müdürlük (Değişik ibare:RG-25/8/2022-31934) Destek Hizmetleri Daire Başkanlığının uygun görüşü alınarak yapılır.",
+     "kutuphane": "km_x111572",
+     "madde": "32",
+     "maddeTur": 0
+    }
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11510&MevzuatTur=7&MevzuatTertip=5"
+  },
+  {
+   "id": "oto-2026-12-29-km-x116812",
+   "otomatik": true,
+   "tespit": "2026-12-29",
+   "yururluk": "2026-11-14",
+   "kanun": "33430 sayılı Resmî Gazete",
+   "baslik": "Askeri Yasak Bölgeler Yön. değişti",
+   "kisa": "Askeri Yasak Bölgeler Yön.: m. 12, m. 21, m. 22 ve m. 23 değişti.",
+   "ozet": "Askeri Yasak Bölgeler ve Güvenlik Bölgeleri Yönetmeliği: m. 12, m. 21, m. 22 ve m. 23 değişti. Değişiklik 33430 sayılı Resmî Gazete'de yayımlandı. Aşağıdaki cümleler resmî metinden aynen alınmıştır.",
+   "uygulamalar": [
+    "kolluk"
+   ],
+   "konular": [],
+   "maddeler": [
+    {
+     "ad": "Askeri Yasak Bölgeler Yön. m. 12",
+     "konu": "",
+     "eski": "2) Birinci derece deniz askeri yasak bölgeleri mümkün olan yerlerde Deniz Kuvvetleri Komutanlığınca çıkarılacak yönergede belirtilecek esaslara göre, uygun şekilde işaretlenir.\n3) İşaretlenmesi mümkün olmayan yerlerde; birinci derece deniz askeri yasak bölgenin işaretlenmesinden doğan sakıncaları giderecek emniyet tedbirleri ve deniz trafiğini aksatmayacak şekilde gerekli ve yeterli tertip ve tedbirler alınır. Bu hususlarda Deniz Kuvvetleri Komutanlığınca hazırlanacak yönergede belirtilir.",
+     "yeni": "2) (Değişik:RG-14/11/2026-33430-CK-11991/1 md.) Birinci derece deniz askeri yasak bölgelerin gerekli görülen ve mümkün olan yerlerinde; yasak bölgenin köşe noktaları ile sınır hattı üzerine belirlenen aralıklarla yeteri kadar seyir yardımcısı konularak işaretleme yapılabilir. Bu işlem, yetkili komutanlıklar tarafından, Kıyı Emniyeti Genel Müdürlüğü, Sahil Güvenlik Komutanlığı ve ilgili liman başkanlıkları ile koordine kurularak yapılır. Seyir yardımcılarının yerleştirilmesini müteakip Seyir, Hidrografi ve Oşinografi Dairesi Başkanlığına gerekli bildirimler yapılır.\n3) (Değişik:RG-14/11/2026-33430-CK-11991/1 md.) Birinci derece deniz askeri yasak bölgesinin işaretlenmesi mümkün olmayan yerler ile işaretlenmesinde sakınca görülen yerlerde; doğabilecek sakıncaları giderecek emniyet tedbirleri ve deniz trafiğine yönelik gerekli ve yeterli tertiplerin alınması maksadıyla yetkili komutanlıklar tarafından Sahil Güvenlik Komutanlığı ve ilgili liman başkanlıkları ile koordine kurulur.",
+     "kutuphane": "km_x116812",
+     "madde": "12",
+     "maddeTur": 0
+    },
+    {
+     "ad": "Askeri Yasak Bölgeler Yön. m. 21",
+     "konu": "Özel güvenlik bölgeleri kurma esasları",
+     "eski": "1) (Değişik: 26/8/2011 - 2011/2237 K.) Özel güvenlik bölgeleri, yurt savunmasına veya yurt ekonomisine önemli ölçüde katkıda bulunan ve kısmen dahi tahripleri veya geçici bir zaman için faaliyetten alıkonmaları halinde milli güvenlik veya toplum hayatı bakımından olumsuz sonuçlar doğurabilecek kamu veya özel kuruluşlara ait; demir çelik fabrikaları, rafineriler, petrol, doğalgaz ve içme suyu boru hatları ile arıtma tesisleri, bu boru hatları üzerinde kurulu sabit tesisler ile sıvılaştırılmış doğalgaz tesisleri ve depoları, petrol kuyuları, büyük pompa istasyonları, silah ve askeri malzeme fabrika ve tesisleri, demiryolları, karayolları, önemli köprü, tünel ve geçitler, büyük liman ve hava meydanları, seyrüsefer yardımcı istasyonları ile radar istasyonları, telsiz, milli monitoring, telefon, otomatik bilgi işlem sistemleri, radyo-ling merkezleri, barajlar, önemli elektrik santralleri, trafo merkezleri, stratejik maden arıtma ve işletme fabrikaları gibi hayati önemi haiz tesisler ve Milli İstihbarat Teşkilatına ait bina ve tesisler ile nükleer tesisler ve eklentileri çevresinde; nükleer tesisler ve eklentilerinin dış sınırından itibaren en fazla bir kilometreye, İstanbul Havalimanı Özel Güvenlik Bölgesinin denizde kalan kısmının kıyı hattından denize doğru 2 mile, diğer yerlerin dış sınırlarından itibaren en fazla dörtyüz metreye kadar uzaktan veya meskun mahaller, komşu tesisler, şehirlerarası yol gibi nedenlerle tesis sınırı dışına çıkılması mümkün olmayan zorunlu hallerde,\n(Devamı resmî metinde.)",
+     "yeni": "1) (Değişik: 26/8/2011 - 2011/2237 K.) Özel güvenlik bölgeleri, yurt savunmasına veya yurt ekonomisine önemli ölçüde katkıda bulunan ve kısmen dahi tahripleri veya geçici bir zaman için faaliyetten alıkonmaları halinde milli güvenlik veya toplum hayatı bakımından olumsuz sonuçlar doğurabilecek kamu veya özel kuruluşlara ait; demir çelik fabrikaları, rafineriler, petrol, doğalgaz ve içme suyu boru hatları ile arıtma tesisleri, bu boru hatları üzerinde kurulu sabit tesisler ile sıvılaştırılmış doğalgaz tesisleri ve depoları, petrol kuyuları, büyük pompa istasyonları, silah ve askeri malzeme fabrika ve tesisleri, demiryolları, karayolları, önemli köprü, tünel ve geçitler, büyük liman ve hava meydanları, seyrüsefer yardımcı istasyonları ile radar istasyonları, telsiz, milli monitoring, telefon, otomatik bilgi işlem sistemleri, radyo-ling merkezleri, barajlar, önemli elektrik santralleri, trafo merkezleri, stratejik maden arıtma ve işletme fabrikaları gibi hayati önemi haiz tesisler ve Milli İstihbarat Teşkilatına ait bina ve tesisler ile nükleer tesisler ve eklentileri çevresinde; nükleer tesisler ve eklentilerinin dış sınırından itibaren en fazla bir kilometreye, İstanbul Havalimanı Özel Güvenlik Bölgesinin denizde kalan kısmının kıyı hattından denize doğru 2 mile, diğer yerlerin dış sınırlarından itibaren en fazla dörtyüz metreye kadar uzaktan veya meskun mahaller, komşu tesisler, şehirlerarası yol gibi nedenlerle tesis sınırı dışına çıkılması mümkün olmayan zorunlu hallerde,\n(Devamı resmî metinde.)",
+     "kutuphane": "km_x116812",
+     "madde": "21",
+     "maddeTur": 0
+    },
+    {
+     "ad": "Askeri Yasak Bölgeler Yön. m. 22",
+     "konu": "",
+     "eski": "5) (Değişik: 12/2/1998-98/11770 K.) Normal şartlarda kamu kurum ve kuruluşları ile özel kuruluşlara ait özel güvenlik bölgelerinin emniyetleri 10/6/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun kapsamında kendileri tarafından sağlanır. Bu kurum ve kuruluşların boyutlarını aşan olayların vukuundan haberdar olunduğu veya bilgi verildiği takdirde, bölgede sorumlu Genel Güvenlik Güçleri (Jandarma, Polis) sabotajlara karşı önleme ve müdahale planları çerçevesinde beklemeksizin olaya müdahale eder ve özel güvenlik teşkillerini de gerekiyorsa emrine alır. Kurum ve kuruluşların yetkilileri, tesislere ait özel güvenlik planları ile krokilerinden birer suretini bölgeden sorumlu mülki idare amirine vermekle mükelleftir. (1)\n(1) 30/9/2014 tarihli ve 2014/6845 sayılı Bakanlar Kurulu Kararı Eki Yönetmeliğin 4 üncü maddesiyle, bu fıkrada yer alan “22/7/1981 tarihli ve 2495 sayılı Kanun gereğince” ibaresi “10/6/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun kapsamında” şeklinde değiştirilmiştir.",
+     "yeni": "5) (Değişik: 12/2/1998-98/11770 K.) Normal şartlarda kamu kurum ve kuruluşları ile özel kuruluşlara ait özel güvenlik bölgelerinin emniyetleri 10/6/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun kapsamında kendileri tarafından sağlanır. Bu kurum ve kuruluşların boyutlarını aşan olayların vukuundan haberdar olunduğu veya bilgi verildiği takdirde, bölgede sorumlu Genel Güvenlik Güçleri (Jandarma, Polis) sabotajlara karşı önleme ve müdahale planları çerçevesinde beklemeksizin olaya müdahale eder ve özel güvenlik teşkillerini de gerekiyorsa emrine alır. Kurum ve kuruluşların yetkilileri, tesislere ait özel güvenlik planları ile krokilerinden birer suretini bölgeden sorumlu mülki idare amirine vermekle mükelleftir.",
+     "kutuphane": "km_x116812",
+     "madde": "22",
+     "maddeTur": 0
+    },
+    {
+     "ad": "Askeri Yasak Bölgeler Yön. m. 23",
+     "konu": "",
+     "eski": "",
+     "yeni": "(Ek paragraf:RG-14/11/2026-33430-CK-11991/2 md.) Deniz askeri güvenlik bölgelerinde; güvenlik bölgesinin köşe noktaları ile sınır hattı üzerine belirlenen aralıklarla yeteri kadar seyir yardımcısı konularak işaretleme yapılabilir. Bu işlem, yetkili komutanlıklar tarafından, Kıyı Emniyeti Genel Müdürlüğü, Sahil Güvenlik Komutanlığı ve ilgili liman başkanlıkları ile koordine kurularak yapılır. Deniz askeri güvenlik bölgesinde işaretlenmesi mümkün olmayan yerler ile işaretlenmesinde sakınca görülen yerlerde; doğabilecek sakıncaları giderecek emniyet tedbirlerinin ve deniz trafiğine yönelik gerekli ve yeterli tertiplerin alınması maksadıyla yetkili komutanlıklar tarafından Sahil Güvenlik Komutanlığı ve ilgili liman başkanlıkları ile koordine kurulur.",
+     "kutuphane": "km_x116812",
+     "madde": "23",
+     "maddeTur": 0
+    }
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=835949&MevzuatTur=21&MevzuatTertip=5"
+  },
+  {
+   "id": "oto-2026-12-29-km-x105075",
+   "otomatik": true,
+   "tespit": "2026-12-29",
+   "yururluk": "2026-12-24",
+   "kanun": "33470 sayılı Resmî Gazete",
+   "baslik": "İçişleri Bakanlığının Trafik Yön. değişti",
+   "kisa": "İçişleri Bakanlığının Trafik Yön.: m. 3 ve m. 9 değişti.",
+   "ozet": "İçişleri Bakanlığının Trafik Görevlerinin Yürütülmesi Hakkında Yönetmelik: m. 3 ve m. 9 değişti. Değişiklik 33470 sayılı Resmî Gazete'de yayımlandı. Aşağıdaki cümleler resmî metinden aynen alınmıştır.",
+   "uygulamalar": [
+    "kolluk"
+   ],
+   "konular": [],
+   "maddeler": [
+    {
+     "ad": "İçişleri Bakanlığının Trafik Yön. m. 3",
+     "konu": "Tanımlar",
+     "eski": "c) Genel Kolluk: Emniyet Teşkilatında görevli polisi ve Jandarma Teşkilatında görevli subay, astsubay ve uzman jandarmayı,",
+     "yeni": "c) Genel Kolluk: Emniyet Teşkilatında görevli polisi ve Jandarma Teşkilatında görevli (Değişik ibare:RG-24/12/2026-33470) rütbeli jandarma personelini,",
+     "kutuphane": "km_x105075",
+     "madde": "3",
+     "maddeTur": 0
+    },
+    {
+     "ad": "İçişleri Bakanlığının Trafik Yön. m. 9",
+     "konu": "Trafik kolluğunun görev ve yetkileri",
+     "eski": "",
+     "yeni": "(3) (Ek:RG-24/12/2026-33470) Otoyollardan sorumlu birimlerde görevli trafik kolluğu, sorumluluk sahası ile sınırlı olmak üzere, Bakanın uygun görmesi hâlinde genel kolluk olarak da görevlendirilebilir.",
+     "kutuphane": "km_x105075",
+     "madde": "9",
+     "maddeTur": 0
+    }
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34643&MevzuatTur=7&MevzuatTertip=5"
+  },
+  {
    "id": "2026-12-7599-jandarma-polis-okullari",
    "yururluk": "2026-12-10",
    "kanun": "7599 sayılı Kanun",
