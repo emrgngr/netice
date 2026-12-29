@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v5
       - id: oku
         run: |
-          read -r IS PROGRAM < istek.txt; echo "is=$IS" >> "$GITHUB_OUTPUT"; echo "program=$PROGRAM" >> "$GITHUB_OUTPUT"
+          read -r IS P < istek.txt; echo "is=$IS" >> "$GITHUB_OUTPUT"; echo "program=$(jq -cRn --arg p "$P" '$p|split(" ")')" >> "$GITHUB_OUTPUT"
       - name: Açık anahtar ve Apple kayıtları
         if: steps.oku.outputs.is == 'anahtar'
         run: |
@@ -32,6 +32,10 @@ jobs:
   mac:
     needs: hazirlik
     if: needs.hazirlik.outputs.is != 'anahtar'
+    strategy:
+      fail-fast: false
+      matrix:
+        program: ${{ fromJSON(needs.hazirlik.outputs.program) }}
     runs-on: macos-latest
     timeout-minutes: 40
     env:
@@ -39,7 +43,7 @@ jobs:
       ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
       ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
       IS: ${{ needs.hazirlik.outputs.is }}
-      PROGRAM: ${{ needs.hazirlik.outputs.program }}
+      PROGRAM: ${{ matrix.program }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -61,7 +65,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always() && env.IS == 'dene'
         with:
-          name: sonuc
+          name: sonuc-${{ matrix.program }}
           path: sonuc
           retention-days: 3
           if-no-files-found: ignore
