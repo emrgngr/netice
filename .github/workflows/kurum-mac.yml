@@ -9,13 +9,37 @@ permissions:
   contents: read
 
 jobs:
+  hazirlik:
+    runs-on: ubuntu-latest
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+    outputs:
+      is: ${{ steps.oku.outputs.is }}
+      program: ${{ steps.oku.outputs.program }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: oku
+        run: |
+          read -r IS PROGRAM < istek.txt; echo "is=$IS" >> "$GITHUB_OUTPUT"; echo "program=$PROGRAM" >> "$GITHUB_OUTPUT"
+      - name: Açık anahtar ve Apple kayıtları
+        if: steps.oku.outputs.is == 'anahtar'
+        run: |
+          printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$RUNNER_TEMP/k.p8"; export ASC_KEY_PATH="$RUNNER_TEMP/k.p8"
+          node kasa.js acik "$ASC_KEY_PATH"; pip3 install --quiet --break-system-packages pyjwt cryptography
+          python3 kayitlar.py; rm -f "$ASC_KEY_PATH"
   mac:
+    needs: hazirlik
+    if: needs.hazirlik.outputs.is != 'anahtar'
     runs-on: macos-latest
     timeout-minutes: 40
     env:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
       ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
       ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+      IS: ${{ needs.hazirlik.outputs.is }}
+      PROGRAM: ${{ needs.hazirlik.outputs.program }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -25,18 +49,6 @@ jobs:
         run: |
           printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$RUNNER_TEMP/k.p8"
           echo "ASC_KEY_PATH=$RUNNER_TEMP/k.p8" >> "$GITHUB_ENV"
-          read -r IS PROGRAM < istek.txt; echo "IS=$IS" >> "$GITHUB_ENV"; echo "PROGRAM=$PROGRAM" >> "$GITHUB_ENV"
-      - name: Açık anahtar ve Apple kayıtları
-        if: env.IS == 'anahtar'
-        run: |
-          node kasa.js acik "$ASC_KEY_PATH"
-          security find-certificate -a -Z -c "Apple Root CA" /System/Library/Keychains/SystemRootCertificates.keychain | grep -E "SHA-256|labl"
-          pip3 install --quiet --break-system-packages pyjwt cryptography
-          python3 - <<'PY'
-          import mac_imza as m
-          for b in m.call('GET', '/bundleIds?limit=200')['data']: print('kimlik', b['attributes']['identifier'], b['attributes']['platform'])
-          for a in m.call('GET', '/apps?limit=200')['data']: print('uygulama', a['attributes']['bundleId'], a['attributes']['name'])
-          PY
       - name: Derle (imzasız) ve Mac'te aç
         if: env.IS == 'dene'
         run: |
