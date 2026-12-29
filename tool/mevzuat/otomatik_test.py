@@ -34,7 +34,7 @@ def denet(eski, bed, gov='', **k):
 
 class Sade(unittest.TestCase):
     def test_dipnot_kaymasi_fark_degil(self):
-        for a, b in [('gösterilir.[9]', 'gösterilir.'), ('(…)44 fen', '(…)45 fen'), ('karara geçirilir.50', 'karara geçirilir.49'),
+        for a, b in [('yürütür.(1)', 'yürütür.'), ('Bir.\n1554\n1570-2\nİki.', 'Bir.\nİki.'), ('gösterilir.[9]', 'gösterilir.'), ('(…)44 fen', '(…)45 fen'), ('karara geçirilir.50', 'karara geçirilir.49'),
                      ('cevabını verebilir. 116', 'cevabını verebilir. 115'), ('yararlandırılmayan,50\nb', 'yararlandırılmayan,49\nb'),
                      ('Kanunî  “süre”', 'KANUNİ "süre"')]:
             self.assertEqual(o.sade(a), o.sade(b), (a, b))

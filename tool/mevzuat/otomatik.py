@@ -126,8 +126,10 @@ def izlenecekler():
 
 # --- karşılaştırma ---------------------------------------------------------
 
-# Dipnot numaraları: "[49]" ya da biçimi bozulmuş "(…)44", "yararlandırılmayan,50", "geçirilir. 116".
+# Sayfa ve dipnot numaraları: "[49]" ya da biçimi bozulmuş "(…)44", "yararlandırılmayan,50", "geçirilir. 116".
 _DIP = [re.compile(r'\[\d+\]'),
+        re.compile(r'^\s*\d{1,4}(?:-\d{1,2})?\s*$', re.M),  # taranmış metinde sayfa numarası
+        re.compile(r'(?<=\.)\(\d{1,2}\)\s*$', re.M),  # "yürütür.(1)"
         re.compile(r'(?<=\))\s?\d{1,3}(?=\s|$)', re.M),
         re.compile(r'(?<=[^\W\d_][.,;:])\s?\d{1,3}$', re.M),
         re.compile(r'(?<=[^\W\d_][.,;:])\d{1,3}(?=\s)'),
@@ -136,6 +138,10 @@ _DIP = [re.compile(r'\[\d+\]'),
 _CIZELGE = re.compile(
     r'^[^\n]*(?:EK\s+VE\s+DEĞİŞİKLİK(?:LER)?\s+GETİREN|DEĞİŞİKLİK\s+(?:GETİREN|YAPAN)|YÜRÜRLÜĞE\s+GİRİŞ\s+TARİH'
     r'|Yönetmeliğin\s+Yayımlandığı\s+Resm|Yönetmelikte\s+Değişiklik\s+Yapan|Tüzüğün\s+Yayımlandığı).*', re.S | re.M | re.I)
+
+
+# Ekli tablonun altındaki dipnotlar: "(3) 5/12/2026 tarihli ve 33451 sayılı … değiştirilmiştir."
+_EKDIP = re.compile(r'^\s*(?:\(?\d{1,3}\)?\s*\d{1,2}/\d{1,2}/\d{4}\s+tarihli ve \d+\s*(?:-\d+\s*)?sayılı[^\n]*|Ekleri için tıklayınız\W*)$', re.M)
 
 
 def sade(s):
@@ -164,7 +170,7 @@ def maddeler(m):
         son = re.search(r'yürütür\.[^\n]*\n', metin) if i >= len(L) - 3 else None
         if son and k[0] == 0:
             ek = out.setdefault((4, 'ek'), ['Ekli tablo ve listeler', ''])
-            ek[1] += metin[son.end():]
+            ek[1] += _EKDIP.sub('', metin[son.end():])
             metin = metin[:son.end()].rstrip()
         if k in out:
             out[k][1] += '\n' + metin
@@ -258,6 +264,8 @@ def fark(eski, yeni):
         o, s = _temiz('\n'.join(o)), _temiz('\n'.join(s))
         if sade(o) == sade(s):  # yalnız satır bölünmesi farklı
             continue
+        if k[0] == 4 and not s and len(o) < 200:  # tablodan yalnız bir başlık ya da not düşmüş
+            continue
         mulga = re.match(r'\W*(Mülga|İptal)', yb[1], re.I) and not re.match(r'\W*(Mülga|İptal)', ea[1], re.I)
         durum = 'kalkti' if mulga else ('yazim' if _yazim_mi(o, s, butun) else 'degisti')
         out.append((*k, durum, yb[0] or ea[0], o, s))
@@ -339,7 +347,9 @@ def duyuru(k, eski, yeni, farklar, gun):
     bugun = datetime.date.fromisoformat(gun)
     yur = yururluk(eski, yeni, bugun)
     asil = [f for f in farklar if f[2] != 'yazim']
-    ozet = f"{k['ad']}: " + ', '.join(par) + '.' + (f' Değişikliği yapan: {kanun}.' if kanun else '')
+    ozet = f"{k['ad']}: " + ', '.join(par) + '.'
+    if kanun:
+        ozet += f" Değişiklik {kanun}'de yayımlandı." if kanun.endswith('Gazete') else f' Değişikliği yapan: {kanun}.'
     ozet += ' Aşağıdaki cümleler resmî metinden aynen alınmıştır.'
     if len(asil) > EN_COK_MADDE:
         ozet += f' İlk {EN_COK_MADDE} madde gösteriliyor; tamamı resmî metinde.'
@@ -467,8 +477,7 @@ def main(argv=None):
     izleme = izle.durumu_oku(os.path.join(S, 'mevzuat_izleme.json'))
     dizin = _oku(metin_yolu('dizin')) or {}
     oto = _oku(os.path.join(S, 'mevzuat_otomatik.json')) or {'surum': 1, 'degisiklikler': []}
-    ilk = not oto.get('ilk_denetim')
-    oto.setdefault('ilk_denetim', gun)
+    denetlenen = set(oto.get('denetlenen', []))  # en az bir kez sorunsuz karşılaştırılanlar
 
     def is_(k):
         e = _oku(metin_yolu(k['id']))
@@ -476,7 +485,7 @@ def main(argv=None):
         if k['kut'] and (e is None or e.get('gun', '') < k['kut'].get('gun', '')):
             e = k['kut']
         try:
-            return k, e, denetle(k, e, gun, ilk=ilk)
+            return k, e, denetle(k, e, gun, ilk=k['id'] not in denetlenen)
         except Exception as x:  # noqa: BLE001  tek metin bütün denetimi durdurmasın
             return k, e, {'durum': 'yok', 'neden': f'{type(x).__name__}: {x}'[:200]}
 
@@ -485,6 +494,8 @@ def main(argv=None):
         for k, eski, r in havuz.map(is_, liste):
             du = r['durum']
             degisti = False
+            if du in ('ayni', 'ilk', 'degisti', 'tazelendi'):
+                denetlenen.add(k['id'])
             if du in ('ilk', 'degisti', 'tazelendi'):
                 _yaz(metin_yolu(k['id']), r['yeni'])
                 if k['kut']:
@@ -520,6 +531,7 @@ def main(argv=None):
 
     sinir = (datetime.date.fromisoformat(gun) - datetime.timedelta(days=SAKLA_GUN)).isoformat()
     oto['degisiklikler'] = [x for x in yeni_duyuru + oto['degisiklikler'] if x['tespit'] >= sinir][:max(EN_COK_KAYIT, len(yeni_duyuru))]
+    oto['denetlenen'] = sorted(denetlenen)
     _yaz(os.path.join(S, 'mevzuat_otomatik.json'), oto, 1)
     _yaz(metin_yolu('dizin'), dizin, 1)
     _yaz(os.path.join(S, 'mevzuat_izleme.json'), dict(sorted(izleme.items())), 1)
