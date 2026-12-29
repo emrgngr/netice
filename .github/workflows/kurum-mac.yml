@@ -31,10 +31,10 @@ jobs:
           read -r IS P < istek.txt; if [ "$IS" = kimlik ]; then python3 kimlik.py $P; fi
           python3 kayitlar.py; rm -f "$ASC_KEY_PATH"
       - name: Beyanlar
-        if: steps.oku.outputs.is == 'beyan'
+        if: steps.oku.outputs.is == 'beyan' || steps.oku.outputs.is == 'bagla'
         run: |
           printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$RUNNER_TEMP/k.p8"; export ASC_KEY_PATH="$RUNNER_TEMP/k.p8"; trap 'rm -f "$ASC_KEY_PATH"' EXIT
-          pip3 install --quiet --break-system-packages pyjwt cryptography; read -r IS P < istek.txt; python3 -u beyan.py $P
+          pip3 install --quiet --break-system-packages pyjwt cryptography; read -r IS P < istek.txt; python3 -u "$IS.py" $P
       - name: App Store sayfaları
         if: steps.oku.outputs.is == 'magaza'
         run: |

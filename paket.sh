@@ -19,5 +19,6 @@ H=0; for k in "$@"; do
   A=$(ls -d dist/mas-universal/*.app | head -1); codesign --verify --deep --strict "$A" && echo 'imza doğru'; codesign -d --entitlements - "$A" 2>/dev/null | grep -a 'Key\|String' | sed "s/$APPLE_TEAM_ID/TAKIM/g" | tr '\n' ' '; echo; pkgutil --check-signature "$F" | sed -n 2,3p; ls -la "$F" | cut -c20-
   /usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' -c 'Print :CFBundleVersion' -c 'Print :LSMinimumSystemVersion' "$A/Contents/Info.plist" | tr '\n' ' '; echo
   I=yok; [ "$YUKLE" = 1 ] && I=--upload-app; [ "$YUKLE" = 0 ] && I=--validate-app
-  xcrun altool $I --type macos -f "$F" --apiKey "$(printf %s "$ASC_KEY_ID" | tr -d '[:space:]')" --apiIssuer "$(printf %s "$ASC_ISSUER_ID" | tr -d '[:space:]')" 2>&1 | tail -25 || H=1
+  # Apple'ın sunucusu bazen zaman aşımına uğrar: üç kez denenir.
+  for n in 1 2 3; do xcrun altool $I --type macos -f "$F" --apiKey "$(printf %s "$ASC_KEY_ID" | tr -d '[:space:]')" --apiIssuer "$(printf %s "$ASC_ISSUER_ID" | tr -d '[:space:]')" > a.txt 2>&1; R=$?; tail -25 a.txt; [ $R = 0 ] && grep -q 'No errors' a.txt && break; [ $n = 3 ] && H=1; sleep 20; done
 done; exit $H
