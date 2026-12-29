@@ -1200,8 +1200,8 @@
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Optik okuyucu uygulaması</a>"
  },
  "2be2b4dfecddcb80": {
-  "tr": "Mac için yakında",
-  "c": "Mac के लिए जल्द आ रहा है"
+  "c": "Mac के लिए जल्द आ रहा है",
+  "tr": "Mac için yakında"
  },
  "2c164913e39dfe76": {
   "c": "<b>छाया से बचें।</b> रोशनी को पीछे से नहीं, बगल से या ऊपर से आने दें; फ़ोन की छाया पत्रक पर न पड़ने दें।",
@@ -3512,8 +3512,8 @@
   "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Öğretmen rehberi</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Madde analizi</span>"
  },
  "89b96cf86402191e": {
-  "tr": "Yakında",
-  "c": "जल्द"
+  "c": "जल्द",
+  "tr": "Yakında"
  },
  "89ca853be48e4cc9": {
   "c": "उपयोग गाइड डाउनलोड करें और उत्तर 15 में से किसी एक भाषा में पढ़ें। Künye की गाइड 15 भाषाओं में है। Kitabe की छोटी गाइड 15 भाषाओं में, विस्तृत गाइड तुर्की और अंग्रेज़ी में है।",
@@ -6670,6 +6670,14 @@
  "97769e735b237ab1": {
   "tr": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>Bir kapı için ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>Tek bilgisayarda ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a>",
   "c": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>एक गेट के लिए निःशुल्क। Pro 30 दिन आज़माएँ।</span><span class=\"ku-ok\">निःशुल्क और Pro का अंतर →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>एक कंप्यूटर पर निःशुल्क। Pro 30 दिन आज़माएँ।</span><span class=\"ku-ok\">निःशुल्क और Pro का अंतर →</span></a>"
+ },
+ "b605ebff73e21729": {
+  "tr": "<b>Lisans alırken</b> ödemeyi Windows’ta Microsoft, Mac’te Apple alır; kart ve ödeme bilgileriniz bize ulaşmaz. Program, lisansın geçerli olup olmadığını bilgisayardaki mağazaya (Microsoft Store ya da App Store) sorar. Bu sırada kayıtlarınızdan hiçbir bilgi gönderilmez. Mac’te lisans, her yıl kendiliğinden yenilenen bir aboneliktir; Apple hesabınızın ayarlarından iptal edilir.",
+  "c": "<b>लाइसेंस खरीदते समय</b> भुगतान Windows पर Microsoft और Mac पर Apple लेता है; आपके कार्ड और भुगतान की जानकारी हम तक नहीं पहुँचती। प्रोग्राम कंप्यूटर पर मौजूद स्टोर (Microsoft Store या App Store) से पूछता है कि लाइसेंस मान्य है या नहीं। इस दौरान आपके रिकॉर्ड की कोई जानकारी नहीं भेजी जाती। Mac पर लाइसेंस एक सदस्यता है जो हर साल अपने आप नवीनीकृत होती है; इसे Apple खाते की सेटिंग से रद्द किया जा सकता है।"
+ },
+ "6313b8d66a32ad06": {
+  "tr": "<b>İnternete giden bilgi:</b> Yalnız lisans alınırken ve denetlenirken Microsoft Store’a ya da App Store’a bağlanılır.",
+  "c": "<b>इंटरनेट पर क्या जाता है:</b> Microsoft Store या App Store से संपर्क केवल लाइसेंस ख़रीदते और जाँचते समय होता है।"
  },
  "418048e5d2f005a4": {
   "tr": "Üç uygulamanın bilgisayar programları",

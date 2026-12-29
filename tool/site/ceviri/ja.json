@@ -1200,8 +1200,8 @@
   "tr": "<a class=\"btn primary\" data-akilli-indir=\"netice\" href=\"indir.html#netice\">Ücretsiz indir</a><a class=\"btn ghost\" href=\"optik-okuyucu.html\">Optik okuyucu uygulaması</a>"
  },
  "2be2b4dfecddcb80": {
-  "tr": "Mac için yakında",
-  "c": "Mac 版は近日公開"
+  "c": "Mac 版は近日公開",
+  "tr": "Mac için yakında"
  },
  "2c164913e39dfe76": {
   "c": "<b>影を避けましょう。</b>光は背後からではなく横か上から当て、スマートフォンの影が用紙に落ちないようにします。",
@@ -3528,8 +3528,8 @@
   "tr": "<a href=\"index.html\">Ana Sayfa</a><span aria-hidden=\"true\">›</span><a href=\"rehber.html\">Öğretmen rehberi</a><span aria-hidden=\"true\">›</span><span aria-current=\"page\">Madde analizi</span>"
  },
  "89b96cf86402191e": {
-  "tr": "Yakında",
-  "c": "近日公開"
+  "c": "近日公開",
+  "tr": "Yakında"
  },
  "89ca853be48e4cc9": {
   "c": "使い方ガイドをダウンロードし、回答を 15 言語のいずれかで読めます。Künye のガイドは 15 言語。Kitabe の簡易ガイドは 15 言語、詳しいガイドはトルコ語と英語です。",
@@ -6674,6 +6674,14 @@
  "97769e735b237ab1": {
   "tr": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>Bir kapı için ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>Tek bilgisayarda ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a>",
   "c": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>入口1か所は無料。Proは30日間試せます。</span><span class=\"ku-ok\">無料版とProの違い →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>パソコン1台は無料。Proは30日間試せます。</span><span class=\"ku-ok\">無料版とProの違い →</span></a>"
+ },
+ "b605ebff73e21729": {
+  "tr": "<b>Lisans alırken</b> ödemeyi Windows’ta Microsoft, Mac’te Apple alır; kart ve ödeme bilgileriniz bize ulaşmaz. Program, lisansın geçerli olup olmadığını bilgisayardaki mağazaya (Microsoft Store ya da App Store) sorar. Bu sırada kayıtlarınızdan hiçbir bilgi gönderilmez. Mac’te lisans, her yıl kendiliğinden yenilenen bir aboneliktir; Apple hesabınızın ayarlarından iptal edilir.",
+  "c": "<b>ライセンスのご購入時</b>、お支払いは Windows では Microsoft、Mac では Apple が受け取ります。カード情報やお支払い情報が当方に届くことはありません。プログラムはコンピューター上のストア（Microsoft Store または App Store）にライセンスが有効かどうかを確認します。その際、記録の内容は一切送信されません。Mac のライセンスは毎年自動更新されるサブスクリプションで、Apple アカウントの設定から解約できます。"
+ },
+ "6313b8d66a32ad06": {
+  "tr": "<b>İnternete giden bilgi:</b> Yalnız lisans alınırken ve denetlenirken Microsoft Store’a ya da App Store’a bağlanılır.",
+  "c": "<b>インターネットに送られる情報：</b>Microsoft StoreまたはApp Storeに接続するのは、ライセンスの購入時と確認時だけです。"
  },
  "418048e5d2f005a4": {
   "tr": "Üç uygulamanın bilgisayar programları",
