@@ -36,7 +36,7 @@ def header(sayfa, indir_href):
     uyg = [('netice.html','img/simge.png','Netice','Öğretmenler için optik okuma, soru bankası ve sınav analizi','u-netice'),
            ('sinav.html','img/sinav/simge.png','Netice Sınav','Öğrenciler için konu anlatımı, deneme ve sınav hazırlığı','u-sinav'),
            ('netice-kolluk.html','img/sinav/kolluk_simge.png','Netice Kolluk','Polis, jandarma ve askerî personel için mevzuat, saha ve sınav','u-kolluk'),
-           ('masaustu.html','img/canva/devices.webp','Masaüstü programlar','Üç uygulamanın Windows ve Mac programları','u-masa')]
+           ('masaustu.html','img/canva/devices.webp','Masaüstü programlar','Üç uygulamanın bilgisayar programları','u-masa')]
     u = '<div class="m-urunler">' + ''.join(urun(*x, sayfa) for x in uyg) + '</div>'
     u += ('<ul class="m-serit"><li><a href="index.html#cihazlar">Hangi uygulama hangi cihazda?</a></li><li><a href="ozellikler.html">Netice özellikleri</a></li>'
           '<li><a href="ekranlar.html">Ekran görüntüleri</a></li><li><a href="ornek-raporlar.html">Örnek raporlar</a></li></ul>')
