@@ -4,7 +4,7 @@ KOK="$PWD"; cd "$1" || exit 1; R="$RUNNER_TEMP/sonuc"; mkdir -p "$R"; N=$(node -
 security find-certificate -a -Z -c 'Apple Root CA' /System/Library/Keychains/SystemRootCertificates.keychain | grep -E 'SHA-256|labl'
 npm ci --no-audit --no-fund > "$R/npm.txt" 2>&1 || { tail -20 "$R/npm.txt"; exit 1; }
 CSC_IDENTITY_AUTO_DISCOVERY=false npx electron-builder --mac mas --universal --publish never -c.mac.identity=null -c.mas.identity=null > "$R/derleme.txt" 2>&1; tail -25 "$R/derleme.txt"
-A=$(find dist -maxdepth 2 -name "$N.app" | head -1); [ -d "$A" ] || { ls -R dist | head -30; exit 1; }
+A=$(ls -d dist/mas-universal/*.app | head -1); [ -d "$A" ] || { ls -R dist | head -30; exit 1; }
 lipo -archs "$A/Contents/MacOS/$N"; /usr/libexec/PlistBuddy -c "Add :ElectronTeamID string $T" "$A/Contents/Info.plist"; cat "$A/Contents/Info.plist" > "$R/Info.plist.txt"
 cp ana.plist t.plist; /usr/libexec/PlistBuddy -c 'Add :com.apple.security.application-groups array' -c "Add :com.apple.security.application-groups:0 string $T.$ID" t.plist
 F="$A/Contents/Frameworks"; find "$F" \( -name '*.dylib' -o -name '*.node' \) -exec codesign -f -s - {} \; 2>/dev/null
