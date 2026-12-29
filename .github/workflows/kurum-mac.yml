@@ -37,7 +37,7 @@ jobs:
       fail-fast: false
       matrix:
         program: ${{ fromJSON(needs.hazirlik.outputs.program) }}
-    runs-on: macos-latest
+    runs-on: macos-15
     timeout-minutes: 40
     env:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
