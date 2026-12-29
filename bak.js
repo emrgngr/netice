@@ -14,7 +14,7 @@ const KIND = { kunye: 'school', mihman: 'office' }[key];
   console.log('kurulum', (await post('setup', { institution: 'Örnek Kurum', username: 'deneme', full_name: 'Deneme Kişi', password: 'uzun-sifre-1', lang: 'tr', country: 'TR', ...(KIND && { kind: KIND }) }))?.replace(/"[^"]*(code|recovery|secret)[^"]*":"[^"]*"/g, ''));
   await cdp('Page.reload'); await sleep(7000); await pic('2-ana'); await js(`location.hash = '#/settings/licence'`); await sleep(6000); await pic('3-lisans');
   console.log('lisans', await js(`document.body.innerText.slice(0, 1500)`));
-  await js(`location.hash = '#/settings/${key === 'kitabe' ? 'backup' : key === 'mihman' || key === 'nizam' ? 'data' : 'backups'}'`); await sleep(3000); await pic('4-yedek');
+  await js(`location.hash = '#/settings/${key === 'kitabe' ? 'backups' : key === 'mihman' || key === 'nizam' ? 'data' : 'backups'}'`); await sleep(3000); await pic('4-yedek');
   console.log('ikinci klasör', await js(`(() => { const i = document.querySelector('input[name=backup_mirror]'); return i ? [i.readOnly, i.placeholder].join() : 'yok'; })()`));
   console.log('pdf', await js(`typeof window.desktop`)); console.log('hesap satırı', await js(`fetch('/api/start').then(r => r.text()).then(t => t.length)`)); ws.close();
 })().catch(e => { console.log('bak.js:', e.message || e); }).finally(() => process.exit());
