@@ -76,7 +76,7 @@ jobs:
   # "denetle" imzalı paketi Apple'ın denetiminden geçirir, "yukle" App Store Connect'e yükler. İncelemeye göndermez.
   paket:
     needs: hazirlik
-    if: contains('denetle yukle', needs.hazirlik.outputs.is)
+    if: needs.hazirlik.outputs.is == 'denetle' || needs.hazirlik.outputs.is == 'yukle'
     runs-on: macos-latest
     timeout-minutes: 60
     env:
