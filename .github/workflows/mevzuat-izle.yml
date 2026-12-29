@@ -35,7 +35,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          ref: ${{ github.event_name == 'pull_request' && github.ref || 'ilk-surum' }}
+          ref: ${{ github.base_ref == 'ilk-surum' && github.ref || 'ilk-surum' }}
       - run: python3 tool/mevzuat/izle_test.py
       - run: python3 tool/mevzuat/otomatik_test.py
 
