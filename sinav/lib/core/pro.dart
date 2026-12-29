@@ -148,7 +148,10 @@ class SinavPro extends ChangeNotifier {
   /// Satın alınmış Pro (deneme sayılmaz).
   bool get paid => plan != null;
   bool get isPro => paid || inTrial;
-  bool get adFree => isPro;
+
+  /// Reklamsızlık yalnız satın alınmış Pro'da: ücretsiz denemede reklam çıkar
+  /// (kullanıcı kararı, 2026-12-29; Netice'deki gibi).
+  bool get adFree => paid;
 
   /// Sunucuya gönderilen plan adı: free, deneme, pro, pro_yz. Denemede derin
   /// çözüm ve sesle tutanak açılır; aylık hak ücretsiz sürümdeki gibi kalır.

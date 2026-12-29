@@ -105,8 +105,8 @@ class ProDenemeKarti extends StatelessWidget {
                 ProSinir.instance.planli
                     ? tr('Deneme bitince konu anlatımları, hap bilgiler ve günde {0} yeni soru ücretsiz kalır; sınırsız çalışma Pro ile sürer. Çalışmaların silinmez.', [ProSinir.instance.sinir(Kota.soru)])
                     : notice == 1
-                    ? tr('Reklamsız kullanım, sınırsız PDF ve derin çözüm açık. Deneme bitince sorular, özetler ve denemeler ücretsiz kalır.')
-                    : tr('Sorular, özetler ve denemeler ücretsiz kalır. Reklamsız kullanım, sınırsız PDF ve derin çözüm Pro ile sürer. Çalışmaların silinmez.'),
+                    ? tr('Sınırsız PDF ve derin çözüm açık; reklamlar Pro satın alınınca kalkar. Deneme bitince sorular, özetler ve denemeler ücretsiz kalır.')
+                    : tr('Sorular, özetler ve denemeler ücretsiz kalır. Sınırsız PDF ve derin çözüm Pro ile sürer, reklamlar da kalkar. Çalışmaların silinmez.'),
                 style: body,
               ),
               const SizedBox(height: 6),
