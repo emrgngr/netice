@@ -107,7 +107,8 @@ for k in PROG:
     if d and d.get('data'): yaz('PATCH', 'appStoreReviewDetails', a, id=d['data']['id'], ne='denetçi notu')
     else: yaz('POST', 'appStoreReviewDetails', a, {'appStoreVersion': r_('appStoreVersions', V)}, ne='denetçi notu')
     # Uygulama ücretsiz, bütün ülkelerde
-    if not m.call('GET', f'/apps/{A}/appPriceSchedule', fatal=False):
+    q = m.call('GET', f'/apps/{A}/appPriceSchedule?include=manualPrices', fatal=False)
+    if not (q and q.get('included')):
         p = next((p for p in al(f'/apps/{A}/appPricePoints?filter[territory]=USA&limit=200') if float(p['attributes']['customerPrice']) == 0), None)
         yaz('POST', 'appPriceSchedules', None, {'app': r_('apps', A), 'baseTerritory': r_('territories', 'USA'), 'manualPrices': [r_('appPrices', '${p}')]},
             inc=[{'type': 'appPrices', 'id': '${p}', 'attributes': {'startDate': None}, 'relationships': {'appPricePoint': {'data': r_('appPricePoints', p['id'])}}}], ne='ücretsiz fiyat')
@@ -150,5 +151,13 @@ for k in PROG:
     g = m.call('GET', f'/subscriptions/{S}/appStoreReviewScreenshot', fatal=False)
     if not (g and g.get('data')): yukle('subscriptionAppStoreReviewScreenshots', {'subscription': r_('subscriptions', S)}, f'{AD}/ekran/{k}/lisans.png', 'abonelik görüntüsü')
     print('  abonelik durumu', m.call('GET', f'/subscriptions/{S}')['data']['attributes']['state'])
+import time; time.sleep(30)
+for k in PROG:
+    app = m.call('GET', f"/apps?filter[bundleId]={MAS[k]['appId']}")['data'][0]['id']
+    for g in al(f'/apps/{app}/subscriptionGroups'):
+        for s in al(f"/subscriptionGroups/{g['id']}/subscriptions"):
+            z = m.call('GET', f"/subscriptions/{s['id']}/appStoreReviewScreenshot", fatal=False) or {}
+            print('DURUM', k, s['attributes']['productId'], s['attributes']['state'], ((z.get('data') or {}).get('attributes') or {}).get('assetDeliveryState', {}).get('state'), 'fiyat', len(al(f"/subscriptions/{s['id']}/prices?limit=200")))
+    q = m.call('GET', f'/apps/{app}/appPriceSchedule?include=manualPrices', fatal=False) or {}; print('DURUM', k, 'uygulama fiyat kaydı', len(q.get('included', [])))
 print('HATALAR', len(hata)); [print(' -', h) for h in hata]
 sys.exit(1 if hata else 0)
