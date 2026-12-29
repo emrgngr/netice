@@ -26,6 +26,7 @@ def yaz(method, tip, a=None, rel=None, id=None, ne=''):
 YOK = ['alcoholTobaccoOrDrugUseOrReferences', 'contests', 'gamblingSimulated', 'gunsOrOtherWeapons', 'medicalOrTreatmentInformation', 'profanityOrCrudeHumor', 'sexualContentGraphicAndNudity', 'sexualContentOrNudity',
        'horrorOrFearThemes', 'matureOrSuggestiveThemes', 'violenceCartoonOrFantasy', 'violenceRealistic', 'violenceRealisticProlongedGraphicOrSadistic']
 HAYIR = ['socialMedia', 'datingAndRelationships', 'sharedLocation', 'gambling', 'unrestrictedWebAccess', 'lootBox', 'advertising', 'ageAssurance', 'healthOrWellnessTopics', 'messagingAndChat', 'parentalControls', 'userGeneratedContent']
+KAPALI = ('FRA', 'CHN')  # Fransa şifreleme belgesi, Çin güvenlik değerlendirmesi ister
 API2 = m.API.replace('/v1', '/v2')
 for k in sys.argv[1:]:
     A = m.call('GET', f'/apps?filter[bundleId]=com.netice.{k}')['data'][0]['id']; print('==', k, A)
@@ -38,12 +39,11 @@ for k in sys.argv[1:]:
     # Fransa
     m.API = API2
     T = al(f'/appAvailabilities/{A}/territoryAvailabilities?include=territory&limit=200'); m.API = API2.replace('/v2', '/v1')
-    fr = [t for t in T if t['relationships'].get('territory', {}).get('data', {}).get('id') == 'FRA']
-    for t in fr: yaz('PATCH', 'territoryAvailabilities', {'available': False}, id=t['id'], ne='Fransa kapalı')
-    if not fr: HATA.append(k + ' Fransa bulunamadı')
+    fr = [t for t in T if t['relationships'].get('territory', {}).get('data', {}).get('id') in KAPALI and t['attributes'].get('available')]
+    for t in fr: yaz('PATCH', 'territoryAvailabilities', {'available': False}, id=t['id'], ne='kapalı ' + t['relationships']['territory']['data']['id'])
     for g in al(f'/apps/{A}/subscriptionGroups'):
         for s in al(f"/subscriptionGroups/{g['id']}/subscriptions"):
-            U = [t['id'] for t in al('/territories?limit=200') if t['id'] != 'FRA']
+            U = [t['id'] for t in al('/territories?limit=200') if t['id'] not in KAPALI]
             yaz('POST', 'subscriptionAvailabilities', {'availableInNewTerritories': True}, {'subscription': {'type': 'subscriptions', 'id': s['id']}, 'availableTerritories': [{'type': 'territories', 'id': u} for u in U]}, ne=f'abonelik {len(U)} ülke')
     # Şifreleme: standart, Fransa kapalı. Apple bu durumda belge istemez, yükleme "belge gerektiren şifreleme yok" diye işaretlenir.
     for b in al(f'/builds?filter[app]={A}&limit=10'):
