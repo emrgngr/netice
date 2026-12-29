@@ -25,7 +25,7 @@ def yaz(method, tip, a=None, rel=None, id=None, ne=''):
 
 YOK = ['alcoholTobaccoOrDrugUseOrReferences', 'contests', 'gamblingSimulated', 'gunsOrOtherWeapons', 'medicalOrTreatmentInformation', 'profanityOrCrudeHumor', 'sexualContentGraphicAndNudity', 'sexualContentOrNudity',
        'horrorOrFearThemes', 'matureOrSuggestiveThemes', 'violenceCartoonOrFantasy', 'violenceRealistic', 'violenceRealisticProlongedGraphicOrSadistic']
-HAYIR = ['gambling', 'unrestrictedWebAccess', 'lootBox', 'advertising', 'ageAssurance', 'healthOrWellnessTopics', 'messagingAndChat', 'parentalControls', 'userGeneratedContent']
+HAYIR = ['socialMedia', 'datingAndRelationships', 'sharedLocation', 'gambling', 'unrestrictedWebAccess', 'lootBox', 'advertising', 'ageAssurance', 'healthOrWellnessTopics', 'messagingAndChat', 'parentalControls', 'userGeneratedContent']
 API2 = m.API.replace('/v1', '/v2')
 for k in sys.argv[1:]:
     A = m.call('GET', f'/apps?filter[bundleId]=com.netice.{k}')['data'][0]['id']; print('==', k, A)
@@ -45,12 +45,8 @@ for k in sys.argv[1:]:
         for s in al(f"/subscriptionGroups/{g['id']}/subscriptions"):
             U = [t['id'] for t in al('/territories?limit=200') if t['id'] != 'FRA']
             yaz('POST', 'subscriptionAvailabilities', {'availableInNewTerritories': True}, {'subscription': {'type': 'subscriptions', 'id': s['id']}, 'availableTerritories': [{'type': 'territories', 'id': u} for u in U]}, ne=f'abonelik {len(U)} ülke')
-    # Şifreleme
-    E = al(f'/appEncryptionDeclarations?filter[app]={A}')
-    if not E:
-        r = yaz('POST', 'appEncryptionDeclarations', {'appDescription': 'Local program for institutions. Records and backups are encrypted with standard AES-256-GCM; connections use TLS. No proprietary cryptography.', 'containsProprietaryCryptography': False, 'containsThirdPartyCryptography': True, 'availableOnFrenchStore': False},
-                {'app': {'type': 'apps', 'id': A}}, ne='şifreleme beyanı')
-        E = [r['data']] if r else []
-    for e in E: print('  şifreleme', e['id'], {x: y for x, y in e['attributes'].items() if x in ('appEncryptionDeclarationState', 'exempt', 'availableOnFrenchStore', 'codeValue')})
+    # Şifreleme: standart, Fransa kapalı. Apple bu durumda belge istemez, yükleme "belge gerektiren şifreleme yok" diye işaretlenir.
+    for b in al(f'/builds?filter[app]={A}&limit=10'):
+        if b['attributes'].get('usesNonExemptEncryption') is None: yaz('PATCH', 'builds', {'usesNonExemptEncryption': False}, id=b['id'], ne='şifreleme beyanı ' + b['attributes']['version'])
     for b in al(f'/builds?filter[app]={A}&limit=10'): print('  derleme', b['attributes']['version'], b['attributes']['processingState'], b['attributes'].get('usesNonExemptEncryption'))
 print('HATALAR', HATA)
