@@ -30,6 +30,13 @@ jobs:
           node kasa.js acik "$ASC_KEY_PATH"; pip3 install --quiet --break-system-packages pyjwt cryptography
           read -r IS P < istek.txt; if [ "$IS" = kimlik ]; then python3 kimlik.py $P; fi
           python3 kayitlar.py; rm -f "$ASC_KEY_PATH"
+      - name: App Store sayfaları
+        if: steps.oku.outputs.is == 'magaza'
+        run: |
+          printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$RUNNER_TEMP/k.p8"; export ASC_KEY_PATH="$RUNNER_TEMP/k.p8"
+          trap 'rm -rf "$ASC_KEY_PATH" "$RUNNER_TEMP/q" "$RUNNER_TEMP/q.tgz"' EXIT
+          node kasa.js ac "$ASC_KEY_PATH" magaza.kasa "$RUNNER_TEMP/q.tgz"; mkdir "$RUNNER_TEMP/q"; tar xzf "$RUNNER_TEMP/q.tgz" -C "$RUNNER_TEMP/q"
+          pip3 install --quiet --break-system-packages pyjwt cryptography; read -r IS P < istek.txt; python3 -u magaza.py "$RUNNER_TEMP/q" $P
   mac:
     needs: hazirlik
     if: needs.hazirlik.outputs.is == 'dene'
@@ -37,7 +44,7 @@ jobs:
       fail-fast: false
       matrix:
         program: ${{ fromJSON(needs.hazirlik.outputs.program) }}
-    runs-on: macos-15
+    runs-on: macos-latest
     timeout-minutes: 40
     env:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
