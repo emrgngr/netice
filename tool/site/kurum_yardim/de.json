@@ -213,5 +213,60 @@
       "Nein. Das Programm sammelt keine biometrischen Daten."
     ]
   ],
-  "giris_videosuz": "Laden Sie die Handbücher zu den Netice-Programmen für Einrichtungen herunter und lesen Sie Antworten auf häufige Fragen. Die Handbücher sind kostenlos und ohne Anmeldung erhältlich."
+  "giris_videosuz": "Laden Sie die Handbücher zu den Netice-Programmen für Einrichtungen herunter und lesen Sie Antworten auf häufige Fragen. Die Handbücher sind kostenlos und ohne Anmeldung erhältlich.",
+  "ekip": "Einrichtung, Personalakten, Urlaubsregeln, Zeiterfassungsbogen, Organisation und Stellen, Einstellung, Statistik, Berichte und Kurzvermerke, Rechte, Hausnetz und Sicherung.",
+  "ekip_sss": [
+    [
+      "Brauche ich Internet?",
+      "Nein. Für die tägliche Arbeit ist kein Internet nötig. Beim Kauf und bei der Prüfung der Lizenz wird der Microsoft Store kontaktiert; Ihre Datensätze werden nicht gesendet."
+    ],
+    [
+      "Werden Angaben an Sie oder andere gesendet?",
+      "Nein. Das Programm sendet keine Daten an den Hersteller oder ins Internet. Sie bleiben auf dem Computer, auf dem es installiert ist, solange Sie sie nicht selbst herausgeben."
+    ],
+    [
+      "Das Netzwerk unserer Einrichtung hat kein Internet. Läuft das Programm?",
+      "Ja. Die Computer verbinden sich nur über das Netzwerk der Einrichtung, die Daten bleiben auf dem Hauptcomputer. Holen Sie vor der Installation und vor dem Einschalten des Netzwerkzugriffs die schriftliche Zustimmung der IT-Abteilung ein."
+    ],
+    [
+      "Gibt es eine App für das Telefon?",
+      "Nein. Wenn Sie das Netzwerk der Einrichtung einschalten, läuft das Programm auch im Browser von Telefon und Tablet. Beschäftigte können ihre Seite am Telefon öffnen."
+    ],
+    [
+      "Meine Excel-Liste hat andere Überschriften. Kann ich sie trotzdem übernehmen?",
+      "Ja. Nicht erkannte Spalten ordnen Sie über eine Auswahlliste zu. Mit Testen sehen Sie das Ergebnis, ohne etwas zu speichern."
+    ],
+    [
+      "Ein Feld fehlt mir. Was kann ich tun?",
+      "Legen Sie unter Einstellungen › Zusatzfelder ein Feld oder einen Bereich an. Eigene Felder stehen auch in Suche, Listen, Excel-Übernahme und Statistik zur Verfügung."
+    ],
+    [
+      "Bei uns arbeiten Beamte und Arbeiter zusammen. Wird ihr Urlaub getrennt berechnet?",
+      "Ja. Für jede Beschäftigungsart können Sie eine eigene Regel schreiben. Sie wird nach der Beschäftigungsart der Person von selbst gewählt."
+    ],
+    [
+      "Was passiert, wenn ein Feiertag in den Urlaub fällt?",
+      "Feiertage zählen nicht als Jahresurlaub. Ob wöchentliche Ruhetage zählen, wählen Sie in der Regel."
+    ],
+    [
+      "Berechnet das Programm Löhne?",
+      "Nein. Es berechnet weder Steuer noch Versicherung. Zeiterfassung und Überstunden gibt es als Excel-Datei für Ihr Lohnprogramm aus."
+    ],
+    [
+      "Kann ich Dienst- und Schichtpläne schreiben?",
+      "Dafür gibt es Netice Nizam. Die Datei Berichte › Personalliste für Netice Nizam können Sie dort übernehmen."
+    ],
+    [
+      "Können Beschäftigte Angaben über andere sehen?",
+      "Nein. Sie sehen nur Namen und Datum der Personen derselben Abteilung, die an diesen Tagen fehlen, nicht den Grund. Auch das können Sie unter Einstellungen › Personalseite ausschalten."
+    ],
+    [
+      "Was geschieht mit den Daten, wenn der Computer defekt ist?",
+      "Sie kommen nur aus einer Sicherung zurück. Wählen Sie daher einen zweiten Ordner auf einem anderen Gerät und bewahren Sie den Wiederherstellungscode auf. Haben Sie einen Reservecomputer eingerichtet, übernimmt dieser."
+    ],
+    [
+      "Wie bekommen wir es?",
+      "Das Programm kommt bald in den Microsoft Store. Preis und Testzeitraum stehen dann auf dieser Website. Das Handbuch können Sie schon jetzt lesen."
+    ]
+  ]
 }

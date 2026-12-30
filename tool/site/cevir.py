@@ -428,6 +428,11 @@ def sayfa_yaz(kaynak_html, sayfa, dil, bellek, cikti):
                     break
             if ozet(im.get('alt', '')) in depo:
                 im['alt'] = depo[ozet(im['alt'])]['c']
+        # Kurum programı ekranları: İngilizce görüntüsü (<ad>_en.jpg) varsa Türkçe dışındaki dillerde o gösterilir.
+        for im in soup.find_all('img', src=re.compile(r'img/kurum/\w+(?<!_en)\.jpg$')):
+            yeni = im['src'][:-len('.jpg')] + '_en.jpg'
+            if os.path.exists(os.path.join(cikti, yeni.replace('../', ''))):
+                im['src'] = yeni
         # Kurum programı videoları: o dilin seslendirmesi, yoksa İngilizcesi (notuyla), o da yoksa Türkçesi.
         for v in soup.find_all('video', attrs={'data-kurum-video': True}):
             kvad = v['data-kurum-video']
