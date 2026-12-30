@@ -184,3 +184,18 @@ test('toplu ekleme: her dosya kendi adı, bağlantısı ve kimliğiyle ayrı rek
   assert.ok(h.some((x) => x.startsWith('2. reklam (R1): Bağlantı')) && h.some((x) => x.startsWith('3. reklam (R2): SepetMix')) && h.length === 3);
   assert.deepEqual(C.topluHata({ ...ortak, hedefler: {} }, [], P), ['En az bir görsel ya da video seçin.', 'En az bir projede yer seçin.']);
 });
+
+test('istatistik dönemleri takvime göre gruplanır', () => {
+  assert.equal(C.donemAnahtar('hafta', '2027-01-03'), '2026-12-28', 'pazar, bir önceki pazartesinin haftasındadır');
+  assert.equal(C.donemAnahtar('hafta', '2026-12-28'), '2026-12-28');
+  const g = { '2026-11-30': { g: 5, t: 1 }, '2026-12-28': { g: 10, t: 2 }, '2026-12-31': { g: 20, t: 3 }, '2027-01-01': { g: 40, t: 4 } };
+  const son = (tip, n = 2) => C.donemDizi(g, tip, '2027-01-02', n).map((x) => [x.anahtar, x.g, x.t]);
+  assert.deepEqual(son('gun'), [['2027-01-01', 40, 4], ['2027-01-02', 0, 0]]);
+  assert.deepEqual(son('hafta'), [['2026-12-21', 0, 0], ['2026-12-28', 70, 9]]);
+  assert.deepEqual(son('ay', 3), [['2026-11', 5, 1], ['2026-12', 30, 5], ['2027-01', 40, 4]]);
+  assert.deepEqual(son('yil'), [['2026', 35, 6], ['2027', 40, 4]]);
+  for (const d of C.DONEMLER) assert.equal(C.donemDizi(g, d.id, '2027-01-02').length, d.adet);
+  assert.equal(C.donemAdi('hafta', '2026-12-28'), '28 Aralık 2026 – 3 Ocak 2027');
+  assert.equal(C.donemAdi('hafta', '2026-12-14'), '14 Aralık – 20 Aralık 2026');
+  assert.equal(C.donemAdi('ay', '2026-12'), 'Aralık 2026');
+});

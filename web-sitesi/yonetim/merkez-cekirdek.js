@@ -458,7 +458,43 @@
     return v;
   }
 
+  // ---------- İstatistik dönemleri ----------
+  // Sayaç günleri UTC tutar (YYYY-AA-GG); hafta pazartesi başlar.
+  var AYLAR = 'Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık'.split('|');
+  var DONEMLER = [
+    { id: 'gun', ad: 'Günlük', bu: 'Bugün', once: 'dün', adet: 30 }, { id: 'hafta', ad: 'Haftalık', bu: 'Bu hafta', once: 'geçen hafta', adet: 12 },
+    { id: 'ay', ad: 'Aylık', bu: 'Bu ay', once: 'geçen ay', adet: 12 }, { id: 'yil', ad: 'Yıllık', bu: 'Bu yıl', once: 'geçen yıl', adet: 3 },
+  ];
+  function donemBul(tip) { return DONEMLER.filter(function (x) { return x.id === tip; })[0]; }
+  function gunKaydir(gun, n) { return new Date(Date.parse(gun) + n * 864e5).toISOString().slice(0, 10); }
+  /** Günün ait olduğu dönem: gün → kendisi, hafta → pazartesisi, ay → YYYY-AA, yıl → YYYY. */
+  function donemAnahtar(tip, gun) {
+    if (tip === 'gun') return gun;
+    if (tip === 'hafta') return gunKaydir(gun, -((new Date(gun).getUTCDay() + 6) % 7));
+    return gun.slice(0, tip === 'ay' ? 7 : 4);
+  }
+  /** Dönemi n dönem kaydırır (eksi: geçmiş). */
+  function donemKaydir(tip, a, n) {
+    if (tip === 'gun' || tip === 'hafta') return gunKaydir(a, n * (tip === 'gun' ? 1 : 7));
+    if (tip === 'ay') return new Date(Date.UTC(+a.slice(0, 4), +a.slice(5) - 1 + n, 1)).toISOString().slice(0, 7);
+    return String(+a + n);
+  }
+  function gunYaz(g, yilsiz) { return +g.slice(8) + ' ' + AYLAR[+g.slice(5, 7) - 1] + (yilsiz ? '' : ' ' + g.slice(0, 4)); }
+  function donemAdi(tip, a) {
+    if (tip === 'gun') return gunYaz(a);
+    if (tip === 'hafta') { var s = gunKaydir(a, 6); return gunYaz(a, a.slice(0, 4) === s.slice(0, 4)) + ' – ' + gunYaz(s); }
+    return tip === 'ay' ? AYLAR[+a.slice(5) - 1] + ' ' + a.slice(0, 4) : a;
+  }
+  /** Eskiden yeniye dönemler; sonuncusu içinde bulunulan dönemdir. gunluk: {gün: {g, t}} */
+  function donemDizi(gunluk, tip, bugun, adet) {
+    var son = donemAnahtar(tip, bugun), l = [], yer = {};
+    for (var i = (adet || donemBul(tip).adet) - 1; i >= 0; i--) { var a = donemKaydir(tip, son, -i); yer[a] = { anahtar: a, ad: donemAdi(tip, a), g: 0, t: 0 }; l.push(yer[a]); }
+    Object.keys(gunluk).forEach(function (d) { var x = yer[donemAnahtar(tip, d)]; if (x) { x.g += gunluk[d].g; x.t += gunluk[d].t; } });
+    return l;
+  }
+
   kok.ReklamCekirdek = {
+    DONEMLER: DONEMLER, donemBul: donemBul, donemAnahtar: donemAnahtar, donemAdi: donemAdi, donemDizi: donemDizi,
     parcalar: parcalar, yerSayisi: yerSayisi,
     TOPLU_SINIR: TOPLU_SINIR, topluKur: topluKur, topluHata: topluHata, topluUygula: topluUygula, topluListe: topluListe, seritKilitli: seritKilitli,
     OLCULER: OLCULER, GECISLER: GECISLER, VIDEO_MODLARI: VIDEO_MODLARI, ODAKLAR: ODAKLAR, ONCELIKLER: ONCELIKLER, secenek: secenek, alanOlcu: alanOlcu, sayfaBandi: sayfaBandi, slaytBaglantisi: slaytBaglantisi, videoModu: videoModu, DEPO: DEPO, DAL: DAL, RAW: RAW, MERKEZ_DOSYA: MERKEZ_DOSYA, MERKEZ_MEDYA: MERKEZ_MEDYA, KID: KID,

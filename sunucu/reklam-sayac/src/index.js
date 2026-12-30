@@ -52,6 +52,9 @@ const json = (data, status = 200) =>
 const fail = (code, message, status) => json({ error: code, message }, status);
 
 /** Sayaçların tutulduğu tek nesne (SQLite). */
+// Günlük toplamlar üç yıl tutulur: paneldeki yıllık karşılaştırma geçmiş yılları da ister.
+const SAKLANAN_GUN = 1100;
+
 export class Sayac extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env);
@@ -133,8 +136,8 @@ export class Sayac extends DurableObject {
         e.gun, e.reklam, e.surum, e.tur, e.n,
       );
     }
-    // 400 günden eski kayıtlar silinir.
-    this.sql.exec("DELETE FROM olay WHERE gun < ?", dayString(new Date(Date.now() - 400 * 86400000)));
+    // SAKLANAN_GUN'den eski kayıtlar silinir.
+    this.sql.exec("DELETE FROM olay WHERE gun < ?", dayString(new Date(Date.now() - SAKLANAN_GUN * 86400000)));
     return items.length;
   }
 
@@ -192,7 +195,7 @@ export default {
     if (request.method === "GET" && url.pathname === "/ozet") {
       const token = (request.headers.get("authorization") || "").replace(/^Bearer\s+/i, "").trim();
       if (!(await isOwner(token, env))) return fail("forbidden", "Owner key required", 403);
-      const days = Math.max(1, Math.min(400, Math.floor(Number(url.searchParams.get("gun")) || 30)));
+      const days = Math.max(1, Math.min(SAKLANAN_GUN, Math.floor(Number(url.searchParams.get("gun")) || 30)));
       return json({ gun: days, reklamlar: await stub.ozet(days) });
     }
     if (request.method === "POST" && url.pathname === "/basvuru") {

@@ -1,51 +1,58 @@
 /* Reklam Merkezi — özet sayfaları: genel bakış, reklam yerleri, takvim, raporlar ve Excel çıktısı. */
 window.MerkezPanel = function (M) {
   'use strict';
-  var C = M.C, S = M.S, esc = M.esc, sayi = M.sayi, $ = M.$, $$ = M.$$;
+  var C = M.C, S = M.S, esc = M.esc, sayi = M.sayi, $ = M.$, $$ = M.$$, yuzde = M.yuzde;
   var GUN = 864e5, AYLAR = 'Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık'.split('|');
-  function yuzde(t, g) { return g ? '%' + (100 * t / g).toLocaleString('tr-TR', { maximumFractionDigits: 1 }) : '—'; }
   function gunFarki(a, b) { return Math.round((Date.parse(b) - Date.parse(a)) / GUN); }
   function kampanyalar() { return S.merkez.kampanyalar || []; }
   function eskiler() { var l = []; M.PROJELER.forEach(function (p) { (M.projeKayitlari(p) || []).forEach(function (r) { if (!r.merkez) l.push({ p: p, r: r }); }); }); return l; }
 
   // ---------- Sayılar ----------
-  /** Sayaç kaydının son n gündeki toplamı (30: sunucunun verdiği toplam). */
-  function donem(o, n) {
-    if (!o) return { g: 0, t: 0 };
-    if (n >= 30) return { g: o.a.g + o.b.g, t: o.a.t + o.b.t };
-    var bas = new Date(Date.now() - (n - 1) * GUN).toISOString().slice(0, 10), x = { g: 0, t: 0 };
-    Object.keys(o.gunluk || {}).forEach(function (d) { if (d >= bas) { x.g += o.gunluk[d].g; x.t += o.gunluk[d].t; } });
+  /** Sayaç kaydının seçili dönemdeki toplamı. */
+  function kayitToplami(o, tut) {
+    var x = { g: 0, t: 0 };
+    Object.keys((o || {}).gunluk || {}).forEach(function (d) { if (tut(d)) { x.g += o.gunluk[d].g; x.t += o.gunluk[d].t; } });
     return x;
   }
-  /** Bütün reklamların satırları: {ad, projeler, g, t, k | p+r}. g null: o sayı buraya gelmiyor. */
-  function satirlar(n) {
+  /** Bütün reklamların seçili dönemdeki satırları: {ad, projeler, g, t, k | p+r}. g null: o sayı buraya gelmiyor. */
+  function satirlar(tut) {
     var l = kampanyalar().map(function (k) {
-      var r = M.rapor(k, n).projeler, x = { ad: k.ad, k: k, projeler: [], g: 0, t: 0 }, bilinen = false;
-      M.PROJELER.forEach(function (p) { if (!(k.hedefler[p.id] || []).length) return; x.projeler.push(p); if (r[p.id]) { bilinen = true; x.g += r[p.id].g; x.t += r[p.id].t; } });
-      if (!bilinen) x.g = x.t = null;
+      var r = M.rapor(k, tut).projeler, x = { ad: k.ad, k: k, projeler: [], pay: r, g: 0, t: 0 }, bilinen = false;
+      M.PROJELER.forEach(function (p) { if (!(k.hedefler[p.id] || []).length) return; x.projeler.push(p); if (r[p.id]) bilinen = true; });
+      M.PROJELER.forEach(function (p) { if (r[p.id]) { x.g += r[p.id].g; x.t += r[p.id].t; } });
+      if (!bilinen && !x.g) x.g = x.t = null;
       return x;
     });
     eskiler().forEach(function (e) {
-      var d = null;
-      if (e.p.tip === 'cook') { var o = S.cookOzet[e.r.id]; if (S.izin.cook && n >= 30) d = o ? { g: o.a.gor + o.b.gor, t: o.a.tik + o.b.tik } : { g: 0, t: 0 }; }
-      else if (e.p.tip !== 'sepetmix') d = donem(S.ozet[(e.p.tip === 'site' ? 'w_' : '') + e.r.id], n);
-      l.push({ ad: e.r.ad, projeler: [e.p], p: e.p, r: e.r, g: d && d.g, t: d && d.t });
+      var d = e.p.tip === 'cook' || e.p.tip === 'sepetmix' ? null : kayitToplami(S.ozet[(e.p.tip === 'site' ? 'w_' : '') + e.r.id], tut), pay = {};
+      pay[e.p.id] = d;
+      l.push({ ad: e.r.ad, projeler: [e.p], p: e.p, r: e.r, pay: pay, g: d && d.g, t: d && d.t });
     });
     return l;
   }
-  function projeToplam(n) {
+  /** Proje proje toplam. null: o proje dönem dönem sayı vermiyor. */
+  function projeToplam(l) {
     var t = {};
-    M.PROJELER.forEach(function (p) { t[p.id] = p.tip === 'sepetmix' || (p.tip === 'cook' && (!S.izin.cook || n < 30)) ? null : { g: 0, t: 0 }; });
-    kampanyalar().forEach(function (k) { var r = M.rapor(k, n).projeler; Object.keys(r).forEach(function (p) { if (t[p] && r[p]) { t[p].g += r[p].g; t[p].t += r[p].t; } }); });
-    satirlar(n).forEach(function (x) { if (x.r && t[x.p.id] && x.g != null) { t[x.p.id].g += x.g; t[x.p.id].t += x.t; } });
+    M.PROJELER.forEach(function (p) { t[p.id] = p.tip === 'sepetmix' || p.tip === 'cook' ? null : { g: 0, t: 0 }; });
+    l.forEach(function (x) { Object.keys(x.pay).forEach(function (p) { if (t[p] && x.pay[p]) { t[p].g += x.pay[p].g; t[p].t += x.pay[p].t; } }); });
     return t;
   }
-  function toplam(t) { var x = { g: 0, t: 0 }; Object.keys(t).forEach(function (p) { if (t[p]) { x.g += t[p].g; x.t += t[p].t; } }); return x; }
+  /** Birden çok uygulamada aynı kimlikle duran eski reklamlar: sayaç bunların sayısını uygulamalara ayıramaz. */
+  function ortakSayisi() {
+    var v = {}; eskiler().forEach(function (e) { if (e.p.tip === 'uygulama') v[e.r.id] = (v[e.r.id] || 0) + 1; });
+    return Object.keys(v).filter(function (id) { return v[id] > 1; }).length;
+  }
+  /** Çook'un son 30 günlük toplamı (panelindeki bütün reklamlar); giriş yoksa null. */
+  function cookToplam() {
+    if (!S.izin.cook) return null;
+    var c = { g: 0, t: 0 }; Object.keys(S.cookOzet).forEach(function (id) { var o = S.cookOzet[id]; c.g += o.a.gor + o.b.gor; c.t += o.a.tik + o.b.tik; }); return c;
+  }
   /** Gün gün toplam: Netice uygulamaları ve site (Çook ve SepetMix günlük sayı vermez). */
   function gunluk() {
     var g = {}, var_ = {};
-    var ekle = function (id) { var o = S.ozet[id]; if (!o || var_[id]) return; var_[id] = 1; Object.keys(o.gunluk || {}).forEach(function (d) { var x = g[d] = g[d] || { g: 0, t: 0 }; x.g += o.gunluk[d].g; x.t += o.gunluk[d].t; }); };
-    M.PROJELER.forEach(function (p) { if (p.tip === 'uygulama' || p.tip === 'site') (M.projeKayitlari(p) || []).forEach(function (r) { ekle((p.tip === 'site' ? 'w_' : '') + r.id); }); });
+    var ekle = function (l) { Object.keys(l || {}).forEach(function (d) { var x = g[d] = g[d] || { g: 0, t: 0 }; x.g += l[d].g; x.t += l[d].t; }); };
+    kampanyalar().forEach(function (k) { ekle(M.rapor(k).gun); });
+    eskiler().forEach(function (e) { var id = (e.p.tip === 'site' ? 'w_' : '') + e.r.id; if (e.p.tip === 'cook' || e.p.tip === 'sepetmix' || var_[id]) return; var_[id] = 1; ekle((S.ozet[id] || {}).gunluk); });
     return g;
   }
 
@@ -61,14 +68,15 @@ window.MerkezPanel = function (M) {
     return l.sort(function (a, c) { return a.on - c.on; });
   }
   function genel(kap) {
-    var t = projeToplam(30), top = toplam(t), acik = 0, bugun = M.bugun();
+    var d = M.donem(), acik = 0, bugun = M.bugun();
     kampanyalar().forEach(function (k) { if (C.durum(k, bugun)[0] === 'yayinda') acik++; });
     eskiler().forEach(function (e) { if (e.r.aktif && !(e.r.bitis && e.r.bitis < bugun)) acik++; });
-    var u = uyarilar(), g = gunluk(), iyi = satirlar(30).filter(function (x) { return x.g; }).sort(function (a, b) { return b.g - a.g; }).slice(0, 5);
-    kap.innerHTML = '<div class="ry-kpiler"><div class="ry-kpi vurgu"><span>Yayındaki reklam</span><b>' + sayi(acik) + '</b><small>bütün projelerde</small></div><div class="ry-kpi"><span>Görülme</span><b>' + sayi(top.g) + '</b><small>son 30 gün</small></div><div class="ry-kpi"><span>Tıklama</span><b>' + sayi(top.t) + '</b><small>son 30 gün</small></div><div class="ry-kpi"><span>Tıklama oranı</span><b>' + yuzde(top.t, top.g) + '</b><small>tıklama / görülme</small></div></div>' +
-      '<div class="rm-iki"><section class="ry-kart">' + M.grafik(g, 'g', 'görülme') + '</section><section class="ry-kart">' + M.grafik(g, 't', 'tıklama') + '</section></div>' +
+    var u = uyarilar(), g = gunluk(), iyi = satirlar(d.tut).filter(function (x) { return x.g; }).sort(function (a, b) { return b.g - a.g; }).slice(0, 5);
+    kap.innerHTML = '<div class="rm-yayinda"><b>' + sayi(acik) + '</b> reklam şu anda yayında</div>' + M.donemKartlari(g) + M.donemToplami(g) +
+      '<div class="rm-iki"><section class="ry-kart">' + M.grafik(g, 'g', 'görülme') + '</section><section class="ry-kart">' + M.grafik(g, 't', 'tıklama') + '</section></div><p class="ry-ipucu">' + M.DONEM_NOTU + '</p>' +
       '<div class="rm-iki"><section class="ry-kart"><h2 class="rm-h2">İlgilenmeniz gerekenler</h2>' + (u.length ? '<ul class="rm-liste">' + u.slice(0, 8).map(function (x, i) { return '<li><div><b>' + esc(x.ad) + '</b><small>' + esc(x.not) + '</small></div><button class="btn ghost" type="button" data-uyari="' + i + '">' + x.dugme + '</button></li>'; }).join('') + '</ul>' + (u.length > 8 ? '<span class="ry-ipucu">ve ' + (u.length - 8) + ' tane daha</span>' : '') : '<p class="ry-ipucu">Her şey yolunda.</p>') + '</section>' +
-      '<section class="ry-kart"><h2 class="rm-h2">En çok görülen reklamlar</h2>' + (iyi.length ? '<ul class="rm-liste">' + iyi.map(function (x, i) { return '<li><div><button class="rm-bag" type="button" data-iyi="' + i + '">' + esc(x.ad) + '</button><small>' + x.projeler.map(function (p) { return esc(p.ad); }).join(', ') + '</small></div><span class="rm-sayi2"><b>' + sayi(x.g) + '</b><small>' + yuzde(x.t, x.g) + ' tıklama</small></span></li>'; }).join('') + '</ul>' : '<p class="ry-ipucu">Son 30 günde sayı gelmedi.</p>') + '</section></div>';
+      '<section class="ry-kart"><h2 class="rm-h2">En çok görülen reklamlar</h2><span class="ry-ipucu">' + d.aralik + '</span>' + (iyi.length ? '<ul class="rm-liste">' + iyi.map(function (x, i) { return '<li><div><button class="rm-bag" type="button" data-iyi="' + i + '">' + esc(x.ad) + '</button><small>' + x.projeler.map(function (p) { return esc(p.ad); }).join(', ') + '</small></div><span class="rm-sayi2"><b>' + sayi(x.g) + '</b><small>' + yuzde(x.t, x.g) + ' tıklama</small></span></li>'; }).join('') + '</ul>' : '<p class="ry-ipucu">Bu dönemde sayı gelmedi.</p>') + '</section></div>';
+    M.donemBagla(kap, function () { genel(kap); });
     $$('[data-uyari]', kap).forEach(function (b) { b.onclick = function () { u[+b.dataset.uyari].is(); }; });
     $$('[data-iyi]', kap).forEach(function (b) { b.onclick = function () { ac(iyi[+b.dataset.iyi]); }; });
   }
@@ -128,31 +136,32 @@ window.MerkezPanel = function (M) {
   }
 
   // ---------- Raporlar ----------
-  var rap = { gun: 30, proje: '', sira: 'g' };
+  var rap = { proje: '', sira: 'g' };
   function raporlar(kap) {
-    var t = projeToplam(rap.gun), top = toplam(t), en = Math.max.apply(null, Object.keys(t).map(function (p) { return t[p] ? t[p].g : 0; })) || 1;
-    var l = satirlar(rap.gun).filter(function (x) { return !rap.proje || x.projeler.some(function (p) { return p.id === rap.proje; }); });
+    var d = M.donem(), butun = satirlar(d.tut), t = projeToplam(butun), gunler = gunluk(), cook = cookToplam(), ortak = ortakSayisi(), en = Math.max.apply(null, Object.keys(t).map(function (p) { return t[p] ? t[p].g : 0; })) || 1;
+    var l = butun.filter(function (x) { return !rap.proje || x.projeler.some(function (p) { return p.id === rap.proje; }); });
     var oran = function (x) { return x.g ? x.t / x.g : -1; };
     l.sort(function (a, b) { return rap.sira === 'oran' ? oran(b) - oran(a) : (b[rap.sira] == null ? -1 : b[rap.sira]) - (a[rap.sira] == null ? -1 : a[rap.sira]); });
     var gor = l.slice(0, 100);
-    kap.innerHTML = '<div class="ry-kart-bas"><div class="ry-suzgec">' + [[7, 'Son 7 gün'], [30, 'Son 30 gün']].map(function (x) { return '<button class="ry-cip" type="button" data-rg="' + x[0] + '" aria-pressed="' + (rap.gun === x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div><button class="btn primary" type="button" id="excel">Excel olarak indir</button></div>' +
-      '<div class="ry-kpiler"><div class="ry-kpi"><span>Görülme</span><b>' + sayi(top.g) + '</b></div><div class="ry-kpi"><span>Tıklama</span><b>' + sayi(top.t) + '</b></div><div class="ry-kpi"><span>Tıklama oranı</span><b>' + yuzde(top.t, top.g) + '</b></div></div>' +
-      '<div class="ry-kart"><h2 class="rm-h2">Projelerin karşılaştırması</h2><div class="ry-tablo-kap"><table class="ry-tablo rm-rapor"><thead><tr><th>Proje</th><th style="width:34%">Görülme payı</th><th class="sayi">Görülme</th><th class="sayi">Tıklama</th><th class="sayi">Oran</th></tr></thead><tbody>' + M.PROJELER.map(function (p) {
-        var x = t[p.id]; return '<tr><td><span class="rm-projead">' + M.nisan(p) + esc(p.ad) + '</span></td>' + (x ? '<td><span class="rm-pay"><i style="width:' + 100 * x.g / en + '%"></i></span></td><td class="sayi">' + sayi(x.g) + '</td><td class="sayi">' + sayi(x.t) + '</td><td class="sayi">' + yuzde(x.t, x.g) + '</td>' : '<td colspan="4" class="rm-yok">' + (p.tip === 'sepetmix' ? 'Sayıları SepetMix\'in kendi panelinde görünür' : S.izin.cook ? 'Çook yalnız 30 günlük toplam verir' : 'Çook\'a giriş yapınca görünür') + '</td>') + '</tr>';
-      }).join('') + '</tbody></table></div></div>' +
-      '<div class="ry-kart"><div class="ry-kart-bas"><h2>Reklamların karşılaştırması</h2><div class="rm-arac"><select id="r-proje" aria-label="Proje"><option value="">Bütün projeler</option>' + M.PROJELER.map(function (p) { return '<option value="' + p.id + '"' + (rap.proje === p.id ? ' selected' : '') + '>' + esc(p.ad) + '</option>'; }).join('') + '</select><select id="r-sira" aria-label="Sıralama">' + [['g', 'Çok görülenden aza'], ['t', 'Çok tıklanandan aza'], ['oran', 'Tıklama oranına göre']].map(function (x) { return '<option value="' + x[0] + '"' + (rap.sira === x[0] ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select></div></div>' +
+    kap.innerHTML = '<div class="ry-kart-bas"><span class="ry-ipucu">' + M.DONEM_NOTU + '</span><button class="btn primary" type="button" id="excel">Excel olarak indir</button></div>' + M.donemKartlari(gunler) + M.donemToplami(gunler) +
+      '<div class="rm-iki"><section class="ry-kart">' + M.grafik(gunler, 'g', 'görülme') + '</section><section class="ry-kart">' + M.grafik(gunler, 't', 'tıklama') + '</section></div>' +
+      '<div class="ry-kart"><h2 class="rm-h2">Projelerin karşılaştırması</h2><span class="ry-ipucu">' + d.aralik + '</span><div class="ry-tablo-kap"><table class="ry-tablo rm-rapor"><thead><tr><th>Proje</th><th style="width:34%">Görülme payı</th><th class="sayi">Görülme</th><th class="sayi">Tıklama</th><th class="sayi">Oran</th></tr></thead><tbody>' + M.PROJELER.map(function (p) {
+        var x = t[p.id]; return '<tr><td><span class="rm-projead">' + M.nisan(p) + esc(p.ad) + '</span></td>' + (x ? '<td><span class="rm-pay"><i style="width:' + 100 * x.g / en + '%"></i></span></td><td class="sayi">' + sayi(x.g) + '</td><td class="sayi">' + sayi(x.t) + '</td><td class="sayi">' + yuzde(x.t, x.g) + '</td>' : '<td colspan="4" class="rm-yok">' + M.sayisizNot(p, cook) + '</td>') + '</tr>';
+      }).join('') + '</tbody></table></div>' + (ortak ? '<span class="ry-ipucu">' + ortak + ' reklam birden çok uygulamada aynı kayıtla duruyor. Sayıları ayrılamadığı için her uygulamada yazılır, yukarıdaki toplamda bir kez sayılır.</span>' : '') + '</div>' +
+      '<div class="ry-kart"><div class="ry-kart-bas"><div><h2>Reklamların karşılaştırması</h2><span class="ry-ipucu">' + d.aralik + '</span></div><div class="rm-arac"><select id="r-proje" aria-label="Proje"><option value="">Bütün projeler</option>' + M.PROJELER.map(function (p) { return '<option value="' + p.id + '"' + (rap.proje === p.id ? ' selected' : '') + '>' + esc(p.ad) + '</option>'; }).join('') + '</select><select id="r-sira" aria-label="Sıralama">' + [['g', 'Çok görülenden aza'], ['t', 'Çok tıklanandan aza'], ['oran', 'Tıklama oranına göre']].map(function (x) { return '<option value="' + x[0] + '"' + (rap.sira === x[0] ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select></div></div>' +
       (l.length ? '<div class="ry-tablo-kap"><table class="ry-tablo rm-rapor"><thead><tr><th>Reklam</th><th>Projeler</th><th class="sayi">Görülme</th><th class="sayi">Tıklama</th><th class="sayi">Oran</th></tr></thead><tbody>' + gor.map(function (x, i) { return '<tr><td><button type="button" class="rm-bag" data-rr="' + i + '">' + esc(x.ad) + '</button></td><td><div class="rm-yerler">' + x.projeler.map(function (p) { return '<span class="rm-yer" style="--renk:' + p.renk + '">' + esc(p.ad) + '</span>'; }).join('') + '</div></td><td class="sayi">' + (x.g == null ? '—' : sayi(x.g)) + '</td><td class="sayi">' + (x.t == null ? '—' : sayi(x.t)) + '</td><td class="sayi">' + yuzde(x.t, x.g) + '</td></tr>'; }).join('') + '</tbody></table></div>' + (l.length > 100 ? '<span class="ry-ipucu">İlk 100 reklam görünüyor; Excel dosyasında ' + l.length + ' reklamın hepsi var.</span>' : '') : '<div class="ry-bos">Reklam yok.</div>') + '</div>';
-    $$('[data-rg]', kap).forEach(function (b) { b.onclick = function () { rap.gun = +b.dataset.rg; raporlar(kap); }; });
+    M.donemBagla(kap, function () { raporlar(kap); });
     $('#r-proje', kap).onchange = function (e) { rap.proje = e.target.value; raporlar(kap); };
     $('#r-sira', kap).onchange = function (e) { rap.sira = e.target.value; raporlar(kap); };
     $$('[data-rr]', kap).forEach(function (b) { b.onclick = function () { var x = gor[+b.dataset.rr]; if (x.k) M.raporAc(x.k); else ac(x); }; });
     $('#excel', kap).onclick = function () {
-      var yok = function (v) { return v == null ? '' : v; }, orn = function (x) { return x && x.g ? Math.round(10000 * x.t / x.g) / 100 : ''; }, g = gunluk();
+      var yok = function (v) { return v == null ? '' : v; }, orn = function (x) { return x && x.g ? Math.round(10000 * x.t / x.g) / 100 : ''; }, ilk = Object.keys(gunler).sort()[0] || '';
+      // Her dönem ayrı sayfadır; ilk sayının geldiği döneme kadar, yeniden eskiye.
+      var sayfa = function (p) { return [p.ad, [[p.id === 'gun' ? 'Gün' : p.id === 'hafta' ? 'Hafta' : p.id === 'ay' ? 'Ay' : 'Yıl', 'Görülme', 'Tıklama', 'Tıklama oranı (%)']].concat(C.donemDizi(gunler, p.id, new Date().toISOString().slice(0, 10), p.id === 'gun' ? 400 : p.id === 'hafta' ? 156 : p.id === 'ay' ? 36 : 3).filter(function (x) { return ilk && x.anahtar >= C.donemAnahtar(p.id, ilk); }).reverse().map(function (x) { return [x.ad, x.g, x.t, orn(x)]; }))]; };
       var b = excel([
-        ['Projeler', [['Proje', 'Görülme', 'Tıklama', 'Tıklama oranı (%)']].concat(M.PROJELER.map(function (p) { var x = t[p.id]; return [p.ad, x ? x.g : '', x ? x.t : '', orn(x)]; }))],
-        ['Reklamlar', [['Reklam', 'Projeler', 'Durum', 'Başlangıç', 'Bitiş', 'Görülme', 'Tıklama', 'Tıklama oranı (%)']].concat(l.map(function (x) { var k = x.k || x.r; return [x.ad, x.projeler.map(function (p) { return p.ad; }).join(', '), C.durum(k, M.bugun())[1], M.trTarih(k.baslangic), M.trTarih(k.bitis), yok(x.g), yok(x.t), orn(x)]; }))],
-        ['Günlük', [['Gün', 'Görülme', 'Tıklama']].concat(Object.keys(g).sort().slice(-rap.gun).map(function (d) { return [M.trTarih(d), g[d].g, g[d].t]; }))],
-      ]), a = document.createElement('a');
+        ['Projeler', [['Proje (' + d.aralik + ')', 'Görülme', 'Tıklama', 'Tıklama oranı (%)']].concat(M.PROJELER.map(function (p) { var x = t[p.id]; return [p.ad, x ? x.g : '', x ? x.t : '', orn(x)]; }))],
+        ['Reklamlar', [['Reklam (' + d.aralik + ')', 'Projeler', 'Durum', 'Başlangıç', 'Bitiş', 'Görülme', 'Tıklama', 'Tıklama oranı (%)']].concat(l.map(function (x) { var k = x.k || x.r; return [x.ad, x.projeler.map(function (p) { return p.ad; }).join(', '), C.durum(k, M.bugun())[1], M.trTarih(k.baslangic), M.trTarih(k.bitis), yok(x.g), yok(x.t), orn(x)]; }))]
+      ].concat(C.DONEMLER.map(sayfa))), a = document.createElement('a');
       a.href = URL.createObjectURL(b); a.download = 'reklam-raporu-' + M.bugun() + '.xlsx'; a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 10000);
     };
   }
