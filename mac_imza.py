@@ -99,9 +99,11 @@ def hazirla():
     state = {'certificates': []}
     for kind, fname in (('DISTRIBUTION', 'uygulama'), ('MAC_INSTALLER_DISTRIBUTION', 'kurulum')):
         # iPhone iş akışı aynı anda çalışıyorsa sertifika sınırı dolu olabilir (409): bekle, yeniden dene.
-        for attempt in range(30):
+        if kind == 'DISTRIBUTION':  # İki ortak sertifika sınırı doluysa (biri incelemedeki programların) yalnız Mac'e özel tür denenir; sınırı ayrıdır.
+            if sum(c['attributes']['certificateType'] == kind for c in call('GET', '/certificates?limit=200')['data']) >= 2: kind = 'MAC_APP_DISTRIBUTION'
+        for attempt in range(4):
             r = call('POST', '/certificates', {'data': {'type': 'certificates', 'attributes': {
-                'certificateType': kind, 'csrContent': csr_text}}}, fatal=attempt == 29)
+                'certificateType': kind, 'csrContent': csr_text}}}, fatal=attempt == 3)
             if r:
                 break
             print('Sertifika sınırı dolu, 60 sn sonra yeniden denenecek…')
