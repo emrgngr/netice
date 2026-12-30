@@ -91,6 +91,7 @@ def kontrol():
 
 def hazirla():
     os.makedirs(OUT, exist_ok=True)
+    liste()
     key, csr = f'{OUT}/imza.key', f'{OUT}/imza.csr'
     subprocess.run(['openssl', 'req', '-new', '-newkey', 'rsa:2048', '-nodes', '-keyout', key, '-out', csr,
                     '-subj', '/CN=Netice Mac CI/C=TR'], check=True, capture_output=True)
@@ -126,6 +127,11 @@ def hazirla():
         print('Profil hazır:', name)
 
 
+def liste():
+    for c in call('GET', '/certificates?limit=200')['data']:
+        a = c['attributes']; print('SERTİFİKA', c['id'], a['certificateType'], a.get('displayName'), a['expirationDate'][:10])
+
+
 def temizle():
     if not os.path.exists(STATE):
         return
@@ -143,4 +149,4 @@ def temizle():
 
 
 if __name__ == '__main__':
-    {'kontrol': kontrol, 'hazirla': hazirla, 'temizle': temizle}[sys.argv[1]]()
+    {'kontrol': kontrol, 'hazirla': hazirla, 'temizle': temizle, 'liste': liste}[sys.argv[1]]()

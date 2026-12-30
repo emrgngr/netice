@@ -1,8 +1,9 @@
 #!/bin/bash
-# paket.sh <program...>: imzalı .pkg üretir; YUKLE=1 ise App Store Connect'e yükler. Sertifikalar bu çalışmaya özeldir, sonunda silinir.
+# paket.sh <program...>: imzalı .pkg üretir; YUKLE=1 ise App Store Connect'e yükler. Yükleme yapılırsa sertifika ve profil SİLİNMEZ: Apple incelemede imzayı yeniden denetler, iptal edilmiş sertifika ITMS-90721 (Invalid Binary) verir. Uygulama onaylanınca elle silinir (numaralar günlükte yazılıdır).
 KOK="$PWD"; D=build/imza-mac; export BUNDLES="$(for k in "$@"; do printf 'com.netice.%s ' "$k"; done)"
 pip3 install --quiet --break-system-packages pyjwt cryptography || exit 1
-trap 'cd "$KOK"; python3 mac_imza.py temizle; security delete-keychain "$KC" 2>/dev/null; rm -rf build "$RUNNER_TEMP"/q-*' EXIT
+YUKLENEN=0
+trap 'cd "$KOK"; if [ $YUKLENEN = 0 ]; then python3 mac_imza.py temizle; else echo "SERTİFİKALAR KORUNDU: $(cat $D/durum.json)"; fi; security delete-keychain "$KC" 2>/dev/null; rm -rf build "$RUNNER_TEMP"/q-*' EXIT
 python3 mac_imza.py hazirla || exit 1
 KC=$RUNNER_TEMP/imza.keychain-db; KCP=$(openssl rand -hex 12); security create-keychain -p "$KCP" "$KC"; security set-keychain-settings -lut 21600 "$KC"; security unlock-keychain -p "$KCP" "$KC"
 for c in uygulama kurulum; do
@@ -20,5 +21,5 @@ H=0; for k in "$@"; do
   /usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' -c 'Print :CFBundleVersion' -c 'Print :LSMinimumSystemVersion' "$A/Contents/Info.plist" | tr '\n' ' '; echo
   I=yok; [ "$YUKLE" = 1 ] && I=--upload-app; [ "$YUKLE" = 0 ] && I=--validate-app
   # Apple'ın sunucusu bazen zaman aşımına uğrar: üç kez denenir.
-  for n in 1 2 3; do xcrun altool $I --type macos -f "$F" --apiKey "$(printf %s "$ASC_KEY_ID" | tr -d '[:space:]')" --apiIssuer "$(printf %s "$ASC_ISSUER_ID" | tr -d '[:space:]')" > a.txt 2>&1; R=$?; tail -25 a.txt; [ $R = 0 ] && grep -q 'No errors' a.txt && break; [ $n = 3 ] && H=1; sleep 20; done
+  for n in 1 2 3; do xcrun altool $I --type macos -f "$F" --apiKey "$(printf %s "$ASC_KEY_ID" | tr -d '[:space:]')" --apiIssuer "$(printf %s "$ASC_ISSUER_ID" | tr -d '[:space:]')" > a.txt 2>&1; R=$?; tail -25 a.txt; [ $R = 0 ] && grep -q 'No errors' a.txt && { [ "$YUKLE" = 1 ] && YUKLENEN=1; break; }; [ $n = 3 ] && H=1; sleep 20; done
 done; exit $H
