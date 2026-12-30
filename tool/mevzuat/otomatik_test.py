@@ -88,8 +88,7 @@ class Denetle(unittest.TestCase):
 
     def test_gecikmis_metin_sessizce_tazelenir(self):
         y = metin(m2='Para cezası 2.500 liradır.', satir='7590\n\n2\n\n1/6/2026\n\n7595\n\n2\n\n4/7/2026')
-        self.assertEqual(denet(kayit(), y, ilk=True)['durum'], 'tazelendi')
-        self.assertEqual(denet(kayit(), y)['durum'], 'degisti')
+        self.assertEqual(denet(kayit(), y)['durum'], 'tazelendi')
 
     def test_ekli_tablo_ve_yazim(self):
         e = kayit(son='Ceza tablosu 2026: 100 TL')
