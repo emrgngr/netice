@@ -1,7 +1,7 @@
 'use strict';
 // bak.js <program> <çıktı klasörü>: açık programa uzaktan bakar; örnek kurumu kurar, sayfaları görüntüye alır, birkaç şeyi dener.
 const fs = require('node:fs'), [, , key, out] = process.argv, sleep = ms => new Promise(r => setTimeout(r, ms));
-const HEAD = { kitabe: 'x-kitabe', kunye: 'x-kunye', mihman: 'x-ziyaretci', nizam: 'x-nobet' }[key];
+const HEAD = { kitabe: 'x-kitabe', kunye: 'x-kunye', mihman: 'x-ziyaretci', nizam: 'x-nobet', ekip: 'x-personel' }[key];
 const KIND = { kunye: 'school', mihman: 'office' }[key];
 (async () => {
   let page; for (let i = 0; i < 20 && !page; i++) { page = await fetch('http://127.0.0.1:9333/json').then(r => r.json()).then(l => l.find(p => p.type === 'page')).catch(() => null); if (!page) await sleep(1000); }

@@ -5,6 +5,7 @@ KIM = {
     'kunye': ('Netice Künye', 'staff in other offices use the same student records, and students can look up their own marks'),
     'mihman': ('Netice Mihman', 'reception staff at other gates register visitors in the same records'),
     'nizam': ('Netice Nizam', 'staff in other units prepare the duty roster in the same records, and staff members can look up their own duties'),
+    'ekip': ('Netice Ekip', 'staff in other offices use the same personnel records, and employees can see and request their own leave'),
 }
 def metin(k):
     ad, is_ = KIM[k]

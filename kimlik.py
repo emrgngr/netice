@@ -3,7 +3,7 @@ import sys
 
 import mac_imza as m
 
-AD = {'kitabe': 'Netice Kitabe', 'kunye': 'Netice Kunye', 'mihman': 'Netice Mihman', 'nizam': 'Netice Nizam'}
+AD = {'kitabe': 'Netice Kitabe', 'kunye': 'Netice Kunye', 'mihman': 'Netice Mihman', 'nizam': 'Netice Nizam', 'ekip': 'Netice Ekip'}
 var = {b['attributes']['identifier'] for b in m.call('GET', '/bundleIds?limit=200')['data']}
 for k in sys.argv[1:]:
     b = 'com.netice.' + k

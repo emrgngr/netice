@@ -5,7 +5,7 @@ import mac_imza as m
 
 AD, PROG = sys.argv[1], sys.argv[2:]
 T, MAS = json.load(open(AD + '/appstore.json')), json.load(open(AD + '/mas.json'))
-FIYAT = {'kitabe': ('1990', '78.99'), 'kunye': ('4999', '148.99'), 'mihman': ('2999', '98.99'), 'nizam': ('2999', '98.99')}
+FIYAT = {'kitabe': ('1990', '78.99'), 'kunye': ('4999', '148.99'), 'mihman': ('2999', '98.99'), 'nizam': ('2999', '98.99'), 'ekip': ('4999', '148.99')}
 SURUM = json.load(open(AD + '/surum.json'))
 DIL = {'tr': 'tr', 'en': 'en-US'}
 GIZ = {'tr': 'https://www.neticeoptik.com/gizlilik.html', 'en': 'https://www.neticeoptik.com/en/gizlilik.html'}
