@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../core/ad_admin.dart';
+import '../core/ad_periods.dart';
 import '../core/ads.dart';
 import 'ad_admin_screen.dart';
 import 'theme.dart';
@@ -34,7 +35,10 @@ class AdStatsScreen extends StatefulWidget {
 
 class _AdStatsScreenState extends State<AdStatsScreen> {
   final _admin = AdAdmin.instance;
-  int _days = 30;
+  AdPeriod _period = AdPeriod.day;
+
+  /// Çubuktan seçilen geçmiş dönem; boşsa içinde bulunulan dönem.
+  String? _picked;
   Map<String, AdStats>? _stats;
   String? _error;
   bool _loading = false;
@@ -51,7 +55,20 @@ class _AdStatsScreenState extends State<AdStatsScreen> {
       _loading = true;
       _error = null;
     });
-    final (stats, err) = await _admin.fetchStats(_days);
+    // Üç yıl bir kerede gelir, dönemler cihazda toplanır; A/B testi son 30 güne bakar.
+    final (long, recent) = await (_admin.fetchStats(1100), _admin.fetchStats(30)).wait;
+    final (all, err) = long;
+    final ab = recent.$1 ?? const <String, AdStats>{};
+    final stats = all == null
+        ? null
+        : {
+            for (final e in all.entries)
+              e.key: AdStats(
+                a: ab[e.key]?.a ?? const AdCounts(),
+                b: ab[e.key]?.b ?? const AdCounts(),
+                daily: e.value.daily,
+              ),
+          };
     if (!mounted) return;
     setState(() {
       _loading = false;
@@ -72,37 +89,26 @@ class _AdStatsScreenState extends State<AdStatsScreen> {
     final stats = _stats ?? const {};
     final ads = _admin.drafts.where((a) => !a.draft).toList();
     final known = {for (final a in ads) a.id};
-    final total = stats.values.fold(const AdCounts(), (s, e) => s + e.total);
-    final rows = [for (final a in ads) (a, stats[a.id] ?? const AdStats())]
-      ..sort((x, y) => y.$2.total.views.compareTo(x.$2.total.views));
-    final gone = stats.entries.where((e) => !known.contains(e.key)).fold(const AdCounts(), (s, e) => s + e.value.total);
-
     final daily = <String, AdCounts>{};
     for (final st in stats.values) {
       for (final e in st.daily.entries) {
         daily[e.key] = (daily[e.key] ?? const AdCounts()) + e.value;
       }
     }
+    final now = _period.series(const {}, count: 1).single.$1;
+    final key = _picked ?? now;
+    final rows = [for (final a in ads) (a, stats[a.id] ?? const AdStats())]
+      ..sort((x, y) => _period.sum(y.$2.daily, key).views.compareTo(_period.sum(x.$2.daily, key).views));
+    final gone = stats.entries
+        .where((e) => !known.contains(e.key))
+        .fold(const AdCounts(), (s, e) => s + _period.sum(e.value.daily, key));
+    void pick(String k) => setState(() => _picked = k == now ? null : k);
+
     final body = RefreshIndicator(
       onRefresh: _load,
       child: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
         children: [
-          SegmentedButton<int>(
-            showSelectedIcon: false,
-            segments: const [
-              ButtonSegment(value: 1, label: Text('Bugün')),
-              ButtonSegment(value: 7, label: Text('7 gün')),
-              ButtonSegment(value: 30, label: Text('30 gün')),
-              ButtonSegment(value: 90, label: Text('90 gün')),
-            ],
-            selected: {_days},
-            onSelectionChanged: (s) {
-              _days = s.first;
-              _load();
-            },
-          ),
-          const SizedBox(height: 12),
           if (_loading) const LinearProgressIndicator(),
           if (_error != null)
             Card(
@@ -118,48 +124,48 @@ class _AdStatsScreenState extends State<AdStatsScreen> {
                 ),
               ),
             ),
-          Row(
-            children: [
-              Expanded(
-                child: _Tile(label: 'Görülme', value: _n(total.views)),
+          for (final pair in const [
+            [AdPeriod.day, AdPeriod.week],
+            [AdPeriod.month, AdPeriod.year],
+          ]) ...[
+            IntrinsicHeight(
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  for (final p in pair) ...[
+                    if (p != pair.first) const SizedBox(width: 8),
+                    Expanded(
+                      child: _PeriodTile(
+                        period: p,
+                        daily: daily,
+                        selected: p == _period,
+                        onTap: () => setState(() {
+                          _period = p;
+                          _picked = null;
+                        }),
+                      ),
+                    ),
+                  ],
+                ],
               ),
-              const SizedBox(width: 8),
-              Expanded(
-                child: _Tile(label: 'Tıklama', value: _n(total.clicks)),
-              ),
-              const SizedBox(width: 8),
-              Expanded(
-                child: _Tile(label: 'Tıklama oranı', value: _pct(total.rate)),
-              ),
-            ],
-          ),
+            ),
+            const SizedBox(height: 8),
+          ],
+          _PeriodChart(period: _period, daily: daily, selected: key, onPick: pick),
           const SizedBox(height: 8),
           Text(
             'Sayılar kimliksizdir: her reklamın günlük toplamı tutulur, kimin gördüğü bilinmez. '
-            'Pro kullanıcılar reklam görmediği için sayılmaz. Yeni sayılar birkaç dakika gecikmeyle gelir.',
+            'Pro kullanıcılar reklam görmediği için sayılmaz. Yeni sayılar birkaç dakika gecikmeyle gelir. '
+            'Hafta pazartesi başlar.',
             style: TextStyle(color: muted, fontSize: 12),
           ),
-          if (_days > 1 && daily.isNotEmpty)
-            Card(
-              margin: const EdgeInsets.only(top: 12),
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Text('Günlük görülme (tüm reklamlar)', style: TextStyle(fontWeight: FontWeight.w800)),
-                    const SizedBox(height: 10),
-                    SizedBox(
-                      height: 110,
-                      child: _DailyBars(daily: daily, days: _days),
-                    ),
-                  ],
-                ),
-              ),
-            ),
           SectionTitle('Reklamlar'),
+          Padding(
+            padding: const EdgeInsets.only(bottom: 6),
+            child: Text(_period.name(key), style: TextStyle(color: muted, fontSize: 13)),
+          ),
           if (rows.isEmpty) Text('Yayında reklam yok.', style: TextStyle(color: muted)),
-          for (final (a, s) in rows) _AdCard(ad: a, stats: s, days: _days, onKeep: _keep),
+          for (final (a, s) in rows) _AdCard(ad: a, stats: s, period: _period, selected: key, onKeep: _keep),
           if (gone.views > 0)
             Padding(
               padding: const EdgeInsets.only(top: 6),
@@ -184,30 +190,109 @@ class _AdStatsScreenState extends State<AdStatsScreen> {
   }
 }
 
-class _Tile extends StatelessWidget {
-  final String label;
-  final String value;
-  const _Tile({required this.label, required this.value});
+/// Bir dönemin (bugün, bu hafta, bu ay, bu yıl) toplamı; dokununca o dönem açılır.
+class _PeriodTile extends StatelessWidget {
+  final AdPeriod period;
+  final Map<String, AdCounts> daily;
+  final bool selected;
+  final VoidCallback onTap;
+  const _PeriodTile({required this.period, required this.daily, required this.selected, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    final on = Theme.of(context).colorScheme.onSurface;
+    final fg = selected ? Colors.white : on;
+    final soft = selected ? Colors.white.withValues(alpha: 0.85) : on.withValues(alpha: 0.65);
+    final [(_, before), (_, now)] = period.series(daily, count: 2);
+    return Semantics(
+      button: true,
+      selected: selected,
+      child: Card(
+        margin: EdgeInsets.zero,
+        color: selected ? NColors.nightEmerald : null,
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.all(12),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  period.label,
+                  style: TextStyle(color: fg, fontWeight: FontWeight.w800),
+                ),
+                Text(period.current, style: TextStyle(color: soft, fontSize: 12)),
+                const SizedBox(height: 4),
+                FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text(
+                    _n(now.views),
+                    style: TextStyle(color: fg, fontSize: 24, fontWeight: FontWeight.w900),
+                  ),
+                ),
+                Text('görülme', style: TextStyle(color: fg, fontSize: 12.5)),
+                Text(
+                  '${_n(now.clicks)} tıklama · ${_pct(now.rate)}',
+                  style: TextStyle(color: fg, fontSize: 12.5, fontWeight: FontWeight.w700),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  '${period.previous} ${_n(before.views)} görülme, ${_n(before.clicks)} tıklama',
+                  style: TextStyle(color: soft, fontSize: 11.5),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Seçili dönemin sayıları ve dönem dönem görülme çubukları.
+class _PeriodChart extends StatelessWidget {
+  final AdPeriod period;
+  final Map<String, AdCounts> daily;
+  final String selected;
+  final ValueChanged<String> onPick;
+  const _PeriodChart({required this.period, required this.daily, required this.selected, required this.onPick});
 
   @override
   Widget build(BuildContext context) {
     final muted = Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.65);
+    final small = TextStyle(color: muted, fontSize: 11.5);
+    final series = period.series(daily);
+    final c = period.sum(daily, selected);
     return Card(
       margin: EdgeInsets.zero,
       child: Padding(
-        padding: const EdgeInsets.fromLTRB(12, 12, 8, 12),
+        padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+            Text('${period.label} görülme (tüm reklamlar)', style: const TextStyle(fontWeight: FontWeight.w800)),
+            const SizedBox(height: 4),
             Text(
-              label,
-              style: TextStyle(color: muted, fontSize: 12),
+              '${period.name(selected)}: ${_n(c.views)} görülme, ${_n(c.clicks)} tıklama, ${_pct(c.rate)}',
+              style: const TextStyle(fontSize: 13),
+            ),
+            const SizedBox(height: 10),
+            SizedBox(
+              height: 110,
+              child: _Bars(series: series, selected: selected, onPick: onPick),
             ),
             const SizedBox(height: 4),
-            FittedBox(
-              fit: BoxFit.scaleDown,
-              child: Text(value, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900)),
+            Row(
+              children: [
+                Expanded(child: Text(period.name(series.first.$1), style: small)),
+                Expanded(
+                  child: Text(period.name(series.last.$1), style: small, textAlign: TextAlign.end),
+                ),
+              ],
             ),
+            const SizedBox(height: 4),
+            Text('Çubuğa dokununca o dönemin sayıları açılır.', style: small),
           ],
         ),
       ),
@@ -218,14 +303,21 @@ class _Tile extends StatelessWidget {
 class _AdCard extends StatelessWidget {
   final Ad ad;
   final AdStats stats;
-  final int days;
+  final AdPeriod period;
+  final String selected;
   final void Function(Ad ad, {required bool b}) onKeep;
-  const _AdCard({required this.ad, required this.stats, required this.days, required this.onKeep});
+  const _AdCard({
+    required this.ad,
+    required this.stats,
+    required this.period,
+    required this.selected,
+    required this.onKeep,
+  });
 
   @override
   Widget build(BuildContext context) {
     final muted = Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.6);
-    final t = stats.total;
+    final t = period.sum(stats.daily, selected);
     final ab = ad.hasAB || stats.b.views > 0;
     return Card(
       child: Padding(
@@ -256,18 +348,18 @@ class _AdCard extends StatelessWidget {
                 _metric('Oran', _pct(t.rate), muted),
               ],
             ),
-            if (days > 1 && stats.daily.isNotEmpty) ...[
+            if (stats.daily.isNotEmpty) ...[
               const SizedBox(height: 10),
-              Text('Günlük görülme', style: TextStyle(color: muted, fontSize: 11.5)),
+              Text('${period.label} görülme', style: TextStyle(color: muted, fontSize: 11.5)),
               const SizedBox(height: 4),
               SizedBox(
                 height: 44,
-                child: _DailyBars(daily: stats.daily, days: days),
+                child: _Bars(series: period.series(stats.daily), selected: selected),
               ),
             ],
             if (ab) ...[
               const Divider(height: 22),
-              const Text('A/B testi', style: TextStyle(fontWeight: FontWeight.w800)),
+              const Text('A/B testi (son 30 gün)', style: TextStyle(fontWeight: FontWeight.w800)),
               const SizedBox(height: 6),
               _abRow('A', stats.a, muted),
               _abRow('B', stats.b, muted),
@@ -352,40 +444,51 @@ class _AdCard extends StatelessWidget {
   }
 }
 
-/// Tek seri günlük görülme çubukları (son [days] gün, en çok 30 çubuk).
-class _DailyBars extends StatelessWidget {
-  final Map<String, AdCounts> daily;
-  final int days;
-  const _DailyBars({required this.daily, required this.days});
+/// Dönem dönem görülme çubukları; seçili dönem koyu çizilir.
+class _Bars extends StatelessWidget {
+  final List<(String, AdCounts)> series;
+  final String selected;
+  final ValueChanged<String>? onPick;
+  const _Bars({required this.series, required this.selected, this.onPick});
 
   @override
   Widget build(BuildContext context) {
-    final n = days.clamp(1, 30);
-    final today = DateTime.now().toUtc();
-    final values = [
-      for (var i = n - 1; i >= 0; i--)
-        daily[today.subtract(Duration(days: i)).toIso8601String().substring(0, 10)]?.views ?? 0,
-    ];
     final dark = Theme.of(context).brightness == Brightness.dark;
-    return CustomPaint(
+    final bars = CustomPaint(
       size: Size.infinite,
-      painter: _BarsPainter(values, bar: NColors.navy(dark), base: Theme.of(context).colorScheme.outlineVariant),
+      painter: _BarsPainter(
+        [for (final (_, c) in series) c.views],
+        selected: series.indexWhere((e) => e.$1 == selected),
+        bar: NColors.navy(dark),
+        base: Theme.of(context).colorScheme.outlineVariant,
+      ),
+    );
+    if (onPick == null) return bars;
+    return LayoutBuilder(
+      builder: (context, box) => GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTapUp: (d) =>
+            onPick!(series[(d.localPosition.dx * series.length / box.maxWidth).floor().clamp(0, series.length - 1)].$1),
+        child: bars,
+      ),
     );
   }
 }
 
 class _BarsPainter extends CustomPainter {
   final List<int> values;
+  final int selected;
   final Color bar;
   final Color base;
-  _BarsPainter(this.values, {required this.bar, required this.base});
+  _BarsPainter(this.values, {required this.selected, required this.bar, required this.base});
 
   @override
   void paint(Canvas canvas, Size size) {
     final top = values.fold(0, (a, b) => a > b ? a : b);
     const gap = 2.0;
     final w = (size.width - gap * (values.length - 1)) / values.length;
-    final p = Paint()..color = bar;
+    final strong = Paint()..color = bar;
+    final soft = Paint()..color = bar.withValues(alpha: 0.45);
     for (var i = 0; i < values.length; i++) {
       if (top == 0 || values[i] == 0) continue;
       final h = (size.height - 1) * values[i] / top;
@@ -397,12 +500,12 @@ class _BarsPainter extends CustomPainter {
           topLeft: Radius.circular(r),
           topRight: Radius.circular(r),
         ),
-        p,
+        i == selected ? strong : soft,
       );
     }
     canvas.drawLine(Offset(0, size.height - 0.5), Offset(size.width, size.height - 0.5), Paint()..color = base);
   }
 
   @override
-  bool shouldRepaint(_BarsPainter old) => old.values != values || old.bar != bar;
+  bool shouldRepaint(_BarsPainter old) => old.values != values || old.selected != selected || old.bar != bar;
 }

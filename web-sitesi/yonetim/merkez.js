@@ -818,29 +818,31 @@
       izinBak('emrgngr/sepetmix-ios').then(function (ok) { if (ok) { sakla('rm_sepet_anahtar', S.sepetAnahtar); S.izin.sepetmix = true; bildir('SepetMix bağlandı.'); } else { S.sepetAnahtar = onceki; bildir('Bu anahtarın SepetMix\'e yazma izni yok.', true); } cizSekme(); });
     };
   }
-  /** Kampanyanın proje proje ve gün gün sayıları (son n gün, en çok 30). null: o projenin sayısı buraya gelmiyor. */
-  function rapor(k, n) {
-    var gun = {}, projeler = {}, kisa = n && n < 30, bas = new Date(Date.now() - ((n || 30) - 1) * 864e5).toISOString().slice(0, 10);
+  // Sayaç günleri UTC tutar.
+  function sayacGunu(once) { return new Date(Date.now() - (once || 0) * 864e5).toISOString().slice(0, 10); }
+  function son30() { var bas = sayacGunu(29); return function (d) { return d >= bas; }; }
+  /** Kampanyanın proje proje ve gün gün sayıları. tut(gün): sayılacak günler; verilmezse son 30 gün. null: o projenin sayısı buraya gelmiyor. */
+  function rapor(k, tut) {
+    var gun = {}, projeler = {}, say = tut || son30();
     var sayac = function (idler) {
       var g = 0, t = 0;
       idler.forEach(function (id) {
         var o = S.ozet[id]; if (!o) return;
-        if (!kisa) { g += o.a.g + o.b.g; t += o.a.t + o.b.t; }
-        Object.keys(o.gunluk || {}).forEach(function (d) { if (d < bas) return; if (kisa) { g += o.gunluk[d].g; t += o.gunluk[d].t; } var x = gun[d] = gun[d] || { g: 0, t: 0 }; x.g += o.gunluk[d].g; x.t += o.gunluk[d].t; });
+        Object.keys(o.gunluk || {}).forEach(function (d) { var y = o.gunluk[d], x = gun[d] = gun[d] || { g: 0, t: 0 }; x.g += y.g; x.t += y.t; if (say(d)) { g += y.g; t += y.t; } });
       });
       return { g: g, t: t };
     };
     PROJELER.forEach(function (p) {
       if (p.tip === 'uygulama') projeler[p.id] = sayac(['k', 's', 't', 'h', 'm', 'n', 'o', 'q'].map(function (b) { return k.id + p.kod + b; }));
       else if (p.tip === 'site') projeler[p.id] = sayac(['b', 's', 'c', 'd', 'n', 'e'].map(function (b) { return 'w_' + k.id + p.kod + b; }));
-      else if (p.tip === 'sepetmix') projeler[p.id] = null;
-      else {
-        var c = { g: 0, t: 0 };
-        Object.keys(k.cook || {}).forEach(function (a) { k.cook[a].id.forEach(function (id) { var o = S.cookOzet[id]; if (o) { c.g += o.a.gor + o.b.gor; c.t += o.a.tik + o.b.tik; } }); });
-        projeler[p.id] = S.izin.cook && !kisa ? c : null;
-      }
+      else projeler[p.id] = p.tip === 'cook' && S.izin.cook && !tut ? cookSayi(k) : null; // Çook yalnız 30 günlük toplam verir
     });
     return { projeler: projeler, gun: gun };
+  }
+  function cookSayi(k) {
+    var c = { g: 0, t: 0 };
+    Object.keys(k.cook || {}).forEach(function (a) { k.cook[a].id.forEach(function (id) { var o = S.cookOzet[id]; if (o) { c.g += o.a.gor + o.b.gor; c.t += o.a.tik + o.b.tik; } }); });
+    return c;
   }
   function istat(k) {
     var r = rapor(k).projeler, top = { g: 0, t: 0 };
@@ -848,26 +850,71 @@
     return top;
   }
   function yuzde(t, g) { return g ? '%' + (100 * t / g).toLocaleString('tr-TR', { maximumFractionDigits: 1 }) : '—'; }
-  /** Son 30 günün çubukları. gun: {tarih: {g, t}} */
+  /** Seçili dönem, bütün sayfalarda ortaktır. anahtar boşsa içinde bulunulan dönem. */
+  var sec = { tip: 'gun', anahtar: '' };
+  function donem() {
+    var a = sec.anahtar || C.donemAnahtar(sec.tip, sayacGunu());
+    return { tip: sec.tip, anahtar: a, aralik: C.donemAdi(sec.tip, a), tut: function (g) { return C.donemAnahtar(sec.tip, g) === a; } };
+  }
+  function fark(x, y) {
+    if (!y) return '';
+    var f = Math.round(100 * (x - y) / y);
+    return f ? (f > 0 ? '▲ %' : '▼ %') + sayi(Math.abs(f)) : 'aynı';
+  }
+  /** Günlük, haftalık, aylık ve yıllık toplam kartları; dokununca o dönem açılır. */
+  function donemKartlari(gun) {
+    return '<div class="rm-donemler" role="group" aria-label="Dönem">' + C.DONEMLER.map(function (d) {
+      var l = C.donemDizi(gun, d.id, sayacGunu(), 2), x = l[1], y = l[0];
+      return '<button type="button" class="rm-donem" data-donem="' + d.id + '" aria-pressed="' + (d.id === sec.tip) + '"><span class="ust"><b>' + d.ad + '</b><small>' + d.bu + '</small></span><strong>' + sayi(x.g) + '</strong><span>görülme</span><span><b>' + sayi(x.t) + '</b> tıklama · ' + yuzde(x.t, x.g) + '</span><small>' + d.once + ' ' + sayi(y.g) + ' görülme, ' + sayi(y.t) + ' tıklama</small></button>';
+    }).join('') + '</div>';
+  }
+  /** Geçmiş bir çubuk seçiliyse o dönemin sayıları, bir öncekiyle karşılaştırmalı. (İçinde bulunulan dönem zaten kartta yazar.) */
+  function donemToplami(gun) {
+    if (!sec.anahtar) return '';
+    var d = donem(), l = C.donemDizi(gun, d.tip, sayacGunu(), 40), i = l.map(function (x) { return x.anahtar; }).indexOf(d.anahtar), x = l[i], y = l[i - 1];
+    var alt = function (a) { var f = fark(x[a], y[a]); return '<small>önceki: ' + sayi(y[a]) + (f ? ' · ' + f : '') + '</small>'; };
+    return '<div class="rm-donembas"><h2 class="rm-h2">' + d.aralik + '</h2><button class="btn ghost" type="button" data-cubuk="' + l[l.length - 1].anahtar + '">' + C.donemBul(d.tip).bu + ' için göster</button></div>' +
+      '<div class="ry-kpiler"><div class="ry-kpi"><span>Görülme</span><b>' + sayi(x.g) + '</b>' + alt('g') + '</div><div class="ry-kpi"><span>Tıklama</span><b>' + sayi(x.t) + '</b>' + alt('t') + '</div><div class="ry-kpi"><span>Tıklama oranı</span><b>' + yuzde(x.t, x.g) + '</b><small>tıklama / görülme</small></div></div>';
+  }
+  /** Dönem dönem çubuklar; çubuğa dokununca o dönemin sayıları açılır. gun: {tarih: {g, t}} */
   function grafik(gun, alan, ad) {
-    var gunler = [];
-    for (var i = 29; i >= 0; i--) { var d = new Date(Date.now() - i * 864e5).toISOString().slice(0, 10); gunler.push({ d: d, v: gun[d] || { g: 0, t: 0 } }); } // sayaç günleri UTC tutar
-    var en = Math.max.apply(null, gunler.map(function (x) { return x.v[alan]; }));
-    return '<figure class="rm-grafik"><figcaption><b>Günlük ' + ad + '</b><span>en yüksek ' + sayi(en) + '</span></figcaption><div class="rm-cubuklar">' + gunler.map(function (x) {
-      var yazi = trTarih(x.d) + ': ' + sayi(x.v[alan]) + ' ' + ad;
-      return '<span tabindex="0" data-ipucu="' + yazi + '" aria-label="' + yazi + '"><i style="height:' + (en ? 100 * x.v[alan] / en : 0) + '%"></i></span>';
-    }).join('') + '</div><div class="rm-eksen"><span>' + trTarih(gunler[0].d) + '</span><span>' + trTarih(gunler[29].d) + '</span></div></figure>';
+    var d = donem(), l = C.donemDizi(gun, d.tip, sayacGunu()), en = Math.max.apply(null, l.map(function (x) { return x[alan]; }));
+    return '<figure class="rm-grafik"><figcaption><b>' + C.donemBul(d.tip).ad + ' ' + ad + '</b><span>en yüksek ' + sayi(en) + '</span></figcaption><div class="rm-cubuklar">' + l.map(function (x, i) {
+      var yazi = x.ad + ': ' + sayi(x[alan]) + ' ' + ad, yer = i < l.length / 4 ? ' sol' : i >= l.length * 3 / 4 ? ' sag' : '';
+      return '<button type="button" class="rm-cubuk' + yer + '" data-cubuk="' + x.anahtar + '" aria-pressed="' + (x.anahtar === d.anahtar) + '" data-ipucu="' + yazi + '" aria-label="' + yazi + '"><i style="height:' + (en ? 100 * x[alan] / en : 0) + '%"></i></button>';
+    }).join('') + '</div><div class="rm-eksen"><span>' + l[0].ad + '</span><span>' + l[l.length - 1].ad + '</span></div></figure>';
+  }
+  /** Dönem kartlarını ve çubukları dinler; ciz sayfayı yeniden çizer. Odak yerinde kalır. */
+  function donemBagla(kap, ciz) {
+    $$('[data-donem], [data-cubuk]', kap).forEach(function (b) {
+      b.onclick = function () {
+        var s = b.dataset.donem ? '[data-donem="' + b.dataset.donem + '"]' : '[data-cubuk="' + b.dataset.cubuk + '"]', sira = $$(s, kap).indexOf(b);
+        if (b.dataset.donem) sec = { tip: b.dataset.donem, anahtar: '' };
+        else sec = { tip: sec.tip, anahtar: b.dataset.cubuk === C.donemAnahtar(sec.tip, sayacGunu()) ? '' : b.dataset.cubuk };
+        ciz(); var y = $$(s, kap)[sira] || $('[data-donem="' + sec.tip + '"]', kap); if (y) y.focus({ preventScroll: true });
+      };
+    });
+  }
+  /** Çook ve SepetMix dönem dönem sayı vermez; Çook'un 30 günlük toplamı ayrıca yazılır. */
+  function sayisizNot(p, cook) {
+    if (p.tip === 'sepetmix') return 'Sayıları SepetMix\'in kendi panelinde görünür';
+    return cook ? 'Son 30 gün: ' + sayi(cook.g) + ' görülme, ' + sayi(cook.t) + ' tıklama. Çook yalnız bu toplamı verir' : 'Çook\'a giriş yapınca görünür';
   }
   function raporAc(k) {
-    var r = rapor(k), top = istat(k), m = $('#modal');
-    var var_ = PROJELER.filter(function (p) { return (k.hedefler[p.id] || []).length; });
+    var m = $('#modal'), var_ = PROJELER.filter(function (p) { return (k.hedefler[p.id] || []).length; }), cook = S.izin.cook ? cookSayi(k) : null;
     m.hidden = false; document.body.style.overflow = 'hidden';
-    m.innerHTML = '<div class="ry-cekmece rm-cekmece" style="width:min(720px,100%)"><div class="ry-cekmece-bas"><div><h2>' + esc(k.ad) + '</h2><span class="ry-ipucu">Son 30 günün raporu</span></div><button class="ry-ikon" type="button" data-kapat aria-label="Kapat">✕</button></div><div class="ry-form">' +
-      '<div class="ry-kpiler"><div class="ry-kpi"><span>Görülme</span><b>' + sayi(top.g) + '</b></div><div class="ry-kpi"><span>Tıklama</span><b>' + sayi(top.t) + '</b></div><div class="ry-kpi"><span>Tıklama oranı</span><b>' + yuzde(top.t, top.g) + '</b></div></div>' +
-      '<table class="ry-tablo rm-rapor"><thead><tr><th>Proje</th><th class="sayi">Görülme</th><th class="sayi">Tıklama</th><th class="sayi">Oran</th></tr></thead><tbody>' + var_.map(function (p) { var x = r.projeler[p.id]; return '<tr><td><span class="rm-yer" style="--renk:' + p.renk + '">' + esc(p.ad) + '</span></td>' + (x ? '<td class="sayi">' + sayi(x.g) + '</td><td class="sayi">' + sayi(x.t) + '</td><td class="sayi">' + yuzde(x.t, x.g) + '</td>' : '<td colspan="3" class="rm-yok">' + (p.tip === 'sepetmix' ? 'SepetMix\'in kendi panelinde görünür' : 'Çook\'a giriş yapınca görünür') + '</td>') + '</tr>'; }).join('') + '</tbody></table>' +
-      grafik(r.gun, 'g', 'görülme') + grafik(r.gun, 't', 'tıklama') + '<p class="ry-ipucu">Günlük grafikler Netice uygulamalarını ve neticeoptik.com\'u kapsar; Çook yalnız toplam verir.</p></div></div>';
-    $('[data-kapat]', m).onclick = function () { m.hidden = true; m.innerHTML = ''; document.body.style.overflow = ''; };
+    m.innerHTML = '<div class="ry-cekmece rm-cekmece" style="width:min(820px,100%)"><div class="ry-cekmece-bas"><div><h2>' + esc(k.ad) + '</h2><span class="ry-ipucu">Reklamın raporu</span></div><button class="ry-ikon" type="button" data-kapat aria-label="Kapat">✕</button></div><div class="ry-form" id="rapor-ic"></div></div>';
+    $('[data-kapat]', m).onclick = function () { m.hidden = true; m.innerHTML = ''; document.body.style.overflow = ''; cizSekme(); };
+    var kap = $('#rapor-ic', m);
+    (function ciz() {
+      var r = rapor(k, donem().tut);
+      kap.innerHTML = donemKartlari(r.gun) + donemToplami(r.gun) + grafik(r.gun, 'g', 'görülme') + grafik(r.gun, 't', 'tıklama') +
+        '<table class="ry-tablo rm-rapor"><thead><tr><th>Proje</th><th class="sayi">Görülme</th><th class="sayi">Tıklama</th><th class="sayi">Oran</th></tr></thead><tbody>' + var_.map(function (p) { var x = r.projeler[p.id]; return '<tr><td><span class="rm-yer" style="--renk:' + p.renk + '">' + esc(p.ad) + '</span></td>' + (x ? '<td class="sayi">' + sayi(x.g) + '</td><td class="sayi">' + sayi(x.t) + '</td><td class="sayi">' + yuzde(x.t, x.g) + '</td>' : '<td colspan="3" class="rm-yok">' + sayisizNot(p, cook) + '</td>') + '</tr>'; }).join('') + '</tbody></table>' +
+        '<p class="ry-ipucu">' + DONEM_NOTU + '</p>';
+      donemBagla(kap, ciz);
+    })();
   }
+  var DONEM_NOTU = 'Kartlar ve grafikler Netice uygulamalarını ve neticeoptik.com\'u kapsar. Hafta pazartesi başlar. Çubuğa dokununca o dönemin sayıları açılır.';
   // ---------- Toplu seçim ----------
   function tumuKutusu() { return '<input type="checkbox" data-tumu aria-label="Hepsini seç">'; }
   function secKutusu(id, ad) { return '<td class="rm-sec"><label><input type="checkbox" data-sec="' + esc(id) + '" aria-label="' + esc(ad) + ' reklamını seç"></label></td>'; }
@@ -1101,7 +1148,7 @@
     var k = r.merkez && (S.merkez.kampanyalar || []).filter(function (x) { return p.tip === 'cook' ? Object.keys(x.cook || {}).some(function (a) { return x.cook[a].id.indexOf(r.id) >= 0; }) : x.id === C.kampanyaKimligi(r.id); })[0];
     if (k) Onizle.kampanya(k, null, { p: p.id, alan: alan }); else Onizle.eski(p, r, alan);
   }
-  var M = { C: C, S: S, PROJELER: PROJELER, $: $, $$: $$, esc: esc, sayi: sayi, bugun: bugun, trTarih: trTarih, proje: proje, nisan: nisan, bildir: bildir, slaytKur: slaytKur, fotoHazirla: fotoHazirla, fotoAc: fotoAc, projeKayitlari: projeKayitlari, rapor: rapor, raporAc: raporAc, grafik: grafik, yeniBasvuru: yeniBasvuru, yenidenDene: yenidenDene, duzenleyici: duzenleyici, kayitOnizle: kayitOnizle, sekmeAc: sekmeAc };
+  var M = { C: C, S: S, PROJELER: PROJELER, $: $, $$: $$, esc: esc, sayi: sayi, bugun: bugun, trTarih: trTarih, proje: proje, nisan: nisan, bildir: bildir, slaytKur: slaytKur, fotoHazirla: fotoHazirla, fotoAc: fotoAc, projeKayitlari: projeKayitlari, rapor: rapor, raporAc: raporAc, grafik: grafik, yuzde: yuzde, donem: donem, son30: son30, donemKartlari: donemKartlari, donemToplami: donemToplami, donemBagla: donemBagla, sayisizNot: sayisizNot, DONEM_NOTU: DONEM_NOTU, yeniBasvuru: yeniBasvuru, yenidenDene: yenidenDene, duzenleyici: duzenleyici, kayitOnizle: kayitOnizle, sekmeAc: sekmeAc };
   var Onizle = M.onizle = window.MerkezOnizle(M), SablonForm = window.MerkezSablonForm(M), Panel = window.MerkezPanel(M);
 
   // ---------- Açılış ----------
@@ -1114,7 +1161,7 @@
     var isler = [izinBak(C.DEPO).then(function (ok) { ['netice', 'sinav', 'kolluk', 'site'].forEach(function (x) { S.izin[x] = ok; }); }), izinBak('emrgngr/sepetmix-ios').then(function (ok) { S.izin.sepetmix = ok; })];
     PROJELER.forEach(function (p) { if (p.dosya) isler.push(dosyaOku(p.depo, p.dosya).then(function (d) { S.listeler[p.id] = d.veri; }).catch(hata)); });
     isler.push(cookListe().catch(hata).then(function () { S.izin.cook = !!S.cookJeton; if (S.cookJeton) return cook('istatistik', { gun: 30 }).then(function (j) { (j.istatistik || []).forEach(function (x) { S.cookOzet[x.id] = x; }); }).catch(hata); }));
-    isler.push(fetch(SAYAC + '/ozet?gun=30', { headers: { Authorization: 'Bearer ' + S.anahtar } }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { S.ozet = j.reklamlar || {}; }).catch(hata));
+    isler.push(fetch(SAYAC + '/ozet?gun=1100', { headers: { Authorization: 'Bearer ' + S.anahtar } }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { S.ozet = j.reklamlar || {}; }).catch(hata));
     isler.push(basvuruAl());
     isler.forEach(function (i) { i.then(function () { if ($('#modal').hidden && !Onizle.acik() && !(document.activeElement && document.activeElement.closest('#icerik form, #icerik input, #icerik select'))) cizSekme(); }); });
   }
