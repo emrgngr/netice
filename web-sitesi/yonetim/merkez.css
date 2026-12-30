@@ -321,3 +321,9 @@
 .rm-oge-resim i { position: absolute; left: 4px; bottom: 4px; padding: 1px 6px; border-radius: 6px; background: rgba(0, 0, 0, .7); color: #fff; font-size: 11px; font-weight: 700; font-style: normal; }
 .rm-oge-alan { display: grid; gap: 6px; min-width: 0; }
 .rm-oge-alan input { width: 100%; min-width: 0; }
+.rm-oge-yer { grid-column: 1 / -1; display: grid; gap: 6px; font-size: .84rem; }
+.rm-oge-gider { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.rm-oge-gider button { flex: none; }
+.rm-oge-yer small { color: var(--muted); font-size: .78rem; }
+.rm-oge-olcu { display: flex; flex-wrap: wrap; gap: 6px; }
+.rm-oge-olcu .ry-cip { padding: 8px 11px; font-size: .8rem; }

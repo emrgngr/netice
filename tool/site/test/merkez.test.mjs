@@ -199,3 +199,27 @@ test('istatistik dönemleri takvime göre gruplanır', () => {
   assert.equal(C.donemAdi('hafta', '2026-12-14'), '14 Aralık – 20 Aralık 2026');
   assert.equal(C.donemAdi('ay', '2026-12'), 'Aralık 2026');
 });
+
+test('toplu eklemede her dosya boyutuna uyan yerlere gider', () => {
+  const hedefler = Object.fromEntries(P.map((x) => [x.id, C.herOlcudenYer(x)]));
+  for (const x of P) assert.ok(x.onerilen.every((id) => hedefler[x.id].includes(id) || C.alanBul(x, id)?.kilit !== ''), x.id);
+  const k = { ...C.yeniKampanya(), boyutla: true, hedefler };
+  const oge = (en, boy, tur = 'gorsel', yerler) => ({ ad: 'R', baglanti: '', tur, asil: [{ en, boy, boyut: 1000, saniye: 10 }], uyar: {}, yerler });
+  const secili = (o, kk = k) => C.ogeOlculeri(kk, o, P).filter((x) => x.secili).map((x) => x.olcu);
+  assert.deepEqual(secili(oge(1920, 1080)), ['16x9', '2x1']);
+  assert.deepEqual(secili(oge(1200, 240)), ['5x1', '4x1']);
+  assert.deepEqual(secili(oge(1080, 1920)), ['9x16']);
+  assert.deepEqual(secili(oge(1080, 1080)), ['5x4', '4x5']);
+  assert.deepEqual(secili(oge(1080, 1920, 'video')), ['9x16']);
+  // Uyan yer yoksa en yakını; elle seçim her zaman üstündür.
+  const kart = { ...k, hedefler: { netice: ['ana_sayfa/kart', 'ana_sayfa/serit'] } };
+  assert.deepEqual(secili(oge(1080, 1920), kart), ['16x9']);
+  assert.deepEqual(secili(oge(1080, 1920, 'gorsel', { '16x9': false, '5x1': true }), kart), ['5x1']);
+  assert.deepEqual(secili(oge(1080, 1920), { ...kart, boyutla: false }), ['16x9', '5x1']);
+  const [yatay, serit] = C.topluKur(kart, [oge(1280, 720), oge(1200, 240)], P);
+  assert.deepEqual([yatay.hedefler.netice, serit.hedefler.netice], [['ana_sayfa/kart'], ['ana_sayfa/serit']]);
+  assert.ok(!('boyutla' in yatay));
+  assert.deepEqual(C.gerekenOlculer(serit, P), ['5x1']);
+  const h = C.topluHata({ ...kart, baglanti: 'https://ornek.com/' }, [oge(1280, 720), oge(1200, 240, 'gorsel', { '5x1': false })], P);
+  assert.deepEqual(h, ['2. reklam (R): En az bir projede yer seçin.']);
+});

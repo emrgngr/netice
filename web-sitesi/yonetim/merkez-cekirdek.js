@@ -264,20 +264,45 @@
 
   // ---------- Toplu ekleme ----------
   var TOPLU_SINIR = 20;
-  /** Ortak ayarlar (k) + dosyalar → her dosya için bağımsız kampanya. ogeler: [{ad, baglanti, tur, asil, uyar}] */
-  function topluKur(k, ogeler) {
-    var idler = {}, ortak = Object.assign({}, k); delete ortak.asil; // asil tarayıcı nesneleri taşır, kopyalanmaz
+  var BOYUT_PAYI = 0.3; // bu kadar şekil farkında görüntünün en az dörtte üçü yerine sığar
+  /** Dosyanın seçili yerlerdeki ölçüleri: [{olcu, say, uygun, secili}]. Uygun olan işaretlenir, hiçbiri uymuyorsa en yakını;
+   *  oge.yerler {ölçü: evet/hayır} kullanıcının değiştirdikleridir. k.boyutla kapalıysa hepsi seçilidir. */
+  function ogeOlculeri(k, oge, ps) {
+    var y = Object.assign({}, k, { tur: oge.tur, asil: oge.asil }), say = {}, r = oge.asil[0].en / oge.asil[0].boy;
+    ps.forEach(function (p) { (k.hedefler[p.id] || []).forEach(function (id) { var a = alanBul(p, id), o = a && alanOlcu(y, p, a); if (o) say[o] = (say[o] || 0) + 1; }); });
+    var l = Object.keys(OLCULER).filter(function (o) { return say[o]; }).map(function (o) { var f = fark(r, OLCULER[o].en / OLCULER[o].boy); return { olcu: o, say: say[o], fark: f, uygun: f <= BOYUT_PAYI }; });
+    var en = l.some(function (x) { return x.uygun; }) ? -1 : Math.min.apply(null, l.map(function (x) { return x.fark; }));
+    l.forEach(function (x) { var elle = (oge.yerler || {})[x.olcu]; x.secili = !k.boyutla || (elle == null ? x.uygun || x.fark === en : elle); });
+    return l;
+  }
+  /** Seçili yerlerden bu dosyanın gideceği yerler. */
+  function ogeHedefleri(k, oge, ps) {
+    var y = Object.assign({}, k, { tur: oge.tur, asil: oge.asil }), var_ = {}, h = {};
+    ogeOlculeri(k, oge, ps).forEach(function (x) { var_[x.olcu] = x.secili; });
+    ps.forEach(function (p) { h[p.id] = (k.hedefler[p.id] || []).filter(function (id) { var a = alanBul(p, id); return a && var_[alanOlcu(y, p, a)]; }); });
+    return h;
+  }
+  /** Önerilen yerler + önerilende bulunmayan her ölçüden birer yer: karışık boydaki dosyaların her birine yer kalsın. */
+  function herOlcudenYer(p) {
+    var l = p.onerilen.filter(function (id) { var a = alanBul(p, id); return a && !a.kilit; }), var_ = {};
+    l.forEach(function (id) { var_[alanBul(p, id).olcu] = 1; });
+    p.alanlar.forEach(function (a) { if (!a.kilit && !var_[a.olcu]) { var_[a.olcu] = 1; l.push(a.id); } });
+    return l;
+  }
+  /** Ortak ayarlar (k) + dosyalar → her dosya için bağımsız kampanya. ogeler: [{ad, baglanti, tur, asil, uyar, yerler}] */
+  function topluKur(k, ogeler, ps) {
+    var idler = {}, ortak = Object.assign({}, k); delete ortak.boyutla; delete ortak.asil; // asil tarayıcı nesneleri taşır, kopyalanmaz
     return ogeler.map(function (o) {
       var y = Object.assign(yeniKampanya(), JSON.parse(JSON.stringify(ortak))), id = yeniKimlik();
       while (idler[id]) id = yeniKimlik();
       idler[id] = 1;
-      return Object.assign(y, { id: id, ad: o.ad, tur: o.tur, asil: o.asil.slice(), uyar: JSON.parse(JSON.stringify(o.uyar || {})), baglanti: o.baglanti || k.baglanti, dosya: {}, imza: {}, poster: '', cook: {}, sonuc: {} });
+      return Object.assign(y, { id: id, ad: o.ad, tur: o.tur, asil: o.asil.slice(), uyar: JSON.parse(JSON.stringify(o.uyar || {})), baglanti: o.baglanti || k.baglanti, dosya: {}, imza: {}, poster: '', cook: {}, sonuc: {} }, k.boyutla ? { hedefler: ogeHedefleri(k, o, ps) } : {});
     });
   }
   /** Bütün dosyalarda aynı olan hata bir kez, dosyaya özel olan reklamın adıyla yazılır. */
   function topluHata(k, ogeler, ps) {
     if (!ogeler.length) return ['En az bir görsel ya da video seçin.'].concat(hataBul(Object.assign({}, k, { ad: 'x', asil: [{ en: 1, boy: 1 }], tur: 'gorsel' }), ps));
-    var l = topluKur(k, ogeler).map(function (x) { return hataBul(x, ps); }), ortak = l[0].filter(function (h) { return l.every(function (y) { return y.indexOf(h) >= 0; }); }), out = ortak.slice();
+    var l = topluKur(k, ogeler, ps).map(function (x) { return hataBul(x, ps); }), ortak = l[0].filter(function (h) { return l.every(function (y) { return y.indexOf(h) >= 0; }); }), out = ortak.slice();
     l.forEach(function (y, i) { y.forEach(function (h) { if (ortak.indexOf(h) < 0) out.push((i + 1) + '. reklam' + (ogeler[i].ad ? ' (' + ogeler[i].ad + ')' : '') + ': ' + h); }); });
     return out;
   }
@@ -496,7 +521,7 @@
   kok.ReklamCekirdek = {
     DONEMLER: DONEMLER, donemBul: donemBul, donemAnahtar: donemAnahtar, donemAdi: donemAdi, donemDizi: donemDizi,
     parcalar: parcalar, yerSayisi: yerSayisi,
-    TOPLU_SINIR: TOPLU_SINIR, topluKur: topluKur, topluHata: topluHata, topluUygula: topluUygula, topluListe: topluListe, seritKilitli: seritKilitli,
+    TOPLU_SINIR: TOPLU_SINIR, topluKur: topluKur, ogeOlculeri: ogeOlculeri, ogeHedefleri: ogeHedefleri, herOlcudenYer: herOlcudenYer, topluHata: topluHata, topluUygula: topluUygula, topluListe: topluListe, seritKilitli: seritKilitli,
     OLCULER: OLCULER, GECISLER: GECISLER, VIDEO_MODLARI: VIDEO_MODLARI, ODAKLAR: ODAKLAR, ONCELIKLER: ONCELIKLER, secenek: secenek, alanOlcu: alanOlcu, sayfaBandi: sayfaBandi, slaytBaglantisi: slaytBaglantisi, videoModu: videoModu, DEPO: DEPO, DAL: DAL, RAW: RAW, MERKEZ_DOSYA: MERKEZ_DOSYA, MERKEZ_MEDYA: MERKEZ_MEDYA, KID: KID,
     projeler: projeler, alanBul: alanBul, yeniKampanya: yeniKampanya, kampanyaKimligi: kampanyaKimligi, gerekenOlculer: gerekenOlculer,
     enUygun: enUygun, hataBul: hataBul, kayitlar: kayitlar, listeAdi: listeAdi, listeyeIsle: listeyeIsle, merkezeIsle: merkezeIsle, durum: durum,

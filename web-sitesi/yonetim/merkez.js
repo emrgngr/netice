@@ -440,9 +440,10 @@
     var k = asil ? kopya(asil) : Object.assign(C.yeniKampanya(), basla || {});
     var m = $('#modal'), acik = {}, ak = 0; // ak: 0 ana içerik, 1 ikinci içerik
     var ogeler = [], os = 0; // toplu eklemede dosyalar {ad, baglanti, tur, asil, uyar} ve önizlenen dosyanın sırası
+    if (toplu) k.boyutla = true; // her dosya, seçili yerlerden boyutuna uyanlara gider
     if (basla) PROJELER.forEach(function (p) { if ((k.hedefler[p.id] || []).length && Object.keys(k.hedefler).length === 1) acik[p.id] = true; });
     function ic() { return ak && k.diger ? k.diger : k; } // düzenlenen içerik
-    function parca() { return C.parcalar(k)[k.diger ? ak : 0]; } // aynı içerik, yalnız kendi yerleriyle
+    function parca() { return toplu && ogeler[os] ? Object.assign({}, k, { hedefler: C.ogeHedefleri(k, ogeler[os], PROJELER) }) : C.parcalar(k)[k.diger ? ak : 0]; } // aynı içerik, yalnız kendi yerleriyle
     function icAd(n) { var t = [k.tur, k.diger && k.diger.tur], ad = { gorsel: 'Görsel', slider: 'Slider', video: 'Video' }; return (t[0] === t[1] ? (n + 1) + '. ' : '') + ad[t[n]]; }
     /** Yüklenmemiş dosyalarla da önizleme: ölçüler tarayıcıda çizilir. */
     async function canliDosya(x, o) {
@@ -471,13 +472,40 @@
       var o = ogeler[os];
       k.tur = o ? o.tur : 'gorsel'; k.asil = o ? o.asil : []; k.uyar = o ? o.uyar : {}; k.ad = o ? o.ad : '';
     }
+    function oneri(p) { return toplu && k.boyutla ? C.herOlcudenYer(p) : onerilenYerler(p); }
+    function sekil(a) { var r = a.en / a.boy; return a.en + '×' + a.boy + ' · ' + (r > 2.2 ? 'ince uzun' : r > 1.1 ? 'yatay' : r > 0.9 ? 'kare' : 'dikey'); }
+    /** Dosyanın gideceği ölçüler: işaretliler otomatik gelir, dokununca değişir. */
+    function ogeYerHtml(o, i) {
+      var l = C.ogeOlculeri(k, o, PROJELER), bas = '<small>' + sekil(o.asil[0]) + '</small>';
+      if (!k.boyutla) return bas;
+      if (!l.length) return bas + '<small>Yerleri 3. bölümde seçince bu dosyaya uyanlar burada işaretlenir.</small>';
+      var h = C.ogeHedefleri(k, o, PROJELER), disi = PROJELER.filter(function (p) { return (k.hedefler[p.id] || []).length && !h[p.id].length; }).map(function (p) { return esc(p.ad); });
+      var not = l.some(function (x) { return x.uygun; }) ? '' : 'Boyutuna tam uyan yer seçili değil, en yakını işaretlendi.';
+      var gider = l.filter(function (x) { return x.secili; }).map(function (x) { return C.OLCULER[x.olcu].ad + ' (' + x.say + ' yer)'; }).join(', ');
+      return bas + '<span class="rm-oge-gider"><span>' + (gider ? 'Gideceği: <b>' + gider + '</b>' : '<b>Yer seçilmedi</b>') + '</span><button type="button" class="rm-bag" data-oge-ac="' + i + '" aria-expanded="' + !!o.acik + '">' + (o.acik ? 'Tamam' : 'Değiştir') + '</button></span>' + (!o.acik ? '' : '<div class="rm-oge-olcu" role="group" aria-label="' + (i + 1) + '. reklamın gideceği yerler">' + l.map(function (x) { return '<button type="button" class="ry-cip" data-oge-olcu="' + x.olcu + '" data-i="' + i + '" aria-pressed="' + x.secili + '">' + C.OLCULER[x.olcu].ad + '<span class="n">' + x.say + '</span></button>'; }).join('') + '</div>') + (not ? '<small>' + not + '</small>' : '') + (disi.length ? '<small>Boyutuna uyan yeri olmadığı için gitmeyeceği: ' + disi.join(', ') + '</small>' : '');
+    }
+    /** 3. bölümdeki yerler değişince dosyaların uygun yerleri de değişir; yazı kutularına dokunulmaz. */
+    function ogeYerleriCiz() {
+      if (!toplu) return;
+      $$('[data-oge-yer]', m).forEach(function (el) { el.innerHTML = ogeYerHtml(ogeler[+el.dataset.ogeYer], +el.dataset.ogeYer); });
+      $$('[data-oge-ac]', m).forEach(function (b) { b.onclick = function () { var i = b.dataset.ogeAc; ogeler[+i].acik = !ogeler[+i].acik; ogeYerleriCiz(); $('[data-oge-ac="' + i + '"]', m).focus({ preventScroll: true }); }; });
+      $$('[data-oge-olcu]', m).forEach(function (b) {
+        b.onclick = function () {
+          var i = +b.dataset.i, o = ogeler[i], q = '[data-oge-olcu="' + b.dataset.ogeOlcu + '"][data-i="' + i + '"]';
+          o.yerler = o.yerler || {}; o.yerler[b.dataset.ogeOlcu] = b.getAttribute('aria-pressed') !== 'true';
+          if (i === os) { ogeYerleriCiz(); onizle(); } else { os = i; topluYenile(); }
+          var y = $(q, m); if (y) y.focus({ preventScroll: true });
+        };
+      });
+    }
     function topluCiz() {
       var kap = $('#asil', m), yer = kap.querySelector('.rm-ogeler'), kay = yer ? yer.scrollTop : 0;
       kap.innerHTML = '<label class="rm-birak" id="birak"><b>' + (ogeler.length ? 'Dosya ekleyin' : 'Görselleri ve videoları seçin') + '</b><span>Birlikte en çok ' + C.TOPLU_SINIR + ' dosya seçebilirsiniz (görsel: JPG, PNG, WebP; video: MP4). Her dosya ayrı bir reklam olur.</span><input type="file" id="dosyalar" accept="image/jpeg,image/png,image/webp,video/mp4" multiple hidden></label>' +
         (ogeler.length ? '<div class="rm-ogeler">' + ogeler.map(function (o, i) {
           var a = o.asil[0], u = esc(kaynakUrl(a)), n = (i + 1) + '. reklamın ';
-          return '<div class="rm-oge' + (i === os ? ' secili' : '') + '"><button class="rm-oge-resim" type="button" data-oge="' + i + '" aria-pressed="' + (i === os) + '" aria-label="' + n + 'önizlemesini göster">' + (o.tur === 'video' ? '<video src="' + u + '" muted playsinline preload="metadata"></video><i>Video</i>' : '<img src="' + u + '" alt="">') + '</button><div class="rm-oge-alan"><input data-oge-ad="' + i + '" maxlength="80" aria-label="' + n + 'adı" placeholder="Reklamın adı" value="' + esc(o.ad) + '"><input data-oge-bag="' + i + '" inputmode="url" aria-label="' + n + 'bağlantısı" placeholder="Ayrı bağlantı" value="' + esc(o.baglanti) + '"></div><button class="ry-ikon" type="button" data-oge-sil="' + i + '" aria-label="' + n + 'dosyasını kaldır">✕</button></div>';
+          return '<div class="rm-oge' + (i === os ? ' secili' : '') + '"><button class="rm-oge-resim" type="button" data-oge="' + i + '" aria-pressed="' + (i === os) + '" aria-label="' + n + 'önizlemesini göster">' + (o.tur === 'video' ? '<video src="' + u + '" muted playsinline preload="metadata"></video><i>Video</i>' : '<img src="' + u + '" alt="">') + '</button><div class="rm-oge-alan"><input data-oge-ad="' + i + '" maxlength="80" aria-label="' + n + 'adı" placeholder="Reklamın adı" value="' + esc(o.ad) + '"><input data-oge-bag="' + i + '" inputmode="url" aria-label="' + n + 'bağlantısı" placeholder="Ayrı bağlantı" value="' + esc(o.baglanti) + '"></div><button class="ry-ikon" type="button" data-oge-sil="' + i + '" aria-label="' + n + 'dosyasını kaldır">✕</button><div class="rm-oge-yer" data-oge-yer="' + i + '"></div></div>';
         }).join('') + '</div><span class="ry-ipucu">Resme dokununca o reklamın önizlemesi görünür. Ayrı bağlantıyı boş bırakırsanız ortak bağlantı kullanılır.</span>' : '');
+      ogeYerleriCiz();
       yer = kap.querySelector('.rm-ogeler'); if (yer) yer.scrollTop = kay;
       var b = $('#birak', m);
       async function al(liste) {
@@ -636,13 +664,13 @@
       return h;
     }
     function hedefCiz() {
-      $('#hedefler', m).innerHTML = hedefHtml();
+      $('#hedefler', m).innerHTML = hedefHtml(); ogeYerleriCiz();
       $$('.rm-hedef', m).forEach(function (el) {
         var p = proje(el.dataset.proje);
         var koy = function (l) { k.hedefler[p.id] = l; hedefCiz(); onizle(); };
-        $('[data-proje-sec]', el).onchange = function (e) { koy(e.target.checked ? onerilenYerler(p) : []); };
+        $('[data-proje-sec]', el).onchange = function (e) { koy(e.target.checked ? oneri(p) : []); };
         $('[data-ac]', el).onclick = function () { acik[p.id] = !acik[p.id]; hedefCiz(); };
-        $$('[data-hizli]', el).forEach(function (b) { b.onclick = function () { koy(b.dataset.hizli === 'oneri' ? onerilenYerler(p) : b.dataset.hizli === 'yok' ? [] : p.alanlar.filter(function (a) { return !a.kilit; }).map(function (a) { return a.id; })); }; });
+        $$('[data-hizli]', el).forEach(function (b) { b.onclick = function () { koy(b.dataset.hizli === 'oneri' ? oneri(p) : b.dataset.hizli === 'yok' ? [] : p.alanlar.filter(function (a) { return !a.kilit; }).map(function (a) { return a.id; })); }; });
         $$('[data-ic-yer]', el).forEach(function (b) { b.onclick = function () { var kay = $('.ry-secim', el).scrollTop; yerIcerigiYaz(p, b.dataset.icYer, +b.dataset.n); hedefCiz(); onizle(); var y = $('[data-proje="' + p.id + '"] .ry-secim', m); if (y) y.scrollTop = kay; }; });
         $$('[data-hepsi-ic]', el).forEach(function (b) { b.onclick = function () { (k.hedefler[p.id] || []).forEach(function (id) { yerIcerigiYaz(p, id, +b.dataset.hepsiIc); }); hedefCiz(); onizle(); }; });
         $$('[data-alan]', el).forEach(function (c) {
@@ -689,7 +717,7 @@
       '<section class="ry-bolum"><h3><i>2</i>Ne tanıtılıyor?</h3><div class="ry-secim">' + TANITIM.map(function (t) { return '<label><input type="radio" name="tanitim" value="' + t[0] + '"' + ((asil || (basla && basla.tanitilan !== undefined)) && k.tanitilan === t[0] ? ' checked' : '') + '>' + t[1] + '</label>'; }).join('') + '</div>' +
       (toplu ? '' : '<label>Reklamın adı (yalnız siz görürsünüz)<input data-k="ad" maxlength="80" value="' + esc(k.ad) + '"></label>') + '<label>Dokununca açılacak adres<input data-k="baglanti" inputmode="url" placeholder="https://" value="' + esc(k.baglanti) + '"></label>' +
       '<div class="ry-satir"><label>Düğme yazısı (isteğe bağlı)<input data-k="dugme" maxlength="24" placeholder="ör. Hemen incele" value="' + esc(k.dugme) + '"></label><label>İndirim kodu (isteğe bağlı)<input data-k="kod" maxlength="24" value="' + esc(k.kod) + '"></label></div></section>' +
-      '<section class="ry-bolum"><h3><i>3</i>Nerede yayınlansın?</h3><div class="ry-hizli"><button type="button" data-toplu="oneri">Bütün projeler, önerilen yerler</button><button type="button" data-toplu="hepsi">Bütün projeler, tüm yerler</button><button type="button" data-toplu="yok">Temizle</button></div><div id="hedefler" style="display:grid;gap:10px"></div></section>' +
+      '<section class="ry-bolum"><h3><i>3</i>Nerede yayınlansın?</h3>' + (toplu ? '<label class="rm-onay"><input type="checkbox" id="boyutla" checked><span>Her dosya boyutuna uygun yerlere gitsin</span></label><span class="ry-ipucu" id="boyutla-not"></span>' : '') + '<div class="ry-hizli"><button type="button" data-toplu="oneri">Bütün projeler, önerilen yerler</button><button type="button" data-toplu="hepsi">Bütün projeler, tüm yerler</button><button type="button" data-toplu="yok">Temizle</button></div><div id="hedefler" style="display:grid;gap:10px"></div></section>' +
       '<section class="ry-bolum"><h3><i>4</i>Kime ve ne zaman?</h3><div class="ry-secim"><label><input type="radio" name="dil" value="tr"' + (tr ? ' checked' : '') + '>Türkçe reklam, yalnız Türkiye</label><label><input type="radio" name="dil" value="yabanci"' + (tr ? '' : ' checked') + '>Yabancı dilde reklam</label></div>' +
       '<div id="dil-kutu"' + (tr ? ' hidden' : '') + ' style="display:grid;gap:8px"><div class="ry-secim">' + Object.keys(DILLER).map(function (d) { return '<label><input type="checkbox" name="diller" value="' + d + '"' + (k.diller.indexOf(d) >= 0 ? ' checked' : '') + '>' + DILLER[d] + '</label>'; }).join('') + '</div><span class="ry-ipucu">SepetMix ve Çook Tatlı Hayat kullanıcıları Türkçe; yabancı dilde reklamda bu iki projeyi kapatmanız önerilir.</span></div>' +
       '<div class="ry-satir"><label>Başlangıç (boş: hemen)<input type="date" data-k="baslangic" value="' + esc(k.baslangic) + '"></label><label>Bitiş (boş: süresiz)<input type="date" data-k="bitis" value="' + esc(k.bitis) + '"></label></div>' +
@@ -723,27 +751,29 @@
     $$('[data-toplu]', m).forEach(function (b) {
       b.onclick = function () {
         PROJELER.forEach(function (p) {
-          k.hedefler[p.id] = b.dataset.toplu === 'yok' || k.tanitilan === p.id ? [] : b.dataset.toplu === 'oneri' ? onerilenYerler(p) : p.alanlar.filter(function (a) { return !a.kilit; }).map(function (a) { return a.id; });
+          k.hedefler[p.id] = b.dataset.toplu === 'yok' || k.tanitilan === p.id ? [] : b.dataset.toplu === 'oneri' ? oneri(p) : p.alanlar.filter(function (a) { return !a.kilit; }).map(function (a) { return a.id; });
         });
         hedefCiz(); onizle();
       };
     });
     $$('[name=dil]', m).forEach(function (r) { r.onchange = function () { k.dil = r.value; $('#dil-kutu', m).hidden = k.dil === 'tr'; uyari(); }; });
     $$('[name=diller]', m).forEach(function (r) { r.onchange = function () { k.diller = $$('[name=diller]:checked', m).map(function (x) { return x.value; }); uyari(); }; });
+    function boyutNotu() { $('#boyutla-not', m).textContent = k.boyutla ? 'Burada bütün dosyalar için yerleri seçin. Her dosya bunlardan yalnız boyutuna uyanlara gider; dikey video tam ekrana, ince uzun görsel şeride. Dosyanın altındaki Değiştir ile elle seçebilirsiniz.' : 'Bütün dosyalar seçtiğiniz bütün yerlere gider; site görüntüyü her yere sığdırır.'; }
+    if (toplu) { boyutNotu(); $('#boyutla', m).onchange = function (e) { k.boyutla = e.target.checked; boyutNotu(); ogeYerleriCiz(); onizle(); }; }
     if (toplu) $('#hepsine', m).onclick = function () {
       ogeler.forEach(function (o) { if (o.tur === k.tur && o !== ogeler[os]) o.uyar = kopya(k.uyar); });
       bildir('Yerleşim hepsine uygulandı.');
     };
     $('#yerinde', m).onclick = function () {
-      var h = C.hataBul(k, PROJELER).filter(function (x) { return /görsel|Video|yer seçin|Şablon/i.test(x); })[0];
+      var bu = toplu && ogeler[os] ? C.topluKur(k, [ogeler[os]], PROJELER)[0] : k, h = C.hataBul(bu, PROJELER).filter(function (x) { return /görsel|Video|yer seçin|Şablon/i.test(x); })[0];
       if (h) { bildir(h, true); return; }
-      Onizle.kampanya(toplu ? C.topluKur(k, [ogeler[os]])[0] : k, canliDosya);
+      Onizle.kampanya(bu, canliDosya);
     };
     $('#yayinla', m).onclick = function () {
       var h = uyari();
       if (h.length) { bildir(h[0], true); return; }
       zamanlar.forEach(clearInterval);
-      if (toplu) isIlerleme(C.topluKur(k, ogeler).map(function (x) { return { asil: null, k: x, d: 'bekliyor', not: 'Sırada', hatalar: {} }; }), false, ogeler.length > 1 ? ogeler.length + ' reklam yayınlanıyor' : 'Yayınlanıyor');
+      if (toplu) isIlerleme(C.topluKur(k, ogeler, PROJELER).map(function (x) { return { asil: null, k: x, d: 'bekliyor', not: 'Sırada', hatalar: {} }; }), false, ogeler.length > 1 ? ogeler.length + ' reklam yayınlanıyor' : 'Yayınlanıyor');
       else ilerleme(k, asil, false, 'Yayınlanıyor');
     };
     icerikCiz(); turKutulari(); asilCiz(); hedefCiz(); onizle();
