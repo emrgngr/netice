@@ -4,6 +4,14 @@ iptal: takılı gönderimi geri çeker (Invalid Binary sonrası); ardından bagl
 ekle: taslağa sürümü ve aboneliği koyar (geri alınabilir). gonder: taslakta ikisi de varsa Apple'a yollar (GERİ ALINMAZ, yalnız kullanıcı onayıyla)."""
 import sys
 import mac_imza as m
+_call = m.call
+def call(method, path, body=None, fatal=True):  # Apple bazen zaman aşımına uğrar; yalnız okumalar yeniden denenir
+    for n in range(4):
+        try: return _call(method, path, body, fatal)
+        except OSError as e:
+            if method != 'GET' or n == 3: raise
+            print('  yeniden deneniyor', e)
+m.call = call
 IS, P = sys.argv[1], sys.argv[2:]
 m.liste()  # paketlerin sertifikaları duruyor mu
 def al(y): return (m.call('GET', y, fatal=False) or {}).get('data') or []
