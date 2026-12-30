@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kurum programlarının (Kitabe, Künye, Mihman, Nizam) yardım sayfası: web-sitesi/kurum-yardim.html.
+"""Kurum programlarının (Kitabe, Künye, Mihman, Nizam, Ekip) yardım sayfası: web-sitesi/kurum-yardim.html.
 
 Kılavuz bağlantıları ve sıkça sorulan sorular tool/site/kurum_yardim/<dil>.json dosyalarından
 yazılır. Dili sayfadaki düğmeler seçer (site.js); metinler elle çevrildiği için cevir.py bunlara
@@ -25,9 +25,9 @@ DEPO = Path(__file__).resolve().parents[2]
 SITE = DEPO / 'web-sitesi'
 METIN = Path(__file__).resolve().parent / 'kurum_yardim'
 DILLER = ['tr', 'en', 'fr', 'ar', 'az', 'ru', 'es', 'de', 'id', 'pt', 'zh', 'hi', 'ur', 'fa', 'uz']
-PROGRAM = [('kitabe', 'Netice Kitabe'), ('kunye', 'Netice Künye'), ('mihman', 'Netice Mihman'), ('nizam', 'Netice Nizam')]
-YAKINDA = set()  # henüz sunulmayan programlar
-SURUM = {'kitabe': '2.10', 'kunye': '4.4', 'mihman': '1.6', 'nizam': '1.7'}
+PROGRAM = [('kitabe', 'Netice Kitabe'), ('kunye', 'Netice Künye'), ('mihman', 'Netice Mihman'), ('nizam', 'Netice Nizam'), ('ekip', 'Netice Ekip')]
+YAKINDA = {'ekip'}  # henüz sunulmayan programlar
+SURUM = {'kitabe': '2.10', 'kunye': '4.4', 'mihman': '1.6', 'nizam': '1.7', 'ekip': '1.1'}
 SAGDAN = {'ar', 'ur', 'fa'}
 BASLIK = 'Netice kurum programları · Kılavuzlar ve sıkça sorulan sorular'
 ACIKLAMA = ('Netice kurum programlarının kullanma kılavuzları (PDF) ve sıkça sorulan sorular: internetsiz '

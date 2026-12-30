@@ -237,5 +237,60 @@
       "No. The program does not collect biometric data."
     ]
   ],
-  "giris_videosuz": "Download the guides for the Netice programs for institutions and find answers to common questions. The guides are free and need no sign-up."
+  "giris_videosuz": "Download the guides for the Netice programs for institutions and find answers to common questions. The guides are free and need no sign-up.",
+  "ekip": "Setup, personnel files, leave rules, timesheets, organisation and posts, hiring, statistics, reports and briefing notes, permissions, office network and backup.",
+  "ekip_sss": [
+    [
+      "Do I need the internet?",
+      "No. The program works without the internet."
+    ],
+    [
+      "Is information sent to you or anyone else?",
+      "No. The program does not send records to the maker or to the internet. They stay on the computer where it is installed and go nowhere unless you take them out."
+    ],
+    [
+      "Our institution’s network is closed to the internet. Does the program work?",
+      "Yes. The computers connect to each other only over the institution’s network and the records stay on the main computer. Get your IT department’s written approval before installing the program and turning on network access."
+    ],
+    [
+      "Is there a telephone app?",
+      "No. If you switch on the institution’s network, the program also works in the browser of a phone or tablet. Employees can open their own page on their phone."
+    ],
+    [
+      "The headings in my Excel list are different. Can I still import it?",
+      "Yes. You match unrecognised columns from a list. Press Try first to see the result without saving anything."
+    ],
+    [
+      "A field I need is not there. What can I do?",
+      "Add a new field or section in Settings › Extra fields. Your fields can be used in search, lists, Excel import and statistics."
+    ],
+    [
+      "Civil servants and workers work together here. Is their leave calculated separately?",
+      "Yes. You can write a separate rule for each employment type. The rule is chosen automatically from the person’s employment type."
+    ],
+    [
+      "What happens if a holiday falls during leave?",
+      "Public holidays are not counted as annual leave. In the rule you choose whether weekly days off are counted."
+    ],
+    [
+      "Does the program calculate payroll?",
+      "No. It does not calculate tax or insurance. It gives the timesheet and overtime as an Excel file for your payroll program."
+    ],
+    [
+      "Can I write duty rosters and shifts?",
+      "Netice Nizam was made for this. You can bring the Reports › Staff list for Netice Nizam file into it."
+    ],
+    [
+      "Can an employee see someone else’s information?",
+      "No. They see only the names and dates of people in the same unit who are away on those days, not the reason. You can switch this off too, in Settings › Staff page."
+    ],
+    [
+      "What happens to the records if the computer breaks?",
+      "They come back only from a backup. So choose a second backup folder on another device and keep the recovery code. If you have set up a standby computer, it takes over."
+    ],
+    [
+      "How can we get it?",
+      "The program will soon be in Microsoft Store. Its price and trial period will be published on this site that day. You can read the guide already."
+    ]
+  ]
 }

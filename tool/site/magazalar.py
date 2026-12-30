@@ -51,6 +51,7 @@ KURUM_MAGAZA = [
     {'ad': 'Netice Künye', 'sayfa': 'kunye.html', 'simge': 'img/kurum/kunye_simge.png', 'is': 'Öğrenci bilgi sistemi', 'windows': 'https://apps.microsoft.com/detail/9PNCSB6B81KN'},
     {'ad': 'Netice Mihman', 'sayfa': 'mihman.html', 'simge': 'img/kurum/mihman_simge.png', 'is': 'Ziyaretçi ve kapı kaydı', 'windows': 'https://apps.microsoft.com/detail/9NRMQ44DKZMS'},
     {'ad': 'Netice Nizam', 'sayfa': 'nizam.html', 'simge': 'img/kurum/nizam_simge.png', 'is': 'Nöbet yazımı ve çizelge', 'windows': 'https://apps.microsoft.com/detail/9MWBS6WMX8HN'},
+    {'ad': 'Netice Ekip', 'sayfa': 'ekip.html', 'simge': 'img/kurum/ekip_simge.png', 'is': 'Personel ve insan kaynakları', 'windows': ''},
 ]
 
 # (anahtar, rozet görseli, mağaza adı) — sıra: App Store, Google Play, Microsoft Store, Mac App Store
@@ -188,7 +189,7 @@ def indir_bandi():
 
 
 def kurum_bandi():
-    """Altbilgide dört kurum programı; mağaza adresi olanlarda resmî Microsoft Store rozeti."""
+    """Altbilgide kurum programları; mağaza adresi olanlarda resmî Microsoft Store rozeti."""
     kartlar = []
     for m in KURUM_MAGAZA:
         magaza = (f'<div class="f-rozet"><a href="{m["windows"]}" target="_blank" rel="noopener">'
@@ -200,5 +201,5 @@ def kurum_bandi():
             f'<div class="f-k-yazi"><div class="f-k-ad" translate="no">{m["ad"]}</div><div class="f-k-is">{m["is"]}</div></div></a>'
             + magaza + '</div>')
     return ('<div class="wrap f-indir-bant f-kurum-bant"><span class="f-baslik">Kurum programlarımız</span>'
-            '<p class="f-indir-acik">Kurumlar ve işletmeler için dört Windows programı. Kartına dokunup programı inceleyebilirsiniz.</p>'
+            '<p class="f-indir-acik">Kurumlar ve işletmeler için beş Windows programı. Kartına dokunup programı inceleyebilirsiniz.</p>'
             '<div class="f-uyg-liste">' + ''.join(kartlar) + '</div></div>')

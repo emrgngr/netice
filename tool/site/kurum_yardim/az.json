@@ -213,5 +213,60 @@
       "Xeyr. Proqram biometrik məlumat toplamır."
     ]
   ],
-  "giris_videosuz": "Netice qurum proqramlarının təlimatlarını yükləyin, suallarınızın cavabını oxuyun. Təlimatlar pulsuzdur, qeydiyyat tələb olunmur."
+  "giris_videosuz": "Netice qurum proqramlarının təlimatlarını yükləyin, suallarınızın cavabını oxuyun. Təlimatlar pulsuzdur, qeydiyyat tələb olunmur.",
+  "ekip": "Quraşdırma, şəxsi işlər, məzuniyyət qaydaları, tabel, struktur və ştat, işə qəbul, statistika, hesabat və arayış, səlahiyyətlər, qurum şəbəkəsi və ehtiyat nüsxə.",
+  "ekip_sss": [
+    [
+      "İnternet lazımdırmı?",
+      "Xeyr. Proqram internetsiz işləyir."
+    ],
+    [
+      "Məlumatlar sizə və ya başqa yerə göndərilirmi?",
+      "Xeyr. Proqram məlumatları istehsalçıya və ya internetə göndərmir. Onlar quraşdırıldığı kompüterdə qalır, siz çıxarmasanız heç yerə getmir."
+    ],
+    [
+      "Qurumumuzun şəbəkəsi internetə bağlıdır. Proqram işləyirmi?",
+      "Bəli. Kompüterlər bir-birinə yalnız qurumun şəbəkəsi ilə qoşulur, qeydlər əsas kompüterdə qalır. Quraşdırmadan və şəbəkə girişini açmadan əvvəl İT şöbənizin yazılı razılığını alın."
+    ],
+    [
+      "Telefon tətbiqi varmı?",
+      "Xeyr. Qurumun şəbəkəsini açsanız, proqram telefon və planşet brauzerində də işləyir. İşçilər öz səhifəsini telefondan aça bilər."
+    ],
+    [
+      "Excel siyahımın başlıqları fərqlidir. Yenə köçürə bilərəmmi?",
+      "Bəli. Tanınmayan sütunları açılan siyahıdan siz uyğunlaşdırırsınız. Əvvəlcə Sına seçin, heç nə saxlanmadan nəticə göstərilir."
+    ],
+    [
+      "İstədiyim sahə proqramda yoxdur. Nə edə bilərəm?",
+      "Parametrlər › Əlavə sahələr səhifəsində yeni sahə və ya bölmə əlavə edin. Onlar axtarışda, siyahılarda, Excel köçürməsində və statistikada da işlənir."
+    ],
+    [
+      "Bizdə dövlət qulluqçusu və fəhlə birlikdə işləyir. Məzuniyyətləri ayrı hesablanır?",
+      "Bəli. Hər məşğulluq növü üçün ayrı qayda yaza bilərsiniz. Qayda işçinin məşğulluq növünə görə özü seçilir."
+    ],
+    [
+      "Bayram məzuniyyətə düşsə, nə olur?",
+      "Bayram günləri illik məzuniyyətə sayılmır. Həftəlik istirahətin sayılıb-sayılmayacağını qaydada siz seçirsiniz."
+    ],
+    [
+      "Proqram əməkhaqqı hesablayırmı?",
+      "Xeyr. Vergi və sığorta hesablamır. Tabeli və artıq işi əməkhaqqı proqramınız üçün Excel faylı kimi verir."
+    ],
+    [
+      "Növbə cədvəli yaza bilərəmmi?",
+      "Bu iş üçün Netice Nizam hazırlanıb. Hesabatlar › Netice Nizam üçün işçilərin siyahısı faylını ora köçürə bilərsiniz."
+    ],
+    [
+      "İşçi başqasının məlumatını görə bilərmi?",
+      "Xeyr. Yalnız eyni bölmədə həmin günlərdə olmayanların adını və tarixini görür, səbəbini görmür. Bunu da Parametrlər › İşçi səhifəsi bölməsindən söndürə bilərsiniz."
+    ],
+    [
+      "Kompüter xarab olsa, məlumatlar nə olar?",
+      "Yalnız ehtiyat nüsxədən qayıdır. Buna görə ikinci qovluğu başqa qurğuda seçin və bərpa kodunu saxlayın. Ehtiyat kompüter təyin etmisinizsə, işi o üzərinə götürür."
+    ],
+    [
+      "Necə əldə edə bilərik?",
+      "Proqram tezliklə Microsoft Store-da olacaq. Qiyməti və sınaq müddəti həmin gün bu saytda yazılacaq. Təlimatı indidən oxuya bilərsiniz."
+    ]
+  ]
 }

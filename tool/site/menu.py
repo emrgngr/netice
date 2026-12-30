@@ -43,7 +43,8 @@ def header(sayfa, indir_href):
     kur = [('kitabe.html','img/kurum/kitabe_simge.png','Kütüphane ve kitap takibi','Netice Kitabe: kitap, üye, ödünç ve sayım','u-kurum'),
            ('kunye.html','img/kurum/kunye_simge.png','Öğrenci bilgi sistemi','Netice Künye: dosya, yoklama, not ve belge','u-kurum'),
            ('mihman.html','img/kurum/mihman_simge.png','Ziyaretçi ve kapı kaydı','Netice Mihman: giriş, randevu ve kart','u-kurum'),
-           ('nizam.html','img/kurum/nizam_simge.png','Nöbet yazımı','Netice Nizam: adil dağıtım ve liste','u-kurum')]
+           ('nizam.html','img/kurum/nizam_simge.png','Nöbet yazımı','Netice Nizam: adil dağıtım ve liste','u-kurum'),
+           ('ekip.html','img/kurum/ekip_simge.png','Personel ve insan kaynakları','Netice Ekip: özlük, izin, puantaj ve rapor','u-kurum')]
     ku = '<div class="m-urunler">' + ''.join(urun(*x, sayfa) for x in kur) + '</div>'
     ku += ('<ul class="m-serit"><li><a href="kurumlar.html">Bütün kurum programları</a></li><li><a href="kurumlar.html#kimler">Kurumunuza hangisi uygun?</a></li>'
            '<li><a href="kurum-yardim.html">Kılavuzlar ve sorular</a></li><li><a href="kurumlar.html#fiyat">Fiyatlar ve lisans</a></li></ul>')
@@ -84,7 +85,7 @@ def header(sayfa, indir_href):
 FOOT_GRUP = [
     ('Uygulamalar', [('netice.html', 'Netice'), ('sinav.html', 'Netice Sınav'), ('netice-kolluk.html', 'Netice Kolluk'),
                      ('masaustu.html', 'Masaüstü programlar'), ('indir.html', 'İndirme merkezi'), ('fiyatlar.html', 'Fiyatlar')]),
-    ('Kurumlar', [('kurumlar.html', 'Kurumlar için'), ('kitabe.html', 'Netice Kitabe'), ('kunye.html', 'Netice Künye'), ('mihman.html', 'Netice Mihman'), ('nizam.html', 'Netice Nizam'), ('kurum-yardim.html', 'Kılavuzlar ve sorular'), ('fiyatlar.html#kurum', 'Netice kurum paketi')]),
+    ('Kurumlar', [('kurumlar.html', 'Kurumlar için'), ('kitabe.html', 'Netice Kitabe'), ('kunye.html', 'Netice Künye'), ('mihman.html', 'Netice Mihman'), ('nizam.html', 'Netice Nizam'), ('ekip.html', 'Netice Ekip'), ('kurum-yardim.html', 'Kılavuzlar ve sorular'), ('fiyatlar.html#kurum', 'Netice kurum paketi')]),
     ('Öğren', [('rehber.html', 'Öğretmen rehberi'), ('optik-form.html', 'Ücretsiz optik form'), ('kilavuzlar.html', 'Kullanım kılavuzları'), ('akademi.html', 'Netice Akademi'), ('ekranlar.html', 'Ekranlar'),
                ('ornek-raporlar.html', 'Örnek belgeler'), ('ozellikler.html', 'Netice özellikleri'), ('neden-netice.html', 'Neden Netice?')]),
     ('Destek', [('indir.html#sss', 'Sık sorulan sorular'), ('sonuc.html', 'Sonuçlarım'), ('yorumlar.html', 'Kullanıcı yorumları'),
@@ -124,7 +125,7 @@ CUBUK = ('<div class="indir-cubuk" hidden><img class="ic-simge" src="img/simge.p
          '<div class="ic-yazi"><b class="ic-uyg">Netice uygulamaları</b><span>Ücretsiz · Kayıt gerekmez</span></div>'
          '<a class="btn primary ic-dugme" href="indir.html">Ücretsiz indir</a></div>')
 # Kurum sayfalarında uygulama indirme çubuğu gösterilmez.
-KURUM = {'kurumlar.html', 'kitabe.html', 'kunye.html', 'mihman.html', 'nizam.html', 'kurum-yardim.html'}
+KURUM = {'kurumlar.html', 'kitabe.html', 'kunye.html', 'mihman.html', 'nizam.html', 'ekip.html', 'kurum-yardim.html'}
 ERKEN = "<script>(function(){var d=document.documentElement;if(innerWidth<=1060)d.classList.add('nav-cekmece')})()</script>"
 for p in sorted(KOK.glob('*.html')):
     s = p.read_text(encoding='utf-8')
