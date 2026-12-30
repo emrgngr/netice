@@ -1,9 +1,11 @@
 """İnceleme gönderimi. gonderim.py durum|ekle|gonder|yeniden <programlar>
 yeniden: reddedilen kalemi çözüldü işaretler ve yeniden yollar (kullanıcı onayıyla).
+iptal: takılı gönderimi geri çeker (Invalid Binary sonrası); ardından bagla, ekle, gonder.
 ekle: taslağa sürümü ve aboneliği koyar (geri alınabilir). gonder: taslakta ikisi de varsa Apple'a yollar (GERİ ALINMAZ, yalnız kullanıcı onayıyla)."""
 import sys
 import mac_imza as m
 IS, P = sys.argv[1], sys.argv[2:]
+m.liste()  # paketlerin sertifikaları duruyor mu
 def al(y): return (m.call('GET', y, fatal=False) or {}).get('data') or []
 def kalemler(s):
     r = m.call('GET', f'/reviewSubmissions/{s}/items?include=appStoreVersion,subscriptionVersion,subscriptionGroupVersion&limit=20', fatal=False) or {}
@@ -38,6 +40,9 @@ for k in P:
         if s['attributes']['state'] != 'READY_FOR_REVIEW' or not {'appStoreVersion', 'subscriptionVersion'} <= adlar: print('  GÖNDERİLMEDİ, eksik'); continue
         r = m.call('PATCH', f"/reviewSubmissions/{s['id']}", {'data': {'type': 'reviewSubmissions', 'id': s['id'], 'attributes': {'submitted': True}}}, fatal=False)
         print('  GÖNDERİLDİ' if r else '  HATA', r and r['data']['attributes']['state'])
+    if IS == 'iptal' and s['attributes']['state'] in ('WAITING_FOR_REVIEW', 'UNRESOLVED_ISSUES'):
+        r = m.call('PATCH', f"/reviewSubmissions/{s['id']}", {'data': {'type': 'reviewSubmissions', 'id': s['id'], 'attributes': {'canceled': True}}}, fatal=False)
+        print('  GERİ ÇEKİLDİ' if r else '  HATA', r and r['data']['attributes']['state'])
     if IS == 'yeniden':
         if s['attributes']['state'] != 'UNRESOLVED_ISSUES': print('  YOLLANMADI, durum uygun değil'); continue
         ok = True
