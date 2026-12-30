@@ -1,7 +1,7 @@
 """Yüklenen en yeni paketi sürüme bağlar, şifreleme sorusunu yanıtlar, eksikleri yazar. İncelemeye GÖNDERMEZ. bagla.py kitabe kunye ..."""
 import sys
 import mac_imza as m
-EN_AZ = {'kunye': 20}  # Künye 19 açılışta çöküyor
+EN_AZ = {k: 40 for k in ('kitabe', 'kunye', 'mihman', 'nizam')}  # 40'tan öncekilerin sertifikası iptal
 for k in sys.argv[1:]:
     A = m.call('GET', f'/apps?filter[bundleId]=com.netice.{k}')['data'][0]['id']; print('==', k)
     B = m.call('GET', f'/builds?filter[app]={A}&sort=-uploadedDate&limit=5')['data']
