@@ -167,3 +167,20 @@ test('Kolluk yerleri kendi sayfalarıyla anlatılır, sitede oluşmayan yerler l
   assert.equal(C.alanBul(p('sinav'), 'calis/serit').ad, 'Çalış · şerit');
   assert.equal(C.projeler(globalThis.ReklamAlanlari, [{ ...SITE[0], id: 'duello_ust' }]).find((x) => x.id === 'site').alanlar.length, 0);
 });
+
+test('toplu ekleme: her dosya kendi adı, bağlantısı ve kimliğiyle ayrı reklam olur', () => {
+  const ortak = { ...C.yeniKampanya(), baglanti: 'https://ornek.com/', bitis: '2027-02-01', hedefler: { netice: ['ana_sayfa/kart'], sepetmix: ['vitrin'] } };
+  const ogeler = Array.from({ length: C.TOPLU_SINIR }, (_, i) => ({ ad: 'R' + i, baglanti: i === 1 ? 'https://ayri.com/' : '', tur: i === 2 ? 'video' : 'gorsel', asil: [{ en: 1280, boy: 720, boyut: 1000, saniye: 10 }], uyar: i ? {} : { '16x9': { mod: 'sigdir' } } }));
+  const l = C.topluKur(ortak, ogeler);
+  assert.equal(new Set(l.map((k) => k.id)).size, C.TOPLU_SINIR);
+  assert.deepEqual(l.slice(0, 3).map((k) => [k.ad, k.baglanti, k.tur, k.bitis]), [['R0', 'https://ornek.com/', 'gorsel', '2027-02-01'], ['R1', 'https://ayri.com/', 'gorsel', '2027-02-01'], ['R2', 'https://ornek.com/', 'video', '2027-02-01']]);
+  l[0].hedefler.netice.push('x'); l[0].uyar['16x9'].mod = 'kirp';
+  assert.deepEqual(l[1].hedefler.netice, ['ana_sayfa/kart']);
+  assert.equal(ogeler[0].uyar['16x9'].mod, 'sigdir');
+  assert.deepEqual(C.topluHata(ortak, ogeler, P), []);
+  ogeler[1].baglanti = 'bozuk'; ogeler[2].asil[0].saniye = 90;
+  const h = C.topluHata({ ...ortak, bitis: '2026-01-01', baslangic: '2026-02-01' }, ogeler, P);
+  assert.equal(h.filter((x) => /Bitiş tarihi/.test(x)).length, 1);
+  assert.ok(h.some((x) => x.startsWith('2. reklam (R1): Bağlantı')) && h.some((x) => x.startsWith('3. reklam (R2): SepetMix')) && h.length === 3);
+  assert.deepEqual(C.topluHata({ ...ortak, hedefler: {} }, [], P), ['En az bir görsel ya da video seçin.', 'En az bir projede yer seçin.']);
+});

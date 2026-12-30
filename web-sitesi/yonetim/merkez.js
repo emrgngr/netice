@@ -63,7 +63,14 @@
     ayar = ayar || {};
     var h = { Authorization: 'Bearer ' + anahtarFor(depo), Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' };
     if (ayar.body) h['Content-Type'] = 'application/json';
-    return fetch('https://api.github.com' + (depo ? '/repos/' + depo : '') + yol, { method: ayar.method || 'GET', headers: h, body: ayar.body ? JSON.stringify(ayar.body) : undefined, cache: 'no-store' });
+    var iste = function (n) {
+      return fetch('https://api.github.com' + (depo ? '/repos/' + depo : '') + yol, { method: ayar.method || 'GET', headers: h, body: ayar.body ? JSON.stringify(ayar.body) : undefined, cache: 'no-store' }).then(function (r) {
+        // Çok sayıda reklam art arda yüklenince GitHub kısa süre bekletir; söylediği kadar beklenip yeniden denenir.
+        var sn = r.status === 429 || r.status === 403 ? Number(r.headers.get('retry-after')) : 0;
+        return sn && n < 3 ? bekle(Math.min(sn, 120) * 1000).then(function () { return iste(n + 1); }) : r;
+      });
+    };
+    return iste(0);
   }
   function b64(buf) {
     var bytes = new Uint8Array(buf), s = '';
@@ -427,10 +434,12 @@
   var GUNLER = ['Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt', 'Paz'];
   function saatler(ilk, son, secili) { var h = ''; for (var i = ilk; i <= son; i++) h += '<option value="' + i + '"' + (i === secili ? ' selected' : '') + '>' + (i < 10 ? '0' : '') + i + ':00</option>'; return h; }
   function onerilenYerler(p) { return p.onerilen.filter(function (id) { var a = C.alanBul(p, id); return a && !a.kilit; }); }
-  /** asil: düzenlenen reklam; basla: yeni reklamın hazır gelen alanları (reklam veren başvurusundan). */
-  function duzenleyici(asil, basla) {
+  /** asil: düzenlenen reklam; basla: yeni reklamın hazır gelen alanları (reklam veren başvurusundan).
+   *  toplu: seçilen her dosya ayrı reklam olur; bağlantı, tarih ve yerler ortaktır. O zaman k ortak ayarları ve seçili dosyayı tutar. */
+  function duzenleyici(asil, basla, toplu) {
     var k = asil ? kopya(asil) : Object.assign(C.yeniKampanya(), basla || {});
     var m = $('#modal'), acik = {}, ak = 0; // ak: 0 ana içerik, 1 ikinci içerik
+    var ogeler = [], os = 0; // toplu eklemede dosyalar {ad, baglanti, tur, asil, uyar} ve önizlenen dosyanın sırası
     if (basla) PROJELER.forEach(function (p) { if ((k.hedefler[p.id] || []).length && Object.keys(k.hedefler).length === 1) acik[p.id] = true; });
     function ic() { return ak && k.diger ? k.diger : k; } // düzenlenen içerik
     function parca() { return C.parcalar(k)[k.diger ? ak : 0]; } // aynı içerik, yalnız kendi yerleriyle
@@ -449,16 +458,64 @@
       return '<label class="rm-birak" id="birak"><b>' + (video ? 'Video seçin' : ic().tur === 'slider' ? 'Görselleri seçin' : 'Görsel seçin') + '</b><span>' +
         (video ? 'MP4. Farklı şekillerde (yatay, dikey) birden çok video seçerseniz her yere en uygunu gider.' : ic().tur === 'slider' ? 'En çok 10 görsel, bu sırayla kayar.' : 'Bir görsel yeter; bütün ölçüler ondan hazırlanır. Farklı şekillerde birkaç görsel seçerseniz her yere en uygunu gider.') +
         '</span><input type="file" id="dosyalar" accept="' + (video ? 'video/mp4' : 'image/jpeg,image/png,image/webp') + '" multiple hidden></label>' +
+        (asil || k.diger ? '' : '<button class="rm-bag rm-topluya" type="button" id="topluya">Her dosya ayrı reklam olsun: toplu ekle</button>') +
         (video ? '' : '<button class="btn ghost rm-sablondan" type="button" id="sablondan">Görseliniz yoksa: hazır şablondan tasarlayın</button>') +
         (ic().asil.length ? '<div class="rm-asil">' + ic().asil.map(function (a, i) {
           return '<figure>' + (video ? '<video src="' + esc(kaynakUrl(a)) + '" muted playsinline preload="metadata"></video>' : '<img src="' + esc(kaynakUrl(a)) + '" alt="Görsel ' + (i + 1) + '">') + '<figcaption>' + (a.sablon ? '<button type="button" class="rm-duz" data-sablon="' + i + '">Tasarımı düzenle</button>' : a.en + '×' + a.boy) + '<button type="button" data-asil-sil="' + i + '">Kaldır</button></figcaption>' +
             (ic().tur === 'slider' ? '<div class="rm-sira"><button type="button" class="ry-ikon" data-tasi="-1" data-i="' + i + '" aria-label="Öne al"' + (i ? '' : ' disabled') + '>←</button><b>' + (i + 1) + '</b><button type="button" class="ry-ikon" data-tasi="1" data-i="' + i + '" aria-label="Sona al"' + (i < ic().asil.length - 1 ? '' : ' disabled') + '>→</button></div><input class="rm-slayt-bag" data-slayt-bag="' + i + '" inputmode="url" placeholder="Ayrı bağlantı (isteğe bağlı)" aria-label="' + (i + 1) + '. görselin bağlantısı" value="' + esc(a.baglanti || '') + '">' : '') + '</figure>';
         }).join('') + '</div>' : '');
     }
+    // ---------- Toplu ekleme ----------
+    function ogeSec(i) {
+      os = Math.max(0, Math.min(i, ogeler.length - 1));
+      var o = ogeler[os];
+      k.tur = o ? o.tur : 'gorsel'; k.asil = o ? o.asil : []; k.uyar = o ? o.uyar : {}; k.ad = o ? o.ad : '';
+    }
+    function topluCiz() {
+      var kap = $('#asil', m), yer = kap.querySelector('.rm-ogeler'), kay = yer ? yer.scrollTop : 0;
+      kap.innerHTML = '<label class="rm-birak" id="birak"><b>' + (ogeler.length ? 'Dosya ekleyin' : 'Görselleri ve videoları seçin') + '</b><span>Birlikte en çok ' + C.TOPLU_SINIR + ' dosya seçebilirsiniz (görsel: JPG, PNG, WebP; video: MP4). Her dosya ayrı bir reklam olur.</span><input type="file" id="dosyalar" accept="image/jpeg,image/png,image/webp,video/mp4" multiple hidden></label>' +
+        (ogeler.length ? '<div class="rm-ogeler">' + ogeler.map(function (o, i) {
+          var a = o.asil[0], u = esc(kaynakUrl(a)), n = (i + 1) + '. reklamın ';
+          return '<div class="rm-oge' + (i === os ? ' secili' : '') + '"><button class="rm-oge-resim" type="button" data-oge="' + i + '" aria-pressed="' + (i === os) + '" aria-label="' + n + 'önizlemesini göster">' + (o.tur === 'video' ? '<video src="' + u + '" muted playsinline preload="metadata"></video><i>Video</i>' : '<img src="' + u + '" alt="">') + '</button><div class="rm-oge-alan"><input data-oge-ad="' + i + '" maxlength="80" aria-label="' + n + 'adı" placeholder="Reklamın adı" value="' + esc(o.ad) + '"><input data-oge-bag="' + i + '" inputmode="url" aria-label="' + n + 'bağlantısı" placeholder="Ayrı bağlantı" value="' + esc(o.baglanti) + '"></div><button class="ry-ikon" type="button" data-oge-sil="' + i + '" aria-label="' + n + 'dosyasını kaldır">✕</button></div>';
+        }).join('') + '</div><span class="ry-ipucu">Resme dokununca o reklamın önizlemesi görünür. Ayrı bağlantıyı boş bırakırsanız ortak bağlantı kullanılır.</span>' : '');
+      yer = kap.querySelector('.rm-ogeler'); if (yer) yer.scrollTop = kay;
+      var b = $('#birak', m);
+      async function al(liste) {
+        var hepsi = Array.prototype.slice.call(liste), bos = C.TOPLU_SINIR - ogeler.length, ilk = ogeler.length, hatalar = [];
+        for (var i = 0; i < Math.min(hepsi.length, bos) && ogeler.length < C.TOPLU_SINIR; i++) {
+          var f = hepsi[i], tur = /^video\//.test(f.type) ? 'video' : 'gorsel';
+          b.querySelector('b').textContent = 'Okunuyor ' + (i + 1) + '/' + Math.min(hepsi.length, bos) + '…';
+          try { ogeler.push({ ad: f.name.replace(/\.[^.]+$/, '').slice(0, 80), baglanti: '', tur: tur, asil: [await kaynakHazirla(f, tur)], uyar: {} }); } catch (e) { hatalar.push(f.name + ': ' + e.message); }
+        }
+        if (!m.contains(b)) return; // okunurken pencere kapatıldı
+        if (hepsi.length > bos) hatalar.push('Bir seferde en çok ' + C.TOPLU_SINIR + ' reklam eklenebilir; ' + (hepsi.length - bos) + ' dosya alınmadı.');
+        if (hatalar.length) bildir(hatalar.join(' '), true);
+        if (ogeler.length > ilk && !ilk) os = 0;
+        topluYenile();
+      }
+      $('#dosyalar', m).onchange = function (e) { al(e.target.files); };
+      b.ondragover = function (e) { e.preventDefault(); b.classList.add('ustunde'); };
+      b.ondragleave = function () { b.classList.remove('ustunde'); };
+      b.ondrop = function (e) { e.preventDefault(); b.classList.remove('ustunde'); al(e.dataTransfer.files); };
+      $$('[data-oge]', kap).forEach(function (x) { x.onclick = function () { os = +x.dataset.oge; topluYenile(); }; });
+      $$('[data-oge-sil]', kap).forEach(function (x) { x.onclick = function () { var i = +x.dataset.ogeSil; ogeler.splice(i, 1); if (i < os) os--; topluYenile(); }; });
+      $$('[data-oge-ad]', kap).forEach(function (x) { x.oninput = function () { var i = +x.dataset.ogeAd; ogeler[i].ad = x.value.trim(); if (i === os) k.ad = ogeler[i].ad; onBaslik(); uyari(); }; });
+      $$('[data-oge-bag]', kap).forEach(function (x) { x.oninput = function () { ogeler[+x.dataset.ogeBag].baglanti = x.value.trim(); uyari(); }; });
+    }
+    function topluYenile() { ogeSec(os); turKutulari(); topluCiz(); onizle(); }
+    function onBaslik() {
+      if (!toplu) return;
+      $('#on-baslik', m).textContent = 'Önizleme' + (ogeler.length ? ': ' + (os + 1) + '/' + ogeler.length + (k.ad ? ' · ' + k.ad : '') : '');
+      $('#yayinla', m).textContent = ogeler.length > 1 ? ogeler.length + ' reklamı yayınla' : 'Yayınla';
+      var h = $('#hepsine', m), ayni = ogeler.filter(function (o) { return o.tur === k.tur; }).length;
+      h.hidden = ayni < 2 || !Object.keys(k.uyar).length;
+      h.textContent = 'Bu yerleşimi bütün ' + (k.tur === 'video' ? 'videolara' : 'görsellere') + ' uygula';
+    }
     function yerIcerigi(p, id) { return k.diger && (k.diger.yerler[p.id] || []).indexOf(id) >= 0 ? 1 : 0; }
     function yerIcerigiYaz(p, id, n) { var l = (k.diger.yerler[p.id] || []).filter(function (x) { return x !== id; }); if (n) l.push(id); k.diger.yerler[p.id] = l; }
     /** Bir reklamda iki içerik: her yerde hangisinin görüneceği 3. bölümde seçilir. */
     function icerikCiz() {
+      if (toplu) return;
       var y = $('#icerikler', m);
       y.innerHTML = k.diger ? '<div class="rm-icerikler" role="group" aria-label="İçerik">' + [0, 1].map(function (n) { return '<button type="button" data-ic="' + n + '" aria-pressed="' + (ak === n) + '"><small>' + (n + 1) + '. içerik</small>' + icAd(n) + '</button>'; }).join('') + '</div><span class="ry-ipucu">Her reklam yerinde hangisinin görüneceğini 3. bölümde seçersiniz. <button type="button" class="rm-bag" data-ic-sil>İkinci içeriği kaldır</button></span>'
         : '<button type="button" class="btn ghost" data-ic-ekle>+ İkinci içerik ekle: kimi yerde görsel, kimi yerde video</button>';
@@ -531,7 +588,7 @@
       $('#gecis-not', m).textContent = 'Netice uygulamaları ve neticeoptik.com seçtiğiniz geçişle oynar. ' + sep + (k.ortakGecis ? 'SepetMix ve Çook\'ta seçtiğiniz yerlerdeki öbür kayan reklamlar da bu geçişe geçer.' : 'SepetMix\'te ve Çook\'un dolu yerlerinde o yerin bugünkü geçişi korunur.');
     }
     function turKutulari() {
-      $('#slider-kutu', m).hidden = ic().tur !== 'slider'; $('#video-kutu', m).hidden = ic().tur !== 'video';
+      $('#slider-kutu', m).hidden = ic().tur !== 'slider'; $('#video-kutu', m).hidden = toplu ? !ogeler.some(function (o) { return o.tur === 'video'; }) : ic().tur !== 'video';
     }
     function onizleHtml() {
       var l = C.gerekenOlculer(parca(), PROJELER);
@@ -547,7 +604,7 @@
     function onizle() {
       var kap = $('#on', m); if (!kap) return;
       zamanlar.forEach(clearInterval); zamanlar = [];
-      kap.innerHTML = onizleHtml();
+      kap.innerHTML = onizleHtml(); onBaslik();
       if (ic().tur === 'slider') gecisCiz();
       $$('.rm-olcu', kap).forEach(function (el) {
         var o = el.dataset.olcu, u = C.OLCULER[o], s = C.enUygun(ic().asil, o, ic().uyar[o]), kutu = $('.rm-kutu', el), g = Math.min(1, 640 / u.en);
@@ -574,8 +631,8 @@
       uyari();
     }
     function uyari() {
-      var h = C.hataBul(k, PROJELER);
-      $('#uyari', m).innerHTML = h.length ? '<div class="ry-uyari">' + h.map(esc).join('<br>') + '</div>' : '<div class="ry-uyari iyi">Hazır.' + (k.baglanti ? '' : ' Bağlantı yok: reklama dokununca bir yer açılmaz.') + '</div>';
+      var h = toplu ? C.topluHata(k, ogeler, PROJELER) : C.hataBul(k, PROJELER);
+      $('#uyari', m).innerHTML = h.length ? '<div class="ry-uyari">' + h.map(esc).join('<br>') + '</div>' : '<div class="ry-uyari iyi">Hazır.' + (k.baglanti || (toplu && ogeler.every(function (o) { return o.baglanti; })) ? '' : ' Bağlantı yok: reklama dokununca bir yer açılmaz.') + '</div>';
       return h;
     }
     function hedefCiz() {
@@ -598,6 +655,7 @@
       });
     }
     function asilCiz() {
+      if (toplu) return topluCiz();
       $('#asil', m).innerHTML = asilHtml();
       var g = $('#dosyalar', m), b = $('#birak', m);
       async function al(liste) {
@@ -614,6 +672,7 @@
       b.ondragover = function (e) { e.preventDefault(); b.classList.add('ustunde'); };
       b.ondragleave = function () { b.classList.remove('ustunde'); };
       b.ondrop = function (e) { e.preventDefault(); al(e.dataTransfer.files); };
+      var tb = $('#topluya', m); if (tb) tb.onclick = function () { if (k.asil.length && !confirm('Seçtiğiniz dosyalar bırakılıp toplu ekleme açılsın mı?')) return; kapat(); duzenleyici(null, basla, true); };
       var sd = $('#sablondan', m); if (sd) sd.onclick = function () { sablonAc(); };
       $$('[data-sablon]', m).forEach(function (x) { x.onclick = function () { sablonAc(+x.dataset.sablon); }; });
       $$('[data-asil-sil]', m).forEach(function (x) { x.onclick = function () { ic().asil.splice(+x.dataset.asilSil, 1); ic().uyar = {}; asilCiz(); onizle(); }; });
@@ -621,14 +680,14 @@
       $$('[data-slayt-bag]', m).forEach(function (x) { x.oninput = function () { ic().asil[+x.dataset.slaytBag].baglanti = x.value.trim(); uyari(); }; });
     }
     var tr = k.dil === 'tr';
-    m.innerHTML = '<div class="ry-cekmece rm-cekmece"><div class="ry-cekmece-bas"><div><h2>' + (asil ? 'Reklamı düzenle' : 'Yeni reklam') + '</h2><span class="ry-ipucu">Bir kez yükleyin, seçtiğiniz bütün projelerde yayınlansın.</span></div><button class="ry-ikon" type="button" data-kapat aria-label="Kapat">✕</button></div>' +
+    m.innerHTML = '<div class="ry-cekmece rm-cekmece"><div class="ry-cekmece-bas"><div><h2>' + (asil ? 'Reklamı düzenle' : toplu ? 'Toplu reklam ekle' : 'Yeni reklam') + '</h2><span class="ry-ipucu">' + (toplu ? 'Her dosya ayrı reklam olur; bağlantıyı, tarihleri ve yerleri hepsi için bir kez girersiniz.' : 'Bir kez yükleyin, seçtiğiniz bütün projelerde yayınlansın.') + '</span></div><button class="ry-ikon" type="button" data-kapat aria-label="Kapat">✕</button></div>' +
       '<div class="ry-cekmece-govde"><div class="ry-form">' +
-      '<section class="ry-bolum"><h3><i>1</i>Reklam</h3><div id="icerikler" class="rm-icerik-kap"></div><div class="ry-tur" style="grid-template-columns:repeat(3,1fr)">' + [['gorsel', 'Görsel'], ['slider', 'Kayan görseller'], ['video', 'Video']].map(function (t) { return '<label><input type="radio" name="tur" value="' + t[0] + '"' + (ic().tur === t[0] ? ' checked' : '') + '>' + t[1] + '</label>'; }).join('') + '</div>' +
+      '<section class="ry-bolum"><h3><i>1</i>' + (toplu ? 'Reklamlar' : 'Reklam') + '</h3><div id="icerikler" class="rm-icerik-kap"' + (toplu ? ' hidden' : '') + '></div><div class="ry-tur"' + (toplu ? ' hidden' : '') + ' style="grid-template-columns:repeat(3,1fr)">' + [['gorsel', 'Görsel'], ['slider', 'Kayan görseller'], ['video', 'Video']].map(function (t) { return '<label><input type="radio" name="tur" value="' + t[0] + '"' + (ic().tur === t[0] ? ' checked' : '') + '>' + t[1] + '</label>'; }).join('') + '</div>' +
       '<div id="asil" style="display:grid;gap:12px"></div>' +
       '<div id="slider-kutu" class="rm-ayar" hidden><b>Geçiş animasyonu</b><div class="rm-gecisler" id="gecisler"></div><label>Her görsel kaç saniye<input type="number" min="2" max="10" data-k="sure" value="' + ic().sure + '"></label><label class="rm-onay"><input type="checkbox" data-kutu="ortakGecis"' + (k.ortakGecis ? ' checked' : '') + '><span>SepetMix ve Çook\'ta bu yerlerdeki bütün kayan reklamlara uygula</span></label><span class="ry-ipucu" id="gecis-not"></span></div>' +
       '<div id="video-kutu" class="rm-ayar" hidden><div class="ry-satir"><label>Ses<select data-k="ses">' + [['sessiz', 'Sessiz başlar, izleyen açar'], ['dokununca', 'İlk dokunuşta ses açılır'], ['sesli', 'Sesli başlar']].map(function (x) { return '<option value="' + x[0] + '"' + (ic().ses === x[0] ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select></label><label>Düz zemin rengi<input type="color" data-k="zemin" value="' + esc(ic().zemin) + '"></label></div><label class="rm-onay"><input type="checkbox" data-kutu="tekrar"' + (ic().tekrar ? ' checked' : '') + '><span>Bitince başa dönsün</span></label><span class="ry-ipucu">Videonun yerleşimini sağdaki önizlemede her şekil için ayrı seçersiniz. İlk dokunuşta ses yalnız Netice uygulamalarındadır. Sitede tarayıcılar sesli başlamaya izin vermez, ses düğmesi çıkar. Düz zemin SepetMix ve Çook\'ta siyahtır.</span></div></section>' +
       '<section class="ry-bolum"><h3><i>2</i>Ne tanıtılıyor?</h3><div class="ry-secim">' + TANITIM.map(function (t) { return '<label><input type="radio" name="tanitim" value="' + t[0] + '"' + ((asil || (basla && basla.tanitilan !== undefined)) && k.tanitilan === t[0] ? ' checked' : '') + '>' + t[1] + '</label>'; }).join('') + '</div>' +
-      '<label>Reklamın adı (yalnız siz görürsünüz)<input data-k="ad" maxlength="80" value="' + esc(k.ad) + '"></label><label>Dokununca açılacak adres<input data-k="baglanti" inputmode="url" placeholder="https://" value="' + esc(k.baglanti) + '"></label>' +
+      (toplu ? '' : '<label>Reklamın adı (yalnız siz görürsünüz)<input data-k="ad" maxlength="80" value="' + esc(k.ad) + '"></label>') + '<label>Dokununca açılacak adres<input data-k="baglanti" inputmode="url" placeholder="https://" value="' + esc(k.baglanti) + '"></label>' +
       '<div class="ry-satir"><label>Düğme yazısı (isteğe bağlı)<input data-k="dugme" maxlength="24" placeholder="ör. Hemen incele" value="' + esc(k.dugme) + '"></label><label>İndirim kodu (isteğe bağlı)<input data-k="kod" maxlength="24" value="' + esc(k.kod) + '"></label></div></section>' +
       '<section class="ry-bolum"><h3><i>3</i>Nerede yayınlansın?</h3><div class="ry-hizli"><button type="button" data-toplu="oneri">Bütün projeler, önerilen yerler</button><button type="button" data-toplu="hepsi">Bütün projeler, tüm yerler</button><button type="button" data-toplu="yok">Temizle</button></div><div id="hedefler" style="display:grid;gap:10px"></div></section>' +
       '<section class="ry-bolum"><h3><i>4</i>Kime ve ne zaman?</h3><div class="ry-secim"><label><input type="radio" name="dil" value="tr"' + (tr ? ' checked' : '') + '>Türkçe reklam, yalnız Türkiye</label><label><input type="radio" name="dil" value="yabanci"' + (tr ? '' : ' checked') + '>Yabancı dilde reklam</label></div>' +
@@ -638,9 +697,9 @@
       '<div class="ry-satir"><label>Saat, başlangıç<select data-saat="0">' + saatler(0, 23, k.saat ? k.saat[0] : 0) + '</select></label><label>Saat, bitiş<select data-saat="1">' + saatler(1, 24, k.saat ? k.saat[1] : 24) + '</select></label></div>' +
       '<div class="ry-satir"><label>Bir kişiye günde en çok<select data-sayi="gunlukSinir">' + [0, 1, 2, 3, 5, 10, 20].map(function (n) { return '<option value="' + n + '"' + (k.gunlukSinir === n ? ' selected' : '') + '>' + (n ? n + ' kez' : 'Sınırsız') + '</option>'; }).join('') + '</select></label><label>Öncelik<select data-k="oncelik">' + C.ONCELIKLER.map(function (x) { return '<option value="' + x.id + '"' + (k.oncelik === x.id ? ' selected' : '') + '>' + x.ad + '</option>'; }).join('') + '</select></label><label>Sitede cihaz<select data-k="cihaz">' + [['hepsi', 'Hepsi'], ['mobil', 'Yalnız telefon'], ['masaustu', 'Yalnız bilgisayar']].map(function (x) { return '<option value="' + x[0] + '"' + (k.cihaz === x[0] ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select></label></div>' +
       '<label class="rm-onay"><input type="checkbox" data-kutu="geriSayim"' + (k.geriSayim ? ' checked' : '') + '><span>Bitişe geri sayım göster (Netice uygulamaları ve Çook)</span></label><span class="ry-ipucu">Gün, saat, kişi sınırı ve öncelik Netice uygulamalarında ve neticeoptik.com\'da çalışır. SepetMix ve Çook yalnız başlangıç ve bitiş tarihine uyar.</span></div></details></section></div>' +
-      '<aside class="ry-onizleme"><h3>Önizleme</h3><button class="btn primary" type="button" id="yerinde">Uygulamalarda ve sitede gör</button><div id="uyari"></div><div id="on"></div></aside></div>' +
+      '<aside class="ry-onizleme"><h3 id="on-baslik">Önizleme</h3><button class="btn primary" type="button" id="yerinde">Uygulamalarda ve sitede gör</button><div id="uyari"></div>' + (toplu ? '<button class="btn ghost" type="button" id="hepsine" hidden></button>' : '') + '<div id="on"></div></aside></div>' +
       '<div class="ry-cekmece-alt"><button class="btn ghost" type="button" data-kapat>Vazgeç</button><button class="btn primary" type="button" id="yayinla">' + (asil ? 'Değişiklikleri yayınla' : 'Yayınla') + '</button></div></div>';
-    $$('[data-kapat]', m).forEach(function (b) { b.onclick = function () { if (k.asil.concat(k.diger ? k.diger.asil : []).some(function (a) { return (a.yeni || a.sablon) && !a.yol; }) && !confirm('Yayınlanmadan kapatılsın mı?')) return; kapat(); }; });
+    $$('[data-kapat]', m).forEach(function (b) { b.onclick = function () { if ((toplu ? ogeler.length : k.asil.concat(k.diger ? k.diger.asil : []).some(function (a) { return (a.yeni || a.sablon) && !a.yol; })) && !confirm('Yayınlanmadan kapatılsın mı?')) return; kapat(); }; });
     $$('[data-k]', m).forEach(function (el) { el.oninput = function () { (/^(sure|ses|zemin)$/.test(el.dataset.k) ? ic() : k)[el.dataset.k] = el.type === 'number' ? Math.min(10, Math.max(2, Number(el.value) || 4)) : el.value.trim(); if (el.dataset.k === 'bitis') sablonSayaci(); if (/^(sure|zemin)$/.test(el.dataset.k)) onizle(); else uyari(); }; });
     $$('[data-sayi]', m).forEach(function (el) { el.onchange = function () { k[el.dataset.sayi] = Number(el.value); }; });
     $$('[data-kutu]', m).forEach(function (el) { el.onchange = function () { (el.dataset.kutu === 'tekrar' ? ic() : k)[el.dataset.kutu] = el.checked; gecisNotu(); uyari(); }; });
@@ -671,16 +730,21 @@
     });
     $$('[name=dil]', m).forEach(function (r) { r.onchange = function () { k.dil = r.value; $('#dil-kutu', m).hidden = k.dil === 'tr'; uyari(); }; });
     $$('[name=diller]', m).forEach(function (r) { r.onchange = function () { k.diller = $$('[name=diller]:checked', m).map(function (x) { return x.value; }); uyari(); }; });
+    if (toplu) $('#hepsine', m).onclick = function () {
+      ogeler.forEach(function (o) { if (o.tur === k.tur && o !== ogeler[os]) o.uyar = kopya(k.uyar); });
+      bildir('Yerleşim hepsine uygulandı.');
+    };
     $('#yerinde', m).onclick = function () {
       var h = C.hataBul(k, PROJELER).filter(function (x) { return /görsel|Video|yer seçin|Şablon/i.test(x); })[0];
       if (h) { bildir(h, true); return; }
-      Onizle.kampanya(k, canliDosya);
+      Onizle.kampanya(toplu ? C.topluKur(k, [ogeler[os]])[0] : k, canliDosya);
     };
     $('#yayinla', m).onclick = function () {
       var h = uyari();
       if (h.length) { bildir(h[0], true); return; }
       zamanlar.forEach(clearInterval);
-      ilerleme(k, asil, false, 'Yayınlanıyor');
+      if (toplu) isIlerleme(C.topluKur(k, ogeler).map(function (x) { return { asil: null, k: x, d: 'bekliyor', not: 'Sırada', hatalar: {} }; }), false, ogeler.length > 1 ? ogeler.length + ' reklam yayınlanıyor' : 'Yayınlanıyor');
+      else ilerleme(k, asil, false, 'Yayınlanıyor');
     };
     icerikCiz(); turKutulari(); asilCiz(); hedefCiz(); onizle();
     // Kayıtlı şablonların küçük resmi tasarımın son hâlinden çizilir.
@@ -852,16 +916,20 @@
   }
   /** Seçili kampanyaları sırayla işler; biri olmazsa ötekiler sürer, olmayanlar yeniden denenebilir. */
   function topluIlerleme(secilen, is, deger, baslik) {
-    var m = $('#modal'), sil = is === 'sil';
-    var isler = secilen.map(function (asil) {
+    var sil = is === 'sil';
+    isIlerleme(secilen.map(function (asil) {
       var y = sil ? { k: kopya(asil) } : C.topluUygula(asil, is, deger, PROJELER);
       return { asil: asil, k: y.k, d: y.k ? 'bekliyor' : 'atlandi', not: y.neden || 'Sırada', hatalar: {} };
-    });
+    }), sil, baslik);
+  }
+  /** isler: [{asil (yeni reklamda null), k, d, not, hatalar}] */
+  function isIlerleme(isler, sil, baslik) {
+    var m = $('#modal');
     var AD = { bekliyor: ['taslak', 'Sırada'], atlandi: ['taslak', 'Atlandı'], suruyor: ['planli', 'Sürüyor'], tamam: ['yayinda', 'Tamam'], hata: ['durduruldu', 'Olmadı'] };
     m.hidden = false; document.body.style.overflow = 'hidden';
     m.innerHTML = '<div class="ry-cekmece rm-cekmece" style="width:min(620px,100%)"><div class="ry-cekmece-bas"><h2>' + esc(baslik) + '</h2></div><div class="ry-form rm-ilerleme" id="i-liste"></div><div class="ry-cekmece-alt"><span class="ry-ipucu" id="i-not" aria-live="polite"></span><div class="row"><button class="btn ghost" id="i-yeniden" type="button" hidden>Olmayanları yeniden dene</button><button class="btn primary" id="i-kapat" type="button" disabled>Kapat</button></div></div></div>';
     function ciz_() {
-      $('#i-liste').innerHTML = isler.map(function (x) { return '<div class="rm-adim" data-adim="' + x.asil.id + '"><div><b>' + esc(x.asil.ad) + '</b><small>' + esc(x.not) + '</small></div><span class="ry-rozet-durum d-' + AD[x.d][0] + '">' + AD[x.d][1] + '</span></div>'; }).join('');
+      $('#i-liste').innerHTML = isler.map(function (x) { return '<div class="rm-adim" data-adim="' + (x.k || x.asil).id + '"><div><b>' + esc((x.k || x.asil).ad) + '</b><small>' + esc(x.not) + '</small></div><span class="ry-rozet-durum d-' + AD[x.d][0] + '">' + AD[x.d][1] + '</span></div>'; }).join('');
     }
     async function calis() {
       S.mesgul = true; $('#i-yeniden').hidden = true; $('#i-kapat').disabled = true;
@@ -1069,6 +1137,7 @@
   }
   function girisGoster(hata) { $('#uygulama').hidden = true; $('#giris').hidden = false; $('#giris-hata').textContent = hata || ''; }
   $('#yeni-dugme').onclick = function () { duzenleyici(null); };
+  $('#toplu-dugme').onclick = function () { duzenleyici(null, null, true); };
   $('#giris-form').onsubmit = function (e) {
     e.preventDefault(); var b = $('#giris-form button'); b.disabled = true;
     girisYap($('#giris-anahtar').value, $('#giris-hatirla').checked).catch(function (er) { girisGoster(er.message); }).then(function () { b.disabled = false; });
