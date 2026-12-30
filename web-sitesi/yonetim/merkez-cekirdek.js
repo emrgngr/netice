@@ -262,6 +262,26 @@
     return h;
   }
 
+  // ---------- Toplu ekleme ----------
+  var TOPLU_SINIR = 20;
+  /** Ortak ayarlar (k) + dosyalar → her dosya için bağımsız kampanya. ogeler: [{ad, baglanti, tur, asil, uyar}] */
+  function topluKur(k, ogeler) {
+    var idler = {}, ortak = Object.assign({}, k); delete ortak.asil; // asil tarayıcı nesneleri taşır, kopyalanmaz
+    return ogeler.map(function (o) {
+      var y = Object.assign(yeniKampanya(), JSON.parse(JSON.stringify(ortak))), id = yeniKimlik();
+      while (idler[id]) id = yeniKimlik();
+      idler[id] = 1;
+      return Object.assign(y, { id: id, ad: o.ad, tur: o.tur, asil: o.asil.slice(), uyar: JSON.parse(JSON.stringify(o.uyar || {})), baglanti: o.baglanti || k.baglanti, dosya: {}, imza: {}, poster: '', cook: {}, sonuc: {} });
+    });
+  }
+  /** Bütün dosyalarda aynı olan hata bir kez, dosyaya özel olan reklamın adıyla yazılır. */
+  function topluHata(k, ogeler, ps) {
+    if (!ogeler.length) return ['En az bir görsel ya da video seçin.'].concat(hataBul(Object.assign({}, k, { ad: 'x', asil: [{ en: 1, boy: 1 }], tur: 'gorsel' }), ps));
+    var l = topluKur(k, ogeler).map(function (x) { return hataBul(x, ps); }), ortak = l[0].filter(function (h) { return l.every(function (y) { return y.indexOf(h) >= 0; }); }), out = ortak.slice();
+    l.forEach(function (y, i) { y.forEach(function (h) { if (ortak.indexOf(h) < 0) out.push((i + 1) + '. reklam' + (ogeler[i].ad ? ' (' + ogeler[i].ad + ')' : '') + ': ' + h); }); });
+    return out;
+  }
+
   function yaz(kayit, alan, deger) {
     if (deger == null || deger === '' || (Array.isArray(deger) && !deger.length)) delete kayit[alan];
     else kayit[alan] = deger;
@@ -440,7 +460,7 @@
 
   kok.ReklamCekirdek = {
     parcalar: parcalar, yerSayisi: yerSayisi,
-    topluUygula: topluUygula, topluListe: topluListe, seritKilitli: seritKilitli,
+    TOPLU_SINIR: TOPLU_SINIR, topluKur: topluKur, topluHata: topluHata, topluUygula: topluUygula, topluListe: topluListe, seritKilitli: seritKilitli,
     OLCULER: OLCULER, GECISLER: GECISLER, VIDEO_MODLARI: VIDEO_MODLARI, ODAKLAR: ODAKLAR, ONCELIKLER: ONCELIKLER, secenek: secenek, alanOlcu: alanOlcu, sayfaBandi: sayfaBandi, slaytBaglantisi: slaytBaglantisi, videoModu: videoModu, DEPO: DEPO, DAL: DAL, RAW: RAW, MERKEZ_DOSYA: MERKEZ_DOSYA, MERKEZ_MEDYA: MERKEZ_MEDYA, KID: KID,
     projeler: projeler, alanBul: alanBul, yeniKampanya: yeniKampanya, kampanyaKimligi: kampanyaKimligi, gerekenOlculer: gerekenOlculer,
     enUygun: enUygun, hataBul: hataBul, kayitlar: kayitlar, listeAdi: listeAdi, listeyeIsle: listeyeIsle, merkezeIsle: merkezeIsle, durum: durum,
