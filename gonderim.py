@@ -1,4 +1,5 @@
-"""İnceleme gönderimi. gonderim.py durum|ekle|gonder <programlar>
+"""İnceleme gönderimi. gonderim.py durum|ekle|gonder|yeniden <programlar>
+yeniden: reddedilen kalemi çözüldü işaretler ve yeniden yollar (kullanıcı onayıyla).
 ekle: taslağa sürümü ve aboneliği koyar (geri alınabilir). gonder: taslakta ikisi de varsa Apple'a yollar (GERİ ALINMAZ, yalnız kullanıcı onayıyla)."""
 import sys
 import mac_imza as m
@@ -35,5 +36,15 @@ for k in P:
     if IS == 'gonder':
         adlar = {x[0] for x in var}
         if s['attributes']['state'] != 'READY_FOR_REVIEW' or not {'appStoreVersion', 'subscriptionVersion'} <= adlar: print('  GÖNDERİLMEDİ, eksik'); continue
+        r = m.call('PATCH', f"/reviewSubmissions/{s['id']}", {'data': {'type': 'reviewSubmissions', 'id': s['id'], 'attributes': {'submitted': True}}}, fatal=False)
+        print('  GÖNDERİLDİ' if r else '  HATA', r and r['data']['attributes']['state'])
+    if IS == 'yeniden':
+        if s['attributes']['state'] != 'UNRESOLVED_ISSUES': print('  YOLLANMADI, durum uygun değil'); continue
+        ok = True
+        for i in al(f"/reviewSubmissions/{s['id']}/items"):
+            if i['attributes']['state'] == 'REJECTED':
+                r = m.call('PATCH', f"/reviewSubmissionItems/{i['id']}", {'data': {'type': 'reviewSubmissionItems', 'id': i['id'], 'attributes': {'resolved': True}}}, fatal=False)
+                print('  ÇÖZÜLDÜ' if r else '  HATA', r and r['data']['attributes']['state']); ok = ok and bool(r)
+        if not ok: continue
         r = m.call('PATCH', f"/reviewSubmissions/{s['id']}", {'data': {'type': 'reviewSubmissions', 'id': s['id'], 'attributes': {'submitted': True}}}, fatal=False)
         print('  GÖNDERİLDİ' if r else '  HATA', r and r['data']['attributes']['state'])
