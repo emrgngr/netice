@@ -289,14 +289,15 @@ def supheli(eski, yeni, farklar, bugun):
     return ''
 
 
-def gecikmis_mi(eski, yeni, bugun, ilk):
+def gecikmis_mi(eski, yeni, bugun):
     """Fark yeni bir değişiklik değil de elimizdeki metnin zaten eski kalmış
     olması mı? (Kütüphanenin alındığı kaynak bazı yönetmeliklerde aylarca geriden
-    geliyordu.) Böyle metin sessizce tazelenir, "değişti" diye duyurulmaz."""
+    geliyordu; güncel kaynak bir gün açılmazsa bu ancak sonraki denetimde görülür.)
+    Böyle metin sessizce tazelenir, "değişti" diye duyurulmaz."""
     t = not_tarihleri(yeni, bugun) - not_tarihleri(eski, bugun)
     if not t or not eski.get('gun'):
         return False
-    sinir = datetime.date.fromisoformat(eski['gun'][:10]) - datetime.timedelta(days=45 if ilk else 200)
+    sinir = datetime.date.fromisoformat(eski['gun'][:10]) - datetime.timedelta(days=45)
     return max(t) < sinir.isoformat()
 
 
@@ -416,7 +417,7 @@ def kayda_cevir(k, metin, gun):
     return {x: y for x, y in taban.items() if y not in (None, '', [])}
 
 
-def denetle(k, eski, gun, kaynaklar=None, ilk=False):
+def denetle(k, eski, gun, kaynaklar=None):
     """{'durum': ayni|ilk|degisti|tazelendi|eski|supheli|yok, 'yeni', 'farklar', 'neden', 'kaynak'}"""
     kaynaklar = kaynaklar or KAYNAK
     bugun = datetime.date.fromisoformat(gun)
@@ -442,7 +443,7 @@ def denetle(k, eski, gun, kaynaklar=None, ilk=False):
             if not f:
                 return {'durum': 'ayni', 'kaynak': ad}  # güncel kaynaklardan biri aynıysa değişiklik yoktur
             neden = supheli(eski, yeni, f, bugun)
-            r = {'durum': 'supheli' if neden else ('tazelendi' if gecikmis_mi(eski, yeni, bugun, ilk) else 'degisti'), 'neden': neden, 'yeni': yeni, 'farklar': f, 'kaynak': ad}
+            r = {'durum': 'supheli' if neden else ('tazelendi' if gecikmis_mi(eski, yeni, bugun) else 'degisti'), 'neden': neden, 'yeni': yeni, 'farklar': f, 'kaynak': ad}
         if sonuc is None or (sonuc['durum'] in ('eski', 'supheli') and r['durum'] in ('degisti', 'tazelendi')):
             sonuc = r
     if sonuc['durum'] in ('degisti', 'tazelendi'):
@@ -477,7 +478,7 @@ def main(argv=None):
     izleme = izle.durumu_oku(os.path.join(S, 'mevzuat_izleme.json'))
     dizin = _oku(metin_yolu('dizin')) or {}
     oto = _oku(os.path.join(S, 'mevzuat_otomatik.json')) or {'surum': 1, 'degisiklikler': []}
-    denetlenen = set(oto.get('denetlenen', []))  # en az bir kez sorunsuz karşılaştırılanlar
+    oto.pop('denetlenen', None)  # eski düzenin alanı
 
     def is_(k):
         e = _oku(metin_yolu(k['id']))
@@ -485,7 +486,7 @@ def main(argv=None):
         if k['kut'] and (e is None or e.get('gun', '') < k['kut'].get('gun', '')):
             e = k['kut']
         try:
-            return k, e, denetle(k, e, gun, ilk=k['id'] not in denetlenen)
+            return k, e, denetle(k, e, gun)
         except Exception as x:  # noqa: BLE001  tek metin bütün denetimi durdurmasın
             return k, e, {'durum': 'yok', 'neden': f'{type(x).__name__}: {x}'[:200]}
 
@@ -494,8 +495,6 @@ def main(argv=None):
         for k, eski, r in havuz.map(is_, liste):
             du = r['durum']
             degisti = False
-            if du in ('ayni', 'ilk', 'degisti', 'tazelendi'):
-                denetlenen.add(k['id'])
             if du in ('ilk', 'degisti', 'tazelendi'):
                 _yaz(metin_yolu(k['id']), r['yeni'])
                 if k['kut']:
@@ -531,7 +530,6 @@ def main(argv=None):
 
     sinir = (datetime.date.fromisoformat(gun) - datetime.timedelta(days=SAKLA_GUN)).isoformat()
     oto['degisiklikler'] = [x for x in yeni_duyuru + oto['degisiklikler'] if x['tespit'] >= sinir][:max(EN_COK_KAYIT, len(yeni_duyuru))]
-    oto['denetlenen'] = sorted(denetlenen)
     _yaz(os.path.join(S, 'mevzuat_otomatik.json'), oto, 1)
     _yaz(metin_yolu('dizin'), dizin, 1)
     _yaz(os.path.join(S, 'mevzuat_izleme.json'), dict(sorted(izleme.items())), 1)
