@@ -2,7 +2,7 @@ name: berrak
 description: "Netice Berrak: bilgisayarda ve telefonda güvenli temizlik."
 publish_to: 'none'
 
-version: 0.2.0+3
+version: 0.2.1+4
 
 environment:
   sdk: ^3.14.0
@@ -10,6 +10,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  audioplayers: ^6.8.1
   material_ui: ^1.11.1
   crypto: ^3.0.8
   ffi: ^2.2.0
@@ -36,6 +37,7 @@ flutter:
     - assets/brand/
     - assets/fonts/
     - assets/cizim/
+    - assets/sounds/
   fonts:
     - family: PlusJakartaSans
       fonts:

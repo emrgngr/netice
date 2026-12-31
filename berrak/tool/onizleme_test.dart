@@ -83,6 +83,18 @@ class FakeLibrary implements PhoneLibrary {
   @override
   Future<void> openStorage() async {}
   @override
+  Future<List<Doc>> pickDocs() async => [
+        Doc('b1', 'Yıllık plan 2026.docx', 3 * mb, at: DateTime(2026, 9, 4)),
+        Doc('b2', 'Matematik soru bankası (tarama).pdf', 412 * mb, at: DateTime(2026, 3, 18)),
+        Doc('b3', 'Eski telefon yedeği.zip', 1870 * mb, at: DateTime(2025, 6, 2)),
+        Doc('b4', 'Veli toplantısı ses kaydı.m4a', 96 * mb, at: DateTime(2026, 11, 12)),
+        Doc('b5', 'Sunum Atatürk Haftası son düzeltilmiş hali.pptx', 148 * mb, at: DateTime(2026, 11, 9)),
+        Doc('b6', 'Not çizelgesi.xlsx', mb ~/ 2, at: DateTime(2026, 12, 20)),
+        Doc('b7', 'Paylaşılan belge.pdf', 21 * mb, canDelete: false),
+      ];
+  @override
+  Future<List<String>> removeDocs(List<String> ids) async => ids.where((i) => i != 'b6').toList();
+  @override
   Future<List<String>> remove(List<String> ids) async => ids;
   @override
   Future<PhoneScan> scan(progress, stopped) async => PhoneScan(4218, [
@@ -261,6 +273,23 @@ void main() {
           await t.pump(const Duration(seconds: 1));
         }
         expect(store.history.single.count, greaterThan(20));
+        await t.ensureVisible(find.text('Belgeler'));
+        await t.tap(find.text('Belgeler'));
+        await t.pump();
+        await t.pump(const Duration(seconds: 1));
+        await shoot(t, '${n}_5belge');
+        await t.tap(find.text('Sil'));
+        await t.pump();
+        await t.pump(const Duration(seconds: 1));
+        await shoot(t, '${n}_6belge_onay');
+        await t.tap(find.text('Kalıcı sil'));
+        await t.pump();
+        await t.pump(const Duration(seconds: 1));
+        await shoot(t, '${n}_7belge_sonuc');
+        await t.tap(find.byTooltip('Geri'));
+        await t.pump();
+        await t.pump(const Duration(seconds: 1));
+        expect(store.history.where((h) => h.title == 'Belgeler').single.count, 5);
       });
     }
   }

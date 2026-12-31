@@ -28,7 +28,7 @@ class _PhoneHomeState extends State<PhoneHome> {
   PhoneScan? scan;
   Access? access;
   int done = 0, total = 0;
-  bool busy = false, _stop = false;
+  bool busy = false, _stop = false, _picking = false;
 
   @override
   void initState() {
@@ -84,6 +84,25 @@ class _PhoneHomeState extends State<PhoneHome> {
     widget.store.add(HistoryItem(DateTime.now(), 'temizlik', 'Fotoğraf ve videolar',
         gone.values.fold(0, (a, b) => a + b), gone.length));
     await _disk();
+  }
+
+  Future<void> _docs() async {
+    if (_picking) return;
+    _picking = true;
+    try {
+      final l = await lib.pickDocs();
+      if (l.isEmpty || !mounted) return;
+      final gone = await Navigator.push<Map<String, int>>(
+          context, MaterialPageRoute(builder: (_) => DocsPage(l, lib)));
+      if (gone == null || gone.isEmpty || !mounted) return;
+      widget.store.add(HistoryItem(DateTime.now(), 'temizlik', 'Belgeler',
+          gone.values.fold(0, (a, b) => a + b), gone.length));
+      await _disk();
+    } catch (e) {
+      if (mounted) toast(context, 'Dosya penceresi açılamadı: $e');
+    } finally {
+      _picking = false;
+    }
   }
 
   @override
@@ -183,6 +202,8 @@ class _PhoneHomeState extends State<PhoneHome> {
                   s == null || s.screenshots.isEmpty
                       ? null
                       : () => _open(ShotListPage('Ekran görüntüleri', 'En eskiler üstte', s.screenshots, lib))),
+              _card(c, 'dosya', Icons.folder_open_rounded, 'Belgeler',
+                  'PDF, Word, ses, arşiv. Seçin, en büyükler üstte dizilsin.', null, _docs),
               if (Platform.isAndroid || widget.library != null)
                 _card(c, 'cihaz', Icons.storage_rounded, 'Uygulama önbellekleri',
                     'Bunları yalnız Android silebilir. Depolama ayarını açar.', null, lib.openStorage),
@@ -197,7 +218,7 @@ class _PhoneHomeState extends State<PhoneHome> {
                 Expanded(
                   child: Text(
                       '${month > 0 ? 'Bu ay ${bytes(month)} temizlediniz. ' : ''}'
-                      'Fotoğraflarınız telefondan çıkmaz. Siz seçip onaylamadan hiçbir şey silinmez.',
+                      'Dosyalarınız telefondan çıkmaz. Siz seçip onaylamadan hiçbir şey silinmez.',
                       style: ts(14, c.ink, FontWeight.w600)),
                 ),
               ]),
@@ -254,6 +275,19 @@ class _PhoneHomeState extends State<PhoneHome> {
                       set(() {});
                     }),
                 ]),
+                if (widget.store.prefs.splash) ...[
+                  const SizedBox(height: 18),
+                  Text('Açılış melodisi', style: ts(15, c.ink, FontWeight.w800)),
+                  const SizedBox(height: 10),
+                  Wrap(spacing: 8, runSpacing: 8, children: [
+                    for (final e in const {true: 'Çal', false: 'Çalma'}.entries)
+                      Choice(e.value, widget.store.prefs.melody == e.key, () {
+                        widget.store.prefs.melody = e.key;
+                        widget.store.savePrefs();
+                        set(() {});
+                      }),
+                  ]),
+                ],
                 const SizedBox(height: 18),
                 Text(privacyNote, style: ts(13, c.sub)),
                 const SizedBox(height: 10),

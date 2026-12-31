@@ -1,3 +1,4 @@
+import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:material_ui/material_ui.dart';
@@ -171,6 +172,166 @@ class _ThumbState extends State<_Thumb> {
           ]),
         ),
       ),
+    );
+  }
+}
+
+/// Telefonun dosya penceresinden seçilen belgeler, büyükten küçüğe.
+class DocsPage extends StatefulWidget {
+  final List<Doc> docs;
+  final PhoneLibrary lib;
+  const DocsPage(this.docs, this.lib, {super.key});
+  @override
+  State<DocsPage> createState() => _DocsPageState();
+}
+
+class _DocsPageState extends State<DocsPage> with _Picking {
+  @override
+  PhoneLibrary get lib => widget.lib;
+  late var docs = mergeDocs(const [], widget.docs);
+  bool picking = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _select(docs);
+  }
+
+  void _select(Iterable<Doc> l) => selected.addAll({for (final d in l) if (d.canDelete) d.id: d.size});
+
+  Future<void> _add() async {
+    setState(() => picking = true);
+    try {
+      final l = await lib.pickDocs();
+      if (!mounted) return;
+      final known = {for (final d in docs) d.id};
+      setState(() {
+        _select(l.where((d) => !known.contains(d.id)));
+        docs = mergeDocs(docs, l);
+      });
+    } catch (e) {
+      if (mounted) toast(context, 'Dosya penceresi açılamadı: $e');
+    } finally {
+      if (mounted) setState(() => picking = false);
+    }
+  }
+
+  @override
+  Future<void> removeSelected() async {
+    final n = selected.length, total = selected.values.fold(0, (a, b) => a + b);
+    final names = [for (final d in docs) if (selected.containsKey(d.id)) d.name];
+    if (!await confirm(context, title: '${count(n)} dosya kalıcı silinsin mi?',
+        lines: [
+          '${names.take(3).join('\n')}${n > 3 ? '\nve ${count(n - 3)} dosya daha' : ''}',
+          'Toplam ${bytes(total)}. Bu dosyalar çöp kutusuna gitmez, geri getirilemez.',
+          if (Platform.isIOS) 'iCloud gibi bir bulut klasöründeki dosya, bulutta ve diğer cihazlarınızda da silinir.',
+        ],
+        ok: 'Kalıcı sil', danger: true)) {
+      return;
+    }
+    if (!mounted) return;
+    setState(() => deleting = true);
+    try {
+      final r = await lib.removeDocs(selected.keys.toList());
+      if (!mounted) return;
+      var size = 0;
+      for (final id in r) {
+        final s = selected.remove(id);
+        if (s == null) continue;
+        size += s;
+        gone[id] = s;
+      }
+      docs = docs.where((d) => !gone.containsKey(d.id)).toList();
+      final left = n - r.length;
+      toast(context, [
+        if (r.isNotEmpty) '${count(r.length)} dosya silindi, ${bytes(size)} yer açıldı.',
+        if (left > 0) '${count(left)} dosyanın silinmesine telefon izin vermedi. Onu telefonun Dosyalar uygulamasından silebilirsiniz.',
+      ].join(' '));
+    } catch (e) {
+      if (mounted) toast(context, 'Silinemedi: $e');
+    } finally {
+      if (mounted) setState(() => deleting = false);
+    }
+  }
+
+  static (IconData, Color) _look(String ext) => switch (ext) {
+        'pdf' => (Icons.picture_as_pdf_rounded, const Color(0xFFC62828)),
+        'doc' || 'docx' || 'odt' || 'rtf' || 'txt' => (Icons.description_rounded, const Color(0xFF1565C0)),
+        'xls' || 'xlsx' || 'ods' || 'csv' => (Icons.table_chart_rounded, const Color(0xFF047857)),
+        'ppt' || 'pptx' || 'odp' => (Icons.slideshow_rounded, const Color(0xFFB45309)),
+        'zip' || 'rar' || '7z' || 'gz' || 'tar' => (Icons.folder_zip_rounded, const Color(0xFF6D4C41)),
+        'mp3' || 'm4a' || 'wav' || 'ogg' || 'flac' || 'opus' => (Icons.audio_file_rounded, const Color(0xFF6A1B9A)),
+        'mp4' || 'mov' || 'mkv' || 'avi' || 'webm' => (Icons.video_file_rounded, const Color(0xFF283593)),
+        'jpg' || 'jpeg' || 'png' || 'heic' || 'webp' || 'gif' => (Icons.image_rounded, const Color(0xFF00838F)),
+        'apk' => (Icons.android_rounded, const Color(0xFF2E7D32)),
+        _ => (Icons.insert_drive_file_rounded, const Color(0xFF546E7A)),
+      };
+
+  Widget _row(C c, Doc d) {
+    final on = selected.containsKey(d.id);
+    final (icon, color) = _look(d.ext);
+    return Semantics(
+      selected: on,
+      child: Panel(
+        selected: on, padding: const EdgeInsets.all(14),
+        onTap: deleting || !d.canDelete
+            ? null
+            : () => setState(() => on ? selected.remove(d.id) : selected[d.id] = d.size),
+        child: Row(children: [
+          IconDisc(icon, size: 50, color: Colors.white, bg: color),
+          const SizedBox(width: 13),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(d.name, style: ts(14.5, c.ink, FontWeight.w700, 1.3)),
+              const SizedBox(height: 4),
+              Text('${bytes(d.size)}${d.at == null ? '' : ' · ${day(d.at!)}'}', style: ts(13, c.sub, FontWeight.w600)),
+              if (!d.canDelete) ...[
+                const SizedBox(height: 4),
+                Text('Telefon bu dosyanın buradan silinmesine izin vermiyor.', style: ts(12.5, c.goldInk, FontWeight.w600)),
+              ],
+            ]),
+          ),
+          const SizedBox(width: 8),
+          if (d.canDelete)
+            Icon(on ? Icons.check_circle_rounded : Icons.circle_outlined, color: on ? c.em : c.sub, size: 26)
+          else
+            Icon(Icons.lock_rounded, color: c.sub, size: 22),
+        ]),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final c = C.of(context);
+    final can = docs.where((d) => d.canDelete).length;
+    final all = can > 0 && selected.length == can;
+    final more = OutlinedButton.icon(
+        onPressed: picking || deleting ? null : _add, icon: const Icon(Icons.add_rounded, size: 20),
+        label: const Text('Başka dosya ekle'));
+    return frame(
+      'Belgeler', '${count(docs.length)} dosya, en büyükler üstte',
+      [
+        TextButton(
+            onPressed: can == 0 || deleting
+                ? null
+                : () => setState(() {
+                      selected.clear();
+                      if (!all) _select(docs);
+                    }),
+            child: Text(all ? 'Hiçbiri' : 'Hepsi')),
+        const SizedBox(width: 6),
+      ],
+      docs.isEmpty
+          ? ListView(padding: const EdgeInsets.all(18), children: [
+              EmptyNote('geri', Icons.check_circle_rounded, 'Tertemiz', 'Seçtiğiniz dosyalar silindi.', action: more)
+            ])
+          : ListView.separated(
+              padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
+              itemCount: docs.length + 1,
+              separatorBuilder: (_, _) => const SizedBox(height: 10),
+              itemBuilder: (_, i) => i < docs.length ? _row(c, docs[i]) : Center(child: more),
+            ),
     );
   }
 }

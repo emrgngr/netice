@@ -72,6 +72,18 @@ class _SettingsPageState extends State<SettingsPage> {
                   s.savePrefs();
                 }),
             ]),
+            if (s.prefs.splash) ...[
+              const SizedBox(height: 18),
+              Text('Açılış melodisi', style: ts(14, c.sub, FontWeight.w700)),
+              const SizedBox(height: 8),
+              Wrap(spacing: 8, runSpacing: 8, children: [
+                for (final e in const {true: 'Çal', false: 'Çalma'}.entries)
+                  Choice(e.value, s.prefs.melody == e.key, () {
+                    s.prefs.melody = e.key;
+                    s.savePrefs();
+                  }),
+              ]),
+            ],
           ]),
         ),
         Panel(
