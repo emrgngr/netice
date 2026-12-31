@@ -211,3 +211,23 @@ export const ONERI_ID_RE = /^on_[a-z0-9]{12}$/;
 export function newSuggestionId(rand = Math.random) {
   return "on_" + newApplicationId(rand).slice(3);
 }
+
+const ONERI_URUN_AD = {
+  netice: "Netice", sinavuyg: "Netice Sınav", kolluk: "Netice Kolluk", kitabe: "Netice Kitabe",
+  kunye: "Netice Künye", mihman: "Netice Mihman", nizam: "Netice Nizam", ekip: "Netice Ekip",
+};
+
+/** Site sahibine giden e-posta. Yalnız düz metindir; konuya ziyaretçinin yazdığı ileti girmez. */
+export function suggestionMail(o) {
+  const tur = o.tur === "sorun" ? "Sorun" : "Öneri";
+  const urun = ONERI_URUN_AD[o.urun] + (o.surum ? " " + o.surum : "");
+  const m = {
+    from: { email: "bildirim@neticeoptik.com", name: "Netice öneri formu" },
+    to: "info@neticeoptik.com",
+    subject: `${tur}: ${urun}`,
+    text: `${tur} · ${urun}${o.dil && o.dil !== "tr" ? " · sayfa dili: " + o.dil : ""}\n\n${o.metin}\n\n--\n` +
+      (o.eposta ? `Yanıt için: ${o.eposta} (bu e-postayı yanıtlamanız yeterli)` : "Gönderen e-posta adresi bırakmadı."),
+  };
+  if (o.eposta) m.replyTo = o.eposta;
+  return m;
+}
