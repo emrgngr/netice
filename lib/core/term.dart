@@ -73,6 +73,23 @@ class TermReport {
     return a.isEmpty ? 0 : a.reduce((x, y) => x + y) / a.length;
   }
 
+  /// Açılışta seçili gelen sınıf ve dönem: en son sınavın sınıfı; içinde
+  /// bulunulan dönemde sınav yoksa tüm yıl. Sonucu olan sınav yoksa null.
+  static (String, Term)? defaultSelection(AppStore store, DateTime now) {
+    final last = store.exams
+        .where((e) => store.sheetsOf(e.id).isNotEmpty)
+        .fold<Exam?>(null, (a, e) => a == null || e.date.isAfter(a.date) ? e : a);
+    if (last == null) return null;
+    final current = Term.current(now);
+    return (last.className, current.contains(last.date) ? current : Term.around(now).last);
+  }
+
+  /// Sınıfın dönemdeki sonucu olan sınavları, tarih sırasıyla.
+  static List<Exam> examsOf(AppStore store, String? className, Term term) => store.exams
+      .where((e) => e.className == className && term.contains(e.date) && store.sheetsOf(e.id).isNotEmpty)
+      .toList()
+    ..sort((a, b) => a.date.compareTo(b.date));
+
   /// Okul numarasına göre sıralı öğrenciler. Sınava girmeyen bir sınav
   /// öğrencinin ortalamasına katılmaz (ağırlıklar yeniden dağıtılır).
   static TermReport build(AppStore store, String className, Term term, List<Exam> exams,

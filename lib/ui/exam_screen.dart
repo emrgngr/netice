@@ -45,6 +45,7 @@ import 'bulk_results_xlsx_screen.dart';
 import 'marked_batch_screen.dart';
 import '../reports/student_bundle.dart' show StudentDoc;
 import 'teaching_screen.dart';
+import 'pro_preview_screen.dart';
 import 'pro_screen.dart';
 import 'personal_review_ui.dart';
 import 'parent_send_screen.dart';
@@ -2050,8 +2051,8 @@ class _Heatmap extends StatelessWidget {
 }
 
 /// Öğrenci karnesi önizlemesini açar; [studentId] verilirse o öğrenciyle başlar.
+/// Pro değilse karne filigranlı gösterilir (bkz. [ProPreviewScreen]).
 Future<void> openCardsPreview(BuildContext context, Exam exam, {String? studentId}) async {
-  if (!await requirePro(context, ProFeature.studentCards) || !context.mounted) return;
   final store = StoreScope.of(context);
   final results = store.resultsOf(exam);
   final byId = store.studentById;
@@ -2059,26 +2060,48 @@ Future<void> openCardsPreview(BuildContext context, Exam exam, {String? studentI
     for (final r in results)
       if (byId[r.sheet.studentId] != null) (byId[r.sheet.studentId]!.id, byId[r.sheet.studentId]!.fullName),
   ]..sort((a, b) => a.$2.compareTo(b.$2));
-  await Navigator.of(context).push(MaterialPageRoute(
-    builder: (_) => StudentCardsPreview(
-      title: tr('Öğrenci karnesi'),
-      baseFileName: '${_safe(exam.name)}_karne',
-      students: students,
-      initialStudentId: studentId,
-      // Tek öğrencinin karnesi velinin dilinde (Öğrenci > Velinin dili).
-      build: (id) => inLanguage(
-          id == null ? null : byId[id]?.parentLanguage,
-          () => buildStudentCardsPdf(
-              exam: exam,
-              results: results,
-              students: byId,
-              onlyStudentId: id,
-              school: store.reportSchool,
-              notes: developmentNotes(store, id == null ? results.map((r) => r.sheet.studentId) : [id]),
-              history: developmentHistory(store, exam, id == null ? results.map((r) => r.sheet.studentId) : [id]),
-              studyTopics: BankAnalysis.studyTopics(exam, results, BankStore.instance, only: id == null ? null : [id]))),
-    ),
-  ));
+  final locked = !store.isPro && students.isNotEmpty;
+  if (!locked && (!await requirePro(context, ProFeature.studentCards) || !context.mounted)) return;
+
+  // Tek öğrencinin karnesi velinin dilinde (Öğrenci > Velinin dili).
+  Future<Uint8List> build(String? id) => inLanguage(
+      id == null ? null : byId[id]?.parentLanguage,
+      () => buildStudentCardsPdf(
+          exam: exam,
+          results: results,
+          students: byId,
+          onlyStudentId: id,
+          school: store.reportSchool,
+          notes: developmentNotes(store, id == null ? results.map((r) => r.sheet.studentId) : [id]),
+          history: developmentHistory(store, exam, id == null ? results.map((r) => r.sheet.studentId) : [id]),
+          studyTopics: BankAnalysis.studyTopics(exam, results, BankStore.instance, only: id == null ? null : [id])));
+
+  Route<void> cards(String? id) => MaterialPageRoute(
+      builder: (_) => StudentCardsPreview(
+          title: tr('Öğrenci karnesi'),
+          baseFileName: '${_safe(exam.name)}_karne',
+          students: students,
+          initialStudentId: id,
+          build: build));
+
+  await Navigator.of(context).push(!locked
+      ? cards(studentId)
+      : MaterialPageRoute(
+          builder: (_) => ProPreviewScreen(
+                title: tr('Öğrenci karnesi'),
+                docs: [
+                  ProPreviewDoc(
+                    label: tr('Öğrenci karnesi'),
+                    feature: ProFeature.studentCards,
+                    note: tr('{0} öğrencinin karnesi hazır. Pro ile tamamını açın, PDF olarak indirin, yazdırın ya da veliye gönderin.',
+                        [students.length]),
+                    students: students,
+                    build: build,
+                  ),
+                ],
+                initialStudentId: studentId,
+                onUnlocked: cards,
+              )));
 }
 
 /// Tek öğrencinin karnesini veliye gönderme penceresini açar: WhatsApp

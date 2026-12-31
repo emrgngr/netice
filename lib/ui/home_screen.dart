@@ -29,7 +29,6 @@ import 'bank/topic_to_exam_screen.dart';
 import 'bulk_delete.dart';
 import 'select_delete.dart';
 import 'rate_share.dart';
-import 'term_screen.dart';
 import '../core/updates.dart';
 import 'update_ui.dart';
 import 'exam_screen.dart';
@@ -39,8 +38,8 @@ import 'camera_scan_screen.dart';
 import 'student_detail_screen.dart';
 import 'students_screen.dart';
 import 'promo_card.dart';
+import 'pro_preview_screen.dart';
 import 'pro_screen.dart';
-import '../core/pro.dart';
 import 'phone_link_screen.dart';
 import 'trial_end_screen.dart';
 import 'mevzuat_ui.dart';
@@ -1887,11 +1886,7 @@ class _Insights extends StatelessWidget {
               section: Section.term,
               title: tr('Dönem sonu raporu'),
               subtitle: tr('Dönem sonu notu ve öğrenci kazanım karneleri'),
-              onTap: () async {
-                if (await requirePro(context, ProFeature.termReport) && context.mounted) {
-                  Navigator.of(context).push(MaterialPageRoute(builder: (_) => const TermScreen()));
-                }
-              },
+              onTap: () => openTermReport(context),
             ),
             ServiceCard(
               section: Section.school,

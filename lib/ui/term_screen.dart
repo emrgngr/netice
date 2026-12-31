@@ -45,14 +45,9 @@ class _TermScreenState extends State<TermScreen> {
     if (_init) return;
     _init = true;
     final store = StoreScope.of(context);
-    _term = Term.current(DateTime.now());
-    // Varsayılan: en son sınavın sınıfı; o dönemde sınav yoksa tüm yıl.
-    final withResults = store.exams.where((e) => store.sheetsOf(e.id).isNotEmpty).toList()
-      ..sort((a, b) => b.date.compareTo(a.date));
-    if (withResults.isNotEmpty) {
-      _class = withResults.first.className;
-      if (!_term.contains(withResults.first.date)) _term = Term.around(DateTime.now()).last;
-    }
+    final d = TermReport.defaultSelection(store, DateTime.now());
+    _class = d?.$1;
+    _term = d?.$2 ?? Term.current(DateTime.now());
   }
 
   String _safe(String s) => s.replaceAll(RegExp(r'[^\wğüşıöçĞÜŞİÖÇ -]'), '').replaceAll(' ', '_');
@@ -67,11 +62,7 @@ class _TermScreenState extends State<TermScreen> {
         if (store.sheetsOf(e.id).isNotEmpty) e.className,
     }.toList()..sort();
     final terms = Term.around(DateTime.now());
-    final candidates =
-        store.exams
-            .where((e) => e.className == _class && _term.contains(e.date) && store.sheetsOf(e.id).isNotEmpty)
-            .toList()
-          ..sort((a, b) => a.date.compareTo(b.date));
+    final candidates = TermReport.examsOf(store, _class, _term);
     final chosen = candidates.where((e) => !_off.contains(e.id)).toList();
     final report = _class == null || chosen.isEmpty
         ? null

@@ -50,6 +50,7 @@ import 'invite_screen.dart';
 import 'lan_sync_screen.dart';
 import 'new_exam_screen.dart';
 import 'official_exam_screen.dart';
+import 'pro_preview_screen.dart';
 import 'pro_screen.dart';
 import 'music_screen.dart';
 import 'sample_reports_screen.dart';
@@ -60,7 +61,6 @@ import 'settings_screen.dart' show pickLanguage;
 import 'student_detail_screen.dart';
 import 'students_screen.dart';
 import 'template_screen.dart';
-import 'term_screen.dart';
 import 'theme.dart';
 import 'offline_results_screen.dart';
 import 'results_inbox_screen.dart';
@@ -271,7 +271,7 @@ List<SearchEntry> featureEntries() => [
   _feature(MenuGroupId.library, tr('Kazanım listeleri'), tr('Müfredat kazanımlarını içe aktarın'), 'kazanim mufredat liste outcome curriculum',
       _Target(page: () => const OutcomeListsScreen(), icon: Icons.checklist_rounded)),
   _feature(MenuGroupId.results, tr('Dönem sonu raporu'), tr('Dönem notu, kazanım karnesi, e-Okul ve Excel'),
-      'donem sonu not karne e-okul eokul excel word term report', _Target(page: () => const TermScreen(), section: Section.term)),
+      'donem sonu not karne e-okul eokul excel word term report', _Target(action: openTermReport, section: Section.term)),
   _feature(MenuGroupId.institution, tr('Kurum bilgileri'), tr('Resmî yazı başlığı ve imza alanı'),
       'kurum okul resmi yazi baslik imza mudur ogretmen school', _Target(page: () => const SchoolScreen(), section: Section.school)),
   _feature(MenuGroupId.institution, tr('Not sistemi'), tr('Puanların nota çevrilmesi'), 'not sistemi harf not olcek grade scale',
