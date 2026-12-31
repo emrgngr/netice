@@ -15,6 +15,8 @@ DAILY_LIMIT = "2000000"
 APPLICATION_LIMIT = "200"
 # Bir günde kabul edilecek en fazla kullanıcı yorumu (site formu).
 REVIEW_LIMIT = "300"
+# Bir günde kabul edilecek en fazla öneri ve sorun iletisi (site /oneri formu).
+SUGGESTION_LIMIT = "300"
 
 [[durable_objects.bindings]]
 name = "SAYAC"
