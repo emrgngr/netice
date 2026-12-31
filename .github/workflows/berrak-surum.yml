@@ -1,7 +1,7 @@
 name: Netice Berrak sürüm paketi
 
 # Android (APK + AAB), Windows (kurulum, klasör, MSIX), Mac (DMG) hazırlar ve
-# iPhone derlemesini denetler. Dosyalar çalışmanın "Artifacts" bölümündedir.
+# iPhone derlemesini denetler. Dosyalar 'berrak-son-surum' sürüm sayfasına konur.
 on:
   workflow_dispatch:
   # Sürüm numarası (berrak/pubspec.yaml) ya da bu dosya değişince de çalışır.
@@ -171,3 +171,35 @@ jobs:
           cache: true
       - run: flutter pub get
       - run: flutter build ios --release --no-codesign --build-number=${{ github.run_number }}
+
+  paket:
+    name: Sürüm sayfasına yükle
+    needs: [android, windows, macos]
+    # Mac koşucusu kapasite yüzünden iptal olsa da hazır paketler yüklenir.
+    if: ${{ !cancelled() && needs.android.result == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: .
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          path: d
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+          N: ${{ github.run_number }}
+        run: |
+          mkdir -p out
+          cp d/android/flutter-apk/app-release.apk out/Netice-Berrak-Android.apk
+          cp d/android/bundle/release/app-release.aab out/Netice-Berrak-GooglePlay.aab
+          [ -d d/windows ] && cp d/windows/* out/ || true
+          [ -f d/mac/Netice-Berrak-Mac.dmg ] && cp d/mac/Netice-Berrak-Mac.dmg out/ || true
+          cp d/acilis/acilis.png out/Windows-Acilis.png || true
+          ls -la out
+          gh release view berrak-son-surum -R "$R" >/dev/null 2>&1 || \
+            gh release create berrak-son-surum -R "$R" --target "${{ github.sha }}" --prerelease --title "Netice Berrak deneme sürümü" --notes "Netice Berrak deneme dosyaları."
+          gh release edit berrak-son-surum -R "$R" --notes "Derleme $N · ${{ github.ref_name }} · ${{ github.sha }}"
+          gh release upload berrak-son-surum -R "$R" --clobber out/*
