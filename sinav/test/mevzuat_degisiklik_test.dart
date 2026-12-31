@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:netice_sinav/core/content.dart';
@@ -36,6 +37,56 @@ Map<String, Object?> _kayit(String id, {List<String> konular = const [], List<St
 void main() {
   final s = DegisiklikService.instance;
   tearDown(() => s.debugSet(null));
+
+  test('kendiliğinden bulunan kayıt: görüldüğü gün, kütüphane bağlantısı', () {
+    final d = degisiklikleriCoz({
+      'degisiklikler': [
+        _kayit('elle', tarih: '2026-12-10'),
+        {
+          ..._kayit('oto'),
+          'yururluk': null,
+          'tespit': '2026-12-29',
+          'maddeler': [
+            {'ad': 'X ek m. 3', 'yeni': 'Yeni', 'kutuphane': 'km_ktk', 'madde': '3', 'maddeTur': 1},
+          ],
+        },
+      ],
+    }).first;
+    expect((d.id, d.yururluk, d.tarih), ('oto', null, DateTime(2026, 12, 29)));
+    expect((d.maddeler.single.kanun, d.maddeler.single.no, d.maddeler.single.tur), ('km_ktk', '3', KMaddeTur.ek));
+  });
+
+  testWidgets('profil kartı: izin yokken "Bildirimleri aç", reddedilince ayar yolu, açılınca tek satır', (t) async {
+    TestDefaultBinaryMessenger m() => t.binding.defaultBinaryMessenger;
+    const ch = MethodChannel('netice_sinav/hatirlatma');
+    var izin = false, izinVer = false;
+    final cagri = <String>[];
+    m().setMockMethodCallHandler(ch, (c) async {
+      cagri.add(c.method);
+      if (c.method == 'izinDurumu') return izin;
+      if (c.method == 'izin') return izin = izinVer;
+      return null;
+    });
+    MevzuatBildirim.destekliTest = true;
+    addTearDown(() {
+      MevzuatBildirim.destekliTest = null;
+      m().setMockMethodCallHandler(ch, null);
+    });
+    await t.pumpWidget(ProgressScope(progress: _p(), child: MaterialApp(theme: buildTheme(SinavColors.day), home: const Scaffold(body: BildirimleriAcKarti()))));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(const ValueKey('bildirimleri-ac')));
+    await t.pumpAndSettle();
+    await t.tap(find.text('Ayarları aç'));
+    expect(cagri, contains('ayarAc'));
+    // Ayarlardan dönüş: izin yeniden okunur.
+    izinVer = true;
+    izin = true;
+    t.binding.handleAppLifecycleStateChanged(AppLifecycleState.inactive);
+    t.binding.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+    await t.pumpAndSettle();
+    expect(find.byKey(const ValueKey('bildirimleri-ac')), findsNothing);
+    expect(find.text('Bildirimler açık: mevzuat değişince haberin olur.'), findsOneWidget);
+  });
 
   test('ayrıştırma: bozuk ve başka uygulamanın kaydı atlanır, en yeni önce', () {
     final l = degisiklikleriCoz({
@@ -78,6 +129,8 @@ void main() {
 
   test('yalnız kendi konularındaki değişiklik gösterilir, görülen bir daha çıkmaz', () {
     final p = _p();
+    expect(p.mevzuatHepsi, AppFlavor.kolluk);
+    p.setMevzuatHepsi(false);
     final benim = DegisiklikService.konularim(p).first;
     s.debugSet({
       'degisiklikler': [
@@ -89,6 +142,11 @@ void main() {
     expect(s.okunmamis(p).map((d) => d.id).toSet(), {'benim', 'genel'});
     p.markMevzuatSeen('benim');
     expect(s.okunmamis(p).map((d) => d.id), ['genel']);
+    // "Bütün mevzuat": başka konunun değişikliği de gelir, telefon da onu izler.
+    p.setMevzuatHepsi(true);
+    expect(s.okunmamis(p).map((d) => d.id).toSet(), {'baska', 'genel'});
+    expect(MevzuatBildirim.veri(p)['konular'], containsAll(['olmayan_konu', Content.subjects.last.topics.last.id]));
+    p.setMevzuatHepsi(false);
     final v = MevzuatBildirim.veri(p);
     expect(v['uygulama'], AppFlavor.feedName);
     expect(v['bilinen'], ['baska', 'benim', 'genel']);

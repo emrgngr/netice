@@ -172,7 +172,8 @@ Temel ve yenileme eğitimleri **Bakanlıktan faaliyet izni alan özel eğitim ku
 | Ders saati | **40 dakika**, iki ders arası en az **10 dakika** |
 | Atış (temel ve yenileme) | **25 fişek**, en az **15 isabet** |
 | Yıllık hizmet içi atış | Silahlı görevliye her yıl en az **25 fişekle** |
-| Yenileme eğitimi | **Beş yılda bir**, **60 ders saati** (10 saati silah) |
+| Yenileme eğitimi | **Beş yılda bir**, **en az 60 ders saati** (8 saati silah) |
+| Devam (2025) | Bir dersin **%25'inden fazlasına** katılmayan o dersi tamamlamamış sayılır; programı **bir yılda** bitirmeyenin kursla ilişiği kesilir |
 | Memur uzman eğitici | Haftada en çok **20 saat** ders; emekli veya özel sektördeki eğitici en çok **45 saat**; bir kurumda en fazla **üç farklı ders** |
 
 Havalimanlarında çalışacak görevliler **Sivil Havacılık Güvenliği** ve **Uyuşturucu Madde Bilgileri**, limanlarda çalışacaklar **ISPS Kod çerçevesinde Deniz Limanı Güvenliği** derslerini almak zorundadır. 2024 değişikliğiyle **hizmet içi** ve **alan eğitimleri** Bakanlıkça, eğitim kurumlarınca veya kuruluşların kendilerince verilebilir hâle gelmiştir. Silah ve atış uygulamaları **poligonda** yapılır; kendi poligonu olmayan kurum kullanacağı poligonu **on beş gün** içinde valiliğe bildirir. En az **yirmi görevli** istihdam eden birimler, valilik uygun görürse yenileme eğitimini **yerinde** yapabilir; şirketten hizmet alanlar bu imkândan yararlanamaz.
@@ -195,24 +196,27 @@ Silahsız görevlilerin temel eğitimi 100 saatten az olamaz ve silah eğitimi z
 
 Temel ve yenileme eğitimini tamamlayanlar **yazılı ve uygulamalı sınava** girer. Yazılı sınav soruları **Merkezi Sınav Komisyonunca** hazırlanır ve illerde yapılır; sınav yeri ve tarihi **en az on beş gün** önceden ilan edilir.
 
-- **Yazılı sınav:** Eğitim konularının tamamını kapsayan **100 soruluk birinci kısım** ve silah bilgisini ölçen **25 soruluk ikinci kısım**.
+4 Temmuz 2025 değişikliği sınavın soru sayısını ve başarı ölçütünü değiştirmiştir; eski kaynaklardaki "100 + 25 soru, ortalama 60, her kısım 50" kuralı artık geçerli değildir.
+
+- **Temel eğitim yazılı sınavı:** Eğitim konularının tamamını kapsayan **80 soruluk birinci kısım** ve silah bilgisini ölçen **20 soruluk ikinci kısım**.
+- **Yenileme eğitimi yazılı sınavı:** **40 soruluk birinci kısım** ve **20 soruluk ikinci kısım**.
 - **Uygulamalı sınav:** Bakanlıkça belirlenen mesafeden **5 fişekle** atış; yazılı sınavdan hemen sonra yapılır.
 
-**Değerlendirme:** Birinci kısım 100 puan üzerinden; ikinci kısım (**50 puan**) ile atış (**50 puan**) toplanarak 100 puanlık "silah bilgisi ve uygulama" puanı bulunur. Silahlı adayın başarı puanı bu iki puanın **aritmetik ortalamasıdır**. Başarılı sayılmak için **ortalamanın en az 60**, **her iki kısmın en az 50** olması gerekir. **Silahsız** görevliler yalnız birinci kısmı cevaplar ve **en az 60** almalıdır.
+**Değerlendirme (m. 39):** Yazılının birinci kısmı, ikinci kısmı ve uygulamalı sınav **ayrı ayrı 100 puan** üzerinden değerlendirilir. **Silahlı** aday, **üçünden de ayrı ayrı en az 60** almalıdır. Sınav puanı; birinci kısmın **%50**'si, ikinci kısmın **%25**'i ve uygulamanın **%25**'i toplanarak bulunur. **Silahsız** görevliler yalnız birinci kısmı cevaplar ve **en az 60** almalıdır.
 
-Başarısız aday, kursa yeniden devam etmeden **bir yıl içinde** birbirini izleyen **üç sınava daha** girebilir; toplam **dört sınavda** başarısız olan yeniden kursa devam etmek zorundadır. Yenileme eğitimi sınavı ise **seviye tespiti** içindir; puan sertifikaya işlenir ve işverence yükselmede dikkate alınabilir. Sınav belgeleri **altı ay** saklanır. Başarılı olanlara valilikçe onaylı **Özel Güvenlik Eğitim Sertifikası** verilir; temel ve yenileme sertifikaları **beş yıl** geçerlidir.
+Başarısız aday, kursa yeniden devam etmeden **bir yıl içinde** birbirini izleyen **beş sınava daha** girebilir; toplam **altı sınavda** başarısız olan yeniden kursa devam etmek zorundadır. Yenileme eğitimi sınavı ise **seviye tespiti** içindir; puan sertifikaya işlenir ve işverence yükselmede dikkate alınabilir. Sınav belgeleri **altı ay** saklanır. Başarılı olanlara valilikçe onaylı **Özel Güvenlik Eğitim Sertifikası** verilir; temel ve yenileme sertifikaları **beş yıl**, alan eğitimi sertifikası ise **süresiz** geçerlidir (m. 41).
 
 :::ornek Başarı puanı
-Silahlı görev yapmak üzere eğitim alan Kerem, yazılı sınavın 100 soruluk birinci kısmından 72 puan, 25 soruluk silah bilgisi kısmından 50 üzerinden 22 puan ve atıştan 50 üzerinden 24 puan almıştır. Kerem'in durumu nedir?
+Silahlı görev yapmak üzere eğitim alan Kerem, yazılı sınavın birinci kısmından 72, silah bilgisi kısmından 56 ve uygulamalı sınavdan 68 puan almıştır. Kerem'in durumu nedir?
 
-A) Ortalaması 59 olduğundan başarısızdır
-B) Ortalaması 60'ın üzerinde ve her kısım 50'nin üzerinde olduğundan başarılıdır
-C) Silah kısmı 50'nin altında olduğu için başarısızdır
+A) Silah bilgisi kısmından 60 alamadığından başarısızdır
+B) Sınav puanı 67 olduğundan başarılıdır
+C) Her kısımdan 50'yi geçtiği için başarılıdır
 D) Birinci kısım 60'ın üzerinde olduğu için başarılıdır
-E) Ortalaması 46 olduğundan başarısızdır
+E) Sınav puanı 56 olduğundan başarısızdır
 ---
 **Çözüm**
-Silah bilgisi ve uygulama puanı: 22 + 24 = 46'dır. Başarı puanı: (72 + 46) / 2 = 59 olur. Ortalama 60'ın altında kaldığı gibi ikinci kısım puanı da 50'nin altındadır. Bu nedenle Kerem başarısızdır; kursa devam etmeden bir yıl içinde üç sınava daha girebilir.
+Sınav puanı: 72 × %50 + 56 × %25 + 68 × %25 = 36 + 14 + 17 = 67 olur. Ancak silahlı adayın her üç bölümden ayrı ayrı en az 60 alması gerekir. Kerem silah bilgisi kısmından 56 aldığı için başarısızdır; kursa devam etmeden bir yıl içinde beş sınava daha girebilir.
 **Doğru cevap: A.**
 :::
 
@@ -224,17 +228,17 @@ Rapor denetlenen birimin dosyasında, valilikte ve gerekirse Bakanlıkta saklan�
 
 **İdari para cezası (m. 46):** Kişi veya kuruluştan **en az yedi gün** süre verilerek savunma istenir; savunması yeterli görülmeyene **ilçede kaymakamın, ilde valinin onayıyla** ceza verilir. Onaylar **yedi gün** içinde mal müdürlüğüne veya defterdarlığa gönderilir ve ceza 6183 sayılı Kanun'a göre tahsil edilir.
 
-İş Kanunu'na göre çalıştırılacak **engelli ve eski hükümlü** sayısının hesabında özel güvenlik görevlileri **dikkate alınmaz** (m. 47). Eğitim, sınav ve belgelendirme ücretleri Bakanlıkça belirlenir ve **Polis Akademisi Başkanlığı Döner Sermaye İşletmesi** aracılığıyla yürütülür.
+İş Kanunu'na göre çalıştırılacak **engelli ve eski hükümlü** sayısının hesabında özel güvenlik görevlileri **dikkate alınmaz** (m. 47). Eğitim, sınav ve belgelendirme ücretleri Bakanlıkça belirlenir ve ilgisine göre **Polis Akademisi** veya **Jandarma ve Sahil Güvenlik Akademisi Döner Sermaye İşletmesi** aracılığıyla yürütülür (ek m. 1). Eğitim kurumlarının uygulayacağı **ders saati taban ücretini** ise özel güvenlik **komisyonu** her yıl ocak ayında belirler; ücret 1 Şubat'tan itibaren bir yıl geçerlidir (ek m. 2).
 
 :::akilda Akılda kalsın
 - Komisyon: **vali yardımcısı** başkanlığında emniyet, jandarma, ticaret ve sanayi odası; eşitlikte başkan, çekimser yok.
 - Sürekli izin **10 iş günü**; geçici izin **48 saat önce başvuru, 24 saat önce sonuç**; banka kendi para naklinde izin yok.
 - Personel, sigorta, giriş-çıkış bildirimi **15 gün**; güvenlik planı **30 gün**; sona erdirme başvurusu **1 ay önce**.
 - Silah: önce fiziki önlem; her silaha **25 fişek**; devir **6 ay + 2 ay**.
-- Eğitim **120 saat** (silahsız 100), yenileme **60 saat / 5 yıl**; atış **25'te 15**.
-- Sınav **100 + 25 soru + 5 fişek**; ortalama **60**, her kısım **50**; denetimde ve savunmada **7 gün**.
+- Eğitim **120 saat** (silahsız 100), yenileme **en az 60 saat / 5 yıl**; atış **25'te 15**.
+- Sınav **80 + 20 soru + 5 fişek**; silahlıda **her bölümden 60**; başarısız olana **5 hak daha**; denetimde ve savunmada **7 gün**.
 :::
 
 :::dayanak
-Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik (dayanak: 5188 sayılı Kanun m. 26), 2005–2024 yılları arasında yapılan değişiklikler işlenmiş hâli. Konu anlatımında mevzuat.gov.tr'de yayımlanan 12.12.2026 tarihli güncel resmî metin esas alınmıştır.
+Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik (dayanak: 5188 sayılı Kanun m. 26), 2005–2025 yılları arasında yapılan değişiklikler (son olarak RG 04.07.2025/32946 ve RG 17.07.2025/32958) işlenmiş hâli. Konu anlatımında mevzuat.gov.tr'de yayımlanan 12.12.2026 tarihli güncel resmî metin esas alınmıştır.
 :::

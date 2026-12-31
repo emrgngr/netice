@@ -55,19 +55,39 @@
 }
 
 /* Slider */
-.nr-slider { position: relative; display: grid; }
-.nr-slider .nr-slayt { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .7s ease, transform .7s ease, visibility 0s .7s; }
-.nr-slider .nr-slayt.on { opacity: 1; visibility: visible; transition: opacity .7s ease, transform .7s ease; }
-.nr-gecis-kaydir .nr-slayt { transform: translateX(4%); }
-.nr-gecis-kaydir .nr-slayt.on { transform: none; }
-.nr-gecis-yakinlas .nr-slayt { transform: scale(1.06); }
-.nr-gecis-yakinlas .nr-slayt.on { transform: none; }
+.nr-slider { position: relative; display: grid; overflow: hidden; perspective: 900px; --nr-sure: .6s; --nr-egri: cubic-bezier(.65, 0, .35, 1); }
+.nr-slider .nr-slayt { grid-area: 1 / 1; visibility: hidden; min-width: 0; }
+.nr-slider .nr-slayt.on { visibility: visible; z-index: 1; }
+.nr-slider .nr-slayt.cik { visibility: visible; z-index: 0; }
+.nr-dondu.nr-gecis-kaydir .nr-slayt.on { animation: nr-kaydir-gir var(--nr-sure) var(--nr-egri); }
+.nr-dondu.nr-gecis-kaydir .nr-slayt.cik { animation: nr-kaydir-cik var(--nr-sure) var(--nr-egri) forwards; }
+.nr-dondu.nr-gecis-dikey .nr-slayt.on { animation: nr-dikey-gir var(--nr-sure) var(--nr-egri); }
+.nr-dondu.nr-gecis-dikey .nr-slayt.cik { animation: nr-dikey-cik var(--nr-sure) var(--nr-egri) forwards; }
+.nr-dondu.nr-gecis-sol .nr-slayt.on { animation: nr-sol-gir var(--nr-sure) var(--nr-egri); }
+.nr-dondu.nr-gecis-yakinlas .nr-slayt.on { animation: nr-yakinlas-gir var(--nr-sure) var(--nr-egri); }
+.nr-dondu.nr-gecis-cevir .nr-slayt.on { animation: nr-cevir-gir .7s linear; }
+.nr-dondu.nr-gecis-cevir .nr-slayt.cik { animation: nr-cevir-cik .7s linear forwards; }
+@keyframes nr-kaydir-gir { from { transform: translateX(100%); } }
+@keyframes nr-kaydir-cik { to { transform: translateX(-100%); } }
+@keyframes nr-dikey-gir { from { transform: translateY(100%); } }
+@keyframes nr-dikey-cik { to { transform: translateY(-100%); } }
+@keyframes nr-sol-gir { from { opacity: 0; } }
+@keyframes nr-yakinlas-gir { from { opacity: 0; transform: scale(1.18); } }
+@keyframes nr-cevir-cik { 0% { transform: none; animation-timing-function: cubic-bezier(.65, 0, 1, 1); } 50%, 100% { transform: rotateY(-90deg); } }
+@keyframes nr-cevir-gir { 0%, 50% { transform: rotateY(90deg); animation-timing-function: cubic-bezier(0, 0, .35, 1); } 100% { transform: none; } }
 .nr-noktalar { position: absolute; left: 0; right: 0; bottom: 10px; display: flex; justify-content: center; gap: 6px; z-index: 3; }
 .nr-noktalar button { width: 8px; height: 8px; border-radius: 999px; border: 0; padding: 0; background: rgba(255, 255, 255, .55); cursor: pointer; transition: width .3s; box-shadow: 0 0 0 1px rgba(0, 0, 0, .15); }
 .nr-noktalar button.on { width: 22px; background: #fff; }
 
 /* Video */
 .nr-video video { aspect-ratio: 16 / 9; object-fit: cover; background: #062C22; max-height: 420px; }
+/* Yerleşimi seçilmiş video: kutu sabit, video içine yerleşir. */
+.nr-video-kutu { position: relative; overflow: hidden; aspect-ratio: 16 / 9; max-height: 420px; width: 100%; background: #111; }
+.nr-video .nr-video-kutu video { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; aspect-ratio: auto; background: none; object-fit: contain; }
+.nr-video .nr-yer-doldur video { object-fit: cover; }
+.nr-video .nr-yer-uzat video { object-fit: fill; }
+.nr-video-zemin { position: absolute; inset: -24px; background: center / cover; filter: blur(18px) brightness(.8); }
+.nr-ses { position: absolute; left: 10px; bottom: 10px; z-index: 3; width: 34px; height: 34px; border: 0; border-radius: 99px; display: grid; place-items: center; cursor: pointer; color: #fff; background: rgba(0, 0, 0, .5); }
 
 /* İndirim kodu */
 .nr-kod {
@@ -109,6 +129,7 @@
 .nr-yapiskan .nr-baslik { font-size: 1.02rem; }
 .nr-yapiskan .nr-reklam .nr-logo { width: 44px; height: 44px; padding: 5px; border-radius: 10px; }
 .nr-yapiskan .nr-video video { max-height: 110px; aspect-ratio: auto; }
+.nr-yapiskan .nr-video-kutu { aspect-ratio: 5 / 1; max-height: 128px; }
 body.nr-yapiskan-var { padding-bottom: 150px; }
 @media (max-width: 760px) {
   body.nr-yapiskan-var { padding-bottom: 96px; }
@@ -142,6 +163,7 @@ body.nr-yapiskan-var .nr-kose { bottom: 160px; }
 
 @media (prefers-reduced-motion: reduce) {
   .nr-reklam, .nr-slider .nr-slayt, .nr-yapiskan, .nr-kose { transition: none; }
+  .nr-slider .nr-slayt { animation: none !important; }
 }
 @media print { .nr-bant, .nr-yapiskan, .nr-kose { display: none !important; } }
 

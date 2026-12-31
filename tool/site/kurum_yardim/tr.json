@@ -237,5 +237,60 @@
       "Hayır. Program biyometrik bilgi toplamaz."
     ]
   ],
-  "giris_videosuz": "Netice kurum programlarının kılavuzlarını indirin, merak ettiklerinizin yanıtını okuyun. Kılavuzlar ücretsizdir, kayıt gerekmez."
+  "giris_videosuz": "Netice kurum programlarının kılavuzlarını indirin, merak ettiklerinizin yanıtını okuyun. Kılavuzlar ücretsizdir, kayıt gerekmez.",
+  "ekip": "Kurulum, özlük dosyası, izin kuralları, puantaj, teşkilat ve kadro, işe alım, istatistik, rapor ve bilgi notu, yetkiler, kurum ağı ve yedekleme.",
+  "ekip_sss": [
+    [
+      "İnternet gerekli mi?",
+      "Hayır. Günlük işler için internet gerekmez. Lisans satın alınırken ve denetlenirken Microsoft Store’a bağlanılır; kayıtlarınız gönderilmez."
+    ],
+    [
+      "Bilgiler size ya da başka bir yere gönderiliyor mu?",
+      "Hayır. Program kayıtları üreticiye ya da internete göndermez. Kayıtlar kurulu olduğu bilgisayarda durur, siz çıkarmadıkça başka yere gitmez."
+    ],
+    [
+      "Kurumumuzun ağı internete kapalı. Program çalışır mı?",
+      "Evet. Bilgisayarlar birbirine yalnız kurum ağı üzerinden bağlanır, kayıtlar ana bilgisayarda kalır. Kurmadan ve ağ erişimini açmadan önce bilgi işlem biriminizin yazılı onayını alın."
+    ],
+    [
+      "Telefon uygulaması var mı?",
+      "Hayır. Kurum ağını açarsanız program telefon ve tablet tarayıcısında da çalışır. Çalışanlar kendi sayfalarını telefondan açabilir."
+    ],
+    [
+      "Excel listemin başlıkları farklı. Yine de aktarabilir miyim?",
+      "Evet. Tanınmayan sütunları açılır listeden siz eşlersiniz. Önce Dene deyin, hiçbir şey kaydedilmeden sonuç gösterilir."
+    ],
+    [
+      "İstediğim bilgi alanı programda yok. Ne yapabilirim?",
+      "Ayarlar › Ek alanlar sayfasında yeni alan ya da yeni bölüm ekleyin. Eklediğiniz alanlar aramada, listelerde, Excel aktarmada ve istatistikte de kullanılır."
+    ],
+    [
+      "Kurumumuzda memur ve işçi birlikte çalışıyor. İzinleri ayrı hesaplanır mı?",
+      "Evet. Her istihdam türü için ayrı kural yazabilirsiniz. Kural kişinin istihdam türüne göre kendiliğinden seçilir."
+    ],
+    [
+      "Bayram izne denk gelirse ne olur?",
+      "Resmî tatiller yıllık izinden sayılmaz. Hafta tatilinin sayılıp sayılmayacağını kuralda siz seçersiniz."
+    ],
+    [
+      "Program bordro hesaplar mı?",
+      "Hayır. Vergi ve sigorta hesabı yapmaz. Puantajı ve fazla çalışmayı bordro programınız için Excel dosyası olarak verir."
+    ],
+    [
+      "Nöbet ve vardiya çizelgesi yazabilir miyim?",
+      "Bu iş için Netice Nizam hazırlandı. Raporlar › Netice Nizam personel listesi dosyasını oraya aktarabilirsiniz."
+    ],
+    [
+      "Çalışan başkasının bilgisini görebilir mi?",
+      "Hayır. Yalnız aynı birimde o günlerde olmayanların adını ve tarihini görür, nedenini görmez. Bunu da Ayarlar › Personel sayfası bölümünden kapatabilirsiniz."
+    ],
+    [
+      "Bilgisayar bozulursa kayıtlar ne olur?",
+      "Yalnız yedekten geri gelir. Bu yüzden ikinci yedek klasörünü başka bir aygıtta seçin ve kurtarma kodunu saklayın. Yedek bilgisayar tanımladıysanız görevi o devralır."
+    ],
+    [
+      "Nasıl edinebiliriz?",
+      "Program yakında Microsoft Store’da olacak. Fiyatı ve deneme süresi o gün bu sitede yazacak. Kılavuzu şimdiden okuyabilirsiniz."
+    ]
+  ]
 }

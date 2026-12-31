@@ -10,6 +10,7 @@ import 'package:path_provider/path_provider.dart';
 import '../l10n/l10n.dart';
 import 'content.dart';
 import 'flavor.dart';
+import 'kolluk_kutuphane.dart' show KMaddeTur;
 import 'kolluk_rehber.dart';
 import 'progress.dart';
 
@@ -26,14 +27,20 @@ class DegisenMadde {
   /// Kütüphanedeki mevzuat kimliği ve madde numarası ("Maddeyi oku").
   final String kanun;
   final String no;
+  final KMaddeTur tur;
 
-  const DegisenMadde({required this.ad, this.konu = '', this.eski = '', required this.yeni, this.kanun = '', this.no = ''});
+  const DegisenMadde({required this.ad, this.konu = '', this.eski = '', required this.yeni, this.kanun = '', this.no = '', this.tur = KMaddeTur.madde});
 }
 
 /// Bir mevzuat değişikliği duyurusu.
 class MevzuatDegisikligi {
   final String id;
   final DateTime? yururluk;
+
+  /// Günlük denetimin değişikliği resmî metinde gördüğü gün (kendiliğinden
+  /// bulunanlarda). Yürürlük günü kesin bilinmiyorsa ekranda bu yazılır.
+  final DateTime? tespit;
+  DateTime? get tarih => tespit ?? yururluk;
 
   /// Değiştiren kanun ya da yönetmelik ("7593 sayılı Kanun").
   final String kanun;
@@ -54,6 +61,7 @@ class MevzuatDegisikligi {
   const MevzuatDegisikligi({
     required this.id,
     this.yururluk,
+    this.tespit,
     this.kanun = '',
     required this.baslik,
     this.kisa = '',
@@ -88,6 +96,7 @@ List<MevzuatDegisikligi> degisiklikleriCoz(Object? json, {String uygulama = AppF
     out.add(MevzuatDegisikligi(
       id: id,
       yururluk: DateTime.tryParse(s(e['yururluk'])),
+      tespit: DateTime.tryParse(s(e['tespit'])),
       kanun: s(e['kanun']),
       baslik: baslik,
       kisa: s(e['kisa']),
@@ -98,13 +107,23 @@ List<MevzuatDegisikligi> degisiklikleriCoz(Object? json, {String uygulama = AppF
         if (e['maddeler'] case final List m)
           for (final x in m)
             if (x is Map && s(x['ad']).isNotEmpty && s(x['yeni']).isNotEmpty)
-              DegisenMadde(ad: s(x['ad']), konu: s(x['konu']), eski: s(x['eski']), yeni: s(x['yeni']), kanun: s(x['kanun']), no: s(x['no'])),
+              DegisenMadde(
+                ad: s(x['ad']),
+                konu: s(x['konu']),
+                eski: s(x['eski']),
+                yeni: s(x['yeni']),
+                // Kendiliğinden bulunanlarda "kutuphane/madde" yazar: metnini
+                // internetten tazelemeyen eski sürümler düğmeyi göstermesin.
+                kanun: s(x['kanun']).isNotEmpty ? s(x['kanun']) : s(x['kutuphane']),
+                no: s(x['no']).isNotEmpty ? s(x['no']) : s(x['madde']),
+                tur: KMaddeTur.values.elementAtOrNull(x['maddeTur'] is int ? x['maddeTur'] as int : 0) ?? KMaddeTur.madde,
+              ),
       ],
       kaynak: s(e['kaynak']).startsWith('https://') ? s(e['kaynak']) : '',
     ));
   }
   final eski = DateTime(1900);
-  out.sort((a, b) => (b.yururluk ?? eski).compareTo(a.yururluk ?? eski));
+  out.sort((a, b) => (b.tarih ?? eski).compareTo(a.tarih ?? eski));
   return out;
 }
 
@@ -125,7 +144,7 @@ class DegisiklikService extends ChangeNotifier {
     final uzakIds = {for (final d in _uzak) d.id};
     final eski = DateTime(1900);
     liste = [..._uzak, for (final d in _paket) if (!uzakIds.contains(d.id)) d]
-      ..sort((a, b) => (b.yururluk ?? eski).compareTo(a.yururluk ?? eski));
+      ..sort((a, b) => (b.tarih ?? eski).compareTo(a.tarih ?? eski));
     notifyListeners();
   }
 
@@ -148,8 +167,12 @@ class DegisiklikService extends ChangeNotifier {
     };
   }
 
+  /// Haber verilecek konular: "Bütün mevzuat" seçiliyse hepsi.
+  Set<String> izlenen(Progress p) => p.mevzuatHepsi ? {for (final d in liste) ...d.konular, for (final s in Content.subjects) for (final t in s.topics) t.id} : konularim(p);
+
   List<MevzuatDegisikligi> ilgililer(Progress p) {
     if (liste.isEmpty) return const [];
+    if (p.mevzuatHepsi) return liste;
     final benim = konularim(p);
     return [for (final d in liste) if (d.ilgili(benim)) d];
   }
@@ -220,6 +243,14 @@ class MevzuatBildirim {
     }
   }
 
+  /// Telefonun bu uygulamaya ait bildirim ayarlarını açar (izin bir kez
+  /// reddedilince telefon izin penceresini bir daha göstermez).
+  static Future<void> ayarAc() async {
+    try {
+      await _ch.invokeMethod('ayarAc');
+    } catch (_) {}
+  }
+
   static Future<bool> izinIste(Progress p) async {
     try {
       if (await _ch.invokeMethod<bool>('izin') != true) return false;
@@ -238,7 +269,7 @@ class MevzuatBildirim {
         'acik': p.mevzuatBildirim,
         'adres': DegisiklikService.feedUrl,
         'uygulama': AppFlavor.feedName,
-        'konular': DegisiklikService.konularim(p).toList()..sort(),
+        'konular': DegisiklikService.instance.izlenen(p).toList()..sort(),
         'bilinen': [for (final d in DegisiklikService.instance.liste) d.id]..sort(),
         'baslik': tr('Mevzuat değişti'),
         'cokMetin': tr('Birden çok değişiklik var. Okumak için dokun.'),

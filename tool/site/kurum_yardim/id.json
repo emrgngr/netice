@@ -213,5 +213,60 @@
       "Tidak. Program tidak mengumpulkan data biometrik."
     ]
   ],
-  "giris_videosuz": "Unduh panduan program Netice untuk lembaga, dan temukan jawaban atas pertanyaan umum. Panduan gratis dan tidak perlu mendaftar."
+  "giris_videosuz": "Unduh panduan program Netice untuk lembaga, dan temukan jawaban atas pertanyaan umum. Panduan gratis dan tidak perlu mendaftar.",
+  "ekip": "Pemasangan, berkas pegawai, aturan cuti, rekap kehadiran, struktur organisasi dan formasi, rekrutmen, statistik, laporan dan nota informasi, hak akses, jaringan lembaga, dan pencadangan.",
+  "ekip_sss": [
+    [
+      "Apakah perlu internet?",
+      "Tidak. Pekerjaan sehari-hari tidak memerlukan internet. Microsoft Store dihubungi saat lisensi dibeli atau diperiksa; catatan Anda tidak dikirim."
+    ],
+    [
+      "Apakah data dikirim ke Anda atau pihak lain?",
+      "Tidak. Program tidak mengirim data ke pembuat atau ke internet. Data tetap di komputer tempat program dipasang dan tidak keluar kecuali Anda yang mengeluarkannya."
+    ],
+    [
+      "Jaringan lembaga kami tertutup dari internet. Apakah program berjalan?",
+      "Ya. Komputer saling terhubung hanya lewat jaringan lembaga dan catatan tetap di komputer utama. Minta persetujuan tertulis bagian TI sebelum memasang program dan mengaktifkan akses jaringan."
+    ],
+    [
+      "Apakah ada aplikasi ponsel?",
+      "Tidak. Jika jaringan lembaga dinyalakan, program juga bekerja di peramban ponsel dan tablet. Pegawai dapat membuka halamannya dari ponsel."
+    ],
+    [
+      "Judul kolom daftar Excel saya berbeda. Bisakah tetap diimpor?",
+      "Bisa. Kolom yang tidak dikenali Anda cocokkan dari daftar. Tekan Coba dulu untuk melihat hasil tanpa menyimpan."
+    ],
+    [
+      "Kolom yang saya perlukan tidak ada. Bagaimana?",
+      "Tambahkan kolom atau bagian baru di Pengaturan › Kolom tambahan. Kolom Anda juga dapat dipakai dalam pencarian, daftar, impor Excel, dan statistik."
+    ],
+    [
+      "Di tempat kami pegawai negeri dan buruh bekerja bersama. Apakah cutinya dihitung terpisah?",
+      "Ya. Anda dapat menulis aturan sendiri untuk tiap jenis kepegawaian. Aturannya dipilih dengan sendirinya menurut jenis kepegawaian orang itu."
+    ],
+    [
+      "Bagaimana jika hari libur jatuh saat cuti?",
+      "Hari libur resmi tidak dihitung sebagai cuti tahunan. Apakah libur mingguan dihitung, Anda pilih dalam aturan."
+    ],
+    [
+      "Apakah program menghitung gaji?",
+      "Tidak. Program tidak menghitung pajak dan asuransi. Absensi dan lembur diberikan sebagai berkas Excel untuk program penggajian Anda."
+    ],
+    [
+      "Bisakah saya membuat jadwal jaga dan sif?",
+      "Netice Nizam dibuat untuk itu. Berkas Laporan › Daftar pegawai untuk Netice Nizam dapat dimasukkan ke sana."
+    ],
+    [
+      "Bisakah pegawai melihat data orang lain?",
+      "Tidak. Ia hanya melihat nama dan tanggal orang di unit yang sama yang tidak hadir pada hari itu, bukan alasannya. Ini juga dapat dimatikan di Pengaturan › Halaman pegawai."
+    ],
+    [
+      "Apa yang terjadi pada data jika komputer rusak?",
+      "Data hanya kembali dari cadangan. Karena itu, pilih folder kedua di perangkat lain dan simpan kode pemulihan. Jika Anda sudah mengatur komputer cadangan, komputer itu mengambil alih."
+    ],
+    [
+      "Bagaimana cara mendapatkannya?",
+      "Program akan segera tersedia di Microsoft Store. Harga dan masa cobanya akan ditulis di situs ini pada hari itu. Panduannya sudah bisa Anda baca."
+    ]
+  ]
 }

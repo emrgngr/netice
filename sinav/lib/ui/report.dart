@@ -39,7 +39,7 @@ class ReportSheet {
       'Sebep: $reason',
       if (note.trim().isNotEmpty) 'Not: ${note.trim()}',
       'Dayanak: ${sourceOf(q) ?? '-'}',
-      'Uygulama sürümü: $appVersion',
+      'Uygulama sürümü: $gorunenSurum',
       '',
       'Soru: ${q.text}',
       for (var i = 0; i < q.options.length; i++) '${String.fromCharCode(65 + i)}) ${q.options[i]}',

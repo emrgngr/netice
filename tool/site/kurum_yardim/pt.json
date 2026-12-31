@@ -213,5 +213,60 @@
       "Não. O programa não coleta dados biométricos."
     ]
   ],
-  "giris_videosuz": "Descarregue os guias dos programas Netice para instituições e encontre respostas às perguntas mais comuns. Os guias são gratuitos e não exigem registo."
+  "giris_videosuz": "Descarregue os guias dos programas Netice para instituições e encontre respostas às perguntas mais comuns. Os guias são gratuitos e não exigem registo.",
+  "ekip": "Instalação, pastas funcionais, regras de férias e licenças, folha de ponto, organograma e vagas, contratação, estatísticas, relatórios e notas informativas, permissões, rede interna e backup.",
+  "ekip_sss": [
+    [
+      "Precisa de internet?",
+      "Não. O trabalho do dia a dia não precisa de internet. A Microsoft Store é contatada na compra e na verificação da licença; seus registros não são enviados."
+    ],
+    [
+      "As informações são enviadas a vocês ou a outro lugar?",
+      "Não. O programa não envia registros ao fabricante nem à internet. Eles ficam no computador onde está instalado e só saem se você os retirar."
+    ],
+    [
+      "A rede da nossa instituição não tem internet. O programa funciona?",
+      "Sim. Os computadores se conectam entre si só pela rede da instituição e os registros ficam no computador principal. Obtenha a autorização por escrito do setor de TI antes de instalar o programa e ativar o acesso pela rede."
+    ],
+    [
+      "Existe aplicativo de celular?",
+      "Não. Se você ligar a rede da instituição, o programa funciona também no navegador do telefone e do tablet. Os funcionários podem abrir a própria página no telefone."
+    ],
+    [
+      "Os títulos da minha lista do Excel são diferentes. Posso importar mesmo assim?",
+      "Sim. Você associa as colunas não reconhecidas em uma lista. Escolha Testar primeiro para ver o resultado sem gravar nada."
+    ],
+    [
+      "Falta um campo de que preciso. O que faço?",
+      "Acrescente um campo ou uma seção em Configurações › Campos adicionais. Seus campos também valem na busca, nas listas, na importação do Excel e nas estatísticas."
+    ],
+    [
+      "Aqui servidores e operários trabalham juntos. As licenças são calculadas separadamente?",
+      "Sim. Você pode escrever uma regra para cada tipo de vínculo. Ela é escolhida sozinha pelo tipo de vínculo da pessoa."
+    ],
+    [
+      "O que acontece se um feriado cair durante a licença?",
+      "Feriados não contam como férias anuais. Na regra, você escolhe se a folga semanal conta."
+    ],
+    [
+      "O programa calcula a folha de pagamento?",
+      "Não. Ele não calcula impostos nem previdência. Fornece a folha de ponto e as horas extras em arquivo Excel para o seu programa de pagamento."
+    ],
+    [
+      "Posso fazer escalas de plantão e turno?",
+      "O Netice Nizam foi feito para isso. Você pode levar para lá o arquivo Relatórios › Lista de pessoal para o Netice Nizam."
+    ],
+    [
+      "Um funcionário pode ver informações de outro?",
+      "Não. Ele vê só o nome e as datas de quem está ausente na mesma unidade nesses dias, não o motivo. Você também pode desligar isso em Configurações › Página do pessoal."
+    ],
+    [
+      "Se o computador quebrar, o que acontece com os registros?",
+      "Eles só voltam de um backup. Por isso, escolha a segunda pasta em outro dispositivo e guarde o código de recuperação. Se você definiu um computador de reserva, ele assume."
+    ],
+    [
+      "Como podemos obtê-lo?",
+      "O programa estará em breve na Microsoft Store. O preço e o período de teste serão publicados neste site nesse dia. Você já pode ler o guia."
+    ]
+  ]
 }

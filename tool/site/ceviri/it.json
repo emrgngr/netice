@@ -6654,5 +6654,721 @@
  "97769e735b237ab1": {
   "tr": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>Bir kapı için ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>Tek bilgisayarda ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a>",
   "c": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>Gratis per un ingresso. Provate Pro per 30 giorni.</span><span class=\"ku-ok\">Differenze tra Gratis e Pro →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>Gratis su un computer. Provate Pro per 30 giorni.</span><span class=\"ku-ok\">Differenze tra Gratis e Pro →</span></a>"
+ },
+ "b605ebff73e21729": {
+  "tr": "<b>Lisans alırken</b> ödemeyi Windows’ta Microsoft, Mac’te Apple alır; kart ve ödeme bilgileriniz bize ulaşmaz. Program, lisansın geçerli olup olmadığını bilgisayardaki mağazaya (Microsoft Store ya da App Store) sorar. Bu sırada kayıtlarınızdan hiçbir bilgi gönderilmez. Mac’te lisans, her yıl kendiliğinden yenilenen bir aboneliktir; Apple hesabınızın ayarlarından iptal edilir.",
+  "c": "<b>Quando acquistate una licenza</b>, il pagamento è gestito da Microsoft su Windows e da Apple su Mac; i dati della carta e del pagamento non arrivano mai a noi. Il programma chiede allo store sul computer (Microsoft Store o App Store) se la licenza è valida. Nessuna informazione dei vostri registri viene inviata. Su Mac la licenza è un abbonamento che si rinnova automaticamente ogni anno e si annulla dalle impostazioni del vostro account Apple."
+ },
+ "6313b8d66a32ad06": {
+  "tr": "<b>İnternete giden bilgi:</b> Yalnız lisans alınırken ve denetlenirken Microsoft Store’a ya da App Store’a bağlanılır.",
+  "c": "<b>Che cosa va su internet:</b> Il programma contatta Microsoft Store o App Store solo per l’acquisto e la verifica della licenza."
+ },
+ "418048e5d2f005a4": {
+  "tr": "Üç uygulamanın bilgisayar programları",
+  "c": "Programmi per computer delle tre app"
+ },
+ "57c1c93c6a9de238": {
+  "tr": "Netice ailesi: öğretmenler için optik okuyucu Netice, öğrenciler için Netice Sınav, polis, jandarma ve askerî personel için Netice Kolluk. Telefon, tablet ve bilgisayar; kayıt gerekmez, verileriniz cihazınızda.",
+  "c": "La famiglia Netice: il lettore ottico Netice per i docenti, Netice Sınav per gli studenti, Netice Kolluk per polizia, gendarmeria e personale militare. Telefono, tablet e computer; nessuna registrazione, i tuoi dati restano sul tuo dispositivo."
+ },
+ "3061bc19c62ac757": {
+  "tr": "Netice Sınav: 265.000'i aşkın soru, 1.300'ü aşkın konu, Türkiye'nin ve dünyanın 185 sınavı, ayrıntılı anlatım, hap bilgi kartları, denemeler, MEB-AGS ve 25 ÖABT branşı, YDS'de 23 dil, Netice Kolluk bölümü, Wi-Fi'da canlı yarışma. Telefon, tablet ve bilgisayar. Kayıt gerekmez, verilerin cihazında.",
+  "c": "Netice Sınav: oltre 265.000 domande, più di 1.300 argomenti, 185 esami della Turchia e del mondo, spiegazioni dettagliate, schede di ripasso rapido, simulazioni, MEB-AGS e 25 rami ÖABT, 23 lingue per YDS, sezione Netice Kolluk, gara dal vivo via Wi-Fi. Telefono, tablet e computer. Nessuna registrazione, i tuoi dati restano sul dispositivo."
+ },
+ "73e7fa8d2ba88271": {
+  "tr": "<span>Kayıt gerekmez</span><span>Üçü de ücretsiz iner</span><span>İnternetsiz çalışır</span><span>15 dil</span><span>Telefon, tablet ve bilgisayar</span>",
+  "c": "<span>Nessuna registrazione</span><span>Tutte e tre si scaricano gratis</span><span>Funziona offline</span><span>15 lingue</span><span>Telefono, tablet e computer</span>"
+ },
+ "817131b2cf9ad9ed": {
+  "tr": "<span>Kayıt gerekmez</span><span>İnternetsiz çalışır</span><span>Verilerin cihazında</span><span>Telefon, tablet ve bilgisayar</span><span>15 dilde arayüz</span>",
+  "c": "<span>Nessuna registrazione</span><span>Funziona senza internet</span><span>I dati restano sul dispositivo</span><span>Telefono, tablet e computer</span><span>Interfaccia in 15 lingue</span>"
+ },
+ "ce0bcc5209eba382": {
+  "tr": "Her uygulama o cihazın resmî mağazasından gelir; ödemeyi mağaza alır, kart bilgileriniz bize ulaşmaz.",
+  "c": "Ognuna arriva dallo store ufficiale del dispositivo; il pagamento lo riceve lo store e i dati della tua carta non ci arrivano."
+ },
+ "7d9dacc19daa36c2": {
+  "tr": "Üç uygulamanın da bilgisayar programı var. Telefondaki her şey bilgisayarda da açılır; büyük ekran, klavye kısayolları ve yazıcıyla birlikte daha hızlı çalışırsınız.",
+  "c": "Tutte e tre le app hanno un programma per computer. Tutto ciò che c'è sul telefono si apre anche sul computer; con schermo grande, scorciatoie da tastiera e stampante lavori più velocemente."
+ },
+ "c8557f89f293a4bd": {
+  "tr": "Üç uygulamanın da bilgisayar programı var. Telefondaki her şey bilgisayarda da açılır; büyük ekran, klavye, fare ve yazıcıyla işiniz daha hızlı biter.",
+  "c": "Tutte e tre le app hanno un programma per computer. Tutto ciò che c'è sul telefono si apre anche sul computer; con schermo grande, tastiera, mouse e stampante finisci prima."
+ },
+ "769f45545eee1af5": {
+  "tr": "Üç uygulamanın da bilgisayar programı var. Büyük ekranda PDF toplu okuma, geniş konu anlatımı, mevzuat ve tutanak yazdırma.",
+  "c": "Tutte e tre le app hanno un programma per computer. Su grande schermo: lettura PDF in blocco, lezioni ampie, normativa e stampa dei verbali."
+ },
+ "3504227f8db4abf1": {
+  "tr": "Üç uygulamanın da bilgisayar programı var. Ayrıntılar <a href=\"masaustu.html\">Masaüstü programlar</a> sayfasında.",
+  "c": "Tutte e tre le app hanno un programma per computer. Dettagli nella pagina <a href=\"masaustu.html\">Programmi desktop</a>."
+ },
+ "fee3231a02dca66d": {
+  "tr": "Üç program ayrı ayrı iner ve ücretsizdir. Güncellemeler kendiliğinden gelir.",
+  "c": "I tre programmi si scaricano separatamente e sono gratuiti. Gli aggiornamenti arrivano da soli."
+ },
+ "33e2458afd87300b": {
+  "tr": "Masaüstü programlar · Netice, Netice Sınav ve Netice Kolluk",
+  "c": "Programmi desktop · Netice, Netice Sınav, Netice Kolluk"
+ },
+ "d26791146d7c27ed": {
+  "tr": "Netice Kolluk, kolluk personeli ve adayları için kurulmuş ayrı bir uygulama. Mevzuat, ders anlatımı, hap bilgi, soru bankası, kolluk sözlüğü ve kariyer araçları yan yana: hem sınava hazırlanırken hem görevdeyken başvurulacak yer.",
+  "c": "Netice Kolluk è un'app dedicata al personale delle forze di polizia e ai candidati. Normativa, spiegazioni delle lezioni, nozioni essenziali, banca domande, glossario delle forze dell'ordine e strumenti di carriera sono uniti: un punto di riferimento sia durante la preparazione all'esame sia in servizio."
+ },
+ "8d55370eece562d4": {
+  "tr": "<a class=\"btn ghost\" href=\"masaustu.html\">Masaüstü programlar</a><a class=\"btn ghost\" href=\"fiyatlar.html#sinav\">Fiyatlar</a><a class=\"btn ghost\" href=\"sinav-gizlilik.html\">Gizlilik</a>",
+  "c": "<a class=\"btn ghost\" href=\"masaustu.html\">Programmi desktop</a><a class=\"btn ghost\" href=\"fiyatlar.html#sinav\">Prezzi</a><a class=\"btn ghost\" href=\"sinav-gizlilik.html\">Privacy</a>"
+ },
+ "221603c4f379106c": {
+  "tr": "iPhone ve iPad için yakında",
+  "c": "Presto per iPhone e iPad"
+ },
+ "ddbbcd501a081cc1": {
+  "tr": "<span class=\"aile-durum\">Android, Windows, Mac</span><span class=\"aile-git\">Netice Sınav'ı incele</span>",
+  "c": "<span class=\"aile-durum\">Android, Windows, Mac</span><span class=\"aile-git\">Scopri Netice Sınav</span>"
+ },
+ "31cd0c1443f98cc3": {
+  "tr": "Android telefon ve tablet, Windows bilgisayar, Mac bilgisayar. iPhone ve iPad için yakında. Bilgisayarda deneme çözerken ← → ve A–E tuşlarını kullanabilirsin.",
+  "c": "Telefono e tablet Android, computer Windows, computer Mac. Presto per iPhone e iPad. Al computer puoi usare i tasti ← → e A–E durante le simulazioni."
+ },
+ "be05d40b0218b318": {
+  "tr": "Android telefon ve tablet, Windows bilgisayar, Mac bilgisayar. iPhone ve iPad için yakında. Arayüz 15 dilde kullanılabilir. İndirme bağlantıları sayfanın sonunda ve <a href=\"indir.html#sinav\">indirme merkezinde</a>.",
+  "c": "Telefono e tablet Android, computer Windows, computer Mac. Presto per iPhone e iPad. L'interfaccia è disponibile in 15 lingue. I link per il download sono in fondo alla pagina e nel <a href=\"indir.html#sinav\">centro download</a>."
+ },
+ "65de050db8c6c078": {
+  "tr": "<span class=\"aile-durum\">Android, iPhone, Windows</span><span class=\"aile-git\">Netice Sınav'ı incele</span>",
+  "c": "<span class=\"aile-durum\">Android, iPhone, Windows</span><span class=\"aile-git\">Scopri Netice Sınav</span>"
+ },
+ "ef86bf03a61fa1a9": {
+  "tr": "Android telefon ve tablet, iPhone ve iPad, Windows bilgisayar. Mac için yakında. Bilgisayarda deneme çözerken ← → ve A–E tuşlarını kullanabilirsin.",
+  "c": "Telefono e tablet Android, iPhone e iPad, computer Windows. Presto per Mac. Al computer puoi usare i tasti ← → e A–E durante le simulazioni."
+ },
+ "f14f21c38d9690ce": {
+  "tr": "Android telefon ve tablet, iPhone ve iPad, Windows bilgisayar. Mac için yakında. Arayüz 15 dilde kullanılabilir. İndirme bağlantıları sayfanın sonunda ve <a href=\"indir.html#sinav\">indirme merkezinde</a>.",
+  "c": "Telefono e tablet Android, iPhone e iPad, computer Windows. Presto per Mac. L'interfaccia è disponibile in 15 lingue. I link per il download sono in fondo alla pagina e nel <a href=\"indir.html#sinav\">centro download</a>."
+ },
+ "5a23ccbe93b6738d": {
+  "tr": "iPhone, iPad ve Mac için yakında",
+  "c": "Presto per iPhone, iPad e Mac"
+ },
+ "8bf7ba57cf8e3f27": {
+  "tr": "<span class=\"aile-durum\">Android, Windows</span><span class=\"aile-git\">Netice Sınav'ı incele</span>",
+  "c": "<span class=\"aile-durum\">Android, Windows</span><span class=\"aile-git\">Scopri Netice Sınav</span>"
+ },
+ "6cced6afe9293c2a": {
+  "tr": "Android telefon ve tablet, Windows bilgisayar. iPhone, iPad ve Mac için yakında. Bilgisayarda deneme çözerken ← → ve A–E tuşlarını kullanabilirsin.",
+  "c": "Telefono e tablet Android, computer Windows. Presto per iPhone, iPad e Mac. Al computer puoi usare i tasti ← → e A–E durante le simulazioni."
+ },
+ "f60ff8ae3d7aa7b3": {
+  "tr": "Android telefon ve tablet, Windows bilgisayar. iPhone, iPad ve Mac için yakında. Arayüz 15 dilde kullanılabilir. İndirme bağlantıları sayfanın sonunda ve <a href=\"indir.html#sinav\">indirme merkezinde</a>.",
+  "c": "Telefono e tablet Android, computer Windows. Presto per iPhone, iPad e Mac. L'interfaccia è disponibile in 15 lingue. I link per il download sono in fondo alla pagina e nel <a href=\"indir.html#sinav\">centro download</a>."
+ },
+ "d0f697fb0276ddaa": {
+  "tr": "<span class=\"aile-durum\">Android, Windows, Mac</span><span class=\"aile-git\">Netice Kolluk'u incele</span>",
+  "c": "<span class=\"aile-durum\">Android, Windows, Mac</span><span class=\"aile-git\">Scopri Netice Kolluk</span>"
+ },
+ "f9665f02c9f7b8f6": {
+  "tr": "<span class=\"aile-durum\">Android, iPhone, Windows</span><span class=\"aile-git\">Netice Kolluk'u incele</span>",
+  "c": "<span class=\"aile-durum\">Android, iPhone, Windows</span><span class=\"aile-git\">Scopri Netice Kolluk</span>"
+ },
+ "314079390fbd5081": {
+  "tr": "Android için yakında",
+  "c": "Presto per Android"
+ },
+ "eec2a6ca978b203f": {
+  "tr": "<span class=\"aile-durum\">iPhone, Windows, Mac</span><span class=\"aile-git\">Netice Kolluk'u incele</span>",
+  "c": "<span class=\"aile-durum\">iPhone, Windows, Mac</span><span class=\"aile-git\">Scopri Netice Kolluk</span>"
+ },
+ "b89d59d2d1534c0d": {
+  "tr": "<span class=\"aile-durum\">Android, Windows</span><span class=\"aile-git\">Netice Kolluk'u incele</span>",
+  "c": "<span class=\"aile-durum\">Android, Windows</span><span class=\"aile-git\">Scopri Netice Kolluk</span>"
+ },
+ "614e0cb1a0ee781c": {
+  "tr": "Android, iPhone ve iPad için yakında",
+  "c": "Presto per Android, iPhone e iPad"
+ },
+ "c59fc72e2f084a73": {
+  "tr": "<span class=\"aile-durum\">Windows, Mac</span><span class=\"aile-git\">Netice Kolluk'u incele</span>",
+  "c": "<span class=\"aile-durum\">Windows, Mac</span><span class=\"aile-git\">Scopri Netice Kolluk</span>"
+ },
+ "5f0545040f921d75": {
+  "tr": "Android ve Mac için yakında",
+  "c": "Presto per Android e Mac"
+ },
+ "973cfe939eef1d7a": {
+  "tr": "<span class=\"aile-durum\">iPhone, Windows</span><span class=\"aile-git\">Netice Kolluk'u incele</span>",
+  "c": "<span class=\"aile-durum\">iPhone, Windows</span><span class=\"aile-git\">Scopri Netice Kolluk</span>"
+ },
+ "e1ef757e95526672": {
+  "tr": "Android, iPhone, iPad ve Mac için yakında",
+  "c": "Presto per Android, iPhone, iPad e Mac"
+ },
+ "bb4deaa6764dbe5c": {
+  "tr": "<span class=\"aile-durum\">Windows</span><span class=\"aile-git\">Netice Kolluk'u incele</span>",
+  "c": "<span class=\"aile-durum\">Windows</span><span class=\"aile-git\">Scopri Netice Kolluk</span>"
+ },
+ "60c6e037ce91805f": {
+  "tr": "<span class=\"status soon\">Yakında</span>",
+  "c": "<span class=\"status soon\">In arrivo</span>"
+ },
+ "5e0fb24c8f42161c": {
+  "tr": "Personel ve insan kaynakları",
+  "c": "Personale e risorse umane"
+ },
+ "d3b7bd4946746652": {
+  "tr": "Netice Ekip: özlük, izin, puantaj ve rapor",
+  "c": "Netice Ekip: fascicoli, ferie, presenze e rapporti"
+ },
+ "88c245de951332ea": {
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kunye.html\">Netice Künye</a><a href=\"mihman.html\">Netice Mihman</a><a href=\"nizam.html\">Netice Nizam</a><a href=\"ekip.html\">Netice Ekip</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>",
+  "c": "<span class=\"f-baslik\">Enti</span><a href=\"kurumlar.html\">Per gli enti</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kunye.html\">Netice Künye</a><a href=\"mihman.html\">Netice Mihman</a><a href=\"nizam.html\">Netice Nizam</a><a href=\"ekip.html\">Netice Ekip</a><a href=\"kurum-yardim.html\">Guide e domande</a><a href=\"fiyatlar.html#kurum\">Pacchetto ente Netice</a>"
+ },
+ "5fa7bb3c34daee7c": {
+  "tr": "Kurumlar ve işletmeler için beş Windows programı. Kartına dokunup programı inceleyebilirsiniz.",
+  "c": "Cinque programmi Windows per enti e aziende. Toccate una scheda per vedere il programma."
+ },
+ "d6b1b97158b31c26": {
+  "tr": "Netice Ekip · Personel ve insan kaynakları | Netice",
+  "c": "Netice Ekip · Personale e risorse umane | Netice"
+ },
+ "62cbc31f6164152f": {
+  "tr": "İnsan kaynakları ve personel birimleri için internetsiz çalışan program: özlük dosyası, izin, puantaj, işe alım, istatistik ve rapor. Kayıtlar kurumunuzda kalır.",
+  "c": "Programma offline per uffici del personale e risorse umane: fascicoli, ferie, presenze, assunzioni, statistiche e rapporti. I dati restano nel vostro ente."
+ },
+ "7d50fdd44393f565": {
+  "tr": "<a class=\"ku-g-ana\" href=\"kurumlar.html\">Kurumlar</a><a href=\"kitabe.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kitabe_simge.png\" width=\"28\"/><span translate=\"no\">Kitabe</span></a><a href=\"kunye.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kunye_simge.png\" width=\"28\"/><span translate=\"no\">Künye</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/mihman_simge.png\" width=\"28\"/><span translate=\"no\">Mihman</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/nizam_simge.png\" width=\"28\"/><span translate=\"no\">Nizam</span></a><a aria-current=\"page\" href=\"ekip.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/ekip_simge.png\" width=\"28\"/><span translate=\"no\">Ekip</span></a><a href=\"#durum\">Ne zaman?</a><a href=\"kurum-yardim.html#ekip\">Kılavuz</a>",
+  "c": "<a class=\"ku-g-ana\" href=\"kurumlar.html\">Enti</a><a href=\"kitabe.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kitabe_simge.png\" width=\"28\"/><span translate=\"no\">Kitabe</span></a><a href=\"kunye.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kunye_simge.png\" width=\"28\"/><span translate=\"no\">Künye</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/mihman_simge.png\" width=\"28\"/><span translate=\"no\">Mihman</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/nizam_simge.png\" width=\"28\"/><span translate=\"no\">Nizam</span></a><a aria-current=\"page\" href=\"ekip.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/ekip_simge.png\" width=\"28\"/><span translate=\"no\">Ekip</span></a><a href=\"#durum\">Quando?</a><a href=\"kurum-yardim.html#ekip\">Manuale</a>"
+ },
+ "011713472ebb196d": {
+  "tr": "Netice Ekip · Personel ve insan kaynakları",
+  "c": "Netice Ekip · Personale e risorse umane"
+ },
+ "02dcc1682759925b": {
+  "tr": "Ekip tamam, kayıtlar tam.",
+  "c": "La squadra c’è, i dati sono completi."
+ },
+ "5bb358acebe75566": {
+  "tr": "İşe girişten ayrılışa her çalışanın tek dosyası olsun. İzin, puantaj ve rapor aynı kayıttan hazırlansın.",
+  "c": "Un solo fascicolo per ogni persona, dal primo giorno all’ultimo. Ferie, presenze e rapporti nascono dagli stessi dati."
+ },
+ "9d73f8a2ae773fe2": {
+  "tr": "<a class=\"btn primary\" href=\"kurum-yardim.html#ekip\">Kılavuzu okuyun</a><a class=\"btn ghost\" href=\"#ekranlar\">Ekranları görün</a>",
+  "c": "<a class=\"btn primary\" href=\"kurum-yardim.html#ekip\">Leggete la guida</a><a class=\"btn ghost\" href=\"#ekranlar\">Guarda le schermate</a>"
+ },
+ "3e010817cb2235ff": {
+  "tr": "Personel işi dosyalar arasında kaybolmasın",
+  "c": "Il lavoro del personale non si perda tra le cartelle"
+ },
+ "44a91f84e44b0e5c": {
+  "tr": "<span><b>Her çalışanın tek dosyası var.</b> Sözleşme, görev hareketleri, eğitim, ücret, zimmet ve belgeler aynı yerde durur.</span>",
+  "c": "<span><b>Ogni persona ha un solo fascicolo.</b> Contratti, cambi di mansione, formazione, retribuzione, materiale consegnato e documenti stanno nello stesso posto.</span>"
+ },
+ "0170e2bf7454d040": {
+  "tr": "<span><b>Kalan izin hesaplanır.</b> Hizmet süresi, hafta tatili ve resmî tatiller sizin kurallarınıza göre sayılır.</span>",
+  "c": "<span><b>Le ferie residue sono calcolate.</b> Anzianità, riposi settimanali e festività si contano secondo le vostre regole.</span>"
+ },
+ "b45addbfcdbda123": {
+  "tr": "<span><b>Puantaj izinlerden dolar.</b> Siz yalnız farklı olan günleri değiştirirsiniz.</span>",
+  "c": "<span><b>Le presenze si compilano dalle ferie.</b> Voi modificate solo i giorni diversi.</span>"
+ },
+ "9e10402828250df2": {
+  "tr": "<span><b>Süresi dolan unutulmaz.</b> Biten sözleşme, belge ve yenilenecek eğitim genel bakışta görünür.</span>",
+  "c": "<span><b>Nessuna scadenza viene dimenticata.</b> Contratti e documenti in scadenza e formazione da rinnovare compaiono nel quadro generale.</span>"
+ },
+ "8849ca277efdf506": {
+  "tr": "<span><b>Rapor istendiğinde hazırdır.</b> Aylık rapor, faaliyet raporu ve bilgi notu kayıtlardan yazılır.</span>",
+  "c": "<span><b>Il rapporto è pronto quando serve.</b> Rapporto mensile, relazione di attività e nota informativa sono scritti a partire dai dati.</span>"
+ },
+ "d7d70cc802e2d806": {
+  "tr": "Kamu kurumlarının personel birimleri",
+  "c": "Uffici del personale degli enti pubblici"
+ },
+ "11b2f195f3d18370": {
+  "tr": "Memur, sözleşmeli ve işçi aynı kurumda kendi izin kuralıyla izlenir.",
+  "c": "Funzionari, personale a contratto e operai seguono ciascuno la propria regola di ferie nello stesso ente."
+ },
+ "6c9657eff472dacf": {
+  "tr": "Şirketlerin insan kaynakları birimleri",
+  "c": "Uffici risorse umane delle aziende"
+ },
+ "2973f76850d7f622": {
+  "tr": "İşe alımdan ayrılışa kadar bütün adımlar tek yerden yürür.",
+  "c": "Tutti i passaggi, dall’assunzione all’uscita, si gestiscono da un unico posto."
+ },
+ "bf93a588138cfb6a": {
+  "tr": "Fabrika, atölye ve şantiyeler",
+  "c": "Fabbriche, officine e cantieri"
+ },
+ "ea76b25a9339469c": {
+  "tr": "İş güvenliği eğitimi, zimmet ve puantaj kişi kişi takip edilir.",
+  "c": "Formazione sulla sicurezza, materiale consegnato e presenze si seguono persona per persona."
+ },
+ "9b917d14333908f1": {
+  "tr": "Hastane, okul ve yurtlar",
+  "c": "Ospedali, scuole e residenze"
+ },
+ "b0f445505db513fc": {
+  "tr": "Birim yöneticisi yalnız kendi ekibini görür, izinleri oradan izler.",
+  "c": "Il responsabile vede solo la propria squadra e ne segue lì le ferie."
+ },
+ "92488db31574f113": {
+  "tr": "Belediye ve bağlı kuruluşlar",
+  "c": "Comuni ed enti collegati"
+ },
+ "7f4891b32a150509": {
+  "tr": "Kadro, boş yerler ve birim mevcutları tek ekranda görünür.",
+  "c": "Organico, posti vacanti e numero di persone per ufficio sono in un’unica schermata."
+ },
+ "e476f9c8dc1f1830": {
+  "tr": "Dernek, vakıf ve küçük işletmeler",
+  "c": "Associazioni, fondazioni e piccole imprese"
+ },
+ "289ff22175759c9a": {
+  "tr": "İnsan kaynakları birimi olmadan da düzenli bir personel arşivi kurulur.",
+  "c": "Un archivio del personale ordinato anche senza un ufficio risorse umane."
+ },
+ "bd638dc802e7b522": {
+  "tr": "Üç adımda başlayın",
+  "c": "Si comincia in tre passi"
+ },
+ "a8fa55b3ea9ad25d": {
+  "tr": "Listeyi alın",
+  "c": "Importate l’elenco"
+ },
+ "1c68ba5977b537f5": {
+  "tr": "Personel listenizi Excel’den aktarın. Hatalı satırlar kaydedilmeden önce gösterilir.",
+  "c": "Importate l’elenco del personale da Excel. Le righe con errori sono mostrate prima del salvataggio."
+ },
+ "6d90f7ba3733ae81": {
+  "tr": "Kuralları yazın",
+  "c": "Scrivete le regole"
+ },
+ "63c852d9a285245a": {
+  "tr": "İzin sürelerini, tatilleri ve onay sırasını kurumunuza göre ayarlayın.",
+  "c": "Adattate al vostro ente durata delle ferie, festività e ordine di approvazione."
+ },
+ "b221c88b44c03cec": {
+  "tr": "Kaydı bir kez girin",
+  "c": "Inserite il dato una volta"
+ },
+ "2dbb10973df9ffc5": {
+  "tr": "Aynı bilgi dosyada, puantajda, istatistikte ve raporda kullanılır.",
+  "c": "La stessa informazione serve nel fascicolo, nelle presenze, nelle statistiche e nel rapporto."
+ },
+ "c3f2f93d1118b4b0": {
+  "tr": "Çalışanın bütün geçmişi tek sayfada",
+  "c": "Tutta la storia della persona in una pagina"
+ },
+ "3b65f1b49a679500": {
+  "tr": "Özlük dosyası 34 bölümden oluşur. Kullanmadığınızı kapatır, kendi alanlarınızı eklersiniz.",
+  "c": "Il fascicolo ha 34 sezioni. Disattivate quelle che non usate e aggiungete i vostri campi."
+ },
+ "7244e360ec8666eb": {
+  "tr": "Dosyadaki eksik bilgi ve belgeler listelenir.",
+  "c": "I dati e i documenti mancanti del fascicolo sono elencati."
+ },
+ "92d288014e162422": {
+  "tr": "Birim ve unvan değişiklikleri kendiliğinden kayda geçer.",
+  "c": "I cambi di ufficio e di qualifica sono registrati automaticamente."
+ },
+ "8451bae01ad8c5c8": {
+  "tr": "Kimlik kartı ve çalışma belgesi dosyadan basılır.",
+  "c": "Tesserino e certificato di servizio si stampano dal fascicolo."
+ },
+ "1f4bac60ad503fcd": {
+  "tr": "“Kaç gün iznim kaldı?” sorusu beklemez",
+  "c": "«Quanti giorni mi restano?» ha subito risposta"
+ },
+ "a64f2ae5741701b2": {
+  "tr": "İzin istenir, onaylanır, kalan günden düşer ve puantaja geçer. Hepsi tek kayıtla olur.",
+  "c": "Le ferie si chiedono, si approvano, si scalano dal residuo e passano alle presenze, tutto con un solo inserimento."
+ },
+ "1447f08e51295a75": {
+  "tr": "Türkiye için 4857 ve 657 sayılı kanunlara göre örnek kurallar hazır gelir.",
+  "c": "Per la Türkiye sono pronte regole di esempio secondo le leggi 4857 e 657."
+ },
+ "caedbfb3170d93ea": {
+  "tr": "Diğer ülkelerde gün sayısını ve hafta tatilini siz belirlersiniz.",
+  "c": "Negli altri paesi stabilite voi il numero di giorni e il riposo settimanale."
+ },
+ "ec922c31d4b98393": {
+  "tr": "İsterseniz iki aşamalı onay kurarsınız.",
+  "c": "Se volete, l’approvazione può essere in due passaggi."
+ },
+ "3f7770bcb2108cb0": {
+  "tr": "Sayı da rapor da kayıttan çıkar",
+  "c": "Numeri e rapporti nascono dai dati"
+ },
+ "334b9166238be0f6": {
+  "tr": "Birim, yaş, kıdem, izin, eğitim ya da ücret: girdiğiniz her bilgiyi sayar, karşılaştırır, grafiğe dökersiniz.",
+  "c": "Ufficio, età, anzianità, ferie, formazione o retribuzione: contate, confrontate e mettete in grafico tutto ciò che avete inserito."
+ },
+ "a53f7f7eb7b7a814": {
+  "tr": "Sekiz hazır rapor var, kendi raporunuzu da kurarsınız.",
+  "c": "Ci sono otto rapporti pronti e potete crearne di vostri."
+ },
+ "aa8002d4f05cb986": {
+  "tr": "Dönemler yan yana konur, fark ve yüzde yazılır.",
+  "c": "I periodi sono affiancati, con differenza e percentuale."
+ },
+ "570032d5b48c1fd9": {
+  "tr": "Bilgi notunun metni hazır gelir, siz düzeltirsiniz.",
+  "c": "Il testo della nota informativa è già preparato, voi lo correggete."
+ },
+ "fd35d2b1773401f2": {
+  "tr": "Aday, tek düğmeyle personel olur",
+  "c": "Con un pulsante il candidato entra nel personale"
+ },
+ "a0b4cc44c4321f8c": {
+  "tr": "Başvuruları ilan altında toplar, adayı aşamadan aşamaya sürüklersiniz. İşe alınınca bilgileri dosyasına geçer.",
+  "c": "Raccogliete le candidature sotto l’annuncio e trascinatele da una fase all’altra. All’assunzione i dati passano nel fascicolo."
+ },
+ "e7c25978562cd094": {
+  "tr": "Teşkilat şeması boş kadroları gösterir.",
+  "c": "L’organigramma mostra i posti vacanti."
+ },
+ "6bd9835755bbdf25": {
+  "tr": "İşe başlatma ve ilişik kesme adımları işaretlenir.",
+  "c": "I passaggi di ingresso e di uscita vengono spuntati."
+ },
+ "811024f00a38ea45": {
+  "tr": "Aday kayıtlarının silineceği gün baştan bellidir.",
+  "c": "La data di cancellazione dei candidati è nota fin dall’inizio."
+ },
+ "23ba02578b209a10": {
+  "tr": "Özlük dosyaları kurumunuzdan çıkmaz",
+  "c": "I fascicoli non escono dal vostro ente"
+ },
+ "674b189e331581b7": {
+  "tr": "Günlük işler için internet gerekmez, bulut hesabı istenmez. Kişisel bilgiler, fotoğraflar ve ekli dosyalar bilgisayarda şifreli saklanır.",
+  "c": "Per il lavoro quotidiano non servono internet né un account cloud. Dati personali, foto e file allegati sono conservati cifrati sul computer."
+ },
+ "8e402764310107f2": {
+  "tr": "Ücret, sağlık ve disiplin bölümlerini yalnız izin verdiğiniz kişi açar. Kimin hangi dosyaya baktığı kaydedilir.",
+  "c": "Le sezioni retribuzione, salute e disciplina si aprono solo a chi autorizzate. Resta registrato chi ha consultato quale fascicolo."
+ },
+ "dd42331766c8ee2b": {
+  "tr": "Çalışanın kendi sayfası",
+  "c": "Una pagina per ogni dipendente"
+ },
+ "2d309bd0c66df6c7": {
+  "tr": "İsterseniz çalışanlar kurum ağından kalan iznini görür, izin ister. Bu sayfa kapalı gelir.",
+  "c": "Se volete, i dipendenti vedono le ferie residue e le chiedono dalla rete interna. Questa pagina è disattivata all’inizio."
+ },
+ "6049509edafd58b9": {
+  "tr": "Yedek sizde",
+  "c": "Il backup è vostro"
+ },
+ "3758c396e6bf5b5d": {
+  "tr": "Yedeği nereye alacağınızı siz seçersiniz. Kurtarma kodunu yazdırıp kilitli bir yerde saklayın.",
+  "c": "Scegliete voi dove salvare i backup. Stampate il codice di recupero e conservatelo sotto chiave."
+ },
+ "dfb778dc3be3221b": {
+  "tr": "Neden Netice Ekip?",
+  "c": "Perché Netice Ekip?"
+ },
+ "5ad5be82d60f15c8": {
+  "tr": "Liste, kimin izninin bittiğini ya da hangi belgenin süresinin dolduğunu söylemez. Ekip hesaplar ve hatırlatır.",
+  "c": "Un elenco non dice chi ha finito le ferie o quale documento è scaduto. Ekip calcola e ricorda."
+ },
+ "e7dfe4624bda3aa7": {
+  "tr": "İnternetteki insan kaynakları programlarından farkı ne?",
+  "c": "In che cosa differisce dai programmi HR online?"
+ },
+ "bb52cb44aa5d6d02": {
+  "tr": "Çalışanlarınızın ücreti, adresi ve belgeleri başka bir şirketin sunucusuna gitmez. İnternet olmayan yerde de çalışır.",
+  "c": "Retribuzione, indirizzo e documenti dei dipendenti non vanno sul server di un’altra azienda. Funziona anche dove non c’è internet."
+ },
+ "6c3dbc38402052ac": {
+  "tr": "Bordro programımızın yerine geçer mi?",
+  "c": "Sostituisce il nostro programma paghe?"
+ },
+ "ee132e0c62618bd3": {
+  "tr": "Hayır. Bordro ve sigorta bildirgesi hazırlamaz, vergi hesaplamaz. Puantajı ve fazla çalışmayı bordro programınız için Excel dosyası olarak verir.",
+  "c": "No. Non prepara buste paga né dichiarazioni contributive e non calcola imposte. Fornisce presenze e straordinari in un file Excel per il vostro programma paghe."
+ },
+ "94b2cb3cda7a1338": {
+  "tr": "Nöbet ve vardiyayı da yazar mı?",
+  "c": "Prepara anche turni e guardie?"
+ },
+ "bdcd787dbff0dda6": {
+  "tr": "O iş için Netice Nizam var. Personel listenizi Ekip’ten alıp Nizam’a aktarırsınız.",
+  "c": "Per questo c’è Netice Nizam. Prendete l’elenco del personale da Ekip e lo importate in Nizam."
+ },
+ "042ab9ca07ea6208": {
+  "tr": "Program hazır, mağazaya çıkışı hazırlanıyor. Fiyatı ve deneme süresi o gün bu sayfada yazacak.",
+  "c": "Il programma è pronto e se ne prepara l’uscita nello Store. Quel giorno prezzo e periodo di prova saranno su questa pagina."
+ },
+ "aa00618ecbff4e4f": {
+  "tr": "<span><b>Süreler örnektir.</b> Hazır gelen izin sürelerini kullanmadan önce güncel mevzuat ve sözleşmelerinizle karşılaştırın.</span>",
+  "c": "<span><b>Le durate sono esempi.</b> Prima di usarle, confrontate le durate fornite con la normativa vigente e i vostri contratti.</span>"
+ },
+ "ede922c3dd630f1f": {
+  "tr": "<span><b>Önce onay.</b> Gerçek personel bilgisi girmeden önce kurumunuzdan yazılı onay alın, çalışanlarınızı bilgilendirin.</span>",
+  "c": "<span><b>Prima l’approvazione.</b> Prima di inserire dati reali, ottenete l’autorizzazione scritta del vostro ente e informate i dipendenti.</span>"
+ },
+ "2b7c15758d044d67": {
+  "tr": "<img alt=\"Netice Ekip kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_ekip_tr.jpg\" width=\"513\"/><span><b>Kullanma kılavuzu</b>PDF olarak indirin</span>",
+  "c": "<img alt=\"Netice Ekip kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_ekip_tr.jpg\" width=\"513\"/><span><b>Guida all’uso</b>Scarica in PDF</span>"
+ },
+ "8750c69cbf78a4e8": {
+  "tr": "Memur ve işçi birlikte çalışıyor. İzinleri ayrı hesaplanır mı?",
+  "c": "Da noi lavorano funzionari e operai. Le ferie si calcolano separatamente?"
+ },
+ "68e1263b32ea6647": {
+  "tr": "Evet. Her istihdam türü için ayrı kural yazarsınız. Kural, kişinin istihdam türüne göre kendiliğinden seçilir.",
+  "c": "Sì. Scrivete una regola per ogni tipo di impiego. La regola è scelta automaticamente in base al tipo di impiego della persona."
+ },
+ "72ec1fee06d81e20": {
+  "tr": "Excel listemizin başlıkları farklı. Yine de aktarabilir miyiz?",
+  "c": "Il nostro elenco Excel ha intestazioni diverse. Possiamo importarlo lo stesso?"
+ },
+ "8f70ea58beca2e06": {
+  "tr": "Evet. Tanınmayan sütunları açılır listeden siz eşlersiniz. Hiçbir şey kaydedilmeden önce sonuç gösterilir.",
+  "c": "Sì. Le colonne non riconosciute si abbinano da un elenco a discesa. Il risultato è mostrato prima di salvare qualsiasi cosa."
+ },
+ "9bdc476188eafd06": {
+  "tr": "Çalışan başkasının bilgisini görebilir mi?",
+  "c": "Un dipendente può vedere i dati di un altro?"
+ },
+ "24f8b2ff39038028": {
+  "tr": "Hayır. Yalnız kendi biriminde o günlerde kimlerin olmadığını görür, nedenini görmez. Bunu da kapatabilirsiniz.",
+  "c": "No. Vede solo chi del suo ufficio è assente in quei giorni, non il motivo. Potete disattivare anche questo."
+ },
+ "4d6d33da71d56041": {
+  "tr": "Birden çok bilgisayarda kullanabilir miyiz?",
+  "c": "Possiamo usarlo su più computer?"
+ },
+ "222992171c6df5ff": {
+  "tr": "Evet. Kayıtlar tek bilgisayarda durur, öbür bilgisayarlar kurum ağından tarayıcıyla girer. Ağ kullanımı kapalı gelir.",
+  "c": "Sì. I dati stanno su un solo computer, gli altri entrano dal browser attraverso la rete interna. L’uso in rete è disattivato all’inizio."
+ },
+ "f0bf9405d8a21b4a": {
+  "tr": "Yeni bilgisayarda son yedeği kurtarma koduyla açarsınız. Kod kayıpsa kayıtlar açılamaz, biz de açamayız.",
+  "c": "Aprite l’ultimo backup su un nuovo computer con il codice di recupero. Se il codice è perso i dati non si possono aprire, nemmeno da parte nostra."
+ },
+ "1341058ff2d4cdd1": {
+  "tr": "Evet. Ülkeyi seçince hafta tatili, para birimi ve tarih biçimi ona göre gelir. İzin kurallarını ve resmî tatilleri siz yazarsınız.",
+  "c": "Sì. Scegliendo il paese si impostano riposo settimanale, valuta e formato della data. Regole di ferie e festività le inserite voi."
+ },
+ "e442fe0a169e6c1c": {
+  "tr": "<a href=\"kitabe.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kitabe_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Kütüphane ve kitap takibi</span><b translate=\"no\">Netice Kitabe</b><span class=\"ku-k-ac\">Kitap elden ele, kaydı yerinde.</span></a><a href=\"kunye.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kunye_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Öğrenci bilgi sistemi</span><b translate=\"no\">Netice Künye</b><span class=\"ku-k-ac\">Kayıttan mezuniyete, tek künye.</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/mihman_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Ziyaretçi ve kapı kaydı</span><b translate=\"no\">Netice Mihman</b><span class=\"ku-k-ac\">Kapıda nezaket, kayıtta düzen.</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/nizam_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Nöbet yazımı ve çizelge</span><b translate=\"no\">Netice Nizam</b><span class=\"ku-k-ac\">Nöbet adil, liste hazır.</span></a>",
+  "c": "<a href=\"kitabe.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kitabe_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Biblioteca e gestione dei libri</span><b translate=\"no\">Netice Kitabe</b><span class=\"ku-k-ac\">Il libro gira, la scheda resta.</span></a><a href=\"kunye.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kunye_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Sistema informativo degli studenti</span><b translate=\"no\">Netice Künye</b><span class=\"ku-k-ac\">Dall'iscrizione al diploma, un solo fascicolo.</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/mihman_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Registro visitatori e ingressi</span><b translate=\"no\">Netice Mihman</b><span class=\"ku-k-ac\">Cortesia all’ingresso, ordine nel registro.</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/nizam_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Turni e tabelle di servizio</span><b translate=\"no\">Netice Nizam</b><span class=\"ku-k-ac\">Turni equi, elenco pronto.</span></a>"
+ },
+ "932b7a3125957e11": {
+  "tr": "Personel işlerinizi nasıl yürüttüğünüzü anlatın",
+  "c": "Raccontateci come gestite il personale"
+ },
+ "81669af6ef2780eb": {
+  "tr": "Kaç çalışanınız olduğunu ve en çok hangi işin zaman aldığını yazın. Mağazaya çıkınca size haber verelim.",
+  "c": "Scriveteci quanti dipendenti avete e quale lavoro richiede più tempo. Vi avviseremo quando sarà nello Store."
+ },
+ "8a1d15f20fed0925": {
+  "tr": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Ekip\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">WhatsApp'tan yazın</a>",
+  "c": "<a class=\"btn primary\" href=\"mailto:info@neticeoptik.com?subject=Netice%20Ekip\">info@neticeoptik.com</a><a class=\"btn ghost\" href=\"https://wa.me/905558259585\" rel=\"noopener\" target=\"_blank\">Scrivici su WhatsApp</a>"
+ },
+ "5395308d087af911": {
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kunye.html\">Netice Künye</a><a href=\"mihman.html\">Netice Mihman</a><a href=\"nizam.html\">Netice Nizam</a><a aria-current=\"page\" href=\"ekip.html\">Netice Ekip</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>",
+  "c": "<span class=\"f-baslik\">Enti</span><a href=\"kurumlar.html\">Per gli enti</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kunye.html\">Netice Künye</a><a href=\"mihman.html\">Netice Mihman</a><a href=\"nizam.html\">Netice Nizam</a><a aria-current=\"page\" href=\"ekip.html\">Netice Ekip</a><a href=\"kurum-yardim.html\">Guide e domande</a><a href=\"fiyatlar.html#kurum\">Pacchetto ente Netice</a>"
+ },
+ "3c96dad9c95ff5f0": {
+  "tr": "Netice Ekip logosu",
+  "c": "Logo di Netice Ekip"
+ },
+ "de39fda4dcaaf9e3": {
+  "tr": "Netice Ekip genel bakış: mevcut, izinli olanlar, onay bekleyen izinler ve birim mevcutları; ekrandaki kişiler örnek kayıttır",
+  "c": "Quadro generale di Netice Ekip: organico, assenti, ferie da approvare e persone per ufficio; le persone mostrate sono dati di esempio"
+ },
+ "5ad2e9e59fae54a2": {
+  "tr": "Netice Ekip özlük dosyası: kişinin bilgileri, bölümler ve zaman çizgisi; ekrandaki kişiler örnek kayıttır",
+  "c": "Fascicolo del personale in Netice Ekip: dati, sezioni e cronologia; le persone mostrate sono dati di esempio"
+ },
+ "984b366addabbf83": {
+  "tr": "Netice Ekip izin takvimi: birimlerin izinli günleri ve bekleyen istekler; ekrandaki kişiler örnek kayıttır",
+  "c": "Calendario ferie di Netice Ekip: assenze per ufficio e richieste in attesa; le persone mostrate sono dati di esempio"
+ },
+ "f341fbada8aaeb41": {
+  "tr": "Netice Ekip istatistik sayfası: birim ve cinsiyete göre personel sayısı; ekrandaki kişiler örnek kayıttır",
+  "c": "Pagina statistiche di Netice Ekip: personale per ufficio e sesso; le persone mostrate sono dati di esempio"
+ },
+ "b2e9a899a8dae387": {
+  "tr": "Netice Ekip işe alım sayfası: adayların başvurudan teklife kadar aşamaları; ekrandaki kişiler örnek kayıttır",
+  "c": "Pagina assunzioni di Netice Ekip: fasi dalla candidatura all’offerta; le persone mostrate sono dati di esempio"
+ },
+ "7aca09f7d4ed0ae2": {
+  "tr": "Netice Ekip kullanma kılavuzunun kapağı",
+  "c": "Copertina della guida d’uso di Netice Ekip"
+ },
+ "372a4e63cacd131f": {
+  "tr": "Netice Ekip",
+  "c": "Netice Ekip"
+ },
+ "d7d619a18a30e4be": {
+  "tr": "Bu programda kayıtları kurumunuz girer ve yönetir. Kayıtlar programın kurulu olduğu bilgisayarda, kurum isterse kendi ağındaki yedek bilgisayarda da durur; bize ya da bir bulut hizmetine gönderilmez. Kullanım istatistiği, reklam kimliği ve konum toplanmaz.",
+  "c": "In questo programma i dati sono inseriti e gestiti dal vostro ente. Restano sul computer in cui il programma è installato e, se l’ente lo desidera, su un computer di riserva nella propria rete; non vengono inviati a noi né a un servizio cloud. Non si raccolgono statistiche d’uso, identificativi pubblicitari o posizione."
+ },
+ "e79dd664c8321fde": {
+  "tr": "<b>Netice Ekip’te tutulanlar:</b> kurumun girdiği personel ve aday bilgileri: kimlik ve iletişim, görev ve sözleşme, izin ve puantaj, eğitim, performans, ücret, zimmet ve belgeler; kullanıcı hesapları, erişim kaydı, paylaşılan belge ve duyurular. Kurum isterse sağlık ve disiplin bilgisi de girebilir.",
+  "c": "<b>Che cosa conserva Netice Ekip:</b> i dati di personale e candidati inseriti dall’ente: identità e contatti, mansione e contratto, ferie e presenze, formazione, valutazione, retribuzione, materiale consegnato e documenti; account utente, registro degli accessi, documenti condivisi e avvisi. L’ente può inserire anche dati sanitari e disciplinari."
+ },
+ "72e4b927ca1a7fdc": {
+  "tr": "<b>Koruma:</b> Kişisel bilgiler, fotoğraflar ve ekli dosyalar bilgisayarda ve yedeklerde şifreli saklanır. Sicil numaraları, kullanıcı adları, kayıt tarihleri ve erişim kaydı şifresizdir. Word, PDF ve Excel olarak alınan dosyalar da şifresizdir.",
+  "c": "<b>Protezione:</b> Dati personali, foto e file allegati sono conservati cifrati sul computer e nei backup. Matricole, nomi utente, date di registrazione e registro degli accessi non sono cifrati. Non lo sono nemmeno i file esportati in Word, PDF ed Excel."
+ },
+ "3ec74c0459b9752e": {
+  "tr": "<b>Sorumluluk:</b> Çalışan ve adaylar için gereken aydınlatma, işleme dayanağı ve saklama süresi kurumun sorumluluğundadır.",
+  "c": "<b>Responsabilità:</b> L’informativa a dipendenti e candidati, la base giuridica del trattamento e il periodo di conservazione sono responsabilità dell’ente."
+ },
+ "2c156a62bc97ae01": {
+  "tr": "<b>Silme:</b> Silinen kayıtlar programda bekler, yetkili kişi geri alır ya da kalıcı olarak siler. Saklama süresi dolan dosyalar listelenir ve seçilenler anonimleştirilir. Program kaldırılınca kayıt klasörü bilgisayarda kalır; klasörü siz silersiniz.",
+  "c": "<b>Cancellazione:</b> I dati eliminati restano in attesa nel programma; una persona autorizzata li ripristina o li elimina definitivamente. I fascicoli oltre il periodo di conservazione vengono elencati e quelli scelti sono resi anonimi. Dopo la disinstallazione la cartella dei dati resta sul computer; la eliminate voi."
+ },
+ "80de1f6b4b30060e": {
+  "tr": "<a class=\"ku-g-ana\" href=\"kurumlar.html\">Kurumlar</a><a aria-current=\"page\" href=\"kitabe.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kitabe_simge.png\" width=\"28\"/><span translate=\"no\">Kitabe</span></a><a href=\"kunye.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kunye_simge.png\" width=\"28\"/><span translate=\"no\">Künye</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/mihman_simge.png\" width=\"28\"/><span translate=\"no\">Mihman</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/nizam_simge.png\" width=\"28\"/><span translate=\"no\">Nizam</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/ekip_simge.png\" width=\"28\"/><span translate=\"no\">Ekip</span></a><a href=\"#fiyat\">Fiyat</a><a href=\"kurum-yardim.html#kitabe\">Kılavuz</a>",
+  "c": "<a class=\"ku-g-ana\" href=\"kurumlar.html\">Enti</a><a aria-current=\"page\" href=\"kitabe.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kitabe_simge.png\" width=\"28\"/><span translate=\"no\">Kitabe</span></a><a href=\"kunye.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kunye_simge.png\" width=\"28\"/><span translate=\"no\">Künye</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/mihman_simge.png\" width=\"28\"/><span translate=\"no\">Mihman</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/nizam_simge.png\" width=\"28\"/><span translate=\"no\">Nizam</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/ekip_simge.png\" width=\"28\"/><span translate=\"no\">Ekip</span></a><a href=\"#fiyat\">Prezzo</a><a href=\"kurum-yardim.html#kitabe\">Manuale</a>"
+ },
+ "67d6948b4d7f1c6e": {
+  "tr": "<a href=\"kunye.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kunye_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Öğrenci bilgi sistemi</span><b translate=\"no\">Netice Künye</b><span class=\"ku-k-ac\">Kayıttan mezuniyete, tek künye.</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/mihman_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Ziyaretçi ve kapı kaydı</span><b translate=\"no\">Netice Mihman</b><span class=\"ku-k-ac\">Kapıda nezaket, kayıtta düzen.</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/nizam_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Nöbet yazımı ve çizelge</span><b translate=\"no\">Netice Nizam</b><span class=\"ku-k-ac\">Nöbet adil, liste hazır.</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/ekip_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Personel ve insan kaynakları</span><b translate=\"no\">Netice Ekip</b><span class=\"ku-k-ac\">Ekip tamam, kayıtlar tam.</span></a>",
+  "c": "<a href=\"kunye.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kunye_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Sistema informativo degli studenti</span><b translate=\"no\">Netice Künye</b><span class=\"ku-k-ac\">Dall'iscrizione al diploma, un solo fascicolo.</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/mihman_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Registro visitatori e ingressi</span><b translate=\"no\">Netice Mihman</b><span class=\"ku-k-ac\">Cortesia all’ingresso, ordine nel registro.</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/nizam_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Turni e tabelle di servizio</span><b translate=\"no\">Netice Nizam</b><span class=\"ku-k-ac\">Turni equi, elenco pronto.</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/ekip_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Personale e risorse umane</span><b translate=\"no\">Netice Ekip</b><span class=\"ku-k-ac\">La squadra c’è, i dati sono completi.</span></a>"
+ },
+ "2f3bd42eabad8d7f": {
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a aria-current=\"page\" href=\"kitabe.html\">Netice Kitabe</a><a href=\"kunye.html\">Netice Künye</a><a href=\"mihman.html\">Netice Mihman</a><a href=\"nizam.html\">Netice Nizam</a><a href=\"ekip.html\">Netice Ekip</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>",
+  "c": "<span class=\"f-baslik\">Enti</span><a href=\"kurumlar.html\">Per gli enti</a><a aria-current=\"page\" href=\"kitabe.html\">Netice Kitabe</a><a href=\"kunye.html\">Netice Künye</a><a href=\"mihman.html\">Netice Mihman</a><a href=\"nizam.html\">Netice Nizam</a><a href=\"ekip.html\">Netice Ekip</a><a href=\"kurum-yardim.html\">Guide e domande</a><a href=\"fiyatlar.html#kurum\">Pacchetto ente Netice</a>"
+ },
+ "9ecf39ba6e1b2fd7": {
+  "tr": "<a class=\"ku-g-ana\" href=\"kurumlar.html\">Kurumlar</a><a href=\"kitabe.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kitabe_simge.png\" width=\"28\"/><span translate=\"no\">Kitabe</span></a><a aria-current=\"page\" href=\"kunye.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kunye_simge.png\" width=\"28\"/><span translate=\"no\">Künye</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/mihman_simge.png\" width=\"28\"/><span translate=\"no\">Mihman</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/nizam_simge.png\" width=\"28\"/><span translate=\"no\">Nizam</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/ekip_simge.png\" width=\"28\"/><span translate=\"no\">Ekip</span></a><a href=\"#fiyat\">Fiyat</a><a href=\"kurum-yardim.html#kunye\">Kılavuz</a>",
+  "c": "<a class=\"ku-g-ana\" href=\"kurumlar.html\">Enti</a><a href=\"kitabe.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kitabe_simge.png\" width=\"28\"/><span translate=\"no\">Kitabe</span></a><a aria-current=\"page\" href=\"kunye.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kunye_simge.png\" width=\"28\"/><span translate=\"no\">Künye</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/mihman_simge.png\" width=\"28\"/><span translate=\"no\">Mihman</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/nizam_simge.png\" width=\"28\"/><span translate=\"no\">Nizam</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/ekip_simge.png\" width=\"28\"/><span translate=\"no\">Ekip</span></a><a href=\"#fiyat\">Prezzo</a><a href=\"kurum-yardim.html#kunye\">Manuale</a>"
+ },
+ "548c6cf9242732a2": {
+  "tr": "<a href=\"kitabe.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kitabe_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Kütüphane ve kitap takibi</span><b translate=\"no\">Netice Kitabe</b><span class=\"ku-k-ac\">Kitap elden ele, kaydı yerinde.</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/mihman_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Ziyaretçi ve kapı kaydı</span><b translate=\"no\">Netice Mihman</b><span class=\"ku-k-ac\">Kapıda nezaket, kayıtta düzen.</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/nizam_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Nöbet yazımı ve çizelge</span><b translate=\"no\">Netice Nizam</b><span class=\"ku-k-ac\">Nöbet adil, liste hazır.</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/ekip_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Personel ve insan kaynakları</span><b translate=\"no\">Netice Ekip</b><span class=\"ku-k-ac\">Ekip tamam, kayıtlar tam.</span></a>",
+  "c": "<a href=\"kitabe.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kitabe_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Biblioteca e gestione dei libri</span><b translate=\"no\">Netice Kitabe</b><span class=\"ku-k-ac\">Il libro gira, la scheda resta.</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/mihman_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Registro visitatori e ingressi</span><b translate=\"no\">Netice Mihman</b><span class=\"ku-k-ac\">Cortesia all’ingresso, ordine nel registro.</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/nizam_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Turni e tabelle di servizio</span><b translate=\"no\">Netice Nizam</b><span class=\"ku-k-ac\">Turni equi, elenco pronto.</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/ekip_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Personale e risorse umane</span><b translate=\"no\">Netice Ekip</b><span class=\"ku-k-ac\">La squadra c’è, i dati sono completi.</span></a>"
+ },
+ "8ea56fe5d5a0cab1": {
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a aria-current=\"page\" href=\"kunye.html\">Netice Künye</a><a href=\"mihman.html\">Netice Mihman</a><a href=\"nizam.html\">Netice Nizam</a><a href=\"ekip.html\">Netice Ekip</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>",
+  "c": "<span class=\"f-baslik\">Enti</span><a href=\"kurumlar.html\">Per gli enti</a><a href=\"kitabe.html\">Netice Kitabe</a><a aria-current=\"page\" href=\"kunye.html\">Netice Künye</a><a href=\"mihman.html\">Netice Mihman</a><a href=\"nizam.html\">Netice Nizam</a><a href=\"ekip.html\">Netice Ekip</a><a href=\"kurum-yardim.html\">Guide e domande</a><a href=\"fiyatlar.html#kurum\">Pacchetto ente Netice</a>"
+ },
+ "463755f1b94e1e92": {
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kunye.html\">Netice Künye</a><a href=\"mihman.html\">Netice Mihman</a><a href=\"nizam.html\">Netice Nizam</a><a href=\"ekip.html\">Netice Ekip</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>",
+  "c": "<span class=\"f-baslik\">Enti</span><a href=\"kurumlar.html\">Per gli enti</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kunye.html\">Netice Künye</a><a href=\"mihman.html\">Netice Mihman</a><a href=\"nizam.html\">Netice Nizam</a><a href=\"ekip.html\">Netice Ekip</a><a aria-current=\"page\" href=\"kurum-yardim.html\">Guide e domande</a><a href=\"fiyatlar.html#kurum\">Pacchetto ente Netice</a>"
+ },
+ "79641013b19a3efb": {
+  "tr": "Kurumlar için · Kütüphane, öğrenci, personel, ziyaretçi ve nöbet | Netice",
+  "c": "Per gli enti · Biblioteca, studenti, personale, visitatori e turni | Netice"
+ },
+ "55a53b9cf3185248": {
+  "tr": "Okul, kurs, kamu kurumu, şirket, kitap kafe, dernek ve vakıflar için internetsiz çalışan programlar: kütüphane, öğrenci, personel, ziyaretçi ve nöbet kayıtları. Kayıtlarınız kurumunuzda kalır.",
+  "c": "Programmi offline per scuole, corsi, enti pubblici, aziende, caffè letterari, associazioni e fondazioni: biblioteca, studenti, personale, visitatori e turni. I dati restano nel vostro ente."
+ },
+ "95e4a80948f9049a": {
+  "tr": "Kütüphane, öğrenci, personel, ziyaretçi ve nöbet işleri için beş ayrı program. Günlük işler internetsiz yürür, ekranlar ve belgeler kendi adınız ve logonuzla çıkar.",
+  "c": "Cinque programmi distinti per biblioteca, studenti, personale, visitatori e turni. Il lavoro quotidiano si svolge senza internet, schermate e documenti portano il vostro nome e il vostro logo."
+ },
+ "1bbf5be109e5eea5": {
+  "tr": "<img alt=\"\" height=\"56\" src=\"img/kurum/ekip_simge.png\" width=\"56\"/><span class=\"ku-b-is\">Personel ve insan kaynakları</span>",
+  "c": "<img alt=\"\" height=\"56\" src=\"img/kurum/ekip_simge.png\" width=\"56\"/><span class=\"ku-b-is\">Personale e risorse umane</span>"
+ },
+ "c07a829637b7ae74": {
+  "tr": "Özlük dosyası, izin, puantaj, işe alım ve rapor",
+  "c": "Fascicoli, ferie, presenze, assunzioni e rapporti"
+ },
+ "331851ffd29dc7e1": {
+  "tr": "<span>Üniversite birimi ve yüksekokul</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-k\" href=\"kitabe.html\" translate=\"no\">Kitabe</a><a class=\"ku-et ku-et-u\" href=\"kunye.html\" translate=\"no\">Künye</a><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>",
+  "c": "<span>Dipartimento universitario o istituto superiore</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-k\" href=\"kitabe.html\" translate=\"no\">Kitabe</a><a class=\"ku-et ku-et-u\" href=\"kunye.html\" translate=\"no\">Künye</a><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>"
+ },
+ "f466995067e633a5": {
+  "tr": "<span>Özel okul</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-u\" href=\"kunye.html\" translate=\"no\">Künye</a><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>",
+  "c": "<span>Scuola privata</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-u\" href=\"kunye.html\" translate=\"no\">Künye</a><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>"
+ },
+ "9d63e4e0f2d69532": {
+  "tr": "<span>Meslek eğitim merkezi ve akademi</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-k\" href=\"kitabe.html\" translate=\"no\">Kitabe</a><a class=\"ku-et ku-et-u\" href=\"kunye.html\" translate=\"no\">Künye</a><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>",
+  "c": "<span>Centro di formazione professionale o accademia</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-k\" href=\"kitabe.html\" translate=\"no\">Kitabe</a><a class=\"ku-et ku-et-u\" href=\"kunye.html\" translate=\"no\">Künye</a><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>"
+ },
+ "ccf9e7ccda83e855": {
+  "tr": "<span>Yurt ve pansiyon</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-k\" href=\"kitabe.html\" translate=\"no\">Kitabe</a><a class=\"ku-et ku-et-u\" href=\"kunye.html\" translate=\"no\">Künye</a><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>",
+  "c": "<span>Residenza o convitto</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-k\" href=\"kitabe.html\" translate=\"no\">Kitabe</a><a class=\"ku-et ku-et-u\" href=\"kunye.html\" translate=\"no\">Künye</a><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>"
+ },
+ "d46f1a0ae1e38f61": {
+  "tr": "<span>Personel ve insan kaynakları birimi</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a></span>",
+  "c": "<span>Ufficio del personale e risorse umane</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a></span>"
+ },
+ "66d367c404da1dad": {
+  "tr": "<span>Fabrika, depo ve şantiye</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-k\" href=\"kitabe.html\" translate=\"no\">Kitabe</a><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>",
+  "c": "<span>Fabbrica, magazzino o cantiere</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-k\" href=\"kitabe.html\" translate=\"no\">Kitabe</a><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>"
+ },
+ "95d92114e8881c6e": {
+  "tr": "<span>Hastane, bakımevi ve eczane</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>",
+  "c": "<span>Ospedale, casa di cura o farmacia</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>"
+ },
+ "71efd55dac4c5c0c": {
+  "tr": "<span>Şirketin insan kaynakları birimi</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a></span>",
+  "c": "<span>Ufficio risorse umane di un’azienda</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a></span>"
+ },
+ "20cc00c577112cca": {
+  "tr": "<span>Özel güvenlik ekibi</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>",
+  "c": "<span>Squadra di vigilanza privata</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>"
+ },
+ "6f2fd322e99ab3cf": {
+  "tr": "<span>Ofis, plaza ve iş merkezi</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>",
+  "c": "<span>Ufficio o centro direzionale</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-n\" href=\"nizam.html\" translate=\"no\">Nizam</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>"
+ },
+ "b15bdd8bb2f53242": {
+  "tr": "<span>Oda, baro ve sendika</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-k\" href=\"kitabe.html\" translate=\"no\">Kitabe</a><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>",
+  "c": "<span>Camera, ordine degli avvocati o sindacato</span><span class=\"ku-etler\"><a class=\"ku-et ku-et-k\" href=\"kitabe.html\" translate=\"no\">Kitabe</a><a class=\"ku-et ku-et-m\" href=\"mihman.html\" translate=\"no\">Mihman</a><a class=\"ku-et ku-et-e\" href=\"ekip.html\" translate=\"no\">Ekip</a></span>"
+ },
+ "a9c5be8b255389d2": {
+  "tr": "Hepsinde aynı söz",
+  "c": "La stessa promessa per tutti"
+ },
+ "2823be42546a0c52": {
+  "tr": "<b>Kitabe, Künye, Mihman ve Nizam Microsoft Store’da; Ekip yakında.</b>",
+  "c": "<b>Kitabe, Künye, Mihman e Nizam sono su Microsoft Store; Ekip arriva presto.</b>"
+ },
+ "0feda8b276562e6d": {
+  "tr": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>Bir kapı için ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>Tek bilgisayarda ücretsiz. Pro’yu 30 gün deneyin.</span><span class=\"ku-ok\">Ücretsiz ve Pro farkı →</span></a><a class=\"ku-iki-kart\" href=\"ekip.html#durum\"><img alt=\"\" height=\"44\" src=\"img/kurum/ekip_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Ekip</b>Mağazaya çıkışı hazırlanıyor, fiyatı o gün yazılacak.</span><span class=\"ku-ok\">Ayrıntılar →</span></a>",
+  "c": "<a class=\"ku-iki-kart\" href=\"mihman.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/mihman_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Mihman</b>Gratis per un ingresso. Provate Pro per 30 giorni.</span><span class=\"ku-ok\">Differenze tra Gratis e Pro →</span></a><a class=\"ku-iki-kart\" href=\"nizam.html#fiyat\"><img alt=\"\" height=\"44\" src=\"img/kurum/nizam_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Nizam</b>Gratis su un computer. Provate Pro per 30 giorni.</span><span class=\"ku-ok\">Differenze tra Gratis e Pro →</span></a><a class=\"ku-iki-kart\" href=\"ekip.html#durum\"><img alt=\"\" height=\"44\" src=\"img/kurum/ekip_simge.png\" width=\"44\"/><span><b translate=\"no\">Netice Ekip</b>Se ne prepara l’uscita nello Store; il prezzo sarà indicato quel giorno.</span><span class=\"ku-ok\">Dettagli →</span></a>"
+ },
+ "c8b7c95a2b3cad9b": {
+  "tr": "Günlük işler için gerekmez",
+  "c": "Non serve per il lavoro quotidiano"
+ },
+ "c902c2855f9720f4": {
+  "tr": "Beş programın kılavuzunu indirin, soruların yanıtlarını 15 dilden birinde okuyun.",
+  "c": "Scaricate le guide dei cinque programmi e leggete le risposte in una delle 15 lingue."
+ },
+ "0f863d1cb1383631": {
+  "tr": "<a href=\"kurum-yardim.html#kitabe\"><img alt=\"Netice Kitabe kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kitabe_tr.jpg\" width=\"513\"/><b translate=\"no\">Netice Kitabe</b></a> <a href=\"kurum-yardim.html#kunye\"><img alt=\"Netice Künye kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kunye_tr.jpg\" width=\"513\"/><b translate=\"no\">Netice Künye</b></a> <a href=\"kurum-yardim.html#mihman\"><img alt=\"Netice Mihman kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_mihman_tr.jpg\" width=\"513\"/><b translate=\"no\">Netice Mihman</b></a> <a href=\"kurum-yardim.html#nizam\"><img alt=\"Netice Nizam kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_nizam_tr.jpg\" width=\"513\"/><b translate=\"no\">Netice Nizam</b></a> <a href=\"kurum-yardim.html#ekip\"><img alt=\"Netice Ekip kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_ekip_tr.jpg\" width=\"513\"/><b translate=\"no\">Netice Ekip</b></a>",
+  "c": "<a href=\"kurum-yardim.html#kitabe\"><img alt=\"Netice Kitabe kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kitabe_tr.jpg\" width=\"513\"/><b translate=\"no\">Netice Kitabe</b></a> <a href=\"kurum-yardim.html#kunye\"><img alt=\"Netice Künye kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_kunye_tr.jpg\" width=\"513\"/><b translate=\"no\">Netice Künye</b></a> <a href=\"kurum-yardim.html#mihman\"><img alt=\"Netice Mihman kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_mihman_tr.jpg\" width=\"513\"/><b translate=\"no\">Netice Mihman</b></a> <a href=\"kurum-yardim.html#nizam\"><img alt=\"Netice Nizam kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_nizam_tr.jpg\" width=\"513\"/><b translate=\"no\">Netice Nizam</b></a> <a href=\"kurum-yardim.html#ekip\"><img alt=\"Netice Ekip kullanma kılavuzunun kapağı\" height=\"725\" loading=\"lazy\" src=\"img/kurum/kilavuz_ekip_tr.jpg\" width=\"513\"/><b translate=\"no\">Netice Ekip</b></a>"
+ },
+ "3d6d9ff88345a30c": {
+  "tr": "Kurumunuzun ya da işletmenizin türünü ve aşağı yukarı kaç kitap, öğrenci, çalışan ya da ziyaretçi olduğunu yazın. Ekran paylaşarak örnek kayıtlarla gösterelim.",
+  "c": "Scriveteci il tipo di ente o azienda e quanti libri, studenti, dipendenti o visitatori avete all’incirca. Vi mostreremo il programma con dati di esempio condividendo lo schermo."
+ },
+ "c596fc5b396f2866": {
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a aria-current=\"page\" href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kunye.html\">Netice Künye</a><a href=\"mihman.html\">Netice Mihman</a><a href=\"nizam.html\">Netice Nizam</a><a href=\"ekip.html\">Netice Ekip</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>",
+  "c": "<span class=\"f-baslik\">Enti</span><a aria-current=\"page\" href=\"kurumlar.html\">Per gli enti</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kunye.html\">Netice Künye</a><a href=\"mihman.html\">Netice Mihman</a><a href=\"nizam.html\">Netice Nizam</a><a href=\"ekip.html\">Netice Ekip</a><a href=\"kurum-yardim.html\">Guide e domande</a><a href=\"fiyatlar.html#kurum\">Pacchetto ente Netice</a>"
+ },
+ "daa2b34ca35bcc9a": {
+  "tr": "<a class=\"ku-g-ana\" href=\"kurumlar.html\">Kurumlar</a><a href=\"kitabe.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kitabe_simge.png\" width=\"28\"/><span translate=\"no\">Kitabe</span></a><a href=\"kunye.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kunye_simge.png\" width=\"28\"/><span translate=\"no\">Künye</span></a><a aria-current=\"page\" href=\"mihman.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/mihman_simge.png\" width=\"28\"/><span translate=\"no\">Mihman</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/nizam_simge.png\" width=\"28\"/><span translate=\"no\">Nizam</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/ekip_simge.png\" width=\"28\"/><span translate=\"no\">Ekip</span></a><a href=\"#fiyat\">Fiyat</a><a href=\"kurum-yardim.html#mihman\">Kılavuz</a>",
+  "c": "<a class=\"ku-g-ana\" href=\"kurumlar.html\">Enti</a><a href=\"kitabe.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kitabe_simge.png\" width=\"28\"/><span translate=\"no\">Kitabe</span></a><a href=\"kunye.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kunye_simge.png\" width=\"28\"/><span translate=\"no\">Künye</span></a><a aria-current=\"page\" href=\"mihman.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/mihman_simge.png\" width=\"28\"/><span translate=\"no\">Mihman</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/nizam_simge.png\" width=\"28\"/><span translate=\"no\">Nizam</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/ekip_simge.png\" width=\"28\"/><span translate=\"no\">Ekip</span></a><a href=\"#fiyat\">Prezzo</a><a href=\"kurum-yardim.html#mihman\">Manuale</a>"
+ },
+ "c5da8c509656bc35": {
+  "tr": "<a href=\"kitabe.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kitabe_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Kütüphane ve kitap takibi</span><b translate=\"no\">Netice Kitabe</b><span class=\"ku-k-ac\">Kitap elden ele, kaydı yerinde.</span></a><a href=\"kunye.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kunye_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Öğrenci bilgi sistemi</span><b translate=\"no\">Netice Künye</b><span class=\"ku-k-ac\">Kayıttan mezuniyete, tek künye.</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/nizam_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Nöbet yazımı ve çizelge</span><b translate=\"no\">Netice Nizam</b><span class=\"ku-k-ac\">Nöbet adil, liste hazır.</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/ekip_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Personel ve insan kaynakları</span><b translate=\"no\">Netice Ekip</b><span class=\"ku-k-ac\">Ekip tamam, kayıtlar tam.</span></a>",
+  "c": "<a href=\"kitabe.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kitabe_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Biblioteca e gestione dei libri</span><b translate=\"no\">Netice Kitabe</b><span class=\"ku-k-ac\">Il libro gira, la scheda resta.</span></a><a href=\"kunye.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kunye_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Sistema informativo degli studenti</span><b translate=\"no\">Netice Künye</b><span class=\"ku-k-ac\">Dall'iscrizione al diploma, un solo fascicolo.</span></a><a href=\"nizam.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/nizam_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Turni e tabelle di servizio</span><b translate=\"no\">Netice Nizam</b><span class=\"ku-k-ac\">Turni equi, elenco pronto.</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/ekip_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Personale e risorse umane</span><b translate=\"no\">Netice Ekip</b><span class=\"ku-k-ac\">La squadra c’è, i dati sono completi.</span></a>"
+ },
+ "5273379912eb9343": {
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kunye.html\">Netice Künye</a><a aria-current=\"page\" href=\"mihman.html\">Netice Mihman</a><a href=\"nizam.html\">Netice Nizam</a><a href=\"ekip.html\">Netice Ekip</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>",
+  "c": "<span class=\"f-baslik\">Enti</span><a href=\"kurumlar.html\">Per gli enti</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kunye.html\">Netice Künye</a><a aria-current=\"page\" href=\"mihman.html\">Netice Mihman</a><a href=\"nizam.html\">Netice Nizam</a><a href=\"ekip.html\">Netice Ekip</a><a href=\"kurum-yardim.html\">Guide e domande</a><a href=\"fiyatlar.html#kurum\">Pacchetto ente Netice</a>"
+ },
+ "d318312cb71f7e79": {
+  "tr": "<a class=\"ku-g-ana\" href=\"kurumlar.html\">Kurumlar</a><a href=\"kitabe.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kitabe_simge.png\" width=\"28\"/><span translate=\"no\">Kitabe</span></a><a href=\"kunye.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kunye_simge.png\" width=\"28\"/><span translate=\"no\">Künye</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/mihman_simge.png\" width=\"28\"/><span translate=\"no\">Mihman</span></a><a aria-current=\"page\" href=\"nizam.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/nizam_simge.png\" width=\"28\"/><span translate=\"no\">Nizam</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/ekip_simge.png\" width=\"28\"/><span translate=\"no\">Ekip</span></a><a href=\"#fiyat\">Fiyat</a><a href=\"kurum-yardim.html#nizam\">Kılavuz</a>",
+  "c": "<a class=\"ku-g-ana\" href=\"kurumlar.html\">Enti</a><a href=\"kitabe.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kitabe_simge.png\" width=\"28\"/><span translate=\"no\">Kitabe</span></a><a href=\"kunye.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/kunye_simge.png\" width=\"28\"/><span translate=\"no\">Künye</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/mihman_simge.png\" width=\"28\"/><span translate=\"no\">Mihman</span></a><a aria-current=\"page\" href=\"nizam.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/nizam_simge.png\" width=\"28\"/><span translate=\"no\">Nizam</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"28\" src=\"img/kurum/ekip_simge.png\" width=\"28\"/><span translate=\"no\">Ekip</span></a><a href=\"#fiyat\">Prezzo</a><a href=\"kurum-yardim.html#nizam\">Manuale</a>"
+ },
+ "d8a5d0ea8a4d0b90": {
+  "tr": "<a href=\"kitabe.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kitabe_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Kütüphane ve kitap takibi</span><b translate=\"no\">Netice Kitabe</b><span class=\"ku-k-ac\">Kitap elden ele, kaydı yerinde.</span></a><a href=\"kunye.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kunye_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Öğrenci bilgi sistemi</span><b translate=\"no\">Netice Künye</b><span class=\"ku-k-ac\">Kayıttan mezuniyete, tek künye.</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/mihman_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Ziyaretçi ve kapı kaydı</span><b translate=\"no\">Netice Mihman</b><span class=\"ku-k-ac\">Kapıda nezaket, kayıtta düzen.</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/ekip_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Personel ve insan kaynakları</span><b translate=\"no\">Netice Ekip</b><span class=\"ku-k-ac\">Ekip tamam, kayıtlar tam.</span></a>",
+  "c": "<a href=\"kitabe.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kitabe_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Biblioteca e gestione dei libri</span><b translate=\"no\">Netice Kitabe</b><span class=\"ku-k-ac\">Il libro gira, la scheda resta.</span></a><a href=\"kunye.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/kunye_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Sistema informativo degli studenti</span><b translate=\"no\">Netice Künye</b><span class=\"ku-k-ac\">Dall'iscrizione al diploma, un solo fascicolo.</span></a><a href=\"mihman.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/mihman_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Registro visitatori e ingressi</span><b translate=\"no\">Netice Mihman</b><span class=\"ku-k-ac\">Cortesia all’ingresso, ordine nel registro.</span></a><a href=\"ekip.html\"><img alt=\"\" height=\"56\" loading=\"lazy\" src=\"img/kurum/ekip_simge.png\" width=\"56\"/><span class=\"ku-k-is\">Personale e risorse umane</span><b translate=\"no\">Netice Ekip</b><span class=\"ku-k-ac\">La squadra c’è, i dati sono completi.</span></a>"
+ },
+ "90936ded6ccb438b": {
+  "tr": "<span class=\"f-baslik\">Kurumlar</span><a href=\"kurumlar.html\">Kurumlar için</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kunye.html\">Netice Künye</a><a href=\"mihman.html\">Netice Mihman</a><a aria-current=\"page\" href=\"nizam.html\">Netice Nizam</a><a href=\"ekip.html\">Netice Ekip</a><a href=\"kurum-yardim.html\">Kılavuzlar ve sorular</a><a href=\"fiyatlar.html#kurum\">Netice kurum paketi</a>",
+  "c": "<span class=\"f-baslik\">Enti</span><a href=\"kurumlar.html\">Per gli enti</a><a href=\"kitabe.html\">Netice Kitabe</a><a href=\"kunye.html\">Netice Künye</a><a href=\"mihman.html\">Netice Mihman</a><a aria-current=\"page\" href=\"nizam.html\">Netice Nizam</a><a href=\"ekip.html\">Netice Ekip</a><a href=\"kurum-yardim.html\">Guide e domande</a><a href=\"fiyatlar.html#kurum\">Pacchetto ente Netice</a>"
  }
 }

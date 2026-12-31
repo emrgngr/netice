@@ -213,5 +213,60 @@
       "Non. Le programme ne recueille aucune donnée biométrique."
     ]
   ],
-  "giris_videosuz": "Téléchargez les guides des programmes Netice pour les établissements et trouvez les réponses aux questions courantes. Les guides sont gratuits, sans inscription."
+  "giris_videosuz": "Téléchargez les guides des programmes Netice pour les établissements et trouvez les réponses aux questions courantes. Les guides sont gratuits, sans inscription.",
+  "ekip": "Installation, dossiers du personnel, règles de congés, feuilles de présence, organigramme et postes, recrutement, statistiques, rapports et notes de synthèse, droits, réseau interne et sauvegarde.",
+  "ekip_sss": [
+    [
+      "Internet est-il nécessaire ?",
+      "Non. Le travail quotidien ne demande pas Internet. Le Microsoft Store est contacté lors de l’achat et de la vérification de la licence ; vos fiches ne sont pas envoyées."
+    ],
+    [
+      "Des informations vous sont-elles envoyées, ou à d’autres ?",
+      "Non. Le programme n’envoie rien à l’éditeur ni sur Internet. Les données restent sur l’ordinateur où il est installé et n’en sortent que si vous les sortez."
+    ],
+    [
+      "Le réseau de notre établissement est coupé d’Internet. Le programme fonctionne-t-il ?",
+      "Oui. Les ordinateurs ne se connectent entre eux que par le réseau de l’établissement et les registres restent sur l’ordinateur principal. Obtenez l’accord écrit du service informatique avant d’installer le programme et d’activer l’accès réseau."
+    ],
+    [
+      "Y a-t-il une application pour téléphone ?",
+      "Non. Si vous activez le réseau de l’établissement, le programme fonctionne aussi dans le navigateur d’un téléphone ou d’une tablette. Les employés peuvent ouvrir leur page sur leur téléphone."
+    ],
+    [
+      "Les titres de ma liste Excel sont différents. Puis-je l’importer ?",
+      "Oui. Vous associez les colonnes non reconnues dans une liste. Choisissez d’abord Essayer pour voir le résultat sans rien enregistrer."
+    ],
+    [
+      "Il me manque un champ. Que faire ?",
+      "Ajoutez un champ ou une rubrique dans Réglages › Champs ajoutés. Vos champs servent aussi dans la recherche, les listes, l’import Excel et les statistiques."
+    ],
+    [
+      "Des fonctionnaires et des ouvriers travaillent ensemble chez nous. Leurs congés sont-ils calculés séparément ?",
+      "Oui. Vous pouvez écrire une règle pour chaque type d’emploi. Elle est choisie automatiquement selon le type d’emploi de la personne."
+    ],
+    [
+      "Que se passe-t-il si un jour férié tombe pendant un congé ?",
+      "Les jours fériés ne comptent pas comme congé annuel. Vous choisissez dans la règle si le repos hebdomadaire est compté."
+    ],
+    [
+      "Le programme calcule-t-il la paie ?",
+      "Non. Il ne calcule ni impôt ni cotisations. Il fournit la feuille de présence et les heures supplémentaires dans un fichier Excel pour votre logiciel de paie."
+    ],
+    [
+      "Puis-je établir des tableaux de garde et d’équipes ?",
+      "Netice Nizam est fait pour cela. Vous pouvez y importer le fichier Rapports › Liste du personnel pour Netice Nizam."
+    ],
+    [
+      "Un employé peut-il voir les informations d’un autre ?",
+      "Non. Il voit seulement le nom et les dates des personnes du même service absentes ces jours-là, jamais le motif. Vous pouvez aussi désactiver cela dans Réglages › Page du personnel."
+    ],
+    [
+      "Que deviennent les données si l’ordinateur tombe en panne ?",
+      "Seule une sauvegarde les ramène. Choisissez donc un second dossier sur un autre appareil et gardez le code de récupération. Si vous avez défini un ordinateur de secours, il prend le relais."
+    ],
+    [
+      "Comment l’obtenir ?",
+      "Le programme sera bientôt disponible sur le Microsoft Store. Son prix et la durée d’essai seront indiqués sur ce site ce jour-là. Vous pouvez déjà lire le guide."
+    ]
+  ]
 }

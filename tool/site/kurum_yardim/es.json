@@ -213,5 +213,60 @@
       "No. El programa no recoge datos biométricos."
     ]
   ],
-  "giris_videosuz": "Descargue las guías de los programas Netice para instituciones y consulte las respuestas a las preguntas habituales. Las guías son gratuitas y no requieren registro."
+  "giris_videosuz": "Descargue las guías de los programas Netice para instituciones y consulte las respuestas a las preguntas habituales. Las guías son gratuitas y no requieren registro.",
+  "ekip": "Instalación, expedientes del personal, reglas de permisos, control de asistencia, organigrama y puestos, contratación, estadísticas, informes y notas informativas, permisos de usuario, red interna y copias de seguridad.",
+  "ekip_sss": [
+    [
+      "¿Hace falta internet?",
+      "No. El trabajo diario no necesita internet. Al comprar o comprobar la licencia se contacta con Microsoft Store; sus registros no se envían."
+    ],
+    [
+      "¿Se les envía información a ustedes o a otros?",
+      "No. El programa no envía datos al fabricante ni a internet. Quedan en el equipo donde está instalado y no salen de él si usted no los saca."
+    ],
+    [
+      "La red de nuestra institución no tiene internet. ¿Funciona el programa?",
+      "Sí. Los ordenadores se conectan entre sí solo por la red de la institución y los registros quedan en el ordenador principal. Obtenga la autorización por escrito de informática antes de instalar el programa y activar el acceso por red."
+    ],
+    [
+      "¿Hay una aplicación para el teléfono?",
+      "No. Si activa la red de la institución, el programa funciona también en el navegador de teléfonos y tabletas. Los empleados pueden abrir su página en el teléfono."
+    ],
+    [
+      "Los encabezados de mi lista de Excel son distintos. ¿Puedo importarla?",
+      "Sí. Las columnas no reconocidas las relaciona usted en una lista. Pulse antes Probar para ver el resultado sin guardar nada."
+    ],
+    [
+      "Falta un campo que necesito. ¿Qué hago?",
+      "Añada un campo o una sección en Ajustes › Campos adicionales. Sus campos sirven también en la búsqueda, las listas, la importación de Excel y la estadística."
+    ],
+    [
+      "Aquí trabajan juntos funcionarios y trabajadores. ¿Se calculan sus permisos por separado?",
+      "Sí. Puede escribir una regla para cada tipo de empleo. Se elige sola según el tipo de empleo de la persona."
+    ],
+    [
+      "¿Qué pasa si un festivo cae durante el permiso?",
+      "Los festivos no cuentan como vacaciones anuales. En la regla elige usted si se cuenta el descanso semanal."
+    ],
+    [
+      "¿El programa calcula nóminas?",
+      "No. No calcula impuestos ni seguros. Da la hoja de asistencia y las horas extra en un archivo Excel para su programa de nóminas."
+    ],
+    [
+      "¿Puedo hacer cuadros de guardias y turnos?",
+      "Netice Nizam está hecho para eso. Puede llevar allí el archivo Informes › Lista de personal para Netice Nizam."
+    ],
+    [
+      "¿Puede un empleado ver los datos de otro?",
+      "No. Solo ve el nombre y las fechas de quienes faltan en su misma unidad esos días, no el motivo. También puede desactivarlo en Ajustes › Página del personal."
+    ],
+    [
+      "¿Qué pasa con los datos si el equipo se avería?",
+      "Solo vuelven desde una copia. Por eso, elija una segunda carpeta en otro dispositivo y guarde el código de recuperación. Si ha configurado un ordenador de reserva, este toma el relevo."
+    ],
+    [
+      "¿Cómo podemos obtenerlo?",
+      "El programa estará pronto en Microsoft Store. Ese día se publicarán en este sitio el precio y el período de prueba. Ya puede leer la guía."
+    ]
+  ]
 }

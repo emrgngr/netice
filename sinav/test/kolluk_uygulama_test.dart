@@ -6,6 +6,8 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:netice_sinav/ads/ad_slot.dart';
+import 'package:netice_sinav/ads/ads.dart';
 import 'package:netice_sinav/core/content.dart';
 import 'package:netice_sinav/core/flavor.dart';
 import 'package:netice_sinav/core/pro.dart';
@@ -43,6 +45,25 @@ void main() {
       for (final p in ProPlan.values) {
         expect(p.productId, startsWith('netice_kolluk_'));
       }
+    });
+
+    testWidgets('Reklam yerleri: ana sayfada kart ve şerit, Mevzuat sekmesinde şerit', (tester) async {
+      L10n.debugSet('tr', const {});
+      tester.view.physicalSize = const Size(412, 1800);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      Finder serit(AdPage s) => find.byWidgetPredicate((w) => w is AdBannerBar && w.page == s);
+      for (final (sekme, sayfa) in [(0, AdPage.home), (1, AdPage.study), (2, null)]) {
+        await tester.pumpWidget(const SizedBox());
+        await tester.pumpWidget(app(demoProgress(), false, Shell(initialTab: sekme)));
+        await tester.pump(const Duration(seconds: 1));
+        expect(find.byType(AdBannerBar), sayfa == null ? findsNothing : findsOneWidget);
+        if (sayfa != null) expect(serit(sayfa), findsOneWidget);
+        final kart = find.byWidgetPredicate((w) => w is AdSlot && w.page == AdPage.home && w.format == AdFormat.card);
+        expect(kart, sekme == 0 ? findsOneWidget : findsNothing);
+      }
+      await tester.pumpWidget(const SizedBox());
+      await tester.pump(const Duration(seconds: 90));
     });
 
     testWidgets('Diğer sitelerimiz: bilgisayar yan menüsünde, denemede görünür, Pro alınınca gizli', (tester) async {

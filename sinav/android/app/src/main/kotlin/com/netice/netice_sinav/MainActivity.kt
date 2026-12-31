@@ -2,7 +2,9 @@ package com.netice.netice_sinav
 
 import android.Manifest
 import android.content.Intent
+import android.net.Uri
 import android.os.Build
+import android.provider.Settings
 import com.ryanheise.audioservice.AudioServiceActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
@@ -48,6 +50,15 @@ class MainActivity : AudioServiceActivity() {
             when (call.method) {
                 "izinDurumu" -> result.success(Bildirimler.izinli(this))
                 "izin" -> izinIste(result)
+                "ayarAc" -> {
+                    val ac = if (Build.VERSION.SDK_INT >= 26) {
+                        Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, packageName)
+                    } else {
+                        Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", packageName, null))
+                    }
+                    startActivity(ac)
+                    result.success(null)
+                }
                 "kur" -> {
                     HatirlatmaReceiver.kur(applicationContext, call.arguments as? Map<*, *> ?: emptyMap<String, Any>())
                     result.success(null)

@@ -592,3 +592,59 @@
 })();
 /* Kurum programları şeridi: açık olan program telefonda da görünsün. */
 (function () { var a = document.querySelector('.ku-gecis a[aria-current]'), w = a && a.parentNode; if (w) w.scrollLeft = a.offsetLeft - (w.clientWidth - a.offsetWidth) / 2; })();
+
+// Mağaza kampanya bağlantıları: reklamdan gelen ziyaretçi (adreste utm_campaign) bir mağaza düğmesine basınca
+// bağlantıya hangi reklamdan geldiği eklenir. App Store Connect (ct, pt ile) ve Play Console (referrer) indirmeleri
+// reklam reklam gösterir. Çerez ya da tarayıcı deposu kullanılmaz; etiket yalnız sitedeki iç bağlantılarla sayfadan
+// sayfaya taşınır. Kişi bilgisi yoktur, bu yüzden çerez onayına bağlı değildir.
+(function () {
+  var APP_STORE_PT = '128460751';               // App Store Connect sağlayıcı kodu (pt); boşken Apple'a etiket eklenmez
+  var ANAHTARLAR = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
+  var q = new URLSearchParams(location.search), etiket = {};
+  ANAHTARLAR.forEach(function (k) { var v = q.get(k); if (v) etiket[k] = v.slice(0, 80); });
+  if (!etiket.utm_campaign) return;
+  var kampanya = etiket.utm_campaign.replace(/[^\w.-]/g, '_').slice(0, 40);
+  function etiketle(a) {
+    var u;
+    try { u = new URL(a.href); } catch (e) { return; }
+    if (u.hostname === 'apps.apple.com') {
+      if (!APP_STORE_PT || !/\/id\d+/.test(u.pathname)) return;
+      u.searchParams.set('pt', APP_STORE_PT); u.searchParams.set('ct', kampanya); u.searchParams.set('mt', '8');
+    } else if (u.hostname === 'play.google.com' && u.pathname === '/store/apps/details') {
+      var r = new URLSearchParams();
+      ANAHTARLAR.forEach(function (k) { if (etiket[k]) r.set(k, etiket[k]); });
+      u.searchParams.set('referrer', r.toString());
+    } else if (u.origin === location.origin && !/\/(sonuc|yonetim\/)/.test(u.pathname)) {
+      ANAHTARLAR.forEach(function (k) { if (etiket[k] && !u.searchParams.has(k)) u.searchParams.set(k, etiket[k]); });
+    } else return;
+    a.href = u.toString();
+  }
+  // Tıklama anında (ölçüm betiğinden önce) etiketlenir: sonradan eklenen düğmeler de kapsanır.
+  ['mousedown', 'touchstart', 'keydown', 'click'].forEach(function (t) {
+    document.addEventListener(t, function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (a && !a.hasAttribute('data-etiketli')) { etiketle(a); a.setAttribute('data-etiketli', ''); }
+    }, { capture: true, passive: true });
+  });
+})();
+
+// Reklam yönetimine geçiş: yalnız bu cihazda giriş yapılmışsa küçük bir düğme; giriş yoksa altbilgideki
+// Netice logosuna 4 saniye içinde 5 dokunuş (uygulamalardaki gizli girişle aynı).
+(function () {
+  if (/\/yonetim\//.test(location.pathname) || window.top !== window) return;
+  var ADRES = '/yonetim/merkez.html', girisli = false;
+  try { girisli = !!(localStorage.getItem('netice_reklam_anahtar') || sessionStorage.getItem('netice_reklam_anahtar')); } catch (e) { /* depolama kapalı */ }
+  if (girisli) {
+    var a = document.createElement('a'); a.className = 'yonetim-gecis'; a.href = ADRES; a.textContent = 'Reklam yönetimi'; a.setAttribute('translate', 'no');
+    document.body.appendChild(a);
+  }
+  var logo = document.querySelector('footer .f-marka-kol a.brand'), n = 0, ilk = 0, bekle;
+  if (logo) logo.addEventListener('click', function (e) {
+    var t = Date.now(), href = logo.href;
+    e.preventDefault(); clearTimeout(bekle);
+    if (t - ilk > 4000) { ilk = t; n = 0; }
+    if (++n >= 5) { location.href = ADRES; return; }
+    // Tek dokunuş her zamanki gibi ana sayfayı açar; ardından dokunuş gelirse sayılır.
+    if (n === 1) bekle = setTimeout(function () { location.href = href; }, 600);
+  });
+})();

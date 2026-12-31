@@ -7,6 +7,8 @@ library;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../ads/ad_slot.dart';
+import '../ads/ads.dart';
 import '../core/kolluk_basucu.dart';
 import '../core/kolluk_rehber.dart';
 import '../core/kolluk_vaka.dart' show kollukVakalari;
@@ -65,6 +67,7 @@ class KollukAnaSayfa extends StatelessWidget {
     final wide = MediaQuery.sizeOf(context).width >= 900;
 
     return Scaffold(
+      bottomNavigationBar: const AdBannerBar(AdPage.home),
       appBar: AppBar(
         automaticallyImplyLeading: false,
         leading: wide ? null : IconButton(tooltip: tr('Tüm menü'), onPressed: () => AppMenuDrawer.open(context), icon: const Icon(Icons.menu_rounded)),
@@ -97,6 +100,7 @@ class KollukAnaSayfa extends StatelessWidget {
         const _Kisayollar(),
         const SizedBox(height: 16),
         const _HizliCevap(),
+        const AdSlot.card(AdPage.home, padding: EdgeInsets.only(top: 16)),
         SectionTitle(tr('Suç ve vaka rehberi')),
         TileGrid(phone: 2, wide: 4, minTile: 150, children: [
           for (final v in kollukVakalari.take(7))

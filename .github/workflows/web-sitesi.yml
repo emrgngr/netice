@@ -296,6 +296,12 @@ jobs:
       - name: AdSense kodu her sayfada
         run: python3 tool/site/adsense.py build/site
 
+      # Reklam Merkezi (/yonetim/merkez.html): uygulamalardaki alan listesi güncel mi, yayın kuralları doğru mu?
+      - name: Reklam Merkezi denetimi
+        run: |
+          python3 tool/site/reklam_alanlari.py --denetle
+          node --test tool/site/test/merkez.test.mjs
+
       # Sitenin kendi reklam alanları (reklam.js; yönetim paneli /yonetim/reklam.html).
       - name: Site reklam alanları her sayfada
         run: python3 tool/site/site_reklam.py build/site

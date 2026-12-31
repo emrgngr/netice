@@ -13,12 +13,15 @@
 library;
 
 import 'dart:convert';
-import 'dart:io' show File, GZipCodec, Platform;
+import 'dart:async' show unawaited;
+import 'dart:io' show Directory, File, GZipCodec, Platform;
 import 'dart:isolate';
 import 'dart:typed_data';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart' show rootBundle;
+import 'package:http/http.dart' as http;
+import 'package:path_provider/path_provider.dart';
 
 import 'search.dart' show foldUnit, isFoldSpace;
 
@@ -269,14 +272,17 @@ List<(int, String)> _dip(Object? v) => [
     if (d is List && d.length == 2) ((d[0] as num).toInt(), d[1] as String),
 ];
 
-_Veri _kur(Uint8List gz) {
+/// [tazeler]: kimlik → internetten gelen daha yeni metin (aynı biçimde kayıt).
+/// Uygulamayla gelen metinden yeniyse onun yerine geçer; sıra değişmez.
+_Veri _kur(Uint8List gz, [Map<String, String> tazeler = const {}]) {
   // gzip imzası 1f 8b; değilse (bir derleyici açmışsa) düz JSON'dur.
   final gzipli = gz.length > 2 && gz[0] == 0x1f && gz[1] == 0x8b;
   final j = jsonDecode(utf8.decode(gzipli ? GZipCodec().decode(gz) : gz)) as Map<String, dynamic>;
   final mevzuat = <KMevzuat>[];
   final maddeler = <KMadde>[];
   final dizin = <String, List<int>>{};
-  for (final (si, m as Map<String, dynamic>) in (j['mevzuat'] as List).indexed) {
+  for (final (si, ham as Map<String, dynamic>) in (j['mevzuat'] as List).indexed) {
+    final m = _taze(ham, tazeler[ham['id']]);
     final ilk = maddeler.length;
     for (final (i, x as Map<String, dynamic>) in (m['m'] as List? ?? const []).indexed) {
       final baslik = x['b'] as String? ?? '';
@@ -328,6 +334,17 @@ _Veri _kur(Uint8List gz) {
   return _Veri(mevzuat, maddeler, sozluk, listeler, j['uretildi'] as String? ?? '');
 }
 
+Map<String, dynamic> _taze(Map<String, dynamic> eski, String? yeni) {
+  if (yeni == null) return eski;
+  try {
+    final y = jsonDecode(yeni) as Map<String, dynamic>;
+    final ok = y['id'] == eski['id'] && y['ad'] is String && (y['m'] as List).isNotEmpty && '${y['gun']}'.compareTo('${eski['gun']}') > 0;
+    return ok ? y : eski;
+  } catch (_) {
+    return eski;
+  }
+}
+
 /// Kütüphanenin tamamı (tek örnek). [hazirla] bir kez çağrılır; hazır olunca dinleyicilere haber verir.
 class KollukKutuphane extends ChangeNotifier {
   KollukKutuphane._();
@@ -376,14 +393,85 @@ class KollukKutuphane extends ChangeNotifier {
       final bd = await rootBundle.load(kollukKutuphaneAsset);
       final gz = bd.buffer.asUint8List(bd.offsetInBytes, bd.lengthInBytes);
       // Ayrı isolate: açma ve dizin kurma arayüzü takmasın.
-      _v = await Isolate.run(() => _kur(gz), debugName: 'kolluk-kutuphane');
+      _tazeler = await _okuTazeler();
+      final t = _tazeler;
+      _v = await Isolate.run(() => _kur(gz, t), debugName: 'kolluk-kutuphane');
     } catch (e) {
       hata = e;
       _yukleniyor = null;
     }
     hazirlikSuresi = sw.elapsed;
     notifyListeners();
+    if (_v != null) unawaited(tazele());
   }
+
+  // Değişen metinler: günlük denetim (mevzuat-izle.yml) yeni metni buraya koyar;
+  // kütüphane uygulama güncellemesi beklemeden güncel kalır.
+  static const _tazeAdres = 'https://raw.githubusercontent.com/emrgngr/netice/reklamlar/surum/mevzuat_metin';
+  Map<String, String> _tazeler = {};
+
+  static Future<Directory> _tazeDizin() async => Directory('${(await getApplicationSupportDirectory()).path}${Platform.pathSeparator}kutuphane_metin');
+
+  static Future<Map<String, String>> _okuTazeler() async {
+    final out = <String, String>{};
+    try {
+      final d = await _tazeDizin();
+      if (!await d.exists()) return out;
+      await for (final f in d.list()) {
+        final ad = f.uri.pathSegments.last;
+        if (f is File && ad.endsWith('.json')) out[ad.substring(0, ad.length - 5)] = await f.readAsString();
+      }
+    } catch (_) {}
+    return out;
+  }
+
+  Future<void>? _tazeleniyor;
+  DateTime? _sonTazeleme;
+
+  /// Sunucudaki dizinde daha yeni metin varsa indirir ve kütüphaneyi yeniden
+  /// kurar. İnternet yoksa eldeki metin kalır. Yarım saatte birden sık sormaz.
+  Future<void> tazele() {
+    if (Platform.environment.containsKey('FLUTTER_TEST') || _v == null) return Future.value();
+    if (_sonTazeleme != null && DateTime.now().difference(_sonTazeleme!).inMinutes < 30) return _tazeleniyor ?? Future.value();
+    _sonTazeleme = DateTime.now();
+    return _tazeleniyor = _tazele();
+  }
+
+  Future<void> _tazele() async {
+    try {
+      final r = await http.get(Uri.parse('$_tazeAdres/dizin.json?t=${_sonTazeleme!.millisecondsSinceEpoch ~/ 1800000}')).timeout(const Duration(seconds: 8));
+      if (r.statusCode != 200) return;
+      final istenen = tazelenecekler(jsonDecode(utf8.decode(r.bodyBytes)));
+      if (istenen.isEmpty) return;
+      final d = await (await _tazeDizin()).create(recursive: true);
+      final yeni = {..._tazeler};
+      for (final e in istenen.entries) {
+        final m = await http.get(Uri.parse('$_tazeAdres/${e.key}.json?g=${e.value}')).timeout(const Duration(seconds: 20));
+        if (m.statusCode != 200) continue;
+        final govde = utf8.decode(m.bodyBytes);
+        if ((jsonDecode(govde) as Map)['id'] != e.key) continue;
+        await File('${d.path}${Platform.pathSeparator}${e.key}.json').writeAsString(govde, flush: true);
+        yeni[e.key] = govde;
+      }
+      if (yeni.length == _tazeler.length && yeni.entries.every((e) => _tazeler[e.key] == e.value)) return;
+      _tazeler = yeni;
+      final bd = await rootBundle.load(kollukKutuphaneAsset);
+      final gz = bd.buffer.asUint8List(bd.offsetInBytes, bd.lengthInBytes);
+      _v = await Isolate.run(() => _kur(gz, yeni), debugName: 'kolluk-kutuphane');
+      notifyListeners();
+    } catch (_) {
+      // İnternet yok ya da dosya bozuk: eldeki metin geçerli kalır.
+    }
+  }
+
+  /// Dizindeki {kimlik: gün} girişlerinden, eldeki metinden yeni olanlar.
+  @visibleForTesting
+  Map<String, String> tazelenecekler(Object? dizin) => {
+    if (dizin is Map)
+      for (final e in dizin.entries)
+        if (e.key is String && RegExp(r'^\w+$').hasMatch(e.key as String) && DateTime.tryParse('${e.value}') != null)
+          if (bul(e.key as String)?.gun?.isBefore(DateTime.parse('${e.value}')) ?? false) e.key as String: '${e.value}',
+  };
 
   /// Sözcük başı [w] ile başlayan sözcüklerin madde kümesi (bit dizisi).
   Uint8List? _onekKume(String w) {
@@ -544,8 +632,8 @@ class KollukKutuphane extends ChangeNotifier {
 
   /// Testler için: veriyi doğrudan kurar (rootBundle olmadan).
   @visibleForTesting
-  void testIcinKur(Uint8List gz) {
-    _v = _kur(gz);
+  void testIcinKur(Uint8List gz, [Map<String, String> tazeler = const {}]) {
+    _v = _kur(gz, tazeler);
     _yukleniyor = Future.value();
   }
 }

@@ -1011,6 +1011,11 @@ footer .f-yakinda { justify-self: start; padding: 5px 12px; border-radius: 99px;
 .badges.magaza img { height: 42px; }
 .badges.magaza a { line-height: 0; border-radius: 8px; transition: transform .15s ease; }
 .badges.magaza a:hover { transform: translateY(-2px); }
+/* Henüz açılmamış mağazalar: rozet yerine yazı (tool/site/magazalar.py, 'yakinda') */
+.badges .m-yakinda { flex-basis: 100%; margin: 0; font-size: .88rem; font-weight: 600; opacity: .8; }
+.hub-tablo .status { display: inline-block; }
+.hub-tablo td { vertical-align: middle; }
+@media (max-width: 700px) { .hub-tablo td[data-ad]::before { content: attr(data-ad); display: block; margin-bottom: 4px; font-size: .88rem; font-weight: 600; } }
 
 /* Masaüstü programlar sayfası */
 .masa-hero .wrap { align-items: center; }
@@ -1381,3 +1386,27 @@ a.ku-et:hover { text-decoration: underline; }
 .ku-iki-kart:hover { border-color: var(--gold); }
 .ku-iki-kart span { color: var(--muted); } .ku-iki-kart b { display: block; color: var(--fg); }
 .ku-iki-kart .ku-ok { grid-column: 2; color: var(--mint); font-weight: 700; }
+/* Reklam yönetimine geçiş: yalnız giriş yapılmış cihazda görünür (site.js). */
+.yonetim-gecis { position: fixed; left: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 55; background: #0F6B52; color: #fff; font: 700 .84rem/1 var(--body, sans-serif); padding: 12px 16px; border-radius: 99px; text-decoration: none; box-shadow: 0 6px 20px rgba(0, 0, 0, .28); }
+.yonetim-gecis:hover { background: #0B5541; color: #fff; }
+@media print { .yonetim-gecis { display: none; } }
+
+/* Beşinci kurum programı (Netice Ekip): beşli dizilişler */
+#m-kurumlar .m-urunler { grid-template-columns: repeat(5, 1fr); }
+html.nav-cekmece #m-kurumlar .m-urunler { grid-template-columns: 1fr; }
+.ku-et-e { background: var(--mint); color: var(--bg); border-color: transparent; }
+.ku-dortlu { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.ku-kucuk { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+footer .f-kurum-bant .f-uyg-liste { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (min-width: 761px) {
+  .ku-besinci { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto; }
+  .ku-besinci .ku-b-yazi { align-content: center; }
+  .ku-besinci .ku-b-ekran { align-self: end; width: 100%; margin: 28px 0 0; }
+}
+@media (max-width: 1100px) { .ku-kucuk, footer .f-kurum-bant .f-uyg-liste { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 860px) { .ku-kucuk { grid-template-columns: 1fr; } .ku-dortlu { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .ku-dortlu { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) { footer .f-kurum-bant .f-uyg-liste { grid-template-columns: 1fr; } }
+/* Uzun birleşik sözcükler (Almanca vb.) altbilgide kutudan taşmasın */
+footer .f-k-yazi { min-width: 0; }
+footer .f-k-is, footer .f-k-ad, footer nav a { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
