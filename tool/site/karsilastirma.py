@@ -139,7 +139,7 @@ def kartlar(p, u):
 
 def dugme(p, u):
     return ('      <div class="kars-dugme">'
-            f'<button class="btn primary" type="button" data-paylas="{p}.html#karsilastirma" data-baslik="{u["ad"]}" data-label="Paylaş" data-ok="Bağlantı kopyalandı">Paylaş</button>'
+            f'<button class="btn primary" type="button" data-paylas="{p}.html#karsilastirma" data-baslik="{u["ad"]}" data-ok="✓">Paylaş</button>'
             '<button class="btn ghost" type="button" data-yazdir="karsilastirma">Yazdır ya da PDF kaydet</button></div>\n'
             f'      <p class="kars-baski" translate="no">{u["ad"]} · www.neticeoptik.com/{p}</p>\n')
 
