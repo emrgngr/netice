@@ -183,6 +183,15 @@ jobs:
             b=$(basename "$f"); b=${b#sinav_}; yon=${b%%_*}; ad=${b#*_}
             mkdir -p "build/site/video/sinav/$yon" && mv "$f" "build/site/video/sinav/$yon/$ad"
           done
+          # Netice Kolluk eğitim bölümleri (sinav-rehber.yml üretir); kapakları depoda: video/sinav/<yön>/kolluk_<ad>.jpg
+          mkdir -p build/_k
+          gh release download sinav-rehber -p 'kolluk_tr_*_yatay.mp4' -p 'kolluk_tr_*_dikey.mp4' -D build/_k --clobber || echo "::warning::Netice Kolluk eğitim bölümleri indirilemedi."
+          for kapak in build/site/video/sinav/*/kolluk_*.jpg; do
+            yon=$(basename "$(dirname "$kapak")"); ad=$(basename "$kapak" .jpg); ad=${ad#kolluk_}
+            f="build/_k/kolluk_tr_${ad}_${yon}.mp4"
+            [ -s "$f" ] && mv "$f" "build/site/video/sinav/$yon/kolluk_$ad.mp4"
+          done
+          rm -rf build/_k
           ls build/site/video/sinav/*/ 2>/dev/null | head -40 || true
 
       # Akademi sayfasının telefon bölümü: kılavuz bölüm videoları (dikey, rehber.yml üretir), 15 dil.

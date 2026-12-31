@@ -74,8 +74,9 @@ def header(sayfa, indir_href):
       <a class="m-duz m-ana" href="index.html"{cur('index.html')}>Ana Sayfa</a>
       {grup('uygulamalar', 'Uygulamalar', u, 'm-mega', sayfa in ('netice.html', 'sinav.html', 'netice-kolluk.html', 'masaustu.html', 'ozellikler.html'))}
       {grup('ogren', 'Öğren', o, 'm-liste', akt(ogr))}
-      {grup('kurumlar', 'Kurumlar', ku, 'm-mega', sayfa in KURUM)}
+      {grup('kurumlar', 'Kurumlar', ku, 'm-mega', sayfa in KURUM and sayfa != 'surumler.html')}
       <a class="m-duz" href="fiyatlar.html"{cur('fiyatlar.html')}>Fiyatlar</a>
+      <a class="m-duz" href="surumler.html"{cur('surumler.html')}>Sürümler</a>
       <a class="m-duz" href="neden-netice.html"{cur('neden-netice.html')}>Neden Netice?</a>
       {grup('destek', 'Destek', d, 'm-liste', akt(des) or sayfa == 'indir.html')}
       <a class="btn primary m-cta" href="{indir_href}">Ücretsiz indir</a>

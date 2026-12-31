@@ -436,7 +436,7 @@ def sayfa_yaz(kaynak_html, sayfa, dil, bellek, cikti):
         # Kurum programı videoları: o dilin seslendirmesi, yoksa İngilizcesi (notuyla), o da yoksa Türkçesi.
         for v in soup.find_all('video', attrs={'data-kurum-video': True}):
             kvad = v['data-kurum-video']
-            kvdil = next((x for x in (dil, 'en') if os.path.exists(os.path.join(cikti, 'video', 'kurum', f'{kvad}_{x}.mp4'))), None)
+            kvdil = next((x for x in (dil, 'en', 'tr') if os.path.exists(os.path.join(cikti, 'video', 'kurum', f'{kvad}_{x}.mp4'))), None)
             if not kvdil:
                 continue
             yol = f'../video/kurum/{kvad}_{kvdil}'
@@ -446,7 +446,9 @@ def sayfa_yaz(kaynak_html, sayfa, dil, bellek, cikti):
             for t_ in v.find_all('track'):
                 t_['src'], t_['srclang'], t_['label'] = yol + '.vtt', kvdil, AD[kvdil]
             if kvdil != dil:
-                for n_ in v.find_parent('section').find_all(attrs={'data-kurum-video-notu': True}):
+                # İngilizcesi de yoksa (Netice Ekip eğitimi yalnız Türkçe) not o videonun kendi altında açılır.
+                yer, not_ = (v.find_parent('figure'), 'data-kurum-video-tr') if kvdil == 'tr' else (v.find_parent('section'), 'data-kurum-video-notu')
+                for n_ in (yer.find_all(attrs={not_: True}) if yer else []):
                     del n_['hidden']
         tel_ad = rehber_basliklari(dil)
         for el in soup.find_all(attrs={'data-rehber-ad': True}):

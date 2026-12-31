@@ -162,6 +162,8 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .m-kalem:hover .m-ik { background: var(--mint-fill); color: #fff; border-color: var(--mint-fill); }
 .menu .m-cta { margin-inline-start: 10px; padding: 11px 20px; box-shadow: 0 10px 22px -12px rgba(4,120,87,.8); white-space: nowrap; }
 html:not([lang="tr"]) .m-ac, html:not([lang="tr"]) .m-duz { font-size: .9rem; padding: 9px 11px; }
+/* Dar dizüstü ekranında (1061-1365 px) sekiz başlık çekmeceye düşmeden sığsın. */
+@media (min-width: 1061px) and (max-width: 1365px) { html .m-ac, html .m-duz, html:not([lang="tr"]) .m-ac, html:not([lang="tr"]) .m-duz { font-size: .88rem; padding: 9px 7px; gap: 4px; } }
 html:not([lang="tr"]) .menu .m-cta { font-size: .9rem; }
 /* Menü düğmesi (çekmece) */
 .menu-btn { display: none; align-items: center; gap: 8px; margin-inline-start: auto; background: var(--surface); border: 1px solid var(--line); color: var(--fg);
