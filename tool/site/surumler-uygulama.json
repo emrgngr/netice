@@ -1,0 +1,168 @@
+{
+ "aciklama": "Mağazalardaki Netice uygulamaları. 'magazalar': herkese açık mağaza sayfasında YAYINDA olan sürüm; incelemedeki sürüm yazılmaz (Google Play'in arayüzü incelemedekini de 'completed' gösterir, mağaza sayfasına bakın). Doğrulanamayan sürüm null bırakılır, sayfada numara yerine mağaza bağlantısı çıkar. 'surumler' en yeni üstte.",
+ "denetim": "2026-12-31",
+ "uygulamalar": [
+  {
+   "kod": "netice",
+   "ad": "Netice",
+   "tanim": "Sınav hazırlama ve optik okuma",
+   "simge": "img/simge.png",
+   "magazalar": [
+    [
+     "Google Play",
+     "1.0.37",
+     "https://play.google.com/store/apps/details?id=com.netice.netice"
+    ],
+    [
+     "Microsoft Store",
+     "1.0.37",
+     "https://apps.microsoft.com/detail/9NWZCSG73NHL"
+    ],
+    [
+     "iPhone ve iPad",
+     "1.0.33",
+     "https://apps.apple.com/app/id6838423827"
+    ],
+    [
+     "Mac",
+     "1.0.33",
+     "https://apps.apple.com/app/id6838423827"
+    ]
+   ],
+   "surumler": [
+    [
+     "1.0.37",
+     [
+      "Mevzuat değişince ana sayfada bilgi kartı çıkar; dokununca değişikliği okursunuz.",
+      "Menüye Netice ailesi eklendi: Netice Sınav ve Netice Kolluk bir dokunuş uzağınızda."
+     ]
+    ],
+    [
+     "1.0.36",
+     [
+      "Açılış melodisi geri geldi; reklam geçişleri daha akıcı."
+     ]
+    ],
+    [
+     "1.0.35",
+     [
+      "Pro denemesi artık 30 gün; yeni kurulumda süre ilk sınavınızla başlar."
+     ]
+    ],
+    [
+     "1.0.34",
+     [
+      "Ekranlar yenilendi: sonuçlar önce, simgeler ve çizimler daha net."
+     ]
+    ],
+    [
+     "1.0.33",
+     [
+      "Telefonda açılışta takılma ve animasyondaki titreme düzeltildi; uygulama yine hemen açılır."
+     ]
+    ]
+   ]
+  },
+  {
+   "kod": "sinavuyg",
+   "ad": "Netice Sınav",
+   "tanim": "Sınavlara hazırlık",
+   "simge": "img/sinav/simge.png",
+   "magazalar": [
+    [
+     "Google Play",
+     "1.0.18",
+     "https://play.google.com/store/apps/details?id=com.netice.sinav"
+    ],
+    [
+     "Microsoft Store",
+     "1.0.19",
+     "https://apps.microsoft.com/detail/9NJ1GGVR9BRV"
+    ]
+   ],
+   "surumler": [
+    [
+     "1.0.19",
+     [
+      "Mevzuatı değişen konuların dersleri, soruları ve kartları güncellendi."
+     ]
+    ],
+    [
+     "1.0.18",
+     [
+      "Mevzuat değişiklikleri daha hızlı bulunur ve uygulamada duyurulur.",
+      "Profil'deki yeni kartla bildirimleri tek dokunuşla açarsın.",
+      "Küçük düzeltmeler."
+     ]
+    ],
+    [
+     "1.0.17",
+     [
+      "Soru, test ve ders ekranları yenilendi; kartlar takılmadan döner.",
+      "Bilgi yarışması: günün yarışı, kullanıcılarla canlı yarış, süre ve jokerler.",
+      "Meydan: fikrini paylaş, soru sor, diğer kullanıcılara cevap yaz.",
+      "Ders yolu: seçtiğin sınavın müfredatına ve görevine göre konular ve sorular.",
+      "Kolluk tutanaklarında 186 örnek, ayrıntılı delil çizelgesi ve kapanış kalıbı.",
+      "Mevzuat değişince bilgi kartı ve bildirim çıkar; dokununca değişikliği okursun."
+     ]
+    ],
+    [
+     "1.0.16",
+     [
+      "Pro satın alınabilen cihazlarda bütün Pro özellikleri bir süre ücretsiz denenebilir; kart bilgisi istenmez."
+     ]
+    ],
+    [
+     "1.0.15",
+     [
+      "Bilgisayarda Pro artık Microsoft Store üzerinden satın alınabilir."
+     ]
+    ]
+   ]
+  },
+  {
+   "kod": "kolluk",
+   "ad": "Netice Kolluk",
+   "tanim": "Kolluk mesleğine hazırlık ve mevzuat",
+   "simge": "img/sinav/kolluk_simge.png",
+   "magazalar": [
+    [
+     "Microsoft Store",
+     "1.0.9",
+     "https://apps.microsoft.com/detail/9NSPBJ9XW18Z"
+    ]
+   ],
+   "surumler": [
+    [
+     "1.0.9",
+     [
+      "Küçük düzeltmeler."
+     ]
+    ],
+    [
+     "1.0.7",
+     [
+      "Soru, test ve ders ekranları yenilendi; kartlar takılmadan döner.",
+      "Bilgi yarışması: günün yarışı, kullanıcılarla canlı yarış, süre ve jokerler.",
+      "Meydan: fikrini paylaş, soru sor, diğer kullanıcılara cevap yaz.",
+      "Ders yolu: seçtiğin sınavın müfredatına ve görevine göre konular ve sorular.",
+      "Kolluk tutanaklarında 186 örnek, ayrıntılı delil çizelgesi ve kapanış kalıbı.",
+      "Mevzuat değişince bilgi kartı ve bildirim çıkar; dokununca değişikliği okursun."
+     ]
+    ],
+    [
+     "1.0.5",
+     [
+      "Pro satın alınabilen cihazlarda bütün Pro özellikleri bir süre ücretsiz denenebilir; kart bilgisi istenmez."
+     ]
+    ],
+    [
+     "1.0.4",
+     [
+      "Bilgisayarda Pro artık Microsoft Store üzerinden satın alınabilir."
+     ]
+    ]
+   ]
+  }
+ ]
+}
