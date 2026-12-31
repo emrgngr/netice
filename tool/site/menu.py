@@ -36,6 +36,7 @@ def header(sayfa, indir_href):
     uyg = [('netice.html','img/simge.png','Netice','Öğretmenler için optik okuma, soru bankası ve sınav analizi','u-netice'),
            ('sinav.html','img/sinav/simge.png','Netice Sınav','Öğrenciler için konu anlatımı, deneme ve sınav hazırlığı','u-sinav'),
            ('netice-kolluk.html','img/sinav/kolluk_simge.png','Netice Kolluk','Polis, jandarma ve askerî personel için mevzuat, saha ve sınav','u-kolluk'),
+           ('berrak.html','img/berrak/simge.png','Netice Berrak','Bilgisayarda ve telefonda güvenli temizlik, yer açma','u-berrak'),
            ('masaustu.html','img/canva/devices.webp','Masaüstü programlar','Üç uygulamanın bilgisayar programları','u-masa')]
     u = '<div class="m-urunler">' + ''.join(urun(*x, sayfa) for x in uyg) + '</div>'
     u += ('<ul class="m-serit"><li><a href="index.html#cihazlar">Hangi uygulama hangi cihazda?</a></li><li><a href="ozellikler.html">Netice özellikleri</a></li>'
@@ -72,9 +73,9 @@ def header(sayfa, indir_href):
     <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menü"><span class="m-btn-yazi">Menü</span></button>
     <nav class="menu" id="menu" aria-label="Ana menü">
       <a class="m-duz m-ana" href="index.html"{cur('index.html')}>Ana Sayfa</a>
-      {grup('uygulamalar', 'Uygulamalar', u, 'm-mega', sayfa in ('netice.html', 'sinav.html', 'netice-kolluk.html', 'masaustu.html', 'ozellikler.html'))}
+      {grup('uygulamalar', 'Uygulamalar', u, 'm-mega', sayfa in ('netice.html', 'sinav.html', 'netice-kolluk.html', 'berrak.html', 'masaustu.html', 'ozellikler.html'))}
       {grup('ogren', 'Öğren', o, 'm-liste', akt(ogr))}
-      {grup('kurumlar', 'Kurumlar', ku, 'm-mega', sayfa in KURUM)}
+      {grup('kurumlar', 'Kurumlar', ku, 'm-mega', sayfa in KURUM - {'berrak.html'})}
       <a class="m-duz" href="fiyatlar.html"{cur('fiyatlar.html')}>Fiyatlar</a>
       <a class="m-duz" href="neden-netice.html"{cur('neden-netice.html')}>Neden Netice?</a>
       {grup('destek', 'Destek', d, 'm-liste', akt(des) or sayfa == 'indir.html')}
@@ -83,7 +84,7 @@ def header(sayfa, indir_href):
   </div>
 </header>'''
 FOOT_GRUP = [
-    ('Uygulamalar', [('netice.html', 'Netice'), ('sinav.html', 'Netice Sınav'), ('netice-kolluk.html', 'Netice Kolluk'),
+    ('Uygulamalar', [('netice.html', 'Netice'), ('sinav.html', 'Netice Sınav'), ('netice-kolluk.html', 'Netice Kolluk'), ('berrak.html', 'Netice Berrak'),
                      ('masaustu.html', 'Masaüstü programlar'), ('indir.html', 'İndirme merkezi'), ('fiyatlar.html', 'Fiyatlar')]),
     ('Kurumlar', [('kurumlar.html', 'Kurumlar için'), ('kitabe.html', 'Netice Kitabe'), ('kunye.html', 'Netice Künye'), ('mihman.html', 'Netice Mihman'), ('nizam.html', 'Netice Nizam'), ('ekip.html', 'Netice Ekip'), ('kurum-yardim.html', 'Kılavuzlar ve sorular'), ('surumler.html', 'Son sürümler'), ('fiyatlar.html#kurum', 'Netice kurum paketi')]),
     ('Öğren', [('rehber.html', 'Öğretmen rehberi'), ('optik-form.html', 'Ücretsiz optik form'), ('kilavuzlar.html', 'Kullanım kılavuzları'), ('akademi.html', 'Netice Akademi'), ('ekranlar.html', 'Ekranlar'),
@@ -125,7 +126,7 @@ CUBUK = ('<div class="indir-cubuk" hidden><img class="ic-simge" src="img/simge.p
          '<div class="ic-yazi"><b class="ic-uyg">Netice uygulamaları</b><span>Ücretsiz · Kayıt gerekmez</span></div>'
          '<a class="btn primary ic-dugme" href="indir.html">Ücretsiz indir</a></div>')
 # Kurum sayfalarında uygulama indirme çubuğu gösterilmez.
-KURUM = {'kurumlar.html', 'kitabe.html', 'kunye.html', 'mihman.html', 'nizam.html', 'ekip.html', 'kurum-yardim.html', 'surumler.html', 'oneri.html'}
+KURUM = {'berrak.html', 'kurumlar.html', 'kitabe.html', 'kunye.html', 'mihman.html', 'nizam.html', 'ekip.html', 'kurum-yardim.html', 'surumler.html', 'oneri.html'}
 ERKEN = "<script>(function(){var d=document.documentElement;if(innerWidth<=1060)d.classList.add('nav-cekmece')})()</script>"
 for p in sorted(KOK.glob('*.html')):
     s = p.read_text(encoding='utf-8')

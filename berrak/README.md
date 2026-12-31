@@ -14,4 +14,4 @@ Bilgisayar (Windows, Mac) ve telefon (Android, iPhone) temizlik uygulaması.
 ## Kılavuz ve tanıtım videoları
 
 - Kılavuz (PDF): `node tool/kilavuz/kilavuz.js` (ekran görüntülerini `tool/onizleme_test.dart` üretir).
-- Videolar: metin `tool/tanitim/senaryo.json`, ses `berrak-ses.yml` iş akışı, ekranlar `tool/tanitim/ekranlar_test.dart`, film `node tool/tanitim/video.js`. Ayrıntılı kullanım dosyaların başında yazar.
+- Videolar: metin `tool/tanitim/senaryo.json`, ses `berrak-ses.yml` iş akışı, ekranlar `tool/tanitim/ekranlar_test.dart`, film `node tool/tanitim/video.js`, özgün müzik `tool/tanitim/muzik.py` (varsayılan: piyanolu "umut"; `--goruntu=` yalnız sesi yeniler). Ayrıntılı kullanım dosyaların başında yazar.
