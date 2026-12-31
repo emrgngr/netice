@@ -8466,5 +8466,93 @@
  "e88523e78ec56c5b": {
   "tr": "<button aria-pressed=\"true\" class=\"chip sv-sekme secili\" data-video=\"kolluk_tanitim\" type=\"button\">Netice Kolluk tanıtımı</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_30sn\" type=\"button\">30 sn tanıtım</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_baslarken\" type=\"button\"><span class=\"sv-no\">1</span>Başlarken</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_duyuru\" type=\"button\"><span class=\"sv-no\">2</span>Duyurular ve hızlı cevap</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_vaka\" type=\"button\"><span class=\"sv-no\">3</span>Suç ve vaka rehberi</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_kutuphane\" type=\"button\"><span class=\"sv-no\">4</span>Mevzuat kütüphanesi</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_mevzuat\" type=\"button\"><span class=\"sv-no\">5</span>Ders anlatımları ve sözlük</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_tutanak\" type=\"button\"><span class=\"sv-no\">6</span>Tutanaklar</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_araclar\" type=\"button\"><span class=\"sv-no\">7</span>Kontrol listeleri ve süreler</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_senaryo\" type=\"button\"><span class=\"sv-no\">8</span>Senaryolar ve saha becerileri</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_hatalar\" type=\"button\"><span class=\"sv-no\">9</span>Sık hatalar ve hap bilgiler</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_sinav\" type=\"button\"><span class=\"sv-no\">10</span>Sınava hazırlık</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_sartlar\" type=\"button\"><span class=\"sv-no\">11</span>Başvuru şartları</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_kariyer\" type=\"button\"><span class=\"sv-no\">12</span>Parkur, mülakat ve kariyer</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_ayarlar\" type=\"button\"><span class=\"sv-no\">13</span>Profil, ayarlar ve yardım</button>",
   "c": "<button aria-pressed=\"true\" class=\"chip sv-sekme secili\" data-video=\"kolluk_tanitim\" type=\"button\">Netice Kollukの紹介</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_30sn\" type=\"button\">30秒の紹介</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_baslarken\" type=\"button\"><span class=\"sv-no\">1</span>はじめに</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_duyuru\" type=\"button\"><span class=\"sv-no\">2</span>お知らせとすぐ分かる答え</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_vaka\" type=\"button\"><span class=\"sv-no\">3</span>犯罪と事例のガイド</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_kutuphane\" type=\"button\"><span class=\"sv-no\">4</span>法令ライブラリー</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_mevzuat\" type=\"button\"><span class=\"sv-no\">5</span>解説と用語集</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_tutanak\" type=\"button\"><span class=\"sv-no\">6</span>調書</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_araclar\" type=\"button\"><span class=\"sv-no\">7</span>チェックリストと期限</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_senaryo\" type=\"button\"><span class=\"sv-no\">8</span>シナリオと現場の技能</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_hatalar\" type=\"button\"><span class=\"sv-no\">9</span>よくある間違いと要点</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_sinav\" type=\"button\"><span class=\"sv-no\">10</span>試験対策</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_sartlar\" type=\"button\"><span class=\"sv-no\">11</span>応募条件</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_kariyer\" type=\"button\"><span class=\"sv-no\">12</span>体力コース、面接、キャリア</button><button aria-pressed=\"false\" class=\"chip sv-sekme\" data-video=\"kolluk_ayarlar\" type=\"button\"><span class=\"sv-no\">13</span>プロフィール、設定、ヘルプ</button>"
+ },
+ "8704b16ffb9242f8": {
+  "tr": "Bu uygulama sana uyar",
+  "c": "このアプリが合う場合"
+ },
+ "d29a4a720c625268": {
+  "tr": "Görevde ve sınavda madde dayanağına çabuk ulaşmak istiyorsan.",
+  "c": "勤務でも試験でも、根拠条文をすぐ見つけたい場合。"
+ },
+ "d451eaed0d9fd2db": {
+  "tr": "Birden çok kolluk sınavına birlikte hazırlanıyorsan.",
+  "c": "複数の警察系試験を同時に準備している場合。"
+ },
+ "70f466db8816b7a1": {
+  "tr": "İnternetsiz ve hesap açmadan çalışmak istiyorsan.",
+  "c": "オフラインで、アカウントなしで学びたい場合。"
+ },
+ "be675bbe8944fad9": {
+  "tr": "Konuyu öğretmenden, videoyla dinlemek istiyorsan.",
+  "c": "先生の解説を動画で聞きたい場合。"
+ },
+ "b9fa3886877fb63e": {
+  "tr": "Yalnız kâğıt üzerinde çalışmayı seviyorsan.",
+  "c": "紙だけで勉強したい場合。"
+ },
+ "d84812801a4bf632": {
+  "tr": "Hukuki görüş arıyorsan. Uygulama bunun yerine geçmez.",
+  "c": "法律相談が必要な場合。アプリはその代わりにはなりません。"
+ },
+ "5882aa460a5e1ad4": {
+  "tr": "Benzer çözümlerle yan yana koyduk. Bizde olmayanları da yazdık, kararı sen ver.",
+  "c": "似た製品と並べて比べました。当社にない機能も書いています。判断はあなたにお任せします。"
+ },
+ "9282aa919ebd7044": {
+  "tr": "Video ders uygulamaları",
+  "c": "動画授業アプリ"
+ },
+ "6e24430db3e1175c": {
+  "tr": "Basılı soru bankaları",
+  "c": "紙の問題集"
+ },
+ "2f4e38137a43839c": {
+  "tr": "Yerli ve yabancı sınavlar aynı uygulamada",
+  "c": "トルコと海外の試験を一つのアプリで"
+ },
+ "03b0279f1b24f7dc": {
+  "tr": "Konular, sorular ve denemeler ücretsiz",
+  "c": "単元、問題、模試が無料"
+ },
+ "a64c44c774d9238b": {
+  "tr": "Hesap açmadan başlama",
+  "c": "アカウントなしで開始"
+ },
+ "e3aa535274dc2bde": {
+  "tr": "Yanlışların kendiliğinden tekrar listene düşmesi",
+  "c": "間違えた問題が自動で復習リストに入る"
+ },
+ "6e6b2f1b1c9aee70": {
+  "tr": "Çalışma verilerin cihazında kalır",
+  "c": "学習データは自分の端末に残る"
+ },
+ "f9c5cf84a68be212": {
+  "tr": "Arkadaşlarınla düello ve canlı yarışma",
+  "c": "友だちとの対戦とライブ大会"
+ },
+ "45b6731da0994913": {
+  "tr": "Öğretmenden video ders ve canlı ders",
+  "c": "先生による動画授業とライブ授業"
+ },
+ "73c677eda1297892": {
+  "tr": "Yayınevi denemeleri ve kişisel koçluk",
+  "c": "出版社の模試と個別コーチング"
+ },
+ "e9e4ba1baa74a5dc": {
+  "tr": "Ücretsiz sürümde reklam olmaması",
+  "c": "無料版に広告がない"
+ },
+ "61e4860370cc6c9f": {
+  "tr": "Birden çok sınava aynı anda hazırlanıyorsan.",
+  "c": "複数の試験を同時に準備している場合。"
+ },
+ "7abcc88fc9d0d157": {
+  "tr": "Her gün birkaç dakika, düzenli çalışmak istiyorsan.",
+  "c": "毎日数分、続けて勉強したい場合。"
+ },
+ "ad92eb83feb2bdf8": {
+  "tr": "Seni takip eden bir koç arıyorsan.",
+  "c": "進み具合を見てくれるコーチがほしい場合。"
  }
 }
