@@ -189,7 +189,16 @@ E) Yalnız kendi isteğiyle ayrılsaydı tazminat öderdi.
 
 Bu şartlardan birini taşımadığı anlaşılanların adaylıkları veya öğrencilikleri sona erdirilir. Güvenlik soruşturması menfi olanların ilişiği harp okulu komutanlığınca kesilir; diğer şartlarda disiplin kurulu kararı, Rektör teklifi ve Bakan onayı gerekir (Yön. m. 51).
 
-**Devam zorunluluğu (Yön. m. 35).** Öğretim programı kapsamında bir yılda fiilen yapılan derslere **toplam üç yüz ders saati** veya daha fazla katılamayan öğrenci o yıl **başarısız** sayılır; dekan izniyle resmî, sportif, bilimsel ve kültürel etkinliklere katılanlar için sınır **üç yüz otuz** saattir. **Tatbikî eğitimin** gün olarak **üçte biri** veya daha fazlasına katılmayan da başarısız sayılır.
+**Devam zorunluluğu (Yön. m. 35, RG 16.12.2026 değişikliği).** Devamsızlık artık yıllık toplam saatle değil, **yarıyıl ve oranla** hesaplanır:
+
+- Bir yarıyılda fiilen yapılan **akademik dersler**, **askerî eğitimler** ve **beden eğitimi** derslerinden, **her biri ayrı değerlendirilmek üzere**, **üçte birine** veya fazlasına katılmayan öğrenci o yıl **başarısız** sayılır.
+- Dekan izniyle resmî, sportif, bilimsel ve kültürel etkinliklere katılanların süresine **yirmi ders saatine** kadar ekleme yapılabilir.
+- Ülkeyi ve **TSK'yı temsilen** katılınan faaliyetler devamsızlıktan **sayılmaz**; sağlık raporlu askerî ve beden eğitimi devamsızlığı da sayılmaz.
+- **Tatbikî eğitimin** gün olarak **üçte biri** veya daha fazlasına katılmayan da başarısız sayılır.
+
+Eski kaynaklardaki "300 / 330 ders saati" sınırı yürürlükten kalkmıştır.
+
+**Notlar ve sınavlar (Yön. m. 38–48).** Geçme taban notu kredili derslerde **45**, askerî, beden ve tatbikî eğitimlerde **60**'tır. Geçmez notu artık **F** harfiyle, sınava girmeyenler **G** (Girmedi) harfiyle gösterilir. Sınav sonuçlarına itiraz süresi **beş iş günüdür** (eski metinde üç gündü).
 
 **Disiplin nedeniyle çıkarılma (Yön. m. 53).** Öğrenci **disiplin notunun tamamını** kaybederse veya **disiplin notuna bakılmaksızın** şu hâllerde disiplin kurulu kararıyla çıkarılır:
 
@@ -223,7 +232,7 @@ Harp okulundan çıkarılanların kimliklerinin **emniyet makamlarına bildirilm
 :::
 
 :::bilgi Sınav ipucu
-Sayıları tablo hâlinde ezberleyin: lisans **4 yıl**, hazırlık **1 yıl**, sağlık hariç **5**, sağlık dahil **6 yıl**; dekan ve yardımcıları **3 yıllık**, dekan yardımcısı en fazla **2**; ders yükü en az **10 saat**, ek ders ücreti "yirmi saati geçmemek kaydıyla" (Kanun m. 30; Yön. m. 24: "en çok yirmi saate kadar"); devamsızlık **300 / 330 saat**; izinsiz uzaklaşma **6 gün**; geçici uzaklaştırma **15 iş günü**; tazminat **iki katı**. Makam zinciri: **kurul kararı → Rektör teklifi → Bakan onayı**. Mezun: **muvazzaf teğmen**.
+Sayıları tablo hâlinde ezberleyin: lisans **4 yıl**, hazırlık **1 yıl**, sağlık hariç **5**, sağlık dahil **6 yıl**; dekan ve yardımcıları **3 yıllık**, dekan yardımcısı en fazla **2**; ders yükü en az **10 saat**, ek ders ücreti "yirmi saati geçmemek kaydıyla" (Kanun m. 30; Yön. m. 24: "en çok yirmi saate kadar"); devamsızlık yarıyılda **üçte bir** (izinliye **+20 saat**); sınav sonucuna itiraz **5 iş günü**; izinsiz uzaklaşma **6 gün**; geçici uzaklaştırma **15 iş günü**; tazminat **iki katı**. Makam zinciri: **kurul kararı → Rektör teklifi → Bakan onayı**. Mezun: **muvazzaf teğmen**.
 :::
 
 :::akilda
@@ -236,6 +245,6 @@ Sayıları tablo hâlinde ezberleyin: lisans **4 yıl**, hazırlık **1 yıl**, 
 
 :::dayanak
 - 4566 sayılı Harp Okulları Kanunu (RG 17.05.2000, 24052), m. 1–42; KHK-669/6756, KHK-694/7078, 7100 ve 7517 sayılı düzenlemeler ile AYM'nin 08.10.2025 tarihli E. 2024/149, K. 2025/194 sayılı kararı dahil.
-- Millî Savunma Üniversitesi Harp Okulları Yönetmeliği, m. 29–31, 35, 51–57.
+- Millî Savunma Üniversitesi Harp Okulları Yönetmeliği, m. 29–31, 35, 38–48, 51–57; RG 16.12.2026 (33462) değişikliği dahil.
 - Kaynak: mevzuat.gov.tr (bedesten.adalet.gov.tr) resmî metinleri.
 :::

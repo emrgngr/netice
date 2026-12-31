@@ -161,7 +161,13 @@ Stajlar **Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı birlik
 
 ### Yeterlilik sınavı ve diploma (m. 28–30)
 
-Öğrencinin **subay veya astsubay nasbedilmesi** için öğrenimini başarıyla tamamlaması **ve** eğitim sonunda yapılacak **yeterlilik sınavında başarılı olması** şarttır (m. 28/1). Sınav komisyonlarına ve sınavın içeriğine ilişkin eski m. 28/2-3 hükümleri **RG 09.06.2026 (33275)** ile yürürlükten kaldırılmıştır.
+Öğrencinin **subay veya astsubay nasbedilmesi** için öğrenimini başarıyla tamamlaması **ve** eğitim sonunda yapılacak **yeterlilik sınavında başarılı olması** şarttır (m. 28/1). Sınav komisyonlarına ve sınavın içeriğine ilişkin eski m. 28/2-3 hükümleri **RG 09.06.2026 (33275)** ile yürürlükten kaldırılmış, bu konular aynı gün yayımlanan **JSGA Yeterlilik Sınavı Hakkında Yönetmelik**'e taşınmıştır. Bu Yönetmeliğe göre:
+
+- Sınav **sözlü, atış ve spor** aşamalarından oluşur; yer ve saat en az **beş iş günü** önce ilan edilir (m. 5, 7).
+- Başarı notu **sözlünün %70'i**, **sporun %15'i** ve **atışın %15'i** ile bulunur; en az **60** gerekir (m. 8).
+- Komisyon başkan ve üyeleri; boşanmış olsalar dahi **eşlerinin**, **üçüncü dereceye kadar kan** ve **ikinci dereceye kadar kayın** hısımlarının veya evlatlıklarının katıldığı sınavda **görev alamaz** (m. 6/5).
+- Başarısız olan öğrenci subay veya astsubay **nasbedilmez**; lisans veya ön lisans diploması verilir ve ilişiği kesilir, kıta kaynaklı olan kıtasına döner (m. 8/8).
+- İlişik kesme kararına **yedi gün** içinde **Akademi Yönetim Kuruluna** itiraz edilebilir (m. 10).
 
 | Birim | Akademik programı tamamlayana | Ayrıca katsayılı dersler, meslek, atış, tatbikat ve yeterlilik sınavını başarana |
 |---|---|---|
@@ -261,5 +267,5 @@ E) Dikey geçiş yalnız astsubay nasbedildikten sonra mümkündür.
 - **9** izin türü; günübirlik yılda **10 gün**; **evlilik yasak**; istifa yalnız **ilk eğitim-öğretim yılı sonuna kadar**, masrafların **2 katı + kanuni faiz** ödenerek (m. 27/1); Yönetmelikteki mecburi hizmet maddesi (m. 36) **kaldırıldı**.
 
 :::dayanak Kaynak ve dayanak
-Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği (RG 18.10.2017), mevzuat.gov.tr'deki güncel metin; RG 14.11.2025 (33077) ve RG 09.06.2026 (33275) değişiklikleri dahil. Mecburi hizmet: 2803 sayılı Kanun Ek m. 14. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 13/A; 2547 sayılı Yükseköğretim Kanunu m. 14. İlgili: Jandarma ve Sahil Güvenlik Akademisi Yabancı Dil Hazırlık Eğitim ve Öğretim Yönetmeliği (RG 30.09.2017/30196); JSGA Öğrenci Ödül ve Disiplin Yönetmeliği.
+Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği (RG 18.10.2017), mevzuat.gov.tr'deki güncel metin; RG 14.11.2025 (33077) ve RG 09.06.2026 (33275) değişiklikleri dahil. Yeterlilik sınavı: Jandarma ve Sahil Güvenlik Akademisi Yeterlilik Sınavı Hakkında Yönetmelik (RG 09.06.2026/33275). Mecburi hizmet: 2803 sayılı Kanun Ek m. 14. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 13/A; 2547 sayılı Yükseköğretim Kanunu m. 14. İlgili: Jandarma ve Sahil Güvenlik Akademisi Yabancı Dil Hazırlık Eğitim ve Öğretim Yönetmeliği (RG 30.09.2017/30196); JSGA Öğrenci Ödül ve Disiplin Yönetmeliği.
 :::

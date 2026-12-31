@@ -135,7 +135,7 @@ Madde 16'ya göre aşağıdaki kişilere ruhsat verilmez:
 - Kısıtlılar ve kamu hizmetinden yasaklılar,
 - Psikolojik, nörolojik veya fiziki rahatsızlığı bulunanlar.
 
-18 Kasım 2025 tarihli Danıştay kararıyla bu maddedeki "her türlü kaçakçılık" ibaresi ile bir bent iptal edilmiştir. Sınav kaynaklarında eski metin yer alabileceğinden, güncel metinde bu ibarenin bulunmadığını hatırlamak gerekir.
+18 Kasım 2025 tarihli Danıştay kararıyla bu maddedeki "her türlü kaçakçılık" ibaresi ile bir bent iptal edilmiştir. Danıştay İdari Dava Daireleri Kurulu 19 Ekim 2026'da bu kararı onamış, böylece iptal kesinleşmiştir. Sınav kaynaklarında eski metin yer alabileceğinden, güncel metinde bu ibarenin bulunmadığını hatırlamak gerekir.
 
 **İptal (m. 17):** Ruhsat aldıktan sonra şartları kaybedenin ruhsatı iptal edilir ve silahı zaptedilir. Silah **altı ay** içinde silah almaya hakkı olan birine devredilir; devredilmezse adli makamlara teslim edilir.
 
@@ -232,5 +232,5 @@ Ek maddeler uygulamada önemlidir:
 :::
 
 :::dayanak
-Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelik (BKK 21.3.1991/91-1779; RG 1.6.1991/20888), m. 2–24, 49–71 ve ek maddeler; 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun. Danıştay 18.11.2025 tarihli iptal kararı (m. 16).
+Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelik (BKK 21.3.1991/91-1779; RG 1.6.1991/20888), m. 2–24, 49–71 ve ek maddeler; 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun. Danıştay 10. Dairesinin 18.11.2025 tarihli iptal kararı (m. 16) ve bunu onayan Danıştay İDDK'nın 19.10.2026 tarihli, E. 2026/494, K. 2026/2008 sayılı kararı.
 :::

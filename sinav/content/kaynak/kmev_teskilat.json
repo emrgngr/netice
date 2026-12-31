@@ -47819,18 +47819,18 @@
      "k": "JSGA Yön. m. 28"
     },
     {
-     "q": "JSGA’da lisans veya ön lisans eğitimi yapan (yabancı uyruklular hariç) öğrencilerin mecburi hizmet süresi nasıl belirlenir?",
+     "q": "JSGA'dan mezun olup Jandarma Genel Komutanlığında muvazzaf subay veya astsubay nasbedilenlerin mecburi hizmet süresi 2803 sayılı Kanun'a göre nasıl belirlenir?",
      "o": [
       "Her öğretim yılı karşılığında 1 yıl",
+      "Nasıptan itibaren fiilen 15 yıl",
       "Her öğretim yılı karşılığında 2 yıl",
-      "Sabit 6 yıl",
-      "Sabit 15 yıl",
+      "Nasıptan itibaren fiilen 10 yıl",
       "Mecburi hizmet yoktur"
      ],
      "a": 1,
-     "e": "JSGA Yön. m. 36/1: Fakülte veya Yüksekokulda lisans veya ön lisans eğitimi yapanlar her öğretim yılı karşılığında 2 yıl süreyle mecburi hizmet yapmakla yükümlüdür.",
+     "e": "2803 sayılı Kanun ek m. 14/a: Muvazzaf subay ve astsubayların mecburi hizmeti, nasbedildikleri tarihten itibaren fiilen 15 yıldır. JSGA Yönetmeliğinin öğretim yılı başına iki yıl öngören 36. maddesi 14.11.2025'te yürürlükten kaldırılmıştır.",
      "l": 2,
-     "k": "JSGA Yön. m. 36"
+     "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu ek m. 14"
     },
     {
      "q": "JSGA öğrencilerinin öğrenim sırasında evlenmesi ile ilgili hangisi doğrudur?",
@@ -48221,8 +48221,9 @@
       "Yalnız eski eşi üçüncü dereceden akrabası olsaydı görev alamazdı."
      ],
      "a": 1,
-     "e": "JSGA Yönetmeliği m. 28'e göre sınav komisyonu üyeleri eşlerinin (boşanmış olsalar bile), üçüncü dereceye kadar kan ve ikinci dereceye kadar kayın hısımlarının katıldığı sınavda görev alamaz.",
-     "l": 3
+     "e": "JSGA Yeterlilik Sınavı Hakkında Yönetmelik m. 6/5'e göre sınav komisyonu başkan ve üyeleri; boşanmış olsalar dahi eşlerinin, üçüncü dereceye kadar kan ve ikinci dereceye kadar kayın hısımlarının veya evlatlıklarının katıldığı sınavda görev alamaz.",
+     "l": 3,
+     "k": "Jandarma ve Sahil Güvenlik Akademisi Yeterlilik Sınavı Hakkında Yönetmelik m. 6"
     },
     {
      "q": "JSGA Fakültesinde akademik programı AGNO 2,80 ile tamamlayan Elif, atış tatbikat eğitiminin yarısına katılabildiği için bu eğitimden başarısız sayılmıştır. Yönetmeliğe göre Elif'in diploma durumu nedir?",
@@ -48273,7 +48274,7 @@
       "JSGA öğrencileri başka eğitim kurumlarına yatay veya dikey geçiş yapamaz."
      ],
      "a": 4,
-     "e": "JSGA Yönetmeliği m. 27'ye göre öğrenciler başka eğitim kurumlarına yatay veya dikey geçiş yapamaz. Tek istisna, Senatonun belirlediği koşullarla Meslek Yüksekokulundan Fakülteye dikey geçiştir. Öğrenci isterse tazminat ödeyerek ayrılabilir, ancak bu geçiş değildir.",
+     "e": "JSGA Yönetmeliği m. 27'ye göre öğrenciler başka eğitim kurumlarına yatay veya dikey geçiş yapamaz. Tek istisna, Senatonun belirlediği koşullarla Meslek Yüksekokulundan Fakülteye dikey geçiştir. İlk eğitim-öğretim yılının son gününe kadar tazminat ödeyerek istifa etmek mümkündür, ancak bu geçiş değildir.",
      "l": 1
     },
     {
@@ -48330,30 +48331,32 @@
      "l": 3
     },
     {
-     "q": "JSGA Meslek Yüksekokulunda iki yıllık ön lisans eğitimini tamamlayarak astsubay olan Ahmet'in Yönetmeliğe göre mecburi hizmet süresi kaç yıldır?",
+     "q": "JSGA Meslek Yüksekokulunu bitirip Jandarma Genel Komutanlığında astsubay nasbedilen Ahmet'in, 2803 sayılı Kanun'a göre mecburi hizmet süresi nasıptan itibaren fiilen kaç yıldır?",
      "o": [
-      "2",
-      "4",
-      "6",
-      "8",
-      "15"
+      "10",
+      "15",
+      "18",
+      "20",
+      "25"
      ],
      "a": 1,
-     "e": "JSGA Yönetmeliği m. 36'ya göre lisans veya ön lisans eğitimi yapanlar (yabancı uyruklular hariç) her öğretim yılı karşılığında iki yıl mecburi hizmetle yükümlüdür. 2 yıl × 2 = 4 yıl.",
-     "l": 2
+     "e": "2803 sayılı Kanun ek m. 14/a'ya göre muvazzaf subay ve astsubayların mecburi hizmeti, nasıptan itibaren fiilen 15 yıldır. Öğretim yılı başına iki yıl öngören JSGA Yönetmeliği m. 36 ise 14.11.2025'te yürürlükten kaldırılmıştır.",
+     "l": 2,
+     "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu ek m. 14"
     },
     {
-     "q": "JSGA Fakültesinde üçüncü sınıfta okurken kendi isteğiyle ayrılmaya karar veren öğrenci Can (yabancı uyruklu değildir) hakkında Yönetmeliğe göre hangisi doğrudur?",
+     "q": "JSGA Fakültesinde üçüncü sınıfta okuyan öğrenci Can (yabancı uyruklu değildir) kendi isteğiyle istifa etmek istemektedir. Yönetmeliğe göre hangisi doğrudur?",
      "o": [
-      "Öğrenciler hiçbir koşulda kendi isteğiyle ayrılamaz.",
-      "Hiçbir tazminat ödemeden ayrılır.",
-      "Ayrılabilmesi için önce subay nasbedilmesi gerekir.",
-      "Ölüm ve sağlık sebebi dışında ayrıldığı için tazminat ödeyerek ayrılabilir.",
-      "Ayrılırsa yalnız son yılın harçlığını iade eder."
+      "Öğretim masraflarının yarısını ödeyerek istifa edebilir.",
+      "Hiçbir ödeme yapmadan istifa edebilir.",
+      "İstifa edebilmesi için önce subay nasbedilmesi gerekir.",
+      "İstifa süresi ilk eğitim-öğretim yılının sonunda dolduğundan bu yolla istifa edemez.",
+      "Yalnız son yılın harçlığını iade ederek istifa edebilir."
      ],
      "a": 3,
-     "e": "JSGA Yönetmeliği m. 27 ve 36'ya göre öğrenci isterse tazminat ödemek şartıyla yazılı başvuruyla ayrılabilir; ölüm ve sağlık sebebi dışında ayrılanlar öğretim masraflarını öder.",
-     "l": 3
+     "e": "JSGA Yönetmeliği m. 27/1'e göre subay veya astsubay nasbedilmek üzere eğitim görenler, ancak ilk eğitim-öğretim yılının son gününe kadar ve öğretim masraflarının iki katını kanuni faiziyle ödeyerek istifa edebilir. Can üçüncü sınıfta olduğundan bu süre geçmiştir.",
+     "l": 3,
+     "k": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 27"
     },
     {
      "q": "JSGA'da yeni dönem ders programını hazırlayan bir görevli, ders saatlerini 35 dakika olarak planlıyor. Eğitim-Öğretim Yönetmeliği bakımından bu plan hakkında doğru değerlendirme hangisidir?",
@@ -49180,9 +49183,9 @@
       "Yüzbaşı Kılıç bu sınavda görev alamaz."
      ],
      "a": 4,
-     "e": "Yönetmeliğe göre sınav komisyonu üyeleri; eşlerinin (boşanmış olsalar bile), üçüncü dereceye kadar kan ve ikinci dereceye kadar kayın hısımlarının katıldığı sınavda görev alamaz. Kardeş ikinci derece kan hısmı olduğundan yasak kapsamındadır. Yasak yalnız kardeşin değerlendirilmesine katılmamakla aşılmaz; görev almamayı gerektirir. Komisyondaki konum da sonucu değiştirmez. Dayanak: Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 28.",
+     "e": "Yönetmeliğe göre sınav komisyonu üyeleri; eşlerinin (boşanmış olsalar bile), üçüncü dereceye kadar kan ve ikinci dereceye kadar kayın hısımlarının katıldığı sınavda görev alamaz. Kardeş ikinci derece kan hısmı olduğundan yasak kapsamındadır. Yasak yalnız kardeşin değerlendirilmesine katılmamakla aşılmaz; görev almamayı gerektirir. Komisyondaki konum da sonucu değiştirmez. Dayanak: Jandarma ve Sahil Güvenlik Akademisi Yeterlilik Sınavı Hakkında Yönetmelik m. 6.",
      "l": 2,
-     "k": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 28"
+     "k": "Jandarma ve Sahil Güvenlik Akademisi Yeterlilik Sınavı Hakkında Yönetmelik m. 6"
     },
     {
      "q": "JSGA yeterlilik sınavı komisyonu üyesi Binbaşı Arslan'ın teyzesinin oğlu (kuzeni) bu sınava girecektir. Kuzen dördüncü derece kan hısmıdır. Yönetmeliğe göre hangisi doğrudur?",
@@ -49194,9 +49197,9 @@
       "Yalnız sözlü sınavda görev alamaz."
      ],
      "a": 3,
-     "e": "Yönetmelikteki görev alma yasağı; eş (boşanmış olsa bile), üçüncü dereceye kadar kan ve ikinci dereceye kadar kayın hısımlarıyla sınırlıdır. Teyzenin oğlu dördüncü derece kan hısmı olduğundan yasak kapsamına girmez; Binbaşı Arslan sınavda görev alabilir. Bununla birlikte tarafsızlık bakımından gönüllü olarak çekilmesi her zaman mümkündür, ancak Yönetmelik bunu zorunlu tutmaz. Dayanak: Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 28.",
+     "e": "Yönetmelikteki görev alma yasağı; eş (boşanmış olsa bile), üçüncü dereceye kadar kan ve ikinci dereceye kadar kayın hısımlarıyla sınırlıdır. Teyzenin oğlu dördüncü derece kan hısmı olduğundan yasak kapsamına girmez; Binbaşı Arslan sınavda görev alabilir. Bununla birlikte tarafsızlık bakımından gönüllü olarak çekilmesi her zaman mümkündür, ancak Yönetmelik bunu zorunlu tutmaz. Dayanak: Jandarma ve Sahil Güvenlik Akademisi Yeterlilik Sınavı Hakkında Yönetmelik m. 6.",
      "l": 3,
-     "k": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 28"
+     "k": "Jandarma ve Sahil Güvenlik Akademisi Yeterlilik Sınavı Hakkında Yönetmelik m. 6"
     },
     {
      "q": "JSGA'dan mezun olan Teğmen Aylin, transkript, diploma ve diploma ekinin ücretli olup olmadığını soruyor. Yönetmeliğe göre hangisi doğrudur?",
@@ -49227,16 +49230,16 @@
      "k": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 28 ve m. 30"
     },
     {
-     "q": "JSGA Fakültesi ikinci sınıf öğrencisi Arda, kendi isteğiyle Akademiden ayrılmak istiyor. Yönetmeliğe göre hangisi doğrudur?",
+     "q": "JSGA Fakültesi birinci sınıf öğrencisi Arda (yabancı uyruklu değildir), ilk eğitim-öğretim yılı bitmeden kendi isteğiyle istifa etmek istiyor. Yönetmeliğe göre hangisi doğrudur?",
      "o": [
-      "Tazminatsız olarak sözlü bildirimle ayrılabilir.",
-      "Yalnız sağlık sebebiyle ayrılabilir.",
-      "Tazminat ödeyerek ayrılabilir.",
-      "Mecburi hizmet nedeniyle hiç ayrılamaz.",
-      "Ayrılmak için mezun olmayı beklemelidir."
+      "Hiçbir ödeme yapmadan sözlü bildirimle istifa edebilir.",
+      "Yalnız sağlık sebebiyle ayrılabilir, istifa edemez.",
+      "Öğretim masraflarının iki katını kanuni faiziyle ödeyerek istifa edebilir.",
+      "Mecburi hizmet nedeniyle hiçbir zaman istifa edemez.",
+      "İstifa etmek için mezun olmayı beklemelidir."
      ],
      "a": 2,
-     "e": "Yönetmeliğe göre öğrenci isterse tazminat ödemek şartıyla yazılı başvuruyla Akademiden ayrılabilir. Ayrılma hakkı sağlık sebebiyle sınırlı değildir; ancak ölüm ve sağlık sebebi dışında ayrılanlar eksik kalan süreyle orantılı öğretim masraflarını öder. Sözlü bildirim yeterli değildir; mecburi hizmet ise ayrılmayı yasaklamaz, tazminat yükümlülüğü doğurur. Dayanak: Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 27.",
+     "e": "JSGA Yönetmeliği m. 27/1'e göre subay veya astsubay nasbedilmek üzere lisans veya ön lisans eğitimi yapanlar, eğitime başladıkları ilk eğitim-öğretim yılının son gününe kadar öğretim masraflarının iki katını kanuni faiziyle birlikte tazminat olarak ödeyerek istifa edebilir. Arda henüz birinci sınıfta olduğundan süre içindedir. İlk yıl bittikten sonra bu yolla istifa mümkün değildir. Dayanak: Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 27.",
      "l": 1,
      "k": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 27"
     },
@@ -49396,32 +49399,32 @@
      "k": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği"
     },
     {
-     "q": "JSGA Fakültesinde dört yıllık lisans eğitimini tamamlayan Teğmen Can'ın, Yönetmelikteki 'her öğretim yılı karşılığında iki yıl' kuralına göre mecburi hizmet süresi kaç yıldır?",
+     "q": "JSGA Fakültesini bitirip 2026 yılında Jandarma Genel Komutanlığında teğmen nasbedilen Can'ın, 2803 sayılı Kanun'daki genel kurala göre mecburi hizmeti fiilen kaç yıl sürer?",
      "o": [
-      "4",
-      "6",
       "8",
       "10",
-      "15"
+      "15",
+      "18",
+      "20"
      ],
      "a": 2,
-     "e": "Yönetmeliğe göre Fakülte veya Yüksekokulda lisans veya ön lisans eğitimi yapanlar her öğretim yılı karşılığında iki yıl mecburi hizmetle yükümlüdür. Dört yıllık lisans eğitimi için 4 × 2 = 8 yıl mecburi hizmet hesaplanır. İki yıllık Meslek Yüksekokulu için bu süre 4 yıldır. Subay ve astsubaylara ilişkin kendi personel kanunlarındaki hükümler ayrıca uygulanabilir. Dayanak: Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 36.",
+     "e": "2803 sayılı Kanun ek m. 14/a'ya göre muvazzaf subay ve astsubayların mecburi hizmeti, nasbedildikleri tarihten itibaren fiilen 15 yıldır. Eski kaynaklarda dört yıllık lisans eğitimi için 4 × 2 = 8 yıl hesaplanır; bu hesabın dayandığı JSGA Yönetmeliği m. 36, 14.11.2025'te yürürlükten kaldırılmıştır. Yurt içi veya yurt dışı öğrenim, pilotaj eğitimi gibi hâllerde süre ayrıca uzar. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu ek m. 14.",
      "l": 1,
-     "k": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 36"
+     "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu ek m. 14"
     },
     {
-     "q": "JSGA Fakültesi üçüncü sınıf öğrencisi Burcu, sağlık kurulu raporuyla öğrenime devam edemeyeceği belirlenerek Akademiden ayrılmıştır. Yönetmeliğe göre öğretim masrafları bakımından hangisi doğrudur?",
+     "q": "JSGA Fakültesi üçüncü sınıf öğrencisi Burcu'nun, sağlık kurulu raporuyla öğrenime devam edemeyeceği belirlenmiş ve ilişiği kesilmiştir. 2803 sayılı Kanun'a göre öğretim masrafları bakımından hangisi doğrudur?",
      "o": [
-      "Eksik süreyle orantılı masrafı öder.",
+      "Masrafın iki katını öder.",
       "Sağlık sebebiyle ayrıldığı için masraf ödemez.",
       "Masrafın yarısını öder.",
       "Masrafı Senato belirler.",
-      "Masrafın tamamını öder."
+      "Masrafın dört katını öder."
      ],
      "a": 1,
-     "e": "Yönetmeliğe göre ilişik kesilmesini gerektiren suç işleyenler veya ölüm ve sağlık sebebi dışında ayrılanlar eksik kalan süreyle orantılı öğretim masraflarını öder. Burcu sağlık sebebiyle ayrıldığından bu yükümlülük doğmaz. Kendi isteğiyle veya disiplin nedeniyle ayrılan öğrenciden farklı olarak sağlık sebebi Yönetmelikte açıkça istisna tutulmuştur. Dayanak: Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 36.",
+     "e": "2803 sayılı Kanun m. 13/A'ya göre subay veya astsubay nasbedilmek üzere eğitim görenlerden sağlık sebebi hariç öğrenciliği sona erdirilenler öğretim masraflarının iki katını, disiplinsizlik nedeniyle ilişiği kesilenler dört katını kanuni faiziyle öder. Burcu'nun ilişiği sağlık sebebiyle kesildiğinden bu yükümlülük doğmaz. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 13/A.",
      "l": 2,
-     "k": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 36"
+     "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 13/A"
     },
     {
      "q": "Dost bir ülkenin jandarma teşkilatından ikili anlaşma kapsamında JSGA'ya öğrenci gönderilecektir. Yönetmeliğe göre bu öğrencilerin kabulü kimin onayına bağlıdır?",
@@ -49466,18 +49469,18 @@
      "k": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği"
     },
     {
-     "q": "JSGA'dan mezun olan yabancı uyruklu öğrenci Karim, ülkesine dönmeden önce mecburi hizmet yükümlülüğü bulunup bulunmadığını soruyor. Yönetmeliğe göre hangisi doğrudur?",
+     "q": "JSGA'da subay nasbedilmek üzere öğrenim gören Türk öğrenciler ile yabancı uyruklu öğrenci Karim, istifa ve tazminat kurallarının kendilerine uygulanıp uygulanmayacağını soruyor. Yönetmeliğin istifaya ilişkin hükmüne göre hangisi doğrudur?",
      "o": [
-      "Mecburi hizmet yerine tazminat öder.",
-      "Dört yıl Jandarma Genel Komutanlığında çalışır.",
-      "Yabancı uyruklular mecburi hizmet kuralının dışındadır.",
-      "Her öğretim yılı için iki yıl Türkiye'de hizmet eder.",
-      "Mecburi hizmet süresi yarıya indirilir."
+      "Kural yalnız yabancı uyruklulara uygulanır.",
+      "Karim masrafların dört katını ödeyerek istifa edebilir.",
+      "Yabancı uyruklular bu istifa ve tazminat kuralının dışındadır.",
+      "Kural Karim dâhil bütün öğrencilere aynen uygulanır.",
+      "Yabancı uyruklulara tazminat yarıya indirilerek uygulanır."
      ],
      "a": 2,
-     "e": "Yönetmeliğe göre Fakülte veya Yüksekokulda lisans veya ön lisans eğitimi yapanlar her öğretim yılı karşılığında iki yıl mecburi hizmetle yükümlüdür; ancak yabancı uyruklular bu kuralın dışında tutulmuştur. Karim'in Türkiye'de mecburi hizmet veya bunun yerine tazminat yükümlülüğü yoktur. Kendi ülkesiyle yapılan ikili anlaşma ayrıca farklı bir düzenleme içerebilir. Dayanak: Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 36.",
+     "e": "JSGA Yönetmeliği m. 27/1'deki istifa kuralı, subay veya astsubay nasbedilmek üzere eğitim görenler içindir ve yabancı uyrukluları açıkça hariç tutar. Türk öğrenciler ilk eğitim-öğretim yılının son gününe kadar öğretim masraflarının iki katını kanuni faiziyle ödeyerek istifa edebilir; Karim ise bu kuralın dışındadır. Yabancı uyruklu öğrenciler ikili anlaşmalara göre alınır. Dayanak: Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 27.",
      "l": 1,
-     "k": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 36"
+     "k": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 27"
     },
     {
      "q": "JSGA öğrencileri için bir il dışı kültürel gezi düzenlenmesi planlanıyor. Yönetmeliğe göre bu gezi kimin izniyle yapılır?",
@@ -49594,16 +49597,16 @@
     {
      "q": "JSGA yeterlilik sınavı komisyonuna görevlendirilen Yüzbaşı Ece'nin eşinin kız kardeşi aynı sınava girecektir. Yönetmeliğe göre hangisi doğrudur?",
      "o": [
-      "Sınav yazılı olduğu için görev alabilir.",
+      "Sınav sözlü olduğu için görev alabilir.",
       "Kayın hısımlığı yasak kapsamında değildir.",
       "Üçüncü derece kayın hısmı olduğundan görev alabilir.",
       "Yalnız kan hısımları için yasak vardır.",
       "İkinci derece kayın hısmı olduğundan görev alamaz."
      ],
      "a": 4,
-     "e": "Yönetmeliğe göre sınav komisyonu üyeleri; eşlerinin (boşanmış olsalar bile), üçüncü dereceye kadar kan ve ikinci dereceye kadar kayın hısımlarının katıldığı sınavda görev alamaz. Eşin kız kardeşi, eşin ikinci derece kan hısmı olduğundan Yüzbaşı Ece bakımından ikinci derece kayın hısmıdır. Bu nedenle görev alamaz; sınavın yazılı olması sonucu değiştirmez. Dayanak: Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 28.",
+     "e": "Yönetmeliğe göre sınav komisyonu üyeleri; eşlerinin (boşanmış olsalar bile), üçüncü dereceye kadar kan ve ikinci dereceye kadar kayın hısımlarının katıldığı sınavda görev alamaz. Eşin kız kardeşi, eşin ikinci derece kan hısmı olduğundan Yüzbaşı Ece bakımından ikinci derece kayın hısmıdır. Bu nedenle görev alamaz; sınavın sözlü, atış veya spor aşaması olması sonucu değiştirmez. Dayanak: Jandarma ve Sahil Güvenlik Akademisi Yeterlilik Sınavı Hakkında Yönetmelik m. 6.",
      "l": 3,
-     "k": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği m. 28"
+     "k": "Jandarma ve Sahil Güvenlik Akademisi Yeterlilik Sınavı Hakkında Yönetmelik m. 6"
     },
     {
      "q": "JSGA Yönetmeliğindeki izinlerle ilgili aşağıdaki öncüllerden hangileri doğrudur?\nI. Günübirlik izin bir akademik yılda on ders gününü geçemez.\nII. Annesi başka ilde oturan öğrenciye bu nedenle evci izni verilir.\nIII. Gece yatısı izni Yönetmelikte sayılan izin türlerindendir.",
