@@ -1,0 +1,56 @@
+name: berrak
+description: "Netice Berrak: bilgisayarda ve telefonda güvenli temizlik."
+publish_to: 'none'
+
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.11.1
+  crypto: ^3.0.8
+  ffi: ^2.2.0
+  file_picker: ^13.6.3
+  image: ^4.15.1
+  path: ^1.9.1
+  path_provider: ^2.1.7
+  pdf: ^3.14.0
+  photo_manager: ^3.13.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  msix: ^3.18.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand/
+    - assets/fonts/
+    - assets/cizim/
+  fonts:
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans_400Regular.ttf
+        - asset: assets/fonts/PlusJakartaSans_500Medium.ttf
+          weight: 500
+        - asset: assets/fonts/PlusJakartaSans_600SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/PlusJakartaSans_700Bold.ttf
+          weight: 700
+        - asset: assets/fonts/PlusJakartaSans_800ExtraBold.ttf
+          weight: 800
+
+msix_config:
+  display_name: Netice Berrak
+  publisher_display_name: Emine Ebru GÜNGÖR
+  # Partner Center kaydı açılınca oradaki kimlikle değiştirilir.
+  identity_name: EmineEbruGNGR.NeticeBerrak
+  publisher: CN=24886F96-74DD-4160-8580-4BED93BD0503
+  logo_path: assets/brand/simge.png
+  languages: tr-tr
+  capabilities: runFullTrust

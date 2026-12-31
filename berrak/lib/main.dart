@@ -1,0 +1,42 @@
+import 'dart:io';
+
+import 'package:material_ui/material_ui.dart';
+import 'package:path/path.dart' as p;
+import 'package:path_provider/path_provider.dart';
+
+import 'core/app_info.dart';
+import 'core/app_state.dart';
+import 'core/history.dart';
+import 'core/places.dart';
+import 'ui/desktop/shell.dart';
+import 'ui/phone/phone_home.dart';
+import 'ui/theme.dart';
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  final dir = p.join((await getApplicationSupportDirectory()).path, 'berrak');
+  if (Platform.isAndroid || Platform.isIOS) {
+    final store = Store(dir);
+    final home = PhoneHome(store: store);
+    runApp(ListenableBuilder(
+        listenable: themeChanged, builder: (_, _) => BerrakApp(prefs: store.prefs, home: home)));
+    return;
+  }
+  final s = AppState(Places.system(dir));
+  runApp(ListenableBuilder(
+      listenable: s, builder: (_, _) => BerrakApp(prefs: s.prefs, home: DesktopShell(state: s))));
+  await s.start();
+}
+
+class BerrakApp extends StatelessWidget {
+  final Prefs prefs;
+  final Widget home;
+  const BerrakApp({super.key, required this.prefs, required this.home});
+  @override
+  Widget build(BuildContext context) => MaterialApp(
+        title: appName, debugShowCheckedModeBanner: false,
+        theme: theme(C.day), darkTheme: theme(C.night),
+        themeMode: switch (prefs.theme) { 'gunduz' => ThemeMode.light, 'gece' => ThemeMode.dark, _ => ThemeMode.system },
+        home: home,
+      );
+}
