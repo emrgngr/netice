@@ -18,6 +18,32 @@ class Shot {
   const Shot(this.id, this.at, this.size, this.width, this.height, this.thumb, {this.seconds = 0});
 }
 
+/// Telefonun dosya penceresinden seçilen belge.
+class Doc {
+  final String id, name;
+  final int size;
+  final DateTime? at;
+  final bool canDelete;
+  const Doc(this.id, this.name, this.size, {this.at, this.canDelete = true});
+
+  Doc.from(Map<dynamic, dynamic> m)
+      : id = m['id'] as String,
+        name = m['name'] as String,
+        size = m['size'] as int? ?? 0,
+        at = (m['at'] as int? ?? 0) == 0 ? null : DateTime.fromMillisecondsSinceEpoch(m['at'] as int),
+        canDelete = m['canDelete'] as bool? ?? false;
+
+  String get ext {
+    final i = name.lastIndexOf('.');
+    return i <= 0 || name.length - i > 6 ? '' : name.substring(i + 1).toLowerCase();
+  }
+}
+
+/// Eklenen seçimleri birleştirir: aynı dosya bir kez, en büyük üstte.
+List<Doc> mergeDocs(List<Doc> a, List<Doc> b) =>
+    {for (final d in a) d.id: d, for (final d in b) d.id: d}.values.toList()
+      ..sort((x, y) => y.size != x.size ? y.size.compareTo(x.size) : x.name.compareTo(y.name));
+
 class PhoneScan {
   final int photos;
   final List<List<Shot>> similar;
@@ -35,6 +61,12 @@ abstract class PhoneLibrary {
 
   /// Telefonun kendi onay penceresiyle siler; gerçekten silinenleri döner.
   Future<List<String>> remove(List<String> ids);
+  /// Telefonun dosya penceresini açar; vazgeçilirse boş liste döner.
+  Future<List<Doc>> pickDocs();
+
+  /// Belgeleri kalıcı siler (telefonda belgeler için çöp kutusu yoktur);
+  /// gerçekten silinenleri döner.
+  Future<List<String>> removeDocs(List<String> ids);
   Future<void> openSettings();
   Future<void> openStorage();
 }
@@ -147,6 +179,14 @@ class RealPhoneLibrary implements PhoneLibrary {
     }
     return PhotoManager.editor.deleteWithIds(ids);
   }
+
+  @override
+  Future<List<Doc>> pickDocs() async =>
+      [for (final m in await _ch.invokeListMethod<Map<dynamic, dynamic>>('belgeSec') ?? const []) Doc.from(m)];
+
+  @override
+  Future<List<String>> removeDocs(List<String> ids) async =>
+      await _ch.invokeListMethod<String>('belgeSil', ids) ?? const [];
 
   @override
   Future<void> openSettings() => PhotoManager.openSetting();

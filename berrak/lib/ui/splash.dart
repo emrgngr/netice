@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../core/app_info.dart';
+import 'splash_melody.dart';
 import 'theme.dart';
 
 /// Açılış: ekrana dağılmış toz taneleri, geçen ışıkla logodaki yerlerine
@@ -16,7 +17,13 @@ class Splash extends StatefulWidget {
 
   /// Animasyon bitince bir kez çağrılır; ağır açılış işleri buraya konur.
   final VoidCallback? onDone;
-  const Splash({super.key, required this.child, this.enabled = true, this.onDone});
+
+  /// Animasyonla birlikte çalan melodi; null ise sessiz.
+  final SplashMelody? melody;
+  const Splash({super.key, required this.child, this.enabled = true, this.onDone, this.melody});
+
+  /// Melodinin yüklenmesi en çok bu kadar beklenir, sonra sessiz başlanır.
+  static const wait = Duration(milliseconds: 900);
 
   static const length = Duration(milliseconds: 2900);
   @override
@@ -53,14 +60,29 @@ class _SplashState extends State<Splash> with TickerProviderStateMixin {
       return;
     }
     // İlk kare çizilmeden saat işlemesin.
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted && !_home) _c.forward();
-    });
+    WidgetsBinding.instance.addPostFrameCallback((_) => _begin());
     _guard = Timer(const Duration(seconds: 6), _leave);
   }
 
+  /// Melodi hazırsa ikisi birlikte başlar; geç kalırsa animasyon sessiz sürer.
+  Future<void> _begin() async {
+    final m = widget.melody;
+    if (m != null) {
+      final ready = await m.prepare().timeout(Splash.wait, onTimeout: () => false);
+      if (!mounted || _home) return;
+      ready ? unawaited(m.play()) : unawaited(m.fadeOut());
+    }
+    if (mounted && !_home) _c.forward();
+  }
+
+  void _skip() {
+    if (_home) return;
+    unawaited(widget.melody?.fadeOut());
+    _leave();
+  }
+
   bool _key(KeyEvent e) {
-    if (!_home && e is KeyDownEvent) _leave();
+    if (!_home && e is KeyDownEvent) _skip();
     return false;
   }
 
@@ -88,7 +110,7 @@ class _SplashState extends State<Splash> with TickerProviderStateMixin {
           Semantics(
             label: appName,
             child: GestureDetector(
-              behavior: HitTestBehavior.opaque, onTap: _leave,
+              behavior: HitTestBehavior.opaque, onTap: _skip,
               child: FadeTransition(
                 opacity: ReverseAnimation(CurvedAnimation(parent: _out, curve: Curves.easeOut)),
                 child: RepaintBoundary(

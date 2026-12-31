@@ -2,7 +2,7 @@
 /// kimlikleri) değişir.
 const appName = 'Netice Berrak';
 const appWord = 'BERRAK';
-const appVersion = '0.2.0';
+const appVersion = '0.2.1';
 const appSite = 'www.neticeoptik.com';
 
 /// Uygulamanın interneti ne için kullandığı (ayarlarda yazar).
