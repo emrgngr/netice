@@ -40,31 +40,57 @@ class HomePage extends StatelessWidget {
                             'Tarama hiçbir şeyi silmez, yalnız neyin yer kapladığını gösterir.',
                     style: ts(15.5, const Color(0xFFD5EBE2))),
                 const SizedBox(height: 22),
-                GoldButton(s.junkBusy ? 'Bakılıyor…' : 'Taramayı başlat', Icons.search_rounded,
-                    s.junkBusy ? null : () {
-                  go(1);
-                  s.scanJunk();
-                }),
+                Wrap(spacing: 16, runSpacing: 10, crossAxisAlignment: WrapCrossAlignment.center, children: [
+                  GoldButton(s.checkBusy ? 'Bakılıyor…' : s.checked == null ? 'Genel bakımı başlat' : 'Yeniden bak', Icons.search_rounded,
+                      s.checkBusy || s.filesBusy || s.junkBusy ? null : s.checkup),
+                  if (s.checkBusy) ...[
+                    const SizedBox.square(dimension: 22, child: CircularProgressIndicator(strokeWidth: 3, color: Color(0xFFE9C46A))),
+                    Text(s.filesBusy && s.note.isNotEmpty ? s.note : 'Son bilgiler toplanıyor', style: ts(14, Colors.white, FontWeight.w600)),
+                  ],
+                ]),
               ]),
             ),
             if (big) const Art('kahraman', Icons.laptop_windows_rounded, size: 220),
           ]);
         }),
       ),
+      if (s.checked != null && !s.checkBusy) ...[
+        const SectionTitle('Bakım sonucu'),
+        CardGrid(minWidth: 235, children: [
+          _result(c, Icons.auto_awesome, bytes(s.junkTotal), 'Önbellek', s.junkTotal > 500 << 20 ? 'Temizlenebilir' : null, () => go(pJunk)),
+          _result(c, Icons.copy_rounded, bytes(waste), 'Fazla kopya', waste > 100 << 20 ? 'Bakılmalı' : null, () => go(pFiles)),
+          _result(c, Icons.folder_zip_rounded, bytes(f?.large.fold(0, (a, b) => a! + b.size) ?? 0), 'Büyük dosyalar',
+              (f?.large.length ?? 0) > 0 ? '${count(f!.large.length)} dosya' : null, () => go(pFiles)),
+          if (s.startup != null && s.places.windows)
+            _result(c, Icons.rocket_launch_rounded, '${s.startup!.where((i) => i.on).length} program', 'Açılışta başlıyor',
+                s.startup!.where((i) => i.on).length > 8 ? 'Azaltılabilir' : null, () => go(pStartup)),
+          if (s.status != null)
+            _result(c, Icons.monitor_heart_rounded, s.advice.isEmpty ? 'İyi' : '${s.advice.length} öneri', 'Bilgisayar durumu',
+                s.advice.isEmpty ? null : 'Bakılmalı', () => go(pStatus)),
+        ]),
+      ],
       const SectionTitle('Ne yapmak istersiniz?'),
       CardGrid(minWidth: 235, children: [
         _card(context, 'onbellek', Icons.auto_awesome, 'Önbelleği temizle',
             'Tarayıcı kopyaları ve geçici dosyalar. Kendiliğinden yeniden oluşur, silmek güvenlidir.',
-            s.junk == null ? null : '${bytes(s.junkTotal)} bulundu', () => go(1)),
+            s.junk == null ? null : '${bytes(s.junkTotal)} bulundu', () => go(pJunk)),
         _card(context, 'dosya', Icons.folder_copy_rounded, 'Dosyalarıma bak',
             'Birbirinin aynı dosyalar, büyük dosyalar, unutulan indirilenler ve boş klasörler.',
-            f == null ? null : '${bytes(waste)} fazla kopya', () => go(2)),
+            f == null ? null : '${bytes(waste)} fazla kopya', () => go(pFiles)),
+        _card(context, 'harita', Icons.dashboard_rounded, 'Disk haritası',
+            'Yeri hangi klasörün doldurduğunu renkli haritada görün.', s.map == null ? null : '${bytes(s.map!.size)} haritada', () => go(pMap)),
+        _card(context, 'uygulama', Icons.apps_rounded, 'Program kaldır',
+            'Kullanmadığınız programları boyutuna göre bulun, kaldırın.', s.programs == null ? null : '${count(s.programs!.length)} program', () => go(pPrograms)),
+        _card(context, 'baslangic', Icons.rocket_launch_rounded, 'Açılışı hızlandır',
+            'Bilgisayarla birlikte başlayan programları tek tuşla kapatın.', null, () => go(pStartup)),
+        _card(context, 'durum', Icons.monitor_heart_rounded, 'Durumu gör',
+            'Bellek, disk, açık kalma süresi ve ölçüme dayanan öneriler.', null, () => go(pStatus)),
         _card(context, 'geri', Icons.settings_backup_restore_rounded, 'Geri getir',
             'Yanlışlıkla kaldırdığınız dosyayı tek tuşla eski yerine koyun.',
-            s.box.items.isEmpty ? 'Kutu boş' : '${count(s.box.items.length)} dosya bekliyor', () => go(3)),
+            s.box.items.isEmpty ? 'Kutu boş' : '${count(s.box.items.length)} dosya bekliyor', () => go(pBox)),
         _card(context, 'rapor', Icons.description_rounded, 'Rapor al',
             'Ne temizlendi, ne kadar yer açıldı? Kurumunuz için imzalı PDF.',
-            month == 0 ? null : 'Bu ay ${bytes(month)} açıldı', () => go(4)),
+            month == 0 ? null : 'Bu ay ${bytes(month)} açıldı', () => go(pReport)),
       ]),
       const AdSlot.card(AdPage.home),
       if (s.disks.length > 1) ...[
@@ -74,9 +100,7 @@ class HomePage extends StatelessWidget {
       if (s.places.windows) ...[
         const SectionTitle('Windows ayarları'),
         CardGrid(minWidth: 300, maxColumns: 3, children: [
-          _tool(c, Icons.rocket_launch_rounded, 'Başlangıç uygulamaları',
-              'Bilgisayar yavaş açılıyorsa, kendiliğinden başlayan programları buradan kapatın.', 'startupapps'),
-          _tool(c, Icons.apps_rounded, 'Yüklü uygulamalar', 'Kullanmadığınız programları kaldırın.', 'appsfeatures'),
+          _tool(c, Icons.storefront_rounded, 'Mağaza uygulamaları', 'Microsoft Store\'dan kurulanları Windows\'un kendi sayfasından kaldırın.', 'appsfeatures'),
           _tool(c, Icons.system_update_alt_rounded, 'Windows güncelleme artıkları',
               'Bunları yalnız Windows güvenle siler. Depolama sayfasında "Geçici dosyalar"ı açın.', 'storagesense'),
         ]),
@@ -110,6 +134,22 @@ class HomePage extends StatelessWidget {
       ]),
     );
   }
+
+  Widget _result(C c, IconData icon, String value, String title, String? note, VoidCallback onTap) => Panel(
+        onTap: onTap, padding: const EdgeInsets.all(18),
+        child: Row(children: [
+          IconDisc(note == null ? Icons.check_rounded : icon, color: note == null ? null : c.goldInk, bg: note == null ? null : c.goldSoft),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(value, style: ts(20, c.ink, FontWeight.w800, 1.2)),
+              Text(title, style: ts(14, c.sub, FontWeight.w600)),
+              const SizedBox(height: 7),
+              Pill(note ?? 'İyi', color: note == null ? null : c.goldInk, bg: note == null ? null : c.goldSoft),
+            ]),
+          ),
+        ]),
+      );
 
   Widget _disk(C c, DiskInfo d) => Panel(
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

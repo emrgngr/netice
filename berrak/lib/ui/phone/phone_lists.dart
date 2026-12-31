@@ -8,6 +8,20 @@ import '../../core/phone_library.dart';
 import '../theme.dart';
 import '../widgets.dart';
 
+/// Telefon sayfalarının ortak üst çubuğu.
+AppBar phoneBar(BuildContext context, String title, String sub, VoidCallback back, [List<Widget> actions = const []]) {
+  final c = C.of(context);
+  return AppBar(
+    backgroundColor: c.bg, surfaceTintColor: Colors.transparent, foregroundColor: c.ink, toolbarHeight: 70,
+    leading: IconButton(tooltip: 'Geri', onPressed: back, icon: const Icon(Icons.arrow_back_rounded)),
+    title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      Text(title, style: ts(19, c.ink, FontWeight.w800, 1.2)),
+      Text(sub, style: ts(13, c.sub)),
+    ]),
+    actions: actions,
+  );
+}
+
 /// Seçim ve silme; iki liste sayfasının ortak tabanı.
 /// Sayfa kapanınca silinenleri (kimlik → boyut) ana sayfaya verir.
 mixin _Picking<T extends StatefulWidget> on State<T> {
@@ -50,7 +64,6 @@ mixin _Picking<T extends StatefulWidget> on State<T> {
   }
 
   Widget frame(String title, String sub, List<Widget> actions, Widget body) {
-    final c = C.of(context);
     final size = selected.values.fold(0, (a, b) => a + b);
     return PopScope(
       canPop: false,
@@ -58,16 +71,7 @@ mixin _Picking<T extends StatefulWidget> on State<T> {
         if (!did) Navigator.of(context).pop(gone);
       },
       child: Scaffold(
-        appBar: AppBar(
-          backgroundColor: c.bg, surfaceTintColor: Colors.transparent, foregroundColor: c.ink, toolbarHeight: 70,
-          leading: IconButton(
-              tooltip: 'Geri', onPressed: () => Navigator.of(context).pop(gone), icon: const Icon(Icons.arrow_back_rounded)),
-          title: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(title, style: ts(19, c.ink, FontWeight.w800, 1.2)),
-            Text(sub, style: ts(13, c.sub)),
-          ]),
-          actions: actions,
-        ),
+        appBar: phoneBar(context, title, sub, () => Navigator.of(context).pop(gone), actions),
         body: SafeArea(top: false, bottom: selected.isEmpty, child: body),
         bottomNavigationBar: selected.isEmpty
             ? null
@@ -339,7 +343,10 @@ class _DocsPageState extends State<DocsPage> with _Picking {
 class SimilarPage extends StatefulWidget {
   final List<List<Shot>> groups;
   final PhoneLibrary lib;
-  const SimilarPage(this.groups, this.lib, {super.key});
+
+  /// Birebir kopyalar mı (benzer değil)?
+  final bool exact;
+  const SimilarPage(this.groups, this.lib, {super.key, this.exact = false});
   @override
   State<SimilarPage> createState() => _SimilarPageState();
 }
@@ -364,7 +371,7 @@ class _SimilarPageState extends State<SimilarPage> with _Picking {
         if (g.where((s) => !gone.containsKey(s.id)).length > 1) g.where((s) => !gone.containsKey(s.id)).toList()
     ];
     return frame(
-      'Benzer fotoğraflar', '${count(groups.length)} grup', const [],
+      widget.exact ? 'Aynı fotoğraflar' : 'Benzer fotoğraflar', '${count(groups.length)} grup', const [],
       ListView.builder(
         padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
         itemCount: groups.length + 1,
@@ -375,7 +382,9 @@ class _SimilarPageState extends State<SimilarPage> with _Picking {
               child: Panel(
                 color: c.emSoft, padding: const EdgeInsets.all(16),
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text('Her grupta en yüksek çözünürlüklü fotoğraf önce gelir. Benzer, aynı demek değildir: büyük görmek için fotoğrafa basılı tutun.',
+                  Text(widget.exact
+                      ? 'Görüntüsü ve dosya boyutu aynı olan kopyalar. İlk çekilen kalsın diye önerilir, fazlaları seçip silebilirsiniz.'
+                      : 'Her grupta en yüksek çözünürlüklü fotoğraf önce gelir. Benzer, aynı demek değildir: büyük görmek için fotoğrafa basılı tutun.',
                       style: ts(14, c.ink, FontWeight.w600)),
                   const SizedBox(height: 12),
                   FilledButton(
@@ -421,7 +430,11 @@ class ShotListPage extends StatefulWidget {
   final String title, sub;
   final List<Shot> shots;
   final PhoneLibrary lib;
-  const ShotListPage(this.title, this.sub, this.shots, this.lib, {super.key});
+
+  /// Açılışta hepsi seçili gelsin mi (kaydırarak ayıklamadan sonra)?
+  final bool picked;
+  final String? note;
+  const ShotListPage(this.title, this.sub, this.shots, this.lib, {super.key, this.picked = false, this.note});
   @override
   State<ShotListPage> createState() => _ShotListPageState();
 }
@@ -429,10 +442,20 @@ class ShotListPage extends StatefulWidget {
 class _ShotListPageState extends State<ShotListPage> with _Picking {
   @override
   PhoneLibrary get lib => widget.lib;
+  int order = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.picked) selected.addAll({for (final s in widget.shots) s.id: s.size});
+  }
 
   @override
   Widget build(BuildContext context) {
     final list = widget.shots.where((s) => !gone.containsKey(s.id)).toList();
+    if (order == 1) list.sort((a, b) => b.size.compareTo(a.size));
+    if (order == 2) list.sort((a, b) => b.at.compareTo(a.at));
+    if (order == 3) list.sort((a, b) => a.at.compareTo(b.at));
     final all = list.isNotEmpty && selected.length == list.length;
     return frame(
       widget.title, widget.sub,
@@ -451,14 +474,29 @@ class _ShotListPageState extends State<ShotListPage> with _Picking {
           ? const Padding(
               padding: EdgeInsets.all(18),
               child: EmptyNote('geri', Icons.check_circle_rounded, 'Tertemiz', 'Burada silinecek bir şey kalmadı.'))
-          : GridView.builder(
-              padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
+          : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              if (widget.note != null)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 4, 16, 10),
+                  child: Panel(
+                      color: C.of(context).emSoft, padding: const EdgeInsets.all(14),
+                      child: Text(widget.note!, style: ts(14, C.of(context).ink, FontWeight.w600))),
+                ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 2, 16, 10),
+                child: Wrap(spacing: 8, runSpacing: 8, children: [
+                  for (final (i, t) in const ['Önerilen', 'En büyük', 'En yeni', 'En eski'].indexed)
+                    Choice(t, order == i, () => setState(() => order = i)),
+                ]),
+              ),
+              Expanded(child: GridView.builder(
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
               gridDelegate: const SliverGridDelegateWithMaxCrossAxisExtent(
                   maxCrossAxisExtent: 150, mainAxisSpacing: 9, crossAxisSpacing: 9),
               itemCount: list.length,
               itemBuilder: (_, i) => _Thumb(list[i],
                   key: ValueKey(list[i].id), on: selected.containsKey(list[i].id), onTap: () => toggle(list[i])),
-            ),
+            ))]),
     );
   }
 }

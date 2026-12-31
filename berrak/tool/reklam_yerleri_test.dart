@@ -55,7 +55,7 @@ void main() {
           final s = desktop();
           if (p.page == AdPage.junk) s.junk = [];
           prefs = s.prefs;
-          home = DesktopShell(state: s, initial: switch (p.page) { AdPage.home => 0, AdPage.junk => 1, AdPage.box => 3, AdPage.report => 4 });
+          home = DesktopShell(state: s, initial: switch (p.page) { AdPage.home => pHome, AdPage.junk => pJunk, AdPage.box => pBox, AdPage.report => pReport });
         }
         prefs.theme = 'gunduz';
         await t.pumpWidget(RepaintBoundary(key: key, child: BerrakApp(key: UniqueKey(), prefs: prefs, home: home)));
