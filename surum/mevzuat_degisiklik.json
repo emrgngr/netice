@@ -2,6 +2,36 @@
  "surum": 1,
  "degisiklikler": [
   {
+   "id": "oto-2026-12-31-km-ktk",
+   "otomatik": true,
+   "tespit": "2026-12-31",
+   "kanun": "",
+   "baslik": "KTK değişti",
+   "kisa": "KTK: m. 103 değişti.",
+   "ozet": "Karayolları Trafik Kanunu: m. 103 değişti. Aşağıdaki cümleler resmî metinden aynen alınmıştır.",
+   "uygulamalar": [
+    "kolluk",
+    "sinav"
+   ],
+   "konular": [
+    "km_ktk",
+    "trafik_isaretleri",
+    "trafik_kurallari"
+   ],
+   "maddeler": [
+    {
+     "ad": "KTK m. 103",
+     "konu": "Motorsuz taşıtlar ve elektrikli skuter",
+     "eski": "Motorsuz taşıtlar ile motorlu bisiklet sürücülerinin hukuki sorumluluğu genel hükümlere tabidir.",
+     "yeni": "Motorsuz taşıt ve elektrikli skuter sürücülerinin hukuki sorumluluğu genel hükümlere tabidir.78",
+     "kutuphane": "km_ktk",
+     "madde": "103",
+     "maddeTur": 0
+    }
+   ],
+   "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2918&MevzuatTur=1&MevzuatTertip=5"
+  },
+  {
    "id": "oto-2026-12-30-km-jsga",
    "otomatik": true,
    "tespit": "2026-12-30",
