@@ -77,14 +77,6 @@ for k in PROG:
     app = m.call('GET', f"/apps?filter[bundleId]={M['appId']}")['data']
     if not app: hata.append(k + ' kaydı yok'); continue
     A = app[0]['id']; print('==', k, A)
-    # Ad, alt başlık, gizlilik adresi, bölüm
-    I = al(f'/apps/{A}/appInfos')[0]['id']
-    var = {l['attributes']['locale']: l['id'] for l in al(f'/appInfos/{I}/appInfoLocalizations')}
-    for d, loc in DIL.items():
-        a = {'name': X[d]['name'], 'subtitle': X[d]['subtitle'], 'privacyPolicyUrl': GIZ[d]}
-        if loc in var: yaz('PATCH', 'appInfoLocalizations', a, id=var[loc], ne=f'ad {loc}')
-        else: yaz('POST', 'appInfoLocalizations', dict(a, locale=loc), {'appInfo': r_('appInfos', I)}, ne=f'ad {loc}')
-    yaz('PATCH', 'appInfos', None, {'primaryCategory': r_('appCategories', M['category'].split('.')[-1].upper())}, id=I, ne='bölüm')
     # Sürüm, metinler, görüntüler
     L = al(f'/apps/{A}/appStoreVersions?filter[platform]=MAC_OS&limit=20'); V = L[0]
     # Güncelleme: yayında bir sürüm varsa ve en yenisi oysa, yeni sürüm açılır. İncelemedekine dokunulmaz.
@@ -97,6 +89,14 @@ for k in PROG:
     if gun and not all(X[d].get('yeni') for d in DIL): hata.append(k + ' yenilikler metni yok'); continue
     if V['attributes']['appStoreState'] not in ('PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED', 'METADATA_REJECTED', 'INVALID_BINARY'):
         hata.append(k + ' sürümü düzenlenemiyor'); continue
+    # Ad, alt başlık, gizlilik adresi, bölüm
+    I = al(f'/apps/{A}/appInfos'); I = next((i for i in I if i['attributes'].get('appStoreState') not in ('READY_FOR_SALE', 'REPLACED_WITH_NEW_VERSION')), I[0])['id']  # güncellemede düzenlenebilir olanı
+    var = {l['attributes']['locale']: l['id'] for l in al(f'/appInfos/{I}/appInfoLocalizations')}
+    for d, loc in DIL.items():
+        a = {'name': X[d]['name'], 'subtitle': X[d]['subtitle'], 'privacyPolicyUrl': GIZ[d]}
+        if loc in var: yaz('PATCH', 'appInfoLocalizations', a, id=var[loc], ne=f'ad {loc}')
+        else: yaz('POST', 'appInfoLocalizations', dict(a, locale=loc), {'appInfo': r_('appInfos', I)}, ne=f'ad {loc}')
+    yaz('PATCH', 'appInfos', None, {'primaryCategory': r_('appCategories', M['category'].split('.')[-1].upper())}, id=I, ne='bölüm')
     V = V['id']; yaz('PATCH', 'appStoreVersions', {'versionString': SURUM[k], 'copyright': '2026 Emine Ebru GÜNGÖR'}, id=V, ne='sürüm ' + SURUM[k])
     var = {l['attributes']['locale']: l['id'] for l in al(f'/appStoreVersions/{V}/appStoreVersionLocalizations?limit=50')}
     for d, loc in DIL.items():
