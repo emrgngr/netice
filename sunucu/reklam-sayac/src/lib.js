@@ -174,3 +174,40 @@ export const YORUM_ID_RE = /^yo_[a-z0-9]{12}$/;
 export function newReviewId(rand = Math.random) {
   return "yo_" + newApplicationId(rand).slice(3);
 }
+
+// ---- Öneri ve sorun iletileri (web sitesindeki /oneri formu) ----
+// Yayımlanmaz; yalnız uygulama sahibi görür. E-posta isteğe bağlıdır.
+
+export const ONERI_LIMITS = { surum: 20, metin: 2000, eposta: 120 };
+export const ONERI_URUNLER = ["netice", "sinavuyg", "kolluk", "kitabe", "kunye", "mihman", "nizam", "ekip"];
+export const ONERI_DURUMLAR = ["yeni", "bakiliyor", "eklendi", "olmaz"];
+
+/** Biçim: {"tur":"oneri","urun":"nizam","surum":"1.8.0","metin":"…","eposta":"","dil":"tr","web":""} */
+export function parseSuggestion(body) {
+  if (!body || typeof body !== "object") throw new RequestError("bad_request", "Invalid body");
+  if (String(body.web ?? "").trim()) throw new RequestError("spam", "Rejected", 400);
+  const out = {
+    tur: body.tur === "sorun" ? "sorun" : "oneri",
+    urun: ONERI_URUNLER.includes(body.urun) ? body.urun : "",
+    surum: /^[0-9A-Za-z.+ -]{1,20}$/.test(String(body.surum ?? "")) ? String(body.surum).trim() : "",
+    metin: clean(body.metin, ONERI_LIMITS.metin).replace(/\n{3,}/g, "\n\n"),
+    eposta: clean(body.eposta, ONERI_LIMITS.eposta).toLowerCase(),
+    dil: /^[a-z]{2}$/.test(String(body.dil ?? "")) ? String(body.dil) : "",
+  };
+  if (!out.urun) throw new RequestError("urun", "Product required");
+  if (out.metin.length < 10) throw new RequestError("metin", "Text too short");
+  if (out.eposta && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(out.eposta)) throw new RequestError("eposta", "Invalid email");
+  return out;
+}
+
+export function parseSuggestionUpdate(body) {
+  if (!body || !ONERI_DURUMLAR.includes(body.durum)) throw new RequestError("bad_status", "Invalid status");
+  return body.durum;
+}
+
+/** Öneri kimliği: on_ + 12 harf/rakam. */
+export const ONERI_ID_RE = /^on_[a-z0-9]{12}$/;
+
+export function newSuggestionId(rand = Math.random) {
+  return "on_" + newApplicationId(rand).slice(3);
+}

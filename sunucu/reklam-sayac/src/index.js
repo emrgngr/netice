@@ -18,6 +18,10 @@
 //   POST /yorum/<id>        (sahip) {durum:"onayli"|"reddedildi"|"bekliyor", yanit, one}
 //   DELETE /yorum/<id>      (sahip) kalıcı siler
 //   GET  /yorumlar/yayinda  (herkes) yalnız onaylı yorumlar
+//
+// Öneri ve sorun iletileri: sitedeki /oneri formu POST /oneri ile bırakır (ürün, sürüm, ileti,
+// isteğe bağlı e-posta). IP saklanmaz, hiçbir ileti yayımlanmaz, 365 günden eskiler silinir.
+//   GET /oneriler, POST /oneri/<id> {durum}, DELETE /oneri/<id>  (yalnız sahip)
 
 import { DurableObject } from "cloudflare:workers";
 import {
@@ -33,6 +37,10 @@ import {
   newReviewId,
   YORUM_ID_RE,
   summarize,
+  parseSuggestion,
+  parseSuggestionUpdate,
+  newSuggestionId,
+  ONERI_ID_RE,
 } from "./lib.js";
 
 const APP_KEY = "netice-app-1";
@@ -69,6 +77,40 @@ export class Sayac extends DurableObject {
       id TEXT PRIMARY KEY, zaman TEXT NOT NULL, ad TEXT NOT NULL, ulke TEXT NOT NULL, uygulama TEXT NOT NULL,
       yildiz INTEGER NOT NULL, baslik TEXT NOT NULL, metin TEXT NOT NULL, rol TEXT NOT NULL, dil TEXT NOT NULL,
       durum TEXT NOT NULL, yanit TEXT NOT NULL DEFAULT '', one INTEGER NOT NULL DEFAULT 0, onay_zaman TEXT)`);
+    this.sql.exec(`CREATE TABLE IF NOT EXISTS oneri (
+      id TEXT PRIMARY KEY, zaman TEXT NOT NULL, tur TEXT NOT NULL, urun TEXT NOT NULL, surum TEXT NOT NULL,
+      metin TEXT NOT NULL, eposta TEXT NOT NULL, dil TEXT NOT NULL, durum TEXT NOT NULL)`);
+  }
+
+  oneriEkle(o, limit) {
+    const row = this.sql.exec("SELECT COUNT(*) AS c FROM oneri WHERE substr(zaman, 1, 10) = ?", dayString(new Date())).one();
+    if (row.c >= limit) return null;
+    const id = newSuggestionId();
+    this.sql.exec(
+      "INSERT INTO oneri (id, zaman, tur, urun, surum, metin, eposta, dil, durum) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'yeni')",
+      id, new Date().toISOString(), o.tur, o.urun, o.surum, o.metin, o.eposta, o.dil,
+    );
+    this.oneriEskiSil();
+    return id;
+  }
+
+  oneriEskiSil() {
+    this.sql.exec("DELETE FROM oneri WHERE zaman < ?", new Date(Date.now() - 365 * 86400000).toISOString());
+  }
+
+  oneriler() {
+    this.oneriEskiSil();
+    return this.sql.exec("SELECT * FROM oneri ORDER BY zaman DESC LIMIT 1000").toArray();
+  }
+
+  oneriGuncelle(id, durum) {
+    this.sql.exec("UPDATE oneri SET durum = ? WHERE id = ?", durum, id);
+    return this.sql.exec("SELECT * FROM oneri WHERE id = ?", id).toArray()[0] || null;
+  }
+
+  oneriSil(id) {
+    this.sql.exec("DELETE FROM oneri WHERE id = ?", id);
+    return true;
   }
 
   yorumEkle(y, limit) {
@@ -226,6 +268,46 @@ export default {
       const id = await stub.yorumEkle(y, Number(env.REVIEW_LIMIT) || 300);
       if (!id) return fail("limit", "Daily limit reached", 429);
       return json({ ok: true, id });
+    }
+
+    if (request.method === "POST" && url.pathname === "/oneri") {
+      if (request.headers.get("x-netice-app") !== APP_KEY) return fail("forbidden", "Unknown client", 403);
+      // 2000 karakter, Arapça ya da Hintçede üç kat bayt tutar.
+      if (Number(request.headers.get("content-length") || 0) > 16384) return fail("too_large", "Too large", 413);
+      let o;
+      try {
+        o = parseSuggestion(await request.json());
+      } catch (e) {
+        if (e instanceof RequestError) return fail(e.code, e.message, e.status);
+        return fail("bad_request", "Invalid JSON", 400);
+      }
+      const id = await stub.oneriEkle(o, Number(env.SUGGESTION_LIMIT) || 300);
+      if (!id) return fail("limit", "Daily limit reached", 429);
+      return json({ ok: true, id });
+    }
+
+    if (url.pathname === "/oneriler" || url.pathname.startsWith("/oneri/")) {
+      const token = (request.headers.get("authorization") || "").replace(/^Bearer\s+/i, "").trim();
+      if (!(await isOwner(token, env))) return fail("forbidden", "Owner key required", 403);
+      if (request.method === "GET" && url.pathname === "/oneriler") return json({ oneriler: await stub.oneriler() });
+      const id = url.pathname.slice("/oneri/".length);
+      if (ONERI_ID_RE.test(id)) {
+        if (request.method === "DELETE") {
+          await stub.oneriSil(id);
+          return json({ ok: true });
+        }
+        if (request.method === "POST") {
+          let durum;
+          try {
+            durum = parseSuggestionUpdate(await request.json());
+          } catch (e) {
+            if (e instanceof RequestError) return fail(e.code, e.message, e.status);
+            return fail("bad_request", "Invalid JSON", 400);
+          }
+          const r = await stub.oneriGuncelle(id, durum);
+          return r ? json({ ok: true, oneri: r }) : fail("not_found", "Not found", 404);
+        }
+      }
     }
 
     if (request.method === "GET" && url.pathname === "/yorumlar/yayinda") {

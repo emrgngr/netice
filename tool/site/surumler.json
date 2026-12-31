@@ -1,0 +1,101 @@
+{
+ "aciklama": "Programların son sürümleri. Yeni sürüm çıkınca o programın 'kurum' kaydı 'onceki' listesinin başına taşınır, yenisi yazılır. Herkese açık sayfada kullanılır: kurum adı, kod düzeni ve lisans bilgisi yazılmaz.",
+ "programlar": [
+  {
+   "kod": "kitabe",
+   "ad": "Netice Kitabe",
+   "kurum": {
+    "surum": "2.10.2",
+    "tarih": "2026-12-27",
+    "yenilikler": [
+     "Açılış, giriş ve ana ekran görselleri yenilendi."
+    ]
+   },
+   "onceki": []
+  },
+  {
+   "kod": "kunye",
+   "ad": "Netice Künye",
+   "kurum": {
+    "surum": "4.4.3",
+    "tarih": "2026-12-27",
+    "yenilikler": [
+     "Açılış, giriş ve ana ekran görselleri daha net."
+    ]
+   },
+   "onceki": []
+  },
+  {
+   "kod": "mihman",
+   "ad": "Netice Mihman",
+   "kurum": {
+    "surum": "1.6.1",
+    "tarih": "2026-12-27",
+    "yenilikler": [
+     "Açılış ekranı ve görseller yenilendi.",
+     "Ayrıntılı, resimli kullanma kılavuzu programın içinde."
+    ]
+   },
+   "onceki": []
+  },
+  {
+   "kod": "nizam",
+   "ad": "Netice Nizam",
+   "kurum": {
+    "surum": "1.8.0",
+    "tarih": "2026-12-31",
+    "yenilikler": [
+     "Nöbetin yanında görevlendirme, dış görev ve ek görev de yazılır; görev sırası gelene önerilir.",
+     "Görevde olan kişiye nöbet yazılmaz, iki yük birlikte hesaplanır.",
+     "“Kim nerede?” sayfası nöbet, görev ve mazeretleri tek tabloda gösterir."
+    ]
+   },
+   "onceki": [
+    {
+     "surum": "1.7.0",
+     "tarih": "2026-12-28",
+     "yenilikler": [
+      "Başka bilgisayarda alınmış yedek “Dosyadan ekle” ile geri yüklenebilir.",
+      "Örnek nöbet düzeni ve örnek adlar genelleştirildi."
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "ekip",
+   "ad": "Netice Ekip",
+   "kurum": {
+    "surum": "1.3.0",
+    "tarih": "2026-12-31",
+    "yenilikler": [
+     "Turnike ya da kart okuyucu dosyasından giriş ve çıkışlar puantaja işlenir.",
+     "Ücret pusulası ve yazılar kişiye tebliğ edilir, okunma ve onay zamanı görünür.",
+     "Anket ve öneri kutusu eklendi."
+    ]
+   },
+   "onceki": []
+  },
+  {
+   "kod": "sinav",
+   "ad": "Netice (sınav programı)",
+   "kurum": {
+    "surum": "1.0.36",
+    "tarih": "2026-12-29",
+    "yenilikler": []
+   },
+   "onceki": []
+  }
+ ],
+ "adimlar": [
+  "Kurulum dosyasını programı aldığınız kişiden isteyin.",
+  "Programda yedek alın, sonra programı kapatın.",
+  "Yeni sürümü ana bilgisayarda eskisinin üzerine kurun. Eskisini kaldırmayın.",
+  "Yedek bilgisayar tanımladıysanız ona da aynı sürümü kurun.",
+  "Diğer bilgisayarlarda tarayıcı sayfasını yenileyin."
+ ],
+ "adimlar_sinav": [
+  "Kurulum dosyasını programı aldığınız kişiden isteyin.",
+  "Programda yedek alın, sonra programı kapatın.",
+  "Yeni sürümü programın kullanıldığı her bilgisayarda eskisinin üzerine kurun."
+ ]
+}

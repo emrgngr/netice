@@ -151,7 +151,7 @@
 .yf-tamam { background: var(--mint-fill); color: #fff; border-radius: 22px; padding: 28px; max-width: 760px; }
 .yf-tamam h3 { margin: 0 0 6px; color: #fff; }
 .yf-tamam p { margin: 0; color: #fff; }
-.yf-tuzak { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.yf-tuzak { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .y-esik .y-yildiz svg { width: 13px; height: 13px; vertical-align: -1px; }
 .yl-hic { display: grid; justify-items: center; text-align: center; gap: 10px; padding: clamp(28px, 5vw, 48px) 22px; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); max-width: 720px; margin-inline: auto; }
 .yl-hic[hidden] { display: none; }

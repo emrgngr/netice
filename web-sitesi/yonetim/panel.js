@@ -66,6 +66,7 @@
     takvim: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
     istatistik: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
     yorumlar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/><path d="M9 10.5l1.5 1.5L15 8"/></svg>',
+    oneriler: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.8 10.6c.6.6.8 1.2.8 2.4h6c0-1.2.2-1.8.8-2.4A6 6 0 0 0 12 3z"/></svg>',
     basvurular: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg>',
     ayarlar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>',
     duzenle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h4L20 8l-4-4L4 16z"/></svg>',
@@ -87,6 +88,7 @@
     ['istatistik', 'İstatistik', 'Görülme, tıklama ve tıklama oranı'],
     ['basvurular', 'Başvurular', '"Reklam verin" formundan gelenler'],
     ['yorumlar', 'Yorumlar', 'Kullanıcı yorumları: onaylayın, gizleyin, şeridi ayarlayın'],
+    ['oneriler', 'Öneriler', 'Ürün sayfalarındaki formdan gelen öneri ve sorunlar'],
     ['ayarlar', 'Ayarlar', 'Genel ayarlar, fiyat listesi, yedek'],
   ];
 
@@ -303,6 +305,7 @@
       ozetAl().then(function () { ciz(); });
       basvuruAl().then(function () { menuCiz(); if (S.sekme === 'genel' || S.sekme === 'basvurular') ciz(); });
       yorumAl().then(function () { menuCiz(); if (S.sekme === 'yorumlar') ciz(); });
+      oneriAl().then(function () { menuCiz(); if (S.sekme === 'oneriler') ciz(); });
     });
   }
 
@@ -310,7 +313,7 @@
   function menuCiz() {
     var yeni = S.basvurular ? yeniBasvuruSayisi() : 0;
     $('#menu').innerHTML = SEKMELER.map(function (s) {
-      return '<button type="button" data-sekme="' + s[0] + '"' + (S.sekme === s[0] ? ' aria-current="page"' : '') + '>' + IKON[s[0]] + '<span class="etiket">' + s[1] + '</span>' + (s[0] === 'basvurular' && yeni ? '<span class="ry-rozet">' + yeni + '</span>' : '') + (s[0] === 'yorumlar' && yorumBekleyen() ? '<span class="ry-rozet">' + yorumBekleyen() + '</span>' : '') + '</button>';
+      return '<button type="button" data-sekme="' + s[0] + '"' + (S.sekme === s[0] ? ' aria-current="page"' : '') + '>' + IKON[s[0]] + '<span class="etiket">' + s[1] + '</span>' + (s[0] === 'basvurular' && yeni ? '<span class="ry-rozet">' + yeni + '</span>' : '') + (s[0] === 'yorumlar' && yorumBekleyen() ? '<span class="ry-rozet">' + yorumBekleyen() + '</span>' : '') + (s[0] === 'oneriler' && oneriYeni() ? '<span class="ry-rozet">' + oneriYeni() + '</span>' : '') + '</button>';
     }).join('');
     $$('#menu button').forEach(function (b) { b.onclick = function () { git(b.dataset.sekme); }; });
   }
@@ -326,7 +329,7 @@
     var s = SEKMELER.filter(function (x) { return x[0] === S.sekme; })[0];
     $('#baslik').textContent = s[1];
     $('#altbaslik').textContent = s[2];
-    var f = { genel: genelCiz, kampanyalar: kampanyalarCiz, alanlar: alanlarCiz, takvim: takvimCiz, istatistik: istatistikCiz, basvurular: basvurularCiz, yorumlar: yorumlarCiz, ayarlar: ayarlarCiz }[S.sekme];
+    var f = { genel: genelCiz, kampanyalar: kampanyalarCiz, alanlar: alanlarCiz, takvim: takvimCiz, istatistik: istatistikCiz, basvurular: basvurularCiz, yorumlar: yorumlarCiz, oneriler: onerilerCiz, ayarlar: ayarlarCiz }[S.sekme];
     $('#icerik').innerHTML = '';
     f($('#icerik'));
     durumGuncelle();
@@ -874,6 +877,56 @@
           if (!r.ok) throw new Error('Silinemedi (' + r.status + ')');
           S.basvurular = S.basvurular.filter(function (x) { return x.id !== id; }); delete S.ic.b[id]; icKaydet(); menuCiz(); ciz();
         }).catch(function (e) { bildir(e.message, true); });
+      };
+    });
+  }
+
+  // ---------- Öneri ve sorunlar (/oneri formu) ----------
+  var ONERI_URUN = { netice: 'Netice', sinavuyg: 'Netice Sınav', kolluk: 'Netice Kolluk', kitabe: 'Netice Kitabe', kunye: 'Netice Künye', mihman: 'Netice Mihman', nizam: 'Netice Nizam', ekip: 'Netice Ekip' };
+  var ONERI_DURUM = [['yeni', 'Yeni'], ['bakiliyor', 'Bakılıyor'], ['eklendi', 'Eklendi'], ['olmaz', 'Eklenmeyecek']];
+  function oneriYeni() { return (S.oneriler || []).filter(function (o) { return o.durum === 'yeni'; }).length; }
+  function oneriIste(yol, secenek) {
+    return fetch(SAYAC + yol, Object.assign({ headers: { Authorization: 'Bearer ' + S.anahtar, 'content-type': 'application/json' } }, secenek))
+      .then(function (r) { if (!r.ok) throw new Error('İşlem yapılamadı (' + r.status + ')'); return r.json(); });
+  }
+  function oneriAl(zorla) {
+    if (S.oneriler && !zorla) return Promise.resolve();
+    return oneriIste('/oneriler').then(function (j) { S.oneriler = j.oneriler || []; S.oneriHata = false; })
+      .catch(function () { S.oneriler = S.oneriler || []; S.oneriHata = true; });
+  }
+  function onerilerCiz(kap) {
+    if (!S.oneriler) { kap.innerHTML = '<div class="ry-bos">Yükleniyor…</div>'; oneriAl().then(function () { menuCiz(); ciz(); }); return; }
+    S.oSuz = S.oSuz || 'hepsi'; S.oUrun = S.oUrun || 'hepsi';
+    var l = S.oneriler.filter(function (o) { return (S.oSuz === 'hepsi' || o.durum === S.oSuz) && (S.oUrun === 'hepsi' || o.urun === S.oUrun); });
+    kap.innerHTML = '<div class="ry-kart-bas"><div class="ry-suzgec">' + [['hepsi', 'Tümü']].concat(ONERI_DURUM).map(function (d) {
+        return '<button class="ry-cip" type="button" data-od="' + d[0] + '" aria-pressed="' + (S.oSuz === d[0]) + '">' + d[1] + '</button>';
+      }).join('') + '</div><div class="row"><select id="o-urun"><option value="hepsi">Tüm ürünler</option>' + Object.keys(ONERI_URUN).map(function (k) { return '<option value="' + k + '"' + (S.oUrun === k ? ' selected' : '') + '>' + ONERI_URUN[k] + '</option>'; }).join('') + '</select>' +
+      '<button class="btn ghost" type="button" id="o-yenile">Yenile</button></div></div>' +
+      (S.oneriHata ? '<div class="ry-uyari">Öneriler okunamadı. Biraz sonra Yenile\'ye basın.</div>' : '') +
+      (l.length ? '<div class="ry-basvurular">' + l.map(function (o) {
+        return '<article class="ry-basvuru" data-id="' + esc(o.id) + '"><div class="ry-basvuru-bas"><div><b>' + esc(ONERI_URUN[o.urun] || o.urun) + (o.surum ? ' ' + esc(o.surum) : '') + '</b><small>' + (o.tur === 'sorun' ? 'Sorun' : 'Öneri') + (o.dil ? ' · ' + esc(DIL_ADLARI[o.dil] || o.dil) : '') + '</small></div><small>' + new Date(o.zaman).toLocaleString('tr-TR', { dateStyle: 'medium', timeStyle: 'short' }) + '</small></div>' +
+          '<p style="white-space:pre-line">' + esc(o.metin) + '</p><div class="row">' +
+          (o.eposta ? '<a class="btn ghost" href="mailto:' + esc(encodeURIComponent(o.eposta).replace('%40', '@')) + '">' + esc(o.eposta) + '</a>' : '') +
+          (o.dil && o.dil !== 'tr' ? '<a class="btn ghost" target="_blank" rel="noopener noreferrer" href="https://translate.google.com/?sl=auto&tl=tr&op=translate&text=' + encodeURIComponent(o.metin.slice(0, 1500)) + '">Türkçeye çevir</a>' : '') +
+          '<select data-odurum>' + ONERI_DURUM.map(function (d) { return '<option value="' + d[0] + '"' + (o.durum === d[0] ? ' selected' : '') + '>' + d[1] + '</option>'; }).join('') + '</select>' +
+          '<button class="ry-ikon tehlike" type="button" data-osil title="Sil">' + IKON.sil + '</button></div></article>';
+      }).join('') + '</div>' : '<div class="ry-bos">Burada ileti yok. Ziyaretçiler ürün sayfasındaki "Öneri gönder" ya da "Sorun bildir" düğmesini kullanınca görünür.</div>') +
+      '<p class="ry-ipucu">İletiler sitede yayımlanmaz. 365 gün sonra kendiliğinden silinir.</p>';
+    $$('[data-od]', kap).forEach(function (b) { b.onclick = function () { S.oSuz = b.dataset.od; ciz(); }; });
+    $('#o-urun').onchange = function (e) { S.oUrun = e.target.value; ciz(); };
+    $('#o-yenile').onclick = function () { oneriAl(true).then(function () { menuCiz(); ciz(); }); };
+    $$('.ry-basvuru', kap).forEach(function (el) {
+      var id = el.dataset.id;
+      $('[data-odurum]', el).onchange = function (e) {
+        oneriIste('/oneri/' + id, { method: 'POST', body: JSON.stringify({ durum: e.target.value }) })
+          .then(function (j) { S.oneriler = S.oneriler.map(function (o) { return o.id === id ? j.oneri : o; }); })
+          .catch(function (h) { bildir(h.message, true); }).then(function () { menuCiz(); ciz(); });
+      };
+      $('[data-osil]', el).onclick = function () {
+        if (!confirm('Bu ileti kalıcı olarak silinsin mi?')) return;
+        oneriIste('/oneri/' + id, { method: 'DELETE' })
+          .then(function () { S.oneriler = S.oneriler.filter(function (o) { return o.id !== id; }); menuCiz(); ciz(); })
+          .catch(function (h) { bildir(h.message, true); });
       };
     });
   }

@@ -124,3 +124,21 @@ test("yorum güncelleme ve yayın hâli", () => {
   assert.equal(p.durum, undefined);
   assert.match(newReviewId(), YORUM_ID_RE);
 });
+
+import { parseSuggestion, parseSuggestionUpdate, newSuggestionId, ONERI_ID_RE } from "../src/lib.js";
+
+test("öneri doğrulanır; ürün, ileti, e-posta ve tuzak denetlenir", () => {
+  const iyi = { tur: "sorun", urun: "nizam", surum: "1.8.0", metin: "  Liste yazdırılınca son satır kesiliyor. ", eposta: "", dil: "tr" };
+  assert.deepEqual(parseSuggestion(iyi), { tur: "sorun", urun: "nizam", surum: "1.8.0", metin: "Liste yazdırılınca son satır kesiliyor.", eposta: "", dil: "tr" });
+  const hata = (ek) => { try { parseSuggestion({ ...iyi, ...ek }); return null; } catch (e) { return e.code; } };
+  assert.equal(hata({ urun: "baska" }), "urun");
+  assert.equal(hata({ metin: "kısa" }), "metin");
+  assert.equal(hata({ eposta: "adres" }), "eposta");
+  assert.equal(hata({ eposta: "a@b.co" }), null);
+  assert.equal(hata({ web: "bot" }), "spam");
+  assert.equal(parseSuggestion({ ...iyi, surum: "<b>1</b>", tur: "x" }).surum, "");
+  assert.equal(parseSuggestion({ ...iyi, metin: "a".repeat(5000) }).metin.length, 2000);
+  assert.equal(parseSuggestionUpdate({ durum: "eklendi" }), "eklendi");
+  assert.throws(() => parseSuggestionUpdate({ durum: "x" }));
+  assert.match(newSuggestionId(), ONERI_ID_RE);
+});

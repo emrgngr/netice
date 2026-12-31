@@ -14,7 +14,7 @@ import sys
 KOD = '<script src="/reklam.js?v=3" defer></script>'
 
 # Kurum sayfaları (kurumlar için bölüm) reklamsızdır.
-KURUM = {'kurumlar.html', 'kitabe.html', 'kurum-yardim.html'}
+KURUM = {'kurumlar.html', 'kitabe.html', 'kurum-yardim.html', 'surumler.html', 'oneri.html'}
 
 
 def main(kok):
