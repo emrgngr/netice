@@ -9,10 +9,12 @@ KIM = {
 }
 def metin(k):
     ad, is_ = KIM[k]
+    yol = 'go to Settings › Institution’s network, tick “Let other computers on the institution’s network use it” and save.'
+    if k == 'ekip': yol = 'go to Settings › Company’s network, tick “Let other computers on the company’s network use it” and save (the words are “Institution’s network” if you chose a public institution at set-up).'
     return f"""Network (com.apple.security.network.server): this entitlement is needed. The app listens for incoming connections in two ways.
 1) Always: the whole interface is served by a small HTTP server inside the app on 127.0.0.1, and the app's own window connects to it. Without the entitlement the sandbox refuses the listening socket and the main window cannot open.
 2) Optional, off by default: one Mac can act as the main computer of the institution. The app then runs an HTTPS server on the local network, and other computers connect to it with a web browser, so that {is_}. A standby computer can also connect to it to receive an encrypted copy of the records.
-To see it: open the main window (not the sample window), create the local account, go to Settings › Institution’s network, tick “Let other computers on the institution’s network use it” and save. The page then shows the address and port other computers on the same network open in their browser.
+To see it: open the main window (not the sample window), create the local account, {yol} The page then shows the address and port other computers on the same network open in their browser.
 The server is written in JavaScript (Node.js http and https modules, createServer and listen) and runs in the Electron main process, so a scan of the native code alone may not show it. The app does not accept connections from the internet and there is no server on our side."""
 if __name__ == '__main__':
     if sys.argv[1] == '--yaz':
