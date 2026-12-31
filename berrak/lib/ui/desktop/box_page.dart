@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:path/path.dart' as p;
 
+import '../../ads/ad_slot.dart';
+import '../../ads/ads.dart';
 import '../../core/app_state.dart';
 import '../../core/format.dart';
 import '../../core/restore_box.dart';
@@ -50,7 +52,7 @@ class _BoxPageState extends State<BoxPage> {
     final keep = s.prefs.keepDays;
     return PageBody(
       bar: selected.isEmpty
-          ? null
+          ? const AdSlot.banner(AdPage.box)
           : ActionBar2(
               title: '${count(selected.length)} dosya seçili', sub: bytes(chosen.fold(0, (a, b) => a + b.size)),
               actions: [

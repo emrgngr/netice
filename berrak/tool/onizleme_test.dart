@@ -168,34 +168,40 @@ AppState desktop() {
   return s;
 }
 
+Future<void> shoot(WidgetTester t, String name) async {
+  // Testlerde gölgeler gri çizgi olarak çizilir; görüntüde gerçeği görünsün.
+  debugDisableShadows = false;
+  for (final r in t.allRenderObjects) {
+    r.markNeedsPaint();
+  }
+  await t.runAsync(() async {
+    for (final e in t.elementList(find.byType(Image))) {
+      await precacheImage((e.widget as Image).image, e, onError: (_, _) {});
+    }
+  });
+  await t.pump(const Duration(milliseconds: 1200));
+  await t.pump(const Duration(milliseconds: 600));
+  await t.runAsync(() async {
+    final i = await (key.currentContext!.findRenderObject()! as RenderRepaintBoundary).toImage(pixelRatio: 2);
+    final b = await i.toByteData(format: ui.ImageByteFormat.png);
+    File('$out/$name.png')
+      ..createSync(recursive: true)
+      ..writeAsBytesSync(b!.buffer.asUint8List());
+  });
+  debugDisableShadows = true;
+}
+
+Future<void> show(WidgetTester t, Size size, Prefs prefs, Widget home) async {
+  t.view
+    ..physicalSize = size * 2
+    ..devicePixelRatio = 2;
+  addTearDown(t.view.reset);
+  await t.pumpWidget(RepaintBoundary(key: key, child: BerrakApp(key: UniqueKey(), prefs: prefs, home: home)));
+  await t.pump();
+}
+
 void main() {
   setUpAll(fonts);
-
-  Future<void> shoot(WidgetTester t, String name) async {
-    await t.runAsync(() async {
-      for (final e in t.elementList(find.byType(Image))) {
-        await precacheImage((e.widget as Image).image, e, onError: (_, _) {});
-      }
-    });
-    await t.pump(const Duration(milliseconds: 1200));
-    await t.pump(const Duration(milliseconds: 600));
-    await t.runAsync(() async {
-      final i = await (key.currentContext!.findRenderObject()! as RenderRepaintBoundary).toImage(pixelRatio: 2);
-      final b = await i.toByteData(format: ui.ImageByteFormat.png);
-      File('$out/$name.png')
-        ..createSync(recursive: true)
-        ..writeAsBytesSync(b!.buffer.asUint8List());
-    });
-  }
-
-  Future<void> show(WidgetTester t, Size size, Prefs prefs, Widget home) async {
-    t.view
-      ..physicalSize = size * 2
-      ..devicePixelRatio = 2;
-    addTearDown(t.view.reset);
-    await t.pumpWidget(RepaintBoundary(key: key, child: BerrakApp(key: UniqueKey(), prefs: prefs, home: home)));
-    await t.pump();
-  }
 
   const names = ['ana', 'onbellek', 'dosyalar', 'kutu', 'rapor', 'ayarlar'];
   for (final (mode, size) in [('gunduz', const Size(1360, 860)), ('gece', const Size(1360, 860)), ('gunduz', const Size(660, 520))]) {

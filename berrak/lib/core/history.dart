@@ -25,16 +25,18 @@ class HistoryItem {
 class Prefs {
   String theme = 'auto'; // auto | gunduz | gece
   String org = '', device = '', person = '';
+  bool splash = true; // açılış animasyonu
   int keepDays = 30; // 0: kendiliğinden silme
   int largeMb = 100, oldDays = 90;
   List<String> extraFolders = [];
 
   Map<String, Object> toJson() => {
-        'theme': theme, 'org': org, 'device': device, 'person': person, 'keepDays': keepDays,
+        'theme': theme, 'splash': splash, 'org': org, 'device': device, 'person': person, 'keepDays': keepDays,
         'largeMb': largeMb, 'oldDays': oldDays, 'extraFolders': extraFolders,
       };
   void read(Map<String, dynamic> j) {
     theme = j['theme'] as String? ?? theme;
+    splash = j['splash'] as bool? ?? true;
     org = j['org'] as String? ?? '';
     device = j['device'] as String? ?? '';
     person = j['person'] as String? ?? '';

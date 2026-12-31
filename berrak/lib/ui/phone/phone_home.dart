@@ -3,6 +3,8 @@ import 'dart:io';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../ads/ad_slot.dart';
+import '../../ads/ads.dart';
 import '../../core/app_info.dart';
 import '../../core/format.dart';
 import '../../core/history.dart';
@@ -91,6 +93,7 @@ class _PhoneHomeState extends State<PhoneHome> {
     int sum(Iterable<Shot> l) => l.fold(0, (a, b) => a + b.size);
     final month = widget.store.freedSince(DateTime(DateTime.now().year, DateTime.now().month));
     return Scaffold(
+      bottomNavigationBar: const SafeArea(top: false, child: AdSlot.banner(AdPage.home)),
       body: AnnotatedRegion<SystemUiOverlayStyle>(
         value: c.dark ? SystemUiOverlayStyle.light : SystemUiOverlayStyle.dark,
         child: SafeArea(
@@ -184,6 +187,7 @@ class _PhoneHomeState extends State<PhoneHome> {
                 _card(c, 'cihaz', Icons.storage_rounded, 'Uygulama önbellekleri',
                     'Bunları yalnız Android silebilir. Depolama ayarını açar.', null, lib.openStorage),
             ]),
+            const AdSlot.card(AdPage.home, padding: EdgeInsets.only(top: 16)),
             const SizedBox(height: 16),
             Panel(
               color: c.emSoft, padding: const EdgeInsets.all(18),
@@ -225,7 +229,7 @@ class _PhoneHomeState extends State<PhoneHome> {
         builder: (x) => StatefulBuilder(builder: (x, set) {
           final c = C.of(context);
           return SafeArea(
-            child: Padding(
+            child: SingleChildScrollView(
               padding: const EdgeInsets.fromLTRB(22, 0, 22, 24),
               child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text('Görünüm', style: ts(18, c.ink, FontWeight.w800)),
@@ -240,6 +244,19 @@ class _PhoneHomeState extends State<PhoneHome> {
                     }),
                 ]),
                 const SizedBox(height: 18),
+                Text('Açılış animasyonu', style: ts(15, c.ink, FontWeight.w800)),
+                const SizedBox(height: 10),
+                Wrap(spacing: 8, runSpacing: 8, children: [
+                  for (final e in const {true: 'Göster', false: 'Gösterme'}.entries)
+                    Choice(e.value, widget.store.prefs.splash == e.key, () {
+                      widget.store.prefs.splash = e.key;
+                      widget.store.savePrefs();
+                      set(() {});
+                    }),
+                ]),
+                const SizedBox(height: 18),
+                Text(privacyNote, style: ts(13, c.sub)),
+                const SizedBox(height: 10),
                 Text('$appName $appVersion · $appSite', style: ts(12.5, c.sub)),
               ]),
             ),

@@ -1,6 +1,6 @@
 /* Reklam Merkezi — önizleme penceresi: bir reklamı, çıkacağı yerin kendi ekranında gösterir.
  *
- * Netice Optik, Sınav, Kolluk ve Çook: uygulamanın gerçek ekran görüntüsü (yer/, üretici: tool/site/reklam_yerleri.py),
+ * Netice Optik, Sınav, Kolluk, Berrak ve Çook: uygulamanın gerçek ekran görüntüsü (yer/, üretici: tool/site/reklam_yerleri.py),
  * reklam tam yerine çizilir. neticeoptik.com: sayfanın kendisi (?reklam-onizle=1). SepetMix: temsilî ekran.
  */
 window.MerkezOnizle = function (M) {

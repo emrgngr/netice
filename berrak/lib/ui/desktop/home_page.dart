@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../ads/ad_slot.dart';
+import '../../ads/ads.dart';
 import '../../core/app_state.dart';
 import '../../core/format.dart';
 import '../../core/native.dart';
@@ -20,7 +22,7 @@ class HomePage extends StatelessWidget {
     final month = s.store.freedSince(DateTime(now.year, now.month));
     final f = s.files;
     final waste = f?.duplicates.fold(0, (a, b) => a + b.waste) ?? 0;
-    return PageBody(children: [
+    return PageBody(bar: const AdSlot.banner(AdPage.home), children: [
       Hero2(
         child: LayoutBuilder(builder: (_, b) {
           final big = b.maxWidth > 760;
@@ -64,6 +66,7 @@ class HomePage extends StatelessWidget {
             'Ne temizlendi, ne kadar yer açıldı? Kurumunuz için imzalı PDF.',
             month == 0 ? null : 'Bu ay ${bytes(month)} açıldı', () => go(4)),
       ]),
+      const AdSlot.card(AdPage.home),
       if (s.disks.length > 1) ...[
         const SectionTitle('Diskler'),
         CardGrid(minWidth: 235, children: [for (final x in s.disks) _disk(c, x)]),

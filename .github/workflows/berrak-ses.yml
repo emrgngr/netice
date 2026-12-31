@@ -1,0 +1,32 @@
+name: Netice Berrak seslendirme
+
+# berrak/tool/tanitim/senaryo.json metinlerini ElevenLabs ile seslendirir ('berrak-sesleri' sürümü).
+# Videolar bu seslerle berrak/tool/tanitim/video.js üzerinden kurulur.
+on:
+  workflow_dispatch:
+  push:
+    branches: [ilk-surum, 'claude/**']
+    paths: ['berrak/tool/tanitim/senaryo.json', '.github/workflows/berrak-ses.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: berrak-ses
+  cancel-in-progress: false
+
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+        run: |
+          python3 tool/video/seslendir.py tr --berrak
+          # Hangi sahnenin hangi dosya olduğu (video betiği bu adlarla alır).
+          tar czf berrak_sesleri.tar.gz -C build/berrak_ses .
+          gh release upload berrak-sesleri berrak_sesleri.tar.gz --clobber

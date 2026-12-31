@@ -479,5 +479,42 @@ globalThis.ReklamAlanlari = {
    "ad": "Hap bilgi · tam ekran",
    "aciklama": "Hap bilgi destesi bitince."
   }
+ ],
+ "berrak": [
+  {
+   "id": "ana_sayfa/kart",
+   "sayfa": "ana_sayfa",
+   "bicim": "kart",
+   "ad": "Ana sayfa · kart",
+   "aciklama": "Ana sayfada temizlik kartlarının altında büyük kart. Telefonda ve bilgisayarda görünür."
+  },
+  {
+   "id": "ana_sayfa/serit",
+   "sayfa": "ana_sayfa",
+   "bicim": "serit",
+   "ad": "Ana sayfa · şerit",
+   "aciklama": "Ana sayfanın en altında duran ince bant. Telefonda ve bilgisayarda görünür."
+  },
+  {
+   "id": "onbellek/kart",
+   "sayfa": "onbellek",
+   "bicim": "kart",
+   "ad": "Temizlik bitti · kart",
+   "aciklama": "Bilgisayarda temizlik bitip \"Tertemiz\" yazısı çıkınca altında büyük kart."
+  },
+  {
+   "id": "kutu/serit",
+   "sayfa": "kutu",
+   "bicim": "serit",
+   "ad": "Geri getirme kutusu · şerit",
+   "aciklama": "Bilgisayarda kutu sayfasının en altında ince bant. Dosya seçilince gizlenir."
+  },
+  {
+   "id": "rapor/kart",
+   "sayfa": "rapor",
+   "bicim": "kart",
+   "ad": "Raporlar · kart",
+   "aciklama": "Bilgisayarda Raporlar sayfasının sonunda büyük kart."
+  }
  ]
 };

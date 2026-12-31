@@ -4,12 +4,14 @@ import 'package:material_ui/material_ui.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
 
+import 'ads/ads.dart';
 import 'core/app_info.dart';
 import 'core/app_state.dart';
 import 'core/history.dart';
 import 'core/places.dart';
 import 'ui/desktop/shell.dart';
 import 'ui/phone/phone_home.dart';
+import 'ui/splash.dart';
 import 'ui/theme.dart';
 
 Future<void> main() async {
@@ -17,15 +19,19 @@ Future<void> main() async {
   final dir = p.join((await getApplicationSupportDirectory()).path, 'berrak');
   if (Platform.isAndroid || Platform.isIOS) {
     final store = Store(dir);
-    final home = PhoneHome(store: store);
+    final home = Splash(enabled: store.prefs.splash, onDone: () => AdService.instance.start(dir), child: PhoneHome(store: store));
     runApp(ListenableBuilder(
         listenable: themeChanged, builder: (_, _) => BerrakApp(prefs: store.prefs, home: home)));
     return;
   }
   final s = AppState(Places.system(dir));
-  runApp(ListenableBuilder(
-      listenable: s, builder: (_, _) => BerrakApp(prefs: s.prefs, home: DesktopShell(state: s))));
-  await s.start();
+  // Disk bilgisi hemen, kutu bakımı açılış animasyonundan sonra.
+  final home = Splash(enabled: s.prefs.splash, onDone: () {
+    s.start();
+    AdService.instance.start(dir);
+  }, child: DesktopShell(state: s));
+  runApp(ListenableBuilder(listenable: s, builder: (_, _) => BerrakApp(prefs: s.prefs, home: home)));
+  await s.refreshDisks();
 }
 
 class BerrakApp extends StatelessWidget {
