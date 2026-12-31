@@ -55,7 +55,7 @@ void main() {
 
   testWidgets('onaysız silinmez; silinemeyen dosya listede kalır ve sayılmaz', (t) async {
     t.view
-      ..physicalSize = const Size(412, 1400)
+      ..physicalSize = const Size(412, 2600)
       ..devicePixelRatio = 1;
     addTearDown(t.view.reset);
     final lib = _Lib()
