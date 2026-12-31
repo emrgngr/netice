@@ -7710,5 +7710,69 @@
  "c1a48395967eb032": {
   "tr": "\"Öneri ya da sorun yazın\" formunu doldurmak isteğe bağlıdır. Seçtiğiniz ürün, yazdığınız sürüm ve ileti, isterseniz bıraktığınız e-posta adresi ve sayfanın dili Netice'nin sunucusunda (Cloudflare) saklanır. IP adresiniz ve cihaz kimliğiniz iletiyle birlikte saklanmaz. Bilgiler yalnız iletinizi değerlendirmek ve e-posta bıraktıysanız size yanıt vermek için kullanılır, kimseyle paylaşılmaz ve sitede yayımlanmaz. Önerinizle eklenen bir yenilik, adınız ve iletiniz anılmadan sürümler sayfasında duyurulabilir. İletiler en geç bir yıl içinde silinir. Daha önce silinmesini <a href=\"mailto:info@neticeoptik.com\">info@neticeoptik.com</a> adresinden isteyebilirsiniz. Forma öğrenci ya da personel bilgisi yazmayın. İletinizin bir kopyası e-posta kutumuza da gelir.",
   "c": "Remplir le formulaire « Envoyer une suggestion ou un problème » est facultatif. Le produit choisi, la version et le message que vous écrivez, l'adresse e-mail si vous en laissez une et la langue de la page sont conservés sur le serveur de Netice (Cloudflare). Votre adresse IP et l'identifiant de votre appareil ne sont pas conservés avec le message. Ces informations servent uniquement à examiner votre message et à vous répondre si vous avez laissé une adresse e-mail ; elles ne sont communiquées à personne ni publiées sur le site. Une nouveauté issue de votre suggestion peut être annoncée sur la page des versions sans mentionner votre nom ni votre message. Les messages sont supprimés au plus tard au bout d'un an. Vous pouvez demander une suppression anticipée en écrivant à <a href=\"mailto:info@neticeoptik.com\">info@neticeoptik.com</a>. N'écrivez pas d'informations sur les élèves ou le personnel dans le formulaire. Une copie de votre message arrive aussi dans notre boîte e-mail."
+ },
+ "84a25b054621cf77": {
+  "tr": "Güncellemeden sonra her kullanıcı ilk girişinde nelerin değiştiğini görür.",
+  "c": "Après une mise à jour, chaque utilisateur voit ce qui a changé à sa première connexion."
+ },
+ "68909c40a071a28a": {
+  "tr": "Yöneticiye belirli aralıklarla yeni sürüme bakması hatırlatılır.",
+  "c": "Un rappel invite régulièrement l'administrateur à vérifier s'il existe une nouvelle version."
+ },
+ "54b388f21a758956": {
+  "tr": "Açık kalan sayfalar güncellemeden sonra kendiliğinden yenilenir.",
+  "c": "Les pages restées ouvertes s'actualisent d'elles-mêmes après une mise à jour."
+ },
+ "e57c384f925e1a96": {
+  "tr": "Yardım sayfasındaki karekodla öneri gönderilebilir.",
+  "c": "Le code QR de la page d'aide permet d'envoyer des suggestions."
+ },
+ "52a3ceff2be0fa67": {
+  "tr": "Program güncellenince değişenler her kullanıcıya bir kez gösterilir.",
+  "c": "Après une mise à jour, les changements sont montrés une fois à chaque utilisateur."
+ },
+ "53a343516cdff2cb": {
+  "tr": "Yeni sürüme bakma hatırlatması eklendi. Aralığı ayarlardan değişir, istenirse kapatılır.",
+  "c": "Un rappel pour vérifier s'il existe une nouvelle version a été ajouté. Son intervalle se change dans les paramètres, où l'on peut aussi le désactiver."
+ },
+ "281444feb79496f3": {
+  "tr": "Kılavuz ve yardım sayfasından karekodla öneri ve sorun yazılabilir.",
+  "c": "Le code QR du guide et de la page d'aide permet d'envoyer suggestions et problèmes."
+ },
+ "53e297bb94ca157e": {
+  "tr": "Süreçler: işe başlama, ayrılma ve görev değişikliği için hazır iş listeleri.",
+  "c": "Processus : listes de tâches prêtes pour l'arrivée, le départ et le changement de poste."
+ },
+ "9db5c9038bac9b57": {
+  "tr": "Değerlendirme dönemleri: personel önce kendini değerlendirir, sonra amiri puan verir.",
+  "c": "Périodes d'évaluation : l'employé s'évalue d'abord lui-même, puis son supérieur attribue une note."
+ },
+ "0516595271dde61c": {
+  "tr": "Masraf ve avans: personel fiş fotoğrafıyla istekte bulunur, yetkili onaylar.",
+  "c": "Frais et avances : l'employé envoie sa demande avec la photo du reçu, une personne autorisée l'approuve."
+ },
+ "a941114c86a31bbb": {
+  "tr": "Ücret artışı planı: artış uygulanmadan önce kişi kişi ve toplam görülür.",
+  "c": "Plan d'augmentation des salaires : montants par personne et total visibles avant l'application."
+ },
+ "3a68e85d6c8832d7": {
+  "tr": "Görev tanımları: yazılır, basılır ve personele tebliğ edilir.",
+  "c": "Fiches de poste : rédigées, imprimées et remises au personnel."
+ },
+ "9008ef276c520e41": {
+  "tr": "Takvim: izinler, doğum günleri, süreler ve işler tek sayfada.",
+  "c": "Calendrier : congés, anniversaires, échéances et tâches sur une seule page."
+ },
+ "8c7e3ea57983ecb8": {
+  "tr": "Kurulumda şirket seçilirse ekranlar şirket diliyle gelir.",
+  "c": "Si vous choisissez « entreprise » à l'installation, les écrans utilisent le vocabulaire de l'entreprise."
+ },
+ "02f92aa4788bd1d8": {
+  "tr": "Program belirli aralıklarla yeni sürüme bakmanızı hatırlatır. Aralık Ayarlar sayfasından seçilir ya da kapatılır.",
+  "c": "Le programme vous rappelle régulièrement de vérifier s'il existe une nouvelle version. L'intervalle se choisit ou se désactive dans la page Paramètres."
+ },
+ "08882d1c4ec8987e": {
+  "tr": "Kılavuz ve Profil sayfalarındaki karekodla öneri ve sorun yazılabilir.",
+  "c": "Le code QR du guide et de la page Profil permet d'envoyer suggestions et problèmes."
  }
 }
