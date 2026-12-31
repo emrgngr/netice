@@ -2,6 +2,8 @@ name: Netice ailesi filmi sesleri
 
 # "Bir gün, yedi an" filminin Türkçe sesi (film_1..9) ve eski reklamın düzeltilmiş 5. parçası.
 # ve "Yapay zekâ anlatır, Netice bitirir" filmi (neden_1..8).
+# Kurum sunum videosu (sunum_01..25) 2026-12-31, 1.423 karakter, kullanıcı onaylı.
+# Yalnız SES_METNI dosyası işlenir; "program-sesleri" 1000 dosya sınırına geldiği için yeni sesler "film-sesleri" sürümünde.
 # Kullanıcı onayları 2026-12-29 (yaklaşık 600 + 170 + 550 karakter). Ses ve ayarlar önceki reklamla aynı:
 # seslendir.py produce(), "program-sesleri" önbelleği. GOOGLE_TTS_KEY bilerek verilmez: kredi biterse
 # başka sese geçmez, iş hata verir. Metni değişmeyen parça yeniden ücretlenmez.
@@ -25,25 +27,28 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+      SES_METNI: tool/video/film_kurum_sunum_tr.json
     steps:
       - uses: actions/checkout@v5
       - name: Seslendirme
         run: |
           python3 - <<'P'
-          import glob, json, sys
+          import json, os, sys
           sys.path.insert(0, 'tool/video')
           import seslendir as s
           asil = s.voice_id
           def ses():
               v = asil()
               print('ses kimliği:', v, flush=True)
+              if v != 'JBFqnCBsd6RMkjVDRZzb':
+                  sys.exit('Ses George değil, üretilmedi')
               return v
           s.voice_id = ses
-          d = [x for f in sorted(glob.glob('tool/video/film_*_tr.json')) for x in json.load(open(f, encoding='utf-8'))['sahneler']]
+          d = json.load(open(os.environ['SES_METNI'], encoding='utf-8'))['sahneler']
           s.produce('tr', [(x['id'], x['metin'], f'build/film/{x["id"]}.mp3') for x in d],
-                    release='program-sesleri', check_credit=True)
+                    release='film-sesleri', check_credit=True)
           P
-          ls -l build/film; [ "$(ls build/film/*.mp3 | wc -l)" = 18 ]
+          ls -l build/film; [ "$(ls build/film/*.mp3 | wc -l)" = 25 ]
       - uses: actions/upload-artifact@v4
         with:
           name: film-sesleri
