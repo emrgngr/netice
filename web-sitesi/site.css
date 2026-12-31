@@ -1438,6 +1438,14 @@ footer .f-k-is, footer .f-k-ad, footer nav a { min-width: 0; overflow-wrap: anyw
 .sr-kart h4 { margin: 16px 0 8px; font-size: .95rem; }
 .sr-kart details { margin-top: 14px; }
 .sr-kart summary { cursor: pointer; font-weight: 700; }
+.sr-magaza { list-style: none; margin: 16px 0 0; padding: 0; }
+.sr-magaza li + li { border-top: 1px solid var(--line); }
+.sr-magaza li { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.sr-magaza p { margin: 0; }
+.sr-magaza a { display: flex; align-items: center; min-height: 44px; color: inherit; text-underline-offset: 3px; }
+.sr-yeni { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; margin: 16px 0 8px; }
+.sr-yeni h4, .sr-yeni p { margin: 0; }
+.sr-yeni p { font: 600 .9rem/1 var(--mono); color: var(--muted); }
 .sr-iki { display: grid; gap: 28px 40px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
 .sr-iki h3 { margin: 0 0 12px; }
 .sr-adim { margin: 0; padding-inline-start: 1.3em; display: grid; gap: 10px; }

@@ -7,6 +7,7 @@ gelir, sürüm karşılaştırılır (site.js değil, sayfanın kendi betiği). 
 Kaynak: tool/site/surumler.json (proje klasöründeki ortak-surum/surumler.json dosyasının kopyası) ve
 tool/site/istekler.json ("Siz istediniz, ekledik"): [{"kod":"nizam","surum":"1.8.0","metin":"…"}, …].
 istekler.json'a YALNIZ kullanıcılardan gerçekten gelmiş ve eklenmiş öneriler yazılır; boşsa bölüm çıkmaz.
+tool/site/surumler-uygulama.json: mağazalardaki Netice, Netice Sınav ve Netice Kolluk; yalnız mağazada yayında olan sürümler.
 Kurum adı, kişi adı, kod düzeni ve lisans bilgisi yazılmaz. Kurulum dosyasına bağlantı verilmez.
 
 Yeni sürüm: json'u kopyalayın, bu betiği ve menu.py'yi çalıştırın, yeni maddeleri ceviri/<dil>.json'a ekleyin.
@@ -20,7 +21,7 @@ from pathlib import Path
 BURASI = Path(__file__).resolve().parent
 SITE = BURASI.parents[1] / 'web-sitesi'
 BASLIK = 'Programınız güncel mi? Son sürümler | Netice'
-ACIKLAMA = 'Netice Kitabe, Künye, Mihman, Nizam, Ekip ve sınav programının son sürümleri, yenilikleri ve güncelleme adımları.'
+ACIKLAMA = 'Netice, Netice Sınav, Netice Kolluk ve kurum programlarının son sürümleri, yenilikleri ve güncelleme adımları.'
 AD = {'kitabe': 'Netice Kitabe', 'kunye': 'Netice Künye', 'mihman': 'Netice Mihman', 'nizam': 'Netice Nizam', 'ekip': 'Netice Ekip'}
 SURUM_RE = re.compile(r'\d{1,4}(\.\d{1,4}){1,3}')
 e = html.escape
@@ -31,7 +32,7 @@ def simge(kod):
 
 
 def ad(kod):
-    return f'<span translate="no">{AD[kod]}</span>' if kod in AD else '<span translate="no">Netice</span> <span>(sınav programı)</span>'
+    return f'<span translate="no">{AD[kod]}</span>' if kod in AD else '<span translate="no">Netice</span> <span>(okul ve kurum kurulumu)</span>'
 
 
 def tarih(t):
@@ -53,6 +54,23 @@ def kart(p):
     eski = f'<details><summary>Önceki sürümler</summary>{eski}</details>' if eski else ''
     return (f'<article class="sr-kart" id="{k}" data-son="{e(son["surum"])}"><div class="sr-bas"><img src="{simge(k)}" alt="" width="48" height="48">'
             f'<div><h3>{ad(k)}</h3><p class="muted">{tarih(son["tarih"])}</p></div><b class="sr-no" translate="no">{e(son["surum"])}</b></div>{yeni}{eski}</article>')
+
+
+def uygulama(u):
+    satir = ''
+    for magaza, surum, adres in u['magazalar']:
+        if surum and not SURUM_RE.fullmatch(surum):
+            raise SystemExit(f'{u["kod"]}: sürüm okunamadı: {surum}')
+        # sürüm numarası çeviri parçasının dışında durur: numara değişince yeniden çeviri gerekmez
+        deger = f'<p class="sr-no" translate="no">{e(surum)}</p>' if surum else '<p>Mağazada görün</p>'
+        satir += f'<li><p><a href="{e(adres)}" target="_blank" rel="noopener">{e(magaza)}</a></p>{deger}</li>'
+    canli = {s for _, s, _ in u['magazalar'] if s}
+    ilk, kalan = (u['surumler'][0], u['surumler'][1:]) if u['surumler'][0][0] in canli else (None, u['surumler'])
+    yeni = f'<div class="sr-yeni"><h4>Bu sürümdeki yenilikler</h4><p translate="no">{e(ilk[0])}</p></div>{liste(ilk[1])}' if ilk else ''
+    eski = ''.join(f'<div class="sr-eski"><p><b translate="no">{e(n)}</b></p>{liste(m)}</div>' for n, m in kalan)
+    eski = f'<details><summary>{"Önceki sürümler" if ilk else "Sürüm notları"}</summary>{eski}</details>' if eski else ''
+    return (f'<article class="sr-kart" id="{u["kod"]}"><div class="sr-bas"><img src="{u["simge"]}" alt="" width="48" height="48">'
+            f'<div><h3><span translate="no">{e(u["ad"])}</span></h3><p class="muted">{e(u["tanim"])}</p></div></div><ul class="sr-magaza">{satir}</ul>{yeni}{eski}</article>')
 
 
 def adimlar(m):
@@ -95,8 +113,9 @@ BETIK = r"""(function () {
 })();"""
 
 
-def ana(v, istek):
+def ana(v, istek, uyg):
     kartlar = '\n        '.join(kart(p) for p in v['programlar'])
+    uygulamalar = '\n        '.join(uygulama(u) for u in uyg)
     sinav = next((x for x in v['programlar'] if x['kod'] == 'sinav'), None)
     ist = ''
     if istek:
@@ -116,9 +135,17 @@ def ana(v, istek):
       <p class="lead">Programınızdaki sürüm numarasını aşağıdaki listeyle karşılaştırın. Numaranız aynıysa programınız günceldir.</p>
     </div>
   </section>
+  <section class="band" id="uygulamalar">
+    <div class="wrap">
+      <div class="head"><h2>Uygulamalar</h2><p class="lead">Kullandığınız mağazanın satırına bakın. Mağazalar aynı sürümü farklı günlerde yayımlayabilir.</p></div>
+      <div class="sr-liste">
+        {uygulamalar}
+      </div>
+    </div>
+  </section>
   <section class="band alt" id="son-surumler">
     <div class="wrap">
-      <div class="head"><h2>Son sürümler</h2></div>
+      <div class="head"><h2>Kurum programları</h2></div>
       <div class="sr-liste" id="liste">
         {kartlar}
       </div>
@@ -160,8 +187,9 @@ def kabuk(dosya, baslik, aciklama, icerik):
 def main():
     v = json.loads((BURASI / 'surumler.json').read_text(encoding='utf-8'))
     istek = json.loads((BURASI / 'istekler.json').read_text(encoding='utf-8'))
-    kabuk('surumler.html', BASLIK, ACIKLAMA, ana(v, istek))
-    print('surumler.html', len(v['programlar']), 'program,', len(istek), 'istek')
+    uyg = json.loads((BURASI / 'surumler-uygulama.json').read_text(encoding='utf-8'))['uygulamalar']
+    kabuk('surumler.html', BASLIK, ACIKLAMA, ana(v, istek, uyg))
+    print('surumler.html', len(uyg), 'uygulama,', len(v['programlar']), 'program,', len(istek), 'istek')
 
 
 if __name__ == '__main__':
