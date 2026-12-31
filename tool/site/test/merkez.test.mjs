@@ -15,7 +15,7 @@ const p = (id) => P.find((x) => x.id === id);
 function kampanya(ek = {}) {
   const k = Object.assign(C.yeniKampanya(), {
     ad: 'Deneme', baglanti: 'https://www.sepetmix.com/', asil: [{ yol: 'x', en: 1280, boy: 720 }],
-    hedefler: { netice: ['ana_sayfa/kart', 'sinav/kart', 'ana_sayfa/serit'], sinav: ['hap/hap_kart'], kolluk: ['konu/kart'], site: ['index_ust'], sepetmix: ['vitrin', 'ust'], cook: ['34', '43', '19'] },
+    hedefler: { netice: ['ana_sayfa/kart', 'sinav/kart', 'ana_sayfa/serit'], sinav: ['hap/hap_kart'], kolluk: ['konu/kart'], berrak: ['ana_sayfa/kart', 'kutu/serit'], site: ['index_ust'], sepetmix: ['vitrin', 'ust'], cook: ['34', '43', '19'] },
   }, ek);
   for (const o of C.gerekenOlculer(k, P)) k.dosya[o] = [`reklam/site_merkez/${k.id}_${o}_0.jpg`, `reklam/site_merkez/${k.id}_${o}_1.jpg`];
   return k;
@@ -36,7 +36,7 @@ test('önerilen yerlerin hepsi gerçekten var ve kilitli değil', () => {
 });
 
 test('Türkçe reklam yalnız Türkiye hedefiyle gider', () => {
-  for (const id of ['netice', 'sinav', 'kolluk', 'site']) for (const r of C.kayitlar(kampanya(), p(id))) { assert.deepEqual(r.diller, ['tr']); assert.deepEqual(r.ulkeler, ['TR']); }
+  for (const id of ['netice', 'sinav', 'kolluk', 'berrak', 'site']) for (const r of C.kayitlar(kampanya(), p(id))) { assert.deepEqual(r.diller, ['tr']); assert.deepEqual(r.ulkeler, ['TR']); }
   const [y] = C.kayitlar(kampanya({ dil: 'yabanci', diller: ['en'] }), p('netice'));
   assert.deepEqual(y.diller, ['en']); assert.equal(y.ulkeler, undefined);
 });

@@ -1,6 +1,8 @@
 import 'package:file_picker/file_picker.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../ads/ad_slot.dart';
+import '../../ads/ads.dart';
 import '../../core/app_state.dart';
 import '../../core/format.dart';
 import '../../core/native.dart';
@@ -79,6 +81,7 @@ class _ReportPageState extends State<ReportPage> {
               ]),
             ),
         ]),
+      const AdSlot.card(AdPage.report),
     ]);
   }
 

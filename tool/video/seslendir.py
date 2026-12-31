@@ -102,6 +102,14 @@ def voice_id():
 
 
 def main(lang):
+    if '--berrak' in sys.argv:
+        # Netice Berrak tanıtım ve kullanım videoları (berrak/tool/tanitim/): yalnız Türkçe.
+        ayar = {'baglam': True, 'voice_settings': {'stability': 0.55, 'similarity_boost': 0.8, 'style': 0.15,
+                                                   'use_speaker_boost': True, 'speed': 0.97}}
+        for sahneler in json.load(open('berrak/tool/tanitim/senaryo.json', encoding='utf-8')).values():
+            produce(lang, [(f'berrak_{s["id"]}', s['metin'], f'build/berrak_ses/{s["id"]}.mp3') for s in sahneler],
+                    release='berrak-sesleri', check_credit=True, ayar=ayar)
+        return
     if '--sinav' in sys.argv:
         # Netice Sınav tanıtım videoları (tool/sinav_video/tanitim.py): kısa + bölüm bölüm.
         d = json.load(open(f'tool/sinav_video/senaryo_{lang}.json', encoding='utf-8'))

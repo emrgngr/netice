@@ -1,7 +1,7 @@
 """Uygulamalardaki reklam alanlarını Reklam Merkezi için web-sitesi/yonetim/alanlar.js'ye yazar.
 
-Kaynak tek yerdedir: lib/core/ads.dart (Netice) ve sinav/lib/ads/ads.dart (Netice Sınav, Netice Kolluk)
-içindeki AdPage ve AdPlacement listeleri. Uygulamaya yeni alan eklenince çalıştırın:
+Kaynak tek yerdedir: lib/core/ads.dart (Netice), sinav/lib/ads/ads.dart (Netice Sınav, Netice Kolluk)
+ve berrak/lib/ads/ads.dart (Netice Berrak) içindeki AdPage ve AdPlacement listeleri. Uygulamaya yeni alan eklenince çalıştırın:
 
     python3 tool/site/reklam_alanlari.py            # dosyayı yazar
     python3 tool/site/reklam_alanlari.py --denetle  # dosya güncel mi (değilse hata verir)
@@ -13,7 +13,7 @@ from pathlib import Path
 
 KOK = Path(__file__).resolve().parents[2]
 CIKTI = KOK / 'web-sitesi/yonetim/alanlar.js'
-KAYNAK = {'netice': 'lib/core/ads.dart', 'sinav': 'sinav/lib/ads/ads.dart'}
+KAYNAK = {'netice': 'lib/core/ads.dart', 'sinav': 'sinav/lib/ads/ads.dart', 'berrak': 'berrak/lib/ads/ads.dart'}
 BICIM = {'banner': 'serit', 'card': 'kart', 'fullscreen': 'tam_ekran', 'native': 'hap_kart'}
 METIN = r"'((?:[^'\\]|\\.)*)'"
 

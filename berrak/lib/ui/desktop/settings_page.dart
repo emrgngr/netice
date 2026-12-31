@@ -62,6 +62,16 @@ class _SettingsPageState extends State<SettingsPage> {
                   s.savePrefs();
                 }),
             ]),
+            const SizedBox(height: 18),
+            Text('Açılış animasyonu', style: ts(14, c.sub, FontWeight.w700)),
+            const SizedBox(height: 8),
+            Wrap(spacing: 8, runSpacing: 8, children: [
+              for (final e in const {true: 'Göster', false: 'Gösterme'}.entries)
+                Choice(e.value, s.prefs.splash == e.key, () {
+                  s.prefs.splash = e.key;
+                  s.savePrefs();
+                }),
+            ]),
           ]),
         ),
         Panel(
@@ -105,6 +115,8 @@ class _SettingsPageState extends State<SettingsPage> {
                 ]),
               ),
             const SizedBox(height: 8),
+            Text(privacyNote, style: ts(13, c.sub)),
+            const SizedBox(height: 10),
             Text('$appName $appVersion · $appSite', style: ts(12.5, c.sub)),
           ]),
         ),

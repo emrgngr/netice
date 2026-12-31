@@ -1,6 +1,6 @@
 /* Reklam Merkezi — tek yerden bütün projelere reklam.
  *
- * GitHub'daki listeler (Netice, Sınav, Kolluk, site, SepetMix) yayın anahtarıyla doğrudan güncellenir;
+ * GitHub'daki listeler (Netice, Sınav, Kolluk, Berrak, site, SepetMix) yayın anahtarıyla doğrudan güncellenir;
  * Çook Tatlı Hayat'ın kendi yönetim ucuna sitemizin sunucusu üzerinden gidilir (_worker.js /yonetim-cook).
  * Kampanyanın kendisi `reklamlar` dalında reklam/merkez.json, dosyaları reklam/site_merkez/ içindedir.
  * Kurallar (hangi projeye hangi kayıt yazılır): merkez-cekirdek.js.
@@ -17,6 +17,7 @@
     ['netice', 'Netice Optik', 'https://www.neticeoptik.com/'],
     ['sinav', 'Netice Sınav', 'https://www.neticeoptik.com/netice-sinav'],
     ['kolluk', 'Netice Kolluk', 'https://www.neticeoptik.com/netice-kolluk'],
+    ['berrak', 'Netice Berrak', 'https://www.neticeoptik.com/'],
     ['sepetmix', 'SepetMix', 'https://www.sepetmix.com/'],
     ['cook', 'Çook Tatlı Hayat', 'https://play.google.com/store/apps/details?id=co.median.android.yeexkkp'],
     ['', 'Başka bir marka', ''],
@@ -1188,7 +1189,7 @@
   }
   function yukle() {
     var hata = function () {};
-    var isler = [izinBak(C.DEPO).then(function (ok) { ['netice', 'sinav', 'kolluk', 'site'].forEach(function (x) { S.izin[x] = ok; }); }), izinBak('emrgngr/sepetmix-ios').then(function (ok) { S.izin.sepetmix = ok; })];
+    var isler = [izinBak(C.DEPO).then(function (ok) { ['netice', 'sinav', 'kolluk', 'berrak', 'site'].forEach(function (x) { S.izin[x] = ok; }); }), izinBak('emrgngr/sepetmix-ios').then(function (ok) { S.izin.sepetmix = ok; })];
     PROJELER.forEach(function (p) { if (p.dosya) isler.push(dosyaOku(p.depo, p.dosya).then(function (d) { S.listeler[p.id] = d.veri; }).catch(hata)); });
     isler.push(cookListe().catch(hata).then(function () { S.izin.cook = !!S.cookJeton; if (S.cookJeton) return cook('istatistik', { gun: 30 }).then(function (j) { (j.istatistik || []).forEach(function (x) { S.cookOzet[x.id] = x; }); }).catch(hata); }));
     isler.push(fetch(SAYAC + '/ozet?gun=1100', { headers: { Authorization: 'Bearer ' + S.anahtar } }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { S.ozet = j.reklamlar || {}; }).catch(hata));

@@ -4,6 +4,7 @@
 Kaynaklar (yalnız var olanlar işlenir, ötekilerin yayındaki hâli kalır):
   build/screenshots/yer/   flutter test tool/reklam_yerleri_test.dart [--dart-define=PHONE=true]
   sinav/build/yer/         sinav/ içinde aynı test [--dart-define=NETICE_APP=kolluk]
+  berrak/build/yer/        berrak/ içinde aynı test (telefon ve bilgisayar birlikte)
   build/yer_cook/          node tool/site/cook_yerleri.mjs <tel|pc>
 Reklam yeri eklenince ya da sayfa tasarımı değişince yeniden çalıştırın.
 """
@@ -20,7 +21,7 @@ def main():
     CIKTI.mkdir(exist_ok=True)
     dizin = CIKTI / 'index.js'
     veri = json.loads(re.search(r'= (\{.*\});', dizin.read_text(), re.S).group(1)) if dizin.exists() else {}
-    for kaynak in ('build/screenshots/yer', 'sinav/build/yer', 'build/yer_cook'):
+    for kaynak in ('build/screenshots/yer', 'sinav/build/yer', 'berrak/build/yer', 'build/yer_cook'):
         for j in sorted((KOK / kaynak).glob('*_*.json')):
             proje, cihaz = j.stem.rsplit('_', 1)
             for anahtar, yer in json.loads(j.read_text()).items():

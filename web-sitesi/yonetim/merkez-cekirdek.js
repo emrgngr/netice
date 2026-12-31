@@ -146,6 +146,8 @@
         alanlar: uygulamaAlanlari(uyg.sinav, SERIT_KILIDI), onerilen: ['ana_sayfa/kart', 'konu/kart', 'sonuc/kart', 'hap/hap_kart'], sure: 'en geç 1 saat', video: 40 },
       { id: 'kolluk', ad: 'Netice Kolluk', kisa: 'Uygulama ve bilgisayar programı', kod: 'k', tip: 'uygulama', renk: '#1E3A5F', logo: 'logo/kolluk.webp', depo: DEPO, dosya: 'reklam/kolluk_reklamlar.json',
         alanlar: uygulamaAlanlari(uyg.sinav, SERIT_KILIDI).map(function (a) { var y = KOLLUK_YERLERI[a.id]; return y ? Object.assign(a, { ad: y[0], aciklama: y[1] }) : a; }), onerilen: ['konu/kart', 'sonuc/kart', 'profil/kart', 'hap/hap_kart'], sure: 'en geç 1 saat', video: 40 },
+      { id: 'berrak', ad: 'Netice Berrak', kisa: 'Temizlik uygulaması ve programı', kod: 'b', tip: 'uygulama', renk: '#0E7490', logo: 'logo/berrak.webp', depo: DEPO, dosya: 'reklam/berrak_reklamlar.json',
+        alanlar: uygulamaAlanlari(uyg.berrak), onerilen: ['ana_sayfa/kart', 'onbellek/kart', 'rapor/kart', 'ana_sayfa/serit'], sure: 'en geç 1 saat', video: 40 },
       { id: 'site', ad: 'neticeoptik.com', kisa: 'Web sitesi', kod: 'w', tip: 'site', renk: '#B45309', logo: '/img/logo.png', genis: true, depo: DEPO, dosya: 'reklam/site_reklamlar.json',
         alanlar: (site || []).filter(function (a) { return SITEDE_YOK.indexOf(a.id) < 0; }).map(function (a) { return { id: a.id, bicim: a.bicim, ad: a.sayfaAd + ' · ' + a.konumAd, aciklama: a.aciklama, olcu: BICIM_OLCU[a.bicim], kilit: '' }; }),
         onerilen: ['index_ust', 'index_alt', 'ozellikler_ust', 'indir_ust'], sure: 'en geç 5 dakika', video: 20 },
@@ -171,7 +173,7 @@
   }
   /** Listedeki kayıt Reklam Merkezi'nden mi geldi? Öyleyse kampanya kimliği. */
   function kampanyaKimligi(id) {
-    var m = /^(om[a-z0-9]{10})[nskwp][a-z]$/.exec(String(id || ''));
+    var m = /^(om[a-z0-9]{10})[nskbwp][a-z]$/.exec(String(id || ''));
     return m ? m[1] : null;
   }
 

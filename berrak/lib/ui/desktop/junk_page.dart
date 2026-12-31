@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../ads/ad_slot.dart';
+import '../../ads/ads.dart';
 import '../../core/app_state.dart';
 import '../../core/format.dart';
 import '../../core/junk.dart';
@@ -65,8 +67,10 @@ class JunkPage extends StatelessWidget {
               'Tarama birkaç saniye sürer ve hiçbir şeyi silmez.',
               action: FilledButton.icon(
                   onPressed: s.scanJunk, icon: const Icon(Icons.search_rounded), label: const Text('Taramayı başlat'))),
-        if (j != null && j.isEmpty)
+        if (j != null && j.isEmpty) ...[
           const EmptyNote('geri', Icons.check_circle_rounded, 'Tertemiz', 'Temizlenecek önbellek dosyası yok.'),
+          const AdSlot.card(AdPage.junk),
+        ],
         if (j != null && j.isNotEmpty)
           CardGrid(minWidth: 330, maxColumns: 3, children: [for (final x in j) _card(context, x)]),
       ],
