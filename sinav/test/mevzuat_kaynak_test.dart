@@ -4,7 +4,11 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:netice_sinav/core/content.dart';
+import 'package:netice_sinav/core/flavor.dart';
+import 'package:netice_sinav/core/mevzuat_degisiklik.dart';
 import 'package:netice_sinav/core/mevzuat_kaynak.dart';
+import 'package:netice_sinav/core/progress.dart';
+import 'package:netice_sinav/ui/scope.dart';
 import 'package:netice_sinav/ui/mevzuat_screen.dart';
 import 'package:netice_sinav/ui/theme.dart';
 
@@ -95,5 +99,56 @@ void main() {
     ));
     expect(find.textContaining('mevzuat.gov.tr'), findsOneWidget);
     expect(find.textContaining('KTK'), findsOneWidget);
+  });
+
+  test('gözden geçirilen konularda uyarı kalkar, yeni değişiklikte yine çıkar', () {
+    // 29–30 Aralık 2026'da görülen değişiklikler; dersler 31 Aralık'ta düzeltildi.
+    final d = parseIzleme({
+      'arama': {'son_degisim': '2026-12-29'},
+      'msu_harp_yon': {'son_degisim': '2026-12-29'},
+      'jsga': {'son_degisim': '2026-12-30'},
+    });
+    for (final t in ['km_arama', 'km_harp_okullari', 'km_jsga']) {
+      expect(konuGuncellik(t, d)!.guncellenmeli, isFalse, reason: t);
+    }
+    expect(konuGuncellik('km_arama', d)!.metinTarihi, DateTime(2026, 12, 31));
+    expect(konuGuncellik('km_arama', parseIzleme({'arama': {'son_degisim': '2027-02-01'}}))!.guncellenmeli, isTrue);
+  });
+
+  testWidgets('Değişti uyarısı: güncelleme ve değişikliği okuma düğmeleri', (tester) async {
+    addTearDown(() => DegisiklikService.instance.debugSet(null));
+    MevzuatIzleme.instance.debugSet({
+      'arama': {'son_kontrol': '2027-02-02', 'son_degisim': '2027-02-01'},
+    });
+    DegisiklikService.instance.debugSet({
+      'degisiklikler': [
+        {
+          'id': 'yeni', 'tespit': '2027-02-01', 'baslik': 'Arama yönetmeliği değişti',
+          'uygulamalar': [AppFlavor.feedName], 'konular': ['km_arama'],
+        },
+      ],
+    });
+    await tester.binding.setSurfaceSize(const Size(360, 700));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+    await tester.pumpWidget(ProgressScope(
+      progress: Progress(),
+      child: MaterialApp(
+        theme: buildTheme(SinavColors.day),
+        home: const Scaffold(body: Padding(padding: EdgeInsets.all(16), child: KonuGuncellikSatiri(topicId: 'km_arama'))),
+      ),
+    ));
+    await tester.pump();
+    expect(find.text('Adlî ve Önleme Aramaları Yönetmeliği değişti. Güncel içerik yeni sürümle gelir.'), findsOneWidget);
+    expect(find.text('Uygulamayı güncelle'), findsOneWidget);
+    await tester.tap(find.text('Değişikliği oku'));
+    await tester.pumpAndSettle();
+    expect(find.text('Arama yönetmeliği değişti'), findsOneWidget);
+    // Duyurusu olmayan değişiklikte resmî metne götürür.
+    DegisiklikService.instance.debugSet({'degisiklikler': []});
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.text('Değişikliği oku'), findsNothing);
+    expect(find.text('Resmî metni aç'), findsOneWidget);
+    expect(tester.takeException(), isNull);
   });
 }

@@ -2,8 +2,11 @@ import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../core/content.dart';
+import '../core/mevzuat_degisiklik.dart';
 import '../core/mevzuat_kaynak.dart';
+import '../core/updates.dart';
 import '../l10n/l10n.dart';
+import 'mevzuat_degisiklik_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -172,7 +175,8 @@ class MevzuatLinkChip extends StatelessWidget {
 }
 
 /// Konunun altında güncellik satırı: "Resmî metne göre güncellendi: tarih",
-/// haftalık son kontrol ve mevzuat sonradan değiştiyse uyarı.
+/// son kontrol; mevzuat sonradan değiştiyse uyarı, uygulamayı güncelleme ve
+/// değişikliği okuma düğmeleri.
 class KonuGuncellikSatiri extends StatefulWidget {
   final String topicId;
   const KonuGuncellikSatiri({super.key, required this.topicId});
@@ -186,13 +190,14 @@ class _KonuGuncellikSatiriState extends State<KonuGuncellikSatiri> {
   void initState() {
     super.initState();
     MevzuatIzleme.instance.load();
+    DegisiklikService.instance.load();
   }
 
   @override
   Widget build(BuildContext context) {
     final c = context.c;
     return ListenableBuilder(
-      listenable: MevzuatIzleme.instance,
+      listenable: Listenable.merge([MevzuatIzleme.instance, DegisiklikService.instance]),
       builder: (context, _) {
         final g = konuGuncellik(widget.topicId, MevzuatIzleme.instance.durum);
         if (g == null) return const SizedBox.shrink();
@@ -211,24 +216,65 @@ class _KonuGuncellikSatiriState extends State<KonuGuncellikSatiri> {
           ]),
           if (g.guncellenmeli) ...[
             const SizedBox(height: 8),
-            Container(
-              padding: const EdgeInsets.all(12),
-              decoration: BoxDecoration(color: const Color(0xFFB45309), borderRadius: BorderRadius.circular(14)),
-              child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                const Icon(Icons.update_rounded, color: Colors.white, size: 20),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    tr('Güncellenmesi gerekiyor: {0} bu konu yazıldıktan sonra değişti. Resmî metni kontrol edin; konu ve sorular gözden geçiriliyor.',
-                        [g.degisenler.map((k) => k.ad).join(', ')]),
-                    style: const TextStyle(color: Colors.white, fontSize: 13, height: 1.35, fontWeight: FontWeight.w600),
-                  ),
-                ),
-              ]),
-            ),
+            _DegistiUyarisi(topicId: widget.topicId, guncellik: g),
           ],
         ]);
       },
+    );
+  }
+}
+
+/// "Bu mevzuat değişti" uyarısı: okura iş yüklemez, güncellemeye ve
+/// değişikliğin kendisine götürür.
+class _DegistiUyarisi extends StatelessWidget {
+  final String topicId;
+  final KonuGuncellik guncellik;
+  const _DegistiUyarisi({required this.topicId, required this.guncellik});
+
+  static const _zemin = Color(0xFFB45309);
+
+  @override
+  Widget build(BuildContext context) {
+    final kanunlar = guncellik.degisenler;
+    final kanun = kanunlar.first;
+    final degisiklik = DegisiklikService.instance.konununSonu(topicId, kanun.metinGunu!);
+    const kalin = TextStyle(fontWeight: FontWeight.w700);
+    return Container(
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(color: _zemin, borderRadius: BorderRadius.circular(14)),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          const Icon(Icons.update_rounded, color: Colors.white, size: 20),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Text(
+              tr('{0} değişti. Güncel içerik yeni sürümle gelir.', [kanunlar.map((k) => k.ad).join(', ')]),
+              style: const TextStyle(color: Colors.white, fontSize: 13, height: 1.35, fontWeight: FontWeight.w600),
+            ),
+          ),
+        ]),
+        const SizedBox(height: 10),
+        Wrap(spacing: 8, runSpacing: 8, children: [
+          FilledButton.icon(
+            style: FilledButton.styleFrom(
+                backgroundColor: Colors.white, foregroundColor: _zemin, minimumSize: const Size(48, 44), shape: const StadiumBorder()),
+            onPressed: UpdateService.instance.startUpdate,
+            icon: const Icon(Icons.system_update_rounded, size: 18),
+            label: Text(tr('Uygulamayı güncelle'), style: kalin),
+          ),
+          OutlinedButton.icon(
+            style: OutlinedButton.styleFrom(
+                foregroundColor: Colors.white,
+                backgroundColor: Colors.transparent,
+                side: const BorderSide(color: Colors.white),
+                minimumSize: const Size(48, 44),
+                shape: const StadiumBorder()),
+            onPressed: () => degisiklik == null ? openKanun(kanun) : MevzuatDegisiklikEkrani.open(context, degisiklik),
+            icon: Icon(degisiklik == null ? Icons.open_in_new_rounded : Icons.article_outlined, size: 18),
+            label: Text(degisiklik == null ? tr('Resmî metni aç') : tr('Değişikliği oku'), style: kalin),
+          ),
+        ]),
+      ]),
     );
   }
 }

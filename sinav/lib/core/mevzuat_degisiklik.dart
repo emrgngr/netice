@@ -157,6 +157,10 @@ class DegisiklikService extends ChangeNotifier {
 
   MevzuatDegisikligi? bul(String id) => liste.where((d) => d.id == id).firstOrNull;
 
+  /// Konunun [sonra] gününden sonraki en yeni değişikliği (liste en yeniden eskiye sıralı).
+  MevzuatDegisikligi? konununSonu(String konu, DateTime sonra) =>
+      liste.where((d) => d.konular.contains(konu) && (d.tarih?.isAfter(sonra) ?? false)).firstOrNull;
+
   /// Kullanıcının çalıştığı konular: Kolluk'ta görevinin ilerleme yolu (başka
   /// teşkilatın kanunu gösterilmez), Sınav'da seçtiği sınavların müfredatı.
   static Set<String> konularim(Progress p) {
