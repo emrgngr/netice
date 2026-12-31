@@ -4511,21 +4511,21 @@
 "konu": "km_harp_okullari",
 "alan": "Askerî",
 "terim": "Başarı harfi ağırlığı",
-"tanim": "AA = 4,000, BA = 3,500, BB = 3,000, CB = 2,500, CC = 2,000, DC = 1,500, DD = 1,000, FF=0 olmak üzere, her dersin başarı puanının hesaplanmasında kullanılan çarpanı ifade eder.",
+"tanim": "AA = 4,000, BA = 3,500, BB = 3,000, CB = 2,500, CC = 2,000, DC = 1,500, DD = 1,000, F=0 ve G=0 (Girmedi) olmak üzere, her dersin başarı puanının hesaplanmasında kullanılan çarpanı ifade eder.",
 "dayanak": "MSÜ Harp Okulları Yön. m. 4"
 },
 {
 "konu": "km_harp_okullari",
 "alan": "Askerî",
 "terim": "Başarı harfi not aralıkları",
-"tanim": "Alınan notların hangi harflere tekabül edeceğini belirlemek üzere öğretim kurulu tarafından kredili ve yönetim kurulu tarafından katsayılı dersler için kararlaştırılan not aralıkları olup, geçme taban notundan yüz tam nota kadar alınacak notların, sayısal eşitlik aranmaksızın başarı harflerinin tanımladığı not aralıklarına göre sekiz aralığa bölünerek belirlenen aralıkları ifade eder.",
+"tanim": "Alınan notların hangi harflere tekabül edeceğini belirlemek üzere öğretim kurulu tarafından kredili bir ders ve yönetim kurulu tarafından askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetler için kararlaştırılan not aralıkları olup, geçme taban notundan yüz tam nota kadar alınacak notların, sayısal eşitlik aranmaksızın başarı harflerinin tanımladığı not aralıklarına göre sekiz aralığa bölünerek belirlenen aralıkları ifade eder.",
 "dayanak": "MSÜ Harp Okulları Yön. m. 4"
 },
 {
 "konu": "km_harp_okullari",
 "alan": "Askerî",
 "terim": "Başarı harfleri",
-"tanim": "Kredili veya katsayılı bir derste geçme taban notu altında kalan notlara FF, geçme taban notuna DD, geçme taban notu üzerinde kalan notlara başarı harfi not aralıklarına göre DC, CC, CB, BB, BA ve AA olarak verilen harfleri ifade eder.",
+"tanim": "Kredili bir ders veya askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetlerde mazereti nedeniyle sınava girmeyen öğrencilere G (Girmedi), geçme taban notu altında kalan notlara F, geçme taban notuna DD, geçme taban notu üzerinde kalan notlara başarı harfi not aralıklarına göre DC, CC, CB, BB, BA ve AA olarak verilen harfleri ifade eder.",
 "dayanak": "MSÜ Harp Okulları Yön. m. 4"
 },
 {
@@ -4553,7 +4553,7 @@
 "konu": "km_harp_okullari",
 "alan": "Askerî",
 "terim": "Geçme taban notu",
-"tanim": "Öğretim kurulu tarafından kredili ve yönetim kurulunca katsayılı her ders için ayrı ayrı belirlenen, bir dersten başarılı olabilmek için alınması gereken asgari notu ifade eden ve DD başarı harfi ile gösterilen notu ifade eder.",
+"tanim": "Öğretim kurulu tarafından kredili bir ders ve yönetim kurulunca askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetler için ayrı ayrı belirlenen, bir dersten başarılı olabilmek için alınması gereken asgari notu ifade eden ve DD başarı harfi ile gösterilen notu ifade eder.",
 "dayanak": "MSÜ Harp Okulları Yön. m. 4"
 },
 {
@@ -4616,7 +4616,7 @@
 "konu": "km_harp_okullari",
 "alan": "Askerî",
 "terim": "Katsayı",
-"tanim": "Bir eğitim ve öğretim yılı içerisinde askerî ve mesleki eğitimler ile beden eğitimi derslerinin; staj ve deniz/hava platformları kullanmaya yönelik eğitimler dâhil olmak üzere tatbiki eğitimlerin; liderlik, komutanlık ve disiplin gibi subaylık davranış ve becerilerinin her birinin notunun ağırlık değerini ifade eder.",
+"tanim": "Askerî ve mesleki eğitimler, beden eğitimi ve diğer tatbiki eğitim faaliyetleri ile subaylık anlayışını ölçen faaliyetlerin her birinin notunun ağırlık değerini ifade eder.",
 "dayanak": "MSÜ Harp Okulları Yön. m. 4"
 },
 {
@@ -4715,6 +4715,13 @@
 "alan": "Askerî",
 "terim": "Yönetim kurulu",
 "tanim": "Kara, Deniz, Hava Harp Okulu Yönetim Kurulunu ifade eder.",
+"dayanak": "MSÜ Harp Okulları Yön. m. 4"
+},
+{
+"konu": "km_harp_okullari",
+"alan": "Askerî",
+"terim": "Subaylık anlayışını ölçen faaliyetler",
+"tanim": "Harp okulu öğrencilerinin disiplin durumlarını, liderlik ve komutanlık eğitimini ve uygulandığı takdirde staj eğitimini ifade eder.",
 "dayanak": "MSÜ Harp Okulları Yön. m. 4"
 },
 {
@@ -5708,7 +5715,7 @@
 "konu": "km_cik_yonetmelik",
 "alan": "Kamu düzeni",
 "terim": "Koşullu salıverilme",
-"tanim": "Hükümlülerin, haklarında verilen hürriyeti bağlayıcı cezaların mevzuatta belirtilen kısmını ceza infaz kurumları veya denetimli serbestlik müdürlüklerinde iyi hâlli olarak geçirdikten sonra mahkeme kararı ile salıverilmelerini ifade eder.",
+"tanim": "Hükümlülerin, haklarında verilen hürriyeti bağlayıcı cezaların mevzuatta belirtilen kısmını ceza infaz kurumlarında iyi hâlli olarak veya denetimli serbestlik müdürlüklerinde yükümlülüklerinin gereklerine ve denetim planına uygun olarak geçirdikten sonra infaz hâkimliği kararı ile salıverilmelerini ifade eder.",
 "dayanak": "Açık CİK Yön. m. 4"
 }
 ]

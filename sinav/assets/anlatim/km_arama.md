@@ -143,9 +143,9 @@ E) Tabancayı ev sahibine teslim etmelidir.
 - **Baro başkanı veya onu temsil eden avukat** hazır bulundurulur.
 - Avukat, baro başkanı veya temsilcisi el konulan şeyin **avukat-müvekkil ilişkisine** ait olduğunu ileri sürerse şey **ayrı zarf veya pakete** konulup **mühürlenir**; soruşturmada **sulh ceza hâkimi**, kovuşturmada hâkim veya mahkeme **24 saat içinde** karar verir. Meslekî ilişkiye ait olduğu anlaşılırsa **derhal iade** edilir ve tutanaklar ortadan kaldırılır.
 
-### Askerî mahal (m. 14)
+### Askerî mahal (m. 14–15)
 
-Askerî mahallerde arama **Cumhuriyet savcısının talep ve katılımı** ile **askerî makamlar** tarafından yapılır.
+15 Aralık 2026 değişikliğiyle Yönetmelik, CMK m. 119/5 ve 127/6 ile aynı kurala kavuşmuştur. Askerî mahallerde **arama** ve **el koyma**, **Cumhuriyet savcısının nezaretinde**, **askerî makamların katılımıyla adlî kolluk görevlileri** tarafından yapılır. Gecikmesinde sakınca bulunan hâllerde savcının **yazılı emriyle** de yine askerî makamların katılımıyla adlî kolluk işlem yapabilir. Eski metindeki "askerî makamlar tarafından" ifadesi artık yoktur.
 
 ### Belge ve kâğıtlar (m. 16)
 
@@ -153,7 +153,7 @@ Belge ve kâğıtları **inceleme yetkisi Cumhuriyet savcısı ve hâkime** aitt
 
 ### Bilgisayar (m. 17)
 
-Bilgisayarda arama ve kopyalamaya ilişkin hâkim kararı fıkrasının yürütmesi **Danıştay İDDK'nın 23.01.2025 tarihli kararıyla durdurulmuştur**; uygulamada **CMK m. 134** esas alınır. Şifre çözülemezse cihaza el konulabilir, çözüm ve kopyalama bitince **gecikmeden iade** edilir. El koyma sırasında **tüm verilerin yedeği** alınır ve yedekten bir kopya **şüpheliye veya vekiline** verilir; bu husus tutanağa geçirilir. El koymaksızın da verilerin kopyası alınabilir.
+Bilgisayarda arama ve kopyalamayı düzenleyen birinci fıkra **15 Aralık 2026'da yenilenmiştir**; kural artık **CMK m. 134** ile uyumludur. **Somut delillere dayanan kuvvetli şüphe** ve **başka surette delil elde edilememesi** gerekir. Kararı **hâkim**, gecikmesinde sakınca bulunan hâllerde **Cumhuriyet savcısı** verir. Savcının kararı **24 saat** içinde hâkim onayına sunulur, hâkim de en geç **24 saat** içinde karar verir. Süre dolar veya hâkim aksine karar verirse kopyalar ve çözülen metinler **derhâl imha edilir**. Şifre çözülemezse cihaza el konulabilir, çözüm ve kopyalama bitince **gecikmeden iade** edilir. El koyma sırasında **tüm verilerin yedeği** alınır ve yedekten bir kopya **şüpheliye veya vekiline** verilir; bu husus tutanağa geçirilir. El koymaksızın da verilerin kopyası alınabilir.
 
 :::ornek Örnek 4 — Avukat bürosu
 Bir avukatın bürosunda yapılacak aramayla ilgili aşağıdakilerden hangisi yanlıştır?
@@ -333,9 +333,9 @@ E) Aramanın mümkün olan en kısa sürede bitirilmesi
 | Önleme araması | Hâkim → **mülki amir** yazılı; konut, yerleşim yeri, özel işyerinde **yapılamaz** |
 | Kararsız el koyma | **24 saat** hâkim onayına; **48 saat** içinde karar yoksa kalkar |
 | Avukat bürosu | **Mahkeme kararı + savcı + baro temsilcisi**; itirazda mühür, 24 saatte karar |
-| Askerî mahal | Savcının talep ve katılımı, **askerî makamlar** |
+| Askerî mahal | **Savcı nezaretinde**, askerî makamların katılımıyla **adlî kolluk** |
 | Belge inceleme | **Savcı ve hâkim**; kolluk bakar ve mühürler |
-| Bilgisayar | Tüm verilerin **yedeği**, kopya şüpheliye |
+| Bilgisayar | **Hâkim**; acelede savcı (24 saatte onaya), tüm verilerin **yedeği**, kopya şüpheliye |
 | Üniversite | **Rektör**, acelede **dekan** talebi |
 | Dernek | Hâkim veya mülki amir yazılı emri; 24/48 saat |
 | Durdurma | **"Umma"** derecesinde makul şüphe; kimlik dışı sorulara cevap zorunlu değil |
@@ -353,9 +353,9 @@ E) Aramanın mümkün olan en kısa sürede bitirilmesi
 - **Yer soruları:** Kolluk amiri emriyle yapılamayan yerler (konut, işyeri, kapalı alan) ile önleme aramasının yapılamayacağı yerler (konut, yerleşim yeri, kamuya açık olmayan özel işyeri) birbirine benzer; dikkatle ayırın.
 - **Süre soruları:** 24/48 saat el koyma, gece vakti hesabı, nöbetçi savcının 24 saati.
 - **Usul soruları:** Aynı cinsiyet kuralı, başka yere götürme yasağı (üstte var, araçta istisnası var), giysi çıkartma sırası, kasanın açtırılması.
-- **İptal ve yürütmeyi durdurma:** "İlgilinin rızası", yakalama kararlı kişinin konutunda kararsız arama ve bilgisayar araması fıkraları Danıştay kararlarından etkilenmiştir; eski kaynaklara dikkat edin.
+- **İptal ve yürütmeyi durdurma:** "İlgilinin rızası", yakalama kararlı kişinin konutunda kararsız arama ve bilgisayar araması fıkraları Danıştay kararlarından etkilenmiştir; bilgisayar araması fıkrası 15.12.2026'da yeniden yazılmıştır, eski kaynaklara dikkat edin.
 - **PVSK ile birlikte:** Durdurma ve kontrol hükümleri PVSK m. 4/A ile, önleme araması PVSK m. 9 ile birlikte sorulur.
 
 :::dayanak Kaynak ve dayanak
-Adlî ve Önleme Aramaları Yönetmeliği (RG 01.06.2005/25832; 29.04.2016/29698 değişikliği dahil), mevzuat.gov.tr'deki güncel metin (12.12.2026 tarihli resmî metin esas alınmıştır; Danıştay'ın 13.03.2007 tarihli iptal kararı ve Danıştay İDDK'nın 23.01.2025 tarihli yürütmeyi durdurma kararı işlenmiştir). İlgili: Anayasa m. 20–21; 5271 sayılı CMK m. 116–134; 2559 sayılı PVSK m. 4/A, 9; 5188 sayılı Kanun m. 7; 5253 sayılı Dernekler Kanunu m. 20.
+Adlî ve Önleme Aramaları Yönetmeliği (RG 01.06.2005/25832; 29.04.2016/29698 ve 15.12.2026/33461 değişiklikleri dahil), mevzuat.gov.tr'deki güncel metin (Danıştay'ın 13.03.2007 tarihli iptal kararı işlenmiştir). İlgili: Anayasa m. 20–21; 5271 sayılı CMK m. 116–134; 2559 sayılı PVSK m. 4/A, 9; 5188 sayılı Kanun m. 7; 5253 sayılı Dernekler Kanunu m. 20.
 :::

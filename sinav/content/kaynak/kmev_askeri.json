@@ -33345,7 +33345,7 @@
     ],
     [
      "Yönetmelik: giriş, devam ve disiplin",
-     "Giriş şartları arasında Türk vatandaşı olmak, lise diploması, askerî okullardan çıkarılmamış olmak, belirli suçlardan hüküm veya HAGB bulunmamak, evli, hamile, çocuklu olmamak ve daha önce evlenmemiş olmak, on sekiz yaşından küçükse kanuni temsilci göstermek, Kara ve Deniz Harp Okulu için 'Askerî Öğrenci Olur', Hava Harp Okulu için ayrıca 'Uçucu Yetiştirmeye Elverişlidir' raporu, sınav, fiziki yeterlilik ve mülakatta başarı, yüklenme ve kefalet senedi, silah taşımaya engel olmamak, terör örgütüyle irtibatsızlık ve olumlu güvenlik soruşturması vardır. Fiilen yapılan derslere toplam 300 ders saati veya fazla katılmayan öğrenci o yıl başarısız sayılır. İkinci kez kopya, evlenme, uyuşturucu, ticaret, altı günden fazla izinsiz uzaklaşma gibi hâllerde disiplin kurulu kararıyla çıkarılır; geçici uzaklaştırma Rektör onayıyla 15 iş gününe kadardır. Sağlık nedeniyle iki yıldan fazla sınıf kaybeden çıkarılır."
+     "Giriş şartları arasında Türk vatandaşı olmak, lise diploması, askerî okullardan çıkarılmamış olmak, belirli suçlardan hüküm veya HAGB bulunmamak, evli, hamile, çocuklu olmamak ve daha önce evlenmemiş olmak, on sekiz yaşından küçükse kanuni temsilci göstermek, Kara ve Deniz Harp Okulu için 'Askerî Öğrenci Olur', Hava Harp Okulu için ayrıca 'Uçucu Yetiştirmeye Elverişlidir' raporu, sınav, fiziki yeterlilik ve mülakatta başarı, yüklenme ve kefalet senedi, silah taşımaya engel olmamak, terör örgütüyle irtibatsızlık ve olumlu güvenlik soruşturması vardır. Bir yarıyılda fiilen yapılan akademik derslerin, askerî eğitimlerin veya beden eğitimi derslerinin üçte birine ya da fazlasına katılmayan öğrenci o yıl başarısız sayılır; her biri ayrı değerlendirilir (RG 16.12.2026). İkinci kez kopya, evlenme, uyuşturucu, ticaret, altı günden fazla izinsiz uzaklaşma gibi hâllerde disiplin kurulu kararıyla çıkarılır; geçici uzaklaştırma Rektör onayıyla 15 iş gününe kadardır. Sağlık nedeniyle iki yıldan fazla sınıf kaybeden çıkarılır."
     ]
    ],
    "mustKnow": [
@@ -33361,7 +33361,7 @@
     "Mezunlar muvazzaf teğmen nasbedilir (m. 37).",
     "Sağlık dışı nedenle çıkarılanlardan masraflar yasal faiziyle 2 katı tahsil edilir (m. 38).",
     "Çıkarılanların kimlikleri emniyet makamlarına ve askerlik şubelerine bildirilir (m. 38).",
-    "Devamsızlık sınırı yılda 300 ders saati (Yön. m. 35).",
+    "Devamsızlık sınırı: bir yarıyılda akademik derslerin, askerî eğitimlerin veya beden eğitiminin üçte biri; her biri ayrı değerlendirilir (Yön. m. 35).",
     "Altı günden fazla izinsiz uzaklaşma disiplinle çıkarılma sebebidir (Yön. m. 53)."
    ],
    "haps": [
@@ -33422,7 +33422,7 @@
     },
     {
      "f": "Devamsızlık",
-     "b": "Yılda toplam 300 ders saati (izinli etkinlikte 330); tatbikî eğitimin üçte biri (Yön. m. 35).",
+     "b": "Bir yarıyılda akademik dersler, askerî eğitimler ve beden eğitimi derslerinden herhangi birinin üçte biri; dekan izinli etkinlikte süreye 20 ders saatine kadar eklenebilir. Tatbikî eğitimde de sınır üçte birdir (Yön. m. 35).",
      "hot": false
     }
    ],
@@ -33736,16 +33736,16 @@
      "k": "MSÜ Harp Okulları Yön. m. 30"
     },
     {
-     "q": "Yönetmeliğe göre bir eğitim-öğretim yılında fiilen yapılan derslere toplam en az kaç ders saati katılmayan öğrenci o yıl başarısız sayılır?",
+     "q": "Yönetmeliğe göre bir yarıyılda fiilen yapılan akademik derslerin en az ne kadarına katılmayan öğrenci o yıl başarısız sayılır?",
      "o": [
-      "100",
-      "200",
-      "300",
-      "330",
-      "400"
+      "Beşte birine",
+      "Dörtte birine",
+      "Üçte birine",
+      "Yarısına",
+      "Üçte ikisine"
      ],
      "a": 2,
-     "e": "Yönetmelik m. 35/2-a: Toplam 300 ders saati veya fazla süre derslere katılamayan öğrenci başarısız sayılır; dekan izniyle etkinliklere katılanlar için sınır 330 saattir.",
+     "e": "Yönetmelik m. 35/2-a (16.12.2026 değişikliği): Bir yarıyılda fiilen yapılan akademik dersler, askerî eğitimler ve beden eğitimi derslerinden, her biri ayrı değerlendirilmek üzere, üçte birine veya fazlasına katılmayan öğrenci başarısız sayılır.",
      "l": 3,
      "k": "MSÜ Harp Okulları Yön. m. 35"
     },
@@ -33904,7 +33904,7 @@
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 30"
     },
     {
-     "q": "Kara Harp Okulu öğrencisi Tuna, bir eğitim-öğretim yılında fiilen yapılan derslerin toplam 290 ders saatine katılmamıştır; bu süreye dekan izniyle katıldığı etkinlikler dahil değildir. Yönetmeliğe göre Tuna'nın devam durumu nedir?",
+     "q": "Kara Harp Okulunda bir yarıyılda fiilen 240 saat akademik ders yapılmıştır. Öğrenci Tuna bu derslerin 70 saatine katılmamıştır; askerî eğitim ve beden eğitiminde devamsızlığı yoktur. Yönetmeliğe göre Tuna'nın devam durumu nedir?",
      "o": [
       "O yıl başarısız sayılır.",
       "Disiplin kurulunca okuldan çıkarılır.",
@@ -33913,21 +33913,21 @@
       "Yalnız bütünleme hakkını kaybeder."
      ],
      "a": 3,
-     "e": "Yönetmeliğe göre bir eğitim-öğretim yılında fiilen yapılan derslere toplam üç yüz ders saati veya daha fazla katılmayan öğrenci o yıl başarısız sayılır. Tuna'nın devamsızlığı 290 saattir; bu sayı 300'ün altında kaldığından devam sınırı aşılmamıştır. Dekan izniyle resmî, sportif, bilimsel veya kültürel etkinliğe katılanlar için sınır 330 saattir. Devamsızlık doğrudan disiplinle çıkarılma sebebi de değildir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35.",
+     "e": "Yönetmeliğe göre bir yarıyılda fiilen yapılan akademik derslerin üçte birine veya daha fazlasına katılmayan öğrenci o yıl başarısız sayılır. 240 saatin üçte biri 80 saattir; Tuna'nın devamsızlığı 70 saat olduğundan sınır aşılmamıştır. Askerî eğitimler ve beden eğitimi dersleri ayrı hesaplanır. Devamsızlık doğrudan disiplinle çıkarılma sebebi de değildir. Eski metindeki yıllık 300 saat sınırı 16.12.2026'da kaldırılmıştır.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35"
     },
     {
-     "q": "Deniz Harp Okulu öğrencisi Alp, dekan izniyle ulusal yelken yarışlarına katılmış ve bu nedenle toplam devamsızlığı 320 ders saatine ulaşmıştır. Yönetmeliğe göre Alp'in durumu hakkında hangisi doğrudur?",
+     "q": "Deniz Harp Okulunda bir yarıyılda fiilen 240 saat akademik ders yapılmıştır. Öğrenci Alp, bir kısmı dekan izniyle katıldığı bilimsel etkinlikten kaynaklanan toplam 90 saat devamsızlık yapmış, dekanlık azamî süreye yönetmeliğin izin verdiği en fazla eki yapmıştır. Alp'in durumu hakkında hangisi doğrudur?",
      "o": [
-      "330 saatlik sınır uygulandığından başarısız sayılmaz.",
-      "300 saati aştığı için o yıl başarısız sayılır.",
-      "Sportif etkinlik devamsızlıktan hiç sayılmadığından devamsızlığı sıfırdır.",
-      "Dekan izni yalnız bilimsel etkinlikler için geçerli olduğundan başarısızdır.",
+      "Sınır 100 saate çıktığından başarısız sayılmaz.",
+      "80 saati aştığı için o yıl başarısız sayılır.",
+      "Sınır tamamen kalktığından devamsızlığı sıfır sayılır.",
+      "Dekan izni yalnız sportif etkinlikler için geçerli olduğundan başarısızdır.",
       "Durumu disiplin kuruluna gönderilerek okuldan çıkarılır."
      ],
      "a": 0,
-     "e": "Yönetmelik, genel devamsızlık sınırını yılda toplam üç yüz ders saati olarak belirler; ancak dekan izniyle resmî, sportif, bilimsel ve kültürel etkinliklere katılan öğrenciler için bu sınır üç yüz otuz saattir. Alp dekan izniyle sportif bir etkinliğe katıldığından 330 saat sınırı uygulanır; 320 saatlik devamsızlık bu sınırın altındadır. Etkinlik süresi devamsızlıktan düşülmez, yalnız sınır yükselir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35.",
+     "e": "Akademik derslerde sınır, yarıyılda fiilen yapılan derslerin üçte biridir; 240 saat için 80 saat eder. Dekanlık veya komutanlıkça yürütülen resmî, sportif, bilimsel ve kültürel etkinliklere dekan izniyle katılanlar için bu süreye yirmi ders saatine kadar ekleme yapılabilir. Böylece sınır 100 saate çıkar ve 90 saatlik devamsızlık bunun altında kalır. Ülkeyi veya TSK'yı temsilen katılınan faaliyetler ise devamsızlıktan hiç sayılmaz.",
      "l": 3,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35"
     },
@@ -33941,7 +33941,7 @@
       "Durumu doğrudan disiplin kuruluna sevk edilerek çıkarılmasına karar verilir."
      ],
      "a": 2,
-     "e": "Yönetmelik, ders saatine dayalı devamsızlık sınırının yanında tatbikî eğitimin gün olarak üçte biri veya daha fazlasına katılmayan öğrencinin de başarısız sayılacağını öngörür. 30 günün üçte biri 10 gündür; Arda tam 10 gün katılmadığı için bu sınıra ulaşmış ve başarısız sayılır. Yarı oranı Yönetmelikte yer almaz; devamsızlık doğrudan disiplin kuruluna sevk sebebi de değildir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35.",
+     "e": "Yönetmelik, ders saatine dayalı devamsızlık sınırının yanında tatbikî eğitimin gün olarak üçte biri veya daha fazlasına katılmayan öğrencinin de başarısız sayılacağını öngörür. 30 günün üçte biri 10 gündür; Arda tam 10 gün katılmadığı için bu sınıra ulaşmış ve başarısız sayılır. Komutanın yazılı izniyle bir etkinliğe katılanlarda süre yarıya kadar uzatılabilir, ancak Arda'nın böyle bir izni yoktur; devamsızlık doğrudan disiplin kuruluna sevk sebebi de değildir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35.",
      "l": 3,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35"
     },
@@ -35720,7 +35720,7 @@
       "3,500"
      ],
      "a": 2,
-     "e": "Yönetmelik m. 4/h'ye göre başarı harfi ağırlıkları AA = 4,000, BA = 3,500, BB = 3,000, CB = 2,500, CC = 2,000, DC = 1,500, DD = 1,000 ve FF = 0'dır. Dolayısıyla CB harfinin ağırlığı 2,500'dür ve 'Orta-İyi' derecesine karşılık gelir. 3,500 BA'ya, 2,000 CC'ye, 1,500 DC'ye aittir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 4.",
+     "e": "Yönetmelik m. 4/h'ye göre başarı harfi ağırlıkları AA = 4,000, BA = 3,500, BB = 3,000, CB = 2,500, CC = 2,000, DC = 1,500, DD = 1,000, F = 0 ve G (Girmedi) = 0'dır. Dolayısıyla CB harfinin ağırlığı 2,500'dür ve 'Orta-İyi' derecesine karşılık gelir. 3,500 BA'ya, 2,000 CC'ye, 1,500 DC'ye aittir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 4.",
      "l": 1,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 4"
     },
@@ -35734,7 +35734,7 @@
       "18"
      ],
      "a": 2,
-     "e": "Yönetmelik m. 4/tt yarıyılı, bir eğitim ve öğretim yılının en az on dört hafta ve buna ilaveten yarıyıl sonu değerlendirmesi süresinden oluşan parçası olarak tanımlar. Dolayısıyla doğru cevap 14 haftadır. Devamsızlık hesabında da öğrenim süresinin on dört haftadan uzun olmasına karar verilmesi hâlinde üçte bir ölçütü kullanılır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 4.",
+     "e": "Yönetmelik m. 4/tt yarıyılı, bir eğitim ve öğretim yılının en az on dört hafta ve buna ilaveten yarıyıl sonu değerlendirmesi süresinden oluşan parçası olarak tanımlar. Dolayısıyla doğru cevap 14 haftadır. Yarıyıl sınavlarının süresi bu on dört haftaya dâhil değildir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 4.",
      "l": 1,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 4"
     },
@@ -35818,7 +35818,7 @@
       "Üyelerin toplantı başında yapacağı oylamayla, başkanın onayı aranmaksızın belirlenir."
      ],
      "a": 0,
-     "e": "Yönetmelik m. 12/2-b-2'ye göre yönetim kurulunun gündemi harp okulu dekanlığı ve komutanlığı ile koordine edilerek harp okulu komutanlığı tarafından hazırlanır ve Rektörlüğün onayına sunulur; gündem Rektörün onayıyla belirlenir. Öğretim kurulunun gündemini ise dekan belirler. Bu ayrım, sınavlarda kurulları karıştırmaya yönelik çeldiricilerde sık kullanılır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 12.",
+     "e": "Yönetmelik m. 12/2-b-2'ye göre yönetim kurulunun gündemi harp okulu dekanlığı ile koordine edilerek harp okulu komutanlığı tarafından hazırlanır ve Rektörlüğün onayına sunulur; gündem Rektörün onayıyla belirlenir. Öğretim kurulunun gündemini ise dekan belirler. Bu ayrım, sınavlarda kurulları karıştırmaya yönelik çeldiricilerde sık kullanılır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 12.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 12"
     },
@@ -35888,7 +35888,7 @@
       "Alay disiplin kurulu"
      ],
      "a": 0,
-     "e": "Yönetmelik m. 12/3-a-11'e göre sınavlarda, ödev, proje, tez ve yayınlarda bilgi hırsızlığı veya intihal yaptıkları, kopya çektikleri veya teşebbüs ettikleri gerekçesiyle sevk edilen öğrencilerin bu fiilleri işleyip işlemediğini inceleme ve karara bağlama görevi öğretim kuruluna aittir. Alay disiplin kurulu yalnız alay komutanlığının yürüttüğü katsayılı derslerdeki kopyayı tespit eder. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 12.",
+     "e": "Yönetmelik m. 12/3-a-11'e göre sınavlarda, ödev, proje, tez ve yayınlarda bilgi hırsızlığı veya intihal yaptıkları, kopya çektikleri veya teşebbüs ettikleri gerekçesiyle sevk edilen öğrencilerin bu fiilleri işleyip işlemediğini inceleme ve karara bağlama görevi öğretim kuruluna aittir. Alay disiplin kurulu yalnız alay komutanlığının yürüttüğü askerî ve beden eğitimlerindeki kopyayı tespit eder. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 12.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 12"
     },
@@ -36033,16 +36033,16 @@
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 23"
     },
     {
-     "q": "Hava Harp Okulu öğretim görevlisi Teğmen Arif, mesai dışında haftada 16 saat olimpik branş takım çalışmalarını yönetmektedir. Yönetmelikteki tabloya göre bu faaliyetten en fazla kaç saat ders yükü sayılabilir?",
+     "q": "Hava Harp Okulu öğretim görevlisi Teğmen Arif, haftada 24 ders saati olimpik spor takımına antrenman yaptırmaktadır. Yönetmelikteki tabloya göre bu faaliyetten en fazla kaç saat ders yükü sayılabilir?",
      "o": [
-      "4",
-      "6",
       "8",
       "10",
-      "16"
+      "12",
+      "16",
+      "24"
      ],
      "a": 1,
-     "e": "Yönetmelik m. 23'teki tabloya göre olimpik branşlardaki takım çalışmalarını 2 saat yönetmek veya nezaret etmek 1 saat ders yükü sayılır; mesai dışındaki çalışmalar için bu yolla belirlenen haftalık ders yükü 6 saati geçemez. Arif'in 16 saati hesaben 8 saate karşılık gelse de üst sınır nedeniyle en fazla 6 saat sayılır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 23.",
+     "e": "Yönetmelik m. 23'teki tabloya göre olimpik spor takımlarında 2 ders saati antrenman yaptırmak 1 saat ders yükü sayılır; bu yolla belirlenen haftalık ders yükü 10 saati geçemez. Arif'in 24 saati hesaben 12 saate karşılık gelse de üst sınır nedeniyle en fazla 10 saat sayılır.",
      "l": 3,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 23"
     },
@@ -36294,7 +36294,7 @@
       "Lisans çıkaramaz; askerî öğrencilerin lisanslı spor yapması yasaktır"
      ],
      "a": 3,
-     "e": "Yönetmelik m. 32/10'a göre harp okulu öğrencileri ve kadro personeli, yurt içi ve yurt dışı spor müsabakalarına katılmak üzere Bakanlık kadro ve kuruluşunda yer alan kurumlara bağlı spor kulüplerinden sporcu lisansı çıkarabilir. Lisans işlemleri harp okulu komutanlığının talebi üzerine Rektörlükçe ilgili makamın onayına sunulur. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 32.",
+     "e": "Yönetmelik m. 32/11'e göre harp okulu öğrencileri ve kadro personeli, yurt içi ve yurt dışı spor müsabakalarına katılmak üzere Bakanlık kadro ve kuruluşunda yer alan kurumlara bağlı spor kulüplerinden sporcu lisansı çıkarabilir. Lisans işlemleri harp okulu komutanlığının talebi üzerine Rektörlükçe ilgili makamın onayına sunulur. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 32.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 32"
     },
@@ -36360,11 +36360,11 @@
       "Bölüm değişikliği hiçbir durumda yapılamaz.",
       "Başvuru Bakanlığa yapılır ve Bakan onayıyla sonuçlanır.",
       "Başvuru üçüncü sınıf sonuna kadar her zaman yapılabilir; öğretim kurulu başvuruyu kabul etmek zorundadır ve ayrıca gerekçe aranmaz.",
-      "Yeni eğitim yılı başlamadan en geç iki hafta önce dekanlığa dilekçeyle başvurur; öğretim kurulu karar verir.",
+      "En geç yeni eğitim yılının başlangıcından itibaren bir hafta içinde dekanlığa dilekçeyle başvurur; öğretim kurulu karar verir.",
       "Bölüm değişikliği yalnız askerî sınıf değişikliğiyle birlikte yapılabilir."
      ],
      "a": 3,
-     "e": "Yönetmelik m. 33/7'ye göre lisans programındaki öğrenciler en geç ikinci sınıf sonunda başarısız olmaları hâlinde, askerî sınıf değişikliği gerektirmemek şartıyla bölüm değiştirmek için dekanlığa dilekçeyle başvurabilir. Başvurular en geç yeni eğitim yılı başlamadan iki hafta önce yapılır ve öğretim kurulunca yeni yıla kadar karara bağlanır; kurulun uygun görmediği talep hakkında işlem yapılmaz. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 33.",
+     "e": "Yönetmelik m. 33/7'ye göre lisans programındaki öğrenciler en geç ikinci sınıf sonunda başarısız olmaları hâlinde, askerî sınıf değişikliği gerektirmemek şartıyla bölüm değiştirmek için dekanlığa dilekçeyle başvurabilir. Başvurular en geç yeni eğitim yılının başlangıcından veya öğrencinin okula katılmasından itibaren bir hafta içinde yapılır ve öğretim kurulunca karara bağlanır; kurulun uygun görmediği talep hakkında işlem yapılmaz. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 33.",
      "l": 3,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 33"
     },
@@ -36406,7 +36406,7 @@
       "Senato"
      ],
      "a": 4,
-     "e": "Yönetmelik m. 34/5'e göre savaş, olağanüstü hâl, doğal afet, salgın hastalık ve benzeri zaruri hâller nedeniyle eğitime ara verilmesi veya bir kısım eğitimlerin iptal edilmesi durumunda uygulanacak esaslar Senato tarafından belirlenir. Kanun m. 37 ise savaş ve olağanüstü hâllerde eğitime ara verme veya süreyi kısaltma yetkisini MSB'ye tanır; eksik öğrenime uygulanacak esasları Rektörlük belirler. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 34.",
+     "e": "Yönetmelik m. 34/5'e göre savaş, olağanüstü hâl, doğal afet, salgın hastalık ve benzeri zaruri hâller nedeniyle eğitime ara verilmesi veya bir kısım eğitimlerin iptal edilmesi durumunda uygulanacak esaslar Senato tarafından belirlenir. Eğitime ara verilmesine, sürenin kısaltılmasına veya çevrimiçi yapılmasına ise Bakanlık karar verir (Yönetmelik m. 33/2-ç). Kanun m. 37 de savaş ve olağanüstü hâllerde eğitime ara verme veya süreyi kısaltma yetkisini MSB'ye tanır; eksik öğrenime uygulanacak esasları Rektörlük belirler. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 34.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 34"
     },
@@ -36420,12 +36420,12 @@
       "Katılımı harp okulu komutanının takdirine bırakılır."
      ],
      "a": 1,
-     "e": "Yönetmelik m. 35/2-b'ye göre günlük tatbikî eğitim faaliyetlerinin asgari yarısına katılan öğrenci o günkü tatbikî eğitime katılmış sayılır. Aslı faaliyetlerin yarısına katıldığından devamsız sayılmaz. Tatbikî eğitimde başarısızlık ölçütü, başlangıç ve bitiş arasındaki sürenin gün olarak üçte birine veya fazlasına katılmamaktır; küsuratlar öğrenci lehine değerlendirilir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35.",
+     "e": "Yönetmelik m. 35/2-ç'ye göre günlük tatbikî eğitim faaliyetlerinin asgari yarısına katılan öğrenci o günkü tatbikî eğitime katılmış sayılır. Aslı faaliyetlerin yarısına katıldığından devamsız sayılmaz. Tatbikî eğitimde başarısızlık ölçütü, başlangıç ve bitiş arasındaki sürenin gün olarak üçte birine veya fazlasına katılmamaktır; küsuratlar öğrenci lehine değerlendirilir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35"
     },
     {
-     "q": "Deniz Harp Okulu öğrencisi Nazım, ulusal bir yüzme şampiyonasına katılmak üzere harp okulu komutanının yazılı izniyle tatbikî eğitimin bir kısmına katılamayacaktır. Yönetmeliğe göre Nazım için tatbikî eğitimdeki devamsızlık süresi en fazla nereye kadar uzatılabilir?",
+     "q": "Deniz Harp Okulu öğrencisi Nazım, okulun yürüttüğü kültürel bir etkinliğe katılmak üzere harp okulu komutanının yazılı izniyle tatbikî eğitimin bir kısmına katılamayacaktır. Yönetmeliğe göre Nazım için tatbikî eğitimdeki devamsızlık süresi en fazla nereye kadar uzatılabilir?",
      "o": [
       "Tatbikî eğitim süresinin tamamına kadar",
       "Üçte biri sınırı değiştirilemez",
@@ -36434,7 +36434,7 @@
       "Dekanın takdir edeceği herhangi bir süreye kadar, üst sınır olmaksızın"
      ],
      "a": 3,
-     "e": "Yönetmelik m. 35/2-b'ye göre resmî, sportif, bilimsel ve kültürel etkinliklere katılma veya zaruri hâller nedeniyle harp okulu komutanının yazılı izniyle tatbikî eğitime katılamayan öğrenciler için devamsızlık süresi, tatbikî eğitim süresinin yarısını geçmeyecek şekilde uzatılabilir. Genel kural ise üçte bir ve fazlasına katılmayanın başarısız sayılmasıdır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35.",
+     "e": "Yönetmelik m. 35/2-ç'ye göre resmî, sportif, bilimsel ve kültürel etkinliklere katılma veya zaruri hâller nedeniyle harp okulu komutanının yazılı izniyle tatbikî eğitime katılamayan öğrenciler için devamsızlık süresi, tatbikî eğitim süresinin yarısını geçmeyecek şekilde uzatılabilir. Genel kural ise üçte bir ve fazlasına katılmayanın başarısız sayılmasıdır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35.",
      "l": 3,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35"
     },
@@ -36448,7 +36448,7 @@
       "Sağlık kurulu raporunu veren hastane"
      ],
      "a": 0,
-     "e": "Yönetmelik m. 35/2-b'nin son cümlesine göre eğitim yılı içindeki askerî/mesleki eğitimler ile derslerde başarılı olan öğrencilerden tatbikî eğitim süresinin üçte biri veya daha fazla gününe sağlık problemleri gerekçesiyle katılamayanların sınıfı geçip geçemeyeceğine yönetim kurulunca karar verilir. Sınıf kaybının nedenine karar vermek ise öğretim kurulunun görevidir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35.",
+     "e": "Yönetmelik m. 35/2-ç'nin son cümlesine göre eğitim yılı içindeki askerî/mesleki eğitimler ile derslerde başarılı olan öğrencilerden tatbikî eğitim süresinin üçte biri veya daha fazla gününe sağlık problemleri, izinli etkinlikler veya diğer zaruri hâller gerekçesiyle katılamayanların sınıfı geçip geçemeyeceğine yönetim kurulunca karar verilir. Sınıf kaybının nedenine karar vermek ise öğretim kurulunun görevidir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35.",
      "l": 3,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35"
     },
@@ -36462,7 +36462,7 @@
       "Üniversite Yönetim Kurulu"
      ],
      "a": 2,
-     "e": "Yönetmelik m. 35/2-c'ye göre eğitim yılı içinde sağlık veya diğer sebeplerle devamsızlık süresini doldurarak başarısız olan öğrencilerin durumları öğretim kurulunca incelenir ve sınıf kaybının hangi nedenle olduğuna karar verilir. Bu tespit önemlidir; çünkü sağlık nedeniyle iki yıldan fazla sınıf kaybı ile sağlık dışı nedenlerle süre aşımı farklı çıkarılma sonuçlarına bağlanmıştır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35.",
+     "e": "Yönetmelik m. 35/2-d'ye göre eğitim yılı içinde sağlık veya diğer sebeplerle devamsızlık süresini doldurarak başarısız olan öğrencilerin durumları öğretim kurulunca incelenir ve sınıf kaybının hangi nedenle olduğuna karar verilir. Farklı nedenler varsa süresi fazla olan esas alınır. Bu tespit önemlidir; çünkü sağlık nedeniyle iki yıldan fazla sınıf kaybı ile sağlık dışı nedenlerle süre aşımı farklı çıkarılma sonuçlarına bağlanmıştır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35"
     },
@@ -36476,7 +36476,7 @@
       "Derslere katılır ancak sınavlara giremez."
      ],
      "a": 4,
-     "e": "Yönetmelik m. 35/2-ç'ye göre devamsızlık veya bütünleme, çift ders ve not yükseltme sınavları sonucunda sınıf kaybedeceği kesinleşen öğrencilere, sonraki eğitim yılı başına kadar harp okulu komutanı kararıyla izin verilebilir. Eğitim yılı içinde izin verilmeyen öğrenciler derslere katılır, ancak sınavlara giremez. Barış'ın durumu bu ikinci gruba girer. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35.",
+     "e": "Yönetmelik m. 35/2-e'ye göre devamsızlık veya bütünleme, çift ders ve not yükseltme sınavları sonucunda sınıf kaybedeceği kesinleşen öğrencilere, sonraki eğitim yılı başına kadar harp okulu komutanı kararıyla izin verilebilir. Eğitim yılı içinde izin verilmeyen öğrenciler derslere katılır, ancak sınavlara giremez. Barış'ın durumu bu ikinci gruba girer. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 35"
     },
@@ -36495,7 +36495,7 @@
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 36"
     },
     {
-     "q": "Yönetmeliğe göre harp okullarında bir dersten başarılı olmak için gerekli asgari geçme taban notu, yüz üzerinden kredili derslerde ve katsayılı derslerde sırasıyla kaçtır?",
+     "q": "Yönetmeliğe göre harp okullarında bir dersten başarılı olmak için gerekli asgari geçme taban notu, yüz üzerinden kredili derslerde ve askerî ve mesleki eğitimlerde sırasıyla kaçtır?",
      "o": [
       "50 ve 50",
       "60 ve 45",
@@ -36504,26 +36504,26 @@
       "50 ve 60"
      ],
      "a": 3,
-     "e": "Yönetmelik m. 38/1'e göre bir dersten başarılı olabilmek için gerekli asgari geçme taban notu yüz üzerinden kredili derslerde kırk beş, katsayılı derslerde altmıştır. Gerektiğinde bu notlarda yapılacak değişikliklere kredili derslerde öğretim kurulu, katsayılı derslerde yönetim kurulu karar verir ve Senatonun onayına sunar. Geçme taban notu DD harfiyle gösterilir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 38.",
+     "e": "Yönetmelik m. 38/1'e göre bir dersten başarılı olabilmek için gerekli asgari geçme taban notu yüz üzerinden kredili derslerde kırk beş, askerî ve mesleki eğitimlerde, beden eğitiminde ve diğer tatbikî eğitimlerde altmıştır. Gerektiğinde bu notlarda yapılacak değişikliklere kredili derslerde öğretim kurulu, diğerlerinde yönetim kurulu karar verir ve Senatonun onayına sunar. Geçme taban notu DD harfiyle gösterilir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 38.",
      "l": 1,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 38"
     },
     {
-     "q": "Kara Harp Okulu öğrencisi Eren, kredili bir matematik dersinden 50, katsayılı bir askerî eğitim dersinden 55 almıştır. Geçme taban notlarının Yönetmelikteki asgari değerlerde olduğu varsayılırsa Eren'in durumu nedir?",
+     "q": "Kara Harp Okulu öğrencisi Eren, kredili bir matematik dersinden 50, yıl içi askerî eğitimden 55 almıştır. Geçme taban notlarının Yönetmelikteki asgari değerlerde olduğu varsayılırsa Eren'in durumu nedir?",
      "o": [
-      "Matematikten geçmiş, askerî eğitim dersinden kalmıştır.",
+      "Matematikten geçmiş, askerî eğitimden kalmıştır.",
       "Her iki dersten de geçmiştir.",
       "Her iki dersten de kalmıştır.",
       "Matematikten kalmış, askerî eğitimden geçmiştir.",
       "Notlar ortalaması 52,5 olduğundan her ikisinden de geçmiş sayılır."
      ],
      "a": 0,
-     "e": "Yönetmelik m. 38/1'e göre asgari geçme taban notu kredili derslerde 45, katsayılı derslerde 60'tır. Eren'in kredili matematik notu 50 olduğundan 45 sınırını aşar ve dersi geçer; katsayılı askerî eğitim notu 55 ise 60 sınırının altında kaldığından bu dersten başarısızdır. Dersler ayrı ayrı değerlendirilir; iki dersin ortalaması alınmaz. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 38.",
+     "e": "Yönetmelik m. 38/1'e göre asgari geçme taban notu kredili derslerde 45, askerî ve mesleki eğitimlerde 60'tır. Eren'in kredili matematik notu 50 olduğundan 45 sınırını aşar ve dersi geçer; askerî eğitim notu 55 ise 60 sınırının altında kaldığından bu eğitimden başarısızdır. Dersler ayrı ayrı değerlendirilir; iki dersin ortalaması alınmaz. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 38.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 38"
     },
     {
-     "q": "Yönetmeliğe göre sınıf ve mezuniyet sıralaması hesaplanırken aşağıdaki katsayılı unsurlardan hangisinin ağırlığı 3'tür?",
+     "q": "Yönetmeliğe göre sınıf ve mezuniyet sıralaması hesaplanırken aşağıdakilerden hangisinin ağırlığı 3'tür?",
      "o": [
       "Liderlik ve komutanlık",
       "Temel beden eğitimi",
@@ -36532,7 +36532,7 @@
       "Savaş beden eğitimi"
      ],
      "a": 2,
-     "e": "Yönetmelik m. 39/1-b'deki tabloya göre sınıf ve mezuniyet sıralamasında yıl içi askerî ve mesleki eğitimlerin her biri 1, tatbikî eğitim 3, temel ve savaş beden eğitimlerinin her biri 1, disiplin durumu 3, liderlik ve komutanlık 1 ağırlığa sahiptir. Bu nedenle seçeneklerde ağırlığı 3 olan yalnız disiplin durumudur; tatbikî eğitim de 3 ağırlıklıdır ama şıklarda yer almamaktadır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 39.",
+     "e": "Yönetmelik m. 39/1-b'deki tabloya göre sınıf ve mezuniyet sıralamasında yıl içi askerî ve mesleki eğitimlerin her biri 1, tatbikî eğitim 3, uygulanırsa staj eğitimi 3, temel ve savaş beden eğitimlerinin her biri 1, disiplin durumu 3, liderlik ve komutanlık 1 ağırlığa sahiptir. Bu nedenle seçeneklerde ağırlığı 3 olan yalnız disiplin durumudur; tatbikî eğitim ve staj da 3 ağırlıklıdır ama şıklarda yer almamaktadır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 39.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 39"
     },
@@ -36546,21 +36546,21 @@
       "80"
      ],
      "a": 2,
-     "e": "Yönetmelik m. 41/1-a-3'e göre yüzlük ders başarı notu DB = [(100 − X) · YİD + X · YSD] / 100 formülüyle hesaplanır. X = 50 için DB = (50 · 60 + 50 · 80) / 100 = (3000 + 4000) / 100 = 70'tir. X çarpanı kırk ile altmış arasında öğretim kurulunca her yıl başında belirlenir ve Senato onayıyla yürürlüğe girer. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 41.",
+     "e": "Yönetmelik m. 41/1-a-3'e göre yüzlük ders başarı notu DB = [(100 − X) · YİD + X · YSD] / 100 formülüyle hesaplanır. X = 50 için DB = (50 · 60 + 50 · 80) / 100 = (3000 + 4000) / 100 = 70'tir. Sonuç küsuratlı çıkarsa tam sayıya yuvarlanır. X çarpanı kırk ile altmış arasında öğretim kurulunca her yıl başında belirlenir ve Senato onayıyla yürürlüğe girer. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 41.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 41"
     },
     {
      "q": "Yönetmeliğe göre harp okulu öğrencisinin yılsonunda kredili ve kredisiz derslerden başarılı sayılabilmesi için aranan şartlar arasında aşağıdakilerden hangisi yoktur?",
      "o": [
-      "Hiçbir dersten FF almamış olmak",
+      "Hiçbir dersten F almamış olmak",
       "Bütün derslerden en az BB almış olmak",
       "SANO değerinin en az 2,00 olması",
       "Devamsızlık sınırını aşmamış olmak",
       "Kredili derslerde geçme taban notuna ulaşmış olmak"
      ],
      "a": 1,
-     "e": "Yönetmelik m. 42/1'e göre öğrencilerin yılsonunda kredili ve kredisiz derslerden başarılı sayılabilmesi için hiçbir dersten FF almamış olmaları, SANO değerlerinin en az 2,00 olması ve devamsızlık sınırını aşmamış olmaları gerekir; FF almamak, geçme taban notuna ulaşmak anlamına gelir. Her dersten en az BB alma şartı yoktur; DD de geçer harftir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 42.",
+     "e": "Yönetmelik m. 42/1'e göre öğrencilerin yılsonunda kredili ve kredisiz derslerden başarılı sayılabilmesi için hiçbir dersten F almamış olmaları, SANO değerlerinin en az 2,00 olması ve devamsızlık sınırını aşmamış olmaları gerekir; F almamak, geçme taban notuna ulaşmak anlamına gelir. Her dersten en az BB alma şartı yoktur; DD de geçer harftir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 42.",
      "l": 1,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 42"
     },
@@ -36588,12 +36588,12 @@
       "Sınıfta kalır."
      ],
      "a": 4,
-     "e": "Yönetmelik m. 43/2'ye göre bütünleme sınavları sonrasında üç ve daha fazla kredili ve kredisiz zorunlu/seçmeli dersten başarısız olanlar sınıfta kalır. Çift ders sınavı ancak bir veya iki dersten başarısız olanlar için öngörülmüştür (m. 43/3). Kerim üç dersten başarısız olduğundan çift ders hakkı doğmaz ve sınıfta kalır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43.",
+     "e": "Yönetmelik m. 43/2-a-2'ye göre bütünleme sınavları sonrasında üç ve daha fazla kredili ve kredisiz zorunlu/seçmeli dersten başarısız olanlar sınıfta kalır. Çift ders sınavı ancak bir veya iki dersten başarısız olanlar için öngörülmüştür (m. 43/3). Kerim üç dersten başarısız olduğundan çift ders hakkı doğmaz ve sınıfta kalır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43"
     },
     {
-     "q": "Hava Harp Okulu öğrencisi Nisa, bütünleme sonunda iki kredili dersten FF almıştır. Yönetmeliğe göre Nisa için uygulanacak sınav hangisidir?",
+     "q": "Hava Harp Okulu öğrencisi Nisa, bütünleme sonunda iki kredili dersten F almıştır. Yönetmeliğe göre Nisa için uygulanacak sınav hangisidir?",
      "o": [
       "Başarısız olduğu iki dersten çift ders sınavı",
       "Bütün derslerden yeniden bütünleme sınavı",
@@ -36602,35 +36602,35 @@
       "Hiçbir sınav hakkı yoktur, doğrudan sınıfta kalır"
      ],
      "a": 0,
-     "e": "Yönetmelik m. 43/3-a'ya göre bütünleme sınavları sonucunda kredili ve kredisiz derslerin en fazla ikisinden FF alan öğrenciler başarısız oldukları ders veya derslerden çift ders sınavına katılır. Nisa'nın iki dersten FF'si olduğundan çift ders hakkı vardır. Çift ders sonunda tüm derslerden başarılı olup SANO 2,00'ın altında kalırsa not yükseltme sınavlarına girer. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43.",
+     "e": "Yönetmelik m. 43/3-a'ya göre bütünleme sınavları sonucunda kredili ve kredisiz derslerin en fazla ikisinden F alan öğrenciler başarısız oldukları ders veya derslerden çift ders sınavına katılır. Nisa'nın iki dersten F'si olduğundan çift ders hakkı vardır. Çift ders sonunda tüm derslerden başarılı olup SANO 2,00'ın altında kalırsa not yükseltme sınavlarına girer. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43"
     },
     {
-     "q": "Deniz Harp Okulu öğrencisi Cenk, bütünleme sınavında katsayılı bir askerî eğitim dersinden başarısız olmuştur. Yönetmeliğe göre Cenk'in durumu hakkında hangisi doğrudur?",
+     "q": "Deniz Harp Okulu öğrencisi Cenk, bütünleme sınavında yıl içi askerî eğitimden başarısız olmuştur. Yönetmeliğe göre Cenk'in durumu hakkında hangisi doğrudur?",
      "o": [
-      "Bu dersten çift ders sınavına girer.",
-      "Bu dersten not yükseltme sınavına girer.",
+      "Bu eğitimden çift ders sınavına girer.",
+      "Bu eğitimden not yükseltme sınavına girer.",
       "Dersi bir sonraki yıl alttan alarak üst sınıfa geçer.",
       "Disiplin kurulu kararıyla okuldan çıkarılır.",
-      "Katsayılı dersler için çift ders sınavı yapılmadığından sınıfta kalır."
+      "Askerî eğitimler için çift ders sınavı yapılmadığından sınıfta kalır."
      ],
      "a": 4,
-     "e": "Yönetmelik m. 43/2'ye göre bütünleme sonrasında katsayılı bir dersten (disiplin durumu ile liderlik ve komutanlık değerlendirmeleri hariç) başarısız olanlar sınıfta kalır; m. 43/3-a da katsayılı dersler için çift ders sınavı yapılmayacağını belirtir. Not yükseltme sınavı yalnız kredili derslerdeki DD ve DC harfleri için uygulanır. Sınıfta kalmak tek başına çıkarılma sebebi değildir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43.",
+     "e": "Yönetmelik m. 43/2-a-3'e göre bütünleme sonrasında askerî ve mesleki eğitimler, beden eğitimi ve tatbikî eğitimlerden başarısız olanlar sınıfta kalır; m. 43/3-a da bu eğitimler için çift ders sınavı yapılmayacağını belirtir. Not yükseltme sınavı yalnız kredili derslerdeki DD ve DC harfleri için uygulanır. Sınıfta kalmak tek başına çıkarılma sebebi değildir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43.",
      "l": 3,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43"
     },
     {
      "q": "SANO değeri 1,90 olan Kara Harp Okulu öğrencisi Alp, hiçbir dersten başarısız değildir. Yönetmeliğe göre Alp hangi derslerden not yükseltme sınavına girebilir?",
      "o": [
-      "Yalnız FF aldığı derslerden",
+      "Yalnız F aldığı derslerden",
       "DD ve DC aldığı kredili derslerden istediklerine",
-      "Bütün kredili ve katsayılı derslerden",
+      "Bütün kredili derslerden ve askerî eğitimlerden",
       "Yalnız CC aldığı derslerden",
-      "Yalnız katsayılı derslerden"
+      "Yalnız askerî eğitimlerden"
      ],
      "a": 1,
-     "e": "Yönetmelik m. 43/4-a'ya göre yarıyıl bitirme veya bütünleme ve çift ders sınavları sonrasında SANO değeri 2,00'ın altında kalan öğrenciler, ortalamalarını yükseltmek amacıyla DD ve DC harfi aldıkları kredili derslerden istedikleri kadarını seçerek not yükseltme sınavına girer. Alp'in SANO'su 1,90 olduğundan bu hakka sahiptir; katsayılı dersler not yükseltme kapsamında değildir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43.",
+     "e": "Yönetmelik m. 43/4-a'ya göre yarıyıl bitirme veya bütünleme ve çift ders sınavları sonrasında SANO değeri 2,00'ın altında kalan öğrenciler, ortalamalarını yükseltmek amacıyla DD ve DC harfi aldıkları kredili derslerden istedikleri kadarını seçerek not yükseltme sınavına girer. Alp'in SANO'su 1,90 olduğundan bu hakka sahiptir; askerî ve beden eğitimleri not yükseltme kapsamında değildir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43"
     },
@@ -36639,7 +36639,7 @@
      "o": [
       "Son aldığı düşük not geçerli olur.",
       "İki notun ortalaması alınır.",
-      "Ders FF sayılır.",
+      "Ders F sayılır.",
       "İlk notu geçerli olur; düşük not dikkate alınmaz.",
       "Hangisinin geçerli olacağına disiplin kurulu karar verir."
      ],
@@ -36658,7 +36658,7 @@
       "Bir ay"
      ],
      "a": 0,
-     "e": "Yönetmelik m. 43/4-b'ye göre öğrenci hangi derslerden not yükseltme sınavına girmek istediğini, yılsonu başarı durumunun ilanından sonra bir gün içinde dilekçeyle başvurarak belirtir. Bütünleme ve çift ders sonrasında girmek isteyen öğrenci de güncellenen başarı durumunun ilanından sonra bir gün içinde başvurur. Üç günlük süre ise sınav sonuçlarına itiraz süresidir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43.",
+     "e": "Yönetmelik m. 43/4-b'ye göre öğrenci hangi derslerden not yükseltme sınavına girmek istediğini, yılsonu başarı durumunun ilanından sonra bir gün içinde dilekçeyle başvurarak belirtir. Bütünleme ve çift ders sonrasında girmek isteyen öğrenci de güncellenen başarı durumunun ilanından sonra bir gün içinde başvurur. Sınav sonuçlarına itiraz süresi ise beş iş günüdür (m. 48). Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 43"
     },
@@ -36666,7 +36666,7 @@
      "q": "Kara Harp Okulu öğrencisi Onur'un bir ara sınavda kopya çektiği öğretim kurulunca tespit edilmiştir. Yönetmeliğe göre bu sınav için Onur'a hangi not verilir?",
      "o": [
       "Sınavdaki gerçek notunun yarısı",
-      "FF yerine DD",
+      "F yerine DD",
       "Sıfır",
       "Sınav geçersiz sayılır ve yeniden sınav yapılır",
       "Not verilmez, ders bir sonraki yıla ertelenir"
@@ -36677,7 +36677,7 @@
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 40"
     },
     {
-     "q": "Hava Harp Okulunda öğrenci alay komutanlığının yürüttüğü katsayılı bir askerî eğitim sınavında öğrenci Selim'in kopya çektiği iddia edilmektedir. Yönetmeliğe göre kopyanın tespiti hangi kurulca yapılır?",
+     "q": "Hava Harp Okulunda öğrenci alay komutanlığının yürüttüğü bir askerî eğitim sınavında öğrenci Selim'in kopya çektiği iddia edilmektedir. Yönetmeliğe göre kopyanın tespiti hangi kurulca yapılır?",
      "o": [
       "Öğretim kurulu",
       "Yönetim kurulu",
@@ -36686,7 +36686,7 @@
       "Alay disiplin kurulu"
      ],
      "a": 4,
-     "e": "Yönetmelik m. 40/3'e göre öğrenci alay komutanlığınca yürütülen katsayılı dersler kapsamındaki sınavlarda kopya çektiği, TSK Öğrenci Disiplin Yönetmeliğine göre kurulan alay disiplin kurulu tarafından tespit edilen öğrencilere ilgili ölçme işleminde sıfır not verilir. Dekanlıkça yürütülen kredili derslerdeki kopya ve intihali ise öğretim kurulu tespit eder. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 40.",
+     "e": "Yönetmelik m. 40/3'e göre öğrenci alay komutanlığınca yürütülen askerî ve mesleki eğitimler ile beden eğitimi sınavlarında kopya çektiği, TSK Öğrenci Disiplin Yönetmeliğine göre kurulan alay disiplin kurulu tarafından tespit edilen öğrencilere ilgili ölçme işleminde sıfır not verilir. Dekanlıkça yürütülen kredili derslerdeki kopya ve intihali ise öğretim kurulu tespit eder. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 40.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 40"
     },
@@ -36728,7 +36728,7 @@
       "Giriş sınavı puanı"
      ],
      "a": 0,
-     "e": "Yönetmelik m. 46/1-c'ye göre mezuniyet sıralama notu (MSN), öğrencinin başarılı olduğu dört eğitim yılına ait kredili ve katsayılı derslerin dörtlük sisteme çevrilmiş notlarının ağırlıklı ortalamasıdır ve subaylık siciline esas olan mezuniyet sırasının belirlenmesinde bu puan dikkate alınır. MSN hesabında bütünleme, çift ders ve not yükseltme notları dahil edilmez. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 46.",
+     "e": "Yönetmelik m. 46/1-c'ye göre mezuniyet sıralama notu (MSN); dört eğitim yılına ait kredili dersler ile askerî, beden ve tatbikî eğitim notlarının ağırlıklı ortalamasıyla bulunan mezuniyet sıralama puanının (MSP) standardize edilmesiyle elde edilir ve subaylık siciline esas olan mezuniyet sırasının belirlenmesinde bu puan dikkate alınır. MSP hesabında bütünleme, çift ders ve not yükseltme notları dahil edilmez. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 46.",
      "l": 1,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 46"
     },
@@ -36770,7 +36770,7 @@
       "10"
      ],
      "a": 3,
-     "e": "Yönetmelik m. 49'a göre bir eğitim yılında yapılan sınavlara ait soru metninin birer nüshası, cevap kâğıtları veya optik cevap kartları ile uygulamalı sınav tutanakları yarıyıl sonunda öğrenci işleri birimine teslim edilir ve sınav tarihinden itibaren 5 yıl saklanır, sonra dekanlığın bilgisi dahilinde usulüne uygun imha edilir. Ödev ve proje belgeleri de bölüm başkanlığınca 5 yıl saklanır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 49.",
+     "e": "Yönetmelik m. 49'a göre bir eğitim yılında yapılan sınavlara ait soru metninin birer nüshası, cevap kâğıtları veya optik cevap kartları ile uygulamalı sınav tutanakları yarıyıl sonunun son not teslim tarihine kadar öğrenci işleri birimine teslim edilir ve sınav tarihinden itibaren 5 yıl saklanır, sonra dekanlığın bilgisi dahilinde usulüne uygun imha edilir. Ödev ve proje belgeleri de bölüm başkanlığınca 5 yıl saklanır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 49.",
      "l": 1,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 49"
     },

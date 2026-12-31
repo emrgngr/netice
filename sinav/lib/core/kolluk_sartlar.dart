@@ -1056,8 +1056,8 @@ const kollukSartlari = <SinavSartlari>[
     bilgiler: [
       SinavBilgi('Yaş', '18 yaşını doldurmuş', 'km_ozel_guvenlik', 'm. 10/c'),
       SinavBilgi('Öğrenim', 'Silahsız: en az 8 yıllık ilköğretim/ortaokul · Silahlı: en az lise', 'km_ozel_guvenlik', 'm. 10/b'),
-      SinavBilgi('Eğitim', 'Temel eğitim en az 120 ders saati; yenileme eğitimi 60 ders saati', 'km_ozel_guvenlik', 'm. 14'),
-      SinavBilgi('Sınav', 'Genel konular 100 soru + silah bilgisi 25 soru + atış; ortalama en az 60, her kısım en az 50', 'km_ozel_guvenlik_yonetmelik', 'm. 39'),
+      SinavBilgi('Eğitim', 'Temel eğitim en az 120 ders saati; yenileme eğitimi en az 60 ders saati', 'km_ozel_guvenlik', 'm. 14'),
+      SinavBilgi('Sınav', 'Genel konular 80 soru + silah bilgisi 20 soru + atış; silahlı aday her bölümden en az 60, silahsız aday genel kısımdan en az 60', 'km_ozel_guvenlik_yonetmelik', 'm. 39'),
       SinavBilgi('Geçerlilik', 'Sertifika ve kimlik kartı 5 yıl; her 5 yılda yenileme eğitimi ve güvenlik soruşturması', 'km_ozel_guvenlik_yonetmelik', 'm. 21, 41'),
     ],
     yollar: [
@@ -1066,8 +1066,8 @@ const kollukSartlari = <SinavSartlari>[
     ],
     asamalar: [
       SinavAsama('Temel eğitim', 'İzinli özel eğitim kurumunda en az 120 ders saati (silah eğitimi dahil).', 'km_ozel_guvenlik', 'm. 14'),
-      SinavAsama('Sınav', 'Yazılı (genel 100 soru, silah 25 soru) ve atış; ortalama en az 60, her kısım en az 50.', 'km_ozel_guvenlik_yonetmelik', 'm. 39'),
-      SinavAsama('Tekrar hakkı', 'Başarısız olan, kursa yeniden gitmeden bir yıl içinde üç sınava daha girebilir.', 'km_ozel_guvenlik_yonetmelik', 'm. 39'),
+      SinavAsama('Sınav', 'Yazılı (genel 80 soru, silah 20 soru) ve atış; silahlı aday her bölümden ayrı ayrı en az 60 almalıdır.', 'km_ozel_guvenlik_yonetmelik', 'm. 39'),
+      SinavAsama('Tekrar hakkı', 'Başarısız olan, kursa yeniden gitmeden bir yıl içinde beş sınava daha girebilir.', 'km_ozel_guvenlik_yonetmelik', 'm. 39'),
       SinavAsama('Sertifika', 'Başarılı olana valilikçe onaylı Özel Güvenlik Eğitim Sertifikası verilir (5 yıl geçerli).', 'km_ozel_guvenlik_yonetmelik', 'm. 41'),
       SinavAsama('Kimlik kartı', 'Güvenlik soruşturması olumlu çıkıp harç yatırılınca kimlik kartı verilir.', 'km_ozel_guvenlik_yonetmelik', 'm. 17'),
     ],
