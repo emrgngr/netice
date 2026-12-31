@@ -590,7 +590,7 @@ class KollukGuncellik extends StatelessWidget {
       );
     }
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      Text(tr('Bu konuların dayandığı mevzuat değişti; konu ve sorular gözden geçiriliyor. Resmî metne bakın.'), style: TextStyle(color: c.sub, height: 1.4)),
+      Text(tr('Bu konuların dayandığı mevzuat değişti. Güncel içerik yeni sürümle gelir.'), style: TextStyle(color: c.sub, height: 1.4)),
       const SizedBox(height: 8),
       for (final t in gerekli) KollukKonuKarti(topic: t),
     ]);

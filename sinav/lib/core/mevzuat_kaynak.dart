@@ -32,6 +32,8 @@ class Kanun {
   final String? mid;
 
   /// Konu anlatımı ve soruların dayandığı resmî metnin indirildiği gün (yyyy-aa-gg).
+  /// Konunun dersi ve soruları değişen metne göre düzeltilince bu tarih de
+  /// ilerletilir; ilerletilmezse "değişti" uyarısı düzeltilmiş sürümde de kalır.
   final String? metinTarihi;
 
   /// Resmî Gazete yayım tarihi (yyyy-aa-gg).
@@ -92,7 +94,7 @@ const kanunlar = <Kanun>[
   Kanun(id: 'il_idaresi', ad: 'İl İdaresi Kanunu', kisa: 'İl İdaresi K.', no: 5442, tur: 1, tertip: 3, mid: '104572', metinTarihi: '2026-12-12', rg: '1949-06-18', konular: ['km_il_idaresi']),
   Kanun(id: 'kolluk_gozetim', ad: 'Kolluk Gözetim Komisyonu Kurulması Hakkında Kanun', kisa: 'Kolluk Gözetim K.', no: 6713, tur: 1, tertip: 5, mid: '104411', metinTarihi: '2026-12-12', rg: '2016-05-20', konular: ['km_kolluk_gozetim']),
   Kanun(id: 'polis_akademisi', ad: 'Polis Yüksek Öğretim Kanunu', kisa: 'Polis Yüksek Öğretim K.', no: 4652, tur: 1, tertip: 5, mid: '103117', metinTarihi: '2026-12-12', konular: ['km_polis_akademisi']),
-  Kanun(id: 'jsga', ad: 'Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği', kisa: 'JSGA Eğitim Yön.', no: 23993, tur: 7, tertip: 5, mid: '106292', metinTarihi: '2026-12-12', rg: '2017-10-18', konular: ['km_jsga']),
+  Kanun(id: 'jsga', ad: 'Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği', kisa: 'JSGA Eğitim Yön.', no: 23993, tur: 7, tertip: 5, mid: '106292', metinTarihi: '2026-12-31', rg: '2017-10-18', konular: ['km_jsga']),
   Kanun(id: 'koy_kanunu', ad: 'Köy Kanunu', kisa: 'Köy K.', no: 442, tur: 1, tertip: 3, mid: '103115', metinTarihi: '2026-12-12', rg: '1924-04-07', konular: ['km_koy_kanunu']),
   Kanun(id: 'cocuk_koruma', ad: 'Çocuk Koruma Kanunu', kisa: 'Çocuk Koruma K.', no: 5395, tur: 1, tertip: 5, mid: '103904', metinTarihi: '2026-12-12', konular: ['km_cocuk_koruma']),
   Kanun(id: '6284', ad: 'Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun', kisa: '6284 s. K.', no: 6284, tur: 1, tertip: 5, mid: '104228', metinTarihi: '2026-12-12', rg: '2012-03-20', konular: ['km_6284']),
@@ -138,11 +140,11 @@ const kanunlar = <Kanun>[
   Kanun(id: 'sozlesmeli_er', ad: 'Sözleşmeli Erbaş ve Erler Kanunu', kisa: 'Sözleşmeli Er K.', no: 6191, tur: 1, tertip: 5, mid: '103348', metinTarihi: '2026-12-12', konular: ['km_sozlesmeli_er']),
   Kanun(id: 'adli_kolluk', ad: 'Adli Kolluk Yönetmeliği', kisa: 'Adli Kolluk Yön.', no: 8201, tur: 7, tertip: 5, mid: '112992', metinTarihi: '2026-12-12', rg: '2005-06-01', konular: ['km_adli_kolluk']),
   Kanun(id: 'gozalti', ad: 'Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği', kisa: 'Gözaltı Yön.', no: 8197, tur: 7, tertip: 5, mid: '112994', metinTarihi: '2026-12-12', rg: '2005-06-01', konular: ['km_gozalti']),
-  Kanun(id: 'arama', ad: 'Adlî ve Önleme Aramaları Yönetmeliği', kisa: 'Arama Yön.', no: 8203, tur: 7, tertip: 5, mid: '112987', metinTarihi: '2026-12-12', konular: ['km_arama']),
+  Kanun(id: 'arama', ad: 'Adlî ve Önleme Aramaları Yönetmeliği', kisa: 'Arama Yön.', no: 8203, tur: 7, tertip: 5, mid: '112987', metinTarihi: '2026-12-31', konular: ['km_arama']),
   Kanun(id: 'tgy_yonetmelik', ad: 'Toplantı ve Gösteri Yürüyüşleri Kanununun Uygulanmasına Dair Yönetmelik', kisa: '2911 Uygulama Yön.', no: 14500, tur: 7, tertip: 5, mid: '110231', metinTarihi: '2026-12-12', rg: '1985-08-08', konular: ['km_tgy_yonetmelik']),
-  Kanun(id: 'silah_yonetmelik', ad: 'Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelik', kisa: 'Silah Yön.', no: 911779, tur: 21, tertip: 5, mid: '116820', metinTarihi: '2026-12-12', konular: ['km_silah_yonetmelik']),
-  Kanun(id: 'bekci_yonetmelik', ad: 'Çarşı ve Mahalle Bekçilerinin Çalışma Usul ve Esasları ile Kıyafetlerine Dair Yönetmelik', kisa: 'Bekçi Yön.', no: 40130, tur: 7, tertip: 5, mid: '120171', metinTarihi: '2026-12-12', rg: '2023-04-05', konular: ['km_bekci_yonetmelik']),
-  Kanun(id: 'ozel_guvenlik_yonetmelik', ad: 'Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik', kisa: 'Özel Güvenlik Yön.', no: 7190, tur: 7, tertip: 5, mid: '113194', metinTarihi: '2026-12-12', rg: '2004-10-07', konular: ['km_ozel_guvenlik_yonetmelik']),
+  Kanun(id: 'silah_yonetmelik', ad: 'Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelik', kisa: 'Silah Yön.', no: 911779, tur: 21, tertip: 5, mid: '116820', metinTarihi: '2026-12-31', konular: ['km_silah_yonetmelik']),
+  Kanun(id: 'bekci_yonetmelik', ad: 'Çarşı ve Mahalle Bekçilerinin Çalışma Usul ve Esasları ile Kıyafetlerine Dair Yönetmelik', kisa: 'Bekçi Yön.', no: 40130, tur: 7, tertip: 5, mid: '120171', metinTarihi: '2026-12-31', rg: '2023-04-05', konular: ['km_bekci_yonetmelik']),
+  Kanun(id: 'ozel_guvenlik_yonetmelik', ad: 'Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik', kisa: 'Özel Güvenlik Yön.', no: 7190, tur: 7, tertip: 5, mid: '113194', metinTarihi: '2026-12-31', rg: '2004-10-07', konular: ['km_ozel_guvenlik_yonetmelik']),
   Kanun(id: 'yukk_yonetmelik', ad: 'Yabancılar ve Uluslararası Koruma Kanununun Uygulanmasına İlişkin Yönetmelik', kisa: 'YUKK Yön.', no: 21460, tur: 7, tertip: 5, mid: '106981', metinTarihi: '2026-12-12', konular: ['km_yukk_yonetmelik']),
   Kanun(id: 'jandarma_yonetmelik', ad: 'Jandarma Teşkilat, Görev ve Yetkileri Yönetmeliği', kisa: 'Jandarma Yön.', no: 20169741, tur: 21, tertip: 5, mid: '117072', metinTarihi: '2026-12-12', rg: '2017-01-21', konular: ['km_jandarma_yonetmelik']),
   Kanun(id: '6284_yonetmelik', ad: '6284 Sayılı Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanuna İlişkin Uygulama Yönetmeliği', kisa: '6284 Uygulama Yön.', no: 17030, tur: 7, tertip: 5, mid: '108912', metinTarihi: '2026-12-12', rg: '2013-01-18', konular: ['km_6284_yonetmelik']),
@@ -151,7 +153,7 @@ const kanunlar = <Kanun>[
   Kanun(id: 'kimlik_yonetmelik', ad: 'Kimlik Bildirme Kanununun Uygulanması ile İlgili Yönetmelik', kisa: 'Kimlik Bildirme Yön.', no: 9484, tur: 7, tertip: 5, mid: '112589', metinTarihi: '2026-12-12', rg: '1974-07-13', konular: ['km_kimlik_yonetmelik']),
   Kanun(id: 'sporda_siddet_yonetmelik', ad: 'Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanunun Uygulanmasına İlişkin Yönetmelik', kisa: '6222 Uygulama Yön.', no: 20124018, tur: 3, tertip: 5, mid: '103015', metinTarihi: '2026-12-12', rg: '2012-12-22', konular: ['km_sporda_siddet_yonetmelik']),
   Kanun(id: 'pa_guvenlik_fakultesi', ad: 'Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği', kisa: 'İç Güvenlik Fakültesi Yön.', no: 40804, tur: 7, tertip: 5, mid: '227120', metinTarihi: '2026-12-12', rg: '2024-05-22', konular: ['km_pa_guvenlik_fakultesi']),
-  Kanun(id: 'pa_amirler', ad: 'Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği', kisa: 'Polis Amirleri Eğitimi Yön.', no: 40805, tur: 7, tertip: 5, mid: '227119', metinTarihi: '2026-12-12', rg: '2024-05-22', konular: ['km_pa_amirler']),
+  Kanun(id: 'pa_amirler', ad: 'Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği', kisa: 'Polis Amirleri Eğitimi Yön.', no: 40805, tur: 7, tertip: 5, mid: '227119', metinTarihi: '2026-12-31', rg: '2024-05-22', konular: ['km_pa_amirler']),
   Kanun(id: 'guvenlik_sorusturmasi', ad: 'Güvenlik Soruşturması ve Arşiv Araştırması Kanunu', kisa: '7315 s. K.', no: 7315, tur: 1, tertip: 5, mid: '104125', metinTarihi: '2026-12-14', rg: '2021-04-17', konular: ['km_guvenlik_sorusturmasi']),
   Kanun(id: 'guvenlik_sorusturmasi_yon', ad: 'Güvenlik Soruşturması ve Arşiv Araştırması Yapılmasına Dair Yönetmelik', kisa: 'Güvenlik Soruşturması Yön.', no: 5649, tur: 21, tertip: 5, mid: '116851', metinTarihi: '2026-12-14', rg: '2022-06-03', konular: ['km_guvenlik_sorusturmasi']),
   Kanun(id: 'saglik_sartlari', ad: 'Emniyet Teşkilatı Sağlık Şartları Yönetmeliği', kisa: 'Sağlık Şartları Yön.', no: 24288, tur: 7, tertip: 5, mid: '106133', metinTarihi: '2026-12-14', rg: '2018-01-03', konular: ['km_saglik_sartlari']),
@@ -173,7 +175,7 @@ const kanunlar = <Kanun>[
   Kanun(id: 'seferberlik', ad: 'Seferberlik ve Savaş Hali Kanunu', kisa: '2941 s. K.', no: 2941, tur: 1, tertip: 5, mid: '102983', metinTarihi: '2026-12-14', rg: '1983-11-08', konular: ['km_seferberlik']),
   Kanun(id: 'seferberlik_yon', ad: 'Seferberlik ve Savaş Hâli Yönetmeliği', kisa: 'Seferberlik Yön.', no: 8510, tur: 21, tertip: 5, mid: '227160', metinTarihi: '2026-12-14', rg: '2024-05-22', konular: ['km_seferberlik']),
   Kanun(id: 'harp_okullari', ad: 'Harp Okulları Kanunu', kisa: '4566 s. K.', no: 4566, tur: 1, tertip: 5, mid: '103485', metinTarihi: '2026-12-14', rg: '2000-05-17', konular: ['km_harp_okullari']),
-  Kanun(id: 'msu_harp_yon', ad: 'Millî Savunma Üniversitesi Harp Okulları Yönetmeliği', kisa: 'MSÜ Harp Okulları Yön.', no: 38435, tur: 7, tertip: 5, mid: '104721', metinTarihi: '2026-12-14', rg: '2021-03-23', konular: ['km_harp_okullari']),
+  Kanun(id: 'msu_harp_yon', ad: 'Millî Savunma Üniversitesi Harp Okulları Yönetmeliği', kisa: 'MSÜ Harp Okulları Yön.', no: 38435, tur: 7, tertip: 5, mid: '104721', metinTarihi: '2026-12-31', rg: '2021-03-23', konular: ['km_harp_okullari']),
   Kanun(id: 'secim', ad: 'Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanun', kisa: '298 s. K.', no: 298, tur: 1, tertip: 4, mid: '103246', metinTarihi: '2026-12-14', rg: '1961-05-02', konular: ['km_secim']),
   Kanun(id: 'nakdi_tazminat', ad: 'Nakdi Tazminat ve Aylık Bağlanması Hakkında Kanun', kisa: '2330 s. K.', no: 2330, tur: 1, tertip: 5, mid: '104578', metinTarihi: '2026-12-14', rg: '1980-11-06', konular: ['km_nakdi_tazminat']),
   Kanun(id: 'muzir', ad: 'Küçükleri Muzır Neşriyattan Koruma Kanunu', kisa: '1117 s. K.', no: 1117, tur: 1, tertip: 3, mid: '105382', metinTarihi: '2026-12-14', rg: '1927-07-07', konular: ['km_muzir']),
@@ -190,11 +192,11 @@ const kanunlar = <Kanun>[
   Kanun(id: 'ek_sgk_atama', ad: 'Sahil Güvenlik Komutanlığı Subay ve Astsubay Atama Yönetmeliği', kisa: 'SGK Atama Yön.', no: 34329, tur: 7, tertip: 5, mid: '105196', metinTarihi: '2026-12-14', rg: '2020-03-04', konular: ['km_sahil_guvenlik']),
   Kanun(id: 'ek_sgk_odul', ad: 'Sahil Güvenlik Komutanlığı Ödül Yönetmeliği', kisa: 'SGK Ödül Yön.', no: 38271, tur: 7, tertip: 5, mid: '104820', metinTarihi: '2026-12-14', rg: '2021-01-28', konular: ['km_sahil_guvenlik']),
   Kanun(id: 'ek_jsga_yeterlilik', ad: 'Jandarma ve Sahil Güvenlik Akademisi Yeterlilik Sınavı Hakkında Yönetmelik', kisa: 'JSGA Yeterlilik Yön.', no: 46171, tur: 7, tertip: 5, mid: '352588', metinTarihi: '2026-12-14', rg: '2026-06-09', konular: ['km_jsga']),
-  Kanun(id: 'ek_jsga_egitim_merkezi', ad: 'Jandarma ve Sahil Güvenlik Akademisi Eğitim Merkezi Komutanlığı Eğitim-Öğretim Yönetmeliği', kisa: 'JSGA Eğitim Merkezi Yön.', no: 34475, tur: 7, tertip: 5, mid: '105164', metinTarihi: '2026-12-14', rg: '2020-04-30', konular: ['km_jsga']),
+  Kanun(id: 'ek_jsga_egitim_merkezi', ad: 'Jandarma ve Sahil Güvenlik Akademisi Eğitim Merkezi Komutanlığı Eğitim-Öğretim Yönetmeliği', kisa: 'JSGA Eğitim Merkezi Yön.', no: 34475, tur: 7, tertip: 5, mid: '105164', metinTarihi: '2026-12-31', rg: '2020-04-30', konular: ['km_jsga']),
   Kanun(id: 'ek_og_saglik', ad: 'Özel Güvenlik Görevlileri Sağlık Şartları Yönetmeliği', kisa: 'ÖG Sağlık Şartları Yön.', no: 38750, tur: 7, tertip: 5, mid: '104529', metinTarihi: '2026-12-14', rg: '2021-06-26', konular: ['km_ozel_guvenlik_yonetmelik']),
   Kanun(id: 'ek_infaz_saglik', ad: 'Ceza ve Tevkifevleri Genel Müdürlüğü İnfaz ve Koruma Memuru Unvanına Atanacaklarda Aranan Sağlık Şartları Yönetmeliği', kisa: 'İnfaz Koruma Sağlık Yön.', no: 38931, tur: 7, tertip: 5, mid: '104470', metinTarihi: '2026-12-14', rg: '2021-09-14', konular: ['km_cik_yonetmelik']),
   Kanun(id: 'ek_cik_esya', ad: 'Ceza İnfaz Kurumlarında Bulundurulabilecek Eşya ve Maddeler Hakkında Yönetmelik', kisa: 'CİK Eşya Yön.', no: 8344, tur: 7, tertip: 5, mid: '112937', metinTarihi: '2026-12-14', rg: '2005-06-17', konular: ['km_cik_yonetmelik']),
-  Kanun(id: 'ek_acik_cik', ad: 'Açık Ceza İnfaz Kurumlarına Ayrılma Yönetmeliği', kisa: 'Açık CİK Yön.', no: 16564, tur: 7, tertip: 5, mid: '109103', metinTarihi: '2026-12-14', rg: '2012-09-02', konular: ['km_cik_yonetmelik']),
+  Kanun(id: 'ek_acik_cik', ad: 'Açık Ceza İnfaz Kurumlarına Ayrılma Yönetmeliği', kisa: 'Açık CİK Yön.', no: 16564, tur: 7, tertip: 5, mid: '109103', metinTarihi: '2026-12-31', rg: '2012-09-02', konular: ['km_cik_yonetmelik']),
   Kanun(id: 'ek_izleme_kurul', ad: 'Ceza İnfaz Kurumları ve Tutukevleri İzleme Kurulları Yönetmeliği', kisa: 'İzleme Kurulları Yön.', no: 5027, tur: 7, tertip: 5, mid: '114119', metinTarihi: '2026-12-14', rg: '2001-08-07', konular: ['km_cik_yonetmelik']),
   Kanun(id: 'ek_surucu_saglik', ad: 'Sürücü Adayları ve Sürücülerde Aranacak Sağlık Şartları ile Muayenelerine Dair Yönetmelik', kisa: 'Sürücü Sağlık Yön.', no: 10664, tur: 7, tertip: 5, mid: '112000', metinTarihi: '2026-12-14', rg: '2006-09-26', konular: ['km_ktk']),
   // END kanunlar.json
